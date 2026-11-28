@@ -82,8 +82,9 @@ jobs:
           done
           security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KCP" "$KC" >/dev/null
           security list-keychains -d user -s "$KC" $(security list-keychains -d user | tr -d '"')
+          UUID=$(python3 -c "import json;print(json.load(open('$D/durum.json'))['uuid'])")
           for dir in ~/Library/MobileDevice/Provisioning\ Profiles ~/Library/Developer/Xcode/UserData/Provisioning\ Profiles; do
-            mkdir -p "$dir"; cp $D/netice.provisionprofile "$dir/$PROFILE_UUID.provisionprofile"
+            mkdir -p "$dir"; cp $D/netice.provisionprofile "$dir/$UUID.provisionprofile"
           done
           security find-identity -v "$KC"
           INST=$(security find-identity -v "$KC" | grep -o '"[^"]*Installer[^"]*"' | head -1 | tr -d '"')
