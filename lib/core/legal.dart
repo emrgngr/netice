@@ -11,7 +11,7 @@ const contactEmail = 'info@neticeoptik.com';
 const storePublished = false;
 const androidPackage = 'com.netice.netice';
 /// App Store'da yayımlanınca doldurulur (ör. https://apps.apple.com/app/id123…).
-const appStoreUrl = '';
+const appStoreUrl = 'https://apps.apple.com/app/id6838423827';
 const playStoreUrl = 'https://play.google.com/store/apps/details?id=$androidPackage';
 
 /// App Store kaydı (iPhone, iPad ve Mac aynı kayıt). Yayına girince
