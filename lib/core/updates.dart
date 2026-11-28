@@ -45,7 +45,9 @@ String get currentPlatform => Platform.isAndroid
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
       ReleaseNote('1.0.1', [
-        ReleaseItem(tr('Netice Pro artık App Store\'da: yıllık abonelik, sınav dönemi paketi ve ek soru paketi uygulama içinden alınabilir.'), {'ios'}),
+        ReleaseItem(tr('Pro artık bir telefonda ve bir bilgisayarda kullanılabilir; cihaz değiştirince Pro\'yu yeni cihaza taşıyabilirsiniz.')),
+        ReleaseItem(tr('Fiyatlar ve kampanya indirimleri mağazadaki fiyatla aynı gösterilir.')),
+        ReleaseItem(tr('Yardım bölümünden kullanım kılavuzunu PDF olarak indirip paylaşabilirsiniz.')),
         ReleaseItem(tr('Uygulama yeni sürüm çıktığında size haber verir; yenilikleri bu pencerede görürsünüz.')),
         ReleaseItem(tr('Küçük düzeltmeler ve hız iyileştirmeleri.')),
       ]),
