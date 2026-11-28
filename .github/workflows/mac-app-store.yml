@@ -130,6 +130,10 @@ jobs:
           xcrun altool --upload-app --type macos -f build/pkg/*.pkg \
             --apiKey "$ASC_KID" --apiIssuer "$ASC_ISS"
           echo "- Derleme ${{ github.run_number }} App Store Connect'e yüklendi (işlenmesi 10–30 dk)." >> "$GITHUB_STEP_SUMMARY"
+      - name: Mac App Store sayfasını doldur ve derlemeyi bağla
+        if: github.event_name == 'push' || inputs.yukle
+        continue-on-error: true
+        run: python3 tool/mac_magaza.py ${{ github.run_number }}
       - name: Geçici sertifika ve profili sil
         if: always()
         run: python3 tool/mac_imza.py temizle
