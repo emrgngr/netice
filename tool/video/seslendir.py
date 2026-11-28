@@ -62,6 +62,12 @@ def voice_id():
 
 
 def main(lang):
+    if '--akademi' in sys.argv:
+        # Netice Akademi (tool/video/akademi.py): uzun eğitim videosu.
+        scenes = json.load(open(f'tool/video/akademi_{lang}.json', encoding='utf-8'))['sahneler']
+        produce(lang, [(f'akademi_{s["id"]}', s['metin'], f'build/video/audio/{lang}/akademi_{s["id"]}.mp3') for s in scenes],
+                release=EGITIM_RELEASE)
+        return
     if '--egitim' in sys.argv:
         # Eğitim ve tanıtım videosu (tool/video/egitim.py): her sahnenin metni seslendirilir.
         scenes = json.load(open(f'tool/video/egitim_{lang}.json', encoding='utf-8'))['sahneler']
