@@ -1,0 +1,79 @@
+name: Netice Akademi (eğitim videosu ve sunum)
+
+# Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py),
+# bölüm videoları ve sunum PDF'i (tool/video/akademi_sunum.py).
+# Seslendirme ElevenLabs'tan (seslendir.py --akademi), sesler "egitim-sesleri"
+# sürümünde önbelleğe alınır. Çıktılar "netice-akademi" sürümüne yüklenir.
+on:
+  workflow_dispatch:
+    inputs:
+      dil:
+        description: 'Dil (akademi_<dil>.json olmalı)'
+        default: 'tr'
+  push:
+    branches: ['claude/**']
+    paths: ['tool/video/akademi*', '.github/workflows/akademi.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: akademi-${{ github.ref }}-${{ inputs.dil || 'tr' }}
+  cancel-in-progress: true
+
+jobs:
+  akademi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      lang: ${{ inputs.dil || 'tr' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: |
+          for i in 1 2 3 4 5; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq -o Acquire::Retries=5 ffmpeg libraqm0 >/dev/null && break
+            sleep $((i*20))
+          done
+      - run: pip install --quiet pillow numpy qrcode pypdfium2 pypdf
+      - name: Ekranlar ve raporlar
+        run: |
+          ICON=$(dirname "$(which flutter)")/cache/artifacts/material_fonts/MaterialIcons-Regular.otf
+          echo "ICON_FONT=$ICON" >> "$GITHUB_ENV"
+          flutter test tool/video_test.dart --dart-define=LANG_SHOT=$lang --dart-define=ICON_FONT="$ICON" || true
+          test -f build/video/frames/$lang/hedefler.json
+          flutter test tool/magaza/genis_ekranlar_test.dart --dart-define=LANG_SHOT=$lang
+          flutter test tool/annotated_preview_test.dart
+          flutter test tool/ornek_raporlar_test.dart --dart-define=LANGS=$lang
+      - name: Seslendirme
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+        run: |
+          B=https://d8j0ntlcm91z4.cloudfront.net/user_3HBbhHFwxHnCS5yFDPNhwCMiEXw
+          mkdir -p build/video/audio/$lang
+          curl -sSf --retry 3 -o build/video/muzik.mp3 "$B/$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['muzik'])")" || true
+          python3 tool/video/seslendir.py $lang --akademi
+      - name: Sunum (PDF)
+        run: python3 tool/video/akademi_sunum.py $lang
+      - name: Video ve bölüm videoları
+        run: python3 tool/video/akademi.py $lang --is=$(nproc)
+      - name: Sürüme yükle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          O=build/akademi/$lang
+          (cd $O/bolumler && zip -q -0 ../Netice_Akademi_bolumler_${lang}.zip *.mp4)
+          cp $O/bolumler.txt $O/Netice_Akademi_bolumler_${lang}.txt
+          for f in $O/bolumler/*.mp4; do cp "$f" "$O/akademi_${lang}_$(basename "$f")"; done
+          gh release view netice-akademi >/dev/null 2>&1 || \
+            gh release create netice-akademi --title "Netice Akademi" \
+              --notes "Netice'yi baştan sona öğreten eğitim videosu, bölüm videoları ve sunum." --prerelease --target "${{ github.sha }}"
+          gh release upload netice-akademi $O/Netice_Akademi_${lang}.mp4 $O/Netice_Akademi_Sunum_${lang}.pdf \
+            $O/Netice_Akademi_bolumler_${lang}.zip $O/Netice_Akademi_bolumler_${lang}.txt $O/akademi_${lang}_*.mp4 --clobber

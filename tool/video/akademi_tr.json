@@ -1,0 +1,1643 @@
+{
+ "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
+ "ad": "Netice Akademi",
+ "alt_baslik": "Baştan sona kullanım eğitimi",
+ "bolumler": [
+  {
+   "no": 1,
+   "ad": "Başlarken",
+   "simge": "start",
+   "ogrenecekler": [
+    "Netice'yi kurmak ve ilk açılış",
+    "Ana sayfayı tanımak",
+    "Kurum bilgileri ve not sistemi"
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Sınıflar ve öğrenciler",
+   "simge": "classes",
+   "ogrenecekler": [
+    "Excel, e-Okul ya da PDF listesinden aktarma",
+    "Tek tek öğrenci ekleme",
+    "Okul numarasının önemi"
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Sınav oluşturma",
+   "simge": "exam",
+   "ogrenecekler": [
+    "Yeni sınav ve cevap anahtarı",
+    "Puanlama ve yanlış götürme",
+    "Klasik sorular ve kitapçık türleri"
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Soru bankası ve kitapçık",
+   "simge": "library",
+   "ogrenecekler": [
+    "Soru yazmak ve sayfadan kesmek",
+    "Ders notundan yapay zekâ ile soru",
+    "Kitapçık ve cevap anahtarı hazırlamak"
+   ]
+  },
+  {
+   "no": 5,
+   "ad": "Formları yazdırma",
+   "simge": "print",
+   "ogrenecekler": [
+    "İsimli optik form",
+    "Kısa quiz formu",
+    "Yayınevi formunu tanıtmak"
+   ]
+  },
+  {
+   "no": 6,
+   "ad": "Kâğıtları okutma",
+   "simge": "scan",
+   "ogrenecekler": [
+    "Kamerayla seri okuma",
+    "Okunan kâğıdın kontrolü",
+    "Taranmış PDF ve fotoğraflar"
+   ]
+  },
+  {
+   "no": 7,
+   "ad": "Sonuçlar ve sınav analizi",
+   "simge": "report",
+   "ogrenecekler": [
+    "Sonuç listesi ve analiz ekranı",
+    "Altı sayfalık sınav raporu",
+    "Madde analizi ve eylem planı"
+   ]
+  },
+  {
+   "no": 8,
+   "ad": "Öğrenci ve veli raporları",
+   "simge": "parents",
+   "ogrenecekler": [
+    "Öğrenci karnesi ve gelişim",
+    "Değerlendirme kâğıdı ve etiketler",
+    "Veliye gönderme ve çalışma grupları"
+   ]
+  },
+  {
+   "no": 9,
+   "ad": "Sınıf ve okul analizi",
+   "simge": "compare",
+   "ogrenecekler": [
+    "Şube karşılaştırması",
+    "Okulun genel analizi",
+    "e-Okul ve Excel listeleri"
+   ]
+  },
+  {
+   "no": 10,
+   "ad": "Dönem ve yıl sonu",
+   "simge": "term",
+   "ogrenecekler": [
+    "Dönem sonu not çizelgesi",
+    "Dönem kazanım karnesi",
+    "Kazanım takibi ve devir dosyası"
+   ]
+  },
+  {
+   "no": 11,
+   "ad": "İlkokul için çocuk dostu",
+   "simge": "booklet",
+   "ogrenecekler": [
+    "Renkli kitapçık ve cevap kartı",
+    "Çocuk karnesi ve sınıf raporu",
+    "Başarı belgesi"
+   ]
+  },
+  {
+   "no": 12,
+   "ad": "Bilgisayar ve verileriniz",
+   "simge": "data",
+   "ogrenecekler": [
+    "Windows ve Mac programı",
+    "Yedekleme ve geri yükleme",
+    "Silme, düzeltme ve gizlilik"
+   ]
+  },
+  {
+   "no": 13,
+   "ad": "Netice Pro",
+   "simge": "pro",
+   "ogrenecekler": [
+    "Ücretsiz ve Pro farkı",
+    "Planlar ve okul paketi"
+   ]
+  }
+ ],
+ "sahneler": [
+  {
+   "id": "kapak",
+   "tur": "kapak",
+   "metin": "Netice Akademi'ye hoş geldiniz. Bu eğitimin sonunda Netice'yi hiç bilmeseniz bile baştan sona kullanabileceksiniz: sınıfınızı eklemekten sınavı hazırlamaya, kâğıtları okutmaktan karne ve dönem sonu raporlarına kadar."
+  },
+  {
+   "id": "harita",
+   "tur": "harita",
+   "baslik": "Bu eğitimde 13 bölüm var",
+   "metin": "Eğitim on üç bölümden oluşuyor. Her bölüm bir işi anlatıyor ve gerçek ekranları, gerçek rapor çıktılarıyla gösteriyor. Örneklerde Netice Örnek Lisesi'nin 9-A sınıfını ve Fizik sınavını kullanacağız. İsterseniz yalnızca ihtiyacınız olan bölümü izleyebilirsiniz."
+  },
+  {
+   "id": "b1",
+   "tur": "bolum",
+   "bolum": 1,
+   "metin": "Birinci bölüm: Başlarken. Netice'yi kuracak, ana sayfayı tanıyacak ve kurumunuzun bilgilerini gireceğiz."
+  },
+  {
+   "id": "kurulum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Netice'yi indirin ve açın",
+   "adimlar": [
+    "Google Play, App Store ya da Microsoft Store'da \"Netice\" yazın",
+    "Kayıt ya da hesap gerekmez",
+    "İlk açılışta kısa tanıtımı izleyin ve Devam'a dokunun"
+   ],
+   "ekran": "01_tanitim",
+   "hedef": 0,
+   "metin": "Netice'yi telefonunuza Google Play ya da App Store'dan, bilgisayarınıza Microsoft Store ya da Mac App Store'dan ücretsiz indirin. Kayıt olmanız ya da hesap açmanız gerekmez; verileriniz yalnızca kendi cihazınızda durur. İlk açılışta kısa bir tanıtım görürsünüz, Devam'a dokunun."
+  },
+  {
+   "id": "ana_sayfa",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Ana sayfa: her şey bir dokunuş uzakta",
+   "adimlar": [
+    "Üstte arama kutusu: her özelliği bulur",
+    "Ortada büyük Okut düğmesi",
+    "Altta Ana sayfa, Sınıflar, Kütüphane, Profil, Ayarlar"
+   ],
+   "ekran": "02_ana",
+   "hedef": 1,
+   "metin": "Bu, ana sayfa. En üstteki arama kutusuna aradığınız şeyi yazmanız yeterli; öğrenci, sınav ya da bir özelliğin adı olabilir. Ortadaki büyük yeşil Okut düğmesi kâğıt okutmayı başlatır. En alttaki menüden Sınıflar, Kütüphane, Profil ve Ayarlar'a geçersiniz."
+  },
+  {
+   "id": "kurum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Kurum bilgilerini bir kez girin",
+   "adimlar": [
+    "Ayarlar'da Kurum bilgileri'ni açın",
+    "Kurum türünü seçin: okul, üniversite, Polis Akademisi, kurs…",
+    "İl, ilçe, okul adı, ders ve öğretmen bilgisi"
+   ],
+   "ekran": "11_kurum",
+   "hedef": 1,
+   "metin": "Ayarlar'dan Kurum bilgileri'ni açın. Kurum türünü seçin; okul, üniversite, Polis Akademisi, askerî okul ya da kurs olabilir. İl, ilçe, okul adı, ders, öğretmen ve müdür bilgilerini bir kez yazın. Altta resmî yazı başlığının nasıl görüneceğini hemen görürsünüz."
+  },
+  {
+   "id": "resmi_baslik",
+   "tur": "belge",
+   "bolum": 1,
+   "baslik": "Her raporda resmî başlık ve imza",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.02,
+      0.92,
+      0.13
+     ],
+     "not": "Resmî yazı başlığı"
+    },
+    {
+     "kutu": [
+      0.08,
+      0.82,
+      0.92,
+      0.93
+     ],
+     "not": "Öğretmen ve müdür imza alanı"
+    }
+   ],
+   "metin": "Bu bilgiler bütün raporlara kendiliğinden işlenir. Her belgenin başında kurumunuzun resmî başlığı, sonunda da öğretmen ve okul müdürü için imza alanı yer alır. Raporu yazdırıp imzalamanız yeterlidir."
+  },
+  {
+   "id": "not_sistemi",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Not sisteminizi seçin",
+   "adimlar": [
+    "Ayarlar'da Not sistemi'ni açın",
+    "Hazır sistemi seçin ya da kendiniz yazın",
+    "Karne ve raporlar bu düzeylerle hazırlanır"
+   ],
+   "ekran": "k_not_sistemi",
+   "hedef": 1,
+   "metin": "Ayarlar'daki Not sistemi bölümünde ülkenize uygun hazır sistemi seçin. Türkiye'de Pekiyi, İyi, Orta, Geçer ve Geçmez düzeyleri hazırdır. Kurumunuz farklı bir sistem kullanıyorsa düzeylerin adını ve alt sınırını kendiniz yazabilirsiniz."
+  },
+  {
+   "id": "ayarlar",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Dil, görünüm ve ses",
+   "adimlar": [
+    "15 dil arasından uygulama dili",
+    "Gece ve gündüz modu",
+    "Okuma sesi ve titreşimi"
+   ],
+   "ekran": "12_ayarlar",
+   "hedef": 0,
+   "metin": "Ayarlar'da uygulamanın dilini on beş dil arasından değiştirebilir, gece ya da gündüz görünümünü seçebilir, kâğıt okunduğunda çalan sesi ve titreşimi açıp kapatabilirsiniz. Uygulama ilk açılışta örnek bir sınıf ve sınav gösterir; kendi verilerinize geçmeden önce Ayarlar'daki Örnek verileri sil ile temizleyin."
+  },
+  {
+   "id": "b2",
+   "tur": "bolum",
+   "bolum": 2,
+   "metin": "İkinci bölüm: Sınıflar ve öğrenciler. Öğrenci listenizi birkaç saniyede uygulamaya alacağız."
+  },
+  {
+   "id": "siniflar",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Öğrenci listesini aktarın",
+   "adimlar": [
+    "Alttaki Sınıflar sekmesine geçin",
+    "Excel / PDF aktar'a dokunun",
+    "Okul No, Adı, Soyadı, Sınıf sütunları yeterli"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 0,
+   "metin": "Alttaki Sınıflar sekmesine geçin ve Excel ya da PDF aktar'a dokunun. e-Okul'dan aldığınız liste, kendi Excel dosyanız ya da bir PDF olabilir. Okul numarası, ad, soyad ve sınıf sütunları yeterlidir; tüm sınıflar tek dosyada olsa bile Netice onları şubelere kendisi ayırır."
+  },
+  {
+   "id": "ogrenci_ekle",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Tek tek ekleyin, düzenleyin",
+   "adimlar": [
+    "Öğrenci ekle ile ad ve numara yazın",
+    "Kaleme dokunarak düzeltin",
+    "Okul numarası doğruysa kâğıtlar kendiliğinden eşleşir"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 1,
+   "metin": "Tek bir öğrenci eklemek için Öğrenci ekle'ye dokunun, adını ve okul numarasını yazın. Yanındaki kalemle bilgileri düzeltebilirsiniz. Okul numarasının doğru olması önemlidir: öğrenci optik formda numarasını kodladığında kâğıdı kendiliğinden doğru öğrenciyle eşleşir."
+  },
+  {
+   "id": "b3",
+   "tur": "bolum",
+   "bolum": 3,
+   "metin": "Üçüncü bölüm: Sınav oluşturma. Bir sınavı, cevap anahtarını ve puanlama kurallarını birkaç dakikada hazırlayacağız."
+  },
+  {
+   "id": "yeni_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Yeni sınav",
+   "adimlar": [
+    "Ana sayfada Yeni sınav'a dokunun",
+    "Ad, sınıf, tarih ve saat",
+    "Soru sayısı ve şık sayısı (4 ya da 5)",
+    "Sınavı kaydet"
+   ],
+   "ekran": "04_yeni_sinav",
+   "hedef": 0,
+   "metin": "Ana sayfada Yeni sınav'a dokunun. Sınavın adını yazın, sınıfları seçin, tarihi ve saati belirleyin. Soru sayısını kaydırarak ya da artı eksi düğmeleriyle ayarlayın, dört ya da beş şık seçin ve Sınavı kaydet'e basın. Aynı sınavı birden çok şubeye tek seferde açabilirsiniz."
+  },
+  {
+   "id": "anahtar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Cevap anahtarını girin",
+   "adimlar": [
+    "Her sorunun doğru şıkkına dokunun",
+    "Ya da doldurulmuş anahtar formunu fotoğraftan okutun",
+    "Soruya kazanım ve puan yazabilirsiniz"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": 0,
+   "metin": "Cevap anahtarını şıklara dokunarak girin. Dilerseniz boş cevap anahtarı formunu elle doldurup fotoğrafını çekin; Netice anahtarı kendisi okur. Her soruya bir kazanım ya da konu adı yazarsanız raporlarda konu konu başarı görürsünüz."
+  },
+  {
+   "id": "sinav_ayar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Puanlama kuralları",
+   "adimlar": [
+    "Tam puan ve geçme puanı",
+    "Kaç yanlış bir doğruyu götürür",
+    "Soru iptali ve birden çok doğru cevap",
+    "Klasik (açık uçlu) sorular"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": null,
+   "metin": "Sınav ekranının sağ üstündeki ayar simgesinden puanlamayı belirleyin: tam puan, geçme puanı ve kaç yanlışın bir doğruyu götüreceği. Bir soruyu iptal edebilir ya da birden çok doğru cevap verebilirsiniz. Sınavda klasik sorular da varsa onları puanlarıyla ekleyin; test kısmı kalan puana göre hesaplanır."
+  },
+  {
+   "id": "kitapcik_turu",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "A'dan H'ye kitapçık türleri",
+   "adimlar": [
+    "Kitapçık türünü açın, sayısını seçin",
+    "Soru ve şıklar karışık sıralanır",
+    "Netice her kâğıdı kendi kitapçığına göre puanlar"
+   ],
+   "ekran": "k_kitapcik_turu",
+   "hedef": 0,
+   "metin": "Kopya riskini azaltmak için sekize kadar kitapçık türü kullanabilirsiniz: A'dan H'ye. Öğrenci formda kendi kitapçığını işaretler; Netice cevapları kendiliğinden A sırasına çevirir ve doğru anahtarla puanlar. Size ek bir iş düşmez."
+  },
+  {
+   "id": "b4",
+   "tur": "bolum",
+   "bolum": 4,
+   "metin": "Dördüncü bölüm: Soru bankası ve kitapçık. Kendi soru bankanızı kuracak ve basılmaya hazır bir soru kitapçığı hazırlayacağız."
+  },
+  {
+   "id": "kutuphane",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Kütüphane: sorular, notlar, kitapçıklar",
+   "adimlar": [
+    "Alttaki Kütüphane sekmesi",
+    "Ders, konu ve zorluğa göre süzün",
+    "Soru ekle ile yeni soru"
+   ],
+   "ekran": "12_kutuphane",
+   "hedef": 1,
+   "metin": "Alttaki Kütüphane sekmesinde dört bölüm vardır: Sorular, Notlar, Kitapçıklar ve Analiz. Her soru ders, sınıf, konu ve kolay, orta, zor etiketiyle saklanır; üstteki süzgeçlerle aradığınızı bulursunuz. Yeni bir soru için Soru ekle'ye dokunun."
+  },
+  {
+   "id": "soru_yaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Soru yazın: dokuz soru türü",
+   "adimlar": [
+    "Soru türünü seçin",
+    "Metin, şıklar, görsel ve çözüm",
+    "Doğru şıkka dokunun, Kaydet"
+   ],
+   "ekran": "k_soru_yaz",
+   "hedef": 0,
+   "metin": "Soru yaz ekranında önce türü seçin: çoktan seçmeli, doğru yanlış, boşluk doldurma, eşleştirme, sıralama, klasik ve diğerleri. Soru metnini, şıkları, varsa görseli ve çözümü yazın, doğru şıkkın harfine dokunup kaydedin."
+  },
+  {
+   "id": "soru_kes",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Kitaptan ya da PDF'ten soru kesin",
+   "adimlar": [
+    "PDF ya da fotoğraftan kes'i seçin",
+    "Sorunun çevresine dikdörtgen çizin",
+    "Doğru cevabı seçip Soru olarak ekle"
+   ],
+   "ekran": "k_soru_kes",
+   "hedef": 0,
+   "metin": "Elinizdeki bir test kitabından ya da deneme PDF'inden soru almak için sayfayı açın, parmağınızla sorunun çevresine bir dikdörtgen çizin, doğru cevabı seçin ve Soru olarak ekle'ye basın. Sorular saniyeler içinde bankanıza girer."
+  },
+  {
+   "id": "notlar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Konu özeti ve hap bilgi",
+   "adimlar": [
+    "Notlar sekmesinde Not ekle",
+    "Yazın, PDF ya da Word'den aktarın, fotoğrafını çekin",
+    "Konu adını sınavdaki gibi yazın"
+   ],
+   "ekran": "k_notlar",
+   "hedef": 0,
+   "metin": "Notlar sekmesinde ders notlarınızı ve kısa hap bilgileri saklayın. Elle yazabilir, PDF ya da Word belgesinden aktarabilir, kitap sayfasının fotoğrafını çekebilirsiniz. Notun konusunu sınavdaki konu adıyla aynı yazarsanız, Netice o konuda zayıf kalan öğrencilere bu notu karnelerinde önerir."
+  },
+  {
+   "id": "yz_soru",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Ders notundan yapay zekâ ile soru",
+   "adimlar": [
+    "Bir notu açın, Nottan soru üret",
+    "Soru sayısı, şık ve zorluk",
+    "Kontrol edin, beğendiklerinizi bankaya ekleyin"
+   ],
+   "ekran": "k_yz_soru",
+   "hedef": 1,
+   "metin": "Bir notu açıp Nottan soru üret'e dokunun. Soru sayısını, şık sayısını ve zorluğu seçin. Yapay zekâ sorular, doğru cevaplar ve kısa çözümler önerir. Her soruyu kontrol edin, gerekirse düzeltin ve beğendiklerinizi tek dokunuşla bankaya ekleyin. Bu özellik internet kullanır."
+  },
+  {
+   "id": "sihirbaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Kitapçık sihirbazı: üç adım",
+   "adimlar": [
+    "Sorular: bankadan seçin ya da otomatik seçtirin",
+    "Görünüm: başlık, süre, sütun, yazı boyutu",
+    "Kitapçık: A–H türleri, cevap anahtarı, ekler"
+   ],
+   "ekran": "k_sihirbaz",
+   "hedef": 1,
+   "metin": "Kitapçıklar sekmesinde Yeni kitapçık'a dokunun. Sihirbaz üç adımdır. Sorular adımında soruları bankadan tek tek seçin ya da sayı ve kolay, orta, zor oranı verip otomatik seçtirin. Görünüm adımında başlığı, süreyi ve sütun düzenini, Kitapçık adımında da kitapçık türlerini ve ekleri belirleyin."
+  },
+  {
+   "id": "kitapcik_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Hazır soru kitapçığı",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.06,
+      0.02,
+      0.94,
+      0.17
+     ],
+     "not": "Resmî başlık, süre ve öğrenci bilgisi"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.17,
+      0.52,
+      0.55
+     ],
+     "not": "İki sütunlu, düzenli sorular"
+    }
+   ],
+   "metin": "İşte sonuç: basılmaya hazır bir soru kitapçığı. En üstte resmî başlık, tarih, süre ve soru sayısı; altında öğrencinin adını ve numarasını yazacağı alan var. Sorular iki sütuna düzgünce dizilir. Kitapçığı PDF ya da düzenlenebilir Word dosyası olarak alırsınız."
+  },
+  {
+   "id": "anahtar_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Öğretmen nüshası: cevap anahtarı",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 3,
+   "isaretler": [
+    {
+     "bul": "Soru sayısı 21",
+     "h": 0.09,
+     "not": "Zorluk ve şık dağılımı"
+    },
+    {
+     "bul": "SORULARIN KONULARA GÖRE DAĞILIMI",
+     "h": 0.14,
+     "not": "Konulara göre soru dağılımı"
+    },
+    {
+     "bul": "No Cevap Zorluk",
+     "h": 0.28,
+     "not": "Her sorunun cevabı, zorluğu ve konusu"
+    }
+   ],
+   "metin": "Kitapçıkla birlikte öğretmen nüshası olarak ayrıntılı bir cevap anahtarı da gelir. Zorluk dağılımını ve şıkların dengesini, soruların konulara göre dağılımını, her sorunun doğru cevabını, zorluğunu ve konusunu tek sayfada görürsünüz. Sınav oluştur dediğinizde bu anahtar sınava kendiliğinden girer."
+  },
+  {
+   "id": "b5",
+   "tur": "bolum",
+   "bolum": 5,
+   "metin": "Beşinci bölüm: Formları yazdırma. Öğrencilerin dolduracağı optik formu hazırlayacağız."
+  },
+  {
+   "id": "form_yazdir",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Form yazdır menüsü",
+   "adimlar": [
+    "Sınav ekranında ⋮ menüsü, Form yazdır",
+    "İsimli öğrenci formları ya da boş form",
+    "A4, ölçeklendirmeden (%100) yazdırın"
+   ],
+   "ekran": "05_form_yazdir",
+   "hedef": 0,
+   "metin": "Sınav ekranının sağ üstündeki menüden Form yazdır'ı seçin. İsimli öğrenci formları her öğrenci için adı ve numarası basılmış ayrı bir sayfa üretir; boş öğrenci formu ile istediğiniz kadar boş kâğıt alırsınız. Formu A4 kâğıda, ölçeklendirmeden, yani yüzde yüz boyutta yazdırın."
+  },
+  {
+   "id": "optik_form",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "İsimli optik form",
+   "pdf": "optik_form",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.1,
+      0.07,
+      0.56,
+      0.22
+     ],
+     "not": "Ad, sınıf, numara ve sınav önceden basılı"
+    },
+    {
+     "kutu": [
+      0.56,
+      0.07,
+      0.9,
+      0.35
+     ],
+     "not": "Öğrenci numarası kodlama alanı"
+    },
+    {
+     "kutu": [
+      0.1,
+      0.34,
+      0.32,
+      0.8
+     ],
+     "not": "Cevap alanı"
+    },
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "not": "Dört köşedeki siyah kareler"
+    }
+   ],
+   "metin": "Bu, Netice'nin optik formu. Öğrencinin adı, sınıfı, numarası ve sınavın adı önceden basılıdır. Sağda numara kodlama alanı, solda cevap alanı var. Dört köşedeki siyah kareler kâğıdın kamerayla hızlı ve doğru okunmasını sağlar; soldaki küçük kareler ise sınavı ve öğrenciyi tanıtan makine kodudur, üzerine yazılmamalıdır."
+  },
+  {
+   "id": "kisa_quiz",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "Kısa quiz formu: bir sayfada dört öğrenci",
+   "pdf": "kisa_quiz_formu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "Her çeyrek bir öğrencinin formu"
+    }
+   ],
+   "metin": "On soruya kadar kısa sınavlar için kısa quiz formu kâğıt tasarrufu sağlar: tek A4 sayfaya dört öğrencinin formu sığar. Kâğıdı dörde kesip dağıtırsınız, her parça ayrı ayrı okunur."
+  },
+  {
+   "id": "sablon",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Yayınevi formunuzu da okutun",
+   "adimlar": [
+    "Ayarlar'da Başka firma formları, Yeni şablon",
+    "Formun fotoğrafını seçin",
+    "Netice daireleri, numarayı ve TC alanını kendisi bulur"
+   ],
+   "ekran": "k_sablon",
+   "hedef": null,
+   "metin": "Okulunuz bir yayınevinin optik formunu kullanıyorsa onu da okutabilirsiniz. Ayarlar'da Başka firma formları'ndan yeni şablon ekleyin ve boş formun fotoğrafını seçin. Netice cevap dairelerini, öğrenci numarasını, TC kimlik numarasını, ad soyad ve doğum tarihi gibi alanları kendisi bulur. Şablonu diğer öğretmenlerle paylaşabilirsiniz."
+  },
+  {
+   "id": "b6",
+   "tur": "bolum",
+   "bolum": 6,
+   "metin": "Altıncı bölüm: Kâğıtları okutma. Netice'nin en hızlı olduğu yer burası."
+  },
+  {
+   "id": "okut_dugme",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Okut'a dokunun",
+   "adimlar": [
+    "Sınav ekranında yeşil Okut düğmesi",
+    "Kamera açılır, seri mod hazır",
+    "Kâğıtları düz bir zemine koyun"
+   ],
+   "ekran": "06_okut",
+   "hedef": 0,
+   "metin": "Sınavın ekranındaki yeşil Okut düğmesine dokunun. Kamera açılır ve seri mod hazırdır. Kâğıtları masa gibi düz bir zemine koyun; gün ışığı ya da tavan ışığı en iyisidir, üzerine gölge düşürmemeye çalışın."
+  },
+  {
+   "id": "okuma",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Kâğıt başına iki saniye",
+   "sinav": "9-A · Fizik Quiz 2 (örnek)",
+   "alt": "20 soru · 5 şık",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Kâğıdı dört köşesi görünecek şekilde çerçeveye alın",
+    "Form algılandı · okunuyor",
+    "Okundu · sıradaki kâğıdı koyun"
+   ],
+   "metin": "Telefonu kâğıdın üzerine tutun; dört köşedeki kareler ekrandaki çerçeveye girince köşeler yeşile döner ve Netice fotoğrafı kendisi çeker. Deklanşöre basmanız gerekmez. Sesli ve titreşimli onay gelir, altta öğrencinin adı ve puanı belirir. Siz sadece bir sonraki kâğıdı koyarsınız.",
+   "adimlar": [
+    "Kâğıdı çerçeveye alın",
+    "Köşeler yeşile dönünce kendiliğinden çeker",
+    "Sesli onay, ad ve puan ekranda"
+   ]
+  },
+  {
+   "id": "okuma_ipucu",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Ekrandaki ipuçlarını izleyin",
+   "uyari": true,
+   "sinav": "9-A · Fizik Quiz 2 (örnek)",
+   "alt": "20 soru · 5 şık",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Biraz yaklaşın",
+    "Telefonu kâğıda paralel tutun",
+    "Işık yansıyor · telefonu biraz eğin"
+   ],
+   "metin": "Okuma gecikirse ekranın üstündeki ampullü ipucuna bakın. Netice size ne yapmanız gerektiğini söyler: biraz yaklaşın, telefonu kâğıda paralel tutun, ışık yansıyor ya da ortam karanlık, feneri açın gibi. Aynı kâğıdı yanlışlıkla iki kez okutursanız ikinci okuma eklenmez.",
+   "adimlar": [
+    "Biraz yaklaşın",
+    "Telefonu kâğıda paralel tutun",
+    "Işık yansıyor · telefonu biraz eğin",
+    "Ortam karanlık · feneri açın"
+   ]
+  },
+  {
+   "id": "isaretli",
+   "tur": "resim",
+   "bolum": 6,
+   "baslik": "Okunan kâğıt nasıl görünür?",
+   "resim": "build/screenshots/isaretli_kagit_onizleme.png",
+   "kirp": [
+    0.5,
+    0.15,
+    0.97,
+    0.95
+   ],
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.33,
+      0.38,
+      0.82
+     ],
+     "not": "Yeşil: doğru · kırmızı: yanlış · sarı: boş"
+    },
+    {
+     "kutu": [
+      0.72,
+      0.84,
+      0.92,
+      0.93
+     ],
+     "not": "Puan ve doğru, yanlış, boş sayısı"
+    }
+   ],
+   "metin": "Okunan her kâğıt düzleştirilir ve sonuçlar kâğıdın üzerine çizilerek saklanır. Doğru cevaplar yeşil, yanlışlar kırmızı halkayla gösterilir; yanlış sorularda olması gereken şık kesik yeşil halkayla, boş bırakılan sorular sarıyla işaretlenir. Köşede puan ve doğru, yanlış, boş sayıları yer alır. Bir itiraz olduğunda bu görüntüyü öğrenciye gösterebilirsiniz."
+  },
+  {
+   "id": "galeri_pdf",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Fotoğraflar ve taranmış PDF",
+   "adimlar": [
+    "Galeriden seç: çekilmiş fotoğrafların hepsi",
+    "Taranmış PDF: her sayfa bir kâğıt",
+    "Bilgisayardan telefona Wi-Fi ile aktarma"
+   ],
+   "ekran": "07_okut_ekrani",
+   "hedef": 0,
+   "metin": "Kâğıtları önceden fotoğrafladıysanız Galeriden seç ile hepsini birden seçin. Okulun tarayıcısından çıkan çok sayfalı bir PDF'iniz varsa Taranmış PDF ile yükleyin; her sayfa ayrı bir kâğıt olarak okunur. Bilgisayar programında da aynı şekilde toplu PDF okuyabilir, telefonla okuttuklarınızı Wi-Fi ile bilgisayara aktarabilirsiniz."
+  },
+  {
+   "id": "kontrol",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Kontrol ve düzeltme",
+   "adimlar": [
+    "Sonuçlarda öğrenciye dokunun",
+    "Sarı uyarılı soruyu düzeltin",
+    "Bu okumayı sil ile yeniden okutun"
+   ],
+   "ekran": "k_okuma_sil",
+   "hedef": 0,
+   "metin": "Sonuç listesinde bir öğrenciye dokunduğunuzda okunan cevaplarını görürsünüz. İki şıkkı işaretlenmiş ya da çok silik sorular sarı uyarıyla çıkar; dokunarak düzeltin. Numarası eşleşmeyen bir kâğıt olursa öğrenciyi listeden seçersiniz. Bu okumayı sil ile kâğıdı silip yeniden okutabilirsiniz."
+  },
+  {
+   "id": "b7",
+   "tur": "bolum",
+   "bolum": 7,
+   "metin": "Yedinci bölüm: Sonuçlar ve sınav analizi. Kâğıtlar okunduğu anda sonuçlar ve analizler hazırdır."
+  },
+  {
+   "id": "sonuclar",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Sonuçlar anında hazır",
+   "adimlar": [
+    "Sınıf ortalaması, medyan, güvenirlik",
+    "Puan dağılımı grafiği",
+    "Doğru, yanlış, boş ile öğrenci listesi"
+   ],
+   "ekran": "08_sonuclar",
+   "hedef": 0,
+   "metin": "Sonuçlar sekmesinde sınıf ortalamasını, medyanı, standart sapmayı ve sınavın güvenirliğini görürsünüz. Altında puan dağılımı grafiği ve her öğrencinin doğru, yanlış, boş sayısı ile puanı listelenir. Okutulmamış öğrenciler ayrıca gösterilir."
+  },
+  {
+   "id": "analiz_ekran",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Analiz sekmesi: bütün raporlar burada",
+   "adimlar": [
+    "Sınav raporu ve öğrenci karneleri",
+    "Excel ve e-Okul listesi",
+    "Classroom ve Moodle'a aktarma"
+   ],
+   "ekran": "09_analiz",
+   "hedef": 0,
+   "metin": "Analiz sekmesinde Rapor al kartı vardır. Buradan sınav raporunu, bütün sınıfın karnelerini, Excel ve e-Okul listelerini, sonuç etiketlerini ve öğretim önerilerini tek dokunuşla alırsınız. Sonuçları Google Classroom ya da Moodle'a da aktarabilirsiniz. Şimdi bu raporlara tek tek bakalım."
+  },
+  {
+   "id": "analiz_masaustu",
+   "tur": "masaustu",
+   "bolum": 7,
+   "baslik": "Büyük ekranda analiz",
+   "adimlar": [
+    "Soru soru güçlük ve ayırt edicilik",
+    "Konu ve kazanım başarısı",
+    "Grafikler tek ekranda"
+   ],
+   "ekran": "analiz",
+   "metin": "Aynı analiz bilgisayar programında daha geniş görünür. Her sorunun güçlüğü ve ayırt ediciliği, konu ve kazanım başarısı ve grafikler tek ekranda yan yana durur."
+  },
+  {
+   "id": "rapor_sayfalar",
+   "tur": "sayfalar",
+   "bolum": 7,
+   "baslik": "Sınav analiz raporu: 6 sayfa",
+   "pdf": "sinav_raporu",
+   "metin": "Sınav raporu altı sayfalık, yazdırılmaya hazır, resmî bir belgedir. Genel istatistikler, otomatik yorumlar ve eylem planı, grafikler, kazanım analizi, kazanım ısı haritası, sınıf sonuç listesi ve madde analizi içerir. Bu raporu zümre toplantısında ya da okul idaresine sunabilirsiniz.",
+   "etiketler": [
+    "Genel istatistikler",
+    "Yorum ve eylem planı",
+    "Kazanım analizi",
+    "Kazanım ısı haritası",
+    "Sınıf sonuç listesi",
+    "Madde analizi"
+   ]
+  },
+  {
+   "id": "rapor_s1",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Sayfa 1: Genel istatistikler",
+   "pdf": "sinav_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "SINAV RAPORU",
+     "h": 0.09,
+     "not": "Sınıf ortalaması"
+    },
+    {
+     "bul": "Genel istatistikler",
+     "h": 0.3,
+     "not": "Ortalama, medyan, başarı oranı, güvenirlik"
+    },
+    {
+     "bul": "Grafik özeti",
+     "h": 0.2,
+     "not": "Başarı düzeyleri ve cevap dağılımı"
+    }
+   ],
+   "metin": "İlk sayfada sınıf ortalaması büyük harflerle yazar. Genel istatistikler bölümünde katılım, ortalama, medyan, başarı oranı, en yüksek ve en düşük puan, güvenirlik katsayısı ve ölçme hatası yer alır. Grafik özeti başarı düzeylerini ve doğru, yanlış, boş dağılımını halka grafiklerle gösterir."
+  },
+  {
+   "id": "rapor_s2",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Sayfa 2: Yorum ve eylem planı",
+   "pdf": "sinav_raporu",
+   "sayfa": 2,
+   "isaretler": [
+    {
+     "kutu": [
+      0.05,
+      0.07,
+      0.95,
+      0.22
+     ],
+     "not": "Netice'nin otomatik yorumları"
+    },
+    {
+     "bul": "Ne yapmalı? Eylem planı",
+     "h": 0.13,
+     "not": "Ne yapmalı? Eylem planı"
+    },
+    {
+     "bul": "Soru güçlük grafiği",
+     "h": 0.17,
+     "not": "Soru soru güçlük ve ayırt edicilik"
+    }
+   ],
+   "metin": "İkinci sayfada Netice sınavı sizin yerinize yorumlar: sınavın güçlüğü, kaç öğrencinin geçtiği, güvenirliğin yeterli olup olmadığı, cevap anahtarında kontrol edilmesi gereken bir soru olup olmadığı. Hemen altında Ne yapmalı başlıklı bir eylem planı ve her sorunun güçlüğünü gösteren grafik yer alır."
+  },
+  {
+   "id": "rapor_s4",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Sayfa 4: Kazanım ısı haritası",
+   "pdf": "sinav_raporu",
+   "sayfa": 4,
+   "isaretler": [
+    {
+     "bul": "Kazanım ısı haritası",
+     "h": 0.42,
+     "not": "Her öğrencinin her kazanımdaki başarısı"
+    },
+    {
+     "bul": "Sınıf %66",
+     "h": 0.03,
+     "x": [
+      0.05,
+      0.95
+     ],
+     "not": "Sınıfın kazanım ortalaması"
+    }
+   ],
+   "metin": "Kazanım ısı haritası, her öğrencinin her konudaki başarısını renklerle gösterir. Yeşil yüzde yetmiş ve üzeri, sarı yüzde elli ile altmış dokuz arası, mercan rengi yüzde ellinin altı demektir. Hangi öğrencinin hangi konuda desteğe ihtiyacı olduğunu tek bakışta görürsünüz. En altta sınıfın her kazanımdaki ortalaması var."
+  },
+  {
+   "id": "rapor_s5",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Sayfa 5: Sınıf sonuç listesi",
+   "pdf": "sinav_raporu",
+   "sayfa": 5,
+   "isaretler": [
+    {
+     "bul": "Sıra Ad Soyad No",
+     "h": 0.25,
+     "not": "Sıra, doğru, yanlış, boş, net ve puan"
+    },
+    {
+     "bul": "Sıra Ad Soyad No",
+     "h": 0.25,
+     "x": [
+      0.62,
+      0.95
+     ],
+     "not": "Yüzdelik, T puanı ve not düzeyi"
+    }
+   ],
+   "metin": "Sınıf sonuç listesinde öğrenciler başarı sırasıyla yer alır: doğru, yanlış, boş, net ve puan. Sağdaki sütunlarda yüzdelik dilim, yani öğrencinin sınıfın yüzde kaçından başarılı olduğu, standart T puanı ve not düzeyi yazar."
+  },
+  {
+   "id": "rapor_s6",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Sayfa 6: Madde analizi",
+   "pdf": "sinav_raporu",
+   "sayfa": 6,
+   "isaretler": [
+    {
+     "bul": "Soru Anahtar Kazanım",
+     "h": 0.3,
+     "x": [
+      0.05,
+      0.5
+     ],
+     "not": "p: güçlük · D: ayırt edicilik · r: korelasyon"
+    },
+    {
+     "bul": "Soru Anahtar Kazanım",
+     "h": 0.3,
+     "x": [
+      0.48,
+      0.95
+     ],
+     "not": "Şık dağılımı ve yorum"
+    }
+   ],
+   "metin": "Son sayfa madde analizidir. Her soru için güçlük, ayırt edicilik ve madde toplam korelasyonu hesaplanır. Hangi şıkkı kaç öğrencinin işaretlediği görünür; işlemeyen çeldiriciler ve gözden geçirilmesi gereken sorular yorum sütununda açıkça yazar. Böylece bir sonraki sınavınız daha iyi olur."
+  },
+  {
+   "id": "b8",
+   "tur": "bolum",
+   "bolum": 8,
+   "metin": "Sekizinci bölüm: Öğrenci ve veli raporları. Her öğrenci için kişisel raporlar hazırlayacağız."
+  },
+  {
+   "id": "ogrenci_ekran",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Öğrencinin gelişimi",
+   "adimlar": [
+    "Öğrenciye dokunun: geçmiş ve gelişim",
+    "Destek gerekebilir uyarısı",
+    "Kişisel hedef belirleyin"
+   ],
+   "ekran": "10_ogrenci",
+   "hedef": 0,
+   "metin": "Bir öğrencinin adına dokunduğunuzda tüm sınavlarındaki gelişim çizgisini görürsünüz. Puanı belirgin biçimde düşen öğrenciler için Netice size Destek gerekebilir uyarısı verir; bu uyarı yalnızca öğretmene gösterilir. Öğrenci için kişisel bir hedef de belirleyebilirsiniz."
+  },
+  {
+   "id": "karne",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Öğrenci sınav karnesi",
+   "pdf": "ogrenci_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "ÖĞRENCİ KARNESİ",
+     "h": 0.14,
+     "not": "Puan, sıra, yüzdelik, doğru ve yanlış"
+    },
+    {
+     "bul": "Sınıfla karşılaştırma",
+     "h": 0.08,
+     "not": "Sınıf ortalamasıyla karşılaştırma"
+    },
+    {
+     "bul": "Kazanım / konu başarısı",
+     "h": 0.11,
+     "not": "Konu konu öğrenci ve sınıf"
+    },
+    {
+     "bul": "Cevaplar",
+     "h": 0.2,
+     "not": "Cevaplar, gelişim notu, tekrar soruları"
+    }
+   ],
+   "metin": "Öğrenci karnesi tek sayfada her şeyi anlatır. En üstte puan, sınıf sırası, yüzdelik dilim, doğru ve yanlış sayıları var. Sınıfla karşılaştırma bölümü öğrencinin sınıf ortalamasına ve en yüksek puana göre yerini gösterir. Kazanım başarısında öğrenci yeşil, sınıf lacivert çubukla yan yana durur. En altta her sorunun cevabı, gelişim notu ve tekrar etmesi önerilen sorular yer alır."
+  },
+  {
+   "id": "veli",
+   "tur": "masaustu",
+   "bolum": 8,
+   "baslik": "Karneyi veliye gönderin",
+   "adimlar": [
+    "Karneyi veliye gönder",
+    "WhatsApp, e-posta ya da başka uygulama",
+    "Tüm sınıfa toplu gönderim"
+   ],
+   "ekran": "veli",
+   "metin": "Karneyi veliye gönder dediğinizde karne PDF olarak hazır bir mesajla birlikte WhatsApp, e-posta ya da istediğiniz uygulamayla paylaşılır. Velilere toplu gönder ile bütün sınıfın karnelerini sırayla, her veliye kendi çocuğununkini gönderirsiniz."
+  },
+  {
+   "id": "degerlendirme",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Öğrenci değerlendirme kâğıdı",
+   "pdf": "degerlendirme_kagidi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Kerem Kurt",
+     "h": 0.05,
+     "not": "Öğrencinin puanı"
+    },
+    {
+     "bul": "Soru Konu",
+     "h": 0.2,
+     "not": "Yanlışın nedenini öğrenci işaretler"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.48,
+      0.94,
+      0.8
+     ],
+     "not": "Hazırlık, plan ve öğretmene mesaj"
+    }
+   ],
+   "metin": "Öğrenci değerlendirme kâğıdı, sınav sonrasında öğrencinin kendi hatalarını düşünmesini sağlar. Yanlış ya da boş bıraktığı her soru için nedenini işaretler: dikkatsizlik, konuyu bilmiyordum, soruyu yanlış anladım, işlem hatası ya da süre yetmedi. Ardından sınava nasıl hazırlandığını ve bir sonraki sınav için planını yazar."
+  },
+  {
+   "id": "etiketler",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Sonuç etiketleri",
+   "pdf": "sonuc_etiketleri",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.36,
+      0.13
+     ],
+     "not": "Her öğrenciye bir etiket"
+    }
+   ],
+   "metin": "Sonuç etiketleri, her öğrencinin adını, doğru, yanlış, boş sayısını, netini ve puanını küçük bir etikete yazar. Yazdırıp keserek öğrencinin kâğıdına ya da defterine yapıştırabilirsiniz."
+  },
+  {
+   "id": "gruplar",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Çalışma grupları",
+   "pdf": "calisma_gruplari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Destek grubu",
+     "h": 0.16,
+     "not": "Destek grubu"
+    },
+    {
+     "bul": "Pekiştirme grubu",
+     "h": 0.16,
+     "not": "Pekiştirme grubu"
+    },
+    {
+     "bul": "Zenginleştirme grubu",
+     "h": 0.1,
+     "not": "Zenginleştirme grubu"
+    }
+   ],
+   "metin": "Çalışma grupları raporu sınıfı sonuçlara göre üç gruba ayırır. Geçme sınırının altında kalanlar destek grubunda, geçen ama yüzde seksen beşin altında kalanlar pekiştirme grubunda, en başarılılar zenginleştirme grubundadır. Her grup için odaklanılacak kazanımlar ve önerilen çalışmalar hazırdır."
+  },
+  {
+   "id": "b9",
+   "tur": "bolum",
+   "bolum": 9,
+   "metin": "Dokuzuncu bölüm: Sınıf ve okul analizi. Şubeleri karşılaştıracak ve okulun genel tablosunu çıkaracağız."
+  },
+  {
+   "id": "sube_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "Şube karşılaştırması",
+   "adimlar": [
+    "Ana sayfada Şube karşılaştırması",
+    "Karşılaştırılacak sınavları seçin",
+    "Öne çıkanlar ve farklar"
+   ],
+   "ekran": "k_sinif_analiz",
+   "hedef": 0,
+   "metin": "Aynı sınavı birden çok şubede yaptıysanız, ana sayfadaki Şube karşılaştırması şubeleri yan yana koyar. En başarılı şubeyi, genel ortalamayı, geçme oranlarını ve şubeler arasındaki farkı kartlarda görürsünüz."
+  },
+  {
+   "id": "sube_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Şube karşılaştırma raporu",
+   "pdf": "sube_karsilastirmasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Şube karşılaştırması",
+     "h": 0.2,
+     "not": "Özet tablo ve grafik"
+    },
+    {
+     "bul": "Kazanım başarısı",
+     "h": 0.1,
+     "not": "Şube şube kazanım başarısı"
+    },
+    {
+     "bul": "Soru bazında doğru oranı",
+     "h": 0.08,
+     "not": "Soru soru doğru oranı"
+    }
+   ],
+   "metin": "Raporda her şubenin ortalaması, medyanı ve geçme oranı bir özet tabloda, grafiklerle birlikte yer alır. Ardından kazanım başarısı şube şube, her soru için doğru oranı şube şube karşılaştırılır. Sonunda tüm şubeleri kapsayan genel sıralama vardır."
+  },
+  {
+   "id": "genel_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "Okulun genel analizi",
+   "adimlar": [
+    "Ana sayfada Genel analiz",
+    "Dönem ve sınıf seçin",
+    "Sağ üstten PDF raporu"
+   ],
+   "ekran": "k_genel_istatistik",
+   "hedef": 0,
+   "metin": "Genel analiz ekranı tüm sınıflarınızı ve sınava giren tüm öğrencileri bir arada gösterir. Üstten dönemi, örneğin son otuz günü ya da tüm zamanları, ve sınıfları seçerek daraltın. Sağ üstteki düğmeyle bu analizi PDF rapor olarak alırsınız."
+  },
+  {
+   "id": "genel_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Genel istatistik raporu",
+   "pdf": "genel_analiz",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Genel başarı",
+     "h": 0.12,
+     "not": "Genel başarı, katılım, geçme oranı"
+    },
+    {
+     "bul": "Puan dağılımı",
+     "h": 0.12,
+     "not": "Puan dağılımı"
+    },
+    {
+     "bul": "Sınıf sıralaması",
+     "h": 0.12,
+     "not": "Sınıf sıralaması ve başarı düzeyleri"
+    },
+    {
+     "bul": "En başarılı öğrenciler",
+     "h": 0.1,
+     "not": "En başarılı öğrenciler"
+    }
+   ],
+   "metin": "Genel istatistik raporu okul idaresi için hazırlanmıştır. Genel başarı, sınav ve öğrenci sayısı, katılım ve geçme oranı en üstte yer alır. Ardından puan dağılımı, sınıf sıralaması, başarı düzeyleri ve en başarılı öğrenciler gelir. Sonraki sayfalarda en çok gelişen öğrenciler ve kazanım başarısı var."
+  },
+  {
+   "id": "eokul",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "e-Okul not giriş listesi ve Excel",
+   "pdf": "eokul_listesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Sıra Okul No",
+     "h": 0.45,
+     "not": "Okul numarasına göre sıralı puanlar"
+    }
+   ],
+   "metin": "e-Okul listesi puanları okul numarasına göre sıralar ve tam sayıya yuvarlar; e-Okul'a not girerken satır satır bakmanız yeterlidir. Excel düğmesi ise bütün sonuçları soru ve kazanım ayrıntılarıyla bir Excel dosyasına aktarır."
+  },
+  {
+   "id": "b10",
+   "tur": "bolum",
+   "bolum": 10,
+   "metin": "Onuncu bölüm: Dönem ve yıl sonu. Dönem boyunca yaptığınız sınavları tek raporda birleştireceğiz."
+  },
+  {
+   "id": "donem_ekran",
+   "tur": "ekran",
+   "bolum": 10,
+   "baslik": "Dönem sonu raporu",
+   "adimlar": [
+    "Ana sayfada Dönem sonu raporu",
+    "Sınıfı ve dönemi seçin",
+    "Sınavları işaretleyin, ağırlık verin (1×, 2×, 3×)"
+   ],
+   "ekran": "k_donem",
+   "hedef": 1,
+   "metin": "Ana sayfadaki Dönem sonu raporu'nu açın, sınıfı ve dönemi seçin. Dönem notuna katılacak sınavları işaretleyin; önemli bir sınava iki ya da üç kat ağırlık verebilirsiniz. Netice ağırlıklı dönem notunu her öğrenci için kendisi hesaplar."
+  },
+  {
+   "id": "donem_pdf",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Dönem sonu not çizelgesi",
+   "pdf": "donem_sonu_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Dönem sonu not çizelgesi",
+     "h": 0.06,
+     "not": "Öğrenci, sınav sayısı, sınıf ortalaması"
+    },
+    {
+     "bul": "Sınav Tarih Ağırlık",
+     "h": 0.05,
+     "not": "Sınavlar ve ağırlıkları"
+    },
+    {
+     "kutu": [
+      0.05,
+      0.4,
+      0.95,
+      0.8
+     ],
+     "not": "Her öğrencinin dönem notu"
+    }
+   ],
+   "metin": "Dönem sonu not çizelgesinde önce dönemin özeti, ardından dahil edilen sınavlar ve ağırlıkları yer alır. Tabloda her öğrencinin her sınavdaki puanı ve ağırlıklı dönem notu yan yana görünür."
+  },
+  {
+   "id": "donem_karne",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Dönem kazanım karnesi",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.06,
+     "not": "Dönem ortalaması"
+    },
+    {
+     "bul": "Sınavlar",
+     "h": 0.08,
+     "not": "Sınavlar ve sınıfa göre fark"
+    },
+    {
+     "bul": "Kazanımlar",
+     "h": 0.14,
+     "not": "Kazanımlar, güçlü yönler, öneriler"
+    }
+   ],
+   "metin": "Dönem kazanım karnesi her öğrenci için ayrı bir sayfadır. Dönem ortalaması, girdiği sınavlar ve sınıf ortalamasından farkı, gelişim grafiği ve her kazanımdaki başarısı sınıfla karşılaştırılarak yazılır. En altta güçlü yönleri ve çalışması önerilen konular var."
+  },
+  {
+   "id": "kazanim_takip",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Kazanım takip çizelgesi",
+   "pdf": "kazanim_takibi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Kazanım takip çizelgesi",
+     "h": 0.08,
+     "not": "Kazanılan, kısmen, kazanılmayan"
+    },
+    {
+     "bul": "Dönem Eğilim",
+     "h": 0.08,
+     "not": "Her kazanımın sınav sınav eğilimi"
+    }
+   ],
+   "metin": "Kazanım takip çizelgesi her kazanımın dönem içindeki seyrini izler. Kaç öğrencinin kazanımı edindiğini, kısmen edindiğini ya da edinemediğini, sınavdan sınava yükselip düştüğünü okla gösterir. İkinci sayfada öğrenci öğrenci kazanım tablosu vardır."
+  },
+  {
+   "id": "devir",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Öğrenci devir dosyası",
+   "pdf": "devir_dosyasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.09,
+     "not": "Yıl ortalaması ve gelişim"
+    },
+    {
+     "bul": "Kazanımlar",
+     "h": 0.08,
+     "not": "Öğrenilen kazanımlar"
+    },
+    {
+     "bul": "Güçlü olduğu konular",
+     "h": 0.1,
+     "not": "Yeni öğretmen için not"
+    }
+   ],
+   "metin": "Yıl sonunda ya da öğrenci başka bir sınıfa geçtiğinde devir dosyası işinize yarar. Yıl ortalaması, ilk sınavdan son sınava gelişimi, öğrendiği ve henüz öğrenemediği kazanımlar, güçlü olduğu konular ve yeni öğretmen için bir not tek sayfada toplanır."
+  },
+  {
+   "id": "b11",
+   "tur": "bolum",
+   "bolum": 11,
+   "metin": "On birinci bölüm: İlkokul için çocuk dostu tasarım. Küçük öğrenciler için renkli kitapçıklar ve karneler."
+  },
+  {
+   "id": "cocuk_sablon",
+   "tur": "ekran",
+   "bolum": 11,
+   "baslik": "Çocuk / İlkokul şablonu",
+   "adimlar": [
+    "Kitapçık sihirbazında Görünüm adımı",
+    "Çocuk / İlkokul şablonunu seçin",
+    "Renk temasını seçin: Gökkuşağı, Orman, Deniz, Uzay"
+   ],
+   "ekran": "k_cocuk",
+   "hedef": 0,
+   "metin": "Kitapçık sihirbazının Görünüm adımında Çocuk ve İlkokul şablonunu seçin. İri yazı, renkli soru numaraları ve çocuklara uygun yönergeler gelir. Gökkuşağı, Orman, Deniz ya da Uzay renk temalarından birini seçebilirsiniz. Otuz soruya kadar cevaplar ilk sayfanın köşesindeki küçük kutuya işaretlenir; ayrı optik form gerekmez."
+  },
+  {
+   "id": "cevap_kartlari",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "İsimli cevap kartları",
+   "pdf": "isimli_cevap_kartlari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "Her çocuğa adıyla bir kart"
+    }
+   ],
+   "metin": "İsterseniz her çocuğun adının yazılı olduğu renkli cevap kartlarını basabilirsiniz. Çocuk doğru cevabın dairesini boyar, siz kartı telefonla okutursunuz."
+  },
+  {
+   "id": "cocuk_sinif",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Sınıfımızın karnesi",
+   "pdf": "cocuk_sinif_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.2
+     ],
+     "not": "Sınıfın özeti"
+    },
+    {
+     "bul": "Soru soru sınıfımız",
+     "h": 0.16,
+     "not": "Soru soru sınıfımız"
+    },
+    {
+     "bul": "Konularımız",
+     "h": 0.12,
+     "not": "Konularımız ve gelişimimiz"
+    }
+   ],
+   "metin": "Çocuk sınavlarında sınıf raporu da sade ve renklidir. Sınava giren öğrenci sayısı, sınıf ortalaması ve geçen öğrenciler en üstte, ardından soru soru sınıfın başarısı, en kolay bulunan ve tekrar edilmesi gereken sorular, konular ve sınıfın gelişimi yer alır."
+  },
+  {
+   "id": "cocuk_karne",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Çocuk karnesi",
+   "pdf": "cocuk_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.22
+     ],
+     "not": "Puan, yıldızlar ve teşvik cümlesi"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.36,
+      0.97,
+      0.57
+     ],
+     "not": "Sınıfımızla birlikte ve konularım"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.57,
+      0.97,
+      0.82
+     ],
+     "not": "Gelişim yolculuğum"
+    }
+   ],
+   "metin": "Çocuk karnesinde puan, yıldızlar ve çocuğa uygun bir teşvik cümlesi yer alır. Çocuk kendi puanını sınıf ortalamasıyla karşılaştırır, konularını ve son sınavlardaki gelişim yolculuğunu görür. En altta öğretmen notu ve veli imzası için yer vardır."
+  },
+  {
+   "id": "tebrik",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Başarı belgesi",
+   "pdf": "tebrik_belgesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.15,
+      0.25,
+      0.85,
+      0.7
+     ],
+     "not": "Adına özel başarı belgesi"
+    }
+   ],
+   "metin": "Başarılı öğrenciler için adına özel, renkli bir başarı belgesi de tek dokunuşla hazırlanır. Çocukların en sevdiği rapor genellikle budur."
+  },
+  {
+   "id": "b12",
+   "tur": "bolum",
+   "bolum": 12,
+   "metin": "On ikinci bölüm: Bilgisayar programı ve verileriniz."
+  },
+  {
+   "id": "masaustu",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Windows ve Mac programı",
+   "adimlar": [
+    "Solda gruplu menü",
+    "Panoda kısayollar ve son sınavlar",
+    "Telefondaki her özellik bilgisayarda da var"
+   ],
+   "ekran": "ana_sayfa",
+   "metin": "Netice'nin Windows ve Mac programı telefondaki her özelliği büyük ekrana taşır. Soldaki menü işleri gruplar, ana panoda kısayollar ve son sınavlar durur. Raporları incelemek, soru bankasıyla çalışmak ve kitapçık hazırlamak bilgisayarda daha rahattır."
+  },
+  {
+   "id": "masaustu_kitapcik",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Bilgisayarda kitapçık ve kütüphane",
+   "adimlar": [
+    "İki bölmeli geniş görünüm",
+    "Önizleme yanında",
+    "Taranmış PDF'leri toplu okuma"
+   ],
+   "ekran": "kitapcik",
+   "metin": "Bilgisayarda kitapçık hazırlarken soruları solda seçer, sağda anında önizlersiniz. Tarayıcıdan çıkan PDF'leri de bilgisayarda toplu okutabilirsiniz."
+  },
+  {
+   "id": "yedek",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Yedekleyin, geri yükleyin",
+   "adimlar": [
+    "Her gün kendiliğinden yerel yedek",
+    "Yedekle / Geri yükle",
+    "İsterseniz Google Drive yedeği"
+   ],
+   "ekran": "k_yedek",
+   "hedef": null,
+   "metin": "Verileriniz yalnızca kendi cihazınızda durur; internete gönderilmez. Netice her gün kendiliğinden bir yedek alır. Ayarlar'daki Yedekle ile dosya olarak saklayabilir, Geri yükle ile başka bir cihaza taşıyabilirsiniz. İsterseniz Google Drive'a da yedekleyebilirsiniz."
+  },
+  {
+   "id": "sil",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Sınavları seçip silin",
+   "adimlar": [
+    "Son sınavlar'da Seç ve sil",
+    "Sınavlara dokunun ya da Tümünü seç",
+    "Yanlışlıkla mı? 6 saniye içinde Geri al"
+   ],
+   "ekran": "k_secildi",
+   "hedef": 0,
+   "metin": "Eski sınavları temizlemek için ana sayfadaki Son sınavlar bölümünde Seç ve sil'e dokunun, silmek istediklerinizi seçin ve çöp kutusuna basın. Öğrencileriniz ve sınıflarınız silinmez. Yanlışlıkla silerseniz altta beliren Geri al düğmesine altı saniye içinde dokunun."
+  },
+  {
+   "id": "yardim",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Takıldığınızda: Yardım",
+   "adimlar": [
+    "Kullanma kılavuzu ve sık sorulanlar",
+    "Bölüm bölüm video rehberler",
+    "Kılavuzu PDF olarak indirin"
+   ],
+   "ekran": "13_yardim",
+   "hedef": 0,
+   "metin": "Takıldığınız bir yer olursa alttaki menüden Yardım'ı açın. Adım adım kullanma kılavuzu, aranabilir sık sorulan sorular, bölüm bölüm video rehberler ve yazdırılabilir PDF kılavuz orada. Örnek raporlar bölümünde de bu eğitimde gördüğünüz tüm raporların örneklerine bakabilirsiniz."
+  },
+  {
+   "id": "b13",
+   "tur": "bolum",
+   "bolum": 13,
+   "metin": "Son bölüm: Netice Pro."
+  },
+  {
+   "id": "pro",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "Ücretsiz ve Pro",
+   "adimlar": [
+    "Okutma, sonuçlar ve Excel her zaman ücretsiz",
+    "Pro: tüm raporlar, karneler, A–H kitapçık, Drive yedeği",
+    "Pro + Yapay Zekâ: daha çok soru hakkı"
+   ],
+   "ekran": "k_pro",
+   "hedef": 0,
+   "metin": "Kâğıt okutmak, sonuçları görmek ve Excel'e aktarmak her zaman ücretsizdir. Netice Pro ile bütün raporlar, karneler, A'dan H'ye kitapçıklar, Google Drive yedeği ve her ay yapay zekâ soru hakkı açılır. Yeni kurulumda Pro'yu bir süre ücretsiz deneyebilirsiniz. Planları ve güncel fiyatları Profil'deki Netice Pro ekranında görürsünüz."
+  },
+  {
+   "id": "okul_paketi",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "Okul ve zümre paketi",
+   "adimlar": [
+    "5 ve daha fazla öğretmene indirim",
+    "Okulunuza teklif isteyin",
+    "Kurum koduyla herkes Pro"
+   ],
+   "ekran": "k_okul",
+   "hedef": 1,
+   "metin": "Aynı okuldan beş ve daha fazla öğretmen birlikte alırsa her öğretmene Pro indirimli olur. Okul ve zümre paketi ekranında okul bilgilerinizi ve öğretmen sayısını girip teklif isteyin. Onaylanınca okulunuza bir kurum kodu verilir ve her öğretmen bu kodu kendi uygulamasına girer."
+  },
+  {
+   "id": "kapanis",
+   "tur": "kapanis",
+   "baslik": "Kâğıttan sonuca, saniyeler içinde.",
+   "faydalar": [
+    "Hazırla",
+    "Okut",
+    "Analiz et",
+    "Raporla"
+   ],
+   "adres": "www.neticeoptik.com",
+   "eposta": "info@neticeoptik.com",
+   "magazalar": "Google Play · App Store · Microsoft Store · Mac App Store",
+   "metin": "Tebrikler, Netice Akademi'yi tamamladınız. Artık sınavınızı hazırlayabilir, kâğıtları saniyeler içinde okutabilir, analizleri yorumlayabilir ve her rapor türünü paylaşabilirsiniz. Sorularınız için info@neticeoptik.com adresine yazabilir, www.neticeoptik.com adresini ziyaret edebilirsiniz. İyi sınavlar!"
+  }
+ ],
+ "album_baslik": "Rapor albümü",
+ "album_alt": "Netice'nin örnek verilerle hazırladığı tüm raporların tam çıktıları",
+ "album": [
+  [
+   "optik_form",
+   "Optik form (isimli)"
+  ],
+  [
+   "kisa_quiz_formu",
+   "Kısa quiz formu"
+  ],
+  [
+   "cevap_anahtari",
+   "Cevap anahtarı"
+  ],
+  [
+   "soru_kitapcigi",
+   "Soru kitapçığı"
+  ],
+  [
+   "sinav_raporu",
+   "Sınav analiz raporu"
+  ],
+  [
+   "ogrenci_karnesi",
+   "Öğrenci karnesi"
+  ],
+  [
+   "degerlendirme_kagidi",
+   "Öğrenci değerlendirme kâğıdı"
+  ],
+  [
+   "sonuc_etiketleri",
+   "Sonuç etiketleri"
+  ],
+  [
+   "calisma_gruplari",
+   "Çalışma grupları"
+  ],
+  [
+   "sube_karsilastirmasi",
+   "Şube karşılaştırması"
+  ],
+  [
+   "genel_analiz",
+   "Genel analiz"
+  ],
+  [
+   "eokul_listesi",
+   "e-Okul listesi"
+  ],
+  [
+   "donem_sonu_raporu",
+   "Dönem sonu raporu"
+  ],
+  [
+   "donem_karnesi",
+   "Dönem karnesi"
+  ],
+  [
+   "kazanim_takibi",
+   "Kazanım takibi"
+  ],
+  [
+   "devir_dosyasi",
+   "Öğrenci devir dosyası"
+  ],
+  [
+   "isimli_cevap_kartlari",
+   "İsimli cevap kartları"
+  ],
+  [
+   "cocuk_sinif_raporu",
+   "Çocuk dostu sınıf raporu"
+  ],
+  [
+   "cocuk_karnesi",
+   "Çocuk dostu karne"
+  ],
+  [
+   "tebrik_belgesi",
+   "Başarı belgesi"
+  ]
+ ],
+ "sunum": {
+  "anlatim": "Anlatım",
+  "icindekiler": "İçindekiler",
+  "sayfa": "sayfa",
+  "rapor_sayfa": "Rapor albümü, sayfa"
+ }
+}
