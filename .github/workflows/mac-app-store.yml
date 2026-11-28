@@ -1,0 +1,134 @@
+name: Mac App Store
+
+# İmzalı Mac uygulamasını (.pkg) GitHub'ın Mac bilgisayarında derler ve
+# App Store Connect'e yükler. Mac bilgisayar gerekmez. iPhone iş akışıyla
+# aynı App Store Connect API anahtarını kullanır; sertifikalar ve profil her
+# çalışmada geçici oluşturulur ve sonunda silinir (tool/mac_imza.py).
+# Gerekli secret'lar: ASC_KEY_ID, ASC_ISSUER_ID, ASC_PRIVATE_KEY, APPLE_TEAM_ID.
+
+on:
+  # Bu iş akışı ana dala (main) geçene kadar elle başlatma düğmesi görünmez;
+  # o zamana kadar bu dala gönderim derleyip yükler.
+  push:
+    branches: [claude/project-thread-44lvkt]
+    paths: ['.github/workflows/mac-app-store.yml', 'tool/mac_imza.py', 'macos/**', 'lib/**', 'pubspec.yaml']
+  workflow_dispatch:
+    inputs:
+      yukle:
+        description: 'App Store Connect için yükle'
+        type: boolean
+        default: true
+      satis_kapali:
+        description: 'Satın alma bölümlerini gizle (App Store ücretli anlaşması onaylanana kadar)'
+        type: boolean
+        default: true
+
+jobs:
+  pkg:
+    name: Mac uygulaması (Mac App Store)
+    runs-on: macos-latest
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Açılış melodisi
+        run: |
+          f=$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['acilis'])")
+          curl -sSfL --retry 3 -o assets/sounds/acilis.mp3 "https://d8j0ntlcm91z4.cloudfront.net/user_3HBbhHFwxHnCS5yFDPNhwCMiEXw/$f" || echo 'melodi indirilemedi'
+      - name: API anahtarı
+        run: |
+          mkdir -p ~/.appstoreconnect/private_keys
+          KID=$(printf '%s' "$ASC_KEY_ID" | tr -d '[:space:]'); ISS=$(printf '%s' "$ASC_ISSUER_ID" | tr -d '[:space:]')
+          KEY=~/.appstoreconnect/private_keys/AuthKey_$KID.p8
+          printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$KEY"
+          echo "::add-mask::$KID"; echo "::add-mask::$ISS"
+          echo "ASC_KEY_PATH=$KEY" >> "$GITHUB_ENV"
+          echo "ASC_KID=$KID" >> "$GITHUB_ENV"; echo "ASC_ISS=$ISS" >> "$GITHUB_ENV"
+          pip3 install --quiet --break-system-packages pyjwt cryptography 2>/dev/null || pip3 install --quiet pyjwt cryptography
+      - name: App Store kaydını denetle
+        run: |
+          echo "## Mac App Store" >> "$GITHUB_STEP_SUMMARY"
+          MAC_VERSION=$(grep '^version:' pubspec.yaml | sed 's/version: *//;s/+.*//') python3 tool/mac_imza.py kontrol
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - name: Flutter derlemesi
+        run: |
+          flutter pub get
+          flutter build macos --release --build-number=${{ github.run_number }} \
+            --dart-define=MAC_APP_STORE=true \
+            --dart-define=SATIS_KAPALI=${{ (github.event_name == 'push' || inputs.satis_kapali) && 'true' || 'false' }} \
+            --dart-define=GOOGLE_DESKTOP_CLIENT_ID=${{ secrets.GOOGLE_DESKTOP_CLIENT_ID }} \
+            --dart-define=GOOGLE_DESKTOP_CLIENT_SECRET=${{ secrets.GOOGLE_DESKTOP_CLIENT_SECRET }}
+      - name: Sertifikalar ve profil (App Store Connect API)
+        run: |
+          python3 tool/mac_imza.py hazirla
+          D=build/imza-mac
+          KC=$RUNNER_TEMP/imza.keychain-db; KCP=$(openssl rand -hex 12)
+          security create-keychain -p "$KCP" "$KC"
+          security set-keychain-settings -lut 21600 "$KC"
+          security unlock-keychain -p "$KCP" "$KC"
+          for c in uygulama kurulum; do
+            P12P=$(openssl rand -hex 12)
+            openssl x509 -inform DER -in $D/$c.cer -out $D/$c.pem
+            openssl pkcs12 -export -legacy -inkey $D/imza.key -in $D/$c.pem -out $D/$c.p12 -passout pass:$P12P 2>/dev/null \
+              || openssl pkcs12 -export -inkey $D/imza.key -in $D/$c.pem -out $D/$c.p12 -passout pass:$P12P
+            security import $D/$c.p12 -k "$KC" -P "$P12P" -T /usr/bin/codesign -T /usr/bin/security -T /usr/bin/productbuild
+          done
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KCP" "$KC" >/dev/null
+          security list-keychains -d user -s "$KC" $(security list-keychains -d user | tr -d '"')
+          for dir in ~/Library/MobileDevice/Provisioning\ Profiles ~/Library/Developer/Xcode/UserData/Provisioning\ Profiles; do
+            mkdir -p "$dir"; cp $D/netice.provisionprofile "$dir/$PROFILE_UUID.provisionprofile"
+          done
+          security find-identity -v "$KC"
+          INST=$(security find-identity -v "$KC" | grep -o '"[^"]*Installer[^"]*"' | head -1 | tr -d '"')
+          echo "Kurulum sertifikası: $INST"
+          echo "INSTALLER_IDENTITY=$INST" >> "$GITHUB_ENV"
+          python3 tool/mac_imza.py runner
+      - name: Arşiv (imzalı)
+        run: |
+          set -o pipefail
+          xcodebuild -workspace macos/Runner.xcworkspace -scheme Runner -configuration Release \
+            -destination 'generic/platform=macOS' -archivePath build/Netice.xcarchive \
+            archive 2>&1 | tail -60
+          test -d build/Netice.xcarchive
+          codesign -dv --entitlements - build/Netice.xcarchive/Products/Applications/Netice.app 2>&1 | head -40
+      - name: Kurulum paketi (.pkg)
+        run: |
+          cat > build/ExportOptions.plist <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>teamID</key><string>${APPLE_TEAM_ID}</string>
+            <key>signingStyle</key><string>manual</string>
+            <key>signingCertificate</key><string>Apple Distribution</string>
+            <key>installerSigningCertificate</key><string>${INSTALLER_IDENTITY}</string>
+            <key>provisioningProfiles</key><dict><key>com.netice.netice</key><string>${PROFILE_NAME}</string></dict>
+            <key>destination</key><string>export</string>
+          </dict></plist>
+          PLIST
+          set -o pipefail
+          xcodebuild -exportArchive -archivePath build/Netice.xcarchive \
+            -exportOptionsPlist build/ExportOptions.plist -exportPath build/pkg 2>&1 | tail -30
+          ls -la build/pkg
+          test -n "$(ls build/pkg/*.pkg)"
+      - uses: actions/upload-artifact@v5
+        with:
+          name: Netice-MacAppStore-PKG
+          path: build/pkg/*.pkg
+          compression-level: 0
+      - name: App Store Connect'e yükle
+        if: github.event_name == 'push' || inputs.yukle
+        run: |
+          xcrun altool --upload-app --type macos -f build/pkg/*.pkg \
+            --apiKey "$ASC_KID" --apiIssuer "$ASC_ISS"
+          echo "- Derleme ${{ github.run_number }} App Store Connect'e yüklendi (işlenmesi 10–30 dk)." >> "$GITHUB_STEP_SUMMARY"
+      - name: Geçici sertifika ve profili sil
+        if: always()
+        run: python3 tool/mac_imza.py temizle
