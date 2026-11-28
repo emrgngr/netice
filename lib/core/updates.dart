@@ -92,7 +92,8 @@ class UpdateService extends ChangeNotifier {
   /// Güncellemenin yapılacağı yer: mağaza sayfası, bilgisayarda indirme sayfası.
   static String get updateUrl => switch (currentPlatform) {
         'android' => playStoreUrl,
-        'ios' => appStoreUrl.isNotEmpty ? appStoreUrl : 'https://apps.apple.com/app/id6838423827',
+        'ios' => appStoreLink,
+        'macos' when macAppStore => appStoreLink,
         _ => '$websiteUrl/indir.html',
       };
 

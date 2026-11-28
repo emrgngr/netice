@@ -17,6 +17,9 @@ const playStoreUrl = 'https://play.google.com/store/apps/details?id=$androidPack
 /// App Store kaydı (iPhone, iPad ve Mac aynı kayıt). Yayına girince
 /// [appStoreLive] true yapılır; o zamana kadar rozet "Yakında" görünür.
 const appStoreLive = false;
+/// Mac App Store derlemesi (`--dart-define=MAC_APP_STORE=true`). Bu derlemede
+/// güncelleme App Store'dan gelir; siteden kurulum dosyası indirmeye yönlendirilmez.
+const macAppStore = bool.fromEnvironment('MAC_APP_STORE');
 String get appStoreLink => appStoreUrl.isNotEmpty ? appStoreUrl : 'https://apps.apple.com/app/id6838423827';
 
 /// Microsoft Store sayfası (ör. https://apps.microsoft.com/detail/9N…).

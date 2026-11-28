@@ -80,7 +80,7 @@ class UpdateBanner extends StatelessWidget {
           final u = UpdateService.instance;
           final store = StoreScope.of(context);
           if (!u.updateAvailable || store.dismissedUpdate == u.latest) return const SizedBox.shrink();
-          final desktop = currentPlatform == 'windows' || currentPlatform == 'macos';
+          final desktop = currentPlatform == 'windows' || (currentPlatform == 'macos' && !macAppStore);
           return Padding(
             padding: padding,
             child: Card(
