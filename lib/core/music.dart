@@ -72,7 +72,6 @@ class MusicService extends ChangeNotifier {
   static const baseUrl = 'https://github.com/emrgngr/netice/releases/download/muzik-arsivi';
 
   /// Testlerde çalar ve ağ kullanılmaz.
-  @visibleForTesting
   static bool testMode = false;
 
   List<MusicTrack> tracks = const [];
@@ -179,7 +178,6 @@ class MusicService extends ChangeNotifier {
   }
 
   /// Testler ve önizleme görselleri için hazır liste.
-  @visibleForTesting
   void debugSetTracks(List<MusicTrack> list, {int? playingIndex, bool isPlaying = false}) {
     tracks = list;
     index = playingIndex;
