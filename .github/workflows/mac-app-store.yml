@@ -18,6 +18,10 @@ on:
         description: 'App Store Connect için yükle'
         type: boolean
         default: true
+      geri_cek:
+        description: 'İncelemedeki eski Mac sürümünü geri çekip yenisini hazırla'
+        type: boolean
+        default: false
       satis_kapali:
         description: 'Satın alma bölümlerini gizle (App Store ücretli anlaşması onaylanana kadar)'
         type: boolean
@@ -139,6 +143,7 @@ jobs:
             export WHATS_NEW_TR=$(sed -n '/<tr-TR>/,/<\/tr-TR>/p' tool/surum_notlari.txt | sed '1d;$d')
             export WHATS_NEW_EN=$(sed -n '/<en-US>/,/<\/en-US>/p' tool/surum_notlari.txt | sed '1d;$d')
           fi
+          export GERI_CEK=${{ (inputs.geri_cek || contains(github.event.head_commit.message, '[geri-cek]')) && '1' || '0' }}
           python3 tool/mac_magaza.py ${{ github.run_number }}
       - name: Geçici sertifika ve profili sil
         if: always()

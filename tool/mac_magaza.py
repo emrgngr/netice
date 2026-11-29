@@ -165,6 +165,20 @@ def main(build_no):
     if not mac:
         sys.exit('App Store kaydında macOS sürümü yok.')
     editable = ('PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED', 'INVALID_BINARY')
+    want = os.environ.get('MAC_VERSION', '').strip()
+    if os.environ.get('GERI_CEK') == '1' and not any(v['attributes'].get('appStoreState') in editable for v in mac):
+        # Kullanıcının isteğiyle incelemedeki eski Mac sürümünü geri çek (yalnız macOS gönderimi).
+        subs = call('GET', f'/reviewSubmissions?filter[app]={aid}&filter[platform]=MAC_OS'
+                           f'&filter[state]=WAITING_FOR_REVIEW,IN_REVIEW,READY_FOR_REVIEW&limit=5')['data']
+        for s in subs:
+            r = call('PATCH', f'/reviewSubmissions/{s["id"]}', {'data': {'type': 'reviewSubmissions', 'id': s['id'],
+                     'attributes': {'canceled': True}}}, fatal=False)
+            summary(f'- İncelemedeki Mac gönderimi geri çekildi.' if r is not None else '- Mac gönderimi geri çekilemedi.')
+        for _ in range(20):
+            mac = versions(aid, 'MAC_OS')
+            if any(v['attributes'].get('appStoreState') in editable for v in mac):
+                break
+            time.sleep(15)
     mac = next((v for v in mac if v['attributes'].get('appStoreState') in editable), mac[0])
     vid = mac['id']
     state = mac['attributes'].get('appStoreState')
