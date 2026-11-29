@@ -16,6 +16,7 @@ import 'annotated_sheet.dart';
 import 'pro_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'zoom_view.dart';
 import '../l10n/l10n.dart';
 
 /// İşaretli kâğıt görüntüsü var mı?
@@ -85,8 +86,7 @@ class _SheetImageScreenState extends State<SheetImageScreen> {
           if (!snap.hasData) return const Center(child: CircularProgressIndicator());
           return Column(children: [
             Expanded(
-              child: InteractiveViewer(
-                maxScale: 5,
+              child: ZoomableImageView(
                 child: Center(
                   child: Padding(
                     padding: const EdgeInsets.all(12),
@@ -121,7 +121,7 @@ class _SheetImageScreenState extends State<SheetImageScreen> {
                     _legend(NColors.amber, tr('Boş bırakılan'), true),
                   ]),
                   const SizedBox(height: 6),
-                  Text(tr('İki parmakla yakınlaştırabilirsiniz.'), style: TextStyle(color: muted, fontSize: 12)),
+                  Text(tr('İki parmakla veya köşedeki + / − düğmeleriyle yakınlaştırabilirsiniz.'), style: TextStyle(color: muted, fontSize: 12)),
                 ]),
               ),
             ),
