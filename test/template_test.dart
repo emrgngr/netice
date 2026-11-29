@@ -114,6 +114,15 @@ void main() {
     expect(t2.questionCount, 40);
   });
 
+  test('yan taranıp dikey sayfaya sığdırılmış tarama (dosyadan) okunur', () {
+    for (final angle in [90, 270]) {
+      final side = img.copyRotate(page, angle: angle);
+      final squeezed = img.copyResize(side, width: side.height, height: side.width);
+      final spec = ReadSpec(questions: 40, choices: 5, template: template);
+      expectRead(readSheet(GrayImage.fromImage(squeezed), spec, fromFile: true), 'sıkıştırılmış $angle°');
+    }
+  });
+
   test('ters çekilmiş fotoğraf', () {
     final im = photo(page, [Pt(1300, 1850), Pt(200, 1800), Pt(160, 150), Pt(1340, 200)]);
     expectRead(reader().read(GrayImage.fromImage(im)), 'ters');

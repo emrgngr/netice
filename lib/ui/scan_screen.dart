@@ -571,7 +571,7 @@ class _Job {
 }
 
 (OmrResult, Uint8List?) _readJob(_Job j) {
-  final r = readSheet(j.image, j.spec);
+  final r = readSheet(j.image, j.spec, fromFile: true);
   Uint8List? jpeg;
   try {
     jpeg = sheetJpeg(j.image, r, j.spec);
