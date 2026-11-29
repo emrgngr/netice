@@ -1327,8 +1327,9 @@ class AppStore extends ChangeNotifier {
   (Student?, bool) studentByNationalId(String className, String read) {
     final list = studentsOf(className).where((s) => s.nationalId.isNotEmpty).toList();
     if (list.isEmpty) return (null, false);
+    String id(Student s) => IdFields.normalizeId(s.nationalId);
     if (!read.contains('?')) {
-      final hit = list.where((s) => s.nationalId == read).toList();
+      final hit = list.where((s) => id(s) == read).toList();
       return (hit.length == 1 ? hit.first : null, true);
     }
     final known = read.split('').where((c) => c != '?').length;
@@ -1341,7 +1342,7 @@ class AppStore extends ChangeNotifier {
       return true;
     }
 
-    final hit = list.where((s) => fits(s.nationalId)).toList();
+    final hit = list.where((s) => fits(id(s))).toList();
     return (hit.length == 1 ? hit.first : null, false);
   }
 

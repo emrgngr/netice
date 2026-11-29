@@ -282,8 +282,8 @@ class OmrReader {
       const r = FormLayout.idBubbleR;
       final ids = layout.ids;
       // Bir sütunda tek işaret: değeri; hiç işaret yoksa ''; belirsizse '?'.
-      String column(List<String> values, Pt Function(int row) at) {
-        final fills = [for (var i = 0; i < values.length; i++) fillAt(at(i), r)];
+      String column(List<String> values, Pt Function(int row) at, {double radius = r}) {
+        final fills = [for (var i = 0; i < values.length; i++) fillAt(at(i), radius)];
         final v = pickOne(fills, thresholds);
         return v == null ? '?' : (v < 0 ? '' : values[v]);
       }
@@ -316,9 +316,16 @@ class OmrReader {
         }
       }
       if (geo.nationalId != null) {
+        final chars = ids.idChars;
         final read = [
-          for (var d = 0; d < ids.idDigits; d++) column(_digits, (row) => geo.idBubble(d, row))
+          for (var d = 0; d < ids.idDigits; d++) column(chars, (row) => geo.idBubble(d, row), radius: layout.idCharR)
         ];
+        // Pasaport numaraları farklı uzunlukta olur: sondaki boş sütunlar atılır.
+        if (ids.idAlnum) {
+          while (read.isNotEmpty && read.last.isEmpty) {
+            read.removeLast();
+          }
+        }
         if (read.any((c) => c.isNotEmpty)) {
           nationalId = read.map((c) => c.isEmpty ? '?' : c).join();
           fields[tr('Kimlik no')] = nationalId;

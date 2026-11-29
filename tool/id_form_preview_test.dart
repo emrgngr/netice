@@ -31,6 +31,19 @@ void main() {
       File('build/id_form/7_100_soru_ad_soyadli_isimli.pdf').writeAsBytesSync(await buildFormsPdf(exam(100, compact), [st], school: school));
       File('build/id_form/5_polis_akademisi.pdf').writeAsBytesSync(await buildFormsPdf(exam(60, all), const [],
           school: const SchoolInfo(name: 'Polis Akademisi', type: InstitutionType.police, titleSystem: 'tr')));
+      // Yabancı öğrenciler: T.C./yabancı kimlik no, pasaport (harfli) ve ülke biçimleri.
+      const mixed = IdFields(name: true, group: true, idDigits: 11, letters: IdFields.turkishLetters, idKind: IdFields.mixed);
+      File('build/id_form/8_tc_yabanci_kimlik.pdf').writeAsBytesSync(await buildFormsPdf(exam(40, mixed), const [], school: school));
+      const passport = IdFields(group: true, idDigits: 9, idKind: IdFields.passport);
+      File('build/id_form/9_pasaport.pdf').writeAsBytesSync(await buildFormsPdf(exam(60, passport), const [], school: school));
+      const foreign = Student(
+          id: 'f', firstName: 'Omar', lastName: 'Haddad', number: '1077', className: '9-B', nationalId: 'N8812345');
+      File('build/id_form/10_pasaport_isimli.pdf').writeAsBytesSync(await buildFormsPdf(
+          exam(100, passport.copyWith(name: true, letters: IdFields.turkishLetters, compact: true)), [foreign], school: school));
+      for (final c in ['sy', 'ir', 'mx']) {
+        final ids = const IdFields(group: true).withPreset(IdPreset.byCode(c)!);
+        File('build/id_form/11_ulke_$c.pdf').writeAsBytesSync(await buildFormsPdf(exam(40, ids), const [], school: school));
+      }
     });
   });
 }
