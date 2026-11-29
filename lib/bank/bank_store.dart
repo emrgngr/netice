@@ -10,6 +10,7 @@ import 'package:archive/archive.dart';
 import 'package:flutter/foundation.dart';
 import 'package:path_provider/path_provider.dart';
 
+import '../core/json_io.dart';
 import '../core/models.dart';
 import 'bank_models.dart';
 
@@ -75,7 +76,7 @@ class BankStore extends ChangeNotifier {
     final f = _file!;
     if (await f.exists()) {
       try {
-        _apply(jsonDecode(await f.readAsString()) as Map<String, dynamic>);
+        _apply(await decodeJsonOffMain(await f.readAsString()) as Map<String, dynamic>);
       } catch (_) {
         // Bozuk dosyayı kenara al, boş bankayla devam et.
         try {

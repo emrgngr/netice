@@ -19,8 +19,10 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     expect(find.byType(SplashScreen), findsOneWidget);
     expect(find.byType(HomeScreen), findsNothing);
-    await tester.pump(const Duration(seconds: 4));
-    await tester.pump(const Duration(seconds: 1));
+    // Gerçek uygulamadaki gibi kareler sürekli çizilsin.
+    for (var i = 0; i < 60; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(SplashScreen.played, isTrue);
   });
