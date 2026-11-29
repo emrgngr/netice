@@ -282,6 +282,12 @@ class OmrReader {
     );
   }
 
+  /// Bulunan köşelerin bu forma ne kadar uyduğu: basılı daire çemberleri
+  /// beklenen yerde mi? İyi bir okumada belirgin biçimde sıfırın üstündedir;
+  /// köşe sanılan yanlış lekelerde sıfıra yakın ya da eksidir.
+  double fit(GrayImage image, List<Pt> markers) =>
+      _ringScore(image, Homography.fromPoints(FormLayout.markerCenters, markers));
+
   /// Kâğıt yan ya da ters çekildiyse köşe sırasını düzeltir: dört olası
   /// yönün her birinde basılı daire çemberlerinin gerçekten beklenen yerde
   /// olup olmadığına bakılır ve en tutarlı yön seçilir.
