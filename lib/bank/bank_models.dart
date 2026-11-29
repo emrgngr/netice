@@ -259,6 +259,9 @@ class BankQuestion {
   final bool multiSelect;
 
   final bool favorite;
+
+  /// Kullanıcının klasörü (null: klasörsüz).
+  final String? folderId;
   final DateTime created;
   final DateTime updated;
 
@@ -291,6 +294,7 @@ class BankQuestion {
     this.choiceImages = const [],
     this.multiSelect = false,
     this.favorite = false,
+    this.folderId,
     required this.created,
     required this.updated,
   });
@@ -481,6 +485,8 @@ class BankQuestion {
     bool? multiSelect,
     bool? favorite,
     DateTime? updated,
+    String? folderId,
+    bool clearFolder = false,
   }) =>
       BankQuestion(
         id: id,
@@ -510,6 +516,7 @@ class BankQuestion {
         choiceImages: choiceImages ?? this.choiceImages,
         multiSelect: multiSelect ?? this.multiSelect,
         favorite: favorite ?? this.favorite,
+        folderId: clearFolder ? null : (folderId ?? this.folderId),
         created: created,
         updated: updated ?? DateTime.now(),
       );
@@ -542,6 +549,7 @@ class BankQuestion {
         if (hasChoiceImages) 'choiceImages': choiceImages,
         if (multiSelect) 'multiSelect': true,
         if (favorite) 'favorite': true,
+        if (folderId != null) 'folderId': folderId,
         'created': created.toIso8601String(),
         'updated': updated.toIso8601String(),
       };
@@ -574,6 +582,7 @@ class BankQuestion {
         choiceImages: (j['choiceImages'] as List?)?.cast<String?>() ?? const [],
         multiSelect: j['multiSelect'] as bool? ?? false,
         favorite: j['favorite'] as bool? ?? false,
+        folderId: j['folderId'] as String?,
         created: DateTime.tryParse(j['created'] as String? ?? '') ?? DateTime.now(),
         updated: DateTime.tryParse(j['updated'] as String? ?? '') ?? DateTime.now(),
       );
@@ -667,6 +676,13 @@ class BankNote {
   final List<String> tags;
   final String source;
   final bool favorite;
+
+  /// Kullanıcının klasörü (null: klasörsüz).
+  final String? folderId;
+
+  /// Notun nereden geldiği (elle, PDF, Word…); eski notlarda boş, [type]
+  /// kaynaktan tahmin eder.
+  final NoteOrigin? origin;
   final DateTime created;
   final DateTime updated;
 
@@ -683,6 +699,8 @@ class BankNote {
     this.tags = const [],
     this.source = '',
     this.favorite = false,
+    this.folderId,
+    this.origin,
     required this.created,
     required this.updated,
   });
@@ -705,6 +723,9 @@ class BankNote {
     List<String>? tags,
     String? source,
     bool? favorite,
+    String? folderId,
+    bool clearFolder = false,
+    NoteOrigin? origin,
   }) =>
       BankNote(
         id: id,
@@ -719,6 +740,8 @@ class BankNote {
         tags: tags ?? this.tags,
         source: source ?? this.source,
         favorite: favorite ?? this.favorite,
+        folderId: clearFolder ? null : (folderId ?? this.folderId),
+        origin: origin ?? this.origin,
         created: created,
         updated: DateTime.now(),
       );
@@ -736,6 +759,8 @@ class BankNote {
         if (tags.isNotEmpty) 'tags': tags,
         if (source.isNotEmpty) 'source': source,
         if (favorite) 'favorite': true,
+        if (folderId != null) 'folderId': folderId,
+        if (origin != null) 'origin': origin!.name,
         'created': created.toIso8601String(),
         'updated': updated.toIso8601String(),
       };
@@ -753,8 +778,81 @@ class BankNote {
         tags: (j['tags'] as List?)?.cast<String>() ?? const [],
         source: j['source'] as String? ?? '',
         favorite: j['favorite'] as bool? ?? false,
+        folderId: j['folderId'] as String?,
+        origin: NoteOrigin.values.asNameMap()[j['origin']],
         created: DateTime.tryParse(j['created'] as String? ?? '') ?? DateTime.now(),
         updated: DateTime.tryParse(j['updated'] as String? ?? '') ?? DateTime.now(),
+      );
+
+  /// Belge türü: kaydedilmişse o, yoksa kaynak dosyanın uzantısından.
+  NoteOrigin get type {
+    if (origin != null) return origin!;
+    final s = source.toLowerCase().trim();
+    if (s.endsWith('.pdf')) return NoteOrigin.pdf;
+    if (s.endsWith('.docx') || s.endsWith('.doc')) return NoteOrigin.word;
+    if (RegExp(r'\.(xlsx|xls|ods|csv)$').hasMatch(s)) return NoteOrigin.excel;
+    if (imageIds.isNotEmpty) return NoteOrigin.photo;
+    return NoteOrigin.written;
+  }
+}
+
+/// Notun belge türü (Kütüphane'de bölümlere ayırmak için).
+enum NoteOrigin {
+  written,
+  pdf,
+  word,
+  excel,
+  photo;
+
+  String get label => switch (this) {
+        NoteOrigin.written => tr('Elle yazılan'),
+        NoteOrigin.pdf => 'PDF',
+        NoteOrigin.word => 'Word',
+        NoteOrigin.excel => 'Excel',
+        NoteOrigin.photo => tr('Fotoğraf ve görsel'),
+      };
+
+  static NoteOrigin ofFile(String name) {
+    final s = name.toLowerCase();
+    if (s.endsWith('.pdf')) return NoteOrigin.pdf;
+    if (s.endsWith('.docx') || s.endsWith('.doc')) return NoteOrigin.word;
+    if (RegExp(r'\.(xlsx|xls|ods|csv)$').hasMatch(s)) return NoteOrigin.excel;
+    return NoteOrigin.written;
+  }
+}
+
+/// Kütüphanede kullanıcının açtığı klasör. Not klasörleri ile soru
+/// klasörleri ayrıdır.
+enum FolderKind { notes, questions }
+
+class BankFolder {
+  final String id;
+  final String name;
+  final FolderKind kind;
+
+  /// Renk sırası (klasör simgesinin rengi).
+  final int color;
+  final DateTime created;
+
+  const BankFolder({required this.id, required this.name, required this.kind, this.color = 0, required this.created});
+
+  BankFolder copyWith({String? name, int? color}) =>
+      BankFolder(id: id, name: name ?? this.name, kind: kind, color: color ?? this.color, created: created);
+
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'name': name,
+        'kind': kind.name,
+        if (color != 0) 'color': color,
+        'created': created.toIso8601String(),
+      };
+
+  factory BankFolder.fromJson(Map<String, dynamic> j) => BankFolder(
+        id: j['id'] as String,
+        name: j['name'] as String? ?? '',
+        kind: FolderKind.values.asNameMap()[j['kind']] ?? FolderKind.notes,
+        color: j['color'] as int? ?? 0,
+        created: DateTime.tryParse(j['created'] as String? ?? '') ?? DateTime.now(),
       );
 }
 
@@ -1238,9 +1336,16 @@ class BankFilter {
     if (tags.isNotEmpty && !n.tags.any(tags.contains)) return false;
     if (favoritesOnly && !n.favorite) return false;
     final s = query.trim().toLowerCase();
-    if (s.isNotEmpty && !s.split(RegExp(r'\s+')).every(n.searchText.contains)) return false;
+    if (s.isNotEmpty) {
+      // Arama metni not başına bir kez hazırlanır (uzun notlarda her tuşta
+      // yeniden birleştirmek yazmayı yavaşlatıyordu).
+      final text = _noteText[n] ??= n.searchText;
+      if (!s.split(RegExp(r'\s+')).every(text.contains)) return false;
+    }
     return true;
   }
+
+  static final _noteText = Expando<String>();
 }
 
 /// Otomatik soru seçimi isteği.
