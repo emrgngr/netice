@@ -81,8 +81,9 @@ def adaylar(sorgu):
     return (r.get('query') or {}).get('pages') or []
 
 
-def sec(eser):
-    """Uygun adayları puana göre sıralı döndürür (aynı dosya bir kez)."""
+def sec(eser, tani=None):
+    """Uygun adayları puana göre sıralı döndürür (aynı dosya bir kez).
+    [tani] listesi verilirse elenen adaylar ve nedenleri eklenir."""
     goruldu = {}
     for sorgu in eser['sorgular']:
         for p in adaylar(sorgu):
@@ -93,6 +94,8 @@ def sec(eser):
             uygun, lisans = lisans_uygun(meta)
             baslik = p['title']
             s = sure(ii)
+            if tani is not None:
+                tani.append(f"{baslik} | {lisans or '?'} | {int(s)} sn | {ii.get('mime')}")
             if not uygun:
                 continue
             if not str(ii.get('mime', '')).startswith(('audio/ogg', 'audio/mpeg', 'audio/flac', 'audio/x-flac', 'audio/wav',
@@ -174,10 +177,13 @@ def main():
     kullanilan = set()
     for e in ESERLER:
         print('•', e['ad'], '-', e['besteci'])
-        secilenler = [a for a in sec(e) if a[2] not in kullanilan][:e.get('adet', 1)]
+        tani = []
+        secilenler = [a for a in sec(e, tani) if a[2] not in kullanilan][:e.get('adet', 1)]
         kullanilan.update(a[2] for a in secilenler)
         if not secilenler:
             print('  UYGUN KAYIT YOK (yalnız Public domain / CC0 kabul edilir), atlandı')
+            for t in tani[:25]:
+                print('    aday:', t)
             continue
         for sira, s in enumerate(secilenler):
             _, _, baslik, ii, meta, lisans, saniye = s
