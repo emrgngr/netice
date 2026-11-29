@@ -175,7 +175,7 @@ class _StudentsScreenState extends State<StudentsScreen> {
                 ),
               ],
               const SizedBox(height: 10),
-              TextField(controller: nid, keyboardType: TextInputType.number,
+              TextField(controller: nid, textCapitalization: TextCapitalization.characters,
                   decoration: InputDecoration(
                       labelText: tr('{0} (isteğe bağlı)', [idNumberLabel(store.school)]),
                       helperText: tr('Formda kimlik no alanı kodlatılırsa kâğıdı öğrenciyle eşleştirir. Yalnız bu cihazda kalır.'),
@@ -253,7 +253,7 @@ class _StudentsScreenState extends State<StudentsScreen> {
       parentPhone: phone.text.trim(),
       email: mail.text.trim(),
       parentLanguage: lang,
-      nationalId: nid.text.replaceAll(RegExp(r'\D'), ''),
+      nationalId: IdFields.normalizeId(nid.text),
       goal: (() {
         final g = double.tryParse(goal.text.trim().replaceAll(',', '.').replaceAll('%', ''));
         return g?.clamp(1, 100).toDouble();

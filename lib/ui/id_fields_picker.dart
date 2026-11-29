@@ -10,7 +10,7 @@ String idFieldsSummary(IdFields ids, SchoolInfo school) => [
       tr('Öğrenci no'),
       if (ids.name) tr('Ad soyad'),
       if (ids.group) tr('{0} / şube', [school.group]),
-      if (ids.idDigits > 0) idNumberLabel(school),
+      if (ids.idDigits > 0) idKindLabel(ids, school),
     ].join(' · ');
 
 /// Optik formda öğrencinin daire karartarak kodlayacağı bilgilerin seçimi:
@@ -47,6 +47,25 @@ class IdFieldsPicker extends StatelessWidget {
     final nameFits = value.name || questionCount <= compactCap;
     final cap = _cap(value);
     final country = idCountry(school);
+    // Ad soyad ya da harfli (pasaport) kimlik no yer kaplar; sığmazsa sıkı yerleşim.
+    final roomy = value.name || value.idAlnum;
+    final normalCap = _cap(value.copyWith(compact: false));
+    final tightCap = _cap(value.copyWith(compact: true));
+    final kindValue = value.preset != null ? 'p:${value.preset!.code}' : 'k:${value.idKind}';
+    // Okulun ülkesi listenin başında; diğerleri ülke adına göre sıralı.
+    // Türkiye'de ilk seçenek zaten T.C. kimlik no olduğundan listede tekrar edilmez.
+    final home = country == 'tr' ? null : IdPreset.forCountry(country);
+    final presets = [
+      ?home,
+      ...([...IdPreset.all]..sort((a, b) => tr(a.country).compareTo(tr(b.country))))
+          .where((p) => p != home && !(country == 'tr' && p.code == 'tr')),
+    ];
+    IdFields fit(IdFields v) {
+      final needs = v.name || v.idAlnum;
+      if (!needs) return v.copyWith(compact: false);
+      if (questionCount > _cap(v.copyWith(compact: false))) return v.copyWith(compact: true);
+      return v;
+    }
     Widget tile({
       required bool checked,
       required ValueChanged<bool>? onTap,
@@ -73,7 +92,7 @@ class IdFieldsPicker extends StatelessWidget {
       ),
       tile(
         checked: value.name,
-        onTap: nameFits ? (v) => onChanged(v ? withName : value.copyWith(name: false)) : null,
+        onTap: nameFits ? (v) => onChanged(fit(v ? withName : value.copyWith(name: false))) : null,
         icon: Icons.badge_outlined,
         title: tr('Ad soyad (harf harf)'),
         subtitle: nameFits
@@ -81,13 +100,13 @@ class IdFieldsPicker extends StatelessWidget {
                 [IdFields.nameColumns, value.name && value.compact ? compactCap : nameCap])
             : tr('Bu sınavda {0} soru var; ad soyad alanıyla formda en fazla {1} soru olabilir.', [questionCount, compactCap]),
       ),
-      if (value.name)
+      if (roomy)
         SwitchListTile(
           contentPadding: const EdgeInsets.only(left: 72, right: 16),
           value: value.compact,
-          onChanged: !value.compact || questionCount <= nameCap ? (v) => onChanged(value.copyWith(compact: v)) : null,
-          title: Text(tr('Sıkı yerleşim: {0} soruya kadar', [compactCap]), style: const TextStyle(fontWeight: FontWeight.w700)),
-          subtitle: Text(tr('Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.', [nameCap])),
+          onChanged: !value.compact || questionCount <= normalCap ? (v) => onChanged(value.copyWith(compact: v)) : null,
+          title: Text(tr('Sıkı yerleşim: {0} soruya kadar', [tightCap]), style: const TextStyle(fontWeight: FontWeight.w700)),
+          subtitle: Text(tr('Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.', [normalCap])),
         ),
       tile(
         checked: value.group,
@@ -98,25 +117,99 @@ class IdFieldsPicker extends StatelessWidget {
       ),
       tile(
         checked: value.idDigits > 0,
-        onTap: (v) => onChanged(value.copyWith(idDigits: v ? IdFields.defaultIdDigits(country) : 0)),
+        onTap: (v) => onChanged(fit(!v
+            ? value.copyWith(idDigits: 0)
+            : value.preset != null
+                ? value.withPreset(value.preset!)
+                : value.idKind == IdFields.national && home != null
+                    ? value.withPreset(home)
+                    : value.copyWith(idDigits: value.idKind == IdFields.passport ? 9 : IdFields.defaultIdDigits(country)))),
         icon: Icons.fingerprint_rounded,
-        title: idNumberLabel(school),
-        subtitle: tr('Numara okunamazsa öğrenci kimlik numarasından bulunur (öğrenci listesinde kayıtlıysa).'),
+        title: tr('Kimlik numarası'),
+        subtitle: tr('Numara okunamazsa öğrenci kimlik numarasından bulunur (öğrenci listesinde kayıtlıysa). Yabancı öğrenciler için de seçilebilir.'),
       ),
-      if (value.idDigits > 0)
+      if (value.idDigits > 0) ...[
+        Padding(
+          padding: const EdgeInsets.fromLTRB(72, 0, 16, 8),
+          child: DropdownButtonFormField<String>(
+            key: ValueKey('kind-$kindValue'),
+            initialValue: kindValue,
+            isExpanded: true,
+            menuMaxHeight: 420,
+            decoration: InputDecoration(labelText: tr('Kimlik türü / ülke')),
+            items: [
+              for (final k in IdFields.idKinds)
+                DropdownMenuItem(
+                  value: 'k:$k',
+                  child: Text(
+                    switch (k) {
+                      IdFields.national => idNumberLabel(school),
+                      IdFields.mixed => tr('{0} (yerli ve yabancı öğrenci)', [idKindLabel(value.copyWith(idKind: k, idPreset: ''), school)]),
+                      IdFields.passport => tr('Pasaport / belge no (harf ve rakam)'),
+                      _ => tr('Başka bir ad ver'),
+                    },
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                ),
+              for (final p in presets)
+                DropdownMenuItem(
+                  value: 'p:${p.code}',
+                  child: Text('${tr(p.country)}: ${p.labelFor(L10n.code)}', overflow: TextOverflow.ellipsis),
+                ),
+            ],
+            onChanged: (k) {
+              if (k == null || k == kindValue) return;
+              if (k.startsWith('p:')) {
+                onChanged(fit(value.withPreset(IdPreset.byCode(k.substring(2))!)));
+                return;
+              }
+              final kind = k.substring(2);
+              final digits = kind == IdFields.passport
+                  ? 9
+                  : (value.idAlnum ? IdFields.defaultIdDigits(country) : value.idDigits);
+              onChanged(fit(value.copyWith(idKind: kind, idDigits: digits, idPreset: '')));
+            },
+          ),
+        ),
+        if (value.preset == null && value.idKind == IdFields.custom)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(72, 0, 16, 8),
+            child: TextFormField(
+              initialValue: value.idLabel,
+              maxLength: 28,
+              decoration: InputDecoration(labelText: tr('Formda görünecek ad'), hintText: tr('Ör. Öğrenci belge no')),
+              onChanged: (t) => onChanged(value.copyWith(idLabel: t.trim())),
+            ),
+          ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(72, 0, 16, 4),
+          child: Text(
+            switch (value.preset != null ? '' : value.idKind) {
+              _ when value.preset != null => value.idAlnum
+                  ? tr('{0} için {1} karakterlik, harf ve rakamlı ızgara hazırlandı. Gerekirse karakter sayısını değiştirebilirsiniz.', [tr(value.preset!.country), value.idDigits])
+                  : tr('{0} için {1} haneli ızgara hazırlandı. Gerekirse hane sayısını değiştirebilirsiniz.', [tr(value.preset!.country), value.idDigits]),
+              IdFields.mixed => tr('T.C. kimlik no ya da yabancı kimlik no (99 ile başlayan) aynı kutulara kodlanır; ikisi de yalnız rakamdır.'),
+              IdFields.passport => tr('Rakamların altında A–Z harfleri de bulunur; pasaport ve yabancı belge numaraları kodlanabilir. Kısa numaralar soldan yazılır.'),
+              _ => tr('Yalnız rakam kodlanır.'),
+            },
+            style: small,
+          ),
+        ),
         Padding(
           padding: const EdgeInsets.fromLTRB(72, 0, 16, 8),
           child: DropdownButtonFormField<int>(
+            key: ValueKey('digits-${value.idKind}-${value.idDigits}'),
             initialValue: value.idDigits,
             isExpanded: true,
-            decoration: InputDecoration(labelText: tr('{0} hane sayısı', [idNumberLabel(school)])),
+            decoration: InputDecoration(labelText: value.idAlnum ? tr('En fazla karakter') : tr('Hane sayısı')),
             items: [
               for (var d = IdFields.minIdDigits; d <= IdFields.maxIdDigits; d++)
-                DropdownMenuItem(value: d, child: Text(tr('{0} hane', [d]))),
+                DropdownMenuItem(value: d, child: Text(value.idAlnum ? tr('{0} karakter', [d]) : tr('{0} hane', [d]))),
             ],
-            onChanged: (d) => onChanged(value.copyWith(idDigits: d ?? value.idDigits)),
+            onChanged: (d) => onChanged(fit(value.copyWith(idDigits: d ?? value.idDigits))),
           ),
         ),
+      ],
       Padding(
         padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
         child: Text(

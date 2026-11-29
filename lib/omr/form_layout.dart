@@ -131,8 +131,12 @@ class FormLayout {
   /// Bu yerleşimdeki (cevap) dairelerin yarıçapı (form birimiyle).
   double get bubbleR => compact ? 1.8 : bubbleRadius;
 
-  /// Sıkı yerleşim: ad soyadlı formda 100 soruya kadar (5 sütun, küçük daireler).
-  bool get compact => extended && ids.compact && ids.name;
+  /// Sıkı yerleşim: ad soyadlı (ya da pasaport no'lu) formda 100 soruya kadar
+  /// (5 sütun, küçük daireler).
+  bool get compact => extended && ids.compact && (ids.name || ids.idAlnum);
+
+  /// Kimlik no dairelerinin yarıçapı: pasaportta (36 satır) biraz küçük.
+  double get idCharR => ids.idAlnum ? 1.25 : idBubbleR;
 
   /// Cevap şıkları arası yatay mesafe.
   double get answerChoicePitch => compact ? 5.1 : choicePitch;
@@ -289,9 +293,16 @@ class IdGeometry {
       name = null;
     }
     // Sağdaki kutular raf raf dizilir.
+    // Ad ızgarasının yanına sığmayan geniş kutu (uzun harfli kimlik no) adın
+    // altına, sayfanın solundan başlayan yeni rafa iner.
     var x = left, y = top, rowH = 0.0;
     IdBox place(double w, double h) {
-      if (x > left && x + w > right) {
+      if (x + w > right && left > 24 && w > right - left) {
+        y = math.max(y + rowH, name!.y1) + gap;
+        left = 24;
+        x = left;
+        rowH = 0;
+      } else if (x > left && x + w > right) {
         x = left;
         y += rowH + gap;
         rowH = 0;
@@ -304,7 +315,9 @@ class IdGeometry {
 
     number = place(digitsW(_l.digits), rowsH(10));
     group = ids.group ? place(2 * p + FormLayout._idPitchX + _groupGap, rowsH(math.max(10, ids.groupLetters.length))) : null;
-    nationalId = ids.idDigits > 0 ? place(digitsW(ids.idDigits), rowsH(10)) : null;
+    nationalId = ids.idDigits > 0
+        ? place(digitsW(ids.idDigits), h0 + (ids.idChars.length - 1) * _idStepY + p)
+        : null;
     booklet = _l.booklets > 1 ? place(9, rowsH(_l.booklets)) : null;
     bottom = [
       if (name != null) name!.y1,
@@ -336,8 +349,11 @@ class IdGeometry {
   /// Kimlik numarasının [digit]. hanesinin [value] dairesi.
   Pt idBubble(int digit, int value) {
     final b = nationalId!;
-    return Pt(b.x0 + FormLayout._pad + digit * FormLayout._idPitchX, b.y0 + FormLayout._head + value * FormLayout._idPitchY);
+    return Pt(b.x0 + FormLayout._pad + digit * FormLayout._idPitchX, b.y0 + FormLayout._head + value * _idStepY);
   }
+
+  /// Kimlik no satırları arası: pasaportta (rakam + harf) daha sık.
+  double get _idStepY => _l.ids.idAlnum ? 2.9 : FormLayout._idPitchY;
 
   /// Bir ızgara kutusunda yazma kutucuklarının üst ve alt kenarı (kutunun üstünden).
   static const writeTop = 5.0, writeBottom = 10.2;

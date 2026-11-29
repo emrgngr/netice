@@ -92,7 +92,7 @@ class FormRaster {
       }
       if (geo.nationalId != null) {
         for (var d = 0; d < ids.idDigits; d++) {
-          for (var v = 0; v < 10; v++) {
+          for (var v = 0; v < ids.idChars.length; v++) {
             ring(geo.idBubble(d, v));
           }
         }
@@ -145,8 +145,8 @@ class FormRaster {
       }
       if (nationalId != null && geo.nationalId != null) {
         for (var d = 0; d < nationalId.length && d < ids.idDigits; d++) {
-          final v = int.tryParse(nationalId[d]);
-          if (v != null) fillSmall(geo.idBubble(d, v), s);
+          final v = ids.idChars.indexOf(nationalId[d]);
+          if (v >= 0) fillSmall(geo.idBubble(d, v), layout.idCharR);
         }
       }
     }

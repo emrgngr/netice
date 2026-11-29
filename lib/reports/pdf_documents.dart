@@ -576,12 +576,13 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
       text(title, (b.x0 + b.x1) / 2, b.y0 + 3.6, fitPt(title, 6.2, b.w - 2, bold: true), bold: true, color: _label, center: true);
     }
 
-    void column(IdBox b, double cx, List<String> labels, Pt Function(int row) at, {String? written}) {
+    void column(IdBox b, double cx, List<String> labels, Pt Function(int row) at,
+        {String? written, double radius = sr, double size = 4.3}) {
       box(cx - 1.75, b.y0 + IdGeometry.writeTop, cx + 1.75, b.y0 + IdGeometry.writeBottom, radius: 0.5, stroke: PdfColors.grey500);
       if (written != null && written.isNotEmpty) text(written, cx, b.y0 + 9.2, 7.4, bold: true, center: true);
       for (var i = 0; i < labels.length; i++) {
         final p = at(i);
-        _bubble(g, x(p.x), y(p.y), srad, labels[i], fonts, size: 4.3);
+        _bubble(g, x(p.x), y(p.y), radius * mm, labels[i], fonts, size: size);
       }
     }
 
@@ -638,11 +639,14 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
     // Kimlik numarası.
     final ib = geo.nationalId;
     if (ib != null) {
-      titled(ib, idNumberFormLabel(school));
-      final nid = key ? '' : (s?.nationalId ?? '');
+      titled(ib, idKindFormLabel(ids, school));
+      final nid = key ? '' : IdFields.normalizeId(s?.nationalId ?? '');
+      // Rakam alanında numara tam uzunlukta olmalı; pasaportta soldan yazılır.
+      final fits = ids.idAlnum ? nid.length <= ids.idDigits : nid.length == ids.idDigits;
       for (var d = 0; d < ids.idDigits; d++) {
         final p0 = geo.idBubble(d, 0);
-        column(ib, p0.x, _digitLabels, (v) => geo.idBubble(d, v), written: nid.length == ids.idDigits ? nid[d] : null);
+        column(ib, p0.x, ids.idChars, (v) => geo.idBubble(d, v),
+            written: fits && d < nid.length ? nid[d] : null, radius: layout.idCharR, size: ids.idAlnum ? 3.6 : 4.3);
       }
     }
 

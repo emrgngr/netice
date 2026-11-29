@@ -1310,3 +1310,29 @@ String idNumberLabel(SchoolInfo s) => idCountry(s) == 'tr' ? tr('T.C. Kimlik No'
 
 /// Optik formdaki büyük harfli başlığı.
 String idNumberFormLabel(SchoolInfo s) => idCountry(s) == 'tr' ? tr('T.C. KİMLİK NO') : tr('KİMLİK NO');
+
+/// Seçilen kimlik türünün adı (ekranlarda).
+String idKindLabel(IdFields ids, SchoolInfo s) => ids.preset != null
+    ? ids.preset!.labelFor(L10n.code)
+    : switch (ids.idKind) {
+      IdFields.mixed => idCountry(s) == 'tr' ? tr('T.C. / Yabancı Kimlik No') : tr('Kimlik / Yabancı Kimlik No'),
+      IdFields.passport => tr('Pasaport / belge no'),
+      IdFields.custom => ids.idLabel.trim().isEmpty ? tr('Kimlik No') : ids.idLabel.trim(),
+      _ => idNumberLabel(s),
+    };
+
+/// Ülke biçiminin adı büyük harfle: yalnız Türkçe/Azerice adlarda i → İ.
+String _presetUpper(IdPreset p) {
+  final t = p.labelFor(L10n.code);
+  return p.code == 'tr' || p.code == 'az' ? SchoolInfo.upper(t) : t.toUpperCase();
+}
+
+/// Seçilen kimlik türünün formdaki büyük harfli başlığı.
+String idKindFormLabel(IdFields ids, SchoolInfo s) => ids.preset != null
+    ? _presetUpper(ids.preset!)
+    : switch (ids.idKind) {
+      IdFields.mixed => idCountry(s) == 'tr' ? tr('T.C. / YABANCI KİMLİK NO') : tr('KİMLİK / YABANCI KİMLİK NO'),
+      IdFields.passport => tr('PASAPORT / BELGE NO'),
+      IdFields.custom => ids.idLabel.trim().isEmpty ? tr('KİMLİK NO') : SchoolInfo.upper(ids.idLabel.trim()),
+      _ => idNumberFormLabel(s),
+    };

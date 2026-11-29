@@ -325,7 +325,7 @@ class StudentImport {
     final iPhone = find(['velitelefonu', 'velitelefon', 'velitel', 'velicep', 'telefon', 'gsm', 'cep', 'phone']);
     final iMail = find(['eposta', 'email', 'mail', 'epostaadresi', 'emailaddress']);
     final iLang = find(['velidili', 'velidil', 'parentlanguage', 'homelanguage', 'evdili', 'anadili']);
-    final iNid = find(['tckimlikno', 'tckimlik', 'tcno', 'kimlikno', 'kimlik', 'nationalid', 'idnumber', 'tc']);
+    final iNid = find(['tckimlikno', 'tckimlik', 'tcno', 'yabancikimlikno', 'kimlikno', 'kimlik', 'pasaportno', 'pasaport', 'passport', 'nationalid', 'idnumber', 'tc']);
     final hasHeader = iNo >= 0 || iFirst >= 0 || iFull >= 0;
     final data = hasHeader ? rows.skip(1) : rows;
     if (!hasHeader) {
@@ -358,7 +358,7 @@ class StudentImport {
         parentPhone: iPhone >= 0 ? at(iPhone).trim() : '',
         email: iMail >= 0 && at(iMail).contains('@') ? at(iMail).trim() : '',
         parentLanguage: iLang >= 0 ? languageCodeOf(at(iLang)) : '',
-        nationalId: iNid >= 0 ? at(iNid).replaceAll(RegExp(r'\D'), '') : '',
+        nationalId: iNid >= 0 ? IdFields.normalizeId(at(iNid)) : '',
       ));
     }
     return out;

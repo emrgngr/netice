@@ -56,6 +56,25 @@ void main() {
       debugDefaultTargetPlatformOverride = null;
     }
     store.themeMode = 'light';
+    // Yabancı öğrenci kimliği: pasaport seçimi ve ülke listesi.
+    store.setIdFields(exam, const IdFields(group: true, idDigits: 9, idKind: IdFields.passport));
+    await shot(tester, NeticeApp(store: store, splash: false), const Size(390, 844), 'kimlik_4_telefon_pasaport', then: () async {
+      await openDialog();
+      await tester.drag(find.byType(SingleChildScrollView).last, const Offset(0, -300));
+      await tester.pumpAndSettle();
+    });
+    await shot(tester, NeticeApp(store: store, splash: false), const Size(390, 844), 'kimlik_5_telefon_ulkeler', then: () async {
+      await openDialog();
+      final kind = find.byWidgetPredicate((w) => w is DropdownButtonFormField<String>);
+      await tester.ensureVisible(kind);
+      await tester.pumpAndSettle();
+      await tester.tap(kind);
+      await tester.pumpAndSettle();
+    });
+    store.setIdFields(exam, const IdFields(group: true).withPreset(IdPreset.byCode('sy')!));
+    debugDefaultTargetPlatformOverride = TargetPlatform.windows;
+    await shot(tester, NeticeApp(store: store, splash: false), const Size(1440, 900), 'kimlik_6_masaustu_ulke', then: openDialog);
+    debugDefaultTargetPlatformOverride = null;
     AdService.instance.debugSet(const [], const {});
     debugDisableShadows = true;
   });

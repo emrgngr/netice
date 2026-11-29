@@ -198,4 +198,109 @@ void main() {
       expect(Student.fromJson(st.toJson()).nationalId, '123');
     });
   });
+  group('yabancı öğrenci kimliği', () {
+    const passport = IdFields(group: true, idDigits: 9, idKind: IdFields.passport);
+
+    test('tür ve özel ad kaydedilir', () {
+      for (final ids in [
+        const IdFields(idDigits: 11, idKind: IdFields.mixed),
+        passport,
+        const IdFields(idDigits: 8, idKind: IdFields.custom, idLabel: 'Öğrenci belge no'),
+      ]) {
+        expect(IdFields.fromJson(ids.toJson()), ids);
+      }
+      expect(IdFields.fromJson({'idDigits': 11, 'idKind': 'xx'}).idKind, IdFields.national);
+      expect(const IdFields(idDigits: 11, idKind: IdFields.mixed).idChars.length, 10);
+      expect(passport.idChars.length, 36);
+      expect(IdFields.normalizeId(' u-123 456 '), 'U123456');
+    });
+
+    test('pasaport kutusu sayfaya sığar; ad soyadla sıkı yerleşime geçer', () {
+      expect(FormLayout.capacityFor(passport), greaterThanOrEqualTo(60));
+      final withName = passport.copyWith(name: true, letters: IdFields.turkishLetters, idDigits: 12);
+      for (final booklets in [1, 4]) {
+        final cap = FormLayout.capacityFor(withName.copyWith(compact: true), booklets: booklets);
+        expect(cap, greaterThanOrEqualTo(40), reason: '$booklets');
+        final l = FormLayout(questionCount: cap, choiceCount: 5, digits: 10, ids: withName.copyWith(compact: true), booklets: booklets);
+        expect(l.compact, isTrue);
+        expect(l.answerBubble(cap - 1, 4).y, lessThanOrEqualTo(259));
+        expect(l.idGeometry!.nationalId!.x1, lessThanOrEqualTo(186.01));
+      }
+    });
+
+    test('harf ve rakamlı pasaport numarası okunur', () {
+      final l = FormLayout(questionCount: 30, choiceCount: 5, digits: 10, ids: passport);
+      for (final nid in ['U12345678', 'AB1234']) {
+        final im = FormRaster(l).render(
+          answers: {for (var q = 0; q < 30; q++) q: [q % 5]},
+          studentNumber: '0000000321',
+          group: '10C',
+          nationalId: nid,
+        );
+        for (final (name, g) in [('düz', gray(im)), ('jpeg, ters', jpeg(im, quarterTurns: 2))]) {
+          final r = readSheet(g, const ReadSpec(questions: 30, choices: 5, digits: 10, ids: passport));
+          expect(r.idForm, isTrue, reason: name);
+          expect(r.nationalId, nid, reason: '$name $nid');
+          expect(r.studentNumber, '0000000321', reason: name);
+          expect(r.group, '10C', reason: name);
+          for (var q = 0; q < 30; q++) {
+            expect(r.questions[q].answer.marked, {q % 5}, reason: '$name soru ${q + 1}');
+          }
+        }
+      }
+    });
+
+    test('her ülke biçimi kaydedilir, sayfaya sığar ve okunur', () {
+      for (final (p, named) in [for (final p in IdPreset.all) ...[(p, false), (p, true)]]) {
+        final base = const IdFields(group: true).withPreset(p);
+        final ids = named ? base.copyWith(name: true, letters: IdFields.lettersFor('az'), compact: true) : base;
+        expect(IdFields.fromJson(ids.toJson()), ids, reason: p.code);
+        expect(ids.idAlnum, p.alnum, reason: p.code);
+        expect(p.length, inInclusiveRange(IdFields.minIdDigits, IdFields.maxIdDigits), reason: p.code);
+        final cap = FormLayout.capacityFor(ids, booklets: 4);
+        expect(cap, greaterThanOrEqualTo(40), reason: p.code);
+        final l = FormLayout(questionCount: cap, choiceCount: 5, digits: 10, ids: ids, booklets: 4);
+        final g = l.idGeometry!;
+        final boxes = [g.number, g.group!, g.nationalId!, g.booklet!, if (named) g.name!];
+        for (final b in boxes) {
+          expect(b.x1, lessThanOrEqualTo(186.01), reason: p.code);
+        }
+        for (var i = 0; i < boxes.length; i++) {
+          for (var j = i + 1; j < boxes.length; j++) {
+            final a = boxes[i], b = boxes[j];
+            expect(a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1, isFalse, reason: '${p.code} $i–$j');
+          }
+        }
+        expect(l.answerBubble(cap - 1, 4).y, lessThanOrEqualTo(259), reason: p.code);
+        expect(l.answerTop - 8.2, greaterThan(g.bottom + 5), reason: '${p.code} $named');
+      }
+      for (final (code, nid) in [('mx', 'GODE561231HDFRRN09'), ('cn', '11010519491231002X'), ('kr', '9001011234567')]) {
+        final ids = IdFields.none.withPreset(IdPreset.byCode(code)!);
+        final l = FormLayout(questionCount: 20, choiceCount: 5, digits: 10, ids: ids);
+        final im = FormRaster(l).render(answers: {0: [2]}, studentNumber: '0000000009', nationalId: nid);
+        final r = readSheet(jpeg(im, quarterTurns: 2), ReadSpec(questions: 20, choices: 5, digits: 10, ids: ids));
+        expect(r.nationalId, nid, reason: code);
+        expect(r.questions[0].answer.marked, {2}, reason: code);
+      }
+    });
+
+    test('yabancı kimlik no ile öğrenci bulunur', () {
+      final exam = Exam.fromKeyString(id: 'e', name: 'Deneme', className: '9-A', key: 'ABCDE');
+      final s = AppStore()
+        ..exams.add(exam)
+        ..students.addAll(const [
+          Student(id: 'f1', firstName: 'Omar', lastName: 'Ali', number: '7', className: '9-A', nationalId: 'u 1234-5678'),
+          Student(id: 'f2', firstName: 'Lena', lastName: 'Kim', number: '8', className: '9-A', nationalId: '99123456780'),
+        ]);
+      OmrResult res(String nid) => OmrResult(
+            questions: [for (var q = 0; q < 5; q++) OmrQuestion(Answer(MarkState.filled, {q % 5}), const [])],
+            studentNumber: null,
+            markers: const [],
+            nationalId: nid,
+            idForm: true,
+          );
+      expect(s.addScan(exam, res('U12345678')).studentId, 'f1');
+      expect(s.addScan(exam, res('99123456780')).studentId, 'f2');
+    });
+  });
 }
