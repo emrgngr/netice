@@ -24,6 +24,7 @@ import 'bank/booklet_wizard_screen.dart';
 import 'bank/library_screen.dart';
 import 'rate_share.dart';
 import 'term_screen.dart';
+import '../core/updates.dart';
 import 'update_ui.dart';
 import 'exam_screen.dart';
 import 'logo.dart';
@@ -96,7 +97,26 @@ class _HomeScreenState extends State<HomeScreen> {
     if (widget.previewTab != null) {
       _tab = widget.previewTab!;
       _guideShown = _rateShown = _whatsNewChecked = true;
+    } else {
+      UpdateService.instance.addListener(_onUpdateInfo);
     }
+  }
+
+  @override
+  void dispose() {
+    UpdateService.instance.removeListener(_onUpdateInfo);
+    super.dispose();
+  }
+
+  /// Mağazada yeni sürüm görülünce bilgi kartı bir kez açılır (ana sayfa
+  /// öndeyken; başka bir pencere açıksa sonraki denetimde).
+  void _onUpdateInfo() {
+    if (!mounted) return;
+    final store = StoreScope.of(context);
+    if (!store.loaded || !store.onboardingDone) return;
+    if (!(ModalRoute.of(context)?.isCurrent ?? false)) return;
+    // Bilgi kartı açıldıysa puanlama sorusu bu açılışta sorulmaz.
+    if (maybeShowUpdatePrompt(context, store)) _rateShown = true;
   }
 
   @override

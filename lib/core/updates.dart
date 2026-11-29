@@ -1,8 +1,12 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
+import 'package:in_app_update/in_app_update.dart';
+import 'package:flutter/widgets.dart' show WidgetsBinding, WidgetsBindingObserver, AppLifecycleState;
+import 'package:url_launcher/url_launcher.dart';
 
 import '../l10n/l10n.dart';
 import 'legal.dart';
@@ -13,7 +17,9 @@ import 'legal.dart';
 /// * "Yeni sürüm hazır" uyarısı: mağazada daha yeni sürüm varsa ana sayfada
 ///   kart çıkar. Son sürüm bilgisi `reklamlar` dalındaki surum/surum.json
 ///   dosyasından okunur (reklam akışıyla aynı yer, internet yoksa sessizce atlanır).
-///   Dosyayı "Yeni sürümü duyur" iş akışı yazar; mağaza onayından SONRA çalıştırılır.
+///   Dosyayı "Mağaza sürümünü denetle" iş akışı 3 saatte bir kendiliğinden
+///   yazar (App Store, Mac App Store, Microsoft Store); yeni sürümün yenilikleri
+///   de 15 dilde oradadır. Android'de Google Play'in kendi denetimi kullanılır.
 
 /// Bir sürümün yenilik maddesi. [platforms] boşsa her yerde gösterilir;
 /// doluysa yalnız o platformlarda (android, ios, windows, macos).
@@ -82,7 +88,7 @@ List<ReleaseItem> notesBetween(String from, String to, [List<ReleaseNote>? notes
             if (i.forThisPlatform) i,
     ];
 
-class UpdateService extends ChangeNotifier {
+class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
   UpdateService._();
   static final instance = UpdateService._();
 
@@ -91,27 +97,98 @@ class UpdateService extends ChangeNotifier {
   /// Mağazadaki en yeni sürüm (bu platform için); bilinmiyorsa null.
   String? latest;
 
+  /// Android: Google Play "güncelleme var" dedi (sürüm adı bilinmese de).
+  /// Değer Play'deki sürüm kodudur.
+  int? playVersionCode;
+
+  /// Sürüm dosyasındaki yenilik maddeleri (ham); dil değişince yeniden okunur.
+  Object? _rawNotes;
+  Map<String, List<ReleaseItem>>? _debugNotes;
+
+  /// Sürüm dosyasındaki yenilik maddeleri: sürüm → maddeler (etkin dilde).
+  Map<String, List<ReleaseItem>> get remoteNotes => _debugNotes ?? parseRemoteNotes(_rawNotes, L10n.code);
+
   /// Testler ve önizleme için.
-  void debugSetLatest(String? v) {
+  void debugSetLatest(String? v, {int? playCode, Map<String, List<ReleaseItem>>? notes}) {
     latest = v;
+    playVersionCode = playCode;
+    _debugNotes = notes;
     notifyListeners();
   }
 
-  bool get updateAvailable => latest != null && compareVersions(latest!, appVersion) > 0;
+  bool get _newerKnown => latest != null && compareVersions(latest!, appVersion) > 0;
+
+  bool get updateAvailable => _newerKnown || playVersionCode != null;
+
+  /// Kartta gösterilen sürüm adı; Android'de Play adı vermezse null.
+  String? get latestLabel => _newerKnown ? latest : null;
+
+  /// Kullanıcı kartı kapatınca saklanan anahtar: bir sonraki sürümde kart yine çıkar.
+  String? get dismissKey => latestLabel ?? (playVersionCode != null ? 'play:$playVersionCode' : null);
+
+  /// Bu cihazdaki sürümden sonra gelen yenilikler (en yeni önce, bu platform için).
+  List<ReleaseItem> get pendingNotes {
+    final out = <ReleaseItem>[];
+    final versions = remoteNotes.keys.toList()..sort((a, b) => compareVersions(b, a));
+    for (final v in versions) {
+      if (compareVersions(v, appVersion) <= 0) continue;
+      if (latestLabel != null && compareVersions(v, latestLabel!) > 0) continue;
+      out.addAll(remoteNotes[v]!.where((i) => i.forThisPlatform));
+    }
+    return out;
+  }
 
   /// Güncellemenin yapılacağı yer: mağaza sayfası, bilgisayarda indirme sayfası.
   static String get updateUrl => switch (currentPlatform) {
         'android' => playStoreUrl,
         'ios' => appStoreLink,
         'macos' when macAppStore => appStoreLink,
+        'windows' when msStoreUrl.isNotEmpty => msStoreUrl,
         _ => '$websiteUrl/indir.html',
       };
 
-  DateTime? _lastCheck;
+  /// "Güncelle" düğmesi. Android'de Google Play güncellemeyi uygulamanın
+  /// içinde yapar (mağazaya gitmeden); olmazsa mağaza sayfası açılır.
+  Future<void> startUpdate() async {
+    if (Platform.isAndroid && playVersionCode != null) {
+      try {
+        final r = await InAppUpdate.performImmediateUpdate();
+        if (r != AppUpdateResult.inAppUpdateFailed) return;
+      } catch (_) {}
+    }
+    await launchUrl(Uri.parse(updateUrl), mode: LaunchMode.externalApplication);
+  }
 
+  DateTime? _lastCheck;
+  Timer? _timer;
+  bool _observing = false;
+
+  /// Açılışta, uygulamaya her dönüşte ve açık kaldıkça 6 saatte bir denetler.
   Future<void> check() async {
-    if (_lastCheck != null && DateTime.now().difference(_lastCheck!) < const Duration(hours: 6)) return;
+    if (!_observing) {
+      _observing = true;
+      WidgetsBinding.instance.addObserver(this);
+      _timer = Timer.periodic(const Duration(hours: 6), (_) => check());
+    }
+    if (_lastCheck != null && DateTime.now().difference(_lastCheck!) < const Duration(hours: 1)) return;
     _lastCheck = DateTime.now();
+    await Future.wait([_checkFeed(), if (Platform.isAndroid) _checkPlay()]);
+    notifyListeners();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed) check();
+  }
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    if (_observing) WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  Future<void> _checkFeed() async {
     try {
       final r = await http
           .get(Uri.parse('$feedUrl?t=${DateTime.now().millisecondsSinceEpoch ~/ 3600000}'))
@@ -121,9 +198,43 @@ class UpdateService extends ChangeNotifier {
       if (j is! Map) return;
       final v = j[currentPlatform] ?? j['hepsi'];
       latest = v is String && v.isNotEmpty ? v : null;
-      notifyListeners();
+      _rawNotes = j['notlar'];
     } catch (_) {
       // İnternet yok: uyarı gösterilmez.
     }
   }
+
+  /// Google Play'in kendi denetimi: mağaza sürümü onaylayıp yayımladığı an
+  /// "güncelleme var" der. Play'den kurulmamış uygulamada hata verir, atlanır.
+  Future<void> _checkPlay() async {
+    try {
+      final info = await InAppUpdate.checkForUpdate().timeout(const Duration(seconds: 10));
+      playVersionCode = info.updateAvailability == UpdateAvailability.updateAvailable &&
+              info.immediateUpdateAllowed
+          ? info.availableVersionCode ?? 0
+          : null;
+    } catch (_) {
+      playVersionCode = null;
+    }
+  }
+}
+
+/// surum.json içindeki "notlar": {"1.0.3": [{"p": ["ios"], "tr": "…", "en": "…"}]}
+/// Bu dilde çeviri yoksa İngilizce, o da yoksa Türkçe metin alınır.
+Map<String, List<ReleaseItem>> parseRemoteNotes(Object? raw, String lang) {
+  if (raw is! Map) return const {};
+  final out = <String, List<ReleaseItem>>{};
+  raw.forEach((version, list) {
+    if (version is! String || list is! List) return;
+    final items = <ReleaseItem>[];
+    for (final e in list) {
+      if (e is! Map) continue;
+      final text = e[lang] ?? e['en'] ?? e['tr'];
+      if (text is! String || text.isEmpty) continue;
+      final p = e['p'];
+      items.add(ReleaseItem(text, {if (p is List) ...p.whereType<String>()}));
+    }
+    if (items.isNotEmpty) out[version] = items;
+  });
+  return out;
 }
