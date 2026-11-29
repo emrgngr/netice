@@ -73,6 +73,14 @@ def sure(info):
     return 0.0
 
 
+def baslikla(baslik):
+    """Tam dosya adıyla tek kayıt (aramadan)."""
+    r = api(action='query', titles=baslik, prop='imageinfo',
+            iiprop='url|size|mime|extmetadata|metadata',
+            iiextmetadatafilter='LicenseShortName|LicenseUrl|Artist|Credit|UsageTerms|ImageDescription')
+    return [p for p in (r.get('query') or {}).get('pages') or [] if p.get('imageinfo')]
+
+
 def adaylar(sorgu):
     r = api(action='query', generator='search', gsrnamespace=6, gsrlimit=30,
             gsrsearch=sorgu + ' filetype:audio', prop='imageinfo',
@@ -85,8 +93,8 @@ def sec(eser, tani=None):
     """Uygun adayları puana göre sıralı döndürür (aynı dosya bir kez).
     [tani] listesi verilirse elenen adaylar ve nedenleri eklenir."""
     goruldu = {}
-    for sorgu in eser['sorgular']:
-        for p in adaylar(sorgu):
+    for sorgu in eser.get('sorgular') or [None]:
+        for p in (baslikla(eser['baslik']) if eser.get('baslik') else adaylar(sorgu)):
             ii = (p.get('imageinfo') or [{}])[0]
             if not ii or p['title'] in goruldu:
                 continue

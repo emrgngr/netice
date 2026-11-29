@@ -350,47 +350,93 @@
   "ideal": 200
  },
  {
-  "id": "kesif_turk",
-  "ad": "(keşif)",
-  "besteci": "Türk müziği",
+  "id": "taksim_hicaz",
+  "ad": "Hicaz Taksim (1928 plağı)",
+  "besteci": "Anonim icracı",
   "tur": "turk",
-  "kesif": true,
-  "sorgular": [
-   "Ottoman music",
-   "Ottoman",
-   "Turkish music",
-   "Turkish classical music",
-   "Türk musikisi",
-   "Türk sanat müziği",
-   "Osmanlı",
-   "mehter",
-   "Ceddin deden",
-   "Turkish march",
-   "Ottoman military band",
-   "makam",
-   "taksim",
-   "ney",
-   "kanun",
-   "tanbur",
-   "kemençe",
-   "peşrev",
-   "saz semaisi",
-   "şarkı",
-   "Hicaz",
-   "Rast",
-   "Uşşak",
-   "Segah",
-   "Nihavend",
-   "İstiklal Marşı",
-   "Izmir marsi",
-   "Turkish folk",
-   "türkü",
-   "Istanbul 1910 recording",
-   "Columbia Turkish",
-   "Odeon Turkish",
-   "gramophone Turkish"
-  ],
-  "min": 90,
-  "max": 901
+  "baslik": "File:Taxim Hicaz (c. 1928).ogg",
+  "min": 60,
+  "max": 900
+ },
+ {
+  "id": "huseyni_saz_semaisi",
+  "ad": "Hüseynî Saz Semâisi",
+  "besteci": "Geleneksel",
+  "tur": "turk",
+  "baslik": "File:Husseyni Saz Semayissi .ogg",
+  "min": 60,
+  "max": 900
+ },
+ {
+  "id": "sivastopol_marsi",
+  "ad": "Sivastopol Marşı",
+  "besteci": "Rifat Bey",
+  "tur": "turk",
+  "baslik": "File:Sivastopol Marşı - 19th Century Turkish Military Music.opus",
+  "min": 60,
+  "max": 900
+ },
+ {
+  "id": "sivastopol_turkusu",
+  "ad": "Sivastopol Önünde Yatar Gemiler",
+  "besteci": "Türkü (anonim)",
+  "tur": "turk",
+  "baslik": "File:Sivastopol Önünde Yatar Gemiler.ogg",
+  "min": 60,
+  "max": 900
+ },
+ {
+  "id": "plevne_marsi",
+  "ad": "Plevne Marşı",
+  "besteci": "Mızıka-i Hümâyun",
+  "tur": "turk",
+  "baslik": "File:Plevna March.ogg",
+  "min": 60,
+  "max": 900
+ },
+ {
+  "id": "vatan_marsi",
+  "ad": "Vatan Marşı",
+  "besteci": "Mızıka-i Hümâyun",
+  "tur": "turk",
+  "baslik": "File:Vatan March.ogg",
+  "min": 60,
+  "max": 900
+ },
+ {
+  "id": "istiklal_marsi_1922",
+  "ad": "İstiklâl Marşı (1922 bestesi)",
+  "besteci": "Ali Rıfat Çağatay",
+  "tur": "turk",
+  "baslik": "File:Ali Rifat Istiklal Marche.ogg",
+  "min": 60,
+  "max": 900
+ },
+ {
+  "id": "mecidiye_marsi",
+  "ad": "Mecidiye Marşı",
+  "besteci": "Giuseppe Donizetti (Donizetti Paşa)",
+  "tur": "turk",
+  "baslik": "File:Mecidiye Marşı.ogg",
+  "min": 60,
+  "max": 900
+ },
+ {
+  "id": "hamidiye_marsi",
+  "ad": "Hamidiye Marşı",
+  "besteci": "Necip Paşa",
+  "tur": "turk",
+  "baslik": "File:Marche de sa Majesté Impériale Le Sultan Abdul-Hamid-Han II. par S. E. Nédjib Pacha.ogg",
+  "min": 60,
+  "max": 900
+ },
+ {
+  "id": "mebusan_marsi",
+  "ad": "Mebusan Marşı",
+  "besteci": "Mehmed Zâti",
+  "tur": "turk",
+  "baslik": "File:Marche des Députés par Mehmed Zati.ogg",
+  "min": 60,
+  "max": 900
  }
 ]
