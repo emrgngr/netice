@@ -1,0 +1,521 @@
+[
+ {
+  "id": "fur_elise",
+  "ad": "Für Elise",
+  "besteci": "Ludwig van Beethoven",
+  "sorgular": [
+   "Für Elise",
+   "Fur Elise Beethoven",
+   "Bagatelle WoO 59"
+  ],
+  "zorunlu": [
+   "elise"
+  ],
+  "min": 120,
+  "max": 420,
+  "ideal": 200
+ },
+ {
+  "id": "ay_isigi",
+  "ad": "Moonlight Sonata, I. Adagio sostenuto",
+  "besteci": "Ludwig van Beethoven",
+  "sorgular": [
+   "Moonlight Sonata Adagio sostenuto",
+   "Beethoven sonata 14 op 27 no 2 adagio",
+   "Mondscheinsonate"
+  ],
+  "zorunlu": [
+   "27"
+  ],
+  "yasak": [
+   "presto",
+   "allegretto"
+  ],
+  "min": 240,
+  "max": 600,
+  "ideal": 360
+ },
+ {
+  "id": "air",
+  "ad": "Air on the G String (Orchestral Suite No. 3)",
+  "besteci": "Johann Sebastian Bach",
+  "sorgular": [
+   "Bach Air BWV 1068",
+   "Air on the G string",
+   "Bach Orchestral Suite 3 Air"
+  ],
+  "zorunlu": [
+   "air"
+  ],
+  "min": 150,
+  "max": 480,
+  "ideal": 300
+ },
+ {
+  "id": "prelud_c",
+  "ad": "Prelude in C major, BWV 846",
+  "besteci": "Johann Sebastian Bach",
+  "sorgular": [
+   "Bach Prelude C major BWV 846",
+   "Well-Tempered Clavier Prelude 1 C major",
+   "BWV 846"
+  ],
+  "zorunlu": [
+   "846"
+  ],
+  "yasak": [
+   "fugue",
+   "fuga"
+  ],
+  "min": 90,
+  "max": 300,
+  "ideal": 140
+ },
+ {
+  "id": "goldberg_arya",
+  "ad": "Goldberg Variations, Aria",
+  "besteci": "Johann Sebastian Bach",
+  "sorgular": [
+   "Goldberg Variations Aria",
+   "Goldberg aria BWV 988"
+  ],
+  "zorunlu": [
+   "aria"
+  ],
+  "min": 120,
+  "max": 420,
+  "ideal": 240,
+  "yasak": [
+   "variation 1",
+   "variation 2",
+   "variation 3",
+   "variation 4",
+   "variation 5",
+   "variation 6",
+   "variation 7",
+   "variation 8",
+   "variation 9",
+   "da capo"
+  ]
+ },
+ {
+  "id": "kucuk_gece",
+  "ad": "Eine kleine Nachtmusik, II. Romanze",
+  "besteci": "Wolfgang Amadeus Mozart",
+  "sorgular": [
+   "Eine kleine Nachtmusik Romanze",
+   "Mozart K 525 Romanze",
+   "Eine kleine Nachtmusik"
+  ],
+  "zorunlu": [
+   "525|nachtmusik"
+  ],
+  "min": 150,
+  "max": 480,
+  "ideal": 330
+ },
+ {
+  "id": "mozart_545",
+  "ad": "Piano Sonata No. 16, K. 545",
+  "besteci": "Wolfgang Amadeus Mozart",
+  "sorgular": [
+   "Mozart sonata K 545",
+   "Mozart Sonata facile 545",
+   "K.545"
+  ],
+  "zorunlu": [
+   "545"
+  ],
+  "min": 120,
+  "max": 480,
+  "ideal": 300
+ },
+ {
+  "id": "nokturn_9_2",
+  "ad": "Nocturne Op. 9 No. 2",
+  "besteci": "Frédéric Chopin",
+  "sorgular": [
+   "Chopin Nocturne op 9 no 2",
+   "Chopin nocturne E flat major op 9"
+  ],
+  "zorunlu": [
+   "9"
+  ],
+  "min": 180,
+  "max": 420,
+  "ideal": 270
+ },
+ {
+  "id": "yagmur_damlasi",
+  "ad": "Prelude Op. 28 No. 15 \"Raindrop\"",
+  "besteci": "Frédéric Chopin",
+  "sorgular": [
+   "Chopin Raindrop prelude",
+   "Chopin prelude op 28 no 15"
+  ],
+  "zorunlu": [
+   "15|raindrop"
+  ],
+  "min": 240,
+  "max": 480,
+  "ideal": 330
+ },
+ {
+  "id": "ilkbahar",
+  "ad": "The Four Seasons, Spring",
+  "besteci": "Antonio Vivaldi",
+  "sorgular": [
+   "Vivaldi Spring Four Seasons",
+   "Vivaldi La primavera",
+   "Vivaldi RV 269"
+  ],
+  "zorunlu": [
+   "spring|primavera|269"
+  ],
+  "min": 120,
+  "max": 600,
+  "ideal": 210
+ },
+ {
+  "id": "jimnopedi",
+  "ad": "Gymnopédie No. 1",
+  "besteci": "Erik Satie",
+  "sorgular": [
+   "Gymnopedie No. 1",
+   "Satie Gymnopédie 1",
+   "Gymnopédie"
+  ],
+  "zorunlu": [
+   "gymnop"
+  ],
+  "min": 120,
+  "max": 420,
+  "ideal": 210
+ },
+ {
+  "id": "ay_isigi_debussy",
+  "ad": "Clair de lune",
+  "besteci": "Claude Debussy",
+  "sorgular": [
+   "Clair de lune Debussy",
+   "Suite bergamasque Clair de lune"
+  ],
+  "zorunlu": [
+   "clair"
+  ],
+  "min": 180,
+  "max": 480,
+  "ideal": 300
+ },
+ {
+  "id": "sabah",
+  "ad": "Peer Gynt, Morning Mood",
+  "besteci": "Edvard Grieg",
+  "sorgular": [
+   "Grieg Morning Mood",
+   "Peer Gynt Morning",
+   "Morgenstemning"
+  ],
+  "zorunlu": [
+   "morning|morgen"
+  ],
+  "min": 150,
+  "max": 360,
+  "ideal": 230
+ },
+ {
+  "id": "kanon",
+  "ad": "Canon in D",
+  "besteci": "Johann Pachelbel",
+  "sorgular": [
+   "Pachelbel Canon",
+   "Pachelbel Canon in D"
+  ],
+  "zorunlu": [
+   "canon|kanon"
+  ],
+  "min": 150,
+  "max": 480,
+  "ideal": 300
+ },
+ {
+  "id": "ave_maria",
+  "ad": "Ave Maria",
+  "besteci": "Franz Schubert",
+  "sorgular": [
+   "Schubert Ave Maria",
+   "Schubert Ellens dritter Gesang",
+   "Ave Maria Schubert D 839"
+  ],
+  "zorunlu": [
+   "schubert|ellen|839"
+  ],
+  "min": 150,
+  "max": 420,
+  "ideal": 300
+ },
+ {
+  "id": "traumerei",
+  "ad": "Träumerei (Kinderszenen)",
+  "besteci": "Robert Schumann",
+  "sorgular": [
+   "Träumerei",
+   "Traumerei",
+   "Schumann Dreaming",
+   "Schumann Kinderszenen Träumerei"
+  ],
+  "zorunlu": [
+   "umerei|dreaming"
+  ],
+  "min": 120,
+  "max": 420,
+  "ideal": 180
+ },
+ {
+  "id": "ninni",
+  "ad": "Lullaby (Wiegenlied)",
+  "besteci": "Johannes Brahms",
+  "sorgular": [
+   "Brahms Lullaby",
+   "Brahms Wiegenlied op 49"
+  ],
+  "zorunlu": [
+   "lullaby|wiegenlied"
+  ],
+  "min": 90,
+  "max": 360,
+  "ideal": 150
+ },
+ {
+  "id": "largo",
+  "ad": "Largo (Ombra mai fù)",
+  "besteci": "George Frideric Handel",
+  "sorgular": [
+   "Handel Largo Xerxes",
+   "Ombra mai fu",
+   "Handel Largo"
+  ],
+  "zorunlu": [
+   "largo|ombra"
+  ],
+  "min": 120,
+  "max": 420,
+  "ideal": 240
+ },
+ {
+  "id": "ciceklerin_valsi",
+  "ad": "The Nutcracker, Waltz of the Flowers",
+  "besteci": "Pyotr Ilyich Tchaikovsky",
+  "sorgular": [
+   "Waltz of the Flowers",
+   "Tchaikovsky Nutcracker Waltz"
+  ],
+  "zorunlu": [
+   "flower|waltz"
+  ],
+  "min": 180,
+  "max": 480,
+  "ideal": 400
+ },
+ {
+  "id": "turk_marsi",
+  "ad": "Rondo alla Turca",
+  "besteci": "Wolfgang Amadeus Mozart",
+  "sorgular": [
+   "Rondo alla Turca",
+   "Mozart Sonata K 331",
+   "Mozart Piano Sonata 11 A major",
+   "alla turca"
+  ],
+  "zorunlu": [
+   "turca|turk|331"
+  ],
+  "min": 150,
+  "max": 420,
+  "ideal": 210
+ },
+ {
+  "id": "chopin_vals",
+  "ad": "Waltz Op. 64 No. 2",
+  "besteci": "Frédéric Chopin",
+  "sorgular": [
+   "Chopin Waltz op 64 no 2",
+   "Chopin valse op 64"
+  ],
+  "zorunlu": [
+   "64"
+  ],
+  "min": 120,
+  "max": 360,
+  "ideal": 200
+ },
+ {
+  "id": "tanburi_cemil",
+  "ad": "",
+  "besteci": "Tanburi Cemil Bey",
+  "tur": "turk",
+  "ad_dosyadan": true,
+  "adet": 3,
+  "sorgular": [
+   "Tanburi Cemil Bey",
+   "Tamburi Cemil Bey",
+   "Cemil Bey taksim"
+  ],
+  "zorunlu": [
+   "cemil"
+  ],
+  "min": 100,
+  "max": 600,
+  "ideal": 200
+ },
+ {
+  "id": "dede_efendi",
+  "ad": "",
+  "besteci": "Hammâmîzâde İsmâil Dede Efendi",
+  "tur": "turk",
+  "ad_dosyadan": true,
+  "adet": 2,
+  "sorgular": [
+   "Dede Efendi",
+   "Ismail Dede Efendi",
+   "Dede Efendi saz semaisi"
+  ],
+  "zorunlu": [
+   "dede"
+  ],
+  "min": 90,
+  "max": 600,
+  "ideal": 240
+ },
+ {
+  "id": "itri",
+  "ad": "",
+  "besteci": "Buhurizade Mustafa Itri",
+  "tur": "turk",
+  "ad_dosyadan": true,
+  "adet": 2,
+  "sorgular": [
+   "Itri",
+   "Buhurizade Itri",
+   "Itri neva kar"
+  ],
+  "zorunlu": [
+   "itri|itrî"
+  ],
+  "min": 90,
+  "max": 600,
+  "ideal": 240
+ },
+ {
+  "id": "haci_arif",
+  "ad": "",
+  "besteci": "Hacı Arif Bey",
+  "tur": "turk",
+  "ad_dosyadan": true,
+  "adet": 2,
+  "sorgular": [
+   "Haci Arif Bey",
+   "Hacı Arif Bey"
+  ],
+  "zorunlu": [
+   "arif"
+  ],
+  "min": 90,
+  "max": 600,
+  "ideal": 200
+ },
+ {
+  "id": "tatyos",
+  "ad": "",
+  "besteci": "Kemani Tatyos Efendi",
+  "tur": "turk",
+  "ad_dosyadan": true,
+  "adet": 2,
+  "sorgular": [
+   "Tatyos Efendi",
+   "Kemani Tatyos"
+  ],
+  "zorunlu": [
+   "tatyos"
+  ],
+  "min": 90,
+  "max": 600,
+  "ideal": 220
+ },
+ {
+  "id": "sevki_bey",
+  "ad": "",
+  "besteci": "Şevki Bey",
+  "tur": "turk",
+  "ad_dosyadan": true,
+  "adet": 1,
+  "sorgular": [
+   "Sevki Bey",
+   "Şevki Bey"
+  ],
+  "zorunlu": [
+   "evki"
+  ],
+  "min": 90,
+  "max": 600,
+  "ideal": 200
+ },
+ {
+  "id": "zekai_dede",
+  "ad": "",
+  "besteci": "Zekâi Dede",
+  "tur": "turk",
+  "ad_dosyadan": true,
+  "adet": 1,
+  "sorgular": [
+   "Zekai Dede",
+   "Zekâi Dede"
+  ],
+  "zorunlu": [
+   "zeka"
+  ],
+  "min": 90,
+  "max": 600,
+  "ideal": 220
+ },
+ {
+  "id": "kantemir",
+  "ad": "",
+  "besteci": "Dimitrie Kantemir",
+  "tur": "turk",
+  "ad_dosyadan": true,
+  "adet": 2,
+  "sorgular": [
+   "Cantemir pesrev",
+   "Kantemiroglu",
+   "Dimitrie Cantemir music"
+  ],
+  "zorunlu": [
+   "cantemir|kantemir"
+  ],
+  "min": 90,
+  "max": 600,
+  "ideal": 240
+ },
+ {
+  "id": "turk_pesrev",
+  "ad": "",
+  "besteci": "Klasik Türk müziği",
+  "tur": "turk",
+  "ad_dosyadan": true,
+  "adet": 3,
+  "sorgular": [
+   "Ottoman classical music pesrev",
+   "peşrev",
+   "saz semaisi",
+   "Turkish classical music taksim",
+   "Ottoman music 78 rpm"
+  ],
+  "zorunlu": [
+   "pe|sema|taksim|ottoman|turk"
+  ],
+  "min": 100,
+  "max": 600,
+  "ideal": 220
+ }
+]

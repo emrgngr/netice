@@ -7,6 +7,8 @@ import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:video_player/video_player.dart';
 
+import '../core/music.dart';
+
 import '../core/legal.dart';
 import '../l10n/l10n.dart';
 import 'theme.dart';
@@ -213,6 +215,8 @@ class _VideoGuideScreenState extends State<VideoGuideScreen> {
   }
 
   Future<void> _load() async {
+    // Sesli anlatım müzikle karışmasın: çalan müzik duraklatılır.
+    MusicService.instance.pause();
     final old = _c;
     setState(() {
       _c = null;

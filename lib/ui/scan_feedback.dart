@@ -28,6 +28,13 @@ String scanMelodyName(String key) => switch (key) {
 /// Ayarlar > Ses bölümünden melodi seçilir; ses ve titreşim ayrı ayrı
 /// açılıp kapatılabilir.
 class ScanFeedback {
+  /// Kısa sesler ses odağını almaz: Müzik bölümünden çalan parça bip ile kesilmez.
+  static Future<void> _mix(AudioPlayer p) async {
+    try {
+      await p.setAudioContext(AudioContextConfig(focus: AudioContextConfigFocus.mixWithOthers).build());
+    } catch (_) {}
+  }
+
   static AudioPlayer? _player;
   static String? _loaded;
 
@@ -38,6 +45,7 @@ class ScanFeedback {
     if (_loaded == melody) return;
     try {
       final p = _player ??= AudioPlayer();
+      await _mix(p);
       await p.setReleaseMode(ReleaseMode.stop);
       await p.setPlayerMode(PlayerMode.lowLatency);
       await p.setSource(AssetSource(_asset(melody)));
@@ -81,6 +89,7 @@ class ScanFeedback {
     if (_errorLoaded == key) return;
     try {
       final p = _errorPlayer ??= AudioPlayer();
+      await _mix(p);
       await p.setReleaseMode(ReleaseMode.stop);
       await p.setPlayerMode(PlayerMode.lowLatency);
       await p.setSource(AssetSource('sounds/uyari_${errorMelodies.contains(key) ? key : 'alcalan'}.mp3'));

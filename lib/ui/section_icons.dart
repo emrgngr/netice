@@ -25,6 +25,7 @@ enum Section {
   pro,
   why,
   samples,
+  music,
 }
 
 class SectionStyle {
@@ -57,6 +58,7 @@ extension SectionInfo on Section {
     Section.pro => const SectionStyle(Icons.diamond_rounded, Color(0xFFF7D774), Color(0xFFD99A2B)),
     Section.why => const SectionStyle(Icons.emoji_events_rounded, Color(0xFF10B981), Color(0xFF0F1B3D)),
     Section.samples => const SectionStyle(Icons.auto_stories_rounded, Color(0xFF818CF8), Color(0xFF4338CA)),
+    Section.music => const SectionStyle(Icons.library_music_rounded, Color(0xFFE879F9), Color(0xFFA21CAF)),
   };
 
   /// Bölümün kullanıcıya görünen adı.
@@ -79,6 +81,7 @@ extension SectionInfo on Section {
     Section.pro => tr('Netice Pro'),
     Section.why => tr('Neden Netice?'),
     Section.samples => tr('Örnek raporlar'),
+    Section.music => tr('Müzik'),
   };
 }
 
