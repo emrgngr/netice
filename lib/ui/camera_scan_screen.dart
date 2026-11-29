@@ -16,7 +16,7 @@ import '../omr/kid_layout.dart';
 import '../omr/serial_scanner.dart';
 import 'scan_feedback.dart';
 import 'exam_screen.dart';
-import 'review_screen.dart' show unmatchedLabel;
+import 'review_screen.dart' show autoMatchNote, unmatchedReason;
 import 'rate_share.dart';
 import 'scan_screen.dart';
 import 'theme.dart';
@@ -214,13 +214,28 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
     if (status == ScanStatus.conflict) {
       toast(context, tr('Bu numarayla farklı cevaplı bir kâğıt zaten okunmuştu. Yeni kâğıt "Kontrol" listesine alındı; kimin olduğunu oradan seçin.'));
     }
-    ScanFeedback.success(store);
-    _flash.value++;
+    // Numarası eksik kâğıtlar sınıf listesinden tamamlanır (bu kâğıt ya da
+    // daha önce eşleşmeyen bir kâğıt: kalan tek öğrenci gibi).
+    final found = store.resolveUnmatched(store.examById(sheet.examId) ?? exam);
+    final current = found[sheet] ?? sheet;
+    final unknown = current.studentId == null;
+    if (unknown) {
+      ScanFeedback.failed(store);
+    } else {
+      ScanFeedback.success(store);
+      _flash.value++;
+    }
+    final others = found.keys.where((k) => !identical(k, sheet)).length;
+    if (others > 0) toast(context, tr('{0} kâğıdın sahibi sınıf listesinden bulundu.', [others]));
     setState(() {
-      _lastSheet = sheet;
+      _lastSheet = current;
       _sessionCount++;
-      _hint = status == ScanStatus.replaced ? tr('Yeniden okundu · önceki okumanın yerine geçti') : tr('Okundu · sıradaki kâğıdı koyun');
-      _warn = false;
+      _hint = unknown
+          ? tr('Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı')
+          : status == ScanStatus.replaced
+              ? tr('Yeniden okundu · önceki okumanın yerine geçti')
+              : tr('Okundu · sıradaki kâğıdı koyun');
+      _warn = unknown;
     });
   }
 
@@ -414,9 +429,13 @@ class _LastCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final st = StoreScope.of(context).studentById[sheet.studentId];
+    final store = StoreScope.of(context);
+    final st = store.studentById[sheet.studentId];
     final r = Scorer.score(exam, sheet);
     final warn = sheet.needsReview;
+    // Öğrenci bulunamadı: kırmızı X, okunamayan bölge.
+    final unknown = st == null;
+    final note = unknown ? null : autoMatchNote(sheet);
     return Container(
       padding: const EdgeInsets.fromLTRB(14, 12, 18, 12),
       decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(20)),
@@ -426,22 +445,34 @@ class _LastCard extends StatelessWidget {
           height: 46,
           decoration: BoxDecoration(
             gradient: warn ? null : emeraldGradient,
-            color: warn ? NColors.amber.withValues(alpha: 0.2) : null,
+            color: unknown ? NColors.coral : (warn ? NColors.amber.withValues(alpha: 0.2) : null),
             shape: BoxShape.circle,
           ),
-          child: Icon(warn ? Icons.priority_high_rounded : Icons.check_rounded, color: warn ? NColors.amber : Colors.white),
+          child: Icon(unknown ? Icons.close_rounded : (warn ? Icons.priority_high_rounded : Icons.check_rounded),
+              color: unknown || !warn ? Colors.white : NColors.amber),
         ),
         const SizedBox(width: 12),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(st == null ? unmatchedLabel(sheet) : '${st.fullName} · ${st.number}',
+            Text(st == null ? tr('Öğrenci tespit edilemedi') : '${st.fullName} · ${st.number}',
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: const TextStyle(color: NColors.ink, fontWeight: FontWeight.w700, fontSize: 16)),
             const SizedBox(height: 2),
-            warn
-                ? Text(tr('Kontrol gerekiyor'), style: TextStyle(color: Color(0xFFB7791F), fontWeight: FontWeight.w600))
-                : Theme(data: NTheme.light(), child: DybText(r.correct, r.wrong, r.blank)),
+            if (unknown)
+              Text(tr('Okunamayan bölge: {0}', [unmatchedReason(store, sheet)]),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(color: Color(0xFFC2410C), fontWeight: FontWeight.w600))
+            else if (note != null)
+              Text(note,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(color: Color(0xFF047857), fontWeight: FontWeight.w600))
+            else if (warn)
+              Text(tr('Kontrol gerekiyor'), style: TextStyle(color: Color(0xFFB7791F), fontWeight: FontWeight.w600))
+            else
+              Theme(data: NTheme.light(), child: DybText(r.correct, r.wrong, r.blank)),
           ]),
         ),
         Text(fmt1(r.score),

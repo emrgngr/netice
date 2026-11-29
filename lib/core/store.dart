@@ -1002,6 +1002,14 @@ class AppStore extends ChangeNotifier {
     }
     // Numara yoksa ya da listede yoksa: formun ad soyad alanından okunan ad.
     if (st == null && r.name != null) st = studentByReadName(target.className, r.name!);
+    // Numara eksik kodlanmışsa: okunan rakamlara (ve ada) uyan, kâğıdı henüz
+    // gelmemiş tek öğrenci sınıf listesinden bulunur.
+    String? auto;
+    if (st == null) {
+      final (found, how) = inferStudent(target, r.numberPattern ?? r.studentNumber, r.name);
+      st = found;
+      auto = how;
+    }
     final codeBooklet = code?.resolve(FormCode.examCodeOf(target.id))?.booklet;
     var booklet = target.hasBooklets ? (r.booklet ?? codeBooklet ?? 0) : 0;
     if (booklet >= target.bookletCount) booklet = 0;
@@ -1044,10 +1052,11 @@ class AppStore extends ChangeNotifier {
       answers: answers,
       booklet: booklet,
       openScores: openScores,
-      readNumber: studentId == null ? (r.numberPattern ?? r.studentNumber) : null,
-      readName: studentId == null ? r.name : null,
+      readNumber: studentId == null || auto != null ? (r.numberPattern ?? r.studentNumber) : null,
+      readName: studentId == null || auto != null ? r.name : null,
       fields: r.fields,
       mini: r.mini,
+      autoMatch: studentId == null ? null : auto,
     );
     sheets.add(sheet);
     _changed();
@@ -1069,15 +1078,20 @@ class AppStore extends ChangeNotifier {
   Future<Sheet?> attachSheetImage(Sheet sheet, Uint8List jpeg) async {
     final d = _imageDir;
     if (d == null) return null;
-    final i = sheets.indexOf(sheet);
-    if (i < 0) return null;
+    // Kâğıt bu arada başka bir hâle geçmiş olabilir (ör. sınıf listesinden
+    // öğrencisi bulundu): aynı cevap listesini taşıyan kâğıt aranır.
+    int find() {
+      final i = sheets.indexOf(sheet);
+      return i >= 0 ? i : sheets.indexWhere((s) => identical(s.answers, sheet.answers));
+    }
+    if (find() < 0) return null;
     await d.create(recursive: true);
     final id = '${DateTime.now().microsecondsSinceEpoch.toRadixString(36)}${_rnd.nextInt(1 << 20).toRadixString(36)}';
     await File('${d.path}${Platform.pathSeparator}$id.jpg').writeAsBytes(jpeg, flush: true);
-    _deleteImage(sheet);
-    final j = sheets.indexOf(sheet);
+    final j = find();
     if (j < 0) return null;
-    final updated = sheet.copyWith(imageId: id);
+    _deleteImage(sheets[j]);
+    final updated = sheets[j].copyWith(imageId: id);
     sheets[j] = updated;
     _changed();
     return updated;
@@ -1149,8 +1163,94 @@ class AppStore extends ChangeNotifier {
       _deleteImage(old);
     }
     sheets.removeWhere((s) => s.examId == sheet.examId && s.studentId == studentId && !identical(s, sheet));
-    sheets[sheets.indexOf(sheet)] = sheet.copyWith(studentId: studentId);
+    sheets[sheets.indexOf(sheet)] = sheet.copyWith(studentId: studentId, clearAutoMatch: true);
     _changed();
+  }
+
+  /// Numarası eksik/okunamayan kâğıdın sahibini sınıf listesinden bulur.
+  /// Yalnız bu sınavda kâğıdı olmayan öğrencilere bakılır:
+  /// - okunan rakamlara ('?' her rakama uyar, en az 2 rakam okunmuş) uyan tek öğrenci → 'number';
+  /// - birden çok uyan varsa ya da numara hiç yoksa okunan ada en yakın tek öğrenci → 'name'.
+  (Student?, String?) inferStudent(Exam exam, String? pattern, String? name) {
+    final taken = sheetsOf(exam.id).map((s) => s.studentId).whereType<String>().toSet();
+    final free = studentsOf(exam.className).where((s) => !taken.contains(s.id)).toList();
+    if (free.isEmpty) return (null, null);
+    var cands = free;
+    final known = pattern == null ? 0 : pattern.split('').where((c) => c != '?').length;
+    if (pattern != null && known >= 2) {
+      cands = free.where((s) => numberDistance(pattern, s.number) == 0).toList();
+      if (cands.length == 1) return (cands.first, 'number');
+      if (cands.isEmpty) return (null, null);
+    }
+    if (name == null) return (null, null);
+    final letters = normalizeName(name.replaceAll('?', '')).length;
+    if (letters < 4) return (null, null);
+    final scored = [
+      for (final s in cands)
+        if (nameDistance(name, s.fullName) case final d?) (s, d)
+    ]..sort((a, b) => a.$2.compareTo(b.$2));
+    if (scored.isEmpty || scored.first.$2 > 2) return (null, null);
+    // En yakın ad açık farkla öne çıkmalı.
+    if (scored.length > 1 && scored[1].$2 <= scored.first.$2 + 1) return (null, null);
+    return (scored.first.$1, 'name');
+  }
+
+  /// Okuma bittikten sonra eşleşmeyen kâğıtları sınıf listesinden tamamlar.
+  /// Önce okunan rakam/ada uyan tek öğrenci aranır; sonra eleme yapılır:
+  /// eşleşmeyen kâğıt sayısı kâğıdı gelmeyen öğrenci sayısına eşitse (ör. 41
+  /// kişilik sınıfta 40 kâğıt eşleşti, 1 kâğıt eşleşmedi ve 1 öğrenci kaldı)
+  /// kâğıt o öğrenciye verilir. Çakışan (başkasının numarasını taşıyan)
+  /// kâğıtlara dokunulmaz. Dönen: eski kâğıt → öğrenciye verilen yeni hâli.
+  Map<Sheet, Sheet> resolveUnmatched(Exam exam) {
+    final done = <Sheet, Sheet>{};
+    void give(Sheet sheet, Student st, String how) {
+      final i = sheets.indexOf(sheet);
+      if (i < 0) return;
+      final updated = sheet.copyWith(studentId: st.id, autoMatch: how);
+      sheets[i] = updated;
+      done[sheet] = updated;
+    }
+
+    List<Sheet> open() => sheetsOf(exam.id).where((s) => s.studentId == null && conflictOwner(s) == null).toList();
+    var changed = true;
+    while (changed) {
+      changed = false;
+      for (final u in open()) {
+        final (st, how) = inferStudent(exam, u.readNumber, u.readName);
+        if (st != null) {
+          give(u, st, how!);
+          changed = true;
+        }
+      }
+      if (changed) continue;
+      final u = open();
+      final m = missingStudents(exam);
+      if (u.isEmpty || u.length != m.length) break;
+      // Her kâğıdın uyabileceği öğrenciler: okunan rakamlardan en çok biri
+      // farklı (tek kâğıt kaldıysa rakam şartı yok), ad belirgin şekilde farklı değil.
+      bool fits(Sheet sh, Student st) {
+        final read = sh.readNumber;
+        final d = read == null ? null : numberDistance(read, st.number);
+        if (u.length > 1 && d != null && d > 1) return false;
+        final nm = sh.readName;
+        if (nm != null && normalizeName(nm.replaceAll('?', '')).length >= 6) {
+          final nd = nameDistance(nm, st.fullName);
+          if (nd != null && nd > 4) return false;
+        }
+        return true;
+      }
+
+      for (final sh in u) {
+        final c = m.where((st) => fits(sh, st)).toList();
+        if (c.length == 1 && u.where((o) => fits(o, c.first)).length == 1) {
+          give(sh, c.first, 'list');
+          changed = true;
+          break;
+        }
+      }
+    }
+    if (done.isNotEmpty) _changed();
+    return done;
   }
 
   /// Okunan numarası birebir tutan ve bu sınavda zaten kâğıdı olan öğrenci

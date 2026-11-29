@@ -785,6 +785,12 @@ class Sheet {
   /// ölçüt başına düzey (0–3; seçilmemiş −1).
   final Map<int, List<int>> rubricLevels;
 
+  /// Öğrenci numara/ad tam okunamadığı hâlde sınıf listesinden bulunduysa
+  /// nasıl bulunduğu: 'number' (okunan rakamlara uyan tek öğrenci),
+  /// 'name' (eksik numara + okunan ad), 'list' (kâğıdı gelmeyen tek öğrenci).
+  /// Öğretmen elle seçince ya da tam okununca null.
+  final String? autoMatch;
+
   const Sheet({
     required this.examId,
     this.studentId,
@@ -797,6 +803,7 @@ class Sheet {
     this.fields = const {},
     this.mini = false,
     this.rubricLevels = const {},
+    this.autoMatch,
   });
 
   bool get needsReview =>
@@ -808,6 +815,8 @@ class Sheet {
     List<double?>? openScores,
     String? imageId,
     Map<int, List<int>>? rubricLevels,
+    String? autoMatch,
+    bool clearAutoMatch = false,
   }) =>
       Sheet(
         examId: examId,
@@ -821,6 +830,7 @@ class Sheet {
         fields: fields,
         mini: mini,
         rubricLevels: rubricLevels ?? this.rubricLevels,
+        autoMatch: clearAutoMatch ? null : (autoMatch ?? this.autoMatch),
       );
 
   Map<String, dynamic> toJson() => {
@@ -835,6 +845,7 @@ class Sheet {
         if (fields.isNotEmpty) 'fields': fields,
         if (mini) 'mini': true,
         if (rubricLevels.isNotEmpty) 'rubricLevels': {for (final e in rubricLevels.entries) '${e.key}': e.value},
+        if (autoMatch != null) 'autoMatch': autoMatch,
       };
 
   factory Sheet.fromJson(Map<String, dynamic> j) => Sheet(
@@ -854,6 +865,7 @@ class Sheet {
           for (final e in ((j['rubricLevels'] as Map?) ?? const {}).entries)
             if (int.tryParse('${e.key}') != null) int.parse('${e.key}'): (e.value as List).cast<int>()
         },
+        autoMatch: j['autoMatch'] as String?,
       );
 }
 
