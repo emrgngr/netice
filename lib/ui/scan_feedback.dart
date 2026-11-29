@@ -9,6 +9,15 @@ import '../l10n/l10n.dart';
 /// Okuma melodileri: anahtar, kullanıcıya görünen ad ve ses dosyası.
 const scanMelodies = <String>['kristal', 'marimba', 'yumusak'];
 
+/// Kırmızı X uyarı sesleri.
+const errorMelodies = <String>['alcalan', 'cift', 'tok'];
+
+String errorMelodyName(String key) => switch (key) {
+  'cift' => tr('Çift bip'),
+  'tok' => tr('Tok uyarı'),
+  _ => tr('Alçalan'),
+};
+
 String scanMelodyName(String key) => switch (key) {
   'marimba' => tr('Marimba'),
   'yumusak' => tr('Yumuşak'),
@@ -64,9 +73,40 @@ class ScanFeedback {
   /// Ayarlarda titreşim açılınca örnek titreşim.
   static void vibrateSample() => HapticFeedback.lightImpact();
 
-  /// Kâğıt okunamadı: belirgin bir titreşim.
-  static void failed(AppStore store) {
+  /// Uyarı sesi için ayrı çalar: okuma melodisi hazır bekletilirken karışmasın.
+  static AudioPlayer? _errorPlayer;
+  static String? _errorLoaded;
+
+  static Future<void> warmUpError(String key) async {
+    if (_errorLoaded == key) return;
+    try {
+      final p = _errorPlayer ??= AudioPlayer();
+      await p.setReleaseMode(ReleaseMode.stop);
+      await p.setPlayerMode(PlayerMode.lowLatency);
+      await p.setSource(AssetSource('sounds/uyari_${errorMelodies.contains(key) ? key : 'alcalan'}.mp3'));
+      await p.setVolume(0.7);
+      _errorLoaded = key;
+    } catch (_) {}
+  }
+
+  /// Uyarı sesini çalar (ayarlarda önizleme için de kullanılır).
+  static Future<void> playError(String key) async {
+    try {
+      await warmUpError(key);
+      final p = _errorPlayer;
+      if (p == null) return;
+      await p.stop();
+      await p.resume();
+    } catch (_) {
+      SystemSound.play(SystemSoundType.alert);
+    }
+  }
+
+  /// Kâğıt okunamadı ya da öğrenci tespit edilemedi (kırmızı X):
+  /// belirgin titreşim + seçilen uyarı sesi (Ayarlar > Ses'ten açılıp kapanır).
+  static Future<void> failed(AppStore store) async {
     if (store.scanVibrate) HapticFeedback.heavyImpact();
+    if (store.errorSound) await playError(store.errorMelody);
   }
 }
 

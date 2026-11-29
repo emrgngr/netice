@@ -5,6 +5,9 @@
 library;
 
 import '../l10n/l10n.dart';
+import 'id_fields.dart';
+
+export 'id_fields.dart';
 
 /// Bir sorunun öğrenci formundaki okunma durumu.
 enum MarkState {
@@ -46,6 +49,11 @@ class Student {
   /// Öğrencinin kişisel hedefi: başarı yüzdesi (0–100); yoksa null.
   final double? goal;
 
+  /// Kimlik numarası (T.C. kimlik no vb.; isteğe bağlı). Formda kimlik no
+  /// alanı kodlatılırsa kâğıdı öğrenciyle eşleştirmek için kullanılır.
+  /// Yalnızca bu cihazda tutulur; ortak sınav dosyalarına yazılmaz.
+  final String nationalId;
+
   const Student({
     required this.id,
     required this.firstName,
@@ -56,6 +64,7 @@ class Student {
     this.email = '',
     this.parentLanguage = '',
     this.goal,
+    this.nationalId = '',
   });
 
   Student copyWith({
@@ -66,6 +75,7 @@ class Student {
     String? parentLanguage,
     double? goal,
     bool clearGoal = false,
+    String? nationalId,
   }) =>
       Student(
         id: id,
@@ -77,6 +87,7 @@ class Student {
         email: email ?? this.email,
         parentLanguage: parentLanguage ?? this.parentLanguage,
         goal: clearGoal ? null : (goal ?? this.goal),
+        nationalId: nationalId ?? this.nationalId,
       );
 
   /// Çince ve Japonca adlar arasında boşluk bırakılmaz (王伟).
@@ -93,6 +104,7 @@ class Student {
         if (email.isNotEmpty) 'email': email,
         if (parentLanguage.isNotEmpty) 'parentLanguage': parentLanguage,
         if (goal != null) 'goal': goal,
+        if (nationalId.isNotEmpty) 'nationalId': nationalId,
       };
 
   factory Student.fromJson(Map<String, dynamic> j) => Student(
@@ -105,6 +117,7 @@ class Student {
         email: j['email'] as String? ?? '',
         parentLanguage: j['parentLanguage'] as String? ?? '',
         goal: (j['goal'] as num?)?.toDouble(),
+        nationalId: j['nationalId'] as String? ?? '',
       );
 }
 
@@ -411,6 +424,10 @@ class Exam {
   /// Formdaki öğrenci numarası hane sayısı (6 ya da 10). Eski sınavlar 6.
   final int numberDigits;
 
+  /// Formda öğrenci numarasına ek olarak kodlanacak bilgiler (ad soyad,
+  /// sınıf/şube, kimlik no). Hiçbiri yoksa klasik form basılır.
+  final IdFields idFields;
+
   /// Çocuk (ilkokul) kitapçığının köşesindeki küçük cevap kutusuyla okunur.
   /// Bu sınavlarda şık sayısı 2–5 olabilir (genellikle 3: A, B, C).
   final bool kidForm;
@@ -447,6 +464,7 @@ class Exam {
     this.templateId,
     this.commonId,
     this.numberDigits = 10,
+    this.idFields = IdFields.none,
     this.kidForm = false,
     this.kidReports = false,
     this.kidTheme = KidTheme.rainbow,
@@ -624,6 +642,7 @@ class Exam {
     String? id,
     String? commonId,
     int? numberDigits,
+    IdFields? idFields,
     bool? kidForm,
     bool? kidReports,
     KidTheme? kidTheme,
@@ -646,6 +665,7 @@ class Exam {
         templateId: clearTemplate ? null : (templateId ?? this.templateId),
         commonId: commonId ?? this.commonId,
         numberDigits: numberDigits ?? this.numberDigits,
+        idFields: idFields ?? this.idFields,
         kidForm: kidForm ?? this.kidForm,
         kidReports: kidReports ?? this.kidReports,
         kidTheme: kidTheme ?? this.kidTheme,
@@ -672,6 +692,7 @@ class Exam {
         if (templateId != null) 'templateId': templateId,
         if (commonId != null) 'commonId': commonId,
         'numberDigits': numberDigits,
+        if (idFields.any) 'idFields': idFields.toJson(),
         if (kidForm) 'kidForm': true,
         if (kidReports) 'kidReports': true,
         if (kidTheme != KidTheme.rainbow) 'kidTheme': kidTheme.name,
@@ -705,6 +726,7 @@ class Exam {
         commonId: j['commonId'] as String?,
         // Alan yoksa eski sürümde basılmış 6 haneli formdur.
         numberDigits: j['numberDigits'] == 10 ? 10 : 6,
+        idFields: IdFields.fromJson(j['idFields']),
         kidForm: j['kidForm'] == true,
         kidReports: j['kidReports'] == true,
         kidTheme: KidTheme.byName(j['kidTheme']),
@@ -781,9 +803,19 @@ class Sheet {
   /// Kâğıt çeyrek A4 kısa quiz formuydu (işaretli görüntü buna göre çizilir).
   final bool mini;
 
+  /// Sınavda kimlik alanları seçili olduğu hâlde kâğıt klasik (alanlar
+  /// seçilmeden önce basılmış) formdu (işaretli görüntü buna göre çizilir).
+  final bool classicForm;
+
   /// Ölçütlü klasik sorularda seçilen düzeyler: klasik soru sırası →
   /// ölçüt başına düzey (0–3; seçilmemiş −1).
   final Map<int, List<int>> rubricLevels;
+
+  /// Öğrenci numara/ad tam okunamadığı hâlde sınıf listesinden bulunduysa
+  /// nasıl bulunduğu: 'number' (okunan rakamlara uyan tek öğrenci),
+  /// 'name' (eksik numara + okunan ad), 'list' (kâğıdı gelmeyen tek öğrenci).
+  /// Öğretmen elle seçince ya da tam okununca null.
+  final String? autoMatch;
 
   const Sheet({
     required this.examId,
@@ -796,7 +828,9 @@ class Sheet {
     this.readName,
     this.fields = const {},
     this.mini = false,
+    this.classicForm = false,
     this.rubricLevels = const {},
+    this.autoMatch,
   });
 
   bool get needsReview =>
@@ -808,6 +842,8 @@ class Sheet {
     List<double?>? openScores,
     String? imageId,
     Map<int, List<int>>? rubricLevels,
+    String? autoMatch,
+    bool clearAutoMatch = false,
   }) =>
       Sheet(
         examId: examId,
@@ -820,7 +856,9 @@ class Sheet {
         readName: readName,
         fields: fields,
         mini: mini,
+        classicForm: classicForm,
         rubricLevels: rubricLevels ?? this.rubricLevels,
+        autoMatch: clearAutoMatch ? null : (autoMatch ?? this.autoMatch),
       );
 
   Map<String, dynamic> toJson() => {
@@ -834,7 +872,9 @@ class Sheet {
         if (readName != null) 'readName': readName,
         if (fields.isNotEmpty) 'fields': fields,
         if (mini) 'mini': true,
+        if (classicForm) 'classicForm': true,
         if (rubricLevels.isNotEmpty) 'rubricLevels': {for (final e in rubricLevels.entries) '${e.key}': e.value},
+        if (autoMatch != null) 'autoMatch': autoMatch,
       };
 
   factory Sheet.fromJson(Map<String, dynamic> j) => Sheet(
@@ -850,10 +890,12 @@ class Sheet {
         readName: j['readName'] as String?,
         fields: {for (final e in ((j['fields'] as Map?) ?? const {}).entries) '${e.key}': '${e.value}'},
         mini: j['mini'] as bool? ?? false,
+        classicForm: j['classicForm'] == true,
         rubricLevels: {
           for (final e in ((j['rubricLevels'] as Map?) ?? const {}).entries)
             if (int.tryParse('${e.key}') != null) int.parse('${e.key}'): (e.value as List).cast<int>()
         },
+        autoMatch: j['autoMatch'] as String?,
       );
 }
 
@@ -1258,3 +1300,39 @@ class SchoolInfo {
         officialHeader: j['officialHeader'] as bool? ?? true,
       );
 }
+
+/// Kimlik numarası hangi ülkenin kuralıyla adlandırılır (unvan sistemi; yoksa
+/// T.C. biçimi ya da uygulama dili).
+String idCountry(SchoolInfo s) => s.titleSystem ?? (s.turkishStyle ? 'tr' : L10n.code);
+
+/// Kimlik numarası alanının adı: Türkiye'de "T.C. Kimlik No", diğer ülkelerde "Kimlik No".
+String idNumberLabel(SchoolInfo s) => idCountry(s) == 'tr' ? tr('T.C. Kimlik No') : tr('Kimlik No');
+
+/// Optik formdaki büyük harfli başlığı.
+String idNumberFormLabel(SchoolInfo s) => idCountry(s) == 'tr' ? tr('T.C. KİMLİK NO') : tr('KİMLİK NO');
+
+/// Seçilen kimlik türünün adı (ekranlarda).
+String idKindLabel(IdFields ids, SchoolInfo s) => ids.preset != null
+    ? ids.preset!.labelFor(L10n.code)
+    : switch (ids.idKind) {
+      IdFields.mixed => idCountry(s) == 'tr' ? tr('T.C. / Yabancı Kimlik No') : tr('Kimlik / Yabancı Kimlik No'),
+      IdFields.passport => tr('Pasaport / belge no'),
+      IdFields.custom => ids.idLabel.trim().isEmpty ? tr('Kimlik No') : ids.idLabel.trim(),
+      _ => idNumberLabel(s),
+    };
+
+/// Ülke biçiminin adı büyük harfle: yalnız Türkçe/Azerice adlarda i → İ.
+String _presetUpper(IdPreset p) {
+  final t = p.labelFor(L10n.code);
+  return p.code == 'tr' || p.code == 'az' ? SchoolInfo.upper(t) : t.toUpperCase();
+}
+
+/// Seçilen kimlik türünün formdaki büyük harfli başlığı.
+String idKindFormLabel(IdFields ids, SchoolInfo s) => ids.preset != null
+    ? _presetUpper(ids.preset!)
+    : switch (ids.idKind) {
+      IdFields.mixed => idCountry(s) == 'tr' ? tr('T.C. / YABANCI KİMLİK NO') : tr('KİMLİK / YABANCI KİMLİK NO'),
+      IdFields.passport => tr('PASAPORT / BELGE NO'),
+      IdFields.custom => ids.idLabel.trim().isEmpty ? tr('KİMLİK NO') : SchoolInfo.upper(ids.idLabel.trim()),
+      _ => idNumberFormLabel(s),
+    };

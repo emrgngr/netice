@@ -1,4 +1,5 @@
 import '../reports/report_docx.dart';
+import 'back_nav.dart';
 import 'dart:convert';
 import 'dart:typed_data';
 
@@ -27,6 +28,7 @@ import 'sections_screen.dart';
 import 'camera_scan_screen.dart';
 import 'exam_settings_screen.dart';
 import 'grade_export_screen.dart';
+import 'id_fields_picker.dart';
 import 'open_scores_screen.dart';
 import 'report_preview_screen.dart';
 import 'student_detail_screen.dart';
@@ -36,6 +38,7 @@ import 'personal_review_ui.dart';
 import 'parent_send_screen.dart';
 import '../core/pro.dart';
 import 'sheet_image_screen.dart';
+import 'service_cards.dart' show PanelBoard, AutoGrid;
 import 'theme.dart';
 import 'widgets.dart';
 import 'illustrations.dart';
@@ -52,7 +55,11 @@ import 'bank/bank_analysis_view.dart' show WeakTopicsCard;
 
 class ExamScreen extends StatelessWidget {
   final String examId;
-  const ExamScreen({super.key, required this.examId});
+
+  /// Masaüstünde sınav listesinin yanındaki bölmede gösteriliyorsa true:
+  /// geri tuşu ana ekranın sekme geçmişine bırakılır.
+  final bool embedded;
+  const ExamScreen({super.key, required this.examId, this.embedded = false});
 
   @override
   Widget build(BuildContext context) {
@@ -107,6 +114,22 @@ class ExamScreen extends StatelessWidget {
                     title: Text(tr('Optik form yazdır'), style: TextStyle(fontWeight: FontWeight.w800)),
                     subtitle: Text(tr('A4, %100 ölçekle yazdırın. Önce önizleme açılır.')),
                   ),
+                  if (!exam.kidForm)
+                    Builder(builder: (_) {
+                      final cur = store.examById(exam.id) ?? exam;
+                      return Card(
+                        margin: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                        child: ListTile(
+                          leading: const Icon(Icons.fact_check_outlined),
+                          title: Text(tr('Formda kodlanacak bilgiler'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                          subtitle: Text(idFieldsSummary(formIdsOf(cur), store.reportSchool)),
+                          trailing: Text(tr('Değiştir'), style: TextStyle(color: Theme.of(ctx).colorScheme.primary, fontWeight: FontWeight.w700)),
+                          onTap: () async {
+                            if (await editExamIdFields(ctx, cur)) setSheet(() {});
+                          },
+                        ),
+                      );
+                    }),
                   Builder(builder: (_) {
                     final cls = studentsIn(chosen);
                     return ListTile(
@@ -244,14 +267,16 @@ class ExamScreen extends StatelessWidget {
         ),
       );
       if (choice == null || !context.mounted) return;
-      final name = _safe(exam.name);
+      // Kodlanacak bilgiler pencerede değişmiş olabilir.
+      final cur = store.examById(examId) ?? exam;
+      final name = _safe(cur.name);
       switch (choice) {
         case 'named':
           final classes = [for (final c in allClasses) if (chosen.contains(c) && store.studentsOf(c).isNotEmpty) c];
           if (classes.isEmpty) return toast(context, tr('Seçilen sınıflarda kayıtlı öğrenci yok'));
-          final created = classes.where((c) => c != exam.className && !store.exams.any((e) => e.isCommon && e.commonId == exam.commonId && e.className == c)).length;
+          final created = classes.where((c) => c != cur.className && !store.exams.any((e) => e.isCommon && e.commonId == cur.commonId && e.className == c)).length;
           // Her şubenin formu o şubenin sınavıyla basılır; yoksa ortak sınav olarak açılır.
-          final groups = [for (final c in classes) (examForClass(store, exam, c), store.studentsOf(c))];
+          final groups = [for (final c in classes) (examForClass(store, cur, c), store.studentsOf(c))];
           if (created > 0) toast(context, tr('{0} sınıf için aynı sınav açıldı. Sonuçlar ortak raporda birleşir.', [created]));
           await ReportPreviewScreen.open(
             context,
@@ -264,28 +289,28 @@ class ExamScreen extends StatelessWidget {
             context,
             title: tr('Boş optik form ({0} adet)', [copies]),
             fileName: '${name}_bos_form_$copies.pdf',
-            build: () => buildFormsPdf(exam, const [], blankCopies: copies, school: store.reportSchool, bigCards: bigCards),
+            build: () => buildFormsPdf(cur, const [], blankCopies: copies, school: store.reportSchool, bigCards: bigCards),
           );
         case 'mini':
           await ReportPreviewScreen.open(
             context,
             title: tr('Kısa quiz formu'),
             fileName: '${name}_kisa_quiz_formu.pdf',
-            build: () => buildMiniFormsPdf(exam, cls, blankCopies: copies < 4 ? 4 : copies, school: store.reportSchool),
+            build: () => buildMiniFormsPdf(cur, cls, blankCopies: copies < 4 ? 4 : copies, school: store.reportSchool),
           );
         case 'key':
           await ReportPreviewScreen.open(
             context,
             title: tr('Cevap anahtarı'),
             fileName: '${name}_cevap_anahtari.pdf',
-            build: () => buildAnswerKeyPdf(exam, school: store.reportSchool),
+            build: () => buildAnswerKeyPdf(cur, school: store.reportSchool),
           );
         case 'keyBlank':
           await ReportPreviewScreen.open(
             context,
             title: tr('Boş cevap anahtarı formu'),
             fileName: '${name}_bos_anahtar.pdf',
-            build: () => buildAnswerKeyPdf(exam, filled: false, school: store.reportSchool),
+            build: () => buildAnswerKeyPdf(cur, filled: false, school: store.reportSchool),
           );
       }
     }
@@ -435,7 +460,8 @@ class ExamScreen extends StatelessWidget {
 
     return DefaultTabController(
       length: 3,
-      child: Scaffold(
+      // Geri tuşu: Analiz/Kontrol sekmesindeyken önce bir önceki sekmeye döner.
+      child: TabBackScope(enabled: !embedded, child: Scaffold(
         appBar: AppBar(
           title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(exam.name, maxLines: 1, overflow: TextOverflow.ellipsis),
@@ -475,7 +501,7 @@ class ExamScreen extends StatelessWidget {
         floatingActionButton: FloatingActionButton.extended(
           backgroundColor: NColors.buttonBg(Theme.of(context).brightness == Brightness.dark),
           foregroundColor: NColors.buttonFg(Theme.of(context).brightness == Brightness.dark),
-          onPressed: () => Navigator.of(context).push(scanRoute(exam.id)),
+          onPressed: () => Navigator.of(context).push(scanRoute(exam.id, fromExam: true)),
           icon: const Icon(Icons.document_scanner_outlined),
           label: Text(tr('Okut'), style: TextStyle(fontWeight: FontWeight.w700)),
         ),
@@ -485,7 +511,7 @@ class ExamScreen extends StatelessWidget {
           _AnalysisTab(exam: exam, results: results, reports: actions.where((a) => a.label != tr('Form yazdır') && a.label != tr('Klasik puan gir') && a.icon != Icons.hub_outlined).toList()),
           SafeArea(top: false, child: ReviewList(exam: exam)),
         ])),
-      ),
+      )),
     );
   }
 }
@@ -591,7 +617,9 @@ class _ResultsTab extends StatelessWidget {
     final wide = MediaQuery.sizeOf(context).width >= 900;
     final openMissing = exam.hasOpen ? results.where((r) => r.openMissing).length : 0;
     final absent = store.missingStudents(exam);
-    return ListView(padding: const EdgeInsets.fromLTRB(20, 20, 20, 100), children: [
+    return LayoutBuilder(builder: (context, box) {
+    final board = box.maxWidth >= 760;
+    return PanelBoard(padding: const EdgeInsets.fromLTRB(20, 20, 20, 100), children: [
       if (absent.isNotEmpty)
         Padding(
           padding: const EdgeInsets.only(bottom: 14),
@@ -644,6 +672,56 @@ class _ResultsTab extends StatelessWidget {
             ),
           ),
         ),
+      if (board)
+        // Masaüstü: özet paneli ile puan dağılımı yan yana, eşit yükseklikte.
+        IntrinsicHeight(
+          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Expanded(flex: 5, child: HeroPanel(
+        child: Row(children: [
+          ScoreRing(
+            value: st.mean / exam.rule.maxScore * 100,
+            size: wide ? 120 : 104,
+            track: Colors.white.withValues(alpha: 0.14),
+            style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: wide ? 28 : 24, fontFeatures: tabular),
+          ),
+          const SizedBox(width: 22),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              FittedBox(
+                fit: BoxFit.scaleDown,
+                alignment: AlignmentDirectional.centerStart,
+                child: Text(tr('SINIF ORTALAMASI'),
+                    maxLines: 1,
+                    style: TextStyle(color: Colors.white60, fontSize: 11, fontWeight: FontWeight.w700, letterSpacing: 1)),
+              ),
+              const SizedBox(height: 10),
+              Wrap(spacing: 22, runSpacing: 12, children: [
+                _HeroStat(tr('Medyan'), fmt1(st.median)),
+                _HeroStat(tr('Std. sapma'), fmt1(st.stdDev)),
+                _HeroStat('KR-20', st.kr20 == null ? '–' : fmt2(st.kr20!)),
+                _HeroStat(tr('Okunan'), '${st.count}'),
+              ]),
+            ]),
+          ),
+        ]),
+      )),
+            const SizedBox(width: 20),
+            Expanded(
+              flex: 4,
+              child: Card(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 14, 16, 12),
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                    Text(tr('Puan dağılımı'), style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w700)),
+                    const Spacer(),
+                    _Histogram(st.histogram, height: 112),
+                  ]),
+                ),
+              ),
+            ),
+          ]),
+        )
+      else ...[
       HeroPanel(
         child: Row(children: [
           ScoreRing(
@@ -680,10 +758,11 @@ class _ResultsTab extends StatelessWidget {
           child: _Histogram(st.histogram),
         ),
       ),
-      SectionTitle(tr('Öğrenciler')),
-      Card(
-        clipBehavior: Clip.antiAlias,
-        child: Column(children: [
+      ],
+      SectionTitle(tr('Öğrenciler'), full: true),
+      // Masaüstünde her öğrenci ayrı yuvarlak kart; telefonda tek liste.
+      Builder(builder: (context) {
+        final tiles = [
           for (var i = 0; i < sorted.length; i++)
             ListTile(
               leading: Container(
@@ -708,10 +787,16 @@ class _ResultsTab extends StatelessWidget {
                   style: t.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800, fontFeatures: tabular)),
               onTap: () => showSheetDetail(context, exam, sorted[i]),
             ),
-        ]),
-      ),
+        ];
+        if (!board) return Card(clipBehavior: Clip.antiAlias, child: Column(children: tiles));
+        return AutoGrid(minItemWidth: 280, children: [
+          for (final tile in tiles)
+            Card(clipBehavior: Clip.antiAlias, child: Padding(padding: const EdgeInsets.symmetric(vertical: 4), child: tile)),
+        ]);
+      }),
       const AdSlot.card(AdPage.exam, padding: EdgeInsets.only(top: 16)),
     ]);
+    });
   }
 }
 
@@ -848,14 +933,15 @@ void showSheetDetail(BuildContext context, Exam exam, Result r) {
 
 class _Histogram extends StatelessWidget {
   final List<int> bins;
-  const _Histogram(this.bins);
+  final double height;
+  const _Histogram(this.bins, {this.height = 140});
 
   @override
   Widget build(BuildContext context) {
     final maxV = bins.fold<int>(1, (a, b) => a > b ? a : b);
     const labels = ['0–19', '20–39', '40–59', '60–79', '80–100'];
     return SizedBox(
-      height: 140,
+      height: height,
       child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
         for (var i = 0; i < bins.length; i++)
           Expanded(
@@ -866,7 +952,7 @@ class _Histogram extends StatelessWidget {
                 const SizedBox(height: 4),
                 AnimatedContainer(
                   duration: const Duration(milliseconds: 250),
-                  height: 90 * bins[i] / maxV + 2,
+                  height: (height - 50) * bins[i] / maxV + 2,
                   decoration: BoxDecoration(
                     gradient: i == 4
                         ? emeraldGradient
@@ -1028,7 +1114,7 @@ class _AnalysisTab extends StatelessWidget {
 
     const levelColors = [NColors.emerald, Color(0xFF34D399), NColors.amber, Color(0xFFF59E0B), NColors.coral];
 
-    return ListView(padding: const EdgeInsets.fromLTRB(20, 12, 20, 100), children: [
+    return PanelBoard(padding: const EdgeInsets.fromLTRB(20, 12, 20, 100), children: [
       HeroPanel(
         padding: const EdgeInsets.all(18),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -1049,7 +1135,7 @@ class _AnalysisTab extends StatelessWidget {
           ]),
         ]),
       ),
-      SectionTitle(tr('Genel istatistikler')),
+      SectionTitle(tr('Genel istatistikler'), full: true),
       GridView(
         shrinkWrap: true,
         physics: const NeverScrollableScrollPhysics(),
@@ -1107,7 +1193,10 @@ class _AnalysisTab extends StatelessWidget {
           child: Padding(
             padding: const EdgeInsets.all(12),
             child: Column(children: [
-              RadarChart(axes: [for (final o in rep.outcomes) (o.code, o.rate)]),
+              ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 440),
+                child: RadarChart(axes: [for (final o in rep.outcomes) (o.code, o.rate)]),
+              ),
               Text(tr('Yeşil alan: sınıfın doğru oranı · sarı çizgi: %70 hedef'),
                   style: t.textTheme.bodySmall?.copyWith(color: muted)),
             ]),
@@ -1305,7 +1394,7 @@ class _AnalysisTab extends StatelessWidget {
           ),
         ),
       if (rep.outcomes.isNotEmpty) ...[
-        SectionTitle(tr('Kazanım ısı haritası')),
+        SectionTitle(tr('Kazanım ısı haritası'), full: true),
         Card(
           clipBehavior: Clip.antiAlias,
           child: SingleChildScrollView(
@@ -1321,10 +1410,10 @@ class _AnalysisTab extends StatelessWidget {
           child: Text(tr('{0} öğrenci ile madde istatistikleri güvenilir değildir; yol gösterici olarak okuyun.', [results.length]),
               style: t.textTheme.bodySmall?.copyWith(color: NColors.amber)),
         ),
-      SectionTitle(tr('En çok yanlış yapılan sorular')),
-      for (final it in worst.take(5)) Padding(padding: const EdgeInsets.only(bottom: 10), child: itemCard(it)),
-      SectionTitle(tr('Tüm sorular')),
-      for (final it in items) Padding(padding: const EdgeInsets.only(bottom: 10), child: itemCard(it)),
+      SectionTitle(tr('En çok yanlış yapılan sorular'), full: true),
+      AutoGrid(minItemWidth: 380, children: [for (final it in worst.take(5)) itemCard(it)]),
+      SectionTitle(tr('Tüm sorular'), full: true),
+      AutoGrid(minItemWidth: 380, children: [for (final it in items) itemCard(it)]),
     ]);
   }
 

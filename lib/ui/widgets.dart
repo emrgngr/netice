@@ -103,7 +103,9 @@ void toast(BuildContext context, String msg) {
 class SectionTitle extends StatelessWidget {
   final String text;
   final Widget? trailing;
-  const SectionTitle(this.text, {super.key, this.trailing});
+  /// Geniş ekrandaki iki sütunlu düzende (PanelBoard) bu bölüm tüm genişliği kaplar.
+  final bool full;
+  const SectionTitle(this.text, {super.key, this.trailing, this.full = false});
 
   @override
   Widget build(BuildContext context) => Padding(

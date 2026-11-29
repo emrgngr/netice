@@ -84,6 +84,12 @@ class AppStore extends ChangeNotifier {
   /// Okuma melodisi: 'kristal', 'marimba' veya 'yumusak'.
   String scanMelody = 'kristal';
 
+  /// Okunamayan kâğıt / tespit edilemeyen öğrenci (kırmızı X) uyarı sesi.
+  bool errorSound = true;
+
+  /// Uyarı sesi: 'alcalan', 'cift' veya 'tok'.
+  String errorMelody = 'alcalan';
+
   /// Kâğıt okununca (ya da okunamayınca) telefon titresin mi.
   bool scanVibrate = true;
 
@@ -395,6 +401,8 @@ class AppStore extends ChangeNotifier {
         'splashSound': splashSound,
         'scanSound': scanSound,
         'scanMelody': scanMelody,
+        'errorSound': errorSound,
+        'errorMelody': errorMelody,
         'scanVibrate': scanVibrate,
         'themeMode': themeMode,
         'promoHiddenUntil': promoHiddenUntil?.toIso8601String(),
@@ -476,6 +484,8 @@ class AppStore extends ChangeNotifier {
     splashSound = j['splashSound'] as bool? ?? splashSound;
     scanSound = j['scanSound'] as bool? ?? scanSound;
     scanMelody = j['scanMelody'] as String? ?? scanMelody;
+    errorSound = j['errorSound'] as bool? ?? errorSound;
+    errorMelody = j['errorMelody'] as String? ?? errorMelody;
     scanVibrate = j['scanVibrate'] as bool? ?? scanVibrate;
     final tm = j['themeMode'];
     if (tm == 'system' || tm == 'light' || tm == 'dark') themeMode = tm as String;
@@ -623,6 +633,16 @@ class AppStore extends ChangeNotifier {
 
   void setScanMelody(String v) {
     scanMelody = v;
+    _changed();
+  }
+
+  void setErrorSound(bool v) {
+    errorSound = v;
+    _changed();
+  }
+
+  void setErrorMelody(String v) {
+    errorMelody = v;
     _changed();
   }
 
@@ -843,6 +863,10 @@ class AppStore extends ChangeNotifier {
       final i = students.indexWhere((x) => x.className == s.className && x.number == s.number);
       if (i >= 0 && students[i].parentPhone != s.parentPhone) students[i] = students[i].copyWith(parentPhone: s.parentPhone);
     }
+    for (final s in list.where((s) => s.nationalId.isNotEmpty && s.number.isNotEmpty)) {
+      final i = students.indexWhere((x) => x.className == s.className && x.number == s.number);
+      if (i >= 0) students[i] = students[i].copyWith(nationalId: s.nationalId);
+    }
     for (final s in list.where((s) => s.parentLanguage.isNotEmpty && s.number.isNotEmpty)) {
       final i = students.indexWhere((x) => x.className == s.className && x.number == s.number);
       if (i >= 0) students[i] = students[i].copyWith(parentLanguage: s.parentLanguage);
@@ -910,6 +934,16 @@ class AppStore extends ChangeNotifier {
       exams[i] = exam;
     } else {
       exams.insert(0, exam);
+    }
+    _changed();
+  }
+
+  /// Formda kodlanacak bilgileri sınava ve (ortak sınavsa) diğer şubelerin
+  /// sınavlarına kaydeder: aynı form her şubede aynı düzende basılır.
+  void setIdFields(Exam exam, IdFields ids) {
+    for (var i = 0; i < exams.length; i++) {
+      final e = exams[i];
+      if (e.id == exam.id || (exam.commonId != null && e.commonId == exam.commonId)) exams[i] = e.copyWith(idFields: ids);
     }
     _changed();
   }
@@ -984,12 +1018,21 @@ class AppStore extends ChangeNotifier {
     final code = r.code;
     final other = code == null ? null : examByCode(code);
     // Yalnızca aynı yapıdaki (soru/şık sayısı) sınava yönlendirilir; okuma o yapıya göre yapıldı.
-    final target = other != null &&
-            other.questionCount == exam.questionCount &&
-            other.choiceCount == exam.choiceCount &&
-            other.bookletCount == exam.bookletCount
-        ? other
-        : exam;
+    bool sameShape(Exam e) =>
+        e.questionCount == exam.questionCount && e.choiceCount == exam.choiceCount && e.bookletCount == exam.bookletCount;
+    var target = other != null && sameShape(other) ? other : exam;
+    // İsimsiz formda öğrencinin kodladığı sınıf/şube aynı ortak sınavın başka
+    // bir şubesini gösteriyorsa kâğıt o şubenin sınavına kaydedilir.
+    final group = r.group;
+    if (group != null && !group.contains('?') && code?.studentNumber == null && target.commonId != null) {
+      final g = groupKey(group);
+      if (g.isNotEmpty && groupKey(target.className) != g) {
+        final sib = exams
+            .where((e) => e.commonId == target.commonId && e.id != target.id && sameShape(e) && groupKey(e.className) == g)
+            .firstOrNull;
+        if (sib != null) target = sib;
+      }
+    }
     Student? st;
     final numbers = [
       if (r.studentNumber != null) int.tryParse(r.studentNumber!),
@@ -1000,8 +1043,22 @@ class AppStore extends ChangeNotifier {
       st = studentsOf(target.className).where((s) => int.tryParse(s.number) == n).firstOrNull;
       if (st != null) break;
     }
-    // Numara yoksa ya da listede yoksa: formun ad soyad alanından okunan ad.
+    // Numara yoksa ya da listede yoksa: kimlik numarası (T.C. kimlik no vb.).
+    String? auto;
+    if (st == null && r.nationalId != null) {
+      final (found, exact) = studentByNationalId(target.className, r.nationalId!);
+      st = found;
+      if (found != null && !exact) auto = 'id';
+    }
+    // Sonra formun ad soyad alanından okunan ad.
     if (st == null && r.name != null) st = studentByReadName(target.className, r.name!);
+    // Numara eksik kodlanmışsa: okunan rakamlara (ve ada) uyan, kâğıdı henüz
+    // gelmemiş tek öğrenci sınıf listesinden bulunur.
+    if (st == null) {
+      final (found, how) = inferStudent(target, r.numberPattern ?? r.studentNumber, r.name);
+      st = found;
+      auto = how;
+    }
     final codeBooklet = code?.resolve(FormCode.examCodeOf(target.id))?.booklet;
     var booklet = target.hasBooklets ? (r.booklet ?? codeBooklet ?? 0) : 0;
     if (booklet >= target.bookletCount) booklet = 0;
@@ -1044,10 +1101,12 @@ class AppStore extends ChangeNotifier {
       answers: answers,
       booklet: booklet,
       openScores: openScores,
-      readNumber: studentId == null ? (r.numberPattern ?? r.studentNumber) : null,
-      readName: studentId == null ? r.name : null,
+      readNumber: studentId == null || auto != null ? (r.numberPattern ?? r.studentNumber) : null,
+      readName: studentId == null || auto != null ? r.name : null,
       fields: r.fields,
       mini: r.mini,
+      classicForm: target.idFields.any && !r.mini && !r.idForm && target.templateId == null && !target.kidForm,
+      autoMatch: studentId == null ? null : auto,
     );
     sheets.add(sheet);
     _changed();
@@ -1069,15 +1128,20 @@ class AppStore extends ChangeNotifier {
   Future<Sheet?> attachSheetImage(Sheet sheet, Uint8List jpeg) async {
     final d = _imageDir;
     if (d == null) return null;
-    final i = sheets.indexOf(sheet);
-    if (i < 0) return null;
+    // Kâğıt bu arada başka bir hâle geçmiş olabilir (ör. sınıf listesinden
+    // öğrencisi bulundu): aynı cevap listesini taşıyan kâğıt aranır.
+    int find() {
+      final i = sheets.indexOf(sheet);
+      return i >= 0 ? i : sheets.indexWhere((s) => identical(s.answers, sheet.answers));
+    }
+    if (find() < 0) return null;
     await d.create(recursive: true);
     final id = '${DateTime.now().microsecondsSinceEpoch.toRadixString(36)}${_rnd.nextInt(1 << 20).toRadixString(36)}';
     await File('${d.path}${Platform.pathSeparator}$id.jpg').writeAsBytes(jpeg, flush: true);
-    _deleteImage(sheet);
-    final j = sheets.indexOf(sheet);
+    final j = find();
     if (j < 0) return null;
-    final updated = sheet.copyWith(imageId: id);
+    _deleteImage(sheets[j]);
+    final updated = sheets[j].copyWith(imageId: id);
     sheets[j] = updated;
     _changed();
     return updated;
@@ -1149,8 +1213,94 @@ class AppStore extends ChangeNotifier {
       _deleteImage(old);
     }
     sheets.removeWhere((s) => s.examId == sheet.examId && s.studentId == studentId && !identical(s, sheet));
-    sheets[sheets.indexOf(sheet)] = sheet.copyWith(studentId: studentId);
+    sheets[sheets.indexOf(sheet)] = sheet.copyWith(studentId: studentId, clearAutoMatch: true);
     _changed();
+  }
+
+  /// Numarası eksik/okunamayan kâğıdın sahibini sınıf listesinden bulur.
+  /// Yalnız bu sınavda kâğıdı olmayan öğrencilere bakılır:
+  /// - okunan rakamlara ('?' her rakama uyar, en az 2 rakam okunmuş) uyan tek öğrenci → 'number';
+  /// - birden çok uyan varsa ya da numara hiç yoksa okunan ada en yakın tek öğrenci → 'name'.
+  (Student?, String?) inferStudent(Exam exam, String? pattern, String? name) {
+    final taken = sheetsOf(exam.id).map((s) => s.studentId).whereType<String>().toSet();
+    final free = studentsOf(exam.className).where((s) => !taken.contains(s.id)).toList();
+    if (free.isEmpty) return (null, null);
+    var cands = free;
+    final known = pattern == null ? 0 : pattern.split('').where((c) => c != '?').length;
+    if (pattern != null && known >= 2) {
+      cands = free.where((s) => numberDistance(pattern, s.number) == 0).toList();
+      if (cands.length == 1) return (cands.first, 'number');
+      if (cands.isEmpty) return (null, null);
+    }
+    if (name == null) return (null, null);
+    final letters = normalizeName(name.replaceAll('?', '')).length;
+    if (letters < 4) return (null, null);
+    final scored = [
+      for (final s in cands)
+        if (nameDistance(name, s.fullName) case final d?) (s, d)
+    ]..sort((a, b) => a.$2.compareTo(b.$2));
+    if (scored.isEmpty || scored.first.$2 > 2) return (null, null);
+    // En yakın ad açık farkla öne çıkmalı.
+    if (scored.length > 1 && scored[1].$2 <= scored.first.$2 + 1) return (null, null);
+    return (scored.first.$1, 'name');
+  }
+
+  /// Okuma bittikten sonra eşleşmeyen kâğıtları sınıf listesinden tamamlar.
+  /// Önce okunan rakam/ada uyan tek öğrenci aranır; sonra eleme yapılır:
+  /// eşleşmeyen kâğıt sayısı kâğıdı gelmeyen öğrenci sayısına eşitse (ör. 41
+  /// kişilik sınıfta 40 kâğıt eşleşti, 1 kâğıt eşleşmedi ve 1 öğrenci kaldı)
+  /// kâğıt o öğrenciye verilir. Çakışan (başkasının numarasını taşıyan)
+  /// kâğıtlara dokunulmaz. Dönen: eski kâğıt → öğrenciye verilen yeni hâli.
+  Map<Sheet, Sheet> resolveUnmatched(Exam exam) {
+    final done = <Sheet, Sheet>{};
+    void give(Sheet sheet, Student st, String how) {
+      final i = sheets.indexOf(sheet);
+      if (i < 0) return;
+      final updated = sheet.copyWith(studentId: st.id, autoMatch: how);
+      sheets[i] = updated;
+      done[sheet] = updated;
+    }
+
+    List<Sheet> open() => sheetsOf(exam.id).where((s) => s.studentId == null && conflictOwner(s) == null).toList();
+    var changed = true;
+    while (changed) {
+      changed = false;
+      for (final u in open()) {
+        final (st, how) = inferStudent(exam, u.readNumber, u.readName);
+        if (st != null) {
+          give(u, st, how!);
+          changed = true;
+        }
+      }
+      if (changed) continue;
+      final u = open();
+      final m = missingStudents(exam);
+      if (u.isEmpty || u.length != m.length) break;
+      // Her kâğıdın uyabileceği öğrenciler: okunan rakamlardan en çok biri
+      // farklı (tek kâğıt kaldıysa rakam şartı yok), ad belirgin şekilde farklı değil.
+      bool fits(Sheet sh, Student st) {
+        final read = sh.readNumber;
+        final d = read == null ? null : numberDistance(read, st.number);
+        if (u.length > 1 && d != null && d > 1) return false;
+        final nm = sh.readName;
+        if (nm != null && normalizeName(nm.replaceAll('?', '')).length >= 6) {
+          final nd = nameDistance(nm, st.fullName);
+          if (nd != null && nd > 4) return false;
+        }
+        return true;
+      }
+
+      for (final sh in u) {
+        final c = m.where((st) => fits(sh, st)).toList();
+        if (c.length == 1 && u.where((o) => fits(o, c.first)).length == 1) {
+          give(sh, c.first, 'list');
+          changed = true;
+          break;
+        }
+      }
+    }
+    if (done.isNotEmpty) _changed();
+    return done;
   }
 
   /// Okunan numarası birebir tutan ve bu sınavda zaten kâğıdı olan öğrenci
@@ -1169,6 +1319,39 @@ class AppStore extends ChangeNotifier {
   List<Student> missingStudents(Exam exam) {
     final have = sheetsOf(exam.id).map((s) => s.studentId).toSet();
     return studentsOf(exam.className).where((s) => !have.contains(s.id)).toList();
+  }
+
+  /// Okunan kimlik numarasına uyan öğrenci. Tam okunduysa birebir eşleşen
+  /// (exact = true); bir-iki hanesi okunamadıysa ('?') kalan hanelere uyan
+  /// tek öğrenci (exact = false). Kimlik numarası girilmemiş öğrenciler atlanır.
+  (Student?, bool) studentByNationalId(String className, String read) {
+    final list = studentsOf(className).where((s) => s.nationalId.isNotEmpty).toList();
+    if (list.isEmpty) return (null, false);
+    String id(Student s) => IdFields.normalizeId(s.nationalId);
+    if (!read.contains('?')) {
+      final hit = list.where((s) => id(s) == read).toList();
+      return (hit.length == 1 ? hit.first : null, true);
+    }
+    final known = read.split('').where((c) => c != '?').length;
+    if (known < read.length - 2 || known < 4) return (null, false);
+    bool fits(String id) {
+      if (id.length != read.length) return false;
+      for (var i = 0; i < read.length; i++) {
+        if (read[i] != '?' && read[i] != id[i]) return false;
+      }
+      return true;
+    }
+
+    final hit = list.where((s) => fits(id(s))).toList();
+    return (hit.length == 1 ? hit.first : null, false);
+  }
+
+  /// Sınıf/şube karşılaştırması için: "9-A", "9/A", "9. Sınıf A Şubesi" → "9A";
+  /// "09" → "9".
+  static String groupKey(String s) {
+    var u = s.toUpperCase().replaceAll(RegExp(r'SINIF[Iİ]?|ŞUBES[Iİ]|ŞUBE|CLASS|GRADE|GRU[PB]'), '');
+    u = u.replaceAll(RegExp(r'[^\p{L}\p{N}]', unicode: true), '');
+    return u.replaceFirst(RegExp(r'^0+(?=\d)'), '');
   }
 
   /// Ad karşılaştırması için: büyük harf, yalnız harfler. I/İ/ı/i aynı sayılır:
@@ -1455,13 +1638,24 @@ ReadSpec specFor(AppStore store, Exam exam) => ReadSpec(
       digits: exam.numberDigits,
       template: exam.kidForm ? null : store.templateById(exam.templateId),
       kids: exam.kidForm,
+      ids: exam.idFields,
     );
 
+/// Sınavın formuna basılacak kimlik alanları: seçilenler forma sığmıyorsa
+/// (soru sayısı sonradan artırıldıysa) klasik form basılır.
+IdFields formIdsOf(Exam exam) => exam.kidForm || exam.templateId != null
+    ? IdFields.none
+    : FormLayout.fittingIds(exam.idFields, questions: exam.questionCount, digits: exam.numberDigits, booklets: exam.bookletCount);
+
 /// Sınavın A4 formu ya da (kâğıt kısa quiz formuysa) çeyrek A4 formu yerleşimi.
-FormLayout layoutFor(Exam exam, {bool mini = false}) => mini && exam.questionCount <= MiniFormLayout.maxQuestionsFor(exam.numberDigits)
+FormLayout layoutFor(Exam exam, {bool mini = false, bool classic = false}) => mini && exam.questionCount <= MiniFormLayout.maxQuestionsFor(exam.numberDigits)
     ? MiniFormLayout(questionCount: exam.questionCount, choiceCount: exam.choiceCount, digits: exam.numberDigits)
     : FormLayout(
-        questionCount: exam.questionCount, choiceCount: exam.choiceCount, booklets: exam.bookletCount, digits: exam.numberDigits);
+        questionCount: exam.questionCount,
+        choiceCount: exam.choiceCount,
+        booklets: exam.bookletCount,
+        digits: exam.numberDigits,
+        ids: classic ? IdFields.none : formIdsOf(exam));
 
 /// Sınav çeyrek A4 kısa quiz formuyla basılabilir mi?
 bool miniFormAllowed(Exam exam) =>

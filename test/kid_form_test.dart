@@ -116,6 +116,15 @@ void main() {
     expectAnswers(r);
   });
 
+  test('yan taranıp dikey sayfaya sığdırılmış tarama (dosyadan) okunur', () {
+    final spec = ReadSpec(questions: 10, choices: 3, kids: true);
+    for (final angle in [90, 270]) {
+      final side = img.copyRotate(page(l, answers: answers), angle: angle);
+      final squeezed = img.copyResize(side, width: side.height, height: side.width);
+      expectAnswers(readSheet(gray(squeezed), spec, fromFile: true));
+    }
+  });
+
   test('kutu yoksa anlaşılır hata verir', () {
     final im = img.Image(width: 800, height: 1100, numChannels: 3)..clear(img.ColorRgb8(255, 255, 255));
     img.fillRect(im, x1: 50, y1: 50, x2: 90, y2: 90, color: img.ColorRgb8(0, 0, 0));

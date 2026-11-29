@@ -10,13 +10,13 @@ import 'package:printing/printing.dart';
 import '../core/models.dart';
 import '../core/pdf_pages.dart';
 import '../core/scoring.dart';
-import '../core/store.dart' show ScanStatus, specFor;
+import '../core/store.dart' show AppStore, ScanStatus, specFor;
 import '../main.dart';
 import '../omr/form_layout.dart';
 import '../omr/form_raster.dart';
 import '../omr/omr_reader.dart';
 import '../omr/sheet_reader.dart';
-import 'review_screen.dart' show unmatchedLabel;
+import 'review_screen.dart' show autoMatchNote, unmatchedLabel, unmatchedReason;
 import 'scan_feedback.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -26,17 +26,25 @@ import '../l10n/l10n.dart';
 /// toplu okuma. Kamerayla seri mod bir sonraki adımda eklenecek.
 class ScanScreen extends StatefulWidget {
   final String examId;
-  const ScanScreen({super.key, required this.examId});
+
+  /// Yalnız önizleme görselleri için: listeye hazır satırlar
+  /// (kaynak, kâğıt; kâğıt yoksa hata metni ve okunamayan bölge).
+  @visibleForTesting
+  final List<(String, Sheet?, String?, String?)>? preview;
+  const ScanScreen({super.key, required this.examId, this.preview});
 
   @override
   State<ScanScreen> createState() => _ScanScreenState();
 }
 
-/// Bu oturumda okunan bir kâğıt (okunamayanlar listeye girmez).
+/// Bu oturumda okunan bir kâğıt. Form hiç okunamadıysa [sheet] null olur ve
+/// yalnız bu ekranda kırmızı X ile gösterilir (kaydedilmez).
 class _ScanEntry {
   final String source;
-  final Sheet sheet;
-  _ScanEntry(this.source, {required this.sheet});
+  final Sheet? sheet;
+  final String? error;
+  final String? region;
+  _ScanEntry(this.source, {this.sheet, this.error, this.region});
 }
 
 /// Toplu okumada sırayla işlenecek bir dosya.
@@ -50,7 +58,10 @@ class _Input {
 class _ScanScreenState extends State<ScanScreen> {
   /// Yalnız okunan kâğıtlar listelenir; okunamayanlar kaydedilmez,
   /// kısa bir uyarıyla geçilir ve sayısı özet satırında görünür.
-  final List<_ScanEntry> _entries = [];
+  late final List<_ScanEntry> _entries = [
+    for (final (src, sheet, err, region) in widget.preview ?? const <(String, Sheet?, String?, String?)>[])
+      _ScanEntry(src, sheet: sheet, error: err, region: region),
+  ];
   int _failed = 0;
   final _flash = ValueNotifier<int>(0);
 
@@ -61,10 +72,25 @@ class _ScanScreenState extends State<ScanScreen> {
   }
 
   /// Okunamayan dosya/sayfa: listeye eklenmez, tek dosyada kısa uyarı.
-  void _fail(String source, String message) {
+  void _fail(String source, String message, {String? region}) {
     _failed++;
     ScanFeedback.failed(StoreScope.of(context));
     if (_batchTotal <= 1) toast(context, '$source: $message');
+    setState(() => _entries.insert(0, _ScanEntry(source, error: message, region: region ?? tr('dosya açılamadı'))));
+  }
+
+  /// Eşleşmeyen kâğıtları sınıf listesinden tamamlar (eksik numara, eleme).
+  void _resolve(Iterable<String> examIds) {
+    final store = StoreScope.of(context);
+    var n = 0;
+    for (final id in examIds.toSet()) {
+      final e = store.examById(id);
+      if (e != null) n += store.resolveUnmatched(e).length;
+    }
+    if (n > 0 && mounted) {
+      toast(context, tr('{0} kâğıdın sahibi sınıf listesinden bulundu.', [n]));
+      setState(() {});
+    }
   }
   bool _busy = false;
   String _status = '';
@@ -104,13 +130,19 @@ class _ScanScreenState extends State<ScanScreen> {
       if (sheet.examId != exam.id) {
         toast(context, tr('Bu kâğıt "{0}" sınavına ait; oraya kaydedildi.', [store.examById(sheet.examId)?.name]));
       }
-      ScanFeedback.success(store);
-      _flash.value++;
+      if (sheet.studentId == null) {
+        // Cevaplar okundu ama öğrenci bulunamadı: kırmızı X.
+        ScanFeedback.failed(store);
+      } else {
+        ScanFeedback.success(store);
+        _flash.value++;
+      }
       setState(() => _entries.insert(0, _ScanEntry(source, sheet: sheet)));
+      _resolve([sheet.examId]);
     } on OmrException catch (e) {
-      _fail(source, tr(e.message));
+      _fail(source, tr(e.message), region: _regionOf(e.message));
     } catch (e) {
-      _fail(source, tr('Okunamadı: {0}', [e]));
+      _fail(source, tr('Okunamadı: {0}', [e]), region: tr('formun tamamı'));
     }
   }
 
@@ -207,9 +239,16 @@ class _ScanScreenState extends State<ScanScreen> {
       }
     }
     if (!mounted) return;
-    final batch = _entries.sublist(0, _entries.length - startEntries);
-    final ok = batch.where((e) => !e.sheet.needsReview).length;
-    final review = batch.where((e) => e.sheet.needsReview).length;
+    final store = StoreScope.of(context);
+    final batch = [
+      for (final e in _entries.sublist(0, _entries.length - startEntries))
+        if (e.sheet != null) _current(store, e.sheet!)
+    ];
+    _resolve([_exam.id, ...batch.map((s) => s.examId)]);
+    final now = [for (final s in batch) _current(store, s)];
+    final ok = now.where((s) => !s.needsReview).length;
+    final unknown = now.where((s) => s.studentId == null).length;
+    final review = now.where((s) => s.studentId != null && s.needsReview).length;
     final err = _failed - startFailed;
     setState(() {
       _busy = false;
@@ -218,6 +257,7 @@ class _ScanScreenState extends State<ScanScreen> {
         if (_cancel) tr('Durduruldu'),
         tr('{0} okundu', [ok]),
         if (review > 0) tr('{0} kontrol bekliyor', [review]),
+        if (unknown > 0) tr('{0} öğrenci tespit edilemedi', [unknown]),
         if (err > 0) tr('{0} okunamadı', [err]),
       ].join(' · ');
       _onlyProblems = false;
@@ -252,9 +292,10 @@ class _ScanScreenState extends State<ScanScreen> {
     final read = store.sheetsOf(exam.id).length;
     final total = store.studentsOf(exam.className).length;
     final t = Theme.of(context);
-    final shown = _onlyProblems
-        ? _entries.where((e) => e.sheet.needsReview).toList()
-        : _entries;
+    bool problem(_ScanEntry e) => e.sheet == null || _current(store, e.sheet!).needsReview;
+    final shown = _onlyProblems ? _entries.where(problem).toList() : _entries;
+    // Kâğıdı henüz okunmayan öğrenciler (okunamayan form kimin olabilir?).
+    final missing = store.missingStudents(exam);
 
     return Scaffold(
       backgroundColor: NColors.darkBg,
@@ -313,7 +354,7 @@ class _ScanScreenState extends State<ScanScreen> {
                   padding: const EdgeInsets.symmetric(horizontal: 16),
                   child: Row(children: [
                     Expanded(child: Text(_status, style: const TextStyle(color: Colors.white70))),
-                    if (!_busy && _entries.any((e) => e.sheet.needsReview))
+                    if (!_busy && _entries.any(problem))
                       FilterChip(
                         label: Text(tr('Yalnızca sorunlular')),
                         selected: _onlyProblems,
@@ -344,28 +385,12 @@ class _ScanScreenState extends State<ScanScreen> {
                         padding: const EdgeInsets.symmetric(horizontal: 16),
                         itemCount: shown.length,
                         separatorBuilder: (_, _) => const SizedBox(height: 8),
-                        itemBuilder: (_, i) {
-                          final e = shown[i];
-                          final r = Scorer.score(exam, e.sheet);
-                          final st = students[e.sheet.studentId];
-                          final reviewN = e.sheet.answers.where((a) => a.needsReview).length;
-                          return Card(
-                            child: ListTile(
-                              leading: CircleAvatar(
-                                backgroundColor: (e.sheet.needsReview ? NColors.amber : NColors.emerald).withValues(alpha: 0.18),
-                                child: Icon(e.sheet.needsReview ? Icons.priority_high : Icons.check,
-                                    color: e.sheet.needsReview ? NColors.amber : NColors.emerald),
-                              ),
-                              title: Text(st == null ? unmatchedLabel(e.sheet) : '${st.fullName} · ${st.number}',
-                                  style: const TextStyle(fontWeight: FontWeight.w700)),
-                              subtitle: reviewN > 0
-                                  ? Text(tr('{0} işaret kontrol bekliyor', [reviewN]), style: const TextStyle(color: NColors.amber))
-                                  : DybText(r.correct, r.wrong, r.blank),
-                              trailing: Text(fmt1(r.score),
-                                  style: t.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w800, fontFeatures: tabular)),
-                            ),
-                          );
-                        },
+                        itemBuilder: (_, i) => _EntryCard(
+                          entry: shown[i],
+                          exam: exam,
+                          students: students,
+                          missing: missing,
+                        ),
                       ),
               ),
               Padding(
@@ -424,6 +449,113 @@ class _ScanScreenState extends State<ScanScreen> {
   }
 }
 
+/// Kâğıdın depodaki güncel hâli (görüntü eklendi, öğrencisi bulundu…).
+Sheet _current(AppStore store, Sheet s) =>
+    store.sheets.where((x) => identical(x, s)).firstOrNull ??
+    store.sheets.where((x) => identical(x.answers, s.answers)).firstOrNull ??
+    s;
+
+/// Okuma listesindeki bir satır: yeşil tik (okundu), turuncu ünlem (işaret
+/// kontrolü), kırmızı X (öğrenci tespit edilemedi ya da form okunamadı).
+/// Kırmızı X satırında formun okunamayan bölgesi ve olası öğrenciler yazılır.
+class _EntryCard extends StatelessWidget {
+  final _ScanEntry entry;
+  final Exam exam;
+  final Map<String, Student> students;
+  final List<Student> missing;
+  const _EntryCard({required this.entry, required this.exam, required this.students, required this.missing});
+
+  @override
+  Widget build(BuildContext context) {
+    final store = StoreScope.of(context);
+    final t = Theme.of(context);
+    final raw = entry.sheet;
+    Widget mark(Color c, IconData icon) => CircleAvatar(
+          backgroundColor: c.withValues(alpha: 0.18),
+          child: Icon(icon, color: c),
+        );
+    // Kırmızı X: dolu kırmızı daire, beyaz çarpı; kartın kenarı da kırmızı.
+    const redX = CircleAvatar(
+      backgroundColor: NColors.coral,
+      child: Icon(Icons.close_rounded, color: Colors.white, size: 26),
+    );
+    final redBorder = RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(16),
+      side: const BorderSide(color: NColors.coral, width: 2),
+    );
+    Widget line(String text, Color color, {bool bold = false}) => Padding(
+          padding: const EdgeInsets.only(top: 2),
+          child: Text(text, style: TextStyle(color: color, fontWeight: bold ? FontWeight.w600 : null, height: 1.35)),
+        );
+    // Form hiç okunamadı: kaynak, neden ve kâğıdı gelmeyen öğrenciler.
+    if (raw == null) {
+      return Card(
+        shape: redBorder,
+        child: ListTile(
+          leading: redX,
+          title: Text(tr('Form okunamadı'), style: const TextStyle(fontWeight: FontWeight.w700)),
+          subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            line(entry.source, t.colorScheme.onSurfaceVariant),
+            line(tr('Okunamayan bölge: {0}', [entry.region ?? tr('formun tamamı')]), NColors.coral, bold: true),
+            if (entry.error != null) line(entry.error!, t.colorScheme.onSurfaceVariant),
+            if (missing.isNotEmpty && missing.length <= 3)
+              line(tr('Kâğıdı henüz okunmayan: {0}', [missing.map((s) => '${s.fullName} (${s.number})').join(', ')]),
+                  t.colorScheme.onSurfaceVariant),
+          ]),
+        ),
+      );
+    }
+    final sheet = _current(store, raw);
+    final r = Scorer.score(exam, sheet);
+    final st = students[sheet.studentId];
+    final reviewN = sheet.answers.where((a) => a.needsReview).length;
+    if (st == null) {
+      final sug = store.suggestStudents(sheet);
+      return Card(
+        shape: redBorder,
+        child: ListTile(
+          leading: redX,
+          title: Text(tr('Öğrenci tespit edilemedi'), style: const TextStyle(fontWeight: FontWeight.w700)),
+          subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            line('${entry.source} · ${unmatchedLabel(sheet)}', t.colorScheme.onSurfaceVariant),
+            line(tr('Okunamayan bölge: {0}', [unmatchedReason(store, sheet)]), NColors.coral, bold: true),
+            if (sug.isNotEmpty)
+              line(tr('Olası öğrenci: {0}', [sug.map((s) => '${s.fullName} (${s.number})').join(', ')]),
+                  t.colorScheme.onSurfaceVariant),
+            line(tr('Sonuçlar > Kontrol bölümünden öğrenciyi seçebilirsiniz.'), t.colorScheme.onSurfaceVariant),
+          ]),
+          trailing: Text(fmt1(r.score),
+              style: t.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w800, fontFeatures: tabular)),
+        ),
+      );
+    }
+    final note = autoMatchNote(sheet);
+    final warn = reviewN > 0;
+    return Card(
+      child: ListTile(
+        leading: warn ? mark(NColors.amber, Icons.priority_high) : mark(NColors.emerald, Icons.check),
+        title: Text('${st.fullName} · ${st.number}', style: const TextStyle(fontWeight: FontWeight.w700)),
+        subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          if (note != null) line(note, NColors.emerald, bold: true),
+          warn
+              ? Text(tr('{0} işaret kontrol bekliyor', [reviewN]), style: const TextStyle(color: NColors.amber))
+              : DybText(r.correct, r.wrong, r.blank),
+        ]),
+        trailing: Text(fmt1(r.score),
+            style: t.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w800, fontFeatures: tabular)),
+      ),
+    );
+  }
+}
+
+/// Form hiç okunamadığında hangi bölgenin bulunamadığı (Türkçe ham hata metninden).
+String _regionOf(String raw) {
+  if (raw.startsWith('Cevap kutusu')) return tr('köşedeki cevap kutusu');
+  if (raw.startsWith('Kâğıt bulunamadı')) return tr('kâğıdın kenarları');
+  if (raw.contains('köşe')) return tr('formun dört köşesindeki siyah kareler');
+  return tr('formun tamamı');
+}
+
 GrayImage _rgbaToGray(Uint8List rgba, int w, int h) {
   final out = Uint8List(w * h);
   for (var i = 0, j = 0; i < out.length; i++, j += 4) {
@@ -439,7 +571,7 @@ class _Job {
 }
 
 (OmrResult, Uint8List?) _readJob(_Job j) {
-  final r = readSheet(j.image, j.spec);
+  final r = readSheet(j.image, j.spec, fromFile: true);
   Uint8List? jpeg;
   try {
     jpeg = sheetJpeg(j.image, r, j.spec);

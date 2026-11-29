@@ -365,6 +365,51 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ],
                     ),
                   ),
+                // Kırmızı X (okunamayan kâğıt / tespit edilemeyen öğrenci) uyarı sesi.
+                const Divider(height: 1),
+                SwitchListTile(
+                  key: const Key('uyari_sesi'),
+                  secondary: const IconBadge(Icons.cancel_outlined, color: NColors.coral),
+                  value: store.errorSound,
+                  onChanged: (v) {
+                    store.setErrorSound(v);
+                    if (v) ScanFeedback.playError(store.errorMelody);
+                  },
+                  title: Text(tr('Okunamayan kâğıt uyarı sesi'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                  subtitle: Text(tr('Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar')),
+                ),
+                if (store.errorSound)
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 0, 16, 14),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          tr('Uyarı sesi seçin (dinlemek için dokunun)'),
+                          style: TextStyle(fontSize: 12.5, color: Theme.of(context).colorScheme.onSurfaceVariant),
+                        ),
+                        const SizedBox(height: 8),
+                        Row(
+                          children: [
+                            for (final m in errorMelodies) ...[
+                              if (m != errorMelodies.first) const SizedBox(width: 8),
+                              Expanded(
+                                child: _MelodyOption(
+                                  key: Key('uyari_$m'),
+                                  label: errorMelodyName(m),
+                                  selected: store.errorMelody == m,
+                                  onTap: () {
+                                    store.setErrorMelody(m);
+                                    ScanFeedback.playError(m);
+                                  },
+                                ),
+                              ),
+                            ],
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
                 if (defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS) ...[
                   const Divider(height: 1),
                   SwitchListTile(

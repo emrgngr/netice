@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 import '../core/models.dart';
+import '../core/store.dart' show AppStore;
 import '../main.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -262,6 +263,46 @@ String unmatchedLabel(Sheet s) {
   final r = s.readNumber;
   final base = r == null ? tr('Öğrenci eşleşmedi') : tr('Öğrenci eşleşmedi · no {0}', [r.replaceAll('?', '•')]);
   return s.readName == null ? base : '$base · ${s.readName!.replaceAll('?', '•')}';
+}
+
+/// Okunamayan hanelerin sırası (soldan, 1'den), ör. "2, 5".
+String _digitPlaces(String read) =>
+    [for (var i = 0; i < read.length; i++) if (read[i] == '?') '${i + 1}'].join(', ');
+
+/// Öğrencisi bulunamayan kâğıtta formun hangi bölgesinin okunamadığı.
+String unmatchedReason(AppStore store, Sheet s) {
+  final owner = store.conflictOwner(s);
+  if (owner != null) {
+    return tr('Öğrenci numarası alanı: bu numara {0} adlı öğrencinin kâğıdında da var', [owner.fullName]);
+  }
+  final read = s.readNumber;
+  final parts = <String>[
+    if (read == null)
+      tr('Öğrenci numarası alanı boş ya da okunamadı')
+    else if (read.contains('?'))
+      tr('Öğrenci numarası alanı: okunamayan hane {0} (boş ya da çift işaret)', [_digitPlaces(read)])
+    else
+      tr('Öğrenci numarası alanı: {0} numarası sınıf listesinde yok', [read]),
+    if (s.readName != null && s.readName!.contains('?')) tr('Ad soyad alanında okunamayan harfler var'),
+  ];
+  return parts.join(' · ');
+}
+
+/// Sınıf listesinden bulunan kâğıt için kısa açıklama.
+String? autoMatchNote(Sheet s) {
+  final read = s.readNumber;
+  final why = read == null
+      ? tr('numara kodlanmamıştı')
+      : read.contains('?')
+          ? tr('numaranın eksik hanesi: {0}', [_digitPlaces(read)])
+          : tr('numara hatalı kodlanmıştı');
+  return switch (s.autoMatch) {
+    'number' => tr('Sınıf listesinden bulundu · {0}', [why]),
+    'name' => tr('Okunan addan bulundu · {0}', [why]),
+    'id' => tr('Kimlik numarasından bulundu · {0}', [why]),
+    'list' => tr('Sınıf listesinden bulundu · kâğıdı gelmeyen tek öğrenci · {0}', [why]),
+    _ => null,
+  };
 }
 
 /// Öğrenci numarasını, okunan numarayla farklı rakamları vurgulayarak gösterir.

@@ -44,6 +44,13 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.2', [
+        ReleaseItem(tr('Geri tuşu artık her sayfada bir önceki sayfaya döner.')),
+        ReleaseItem(tr('Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.')),
+        ReleaseItem(tr('Yan taranmış optik formlar da okunur.')),
+        ReleaseItem(tr('Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.')),
+        ReleaseItem(tr('Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve kimlik numarası kodlatılabilir: T.C. kimlik no, yabancı kimlik no, harfli pasaport/belge no ya da 32 ülkenin kimlik biçimi; ad soyadlı formlar 100 soruya kadar basılabilir.')),
+      ]),
       ReleaseNote('1.0.1', [
         ReleaseItem(tr('Pro artık bir telefonda ve bir bilgisayarda kullanılabilir; cihaz değiştirince Pro\'yu yeni cihaza taşıyabilirsiniz.')),
         ReleaseItem(tr('Fiyatlar ve kampanya indirimleri mağazadaki fiyatla aynı gösterilir.')),

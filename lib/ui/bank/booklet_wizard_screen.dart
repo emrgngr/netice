@@ -308,9 +308,14 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
     final steps = [tr('Sorular'), tr('Görünüm'), tr('Kitapçık'), tr('Önizleme')];
     final t = Theme.of(context);
     return PopScope(
-      canPop: _saved || _ids.isEmpty,
+      // Geri tuşu önce bir önceki adıma döner (Önizleme → Kitapçık → …).
+      canPop: _step == 0 && (_saved || _ids.isEmpty),
       onPopInvokedWithResult: (popped, _) async {
         if (popped) return;
+        if (_step > 0) {
+          setState(() => _step--);
+          return;
+        }
         final r = await showDialog<String>(
           context: context,
           builder: (ctx) => AlertDialog(

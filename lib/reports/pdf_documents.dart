@@ -159,7 +159,12 @@ Future<Uint8List> buildClassFormsPdf(List<(Exam, List<Student>)> groups,
   final doc = pw.Document(theme: fonts.theme, title: tr('{0} · optik form', [first.name]), author: tr('Netice'));
   for (final (exam, students) in groups) {
     final layout = FormLayout(
-        questionCount: exam.questionCount, choiceCount: exam.choiceCount, booklets: exam.bookletCount, digits: exam.numberDigits);
+        questionCount: exam.questionCount,
+        choiceCount: exam.choiceCount,
+        booklets: exam.bookletCount,
+        digits: exam.numberDigits,
+        ids: FormLayout.fittingIds(exam.idFields,
+            questions: exam.questionCount, digits: exam.numberDigits, booklets: exam.bookletCount));
     final pages = students.isEmpty ? List<Student?>.filled(math.max(1, blankCopies), null) : students.cast<Student?>();
     for (var i = 0; i < pages.length; i++) {
       final s = pages[i];
@@ -386,202 +391,323 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
   }
   g.fillPath();
 
-  // ---- Bilgi alanları (sol blok) ----
-  const l = 24.0;
-  final r = layout.infoRight;
-  final c1 = l + (r - l) * 0.346, c2 = l + (r - l) * 0.654;
-  if (key) {
-    field(tr('BU KÂĞIT'), tr('CEVAP ANAHTARIDIR · öğrenciye dağıtmayın'), l, 22, r, valueColor: _coral);
-  } else {
-    field(tr('ADI SOYADI'), s?.fullName ?? '', l, 22, r);
-  }
-  field(tr('SINIFI / ŞUBESİ'), key ? exam.className : (s?.className ?? ''), l, 32.5, c1);
-  field(tr('OKUL NO'), key ? '—' : (s?.number ?? ''), c1 + 2, 32.5, c2);
-  field(tr('SINAV TARİHİ'), _date(exam.date), c2 + 2, 32.5, r, bold: false);
-  field(tr('SINAV'), exam.name, l, 43, r);
-  field(tr('OKUL'), school.name.trim(), l, 53.5, c2, bold: false);
-  field(tr('DERS'), school.subject.trim(), c2 + 2, 53.5, r, bold: false);
-
-  // Öğretmen kutucukları.
-  final cells = key
-      ? [
-          (tr('SORU'), '${exam.questionCount}'),
-          (tr('ŞIK'), '${exam.choiceCount}'),
-          (tr('TOPLAM PUAN'), exam.rule.maxScore == exam.rule.maxScore.roundToDouble()
-              ? '${exam.rule.maxScore.round()}'
-              : _f1(exam.rule.maxScore)),
-          (tr('İPTAL'), '${exam.questions.where((q) => q.cancelled).length}'),
-          (tr('KAZANIM'), '${exam.questions.map((q) => q.outcomeCode).whereType<String>().toSet().length}'),
-        ]
-      : [(tr('DOĞRU'), ''), (tr('YANLIŞ'), ''), (tr('BOŞ'), ''), (tr('NET'), ''), (tr('PUAN'), '')];
-  text(key ? tr('SINAV BİLGİSİ') : tr('ÖĞRETMEN DOLDURUR'), l, 66.2, 6.8, bold: true, color: _label);
-  final cw = (r - l - 4 * 1.5) / 5;
-  for (var i = 0; i < cells.length; i++) {
-    final x0 = l + i * (cw + 1.5);
-    box(x0, 67.5, x0 + cw, 76, fill: key ? null : _tint);
-    text(cells[i].$1, x0 + 1.6, 70.6, fitPt(cells[i].$1, 6.4, cw - 3.2, bold: true), bold: true, color: _label);
-    if (cells[i].$2.isNotEmpty) text(cells[i].$2, x0 + cw - 2, 74.6, 9, bold: true, right: true);
-  }
-
-  // Doldurma örneği ve kısa yönerge. Kitapçık kutusu varsa yönerge onun
-  // soluna sığacak kadar küçültülür (uzun dillerde ve 3+ kitapçıkta).
-  final guideRight = layout.hasBooklets
-      ? layout.bookletBubble(0).x - (layout.booklets <= 2 ? 6.0 : 4.6) - 2
-      : r;
-  double fit(List<String> lines, double pt) {
-    var size = pt;
-    while (size > 5.4 && lines.any((t) => width(t, size) > guideRight - l)) {
-      size -= 0.2;
-    }
-    return size;
-  }
-
-  text(key ? tr('ÖĞRETMEN İÇİN') : tr('NASIL DOLDURULUR?'), l, 81, 6.8, bold: true, color: _label);
-  if (key) {
-    final lines = keyFilled
-        ? [
-            tr('Doğru şıklar Netice tarafından karartıldı.'),
-            tr('Bu sayfa kontrol ve arşiv içindir; okunaklı'),
-            tr('anahtar listesi son sayfadadır.'),
-          ]
-        : [
-            tr('Her sorunun doğru şıkkını karartın.'),
-            tr('Sonra Sınav ayarları › Anahtarı fotoğraftan'),
-            tr('oku ile çekin; anahtar kendiliğinden girilir.'),
-          ];
-    final pt = fit(lines, 7.4);
-    for (var i = 0; i < lines.length; i++) {
-      text(lines[i], l, 85.6 + i * 3.6, pt, color: _ink);
-    }
-  } else {
-    // Örnek daireler küçük çizilir (okuma motorunun köşe arayışına karışmasın).
-    const er = 1.7;
-    void sample(double cx, double cy, {bool fill = false}) {
-      g.setStrokeColor(PdfColors.grey600);
-      g.setLineWidth(0.5);
-      g.drawEllipse(x(cx), y(cy), er * mm, er * mm);
-      g.strokePath();
-      if (fill) {
-        g.setFillColor(const PdfColor.fromInt(0xFF1F1F1F));
-        g.drawEllipse(x(cx), y(cy), er * 0.95 * mm, er * 0.95 * mm);
-        g.fillPath();
-      }
-    }
-
-    text(tr('Doğru:'), l, 86.4, 7.2, bold: true, color: _emerald);
-    sample(l + 11.4, 85.4, fill: true);
-    text(tr('Yanlış:'), l + 17, 86.4, 7.2, bold: true, color: _coral);
-    final wx = [l + 28, l + 33.5, l + 39, l + 44.5];
-    for (final cx in wx) {
-      sample(cx, 85.4);
-    }
-    g.setStrokeColor(const PdfColor.fromInt(0xFF1F1F1F));
-    g.setLineWidth(0.6);
-    // ✓
-    g.moveTo(x(wx[0] - 0.9), y(85.4));
-    g.lineTo(x(wx[0] - 0.2), y(86.2));
-    g.lineTo(x(wx[0] + 1.0), y(84.5));
-    // ×
-    g.moveTo(x(wx[1] - 0.9), y(84.5));
-    g.lineTo(x(wx[1] + 0.9), y(86.3));
-    g.moveTo(x(wx[1] + 0.9), y(84.5));
-    g.lineTo(x(wx[1] - 0.9), y(86.3));
-    // —
-    g.moveTo(x(wx[3] - 1.0), y(85.4));
-    g.lineTo(x(wx[3] + 1.0), y(85.4));
-    g.strokePath();
-    // nokta
-    g.setFillColor(const PdfColor.fromInt(0xFF1F1F1F));
-    g.drawEllipse(x(wx[2]), y(85.4), 0.45 * mm, 0.45 * mm);
-    g.fillPath();
-    final guide = [
-      tr('Daireyi taşırmadan tamamen karartın.'),
-      tr('Değiştirirken eskisini iyice silin.'),
-      tr('Kenardaki siyah karelere yazmayın, kâğıdı katlamayın.'),
-    ];
-    final pt = fit(guide, 7.2);
-    for (var i = 0; i < guide.length; i++) {
-      text(guide[i], l, 90.8 + i * 3.25, pt, color: _ink);
-    }
-  }
-
-  // ---- Kitapçık türü ----
-  if (layout.hasBooklets) {
-    final a = layout.bookletBubble(0), b = layout.bookletBubble(layout.bookletColumns - 1);
-    final twoRows = layout.bookletRows > 1;
-    final pad = layout.booklets <= 2 ? 6.0 : 4.6;
-    box(a.x - pad, 79, b.x + pad, twoRows ? 97.6 : 96.5, radius: 2, fill: _tint);
-    text(tr('KİTAPÇIK'), (a.x + b.x) / 2, 82.8, 6.6, bold: true, color: _label, center: true);
-    for (var k = 0; k < layout.booklets; k++) {
-      final p = layout.bookletBubble(k);
-      g.setFillColor(PdfColors.white);
-      g.drawEllipse(x(p.x), y(p.y), FormLayout.bubbleRadius * mm, FormLayout.bubbleRadius * mm);
-      g.fillPath();
-      _bubble(g, x(p.x), y(p.y), FormLayout.bubbleRadius * mm, _letter(k), fonts);
-      if (booklet == k) {
-        g.setFillColor(const PdfColor.fromInt(0xFF151515));
-        g.drawEllipse(x(p.x), y(p.y), FormLayout.bubbleRadius * 0.95 * mm, FormLayout.bubbleRadius * 0.95 * mm);
-        g.fillPath();
-      }
-    }
-    if (!twoRows) {
-      text(booklet == null ? tr('Türünüzü işaretleyin') : tr('{0} kitapçığı', [_letter(booklet)]), (a.x + b.x) / 2, 95, 5.8,
-          color: _label, center: true);
-    }
-  }
-
-  // ---- Öğrenci numarası ----
   final rad = FormLayout.bubbleRadius * mm;
-  final first = layout.studentBubble(0, 0);
-  final last = layout.studentBubble(layout.digits - 1, 9);
-  box(first.x - 6, 22, last.x + 6, last.y + 5.2, radius: 2);
-  text(tr('ÖĞRENCİ NUMARASI'), (first.x + last.x) / 2, 25.8, 6.8, bold: true, color: _label, center: true);
-  final number = key ? null : s?.number.padLeft(layout.digits, '0');
-  for (var d = 0; d < layout.digits; d++) {
-    final top = layout.studentBubble(d, 0);
-    final hw = layout.wideNumber ? 2.6 : 3.0;
-    box(top.x - hw, 27.4, top.x + hw, 34.2, radius: 0.8, stroke: PdfColors.grey500);
-    if (number != null && number.length == layout.digits) {
-      text(number[d], top.x, 32.8, 10, bold: true, center: true);
+  const l = 24.0;
+  if (!layout.extended) {
+    // ---- Bilgi alanları (sol blok) ----
+    final r = layout.infoRight;
+    final c1 = l + (r - l) * 0.346, c2 = l + (r - l) * 0.654;
+    if (key) {
+      field(tr('BU KÂĞIT'), tr('CEVAP ANAHTARIDIR · öğrenciye dağıtmayın'), l, 22, r, valueColor: _coral);
+    } else {
+      field(tr('ADI SOYADI'), s?.fullName ?? '', l, 22, r);
     }
-    for (var v = 0; v < 10; v++) {
-      final b = layout.studentBubble(d, v);
-      _bubble(g, x(b.x), y(b.y), rad, '$v', fonts);
+    field(tr('SINIFI / ŞUBESİ'), key ? exam.className : (s?.className ?? ''), l, 32.5, c1);
+    field(tr('OKUL NO'), key ? '—' : (s?.number ?? ''), c1 + 2, 32.5, c2);
+    field(tr('SINAV TARİHİ'), _date(exam.date), c2 + 2, 32.5, r, bold: false);
+    field(tr('SINAV'), exam.name, l, 43, r);
+    field(tr('OKUL'), school.name.trim(), l, 53.5, c2, bold: false);
+    field(tr('DERS'), school.subject.trim(), c2 + 2, 53.5, r, bold: false);
+
+    // Öğretmen kutucukları.
+    final cells = key
+        ? [
+            (tr('SORU'), '${exam.questionCount}'),
+            (tr('ŞIK'), '${exam.choiceCount}'),
+            (tr('TOPLAM PUAN'), exam.rule.maxScore == exam.rule.maxScore.roundToDouble()
+                ? '${exam.rule.maxScore.round()}'
+                : _f1(exam.rule.maxScore)),
+            (tr('İPTAL'), '${exam.questions.where((q) => q.cancelled).length}'),
+            (tr('KAZANIM'), '${exam.questions.map((q) => q.outcomeCode).whereType<String>().toSet().length}'),
+          ]
+        : [(tr('DOĞRU'), ''), (tr('YANLIŞ'), ''), (tr('BOŞ'), ''), (tr('NET'), ''), (tr('PUAN'), '')];
+    text(key ? tr('SINAV BİLGİSİ') : tr('ÖĞRETMEN DOLDURUR'), l, 66.2, 6.8, bold: true, color: _label);
+    final cw = (r - l - 4 * 1.5) / 5;
+    for (var i = 0; i < cells.length; i++) {
+      final x0 = l + i * (cw + 1.5);
+      box(x0, 67.5, x0 + cw, 76, fill: key ? null : _tint);
+      text(cells[i].$1, x0 + 1.6, 70.6, fitPt(cells[i].$1, 6.4, cw - 3.2, bold: true), bold: true, color: _label);
+      if (cells[i].$2.isNotEmpty) text(cells[i].$2, x0 + cw - 2, 74.6, 9, bold: true, right: true);
     }
+
+    // Doldurma örneği ve kısa yönerge. Kitapçık kutusu varsa yönerge onun
+    // soluna sığacak kadar küçültülür (uzun dillerde ve 3+ kitapçıkta).
+    final guideRight = layout.hasBooklets
+        ? layout.bookletBubble(0).x - (layout.booklets <= 2 ? 6.0 : 4.6) - 2
+        : r;
+    double fit(List<String> lines, double pt) {
+      var size = pt;
+      while (size > 5.4 && lines.any((t) => width(t, size) > guideRight - l)) {
+        size -= 0.2;
+      }
+      return size;
+    }
+
+    text(key ? tr('ÖĞRETMEN İÇİN') : tr('NASIL DOLDURULUR?'), l, 81, 6.8, bold: true, color: _label);
+    if (key) {
+      final lines = keyFilled
+          ? [
+              tr('Doğru şıklar Netice tarafından karartıldı.'),
+              tr('Bu sayfa kontrol ve arşiv içindir; okunaklı'),
+              tr('anahtar listesi son sayfadadır.'),
+            ]
+          : [
+              tr('Her sorunun doğru şıkkını karartın.'),
+              tr('Sonra Sınav ayarları › Anahtarı fotoğraftan'),
+              tr('oku ile çekin; anahtar kendiliğinden girilir.'),
+            ];
+      final pt = fit(lines, 7.4);
+      for (var i = 0; i < lines.length; i++) {
+        text(lines[i], l, 85.6 + i * 3.6, pt, color: _ink);
+      }
+    } else {
+      // Örnek daireler küçük çizilir (okuma motorunun köşe arayışına karışmasın).
+      const er = 1.7;
+      void sample(double cx, double cy, {bool fill = false}) {
+        g.setStrokeColor(PdfColors.grey600);
+        g.setLineWidth(0.5);
+        g.drawEllipse(x(cx), y(cy), er * mm, er * mm);
+        g.strokePath();
+        if (fill) {
+          g.setFillColor(const PdfColor.fromInt(0xFF1F1F1F));
+          g.drawEllipse(x(cx), y(cy), er * 0.95 * mm, er * 0.95 * mm);
+          g.fillPath();
+        }
+      }
+
+      text(tr('Doğru:'), l, 86.4, 7.2, bold: true, color: _emerald);
+      sample(l + 11.4, 85.4, fill: true);
+      text(tr('Yanlış:'), l + 17, 86.4, 7.2, bold: true, color: _coral);
+      final wx = [l + 28, l + 33.5, l + 39, l + 44.5];
+      for (final cx in wx) {
+        sample(cx, 85.4);
+      }
+      g.setStrokeColor(const PdfColor.fromInt(0xFF1F1F1F));
+      g.setLineWidth(0.6);
+      // ✓
+      g.moveTo(x(wx[0] - 0.9), y(85.4));
+      g.lineTo(x(wx[0] - 0.2), y(86.2));
+      g.lineTo(x(wx[0] + 1.0), y(84.5));
+      // ×
+      g.moveTo(x(wx[1] - 0.9), y(84.5));
+      g.lineTo(x(wx[1] + 0.9), y(86.3));
+      g.moveTo(x(wx[1] + 0.9), y(84.5));
+      g.lineTo(x(wx[1] - 0.9), y(86.3));
+      // —
+      g.moveTo(x(wx[3] - 1.0), y(85.4));
+      g.lineTo(x(wx[3] + 1.0), y(85.4));
+      g.strokePath();
+      // nokta
+      g.setFillColor(const PdfColor.fromInt(0xFF1F1F1F));
+      g.drawEllipse(x(wx[2]), y(85.4), 0.45 * mm, 0.45 * mm);
+      g.fillPath();
+      final guide = [
+        tr('Daireyi taşırmadan tamamen karartın.'),
+        tr('Değiştirirken eskisini iyice silin.'),
+        tr('Kenardaki siyah karelere yazmayın, kâğıdı katlamayın.'),
+      ];
+      final pt = fit(guide, 7.2);
+      for (var i = 0; i < guide.length; i++) {
+        text(guide[i], l, 90.8 + i * 3.25, pt, color: _ink);
+      }
+    }
+
+    // ---- Kitapçık türü ----
+    if (layout.hasBooklets) {
+      final a = layout.bookletBubble(0), b = layout.bookletBubble(layout.bookletColumns - 1);
+      final twoRows = layout.bookletRows > 1;
+      final pad = layout.booklets <= 2 ? 6.0 : 4.6;
+      box(a.x - pad, 79, b.x + pad, twoRows ? 97.6 : 96.5, radius: 2, fill: _tint);
+      text(tr('KİTAPÇIK'), (a.x + b.x) / 2, 82.8, 6.6, bold: true, color: _label, center: true);
+      for (var k = 0; k < layout.booklets; k++) {
+        final p = layout.bookletBubble(k);
+        g.setFillColor(PdfColors.white);
+        g.drawEllipse(x(p.x), y(p.y), FormLayout.bubbleRadius * mm, FormLayout.bubbleRadius * mm);
+        g.fillPath();
+        _bubble(g, x(p.x), y(p.y), FormLayout.bubbleRadius * mm, _letter(k), fonts);
+        if (booklet == k) {
+          g.setFillColor(const PdfColor.fromInt(0xFF151515));
+          g.drawEllipse(x(p.x), y(p.y), FormLayout.bubbleRadius * 0.95 * mm, FormLayout.bubbleRadius * 0.95 * mm);
+          g.fillPath();
+        }
+      }
+      if (!twoRows) {
+        text(booklet == null ? tr('Türünüzü işaretleyin') : tr('{0} kitapçığı', [_letter(booklet)]), (a.x + b.x) / 2, 95, 5.8,
+            color: _label, center: true);
+      }
+    }
+
+    // ---- Öğrenci numarası ----
+    final first = layout.studentBubble(0, 0);
+    final last = layout.studentBubble(layout.digits - 1, 9);
+    box(first.x - 6, 22, last.x + 6, last.y + 5.2, radius: 2);
+    text(tr('ÖĞRENCİ NUMARASI'), (first.x + last.x) / 2, 25.8, 6.8, bold: true, color: _label, center: true);
+    final number = key ? null : s?.number.padLeft(layout.digits, '0');
+    for (var d = 0; d < layout.digits; d++) {
+      final top = layout.studentBubble(d, 0);
+      final hw = layout.wideNumber ? 2.6 : 3.0;
+      box(top.x - hw, 27.4, top.x + hw, 34.2, radius: 0.8, stroke: PdfColors.grey500);
+      if (number != null && number.length == layout.digits) {
+        text(number[d], top.x, 32.8, 10, bold: true, center: true);
+      }
+      for (var v = 0; v < 10; v++) {
+        final b = layout.studentBubble(d, v);
+        _bubble(g, x(b.x), y(b.y), rad, '$v', fonts);
+      }
+    }
+
+  } else {
+    // ---- Kimlik bilgili form: tek satır yazılı bilgi + kodlama ızgaraları ----
+    final geo = layout.idGeometry!;
+    final ids = layout.ids;
+    if (key) {
+      field(tr('BU KÂĞIT'), tr('CEVAP ANAHTARIDIR · öğrenciye dağıtmayın'), l, 22, 118, valueColor: _coral);
+    } else {
+      field(tr('ADI SOYADI'), s?.fullName ?? '', l, 22, 118);
+    }
+    field(tr('SINAV'), exam.name, 120, 22, 160);
+    field(tr('SINAV TARİHİ'), _date(exam.date), 162, 22, 186, bold: false);
+
+    const sr = FormLayout.idBubbleR;
+    final srad = sr * mm;
+    // Izgara kutusu: başlık, karakterlerin yazılacağı kutucuklar, daireler.
+    void titled(IdBox b, String title) {
+      box(b.x0, b.y0, b.x1, b.y1, radius: 2);
+      text(title, (b.x0 + b.x1) / 2, b.y0 + 3.6, fitPt(title, 6.2, b.w - 2, bold: true), bold: true, color: _label, center: true);
+    }
+
+    void column(IdBox b, double cx, List<String> labels, Pt Function(int row) at,
+        {String? written, double radius = sr, double size = 4.3}) {
+      box(cx - 1.75, b.y0 + IdGeometry.writeTop, cx + 1.75, b.y0 + IdGeometry.writeBottom, radius: 0.5, stroke: PdfColors.grey500);
+      if (written != null && written.isNotEmpty) text(written, cx, b.y0 + 9.2, 7.4, bold: true, center: true);
+      for (var i = 0; i < labels.length; i++) {
+        final p = at(i);
+        _bubble(g, x(p.x), y(p.y), radius * mm, labels[i], fonts, size: size);
+      }
+    }
+
+    // Ad soyad.
+    final nb = geo.name;
+    if (nb != null) {
+      box(nb.x0, nb.y0, nb.x1, nb.y1, radius: 2);
+      final letters = ids.alphabet.split('');
+      final turkic = ids.alphabet.contains('İ');
+      final first = key ? '' : _upperName(s?.firstName ?? '', turkic);
+      final last = key ? '' : _upperName(s?.lastName ?? '', turkic);
+      for (var part = 0; part < 2; part++) {
+        final a = geo.nameBubble(part, 0, 0), z = geo.nameBubble(part, IdFields.nameColumns - 1, 0);
+        final title = part == 0 ? tr('ADI') : tr('SOYADI');
+        text(title, (a.x + z.x) / 2, nb.y0 + 3.6, 6.2, bold: true, color: _label, center: true);
+        final word = part == 0 ? first : last;
+        for (var c = 0; c < IdFields.nameColumns; c++) {
+          final p0 = geo.nameBubble(part, c, 0);
+          column(nb, p0.x, letters, (row) => geo.nameBubble(part, c, row), written: c < word.length ? word[c] : null);
+        }
+      }
+      // Ad ile soyad arasında ince ayraç.
+      final sep = (geo.nameBubble(0, IdFields.nameColumns - 1, 0).x + geo.nameBubble(1, 0, 0).x) / 2;
+      g.setStrokeColor(_frame);
+      g.setLineWidth(0.5);
+      g.drawLine(x(sep), y(nb.y0 + 2), x(sep), y(nb.y1 - 2));
+      g.strokePath();
+    }
+
+    // Öğrenci numarası.
+    final number = key ? null : s?.number.padLeft(layout.digits, '0');
+    final numBox = geo.number;
+    titled(numBox, tr('ÖĞRENCİ NUMARASI'));
+    for (var d = 0; d < layout.digits; d++) {
+      final p0 = layout.studentBubble(d, 0);
+      column(numBox, p0.x, _digitLabels, (v) => layout.studentBubble(d, v),
+          written: number != null && number.length == layout.digits ? number[d] : null);
+    }
+
+    // Sınıf / şube.
+    final gb = geo.group;
+    if (gb != null) {
+      titled(gb, SchoolInfo.upper(school.group));
+      final (grade, section) = key ? ('', '') : _gradeSection(s?.className ?? '');
+      final g2 = grade.padLeft(2, '0');
+      for (var c = 0; c < 3; c++) {
+        final p0 = geo.groupBubble(c, 0);
+        final labels = c < 2 ? _digitLabels : ids.groupLetters.split('');
+        final w = c < 2 ? (grade.isEmpty ? null : g2[c]) : (section.isEmpty ? null : section);
+        column(gb, p0.x, labels, (row) => geo.groupBubble(c, row), written: w);
+      }
+    }
+
+    // Kimlik numarası.
+    final ib = geo.nationalId;
+    if (ib != null) {
+      titled(ib, idKindFormLabel(ids, school));
+      final nid = key ? '' : IdFields.normalizeId(s?.nationalId ?? '');
+      // Rakam alanında numara tam uzunlukta olmalı; pasaportta soldan yazılır.
+      final fits = ids.idAlnum ? nid.length <= ids.idDigits : nid.length == ids.idDigits;
+      for (var d = 0; d < ids.idDigits; d++) {
+        final p0 = geo.idBubble(d, 0);
+        column(ib, p0.x, ids.idChars, (v) => geo.idBubble(d, v),
+            written: fits && d < nid.length ? nid[d] : null, radius: layout.idCharR, size: ids.idAlnum ? 3.6 : 4.3);
+      }
+    }
+
+    // Kitapçık türü.
+    final kb = geo.booklet;
+    if (kb != null) {
+      titled(kb, tr('KİTAPÇIK'));
+      for (var k = 0; k < layout.booklets; k++) {
+        final p = layout.bookletBubble(k);
+        _bubble(g, x(p.x), y(p.y), srad, _letter(k), fonts, size: 4.3);
+        if (booklet == k) {
+          g.setFillColor(const PdfColor.fromInt(0xFF151515));
+          g.drawEllipse(x(p.x), y(p.y), srad * 0.95, srad * 0.95);
+          g.fillPath();
+        }
+      }
+    }
+
+    // Kısa yönerge (ızgaraların altında).
+    final guide = key
+        ? tr('Bu sayfa cevap anahtarıdır; kimlik alanlarını boş bırakın.')
+        : ids.name
+            ? tr('Bilgilerinizi üstteki kutulara yazın, altındaki daireyi tamamen karartın. Ad ve soyadda her kutuya bir harf; boş kutu boşluktur.')
+            : tr('Bilgilerinizi üstteki kutulara yazın, her kutunun altındaki daireyi tamamen karartın.');
+    text(guide, l, geo.bottom + 4.8, fitPt(guide, 7, 186 - l), color: _ink);
   }
 
   // ---- Cevaplar ----
-  final per = FormLayout.questionsPerColumn;
+  final per = layout.perColumn;
   for (var col = 0; col < layout.columnCount; col++) {
     final firstQ = col * per;
     final rows = math.min(per, layout.questionCount - firstQ);
     final a0 = layout.answerBubble(firstQ, 0);
     final aN = layout.answerBubble(firstQ, layout.choiceCount - 1);
-    final x0 = a0.x - 10, x1 = aN.x + 5;
-    final y0 = FormLayout.answersTop - 8.2;
-    final y1 = FormLayout.answersTop + (rows - 1) * FormLayout.rowPitch + 5;
+    final compact = layout.compact;
+    final arad = layout.bubbleR * mm;
+    final x0 = a0.x - (compact ? 8.6 : 10), x1 = aN.x + (compact ? 2.9 : 5);
+    final y0 = layout.answerTop - 8.2;
+    final y1 = layout.answerTop + (rows - 1) * layout.rowStep + (compact ? 4 : 5);
     // Beşli grupları ayırt etmek için her ikinci grup hafif renkli.
     for (var gr = 1; gr * 5 < rows; gr += 2) {
-      final top = FormLayout.answersTop + (gr * 5) * FormLayout.rowPitch - FormLayout.rowPitch / 2;
-      final bottom = math.min(top + 5 * FormLayout.rowPitch, y1 - 0.4);
+      final top = layout.answerTop + (gr * 5) * layout.rowStep - layout.rowStep / 2;
+      final bottom = math.min(top + 5 * layout.rowStep, y1 - 0.4);
       box(x0 + 0.4, top, x1 - 0.4, bottom, stroke: null, fill: _tint, radius: 0.8);
     }
     box(x0, y0, x1, y1, radius: 2);
     for (var c = 0; c < layout.choiceCount; c++) {
       final b = layout.answerBubble(firstQ, c);
-      text(_letter(c), b.x, y0 + 3.1, 7.4, bold: true, center: true, color: _ink);
+      text(_letter(c), b.x, y0 + 3.1, compact ? 6.4 : 7.4, bold: true, center: true, color: _ink);
     }
     for (var row = 0; row < rows; row++) {
       final q = firstQ + row;
       final b0 = layout.answerBubble(q, 0);
-      text('${q + 1}', b0.x - 4.1, b0.y + 1.25, 8.6, bold: true, right: true);
+      text('${q + 1}', b0.x - (compact ? 3.0 : 4.1), b0.y + (compact ? 1.0 : 1.25), compact ? 7.2 : 8.6, bold: true, right: true);
       final question = key && booklet != null && booklet > 0 ? exam.questionsOf(booklet)[q] : exam.questions[q];
       for (var c = 0; c < layout.choiceCount; c++) {
         final b = layout.answerBubble(q, c);
-        _bubble(g, x(b.x), y(b.y), rad, _letter(c), fonts);
+        _bubble(g, x(b.x), y(b.y), arad, _letter(c), fonts, size: compact ? 5.2 : 6.6);
         if (key && keyFilled && !question.cancelled && question.correct.contains(c)) {
           g.setFillColor(const PdfColor.fromInt(0xFF151515));
-          g.drawEllipse(x(b.x), y(b.y), rad * 0.95, rad * 0.95);
+          g.drawEllipse(x(b.x), y(b.y), arad * 0.95, arad * 0.95);
           g.fillPath();
         }
       }
@@ -591,7 +717,7 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
   // Tek sütunlu formda boş kalan sağ tarafa not ve imza alanları.
   if (!key && layout.columnCount == 1) {
     final nx = layout.answerBubble(0, layout.choiceCount - 1).x + 13;
-    final y0 = FormLayout.answersTop - 8.2;
+    final y0 = layout.answerTop - 8.2;
     box(nx, y0, 186, y0 + 40, radius: 2);
     text(tr('NOTLAR / AÇIKLAMA'), nx + 2.5, y0 + 4.2, 6.8, bold: true, color: _label);
     final mid = (nx + 186) / 2;
@@ -627,7 +753,7 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
       color: _emerald);
 }
 
-void _bubble(PdfGraphics g, double cx, double cy, double r, String label, _FontPicker fonts) {
+void _bubble(PdfGraphics g, double cx, double cy, double r, String label, _FontPicker fonts, {double size = 6.6}) {
   g.setStrokeColor(PdfColors.grey600);
   g.setLineWidth(0.7);
   g.drawEllipse(cx, cy, r, r);
@@ -636,8 +762,8 @@ void _bubble(PdfGraphics g, double cx, double cy, double r, String label, _FontP
   // bunu "boş" sayar (taranmış PDF denemeleriyle doğrulandı).
   g.setFillColor(PdfColors.grey700);
   final (font, shaped) = fonts(label, bold: true);
-  final w = font.stringMetrics(shaped).width * 6.6;
-  g.drawString(font, 6.6, shaped, cx - w / 2, cy - 2.3);
+  final w = font.stringMetrics(shaped).width * size;
+  g.drawString(font, size, shaped, cx - w / 2, cy - size * 0.35);
 }
 
 String _f1(double v) => v.toStringAsFixed(1).replaceAll('.', L10n.decimal);
@@ -2828,4 +2954,20 @@ Future<Uint8List> buildDenemePdf({
     ],
   ));
   return doc.save();
+}
+
+const _digitLabels = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9'];
+
+/// Formdaki ad kutucukları için büyük harfli ad (Türkçede i → İ).
+String _upperName(String s, bool turkic) =>
+    (turkic ? s.trim().replaceAll('i', 'İ').replaceAll('ı', 'I') : s.trim()).toUpperCase().replaceAll(RegExp(r'\s+'), ' ');
+
+/// Sınıf adından forma yazılacak sınıf (hane) ve şube (harf): "9-A" → ("9", "A").
+(String, String) _gradeSection(String className) {
+  final m = RegExp(r'(\d{1,2})').firstMatch(className);
+  final grade = m == null ? '' : int.parse(m.group(1)!).toString();
+  final rest = m == null ? className : className.substring(m.end);
+  final l = RegExp(r'(?:^|[^\p{L}])(\p{L})(?=$|[^\p{L}])', unicode: true).firstMatch(rest)?.group(1) ??
+      RegExp(r'^\s*(\p{L})', unicode: true).firstMatch(rest)?.group(1);
+  return (grade, l == null ? '' : l.replaceAll('i', 'İ').toUpperCase());
 }

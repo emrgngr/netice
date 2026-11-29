@@ -5,6 +5,7 @@ import '../core/scoring.dart';
 import '../main.dart';
 import 'rubric_screen.dart';
 import 'theme.dart';
+import 'service_cards.dart' show AutoGrid;
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 
@@ -110,6 +111,8 @@ class _OpenScoresScreenState extends State<OpenScoresScreen> {
                   style: TextStyle(color: muted),
                 ),
                 const SizedBox(height: 12),
+                // Masaüstünde öğrenci kartları yan yana; telefonda alt alta.
+                AutoGrid(minItemWidth: 360, children: [
                 for (final (key, _) in entries)
                   () {
                     final sheet = _sheets[key]!;
@@ -176,6 +179,7 @@ class _OpenScoresScreenState extends State<OpenScoresScreen> {
                       ),
                     );
                   }(),
+                ]),
               ]),
       ),
     );

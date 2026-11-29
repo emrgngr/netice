@@ -4,6 +4,7 @@ import 'dart:typed_data';
 import 'package:image/image.dart' as img;
 
 import '../core/models.dart';
+import '../l10n/l10n.dart';
 import 'form_code.dart';
 import 'form_layout.dart';
 import 'homography.dart';
@@ -141,6 +142,17 @@ class OmrResult {
   /// Diğer kodlama alanlarından okunanlar (alan adı → değer; doğum tarihi, cinsiyet…).
   final Map<String, String> fields;
 
+  /// Netice formunun kimlik no alanından okunan numara ('?' = okunamayan
+  /// hane); alan yoksa ya da boşsa null.
+  final String? nationalId;
+
+  /// Netice formunun sınıf/şube alanından okunan değer (ör. "9A", "11"); alan
+  /// yoksa ya da boşsa null. Okunamayan karakter '?'.
+  final String? group;
+
+  /// Kimlik bilgili (ad soyad, sınıf/şube, kimlik no ızgaralı) formdan mı okundu?
+  final bool idForm;
+
   const OmrResult({
     required this.questions,
     required this.studentNumber,
@@ -152,6 +164,9 @@ class OmrResult {
     this.name,
     this.otherNumbers = const [],
     this.fields = const {},
+    this.nationalId,
+    this.group,
+    this.idForm = false,
   });
 
   List<Answer> get answers => questions.map((q) => q.answer).toList();
@@ -211,10 +226,10 @@ class OmrReader {
     }
     black /= 4;
 
-    double fillAt(Pt formPt) {
+    double fillAt(Pt formPt, [double? radius]) {
       final c = hom.map(formPt);
       final scale = hom.scaleAt(formPt);
-      final r = layout.bubbleR * scale;
+      final r = (radius ?? layout.bubbleR) * scale;
       final white = localWhite(image, c, r * 1.8);
       final mean = meanInDisk(image, c, r * 0.62);
       final range = white - black;
@@ -234,7 +249,7 @@ class OmrReader {
     final digits = StringBuffer();
     var numberOk = true;
     for (var d = 0; d < layout.digits; d++) {
-      final fills = [for (var v = 0; v < 10; v++) fillAt(layout.studentBubble(d, v))];
+      final fills = [for (var v = 0; v < 10; v++) fillAt(layout.studentBubble(d, v), layout.numberR)];
       final a = classify(fills);
       if (a.state == MarkState.filled && a.marked.length == 1) {
         digits.write(a.marked.first);
@@ -255,8 +270,67 @@ class OmrReader {
     // Kitapçık türü.
     int? booklet;
     if (layout.hasBooklets) {
-      final a = classify([for (var k = 0; k < layout.booklets; k++) fillAt(layout.bookletBubble(k))]);
+      final a = classify([for (var k = 0; k < layout.booklets; k++) fillAt(layout.bookletBubble(k), layout.bookletR)]);
       if (a.state == MarkState.filled && a.marked.length == 1) booklet = a.marked.first;
+    }
+
+    // Kimlik bilgili formun ızgaraları (ad soyad, sınıf/şube, kimlik no).
+    String? name, group, nationalId;
+    final fields = <String, String>{};
+    final geo = layout.idGeometry;
+    if (geo != null) {
+      const r = FormLayout.idBubbleR;
+      final ids = layout.ids;
+      // Bir sütunda tek işaret: değeri; hiç işaret yoksa ''; belirsizse '?'.
+      String column(List<String> values, Pt Function(int row) at, {double radius = r}) {
+        final fills = [for (var i = 0; i < values.length; i++) fillAt(at(i), radius)];
+        final v = pickOne(fills, thresholds);
+        return v == null ? '?' : (v < 0 ? '' : values[v]);
+      }
+
+      if (geo.name != null) {
+        final letters = ids.alphabet.split('');
+        String part(int p) {
+          final chars = [
+            for (var c = 0; c < IdFields.nameColumns; c++) column(letters, (row) => geo.nameBubble(p, c, row))
+          ];
+          // Boş sütun boşluktur; sondaki boşluklar atılır.
+          return chars.map((c) => c.isEmpty ? ' ' : c).join().trim().replaceAll(RegExp(r' +'), ' ');
+        }
+
+        final full = [part(0), part(1)].where((e) => e.isNotEmpty).join(' ');
+        if (full.isNotEmpty) name = full;
+      }
+      if (geo.group != null) {
+        const digits = _digits;
+        final letters = ids.groupLetters.split('');
+        final d0 = column(digits, (row) => geo.groupBubble(0, row));
+        final d1 = column(digits, (row) => geo.groupBubble(1, row));
+        final l = column(letters, (row) => geo.groupBubble(2, row));
+        var grade = '$d0$d1';
+        if (grade.length == 2 && grade.startsWith('0')) grade = grade.substring(1);
+        final g = '$grade$l';
+        if (g.isNotEmpty) {
+          group = g;
+          fields[tr('Sınıf / şube')] = g;
+        }
+      }
+      if (geo.nationalId != null) {
+        final chars = ids.idChars;
+        final read = [
+          for (var d = 0; d < ids.idDigits; d++) column(chars, (row) => geo.idBubble(d, row), radius: layout.idCharR)
+        ];
+        // Pasaport numaraları farklı uzunlukta olur: sondaki boş sütunlar atılır.
+        if (ids.idAlnum) {
+          while (read.isNotEmpty && read.last.isEmpty) {
+            read.removeLast();
+          }
+        }
+        if (read.any((c) => c.isNotEmpty)) {
+          nationalId = read.map((c) => c.isEmpty ? '?' : c).join();
+          fields[tr('Kimlik no')] = nationalId;
+        }
+      }
     }
 
     // Makine kodu şeridi.
@@ -279,8 +353,32 @@ class OmrReader {
       code: FormCode.decode(bits),
       booklet: booklet,
       mini: layout.mini,
+      name: name,
+      fields: fields,
+      nationalId: nationalId,
+      group: group,
+      idForm: layout.extended,
     );
   }
+
+  /// Bir sütunda/satırda tek seçimin okunuşu: seçilen sıra, hiç işaret yoksa
+  /// -1, belirsiz (çift işaret, silik) ise null. Açık kalemle ya da gölgede
+  /// eşiğin altında kalsa da diğerlerinden belirgin koyu olan kabul edilir.
+  static int? pickOne(FillValues fills, OmrThresholds t) {
+    if (fills.isEmpty) return -1;
+    final order = [for (var v = 0; v < fills.length; v++) v]..sort((x, y) => fills[y].compareTo(fills[x]));
+    final best = fills[order[0]], second = fills.length > 1 ? fills[order[1]] : 0.0;
+    if (best < t.empty) return -1;
+    if (best >= t.filled && second < t.empty) return order[0];
+    if (best >= 0.25 && best - second >= 0.18 && second < t.empty) return order[0];
+    return null;
+  }
+
+  /// Bulunan köşelerin bu forma ne kadar uyduğu: basılı daire çemberleri
+  /// beklenen yerde mi? İyi bir okumada belirgin biçimde sıfırın üstündedir;
+  /// köşe sanılan yanlış lekelerde sıfıra yakın ya da eksidir.
+  double fit(GrayImage image, List<Pt> markers) =>
+      _ringScore(image, Homography.fromPoints(FormLayout.markerCenters, markers));
 
   /// Kâğıt yan ya da ters çekildiyse köşe sırasını düzeltir: dört olası
   /// yönün her birinde basılı daire çemberlerinin gerçekten beklenen yerde
@@ -306,14 +404,13 @@ class OmrReader {
   double _ringScore(GrayImage image, Homography hom) {
     var ring = 0.0, gap = 0.0;
     var n = 0;
-    final pts = <Pt>[
-      for (var q = 0; q < math.min(layout.questionCount, 12); q++) layout.answerBubble(q, 1),
-      for (var d = 0; d < layout.digits; d++) layout.studentBubble(d, 5),
+    final pts = <(Pt, double)>[
+      for (var q = 0; q < math.min(layout.questionCount, 12); q++) (layout.answerBubble(q, 1), layout.bubbleR),
+      for (var d = 0; d < layout.digits; d++) (layout.studentBubble(d, 5), layout.numberR),
     ];
-    for (final c in pts) {
+    for (final (c, r) in pts) {
       for (var a = 0; a < 12; a++) {
         final ang = a * math.pi / 6;
-        final r = layout.bubbleR;
         final pr = hom.map(Pt(c.x + r * math.cos(ang), c.y + r * math.sin(ang)));
         final pg = hom.map(Pt(c.x + r * 1.33 * math.cos(ang), c.y + r * 1.33 * math.sin(ang)));
         if (!_inside(image, pr) || !_inside(image, pg)) return double.negativeInfinity;
@@ -587,3 +684,5 @@ class MarkerBlob {
   final double side;
   MarkerBlob(this.center, this.area, this.side);
 }
+
+const _digits = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9'];
