@@ -82,11 +82,12 @@ def adaylar(sorgu):
 
 
 def sec(eser):
-    en_iyi = None
+    """Uygun adayları puana göre sıralı döndürür (aynı dosya bir kez)."""
+    goruldu = {}
     for sorgu in eser['sorgular']:
         for p in adaylar(sorgu):
             ii = (p.get('imageinfo') or [{}])[0]
-            if not ii:
+            if not ii or p['title'] in goruldu:
                 continue
             meta = ii.get('extmetadata') or {}
             uygun, lisans = lisans_uygun(meta)
@@ -94,12 +95,15 @@ def sec(eser):
             s = sure(ii)
             if not uygun:
                 continue
+            if not str(ii.get('mime', '')).startswith(('audio/ogg', 'audio/mpeg', 'audio/flac', 'audio/x-flac', 'audio/wav',
+                                                        'audio/x-wav', 'audio/webm', 'application/ogg', 'video/ogg', 'video/webm')):
+                continue
             if not (eser.get('min', 90) <= s <= eser.get('max', 600)):
                 continue
             ad = baslik.lower()
             aciklama = temiz(meta.get('ImageDescription', {}).get('value', '')).lower()
             # Her zorunlu öğe "a|b" biçiminde seçenek içerebilir; biri yeterli.
-            if any(not any(k in ad or k in aciklama for k in z.lower().split('|'))
+            if any(not any(k in ad or (eser.get('aciklamada') and k in aciklama) for k in z.lower().split('|'))
                    for z in eser.get('zorunlu', [])):
                 continue
             if any(k.lower() in ad for k in eser.get('yasak', [])):
@@ -109,12 +113,15 @@ def sec(eser):
                 puan += 2
             if (ii.get('size') or 0) > 40_000_000:
                 puan -= 5
-            aday = (puan, -abs(s - eser.get('ideal', 240)), baslik, ii, meta, lisans, s)
-            if en_iyi is None or aday[:2] > en_iyi[:2]:
-                en_iyi = aday
-        if en_iyi is not None and en_iyi[0] >= 3:
-            break
-    return en_iyi
+            goruldu[baslik] = (puan, -abs(s - eser.get('ideal', 240)), baslik, ii, meta, lisans, s)
+    return sorted(goruldu.values(), key=lambda a: a[:2], reverse=True)
+
+
+def dosyadan_ad(baslik):
+    """'File:Tanburi Cemil Bey - Kürdili Hicazkâr Taksim.ogg' -> okunur ad."""
+    ad = re.sub(r'^File:', '', baslik)
+    ad = re.sub(r'\.(ogg|oga|mp3|flac|wav|webm)$', '', ad, flags=re.I)
+    return ad.replace('_', ' ').strip()
 
 
 def indir(url, yol):
@@ -134,53 +141,63 @@ def indir(url, yol):
     return False
 
 
+def hazirla_parca(kayit, ii, yalniz_liste):
+    if yalniz_liste:
+        return True
+    uzanti = os.path.splitext(urllib.parse.urlparse(ii['url']).path)[1] or '.ogg'
+    ham = os.path.join('build/muzik_ham', kayit['id'] + uzanti)
+    if not indir(ii['url'], ham):
+        print('  indirilemedi, atlandı')
+        return False
+    hedef = os.path.join(OUT, kayit['dosya'])
+    # Arka plan müziği: stereo 112 kbps MP3, ses düzeyi eşitlenmiş ve
+    # sessiz başlangıç/bitiş kırpılmış. MP3 tüm platformlarda çalar.
+    r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', ham, '-vn', '-ac', '2', '-ar', '44100',
+                        '-af', 'silenceremove=start_periods=1:start_threshold=-55dB,areverse,'
+                               'silenceremove=start_periods=1:start_threshold=-55dB,areverse,'
+                               'loudnorm=I=-20:TP=-2:LRA=14',
+                        '-b:a', '112k', '-map_metadata', '-1',
+                        '-metadata', f"title={kayit['ad']}", '-metadata', f"artist={kayit['besteci']}",
+                        hedef])
+    if r.returncode != 0 or not os.path.exists(hedef):
+        print('  dönüştürülemedi, atlandı')
+        return False
+    kayit['boyut'] = os.path.getsize(hedef)
+    return True
+
+
 def main():
     yalniz_liste = '--yalniz-liste' in sys.argv
     os.makedirs(OUT, exist_ok=True)
     os.makedirs('build/muzik_ham', exist_ok=True)
     parcalar = []
+    kullanilan = set()
     for e in ESERLER:
         print('•', e['ad'], '-', e['besteci'])
-        s = sec(e)
-        if s is None:
+        secilenler = [a for a in sec(e) if a[2] not in kullanilan][:e.get('adet', 1)]
+        kullanilan.update(a[2] for a in secilenler)
+        if not secilenler:
             print('  UYGUN KAYIT YOK (yalnız Public domain / CC0 kabul edilir), atlandı')
             continue
-        _, _, baslik, ii, meta, lisans, saniye = s
-        sanatci = temiz(meta.get('Artist', {}).get('value', '')) or temiz(meta.get('Credit', {}).get('value', ''))
-        print(f'  seçildi: {baslik} | {lisans} | {int(saniye)} sn | {sanatci[:80]}')
-        kayit = {
-            'id': e['id'],
-            'ad': e['ad'],
-            'besteci': e['besteci'],
-            'icra': sanatci[:120],
-            'lisans': temiz(meta.get('LicenseShortName', {}).get('value', '')),
-            'lisansAdresi': temiz(meta.get('LicenseUrl', {}).get('value', '')),
-            'kaynak': ii.get('descriptionurl') or ('https://commons.wikimedia.org/wiki/' + urllib.parse.quote(baslik.replace(' ', '_'))),
-            'dosya': e['id'] + '.mp3',
-            'sure': int(round(saniye)),
-        }
-        if yalniz_liste:
-            parcalar.append(kayit)
-            continue
-        ham = os.path.join('build/muzik_ham', e['id'] + os.path.splitext(ii['url'])[1])
-        if not indir(ii['url'], ham):
-            print('  indirilemedi, atlandı')
-            continue
-        hedef = os.path.join(OUT, kayit['dosya'])
-        # Arka plan müziği: stereo 112 kbps MP3, ses düzeyi eşitlenmiş ve
-        # sessiz başlangıç/bitiş kırpılmış. MP3 tüm platformlarda çalar.
-        r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', ham, '-vn', '-ac', '2', '-ar', '44100',
-                            '-af', 'silenceremove=start_periods=1:start_threshold=-55dB,areverse,'
-                                   'silenceremove=start_periods=1:start_threshold=-55dB,areverse,'
-                                   'loudnorm=I=-20:TP=-2:LRA=14',
-                            '-b:a', '112k', '-map_metadata', '-1',
-                            '-metadata', f"title={e['ad']}", '-metadata', f"artist={e['besteci']}",
-                            hedef])
-        if r.returncode != 0 or not os.path.exists(hedef):
-            print('  dönüştürülemedi, atlandı')
-            continue
-        kayit['boyut'] = os.path.getsize(hedef)
-        parcalar.append(kayit)
+        for sira, s in enumerate(secilenler):
+            _, _, baslik, ii, meta, lisans, saniye = s
+            kimlik = e['id'] if sira == 0 else f"{e['id']}_{sira + 1}"
+            sanatci = temiz(meta.get('Artist', {}).get('value', '')) or temiz(meta.get('Credit', {}).get('value', ''))
+            print(f'  seçildi: {baslik} | {lisans} | {int(saniye)} sn | {sanatci[:80]}')
+            kayit = {
+                'id': kimlik,
+                'ad': dosyadan_ad(baslik) if e.get('ad_dosyadan') else e['ad'],
+                'besteci': e['besteci'],
+                'tur': e.get('tur', 'bati'),
+                'icra': sanatci[:120],
+                'lisans': temiz(meta.get('LicenseShortName', {}).get('value', '')),
+                'lisansAdresi': temiz(meta.get('LicenseUrl', {}).get('value', '')),
+                'kaynak': ii.get('descriptionurl') or ('https://commons.wikimedia.org/wiki/' + urllib.parse.quote(baslik.replace(' ', '_'))),
+                'dosya': kimlik + '.mp3',
+                'sure': int(round(saniye)),
+            }
+            if hazirla_parca(kayit, ii, yalniz_liste):
+                parcalar.append(kayit)
 
     if not parcalar:
         sys.exit('Hiç parça hazırlanamadı')
@@ -192,9 +209,9 @@ def main():
         f.write('Tüm besteler kamu malıdır. Kayıtların her biri Wikimedia Commons\'ta '
                 '"Public domain" ya da "CC0" lisansıyla yayımlanmıştır; atıf şartı yoktur, '
                 'yine de kaynaklar aşağıda belirtilmiştir.\n\n')
-        f.write('| Eser | Besteci | İcra | Lisans | Kaynak |\n|---|---|---|---|---|\n')
+        f.write('| Eser | Besteci | Tür | İcra | Lisans | Kaynak |\n|---|---|---|---|---|---|\n')
         for p in parcalar:
-            f.write(f"| {p['ad']} | {p['besteci']} | {p['icra'] or '-'} | {p['lisans']} | {p['kaynak']} |\n")
+            f.write(f"| {p['ad']} | {p['besteci']} | {'Türk müziği' if p['tur'] == 'turk' else 'Batı klasik'} | {p['icra'] or '-'} | {p['lisans']} | {p['kaynak']} |\n")
     toplam = sum(p.get('boyut', 0) for p in parcalar)
     print(f'\n{len(parcalar)}/{len(ESERLER)} parça hazır, toplam {toplam / 1e6:.1f} MB')
 
