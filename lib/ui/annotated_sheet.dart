@@ -55,7 +55,7 @@ class SheetMarksPainter extends CustomPainter {
     final k = size.width / (kid != null ? kid.width : (t == null ? FormLayout.pageWidth : FormTemplate.width));
     // Rozet ölçüsü (mm); küçük kutuda rozet kutuya göre küçültülür.
     final mm = kid != null ? k * 0.55 : size.width / FormLayout.pageWidth;
-    final layout = layoutFor(exam, mini: result.sheet.mini);
+    final layout = layoutFor(exam, mini: result.sheet.mini, classic: result.sheet.classicForm);
     Offset at(Pt p) => Offset(p.x * k, p.y * k);
     // Şablonda daire boyutu bloktan gelir.
     final unit = kid != null ? KidLayout.bubbleRadius : (t == null || t.blocks.isEmpty ? layout.bubbleR : t.blocks.first.radius);
