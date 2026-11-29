@@ -1,4 +1,8 @@
+import 'dart:math' as math;
 import 'dart:typed_data';
+
+import 'package:file_picker/file_picker.dart';
+import 'package:image/image.dart' as img;
 
 import 'package:material_ui/material_ui.dart';
 import 'package:printing/printing.dart';
@@ -49,12 +53,22 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         title: '',
         instructions: BookletOptions.defaultInstructions().replaceAll('{0}', '40'),
         seed: DateTime.now().millisecondsSinceEpoch % 100000,
+        // Kurum logosu ve kapak tasarımı son kitapçıktan hatırlanır.
+        logoId: _lastCover?.logoId,
+        coverDesign: _lastCover?.coverDesign ?? CoverDesign.simple,
       );
+
+  static BookletOptions? get _lastCover {
+    final withCover = bank.booklets.where((b) => b.options.logoId != null || b.options.coverDesign != CoverDesign.simple).toList()
+      ..sort((a, b) => a.updated.compareTo(b.updated));
+    return withCover.isEmpty ? null : withCover.last.options;
+  }
   late final _name = TextEditingController(text: widget.booklet?.name ?? '');
   late final _title = TextEditingController(text: _o.title);
   late final _subtitle = TextEditingController(text: _o.subtitle);
   late final _instructions = TextEditingController(text: _o.instructions);
   late final _watermark = TextEditingController(text: _o.watermark);
+  late final _coverRules = TextEditingController(text: _o.coverRules);
   late final _total = TextEditingController(text: fmt2(_o.totalScore).replaceAll(RegExp(r'[.,]00$'), ''));
   late List<String> _examIds = [...?widget.booklet?.examIds];
   Set<int> _previewVariants = {};
@@ -70,7 +84,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
 
   @override
   void dispose() {
-    for (final c in [_name, _title, _subtitle, _instructions, _watermark, _total]) {
+    for (final c in [_name, _title, _subtitle, _instructions, _watermark, _coverRules, _total]) {
       c.dispose();
     }
     super.dispose();
@@ -86,6 +100,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         subtitle: _subtitle.text.trim(),
         instructions: _instructions.text.trim(),
         watermark: _watermark.text.trim(),
+        coverRules: _coverRules.text.trim(),
         totalScore: double.tryParse(_total.text.trim().replaceAll(',', '.'))?.clamp(1, 10000).toDouble() ?? 100,
       );
 
@@ -699,6 +714,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         ),
         _switch(tr('Öğrenci bilgi kutusu'), tr('Ad soyad, numara, sınıf, imza'), _o.studentBox, (v) => _o.copyWith(studentBox: v)),
         _switch(tr('Kapak sayfası'), tr('Başlık ve yönerge ayrı sayfada'), _o.coverPage, (v) => _o.copyWith(coverPage: v)),
+        if (_o.coverPage) ..._coverOptions(t),
       ]),
       _section(Icons.view_column_outlined, tr('Sayfa düzeni'), [
         Row(children: [
@@ -921,6 +937,102 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
           child: ListView(padding: const EdgeInsets.fromLTRB(16, 12, 16, 24), children: children),
         ),
       );
+
+  // ———————————————————————————— Kapak
+
+  List<Widget> _coverOptions(ThemeData t) {
+    final logo = bank.imageBytes(_o.logoId);
+    return [
+      const SizedBox(height: 4),
+      Text(tr('Kapak tasarımı'), style: const TextStyle(fontWeight: FontWeight.w600)),
+      const SizedBox(height: 8),
+      SizedBox(
+        height: 236,
+        child: ListView.separated(
+          scrollDirection: Axis.horizontal,
+          itemCount: CoverDesign.values.length,
+          separatorBuilder: (_, _) => const SizedBox(width: 10),
+          itemBuilder: (_, i) {
+            final d = CoverDesign.values[i];
+            return _CoverCard(design: d, selected: _o.coverDesign == d, onTap: () => _setO(_o.copyWith(coverDesign: d)));
+          },
+        ),
+      ),
+      const SizedBox(height: 12),
+      Row(children: [
+        Container(
+          width: 52,
+          height: 52,
+          decoration: BoxDecoration(
+            color: t.colorScheme.surfaceContainerHighest.withValues(alpha: 0.5),
+            borderRadius: BorderRadius.circular(12),
+          ),
+          padding: const EdgeInsets.all(4),
+          child: logo == null ? Icon(Icons.shield_outlined, color: t.colorScheme.onSurfaceVariant) : Image.memory(logo, fit: BoxFit.contain),
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(tr('Kurum logosu'), style: const TextStyle(fontWeight: FontWeight.w600)),
+            Text(tr('Kapağa basılır; PNG ya da JPG. Sonraki kitapçıklarda hatırlanır.'), style: t.textTheme.bodySmall),
+          ]),
+        ),
+        if (logo != null)
+          IconButton(
+            tooltip: tr('Logoyu kaldır'),
+            icon: const Icon(Icons.close_rounded),
+            onPressed: () => _setO(_o.copyWith(clearLogo: true)),
+          ),
+        TextButton.icon(
+          icon: const Icon(Icons.upload_rounded, size: 18),
+          label: Text(logo == null ? tr('Logo seç') : tr('Değiştir')),
+          onPressed: _pickLogo,
+        ),
+      ]),
+      const SizedBox(height: 12),
+      TextField(
+        controller: _coverRules,
+        onChanged: (_) => _saved = false,
+        minLines: 2,
+        maxLines: 8,
+        decoration: InputDecoration(
+          labelText: tr('Kapaktaki kurallar'),
+          alignLabelWithHint: true,
+          helperText: tr('Her satıra bir kural yazın. Boş bırakırsanız yönerge ve hazır kurallar basılır.'),
+          helperMaxLines: 2,
+        ),
+      ),
+      const SizedBox(height: 6),
+    ];
+  }
+
+  Future<void> _pickLogo() async {
+    try {
+      final files = await FilePicker.pickFiles(
+        dialogTitle: tr('Kurum logosu seçin'),
+        type: FileType.custom,
+        allowedExtensions: ['png', 'jpg', 'jpeg', 'webp'],
+      );
+      if (files.isEmpty) return;
+      var bytes = await files.first.readAsBytes();
+      // Büyük logolar küçültülür (saydamlık korunur, PNG).
+      final im = img.decodeImage(bytes);
+      if (im == null) {
+        if (mounted) toast(context, tr('Görsel açılamadı.'));
+        return;
+      }
+      final big = math.max(im.width, im.height) > 800;
+      final isPng = bytes.length > 4 && bytes[0] == 0x89 && bytes[1] == 0x50;
+      if (big || !isPng && !(bytes.length > 2 && bytes[0] == 0xFF && bytes[1] == 0xD8)) {
+        final small = big ? img.copyResize(im, width: im.width >= im.height ? 800 : null, height: im.height > im.width ? 800 : null) : im;
+        bytes = Uint8List.fromList(img.encodePng(small));
+      }
+      final id = await bank.saveImage(bytes);
+      if (mounted) _setO(_o.copyWith(logoId: id));
+    } catch (e) {
+      if (mounted) toast(context, tr('Açılamadı: {0}', [e]));
+    }
+  }
 
   Widget _section(IconData icon, String title, List<Widget> children) => Card(
         margin: const EdgeInsets.only(bottom: 12),
@@ -1426,6 +1538,56 @@ class _NumberBoxState extends State<_NumberBox> {
 }
 
 /// Şablon seçim kartı: küçük bir sayfa çizimi, adı ve kısa açıklaması.
+/// Kapak tasarımı seçim kartı: küçük önizleme görseli, ad ve kısa açıklama.
+class _CoverCard extends StatelessWidget {
+  final CoverDesign design;
+  final bool selected;
+  final VoidCallback onTap;
+  const _CoverCard({required this.design, required this.selected, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final border = selected ? t.colorScheme.primary : t.dividerColor;
+    return SizedBox(
+      width: 132,
+      child: Material(
+        color: selected ? t.colorScheme.primary.withValues(alpha: 0.06) : Colors.transparent,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14), side: BorderSide(color: border, width: selected ? 2 : 1)),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.all(8),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Expanded(
+                child: Center(
+                  child: Container(
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(6),
+                      boxShadow: const [BoxShadow(color: Color(0x22000000), blurRadius: 6, offset: Offset(0, 2))],
+                    ),
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(6),
+                      child: Image.asset('assets/kapak/${design.name}.jpg', fit: BoxFit.contain),
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(height: 6),
+              Row(children: [
+                Expanded(child: Text(design.label, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13))),
+                if (selected) Icon(Icons.check_circle_rounded, size: 16, color: t.colorScheme.primary),
+              ]),
+              Text(design.hint, maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(fontSize: 10.5)),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 class _StyleCard extends StatelessWidget {
   final BookletStyle style;
   final bool selected;

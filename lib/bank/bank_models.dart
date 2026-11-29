@@ -793,6 +793,37 @@ enum BookletStyle {
       };
 }
 
+/// Kapak sayfasının tasarımı (Kapak sayfası açıkken).
+enum CoverDesign {
+  simple,
+  official,
+  modern,
+  center,
+  academy,
+  university,
+  kids;
+
+  String get label => switch (this) {
+        CoverDesign.simple => tr('Sade'),
+        CoverDesign.official => tr('Resmî'),
+        CoverDesign.modern => tr('Modern'),
+        CoverDesign.center => tr('Sınav merkezi'),
+        CoverDesign.academy => tr('Akademi / Kurum'),
+        CoverDesign.university => tr('Üniversite'),
+        CoverDesign.kids => tr('Çocuk dostu'),
+      };
+
+  String get hint => switch (this) {
+        CoverDesign.simple => tr('Başlık, bilgiler ve yönerge'),
+        CoverDesign.official => tr('Resmî başlık, çift çerçeve, numaralı kurallar'),
+        CoverDesign.modern => tr('Renkli üst panel, büyük kitapçık harfi'),
+        CoverDesign.center => tr('Merkezî sınav düzeni, salon ve sıra no'),
+        CoverDesign.academy => tr('Polis, askerî okul ve kurumlar için amblemli'),
+        CoverDesign.university => tr('Ders, öğretim elemanı ve puan tablosu'),
+        CoverDesign.kids => tr('İlkokul için renkli ve neşeli'),
+      };
+}
+
 enum PaperSize {
   a4,
   a5,
@@ -821,6 +852,15 @@ class BookletOptions {
 
   /// Ayrı bir kapak sayfası (yönergeler ve öğrenci bilgileri).
   final bool coverPage;
+
+  /// Kapak tasarımı.
+  final CoverDesign coverDesign;
+
+  /// Kapakta basılacak kurum logosu (soru bankası görsellerinden; boş = yok).
+  final String? logoId;
+
+  /// Kapaktaki kurallar, her satır bir kural (boş = yönerge ve hazır kurallar).
+  final String coverRules;
 
   /// Ad, soyad, numara, sınıf kutusu.
   final bool studentBox;
@@ -906,6 +946,9 @@ class BookletOptions {
     this.durationMinutes = 40,
     this.instructions = '',
     this.coverPage = false,
+    this.coverDesign = CoverDesign.simple,
+    this.logoId,
+    this.coverRules = '',
     this.studentBox = true,
     this.paper = PaperSize.a4,
     this.columns = 2,
@@ -948,6 +991,10 @@ class BookletOptions {
     int? durationMinutes,
     String? instructions,
     bool? coverPage,
+    CoverDesign? coverDesign,
+    String? logoId,
+    bool clearLogo = false,
+    String? coverRules,
     bool? studentBox,
     PaperSize? paper,
     int? columns,
@@ -986,6 +1033,9 @@ class BookletOptions {
         durationMinutes: durationMinutes ?? this.durationMinutes,
         instructions: instructions ?? this.instructions,
         coverPage: coverPage ?? this.coverPage,
+        coverDesign: coverDesign ?? this.coverDesign,
+        logoId: clearLogo ? null : (logoId ?? this.logoId),
+        coverRules: coverRules ?? this.coverRules,
         studentBox: studentBox ?? this.studentBox,
         paper: paper ?? this.paper,
         columns: columns ?? this.columns,
@@ -1025,6 +1075,9 @@ class BookletOptions {
         'durationMinutes': durationMinutes,
         'instructions': instructions,
         'coverPage': coverPage,
+        if (coverDesign != CoverDesign.simple) 'coverDesign': coverDesign.name,
+        if (logoId != null) 'logoId': logoId,
+        if (coverRules.isNotEmpty) 'coverRules': coverRules,
         'studentBox': studentBox,
         'paper': paper.name,
         'columns': columns,
@@ -1067,6 +1120,9 @@ class BookletOptions {
       durationMinutes: v('durationMinutes', d.durationMinutes),
       instructions: v('instructions', d.instructions),
       coverPage: v('coverPage', d.coverPage),
+      coverDesign: CoverDesign.values.asNameMap()[j['coverDesign']] ?? d.coverDesign,
+      logoId: j['logoId'] as String?,
+      coverRules: v('coverRules', d.coverRules),
       studentBox: v('studentBox', d.studentBox),
       paper: PaperSize.values.asNameMap()[j['paper']] ?? d.paper,
       columns: v('columns', d.columns),
