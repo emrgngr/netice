@@ -1,6 +1,8 @@
 import 'package:flutter/rendering.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../l10n/l10n.dart';
+import '../main.dart' show StoreScope;
 import 'section_icons.dart';
 import 'theme.dart';
 import 'widgets.dart' show SectionTitle;
@@ -357,7 +359,7 @@ class PanelBoard extends StatelessWidget {
           out.add(sec(group.single));
         } else {
           // Her bölüm o an daha kısa olan sütuna yerleşir (gerçek yüksekliğe göre).
-          out.add(_Masonry(gap: 20, children: [for (final s in group) sec(s)]));
+          out.add(Masonry(gap: 20, children: [for (final s in group) sec(s)]));
         }
         group = [];
       }
@@ -401,22 +403,23 @@ class AutoGrid extends StatelessWidget {
 
 /// İki sütunlu duvar düzeni: her öğe, o ana kadar daha kısa kalan sütunun altına
 /// eklenir; böylece sütunlardan biri uzun, diğeri boş kalmaz.
-class _Masonry extends MultiChildRenderObjectWidget {
+class Masonry extends MultiChildRenderObjectWidget {
   final double gap;
-  const _Masonry({required this.gap, required super.children});
+  const Masonry({super.key, required this.gap, required super.children});
 
   @override
-  RenderObject createRenderObject(BuildContext context) => _RenderMasonry(gap);
+  RenderObject createRenderObject(BuildContext context) => RenderMasonry(gap);
 
   @override
-  void updateRenderObject(BuildContext context, _RenderMasonry renderObject) => renderObject.gap = gap;
+  void updateRenderObject(BuildContext context, RenderMasonry renderObject) => renderObject.gap = gap;
 }
 
 class _MasonryData extends ContainerBoxParentData<RenderBox> {}
 
-class _RenderMasonry extends RenderBox
+/// [Masonry] düzeninin çizim nesnesi.
+class RenderMasonry extends RenderBox
     with ContainerRenderObjectMixin<RenderBox, _MasonryData>, RenderBoxContainerDefaultsMixin<RenderBox, _MasonryData> {
-  _RenderMasonry(this._gap);
+  RenderMasonry(this._gap);
   double _gap;
   set gap(double v) {
     if (v == _gap) return;
@@ -451,4 +454,105 @@ class _RenderMasonry extends RenderBox
   @override
   bool hitTestChildren(BoxHitTestResult result, {required Offset position}) =>
       defaultHitTestChildren(result, position: position);
+}
+
+/// Satır listesi (ListTile'lar): telefonda tek kartta alt alta; geniş pencerede
+/// her satır ayrı yuvarlak kart olarak yan yana dizilir (ince uzun satır olmaz).
+class TileGrid extends StatelessWidget {
+  final List<Widget> tiles;
+  final double minItemWidth;
+  const TileGrid({super.key, required this.tiles, this.minItemWidth = 300});
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(builder: (context, c) {
+      if (c.maxWidth < 760 || !StoreScope.of(context).studentGrid) {
+        return Card(clipBehavior: Clip.antiAlias, child: Column(children: tiles));
+      }
+      return AutoGrid(minItemWidth: minItemWidth, children: [
+        for (final tile in tiles)
+          Card(clipBehavior: Clip.antiAlias, child: Padding(padding: const EdgeInsets.symmetric(vertical: 4), child: tile)),
+      ]);
+    });
+  }
+}
+
+/// Uzun listeler için ListView.builder yerine: telefonda alt alta; geniş
+/// pencerede öğeler sütunlara bölünür, kartlar yan yana durur. [header] i.
+/// öğeden önce tam genişlikte bir başlık (ör. ders adı) döndürebilir.
+class ChunkedList extends StatelessWidget {
+  final EdgeInsetsGeometry padding;
+  final int itemCount;
+  final IndexedWidgetBuilder itemBuilder;
+  final Widget? Function(BuildContext context, int index)? header;
+  final Widget? top;
+  final double minItemWidth;
+  final double gap;
+  const ChunkedList({
+    super.key,
+    required this.padding,
+    required this.itemCount,
+    required this.itemBuilder,
+    this.header,
+    this.top,
+    this.minItemWidth = 420,
+    this.gap = 12,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(builder: (context, c) {
+      final inner = c.maxWidth - padding.horizontal;
+      final cols = c.maxWidth < 760 ? 1 : ((inner + gap) ~/ (minItemWidth + gap)).clamp(1, 4);
+      // Satırlar: (başlık, öğe sıraları)
+      final rows = <(Widget?, List<int>)>[];
+      for (var i = 0; i < itemCount; i++) {
+        final h = header?.call(context, i);
+        if (h != null || rows.isEmpty || rows.last.$2.length >= cols) rows.add((h, []));
+        rows.last.$2.add(i);
+      }
+      final extra = top == null ? 0 : 1;
+      return ListView.builder(
+        padding: padding,
+        itemCount: rows.length + extra,
+        itemBuilder: (context, r) {
+          if (top != null && r == 0) return top!;
+          final (h, idx) = rows[r - extra];
+          final row = cols == 1
+              ? itemBuilder(context, idx.single)
+              : Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  for (var k = 0; k < cols; k++) ...[
+                    if (k > 0) SizedBox(width: gap),
+                    Expanded(child: k < idx.length ? itemBuilder(context, idx[k]) : const SizedBox()),
+                  ],
+                ]);
+          return h == null ? row : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [h, row]);
+        },
+      );
+    });
+  }
+}
+
+
+/// Öğrenci listeleri için görünüm seçici: yatay (yan yana kartlar) ya da
+/// dikey (alt alta liste). Seçim kaydedilir ve tüm öğrenci listelerine uyar.
+/// Yalnız geniş pencerede görünür; telefonda liste zaten dikeydir.
+class LayoutToggle extends StatelessWidget {
+  const LayoutToggle({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    if (!wideLayout(context)) return const SizedBox.shrink();
+    final store = StoreScope.of(context);
+    return SegmentedButton<bool>(
+      showSelectedIcon: false,
+      style: const ButtonStyle(visualDensity: VisualDensity.compact),
+      segments: [
+        ButtonSegment(value: true, icon: const Icon(Icons.grid_view_rounded, size: 18), label: Text(tr('Yatay')), tooltip: tr('Yan yana kartlar')),
+        ButtonSegment(value: false, icon: const Icon(Icons.view_agenda_outlined, size: 18), label: Text(tr('Dikey')), tooltip: tr('Alt alta liste')),
+      ],
+      selected: {store.studentGrid},
+      onSelectionChanged: (v) => store.setStudentGrid(v.first),
+    );
+  }
 }

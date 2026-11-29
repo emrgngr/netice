@@ -491,8 +491,10 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         ),
       ]);
     }
+    // Masaüstünde soru listesi pencere boyunca uzamaz; ortada okunur genişlikte durur.
+    final side = ((MediaQuery.sizeOf(context).width - 1040) / 2).clamp(16.0, 2000.0);
     return ReorderableListView.builder(
-      padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
+      padding: EdgeInsets.fromLTRB(side, 16, side, 24),
       header: header,
       itemCount: qs.length,
       onReorderItem: (a, b) => setState(() {

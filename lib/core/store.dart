@@ -87,6 +87,8 @@ class AppStore extends ChangeNotifier {
 
   /// Okunamayan kâğıt / tespit edilemeyen öğrenci (kırmızı X) uyarı sesi.
   bool errorSound = true;
+  /// Masaüstünde öğrenci listelerinin görünümü: yan yana kartlar (yatay) ya da alt alta liste (dikey).
+  bool studentGrid = true;
 
   /// Uyarı sesi: 'alcalan', 'cift' veya 'tok'.
   String errorMelody = 'alcalan';
@@ -412,6 +414,7 @@ class AppStore extends ChangeNotifier {
         'scanSound': scanSound,
         'scanMelody': scanMelody,
         'errorSound': errorSound,
+        'studentGrid': studentGrid,
         'errorMelody': errorMelody,
         'scanVibrate': scanVibrate,
         'themeMode': themeMode,
@@ -497,6 +500,7 @@ class AppStore extends ChangeNotifier {
     scanSound = j['scanSound'] as bool? ?? scanSound;
     scanMelody = j['scanMelody'] as String? ?? scanMelody;
     errorSound = j['errorSound'] as bool? ?? errorSound;
+    studentGrid = j['studentGrid'] as bool? ?? studentGrid;
     errorMelody = j['errorMelody'] as String? ?? errorMelody;
     scanVibrate = j['scanVibrate'] as bool? ?? scanVibrate;
     final tm = j['themeMode'];
@@ -653,6 +657,11 @@ class AppStore extends ChangeNotifier {
 
   void setScanMelody(String v) {
     scanMelody = v;
+    _changed();
+  }
+
+  void setStudentGrid(bool v) {
+    studentGrid = v;
     _changed();
   }
 

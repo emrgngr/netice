@@ -5,6 +5,7 @@ import '../../bank/bank_store.dart';
 import '../../l10n/l10n.dart';
 import '../../main.dart';
 import '../theme.dart';
+import '../service_cards.dart' show ChunkedList;
 import '../widgets.dart';
 import 'ai_questions_screen.dart';
 import 'bank_analysis_view.dart';
@@ -447,18 +448,16 @@ class _QuestionsTabState extends State<QuestionsTab> {
                   ],
                 ),
               ])
-            : ListView.builder(
+            : ChunkedList(
                 padding: const EdgeInsets.fromLTRB(12, 4, 12, 96),
-                itemCount: list.length + 1,
+                itemCount: list.length,
+                top: Padding(
+                  padding: const EdgeInsets.fromLTRB(6, 2, 6, 6),
+                  child: Text(tr('{0} soru listeleniyor', [list.length]),
+                      style: t.textTheme.labelMedium?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.55))),
+                ),
                 itemBuilder: (context, i) {
-                  if (i == 0) {
-                    return Padding(
-                      padding: const EdgeInsets.fromLTRB(6, 2, 6, 6),
-                      child: Text(tr('{0} soru listeleniyor', [list.length]),
-                          style: t.textTheme.labelMedium?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.55))),
-                    );
-                  }
-                  final q = list[i - 1];
+                  final q = list[i];
                   final selected = _sel.contains(q.id);
                   return QuestionCard(
                     q: q,
@@ -790,21 +789,25 @@ class _NotesTabState extends State<NotesTab> {
         ]),
       ),
       Expanded(
-        child: ListView.builder(
+        child: ChunkedList(
           padding: const EdgeInsets.fromLTRB(12, 4, 12, 96),
           itemCount: list.length,
+          minItemWidth: 380,
+          // Ders değişince tam genişlikte ders başlığı.
+          header: (context, i) {
+            final n = list[i];
+            if (i > 0 && list[i - 1].subject == n.subject) return null;
+            return Padding(
+              padding: const EdgeInsets.fromLTRB(6, 10, 6, 6),
+              child: Text(n.subject.isEmpty ? tr('Ders yazılmamış') : n.subject,
+                  style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800, color: t.colorScheme.onSurface.withValues(alpha: 0.7))),
+            );
+          },
           itemBuilder: (context, i) {
             final n = list[i];
             final c = noteColor(n.kind);
             final sel = _sel.contains(n.id);
-            final showHead = i == 0 || list[i - 1].subject != n.subject;
             return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              if (showHead)
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(6, 10, 6, 6),
-                  child: Text(n.subject.isEmpty ? tr('Ders yazılmamış') : n.subject,
-                      style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800, color: t.colorScheme.onSurface.withValues(alpha: 0.7))),
-                ),
               Card(
                 margin: const EdgeInsets.only(bottom: 8),
                 shape: RoundedRectangleBorder(
@@ -865,9 +868,10 @@ class BookletsTab extends StatelessWidget {
           Center(child: Text(tr('Önce bankaya soru ekleyin.'), style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.6)))),
       ]);
     }
-    return ListView.builder(
+    return ChunkedList(
       padding: const EdgeInsets.fromLTRB(12, 12, 12, 96),
       itemCount: list.length,
+      minItemWidth: 400,
       itemBuilder: (context, i) {
         final b = list[i];
         final qs = [for (final id in b.questionIds) ?bank.questionById(id)];

@@ -91,10 +91,23 @@ class _HelpScreenState extends State<HelpScreen> {
           ]),
         ),
       ),
-      const Padding(padding: EdgeInsets.fromLTRB(16, 12, 16, 0), child: VideoGuideCard(section: VideoGuide.promo)),
-      const Padding(padding: EdgeInsets.fromLTRB(16, 8, 16, 0), child: VideoGuideCard()),
-      const Padding(padding: EdgeInsets.fromLTRB(16, 8, 16, 0), child: GuidePdfCard()),
-      const Padding(padding: EdgeInsets.fromLTRB(16, 10, 16, 0), child: SampleReportsCard()),
+      if (wide)
+        // Masaüstü: video, kılavuz ve örnek rapor kartları 2×2 yan yana.
+        const Padding(
+          padding: EdgeInsets.fromLTRB(16, 12, 16, 0),
+          child: AutoGrid(minItemWidth: 290, children: [
+            VideoGuideCard(section: VideoGuide.promo),
+            VideoGuideCard(),
+            GuidePdfCard(),
+            SampleReportsCard(),
+          ]),
+        )
+      else ...[
+        const Padding(padding: EdgeInsets.fromLTRB(16, 12, 16, 0), child: VideoGuideCard(section: VideoGuide.promo)),
+        const Padding(padding: EdgeInsets.fromLTRB(16, 8, 16, 0), child: VideoGuideCard()),
+        const Padding(padding: EdgeInsets.fromLTRB(16, 8, 16, 0), child: GuidePdfCard()),
+        const Padding(padding: EdgeInsets.fromLTRB(16, 10, 16, 0), child: SampleReportsCard()),
+      ],
       const AdSlot.card(AdPage.help, padding: EdgeInsets.fromLTRB(16, 12, 16, 0)),
       search(tr('Kılavuzda ara (ör. yedek, kitapçık)')),
       TwoColumns(wide: wide, children: [

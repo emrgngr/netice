@@ -11,6 +11,7 @@ import '../../main.dart';
 import '../../reports/notes_pdf.dart';
 import '../pro_screen.dart';
 import '../theme.dart';
+import '../service_cards.dart' show Masonry;
 import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'library_screen.dart' show DifficultyBar;
@@ -94,21 +95,7 @@ class BankAnalysisView extends StatelessWidget {
       StatCard(label: tr('Konu'), value: '${cover.length}', icon: Icons.topic_outlined),
     ];
 
-    return ListView(padding: const EdgeInsets.fromLTRB(14, 14, 14, 40), children: [
-      if (wide)
-        Row(children: [for (final s in statTiles) Expanded(child: Padding(padding: const EdgeInsets.symmetric(horizontal: 4), child: s))])
-      else
-        GridView.count(
-          crossAxisCount: 2,
-          shrinkWrap: true,
-          padding: EdgeInsets.zero,
-          physics: const NeverScrollableScrollPhysics(),
-          childAspectRatio: 1.55,
-          mainAxisSpacing: 8,
-          crossAxisSpacing: 8,
-          children: statTiles,
-        ),
-      const SizedBox(height: 12),
+    final cards = <Widget>[
       card(Icons.signal_cellular_alt_rounded, tr('Zorluk dağılımı'), tr('Önerilen denge: %30 kolay, %50 orta, %20 zor'), [
         DifficultyBar(counts: counts, height: 14),
         const SizedBox(height: 8),
@@ -205,6 +192,31 @@ class BankAnalysisView extends StatelessWidget {
             const SizedBox(height: 10),
           ],
         ], color: NColors.ink),
+    ];
+
+    // Masaüstünde (geniş) kartlar iki sütunlu duvar düzeninde, ince uzun satır olmaz.
+    final board = MediaQuery.sizeOf(context).width >= 1000;
+    return ListView(padding: const EdgeInsets.fromLTRB(14, 14, 14, 40), children: [
+      if (wide)
+        SizedBox(
+          height: 118,
+          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            for (final s in statTiles) Expanded(child: Padding(padding: const EdgeInsets.symmetric(horizontal: 4), child: s)),
+          ]),
+        )
+      else
+        GridView.count(
+          crossAxisCount: 2,
+          shrinkWrap: true,
+          padding: EdgeInsets.zero,
+          physics: const NeverScrollableScrollPhysics(),
+          childAspectRatio: 1.55,
+          mainAxisSpacing: 8,
+          crossAxisSpacing: 8,
+          children: statTiles,
+        ),
+      const SizedBox(height: 12),
+      if (board) Masonry(gap: 12, children: cards) else ...cards,
       const _StorageNote(),
     ]);
   }

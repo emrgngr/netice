@@ -5,7 +5,7 @@ import '../core/scoring.dart';
 import '../main.dart';
 import 'rubric_screen.dart';
 import 'theme.dart';
-import 'service_cards.dart' show AutoGrid;
+import 'service_cards.dart' show AutoGrid, LayoutToggle;
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 
@@ -106,13 +106,18 @@ class _OpenScoresScreenState extends State<OpenScoresScreen> {
         child: entries.isEmpty
             ? Center(child: Text(tr('Önce kâğıtları okutun; klasik puanlar okunan kâğıtlara eklenir.')))
             : ListView(padding: EdgeInsets.fromLTRB(16, 8, 16, 40 + MediaQuery.paddingOf(context).bottom), children: [
-                Text(
-                  tr('Her sorunun puanını yazın, kendiliğinden kaydedilir. Test kısmı {0}, klasik kısım {1} puan.', [_num(exam.testMax), _num(exam.openMax)]),
-                  style: TextStyle(color: muted),
-                ),
+                Row(children: [
+                  Expanded(
+                    child: Text(
+                      tr('Her sorunun puanını yazın, kendiliğinden kaydedilir. Test kısmı {0}, klasik kısım {1} puan.', [_num(exam.testMax), _num(exam.openMax)]),
+                      style: TextStyle(color: muted),
+                    ),
+                  ),
+                  const LayoutToggle(),
+                ]),
                 const SizedBox(height: 12),
-                // Masaüstünde öğrenci kartları yan yana; telefonda alt alta.
-                AutoGrid(minItemWidth: 360, children: [
+                // Masaüstünde öğrenci kartları yan yana (ya da seçime göre alt alta); telefonda alt alta.
+                AutoGrid(minItemWidth: StoreScope.of(context).studentGrid ? 360 : 100000, children: [
                 for (final (key, _) in entries)
                   () {
                     final sheet = _sheets[key]!;

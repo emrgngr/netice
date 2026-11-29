@@ -11,6 +11,7 @@ import '../main.dart';
 import 'common_exam_ui.dart';
 import 'pro_screen.dart';
 import 'theme.dart';
+import 'service_cards.dart' show PanelBoard;
 import 'widgets.dart';
 
 /// Wi-Fi eşitleme ekranını açar. [examId] verilirse o ortak sınav için
@@ -194,7 +195,7 @@ class _LanSyncScreenState extends State<LanSyncScreen> {
     return Scaffold(
       appBar: AppBar(title: Text(tr('Wi-Fi ile eşitle'))),
       body: SafeArea(
-        child: ListView(padding: const EdgeInsets.fromLTRB(16, 12, 16, 32), children: [
+        child: PanelBoard(padding: const EdgeInsets.fromLTRB(16, 12, 16, 32), children: [
           Text(
             tr('Aynı Wi-Fi ağındaki öğretmenler ortak sınavı ve sonuçları internet, hesap ya da dosya göndermeden paylaşır. Bir cihaz toplayıcı olur, diğerleri ona bağlanır.'),
             style: TextStyle(color: muted),
