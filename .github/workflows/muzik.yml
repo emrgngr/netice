@@ -1,0 +1,49 @@
+name: Müzik arşivi
+
+# Uygulamanın "Müzik" bölümündeki telifsiz klasik müzik kayıtları.
+# tool/muzik/hazirla.py Wikimedia Commons'tan yalnızca kaydın kendisi
+# "Public domain" ya da "CC0" olan dosyaları seçer, MP3'e çevirir ve
+# kaynak/lisans listesiyle birlikte "muzik-arsivi" sürümüne yükler.
+# Uygulama müziği buradan akışla çalar ya da isteğe bağlı indirir;
+# böylece uygulama boyutu büyümez.
+on:
+  workflow_dispatch:
+  push:
+    branches: [ilk-surum, 'claude/**']
+    paths: ['tool/muzik/**', '.github/workflows/muzik.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: muzik-arsivi
+  cancel-in-progress: false
+
+jobs:
+  muzik:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          for i in 1 2 3 4 5; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq -o Acquire::Retries=5 ffmpeg >/dev/null && break
+            sleep $((i*20))
+          done
+      - name: Kayıtları seç, lisansı denetle, MP3'e çevir
+        run: python3 tool/muzik/hazirla.py
+      - run: cat build/muzik/KAYNAKLAR.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v5
+        with:
+          name: muzik
+          path: build/muzik/
+          compression-level: 0
+      - name: Sürüme yükle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view muzik-arsivi >/dev/null 2>&1 || \
+            gh release create muzik-arsivi --title "Netice müzik arşivi" \
+              --notes "Uygulamanın Müzik bölümü için telifsiz klasik müzik kayıtları (Public domain / CC0). Kaynaklar KAYNAKLAR.md dosyasında." --prerelease --target "${{ github.sha }}"
+          # Önce parçalar, en son liste: uygulama yeni listeyi görünce dosyalar hazır olsun.
+          gh release upload muzik-arsivi build/muzik/*.mp3 build/muzik/KAYNAKLAR.md --clobber
+          gh release upload muzik-arsivi build/muzik/muzik.json --clobber
