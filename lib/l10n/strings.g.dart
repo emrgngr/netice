@@ -1703,12 +1703,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': 'Scanning, results and Excel are always free. New installs can try all Pro features free for 14 days (30 days in September).',
     'Okunamadı: {0}': 'Couldn\'t read: {0}',
     'Okunamayan bölge: {0}': 'Unreadable area: {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': 'Play the unreadable sheet alert sound',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Pick an unreadable student from the class list; sheets that can\'t be matched are marked with a red X and a warning sound.',
-=======
     'Okunamayan kâğıt uyarı sesi': 'Unreadable sheet alert sound',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Pick an unreadable student from the class list; sheets that can\'t be matched are marked with a red X and a warning sound.',
     'Okunan': 'Scanned',
     'Okunan addan bulundu · {0}': 'Found from the name read · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': 'Tap a scanned sheet to see the marked choices.',
@@ -4980,12 +4976,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': 'Oxuma, nəticələr və Excel həmişə pulsuzdur. Yeni quraşdırmada 14 gün (sentyabrda 30 gün) bütün Pro funksiyaları pulsuz sınanır.',
     'Okunamadı: {0}': 'Oxunmadı: {0}',
     'Okunamayan bölge: {0}': 'Oxunmayan bölgə: {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': 'Oxunmayan vərəq xəbərdarlıq səsini dinlə',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Oxunmayan şagirdi sinif siyahısından seçə bilərsiniz; tapılmayan formalar qırmızı X və xəbərdarlıq səsi ilə işarələnir.',
-=======
     'Okunamayan kâğıt uyarı sesi': 'Oxunmayan vərəq xəbərdarlıq səsi',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Oxunmayan şagirdi sinif siyahısından seçə bilərsiniz; tapılmayan formalar qırmızı X və xəbərdarlıq səsi ilə işarələnir.',
     'Okunan': 'Oxundu',
     'Okunan addan bulundu · {0}': 'Oxunan addan tapıldı · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': 'İşarələnmiş variantları görmək üçün oxunmuş vərəqə toxunun.',
@@ -8257,12 +8249,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': 'Einlesen, Ergebnisse und Excel sind immer kostenlos. Bei Neuinstallation lassen sich alle Pro-Funktionen 14 Tage (im September 30 Tage) kostenlos testen.',
     'Okunamadı: {0}': 'Nicht gelesen: {0}',
     'Okunamayan bölge: {0}': 'Unlesbarer Bereich: {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': 'Warnton für unlesbare Bögen anhören',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Wählen Sie nicht erkannte Schüler aus der Klassenliste; nicht zugeordnete Bögen werden mit rotem X und Warnton markiert.',
-=======
     'Okunamayan kâğıt uyarı sesi': 'Warnton bei unlesbarem Bogen',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Wählen Sie nicht erkannte Schüler aus der Klassenliste; nicht zugeordnete Bögen werden mit rotem X und Warnton markiert.',
     'Okunan': 'Ausgewertet',
     'Okunan addan bulundu · {0}': 'Über den gelesenen Namen gefunden · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': 'Tippen Sie auf einen ausgewerteten Bogen, um die markierten Antworten zu sehen.',
@@ -11534,12 +11522,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': 'القراءة والنتائج وExcel مجانية دائما. عند التثبيت الجديد تجرب كل ميزات Pro مجانا 14 يوما (30 يوما في سبتمبر).',
     'Okunamadı: {0}': 'تعذرت القراءة: {0}',
     'Okunamayan bölge: {0}': 'المنطقة غير المقروءة: {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': 'استمع إلى صوت تنبيه الورقة غير المقروءة',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'اختر الطالب غير المقروء من قائمة الصف؛ وتعلم الأوراق غير المطابقة بعلامة X حمراء وصوت تنبيه.',
-=======
     'Okunamayan kâğıt uyarı sesi': 'صوت تنبيه الورقة غير المقروءة',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'اختر الطالب غير المقروء من قائمة الصف؛ وتعلم الأوراق غير المطابقة بعلامة X حمراء وصوت تنبيه.',
     'Okunan': 'مصححة',
     'Okunan addan bulundu · {0}': 'عثر عليه من الاسم المقروء · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': 'المس ورقة مصححة لرؤية الخيارات المعلمة.',
@@ -14811,12 +14795,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': 'Leer hojas, los resultados y Excel son siempre gratis. Las nuevas instalaciones pueden probar todas las funciones Pro gratis 14 días (30 en septiembre).',
     'Okunamadı: {0}': 'No se pudo leer: {0}',
     'Okunamayan bölge: {0}': 'Zona ilegible: {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': 'Escuchar el aviso de hoja ilegible',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Elija al alumno no leído de la lista de clase; las hojas sin coincidencia se marcan con una X roja y un sonido de aviso.',
-=======
     'Okunamayan kâğıt uyarı sesi': 'Aviso de hoja ilegible',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Elija al alumno no leído de la lista de clase; las hojas sin coincidencia se marcan con una X roja y un sonido de aviso.',
     'Okunan': 'Corregida',
     'Okunan addan bulundu · {0}': 'Encontrado por el nombre leído · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': 'Toca una hoja corregida para ver las opciones marcadas.',
@@ -18088,12 +18068,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': 'Проверка бланков, результаты и Excel всегда бесплатны. При новой установке все функции Pro можно попробовать бесплатно 14 дней (в сентябре — 30).',
     'Okunamadı: {0}': 'Не считано: {0}',
     'Okunamayan bölge: {0}': 'Нераспознанная область: {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': 'Прослушать сигнал нераспознанного бланка',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Выберите нераспознанного ученика из списка класса; несопоставленные бланки отмечаются красным X и звуком.',
-=======
     'Okunamayan kâğıt uyarı sesi': 'Сигнал нераспознанного бланка',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Выберите нераспознанного ученика из списка класса; несопоставленные бланки отмечаются красным X и звуком.',
     'Okunan': 'Проверено',
     'Okunan addan bulundu · {0}': 'Найден по прочитанному имени · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': 'Коснитесь проверенного бланка, чтобы увидеть отмеченные варианты.',
@@ -21365,12 +21341,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': 'Lettura, risultati ed Excel sono sempre gratuiti. Con una nuova installazione tutte le funzioni Pro si provano gratis per 14 giorni (30 a settembre).',
     'Okunamadı: {0}': 'Non letto: {0}',
     'Okunamayan bölge: {0}': 'Area illeggibile: {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': 'Ascolta l’avviso per foglio illeggibile',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Scegli lo studente non letto dall\'elenco della classe; i fogli non abbinati sono segnati con una X rossa e un suono di avviso.',
-=======
     'Okunamayan kâğıt uyarı sesi': 'Avviso foglio illeggibile',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Scegli lo studente non letto dall\'elenco della classe; i fogli non abbinati sono segnati con una X rossa e un suono di avviso.',
     'Okunan': 'Letto',
     'Okunan addan bulundu · {0}': 'Trovato dal nome letto · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': 'Tocca un foglio letto per vedere le opzioni segnate.',
@@ -24642,12 +24614,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': 'La lecture, les résultats et Excel sont toujours gratuits. À la première installation, toutes les fonctions Pro sont gratuites 14 jours (30 jours en septembre).',
     'Okunamadı: {0}': 'Illisible : {0}',
     'Okunamayan bölge: {0}': 'Zone illisible : {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': 'Écouter l’alerte de feuille illisible',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Choisissez l\'élève non lu dans la liste de la classe ; les feuilles non associées sont marquées d\'un X rouge et d\'un son d\'alerte.',
-=======
     'Okunamayan kâğıt uyarı sesi': 'Alerte de feuille illisible',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Choisissez l\'élève non lu dans la liste de la classe ; les feuilles non associées sont marquées d\'un X rouge et d\'un son d\'alerte.',
     'Okunan': 'Corrigée',
     'Okunan addan bulundu · {0}': 'Trouvé grâce au nom lu · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': 'Touchez une feuille corrigée pour voir les cases cochées.',
@@ -27919,12 +27887,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': '读卡、成绩和 Excel 永久免费。新安装可免费试用全部 Pro 功能 14 天（9 月为 30 天）。',
     'Okunamadı: {0}': '无法读取：{0}',
     'Okunamayan bölge: {0}': '无法识别的区域：{0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': '试听无法识别答题卡的提示音',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': '可从班级名单中选择未识别的学生；无法匹配的答题卡会以红色 X 和提示音标出。',
-=======
     'Okunamayan kâğıt uyarı sesi': '无法识别答题卡提示音',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': '可从班级名单中选择未识别的学生；无法匹配的答题卡会以红色 X 和提示音标出。',
     'Okunan': '已批改',
     'Okunan addan bulundu · {0}': '根据识别的姓名找到 · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': '点已批改的答题卡查看所涂选项。',
@@ -31196,12 +31160,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': '読み取り、結果、Excelはいつでも無料です。新規インストールでは、すべてのPro機能を14日間（9月は30日間）無料で試せます。',
     'Okunamadı: {0}': '読み取れませんでした：{0}',
     'Okunamayan bölge: {0}': '読み取れない箇所：{0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': '読み取れない用紙の警告音を聞く',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': '読み取れなかった生徒をクラス名簿から選べます。照合できない用紙は赤い X と警告音で示されます。',
-=======
     'Okunamayan kâğıt uyarı sesi': '読み取れない用紙の警告音',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': '読み取れなかった生徒をクラス名簿から選べます。照合できない用紙は赤い X と警告音で示されます。',
     'Okunan': '読み取り済み',
     'Okunan addan bulundu · {0}': '読み取った氏名から特定 · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': '読み取り済みのシートをタップすると、マークされた選択肢が見られます。',
@@ -34473,12 +34433,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': 'Ler folhas, os resultados e o Excel são sempre grátis. Em novas instalações, todos os recursos Pro podem ser testados grátis por 14 dias (30 em setembro).',
     'Okunamadı: {0}': 'Não foi possível ler: {0}',
     'Okunamayan bölge: {0}': 'Área ilegível: {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': 'Ouvir o alerta de folha ilegível',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Escolha o aluno não lido na lista da turma; folhas sem correspondência são marcadas com X vermelho e som de alerta.',
-=======
     'Okunamayan kâğıt uyarı sesi': 'Alerta de folha ilegível',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Escolha o aluno não lido na lista da turma; folhas sem correspondência são marcadas com X vermelho e som de alerta.',
     'Okunan': 'Escaneada',
     'Okunan addan bulundu · {0}': 'Encontrado pelo nome lido · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': 'Toque numa folha escaneada para ver as alternativas marcadas.',
@@ -37750,12 +37706,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': 'स्कैन करना, परिणाम और Excel हमेशा मुफ़्त हैं। नए इंस्टॉल पर सभी Pro सुविधाएँ 14 दिन (सितंबर में 30 दिन) मुफ़्त आज़माई जा सकती हैं।',
     'Okunamadı: {0}': 'नहीं पढ़ा जा सका: {0}',
     'Okunamayan bölge: {0}': 'न पढ़ा गया भाग: {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': 'न पढ़ी गई शीट की चेतावनी ध्वनि सुनें',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'न पढ़े गए छात्र को कक्षा सूची से चुनें; मेल न खाने वाली शीट लाल X और चेतावनी ध्वनि से चिह्नित होती हैं।',
-=======
     'Okunamayan kâğıt uyarı sesi': 'न पढ़ी गई शीट की चेतावनी ध्वनि',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'न पढ़े गए छात्र को कक्षा सूची से चुनें; मेल न खाने वाली शीट लाल X और चेतावनी ध्वनि से चिह्नित होती हैं।',
     'Okunan': 'स्कैन किया गया',
     'Okunan addan bulundu · {0}': 'पढ़े गए नाम से मिला · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': 'चिह्नित विकल्प देखने के लिए स्कैन की गई शीट पर टैप करें।',
@@ -41027,12 +40979,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': 'Pemindaian, hasil, dan Excel selalu gratis. Instalasi baru dapat mencoba semua fitur Pro gratis selama 14 hari (30 hari di bulan September).',
     'Okunamadı: {0}': 'Tidak dapat dibaca: {0}',
     'Okunamayan bölge: {0}': 'Bagian tidak terbaca: {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': 'Dengarkan suara peringatan lembar tidak terbaca',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Pilih siswa yang tidak terbaca dari daftar kelas; lembar yang tidak cocok ditandai X merah dan bunyi peringatan.',
-=======
     'Okunamayan kâğıt uyarı sesi': 'Suara peringatan lembar tidak terbaca',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': 'Pilih siswa yang tidak terbaca dari daftar kelas; lembar yang tidak cocok ditandai X merah dan bunyi peringatan.',
     'Okunan': 'Dipindai',
     'Okunan addan bulundu · {0}': 'Ditemukan dari nama yang terbaca · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': 'Ketuk lembar yang dipindai untuk melihat pilihan yang ditandai.',
@@ -44304,12 +44252,8 @@ const Map<String, Map<String, String>> translations = {
     'Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.': '채점, 결과, Excel은 언제나 무료입니다. 새로 설치하면 모든 Pro 기능을 14일(9월에는 30일) 무료로 써 볼 수 있습니다.',
     'Okunamadı: {0}': '읽을 수 없음: {0}',
     'Okunamayan bölge: {0}': '읽을 수 없는 부분: {0}',
-<<<<<<< HEAD
-    'Okunamayan kâğıt uyarı sesini dinle': '판독 불가 답안지 경고음 듣기',
-    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': '인식되지 않은 학생을 반 명단에서 고를 수 있으며, 일치하지 않는 답안지는 빨간 X와 경고음으로 표시됩니다.',
-=======
     'Okunamayan kâğıt uyarı sesi': '판독 불가 답안지 경고음',
->>>>>>> origin/ilk-surum
+    'Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.': '인식되지 않은 학생을 반 명단에서 고를 수 있으며, 일치하지 않는 답안지는 빨간 X와 경고음으로 표시됩니다.',
     'Okunan': '스캔함',
     'Okunan addan bulundu · {0}': '읽은 이름으로 찾음 · {0}',
     'Okunan bir kâğıda dokunun; işaretlenen şıklar görünür.': '스캔한 답안지를 누르면 표시한 보기를 볼 수 있습니다.',

@@ -3396,13 +3396,6 @@
 "{0} hane sayısı": "Количество цифр: {0}",
 "Öğrenci no": "Номер ученика",
 "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "Двузначный {0} и буква (А–Л). Пустые бланки сохраняются в экзамен нужного класса.",
-<<<<<<< HEAD
-"Geri tuşu artık her sayfada bir önceki sayfaya döner.": "Кнопка «Назад» теперь везде возвращает на предыдущую страницу.",
-"Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Выберите нераспознанного ученика из списка класса; несопоставленные бланки отмечаются красным X и звуком.",
-"Yan taranmış optik formlar da okunur.": "Бланки, отсканированные боком, тоже распознаются.",
-"Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "На компьютере страницы результатов и анализа оформлены новыми карточками.",
-"Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Помимо номера ученика теперь можно кодировать ФИО, класс/группу и номер удостоверения; бланки с ФИО вмещают до 100 вопросов."
-=======
 "Alçalan": "Нисходящий",
 "Çift bip": "Двойной сигнал",
 "Tok uyarı": "Низкий сигнал",
@@ -3411,6 +3404,10 @@
 "Uyarı sesi seçin (dinlemek için dokunun)": "Выберите сигнал (нажмите, чтобы прослушать)",
 "Form okunamadı": "Бланк не распознан",
 "Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "Кружки ответов становятся чуть меньше, вопросы идут в 5 столбцов. Без этого помещается не более {0} вопросов.",
-"Sıkı yerleşim: {0} soruya kadar": "Компактная разметка: до {0} вопросов"
->>>>>>> origin/ilk-surum
+"Sıkı yerleşim: {0} soruya kadar": "Компактная разметка: до {0} вопросов",
+"Geri tuşu artık her sayfada bir önceki sayfaya döner.": "Кнопка «Назад» теперь везде возвращает на предыдущую страницу.",
+"Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Выберите нераспознанного ученика из списка класса; несопоставленные бланки отмечаются красным X и звуком.",
+"Yan taranmış optik formlar da okunur.": "Бланки, отсканированные боком, тоже распознаются.",
+"Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "На компьютере страницы результатов и анализа оформлены новыми карточками.",
+"Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Помимо номера ученика теперь можно кодировать ФИО, класс/группу и номер удостоверения; бланки с ФИО вмещают до 100 вопросов."
 }

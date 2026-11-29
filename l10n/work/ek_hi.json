@@ -1385,13 +1385,6 @@
  "{0} hane sayısı": "{0} अंकों की संख्या",
  "Öğrenci no": "छात्र संख्या",
  "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "दो अंकों की {0} और सेक्शन अक्षर (A–L)। खाली फ़ॉर्म सही सेक्शन की परीक्षा में जाते हैं।",
-<<<<<<< HEAD
- "Geri tuşu artık her sayfada bir önceki sayfaya döner.": "बैक बटन अब हर पेज पर पिछले पेज पर लौटता है।",
- "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "न पढ़े गए छात्र को कक्षा सूची से चुनें; मेल न खाने वाली शीट लाल X और चेतावनी ध्वनि से चिह्नित होती हैं।",
- "Yan taranmış optik formlar da okunur.": "तिरछी स्कैन की गई उत्तर शीट भी पढ़ी जाती हैं।",
- "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "कंप्यूटर पर पढ़ाई के परिणाम और विश्लेषण पेज नए कार्ड लेआउट में हैं।",
- "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "छात्र संख्या के अलावा अब नाम, कक्षा/सेक्शन और पहचान संख्या भी भरी जा सकती है; नाम वाली शीट में 100 प्रश्न तक हो सकते हैं।"
-=======
  "Alçalan": "उतरता स्वर",
  "Çift bip": "दोहरी बीप",
  "Tok uyarı": "भारी बज़",
@@ -1400,6 +1393,10 @@
  "Uyarı sesi seçin (dinlemek için dokunun)": "चेतावनी ध्वनि चुनें (सुनने के लिए टैप करें)",
  "Form okunamadı": "फ़ॉर्म पढ़ा नहीं जा सका",
  "Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "उत्तर के गोले थोड़े छोटे होते हैं और प्रश्न 5 कॉलम में आते हैं। बंद होने पर अधिकतम {0} प्रश्न आते हैं।",
- "Sıkı yerleşim: {0} soruya kadar": "सघन लेआउट: {0} प्रश्नों तक"
->>>>>>> origin/ilk-surum
+ "Sıkı yerleşim: {0} soruya kadar": "सघन लेआउट: {0} प्रश्नों तक",
+ "Geri tuşu artık her sayfada bir önceki sayfaya döner.": "बैक बटन अब हर पेज पर पिछले पेज पर लौटता है।",
+ "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "न पढ़े गए छात्र को कक्षा सूची से चुनें; मेल न खाने वाली शीट लाल X और चेतावनी ध्वनि से चिह्नित होती हैं।",
+ "Yan taranmış optik formlar da okunur.": "तिरछी स्कैन की गई उत्तर शीट भी पढ़ी जाती हैं।",
+ "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "कंप्यूटर पर पढ़ाई के परिणाम और विश्लेषण पेज नए कार्ड लेआउट में हैं।",
+ "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "छात्र संख्या के अलावा अब नाम, कक्षा/सेक्शन और पहचान संख्या भी भरी जा सकती है; नाम वाली शीट में 100 प्रश्न तक हो सकते हैं।"
 }

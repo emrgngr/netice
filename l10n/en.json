@@ -3396,13 +3396,6 @@
 "{0} hane sayısı": "{0} digit count",
 "Öğrenci no": "Student no",
 "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "Two-digit {0} and section letter (A–L). Blank forms are saved to the right section's exam.",
-<<<<<<< HEAD
-"Geri tuşu artık her sayfada bir önceki sayfaya döner.": "The back button now returns to the previous page everywhere.",
-"Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Pick an unreadable student from the class list; sheets that can't be matched are marked with a red X and a warning sound.",
-"Yan taranmış optik formlar da okunur.": "Answer sheets scanned sideways are read too.",
-"Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "On the computer, scan results and analysis pages have the new card layout.",
-"Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Besides the student number, answer sheets can now encode name, class/section and national ID; sheets with names can have up to 100 questions."
-=======
 "Alçalan": "Falling",
 "Çift bip": "Double beep",
 "Tok uyarı": "Low buzz",
@@ -3411,6 +3404,10 @@
 "Uyarı sesi seçin (dinlemek için dokunun)": "Choose an alert sound (tap to listen)",
 "Form okunamadı": "Form could not be read",
 "Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "Answer bubbles get slightly smaller and questions are arranged in 5 columns. When off, up to {0} questions fit.",
-"Sıkı yerleşim: {0} soruya kadar": "Compact layout: up to {0} questions"
->>>>>>> origin/ilk-surum
+"Sıkı yerleşim: {0} soruya kadar": "Compact layout: up to {0} questions",
+"Geri tuşu artık her sayfada bir önceki sayfaya döner.": "The back button now returns to the previous page everywhere.",
+"Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Pick an unreadable student from the class list; sheets that can't be matched are marked with a red X and a warning sound.",
+"Yan taranmış optik formlar da okunur.": "Answer sheets scanned sideways are read too.",
+"Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "On the computer, scan results and analysis pages have the new card layout.",
+"Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Besides the student number, answer sheets can now encode name, class/section and national ID; sheets with names can have up to 100 questions."
 }

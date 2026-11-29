@@ -1385,13 +1385,6 @@
  "{0} hane sayısı": "Quantidade de dígitos: {0}",
  "Öğrenci no": "N.º do aluno",
  "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "{0} com dois dígitos e letra da turma (A–L). Folhas em branco vão para a prova da turma certa.",
-<<<<<<< HEAD
- "Geri tuşu artık her sayfada bir önceki sayfaya döner.": "O botão Voltar agora retorna à página anterior em todo lugar.",
- "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Escolha o aluno não lido na lista da turma; folhas sem correspondência são marcadas com X vermelho e som de alerta.",
- "Yan taranmış optik formlar da okunur.": "Folhas digitalizadas de lado também são lidas.",
- "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "No computador, resultados de leitura e páginas de análise têm o novo layout em cartões.",
- "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Além do número do aluno, agora é possível codificar nome, turma e documento de identidade; folhas com nome comportam até 100 questões."
-=======
  "Alçalan": "Descendente",
  "Çift bip": "Bipe duplo",
  "Tok uyarı": "Zumbido grave",
@@ -1400,6 +1393,10 @@
  "Uyarı sesi seçin (dinlemek için dokunun)": "Escolha o som de alerta (toque para ouvir)",
  "Form okunamadı": "Não foi possível ler a folha",
  "Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "As bolinhas de resposta ficam um pouco menores e as questões vão em 5 colunas. Desligado, cabem até {0} questões.",
- "Sıkı yerleşim: {0} soruya kadar": "Layout compacto: até {0} questões"
->>>>>>> origin/ilk-surum
+ "Sıkı yerleşim: {0} soruya kadar": "Layout compacto: até {0} questões",
+ "Geri tuşu artık her sayfada bir önceki sayfaya döner.": "O botão Voltar agora retorna à página anterior em todo lugar.",
+ "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Escolha o aluno não lido na lista da turma; folhas sem correspondência são marcadas com X vermelho e som de alerta.",
+ "Yan taranmış optik formlar da okunur.": "Folhas digitalizadas de lado também são lidas.",
+ "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "No computador, resultados de leitura e páginas de análise têm o novo layout em cartões.",
+ "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Além do número do aluno, agora é possível codificar nome, turma e documento de identidade; folhas com nome comportam até 100 questões."
 }
