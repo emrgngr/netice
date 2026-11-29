@@ -13,6 +13,7 @@ import 'general_stats_screen.dart';
 import 'pro_screen.dart';
 import 'report_preview_screen.dart';
 import 'theme.dart';
+import 'service_cards.dart' show PanelBoard;
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 import '../core/ads.dart';
@@ -85,7 +86,7 @@ class _CompareScreenState extends State<CompareScreen> {
       ]),
       bottomNavigationBar: const AdBannerBar(AdPage.compare),
       body: Watermark(
-        child: ListView(padding: EdgeInsets.fromLTRB(20, 8, 20, 40 + MediaQuery.paddingOf(context).bottom), children: [
+        child: PanelBoard(padding: EdgeInsets.fromLTRB(20, 8, 20, 40 + MediaQuery.paddingOf(context).bottom), children: [
           Text(tr('Karşılaştırmak istediğiniz sınavları seçin. Aynı adlı sınavlar (farklı şubeler) hızlı seçim olarak üstte.'),
               style: TextStyle(color: muted)),
           const AdSlot.card(AdPage.compare, padding: EdgeInsets.only(top: 12)),
@@ -191,7 +192,7 @@ class _CompareScreenState extends State<CompareScreen> {
     ]..sort((a, b) => b.$2.pct.compareTo(a.$2.pct));
 
     return [
-      SectionTitle(tr('Öne çıkanlar')),
+      SectionTitle(tr('Öne çıkanlar'), full: true),
       GridView(
         shrinkWrap: true,
         physics: const NeverScrollableScrollPhysics(),
@@ -490,7 +491,7 @@ class _CompareScreenState extends State<CompareScreen> {
           ]),
         ),
       ],
-      SectionTitle(tr('Özet tablo')),
+      SectionTitle(tr('Özet tablo'), full: true),
       Card(
         clipBehavior: Clip.antiAlias,
         child: SingleChildScrollView(
@@ -546,7 +547,7 @@ class _CompareScreenState extends State<CompareScreen> {
         ),
       ),
       if (sameShape) ...[
-        SectionTitle(tr('Soru bazında doğru oranı (%)')),
+        SectionTitle(tr('Soru bazında doğru oranı (%)'), full: true),
         Card(
           clipBehavior: Clip.antiAlias,
           child: SingleChildScrollView(

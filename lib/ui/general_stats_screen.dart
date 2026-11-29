@@ -14,6 +14,7 @@ import 'pro_screen.dart';
 import 'report_preview_screen.dart';
 import 'student_detail_screen.dart';
 import 'theme.dart';
+import 'service_cards.dart' show PanelBoard;
 import 'widgets.dart';
 
 /// Tüm sınıflar ve sınava giren tüm öğrenciler için genel istatistik.
@@ -55,7 +56,7 @@ class _GeneralStatsScreenState extends State<GeneralStatsScreen> {
       ]),
       bottomNavigationBar: const AdBannerBar(AdPage.compare),
       body: Watermark(
-        child: ListView(padding: EdgeInsets.fromLTRB(20, 8, 20, 40 + MediaQuery.paddingOf(context).bottom), children: [
+        child: PanelBoard(padding: EdgeInsets.fromLTRB(20, 8, 20, 40 + MediaQuery.paddingOf(context).bottom), children: [
           Text(tr('Tüm sınıfların ve sınava giren tüm öğrencilerin sonuçları bir arada. Dönem ve sınıf seçerek daraltabilirsiniz.'),
               style: TextStyle(color: muted)),
           const SizedBox(height: 12),
@@ -235,7 +236,7 @@ class _GeneralStatsScreenState extends State<GeneralStatsScreen> {
           ]),
         ]),
       ),
-      SectionTitle(tr('Genel istatistikler')),
+      SectionTitle(tr('Genel istatistikler'), full: true),
       GridView(
         shrinkWrap: true,
         physics: const NeverScrollableScrollPhysics(),
@@ -303,7 +304,7 @@ class _GeneralStatsScreenState extends State<GeneralStatsScreen> {
         Text(tr('Ok: sınıfın ilk sınavından son sınavına ortalama değişimi.'),
             style: t.textTheme.bodySmall?.copyWith(color: muted)),
       ])),
-      SectionTitle(tr('Sınıf özet tablosu')),
+      SectionTitle(tr('Sınıf özet tablosu'), full: true),
       Card(
         clipBehavior: Clip.antiAlias,
         child: SingleChildScrollView(
@@ -530,7 +531,7 @@ class _GeneralStatsScreenState extends State<GeneralStatsScreen> {
           ])),
         ],
       ],
-      SectionTitle(tr('Sınavlar')),
+      SectionTitle(tr('Sınavlar'), full: true),
       Card(
         clipBehavior: Clip.antiAlias,
         child: SingleChildScrollView(
