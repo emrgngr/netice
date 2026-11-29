@@ -166,7 +166,17 @@ def main(build_no):
         sys.exit('App Store kaydında macOS sürümü yok.')
     mac = mac[0]
     vid = mac['id']
-    summary(f'- macOS sürümü {mac["attributes"]["versionString"]} ({mac["attributes"].get("appStoreState")})')
+    state = mac['attributes'].get('appStoreState')
+    summary(f'- macOS sürümü {mac["attributes"]["versionString"]} ({state})')
+    if state not in ('PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED', 'INVALID_BINARY'):
+        summary('- Sürüm şu an düzenlenemiyor (incelemede ya da yayında). Önce App Store Connect\'te '
+                '"İncelemeden kaldır" yapılmalı, sonra bu iş akışı yeniden çalıştırılmalı.')
+        return
+    want = os.environ.get('MAC_VERSION', '').strip()
+    if want and want != mac['attributes']['versionString']:
+        r = call('PATCH', f'/appStoreVersions/{vid}', {'data': {'type': 'appStoreVersions', 'id': vid,
+                 'attributes': {'versionString': want}}}, fatal=False)
+        summary(f'- Sürüm numarası {want} yapıldı.' if r is not None else f'- Sürüm numarası {want} yapılamadı.')
     ios = [v for v in versions(aid, 'IOS') if v['attributes'].get('appStoreState') == 'READY_FOR_SALE']
     ios_locs = {}
     if ios:
@@ -180,9 +190,14 @@ def main(build_no):
         loc = l['attributes']['locale']
         text = TR if loc.startswith('tr') else EN
         src = ios_locs.get(loc, {})
+        notes = os.environ.get('WHATS_NEW_TR' if loc.startswith('tr') else 'WHATS_NEW_EN', '').strip()
         attrs = dict(text, supportUrl=src.get('supportUrl') or SITE, marketingUrl=src.get('marketingUrl') or SITE)
         ok = call('PATCH', f'/appStoreVersionLocalizations/{l["id"]}', {'data': {'type': 'appStoreVersionLocalizations',
                   'id': l['id'], 'attributes': attrs}}, fatal=False)
+        if notes:
+            w = call('PATCH', f'/appStoreVersionLocalizations/{l["id"]}', {'data': {'type': 'appStoreVersionLocalizations',
+                     'id': l['id'], 'attributes': {'whatsNew': notes}}}, fatal=False)
+            summary(f'  - {loc}: yenilikler metni {"girildi" if w is not None else "girilemedi (Mac ilk sürümünde bu alan yok)"}')
         shots = ''
         if loc.startswith('tr') or loc in ('en-US', 'en-GB'):
             try:

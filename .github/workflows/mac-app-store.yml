@@ -133,7 +133,13 @@ jobs:
       - name: Mac App Store sayfasını doldur ve derlemeyi bağla
         if: github.event_name == 'push' || inputs.yukle
         continue-on-error: true
-        run: python3 tool/mac_magaza.py ${{ github.run_number }}
+        run: |
+          export MAC_VERSION=$(grep '^version:' pubspec.yaml | sed 's/version: *//;s/+.*//')
+          if [ -f tool/surum_notlari.txt ]; then
+            export WHATS_NEW_TR=$(sed -n '/<tr-TR>/,/<\/tr-TR>/p' tool/surum_notlari.txt | sed '1d;$d')
+            export WHATS_NEW_EN=$(sed -n '/<en-US>/,/<\/en-US>/p' tool/surum_notlari.txt | sed '1d;$d')
+          fi
+          python3 tool/mac_magaza.py ${{ github.run_number }}
       - name: Geçici sertifika ve profili sil
         if: always()
         run: python3 tool/mac_imza.py temizle
