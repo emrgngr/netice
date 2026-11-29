@@ -167,8 +167,15 @@ class FontPicker extends StatelessWidget {
               padding: const EdgeInsets.fromLTRB(12, 10, 10, 10),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Row(children: [
-                  Text('Aa Şğ', style: TextStyle(fontFamily: family, fontSize: 22, fontWeight: FontWeight.w700, color: ink, height: 1.1)),
-                  const Spacer(),
+                  Expanded(
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      alignment: AlignmentDirectional.centerStart,
+                      child: Text('Aa Şğ',
+                          maxLines: 1,
+                          style: TextStyle(fontFamily: family, fontSize: 22, fontWeight: FontWeight.w700, color: ink, height: 1.1)),
+                    ),
+                  ),
                   if (on) const Icon(Icons.check_circle_rounded, color: Colors.white, size: 20),
                 ]),
                 const SizedBox(height: 4),
