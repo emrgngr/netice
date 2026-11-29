@@ -63,12 +63,25 @@ class AiQuestionsScreen extends StatefulWidget {
 
   /// Önizleme ve testler için hazır öneriler.
   final List<BankQuestion> initialDrafts;
-  const AiQuestionsScreen({super.key, required this.noteId, this.initialDrafts = const []});
+
+  /// Kitapçık sihirbazından açıldıysa eklenen sorular sihirbaza geri döner.
+  final bool forBooklet;
+  const AiQuestionsScreen({super.key, required this.noteId, this.initialDrafts = const [], this.forBooklet = false});
 
   static Future<void> open(BuildContext context, BankNote n) async {
     await AiUsage.instance.load();
     if (!context.mounted) return;
     await Navigator.of(context).push(MaterialPageRoute(builder: (_) => AiQuestionsScreen(noteId: n.id)));
+  }
+
+  /// Kitapçık hazırlarken nottan soru üretir; bankaya eklenen soruların
+  /// kimliklerini döndürür (vazgeçilirse boş).
+  static Future<List<String>> openForBooklet(BuildContext context, BankNote n) async {
+    await AiUsage.instance.load();
+    if (!context.mounted) return const [];
+    final r = await Navigator.of(context)
+        .push<List<String>>(MaterialPageRoute(builder: (_) => AiQuestionsScreen(noteId: n.id, forBooklet: true)));
+    return r ?? const [];
   }
 
   @override
@@ -263,7 +276,18 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
             : SafeArea(
                 child: Padding(
                   padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
-                  child: selected > 0
+                  child: widget.forBooklet
+                      ? FilledButton.icon(
+                          style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(50)),
+                          onPressed: () {
+                            _addSelected();
+                            final ids = [for (final d in _drafts) if (d.added && bank.questionById(d.q.id) != null) d.q.id];
+                            Navigator.pop(context, ids);
+                          },
+                          icon: const Icon(Icons.playlist_add_check_rounded),
+                          label: Text(tr('{0} soruyu kitapçığa ekle', [selected + added.length])),
+                        )
+                      : selected > 0
                       ? FilledButton.icon(
                           style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(50)),
                           onPressed: _addSelected,
