@@ -274,7 +274,7 @@ class _ItemMapPainter extends CustomPainter {
           text: s,
           style: TextStyle(
               fontSize: size,
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: NTheme.family,
               color: color ?? ink.withValues(alpha: 0.5),
               fontWeight: bold ? FontWeight.w800 : FontWeight.w500)),
       textDirection: TextDirection.ltr,
@@ -440,11 +440,11 @@ class _RadarPainter extends CustomPainter {
         text: TextSpan(children: [
           TextSpan(
               text: '$label\n',
-              style: TextStyle(fontFamily: 'PlusJakartaSans', fontSize: 10, color: ink.withValues(alpha: 0.7))),
+              style: TextStyle(fontFamily: NTheme.family, fontSize: 10, color: ink.withValues(alpha: 0.7))),
           TextSpan(
               text: L10n.percent((v * 100).round()),
               style: TextStyle(
-                  fontFamily: 'PlusJakartaSans',
+                  fontFamily: NTheme.family,
                   fontSize: 11,
                   fontWeight: FontWeight.w800,
                   color: v >= target ? NColors.emerald : NColors.coral)),
