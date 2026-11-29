@@ -4,6 +4,7 @@ import '../../bank/bank_models.dart';
 import '../../bank/bank_store.dart';
 import '../../l10n/l10n.dart';
 import '../../main.dart';
+import '../select_delete.dart';
 import '../theme.dart';
 import '../service_cards.dart' show ChunkedList;
 import '../widgets.dart';
@@ -161,12 +162,13 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
         ),
         floatingActionButton: fabLabel == null
             ? null
-            : FloatingActionButton.extended(
+            : HideWhileSelecting(
+                child: FloatingActionButton.extended(
                 heroTag: 'library-fab',
                 onPressed: _addMenu,
                 icon: Icon(_tabs.index == 2 ? Icons.auto_stories_rounded : Icons.add_rounded),
                 label: Text(fabLabel),
-              ),
+              )),
         body: TabBarView(controller: _tabs, children: const [
           QuestionsTab(),
           NotesTab(),
@@ -842,14 +844,43 @@ class _NotesTabState extends State<NotesTab> {
 
 // ———————————————————————————— Kitapçıklar
 
-class BookletsTab extends StatelessWidget {
+class BookletsTab extends StatefulWidget {
   const BookletsTab({super.key});
+
+  @override
+  State<BookletsTab> createState() => _BookletsTabState();
+}
+
+class _BookletsTabState extends State<BookletsTab> with SelectableState<BookletsTab, String> {
+  Future<void> _delete(Iterable<String> ids) async {
+    final list = [for (final b in bank.booklets) if (ids.contains(b.id)) b];
+    if (list.isEmpty) return;
+    final store = StoreScope.of(context);
+    final exams = {for (final b in list) ...b.examIds.where((id) => store.examById(id) != null)}.length;
+    final ok = await confirmDelete(
+      context,
+      title: list.length == 1 ? tr('Kitapçık silinsin mi?') : tr('{0} kitapçık silinsin mi?', [list.length]),
+      preview: [for (final b in list) b.name.isEmpty ? tr('Adsız kitapçık') : b.name],
+      warnings: [tr('Kitapçıktaki soru sırası, A–H kitapçık düzeni ve sayfa ayarları')],
+      keeps: [
+        tr('Sorular soru bankasında kalır.'),
+        if (exams > 0) tr('Bu kitapçıkla yapılan {0} sınav ve sonuçları kalır.', [exams]),
+      ],
+    );
+    if (!ok || !mounted) return;
+    final removed = bank.removeBooklets(list.map((b) => b.id));
+    sel.end();
+    showUndo(context, removed.length == 1 ? tr('Kitapçık silindi. Sorular bankada kalır.') : tr('{0} kitapçık silindi. Sorular bankada kalır.', [removed.length]),
+        undo: () => bank.restoreBooklets(removed));
+  }
 
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context);
     final store = StoreScope.of(context);
     final list = [...bank.booklets]..sort((a, b) => b.updated.compareTo(a.updated));
+    final order = [for (final b in list) b.id];
+    sel.prune(order);
     if (list.isEmpty) {
       return ListView(children: [
         BankEmpty(
@@ -868,23 +899,39 @@ class BookletsTab extends StatelessWidget {
           Center(child: Text(tr('Önce bankaya soru ekleyin.'), style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.6)))),
       ]);
     }
-    return ChunkedList(
+    return SelectionKeys<String>(
+      sel: sel,
+      all: () => order,
+      onDelete: () => _delete(sel.picked),
+      bar: SelectionBar<String>(
+          sel: sel, all: order, label: (n) => tr('{0} kitapçık seçildi', [n]), onDelete: () => _delete(sel.picked), margin: EdgeInsets.zero),
+      child: Column(children: [
+      if (!sel.active)
+        Padding(
+          padding: const EdgeInsets.fromLTRB(12, 8, 12, 0),
+          child: Align(alignment: AlignmentDirectional.centerEnd, child: SelectButton(sel, label: tr('Seç ve sil'))),
+        ),
+      Expanded(child: ChunkedList(
       padding: const EdgeInsets.fromLTRB(12, 12, 12, 96),
       itemCount: list.length,
       minItemWidth: 400,
       itemBuilder: (context, i) {
         final b = list[i];
+        final picked = sel.has(b.id);
         final qs = [for (final id in b.questionIds) ?bank.questionById(id)];
         final diff = [for (final d in Difficulty.values) qs.where((q) => q.difficulty == d).length];
         final exams = b.examIds.where((id) => store.examById(id) != null).length;
         return Card(
           margin: const EdgeInsets.only(bottom: 10),
+          shape: selectedShape(picked),
           child: InkWell(
             borderRadius: BorderRadius.circular(16),
-            onTap: () => BookletWizardScreen.open(context, booklet: b),
+            onTap: () => sel.tap(b.id, order, () => BookletWizardScreen.open(context, booklet: b)),
+            onLongPress: () => sel.longPress(b.id),
             child: Padding(
               padding: const EdgeInsets.all(14),
               child: Row(children: [
+                if (sel.active) ...[SelectCheck(picked), const SizedBox(width: 12)],
                 Container(
                   width: 54,
                   height: 68,
@@ -926,19 +973,12 @@ class BookletsTab extends StatelessWidget {
                         updated: now,
                       ));
                     }
-                    if (v == 'delete') {
-                      final removed = bank.removeBooklets([b.id]);
-                      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-                        behavior: SnackBarBehavior.floating,
-                        content: Text(tr('Kitapçık silindi. Sorular bankada kalır.')),
-                        duration: const Duration(seconds: 3),
-                        persist: false,
-                        action: SnackBarAction(label: tr('Geri al'), onPressed: () => bank.restoreBooklets(removed)),
-                      ));
-                    }
+                    if (v == 'select') sel.start(b.id);
+                    if (v == 'delete') _delete([b.id]);
                   },
                   itemBuilder: (_) => [
                     PopupMenuItem(value: 'copy', child: Text(tr('Kopyasını oluştur'))),
+                    PopupMenuItem(value: 'select', child: Text(tr('Seç'))),
                     PopupMenuItem(value: 'delete', child: Text(tr('Sil'), style: const TextStyle(color: NColors.coral))),
                   ],
                 ),
@@ -947,6 +987,8 @@ class BookletsTab extends StatelessWidget {
           ),
         );
       },
+    )),
+    ]),
     );
   }
 }

@@ -11,21 +11,39 @@ import '../omr/form_layout.dart' show Pt;
 import '../omr/grid_detect.dart';
 import '../omr/omr_reader.dart';
 import '../omr/template.dart';
+import 'bulk_delete.dart';
 import 'common_exam_ui.dart' show shareOrSaveFile;
+import 'select_delete.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'zoom_view.dart';
 import '../l10n/l10n.dart';
 
 /// Başka firma formları için şablon listesi.
-class TemplatesScreen extends StatelessWidget {
+class TemplatesScreen extends StatefulWidget {
   const TemplatesScreen({super.key});
+
+  @override
+  State<TemplatesScreen> createState() => _TemplatesScreenState();
+}
+
+class _TemplatesScreenState extends State<TemplatesScreen> with SelectableState<TemplatesScreen, String> {
+  Future<void> _deleteSelected() async {
+    if (await deleteTemplatesFlow(context, sel.picked) && mounted) sel.end();
+  }
 
   @override
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
     final muted = Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.6);
-    return Scaffold(
+    final order = [for (final t in store.templates) t.id];
+    sel.prune(order);
+    return SelectionKeys<String>(
+      sel: sel,
+      all: () => order,
+      onDelete: _deleteSelected,
+      bar: SelectionBar<String>(sel: sel, all: order, label: (n) => tr('{0} şablon seçildi', [n]), onDelete: _deleteSelected, margin: EdgeInsets.zero),
+      child: Scaffold(
       appBar: AppBar(title: Text(tr('Başka firma formları')), actions: [
         IconButton(
           tooltip: tr('Şablon dosyası aç'),
@@ -33,7 +51,7 @@ class TemplatesScreen extends StatelessWidget {
           icon: const Icon(Icons.file_open_outlined),
         ),
       ]),
-      floatingActionButton: FloatingActionButton.extended(
+      floatingActionButton: sel.active ? null : FloatingActionButton.extended(
         onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const TemplateEditorScreen())),
         icon: const Icon(Icons.add_rounded),
         label: Text(tr('Yeni şablon')),
@@ -49,22 +67,27 @@ class TemplatesScreen extends StatelessWidget {
           style: TextStyle(color: muted),
         ),
         const SizedBox(height: 16),
+        if (store.templates.isNotEmpty && !sel.active)
+          Align(alignment: AlignmentDirectional.centerEnd, child: SelectButton(sel, label: tr('Seç ve sil'))),
         if (store.templates.isEmpty)
           EmptyNote(icon: Icons.grid_on_rounded, text: tr('Henüz şablon yok.'))
         else
           for (final t in store.templates)
             Card(
+              shape: selectedShape(sel.has(t.id)),
               child: ListTile(
-                leading: const Icon(Icons.grid_on_rounded, color: NColors.emerald),
+                leading: sel.active ? SelectCheck(sel.has(t.id)) : const Icon(Icons.grid_on_rounded, color: NColors.emerald),
                 title: Text(t.name, style: const TextStyle(fontWeight: FontWeight.w700)),
                 subtitle: Text(tr('{0} soru · {1} şık{2}', [t.questionCount, t.choiceCount, t.number == null ? tr(' · numara bloğu yok') : tr(' · {0} haneli numara', [t.number!.digits])]) +
                     (t.booklet == null ? '' : tr(' · {0} kitapçık', [t.booklet!.count]))),
-                trailing: const Icon(Icons.chevron_right_rounded),
-                onTap: () => Navigator.of(context)
-                    .push(MaterialPageRoute(builder: (_) => TemplateEditorScreen(template: t))),
+                trailing: sel.active ? null : const Icon(Icons.chevron_right_rounded),
+                onTap: () => sel.tap(t.id, order,
+                    () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => TemplateEditorScreen(template: t)))),
+                onLongPress: () => sel.longPress(t.id),
               ),
             ),
       ]),
+    ),
     );
   }
 }
@@ -487,23 +510,8 @@ class _TemplateEditorScreenState extends State<TemplateEditorScreen> {
   }
 
   Future<void> _delete() async {
-    final ok = await showDialog<bool>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        title: Text(tr('Şablon silinsin mi?')),
-        content: Text(tr('Bu şablonu kullanan sınavlar Netice formuna döner. Okunmuş kâğıtlar silinmez.')),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('Vazgeç'))),
-          FilledButton(
-              style: FilledButton.styleFrom(backgroundColor: NColors.coral),
-              onPressed: () => Navigator.pop(ctx, true),
-              child: Text(tr('Sil'))),
-        ],
-      ),
-    );
-    if (ok != true || !mounted) return;
-    StoreScope.of(context).deleteTemplate(_t.id);
-    Navigator.pop(context);
+    final nav = Navigator.of(context);
+    if (await deleteTemplatesFlow(context, [_t.id])) nav.pop();
   }
 
   @override

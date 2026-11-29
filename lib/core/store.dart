@@ -957,6 +957,24 @@ class AppStore extends ChangeNotifier {
     _changed();
   }
 
+  /// Seçilen öğrencileri kaldırır; okunmuş kâğıtları "eşleşmeyen" olarak
+  /// kalır. Dönen liste [restoreStudents] ile eski yerlerine konur.
+  List<(int, Student)> removeStudents(Iterable<String> ids) {
+    final set = ids.toSet();
+    final removed = [for (var i = 0; i < students.length; i++) if (set.contains(students[i].id)) (i, students[i])];
+    students.removeWhere((s) => set.contains(s.id));
+    _changed();
+    return removed;
+  }
+
+  void restoreStudents(List<(int, Student)> removed) {
+    for (final (i, s) in removed) {
+      if (students.any((x) => x.id == s.id)) continue;
+      students.insert(i.clamp(0, students.length), s);
+    }
+    _changed();
+  }
+
   void upsertExam(Exam exam) {
     final i = exams.indexWhere((e) => e.id == exam.id);
     if (i >= 0) {
@@ -1027,6 +1045,24 @@ class AppStore extends ChangeNotifier {
     if (index < 0 || sheets.any((s) => identical(s, sheet))) return;
     if (examById(sheet.examId) == null) return;
     sheets.insert(index.clamp(0, sheets.length), sheet);
+    _changed();
+  }
+
+  /// Birden çok okunan kâğıdı kaldırır (öğrenci ve sınav kalır). Görüntüler
+  /// [forgetRemoved] çağrılana kadar silinmez; [restoreSheets] geri koyar.
+  List<(int, Sheet)> removeSheets(Iterable<Sheet> list) {
+    final set = list.toSet();
+    final removed = [for (var i = 0; i < sheets.length; i++) if (set.any((x) => identical(x, sheets[i]))) (i, sheets[i])];
+    sheets.removeWhere((s) => set.any((x) => identical(x, s)));
+    _changed();
+    return removed;
+  }
+
+  void restoreSheets(List<(int, Sheet)> removed) {
+    for (final (i, s) in removed) {
+      if (sheets.any((x) => identical(x, s)) || examById(s.examId) == null) continue;
+      sheets.insert(i.clamp(0, sheets.length), s);
+    }
     _changed();
   }
 
@@ -1216,6 +1252,34 @@ class AppStore extends ChangeNotifier {
     templates.removeWhere((t) => t.id == id);
     for (var i = 0; i < exams.length; i++) {
       if (exams[i].templateId == id) exams[i] = exams[i].copyWith(clearTemplate: true);
+    }
+    _changed();
+  }
+
+  /// Seçilen şablonları kaldırır; onları kullanan sınavlar Netice formuna
+  /// döner. [restoreTemplates] şablonları ve sınav bağlantılarını geri koyar.
+  RemovedTemplates removeTemplates(Iterable<String> ids) {
+    final set = ids.toSet();
+    final removed = RemovedTemplates(
+      [for (var i = 0; i < templates.length; i++) if (set.contains(templates[i].id)) (i, templates[i])],
+      {for (final e in exams) if (set.contains(e.templateId)) e.id: e.templateId!},
+    );
+    templates.removeWhere((t) => set.contains(t.id));
+    for (var i = 0; i < exams.length; i++) {
+      if (set.contains(exams[i].templateId)) exams[i] = exams[i].copyWith(clearTemplate: true);
+    }
+    _changed();
+    return removed;
+  }
+
+  void restoreTemplates(RemovedTemplates r) {
+    for (final (i, t) in r.templates) {
+      if (templates.any((x) => x.id == t.id)) continue;
+      templates.insert(i.clamp(0, templates.length), t);
+    }
+    for (var i = 0; i < exams.length; i++) {
+      final id = r.examLinks[exams[i].id];
+      if (id != null && exams[i].templateId == null) exams[i] = exams[i].copyWith(templateId: id);
     }
     _changed();
   }
@@ -1722,6 +1786,14 @@ String alphaKey(String s) {
 }
 
 /// Geri alınabilsin diye kaldırılan sınavlar (eski sıralarıyla) ve kâğıtları.
+class RemovedTemplates {
+  final List<(int, FormTemplate)> templates;
+
+  /// Şablonu kullanan sınavlar: sınav kimliği → şablon kimliği.
+  final Map<String, String> examLinks;
+  const RemovedTemplates(this.templates, this.examLinks);
+}
+
 class RemovedExams {
   final List<(int, Exam)> exams;
   final List<Sheet> sheets;
