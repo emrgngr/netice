@@ -876,6 +876,9 @@ class BookletOptions {
   /// Kitapçığın sonuna seçilen konuların hap bilgileri.
   final bool tipsAppendix;
 
+  /// Kütüphane > Notlar'dan elle seçilip kitapçığın sonuna eklenen ders notları.
+  final List<String> noteIds;
+
   // — Puanlama (sınav olarak oluştururken)
   final double totalScore;
 
@@ -925,6 +928,7 @@ class BookletOptions {
     this.solutionsBooklet = false,
     this.opticalForm = false,
     this.tipsAppendix = false,
+    this.noteIds = const [],
     this.totalScore = 100,
     this.equalPoints = true,
     this.wrongsPerCorrect = 0,
@@ -966,6 +970,7 @@ class BookletOptions {
     bool? solutionsBooklet,
     bool? opticalForm,
     bool? tipsAppendix,
+    List<String>? noteIds,
     double? totalScore,
     bool? equalPoints,
     int? wrongsPerCorrect,
@@ -1003,6 +1008,7 @@ class BookletOptions {
         solutionsBooklet: solutionsBooklet ?? this.solutionsBooklet,
         opticalForm: opticalForm ?? this.opticalForm,
         tipsAppendix: tipsAppendix ?? this.tipsAppendix,
+        noteIds: noteIds ?? this.noteIds,
         totalScore: totalScore ?? this.totalScore,
         equalPoints: equalPoints ?? this.equalPoints,
         wrongsPerCorrect: wrongsPerCorrect ?? this.wrongsPerCorrect,
@@ -1041,6 +1047,7 @@ class BookletOptions {
         'solutionsBooklet': solutionsBooklet,
         'opticalForm': opticalForm,
         'tipsAppendix': tipsAppendix,
+        if (noteIds.isNotEmpty) 'noteIds': noteIds,
         'totalScore': totalScore,
         'equalPoints': equalPoints,
         'wrongsPerCorrect': wrongsPerCorrect,
@@ -1082,6 +1089,7 @@ class BookletOptions {
       solutionsBooklet: v('solutionsBooklet', d.solutionsBooklet),
       opticalForm: v('opticalForm', d.opticalForm),
       tipsAppendix: v('tipsAppendix', d.tipsAppendix),
+      noteIds: [for (final x in (j['noteIds'] as List? ?? const [])) '$x'],
       totalScore: (j['totalScore'] as num?)?.toDouble() ?? d.totalScore,
       equalPoints: v('equalPoints', d.equalPoints),
       wrongsPerCorrect: v('wrongsPerCorrect', d.wrongsPerCorrect),

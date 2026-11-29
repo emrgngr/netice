@@ -381,6 +381,34 @@ class BankStore extends ChangeNotifier {
     return out;
   }
 
+  /// Seçilen notların ders ve konusuna (ya da kazanımına) uyan bankadaki sorular.
+  List<BankQuestion> questionsForNotes(Iterable<BankNote> ns) {
+    final keys = <(String, String)>{};
+    final subjectsOnly = <String>{};
+    for (final n in ns) {
+      final subj = _norm(n.subject);
+      final ks = {n.topic, n.outcome}.map(_norm).where((s) => s.isNotEmpty);
+      if (ks.isEmpty) {
+        if (subj.isNotEmpty) subjectsOnly.add(subj);
+      } else {
+        for (final k in ks) {
+          keys.add((subj, k));
+        }
+      }
+    }
+    bool hit(BankQuestion q) {
+      final subj = _norm(q.subject);
+      if (subjectsOnly.contains(subj)) return true;
+      for (final (s, k) in keys) {
+        if (s.isNotEmpty && subj.isNotEmpty && s != subj) continue;
+        if (_norm(q.topic) == k || _norm(q.outcome) == k) return true;
+      }
+      return false;
+    }
+
+    return [for (final q in questions) if (hit(q)) q];
+  }
+
   static String _norm(String s) => s.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
 
   // ———————————————————————————— Kitapçıklar
@@ -543,6 +571,46 @@ class BankStore extends ChangeNotifier {
       }
     }
     return sortQuestions(picked, QuestionOrder.byTopic);
+  }
+
+  /// Birden fazla dersten seçim: her ders kendi havuzundan, kendi soru
+  /// sayısıyla ve aynı zorluk oranıyla seçilir; sonuç ders sırasıyla döner.
+  static List<BankQuestion> autoPickBySubject(
+    List<BankQuestion> pool,
+    AutoPick p,
+    Map<String, int> perSubject, {
+    Map<String, int> used = const {},
+  }) {
+    final out = <BankQuestion>[];
+    var k = 0;
+    for (final e in perSubject.entries) {
+      if (e.value <= 0) continue;
+      final sub = pool.where((q) => _norm(q.subject) == _norm(e.key)).toList();
+      final r = autoPick(
+        sub,
+        AutoPick(
+          count: e.value,
+          easyPct: p.easyPct,
+          mediumPct: p.mediumPct,
+          hardPct: p.hardPct,
+          balanceTopics: p.balanceTopics,
+          balanceLevels: p.balanceLevels,
+          preferUnused: p.preferUnused,
+          opticalOnly: p.opticalOnly,
+          seed: p.seed + 7919 * k++,
+        ),
+        used: used,
+      );
+      out.addAll(r.where((q) => !out.any((x) => x.id == q.id)));
+    }
+    return out;
+  }
+
+  /// [n] öğeyi ağırlıklara göre tam sayılara böler (toplam her zaman [n]).
+  static List<int> apportion(int n, List<int> weights) {
+    if (weights.isEmpty) return const [];
+    if (weights.every((w) => w <= 0)) weights = [for (final _ in weights) 1];
+    return _apportion(n, weights);
   }
 
   static List<int> _apportion(int n, List<int> weights) {
