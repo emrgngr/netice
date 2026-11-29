@@ -91,6 +91,32 @@ void main() {
     expect(find.text('Aç'), findsOneWidget);
   });
 
+  testWidgets('fare geri düğmesi tek basışta yalnız bir sayfa kapatır', (t) async {
+    // Öğrenci listesi → öğrenci sayfası → işaretli kâğıt
+    final back = _fresh();
+    await t.pumpWidget(_app(back, home: const Scaffold(body: Text('Liste'))));
+    final nav = back.navigatorKey.currentState!;
+    nav.push(MaterialPageRoute<void>(builder: (_) => const Scaffold(body: Text('Öğrenci'))));
+    await t.pumpAndSettle();
+    nav.push(MaterialPageRoute<void>(builder: (_) => const Scaffold(body: Text('Kâğıt'))));
+    await t.pumpAndSettle();
+
+    // Bazı fareler Windows'ta aynı basışı hem fare düğmesi hem "tarayıcı geri" tuşu olarak gönderir.
+    final g = await t.createGesture(kind: PointerDeviceKind.mouse, buttons: kBackMouseButton);
+    await g.down(const Offset(400, 300));
+    await t.sendKeyEvent(LogicalKeyboardKey.browserBack, platform: 'windows');
+    await g.up();
+    await t.pumpAndSettle();
+    expect(find.text('Kâğıt'), findsNothing);
+    expect(find.text('Öğrenci'), findsOneWidget);
+
+    // Biraz sonra yeniden basınca bir önceki sayfaya devam eder.
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 500)));
+    await _mouseBack(t);
+    expect(find.text('Öğrenci'), findsNothing);
+    expect(find.text('Liste'), findsOneWidget);
+  });
+
   testWidgets('pencere açıkken Esc yalnız pencereyi kapatır, sayfa kalır', (t) async {
     await t.pumpWidget(_app(_fresh()));
     await _open(t);

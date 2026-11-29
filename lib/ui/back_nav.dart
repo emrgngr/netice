@@ -20,12 +20,36 @@ class BackNav {
   final navigatorKey = GlobalKey<NavigatorState>();
   final observer = _TopRouteObserver();
 
+  /// Son geri işleminin zamanı. Bazı farelerde yan "geri" düğmesi Windows'ta
+  /// hem fare tıklaması hem de "tarayıcı geri" tuşu olarak gelir; tek basış
+  /// iki sayfa birden kapatıyordu (ör. işaretli kâğıttan öğrenci sayfası
+  /// yerine sınıf listesine dönülüyordu). Kısa süre içindeki ikinci geri yok sayılır.
+  DateTime? _lastBack;
+  static const _gap = Duration(milliseconds: 450);
+
+  bool _tooSoon() {
+    final now = DateTime.now();
+    final last = _lastBack;
+    if (last != null && now.difference(last) < _gap) return true;
+    _lastBack = now;
+    return false;
+  }
+
+  /// Fare geri düğmesi: pencere/menü açıksa onu, değilse sayfayı kapatır.
+  void _mouseBack() {
+    final nav = navigatorKey.currentState;
+    if (nav == null || _tooSoon()) return;
+    nav.maybePop();
+  }
+
   /// En üstte bir sayfa varsa (pencere ya da menü değil) onu kapatır.
   /// Pencereler kendi Esc davranışıyla kapanır.
   bool _backFromPage() {
     final nav = navigatorKey.currentState;
     final top = observer.top;
     if (nav == null || top == null || top is! PageRoute) return false;
+    // Aynı basışın ikinci yankısı: tuşu yut, ikinci sayfayı kapatma.
+    if (_tooSoon()) return true;
     nav.maybePop();
     return true;
   }
@@ -46,9 +70,7 @@ class BackNav {
     return Listener(
       // Farenin yan "geri" düğmesi: pencere/menü açıksa onu, değilse sayfayı kapatır.
       onPointerDown: (e) {
-        if (e.kind == PointerDeviceKind.mouse && (e.buttons & kBackMouseButton) != 0) {
-          navigatorKey.currentState?.maybePop();
-        }
+        if (e.kind == PointerDeviceKind.mouse && (e.buttons & kBackMouseButton) != 0) _mouseBack();
       },
       child: Focus(
         canRequestFocus: false,
