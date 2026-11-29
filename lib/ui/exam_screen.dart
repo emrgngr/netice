@@ -38,7 +38,7 @@ import 'personal_review_ui.dart';
 import 'parent_send_screen.dart';
 import '../core/pro.dart';
 import 'sheet_image_screen.dart';
-import 'service_cards.dart' show PanelBoard, AutoGrid;
+import 'service_cards.dart' show PanelBoard, AutoGrid, LayoutToggle;
 import 'theme.dart';
 import 'widgets.dart';
 import 'illustrations.dart';
@@ -759,7 +759,7 @@ class _ResultsTab extends StatelessWidget {
         ),
       ),
       ],
-      SectionTitle(tr('Öğrenciler'), full: true),
+      SectionTitle(tr('Öğrenciler'), full: true, trailing: board ? const LayoutToggle() : null),
       // Masaüstünde her öğrenci ayrı yuvarlak kart; telefonda tek liste.
       Builder(builder: (context) {
         final tiles = [
@@ -788,7 +788,7 @@ class _ResultsTab extends StatelessWidget {
               onTap: () => showSheetDetail(context, exam, sorted[i]),
             ),
         ];
-        if (!board) return Card(clipBehavior: Clip.antiAlias, child: Column(children: tiles));
+        if (!board || !store.studentGrid) return Card(clipBehavior: Clip.antiAlias, child: Column(children: tiles));
         return AutoGrid(minItemWidth: 280, children: [
           for (final tile in tiles)
             Card(clipBehavior: Clip.antiAlias, child: Padding(padding: const EdgeInsets.symmetric(vertical: 4), child: tile)),

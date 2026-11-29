@@ -17,6 +17,7 @@ import 'mastery_screen.dart';
 import 'pro_screen.dart';
 import '../core/pro.dart';
 import 'theme.dart';
+import 'service_cards.dart' show LayoutToggle, TileGrid;
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 import '../core/ads.dart';
@@ -297,11 +298,10 @@ class _TermScreenState extends State<TermScreen> {
                     ),
                   ],
                 ),
-                SectionTitle(tr('Dönem notları')),
-                Card(
-                  clipBehavior: Clip.antiAlias,
-                  child: Column(
-                    children: [
+                SectionTitle(tr('Dönem notları'), trailing: const LayoutToggle()),
+                TileGrid(
+                  minItemWidth: 300,
+                  tiles: [
                       for (final r in report.rows)
                         ListTile(
                           dense: true,
@@ -331,8 +331,7 @@ class _TermScreenState extends State<TermScreen> {
                           ),
                           onTap: r.average == null ? null : () => cardsPdf(r.student.id),
                         ),
-                    ],
-                  ),
+                  ],
                 ),
                 const SizedBox(height: 8),
                 Text(

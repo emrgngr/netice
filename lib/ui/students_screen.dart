@@ -313,12 +313,17 @@ class _StudentsScreenState extends State<StudentsScreen> {
             ),
           ),
         const SizedBox(height: 12),
-        TextField(
-          decoration: InputDecoration(prefixIcon: Icon(Icons.search), hintText: tr('Ad ya da numara ara')),
-          onChanged: (v) => setState(() => _query = v),
-        ),
+        Row(children: [
+          Expanded(
+            child: TextField(
+              decoration: InputDecoration(prefixIcon: Icon(Icons.search), hintText: tr('Ad ya da numara ara')),
+              onChanged: (v) => setState(() => _query = v),
+            ),
+          ),
+          if (wideLayout(context)) ...[const SizedBox(width: 12), const LayoutToggle()],
+        ]),
         const SizedBox(height: 12),
-        if (wideLayout(context) && list.isNotEmpty)
+        if (wideLayout(context) && list.isNotEmpty && store.studentGrid)
           LayoutBuilder(builder: (context, c) {
             final cols = (c.maxWidth / 250).floor().clamp(2, 6);
             void open(Student s) => Navigator.of(context).push(MaterialPageRoute(

@@ -11,7 +11,7 @@ import '../main.dart';
 import 'exam_screen.dart';
 import 'pro_screen.dart';
 import 'theme.dart';
-import 'service_cards.dart' show AutoGrid, wideLayout;
+import 'service_cards.dart' show LayoutToggle, TileGrid;
 import 'widgets.dart';
 
 /// Velilere toplu gönderim ekranını açar.
@@ -157,9 +157,8 @@ class _ParentSendScreenState extends State<ParentSendScreen> {
                 ),
               ),
             ),
-          SectionTitle(tr('Öğrenciler')),
-          Builder(builder: (context) {
-            final tiles = [
+          SectionTitle(tr('Öğrenciler'), trailing: const LayoutToggle()),
+          TileGrid(minItemWidth: 340, tiles: [
               for (final (st, r) in rows)
                 ListTile(
                   leading: IconButton(
@@ -191,14 +190,7 @@ class _ParentSendScreenState extends State<ParentSendScreen> {
                     ),
                   ]),
                 ),
-            ];
-            // Masaüstünde her öğrenci ayrı yuvarlak kart, yan yana.
-            if (!wideLayout(context)) return Card(clipBehavior: Clip.antiAlias, child: Column(children: tiles));
-            return AutoGrid(minItemWidth: 340, children: [
-              for (final tile in tiles)
-                Card(clipBehavior: Clip.antiAlias, child: Padding(padding: const EdgeInsets.symmetric(vertical: 4), child: tile)),
-            ]);
-          }),
+          ]),
           const SizedBox(height: 12),
           Text(tr('Mesajlar sizin telefonunuzdan, sizin WhatsApp hesabınızdan gider. Netice hiçbir bilgiyi sunucuya göndermez.'),
               style: TextStyle(fontSize: 12, color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
