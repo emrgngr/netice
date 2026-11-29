@@ -60,6 +60,43 @@ void main() {
     expect(FormLayout.capacityFor(const IdFields(group: true, idDigits: 11)), 100);
   });
 
+  test('sıkı yerleşimde ad soyadla 100 soru sığar ve okunur', () {
+    for (final lang in ['tr', 'en', 'de', 'es', 'az', 'ru', 'ar']) {
+      for (final booklets in [1, 4]) {
+        final ids = all.copyWith(letters: IdFields.lettersFor(lang), idDigits: 12, compact: true);
+        expect(FormLayout.capacityFor(ids, booklets: booklets), 100, reason: lang);
+        final l = FormLayout(questionCount: 100, choiceCount: 5, digits: 10, ids: ids, booklets: booklets);
+        expect(l.compact, isTrue);
+        final last = l.answerBubble(99, 4);
+        expect(last.y, lessThanOrEqualTo(259), reason: lang);
+        expect(last.x + l.bubbleR, lessThan(190), reason: lang);
+        expect(l.answerTop - 8.2, greaterThan(l.idGeometry!.bottom + 5));
+        // Daireler birbirine değmez; sütunlar üst üste binmez.
+        expect(l.rowStep, greaterThan(2 * l.bubbleR + 0.8), reason: lang);
+        expect(l.answerBubble(20, 0).x - 8.6, greaterThan(l.answerBubble(0, 4).x + 2.9), reason: lang);
+      }
+    }
+    final ids = all.copyWith(compact: true);
+    final l = FormLayout(questionCount: 100, choiceCount: 5, digits: 10, ids: ids);
+    final im = FormRaster(l).render(
+      answers: {for (var q = 0; q < 100; q++) q: [(q * 3) % 5]},
+      studentNumber: '0000000077',
+      firstName: 'ALİ',
+      lastName: 'VELİOĞLU',
+    );
+    for (final (name, g) in [('düz', gray(im)), ('jpeg, ters', jpeg(im, quarterTurns: 2))]) {
+      final r = readSheet(g, const ReadSpec(questions: 100, choices: 5, digits: 10, ids: IdFields(
+          name: true, group: true, idDigits: 11, letters: IdFields.turkishLetters, compact: true)));
+      expect(r.idForm, isTrue, reason: name);
+      expect(r.studentNumber, '0000000077', reason: name);
+      expect(r.name, 'ALİ VELİOĞLU', reason: name);
+      for (var q = 0; q < 100; q++) {
+        expect(r.questions[q].answer.marked, {(q * 3) % 5}, reason: '$name soru ${q + 1}');
+      }
+    }
+    expect(Exam.fromJson(Exam.fromKeyString(id: 'x', name: 'x', className: 'x', key: 'AB').copyWith(idFields: ids).toJson()).idFields, ids);
+  });
+
   test('ad soyad, sınıf/şube, kimlik no ve numara okunur', () {
     final l = FormLayout(questionCount: 40, choiceCount: 5, digits: 10, ids: all);
     final im = FormRaster(l).render(
