@@ -35,6 +35,7 @@ import 'invite_screen.dart';
 import 'lan_sync_screen.dart';
 import 'new_exam_screen.dart';
 import 'pro_screen.dart';
+import 'music_screen.dart';
 import 'sample_reports_screen.dart';
 import 'school_offer_screen.dart';
 import 'school_screen.dart';
@@ -189,6 +190,9 @@ List<SearchEntry> featureEntries() => [
   _feature(tr('Tanıtım videosu'), tr('Netice\'yi 3 dakikada tanıyın. İndirip Instagram, YouTube ya da WhatsApp\'ta paylaşabilirsiniz.'),
       'tanitim video reels shorts paylas',
       _Target(action: (c) => VideoGuideScreen.open(c, section: VideoGuide.promo, title: tr('Tanıtım videosu')), icon: Icons.movie_rounded)),
+  _feature(tr('Müzik'), tr('Ünlü bestecilerin telifsiz eserleri: çalışırken arka planda dinleyin'),
+      'muzik sarki klasik beethoven mozart bach chopin dede efendi itri turk sanat fon arka plan music song classical',
+      _Target(page: () => const MusicScreen(), section: Section.music)),
   _feature(tr('Neden Netice?'), tr('Ne kadar zaman kazandırır?'), 'neden zaman kazanc why',
       _Target(page: () => const WhyNeticeScreen(), section: Section.why)),
   _feature(tr('Uygulamayı indir'), tr('Telefon, tablet ve bilgisayar için'), 'indir android iphone windows mac download',

@@ -42,6 +42,7 @@ import '../l10n/l10n.dart';
 import '../core/ads.dart';
 import 'ad_slot.dart';
 import 'sample_reports_screen.dart';
+import 'music_screen.dart';
 import 'search_ui.dart';
 
 /// Ana sayfa / pano. Geniş ekranda (masaüstü) yan menülü pano,
@@ -205,6 +206,7 @@ class _HomeScreenState extends State<HomeScreen> {
             item(4, Section.settings),
             DesktopNavItem(section: Section.help, onTap: () => push(const HelpScreen())),
             DesktopNavItem(section: Section.why, onTap: () => push(const WhyNeticeScreen())),
+            DesktopNavItem(section: Section.music, onTap: () => push(const MusicScreen())),
           ]),
         ],
       );

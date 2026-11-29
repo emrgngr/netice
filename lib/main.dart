@@ -10,6 +10,7 @@ import 'core/updates.dart';
 import 'l10n/l10n.dart';
 import 'ui/back_nav.dart';
 import 'ui/home_screen.dart';
+import 'ui/music_player_bar.dart';
 import 'ui/splash_screen.dart';
 import 'ui/theme.dart';
 
@@ -62,7 +63,8 @@ class NeticeApp extends StatelessWidget {
           key: ValueKey(L10n.code),
           navigatorKey: back.navigatorKey,
           navigatorObservers: [back.observer],
-          builder: (context, child) => back.wrap(child ?? const SizedBox()),
+          // Yüzen müzik çalar her sayfanın üstünde durur (yalnız müzik açıksa görünür).
+          builder: (context, child) => back.wrap(MusicOverlay(navigatorKey: back.navigatorKey, child: child ?? const SizedBox())),
           title: 'Netice',
           debugShowCheckedModeBanner: false,
           theme: NTheme.light(),
