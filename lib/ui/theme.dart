@@ -441,7 +441,7 @@ class NDesign {
   );
 
   static const all = [klasik, ferah, sade, sicak];
-  static NDesign current = klasik;
+  static NDesign current = ferah;
   static void use(String name) => current = all.firstWhere((d) => d.name == name, orElse: () => klasik);
 
   static LinearGradient heroGradient(bool dark) {
