@@ -1358,7 +1358,6 @@
  "Öğrenci tespit edilemedi": "학생을 확인할 수 없습니다",
  "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "학생을 확인할 수 없습니다 · 답안지를 검토 목록으로 옮겼습니다",
  "Öğrenci tespit edilemedi · {0}": "학생을 확인할 수 없습니다 · {0}",
- "Okunamayan kâğıt uyarı sesini dinle": "판독 불가 답안지 경고음 듣기",
  "ADI": "이름",
  "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "이름 {0}칸, 성 {0}칸. 칸마다 한 글자를 쓰고 동그라미를 칠합니다. 최대 {1}문항까지 들어갑니다.",
  "Ad soyad (harf harf)": "이름과 성 (한 글자씩)",
@@ -1385,5 +1384,12 @@
  "{0} hane": "{0}자리",
  "{0} hane sayısı": "{0} 자릿수",
  "Öğrenci no": "학생 번호",
- "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "두 자리 {0}와 반 글자(A–L). 빈 양식은 해당 반 시험에 저장됩니다."
+ "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "두 자리 {0}와 반 글자(A–L). 빈 양식은 해당 반 시험에 저장됩니다.",
+ "Alçalan": "하강음",
+ "Çift bip": "이중 비프",
+ "Tok uyarı": "낮은 버저",
+ "Okunamayan kâğıt uyarı sesi": "판독 불가 답안지 경고음",
+ "Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "빨간 X가 나타나면(답안지 판독 불가 또는 학생 확인 불가) 짧은 경고음을 냅니다",
+ "Uyarı sesi seçin (dinlemek için dokunun)": "경고음 선택(탭하여 듣기)",
+ "Form okunamadı": "답안지를 읽을 수 없습니다"
 }

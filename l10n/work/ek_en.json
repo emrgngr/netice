@@ -2291,7 +2291,6 @@
  "Öğrenci tespit edilemedi": "Student could not be identified",
  "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "Student could not be identified · sheet moved to the Review list",
  "Öğrenci tespit edilemedi · {0}": "Student could not be identified · {0}",
- "Okunamayan kâğıt uyarı sesini dinle": "Play the unreadable sheet alert sound",
  "ADI": "FIRST NAME",
  "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "{0} boxes for the first name and {0} for the surname; write one letter per box and fill in the bubble. The form holds up to {1} questions.",
  "Ad soyad (harf harf)": "Name and surname (letter by letter)",
@@ -2318,5 +2317,12 @@
  "{0} hane": "{0} digits",
  "{0} hane sayısı": "{0} digit count",
  "Öğrenci no": "Student no",
- "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "Two-digit {0} and section letter (A–L). Blank forms are saved to the right section's exam."
+ "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "Two-digit {0} and section letter (A–L). Blank forms are saved to the right section's exam.",
+ "Alçalan": "Falling",
+ "Çift bip": "Double beep",
+ "Tok uyarı": "Low buzz",
+ "Okunamayan kâğıt uyarı sesi": "Unreadable sheet alert sound",
+ "Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "Plays a short alert when a red X appears (form unreadable or student not identified)",
+ "Uyarı sesi seçin (dinlemek için dokunun)": "Choose an alert sound (tap to listen)",
+ "Form okunamadı": "Form could not be read"
 }

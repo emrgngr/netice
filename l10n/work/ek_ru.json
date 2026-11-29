@@ -2291,7 +2291,6 @@
  "Öğrenci tespit edilemedi": "Ученик не определён",
  "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "Ученик не определён · бланк перенесён в список проверки",
  "Öğrenci tespit edilemedi · {0}": "Ученик не определён · {0}",
- "Okunamayan kâğıt uyarı sesini dinle": "Прослушать сигнал нераспознанного бланка",
  "ADI": "ИМЯ",
  "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "{0} клеток для имени и {0} для фамилии; по одной букве в клетке и закрасьте кружок. На бланке до {1} вопросов.",
  "Ad soyad (harf harf)": "Имя и фамилия (по буквам)",
@@ -2318,5 +2317,12 @@
  "{0} hane": "{0} цифр",
  "{0} hane sayısı": "Количество цифр: {0}",
  "Öğrenci no": "Номер ученика",
- "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "Двузначный {0} и буква (А–Л). Пустые бланки сохраняются в экзамен нужного класса."
+ "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "Двузначный {0} и буква (А–Л). Пустые бланки сохраняются в экзамен нужного класса.",
+ "Alçalan": "Нисходящий",
+ "Çift bip": "Двойной сигнал",
+ "Tok uyarı": "Низкий сигнал",
+ "Okunamayan kâğıt uyarı sesi": "Сигнал нераспознанного бланка",
+ "Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "Короткий сигнал при красном X (бланк не распознан или ученик не определён)",
+ "Uyarı sesi seçin (dinlemek için dokunun)": "Выберите сигнал (нажмите, чтобы прослушать)",
+ "Form okunamadı": "Бланк не распознан"
 }

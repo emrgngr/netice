@@ -26,7 +26,12 @@ import '../l10n/l10n.dart';
 /// toplu okuma. Kamerayla seri mod bir sonraki adımda eklenecek.
 class ScanScreen extends StatefulWidget {
   final String examId;
-  const ScanScreen({super.key, required this.examId});
+
+  /// Yalnız önizleme görselleri için: listeye hazır satırlar
+  /// (kaynak, kâğıt; kâğıt yoksa hata metni ve okunamayan bölge).
+  @visibleForTesting
+  final List<(String, Sheet?, String?, String?)>? preview;
+  const ScanScreen({super.key, required this.examId, this.preview});
 
   @override
   State<ScanScreen> createState() => _ScanScreenState();
@@ -53,7 +58,10 @@ class _Input {
 class _ScanScreenState extends State<ScanScreen> {
   /// Yalnız okunan kâğıtlar listelenir; okunamayanlar kaydedilmez,
   /// kısa bir uyarıyla geçilir ve sayısı özet satırında görünür.
-  final List<_ScanEntry> _entries = [];
+  late final List<_ScanEntry> _entries = [
+    for (final (src, sheet, err, region) in widget.preview ?? const <(String, Sheet?, String?, String?)>[])
+      _ScanEntry(src, sheet: sheet, error: err, region: region),
+  ];
   int _failed = 0;
   final _flash = ValueNotifier<int>(0);
 
@@ -466,6 +474,15 @@ class _EntryCard extends StatelessWidget {
           backgroundColor: c.withValues(alpha: 0.18),
           child: Icon(icon, color: c),
         );
+    // Kırmızı X: dolu kırmızı daire, beyaz çarpı; kartın kenarı da kırmızı.
+    const redX = CircleAvatar(
+      backgroundColor: NColors.coral,
+      child: Icon(Icons.close_rounded, color: Colors.white, size: 26),
+    );
+    final redBorder = RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(16),
+      side: const BorderSide(color: NColors.coral, width: 2),
+    );
     Widget line(String text, Color color, {bool bold = false}) => Padding(
           padding: const EdgeInsets.only(top: 2),
           child: Text(text, style: TextStyle(color: color, fontWeight: bold ? FontWeight.w600 : null, height: 1.35)),
@@ -473,10 +490,12 @@ class _EntryCard extends StatelessWidget {
     // Form hiç okunamadı: kaynak, neden ve kâğıdı gelmeyen öğrenciler.
     if (raw == null) {
       return Card(
+        shape: redBorder,
         child: ListTile(
-          leading: mark(NColors.coral, Icons.close_rounded),
-          title: Text(tr('Form okunamadı · {0}', [entry.source]), style: const TextStyle(fontWeight: FontWeight.w700)),
+          leading: redX,
+          title: Text(tr('Form okunamadı'), style: const TextStyle(fontWeight: FontWeight.w700)),
           subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            line(entry.source, t.colorScheme.onSurfaceVariant),
             line(tr('Okunamayan bölge: {0}', [entry.region ?? tr('formun tamamı')]), NColors.coral, bold: true),
             if (entry.error != null) line(entry.error!, t.colorScheme.onSurfaceVariant),
             if (missing.isNotEmpty && missing.length <= 3)
@@ -493,11 +512,12 @@ class _EntryCard extends StatelessWidget {
     if (st == null) {
       final sug = store.suggestStudents(sheet);
       return Card(
+        shape: redBorder,
         child: ListTile(
-          leading: mark(NColors.coral, Icons.close_rounded),
-          title: Text(tr('Öğrenci tespit edilemedi · {0}', [entry.source]), style: const TextStyle(fontWeight: FontWeight.w700)),
+          leading: redX,
+          title: Text(tr('Öğrenci tespit edilemedi'), style: const TextStyle(fontWeight: FontWeight.w700)),
           subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            line(unmatchedLabel(sheet), t.colorScheme.onSurfaceVariant),
+            line('${entry.source} · ${unmatchedLabel(sheet)}', t.colorScheme.onSurfaceVariant),
             line(tr('Okunamayan bölge: {0}', [unmatchedReason(store, sheet)]), NColors.coral, bold: true),
             if (sug.isNotEmpty)
               line(tr('Olası öğrenci: {0}', [sug.map((s) => '${s.fullName} (${s.number})').join(', ')]),

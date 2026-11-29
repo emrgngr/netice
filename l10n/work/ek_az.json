@@ -2291,7 +2291,6 @@
  "Öğrenci tespit edilemedi": "Şagird müəyyən edilmədi",
  "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "Şagird müəyyən edilmədi · vərəq Yoxlama siyahısına alındı",
  "Öğrenci tespit edilemedi · {0}": "Şagird müəyyən edilmədi · {0}",
- "Okunamayan kâğıt uyarı sesini dinle": "Oxunmayan vərəq xəbərdarlıq səsini dinlə",
  "ADI": "ADI",
  "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "Ad üçün {0}, soyad üçün {0} xana; hər xanaya bir hərf yazılır və dairə qaraldılır. Formada ən çox {1} sual olur.",
  "Ad soyad (harf harf)": "Ad soyad (hərf-hərf)",
@@ -2318,5 +2317,12 @@
  "{0} hane": "{0} rəqəm",
  "{0} hane sayısı": "{0} rəqəm sayı",
  "Öğrenci no": "Şagird nömrəsi",
- "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "İki rəqəmli {0} və bölmə hərfi (A–L). Boş formalar düzgün bölmənin imtahanına yazılır."
+ "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "İki rəqəmli {0} və bölmə hərfi (A–L). Boş formalar düzgün bölmənin imtahanına yazılır.",
+ "Alçalan": "Enən",
+ "Çift bip": "İkiqat bip",
+ "Tok uyarı": "Tox xəbərdarlıq",
+ "Okunamayan kâğıt uyarı sesi": "Oxunmayan vərəq xəbərdarlıq səsi",
+ "Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "Qırmızı X çıxanda (forma oxunmadı və ya şagird müəyyən edilmədi) qısa xəbərdarlıq səsi çalır",
+ "Uyarı sesi seçin (dinlemek için dokunun)": "Xəbərdarlıq səsi seçin (dinləmək üçün toxunun)",
+ "Form okunamadı": "Forma oxunmadı"
 }

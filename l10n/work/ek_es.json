@@ -2291,7 +2291,6 @@
  "Öğrenci tespit edilemedi": "No se pudo identificar al alumno",
  "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "No se pudo identificar al alumno · hoja movida a la lista de Revisión",
  "Öğrenci tespit edilemedi · {0}": "No se pudo identificar al alumno · {0}",
- "Okunamayan kâğıt uyarı sesini dinle": "Escuchar el aviso de hoja ilegible",
  "ADI": "NOMBRE",
  "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "{0} casillas para el nombre y {0} para el apellido; una letra por casilla y rellene el círculo. El formulario admite hasta {1} preguntas.",
  "Ad soyad (harf harf)": "Nombre y apellido (letra a letra)",
@@ -2318,5 +2317,12 @@
  "{0} hane": "{0} cifras",
  "{0} hane sayısı": "Número de cifras: {0}",
  "Öğrenci no": "N.º de alumno",
- "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "{0} de dos cifras y letra del grupo (A–L). Las hojas en blanco se guardan en el examen del grupo correcto."
+ "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "{0} de dos cifras y letra del grupo (A–L). Las hojas en blanco se guardan en el examen del grupo correcto.",
+ "Alçalan": "Descendente",
+ "Çift bip": "Doble pitido",
+ "Tok uyarı": "Zumbido grave",
+ "Okunamayan kâğıt uyarı sesi": "Aviso de hoja ilegible",
+ "Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "Suena un aviso corto cuando aparece una X roja (hoja ilegible o alumno sin identificar)",
+ "Uyarı sesi seçin (dinlemek için dokunun)": "Elija un sonido de aviso (toque para escuchar)",
+ "Form okunamadı": "No se pudo leer la hoja"
 }
