@@ -84,6 +84,12 @@ class AppStore extends ChangeNotifier {
   /// Okuma melodisi: 'kristal', 'marimba' veya 'yumusak'.
   String scanMelody = 'kristal';
 
+  /// Okunamayan kâğıt / tespit edilemeyen öğrenci (kırmızı X) uyarı sesi.
+  bool errorSound = true;
+
+  /// Uyarı sesi: 'alcalan', 'cift' veya 'tok'.
+  String errorMelody = 'alcalan';
+
   /// Kâğıt okununca (ya da okunamayınca) telefon titresin mi.
   bool scanVibrate = true;
 
@@ -395,6 +401,8 @@ class AppStore extends ChangeNotifier {
         'splashSound': splashSound,
         'scanSound': scanSound,
         'scanMelody': scanMelody,
+        'errorSound': errorSound,
+        'errorMelody': errorMelody,
         'scanVibrate': scanVibrate,
         'themeMode': themeMode,
         'promoHiddenUntil': promoHiddenUntil?.toIso8601String(),
@@ -476,6 +484,8 @@ class AppStore extends ChangeNotifier {
     splashSound = j['splashSound'] as bool? ?? splashSound;
     scanSound = j['scanSound'] as bool? ?? scanSound;
     scanMelody = j['scanMelody'] as String? ?? scanMelody;
+    errorSound = j['errorSound'] as bool? ?? errorSound;
+    errorMelody = j['errorMelody'] as String? ?? errorMelody;
     scanVibrate = j['scanVibrate'] as bool? ?? scanVibrate;
     final tm = j['themeMode'];
     if (tm == 'system' || tm == 'light' || tm == 'dark') themeMode = tm as String;
@@ -623,6 +633,16 @@ class AppStore extends ChangeNotifier {
 
   void setScanMelody(String v) {
     scanMelody = v;
+    _changed();
+  }
+
+  void setErrorSound(bool v) {
+    errorSound = v;
+    _changed();
+  }
+
+  void setErrorMelody(String v) {
+    errorMelody = v;
     _changed();
   }
 
