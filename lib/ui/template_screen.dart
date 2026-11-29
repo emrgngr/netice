@@ -14,6 +14,7 @@ import '../omr/template.dart';
 import 'common_exam_ui.dart' show shareOrSaveFile;
 import 'theme.dart';
 import 'widgets.dart';
+import 'zoom_view.dart';
 import '../l10n/l10n.dart';
 
 /// Başka firma formları için şablon listesi.
@@ -828,8 +829,9 @@ class _PageView extends StatelessWidget {
   const _PageView({required this.png, required this.template, this.test, this.pendingFirst, this.onTap});
 
   @override
-  Widget build(BuildContext context) => InteractiveViewer(
+  Widget build(BuildContext context) => ZoomableImageView(
         maxScale: 8,
+        doubleTapZoom: onTap == null,
         child: Center(
           child: AspectRatio(
             aspectRatio: 1 / template.aspect,

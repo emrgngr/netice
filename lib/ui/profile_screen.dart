@@ -21,6 +21,7 @@ import '../l10n/l10n.dart';
 import '../core/ads.dart';
 import 'ad_slot.dart';
 import 'sample_reports_screen.dart';
+import 'music_screen.dart';
 
 /// Profil sekmesi: öğretmen kimliği, Netice Pro durumu, Google hesabı ve
 /// yedek, okul bilgileri tek yerde.
@@ -106,6 +107,9 @@ class ProfileScreen extends StatelessWidget {
                   subtitle: tr('Benzer uygulamalarla özellik ve fiyat karşılaştırması'), onTap: () => push(const WhyNeticeScreen())),
               ServiceCard(section: Section.samples, title: tr('Örnek raporlar'),
                   subtitle: tr('Netice\'nin hazırladığı tüm raporları örnekleriyle görün'), onTap: () => push(const SampleReportsScreen())),
+              ServiceCard(section: Section.music, title: tr('Müzik'),
+                  subtitle: tr('Ünlü bestecilerin telifsiz eserleri: çalışırken arka planda dinleyin'),
+                  onTap: () => push(const MusicScreen())),
               ServiceCard(section: Section.school, title: tr('Kurum bilgileri'),
                   subtitle: school.isEmpty ? tr('Raporlarda resmi başlık için girin') : school.name,
                   onTap: () => push(const SchoolScreen())),
@@ -178,6 +182,8 @@ class ProfileScreen extends StatelessWidget {
         const WhyNeticeBanner(),
         const SizedBox(height: 10),
         const SampleReportsCard(),
+        const SizedBox(height: 10),
+        const MusicEntryCard(),
         SectionTitle(tr('Netice\'yi indirin')),
         const RoundedPanel(child: DownloadLinksPanel()),
         SectionTitle(tr('Hesap')),

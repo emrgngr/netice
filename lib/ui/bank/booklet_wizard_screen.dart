@@ -20,6 +20,7 @@ import '../exam_screen.dart';
 import '../pro_screen.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import '../zoom_view.dart';
 import 'bank_widgets.dart';
 import 'ai_questions_screen.dart';
 import 'blueprint_view.dart';
@@ -901,14 +902,12 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
           ]),
         ),
       Expanded(
-        child: PdfPreview(
+        child: ZoomPdfPreview(
           key: ValueKey('${_previewVariants.join(',')}-${_o.hashCode}'),
-          build: (_) => _pdf(),
-          canChangeOrientation: false,
-          canChangePageFormat: false,
-          canDebug: false,
+          makePdf: (_) => _pdf(),
           pdfFileName: '${safeFileName(_displayName)}.pdf',
-          loadingWidget: const CircularProgressIndicator(),
+          scrollViewDecoration: BoxDecoration(color: t.scaffoldBackgroundColor),
+          actionBarTheme: const PdfActionBarTheme(backgroundColor: NColors.ink, iconColor: Colors.white),
         ),
       ),
     ]);

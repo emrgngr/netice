@@ -2,13 +2,13 @@ import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:pdf/pdf.dart';
 import 'package:printing/printing.dart';
 
 import '../core/pro.dart';
 import 'pro_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'zoom_view.dart';
 import '../l10n/l10n.dart';
 
 /// Raporun Word (.docx) sürümünü kaydeder (Pro).
@@ -74,24 +74,19 @@ class ReportPreviewScreen extends StatelessWidget {
       body: Column(children: [
         ?header,
         Expanded(
-          child: PdfPreview(
+          child: ZoomPdfPreview(
             // Seçim değişince önizleme yenilensin.
             key: ValueKey(fileName),
-            build: (_) => makePdf(),
-            initialPageFormat: PdfPageFormat.a4,
-            canChangePageFormat: false,
-            canChangeOrientation: false,
-            canDebug: false,
+            makePdf: (_) => makePdf(),
             pdfFileName: fileName,
             maxPageWidth: 820,
             scrollViewDecoration: BoxDecoration(color: t.scaffoldBackgroundColor),
-            pdfPreviewPageDecoration: BoxDecoration(
+            pageDecoration: BoxDecoration(
               color: Colors.white,
               borderRadius: BorderRadius.circular(6),
               boxShadow: [BoxShadow(color: NColors.ink.withValues(alpha: 0.18), blurRadius: 18, offset: const Offset(0, 6))],
             ),
             actionBarTheme: const PdfActionBarTheme(backgroundColor: NColors.ink, iconColor: Colors.white),
-            loadingWidget: const Center(child: CircularProgressIndicator()),
           ),
         ),
       ]),
