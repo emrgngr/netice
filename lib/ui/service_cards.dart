@@ -82,7 +82,7 @@ class _ServiceCardState extends State<ServiceCard> {
     final accent = widget.accent ?? style.deep;
     final fg = hero ? Colors.white : t.colorScheme.onSurface;
     final sub = hero ? const Color(0xFFC9D2EE) : t.colorScheme.onSurface.withValues(alpha: dark ? 0.72 : 0.62);
-    final radius = BorderRadius.circular(24);
+    final radius = BorderRadius.circular(NDesign.current.radius + 4);
     // Yeşil/koyu dolgulu ok dairesinde simge daima beyaz.
     final arrowBg = hero ? NColors.deepEmerald : accent;
     return MouseRegion(
@@ -97,7 +97,7 @@ class _ServiceCardState extends State<ServiceCard> {
           borderRadius: radius,
           boxShadow: [
             BoxShadow(
-              color: (hero ? NColors.ink : accent).withValues(alpha: dark ? 0.0 : (_hover ? 0.20 : 0.10)),
+              color: (hero ? NColors.ink : accent).withValues(alpha: dark ? 0.0 : (_hover ? 0.20 : 0.10) * (NDesign.current.shadow == 0 ? 0.25 : NDesign.current.shadow)),
               blurRadius: _hover ? 26 : 18,
               offset: Offset(0, _hover ? 12 : 8),
             ),
@@ -113,7 +113,7 @@ class _ServiceCardState extends State<ServiceCard> {
                 : BorderSide(color: _hover ? accent.withValues(alpha: 0.55) : t.colorScheme.outlineVariant),
           ),
           child: Ink(
-            decoration: hero ? BoxDecoration(gradient: inkGradient, borderRadius: radius) : null,
+            decoration: hero ? BoxDecoration(gradient: NDesign.heroGradient(dark), borderRadius: radius) : null,
             child: InkWell(
               onTap: widget.onTap,
               child: Stack(
@@ -229,11 +229,11 @@ class RoundedPanel extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = Theme.of(context);
     final dark = t.brightness == Brightness.dark;
-    final r = BorderRadius.circular(22);
+    final r = BorderRadius.circular(NDesign.current.radius + 2);
     return DecoratedBox(
       decoration: BoxDecoration(
         borderRadius: r,
-        boxShadow: [if (!dark) BoxShadow(color: NColors.ink.withValues(alpha: 0.07), blurRadius: 18, offset: const Offset(0, 8))],
+        boxShadow: [if (!dark && NDesign.current.shadow > 0) BoxShadow(color: NColors.ink.withValues(alpha: 0.07), blurRadius: 18, offset: const Offset(0, 8))],
       ),
       child: Material(
         color: t.cardTheme.color ?? t.colorScheme.surface,
@@ -260,7 +260,7 @@ class SectionedList extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (!wideLayout(context)) return ListView(padding: padding, children: children);
+    if (!wideLayout(context) && NDesign.current.lists == 'rows') return ListView(padding: padding, children: children);
     final lead = <Widget>[];
     final sections = <(String, List<Widget>)>[];
     final footer = <Widget>[];

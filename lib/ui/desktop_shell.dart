@@ -56,30 +56,50 @@ class DesktopSidebar extends StatelessWidget {
 
   static const _bgTop = Color(0xFF14224A);
   static const _bgBottom = Color(0xFF0B1430);
-  static const _text = Color(0xFFD3DAF0);
-  static const _muted = Color(0xFF8C97BD);
+  static const _textDark = Color(0xFFD3DAF0);
+  static const _mutedDark = Color(0xFF8C97BD);
+
+  /// Açık renk yan menüde (bazı tasarım yönleri) yazılar koyu olur.
+  static bool _light(BuildContext c) => NDesign.sideIsLight(Theme.of(c).brightness == Brightness.dark);
+  static Color _text(BuildContext c) => _light(c) ? const Color(0xFF3A4566) : _textDark;
+  static Color _muted(BuildContext c) => _light(c) ? const Color(0xFF8A93AD) : _mutedDark;
+  static Color _title(BuildContext c) => _light(c) ? NColors.ink : Colors.white;
 
   @override
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
     final dark = Theme.of(context).brightness == Brightness.dark;
     final showPro = !store.adFree && !ProService.salesDisabled;
+    final floating = NDesign.current.floatingSide;
+    final r = floating ? BorderRadius.circular(28) : BorderRadius.zero;
     return Container(
       width: compact ? compactWidth : wideWidth,
+      margin: floating ? const EdgeInsets.fromLTRB(14, 14, 0, 14) : null,
+      clipBehavior: floating ? Clip.antiAlias : Clip.none,
       decoration: BoxDecoration(
+        borderRadius: floating ? r : null,
+        boxShadow: [
+          if (floating && !dark) BoxShadow(color: const Color(0xFF3B4BC8).withValues(alpha: 0.10), blurRadius: 30, offset: const Offset(0, 10)),
+        ],
         gradient: LinearGradient(
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
-          colors: dark ? const [Color(0xFF0F1A3C), Color(0xFF070D22)] : const [_bgTop, _bgBottom],
+          colors: NDesign.current.name == 'klasik'
+              ? (dark ? const [Color(0xFF0F1A3C), Color(0xFF070D22)] : const [_bgTop, _bgBottom])
+              : (dark ? NDesign.current.sideDark : NDesign.current.side),
         ),
-        border: dark ? const BorderDirectional(end: BorderSide(color: Color(0xFF1E2A52))) : null,
+        border: floating
+            ? (dark ? Border.all(color: const Color(0xFF232C55)) : null)
+            : dark
+            ? const BorderDirectional(end: BorderSide(color: Color(0xFF1E2A52)))
+            : (_light(context) && !floating ? BorderDirectional(end: BorderSide(color: NDesign.current.outline)) : null),
       ),
       child: SafeArea(
         right: false,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            _brand(),
+            _brand(context),
             Expanded(
               child: ListView(
                 padding: EdgeInsets.symmetric(horizontal: compact ? 8 : 14),
@@ -90,8 +110,8 @@ class DesktopSidebar extends StatelessWidget {
                         padding: const EdgeInsetsDirectional.fromSTEB(12, 16, 12, 8),
                         child: Text(
                           g.title.toUpperCase(),
-                          style: const TextStyle(
-                            color: _muted,
+                          style: TextStyle(
+                            color: _muted(context),
                             fontSize: 10.5,
                             fontWeight: FontWeight.w700,
                             letterSpacing: 1.3,
@@ -113,9 +133,9 @@ class DesktopSidebar extends StatelessWidget {
               ),
             // Sosyal medya hesapları (adres girilmemişse yer kaplamaz).
             if (!compact)
-              const Padding(
-                padding: EdgeInsets.only(top: 10),
-                child: SocialLinks(showTitle: false, size: 30, onDark: true),
+              Padding(
+                padding: const EdgeInsets.only(top: 10),
+                child: SocialLinks(showTitle: false, size: 30, onDark: !_light(context)),
               ),
             const SizedBox(height: 12),
           ],
@@ -124,7 +144,7 @@ class DesktopSidebar extends StatelessWidget {
     );
   }
 
-  Widget _brand() {
+  Widget _brand(BuildContext context) {
     if (compact) {
       return const Padding(
         padding: EdgeInsets.fromLTRB(0, 22, 0, 6),
@@ -144,8 +164,8 @@ class DesktopSidebar extends StatelessWidget {
               children: [
                 Text(
                   tr('Netice'),
-                  style: const TextStyle(
-                    color: Colors.white,
+                  style: TextStyle(
+                    color: _title(context),
                     fontSize: 21,
                     fontWeight: FontWeight.w800,
                     letterSpacing: -0.4,
@@ -155,7 +175,7 @@ class DesktopSidebar extends StatelessWidget {
                   tr('Optik okuma ve analiz'),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(color: _muted, fontSize: 11.5),
+                  style: TextStyle(color: _muted(context), fontSize: 11.5),
                 ),
               ],
             ),
@@ -182,16 +202,17 @@ class _TileState extends State<_Tile> {
   Widget build(BuildContext context) {
     final it = widget.item;
     final sel = it.selected;
+    final light = DesktopSidebar._light(context);
     final bg = sel
-        ? NColors.emerald.withValues(alpha: 0.16)
-        : (_hover ? Colors.white.withValues(alpha: 0.06) : Colors.transparent);
-    final fg = sel ? Colors.white : DesktopSidebar._text;
+        ? NColors.emerald.withValues(alpha: light ? 0.12 : 0.16)
+        : (_hover ? (light ? NColors.ink : Colors.white).withValues(alpha: 0.06) : Colors.transparent);
+    final fg = sel ? (light ? const Color(0xFF065F46) : Colors.white) : DesktopSidebar._text(context);
     final badge = it.badge == null || it.badge == 0
         ? null
         : Container(
             padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
             decoration: BoxDecoration(
-              color: it.warn ? NColors.amber : Colors.white.withValues(alpha: 0.12),
+              color: it.warn ? NColors.amber : (light ? NColors.ink.withValues(alpha: 0.08) : Colors.white.withValues(alpha: 0.12)),
               borderRadius: BorderRadius.circular(99),
             ),
             child: Text(
@@ -200,7 +221,7 @@ class _TileState extends State<_Tile> {
                 fontSize: 11,
                 fontWeight: FontWeight.w700,
                 fontFeatures: tabular,
-                color: it.warn ? const Color(0xFF3A2800) : Colors.white,
+                color: it.warn ? const Color(0xFF3A2800) : (light ? NColors.ink : Colors.white),
               ),
             ),
           );

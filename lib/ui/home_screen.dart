@@ -411,7 +411,44 @@ class _DashboardState extends State<_Dashboard> {
     void newExam() => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const NewExamScreen()));
     void openHelp() => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const HelpScreen()));
 
-    Widget examTile(Exam e) {
+    // Kare kart: sınıf rozeti ve puan halkası üstte, ad ve bilgiler altta.
+    Widget examTileBody(Exam e, bool picked, List rs, dynamic st, int review, int total) => Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Container(
+                    width: 44,
+                    height: 44,
+                    decoration: BoxDecoration(
+                      gradient: picked ? emeraldGradient : NDesign.heroOf(context),
+                      borderRadius: BorderRadius.circular(14),
+                    ),
+                    alignment: Alignment.center,
+                    child: picked
+                        ? const Icon(Icons.check_rounded, color: Colors.white)
+                        : Text(e.className.isEmpty ? '–' : e.className,
+                            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13)),
+                  ),
+                  const Spacer(),
+                  if (rs.isNotEmpty) ScoreRing(value: st.mean / e.rule.maxScore * 100, size: 50),
+                ],
+              ),
+              const SizedBox(height: 14),
+              Text(e.name, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5)),
+              const SizedBox(height: 4),
+              Text(
+                '${dmy(e.date)} · ${tr('{0} soru', [e.questionCount])}\n${rs.length}${total > 0 ? '/$total' : ''} okundu',
+                maxLines: 2,
+                style: t.textTheme.bodySmall?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.6), height: 1.4),
+              ),
+            ],
+          ),
+        );
+
+    Widget examTile(Exam e, {bool tile = false}) {
       final rs = store.resultsOf(e);
       final st = Analysis.examStats(e, rs);
       final review = store.sheetsOf(e.id).where((s) => s.needsReview).length;
@@ -433,7 +470,7 @@ class _DashboardState extends State<_Dashboard> {
             _selecting = true;
             _selected.add(e.id);
           }),
-          child: Padding(
+          child: tile ? examTileBody(e, picked, rs, st, review, total) : Padding(
             padding: const EdgeInsets.fromLTRB(16, 14, 14, 14),
             child: Row(
               children: [
@@ -441,7 +478,7 @@ class _DashboardState extends State<_Dashboard> {
                   width: 46,
                   height: 46,
                   decoration: BoxDecoration(
-                    gradient: picked ? emeraldGradient : inkGradient,
+                    gradient: picked ? emeraldGradient : NDesign.heroOf(context),
                     borderRadius: BorderRadius.circular(14),
                   ),
                   alignment: Alignment.center,
@@ -488,6 +525,33 @@ class _DashboardState extends State<_Dashboard> {
           ),
         ),
       );
+    }
+
+    // Son sınavlar: tasarım yönüne göre kart ızgarası, tek panel ya da satırlar.
+    Widget examList(int perRow) {
+      final style = NDesign.current.lists;
+      if (style == 'grouped') {
+        return RoundedPanel(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            for (final (i, e) in store.exams.indexed) ...[
+              if (i > 0) const Divider(height: 1),
+              examTile(e),
+            ],
+          ]),
+        );
+      }
+      if (style == 'tiles') {
+        return LayoutBuilder(builder: (context, c) {
+          const gap = 14.0;
+          final w = (c.maxWidth - gap * (perRow - 1)) / perRow;
+          return Wrap(spacing: gap, runSpacing: gap, children: [
+            for (final e in store.exams) SizedBox(width: w, child: examTile(e, tile: true)),
+          ]);
+        });
+      }
+      return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        for (final (i, e) in store.exams.indexed) Padding(padding: EdgeInsets.only(top: i == 0 ? 0 : 12), child: examTile(e)),
+      ]);
     }
 
     final examsTitle = SectionTitle(
@@ -755,8 +819,7 @@ class _DashboardState extends State<_Dashboard> {
                         children: [
                           examsTitle,
                           if (store.exams.isEmpty) emptyCard,
-                          for (final e in store.exams)
-                            Padding(padding: const EdgeInsets.only(bottom: 12), child: examTile(e)),
+                          if (store.exams.isNotEmpty) examList(3),
                         ],
                       ),
                     ),
@@ -787,11 +850,7 @@ class _DashboardState extends State<_Dashboard> {
               ),
             SliverPadding(
               padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
-              sliver: SliverList.separated(
-                itemCount: store.exams.length,
-                separatorBuilder: (_, _) => const SizedBox(height: 12),
-                itemBuilder: (context, i) => examTile(store.exams[i]),
-              ),
+              sliver: SliverToBoxAdapter(child: store.exams.isEmpty ? const SizedBox() : examList(2)),
             ),
             SliverPadding(
               padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
