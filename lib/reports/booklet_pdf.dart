@@ -13,6 +13,7 @@ import '../core/models.dart';
 import '../l10n/l10n.dart';
 import '../omr/form_code.dart';
 import '../omr/kid_layout.dart';
+import 'booklet_cover.dart';
 import 'brand_footer.dart';
 import 'kid_pdf.dart';
 import 'pdf_documents.dart' show pdfTheme;
@@ -76,7 +77,7 @@ Future<Uint8List> buildBookletPdf(
 }) async {
   final o = plan.options;
   final kids = o.kids;
-  if (kids) useKidTheme(o.kidTheme);
+  if (kids || (o.coverPage && o.coverDesign == CoverDesign.kids)) useKidTheme(o.kidTheme);
   final baseTheme = await pdfTheme(school.fontFamily);
   final theme = kids ? await kidPdfTheme(school.fontFamily) : baseTheme;
   final doc = pw.Document(title: o.title.isEmpty ? tr('Soru kitapçığı') : o.title, author: 'Netice', theme: theme);
@@ -973,9 +974,58 @@ Future<Uint8List> buildBookletPdf(
     return out;
   }
 
+  // ———————————————————————————— Kapak
+
+  final serifFont = o.coverPage && (o.coverDesign == CoverDesign.academy || o.coverDesign == CoverDesign.university)
+      ? (await pdfTheme('times')).defaultTextStyle.font
+      : null;
+  final logoBytes = o.logoId == null ? null : image(o.logoId);
+  final logo = logoBytes == null ? null : pw.MemoryImage(logoBytes);
+  final coverSections = <(String, int)>[];
+  for (final q in plan.testMaster) {
+    final sub = q.subject.trim();
+    if (coverSections.isNotEmpty && coverSections.last.$1 == sub) {
+      coverSections[coverSections.length - 1] = (sub, coverSections.last.$2 + 1);
+    } else {
+      coverSections.add((sub, 1));
+    }
+  }
+  final sectionsOk = coverSections.length > 1 && coverSections.map((e) => e.$1).toSet().length == coverSections.length && coverSections.every((e) => e.$1.isNotEmpty);
+  final rules = coverRulesFor(o, questionCount: plan.questionCount, multi: multi);
+  CoverData coverData(BookletVariant v) => CoverData(
+        design: o.coverDesign,
+        title: o.title,
+        subtitle: o.subtitle,
+        letterhead: o.officialHeader && school.official ? school.letterhead : const [],
+        institution: school.name,
+        institutionType: school.type,
+        academicYear: SchoolInfo.academicYear(date),
+        date: date,
+        durationMinutes: o.durationMinutes,
+        testCount: plan.testMaster.length,
+        openCount: plan.openMaster.length,
+        letter: multi ? v.letter : null,
+        logo: logo,
+        studentBox: o.studentBox,
+        groupLabel: school.groupLabel,
+        teacher: school.teacher,
+        rules: rules,
+        sections: sectionsOk ? coverSections : const [],
+        openPoints: plan.openPoints,
+        totalScore: o.totalScore,
+        serif: serifFont,
+      );
+
   for (final v in plan.variants.where((v) => wanted.contains(v.index))) {
     final footerLeft = [title, if (multi) tr('{0} kitapçığı', [v.letter])].join(' · ');
-    if (o.coverPage) {
+    if (o.coverPage && o.coverDesign != CoverDesign.simple) {
+      doc.addPage(bookletCoverPage(
+        coverData(v),
+        format: format,
+        theme: o.coverDesign == CoverDesign.kids ? await kidPdfTheme(school.fontFamily) : baseTheme,
+        dir: dir,
+      ));
+    } else if (o.coverPage) {
       doc.addPage(pw.Page(
         pageTheme: pageTheme(),
         build: (c) => pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.stretch, children: [
