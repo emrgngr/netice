@@ -157,6 +157,8 @@ List<SearchEntry> featureEntries() => [
       _Target(page: () => const LibraryScreen(initialTab: 1), icon: Icons.sticky_note_2_outlined)),
   _feature(tr('Soru bankası analizi'), tr('Güçlük, ayırt edicilik ve belirtke tablosu'),
       'analiz guclik ayirt edicilik belirtke bloom', _Target(page: () => const LibraryScreen(initialTab: 3), icon: Icons.insights_rounded)),
+  _feature(tr('Kurum logosu'), tr('Kitapçık kapağı ve optik form için logo yükleyin'), 'logo amblem okul kurs kurum png kapak logo',
+      _Target(page: () => const LibraryScreen(initialTab: 4), icon: Icons.shield_outlined)),
   _feature(tr('Kazanım listeleri'), tr('Müfredat kazanımlarını içe aktarın'), 'kazanim mufredat liste outcome curriculum',
       _Target(page: () => const OutcomeListsScreen(), icon: Icons.checklist_rounded)),
   _feature(tr('Dönem sonu raporu'), tr('Dönem notu, kazanım karnesi, e-Okul ve Excel'),

@@ -146,11 +146,19 @@ void main() {
           mixed().skip(20).toList(),
           logoGreen,
         ),
+        (
+          '7_kapaksiz_logolu',
+          CoverDesign.simple,
+          const SchoolInfo(province: 'Ankara', district: 'Çankaya', name: 'Atatürk Anadolu Lisesi'),
+          BookletOptions(title: '1. Dönem 1. Yazılı', subtitle: '9. Sınıflar · Matematik', durationMinutes: 40),
+          mixed().skip(10).take(10).toList(),
+          logoNavy,
+        ),
       ];
 
       Directory('build/kapak').createSync(recursive: true);
       for (final (name, design, school, opts, qs, logo) in samples) {
-        final o = opts.copyWith(coverPage: true, coverDesign: design, logoId: logo == null ? null : 'logo', date: now, equalPoints: false);
+        final o = opts.copyWith(coverPage: name != '7_kapaksiz_logolu', coverDesign: design, logoId: logo == null ? null : 'logo', date: now, equalPoints: false);
         final plan = BookletPlan.build(qs, o);
         final pdf = await buildBookletPdf(
           plan,

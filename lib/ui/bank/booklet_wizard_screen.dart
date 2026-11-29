@@ -1,8 +1,5 @@
-import 'dart:math' as math;
 import 'dart:typed_data';
 
-import 'package:file_picker/file_picker.dart';
-import 'package:image/image.dart' as img;
 
 import 'package:material_ui/material_ui.dart';
 import 'package:printing/printing.dart';
@@ -29,6 +26,7 @@ import 'bank_widgets.dart';
 import 'ai_questions_screen.dart';
 import 'blueprint_view.dart';
 import 'library_screen.dart';
+import 'logos_tab.dart';
 import 'note_source_sheet.dart';
 
 /// Soru kitapçığı sihirbazı: soruları seç → görünüm → kitapçık ve puan → önizle.
@@ -54,7 +52,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         instructions: BookletOptions.defaultInstructions().replaceAll('{0}', '40'),
         seed: DateTime.now().millisecondsSinceEpoch % 100000,
         // Kurum logosu ve kapak tasarımı son kitapçıktan hatırlanır.
-        logoId: _lastCover?.logoId,
+        logoId: bank.defaultLogo?.imageId ?? _lastCover?.logoId,
         coverDesign: _lastCover?.coverDesign ?? CoverDesign.simple,
       );
 
@@ -713,6 +711,18 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
           decoration: InputDecoration(labelText: tr('Yönerge'), alignLabelWithHint: true),
         ),
         _switch(tr('Öğrenci bilgi kutusu'), tr('Ad soyad, numara, sınıf, imza'), _o.studentBox, (v) => _o.copyWith(studentBox: v)),
+        const SizedBox(height: 6),
+      Text(tr('Kurum logosu'), style: const TextStyle(fontWeight: FontWeight.w600)),
+      Text(tr('Kapağa ve ilk sayfanın başlığına basılır. Kütüphane › Logolar\'dan seçin ya da yenisini yükleyin.'), style: t.textTheme.bodySmall),
+      const SizedBox(height: 8),
+      ListenableBuilder(
+        listenable: bank,
+        builder: (context, _) => LogoPicker(
+          selectedImageId: _o.logoId,
+          onChanged: (id) => _setO(id == null ? _o.copyWith(clearLogo: true) : _o.copyWith(logoId: id)),
+        ),
+      ),
+        const SizedBox(height: 4),
         _switch(tr('Kapak sayfası'), tr('Başlık ve yönerge ayrı sayfada'), _o.coverPage, (v) => _o.copyWith(coverPage: v)),
         if (_o.coverPage) ..._coverOptions(t),
       ]),
@@ -941,7 +951,6 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
   // ———————————————————————————— Kapak
 
   List<Widget> _coverOptions(ThemeData t) {
-    final logo = bank.imageBytes(_o.logoId);
     return [
       const SizedBox(height: 4),
       Text(tr('Kapak tasarımı'), style: const TextStyle(fontWeight: FontWeight.w600)),
@@ -959,36 +968,6 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         ),
       ),
       const SizedBox(height: 12),
-      Row(children: [
-        Container(
-          width: 52,
-          height: 52,
-          decoration: BoxDecoration(
-            color: t.colorScheme.surfaceContainerHighest.withValues(alpha: 0.5),
-            borderRadius: BorderRadius.circular(12),
-          ),
-          padding: const EdgeInsets.all(4),
-          child: logo == null ? Icon(Icons.shield_outlined, color: t.colorScheme.onSurfaceVariant) : Image.memory(logo, fit: BoxFit.contain),
-        ),
-        const SizedBox(width: 12),
-        Expanded(
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(tr('Kurum logosu'), style: const TextStyle(fontWeight: FontWeight.w600)),
-            Text(tr('Kapağa basılır; PNG ya da JPG. Sonraki kitapçıklarda hatırlanır.'), style: t.textTheme.bodySmall),
-          ]),
-        ),
-        if (logo != null)
-          IconButton(
-            tooltip: tr('Logoyu kaldır'),
-            icon: const Icon(Icons.close_rounded),
-            onPressed: () => _setO(_o.copyWith(clearLogo: true)),
-          ),
-        TextButton.icon(
-          icon: const Icon(Icons.upload_rounded, size: 18),
-          label: Text(logo == null ? tr('Logo seç') : tr('Değiştir')),
-          onPressed: _pickLogo,
-        ),
-      ]),
       const SizedBox(height: 12),
       TextField(
         controller: _coverRules,
@@ -1004,34 +983,6 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
       ),
       const SizedBox(height: 6),
     ];
-  }
-
-  Future<void> _pickLogo() async {
-    try {
-      final files = await FilePicker.pickFiles(
-        dialogTitle: tr('Kurum logosu seçin'),
-        type: FileType.custom,
-        allowedExtensions: ['png', 'jpg', 'jpeg', 'webp'],
-      );
-      if (files.isEmpty) return;
-      var bytes = await files.first.readAsBytes();
-      // Büyük logolar küçültülür (saydamlık korunur, PNG).
-      final im = img.decodeImage(bytes);
-      if (im == null) {
-        if (mounted) toast(context, tr('Görsel açılamadı.'));
-        return;
-      }
-      final big = math.max(im.width, im.height) > 800;
-      final isPng = bytes.length > 4 && bytes[0] == 0x89 && bytes[1] == 0x50;
-      if (big || !isPng && !(bytes.length > 2 && bytes[0] == 0xFF && bytes[1] == 0xD8)) {
-        final small = big ? img.copyResize(im, width: im.width >= im.height ? 800 : null, height: im.height > im.width ? 800 : null) : im;
-        bytes = Uint8List.fromList(img.encodePng(small));
-      }
-      final id = await bank.saveImage(bytes);
-      if (mounted) _setO(_o.copyWith(logoId: id));
-    } catch (e) {
-      if (mounted) toast(context, tr('Açılamadı: {0}', [e]));
-    }
   }
 
   Widget _section(IconData icon, String title, List<Widget> children) => Card(

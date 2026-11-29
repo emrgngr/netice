@@ -140,15 +140,26 @@ pw.TextDirection get _dir => L10n.rtl ? pw.TextDirection.rtl : pw.TextDirection.
 ///
 /// Sınavda birden çok kitapçık varsa ve [alternateBooklets] açıksa isimli
 /// formlar sırayla A, B, C… olarak basılır (kitapçık dairesi dolu gelir).
+///
+/// [logo] verilirse (Kütüphane › Logolar) formun üst bandının ortasına kurum
+/// adıyla birlikte basılır; okuma alanlarından ve köşe karelerinden uzaktır.
 Future<Uint8List> buildFormsPdf(Exam exam, List<Student> students,
-        {int blankCopies = 1, SchoolInfo school = const SchoolInfo(), bool alternateBooklets = false, bool bigCards = false}) =>
+        {int blankCopies = 1,
+        SchoolInfo school = const SchoolInfo(),
+        bool alternateBooklets = false,
+        bool bigCards = false,
+        Uint8List? logo}) =>
     buildClassFormsPdf([(exam, students)],
-        blankCopies: blankCopies, school: school, alternateBooklets: alternateBooklets, bigCards: bigCards);
+        blankCopies: blankCopies, school: school, alternateBooklets: alternateBooklets, bigCards: bigCards, logo: logo);
 
 /// Birden çok şubenin isimli formlarını tek PDF'te basar; her şube kendi
 /// sınavıyla (makine kodu) basılır. Kitapçıklar her şubede A'dan başlar.
 Future<Uint8List> buildClassFormsPdf(List<(Exam, List<Student>)> groups,
-    {int blankCopies = 1, SchoolInfo school = const SchoolInfo(), bool alternateBooklets = false, bool bigCards = false}) async {
+    {int blankCopies = 1,
+    SchoolInfo school = const SchoolInfo(),
+    bool alternateBooklets = false,
+    bool bigCards = false,
+    Uint8List? logo}) async {
   // Çocuk (ilkokul) sınavları: köşedeki kutunun isimli kartları (A4'e 4 ya da
   // büyük kartta 2 kart).
   if (groups.every((g) => g.$1.kidForm)) {
@@ -157,6 +168,7 @@ Future<Uint8List> buildClassFormsPdf(List<(Exam, List<Student>)> groups,
   final fonts = await _Fonts.load();
   final first = groups.first.$1;
   final doc = pw.Document(theme: fonts.theme, title: tr('{0} · optik form', [first.name]), author: tr('Netice'));
+  final logoImg = logo == null ? null : pw.MemoryImage(logo);
   for (final (exam, students) in groups) {
     final layout = FormLayout(
         questionCount: exam.questionCount,
@@ -169,7 +181,7 @@ Future<Uint8List> buildClassFormsPdf(List<(Exam, List<Student>)> groups,
     for (var i = 0; i < pages.length; i++) {
       final s = pages[i];
       final booklet = exam.hasBooklets && alternateBooklets && s != null ? i % exam.bookletCount : null;
-      doc.addPage(_formPage(layout, exam, fonts, school, student: s, booklet: booklet));
+      doc.addPage(_formPage(layout, exam, fonts, school, student: s, booklet: booklet, logo: logoImg));
     }
   }
   return doc.save();
@@ -178,16 +190,17 @@ Future<Uint8List> buildClassFormsPdf(List<(Exam, List<Student>)> groups,
 /// Cevap anahtarı formu. [filled] ise doğru şıklar karartılmış basılır ve
 /// ikinci sayfada okunaklı bir anahtar listesi yer alır; değilse öğretmenin
 /// elle dolduracağı boş bir anahtar formu üretilir.
-Future<Uint8List> buildAnswerKeyPdf(Exam exam, {bool filled = true, SchoolInfo school = const SchoolInfo()}) async {
+Future<Uint8List> buildAnswerKeyPdf(Exam exam, {bool filled = true, SchoolInfo school = const SchoolInfo(), Uint8List? logo}) async {
   final fonts = await _Fonts.load();
+  final logoImg = logo == null ? null : pw.MemoryImage(logo);
   final layout =
       FormLayout(
           questionCount: exam.questionCount, choiceCount: exam.choiceCount, booklets: exam.bookletCount, digits: exam.numberDigits);
   final doc = pw.Document(theme: fonts.theme, title: tr('{0} · cevap anahtarı', [exam.name]), author: tr('Netice'));
-  doc.addPage(_formPage(layout, exam, fonts, school, key: true, keyFilled: filled, booklet: exam.hasBooklets ? 0 : null));
+  doc.addPage(_formPage(layout, exam, fonts, school, key: true, keyFilled: filled, booklet: exam.hasBooklets ? 0 : null, logo: logoImg));
   if (exam.hasBooklets && filled) {
     for (var b = 1; b < exam.bookletCount; b++) {
-      doc.addPage(_formPage(layout, exam, fonts, school, key: true, keyFilled: true, booklet: b));
+      doc.addPage(_formPage(layout, exam, fonts, school, key: true, keyFilled: true, booklet: b, logo: logoImg));
     }
   }
   if (filled) {
@@ -274,17 +287,33 @@ Future<Uint8List> buildAnswerKeyPdf(Exam exam, {bool filled = true, SchoolInfo s
   return doc.save();
 }
 
+/// Formdaki logonun yeri (mm): üst bandın ortası, köşe karelerinden ve
+/// okuma alanlarından uzak.
+const _formLogoLeft = 76.0, _formLogoTop = 8.6, _formLogoSize = 11.5;
+
 pw.Page _formPage(FormLayout layout, Exam exam, _Fonts fonts, SchoolInfo school,
-        {Student? student, bool key = false, bool keyFilled = false, int? booklet}) =>
+        {Student? student, bool key = false, bool keyFilled = false, int? booklet, pw.ImageProvider? logo}) =>
     pw.Page(textDirection: _dir, 
       pageFormat: PdfPageFormat.a4,
       margin: pw.EdgeInsets.zero,
-      build: (ctx) => pw.CustomPaint(
-        size: PdfPoint(PdfPageFormat.a4.width, PdfPageFormat.a4.height),
-        painter: (canvas, size) => _paintForm(canvas, size, layout, exam, student,
-            (String t, {bool bold = false}) => fonts.pick(ctx, t, bold: bold),
-            key: key, keyFilled: keyFilled, school: school, booklet: booklet),
-      ),
+      build: (ctx) => pw.Stack(children: [
+        pw.CustomPaint(
+          size: PdfPoint(PdfPageFormat.a4.width, PdfPageFormat.a4.height),
+          painter: (canvas, size) => _paintForm(canvas, size, layout, exam, student,
+              (String t, {bool bold = false}) => fonts.pick(ctx, t, bold: bold),
+              key: key, keyFilled: keyFilled, school: school, booklet: booklet, logo: logo != null),
+        ),
+        if (logo != null)
+          pw.Positioned(
+            left: _formLogoLeft * PdfPageFormat.mm,
+            top: _formLogoTop * PdfPageFormat.mm,
+            child: pw.SizedBox(
+              width: _formLogoSize * PdfPageFormat.mm,
+              height: _formLogoSize * PdfPageFormat.mm,
+              child: pw.Image(logo, fit: pw.BoxFit.contain),
+            ),
+          ),
+      ]),
     );
 
 const _frame = PdfColor.fromInt(0xFFB9B3A6);
@@ -298,7 +327,7 @@ const _label = PdfColor.fromInt(0xFF374151);
 typedef _FontPicker = (PdfFont, String) Function(String t, {bool bold});
 
 void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Student? s, _FontPicker fonts,
-    {bool key = false, bool keyFilled = false, SchoolInfo school = const SchoolInfo(), int? booklet}) {
+    {bool key = false, bool keyFilled = false, SchoolInfo school = const SchoolInfo(), int? booklet, bool logo = false}) {
   const mm = PdfPageFormat.mm;
   // PDF koordinatları sol alttan başlar; form mm koordinatları sol üstten.
   double x(double v) => v * mm;
@@ -370,6 +399,12 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
   g.fillPath();
   text(tr('Netice'), 32, 15.4, 12, bold: true);
   text(tr('Kâğıttan sonuca, saniyeler içinde.'), 24.3, 19.6, 7, color: _label);
+  // Kurum logosu (resim sayfada çizilir) ve yanında kurum adı.
+  if (logo && school.name.trim().isNotEmpty) {
+    final name = school.name.trim();
+    const left = _formLogoLeft + _formLogoSize + 2, right = 134.0;
+    text(name, left, 15.6, fitPt(name, 8.5, right - left, bold: true), bold: true);
+  }
   text(key ? tr('CEVAP ANAHTARI') : tr('OPTİK CEVAP KÂĞIDI'), 186, 15.2, 11.5,
       bold: true, right: true, color: key ? _coral : _ink);
   text(

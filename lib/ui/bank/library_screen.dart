@@ -14,6 +14,7 @@ import 'outcome_lists_screen.dart';
 import 'booklet_wizard_screen.dart';
 import 'extract_screen.dart';
 import 'import_screens.dart';
+import 'logos_tab.dart';
 import 'note_screens.dart';
 import 'question_editor_screen.dart';
 
@@ -29,7 +30,7 @@ class LibraryScreen extends StatefulWidget {
 }
 
 class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProviderStateMixin {
-  late final _tabs = TabController(length: 4, vsync: this, initialIndex: widget.initialTab)..addListener(() => setState(() {}));
+  late final _tabs = TabController(length: 5, vsync: this, initialIndex: widget.initialTab)..addListener(() => setState(() {}));
 
   @override
   void initState() {
@@ -86,6 +87,10 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
       BookletWizardScreen.open(context);
       return;
     }
+    if (tab == 4) {
+      addLogoFromFile(context);
+      return;
+    }
     showActionSheet(context, tab == 1 ? tr('Not ekle') : tr('Soru ekle'), [...(tab == 1 ? n : q), ...more]);
   }
 
@@ -114,6 +119,7 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
       0 => tr('Soru ekle'),
       1 => tr('Not ekle'),
       2 => tr('Yeni kitapçık'),
+      4 => tr('Logo yükle'),
       _ => null,
     };
     return ListenableBuilder(
@@ -156,6 +162,7 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
               Tab(icon: const Icon(Icons.sticky_note_2_outlined, size: 20), text: tr('Notlar'), iconMargin: const EdgeInsets.only(bottom: 2)),
               Tab(icon: const Icon(Icons.auto_stories_outlined, size: 20), text: tr('Kitapçıklar'), iconMargin: const EdgeInsets.only(bottom: 2)),
               Tab(icon: const Icon(Icons.insights_rounded, size: 20), text: tr('Analiz'), iconMargin: const EdgeInsets.only(bottom: 2)),
+              Tab(icon: const Icon(Icons.shield_outlined, size: 20), text: tr('Logolar'), iconMargin: const EdgeInsets.only(bottom: 2)),
             ],
           ),
         ),
@@ -164,7 +171,7 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
             : FloatingActionButton.extended(
                 heroTag: 'library-fab',
                 onPressed: _addMenu,
-                icon: Icon(_tabs.index == 2 ? Icons.auto_stories_rounded : Icons.add_rounded),
+                icon: Icon(switch (_tabs.index) { 2 => Icons.auto_stories_rounded, 4 => Icons.upload_rounded, _ => Icons.add_rounded }),
                 label: Text(fabLabel),
               ),
         body: TabBarView(controller: _tabs, children: const [
@@ -172,6 +179,7 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
           NotesTab(),
           BookletsTab(),
           BankAnalysisView(),
+          LogosTab(),
         ]),
       ),
     );
