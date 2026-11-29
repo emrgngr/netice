@@ -75,7 +75,9 @@ def kontrol():
     for v in vers['data']:
         a = v['attributes']
         summary(f'  - {a["platform"]} {a["versionString"]}: {a.get("appStoreState") or a.get("appVersionState")}')
-    if not any(v['attributes']['platform'] == 'MAC_OS' for v in vers['data']):
+    mac = [v for v in vers['data'] if v['attributes']['platform'] == 'MAC_OS']
+    # Mac'te sürüm yoksa ya da hepsi yayında/kapalıysa yeni sürüm açılır (güncelleme).
+    if not mac or all((v['attributes'].get('appStoreState') in ('READY_FOR_SALE', 'REPLACED_WITH_NEW_VERSION', 'REMOVED_FROM_SALE')) for v in mac):
         want = os.environ.get('MAC_VERSION', '').strip()
         if want:
             r = call('POST', '/appStoreVersions', {'data': {'type': 'appStoreVersions',
@@ -95,8 +97,15 @@ def hazirla():
     csr_text = ''.join(l for l in open(csr).read().splitlines() if 'CERTIFICATE REQUEST' not in l)
     state = {'certificates': []}
     for kind, fname in (('DISTRIBUTION', 'uygulama'), ('MAC_INSTALLER_DISTRIBUTION', 'kurulum')):
-        cert = call('POST', '/certificates', {'data': {'type': 'certificates', 'attributes': {
-            'certificateType': kind, 'csrContent': csr_text}}})['data']
+        # iPhone iş akışı aynı anda çalışıyorsa sertifika sınırı dolu olabilir (409): bekle, yeniden dene.
+        for attempt in range(30):
+            r = call('POST', '/certificates', {'data': {'type': 'certificates', 'attributes': {
+                'certificateType': kind, 'csrContent': csr_text}}}, fatal=attempt == 29)
+            if r:
+                break
+            print('Sertifika sınırı dolu, 60 sn sonra yeniden denenecek…')
+            time.sleep(60)
+        cert = r['data']
         state['certificates'].append(cert['id'])
         json.dump(state, open(STATE, 'w'))
         open(f'{OUT}/{fname}.cer', 'wb').write(base64.b64decode(cert['attributes']['certificateContent']))

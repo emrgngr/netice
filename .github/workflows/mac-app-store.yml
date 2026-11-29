@@ -18,6 +18,10 @@ on:
         description: 'App Store Connect için yükle'
         type: boolean
         default: true
+      geri_cek:
+        description: 'İncelemedeki eski Mac sürümünü geri çekip yenisini hazırla'
+        type: boolean
+        default: false
       satis_kapali:
         description: 'Satın alma bölümlerini gizle (App Store ücretli anlaşması onaylanana kadar)'
         type: boolean
@@ -82,8 +86,9 @@ jobs:
           done
           security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KCP" "$KC" >/dev/null
           security list-keychains -d user -s "$KC" $(security list-keychains -d user | tr -d '"')
+          UUID=$(python3 -c "import json;print(json.load(open('$D/durum.json'))['uuid'])")
           for dir in ~/Library/MobileDevice/Provisioning\ Profiles ~/Library/Developer/Xcode/UserData/Provisioning\ Profiles; do
-            mkdir -p "$dir"; cp $D/netice.provisionprofile "$dir/$PROFILE_UUID.provisionprofile"
+            mkdir -p "$dir"; cp $D/netice.provisionprofile "$dir/$UUID.provisionprofile"
           done
           security find-identity -v "$KC"
           INST=$(security find-identity -v "$KC" | grep -o '"[^"]*Installer[^"]*"' | head -1 | tr -d '"')
@@ -129,6 +134,17 @@ jobs:
           xcrun altool --upload-app --type macos -f build/pkg/*.pkg \
             --apiKey "$ASC_KID" --apiIssuer "$ASC_ISS"
           echo "- Derleme ${{ github.run_number }} App Store Connect'e yüklendi (işlenmesi 10–30 dk)." >> "$GITHUB_STEP_SUMMARY"
+      - name: Mac App Store sayfasını doldur ve derlemeyi bağla
+        if: github.event_name == 'push' || inputs.yukle
+        continue-on-error: true
+        run: |
+          export MAC_VERSION=$(grep '^version:' pubspec.yaml | sed 's/version: *//;s/+.*//')
+          if [ -f tool/surum_notlari.txt ]; then
+            export WHATS_NEW_TR=$(sed -n '/<tr-TR>/,/<\/tr-TR>/p' tool/surum_notlari.txt | sed '1d;$d')
+            export WHATS_NEW_EN=$(sed -n '/<en-US>/,/<\/en-US>/p' tool/surum_notlari.txt | sed '1d;$d')
+          fi
+          export GERI_CEK=${{ (inputs.geri_cek || contains(github.event.head_commit.message, '[geri-cek]')) && '1' || '0' }}
+          python3 tool/mac_magaza.py ${{ github.run_number }}
       - name: Geçici sertifika ve profili sil
         if: always()
         run: python3 tool/mac_imza.py temizle
