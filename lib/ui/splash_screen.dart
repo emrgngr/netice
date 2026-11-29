@@ -1,8 +1,11 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:audioplayers/audioplayers.dart';
+import 'package:flutter/scheduler.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../core/store.dart';
 import '../main.dart';
 
 import 'theme.dart';
@@ -16,6 +19,17 @@ import '../l10n/l10n.dart';
 class SplashScreen extends StatefulWidget {
   /// Animasyon bir kez sonuna kadar oynadı mı (uygulama açık kaldıkça tekrar oynamaz).
   static bool played = false;
+
+  static final Completer<void> _finished = Completer<void>();
+
+  /// Açılış animasyonu bittiğinde tamamlanır. Ağır açılış işleri (soru
+  /// bankası, reklamlar, güncelleme denetimi) bunu bekler; böylece animasyon
+  /// sırasında ana iş parçacığı meşgul olmaz ve logo takılmaz.
+  static Future<void> get finished => _finished.future;
+
+  /// Açılış ekranı yeniden kurulursa (ör. kayıtlı dil uygulanınca) animasyon
+  /// baştan başlamasın, kaldığı yerden sürsün.
+  static double _resumeAt = 0;
 
   final Widget next;
 
@@ -66,17 +80,45 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   late final AnimationController _c = AnimationController(vsync: this, duration: total);
   late final bool _night = widget.night ?? SplashScreen.isNightNow();
 
+  /// İlk karelerde animasyonun bütün efektleri (bulanıklık, renk geçişleri,
+  /// maske, onay çizgisi) görünmeyecek kadar soluk bir kez çizilir. Böylece
+  /// ekran kartı bunları animasyon başlamadan hazırlar; aksi hâlde her yeni
+  /// efekt ilk göründüğü anda kısa bir takılma yapıyordu (özellikle Windows).
+  bool _warm = true;
+
   @override
   void initState() {
     super.initState();
     if (widget.freezeAt != null) {
       _c.value = widget.freezeAt!;
+      _warm = false;
       return;
     }
-    WidgetsBinding.instance.addPostFrameCallback((_) => _playSound());
-    _c.forward().whenComplete(() {
+    _start();
+  }
+
+  /// Animasyon, pencere ilk kez çizildikten ve uygulama verisi yüklendikten
+  /// sonra başlar. Önceden süre, program daha açılırken işlemeye başlıyordu;
+  /// ilk ağır kareler atlanınca logo kesik kesik görünüyordu.
+  Future<void> _start() async {
+    await SchedulerBinding.instance.endOfFrame;
+    await SchedulerBinding.instance.endOfFrame;
+    if (!mounted) return;
+    final store = StoreScope.of(context);
+    for (var i = 0; i < 40 && !store.loaded; i++) {
+      await Future<void>.delayed(const Duration(milliseconds: 25));
       if (!mounted) return;
+    }
+    await _playSound(store).timeout(const Duration(milliseconds: 150), onTimeout: () {});
+    if (!mounted) return;
+    setState(() => _warm = false);
+    await SchedulerBinding.instance.endOfFrame;
+    if (!mounted) return;
+    _c.forward(from: SplashScreen._resumeAt).whenComplete(() {
+      if (!mounted || _c.value < 1) return;
       SplashScreen.played = true;
+      SplashScreen._resumeAt = 0;
+      if (!SplashScreen._finished.isCompleted) SplashScreen._finished.complete();
       Navigator.of(context).pushReplacement(PageRouteBuilder(
         transitionDuration: const Duration(milliseconds: 600),
         pageBuilder: (_, _, _) => widget.next,
@@ -90,15 +132,13 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     });
   }
 
+  static bool _soundStarted = false;
+
   /// Açılış melodisi (Ayarlar'dan kapatılabilir). Ses dosyası yoksa ya da
   /// çalınamazsa sessizce geçer.
-  Future<void> _playSound() async {
-    if (!mounted) return;
-    final store = StoreScope.of(context);
-    for (var i = 0; i < 10 && !store.loaded; i++) {
-      await Future<void>.delayed(const Duration(milliseconds: 50));
-    }
-    if (!mounted || !store.splashSound) return;
+  Future<void> _playSound(AppStore store) async {
+    if (!mounted || !store.splashSound || _soundStarted) return;
+    _soundStarted = true;
     try {
       // Melodi ana sayfaya geçince de bitene kadar çalar, sonra oynatıcı bırakılır.
       final p = AudioPlayer();
@@ -111,6 +151,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
 
   @override
   void dispose() {
+    if (!SplashScreen.played && _c.value > 0) SplashScreen._resumeAt = _c.value;
     _c.dispose();
     super.dispose();
   }
@@ -123,8 +164,16 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
       backgroundColor: p.bg.first,
       body: AnimatedBuilder(
         animation: _c,
-        builder: (context, _) {
-          final t = _c.value;
+        builder: (context, _) => Stack(fit: StackFit.expand, children: [
+          _scene(_c.value, p, ink),
+          // Efektleri önceden hazırlamak için (bkz. [_warm]); göz fark etmez.
+          if (_warm) IgnorePointer(child: Opacity(opacity: 0.01, child: _scene(0.8, p, ink))),
+        ]),
+      ),
+    );
+  }
+
+  Widget _scene(double t, _Palette p, Color ink) {
           double seg(double a, double b, [Curve c = Curves.easeOutCubic]) =>
               c.transform(((t - a) / (b - a)).clamp(0.0, 1.0));
           final tileIn = seg(0.04, 0.30, Curves.easeOutBack);
@@ -241,9 +290,6 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
               ),
             ),
           ]);
-        },
-      ),
-    );
   }
 }
 

@@ -14,6 +14,7 @@ import '../omr/template.dart';
 import 'campaigns.dart';
 import 'device_limit.dart';
 import 'grade_scale.dart';
+import 'json_io.dart';
 import 'license.dart';
 import 'referral.dart';
 import 'report.dart';
@@ -339,7 +340,7 @@ class AppStore extends ChangeNotifier {
     final base = dir ?? await getApplicationSupportDirectory();
     _file = File('${base.path}${Platform.pathSeparator}netice_data.json');
     if (await _file!.exists()) {
-      _apply(jsonDecode(await _file!.readAsString()) as Map<String, dynamic>);
+      _apply(await decodeJsonOffMain(await _file!.readAsString()) as Map<String, dynamic>);
       if (numberMissing() > 0 || _migrated) await save();
       _migrated = false;
     } else {
@@ -609,6 +610,14 @@ class AppStore extends ChangeNotifier {
   }
 
   /// Dili değiştirir; arayüz bu dilde yeniden çizilir.
+  /// Kayıtlı arayüz dilini açılışta uygular (dosyaya yeniden yazmadan).
+  void applySavedLanguage() {
+    if (language == null) return;
+    final before = L10n.code;
+    L10n.use(language);
+    if (L10n.code != before) notifyListeners();
+  }
+
   void setLanguage(String? code) {
     language = code;
     L10n.use(code);
