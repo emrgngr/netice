@@ -1,8 +1,9 @@
 name: Yeni sürümü duyur
 
 # Uygulamadaki "Yeni sürüm hazır" kartı reklamlar dalındaki surum/surum.json
-# dosyasını okur. Mağaza yeni sürümü ONAYLAYIP yayımladıktan sonra çalıştırın;
-# boş bırakılan platformun sürümü değişmez.
+# dosyasını okur. Bu dosyayı artık "Mağaza sürümünü denetle" iş akışı
+# kendiliğinden günceller; bu iş akışı yalnız elle düzeltme içindir (ör. Google
+# Play sürüm numarasını karta yazdırmak). Boş bırakılan platform değişmez.
 on:
   workflow_dispatch:
     inputs:
@@ -21,6 +22,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: surum-json
+  cancel-in-progress: false
 
 jobs:
   duyur:

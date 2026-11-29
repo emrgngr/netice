@@ -1,5 +1,4 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../core/legal.dart';
 import '../core/store.dart';
@@ -67,6 +66,111 @@ class WhatsNewDialog extends StatelessWidget {
   }
 }
 
+/// Yeni sürüm kartının içeriği: başlık, kısa yenilikler ve "Güncelle".
+/// Yeşil zeminde yazı ve simgeler daima beyazdır (gece ve gündüz).
+class _UpdateCardBody extends StatelessWidget {
+  final VoidCallback? onClose;
+  final VoidCallback? onLater;
+  final int maxNotes;
+  const _UpdateCardBody({this.onClose, this.onLater, this.maxNotes = 3});
+
+  @override
+  Widget build(BuildContext context) {
+    final u = UpdateService.instance;
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final bg = NColors.buttonBg(dark);
+    // Bilgisayarda mağaza yoksa kurulum dosyası sitemizden indirilir.
+    final desktop = (currentPlatform == 'windows' && msStoreUrl.isEmpty) || (currentPlatform == 'macos' && !macAppStore);
+    final notes = u.pendingNotes;
+    final shown = notes.take(maxNotes).toList();
+    const white = NColors.onGreen;
+    return Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(22),
+        gradient: LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [bg, Color.lerp(bg, Colors.black, 0.18)!],
+        ),
+      ),
+      padding: const EdgeInsets.fromLTRB(18, 16, 8, 16),
+      child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Container(
+          width: 44,
+          height: 44,
+          decoration: BoxDecoration(color: white.withValues(alpha: 0.18), shape: BoxShape.circle),
+          child: const Icon(Icons.system_update_rounded, color: white, size: 24),
+        ),
+        const SizedBox(width: 14),
+        Expanded(
+          child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(
+              u.latestLabel != null ? tr('Yeni sürüm hazır: {0}', [u.latestLabel!]) : tr('Yeni sürüm hazır'),
+              style: const TextStyle(color: white, fontWeight: FontWeight.w800, fontSize: 16),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              desktop
+                  ? tr('Sitemizden yeni kurulum dosyasını indirin. Verileriniz olduğu gibi kalır.')
+                  : tr('Mağazadan güncelleyin. Verileriniz olduğu gibi kalır.'),
+              style: TextStyle(color: white.withValues(alpha: 0.92), fontSize: 13, height: 1.35),
+            ),
+            if (shown.isNotEmpty) ...[
+              const SizedBox(height: 10),
+              for (final i in shown)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 6),
+                  child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    const Padding(
+                      padding: EdgeInsets.only(top: 1),
+                      child: Icon(Icons.check_circle_rounded, color: white, size: 16),
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(i.text, style: const TextStyle(color: white, fontSize: 13, height: 1.35)),
+                    ),
+                  ]),
+                ),
+              if (notes.length > shown.length)
+                Text(tr('ve {0} yenilik daha', [notes.length - shown.length]),
+                    style: TextStyle(color: white.withValues(alpha: 0.85), fontSize: 12.5)),
+            ],
+            const SizedBox(height: 12),
+            Wrap(spacing: 8, runSpacing: 8, crossAxisAlignment: WrapCrossAlignment.center, children: [
+              FilledButton.icon(
+                style: FilledButton.styleFrom(
+                  backgroundColor: white,
+                  foregroundColor: bg,
+                  shape: const StadiumBorder(),
+                ),
+                onPressed: () {
+                  onLater?.call();
+                  u.startUpdate();
+                },
+                icon: const Icon(Icons.download_rounded, size: 18),
+                label: Text(tr('Güncelle'), style: const TextStyle(fontWeight: FontWeight.w800)),
+              ),
+              if (onLater != null)
+                TextButton(
+                  style: TextButton.styleFrom(foregroundColor: white),
+                  onPressed: onLater,
+                  child: Text(tr('Sonra')),
+                ),
+            ]),
+          ]),
+        ),
+        if (onClose != null)
+          IconButton(
+            tooltip: tr('Kapat'),
+            color: white,
+            onPressed: onClose,
+            icon: const Icon(Icons.close_rounded, size: 20),
+          ),
+      ]),
+    );
+  }
+}
+
 /// Ana sayfada "Yeni sürüm hazır" kartı. Mağazada daha yeni sürüm yoksa ya da
 /// kullanıcı bu sürüm için kapattıysa hiç yer kaplamaz.
 class UpdateBanner extends StatelessWidget {
@@ -79,48 +183,39 @@ class UpdateBanner extends StatelessWidget {
         builder: (context, _) {
           final u = UpdateService.instance;
           final store = StoreScope.of(context);
-          if (!u.updateAvailable || store.dismissedUpdate == u.latest) return const SizedBox.shrink();
-          final desktop = currentPlatform == 'windows' || (currentPlatform == 'macos' && !macAppStore);
+          final key = u.dismissKey;
+          if (!u.updateAvailable || key == null || store.dismissedUpdate == key) return const SizedBox.shrink();
           return Padding(
             padding: padding,
-            child: Card(
-              color: NColors.emerald.withValues(alpha: 0.12),
-              clipBehavior: Clip.antiAlias,
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(16, 12, 6, 12),
-                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  const Padding(
-                    padding: EdgeInsets.only(top: 2),
-                    child: Icon(Icons.system_update_rounded, color: NColors.emerald),
-                  ),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(tr('Yeni sürüm hazır: {0}', [u.latest!]), style: const TextStyle(fontWeight: FontWeight.w700)),
-                      const SizedBox(height: 2),
-                      Text(
-                        desktop
-                            ? tr('Sitemizden yeni kurulum dosyasını indirin. Verileriniz olduğu gibi kalır.')
-                            : tr('Mağazadan güncelleyin. Verileriniz olduğu gibi kalır.'),
-                        style: const TextStyle(fontSize: 13, height: 1.35),
-                      ),
-                      const SizedBox(height: 10),
-                      FilledButton.icon(
-                        onPressed: () => launchUrl(Uri.parse(UpdateService.updateUrl), mode: LaunchMode.externalApplication),
-                        icon: const Icon(Icons.download_rounded, size: 18),
-                        label: Text(tr('Güncelle')),
-                      ),
-                    ]),
-                  ),
-                  IconButton(
-                    tooltip: tr('Kapat'),
-                    onPressed: () => store.dismissUpdate(u.latest!),
-                    icon: const Icon(Icons.close_rounded, size: 20),
-                  ),
-                ]),
-              ),
-            ),
+            child: _UpdateCardBody(onClose: () => store.dismissUpdate(key)),
           );
         },
       );
+}
+
+/// Yeni sürüm mağazaya çıkınca bir kez (o sürüm için) açılan bilgi kartı.
+/// Kullanıcı "Sonra" derse ana sayfadaki kart yerinde kalır.
+/// Açıldıysa true.
+bool maybeShowUpdatePrompt(BuildContext context, AppStore store) {
+  final u = UpdateService.instance;
+  final key = u.dismissKey;
+  if (!u.updateAvailable || key == null) return false;
+  if (store.promptedUpdate == key || store.dismissedUpdate == key) return false;
+  store.markUpdatePrompted(key);
+  showDialog<void>(
+    context: context,
+    builder: (ctx) => Dialog(
+      backgroundColor: Colors.transparent,
+      elevation: 0,
+      insetPadding: const EdgeInsets.all(20),
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: 460),
+        child: Material(
+          color: Colors.transparent,
+          child: _UpdateCardBody(maxNotes: 5, onLater: () => Navigator.of(ctx).pop()),
+        ),
+      ),
+    ),
+  );
+  return true;
 }
