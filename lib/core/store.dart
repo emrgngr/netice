@@ -285,6 +285,15 @@ class AppStore extends ChangeNotifier {
     _changed();
   }
 
+  /// Yeni sürüm bilgi penceresi bu sürüm için bir kez gösterildi.
+  String? promptedUpdate;
+
+  void markUpdatePrompted(String v) {
+    if (promptedUpdate == v) return;
+    promptedUpdate = v;
+    _changed();
+  }
+
   void dismissUpdate(String v) {
     dismissedUpdate = v;
     _changed();
@@ -409,6 +418,7 @@ class AppStore extends ChangeNotifier {
         'promoHiddenUntil': promoHiddenUntil?.toIso8601String(),
         if (lastSeenVersion != null) 'lastSeenVersion': lastSeenVersion,
         if (dismissedUpdate != null) 'dismissedUpdate': dismissedUpdate,
+        if (promptedUpdate != null) 'promptedUpdate': promptedUpdate,
         'proProduct': proProduct,
         'trialStart': trialStart?.toIso8601String(),
         'proConfirmedAt': proConfirmedAt?.toIso8601String(),
@@ -481,6 +491,7 @@ class AppStore extends ChangeNotifier {
     promoHiddenUntil = DateTime.tryParse('${j['promoHiddenUntil'] ?? ''}') ?? promoHiddenUntil;
     lastSeenVersion = j['lastSeenVersion'] as String? ?? lastSeenVersion;
     dismissedUpdate = j['dismissedUpdate'] as String? ?? dismissedUpdate;
+    promptedUpdate = j['promptedUpdate'] as String? ?? promptedUpdate;
     ratePrompted = j['ratePrompted'] as bool? ?? ratePrompted;
     splashSound = j['splashSound'] as bool? ?? splashSound;
     scanSound = j['scanSound'] as bool? ?? scanSound;
