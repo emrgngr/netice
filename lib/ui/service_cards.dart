@@ -1,3 +1,4 @@
+import 'package:flutter/rendering.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'section_icons.dart';
@@ -315,4 +316,139 @@ class TwoColumns extends StatelessWidget {
         ]));
     return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [col(0), col(1)]);
   }
+}
+
+/// Analiz ve rapor sayfaları için masaüstü düzeni: başlıklı bölümler geniş
+/// pencerede iki sütunda yan yana durur; tam genişlikte, ince uzun kutular
+/// oluşmaz. İlk başlıktan önceki öğeler (özet paneli gibi) ve
+/// `SectionTitle(full: true)` bölümleri tüm genişliği kaplar. Dar ekranda
+/// (telefon) sayfa eskisi gibi alt alta akar.
+class PanelBoard extends StatelessWidget {
+  final EdgeInsetsGeometry padding;
+  final List<Widget> children;
+  final ScrollController? controller;
+  /// Bu genişliğin altında tek sütun.
+  final double minWide;
+  const PanelBoard({super.key, required this.padding, required this.children, this.controller, this.minWide = 760});
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(builder: (context, c) {
+      if (c.maxWidth < minWide) return ListView(controller: controller, padding: padding, children: children);
+      final lead = <Widget>[];
+      final sections = <(SectionTitle, List<Widget>)>[];
+      for (final w in children) {
+        if (w is SectionTitle) {
+          sections.add((w, []));
+        } else if (sections.isEmpty) {
+          lead.add(w);
+        } else {
+          sections.last.$2.add(w);
+        }
+      }
+      Widget sec((SectionTitle, List<Widget>) s) =>
+          Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [s.$1, ...s.$2]);
+      // Ardışık yarım bölümler iki sütuna dağılır; tam genişlikteki bölüm araya girer.
+      final out = <Widget>[...lead];
+      var group = <(SectionTitle, List<Widget>)>[];
+      void flush() {
+        if (group.isEmpty) return;
+        if (group.length == 1) {
+          out.add(sec(group.single));
+        } else {
+          // Her bölüm o an daha kısa olan sütuna yerleşir (gerçek yüksekliğe göre).
+          out.add(_Masonry(gap: 20, children: [for (final s in group) sec(s)]));
+        }
+        group = [];
+      }
+
+      for (final s in sections) {
+        if (s.$1.full) {
+          flush();
+          out.add(sec(s));
+        } else {
+          group.add(s);
+        }
+      }
+      flush();
+      return ListView(controller: controller, padding: padding, children: out);
+    });
+  }
+}
+
+/// Kartları genişliğe göre yan yana dizer (ör. öğrenci ve soru kartları).
+/// Dar ekranda alt alta, aralarında [gap] boşlukla durur.
+class AutoGrid extends StatelessWidget {
+  final double minItemWidth;
+  final double gap;
+  final List<Widget> children;
+  const AutoGrid({super.key, required this.children, this.minItemWidth = 300, this.gap = 12});
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(builder: (context, c) {
+      final cols = (c.maxWidth + gap) ~/ (minItemWidth + gap);
+      if (cols <= 1) {
+        return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          for (final (i, w) in children.indexed) ...[if (i > 0) SizedBox(height: gap), w],
+        ]);
+      }
+      final w = (c.maxWidth - gap * (cols - 1)) / cols;
+      return Wrap(spacing: gap, runSpacing: gap, children: [for (final ch in children) SizedBox(width: w, child: ch)]);
+    });
+  }
+}
+
+/// İki sütunlu duvar düzeni: her öğe, o ana kadar daha kısa kalan sütunun altına
+/// eklenir; böylece sütunlardan biri uzun, diğeri boş kalmaz.
+class _Masonry extends MultiChildRenderObjectWidget {
+  final double gap;
+  const _Masonry({required this.gap, required super.children});
+
+  @override
+  RenderObject createRenderObject(BuildContext context) => _RenderMasonry(gap);
+
+  @override
+  void updateRenderObject(BuildContext context, _RenderMasonry renderObject) => renderObject.gap = gap;
+}
+
+class _MasonryData extends ContainerBoxParentData<RenderBox> {}
+
+class _RenderMasonry extends RenderBox
+    with ContainerRenderObjectMixin<RenderBox, _MasonryData>, RenderBoxContainerDefaultsMixin<RenderBox, _MasonryData> {
+  _RenderMasonry(this._gap);
+  double _gap;
+  set gap(double v) {
+    if (v == _gap) return;
+    _gap = v;
+    markNeedsLayout();
+  }
+
+  @override
+  void setupParentData(RenderBox child) {
+    if (child.parentData is! _MasonryData) child.parentData = _MasonryData();
+  }
+
+  @override
+  void performLayout() {
+    final w = constraints.maxWidth;
+    final colW = (w - _gap) / 2;
+    final heights = [0.0, 0.0];
+    var child = firstChild;
+    while (child != null) {
+      child.layout(BoxConstraints.tightFor(width: colW), parentUsesSize: true);
+      final c = heights[0] <= heights[1] ? 0 : 1;
+      (child.parentData as _MasonryData).offset = Offset(c == 0 ? 0 : colW + _gap, heights[c]);
+      heights[c] += child.size.height;
+      child = childAfter(child);
+    }
+    size = constraints.constrain(Size(w, heights[0] > heights[1] ? heights[0] : heights[1]));
+  }
+
+  @override
+  void paint(PaintingContext context, Offset offset) => defaultPaint(context, offset);
+
+  @override
+  bool hitTestChildren(BoxHitTestResult result, {required Offset position}) =>
+      defaultHitTestChildren(result, position: position);
 }

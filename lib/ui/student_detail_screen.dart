@@ -10,6 +10,7 @@ import 'exam_screen.dart';
 import 'sheet_image_screen.dart';
 import 'theme.dart';
 import 'transfer_ui.dart';
+import 'service_cards.dart' show PanelBoard;
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 import '../core/ads.dart';
@@ -53,7 +54,7 @@ class StudentDetailScreen extends StatelessWidget {
       ]),
       bottomNavigationBar: const AdBannerBar(AdPage.student),
       body: Watermark(
-        child: ListView(padding: EdgeInsets.fromLTRB(20, 8, 20, 32 + MediaQuery.paddingOf(context).bottom), children: [
+        child: PanelBoard(padding: EdgeInsets.fromLTRB(20, 8, 20, 32 + MediaQuery.paddingOf(context).bottom), children: [
           HeroPanel(
             child: Row(children: [
               ScoreRing(
