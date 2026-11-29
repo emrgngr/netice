@@ -14,13 +14,18 @@ const androidPackage = 'com.netice.netice';
 const appStoreUrl = 'https://apps.apple.com/app/id6838423827';
 const playStoreUrl = 'https://play.google.com/store/apps/details?id=$androidPackage';
 
-/// App Store kaydı (iPhone, iPad ve Mac aynı kayıt). Yayına girince
-/// [appStoreLive] true yapılır; o zamana kadar rozet "Yakında" görünür.
-const appStoreLive = false;
+/// App Store kaydı (iPhone, iPad ve Mac aynı kayıt). iPhone/iPad sürümü
+/// 2026-11-28'de yayına girdi.
+const appStoreLive = true;
+/// Mac App Store sürümü yayına girince true yapılır; o zamana kadar
+/// Mac rozeti "Yakında" görünür.
+const macAppStoreLive = false;
+String get appStoreLink => appStoreUrl.isNotEmpty ? appStoreUrl : 'https://apps.apple.com/app/id6838423827';
+/// App Store'da doğrudan "Değerlendir" (yorum yaz) sayfası.
+String get appStoreReviewUrl => '$appStoreLink?action=write-review';
 /// Mac App Store derlemesi (`--dart-define=MAC_APP_STORE=true`). Bu derlemede
 /// güncelleme App Store'dan gelir; siteden kurulum dosyası indirmeye yönlendirilmez.
 const macAppStore = bool.fromEnvironment('MAC_APP_STORE');
-String get appStoreLink => appStoreUrl.isNotEmpty ? appStoreUrl : 'https://apps.apple.com/app/id6838423827';
 
 /// Microsoft Store sayfası (ör. https://apps.microsoft.com/detail/9N…).
 /// Boşken rozet sitenin indirme sayfasına gider ve "Yakında" görünür.

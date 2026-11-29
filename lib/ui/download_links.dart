@@ -25,7 +25,7 @@ class _Store {
 List<_Store> get _stores => [
       _Store('google_play', 'Google Play', playStoreUrl, true),
       _Store('app_store', 'App Store', appStoreLive ? appStoreLink : downloadPageUrl, appStoreLive),
-      _Store('mac_app_store', 'Mac App Store', appStoreLive ? appStoreLink : downloadPageUrl, appStoreLive),
+      _Store('mac_app_store', 'Mac App Store', macAppStoreLive ? appStoreLink : downloadPageUrl, macAppStoreLive),
       _Store('microsoft', 'Microsoft Store', msStoreUrl.isNotEmpty ? msStoreUrl : downloadPageUrl, msStoreUrl.isNotEmpty),
     ];
 
