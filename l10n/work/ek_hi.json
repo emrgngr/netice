@@ -1358,7 +1358,6 @@
  "Öğrenci tespit edilemedi": "छात्र की पहचान नहीं हो सकी",
  "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "छात्र की पहचान नहीं हो सकी · शीट जाँच सूची में भेजी गई",
  "Öğrenci tespit edilemedi · {0}": "छात्र की पहचान नहीं हो सकी · {0}",
- "Okunamayan kâğıt uyarı sesini dinle": "न पढ़ी गई शीट की चेतावनी ध्वनि सुनें",
  "ADI": "पहला नाम",
  "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "पहले नाम के लिए {0} और उपनाम के लिए {0} खाने; हर खाने में एक अक्षर लिखकर गोला भरें। फ़ॉर्म में अधिकतम {1} प्रश्न आते हैं।",
  "Ad soyad (harf harf)": "नाम और उपनाम (अक्षर-दर-अक्षर)",
@@ -1386,6 +1385,13 @@
  "{0} hane sayısı": "{0} अंकों की संख्या",
  "Öğrenci no": "छात्र संख्या",
  "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "दो अंकों की {0} और सेक्शन अक्षर (A–L)। खाली फ़ॉर्म सही सेक्शन की परीक्षा में जाते हैं।",
+ "Alçalan": "उतरता स्वर",
+ "Çift bip": "दोहरी बीप",
+ "Tok uyarı": "भारी बज़",
+ "Okunamayan kâğıt uyarı sesi": "न पढ़ी गई शीट की चेतावनी ध्वनि",
+ "Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "लाल X आने पर (फ़ॉर्म न पढ़ा जा सका या छात्र की पहचान नहीं हुई) छोटी चेतावनी ध्वनि बजती है",
+ "Uyarı sesi seçin (dinlemek için dokunun)": "चेतावनी ध्वनि चुनें (सुनने के लिए टैप करें)",
+ "Form okunamadı": "फ़ॉर्म पढ़ा नहीं जा सका",
  "Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "उत्तर के गोले थोड़े छोटे होते हैं और प्रश्न 5 कॉलम में आते हैं। बंद होने पर अधिकतम {0} प्रश्न आते हैं।",
  "Sıkı yerleşim: {0} soruya kadar": "सघन लेआउट: {0} प्रश्नों तक"
 }

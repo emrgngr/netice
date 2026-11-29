@@ -9,6 +9,15 @@ import '../l10n/l10n.dart';
 /// Okuma melodileri: anahtar, kullanıcıya görünen ad ve ses dosyası.
 const scanMelodies = <String>['kristal', 'marimba', 'yumusak'];
 
+/// Kırmızı X uyarı sesleri.
+const errorMelodies = <String>['alcalan', 'cift', 'tok'];
+
+String errorMelodyName(String key) => switch (key) {
+  'cift' => tr('Çift bip'),
+  'tok' => tr('Tok uyarı'),
+  _ => tr('Alçalan'),
+};
+
 String scanMelodyName(String key) => switch (key) {
   'marimba' => tr('Marimba'),
   'yumusak' => tr('Yumuşak'),
@@ -26,7 +35,6 @@ class ScanFeedback {
 
   /// Okutma ekranı açılırken çağrılır: ilk okumada gecikme olmasın.
   static Future<void> warmUp([String melody = 'kristal']) async {
-    _warmUpError();
     if (_loaded == melody) return;
     try {
       final p = _player ??= AudioPlayer();
@@ -67,23 +75,24 @@ class ScanFeedback {
 
   /// Uyarı sesi için ayrı çalar: okuma melodisi hazır bekletilirken karışmasın.
   static AudioPlayer? _errorPlayer;
+  static String? _errorLoaded;
 
-  static Future<void> _warmUpError() async {
-    if (_errorPlayer != null) return;
+  static Future<void> warmUpError(String key) async {
+    if (_errorLoaded == key) return;
     try {
-      final p = AudioPlayer();
+      final p = _errorPlayer ??= AudioPlayer();
       await p.setReleaseMode(ReleaseMode.stop);
       await p.setPlayerMode(PlayerMode.lowLatency);
-      await p.setSource(AssetSource('sounds/okuma_hata.mp3'));
+      await p.setSource(AssetSource('sounds/uyari_${errorMelodies.contains(key) ? key : 'alcalan'}.mp3'));
       await p.setVolume(0.7);
-      _errorPlayer = p;
+      _errorLoaded = key;
     } catch (_) {}
   }
 
-  /// Uyarı sesini çalar: alçalan iki nota (okuma melodisinden belirgin farklı).
-  static Future<void> playError() async {
+  /// Uyarı sesini çalar (ayarlarda önizleme için de kullanılır).
+  static Future<void> playError(String key) async {
     try {
-      await _warmUpError();
+      await warmUpError(key);
       final p = _errorPlayer;
       if (p == null) return;
       await p.stop();
@@ -94,10 +103,10 @@ class ScanFeedback {
   }
 
   /// Kâğıt okunamadı ya da öğrenci tespit edilemedi (kırmızı X):
-  /// belirgin titreşim + uyarı sesi (ayarlara göre).
+  /// belirgin titreşim + seçilen uyarı sesi (Ayarlar > Ses'ten açılıp kapanır).
   static Future<void> failed(AppStore store) async {
     if (store.scanVibrate) HapticFeedback.heavyImpact();
-    if (store.scanSound) await playError();
+    if (store.errorSound) await playError(store.errorMelody);
   }
 }
 

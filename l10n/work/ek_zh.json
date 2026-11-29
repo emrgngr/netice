@@ -2291,7 +2291,6 @@
  "Öğrenci tespit edilemedi": "无法确定学生",
  "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "无法确定学生 · 答题卡已移至复核列表",
  "Öğrenci tespit edilemedi · {0}": "无法确定学生 · {0}",
- "Okunamayan kâğıt uyarı sesini dinle": "试听无法识别答题卡的提示音",
  "ADI": "名",
  "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "名 {0} 格、姓 {0} 格；每格写一个字母并涂满圆圈。答题卡最多可容纳 {1} 题。",
  "Ad soyad (harf harf)": "姓名（逐个字母）",
@@ -2319,6 +2318,13 @@
  "{0} hane sayısı": "{0} 位数",
  "Öğrenci no": "学号",
  "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "两位{0}和班级字母（A–L）。空白答题卡会存入对应班级的考试。",
+ "Alçalan": "下降音",
+ "Çift bip": "双响",
+ "Tok uyarı": "低沉提示",
+ "Okunamayan kâğıt uyarı sesi": "无法识别答题卡提示音",
+ "Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "出现红色 X（答题卡无法识别或无法确定学生）时播放短提示音",
+ "Uyarı sesi seçin (dinlemek için dokunun)": "选择提示音（点按试听）",
+ "Form okunamadı": "答题卡无法识别",
  "Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "答题圆圈略微缩小，题目排成 5 列。关闭时最多容纳 {0} 题。",
  "Sıkı yerleşim: {0} soruya kadar": "紧凑排版：最多 {0} 题"
 }

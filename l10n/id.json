@@ -3298,7 +3298,6 @@
 "Öğrenci tespit edilemedi": "Siswa tidak teridentifikasi",
 "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "Siswa tidak teridentifikasi · lembar dipindahkan ke daftar Periksa",
 "Öğrenci tespit edilemedi · {0}": "Siswa tidak teridentifikasi · {0}",
-"Okunamayan kâğıt uyarı sesini dinle": "Dengarkan suara peringatan lembar tidak terbaca",
 "ADI": "NAMA DEPAN",
 "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "{0} kotak untuk nama depan dan {0} untuk nama belakang; satu huruf per kotak lalu hitamkan bulatan. Formulir memuat hingga {1} soal.",
 "Ad soyad (harf harf)": "Nama lengkap (huruf demi huruf)",
@@ -3326,6 +3325,13 @@
 "{0} hane sayısı": "Jumlah digit {0}",
 "Öğrenci no": "No. siswa",
 "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "{0} dua digit dan huruf rombel (A–L). Formulir kosong disimpan ke ujian rombel yang tepat.",
+"Alçalan": "Menurun",
+"Çift bip": "Bip ganda",
+"Tok uyarı": "Dengung rendah",
+"Okunamayan kâğıt uyarı sesi": "Suara peringatan lembar tidak terbaca",
+"Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "Memutar peringatan singkat saat muncul X merah (lembar tidak terbaca atau siswa tidak teridentifikasi)",
+"Uyarı sesi seçin (dinlemek için dokunun)": "Pilih suara peringatan (ketuk untuk mendengar)",
+"Form okunamadı": "Lembar tidak terbaca",
 "Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "Bulatan jawaban sedikit lebih kecil dan soal disusun dalam 5 kolom. Jika mati, muat paling banyak {0} soal.",
 "Sıkı yerleşim: {0} soruya kadar": "Tata letak rapat: hingga {0} soal"
 }
