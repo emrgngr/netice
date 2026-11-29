@@ -11,6 +11,7 @@ import 'bank/bank_widgets.dart' show SuggestField, bank;
 import 'theme.dart';
 import 'widgets.dart';
 import 'template_screen.dart';
+import 'id_fields_picker.dart';
 import '../l10n/l10n.dart';
 
 /// Sınav ayarları: ad, tarih, puanlama, geçme puanı ve soru bazında
@@ -36,6 +37,7 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
   late int _wpc;
   late bool _booklet;
   late int _digits;
+  late IdFields _ids;
   late bool _kidReports;
   late KidTheme _kidTheme;
 
@@ -67,6 +69,7 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
     _wpc = _exam.rule.wrongsPerCorrect;
     _booklet = _exam.hasBooklets;
     _digits = _exam.numberDigits;
+    _ids = _exam.idFields;
     _kidReports = _exam.kidStyle;
     _kidTheme = _exam.kidTheme;
     _template = _exam.templateId;
@@ -208,6 +211,7 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
       kidReports: _kidReports,
       kidTheme: _kidTheme,
     ));
+    if (_ids != latest.idFields) StoreScope.of(context).setIdFields(latest, _ids);
     toast(context, tr('Kaydedildi; tüm puanlar yeniden hesaplandı.'));
     Navigator.pop(context);
   }
@@ -388,6 +392,18 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
                       tr('Basılmış formlarınız hangi düzendeyse onu seçin; değiştirirseniz formları yeniden basın.'),
                       style: Theme.of(context).textTheme.bodySmall,
                     ),
+                    if (_template == null && !_exam.kidForm) ...[
+                      const SizedBox(height: 14),
+                      Text(tr('Formda kodlanacak bilgiler'), style: Theme.of(context).textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
+                      IdFieldsPicker(
+                        value: _ids,
+                        onChanged: (v) => setState(() => _ids = v),
+                        questionCount: _qs.length,
+                        digits: _digits,
+                        booklets: _booklet ? _exam.bookletCount.clamp(2, 8) : 1,
+                        school: StoreScope.of(context).reportSchool,
+                      ),
+                    ],
                     const SizedBox(height: 8),
                     Text(
                       tr('Yayınevi ya da başka firmanın formunu kullanıyorsanız önce o form için şablon oluşturun.'),

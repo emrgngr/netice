@@ -1,5 +1,6 @@
 import 'package:image/image.dart' as img;
 
+import '../core/id_fields.dart';
 import 'form_code.dart';
 import 'form_layout.dart';
 
@@ -25,6 +26,10 @@ class FormRaster {
     int fillShade = 45,
     int? booklet,
     FormCode? code,
+    String? firstName,
+    String? lastName,
+    String? group,
+    String? nationalId,
   }) {
     final im = img.Image(width: width, height: height, numChannels: 3);
     img.fill(im, color: img.ColorRgb8(255, 255, 255));
@@ -48,17 +53,49 @@ class FormRaster {
         img.drawCircle(im, x: _p(b.x), y: _p(b.y), radius: r, color: outline);
       }
     }
+    final nr = _p(layout.numberR);
     for (var d = 0; d < layout.digits; d++) {
       for (var v = 0; v < 10; v++) {
         final b = layout.studentBubble(d, v);
-        img.drawCircle(im, x: _p(b.x), y: _p(b.y), radius: r, color: outline);
+        img.drawCircle(im, x: _p(b.x), y: _p(b.y), radius: nr, color: outline);
       }
     }
 
     if (layout.hasBooklets) {
       for (var k = 0; k < layout.booklets; k++) {
         final b = layout.bookletBubble(k);
-        img.drawCircle(im, x: _p(b.x), y: _p(b.y), radius: r, color: outline);
+        img.drawCircle(im, x: _p(b.x), y: _p(b.y), radius: _p(layout.bookletR), color: outline);
+      }
+    }
+
+    // Kimlik bilgili formun ızgaraları.
+    final geo = layout.idGeometry;
+    final ids = layout.ids;
+    final sr = _p(FormLayout.idBubbleR);
+    void ring(Pt b) => img.drawCircle(im, x: _p(b.x), y: _p(b.y), radius: sr, color: outline);
+    if (geo != null) {
+      if (geo.name != null) {
+        for (var part = 0; part < 2; part++) {
+          for (var c = 0; c < IdFields.nameColumns; c++) {
+            for (var row = 0; row < ids.alphabet.length; row++) {
+              ring(geo.nameBubble(part, c, row));
+            }
+          }
+        }
+      }
+      if (geo.group != null) {
+        for (var c = 0; c < 3; c++) {
+          for (var row = 0; row < (c < 2 ? 10 : ids.groupLetters.length); row++) {
+            ring(geo.groupBubble(c, row));
+          }
+        }
+      }
+      if (geo.nationalId != null) {
+        for (var d = 0; d < ids.idDigits; d++) {
+          for (var v = 0; v < 10; v++) {
+            ring(geo.idBubble(d, v));
+          }
+        }
       }
     }
     if (code != null) {
@@ -80,10 +117,37 @@ class FormRaster {
         fillBubble(layout.answerBubble(q, c));
       }
     });
-    if (booklet != null && layout.hasBooklets) fillBubble(layout.bookletBubble(booklet));
+    void fillSmall(Pt b, double radius) =>
+        img.fillCircle(im, x: _p(b.x), y: _p(b.y), radius: (_p(radius) * 0.9).round(), color: ink);
+    if (booklet != null && layout.hasBooklets) fillSmall(layout.bookletBubble(booklet), layout.bookletR);
     if (studentNumber != null) {
       for (var d = 0; d < studentNumber.length && d < layout.digits; d++) {
-        fillBubble(layout.studentBubble(d, int.parse(studentNumber[d])));
+        if (studentNumber[d] == ' ') continue;
+        fillSmall(layout.studentBubble(d, int.parse(studentNumber[d])), layout.numberR);
+      }
+    }
+    if (geo != null) {
+      const s = FormLayout.idBubbleR;
+      final letters = ids.alphabet;
+      for (final (part, word) in [(0, firstName), (1, lastName)]) {
+        if (word == null || geo.name == null) continue;
+        for (var c = 0; c < word.length && c < IdFields.nameColumns; c++) {
+          final row = letters.indexOf(word[c]);
+          if (row >= 0) fillSmall(geo.nameBubble(part, c, row), s);
+        }
+      }
+      if (group != null && geo.group != null) {
+        // "09A" biçimi: iki hane ve şube harfi (boşluk = işaretsiz).
+        for (var c = 0; c < 3 && c < group.length; c++) {
+          final row = c < 2 ? int.tryParse(group[c]) : ids.groupLetters.indexOf(group[c]);
+          if (row != null && row >= 0) fillSmall(geo.groupBubble(c, row), s);
+        }
+      }
+      if (nationalId != null && geo.nationalId != null) {
+        for (var d = 0; d < nationalId.length && d < ids.idDigits; d++) {
+          final v = int.tryParse(nationalId[d]);
+          if (v != null) fillSmall(geo.idBubble(d, v), s);
+        }
       }
     }
     return im;

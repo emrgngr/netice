@@ -142,6 +142,7 @@ class _StudentsScreenState extends State<StudentsScreen> {
     final cls = TextEditingController(text: existing?.className ?? _class ?? store.classNames.firstOrNull ?? '');
     final phone = TextEditingController(text: existing?.parentPhone ?? '');
     final mail = TextEditingController(text: existing?.email ?? '');
+    final nid = TextEditingController(text: existing?.nationalId ?? '');
     final goal = TextEditingController(text: existing?.goal == null ? '' : '${existing!.goal!.round()}');
     var lang = existing?.parentLanguage ?? '';
     final result = await showDialog<String>(
@@ -173,6 +174,12 @@ class _StudentsScreenState extends State<StudentsScreen> {
                   ]),
                 ),
               ],
+              const SizedBox(height: 10),
+              TextField(controller: nid, keyboardType: TextInputType.number,
+                  decoration: InputDecoration(
+                      labelText: tr('{0} (isteğe bağlı)', [idNumberLabel(store.school)]),
+                      helperText: tr('Formda kimlik no alanı kodlatılırsa kâğıdı öğrenciyle eşleştirir. Yalnız bu cihazda kalır.'),
+                      helperMaxLines: 2)),
               const SizedBox(height: 10),
               TextField(controller: phone, keyboardType: TextInputType.phone,
                   decoration: InputDecoration(
@@ -246,6 +253,7 @@ class _StudentsScreenState extends State<StudentsScreen> {
       parentPhone: phone.text.trim(),
       email: mail.text.trim(),
       parentLanguage: lang,
+      nationalId: nid.text.replaceAll(RegExp(r'\D'), ''),
       goal: (() {
         final g = double.tryParse(goal.text.trim().replaceAll(',', '.').replaceAll('%', ''));
         return g?.clamp(1, 100).toDouble();
