@@ -1,4 +1,5 @@
 import '../reports/report_docx.dart';
+import 'back_nav.dart';
 import 'dart:convert';
 import 'dart:typed_data';
 
@@ -52,7 +53,11 @@ import 'bank/bank_analysis_view.dart' show WeakTopicsCard;
 
 class ExamScreen extends StatelessWidget {
   final String examId;
-  const ExamScreen({super.key, required this.examId});
+
+  /// Masaüstünde sınav listesinin yanındaki bölmede gösteriliyorsa true:
+  /// geri tuşu ana ekranın sekme geçmişine bırakılır.
+  final bool embedded;
+  const ExamScreen({super.key, required this.examId, this.embedded = false});
 
   @override
   Widget build(BuildContext context) {
@@ -435,7 +440,8 @@ class ExamScreen extends StatelessWidget {
 
     return DefaultTabController(
       length: 3,
-      child: Scaffold(
+      // Geri tuşu: Analiz/Kontrol sekmesindeyken önce bir önceki sekmeye döner.
+      child: TabBackScope(enabled: !embedded, child: Scaffold(
         appBar: AppBar(
           title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(exam.name, maxLines: 1, overflow: TextOverflow.ellipsis),
@@ -475,7 +481,7 @@ class ExamScreen extends StatelessWidget {
         floatingActionButton: FloatingActionButton.extended(
           backgroundColor: NColors.buttonBg(Theme.of(context).brightness == Brightness.dark),
           foregroundColor: NColors.buttonFg(Theme.of(context).brightness == Brightness.dark),
-          onPressed: () => Navigator.of(context).push(scanRoute(exam.id)),
+          onPressed: () => Navigator.of(context).push(scanRoute(exam.id, fromExam: true)),
           icon: const Icon(Icons.document_scanner_outlined),
           label: Text(tr('Okut'), style: TextStyle(fontWeight: FontWeight.w700)),
         ),
@@ -485,7 +491,7 @@ class ExamScreen extends StatelessWidget {
           _AnalysisTab(exam: exam, results: results, reports: actions.where((a) => a.label != tr('Form yazdır') && a.label != tr('Klasik puan gir') && a.icon != Icons.hub_outlined).toList()),
           SafeArea(top: false, child: ReviewList(exam: exam)),
         ])),
-      ),
+      )),
     );
   }
 }

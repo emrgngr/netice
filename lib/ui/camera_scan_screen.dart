@@ -28,7 +28,11 @@ import '../l10n/l10n.dart';
 /// ve ses verilir. Öğretmen bir sonraki kâğıdı koyar.
 class CameraScanScreen extends StatefulWidget {
   final String examId;
-  const CameraScanScreen({super.key, required this.examId});
+
+  /// Sınav ekranından açıldıysa "Bitir" o ekrana geri döner (aynı sınav
+  /// ekranı ikinci kez açılmaz; geri tuşu tek basışta öncekine gider).
+  final bool fromExam;
+  const CameraScanScreen({super.key, required this.examId, this.fromExam = false});
 
   @override
   State<CameraScanScreen> createState() => _CameraScanScreenState();
@@ -374,8 +378,10 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
                   height: 54,
                   label: tr('Bitir ve sonuçlar'),
                   icon: Icons.check_rounded,
-                  onPressed: () => Navigator.of(context)
-                      .pushReplacement(MaterialPageRoute(builder: (_) => ExamScreen(examId: exam.id))),
+                  onPressed: () => widget.fromExam
+                      ? Navigator.of(context).maybePop()
+                      : Navigator.of(context)
+                          .pushReplacement(MaterialPageRoute(builder: (_) => ExamScreen(examId: exam.id))),
                 ),
               ),
             ]),
@@ -538,9 +544,9 @@ Uint8List? _rectifyFrame(_FrameJob j) {
 }
 
 /// Telefonda kamera, masaüstünde dosya/PDF okuma ekranı.
-Route<void> scanRoute(String examId) => MaterialPageRoute(
+Route<void> scanRoute(String examId, {bool fromExam = false}) => MaterialPageRoute(
       builder: (_) => (defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS)
-          ? CameraScanScreen(examId: examId)
+          ? CameraScanScreen(examId: examId, fromExam: fromExam)
           : ScanScreen(examId: examId),
     );
 

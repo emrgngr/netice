@@ -69,7 +69,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   @override
   Widget build(BuildContext context) {
     final last = _i == _steps.length - 1;
-    return Scaffold(
+    // Geri tuşu önce bir önceki tanıtım sayfasına döner.
+    return PopScope(
+      canPop: _i == 0,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop && _i > 0) {
+          _page.previousPage(duration: const Duration(milliseconds: 280), curve: Curves.easeOut);
+        }
+      },
+      child: Scaffold(
       backgroundColor: NColors.ink,
       body: SafeArea(
         child: Center(
@@ -137,7 +145,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           ),
         ),
       ),
-    );
+    ));
   }
 }
 

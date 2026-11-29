@@ -9,6 +9,7 @@ import '../core/store.dart';
 import '../core/progress.dart';
 import '../main.dart';
 import 'compare_screen.dart';
+import 'back_nav.dart';
 import 'desktop_shell.dart';
 import 'section_icons.dart';
 import 'service_cards.dart';
@@ -59,8 +60,7 @@ void homeGoTab(BuildContext context, int tab) {
   final st = context.findAncestorStateOfType<_HomeScreenState>();
   if (st == null) return;
   Navigator.of(context).popUntil((r) => r.isFirst);
-  // ignore: invalid_use_of_protected_member
-  st.setState(() => st._tab = tab);
+  st._go(tab);
 }
 
 class _HomeScreenState extends State<HomeScreen> {
@@ -68,6 +68,27 @@ class _HomeScreenState extends State<HomeScreen> {
   bool _guideShown = false;
   bool _rateShown = false;
   bool _whatsNewChecked = false;
+
+  /// Gezilen sekmeler: geri tuşu önce bir önceki sekmeye döner.
+  final _history = TabBackHistory();
+
+  void _go(int i) {
+    if (i == _tab) return;
+    setState(() {
+      _history.moved(_tab, i);
+      _tab = i;
+    });
+  }
+
+  /// Geri: önceki sekme; geçmiş yoksa ana sayfa; ana sayfadaysa uygulama kapanır.
+  Widget _backScope(Widget child) => PopScope(
+    canPop: widget.previewTab != null || (_history.isEmpty && _tab == 0),
+    onPopInvokedWithResult: (didPop, _) {
+      if (didPop) return;
+      setState(() => _tab = _history.back() ?? 0);
+    },
+    child: child,
+  );
 
   @override
   void initState() {
@@ -134,7 +155,7 @@ class _HomeScreenState extends State<HomeScreen> {
     ];
 
     if (wide) {
-      void go(int i) => setState(() => _tab = i);
+      void go(int i) => _go(i);
       void push(Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
       var reviewCount = 0;
       for (final e in store.exams) {
@@ -168,7 +189,7 @@ class _HomeScreenState extends State<HomeScreen> {
         ],
       );
       // Masaüstü kısayolları: Ctrl+F arama, Ctrl+N yeni sınav, Ctrl+K şube karşılaştırması.
-      return CallbackShortcuts(
+      return _backScope(CallbackShortcuts(
         bindings: {
           const SingleActivator(LogicalKeyboardKey.keyF, control: true): () => openSearch(context, onTab: go),
           const SingleActivator(LogicalKeyboardKey.keyN, control: true): () => push(const NewExamScreen()),
@@ -192,18 +213,18 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
         ),
-      );
+      ));
     }
-    return Scaffold(
+    return _backScope(Scaffold(
       body: Watermark(child: body),
       bottomNavigationBar: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
           AdSlot.banner(page, padding: const EdgeInsets.fromLTRB(14, 6, 14, 6)),
-          _Dock(tabs: tabs, index: tab, onSelect: (i) => setState(() => _tab = i)),
+          _Dock(tabs: tabs, index: tab, onSelect: _go),
         ],
       ),
-    );
+    ));
   }
 }
 

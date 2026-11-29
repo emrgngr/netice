@@ -581,7 +581,7 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> {
         : LayoutBuilder(
             builder: (context, c) => MediaQuery(
               data: MediaQuery.of(context).copyWith(size: Size(c.maxWidth, c.maxHeight)),
-              child: ExamScreen(key: ValueKey(selected.id), examId: selected.id),
+              child: ExamScreen(key: ValueKey(selected.id), examId: selected.id, embedded: true),
             ),
           );
 

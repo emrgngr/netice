@@ -8,6 +8,7 @@ import 'core/pro.dart';
 import 'core/store.dart';
 import 'core/updates.dart';
 import 'l10n/l10n.dart';
+import 'ui/back_nav.dart';
 import 'ui/home_screen.dart';
 import 'ui/splash_screen.dart';
 import 'ui/theme.dart';
@@ -51,8 +52,14 @@ class NeticeApp extends StatelessWidget {
       store: store,
       child: ListenableBuilder(
         listenable: store,
-        builder: (context, _) => MaterialApp(
+        builder: (context, _) {
+          // Geri tuşu (Android geri, masaüstünde Esc / Alt+Sol / fare geri düğmesi).
+          final back = BackNav.of(L10n.code);
+          return MaterialApp(
           key: ValueKey(L10n.code),
+          navigatorKey: back.navigatorKey,
+          navigatorObservers: [back.observer],
+          builder: (context, child) => back.wrap(child ?? const SizedBox()),
           title: 'Netice',
           debugShowCheckedModeBanner: false,
           theme: NTheme.light(),
@@ -67,7 +74,8 @@ class NeticeApp extends StatelessWidget {
           supportedLocales: [for (final l in AppLanguage.all) Locale(l.code)],
           localizationsDelegates: GlobalMaterialLocalizations.delegates,
           home: _home(),
-        ),
+          );
+        },
       ),
     );
   }
