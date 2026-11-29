@@ -184,6 +184,7 @@ class BankStore extends ChangeNotifier {
         for (final q in questions) ...q.choiceImages.whereType<String>(),
         for (final p in passages) ?p.imageId,
         for (final n in notes) ...n.imageIds,
+        for (final b in booklets) ?b.options.logoId,
       };
 
   /// Hiçbir soruya ya da nota bağlı olmayan görselleri siler.
