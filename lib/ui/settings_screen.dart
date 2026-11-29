@@ -362,6 +362,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                             ],
                           ],
                         ),
+                        const SizedBox(height: 6),
+                        // Kırmızı X (okunamayan kâğıt / tespit edilemeyen öğrenci) sesi.
+                        TextButton.icon(
+                          key: const Key('uyari_sesi'),
+                          onPressed: ScanFeedback.playError,
+                          icon: const Icon(Icons.cancel_outlined, size: 18, color: NColors.coral),
+                          label: Text(tr('Okunamayan kâğıt uyarı sesini dinle')),
+                        ),
                       ],
                     ),
                   ),

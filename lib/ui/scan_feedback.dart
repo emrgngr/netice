@@ -26,6 +26,7 @@ class ScanFeedback {
 
   /// Okutma ekranı açılırken çağrılır: ilk okumada gecikme olmasın.
   static Future<void> warmUp([String melody = 'kristal']) async {
+    _warmUpError();
     if (_loaded == melody) return;
     try {
       final p = _player ??= AudioPlayer();
@@ -64,9 +65,39 @@ class ScanFeedback {
   /// Ayarlarda titreşim açılınca örnek titreşim.
   static void vibrateSample() => HapticFeedback.lightImpact();
 
-  /// Kâğıt okunamadı: belirgin bir titreşim.
-  static void failed(AppStore store) {
+  /// Uyarı sesi için ayrı çalar: okuma melodisi hazır bekletilirken karışmasın.
+  static AudioPlayer? _errorPlayer;
+
+  static Future<void> _warmUpError() async {
+    if (_errorPlayer != null) return;
+    try {
+      final p = AudioPlayer();
+      await p.setReleaseMode(ReleaseMode.stop);
+      await p.setPlayerMode(PlayerMode.lowLatency);
+      await p.setSource(AssetSource('sounds/okuma_hata.mp3'));
+      await p.setVolume(0.7);
+      _errorPlayer = p;
+    } catch (_) {}
+  }
+
+  /// Uyarı sesini çalar: alçalan iki nota (okuma melodisinden belirgin farklı).
+  static Future<void> playError() async {
+    try {
+      await _warmUpError();
+      final p = _errorPlayer;
+      if (p == null) return;
+      await p.stop();
+      await p.resume();
+    } catch (_) {
+      SystemSound.play(SystemSoundType.alert);
+    }
+  }
+
+  /// Kâğıt okunamadı ya da öğrenci tespit edilemedi (kırmızı X):
+  /// belirgin titreşim + uyarı sesi (ayarlara göre).
+  static Future<void> failed(AppStore store) async {
     if (store.scanVibrate) HapticFeedback.heavyImpact();
+    if (store.scanSound) await playError();
   }
 }
 
