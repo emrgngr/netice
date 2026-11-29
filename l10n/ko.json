@@ -3338,7 +3338,6 @@
 "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "인식되지 않은 학생을 반 명단에서 고를 수 있으며, 일치하지 않는 답안지는 빨간 X와 경고음으로 표시됩니다.",
 "Yan taranmış optik formlar da okunur.": "옆으로 스캔한 답안지도 읽습니다.",
 "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "컴퓨터에서 판독 결과와 분석 화면이 새 카드 디자인으로 바뀌었습니다.",
-"Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "학생 번호 외에 이름, 반, 신분증 번호도 표기할 수 있으며, 이름이 있는 답안지는 최대 100문항까지 인쇄할 수 있습니다.",
 "ABD": "미국",
 "Afganistan": "아프가니스탄",
 "Birleşik Arap Emirlikleri": "아랍에미리트",
@@ -3379,5 +3378,6 @@
 "{0} için {1} haneli ızgara hazırlandı. Gerekirse hane sayısını değiştirebilirsiniz.": "{0}에 맞춰 {1}자리 칸을 준비했습니다. 필요하면 자릿수를 바꿀 수 있습니다.",
 "{0} için {1} karakterlik, harf ve rakamlı ızgara hazırlandı. Gerekirse karakter sayısını değiştirebilirsiniz.": "{0}에 맞춰 문자와 숫자로 된 {1}자 칸을 준비했습니다. 필요하면 문자 수를 바꿀 수 있습니다.",
 "{0} karakter": "{0}자",
-"Ör. Öğrenci belge no": "예: 학생증 번호"
+"Ör. Öğrenci belge no": "예: 학생증 번호",
+"Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve kimlik numarası kodlatılabilir: T.C. kimlik no, yabancı kimlik no, harfli pasaport/belge no ya da 32 ülkenin kimlik biçimi; ad soyadlı formlar 100 soruya kadar basılabilir.": "학생 번호 외에 이름, 반, 신분증 번호를 표기할 수 있습니다: 튀르키예 신분증, 외국인 등록번호, 문자가 포함된 여권/서류 번호 또는 32개국 신분증 형식; 이름이 있는 답안지는 최대 100문항입니다."
 }

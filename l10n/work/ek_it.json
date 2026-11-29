@@ -2331,7 +2331,6 @@
  "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Scegli lo studente non letto dall'elenco della classe; i fogli non abbinati sono segnati con una X rossa e un suono di avviso.",
  "Yan taranmış optik formlar da okunur.": "Vengono letti anche i fogli scansionati di lato.",
  "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "Sul computer, risultati di lettura e pagine di analisi hanno il nuovo layout a schede.",
- "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Oltre al numero dello studente si possono codificare nome, classe/sezione e numero di documento; i fogli con nome arrivano a 100 domande.",
  "ABD": "Stati Uniti",
  "Afganistan": "Afghanistan",
  "Birleşik Arap Emirlikleri": "Emirati Arabi Uniti",
@@ -2372,5 +2371,6 @@
  "{0} için {1} haneli ızgara hazırlandı. Gerekirse hane sayısını değiştirebilirsiniz.": "Per {0} è pronta una griglia di {1} cifre. Se serve, puoi cambiare il numero di cifre.",
  "{0} için {1} karakterlik, harf ve rakamlı ızgara hazırlandı. Gerekirse karakter sayısını değiştirebilirsiniz.": "Per {0} è pronta una griglia di {1} caratteri con lettere e cifre. Se serve, puoi cambiare il numero di caratteri.",
  "{0} karakter": "{0} caratteri",
- "Ör. Öğrenci belge no": "Es. n. tessera studente"
+ "Ör. Öğrenci belge no": "Es. n. tessera studente",
+ "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve kimlik numarası kodlatılabilir: T.C. kimlik no, yabancı kimlik no, harfli pasaport/belge no ya da 32 ülkenin kimlik biçimi; ad soyadlı formlar 100 soruya kadar basılabilir.": "Oltre al numero dello studente si possono codificare nome, classe/sezione e un numero di identità: ID turco, ID straniero, passaporto/documento con lettere o il formato di 32 paesi; i fogli con nome arrivano a 100 domande."
 }

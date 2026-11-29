@@ -3409,7 +3409,6 @@
 "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Elija al alumno no leído de la lista de clase; las hojas sin coincidencia se marcan con una X roja y un sonido de aviso.",
 "Yan taranmış optik formlar da okunur.": "También se leen las hojas escaneadas de lado.",
 "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "En el ordenador, los resultados de lectura y las páginas de análisis tienen el nuevo diseño de tarjetas.",
-"Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Además del número de alumno, ahora se pueden codificar nombre, curso/grupo y documento de identidad; las hojas con nombre admiten hasta 100 preguntas.",
 "ABD": "EE. UU.",
 "Afganistan": "Afganistán",
 "Birleşik Arap Emirlikleri": "Emiratos Árabes Unidos",
@@ -3450,5 +3449,6 @@
 "{0} için {1} haneli ızgara hazırlandı. Gerekirse hane sayısını değiştirebilirsiniz.": "Se preparó una cuadrícula de {1} dígitos para {0}. Puede cambiar el número de dígitos si lo necesita.",
 "{0} için {1} karakterlik, harf ve rakamlı ızgara hazırlandı. Gerekirse karakter sayısını değiştirebilirsiniz.": "Se preparó una cuadrícula de {1} caracteres con letras y números para {0}. Puede cambiar el número de caracteres si lo necesita.",
 "{0} karakter": "{0} caracteres",
-"Ör. Öğrenci belge no": "P. ej. n.º de documento del alumno"
+"Ör. Öğrenci belge no": "P. ej. n.º de documento del alumno",
+"Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve kimlik numarası kodlatılabilir: T.C. kimlik no, yabancı kimlik no, harfli pasaport/belge no ya da 32 ülkenin kimlik biçimi; ad soyadlı formlar 100 soruya kadar basılabilir.": "Además del número de alumno se pueden codificar nombre, curso/grupo y un número de identidad: DNI turco, documento de extranjero, pasaporte/documento con letras o el formato de 32 países; las hojas con nombre admiten hasta 100 preguntas."
 }

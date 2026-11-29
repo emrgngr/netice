@@ -2331,7 +2331,6 @@
  "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "可从班级名单中选择未识别的学生；无法匹配的答题卡会以红色 X 和提示音标出。",
  "Yan taranmış optik formlar da okunur.": "侧向扫描的答题卡也能识别。",
  "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "电脑版的识别结果和分析页面采用新的卡片布局。",
- "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "除学号外，答题卡现在还可填涂姓名、班级和身份证号；带姓名的答题卡最多 100 题。",
  "ABD": "美国",
  "Afganistan": "阿富汗",
  "Birleşik Arap Emirlikleri": "阿联酋",
@@ -2372,5 +2371,6 @@
  "{0} için {1} haneli ızgara hazırlandı. Gerekirse hane sayısını değiştirebilirsiniz.": "已为{0}准备 {1} 位的格子。如有需要可更改位数。",
  "{0} için {1} karakterlik, harf ve rakamlı ızgara hazırlandı. Gerekirse karakter sayısını değiştirebilirsiniz.": "已为{0}准备 {1} 个字符的字母数字格子。如有需要可更改字符数。",
  "{0} karakter": "{0} 个字符",
- "Ör. Öğrenci belge no": "例：学生证号"
+ "Ör. Öğrenci belge no": "例：学生证号",
+ "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve kimlik numarası kodlatılabilir: T.C. kimlik no, yabancı kimlik no, harfli pasaport/belge no ya da 32 ülkenin kimlik biçimi; ad soyadlı formlar 100 soruya kadar basılabilir.": "除学号外，答题卡还可填涂姓名、班级和证件号：土耳其身份证号、外国人证件号、含字母的护照/证件号或 32 个国家的证件格式；带姓名的答题卡最多 100 题。"
 }

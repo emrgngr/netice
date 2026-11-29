@@ -49,7 +49,7 @@ List<ReleaseNote> releaseNotes() => [
         ReleaseItem(tr('Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.')),
         ReleaseItem(tr('Yan taranmış optik formlar da okunur.')),
         ReleaseItem(tr('Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.')),
-        ReleaseItem(tr('Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.')),
+        ReleaseItem(tr('Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve kimlik numarası kodlatılabilir: T.C. kimlik no, yabancı kimlik no, harfli pasaport/belge no ya da 32 ülkenin kimlik biçimi; ad soyadlı formlar 100 soruya kadar basılabilir.')),
       ]),
       ReleaseNote('1.0.1', [
         ReleaseItem(tr('Pro artık bir telefonda ve bir bilgisayarda kullanılabilir; cihaz değiştirince Pro\'yu yeni cihaza taşıyabilirsiniz.')),

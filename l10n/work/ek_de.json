@@ -2331,7 +2331,6 @@
  "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Wählen Sie nicht erkannte Schüler aus der Klassenliste; nicht zugeordnete Bögen werden mit rotem X und Warnton markiert.",
  "Yan taranmış optik formlar da okunur.": "Auch seitlich gescannte Antwortbögen werden gelesen.",
  "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "Am Computer haben Scan-Ergebnisse und Analyseseiten das neue Kartenlayout.",
- "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Neben der Schülernummer können jetzt Name, Klasse/Gruppe und Ausweisnummer codiert werden; Bögen mit Namen fassen bis zu 100 Fragen.",
  "ABD": "USA",
  "Afganistan": "Afghanistan",
  "Birleşik Arap Emirlikleri": "Vereinigte Arabische Emirate",
@@ -2372,5 +2371,6 @@
  "{0} için {1} haneli ızgara hazırlandı. Gerekirse hane sayısını değiştirebilirsiniz.": "Für {0} ist ein {1}-stelliges Raster vorbereitet. Die Stellenzahl lässt sich bei Bedarf ändern.",
  "{0} için {1} karakterlik, harf ve rakamlı ızgara hazırlandı. Gerekirse karakter sayısını değiştirebilirsiniz.": "Für {0} ist ein Raster mit {1} Zeichen (Buchstaben und Ziffern) vorbereitet. Die Zeichenzahl lässt sich bei Bedarf ändern.",
  "{0} karakter": "{0} Zeichen",
- "Ör. Öğrenci belge no": "z. B. Schülerausweis-Nr."
+ "Ör. Öğrenci belge no": "z. B. Schülerausweis-Nr.",
+ "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve kimlik numarası kodlatılabilir: T.C. kimlik no, yabancı kimlik no, harfli pasaport/belge no ya da 32 ülkenin kimlik biçimi; ad soyadlı formlar 100 soruya kadar basılabilir.": "Neben der Schülernummer können Name, Klasse/Gruppe und eine Ausweisnummer codiert werden: türkische ID, ausländische ID, Pass-/Dokumentnummer mit Buchstaben oder das ID-Format von 32 Ländern; Bögen mit Namen fassen bis zu 100 Fragen."
 }
