@@ -1,3 +1,4 @@
+import 'dart:math' as math;
 import 'dart:typed_data';
 
 import 'package:image/image.dart' as img;
@@ -23,8 +24,17 @@ class ReadSpec {
 
   /// Çocuk kitapçığının köşesindeki cevap kutusu.
   final bool kids;
+
+  /// Formda kodlanan kimlik bilgileri (ad soyad, sınıf/şube, kimlik no).
+  final IdFields ids;
   const ReadSpec(
-      {required this.questions, required this.choices, this.booklets = 1, this.digits = 6, this.template, this.kids = false});
+      {required this.questions,
+      required this.choices,
+      this.booklets = 1,
+      this.digits = 6,
+      this.template,
+      this.kids = false,
+      this.ids = IdFields.none});
 
   KidLayout get kidLayout =>
       KidLayout(questionCount: questions.clamp(1, KidLayout.maxQuestions), choiceCount: choices.clamp(2, 5));
@@ -70,21 +80,40 @@ OmrResult _readOnce(GrayImage g, ReadSpec s) {
   if (s.kids) return KidReader(s.kidLayout).read(g);
   final t = s.template;
   if (t == null) {
-    final a4 = _a4(s);
-    if (!s.allowsMini) return OmrReader(a4).read(g);
-    return OmrReader.readAny(g, [a4, _mini(s)]);
+    final layouts = _netice(s);
+    if (layouts.length == 1) return OmrReader(layouts.first).read(g);
+    return OmrReader.readAny(g, layouts);
   }
   return TemplateReader(t, questionCount: s.questions, choiceCount: s.choices).read(g);
 }
 
-FormLayout _a4(ReadSpec s) =>
-    FormLayout(questionCount: s.questions, choiceCount: s.choices, booklets: s.booklets, digits: s.digits);
+FormLayout _a4(ReadSpec s, {bool ids = false}) => FormLayout(
+    questionCount: s.questions,
+    choiceCount: s.choices,
+    booklets: s.booklets,
+    digits: s.digits,
+    ids: ids ? s.ids : IdFields.none);
+
+/// Kimlik alanları kâğıda sığıyor mu (sığmıyorsa form klasik basılır)?
+bool _idsFit(ReadSpec s) =>
+    FormLayout.fittingIds(s.ids, questions: s.questions, digits: s.digits, booklets: s.booklets).any;
+
+/// Bu sınavın kâğıdı olabilecek Netice form yerleşimleri. Kimlik bilgili
+/// sınavda klasik form da denenir (alanlar sonradan seçildiyse eski basılmış
+/// formlar okunmaya devam eder); okuyucu daire çemberlerinden hangisi
+/// olduğunu anlar.
+List<FormLayout> _netice(ReadSpec s) => [
+      if (_idsFit(s)) _a4(s, ids: true),
+      _a4(s),
+      if (s.allowsMini) _mini(s),
+    ];
 FormLayout _mini(ReadSpec s) => MiniFormLayout(questionCount: s.questions, choiceCount: s.choices, digits: s.digits);
 
 /// Netice formunda köşelerin forma uyumu; diğer formlarda ölçülmez.
 double? _fit(GrayImage g, OmrResult r, ReadSpec s) {
   if (s.kids || s.template != null) return null;
-  return OmrReader(r.mini ? _mini(s) : _a4(s)).fit(g, r.markers);
+  if (r.mini) return OmrReader(_mini(s)).fit(g, r.markers);
+  return [for (final l in _netice(s).where((l) => !l.mini)) OmrReader(l).fit(g, r.markers)].reduce(math.max);
 }
 
 /// Hiçbir şey okunmamışsa (numara yok, tüm sorular boş) okuma şüphelidir.
@@ -132,6 +161,9 @@ OmrResult _withMarkers(OmrResult r, List<Pt> markers) => OmrResult(
       name: r.name,
       otherNumbers: r.otherNumbers,
       fields: r.fields,
+      nationalId: r.nationalId,
+      group: r.group,
+      idForm: r.idForm,
     );
 
 /// Okunan kâğıdın düzleştirilmiş JPEG görüntüsü.

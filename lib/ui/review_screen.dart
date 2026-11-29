@@ -299,6 +299,7 @@ String? autoMatchNote(Sheet s) {
   return switch (s.autoMatch) {
     'number' => tr('Sınıf listesinden bulundu · {0}', [why]),
     'name' => tr('Okunan addan bulundu · {0}', [why]),
+    'id' => tr('Kimlik numarasından bulundu · {0}', [why]),
     'list' => tr('Sınıf listesinden bulundu · kâğıdı gelmeyen tek öğrenci · {0}', [why]),
     _ => null,
   };

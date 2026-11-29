@@ -28,6 +28,7 @@ import 'sections_screen.dart';
 import 'camera_scan_screen.dart';
 import 'exam_settings_screen.dart';
 import 'grade_export_screen.dart';
+import 'id_fields_picker.dart';
 import 'open_scores_screen.dart';
 import 'report_preview_screen.dart';
 import 'student_detail_screen.dart';
@@ -113,6 +114,22 @@ class ExamScreen extends StatelessWidget {
                     title: Text(tr('Optik form yazdır'), style: TextStyle(fontWeight: FontWeight.w800)),
                     subtitle: Text(tr('A4, %100 ölçekle yazdırın. Önce önizleme açılır.')),
                   ),
+                  if (!exam.kidForm)
+                    Builder(builder: (_) {
+                      final cur = store.examById(exam.id) ?? exam;
+                      return Card(
+                        margin: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                        child: ListTile(
+                          leading: const Icon(Icons.fact_check_outlined),
+                          title: Text(tr('Formda kodlanacak bilgiler'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                          subtitle: Text(idFieldsSummary(formIdsOf(cur), store.reportSchool)),
+                          trailing: Text(tr('Değiştir'), style: TextStyle(color: Theme.of(ctx).colorScheme.primary, fontWeight: FontWeight.w700)),
+                          onTap: () async {
+                            if (await editExamIdFields(ctx, cur)) setSheet(() {});
+                          },
+                        ),
+                      );
+                    }),
                   Builder(builder: (_) {
                     final cls = studentsIn(chosen);
                     return ListTile(
@@ -250,14 +267,16 @@ class ExamScreen extends StatelessWidget {
         ),
       );
       if (choice == null || !context.mounted) return;
-      final name = _safe(exam.name);
+      // Kodlanacak bilgiler pencerede değişmiş olabilir.
+      final cur = store.examById(examId) ?? exam;
+      final name = _safe(cur.name);
       switch (choice) {
         case 'named':
           final classes = [for (final c in allClasses) if (chosen.contains(c) && store.studentsOf(c).isNotEmpty) c];
           if (classes.isEmpty) return toast(context, tr('Seçilen sınıflarda kayıtlı öğrenci yok'));
-          final created = classes.where((c) => c != exam.className && !store.exams.any((e) => e.isCommon && e.commonId == exam.commonId && e.className == c)).length;
+          final created = classes.where((c) => c != cur.className && !store.exams.any((e) => e.isCommon && e.commonId == cur.commonId && e.className == c)).length;
           // Her şubenin formu o şubenin sınavıyla basılır; yoksa ortak sınav olarak açılır.
-          final groups = [for (final c in classes) (examForClass(store, exam, c), store.studentsOf(c))];
+          final groups = [for (final c in classes) (examForClass(store, cur, c), store.studentsOf(c))];
           if (created > 0) toast(context, tr('{0} sınıf için aynı sınav açıldı. Sonuçlar ortak raporda birleşir.', [created]));
           await ReportPreviewScreen.open(
             context,
@@ -270,28 +289,28 @@ class ExamScreen extends StatelessWidget {
             context,
             title: tr('Boş optik form ({0} adet)', [copies]),
             fileName: '${name}_bos_form_$copies.pdf',
-            build: () => buildFormsPdf(exam, const [], blankCopies: copies, school: store.reportSchool, bigCards: bigCards),
+            build: () => buildFormsPdf(cur, const [], blankCopies: copies, school: store.reportSchool, bigCards: bigCards),
           );
         case 'mini':
           await ReportPreviewScreen.open(
             context,
             title: tr('Kısa quiz formu'),
             fileName: '${name}_kisa_quiz_formu.pdf',
-            build: () => buildMiniFormsPdf(exam, cls, blankCopies: copies < 4 ? 4 : copies, school: store.reportSchool),
+            build: () => buildMiniFormsPdf(cur, cls, blankCopies: copies < 4 ? 4 : copies, school: store.reportSchool),
           );
         case 'key':
           await ReportPreviewScreen.open(
             context,
             title: tr('Cevap anahtarı'),
             fileName: '${name}_cevap_anahtari.pdf',
-            build: () => buildAnswerKeyPdf(exam, school: store.reportSchool),
+            build: () => buildAnswerKeyPdf(cur, school: store.reportSchool),
           );
         case 'keyBlank':
           await ReportPreviewScreen.open(
             context,
             title: tr('Boş cevap anahtarı formu'),
             fileName: '${name}_bos_anahtar.pdf',
-            build: () => buildAnswerKeyPdf(exam, filled: false, school: store.reportSchool),
+            build: () => buildAnswerKeyPdf(cur, filled: false, school: store.reportSchool),
           );
       }
     }

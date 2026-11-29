@@ -1,5 +1,7 @@
 import 'dart:math' as math;
 
+import '../core/id_fields.dart';
+
 /// Formdaki bir noktanın milimetre cinsinden konumu (A4: 210 × 297 mm).
 class Pt {
   final double x;
@@ -63,7 +65,14 @@ class FormLayout {
   /// Formda en fazla kaç kitapçık dairesi olabilir (A–H).
   static const maxBooklets = 8;
 
-  FormLayout({required this.questionCount, required this.choiceCount, this.booklets = 1, this.digits = 6}) {
+  /// Öğrenci numarasına ek olarak kodlanan bilgiler (ad soyad, sınıf/şube,
+  /// kimlik no). Biri bile seçiliyse form "kimlik bilgili" yerleşimle
+  /// basılır: bu alanlar üstte küçük daireli ızgaralar olarak yer alır,
+  /// cevaplar aşağı kayar. Hiçbiri yoksa yerleşim eskisiyle birebir aynıdır.
+  final IdFields ids;
+
+  FormLayout(
+      {required this.questionCount, required this.choiceCount, this.booklets = 1, this.digits = 6, this.ids = IdFields.none}) {
     if (digits != 6 && digits != 10) {
       throw ArgumentError('Öğrenci numarası 6 ya da 10 hane olmalı');
     }
@@ -77,7 +86,45 @@ class FormLayout {
     if (booklets < 1 || booklets > maxBooklets) {
       throw ArgumentError('Kitapçık sayısı 1–$maxBooklets arasında olmalı');
     }
+    if (extended && questionCount > capacity) {
+      throw ArgumentError('Bu kimlik alanlarıyla formda en fazla $capacity soru olabilir');
+    }
   }
+
+  /// Kimlik bilgili (genişletilmiş) yerleşim mi?
+  bool get extended => ids.any && !mini;
+
+  /// Bu kimlik alanlarıyla A4 formda en fazla kaç soru olur.
+  static int capacityFor(IdFields ids, {int digits = 10, int booklets = 1}) {
+    if (!ids.any) return 100;
+    return FormLayout(questionCount: 1, choiceCount: 5, digits: digits, booklets: booklets, ids: ids).capacity;
+  }
+
+  /// Forma basılacak kimlik alanları: seçilenler bu soru sayısına sığmıyorsa
+  /// (soru sayısı sonradan artırıldıysa) hiçbiri, form klasik basılır.
+  static IdFields fittingIds(IdFields ids, {required int questions, int digits = 10, int booklets = 1}) =>
+      ids.any && questions <= capacityFor(ids, digits: digits, booklets: booklets) ? ids : IdFields.none;
+
+  /// Bu yerleşimde en fazla kaç soru basılabilir.
+  int get capacity => math.min(100, perColumn * 4);
+
+  // ---- Kimlik bilgili yerleşimin ızgaraları ----
+
+  /// Küçük kimlik dairelerinin yarıçapı (mm).
+  static const idBubbleR = 1.5;
+  static const _idPitchX = 3.8, _namePitchX = 3.9, _idPitchY = 3.6;
+
+  /// Izgaralar bandının üstü (tek satır yazılı bilgi alanının altı).
+  static const idBandTop = 34.0;
+
+  /// Bir ızgara kutusunda ilk daire satırının kutunun üstüne uzaklığı
+  /// (üstte başlık ve öğrencinin karakterleri yazacağı kutucuklar).
+  static const _head = 13.0, _pad = 3.5;
+
+  late final IdGeometry _geo = IdGeometry._(this);
+
+  /// Kimlik bilgili yerleşimin kutuları; klasik formda null.
+  IdGeometry? get idGeometry => extended ? _geo : null;
 
   bool get hasBooklets => booklets > 1;
 
@@ -104,10 +151,22 @@ class FormLayout {
   double get infoRight => wideNumber ? 116.0 : 128.0;
 
   /// [digit] numaralı hanenin (0 = en soldaki) [value] değerinin dairesi.
-  Pt studentBubble(int digit, int value) => Pt(
-        _studentLeft + digit * _digitPitch,
-        studentOrigin.y + value * digitPitchY,
-      );
+  Pt studentBubble(int digit, int value) {
+    if (extended) {
+      final b = _geo.number;
+      return Pt(b.x0 + _pad + digit * _idPitchX, b.y0 + _head + value * _idPitchY);
+    }
+    return Pt(
+      _studentLeft + digit * _digitPitch,
+      studentOrigin.y + value * digitPitchY,
+    );
+  }
+
+  /// Numara dairelerinin yarıçapı.
+  double get numberR => extended ? idBubbleR : bubbleR;
+
+  /// Kitapçık dairelerinin yarıçapı.
+  double get bookletR => extended ? idBubbleR : bubbleR;
 
   // ---- Kitapçık türü (A, B, C…) ----
 
@@ -120,6 +179,10 @@ class FormLayout {
   /// İki kitapçıkta yerleşim eski formlarla aynıdır (basılmış A/B formları
   /// okunmaya devam eder). Daha fazlasında daireler sıkışık bir ızgaraya dizilir.
   Pt bookletBubble(int b) {
+    if (extended) {
+      final k = _geo.booklet!;
+      return Pt(k.x0 + k.w / 2, k.y0 + _head + b * _idPitchY);
+    }
     // 10 haneli formda numara kutusu genişlediği için daireler sola kayar.
     final shift = wideNumber ? -16.0 : 0.0;
     if (booklets <= 2) return Pt(113.5 + shift + b * 9.0, 88.6);
@@ -135,7 +198,17 @@ class FormLayout {
   static const answersTop = 110.0;
   static const answersLeft = 24.0;
 
-  int get columnCount => (questionCount / questionsPerColumn).ceil();
+  /// Son soru satırının en alt konumu (alt bilgi yazısının üstü).
+  static const _answersBottom = 258.8;
+
+  /// Bu yerleşimde cevap alanının ilk satırı.
+  double get answerTop => extended ? _geo.bottom + 16 : answersTop;
+
+  /// Bir sütundaki soru sayısı (klasik formda 25).
+  int get perColumn =>
+      extended ? math.min(questionsPerColumn, ((_answersBottom - answerTop) / rowPitch + 1e-9).floor() + 1) : questionsPerColumn;
+
+  int get columnCount => (questionCount / perColumn).ceil();
 
   /// Sütunlar arası mesafe, kullanılabilir genişliğe yayılır.
   double get columnPitch {
@@ -147,11 +220,11 @@ class FormLayout {
 
   /// Soru [index] (0'dan başlar), şık [choice] (0 = A) dairesinin merkezi.
   Pt answerBubble(int index, int choice) {
-    final col = index ~/ questionsPerColumn;
-    final row = index % questionsPerColumn;
+    final col = index ~/ perColumn;
+    final row = index % perColumn;
     return Pt(
       answersLeft + col * columnPitch + 10 + choice * choicePitch,
-      answersTop + row * rowPitch,
+      answerTop + row * rowPitch,
     );
   }
 
@@ -160,6 +233,93 @@ class FormLayout {
     final b = answerBubble(index, 0);
     return Pt(b.x - 10, b.y);
   }
+}
+
+/// Kimlik bilgili formda bir ızgara kutusu (mm).
+class IdBox {
+  final double x0, y0, w, h;
+  const IdBox(this.x0, this.y0, this.w, this.h);
+  double get x1 => x0 + w;
+  double get y1 => y0 + h;
+}
+
+/// Kimlik bilgili formun ızgara yerleşimi: ad soyad solda (seçildiyse),
+/// numara, sınıf/şube, kimlik no ve kitapçık sağda satır satır dizilir.
+class IdGeometry {
+  final FormLayout _l;
+  late final IdBox? name;
+  late final IdBox number;
+  late final IdBox? group;
+  late final IdBox? nationalId;
+  late final IdBox? booklet;
+
+  /// Izgaraların en alt kenarı.
+  late final double bottom;
+
+  IdGeometry._(this._l) {
+    final ids = _l.ids;
+    const top = FormLayout.idBandTop, gap = 2.0, right = 186.0;
+    const p = FormLayout._pad, h0 = FormLayout._head, py = FormLayout._idPitchY;
+    double digitsW(int n) => 2 * p + (n - 1) * FormLayout._idPitchX;
+    double rowsH(int n) => h0 + (n - 1) * py + p;
+    var left = 24.0;
+    if (ids.name) {
+      final w = 2 * p + (2 * IdFields.nameColumns - 1) * FormLayout._namePitchX + _nameGap;
+      name = IdBox(left, top, w, rowsH(ids.alphabet.length));
+      left += w + 2.5;
+    } else {
+      name = null;
+    }
+    // Sağdaki kutular raf raf dizilir.
+    var x = left, y = top, rowH = 0.0;
+    IdBox place(double w, double h) {
+      if (x > left && x + w > right) {
+        x = left;
+        y += rowH + gap;
+        rowH = 0;
+      }
+      final b = IdBox(x, y, w, h);
+      x += w + gap;
+      rowH = math.max(rowH, h);
+      return b;
+    }
+
+    number = place(digitsW(_l.digits), rowsH(10));
+    group = ids.group ? place(2 * p + FormLayout._idPitchX + _groupGap, rowsH(math.max(10, ids.groupLetters.length))) : null;
+    nationalId = ids.idDigits > 0 ? place(digitsW(ids.idDigits), rowsH(10)) : null;
+    booklet = _l.booklets > 1 ? place(9, rowsH(_l.booklets)) : null;
+    bottom = [
+      if (name != null) name!.y1,
+      for (final b in [number, group, nationalId, booklet])
+        if (b != null) b.y1,
+    ].reduce(math.max);
+  }
+
+  static const _nameGap = 2.6, _groupGap = 4.6;
+
+  /// Ad (part 0) ya da soyad (part 1) ızgarasında [col]. sütunun [row]. harfi.
+  Pt nameBubble(int part, int col, int row) {
+    final b = name!;
+    final c = part * IdFields.nameColumns + col;
+    return Pt(b.x0 + FormLayout._pad + c * FormLayout._namePitchX + (part == 1 ? _nameGap : 0),
+        b.y0 + FormLayout._head + row * FormLayout._idPitchY);
+  }
+
+  /// Sınıf/şube: sütun 0–1 sınıfın iki hanesi (0–9), sütun 2 şube harfi.
+  Pt groupBubble(int col, int row) {
+    final b = group!;
+    final dx = switch (col) { 0 => 0.0, 1 => FormLayout._idPitchX, _ => FormLayout._idPitchX + _groupGap };
+    return Pt(b.x0 + FormLayout._pad + dx, b.y0 + FormLayout._head + row * FormLayout._idPitchY);
+  }
+
+  /// Kimlik numarasının [digit]. hanesinin [value] dairesi.
+  Pt idBubble(int digit, int value) {
+    final b = nationalId!;
+    return Pt(b.x0 + FormLayout._pad + digit * FormLayout._idPitchX, b.y0 + FormLayout._head + value * FormLayout._idPitchY);
+  }
+
+  /// Bir ızgara kutusunda yazma kutucuklarının üst ve alt kenarı (kutunun üstünden).
+  static const writeTop = 5.0, writeBottom = 10.2;
 }
 
 /// Çeyrek A4 (A6) kısa quiz formu. Bir A4 kâğıda dört tane basılır, kesilip
@@ -202,6 +362,7 @@ class MiniFormLayout extends FormLayout {
   /// Cevap alanı: iki sütun.
   int get rowsPerColumn => wideNumber ? 7 : 10;
   double get answerRowPitch => wideNumber ? 11.6 : 11.8;
+  @override
   double get answerTop => studentBubble(digits - 1, 0).y + 22;
   static const answerPitchX = 14.0;
   static const _columnLeft = [45.0, 123.0];
