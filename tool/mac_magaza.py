@@ -164,7 +164,8 @@ def main(build_no):
     mac = versions(aid, 'MAC_OS')
     if not mac:
         sys.exit('App Store kaydında macOS sürümü yok.')
-    mac = mac[0]
+    editable = ('PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED', 'INVALID_BINARY')
+    mac = next((v for v in mac if v['attributes'].get('appStoreState') in editable), mac[0])
     vid = mac['id']
     state = mac['attributes'].get('appStoreState')
     summary(f'- macOS sürümü {mac["attributes"]["versionString"]} ({state})')

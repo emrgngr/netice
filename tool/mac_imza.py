@@ -75,7 +75,9 @@ def kontrol():
     for v in vers['data']:
         a = v['attributes']
         summary(f'  - {a["platform"]} {a["versionString"]}: {a.get("appStoreState") or a.get("appVersionState")}')
-    if not any(v['attributes']['platform'] == 'MAC_OS' for v in vers['data']):
+    mac = [v for v in vers['data'] if v['attributes']['platform'] == 'MAC_OS']
+    # Mac'te sürüm yoksa ya da hepsi yayında/kapalıysa yeni sürüm açılır (güncelleme).
+    if not mac or all((v['attributes'].get('appStoreState') in ('READY_FOR_SALE', 'REPLACED_WITH_NEW_VERSION', 'REMOVED_FROM_SALE')) for v in mac):
         want = os.environ.get('MAC_VERSION', '').strip()
         if want:
             r = call('POST', '/appStoreVersions', {'data': {'type': 'appStoreVersions',
