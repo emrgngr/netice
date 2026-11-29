@@ -3409,7 +3409,6 @@
 "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "読み取れなかった生徒をクラス名簿から選べます。照合できない用紙は赤い X と警告音で示されます。",
 "Yan taranmış optik formlar da okunur.": "横向きにスキャンしたマークシートも読み取れます。",
 "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "パソコンでは読み取り結果と分析ページが新しいカード表示になりました。",
-"Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "生徒番号に加えて氏名、クラス、身分証番号をマークできるようになり、氏名付き用紙は最大 100 問まで印刷できます。",
 "ABD": "アメリカ",
 "Afganistan": "アフガニスタン",
 "Birleşik Arap Emirlikleri": "アラブ首長国連邦",
@@ -3450,5 +3449,6 @@
 "{0} için {1} haneli ızgara hazırlandı. Gerekirse hane sayısını değiştirebilirsiniz.": "{0}用に {1} 桁の欄を用意しました。必要なら桁数を変更できます。",
 "{0} için {1} karakterlik, harf ve rakamlı ızgara hazırlandı. Gerekirse karakter sayısını değiştirebilirsiniz.": "{0}用に英数字 {1} 文字の欄を用意しました。必要なら文字数を変更できます。",
 "{0} karakter": "{0} 文字",
-"Ör. Öğrenci belge no": "例：生徒証番号"
+"Ör. Öğrenci belge no": "例：生徒証番号",
+"Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve kimlik numarası kodlatılabilir: T.C. kimlik no, yabancı kimlik no, harfli pasaport/belge no ya da 32 ülkenin kimlik biçimi; ad soyadlı formlar 100 soruya kadar basılabilir.": "生徒番号に加えて氏名、クラス、ID 番号をマークできます。トルコの ID、外国人 ID、英字入りのパスポート/書類番号、または 32 か国の ID 形式に対応。氏名付き用紙は最大 100 問です。"
 }

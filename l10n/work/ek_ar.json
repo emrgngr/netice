@@ -2331,7 +2331,6 @@
  "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "اختر الطالب غير المقروء من قائمة الصف؛ وتُعلَّم الأوراق غير المطابقة بعلامة X حمراء وصوت تنبيه.",
  "Yan taranmış optik formlar da okunur.": "تُقرأ أيضًا أوراق الإجابة الممسوحة بشكل جانبي.",
  "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "على الحاسوب، صفحات نتائج القراءة والتحليل بتصميم البطاقات الجديد.",
- "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "إلى جانب رقم الطالب يمكن الآن ترميز الاسم والصف/الشعبة ورقم الهوية؛ والأوراق التي تحمل الاسم تتسع حتى 100 سؤال.",
  "ABD": "الولايات المتحدة",
  "Afganistan": "أفغانستان",
  "Birleşik Arap Emirlikleri": "الإمارات العربية المتحدة",
@@ -2372,5 +2371,6 @@
  "{0} için {1} haneli ızgara hazırlandı. Gerekirse hane sayısını değiştirebilirsiniz.": "جُهِّزت شبكة من {1} خانة لـ {0}. يمكنك تغيير عدد الخانات عند الحاجة.",
  "{0} için {1} karakterlik, harf ve rakamlı ızgara hazırlandı. Gerekirse karakter sayısını değiştirebilirsiniz.": "جُهِّزت شبكة من {1} حرفًا ورقمًا لـ {0}. يمكنك تغيير عدد الأحرف عند الحاجة.",
  "{0} karakter": "{0} حرفًا",
- "Ör. Öğrenci belge no": "مثال: رقم وثيقة الطالب"
+ "Ör. Öğrenci belge no": "مثال: رقم وثيقة الطالب",
+ "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve kimlik numarası kodlatılabilir: T.C. kimlik no, yabancı kimlik no, harfli pasaport/belge no ya da 32 ülkenin kimlik biçimi; ad soyadlı formlar 100 soruya kadar basılabilir.": "إلى جانب رقم الطالب يمكن ترميز الاسم والصف/الشعبة ورقم الهوية: الهوية التركية أو هوية الأجانب أو رقم جواز/وثيقة يحتوي على أحرف أو صيغة الهوية لـ 32 دولة؛ والأوراق التي تحمل الاسم تتسع حتى 100 سؤال."
 }
