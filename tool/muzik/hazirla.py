@@ -177,6 +177,11 @@ def main():
     kullanilan = set()
     for e in ESERLER:
         print('•', e['ad'], '-', e['besteci'])
+        if e.get('kesif'):
+            # Keşif: yalnız uygun (PD/CC0, süresi uygun) adayları listeler, seçmez.
+            for a in sec(e):
+                print(f"    keşif: {a[2]} | {a[5]} | {int(a[6])} sn | {temiz(a[4].get('Artist', {}).get('value', ''))[:60]}")
+            continue
         tani = []
         secilenler = [a for a in sec(e, tani) if a[2] not in kullanilan][:e.get('adet', 1)]
         kullanilan.update(a[2] for a in secilenler)

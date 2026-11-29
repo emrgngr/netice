@@ -350,172 +350,47 @@
   "ideal": 200
  },
  {
-  "id": "tanburi_cemil",
-  "ad": "",
-  "besteci": "Tanburi Cemil Bey",
+  "id": "kesif_turk",
+  "ad": "(keşif)",
+  "besteci": "Türk müziği",
   "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 3,
+  "kesif": true,
   "sorgular": [
-   "Tanburi Cemil Bey",
-   "Tamburi Cemil Bey",
-   "Cemil Bey taksim"
-  ],
-  "zorunlu": [
-   "cemil"
-  ],
-  "min": 100,
-  "max": 600,
-  "ideal": 200
- },
- {
-  "id": "dede_efendi",
-  "ad": "",
-  "besteci": "Hammâmîzâde İsmâil Dede Efendi",
-  "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 2,
-  "sorgular": [
-   "Dede Efendi",
-   "Ismail Dede Efendi",
-   "Dede Efendi saz semaisi"
-  ],
-  "zorunlu": [
-   "dede"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 240
- },
- {
-  "id": "itri",
-  "ad": "",
-  "besteci": "Buhurizade Mustafa Itri",
-  "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 2,
-  "sorgular": [
-   "Itri",
-   "Buhurizade Itri",
-   "Itri neva kar"
-  ],
-  "zorunlu": [
-   "itri|itrî"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 240
- },
- {
-  "id": "haci_arif",
-  "ad": "",
-  "besteci": "Hacı Arif Bey",
-  "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 2,
-  "sorgular": [
-   "Haci Arif Bey",
-   "Hacı Arif Bey"
-  ],
-  "zorunlu": [
-   "arif"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 200
- },
- {
-  "id": "tatyos",
-  "ad": "",
-  "besteci": "Kemani Tatyos Efendi",
-  "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 2,
-  "sorgular": [
-   "Tatyos Efendi",
-   "Kemani Tatyos"
-  ],
-  "zorunlu": [
-   "tatyos"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 220
- },
- {
-  "id": "sevki_bey",
-  "ad": "",
-  "besteci": "Şevki Bey",
-  "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 1,
-  "sorgular": [
-   "Sevki Bey",
-   "Şevki Bey"
-  ],
-  "zorunlu": [
-   "evki"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 200
- },
- {
-  "id": "zekai_dede",
-  "ad": "",
-  "besteci": "Zekâi Dede",
-  "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 1,
-  "sorgular": [
-   "Zekai Dede",
-   "Zekâi Dede"
-  ],
-  "zorunlu": [
-   "zeka"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 220
- },
- {
-  "id": "kantemir",
-  "ad": "",
-  "besteci": "Dimitrie Kantemir",
-  "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 2,
-  "sorgular": [
-   "Cantemir pesrev",
-   "Kantemiroglu",
-   "Dimitrie Cantemir music"
-  ],
-  "zorunlu": [
-   "cantemir|kantemir"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 240
- },
- {
-  "id": "turk_pesrev",
-  "ad": "",
-  "besteci": "Klasik Türk müziği",
-  "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 3,
-  "sorgular": [
-   "Ottoman classical music pesrev",
+   "Ottoman music",
+   "Ottoman",
+   "Turkish music",
+   "Turkish classical music",
+   "Türk musikisi",
+   "Türk sanat müziği",
+   "Osmanlı",
+   "mehter",
+   "Ceddin deden",
+   "Turkish march",
+   "Ottoman military band",
+   "makam",
+   "taksim",
+   "ney",
+   "kanun",
+   "tanbur",
+   "kemençe",
    "peşrev",
    "saz semaisi",
-   "Turkish classical music taksim",
-   "Ottoman music 78 rpm"
+   "şarkı",
+   "Hicaz",
+   "Rast",
+   "Uşşak",
+   "Segah",
+   "Nihavend",
+   "İstiklal Marşı",
+   "Izmir marsi",
+   "Turkish folk",
+   "türkü",
+   "Istanbul 1910 recording",
+   "Columbia Turkish",
+   "Odeon Turkish",
+   "gramophone Turkish"
   ],
-  "zorunlu": [
-   "pe|sema|taksim|ottoman|turk"
-  ],
-  "min": 100,
-  "max": 600,
-  "ideal": 220
+  "min": 90,
+  "max": 900
  }
 ]
