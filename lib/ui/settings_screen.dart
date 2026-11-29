@@ -14,6 +14,7 @@ import 'onboarding_screen.dart';
 import 'download_links.dart';
 import 'rate_share.dart';
 import 'help_screen.dart';
+import 'music_screen.dart';
 import 'scan_feedback.dart';
 import 'logo.dart';
 import 'service_cards.dart';
@@ -307,6 +308,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ),
           ),
           SectionTitle(tr('Ses')),
+          const MusicEntryCard(),
+          const SizedBox(height: 10),
           Card(
             clipBehavior: Clip.antiAlias,
             child: SwitchListTile(
