@@ -18,11 +18,14 @@ void main() {
   final store = AppStore();
   L10n.use(null);
   runApp(NeticeApp(store: store));
-  store.load().then((_) {
-    BankStore.instance.load();
-    if (store.language != null) store.setLanguage(store.language);
-    CloudService.instance.attach(store);
+  store.load().then((_) async {
+    store.applySavedLanguage();
     ProService.instance.attach(store);
+    // Ağır işler açılış animasyonu bitince başlar; animasyon sırasında ana
+    // iş parçacığı boş kalsın, logo takılmadan oynasın.
+    await SplashScreen.finished.timeout(const Duration(seconds: 6), onTimeout: () {});
+    BankStore.instance.load();
+    CloudService.instance.attach(store);
     AdAdmin.instance.load();
     AdService.instance.refresh();
     UpdateService.instance.check();
