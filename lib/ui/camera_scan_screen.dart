@@ -84,7 +84,11 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) ScanFeedback.warmUp(StoreScope.of(context).scanMelody);
+      if (mounted) {
+        final s = StoreScope.of(context);
+        ScanFeedback.warmUp(s.scanMelody);
+        if (s.errorSound) ScanFeedback.warmUpError(s.errorMelody);
+      }
     });
     _start();
   }

@@ -3369,7 +3369,6 @@
 "Öğrenci tespit edilemedi": "No se pudo identificar al alumno",
 "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "No se pudo identificar al alumno · hoja movida a la lista de Revisión",
 "Öğrenci tespit edilemedi · {0}": "No se pudo identificar al alumno · {0}",
-"Okunamayan kâğıt uyarı sesini dinle": "Escuchar el aviso de hoja ilegible",
 "ADI": "NOMBRE",
 "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "{0} casillas para el nombre y {0} para el apellido; una letra por casilla y rellene el círculo. El formulario admite hasta {1} preguntas.",
 "Ad soyad (harf harf)": "Nombre y apellido (letra a letra)",
@@ -3397,9 +3396,21 @@
 "{0} hane sayısı": "Número de cifras: {0}",
 "Öğrenci no": "N.º de alumno",
 "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "{0} de dos cifras y letra del grupo (A–L). Las hojas en blanco se guardan en el examen del grupo correcto.",
+<<<<<<< HEAD
 "Geri tuşu artık her sayfada bir önceki sayfaya döner.": "El botón Atrás ahora vuelve a la página anterior en todas partes.",
 "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Elija al alumno no leído de la lista de clase; las hojas sin coincidencia se marcan con una X roja y un sonido de aviso.",
 "Yan taranmış optik formlar da okunur.": "También se leen las hojas escaneadas de lado.",
 "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "En el ordenador, los resultados de lectura y las páginas de análisis tienen el nuevo diseño de tarjetas.",
 "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Además del número de alumno, ahora se pueden codificar nombre, curso/grupo y documento de identidad; las hojas con nombre admiten hasta 100 preguntas."
+=======
+"Alçalan": "Descendente",
+"Çift bip": "Doble pitido",
+"Tok uyarı": "Zumbido grave",
+"Okunamayan kâğıt uyarı sesi": "Aviso de hoja ilegible",
+"Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "Suena un aviso corto cuando aparece una X roja (hoja ilegible o alumno sin identificar)",
+"Uyarı sesi seçin (dinlemek için dokunun)": "Elija un sonido de aviso (toque para escuchar)",
+"Form okunamadı": "No se pudo leer la hoja",
+"Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "Los círculos de respuesta son algo más pequeños y las preguntas van en 5 columnas. Desactivado caben hasta {0} preguntas.",
+"Sıkı yerleşim: {0} soruya kadar": "Diseño compacto: hasta {0} preguntas"
+>>>>>>> origin/ilk-surum
 }

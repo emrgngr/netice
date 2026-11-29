@@ -3369,7 +3369,6 @@
 "Öğrenci tespit edilemedi": "无法确定学生",
 "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "无法确定学生 · 答题卡已移至复核列表",
 "Öğrenci tespit edilemedi · {0}": "无法确定学生 · {0}",
-"Okunamayan kâğıt uyarı sesini dinle": "试听无法识别答题卡的提示音",
 "ADI": "名",
 "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "名 {0} 格、姓 {0} 格；每格写一个字母并涂满圆圈。答题卡最多可容纳 {1} 题。",
 "Ad soyad (harf harf)": "姓名（逐个字母）",
@@ -3397,9 +3396,21 @@
 "{0} hane sayısı": "{0} 位数",
 "Öğrenci no": "学号",
 "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "两位{0}和班级字母（A–L）。空白答题卡会存入对应班级的考试。",
+<<<<<<< HEAD
 "Geri tuşu artık her sayfada bir önceki sayfaya döner.": "返回键现在在所有页面都会回到上一页。",
 "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "可从班级名单中选择未识别的学生；无法匹配的答题卡会以红色 X 和提示音标出。",
 "Yan taranmış optik formlar da okunur.": "侧向扫描的答题卡也能识别。",
 "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "电脑版的识别结果和分析页面采用新的卡片布局。",
 "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "除学号外，答题卡现在还可填涂姓名、班级和身份证号；带姓名的答题卡最多 100 题。"
+=======
+"Alçalan": "下降音",
+"Çift bip": "双响",
+"Tok uyarı": "低沉提示",
+"Okunamayan kâğıt uyarı sesi": "无法识别答题卡提示音",
+"Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "出现红色 X（答题卡无法识别或无法确定学生）时播放短提示音",
+"Uyarı sesi seçin (dinlemek için dokunun)": "选择提示音（点按试听）",
+"Form okunamadı": "答题卡无法识别",
+"Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "答题圆圈略微缩小，题目排成 5 列。关闭时最多容纳 {0} 题。",
+"Sıkı yerleşim: {0} soruya kadar": "紧凑排版：最多 {0} 题"
+>>>>>>> origin/ilk-surum
 }

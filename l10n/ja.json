@@ -3369,7 +3369,6 @@
 "Öğrenci tespit edilemedi": "生徒を特定できません",
 "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "生徒を特定できません · 用紙を確認リストに移しました",
 "Öğrenci tespit edilemedi · {0}": "生徒を特定できません · {0}",
-"Okunamayan kâğıt uyarı sesini dinle": "読み取れない用紙の警告音を聞く",
 "ADI": "名",
 "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "名に {0} マス、姓に {0} マス。1マスに1文字書き、丸を塗りつぶします。最大 {1} 問まで印刷できます。",
 "Ad soyad (harf harf)": "氏名（1文字ずつ）",
@@ -3397,9 +3396,21 @@
 "{0} hane sayısı": "{0} の桁数",
 "Öğrenci no": "生徒番号",
 "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "2桁の{0}と組の文字（A–L）。白紙の用紙は正しい組の試験に保存されます。",
+<<<<<<< HEAD
 "Geri tuşu artık her sayfada bir önceki sayfaya döner.": "戻るボタンはどの画面でも前のページに戻るようになりました。",
 "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "読み取れなかった生徒をクラス名簿から選べます。照合できない用紙は赤い X と警告音で示されます。",
 "Yan taranmış optik formlar da okunur.": "横向きにスキャンしたマークシートも読み取れます。",
 "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "パソコンでは読み取り結果と分析ページが新しいカード表示になりました。",
 "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "生徒番号に加えて氏名、クラス、身分証番号をマークできるようになり、氏名付き用紙は最大 100 問まで印刷できます。"
+=======
+"Alçalan": "下降音",
+"Çift bip": "ダブルビープ",
+"Tok uyarı": "低いブザー",
+"Okunamayan kâğıt uyarı sesi": "読み取れない用紙の警告音",
+"Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "赤い X が出たとき（用紙を読み取れない・生徒を特定できない）短い警告音を鳴らします",
+"Uyarı sesi seçin (dinlemek için dokunun)": "警告音を選択（タップで試聴）",
+"Form okunamadı": "用紙を読み取れませんでした",
+"Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "解答の丸が少し小さくなり、問題は5列に並びます。オフのときは最大 {0} 問です。",
+"Sıkı yerleşim: {0} soruya kadar": "詰めたレイアウト：最大 {0} 問"
+>>>>>>> origin/ilk-surum
 }

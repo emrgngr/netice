@@ -677,31 +677,33 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
     final rows = math.min(per, layout.questionCount - firstQ);
     final a0 = layout.answerBubble(firstQ, 0);
     final aN = layout.answerBubble(firstQ, layout.choiceCount - 1);
-    final x0 = a0.x - 10, x1 = aN.x + 5;
+    final compact = layout.compact;
+    final arad = layout.bubbleR * mm;
+    final x0 = a0.x - (compact ? 8.6 : 10), x1 = aN.x + (compact ? 2.9 : 5);
     final y0 = layout.answerTop - 8.2;
-    final y1 = layout.answerTop + (rows - 1) * FormLayout.rowPitch + 5;
+    final y1 = layout.answerTop + (rows - 1) * layout.rowStep + (compact ? 4 : 5);
     // Beşli grupları ayırt etmek için her ikinci grup hafif renkli.
     for (var gr = 1; gr * 5 < rows; gr += 2) {
-      final top = layout.answerTop + (gr * 5) * FormLayout.rowPitch - FormLayout.rowPitch / 2;
-      final bottom = math.min(top + 5 * FormLayout.rowPitch, y1 - 0.4);
+      final top = layout.answerTop + (gr * 5) * layout.rowStep - layout.rowStep / 2;
+      final bottom = math.min(top + 5 * layout.rowStep, y1 - 0.4);
       box(x0 + 0.4, top, x1 - 0.4, bottom, stroke: null, fill: _tint, radius: 0.8);
     }
     box(x0, y0, x1, y1, radius: 2);
     for (var c = 0; c < layout.choiceCount; c++) {
       final b = layout.answerBubble(firstQ, c);
-      text(_letter(c), b.x, y0 + 3.1, 7.4, bold: true, center: true, color: _ink);
+      text(_letter(c), b.x, y0 + 3.1, compact ? 6.4 : 7.4, bold: true, center: true, color: _ink);
     }
     for (var row = 0; row < rows; row++) {
       final q = firstQ + row;
       final b0 = layout.answerBubble(q, 0);
-      text('${q + 1}', b0.x - 4.1, b0.y + 1.25, 8.6, bold: true, right: true);
+      text('${q + 1}', b0.x - (compact ? 3.0 : 4.1), b0.y + (compact ? 1.0 : 1.25), compact ? 7.2 : 8.6, bold: true, right: true);
       final question = key && booklet != null && booklet > 0 ? exam.questionsOf(booklet)[q] : exam.questions[q];
       for (var c = 0; c < layout.choiceCount; c++) {
         final b = layout.answerBubble(q, c);
-        _bubble(g, x(b.x), y(b.y), rad, _letter(c), fonts);
+        _bubble(g, x(b.x), y(b.y), arad, _letter(c), fonts, size: compact ? 5.2 : 6.6);
         if (key && keyFilled && !question.cancelled && question.correct.contains(c)) {
           g.setFillColor(const PdfColor.fromInt(0xFF151515));
-          g.drawEllipse(x(b.x), y(b.y), rad * 0.95, rad * 0.95);
+          g.drawEllipse(x(b.x), y(b.y), arad * 0.95, arad * 0.95);
           g.fillPath();
         }
       }

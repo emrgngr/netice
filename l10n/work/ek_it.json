@@ -2291,7 +2291,6 @@
  "Öğrenci tespit edilemedi": "Studente non identificato",
  "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "Studente non identificato · foglio spostato nella lista Revisione",
  "Öğrenci tespit edilemedi · {0}": "Studente non identificato · {0}",
- "Okunamayan kâğıt uyarı sesini dinle": "Ascolta l’avviso per foglio illeggibile",
  "ADI": "NOME",
  "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "{0} caselle per il nome e {0} per il cognome; una lettera per casella e annerire il cerchio. Il modulo contiene fino a {1} domande.",
  "Ad soyad (harf harf)": "Nome e cognome (lettera per lettera)",
@@ -2319,9 +2318,21 @@
  "{0} hane sayısı": "Numero di cifre: {0}",
  "Öğrenci no": "N. studente",
  "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "{0} a due cifre e lettera della sezione (A–L). I fogli in bianco vengono salvati nella prova della sezione giusta.",
+<<<<<<< HEAD
  "Geri tuşu artık her sayfada bir önceki sayfaya döner.": "Il tasto Indietro ora torna alla pagina precedente ovunque.",
  "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Scegli lo studente non letto dall'elenco della classe; i fogli non abbinati sono segnati con una X rossa e un suono di avviso.",
  "Yan taranmış optik formlar da okunur.": "Vengono letti anche i fogli scansionati di lato.",
  "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "Sul computer, risultati di lettura e pagine di analisi hanno il nuovo layout a schede.",
  "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Oltre al numero dello studente si possono codificare nome, classe/sezione e numero di documento; i fogli con nome arrivano a 100 domande."
+=======
+ "Alçalan": "Discendente",
+ "Çift bip": "Doppio bip",
+ "Tok uyarı": "Tono basso",
+ "Okunamayan kâğıt uyarı sesi": "Avviso foglio illeggibile",
+ "Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "Suona un breve avviso quando compare una X rossa (foglio illeggibile o studente non identificato)",
+ "Uyarı sesi seçin (dinlemek için dokunun)": "Scegli il suono di avviso (tocca per ascoltare)",
+ "Form okunamadı": "Foglio non leggibile",
+ "Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "I cerchi delle risposte diventano un po' più piccoli e le domande sono su 5 colonne. Disattivato ne entrano al massimo {0}.",
+ "Sıkı yerleşim: {0} soruya kadar": "Impaginazione compatta: fino a {0} domande"
+>>>>>>> origin/ilk-surum
 }

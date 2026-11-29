@@ -26,6 +26,9 @@ void main() {
         File('build/id_form/${e.key}.pdf').writeAsBytesSync(await buildFormsPdf(e.value, const [], school: school));
       }
       File('build/id_form/4_tum_bilgiler_isimli.pdf').writeAsBytesSync(await buildFormsPdf(cases['3_tum_bilgiler']!, [st], school: school));
+      const compact = IdFields(name: true, group: true, idDigits: 11, letters: IdFields.turkishLetters, compact: true);
+      File('build/id_form/6_100_soru_ad_soyadli.pdf').writeAsBytesSync(await buildFormsPdf(exam(100, compact), const [], school: school));
+      File('build/id_form/7_100_soru_ad_soyadli_isimli.pdf').writeAsBytesSync(await buildFormsPdf(exam(100, compact), [st], school: school));
       File('build/id_form/5_polis_akademisi.pdf').writeAsBytesSync(await buildFormsPdf(exam(60, all), const [],
           school: const SchoolInfo(name: 'Polis Akademisi', type: InstitutionType.police, titleSystem: 'tr')));
     });

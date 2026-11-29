@@ -106,7 +106,7 @@ class FormLayout {
       ids.any && questions <= capacityFor(ids, digits: digits, booklets: booklets) ? ids : IdFields.none;
 
   /// Bu yerleşimde en fazla kaç soru basılabilir.
-  int get capacity => math.min(100, perColumn * 4);
+  int get capacity => math.min(100, perColumn * (compact ? 5 : 4));
 
   // ---- Kimlik bilgili yerleşimin ızgaraları ----
 
@@ -128,8 +128,20 @@ class FormLayout {
 
   bool get hasBooklets => booklets > 1;
 
-  /// Bu yerleşimdeki dairelerin yarıçapı (form birimiyle).
-  double get bubbleR => bubbleRadius;
+  /// Bu yerleşimdeki (cevap) dairelerin yarıçapı (form birimiyle).
+  double get bubbleR => compact ? 1.8 : bubbleRadius;
+
+  /// Sıkı yerleşim: ad soyadlı formda 100 soruya kadar (5 sütun, küçük daireler).
+  bool get compact => extended && ids.compact && ids.name;
+
+  /// Cevap şıkları arası yatay mesafe.
+  double get answerChoicePitch => compact ? 5.1 : choicePitch;
+
+  /// Soru numarası ile ilk şık arasındaki pay.
+  double get _labelOffset => compact ? 9.0 : 10.0;
+
+  /// Cevap satırları arası dikey mesafe: sıkı yerleşimde 20 satır sığacak kadar.
+  double get rowStep => compact ? math.min(rowPitch, (_answersBottom - answerTop) / 19) : rowPitch;
 
   /// Çeyrek A4 kısa quiz formu mu?
   bool get mini => false;
@@ -206,12 +218,18 @@ class FormLayout {
 
   /// Bir sütundaki soru sayısı (klasik formda 25).
   int get perColumn =>
-      extended ? math.min(questionsPerColumn, ((_answersBottom - answerTop) / rowPitch + 1e-9).floor() + 1) : questionsPerColumn;
+      extended ? math.min(questionsPerColumn, ((_answersBottom - answerTop) / rowStep + 1e-9).floor() + 1) : questionsPerColumn;
 
   int get columnCount => (questionCount / perColumn).ceil();
 
   /// Sütunlar arası mesafe, kullanılabilir genişliğe yayılır.
   double get columnPitch {
+    if (compact) {
+      // Numara + şıklar + sağ pay; sütunlar sayfanın genişliğine yayılır.
+      final span = _labelOffset + (choiceCount - 1) * answerChoicePitch + 2.9;
+      if (columnCount <= 1) return span;
+      return math.min(span + 6, (187 - answersLeft - span) / (columnCount - 1));
+    }
     final blockWidth = (choiceCount - 1) * choicePitch + 12;
     if (columnCount <= 1) return blockWidth;
     final usable = 186 - answersLeft - blockWidth;
@@ -223,8 +241,8 @@ class FormLayout {
     final col = index ~/ perColumn;
     final row = index % perColumn;
     return Pt(
-      answersLeft + col * columnPitch + 10 + choice * choicePitch,
-      answerTop + row * rowPitch,
+      answersLeft + col * columnPitch + _labelOffset + choice * answerChoicePitch,
+      answerTop + row * rowStep,
     );
   }
 
@@ -265,7 +283,7 @@ class IdGeometry {
     var left = 24.0;
     if (ids.name) {
       final w = 2 * p + (2 * IdFields.nameColumns - 1) * FormLayout._namePitchX + _nameGap;
-      name = IdBox(left, top, w, rowsH(ids.alphabet.length));
+      name = IdBox(left, top, w, h0 + (ids.alphabet.length - 1) * _nameStepY + p);
       left += w + 2.5;
     } else {
       name = null;
@@ -302,8 +320,11 @@ class IdGeometry {
     final b = name!;
     final c = part * IdFields.nameColumns + col;
     return Pt(b.x0 + FormLayout._pad + c * FormLayout._namePitchX + (part == 1 ? _nameGap : 0),
-        b.y0 + FormLayout._head + row * FormLayout._idPitchY);
+        b.y0 + FormLayout._head + row * _nameStepY);
   }
+
+  /// Ad ızgarasında harf satırları arası: sıkı yerleşimde biraz daha sık.
+  double get _nameStepY => _l.ids.compact ? 3.3 : FormLayout._idPitchY;
 
   /// Sınıf/şube: sütun 0–1 sınıfın iki hanesi (0–9), sütun 2 şube harfi.
   Pt groupBubble(int col, int row) {

@@ -3298,7 +3298,6 @@
 "Öğrenci tespit edilemedi": "학생을 확인할 수 없습니다",
 "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "학생을 확인할 수 없습니다 · 답안지를 검토 목록으로 옮겼습니다",
 "Öğrenci tespit edilemedi · {0}": "학생을 확인할 수 없습니다 · {0}",
-"Okunamayan kâğıt uyarı sesini dinle": "판독 불가 답안지 경고음 듣기",
 "ADI": "이름",
 "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "이름 {0}칸, 성 {0}칸. 칸마다 한 글자를 쓰고 동그라미를 칠합니다. 최대 {1}문항까지 들어갑니다.",
 "Ad soyad (harf harf)": "이름과 성 (한 글자씩)",
@@ -3326,9 +3325,21 @@
 "{0} hane sayısı": "{0} 자릿수",
 "Öğrenci no": "학생 번호",
 "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "두 자리 {0}와 반 글자(A–L). 빈 양식은 해당 반 시험에 저장됩니다.",
+<<<<<<< HEAD
 "Geri tuşu artık her sayfada bir önceki sayfaya döner.": "뒤로 버튼이 이제 모든 화면에서 이전 페이지로 돌아갑니다.",
 "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "인식되지 않은 학생을 반 명단에서 고를 수 있으며, 일치하지 않는 답안지는 빨간 X와 경고음으로 표시됩니다.",
 "Yan taranmış optik formlar da okunur.": "옆으로 스캔한 답안지도 읽습니다.",
 "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "컴퓨터에서 판독 결과와 분석 화면이 새 카드 디자인으로 바뀌었습니다.",
 "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "학생 번호 외에 이름, 반, 신분증 번호도 표기할 수 있으며, 이름이 있는 답안지는 최대 100문항까지 인쇄할 수 있습니다."
+=======
+"Alçalan": "하강음",
+"Çift bip": "이중 비프",
+"Tok uyarı": "낮은 버저",
+"Okunamayan kâğıt uyarı sesi": "판독 불가 답안지 경고음",
+"Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "빨간 X가 나타나면(답안지 판독 불가 또는 학생 확인 불가) 짧은 경고음을 냅니다",
+"Uyarı sesi seçin (dinlemek için dokunun)": "경고음 선택(탭하여 듣기)",
+"Form okunamadı": "답안지를 읽을 수 없습니다",
+"Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "답란 동그라미가 조금 작아지고 문항이 5열로 배치됩니다. 끄면 최대 {0}문항입니다.",
+"Sıkı yerleşim: {0} soruya kadar": "촘촘한 배치: 최대 {0}문항"
+>>>>>>> origin/ilk-surum
 }

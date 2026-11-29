@@ -3369,7 +3369,6 @@
 "Öğrenci tespit edilemedi": "تعذر تحديد الطالب",
 "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "تعذر تحديد الطالب · نُقلت الورقة إلى قائمة المراجعة",
 "Öğrenci tespit edilemedi · {0}": "تعذر تحديد الطالب · {0}",
-"Okunamayan kâğıt uyarı sesini dinle": "استمع إلى صوت تنبيه الورقة غير المقروءة",
 "ADI": "الاسم",
 "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "{0} مربعات للاسم و{0} للقب؛ حرف واحد في كل مربع ثم تظليل الدائرة. يتسع النموذج حتى {1} سؤالًا.",
 "Ad soyad (harf harf)": "الاسم واللقب (حرفًا حرفًا)",
@@ -3397,9 +3396,21 @@
 "{0} hane sayısı": "عدد خانات {0}",
 "Öğrenci no": "رقم الطالب",
 "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "{0} من خانتين وحرف الشعبة (A–L). تُحفظ النماذج الفارغة في اختبار الشعبة الصحيحة.",
+<<<<<<< HEAD
 "Geri tuşu artık her sayfada bir önceki sayfaya döner.": "زر الرجوع يعود الآن إلى الصفحة السابقة في كل مكان.",
 "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "اختر الطالب غير المقروء من قائمة الصف؛ وتُعلَّم الأوراق غير المطابقة بعلامة X حمراء وصوت تنبيه.",
 "Yan taranmış optik formlar da okunur.": "تُقرأ أيضًا أوراق الإجابة الممسوحة بشكل جانبي.",
 "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "على الحاسوب، صفحات نتائج القراءة والتحليل بتصميم البطاقات الجديد.",
 "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "إلى جانب رقم الطالب يمكن الآن ترميز الاسم والصف/الشعبة ورقم الهوية؛ والأوراق التي تحمل الاسم تتسع حتى 100 سؤال."
+=======
+"Alçalan": "هابط",
+"Çift bip": "صفير مزدوج",
+"Tok uyarı": "تنبيه منخفض",
+"Okunamayan kâğıt uyarı sesi": "صوت تنبيه الورقة غير المقروءة",
+"Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "يشغّل تنبيهًا قصيرًا عند ظهور X أحمر (تعذرت قراءة النموذج أو تحديد الطالب)",
+"Uyarı sesi seçin (dinlemek için dokunun)": "اختر صوت التنبيه (المس للاستماع)",
+"Form okunamadı": "تعذرت قراءة النموذج",
+"Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "تصغر دوائر الإجابة قليلًا وتُرتَّب الأسئلة في 5 أعمدة. عند الإيقاف يتسع النموذج حتى {0} سؤالًا.",
+"Sıkı yerleşim: {0} soruya kadar": "تخطيط مضغوط: حتى {0} سؤالًا"
+>>>>>>> origin/ilk-surum
 }

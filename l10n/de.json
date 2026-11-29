@@ -3369,7 +3369,6 @@
 "Öğrenci tespit edilemedi": "Schüler nicht erkannt",
 "Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı": "Schüler nicht erkannt · Bogen in die Prüfliste verschoben",
 "Öğrenci tespit edilemedi · {0}": "Schüler nicht erkannt · {0}",
-"Okunamayan kâğıt uyarı sesini dinle": "Warnton für unlesbare Bögen anhören",
 "ADI": "VORNAME",
 "Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.": "{0} Kästchen für den Vornamen und {0} für den Nachnamen; pro Kästchen ein Buchstabe, Kreis ausmalen. Das Formular fasst bis zu {1} Fragen.",
 "Ad soyad (harf harf)": "Vor- und Nachname (Buchstabe für Buchstabe)",
@@ -3397,9 +3396,21 @@
 "{0} hane sayısı": "Anzahl Stellen: {0}",
 "Öğrenci no": "Schüler-Nr.",
 "İki haneli {0} ve şube harfi (A–L). Boş formlar doğru şubenin sınavına kaydedilir.": "Zweistellige {0} und Buchstabe (A–L). Leere Bögen werden der Prüfung der richtigen Klasse zugeordnet.",
+<<<<<<< HEAD
 "Geri tuşu artık her sayfada bir önceki sayfaya döner.": "Die Zurück-Taste führt jetzt überall zur vorherigen Seite.",
 "Okunamayan öğrenciyi sınıf listesinden seçebilirsiniz; bulunamayan formlar kırmızı X ve uyarı sesiyle işaretlenir.": "Wählen Sie nicht erkannte Schüler aus der Klassenliste; nicht zugeordnete Bögen werden mit rotem X und Warnton markiert.",
 "Yan taranmış optik formlar da okunur.": "Auch seitlich gescannte Antwortbögen werden gelesen.",
 "Bilgisayarda okuma sonucu ve analiz sayfaları yeni kart görünümünde.": "Am Computer haben Scan-Ergebnisse und Analyseseiten das neue Kartenlayout.",
 "Optik formda öğrenci numarasına ek olarak ad soyad, sınıf/şube ve T.C. kimlik no kodlatılabilir; ad soyadlı formlar 100 soruya kadar basılabilir.": "Neben der Schülernummer können jetzt Name, Klasse/Gruppe und Ausweisnummer codiert werden; Bögen mit Namen fassen bis zu 100 Fragen."
+=======
+"Alçalan": "Fallend",
+"Çift bip": "Doppelpiep",
+"Tok uyarı": "Tiefer Ton",
+"Okunamayan kâğıt uyarı sesi": "Warnton bei unlesbarem Bogen",
+"Kırmızı X çıkınca (form okunamadı ya da öğrenci tespit edilemedi) kısa bir uyarı sesi çalar": "Spielt einen kurzen Warnton, wenn ein rotes X erscheint (Bogen unlesbar oder Schüler nicht erkannt)",
+"Uyarı sesi seçin (dinlemek için dokunun)": "Warnton wählen (zum Anhören tippen)",
+"Form okunamadı": "Bogen nicht lesbar",
+"Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.": "Die Antwortkreise werden etwas kleiner, die Fragen stehen in 5 Spalten. Ausgeschaltet passen höchstens {0} Fragen.",
+"Sıkı yerleşim: {0} soruya kadar": "Kompaktes Layout: bis zu {0} Fragen"
+>>>>>>> origin/ilk-surum
 }

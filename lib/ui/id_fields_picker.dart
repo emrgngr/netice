@@ -39,9 +39,12 @@ class IdFieldsPicker extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = Theme.of(context);
     final small = t.textTheme.bodySmall;
-    final withName = value.copyWith(name: true, letters: value.letters.isEmpty ? IdFields.lettersFor(L10n.code) : null);
-    final nameCap = _cap(withName);
-    final nameFits = value.name || questionCount <= nameCap;
+    final named = value.copyWith(name: true, letters: value.letters.isEmpty ? IdFields.lettersFor(L10n.code) : null);
+    final nameCap = _cap(named.copyWith(compact: false));
+    final compactCap = _cap(named.copyWith(compact: true));
+    // Soru sayısı normal yerleşime sığmıyorsa ad soyad sıkı yerleşimle açılır.
+    final withName = questionCount > nameCap ? named.copyWith(compact: true) : named;
+    final nameFits = value.name || questionCount <= compactCap;
     final cap = _cap(value);
     final country = idCountry(school);
     Widget tile({
@@ -75,9 +78,17 @@ class IdFieldsPicker extends StatelessWidget {
         title: tr('Ad soyad (harf harf)'),
         subtitle: nameFits
             ? tr('Ad için {0}, soyad için {0} kutu; her kutuya bir harf yazılıp daire karartılır. Formda en fazla {1} soru olur.',
-                [IdFields.nameColumns, nameCap])
-            : tr('Bu sınavda {0} soru var; ad soyad alanıyla formda en fazla {1} soru olabilir.', [questionCount, nameCap]),
+                [IdFields.nameColumns, value.name && value.compact ? compactCap : nameCap])
+            : tr('Bu sınavda {0} soru var; ad soyad alanıyla formda en fazla {1} soru olabilir.', [questionCount, compactCap]),
       ),
+      if (value.name)
+        SwitchListTile(
+          contentPadding: const EdgeInsets.only(left: 72, right: 16),
+          value: value.compact,
+          onChanged: !value.compact || questionCount <= nameCap ? (v) => onChanged(value.copyWith(compact: v)) : null,
+          title: Text(tr('Sıkı yerleşim: {0} soruya kadar', [compactCap]), style: const TextStyle(fontWeight: FontWeight.w700)),
+          subtitle: Text(tr('Cevap daireleri biraz küçülür, sorular 5 sütuna dizilir. Kapalıyken en fazla {0} soru sığar.', [nameCap])),
+        ),
       tile(
         checked: value.group,
         onTap: (v) => onChanged(value.copyWith(group: v)),
