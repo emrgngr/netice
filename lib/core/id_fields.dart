@@ -17,7 +17,11 @@ class IdFields {
   /// Ad ızgarasının harfleri (form basıldığı andaki alfabe). Boşsa Türkçe.
   final String letters;
 
-  const IdFields({this.name = false, this.group = false, this.idDigits = 0, this.letters = ''});
+  /// Sıkı yerleşim: ad soyad alanı varken de 100 soruya kadar sığsın diye
+  /// cevap daireleri biraz küçülür, satırlar sıklaşır ve 5 sütun kullanılır.
+  final bool compact;
+
+  const IdFields({this.name = false, this.group = false, this.idDigits = 0, this.letters = '', this.compact = false});
 
   static const none = IdFields();
 
@@ -60,11 +64,12 @@ class IdFields {
   /// 5–12 arasında değiştirebilir).
   static int defaultIdDigits(String country) => country == 'tr' ? 11 : 10;
 
-  IdFields copyWith({bool? name, bool? group, int? idDigits, String? letters}) => IdFields(
+  IdFields copyWith({bool? name, bool? group, int? idDigits, String? letters, bool? compact}) => IdFields(
         name: name ?? this.name,
         group: group ?? this.group,
         idDigits: idDigits ?? this.idDigits,
         letters: letters ?? this.letters,
+        compact: compact ?? this.compact,
       );
 
   Map<String, dynamic> toJson() => {
@@ -72,6 +77,7 @@ class IdFields {
         if (group) 'group': true,
         if (idDigits > 0) 'idDigits': idDigits,
         if (letters.isNotEmpty) 'letters': letters,
+        if (compact) 'compact': true,
       };
 
   factory IdFields.fromJson(Object? j) {
@@ -82,13 +88,14 @@ class IdFields {
       group: j['group'] == true,
       idDigits: d <= 0 ? 0 : d.clamp(minIdDigits, maxIdDigits),
       letters: j['letters'] as String? ?? '',
+      compact: j['compact'] == true,
     );
   }
 
   @override
   bool operator ==(Object other) =>
-      other is IdFields && other.name == name && other.group == group && other.idDigits == idDigits && other.letters == letters;
+      other is IdFields && other.name == name && other.group == group && other.idDigits == idDigits && other.letters == letters && other.compact == compact;
 
   @override
-  int get hashCode => Object.hash(name, group, idDigits, letters);
+  int get hashCode => Object.hash(name, group, idDigits, letters, compact);
 }
