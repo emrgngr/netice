@@ -127,8 +127,8 @@ String exportCommonResults(AppStore store, Exam exam) {
     'from': store.school.teacher.trim(),
     'className': e.className,
     'exam': e.toJson(),
-    // Veli telefonu ve kimlik numarası cihazdan çıkmaz.
-    'students': [for (final s in students) s.copyWith(parentPhone: '', nationalId: '').toJson()],
+    // Veli telefonları, veli e-postası ve kimlik numarası cihazdan çıkmaz.
+    'students': [for (final s in students) s.withoutPrivate().toJson()],
     'sheets': [
       for (final s in sheets)
         Sheet(
