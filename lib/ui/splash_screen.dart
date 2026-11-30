@@ -8,6 +8,7 @@ import 'package:material_ui/material_ui.dart';
 import '../core/store.dart';
 import '../main.dart';
 
+import 'splash_styles.dart';
 import 'theme.dart';
 import '../l10n/l10n.dart';
 
@@ -39,7 +40,13 @@ class SplashScreen extends StatefulWidget {
   /// Önizleme için animasyonu belirli bir anda dondurur (0..1).
   final double? freezeAt;
 
-  const SplashScreen({super.key, required this.next, this.night, this.freezeAt});
+  /// Açılış sahnesi: 'klasik' (bugünkü) ya da [SplashScene.styles] içinden biri.
+  static String defaultStyle = 'klasik';
+
+  /// Önizleme için sahne seçimi; null ise [defaultStyle].
+  final String? style;
+
+  const SplashScreen({super.key, required this.next, this.night, this.freezeAt, this.style});
 
   static bool isNightNow([DateTime? now]) {
     final h = (now ?? DateTime.now()).hour;
@@ -174,6 +181,12 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   }
 
   Widget _scene(double t, _Palette p, Color ink) {
+    final style = widget.style ?? SplashScreen.defaultStyle;
+    if (style != 'klasik') return SplashScene(style: style, t: t, night: _night);
+    return _klasik(t, p, ink);
+  }
+
+  Widget _klasik(double t, _Palette p, Color ink) {
           double seg(double a, double b, [Curve c = Curves.easeOutCubic]) =>
               c.transform(((t - a) / (b - a)).clamp(0.0, 1.0));
           final tileIn = seg(0.04, 0.30, Curves.easeOutBack);
