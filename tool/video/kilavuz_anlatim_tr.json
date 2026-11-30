@@ -5,7 +5,7 @@
   "print": "Form yazdırma",
   "scan": "Kâğıt okutma",
   "report": "Sonuçlar ve raporlar",
-  "data": "Verileriniz",
+  "data": "Ayarlar ve verileriniz",
   "library": "Soru bankası ve kitapçık",
   "pro": "Netice Pro",
   "fix": "Silme ve düzeltme"
@@ -31,6 +31,18 @@
  "k_sinif_analiz": "Aynı sınavı birden çok şubede yaptıysanız ana ekrandaki Şube karşılaştırması şubeleri yan yana gösterir. Öne çıkanlar, genel ortalamaya göre fark ve soru soru doğru oranları burada; sağ üstteki düğmeyle PDF rapor alırsınız.",
  "k_genel_istatistik": "Genel analiz tüm sınıfların ve sınava giren tüm öğrencilerin sonuçlarını bir arada gösterir. Dönemi ve sınıfları seçerek daraltın, raporu PDF olarak paylaşın.",
  "k_sec_sil": "Bir sınavı silmek için ana sayfayı aşağı kaydırın ve Son sınavlar bölümündeki Seç ve sil'e dokunun. Bir sınav kartına uzun basarak da seçmeye başlayabilirsiniz.",
- "k_secildi": "Silmek istediğiniz sınavlara dokunun ya da Tümünü seç'i kullanın, sonra çöp kutusuna dokunup onaylayın. Öğrencileriniz silinmez. Yanlışlıkla silerseniz altta beliren Geri al'a dokunun.",
- "k_okuma_sil": "Tek bir kâğıdı silmek için Sonuçlar listesinde öğrenciye dokunun ve Bu okumayı sil'i seçin. Öğrenci kaydı kalır, kâğıdı yeniden okutabilirsiniz."
+ "k_secildi": "Silmek istediğiniz sınavlara dokunun; seçilenlerin dairesi yeşil olur. Tümünü seç'i de kullanabilirsiniz. Sonra çöp kutusuna dokunup onaylayın. Öğrencileriniz silinmez. Yanlışlıkla silerseniz altta beliren Geri al'a dokunun.",
+ "k_okuma_sil": "Tek bir kâğıdı silmek için Sonuçlar listesinde öğrenciye dokunun ve Bu okumayı sil'i seçin. Öğrenci kaydı kalır, kâğıdı yeniden okutabilirsiniz.",
+ "k_toplu_form": "Toplu optik form ile birden çok ders ve sınıfın isimli formlarını tek PDF'te alırsınız. Dersleri ve sınıfları seçin, sıralamayı ve ayırıcı sayfayı belirleyin, sonra Önizle ve yazdır'a dokunun.",
+ "k_toplu_okut": "Aynı sınavı birden çok sınıfa verdiyseniz Okut'a bastığınızda Netice nasıl okutacağınızı sorar. Tüm sınıfları toplu okut'u seçin; karışık okuttuğunuz her kâğıt öğrenci numarasından doğru sınıfa yerleşir.",
+ "k_telefon_okut": "Sınavınız bilgisayardaysa kâğıtları yine telefonla okutabilirsiniz. Bilgisayarda Kâğıt okut ekranında Telefondan al'a basın. Telefonda Okut'a dokunup Bilgisayara okut'u seçin.",
+ "k_bilgisayara_okut": "Netice aynı Wi-Fi ağındaki bilgisayarı kendisi bulur. Bilgisayara dokunun, ekrandaki dört haneli kodu yazın ve kâğıtları kameraya gösterin. Her sonuç anında bilgisayardaki sınava düşer.",
+ "k_sinav_menu": "Sınav ekranının sağ üstündeki menüde raporların yanında hazır işler de var: toplu belge çıktısı, Classroom ve Moodle'a aktarma, kişiye özel tekrar testi ve eşdeğer telafi sınavı.",
+ "k_toplu_belge": "Toplu belge çıktısı, öğrenci kartındaki belgeleri bütün sınıf için sırayla hazırlar. Karne, gelişim, işaretli kâğıt gibi belgeleri ve öğrencileri seçin; hepsini tek PDF ya da ayrı dosyalar olarak alın.",
+ "k_klasor": "Notlarınızı ve sorularınızı konuya, haftaya ya da üniteye göre klasörlere ayırın. Bir klasöre dokunduğunuzda yalnız onun içindekiler görünür; eklediğiniz yeni not da o klasöre girer.",
+ "k_zorluk_yuzde": "Otomatik seçimde kolay, orta ve zor soruların oranını yüzde olarak yazın ya da hazır oranlardan birine dokunun. Soru sayısı bu orana göre paylaştırılır.",
+ "k_kapak": "Görünüm adımında Kapak sayfası'nı açın. Yedi kapak tasarımından birini ve kurum logonuzu seçin. Yazı tipini ve puntoyu da aynı adımda belirlersiniz.",
+ "k_logolar": "Kütüphane'nin Logolar sekmesine okulunuzun ya da kursunuzun logosunu bir kez yükleyin. Varsayılan logo kitapçık kapağına ve isterseniz optik forma basılır.",
+ "k_yazi_tipi": "Ayarlar'ın Görünüm bölümünde uygulamanın ve belgelerin yazı tipini seçin. Altmış sekiz hazır yazı tipi ve kütüphanede bin sekiz yüzden fazla seçenek var. Yazı boyutunu da buradan büyütün.",
+ "k_muzik": "Çalışırken arka planda ünlü bestecilerin telifsiz eserlerini dinleyebilirsiniz. Müzik'i Profil'den açın, bir parçaya dokunun ya da karışık çalın. İndirdiğiniz parçalar internetsiz de çalar."
 }

@@ -55,7 +55,7 @@ class FontSettingsCard extends StatelessWidget {
                 child: Column(children: [
                   Text(AppTextSize.label(scale), textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w800)),
                   const SizedBox(height: 6),
-                  Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                  FittedBox(fit: BoxFit.scaleDown, child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
                     for (var k = 0; k < AppTextSize.values.length; k++)
                       GestureDetector(
                         onTap: () => store.setUiTextScale(AppTextSize.values[k]),
@@ -69,7 +69,7 @@ class FontSettingsCard extends StatelessWidget {
                           ),
                         ),
                       ),
-                  ]),
+                  ])),
                 ]),
               ),
               IconButton.filledTonal(
