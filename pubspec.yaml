@@ -129,6 +129,37 @@ flutter:
           weight: 700
           style: italic
 
+    - family: NotoSansUI
+      fonts:
+        - asset: assets/pdf_fonts/NotoSans-Regular.ttf
+        - asset: assets/pdf_fonts/NotoSans-Bold.ttf
+          weight: 700
+    - family: OpenSans
+      fonts:
+        - asset: assets/pdf_fonts/OpenSans-Regular.ttf
+        - asset: assets/pdf_fonts/OpenSans-Bold.ttf
+          weight: 700
+        - asset: assets/pdf_fonts/OpenSans-Italic.ttf
+          style: italic
+        - asset: assets/pdf_fonts/OpenSans-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: Lora
+      fonts:
+        - asset: assets/pdf_fonts/Lora-Regular.ttf
+        - asset: assets/pdf_fonts/Lora-Bold.ttf
+          weight: 700
+        - asset: assets/pdf_fonts/Lora-Italic.ttf
+          style: italic
+        - asset: assets/pdf_fonts/Lora-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: Andika
+      fonts:
+        - asset: assets/pdf_fonts/Andika-Regular.ttf
+        - asset: assets/pdf_fonts/Andika-Bold.ttf
+          weight: 700
+
   # To add assets to your application, add an assets section, like this:
   # assets:
   #   - images/a_dot_burr.jpeg

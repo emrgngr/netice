@@ -9,6 +9,7 @@ import 'package:pdf/src/pdf/font/arabic.dart' as arabic_text;
 import 'package:pdf/widgets.dart' as pw;
 
 import '../core/bloom.dart';
+import '../core/fonts.dart';
 import '../core/deneme.dart';
 import '../core/models.dart';
 import '../core/insights.dart';
@@ -63,7 +64,7 @@ class _Fonts {
   pw.ThemeData get theme =>
       pw.ThemeData.withFont(base: regular, bold: bold, italic: italic, boldItalic: boldItalic, fontFallback: fallback);
 
-  /// [family]: netice, times ya da arial (Kurum bilgileri > Yazı stili).
+  /// [family]: AppFont anahtarı (Kurum bilgileri > Yazı stili; kitapçıkta ayrıca seçilebilir).
   static Future<_Fonts> load([String family = 'netice']) async {
     await BrandAssets.load();
     final key = '${L10n.code}/$family';
@@ -88,18 +89,17 @@ class _Fonts {
       return _cache[key] = _Fonts(
           arabic, await f('assets/pdf_fonts/NotoSansArabic-Bold.ttf'), [jakarta, noto, ...cjk]);
     }
-    final lib = switch (family) {
-      'times' => 'LiberationSerif',
-      'arial' => 'LiberationSans',
-      _ => null,
-    };
+    final font = AppFont.of(family);
+    final lib = font.pdfFile;
     if (lib != null) {
+      final regular = await f('assets/pdf_fonts/$lib-Regular.ttf');
+      final bold = await f('assets/pdf_fonts/$lib-Bold.ttf');
       return _cache[key] = _Fonts(
-        await f('assets/pdf_fonts/$lib-Regular.ttf'),
-        await f('assets/pdf_fonts/$lib-Bold.ttf'),
-        [noto, arabic, ...cjk],
-        italic: await f('assets/pdf_fonts/$lib-Italic.ttf'),
-        boldItalic: await f('assets/pdf_fonts/$lib-BoldItalic.ttf'),
+        regular,
+        bold,
+        [noto, jakarta, arabic, ...cjk],
+        italic: font.italic ? await f('assets/pdf_fonts/$lib-Italic.ttf') : regular,
+        boldItalic: font.italic ? await f('assets/pdf_fonts/$lib-BoldItalic.ttf') : bold,
       );
     }
     return _cache[key] = _Fonts(jakarta, jakartaBold, [noto, arabic, ...cjk]);

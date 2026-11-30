@@ -12,3 +12,9 @@ genişletilmiş (Türkçe, Azerice) ve Kiril harflerle sınırlandırılmıştı
 Andika (SIL International, SIL Open Font License 1.1, "Andika" ayrılmış ad; lisans: OFL-Andika.txt):
 okumayı yeni öğrenen çocuklar için tasarlanmış, harfleri birbirine karışmayan yazı tipi. Çocuk / ilkokul
 kitapçık şablonunda kullanılır. Ayrılmış ad nedeniyle dosyalar değiştirilmeden (alt küme alınmadan) eklenmiştir.
+
+Open Sans (Open Sans Project Authors, lisans: OFL-OpenSans.txt) ve Lora (Lora Project Authors, lisans:
+OFL-Lora.txt), SIL Open Font License 1.1: Ayarlar > Yazı tipi ve Kurum bilgileri > Yazı stili'nde
+seçilebilen ek yazı tipleri. Google Fonts değişken dosyalarından 400 ve 700 kalınlıkta sabit örnek alınmış,
+Latin, Latin genişletilmiş (Türkçe, Azerice), Yunan ve Kiril harflerle sınırlandırılmıştır (fontTools).
+Noto Sans ve Andika da arayüzde seçilebilir.

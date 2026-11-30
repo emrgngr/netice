@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../core/fonts.dart';
 import '../core/models.dart';
 import '../main.dart';
 import '../core/pro.dart';
@@ -205,7 +206,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
     final info = _info;
     final school = _type == InstitutionType.school;
     final now = DateTime.now();
-    final fam = switch (_font) { 'times' => 'ReportSerif', 'arial' => 'ReportSans', _ => null };
+    final fam = AppFont.of(_font).family;
     final paper = TextStyle(color: Colors.black, fontSize: 12, height: 1.35, fontFamily: fam);
     final head = paper.copyWith(
       fontSize: _hSize * 1.1,
@@ -510,7 +511,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
                     value: f,
                     child: Text(SchoolInfo.fontLabel(f),
                         overflow: TextOverflow.ellipsis,
-                        style: TextStyle(fontFamily: switch (f) { 'times' => 'ReportSerif', 'arial' => 'ReportSans', _ => null })),
+                        style: TextStyle(fontFamily: AppFont.of(f).family)),
                   ),
               ],
               onChanged: (v) => setState(() => _font = v ?? _font),
