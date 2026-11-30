@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sonuçlarım · Netice</title>
+<meta name="description" content="Eğitmeninizin verdiği karekodla sınav sonucunuzu açın. Sonucunuz hiçbir sunucuya gönderilmez, bu cihazda çözülür.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+<style>
+.sonuc-band { padding-block: clamp(32px, 6vw, 72px); }
+.sonuc { max-width: 760px; }
+.sonuc .head { margin-bottom: 24px; }
+.sonuc-kutu, .sonuc-kart, .sonuc-guven { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; color: var(--fg); }
+.sonuc-kutu label { font-weight: 700; display: block; margin-bottom: 8px; }
+.sonuc-satir { display: flex; gap: 10px; flex-wrap: wrap; }
+.sonuc-satir input { flex: 1 1 220px; min-width: 0; font: inherit; font-size: 1.2rem; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); letter-spacing: .06em; }
+.sonuc-satir .btn { flex: 0 0 auto; }
+.kucuk { font-size: .9rem; margin: 8px 0 0; }
+.muted { color: var(--muted); }
+.hata { color: #DC2626; font-weight: 600; margin: 8px 0 0; }
+.hatirla { display: flex !important; gap: 8px; align-items: center; font-weight: 500 !important; margin: 12px 0 0 !important; font-size: .95rem; }
+.sonuc-ust { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; flex-wrap: wrap; }
+.sonuc-ust h2 { margin: 2px 0 4px; font-size: 1.6rem; }
+.sonuc-ust p { margin: 0; }
+.puan { background: var(--mint-fill); color: #fff; border-radius: 16px; padding: 12px 18px; text-align: center; min-width: 110px; }
+.puan-sayi { display: block; font-size: 2.2rem; font-weight: 800; line-height: 1.1; color: #fff; }
+.puan-alt { font-size: .85rem; color: #fff; }
+.kutucuklar { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; margin: 18px 0; }
+.kutucuk { background: var(--chip); border-radius: 12px; padding: 10px 12px; }
+.kutucuk b { display: block; font-size: 1.35rem; }
+.kutucuk span { font-size: .85rem; color: var(--muted); }
+.sonuc-kart h3, .sonuc-kutu h3 { font-size: 1.05rem; margin: 18px 0 10px; }
+.tablo-kap { overflow-x: auto; }
+.sonuc-kart table { width: 100%; border-collapse: collapse; color: var(--fg); }
+.sonuc-kart th, .sonuc-kart td { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: end; color: var(--fg); }
+.sonuc-kart th:first-child, .sonuc-kart td:first-child { text-align: start; }
+.kazanim { display: grid; grid-template-columns: minmax(0, 1fr) 120px 44px; gap: 10px; align-items: center; margin-bottom: 8px; font-size: .95rem; }
+.kazanim .cubuk { height: 8px; background: var(--chip); border-radius: 5px; overflow: hidden; }
+.kazanim .cubuk i { display: block; height: 100%; background: var(--mint); }
+.kazanim .ad { overflow-wrap: anywhere; }
+.sorular { display: flex; flex-wrap: wrap; gap: 4px; }
+.soru { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-width: 30px; height: 34px; border-radius: 7px; font-size: .72rem; font-weight: 700; padding: 0 2px; }
+.soru small { font-size: .6rem; font-weight: 500; opacity: .85; }
+.soru.d { background: var(--mint-fill); color: #fff; }
+.soru.y { background: #DC2626; color: #fff; }
+.soru.b { background: var(--chip); color: var(--fg); }
+.soru.x { background: var(--line); color: var(--muted); }
+p.kucuk .soru { min-width: 22px; height: 22px; display: inline-flex; vertical-align: middle; margin-inline: 6px 2px; }
+.sonuc-dugmeler { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+#kayitli-liste { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 8px; }
+#kayitli-liste li { display: flex; gap: 10px; align-items: center; justify-content: space-between; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; }
+#kayitli-liste a { font-weight: 600; }
+#kayitli-liste button { background: none; border: 0; color: var(--muted); cursor: pointer; font: inherit; }
+.sonuc-guven p { color: var(--muted); }
+@media print {
+  .nav, footer, .sonuc .head, .sonuc-dugmeler, .sonuc-guven, #kayitli, #anahtar-form { display: none !important; }
+  .sonuc-kart { border: 0; }
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Netice ana sayfa"><picture><source srcset="img/logo_beyaz.png" media="(prefers-color-scheme: dark)"><img class="logo" src="img/logo.png" alt="Netice"></picture></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menü</button>
+    <nav class="menu" id="menu">
+      <a href="index.html">Ana sayfa</a>
+      <a href="ozellikler.html">Özellikler ve fiyatlar</a>
+      <a href="ornek-raporlar.html">Kılavuz ve örnekler</a>
+      <a href="neden-netice.html">Neden Netice?</a>
+      <a href="indir.html">İndir ve SSS</a>
+      <a class="btn primary" href="indir.html#indir">Ücretsiz indir</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="band sonuc-band">
+    <div class="wrap sonuc">
+      <div class="head">
+        <span class="eyebrow">Sonuçlarım</span>
+        <h1 id="baslik">Sınav sonucunuz</h1>
+        <p class="lead" id="giris">Eğitmeninizin verdiği karttaki karekodu telefonunuzun kamerasıyla okutun. Sonucunuz bu sayfada, yalnız bu cihazda açılır.</p>
+      </div>
+
+      <!-- Karekod yoksa: bağlantıyı yapıştırma -->
+      <div class="sonuc-kutu" id="yapistir" hidden>
+        <label for="baglanti">Karttaki bağlantı</label>
+        <div class="sonuc-satir">
+          <input id="baglanti" type="url" autocomplete="off" spellcheck="false" placeholder="https://neticeoptik.com/sonuc#…">
+          <button class="btn primary" id="baglanti-ac" type="button">Devam</button>
+        </div>
+        <p class="muted kucuk">Bağlantıyı e-postayla aldıysanız buraya yapıştırın.</p>
+      </div>
+
+      <!-- Anahtar sorma -->
+      <form class="sonuc-kutu" id="anahtar-form" hidden>
+        <label for="anahtar" id="anahtar-etiket">Şifrenizi yazın</label>
+        <div class="sonuc-satir">
+          <input id="anahtar" autocomplete="off" spellcheck="false" autocapitalize="characters">
+          <button class="btn primary" id="ac" type="submit">Sonucu aç</button>
+        </div>
+        <p class="muted kucuk" id="sure"></p>
+        <p class="hata" id="hata" role="alert" hidden></p>
+        <label class="hatirla"><input type="checkbox" id="hatirla"> Bu cihazda hatırla (ortak bilgisayarda işaretlemeyin)</label>
+      </form>
+
+      <!-- Sonuç -->
+      <article class="sonuc-kart" id="kart" hidden>
+        <header class="sonuc-ust">
+          <div>
+            <p class="muted kucuk" id="k-kurum"></p>
+            <h2 id="k-ad"></h2>
+            <p class="muted" id="k-sinav"></p>
+          </div>
+          <div class="puan" id="k-puan-kutu" hidden>
+            <span class="puan-sayi" id="k-puan"></span>
+            <span class="puan-alt" id="k-puan-alt"></span>
+          </div>
+        </header>
+        <div class="kutucuklar" id="k-kutular"></div>
+        <section id="k-dersler-bolum" hidden>
+          <h3>Ders ders sonuçlar</h3>
+          <div class="tablo-kap"><table id="k-dersler"><thead><tr><th>Ders</th><th>Doğru</th><th>Yanlış</th><th>Boş</th><th>Net</th></tr></thead><tbody></tbody></table></div>
+        </section>
+        <section id="k-kazanim-bolum" hidden>
+          <h3>Kazanım / konu başarısı</h3>
+          <div id="k-kazanim"></div>
+        </section>
+        <section id="k-soru-bolum" hidden>
+          <h3>Soru soru</h3>
+          <div class="sorular" id="k-sorular"></div>
+          <p class="muted kucuk"><span class="soru d">✓</span> Doğru <span class="soru y">✗</span> Yanlış <span class="soru b">–</span> Boş <span class="soru x">×</span> İptal</p>
+        </section>
+        <section id="k-not-bolum" hidden>
+          <h3>Eğitmeninizin notu</h3>
+          <p id="k-not"></p>
+        </section>
+        <div class="sonuc-dugmeler">
+          <button class="btn ghost" type="button" id="yazdir">Yazdır</button>
+          <button class="btn ghost" type="button" id="kapat">Kapat</button>
+        </div>
+      </article>
+
+      <!-- Bu cihazda hatırlanan sonuçlar -->
+      <div class="sonuc-kutu" id="kayitli" hidden>
+        <h3>Bu cihazda hatırlanan sonuçlar</h3>
+        <ul id="kayitli-liste"></ul>
+        <button class="btn ghost" type="button" id="kayitli-sil">Hepsini bu cihazdan sil</button>
+      </div>
+
+      <div class="sonuc-guven">
+        <h3>Sonucunuz neden güvende?</h3>
+        <p>Netice'nin sonuç sunucusu yoktur. Sonucunuz eğitmeninizin bilgisayarında şifrelenip karekodun içine yazılır. Karekoddaki bağlantının # işaretinden sonraki kısmı tarayıcı tarafından hiçbir sunucuya gönderilmez; şifre bu sayfada, sizin cihazınızda çözülür. Şifre yanlışsa sonuç açılmaz.</p>
+        <p>Kartınızı ve şifrenizi kimseyle paylaşmayın. Kartın son günü geçince sonuç açılmaz.</p>
+        <p><a href="indir.html">Netice uygulamasını indirin</a>: sonuçlarınızı uygulamadaki Sonuçlarım bölümünde de saklayabilirsiniz.</p>
+      </div>
+
+      <!-- Betiğin kullandığı metinler (her dile çevrilir) -->
+      <div id="metinler" hidden>
+        <span data-m="p">Kartınızdaki 6 haneli şifreyi yazın</span>
+        <span data-m="n">Okul numaranızı yazın</span>
+        <span data-m="t">Velinizin telefon numarasının son 4 hanesini yazın</span>
+        <span data-m="k">Kimlik numaranızın son 4 hanesini yazın</span>
+        <span data-m="s">Eğitmeninizin söylediği şifreyi yazın</span>
+        <span data-m="son">Son gün: {0}</span>
+        <span data-m="suresiz">Bu kartın süre sınırı yok.</span>
+        <span data-m="doldu">Bu kartın süresi {0} tarihinde doldu. Yeni kart için eğitmeninize başvurun.</span>
+        <span data-m="yanlis">Şifre yanlış. Lütfen tekrar deneyin.</span>
+        <span data-m="bekle">Çok fazla deneme. {0} saniye sonra tekrar deneyin.</span>
+        <span data-m="bozuk">Bu bağlantı okunamadı. Karekodu yeniden okutun ya da bağlantıyı eksiksiz yapıştırın.</span>
+        <span data-m="eski">Tarayıcınız bu sayfayı açamıyor. Lütfen tarayıcınızı güncelleyin ya da Netice uygulamasını kullanın.</span>
+        <span data-m="aciliyor">Açılıyor…</span>
+        <span data-m="puan">Puan</span>
+        <span data-m="dogru">Doğru</span>
+        <span data-m="yanlis2">Yanlış</span>
+        <span data-m="bos">Boş</span>
+        <span data-m="net">Net</span>
+        <span data-m="sira">Sıra</span>
+        <span data-m="ort">Sınıf ortalaması</span>
+        <span data-m="duzey">Düzey</span>
+        <span data-m="agirlikli">Ağırlıklı puan</span>
+        <span data-m="soru">{0}. soru</span>
+        <span data-m="sil">Sil</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="stack" style="gap:10px">
+      <a class="brand" href="index.html" aria-label="Netice ana sayfa"><img class="logo" src="img/logo_beyaz.png" alt="Netice"></a>
+      <p>Optik okuma, soru bankası ve sınav analizi. Kayıt gerekmez, verileriniz cihazınızda.</p>
+    </div>
+    <nav aria-label="Sayfalar"><a href="index.html">Ana sayfa</a><a href="ozellikler.html">Özellikler ve fiyatlar</a><a href="ornek-raporlar.html">Kılavuz ve örnekler</a><a href="neden-netice.html">Neden Netice?</a><a href="indir.html">İndir ve SSS</a><a href="indir.html#iletisim">İletişim</a><a href="gizlilik.html">Gizlilik ve KVKK</a></nav>
+    <div class="stack" style="gap:6px"><span>İletişim</span><span style="color:var(--band-fg)">info@neticeoptik.com</span><span>© 2026 Netice</span><div class="sosyal" data-sosyal hidden><a class="s-instagram" data-sosyal-ag="instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram" hidden><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="3" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="12" r="2.4" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="14.9" cy="9.1" r=".8" fill="#fff"/></svg></a><a class="s-facebook" data-sosyal-ag="facebook" href="#" target="_blank" rel="noopener" aria-label="Facebook" hidden><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M11.3 19v-9.4c0-1.8 1-3.2 3.2-3.2h.9M8.6 11.3h6" fill="none" stroke="#fff" stroke-width="2.3"/></svg></a><a class="s-youtube" data-sosyal-ag="youtube" href="#" target="_blank" rel="noopener" aria-label="YouTube" hidden><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><rect x="5.3" y="7.2" width="13.4" height="9.6" rx="2.4" fill="#fff"/><path d="M10.8 9.4l4.1 2.6-4.1 2.6z" fill="#FF0000"/></svg></a><a class="s-x" data-sosyal-ag="x" href="#" target="_blank" rel="noopener" aria-label="X" hidden><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M7.7 7.2l8.6 9.6" stroke="#fff" stroke-width="2.4"/><path d="M16.1 7.2L7.9 16.8" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/></svg></a></div></div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script src="sonuc.js"></script>
+</body>
+</html>

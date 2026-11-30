@@ -10,6 +10,7 @@ import 'invite_screen.dart';
 import 'lan_sync_screen.dart';
 import 'license_screen.dart';
 import 'pro_screen.dart';
+import 'results_inbox_screen.dart';
 import 'school_screen.dart';
 import 'service_cards.dart';
 import 'download_links.dart';
@@ -115,6 +116,9 @@ class ProfileScreen extends StatelessWidget {
                   subtitle: tr('Benzer uygulamalarla özellik ve fiyat karşılaştırması'), onTap: () => push(const WhyNeticeScreen())),
               ServiceCard(section: Section.samples, title: tr('Örnek raporlar'),
                   subtitle: tr('Netice\'nin hazırladığı tüm raporları örnekleriyle görün'), onTap: () => push(const SampleReportsScreen())),
+              ServiceCard(icon: Icons.qr_code_2_rounded, color: NColors.deepEmerald, title: tr('Sonuçlarım'),
+                  subtitle: tr('Öğrenci ve veli: karekodlu sonuç kartını okutun, sonuç bu cihazda açılır'),
+                  onTap: () => push(const ResultsInboxScreen())),
               ServiceCard(section: Section.music, title: tr('Müzik'),
                   subtitle: tr('Ünlü bestecilerin telifsiz eserleri: çalışırken arka planda dinleyin'),
                   onTap: () => push(const MusicScreen())),

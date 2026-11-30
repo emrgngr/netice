@@ -33,6 +33,7 @@ import 'grade_export_screen.dart';
 import 'id_fields_picker.dart';
 import 'open_scores_screen.dart';
 import 'report_preview_screen.dart';
+import 'results_publish_screen.dart';
 import 'student_detail_screen.dart';
 import 'student_bundle_screen.dart';
 import '../reports/student_bundle.dart' show StudentDoc;
@@ -497,6 +498,7 @@ class ExamScreen extends StatelessWidget {
       _Action(Icons.assignment_ind_outlined, tr('Kişiye özel tekrar testi'), () => openPersonalReview(context, exam)),
       _Action(Icons.content_copy_rounded, tr('Eşdeğer telafi sınavı'), makeup),
       _Action(Icons.forward_to_inbox_rounded, tr('Velilere toplu gönder'), () => openBulkParentSend(context, exam)),
+      _Action(Icons.qr_code_2_rounded, tr('Sonuçlarım karekodu'), () => ResultsPublishScreen.open(context, exam)),
       _Action(Icons.hub_outlined, exam.isCommon ? tr('Ortak sınav') : tr('Ortak sınav yap'), () => openCommonExamMenu(context, exam)),
       if (!exam.isMultiSubject)
         _Action(Icons.view_column_outlined, tr('Deneme sınavı yap (ders bölümleri)'), () => SectionsScreen.open(context, exam.id)),

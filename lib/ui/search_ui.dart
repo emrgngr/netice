@@ -48,6 +48,8 @@ import 'students_screen.dart';
 import 'template_screen.dart';
 import 'term_screen.dart';
 import 'theme.dart';
+import 'results_inbox_screen.dart';
+import 'results_publish_screen.dart';
 import 'video_guide_screen.dart';
 import 'why_screen.dart';
 import 'widgets.dart';
@@ -218,6 +220,12 @@ List<SearchEntry> featureEntries() => [
       _Target(exam: (c, e) => openCardsPreview(c, e), icon: Icons.badge_rounded)),
   _feature(tr('Velilere gönder'), tr('Sonuçları WhatsApp ya da e-postayla iletin'), 'veli whatsapp e-posta gonder sms parent',
       _Target(exam: openBulkParentSend, icon: Icons.send_rounded)),
+  _feature(tr('Sonuçlarım'), tr('Öğrenci ve veli: karekodlu sonuç kartını okutun, sonuç bu cihazda açılır'),
+      'sonuclarim ogrenci veli sonuc karekod okut kart sifre results',
+      _Target(page: () => const ResultsInboxScreen(), icon: Icons.qr_code_scanner_rounded)),
+  _feature(tr('Sonuçlarım karekodu'), tr('Her öğrenciye sonucunu taşıyan şifreli karekod; sunucu yok'),
+      'sonuclarim karekod qr ogrenci sonuc sayfasi sifre kart telefon site results',
+      _Target(exam: (c, e) => ResultsPublishScreen.open(c, e), icon: Icons.qr_code_2_rounded)),
   _feature(tr('Notları aktar'), tr('Google Classroom ya da Moodle'), 'classroom moodle not aktar gonder export',
       _Target(exam: openGradeExport, icon: Icons.upload_rounded)),
   _feature(tr('Kişisel tekrar testi'), tr('Her öğrenciye yanlışlarından test'), 'tekrar test yanlis kisisel telafi review',
