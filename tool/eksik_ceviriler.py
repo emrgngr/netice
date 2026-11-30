@@ -250,11 +250,12 @@ def akademi(dil, uyg):
                              for i in range(len(b['ogrenecekler']))]
     if tr.get('sunum'):
         out['sunum'] = {k: c.get(f'_s|{k}') or eski.get('sunum', {}).get(k, v) for k, v in tr['sunum'].items()}
+    eski_album = {x[0]: x[1] for x in eski.get('album') or []}  # e-Okul süzüldüğü için sıra değil rapor adıyla
     for i, a in enumerate(out.get('album') or []):
         if f'_a|{i}' in c:
             a[1] = c[f'_a|{i}']
-        elif i < len(eski.get('album') or []):
-            a[1] = eski['album'][i][1]
+        elif a[0] in eski_album:
+            a[1] = eski_album[a[0]]
     yeni = []
     for sc in out['sahneler']:
         sid = sc['id']

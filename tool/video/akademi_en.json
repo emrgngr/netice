@@ -1555,6 +1555,19 @@
    "metin": "When you build a booklet on the computer, you pick questions on the left and preview them instantly on the right. You can also scan the PDFs from your scanner in bulk on the computer."
   },
   {
+   "id": "telefonsuz",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Institutions where smartphones are not used",
+   "adimlar": [
+    "Read forms from a scanned PDF",
+    "Hand out results with bulk printing",
+    "Review analysis on the smart board, no names"
+   ],
+   "ekran": "analiz",
+   "metin": "At military schools, police academies, police vocational colleges and gendarmerie schools, students don't use smartphones. Everything in Netice is done on a computer. When you choose the institution type in Institution details, ready-made letterheads, ranks and group names such as company or platoon are filled in. Scan the answer sheets as a multi-page PDF with the institution's scanner; Netice on the computer reads each page as a separate sheet. Print the results as one PDF with Bulk document printing and hand them out. On a smart board running Windows, or a computer connected to the board, open the analysis screen and review the question-by-question results with the class without showing names. No internet or account needed; the data stays on the institution's computer."
+  },
+  {
    "id": "yedek",
    "tur": "ekran",
    "bolum": 12,
@@ -1859,6 +1872,7 @@
   "b12": "d6388fdb79",
   "masaustu": "40dee4eb84",
   "masaustu_kitapcik": "d0a8dda9df",
+  "telefonsuz": "791d3f3c82",
   "yedek": "33e8440eb6",
   "yazi_tipi": "99c3af39c2",
   "rozet": "a255b0d353",

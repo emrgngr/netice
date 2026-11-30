@@ -1555,6 +1555,19 @@
    "metin": "Al preparar un cuadernillo en la computadora, elige las preguntas a la izquierda y ve la vista previa al instante a la derecha. También puede corregir en lote en la computadora los PDF que salen del escáner."
   },
   {
+   "id": "telefonsuz",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Instituciones donde no se usan smartphones",
+   "adimlar": [
+    "Lea las hojas desde un PDF escaneado",
+    "Reparta los resultados con la impresión masiva",
+    "Revise el análisis en la pizarra, sin nombres"
+   ],
+   "ekran": "analiz",
+   "metin": "En las escuelas militares, academias de policía, escuelas de formación policial y escuelas de gendarmería, los estudiantes no usan smartphones. Todo en Netice se hace en la computadora. Al elegir el tipo de institución en Datos de la institución, se cargan encabezados listos, grados y nombres de grupo como compañía o pelotón. Escanee las hojas de respuestas como PDF de varias páginas con el escáner de la institución; Netice en la computadora lee cada página como una hoja aparte. Imprima los resultados en un solo PDF con la Impresión masiva de documentos y repártalos. En una pizarra digital con Windows, o en una computadora conectada a la pizarra, abra la pantalla de análisis y revise el acierto pregunta por pregunta con la clase sin mostrar nombres. No se necesita internet ni cuenta; los datos se quedan en la computadora de la institución."
+  },
+  {
    "id": "yedek",
    "tur": "ekran",
    "bolum": 12,
@@ -1859,6 +1872,7 @@
   "b12": "d6388fdb79",
   "masaustu": "40dee4eb84",
   "masaustu_kitapcik": "d0a8dda9df",
+  "telefonsuz": "791d3f3c82",
   "yedek": "33e8440eb6",
   "yazi_tipi": "99c3af39c2",
   "rozet": "a255b0d353",
