@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../core/font_downloads.dart';
 import '../core/fonts.dart';
+import 'font_library_screen.dart';
 import '../l10n/l10n.dart';
 import '../main.dart';
 import 'school_screen.dart';
@@ -58,9 +60,9 @@ class FontSettingsCard extends StatelessWidget {
                       GestureDetector(
                         onTap: () => store.setUiTextScale(AppTextSize.values[k]),
                         child: Container(
-                          width: 10.0 + k * 2,
-                          height: 10.0 + k * 2,
-                          margin: const EdgeInsets.symmetric(horizontal: 4),
+                          width: 8.0 + k * 1.5,
+                          height: 8.0 + k * 1.5,
+                          margin: const EdgeInsets.symmetric(horizontal: 3),
                           decoration: BoxDecoration(
                             shape: BoxShape.circle,
                             color: k <= i ? NColors.emerald : t.colorScheme.outlineVariant,
@@ -133,8 +135,10 @@ class FontSettingsCard extends StatelessWidget {
   }
 }
 
-/// Yazı tiplerini kendi yazılarıyla gösteren seçim kartları.
-class FontPicker extends StatelessWidget {
+/// Yazı tiplerini kendi yazılarıyla gösteren seçim kartları: gruplar
+/// (sade, tırnaklı, el yazısı…), "tümünü göster" ve 1.700'ü aşkın yazı
+/// tipinin bulunduğu kütüphane.
+class FontPicker extends StatefulWidget {
   const FontPicker({super.key, required this.selected, required this.onSelected, this.extra});
 
   final String selected;
@@ -144,9 +148,64 @@ class FontPicker extends StatelessWidget {
   final (String, String)? extra;
 
   @override
+  State<FontPicker> createState() => _FontPickerState();
+}
+
+/// Grup süzgeci: null tümü, 'easy' kolay okunur, yoksa AppFontCategory adı.
+bool fontMatches(AppFont f, String? group) => switch (group) {
+      null => true,
+      'easy' => f.easy,
+      _ => f.category.name == group,
+    };
+
+List<(String?, String)> fontGroups() => [
+      (null, tr('Tümü')),
+      for (final c in AppFontCategory.values) (c.name, c.label),
+      ('easy', tr('Kolay okunur')),
+    ];
+
+/// Seçilen yazı tipi internetten indirilecekse bekleme penceresiyle indirir.
+/// Başarılıysa true.
+Future<bool> prepareFont(BuildContext context, AppFont f) async {
+  if (!f.online || FontDownloads.isRegistered(f)) return true;
+  final messenger = ScaffoldMessenger.maybeOf(context);
+  final nav = Navigator.of(context);
+  var open = true;
+  showDialog<void>(
+    context: context,
+    barrierDismissible: false,
+    builder: (_) => AlertDialog(
+      content: Row(children: [
+        const SizedBox(width: 28, height: 28, child: CircularProgressIndicator(strokeWidth: 3)),
+        const SizedBox(width: 18),
+        Expanded(child: Text(tr('{0} indiriliyor…', [f.name]))),
+      ]),
+    ),
+  ).whenComplete(() => open = false);
+  final ok = await FontDownloads.ensure(f);
+  if (open) nav.pop();
+  if (!ok) {
+    messenger?.showSnackBar(SnackBar(content: Text(tr('Yazı tipi indirilemedi. İnternet bağlantısını kontrol edip yeniden deneyin.'))));
+  }
+  return ok;
+}
+
+class _FontPickerState extends State<FontPicker> {
+  String? _group;
+  bool _all = false;
+
+  Future<void> _choose(String key) async {
+    final f = AppFont.of(key);
+    if (key.isNotEmpty && !await prepareFont(context, f)) return;
+    widget.onSelected(key);
+  }
+
+  @override
   Widget build(BuildContext context) {
     final t = Theme.of(context);
     final dark = t.brightness == Brightness.dark;
+    final selected = widget.selected;
+    final green = dark ? const Color(0xFF0E9F6E) : NColors.emerald;
     Widget tile(String key, String name, String? family, String hint) {
       final on = key == selected;
       // Yeşil zeminde yazı daima beyaz.
@@ -155,14 +214,14 @@ class FontPicker extends StatelessWidget {
         selected: on,
         button: true,
         child: Material(
-          color: on ? (dark ? const Color(0xFF0E9F6E) : NColors.emerald) : t.colorScheme.surface,
+          color: on ? green : t.colorScheme.surface,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(18),
             side: BorderSide(color: on ? Colors.transparent : t.colorScheme.outlineVariant, width: 1.2),
           ),
           clipBehavior: Clip.antiAlias,
           child: InkWell(
-            onTap: () => onSelected(key),
+            onTap: () => _choose(key),
             child: Padding(
               padding: const EdgeInsets.fromLTRB(12, 10, 10, 10),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -171,9 +230,9 @@ class FontPicker extends StatelessWidget {
                     child: FittedBox(
                       fit: BoxFit.scaleDown,
                       alignment: AlignmentDirectional.centerStart,
-                      child: Text('Aa Şğ',
+                      child: Text(fontSample(),
                           maxLines: 1,
-                          style: TextStyle(fontFamily: family, fontSize: 22, fontWeight: FontWeight.w700, color: ink, height: 1.1)),
+                          style: TextStyle(fontFamily: family, fontSize: 22, fontWeight: FontWeight.w700, color: ink, height: 1.15)),
                     ),
                   ),
                   if (on) const Icon(Icons.check_circle_rounded, color: Colors.white, size: 20),
@@ -194,13 +253,71 @@ class FontPicker extends StatelessWidget {
       );
     }
 
+    final lang = L10n.code;
+    final fonts = [for (final f in AppFont.bundled) if (f.supports(lang) && fontMatches(f, _group)) f];
+    final sel = AppFont.of(selected);
+    // Kütüphaneden seçilen ya da süzgece uymayan seçili yazı tipi başta görünsün.
+    final showSel = selected.isNotEmpty && !fonts.any((f) => f.key == sel.key);
     return LayoutBuilder(builder: (context, c) {
       final cols = c.maxWidth >= 720 ? 4 : (c.maxWidth >= 430 ? 3 : 2);
       final w = (c.maxWidth - (cols - 1) * 10) / cols;
-      return Wrap(spacing: 10, runSpacing: 10, children: [
-        if (extra != null)
-          SizedBox(width: w, child: tile(extra!.$1, extra!.$2, null, tr('Kurum bilgilerinde seçilen yazı'))),
-        for (final f in AppFont.all) SizedBox(width: w, child: tile(f.key, f.shortName, f.family, f.hint)),
+      final limit = cols * 3;
+      final shown = _all ? fonts : fonts.take(limit).toList();
+      return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: Row(children: [
+            for (final (g, label) in fontGroups())
+              Padding(
+                padding: const EdgeInsetsDirectional.only(end: 8),
+                child: ChoiceChip(
+                  label: Text(label),
+                  selected: _group == g,
+                  showCheckmark: false,
+                  selectedColor: green,
+                  labelStyle: TextStyle(fontWeight: FontWeight.w700, color: _group == g ? Colors.white : t.colorScheme.onSurface),
+                  onSelected: (_) => setState(() {
+                    _group = g;
+                    _all = false;
+                  }),
+                ),
+              ),
+          ]),
+        ),
+        const SizedBox(height: 12),
+        Wrap(spacing: 10, runSpacing: 10, children: [
+          if (widget.extra != null)
+            SizedBox(width: w, child: tile(widget.extra!.$1, widget.extra!.$2, null, tr('Varsayılan yazı tipi'))),
+          if (showSel)
+            SizedBox(
+                width: w,
+                child: tile(sel.key, sel.shortName, FontDownloads.isRegistered(sel) ? sel.family : null, sel.hint)),
+          for (final f in shown) SizedBox(width: w, child: tile(f.key, f.shortName, f.family, f.hint)),
+        ]),
+        if (fonts.isEmpty)
+          Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: Text(tr('Bu grupta bu dilin harflerini taşıyan hazır yazı tipi yok; kütüphaneden indirebilirsiniz.'),
+                style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.65))),
+          ),
+        if (fonts.length > limit)
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: TextButton.icon(
+              onPressed: () => setState(() => _all = !_all),
+              icon: Icon(_all ? Icons.expand_less_rounded : Icons.expand_more_rounded),
+              label: Text(_all ? tr('Daha az göster') : tr('Tümünü göster ({0})', [fonts.length])),
+            ),
+          ),
+        const SizedBox(height: 6),
+        OutlinedButton.icon(
+          onPressed: () async {
+            final k = await FontLibraryScreen.pick(context, selected: selected);
+            if (k != null && mounted) widget.onSelected(k);
+          },
+          icon: const Icon(Icons.travel_explore_rounded),
+          label: Text(tr('Yazı tipi kütüphanesi: {0} yazı tipi', ['1.800+'])),
+        ),
       ]);
     });
   }

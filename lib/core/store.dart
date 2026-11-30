@@ -514,7 +514,7 @@ class AppStore extends ChangeNotifier {
     final tm = j['themeMode'];
     if (tm == 'system' || tm == 'light' || tm == 'dark') themeMode = tm as String;
     final uf = j['uiFont'];
-    uiFont = uf is String && AppFont.keys.contains(uf) ? uf : 'netice';
+    uiFont = uf is String && AppFont.isValid(uf) ? uf : 'netice';
     final us = j['uiTextScale'];
     uiTextScale = us is num ? AppTextSize.snap(us.toDouble()) : 1.0;
     language = j['language'] as String? ?? language;
@@ -638,7 +638,7 @@ class AppStore extends ChangeNotifier {
 
   /// Uygulamanın yazı tipini değiştirir (bütün ekranlar yeniden çizilir).
   void setUiFont(String key) {
-    if (key == uiFont || !AppFont.keys.contains(key)) return;
+    if (key == uiFont || !AppFont.isValid(key)) return;
     uiFont = key;
     _changed();
   }

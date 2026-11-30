@@ -6,6 +6,7 @@ import '../main.dart';
 import '../core/pro.dart';
 import '../core/titles.dart';
 import '../core/letterheads.dart';
+import 'font_settings.dart';
 import 'pro_screen.dart';
 import 'service_cards.dart';
 import 'widgets.dart';
@@ -501,25 +502,15 @@ class _SchoolScreenState extends State<SchoolScreen> {
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Padding(
             padding: const EdgeInsets.only(right: 8),
-            child: DropdownButtonFormField<String>(
-              initialValue: _font,
-              isExpanded: true,
-              decoration: InputDecoration(labelText: tr('Yazı tipi'), prefixIcon: const Icon(Icons.font_download_outlined)),
-              items: [
-                for (final f in SchoolInfo.fontFamilies)
-                  DropdownMenuItem(
-                    value: f,
-                    child: Text(SchoolInfo.fontLabel(f),
-                        overflow: TextOverflow.ellipsis,
-                        style: TextStyle(fontFamily: AppFont.of(f).family)),
-                  ),
-              ],
-              onChanged: (v) => setState(() => _font = v ?? _font),
-            ),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              Text(tr('Yazı tipi'), style: const TextStyle(fontWeight: FontWeight.w700)),
+              const SizedBox(height: 8),
+              FontPicker(selected: _font, onSelected: (k) => setState(() => _font = k)),
+            ]),
           ),
           const SizedBox(height: 8),
-          size(tr('Başlık puntosu'), _hSize, 8, 16, (v) => _hSize = v),
-          size(tr('İmza puntosu'), _sSize, 7, 14, (v) => _sSize = v),
+          size(tr('Başlık puntosu'), _hSize, 6, 28, (v) => _hSize = v),
+          size(tr('İmza puntosu'), _sSize, 6, 20, (v) => _sSize = v),
           const SizedBox(height: 4),
           Text(tr('Başlık karakteri')),
           const SizedBox(height: 8),

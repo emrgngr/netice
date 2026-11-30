@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:netice/core/font_downloads.dart';
 import 'package:netice/core/fonts.dart';
 import 'package:netice/core/models.dart';
 import 'package:netice/core/store.dart';
@@ -35,5 +36,29 @@ void main() {
     }
     expect(SchoolInfo.fontFamilies, AppFont.keys);
     expect(AppFont.of('yok').key, 'netice');
+  });
+
+  test('yazı tipi kütüphanesi listesi okunur; dil ve grup süzgeci', () async {
+    final list = await FontCatalog.load();
+    expect(list.length, greaterThan(1500));
+    final cairo = AppFont.of('cairo');
+    expect(cairo.supports('ar'), isTrue);
+    expect(AppFont.of('hind').supports('hi'), isTrue);
+    expect(AppFont.bundled.where((f) => f.supports('tr')).length, greaterThan(50));
+    expect(list.where((f) => f.supports('ja')).length, greaterThan(20));
+    expect(list.where((f) => f.supports('ko')).length, greaterThan(20));
+    final g = AppFont.of('g:Noto Sans KR');
+    expect(g.online, isTrue);
+    expect(g.supports('ko'), isTrue);
+    expect(AppFont.isValid('g:Noto Sans KR'), isTrue);
+    // Benzersiz anahtarlar.
+    expect(AppFont.keys.toSet().length, AppFont.keys.length);
+  });
+
+  test('indirilemeyen kütüphane yazı tipiyle rapor yine de üretilir', () async {
+    FontDownloads.dir = Directory.systemTemp.createTempSync('indirilen');
+    FontDownloads.allowNetwork = false;
+    final theme = await pdfTheme('g:Bilinmeyen Yazı');
+    expect(theme.defaultTextStyle.font, isNotNull);
   });
 }

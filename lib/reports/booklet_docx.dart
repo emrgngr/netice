@@ -148,7 +148,7 @@ Uint8List buildBookletDocx(
   bool answerKey = true,
 }) {
   final o = plan.options;
-  final fs = o.fontSize.clamp(8.0, 16.0);
+  final fs = o.fontSize.clamp(6.0, 24.0);
   final d = _Doc(fs, L10n.rtl);
   final (pageW, pageH) = switch (o.paper) {
     PaperSize.a4 => (11906, 16838),
@@ -181,7 +181,7 @@ Uint8List buildBookletDocx(
       d.para('', after: 60);
     }
     final title = o.title.trim().isEmpty ? tr('Soru kitapçığı') : o.title.trim();
-    d.para(d.run(title, bold: true, size: o.titleSize.clamp(9.0, 30.0)), align: 'center', after: 40);
+    d.para(d.run(title, bold: true, size: o.titleSize.clamp(8.0, 36.0)), align: 'center', after: 40);
     if (o.subtitle.trim().isNotEmpty) d.para(d.run(o.subtitle.trim(), size: fs + 1), align: 'center', after: 40);
     final info = [
       L10n.date(date),

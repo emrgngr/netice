@@ -727,29 +727,26 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         if (_o.coverPage) ..._coverOptions(t),
       ]),
       _section(Icons.font_download_outlined, tr('Yazı tipi ve punto'), [
-        if (kids)
-          Text(tr('Çocuk şablonunda harfleri karışmayan Andika yazısı kullanılır.'),
-              style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.65)))
-        else
-          FontPicker(
-            selected: _o.fontFamily,
-            extra: ('', tr('Kurum yazı tipi')),
-            onSelected: (k) => _setO(_o.copyWith(fontFamily: k)),
-          ),
+        FontPicker(
+          selected: _o.fontFamily,
+          // Çocuk şablonunda varsayılan, harfleri karışmayan Andika.
+          extra: ('', kids ? tr('Andika (çocuk şablonu)') : tr('Kurum yazı tipi')),
+          onSelected: (k) => _setO(_o.copyWith(fontFamily: k)),
+        ),
         const SizedBox(height: 12),
         PointStepper(
           label: tr('Soru yazısı'),
-          value: kids ? _o.fontSize.clamp(12, 18).toDouble() : _o.fontSize.clamp(8, 14).toDouble(),
-          min: kids ? 12 : 8,
-          max: kids ? 18 : 14,
+          value: kids ? _o.fontSize.clamp(10, 28).toDouble() : _o.fontSize.clamp(6, 24).toDouble(),
+          min: kids ? 10 : 6,
+          max: kids ? 28 : 24,
           onChanged: (v) => _setO(_o.copyWith(fontSize: v)),
         ),
         if (!kids)
           PointStepper(
             label: tr('Başlık'),
-            value: _o.titleSize.clamp(9, 22).toDouble(),
-            min: 9,
-            max: 22,
+            value: _o.titleSize.clamp(8, 36).toDouble(),
+            min: 8,
+            max: 36,
             onChanged: (v) => _setO(_o.copyWith(titleSize: v)),
           ),
       ]),
