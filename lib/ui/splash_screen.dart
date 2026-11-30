@@ -8,6 +8,7 @@ import 'package:material_ui/material_ui.dart';
 import '../core/store.dart';
 import '../main.dart';
 
+import 'splash_styles.dart';
 import 'theme.dart';
 import '../l10n/l10n.dart';
 
@@ -39,7 +40,13 @@ class SplashScreen extends StatefulWidget {
   /// Önizleme için animasyonu belirli bir anda dondurur (0..1).
   final double? freezeAt;
 
-  const SplashScreen({super.key, required this.next, this.night, this.freezeAt});
+  /// Açılış sahnesi: 'klasik' (bugünkü) ya da [SplashScene.styles] içinden biri.
+  static String defaultStyle = 'tarama';
+
+  /// Önizleme için sahne seçimi; null ise [defaultStyle].
+  final String? style;
+
+  const SplashScreen({super.key, required this.next, this.night, this.freezeAt, this.style});
 
   static bool isNightNow([DateTime? now]) {
     final h = (now ?? DateTime.now()).hour;
@@ -85,6 +92,10 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   /// ekran kartı bunları animasyon başlamadan hazırlar; aksi hâlde her yeni
   /// efekt ilk göründüğü anda kısa bir takılma yapıyordu (özellikle Windows).
   bool _warm = true;
+
+  /// Ön ısıtmada çizilen anlar.
+  List<double> get _warmTimes =>
+      (widget.style ?? SplashScreen.defaultStyle) == 'klasik' ? const [0.8] : const [0.12, 0.45, 0.53, 0.8];
 
   @override
   void initState() {
@@ -167,13 +178,24 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
         builder: (context, _) => Stack(fit: StackFit.expand, children: [
           _scene(_c.value, p, ink),
           // Efektleri önceden hazırlamak için (bkz. [_warm]); göz fark etmez.
-          if (_warm) IgnorePointer(child: Opacity(opacity: 0.01, child: _scene(0.8, p, ink))),
+          // Sahnenin her evresi (giriş saydamlığı, tarama ışığı, harf etiketleri,
+          // "Okundu" rozeti, ışık şeridi, yazı) ayrı anlarda göründüğü için
+          // hepsi ayrı ayrı ısıtılır.
+          if (_warm)
+            for (final w in _warmTimes)
+              IgnorePointer(child: Opacity(opacity: 0.01, child: _scene(w, p, ink))),
         ]),
       ),
     );
   }
 
   Widget _scene(double t, _Palette p, Color ink) {
+    final style = widget.style ?? SplashScreen.defaultStyle;
+    if (style != 'klasik') return SplashScene(style: style, t: t, night: _night);
+    return _klasik(t, p, ink);
+  }
+
+  Widget _klasik(double t, _Palette p, Color ink) {
           double seg(double a, double b, [Curve c = Curves.easeOutCubic]) =>
               c.transform(((t - a) / (b - a)).clamp(0.0, 1.0));
           final tileIn = seg(0.04, 0.30, Curves.easeOutBack);
@@ -244,28 +266,6 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
                           color: ink.withValues(alpha: 0.6))),
                 ),
               ]),
-            ),
-            Positioned(
-              left: 24,
-              right: 24,
-              bottom: 64,
-              child: Opacity(
-                opacity: seg(0.74, 0.92) * (1 - out),
-                child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-                  Icon(Icons.lock_outline_rounded, size: 13, color: ink.withValues(alpha: 0.5)),
-                  const SizedBox(width: 6),
-                  Flexible(
-                    child: Text([tr('Çevrimdışı çalışır · Verileriniz bu cihazda kalır'), tr('Üçüncü taraf reklam yok · Sizi izleyen reklam ağı yok')].join('\n'),
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                            fontFamily: 'PlusJakartaSans',
-                            fontSize: 12,
-                            height: 1.5,
-                            fontWeight: FontWeight.w600,
-                            color: ink.withValues(alpha: 0.5))),
-                  ),
-                ]),
-              ),
             ),
             Positioned(
               left: 0,

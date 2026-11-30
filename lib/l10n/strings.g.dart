@@ -3624,6 +3624,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… and {0} more outcomes',
     '… ve {0} tane daha': '… and {0} more',
     '… ve {0} öğrenci daha': '… and {0} more students',
+    'Okundu': 'Read',
+    'Optik form': 'Answer sheet',
+    'Karne': 'Report card',
   },
   'az': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Netice ilə hazırlanıb. Siz də sınayın: {0}',
@@ -7247,6 +7250,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… və daha {0} nəticə',
     '… ve {0} tane daha': '… və daha {0}',
     '… ve {0} öğrenci daha': '… və daha {0} şagird',
+    'Okundu': 'Oxundu',
+    'Optik form': 'Optik forma',
+    'Karne': 'Karne',
   },
   'de': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Erstellt mit Netice. Probieren Sie es aus: {0}',
@@ -10870,6 +10876,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… und {0} weitere Lernziele',
     '… ve {0} tane daha': '… und {0} weitere',
     '… ve {0} öğrenci daha': '… und {0} weitere Schüler',
+    'Okundu': 'Erkannt',
+    'Optik form': 'Antwortbogen',
+    'Karne': 'Zeugnis',
   },
   'ar': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— أعد باستخدام Netice. جربه أنت أيضا: {0}',
@@ -14493,6 +14502,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '... و{0} ناتج تعلم آخر',
     '… ve {0} tane daha': 'و{0} أخرى',
     '… ve {0} öğrenci daha': '... و{0} طلاب آخرون',
+    'Okundu': 'تمت القراءة',
+    'Optik form': 'ورقة الإجابة',
+    'Karne': 'كشف الدرجات',
   },
   'es': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Hecho con Netice. Pruébalo tú también: {0}',
@@ -18116,6 +18128,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… y {0} resultados más',
     '… ve {0} tane daha': '… y {0} más',
     '… ve {0} öğrenci daha': '… y {0} alumnos más',
+    'Okundu': 'Leído',
+    'Optik form': 'Hoja de respuestas',
+    'Karne': 'Boletín',
   },
   'ru': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Сделано в Netice. Попробуйте и вы: {0}',
@@ -21739,6 +21754,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… и ещё {0} результатов',
     '… ve {0} tane daha': '… и ещё {0}',
     '… ve {0} öğrenci daha': '… и ещё {0} учеников',
+    'Okundu': 'Считано',
+    'Optik form': 'Бланк ответов',
+    'Karne': 'Табель',
   },
   'it': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Creato con Netice. Provalo anche tu: {0}',
@@ -25362,6 +25380,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… e altri {0} obiettivi',
     '… ve {0} tane daha': '… e altri {0}',
     '… ve {0} öğrenci daha': '… e altri {0} studenti',
+    'Okundu': 'Letto',
+    'Optik form': 'Foglio risposte',
+    'Karne': 'Pagella',
   },
   'fr': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Réalisé avec Netice. Essayez-le vous aussi : {0}',
@@ -28985,6 +29006,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… et {0} objectifs de plus',
     '… ve {0} tane daha': '… et {0} de plus',
     '… ve {0} öğrenci daha': '… et {0} élèves de plus',
+    'Okundu': 'Lu',
+    'Optik form': 'Grille de réponses',
+    'Karne': 'Bulletin',
   },
   'zh': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— 由 Netice 制作。您也来试试：{0}',
@@ -32608,6 +32632,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… 还有 {0} 个学习目标',
     '… ve {0} tane daha': '…… 另有 {0} 项',
     '… ve {0} öğrenci daha': '…… 还有 {0} 名学生',
+    'Okundu': '已识别',
+    'Optik form': '答题卡',
+    'Karne': '成绩单',
   },
   'ja': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Netice で作成しました。ぜひお試しください：{0}',
@@ -36231,6 +36258,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… ほか{0}件の学習目標',
     '… ve {0} tane daha': '…ほか {0} 件',
     '… ve {0} öğrenci daha': '… ほか {0} 人',
+    'Okundu': '読み取り完了',
+    'Optik form': 'マークシート',
+    'Karne': '成績表',
   },
   'pt': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Feito com o Netice. Experimente você também: {0}',
@@ -39854,6 +39884,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… e mais {0} habilidades',
     '… ve {0} tane daha': '… e mais {0}',
     '… ve {0} öğrenci daha': '… e mais {0} alunos',
+    'Okundu': 'Lido',
+    'Optik form': 'Folha de respostas',
+    'Karne': 'Boletim',
   },
   'hi': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Netice से बनाया गया। आप भी आज़माएँ: {0}',
@@ -43477,6 +43510,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… और {0} अधिगम परिणाम',
     '… ve {0} tane daha': '… और {0}',
     '… ve {0} öğrenci daha': '… और {0} अन्य छात्र',
+    'Okundu': 'पढ़ा गया',
+    'Optik form': 'उत्तर पत्रक',
+    'Karne': 'रिपोर्ट कार्ड',
   },
   'id': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Dibuat dengan Netice. Coba sendiri: {0}',
@@ -47100,6 +47136,9 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… dan {0} capaian lainnya',
     '… ve {0} tane daha': '… dan {0} lainnya',
     '… ve {0} öğrenci daha': '… dan {0} siswa lainnya',
+    'Okundu': 'Terbaca',
+    'Optik form': 'Lembar jawaban',
+    'Karne': 'Rapor',
   },
   'ko': {
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Netice로 만들었습니다. 직접 사용해 보세요: {0}',
@@ -50723,5 +50762,8 @@ const Map<String, Map<String, String>> translations = {
     '… ve {0} kazanım daha': '… 외 성취기준 {0}개',
     '… ve {0} tane daha': '… 외 {0}개',
     '… ve {0} öğrenci daha': '… 외 {0}명',
+    'Okundu': '판독 완료',
+    'Optik form': '답안지',
+    'Karne': '성적표',
   },
 };
