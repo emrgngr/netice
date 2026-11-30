@@ -7,7 +7,7 @@ import 'package:material_ui/material_ui.dart';
 import '../core/models.dart';
 import '../core/phone_link.dart';
 import '../core/scoring.dart';
-import '../core/store.dart' show ScanStatus, specFor;
+import '../core/store.dart' show BulkScan, ScanStatus, specFor;
 import '../main.dart';
 import '../omr/form_layout.dart';
 import '../omr/frame_quality.dart';
@@ -15,6 +15,7 @@ import '../omr/omr_reader.dart';
 import '../omr/sheet_reader.dart';
 import '../omr/kid_layout.dart';
 import '../omr/serial_scanner.dart';
+import 'bulk_scan_ui.dart';
 import 'scan_feedback.dart';
 import 'exam_screen.dart';
 import 'review_screen.dart' show autoMatchNote, unmatchedReason;
@@ -34,10 +35,18 @@ class CameraScanScreen extends StatefulWidget {
   /// ekranı ikinci kez açılmaz; geri tuşu tek basışta öncekine gider).
   final bool fromExam;
 
+  /// Tüm sınıfların toplu okunması: okunacak sınıfların sınavları
+  /// (null = yalnız [examId] sınıfı).
+  final List<String>? classIds;
+
+  /// Toplu okumada formdaki sınav kodu sınıfı belirlesin mi.
+  final bool trustCode;
+
   /// Telefondan bilgisayara okutma: kâğıtlar bu telefonda kaydedilmez,
   /// okunur okunmaz Wi-Fi ile bilgisayara gönderilir ([examId] kullanılmaz).
   final PhoneLinkSession? remote;
-  const CameraScanScreen({super.key, required this.examId, this.fromExam = false, this.remote});
+  const CameraScanScreen(
+      {super.key, required this.examId, this.fromExam = false, this.classIds, this.trustCode = false, this.remote});
 
   @override
   State<CameraScanScreen> createState() => _CameraScanScreenState();
@@ -212,9 +221,18 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
     });
   }
 
+  /// Toplu okumada sınıfların sınavları (yoksa null).
+  List<Exam>? get _group {
+    final ids = widget.classIds;
+    if (ids == null || ids.length < 2) return null;
+    final store = StoreScope.of(context);
+    return [for (final id in ids) ?store.examById(id)];
+  }
+
   void _accept(Exam exam, OmrResult r) {
     final store = StoreScope.of(context);
-    final sheet = store.addScan(exam, r);
+    final group = _group;
+    final sheet = store.addScan(exam, r, bulk: group == null ? null : BulkScan(group, trustCode: widget.trustCode));
     final status = store.lastScanStatus;
     if (status == ScanStatus.duplicate) {
       ScanFeedback.duplicate(store);
@@ -231,7 +249,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
         if (jpeg != null) store.attachSheetImage(sheet, jpeg);
       });
     }
-    if (sheet.examId != exam.id) {
+    if (sheet.examId != exam.id && group == null) {
       toast(context, tr('Bu kâğıt "{0}" sınavına ait; oraya kaydedildi.', [store.examById(sheet.examId)?.name]));
     }
     if (status == ScanStatus.conflict) {
@@ -240,6 +258,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
     // Numarası eksik kâğıtlar sınıf listesinden tamamlanır (bu kâğıt ya da
     // daha önce eşleşmeyen bir kâğıt: kalan tek öğrenci gibi).
     final found = store.resolveUnmatched(store.examById(sheet.examId) ?? exam);
+    if (group != null) found.addAll(store.resolveUnplaced(group));
     final current = found[sheet] ?? sheet;
     final unknown = current.studentId == null;
     if (unknown) {
@@ -253,11 +272,16 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
     setState(() {
       _lastSheet = current;
       _sessionCount++;
-      _hint = unknown
-          ? tr('Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı')
-          : status == ScanStatus.replaced
-              ? tr('Yeniden okundu · önceki okumanın yerine geçti')
-              : tr('Okundu · sıradaki kâğıdı koyun');
+      final cls = store.examById(current.examId)?.className ?? '';
+      _hint = current.unplaced
+          ? tr('Sınıfı bulunamadı · kâğıt ayrı listede bekliyor')
+          : unknown
+              ? tr('Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı')
+              : status == ScanStatus.replaced
+                  ? tr('Yeniden okundu · önceki okumanın yerine geçti')
+                  : group != null
+                      ? tr('Okundu · {0} sınıfına yerleşti · sıradakini koyun', [cls])
+                      : tr('Okundu · sıradaki kâğıdı koyun');
       _warn = unknown;
     });
   }
@@ -442,9 +466,12 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
     final remote = widget.remote;
     if (remote != null) return _buildRemote(context, remote);
     final exam = store.examById(widget.examId)!;
-    final read = store.sheetsOf(exam.id).length;
-    final total = store.studentsOf(exam.className).length;
-    final review = store.sheetsOf(exam.id).where((s) => s.needsReview).length;
+    final group = _group;
+    final all = group ?? [exam];
+    final read = all.fold<int>(0, (n, e) => n + store.sheetsOf(e.id).length);
+    final total = all.fold<int>(0, (n, e) => n + store.studentsOf(e.className).length);
+    final review = all.fold<int>(0, (n, e) => n + store.sheetsOf(e.id).where((s) => s.needsReview).length);
+    final lost = group == null ? 0 : store.unplacedIn(group).length;
     _reviewAtStart ??= review;
 
     return PopScope(
@@ -466,11 +493,14 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
               ),
               Expanded(
                 child: Column(children: [
-                  Text('${exam.className} · ${exam.name}',
+                  Text(group == null ? '${exam.className} · ${exam.name}' : '${exam.name} · ${tr('Tüm sınıflar')}',
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 16)),
-                  Text(tr('{0} soru · {1} şık', [exam.questionCount, exam.choiceCount]),
+                  Text(
+                      group == null
+                          ? tr('{0} soru · {1} şık', [exam.questionCount, exam.choiceCount])
+                          : tr('{0} sınıf · {1} soru · {2} şık', [group.length, exam.questionCount, exam.choiceCount]),
                       style: const TextStyle(color: Colors.white60, fontSize: 12)),
                 ]),
               ),
@@ -491,6 +521,18 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
               ),
               const SizedBox(width: 8),
               _Pill(text: tr('{0} okundu', ['$read${total > 0 ? ' / $total' : ''}'])),
+              if (group != null) ...[
+                const SizedBox(width: 8),
+                GestureDetector(
+                  key: const Key('sinif_ilerleme'),
+                  onTap: () => showBulkProgressSheet(context, group),
+                  child: _Pill(
+                    icon: lost > 0 ? Icons.help_outline_rounded : Icons.grid_view_rounded,
+                    iconColor: lost > 0 ? NColors.coral : NColors.emerald,
+                    text: lost > 0 ? tr('Sınıfı bulunamadı: {0}', [lost]) : tr('Sınıflar'),
+                  ),
+                ),
+              ],
             ]),
           ),
           // Kamera
@@ -506,7 +548,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
               ),
               child: _lastSheet == null
                   ? const SizedBox(height: 76, key: ValueKey('empty'))
-                  : _LastCard(key: ValueKey(_sessionCount), exam: exam, sheet: _lastSheet!),
+                  : _LastCard(key: ValueKey(_sessionCount), exam: exam, sheet: _lastSheet!, group: group),
             ),
           ),
           Padding(
@@ -520,7 +562,8 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
                     backgroundColor: Colors.white.withValues(alpha: 0.04),
                     minimumSize: const Size(0, 54),
                   ),
-                  onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => ScanScreen(examId: exam.id))),
+                  onPressed: () => Navigator.of(context).push(MaterialPageRoute(
+                      builder: (_) => ScanScreen(examId: exam.id, classIds: widget.classIds, trustCode: widget.trustCode))),
                   icon: Icon(review > 0 ? Icons.priority_high_rounded : Icons.photo_library_outlined),
                   label: Text(review > 0 ? 'Kontrol ($review)' : tr('Galeri / PDF')),
                 ),
@@ -620,13 +663,16 @@ class _RemoteCard extends StatelessWidget {
 class _LastCard extends StatelessWidget {
   final Exam exam;
   final Sheet sheet;
-  const _LastCard({super.key, required this.exam, required this.sheet});
+  final List<Exam>? group;
+  const _LastCard({super.key, required this.exam, required this.sheet, this.group});
 
   @override
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
     final st = store.studentById[sheet.studentId];
-    final r = Scorer.score(exam, sheet);
+    final placedIn = store.examById(sheet.examId) ?? exam;
+    final r = Scorer.score(placedIn, sheet);
+    final lost = group != null && sheet.unplaced;
     final warn = sheet.needsReview;
     // Öğrenci bulunamadı: kırmızı X, okunamayan bölge.
     final unknown = st == null;
@@ -649,12 +695,27 @@ class _LastCard extends StatelessWidget {
         const SizedBox(width: 12),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(st == null ? tr('Öğrenci tespit edilemedi') : '${st.fullName} · ${st.number}',
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(color: NColors.ink, fontWeight: FontWeight.w700, fontSize: 16)),
+            Row(children: [
+              if (group != null && !lost) ...[ClassBadge(placedIn.className), const SizedBox(width: 6)],
+              Expanded(
+                child: Text(
+                    lost
+                        ? tr('Sınıfı bulunamadı')
+                        : st == null
+                            ? tr('Öğrenci tespit edilemedi')
+                            : '${st.fullName} · ${st.number}',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(color: NColors.ink, fontWeight: FontWeight.w700, fontSize: 16)),
+              ),
+            ]),
             const SizedBox(height: 2),
-            if (unknown)
+            if (lost)
+              Text(unplacedReason(store, sheet, group!),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(color: Color(0xFFC2410C), fontWeight: FontWeight.w600))
+            else if (unknown)
               Text(tr('Okunamayan bölge: {0}', [unmatchedReason(store, sheet)]),
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
@@ -763,11 +824,13 @@ Uint8List? _rectifyFrame(_FrameJob j) {
   }
 }
 
-/// Telefonda kamera, masaüstünde dosya/PDF okuma ekranı.
-Route<void> scanRoute(String examId, {bool fromExam = false}) => MaterialPageRoute(
+/// Telefonda kamera, masaüstünde dosya/PDF okuma ekranı. [classIds] verilirse
+/// bu sınıfların kâğıtları birlikte (karışık) okutulur.
+Route<void> scanRoute(String examId, {bool fromExam = false, List<String>? classIds, bool trustCode = false}) =>
+    MaterialPageRoute(
       builder: (_) => (defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS)
-          ? CameraScanScreen(examId: examId, fromExam: fromExam)
-          : ScanScreen(examId: examId),
+          ? CameraScanScreen(examId: examId, fromExam: fromExam, classIds: classIds, trustCode: trustCode)
+          : ScanScreen(examId: examId, classIds: classIds, trustCode: trustCode),
     );
 
 /// Kullanılmayan değişken uyarısını önlemek için zamanlayıcı türü dışa açılır.

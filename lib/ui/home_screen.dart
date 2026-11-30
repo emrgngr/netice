@@ -34,6 +34,7 @@ import 'update_ui.dart';
 import 'exam_screen.dart';
 import 'logo.dart';
 import 'new_exam_screen.dart';
+import 'bulk_scan_ui.dart';
 import 'camera_scan_screen.dart';
 import 'student_detail_screen.dart';
 import 'students_screen.dart';
@@ -257,7 +258,8 @@ class _HomeScreenState extends State<HomeScreen> {
 }
 
 /// "Okut": tek sınav varsa doğrudan, birden çoksa sorarak okutmayı başlatır;
-/// hiç sınav yoksa yeni sınav ekranını açar.
+/// hiç sınav yoksa yeni sınav ekranını açar. Birden çok sınıfa verilen
+/// sınavlar için listenin başında "Tüm sınıfları toplu okut" seçeneği çıkar.
 Future<void> startScanFlow(BuildContext context) async {
   final store = StoreScope.of(context);
   // Telefonda: kâğıtları bilgisayardaki sınava okutma seçeneği de sunulur.
@@ -266,17 +268,33 @@ Future<void> startScanFlow(BuildContext context) async {
     Navigator.of(context).push(MaterialPageRoute(builder: (_) => const NewExamScreen()));
     return;
   }
-  Object? choice = store.exams.firstOrNull;
-  if (store.exams.length > 1 || mobile) {
-    choice = await showModalBottomSheet<Object>(
-      context: context,
-      showDragHandle: true,
-      isScrollControlled: true,
-      builder: (ctx) => SafeArea(
+  // Ortak sınav grupları (en az iki sınıf), ilk görüldükleri sırayla.
+  final groups = <List<Exam>>[];
+  final seen = <String>{};
+  for (final e in store.exams) {
+    final c = e.commonId;
+    if (c == null || seen.contains(c)) continue;
+    seen.add(c);
+    final g = store.classGroupOf(e);
+    if (g.length > 1) groups.add(g);
+  }
+  if (store.exams.length == 1 && !mobile) {
+    await startExamScan(context, store.exams.first);
+    return;
+  }
+  final picked = await showModalBottomSheet<Object>(
+    context: context,
+    showDragHandle: true,
+    isScrollControlled: true,
+    builder: (ctx) {
+      final t = Theme.of(ctx);
+      final dark = t.brightness == Brightness.dark;
+      return SafeArea(
         child: ConstrainedBox(
           constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(ctx).height * 0.8),
           child: ListView(
             shrinkWrap: true,
+            padding: const EdgeInsets.only(bottom: 12),
             children: [
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),
@@ -285,11 +303,39 @@ Future<void> startScanFlow(BuildContext context) async {
                   style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
                 ),
               ),
+              for (final g in groups)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(12, 2, 12, 6),
+                  child: Material(
+                    color: Colors.transparent,
+                    child: Ink(
+                      decoration: BoxDecoration(
+                        gradient: dark ? nightEmeraldGradient : emeraldGradient,
+                        borderRadius: BorderRadius.circular(20),
+                      ),
+                      child: ListTile(
+                        key: Key('toplu_${g.first.commonId}'),
+                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+                        leading: const Icon(Icons.dynamic_feed_rounded, color: Colors.white),
+                        title: Text(tr('{0} · tüm sınıfları toplu okut', [g.first.name]),
+                            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
+                        subtitle: Text(
+                          '${g.map((e) => e.className).join(', ')} · ${tr('{0} sınıf', [g.length])}',
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(color: Colors.white),
+                        ),
+                        trailing: const Icon(Icons.arrow_forward_rounded, color: Colors.white),
+                        onTap: () => Navigator.pop(ctx, (g.first, g)),
+                      ),
+                    ),
+                  ),
+                ),
               for (final e in store.exams)
                 ListTile(
                   title: Text(e.name),
                   subtitle: Text('${e.className} · ${tr('{0} soru', [e.questionCount])}'),
-                  onTap: () => Navigator.pop(ctx, e),
+                  onTap: () => Navigator.pop(ctx, (e, null)),
                 ),
               if (store.exams.isEmpty)
                 ListTile(
@@ -298,6 +344,7 @@ Future<void> startScanFlow(BuildContext context) async {
                   subtitle: Text(tr('Cevap anahtarıyla başlayın')),
                   onTap: () => Navigator.pop(ctx, 'new'),
                 ),
+              // Telefonda: kâğıtları bilgisayardaki sınava okutma.
               if (mobile) ...[
                 const Divider(height: 16),
                 ListTile(
@@ -311,16 +358,24 @@ Future<void> startScanFlow(BuildContext context) async {
             ],
           ),
         ),
-      ),
-    );
-  }
-  if (!context.mounted) return;
-  if (choice == 'pc') {
+      );
+    },
+  );
+  if (picked == null || !context.mounted) return;
+  if (picked == 'pc') {
     await PhoneLinkScreen.open(context);
-  } else if (choice == 'new') {
+    return;
+  }
+  if (picked == 'new') {
     await Navigator.of(context).push(MaterialPageRoute(builder: (_) => const NewExamScreen()));
-  } else if (choice is Exam) {
-    await Navigator.of(context).push(scanRoute(choice.id));
+    return;
+  }
+  if (picked is! (Exam, List<Exam>?)) return;
+  final (exam, group) = picked;
+  if (group != null) {
+    Navigator.of(context).push(scanRoute(exam.id, classIds: [for (final e in group) e.id], trustCode: store.bulkTrustCode));
+  } else {
+    Navigator.of(context).push(scanRoute(exam.id));
   }
 }
 
