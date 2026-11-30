@@ -44,7 +44,6 @@ class ScanScreen extends StatefulWidget {
   final bool trustCode;
 
   /// Yalnız önizleme görselleri için: "Telefondan al" panelinde bağlı telefon ve gelen kâğıt sayısı.
-  @visibleForTesting
   static (String, int)? debugPhone;
   const ScanScreen({super.key, required this.examId, this.preview, this.classIds, this.trustCode = false});
 
