@@ -4,6 +4,7 @@ import 'bank/bank_store.dart';
 import 'core/ad_admin.dart';
 import 'core/ads.dart';
 import 'core/cloud.dart';
+import 'core/font_downloads.dart';
 import 'core/fonts.dart';
 import 'core/pro.dart';
 import 'core/store.dart';
@@ -22,6 +23,12 @@ void main() {
   runApp(NeticeApp(store: store));
   store.load().then((_) async {
     store.applySavedLanguage();
+    // Kütüphaneden indirilmiş yazı tipi seçildiyse uygulamaya yüklensin
+    // (dosya yoksa internet varken yeniden indirilir).
+    for (final k in {store.uiFont, store.school.fontFamily}) {
+      final f = AppFont.of(k);
+      if (f.online) FontDownloads.ensure(f);
+    }
     ProService.instance.attach(store);
     // Ağır işler açılış animasyonu bitince başlar; animasyon sırasında ana
     // iş parçacığı boş kalsın, logo takılmadan oynasın.

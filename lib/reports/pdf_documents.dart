@@ -9,6 +9,7 @@ import 'package:pdf/src/pdf/font/arabic.dart' as arabic_text;
 import 'package:pdf/widgets.dart' as pw;
 
 import '../core/bloom.dart';
+import '../core/font_downloads.dart';
 import '../core/fonts.dart';
 import '../core/deneme.dart';
 import '../core/models.dart';
@@ -84,25 +85,37 @@ class _Fonts {
     ];
     final jakarta = await f('assets/fonts/PlusJakartaSans_400Regular.ttf');
     final jakartaBold = await f('assets/fonts/PlusJakartaSans_700Bold.ttf');
-    // Arapçada harflerin birleşmesi için Arap yazı tipi ana yazı tipi olmalı.
+    final font = AppFont.of(family);
+    // Seçilen yazı tipinin dosyaları (uygulamayla gelen ya da indirilen).
+    pw.Font? regular, bold, italic, boldItalic;
+    if (font.key != 'netice') {
+      if (font.online) await FontDownloads.ensure(font);
+      final r = await FontDownloads.bytes(font);
+      if (r != null) {
+        regular = pw.Font.ttf(ByteData.sublistView(r));
+        final b = await FontDownloads.bytes(font, bold: true);
+        bold = b == null ? regular : pw.Font.ttf(ByteData.sublistView(b));
+        if (font.italic && !font.online) {
+          italic = await f('assets/${font.dir}/${font.file}-Italic.ttf');
+          boldItalic = await f('assets/${font.dir}/${font.file}-BoldItalic.ttf');
+        }
+      }
+    }
+    // Arapçada harflerin birleşmesi için ana yazı tipi Arap harflerini taşımalı.
     if (L10n.rtl) {
+      if (regular != null && font.supports('ar')) {
+        return _cache[key] = _Fonts(regular, bold!, [arabic, jakarta, noto, ...cjk]);
+      }
       return _cache[key] = _Fonts(
           arabic, await f('assets/pdf_fonts/NotoSansArabic-Bold.ttf'), [jakarta, noto, ...cjk]);
     }
-    final font = AppFont.of(family);
-    final lib = font.pdfFile;
-    if (lib != null) {
-      final regular = await f('assets/pdf_fonts/$lib-Regular.ttf');
-      final bold = await f('assets/pdf_fonts/$lib-Bold.ttf');
-      return _cache[key] = _Fonts(
-        regular,
-        bold,
-        [noto, jakarta, arabic, ...cjk],
-        italic: font.italic ? await f('assets/pdf_fonts/$lib-Italic.ttf') : regular,
-        boldItalic: font.italic ? await f('assets/pdf_fonts/$lib-BoldItalic.ttf') : bold,
-      );
+    if (regular != null) {
+      return _cache[key] = _Fonts(regular, bold!, [noto, jakarta, arabic, ...cjk], italic: italic, boldItalic: boldItalic);
     }
-    return _cache[key] = _Fonts(jakarta, jakartaBold, [noto, arabic, ...cjk]);
+    final plain = _Fonts(jakarta, jakartaBold, [noto, arabic, ...cjk]);
+    // İndirilemeyen yazı tipi önbelleğe alınmaz; internet gelince yeniden denenir.
+    if (!font.online) _cache[key] = plain;
+    return plain;
   }
 
   /// Tuval üzerine doğrudan yazılan metin için, metindeki bütün harfleri

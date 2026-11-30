@@ -81,7 +81,8 @@ Future<Uint8List> buildBookletPdf(
   // Kitapçıkta ayrıca yazı tipi seçildiyse o, yoksa Kurum bilgilerindeki yazı tipi.
   final family = o.fontFamily.isEmpty ? school.fontFamily : o.fontFamily;
   final baseTheme = await pdfTheme(family);
-  final theme = kids ? await kidPdfTheme(family) : baseTheme;
+  // Çocuk şablonunda ayrıca yazı tipi seçilmediyse harfleri karışmayan Andika.
+  final theme = kids && o.fontFamily.isEmpty ? await kidPdfTheme(family) : baseTheme;
   final doc = pw.Document(title: o.title.isEmpty ? tr('Soru kitapçığı') : o.title, author: 'Netice', theme: theme);
   final ctx = pw.Context(document: doc.document).inheritFromAll([theme]);
   final format = switch (o.paper) {
@@ -93,7 +94,7 @@ Future<Uint8List> buildBookletPdf(
   final margin = small ? const pw.EdgeInsets.fromLTRB(26, 26, 26, 24) : const pw.EdgeInsets.fromLTRB(34, 32, 34, 28);
   final cols = o.columns.clamp(1, 2);
   final layout = _Layout(format, margin, cols, small ? 14 : 20);
-  final fs = kids ? o.fontSize.clamp(12.0, 18.0) : o.fontSize.clamp(7.0, 16.0);
+  final fs = kids ? o.fontSize.clamp(10.0, 28.0) : o.fontSize.clamp(6.0, 24.0);
   final kidBox = plan.kidBox
       ? KidLayout(questionCount: plan.testMaster.length, choiceCount: plan.choiceCount.clamp(2, 5))
       : null;
@@ -700,7 +701,7 @@ Future<Uint8List> buildBookletPdf(
   pw.Widget header(BookletVariant v, {bool cover = false}) {
     if (kids) return kidHeader(v, cover: cover);
     final official = o.officialHeader && school.official;
-    final titleStyle = pw.TextStyle(fontSize: (cover ? o.titleSize * 1.38 : o.titleSize).clamp(9.0, 30.0), fontWeight: pw.FontWeight.bold, color: _ink);
+    final titleStyle = pw.TextStyle(fontSize: (cover ? o.titleSize * 1.38 : o.titleSize).clamp(8.0, 50.0), fontWeight: pw.FontWeight.bold, color: _ink);
     final title = o.title.trim().isEmpty ? tr('Sınav') : o.title.trim();
     final left = pw.Column(
       crossAxisAlignment: official ? pw.CrossAxisAlignment.center : pw.CrossAxisAlignment.start,
@@ -1030,7 +1031,7 @@ Future<Uint8List> buildBookletPdf(
       doc.addPage(bookletCoverPage(
         coverData(v),
         format: format,
-        theme: o.coverDesign == CoverDesign.kids ? await kidPdfTheme(family) : baseTheme,
+        theme: o.coverDesign == CoverDesign.kids && o.fontFamily.isEmpty ? await kidPdfTheme(family) : baseTheme,
         dir: dir,
       ));
     } else if (o.coverPage) {

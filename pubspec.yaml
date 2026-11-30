@@ -91,6 +91,7 @@ flutter:
     - assets/brand/
     - assets/badges/
     - assets/pdf_fonts/
+    - assets/fonts_extra/
     - assets/sounds/
     - assets/kapak/
     - promo/oneriler.json
@@ -158,6 +159,312 @@ flutter:
       fonts:
         - asset: assets/pdf_fonts/Andika-Regular.ttf
         - asset: assets/pdf_fonts/Andika-Bold.ttf
+          weight: 700
+
+    - family: Abril Fatface
+      fonts:
+        - asset: assets/fonts_extra/AbrilFatface-Regular.ttf
+        - asset: assets/fonts_extra/AbrilFatface-Bold.ttf
+          weight: 700
+    - family: Alegreya
+      fonts:
+        - asset: assets/fonts_extra/Alegreya-Regular.ttf
+        - asset: assets/fonts_extra/Alegreya-Bold.ttf
+          weight: 700
+    - family: Amatic SC
+      fonts:
+        - asset: assets/fonts_extra/AmaticSC-Regular.ttf
+        - asset: assets/fonts_extra/AmaticSC-Bold.ttf
+          weight: 700
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts_extra/Amiri-Regular.ttf
+        - asset: assets/fonts_extra/Amiri-Bold.ttf
+          weight: 700
+    - family: Atkinson Hyperlegible Next
+      fonts:
+        - asset: assets/fonts_extra/AtkinsonHyperlegibleNext-Regular.ttf
+        - asset: assets/fonts_extra/AtkinsonHyperlegibleNext-Bold.ttf
+          weight: 700
+    - family: Barlow
+      fonts:
+        - asset: assets/fonts_extra/Barlow-Regular.ttf
+        - asset: assets/fonts_extra/Barlow-Bold.ttf
+          weight: 700
+    - family: Bitter
+      fonts:
+        - asset: assets/fonts_extra/Bitter-Regular.ttf
+        - asset: assets/fonts_extra/Bitter-Bold.ttf
+          weight: 700
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts_extra/Cairo-Regular.ttf
+        - asset: assets/fonts_extra/Cairo-Bold.ttf
+          weight: 700
+    - family: Caveat
+      fonts:
+        - asset: assets/fonts_extra/Caveat-Regular.ttf
+        - asset: assets/fonts_extra/Caveat-Bold.ttf
+          weight: 700
+    - family: Cinzel
+      fonts:
+        - asset: assets/fonts_extra/Cinzel-Regular.ttf
+        - asset: assets/fonts_extra/Cinzel-Bold.ttf
+          weight: 700
+    - family: Comfortaa
+      fonts:
+        - asset: assets/fonts_extra/Comfortaa-Regular.ttf
+        - asset: assets/fonts_extra/Comfortaa-Bold.ttf
+          weight: 700
+    - family: Courier Prime
+      fonts:
+        - asset: assets/fonts_extra/CourierPrime-Regular.ttf
+        - asset: assets/fonts_extra/CourierPrime-Bold.ttf
+          weight: 700
+    - family: Crimson Pro
+      fonts:
+        - asset: assets/fonts_extra/CrimsonPro-Regular.ttf
+        - asset: assets/fonts_extra/CrimsonPro-Bold.ttf
+          weight: 700
+    - family: DM Sans
+      fonts:
+        - asset: assets/fonts_extra/DMSans-Regular.ttf
+        - asset: assets/fonts_extra/DMSans-Bold.ttf
+          weight: 700
+    - family: Dancing Script
+      fonts:
+        - asset: assets/fonts_extra/DancingScript-Regular.ttf
+        - asset: assets/fonts_extra/DancingScript-Bold.ttf
+          weight: 700
+    - family: Exo 2
+      fonts:
+        - asset: assets/fonts_extra/Exo2-Regular.ttf
+        - asset: assets/fonts_extra/Exo2-Bold.ttf
+          weight: 700
+    - family: Figtree
+      fonts:
+        - asset: assets/fonts_extra/Figtree-Regular.ttf
+        - asset: assets/fonts_extra/Figtree-Bold.ttf
+          weight: 700
+    - family: Hind
+      fonts:
+        - asset: assets/fonts_extra/Hind-Regular.ttf
+        - asset: assets/fonts_extra/Hind-Bold.ttf
+          weight: 700
+    - family: IBM Plex Mono
+      fonts:
+        - asset: assets/fonts_extra/IBMPlexMono-Regular.ttf
+        - asset: assets/fonts_extra/IBMPlexMono-Bold.ttf
+          weight: 700
+    - family: IBM Plex Sans
+      fonts:
+        - asset: assets/fonts_extra/IBMPlexSans-Regular.ttf
+        - asset: assets/fonts_extra/IBMPlexSans-Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: assets/fonts_extra/Inter-Regular.ttf
+        - asset: assets/fonts_extra/Inter-Bold.ttf
+          weight: 700
+    - family: Itim
+      fonts:
+        - asset: assets/fonts_extra/Itim-Regular.ttf
+        - asset: assets/fonts_extra/Itim-Bold.ttf
+          weight: 700
+    - family: JetBrains Mono
+      fonts:
+        - asset: assets/fonts_extra/JetBrainsMono-Regular.ttf
+        - asset: assets/fonts_extra/JetBrainsMono-Bold.ttf
+          weight: 700
+    - family: Josefin Sans
+      fonts:
+        - asset: assets/fonts_extra/JosefinSans-Regular.ttf
+        - asset: assets/fonts_extra/JosefinSans-Bold.ttf
+          weight: 700
+    - family: Kalam
+      fonts:
+        - asset: assets/fonts_extra/Kalam-Regular.ttf
+        - asset: assets/fonts_extra/Kalam-Bold.ttf
+          weight: 700
+    - family: Kaushan Script
+      fonts:
+        - asset: assets/fonts_extra/KaushanScript-Regular.ttf
+        - asset: assets/fonts_extra/KaushanScript-Bold.ttf
+          weight: 700
+    - family: Lato
+      fonts:
+        - asset: assets/fonts_extra/Lato-Regular.ttf
+        - asset: assets/fonts_extra/Lato-Bold.ttf
+          weight: 700
+    - family: Lexend
+      fonts:
+        - asset: assets/fonts_extra/Lexend-Regular.ttf
+        - asset: assets/fonts_extra/Lexend-Bold.ttf
+          weight: 700
+    - family: Libre Baskerville
+      fonts:
+        - asset: assets/fonts_extra/LibreBaskerville-Regular.ttf
+        - asset: assets/fonts_extra/LibreBaskerville-Bold.ttf
+          weight: 700
+    - family: Literata
+      fonts:
+        - asset: assets/fonts_extra/Literata-Regular.ttf
+        - asset: assets/fonts_extra/Literata-Bold.ttf
+          weight: 700
+    - family: Lobster
+      fonts:
+        - asset: assets/fonts_extra/Lobster-Regular.ttf
+        - asset: assets/fonts_extra/Lobster-Bold.ttf
+          weight: 700
+    - family: Mali
+      fonts:
+        - asset: assets/fonts_extra/Mali-Regular.ttf
+        - asset: assets/fonts_extra/Mali-Bold.ttf
+          weight: 700
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts_extra/Manrope-Regular.ttf
+        - asset: assets/fonts_extra/Manrope-Bold.ttf
+          weight: 700
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts_extra/Montserrat-Regular.ttf
+        - asset: assets/fonts_extra/Montserrat-Bold.ttf
+          weight: 700
+    - family: Mukta
+      fonts:
+        - asset: assets/fonts_extra/Mukta-Regular.ttf
+        - asset: assets/fonts_extra/Mukta-Bold.ttf
+          weight: 700
+    - family: Mulish
+      fonts:
+        - asset: assets/fonts_extra/Mulish-Regular.ttf
+        - asset: assets/fonts_extra/Mulish-Bold.ttf
+          weight: 700
+    - family: Noto Kufi Arabic
+      fonts:
+        - asset: assets/fonts_extra/NotoKufiArabic-Regular.ttf
+        - asset: assets/fonts_extra/NotoKufiArabic-Bold.ttf
+          weight: 700
+    - family: Noto Naskh Arabic
+      fonts:
+        - asset: assets/fonts_extra/NotoNaskhArabic-Regular.ttf
+        - asset: assets/fonts_extra/NotoNaskhArabic-Bold.ttf
+          weight: 700
+    - family: Noto Serif
+      fonts:
+        - asset: assets/fonts_extra/NotoSerif-Regular.ttf
+        - asset: assets/fonts_extra/NotoSerif-Bold.ttf
+          weight: 700
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts_extra/Nunito-Regular.ttf
+        - asset: assets/fonts_extra/Nunito-Bold.ttf
+          weight: 700
+    - family: Oswald
+      fonts:
+        - asset: assets/fonts_extra/Oswald-Regular.ttf
+        - asset: assets/fonts_extra/Oswald-Bold.ttf
+          weight: 700
+    - family: PT Sans
+      fonts:
+        - asset: assets/fonts_extra/PTSans-Regular.ttf
+        - asset: assets/fonts_extra/PTSans-Bold.ttf
+          weight: 700
+    - family: PT Serif
+      fonts:
+        - asset: assets/fonts_extra/PTSerif-Regular.ttf
+        - asset: assets/fonts_extra/PTSerif-Bold.ttf
+          weight: 700
+    - family: Pacifico
+      fonts:
+        - asset: assets/fonts_extra/Pacifico-Regular.ttf
+        - asset: assets/fonts_extra/Pacifico-Bold.ttf
+          weight: 700
+    - family: Patrick Hand
+      fonts:
+        - asset: assets/fonts_extra/PatrickHand-Regular.ttf
+        - asset: assets/fonts_extra/PatrickHand-Bold.ttf
+          weight: 700
+    - family: Playfair Display
+      fonts:
+        - asset: assets/fonts_extra/PlayfairDisplay-Regular.ttf
+        - asset: assets/fonts_extra/PlayfairDisplay-Bold.ttf
+          weight: 700
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts_extra/Poppins-Regular.ttf
+        - asset: assets/fonts_extra/Poppins-Bold.ttf
+          weight: 700
+    - family: Quicksand
+      fonts:
+        - asset: assets/fonts_extra/Quicksand-Regular.ttf
+        - asset: assets/fonts_extra/Quicksand-Bold.ttf
+          weight: 700
+    - family: Raleway
+      fonts:
+        - asset: assets/fonts_extra/Raleway-Regular.ttf
+        - asset: assets/fonts_extra/Raleway-Bold.ttf
+          weight: 700
+    - family: Reem Kufi
+      fonts:
+        - asset: assets/fonts_extra/ReemKufi-Regular.ttf
+        - asset: assets/fonts_extra/ReemKufi-Bold.ttf
+          weight: 700
+    - family: Righteous
+      fonts:
+        - asset: assets/fonts_extra/Righteous-Regular.ttf
+        - asset: assets/fonts_extra/Righteous-Bold.ttf
+          weight: 700
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts_extra/Roboto-Regular.ttf
+        - asset: assets/fonts_extra/Roboto-Bold.ttf
+          weight: 700
+    - family: Roboto Mono
+      fonts:
+        - asset: assets/fonts_extra/RobotoMono-Regular.ttf
+        - asset: assets/fonts_extra/RobotoMono-Bold.ttf
+          weight: 700
+    - family: Roboto Slab
+      fonts:
+        - asset: assets/fonts_extra/RobotoSlab-Regular.ttf
+        - asset: assets/fonts_extra/RobotoSlab-Bold.ttf
+          weight: 700
+    - family: Source Code Pro
+      fonts:
+        - asset: assets/fonts_extra/SourceCodePro-Regular.ttf
+        - asset: assets/fonts_extra/SourceCodePro-Bold.ttf
+          weight: 700
+    - family: Space Mono
+      fonts:
+        - asset: assets/fonts_extra/SpaceMono-Regular.ttf
+        - asset: assets/fonts_extra/SpaceMono-Bold.ttf
+          weight: 700
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts_extra/Tajawal-Regular.ttf
+        - asset: assets/fonts_extra/Tajawal-Bold.ttf
+          weight: 700
+    - family: Titillium Web
+      fonts:
+        - asset: assets/fonts_extra/TitilliumWeb-Regular.ttf
+        - asset: assets/fonts_extra/TitilliumWeb-Bold.ttf
+          weight: 700
+    - family: Varela Round
+      fonts:
+        - asset: assets/fonts_extra/VarelaRound-Regular.ttf
+        - asset: assets/fonts_extra/VarelaRound-Bold.ttf
+          weight: 700
+    - family: Work Sans
+      fonts:
+        - asset: assets/fonts_extra/WorkSans-Regular.ttf
+        - asset: assets/fonts_extra/WorkSans-Bold.ttf
+          weight: 700
+    - family: Zilla Slab
+      fonts:
+        - asset: assets/fonts_extra/ZillaSlab-Regular.ttf
+        - asset: assets/fonts_extra/ZillaSlab-Bold.ttf
           weight: 700
 
   # To add assets to your application, add an assets section, like this:
