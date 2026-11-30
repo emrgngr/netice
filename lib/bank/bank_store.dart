@@ -737,25 +737,28 @@ class BankStore extends ChangeNotifier {
   }
 
   /// Birden fazla dersten seçim: her ders kendi havuzundan, kendi soru
-  /// sayısıyla ve aynı zorluk oranıyla seçilir; sonuç ders sırasıyla döner.
+  /// sayısıyla seçilir; sonuç ders sırasıyla döner. Zorluk oranı [pcts]'te
+  /// ders için verilmişse (kolay, orta, zor yüzdeleri) o, yoksa [p]'ninki.
   static List<BankQuestion> autoPickBySubject(
     List<BankQuestion> pool,
     AutoPick p,
     Map<String, int> perSubject, {
     Map<String, int> used = const {},
+    Map<String, (int, int, int)> pcts = const {},
   }) {
     final out = <BankQuestion>[];
     var k = 0;
     for (final e in perSubject.entries) {
       if (e.value <= 0) continue;
       final sub = pool.where((q) => _norm(q.subject) == _norm(e.key)).toList();
+      final (easy, medium, hard) = pcts[e.key] ?? (p.easyPct, p.mediumPct, p.hardPct);
       final r = autoPick(
         sub,
         AutoPick(
           count: e.value,
-          easyPct: p.easyPct,
-          mediumPct: p.mediumPct,
-          hardPct: p.hardPct,
+          easyPct: easy,
+          mediumPct: medium,
+          hardPct: hard,
           balanceTopics: p.balanceTopics,
           balanceLevels: p.balanceLevels,
           preferUnused: p.preferUnused,

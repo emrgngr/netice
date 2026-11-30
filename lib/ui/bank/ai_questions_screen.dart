@@ -102,6 +102,11 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
   late bool _kids = _defaultKids();
   late int _choices = _kids ? 3 : _defaultChoices();
   AiDifficulty _difficulty = AiDifficulty.mixed;
+
+  /// Zorluk yüzdeyle mi (kolay/orta/zor oranı tek adımda)?
+  bool _byPct = false;
+  int _easyPct = 30, _mediumPct = 50, _hardPct = 20;
+  int get _pctTotal => _easyPct + _mediumPct + _hardPct;
   Set<QuestionType> _types = {QuestionType.multiple};
   bool _busy = false;
   int _done = 0;
@@ -147,6 +152,10 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
   Future<void> _generate() async {
     final note = _note;
     if (note == null || _busy) return;
+    if (_byPct && _pctTotal != 100) {
+      toast(context, tr('Zorluk yüzdelerinin toplamı %100 olmalı.'));
+      return;
+    }
     final store = StoreScope.of(context);
     final tier = AiUsage.tierOf(store);
     final left = _usage.remaining(tier);
@@ -161,6 +170,8 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
       _usage.giveConsent();
     }
     final count = math.min(_count, left);
+    // Yüzdeyle: her zorluk için ayrı istek (ör. 6 kolay, 10 orta, 4 zor).
+    final plan = aiDifficultyPlan(count, _difficulty, pcts: _byPct ? (_easyPct, _mediumPct, _hardPct) : null);
     setState(() {
       _busy = true;
       _error = null;
@@ -171,25 +182,31 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
     // 20'den fazlası 20'şerlik parçalarla üretilir; her parça öncekileri tekrar etmez.
     final made = <String>[];
     try {
-      while (_done < count) {
-        final n = math.min(aiMaxPerRequest, count - _done);
-        final r = await generateAiQuestions(
-          note,
-          AiOptions(count: n, choices: _choices, difficulty: _difficulty, types: _types, kids: _kids),
-          store: bank,
-          usage: _usage,
-          tier: tier,
-          alsoAvoid: made,
-        );
-        if (!mounted) return;
-        made.addAll(r.questions.map((q) => q.text));
-        setState(() {
-          _drafts.insertAll(0, r.questions.map(_Draft.new));
-          _done += n;
-          _problem = r.problem;
-        });
-        // Not daha fazlasına yetmiyorsa durulur.
-        if (r.questions.isEmpty || r.problem.isNotEmpty) break;
+      plan:
+      for (final (difficulty, want) in plan) {
+        final tag = aiDifficultyTag(difficulty);
+        var got = 0;
+        while (got < want) {
+          final n = math.min(aiMaxPerRequest, want - got);
+          final r = await generateAiQuestions(
+            note,
+            AiOptions(count: n, choices: _choices, difficulty: difficulty, types: _types, kids: _kids),
+            store: bank,
+            usage: _usage,
+            tier: tier,
+            alsoAvoid: made,
+          );
+          if (!mounted) return;
+          made.addAll(r.questions.map((q) => q.text));
+          setState(() {
+            _drafts.insertAll(0, r.questions.map((q) => _Draft(tag == null ? q : q.copyWith(difficulty: tag))));
+            _done += n;
+            _problem = r.problem;
+          });
+          got += n;
+          // Not daha fazlasına yetmiyorsa durulur.
+          if (r.questions.isEmpty || r.problem.isNotEmpty) break plan;
+        }
       }
       if (made.isEmpty && _problem.isEmpty && mounted) {
         setState(() => _error = tr('Bu nottan soru üretilemedi. Notun ders içeriği olduğundan emin olun.'));
@@ -363,10 +380,58 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
                       for (final d in AiDifficulty.values)
                         ChoiceChip(
                           label: Text(d.label),
-                          selected: _difficulty == d,
-                          onSelected: _busy ? null : (_) => setState(() => _difficulty = d),
+                          selected: !_byPct && _difficulty == d,
+                          onSelected: _busy
+                              ? null
+                              : (_) => setState(() {
+                                    _difficulty = d;
+                                    _byPct = false;
+                                  }),
                         ),
+                      ChoiceChip(
+                        avatar: const Icon(Icons.percent_rounded, size: 18),
+                        label: Text(tr('Yüzdeyle')),
+                        selected: _byPct,
+                        onSelected: _busy ? null : (_) => setState(() => _byPct = true),
+                      ),
                     ]),
+                    if (_byPct) ...[
+                      const SizedBox(height: 10),
+                      Wrap(spacing: 12, runSpacing: 8, crossAxisAlignment: WrapCrossAlignment.center, children: [
+                        for (final (d, v) in [
+                          (Difficulty.easy, _easyPct),
+                          (Difficulty.medium, _mediumPct),
+                          (Difficulty.hard, _hardPct),
+                        ])
+                          Row(mainAxisSize: MainAxisSize.min, children: [
+                            Icon(Icons.circle, size: 10, color: difficultyColor(d)),
+                            const SizedBox(width: 4),
+                            Text(d.label),
+                            const SizedBox(width: 6),
+                            _PctBox(
+                              value: v,
+                              enabled: !_busy,
+                              onChanged: (n) => setState(() => switch (d) {
+                                    Difficulty.easy => _easyPct = n,
+                                    Difficulty.medium => _mediumPct = n,
+                                    Difficulty.hard => _hardPct = n,
+                                  }),
+                            ),
+                          ]),
+                      ]),
+                      const SizedBox(height: 6),
+                      Builder(builder: (_) {
+                        final ok = _pctTotal == 100;
+                        final plan = ok ? aiDifficultyPlan(_count, _difficulty, pcts: (_easyPct, _mediumPct, _hardPct)) : const <(AiDifficulty, int)>[];
+                        int n(AiDifficulty d) => plan.where((p) => p.$1 == d).fold(0, (a, p) => a + p.$2);
+                        return Text(
+                          ok
+                              ? tr('{0} kolay, {1} orta, {2} zor soru üretilir.', [n(AiDifficulty.easy), n(AiDifficulty.medium), n(AiDifficulty.hard)])
+                              : tr('Toplam %{0}. Oranların toplamı %100 olmalı.', [_pctTotal]),
+                          style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: ok ? null : NColors.coral),
+                        );
+                      }),
+                    ],
                     const SizedBox(height: 8),
                     SwitchListTile(
                       contentPadding: EdgeInsets.zero,
@@ -663,4 +728,39 @@ class _DraftCard extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Zorluk yüzdesi kutusu (0–100).
+class _PctBox extends StatefulWidget {
+  final int value;
+  final bool enabled;
+  final ValueChanged<int> onChanged;
+  const _PctBox({required this.value, required this.onChanged, this.enabled = true});
+
+  @override
+  State<_PctBox> createState() => _PctBoxState();
+}
+
+class _PctBoxState extends State<_PctBox> {
+  late final _c = TextEditingController(text: '${widget.value}');
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => SizedBox(
+        width: 72,
+        child: TextField(
+          controller: _c,
+          enabled: widget.enabled,
+          keyboardType: TextInputType.number,
+          textAlign: TextAlign.center,
+          style: const TextStyle(fontWeight: FontWeight.w800),
+          decoration: const InputDecoration(isDense: true, prefixText: '%', contentPadding: EdgeInsets.symmetric(horizontal: 8, vertical: 10)),
+          onChanged: (v) => widget.onChanged((int.tryParse(v.replaceAll(RegExp(r'[^0-9]'), '')) ?? 0).clamp(0, 100)),
+        ),
+      );
 }
