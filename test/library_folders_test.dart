@@ -59,6 +59,8 @@ void main() {
     again.moveNotes(['n3'], h2.id);
     again.deleteFolder(h2.id, withItems: true);
     expect(again.noteById('n3'), isNull);
+    // Silme işlemlerinin arka plandaki kaydı bitmeden klasör silinmesin.
+    await again.save();
     await dir.delete(recursive: true);
   });
 
