@@ -414,8 +414,11 @@ void main() {
       await tester.tap(find.text(tr('Fizik Quiz 1 (örnek)')).first);
     });
     await scene('k_okuma_sil', const ExamScreen(examId: 'demo_exam'), () => [text(tr('Bu okumayı sil'))], then: () async {
-      await reveal(find.byType(ListTile).at(2));
-      await tester.tap(find.byType(ListTile).at(2));
+      // Sonuç satırları artık kart: üçüncü öğrencinin adına dokunulur.
+      final ids = [for (final r in store.resultsOf(store.examById('demo_exam')!)) r.sheet.studentId].whereType<String>().toList();
+      final name = find.text(store.studentById[ids[ids.length > 2 ? 2 : 0]]!.fullName);
+      await reveal(name);
+      await tester.tap(name.first);
     });
     // 1.0.5 ve sonrası yeni özellikler.
     final demoExam = store.exams.firstWhere((e) => e.id == 'demo_exam');

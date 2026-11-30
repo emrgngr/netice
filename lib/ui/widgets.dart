@@ -119,7 +119,9 @@ class SectionTitle extends StatelessWidget {
             child: Text(text,
                 style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
           ),
-          ?trailing,
+          // Uzun çevirilerde (ör. Almanca) düğme sığmazsa küçülür, taşmaz.
+          if (trailing != null)
+            Flexible(child: FittedBox(fit: BoxFit.scaleDown, alignment: AlignmentDirectional.centerEnd, child: trailing)),
         ]),
       );
 }

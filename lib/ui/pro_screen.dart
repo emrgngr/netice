@@ -572,11 +572,16 @@ class _PlanCard extends StatelessWidget {
                       color: selected ? NColors.emerald : Colors.white54, size: 26),
                   const Spacer(),
                   if (best)
-                    Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                      decoration: BoxDecoration(color: const Color(0xFFE9C46A), borderRadius: BorderRadius.circular(99)),
-                      child: Text(tr('Önerilen'),
-                          style: const TextStyle(color: NColors.ink, fontSize: 11, fontWeight: FontWeight.w900)),
+                    Flexible(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                          decoration: BoxDecoration(color: const Color(0xFFE9C46A), borderRadius: BorderRadius.circular(99)),
+                          child: Text(tr('Önerilen'),
+                              style: const TextStyle(color: NColors.ink, fontSize: 11, fontWeight: FontWeight.w900)),
+                        ),
+                      ),
                     ),
                 ]),
                 SizedBox(height: compact ? 10 : 16),
