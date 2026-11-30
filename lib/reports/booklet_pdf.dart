@@ -840,7 +840,7 @@ Future<Uint8List> buildBookletPdf(
                 ),
       );
 
-  const footerH = 18.0 + brandStripHeight;
+  final footerH = 18.0 + brandStripHeightFor(width: layout.innerWidth);
   pw.Widget kidFooter(String left, int pageNo, int pageCount, {bool hint = false}) => pw.Container(
         height: footerH,
         padding: const pw.EdgeInsets.only(top: 3),
@@ -870,7 +870,7 @@ Future<Uint8List> buildBookletPdf(
           ])),
           pw.Spacer(),
           // Tanıtım şeridi raporlardaki yazı tipiyle (Andika'nın satır yüksekliği şeride sığmaz).
-          pw.Theme(data: baseTheme, child: brandStrip(divider: false)),
+          pw.Theme(data: baseTheme, child: brandStrip(divider: false, page: pageNo, pages: pageCount)),
         ]),
       );
 
@@ -888,7 +888,7 @@ Future<Uint8List> buildBookletPdf(
             if (o.pageNumbers) pw.Text('$pageNo / $pageCount', style: const pw.TextStyle(fontSize: 7, color: _muted)),
           ]),
           pw.Spacer(),
-          brandStrip(divider: false),
+          brandStrip(divider: false, page: pageNo, pages: pageCount),
         ]),
       );
 
@@ -1222,7 +1222,7 @@ Future<Uint8List> buildBookletPdf(
             child: pw.Text('${tr('Öğretmen nüshası')} · ${c.pageNumber}/${c.pagesCount}', style: const pw.TextStyle(fontSize: 7, color: _muted)),
           ),
           pw.SizedBox(height: 3),
-          brandStrip(),
+          brandStrip(ctx: c),
         ]),
         build: (c) => [
           if (official) ...[

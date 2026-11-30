@@ -11,6 +11,7 @@ import '../bank/bank_store.dart';
 import '../core/legal.dart';
 import '../main.dart';
 import 'onboarding_screen.dart';
+import 'doc_badges_screen.dart';
 import 'download_links.dart';
 import 'font_settings.dart';
 import 'rate_share.dart';
@@ -474,6 +475,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
               ],
             ),
           ),
+          SectionTitle(tr('Belgeler')),
+          const DocBadgesEntryCard(),
           // Netice Pro, hesap ve okul bilgileri Profil sekmesinde.
           SectionTitle(tr('Formlar')),
           Card(

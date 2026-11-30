@@ -16,6 +16,7 @@ import '../../omr/form_code.dart';
 import '../../omr/kid_layout.dart';
 import '../../reports/booklet_pdf.dart';
 import '../../reports/booklet_docx.dart';
+import '../../reports/brand_footer.dart';
 import '../common_exam_ui.dart' show saveOrShareBytes;
 import '../exam_screen.dart';
 import '../pro_screen.dart';
@@ -178,6 +179,8 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
   /// Kitapçığı düzenlenebilir Word belgesi olarak kaydeder / paylaşır.
   Future<void> _word() async {
     if (!await requirePro(context, ProFeature.wordExport) || !mounted) return;
+    await BrandAssets.load(); // alt bilgideki mağaza rozetleri
+    if (!mounted) return;
     final o = _collect();
     final plan = BookletPlan.build(_questions, o);
     final store = StoreScope.of(context);
