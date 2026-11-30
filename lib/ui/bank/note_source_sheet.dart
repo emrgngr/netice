@@ -5,6 +5,7 @@ import '../../l10n/l10n.dart';
 import '../pro_screen.dart';
 import '../widgets.dart';
 import 'bank_widgets.dart';
+import 'folders.dart';
 import 'note_screens.dart';
 
 /// Kitapçık hazırlarken ders notlarıyla ne yapılacağı.
@@ -53,6 +54,9 @@ class _NoteSourceSheetState extends State<NoteSourceSheet> {
   final Set<String> _sel = {};
   String _q = '';
 
+  /// Klasör süzgeci: null tümü, [unfiled] klasörsüzler.
+  String? _folder;
+
   bool _match(BankNote n) {
     final q = _q.trim().toLowerCase();
     if (q.isEmpty) return true;
@@ -63,8 +67,14 @@ class _NoteSourceSheetState extends State<NoteSourceSheet> {
   Widget build(BuildContext context) {
     final t = Theme.of(context);
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
-    final list = bank.notes.where(_match).toList()
+    final folders = bank.foldersOf(FolderKind.notes);
+    // Klasör sırası kütüphanedeki gibi (ada göre), klasörsüzler en sonda.
+    final folderOrder = {for (final (i, f) in folders.indexed) f.id: i};
+    int fIndex(BankNote n) => folderOrder[bank.folderById(n.folderId)?.id] ?? folders.length;
+    final list = bank.notes.where((n) => _match(n) && inFolder(n.folderId, _folder)).toList()
       ..sort((a, b) {
+        final f = fIndex(a).compareTo(fIndex(b));
+        if (f != 0) return f;
         final s = a.subject.toLowerCase().compareTo(b.subject.toLowerCase());
         if (s != 0) return s;
         final k = a.topicLabel.toLowerCase().compareTo(b.topicLabel.toLowerCase());
@@ -72,7 +82,10 @@ class _NoteSourceSheetState extends State<NoteSourceSheet> {
       });
     final groups = <String, List<BankNote>>{};
     for (final n in list) {
-      groups.putIfAbsent(n.subject.trim().isEmpty ? tr('Dersi belirtilmemiş') : n.subject.trim(), () => []).add(n);
+      final subject = n.subject.trim().isEmpty ? tr('Dersi belirtilmemiş') : n.subject.trim();
+      // Klasör varsa önce klasör, sonra ders: "1. Hafta › Fizik".
+      final folder = folders.isEmpty ? null : (bank.folderById(n.folderId)?.name ?? tr('Klasörsüz'));
+      groups.putIfAbsent(folder == null ? subject : '$folder › $subject', () => []).add(n);
     }
     final chosen = [for (final n in bank.notes) if (_sel.contains(n.id)) n];
     final matched = chosen.isEmpty ? const <BankQuestion>[] : bank.questionsForNotes(chosen);
@@ -99,6 +112,28 @@ class _NoteSourceSheetState extends State<NoteSourceSheet> {
                 onChanged: (v) => setState(() => _q = v),
                 decoration: InputDecoration(isDense: true, hintText: tr('Not, ders, konu ara'), prefixIcon: const Icon(Icons.search_rounded)),
               ),
+              if (folders.isNotEmpty) ...[
+                const SizedBox(height: 8),
+                SingleChildScrollView(
+                  scrollDirection: Axis.horizontal,
+                  child: Row(children: [
+                    for (final (id, label, color) in [
+                      (null, tr('Tümü'), null),
+                      for (final f in folders) (f.id, f.name, folderColor(f)),
+                      (unfiled, tr('Klasörsüz'), null),
+                    ])
+                      Padding(
+                        padding: const EdgeInsetsDirectional.only(end: 8),
+                        child: ChoiceChip(
+                          avatar: color == null ? null : Icon(Icons.folder_rounded, size: 18, color: _folder == id ? null : color),
+                          label: Text(label),
+                          selected: _folder == id,
+                          onSelected: (_) => setState(() => _folder = id),
+                        ),
+                      ),
+                  ]),
+                ),
+              ],
             ]),
           ),
           Expanded(

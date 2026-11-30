@@ -1,0 +1,319 @@
+import 'dart:convert';
+
+import 'package:file_picker/file_picker.dart';
+import 'package:flutter/foundation.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../../bank/bank_models.dart';
+import '../../bank/bank_store.dart';
+import '../../bank/note_split.dart';
+import '../../core/doc_text.dart';
+import '../../core/spreadsheet.dart';
+import '../../l10n/l10n.dart';
+import '../theme.dart';
+import '../widgets.dart';
+import 'bank_widgets.dart';
+import 'folders.dart';
+import 'note_screens.dart';
+
+/// Belge türüne göre seçilebilecek uzantılar.
+List<String> documentExtensions(NoteOrigin? only) => switch (only) {
+      NoteOrigin.pdf => ['pdf'],
+      NoteOrigin.word => ['docx'],
+      NoteOrigin.excel => [...spreadsheetExtensions],
+      _ => ['pdf', 'docx', ...spreadsheetExtensions, 'txt', 'md'],
+    };
+
+/// Bir dosyadan çıkan not taslağı.
+class NoteDraft {
+  final String file;
+  final NoteOrigin origin;
+  final TextEditingController title;
+  final String body;
+  bool on;
+  NoteDraft(this.file, this.origin, String title, this.body) : title = TextEditingController(text: title), on = body.trim().isNotEmpty;
+}
+
+String _fileTitle(String name) => name.replaceAll(RegExp(r'\.[^.]+$'), '').replaceAll('_', ' ').trim();
+
+/// PDF / Word / Excel / metin belgelerinden not. Birden çok dosya seçilebilir;
+/// tek ve kısa belge doğrudan düzenleyicide açılır, diğerleri gözden geçirme
+/// ekranında klasöre ve bölümlere ayrılarak eklenir.
+Future<void> noteFromDocument(BuildContext context, {NoteKind kind = NoteKind.summary, NoteOrigin? only}) async {
+  try {
+    final files = await FilePicker.pickFiles(
+      dialogTitle: tr('Ders notu belgeleri (birden çok seçebilirsiniz)'),
+      type: FileType.custom,
+      allowedExtensions: documentExtensions(only),
+    );
+    if (files.isEmpty || !context.mounted) return;
+    final read = await withBusy(
+      context,
+      message: files.length == 1 ? tr('Belge okunuyor…') : tr('{0} belge okunuyor…', [files.length]),
+      () async {
+        final out = <(String, String)>[];
+        for (final f in files) {
+          final bytes = await f.readAsBytes();
+          final name = f.name.toLowerCase();
+          var text = name.endsWith('.txt') || name.endsWith('.md')
+              ? utf8.decode(bytes, allowMalformed: true)
+              : await compute((List<Object> a) => documentText(a[0] as Uint8List, a[1] as String), [bytes, name]);
+          text = text.replaceAll(RegExp(r'\n{3,}'), '\n\n').trim();
+          out.add((f.name, text));
+        }
+        return out;
+      },
+    );
+    if (!context.mounted) return;
+    if (read.every((r) => r.$2.isEmpty)) {
+      toast(context, tr('Belgeden yazı okunamadı (taranmış PDF olabilir). "PDF\'ten kes" ile sayfaları görsel olarak ekleyin.'));
+      return;
+    }
+    if (read.length == 1 && read.first.$2.length <= noteSplitLimit) {
+      final (name, text) = read.first;
+      await NoteEditorScreen.open(
+          context, bank.newNote(kind: kind).copyWith(title: _fileTitle(name), body: text, source: name, origin: NoteOrigin.ofFile(name)));
+      return;
+    }
+    final drafts = <NoteDraft>[];
+    for (final (name, text) in read) {
+      final parts = splitNoteText(text);
+      final base = _fileTitle(name);
+      for (var i = 0; i < parts.length; i++) {
+        final p = parts[i];
+        final t = parts.length == 1 ? base : (p.title.isEmpty ? tr('{0} · Bölüm {1}', [base, i + 1]) : '$base · ${p.title}');
+        drafts.add(NoteDraft(name, NoteOrigin.ofFile(name), t, p.body));
+      }
+    }
+    await Navigator.of(context).push(MaterialPageRoute(builder: (_) => DocImportScreen(drafts: drafts, kind: kind)));
+  } catch (e) {
+    if (context.mounted) toast(context, tr('Okunamadı: {0}', [e]));
+  }
+}
+
+/// Belgelerden çıkan notları gözden geçirip klasöre ekleme ekranı.
+class DocImportScreen extends StatefulWidget {
+  final List<NoteDraft> drafts;
+  final NoteKind kind;
+  const DocImportScreen({super.key, required this.drafts, this.kind = NoteKind.summary});
+
+  @override
+  State<DocImportScreen> createState() => _DocImportScreenState();
+}
+
+/// Klasör seçimi: mevcut klasör, yeni klasör, her dosyaya ayrı klasör, yok.
+const _perFile = '#dosya';
+const _none = '#yok';
+const _newFolder = '#yeni';
+
+class _DocImportScreenState extends State<DocImportScreen> {
+  late final _subject = TextEditingController(text: bank.lastSubject);
+  late final _grade = TextEditingController(text: bank.lastGrade);
+  late final _topic = TextEditingController();
+  final _folderName = TextEditingController();
+  late final _files = widget.drafts.map((d) => d.file).toSet().toList();
+  late String _folder = bank.folderById(bank.openNoteFolder) != null ? bank.openNoteFolder! : (_files.length > 1 ? _perFile : _none);
+  late NoteKind _kind = widget.kind;
+
+  @override
+  void dispose() {
+    for (final c in [_subject, _grade, _topic, _folderName, ...widget.drafts.map((d) => d.title)]) {
+      c.dispose();
+    }
+    super.dispose();
+  }
+
+  void _save() {
+    final chosen = widget.drafts.where((d) => d.on).toList();
+    if (chosen.isEmpty) return toast(context, tr('Eklenecek bölüm seçin.'));
+    if (_folder == _newFolder && _folderName.text.trim().isEmpty) return toast(context, tr('Yeni klasörün adını yazın.'));
+    final perFile = <String, String>{};
+    String? folderFor(NoteDraft d) => switch (_folder) {
+          _none => null,
+          _newFolder => bank.addFolder(_folderName.text, FolderKind.notes).id,
+          _perFile => perFile[d.file] ??= bank.addFolder(_fileTitle(d.file), FolderKind.notes).id,
+          final id => id,
+        };
+    final now = DateTime.now();
+    final notes = [
+      for (final d in chosen)
+        BankNote(
+          id: BankStore.newId('n'),
+          kind: _kind,
+          subject: _subject.text.trim(),
+          grade: _grade.text.trim(),
+          topic: _topic.text.trim(),
+          title: d.title.text.trim(),
+          body: d.body,
+          source: d.file,
+          origin: d.origin,
+          folderId: folderFor(d),
+          created: now,
+          updated: now,
+        ),
+    ];
+    bank.addNotes(notes);
+    final f = _folder == _perFile ? null : bank.folderById(notes.first.folderId);
+    Navigator.pop(context);
+    toast(
+        context,
+        f != null
+            ? tr('{0} not "{1}" klasörüne eklendi.', [chosen.length, f.name])
+            : _folder == _perFile
+                ? tr('{0} not {1} klasöre eklendi.', [chosen.length, perFile.length])
+                : tr('{0} not eklendi.', [chosen.length]));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
+    final folders = bank.foldersOf(FolderKind.notes);
+    final on = widget.drafts.where((d) => d.on).length;
+    return Scaffold(
+      appBar: AppBar(title: Text(tr('Belgeleri kütüphaneye ekle'))),
+      bottomNavigationBar: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+          child: FilledButton.icon(
+            onPressed: on == 0 ? null : _save,
+            icon: const Icon(Icons.library_add_rounded),
+            label: Text(tr('{0} notu ekle', [on])),
+          ),
+        ),
+      ),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 860),
+          child: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 24), children: [
+            Text(
+              _files.length > 1
+                  ? tr('{0} belge okundu. Uzun belgeler okunması kolay bölümlere ayrıldı; istemediğiniz bölümün işaretini kaldırın.', [_files.length])
+                  : tr('Belge uzun olduğu için okunması kolay bölümlere ayrıldı; istemediğiniz bölümün işaretini kaldırın.'),
+              style: TextStyle(color: muted),
+            ),
+            SectionTitle(tr('Hangi klasöre?')),
+            Wrap(spacing: 8, runSpacing: 8, children: [
+              if (_files.length > 1)
+                ChoiceChip(
+                  showCheckmark: false,
+                  avatar: const Icon(Icons.create_new_folder_outlined, size: 18),
+                  label: Text(tr('Her belgeye ayrı klasör')),
+                  selected: _folder == _perFile,
+                  onSelected: (_) => setState(() => _folder = _perFile),
+                ),
+              ChoiceChip(
+                showCheckmark: false,
+                avatar: const Icon(Icons.add_rounded, size: 18),
+                label: Text(tr('Yeni klasör')),
+                selected: _folder == _newFolder,
+                onSelected: (_) => setState(() => _folder = _newFolder),
+              ),
+              for (final f in folders)
+                ChoiceChip(
+                  showCheckmark: false,
+                  avatar: Icon(Icons.folder_rounded, size: 18, color: folderColor(f)),
+                  label: Text(f.name),
+                  selected: _folder == f.id,
+                  onSelected: (_) => setState(() => _folder = f.id),
+                ),
+              ChoiceChip(
+                showCheckmark: false,
+                avatar: const Icon(Icons.folder_off_outlined, size: 18),
+                label: Text(tr('Klasörsüz')),
+                selected: _folder == _none,
+                onSelected: (_) => setState(() => _folder = _none),
+              ),
+            ]),
+            if (_folder == _perFile)
+              Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: Text(tr('Klasör adları: {0}', [_files.map(_fileTitle).join(', ')]),
+                    maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(color: muted, fontSize: 12.5)),
+              ),
+            if (_folder == _newFolder)
+              Padding(
+                padding: const EdgeInsets.only(top: 10),
+                child: TextField(
+                  controller: _folderName,
+                  autofocus: true,
+                  textCapitalization: TextCapitalization.sentences,
+                  decoration: InputDecoration(labelText: tr('Klasör adı'), prefixIcon: const Icon(Icons.folder_rounded)),
+                ),
+              ),
+            SectionTitle(tr('Hangi konuya ait?')),
+            SegmentedButton<NoteKind>(
+              segments: [for (final k in NoteKind.values) ButtonSegment(value: k, label: Text(k.label), icon: Icon(noteIcon(k)))],
+              selected: {_kind},
+              onSelectionChanged: (s) => setState(() => _kind = s.first),
+            ),
+            const SizedBox(height: 12),
+            LayoutBuilder(builder: (context, c) {
+              final a = SuggestField(controller: _subject, label: tr('Ders'), icon: Icons.menu_book_outlined, options: () => bank.subjects);
+              final b = SuggestField(controller: _grade, label: tr('Sınıf / düzey'), icon: Icons.stairs_outlined, options: () => bank.grades);
+              return c.maxWidth >= 560
+                  ? Row(children: [Expanded(child: a), const SizedBox(width: 10), Expanded(child: b)])
+                  : Column(children: [a, const SizedBox(height: 10), b]);
+            }),
+            const SizedBox(height: 10),
+            SuggestField(
+                controller: _topic, label: tr('Konu / ünite (isteğe bağlı)'), icon: Icons.topic_outlined, options: () => bank.topicsOf(_subject.text.trim())),
+            SectionTitle(
+              tr('Bölümler · {0}/{1}', [on, widget.drafts.length]),
+              trailing: TextButton(
+                onPressed: () => setState(() {
+                  final all = widget.drafts.every((d) => d.on || d.body.trim().isEmpty);
+                  for (final d in widget.drafts) {
+                    d.on = !all && d.body.trim().isNotEmpty;
+                  }
+                }),
+                child: Text(widget.drafts.every((d) => d.on || d.body.trim().isEmpty) ? tr('Hiçbirini seçme') : tr('Tümünü seç')),
+              ),
+            ),
+            for (final (i, d) in widget.drafts.indexed) ...[
+              if (i == 0 || widget.drafts[i - 1].file != d.file)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(4, 10, 4, 6),
+                  child: Row(children: [
+                    Icon(originIcon(d.origin), size: 18, color: originColor(d.origin)),
+                    const SizedBox(width: 6),
+                    Expanded(child: Text(d.file, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800))),
+                  ]),
+                ),
+              Card(
+                margin: const EdgeInsets.only(bottom: 8),
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(4, 6, 12, 8),
+                  child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Checkbox(value: d.on, onChanged: d.body.trim().isEmpty ? null : (v) => setState(() => d.on = v ?? false)),
+                    Expanded(
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        TextField(
+                          controller: d.title,
+                          enabled: d.body.trim().isNotEmpty,
+                          style: const TextStyle(fontWeight: FontWeight.w700),
+                          decoration: InputDecoration(isDense: true, labelText: tr('Başlık')),
+                        ),
+                        const SizedBox(height: 6),
+                        Text(
+                          d.body.trim().isEmpty
+                              ? tr('Yazı okunamadı (taranmış PDF olabilir). "PDF\'ten kes" ile sayfaları görsel olarak ekleyin.')
+                              : d.body.substring(0, d.body.length.clamp(0, 220)).replaceAll('\n', ' '),
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(color: d.body.trim().isEmpty ? NColors.coral : muted, fontSize: 12.5),
+                        ),
+                        const SizedBox(height: 2),
+                        Text(tr('{0} karakter', [d.body.length]), style: TextStyle(color: muted, fontSize: 11.5)),
+                      ]),
+                    ),
+                  ]),
+                ),
+              ),
+            ],
+          ]),
+        ),
+      ),
+    );
+  }
+}

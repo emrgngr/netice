@@ -4,16 +4,19 @@ import '../../bank/bank_models.dart';
 import '../../bank/bank_store.dart';
 import '../../l10n/l10n.dart';
 import '../../main.dart';
+import '../select_delete.dart';
 import '../theme.dart';
 import '../service_cards.dart' show ChunkedList;
 import '../widgets.dart';
 import 'ai_questions_screen.dart';
 import 'bank_analysis_view.dart';
 import 'bank_widgets.dart';
+import 'folders.dart';
 import 'outcome_lists_screen.dart';
 import 'booklet_wizard_screen.dart';
 import 'extract_screen.dart';
 import 'import_screens.dart';
+import 'logos_tab.dart';
 import 'note_screens.dart';
 import 'question_editor_screen.dart';
 
@@ -29,7 +32,7 @@ class LibraryScreen extends StatefulWidget {
 }
 
 class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProviderStateMixin {
-  late final _tabs = TabController(length: 4, vsync: this, initialIndex: widget.initialTab)..addListener(() => setState(() {}));
+  late final _tabs = TabController(length: 5, vsync: this, initialIndex: widget.initialTab)..addListener(() => setState(() {}));
 
   @override
   void initState() {
@@ -59,21 +62,36 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
       ActionTileData(Icons.table_view_rounded, tr('Excel\'den aktar'), tr('Şablona yazdığınız soruları ve notları tek seferde ekleyin'),
           () => importBankExcel(context),
           color: const Color(0xFF1D6F42)),
+      ActionTileData(Icons.create_new_folder_outlined, tr('Yeni klasör'), tr('Sorularınızı konuya, teste ya da üniteye göre ayırın'), () async {
+        final f = await createFolder(context, FolderKind.questions);
+        if (f != null) setState(() => bank.openQuestionFolder = f.id);
+      }, color: const Color(0xFF2563EB)),
     ];
     final n = [
       ActionTileData(Icons.bolt_rounded, tr('Hap bilgi yaz'), tr('Kısa kural, formül ya da püf noktası'),
           () => NoteEditorScreen.open(context, null, NoteKind.tip),
           color: NColors.amber),
-      ActionTileData(Icons.menu_book_rounded, tr('Konu özeti yaz'), tr('Ders notunuzu elle yazın'), () => NoteEditorScreen.open(context)),
-      ActionTileData(Icons.description_outlined, tr('PDF ya da Word\'den not'), tr('Belgedeki yazı nota aktarılır, düzenleyebilirsiniz'),
-          () => noteFromDocument(context),
-          color: NColors.ink),
+      ActionTileData(Icons.edit_note_rounded, tr('Konu özeti yaz'), tr('Ders notunuzu elle yazın'), () => NoteEditorScreen.open(context)),
+      ActionTileData(Icons.picture_as_pdf_rounded, tr('PDF ders notları'),
+          tr('Birden çok PDF\'i tek seferde seçin; klasörlere konur, uzun olanlar bölümlere ayrılır'),
+          () => noteFromDocument(context, only: NoteOrigin.pdf),
+          color: originColor(NoteOrigin.pdf)),
+      ActionTileData(Icons.description_rounded, tr('Word belgesi'), tr('Belgedeki yazı nota aktarılır, düzenleyebilirsiniz'),
+          () => noteFromDocument(context, only: NoteOrigin.word),
+          color: originColor(NoteOrigin.word)),
+      ActionTileData(Icons.table_chart_rounded, tr('Excel tablosu'), tr('Tablodaki satırlar nota aktarılır'),
+          () => noteFromDocument(context, only: NoteOrigin.excel),
+          color: originColor(NoteOrigin.excel)),
       ActionTileData(Icons.photo_camera_outlined, tr('Fotoğraftan not'),
           tr('Defter ya da kitap sayfasının fotoğrafı; telefonda yazısı da okunur'), () => noteFromPhoto(context),
           color: NColors.coral),
       ActionTileData(Icons.crop_rounded, tr('PDF sayfasından kes'), tr('Sayfadaki şema, tablo ya da kutuyu nota ekleyin'),
           () => CropImportScreen.start(context, target: CropTarget.note),
           color: NColors.ink),
+      ActionTileData(Icons.create_new_folder_outlined, tr('Yeni klasör'), tr('Notlarınızı konuya, haftaya ya da üniteye göre ayırın'), () async {
+        final f = await createFolder(context, FolderKind.notes);
+        if (f != null) setState(() => bank.openNoteFolder = f.id);
+      }, color: const Color(0xFF2563EB)),
     ];
     final more = [
       ActionTileData(Icons.download_rounded, tr('Excel şablonunu indir'), tr('Sütunları hazır, örnekli şablon'), () => saveBankTemplate(context),
@@ -86,7 +104,15 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
       BookletWizardScreen.open(context);
       return;
     }
-    showActionSheet(context, tab == 1 ? tr('Not ekle') : tr('Soru ekle'), [...(tab == 1 ? n : q), ...more]);
+    if (tab == 4) {
+      addLogoFromFile(context);
+      return;
+    }
+    final open = bank.folderById(tab == 1 ? bank.openNoteFolder : bank.openQuestionFolder);
+    final title = open != null
+        ? (tab == 1 ? tr('"{0}" klasörüne not ekle', [open.name]) : tr('"{0}" klasörüne soru ekle', [open.name]))
+        : (tab == 1 ? tr('Not ekle') : tr('Soru ekle'));
+    showActionSheet(context, title, [...(tab == 1 ? n : q), ...more]);
   }
 
   void _menu(String v) {
@@ -114,6 +140,7 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
       0 => tr('Soru ekle'),
       1 => tr('Not ekle'),
       2 => tr('Yeni kitapçık'),
+      4 => tr('Logo yükle'),
       _ => null,
     };
     return ListenableBuilder(
@@ -156,22 +183,25 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
               Tab(icon: const Icon(Icons.sticky_note_2_outlined, size: 20), text: tr('Notlar'), iconMargin: const EdgeInsets.only(bottom: 2)),
               Tab(icon: const Icon(Icons.auto_stories_outlined, size: 20), text: tr('Kitapçıklar'), iconMargin: const EdgeInsets.only(bottom: 2)),
               Tab(icon: const Icon(Icons.insights_rounded, size: 20), text: tr('Analiz'), iconMargin: const EdgeInsets.only(bottom: 2)),
+              Tab(icon: const Icon(Icons.shield_outlined, size: 20), text: tr('Logolar'), iconMargin: const EdgeInsets.only(bottom: 2)),
             ],
           ),
         ),
         floatingActionButton: fabLabel == null
             ? null
-            : FloatingActionButton.extended(
+            : HideWhileSelecting(
+                child: FloatingActionButton.extended(
                 heroTag: 'library-fab',
                 onPressed: _addMenu,
-                icon: Icon(_tabs.index == 2 ? Icons.auto_stories_rounded : Icons.add_rounded),
+                icon: Icon(switch (_tabs.index) { 2 => Icons.auto_stories_rounded, 4 => Icons.upload_rounded, _ => Icons.add_rounded }),
                 label: Text(fabLabel),
-              ),
+              )),
         body: TabBarView(controller: _tabs, children: const [
           QuestionsTab(),
           NotesTab(),
           BookletsTab(),
           BankAnalysisView(),
+          LogosTab(),
         ]),
       ),
     );
@@ -179,6 +209,25 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
 }
 
 // ———————————————————————————— Sorular
+
+/// Sekme, kütüphane değişince (not eklendi, taşındı, silindi) hemen yenilenir.
+mixin _BankListener<T extends StatefulWidget> on State<T> {
+  void _onBank() {
+    if (mounted) setState(() {});
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    bank.addListener(_onBank);
+  }
+
+  @override
+  void dispose() {
+    bank.removeListener(_onBank);
+    super.dispose();
+  }
+}
 
 enum _Sort { newest, oldest, topic, difficulty }
 
@@ -189,11 +238,14 @@ class QuestionsTab extends StatefulWidget {
   State<QuestionsTab> createState() => _QuestionsTabState();
 }
 
-class _QuestionsTabState extends State<QuestionsTab> {
+class _QuestionsTabState extends State<QuestionsTab> with _BankListener {
   BankFilter _f = const BankFilter();
   _Sort _sort = _Sort.newest;
   final _sel = <String>{};
   final _search = TextEditingController();
+
+  String? get _folder =>
+      bank.folderById(bank.openQuestionFolder) != null || bank.openQuestionFolder == unfiled ? bank.openQuestionFolder : null;
 
   @override
   void dispose() {
@@ -202,7 +254,8 @@ class _QuestionsTabState extends State<QuestionsTab> {
   }
 
   List<BankQuestion> _list(Map<String, int> used) {
-    final l = bank.questions.where((q) => _f.matches(q, used: (used[q.id] ?? 0) > 0)).toList();
+    final folder = _folder;
+    final l = bank.questions.where((q) => inFolder(q.folderId, folder) && _f.matches(q, used: (used[q.id] ?? 0) > 0)).toList();
     switch (_sort) {
       case _Sort.newest:
         l.sort((a, b) => b.created.compareTo(a.created));
@@ -229,18 +282,25 @@ class _QuestionsTabState extends State<QuestionsTab> {
     if (r != null) setState(() => _f = r);
   }
 
-  void _delete() {
-    final removed = bank.removeQuestions(_sel);
+  Future<void> _delete() async {
+    final ids = {..._sel};
+    final list = [for (final q in bank.questions) if (ids.contains(q.id)) q];
+    if (list.isEmpty) return;
+    final booklets = bank.booklets.where((b) => b.questionIds.any(ids.contains)).length;
+    final ok = await confirmDelete(
+      context,
+      title: list.length == 1 ? tr('Soru silinsin mi?') : tr('{0} soru silinsin mi?', [list.length]),
+      preview: [for (final q in list) q.text.trim().split('\n').first],
+      warnings: [
+        tr('Soru metni, şıklar, görseller ve etiketler'),
+        if (booklets > 0) tr('Bu sorular {0} kitapçıktan da çıkar', [booklets]),
+      ],
+      keeps: [tr('Yapılmış sınavlar ve sonuçları olduğu gibi kalır.')],
+    );
+    if (!ok || !mounted) return;
+    final removed = bank.removeQuestions(ids);
     setState(_sel.clear);
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(SnackBar(
-        behavior: SnackBarBehavior.floating,
-        content: Text(tr('{0} soru silindi.', [removed.length])),
-        duration: const Duration(seconds: 3),
-        persist: false,
-        action: SnackBarAction(label: tr('Geri al'), onPressed: () => bank.restoreQuestions(removed)),
-      ));
+    showUndo(context, tr('{0} soru silindi.', [removed.length]), undo: () => bank.restoreQuestions(removed));
   }
 
   Future<void> _bulkEdit() async {
@@ -302,7 +362,7 @@ class _QuestionsTabState extends State<QuestionsTab> {
     final used = BankStore.usage(store.exams);
     final list = _list(used);
     final t = Theme.of(context);
-    if (bank.questions.isEmpty) {
+    if (bank.questions.isEmpty && bank.foldersOf(FolderKind.questions).isEmpty) {
       return ListView(children: [
         BankEmpty(
           icon: Icons.quiz_outlined,
@@ -318,6 +378,14 @@ class _QuestionsTabState extends State<QuestionsTab> {
     }
     final counts = [for (final d in Difficulty.values) bank.questions.where((q) => q.difficulty == d).length];
     return Column(children: [
+      FolderStrip(
+        kind: FolderKind.questions,
+        selected: _folder,
+        onSelected: (v) => setState(() {
+          bank.openQuestionFolder = v;
+          _sel.clear();
+        }),
+      ),
       if (_sel.isNotEmpty)
         Material(
           color: NColors.emerald.withValues(alpha: 0.12),
@@ -336,6 +404,13 @@ class _QuestionsTabState extends State<QuestionsTab> {
                 tooltip: tr('Bu sorularla kitapçık oluştur'),
                 onPressed: () => BookletWizardScreen.open(context, questionIds: [for (final q in list) if (_sel.contains(q.id)) q.id]),
                 icon: const Icon(Icons.auto_stories_rounded),
+              ),
+              IconButton(
+                tooltip: tr('Klasöre taşı'),
+                icon: const Icon(Icons.drive_file_move_outline),
+                onPressed: () async {
+                  if (await moveToFolder(context, FolderKind.questions, {..._sel}) && mounted) setState(_sel.clear);
+                },
               ),
               IconButton(tooltip: tr('Toplu düzenle'), onPressed: _bulkEdit, icon: const Icon(Icons.edit_attributes_outlined)),
               PopupMenuButton<String>(
@@ -394,6 +469,11 @@ class _QuestionsTabState extends State<QuestionsTab> {
               PopupMenuItem(value: _Sort.difficulty, child: Text(tr('Kolaydan zora'))),
             ],
           ),
+          IconButton(
+            tooltip: _sel.isEmpty ? tr('Seç') : tr('Seçimi kaldır'),
+            icon: Icon(_sel.isEmpty ? Icons.checklist_rounded : Icons.checklist_rtl_rounded),
+            onPressed: list.isEmpty ? null : () => setState(() => _sel.isEmpty ? _sel.add(list.first.id) : _sel.clear()),
+          ),
         ]),
       ),
       SizedBox(
@@ -434,6 +514,13 @@ class _QuestionsTabState extends State<QuestionsTab> {
       Expanded(
         child: list.isEmpty
             ? ListView(children: [
+                if (!bank.questions.any((q) => inFolder(q.folderId, _folder)))
+                  BankEmpty(
+                    icon: Icons.folder_open_rounded,
+                    title: tr('Bu klasör boş'),
+                    text: tr('Aşağıdaki "Soru ekle" düğmesiyle bu klasöre soru ekleyin ya da başka soruları seçip "Klasöre taşı" ile buraya alın.'),
+                  )
+                else
                 BankEmpty(
                   icon: Icons.filter_alt_off_outlined,
                   title: tr('Eşleşen soru yok'),
@@ -468,6 +555,42 @@ class _QuestionsTabState extends State<QuestionsTab> {
                         ? setState(() => selected ? _sel.remove(q.id) : _sel.add(q.id))
                         : QuestionEditorScreen.open(context, q),
                     onLongPress: () => setState(() => selected ? _sel.remove(q.id) : _sel.add(q.id)),
+                    trailing: _sel.isNotEmpty
+                        ? null
+                        : PopupMenuButton<String>(
+                            tooltip: tr('Seçenekler'),
+                            icon: Icon(Icons.more_vert_rounded, color: t.colorScheme.onSurface.withValues(alpha: 0.6)),
+                            onSelected: (v) async {
+                              switch (v) {
+                                case 'move':
+                                  await moveToFolder(context, FolderKind.questions, {q.id});
+                                case 'out':
+                                  bank.moveQuestions([q.id], null);
+                                  toast(context, tr('Klasörden çıkarıldı.'));
+                                case 'select':
+                                  setState(() => _sel.add(q.id));
+                                case 'delete':
+                                  setState(() => _sel
+                                    ..clear()
+                                    ..add(q.id));
+                                  _delete();
+                              }
+                            },
+                            itemBuilder: (_) => [
+                              PopupMenuItem(value: 'move', child: ListTile(leading: const Icon(Icons.drive_file_move_outline), title: Text(tr('Klasöre taşı')))),
+                              if (bank.folderById(q.folderId) != null)
+                                PopupMenuItem(value: 'out', child: ListTile(leading: const Icon(Icons.folder_off_outlined), title: Text(tr('Klasörden çıkar')))),
+                              PopupMenuItem(value: 'select', child: ListTile(leading: const Icon(Icons.checklist_rounded), title: Text(tr('Seç')))),
+                              const PopupMenuDivider(),
+                              PopupMenuItem(
+                                value: 'delete',
+                                child: ListTile(
+                                  leading: const Icon(Icons.delete_outline_rounded, color: NColors.coral),
+                                  title: Text(tr('Sil'), style: const TextStyle(color: NColors.coral)),
+                                ),
+                              ),
+                            ],
+                          ),
                   );
                 },
               ),
@@ -519,9 +642,8 @@ class QuestionCard extends StatelessWidget {
                 child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   if (selecting)
                     Padding(
-                      padding: const EdgeInsets.only(right: 8),
-                      child: Icon(selected ? Icons.check_circle_rounded : Icons.radio_button_unchecked_rounded,
-                          color: selected ? NColors.emerald : muted),
+                      padding: const EdgeInsetsDirectional.only(end: 10, top: 2),
+                      child: SelectCheck(selected),
                     ),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -672,15 +794,46 @@ class NotesTab extends StatefulWidget {
   State<NotesTab> createState() => _NotesTabState();
 }
 
-class _NotesTabState extends State<NotesTab> {
+enum _NoteSort { type, subject, newest }
+
+class _NotesTabState extends State<NotesTab> with _BankListener {
   BankFilter _f = const BankFilter();
   NoteKind? _kind;
+  NoteOrigin? _type;
+  _NoteSort _sort = _NoteSort.type;
   final _sel = <String>{};
+
+  String? get _folder => bank.folderById(bank.openNoteFolder) != null || bank.openNoteFolder == unfiled ? bank.openNoteFolder : null;
+
+  void _toggle(String id) => setState(() => _sel.contains(id) ? _sel.remove(id) : _sel.add(id));
+
+  Future<void> _delete(Set<String> ids) async {
+    final list = [for (final n in bank.notes) if (ids.contains(n.id)) n];
+    if (list.isEmpty) return;
+    final ok = await confirmDelete(
+      context,
+      title: list.length == 1 ? tr('Not silinsin mi?') : tr('{0} not silinsin mi?', [list.length]),
+      preview: [for (final n in list) n.title.trim().isEmpty ? n.topicLabel : n.title],
+      warnings: [tr('Notun metni, görselleri ve etiketleri')],
+      keeps: [tr('Klasörler ve bu notlardan üretilmiş sorular olduğu gibi kalır.')],
+    );
+    if (!ok || !mounted) return;
+    final removed = bank.removeNotes(ids);
+    setState(() => _sel.removeAll(ids));
+    showUndo(context, tr('{0} not silindi.', [removed.length]), undo: () => bank.restoreNotes(removed));
+  }
+
+  int _cmpSubject(BankNote a, BankNote b) {
+    final s = a.subject.toLowerCase().compareTo(b.subject.toLowerCase());
+    if (s != 0) return s;
+    final tp = a.topicLabel.toLowerCase().compareTo(b.topicLabel.toLowerCase());
+    return tp != 0 ? tp : a.displayTitle.toLowerCase().compareTo(b.displayTitle.toLowerCase());
+  }
 
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context);
-    if (bank.notes.isEmpty) {
+    if (bank.notes.isEmpty && bank.foldersOf(FolderKind.notes).isEmpty) {
       return ListView(children: [
         BankEmpty(
           icon: Icons.sticky_note_2_outlined,
@@ -691,27 +844,96 @@ class _NotesTabState extends State<NotesTab> {
                 onPressed: () => NoteEditorScreen.open(context, null, NoteKind.tip), icon: const Icon(Icons.bolt_rounded), label: Text(tr('Hap bilgi yaz'))),
             OutlinedButton.icon(onPressed: () => noteFromDocument(context), icon: const Icon(Icons.description_outlined), label: Text(tr('PDF / Word / Excel\'den'))),
             OutlinedButton.icon(onPressed: () => noteFromPhoto(context), icon: const Icon(Icons.photo_camera_outlined), label: Text(tr('Fotoğraftan'))),
+            OutlinedButton.icon(
+              onPressed: () async {
+                final f = await createFolder(context, FolderKind.notes);
+                if (f != null) setState(() => bank.openNoteFolder = f.id);
+              },
+              icon: const Icon(Icons.create_new_folder_outlined),
+              label: Text(tr('Yeni klasör')),
+            ),
           ],
         ),
       ]);
     }
-    final list = bank.notes.where((n) => (_kind == null || n.kind == _kind) && _f.matchesNote(n)).toList()
-      ..sort((a, b) {
-        final s = a.subject.toLowerCase().compareTo(b.subject.toLowerCase());
-        if (s != 0) return s;
-        final tp = a.topicLabel.toLowerCase().compareTo(b.topicLabel.toLowerCase());
-        return tp != 0 ? tp : b.kind.index.compareTo(a.kind.index);
-      });
+    final folder = _folder;
+    final inView = bank.notes.where((n) => inFolder(n.folderId, folder)).toList();
+    final list = inView.where((n) => (_kind == null || n.kind == _kind) && (_type == null || n.type == _type) && _f.matchesNote(n)).toList();
+    switch (_sort) {
+      case _NoteSort.type:
+        BankStore.mergeSortStable(list, (a, b) {
+          final c = a.type.index.compareTo(b.type.index);
+          if (c != 0) return c;
+          // Aynı türde: önce klasör (1. Hafta, 2. Hafta…), sonra başlık sırası.
+          final fa = bank.folderById(a.folderId)?.name.toLowerCase() ?? '\u{FFFF}';
+          final fb = bank.folderById(b.folderId)?.name.toLowerCase() ?? '\u{FFFF}';
+          final f = fa.compareTo(fb);
+          if (f != 0) return f;
+          // Aynı belgeden bölümler eklendiği sırada kalır.
+          if (a.source.isNotEmpty && a.source == b.source) return 0;
+          return _cmpSubject(a, b);
+        });
+      case _NoteSort.subject:
+        BankStore.mergeSortStable(list, _cmpSubject);
+      case _NoteSort.newest:
+        list.sort((a, b) => b.updated.compareTo(a.updated));
+    }
+    final typeCounts = {for (final o in NoteOrigin.values) o: inView.where((n) => n.type == o).length};
+    final tipCount = inView.where((n) => n.kind == NoteKind.tip).length;
+    String groupOf(BankNote n) => switch (_sort) {
+          _NoteSort.type => n.type.name,
+          _NoteSort.subject => n.subject.toLowerCase(),
+          _NoteSort.newest => '',
+        };
+    Widget groupHead(BankNote n) {
+      final count = list.where((x) => groupOf(x) == groupOf(n)).length;
+      final (IconData icon, Color color, String label) = _sort == _NoteSort.type
+          ? (originIcon(n.type), originColor(n.type), n.type.label)
+          : (Icons.menu_book_outlined, NColors.gray, n.subject.isEmpty ? tr('Ders yazılmamış') : n.subject);
+      return Padding(
+        padding: const EdgeInsets.fromLTRB(6, 14, 6, 8),
+        child: Row(children: [
+          Icon(icon, size: 20, color: color),
+          const SizedBox(width: 8),
+          Text(label, style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
+          const SizedBox(width: 8),
+          Text('$count', style: t.textTheme.labelMedium?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.55))),
+          const SizedBox(width: 10),
+          Expanded(child: Divider(color: t.colorScheme.outlineVariant)),
+        ]),
+      );
+    }
+
     return Column(children: [
+      FolderStrip(
+        kind: FolderKind.notes,
+        selected: folder,
+        onSelected: (v) => setState(() {
+          bank.openNoteFolder = v;
+          _sel.clear();
+        }),
+      ),
       if (_sel.isNotEmpty)
         Material(
           color: NColors.emerald.withValues(alpha: 0.12),
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
             child: Row(children: [
-              IconButton(onPressed: () => setState(_sel.clear), icon: const Icon(Icons.close_rounded)),
+              IconButton(tooltip: tr('Seçimi kaldır'), onPressed: () => setState(_sel.clear), icon: const Icon(Icons.close_rounded)),
               Text(tr('{0} seçili', [_sel.length]), style: const TextStyle(fontWeight: FontWeight.w800)),
               const Spacer(),
+              IconButton(
+                tooltip: tr('Tümünü seç'),
+                onPressed: () => setState(() => _sel.addAll(list.map((n) => n.id))),
+                icon: const Icon(Icons.select_all_rounded),
+              ),
+              IconButton(
+                tooltip: tr('Klasöre taşı'),
+                icon: const Icon(Icons.drive_file_move_outline),
+                onPressed: () async {
+                  if (await moveToFolder(context, FolderKind.notes, {..._sel}) && mounted) setState(_sel.clear);
+                },
+              ),
               IconButton(
                 tooltip: tr('Çalışma föyü (PDF)'),
                 icon: const Icon(Icons.picture_as_pdf_outlined),
@@ -725,23 +947,13 @@ class _NotesTabState extends State<NotesTab> {
               IconButton(
                 tooltip: tr('Sil'),
                 icon: const Icon(Icons.delete_outline_rounded, color: NColors.coral),
-                onPressed: () {
-                  final removed = bank.removeNotes(_sel);
-                  setState(_sel.clear);
-                  ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-                    behavior: SnackBarBehavior.floating,
-                    content: Text(tr('{0} not silindi.', [removed.length])),
-                    duration: const Duration(seconds: 3),
-                    persist: false,
-                    action: SnackBarAction(label: tr('Geri al'), onPressed: () => bank.restoreNotes(removed)),
-                  ));
-                },
+                onPressed: () => _delete({..._sel}),
               ),
             ]),
           ),
         ),
       Padding(
-        padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
         child: Row(children: [
           Expanded(
             child: TextField(
@@ -764,6 +976,22 @@ class _NotesTabState extends State<NotesTab> {
               },
             ),
           ),
+          PopupMenuButton<_NoteSort>(
+            tooltip: tr('Sırala'),
+            icon: const Icon(Icons.sort_rounded),
+            initialValue: _sort,
+            onSelected: (s) => setState(() => _sort = s),
+            itemBuilder: (_) => [
+              PopupMenuItem(value: _NoteSort.type, child: Text(tr('Belge türüne göre'))),
+              PopupMenuItem(value: _NoteSort.subject, child: Text(tr('Ders ve konuya göre'))),
+              PopupMenuItem(value: _NoteSort.newest, child: Text(tr('En yeni'))),
+            ],
+          ),
+          IconButton(
+            tooltip: _sel.isEmpty ? tr('Seç') : tr('Seçimi kaldır'),
+            icon: Icon(_sel.isEmpty ? Icons.checklist_rounded : Icons.checklist_rtl_rounded),
+            onPressed: list.isEmpty ? null : () => setState(() => _sel.isEmpty ? _sel.add(list.first.id) : _sel.clear()),
+          ),
           IconButton(
             tooltip: tr('Listedekilerden çalışma föyü (PDF)'),
             icon: const Icon(Icons.picture_as_pdf_outlined),
@@ -774,82 +1002,246 @@ class _NotesTabState extends State<NotesTab> {
       SizedBox(
         height: 48,
         child: ListView(scrollDirection: Axis.horizontal, padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6), children: [
-          ChoiceChip(label: Text(tr('Tümü · {0}', [bank.notes.length])), selected: _kind == null, onSelected: (_) => setState(() => _kind = null)),
-          for (final k in NoteKind.values) ...[
-            const SizedBox(width: 6),
-            ChoiceChip(
-              avatar: Icon(noteIcon(k), size: 16, color: noteColor(k)),
-              label: Text('${k.label} · ${bank.notes.where((n) => n.kind == k).length}'),
-              selected: _kind == k,
-              selectedColor: noteColor(k).withValues(alpha: 0.2),
-              labelStyle: TextStyle(color: Theme.of(context).colorScheme.onSurface, fontWeight: FontWeight.w600),
-              onSelected: (on) => setState(() => _kind = on ? k : null),
-            ),
+          ChoiceChip(label: Text(tr('Tümü · {0}', [inView.length])), selected: _type == null, onSelected: (_) => setState(() => _type = null)),
+          for (final o in NoteOrigin.values)
+            if (typeCounts[o]! > 0 || _type == o) ...[
+              const SizedBox(width: 6),
+              ChoiceChip(
+                showCheckmark: false,
+                avatar: Icon(originIcon(o), size: 16, color: originColor(o)),
+                label: Text('${o.label} · ${typeCounts[o]}'),
+                selected: _type == o,
+                selectedColor: originColor(o).withValues(alpha: 0.18),
+                labelStyle: TextStyle(color: t.colorScheme.onSurface, fontWeight: FontWeight.w600),
+                onSelected: (on) => setState(() => _type = on ? o : null),
+              ),
+            ],
+          if (tipCount > 0 || _kind != null) ...[
+          const SizedBox(width: 10),
+          FilterChip(
+            avatar: Icon(noteIcon(NoteKind.tip), size: 16, color: noteColor(NoteKind.tip)),
+            label: Text(tr('Yalnız hap bilgiler · {0}', [tipCount])),
+            selected: _kind == NoteKind.tip,
+            showCheckmark: false,
+            selectedColor: noteColor(NoteKind.tip).withValues(alpha: 0.2),
+            labelStyle: TextStyle(color: t.colorScheme.onSurface, fontWeight: FontWeight.w600),
+            onSelected: (on) => setState(() => _kind = on ? NoteKind.tip : null),
+          ),
           ],
         ]),
       ),
       Expanded(
-        child: ChunkedList(
-          padding: const EdgeInsets.fromLTRB(12, 4, 12, 96),
-          itemCount: list.length,
-          minItemWidth: 380,
-          // Ders değişince tam genişlikte ders başlığı.
-          header: (context, i) {
-            final n = list[i];
-            if (i > 0 && list[i - 1].subject == n.subject) return null;
-            return Padding(
-              padding: const EdgeInsets.fromLTRB(6, 10, 6, 6),
-              child: Text(n.subject.isEmpty ? tr('Ders yazılmamış') : n.subject,
-                  style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800, color: t.colorScheme.onSurface.withValues(alpha: 0.7))),
-            );
-          },
-          itemBuilder: (context, i) {
-            final n = list[i];
-            final c = noteColor(n.kind);
-            final sel = _sel.contains(n.id);
-            return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Card(
-                margin: const EdgeInsets.only(bottom: 8),
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(16),
-                  side: BorderSide(color: sel ? NColors.emerald : Colors.transparent, width: 2),
+        child: list.isEmpty
+            ? ListView(children: [
+                BankEmpty(
+                  icon: folder != null && folder != unfiled ? Icons.folder_open_rounded : Icons.filter_alt_off_outlined,
+                  title: inView.isEmpty ? tr('Bu klasör boş') : tr('Eşleşen not yok'),
+                  text: inView.isEmpty
+                      ? tr('Aşağıdaki "Not ekle" düğmesiyle bu klasöre not ekleyin ya da başka notları seçip "Klasöre taşı" ile buraya alın.')
+                      : tr('Süzgeçleri gevşetin ya da aramayı temizleyin.'),
+                  actions: [
+                    if (inView.isNotEmpty)
+                      TextButton(
+                          onPressed: () => setState(() {
+                                _f = const BankFilter();
+                                _type = null;
+                                _kind = null;
+                              }),
+                          child: Text(tr('Süzgeçleri temizle'))),
+                  ],
                 ),
-                clipBehavior: Clip.antiAlias,
-                child: ListTile(
-                  contentPadding: const EdgeInsets.fromLTRB(12, 6, 12, 6),
-                  leading: IconBadge(noteIcon(n.kind), color: c, size: 42),
-                  title: Text(n.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
-                  subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    if (n.topicLabel.isNotEmpty && n.topicLabel != n.displayTitle)
-                      Text(n.topicLabel, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c, fontWeight: FontWeight.w600, fontSize: 12.5)),
-                    if (n.body.isNotEmpty) Text(n.body.replaceAll('\n', ' '), maxLines: 2, overflow: TextOverflow.ellipsis),
-                    if (n.body.isEmpty && n.imageIds.isNotEmpty) Text(tr('{0} görsel', [n.imageIds.length])),
-                  ]),
-                  trailing: _sel.isNotEmpty
-                      ? Icon(sel ? Icons.check_circle_rounded : Icons.radio_button_unchecked_rounded, color: sel ? NColors.emerald : null)
-                      : (n.favorite ? const Icon(Icons.star_rounded, color: NColors.amber) : null),
-                  onTap: () => _sel.isNotEmpty ? setState(() => sel ? _sel.remove(n.id) : _sel.add(n.id)) : NoteViewScreen.open(context, n),
-                  onLongPress: () => setState(() => sel ? _sel.remove(n.id) : _sel.add(n.id)),
-                ),
+              ])
+            : ChunkedList(
+                padding: const EdgeInsets.fromLTRB(12, 0, 12, 96),
+                itemCount: list.length,
+                minItemWidth: 380,
+                // Bölüm değişince tam genişlikte başlık (belge türü ya da ders).
+                header: (context, i) {
+                  if (_sort == _NoteSort.newest) return null;
+                  if (i > 0 && groupOf(list[i - 1]) == groupOf(list[i])) return null;
+                  return groupHead(list[i]);
+                },
+                itemBuilder: (context, i) {
+                  final n = list[i];
+                  return NoteCard(
+                    note: n,
+                    selected: _sel.contains(n.id),
+                    selecting: _sel.isNotEmpty,
+                    showFolder: folder == null,
+                    onTap: () => _sel.isNotEmpty ? _toggle(n.id) : NoteViewScreen.open(context, n),
+                    onLongPress: () => _toggle(n.id),
+                    onMenu: (v) async {
+                      switch (v) {
+                        case 'edit':
+                          NoteEditorScreen.open(context, n);
+                        case 'move':
+                          await moveToFolder(context, FolderKind.notes, {n.id});
+                        case 'out':
+                          bank.moveNotes([n.id], null);
+                          toast(context, tr('Klasörden çıkarıldı.'));
+                        case 'select':
+                          _toggle(n.id);
+                        case 'delete':
+                          _delete({n.id});
+                      }
+                    },
+                  );
+                },
               ),
-            ]);
-          },
-        ),
       ),
     ]);
   }
 }
 
+/// Kütüphanedeki not kartı: belge türü simgesi, başlık, konu, klasör ve
+/// her zaman görünen seçenek menüsü (düzenle, taşı, sil).
+class NoteCard extends StatelessWidget {
+  final BankNote note;
+  final bool selected;
+  final bool selecting;
+  final bool showFolder;
+  final VoidCallback onTap;
+  final VoidCallback onLongPress;
+  final ValueChanged<String> onMenu;
+  const NoteCard({
+    super.key,
+    required this.note,
+    required this.selected,
+    required this.selecting,
+    required this.showFolder,
+    required this.onTap,
+    required this.onLongPress,
+    required this.onMenu,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final n = note;
+    final c = originColor(n.type);
+    final folder = bank.folderById(n.folderId);
+    final preview = n.body.length > 240 ? n.body.substring(0, 240) : n.body;
+    final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
+    return Card(
+      margin: const EdgeInsets.only(bottom: 8),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: BorderSide(color: selected ? NColors.emerald : t.colorScheme.outlineVariant.withValues(alpha: 0.5), width: selected ? 2 : 1),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        onLongPress: onLongPress,
+        child: Padding(
+          padding: const EdgeInsetsDirectional.fromSTEB(12, 10, 4, 10),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            if (selecting) Padding(padding: const EdgeInsetsDirectional.only(end: 10, top: 8), child: SelectCheck(selected)),
+            IconBadge(originIcon(n.type), color: c, size: 42),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Row(children: [
+                  if (n.kind == NoteKind.tip) ...[
+                    Icon(noteIcon(NoteKind.tip), size: 16, color: noteColor(NoteKind.tip)),
+                    const SizedBox(width: 4),
+                  ],
+                  Expanded(
+                    child: Text(n.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15)),
+                  ),
+                  if (n.favorite) const Icon(Icons.star_rounded, color: NColors.amber, size: 18),
+                ]),
+                const SizedBox(height: 2),
+                Text(
+                  [n.subject, n.grade, if (n.topicLabel != n.subject && n.topicLabel != n.displayTitle) n.topicLabel].where((s) => s.trim().isNotEmpty).join(' · ').ifEmpty(n.kind.label),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(color: muted, fontWeight: FontWeight.w600, fontSize: 12.5),
+                ),
+                if (preview.isNotEmpty) ...[
+                  const SizedBox(height: 4),
+                  Text(preview.replaceAll('\n', ' '), maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall),
+                ],
+                if (preview.isEmpty && n.imageIds.isNotEmpty) ...[
+                  const SizedBox(height: 4),
+                  Text(tr('{0} görsel', [n.imageIds.length]), style: t.textTheme.bodySmall),
+                ],
+                if (showFolder && folder != null) ...[
+                  const SizedBox(height: 6),
+                  Row(mainAxisSize: MainAxisSize.min, children: [
+                    Icon(Icons.folder_rounded, size: 15, color: folderColor(folder)),
+                    const SizedBox(width: 4),
+                    Flexible(child: Text(folder.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12, color: muted))),
+                  ]),
+                ],
+              ]),
+            ),
+            if (!selecting)
+              PopupMenuButton<String>(
+                tooltip: tr('Seçenekler'),
+                icon: Icon(Icons.more_vert_rounded, color: muted),
+                onSelected: onMenu,
+                itemBuilder: (_) => [
+                  PopupMenuItem(value: 'edit', child: ListTile(leading: const Icon(Icons.edit_outlined), title: Text(tr('Düzenle')))),
+                  PopupMenuItem(value: 'move', child: ListTile(leading: const Icon(Icons.drive_file_move_outline), title: Text(tr('Klasöre taşı')))),
+                  if (folder != null)
+                    PopupMenuItem(value: 'out', child: ListTile(leading: const Icon(Icons.folder_off_outlined), title: Text(tr('Klasörden çıkar')))),
+                  PopupMenuItem(value: 'select', child: ListTile(leading: const Icon(Icons.checklist_rounded), title: Text(tr('Seç')))),
+                  const PopupMenuDivider(),
+                  PopupMenuItem(
+                    value: 'delete',
+                    child: ListTile(
+                      leading: const Icon(Icons.delete_outline_rounded, color: NColors.coral),
+                      title: Text(tr('Sil'), style: const TextStyle(color: NColors.coral)),
+                    ),
+                  ),
+                ],
+              ),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
 // ———————————————————————————— Kitapçıklar
 
-class BookletsTab extends StatelessWidget {
+class BookletsTab extends StatefulWidget {
   const BookletsTab({super.key});
+
+  @override
+  State<BookletsTab> createState() => _BookletsTabState();
+}
+
+class _BookletsTabState extends State<BookletsTab> with SelectableState<BookletsTab, String> {
+  Future<void> _delete(Iterable<String> ids) async {
+    final list = [for (final b in bank.booklets) if (ids.contains(b.id)) b];
+    if (list.isEmpty) return;
+    final store = StoreScope.of(context);
+    final exams = {for (final b in list) ...b.examIds.where((id) => store.examById(id) != null)}.length;
+    final ok = await confirmDelete(
+      context,
+      title: list.length == 1 ? tr('Kitapçık silinsin mi?') : tr('{0} kitapçık silinsin mi?', [list.length]),
+      preview: [for (final b in list) b.name.isEmpty ? tr('Adsız kitapçık') : b.name],
+      warnings: [tr('Kitapçıktaki soru sırası, A–H kitapçık düzeni ve sayfa ayarları')],
+      keeps: [
+        tr('Sorular soru bankasında kalır.'),
+        if (exams > 0) tr('Bu kitapçıkla yapılan {0} sınav ve sonuçları kalır.', [exams]),
+      ],
+    );
+    if (!ok || !mounted) return;
+    final removed = bank.removeBooklets(list.map((b) => b.id));
+    sel.end();
+    showUndo(context, removed.length == 1 ? tr('Kitapçık silindi. Sorular bankada kalır.') : tr('{0} kitapçık silindi. Sorular bankada kalır.', [removed.length]),
+        undo: () => bank.restoreBooklets(removed));
+  }
 
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context);
     final store = StoreScope.of(context);
     final list = [...bank.booklets]..sort((a, b) => b.updated.compareTo(a.updated));
+    final order = [for (final b in list) b.id];
+    sel.prune(order);
     if (list.isEmpty) {
       return ListView(children: [
         BankEmpty(
@@ -868,23 +1260,39 @@ class BookletsTab extends StatelessWidget {
           Center(child: Text(tr('Önce bankaya soru ekleyin.'), style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.6)))),
       ]);
     }
-    return ChunkedList(
+    return SelectionKeys<String>(
+      sel: sel,
+      all: () => order,
+      onDelete: () => _delete(sel.picked),
+      bar: SelectionBar<String>(
+          sel: sel, all: order, label: (n) => tr('{0} kitapçık seçildi', [n]), onDelete: () => _delete(sel.picked), margin: EdgeInsets.zero),
+      child: Column(children: [
+      if (!sel.active)
+        Padding(
+          padding: const EdgeInsets.fromLTRB(12, 8, 12, 0),
+          child: Align(alignment: AlignmentDirectional.centerEnd, child: SelectButton(sel, label: tr('Seç ve sil'))),
+        ),
+      Expanded(child: ChunkedList(
       padding: const EdgeInsets.fromLTRB(12, 12, 12, 96),
       itemCount: list.length,
       minItemWidth: 400,
       itemBuilder: (context, i) {
         final b = list[i];
+        final picked = sel.has(b.id);
         final qs = [for (final id in b.questionIds) ?bank.questionById(id)];
         final diff = [for (final d in Difficulty.values) qs.where((q) => q.difficulty == d).length];
         final exams = b.examIds.where((id) => store.examById(id) != null).length;
         return Card(
           margin: const EdgeInsets.only(bottom: 10),
+          shape: selectedShape(picked),
           child: InkWell(
             borderRadius: BorderRadius.circular(16),
-            onTap: () => BookletWizardScreen.open(context, booklet: b),
+            onTap: () => sel.tap(b.id, order, () => BookletWizardScreen.open(context, booklet: b)),
+            onLongPress: () => sel.longPress(b.id),
             child: Padding(
               padding: const EdgeInsets.all(14),
               child: Row(children: [
+                if (sel.active) ...[SelectCheck(picked), const SizedBox(width: 12)],
                 Container(
                   width: 54,
                   height: 68,
@@ -926,19 +1334,12 @@ class BookletsTab extends StatelessWidget {
                         updated: now,
                       ));
                     }
-                    if (v == 'delete') {
-                      final removed = bank.removeBooklets([b.id]);
-                      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-                        behavior: SnackBarBehavior.floating,
-                        content: Text(tr('Kitapçık silindi. Sorular bankada kalır.')),
-                        duration: const Duration(seconds: 3),
-                        persist: false,
-                        action: SnackBarAction(label: tr('Geri al'), onPressed: () => bank.restoreBooklets(removed)),
-                      ));
-                    }
+                    if (v == 'select') sel.start(b.id);
+                    if (v == 'delete') _delete([b.id]);
                   },
                   itemBuilder: (_) => [
                     PopupMenuItem(value: 'copy', child: Text(tr('Kopyasını oluştur'))),
+                    PopupMenuItem(value: 'select', child: Text(tr('Seç'))),
                     PopupMenuItem(value: 'delete', child: Text(tr('Sil'), style: const TextStyle(color: NColors.coral))),
                   ],
                 ),
@@ -947,6 +1348,8 @@ class BookletsTab extends StatelessWidget {
           ),
         );
       },
+    )),
+    ]),
     );
   }
 }

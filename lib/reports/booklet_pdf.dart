@@ -101,6 +101,8 @@ Future<Uint8List> buildBookletPdf(
   final dir = L10n.rtl ? pw.TextDirection.rtl : pw.TextDirection.ltr;
   final multi = plan.variants.length > 1;
   final date = o.date ?? DateTime.now();
+  final logoBytes = o.logoId == null ? null : image(o.logoId);
+  final logo = logoBytes == null ? null : pw.MemoryImage(logoBytes);
 
   double measure(pw.Widget w, double width) {
     final box = pw.SizedBox(width: width, child: w);
@@ -648,7 +650,7 @@ Future<Uint8List> buildBookletPdf(
             height: 40,
             alignment: pw.Alignment.center,
             decoration: const pw.BoxDecoration(shape: pw.BoxShape.circle, color: PdfColors.white),
-            child: kidStar(28),
+            child: logo != null ? pw.Padding(padding: const pw.EdgeInsets.all(6), child: pw.Image(logo, fit: pw.BoxFit.contain)) : kidStar(28),
           ),
           pw.SizedBox(width: 10),
           pw.Expanded(
@@ -719,7 +721,13 @@ Future<Uint8List> buildBookletPdf(
     );
     return pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.stretch, children: [
       pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+        if (logo != null) ...[
+          pw.SizedBox(width: cover ? 56 : 44, height: cover ? 56 : 44, child: pw.Image(logo, fit: pw.BoxFit.contain)),
+          pw.SizedBox(width: 10),
+        ],
         pw.Expanded(child: left),
+        // Resmî başlık ortalı kalsın diye logonun karşısında eşit boşluk.
+        if (logo != null && official && !multi) pw.SizedBox(width: (cover ? 56 : 44) + 10.0),
         if (multi) ...[pw.SizedBox(width: 10), badge(v.index)],
       ]),
       pw.SizedBox(height: 6),
@@ -982,8 +990,6 @@ Future<Uint8List> buildBookletPdf(
   final serifFont = o.coverPage && (o.coverDesign == CoverDesign.academy || o.coverDesign == CoverDesign.university)
       ? (await pdfTheme('times')).defaultTextStyle.font
       : null;
-  final logoBytes = o.logoId == null ? null : image(o.logoId);
-  final logo = logoBytes == null ? null : pw.MemoryImage(logoBytes);
   final coverSections = <(String, int)>[];
   for (final q in plan.testMaster) {
     final sub = q.subject.trim();

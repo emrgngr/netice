@@ -11,3 +11,14 @@ Future<Object?> decodeJsonOffMain(String text) async {
     return jsonDecode(text);
   }
 }
+
+/// Büyük veriyi ayrı iş parçacığında JSON metnine çevirir (kaydederken ekran
+/// takılmasın). Küçük veri doğrudan çevrilir.
+Future<String> encodeJsonOffMain(Object? value, {bool large = false}) async {
+  if (!large) return jsonEncode(value);
+  try {
+    return await Isolate.run(() => jsonEncode(value));
+  } catch (_) {
+    return jsonEncode(value);
+  }
+}

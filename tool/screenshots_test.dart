@@ -68,6 +68,13 @@ Future<void> shot(WidgetTester tester, Widget app, Size size, String name, {Futu
   if (then != null) {
     await then();
     await tester.pumpAndSettle();
+    // Yeni açılan sayfadaki görseller de yüklensin.
+    await tester.runAsync(() async {
+      for (final e in find.byType(Image).evaluate()) {
+        await precacheImage((e.widget as Image).image, e);
+      }
+    });
+    await tester.pumpAndSettle();
   }
   await tester.runAsync(() async {
     final boundary = tester.renderObject<RenderRepaintBoundary>(find.byKey(const ValueKey('shot')));

@@ -70,6 +70,10 @@ void main() {
       await b.load(dir: dir);
       await seedBank(b);
       _seedMore(b);
+      final hafta1 = b.addFolder('1. Hafta · Hareket ve Kuvvet', FolderKind.notes);
+      final kimya = b.addFolder('Kimya özetleri', FolderKind.notes);
+      b.moveNotes(['n1', 'n2'], hafta1.id);
+      b.moveNotes(['nk1'], kimya.id);
     });
 
     for (final dark in [false, true]) {

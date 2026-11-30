@@ -9,6 +9,7 @@ import '../theme.dart';
 import '../widgets.dart';
 import 'ai_questions_screen.dart';
 import 'bank_widgets.dart';
+import 'folders.dart';
 import 'image_tools.dart';
 
 Color noteColor(NoteKind k) => k == NoteKind.tip ? NColors.amber : NColors.emerald;
@@ -22,7 +23,7 @@ class NoteEditorScreen extends StatefulWidget {
 
   /// [note] verilmezse boş yeni not; bankada varsa düzenleme.
   static Future<void> open(BuildContext context, [BankNote? note, NoteKind kind = NoteKind.summary]) {
-    final n = note ?? bank.newNote(kind: kind);
+    final n = note ?? bank.newNote(kind: kind).copyWith(origin: NoteOrigin.written);
     return Navigator.of(context)
         .push(MaterialPageRoute(builder: (_) => NoteEditorScreen(note: n, isNew: bank.noteById(n.id) == null)));
   }
@@ -42,6 +43,8 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
   late final _tags = TextEditingController(text: _n.tags.join(', '));
   late final _source = TextEditingController(text: _n.source);
   late bool _dirty = widget.isNew && (_n.body.isNotEmpty || _n.imageIds.isNotEmpty);
+  late String? _folder = widget.isNew && _n.folderId == null && bank.folderById(bank.openNoteFolder) != null ? bank.openNoteFolder : _n.folderId;
+  late bool _more = _n.outcome.isNotEmpty || _n.tags.isNotEmpty || _n.source.isNotEmpty;
 
   @override
   void dispose() {
@@ -51,7 +54,8 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
     super.dispose();
   }
 
-  void _save() {
+  /// Kaydeder; [again] ise aynı ders ve klasörde yeni bir not açar.
+  void _save({bool again = false}) {
     final n = _n.copyWith(
       title: _title.text.trim(),
       body: _body.text.trim(),
@@ -61,14 +65,24 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
       outcome: _outcome.text.trim(),
       tags: [for (final t in _tags.text.split(RegExp(r'[,;]'))) if (t.trim().isNotEmpty) t.trim()],
       source: _source.text.trim(),
+      folderId: _folder,
+      clearFolder: _folder == null,
     );
     if (n.body.isEmpty && n.imageIds.isEmpty && n.title.isEmpty) return toast(context, tr('Notun metnini yazın ya da görsel ekleyin.'));
-    if (n.topic.isEmpty && n.outcome.isEmpty) {
-      toast(context, tr('İpucu: konu yazarsanız not, analizde o konuda zayıf öğrencilere önerilir.'));
-    }
     bank.upsertNote(n);
     _dirty = false;
-    Navigator.pop(context);
+    final f = bank.folderById(n.folderId);
+    final msg = widget.isNew
+        ? (f != null ? tr('Not "{0}" klasörüne eklendi.', [f.name]) : tr('Not kütüphaneye eklendi.'))
+        : tr('Not kaydedildi.');
+    final hint = n.topic.isEmpty && n.outcome.isEmpty ? ' ${tr('İpucu: konu yazarsanız not, analizde o konuda zayıf öğrencilere önerilir.')}' : '';
+    if (again) {
+      final next = bank.newNote(kind: n.kind).copyWith(origin: NoteOrigin.written, folderId: n.folderId);
+      Navigator.of(context).pushReplacement(MaterialPageRoute(builder: (_) => NoteEditorScreen(note: next)));
+    } else {
+      Navigator.pop(context);
+    }
+    toast(context, msg + hint);
   }
 
   Future<void> _addImage() async {
@@ -114,6 +128,26 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
             Padding(padding: const EdgeInsets.only(right: 10), child: FilledButton(onPressed: _save, child: Text(tr('Kaydet')))),
           ],
         ),
+        bottomNavigationBar: widget.isNew
+            ? SafeArea(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 6, 16, 10),
+                  child: Row(children: [
+                    Expanded(
+                      child: OutlinedButton.icon(
+                        onPressed: () => _save(again: true),
+                        icon: const Icon(Icons.playlist_add_rounded),
+                        label: Text(tr('Kaydet, yenisini yaz'), maxLines: 1, overflow: TextOverflow.ellipsis),
+                      ),
+                    ),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: FilledButton.icon(onPressed: _save, icon: const Icon(Icons.check_rounded), label: Text(tr('Kaydet'))),
+                    ),
+                  ]),
+                ),
+              )
+            : null,
         body: SafeArea(
           child: Center(
             child: ConstrainedBox(
@@ -136,7 +170,34 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
                       : tr('Konu özeti: konunun ders notu ya da özeti. Çalışma föylerine eklenir.'),
                   style: TextStyle(fontSize: 12.5, color: t.colorScheme.onSurface.withValues(alpha: 0.6)),
                 ),
-                const SizedBox(height: 14),
+                // 1) Yeri: klasör, ders, sınıf, konu.
+                SectionTitle(tr('Hangi konuya ait?')),
+                _FolderPicker(
+                  value: _folder,
+                  onChanged: (v) => setState(() {
+                    _folder = v;
+                    _dirty = true;
+                  }),
+                ),
+                const SizedBox(height: 10),
+                LayoutBuilder(builder: (context, box) {
+                  final a = SuggestField(
+                      controller: _subject, label: tr('Ders'), icon: Icons.menu_book_outlined, options: () => bank.subjects, onChanged: (_) => _dirty = true);
+                  final b = SuggestField(
+                      controller: _grade, label: tr('Sınıf / düzey'), icon: Icons.stairs_outlined, options: () => bank.grades, onChanged: (_) => _dirty = true);
+                  return box.maxWidth >= 560
+                      ? Row(children: [Expanded(child: a), const SizedBox(width: 10), Expanded(child: b)])
+                      : Column(children: [a, const SizedBox(height: 10), b]);
+                }),
+                const SizedBox(height: 10),
+                SuggestField(
+                    controller: _topic,
+                    label: tr('Konu / ünite'),
+                    icon: Icons.topic_outlined,
+                    options: () => bank.topicsOf(_subject.text.trim()),
+                    onChanged: (_) => _dirty = true),
+                // 2) İçerik.
+                SectionTitle(tr('Not içeriği')),
                 TextField(
                   controller: _title,
                   onChanged: (_) => _dirty = true,
@@ -149,7 +210,9 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
                   controller: _body,
                   onChanged: (_) => _dirty = true,
                   minLines: 8,
-                  maxLines: null,
+                  // Uzun metin kutunun içinde kayar; tüm sayfa her tuşta
+                  // yeniden dizilmez.
+                  maxLines: 22,
                   textCapitalization: TextCapitalization.sentences,
                   decoration: InputDecoration(
                     alignLabelWithHint: true,
@@ -186,26 +249,39 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
                     ]),
                   OutlinedButton.icon(onPressed: _addImage, icon: const Icon(Icons.add_photo_alternate_outlined), label: Text(tr('Görsel ekle'))),
                 ]),
-                const SizedBox(height: 18),
-                SectionTitle(tr('Hangi konuya ait?')),
-                SuggestField(controller: _subject, label: tr('Ders'), icon: Icons.menu_book_outlined, options: () => bank.subjects, onChanged: (_) => _dirty = true),
-                const SizedBox(height: 10),
-                SuggestField(controller: _grade, label: tr('Sınıf / düzey'), icon: Icons.stairs_outlined, options: () => bank.grades, onChanged: (_) => _dirty = true),
-                const SizedBox(height: 10),
-                SuggestField(controller: _topic, label: tr('Konu / ünite'), icon: Icons.topic_outlined, options: () => bank.topicsOf(_subject.text.trim()), onChanged: (_) => _dirty = true),
-                const SizedBox(height: 10),
-                SuggestField(controller: _outcome, label: tr('Kazanım (isteğe bağlı)'), icon: Icons.flag_outlined, options: () => bank.outcomesOf(_subject.text.trim()), onChanged: (_) => _dirty = true),
-                const SizedBox(height: 10),
-                TextField(
-                  controller: _tags,
-                  onChanged: (_) => _dirty = true,
-                  decoration: InputDecoration(labelText: tr('Etiketler'), hintText: tr('virgülle ayırın: deneme, LGS, tekrar'), prefixIcon: const Icon(Icons.tag_rounded)),
-                ),
-                const SizedBox(height: 10),
-                TextField(
-                  controller: _source,
-                  onChanged: (_) => _dirty = true,
-                  decoration: InputDecoration(labelText: tr('Kaynak (isteğe bağlı)'), prefixIcon: const Icon(Icons.bookmark_border_rounded)),
+                // 3) Ek bilgiler (çoğu zaman gerekmez, kapalı durur).
+                const SizedBox(height: 14),
+                Card(
+                  margin: EdgeInsets.zero,
+                  clipBehavior: Clip.antiAlias,
+                  child: ExpansionTile(
+                    initiallyExpanded: _more,
+                    onExpansionChanged: (v) => _more = v,
+                    leading: const Icon(Icons.tune_rounded),
+                    title: Text(tr('Ek bilgiler (isteğe bağlı)'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                    subtitle: Text(tr('Kazanım, etiketler, kaynak'), style: TextStyle(fontSize: 12.5, color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
+                    childrenPadding: const EdgeInsets.fromLTRB(12, 0, 12, 14),
+                    children: [
+                      SuggestField(
+                          controller: _outcome,
+                          label: tr('Kazanım (isteğe bağlı)'),
+                          icon: Icons.flag_outlined,
+                          options: () => bank.outcomesOf(_subject.text.trim()),
+                          onChanged: (_) => _dirty = true),
+                      const SizedBox(height: 10),
+                      TextField(
+                        controller: _tags,
+                        onChanged: (_) => _dirty = true,
+                        decoration: InputDecoration(labelText: tr('Etiketler'), hintText: tr('virgülle ayırın: deneme, LGS, tekrar'), prefixIcon: const Icon(Icons.tag_rounded)),
+                      ),
+                      const SizedBox(height: 10),
+                      TextField(
+                        controller: _source,
+                        onChanged: (_) => _dirty = true,
+                        decoration: InputDecoration(labelText: tr('Kaynak (isteğe bağlı)'), prefixIcon: const Icon(Icons.bookmark_border_rounded)),
+                      ),
+                    ],
+                  ),
                 ),
               ]),
             ),
@@ -213,6 +289,44 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
         ),
       ),
     );
+  }
+}
+
+/// Düzenleyicide klasör seçimi: klasörler, yeni klasör, klasörsüz.
+class _FolderPicker extends StatelessWidget {
+  final String? value;
+  final ValueChanged<String?> onChanged;
+  const _FolderPicker({required this.value, required this.onChanged});
+
+  @override
+  Widget build(BuildContext context) {
+    final list = bank.foldersOf(FolderKind.notes);
+    final f = bank.folderById(value);
+    return Wrap(spacing: 8, runSpacing: 8, crossAxisAlignment: WrapCrossAlignment.center, children: [
+      ChoiceChip(
+        showCheckmark: false,
+        avatar: const Icon(Icons.folder_off_outlined, size: 18),
+        label: Text(tr('Klasörsüz')),
+        selected: f == null,
+        onSelected: (_) => onChanged(null),
+      ),
+      for (final x in list)
+        ChoiceChip(
+          showCheckmark: false,
+          avatar: Icon(Icons.folder_rounded, size: 18, color: folderColor(x)),
+          label: Text(x.name),
+          selected: x.id == f?.id,
+          onSelected: (_) => onChanged(x.id),
+        ),
+      ActionChip(
+        avatar: const Icon(Icons.create_new_folder_outlined, size: 18),
+        label: Text(tr('Yeni klasör')),
+        onPressed: () async {
+          final n = await createFolder(context, FolderKind.notes);
+          if (n != null) onChanged(n.id);
+        },
+      ),
+    ]);
   }
 }
 
@@ -245,12 +359,47 @@ class NoteViewScreen extends StatelessWidget {
                 onPressed: () => openNotesPdf(context, [n], title: n.displayTitle),
               ),
               IconButton(tooltip: tr('Düzenle'), icon: const Icon(Icons.edit_outlined), onPressed: () => NoteEditorScreen.open(context, n)),
+              PopupMenuButton<String>(
+                tooltip: tr('Diğer'),
+                onSelected: (v) async {
+                  if (v == 'move') await moveToFolder(context, FolderKind.notes, {n.id});
+                  if (v == 'delete' && context.mounted) {
+                    final removed = bank.removeNotes([n.id]);
+                    final m = ScaffoldMessenger.of(context);
+                    Navigator.pop(context);
+                    m
+                      ..hideCurrentSnackBar()
+                      ..showSnackBar(SnackBar(
+                        behavior: SnackBarBehavior.floating,
+                        content: Text(tr('{0} not silindi.', [1])),
+                        duration: const Duration(seconds: 4),
+                        persist: false,
+                        action: SnackBarAction(label: tr('Geri al'), onPressed: () => bank.restoreNotes(removed)),
+                      ));
+                  }
+                },
+                itemBuilder: (_) => [
+                  PopupMenuItem(value: 'move', child: ListTile(leading: const Icon(Icons.drive_file_move_outline), title: Text(tr('Klasöre taşı')))),
+                  PopupMenuItem(
+                    value: 'delete',
+                    child: ListTile(
+                      leading: const Icon(Icons.delete_outline_rounded, color: NColors.coral),
+                      title: Text(tr('Sil'), style: const TextStyle(color: NColors.coral)),
+                    ),
+                  ),
+                ],
+              ),
               const SizedBox(width: 4),
             ]),
             body: Center(
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 760),
                 child: ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 40), children: [
+                  Wrap(spacing: 8, runSpacing: 6, children: [
+                    Pill(n.type.label, color: originColor(n.type), icon: originIcon(n.type)),
+                    if (bank.folderById(n.folderId) case final f?) Pill(f.name, color: folderColor(f), icon: Icons.folder_rounded),
+                  ]),
+                  const SizedBox(height: 8),
                   Row(children: [
                     Pill(n.kind.label, color: c, icon: noteIcon(n.kind)),
                     const SizedBox(width: 8),
