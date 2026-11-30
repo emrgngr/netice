@@ -11,7 +11,7 @@ on:
   # o zamana kadar bu dala gönderim derleyip yükler.
   push:
     branches: [claude/project-thread-44lvkt]
-    paths: ['.github/workflows/mac-app-store.yml', 'tool/mac_imza.py', 'macos/**', 'lib/**', 'pubspec.yaml']
+    paths: ['.github/workflows/mac-app-store.yml', 'tool/mac_imza.py', 'macos/**', 'lib/**', 'pubspec.yaml', 'tool/mac_magaza.py', 'tool/surum_notlari.txt']
   workflow_dispatch:
     inputs:
       yukle:
