@@ -25,7 +25,7 @@ import '../reports/pdf_documents.dart';
 import 'review_screen.dart';
 import 'deneme_screen.dart';
 import 'sections_screen.dart';
-import 'camera_scan_screen.dart';
+import 'bulk_scan_ui.dart';
 import 'bank/bank_widgets.dart' show bank;
 import 'bank/logos_tab.dart' show addLogoFromFile;
 import 'exam_settings_screen.dart';
@@ -531,7 +531,7 @@ class ExamScreen extends StatelessWidget {
           child: FloatingActionButton.extended(
             backgroundColor: NColors.buttonBg(Theme.of(context).brightness == Brightness.dark),
             foregroundColor: NColors.buttonFg(Theme.of(context).brightness == Brightness.dark),
-            onPressed: () => Navigator.of(context).push(scanRoute(exam.id, fromExam: true)),
+            onPressed: () => startExamScan(context, exam, fromExam: true),
             icon: const Icon(Icons.document_scanner_outlined),
             label: Text(tr('Okut'), style: TextStyle(fontWeight: FontWeight.w700)),
           ),
