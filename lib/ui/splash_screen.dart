@@ -41,7 +41,7 @@ class SplashScreen extends StatefulWidget {
   final double? freezeAt;
 
   /// Açılış sahnesi: 'klasik' (bugünkü) ya da [SplashScene.styles] içinden biri.
-  static String defaultStyle = 'klasik';
+  static String defaultStyle = 'tarama';
 
   /// Önizleme için sahne seçimi; null ise [defaultStyle].
   final String? style;
