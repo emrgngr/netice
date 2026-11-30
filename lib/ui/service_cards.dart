@@ -52,6 +52,8 @@ class ServiceCard extends StatefulWidget {
   final Color? accent;
   final VoidCallback onTap;
   final bool hero;
+  /// Ok dairesinin yanında küçük ek düğmeler (ör. paylaş, indir).
+  final List<Widget> actions;
   const ServiceCard({
     super.key,
     this.section,
@@ -62,6 +64,7 @@ class ServiceCard extends StatefulWidget {
     required this.onTap,
     this.accent,
     this.hero = false,
+    this.actions = const [],
   });
 
   @override
@@ -159,12 +162,13 @@ class _ServiceCardState extends State<ServiceCard> {
                         ],
                         const SizedBox(height: 12),
                         const Spacer(),
+                        Row(children: [
                         AnimatedContainer(
                           duration: const Duration(milliseconds: 180),
                           width: _hover ? 40 : 30,
                           height: 30,
                           decoration: BoxDecoration(
-                            color: _hover || hero ? arrowBg : arrowBg.withValues(alpha: dark ? 0.30 : 0.12),
+                            color: _hover || hero ? arrowBg : arrowBg.withValues(alpha: dark ? 0.55 : 0.12),
                             borderRadius: BorderRadius.circular(99),
                           ),
                           child: Icon(
@@ -173,6 +177,14 @@ class _ServiceCardState extends State<ServiceCard> {
                             color: _hover || hero ? Colors.white : (dark ? Colors.white : accent),
                           ),
                         ),
+                        if (widget.actions.isNotEmpty) ...[
+                          const Spacer(),
+                          IconTheme.merge(
+                            data: IconThemeData(color: hero ? Colors.white : t.colorScheme.onSurface.withValues(alpha: 0.75), size: 20),
+                            child: Row(mainAxisSize: MainAxisSize.min, children: widget.actions),
+                          ),
+                        ],
+                        ]),
                       ],
                     ),
                   ),
@@ -197,13 +209,15 @@ int serviceColumns(double width) => width >= 1150 ? 4 : width >= 820 ? 3 : 2;
 /// yan yana yuvarlatılmış kartlar). Dar ekranda alt alta durur.
 class CardSections extends StatelessWidget {
   final List<(String, Widget)> sections;
-  const CardSections({super.key, required this.sections});
+  /// Panele sarılmayacak bölümler (içeriği zaten kart ızgarası olanlar).
+  final Set<int> bare;
+  const CardSections({super.key, required this.sections, this.bare = const {}});
 
   @override
   Widget build(BuildContext context) {
     Widget sec((String, Widget) s) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           SectionTitle(s.$1),
-          RoundedPanel(child: s.$2),
+          bare.contains(sections.indexOf(s)) ? s.$2 : RoundedPanel(child: s.$2),
         ]);
     return LayoutBuilder(builder: (context, c) {
       if (c.maxWidth < 900) {
@@ -294,9 +308,19 @@ class SectionedList extends StatelessWidget {
       return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: out);
     }
 
+    // Kart ızgarası içeren bölümler panele sarılmaz (kart içinde kart olmasın).
+    bool isGrid(Widget w) => w is FeatureGrid || w is ActionTiles || w is ServiceGrid || w is AutoGrid;
+    final kept = [for (final s in sections) if (s.$2.isNotEmpty) s];
+    final bare = <int>{
+      for (final (i, s) in kept.indexed)
+        if (s.$2.any(isGrid)) i,
+    };
     return ListView(padding: padding, children: [
       ...lead,
-      CardSections(sections: [for (final s in sections) if (s.$2.isNotEmpty) (s.$1, body(s.$2))]),
+      CardSections(bare: bare, sections: [
+        for (final (i, s) in kept.indexed)
+          (s.$1, bare.contains(i) ? Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: s.$2) : body(s.$2)),
+      ]),
       if (footer.isNotEmpty) const SizedBox(height: 8),
       ...footer.where((w) => w is! SizedBox),
     ]);
@@ -554,5 +578,224 @@ class LayoutToggle extends StatelessWidget {
       selected: {store.studentGrid},
       onSelectionChanged: (v) => store.setStudentGrid(v.first),
     );
+  }
+}
+
+/// [ActionTiles] içindeki bir işlem: simge, kısa ad, dokunma.
+class TileAction {
+  final IconData icon;
+  final String label;
+  final VoidCallback? onTap;
+  /// Simge rengi (verilmezse sıradaki uyumlu renk).
+  final Color? color;
+  /// Öne çıkan işlem: dolu yeşil kart, yazı ve simge beyaz.
+  final bool primary;
+  const TileAction(this.icon, this.label, this.onTap, {this.color, this.primary = false});
+}
+
+/// Alt alta dizilmiş hap düğmeler yerine yuvarlak işlem kartları ızgarası.
+/// Telefonda iki, geniş ekranda genişliğe göre daha çok sütun. Her kartta
+/// renkli parlak simge ve altında kısa ad bulunur; aynı satırdaki kartlar
+/// birlikte uzar. [onDark] lacivert kahraman paneli içinde cam görünümlü
+/// kartlar (yazı beyaz) çizer.
+class ActionTiles extends StatelessWidget {
+  final List<TileAction> items;
+  final bool onDark;
+  final double minItemWidth;
+  final int maxColumns;
+  final double gap;
+  /// Sık kartlar: simge ve ad ortada, telefonda üç sütun (çok işlemli paneller).
+  final bool compact;
+  const ActionTiles({super.key, required this.items, this.onDark = false, this.minItemWidth = 150, this.maxColumns = 6, this.gap = 10, this.compact = false});
+
+  static const palette = [
+    Color(0xFF10B981), Color(0xFF6C7FD8), Color(0xFFF59E0B), Color(0xFF8B5CF6),
+    Color(0xFF0EA5E9), Color(0xFFEC4899), Color(0xFF14B8A6), Color(0xFFEF6C4D),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(builder: (context, c) {
+      final min = compact ? 100.0 : minItemWidth;
+      final cols = ((c.maxWidth + gap) ~/ (min + gap)).clamp(compact ? 3 : 2, maxColumns);
+      return ServiceGrid(
+        columns: cols,
+        gap: gap,
+        children: [for (final (i, a) in items.indexed) _ActionTile(a, a.color ?? palette[i % palette.length], onDark, compact)],
+      );
+    });
+  }
+}
+
+class _ActionTile extends StatefulWidget {
+  final TileAction item;
+  final Color color;
+  final bool onDark;
+  final bool compact;
+  const _ActionTile(this.item, this.color, this.onDark, this.compact);
+
+  @override
+  State<_ActionTile> createState() => _ActionTileState();
+}
+
+class _ActionTileState extends State<_ActionTile> {
+  bool _hover = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final dark = t.brightness == Brightness.dark;
+    final a = widget.item;
+    final primary = a.primary && !widget.onDark;
+    final radius = BorderRadius.circular(NDesign.current.radius - 6);
+    final Color bg;
+    final Color fg;
+    final BorderSide side;
+    if (widget.onDark) {
+      bg = Colors.white.withValues(alpha: _hover ? 0.18 : 0.11);
+      fg = Colors.white;
+      side = BorderSide(color: Colors.white.withValues(alpha: 0.16));
+    } else if (primary) {
+      bg = NColors.buttonBg(dark);
+      fg = Colors.white;
+      side = BorderSide.none;
+    } else {
+      bg = t.cardTheme.color ?? t.colorScheme.surface;
+      fg = t.colorScheme.onSurface;
+      side = BorderSide(color: _hover ? widget.color.withValues(alpha: 0.6) : t.colorScheme.outlineVariant);
+    }
+    final Widget icon = widget.onDark || primary
+        ? Container(
+            width: 38,
+            height: 38,
+            decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.18), borderRadius: BorderRadius.circular(12)),
+            child: Icon(a.icon, size: 21, color: Colors.white),
+          )
+        : GlossyIcon(a.icon, Color.lerp(widget.color, Colors.white, 0.25)!, widget.color, size: 38);
+    return MouseRegion(
+      cursor: a.onTap == null ? SystemMouseCursors.basic : SystemMouseCursors.click,
+      onEnter: (_) => setState(() => _hover = true),
+      onExit: (_) => setState(() => _hover = false),
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 160),
+        transform: Matrix4.translationValues(0, _hover ? -2 : 0, 0),
+        decoration: BoxDecoration(
+          borderRadius: radius,
+          boxShadow: [
+            if (!dark && !widget.onDark && NDesign.current.shadow > 0)
+              BoxShadow(
+                color: (primary ? NColors.emerald : widget.color).withValues(alpha: _hover ? 0.20 : 0.09),
+                blurRadius: _hover ? 20 : 14,
+                offset: const Offset(0, 6),
+              ),
+          ],
+        ),
+        child: Material(
+          color: bg,
+          clipBehavior: Clip.antiAlias,
+          shape: RoundedRectangleBorder(borderRadius: radius, side: side),
+          child: InkWell(
+            onTap: a.onTap,
+            child: Opacity(
+              opacity: a.onTap == null ? 0.5 : 1,
+              child: Padding(
+                padding: widget.compact ? const EdgeInsets.fromLTRB(5, 12, 5, 12) : const EdgeInsets.fromLTRB(14, 14, 12, 14),
+                child: Column(
+                    crossAxisAlignment: widget.compact ? CrossAxisAlignment.center : CrossAxisAlignment.start,
+                    children: [
+                      icon,
+                      SizedBox(height: widget.compact ? 8 : 10),
+                      Text(a.label,
+                          maxLines: widget.compact ? 4 : 3,
+                          textAlign: widget.compact ? TextAlign.center : TextAlign.start,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(
+                              color: fg, fontWeight: FontWeight.w700, fontSize: widget.compact ? 12 : 13.5, height: 1.25)),
+                    ]),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Özellik / bilgi kartı ızgarası (ince uzun satır listesi yerine): her kartta
+/// renkli parlak simge, kalın başlık ve kısa açıklama. Telefonda iki sütun.
+class FeatureGrid extends StatelessWidget {
+  final List<(IconData, String, String)> items;
+  final List<Color>? colors;
+  final bool onDark;
+  final double minItemWidth;
+  final VoidCallback? Function(int index)? onTap;
+  const FeatureGrid({super.key, required this.items, this.colors, this.onDark = false, this.minItemWidth = 160, this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final dark = t.brightness == Brightness.dark;
+    final radius = BorderRadius.circular(NDesign.current.radius - 6);
+    return LayoutBuilder(builder: (context, c) {
+      final cols = ((c.maxWidth + 10) ~/ (minItemWidth + 10)).clamp(2, 4);
+      return ServiceGrid(columns: cols, gap: 10, children: [
+        for (final (i, (icon, title, sub)) in items.indexed)
+          Builder(builder: (context) {
+            final color = (colors ?? ActionTiles.palette)[i % (colors ?? ActionTiles.palette).length];
+            final tap = onTap?.call(i);
+            return DecoratedBox(
+              decoration: BoxDecoration(borderRadius: radius, boxShadow: [
+                if (!dark && !onDark && NDesign.current.shadow > 0)
+                  BoxShadow(color: color.withValues(alpha: 0.08), blurRadius: 14, offset: const Offset(0, 6)),
+              ]),
+              child: Material(
+                color: onDark ? Colors.white.withValues(alpha: 0.08) : t.cardTheme.color ?? t.colorScheme.surface,
+                clipBehavior: Clip.antiAlias,
+                shape: RoundedRectangleBorder(
+                    borderRadius: radius,
+                    side: BorderSide(color: onDark ? Colors.white.withValues(alpha: 0.14) : t.colorScheme.outlineVariant)),
+                child: InkWell(
+                  onTap: tap,
+                  child: Stack(children: [
+                    PositionedDirectional(
+                      top: -34,
+                      end: -34,
+                      child: Container(
+                        width: 90,
+                        height: 90,
+                        decoration: BoxDecoration(
+                            shape: BoxShape.circle, color: color.withValues(alpha: onDark ? 0.16 : (dark ? 0.18 : 0.08))),
+                      ),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(14, 14, 12, 14),
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        GlossyIcon(icon, Color.lerp(color, Colors.white, 0.25)!, color, size: 38),
+                        const SizedBox(height: 10),
+                        Text(title,
+                            style: TextStyle(
+                                color: onDark ? Colors.white : t.colorScheme.onSurface,
+                                fontWeight: FontWeight.w800,
+                                fontSize: 14,
+                                height: 1.25)),
+                        if (sub.isNotEmpty) ...[
+                          const SizedBox(height: 4),
+                          Text(sub,
+                              style: TextStyle(
+                                  color: onDark
+                                      ? const Color(0xFFC9D2EE)
+                                      : t.colorScheme.onSurface.withValues(alpha: dark ? 0.72 : 0.62),
+                                  fontSize: 12,
+                                  height: 1.35)),
+                        ],
+                      ]),
+                    ),
+                  ]),
+                ),
+              ),
+            );
+          }),
+      ]);
+    });
   }
 }

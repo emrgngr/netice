@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../core/help_content.dart';
 import 'illustrations.dart';
 import 'onboarding_screen.dart';
+import 'section_icons.dart';
 import 'service_cards.dart';
 import 'theme.dart';
 import 'video_guide_screen.dart';
@@ -91,23 +92,57 @@ class _HelpScreenState extends State<HelpScreen> {
           ]),
         ),
       ),
-      if (wide)
-        // Masaüstü: video, kılavuz ve örnek rapor kartları 2×2 yan yana.
-        const Padding(
-          padding: EdgeInsets.fromLTRB(16, 12, 16, 0),
-          child: AutoGrid(minItemWidth: 290, children: [
-            VideoGuideCard(section: VideoGuide.promo),
-            VideoGuideCard(),
-            GuidePdfCard(),
-            SampleReportsCard(),
-          ]),
-        )
-      else ...[
-        const Padding(padding: EdgeInsets.fromLTRB(16, 12, 16, 0), child: VideoGuideCard(section: VideoGuide.promo)),
-        const Padding(padding: EdgeInsets.fromLTRB(16, 8, 16, 0), child: VideoGuideCard()),
-        const Padding(padding: EdgeInsets.fromLTRB(16, 8, 16, 0), child: GuidePdfCard()),
-        const Padding(padding: EdgeInsets.fromLTRB(16, 10, 16, 0), child: SampleReportsCard()),
-      ],
+      // Telefon ve bilgisayarda aynı: video, kılavuz ve örnek rapor kartları
+      // yan yana yuvarlak kartlar (telefonda 2×2, geniş ekranda tek sıra).
+      Padding(
+        padding: const EdgeInsets.fromLTRB(16, 14, 16, 0),
+        child: LayoutBuilder(builder: (context, c) {
+          IconButton mini(String tip, IconData icon, void Function(BuildContext) run) => IconButton(
+                tooltip: tip,
+                visualDensity: VisualDensity.compact,
+                icon: Icon(icon),
+                onPressed: () => run(context),
+              );
+          return ServiceGrid(columns: c.maxWidth >= 900 ? 4 : 2, gap: 12, children: [
+            ServiceCard(
+              icon: Icons.movie_rounded,
+              color: const Color(0xFF059669),
+              title: tr('Tanıtım videosu'),
+              subtitle: tr('Netice\'yi 3 dakikada tanıyın. İndirip Instagram, YouTube ya da WhatsApp\'ta paylaşabilirsiniz.'),
+              onTap: () => VideoGuideScreen.open(context, section: VideoGuide.promo, title: tr('Tanıtım videosu')),
+              actions: [
+                mini(tr('Videoyu paylaş'), Icons.share_rounded,
+                    (ctx) => VideoGuide.share(ctx, lang: VideoGuide.defaultLang(), section: VideoGuide.promo, title: tr('Tanıtım videosu'))),
+              ],
+            ),
+            ServiceCard(
+              icon: Icons.play_arrow_rounded,
+              color: const Color(0xFF3B4BC8),
+              title: tr('Video rehber'),
+              subtitle: tr('Açılıştan raporlara kadar, sesli anlatımla adım adım.'),
+              onTap: () => VideoGuideScreen.open(context),
+              actions: [
+                mini(tr('Videoyu paylaş'), Icons.share_rounded,
+                    (ctx) => VideoGuide.share(ctx, lang: VideoGuide.defaultLang(), title: tr('Video rehber'))),
+              ],
+            ),
+            ServiceCard(
+              icon: Icons.picture_as_pdf_rounded,
+              color: const Color(0xFF6C5CE7),
+              title: tr('Kılavuzu PDF olarak indir'),
+              subtitle: tr('Resimli kılavuzun tamamı, yazdırmaya hazır. İnternet gerekir.'),
+              onTap: () => GuidePdf.open(context),
+              actions: [mini(tr('Kılavuzu paylaş'), Icons.share_rounded, (ctx) => GuidePdf.share(ctx))],
+            ),
+            ServiceCard(
+              section: Section.samples,
+              title: tr('Örnek raporlar'),
+              subtitle: tr('Netice\'nin hazırladığı tüm raporları örnekleriyle görün'),
+              onTap: () => SampleReportsScreen.open(context),
+            ),
+          ]);
+        }),
+      ),
       const AdSlot.card(AdPage.help, padding: EdgeInsets.fromLTRB(16, 12, 16, 0)),
       search(tr('Kılavuzda ara (ör. yedek, kitapçık)')),
       TwoColumns(wide: wide, children: [

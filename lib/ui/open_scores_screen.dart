@@ -5,7 +5,7 @@ import '../core/scoring.dart';
 import '../main.dart';
 import 'rubric_screen.dart';
 import 'theme.dart';
-import 'service_cards.dart' show AutoGrid, LayoutToggle;
+import 'service_cards.dart' show AutoGrid, LayoutToggle, wideLayout;
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 
@@ -117,7 +117,7 @@ class _OpenScoresScreenState extends State<OpenScoresScreen> {
                 ]),
                 const SizedBox(height: 12),
                 // Masaüstünde öğrenci kartları yan yana (ya da seçime göre alt alta); telefonda alt alta.
-                AutoGrid(minItemWidth: StoreScope.of(context).studentGrid ? 360 : 100000, children: [
+                AutoGrid(minItemWidth: !wideLayout(context) ? 170 : StoreScope.of(context).studentGrid ? 360 : 100000, children: [
                 for (final (key, _) in entries)
                   () {
                     final sheet = _sheets[key]!;

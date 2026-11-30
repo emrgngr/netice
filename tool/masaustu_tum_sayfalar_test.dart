@@ -1,5 +1,6 @@
 // Masaüstü: TÜM iç sayfaların geniş pencere görüntüleri (ince uzun kutu denetimi).
 //   flutter test tool/masaustu_tum_sayfalar_test.dart [--dart-define=THEMES=light,dark] [--dart-define=ONLY=a,b]
+//   Telefon boyutunda: --dart-define=PHONE=true (çıktılar build/screenshots/tel/)
 // Çıktılar build/screenshots/tum/<tema>_<sayfa>[_kaydırma].png
 import 'dart:io';
 
@@ -27,11 +28,13 @@ import 'package:netice/ui/general_stats_screen.dart';
 import 'package:netice/ui/grade_export_screen.dart';
 import 'package:netice/ui/grade_scale_screen.dart';
 import 'package:netice/ui/help_screen.dart';
+import 'package:netice/ui/home_screen.dart';
 import 'package:netice/ui/invite_screen.dart';
 import 'package:netice/ui/lan_sync_screen.dart';
 import 'package:netice/ui/license_screen.dart';
 import 'package:netice/ui/mastery_screen.dart';
 import 'package:netice/ui/new_exam_screen.dart';
+import 'package:netice/ui/onboarding_screen.dart';
 import 'package:netice/ui/open_scores_screen.dart';
 import 'package:netice/ui/parent_send_screen.dart';
 import 'package:netice/ui/pro_screen.dart';
@@ -58,10 +61,13 @@ void main() {
   testWidgets('masaüstü tüm sayfalar', timeout: const Timeout(Duration(minutes: 40)), (tester) async {
     const themes = String.fromEnvironment('THEMES', defaultValue: 'light');
     const only = String.fromEnvironment('ONLY');
+    const phone = bool.fromEnvironment('PHONE');
+    const out = phone ? 'tel' : 'tum';
+    const size = phone ? Size(412, 892) : Size(1440, 900);
     debugDisableShadows = false;
     await tester.runAsync(loadFonts);
     L10n.use('tr');
-    Directory('build/screenshots/tum').createSync(recursive: true);
+    Directory('build/screenshots/$out').createSync(recursive: true);
     final store = AppStore();
     final dir = Directory.systemTemp.createTempSync('tum');
     await tester.runAsync(() => store.load(dir: dir));
@@ -79,6 +85,13 @@ void main() {
     });
     // ad -> (sayfa, açılacak sekme)
     final pages = <String, (Widget Function(), int)>{
+      if (phone) ...{
+        'ana_sayfa': (() => const HomeScreen(previewTab: 0), 0),
+        'siniflar': (() => const HomeScreen(previewTab: 1), 0),
+        'kutuphane': (() => const HomeScreen(previewTab: 2), 0),
+        'profil_sekme': (() => const HomeScreen(previewTab: 3), 0),
+        'ayarlar_sekme': (() => const HomeScreen(previewTab: 4), 0),
+      },
       'sonuclar': (() {
         store.studentGrid = true;
         return ExamScreen(examId: exam.id);
@@ -117,6 +130,7 @@ void main() {
       'ornek_raporlar': (() => const SampleReportsScreen(), 0),
       'indir': (() => const DownloadScreen(), 0),
       'neden': (() => const WhyNeticeScreen(), 0),
+      'tanitim': (() => const OnboardingScreen(), 0),
       'arama': (() => const SearchScreen(), 0),
       'yonetici': (() => const AdminPanelScreen(), 0),
       'reklam': (() => const AdAdminScreen(), 0),
@@ -145,13 +159,13 @@ void main() {
       for (final MapEntry(key: key, value: page) in pages.entries) {
         final (builder, tab) = page;
         if (only.isNotEmpty && !only.split(',').contains(key)) continue;
-        for (final scroll in [0.0, 800.0]) {
-          final name = 'tum/${theme}_$key${scroll == 0 ? '' : '_${scroll.toInt()}'}';
+        for (final scroll in phone ? [0.0, 700.0, 1400.0, 2100.0] : [0.0, 800.0]) {
+          final name = '$out/${theme}_$key${scroll == 0 ? '' : '_${scroll.toInt()}'}';
           final old = FlutterError.onError;
           FlutterError.onError = (d) => problems.add('$name: ${d.exceptionAsString().split('\n').first}');
           var canScroll = true;
           try {
-            await shot(tester, NeticeApp(store: store, splash: false), const Size(1440, 900), name, then: () async {
+            await shot(tester, NeticeApp(store: store, splash: false), size, name, then: () async {
               tester.state<NavigatorState>(find.byType(Navigator).first).push(MaterialPageRoute(builder: (_) => builder()));
               await tester.pumpAndSettle();
               if (tab > 0) {

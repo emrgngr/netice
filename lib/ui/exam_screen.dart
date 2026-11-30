@@ -40,7 +40,7 @@ import 'personal_review_ui.dart';
 import 'parent_send_screen.dart';
 import '../core/pro.dart';
 import 'sheet_image_screen.dart';
-import 'service_cards.dart' show PanelBoard, AutoGrid, LayoutToggle;
+import 'service_cards.dart' show PanelBoard, AutoGrid, LayoutToggle, ActionTiles, TileAction;
 import 'bulk_delete.dart';
 import 'select_delete.dart';
 import 'theme.dart';
@@ -1191,15 +1191,7 @@ class _AnalysisTab extends StatelessWidget {
           Text(tr('Grafikli sınav raporu, öğrenci karneleri ve Excel listesi'),
               style: TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.w700)),
           const SizedBox(height: 12),
-          Wrap(spacing: 8, runSpacing: 8, children: [
-            for (final a in reports)
-              FilledButton.icon(
-                style: FilledButton.styleFrom(minimumSize: const Size(0, 44)),
-                onPressed: a.run,
-                icon: Icon(a.icon, size: 20),
-                label: Text(a.label),
-              ),
-          ]),
+          ActionTiles(onDark: true, compact: true, items: [for (final a in reports) TileAction(a.icon, a.label, a.run)]),
         ]),
       ),
       SectionTitle(tr('Genel istatistikler'), full: true),
