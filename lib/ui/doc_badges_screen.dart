@@ -204,10 +204,16 @@ class DocBadgesScreen extends StatelessWidget {
               const Divider(height: 1),
               chips<String>(
                 tr('Rozet boyu'),
-                [('normal', tr('Normal (10 mm)')), ('large', tr('Büyük (12 mm)')), ('xlarge', tr('Çok büyük (14 mm)'))],
+                [
+                  ('mini', tr('Küçük (6 mm)')),
+                  ('small', tr('Orta (8 mm)')),
+                  ('normal', tr('Normal (10 mm)')),
+                  ('large', tr('Büyük (12 mm)')),
+                  ('xlarge', tr('Çok büyük (14 mm)')),
+                ],
                 p.size,
                 (v) => set(p.copyWith(size: v)),
-                note: tr('Apple\'ın kuralı gereği basılı belgede rozet 10 mm\'den küçük olamaz. Sığmayan rozet alt satıra geçer.'),
+                note: tr('Küçük ve orta boyda yazı, karekod ve rozetler tek satırda durur. Apple basılı belgede 10 mm ve üstünü önerir. Sığmayan rozet alt satıra geçer.'),
               ),
               const Divider(height: 1),
               chips<String>(tr('Hiza'), [('start', tr('Solda')), ('center', tr('Ortada')), ('end', tr('Sağda'))], p.align,
