@@ -82,10 +82,12 @@ Future<Uint8List> buildReflectionPdf({
   required Map<String, Student> students,
   SchoolInfo school = const SchoolInfo(),
   String? onlyStudentId,
+  /// Verilirse sayfalar bu belgeye eklenir (toplu öğrenci belgeleri); boş bayt döner.
+  pw.Document? into,
 }) async {
   final fonts = await _Fonts.load(school.fontFamily);
   final k = _Kit(exam, school, docTitle: tr('Sınav Sonrası Öğrenci Değerlendirme Kâğıdı'), letterheadEveryPage: true);
-  final doc = pw.Document(theme: fonts.theme, title: tr('{0} değerlendirme kâğıtları', [exam.name]), author: tr('Netice'));
+  final doc = into ?? pw.Document(theme: fonts.theme, title: tr('{0} değerlendirme kâğıtları', [exam.name]), author: tr('Netice'));
   final reasons = [tr('Dikkatsizlik'), tr('Konuyu bilmiyordum'), tr('Soruyu yanlış anladım'), tr('İşlem hatası'), tr('Süre yetmedi')];
   pw.Widget box() => pw.Container(
         width: 9,
@@ -116,7 +118,7 @@ Future<Uint8List> buildReflectionPdf({
       for (var i = 0; i < exam.questionCount; i++)
         if (res.outcomes[i] == Outcome.wrong || res.outcomes[i] == Outcome.blank) i,
     ];
-    doc.addPage(pw.MultiPage(
+    doc.addPage(pw.MultiPage(theme: fonts.theme, 
       textDirection: _dir,
       pageFormat: PdfPageFormat.a4,
       margin: const pw.EdgeInsets.fromLTRB(36, 30, 36, 30),
@@ -207,10 +209,10 @@ Future<Uint8List> buildReflectionPdf({
       ],
     ));
   }
-  if (list.isEmpty) {
-    doc.addPage(pw.Page(textDirection: _dir, build: (_) => pw.Center(child: pw.Text(tr('Henüz okunan kâğıt yok.')))));
+  if (into == null && list.isEmpty) {
+    doc.addPage(pw.Page(theme: fonts.theme, textDirection: _dir, build: (_) => pw.Center(child: pw.Text(tr('Henüz okunan kâğıt yok.')))));
   }
-  return doc.save();
+  return into != null ? Uint8List(0) : doc.save();
 }
 
 /// Yıl sonu öğrenci devir dosyasının bir öğrencisi.
