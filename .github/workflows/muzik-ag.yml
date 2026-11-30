@@ -1,0 +1,27 @@
+name: Müzik ağ denetimi
+
+# Uygulamanın müzik bölümünü gerçek ağda dener: arşivden parça indirme,
+# Wikimedia Commons'ta telifsiz (Public domain / CC0) müzik arama, indirme
+# ve "Otomatik bul ve ekle". Commons'a geliştirme ortamından erişilemediği
+# için bu denetim burada çalışır.
+on:
+  workflow_dispatch:
+  push:
+    branches: [ilk-surum, 'claude/**']
+    paths: ['lib/core/music.dart', 'tool/muzik_ag_test.dart', '.github/workflows/muzik-ag.yml']
+
+concurrency:
+  group: muzik-ag-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          cache: true
+      - run: flutter pub get
+      - run: flutter test tool/muzik_ag_test.dart --dart-define=COMMONS=1 -r expanded
