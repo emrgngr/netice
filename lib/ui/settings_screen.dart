@@ -432,6 +432,48 @@ class _SettingsScreenState extends State<SettingsScreen> {
               ],
             ),
           ),
+          SectionTitle(tr('Okuma')),
+          Card(
+            clipBehavior: Clip.antiAlias,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                ListTile(
+                  leading: const IconBadge(Icons.dynamic_feed_rounded),
+                  title: Text(tr('Birden çok sınıfa verilen sınavda Okut tuşu'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                  subtitle: Text(tr('Tüm sınıfların kâğıtları karışık okutulunca her kâğıt öğrenci numarasından doğru sınıfa yerleşir.')),
+                ),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 14),
+                  child: Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: [
+                      for (final (v, label) in [
+                        ('ask', tr('Her seferinde sor')),
+                        ('all', tr('Tüm sınıflar toplu')),
+                        ('single', tr('Yalnız açık sınıf')),
+                      ])
+                        ChoiceChip(
+                          key: Key('okut_$v'),
+                          label: Text(label),
+                          selected: store.bulkScanMode == v,
+                          onSelected: (_) => store.setBulkScanMode(v),
+                        ),
+                    ],
+                  ),
+                ),
+                const Divider(height: 1),
+                SwitchListTile(
+                  secondary: const IconBadge(Icons.qr_code_2_rounded, color: Color(0xFF6C7FD8)),
+                  value: store.bulkTrustCode,
+                  onChanged: store.setBulkTrustCode,
+                  title: Text(tr('Formlar her sınıf için ayrı yazdırıldı'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                  subtitle: Text(tr('Açıksa formun köşesindeki sınav kodu sınıfı belirler (aynı numara birden çok sınıfta olsa da). Tek formu fotokopiyle çoğalttıysanız kapalı bırakın.')),
+                ),
+              ],
+            ),
+          ),
           // Netice Pro, hesap ve okul bilgileri Profil sekmesinde.
           SectionTitle(tr('Formlar')),
           Card(

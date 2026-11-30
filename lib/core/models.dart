@@ -818,6 +818,11 @@ class Sheet {
   /// Öğretmen elle seçince ya da tam okununca null.
   final String? autoMatch;
 
+  /// Tüm sınıfların toplu okunmasında kâğıdın hangi sınıfa ait olduğu
+  /// bulunamadı (numara hiçbir sınıf listesinde yok ya da birden çok sınıfta
+  /// var). Kâğıt başlanan sınıfta bekler; öğretmen sınıfı ve öğrenciyi seçer.
+  final bool unplaced;
+
   const Sheet({
     required this.examId,
     this.studentId,
@@ -832,12 +837,14 @@ class Sheet {
     this.classicForm = false,
     this.rubricLevels = const {},
     this.autoMatch,
+    this.unplaced = false,
   });
 
   bool get needsReview =>
       studentId == null || answers.any((a) => a.needsReview);
 
   Sheet copyWith({
+    String? examId,
     String? studentId,
     List<Answer>? answers,
     List<double?>? openScores,
@@ -845,9 +852,10 @@ class Sheet {
     Map<int, List<int>>? rubricLevels,
     String? autoMatch,
     bool clearAutoMatch = false,
+    bool? unplaced,
   }) =>
       Sheet(
-        examId: examId,
+        examId: examId ?? this.examId,
         studentId: studentId ?? this.studentId,
         answers: answers ?? this.answers,
         booklet: booklet,
@@ -860,6 +868,7 @@ class Sheet {
         classicForm: classicForm,
         rubricLevels: rubricLevels ?? this.rubricLevels,
         autoMatch: clearAutoMatch ? null : (autoMatch ?? this.autoMatch),
+        unplaced: unplaced ?? this.unplaced,
       );
 
   Map<String, dynamic> toJson() => {
@@ -876,6 +885,7 @@ class Sheet {
         if (classicForm) 'classicForm': true,
         if (rubricLevels.isNotEmpty) 'rubricLevels': {for (final e in rubricLevels.entries) '${e.key}': e.value},
         if (autoMatch != null) 'autoMatch': autoMatch,
+        if (unplaced) 'unplaced': true,
       };
 
   factory Sheet.fromJson(Map<String, dynamic> j) => Sheet(
@@ -897,6 +907,7 @@ class Sheet {
             if (int.tryParse('${e.key}') != null) int.parse('${e.key}'): (e.value as List).cast<int>()
         },
         autoMatch: j['autoMatch'] as String?,
+        unplaced: j['unplaced'] == true,
       );
 }
 
