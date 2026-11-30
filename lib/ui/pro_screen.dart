@@ -325,7 +325,7 @@ class _ProScreenState extends State<ProScreen> {
                     backgroundColor: NColors.deepEmerald,
                     foregroundColor: Colors.white,
                     shape: const StadiumBorder(),
-                    textStyle: const TextStyle(fontFamily: 'PlusJakartaSans', fontSize: 17, fontWeight: FontWeight.w800),
+                    textStyle: TextStyle(fontFamily: NTheme.family, fontSize: 17, fontWeight: FontWeight.w800),
                   ),
                   onPressed: _busy ? null : _buy,
                   child: _busy

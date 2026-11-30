@@ -96,7 +96,9 @@ const nightEmeraldGradient = LinearGradient(
 );
 
 class NTheme {
-  static const _font = 'PlusJakartaSans';
+  /// Seçilen uygulama yazı tipi (Ayarlar > Görünüm > Yazı tipi).
+  static String family = 'PlusJakartaSans';
+  static String get _font => family;
 
   static ThemeData light() => _build(
         brightness: Brightness.light,
@@ -179,7 +181,7 @@ class NTheme {
         indicatorColor: NColors.emerald,
         labelColor: onSurface,
         unselectedLabelColor: onSurface.withValues(alpha: 0.55),
-        labelStyle: const TextStyle(fontFamily: _font, fontWeight: FontWeight.w700),
+        labelStyle: TextStyle(fontFamily: _font, fontWeight: FontWeight.w700),
         dividerColor: Colors.transparent,
         indicatorSize: TabBarIndicatorSize.label,
       ),
@@ -188,7 +190,7 @@ class NTheme {
           backgroundColor: NColors.buttonBg(isDark),
           foregroundColor: NColors.buttonFg(isDark),
           minimumSize: const Size(0, 52),
-          textStyle: const TextStyle(fontFamily: _font, fontWeight: FontWeight.w700, fontSize: 16),
+          textStyle: TextStyle(fontFamily: _font, fontWeight: FontWeight.w700, fontSize: 16),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(NDesign.current.buttonRadius)),
         ),
       ),
@@ -255,7 +257,7 @@ class NTheme {
           foregroundColor: WidgetStateProperty.resolveWith(
               (s) => s.contains(WidgetState.selected) ? NColors.onGreen : onSurface),
           side: WidgetStatePropertyAll(BorderSide(color: scheme.outlineVariant)),
-          textStyle: const WidgetStatePropertyAll(TextStyle(fontFamily: _font, fontWeight: FontWeight.w600)),
+          textStyle: WidgetStatePropertyAll(TextStyle(fontFamily: _font, fontWeight: FontWeight.w600)),
           shape: WidgetStatePropertyAll(RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))),
         ),
       ),
@@ -278,12 +280,12 @@ class NTheme {
       ),
       tooltipTheme: TooltipThemeData(
         decoration: BoxDecoration(color: NColors.ink.withValues(alpha: 0.94), borderRadius: BorderRadius.circular(8)),
-        textStyle: const TextStyle(fontFamily: _font, color: Colors.white, fontSize: 12, fontWeight: FontWeight.w600),
+        textStyle: TextStyle(fontFamily: _font, color: Colors.white, fontSize: 12, fontWeight: FontWeight.w600),
       ),
       textButtonTheme: TextButtonThemeData(
         style: TextButton.styleFrom(
           foregroundColor: isDark ? NColors.emerald : NColors.ink,
-          textStyle: const TextStyle(fontFamily: _font, fontWeight: FontWeight.w700),
+          textStyle: TextStyle(fontFamily: _font, fontWeight: FontWeight.w700),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
         ),
       ),

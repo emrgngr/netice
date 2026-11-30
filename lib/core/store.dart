@@ -6,6 +6,8 @@ import 'dart:math' as math;
 import 'package:flutter/foundation.dart';
 import 'package:path_provider/path_provider.dart';
 
+import 'fonts.dart';
+
 import '../omr/form_code.dart';
 import '../omr/form_layout.dart';
 import '../omr/omr_reader.dart';
@@ -98,6 +100,10 @@ class AppStore extends ChangeNotifier {
 
   /// Görünüm: 'system' (cihaza göre), 'light' (gündüz) veya 'dark' (gece).
   String themeMode = 'system';
+
+  /// Uygulama ekranlarının yazı tipi (AppFont anahtarı) ve yazı boyutu oranı.
+  String uiFont = 'netice';
+  double uiTextScale = 1.0;
 
   /// Günlük otomatik yedek alındığında çağrılır (bulut yedeği için).
   Future<void> Function()? onDailyBackup;
@@ -418,6 +424,8 @@ class AppStore extends ChangeNotifier {
         'errorMelody': errorMelody,
         'scanVibrate': scanVibrate,
         'themeMode': themeMode,
+        'uiFont': uiFont,
+        'uiTextScale': uiTextScale,
         'promoHiddenUntil': promoHiddenUntil?.toIso8601String(),
         if (lastSeenVersion != null) 'lastSeenVersion': lastSeenVersion,
         if (dismissedUpdate != null) 'dismissedUpdate': dismissedUpdate,
@@ -505,6 +513,10 @@ class AppStore extends ChangeNotifier {
     scanVibrate = j['scanVibrate'] as bool? ?? scanVibrate;
     final tm = j['themeMode'];
     if (tm == 'system' || tm == 'light' || tm == 'dark') themeMode = tm as String;
+    final uf = j['uiFont'];
+    uiFont = uf is String && AppFont.keys.contains(uf) ? uf : 'netice';
+    final us = j['uiTextScale'];
+    uiTextScale = us is num ? AppTextSize.snap(us.toDouble()) : 1.0;
     language = j['language'] as String? ?? language;
     classroomLinks
       ..clear()
@@ -621,6 +633,21 @@ class AppStore extends ChangeNotifier {
   void setThemeMode(String mode) {
     if (mode == themeMode) return;
     themeMode = mode;
+    _changed();
+  }
+
+  /// Uygulamanın yazı tipini değiştirir (bütün ekranlar yeniden çizilir).
+  void setUiFont(String key) {
+    if (key == uiFont || !AppFont.keys.contains(key)) return;
+    uiFont = key;
+    _changed();
+  }
+
+  /// Uygulamanın yazı boyutunu değiştirir (1.0 = normal).
+  void setUiTextScale(double v) {
+    v = AppTextSize.snap(v);
+    if (v == uiTextScale) return;
+    uiTextScale = v;
     _changed();
   }
 
