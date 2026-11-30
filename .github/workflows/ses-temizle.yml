@@ -1,0 +1,21 @@
+name: Eski ses önbelleğini temizle
+
+# rehber-videolari sürümü 1000 dosya sınırında: metni değişmiş eski seslendirmeleri siler
+# (tool/video/ses_temizle.py). Güncel sesler ve videolar korunur.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['tool/video/ses_temizle.py', '.github/workflows/ses-temizle.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  temizle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tool/video/ses_temizle.py --sil
