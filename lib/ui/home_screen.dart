@@ -1,6 +1,7 @@
 import 'dart:ui' show ImageFilter;
 
 import 'package:flutter/services.dart';
+import 'package:flutter/foundation.dart' show defaultTargetPlatform;
 import 'package:material_ui/material_ui.dart';
 
 import 'batch_forms_screen.dart';
@@ -40,6 +41,7 @@ import 'students_screen.dart';
 import 'promo_card.dart';
 import 'pro_screen.dart';
 import '../core/pro.dart';
+import 'phone_link_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'why_screen.dart';
@@ -260,7 +262,9 @@ class _HomeScreenState extends State<HomeScreen> {
 /// sınavlar için listenin başında "Tüm sınıfları toplu okut" seçeneği çıkar.
 Future<void> startScanFlow(BuildContext context) async {
   final store = StoreScope.of(context);
-  if (store.exams.isEmpty) {
+  // Telefonda: kâğıtları bilgisayardaki sınava okutma seçeneği de sunulur.
+  final mobile = defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS;
+  if (store.exams.isEmpty && !mobile) {
     Navigator.of(context).push(MaterialPageRoute(builder: (_) => const NewExamScreen()));
     return;
   }
@@ -274,11 +278,11 @@ Future<void> startScanFlow(BuildContext context) async {
     final g = store.classGroupOf(e);
     if (g.length > 1) groups.add(g);
   }
-  if (store.exams.length == 1) {
+  if (store.exams.length == 1 && !mobile) {
     await startExamScan(context, store.exams.first);
     return;
   }
-  final picked = await showModalBottomSheet<(Exam, List<Exam>?)>(
+  final picked = await showModalBottomSheet<Object>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,
@@ -333,6 +337,24 @@ Future<void> startScanFlow(BuildContext context) async {
                   subtitle: Text('${e.className} · ${tr('{0} soru', [e.questionCount])}'),
                   onTap: () => Navigator.pop(ctx, (e, null)),
                 ),
+              if (store.exams.isEmpty)
+                ListTile(
+                  leading: const IconBadge(Icons.add_rounded),
+                  title: Text(tr('Yeni sınav'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                  subtitle: Text(tr('Cevap anahtarıyla başlayın')),
+                  onTap: () => Navigator.pop(ctx, 'new'),
+                ),
+              // Telefonda: kâğıtları bilgisayardaki sınava okutma.
+              if (mobile) ...[
+                const Divider(height: 16),
+                ListTile(
+                  leading: const IconBadge(Icons.computer_rounded),
+                  title: Text(tr('Bilgisayara okut'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                  subtitle: Text(tr('Bilgisayardaki sınavın kâğıtlarını bu telefonla okutun (aynı Wi-Fi)')),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => Navigator.pop(ctx, 'pc'),
+                ),
+              ],
             ],
           ),
         ),
@@ -340,6 +362,15 @@ Future<void> startScanFlow(BuildContext context) async {
     },
   );
   if (picked == null || !context.mounted) return;
+  if (picked == 'pc') {
+    await PhoneLinkScreen.open(context);
+    return;
+  }
+  if (picked == 'new') {
+    await Navigator.of(context).push(MaterialPageRoute(builder: (_) => const NewExamScreen()));
+    return;
+  }
+  if (picked is! (Exam, List<Exam>?)) return;
   final (exam, group) = picked;
   if (group != null) {
     Navigator.of(context).push(scanRoute(exam.id, classIds: [for (final e in group) e.id], trustCode: store.bulkTrustCode));
@@ -864,7 +895,7 @@ class _QuickActions extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final items = [
-      (Section.scan, tr('Kâğıt okut'), tr('PDF, tarama veya telefondan'), NColors.emerald, onScan),
+      (Section.scan, tr('Kâğıt okut'), tr('Fotoğraf, taranmış PDF ya da telefondan'), NColors.emerald, onScan),
       (Section.newExam, tr('Yeni sınav'), tr('Cevap anahtarıyla başlayın'), const Color(0xFF15803D), onNewExam),
       (
         Section.booklet,

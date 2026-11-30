@@ -136,7 +136,7 @@ SearchEntry _feature(String title, String subtitle, String keywords, _Target t, 
 List<SearchEntry> featureEntries() => [
   _feature(tr('Yeni sınav'), tr('Cevap anahtarıyla başlayın'), 'sinav olustur ekle cevap anahtari quiz test exam new',
       _Target(page: () => const NewExamScreen(), section: Section.newExam), boost: 2),
-  _feature(tr('Kâğıt okut'), tr('PDF, tarama veya telefondan'), 'okut oku tara kamera optik form kagit scan read',
+  _feature(tr('Kâğıt okut'), tr('Fotoğraf, taranmış PDF ya da telefondan'), 'okut oku tara kamera optik form kagit scan read',
       _Target(action: startScanFlow, section: Section.scan), boost: 2),
   _feature(tr('Tüm sınıfları toplu okut'), tr('Birden çok sınıfa verilen sınavın kâğıtları karışık okutulur, her kâğıt doğru sınıfa yerleşir'),
       'toplu okut tum siniflar subeler karisik ortak sinav hepsi bulk all classes scan mixed',

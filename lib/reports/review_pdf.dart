@@ -32,9 +32,11 @@ Future<Uint8List> buildPersonalReviewPdf(
   required Uint8List? Function(String? id) image,
   List<BankNote> Function(String topic)? tipsFor,
   bool answerKey = true,
+  /// Verilirse sayfalar bu belgeye eklenir (toplu öğrenci belgeleri); boş bayt döner.
+  pw.Document? into,
 }) async {
   final theme = await pdfTheme(school.fontFamily);
-  final doc = pw.Document(title: tr('Kişiye özel tekrar testi'), author: 'Netice', theme: theme);
+  final doc = into ?? pw.Document(title: tr('Kişiye özel tekrar testi'), author: 'Netice', theme: theme);
   final dir = L10n.rtl ? pw.TextDirection.rtl : pw.TextDirection.ltr;
   const fs = 10.5;
   const margin = pw.EdgeInsets.fromLTRB(36, 32, 36, 30);
@@ -157,7 +159,7 @@ Future<Uint8List> buildPersonalReviewPdf(
   }
 
   for (final r in reviews) {
-    doc.addPage(pw.MultiPage(
+    doc.addPage(pw.MultiPage(theme: theme, 
       textDirection: dir,
       pageFormat: PdfPageFormat.a4,
       margin: margin,
@@ -180,7 +182,7 @@ Future<Uint8List> buildPersonalReviewPdf(
   }
 
   if (answerKey && reviews.isNotEmpty) {
-    doc.addPage(pw.MultiPage(
+    doc.addPage(pw.MultiPage(theme: theme, 
       textDirection: dir,
       pageFormat: PdfPageFormat.a4,
       margin: margin,
@@ -207,6 +209,6 @@ Future<Uint8List> buildPersonalReviewPdf(
       ],
     ));
   }
-  if (doc.document.pdfPageList.pages.isEmpty) doc.addPage(pw.Page(build: (_) => pw.SizedBox()));
-  return doc.save();
+  if (into == null && doc.document.pdfPageList.pages.isEmpty) doc.addPage(pw.Page(theme: theme, build: (_) => pw.SizedBox()));
+  return into != null ? Uint8List(0) : doc.save();
 }

@@ -377,6 +377,8 @@ Future<Uint8List> buildKidStudentCardsPdf({
   Map<String, List<String>> notes = const {},
   Map<String, List<(String, double, List<String>)>> studyTopics = const {},
   Map<String, List<HistoryEntry>> history = const {},
+  /// Verilirse sayfalar bu belgeye eklenir (toplu öğrenci belgeleri); boş bayt döner.
+  pw.Document? into,
 }) async {
   useKidTheme(exam.kidTheme);
   final baseTheme = await pdfTheme(school.fontFamily);
@@ -385,7 +387,7 @@ Future<Uint8List> buildKidStudentCardsPdf({
   final r = ExamReport.build(exam, results);
   final k = _KidKit(exam, school, baseTheme);
   final max = exam.rule.maxScore;
-  final doc = pw.Document(theme: theme, title: tr('{0} öğrenci karneleri', [exam.name]), author: tr('Netice'));
+  final doc = into ?? pw.Document(theme: theme, title: tr('{0} öğrenci karneleri', [exam.name]), author: tr('Netice'));
 
   pw.Widget compareRow(String label, double score, PdfColor color) => pw.Padding(
     padding: const pw.EdgeInsets.only(bottom: 6),
@@ -422,7 +424,7 @@ Future<Uint8List> buildKidStudentCardsPdf({
     ];
 
     doc.addPage(
-      pw.MultiPage(
+      pw.MultiPage(theme: theme, 
         textDirection: _dir,
         pageFormat: PdfPageFormat.a4,
         margin: const pw.EdgeInsets.fromLTRB(30, 22, 30, 18),
@@ -637,15 +639,15 @@ Future<Uint8List> buildKidStudentCardsPdf({
       ),
     );
   }
-  if (r.standings.isEmpty) {
+  if (into == null && r.standings.isEmpty) {
     doc.addPage(
-      pw.Page(
+      pw.Page(theme: theme, 
         textDirection: _dir,
         build: (_) => pw.Center(child: pw.Text(tr('Henüz okunan kâğıt yok.'))),
       ),
     );
   }
-  return doc.save();
+  return into != null ? Uint8List(0) : doc.save();
 }
 
 /// Çocuk sınavının sınıf raporu: sınıf ortalaması, yıldız dağılımı, soru
@@ -938,13 +940,15 @@ Future<Uint8List> buildKidCertificatesPdf({
   SchoolInfo school = const SchoolInfo(),
   String? onlyStudentId,
   int minStars = 1,
+  /// Verilirse sayfalar bu belgeye eklenir (toplu öğrenci belgeleri); boş bayt döner.
+  pw.Document? into,
 }) async {
   useKidTheme(exam.kidTheme);
   final baseTheme = await pdfTheme(school.fontFamily);
   final theme = await kidPdfTheme(school.fontFamily);
   await BrandAssets.load();
   final r = ExamReport.build(exam, results);
-  final doc = pw.Document(theme: theme, title: tr('{0} tebrik belgeleri', [exam.name]), author: tr('Netice'));
+  final doc = into ?? pw.Document(theme: theme, title: tr('{0} tebrik belgeleri', [exam.name]), author: tr('Netice'));
   final teacher = school.teacher.trim();
   final list = [
     for (final st in r.standings)
@@ -956,7 +960,7 @@ Future<Uint8List> buildKidCertificatesPdf({
     final stars = kidStars(st.pct);
     final success = stars >= 4;
     doc.addPage(
-      pw.Page(
+      pw.Page(theme: theme, 
         textDirection: _dir,
         pageFormat: PdfPageFormat.a4.landscape,
         margin: const pw.EdgeInsets.all(26),
@@ -1029,36 +1033,40 @@ Future<Uint8List> buildKidCertificatesPdf({
       ),
     );
   }
-  if (list.isEmpty) {
+  if (into == null && list.isEmpty) {
     doc.addPage(
-      pw.Page(
+      pw.Page(theme: theme, 
         textDirection: _dir,
         build: (_) => pw.Center(child: pw.Text(tr('Henüz okunan kâğıt yok.'))),
       ),
     );
   }
-  return doc.save();
+  return into != null ? Uint8List(0) : doc.save();
 }
 
 /// Çocuk görünümlü dönem karnesi: dönem boyunca sınavlar, yıldızlar, gelişim
 /// grafiği, güçlü olduğu ve çalışacağı konular.
-Future<Uint8List> buildKidTermCardsPdf(TermReport t, {SchoolInfo school = const SchoolInfo(), String? onlyStudentId}) async {
+Future<Uint8List> buildKidTermCardsPdf(TermReport t, {SchoolInfo school = const SchoolInfo(), String? onlyStudentId,
+  /// Verilirse sayfalar bu belgeye eklenir (toplu öğrenci belgeleri); boş bayt döner.
+  pw.Document? into,
+}) async {
   final exam0 = t.exams.first.exam;
   useKidTheme(exam0.kidTheme);
   final baseTheme = await pdfTheme(school.fontFamily);
   final theme = await kidPdfTheme(school.fontFamily);
   await BrandAssets.load();
   final k = _KidKit(exam0, school, baseTheme);
-  final doc = pw.Document(theme: theme, title: tr('Dönem karnem'), author: tr('Netice'));
+  final doc = into ?? pw.Document(theme: theme, title: tr('Dönem karnem'), author: tr('Netice'));
   final rows = t.rows.where((r) => r.average != null && (onlyStudentId == null || r.student.id == onlyStudentId)).toList();
   if (rows.isEmpty) {
+    if (into != null) return Uint8List(0);
     doc.addPage(
-      pw.Page(
+      pw.Page(theme: theme, 
         textDirection: _dir,
         build: (_) => pw.Center(child: pw.Text(tr('Bu dönemde sonucu olan öğrenci yok.'))),
       ),
     );
-    return doc.save();
+    return into != null ? Uint8List(0) : doc.save();
   }
   for (final r in rows) {
     final stars = kidStars(r.average!);
@@ -1076,7 +1084,7 @@ Future<Uint8List> buildKidTermCardsPdf(TermReport t, {SchoolInfo school = const 
         if (r.scores[i] != null) i,
     ];
     doc.addPage(
-      pw.MultiPage(
+      pw.MultiPage(theme: theme, 
         textDirection: _dir,
         pageFormat: PdfPageFormat.a4,
         margin: const pw.EdgeInsets.fromLTRB(30, 22, 30, 18),
@@ -1256,5 +1264,5 @@ Future<Uint8List> buildKidTermCardsPdf(TermReport t, {SchoolInfo school = const 
       ),
     );
   }
-  return doc.save();
+  return into != null ? Uint8List(0) : doc.save();
 }
