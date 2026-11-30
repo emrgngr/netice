@@ -2,8 +2,6 @@
 // ignore_for_file: invalid_use_of_visible_for_testing_member
 // "Telefondan al" önizlemesi: flutter test tool/telefondan_al_preview_test.dart
 // Görüntüler build/screenshots/telefondan_al_*.png olarak yazılır.
-// Önizleme aracı test dışında (tool/) olduğu için test üyelerine erişim uyarısı kapatılır.
-// ignore_for_file: invalid_use_of_visible_for_testing_member
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
