@@ -34,6 +34,8 @@ import 'id_fields_picker.dart';
 import 'open_scores_screen.dart';
 import 'report_preview_screen.dart';
 import 'student_detail_screen.dart';
+import 'student_bundle_screen.dart';
+import '../reports/student_bundle.dart' show StudentDoc;
 import 'teaching_screen.dart';
 import 'pro_screen.dart';
 import 'personal_review_ui.dart';
@@ -472,6 +474,7 @@ class ExamScreen extends StatelessWidget {
       _Action(Icons.picture_as_pdf_outlined, tr('Sınav raporu'), pdfReport),
       if (exam.isMultiSubject) _Action(Icons.view_column_outlined, tr('Ders ders sonuçlar'), () => DenemeScreen.open(context, exam.id)),
       _Action(Icons.badge_outlined, tr('Öğrenci karnesi'), studentCards),
+      _Action(Icons.print_rounded, tr('Toplu belge çıktısı'), () => StudentBundleScreen.open(context, exam)),
       if (exam.kidStyle) _Action(Icons.workspace_premium_outlined, tr('Tebrik belgeleri'), certificates),
       _Action(Icons.table_view_outlined, tr('Excel'), excel),
       _Action(Icons.school_outlined, tr('e-Okul listesi'), eokul),
@@ -672,6 +675,16 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
         all: order,
         label: (n) => tr('{0} kâğıt seçildi', [n]),
         onDelete: _deleteSelected,
+        actions: [
+          IconButton(
+            tooltip: tr('Seçilenlerin belgelerini yazdır'),
+            icon: const Icon(Icons.print_rounded),
+            onPressed: () => StudentBundleScreen.open(context, exam, students: {
+              for (final r in results)
+                if (sel.has(r.sheet) && r.sheet.studentId != null) r.sheet.studentId!,
+            }),
+          ),
+        ],
         margin: EdgeInsets.zero,
       ),
       child: LayoutBuilder(builder: (context, box) {
@@ -819,6 +832,12 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
       SectionTitle(tr('Öğrenciler'),
           full: true,
           trailing: Row(mainAxisSize: MainAxisSize.min, children: [
+            if (!sel.active)
+              TextButton.icon(
+                onPressed: () => StudentBundleScreen.open(context, exam),
+                icon: const Icon(Icons.print_rounded, size: 18),
+                label: Text(tr('Toplu çıktı')),
+              ),
             if (!sel.active) SelectButton(sel, label: tr('Seç ve sil')),
             if (board) const LayoutToggle(),
           ])),
@@ -904,6 +923,18 @@ void showSheetDetail(BuildContext context, Exam exam, Result r) {
                 label: Text(tr('İşaretli kâğıdı gör')),
               ),
             ),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: TextButton.icon(
+              onPressed: () {
+                Navigator.pop(ctx);
+                StudentBundleScreen.open(context, exam,
+                    docs: {StudentDoc.card, StudentDoc.history, if (hasSheetImage(context, r.sheet)) StudentDoc.sheet});
+              },
+              icon: const Icon(Icons.print_rounded, size: 18),
+              label: Text(tr('Tüm öğrencilerin belgelerini toplu yazdır')),
+            ),
+          ),
           if (st != null)
             Align(
               alignment: Alignment.centerLeft,

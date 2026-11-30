@@ -31,6 +31,7 @@ import 'kid_pdf.dart';
 import 'kid_reports_pdf.dart';
 
 part 'teaching_pdf.dart';
+part 'student_pages_pdf.dart';
 
 const _ink = PdfColor.fromInt(0xFF0F1B3D);
 const _emerald = PdfColor.fromInt(0xFF10B981);
@@ -1609,6 +1610,8 @@ Future<Uint8List> buildStudentCardsPdf({
 
   /// Çocuk sınavlarında gelişim grafiği için öğrencinin tüm sınavları.
   Map<String, List<HistoryEntry>> history = const {},
+  /// Verilirse sayfalar bu belgeye eklenir (toplu öğrenci belgeleri); boş bayt döner.
+  pw.Document? into,
 }) async {
   if (exam.kidStyle) {
     return buildKidStudentCardsPdf(
@@ -1619,14 +1622,15 @@ Future<Uint8List> buildStudentCardsPdf({
         onlyStudentId: onlyStudentId,
         notes: notes,
         studyTopics: studyTopics,
-        history: history);
+        history: history,
+        into: into);
   }
   final fonts = await _Fonts.load(school.fontFamily);
   final r = ExamReport.build(exam, results);
   final deneme = exam.isMultiSubject ? DenemeReport.build(exam, results) : null;
   final k = _Kit(exam, school, docTitle: tr('Öğrenci Sınav Karnesi'), letterheadEveryPage: true);
   final max = exam.rule.maxScore;
-  final doc = pw.Document(
+  final doc = into ?? pw.Document(
     theme: fonts.theme,
     title: tr('{0} öğrenci karneleri', [exam.name]),
     author: tr('Netice'),
@@ -1658,7 +1662,7 @@ Future<Uint8List> buildStudentCardsPdf({
         if (res.outcomes[i] == Outcome.wrong || res.outcomes[i] == Outcome.blank) i,
     ];
     doc.addPage(
-      pw.Page(textDirection: _dir, 
+      pw.Page(theme: fonts.theme, textDirection: _dir, 
         pageFormat: PdfPageFormat.a4,
         margin: const pw.EdgeInsets.fromLTRB(36, 30, 36, 30),
         build: (ctx) => pw.Column(
@@ -1886,10 +1890,10 @@ Future<Uint8List> buildStudentCardsPdf({
       ),
     );
   }
-  if (r.standings.isEmpty) {
-    doc.addPage(pw.Page(textDirection: _dir, build: (_) => pw.Center(child: pw.Text(tr('Henüz okunan kâğıt yok.')))));
+  if (into == null && r.standings.isEmpty) {
+    doc.addPage(pw.Page(theme: fonts.theme, textDirection: _dir, build: (_) => pw.Center(child: pw.Text(tr('Henüz okunan kâğıt yok.')))));
   }
-  return doc.save();
+  return into != null ? Uint8List(0) : doc.save();
 }
 
 PdfColor _heatColor(double v) => v >= 0.7
@@ -2296,19 +2300,23 @@ Future<Uint8List> buildTermGradesPdf(TermReport t, {SchoolInfo school = const Sc
 
 /// Dönem kazanım karnesi: her öğrenciye bir sayfa; dönemdeki sınavları,
 /// gelişim grafiği ve kazanım bazında birikimli başarısı.
-Future<Uint8List> buildTermCardsPdf(TermReport t, {SchoolInfo school = const SchoolInfo(), String? onlyStudentId}) async {
+Future<Uint8List> buildTermCardsPdf(TermReport t, {SchoolInfo school = const SchoolInfo(), String? onlyStudentId,
+  /// Verilirse sayfalar bu belgeye eklenir (toplu öğrenci belgeleri); boş bayt döner.
+  pw.Document? into,
+}) async {
   // Dönemin bütün sınavları çocuk görünümündeyse çocuk dönem karnesi.
   if (t.exams.isNotEmpty && t.exams.every((e) => e.exam.kidStyle)) {
-    return buildKidTermCardsPdf(t, school: school, onlyStudentId: onlyStudentId);
+    return buildKidTermCardsPdf(t, school: school, onlyStudentId: onlyStudentId, into: into);
   }
   final fonts = await _Fonts.load(school.fontFamily);
   final k = _termKit(t, school, tr('Dönem Kazanım Karnesi'), everyPage: true);
-  final doc = pw.Document(
+  final doc = into ?? pw.Document(
       theme: fonts.theme, title: tr('Dönem kazanım karnesi'), author: tr('Netice'));
   final rows = t.rows.where((r) => r.average != null && (onlyStudentId == null || r.student.id == onlyStudentId)).toList();
   if (rows.isEmpty) {
-    doc.addPage(pw.Page(textDirection: _dir, build: (_) => pw.Center(child: pw.Text(tr('Bu dönemde sonucu olan öğrenci yok.')))));
-    return doc.save();
+    if (into != null) return Uint8List(0);
+    doc.addPage(pw.Page(theme: fonts.theme, textDirection: _dir, build: (_) => pw.Center(child: pw.Text(tr('Bu dönemde sonucu olan öğrenci yok.')))));
+    return into != null ? Uint8List(0) : doc.save();
   }
   PdfColor tone(double v) => v >= 0.7 ? _emerald : (v >= 0.5 ? _amber : _coral);
 
@@ -2317,7 +2325,7 @@ Future<Uint8List> buildTermCardsPdf(TermReport t, {SchoolInfo school = const Sch
     final strong = out.where((e) => e.value.$1 >= 0.7).map((e) => e.key).take(4).toList();
     final weak = out.reversed.where((e) => e.value.$1 < 0.5).map((e) => e.key).take(4).toList();
     final taken = [for (var i = 0; i < t.exams.length; i++) if (r.scores[i] != null) i];
-    doc.addPage(pw.Page(textDirection: _dir, 
+    doc.addPage(pw.Page(theme: fonts.theme, textDirection: _dir, 
       pageFormat: PdfPageFormat.a4,
       margin: const pw.EdgeInsets.fromLTRB(36, 30, 36, 30),
       build: (ctx) => pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
@@ -2416,7 +2424,7 @@ Future<Uint8List> buildTermCardsPdf(TermReport t, {SchoolInfo school = const Sch
       ]),
     ));
   }
-  return doc.save();
+  return into != null ? Uint8List(0) : doc.save();
 }
 
 
