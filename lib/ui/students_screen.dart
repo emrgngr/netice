@@ -9,6 +9,8 @@ import '../core/import_export.dart';
 import '../core/spreadsheet.dart';
 import '../core/models.dart';
 import '../main.dart';
+import 'bulk_delete.dart';
+import 'select_delete.dart';
 import 'student_detail_screen.dart';
 import 'service_cards.dart';
 import 'theme.dart';
@@ -31,7 +33,7 @@ class StudentsScreen extends StatefulWidget {
   State<StudentsScreen> createState() => _StudentsScreenState();
 }
 
-class _StudentsScreenState extends State<StudentsScreen> {
+class _StudentsScreenState extends State<StudentsScreen> with SelectableState<StudentsScreen, String> {
   late String? _class = widget.initialClass;
   String _query = '';
 
@@ -234,8 +236,8 @@ class _StudentsScreenState extends State<StudentsScreen> {
     );
     if (!mounted || result == null) return;
     if (result == 'delete') {
-      store.deleteStudent(existing!.id);
-      return toast(context, '${existing.fullName} silindi.');
+      await deleteStudentsFlow(context, [existing!.id]);
+      return;
     }
     final number = no.text.replaceAll(RegExp(r'\D'), '');
     final className = cls.text.trim();
@@ -276,9 +278,27 @@ class _StudentsScreenState extends State<StudentsScreen> {
     final list = current == null
         ? <Student>[]
         : store.studentsOf(current).where((s) => _query.isEmpty || s.fullName.toLowerCase().contains(_query.toLowerCase()) || s.number.contains(_query)).toList();
+    final order = [for (final s in list) s.id];
+    sel.prune(store.students.map((s) => s.id));
+    Future<void> deleteSelected() async {
+      if (await deleteStudentsFlow(context, sel.picked) && mounted) sel.end();
+    }
+    void open(Student s) => Navigator.of(context).push(MaterialPageRoute(
+        builder: (_) => StudentDetailScreen(studentId: s.id, onEdit: (st) => _edit(existing: st))));
 
-    return SafeArea(
-      child: ListView(padding: const EdgeInsets.all(20), children: [
+    return SelectionKeys<String>(
+      sel: sel,
+      all: () => order,
+      onDelete: deleteSelected,
+      bar: SelectionBar<String>(
+        sel: sel,
+        all: order,
+        label: (n) => tr('{0} öğrenci seçildi', [n]),
+        onDelete: deleteSelected,
+        margin: EdgeInsets.zero,
+      ),
+      child: SafeArea(
+      child: ListView(padding: EdgeInsets.fromLTRB(20, 20, 20, sel.active ? 110 : 20), children: [
         Wrap(
           alignment: WrapAlignment.spaceBetween,
           crossAxisAlignment: WrapCrossAlignment.center,
@@ -301,7 +321,10 @@ class _StudentsScreenState extends State<StudentsScreen> {
         if (classes.isNotEmpty)
           Wrap(spacing: 8, runSpacing: 8, children: [
             for (final c in classes)
-              ChoiceChip(label: Text('$c (${store.studentsOf(c).length})'), selected: c == current, onSelected: (_) => setState(() => _class = c)),
+              ChoiceChip(label: Text('$c (${store.studentsOf(c).length})'), selected: c == current, onSelected: (_) => setState(() {
+                    _class = c;
+                    sel.end();
+                  })),
           ]),
         if (current != null && list.isNotEmpty)
           Align(
@@ -320,16 +343,24 @@ class _StudentsScreenState extends State<StudentsScreen> {
               onChanged: (v) => setState(() => _query = v),
             ),
           ),
+          if (list.isNotEmpty && !sel.active) ...[const SizedBox(width: 8), SelectButton(sel)],
           if (wideLayout(context)) ...[const SizedBox(width: 12), const LayoutToggle()],
         ]),
         const SizedBox(height: 12),
+
         if (wideLayout(context) && list.isNotEmpty && store.studentGrid)
           LayoutBuilder(builder: (context, c) {
             final cols = (c.maxWidth / 250).floor().clamp(2, 6);
-            void open(Student s) => Navigator.of(context).push(MaterialPageRoute(
-                builder: (_) => StudentDetailScreen(studentId: s.id, onEdit: (st) => _edit(existing: st))));
             return ServiceGrid(columns: cols, gap: 12, children: [
-              for (final s in list) _StudentCard(student: s, onTap: () => open(s), onEdit: () => _edit(existing: s)),
+              for (final s in list)
+                _StudentCard(
+                  student: s,
+                  selecting: sel.active,
+                  picked: sel.has(s.id),
+                  onTap: () => sel.tap(s.id, order, () => open(s)),
+                  onLongPress: () => sel.longPress(s.id),
+                  onEdit: () => _edit(existing: s),
+                ),
             ]);
           })
         else
@@ -338,16 +369,22 @@ class _StudentsScreenState extends State<StudentsScreen> {
           child: Column(children: [
             for (final s in list)
               ListTile(
-                leading: CircleAvatar(child: Text(s.firstName.isEmpty ? '?' : s.firstName.characters.first)),
+                selected: sel.has(s.id),
+                selectedTileColor: NColors.emerald.withValues(alpha: 0.10),
+                leading: sel.active
+                    ? SizedBox(width: 40, child: Center(child: SelectCheck(sel.has(s.id))))
+                    : CircleAvatar(child: Text(s.firstName.isEmpty ? '?' : s.firstName.characters.first)),
                 title: Text(s.fullName),
                 subtitle: Text('${tr('No')} ${s.number}'),
-                trailing: IconButton(
-                  tooltip: tr('Düzenle'),
-                  icon: const Icon(Icons.edit_outlined, size: 18),
-                  onPressed: () => _edit(existing: s),
-                ),
-                onTap: () => Navigator.of(context).push(MaterialPageRoute(
-                    builder: (_) => StudentDetailScreen(studentId: s.id, onEdit: (st) => _edit(existing: st)))),
+                trailing: sel.active
+                    ? null
+                    : IconButton(
+                        tooltip: tr('Düzenle'),
+                        icon: const Icon(Icons.edit_outlined, size: 18),
+                        onPressed: () => _edit(existing: s),
+                      ),
+                onTap: () => sel.tap(s.id, order, () => open(s)),
+                onLongPress: () => sel.longPress(s.id),
               ),
             if (list.isEmpty)
               EmptyState(
@@ -358,6 +395,7 @@ class _StudentsScreenState extends State<StudentsScreen> {
           ]),
         ),
       ]),
+    ),
     );
   }
 }
@@ -366,8 +404,18 @@ class _StudentsScreenState extends State<StudentsScreen> {
 class _StudentCard extends StatefulWidget {
   final Student student;
   final VoidCallback onTap;
+  final VoidCallback onLongPress;
   final VoidCallback onEdit;
-  const _StudentCard({required this.student, required this.onTap, required this.onEdit});
+  final bool selecting;
+  final bool picked;
+  const _StudentCard({
+    required this.student,
+    required this.onTap,
+    required this.onLongPress,
+    required this.onEdit,
+    this.selecting = false,
+    this.picked = false,
+  });
 
   @override
   State<_StudentCard> createState() => _StudentCardState();
@@ -396,9 +444,12 @@ class _StudentCardState extends State<_StudentCard> {
           clipBehavior: Clip.antiAlias,
           shape: RoundedRectangleBorder(
               borderRadius: r,
-              side: BorderSide(color: _hover ? NColors.emerald.withValues(alpha: 0.6) : t.colorScheme.outlineVariant)),
+              side: widget.picked
+                  ? const BorderSide(color: NColors.emerald, width: 2)
+                  : BorderSide(color: _hover ? NColors.emerald.withValues(alpha: 0.6) : t.colorScheme.outlineVariant)),
           child: InkWell(
             onTap: widget.onTap,
+            onLongPress: widget.onLongPress,
             child: Padding(
               padding: const EdgeInsets.fromLTRB(14, 14, 6, 14),
               child: Row(children: [
@@ -419,11 +470,14 @@ class _StudentCardState extends State<_StudentCard> {
                         style: TextStyle(fontSize: 12.5, color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
                   ]),
                 ),
-                IconButton(
-                  tooltip: tr('Düzenle'),
-                  icon: const Icon(Icons.edit_outlined, size: 18),
-                  onPressed: widget.onEdit,
-                ),
+                if (widget.selecting)
+                  Padding(padding: const EdgeInsets.all(10), child: SelectCheck(widget.picked))
+                else
+                  IconButton(
+                    tooltip: tr('Düzenle'),
+                    icon: const Icon(Icons.edit_outlined, size: 18),
+                    onPressed: widget.onEdit,
+                  ),
               ]),
             ),
           ),

@@ -28,6 +28,15 @@ class BankStore extends ChangeNotifier {
   final List<BankNote> notes = [];
   final List<Booklet> booklets = [];
 
+  /// Kurum logoları (Kütüphane > Logolar).
+  final List<BankLogo> logos = [];
+
+  /// Yeni kitapçıkta ve optik formda kullanılan logo (boş = ilk logo).
+  String? defaultLogoId;
+
+  /// Optik forma logo basılsın mı (Form yazdır penceresindeki seçim).
+  bool logoOnForms = false;
+
   /// Okuma parçaları (birden çok sorunun ortak metni / görseli).
   final List<BankPassage> passages = [];
 
@@ -84,6 +93,9 @@ class BankStore extends ChangeNotifier {
     questions.clear();
     notes.clear();
     booklets.clear();
+    logos.clear();
+    defaultLogoId = null;
+    logoOnForms = false;
     outcomeLists.clear();
     passages.clear();
     folders.clear();
@@ -109,6 +121,9 @@ class BankStore extends ChangeNotifier {
         'questions': questions.map((q) => q.toJson()).toList(),
         'notes': notes.map((n) => n.toJson()).toList(),
         'booklets': booklets.map((b) => b.toJson()).toList(),
+        if (logos.isNotEmpty) 'logos': logos.map((l) => l.toJson()).toList(),
+        if (defaultLogoId != null) 'defaultLogoId': defaultLogoId,
+        if (logoOnForms) 'logoOnForms': true,
         if (outcomeLists.isNotEmpty) 'outcomeLists': outcomeLists.map((l) => l.toJson()).toList(),
         if (passages.isNotEmpty) 'passages': passages.map((p) => p.toJson()).toList(),
         if (folders.isNotEmpty) 'folders': folders.map((f) => f.toJson()).toList(),
@@ -121,6 +136,9 @@ class BankStore extends ChangeNotifier {
     questions.addAll([for (final e in (j['questions'] as List? ?? [])) BankQuestion.fromJson((e as Map).cast<String, dynamic>())]);
     notes.addAll([for (final e in (j['notes'] as List? ?? [])) BankNote.fromJson((e as Map).cast<String, dynamic>())]);
     booklets.addAll([for (final e in (j['booklets'] as List? ?? [])) Booklet.fromJson((e as Map).cast<String, dynamic>())]);
+    logos.addAll([for (final e in (j['logos'] as List? ?? [])) BankLogo.fromJson((e as Map).cast<String, dynamic>())]);
+    defaultLogoId = j['defaultLogoId'] as String?;
+    logoOnForms = j['logoOnForms'] == true;
     outcomeLists.addAll([for (final e in (j['outcomeLists'] as List? ?? [])) OutcomeList.fromJson((e as Map).cast<String, dynamic>())]);
     passages.addAll([for (final e in (j['passages'] as List? ?? [])) BankPassage.fromJson((e as Map).cast<String, dynamic>())]);
     folders.addAll([for (final e in (j['folders'] as List? ?? [])) BankFolder.fromJson((e as Map).cast<String, dynamic>())]);
@@ -202,6 +220,7 @@ class BankStore extends ChangeNotifier {
         for (final p in passages) ?p.imageId,
         for (final n in notes) ...n.imageIds,
         for (final b in booklets) ?b.options.logoId,
+        for (final l in logos) l.imageId,
       };
 
   /// Hiçbir soruya ya da nota bağlı olmayan görselleri siler.
@@ -500,6 +519,48 @@ class BankStore extends ChangeNotifier {
 
   Booklet? bookletById(String? id) => id == null ? null : booklets.where((b) => b.id == id).firstOrNull;
 
+  // ———————————————————————————— Logolar
+
+  BankLogo? logoById(String? id) => id == null ? null : logos.where((l) => l.id == id).firstOrNull;
+
+  /// Varsayılan logo (seçilmediyse ilk logo).
+  BankLogo? get defaultLogo => logoById(defaultLogoId) ?? logos.firstOrNull;
+
+  /// Varsayılan logonun görseli.
+  Uint8List? get defaultLogoBytes => imageBytes(defaultLogo?.imageId);
+
+  /// Logoyu kütüphaneye ekler; ilk logo varsayılan olur.
+  Future<BankLogo> addLogo(Uint8List bytes, String name) async {
+    final l = BankLogo(id: newId('l'), name: name.trim(), imageId: await saveImage(bytes), created: DateTime.now());
+    logos.add(l);
+    defaultLogoId ??= l.id;
+    _changed();
+    return l;
+  }
+
+  void renameLogo(String id, String name) {
+    final i = logos.indexWhere((l) => l.id == id);
+    if (i < 0) return;
+    logos[i] = logos[i].copyWith(name: name.trim());
+    _changed();
+  }
+
+  void removeLogo(String id) {
+    logos.removeWhere((l) => l.id == id);
+    if (defaultLogoId == id) defaultLogoId = logos.firstOrNull?.id;
+    _changed();
+  }
+
+  void setDefaultLogo(String id) {
+    defaultLogoId = id;
+    _changed();
+  }
+
+  void setLogoOnForms(bool v) {
+    logoOnForms = v;
+    _changed();
+  }
+
   void upsertBooklet(Booklet b) {
     final i = booklets.indexWhere((x) => x.id == b.id);
     if (i < 0) {
@@ -562,6 +623,23 @@ class BankStore extends ChangeNotifier {
 
   void deleteOutcomeList(String id) {
     outcomeLists.removeWhere((l) => l.id == id);
+    _changed();
+  }
+
+  /// Seçilen kazanım listelerini kaldırır; [restoreOutcomeLists] geri koyar.
+  List<(int, OutcomeList)> removeOutcomeLists(Iterable<String> ids) {
+    final set = ids.toSet();
+    final removed = [for (var i = 0; i < outcomeLists.length; i++) if (set.contains(outcomeLists[i].id)) (i, outcomeLists[i])];
+    outcomeLists.removeWhere((l) => set.contains(l.id));
+    _changed();
+    return removed;
+  }
+
+  void restoreOutcomeLists(List<(int, OutcomeList)> removed) {
+    for (final (i, l) in removed) {
+      if (outcomeLists.any((x) => x.id == l.id)) continue;
+      outcomeLists.insert(i.clamp(0, outcomeLists.length), l);
+    }
     _changed();
   }
   List<String> get tags => _distinct([...questions.expand((q) => q.tags), ...notes.expand((n) => n.tags)]);
@@ -763,6 +841,10 @@ class BankStore extends ChangeNotifier {
       for (final q in qs) ...q.choiceImages.whereType<String>(),
       for (final p in ps) ?p.imageId,
       for (final n in ns) ...n.imageIds,
+      if (booklets && questionIds == null) ...[
+        for (final l in logos) l.imageId,
+        for (final b in this.booklets) ?b.options.logoId,
+      ],
     };
     final a = Archive();
     final json = utf8.encode(jsonEncode({
@@ -772,6 +854,7 @@ class BankStore extends ChangeNotifier {
       'notes': ns.map((n) => n.toJson()).toList(),
       if (ps.isNotEmpty) 'passages': ps.map((p) => p.toJson()).toList(),
       if (booklets && questionIds == null) 'booklets': this.booklets.map((b) => b.toJson()).toList(),
+      if (booklets && questionIds == null && logos.isNotEmpty) 'logos': logos.map((l) => l.toJson()).toList(),
     }));
     a.addFile(ArchiveFile('banka.json', json.length, json));
     for (final id in imgs) {
@@ -835,9 +918,20 @@ class BankStore extends ChangeNotifier {
       }
       nn++;
     }
+    for (final e in (j['logos'] as List? ?? [])) {
+      final l = BankLogo.fromJson((e as Map).cast<String, dynamic>());
+      final img = ids[l.imageId];
+      if (img == null || logos.any((x) => x.id == l.id)) continue;
+      logos.add(l.copyWith(imageId: img));
+      defaultLogoId ??= l.id;
+    }
     for (final e in (j['booklets'] as List? ?? [])) {
-      final b = Booklet.fromJson((e as Map).cast<String, dynamic>());
+      var b = Booklet.fromJson((e as Map).cast<String, dynamic>());
       if (booklets.any((x) => x.id == b.id)) continue;
+      if (b.options.logoId != null) {
+        final img = ids[b.options.logoId];
+        b = b.copyWith(options: img == null ? b.options.copyWith(clearLogo: true) : b.options.copyWith(logoId: img));
+      }
       booklets.add(b);
       nb++;
     }

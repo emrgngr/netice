@@ -26,6 +26,8 @@ import 'review_screen.dart';
 import 'deneme_screen.dart';
 import 'sections_screen.dart';
 import 'camera_scan_screen.dart';
+import 'bank/bank_widgets.dart' show bank;
+import 'bank/logos_tab.dart' show addLogoFromFile;
 import 'exam_settings_screen.dart';
 import 'grade_export_screen.dart';
 import 'id_fields_picker.dart';
@@ -39,6 +41,8 @@ import 'parent_send_screen.dart';
 import '../core/pro.dart';
 import 'sheet_image_screen.dart';
 import 'service_cards.dart' show PanelBoard, AutoGrid, LayoutToggle;
+import 'bulk_delete.dart';
+import 'select_delete.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'illustrations.dart';
@@ -189,6 +193,30 @@ class ExamScreen extends StatelessWidget {
                       title: Text(tr('Büyük kart (A4\'e 2 kart)')),
                       subtitle: Text(tr('1–2. sınıflar için iri daireler; kapalıysa A4\'e 4 kart basılır')),
                     ),
+                  if (!exam.kidForm)
+                    bank.logos.isEmpty
+                        ? ListTile(
+                            leading: const Icon(Icons.shield_outlined),
+                            title: Text(tr('Kurum logosu ekle')),
+                            subtitle: Text(tr('Logonuz formun üstüne basılabilir; Kütüphane › Logolar\'a kaydedilir')),
+                            trailing: const Icon(Icons.upload_rounded),
+                            onTap: () async {
+                              final l = await addLogoFromFile(ctx);
+                              if (l != null) {
+                                bank.setLogoOnForms(true);
+                                setSheet(() {});
+                              }
+                            },
+                          )
+                        : SwitchListTile(
+                            secondary: bank.defaultLogoBytes == null
+                                ? const Icon(Icons.shield_outlined)
+                                : SizedBox(width: 32, height: 32, child: Image.memory(bank.defaultLogoBytes!, fit: BoxFit.contain)),
+                            value: bank.logoOnForms,
+                            onChanged: (v) => setSheet(() => bank.setLogoOnForms(v)),
+                            title: Text(tr('Kurum logosunu bas')),
+                            subtitle: Text(tr('Formun üst bandına, kurum adıyla; okumayı etkilemez')),
+                          ),
                   ListTile(
                     leading: const Icon(Icons.description_outlined),
                     title: Text(tr('Boş öğrenci formu')),
@@ -269,6 +297,7 @@ class ExamScreen extends StatelessWidget {
       if (choice == null || !context.mounted) return;
       // Kodlanacak bilgiler pencerede değişmiş olabilir.
       final cur = store.examById(examId) ?? exam;
+      final logo = bank.logoOnForms && !exam.kidForm ? bank.defaultLogoBytes : null;
       final name = _safe(cur.name);
       switch (choice) {
         case 'named':
@@ -282,14 +311,14 @@ class ExamScreen extends StatelessWidget {
             context,
             title: tr('Öğrenci formları'),
             fileName: '${name}_optik_form.pdf',
-            build: () => buildClassFormsPdf(groups, school: store.reportSchool, alternateBooklets: alternate, bigCards: bigCards),
+            build: () => buildClassFormsPdf(groups, school: store.reportSchool, alternateBooklets: alternate, bigCards: bigCards, logo: logo),
           );
         case 'blank':
           await ReportPreviewScreen.open(
             context,
             title: tr('Boş optik form ({0} adet)', [copies]),
             fileName: '${name}_bos_form_$copies.pdf',
-            build: () => buildFormsPdf(cur, const [], blankCopies: copies, school: store.reportSchool, bigCards: bigCards),
+            build: () => buildFormsPdf(cur, const [], blankCopies: copies, school: store.reportSchool, bigCards: bigCards, logo: logo),
           );
         case 'mini':
           await ReportPreviewScreen.open(
@@ -303,14 +332,14 @@ class ExamScreen extends StatelessWidget {
             context,
             title: tr('Cevap anahtarı'),
             fileName: '${name}_cevap_anahtari.pdf',
-            build: () => buildAnswerKeyPdf(cur, school: store.reportSchool),
+            build: () => buildAnswerKeyPdf(cur, school: store.reportSchool, logo: logo),
           );
         case 'keyBlank':
           await ReportPreviewScreen.open(
             context,
             title: tr('Boş cevap anahtarı formu'),
             fileName: '${name}_bos_anahtar.pdf',
-            build: () => buildAnswerKeyPdf(cur, filled: false, school: store.reportSchool),
+            build: () => buildAnswerKeyPdf(cur, filled: false, school: store.reportSchool, logo: logo),
           );
       }
     }
@@ -498,12 +527,14 @@ class ExamScreen extends StatelessWidget {
             Tab(text: review > 0 ? '${tr('Kontrol')} ($review)' : tr('Kontrol')),
           ]),
         ),
-        floatingActionButton: FloatingActionButton.extended(
-          backgroundColor: NColors.buttonBg(Theme.of(context).brightness == Brightness.dark),
-          foregroundColor: NColors.buttonFg(Theme.of(context).brightness == Brightness.dark),
-          onPressed: () => Navigator.of(context).push(scanRoute(exam.id, fromExam: true)),
-          icon: const Icon(Icons.document_scanner_outlined),
-          label: Text(tr('Okut'), style: TextStyle(fontWeight: FontWeight.w700)),
+        floatingActionButton: HideWhileSelecting(
+          child: FloatingActionButton.extended(
+            backgroundColor: NColors.buttonBg(Theme.of(context).brightness == Brightness.dark),
+            foregroundColor: NColors.buttonFg(Theme.of(context).brightness == Brightness.dark),
+            onPressed: () => Navigator.of(context).push(scanRoute(exam.id, fromExam: true)),
+            icon: const Icon(Icons.document_scanner_outlined),
+            label: Text(tr('Okut'), style: TextStyle(fontWeight: FontWeight.w700)),
+          ),
         ),
         bottomNavigationBar: const AdBannerBar(AdPage.exam),
         body: Watermark(child: TabBarView(children: [
@@ -591,10 +622,23 @@ class _Action {
   _Action(this.icon, this.label, this.run);
 }
 
-class _ResultsTab extends StatelessWidget {
+class _ResultsTab extends StatefulWidget {
   final Exam exam;
   final List<Result> results;
   const _ResultsTab({required this.exam, required this.results});
+
+  @override
+  State<_ResultsTab> createState() => _ResultsTabState();
+}
+
+class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsTab, Sheet> {
+  Exam get exam => widget.exam;
+  List<Result> get results => widget.results;
+
+  Future<void> _deleteSelected() async {
+    final sheets = [for (final r in results) if (sel.has(r.sheet)) r.sheet];
+    if (await deleteSheetsFlow(context, exam, sheets) && mounted) sel.end();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -617,7 +661,20 @@ class _ResultsTab extends StatelessWidget {
     final wide = MediaQuery.sizeOf(context).width >= 900;
     final openMissing = exam.hasOpen ? results.where((r) => r.openMissing).length : 0;
     final absent = store.missingStudents(exam);
-    return LayoutBuilder(builder: (context, box) {
+    final order = [for (final r in sorted) r.sheet];
+    sel.prune(order);
+    return SelectionKeys<Sheet>(
+      sel: sel,
+      all: () => order,
+      onDelete: _deleteSelected,
+      bar: SelectionBar<Sheet>(
+        sel: sel,
+        all: order,
+        label: (n) => tr('{0} kâğıt seçildi', [n]),
+        onDelete: _deleteSelected,
+        margin: EdgeInsets.zero,
+      ),
+      child: LayoutBuilder(builder: (context, box) {
     final board = box.maxWidth >= 760;
     return PanelBoard(padding: const EdgeInsets.fromLTRB(20, 20, 20, 100), children: [
       if (absent.isNotEmpty)
@@ -759,13 +816,21 @@ class _ResultsTab extends StatelessWidget {
         ),
       ),
       ],
-      SectionTitle(tr('Öğrenciler'), full: true, trailing: board ? const LayoutToggle() : null),
+      SectionTitle(tr('Öğrenciler'),
+          full: true,
+          trailing: Row(mainAxisSize: MainAxisSize.min, children: [
+            if (!sel.active) SelectButton(sel, label: tr('Seç ve sil')),
+            if (board) const LayoutToggle(),
+          ])),
+
       // Masaüstünde her öğrenci ayrı yuvarlak kart; telefonda tek liste.
       Builder(builder: (context) {
         final tiles = [
           for (var i = 0; i < sorted.length; i++)
             ListTile(
-              leading: Container(
+              selected: sel.has(sorted[i].sheet),
+              selectedTileColor: NColors.emerald.withValues(alpha: 0.10),
+              leading: sel.active ? SizedBox(width: 34, child: Center(child: SelectCheck(sel.has(sorted[i].sheet)))) : Container(
                 width: 34,
                 height: 34,
                 alignment: Alignment.center,
@@ -785,7 +850,8 @@ class _ResultsTab extends StatelessWidget {
               subtitle: DybText(sorted[i].correct, sorted[i].wrong, sorted[i].blank),
               trailing: Text(fmt1(sorted[i].score),
                   style: t.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800, fontFeatures: tabular)),
-              onTap: () => showSheetDetail(context, exam, sorted[i]),
+              onTap: () => sel.tap(sorted[i].sheet, order, () => showSheetDetail(context, exam, sorted[i])),
+              onLongPress: () => sel.longPress(sorted[i].sheet),
             ),
         ];
         if (!board || !store.studentGrid) return Card(clipBehavior: Clip.antiAlias, child: Column(children: tiles));
@@ -796,7 +862,8 @@ class _ResultsTab extends StatelessWidget {
       }),
       const AdSlot.card(AdPage.exam, padding: EdgeInsets.only(top: 16)),
     ]);
-    });
+    }),
+    );
   }
 }
 

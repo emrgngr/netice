@@ -1270,6 +1270,31 @@ class BookletOptions {
   }
 }
 
+/// Kütüphanedeki kurum logosu (okul, kurs, akademi…). Kitapçık kapağına ve
+/// isteğe göre optik forma basılır.
+class BankLogo {
+  final String id;
+  final String name;
+
+  /// Soru bankası görsellerindeki kimliği (PNG ya da JPG).
+  final String imageId;
+  final DateTime created;
+
+  const BankLogo({required this.id, required this.name, required this.imageId, required this.created});
+
+  BankLogo copyWith({String? name, String? imageId}) =>
+      BankLogo(id: id, name: name ?? this.name, imageId: imageId ?? this.imageId, created: created);
+
+  Map<String, dynamic> toJson() => {'id': id, 'name': name, 'imageId': imageId, 'created': created.toIso8601String()};
+
+  factory BankLogo.fromJson(Map<String, dynamic> j) => BankLogo(
+        id: j['id'] as String? ?? '',
+        name: j['name'] as String? ?? '',
+        imageId: j['imageId'] as String? ?? '',
+        created: DateTime.tryParse(j['created'] as String? ?? '') ?? DateTime(2026),
+      );
+}
+
 /// Kaydedilmiş bir kitapçık (taslak ya da basılmış).
 class Booklet {
   final String id;

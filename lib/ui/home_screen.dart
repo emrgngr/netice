@@ -22,6 +22,8 @@ import 'illustrations.dart';
 import 'help_screen.dart';
 import 'bank/booklet_wizard_screen.dart';
 import 'bank/library_screen.dart';
+import 'bulk_delete.dart';
+import 'select_delete.dart';
 import 'rate_share.dart';
 import 'term_screen.dart';
 import '../core/updates.dart';
@@ -297,66 +299,9 @@ class _Dashboard extends StatefulWidget {
   State<_Dashboard> createState() => _DashboardState();
 }
 
-class _DashboardState extends State<_Dashboard> {
-  /// Son sınavlar listesinde silmek için seçilenler.
-  final _selected = <String>{};
-  bool _selecting = false;
-
-  void _toggle(String id) => setState(() {
-    if (!_selected.remove(id)) _selected.add(id);
-    if (_selected.isEmpty) _selecting = false;
-  });
-
-  void _endSelect() => setState(() {
-    _selecting = false;
-    _selected.clear();
-  });
-
+class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard, String> {
   Future<void> _deleteSelected() async {
-    final store = StoreScope.of(context);
-    final ids = _selected.where((id) => store.examById(id) != null).toSet();
-    if (ids.isEmpty) return;
-    final sheetCount = store.sheets.where((s) => ids.contains(s.examId)).length;
-    final ok = await showDialog<bool>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        title: Text(ids.length == 1 ? tr('Sınav silinsin mi?') : tr('{0} sınav silinsin mi?', [ids.length])),
-        content: Text(
-          tr(
-            'Seçilen sınavlar ve okunan {0} kâğıt silinir. Öğrencileriniz, sınıflarınız ve diğer sınavlarınız olduğu gibi kalır.',
-            [sheetCount],
-          ),
-        ),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('Vazgeç'))),
-          FilledButton.icon(
-            style: FilledButton.styleFrom(backgroundColor: Theme.of(ctx).colorScheme.error),
-            onPressed: () => Navigator.pop(ctx, true),
-            icon: const Icon(Icons.delete_outline_rounded),
-            label: Text(tr('Sil')),
-          ),
-        ],
-      ),
-    );
-    if (ok != true || !mounted) return;
-    final removed = store.removeExams(ids);
-    _endSelect();
-    final messenger = ScaffoldMessenger.of(context);
-    messenger.clearSnackBars();
-    final done = ids.length == 1 ? tr('Sınav silindi.') : tr('{0} sınav silindi.', [ids.length]);
-    final closed = messenger
-        .showSnackBar(
-          SnackBar(
-            content: Text(done),
-            duration: const Duration(seconds: 3),
-            persist: false,
-            action: SnackBarAction(label: tr('Geri al'), onPressed: () => store.restoreExams(removed)),
-          ),
-        )
-        .closed;
-    closed.then((reason) {
-      if (reason != SnackBarClosedReason.action) store.forgetRemoved();
-    });
+    if (await deleteExamsFlow(context, sel.picked) && mounted) sel.end();
   }
 
   @override
@@ -453,23 +398,14 @@ class _DashboardState extends State<_Dashboard> {
       final st = Analysis.examStats(e, rs);
       final review = store.sheetsOf(e.id).where((s) => s.needsReview).length;
       final total = store.studentsOf(e.className).length;
-      final picked = _selected.contains(e.id);
+      final picked = sel.has(e.id);
       return Card(
         clipBehavior: Clip.antiAlias,
-        shape: picked
-            ? RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(20),
-                side: const BorderSide(color: NColors.emerald, width: 2),
-              )
-            : null,
+        shape: selectedShape(picked),
         child: InkWell(
-          onTap: _selecting
-              ? () => _toggle(e.id)
-              : () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => ExamScreen(examId: e.id))),
-          onLongPress: () => setState(() {
-            _selecting = true;
-            _selected.add(e.id);
-          }),
+          onTap: () => sel.tap(e.id, [for (final x in store.exams) x.id],
+              () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => ExamScreen(examId: e.id)))),
+          onLongPress: () => sel.longPress(e.id),
           child: tile ? examTileBody(e, picked, rs, st, review, total) : Padding(
             padding: const EdgeInsets.fromLTRB(16, 14, 14, 14),
             child: Row(
@@ -554,37 +490,10 @@ class _DashboardState extends State<_Dashboard> {
       ]);
     }
 
+    sel.prune(store.exams.map((e) => e.id));
     final examsTitle = SectionTitle(
-      _selecting ? tr('{0} sınav seçildi', [_selected.length]) : tr('Son sınavlar'),
-      trailing: store.exams.isEmpty
-          ? null
-          : _selecting
-          ? Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                TextButton(
-                  onPressed: () => setState(() {
-                    if (_selected.length == store.exams.length) {
-                      _selected.clear();
-                    } else {
-                      _selected.addAll(store.exams.map((e) => e.id));
-                    }
-                  }),
-                  child: Text(_selected.length == store.exams.length ? tr('Seçimi kaldır') : tr('Tümünü seç')),
-                ),
-                IconButton(
-                  tooltip: tr('Seçilenleri sil'),
-                  onPressed: _selected.isEmpty ? null : _deleteSelected,
-                  icon: Icon(Icons.delete_outline_rounded, color: _selected.isEmpty ? null : t.colorScheme.error),
-                ),
-                IconButton(tooltip: tr('Vazgeç'), onPressed: _endSelect, icon: const Icon(Icons.close_rounded)),
-              ],
-            )
-          : TextButton.icon(
-              onPressed: () => setState(() => _selecting = true),
-              icon: const Icon(Icons.checklist_rounded, size: 18),
-              label: Text(tr('Seç ve sil')),
-            ),
+      sel.active ? tr('{0} sınav seçildi', [sel.count]) : tr('Son sınavlar'),
+      trailing: store.exams.isEmpty || sel.active ? null : SelectButton(sel, label: tr('Seç ve sil')),
     );
     final emptyCard = Card(
       child: EmptyState(
@@ -674,7 +583,18 @@ class _DashboardState extends State<_Dashboard> {
       ),
     );
 
-    return SafeArea(
+    return SelectionKeys<String>(
+      sel: sel,
+      all: () => [for (final e in store.exams) e.id],
+      onDelete: _deleteSelected,
+      bar: SelectionBar<String>(
+        sel: sel,
+        all: [for (final e in store.exams) e.id],
+        label: (n) => tr('{0} sınav seçildi', [n]),
+        onDelete: _deleteSelected,
+        margin: EdgeInsets.zero,
+      ),
+      child: SafeArea(
       child: CustomScrollView(
         slivers: [
           if (wide) ...[
@@ -867,6 +787,7 @@ class _DashboardState extends State<_Dashboard> {
           ],
         ],
       ),
+    ),
     );
   }
 }
