@@ -467,18 +467,18 @@
    "metin": "In the Auto-select window, enter the share of easy, medium and hard questions as percentages. They must add up to one hundred percent. Or tap one of the ready-made mixes, such as Balanced, Mostly easy or Selective. If you choose several subjects, you enter how many questions come from each subject. With the From lesson notes option, you can also add questions on the topics of the notes in your library."
   },
   {
-   "id": "kapak",
+   "id": "kitapcik_kapak",
    "tur": "ekran",
    "bolum": 4,
-   "baslik": "Kapak, logo ve yazı tipi",
+   "baslik": "Cover, logo and font",
    "adimlar": [
-    "Yedi kapak tasarımı",
-    "Kurum logosu kapakta ve başlıkta",
-    "Yazı tipi ve punto seçimi"
+    "Seven cover designs",
+    "Institution logo on the cover and header",
+    "Font and font size"
    ],
    "ekran": "k_kapak",
    "hedef": 0,
-   "metin": "Welcome to Netice Akademi. By the end of this training, you'll be able to use Netice from start to finish, even if you've never used it before. You'll learn everything from adding your class and preparing an exam to scanning sheets and creating report cards and end-of-term reports."
+   "metin": "In the Appearance step, open the Cover page. There are seven cover designs: Simple, Official, Modern, Exam center, Academy, University and Child-friendly. When you choose your institution's logo, it is printed both on the cover and in the header of the first page. In the same step you also set the font and the question font size."
   },
   {
    "id": "kitapcik_pdf",
@@ -1789,7 +1789,7 @@
  },
  "dil": "en",
  "_kaynak_ozet": {
-  "kapak": "f2f976f284",
+  "kapak": "39e3431412",
   "harita": "db7ba77f08",
   "b1": "4b997d8117",
   "kurulum": "ad207b697d",
@@ -1815,6 +1815,7 @@
   "yz_soru": "8ef22c1618",
   "sihirbaz": "556e3c2aa5",
   "zorluk_yuzde": "a00d48dca0",
+  "kitapcik_kapak": "7df6253124",
   "kitapcik_pdf": "d200c2d7a1",
   "anahtar_pdf": "eccf5723f6",
   "logolar": "3fd1d42b2b",

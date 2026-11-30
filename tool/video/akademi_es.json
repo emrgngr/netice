@@ -467,18 +467,18 @@
    "metin": "En la ventana Elegir automáticamente, escriba el porcentaje de preguntas fáciles, medias y difíciles; el total debe ser cien por ciento. Si prefiere, toque una proporción predefinida, como Equilibrado, Más fáciles o Selectivo. Si elige varias asignaturas, indica por separado cuántas preguntas habrá de cada una. Con la opción Desde apuntes también puede añadir preguntas de los temas de sus notas en la biblioteca."
   },
   {
-   "id": "kapak",
+   "id": "kitapcik_kapak",
    "tur": "ekran",
    "bolum": 4,
-   "baslik": "Kapak, logo ve yazı tipi",
+   "baslik": "Portada, logotipo y fuente",
    "adimlar": [
-    "Yedi kapak tasarımı",
-    "Kurum logosu kapakta ve başlıkta",
-    "Yazı tipi ve punto seçimi"
+    "Siete diseños de portada",
+    "Logotipo de la institución en la portada y el encabezado",
+    "Elección de fuente y tamaño"
    ],
    "ekran": "k_kapak",
    "hedef": 0,
-   "metin": "Bienvenido a Netice Akademi. Al terminar esta capacitación, podrás usar Netice de principio a fin, aunque nunca lo hayas usado antes: desde agregar tu grupo y preparar el examen hasta escanear las hojas y obtener las boletas y los informes de fin de periodo."
+   "metin": "En el paso Apariencia, abra la página de portada. Hay siete diseños de portada: Sencilla, Oficial, Moderna, Centro de exámenes, Academia, Universidad y Infantil. Al elegir el logotipo de su institución, se imprime tanto en la portada como en el encabezado de la primera página. En el mismo paso también elige la fuente y el tamaño de letra de las preguntas."
   },
   {
    "id": "kitapcik_pdf",
@@ -1789,7 +1789,7 @@
  },
  "dil": "es",
  "_kaynak_ozet": {
-  "kapak": "f2f976f284",
+  "kapak": "39e3431412",
   "harita": "db7ba77f08",
   "b1": "4b997d8117",
   "kurulum": "ad207b697d",
@@ -1815,6 +1815,7 @@
   "yz_soru": "8ef22c1618",
   "sihirbaz": "556e3c2aa5",
   "zorluk_yuzde": "a00d48dca0",
+  "kitapcik_kapak": "7df6253124",
   "kitapcik_pdf": "d200c2d7a1",
   "anahtar_pdf": "eccf5723f6",
   "logolar": "3fd1d42b2b",

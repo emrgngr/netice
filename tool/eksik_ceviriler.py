@@ -204,9 +204,15 @@ def akademi(dil, uyg):
     eski = yukle(yol)
     eski_s = {s['id']: s for s in eski.get('sahneler', [])}
     ozetler = eski.get('_kaynak_ozet', {})
+    kimlik = [sc['id'] for sc in tr['sahneler']]
+    ayni = sorted({k for k in kimlik if kimlik.count(k) > 1})
+    if ayni:  # aynı kimlik ses dosyalarını ve çeviri eşleşmesini karıştırır
+        raise SystemExit(f'akademi_tr.json: aynı sahne kimliği birden çok kez: {ayni}')
     isler = []
     for sc in tr['sahneler']:
         if sc['id'] in eski_s and ozetler.get(sc['id']) == _ozet(sc):
+            continue
+        if sc.get('pdf') == 'eokul_listesi':  # e-Okul yalnız Türkçede; aşağıda zaten çıkarılıyor
             continue
         for alan in ('metin', 'baslik', 'alt', 'sinav', 'ogrenci'):
             if isinstance(sc.get(alan), str) and sc[alan]:
