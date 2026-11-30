@@ -26,6 +26,8 @@ import 'review_screen.dart';
 import 'deneme_screen.dart';
 import 'sections_screen.dart';
 import 'camera_scan_screen.dart';
+import 'bank/bank_widgets.dart' show bank;
+import 'bank/logos_tab.dart' show addLogoFromFile;
 import 'exam_settings_screen.dart';
 import 'grade_export_screen.dart';
 import 'id_fields_picker.dart';
@@ -189,6 +191,30 @@ class ExamScreen extends StatelessWidget {
                       title: Text(tr('Büyük kart (A4\'e 2 kart)')),
                       subtitle: Text(tr('1–2. sınıflar için iri daireler; kapalıysa A4\'e 4 kart basılır')),
                     ),
+                  if (!exam.kidForm)
+                    bank.logos.isEmpty
+                        ? ListTile(
+                            leading: const Icon(Icons.shield_outlined),
+                            title: Text(tr('Kurum logosu ekle')),
+                            subtitle: Text(tr('Logonuz formun üstüne basılabilir; Kütüphane › Logolar\'a kaydedilir')),
+                            trailing: const Icon(Icons.upload_rounded),
+                            onTap: () async {
+                              final l = await addLogoFromFile(ctx);
+                              if (l != null) {
+                                bank.setLogoOnForms(true);
+                                setSheet(() {});
+                              }
+                            },
+                          )
+                        : SwitchListTile(
+                            secondary: bank.defaultLogoBytes == null
+                                ? const Icon(Icons.shield_outlined)
+                                : SizedBox(width: 32, height: 32, child: Image.memory(bank.defaultLogoBytes!, fit: BoxFit.contain)),
+                            value: bank.logoOnForms,
+                            onChanged: (v) => setSheet(() => bank.setLogoOnForms(v)),
+                            title: Text(tr('Kurum logosunu bas')),
+                            subtitle: Text(tr('Formun üst bandına, kurum adıyla; okumayı etkilemez')),
+                          ),
                   ListTile(
                     leading: const Icon(Icons.description_outlined),
                     title: Text(tr('Boş öğrenci formu')),
@@ -269,6 +295,7 @@ class ExamScreen extends StatelessWidget {
       if (choice == null || !context.mounted) return;
       // Kodlanacak bilgiler pencerede değişmiş olabilir.
       final cur = store.examById(examId) ?? exam;
+      final logo = bank.logoOnForms && !exam.kidForm ? bank.defaultLogoBytes : null;
       final name = _safe(cur.name);
       switch (choice) {
         case 'named':
@@ -282,14 +309,14 @@ class ExamScreen extends StatelessWidget {
             context,
             title: tr('Öğrenci formları'),
             fileName: '${name}_optik_form.pdf',
-            build: () => buildClassFormsPdf(groups, school: store.reportSchool, alternateBooklets: alternate, bigCards: bigCards),
+            build: () => buildClassFormsPdf(groups, school: store.reportSchool, alternateBooklets: alternate, bigCards: bigCards, logo: logo),
           );
         case 'blank':
           await ReportPreviewScreen.open(
             context,
             title: tr('Boş optik form ({0} adet)', [copies]),
             fileName: '${name}_bos_form_$copies.pdf',
-            build: () => buildFormsPdf(cur, const [], blankCopies: copies, school: store.reportSchool, bigCards: bigCards),
+            build: () => buildFormsPdf(cur, const [], blankCopies: copies, school: store.reportSchool, bigCards: bigCards, logo: logo),
           );
         case 'mini':
           await ReportPreviewScreen.open(
@@ -303,14 +330,14 @@ class ExamScreen extends StatelessWidget {
             context,
             title: tr('Cevap anahtarı'),
             fileName: '${name}_cevap_anahtari.pdf',
-            build: () => buildAnswerKeyPdf(cur, school: store.reportSchool),
+            build: () => buildAnswerKeyPdf(cur, school: store.reportSchool, logo: logo),
           );
         case 'keyBlank':
           await ReportPreviewScreen.open(
             context,
             title: tr('Boş cevap anahtarı formu'),
             fileName: '${name}_bos_anahtar.pdf',
-            build: () => buildAnswerKeyPdf(cur, filled: false, school: store.reportSchool),
+            build: () => buildAnswerKeyPdf(cur, filled: false, school: store.reportSchool, logo: logo),
           );
       }
     }
