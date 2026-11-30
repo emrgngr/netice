@@ -181,6 +181,24 @@
    "metin": "İbtidai sinif müəllimindən universitet müəlliminə, polis akademiyasından hərbi məktəblərə, kurslardan evdə imtahana hazırlaşan şagirdlərə qədər hamı üçün. On beş dildə, hər ölkənin qiymət sistemi ilə işləyir; kiçik şagirdlər üçün rəngli şablonlar da var."
   },
   {
+   "id": "telefonsuz",
+   "tur": "masaustu",
+   "ust": "Telefonsuz təhsil müəssisələri",
+   "baslik": "Ağıllı telefon olmadan da tam işləyir",
+   "faydalar": [
+    "Skan edilmiş PDF-dən toplu oxuma",
+    "Nəticələr kağızda: toplu karne çapı",
+    "Təhlil ağıllı lövhədə, ad göstərilmədən"
+   ],
+   "rozetler": [
+    "Hərbi məktəblər",
+    "Polis akademiyaları",
+    "Jandarma məktəbləri"
+   ],
+   "ekran": "masaustu:analiz",
+   "metin": "Hərbi məktəblərdə, polis akademiyalarında və jandarma məktəblərində tələbələr ağıllı telefondan istifadə etmir. Netice burada da tam işləyir. Formaları müəssisənin skanerində skan edin, kompüter hamısını birdən oxusun. Nəticələri toplu çap edib paylayın, təhlili ağıllı lövhədə siniflə birlikdə nəzərdən keçirin. İnternet və hesab lazım deyil."
+  },
+  {
    "id": "guven",
    "tur": "guven",
    "ust": "Etibar",

@@ -11,6 +11,8 @@ Kapsam (yalnız eksik ya da boş bırakılmış metinler çevrilir, var olanlara
     sahnenin sesi ses_<dil>.json / kilavuz_ses_<dil>.json'da "elevenlabs" yapılır.
   * --akademi: Netice Akademi senaryosu tool/video/akademi_tr.json -> akademi_<dil>.json
     (yalnız yeni ya da Türkçesi değişen sahneler).
+  * Eğitim ve tanıtım videosu (tool/video/egitim_<dil>.json) bu araçla çevrilmez; yeni sahne
+    15 dilin dosyasına elle eklenir.
 
 Düğme ve ekran adları uygulamanın kendi çevirisiyle aynı yazılsın diye her istekte
 l10n/<dil>.json'dan bir sözlük gönderilir. Gerekenler: ANTHROPIC_API_KEY.
@@ -202,9 +204,15 @@ def akademi(dil, uyg):
     eski = yukle(yol)
     eski_s = {s['id']: s for s in eski.get('sahneler', [])}
     ozetler = eski.get('_kaynak_ozet', {})
+    kimlik = [sc['id'] for sc in tr['sahneler']]
+    ayni = sorted({k for k in kimlik if kimlik.count(k) > 1})
+    if ayni:  # aynı kimlik ses dosyalarını ve çeviri eşleşmesini karıştırır
+        raise SystemExit(f'akademi_tr.json: aynı sahne kimliği birden çok kez: {ayni}')
     isler = []
     for sc in tr['sahneler']:
         if sc['id'] in eski_s and ozetler.get(sc['id']) == _ozet(sc):
+            continue
+        if sc.get('pdf') == 'eokul_listesi':  # e-Okul yalnız Türkçede; aşağıda zaten çıkarılıyor
             continue
         for alan in ('metin', 'baslik', 'alt', 'sinav', 'ogrenci'):
             if isinstance(sc.get(alan), str) and sc[alan]:
@@ -248,11 +256,12 @@ def akademi(dil, uyg):
                              for i in range(len(b['ogrenecekler']))]
     if tr.get('sunum'):
         out['sunum'] = {k: c.get(f'_s|{k}') or eski.get('sunum', {}).get(k, v) for k, v in tr['sunum'].items()}
+    eski_album = {x[0]: x[1] for x in eski.get('album') or []}  # e-Okul süzüldüğü için sıra değil rapor adıyla
     for i, a in enumerate(out.get('album') or []):
         if f'_a|{i}' in c:
             a[1] = c[f'_a|{i}']
-        elif i < len(eski.get('album') or []):
-            a[1] = eski['album'][i][1]
+        elif a[0] in eski_album:
+            a[1] = eski_album[a[0]]
     yeni = []
     for sc in out['sahneler']:
         sid = sc['id']

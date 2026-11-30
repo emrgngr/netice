@@ -467,18 +467,18 @@
    "metin": "In the Auto-select window, enter the share of easy, medium and hard questions as percentages. They must add up to one hundred percent. Or tap one of the ready-made mixes, such as Balanced, Mostly easy or Selective. If you choose several subjects, you enter how many questions come from each subject. With the From lesson notes option, you can also add questions on the topics of the notes in your library. With several subjects, you can also give each subject its own difficulty mix."
   },
   {
-   "id": "kapak",
+   "id": "kitapcik_kapak",
    "tur": "ekran",
    "bolum": 4,
-   "baslik": "Kapak, logo ve yazı tipi",
+   "baslik": "Cover, logo and font",
    "adimlar": [
-    "Yedi kapak tasarımı",
-    "Kurum logosu kapakta ve başlıkta",
-    "Yazı tipi ve punto seçimi"
+    "Seven cover designs",
+    "Institution logo on the cover and header",
+    "Font and font size"
    ],
    "ekran": "k_kapak",
    "hedef": 0,
-   "metin": "Welcome to Netice Akademi. By the end of this training, you'll be able to use Netice from start to finish, even if you've never used it before. You'll learn everything from adding your class and preparing an exam to scanning sheets and creating report cards and end-of-term reports."
+   "metin": "In the Appearance step, open the Cover page. There are seven cover designs: Simple, Official, Modern, Exam center, Academy, University and Child-friendly. When you choose your institution's logo, it is printed both on the cover and in the header of the first page. In the same step you also set the font and the question font size."
   },
   {
    "id": "kitapcik_pdf",
@@ -1555,6 +1555,19 @@
    "metin": "When you build a booklet on the computer, you pick questions on the left and preview them instantly on the right. You can also scan the PDFs from your scanner in bulk on the computer."
   },
   {
+   "id": "telefonsuz",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Institutions where smartphones are not used",
+   "adimlar": [
+    "Read forms from a scanned PDF",
+    "Hand out results with bulk printing",
+    "Review analysis on the smart board, no names"
+   ],
+   "ekran": "analiz",
+   "metin": "At military schools, police academies, police vocational colleges and gendarmerie schools, students don't use smartphones. Everything in Netice is done on a computer. When you choose the institution type in Institution details, ready-made letterheads, ranks and group names such as company or platoon are filled in. Scan the answer sheets as a multi-page PDF with the institution's scanner; Netice on the computer reads each page as a separate sheet. Print the results as one PDF with Bulk document printing and hand them out. On a smart board running Windows, or a computer connected to the board, open the analysis screen and review the question-by-question results with the class without showing names. No internet or account needed; the data stays on the institution's computer."
+  },
+  {
    "id": "yedek",
    "tur": "ekran",
    "bolum": 12,
@@ -1776,7 +1789,7 @@
  },
  "dil": "en",
  "_kaynak_ozet": {
-  "kapak": "f2f976f284",
+  "kapak": "39e3431412",
   "harita": "db7ba77f08",
   "b1": "4b997d8117",
   "kurulum": "ad207b697d",
@@ -1802,6 +1815,7 @@
   "yz_soru": "8ef22c1618",
   "sihirbaz": "556e3c2aa5",
   "zorluk_yuzde": "5387d7878a",
+  "kitapcik_kapak": "7df6253124",
   "kitapcik_pdf": "d200c2d7a1",
   "anahtar_pdf": "eccf5723f6",
   "logolar": "3fd1d42b2b",
@@ -1859,6 +1873,7 @@
   "b12": "d6388fdb79",
   "masaustu": "40dee4eb84",
   "masaustu_kitapcik": "d0a8dda9df",
+  "telefonsuz": "791d3f3c82",
   "yedek": "33e8440eb6",
   "yazi_tipi": "99c3af39c2",
   "rozet": "a255b0d353",

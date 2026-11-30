@@ -42,11 +42,13 @@ def gerekli():
         if (isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id == 'T' and n.args
                 and isinstance(n.args[0], ast.Constant) and isinstance(n.args[0].value, str)):
             yield n.args[0].value
-    # Döngüyle çevrilenler: arka kapak kartları ve özellik etiketleri.
-    import kilavuz_pdf as K
-    for _, baslik, metin in K.ARKA_KARTLAR:
-        yield baslik
-        yield metin
+    # Döngüyle çevrilenler: arka kapak kartları ve özellik etiketleri. kilavuz_pdf içe aktarılmaz
+    # (reportlab ve build/ ekran görüntüleri gerekir); liste kaynaktan okunur.
+    for n in agac.body:
+        if isinstance(n, ast.Assign) and any(getattr(t, 'id', '') == 'ARKA_KARTLAR' for t in n.targets):
+            for _, baslik, metin in ast.literal_eval(n.value):
+                yield baslik
+                yield metin
     yield from ('Telefonla optik okuma', 'Otomatik analiz ve karne', 'İnternetsiz çalışır', 'Kayıt gerekmez')
 
 
