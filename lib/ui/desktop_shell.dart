@@ -12,6 +12,8 @@ import 'new_exam_screen.dart';
 import 'pro_screen.dart';
 import 'section_icons.dart';
 import 'social_links.dart';
+import 'bulk_delete.dart';
+import 'select_delete.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -377,7 +379,11 @@ class DesktopExamsWorkspace extends StatefulWidget {
   State<DesktopExamsWorkspace> createState() => _DesktopExamsWorkspaceState();
 }
 
-class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> {
+class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> with SelectableState<DesktopExamsWorkspace, String> {
+  Future<void> _deleteSelected() async {
+    if (await deleteExamsFlow(context, sel.picked) && mounted) sel.end();
+  }
+
   String? _selectedId;
   String _query = '';
   int _filter = 0; // 0 tümü, 1 bu hafta, 2 kontrol bekleyen
@@ -398,6 +404,8 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> {
           e,
     ];
     final selected = store.examById(_selectedId ?? '') ?? (store.exams.isEmpty ? null : store.exams.first);
+    final order = [for (final e in exams) e.id];
+    sel.prune(store.exams.map((e) => e.id));
 
     final listBg = dark ? const Color(0xFF101B3E) : Colors.white;
     final line = t.colorScheme.outlineVariant;
@@ -422,6 +430,13 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> {
                     style: t.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w800, letterSpacing: -0.4),
                   ),
                 ),
+                if (store.exams.isNotEmpty)
+                  IconButton(
+                    tooltip: tr('Seç ve sil (Ctrl ya da Shift ile tıklayın)'),
+                    onPressed: sel.active ? sel.end : sel.start,
+                    isSelected: sel.active,
+                    icon: const Icon(Icons.checklist_rounded),
+                  ),
                 IconButton.filled(
                   style: IconButton.styleFrom(
                     backgroundColor: NColors.buttonBg(dark),
@@ -461,6 +476,17 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> {
               ],
             ),
           ),
+          if (sel.active)
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 10),
+              child: SelectionBar<String>(
+                sel: sel,
+                all: [for (final e in exams) e.id],
+                label: (n) => tr('{0} sınav seçildi', [n]),
+                onDelete: _deleteSelected,
+                margin: const EdgeInsets.only(bottom: 6),
+              ),
+            ),
           Expanded(
             child: exams.isEmpty
                 ? Center(
@@ -482,7 +508,8 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> {
                       final mean = rs.isEmpty ? null : Analysis.examStats(e, rs).mean / e.rule.maxScore * 100;
                       final total = store.studentsOf(e.className).length;
                       final review = reviewOf(e);
-                      final on = selected?.id == e.id;
+                      final picked = sel.has(e.id);
+                      final on = sel.active ? picked : selected?.id == e.id;
                       final c = mean == null
                           ? NColors.gray
                           : mean >= 70
@@ -495,7 +522,8 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> {
                           borderRadius: BorderRadius.circular(14),
                           clipBehavior: Clip.antiAlias,
                           child: InkWell(
-                            onTap: () => setState(() => _selectedId = e.id),
+                            onTap: () => sel.tap(e.id, order, () => setState(() => _selectedId = e.id)),
+                            onLongPress: () => sel.longPress(e.id),
                             child: Container(
                               decoration: on
                                   ? const BoxDecoration(
@@ -505,6 +533,7 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> {
                               padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
                               child: Row(
                                 children: [
+                                  if (sel.active) ...[SelectCheck(picked), const SizedBox(width: 10)],
                                   Container(
                                     width: 44,
                                     height: 44,
@@ -606,11 +635,16 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> {
             ),
           );
 
-    return Row(
-      children: [
-        list,
-        Expanded(child: ClipRect(child: detail)),
-      ],
+    return SelectionKeys<String>(
+      sel: sel,
+      all: () => order,
+      onDelete: _deleteSelected,
+      child: Row(
+        children: [
+          list,
+          Expanded(child: ClipRect(child: detail)),
+        ],
+      ),
     );
   }
 

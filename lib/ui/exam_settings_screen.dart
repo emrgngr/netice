@@ -8,6 +8,7 @@ import 'pro_screen.dart';
 import 'rubric_screen.dart';
 import 'sections_screen.dart';
 import 'bank/bank_widgets.dart' show SuggestField, bank;
+import 'bulk_delete.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'template_screen.dart';
@@ -259,25 +260,8 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
   }
 
   Future<void> _delete() async {
-    final ok = await showDialog<bool>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        title: Text(tr('Sınav silinsin mi?')),
-        content: Text(tr('"{0}" ve okunan tüm kâğıtları kalıcı olarak silinecek.', [_exam.name])),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('Vazgeç'))),
-          FilledButton(
-            style: FilledButton.styleFrom(backgroundColor: NColors.coral, foregroundColor: Colors.white),
-            onPressed: () => Navigator.pop(ctx, true),
-            child: Text(tr('Sil')),
-          ),
-        ],
-      ),
-    );
-    if (ok != true || !mounted) return;
     final nav = Navigator.of(context);
-    StoreScope.of(context).deleteExam(_exam.id);
-    nav.popUntil((r) => r.isFirst);
+    if (await deleteExamsFlow(context, [_exam.id])) nav.popUntil((r) => r.isFirst);
   }
 
   @override

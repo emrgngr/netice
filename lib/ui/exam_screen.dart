@@ -41,6 +41,8 @@ import 'parent_send_screen.dart';
 import '../core/pro.dart';
 import 'sheet_image_screen.dart';
 import 'service_cards.dart' show PanelBoard, AutoGrid, LayoutToggle;
+import 'bulk_delete.dart';
+import 'select_delete.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'illustrations.dart';
@@ -525,12 +527,14 @@ class ExamScreen extends StatelessWidget {
             Tab(text: review > 0 ? '${tr('Kontrol')} ($review)' : tr('Kontrol')),
           ]),
         ),
-        floatingActionButton: FloatingActionButton.extended(
-          backgroundColor: NColors.buttonBg(Theme.of(context).brightness == Brightness.dark),
-          foregroundColor: NColors.buttonFg(Theme.of(context).brightness == Brightness.dark),
-          onPressed: () => Navigator.of(context).push(scanRoute(exam.id, fromExam: true)),
-          icon: const Icon(Icons.document_scanner_outlined),
-          label: Text(tr('Okut'), style: TextStyle(fontWeight: FontWeight.w700)),
+        floatingActionButton: HideWhileSelecting(
+          child: FloatingActionButton.extended(
+            backgroundColor: NColors.buttonBg(Theme.of(context).brightness == Brightness.dark),
+            foregroundColor: NColors.buttonFg(Theme.of(context).brightness == Brightness.dark),
+            onPressed: () => Navigator.of(context).push(scanRoute(exam.id, fromExam: true)),
+            icon: const Icon(Icons.document_scanner_outlined),
+            label: Text(tr('Okut'), style: TextStyle(fontWeight: FontWeight.w700)),
+          ),
         ),
         bottomNavigationBar: const AdBannerBar(AdPage.exam),
         body: Watermark(child: TabBarView(children: [
@@ -618,10 +622,23 @@ class _Action {
   _Action(this.icon, this.label, this.run);
 }
 
-class _ResultsTab extends StatelessWidget {
+class _ResultsTab extends StatefulWidget {
   final Exam exam;
   final List<Result> results;
   const _ResultsTab({required this.exam, required this.results});
+
+  @override
+  State<_ResultsTab> createState() => _ResultsTabState();
+}
+
+class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsTab, Sheet> {
+  Exam get exam => widget.exam;
+  List<Result> get results => widget.results;
+
+  Future<void> _deleteSelected() async {
+    final sheets = [for (final r in results) if (sel.has(r.sheet)) r.sheet];
+    if (await deleteSheetsFlow(context, exam, sheets) && mounted) sel.end();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -644,7 +661,20 @@ class _ResultsTab extends StatelessWidget {
     final wide = MediaQuery.sizeOf(context).width >= 900;
     final openMissing = exam.hasOpen ? results.where((r) => r.openMissing).length : 0;
     final absent = store.missingStudents(exam);
-    return LayoutBuilder(builder: (context, box) {
+    final order = [for (final r in sorted) r.sheet];
+    sel.prune(order);
+    return SelectionKeys<Sheet>(
+      sel: sel,
+      all: () => order,
+      onDelete: _deleteSelected,
+      bar: SelectionBar<Sheet>(
+        sel: sel,
+        all: order,
+        label: (n) => tr('{0} kâğıt seçildi', [n]),
+        onDelete: _deleteSelected,
+        margin: EdgeInsets.zero,
+      ),
+      child: LayoutBuilder(builder: (context, box) {
     final board = box.maxWidth >= 760;
     return PanelBoard(padding: const EdgeInsets.fromLTRB(20, 20, 20, 100), children: [
       if (absent.isNotEmpty)
@@ -786,13 +816,21 @@ class _ResultsTab extends StatelessWidget {
         ),
       ),
       ],
-      SectionTitle(tr('Öğrenciler'), full: true, trailing: board ? const LayoutToggle() : null),
+      SectionTitle(tr('Öğrenciler'),
+          full: true,
+          trailing: Row(mainAxisSize: MainAxisSize.min, children: [
+            if (!sel.active) SelectButton(sel, label: tr('Seç ve sil')),
+            if (board) const LayoutToggle(),
+          ])),
+
       // Masaüstünde her öğrenci ayrı yuvarlak kart; telefonda tek liste.
       Builder(builder: (context) {
         final tiles = [
           for (var i = 0; i < sorted.length; i++)
             ListTile(
-              leading: Container(
+              selected: sel.has(sorted[i].sheet),
+              selectedTileColor: NColors.emerald.withValues(alpha: 0.10),
+              leading: sel.active ? SizedBox(width: 34, child: Center(child: SelectCheck(sel.has(sorted[i].sheet)))) : Container(
                 width: 34,
                 height: 34,
                 alignment: Alignment.center,
@@ -812,7 +850,8 @@ class _ResultsTab extends StatelessWidget {
               subtitle: DybText(sorted[i].correct, sorted[i].wrong, sorted[i].blank),
               trailing: Text(fmt1(sorted[i].score),
                   style: t.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800, fontFeatures: tabular)),
-              onTap: () => showSheetDetail(context, exam, sorted[i]),
+              onTap: () => sel.tap(sorted[i].sheet, order, () => showSheetDetail(context, exam, sorted[i])),
+              onLongPress: () => sel.longPress(sorted[i].sheet),
             ),
         ];
         if (!board || !store.studentGrid) return Card(clipBehavior: Clip.antiAlias, child: Column(children: tiles));
@@ -823,7 +862,8 @@ class _ResultsTab extends StatelessWidget {
       }),
       const AdSlot.card(AdPage.exam, padding: EdgeInsets.only(top: 16)),
     ]);
-    });
+    }),
+    );
   }
 }
 
