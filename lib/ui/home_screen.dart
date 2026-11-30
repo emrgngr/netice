@@ -364,18 +364,17 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
             children: [
               Row(
                 children: [
+                  if (sel.active) ...[SelectCheck(picked), const SizedBox(width: 10)],
                   Container(
                     width: 44,
                     height: 44,
                     decoration: BoxDecoration(
-                      gradient: picked ? emeraldGradient : NDesign.heroOf(context),
+                      gradient: NDesign.heroOf(context),
                       borderRadius: BorderRadius.circular(14),
                     ),
                     alignment: Alignment.center,
-                    child: picked
-                        ? const Icon(Icons.check_rounded, color: Colors.white)
-                        : Text(e.className.isEmpty ? '–' : e.className,
-                            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13)),
+                    child: Text(e.className.isEmpty ? '–' : e.className,
+                        style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13)),
                   ),
                   const Spacer(),
                   if (rs.isNotEmpty) ScoreRing(value: st.mean / e.rule.maxScore * 100, size: 50),
@@ -410,20 +409,19 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
             padding: const EdgeInsets.fromLTRB(16, 14, 14, 14),
             child: Row(
               children: [
+                if (sel.active) ...[SelectCheck(picked), const SizedBox(width: 12)],
                 Container(
                   width: 46,
                   height: 46,
                   decoration: BoxDecoration(
-                    gradient: picked ? emeraldGradient : NDesign.heroOf(context),
+                    gradient: NDesign.heroOf(context),
                     borderRadius: BorderRadius.circular(14),
                   ),
                   alignment: Alignment.center,
-                  child: picked
-                      ? const Icon(Icons.check_rounded, color: Colors.white)
-                      : Text(
-                          e.className.isEmpty ? '–' : e.className,
-                          style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13),
-                        ),
+                  child: Text(
+                    e.className.isEmpty ? '–' : e.className,
+                    style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13),
+                  ),
                 ),
                 const SizedBox(width: 14),
                 Expanded(

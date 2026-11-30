@@ -469,6 +469,11 @@ class _QuestionsTabState extends State<QuestionsTab> with _BankListener {
               PopupMenuItem(value: _Sort.difficulty, child: Text(tr('Kolaydan zora'))),
             ],
           ),
+          IconButton(
+            tooltip: _sel.isEmpty ? tr('Seç') : tr('Seçimi kaldır'),
+            icon: Icon(_sel.isEmpty ? Icons.checklist_rounded : Icons.checklist_rtl_rounded),
+            onPressed: list.isEmpty ? null : () => setState(() => _sel.isEmpty ? _sel.add(list.first.id) : _sel.clear()),
+          ),
         ]),
       ),
       SizedBox(
@@ -637,9 +642,8 @@ class QuestionCard extends StatelessWidget {
                 child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   if (selecting)
                     Padding(
-                      padding: const EdgeInsets.only(right: 8),
-                      child: Icon(selected ? Icons.check_circle_rounded : Icons.radio_button_unchecked_rounded,
-                          color: selected ? NColors.emerald : muted),
+                      padding: const EdgeInsetsDirectional.only(end: 10, top: 2),
+                      child: SelectCheck(selected),
                     ),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -1131,6 +1135,7 @@ class NoteCard extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsetsDirectional.fromSTEB(12, 10, 4, 10),
           child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            if (selecting) Padding(padding: const EdgeInsetsDirectional.only(end: 10, top: 8), child: SelectCheck(selected)),
             IconBadge(originIcon(n.type), color: c, size: 42),
             const SizedBox(width: 12),
             Expanded(
@@ -1170,12 +1175,7 @@ class NoteCard extends StatelessWidget {
                 ],
               ]),
             ),
-            if (selecting)
-              Padding(
-                padding: const EdgeInsets.all(10),
-                child: Icon(selected ? Icons.check_circle_rounded : Icons.radio_button_unchecked_rounded, color: selected ? NColors.emerald : null),
-              )
-            else
+            if (!selecting)
               PopupMenuButton<String>(
                 tooltip: tr('Seçenekler'),
                 icon: Icon(Icons.more_vert_rounded, color: muted),
