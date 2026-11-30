@@ -93,6 +93,10 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   /// efekt ilk göründüğü anda kısa bir takılma yapıyordu (özellikle Windows).
   bool _warm = true;
 
+  /// Ön ısıtmada çizilen anlar.
+  List<double> get _warmTimes =>
+      (widget.style ?? SplashScreen.defaultStyle) == 'klasik' ? const [0.8] : const [0.12, 0.45, 0.53, 0.8];
+
   @override
   void initState() {
     super.initState();
@@ -174,7 +178,12 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
         builder: (context, _) => Stack(fit: StackFit.expand, children: [
           _scene(_c.value, p, ink),
           // Efektleri önceden hazırlamak için (bkz. [_warm]); göz fark etmez.
-          if (_warm) IgnorePointer(child: Opacity(opacity: 0.01, child: _scene(0.8, p, ink))),
+          // Sahnenin her evresi (giriş saydamlığı, tarama ışığı, harf etiketleri,
+          // "Okundu" rozeti, ışık şeridi, yazı) ayrı anlarda göründüğü için
+          // hepsi ayrı ayrı ısıtılır.
+          if (_warm)
+            for (final w in _warmTimes)
+              IgnorePointer(child: Opacity(opacity: 0.01, child: _scene(w, p, ink))),
         ]),
       ),
     );
@@ -257,28 +266,6 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
                           color: ink.withValues(alpha: 0.6))),
                 ),
               ]),
-            ),
-            Positioned(
-              left: 24,
-              right: 24,
-              bottom: 64,
-              child: Opacity(
-                opacity: seg(0.74, 0.92) * (1 - out),
-                child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-                  Icon(Icons.lock_outline_rounded, size: 13, color: ink.withValues(alpha: 0.5)),
-                  const SizedBox(width: 6),
-                  Flexible(
-                    child: Text([tr('Çevrimdışı çalışır · Verileriniz bu cihazda kalır'), tr('Üçüncü taraf reklam yok · Sizi izleyen reklam ağı yok')].join('\n'),
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                            fontFamily: 'PlusJakartaSans',
-                            fontSize: 12,
-                            height: 1.5,
-                            fontWeight: FontWeight.w600,
-                            color: ink.withValues(alpha: 0.5))),
-                  ),
-                ]),
-              ),
             ),
             Positioned(
               left: 0,

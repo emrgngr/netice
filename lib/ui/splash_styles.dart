@@ -236,25 +236,9 @@ class SplashScene extends StatelessWidget {
   }
 
   Widget _footer(Size s, Color ink, Color bar, {double alpha = 0.5}) {
+    // Yalnız ince ilerleme çizgisi (alt bilgi yazısı kullanıcı isteğiyle kaldırıldı).
     final out = seg(0.95, 1.0);
     return Stack(children: [
-      Positioned(
-        left: 24,
-        right: 24,
-        bottom: 64,
-        child: Opacity(
-          opacity: seg(0.74, 0.92) * (1 - out),
-          child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-            Icon(Icons.lock_outline_rounded, size: 13, color: ink.withValues(alpha: alpha)),
-            const SizedBox(width: 6),
-            Flexible(
-              child: Text([tr('Çevrimdışı çalışır · Verileriniz bu cihazda kalır'), tr('Üçüncü taraf reklam yok · Sizi izleyen reklam ağı yok')].join('\n'),
-                  textAlign: TextAlign.center,
-                  style: TextStyle(fontFamily: 'PlusJakartaSans', fontSize: 12, height: 1.5, fontWeight: FontWeight.w600, color: ink.withValues(alpha: alpha))),
-            ),
-          ]),
-        ),
-      ),
       Positioned(
         left: 0,
         right: 0,
@@ -408,6 +392,20 @@ class _ScanPainter extends CustomPainter {
 
   double _seg(double a, double b, [Curve c = Curves.easeOutCubic]) => c.transform(_clamp01((t - a) / (b - a)));
 
+  static final Map<(double, int), List<TextPainter>> _labelCache = {};
+
+  /// A–D ve 1–4 etiketleri bir kez dizilir, sonraki karelerde yeniden kullanılır.
+  static List<TextPainter> _labels(double size, Color ink) => _labelCache.putIfAbsent((size, ink.toARGB32()), () {
+        if (_labelCache.length > 8) _labelCache.clear();
+        return [
+          for (final l in ['A', 'B', 'C', 'D', '1', '2', '3', '4'])
+            TextPainter(
+                textDirection: TextDirection.ltr,
+                text: TextSpan(text: l, style: TextStyle(fontFamily: 'PlusJakartaSans', fontSize: size, fontWeight: FontWeight.w700, color: ink)))
+              ..layout(),
+        ];
+      });
+
   @override
   void paint(Canvas canvas, Size s) {
     final cw0 = math.min(s.width * 0.62, wide ? 290.0 : 250.0);
@@ -422,7 +420,10 @@ class _ScanPainter extends CustomPainter {
     final rr = RRect.fromRectAndRadius(card, Radius.circular(radius));
     final ink = night ? Colors.white : NColors.ink;
 
-    canvas.saveLayer(Offset.zero & s, Paint()..color = Colors.white.withValues(alpha: enter));
+    // Giriş saydamlığı için katman yalnız giriş sürerken açılır; tam ekran
+    // katman her karede çizilirse zayıf ekran kartlarında kare düşürür.
+    final layered = enter < 1;
+    if (layered) canvas.saveLayer(card.inflate(120), Paint()..color = Colors.white.withValues(alpha: enter));
 
     // Kart gölgesi ve gövdesi.
     canvas.drawRRect(
@@ -468,24 +469,23 @@ class _ScanPainter extends CustomPainter {
     // Daire ızgarası.
     final g = _lerp(cw0 * 0.58, tile * 0.58, m);
     final cell = g / 4;
+    final cell0 = cw0 * 0.58 / 4;
     final gc = Offset(center.dx, _lerp(card.top + ch * 0.66, center.dy, m));
     // Harf ve satır etiketleri.
     if (hA > 0) {
-      final tp = TextPainter(textDirection: TextDirection.ltr);
+      // Etiketler kart küçülürken de aynı boyda kalır ve saydamlığı katmanla
+      // verilir; böylece yazı her karede yeniden dizilmez (önbellekten çizilir).
+      final labels = _labels(cell0 * 0.30, ink);
+      canvas.saveLayer(card, Paint()..color = Colors.white.withValues(alpha: 0.45 * hA));
       for (var x = 0; x < 4; x++) {
-        tp.text = TextSpan(
-            text: 'ABCD'[x],
-            style: TextStyle(fontFamily: 'PlusJakartaSans', fontSize: cell * 0.30, fontWeight: FontWeight.w700, color: ink.withValues(alpha: 0.45 * hA)));
-        tp.layout();
+        final tp = labels[x];
         tp.paint(canvas, gc + Offset(cell * (x - 1.5) - tp.width / 2, -cell * 2 - tp.height - 2));
       }
       for (var y = 0; y < 4; y++) {
-        tp.text = TextSpan(
-            text: '${y + 1}',
-            style: TextStyle(fontFamily: 'PlusJakartaSans', fontSize: cell * 0.30, fontWeight: FontWeight.w700, color: ink.withValues(alpha: 0.45 * hA)));
-        tp.layout();
+        final tp = labels[4 + y];
         tp.paint(canvas, gc + Offset(-cell * 2 - tp.width - 4, cell * (y - 1.5) - tp.height / 2));
       }
+      canvas.restore();
     }
 
     // Tarama çizgisi kartın üstünden aşağı iner; geçtiği satırın daireleri dolar.
@@ -575,7 +575,7 @@ class _ScanPainter extends CustomPainter {
             ]).createShader(band));
       canvas.restore();
     }
-    canvas.restore();
+    if (layered) canvas.restore();
   }
 
   @override
