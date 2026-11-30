@@ -5,6 +5,7 @@ import 'package:image/image.dart' as img;
 
 import '../core/models.dart';
 
+import 'form_code.dart';
 import 'form_layout.dart';
 import 'kid_layout.dart';
 import 'omr_reader.dart';
@@ -38,6 +39,17 @@ class ReadSpec {
 
   KidLayout get kidLayout =>
       KidLayout(questionCount: questions.clamp(1, KidLayout.maxQuestions), choiceCount: choices.clamp(2, 5));
+
+  /// Aynı yerleşimle mi okunur? Farklıysa bir sınavın kâğıdı ötekinin
+  /// yapısıyla yanlış okunur (karışık ders PDF'leri).
+  bool sameAs(ReadSpec o) =>
+      questions == o.questions &&
+      choices == o.choices &&
+      booklets == o.booklets &&
+      digits == o.digits &&
+      kids == o.kids &&
+      template?.id == o.template?.id &&
+      ids == o.ids;
 
   /// Bu sınav çeyrek A4 kısa quiz formuyla da basılabilir mi?
   bool get allowsMini =>
@@ -173,4 +185,37 @@ Uint8List sheetJpeg(GrayImage g, OmrResult r, ReadSpec s) {
   if (t == null) return rectifiedJpeg(g, r.markers);
   final im = rectifyPage(g, r.markers, aspect: t.aspect, width: 840);
   return Uint8List.fromList(img.encodeJpg(im.convert(numChannels: 3), quality: 72));
+}
+
+/// Karışık okumada başka bir sınavın okuma bilgisi: [code] o sınavın formdaki
+/// makine kodu ([FormCode.examCodeOf]).
+class AltSpec {
+  final int code;
+  final String examId;
+  final ReadSpec spec;
+  const AltSpec(this.code, this.examId, this.spec);
+}
+
+/// Karışık okuma: kâğıt önce [primary] yerleşimiyle okunur. Makine kodu
+/// yerleşimi farklı başka bir sınavı ([alts]) gösteriyorsa kâğıt o sınavın
+/// yerleşimiyle yeniden okunur. Böylece soru sayısı farklı derslerin
+/// formları aynı PDF'te karışık okutulabilir (makine kodu şeridinin yeri
+/// her formda aynıdır).
+class MixedSpec {
+  final int primaryCode;
+  final ReadSpec primary;
+  final List<AltSpec> alts;
+  const MixedSpec(this.primaryCode, this.primary, [this.alts = const []]);
+}
+
+/// [MixedSpec] ile okur; kullanılan yerleşimi ve kâğıt başka sınavınsa o
+/// sınavın kimliğini döndürür.
+(OmrResult, ReadSpec, String?) readSheetMixed(GrayImage g, MixedSpec m, {bool fromFile = true}) {
+  final r = readSheet(g, m.primary, fromFile: fromFile);
+  final code = r.code;
+  if (code == null || m.alts.isEmpty || code.examCode == m.primaryCode) return (r, m.primary, null);
+  final alt = m.alts.where((a) => a.code == code.examCode).firstOrNull ??
+      (code.resolve(m.primaryCode) != null ? null : m.alts.where((a) => code.resolve(a.code) != null).firstOrNull);
+  if (alt == null) return (r, m.primary, null);
+  return (readSheet(g, alt.spec, fromFile: fromFile), alt.spec, alt.examId);
 }

@@ -4158,5 +4158,13 @@
 "Belgeler": "Documenti",
 "Küçük (6 mm)": "Piccolo (6 mm)",
 "Orta (8 mm)": "Medio (8 mm)",
-"Küçük ve orta boyda yazı, karekod ve rozetler tek satırda durur. Apple basılı belgede 10 mm ve üstünü önerir. Sığmayan rozet alt satıra geçer.": "Nelle misure piccola e media testo, codice QR e badge stanno su una riga. Apple consiglia 10 mm o più per la stampa. Il badge che non entra va a capo."
+"Küçük ve orta boyda yazı, karekod ve rozetler tek satırda durur. Apple basılı belgede 10 mm ve üstünü önerir. Sığmayan rozet alt satıra geçer.": "Nelle misure piccola e media testo, codice QR e badge stanno su una riga. Apple consiglia 10 mm o più per la stampa. Il badge che non entra va a capo.",
+"Her derse ayrı zorluk oranı": "Proporzione di difficoltà per ogni materia",
+"Kapalıysa aşağıdaki oran bütün derslere uygulanır.": "Se disattivato, la proporzione qui sotto vale per tutte le materie.",
+"Derslere göre zorluk dağılımı": "Difficoltà per materia",
+"{0} kolay, {1} orta, {2} zor": "{0} facili, {1} medie, {2} difficili",
+"Toplam %{0}": "Totale {0}%",
+"Yüzdeyle": "In percentuale",
+"{0} kolay, {1} orta, {2} zor soru üretilir.": "Verranno generate {0} domande facili, {1} medie e {2} difficili.",
+"Zorluk yüzdelerinin toplamı %100 olmalı.": "Le percentuali di difficoltà devono sommare al 100%."
 }

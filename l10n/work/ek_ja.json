@@ -3080,5 +3080,13 @@
 "Belgeler": "書類",
 "Küçük (6 mm)": "小（6 mm）",
 "Orta (8 mm)": "中（8 mm）",
-"Küçük ve orta boyda yazı, karekod ve rozetler tek satırda durur. Apple basılı belgede 10 mm ve üstünü önerir. Sığmayan rozet alt satıra geçer.": "小・中サイズでは文字、QR コード、バッジが 1 行に並びます。Apple は印刷物で 10 mm 以上を推奨しています。入りきらないバッジは次の行に移ります。"
+"Küçük ve orta boyda yazı, karekod ve rozetler tek satırda durur. Apple basılı belgede 10 mm ve üstünü önerir. Sığmayan rozet alt satıra geçer.": "小・中サイズでは文字、QR コード、バッジが 1 行に並びます。Apple は印刷物で 10 mm 以上を推奨しています。入りきらないバッジは次の行に移ります。",
+"Her derse ayrı zorluk oranı": "科目ごとに難易度の割合を設定",
+"Kapalıysa aşağıdaki oran bütün derslere uygulanır.": "オフの場合、下の割合がすべての科目に適用されます。",
+"Derslere göre zorluk dağılımı": "科目別の難易度配分",
+"{0} kolay, {1} orta, {2} zor": "易 {0}・中 {1}・難 {2}",
+"Toplam %{0}": "合計 {0}%",
+"Yüzdeyle": "割合で指定",
+"{0} kolay, {1} orta, {2} zor soru üretilir.": "易しい問題 {0} 問、普通 {1} 問、難しい問題 {2} 問を作成します。",
+"Zorluk yüzdelerinin toplamı %100 olmalı.": "難易度の割合の合計は 100% にしてください。"
 }

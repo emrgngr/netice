@@ -2023,6 +2023,23 @@ ReadSpec specFor(AppStore store, Exam exam) => ReadSpec(
       ids: exam.idFields,
     );
 
+/// Dosya/PDF okuması için: başlatılan sınavın yerleşimi ve yerleşimi farklı
+/// öteki Netice formlu sınavlar. Kâğıdın makine kodu bunlardan birini
+/// gösterirse kâğıt o sınavın yerleşimiyle yeniden okunur (6 dersin formları
+/// soru sayıları farklı olsa da tek PDF'te karışık okunabilir).
+MixedSpec mixedSpecFor(AppStore store, Exam exam) {
+  final primary = specFor(store, exam);
+  final alts = <AltSpec>[];
+  if (!primary.kids && primary.template == null) {
+    for (final e in store.exams) {
+      if (e.id == exam.id || e.kidForm || e.templateId != null) continue;
+      final s = specFor(store, e);
+      if (!s.sameAs(primary)) alts.add(AltSpec(FormCode.examCodeOf(e.id), e.id, s));
+    }
+  }
+  return MixedSpec(FormCode.examCodeOf(exam.id), primary, alts);
+}
+
 /// Sınavın formuna basılacak kimlik alanları: seçilenler forma sığmıyorsa
 /// (soru sayısı sonradan artırıldıysa) klasik form basılır.
 IdFields formIdsOf(Exam exam) => exam.kidForm || exam.templateId != null

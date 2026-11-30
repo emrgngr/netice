@@ -13,7 +13,7 @@ import '../core/models.dart';
 import '../core/phone_link.dart';
 import '../core/pdf_pages.dart';
 import '../core/scoring.dart';
-import '../core/store.dart' show AppStore, BulkScan, ScanStatus, specFor;
+import '../core/store.dart' show AppStore, BulkScan, ScanStatus, mixedSpecFor, specFor;
 import '../main.dart';
 import '../omr/form_layout.dart';
 import '../omr/form_raster.dart';
@@ -102,8 +102,16 @@ class _ScanScreenState extends State<ScanScreen> {
       final e = store.examById(id);
       if (e != null) n += store.resolveUnmatched(e).length;
     }
-    final group = _group;
-    if (group != null) n += store.resolveUnplaced(group).length;
+    if (_group != null) {
+      final seen = <String>{};
+      for (final id in examIds) {
+        final e = store.examById(id);
+        final g = e == null ? null : _groupFor(store, e);
+        if (g != null && seen.add(g.map((x) => x.id).join(','))) n += store.resolveUnplaced(g).length;
+      }
+      final g = _group!;
+      if (seen.add(g.map((x) => x.id).join(','))) n += store.resolveUnplaced(g).length;
+    }
     if (n > 0 && mounted) {
       toast(context, tr('{0} kâğıdın sahibi sınıf listesinden bulundu.', [n]));
       setState(() {});
@@ -130,32 +138,54 @@ class _ScanScreenState extends State<ScanScreen> {
 
   Exam get _exam => StoreScope.of(context).examById(widget.examId)!;
 
+  /// Toplu okumada kâğıdın dersinin sınıfları: başlatılan dersse seçilen
+  /// sınıflar, karışık PDF'te başka bir dersse o dersin bütün sınıfları.
+  List<Exam>? _groupFor(AppStore store, Exam exam) {
+    final group = _group;
+    if (group == null || group.any((e) => e.id == exam.id)) return group;
+    final g = store.classGroupOf(exam);
+    return g.length > 1 ? g : null;
+  }
+
+  /// Aynı anda okunan sayfa sayısı: bilgisayarda çekirdek sayısına göre
+  /// (en çok 4), telefonda 2. Sayfalar sırayla kaydedilir.
+  static int get _parallel => _mobile ? 2 : (Platform.numberOfProcessors - 1).clamp(1, 4);
+
   Future<void> _readGray(String source, GrayImage gray) =>
-      _read(source, (spec) => compute(_readJob, _Job(gray, spec)));
+      _finish(source, _launchGray(gray, mixedSpecFor(StoreScope.of(context), _exam)));
+
+  /// Okumayı arka planda başlatır; sonuç (ya da hata) [_finish] ile işlenir.
+  static Future<Object> _launchGray(GrayImage gray, MixedSpec spec) =>
+      compute(_readJob, _Job(gray, spec)).then<Object>((v) => v, onError: (Object e) => e);
 
   /// PDF sayfası: renkli piksellerin griye çevrilmesi de arka planda yapılır,
   /// uzun taramalarda ekran donmasın.
-  Future<void> _readRgba(String source, Uint8List rgba, int w, int h) =>
-      _read(source, (spec) => compute(_readRgbaJob, _RgbaJob(rgba, w, h, spec)));
+  static Future<Object> _launchRgba(Uint8List rgba, int w, int h, MixedSpec spec) =>
+      compute(_readRgbaJob, _RgbaJob(rgba, w, h, spec)).then<Object>((v) => v, onError: (Object e) => e);
 
-  Future<void> _read(String source, Future<(OmrResult, Uint8List?)> Function(ReadSpec spec) job) async {
-    final exam = _exam;
-    try {
-      final (r, jpeg) = await job(specFor(StoreScope.of(context), exam));
-      if (!mounted) return;
-      _save(source, exam, r, jpeg);
-    } on OmrException catch (e) {
-      _fail(source, tr(e.message), region: _regionOf(e.message));
-    } catch (e) {
-      _fail(source, tr('Okunamadı: {0}', [e]), region: tr('formun tamamı'));
+  Future<void> _finish(String source, Future<Object> work) async {
+    final out = await work;
+    if (!mounted) return;
+    if (out is OmrException) {
+      _fail(source, tr(out.message), region: _regionOf(out.message));
+      return;
     }
+    if (out is! (OmrResult, Uint8List?, String?)) {
+      _fail(source, tr('Okunamadı: {0}', [out]), region: tr('formun tamamı'));
+      return;
+    }
+    final (r, jpeg, otherId) = out;
+    // Kâğıt başka dersin (yerleşimi farklı sınavın) formuysa o sınavın
+    // yerleşimiyle okundu; oraya kaydedilir.
+    final exam = (otherId == null ? null : StoreScope.of(context).examById(otherId)) ?? _exam;
+    _save(source, exam, r, jpeg);
   }
 
   /// Okunan kâğıdı kaydeder, listeye ekler ve geri bildirim verir.
   /// Kâğıt zaten okunmuşsa null döner.
   (Sheet?, ScanStatus) _save(String source, Exam exam, OmrResult r, Uint8List? jpeg) {
     final store = StoreScope.of(context);
-    final group = _group;
+    final group = _groupFor(store, exam);
     final sheet = store.addScan(exam, r, bulk: group == null ? null : BulkScan(group, trustCode: widget.trustCode));
     final status = store.lastScanStatus;
     if (jpeg != null && status != ScanStatus.duplicate) store.attachSheetImage(sheet, jpeg);
@@ -167,7 +197,7 @@ class _ScanScreenState extends State<ScanScreen> {
     if (status == ScanStatus.conflict) {
       toast(context, tr('Bu numarayla farklı cevaplı bir kâğıt zaten var. Kâğıt "Kontrol" listesine alındı.'));
     }
-    if (sheet.examId != exam.id && group == null) {
+    if (sheet.examId != exam.id && _group == null) {
       toast(context, tr('Bu kâğıt "{0}" sınavına ait; oraya kaydedildi.', [store.examById(sheet.examId)?.name]));
     }
     if (sheet.studentId == null) {
@@ -297,6 +327,20 @@ class _ScanScreenState extends State<ScanScreen> {
     }
     if (!mounted) return;
     setState(() => _batchTotal = units.fold(0, (a, b) => a + b));
+    // Okuma bilgileri bir kez hazırlanır. Sayfalar arka planda birkaç tane
+    // aynı anda okunur, sonuçlar sayfa sırasıyla kaydedilir.
+    final spec = mixedSpecFor(StoreScope.of(context), _exam);
+    final par = _parallel;
+    final pending = <(String, Future<Object>, VoidCallback)>[];
+    Future<void> drain(int keep) async {
+      while (pending.length > keep) {
+        final (src, work, done) = pending.removeAt(0);
+        await _finish(src, work);
+        if (!mounted) return;
+        setState(done);
+      }
+    }
+
     for (var i = 0; i < inputs.length; i++) {
       final f = inputs[i];
       if (_cancel || !mounted) break;
@@ -309,19 +353,25 @@ class _ScanScreenState extends State<ScanScreen> {
           await for (final raster in Printing.raster(bytes, dpi: 150)) {
             if (_cancel || !mounted) break;
             page++;
+            final p = page;
             setState(() => _status = pages == null
                 ? tr('{0} · sayfa {1} okunuyor', [f.name, page])
                 : tr('{0} · sayfa {1} / {2} okunuyor', [f.name, page, pages]));
-            await _readRgba('${f.name} · s.$page', raster.pixels, raster.width, raster.height);
+            pending.add((
+              '${f.name} · s.$page',
+              _launchRgba(raster.pixels, raster.width, raster.height, spec),
+              // Tahmin edilen sayıdan fazla sayfa çıkarsa çubuk taşmasın.
+              () {
+                if (p <= known) _batchDone++;
+              },
+            ));
+            await drain(par - 1);
             if (!mounted) return;
-            // Tahmin edilen sayıdan fazla sayfa çıkarsa çubuk taşmasın.
-            setState(() {
-              if (page <= known) _batchDone++;
-            });
           }
         } catch (e) {
           if (mounted) _fail(f.name, tr('PDF açılamadı: {0}', [e]));
         }
+        await drain(0);
         if (!mounted) return;
         if (page == 0 && !_cancel) {
           _fail(f.name, tr('PDF\'te okunacak sayfa bulunamadı.'));
@@ -334,12 +384,14 @@ class _ScanScreenState extends State<ScanScreen> {
         if (!mounted) return;
         if (gray == null) {
           _fail(f.name, tr('Görüntü açılamadı.'));
+          setState(() => _batchDone++);
         } else {
-          await _readGray(f.name, gray);
+          pending.add((f.name, _launchGray(gray, spec), () => _batchDone++));
+          await drain(par - 1);
         }
-        if (mounted) setState(() => _batchDone++);
       }
     }
+    await drain(0);
     if (!mounted) return;
     final store = StoreScope.of(context);
     final batch = [
@@ -853,27 +905,27 @@ GrayImage _rgbaToGray(Uint8List rgba, int w, int h) {
 
 class _Job {
   final GrayImage image;
-  final ReadSpec spec;
+  final MixedSpec spec;
   _Job(this.image, this.spec);
 }
 
-(OmrResult, Uint8List?) _readJob(_Job j) {
-  final r = readSheet(j.image, j.spec, fromFile: true);
+(OmrResult, Uint8List?, String?) _readJob(_Job j) {
+  final (r, used, other) = readSheetMixed(j.image, j.spec);
   Uint8List? jpeg;
   try {
-    jpeg = sheetJpeg(j.image, r, j.spec);
+    jpeg = sheetJpeg(j.image, r, used);
   } catch (_) {}
-  return (r, jpeg);
+  return (r, jpeg, other);
 }
 
 class _RgbaJob {
   final Uint8List rgba;
   final int w, h;
-  final ReadSpec spec;
+  final MixedSpec spec;
   _RgbaJob(this.rgba, this.w, this.h, this.spec);
 }
 
-(OmrResult, Uint8List?) _readRgbaJob(_RgbaJob j) => _readJob(_Job(_rgbaToGray(j.rgba, j.w, j.h), j.spec));
+(OmrResult, Uint8List?, String?) _readRgbaJob(_RgbaJob j) => _readJob(_Job(_rgbaToGray(j.rgba, j.w, j.h), j.spec));
 
 int? _pageCountJob(Uint8List bytes) => pdfPageCount(bytes);
 

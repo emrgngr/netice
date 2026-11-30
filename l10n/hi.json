@@ -4087,5 +4087,13 @@
 "Belgeler": "दस्तावेज़",
 "Küçük (6 mm)": "छोटा (6 मिमी)",
 "Orta (8 mm)": "मध्यम (8 मिमी)",
-"Küçük ve orta boyda yazı, karekod ve rozetler tek satırda durur. Apple basılı belgede 10 mm ve üstünü önerir. Sığmayan rozet alt satıra geçer.": "छोटे और मध्यम आकार में लेख, QR कोड और बैज एक पंक्ति में रहते हैं। Apple छपाई में 10 मिमी या उससे बड़ा सुझाता है। जो बैज नहीं समाता वह अगली पंक्ति में जाता है।"
+"Küçük ve orta boyda yazı, karekod ve rozetler tek satırda durur. Apple basılı belgede 10 mm ve üstünü önerir. Sığmayan rozet alt satıra geçer.": "छोटे और मध्यम आकार में लेख, QR कोड और बैज एक पंक्ति में रहते हैं। Apple छपाई में 10 मिमी या उससे बड़ा सुझाता है। जो बैज नहीं समाता वह अगली पंक्ति में जाता है।",
+"Her derse ayrı zorluk oranı": "हर विषय के लिए अलग कठिनाई अनुपात",
+"Kapalıysa aşağıdaki oran bütün derslere uygulanır.": "बंद होने पर नीचे का अनुपात सभी विषयों पर लागू होता है।",
+"Derslere göre zorluk dağılımı": "विषय के अनुसार कठिनाई वितरण",
+"{0} kolay, {1} orta, {2} zor": "{0} आसान, {1} मध्यम, {2} कठिन",
+"Toplam %{0}": "कुल {0}%",
+"Yüzdeyle": "प्रतिशत से",
+"{0} kolay, {1} orta, {2} zor soru üretilir.": "{0} आसान, {1} मध्यम और {2} कठिन प्रश्न बनाए जाएँगे।",
+"Zorluk yüzdelerinin toplamı %100 olmalı.": "कठिनाई प्रतिशतों का योग 100% होना चाहिए।"
 }

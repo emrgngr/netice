@@ -53,6 +53,20 @@ void main() {
     expect(r.map((x) => x.id).toSet().length, r.length);
   });
 
+  test('birden fazla ders: her derse ayrı zorluk oranı', () {
+    final all = [...pool('Fizik', 10), ...pool('Kimya', 10)];
+    final r = BankStore.autoPickBySubject(
+      all,
+      const AutoPick(count: 0, easyPct: 30, mediumPct: 50, hardPct: 20),
+      {'Fizik': 10, 'Kimya': 10},
+      pcts: {'Kimya': (10, 20, 70)},
+    );
+    int n(String s, Difficulty d) => r.where((x) => x.subject == s && x.difficulty == d).length;
+    // Fizik genel oranla, Kimya kendi oranıyla.
+    expect([n('Fizik', Difficulty.easy), n('Fizik', Difficulty.medium), n('Fizik', Difficulty.hard)], [3, 5, 2]);
+    expect([n('Kimya', Difficulty.easy), n('Kimya', Difficulty.medium), n('Kimya', Difficulty.hard)], [1, 2, 7]);
+  });
+
   test('ders notunun konusundaki sorular bulunur', () {
     final b = BankStore.forTest();
     b.addQuestions([q('a', topic: 'Kuvvet'), q('b', topic: 'Enerji'), q('c', subject: 'Kimya', topic: 'Kuvvet'), q('d', subject: 'Tarih', topic: 'Osmanlı')]);
