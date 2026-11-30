@@ -119,6 +119,7 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('"Tüm sınıfları toplu okut" ile bütün sınıfların kâğıtlarını karışık okutun; her kâğıt öğrenci numarasından, şubesinden, kimlik numarasından ya da adından doğru sınıfa yerleşir.'),
       tr('"Sınıfları seçerek okut" yalnız seçtiğiniz sınıfları, "Yalnız … sınıfını okut" yalnız açık sınıfı okutur.'),
       tr('Sınıfı bulunamayan bir kâğıt olursa "Kâğıt kimin?" penceresinden öğrenciyi seçin.'),
+      tr('Soru sayısı farklı derslerin formları tek PDF\'te karışık olsa da her kâğıt kendi dersine ve sınıfına yerleşir. PDF sayfaları aynı anda birkaç tane okunduğu için tarama hızlı biter.'),
     ], tip: tr('"Seçimimi hatırla" işaretlenirse bir daha sorulmaz. Ayarlar > Okuma bölümünden değiştirebilirsiniz.')),
     GuideTopic(tr('Telefonla okutun, bilgisayara düşsün'), [
       tr('Bilgisayarda sınavı açın, "Kâğıt okut" ekranında "Telefondan al"a basın; ekranda 4 haneli bir kod çıkar.'),
@@ -216,6 +217,7 @@ List<GuideSection> get guideSections => <GuideSection>[
     GuideTopic(tr('Nottan soru üretin (yapay zekâ)'), [
       tr('Kütüphane › Notlar\'da bir notu açın ve "Bu nottan soru üret"e dokunun.'),
       tr('Soru sayısını, şık sayısını, zorluğu ve soru türlerini seçin. İlkokul notlarında "Çocuklar için (ilkokul)" kendiliğinden açılır.'),
+      tr('Zorlukta "Yüzdeyle"yi seçerseniz kolay, orta ve zor oranlarını yazarsınız; sorular bu oranla üretilir ve zorluklarıyla etiketlenir.'),
       tr('Yapay zekâ sorular, doğru cevaplar ve kısa çözümler önerir. Her soruyu kontrol edin, gerekirse düzenleyin ve beğendiklerinizi bankaya ekleyin.'),
       tr('Bu özellik internet kullanır; notun metni yalnız soru üretmek için gönderilir ve saklanmaz.'),
     ], tip: tr('Ücretsiz denemede toplam 20 soru, Netice Pro\'da ayda 50, Pro + Yapay Zekâ\'da ayda 300 soru hakkınız vardır. Hak bitince ek soru paketi alabilirsiniz.')),
@@ -237,6 +239,7 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('"Otomatik seç" penceresinde kolay, orta ve zor için yüzde yazın; toplam %100 olmalı. Soru sayısı bu oranla paylaştırılır.'),
       tr('Hazır oranlarla tek dokunuşta doldurun: Dengeli 30/50/20, Kolay ağırlıklı 50/40/10, Seçici 20/40/40 ya da Eşit.'),
       tr('"Birden fazla ders" seçerseniz her dersten kaç soru olacağını ayrı ayrı yazarsınız.'),
+      tr('"Her derse ayrı zorluk oranı"nı açarak her derse kendi kolay/orta/zor yüzdesini verin. Kapalıysa aynı oran bütün derslere uygulanır.'),
     ]),
     GuideTopic(tr('Kapak, logo ve yazı tipi'), [
       tr('Kitapçık sihirbazının "Görünüm" adımında "Kapak sayfası"nı açın.'),

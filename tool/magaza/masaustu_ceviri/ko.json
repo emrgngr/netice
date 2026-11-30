@@ -1,0 +1,230 @@
+{
+ "_kaynak_ozet": "671fcf43c9",
+ "_not": "Elle yazılmış çeviri; Türkçe masaustu.json değişirse geçersiz olur.",
+ "sahneler": [
+  {
+   "kare": "giris",
+   "metin": "Netice, 이제 PC에서! OMR 판독, 문제은행, 시험 분석까지 프로그램 하나로.",
+   "baslik": [
+    "이제",
+    "PC에서"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "OMR 판독",
+    "문제은행",
+    "시험 분석"
+   ],
+   "etiket_kelime": [
+    "OMR",
+    "문제은행",
+    "시험 분석"
+   ]
+  },
+  {
+   "kare": "ana_sayfa",
+   "metin": "홈 화면에서 '답안지 판독'을 누르세요. 스캔한 답안지와 PDF 파일을 한 번에 판독하거나, 휴대폰으로 판독해 컴퓨터로 보낼 수 있습니다. 절약한 시간도 바로 여기서 확인하세요.",
+   "baslik": [
+    "답안지에서",
+    "결과까지",
+    "단 몇 초 만에"
+   ],
+   "ust": "01 · 홈",
+   "isaret": [
+    {
+     "etiket": "원클릭 판독",
+     "kelime": "답안지 판독"
+    },
+    {
+     "etiket": "절약한 시간",
+     "kelime": "절약한 시간"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "sonuclar",
+   "metin": "결과는 즉시 완성. 평균, 최고점, 최저점을 한눈에. 시험 보고서는 클릭 한 번으로 PDF로 받으세요.",
+   "baslik": [
+    "결과가",
+    "즉시",
+    "완성"
+   ],
+   "ust": "02 · 결과",
+   "isaret": [
+    {
+     "etiket": "평균을 한눈에",
+     "kelime": "평균"
+    },
+    {
+     "etiket": "PDF 보고서",
+     "kelime": "시험 보고서"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "analiz",
+   "metin": "문항 분석이 시험의 신뢰도와 문항별 난이도를 계산합니다. 시험 보고서, 성적표, 일괄 문서도 클릭 한 번이면 준비됩니다.",
+   "baslik": [
+    "모든 문항을",
+    "깊이 있게",
+    "분석"
+   ],
+   "ust": "03 · 문항 분석",
+   "isaret": [
+    {
+     "etiket": "신뢰도",
+     "kelime": "신뢰도"
+    },
+    {
+     "etiket": "원클릭 보고서",
+     "kelime": "시험 보고서"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kutuphane",
+   "metin": "자료실에서 나만의 문제은행을 만드세요. 문제, 개념 요약, 핵심 정리, 로고를 한곳에. 폴더로 정리하고 난이도별로 걸러 보세요.",
+   "baslik": [
+    "문제은행이",
+    "언제나",
+    "곁에"
+   ],
+   "ust": "04 · 자료실",
+   "isaret": [
+    {
+     "etiket": "문제 · 요약 · 핵심 정리",
+     "kelime": "문제, 개념 요약"
+    },
+    {
+     "etiket": "폴더",
+     "kelime": "폴더"
+    },
+    {
+     "etiket": "난이도별 필터",
+     "kelime": "난이도별"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kitapcik",
+   "metin": "시험지를 직접 만드세요. A–H형 시험지, 문항과 보기 섞기까지. PDF로도, Word로도.",
+   "baslik": [
+    "시험지를",
+    "직접",
+    "만드세요"
+   ],
+   "ust": "05 · 시험지",
+   "isaret": [
+    {
+     "etiket": "A–H형",
+     "kelime": "A–H형"
+    },
+    {
+     "etiket": "원클릭 섞기",
+     "kelime": "섞기"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "veli",
+   "metin": "성적표를 학부모님께 일괄 발송하세요. WhatsApp, 이메일, SMS, Telegram, Viber로 보낼 수 있습니다. 준비된 메시지로 클릭 한 번에 다음 학부모님께.",
+   "baslik": [
+    "학부모님께",
+    "클릭 한 번에",
+    "발송"
+   ],
+   "ust": "06 · 학부모 발송",
+   "isaret": [
+    {
+     "etiket": "몇 명에게 보냈나?",
+     "kelime": "일괄 발송"
+    },
+    {
+     "etiket": "발송 방법",
+     "kelime": "WhatsApp"
+    },
+    {
+     "etiket": "다음",
+     "kelime": "다음 학부모님"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "istatistik",
+   "metin": "종합 분석에서 모든 학급을 한눈에. 전체 성취도, 중앙값, 표준편차, 응시율까지 함께.",
+   "baslik": [
+    "모든",
+    "학급을",
+    "한눈에"
+   ],
+   "ust": "07 · 종합 분석",
+   "isaret": [
+    {
+     "etiket": "전체 성취도",
+     "kelime": "모든 학급"
+    },
+    {
+     "etiket": "중앙값 · 편차 · 응시율",
+     "kelime": "중앙값"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "donem",
+   "metin": "학기말 보고서가 가중 학기 성적을 알아서 계산합니다. 성취기준 성적표와 추적표도 클릭 한 번으로.",
+   "baslik": [
+    "학기 성적",
+    "그리고",
+    "성취기준 성적표"
+   ],
+   "ust": "08 · 학기말 보고서",
+   "isaret": [
+    {
+     "etiket": "1학기 · 2학기 · 학년 전체",
+     "kelime": "가중"
+    },
+    {
+     "etiket": "성적표와 추적표",
+     "kelime": "성취기준 성적표"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kapanis",
+   "metin": "Netice를 Windows와 Mac에서 지금 다운로드하세요. 14일 무료 체험, 회원가입 필요 없습니다.",
+   "baslik": [
+    "지금",
+    "다운로드"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Windows",
+    "Mac",
+    "14일 무료"
+   ],
+   "etiket_kelime": [
+    "Windows",
+    "Mac",
+    "14일 무료"
+   ]
+  }
+ ]
+}

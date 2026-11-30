@@ -464,7 +464,7 @@
    ],
    "ekran": "k_zorluk_yuzde",
    "hedef": 0,
-   "metin": "In the Auto-select window, enter the share of easy, medium and hard questions as percentages. They must add up to one hundred percent. Or tap one of the ready-made mixes, such as Balanced, Mostly easy or Selective. If you choose several subjects, you enter how many questions come from each subject. With the From lesson notes option, you can also add questions on the topics of the notes in your library."
+   "metin": "In the Auto-select window, enter the share of easy, medium and hard questions as percentages. They must add up to one hundred percent. Or tap one of the ready-made mixes, such as Balanced, Mostly easy or Selective. If you choose several subjects, you enter how many questions come from each subject. With the From lesson notes option, you can also add questions on the topics of the notes in your library. With several subjects, you can also give each subject its own difficulty mix."
   },
   {
    "id": "kitapcik_kapak",
@@ -798,7 +798,7 @@
    ],
    "ekran": "k_toplu_okut",
    "hedef": 0,
-   "metin": "If you gave the same exam to several classes, you don't need to sort the sheets by class. When you tap Scan, choose Scan all classes together. Scan the sheets in any order. Each sheet goes to the right class based on the student number, section, ID number or name. If a sheet's class can't be found, Netice asks you who it belongs to."
+   "metin": "If you gave the same exam to several classes, you don't need to sort the sheets by class. When you tap Scan, choose Scan all classes together. Scan the sheets in any order. Each sheet goes to the right class based on the student number, section, ID number or name. If a sheet's class can't be found, Netice asks you who it belongs to. Even if forms of different subjects are mixed in one PDF, each sheet goes to its own subject."
   },
   {
    "id": "telefondan_al",
@@ -1814,7 +1814,7 @@
   "klasor": "ffafcf0e3a",
   "yz_soru": "8ef22c1618",
   "sihirbaz": "556e3c2aa5",
-  "zorluk_yuzde": "a00d48dca0",
+  "zorluk_yuzde": "5387d7878a",
   "kitapcik_kapak": "7df6253124",
   "kitapcik_pdf": "d200c2d7a1",
   "anahtar_pdf": "eccf5723f6",
@@ -1831,7 +1831,7 @@
   "okuma_ipucu": "790a2191ad",
   "isaretli": "2c95e7b960",
   "galeri_pdf": "467a84c114",
-  "toplu_okut": "8247f86e9c",
+  "toplu_okut": "b0e66dace7",
   "telefondan_al": "6c8b0ab2bd",
   "kontrol": "d8bd859147",
   "b7": "33354e59be",

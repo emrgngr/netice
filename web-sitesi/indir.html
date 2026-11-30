@@ -13,6 +13,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="site.css">
+<script>
+// Karekoddan ya da uygulamadan doğrudan açılınca (site içinden gelinmediyse)
+// telefon kendi mağazasına gider: Android → Google Play, iPhone/iPad → App Store.
+// Bilgisayarda ve site içinde gezinirken sayfa olduğu gibi kalır. ?kal=1 yönlendirmeyi kapatır.
+(function () {
+  try {
+    if (/[?&]kal=1/.test(location.search)) return;
+    if (document.referrer && new URL(document.referrer).host === location.host) return;
+    var ua = navigator.userAgent || '';
+    var ipad = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
+    if (/Android/i.test(ua)) location.replace('https://play.google.com/store/apps/details?id=com.netice.netice');
+    else if (/iPhone|iPad|iPod/.test(ua) || ipad) location.replace('https://apps.apple.com/app/id6838423827');
+  } catch (e) {}
+})();
+</script>
 </head>
 <body>
 <header class="nav">

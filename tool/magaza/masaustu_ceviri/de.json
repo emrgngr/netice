@@ -1,0 +1,230 @@
+{
+ "_kaynak_ozet": "671fcf43c9",
+ "_not": "Elle yazılmış çeviri; Türkçe masaustu.json değişirse geçersiz olur.",
+ "sahneler": [
+  {
+   "kare": "giris",
+   "metin": "Netice jetzt am Computer! Optische Auswertung, Fragenbank und Prüfungsanalyse – alles in einem Programm.",
+   "baslik": [
+    "JETZT",
+    "am Computer"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Optische Auswertung",
+    "Fragenbank",
+    "Prüfungsanalyse"
+   ],
+   "etiket_kelime": [
+    "Optische",
+    "Fragenbank",
+    "Prüfungsanalyse"
+   ]
+  },
+  {
+   "kare": "ana_sayfa",
+   "metin": "Auf der Startseite „Bögen einlesen“ klicken: gescannte Bögen und PDFs gesammelt einlesen oder per Handy scannen und an den PC senden. Ihre gesparte Zeit sehen Sie gleich hier.",
+   "baslik": [
+    "VOM BOGEN",
+    "ZUM ERGEBNIS",
+    "in Sekunden"
+   ],
+   "ust": "01 · STARTSEITE",
+   "isaret": [
+    {
+     "etiket": "Mit einem Klick einlesen",
+     "kelime": "Bögen einlesen"
+    },
+    {
+     "etiket": "Gesparte Zeit",
+     "kelime": "gesparte Zeit"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "sonuclar",
+   "metin": "Ergebnisse sofort bereit. Durchschnitt, höchste und niedrigste Punktzahl auf einen Blick. Den Prüfungsbericht holen Sie per Klick als PDF.",
+   "baslik": [
+    "ERGEBNISSE",
+    "sofort",
+    "BEREIT"
+   ],
+   "ust": "02 · ERGEBNISSE",
+   "isaret": [
+    {
+     "etiket": "Durchschnitt im Blick",
+     "kelime": "Durchschnitt"
+    },
+    {
+     "etiket": "PDF-Bericht",
+     "kelime": "Prüfungsbericht"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "analiz",
+   "metin": "Die Fragenanalyse berechnet die Zuverlässigkeit des Tests und die Schwierigkeit jeder Frage. Prüfungsbericht, Zeugnisse und Sammeldokumente sind per Klick fertig.",
+   "baslik": [
+    "JEDE FRAGE",
+    "gründlich",
+    "ANALYSIERT"
+   ],
+   "ust": "03 · FRAGENANALYSE",
+   "isaret": [
+    {
+     "etiket": "Zuverlässigkeit",
+     "kelime": "Zuverlässigkeit"
+    },
+    {
+     "etiket": "Bericht per Klick",
+     "kelime": "Prüfungsbericht"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kutuphane",
+   "metin": "Bauen Sie in der Bibliothek Ihre eigene Fragenbank auf. Fragen, Zusammenfassungen, Merkhilfen und Logos an einem Ort; in Ordnern sortieren, nach Schwierigkeit filtern.",
+   "baslik": [
+    "IHRE FRAGENBANK",
+    "immer",
+    "DABEI"
+   ],
+   "ust": "04 · BIBLIOTHEK",
+   "isaret": [
+    {
+     "etiket": "Fragen · Merkhilfen",
+     "kelime": "Fragen, Zusammenfassungen"
+    },
+    {
+     "etiket": "Ordner",
+     "kelime": "Ordnern"
+    },
+    {
+     "etiket": "Filter: Schwierigkeit",
+     "kelime": "Schwierigkeit"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kitapcik",
+   "metin": "Erstellen Sie Ihr Testheft selbst. Varianten A bis H, gemischte Fragen und Antworten; ob PDF oder Word.",
+   "baslik": [
+    "TESTHEFTE",
+    "selbst",
+    "ERSTELLEN"
+   ],
+   "ust": "05 · TESTHEFT",
+   "isaret": [
+    {
+     "etiket": "Varianten A–H",
+     "kelime": "A bis H"
+    },
+    {
+     "etiket": "Mischen per Klick",
+     "kelime": "gemischte"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "veli",
+   "metin": "Zeugnisse gesammelt an die Eltern senden: per WhatsApp, E-Mail, SMS, Telegram oder Viber. Mit fertiger Nachricht per Klick zu den nächsten Eltern.",
+   "baslik": [
+    "AN ELTERN",
+    "per Klick",
+    "SENDEN"
+   ],
+   "ust": "06 · ELTERNVERSAND",
+   "isaret": [
+    {
+     "etiket": "Wie viele erreicht?",
+     "kelime": "gesammelt"
+    },
+    {
+     "etiket": "Versandweg",
+     "kelime": "WhatsApp"
+    },
+    {
+     "etiket": "Nächste",
+     "kelime": "nächsten"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "istatistik",
+   "metin": "In der Gesamtanalyse alle Klassen auf einen Blick. Gesamterfolg, Median, Standardabweichung und Teilnahme – alles zusammen.",
+   "baslik": [
+    "ALLE",
+    "KLASSEN",
+    "im Blick"
+   ],
+   "ust": "07 · GESAMTANALYSE",
+   "isaret": [
+    {
+     "etiket": "Gesamterfolg",
+     "kelime": "alle Klassen"
+    },
+    {
+     "etiket": "Median · SD · Teilnahme",
+     "kelime": "Median"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "donem",
+   "metin": "Der Halbjahresbericht berechnet die gewichtete Halbjahresnote selbst. Kompetenzbögen und Lernstandsübersicht erstellt er ebenfalls per Klick.",
+   "baslik": [
+    "HALBJAHRESNOTE",
+    "und",
+    "KOMPETENZBOGEN"
+   ],
+   "ust": "08 · HALBJAHRESBERICHT",
+   "isaret": [
+    {
+     "etiket": "HJ 1 · HJ 2 · Schuljahr",
+     "kelime": "gewichtete"
+    },
+    {
+     "etiket": "Bögen & Übersicht",
+     "kelime": "Kompetenzbögen"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kapanis",
+   "metin": "Laden Sie Netice jetzt für Windows und Mac herunter. Vierzehn Tage kostenlos testen – ohne Registrierung.",
+   "baslik": [
+    "JETZT",
+    "herunterladen"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Windows",
+    "Mac",
+    "14 Tage kostenlos"
+   ],
+   "etiket_kelime": [
+    "Windows",
+    "Mac",
+    "Vierzehn Tage"
+   ]
+  }
+ ]
+}

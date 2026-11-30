@@ -1,0 +1,230 @@
+{
+ "_kaynak_ozet": "671fcf43c9",
+ "_not": "Elle yazılmış çeviri; Türkçe masaustu.json değişirse geçersiz olur.",
+ "sahneler": [
+  {
+   "kare": "giris",
+   "metin": "Netice 现已登陆电脑！光学阅卷、题库、考试分析，一款软件全搞定。",
+   "baslik": [
+    "现已",
+    "登陆电脑"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "光学阅卷",
+    "题库",
+    "考试分析"
+   ],
+   "etiket_kelime": [
+    "光学阅卷",
+    "题库",
+    "考试分析"
+   ]
+  },
+  {
+   "kare": "ana_sayfa",
+   "metin": "在首页点击“扫描答题卡”，批量识别扫描件和PDF文件，或用手机扫描答题卡并发送到电脑。节省了多少时间，这里一目了然。",
+   "baslik": [
+    "从答卷",
+    "到成绩",
+    "只需几秒"
+   ],
+   "ust": "01 · 首页",
+   "isaret": [
+    {
+     "etiket": "一键阅卷",
+     "kelime": "扫描答题卡"
+    },
+    {
+     "etiket": "节省的时间",
+     "kelime": "节省"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "sonuclar",
+   "metin": "成绩即时生成。平均分、最高分、最低分，一目了然。考试报告一键导出PDF。",
+   "baslik": [
+    "成绩",
+    "即时",
+    "就绪"
+   ],
+   "ust": "02 · 成绩",
+   "isaret": [
+    {
+     "etiket": "平均分一目了然",
+     "kelime": "平均分"
+    },
+    {
+     "etiket": "PDF报告",
+     "kelime": "考试报告"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "analiz",
+   "metin": "试题分析可计算试卷信度和每道题的难度。考试报告、成绩单和批量文档一键生成。",
+   "baslik": [
+    "每道题",
+    "深度",
+    "分析"
+   ],
+   "ust": "03 · 试题分析",
+   "isaret": [
+    {
+     "etiket": "信度",
+     "kelime": "信度"
+    },
+    {
+     "etiket": "一键出报告",
+     "kelime": "考试报告"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kutuphane",
+   "metin": "在资料库中建立您自己的题库。试题、知识点总结、速记要点和徽标集中一处，可分文件夹整理，还能按难度筛选。",
+   "baslik": [
+    "您的题库",
+    "随时",
+    "相伴"
+   ],
+   "ust": "04 · 资料库",
+   "isaret": [
+    {
+     "etiket": "试题·总结·速记要点",
+     "kelime": "试题"
+    },
+    {
+     "etiket": "文件夹",
+     "kelime": "文件夹"
+    },
+    {
+     "etiket": "按难度筛选",
+     "kelime": "难度"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kitapcik",
+   "metin": "自己动手制作试卷。A–H多种卷型，题目和选项随机打乱；PDF、Word任您选。",
+   "baslik": [
+    "试卷",
+    "自己",
+    "制作"
+   ],
+   "ust": "05 · 试卷制作",
+   "isaret": [
+    {
+     "etiket": "A–H卷型",
+     "kelime": "A–H"
+    },
+    {
+     "etiket": "一键打乱",
+     "kelime": "随机打乱"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "veli",
+   "metin": "成绩单批量发送给家长：可通过WhatsApp、电子邮件、短信、Telegram或Viber。用预设消息，一键切换下一位家长。",
+   "baslik": [
+    "发给家长",
+    "一键",
+    "搞定"
+   ],
+   "ust": "06 · 家长通知",
+   "isaret": [
+    {
+     "etiket": "已发送几位家长？",
+     "kelime": "批量"
+    },
+    {
+     "etiket": "发送方式",
+     "kelime": "WhatsApp"
+    },
+    {
+     "etiket": "下一位",
+     "kelime": "下一位"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "istatistik",
+   "metin": "总体分析中，所有班级一目了然。总体成绩、中位数、标准差、参考率全都有。",
+   "baslik": [
+    "所有",
+    "班级",
+    "一目了然"
+   ],
+   "ust": "07 · 总体分析",
+   "isaret": [
+    {
+     "etiket": "总体成绩",
+     "kelime": "所有班级"
+    },
+    {
+     "etiket": "中位数·标准差·参考率",
+     "kelime": "中位数"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "donem",
+   "metin": "学期末报告自动计算加权学期成绩。知识点达成报告和跟踪表也能一键生成。",
+   "baslik": [
+    "学期成绩",
+    "和",
+    "达成报告"
+   ],
+   "ust": "08 · 学期末报告",
+   "isaret": [
+    {
+     "etiket": "第一学期·第二学期·全年",
+     "kelime": "加权"
+    },
+    {
+     "etiket": "报告单与跟踪表",
+     "kelime": "知识点达成报告"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kapanis",
+   "metin": "立即下载 Netice，支持 Windows 和 Mac。免费试用十四天，无需注册。",
+   "baslik": [
+    "立即",
+    "下载"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Windows",
+    "Mac",
+    "14天免费"
+   ],
+   "etiket_kelime": [
+    "Windows",
+    "Mac",
+    "十四天"
+   ]
+  }
+ ]
+}

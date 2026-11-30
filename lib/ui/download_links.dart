@@ -4,9 +4,9 @@
 // .github/workflows/magaza-rozetleri.yml indirir ve PNG kopyasını üretir).
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../core/doc_badges.dart';
+import '../core/store_open.dart';
 import '../core/legal.dart';
 import '../l10n/l10n.dart';
 import 'ad_slot.dart' show AdQr;
@@ -22,7 +22,7 @@ List<StoreLink> get _stores => storeLinks;
 Future<void> _open(BuildContext context, String url) async {
   var ok = false;
   try {
-    ok = await launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
+    ok = await openStoreLink(url);
   } catch (_) {}
   if (!ok && context.mounted) toast(context, tr('Bağlantı açılamadı.'));
 }

@@ -1,0 +1,230 @@
+{
+ "_kaynak_ozet": "671fcf43c9",
+ "_not": "Elle yazılmış çeviri; Türkçe masaustu.json değişirse geçersiz olur.",
+ "sahneler": [
+  {
+   "kare": "giris",
+   "metin": "Netice kini hadir di komputer Anda! Koreksi LJK, bank soal, dan analisis ujian, semua dalam satu aplikasi.",
+   "baslik": [
+    "SEKARANG",
+    "di komputer"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Koreksi LJK",
+    "Bank soal",
+    "Analisis ujian"
+   ],
+   "etiket_kelime": [
+    "Koreksi LJK",
+    "bank soal",
+    "analisis ujian"
+   ]
+  },
+  {
+   "kare": "ana_sayfa",
+   "metin": "Di beranda, klik Pindai Kertas; koreksi lembar hasil scan dan file PDF sekaligus, atau pindai lembar dengan ponsel lalu kirim ke komputer. Waktu yang Anda hemat langsung terlihat di sini.",
+   "baslik": [
+    "DARI KERTAS",
+    "KE HASIL",
+    "dalam detik"
+   ],
+   "ust": "01 · BERANDA",
+   "isaret": [
+    {
+     "etiket": "Pindai sekali klik",
+     "kelime": "Pindai Kertas"
+    },
+    {
+     "etiket": "Waktu yang dihemat",
+     "kelime": "Waktu yang Anda hemat"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "sonuclar",
+   "metin": "Hasil langsung siap. Nilai rata-rata, tertinggi, dan terendah dalam sekejap. Laporan ujian? Unduh PDF sekali klik.",
+   "baslik": [
+    "HASIL",
+    "langsung",
+    "SIAP"
+   ],
+   "ust": "02 · HASIL",
+   "isaret": [
+    {
+     "etiket": "Rata-rata sekilas",
+     "kelime": "rata-rata"
+    },
+    {
+     "etiket": "Laporan PDF",
+     "kelime": "Laporan ujian"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "analiz",
+   "metin": "Analisis soal menghitung reliabilitas tes dan tingkat kesukaran tiap soal. Laporan ujian, rapor, dan dokumen massal siap dengan sekali klik.",
+   "baslik": [
+    "ANALISIS",
+    "mendalam",
+    "TIAP SOAL"
+   ],
+   "ust": "03 · ANALISIS SOAL",
+   "isaret": [
+    {
+     "etiket": "Reliabilitas",
+     "kelime": "reliabilitas"
+    },
+    {
+     "etiket": "Laporan sekali klik",
+     "kelime": "Laporan ujian"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kutuphane",
+   "metin": "Bangun bank soal Anda sendiri di Pustaka. Soal, ringkasan materi, catatan kilat, dan logo di satu tempat; atur dalam folder dan saring per tingkat kesulitan.",
+   "baslik": [
+    "BANK SOAL",
+    "selalu",
+    "BERSAMA ANDA"
+   ],
+   "ust": "04 · PUSTAKA",
+   "isaret": [
+    {
+     "etiket": "Soal · ringkasan · kilat",
+     "kelime": "Soal"
+    },
+    {
+     "etiket": "Folder",
+     "kelime": "folder"
+    },
+    {
+     "etiket": "Saring per kesulitan",
+     "kelime": "tingkat kesulitan"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kitapcik",
+   "metin": "Susun naskah soal ujian Anda sendiri. Paket A sampai H, soal dan pilihan jawaban diacak; mau PDF atau Word.",
+   "baslik": [
+    "NASKAH SOAL",
+    "buat",
+    "SENDIRI"
+   ],
+   "ust": "05 · NASKAH SOAL",
+   "isaret": [
+    {
+     "etiket": "Paket A–H",
+     "kelime": "Paket A sampai H"
+    },
+    {
+     "etiket": "Acak sekali klik",
+     "kelime": "diacak"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "veli",
+   "metin": "Kirim rapor ke wali murid sekaligus: lewat WhatsApp, email, SMS, Telegram, atau Viber. Dengan pesan siap pakai, sekali klik ke wali berikutnya.",
+   "baslik": [
+    "KIRIM KE",
+    "sekali klik",
+    "WALI MURID"
+   ],
+   "ust": "06 · KIRIM KE WALI",
+   "isaret": [
+    {
+     "etiket": "Terkirim ke berapa?",
+     "kelime": "sekaligus"
+    },
+    {
+     "etiket": "Cara kirim",
+     "kelime": "WhatsApp"
+    },
+    {
+     "etiket": "Berikutnya",
+     "kelime": "berikutnya"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "istatistik",
+   "metin": "Di analisis umum, semua kelas terlihat sekilas. Keberhasilan umum, median, simpangan baku, dan kehadiran sekaligus.",
+   "baslik": [
+    "SEMUA",
+    "KELAS",
+    "sekilas"
+   ],
+   "ust": "07 · ANALISIS UMUM",
+   "isaret": [
+    {
+     "etiket": "Keberhasilan umum",
+     "kelime": "semua kelas"
+    },
+    {
+     "etiket": "Median · SD · kehadiran",
+     "kelime": "median"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "donem",
+   "metin": "Laporan akhir semester menghitung nilai semester berbobot secara otomatis. Rapor capaian dan lembar pemantauan juga siap sekali klik.",
+   "baslik": [
+    "NILAI SEMESTER",
+    "dan",
+    "RAPOR CAPAIAN"
+   ],
+   "ust": "08 · LAPORAN AKHIR SEMESTER",
+   "isaret": [
+    {
+     "etiket": "Smt 1 · Smt 2 · setahun",
+     "kelime": "berbobot"
+    },
+    {
+     "etiket": "Rapor dan lembar pantau",
+     "kelime": "Rapor capaian"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kapanis",
+   "metin": "Unduh Netice untuk Windows dan Mac sekarang. Coba gratis empat belas hari; tanpa daftar.",
+   "baslik": [
+    "UNDUH",
+    "sekarang"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Windows",
+    "Mac",
+    "14 hari gratis"
+   ],
+   "etiket_kelime": [
+    "Windows",
+    "Mac",
+    "empat belas hari"
+   ]
+  }
+ ]
+}
