@@ -137,8 +137,7 @@
   {
    "id": "kapak",
    "tur": "kapak",
-   "metin": "In the Appearance step, turn on Cover page. There are seven cover designs: Simple, Official, Modern, Exam centre, Academy, University and Child-friendly. When you choose an Institution logo, it's printed both on the cover and in the header of the first page. In the same step you also set the typeface and the question font size.",
-   "baslik": "Cover, logo and typeface"
+   "metin": "Welcome to Netice Akademi. By the end of this training, you'll be able to use Netice from start to finish, even if you've never seen it before. We'll cover everything from adding your class and preparing an exam to scanning sheets, report cards and end-of-term reports."
   },
   {
    "id": "harita",
@@ -471,15 +470,15 @@
    "id": "kapak",
    "tur": "ekran",
    "bolum": 4,
-   "baslik": "Cover, logo and typeface",
+   "baslik": "Kapak, logo ve yazı tipi",
    "adimlar": [
-    "Seven cover designs",
-    "Institution logo on the cover and header",
-    "Choose font and size"
+    "Yedi kapak tasarımı",
+    "Kurum logosu kapakta ve başlıkta",
+    "Yazı tipi ve punto seçimi"
    ],
    "ekran": "k_kapak",
    "hedef": 0,
-   "metin": "In the Appearance step, turn on Cover page. There are seven cover designs: Simple, Official, Modern, Exam centre, Academy, University and Child-friendly. When you choose an Institution logo, it's printed both on the cover and in the header of the first page. In the same step you also set the typeface and the question font size."
+   "metin": "Welcome to Netice Akademi. By the end of this training, you'll be able to use Netice from start to finish, even if you've never seen it before. We'll cover everything from adding your class and preparing an exam to scanning sheets, report cards and end-of-term reports."
   },
   {
    "id": "kitapcik_pdf",
@@ -1096,14 +1095,14 @@
    "id": "veli",
    "tur": "masaustu",
    "bolum": 8,
-   "baslik": "Send the report card to parents",
+   "baslik": "Send report cards to parents",
    "adimlar": [
-    "Send report card to parent",
-    "WhatsApp, email or another app",
-    "Send to the whole class at once"
+    "WhatsApp, email, SMS, Telegram, Viber, LINE",
+    "Next parent in one click",
+    "Your own message template"
    ],
    "ekran": "veli",
-   "metin": "When you choose Send report card to parent, the report card is shared as a PDF with a ready-made message via WhatsApp, email or any app you like. With Send to all parents, you send the whole class's report cards one by one, each parent getting their own child's."
+   "metin": "When you tap Send report card to parent, you first choose how to send it: WhatsApp, email, SMS, Telegram, Viber, LINE or the share menu. The report card goes out as a PDF with a ready-made message. With Send to all parents, you send the whole class's report cards one by one, and each parent gets their own child's. The Next button opens the next parent. You can change the message to your own template, and you can take parents' phone numbers and email addresses from an Excel list."
   },
   {
    "id": "degerlendirme",
@@ -1606,12 +1605,12 @@
    "baslik": "Music while you work",
    "adimlar": [
     "Royalty-free classical pieces",
-    "Western classical and classical Turkish music",
-    "Download, then play offline"
+    "Your own playlists",
+    "Find and add royalty-free music"
    ],
    "ekran": "k_muzik",
    "hedef": 0,
-   "metin": "While you work, you can listen to royalty-free pieces by famous composers in the background. Open Music from Profile, then tap a track or play on shuffle. The music keeps playing as you move around the app. Stop it from the small player at the bottom of the screen. Tracks you download play without internet too."
+   "metin": "While you work, you can listen to royalty-free pieces by famous composers in the background. Open Music from Profile, then tap a track or play everything on shuffle. Use New playlist to build your own playlists. Use Find royalty-free music to find new tracks by topic and add them. The music keeps playing as you move around the app, and you can stop it from the small player at the bottom of the screen. A track downloads to your device the first time it plays, and after that it plays without internet too."
   },
   {
    "id": "sil",
@@ -1841,7 +1840,7 @@
   "ogrenci_ekran": "8e1c06153e",
   "karne": "99bfea6f7f",
   "toplu_belge": "93dc856ffa",
-  "veli": "b90c2e2feb",
+  "veli": "41b1ca5bcd",
   "degerlendirme": "c094aab4a7",
   "etiketler": "2c80b11ce5",
   "gruplar": "11f15c41d8",
@@ -1868,7 +1867,7 @@
   "masaustu_kitapcik": "d0a8dda9df",
   "yedek": "33e8440eb6",
   "yazi_tipi": "99c3af39c2",
-  "muzik": "434ff98461",
+  "muzik": "bfbb146606",
   "sil": "befcbf5099",
   "yardim": "ed55ce7429",
   "b13": "1d4f447cd8",

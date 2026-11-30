@@ -137,8 +137,7 @@
   {
    "id": "kapak",
    "tur": "kapak",
-   "metin": "En el paso Apariencia active la Portada. Hay siete diseños de portada: Sencillo, Oficial, Moderno, Centro de examen, Academia, Universidad e Infantil. Al elegir el Logotipo de la institución, el logo se imprime en la portada y en el encabezado de la primera página. En ese mismo paso también define la fuente y el tamaño de letra de las preguntas.",
-   "baslik": "Portada, logotipo y fuente"
+   "metin": "Bienvenido a Netice Akademi. Al terminar esta capacitación podrá usar Netice de principio a fin, aunque nunca lo haya usado antes: desde agregar su grupo y preparar el examen hasta escanear las hojas y sacar los boletines y los informes de fin de período."
   },
   {
    "id": "harita",
@@ -471,15 +470,15 @@
    "id": "kapak",
    "tur": "ekran",
    "bolum": 4,
-   "baslik": "Portada, logotipo y fuente",
+   "baslik": "Kapak, logo ve yazı tipi",
    "adimlar": [
-    "Siete diseños de portada",
-    "Logotipo de la institución en portada y encabezado",
-    "Elección de Fuente y tamaño"
+    "Yedi kapak tasarımı",
+    "Kurum logosu kapakta ve başlıkta",
+    "Yazı tipi ve punto seçimi"
    ],
    "ekran": "k_kapak",
    "hedef": 0,
-   "metin": "En el paso Apariencia active la Portada. Hay siete diseños de portada: Sencillo, Oficial, Moderno, Centro de examen, Academia, Universidad e Infantil. Al elegir el Logotipo de la institución, el logo se imprime en la portada y en el encabezado de la primera página. En ese mismo paso también define la fuente y el tamaño de letra de las preguntas."
+   "metin": "Bienvenido a Netice Akademi. Al terminar esta capacitación podrá usar Netice de principio a fin, aunque nunca lo haya usado antes: desde agregar su grupo y preparar el examen hasta escanear las hojas y sacar los boletines y los informes de fin de período."
   },
   {
    "id": "kitapcik_pdf",
@@ -1098,12 +1097,12 @@
    "bolum": 8,
    "baslik": "Envíe el boletín a la familia",
    "adimlar": [
-    "Enviar boletín a la familia",
-    "WhatsApp, correo electrónico u otra aplicación",
-    "Envío masivo a toda la clase"
+    "WhatsApp, correo electrónico, SMS, Telegram, Viber, LINE",
+    "A la siguiente familia con un clic",
+    "Su propia plantilla de mensaje"
    ],
    "ekran": "veli",
-   "metin": "Al tocar Enviar boletín a la familia, el boletín se comparte en PDF, con un mensaje listo, por WhatsApp, correo electrónico o la aplicación que prefiera. Con Enviar a todas las familias, envía los boletines de toda la clase uno tras otro, y cada familia recibe el de su hijo."
+   "metin": "Cuando toca Enviar boletín a la familia, primero elige cómo enviarlo: WhatsApp, correo electrónico, SMS, Telegram, Viber, LINE o el menú para compartir. El boletín sale en PDF con un mensaje ya listo. Con Enviar a todas las familias manda los boletines de todo el grupo, uno por uno, y cada familia recibe el de su hijo. El botón Siguiente abre a la próxima familia. Puede cambiar el mensaje por su propia plantilla y tomar los teléfonos y correos de las familias de una lista de Excel."
   },
   {
    "id": "degerlendirme",
@@ -1606,12 +1605,12 @@
    "baslik": "Música mientras trabaja",
    "adimlar": [
     "Obras clásicas libres de derechos",
-    "Música clásica occidental y clásica turca",
-    "Descárguela y escúchela sin internet"
+    "Sus propias listas de reproducción",
+    "Busque y agregue música libre de derechos"
    ],
    "ekran": "k_muzik",
    "hedef": 0,
-   "metin": "Mientras trabaja, puede escuchar de fondo obras libres de derechos de compositores famosos. Abra Música desde Perfil, toque una pieza o reproduzca en modo aleatorio. La música sigue sonando mientras navega por la app; la detiene desde el pequeño reproductor en la parte inferior de la pantalla. Las piezas que descargue se reproducen sin internet."
+   "metin": "Mientras trabaja, puede escuchar de fondo obras libres de derechos de compositores famosos. Abra Música desde Perfil y toque una pieza o reprodúzcalas en orden aleatorio. Con Nueva lista de reproducción arme sus propias listas. Con Buscar música libre de derechos encuentre piezas nuevas según el tema y agréguelas. La música sigue sonando mientras se mueve por la aplicación, y la detiene desde el pequeño reproductor en la parte de abajo de la pantalla. La primera vez que suena una pieza, se descarga al dispositivo, y después se puede escuchar sin internet."
   },
   {
    "id": "sil",
@@ -1841,7 +1840,7 @@
   "ogrenci_ekran": "8e1c06153e",
   "karne": "99bfea6f7f",
   "toplu_belge": "93dc856ffa",
-  "veli": "b90c2e2feb",
+  "veli": "41b1ca5bcd",
   "degerlendirme": "c094aab4a7",
   "etiketler": "2c80b11ce5",
   "gruplar": "11f15c41d8",
@@ -1868,7 +1867,7 @@
   "masaustu_kitapcik": "d0a8dda9df",
   "yedek": "33e8440eb6",
   "yazi_tipi": "99c3af39c2",
-  "muzik": "434ff98461",
+  "muzik": "bfbb146606",
   "sil": "befcbf5099",
   "yardim": "ed55ce7429",
   "b13": "1d4f447cd8",
