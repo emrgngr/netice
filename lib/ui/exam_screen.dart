@@ -5,7 +5,6 @@ import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:printing/printing.dart';
 
 import '../core/analysis.dart';
 import '../core/bloom.dart';
@@ -1849,44 +1848,14 @@ Future<void> openCardsPreview(BuildContext context, Exam exam, {String? studentI
   ));
 }
 
-/// Tek öğrencinin karnesini PDF olarak oluşturup telefonun paylaşım
-/// menüsünü açar (WhatsApp, e-posta, Drive…). Hazır bir veli mesajı eklenir.
-/// Paylaşım menüsü açıldıysa true döner.
+/// Tek öğrencinin karnesini veliye gönderme penceresini açar: WhatsApp
+/// (iki veli telefonu), e-posta, SMS, Telegram, Viber, LINE, paylaşım menüsü,
+/// PDF kaydetme ve mesajı kopyalama. Gönderildiyse true döner.
 Future<bool> shareStudentCard(BuildContext context, Exam exam, String studentId, {bool askPro = true}) async {
   if (askPro && (!await requirePro(context, ProFeature.parentShare) || !context.mounted)) return false;
-  final store = StoreScope.of(context);
-  final messenger = ScaffoldMessenger.maybeOf(context);
-  final st = store.studentById[studentId];
-  final results = store.resultsOf(exam);
-  final r = results.where((x) => x.sheet.studentId == studentId).firstOrNull;
-  if (st == null || r == null) return false;
-  try {
-    final lang = st.parentLanguage;
-    final bytes = await inLanguage(
-        lang,
-        () => buildStudentCardsPdf(
-            exam: exam,
-            results: results,
-            students: store.studentById,
-            onlyStudentId: studentId,
-            school: store.reportSchool,
-            notes: developmentNotes(store, [studentId]),
-            history: developmentHistory(store, exam, [studentId]),
-            studyTopics: BankAnalysis.studyTopics(exam, results, BankStore.instance, only: [studentId])));
-    final rep = ExamReport.build(exam, results);
-    final (subject, body) = inLanguageSync(
-        lang, () => (tr('{0} – {1} sınav karnesi', [st.fullName, exam.name]), parentMessage(store, exam, st, r, rep.stats.mean)));
-    await Printing.sharePdf(
-      bytes: bytes,
-      filename: '${_safe(st.fullName)}_${_safe(exam.name)}_karne.pdf',
-      subject: subject,
-      body: body,
-    );
-    return true;
-  } catch (e) {
-    messenger?.showSnackBar(SnackBar(content: Text(tr('Karne paylaşılamadı: {0}', [e]))));
-    return false;
-  }
+  final st = StoreScope.of(context).studentById[studentId];
+  if (st == null) return false;
+  return showParentSendSheet(context, exam, st);
 }
 
 /// Veliye gidecek hazır mesaj. [withSummary] ise karne eki olmadan da

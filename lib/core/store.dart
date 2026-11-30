@@ -129,6 +129,17 @@ class AppStore extends ChangeNotifier {
   /// Görünüm: 'system' (cihaza göre), 'light' (gündüz) veya 'dark' (gece).
   String themeMode = 'system';
 
+  /// Veli mesajı şablonu (boşsa hazır mesaj). Yer tutucular: {student},
+  /// {exam}, {date}, {score}, {max}, {mean}, {correct}, {wrong}, {blank},
+  /// {topics}, {teacher}, {school}, {class}.
+  String parentTemplate = '';
+
+  /// Velilere toplu gönderimde varsayılan yol (ParentChannel adı; 'auto').
+  String parentChannel = 'auto';
+
+  /// Velilere toplu gönderimde uygulamaya dönünce sıradakini kendiliğinden aç.
+  bool parentAutoNext = true;
+
   /// Uygulama ekranlarının yazı tipi (AppFont anahtarı) ve yazı boyutu oranı.
   String uiFont = 'netice';
   double uiTextScale = 1.0;
@@ -455,6 +466,9 @@ class AppStore extends ChangeNotifier {
         'bulkScanMode': bulkScanMode,
         if (bulkTrustCode) 'bulkTrustCode': true,
         'themeMode': themeMode,
+        if (parentTemplate.isNotEmpty) 'parentTemplate': parentTemplate,
+        'parentChannel': parentChannel,
+        'parentAutoNext': parentAutoNext,
         'uiFont': uiFont,
         'uiTextScale': uiTextScale,
         'promoHiddenUntil': promoHiddenUntil?.toIso8601String(),
@@ -546,6 +560,9 @@ class AppStore extends ChangeNotifier {
     final bm = j['bulkScanMode'];
     if (bm == 'ask' || bm == 'all' || bm == 'single') bulkScanMode = bm as String;
     bulkTrustCode = j['bulkTrustCode'] == true;
+    parentTemplate = j['parentTemplate'] as String? ?? '';
+    parentChannel = j['parentChannel'] as String? ?? 'auto';
+    parentAutoNext = j['parentAutoNext'] as bool? ?? true;
     final tm = j['themeMode'];
     if (tm == 'system' || tm == 'light' || tm == 'dark') themeMode = tm as String;
     final uf = j['uiFont'];
@@ -661,6 +678,14 @@ class AppStore extends ChangeNotifier {
     final set = parentSent.putIfAbsent(examId, () => <String>{});
     if (sent ? !set.add(studentId) : !set.remove(studentId)) return;
     if (set.isEmpty) parentSent.remove(examId);
+    _changed();
+  }
+
+  /// Velilere gönderim ayarlarını değiştirir.
+  void setParentSendPrefs({String? template, String? channel, bool? autoNext}) {
+    if (template != null) parentTemplate = template;
+    if (channel != null) parentChannel = channel;
+    if (autoNext != null) parentAutoNext = autoNext;
     _changed();
   }
 
@@ -963,6 +988,13 @@ class AppStore extends ChangeNotifier {
     for (final s in list.where((s) => s.parentPhone.isNotEmpty && s.number.isNotEmpty)) {
       final i = students.indexWhere((x) => x.className == s.className && x.number == s.number);
       if (i >= 0 && students[i].parentPhone != s.parentPhone) students[i] = students[i].copyWith(parentPhone: s.parentPhone);
+    }
+    for (final s in list.where((s) => (s.parentPhone2.isNotEmpty || s.parentEmail.isNotEmpty) && s.number.isNotEmpty)) {
+      final i = students.indexWhere((x) => x.className == s.className && x.number == s.number);
+      if (i >= 0) {
+        students[i] = students[i].copyWith(
+            parentPhone2: s.parentPhone2.isEmpty ? null : s.parentPhone2, parentEmail: s.parentEmail.isEmpty ? null : s.parentEmail);
+      }
     }
     for (final s in list.where((s) => s.nationalId.isNotEmpty && s.number.isNotEmpty)) {
       final i = students.indexWhere((x) => x.className == s.className && x.number == s.number);
