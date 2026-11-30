@@ -137,36 +137,47 @@ class _Plan {
   final bool slogan;
   final List<String> soon;
   final double pad; // kutu/bant iç boşluğu
-  const _Plan(this.h, this.gap, this.rows, this.qr, this.qrSize, this.slogan, this.soon, this.pad);
+  final bool compact; // tek satır: karekod · yazı · rozetler
+  const _Plan(this.h, this.gap, this.rows, this.qr, this.qrSize, this.slogan, this.soon, this.pad, {this.compact = false});
 
   static const sloganH = 9.0;
+  static const compactTextH = 24.0; // üç satırlık yazı
 
   double get badgesH => rows.isEmpty ? 0 : rows.length * h + (rows.length - 1) * gap;
   double get contentH {
+    if (compact) {
+      var m = badgesH;
+      if (qr && qrSize > m) m = qrSize;
+      if (slogan && compactTextH > m) m = compactTextH;
+      return m;
+    }
     final right = (slogan ? sloganH + gap : 0) + badgesH;
     return right > qrSize || !qr ? right : qrSize;
   }
 
   /// Toplam yükseklik: üstte rozet boşluğu (h/4) + içerik + kutu iç boşluğu.
   // +1 pt: yuvarlama payı (sütun taşarsa pdf paketi rozetleri çizmez).
-  double get height => gap + contentH + pad * 2 + 1;
+  double get top => compact ? 2 * PdfPageFormat.mm : gap;
+  double get height => top + contentH + pad * 2 + 1;
 }
 
 _Plan _plan(DocBadgePrefs p, BrandAssets a, double width) {
   const mm = PdfPageFormat.mm;
   final h = p.heightMm * mm;
   final gap = h / 4;
-  final pad = p.style == 'line' ? 0.0 : gap;
+  final compact = p.compact;
+  final pad = p.style == 'line' ? 0.0 : (compact ? 2 * mm : gap);
   final stores = [
     for (final s in p.visibleStores)
       if (a.badges[s.id] != null) (s, a.badges[s.id]!),
   ];
   final soon = [for (final (s, _) in stores) if (!s.live) s.name];
-  // Karekod: rozet boyunun 1,3 katı (en az 13 mm; telefon kamerası rahat okur).
-  final qrSize = (h * 1.3) < 13 * mm ? 13 * mm : h * 1.3;
+  // Karekod: büyük boyda en az 13 mm; küçük boyda 9 mm (telefon yine okur).
+  final qrSize = compact ? (h * 1.5 < 9 * mm ? 9 * mm : h * 1.5) : ((h * 1.3) < 13 * mm ? 13 * mm : h * 1.3);
   final qr = p.qr;
-  // Küçük bir pay: kayan nokta yuvarlaması satırı taşırmasın.
-  final avail = width - pad * 2 - (qr ? qrSize + gap : 0) - 2;
+  // Küçük bir pay: kayan nokta yuvarlaması satırı taşırmasın. Küçük boyda
+  // yazıya en az 45 mm yer bırakılır.
+  final avail = width - pad * 2 - (qr ? qrSize + gap : 0) - (compact && p.slogan ? 45 * mm + 3 * mm : 0) - 2;
   // Satırlara böl (sığmayan rozet alt satıra geçer; rozet hiç küçültülmez).
   final rows = <List<(StoreLink, BadgeArt)>>[];
   var row = <(StoreLink, BadgeArt)>[];
@@ -185,7 +196,7 @@ _Plan _plan(DocBadgePrefs p, BrandAssets a, double width) {
   }
   if (row.isNotEmpty) rows.add(row);
   if (avail <= 0) rows.clear();
-  return _Plan(h, gap, rows, qr, qrSize, p.slogan, soon, pad);
+  return _Plan(h, gap, rows, qr, qrSize, p.slogan, soon, pad, compact: compact);
 }
 
 /// Belge türüne göre etkin mi (ayar + Pro durumu [DocBadgePrefs.current]'ta).
@@ -298,12 +309,49 @@ pw.Widget _strip(DocBadgePrefs p, BrandAssets a, _Plan plan, {bool divider = tru
     ),
   );
 
+  // Küçük boy: karekod · logo ve iki satır yazı · rozetler, tek satırda.
+  final compactText = pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.center, children: [
+    if (a.logo != null) ...[
+      pw.ClipRRect(horizontalRadius: 2, verticalRadius: 2, child: pw.Image(a.logo!, width: 11, height: 11)),
+      pw.SizedBox(width: 4),
+    ],
+    pw.Expanded(
+      child: pw.UrlLink(
+        destination: downloadPageUrl,
+        child: pw.RichText(
+          maxLines: 3,
+          overflow: pw.TextOverflow.clip,
+          text: pw.TextSpan(style: pw.TextStyle(fontSize: 6.2, color: textMuted, lineSpacing: 0.5), children: [
+            pw.TextSpan(text: tr('Netice ile hazırlandı'), style: pw.TextStyle(fontWeight: pw.FontWeight.bold, color: textInk)),
+            const pw.TextSpan(text: '  ·  '),
+            pw.TextSpan(text: tr('Ücretsiz indirin'), style: pw.TextStyle(fontWeight: pw.FontWeight.bold, color: accent)),
+            // "Yakında" bilgisi tanıtım yazısından önce: dar alanda yazı kırpılırsa o kaybolsun.
+            if (plan.soon.isNotEmpty) ...[
+              const pw.TextSpan(text: '\n'),
+              pw.TextSpan(text: tr('Yakında: {0}', [plan.soon.join(', ')]), style: pw.TextStyle(fontWeight: pw.FontWeight.bold, color: textInk)),
+            ],
+            const pw.TextSpan(text: '\n'),
+            pw.TextSpan(text: tr('Optik kâğıtları telefonla okutun, sonuç ve karne saniyeler içinde.')),
+          ]),
+        ),
+      ),
+    ),
+  ]);
+  final compactBadges = pw.Column(mainAxisSize: pw.MainAxisSize.min, crossAxisAlignment: pw.CrossAxisAlignment.end, children: badgeRows);
+
   final content = pw.SizedBox(
     height: plan.contentH + 1,
-    child: pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.center, children: [
-      if (plan.qr) ...[qr, pw.SizedBox(width: plan.gap)],
-      pw.Expanded(child: right),
-    ]),
+    child: plan.compact
+        ? pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.center, children: [
+            if (plan.qr) ...[qr, pw.SizedBox(width: 2.5 * PdfPageFormat.mm)],
+            if (plan.slogan) pw.Expanded(child: compactText) else pw.Spacer(),
+            pw.SizedBox(width: 3 * PdfPageFormat.mm),
+            compactBadges,
+          ])
+        : pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.center, children: [
+            if (plan.qr) ...[qr, pw.SizedBox(width: plan.gap)],
+            pw.Expanded(child: right),
+          ]),
   );
 
   final decoration = switch (p.style) {
@@ -313,7 +361,7 @@ pw.Widget _strip(DocBadgePrefs p, BrandAssets a, _Plan plan, {bool divider = tru
   };
   return pw.Container(
     height: plan.height,
-    padding: pw.EdgeInsets.only(top: plan.gap),
+    padding: pw.EdgeInsets.only(top: plan.top),
     decoration: divider && p.style == 'line' ? const pw.BoxDecoration(border: pw.Border(top: pw.BorderSide(color: _line, width: 0.5))) : null,
     child: pw.Container(padding: pw.EdgeInsets.all(plan.pad), decoration: decoration, child: content),
   );
@@ -325,7 +373,8 @@ pw.Widget _strip(DocBadgePrefs p, BrandAssets a, _Plan plan, {bool divider = tru
 pw.Widget formBadgeStrip({required double width, required double height, DocBadgePrefs? prefs}) {
   _Plan pl0(DocBadgePrefs q) => _plan(q, BrandAssets.current, width);
   // Formda "Yakında" yazısına yer yok: yalnız yayındaki mağazalar.
-  var p = (prefs ?? DocBadgePrefs.current).copyWith(slogan: false, style: 'line', align: 'center', size: 'normal', upcoming: 'hide');
+  var p = (prefs ?? DocBadgePrefs.current).copyWith(slogan: false, style: 'line', align: 'center', upcoming: 'hide');
+  if (p.heightMm > 10) p = p.copyWith(size: 'normal');
   final a = BrandAssets.current;
   // Karekod formda rozet boyunda (10 mm) çizilir.
   bool fits(DocBadgePrefs q) {
@@ -341,7 +390,7 @@ pw.Widget formBadgeStrip({required double width, required double height, DocBadg
   }
   final plan = _plan(p, a, width - (p.qr ? height - pl0(p).qrSize : 0));
   if (plan.rows.length > 1 || (plan.rows.isEmpty && !plan.qr)) return pw.SizedBox();
-  final qrSize = height;
+  final qrSize = plan.qrSize < height ? plan.qrSize : height;
   return pw.SizedBox(
     width: width,
     height: height,

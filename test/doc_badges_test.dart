@@ -9,7 +9,7 @@ void main() {
     final q = DocBadgePrefs.fromJson(p.toJson());
     expect(q.toJson(), p.toJson());
     // Bilinmeyen değerler varsayılana döner.
-    expect(DocBadgePrefs.fromJson({'size': 'dev', 'style': 'x'}).size, 'normal');
+    expect(DocBadgePrefs.fromJson({'size': 'dev', 'style': 'x'}).size, 'mini');
   });
 
   test('App Store ilk sırada; yakında olanlar gizlenebilir', () {

@@ -27,8 +27,9 @@ List<StoreLink> get storeLinks => [
       StoreLink('mac_app_store', 'Mac App Store', macAppStoreLive ? appStoreLink : downloadPageUrl, macAppStoreLive),
     ];
 
-/// Rozet boyu (basılı yükseklik, mm). Apple'ın alt sınırı 10 mm.
-const docBadgeSizes = {'normal': 10.0, 'large': 12.0, 'xlarge': 14.0};
+/// Rozet boyu (basılı yükseklik, mm). Varsayılan küçük boy (kullanıcı
+/// isteği, 2026-11-30); Apple'ın önerdiği alt sınır 10 mm ('normal').
+const docBadgeSizes = {'mini': 6.0, 'small': 8.0, 'normal': 10.0, 'large': 12.0, 'xlarge': 14.0};
 
 class DocBadgePrefs {
   /// Belgelerde rozet şeridi gösterilsin mi (ücretsiz sürümde hep açık).
@@ -46,7 +47,7 @@ class DocBadgePrefs {
   /// "Netice ile hazırlandı" ve kısa tanıtım yazısı.
   final bool slogan;
 
-  /// Rozet boyu: normal (10 mm), large (12 mm), xlarge (14 mm).
+  /// Rozet boyu: mini (6 mm), small (8 mm), normal (10 mm), large (12 mm), xlarge (14 mm).
   final String size;
 
   /// Çok sayfalı belgede: 'every' her sayfa, 'first' ilk sayfa, 'last' son sayfa.
@@ -74,7 +75,7 @@ class DocBadgePrefs {
     this.upcoming = 'soon',
     this.qr = true,
     this.slogan = true,
-    this.size = 'normal',
+    this.size = 'mini',
     this.pages = 'every',
     this.style = 'line',
     this.align = 'end',
@@ -87,7 +88,10 @@ class DocBadgePrefs {
   /// [enabled], [forms], [documents], [word] hep açık).
   static DocBadgePrefs current = const DocBadgePrefs();
 
-  double get heightMm => docBadgeSizes[size] ?? 10;
+  double get heightMm => docBadgeSizes[size] ?? 6;
+
+  /// Küçük boylarda (10 mm altı) yazı, karekod ve rozetler tek satırda.
+  bool get compact => heightMm < 10;
 
   /// Çizilecek mağazalar (sıra: App Store önce).
   List<StoreLink> get visibleStores => [
