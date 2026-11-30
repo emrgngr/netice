@@ -35,6 +35,19 @@ def gerekli():
         if s.get('ipucu'):
             yield s['ipucu']
     yield from SABIT
+    # kilavuz_pdf.py'de doğrudan T('...') ile çevrilen metinler (kapak, alt bilgi, içindekiler...).
+    import ast
+    agac = ast.parse(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kilavuz_pdf.py'), encoding='utf-8').read())
+    for n in ast.walk(agac):
+        if (isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id == 'T' and n.args
+                and isinstance(n.args[0], ast.Constant) and isinstance(n.args[0].value, str)):
+            yield n.args[0].value
+    # Döngüyle çevrilenler: arka kapak kartları ve özellik etiketleri.
+    import kilavuz_pdf as K
+    for _, baslik, metin in K.ARKA_KARTLAR:
+        yield baslik
+        yield metin
+    yield from ('Telefonla optik okuma', 'Otomatik analiz ve karne', 'İnternetsiz çalışır', 'Kayıt gerekmez')
 
 
 def main():
