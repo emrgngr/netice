@@ -1,4 +1,3 @@
-import 'dart:convert';
 import 'dart:io';
 
 import 'package:file_picker/file_picker.dart';
@@ -11,7 +10,6 @@ import 'package:path_provider/path_provider.dart';
 import '../../bank/bank_excel.dart';
 import '../../core/spreadsheet.dart';
 import '../../bank/bank_models.dart';
-import '../../core/doc_text.dart';
 import '../../l10n/l10n.dart';
 import '../key_import_ui.dart' show ocrSupported;
 import '../theme.dart';
@@ -19,6 +17,7 @@ import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'image_tools.dart';
 import 'note_screens.dart';
+export 'note_import.dart' show noteFromDocument;
 
 bool get _mobile => !kIsWeb && (Platform.isAndroid || Platform.isIOS);
 
@@ -134,35 +133,6 @@ Future<String> ocrImageBytes(Uint8List bytes) async {
   }
 }
 
-/// PDF / Word / Excel / metin belgesinden not: metin çıkarılır, düzenleyici açılır.
-Future<void> noteFromDocument(BuildContext context, {NoteKind kind = NoteKind.summary}) async {
-  try {
-    final files = await FilePicker.pickFiles(
-      dialogTitle: tr('Ders notu belgesi'),
-      type: FileType.custom,
-      allowedExtensions: ['pdf', 'docx', ...spreadsheetExtensions, 'txt', 'md'],
-    );
-    if (files.isEmpty || !context.mounted) return;
-    final f = files.first;
-    final bytes = await f.readAsBytes();
-    final name = f.name.toLowerCase();
-    var text = name.endsWith('.txt') || name.endsWith('.md')
-        ? utf8.decode(bytes, allowMalformed: true)
-        : await compute((List<Object> a) => documentText(a[0] as Uint8List, a[1] as String), [bytes, name]);
-    text = text.replaceAll(RegExp(r'\n{3,}'), '\n\n').trim();
-    if (!context.mounted) return;
-    if (text.isEmpty) {
-      toast(context, tr('Belgeden yazı okunamadı (taranmış PDF olabilir). "PDF\'ten kes" ile sayfaları görsel olarak ekleyin.'));
-      return;
-    }
-    final title = f.name.replaceAll(RegExp(r'\.[^.]+$'), '').replaceAll('_', ' ');
-    await NoteEditorScreen.open(context,
-        bank.newNote(kind: kind).copyWith(title: title, body: text, source: f.name));
-  } catch (e) {
-    if (context.mounted) toast(context, tr('Okunamadı: {0}', [e]));
-  }
-}
-
 /// Fotoğraftan not: görsel eklenir, telefonda yazısı da okunur.
 Future<void> noteFromPhoto(BuildContext context, {NoteKind kind = NoteKind.summary, bool camera = false}) async {
   try {
@@ -170,18 +140,20 @@ Future<void> noteFromPhoto(BuildContext context, {NoteKind kind = NoteKind.summa
     if (_mobile) {
       final f = await ImagePicker().pickImage(source: camera ? ImageSource.camera : ImageSource.gallery, requestFullMetadata: false);
       if (f == null || !context.mounted) return;
-      bytes = await cropBytes(await f.readAsBytes(), null);
+      final raw = await f.readAsBytes();
+      if (!context.mounted) return;
+      bytes = await withBusy(context, () => cropBytes(raw, null));
     } else {
       bytes = await pickBankImage(context);
     }
     if (bytes == null || !context.mounted) return;
-    final id = await bank.saveImage(bytes);
-    var text = '';
-    if (ocrSupported) {
-      text = await ocrImageBytes(bytes);
-    }
+    final img = bytes;
+    final (id, text) = await withBusy(context, message: ocrSupported ? tr('Yazı okunuyor…') : null, () async {
+      final id = await bank.saveImage(img);
+      return (id, ocrSupported ? await ocrImageBytes(img) : '');
+    });
     if (!context.mounted) return;
-    await NoteEditorScreen.open(context, bank.newNote(kind: kind).copyWith(body: text, imageIds: [id]));
+    await NoteEditorScreen.open(context, bank.newNote(kind: kind).copyWith(body: text, imageIds: [id], origin: NoteOrigin.photo));
   } catch (e) {
     if (context.mounted) toast(context, tr('Açılamadı: {0}', [e]));
   }

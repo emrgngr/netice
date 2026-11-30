@@ -43,6 +43,9 @@ class BankStore extends ChangeNotifier {
   /// İçe aktarılmış kazanım listeleri (müfredat).
   final List<OutcomeList> outcomeLists = [];
 
+  /// Kullanıcının açtığı not ve soru klasörleri.
+  final List<BankFolder> folders = [];
+
   /// Son kullanılan etiket değerleri (yeni soru eklerken önerilir).
   String lastSubject = '';
   String lastGrade = '';
@@ -50,6 +53,16 @@ class BankStore extends ChangeNotifier {
 
   Directory? _dir;
   bool loaded = false;
+
+  /// Kütüphanede açık olan klasör: yeni eklenen notlar / sorular buraya
+  /// girer (kaydedilmez, yalnız o anki görünüm).
+  String? openNoteFolder;
+  String? openQuestionFolder;
+
+  BankNote _intoNoteFolder(BankNote n) =>
+      n.folderId == null && folderById(openNoteFolder) != null ? n.copyWith(folderId: openNoteFolder) : n;
+  BankQuestion _intoQuestionFolder(BankQuestion q) =>
+      q.folderId == null && folderById(openQuestionFolder) != null ? q.copyWith(folderId: openQuestionFolder, updated: q.updated) : q;
 
   static final _rnd = math.Random();
   static String newId(String prefix) =>
@@ -85,6 +98,7 @@ class BankStore extends ChangeNotifier {
     logoOnForms = false;
     outcomeLists.clear();
     passages.clear();
+    folders.clear();
     final f = _file!;
     if (await f.exists()) {
       try {
@@ -112,6 +126,7 @@ class BankStore extends ChangeNotifier {
         if (logoOnForms) 'logoOnForms': true,
         if (outcomeLists.isNotEmpty) 'outcomeLists': outcomeLists.map((l) => l.toJson()).toList(),
         if (passages.isNotEmpty) 'passages': passages.map((p) => p.toJson()).toList(),
+        if (folders.isNotEmpty) 'folders': folders.map((f) => f.toJson()).toList(),
         'lastSubject': lastSubject,
         'lastGrade': lastGrade,
         'lastTopic': lastTopic,
@@ -126,6 +141,7 @@ class BankStore extends ChangeNotifier {
     logoOnForms = j['logoOnForms'] == true;
     outcomeLists.addAll([for (final e in (j['outcomeLists'] as List? ?? [])) OutcomeList.fromJson((e as Map).cast<String, dynamic>())]);
     passages.addAll([for (final e in (j['passages'] as List? ?? [])) BankPassage.fromJson((e as Map).cast<String, dynamic>())]);
+    folders.addAll([for (final e in (j['folders'] as List? ?? [])) BankFolder.fromJson((e as Map).cast<String, dynamic>())]);
     lastSubject = j['lastSubject'] as String? ?? '';
     lastGrade = j['lastGrade'] as String? ?? '';
     lastTopic = j['lastTopic'] as String? ?? '';
@@ -145,7 +161,8 @@ class BankStore extends ChangeNotifier {
     if (f == null) return;
     await f.parent.create(recursive: true);
     final tmp = File('${f.path}.tmp');
-    await tmp.writeAsString(jsonEncode(toJsonMap()));
+    final big = questions.length + notes.length > 150 || notes.fold<int>(0, (a, n) => a + n.body.length) > 200000;
+    await tmp.writeAsString(await encodeJsonOffMain(toJsonMap(), large: big));
     await tmp.rename(f.path);
   }
 
@@ -279,7 +296,7 @@ class BankStore extends ChangeNotifier {
   void upsertQuestion(BankQuestion q) {
     final i = questions.indexWhere((x) => x.id == q.id);
     if (i < 0) {
-      questions.insert(0, q);
+      questions.insert(0, _intoQuestionFolder(q));
     } else {
       questions[i] = q;
     }
@@ -290,7 +307,7 @@ class BankStore extends ChangeNotifier {
   void addQuestions(Iterable<BankQuestion> list) {
     final l = list.toList();
     if (l.isEmpty) return;
-    questions.insertAll(0, l);
+    questions.insertAll(0, l.map(_intoQuestionFolder));
     _remember(l.last.subject, l.last.grade, l.last.topic);
     _changed();
   }
@@ -355,7 +372,7 @@ class BankStore extends ChangeNotifier {
   void upsertNote(BankNote n) {
     final i = notes.indexWhere((x) => x.id == n.id);
     if (i < 0) {
-      notes.insert(0, n);
+      notes.insert(0, _intoNoteFolder(n));
     } else {
       notes[i] = n;
     }
@@ -366,7 +383,7 @@ class BankStore extends ChangeNotifier {
   void addNotes(Iterable<BankNote> list) {
     final l = list.toList();
     if (l.isEmpty) return;
-    notes.insertAll(0, l);
+    notes.insertAll(0, l.map(_intoNoteFolder));
     _changed();
   }
 
@@ -430,6 +447,73 @@ class BankStore extends ChangeNotifier {
   }
 
   static String _norm(String s) => s.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
+
+  // ———————————————————————————— Klasörler
+
+  BankFolder? folderById(String? id) => id == null ? null : folders.where((f) => f.id == id).firstOrNull;
+
+  /// Türüne göre klasörler, ada göre sıralı.
+  List<BankFolder> foldersOf(FolderKind kind) =>
+      folders.where((f) => f.kind == kind).toList()..sort((a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()));
+
+  /// Aynı adlı klasör varsa onu, yoksa yenisini döndürür.
+  BankFolder addFolder(String name, FolderKind kind) {
+    final n = name.trim();
+    final same = folders.where((f) => f.kind == kind && f.name.toLowerCase() == n.toLowerCase()).firstOrNull;
+    if (same != null) return same;
+    final f = BankFolder(id: newId('f'), name: n, kind: kind, color: folders.where((x) => x.kind == kind).length, created: DateTime.now());
+    folders.add(f);
+    _changed();
+    return f;
+  }
+
+  void renameFolder(String id, String name) {
+    final i = folders.indexWhere((f) => f.id == id);
+    if (i < 0 || name.trim().isEmpty) return;
+    folders[i] = folders[i].copyWith(name: name.trim());
+    _changed();
+  }
+
+  /// Klasörü siler; içindekiler silinmez, klasörsüz kalır. [withItems] ise
+  /// içindeki notlar / sorular da silinir.
+  void deleteFolder(String id, {bool withItems = false}) {
+    folders.removeWhere((f) => f.id == id);
+    if (withItems) {
+      notes.removeWhere((n) => n.folderId == id);
+      questions.removeWhere((q) => q.folderId == id);
+    } else {
+      for (var i = 0; i < notes.length; i++) {
+        if (notes[i].folderId == id) notes[i] = notes[i].copyWith(clearFolder: true);
+      }
+      for (var i = 0; i < questions.length; i++) {
+        if (questions[i].folderId == id) questions[i] = questions[i].copyWith(clearFolder: true, updated: questions[i].updated);
+      }
+    }
+    _changed();
+  }
+
+  /// Notları klasöre taşır ([folderId] null: klasörden çıkarır).
+  void moveNotes(Iterable<String> ids, String? folderId) {
+    final set = ids.toSet();
+    for (var i = 0; i < notes.length; i++) {
+      if (set.contains(notes[i].id)) notes[i] = notes[i].copyWith(folderId: folderId, clearFolder: folderId == null);
+    }
+    _changed();
+  }
+
+  /// Soruları klasöre taşır ([folderId] null: klasörden çıkarır).
+  void moveQuestions(Iterable<String> ids, String? folderId) {
+    final set = ids.toSet();
+    for (var i = 0; i < questions.length; i++) {
+      if (set.contains(questions[i].id)) {
+        questions[i] = questions[i].copyWith(folderId: folderId, clearFolder: folderId == null, updated: questions[i].updated);
+      }
+    }
+    _changed();
+  }
+
+  int countIn(BankFolder f) =>
+      f.kind == FolderKind.notes ? notes.where((n) => n.folderId == f.id).length : questions.where((q) => q.folderId == f.id).length;
 
   // ———————————————————————————— Kitapçıklar
 
@@ -800,6 +884,7 @@ class BankStore extends ChangeNotifier {
       final m = (e as Map).cast<String, dynamic>();
       final q = BankQuestion.fromJson({
         ...m,
+        'folderId': null,
         'imageId': mapId(m['imageId'] as String?),
         'solutionImageId': mapId(m['solutionImageId'] as String?),
         if (m['choiceImages'] is List) 'choiceImages': [for (final c in m['choiceImages'] as List) mapId(c as String?)],
@@ -824,7 +909,7 @@ class BankStore extends ChangeNotifier {
     }
     for (final e in (j['notes'] as List? ?? [])) {
       final m = (e as Map).cast<String, dynamic>();
-      final n = BankNote.fromJson({...m, 'imageIds': [for (final id in (m['imageIds'] as List? ?? []).cast<String>()) ?ids[id]]});
+      final n = BankNote.fromJson({...m, 'folderId': null, 'imageIds': [for (final id in (m['imageIds'] as List? ?? []).cast<String>()) ?ids[id]]});
       final i = notes.indexWhere((x) => x.id == n.id);
       if (i < 0) {
         notes.add(n);
@@ -861,6 +946,7 @@ class BankStore extends ChangeNotifier {
     booklets.clear();
     outcomeLists.clear();
     passages.clear();
+    folders.clear();
     lastSubject = lastGrade = lastTopic = '';
     _memImages.clear();
     final d = _dir;

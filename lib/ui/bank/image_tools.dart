@@ -11,6 +11,7 @@ import 'package:printing/printing.dart';
 import '../../l10n/l10n.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import 'bank_widgets.dart' show withBusy;
 
 bool get _mobile => !kIsWeb && (Platform.isAndroid || Platform.isIOS);
 
@@ -121,7 +122,8 @@ Future<Uint8List?> pickBankImage(BuildContext context) async {
   );
   if (src == null || !context.mounted) return null;
   try {
-    final pages = await pickDocumentPages(context, camera: src == 'camera', gallery: src == 'gallery');
+    final pages = await withBusy(context, message: tr('Sayfalar hazırlanıyor…'),
+        () => pickDocumentPages(context, camera: src == 'camera', gallery: src == 'gallery'));
     if (pages.isEmpty || !context.mounted) return null;
     return await Navigator.of(context).push<Uint8List>(MaterialPageRoute(builder: (_) => CropScreen(pages: pages)));
   } catch (e) {

@@ -85,12 +85,18 @@ class BankImage extends StatelessWidget {
         child: Icon(Icons.broken_image_outlined, color: Theme.of(context).colorScheme.outline),
       );
     }
-    return Image.memory(b, height: height, width: width, fit: fit, gaplessPlayback: true, filterQuality: FilterQuality.medium);
+    // Görsel, gösterileceği boyuta küçültülerek çözülür: telefon fotoğrafı
+    // tam çözünürlükte açılınca liste ve düzenleyici takılıyordu.
+    final dpr = MediaQuery.maybeDevicePixelRatioOf(context) ?? 2;
+    final cw = width != null && width!.isFinite ? (width! * dpr).round() : null;
+    final ch = cw == null && height != null && height!.isFinite ? (height! * dpr).round() : null;
+    return Image.memory(b,
+        height: height, width: width, fit: fit, gaplessPlayback: true, filterQuality: FilterQuality.medium, cacheWidth: cw, cacheHeight: ch);
   }
 }
 
 /// Önerili metin kutusu (ders, konu, kazanım…).
-class SuggestField extends StatelessWidget {
+class SuggestField extends StatefulWidget {
   final TextEditingController controller;
   final String label;
   final List<String> Function() options;
@@ -99,21 +105,48 @@ class SuggestField extends StatelessWidget {
   const SuggestField({super.key, required this.controller, required this.label, required this.options, this.icon, this.onChanged});
 
   @override
-  Widget build(BuildContext context) => RawAutocomplete<String>(
-        textEditingController: controller,
-        focusNode: FocusNode(),
+  State<SuggestField> createState() => _SuggestFieldState();
+}
+
+class _SuggestFieldState extends State<SuggestField> {
+  // Odak düğümü kalıcı: her çizimde yenisi yaratılırsa yazarken odak kaçar
+  // ve eski düğümler bellekte birikir.
+  final _focus = FocusNode();
+  List<String>? _all;
+
+  @override
+  void initState() {
+    super.initState();
+    _focus.addListener(() {
+      if (_focus.hasFocus) _all = null;
+    });
+  }
+
+  @override
+  void dispose() {
+    _focus.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final w = widget;
+    return RawAutocomplete<String>(
+        textEditingController: w.controller,
+        focusNode: _focus,
         optionsBuilder: (v) {
           final q = v.text.trim().toLowerCase();
-          final all = options();
+          // Öneri listesi her tuşta yeniden hesaplanmaz; alana girince bir kez.
+          final all = _all ??= w.options();
           if (q.isEmpty) return all.take(12);
           return all.where((o) => o.toLowerCase().contains(q) && o.toLowerCase() != q).take(12);
         },
         fieldViewBuilder: (context, c, focus, submit) => TextField(
           controller: c,
           focusNode: focus,
-          onChanged: onChanged,
+          onChanged: w.onChanged,
           textCapitalization: TextCapitalization.sentences,
-          decoration: InputDecoration(labelText: label, prefixIcon: icon == null ? null : Icon(icon)),
+          decoration: InputDecoration(labelText: w.label, prefixIcon: w.icon == null ? null : Icon(w.icon)),
         ),
         optionsViewBuilder: (context, select, opts) => Align(
           alignment: AlignmentDirectional.topStart,
@@ -133,6 +166,7 @@ class SuggestField extends StatelessWidget {
           ),
         ),
       );
+  }
 }
 
 /// Dosyayı telefonda paylaşır, bilgisayarda kaydettirir.
@@ -260,4 +294,38 @@ class ChoiceChips<T> extends StatelessWidget {
             onSelected: (on) => onChanged(on ? ({...selected, v}) : ({...selected}..remove(v))),
           ),
       ]);
+}
+
+/// Uzun süren işi (belge okuma, yazı tanıma…) bekleme göstergesiyle yapar;
+/// kullanıcı uygulamanın takıldığını sanmaz.
+Future<T> withBusy<T>(BuildContext context, Future<T> Function() job, {String? message}) async {
+  final nav = Navigator.of(context, rootNavigator: true);
+  var shown = true;
+  showDialog<void>(
+    context: context,
+    barrierDismissible: false,
+    useRootNavigator: true,
+    builder: (ctx) => PopScope(
+      canPop: false,
+      child: Center(
+        child: Card(
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 26, vertical: 22),
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              const CircularProgressIndicator(),
+              if (message != null) ...[
+                const SizedBox(height: 16),
+                ConstrainedBox(constraints: const BoxConstraints(maxWidth: 260), child: Text(message, textAlign: TextAlign.center)),
+              ],
+            ]),
+          ),
+        ),
+      ),
+    ),
+  ).whenComplete(() => shown = false);
+  try {
+    return await job();
+  } finally {
+    if (shown && nav.mounted) nav.pop();
+  }
 }
