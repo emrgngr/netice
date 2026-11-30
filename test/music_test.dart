@@ -43,6 +43,8 @@ void main() {
     // Batı ve Türk müziği ayrı bölümlerde.
     expect(find.text('Batı klasik müziği'), findsOneWidget);
     expect(find.text('Klasik Türk müziği'), findsOneWidget);
+    await t.ensureVisible(find.byKey(const Key('parca_b')));
+    await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('parca_b')));
     await t.pump();
     expect(MusicService.instance.current?.id, 'b');
@@ -95,6 +97,81 @@ void main() {
     expect(m.position, Duration.zero);
     await m.previous();
     expect(m.current?.id, 'a');
+  });
+
+  test('çalma listesi: sonraki/önceki yalnız listede ilerler', () async {
+    final m = MusicService.instance;
+    final l = m.createPlaylist('Sabah', trackIds: ['c', 'a']);
+    expect(m.playlists.single.name, 'Sabah');
+    await m.play(m.tracks.indexWhere((t) => t.id == 'c'), fromList: l.id);
+    expect(m.queue.map((t) => t.id), ['c', 'a']);
+    await m.next();
+    expect(m.current?.id, 'a');
+    await m.next();
+    expect(m.current?.id, 'c', reason: 'liste sonunda başa döner, b atlanır');
+    m.addToPlaylist(l, m.byId('b')!);
+    m.movePlaylistTrack(l, 2, 0);
+    expect(l.trackIds, ['b', 'c', 'a']);
+    m.removeFromPlaylist(l, m.byId('c')!);
+    expect(l.trackIds, ['b', 'a']);
+    m.renamePlaylist(l, 'Akşam');
+    expect(l.name, 'Akşam');
+    m.deletePlaylist(l);
+    expect(m.playlists, isEmpty);
+    expect(m.queueListId, isNull);
+    expect(m.queue.length, 3, reason: 'liste silinince tüm müzikler çalınır');
+  });
+
+  test('tek parça tekrarı ve karışık çalma ayarı', () async {
+    final m = MusicService.instance;
+    m.setRepeatOne(true);
+    expect(m.repeatOne, isTrue);
+    m.setRepeatOne(false);
+    m.setShuffle(true);
+    await m.play(0);
+    await m.next();
+    expect(m.current?.id, isNot('a'), reason: 'karışıkta aynı parça art arda çalmaz');
+    m.setShuffle(false);
+  });
+
+  test('Commons arama yanıtı: yalnız kamu malı / CC0 ve MP3 çalınabilenler', () {
+    String page(int id, String title, String license, {String mime = 'application/ogg', bool mp3 = true, num duration = 200}) =>
+        '{"pageid":$id,"index":$id,"title":"$title","videoinfo":[{"url":"https://upload.wikimedia.org/x/$id.ogg",'
+        '"descriptionurl":"https://commons.wikimedia.org/wiki/$title","mime":"$mime","duration":$duration,'
+        '"extmetadata":{"LicenseShortName":{"value":"$license"},"Artist":{"value":"<a href=\\"x\\">Musopen</a>"}},'
+        '"derivatives":[${mp3 ? '{"src":"https://upload.wikimedia.org/t/$id.ogg.mp3","type":"audio/mpeg; codecs=\\"mp3\\""}' : ''}]}]}';
+    final body = '{"query":{"pages":['
+        '${page(1, 'File:Chopin_-_Nocturne_op._9.ogg', 'Public domain')},'
+        '${page(2, 'File:Modern piece.ogg', 'CC BY-SA 4.0')},'
+        '${page(3, 'File:Bach Air.ogg', 'CC0')},'
+        '${page(4, 'File:Only ogg.ogg', 'Public domain', mp3: false)},'
+        '${page(5, 'File:Speech.ogg', 'Public domain', duration: 3)},'
+        '${page(6, 'File:Direct.mp3', 'Public domain', mime: 'audio/mpeg', mp3: false)},'
+        '${page(7, 'File:Attribution.ogg', 'CC BY 3.0')}'
+        ']}}';
+    final r = MusicService.parseCommonsSearch(body);
+    expect(r.map((t) => t.title), ['Chopin - Nocturne op. 9', 'Bach Air', 'Direct']);
+    expect(r.first.directUrl, 'https://upload.wikimedia.org/t/1.ogg.mp3');
+    expect(r.first.composer, 'Musopen');
+    expect(r.first.found, isTrue);
+    expect(r.last.directUrl, 'https://upload.wikimedia.org/x/6.ogg');
+    expect(MusicService.isFreeLicense('Public domain'), isTrue);
+    expect(MusicService.isFreeLicense('CC0'), isTrue);
+    expect(MusicService.isFreeLicense('CC BY 4.0'), isFalse);
+    expect(MusicService.isFreeLicense('CC BY-NC 2.0'), isFalse);
+  });
+
+  test('bulunan parça eklenir, listeye konur ve kaldırılır', () async {
+    final m = MusicService.instance;
+    const f = MusicTrack(id: 'c99', title: 'Bulunan', composer: '', file: 'c99.mp3', kind: 'bulunan', directUrl: 'https://x/y.mp3');
+    final l = m.createPlaylist('Keşif');
+    await m.addFound(f, toList: l);
+    expect(m.inLibrary(f), isTrue);
+    expect(l.trackIds, ['c99']);
+    expect(m.byId('c99')?.url, 'https://x/y.mp3');
+    m.removeFound(f);
+    expect(m.inLibrary(f), isFalse);
+    expect(l.trackIds, isEmpty);
   });
 
   test('liste dosyası okunur', () {
