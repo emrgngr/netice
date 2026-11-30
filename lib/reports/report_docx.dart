@@ -9,6 +9,7 @@ import 'package:archive/archive.dart';
 
 import '../core/bloom.dart';
 import '../core/deneme.dart';
+import '../core/fonts.dart';
 import '../core/models.dart';
 import '../core/report.dart';
 import '../core/scoring.dart';
@@ -37,11 +38,7 @@ class DocxReport {
   DocxReport(this.school, {this.landscape = false});
 
   bool get _rtl => L10n.rtl;
-  String get _font => switch (school.fontFamily) {
-        'times' => 'Times New Roman',
-        'arial' => 'Arial',
-        _ => 'Calibri',
-      };
+  String get _font => AppFont.of(school.fontFamily).wordName;
 
   /// Yazı alanının genişliği (twip).
   int get _textWidth => (landscape ? 16838 : 11906) - 2 * 900;

@@ -4,6 +4,7 @@ import 'bank/bank_store.dart';
 import 'core/ad_admin.dart';
 import 'core/ads.dart';
 import 'core/cloud.dart';
+import 'core/fonts.dart';
 import 'core/pro.dart';
 import 'core/store.dart';
 import 'core/updates.dart';
@@ -59,12 +60,23 @@ class NeticeApp extends StatelessWidget {
         builder: (context, _) {
           // Geri tuşu (Android geri, masaüstünde Esc / Alt+Sol / fare geri düğmesi).
           final back = BackNav.of(L10n.code);
+          // Ayarlar > Görünüm'de seçilen yazı tipi ve yazı boyutu.
+          NTheme.family = AppFont.of(store.uiFont).family;
+          final textScale = store.uiTextScale;
           return MaterialApp(
           key: ValueKey(L10n.code),
           navigatorKey: back.navigatorKey,
           navigatorObservers: [back.observer],
           // Yüzen müzik çalar her sayfanın üstünde durur (yalnız müzik açıksa görünür).
-          builder: (context, child) => back.wrap(MusicOverlay(navigatorKey: back.navigatorKey, child: child ?? const SizedBox())),
+          builder: (context, child) {
+            final page = back.wrap(MusicOverlay(navigatorKey: back.navigatorKey, child: child ?? const SizedBox()));
+            if (textScale == 1.0) return page;
+            final mq = MediaQuery.of(context);
+            return MediaQuery(
+              data: mq.copyWith(textScaler: TextScaler.linear((mq.textScaler.scale(14) / 14 * textScale).clamp(0.8, 2.2))),
+              child: page,
+            );
+          },
           title: 'Netice',
           debugShowCheckedModeBanner: false,
           theme: NTheme.light(),

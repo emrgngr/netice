@@ -5,6 +5,7 @@
 library;
 
 import '../l10n/l10n.dart';
+import 'fonts.dart';
 import 'id_fields.dart';
 
 export 'id_fields.dart';
@@ -1049,13 +1050,9 @@ class SchoolInfo {
     this.officialHeader = true,
   });
 
-  static const fontFamilies = ['netice', 'times', 'arial'];
+  static List<String> get fontFamilies => AppFont.keys;
 
-  static String fontLabel(String f) => switch (f) {
-        'times' => tr('Times New Roman benzeri (tırnaklı)'),
-        'arial' => tr('Arial benzeri (sade)'),
-        _ => tr('Netice (modern)'),
-      };
+  static String fontLabel(String f) => AppFont.of(f).label;
 
   bool get isEmpty => name.trim().isEmpty;
 
@@ -1218,6 +1215,9 @@ class SchoolInfo {
     String? instructorTitle,
     String? groupLabel,
     bool? officialHeader,
+    String? fontFamily,
+    double? headerSize,
+    double? signSize,
   }) =>
       SchoolInfo(
         province: province ?? this.province,
@@ -1237,12 +1237,12 @@ class SchoolInfo {
         localUnit: localUnit,
         units: units,
         titleSystem: titleSystem,
-        fontFamily: fontFamily,
-        headerSize: headerSize,
+        fontFamily: fontFamily ?? this.fontFamily,
+        headerSize: headerSize ?? this.headerSize,
         headerBold: headerBold,
         headerItalic: headerItalic,
         headerUnderline: headerUnderline,
-        signSize: signSize,
+        signSize: signSize ?? this.signSize,
         officialHeader: officialHeader ?? this.officialHeader,
       );
 

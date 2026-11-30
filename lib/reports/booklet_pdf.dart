@@ -78,8 +78,10 @@ Future<Uint8List> buildBookletPdf(
   final o = plan.options;
   final kids = o.kids;
   if (kids || (o.coverPage && o.coverDesign == CoverDesign.kids)) useKidTheme(o.kidTheme);
-  final baseTheme = await pdfTheme(school.fontFamily);
-  final theme = kids ? await kidPdfTheme(school.fontFamily) : baseTheme;
+  // Kitapçıkta ayrıca yazı tipi seçildiyse o, yoksa Kurum bilgilerindeki yazı tipi.
+  final family = o.fontFamily.isEmpty ? school.fontFamily : o.fontFamily;
+  final baseTheme = await pdfTheme(family);
+  final theme = kids ? await kidPdfTheme(family) : baseTheme;
   final doc = pw.Document(title: o.title.isEmpty ? tr('Soru kitapçığı') : o.title, author: 'Netice', theme: theme);
   final ctx = pw.Context(document: doc.document).inheritFromAll([theme]);
   final format = switch (o.paper) {
@@ -696,7 +698,7 @@ Future<Uint8List> buildBookletPdf(
   pw.Widget header(BookletVariant v, {bool cover = false}) {
     if (kids) return kidHeader(v, cover: cover);
     final official = o.officialHeader && school.official;
-    final titleStyle = pw.TextStyle(fontSize: cover ? 18 : 13, fontWeight: pw.FontWeight.bold, color: _ink);
+    final titleStyle = pw.TextStyle(fontSize: (cover ? o.titleSize * 1.38 : o.titleSize).clamp(9.0, 30.0), fontWeight: pw.FontWeight.bold, color: _ink);
     final title = o.title.trim().isEmpty ? tr('Sınav') : o.title.trim();
     final left = pw.Column(
       crossAxisAlignment: official ? pw.CrossAxisAlignment.center : pw.CrossAxisAlignment.start,
@@ -1022,7 +1024,7 @@ Future<Uint8List> buildBookletPdf(
       doc.addPage(bookletCoverPage(
         coverData(v),
         format: format,
-        theme: o.coverDesign == CoverDesign.kids ? await kidPdfTheme(school.fontFamily) : baseTheme,
+        theme: o.coverDesign == CoverDesign.kids ? await kidPdfTheme(family) : baseTheme,
         dir: dir,
       ));
     } else if (o.coverPage) {
