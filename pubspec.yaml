@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.4+1
+version: 1.0.5+1
 
 environment:
   sdk: ^3.14.0
@@ -505,7 +505,7 @@ msix_config:
   identity_name: EmineEbruGNGR.Netice
   publisher: "CN=24886F96-74DD-4160-8580-4BED93BD0503"
   publisher_display_name: "Emine Ebru GÜNGÖR"
-  msix_version: 1.0.4.0
+  msix_version: 1.0.5.0
   logo_path: assets/icon/netice_icon_1024.png
   capabilities: internetClient
   languages: tr-tr, en-us, de-de, fr-fr, es-es, it-it, ru-ru, ar-sa, az-latn-az, zh-cn, ja-jp, pt-br, hi-in, id-id, ko-kr

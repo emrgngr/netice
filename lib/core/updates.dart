@@ -50,6 +50,15 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.5', [
+        ReleaseItem(tr('Yeni ferah tasarım: telefonda ve bilgisayarda iç sayfalar kart görünümünde.')),
+        ReleaseItem(tr('Kütüphanede klasörler, belge türüne göre bölümler ve birden çok PDF ekleme.')),
+        ReleaseItem(tr('Kitapçıkta ve optik formda kurum logosu; yeni kitapçık kapakları.')),
+        ReleaseItem(tr('Kitapçık oluşturucu ders notlarından soru hazırlar; zorluk yüzdesi seçilebilir.')),
+        ReleaseItem(tr('Listelerde birden çok öğeyi seçip silme ve Geri al.')),
+        ReleaseItem(tr('Yüzlerce yeni yazı tipi ve punto seçenekleri.')),
+        ReleaseItem(tr('Rapor ve belgelerde yakınlaştırma düğmeleri; çalışırken dinlemek için müzik bölümü.')),
+      ]),
       ReleaseNote('1.0.4', [
         ReleaseItem(tr('Yeni sürüm çıkınca uygulama kendiliğinden haber verir ve yenilikleri gösterir.')),
       ]),
