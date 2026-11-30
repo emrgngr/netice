@@ -137,7 +137,7 @@
   {
    "id": "kapak",
    "tur": "kapak",
-   "metin": "Welcome to Netice Akademi. By the end of this training, you'll be able to use Netice from start to finish, even if you've never seen it before. We'll cover everything from adding your class and preparing an exam to scanning sheets, report cards and end-of-term reports."
+   "metin": "Welcome to Netice Akademi. By the end of this training, you'll be able to use Netice from start to finish, even if you've never used it before. You'll learn everything from adding your class and preparing an exam to scanning sheets and creating report cards and end-of-term reports."
   },
   {
    "id": "harita",
@@ -478,7 +478,7 @@
    ],
    "ekran": "k_kapak",
    "hedef": 0,
-   "metin": "Welcome to Netice Akademi. By the end of this training, you'll be able to use Netice from start to finish, even if you've never seen it before. We'll cover everything from adding your class and preparing an exam to scanning sheets, report cards and end-of-term reports."
+   "metin": "Welcome to Netice Akademi. By the end of this training, you'll be able to use Netice from start to finish, even if you've never used it before. You'll learn everything from adding your class and preparing an exam to scanning sheets and creating report cards and end-of-term reports."
   },
   {
    "id": "kitapcik_pdf",
@@ -1599,6 +1599,20 @@
    "metin": "In the Appearance section of Settings, choose the typeface for the app and for your documents. There are sixty-eight built-in typefaces. With the library button, you can search more than one thousand eight hundred typefaces by language and download them. The Font size setting makes text bigger on every screen. The Document font is used in booklets, reports and report cards."
   },
   {
+   "id": "rozet",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Store badges on documents",
+   "adimlar": [
+    "Official store badges and QR code",
+    "Choose where they appear",
+    "Can be turned off with Pro"
+   ],
+   "ekran": "k_rozet",
+   "hedef": 0,
+   "metin": "The reports, report cards, booklets and bubble sheets that Netice creates have official store badges and a download QR code at the bottom. Colleagues who see the document can download Netice from there. In Settings, under Documents, you choose where they appear, which stores to show, the QR code and the badge size. Badges stay on in the free version. You can turn them off with Netice Pro."
+  },
+  {
    "id": "muzik",
    "tur": "ekran",
    "bolum": 12,
@@ -1867,6 +1881,7 @@
   "masaustu_kitapcik": "d0a8dda9df",
   "yedek": "33e8440eb6",
   "yazi_tipi": "99c3af39c2",
+  "rozet": "a255b0d353",
   "muzik": "bfbb146606",
   "sil": "befcbf5099",
   "yardim": "ed55ce7429",

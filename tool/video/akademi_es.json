@@ -137,7 +137,7 @@
   {
    "id": "kapak",
    "tur": "kapak",
-   "metin": "Bienvenido a Netice Akademi. Al terminar esta capacitación podrá usar Netice de principio a fin, aunque nunca lo haya usado antes: desde agregar su grupo y preparar el examen hasta escanear las hojas y sacar los boletines y los informes de fin de período."
+   "metin": "Bienvenido a Netice Akademi. Al terminar esta capacitación, podrás usar Netice de principio a fin, aunque nunca lo hayas usado antes: desde agregar tu grupo y preparar el examen hasta escanear las hojas y obtener las boletas y los informes de fin de periodo."
   },
   {
    "id": "harita",
@@ -478,7 +478,7 @@
    ],
    "ekran": "k_kapak",
    "hedef": 0,
-   "metin": "Bienvenido a Netice Akademi. Al terminar esta capacitación podrá usar Netice de principio a fin, aunque nunca lo haya usado antes: desde agregar su grupo y preparar el examen hasta escanear las hojas y sacar los boletines y los informes de fin de período."
+   "metin": "Bienvenido a Netice Akademi. Al terminar esta capacitación, podrás usar Netice de principio a fin, aunque nunca lo hayas usado antes: desde agregar tu grupo y preparar el examen hasta escanear las hojas y obtener las boletas y los informes de fin de periodo."
   },
   {
    "id": "kitapcik_pdf",
@@ -1599,6 +1599,20 @@
    "metin": "En la sección Apariencia de Ajustes, elija la fuente de la app y de los documentos. Hay sesenta y ocho fuentes listas; con el botón Biblioteca puede buscar por idioma y descargar más de mil ochocientas fuentes. El ajuste Tamaño de letra agranda el texto en todas las pantallas. La fuente de los documentos se aplica a cuadernillos, informes y boletas."
   },
   {
+   "id": "rozet",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Insignias de tiendas en los documentos",
+   "adimlar": [
+    "Insignias oficiales de tiendas y código QR",
+    "Elige dónde aparecen",
+    "Se pueden desactivar con Pro"
+   ],
+   "ekran": "k_rozet",
+   "hedef": 0,
+   "metin": "Los informes, boletas, cuadernillos y hojas de respuestas que prepara Netice llevan al pie las insignias oficiales de las tiendas y un código QR de descarga. Tus colegas que vean el documento pueden descargar Netice desde ahí. En Ajustes, sección Documentos, eliges dónde aparecen, qué tiendas se muestran, el código QR y el tamaño de las insignias. En la versión gratuita las insignias se mantienen; con Netice Pro puedes desactivarlas."
+  },
+  {
    "id": "muzik",
    "tur": "ekran",
    "bolum": 12,
@@ -1867,6 +1881,7 @@
   "masaustu_kitapcik": "d0a8dda9df",
   "yedek": "33e8440eb6",
   "yazi_tipi": "99c3af39c2",
+  "rozet": "a255b0d353",
   "muzik": "bfbb146606",
   "sil": "befcbf5099",
   "yardim": "ed55ce7429",
