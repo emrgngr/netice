@@ -1,0 +1,1880 @@
+{
+ "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
+ "ad": "Netice Akademi",
+ "alt_baslik": "A complete training, start to finish",
+ "bolumler": [
+  {
+   "no": 1,
+   "ad": "Getting started",
+   "simge": "start",
+   "ogrenecekler": [
+    "Installing Netice and first launch",
+    "Getting to know Home",
+    "Institution details and grading system"
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Classes and students",
+   "simge": "classes",
+   "ogrenecekler": [
+    "Importing from an Excel, e-Okul or PDF list",
+    "Adding students one by one",
+    "Why the school number matters"
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Creating an exam",
+   "simge": "exam",
+   "ogrenecekler": [
+    "New exam and answer key",
+    "Scoring and wrong-answer penalties",
+    "Open-ended questions and booklet versions"
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Question bank and booklets",
+   "simge": "library",
+   "ogrenecekler": [
+    "Writing questions, cropping from pages, organizing in folders",
+    "Questions from your lesson notes with AI",
+    "Booklet with cover and answer key"
+   ]
+  },
+  {
+   "no": 5,
+   "ad": "Printing forms",
+   "simge": "print",
+   "ogrenecekler": [
+    "Named and blank answer sheets",
+    "Short quiz form",
+    "Setting up a publisher's form"
+   ]
+  },
+  {
+   "no": 6,
+   "ad": "Scanning sheets",
+   "simge": "scan",
+   "ogrenecekler": [
+    "Serial scanning with the camera",
+    "Scanning all classes together",
+    "Scanning with your phone and sending to your computer"
+   ]
+  },
+  {
+   "no": 7,
+   "ad": "Results and exam analysis",
+   "simge": "report",
+   "ogrenecekler": [
+    "Results list and analysis screen",
+    "The six-page exam report",
+    "Item analysis and action plan"
+   ]
+  },
+  {
+   "no": 8,
+   "ad": "Student and parent reports",
+   "simge": "parents",
+   "ogrenecekler": [
+    "Student report card and progress",
+    "Printing documents in bulk",
+    "Sending to parents and study groups"
+   ]
+  },
+  {
+   "no": 9,
+   "ad": "Class and school analysis",
+   "simge": "compare",
+   "ogrenecekler": [
+    "Class comparison",
+    "School-wide analysis",
+    "e-Okul and Excel lists"
+   ]
+  },
+  {
+   "no": 10,
+   "ad": "End of term and year",
+   "simge": "term",
+   "ogrenecekler": [
+    "End-of-term grade sheet",
+    "Term outcome report card",
+    "Outcome tracking and handover file"
+   ]
+  },
+  {
+   "no": 11,
+   "ad": "Child-friendly for primary school",
+   "simge": "booklet",
+   "ogrenecekler": [
+    "Colorful booklet and answer card",
+    "Child report card and class report",
+    "Certificate of achievement"
+   ]
+  },
+  {
+   "no": 12,
+   "ad": "Your computer and your data",
+   "simge": "data",
+   "ogrenecekler": [
+    "Windows and Mac app",
+    "Backup, fonts and music",
+    "Deleting, editing and privacy"
+   ]
+  },
+  {
+   "no": 13,
+   "ad": "Netice Pro",
+   "simge": "pro",
+   "ogrenecekler": [
+    "Free vs. Pro",
+    "Plans and the school package"
+   ]
+  }
+ ],
+ "sahneler": [
+  {
+   "id": "kapak",
+   "tur": "kapak",
+   "metin": "In the Appearance step, turn on Cover page. There are seven cover designs: Simple, Official, Modern, Exam centre, Academy, University and Child-friendly. When you choose an Institution logo, it's printed both on the cover and in the header of the first page. In the same step you also set the typeface and the question font size.",
+   "baslik": "Cover, logo and typeface"
+  },
+  {
+   "id": "harita",
+   "tur": "harita",
+   "baslik": "This training has 13 sections",
+   "metin": "The training has thirteen sections. Each one covers a single task and shows you real screens and real report printouts. In the examples, we'll use class nine A and the Physics exam at Netice Sample High School. You can also watch just the section you need."
+  },
+  {
+   "id": "b1",
+   "tur": "bolum",
+   "bolum": 1,
+   "metin": "Section one: Getting started. We'll install Netice, get to know the home screen and enter your institution's details."
+  },
+  {
+   "id": "kurulum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Download Netice and open it",
+   "adimlar": [
+    "Search for \"Netice\" on Google Play, the App Store or the Microsoft Store",
+    "No sign-up or account needed",
+    "Watch the short intro on first launch and tap Continue"
+   ],
+   "ekran": "01_tanitim",
+   "hedef": 0,
+   "metin": "Download Netice for free on your phone from Google Play or the App Store, or on your computer from the Microsoft Store or the Mac App Store. You don't need to sign up or create an account. Your data stays on your own device. The first time you open the app, you'll see a short introduction. Tap Continue."
+  },
+  {
+   "id": "ana_sayfa",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Home: everything is one tap away",
+   "adimlar": [
+    "Search box at the top: finds any feature",
+    "Big Scan button in the middle",
+    "At the bottom: Home, Classes, Library, Profile, Settings"
+   ],
+   "ekran": "02_ana",
+   "hedef": 1,
+   "metin": "This is the Home screen. Just type what you're looking for in the search box at the top. It can be a student, an exam or the name of a feature. The big green Scan button in the middle starts scanning sheets. Use the menu at the bottom to go to Classes, Library, Profile and Settings."
+  },
+  {
+   "id": "kurum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Enter your institution details once",
+   "adimlar": [
+    "Open Institution details in Settings",
+    "Choose the institution type: school, university, police academy, course…",
+    "Province, district, school name, subject and teacher details"
+   ],
+   "ekran": "11_kurum",
+   "hedef": 1,
+   "metin": "Open Institution details in Settings. Choose your institution type. It can be a school, a university, a police academy, a military school or a course. Enter the province, district, school name, subject, teacher and principal details once. Below, you'll see right away how your official letterhead will look."
+  },
+  {
+   "id": "resmi_baslik",
+   "tur": "belge",
+   "bolum": 1,
+   "baslik": "Official heading and signatures on every report",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.02,
+      0.92,
+      0.13
+     ],
+     "not": "Official heading"
+    },
+    {
+     "kutu": [
+      0.08,
+      0.82,
+      0.92,
+      0.93
+     ],
+     "not": "Teacher and principal signature area"
+    }
+   ],
+   "metin": "These details are added to every report automatically. Each document starts with your institution's official heading and ends with a signature area for the teacher and the principal. Just print the report and sign it."
+  },
+  {
+   "id": "not_sistemi",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Choose your grading system",
+   "adimlar": [
+    "Open Grading system in Settings",
+    "Pick a ready-made system or create your own",
+    "Report cards and reports use these levels"
+   ],
+   "ekran": "k_not_sistemi",
+   "hedef": 1,
+   "metin": "In the Grading system section of Settings, choose the ready-made system for your country. For Turkey, the levels Excellent, Good, Medium, Pass and Fail are already set up. If your institution uses a different system, you can type in the level names and their minimum scores yourself."
+  },
+  {
+   "id": "ayarlar",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Language, appearance and sound",
+   "adimlar": [
+    "App language: choose from 15 languages",
+    "Dark and light mode",
+    "Scan sound and vibration"
+   ],
+   "ekran": "12_ayarlar",
+   "hedef": 0,
+   "metin": "In Settings, you can switch the app language between fifteen languages, choose dark or light mode, and turn the scan sound and vibration on or off. The first time you open the app, it shows a sample class and exam. Before you start with your own data, clear them with Delete sample data in Settings."
+  },
+  {
+   "id": "b2",
+   "tur": "bolum",
+   "bolum": 2,
+   "metin": "Section two: Classes and students. We'll bring your student list into the app in a few seconds."
+  },
+  {
+   "id": "siniflar",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Import your student list",
+   "adimlar": [
+    "Go to the Classes tab at the bottom",
+    "Tap Import Excel / PDF",
+    "Student No, First name, Last name and Class columns are enough"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 0,
+   "metin": "Go to the Classes tab at the bottom and tap Import Excel / PDF. You can use a list from e-Okul, your own Excel file or a PDF. Student number, first name, last name and class columns are all you need. Even if all your classes are in one file, Netice splits them into sections for you."
+  },
+  {
+   "id": "ogrenci_ekle",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Add and edit one by one",
+   "adimlar": [
+    "Use Add student to enter a name and number",
+    "Tap the pencil to edit",
+    "Correct student numbers mean sheets match automatically"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 1,
+   "metin": "To add a single student, tap Add student and enter their name and student number. Use the pencil next to it to edit the details. The student number must be correct. When a student fills in their number on the answer sheet, the sheet is matched to the right student automatically."
+  },
+  {
+   "id": "b3",
+   "tur": "bolum",
+   "bolum": 3,
+   "metin": "Section three: Creating an exam. We'll set up an exam, its answer key and its scoring rules in a few minutes."
+  },
+  {
+   "id": "yeni_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "New exam",
+   "adimlar": [
+    "Tap New exam on the Home screen",
+    "Name, class, date and time",
+    "Number of questions and options (4 or 5)",
+    "Save exam"
+   ],
+   "ekran": "04_yeni_sinav",
+   "hedef": 0,
+   "metin": "On the Home screen, tap New exam. Enter the exam name, choose the classes and set the date and time. Set the number of questions with the slider or the plus and minus buttons, choose four or five options, and tap Save exam. You can create the same exam for several sections at once."
+  },
+  {
+   "id": "anahtar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Enter the answer key",
+   "adimlar": [
+    "Tap the correct option for each question",
+    "Or scan a filled-in key form from a photo",
+    "You can add a learning outcome and points to each question"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": 0,
+   "metin": "Enter the answer key by tapping the options. Or fill in a blank answer key form by hand and take a photo of it, and Netice reads the key for you. If you add a learning outcome or topic name to each question, the reports will show results topic by topic."
+  },
+  {
+   "id": "sinav_ayar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Scoring rules",
+   "adimlar": [
+    "Full score and pass mark",
+    "How many wrong answers cancel one correct answer",
+    "Cancelled questions and multiple correct answers",
+    "Written (open-ended) questions"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": null,
+   "metin": "Use the settings icon at the top right of the exam screen to set the scoring: full score, pass mark and how many wrong answers cancel out one correct answer. You can cancel a question or accept more than one correct answer. If the exam also has open-ended questions, add them with their points. The multiple-choice part is scored out of the remaining points."
+  },
+  {
+   "id": "kitapcik_turu",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Booklet versions A to H",
+   "adimlar": [
+    "Turn on Booklet type and pick how many",
+    "Questions and options are shuffled",
+    "Netice scores each sheet against its own booklet"
+   ],
+   "ekran": "k_kitapcik_turu",
+   "hedef": 0,
+   "metin": "To cut down on cheating, you can use up to eight booklet versions, from A to H. Each student marks their own booklet on the form. Netice converts the answers back to the A order and scores them with the right key. There's no extra work for you."
+  },
+  {
+   "id": "b4",
+   "tur": "bolum",
+   "bolum": 4,
+   "metin": "Part four: Question bank and booklets. We'll build your own question bank and put together a print-ready question booklet."
+  },
+  {
+   "id": "kutuphane",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Library: questions, notes, booklets",
+   "adimlar": [
+    "The Library tab at the bottom",
+    "Filter by subject, topic and difficulty",
+    "Add question for a new one"
+   ],
+   "ekran": "12_kutuphane",
+   "hedef": 1,
+   "metin": "The Library tab at the bottom has four sections: Questions, Notes, Booklets and Analysis. Each question is stored with its subject, grade, topic and an easy, medium or hard tag. Use the filters at the top to find what you need. To create a new question, tap Add question."
+  },
+  {
+   "id": "soru_yaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Write questions: nine question types",
+   "adimlar": [
+    "Choose the question type",
+    "Text, options, image and solution",
+    "Tap the correct option, then Save"
+   ],
+   "ekran": "k_soru_yaz",
+   "hedef": 0,
+   "metin": "On the Write a question screen, first choose the type: multiple choice, true or false, fill in the blank, matching, ordering, written and more. Type the question, the options, any image and the solution. Then tap the letter of the correct option and save."
+  },
+  {
+   "id": "soru_kes",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Cut questions from a book or PDF",
+   "adimlar": [
+    "Choose Cut from PDF or photo",
+    "Draw a rectangle around the question",
+    "Pick the correct answer, then Add as question"
+   ],
+   "ekran": "k_soru_kes",
+   "hedef": 0,
+   "metin": "To take questions from a test book or a practice exam PDF, open the page and draw a rectangle around the question with your finger. Choose the correct answer and tap Add as question. The questions land in your bank in seconds."
+  },
+  {
+   "id": "notlar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Topic summaries and key facts",
+   "adimlar": [
+    "Add note in the Notes tab",
+    "Type it, import from PDF or Word, or take a photo",
+    "Use the same topic name as in the exam"
+   ],
+   "ekran": "k_notlar",
+   "hedef": 0,
+   "metin": "Keep your lesson notes and short key facts in the Notes tab. You can type them, import them from a PDF or Word document, or take a photo of a book page. If you give the note the same topic name as in the exam, Netice will suggest it on the report cards of students who are weak in that topic."
+  },
+  {
+   "id": "klasor",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Organise with folders",
+   "adimlar": [
+    "Folders by topic, week or unit",
+    "Tap a folder to see only its contents",
+    "Add several documents at once"
+   ],
+   "ekran": "k_klasor",
+   "hedef": 0,
+   "metin": "As your notes and questions grow, sort them into folders. Tap the Add button, choose New folder and give it a name, for example week one, or Force and Motion. When you tap a folder in the folder strip at the top, you see only what's inside it, and any new note you add goes there too. You can add several PDF or Word documents at once and put each one in its own folder."
+  },
+  {
+   "id": "yz_soru",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "AI questions from your lesson notes",
+   "adimlar": [
+    "Open a note, tap Generate questions from a note",
+    "Number of questions, options and difficulty",
+    "Review, then add the ones you like to the bank"
+   ],
+   "ekran": "k_yz_soru",
+   "hedef": 1,
+   "metin": "Open a note and tap Generate questions from a note. Choose the number of questions, the number of options and the difficulty. The AI suggests questions, correct answers and short solutions. Check each question, fix it if needed, and add the ones you like to your bank with one tap. This feature needs an internet connection."
+  },
+  {
+   "id": "sihirbaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Booklet wizard: three steps",
+   "adimlar": [
+    "Questions: pick from the bank or auto-select",
+    "Appearance: title, time, columns, text size",
+    "Booklet: versions A–H, answer key, extras"
+   ],
+   "ekran": "k_sihirbaz",
+   "hedef": 1,
+   "metin": "In the Booklets tab, tap New booklet. The wizard has three steps. In the Questions step, pick questions from the bank one by one, or enter a number and an easy, medium and hard mix and let the app choose them. In the Appearance step, set the title, the time and the column layout. In the Booklet step, choose the booklet versions and the extras."
+  },
+  {
+   "id": "zorluk_yuzde",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "You set the difficulty mix",
+   "adimlar": [
+    "Percentages for easy, medium and hard",
+    "Ready-made mixes: Balanced 30/50/20",
+    "With several subjects, questions per subject"
+   ],
+   "ekran": "k_zorluk_yuzde",
+   "hedef": 0,
+   "metin": "In the Auto-select window, enter the share of easy, medium and hard questions as percentages. They must add up to one hundred percent. Or tap one of the ready-made mixes, such as Balanced, Mostly easy or Selective. If you choose several subjects, you enter how many questions come from each subject. With the From lesson notes option, you can also add questions on the topics of the notes in your library."
+  },
+  {
+   "id": "kapak",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Cover, logo and typeface",
+   "adimlar": [
+    "Seven cover designs",
+    "Institution logo on the cover and header",
+    "Choose font and size"
+   ],
+   "ekran": "k_kapak",
+   "hedef": 0,
+   "metin": "In the Appearance step, turn on Cover page. There are seven cover designs: Simple, Official, Modern, Exam centre, Academy, University and Child-friendly. When you choose an Institution logo, it's printed both on the cover and in the header of the first page. In the same step you also set the typeface and the question font size."
+  },
+  {
+   "id": "kitapcik_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Ready-made question booklet",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.06,
+      0.02,
+      0.94,
+      0.17
+     ],
+     "not": "Official header, time and student details"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.17,
+      0.52,
+      0.55
+     ],
+     "not": "Neat two-column questions"
+    }
+   ],
+   "metin": "And here's the result: a print-ready question booklet. At the top there's an official header with the date, time and number of questions. Below it is a space for the student's name and number. The questions are neatly laid out in two columns. You can get the booklet as a PDF or as an editable Word file."
+  },
+  {
+   "id": "anahtar_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Teacher's copy: answer key",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 3,
+   "isaretler": [
+    {
+     "bul": "Question",
+     "h": 0.09,
+     "not": "Difficulty and answer option spread"
+    },
+    {
+     "bul": "QUESTIONS BY TOPIC",
+     "h": 0.14,
+     "not": "Question distribution by topic"
+    },
+    {
+     "bul": "No.",
+     "h": 0.28,
+     "not": "Answer, difficulty and topic for every question"
+    }
+   ],
+   "metin": "The booklet also comes with a detailed answer key as the teacher's copy. On a single page you see the difficulty mix, the balance of answer options, how the questions spread across topics, and each question's correct answer, difficulty and topic. When you tap Create exam, this key goes into the exam automatically."
+  },
+  {
+   "id": "logolar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Upload your institution logo once",
+   "adimlar": [
+    "Library › Logos",
+    "The default logo is used automatically",
+    "Can also be printed on the answer sheet"
+   ],
+   "ekran": "k_logolar",
+   "hedef": 0,
+   "metin": "Upload your school, course or academy logo once in the Logos tab of the Library. The starred default logo is used automatically in new booklets. If you turn on Print institution logo when printing forms, the logo is also printed on the top band of the answer sheet. It doesn't affect scanning."
+  },
+  {
+   "id": "b5",
+   "tur": "bolum",
+   "bolum": 5,
+   "metin": "Part five: Printing forms. Let's prepare the answer sheet your students will fill in."
+  },
+  {
+   "id": "form_yazdir",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "The Print forms menu",
+   "adimlar": [
+    "Exam screen: ⋮ menu, Print forms",
+    "Named student forms or a blank form",
+    "Print on A4, no scaling (100%)"
+   ],
+   "ekran": "05_form_yazdir",
+   "hedef": 0,
+   "metin": "Choose Print forms from the menu at the top right of the exam screen. Named student forms gives you a separate page for each student, with their name and number already printed. With the blank student form, you get as many blank sheets as you need. Print the form on A4 paper without scaling, that is, at one hundred percent size."
+  },
+  {
+   "id": "toplu_form",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "All subjects, all classes, one PDF",
+   "adimlar": [
+    "Choose subjects and classes",
+    "Sort by class, subject or student",
+    "Divider page, hand-in list, spare forms"
+   ],
+   "ekran": "k_toplu_form",
+   "hedef": 0,
+   "metin": "For practice exams, or at the start of the term, use Bulk answer sheets to print forms for all subjects in one go. Choose the subjects and classes. Forms are sorted by class, by subject or by student. You can add a divider page at the start of each group showing the class, the subject and a hand-in list, and you can ask for spare blank forms too. Everything comes in a single PDF."
+  },
+  {
+   "id": "optik_form",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "Named answer sheet",
+   "pdf": "optik_form",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.1,
+      0.07,
+      0.56,
+      0.22
+     ],
+     "not": "Name, class, number and exam pre-printed"
+    },
+    {
+     "kutu": [
+      0.56,
+      0.07,
+      0.9,
+      0.35
+     ],
+     "not": "Student number bubbles"
+    },
+    {
+     "kutu": [
+      0.1,
+      0.34,
+      0.32,
+      0.8
+     ],
+     "not": "Answer area"
+    },
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "not": "Black squares in the four corners"
+    }
+   ],
+   "metin": "This is the Netice answer sheet. The student's name, class and number, and the exam name, are printed in advance. The number bubbles are on the right and the answer area is on the left. The black squares in the four corners help the camera read the sheet quickly and accurately. The small squares on the left are a machine code that identifies the exam and the student, so nobody should write on them."
+  },
+  {
+   "id": "kisa_quiz",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "Short quiz form: four students per page",
+   "pdf": "kisa_quiz_formu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "Each quarter is one student's form"
+    }
+   ],
+   "metin": "For short quizzes of up to ten questions, the short quiz form saves paper: four students' forms fit on a single A4 page. Cut the sheet into four and hand them out. Each piece is scanned on its own."
+  },
+  {
+   "id": "sablon",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Scan your publisher's form too",
+   "adimlar": [
+    "Settings: Other forms, New template",
+    "Choose a photo of the form",
+    "Netice finds the bubbles, number and ID field itself"
+   ],
+   "ekran": "k_sablon",
+   "hedef": null,
+   "metin": "If your school uses a publisher's answer sheet, you can scan that too. In Settings, go to Other forms, add a new template and choose a photo of a blank form. Netice finds the answer bubbles, the student number, the national ID number, and fields like full name and date of birth on its own. You can share the template with other teachers."
+  },
+  {
+   "id": "b6",
+   "tur": "bolum",
+   "bolum": 6,
+   "metin": "Part six: Scanning sheets. This is where Netice is fastest."
+  },
+  {
+   "id": "okut_dugme",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Tap Scan",
+   "adimlar": [
+    "Green Scan button on the exam screen",
+    "Camera opens, batch mode ready",
+    "Place sheets on a flat surface"
+   ],
+   "ekran": "06_okut",
+   "hedef": 0,
+   "metin": "Tap the green Scan button on the exam screen. The camera opens, ready in batch mode. Place the sheets on a flat surface like a desk. Daylight or ceiling light works best. Try not to cast a shadow on the sheet."
+  },
+  {
+   "id": "okuma",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Two seconds per sheet",
+   "sinav": "9-A · Physics Quiz 2 (sample)",
+   "alt": "20 questions · 5 choices",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Fit the sheet in the frame with all four corners visible",
+    "Form detected · reading",
+    "Scanned · place the next sheet"
+   ],
+   "metin": "Hold the phone over the sheet. When the four corner squares fit inside the frame on screen, the corners turn green and Netice takes the photo by itself. You don't need to press the shutter. You get a sound and a vibration, and the student's name and score appear at the bottom. All you do is put down the next sheet.",
+   "adimlar": [
+    "Fit the sheet in the frame",
+    "Captures by itself when corners turn green",
+    "Sound confirmation, name and score on screen"
+   ]
+  },
+  {
+   "id": "okuma_ipucu",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Follow the tips on screen",
+   "uyari": true,
+   "sinav": "9-A · Physics Quiz 2 (sample)",
+   "alt": "20 questions · 5 choices",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Move a little closer",
+    "Hold the phone parallel to the sheet",
+    "Light is reflecting · tilt the phone slightly"
+   ],
+   "metin": "If scanning takes a while, check the light bulb tip at the top of the screen. Netice tells you what to do, for example: move a little closer, hold the phone parallel to the sheet, light is reflecting, or it's dark, turn on the flashlight. If you accidentally scan the same sheet twice, the second scan isn't added.",
+   "adimlar": [
+    "Move a little closer",
+    "Hold the phone parallel to the sheet",
+    "Light is reflecting · tilt the phone slightly",
+    "It's dark · turn on the flashlight"
+   ]
+  },
+  {
+   "id": "isaretli",
+   "tur": "resim",
+   "bolum": 6,
+   "baslik": "What does a scanned sheet look like?",
+   "resim": "build/screenshots/isaretli_kagit_onizleme.png",
+   "kirp": [
+    0.5,
+    0.15,
+    0.97,
+    0.95
+   ],
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.33,
+      0.38,
+      0.82
+     ],
+     "not": "Green: correct · red: wrong · yellow: blank"
+    },
+    {
+     "kutu": [
+      0.72,
+      0.84,
+      0.92,
+      0.93
+     ],
+     "not": "Score and number of correct, wrong and blank"
+    }
+   ],
+   "metin": "Every scanned sheet is straightened, and the results are drawn on it and saved. Correct answers get a green circle and wrong ones a red circle. On wrong questions, the right choice gets a dashed green circle. Blank questions are marked in yellow. The score and the number of correct, wrong and blank answers appear in the corner. If a student disputes a result, you can show them this image."
+  },
+  {
+   "id": "galeri_pdf",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Photos and scanned PDF",
+   "adimlar": [
+    "Choose from gallery: all your photos at once",
+    "Scanned PDF: each page is one sheet",
+    "Transfer between computer and phone over Wi-Fi"
+   ],
+   "ekran": "07_okut_ekrani",
+   "hedef": 0,
+   "metin": "If you've already photographed the sheets, use Choose from gallery to select them all at once. If you have a multi-page PDF from the school scanner, upload it with Scanned PDF. Each page is read as a separate sheet. The computer program can also read a batch PDF the same way, and you can send sheets you scanned on your phone to the computer over Wi-Fi."
+  },
+  {
+   "id": "toplu_okut",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Scan all classes together",
+   "adimlar": [
+    "Scan: Netice asks how you want to scan",
+    "Mixed sheets go to the right class",
+    "Class not found: Whose sheet is this?"
+   ],
+   "ekran": "k_toplu_okut",
+   "hedef": 0,
+   "metin": "If you gave the same exam to several classes, you don't need to sort the sheets by class. When you tap Scan, choose Scan all classes together. Scan the sheets in any order. Each sheet goes to the right class based on the student number, section, ID number or name. If a sheet's class can't be found, Netice asks you who it belongs to."
+  },
+  {
+   "id": "telefondan_al",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Scan with your phone, see it on your computer",
+   "adimlar": [
+    "On the computer: Receive from phone",
+    "On the phone: Scan › Scan to computer",
+    "4-digit code, same Wi-Fi"
+   ],
+   "ekran": "k_bilgisayara_okut",
+   "hedef": 0,
+   "metin": "Even if your exam is on the computer, you can still scan sheets with your phone's camera. On the computer, go to the Scan sheets screen and click Receive from phone. A four-digit code appears on the screen. On the phone, tap Scan and choose Scan to computer. Pick the computer from the list and enter the code. The result of each sheet you scan shows up in the exam on the computer right away. You don't need internet or an account. Both devices just need to be on the same Wi-Fi network."
+  },
+  {
+   "id": "kontrol",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Review and correction",
+   "adimlar": [
+    "Tap a student in Results",
+    "Fix questions with a yellow warning",
+    "Rescan with Delete this scan"
+   ],
+   "ekran": "k_okuma_sil",
+   "hedef": 0,
+   "metin": "Tap a student in the results list to see their scanned answers. Questions with two choices marked or very faint marks show a yellow warning. Tap to fix them. If a sheet's number doesn't match anyone, you pick the student from the list. You can use Delete this scan to remove the sheet and scan it again."
+  },
+  {
+   "id": "b7",
+   "tur": "bolum",
+   "bolum": 7,
+   "metin": "Chapter seven: Results and exam analysis. As soon as the sheets are scanned, the results and analyses are ready."
+  },
+  {
+   "id": "sonuclar",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Results ready instantly",
+   "adimlar": [
+    "Class average, median, reliability",
+    "Score distribution chart",
+    "Student list with correct, wrong, blank"
+   ],
+   "ekran": "08_sonuclar",
+   "hedef": 0,
+   "metin": "In the Results tab, you see the class average, the median, the standard deviation and the exam's reliability. Below that is a score distribution chart, and a list with each student's correct, wrong and blank answers and their score. Students who haven't been scanned yet are shown separately."
+  },
+  {
+   "id": "analiz_ekran",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Analysis tab: all your reports in one place",
+   "adimlar": [
+    "Exam report and student report cards",
+    "Excel and grade list",
+    "Send to Classroom and Moodle"
+   ],
+   "ekran": "09_analiz",
+   "hedef": 0,
+   "metin": "The Analysis tab has a Get report card. From there, you can get the exam report, report cards for the whole class, Excel and grade lists, result labels and teaching suggestions with a single tap. You can also send the results to Google Classroom or Moodle. Now let's look at these reports one by one."
+  },
+  {
+   "id": "analiz_masaustu",
+   "tur": "masaustu",
+   "bolum": 7,
+   "baslik": "Analysis on a large screen",
+   "adimlar": [
+    "Difficulty and discrimination per question",
+    "Topic and outcome success",
+    "All charts on one screen"
+   ],
+   "ekran": "analiz",
+   "metin": "The same analysis looks roomier in the computer program. Each question's difficulty and discrimination, topic and outcome success, and the charts all sit side by side on one screen."
+  },
+  {
+   "id": "rapor_sayfalar",
+   "tur": "sayfalar",
+   "bolum": 7,
+   "baslik": "Exam analysis report: 6 pages",
+   "pdf": "sinav_raporu",
+   "metin": "The exam report is a six-page, print-ready official document. It includes general statistics, automatic comments and an action plan, charts, outcome analysis, an outcome heat map, the class results list and item analysis. You can present this report at a department meeting or to the school administration.",
+   "etiketler": [
+    "General statistics",
+    "Comments and action plan",
+    "Outcome analysis",
+    "Outcome heat map",
+    "Class results list",
+    "Item analysis"
+   ]
+  },
+  {
+   "id": "rapor_s1",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Page 1: General statistics",
+   "pdf": "sinav_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "EXAM REPORT",
+     "h": 0.09,
+     "not": "Class average"
+    },
+    {
+     "bul": "General statistics",
+     "h": 0.3,
+     "not": "Average, median, pass rate, reliability"
+    },
+    {
+     "bul": "Chart summary",
+     "h": 0.2,
+     "not": "Achievement levels and answer distribution"
+    }
+   ],
+   "metin": "The first page shows the class average in large print. The General statistics section covers attendance, the average, the median, the pass rate, the highest and lowest scores, the reliability coefficient and the standard error of measurement. The Chart summary uses donut charts to show achievement levels and the spread of correct, wrong and blank answers."
+  },
+  {
+   "id": "rapor_s2",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Page 2: Comments and action plan",
+   "pdf": "sinav_raporu",
+   "sayfa": 2,
+   "isaretler": [
+    {
+     "kutu": [
+      0.05,
+      0.07,
+      0.95,
+      0.22
+     ],
+     "not": "Netice's automatic comments"
+    },
+    {
+     "bul": "What next? Action plan",
+     "h": 0.13,
+     "not": "What next? Action plan"
+    },
+    {
+     "bul": "Question difficulty chart",
+     "h": 0.17,
+     "not": "Difficulty and discrimination per question"
+    }
+   ],
+   "metin": "On the second page, Netice interprets the exam for you: how hard it was, how many students passed, whether the reliability is good enough, and whether any question in the answer key needs checking. Right below that is an action plan titled What next, and a chart showing the difficulty of each question."
+  },
+  {
+   "id": "rapor_s4",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Page 4: Outcome heat map",
+   "pdf": "sinav_raporu",
+   "sayfa": 4,
+   "isaretler": [
+    {
+     "bul": "Outcome heat map",
+     "h": 0.42,
+     "not": "Each student's success in each outcome"
+    },
+    {
+     "bul": "Class",
+     "h": 0.03,
+     "x": [
+      0.05,
+      0.95
+     ],
+     "not": "Class average for each outcome"
+    }
+   ],
+   "metin": "The outcome heat map uses colors to show how each student did on each topic. Green means seventy percent or above, yellow means fifty to sixty-nine percent, and coral means below fifty percent. You can see at a glance which student needs help with which topic. At the very bottom is the class average for each outcome."
+  },
+  {
+   "id": "rapor_s5",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Page 5: Class results list",
+   "pdf": "sinav_raporu",
+   "sayfa": 5,
+   "isaretler": [
+    {
+     "bul": "Rank",
+     "h": 0.25,
+     "not": "Rank, correct, wrong, blank, net and score"
+    },
+    {
+     "bul": "Rank",
+     "h": 0.25,
+     "x": [
+      0.62,
+      0.95
+     ],
+     "not": "Percentile, T score and grade level"
+    }
+   ],
+   "metin": "The Class results list shows students ranked by success: correct, wrong, blank, net and score. The columns on the right show the percentile, meaning what share of the class the student did better than, the standard T score and the grade level."
+  },
+  {
+   "id": "rapor_s6",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Page 6: Item analysis",
+   "pdf": "sinav_raporu",
+   "sayfa": 6,
+   "isaretler": [
+    {
+     "bul": "Question",
+     "h": 0.3,
+     "x": [
+      0.05,
+      0.5
+     ],
+     "not": "p: difficulty · D: discrimination · r: correlation"
+    },
+    {
+     "bul": "Question",
+     "h": 0.3,
+     "x": [
+      0.48,
+      0.95
+     ],
+     "not": "Answer distribution and comments"
+    }
+   ],
+   "metin": "The last page is the item analysis. For each question, Netice calculates difficulty, discrimination and item-total correlation. You can see how many students chose each option. Distractors that don't work and questions that need a second look are clearly noted in the comments column. That way, your next exam will be even better."
+  },
+  {
+   "id": "b8",
+   "tur": "bolum",
+   "bolum": 8,
+   "metin": "Chapter eight: Student and parent reports. We'll prepare personal reports for each student."
+  },
+  {
+   "id": "ogrenci_ekran",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Student's progress",
+   "adimlar": [
+    "Tap a student: history and progress",
+    "May need support alert",
+    "Set a personal goal"
+   ],
+   "ekran": "10_ogrenci",
+   "hedef": 0,
+   "metin": "Tap a student's name to see their progress line across all their exams. For students whose scores drop noticeably, Netice shows a May need support alert. Only the teacher sees this alert. You can also set a personal goal for the student."
+  },
+  {
+   "id": "karne",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Student exam report card",
+   "pdf": "ogrenci_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "STUDENT REPORT CARD",
+     "h": 0.14,
+     "not": "Score, rank, percentile, correct and wrong"
+    },
+    {
+     "bul": "Comparison with class",
+     "h": 0.08,
+     "not": "Comparison with class average"
+    },
+    {
+     "bul": "Outcome / topic success",
+     "h": 0.11,
+     "not": "Student and class, topic by topic"
+    },
+    {
+     "bul": "Answers",
+     "h": 0.2,
+     "not": "Answers, progress note, review questions"
+    }
+   ],
+   "metin": "The Student report card tells the whole story on one page. At the top are the score, class rank, percentile, and the number of correct and wrong answers. The Comparison with class section shows where the student stands against the class average and the highest score. Under Outcome success, the student's green bar sits side by side with the class's navy bar. At the bottom you'll find the answer to each question, a progress note and the questions the student should review."
+  },
+  {
+   "id": "toplu_belge",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Documents for the whole class at once",
+   "adimlar": [
+    "Choose document types",
+    "Choose students and order",
+    "One PDF or one file per student"
+   ],
+   "ekran": "k_toplu_belge",
+   "hedef": 0,
+   "metin": "Batch document output prepares the documents on the student card for the whole class, one after another. Tick the ones you want: report card, progress page, marked sheet, answer chart, review test, reflection sheet or certificate of achievement. Choose the students and the order. You can print everything as a single PDF or get a separate file for each student. With double-sided printing, the pages won't get mixed up."
+  },
+  {
+   "id": "veli",
+   "tur": "masaustu",
+   "bolum": 8,
+   "baslik": "Send the report card to parents",
+   "adimlar": [
+    "Send report card to parent",
+    "WhatsApp, email or another app",
+    "Send to the whole class at once"
+   ],
+   "ekran": "veli",
+   "metin": "When you choose Send report card to parent, the report card is shared as a PDF with a ready-made message via WhatsApp, email or any app you like. With Send to all parents, you send the whole class's report cards one by one, each parent getting their own child's."
+  },
+  {
+   "id": "degerlendirme",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Student reflection sheet",
+   "pdf": "degerlendirme_kagidi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Kerem Kurt",
+     "h": 0.05,
+     "not": "Student's score"
+    },
+    {
+     "bul": "Question",
+     "h": 0.2,
+     "not": "The student marks why it was wrong"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.48,
+      0.94,
+      0.8
+     ],
+     "not": "Preparation, plan and a message to the teacher"
+    }
+   ],
+   "metin": "The Student reflection sheet helps students think about their own mistakes after the exam. For each question they got wrong or left blank, they mark the reason: careless mistake, didn't know the topic, misread the question, calculation error or ran out of time. Then they write how they prepared for the exam and their plan for the next one."
+  },
+  {
+   "id": "etiketler",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Result labels",
+   "pdf": "sonuc_etiketleri",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.36,
+      0.13
+     ],
+     "not": "One label for each student"
+    }
+   ],
+   "metin": "Result labels put each student's name, number of correct, wrong and blank answers, net and score on a small label. Print them, cut them out and stick them on the student's sheet or notebook."
+  },
+  {
+   "id": "gruplar",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Study groups",
+   "pdf": "calisma_gruplari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Support group",
+     "h": 0.16,
+     "not": "Support group"
+    },
+    {
+     "bul": "Reinforcement group",
+     "h": 0.16,
+     "not": "Reinforcement group"
+    },
+    {
+     "bul": "Enrichment group",
+     "h": 0.1,
+     "not": "Enrichment group"
+    }
+   ],
+   "metin": "The Study groups report splits the class into three groups based on results. Students below the passing mark go into the support group. Those who passed but scored under eighty-five percent go into the reinforcement group. The top students go into the enrichment group. Each group comes with outcomes to focus on and suggested activities."
+  },
+  {
+   "id": "b9",
+   "tur": "bolum",
+   "bolum": 9,
+   "metin": "Chapter nine: Class and school analysis. We'll compare classes and get the big picture for the school."
+  },
+  {
+   "id": "sube_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "Class comparison",
+   "adimlar": [
+    "Class comparison on Home",
+    "Choose the exams to compare",
+    "Highlights and differences"
+   ],
+   "ekran": "k_sinif_analiz",
+   "hedef": 0,
+   "metin": "If you gave the same exam in more than one class, Class comparison on the home screen puts the classes side by side. Cards show you the top class, the overall average, pass rates and the gap between classes."
+  },
+  {
+   "id": "sube_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Class comparison report",
+   "pdf": "sube_karsilastirmasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Class comparison",
+     "h": 0.2,
+     "not": "Summary table and chart"
+    },
+    {
+     "bul": "Outcome success",
+     "h": 0.1,
+     "not": "Outcome success by class"
+    },
+    {
+     "bul": "Question",
+     "h": 0.08,
+     "not": "Correct rate question by question"
+    }
+   ],
+   "metin": "The report shows each class's average, median and pass rate in a summary table, along with charts. Then it compares outcome success class by class, and the percentage of correct answers for each question class by class. At the end there's an overall ranking across all classes."
+  },
+  {
+   "id": "genel_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "School-wide analysis",
+   "adimlar": [
+    "Overall analysis on Home",
+    "Choose the term and class",
+    "PDF report at the top right"
+   ],
+   "ekran": "k_genel_istatistik",
+   "hedef": 0,
+   "metin": "The Overall analysis screen shows all your classes and every student who took an exam in one place. Narrow it down at the top by choosing a period, such as the last thirty days or all time, and the classes. Use the button in the top right to get this analysis as a PDF report."
+  },
+  {
+   "id": "genel_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "General statistics report",
+   "pdf": "genel_analiz",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Overall success",
+     "h": 0.12,
+     "not": "Overall success, participation, pass rate"
+    },
+    {
+     "bul": "Score distribution",
+     "h": 0.12,
+     "not": "Score distribution"
+    },
+    {
+     "bul": "Class ranking",
+     "h": 0.12,
+     "not": "Class ranking and success levels"
+    },
+    {
+     "bul": "Top students",
+     "h": 0.1,
+     "not": "Top students"
+    }
+   ],
+   "metin": "The General statistics report is made for the school administration. Overall success, the number of exams and students, participation and pass rate come first. Next come the score distribution, class ranking, success levels and top students. The following pages show the most improved students and success in each outcome."
+  },
+  {
+   "id": "eokul",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Grade entry list and Excel",
+   "pdf": "eokul_listesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Rank",
+     "h": 0.45,
+     "not": "Scores sorted by student number"
+    }
+   ],
+   "metin": "The Grade list sorts scores by student number and rounds them to whole numbers. When you enter grades in e-Okul, just go down the list line by line. The Excel button exports all results, with question and outcome details, to an Excel file."
+  },
+  {
+   "id": "b10",
+   "tur": "bolum",
+   "bolum": 10,
+   "metin": "Chapter ten: End of term and end of year. We'll combine all the exams from the term into a single report."
+  },
+  {
+   "id": "donem_ekran",
+   "tur": "ekran",
+   "bolum": 10,
+   "baslik": "End-of-term report",
+   "adimlar": [
+    "End-of-term report on Home",
+    "Choose the class and term",
+    "Tick exams and set weights (1×, 2×, 3×)"
+   ],
+   "ekran": "k_donem",
+   "hedef": 1,
+   "metin": "Open End-of-term report on the Home screen and choose the class and term. Tick the exams that count toward the term grade. You can give an important exam double or triple weight. Netice works out the weighted term grade for each student."
+  },
+  {
+   "id": "donem_pdf",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "End-of-term grade sheet",
+   "pdf": "donem_sonu_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "End-of-term grade sheet",
+     "h": 0.06,
+     "not": "Students, number of exams, class average"
+    },
+    {
+     "bul": "Exam",
+     "h": 0.05,
+     "not": "Exams and their weights"
+    },
+    {
+     "kutu": [
+      0.05,
+      0.4,
+      0.95,
+      0.8
+     ],
+     "not": "Each student's term grade"
+    }
+   ],
+   "metin": "The End-of-term grade sheet starts with a summary of the term, followed by the included exams and their weights. The table shows each student's score in every exam and their weighted term grade side by side."
+  },
+  {
+   "id": "donem_karne",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Term outcome report card",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.06,
+     "not": "Term average"
+    },
+    {
+     "bul": "Exams",
+     "h": 0.08,
+     "not": "Exams and difference from the class"
+    },
+    {
+     "bul": "Outcomes",
+     "h": 0.14,
+     "not": "Outcomes, strengths, suggestions"
+    }
+   ],
+   "metin": "The Term outcome report card gives each student a page of their own. It shows the term average, the exams they took and how they compare with the class average, a progress chart, and their success in each outcome next to the class. At the bottom are their strengths and suggested topics to work on."
+  },
+  {
+   "id": "kazanim_takip",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Outcome tracking chart",
+   "pdf": "kazanim_takibi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Outcome tracking chart",
+     "h": 0.08,
+     "not": "Achieved, partly, not achieved"
+    },
+    {
+     "bul": "Term",
+     "h": 0.08,
+     "not": "Exam-by-exam trend for each outcome"
+    }
+   ],
+   "metin": "The Outcome tracking chart follows each outcome across the term. It shows how many students mastered, partly mastered or did not master it, and arrows show whether it went up or down from exam to exam. The second page has an outcome table for each student."
+  },
+  {
+   "id": "devir",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Student transfer file",
+   "pdf": "devir_dosyasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.09,
+     "not": "Year average and progress"
+    },
+    {
+     "bul": "Outcomes",
+     "h": 0.08,
+     "not": "Mastered outcomes"
+    },
+    {
+     "bul": "Strong topics",
+     "h": 0.1,
+     "not": "Note for the new teacher"
+    }
+   ],
+   "metin": "At the end of the year, or when a student moves to another class, the transfer file comes in handy. It puts the year average, progress from first exam to last, outcomes mastered and not yet mastered, strong topics and a note for the new teacher on a single page."
+  },
+  {
+   "id": "b11",
+   "tur": "bolum",
+   "bolum": 11,
+   "metin": "Chapter eleven: Child-friendly design for primary school. Colourful booklets and report cards for young learners."
+  },
+  {
+   "id": "cocuk_sablon",
+   "tur": "ekran",
+   "bolum": 11,
+   "baslik": "Children / Primary template",
+   "adimlar": [
+    "Appearance step in the booklet wizard",
+    "Choose the Children / Primary template",
+    "Choose a colour theme: Rainbow, Forest, Ocean, Space"
+   ],
+   "ekran": "k_cocuk",
+   "hedef": 0,
+   "metin": "In the Appearance step of the booklet wizard, choose the Children Primary template. You get large print, colourful question numbers and child-friendly instructions. You can pick the Rainbow, Forest, Ocean or Space colour theme. For up to thirty questions, answers are marked in a small box in the corner of the first page, so no separate bubble sheet is needed."
+  },
+  {
+   "id": "cevap_kartlari",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Named answer cards",
+   "pdf": "isimli_cevap_kartlari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "A card for each child, with their name"
+    }
+   ],
+   "metin": "If you like, you can print colourful answer cards with each child's name on them. The child colours in the circle for the right answer, and you scan the card with your phone."
+  },
+  {
+   "id": "cocuk_sinif",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Our class report",
+   "pdf": "cocuk_sinif_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.2
+     ],
+     "not": "Class summary"
+    },
+    {
+     "bul": "Our class, question by question",
+     "h": 0.16,
+     "not": "Our class, question by question"
+    },
+    {
+     "bul": "Our topics",
+     "h": 0.12,
+     "not": "Our topics and our progress"
+    }
+   ],
+   "metin": "For children's exams, the class report is simple and colourful too. The number of students who took the exam, the class average and the students who passed come first. Then you see the class's success question by question, the easiest questions and the ones to go over again, the topics, and the class's progress."
+  },
+  {
+   "id": "cocuk_karne",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Child's report card",
+   "pdf": "cocuk_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.22
+     ],
+     "not": "Score, stars and a word of encouragement"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.36,
+      0.97,
+      0.57
+     ],
+     "not": "Me and my class, and My topics"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.57,
+      0.97,
+      0.82
+     ],
+     "not": "My learning journey"
+    }
+   ],
+   "metin": "The child's report card shows the score, stars and a child-friendly sentence of encouragement. Children compare their own score with the class average and see their topics and their learning journey over recent exams. At the bottom there's space for a teacher's note and a parent's signature."
+  },
+  {
+   "id": "tebrik",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Certificate of achievement",
+   "pdf": "tebrik_belgesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.15,
+      0.25,
+      0.85,
+      0.7
+     ],
+     "not": "Personalised certificate of achievement"
+    }
+   ],
+   "metin": "For successful students, a colourful certificate of achievement with their name on it is ready in one tap. This is usually the children's favourite report."
+  },
+  {
+   "id": "b12",
+   "tur": "bolum",
+   "bolum": 12,
+   "metin": "Chapter twelve: The desktop app and your data."
+  },
+  {
+   "id": "masaustu",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Windows and Mac app",
+   "adimlar": [
+    "Grouped menu on the left",
+    "Shortcuts and recent exams on the Dashboard",
+    "Every phone feature is on the computer too"
+   ],
+   "ekran": "ana_sayfa",
+   "metin": "Netice's Windows and Mac app brings every feature from your phone to a big screen. The menu on the left groups your tasks, and the main dashboard holds shortcuts and recent exams. Reviewing reports, working with the question bank and preparing booklets is easier on a computer."
+  },
+  {
+   "id": "masaustu_kitapcik",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Booklets and the library on the computer",
+   "adimlar": [
+    "Wide two-pane view",
+    "Preview alongside",
+    "Scan scanned PDFs in bulk"
+   ],
+   "ekran": "kitapcik",
+   "metin": "When you build a booklet on the computer, you pick questions on the left and preview them instantly on the right. You can also scan the PDFs from your scanner in bulk on the computer."
+  },
+  {
+   "id": "yedek",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Back up and restore",
+   "adimlar": [
+    "Automatic local backup every day",
+    "Back up / Restore",
+    "Google Drive backup if you want"
+   ],
+   "ekran": "k_yedek",
+   "hedef": null,
+   "metin": "Your data stays only on your own device. It is never sent over the internet. Netice makes a backup on its own every day. Use Back up in Settings to save it as a file, and Restore to move it to another device. You can also back up to Google Drive if you like."
+  },
+  {
+   "id": "yazi_tipi",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Font and size",
+   "adimlar": [
+    "68 built-in typefaces",
+    "Over 1,800 options in the library",
+    "Make screen text bigger or smaller"
+   ],
+   "ekran": "k_yazi_tipi",
+   "hedef": 0,
+   "metin": "In the Appearance section of Settings, choose the typeface for the app and for your documents. There are sixty-eight built-in typefaces. With the library button, you can search more than one thousand eight hundred typefaces by language and download them. The Font size setting makes text bigger on every screen. The Document font is used in booklets, reports and report cards."
+  },
+  {
+   "id": "muzik",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Music while you work",
+   "adimlar": [
+    "Royalty-free classical pieces",
+    "Western classical and classical Turkish music",
+    "Download, then play offline"
+   ],
+   "ekran": "k_muzik",
+   "hedef": 0,
+   "metin": "While you work, you can listen to royalty-free pieces by famous composers in the background. Open Music from Profile, then tap a track or play on shuffle. The music keeps playing as you move around the app. Stop it from the small player at the bottom of the screen. Tracks you download play without internet too."
+  },
+  {
+   "id": "sil",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Select and delete exams",
+   "adimlar": [
+    "Select and delete in Recent exams",
+    "Tap the selection circle or Select all",
+    "By mistake? Undo within 6 seconds"
+   ],
+   "ekran": "k_secildi",
+   "hedef": 0,
+   "metin": "To clear out old exams, tap Select and delete in the Recent exams section on Home. A selection circle appears in the corner of each card. Select the ones you want to delete and tap the trash can. Your students and classes are not deleted. The same way of selecting works in student lists, sheets and the library too. If you delete something by mistake, tap the Undo button at the bottom within six seconds."
+  },
+  {
+   "id": "yardim",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "When you get stuck: Help",
+   "adimlar": [
+    "User guide and FAQ",
+    "Video guides for each chapter",
+    "Download the guide as PDF"
+   ],
+   "ekran": "13_yardim",
+   "hedef": 0,
+   "metin": "If you get stuck, open Help from the menu at the bottom. You'll find a step-by-step user guide, searchable frequently asked questions, video guides for each chapter and a printable PDF guide. In Sample reports, you can see examples of all the reports shown in this training."
+  },
+  {
+   "id": "b13",
+   "tur": "bolum",
+   "bolum": 13,
+   "metin": "Last chapter: Netice Pro."
+  },
+  {
+   "id": "pro",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "Free and Pro",
+   "adimlar": [
+    "Scanning, results and Excel are always free",
+    "Pro: all reports, report cards, A–H booklets, Drive backup",
+    "Pro + AI: more AI questions"
+   ],
+   "ekran": "k_pro",
+   "hedef": 0,
+   "metin": "Scanning sheets, seeing results and exporting to Excel are always free. Netice Pro unlocks all reports, report cards, booklets A to H, Google Drive backup and a monthly allowance of AI questions. On a new install, you can try Pro free for a while. You'll find the plans and current prices on the Netice Pro screen in Profile."
+  },
+  {
+   "id": "okul_paketi",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "School and department package",
+   "adimlar": [
+    "Discount for 5 or more teachers",
+    "Request a quote for your school",
+    "Pro for everyone with the institution code"
+   ],
+   "ekran": "k_okul",
+   "hedef": 1,
+   "metin": "If five or more teachers from the same school sign up together, Pro costs less for each teacher. On the School and department package screen, enter your school details and the number of teachers, then request a quote. Once it's approved, your school gets an institution code, and each teacher enters this code in their own app."
+  },
+  {
+   "id": "kapanis",
+   "tur": "kapanis",
+   "baslik": "From paper to results, in seconds.",
+   "faydalar": [
+    "Prepare",
+    "Scan",
+    "Analyze",
+    "Report"
+   ],
+   "adres": "www.neticeoptik.com",
+   "eposta": "info@neticeoptik.com",
+   "magazalar": "Google Play · App Store · Microsoft Store · Mac App Store",
+   "metin": "Congratulations, you've completed Netice Akademi. You can now prepare your exam, scan sheets in seconds, read the analysis and share every type of report. If you have questions, write to info at neticeoptik dot com, or visit w w w dot neticeoptik dot com. Good luck with your exams!"
+  }
+ ],
+ "album_baslik": "Report album",
+ "album_alt": "Full output of every report Netice creates, using sample data",
+ "album": [
+  [
+   "optik_form",
+   "Answer sheet (named)"
+  ],
+  [
+   "kisa_quiz_formu",
+   "Short quiz form"
+  ],
+  [
+   "cevap_anahtari",
+   "Answer key"
+  ],
+  [
+   "soru_kitapcigi",
+   "Question booklet"
+  ],
+  [
+   "sinav_raporu",
+   "Exam analysis report"
+  ],
+  [
+   "ogrenci_karnesi",
+   "Student report card"
+  ],
+  [
+   "degerlendirme_kagidi",
+   "Student reflection sheet"
+  ],
+  [
+   "sonuc_etiketleri",
+   "Result labels"
+  ],
+  [
+   "calisma_gruplari",
+   "Study groups"
+  ],
+  [
+   "sube_karsilastirmasi",
+   "Class comparison"
+  ],
+  [
+   "genel_analiz",
+   "Overall analysis"
+  ],
+  [
+   "eokul_listesi",
+   "Grade list"
+  ],
+  [
+   "donem_sonu_raporu",
+   "End-of-term report"
+  ],
+  [
+   "donem_karnesi",
+   "Term report card"
+  ],
+  [
+   "kazanim_takibi",
+   "Outcome tracking"
+  ],
+  [
+   "devir_dosyasi",
+   "Student transfer file"
+  ],
+  [
+   "isimli_cevap_kartlari",
+   "Named answer cards"
+  ],
+  [
+   "cocuk_sinif_raporu",
+   "Child-friendly class report"
+  ],
+  [
+   "cocuk_karnesi",
+   "Child-friendly report card"
+  ],
+  [
+   "tebrik_belgesi",
+   "Certificate of success"
+  ]
+ ],
+ "sunum": {
+  "anlatim": "Narration",
+  "icindekiler": "Contents",
+  "sayfa": "page",
+  "rapor_sayfa": "Report album, page"
+ },
+ "dil": "en",
+ "_kaynak_ozet": {
+  "kapak": "f2f976f284",
+  "harita": "db7ba77f08",
+  "b1": "4b997d8117",
+  "kurulum": "ad207b697d",
+  "ana_sayfa": "05a497a4a1",
+  "kurum": "aff2e5ace8",
+  "resmi_baslik": "929003bf6a",
+  "not_sistemi": "2ca8039ca6",
+  "ayarlar": "bf0f4029e4",
+  "b2": "6c4a2c2a97",
+  "siniflar": "2491a1fffd",
+  "ogrenci_ekle": "2bada0ab7f",
+  "b3": "4331d898f0",
+  "yeni_sinav": "4257bd81a5",
+  "anahtar": "c1a1cdee41",
+  "sinav_ayar": "bd33222fdd",
+  "kitapcik_turu": "770e8b3838",
+  "b4": "6930e30195",
+  "kutuphane": "715956e99c",
+  "soru_yaz": "24d63b8e1e",
+  "soru_kes": "3bb5c16d1c",
+  "notlar": "77b3505428",
+  "klasor": "ffafcf0e3a",
+  "yz_soru": "8ef22c1618",
+  "sihirbaz": "556e3c2aa5",
+  "zorluk_yuzde": "a00d48dca0",
+  "kitapcik_pdf": "d200c2d7a1",
+  "anahtar_pdf": "eccf5723f6",
+  "logolar": "3fd1d42b2b",
+  "b5": "72bfa11932",
+  "form_yazdir": "29269f6775",
+  "toplu_form": "12aa924eec",
+  "optik_form": "dd3469aef4",
+  "kisa_quiz": "9d4ba6f337",
+  "sablon": "b2fa504c3b",
+  "b6": "f4d659f767",
+  "okut_dugme": "636e170ff0",
+  "okuma": "9edda310ee",
+  "okuma_ipucu": "790a2191ad",
+  "isaretli": "2c95e7b960",
+  "galeri_pdf": "467a84c114",
+  "toplu_okut": "8247f86e9c",
+  "telefondan_al": "6c8b0ab2bd",
+  "kontrol": "d8bd859147",
+  "b7": "33354e59be",
+  "sonuclar": "52871240eb",
+  "analiz_ekran": "156ec6cb5f",
+  "analiz_masaustu": "32fc4d55a3",
+  "rapor_sayfalar": "cae2a3c2c9",
+  "rapor_s1": "11214135b5",
+  "rapor_s2": "432ac51ec5",
+  "rapor_s4": "e3b0e24cea",
+  "rapor_s5": "628d677c01",
+  "rapor_s6": "744cc6fb42",
+  "b8": "e80b824b36",
+  "ogrenci_ekran": "8e1c06153e",
+  "karne": "99bfea6f7f",
+  "toplu_belge": "93dc856ffa",
+  "veli": "b90c2e2feb",
+  "degerlendirme": "c094aab4a7",
+  "etiketler": "2c80b11ce5",
+  "gruplar": "11f15c41d8",
+  "b9": "40dc1ce3ab",
+  "sube_ekran": "05d713e786",
+  "sube_pdf": "b24e7e77e3",
+  "genel_ekran": "9a391eb233",
+  "genel_pdf": "1ac3ac7d59",
+  "eokul": "8383959201",
+  "b10": "075aa9cbf1",
+  "donem_ekran": "ad44f90825",
+  "donem_pdf": "696eac8afb",
+  "donem_karne": "5c0377f4a0",
+  "kazanim_takip": "0358b6234e",
+  "devir": "4c1ba4442b",
+  "b11": "6052dfeac9",
+  "cocuk_sablon": "1563477203",
+  "cevap_kartlari": "de1e0e65a3",
+  "cocuk_sinif": "c1c1eefc24",
+  "cocuk_karne": "f3b9e48137",
+  "tebrik": "cbcf92b994",
+  "b12": "d6388fdb79",
+  "masaustu": "40dee4eb84",
+  "masaustu_kitapcik": "d0a8dda9df",
+  "yedek": "33e8440eb6",
+  "yazi_tipi": "99c3af39c2",
+  "muzik": "434ff98461",
+  "sil": "befcbf5099",
+  "yardim": "ed55ce7429",
+  "b13": "1d4f447cd8",
+  "pro": "cd0215af30",
+  "okul_paketi": "514235922b",
+  "kapanis": "f496b6dcde"
+ },
+ "_genel_ozet": "310ae44c1f"
+}
