@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import '../core/models.dart';
 import '../core/store.dart' show AppStore;
 import '../main.dart';
+import 'bulk_scan_ui.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
@@ -125,6 +126,40 @@ class _ReviewCardState extends State<_ReviewCard> {
                 : tr('Bu numara listede yok. Kâğıt kimin? ({0} kâğıt kontrol bekliyor)', [widget.remaining]),
             style: t.textTheme.bodySmall),
         const SizedBox(height: 12),
+        // Toplu okumada sınıfı bulunamayan ya da başka sınıfın öğrencisi
+        // olabilecek kâğıt: bütün sınıflardan öğrenci seçilebilir.
+        if (store.classGroupOf(exam).length > 1) ...[
+          Card(
+            color: (sheet.unplaced ? NColors.coral : const Color(0xFF6C7FD8)).withValues(alpha: 0.12),
+            margin: const EdgeInsets.only(bottom: 12),
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(0, 4, 0, 12),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                ListTile(
+                  leading: Icon(sheet.unplaced ? Icons.help_outline_rounded : Icons.groups_2_outlined,
+                      color: sheet.unplaced ? NColors.coral : NColors.readable(const Color(0xFF6C7FD8), dark: t.brightness == Brightness.dark)),
+                  title: Text(sheet.unplaced ? tr('Bu kâğıdın sınıfı bulunamadı') : tr('Kâğıt başka bir sınıftan olabilir'),
+                      style: const TextStyle(fontWeight: FontWeight.w700)),
+                  subtitle: Text(sheet.unplaced
+                      ? unplacedReason(store, sheet, store.classGroupOf(exam))
+                      : tr('Aynı sınav {0} sınıfa verildi. Öğrenci başka sınıftaysa kâğıt o sınıfa taşınır.', [store.classGroupOf(exam).length])),
+                ),
+                Padding(
+                  padding: const EdgeInsetsDirectional.only(start: 16),
+                  child: FilledButton.icon(
+                    style: FilledButton.styleFrom(
+                      backgroundColor: NColors.buttonBg(t.brightness == Brightness.dark),
+                      foregroundColor: NColors.buttonFg(t.brightness == Brightness.dark),
+                    ),
+                    onPressed: () => showPlaceSheet(context, sheet, store.classGroupOf(exam)),
+                    icon: const Icon(Icons.how_to_reg_rounded),
+                    label: Text(tr('Bütün sınıflardan öğrenci seç')),
+                  ),
+                ),
+              ]),
+            ),
+          ),
+        ],
         if (owner != null) ...[
           Card(
             color: NColors.amber.withValues(alpha: 0.12),
