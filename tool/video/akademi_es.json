@@ -90,7 +90,7 @@
    "ogrenecekler": [
     "Comparar grupos",
     "Análisis general del centro",
-    "Listas de e-Okul y Excel"
+    "Listas de notas para Excel"
    ]
   },
   {
@@ -1272,22 +1272,6 @@
    "metin": "El informe de Estadísticas generales está pensado para la dirección del centro. Arriba aparecen el Éxito general, el número de exámenes y de alumnos, la participación y el porcentaje de aprobados. Luego vienen la Distribución de puntuaciones, la Clasificación de clases, los niveles de rendimiento y los Mejores alumnos. En las páginas siguientes están los alumnos que más mejoraron y el rendimiento por objetivo."
   },
   {
-   "id": "eokul",
-   "tur": "belge",
-   "bolum": 9,
-   "baslik": "Lista para introducir notas y Excel",
-   "pdf": "eokul_listesi",
-   "sayfa": 1,
-   "isaretler": [
-    {
-     "bul": "Puesto",
-     "h": 0.45,
-     "not": "Puntuaciones ordenadas por N.º alumno"
-    }
-   ],
-   "metin": "La Lista de notas ordena las puntuaciones por número de alumno y las redondea a número entero. Para pasar las notas a e-Okul, solo tiene que seguirla fila por fila. El botón Excel, en cambio, exporta todos los resultados a un archivo de Excel, con el detalle de cada pregunta y cada objetivo."
-  },
-  {
    "id": "b10",
    "tur": "bolum",
    "bolum": 10,
@@ -1750,10 +1734,6 @@
   [
    "genel_analiz",
    "Análisis general"
-  ],
-  [
-   "eokul_listesi",
-   "Lista de notas"
   ],
   [
    "donem_sonu_raporu",

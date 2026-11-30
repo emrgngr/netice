@@ -90,7 +90,7 @@
    "ogrenecekler": [
     "Class comparison",
     "School-wide analysis",
-    "e-Okul and Excel lists"
+    "Grade lists for Excel"
    ]
   },
   {
@@ -1272,22 +1272,6 @@
    "metin": "The General statistics report is made for the school administration. Overall success, the number of exams and students, participation and pass rate come first. Next come the score distribution, class ranking, success levels and top students. The following pages show the most improved students and success in each outcome."
   },
   {
-   "id": "eokul",
-   "tur": "belge",
-   "bolum": 9,
-   "baslik": "Grade entry list and Excel",
-   "pdf": "eokul_listesi",
-   "sayfa": 1,
-   "isaretler": [
-    {
-     "bul": "Rank",
-     "h": 0.45,
-     "not": "Scores sorted by student number"
-    }
-   ],
-   "metin": "The Grade list sorts scores by student number and rounds them to whole numbers. When you enter grades in e-Okul, just go down the list line by line. The Excel button exports all results, with question and outcome details, to an Excel file."
-  },
-  {
    "id": "b10",
    "tur": "bolum",
    "bolum": 10,
@@ -1750,10 +1734,6 @@
   [
    "genel_analiz",
    "Overall analysis"
-  ],
-  [
-   "eokul_listesi",
-   "Grade list"
   ],
   [
    "donem_sonu_raporu",

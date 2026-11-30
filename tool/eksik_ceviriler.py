@@ -277,7 +277,9 @@ def akademi(dil, uyg):
                     # bulunamazsa akademi.py sayfanın ortasını gösterir.
                     m['bul'] = _bul(uyg, m['bul'].split(' ')[0]) or m['bul']
         yeni.append(sc)
-    out['sahneler'] = yeni
+    # e-Okul yalnız Türkiye'de: başka dillerde örnek raporu üretilmez, sahnesi de olmaz.
+    out['sahneler'] = [sc for sc in yeni if sc.get('pdf') != 'eokul_listesi']
+    out['album'] = [x for x in out.get('album') or [] if x[0] != 'eokul_listesi']
     out['_kaynak_ozet'] = {sc['id']: _ozet(sc) for sc in tr['sahneler']}
     out['_genel_ozet'] = _ozet([genel, tr['bolumler'], tr.get('sunum'), tr.get('album')])
     yaz(yol, out)
