@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'batch_forms_screen.dart';
+
 import '../core/analysis.dart';
 import '../core/models.dart';
 import '../core/pro.dart';
@@ -430,6 +432,12 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> with Sele
                     style: t.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w800, letterSpacing: -0.4),
                   ),
                 ),
+                if (store.exams.isNotEmpty)
+                  IconButton(
+                    tooltip: tr('Toplu optik form'),
+                    onPressed: () => BatchFormsScreen.open(context),
+                    icon: const Icon(Icons.dynamic_feed_rounded),
+                  ),
                 if (store.exams.isNotEmpty)
                   IconButton(
                     tooltip: tr('Seç ve sil (Ctrl ya da Shift ile tıklayın)'),
