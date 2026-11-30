@@ -1097,12 +1097,12 @@
    "bolum": 8,
    "baslik": "Karneyi veliye gönderin",
    "adimlar": [
-    "Karneyi veliye gönder",
-    "WhatsApp, e-posta ya da başka uygulama",
-    "Tüm sınıfa toplu gönderim"
+    "WhatsApp, e-posta, SMS, Telegram, Viber, LINE",
+    "Sıradaki veliye tek tıkla",
+    "Kendi mesaj şablonunuz"
    ],
    "ekran": "veli",
-   "metin": "Karneyi veliye gönder dediğinizde karne PDF olarak hazır bir mesajla birlikte WhatsApp, e-posta ya da istediğiniz uygulamayla paylaşılır. Velilere toplu gönder ile bütün sınıfın karnelerini sırayla, her veliye kendi çocuğununkini gönderirsiniz."
+   "metin": "Karneyi veliye gönder dediğinizde önce gönderim yolunu seçersiniz: WhatsApp, e-posta, SMS, Telegram, Viber, LINE ya da paylaşım menüsü. Karne PDF olarak hazır bir mesajla gider. Velilere toplu gönder ile bütün sınıfın karnelerini sırayla, her veliye kendi çocuğununkini gönderirsiniz; Sıradaki düğmesi bir sonraki veliyi açar. Mesajı kendi şablonunuza çevirebilir, veli telefonlarını ve e-postalarını Excel listesinden alabilirsiniz."
   },
   {
    "id": "degerlendirme",
@@ -1605,12 +1605,12 @@
    "baslik": "Çalışırken müzik",
    "adimlar": [
     "Telifsiz klasik eserler",
-    "Batı klasik ve klasik Türk müziği",
-    "İndirin, internetsiz çalsın"
+    "Kendi çalma listeleriniz",
+    "Telifsiz müzik bulun ve ekleyin"
    ],
    "ekran": "k_muzik",
    "hedef": 0,
-   "metin": "Çalışırken arka planda ünlü bestecilerin telifsiz eserlerini dinleyebilirsiniz. Profil'den Müzik'i açın, bir parçaya dokunun ya da karışık çalın. Uygulamada gezinirken müzik çalmaya devam eder; ekranın altındaki küçük çalardan durdurursunuz. İndirdiğiniz parçalar internetsiz de çalar."
+   "metin": "Çalışırken arka planda ünlü bestecilerin telifsiz eserlerini dinleyebilirsiniz. Profil'den Müzik'i açın, bir parçaya dokunun ya da karışık çalın. Yeni çalma listesi ile kendi listelerinizi kurun; Telifsiz müzik bul ile konuya göre yeni parçalar bulup ekleyin. Uygulamada gezinirken müzik çalmaya devam eder; ekranın altındaki küçük çalardan durdurursunuz. Bir parça ilk çalışında cihaza iner, sonra internetsiz de çalar."
   },
   {
    "id": "sil",

@@ -210,14 +210,14 @@
     "GÖNDERİN"
    ],
    "vurgu": 1,
-   "metin": "Karneleri velilere toplu gönderin. Hazır mesajla, sırayla WhatsApp'tan; tek tıkla sıradaki veliye geçin.",
+   "metin": "Karneleri velilere toplu gönderin: WhatsApp, e-posta, SMS, Telegram ya da Viber ile. Hazır mesajla, tek tıkla sıradaki veliye geçin.",
    "isaret": [
     {
      "hedef": [
       32,
       144,
       2848,
-      521
+      744
      ],
      "etiket": "Kaç veliye gitti?",
      "kelime": "toplu"
@@ -225,9 +225,19 @@
     {
      "hedef": [
       76,
-      374,
-      491,
-      477
+      306,
+      2800,
+      424
+     ],
+     "etiket": "Gönderim yolu",
+     "kelime": "WhatsApp"
+    },
+    {
+     "hedef": [
+      76,
+      600,
+      492,
+      700
      ],
      "etiket": "Sıradaki",
      "kelime": "sıradaki"

@@ -128,7 +128,7 @@ SAYFALAR = [
          giris='Sonuçlar listesinde bir öğrenciye dokunduğunuzda altta bu pencere açılır.',
          adimlar=[
              ('gecmis', 'Öğrenci geçmişi', 'Öğrencinin tüm sınavlardaki gelişimini gösterir.'),
-             ('karne', 'Karneyi veliye gönder', 'Öğrenci karnesini PDF olarak WhatsApp veya e-postayla paylaşır.'),
+             ('karne', 'Karneyi veliye gönder', 'Gönderim yolunu seçin: WhatsApp, e-posta, SMS, Telegram, Viber, LINE, paylaşım menüsü ya da PDF kaydet. Hazır mesajı göndermeden önce düzenleyebilirsiniz.'),
              ('sil', 'Bu okumayı sil', 'Yalnızca bu kâğıdı siler. Öğrenci kaydı kalır, kâğıdı yeniden okutabilirsiniz.'),
          ]),
     dict(bolum='6', baslik='Analiz ve raporlar', ekran='15_analiz',
@@ -148,6 +148,14 @@ SAYFALAR = [
              ('telafi', 'Eşdeğer telafi sınavı', 'Sınava giremeyenler için aynı konu ve zorlukta yeni bir sınav kurar.'),
          ],
          ipucu='Menünün devamında sonuç etiketi, öğretim önerileri, öğrenci değerlendirme kâğıdı ve velilere gönderme de bulunur.'),
+    dict(bolum='6', baslik='Velilere toplu gönderin', ekran='59_veli',
+         giris='Sınav ekranındaki menüden Velilere toplu gönder\'i açın. Bütün sınıfın karnelerini sırayla, her veliye kendi çocuğununkini gönderirsiniz.',
+         adimlar=[
+             ('yol', 'Gönderim yolu', 'WhatsApp (mesaj ya da PDF\'li), e-posta (PDF karne ekli ya da yalnız mesaj), SMS, Telegram, Viber, LINE, paylaşım menüsü, PDF kaydet ya da kopyala. Her öğrenci için ayrı ayrı da seçebilirsiniz.'),
+             ('siradaki', 'Sıradaki', 'Sıradaki öğrencinin hazır mesajını açar. Gönderip Netice\'ye döndüğünüzde sıradaki kendiliğinden açılır; gönderilenler işaretlenir.'),
+             ('duzenle', 'Mesajı düzenle', 'Veli mesajını kendi şablonunuza çevirin; öğrenci adı, puan ve sınav adı yer tutucularla kendiliğinden yazılır.'),
+         ],
+         ipucu='Veli telefonu, 2. veli telefonu ve veli e-postasını öğrenciyi düzenleyerek ya da Excel listesine "Veli Telefonu", "2. Veli Telefonu", "Veli E-posta" sütunları ekleyerek girin. Tüm karneleri tek ZIP olarak da indirebilirsiniz. Bilgisayarda Windows ve Mac paylaşım penceresi kullanılır.'),
     dict(bolum='6', baslik='Toplu belge çıktısı', ekran='49_toplu_belge',
          giris='Öğrenci kartındaki belgeleri bütün sınıf için sırayla alırsınız. Sonuçlar listesinin üstündeki Toplu çıktı düğmesiyle de açılır.',
          adimlar=[
@@ -371,9 +379,10 @@ SAYFALAR = [
          giris='Çalışırken arka planda ünlü bestecilerin telifsiz eserlerini dinleyebilirsiniz. Müzik Profil\'den ya da Ayarlar > Ses\'ten açılır ve varsayılan olarak kapalıdır.',
          adimlar=[
              ('cal', 'Karışık çal', 'Batı klasik müziği ve klasik Türk müziği listesinden karışık çalar. Bir parçaya dokunarak da başlatabilirsiniz.'),
-             ('indir', 'Tümünü indir', 'Parçaları indirirseniz internet olmadan da çalar.'),
+             ('bul', 'Telifsiz müzik bul', 'Wikimedia Commons\'taki telifsiz kayıtlarda konuya göre arayın, dinleyin ve ekleyin. "Otomatik bul ve ekle" bir konudan 8 parça bulup listeye koyar.'),
+             ('liste', 'Yeni çalma listesi', 'Kendi listelerinizi oluşturun; parçaların yanındaki üç nokta düğmesinden listeye ekleyin, sıralayın ve listeyi çalın.'),
          ],
-         ipucu='Müzik çalarken uygulamada gezinebilirsiniz; ekranın altındaki küçük çalardan durdurun. Video rehber açılınca müzik kendiliğinden durur.'),
+         ipucu='Bir parça ilk çalışında cihaza iner, sonra internetsiz de çalar. Müzik çalarken uygulamada gezinebilirsiniz; ekranın altındaki küçük çalardan durdurun. Video rehber açılınca müzik kendiliğinden durur.'),
     dict(bolum='9', baslik='Yedekleme', ekran='22_yedek',
          giris='Bilgileriniz yalnızca cihazınızda durur. Telefon değiştirirken ya da uygulamayı silmeden önce mutlaka yedek alın.',
          adimlar=[

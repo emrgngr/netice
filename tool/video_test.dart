@@ -31,6 +31,7 @@ import 'package:netice/ui/batch_forms_screen.dart';
 import 'package:netice/ui/bulk_scan_ui.dart';
 import 'package:netice/ui/exam_screen.dart';
 import 'package:netice/ui/music_screen.dart';
+import 'package:netice/ui/parent_send_screen.dart';
 import 'package:netice/ui/phone_link_screen.dart';
 import 'package:netice/ui/student_bundle_screen.dart';
 import 'package:image/image.dart' as img;
@@ -441,6 +442,29 @@ void main() {
     await scene('k_sinav_menu', const ExamScreen(examId: 'demo_exam'),
         () => [text(tr('Toplu belge çıktısı')), text(tr("Classroom / Moodle'a aktar")), text(tr('Kişiye özel tekrar testi'))],
         then: () async => tester.tap(find.byIcon(Icons.more_vert).first));
+    // Veliye gönder: örnek veli telefonları ve e-postaları.
+    {
+      final ids = [for (final r in store.resultsOf(store.examById('demo_exam')!)) r.sheet.studentId].whereType<String>().toList();
+      for (final (i, id) in ids.indexed) {
+        final k = store.students.indexWhere((s) => s.id == id);
+        if (k < 0) continue;
+        store.students[k] = store.students[k].copyWith(
+          parentPhone: i % 4 == 3 ? '' : '0532 ${(100 + i * 7) % 900 + 100} ${10 + i} ${20 + i}',
+          parentEmail: i % 2 == 0 ? 'veli${i + 1}@ornek.com' : '',
+        );
+      }
+      if (ids.length > 1) {
+        store.markParentSent('demo_exam', ids[0]);
+        store.markParentSent('demo_exam', ids[1]);
+      }
+    }
+    parentSendDebugMobile = true;
+    await scene('k_veli', const ParentSendScreen(examId: 'demo_exam'), () => [
+          find.textContaining(tr('Gönderim yolu: {0}', ['@@']).split('@@').first),
+          find.textContaining(tr('Sıradaki: {0}', ['@@']).split('@@').first),
+          text(tr('Mesajı düzenle')),
+        ]);
+    parentSendDebugMobile = null;
     await scene('k_toplu_belge', const StudentBundleScreen(examId: 'demo_exam'),
         () => [text(tr('1. Hangi belgeler?')), text(tr('Yazdır'))]);
     final topics = (guideBankData(lang)['konular'] as List).cast<String>();
@@ -482,7 +506,8 @@ void main() {
     MusicService.instance.debugSetTracks(_tracks, playingIndex: 0, isPlaying: true);
     MusicService.instance.duration = Duration(seconds: _tracks.first.seconds);
     MusicService.instance.position = const Duration(minutes: 1, seconds: 12);
-    await scene('k_muzik', const MusicScreen(), () => [tip(tr('Karışık çal')), text(tr('Tümünü indir'))]);
+    MusicService.instance.createPlaylist(tr('Sabah çalışması'), trackIds: const ['m1', 'm3', 'm5']);
+    await scene('k_muzik', const MusicScreen(), () => [tip(tr('Karışık çal')), text(tr('Telifsiz müzik bul')), text(tr('Yeni çalma listesi'))]);
     MusicService.instance.debugSetTracks(const []);
 
     // Netice Pro (bölüm videosu "pro"): kampanyasız bir gün, deneme bitmiş.

@@ -138,7 +138,9 @@ List<GuideSection> get guideSections => <GuideSection>[
     ]),
     GuideTopic(tr('Öğrenci karnesi ve veliye gönderme'), [
       tr('Sonuç listesinde bir öğrenciye dokunun.'),
-      tr('"Karneyi önizle" ile PDF karnesini görün, "Karneyi veliye gönder" ile WhatsApp, e-posta veya başka bir uygulamayla paylaşın.'),
+      tr('"Karneyi önizle" ile PDF karnesini görün, "Karneyi veliye gönder" ile gönderim yolunu seçin: WhatsApp, e-posta, SMS, Telegram, Viber, LINE, paylaşım menüsü ya da PDF kaydet.'),
+      tr('Bütün sınıf için sınav ekranındaki menüden "Velilere toplu gönder"i açın. "Sıradaki" her veliye kendi çocuğunun karnesini hazır mesajla açar; gönderip döndüğünüzde sıradaki kendiliğinden açılır.'),
+      tr('Veli telefonu, 2. veli telefonu ve veli e-postasını öğrenciyi düzenleyerek ya da Excel sütunlarıyla girin. Mesajı "Mesajı düzenle" ile kendi şablonunuza çevirebilirsiniz.'),
       tr('Tüm sınıfın karnelerini tek PDF olarak almak için sınav ekranındaki "Öğrenci karnesi"ni kullanın.'),
     ]),
     GuideTopic(tr('Toplu belge çıktısı'), [
@@ -302,7 +304,9 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Profil\'deki ya da Ayarlar > Ses\'teki "Müzik"e dokunun. Müzik varsayılan olarak kapalıdır.'),
       tr('Batı klasik müziği ve klasik Türk müziğinden bir parçaya dokunun ya da "Karışık çal"ı kullanın.'),
       tr('Müzik çalarken uygulamada gezinebilirsiniz; ekranın altındaki küçük çalardan duraklatın ya da kapatın.'),
-      tr('"Tümünü indir" ile parçalar internetsiz de çalar. Tüm kayıtlar telifsizdir.'),
+      tr('"Yeni çalma listesi" ile kendi listelerinizi oluşturun. Parçaların yanındaki ⋮ düğmesinden listeye ekleyin, sıralayın ve "Bu listeyi çal"a dokunun.'),
+      tr('"Telifsiz müzik bul" Wikimedia Commons\'taki telifsiz kayıtlarda konuya göre arar. "Otomatik bul ve ekle" bir konudan 8 parça bulup aynı adlı listeye koyar.'),
+      tr('Bir parça ilk çalışında cihaza iner, sonra internetsiz de çalar. Tüm kayıtlar telifsizdir.'),
     ]),
     GuideTopic(tr('Yedekleme'), [
       tr('Netice çevrimdışı çalışır; verilerinizi yalnızca bu telefonda (veya bilgisayarda) saklar, internete göndermez.'),
