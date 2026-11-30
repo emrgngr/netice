@@ -282,18 +282,25 @@ class _QuestionsTabState extends State<QuestionsTab> with _BankListener {
     if (r != null) setState(() => _f = r);
   }
 
-  void _delete() {
-    final removed = bank.removeQuestions(_sel);
+  Future<void> _delete() async {
+    final ids = {..._sel};
+    final list = [for (final q in bank.questions) if (ids.contains(q.id)) q];
+    if (list.isEmpty) return;
+    final booklets = bank.booklets.where((b) => b.questionIds.any(ids.contains)).length;
+    final ok = await confirmDelete(
+      context,
+      title: list.length == 1 ? tr('Soru silinsin mi?') : tr('{0} soru silinsin mi?', [list.length]),
+      preview: [for (final q in list) q.text.trim().split('\n').first],
+      warnings: [
+        tr('Soru metni, şıklar, görseller ve etiketler'),
+        if (booklets > 0) tr('Bu sorular {0} kitapçıktan da çıkar', [booklets]),
+      ],
+      keeps: [tr('Yapılmış sınavlar ve sonuçları olduğu gibi kalır.')],
+    );
+    if (!ok || !mounted) return;
+    final removed = bank.removeQuestions(ids);
     setState(_sel.clear);
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(SnackBar(
-        behavior: SnackBarBehavior.floating,
-        content: Text(tr('{0} soru silindi.', [removed.length])),
-        duration: const Duration(seconds: 3),
-        persist: false,
-        action: SnackBarAction(label: tr('Geri al'), onPressed: () => bank.restoreQuestions(removed)),
-      ));
+    showUndo(context, tr('{0} soru silindi.', [removed.length]), undo: () => bank.restoreQuestions(removed));
   }
 
   Future<void> _bulkEdit() async {
@@ -796,18 +803,20 @@ class _NotesTabState extends State<NotesTab> with _BankListener {
 
   void _toggle(String id) => setState(() => _sel.contains(id) ? _sel.remove(id) : _sel.add(id));
 
-  void _delete(Set<String> ids) {
+  Future<void> _delete(Set<String> ids) async {
+    final list = [for (final n in bank.notes) if (ids.contains(n.id)) n];
+    if (list.isEmpty) return;
+    final ok = await confirmDelete(
+      context,
+      title: list.length == 1 ? tr('Not silinsin mi?') : tr('{0} not silinsin mi?', [list.length]),
+      preview: [for (final n in list) n.title.trim().isEmpty ? n.topicLabel : n.title],
+      warnings: [tr('Notun metni, görselleri ve etiketleri')],
+      keeps: [tr('Klasörler ve bu notlardan üretilmiş sorular olduğu gibi kalır.')],
+    );
+    if (!ok || !mounted) return;
     final removed = bank.removeNotes(ids);
     setState(() => _sel.removeAll(ids));
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(SnackBar(
-        behavior: SnackBarBehavior.floating,
-        content: Text(tr('{0} not silindi.', [removed.length])),
-        duration: const Duration(seconds: 4),
-        persist: false,
-        action: SnackBarAction(label: tr('Geri al'), onPressed: () => bank.restoreNotes(removed)),
-      ));
+    showUndo(context, tr('{0} not silindi.', [removed.length]), undo: () => bank.restoreNotes(removed));
   }
 
   int _cmpSubject(BankNote a, BankNote b) {
