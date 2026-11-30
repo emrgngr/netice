@@ -109,7 +109,7 @@ SAYFALAR = [
              ('secerek', 'Sınıfları seçerek okut', 'Yalnız seçtiğiniz sınıfların kâğıtları birlikte okutulur.'),
              ('hatirla', 'Seçimimi hatırla', 'İşaretlerseniz bir daha sorulmaz. Ayarlar > Okuma bölümünden istediğiniz zaman değiştirirsiniz.'),
          ],
-         ipucu='Sınıfı bulunamayan bir kâğıt olursa "Kâğıt kimin?" penceresinden öğrenciyi seçmeniz yeterlidir.'),
+         ipucu='Sınıfı bulunamayan bir kâğıt olursa "Kâğıt kimin?" penceresinden öğrenciyi seçmeniz yeterlidir. Soru sayısı farklı derslerin formları tek PDF\'te karışık da olsa her kâğıt kendi dersine ve sınıfına yerleşir.'),
     dict(bolum='5', baslik='Telefonla okutun, bilgisayara düşsün', ekran='47_telefon_okut',
          giris='Sınavlarınız bilgisayardaysa kâğıtları yine telefonun kamerasıyla okutabilirsiniz. Önce bilgisayarda sınavı açıp Kâğıt okut ekranında Telefondan al\'a basın; ekranda 4 haneli bir kod çıkar.',
          adimlar=[('bilgisayar', 'Bilgisayara okut', 'Telefonda ana sayfadaki Okut\'a dokunun ve listenin altındaki Bilgisayara okut\'u seçin.')],
@@ -283,7 +283,7 @@ SAYFALAR = [
              ('dengeli', 'Hazır oranlar', 'Dengeli 30/50/20, Kolay ağırlıklı, Seçici ya da Eşit ile tek dokunuşla doldurun.'),
              ('sec', 'Soruları seç', 'Seçilen sorular kitapçığa eklenir.'),
          ],
-         ipucu='Birden fazla ders seçerseniz her dersten kaç soru olacağını ayrı ayrı yazarsınız.'),
+         ipucu='Birden fazla ders seçerseniz her dersten kaç soru olacağını ayrı ayrı yazarsınız. "Her derse ayrı zorluk oranı"nı açarak her derse kendi kolay/orta/zor yüzdesini verebilirsiniz.'),
     dict(bolum='7', baslik='Kapak ve logo', ekran='52_kapak',
          giris='Görünüm adımında Kapak sayfası\'nı açtığınızda kitapçığınıza profesyonel bir kapak eklenir.',
          adimlar=[
@@ -318,7 +318,7 @@ SAYFALAR = [
          adimlar=[
              ('sayi', 'Soru sayısı', 'Kaç soru istediğinizi seçin ya da yazın.'),
              ('tur', 'Soru türleri', 'Çoktan seçmeli, doğru/yanlış, boşluk doldurma ve klasik sorulardan bir ya da birkaçını seçin.'),
-             ('zorluk', 'Zorluk', 'Karışık, kolay, orta ya da zor.'),
+             ('zorluk', 'Zorluk', 'Karışık, kolay, orta, zor ya da Yüzdeyle. Yüzdeyle seçince kolay, orta ve zor oranlarını yazarsınız; sorular bu oranla üretilir ve zorluklarıyla etiketlenir.'),
          ],
          ipucu='Bu özellik internet kullanır. Notun metni yalnız soru üretmek için gönderilir ve saklanmaz. Öğrenci adı içeren notları göndermeyin.'),
     dict(bolum='7', baslik='Önerileri bankaya ekleyin', ekran='37_yz_oneri',
