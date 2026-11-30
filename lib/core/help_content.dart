@@ -300,6 +300,11 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('"Yazı boyutu" bütün ekranlardaki yazıları büyütür ya da küçültür. "Belgelerin yazı tipi" kitapçık, rapor, karne ve Word belgelerine geçer.'),
       tr('Resmî başlığın ve imzanın yazı stilini Kurum bilgileri\'nden, soru puntosunu kitapçık oluştururken seçersiniz.'),
     ]),
+    GuideTopic(tr('Belgelerdeki mağaza rozetleri'), [
+      tr('Raporların, karnelerin, kitapçıkların ve optik formların altında resmî mağaza rozetleri ve indirme karekodu bulunur. Belgeyi gören meslektaşlarınız Netice\'yi buradan indirebilir.'),
+      tr('Ayarlar > Belgeler > "Belgelerdeki mağaza rozetleri"nden nerede görüneceğini (raporlar, optik formlar, Word), mağazaları, karekodu, şerit görünümünü ve rozet boyunu seçin.'),
+      tr('Ücretsiz sürümde rozetler açık kalır; Netice Pro ile kapatabilirsiniz.'),
+    ]),
     GuideTopic(tr('Çalışırken müzik dinleyin'), [
       tr('Profil\'deki ya da Ayarlar > Ses\'teki "Müzik"e dokunun. Müzik varsayılan olarak kapalıdır.'),
       tr('Batı klasik müziği ve klasik Türk müziğinden bir parçaya dokunun ya da "Karışık çal"ı kullanın.'),

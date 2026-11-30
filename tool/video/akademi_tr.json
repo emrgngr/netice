@@ -1599,6 +1599,20 @@
    "metin": "Ayarlar'ın Görünüm bölümünde uygulamanın ve belgelerin yazı tipini seçin. Altmış sekiz hazır yazı tipi var; kütüphane düğmesiyle bin sekiz yüzden fazla yazı tipini dile göre arayıp indirebilirsiniz. Yazı boyutu ayarı bütün ekranlardaki yazıları büyütür. Belgelerin yazı tipi kitapçıklara, raporlara ve karnelere geçer."
   },
   {
+   "id": "rozet",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Belgelerdeki mağaza rozetleri",
+   "adimlar": [
+    "Resmî mağaza rozetleri ve karekod",
+    "Nerede görüneceğini seçin",
+    "Pro ile kapatılabilir"
+   ],
+   "ekran": "k_rozet",
+   "hedef": 0,
+   "metin": "Netice'nin hazırladığı raporların, karnelerin, kitapçıkların ve optik formların altında resmî mağaza rozetleri ve indirme karekodu bulunur. Belgeyi gören meslektaşlarınız Netice'yi buradan indirebilir. Ayarlar, Belgeler bölümünden nerede görüneceğini, mağazaları, karekodu ve rozet boyunu seçersiniz. Ücretsiz sürümde rozetler açık kalır; Netice Pro ile kapatabilirsiniz."
+  },
+  {
    "id": "muzik",
    "tur": "ekran",
    "bolum": 12,

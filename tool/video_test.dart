@@ -31,6 +31,7 @@ import 'package:netice/ui/batch_forms_screen.dart';
 import 'package:netice/ui/bulk_scan_ui.dart';
 import 'package:netice/ui/exam_screen.dart';
 import 'package:netice/ui/music_screen.dart';
+import 'package:netice/ui/doc_badges_screen.dart';
 import 'package:netice/ui/parent_send_screen.dart';
 import 'package:netice/ui/phone_link_screen.dart';
 import 'package:netice/ui/student_bundle_screen.dart';
@@ -503,6 +504,8 @@ void main() {
     });
     await scene('k_yazi_tipi', const SettingsScreen(), () => [text(tr('Yazı tipi')), text(tr('Yazı boyutu'))],
         then: () => reveal(text(tr('Yazı tipi')), dy: -200));
+    await scene('k_rozet', const DocBadgesScreen(),
+        () => [text(tr('Belgelerde mağaza rozetleri')), text(tr('Raporlar, karneler ve kitapçıklar'))]);
     MusicService.instance.debugSetTracks(_tracks, playingIndex: 0, isPlaying: true);
     MusicService.instance.duration = Duration(seconds: _tracks.first.seconds);
     MusicService.instance.position = const Duration(minutes: 1, seconds: 12);

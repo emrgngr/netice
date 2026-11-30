@@ -372,6 +372,13 @@ SAYFALAR = [
              ('boyut', 'Yazı boyutu', 'Bütün ekranlardaki yazıları büyütür ya da küçültür.'),
          ],
          ipucu='Belgelerin yazı tipi kitapçık, rapor, karne ve Word belgelerine geçer. Resmî başlığın yazı stilini Kurum bilgileri\'nden, soru puntosunu kitapçık oluştururken seçersiniz.'),
+    dict(bolum='9', baslik='Belgelerdeki mağaza rozetleri', ekran='60_rozet',
+         giris='Netice\'nin hazırladığı raporların, karnelerin, kitapçıkların ve optik formların altına resmî mağaza rozetleri ve indirme karekodu konur. Ayarlar > Belgeler\'den açılır.',
+         adimlar=[
+             ('ac', 'Belgelerde mağaza rozetleri', 'Rozetleri ve karekodu açar ya da kapatır. Ücretsiz sürümde açık kalır; Pro ile kapatabilirsiniz.'),
+             ('yer', 'Nerede görünsün', 'Raporlar, karneler ve kitapçıklar; optik formlar ve cevap anahtarı; Word belgeleri için ayrı ayrı seçin. Optik formda rozetler okuma alanının dışına konur.'),
+         ],
+         ipucu='Mağazaları, indirme karekodunu, "Netice ile hazırlandı" yazısını, şerit görünümünü ve rozet boyunu da seçebilirsiniz. Karekodu okutan kişi cihazına uygun mağazaya gider.'),
     dict(bolum='9', baslik='Gece modu', ekran='21_gece',
          giris='Gece modunda bütün ekranlar koyu renkli olur. Ana sayfadaki güneş simgesiyle tek dokunuşla gündüz moduna dönersiniz.',
          adimlar=[('tema', 'Gündüz moduna geç', 'Güneş simgesine dokunun.')]),
