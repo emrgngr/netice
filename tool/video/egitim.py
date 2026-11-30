@@ -44,10 +44,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 
 LANG = sys.argv[1] if len(sys.argv) > 1 else 'tr'
 SILENT = '--sessiz' in sys.argv
+# Kısa reklam sürümü: --reklam=15 ya da --reklam=30 (sahneler ve kısa anlatım reklam_<dil>.json'dan).
+REKLAM = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--reklam=')), None)
 RTL = LANG == 'ar'
 DIR = 'rtl' if RTL else None
 FADE = 0.45  # sahneler arası geçiş
-TAIL = 0.7   # anlatım bittikten sonra sahnenin kalma süresi
+TAIL = 0.4 if '--reklam' in ' '.join(sys.argv) else 0.7   # anlatım bittikten sonra sahnenin kalma süresi
 
 UI = {'adim': {
     'tr': 'ADIM', 'en': 'STEP', 'az': 'ADDIM', 'de': 'SCHRITT', 'es': 'PASO', 'fr': 'ÉTAPE', 'it': 'FASE',
@@ -783,6 +785,11 @@ def main():
     global BG, HEDEF
     data = json.load(open(f'{ROOT}/tool/video/egitim_{LANG}.json', encoding='utf-8'))
     scenes = data['sahneler']
+    if REKLAM:
+        base = {s['id']: s for s in scenes}
+        rk = json.load(open(f'{ROOT}/tool/video/reklam_{LANG}.json', encoding='utf-8'))[REKLAM]
+        scenes = [dict(base[r['id']], **{k: v for k, v in r.items() if k != 'id'}, id=f'r{REKLAM}_{r["id"]}')
+                  for r in rk]
     hp = f'{ROOT}/build/video/frames/{LANG}/hedefler.json'
     HEDEF = json.load(open(hp)) if os.path.exists(hp) else {}
     BG = make_background()
@@ -794,12 +801,12 @@ def main():
         ap = f'{audio_dir}/egitim_{sc["id"]}.mp3'
         has = os.path.exists(ap) and not SILENT
         speech = duration(ap) if has else max(3.0, len(sc['metin']) / 15.5)
-        lead = 0.5
+        lead = 0.3 if REKLAM else 0.5
         dur = lead + speech + TAIL
         if sc['tur'] == 'kanca':
-            dur = max(dur, 6.5)
+            dur = max(dur, 3.5 if REKLAM else 6.5)
         if sc['tur'] == 'kapanis':
-            dur = max(dur, 7.0)
+            dur = max(dur, 4.0 if REKLAM else 7.0)
         sc['_cumleler'] = sentences(sc['metin'])
         n = len(sc.get('faydalar', []))
         sc['_aralik'] = min(1.4, max(0.5, (speech - 1.0) / max(n, 1)))
@@ -809,7 +816,7 @@ def main():
     print(f'toplam {total:.1f} sn, {len(scenes)} sahne')
 
     os.makedirs(f'{ROOT}/build/video', exist_ok=True)
-    SUF = '_dikey' if VERT else ''
+    SUF = (f'_reklam{REKLAM}' if REKLAM else '') + ('_dikey' if VERT else '')
     silent_mp4 = f'{ROOT}/build/video/egitim_{LANG}{SUF}_goruntu.mp4'
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
                            '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19',

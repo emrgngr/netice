@@ -1,0 +1,39 @@
+{
+ "_not": "Kısa dikey reklam videoları (tool/video/egitim.py --reklam=15|30 --dikey). Her satır egitim_<dil>.json'daki bir sahneyi kısa anlatımla kullanır.",
+ "15": [
+  {
+   "id": "kanca",
+   "metin": "Uma prova custa horas ao professor. Com o Netice, minutos."
+  },
+  {
+   "id": "okut",
+   "metin": "Mostre a folha à câmera: lida em segundos, com análise e boletim prontos."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Baixe o Netice grátis hoje."
+  }
+ ],
+ "30": [
+  {
+   "id": "kanca",
+   "metin": "Escrever questões, corrigir folhas, preparar relatórios... Uma prova leva horas. Com o Netice, minutos."
+  },
+  {
+   "id": "hazirla_soru",
+   "metin": "Envie suas anotações de aula; o Netice cria questões, cadernos e gabarito."
+  },
+  {
+   "id": "okut",
+   "metin": "Aponte a câmera para a folha: cada cartão-resposta é lido em segundos."
+  },
+  {
+   "id": "raporla",
+   "metin": "Análise, boletim e relatório oficial num toque, e os resultados chegam também aos responsáveis."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Ler cartões é sempre grátis. Baixe o Netice hoje."
+  }
+ ]
+}

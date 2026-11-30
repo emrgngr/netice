@@ -68,6 +68,12 @@ def main(lang):
         produce(lang, [(f'akademi_{s["id"]}', s['metin'], f'build/video/audio/{lang}/akademi_{s["id"]}.mp3') for s in scenes],
                 release=EGITIM_RELEASE)
         return
+    if '--reklam' in sys.argv:
+        # Kısa reklam videoları (egitim.py --reklam=15|30): reklam_<dil>.json'daki kısa anlatımlar.
+        rk = json.load(open(f'tool/video/reklam_{lang}.json', encoding='utf-8'))
+        produce(lang, [(f'egitim_r{n}_{r["id"]}', r['metin'], f'build/video/audio/{lang}/egitim_r{n}_{r["id"]}.mp3')
+                       for n in ('15', '30') for r in rk[n]], release=EGITIM_RELEASE)
+        return
     if '--egitim' in sys.argv:
         # Eğitim ve tanıtım videosu (tool/video/egitim.py): her sahnenin metni seslendirilir.
         scenes = json.load(open(f'tool/video/egitim_{lang}.json', encoding='utf-8'))['sahneler']

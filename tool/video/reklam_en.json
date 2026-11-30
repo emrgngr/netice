@@ -1,0 +1,39 @@
+{
+ "_not": "Kısa dikey reklam videoları (tool/video/egitim.py --reklam=15|30 --dikey). Her satır egitim_<dil>.json'daki bir sahneyi kısa anlatımla kullanır.",
+ "15": [
+  {
+   "id": "kanca",
+   "metin": "One exam costs a teacher hours of work. With Netice, it takes minutes."
+  },
+  {
+   "id": "okut",
+   "metin": "Hold the sheet up to the camera; it's read in seconds, with analysis and report cards ready."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Download Netice free today."
+  }
+ ],
+ "30": [
+  {
+   "id": "kanca",
+   "metin": "Writing questions, marking papers, preparing reports... One exam takes hours. With Netice, it takes minutes."
+  },
+  {
+   "id": "hazirla_soru",
+   "metin": "Upload your lesson notes; Netice turns them into questions, booklets and an answer key."
+  },
+  {
+   "id": "okut",
+   "metin": "Hold the camera over the sheet; every answer sheet is read in seconds."
+  },
+  {
+   "id": "raporla",
+   "metin": "Analysis, report cards and official reports are ready in one tap, and results go to parents too."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Scanning is always free. Download Netice today."
+  }
+ ]
+}

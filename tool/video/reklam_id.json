@@ -1,0 +1,39 @@
+{
+ "_not": "Kısa dikey reklam videoları (tool/video/egitim.py --reklam=15|30 --dikey). Her satır egitim_<dil>.json'daki bir sahneyi kısa anlatımla kullanır.",
+ "15": [
+  {
+   "id": "kanca",
+   "metin": "Satu ujian menyita waktu guru berjam-jam. Dengan Netice, cukup beberapa menit."
+  },
+  {
+   "id": "okut",
+   "metin": "Arahkan lembar ke kamera: terbaca dalam hitungan detik, analisis dan rapor langsung siap."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Unduh Netice gratis hari ini."
+  }
+ ],
+ "30": [
+  {
+   "id": "kanca",
+   "metin": "Menulis soal, memeriksa lembar jawaban, menyusun laporan... Satu ujian makan waktu berjam-jam. Dengan Netice, cukup beberapa menit."
+  },
+  {
+   "id": "hazirla_soru",
+   "metin": "Unggah catatan pelajaran Anda; Netice mengubahnya menjadi soal, buklet, dan kunci jawaban."
+  },
+  {
+   "id": "okut",
+   "metin": "Arahkan kamera ke lembar jawaban: setiap lembar terbaca dalam hitungan detik."
+  },
+  {
+   "id": "raporla",
+   "metin": "Analisis, rapor, dan laporan resmi siap dengan satu ketukan, dan hasilnya juga sampai ke orang tua."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Memindai selalu gratis. Unduh Netice hari ini."
+  }
+ ]
+}

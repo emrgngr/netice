@@ -1,0 +1,39 @@
+{
+ "_not": "Kısa dikey reklam videoları (tool/video/egitim.py --reklam=15|30 --dikey). Her satır egitim_<dil>.json'daki bir sahneyi kısa anlatımla kullanır.",
+ "15": [
+  {
+   "id": "kanca",
+   "metin": "Una prova costa ore all'insegnante. Con Netice bastano minuti."
+  },
+  {
+   "id": "okut",
+   "metin": "Mostra il foglio alla fotocamera: letto in pochi secondi, analisi e pagella pronte."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Scarica Netice gratis oggi."
+  }
+ ],
+ "30": [
+  {
+   "id": "kanca",
+   "metin": "Scrivere domande, correggere fogli, preparare relazioni... Una prova richiede ore. Con Netice bastano minuti."
+  },
+  {
+   "id": "hazirla_soru",
+   "metin": "Carica i tuoi appunti; Netice ne ricava domande, fascicoli e chiave delle risposte."
+  },
+  {
+   "id": "okut",
+   "metin": "Inquadra il foglio: ogni foglio risposte viene letto in pochi secondi."
+  },
+  {
+   "id": "raporla",
+   "metin": "Analisi, pagella e relazione ufficiale con un tocco, e i risultati arrivano anche ai genitori."
+  },
+  {
+   "id": "kapanis",
+   "metin": "La lettura è sempre gratuita. Scarica Netice oggi."
+  }
+ ]
+}

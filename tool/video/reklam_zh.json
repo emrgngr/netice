@@ -1,0 +1,39 @@
+{
+ "_not": "Kısa dikey reklam videoları (tool/video/egitim.py --reklam=15|30 --dikey). Her satır egitim_<dil>.json'daki bir sahneyi kısa anlatımla kullanır.",
+ "15": [
+  {
+   "id": "kanca",
+   "metin": "一场考试要占用老师好几个小时。有了 Netice，只需几分钟。"
+  },
+  {
+   "id": "okut",
+   "metin": "把答题卡对准相机，几秒读完，分析和成绩单立即生成。"
+  },
+  {
+   "id": "kapanis",
+   "metin": "今天就免费下载 Netice。"
+  }
+ ],
+ "30": [
+  {
+   "id": "kanca",
+   "metin": "出题、阅卷、写报告……一场考试要好几个小时。有了 Netice，只需几分钟。"
+  },
+  {
+   "id": "hazirla_soru",
+   "metin": "上传课堂笔记，Netice 就能生成题目、试卷册和答案。"
+  },
+  {
+   "id": "okut",
+   "metin": "把相机对准答题卡，每张答题卡几秒即可读完。"
+  },
+  {
+   "id": "raporla",
+   "metin": "分析、成绩单和正式报告一键生成，成绩还能发给家长。"
+  },
+  {
+   "id": "kapanis",
+   "metin": "阅卷永远免费。今天就下载 Netice。"
+  }
+ ]
+}
