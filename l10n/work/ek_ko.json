@@ -2311,5 +2311,8 @@
 "Veli telefonu, 2. veli telefonu ve veli e-postasını öğrenciyi düzenleyerek ya da Excel sütunlarıyla girin. Mesajı \"Mesajı düzenle\" ile kendi şablonunuza çevirebilirsiniz.": "학부모 전화번호, 두 번째 학부모 전화번호, 학부모 이메일은 학생 정보를 편집하거나 Excel 열로 입력하세요. \"메시지 편집\"으로 메시지를 원하는 템플릿으로 바꿀 수 있습니다.",
 "Ayarlar > Belgeler > \"Belgelerdeki mağaza rozetleri\"nden nerede görüneceğini (raporlar, optik formlar, Word), mağazaları, karekodu, şerit görünümünü ve rozet boyunu seçin.": "설정 > 문서 > \"문서의 스토어 배지\"에서 배지가 표시될 위치(보고서, OMR 답안지, Word), 스토어, QR 코드, 띠 모양 표시, 배지 크기를 선택하세요.",
 "Raporların, karnelerin, kitapçıkların ve optik formların altında resmî mağaza rozetleri ve indirme karekodu bulunur. Belgeyi gören meslektaşlarınız Netice'yi buradan indirebilir.": "보고서, 성적표, 문제지, OMR 답안지 하단에는 공식 스토어 배지와 다운로드 QR 코드가 들어갑니다. 문서를 본 동료 선생님들이 여기서 Netice를 내려받을 수 있습니다.",
-"Ücretsiz sürümde rozetler açık kalır; Netice Pro ile kapatabilirsiniz.": "무료 버전에서는 배지가 켜진 상태로 유지됩니다. Netice Pro에서는 끌 수 있습니다."
+"Ücretsiz sürümde rozetler açık kalır; Netice Pro ile kapatabilirsiniz.": "무료 버전에서는 배지가 켜진 상태로 유지됩니다. Netice Pro에서는 끌 수 있습니다.",
+"\"Her derse ayrı zorluk oranı\"nı açarak her derse kendi kolay/orta/zor yüzdesini verin. Kapalıysa aynı oran bütün derslere uygulanır.": "\"과목별 난이도 비율 따로 설정\"을 켜면 과목마다 쉬움/보통/어려움 비율을 따로 정할 수 있습니다. 꺼져 있으면 모든 과목에 같은 비율이 적용됩니다.",
+"Soru sayısı farklı derslerin formları tek PDF'te karışık olsa da her kâğıt kendi dersine ve sınıfına yerleşir. PDF sayfaları aynı anda birkaç tane okunduğu için tarama hızlı biter.": "문항 수가 다른 여러 과목의 답안지가 PDF 하나에 섞여 있어도 각 답안지는 자기 과목과 반으로 들어갑니다. PDF 페이지는 여러 장을 동시에 판독하므로 금방 끝납니다.",
+"Zorlukta \"Yüzdeyle\"yi seçerseniz kolay, orta ve zor oranlarını yazarsınız; sorular bu oranla üretilir ve zorluklarıyla etiketlenir.": "난이도에서 \"비율로\"를 선택하면 쉬움, 보통, 어려움 비율을 입력합니다. 문항은 그 비율로 생성되고 난이도가 표시됩니다."
 }

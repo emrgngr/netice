@@ -1,0 +1,230 @@
+{
+ "_kaynak_ozet": "671fcf43c9",
+ "_not": "Elle yazılmış çeviri; Türkçe masaustu.json değişirse geçersiz olur.",
+ "sahneler": [
+  {
+   "kare": "giris",
+   "metin": "¡Netice ya está en tu ordenador! Lectura óptica, banco de preguntas y análisis de exámenes, todo en un solo programa.",
+   "baslik": [
+    "AHORA",
+    "en tu ordenador"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Lectura óptica",
+    "Banco de preguntas",
+    "Análisis de exámenes"
+   ],
+   "etiket_kelime": [
+    "Lectura óptica",
+    "banco de preguntas",
+    "análisis de exámenes"
+   ]
+  },
+  {
+   "kare": "ana_sayfa",
+   "metin": "Desde el inicio, pulsa Escanear hojas: lee en lote formularios escaneados y archivos PDF, o escanea las hojas con el móvil y envíalas al ordenador. Aquí mismo ves el tiempo que ahorras.",
+   "baslik": [
+    "DEL PAPEL",
+    "AL RESULTADO",
+    "en segundos"
+   ],
+   "ust": "01 · INICIO",
+   "isaret": [
+    {
+     "etiket": "Escanea con un clic",
+     "kelime": "Escanear hojas"
+    },
+    {
+     "etiket": "Tiempo ahorrado",
+     "kelime": "el tiempo que ahorras"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "sonuclar",
+   "metin": "Resultados al instante. Media, nota máxima y mínima de un vistazo. Y el informe del examen, en PDF con un clic.",
+   "baslik": [
+    "RESULTADOS",
+    "al instante",
+    "LISTOS"
+   ],
+   "ust": "02 · RESULTADOS",
+   "isaret": [
+    {
+     "etiket": "Media de un vistazo",
+     "kelime": "Media"
+    },
+    {
+     "etiket": "Informe PDF",
+     "kelime": "el informe del examen"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "analiz",
+   "metin": "El análisis de preguntas calcula la fiabilidad del examen y la dificultad de cada pregunta. El informe del examen, los boletines y los documentos en lote, listos con un clic.",
+   "baslik": [
+    "CADA PREGUNTA",
+    "a fondo",
+    "ANALIZADA"
+   ],
+   "ust": "03 · ANÁLISIS DE PREGUNTAS",
+   "isaret": [
+    {
+     "etiket": "Fiabilidad",
+     "kelime": "fiabilidad"
+    },
+    {
+     "etiket": "Informes con un clic",
+     "kelime": "informe del examen"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kutuphane",
+   "metin": "Crea tu propio banco de preguntas en la Biblioteca. Preguntas, resúmenes, fichas clave y logotipos en un solo lugar; ordénalos en carpetas y filtra por nivel de dificultad.",
+   "baslik": [
+    "TU BANCO",
+    "siempre",
+    "CONTIGO"
+   ],
+   "ust": "04 · BIBLIOTECA",
+   "isaret": [
+    {
+     "etiket": "Pregunta, resumen, ficha",
+     "kelime": "Preguntas"
+    },
+    {
+     "etiket": "Carpetas",
+     "kelime": "carpetas"
+    },
+    {
+     "etiket": "Filtra por dificultad",
+     "kelime": "dificultad"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kitapcik",
+   "metin": "Prepara tú mismo tus cuadernillos de examen. Modelos de la A a la H, preguntas y opciones mezcladas; en PDF o en Word.",
+   "baslik": [
+    "PREPARA",
+    "tú mismo",
+    "TUS CUADERNILLOS"
+   ],
+   "ust": "05 · CUADERNILLO",
+   "isaret": [
+    {
+     "etiket": "De la A a la H",
+     "kelime": "de la A a la H"
+    },
+    {
+     "etiket": "Mezcla con un clic",
+     "kelime": "mezcladas"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "veli",
+   "metin": "Envía los boletines a las familias de una vez: por WhatsApp, correo, SMS, Telegram o Viber. Con mensaje listo y con un clic, a la siguiente familia.",
+   "baslik": [
+    "ENVÍA",
+    "con un clic",
+    "A LAS FAMILIAS"
+   ],
+   "ust": "06 · ENVÍO A FAMILIAS",
+   "isaret": [
+    {
+     "etiket": "¿A cuántas llegó?",
+     "kelime": "de una vez"
+    },
+    {
+     "etiket": "Vía de envío",
+     "kelime": "WhatsApp"
+    },
+    {
+     "etiket": "Siguiente",
+     "kelime": "la siguiente"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "istatistik",
+   "metin": "En el análisis general, todas las clases de un vistazo. Éxito global, mediana, desviación típica y participación, todo junto.",
+   "baslik": [
+    "TODAS",
+    "LAS CLASES",
+    "de un vistazo"
+   ],
+   "ust": "07 · ANÁLISIS GENERAL",
+   "isaret": [
+    {
+     "etiket": "Éxito global",
+     "kelime": "todas las clases"
+    },
+    {
+     "etiket": "Mediana y desviación",
+     "kelime": "mediana"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "donem",
+   "metin": "El informe de fin de semestre calcula solo la nota ponderada. Y con un clic prepara los boletines de competencias y la tabla de seguimiento.",
+   "baslik": [
+    "NOTA SEMESTRAL",
+    "y",
+    "BOLETÍN DE COMPETENCIAS"
+   ],
+   "ust": "08 · INFORME DE FIN DE SEMESTRE",
+   "isaret": [
+    {
+     "etiket": "1.er sem. · 2.º · año",
+     "kelime": "ponderada"
+    },
+    {
+     "etiket": "Boletín y tabla",
+     "kelime": "boletines de competencias"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kapanis",
+   "metin": "Descarga Netice ya para Windows y Mac. Pruébalo catorce días gratis; sin registro.",
+   "baslik": [
+    "DESCÁRGALO",
+    "ahora"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Windows",
+    "Mac",
+    "14 días gratis"
+   ],
+   "etiket_kelime": [
+    "Windows",
+    "Mac",
+    "catorce días"
+   ]
+  }
+ ]
+}

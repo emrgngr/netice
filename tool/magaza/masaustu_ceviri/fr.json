@@ -1,0 +1,230 @@
+{
+ "_kaynak_ozet": "671fcf43c9",
+ "_not": "Elle yazılmış çeviri; Türkçe masaustu.json değişirse geçersiz olur.",
+ "sahneler": [
+  {
+   "kare": "giris",
+   "metin": "Netice arrive sur votre ordinateur ! Lecture optique, banque de questions et analyse d'examens, tout dans un seul logiciel.",
+   "baslik": [
+    "DÉSORMAIS",
+    "sur ordinateur"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Lecture optique",
+    "Banque de questions",
+    "Analyse d'examens"
+   ],
+   "etiket_kelime": [
+    "Lecture optique",
+    "banque de questions",
+    "analyse d'examens"
+   ]
+  },
+  {
+   "kare": "ana_sayfa",
+   "metin": "Depuis l'accueil, cliquez sur Scanner les copies : lisez en lot formulaires scannés et PDF, ou scannez les copies avec votre téléphone et envoyez-les à l'ordinateur. Et voyez tout de suite le temps gagné.",
+   "baslik": [
+    "DU PAPIER",
+    "AU RÉSULTAT",
+    "en secondes"
+   ],
+   "ust": "01 · ACCUEIL",
+   "isaret": [
+    {
+     "etiket": "Lecture en un clic",
+     "kelime": "Scanner les copies"
+    },
+    {
+     "etiket": "Temps gagné",
+     "kelime": "temps gagné"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "sonuclar",
+   "metin": "Résultats prêts instantanément. Moyenne, note maximale et minimale d'un coup d'œil. Et le rapport d'examen en PDF, en un clic.",
+   "baslik": [
+    "RÉSULTATS",
+    "instantanément",
+    "PRÊTS"
+   ],
+   "ust": "02 · RÉSULTATS",
+   "isaret": [
+    {
+     "etiket": "Moyenne en un coup d'œil",
+     "kelime": "Moyenne"
+    },
+    {
+     "etiket": "Rapport PDF",
+     "kelime": "rapport d'examen"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "analiz",
+   "metin": "L'analyse des questions calcule la fiabilité du test et la difficulté de chaque question. Rapport d'examen, bulletins et documents en lot sont prêts en un clic.",
+   "baslik": [
+    "CHAQUE QUESTION",
+    "en profondeur",
+    "ANALYSÉE"
+   ],
+   "ust": "03 · ANALYSE DES QUESTIONS",
+   "isaret": [
+    {
+     "etiket": "Fiabilité",
+     "kelime": "fiabilité"
+    },
+    {
+     "etiket": "Rapports en un clic",
+     "kelime": "Rapport d'examen"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kutuphane",
+   "metin": "Créez votre banque de questions dans la bibliothèque. Questions, résumés de cours, fiches mémo et logos au même endroit ; rangez-les dans des dossiers et filtrez par difficulté.",
+   "baslik": [
+    "VOTRE BANQUE",
+    "toujours",
+    "À PORTÉE"
+   ],
+   "ust": "04 · BIBLIOTHÈQUE",
+   "isaret": [
+    {
+     "etiket": "Question · résumé · mémo",
+     "kelime": "Questions"
+    },
+    {
+     "etiket": "Dossiers",
+     "kelime": "dossiers"
+    },
+    {
+     "etiket": "Filtrer par difficulté",
+     "kelime": "difficulté"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kitapcik",
+   "metin": "Préparez vous-même vos sujets d'examen. Versions de A à H, questions et réponses mélangées ; en PDF ou en Word.",
+   "baslik": [
+    "CRÉEZ",
+    "vous-même",
+    "VOS SUJETS"
+   ],
+   "ust": "05 · SUJETS",
+   "isaret": [
+    {
+     "etiket": "De A à H",
+     "kelime": "de A à H"
+    },
+    {
+     "etiket": "Mélange en un clic",
+     "kelime": "mélangées"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "veli",
+   "metin": "Envoyez les bulletins aux parents en lot : par WhatsApp, e-mail, SMS, Telegram ou Viber. Message prêt, un clic pour passer au parent suivant.",
+   "baslik": [
+    "ENVOI",
+    "en un clic",
+    "AUX PARENTS"
+   ],
+   "ust": "06 · ENVOI AUX PARENTS",
+   "isaret": [
+    {
+     "etiket": "Combien de parents ?",
+     "kelime": "en lot"
+    },
+    {
+     "etiket": "Mode d'envoi",
+     "kelime": "WhatsApp"
+    },
+    {
+     "etiket": "Suivant",
+     "kelime": "suivant"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "istatistik",
+   "metin": "L'analyse générale montre toutes les classes d'un coup d'œil. Réussite globale, médiane, écart type et participation, tout ensemble.",
+   "baslik": [
+    "TOUTES",
+    "LES CLASSES",
+    "d'un regard"
+   ],
+   "ust": "07 · ANALYSE GÉNÉRALE",
+   "isaret": [
+    {
+     "etiket": "Réussite globale",
+     "kelime": "toutes les classes"
+    },
+    {
+     "etiket": "Médiane · écart type",
+     "kelime": "médiane"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "donem",
+   "metin": "Le rapport de fin de semestre calcule seul la moyenne pondérée. Il prépare aussi bulletins de compétences et tableau de suivi en un clic.",
+   "baslik": [
+    "MOYENNE",
+    "et",
+    "BULLETIN"
+   ],
+   "ust": "08 · RAPPORT DE FIN DE SEMESTRE",
+   "isaret": [
+    {
+     "etiket": "S1 · S2 · année entière",
+     "kelime": "pondérée"
+    },
+    {
+     "etiket": "Bulletin et suivi",
+     "kelime": "bulletins de compétences"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kapanis",
+   "metin": "Téléchargez Netice pour Windows et Mac dès maintenant. Quatorze jours d'essai gratuit, sans inscription.",
+   "baslik": [
+    "TÉLÉCHARGEZ",
+    "maintenant"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Windows",
+    "Mac",
+    "14 jours gratuits"
+   ],
+   "etiket_kelime": [
+    "Windows",
+    "Mac",
+    "Quatorze jours"
+   ]
+  }
+ ]
+}

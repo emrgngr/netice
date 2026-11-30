@@ -1,0 +1,230 @@
+{
+ "_kaynak_ozet": "671fcf43c9",
+ "_not": "Elle yazılmış çeviri; Türkçe masaustu.json değişirse geçersiz olur.",
+ "sahneler": [
+  {
+   "kare": "giris",
+   "metin": "Neticeがパソコンに登場！マークシート読み取り、問題バンク、テスト分析がひとつのソフトで。",
+   "baslik": [
+    "今すぐ",
+    "パソコンで"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "マークシート読み取り",
+    "問題バンク",
+    "テスト分析"
+   ],
+   "etiket_kelime": [
+    "マークシート",
+    "問題バンク",
+    "テスト分析"
+   ]
+  },
+  {
+   "kare": "ana_sayfa",
+   "metin": "ホームの「用紙読み取り」をクリック。スキャンした用紙やPDFをまとめて読み取るか、スマホで読み取ってパソコンへ送信。節約できた時間もここですぐ確認。",
+   "baslik": [
+    "用紙から",
+    "結果へ",
+    "数秒で"
+   ],
+   "ust": "01 · ホーム",
+   "isaret": [
+    {
+     "etiket": "ワンクリックで読み取り",
+     "kelime": "用紙読み取り"
+    },
+    {
+     "etiket": "節約できた時間",
+     "kelime": "節約できた時間"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "sonuclar",
+   "metin": "結果はすぐに完成。平均点・最高点・最低点がひと目でわかる。テストレポートはワンクリックでPDFに。",
+   "baslik": [
+    "結果が",
+    "すぐに",
+    "完成"
+   ],
+   "ust": "02 · 結果",
+   "isaret": [
+    {
+     "etiket": "平均点がひと目で",
+     "kelime": "平均点"
+    },
+    {
+     "etiket": "PDFレポート",
+     "kelime": "テストレポート"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "analiz",
+   "metin": "問題分析がテストの信頼性と各問の難易度を算出。試験レポート、成績表、一括書類もワンクリックで完成。",
+   "baslik": [
+    "全問を",
+    "徹底的に",
+    "分析"
+   ],
+   "ust": "03 · 問題分析",
+   "isaret": [
+    {
+     "etiket": "信頼性",
+     "kelime": "信頼性"
+    },
+    {
+     "etiket": "ワンクリックでレポート",
+     "kelime": "試験レポート"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kutuphane",
+   "metin": "ライブラリで自分だけの問題バンクを。問題、要点まとめ、ワンポイント知識、ロゴをひとまとめに。フォルダで整理し、難易度で絞り込み。",
+   "baslik": [
+    "問題バンクが",
+    "いつでも",
+    "手元に"
+   ],
+   "ust": "04 · ライブラリ",
+   "isaret": [
+    {
+     "etiket": "問題・要点・ワンポイント",
+     "kelime": "問題、要点まとめ"
+    },
+    {
+     "etiket": "フォルダ",
+     "kelime": "フォルダ"
+    },
+    {
+     "etiket": "難易度で絞り込み",
+     "kelime": "難易度"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kitapcik",
+   "metin": "問題冊子は自分で作成。A–Hの冊子タイプ、問題も選択肢もシャッフル。PDFでもWordでも。",
+   "baslik": [
+    "問題冊子を",
+    "自分で",
+    "作成"
+   ],
+   "ust": "05 · 問題冊子",
+   "isaret": [
+    {
+     "etiket": "A–H",
+     "kelime": "A–H"
+    },
+    {
+     "etiket": "ワンクリックでシャッフル",
+     "kelime": "シャッフル"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "veli",
+   "metin": "成績表を保護者へ一括送信。WhatsApp、メール、SMS、Telegram、Viberに対応。定型メッセージで、ワンクリックで次の保護者へ。",
+   "baslik": [
+    "保護者へ",
+    "ワンクリックで",
+    "送信"
+   ],
+   "ust": "06 · 保護者送信",
+   "isaret": [
+    {
+     "etiket": "何人に送信済み？",
+     "kelime": "一括送信"
+    },
+    {
+     "etiket": "送信方法",
+     "kelime": "WhatsApp"
+    },
+    {
+     "etiket": "次へ",
+     "kelime": "次の保護者"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "istatistik",
+   "metin": "全体分析で全クラスをひと目で。全体の達成度、中央値、標準偏差、受験率もまとめて。",
+   "baslik": [
+    "すべての",
+    "クラスを",
+    "ひと目で"
+   ],
+   "ust": "07 · 全体分析",
+   "isaret": [
+    {
+     "etiket": "全体の達成度",
+     "kelime": "全クラス"
+    },
+    {
+     "etiket": "中央値・標準偏差・受験率",
+     "kelime": "中央値"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "donem",
+   "metin": "学期末レポートが加重平均で学期成績を自動算出。到達度表と記録表もワンクリックで作成。",
+   "baslik": [
+    "学期成績",
+    "と",
+    "到達度表"
+   ],
+   "ust": "08 · 学期末レポート",
+   "isaret": [
+    {
+     "etiket": "1学期・2学期・通年",
+     "kelime": "加重平均"
+    },
+    {
+     "etiket": "到達度表と記録表",
+     "kelime": "到達度表"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kapanis",
+   "metin": "NeticeをWindowsとMacで今すぐダウンロード。14日間無料でお試し、登録不要。",
+   "baslik": [
+    "今すぐ",
+    "ダウンロード"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Windows",
+    "Mac",
+    "14日間無料"
+   ],
+   "etiket_kelime": [
+    "Windows",
+    "Mac",
+    "14日間"
+   ]
+  }
+ ]
+}
