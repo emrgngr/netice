@@ -3,6 +3,8 @@ import 'dart:ui' show ImageFilter;
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'batch_forms_screen.dart';
+
 import '../core/analysis.dart';
 import '../core/models.dart';
 import '../core/store.dart';
@@ -491,7 +493,16 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
     sel.prune(store.exams.map((e) => e.id));
     final examsTitle = SectionTitle(
       sel.active ? tr('{0} sınav seçildi', [sel.count]) : tr('Son sınavlar'),
-      trailing: store.exams.isEmpty || sel.active ? null : SelectButton(sel, label: tr('Seç ve sil')),
+      trailing: store.exams.isEmpty || sel.active
+          ? null
+          : Row(mainAxisSize: MainAxisSize.min, children: [
+              IconButton(
+                tooltip: tr('Toplu optik form'),
+                onPressed: () => BatchFormsScreen.open(context),
+                icon: const Icon(Icons.dynamic_feed_rounded),
+              ),
+              SelectButton(sel, label: tr('Seç ve sil')),
+            ]),
     );
     final emptyCard = Card(
       child: EmptyState(
