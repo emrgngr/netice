@@ -61,6 +61,15 @@ SAYFALAR = [
              ('ad', 'Kurum adı', 'Kurumunuzun tam adını yazın. Raporların ve formların üstünde görünür.'),
          ],
          ipucu='Polis akademisi, askerî okul, üniversite ve kurslar için kurum türünü değiştirmeniz yeterlidir; başlık sırası buna göre ayarlanır.'),
+    dict(bolum='2', baslik='Akıllı telefon kullanılmayan kurumlar', ekran='06_kurum',
+         giris='Askerî okullar, polis akademisi, polis meslek yüksekokulları ve jandarma okulları gibi öğrencilerin akıllı telefon kullanmadığı kurumlarda Netice\'nin bütün işleri bilgisayardan yapılır. Öğretmen ya da öğrenci için telefon gerekmez.',
+         adimlar=[
+             ('kurum', 'Kurum türünü seçin', 'Kurum bilgileri\'nde Polis Akademisi ya da askerî okul türünü seçin. Jandarma Okulları gibi hazır başlıklar, rütbeler ve bölük, takım gibi grup adları gelir.'),
+             ('tarayici', 'Tarayıcıyla okutun', 'Optik formları kurumun tarayıcısında çok sayfalı PDF olarak tarayın. Bilgisayardaki Netice her sayfayı ayrı kâğıt olarak okur; tüm sınıfları birlikte de okutabilirsiniz.'),
+             ('cikti', 'Sonuçları kâğıtla verin', 'Toplu belge çıktısı ile bütün öğrencilerin karnelerini, işaretli kâğıtlarını ve değerlendirme kâğıtlarını tek PDF olarak yazdırıp elden dağıtın.'),
+             ('tahta', 'Akıllı tahtada inceleyin', 'Netice\'yi Windows yüklü akıllı tahtada ya da tahtaya bağlı bilgisayarda açın. Analiz sekmesindeki soru soru başarıyı isim göstermeden sınıfla birlikte inceleyin.'),
+         ],
+         ipucu='Netice internet ve hesap istemez; bütün veriler kurumun bilgisayarında kalır. İnternete kapalı ağlarda da çalışır.'),
     dict(bolum='3', baslik='Yeni sınav oluşturun', ekran='07_yeni_sinav',
          giris='Ana sayfadaki artı (+) düğmesiyle bu ekranı açarsınız. Sınavın adını, sınıfını ve soru sayısını belirlersiniz.',
          adimlar=[

@@ -1571,6 +1571,19 @@
    "metin": "Bilgisayarda kitapçık hazırlarken soruları solda seçer, sağda anında önizlersiniz. Tarayıcıdan çıkan PDF'leri de bilgisayarda toplu okutabilirsiniz."
   },
   {
+   "id": "telefonsuz",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Akıllı telefon kullanılmayan kurumlar",
+   "adimlar": [
+    "Formları tarayıcıyla PDF olarak okutun",
+    "Sonuçları toplu çıktıyla elden dağıtın",
+    "Analizi akıllı tahtada isimsiz inceleyin"
+   ],
+   "ekran": "analiz",
+   "metin": "Askerî okullarda, polis akademisinde, polis meslek yüksekokullarında ve jandarma okullarında öğrenciler akıllı telefon kullanmaz. Netice'nin bütün işleri bilgisayardan yapılır. Kurum bilgilerinde kurum türünü seçtiğinizde hazır başlıklar, rütbeler ve bölük, takım gibi grup adları gelir. Optik formları kurumun tarayıcısında çok sayfalı PDF olarak tarayın; bilgisayardaki Netice her sayfayı ayrı kâğıt olarak okur. Sonuçları Toplu belge çıktısı ile tek PDF hâlinde yazdırıp elden dağıtın. Windows yüklü akıllı tahtada ya da tahtaya bağlı bilgisayarda analiz ekranını açın ve soru soru başarıyı isim göstermeden sınıfla birlikte inceleyin. İnternet ve hesap gerekmez; veriler kurumun bilgisayarında kalır."
+  },
+  {
    "id": "yedek",
    "tur": "ekran",
    "bolum": 12,

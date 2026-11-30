@@ -181,6 +181,24 @@
    "metin": "İlkokul öğretmeninden üniversite hocasına, polis akademisinden askerî okullara, kurslardan evde sınava hazırlanan öğrencilere kadar herkes için. On beş dilde, her ülkenin not sistemiyle çalışır; küçük öğrencilere özel renkli şablonlar da vardır."
   },
   {
+   "id": "telefonsuz",
+   "tur": "masaustu",
+   "ust": "Telefonsuz kurumlar",
+   "baslik": "Akıllı telefon olmadan da eksiksiz",
+   "faydalar": [
+    "Tarayıcıdan PDF ile toplu okuma",
+    "Sonuçlar kâğıtla: toplu karne çıktısı",
+    "Analiz akıllı tahtada, isim göstermeden"
+   ],
+   "rozetler": [
+    "Askerî okullar",
+    "Polis Akademisi",
+    "Jandarma Okulları"
+   ],
+   "ekran": "masaustu:analiz",
+   "metin": "Askerî okullarda, polis akademisinde ve jandarma okullarında öğrenciler akıllı telefon kullanmaz. Netice burada da eksiksiz çalışır. Formları kurumun tarayıcısıyla tarayın, bilgisayar hepsini birden okusun. Sonuçları toplu çıktıyla yazdırıp dağıtın, analizi akıllı tahtada sınıfla birlikte inceleyin. İnternet ve hesap gerekmez."
+  },
+  {
    "id": "guven",
    "tur": "guven",
    "ust": "Güven",

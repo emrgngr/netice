@@ -11,6 +11,8 @@ Kapsam (yalnız eksik ya da boş bırakılmış metinler çevrilir, var olanlara
     sahnenin sesi ses_<dil>.json / kilavuz_ses_<dil>.json'da "elevenlabs" yapılır.
   * --akademi: Netice Akademi senaryosu tool/video/akademi_tr.json -> akademi_<dil>.json
     (yalnız yeni ya da Türkçesi değişen sahneler).
+  * Eğitim ve tanıtım videosu (tool/video/egitim_<dil>.json) bu araçla çevrilmez; yeni sahne
+    15 dilin dosyasına elle eklenir.
 
 Düğme ve ekran adları uygulamanın kendi çevirisiyle aynı yazılsın diye her istekte
 l10n/<dil>.json'dan bir sözlük gönderilir. Gerekenler: ANTHROPIC_API_KEY.

@@ -3,6 +3,7 @@
   "start": [
    "02_ana",
    "11_kurum",
+   "k_telefonsuz",
    "03_siniflar"
   ],
   "exam": [
@@ -70,6 +71,7 @@
   ]
  },
  "kareler": {
-  "k_kontrol": "08_sonuclar"
+  "k_kontrol": "08_sonuclar",
+  "k_telefonsuz": "11_kurum"
  }
 }

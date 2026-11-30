@@ -31,6 +31,13 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('"Kurum bilgileri"ni açın; kurum türünü (okul, üniversite, Polis Akademisi, askerî okul, kurs…) seçin, kurum adını, ders, öğretmen ve amir bilgilerini yazın.'),
       tr('"Resmi yazı başlığı" açıksa tüm PDF raporların başında kurumunuzun resmi başlığı ve sonunda imza alanı çıkar. Türkiye dışında "Türkiye resmi yazı biçimi"ni kapatın.'),
     ]),
+    GuideTopic(tr('Akıllı telefon kullanılmayan kurumlar'), [
+      tr('Askerî okullar, polis akademisi, polis meslek yüksekokulları ve jandarma okullarında Netice\'nin bütün işleri bilgisayardan yapılır; öğretmen ya da öğrenci için telefon gerekmez.'),
+      tr('Kurum bilgileri\'nde kurum türünü Polis Akademisi ya da askerî okul seçin. Jandarma Okulları gibi hazır başlıklar, rütbeler ve bölük, takım gibi grup adları gelir.'),
+      tr('Optik formları kurumun tarayıcısında çok sayfalı PDF olarak tarayın; bilgisayardaki Netice her sayfayı ayrı kâğıt olarak okur.'),
+      tr('Sonuçları "Toplu belge çıktısı" ile tek PDF olarak yazdırıp elden dağıtın: karne, işaretli kâğıt, değerlendirme kâğıdı.'),
+      tr('Netice\'yi Windows yüklü akıllı tahtada ya da tahtaya bağlı bilgisayarda açın; Analiz sekmesindeki soru soru başarıyı isim göstermeden sınıfla birlikte inceleyin.'),
+    ], tip: tr('Netice internet ve hesap istemez; veriler kurumun bilgisayarında kalır. İnternete kapalı ağlarda da çalışır.')),
     GuideTopic(tr('Öğrencileri ekleyin'), [
       tr('Alttaki "Sınıflar" sekmesine geçin.'),
       tr('Tek tek eklemek için "+" düğmesini, toplu eklemek için "Excel / PDF aktar"ı kullanın.'),
@@ -358,6 +365,8 @@ List<Faq> get faqs => <Faq>[
       tr('Profil > Kurum bilgileri ekranından kurum adını ve diğer bilgileri girin. "Resmi yazı başlığı" açıksa tüm PDF\'lerde resmi başlık çıkar.')),
   Faq(tr('Raporlar'), tr('Polis Akademisi, askerî okul ya da üniversitede kullanılabilir mi?'),
       tr('Evet. Profil > Kurum bilgileri ekranında kurum türünü seçin (üniversite, Polis Akademisi, askerî okul, kurs…). Başlık, amir ve öğretmen unvanları ile grup adı (sınıf, bölük, takım, grup) buna göre gelir; hepsini değiştirebilirsiniz. Başka ülkelerde "Türkiye resmi yazı biçimi"ni kapatın.')),
+  Faq(tr('Raporlar'), tr('Öğrencilerimiz akıllı telefon kullanmıyor (askerî okul, polis, jandarma). Netice yine işe yarar mı?'),
+      tr('Evet. Netice\'nin bütün işleri Windows ya da Mac bilgisayardan yapılır. Formları kurumun tarayıcısında PDF olarak tarayıp bilgisayarda toplu okutun, sonuçları "Toplu belge çıktısı" ile yazdırıp elden dağıtın, analizi akıllı tahtada isim göstermeden sınıfla inceleyin. İnternet ve hesap gerekmez.')),
   Faq(tr('Raporlar'), tr('Ülkemin not sistemi farklı. Değiştirebilir miyim?'),
       tr('Evet. Ayarlar > "Not sistemi"nden hazır sistemlerden birini seçin ya da düzeylerin adını ve alt sınırlarını kendiniz girin. Karneler ve raporlar bu sisteme göre hazırlanır.')),
   Faq(tr('Raporlar'), tr('Karneyi veliye nasıl gönderirim?'),
