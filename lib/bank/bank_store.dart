@@ -625,6 +625,23 @@ class BankStore extends ChangeNotifier {
     outcomeLists.removeWhere((l) => l.id == id);
     _changed();
   }
+
+  /// Seçilen kazanım listelerini kaldırır; [restoreOutcomeLists] geri koyar.
+  List<(int, OutcomeList)> removeOutcomeLists(Iterable<String> ids) {
+    final set = ids.toSet();
+    final removed = [for (var i = 0; i < outcomeLists.length; i++) if (set.contains(outcomeLists[i].id)) (i, outcomeLists[i])];
+    outcomeLists.removeWhere((l) => set.contains(l.id));
+    _changed();
+    return removed;
+  }
+
+  void restoreOutcomeLists(List<(int, OutcomeList)> removed) {
+    for (final (i, l) in removed) {
+      if (outcomeLists.any((x) => x.id == l.id)) continue;
+      outcomeLists.insert(i.clamp(0, outcomeLists.length), l);
+    }
+    _changed();
+  }
   List<String> get tags => _distinct([...questions.expand((q) => q.tags), ...notes.expand((n) => n.tags)]);
 
   // ———————————————————————————— Sınavlarla bağlantı

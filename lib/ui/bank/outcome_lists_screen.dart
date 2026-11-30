@@ -6,17 +6,39 @@ import '../../bank/bank_store.dart';
 import '../../core/doc_text.dart';
 import '../../core/spreadsheet.dart';
 import '../../l10n/l10n.dart';
+import '../select_delete.dart';
 import '../theme.dart';
 import '../widgets.dart';
 import 'bank_widgets.dart';
 
 /// Hazır kazanım listeleri: resmi müfredatın kazanımlarını bir kez içe
 /// aktarın; soru ve sınav etiketlerinde öneri olarak çıksın.
-class OutcomeListsScreen extends StatelessWidget {
+class OutcomeListsScreen extends StatefulWidget {
   const OutcomeListsScreen({super.key});
 
   static Future<void> open(BuildContext context) =>
       Navigator.of(context).push(MaterialPageRoute(builder: (_) => const OutcomeListsScreen()));
+
+  @override
+  State<OutcomeListsScreen> createState() => _OutcomeListsScreenState();
+}
+
+class _OutcomeListsScreenState extends State<OutcomeListsScreen> with SelectableState<OutcomeListsScreen, String> {
+  Future<void> _delete(Iterable<String> ids) async {
+    final list = [for (final l in bank.outcomeLists) if (ids.contains(l.id)) l];
+    if (list.isEmpty) return;
+    final ok = await confirmDelete(
+      context,
+      title: list.length == 1 ? tr('"{0}" silinsin mi?', [list.first.name]) : tr('{0} kazanım listesi silinsin mi?', [list.length]),
+      preview: list.length == 1 ? const [] : [for (final l in list) l.name],
+      warnings: [tr('Listelerdeki {0} kazanım önerisi', [list.fold<int>(0, (a, l) => a + l.items.length)])],
+      keeps: [tr('Sorularınızdaki kazanım etiketleri silinmez; yalnız öneri listesi kalkar.')],
+    );
+    if (!ok || !mounted) return;
+    final removed = bank.removeOutcomeLists(list.map((l) => l.id));
+    sel.end();
+    showUndo(context, tr('{0} kazanım listesi silindi.', [removed.length]), undo: () => bank.restoreOutcomeLists(removed));
+  }
 
   Future<void> _fromFile(BuildContext context) async {
     try {
@@ -119,13 +141,22 @@ class OutcomeListsScreen extends StatelessWidget {
     final t = Theme.of(context);
     return ListenableBuilder(
       listenable: bank,
-      builder: (context, _) => Scaffold(
+      builder: (context, _) {
+        final order = [for (final l in bank.outcomeLists) l.id];
+        sel.prune(order);
+        return SelectionKeys<String>(
+        sel: sel,
+        all: () => order,
+        onDelete: () => _delete(sel.picked),
+        bar: SelectionBar<String>(
+            sel: sel, all: order, label: (n) => tr('{0} liste seçildi', [n]), onDelete: () => _delete(sel.picked), margin: EdgeInsets.zero),
+        child: Scaffold(
         appBar: AppBar(title: Text(tr('Kazanım listeleri'))),
         body: SafeArea(
           child: Center(
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 820),
-              child: ListView(padding: const EdgeInsets.fromLTRB(16, 16, 16, 32), children: [
+              child: ListView(padding: EdgeInsets.fromLTRB(16, 16, 16, sel.active ? 110 : 32), children: [
                 Card(
                   child: Padding(
                     padding: const EdgeInsets.all(14),
@@ -147,11 +178,28 @@ class OutcomeListsScreen extends StatelessWidget {
                   FilledButton.tonalIcon(onPressed: () => _paste(context), icon: const Icon(Icons.content_paste_rounded), label: Text(tr('Yapıştırarak ekle'))),
                 ]),
                 const SizedBox(height: 16),
+                if (bank.outcomeLists.length > 1 && !sel.active)
+                  Align(alignment: AlignmentDirectional.centerEnd, child: SelectButton(sel, label: tr('Seç ve sil'))),
                 if (bank.outcomeLists.isEmpty)
                   Text(tr('Henüz liste yok.'), style: t.textTheme.bodyMedium)
                 else
                   for (final l in bank.outcomeLists)
-                    Card(
+                    if (sel.active)
+                      Card(
+                        margin: const EdgeInsets.only(bottom: 10),
+                        shape: selectedShape(sel.has(l.id)),
+                        child: ListTile(
+                          leading: SelectCheck(sel.has(l.id)),
+                          title: Text(l.name, style: const TextStyle(fontWeight: FontWeight.w700)),
+                          subtitle: Text([tr('{0} kazanım', [l.items.length]), if (l.subject.isNotEmpty) l.subject, if (l.grade.isNotEmpty) l.grade].join(' · ')),
+                          onTap: () => sel.tap(l.id, order, () {}),
+                          onLongPress: () => sel.longPress(l.id),
+                        ),
+                      )
+                    else
+                    GestureDetector(
+                      onLongPress: () => sel.longPress(l.id),
+                      child: Card(
                       margin: const EdgeInsets.only(bottom: 10),
                       child: ExpansionTile(
                         leading: const Icon(Icons.list_alt_rounded),
@@ -160,20 +208,7 @@ class OutcomeListsScreen extends StatelessWidget {
                         trailing: IconButton(
                           tooltip: tr('Sil'),
                           icon: const Icon(Icons.delete_outline_rounded),
-                          onPressed: () async {
-                            final ok = await showDialog<bool>(
-                              context: context,
-                              builder: (ctx) => AlertDialog(
-                                title: Text(tr('"{0}" silinsin mi?', [l.name])),
-                                content: Text(tr('Sorularınızdaki kazanım etiketleri silinmez; yalnız öneri listesi kalkar.')),
-                                actions: [
-                                  TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('Vazgeç'))),
-                                  FilledButton(onPressed: () => Navigator.pop(ctx, true), child: Text(tr('Sil'))),
-                                ],
-                              ),
-                            );
-                            if (ok == true) bank.deleteOutcomeList(l.id);
-                          },
+                          onPressed: () => _delete([l.id]),
                         ),
                         childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
                         children: [
@@ -192,11 +227,14 @@ class OutcomeListsScreen extends StatelessWidget {
                         ],
                       ),
                     ),
+                    ),
               ]),
             ),
           ),
         ),
       ),
+        );
+      },
     );
   }
 }
