@@ -2,7 +2,7 @@
 
 python3 tool/eksik_ceviriler.py <dil> [--akademi]
 
-Kapsam (yalnız eksik ya da boş bırakılmış metinler çevrilir; var olanlara dokunulmaz):
+Kapsam (yalnız eksik ya da boş bırakılmış metinler çevrilir, var olanlara dokunulmaz):
   * Uygulama metinleri: l10n/_kaynak.json'da olup l10n/<dil>.json'da olmayanlar
     -> l10n/work/ek_<dil>.json (sonra tool/l10n_merge.py ve tool/l10n.py çalıştırılır)
   * Kılavuz PDF'i: tool/kilavuz/icerik.py metinleri -> tool/kilavuz/ceviri/<dil>.json
