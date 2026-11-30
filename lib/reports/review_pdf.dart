@@ -12,6 +12,7 @@ import '../bank/bank_models.dart';
 import '../bank/personal_review.dart';
 import '../core/models.dart';
 import '../l10n/l10n.dart';
+import 'brand_footer.dart';
 import 'pdf_documents.dart' show pdfTheme;
 
 const _ink = PdfColor.fromInt(0xFF0F1B3D);
@@ -162,12 +163,15 @@ Future<Uint8List> buildPersonalReviewPdf(
       textDirection: dir,
       pageFormat: PdfPageFormat.a4,
       margin: margin,
-      footer: (ctx) => pw.Container(
-        alignment: pw.Alignment.centerRight,
-        margin: const pw.EdgeInsets.only(top: 6),
-        child: pw.Text('${r.student.fullName} · ${tr('Netice ile hazırlandı')} · ${ctx.pageNumber}',
-            style: const pw.TextStyle(fontSize: 7, color: _muted)),
-      ),
+      footer: (ctx) => pw.Column(children: [
+        pw.Container(
+          alignment: pw.Alignment.centerRight,
+          margin: const pw.EdgeInsets.only(top: 6),
+          child: pw.Text('${r.student.fullName} · ${tr('Netice ile hazırlandı')} · ${ctx.pageNumber}',
+              style: const pw.TextStyle(fontSize: 7, color: _muted)),
+        ),
+        brandStrip(ctx: ctx),
+      ]),
       build: (ctx) => [
         header(r),
         tips(r),

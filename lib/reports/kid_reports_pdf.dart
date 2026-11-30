@@ -270,7 +270,7 @@ class _KidKit {
           alignment: pw.Alignment.centerRight,
           child: pw.Text('${ctx.pageNumber} / ${ctx.pagesCount}', style: const pw.TextStyle(fontSize: 7.5, color: kidMuted)),
         ),
-      pw.Theme(data: baseTheme, child: brandStrip()),
+      pw.Theme(data: baseTheme, child: brandStrip(ctx: ctx)),
     ],
   );
 

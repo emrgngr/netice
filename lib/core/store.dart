@@ -15,6 +15,7 @@ import '../omr/sheet_reader.dart';
 import '../omr/template.dart';
 import 'campaigns.dart';
 import 'device_limit.dart';
+import 'doc_badges.dart';
 import 'grade_scale.dart';
 import 'json_io.dart';
 import 'license.dart';
@@ -97,6 +98,25 @@ class AppStore extends ChangeNotifier {
 
   /// Kâğıt okununca (ya da okunamayınca) telefon titresin mi.
   bool scanVibrate = true;
+
+  /// Belgelerin altındaki mağaza rozetleri ve karekod (Ayarlar > Belgeler).
+  /// Ücretsiz sürümde rozetler kapatılamaz; Pro'da kapatılabilir.
+  DocBadgePrefs docBadges = const DocBadgePrefs();
+
+  /// Raporların kullandığı etkin ayar (Pro değilse rozetler hep açık).
+  DocBadgePrefs get docBadgesEffective => adFree ? docBadges : docBadges.forFree();
+
+  /// Pro durumu değişince belgeler hemen doğru ayarı kullansın.
+  @override
+  void notifyListeners() {
+    DocBadgePrefs.current = docBadgesEffective;
+    super.notifyListeners();
+  }
+
+  void setDocBadges(DocBadgePrefs v) {
+    docBadges = v;
+    _changed();
+  }
 
   /// Birden çok sınıfa verilen (ortak) sınavda "Okut" tuşu: 'ask' (her
   /// seferinde sor), 'all' (tüm sınıflar toplu) ya da 'single' (yalnız açık sınıf).
@@ -442,6 +462,7 @@ class AppStore extends ChangeNotifier {
         'studentGrid': studentGrid,
         'errorMelody': errorMelody,
         'scanVibrate': scanVibrate,
+        'docBadges': docBadges.toJson(),
         'bulkScanMode': bulkScanMode,
         if (bulkTrustCode) 'bulkTrustCode': true,
         'themeMode': themeMode,
@@ -535,6 +556,7 @@ class AppStore extends ChangeNotifier {
     studentGrid = j['studentGrid'] as bool? ?? studentGrid;
     errorMelody = j['errorMelody'] as String? ?? errorMelody;
     scanVibrate = j['scanVibrate'] as bool? ?? scanVibrate;
+    if (j['docBadges'] is Map) docBadges = DocBadgePrefs.fromJson(Map<String, dynamic>.from(j['docBadges'] as Map));
     final bm = j['bulkScanMode'];
     if (bm == 'ask' || bm == 'all' || bm == 'single') bulkScanMode = bm as String;
     bulkTrustCode = j['bulkTrustCode'] == true;

@@ -20,6 +20,9 @@ const appStoreLive = true;
 /// Mac App Store sürümü yayına girince true yapılır; o zamana kadar
 /// Mac rozeti "Yakında" görünür.
 const macAppStoreLive = false;
+/// Google Play bağlantısı uygulamada ve belgelerde etkin (kapalı testteyken
+/// test kullanıcıları açabilir; herkese açılınca da aynı adres).
+const playStoreLive = true;
 String get appStoreLink => appStoreUrl.isNotEmpty ? appStoreUrl : 'https://apps.apple.com/app/id6838423827';
 /// App Store'da doğrudan "Değerlendir" (yorum yaz) sayfası.
 String get appStoreReviewUrl => '$appStoreLink?action=write-review';

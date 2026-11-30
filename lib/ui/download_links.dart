@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../core/doc_badges.dart';
 import '../core/legal.dart';
 import '../l10n/l10n.dart';
 import 'ad_slot.dart' show AdQr;
@@ -14,20 +15,9 @@ import 'service_cards.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
-class _Store {
-  final String badge; // assets/badges/<badge>_<dil>.png
-  final String name;
-  final String url;
-  final bool live;
-  const _Store(this.badge, this.name, this.url, this.live);
-}
+typedef _Store = StoreLink;
 
-List<_Store> get _stores => [
-      _Store('google_play', 'Google Play', playStoreUrl, true),
-      _Store('app_store', 'App Store', appStoreLive ? appStoreLink : downloadPageUrl, appStoreLive),
-      _Store('mac_app_store', 'Mac App Store', macAppStoreLive ? appStoreLink : downloadPageUrl, macAppStoreLive),
-      _Store('microsoft', 'Microsoft Store', msStoreUrl.isNotEmpty ? msStoreUrl : downloadPageUrl, msStoreUrl.isNotEmpty),
-    ];
+List<StoreLink> get _stores => storeLinks;
 
 Future<void> _open(BuildContext context, String url) async {
   var ok = false;
@@ -78,13 +68,13 @@ class DownloadLinksPanel extends StatelessWidget {
   Widget build(BuildContext context) {
     final dark = Theme.of(context).brightness == Brightness.dark;
     final muted = Theme.of(context).colorScheme.onSurfaceVariant;
-    Widget badge(_Store s, double h) => Semantics(
+    Widget badge(StoreLink s, double h) => Semantics(
           button: true,
           label: s.live ? s.name : '${s.name} · ${tr('Yakında')}',
           child: InkWell(
             borderRadius: BorderRadius.circular(10),
             onTap: () => _open(context, s.url),
-            child: Opacity(opacity: s.live ? 1 : 0.5, child: StoreBadge(kind: s.badge, name: s.name, height: h)),
+            child: Opacity(opacity: s.live ? 1 : 0.5, child: StoreBadge(kind: s.id, name: s.name, height: h)),
           ),
         );
     final soon = _stores.where((s) => !s.live).map((s) => s.name).toList();
