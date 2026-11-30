@@ -132,7 +132,7 @@ class WhyNeticeScreen extends StatelessWidget {
               children: [
                 const _WhyHero(),
                 SectionTitle(tr('Öne çıkan 8 neden')),
-                _ReasonGrid(columns: w >= 1100 ? 4 : (w >= 640 ? 2 : 1)),
+                _ReasonGrid(columns: w >= 1100 ? 4 : (w >= 640 ? 3 : 2)),
                 SectionTitle(tr('Benzer uygulamalarla karşılaştırma')),
                 const _CompareTable(),
                 const SizedBox(height: 12),
@@ -248,22 +248,16 @@ class _ReasonGrid extends StatelessWidget {
     final reasons = whyReasons();
     Widget card((IconData, Color, Color, String, String) r) => Card(
       child: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Row(
+        padding: const EdgeInsets.fromLTRB(14, 16, 14, 16),
+        // Yuvarlak neden kartı: simge üstte, başlık ve açıklama altında.
+        child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            GlossyIcon(r.$1, r.$2, r.$3, size: 46),
-            const SizedBox(width: 14),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(r.$4, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5)),
-                  const SizedBox(height: 4),
-                  Text(r.$5, style: TextStyle(color: muted, fontSize: 13.5, height: 1.4)),
-                ],
-              ),
-            ),
+            GlossyIcon(r.$1, r.$2, r.$3, size: 44),
+            const SizedBox(height: 12),
+            Text(r.$4, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15, height: 1.25)),
+            const SizedBox(height: 4),
+            Text(r.$5, style: TextStyle(color: muted, fontSize: 12.5, height: 1.4)),
           ],
         ),
       ),

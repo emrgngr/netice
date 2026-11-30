@@ -131,27 +131,43 @@ class AdminPanelScreen extends StatelessWidget {
                 ),
               ),
           SectionTitle(tr('Şubeler')),
-          Card(
-            clipBehavior: Clip.antiAlias,
-            child: Column(children: [
+          // Şubeler yan yana yuvarlak kartlar (telefonda iki sütun).
+          if (s.byClass.isEmpty)
+            Card(child: ListTile(title: Text(tr('Henüz şube yok.'))))
+          else
+            AutoGrid(minItemWidth: 160, gap: 10, children: [
               for (final c in s.byClass)
-                ListTile(
-                  title: Text(c.className, style: const TextStyle(fontWeight: FontWeight.w700)),
-                  subtitle: Text(tr('{0} öğrenci · {1} sınav{2}',
-                      [c.students, c.exams, c.warnings > 0 ? tr(' · {0} destek gereken', [c.warnings]) : ''])),
-                  trailing: c.lastPct == null
-                      ? null
-                      : Row(mainAxisSize: MainAxisSize.min, children: [
-                          if (c.trend != null && c.trend!.abs() >= 1)
-                            Icon(c.trend! > 0 ? Icons.trending_up_rounded : Icons.trending_down_rounded,
-                                color: c.trend! > 0 ? NColors.emerald : NColors.coral, size: 20),
-                          const SizedBox(width: 6),
-                          Text(pct(c.lastPct!), style: const TextStyle(fontWeight: FontWeight.w800)),
-                        ]),
+                Card(
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 14, 14, 14),
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Row(children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                          decoration: BoxDecoration(
+                            gradient: NDesign.heroGradient(Theme.of(context).brightness == Brightness.dark),
+                            borderRadius: BorderRadius.circular(12),
+                          ),
+                          child: Text(c.className,
+                              style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 15)),
+                        ),
+                        const Spacer(),
+                        if (c.trend != null && c.trend!.abs() >= 1)
+                          Icon(c.trend! > 0 ? Icons.trending_up_rounded : Icons.trending_down_rounded,
+                              color: c.trend! > 0 ? NColors.emerald : NColors.coral, size: 20),
+                      ]),
+                      const SizedBox(height: 12),
+                      Text(c.lastPct == null ? '–' : pct(c.lastPct!),
+                          style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 26, letterSpacing: -0.4)),
+                      const SizedBox(height: 2),
+                      Text(
+                          tr('{0} öğrenci · {1} sınav{2}',
+                              [c.students, c.exams, c.warnings > 0 ? tr(' · {0} destek gereken', [c.warnings]) : '']),
+                          style: Theme.of(context).textTheme.bodySmall),
+                    ]),
+                  ),
                 ),
-              if (s.byClass.isEmpty) ListTile(title: Text(tr('Henüz şube yok.'))),
             ]),
-          ),
           if (s.warnings.isNotEmpty) ...[
             SectionTitle(tr('Destek gereken öğrenciler')),
             Card(

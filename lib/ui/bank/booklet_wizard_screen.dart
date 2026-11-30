@@ -19,6 +19,7 @@ import '../../reports/booklet_docx.dart';
 import '../common_exam_ui.dart' show saveOrShareBytes;
 import '../exam_screen.dart';
 import '../pro_screen.dart';
+import '../service_cards.dart' show ActionTiles, TileAction;
 import '../theme.dart';
 import '../widgets.dart';
 import '../font_settings.dart';
@@ -512,32 +513,23 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
               Pill(tr('{0} sorunun cevabı eksik', [incomplete]), color: NColors.coral, icon: Icons.error_outline_rounded),
             ],
             const SizedBox(height: 14),
-            Wrap(spacing: 10, runSpacing: 10, children: [
-              FilledButton.icon(onPressed: _pick, icon: const Icon(Icons.checklist_rounded), label: Text(tr('Bankadan seç'))),
-              FilledButton.tonalIcon(onPressed: _auto, icon: const Icon(Icons.auto_awesome_rounded), label: Text(tr('Otomatik seç'))),
-              FilledButton.tonalIcon(onPressed: _fromNotes, icon: const Icon(Icons.menu_book_rounded), label: Text(tr('Ders notlarından'))),
+            ActionTiles(items: [
+              TileAction(Icons.checklist_rounded, tr('Bankadan seç'), _pick, primary: true),
+              TileAction(Icons.auto_awesome_rounded, tr('Otomatik seç'), _auto),
+              TileAction(Icons.menu_book_rounded, tr('Ders notlarından'), _fromNotes),
               if (qs.isNotEmpty) ...[
-                OutlinedButton.icon(
-                  onPressed: () => showBlueprintSheet(context, qs),
-                  icon: const Icon(Icons.table_chart_outlined),
-                  label: Text(tr('Belirtke tablosu')),
+                TileAction(Icons.table_chart_outlined, tr('Belirtke tablosu'), () => showBlueprintSheet(context, qs)),
+                TileAction(
+                  _warnings() > 0 ? Icons.warning_amber_rounded : Icons.fact_check_outlined,
+                  _warnings() > 0 ? tr('Soru kontrolü ({0})', [_warnings()]) : tr('Soru kontrolü'),
+                  () => showQualitySheet(context, _issues()),
+                  color: _warnings() > 0 ? NColors.coral : null,
                 ),
-                OutlinedButton.icon(
-                  onPressed: () => showQualitySheet(context, _issues()),
-                  icon: Icon(_warnings() > 0 ? Icons.warning_amber_rounded : Icons.fact_check_outlined,
-                      color: _warnings() > 0 ? NColors.coral : null),
-                  label: Text(_warnings() > 0 ? tr('Soru kontrolü ({0})', [_warnings()]) : tr('Soru kontrolü')),
-                ),
+                TileAction(Icons.sort_rounded, tr('Konuya göre diz'), () => setState(() {
+                  _ids = [for (final q in BankStore.sortQuestions(qs, QuestionOrder.byTopic)) q.id];
+                  _saved = false;
+                })),
               ],
-              if (qs.isNotEmpty)
-                TextButton.icon(
-                  onPressed: () => setState(() {
-                    _ids = [for (final q in BankStore.sortQuestions(qs, QuestionOrder.byTopic)) q.id];
-                    _saved = false;
-                  }),
-                  icon: const Icon(Icons.sort_rounded),
-                  label: Text(tr('Konuya göre diz')),
-                ),
             ]),
           ]),
         ),

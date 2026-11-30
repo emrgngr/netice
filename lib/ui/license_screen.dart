@@ -134,19 +134,13 @@ class _LicenseScreenState extends State<LicenseScreen> {
                 : Text(tr('Etkinleştir')),
           ),
           SectionTitle(tr('Kurum lisansında neler var?')),
-          for (final (icon, title, detail) in [
+          FeatureGrid(items: [
             (Icons.workspace_premium_outlined, tr('Tüm öğretmenlere Pro'), tr('Karne, dönem raporu, resmi başlık, veliye gönderme, grafikler')),
             (Icons.hub_outlined, tr('Ortak sınav'), tr('Zümre aynı sınavı tüm şubelerde okur; sonuçlar tek raporda birleşir')),
             (Icons.dashboard_customize_outlined, tr('Yönetici paneli'), tr('Müdür veya bölüm başkanı tüm şubeleri tek ekranda görür')),
             (Icons.account_balance_outlined, tr('Kurum adı sabit'), tr('Tüm raporlarda aynı resmi kurum adı')),
             (Icons.receipt_long_outlined, tr('Faturayla ödeme'), tr('Kurum adına yıllık fatura; kart gerekmez')),
-          ])
-            ListTile(
-              contentPadding: EdgeInsets.zero,
-              leading: IconBadge(icon),
-              title: Text(title, style: const TextStyle(fontWeight: FontWeight.w700)),
-              subtitle: Text(detail),
-            ),
+          ]),
           const SizedBox(height: 8),
           if (contactEmail.isNotEmpty)
             OutlinedButton.icon(

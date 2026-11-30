@@ -210,7 +210,7 @@ class _ProScreenState extends State<ProScreen> {
             ),
             const SizedBox(height: 22),
             ServiceGrid(
-              columns: w >= 1000 ? 3 : (w >= 640 ? 2 : 1),
+              columns: w >= 1000 ? 4 : (w >= 640 ? 3 : 2),
               gap: 10,
               children: [for (final x in ProFeature.values) _FeatureRow(x, highlight: x == f)],
             ),
@@ -289,30 +289,24 @@ class _ProScreenState extends State<ProScreen> {
                     label: Text(tr('İndirimi App Store\'da kullan (kod: {0})', [Referral.appStoreOfferCode])),
                   ),
                 ),
-              if (wide)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 12),
-                  child: ServiceGrid(
-                    columns: _plans.length.clamp(1, 3),
-                    children: [
-                      for (final p in _plans)
-                        _PlanCard(
-                          plan: p,
-                          selected: p.id == _selected,
-                          best: p.id == (_campaign?.highlightTermPass == true ? proTermPassId : proYearlyId),
-                          onTap: () => setState(() => _selected = p.id),
-                        ),
-                    ],
-                  ),
-                )
-              else
-                for (final p in _plans)
-                  _PlanTile(
-                    plan: p,
-                    selected: p.id == _selected,
-                    best: p.id == (_campaign?.highlightTermPass == true ? proTermPassId : proYearlyId),
-                    onTap: () => setState(() => _selected = p.id),
-                  ),
+              // Planlar telefonda da yan yana yuvarlak kartlar (ince uzun satır yok).
+              Padding(
+                padding: const EdgeInsets.only(bottom: 12),
+                child: ServiceGrid(
+                  columns: wide ? _plans.length.clamp(1, 3) : 2,
+                  gap: wide ? 14 : 10,
+                  children: [
+                    for (final p in _plans)
+                      _PlanCard(
+                        plan: p,
+                        selected: p.id == _selected,
+                        best: p.id == (_campaign?.highlightTermPass == true ? proTermPassId : proYearlyId),
+                        compact: !wide,
+                        onTap: () => setState(() => _selected = p.id),
+                      ),
+                  ],
+                ),
+              ),
               const _PriceLock(),
               const _OneLicenseLine(),
               const SizedBox(height: 14),
@@ -343,7 +337,7 @@ class _ProScreenState extends State<ProScreen> {
             const SizedBox(height: 14),
             Builder(builder: (context) {
               final extras = <Widget>[
-                if (!ProService.salesDisabled) _AiPackCard(plan: _pack, busy: _packBusy, onBuy: _buyPack, vertical: wide),
+                if (!ProService.salesDisabled) _AiPackCard(plan: _pack, busy: _packBusy, onBuy: _buyPack, vertical: true),
                 if (store.thanksCode == null && !ProService.salesDisabled)
                   _InviteCta(
                     title: tr('Arkadaşını davet et'),
@@ -351,12 +345,12 @@ class _ProScreenState extends State<ProScreen> {
                         ? tr('Davet kodunuz varsa %15 indirim. Siz davet ederseniz her arkadaşınız için 1 ay ek Pro.')
                         : tr('Her arkadaşınız için 1 ay ek Pro kazanın.'),
                     onTap: _openInvite,
-                    vertical: wide,
+                    vertical: true,
                   ),
                 if (!ProService.salesDisabled)
-                  _SchoolPackCta(onTap: () => SchoolOfferScreen.open(context), vertical: wide),
+                  _SchoolPackCta(onTap: () => SchoolOfferScreen.open(context), vertical: true),
                 _InstitutionCta(
-                  vertical: wide,
+                  vertical: true,
                   onTap: () async {
                     await Navigator.of(context).push(MaterialPageRoute(builder: (_) => const LicenseScreen()));
                     if (context.mounted && StoreScope.of(context).isPro && widget.feature != null) {
@@ -367,7 +361,7 @@ class _ProScreenState extends State<ProScreen> {
                 ),
               ];
               return ServiceGrid(
-                columns: wide ? (extras.length == 3 || w >= 1060 && extras.length == 4 ? extras.length : 2) : 1,
+                columns: wide ? (extras.length == 3 || w >= 1060 && extras.length == 4 ? extras.length : 2) : 2,
                 gap: wide ? 14 : 10,
                 children: extras,
               );
@@ -474,13 +468,14 @@ class _FeatureRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+        padding: const EdgeInsets.fromLTRB(14, 14, 12, 14),
         decoration: BoxDecoration(
           color: Colors.white.withValues(alpha: highlight ? 0.12 : 0.05),
-          borderRadius: BorderRadius.circular(20),
+          borderRadius: BorderRadius.circular(22),
           border: Border.all(color: highlight ? const Color(0xFFE9C46A) : Colors.white.withValues(alpha: 0.08)),
         ),
-        child: Row(children: [
+        // Yuvarlak özellik kartı: simge üstte, başlık ve açıklama altında.
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Container(
             width: 40,
             height: 40,
@@ -490,13 +485,10 @@ class _FeatureRow extends StatelessWidget {
             ),
             child: Icon(_icons[f], color: const Color(0xFF7BE0B4), size: 21),
           ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
-              Text(f.title, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 14.5)),
-              Text(f.detail, style: TextStyle(color: Colors.white.withValues(alpha: 0.6), fontSize: 12.5)),
-            ]),
-          ),
+          const SizedBox(height: 10),
+          Text(f.title, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 14, height: 1.25)),
+          const SizedBox(height: 3),
+          Text(f.detail, style: TextStyle(color: Colors.white.withValues(alpha: 0.66), fontSize: 12, height: 1.35)),
         ]),
       );
 }
@@ -527,70 +519,15 @@ class _SoonCard extends StatelessWidget {
       );
 }
 
-class _PlanTile extends StatelessWidget {
-  final ProPlan plan;
-  final bool selected;
-  final bool best;
-  final VoidCallback onTap;
-  const _PlanTile({required this.plan, required this.selected, required this.best, required this.onTap});
-
-  @override
-  Widget build(BuildContext context) => Padding(
-        padding: const EdgeInsets.only(bottom: 10),
-        child: InkWell(
-          borderRadius: BorderRadius.circular(18),
-          onTap: onTap,
-          child: AnimatedContainer(
-            duration: const Duration(milliseconds: 200),
-            padding: const EdgeInsets.all(16),
-            decoration: BoxDecoration(
-              color: selected ? NColors.emerald.withValues(alpha: 0.16) : Colors.white.withValues(alpha: 0.04),
-              borderRadius: BorderRadius.circular(18),
-              border: Border.all(color: selected ? NColors.emerald : Colors.white.withValues(alpha: 0.12), width: selected ? 2 : 1),
-            ),
-            child: Row(children: [
-              Icon(selected ? Icons.radio_button_checked_rounded : Icons.radio_button_off_rounded,
-                  color: selected ? NColors.emerald : Colors.white54),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Wrap(spacing: 8, runSpacing: 4, crossAxisAlignment: WrapCrossAlignment.center, children: [
-                    Text(plan.title, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 16)),
-                    if (best) ...[
-                      Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
-                        decoration: BoxDecoration(color: const Color(0xFFE9C46A), borderRadius: BorderRadius.circular(6)),
-                        child: Text(tr('Önerilen'),
-                            style: const TextStyle(color: NColors.ink, fontSize: 10.5, fontWeight: FontWeight.w900)),
-                      ),
-                    ],
-                  ]),
-                  Text(plan.note, style: TextStyle(color: Colors.white.withValues(alpha: 0.6), fontSize: 12.5)),
-                ]),
-              ),
-              Column(crossAxisAlignment: CrossAxisAlignment.end, children: [
-                if (plan.oldPrice != null)
-                  Text(plan.oldPrice!,
-                      style: TextStyle(
-                          color: Colors.white.withValues(alpha: 0.5),
-                          fontSize: 12.5,
-                          decoration: TextDecoration.lineThrough,
-                          decorationColor: Colors.white54)),
-                Text(plan.price, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 15)),
-              ]),
-            ]),
-          ),
-        ),
-      );
-}
-
 /// Geniş ekranda plan kartı: seçim düğmesi ve rozet üstte, büyük fiyat altta.
 class _PlanCard extends StatelessWidget {
   final ProPlan plan;
   final bool selected;
   final bool best;
   final VoidCallback onTap;
-  const _PlanCard({required this.plan, required this.selected, required this.best, required this.onTap});
+  /// Telefonda iki sütun: daha sıkı iç boşluk ve küçük fiyat yazısı.
+  final bool compact;
+  const _PlanCard({required this.plan, required this.selected, required this.best, required this.onTap, this.compact = false});
 
   @override
   Widget build(BuildContext context) => InkWell(
@@ -628,7 +565,7 @@ class _PlanCard extends StatelessWidget {
               ),
             ),
             Padding(
-              padding: const EdgeInsets.fromLTRB(20, 18, 20, 20),
+              padding: compact ? const EdgeInsets.fromLTRB(14, 14, 14, 16) : const EdgeInsets.fromLTRB(20, 18, 20, 20),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Row(children: [
                   Icon(selected ? Icons.check_circle_rounded : Icons.radio_button_off_rounded,
@@ -642,8 +579,8 @@ class _PlanCard extends StatelessWidget {
                           style: const TextStyle(color: NColors.ink, fontSize: 11, fontWeight: FontWeight.w900)),
                     ),
                 ]),
-                const SizedBox(height: 16),
-                Text(plan.title, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 18, height: 1.2)),
+                SizedBox(height: compact ? 10 : 16),
+                Text(plan.title, style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: compact ? 15.5 : 18, height: 1.2)),
                 const SizedBox(height: 4),
                 Text(plan.note, style: TextStyle(color: Colors.white.withValues(alpha: 0.62), fontSize: 13, height: 1.35)),
                 const SizedBox(height: 18),
@@ -655,8 +592,12 @@ class _PlanCard extends StatelessWidget {
                           fontSize: 13,
                           decoration: TextDecoration.lineThrough,
                           decorationColor: Colors.white54)),
-                Text(plan.price,
-                    style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 26, letterSpacing: -0.4)),
+                FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: AlignmentDirectional.centerStart,
+                  child: Text(plan.price,
+                      style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: compact ? 22 : 26, letterSpacing: -0.4)),
+                ),
               ]),
             ),
           ]),

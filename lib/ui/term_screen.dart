@@ -17,7 +17,7 @@ import 'mastery_screen.dart';
 import 'pro_screen.dart';
 import '../core/pro.dart';
 import 'theme.dart';
-import 'service_cards.dart' show LayoutToggle, TileGrid;
+import 'service_cards.dart' show LayoutToggle, TileGrid, ActionTiles, TileAction;
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 import '../core/ads.dart';
@@ -267,37 +267,13 @@ class _TermScreenState extends State<TermScreen> {
                   ),
                 ),
                 const SizedBox(height: 12),
-                Wrap(
-                  spacing: 10,
-                  runSpacing: 10,
-                  children: [
-                    FilledButton.icon(
-                      onPressed: gradesPdf,
-                      icon: const Icon(Icons.grading_rounded),
-                      label: Text(tr('Not çizelgesi (PDF)')),
-                    ),
-                    FilledButton.tonalIcon(
-                      onPressed: () => cardsPdf(),
-                      icon: const Icon(Icons.badge_outlined),
-                      label: Text(tr('Kazanım karneleri')),
-                    ),
-                    FilledButton.tonalIcon(
-                      onPressed: trackingPdf,
-                      icon: const Icon(Icons.grid_on_rounded),
-                      label: Text(tr('Kazanım takip çizelgesi')),
-                    ),
-                    FilledButton.tonalIcon(
-                      onPressed: () => MasteryScreen.open(context, _class!),
-                      icon: const Icon(Icons.military_tech_outlined),
-                      label: Text(tr('Ustalık takibi')),
-                    ),
-                    OutlinedButton.icon(
-                      onPressed: excel,
-                      icon: const Icon(Icons.table_view_outlined),
-                      label: Text(tr('Excel\'e aktar')),
-                    ),
-                  ],
-                ),
+                ActionTiles(items: [
+                  TileAction(Icons.grading_rounded, tr('Not çizelgesi (PDF)'), gradesPdf, primary: true),
+                  TileAction(Icons.badge_outlined, tr('Kazanım karneleri'), () => cardsPdf()),
+                  TileAction(Icons.grid_on_rounded, tr('Kazanım takip çizelgesi'), trackingPdf),
+                  TileAction(Icons.military_tech_outlined, tr('Ustalık takibi'), () => MasteryScreen.open(context, _class!)),
+                  TileAction(Icons.table_view_outlined, tr('Excel\'e aktar'), excel),
+                ]),
                 SectionTitle(tr('Dönem notları'), trailing: const LayoutToggle()),
                 TileGrid(
                   minItemWidth: 300,

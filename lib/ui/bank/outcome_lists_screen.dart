@@ -7,6 +7,7 @@ import '../../core/doc_text.dart';
 import '../../core/spreadsheet.dart';
 import '../../l10n/l10n.dart';
 import '../select_delete.dart';
+import '../service_cards.dart' show ActionTiles, TileAction;
 import '../theme.dart';
 import '../widgets.dart';
 import 'bank_widgets.dart';
@@ -173,9 +174,9 @@ class _OutcomeListsScreenState extends State<OutcomeListsScreen> with Selectable
                   ),
                 ),
                 const SizedBox(height: 12),
-                Wrap(spacing: 10, runSpacing: 10, children: [
-                  FilledButton.icon(onPressed: () => _fromFile(context), icon: const Icon(Icons.upload_file_rounded), label: Text(tr('Dosyadan ekle'))),
-                  FilledButton.tonalIcon(onPressed: () => _paste(context), icon: const Icon(Icons.content_paste_rounded), label: Text(tr('Yapıştırarak ekle'))),
+                ActionTiles(maxColumns: 2, minItemWidth: 200, items: [
+                  TileAction(Icons.upload_file_rounded, tr('Dosyadan ekle'), () => _fromFile(context), primary: true),
+                  TileAction(Icons.content_paste_rounded, tr('Yapıştırarak ekle'), () => _paste(context)),
                 ]),
                 const SizedBox(height: 16),
                 if (bank.outcomeLists.length > 1 && !sel.active)
