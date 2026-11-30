@@ -1105,6 +1105,34 @@
    "metin": "Karneyi veliye gönder dediğinizde önce gönderim yolunu seçersiniz: WhatsApp, e-posta, SMS, Telegram, Viber, LINE ya da paylaşım menüsü. Karne PDF olarak hazır bir mesajla gider. Velilere toplu gönder ile bütün sınıfın karnelerini sırayla, her veliye kendi çocuğununkini gönderirsiniz; Sıradaki düğmesi bir sonraki veliyi açar. Mesajı kendi şablonunuza çevirebilir, veli telefonlarını ve e-postalarını Excel listesinden alabilirsiniz."
   },
   {
+   "id": "sonuclarim",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Sonuç karekodla öğrencinin telefonunda",
+   "adimlar": [
+    "Sonuç neyle açılsın: şifre, numara, veli telefonu",
+    "Süre ve görünecek bilgiler",
+    "Karekod kartlarını yazdırın"
+   ],
+   "ekran": "k_sonuclarim",
+   "hedef": 0,
+   "metin": "Öğrencilerin sonucunu kendi telefonunda görmesini isterseniz sınav menüsünden Sonuçlarım karekodu'nu açın. Önce sonucun neyle açılacağını seçin: her öğrenciye ayrı kişisel şifre, okul numarası, veli telefonunun ya da kimlik numarasının son dört hanesi ya da sınıfa ortak bir şifre. Sonra ne kadar süre açık kalacağını ve puan, net, sıra, kazanım gibi hangi bilgilerin görüneceğini belirleyin. Kartları yazdırıp dağıtın. Öğrenci ya da veli karekodu okuttuğunda sonuç neticeoptik.com/sonuc sayfasında ya da Netice uygulamasındaki Sonuçlarım bölümünde açılır. Sonuç hiçbir sunucuya gönderilmez; karekodun içinde şifreli durur."
+  },
+  {
+   "id": "telefonsuz_sonuc",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Telefonsuz sonuç dağıtımı",
+   "adimlar": [
+    "Kod kartları ve kapalı sonuç fişi",
+    "Adsız kodlu ilan listesi",
+    "Sonuç köşesi ve akıllı tahta"
+   ],
+   "ekran": "k_telefonsuz_sonuc",
+   "hedef": 0,
+   "metin": "Askerî okullarda, polis ve jandarma okullarında öğrenciler akıllı telefon kullanmaz. Bunun için sınav menüsünde Telefonsuz sonuç dağıtımı vardır. Her öğrenciye bu sınava özel bir sonuç kodu verilir. Kod kartlarını kesip elden verebilir, adı dışta sonucu içeride kalan kapalı fişleri dağıtabilir ya da ad yazmayan kodlu ilan listesini panoya asabilirsiniz. Sonuç köşesinde kurum bilgisayarı tam ekran açılır; öğrenci kodunu yazar, yalnız kendi sonucunu görür ve ekran kendiliğinden kapanır. Akıllı tahtada sonuçlar bulanık görünür, öğrenci basılı tutunca okunur. İnternet ve sunucu gerekmez."
+  },
+  {
    "id": "degerlendirme",
    "tur": "belge",
    "bolum": 8,

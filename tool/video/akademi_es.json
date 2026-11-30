@@ -1105,6 +1105,34 @@
    "metin": "Cuando toca Enviar boletín a la familia, primero elige cómo enviarlo: WhatsApp, correo electrónico, SMS, Telegram, Viber, LINE o el menú para compartir. El boletín sale en PDF con un mensaje ya listo. Con Enviar a todas las familias manda los boletines de todo el grupo, uno por uno, y cada familia recibe el de su hijo. El botón Siguiente abre a la próxima familia. Puede cambiar el mensaje por su propia plantilla y tomar los teléfonos y correos de las familias de una lista de Excel."
   },
   {
+   "id": "sonuclarim",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "El resultado en el teléfono del alumno, con código QR",
+   "adimlar": [
+    "Se abre con: contraseña, número, teléfono del tutor",
+    "Duración y datos que se muestran",
+    "Imprima las tarjetas QR"
+   ],
+   "ekran": "k_sonuclarim",
+   "hedef": 0,
+   "metin": "Si quiere que los alumnos vean su resultado en su propio teléfono, abra Código QR de Mis resultados desde el menú del examen. Primero elija con qué se abre el resultado: una contraseña personal distinta para cada alumno, el número de alumno, los cuatro últimos dígitos del teléfono del tutor o del número de identidad, o una contraseña común de la clase. Luego fije cuánto tiempo estará abierto y qué se muestra, como la puntuación, el neto, la posición y los logros. Imprima las tarjetas y repártalas. Cuando el alumno o el tutor escanea el código QR, el resultado se abre en neticeoptik.com/sonuc o en Mis resultados de la app Netice. El resultado no se envía a ningún servidor; queda cifrado dentro del código QR."
+  },
+  {
+   "id": "telefonsuz_sonuc",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Entrega de resultados sin teléfono",
+   "adimlar": [
+    "Tarjetas de código y hojas de resultado cerradas",
+    "Lista por código sin nombres",
+    "Rincón de resultados y pizarra digital"
+   ],
+   "ekran": "k_telefonsuz_sonuc",
+   "hedef": 0,
+   "metin": "En las escuelas militares, de policía y de gendarmería, los alumnos no usan smartphone. Para ellos, el menú del examen tiene Entrega de resultados sin teléfono. Cada alumno recibe un código de resultado para este examen. Puede recortar y entregar tarjetas de código, repartir hojas cerradas con el nombre fuera y el resultado dentro, o colgar en el tablón la lista por código sin nombres. En el Rincón de resultados, el ordenador del centro se abre a pantalla completa: el alumno escribe su código, ve solo su propio resultado y la pantalla se cierra sola. En la pizarra digital, los resultados aparecen borrosos y se leen mientras el alumno los mantiene pulsados. No hace falta internet ni servidor."
+  },
+  {
    "id": "degerlendirme",
    "tur": "belge",
    "bolum": 8,
@@ -1849,6 +1877,8 @@
   "karne": "99bfea6f7f",
   "toplu_belge": "93dc856ffa",
   "veli": "41b1ca5bcd",
+  "sonuclarim": "5f74e94554",
+  "telefonsuz_sonuc": "4611d91039",
   "degerlendirme": "c094aab4a7",
   "etiketler": "2c80b11ce5",
   "gruplar": "11f15c41d8",

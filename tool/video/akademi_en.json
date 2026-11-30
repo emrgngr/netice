@@ -1105,6 +1105,34 @@
    "metin": "When you tap Send report card to parent, you first choose how to send it: WhatsApp, email, SMS, Telegram, Viber, LINE or the share menu. The report card goes out as a PDF with a ready-made message. With Send to all parents, you send the whole class's report cards one by one, and each parent gets their own child's. The Next button opens the next parent. You can change the message to your own template, and you can take parents' phone numbers and email addresses from an Excel list."
   },
   {
+   "id": "sonuclarim",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "The result on the student's phone, by QR code",
+   "adimlar": [
+    "Open with: password, number, parent's phone",
+    "Time limit and what is shown",
+    "Print the QR cards"
+   ],
+   "ekran": "k_sonuclarim",
+   "hedef": 0,
+   "metin": "If you want students to see their result on their own phone, open My Results QR code from the exam menu. First choose what opens the result: a separate personal password for each student, the school number, the last four digits of the parent's phone or of the ID number, or a shared class password. Then set how long it stays open and what is shown, such as score, net, rank and learning outcomes. Print the cards and hand them out. When the student or parent scans the QR code, the result opens on neticeoptik.com/sonuc or under My Results in the Netice app. The result is never sent to a server; it stays encrypted inside the QR code."
+  },
+  {
+   "id": "telefonsuz_sonuc",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Phone-free result handout",
+   "adimlar": [
+    "Code cards and sealed result slips",
+    "Coded list without names",
+    "Result corner and smart board"
+   ],
+   "ekran": "k_telefonsuz_sonuc",
+   "hedef": 0,
+   "metin": "In military, police and gendarmerie schools, students don't use smartphones. For them, the exam menu has Phone-free result handout. Each student gets a result code for this exam. You can cut out code cards and hand them over, give out sealed slips with the name outside and the result inside, or put the coded list without names on the notice board. In the Result corner, the institution's computer opens in full screen; the student types their code, sees only their own result, and the screen closes by itself. On the smart board, results appear blurred and become readable while the student holds them. No internet or server needed."
+  },
+  {
    "id": "degerlendirme",
    "tur": "belge",
    "bolum": 8,
@@ -1849,6 +1877,8 @@
   "karne": "99bfea6f7f",
   "toplu_belge": "93dc856ffa",
   "veli": "41b1ca5bcd",
+  "sonuclarim": "5f74e94554",
+  "telefonsuz_sonuc": "4611d91039",
   "degerlendirme": "c094aab4a7",
   "etiketler": "2c80b11ce5",
   "gruplar": "11f15c41d8",

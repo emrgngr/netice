@@ -3400,5 +3400,15 @@
 "Çok fazla yanlış deneme. 30 saniye bekleyin.": "错误尝试次数过多。请等待 30 秒。",
 "Çık": "退出",
 "İsimsiz sınıf görünümü: kendi sonucunuzu kodunuzun son 4 karakteriyle bulun.": "匿名班级视图：用代码的后 4 个字符查找你的成绩。",
-"İsimsiz: kodun son 4 karakteriyle puanlar, soru soru başarı ve puan dağılımı.": "匿名：按代码后 4 个字符显示分数、逐题正确率和分数分布。"
+"İsimsiz: kodun son 4 karakteriyle puanlar, soru soru başarı ve puan dağılımı.": "匿名：按代码后 4 个字符显示分数、逐题正确率和分数分布。",
+"Sınav ekranındaki menüden Sonuçlarım karekodu'nu açın. Her öğrenci kendi sonucunu taşıyan şifreli bir karekod alır; sonuç hiçbir sunucuya gönderilmez.": "在考试页面的菜单中打开“我的成绩”二维码。每个学生都会得到一个包含本人成绩的加密二维码；成绩不会发送到任何服务器。",
+"Öğrencinin sonucu neyle açacağını seçin: kişisel şifre, okul numarası, veli telefonunun ya da kimlik numarasının son 4 hanesi ya da sınıfa ortak şifre.": "选择学生用什么打开成绩：个人密码、学号、家长电话或身份证号的后 4 位，或全班共用密码。",
+"Süreyi ve görünecek bilgileri (puan, net, sıra, kazanım…) seçtikten sonra karekod kartlarını önizleyin; sayfada 8 kart, 4 büyük kart ya da her öğrenciye bir sayfa.": "选好有效期和显示内容（分数、净分、排名、学习目标……）后预览二维码卡片：每页 8 张、4 张大卡片或每位学生一页。",
+"Kartları yazdırın ya da PDF olarak kaydedin. Bağlantı listesi, karekod bağlantılarını Excel dosyası olarak verir.": "打印卡片或保存为 PDF。“链接列表”会把二维码链接导出为 Excel 文件。",
+"Öğrenci ya da veli karekodu telefon kamerasıyla okutur; sonuç neticeoptik.com/sonuc sayfasında ya da Netice uygulamasında Profil › Sonuçlarım'da açılır. Hesap gerekmez.": "学生或家长用手机相机扫描二维码，成绩会在 neticeoptik.com/sonuc 或 Netice 应用的“个人资料 › 我的成绩”中打开。无需账号。",
+"Öğrencilerin akıllı telefon kullanmadığı askerî okul, polis ve jandarma okulları için. Sınav menüsünden Telefonsuz sonuç dağıtımı'nı açın; her öğrenciye bu sınava özel bir sonuç kodu verilir.": "适用于学生不使用智能手机的军校、警校和宪兵学校。在考试菜单中打开“无手机成绩发放”，每个学生都会得到本次考试专用的成绩代码。",
+"Her öğrencinin adı ve sonuç kodu yazılı kartları basıp kesin, elden dağıtın.": "打印写有每个学生姓名和成绩代码的卡片，剪开后当面发放。",
+"Adı dışta, sonucu içeride kalan fişi katlayıp kenarlarından yapıştırın.": "姓名在外，成绩在内：把成绩条对折并粘好边缘。",
+"Ad yazmayan listeyi panoya asın ya da projeksiyonda gösterin; öğrenci kendini kodunun son 4 karakteriyle bulur.": "把不含姓名的名单贴在公告栏或用投影展示；学生按自己代码的后 4 个字符找到自己。",
+"Sonuç köşesi ve akıllı tahtada öğrenci kodunu yazar, yalnız kendi sonucunu görür; ekran kendiliğinden kapanır. Tam ekrandan çıkmak için eğitmen şifresi koyabilirsiniz. İnternet ve sunucu gerekmez.": "在成绩角和智能白板上，学生输入自己的代码，只能看到自己的成绩；屏幕会自动关闭。可以设置教师密码来退出全屏。无需网络和服务器。"
 }

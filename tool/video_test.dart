@@ -33,6 +33,9 @@ import 'package:netice/ui/exam_screen.dart';
 import 'package:netice/ui/music_screen.dart';
 import 'package:netice/ui/doc_badges_screen.dart';
 import 'package:netice/ui/parent_send_screen.dart';
+import 'package:netice/ui/offline_results_screen.dart';
+import 'package:netice/ui/results_publish_screen.dart';
+import 'package:netice/core/result_codes.dart';
 import 'package:netice/ui/phone_link_screen.dart';
 import 'package:netice/ui/student_bundle_screen.dart';
 import 'package:image/image.dart' as img;
@@ -469,6 +472,17 @@ void main() {
           text(tr('Mesajı düzenle')),
         ]);
     parentSendDebugMobile = null;
+    ResultCodes.dirOverride ??= Directory.systemTemp.createTempSync('sonuc_kodlari');
+    await scene('k_sonuclarim', const ResultsPublishScreen(examId: 'demo_exam'), () => [
+          text(tr('Öğrenci sonucu neyle açsın?')),
+          text(tr('Önizle')),
+          text(tr('Yazdır')),
+        ]);
+    await scene('k_telefonsuz_sonuc', const OfflineResultsScreen(examId: 'demo_exam'), () => [
+          text(tr('Kod kartları')),
+          text(tr('Kapalı sonuç fişi')),
+          text(tr('Kodlu ilan listesi')),
+        ]);
     await scene('k_toplu_belge', const StudentBundleScreen(examId: 'demo_exam'),
         () => [text(tr('1. Hangi belgeler?')), text(tr('Yazdır'))]);
     final topics = (guideBankData(lang)['konular'] as List).cast<String>();

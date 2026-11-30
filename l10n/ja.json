@@ -4478,5 +4478,15 @@
 "Çok fazla yanlış deneme. 30 saniye bekleyin.": "誤った入力が多すぎます。30秒お待ちください。",
 "Çık": "終了",
 "İsimsiz sınıf görünümü: kendi sonucunuzu kodunuzun son 4 karakteriyle bulun.": "名前なしのクラス表示：コードの下4文字で自分の結果を探してください。",
-"İsimsiz: kodun son 4 karakteriyle puanlar, soru soru başarı ve puan dağılımı.": "名前なし：コードの下4文字ごとの得点、問題別の正答率、得点分布。"
+"İsimsiz: kodun son 4 karakteriyle puanlar, soru soru başarı ve puan dağılımı.": "名前なし：コードの下4文字ごとの得点、問題別の正答率、得点分布。",
+"Sınav ekranındaki menüden Sonuçlarım karekodu'nu açın. Her öğrenci kendi sonucunu taşıyan şifreli bir karekod alır; sonuç hiçbir sunucuya gönderilmez.": "試験画面のメニューから「マイ結果QRコード」を開きます。生徒一人ひとりに自分の結果を含む暗号化されたQRコードが発行され、結果はどのサーバーにも送られません。",
+"Öğrencinin sonucu neyle açacağını seçin: kişisel şifre, okul numarası, veli telefonunun ya da kimlik numarasının son 4 hanesi ya da sınıfa ortak şifre.": "生徒が結果を開く方法を選びます：個人パスワード、出席番号、保護者の電話番号または身分証番号の下4桁、クラス共通パスワード。",
+"Süreyi ve görünecek bilgileri (puan, net, sıra, kazanım…) seçtikten sonra karekod kartlarını önizleyin; sayfada 8 kart, 4 büyük kart ya da her öğrenciye bir sayfa.": "有効期間と表示する内容（得点、正味点、順位、学習目標など）を選んだら、QRカードをプレビューします：1ページ8枚、大きいカード4枚、または生徒ごとに1ページ。",
+"Kartları yazdırın ya da PDF olarak kaydedin. Bağlantı listesi, karekod bağlantılarını Excel dosyası olarak verir.": "カードを印刷するか、PDFとして保存します。「リンク一覧」はQRコードのリンクをExcelファイルで出力します。",
+"Öğrenci ya da veli karekodu telefon kamerasıyla okutur; sonuç neticeoptik.com/sonuc sayfasında ya da Netice uygulamasında Profil › Sonuçlarım'da açılır. Hesap gerekmez.": "生徒や保護者がスマートフォンのカメラでQRコードを読み取ると、結果が neticeoptik.com/sonuc または Netice アプリの「プロフィール › マイ結果」で開きます。アカウントは不要です。",
+"Öğrencilerin akıllı telefon kullanmadığı askerî okul, polis ve jandarma okulları için. Sınav menüsünden Telefonsuz sonuç dağıtımı'nı açın; her öğrenciye bu sınava özel bir sonuç kodu verilir.": "生徒がスマートフォンを使わない軍の学校、警察学校、憲兵学校向けです。試験メニューから「スマートフォンを使わない結果配布」を開くと、生徒ごとにこの試験専用の結果コードが発行されます。",
+"Her öğrencinin adı ve sonuç kodu yazılı kartları basıp kesin, elden dağıtın.": "生徒の名前と結果コードが書かれたカードを印刷して切り分け、手渡しします。",
+"Adı dışta, sonucu içeride kalan fişi katlayıp kenarlarından yapıştırın.": "名前は外側、結果は内側：用紙を折って縁を貼り合わせます。",
+"Ad yazmayan listeyi panoya asın ya da projeksiyonda gösterin; öğrenci kendini kodunun son 4 karakteriyle bulur.": "名前のない一覧を掲示板に貼るかプロジェクターで映します。生徒はコードの最後の4文字で自分を見つけます。",
+"Sonuç köşesi ve akıllı tahtada öğrenci kodunu yazar, yalnız kendi sonucunu görür; ekran kendiliğinden kapanır. Tam ekrandan çıkmak için eğitmen şifresi koyabilirsiniz. İnternet ve sunucu gerekmez.": "結果コーナーや電子黒板では、生徒がコードを入力すると自分の結果だけが表示され、画面は自動で閉じます。全画面を終了するための先生用パスワードも設定できます。インターネットもサーバーも不要です。"
 }

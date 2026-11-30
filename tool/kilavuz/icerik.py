@@ -165,6 +165,22 @@ SAYFALAR = [
              ('duzenle', 'Mesajı düzenle', 'Veli mesajını kendi şablonunuza çevirin; öğrenci adı, puan ve sınav adı yer tutucularla kendiliğinden yazılır.'),
          ],
          ipucu='Veli telefonu, 2. veli telefonu ve veli e-postasını öğrenciyi düzenleyerek ya da Excel listesine "Veli Telefonu", "2. Veli Telefonu", "Veli E-posta" sütunları ekleyerek girin. Tüm karneleri tek ZIP olarak da indirebilirsiniz. Bilgisayarda Windows ve Mac paylaşım penceresi kullanılır.'),
+    dict(bolum='6', baslik='Sonuçlarım karekodu', ekran='61_sonuclarim',
+         giris='Sınav ekranındaki menüden Sonuçlarım karekodu\'nu açın. Her öğrenci kendi sonucunu taşıyan şifreli bir karekod alır; sonuç hiçbir sunucuya gönderilmez.',
+         adimlar=[
+             ('anahtar', 'Öğrenci sonucu neyle açsın?', 'Öğrencinin sonucu neyle açacağını seçin: kişisel şifre, okul numarası, veli telefonunun ya da kimlik numarasının son 4 hanesi ya da sınıfa ortak şifre.'),
+             ('onizle', 'Önizle', 'Süreyi ve görünecek bilgileri (puan, net, sıra, kazanım…) seçtikten sonra karekod kartlarını önizleyin; sayfada 8 kart, 4 büyük kart ya da her öğrenciye bir sayfa.'),
+             ('yazdir', 'Yazdır', 'Kartları yazdırın ya da PDF olarak kaydedin. Bağlantı listesi, karekod bağlantılarını Excel dosyası olarak verir.'),
+         ],
+         ipucu='Öğrenci ya da veli karekodu telefon kamerasıyla okutur; sonuç neticeoptik.com/sonuc sayfasında ya da Netice uygulamasında Profil › Sonuçlarım\'da açılır. Hesap gerekmez.'),
+    dict(bolum='6', baslik='Telefonsuz sonuç dağıtımı', ekran='62_telefonsuz_sonuc',
+         giris='Öğrencilerin akıllı telefon kullanmadığı askerî okul, polis ve jandarma okulları için. Sınav menüsünden Telefonsuz sonuç dağıtımı\'nı açın; her öğrenciye bu sınava özel bir sonuç kodu verilir.',
+         adimlar=[
+             ('kart', 'Kod kartları', 'Her öğrencinin adı ve sonuç kodu yazılı kartları basıp kesin, elden dağıtın.'),
+             ('fis', 'Kapalı sonuç fişi', 'Adı dışta, sonucu içeride kalan fişi katlayıp kenarlarından yapıştırın.'),
+             ('liste', 'Kodlu ilan listesi', 'Ad yazmayan listeyi panoya asın ya da projeksiyonda gösterin; öğrenci kendini kodunun son 4 karakteriyle bulur.'),
+         ],
+         ipucu='Sonuç köşesi ve akıllı tahtada öğrenci kodunu yazar, yalnız kendi sonucunu görür; ekran kendiliğinden kapanır. Tam ekrandan çıkmak için eğitmen şifresi koyabilirsiniz. İnternet ve sunucu gerekmez.'),
     dict(bolum='6', baslik='Toplu belge çıktısı', ekran='49_toplu_belge',
          giris='Öğrenci kartındaki belgeleri bütün sınıf için sırayla alırsınız. Sonuçlar listesinin üstündeki Toplu çıktı düğmesiyle de açılır.',
          adimlar=[

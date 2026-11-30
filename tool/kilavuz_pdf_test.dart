@@ -29,6 +29,9 @@ import 'package:netice/ui/exam_screen.dart';
 import 'package:netice/ui/music_screen.dart';
 import 'package:netice/ui/doc_badges_screen.dart';
 import 'package:netice/ui/parent_send_screen.dart';
+import 'package:netice/ui/offline_results_screen.dart';
+import 'package:netice/ui/results_publish_screen.dart';
+import 'package:netice/core/result_codes.dart';
 import 'package:netice/ui/phone_link_screen.dart';
 import 'package:netice/ui/student_bundle_screen.dart';
 import 'package:image/image.dart' as img;
@@ -581,6 +584,17 @@ void main() {
           'duzenle': text(tr('Mesajı düzenle')),
         });
     parentSendDebugMobile = null;
+    ResultCodes.dirOverride ??= Directory.systemTemp.createTempSync('sonuc_kodlari');
+    await scene('61_sonuclarim', const ResultsPublishScreen(examId: 'demo_exam'), () => {
+          'anahtar': text(tr('Öğrenci sonucu neyle açsın?')),
+          'onizle': text(tr('Önizle')),
+          'yazdir': text(tr('Yazdır')),
+        });
+    await scene('62_telefonsuz_sonuc', const OfflineResultsScreen(examId: 'demo_exam'), () => {
+          'kart': text(tr('Kod kartları')),
+          'fis': text(tr('Kapalı sonuç fişi')),
+          'liste': text(tr('Kodlu ilan listesi')),
+        });
     await scene('58_sinav_menu', const ExamScreen(examId: 'demo_exam'), () => {
           'toplu': find.text(tr('Toplu belge çıktısı')).last,
           'classroom': find.text(tr("Classroom / Moodle'a aktar")).last,
