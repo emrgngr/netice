@@ -11,6 +11,7 @@ import 'package:image/image.dart' as img;
 
 import '../bank/bank_models.dart';
 import '../bank/booklet_builder.dart';
+import '../core/fonts.dart';
 import '../core/models.dart';
 import '../l10n/l10n.dart';
 
@@ -180,7 +181,7 @@ Uint8List buildBookletDocx(
       d.para('', after: 60);
     }
     final title = o.title.trim().isEmpty ? tr('Soru kitapçığı') : o.title.trim();
-    d.para(d.run(title, bold: true, size: fs + 4), align: 'center', after: 40);
+    d.para(d.run(title, bold: true, size: o.titleSize.clamp(9.0, 30.0)), align: 'center', after: 40);
     if (o.subtitle.trim().isNotEmpty) d.para(d.run(o.subtitle.trim(), size: fs + 1), align: 'center', after: 40);
     final info = [
       L10n.date(date),
@@ -320,11 +321,7 @@ Uint8List buildBookletDocx(
   }
   rels.write('</Relationships>');
 
-  final font = switch (school.fontFamily) {
-    'times' => 'Times New Roman',
-    'arial' => 'Arial',
-    _ => 'Calibri',
-  };
+  final font = AppFont.of(o.fontFamily.isEmpty ? school.fontFamily : o.fontFamily).wordName;
   final styles = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
       '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
       '<w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="$font" w:hAnsi="$font" w:cs="$font" w:eastAsia="$font"/>'

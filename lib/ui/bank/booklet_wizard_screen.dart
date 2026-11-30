@@ -21,6 +21,7 @@ import '../exam_screen.dart';
 import '../pro_screen.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import '../font_settings.dart';
 import '../zoom_view.dart';
 import 'bank_widgets.dart';
 import 'ai_questions_screen.dart';
@@ -54,7 +55,16 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         // Kurum logosu ve kapak tasarımı son kitapçıktan hatırlanır.
         logoId: bank.defaultLogo?.imageId ?? _lastCover?.logoId,
         coverDesign: _lastCover?.coverDesign ?? CoverDesign.simple,
+        // Yazı tipi ve puntolar da son (çocuk şablonu olmayan) kitapçıktan.
+        fontFamily: _lastText?.fontFamily ?? '',
+        fontSize: _lastText?.fontSize ?? 10.5,
+        titleSize: _lastText?.titleSize ?? 13,
       );
+
+  static BookletOptions? get _lastText {
+    final list = bank.booklets.where((b) => !b.options.kids).toList()..sort((a, b) => a.updated.compareTo(b.updated));
+    return list.isEmpty ? null : list.last.options;
+  }
 
   static BookletOptions? get _lastCover {
     final withCover = bank.booklets.where((b) => b.options.logoId != null || b.options.coverDesign != CoverDesign.simple).toList()
@@ -726,6 +736,33 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         _switch(tr('Kapak sayfası'), tr('Başlık ve yönerge ayrı sayfada'), _o.coverPage, (v) => _o.copyWith(coverPage: v)),
         if (_o.coverPage) ..._coverOptions(t),
       ]),
+      _section(Icons.font_download_outlined, tr('Yazı tipi ve punto'), [
+        if (kids)
+          Text(tr('Çocuk şablonunda harfleri karışmayan Andika yazısı kullanılır.'),
+              style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.65)))
+        else
+          FontPicker(
+            selected: _o.fontFamily,
+            extra: ('', tr('Kurum yazı tipi')),
+            onSelected: (k) => _setO(_o.copyWith(fontFamily: k)),
+          ),
+        const SizedBox(height: 12),
+        PointStepper(
+          label: tr('Soru yazısı'),
+          value: kids ? _o.fontSize.clamp(12, 18).toDouble() : _o.fontSize.clamp(8, 14).toDouble(),
+          min: kids ? 12 : 8,
+          max: kids ? 18 : 14,
+          onChanged: (v) => _setO(_o.copyWith(fontSize: v)),
+        ),
+        if (!kids)
+          PointStepper(
+            label: tr('Başlık'),
+            value: _o.titleSize.clamp(9, 22).toDouble(),
+            min: 9,
+            max: 22,
+            onChanged: (v) => _setO(_o.copyWith(titleSize: v)),
+          ),
+      ]),
       _section(Icons.view_column_outlined, tr('Sayfa düzeni'), [
         Row(children: [
           Expanded(
@@ -747,21 +784,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
           selected: {_o.columns},
           onSelectionChanged: (s) => _setO(_o.copyWith(columns: s.first)),
         ),
-        const SizedBox(height: 12),
-        Row(children: [
-          Text(tr('Yazı boyutu'), style: const TextStyle(fontWeight: FontWeight.w600)),
-          Expanded(
-            child: Slider(
-              value: kids ? _o.fontSize.clamp(12, 18) : _o.fontSize.clamp(8, 14),
-              min: kids ? 12 : 8,
-              max: kids ? 18 : 14,
-              divisions: 12,
-              label: fmt1(_o.fontSize),
-              onChanged: (v) => _setO(_o.copyWith(fontSize: v)),
-            ),
-          ),
-          Text(fmt1(_o.fontSize), style: const TextStyle(fontFeatures: tabular)),
-        ]),
+        const SizedBox(height: 4),
         _switch(tr('Sütun arası çizgi'), null, _o.columnRule, (v) => _o.copyWith(columnRule: v)),
         _switch(tr('Sorular arası çizgi'), null, _o.questionRule, (v) => _o.copyWith(questionRule: v)),
         _switch(tr('Şıkları yan yana diz'), tr('Kısa şıklar aynı satıra sığarsa yer kazanılır'), _o.compactChoices, (v) => _o.copyWith(compactChoices: v)),

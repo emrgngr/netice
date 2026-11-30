@@ -350,172 +350,93 @@
   "ideal": 200
  },
  {
-  "id": "tanburi_cemil",
-  "ad": "",
-  "besteci": "Tanburi Cemil Bey",
+  "id": "taksim_hicaz",
+  "ad": "Hicaz Taksim (1928 plağı)",
+  "besteci": "Anonim icracı",
   "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 3,
-  "sorgular": [
-   "Tanburi Cemil Bey",
-   "Tamburi Cemil Bey",
-   "Cemil Bey taksim"
-  ],
-  "zorunlu": [
-   "cemil"
-  ],
-  "min": 100,
-  "max": 600,
-  "ideal": 200
+  "baslik": "File:Taxim Hicaz (c. 1928).ogg",
+  "min": 60,
+  "max": 900
  },
  {
-  "id": "dede_efendi",
-  "ad": "",
-  "besteci": "Hammâmîzâde İsmâil Dede Efendi",
+  "id": "huseyni_saz_semaisi",
+  "ad": "Hüseynî Saz Semâisi",
+  "besteci": "Geleneksel",
   "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 2,
-  "sorgular": [
-   "Dede Efendi",
-   "Ismail Dede Efendi",
-   "Dede Efendi saz semaisi"
-  ],
-  "zorunlu": [
-   "dede"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 240
+  "baslik": "File:Husseyni Saz Semayissi .ogg",
+  "min": 60,
+  "max": 900
  },
  {
-  "id": "itri",
-  "ad": "",
-  "besteci": "Buhurizade Mustafa Itri",
+  "id": "sivastopol_marsi",
+  "ad": "Sivastopol Marşı",
+  "besteci": "Rifat Bey",
   "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 2,
-  "sorgular": [
-   "Itri",
-   "Buhurizade Itri",
-   "Itri neva kar"
-  ],
-  "zorunlu": [
-   "itri|itrî"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 240
+  "baslik": "File:Sivastopol Marşı - 19th Century Turkish Military Music.opus",
+  "min": 60,
+  "max": 900
  },
  {
-  "id": "haci_arif",
-  "ad": "",
-  "besteci": "Hacı Arif Bey",
+  "id": "sivastopol_turkusu",
+  "ad": "Sivastopol Önünde Yatar Gemiler",
+  "besteci": "Türkü (anonim)",
   "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 2,
-  "sorgular": [
-   "Haci Arif Bey",
-   "Hacı Arif Bey"
-  ],
-  "zorunlu": [
-   "arif"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 200
+  "baslik": "File:Sivastopol Önünde Yatar Gemiler.ogg",
+  "min": 60,
+  "max": 900
  },
  {
-  "id": "tatyos",
-  "ad": "",
-  "besteci": "Kemani Tatyos Efendi",
+  "id": "plevne_marsi",
+  "ad": "Plevne Marşı",
+  "besteci": "Mızıka-i Hümâyun",
   "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 2,
-  "sorgular": [
-   "Tatyos Efendi",
-   "Kemani Tatyos"
-  ],
-  "zorunlu": [
-   "tatyos"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 220
+  "baslik": "File:Plevna March.ogg",
+  "min": 60,
+  "max": 900
  },
  {
-  "id": "sevki_bey",
-  "ad": "",
-  "besteci": "Şevki Bey",
+  "id": "vatan_marsi",
+  "ad": "Vatan Marşı",
+  "besteci": "Mızıka-i Hümâyun",
   "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 1,
-  "sorgular": [
-   "Sevki Bey",
-   "Şevki Bey"
-  ],
-  "zorunlu": [
-   "evki"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 200
+  "baslik": "File:Vatan March.ogg",
+  "min": 60,
+  "max": 900
  },
  {
-  "id": "zekai_dede",
-  "ad": "",
-  "besteci": "Zekâi Dede",
+  "id": "istiklal_marsi_1922",
+  "ad": "İstiklâl Marşı (1922 bestesi)",
+  "besteci": "Ali Rıfat Çağatay",
   "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 1,
-  "sorgular": [
-   "Zekai Dede",
-   "Zekâi Dede"
-  ],
-  "zorunlu": [
-   "zeka"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 220
+  "baslik": "File:Ali Rifat Istiklal Marche.ogg",
+  "min": 60,
+  "max": 900
  },
  {
-  "id": "kantemir",
-  "ad": "",
-  "besteci": "Dimitrie Kantemir",
+  "id": "mecidiye_marsi",
+  "ad": "Mecidiye Marşı",
+  "besteci": "Giuseppe Donizetti (Donizetti Paşa)",
   "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 2,
-  "sorgular": [
-   "Cantemir pesrev",
-   "Kantemiroglu",
-   "Dimitrie Cantemir music"
-  ],
-  "zorunlu": [
-   "cantemir|kantemir"
-  ],
-  "min": 90,
-  "max": 600,
-  "ideal": 240
+  "baslik": "File:Mecidiye Marşı.ogg",
+  "min": 60,
+  "max": 900
  },
  {
-  "id": "turk_pesrev",
-  "ad": "",
-  "besteci": "Klasik Türk müziği",
+  "id": "hamidiye_marsi",
+  "ad": "Hamidiye Marşı",
+  "besteci": "Necip Paşa",
   "tur": "turk",
-  "ad_dosyadan": true,
-  "adet": 3,
-  "sorgular": [
-   "Ottoman classical music pesrev",
-   "peşrev",
-   "saz semaisi",
-   "Turkish classical music taksim",
-   "Ottoman music 78 rpm"
-  ],
-  "zorunlu": [
-   "pe|sema|taksim|ottoman|turk"
-  ],
-  "min": 100,
-  "max": 600,
-  "ideal": 220
+  "baslik": "File:Marche de sa Majesté Impériale Le Sultan Abdul-Hamid-Han II. par S. E. Nédjib Pacha.ogg",
+  "min": 60,
+  "max": 900
+ },
+ {
+  "id": "mebusan_marsi",
+  "ad": "Mebusan Marşı",
+  "besteci": "Mehmed Zâti",
+  "tur": "turk",
+  "baslik": "File:Marche des Députés par Mehmed Zati.ogg",
+  "min": 60,
+  "max": 900
  }
 ]

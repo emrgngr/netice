@@ -870,6 +870,12 @@ class BookletOptions {
   final int columns;
   final double fontSize;
 
+  /// Kitapçığın yazı tipi (AppFont anahtarı); boşsa Kurum bilgilerindeki yazı tipi.
+  final String fontFamily;
+
+  /// Kitapçık başlığının puntosu.
+  final double titleSize;
+
   /// Sütunlar arasında çizgi.
   final bool columnRule;
 
@@ -953,6 +959,8 @@ class BookletOptions {
     this.paper = PaperSize.a4,
     this.columns = 2,
     this.fontSize = 10.5,
+    this.fontFamily = '',
+    this.titleSize = 13,
     this.columnRule = true,
     this.questionRule = false,
     this.showPoints = false,
@@ -999,6 +1007,8 @@ class BookletOptions {
     PaperSize? paper,
     int? columns,
     double? fontSize,
+    String? fontFamily,
+    double? titleSize,
     bool? columnRule,
     bool? questionRule,
     bool? showPoints,
@@ -1040,6 +1050,8 @@ class BookletOptions {
         paper: paper ?? this.paper,
         columns: columns ?? this.columns,
         fontSize: fontSize ?? this.fontSize,
+        fontFamily: fontFamily ?? this.fontFamily,
+        titleSize: titleSize ?? this.titleSize,
         columnRule: columnRule ?? this.columnRule,
         questionRule: questionRule ?? this.questionRule,
         showPoints: showPoints ?? this.showPoints,
@@ -1082,6 +1094,8 @@ class BookletOptions {
         'paper': paper.name,
         'columns': columns,
         'fontSize': fontSize,
+        if (fontFamily.isNotEmpty) 'fontFamily': fontFamily,
+        'titleSize': titleSize,
         'columnRule': columnRule,
         'questionRule': questionRule,
         'showPoints': showPoints,
@@ -1127,6 +1141,8 @@ class BookletOptions {
       paper: PaperSize.values.asNameMap()[j['paper']] ?? d.paper,
       columns: v('columns', d.columns),
       fontSize: (j['fontSize'] as num?)?.toDouble() ?? d.fontSize,
+      fontFamily: v('fontFamily', d.fontFamily),
+      titleSize: (j['titleSize'] as num?)?.toDouble() ?? d.titleSize,
       columnRule: v('columnRule', d.columnRule),
       questionRule: v('questionRule', d.questionRule),
       showPoints: v('showPoints', d.showPoints),

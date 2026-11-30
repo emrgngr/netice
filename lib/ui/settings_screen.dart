@@ -12,6 +12,7 @@ import '../core/legal.dart';
 import '../main.dart';
 import 'onboarding_screen.dart';
 import 'download_links.dart';
+import 'font_settings.dart';
 import 'rate_share.dart';
 import 'help_screen.dart';
 import 'music_screen.dart';
@@ -307,6 +308,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
               ]),
             ),
           ),
+          const SizedBox(height: 10),
+          const FontSettingsCard(),
           SectionTitle(tr('Ses')),
           const MusicEntryCard(),
           const SizedBox(height: 10),
