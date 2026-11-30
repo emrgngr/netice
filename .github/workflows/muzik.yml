@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: muzik-arsivi
+  group: muzik-arsivi-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:

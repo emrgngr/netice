@@ -22,7 +22,11 @@ class StatCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = Theme.of(context);
     final c = accent ?? NColors.emerald;
+    final dark = t.brightness == Brightness.dark;
     return Card(
+      color: NDesign.current.tint
+          ? Color.alphaBlend(c.withValues(alpha: dark ? 0.16 : 0.10), t.cardTheme.color ?? t.colorScheme.surface)
+          : null,
       child: Padding(
         padding: const EdgeInsets.all(16),
         child: Column(
@@ -162,15 +166,18 @@ class HeroPanel extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Container(
         decoration: BoxDecoration(
-          gradient: inkGradient,
-          borderRadius: BorderRadius.circular(28),
-          boxShadow: [BoxShadow(color: NColors.ink.withValues(alpha: 0.28), blurRadius: 28, offset: const Offset(0, 14))],
+          gradient: NDesign.heroOf(context),
+          borderRadius: BorderRadius.circular(NDesign.current.radius + 8),
+          boxShadow: [
+            if (NDesign.current.shadow > 0)
+              BoxShadow(color: NDesign.current.hero.last.withValues(alpha: 0.28), blurRadius: 28, offset: const Offset(0, 14)),
+          ],
         ),
         child: ClipRRect(
-          borderRadius: BorderRadius.circular(28),
+          borderRadius: BorderRadius.circular(NDesign.current.radius + 8),
           child: Stack(children: [
             // Simgedeki optik dairelerden esinlenen silik desen.
-            Positioned(right: -40, top: -40, child: Opacity(opacity: 0.05, child: _DotPattern(size: 150))),
+            if (NDesign.current.heroDots) Positioned(right: -40, top: -40, child: Opacity(opacity: 0.05, child: _DotPattern(size: 150))),
             Padding(padding: padding, child: child),
           ]),
         ),
@@ -342,7 +349,7 @@ class Watermark extends StatelessWidget {
                 gradient: RadialGradient(
                   center: const Alignment(1.1, -1.05),
                   radius: 1.25,
-                  colors: [NColors.emerald.withValues(alpha: dark ? 0.10 : 0.07), NColors.emerald.withValues(alpha: 0)],
+                  colors: [NDesign.current.glowA.withValues(alpha: (dark ? 0.10 : 0.07) * NDesign.current.glow), NDesign.current.glowA.withValues(alpha: 0)],
                 ),
               ),
               child: DecoratedBox(
@@ -351,8 +358,8 @@ class Watermark extends StatelessWidget {
                     center: const Alignment(-1.2, 1.1),
                     radius: 1.1,
                     colors: [
-                      (dark ? const Color(0xFF6D7FD8) : NColors.ink).withValues(alpha: dark ? 0.08 : 0.04),
-                      (dark ? const Color(0xFF6D7FD8) : NColors.ink).withValues(alpha: 0),
+                      (dark ? const Color(0xFF6D7FD8) : NDesign.current.glowB).withValues(alpha: (dark ? 0.08 : 0.04) * NDesign.current.glow),
+                      (dark ? const Color(0xFF6D7FD8) : NDesign.current.glowB).withValues(alpha: 0),
                     ],
                   ),
                 ),

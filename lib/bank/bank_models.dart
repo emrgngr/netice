@@ -891,6 +891,37 @@ enum BookletStyle {
       };
 }
 
+/// Kapak sayfasının tasarımı (Kapak sayfası açıkken).
+enum CoverDesign {
+  simple,
+  official,
+  modern,
+  center,
+  academy,
+  university,
+  kids;
+
+  String get label => switch (this) {
+        CoverDesign.simple => tr('Sade'),
+        CoverDesign.official => tr('Resmî'),
+        CoverDesign.modern => tr('Modern'),
+        CoverDesign.center => tr('Sınav merkezi'),
+        CoverDesign.academy => tr('Akademi / Kurum'),
+        CoverDesign.university => tr('Üniversite'),
+        CoverDesign.kids => tr('Çocuk dostu'),
+      };
+
+  String get hint => switch (this) {
+        CoverDesign.simple => tr('Başlık, bilgiler ve yönerge'),
+        CoverDesign.official => tr('Resmî başlık, çift çerçeve, numaralı kurallar'),
+        CoverDesign.modern => tr('Renkli üst panel, büyük kitapçık harfi'),
+        CoverDesign.center => tr('Merkezî sınav düzeni, salon ve sıra no'),
+        CoverDesign.academy => tr('Polis, askerî okul ve kurumlar için amblemli'),
+        CoverDesign.university => tr('Ders, öğretim elemanı ve puan tablosu'),
+        CoverDesign.kids => tr('İlkokul için renkli ve neşeli'),
+      };
+}
+
 enum PaperSize {
   a4,
   a5,
@@ -919,6 +950,15 @@ class BookletOptions {
 
   /// Ayrı bir kapak sayfası (yönergeler ve öğrenci bilgileri).
   final bool coverPage;
+
+  /// Kapak tasarımı.
+  final CoverDesign coverDesign;
+
+  /// Kapakta basılacak kurum logosu (soru bankası görsellerinden; boş = yok).
+  final String? logoId;
+
+  /// Kapaktaki kurallar, her satır bir kural (boş = yönerge ve hazır kurallar).
+  final String coverRules;
 
   /// Ad, soyad, numara, sınıf kutusu.
   final bool studentBox;
@@ -974,6 +1014,9 @@ class BookletOptions {
   /// Kitapçığın sonuna seçilen konuların hap bilgileri.
   final bool tipsAppendix;
 
+  /// Kütüphane > Notlar'dan elle seçilip kitapçığın sonuna eklenen ders notları.
+  final List<String> noteIds;
+
   // — Puanlama (sınav olarak oluştururken)
   final double totalScore;
 
@@ -1001,6 +1044,9 @@ class BookletOptions {
     this.durationMinutes = 40,
     this.instructions = '',
     this.coverPage = false,
+    this.coverDesign = CoverDesign.simple,
+    this.logoId,
+    this.coverRules = '',
     this.studentBox = true,
     this.paper = PaperSize.a4,
     this.columns = 2,
@@ -1023,6 +1069,7 @@ class BookletOptions {
     this.solutionsBooklet = false,
     this.opticalForm = false,
     this.tipsAppendix = false,
+    this.noteIds = const [],
     this.totalScore = 100,
     this.equalPoints = true,
     this.wrongsPerCorrect = 0,
@@ -1042,6 +1089,10 @@ class BookletOptions {
     int? durationMinutes,
     String? instructions,
     bool? coverPage,
+    CoverDesign? coverDesign,
+    String? logoId,
+    bool clearLogo = false,
+    String? coverRules,
     bool? studentBox,
     PaperSize? paper,
     int? columns,
@@ -1064,6 +1115,7 @@ class BookletOptions {
     bool? solutionsBooklet,
     bool? opticalForm,
     bool? tipsAppendix,
+    List<String>? noteIds,
     double? totalScore,
     bool? equalPoints,
     int? wrongsPerCorrect,
@@ -1079,6 +1131,9 @@ class BookletOptions {
         durationMinutes: durationMinutes ?? this.durationMinutes,
         instructions: instructions ?? this.instructions,
         coverPage: coverPage ?? this.coverPage,
+        coverDesign: coverDesign ?? this.coverDesign,
+        logoId: clearLogo ? null : (logoId ?? this.logoId),
+        coverRules: coverRules ?? this.coverRules,
         studentBox: studentBox ?? this.studentBox,
         paper: paper ?? this.paper,
         columns: columns ?? this.columns,
@@ -1101,6 +1156,7 @@ class BookletOptions {
         solutionsBooklet: solutionsBooklet ?? this.solutionsBooklet,
         opticalForm: opticalForm ?? this.opticalForm,
         tipsAppendix: tipsAppendix ?? this.tipsAppendix,
+        noteIds: noteIds ?? this.noteIds,
         totalScore: totalScore ?? this.totalScore,
         equalPoints: equalPoints ?? this.equalPoints,
         wrongsPerCorrect: wrongsPerCorrect ?? this.wrongsPerCorrect,
@@ -1117,6 +1173,9 @@ class BookletOptions {
         'durationMinutes': durationMinutes,
         'instructions': instructions,
         'coverPage': coverPage,
+        if (coverDesign != CoverDesign.simple) 'coverDesign': coverDesign.name,
+        if (logoId != null) 'logoId': logoId,
+        if (coverRules.isNotEmpty) 'coverRules': coverRules,
         'studentBox': studentBox,
         'paper': paper.name,
         'columns': columns,
@@ -1139,6 +1198,7 @@ class BookletOptions {
         'solutionsBooklet': solutionsBooklet,
         'opticalForm': opticalForm,
         'tipsAppendix': tipsAppendix,
+        if (noteIds.isNotEmpty) 'noteIds': noteIds,
         'totalScore': totalScore,
         'equalPoints': equalPoints,
         'wrongsPerCorrect': wrongsPerCorrect,
@@ -1158,6 +1218,9 @@ class BookletOptions {
       durationMinutes: v('durationMinutes', d.durationMinutes),
       instructions: v('instructions', d.instructions),
       coverPage: v('coverPage', d.coverPage),
+      coverDesign: CoverDesign.values.asNameMap()[j['coverDesign']] ?? d.coverDesign,
+      logoId: j['logoId'] as String?,
+      coverRules: v('coverRules', d.coverRules),
       studentBox: v('studentBox', d.studentBox),
       paper: PaperSize.values.asNameMap()[j['paper']] ?? d.paper,
       columns: v('columns', d.columns),
@@ -1180,6 +1243,7 @@ class BookletOptions {
       solutionsBooklet: v('solutionsBooklet', d.solutionsBooklet),
       opticalForm: v('opticalForm', d.opticalForm),
       tipsAppendix: v('tipsAppendix', d.tipsAppendix),
+      noteIds: [for (final x in (j['noteIds'] as List? ?? const [])) '$x'],
       totalScore: (j['totalScore'] as num?)?.toDouble() ?? d.totalScore,
       equalPoints: v('equalPoints', d.equalPoints),
       wrongsPerCorrect: v('wrongsPerCorrect', d.wrongsPerCorrect),

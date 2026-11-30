@@ -1,4 +1,8 @@
+import 'dart:math' as math;
 import 'dart:typed_data';
+
+import 'package:file_picker/file_picker.dart';
+import 'package:image/image.dart' as img;
 
 import 'package:material_ui/material_ui.dart';
 import 'package:printing/printing.dart';
@@ -20,9 +24,12 @@ import '../exam_screen.dart';
 import '../pro_screen.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import '../zoom_view.dart';
 import 'bank_widgets.dart';
+import 'ai_questions_screen.dart';
 import 'blueprint_view.dart';
 import 'library_screen.dart';
+import 'note_source_sheet.dart';
 
 /// Soru kitapçığı sihirbazı: soruları seç → görünüm → kitapçık ve puan → önizle.
 class BookletWizardScreen extends StatefulWidget {
@@ -46,12 +53,22 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         title: '',
         instructions: BookletOptions.defaultInstructions().replaceAll('{0}', '40'),
         seed: DateTime.now().millisecondsSinceEpoch % 100000,
+        // Kurum logosu ve kapak tasarımı son kitapçıktan hatırlanır.
+        logoId: _lastCover?.logoId,
+        coverDesign: _lastCover?.coverDesign ?? CoverDesign.simple,
       );
+
+  static BookletOptions? get _lastCover {
+    final withCover = bank.booklets.where((b) => b.options.logoId != null || b.options.coverDesign != CoverDesign.simple).toList()
+      ..sort((a, b) => a.updated.compareTo(b.updated));
+    return withCover.isEmpty ? null : withCover.last.options;
+  }
   late final _name = TextEditingController(text: widget.booklet?.name ?? '');
   late final _title = TextEditingController(text: _o.title);
   late final _subtitle = TextEditingController(text: _o.subtitle);
   late final _instructions = TextEditingController(text: _o.instructions);
   late final _watermark = TextEditingController(text: _o.watermark);
+  late final _coverRules = TextEditingController(text: _o.coverRules);
   late final _total = TextEditingController(text: fmt2(_o.totalScore).replaceAll(RegExp(r'[.,]00$'), ''));
   late List<String> _examIds = [...?widget.booklet?.examIds];
   Set<int> _previewVariants = {};
@@ -67,7 +84,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
 
   @override
   void dispose() {
-    for (final c in [_name, _title, _subtitle, _instructions, _watermark, _total]) {
+    for (final c in [_name, _title, _subtitle, _instructions, _watermark, _coverRules, _total]) {
       c.dispose();
     }
     super.dispose();
@@ -83,6 +100,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         subtitle: _subtitle.text.trim(),
         instructions: _instructions.text.trim(),
         watermark: _watermark.text.trim(),
+        coverRules: _coverRules.text.trim(),
         totalScore: double.tryParse(_total.text.trim().replaceAll(',', '.'))?.clamp(1, 10000).toDouble() ?? 100,
       );
 
@@ -123,6 +141,13 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
     return out;
   }
 
+  /// Kitapçık sonundaki notlar: elle seçilen ders notları, sonra (açıksa) sorulan konuların hap bilgileri.
+  List<BankNote> _appendixNotes(BookletOptions o, List<BankQuestion> qs) {
+    final out = [for (final id in o.noteIds) ?bank.noteById(id)];
+    if (o.tipsAppendix) out.addAll(_tipsFor(qs).where((n) => !o.noteIds.contains(n.id)));
+    return out;
+  }
+
   Future<Uint8List> _pdf() async {
     final o = _collect();
     final qs = _questions;
@@ -135,8 +160,9 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
       examCode: kidExams.length == 1 ? FormCode.examCodeOf(kidExams.first.id) : null,
       school: store.reportSchool,
       image: bank.imageBytes,
-      parts: BookletPdfParts(variants: _previewVariants, answerKey: o.answerKeyPage, solutions: o.solutionsBooklet, tips: o.tipsAppendix),
-      tips: o.tipsAppendix ? _tipsFor(qs) : const [],
+      parts: BookletPdfParts(
+          variants: _previewVariants, answerKey: o.answerKeyPage, solutions: o.solutionsBooklet, tips: o.tipsAppendix || o.noteIds.isNotEmpty),
+      tips: _appendixNotes(o, qs),
     );
   }
 
@@ -179,13 +205,13 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
     }
   }
 
-  Future<void> _auto() async {
+  Future<void> _auto({Set<String> subjects = const {}, Set<String> topics = const {}}) async {
     final store = StoreScope.of(context);
     final r = await showModalBottomSheet<List<BankQuestion>>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,
-      builder: (_) => AutoPickSheet(used: BankStore.usage(store.exams)),
+      builder: (_) => AutoPickSheet(used: BankStore.usage(store.exams), subjects: subjects, topics: topics),
     );
     if (r == null || !mounted) return;
     if (r.isEmpty) return toast(context, tr('Bu süzgeçle bankada soru bulunamadı.'));
@@ -209,6 +235,38 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
       _ids = replace ? [for (final q in r) q.id] : [..._ids, for (final q in r) if (!_ids.contains(q.id)) q.id];
       _saved = false;
     });
+  }
+
+  void _addIds(Iterable<String> ids) {
+    final before = _ids.length;
+    final all = ids.toList();
+    setState(() {
+      _ids = [..._ids, for (final id in all) if (!_ids.contains(id)) id];
+      _saved = false;
+    });
+    toast(context, noteSourceHint(_ids.length - before, all.length - (_ids.length - before)));
+  }
+
+  /// Kütüphane > Notlar'daki ders notlarından soru alma / üretme / ek.
+  Future<void> _fromNotes() async {
+    if (bank.notes.isEmpty) {
+      return toast(context, tr('Önce Kütüphane > Notlar bölümüne bir ders notu ekleyin: PDF, Word, fotoğraf ya da elle.'));
+    }
+    final r = await NoteSourceSheet.show(context, appendedNoteIds: _o.noteIds);
+    if (r == null || !mounted) return;
+    switch (r.action) {
+      case NoteSourceAction.addQuestions:
+        _addIds([for (final q in BankStore.sortQuestions(bank.questionsForNotes(r.notes), QuestionOrder.byTopic)) if (q.complete) q.id]);
+      case NoteSourceAction.autoPick:
+        await _auto(subjects: r.subjects, topics: r.topics);
+      case NoteSourceAction.generate:
+        final ids = await AiQuestionsScreen.openForBooklet(context, r.notes.first);
+        if (ids.isNotEmpty && mounted) _addIds(ids);
+      case NoteSourceAction.appendix:
+        if (!await requirePro(context, ProFeature.bookletVariants) || !mounted) return;
+        _setO(_o.copyWith(noteIds: [..._o.noteIds, for (final n in r.notes) if (!_o.noteIds.contains(n.id)) n.id]));
+        toast(context, tr('{0} not kitapçığın sonuna eklenecek.', [r.notes.length]));
+    }
   }
 
   Future<void> _createExam() async {
@@ -449,6 +507,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
             Wrap(spacing: 10, runSpacing: 10, children: [
               FilledButton.icon(onPressed: _pick, icon: const Icon(Icons.checklist_rounded), label: Text(tr('Bankadan seç'))),
               FilledButton.tonalIcon(onPressed: _auto, icon: const Icon(Icons.auto_awesome_rounded), label: Text(tr('Otomatik seç'))),
+              FilledButton.tonalIcon(onPressed: _fromNotes, icon: const Icon(Icons.menu_book_rounded), label: Text(tr('Ders notlarından'))),
               if (qs.isNotEmpty) ...[
                 OutlinedButton.icon(
                   onPressed: () => showBlueprintSheet(context, qs),
@@ -655,6 +714,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         ),
         _switch(tr('Öğrenci bilgi kutusu'), tr('Ad soyad, numara, sınıf, imza'), _o.studentBox, (v) => _o.copyWith(studentBox: v)),
         _switch(tr('Kapak sayfası'), tr('Başlık ve yönerge ayrı sayfada'), _o.coverPage, (v) => _o.copyWith(coverPage: v)),
+        if (_o.coverPage) ..._coverOptions(t),
       ]),
       _section(Icons.view_column_outlined, tr('Sayfa düzeni'), [
         Row(children: [
@@ -801,6 +861,24 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
             _setO(_o.copyWith(tipsAppendix: v));
           },
         ),
+        ListTile(
+          contentPadding: EdgeInsets.zero,
+          leading: const Icon(Icons.menu_book_rounded),
+          title: Text(tr('Seçilen ders notları')),
+          subtitle: Text(_o.noteIds.isEmpty
+              ? tr('Kütüphane > Notlar\'dan seçtiğiniz notlar kitapçığın sonuna eklenir')
+              : tr('{0} not kitapçığın sonunda', [_o.noteIds.length])),
+          trailing: TextButton(onPressed: _fromNotes, child: Text(tr('Not seç'))),
+        ),
+        if (_o.noteIds.isNotEmpty)
+          Wrap(spacing: 8, runSpacing: 8, children: [
+            for (final id in _o.noteIds)
+              if (bank.noteById(id) case final n?)
+                InputChip(
+                  label: Text(n.displayTitle, overflow: TextOverflow.ellipsis),
+                  onDeleted: () => _setO(_o.copyWith(noteIds: [..._o.noteIds]..remove(id))),
+                ),
+          ]),
       ]),
     ]);
   }
@@ -840,14 +918,12 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
           ]),
         ),
       Expanded(
-        child: PdfPreview(
+        child: ZoomPdfPreview(
           key: ValueKey('${_previewVariants.join(',')}-${_o.hashCode}'),
-          build: (_) => _pdf(),
-          canChangeOrientation: false,
-          canChangePageFormat: false,
-          canDebug: false,
+          makePdf: (_) => _pdf(),
           pdfFileName: '${safeFileName(_displayName)}.pdf',
-          loadingWidget: const CircularProgressIndicator(),
+          scrollViewDecoration: BoxDecoration(color: t.scaffoldBackgroundColor),
+          actionBarTheme: const PdfActionBarTheme(backgroundColor: NColors.ink, iconColor: Colors.white),
         ),
       ),
     ]);
@@ -861,6 +937,102 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
           child: ListView(padding: const EdgeInsets.fromLTRB(16, 12, 16, 24), children: children),
         ),
       );
+
+  // ———————————————————————————— Kapak
+
+  List<Widget> _coverOptions(ThemeData t) {
+    final logo = bank.imageBytes(_o.logoId);
+    return [
+      const SizedBox(height: 4),
+      Text(tr('Kapak tasarımı'), style: const TextStyle(fontWeight: FontWeight.w600)),
+      const SizedBox(height: 8),
+      SizedBox(
+        height: 236,
+        child: ListView.separated(
+          scrollDirection: Axis.horizontal,
+          itemCount: CoverDesign.values.length,
+          separatorBuilder: (_, _) => const SizedBox(width: 10),
+          itemBuilder: (_, i) {
+            final d = CoverDesign.values[i];
+            return _CoverCard(design: d, selected: _o.coverDesign == d, onTap: () => _setO(_o.copyWith(coverDesign: d)));
+          },
+        ),
+      ),
+      const SizedBox(height: 12),
+      Row(children: [
+        Container(
+          width: 52,
+          height: 52,
+          decoration: BoxDecoration(
+            color: t.colorScheme.surfaceContainerHighest.withValues(alpha: 0.5),
+            borderRadius: BorderRadius.circular(12),
+          ),
+          padding: const EdgeInsets.all(4),
+          child: logo == null ? Icon(Icons.shield_outlined, color: t.colorScheme.onSurfaceVariant) : Image.memory(logo, fit: BoxFit.contain),
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(tr('Kurum logosu'), style: const TextStyle(fontWeight: FontWeight.w600)),
+            Text(tr('Kapağa basılır; PNG ya da JPG. Sonraki kitapçıklarda hatırlanır.'), style: t.textTheme.bodySmall),
+          ]),
+        ),
+        if (logo != null)
+          IconButton(
+            tooltip: tr('Logoyu kaldır'),
+            icon: const Icon(Icons.close_rounded),
+            onPressed: () => _setO(_o.copyWith(clearLogo: true)),
+          ),
+        TextButton.icon(
+          icon: const Icon(Icons.upload_rounded, size: 18),
+          label: Text(logo == null ? tr('Logo seç') : tr('Değiştir')),
+          onPressed: _pickLogo,
+        ),
+      ]),
+      const SizedBox(height: 12),
+      TextField(
+        controller: _coverRules,
+        onChanged: (_) => _saved = false,
+        minLines: 2,
+        maxLines: 8,
+        decoration: InputDecoration(
+          labelText: tr('Kapaktaki kurallar'),
+          alignLabelWithHint: true,
+          helperText: tr('Her satıra bir kural yazın. Boş bırakırsanız yönerge ve hazır kurallar basılır.'),
+          helperMaxLines: 2,
+        ),
+      ),
+      const SizedBox(height: 6),
+    ];
+  }
+
+  Future<void> _pickLogo() async {
+    try {
+      final files = await FilePicker.pickFiles(
+        dialogTitle: tr('Kurum logosu seçin'),
+        type: FileType.custom,
+        allowedExtensions: ['png', 'jpg', 'jpeg', 'webp'],
+      );
+      if (files.isEmpty) return;
+      var bytes = await files.first.readAsBytes();
+      // Büyük logolar küçültülür (saydamlık korunur, PNG).
+      final im = img.decodeImage(bytes);
+      if (im == null) {
+        if (mounted) toast(context, tr('Görsel açılamadı.'));
+        return;
+      }
+      final big = math.max(im.width, im.height) > 800;
+      final isPng = bytes.length > 4 && bytes[0] == 0x89 && bytes[1] == 0x50;
+      if (big || !isPng && !(bytes.length > 2 && bytes[0] == 0xFF && bytes[1] == 0xD8)) {
+        final small = big ? img.copyResize(im, width: im.width >= im.height ? 800 : null, height: im.height > im.width ? 800 : null) : im;
+        bytes = Uint8List.fromList(img.encodePng(small));
+      }
+      final id = await bank.saveImage(bytes);
+      if (mounted) _setO(_o.copyWith(logoId: id));
+    } catch (e) {
+      if (mounted) toast(context, tr('Açılamadı: {0}', [e]));
+    }
+  }
 
   Widget _section(IconData icon, String title, List<Widget> children) => Card(
         margin: const EdgeInsets.only(bottom: 12),
@@ -1020,7 +1192,11 @@ class _QuestionPickerScreenState extends State<QuestionPickerScreen> {
 
 class AutoPickSheet extends StatefulWidget {
   final Map<String, int> used;
-  const AutoPickSheet({super.key, required this.used});
+
+  /// Açılışta seçili dersler (ör. ders notundan gelindiğinde).
+  final Set<String> subjects;
+  final Set<String> topics;
+  const AutoPickSheet({super.key, required this.used, this.subjects = const {}, this.topics = const {}});
 
   @override
   State<AutoPickSheet> createState() => _AutoPickSheetState();
@@ -1028,17 +1204,54 @@ class AutoPickSheet extends StatefulWidget {
 
 class _AutoPickSheetState extends State<AutoPickSheet> {
   int _count = 20;
-  int _easy = 30, _medium = 50;
+  int _easy = 30, _medium = 50, _hard = 20;
   bool _balance = true, _unused = true, _optical = true, _levels = false;
-  BankFilter _f = const BankFilter();
 
-  int get _hard => 100 - _easy - _medium;
+  /// Testte birden fazla dersin konularına yer verilsin mi?
+  late bool _multi = widget.subjects.length > 1;
+  late BankFilter _f = BankFilter(subjects: widget.subjects, topics: widget.topics);
+
+  /// Birden fazla derste her dersten kaç soru alınacağı.
+  final Map<String, int> _perSubject = {};
+
+  @override
+  void initState() {
+    super.initState();
+    if (_split) _resplit(_count);
+  }
+
+  int get _total => _easy + _medium + _hard;
+  bool get _split => _multi && _f.subjects.length > 1;
 
   List<BankQuestion> get _pool => bank.questions.where((q) => q.complete && _f.matches(q) && (!_optical || q.type.optical)).toList();
 
-  void _preset(int e, int m) => setState(() {
+  void _preset(int e, int m, int h) => setState(() {
         _easy = e;
         _medium = m;
+        _hard = h;
+      });
+
+  /// Toplamı %100 olmayan oranları orantılı olarak %100'e tamamlar.
+  void _normalize() => setState(() {
+        final r = BankStore.apportion(100, [_easy, _medium, _hard]);
+        _easy = r[0];
+        _medium = r[1];
+        _hard = r[2];
+      });
+
+  /// Toplam soru sayısını seçili derslere eşit böler.
+  void _resplit(int total) {
+    final subs = _f.subjects.toList();
+    final parts = BankStore.apportion(total, [for (final _ in subs) 1]);
+    _perSubject
+      ..clear()
+      ..addAll({for (var i = 0; i < subs.length; i++) subs[i]: parts[i]});
+  }
+
+  void _setSubjects(Set<String> next) => setState(() {
+        if (!_multi && next.length > 1) next = next.difference(_f.subjects);
+        _f = _f.copyWith(subjects: next, topics: {});
+        if (_split) _resplit(_count);
       });
 
   @override
@@ -1046,9 +1259,22 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
     final t = Theme.of(context);
     final pool = _pool;
     final poolCounts = [for (final d in Difficulty.values) pool.where((q) => q.difficulty == d).length];
-    final count = _count.clamp(1, pool.isEmpty ? 1 : pool.length);
-    final want = [count * _easy / 100, count * _medium / 100, count * _hard / 100].map((x) => x.round()).toList();
+    final split = _split;
+    final subjectList = [for (final s in bank.subjects) if (_f.subjects.contains(s)) s];
+    final have = {for (final s in subjectList) s: pool.where((q) => q.subject == s).length};
+    if (split) {
+      for (final s in subjectList) {
+        _perSubject.putIfAbsent(s, () => 0);
+      }
+      _perSubject.removeWhere((k, _) => !_f.subjects.contains(k));
+    }
+    final count = split
+        ? _perSubject.values.fold(0, (a, b) => a + b)
+        : _count.clamp(1, pool.isEmpty ? 1 : pool.length);
+    final ok = _total == 100;
+    final want = ok ? BankStore.apportion(count, [_easy, _medium, _hard]) : [for (final p in [_easy, _medium, _hard]) (count * p / 100).round()];
     final topics = _f.subjects.isEmpty ? bank.topicsOf() : {for (final s in _f.subjects) ...bank.topicsOf(s)}.toList();
+    final muted = t.colorScheme.onSurface.withValues(alpha: 0.65);
     Widget head(String s) => Padding(
           padding: const EdgeInsets.only(top: 14, bottom: 8),
           child: Text(s, style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
@@ -1066,7 +1292,29 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
               Text(tr('Uygun havuzda {0} soru var.', [pool.length]), style: t.textTheme.bodySmall),
               if (bank.subjects.isNotEmpty) ...[
                 head(tr('Ders')),
-                ChoiceChips<String>(values: bank.subjects, selected: _f.subjects, label: (s) => s, onChanged: (s) => setState(() => _f = _f.copyWith(subjects: s, topics: {}))),
+                if (bank.subjects.length > 1) ...[
+                  SegmentedButton<bool>(
+                    segments: [
+                      ButtonSegment(value: false, icon: const Icon(Icons.looks_one_outlined), label: Text(tr('Tek ders'))),
+                      ButtonSegment(value: true, icon: const Icon(Icons.library_books_outlined), label: Text(tr('Birden fazla ders'))),
+                    ],
+                    selected: {_multi},
+                    onSelectionChanged: (v) => setState(() {
+                      _multi = v.first;
+                      if (!_multi && _f.subjects.length > 1) _f = _f.copyWith(subjects: {_f.subjects.first}, topics: {});
+                      if (_split) _resplit(_count);
+                    }),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    _multi
+                        ? tr('Seçtiğiniz derslerin konuları aynı teste girer. Her dersten kaç soru olacağını aşağıda belirleyin.')
+                        : tr('Test yalnız seçtiğiniz bir dersin konularından oluşur.'),
+                    style: t.textTheme.bodySmall?.copyWith(color: muted),
+                  ),
+                  const SizedBox(height: 10),
+                ],
+                ChoiceChips<String>(values: bank.subjects, selected: _f.subjects, label: (s) => s, onChanged: _setSubjects),
               ],
               if (bank.grades.isNotEmpty) ...[
                 head(tr('Sınıf / düzey')),
@@ -1077,24 +1325,68 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
                 ChoiceChips<String>(values: topics, selected: _f.topics, label: (s) => s, onChanged: (s) => setState(() => _f = _f.copyWith(topics: s))),
               ],
               head(tr('Soru sayısı')),
-              NumberStepper(value: count, min: 1, max: pool.isEmpty ? 1 : pool.length.clamp(1, 200), onChanged: (v) => setState(() => _count = v)),
+              NumberStepper(
+                value: count.clamp(1, 200),
+                min: 1,
+                max: split ? 200 : (pool.isEmpty ? 1 : pool.length.clamp(1, 200)),
+                onChanged: (v) => setState(() {
+                  _count = v;
+                  if (split) _resplit(v);
+                }),
+              ),
+              if (split) ...[
+                head(tr('Derslere göre soru sayısı')),
+                for (final s in subjectList)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 6),
+                    child: Row(children: [
+                      Expanded(child: Text(s, style: const TextStyle(fontWeight: FontWeight.w700), overflow: TextOverflow.ellipsis)),
+                      Text(
+                        tr('bankada {0}', [have[s] ?? 0]),
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: (_perSubject[s] ?? 0) > (have[s] ?? 0) ? NColors.coral : muted,
+                          fontWeight: (_perSubject[s] ?? 0) > (have[s] ?? 0) ? FontWeight.w700 : null,
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      _NumberBox(
+                        value: _perSubject[s] ?? 0,
+                        max: 200,
+                        onChanged: (v) => setState(() {
+                          _perSubject[s] = v;
+                          _count = _perSubject.values.fold(0, (a, b) => a + b);
+                        }),
+                      ),
+                    ]),
+                  ),
+              ],
               head(tr('Zorluk dağılımı')),
+              Text(tr('Her zorluk için yüzde girin; toplam %100 olmalı. Soru sayısı bu oranla paylaştırılır.'),
+                  style: t.textTheme.bodySmall?.copyWith(color: muted)),
+              const SizedBox(height: 8),
               Wrap(spacing: 8, runSpacing: 8, children: [
-                ActionChip(label: Text(tr('Dengeli 30/50/20')), onPressed: () => _preset(30, 50)),
-                ActionChip(label: Text(tr('Kolay ağırlıklı 50/40/10')), onPressed: () => _preset(50, 40)),
-                ActionChip(label: Text(tr('Seçici 20/40/40')), onPressed: () => _preset(20, 40)),
-                ActionChip(label: Text(tr('Eşit')), onPressed: () => _preset(34, 33)),
+                ActionChip(label: Text(tr('Dengeli 30/50/20')), onPressed: () => _preset(30, 50, 20)),
+                ActionChip(label: Text(tr('Kolay ağırlıklı 50/40/10')), onPressed: () => _preset(50, 40, 10)),
+                ActionChip(label: Text(tr('Seçici 20/40/40')), onPressed: () => _preset(20, 40, 40)),
+                ActionChip(label: Text(tr('Eşit')), onPressed: () => _preset(34, 33, 33)),
               ]),
               const SizedBox(height: 8),
-              _pctRow(Difficulty.easy, _easy, want[0], poolCounts[0], (v) => setState(() {
-                    _easy = v;
-                    if (_easy + _medium > 100) _medium = 100 - _easy;
-                  })),
-              _pctRow(Difficulty.medium, _medium, want[1], poolCounts[1], (v) => setState(() {
-                    _medium = v;
-                    if (_easy + _medium > 100) _easy = 100 - _medium;
-                  })),
-              _pctRow(Difficulty.hard, _hard, want[2], poolCounts[2], null),
+              _pctRow(Difficulty.easy, _easy, want[0], poolCounts[0], (v) => setState(() => _easy = v)),
+              _pctRow(Difficulty.medium, _medium, want[1], poolCounts[1], (v) => setState(() => _medium = v)),
+              _pctRow(Difficulty.hard, _hard, want[2], poolCounts[2], (v) => setState(() => _hard = v)),
+              const SizedBox(height: 4),
+              Row(children: [
+                Icon(ok ? Icons.check_circle_rounded : Icons.error_outline_rounded, size: 18, color: ok ? NColors.emerald : NColors.coral),
+                const SizedBox(width: 6),
+                Expanded(
+                  child: Text(
+                    ok ? tr('Toplam %100 · {0} kolay, {1} orta, {2} zor soru', want) : tr('Toplam %{0}. Oranların toplamı %100 olmalı.', [_total]),
+                    style: TextStyle(fontWeight: FontWeight.w700, color: ok ? null : NColors.coral, fontFeatures: tabular),
+                  ),
+                ),
+                if (!ok && _total > 0) TextButton(onPressed: _normalize, child: Text(tr('%100\'e tamamla'))),
+              ]),
               const SizedBox(height: 4),
               SwitchListTile(
                 contentPadding: EdgeInsets.zero,
@@ -1137,27 +1429,28 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
               width: double.infinity,
               child: FilledButton.icon(
                 icon: const Icon(Icons.auto_awesome_rounded),
-                label: Text(tr('{0} soru seç', [count])),
-                onPressed: pool.isEmpty
+                label: Text(ok ? tr('{0} soru seç', [count]) : tr('Oranların toplamı %100 olmalı')),
+                onPressed: pool.isEmpty || !ok || count == 0
                     ? null
-                    : () => Navigator.pop(
+                    : () {
+                        final p = AutoPick(
+                          count: count,
+                          easyPct: _easy,
+                          mediumPct: _medium,
+                          hardPct: _hard,
+                          balanceTopics: _balance,
+                          balanceLevels: _levels,
+                          preferUnused: _unused,
+                          opticalOnly: _optical,
+                          seed: DateTime.now().millisecondsSinceEpoch % 100000,
+                        );
+                        Navigator.pop(
                           context,
-                          BankStore.autoPick(
-                            pool,
-                            AutoPick(
-                              count: count,
-                              easyPct: _easy,
-                              mediumPct: _medium,
-                              hardPct: _hard,
-                              balanceTopics: _balance,
-                              balanceLevels: _levels,
-                              preferUnused: _unused,
-                              opticalOnly: _optical,
-                              seed: DateTime.now().millisecondsSinceEpoch % 100000,
-                            ),
-                            used: widget.used,
-                          ),
-                        ),
+                          split
+                              ? BankStore.autoPickBySubject(pool, p, {for (final s in subjectList) s: _perSubject[s] ?? 0}, used: widget.used)
+                              : BankStore.autoPick(pool, p, used: widget.used),
+                        );
+                      },
               ),
             ),
           ),
@@ -1166,7 +1459,7 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
     );
   }
 
-  Widget _pctRow(Difficulty d, int pct, int want, int have, ValueChanged<int>? onChanged) => Row(children: [
+  Widget _pctRow(Difficulty d, int pct, int want, int have, ValueChanged<int> onChanged) => Row(children: [
         Icon(Icons.circle, size: 12, color: difficultyColor(d)),
         const SizedBox(width: 8),
         SizedBox(width: 54, child: Text(d.label, style: const TextStyle(fontWeight: FontWeight.w700))),
@@ -1176,13 +1469,14 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
             max: 100,
             divisions: 20,
             activeColor: difficultyColor(d),
-            onChanged: onChanged == null ? null : (v) => onChanged((v / 5).round() * 5),
+            onChanged: (v) => onChanged((v / 5).round() * 5),
           ),
         ),
+        _NumberBox(value: pct, max: 100, prefix: '%', onChanged: onChanged),
         SizedBox(
-          width: 92,
+          width: 58,
           child: Text(
-            '%$pct · $want/$have',
+            '$want/$have',
             textAlign: TextAlign.end,
             style: TextStyle(fontFeatures: tabular, color: want > have ? NColors.coral : null, fontWeight: want > have ? FontWeight.w700 : null),
           ),
@@ -1190,7 +1484,110 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
       ]);
 }
 
+/// Küçük sayı kutusu: elle yazılır, dışarıdan değişince güncellenir.
+class _NumberBox extends StatefulWidget {
+  final int value;
+  final int max;
+  final String prefix;
+  final ValueChanged<int> onChanged;
+  const _NumberBox({required this.value, required this.max, required this.onChanged, this.prefix = ''});
+
+  @override
+  State<_NumberBox> createState() => _NumberBoxState();
+}
+
+class _NumberBoxState extends State<_NumberBox> {
+  late final _c = TextEditingController(text: '${widget.value}');
+  final _focus = FocusNode();
+
+  @override
+  void didUpdateWidget(_NumberBox old) {
+    super.didUpdateWidget(old);
+    if (int.tryParse(_c.text) != widget.value && !(_focus.hasFocus && _c.text.isEmpty)) {
+      _c.text = '${widget.value}';
+    }
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    _focus.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => SizedBox(
+        width: 72,
+        child: TextField(
+          controller: _c,
+          focusNode: _focus,
+          keyboardType: TextInputType.number,
+          textAlign: TextAlign.center,
+          style: TextStyle(fontWeight: FontWeight.w800, fontFeatures: tabular),
+          decoration: InputDecoration(
+            isDense: true,
+            prefixText: widget.prefix.isEmpty ? null : widget.prefix,
+            contentPadding: const EdgeInsets.symmetric(horizontal: 8, vertical: 10),
+          ),
+          onChanged: (v) {
+            final n = int.tryParse(v.replaceAll(RegExp(r'[^0-9]'), ''));
+            widget.onChanged((n ?? 0).clamp(0, widget.max));
+          },
+        ),
+      );
+}
+
 /// Şablon seçim kartı: küçük bir sayfa çizimi, adı ve kısa açıklaması.
+/// Kapak tasarımı seçim kartı: küçük önizleme görseli, ad ve kısa açıklama.
+class _CoverCard extends StatelessWidget {
+  final CoverDesign design;
+  final bool selected;
+  final VoidCallback onTap;
+  const _CoverCard({required this.design, required this.selected, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final border = selected ? t.colorScheme.primary : t.dividerColor;
+    return SizedBox(
+      width: 132,
+      child: Material(
+        color: selected ? t.colorScheme.primary.withValues(alpha: 0.06) : Colors.transparent,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14), side: BorderSide(color: border, width: selected ? 2 : 1)),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.all(8),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Expanded(
+                child: Center(
+                  child: Container(
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(6),
+                      boxShadow: const [BoxShadow(color: Color(0x22000000), blurRadius: 6, offset: Offset(0, 2))],
+                    ),
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(6),
+                      child: Image.asset('assets/kapak/${design.name}.jpg', fit: BoxFit.contain),
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(height: 6),
+              Row(children: [
+                Expanded(child: Text(design.label, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13))),
+                if (selected) Icon(Icons.check_circle_rounded, size: 16, color: t.colorScheme.primary),
+              ]),
+              Text(design.hint, maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(fontSize: 10.5)),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 class _StyleCard extends StatelessWidget {
   final BookletStyle style;
   final bool selected;
