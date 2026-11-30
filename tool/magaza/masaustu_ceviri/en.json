@@ -1,0 +1,230 @@
+{
+ "_kaynak_ozet": "671fcf43c9",
+ "_not": "Elle yazılmış çeviri; Türkçe masaustu.json değişirse geçersiz olur.",
+ "sahneler": [
+  {
+   "kare": "giris",
+   "metin": "Netice is now on your computer! Optical scanning, question bank and exam analysis, all in one program.",
+   "baslik": [
+    "NOW",
+    "on your computer"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Optical scanning",
+    "Question bank",
+    "Exam analysis"
+   ],
+   "etiket_kelime": [
+    "Optical",
+    "question bank",
+    "exam analysis"
+   ]
+  },
+  {
+   "kare": "ana_sayfa",
+   "metin": "On the home screen, click Scan sheets; batch-scan forms and PDF files, or scan sheets with your phone and send them to your computer. See the time you've saved right here.",
+   "baslik": [
+    "FROM PAPER",
+    "TO RESULTS",
+    "in seconds"
+   ],
+   "ust": "01 · HOME",
+   "isaret": [
+    {
+     "etiket": "One-click scanning",
+     "kelime": "Scan sheets"
+    },
+    {
+     "etiket": "Time saved",
+     "kelime": "the time you've saved"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "sonuclar",
+   "metin": "Results are ready instantly. Average, highest and lowest scores at a glance. Get the exam report as a PDF in one click.",
+   "baslik": [
+    "RESULTS",
+    "instantly",
+    "READY"
+   ],
+   "ust": "02 · RESULTS",
+   "isaret": [
+    {
+     "etiket": "Average at a glance",
+     "kelime": "Average"
+    },
+    {
+     "etiket": "PDF report",
+     "kelime": "the exam report"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "analiz",
+   "metin": "Item analysis calculates test reliability and the difficulty of every question. Exam reports, report cards and bulk documents are ready in one click.",
+   "baslik": [
+    "EVERY QUESTION",
+    "in depth",
+    "ANALYZED"
+   ],
+   "ust": "03 · ITEM ANALYSIS",
+   "isaret": [
+    {
+     "etiket": "Reliability",
+     "kelime": "reliability"
+    },
+    {
+     "etiket": "One-click reports",
+     "kelime": "Exam reports"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kutuphane",
+   "metin": "Build your own question bank in the Library. Questions, topic summaries, quick facts and logos in one place; sort them into folders and filter by difficulty.",
+   "baslik": [
+    "QUESTION BANK",
+    "always",
+    "AT HAND"
+   ],
+   "ust": "04 · LIBRARY",
+   "isaret": [
+    {
+     "etiket": "Question · summary · tip",
+     "kelime": "Questions"
+    },
+    {
+     "etiket": "Folders",
+     "kelime": "folders"
+    },
+    {
+     "etiket": "Filter by difficulty",
+     "kelime": "difficulty"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kitapcik",
+   "metin": "Create your own test booklets. Booklet versions A–H, shuffled questions and options; in PDF or Word.",
+   "baslik": [
+    "BUILD",
+    "your own",
+    "BOOKLETS"
+   ],
+   "ust": "05 · BOOKLETS",
+   "isaret": [
+    {
+     "etiket": "Booklets A–H",
+     "kelime": "A–H"
+    },
+    {
+     "etiket": "One-click shuffle",
+     "kelime": "shuffled"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "veli",
+   "metin": "Send report cards to parents in bulk: via WhatsApp, email, SMS, Telegram or Viber. With a ready message, move to the next parent in one click.",
+   "baslik": [
+    "SEND",
+    "in one click",
+    "TO PARENTS"
+   ],
+   "ust": "06 · PARENT MESSAGING",
+   "isaret": [
+    {
+     "etiket": "How many sent?",
+     "kelime": "in bulk"
+    },
+    {
+     "etiket": "Delivery method",
+     "kelime": "WhatsApp"
+    },
+    {
+     "etiket": "Next",
+     "kelime": "next parent"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "istatistik",
+   "metin": "Overall analysis shows every class at a glance. Overall success, median, standard deviation and participation, all together.",
+   "baslik": [
+    "EVERY",
+    "CLASS",
+    "at a glance"
+   ],
+   "ust": "07 · OVERALL ANALYSIS",
+   "isaret": [
+    {
+     "etiket": "Overall success",
+     "kelime": "every class"
+    },
+    {
+     "etiket": "Median · SD · turnout",
+     "kelime": "median"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "donem",
+   "metin": "The end-of-term report calculates the weighted term grade for you. It also creates outcome report cards and tracking charts in one click.",
+   "baslik": [
+    "TERM GRADES",
+    "and",
+    "OUTCOME REPORTS"
+   ],
+   "ust": "08 · END-OF-TERM REPORT",
+   "isaret": [
+    {
+     "etiket": "Term 1 · 2 · full year",
+     "kelime": "weighted"
+    },
+    {
+     "etiket": "Report cards & charts",
+     "kelime": "outcome report cards"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kapanis",
+   "metin": "Download Netice for Windows and Mac now. Try it free for fourteen days; no sign-up needed.",
+   "baslik": [
+    "DOWNLOAD",
+    "now"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Windows",
+    "Mac",
+    "14 days free"
+   ],
+   "etiket_kelime": [
+    "Windows",
+    "Mac",
+    "fourteen days"
+   ]
+  }
+ ]
+}

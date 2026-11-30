@@ -88,6 +88,11 @@ def cevir(dil, tr):
     if msg.stop_reason in ('refusal', 'max_tokens'):
         raise SystemExit(f'{dil}: çeviri tamamlanamadı ({msg.stop_reason})')
     gelen = {s['kare']: s for s in json.loads(next(b.text for b in msg.content if b.type == 'text'))['sahneler']}
+    return uygula(dil, tr, gelen)
+
+
+def uygula(dil, tr, gelen):
+    """gelen: {kare: {metin, baslik, ust, isaret[{etiket, kelime}], etiketler, etiket_kelime}}"""
     out = copy.deepcopy(tr)
     out['dil'] = dil
     for sc in out['sahneler']:
@@ -122,9 +127,14 @@ def main():
         return
     elle = os.path.join(HERE, 'masaustu_ceviri', f'{dil}.json')
     if os.path.exists(elle):
-        json.dump(json.load(open(elle, encoding='utf-8')), open(cikti, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        print('elle düzeltilmiş çeviri:', elle)
-        return
+        e = json.load(open(elle, encoding='utf-8'))
+        if e.get('_kaynak_ozet') == ozet(tr):
+            # Elle yazılmış metinler, Türkçe yerleşim (hedefler) ile birleştirilir.
+            gelen = {g['kare']: g for g in e['sahneler']}
+            json.dump(uygula(dil, tr, gelen), open(cikti, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            print('elle yazılmış çeviri:', elle)
+            return
+        print('elle çeviri eski (Türkçe değişmiş), yeniden çevriliyor:', elle)
     asset = f'masaustu_v2_{dil}_{ozet(tr)}.json'
     if subprocess.run(['gh', 'release', 'download', RELEASE, '-p', asset, '-O', cikti, '--clobber'],
                       capture_output=True).returncode == 0:

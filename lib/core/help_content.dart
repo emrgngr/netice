@@ -31,6 +31,13 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('"Kurum bilgileri"ni açın; kurum türünü (okul, üniversite, Polis Akademisi, askerî okul, kurs…) seçin, kurum adını, ders, öğretmen ve amir bilgilerini yazın.'),
       tr('"Resmi yazı başlığı" açıksa tüm PDF raporların başında kurumunuzun resmi başlığı ve sonunda imza alanı çıkar. Türkiye dışında "Türkiye resmi yazı biçimi"ni kapatın.'),
     ]),
+    GuideTopic(tr('Akıllı telefon kullanılmayan kurumlar'), [
+      tr('Askerî okullar, polis akademisi, polis meslek yüksekokulları ve jandarma okullarında Netice\'nin bütün işleri bilgisayardan yapılır; öğretmen ya da öğrenci için telefon gerekmez.'),
+      tr('Kurum bilgileri\'nde kurum türünü Polis Akademisi ya da askerî okul seçin. Jandarma Okulları gibi hazır başlıklar, rütbeler ve bölük, takım gibi grup adları gelir.'),
+      tr('Optik formları kurumun tarayıcısında çok sayfalı PDF olarak tarayın; bilgisayardaki Netice her sayfayı ayrı kâğıt olarak okur.'),
+      tr('Sonuçları "Toplu belge çıktısı" ile tek PDF olarak yazdırıp elden dağıtın: karne, işaretli kâğıt, değerlendirme kâğıdı.'),
+      tr('Netice\'yi Windows yüklü akıllı tahtada ya da tahtaya bağlı bilgisayarda açın; Analiz sekmesindeki soru soru başarıyı isim göstermeden sınıfla birlikte inceleyin.'),
+    ], tip: tr('Netice internet ve hesap istemez; veriler kurumun bilgisayarında kalır. İnternete kapalı ağlarda da çalışır.')),
     GuideTopic(tr('Öğrencileri ekleyin'), [
       tr('Alttaki "Sınıflar" sekmesine geçin.'),
       tr('Tek tek eklemek için "+" düğmesini, toplu eklemek için "Excel / PDF aktar"ı kullanın.'),
@@ -38,6 +45,11 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Excel\'in yeni (.xlsx) ve eski (.xls) dosyaları, LibreOffice (.ods), CSV, PDF ve Word listeleri okunur.'),
       tr('Bütün sınıflar tek dosyada olabilir: Excel\'in her sayfası ya da PDF\'teki her "9. Sınıf / A Şubesi" başlığı ayrı sınıfa yazılır. Sınıf, sayfanın adından da alınır (ör. 9-A).'),
     ], tip: tr('Okul numarası doğru girilirse kâğıtlar öğrenciyle kendiliğinden eşleşir.')),
+    GuideTopic(tr('Aradığınızı hemen bulun'), [
+      tr('Ana sayfanın en üstündeki arama kutusuna bir öğrencinin, sınavın, sorunun ya da özelliğin adını yazın.'),
+      tr('Sonuca dokunduğunuzda Netice sizi doğrudan o sayfaya götürür.'),
+      tr('Bilgisayarda arama kutusu Ctrl+F (Mac\'te ⌘+F) ile açılır.'),
+    ]),
     GuideTopic(tr('Örnek verileri silin'), [
       tr('Uygulama ilk açılışta örnek bir sınıf ve sınav gösterir.'),
       tr('Kendi verilerinizle çalışmaya başlamadan önce Ayarlar > "Örnek verileri sil" ile temizleyin.'),
@@ -80,7 +92,14 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Sınav ekranında "Form yazdır"a dokunun.'),
       tr('"İsimli öğrenci formları" her öğrenci için adı ve numarası basılı bir sayfa üretir; "Boş öğrenci formu" ile istediğiniz kadar boş kâğıt alırsınız.'),
       tr('A4 kâğıda, ölçeklendirme yapmadan (gerçek boyut / %100) yazdırın.'),
+      tr('Kütüphane › Logolar\'a logo yüklediyseniz "Kurum logosunu bas" ile formun üst bandına kurum adıyla birlikte basılır; okumayı etkilemez.'),
     ], tip: tr('Formun sol kenarındaki kareler makine kodudur (barkod). Sınavı ve öğrenciyi tanıtır; üzerine yazmayın.')),
+    GuideTopic(tr('Toplu optik form'), [
+      tr('Form yazdır penceresindeki "Toplu optik form" kartına ya da ana sayfadaki "Son sınavlar" başlığının yanındaki yazıcı simgesine dokunun.'),
+      tr('Formu basılacak dersleri (sınavları) ve sınıfları seçin.'),
+      tr('"Diğer seçenekler"de sıralamayı (sınıfa, derse ya da öğrenciye göre), ayırıcı sayfayı ve teslim listesini, yedek boş formu, çift yüzlü baskıyı ve yalnız kâğıdı okutulmamış öğrencileri seçin.'),
+      tr('"Önizle ve yazdır" bütün formları sırayla tek PDF\'te verir.'),
+    ], tip: tr('Dersi olmayan bir sınıfı seçerseniz sınav o sınıf için ortak sınav olarak açılır; kâğıtlar yine doğru sınıfa okunur.')),
     GuideTopic(tr('Cevap anahtarı formu'), [
       tr('"Cevap anahtarı" seçeneği doğru cevapları işaretlenmiş bir form ve okunaklı bir liste verir.'),
       tr('"Boş cevap anahtarı formu"nu elle doldurup Sınav ayarlarındaki "Anahtarı fotoğraftan oku" ile uygulamaya aktarabilirsiniz.'),
@@ -95,6 +114,19 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Sonuç ekranında kâğıdı okutulmamış öğrenciler ayrıca listelenir.'),
       tr('Okuma gecikirse ekranın üstündeki sarı ampullü ipucuna bakın: "Biraz yaklaşın", "Telefonu kâğıda paralel tutun", "Işık yansıyor", "Ortam karanlık · feneri açın" gibi.'),
     ], tip: tr('Gölge düşürmemeye çalışın; gün ışığı veya tavan ışığı en iyisidir.')),
+    GuideTopic(tr('Tüm sınıfları toplu okutun'), [
+      tr('Aynı sınavı birden çok sınıfa verdiyseniz "Okut"a bastığınızda Netice nasıl okutmak istediğinizi sorar.'),
+      tr('"Tüm sınıfları toplu okut" ile bütün sınıfların kâğıtlarını karışık okutun; her kâğıt öğrenci numarasından, şubesinden, kimlik numarasından ya da adından doğru sınıfa yerleşir.'),
+      tr('"Sınıfları seçerek okut" yalnız seçtiğiniz sınıfları, "Yalnız … sınıfını okut" yalnız açık sınıfı okutur.'),
+      tr('Sınıfı bulunamayan bir kâğıt olursa "Kâğıt kimin?" penceresinden öğrenciyi seçin.'),
+      tr('Soru sayısı farklı derslerin formları tek PDF\'te karışık olsa da her kâğıt kendi dersine ve sınıfına yerleşir. PDF sayfaları aynı anda birkaç tane okunduğu için tarama hızlı biter.'),
+    ], tip: tr('"Seçimimi hatırla" işaretlenirse bir daha sorulmaz. Ayarlar > Okuma bölümünden değiştirebilirsiniz.')),
+    GuideTopic(tr('Telefonla okutun, bilgisayara düşsün'), [
+      tr('Bilgisayarda sınavı açın, "Kâğıt okut" ekranında "Telefondan al"a basın; ekranda 4 haneli bir kod çıkar.'),
+      tr('Telefonda ana sayfadaki "Okut"a dokunun ve listenin altındaki "Bilgisayara okut"u seçin.'),
+      tr('Listede bilgisayara dokunup kodu yazın. Görünmezse "Adresi elle yaz" ile bilgisayardaki adresi girin.'),
+      tr('Kâğıtları telefonun kamerasına gösterin; her sonuç anında bilgisayardaki sınava düşer.'),
+    ], tip: tr('Telefon ile bilgisayar aynı Wi-Fi ağında olmalıdır. İnternet, hesap ya da dosya aktarma gerekmez.')),
     GuideTopic(tr('Fotoğraf veya PDF\'ten okuma'), [
       tr('Bilgisayarda "PDF / tarama yükle" ile tarayıcıdan aldığınız çok sayfalı PDF\'i veya fotoğrafları seçin.'),
       tr('Her sayfa ayrı bir kâğıt olarak okunur.'),
@@ -114,8 +146,38 @@ List<GuideSection> get guideSections => <GuideSection>[
     ]),
     GuideTopic(tr('Öğrenci karnesi ve veliye gönderme'), [
       tr('Sonuç listesinde bir öğrenciye dokunun.'),
-      tr('"Karneyi önizle" ile PDF karnesini görün, "Karneyi veliye gönder" ile WhatsApp, e-posta veya başka bir uygulamayla paylaşın.'),
+      tr('"Karneyi önizle" ile PDF karnesini görün, "Karneyi veliye gönder" ile gönderim yolunu seçin: WhatsApp, e-posta, SMS, Telegram, Viber, LINE, paylaşım menüsü ya da PDF kaydet.'),
+      tr('Bütün sınıf için sınav ekranındaki menüden "Velilere toplu gönder"i açın. "Sıradaki" her veliye kendi çocuğunun karnesini hazır mesajla açar; gönderip döndüğünüzde sıradaki kendiliğinden açılır.'),
+      tr('Veli telefonu, 2. veli telefonu ve veli e-postasını öğrenciyi düzenleyerek ya da Excel sütunlarıyla girin. Mesajı "Mesajı düzenle" ile kendi şablonunuza çevirebilirsiniz.'),
       tr('Tüm sınıfın karnelerini tek PDF olarak almak için sınav ekranındaki "Öğrenci karnesi"ni kullanın.'),
+    ]),
+    GuideTopic(tr('Toplu belge çıktısı'), [
+      tr('Sınav ekranındaki üç nokta menüsünden "Toplu belge çıktısı"nı ya da Sonuçlar listesinin üstündeki "Toplu çıktı"yı açın.'),
+      tr('Hangi belgelerin çıkacağını işaretleyin: karne, öğrenci geçmişi ve gelişimi, işaretli kâğıt, cevap çizelgesi, tekrar testi, değerlendirme kâğıdı, dönem karnesi, tebrik belgesi.'),
+      tr('Öğrencileri ve sıralamayı (numara, ad, soyad, puan) seçin; belgeler öğrenci öğrenci ya da belge belge dizilebilir.'),
+      tr('Hepsini tek PDF olarak yazdırın, kaydedin ya da paylaşın. İsterseniz her öğrenci ayrı PDF olarak tek ZIP dosyasında gelir.'),
+    ], tip: tr('"Çift taraflı baskıya hazırla" ile her öğrencinin belgeleri yeni yaprakta başlar; kâğıtlar karışmaz.')),
+    GuideTopic(tr('Sonuçlarım karekodu'), [
+      tr('Sınav ekranındaki menüden Sonuçlarım karekodu\'nu açın. Her öğrenci kendi sonucunu taşıyan şifreli bir karekod alır; sonuç hiçbir sunucuya gönderilmez.'),
+      tr('Öğrencinin sonucu neyle açacağını seçin: kişisel şifre, okul numarası, veli telefonunun ya da kimlik numarasının son 4 hanesi ya da sınıfa ortak şifre.'),
+      tr('Süreyi ve görünecek bilgileri (puan, net, sıra, kazanım…) seçtikten sonra karekod kartlarını önizleyin; sayfada 8 kart, 4 büyük kart ya da her öğrenciye bir sayfa.'),
+      tr('Kartları yazdırın ya da PDF olarak kaydedin. Bağlantı listesi, karekod bağlantılarını Excel dosyası olarak verir.'),
+    ], tip: tr('Öğrenci ya da veli karekodu telefon kamerasıyla okutur; sonuç neticeoptik.com/sonuc sayfasında ya da Netice uygulamasında Profil › Sonuçlarım\'da açılır. Hesap gerekmez.')),
+    GuideTopic(tr('Telefonsuz sonuç dağıtımı'), [
+      tr('Öğrencilerin akıllı telefon kullanmadığı askerî okul, polis ve jandarma okulları için. Sınav menüsünden Telefonsuz sonuç dağıtımı\'nı açın; her öğrenciye bu sınava özel bir sonuç kodu verilir.'),
+      tr('Her öğrencinin adı ve sonuç kodu yazılı kartları basıp kesin, elden dağıtın.'),
+      tr('Adı dışta, sonucu içeride kalan fişi katlayıp kenarlarından yapıştırın.'),
+      tr('Ad yazmayan listeyi panoya asın ya da projeksiyonda gösterin; öğrenci kendini kodunun son 4 karakteriyle bulur.'),
+    ], tip: tr('Sonuç köşesi ve akıllı tahtada öğrenci kodunu yazar, yalnız kendi sonucunu görür; ekran kendiliğinden kapanır. Tam ekrandan çıkmak için eğitmen şifresi koyabilirsiniz. İnternet ve sunucu gerekmez.')),
+    GuideTopic(tr('Sınav menüsündeki diğer işler'), [
+      tr('Sınav ekranının sağ üstündeki üç nokta menüsünde raporların yanında hazır işler de vardır.'),
+      tr('"Classroom / Moodle\'a aktar" notları Google Classroom ya da Moodle\'ın içe aktarabildiği dosyaya kaydeder.'),
+      tr('"Kişiye özel tekrar testi" her öğrenciye kendi yanlışlarına benzer sorulardan bir test hazırlar; "Eşdeğer telafi sınavı" sınava giremeyenler için aynı konu ve zorlukta yeni bir sınav kurar.'),
+      tr('Sonuç etiketi, öğretim önerileri ve öğrenci değerlendirme kâğıdı da bu menüdedir.'),
+    ]),
+    GuideTopic(tr('Raporları yakınlaştırın'), [
+      tr('Bütün rapor, karne ve belge önizlemelerinde sağ alt köşedeki + ve − düğmeleriyle yakınlaştırıp uzaklaştırın.'),
+      tr('Telefonda iki parmakla ya da çift dokunarak, bilgisayarda Ctrl + fare tekerleği ya da Ctrl + / − / 0 ile de yakınlaştırabilirsiniz.'),
     ]),
     GuideTopic(tr('Excel ve e-Okul'), [
       tr('"Excel" tüm sonuçları, soru ve kazanım ayrıntılarıyla Excel\'in açabildiği bir dosyaya kaydeder.'),
@@ -152,6 +214,12 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Çok sayıda soru için "Excel şablonunu indir"i doldurup "Excel\'den aktar" ile tek seferde ekleyin.'),
       tr('Her soruya ders, sınıf, konu ve kolay / orta / zor etiketi verin; süzgeçler ve otomatik seçim bunlarla çalışır.'),
     ], tip: tr('Banka tamamen bu cihazda saklanır. Başka cihaza ya da meslektaşınıza "Banka paketini paylaş" ile aktarabilirsiniz.')),
+    GuideTopic(tr('Klasörlerle düzenleyin'), [
+      tr('Kütüphane › Notlar ya da Sorular sekmesinde ekle düğmesinden "Yeni klasör"ü seçin ve klasöre ad verin (ör. 1. Hafta · Kuvvet ve Hareket).'),
+      tr('Üstteki klasör şeridinden bir klasöre dokununca yalnız onun içindekiler görünür; o sırada eklediğiniz not ya da soru da o klasöre girer.'),
+      tr('Notları ya da soruları seçip başka klasöre taşıyabilirsiniz. Klasörün adını değiştirmek ya da silmek için üç nokta menüsünü kullanın.'),
+      tr('Birden çok PDF ya da Word belgesini aynı anda ekleyebilirsiniz; "her belgeye ayrı klasör" ile her belge kendi klasörüne yerleşir.'),
+    ], tip: tr('Ders notlarının ve soru bankasının klasörleri ayrıdır. Klasörü silerken içindekileri kütüphanede bırakabilirsiniz.')),
     GuideTopic(tr('Konu özeti ve hap bilgi ekleyin'), [
       tr('Kütüphane › Notlar sekmesinde "Not ekle"ye dokunun.'),
       tr('Hap bilgi kısa bir kural ya da formüldür; konu özeti daha uzun ders notudur.'),
@@ -161,6 +229,7 @@ List<GuideSection> get guideSections => <GuideSection>[
     GuideTopic(tr('Nottan soru üretin (yapay zekâ)'), [
       tr('Kütüphane › Notlar\'da bir notu açın ve "Bu nottan soru üret"e dokunun.'),
       tr('Soru sayısını, şık sayısını, zorluğu ve soru türlerini seçin. İlkokul notlarında "Çocuklar için (ilkokul)" kendiliğinden açılır.'),
+      tr('Zorlukta "Yüzdeyle"yi seçerseniz kolay, orta ve zor oranlarını yazarsınız; sorular bu oranla üretilir ve zorluklarıyla etiketlenir.'),
       tr('Yapay zekâ sorular, doğru cevaplar ve kısa çözümler önerir. Her soruyu kontrol edin, gerekirse düzenleyin ve beğendiklerinizi bankaya ekleyin.'),
       tr('Bu özellik internet kullanır; notun metni yalnız soru üretmek için gönderilir ve saklanmaz.'),
     ], tip: tr('Ücretsiz denemede toplam 20 soru, Netice Pro\'da ayda 50, Pro + Yapay Zekâ\'da ayda 300 soru hakkınız vardır. Hak bitince ek soru paketi alabilirsiniz.')),
@@ -173,10 +242,28 @@ List<GuideSection> get guideSections => <GuideSection>[
     GuideTopic(tr('Soru kitapçığı oluşturun'), [
       tr('Kütüphane › Kitapçıklar sekmesinde "Yeni kitapçık"a dokunun.'),
       tr('Soruları "Bankadan seç" ile tek tek ya da "Otomatik seç" ile sayı ve kolay / orta / zor oranı vererek seçin; sürükleyerek sıralayın.'),
+      tr('"Ders notlarından" ile kütüphanedeki notlarınızı seçin: konularındaki soruları ekleyin, nottan yeni soru üretin ya da notu kitapçığın sonuna koyun.'),
       tr('"Görünüm" adımında resmi başlık, süre, yönerge, tek / iki sütun, yazı boyutu ve kâğıt boyutunu ayarlayın.'),
       tr('"Kitapçık" adımında A–H arası kitapçık sayısını, soruların ve şıkların karışmasını, puanlamayı ve cevap anahtarı, çözümlü kitapçık, hap bilgi eki gibi ekleri seçin.'),
       tr('"Önizleme"de PDF\'i yazdırın ya da paylaşın, sonra "Sınav oluştur" ile sınavı sınıflarınız için tek dokunuşla açın.'),
     ], tip: tr('"Sınav oluştur" cevap anahtarını, kitapçık sıralarını, karışan şıkları ve konuları kendisi girer. Optik formu sınav ekranındaki "Form yazdır" ile basın.')),
+    GuideTopic(tr('Zorluk yüzdesi ve birden fazla ders'), [
+      tr('"Otomatik seç" penceresinde kolay, orta ve zor için yüzde yazın; toplam %100 olmalı. Soru sayısı bu oranla paylaştırılır.'),
+      tr('Hazır oranlarla tek dokunuşta doldurun: Dengeli 30/50/20, Kolay ağırlıklı 50/40/10, Seçici 20/40/40 ya da Eşit.'),
+      tr('"Birden fazla ders" seçerseniz her dersten kaç soru olacağını ayrı ayrı yazarsınız.'),
+      tr('"Her derse ayrı zorluk oranı"nı açarak her derse kendi kolay/orta/zor yüzdesini verin. Kapalıysa aynı oran bütün derslere uygulanır.'),
+    ]),
+    GuideTopic(tr('Kapak, logo ve yazı tipi'), [
+      tr('Kitapçık sihirbazının "Görünüm" adımında "Kapak sayfası"nı açın.'),
+      tr('Kapak tasarımını seçin: Sade, Resmî, Modern, Sınav merkezi, Akademi / Kurum, Üniversite ya da Çocuk dostu.'),
+      tr('"Kurum logosu"ndan kütüphanedeki logolarınızdan birini seçin; logo kapağa ve ilk sayfa başlığına basılır.'),
+      tr('Aynı adımda yazı tipini ve soru, başlık puntosunu seçin. Yeni kitapçık son seçtiğiniz kapağı ve logoyu hatırlar.'),
+    ]),
+    GuideTopic(tr('Kurum logosu yükleyin'), [
+      tr('Kütüphane › Logolar sekmesinde "Logo yükle"ye dokunun ve okulunuzun, kursunuzun ya da akademinizin logosunu (PNG, JPG) seçin.'),
+      tr('Yıldızlı "Varsayılan logo" yeni kitapçıklarda ve optik formlarda kendiliğinden kullanılır.'),
+      tr('Üç nokta menüsünden logonun adını değiştirin, varsayılan yapın ya da silin. Daha önce basılmış kitapçıklar etkilenmez.'),
+    ]),
     GuideTopic(tr('Analiz ve hap bilgi önerileri'), [
       tr('Kütüphane › Analiz sekmesinde zorluk dağılımını ve hangi konuda kaç soru ve not olduğunu görürsünüz.'),
       tr('Bankadan yapılan sınavlar okutuldukça her sorunun gerçek zorluğu hesaplanır; etiketi yanlış olanları tek dokunuşla güncelleyebilirsiniz.'),
@@ -210,8 +297,13 @@ List<GuideSection> get guideSections => <GuideSection>[
   GuideSection(tr('Silme ve düzeltme'), 'fix', [
     GuideTopic(tr('Sınavları seçip silin'), [
       tr('Ana sayfayı aşağı kaydırın ve "Son sınavlar" bölümündeki "Seç ve sil"e dokunun. Bir sınav kartına uzun basarak da seçmeye başlayabilirsiniz.'),
-      tr('Silmek istediğiniz sınavlara dokunun ya da "Tümünü seç"i kullanın.'),
+      tr('Her kartın köşesinde bir seçim dairesi çıkar. Silmek istediğiniz sınavlara dokunun ya da "Tümünü seç"i kullanın.'),
       tr('Çöp kutusuna dokunup onaylayın. Öğrencileriniz ve sınıflarınız silinmez.'),
+    ], tip: tr('Yanlışlıkla silerseniz altta beliren "Geri al" düğmesine 6 saniye içinde dokunun.')),
+    GuideTopic(tr('Başka listelerde toplu seçip silin'), [
+      tr('Aynı seçme düzeni öğrenci listelerinde, okunan kâğıtlarda, şablonlarda, kitapçıklarda, kazanım listelerinde ve kütüphane notlarında da vardır: "Seç ve sil"e dokunun ya da bir öğeye uzun basın.'),
+      tr('Silmeden önce Netice birlikte silinecekleri (ör. öğrencinin kâğıtları) ve yerinde kalacakları gösterir.'),
+      tr('Bilgisayarda Ctrl+A hepsini seçer, Delete seçilenleri siler, Esc seçimden çıkar.'),
     ], tip: tr('Yanlışlıkla silerseniz altta beliren "Geri al" düğmesine 6 saniye içinde dokunun.')),
     GuideTopic(tr('Bir kâğıdı silin veya yeniden okutun'), [
       tr('Sonuçlar listesinde öğrenciye dokunun.'),
@@ -223,7 +315,26 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Eşleşmeyen kâğıtta öğrenciyi listeden seçin.'),
     ]),
   ]),
-  GuideSection(tr('Verileriniz'), 'data', [
+  GuideSection(tr('Ayarlar ve verileriniz'), 'data', [
+    GuideTopic(tr('Yazı tipi ve punto'), [
+      tr('Ayarlar > Görünüm\'de "Yazı tipi"nden uygulamanın yazısını seçin. 68 hazır yazı tipi vardır; "Tümünü göster" ile hepsini görürsünüz.'),
+      tr('Kütüphane düğmesiyle toplam 1.800\'den fazla yazı tipini dile ve gruba göre arayın; indirdiğiniz yazı internetsiz de çalışır.'),
+      tr('"Yazı boyutu" bütün ekranlardaki yazıları büyütür ya da küçültür. "Belgelerin yazı tipi" kitapçık, rapor, karne ve Word belgelerine geçer.'),
+      tr('Resmî başlığın ve imzanın yazı stilini Kurum bilgileri\'nden, soru puntosunu kitapçık oluştururken seçersiniz.'),
+    ]),
+    GuideTopic(tr('Belgelerdeki mağaza rozetleri'), [
+      tr('Raporların, karnelerin, kitapçıkların ve optik formların altında resmî mağaza rozetleri ve indirme karekodu bulunur. Belgeyi gören meslektaşlarınız Netice\'yi buradan indirebilir.'),
+      tr('Ayarlar > Belgeler > "Belgelerdeki mağaza rozetleri"nden nerede görüneceğini (raporlar, optik formlar, Word), mağazaları, karekodu, şerit görünümünü ve rozet boyunu seçin.'),
+      tr('Ücretsiz sürümde rozetler açık kalır; Netice Pro ile kapatabilirsiniz.'),
+    ]),
+    GuideTopic(tr('Çalışırken müzik dinleyin'), [
+      tr('Profil\'deki ya da Ayarlar > Ses\'teki "Müzik"e dokunun. Müzik varsayılan olarak kapalıdır.'),
+      tr('Batı klasik müziği ve klasik Türk müziğinden bir parçaya dokunun ya da "Karışık çal"ı kullanın.'),
+      tr('Müzik çalarken uygulamada gezinebilirsiniz; ekranın altındaki küçük çalardan duraklatın ya da kapatın.'),
+      tr('"Yeni çalma listesi" ile kendi listelerinizi oluşturun. Parçaların yanındaki ⋮ düğmesinden listeye ekleyin, sıralayın ve "Bu listeyi çal"a dokunun.'),
+      tr('"Telifsiz müzik bul" Wikimedia Commons\'taki telifsiz kayıtlarda konuya göre arar. "Otomatik bul ve ekle" bir konudan 8 parça bulup aynı adlı listeye koyar.'),
+      tr('Bir parça ilk çalışında cihaza iner, sonra internetsiz de çalar. Tüm kayıtlar telifsizdir.'),
+    ]),
     GuideTopic(tr('Yedekleme'), [
       tr('Netice çevrimdışı çalışır; verilerinizi yalnızca bu telefonda (veya bilgisayarda) saklar, internete göndermez.'),
       tr('Uygulama her gün kendiliğinden bir yedek alır (son 14 gün).'),
@@ -269,6 +380,8 @@ List<Faq> get faqs => <Faq>[
       tr('Profil > Kurum bilgileri ekranından kurum adını ve diğer bilgileri girin. "Resmi yazı başlığı" açıksa tüm PDF\'lerde resmi başlık çıkar.')),
   Faq(tr('Raporlar'), tr('Polis Akademisi, askerî okul ya da üniversitede kullanılabilir mi?'),
       tr('Evet. Profil > Kurum bilgileri ekranında kurum türünü seçin (üniversite, Polis Akademisi, askerî okul, kurs…). Başlık, amir ve öğretmen unvanları ile grup adı (sınıf, bölük, takım, grup) buna göre gelir; hepsini değiştirebilirsiniz. Başka ülkelerde "Türkiye resmi yazı biçimi"ni kapatın.')),
+  Faq(tr('Raporlar'), tr('Öğrencilerimiz akıllı telefon kullanmıyor (askerî okul, polis, jandarma). Netice yine işe yarar mı?'),
+      tr('Evet. Netice\'nin bütün işleri Windows ya da Mac bilgisayardan yapılır. Formları kurumun tarayıcısında PDF olarak tarayıp bilgisayarda toplu okutun, sonuçları "Toplu belge çıktısı" ile yazdırıp elden dağıtın, analizi akıllı tahtada isim göstermeden sınıfla inceleyin. İnternet ve hesap gerekmez.')),
   Faq(tr('Raporlar'), tr('Ülkemin not sistemi farklı. Değiştirebilir miyim?'),
       tr('Evet. Ayarlar > "Not sistemi"nden hazır sistemlerden birini seçin ya da düzeylerin adını ve alt sınırlarını kendiniz girin. Karneler ve raporlar bu sisteme göre hazırlanır.')),
   Faq(tr('Raporlar'), tr('Karneyi veliye nasıl gönderirim?'),

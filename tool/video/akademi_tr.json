@@ -38,9 +38,9 @@
    "ad": "Soru bankası ve kitapçık",
    "simge": "library",
    "ogrenecekler": [
-    "Soru yazmak ve sayfadan kesmek",
+    "Soru yazmak, sayfadan kesmek, klasörlemek",
     "Ders notundan yapay zekâ ile soru",
-    "Kitapçık ve cevap anahtarı hazırlamak"
+    "Kapaklı kitapçık ve cevap anahtarı"
    ]
   },
   {
@@ -48,7 +48,7 @@
    "ad": "Formları yazdırma",
    "simge": "print",
    "ogrenecekler": [
-    "İsimli optik form",
+    "İsimli ve toplu optik form",
     "Kısa quiz formu",
     "Yayınevi formunu tanıtmak"
    ]
@@ -59,8 +59,8 @@
    "simge": "scan",
    "ogrenecekler": [
     "Kamerayla seri okuma",
-    "Okunan kâğıdın kontrolü",
-    "Taranmış PDF ve fotoğraflar"
+    "Tüm sınıfları toplu okutma",
+    "Telefonla okutup bilgisayara aktarma"
    ]
   },
   {
@@ -79,7 +79,7 @@
    "simge": "parents",
    "ogrenecekler": [
     "Öğrenci karnesi ve gelişim",
-    "Değerlendirme kâğıdı ve etiketler",
+    "Toplu belge çıktısı",
     "Veliye gönderme ve çalışma grupları"
    ]
   },
@@ -119,7 +119,7 @@
    "simge": "data",
    "ogrenecekler": [
     "Windows ve Mac programı",
-    "Yedekleme ve geri yükleme",
+    "Yedekleme, yazı tipi ve müzik",
     "Silme, düzeltme ve gizlilik"
    ]
   },
@@ -411,6 +411,20 @@
    "metin": "Notlar sekmesinde ders notlarınızı ve kısa hap bilgileri saklayın. Elle yazabilir, PDF ya da Word belgesinden aktarabilir, kitap sayfasının fotoğrafını çekebilirsiniz. Notun konusunu sınavdaki konu adıyla aynı yazarsanız, Netice o konuda zayıf kalan öğrencilere bu notu karnelerinde önerir."
   },
   {
+   "id": "klasor",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Klasörlerle düzenleyin",
+   "adimlar": [
+    "Konuya, haftaya ya da üniteye göre klasör",
+    "Klasöre dokunun: yalnız onun içindekiler",
+    "Birden çok belgeyi aynı anda ekleyin"
+   ],
+   "ekran": "k_klasor",
+   "hedef": 0,
+   "metin": "Notlarınız ve sorularınız çoğaldıkça klasörlere ayırın. Ekle düğmesinden Yeni klasör'ü seçin ve klasöre bir ad verin; örneğin birinci hafta ya da Kuvvet ve Hareket. Üstteki klasör şeridinden bir klasöre dokunduğunuzda yalnız onun içindekiler görünür ve yeni eklediğiniz not da oraya girer. Birden çok PDF ya da Word belgesini aynı anda ekleyip her birini kendi klasörüne yerleştirebilirsiniz."
+  },
+  {
    "id": "yz_soru",
    "tur": "ekran",
    "bolum": 4,
@@ -437,6 +451,34 @@
    "ekran": "k_sihirbaz",
    "hedef": 1,
    "metin": "Kitapçıklar sekmesinde Yeni kitapçık'a dokunun. Sihirbaz üç adımdır. Sorular adımında soruları bankadan tek tek seçin ya da sayı ve kolay, orta, zor oranı verip otomatik seçtirin. Görünüm adımında başlığı, süreyi ve sütun düzenini, Kitapçık adımında da kitapçık türlerini ve ekleri belirleyin."
+  },
+  {
+   "id": "zorluk_yuzde",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Zorluk yüzdesini siz belirleyin",
+   "adimlar": [
+    "Kolay, orta, zor için yüzde",
+    "Hazır oranlar: Dengeli 30/50/20",
+    "Birden fazla derste her dersin soru sayısı"
+   ],
+   "ekran": "k_zorluk_yuzde",
+   "hedef": 0,
+   "metin": "Otomatik seç penceresinde kolay, orta ve zor soruların oranını yüzde olarak yazın; toplam yüzde yüz olmalı. İsterseniz Dengeli, Kolay ağırlıklı ya da Seçici gibi hazır oranlardan birine dokunun. Birden fazla ders seçerseniz her dersten kaç soru olacağını ayrı ayrı yazarsınız. Ders notlarından seçeneğiyle de kütüphanedeki notlarınızın konularından soru ekleyebilirsiniz. Birden fazla derste her derse ayrı zorluk oranı da verebilirsiniz."
+  },
+  {
+   "id": "kitapcik_kapak",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Kapak, logo ve yazı tipi",
+   "adimlar": [
+    "Yedi kapak tasarımı",
+    "Kurum logosu kapakta ve başlıkta",
+    "Yazı tipi ve punto seçimi"
+   ],
+   "ekran": "k_kapak",
+   "hedef": 0,
+   "metin": "Görünüm adımında Kapak sayfası'nı açın. Sade, Resmî, Modern, Sınav merkezi, Akademi, Üniversite ve Çocuk dostu olmak üzere yedi kapak tasarımı var. Kurum logosunu seçtiğinizde logo hem kapağa hem ilk sayfanın başlığına basılır. Aynı adımda yazı tipini ve soru puntosunu da belirlersiniz."
   },
   {
    "id": "kitapcik_pdf",
@@ -494,6 +536,20 @@
    "metin": "Kitapçıkla birlikte öğretmen nüshası olarak ayrıntılı bir cevap anahtarı da gelir. Zorluk dağılımını ve şıkların dengesini, soruların konulara göre dağılımını, her sorunun doğru cevabını, zorluğunu ve konusunu tek sayfada görürsünüz. Sınav oluştur dediğinizde bu anahtar sınava kendiliğinden girer."
   },
   {
+   "id": "logolar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Kurum logonuzu bir kez yükleyin",
+   "adimlar": [
+    "Kütüphane › Logolar",
+    "Varsayılan logo kendiliğinden kullanılır",
+    "Optik forma da basılabilir"
+   ],
+   "ekran": "k_logolar",
+   "hedef": 0,
+   "metin": "Kütüphane'nin Logolar sekmesinde okulunuzun, kursunuzun ya da akademinizin logosunu bir kez yükleyin. Yıldızlı varsayılan logo yeni kitapçıklarda kendiliğinden kullanılır. Form yazdırırken Kurum logosunu bas'ı açarsanız logo optik formun üst bandına da basılır; okumayı etkilemez."
+  },
+  {
    "id": "b5",
    "tur": "bolum",
    "bolum": 5,
@@ -512,6 +568,20 @@
    "ekran": "05_form_yazdir",
    "hedef": 0,
    "metin": "Sınav ekranının sağ üstündeki menüden Form yazdır'ı seçin. İsimli öğrenci formları her öğrenci için adı ve numarası basılmış ayrı bir sayfa üretir; boş öğrenci formu ile istediğiniz kadar boş kâğıt alırsınız. Formu A4 kâğıda, ölçeklendirmeden, yani yüzde yüz boyutta yazdırın."
+  },
+  {
+   "id": "toplu_form",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Bütün dersler, bütün sınıflar tek PDF",
+   "adimlar": [
+    "Dersleri ve sınıfları seçin",
+    "Sınıfa, derse ya da öğrenciye göre sıralama",
+    "Ayırıcı sayfa, teslim listesi, yedek form"
+   ],
+   "ekran": "k_toplu_form",
+   "hedef": 0,
+   "metin": "Deneme sınavlarında ya da dönem başında bütün derslerin formlarını tek seferde basmak için Toplu optik form'u kullanın. Dersleri ve sınıfları seçin; formlar sınıfa, derse ya da öğrenciye göre sıralanır. Her grubun başına sınıf ve ders adını, teslim listesini yazan bir ayırıcı sayfa ekleyebilir, yedek boş form da isteyebilirsiniz. Hepsi tek PDF'te gelir."
   },
   {
    "id": "optik_form",
@@ -715,6 +785,34 @@
    "ekran": "07_okut_ekrani",
    "hedef": 0,
    "metin": "Kâğıtları önceden fotoğrafladıysanız Galeriden seç ile hepsini birden seçin. Okulun tarayıcısından çıkan çok sayfalı bir PDF'iniz varsa Taranmış PDF ile yükleyin; her sayfa ayrı bir kâğıt olarak okunur. Bilgisayar programında da aynı şekilde toplu PDF okuyabilir, telefonla okuttuklarınızı Wi-Fi ile bilgisayara aktarabilirsiniz."
+  },
+  {
+   "id": "toplu_okut",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Tüm sınıfları toplu okutun",
+   "adimlar": [
+    "Okut: Netice nasıl okutacağınızı sorar",
+    "Karışık kâğıtlar doğru sınıfa yerleşir",
+    "Sınıfı bulunamayan kâğıt: Kâğıt kimin?"
+   ],
+   "ekran": "k_toplu_okut",
+   "hedef": 0,
+   "metin": "Aynı sınavı birden çok sınıfa verdiyseniz kâğıtları sınıf sınıf ayırmanız gerekmez. Okut'a bastığınızda Tüm sınıfları toplu okut'u seçin. Kâğıtları karışık okutun; her kâğıt öğrenci numarasından, şubesinden, kimlik numarasından ya da adından doğru sınıfa yerleşir. Sınıfı bulunamayan bir kâğıt olursa Netice size kâğıdın kime ait olduğunu sorar. Soru sayısı farklı derslerin formları tek PDF'te karışık olsa da her kâğıt kendi dersine yerleşir."
+  },
+  {
+   "id": "telefondan_al",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Telefonla okutun, bilgisayara düşsün",
+   "adimlar": [
+    "Bilgisayarda Telefondan al",
+    "Telefonda Okut › Bilgisayara okut",
+    "4 haneli kod, aynı Wi-Fi"
+   ],
+   "ekran": "k_bilgisayara_okut",
+   "hedef": 0,
+   "metin": "Sınavınız bilgisayardaysa kâğıtları yine telefonun kamerasıyla okutabilirsiniz. Bilgisayarda Kâğıt okut ekranında Telefondan al'a basın; ekranda dört haneli bir kod çıkar. Telefonda Okut'a dokunup Bilgisayara okut'u seçin, bilgisayarı listeden seçip kodu yazın. Okuttuğunuz her kâğıdın sonucu anında bilgisayardaki sınava düşer. İnternet ya da hesap gerekmez; ikisi aynı Wi-Fi ağında olmalıdır."
   },
   {
    "id": "kontrol",
@@ -980,17 +1078,59 @@
    "metin": "Öğrenci karnesi tek sayfada her şeyi anlatır. En üstte puan, sınıf sırası, yüzdelik dilim, doğru ve yanlış sayıları var. Sınıfla karşılaştırma bölümü öğrencinin sınıf ortalamasına ve en yüksek puana göre yerini gösterir. Kazanım başarısında öğrenci yeşil, sınıf lacivert çubukla yan yana durur. En altta her sorunun cevabı, gelişim notu ve tekrar etmesi önerilen sorular yer alır."
   },
   {
+   "id": "toplu_belge",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Bütün sınıfın belgeleri tek seferde",
+   "adimlar": [
+    "Belge türlerini seçin",
+    "Öğrencileri ve sıralamayı seçin",
+    "Tek PDF ya da öğrenci başına dosya"
+   ],
+   "ekran": "k_toplu_belge",
+   "hedef": 0,
+   "metin": "Toplu belge çıktısı, öğrenci kartındaki belgeleri bütün sınıf için sırayla hazırlar. Karne, gelişim sayfası, işaretli kâğıt, cevap çizelgesi, tekrar testi, değerlendirme kâğıdı ya da tebrik belgesinden istediklerinizi işaretleyin. Öğrencileri ve sıralamayı seçin. Hepsini tek PDF olarak yazdırabilir ya da her öğrenciyi ayrı dosya olarak alabilirsiniz; çift taraflı baskıda kâğıtlar karışmaz."
+  },
+  {
    "id": "veli",
    "tur": "masaustu",
    "bolum": 8,
    "baslik": "Karneyi veliye gönderin",
    "adimlar": [
-    "Karneyi veliye gönder",
-    "WhatsApp, e-posta ya da başka uygulama",
-    "Tüm sınıfa toplu gönderim"
+    "WhatsApp, e-posta, SMS, Telegram, Viber, LINE",
+    "Sıradaki veliye tek tıkla",
+    "Kendi mesaj şablonunuz"
    ],
    "ekran": "veli",
-   "metin": "Karneyi veliye gönder dediğinizde karne PDF olarak hazır bir mesajla birlikte WhatsApp, e-posta ya da istediğiniz uygulamayla paylaşılır. Velilere toplu gönder ile bütün sınıfın karnelerini sırayla, her veliye kendi çocuğununkini gönderirsiniz."
+   "metin": "Karneyi veliye gönder dediğinizde önce gönderim yolunu seçersiniz: WhatsApp, e-posta, SMS, Telegram, Viber, LINE ya da paylaşım menüsü. Karne PDF olarak hazır bir mesajla gider. Velilere toplu gönder ile bütün sınıfın karnelerini sırayla, her veliye kendi çocuğununkini gönderirsiniz; Sıradaki düğmesi bir sonraki veliyi açar. Mesajı kendi şablonunuza çevirebilir, veli telefonlarını ve e-postalarını Excel listesinden alabilirsiniz."
+  },
+  {
+   "id": "sonuclarim",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Sonuç karekodla öğrencinin telefonunda",
+   "adimlar": [
+    "Sonuç neyle açılsın: şifre, numara, veli telefonu",
+    "Süre ve görünecek bilgiler",
+    "Karekod kartlarını yazdırın"
+   ],
+   "ekran": "k_sonuclarim",
+   "hedef": 0,
+   "metin": "Öğrencilerin sonucunu kendi telefonunda görmesini isterseniz sınav menüsünden Sonuçlarım karekodu'nu açın. Önce sonucun neyle açılacağını seçin: her öğrenciye ayrı kişisel şifre, okul numarası, veli telefonunun ya da kimlik numarasının son dört hanesi ya da sınıfa ortak bir şifre. Sonra ne kadar süre açık kalacağını ve puan, net, sıra, kazanım gibi hangi bilgilerin görüneceğini belirleyin. Kartları yazdırıp dağıtın. Öğrenci ya da veli karekodu okuttuğunda sonuç neticeoptik.com/sonuc sayfasında ya da Netice uygulamasındaki Sonuçlarım bölümünde açılır. Sonuç hiçbir sunucuya gönderilmez; karekodun içinde şifreli durur."
+  },
+  {
+   "id": "telefonsuz_sonuc",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Telefonsuz sonuç dağıtımı",
+   "adimlar": [
+    "Kod kartları ve kapalı sonuç fişi",
+    "Adsız kodlu ilan listesi",
+    "Sonuç köşesi ve akıllı tahta"
+   ],
+   "ekran": "k_telefonsuz_sonuc",
+   "hedef": 0,
+   "metin": "Askerî okullarda, polis ve jandarma okullarında öğrenciler akıllı telefon kullanmaz. Bunun için sınav menüsünde Telefonsuz sonuç dağıtımı vardır. Her öğrenciye bu sınava özel bir sonuç kodu verilir. Kod kartlarını kesip elden verebilir, adı dışta sonucu içeride kalan kapalı fişleri dağıtabilir ya da ad yazmayan kodlu ilan listesini panoya asabilirsiniz. Sonuç köşesinde kurum bilgisayarı tam ekran açılır; öğrenci kodunu yazar, yalnız kendi sonucunu görür ve ekran kendiliğinden kapanır. Akıllı tahtada sonuçlar bulanık görünür, öğrenci basılı tutunca okunur. İnternet ve sunucu gerekmez."
   },
   {
    "id": "degerlendirme",
@@ -1459,6 +1599,19 @@
    "metin": "Bilgisayarda kitapçık hazırlarken soruları solda seçer, sağda anında önizlersiniz. Tarayıcıdan çıkan PDF'leri de bilgisayarda toplu okutabilirsiniz."
   },
   {
+   "id": "telefonsuz",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Akıllı telefon kullanılmayan kurumlar",
+   "adimlar": [
+    "Formları tarayıcıyla PDF olarak okutun",
+    "Sonuçları toplu çıktıyla elden dağıtın",
+    "Analizi akıllı tahtada isimsiz inceleyin"
+   ],
+   "ekran": "analiz",
+   "metin": "Askerî okullarda, polis akademisinde, polis meslek yüksekokullarında ve jandarma okullarında öğrenciler akıllı telefon kullanmaz. Netice'nin bütün işleri bilgisayardan yapılır. Kurum bilgilerinde kurum türünü seçtiğinizde hazır başlıklar, rütbeler ve bölük, takım gibi grup adları gelir. Optik formları kurumun tarayıcısında çok sayfalı PDF olarak tarayın; bilgisayardaki Netice her sayfayı ayrı kâğıt olarak okur. Sonuçları Toplu belge çıktısı ile tek PDF hâlinde yazdırıp elden dağıtın. Windows yüklü akıllı tahtada ya da tahtaya bağlı bilgisayarda analiz ekranını açın ve soru soru başarıyı isim göstermeden sınıfla birlikte inceleyin. İnternet ve hesap gerekmez; veriler kurumun bilgisayarında kalır."
+  },
+  {
    "id": "yedek",
    "tur": "ekran",
    "bolum": 12,
@@ -1473,18 +1626,60 @@
    "metin": "Verileriniz yalnızca kendi cihazınızda durur; internete gönderilmez. Netice her gün kendiliğinden bir yedek alır. Ayarlar'daki Yedekle ile dosya olarak saklayabilir, Geri yükle ile başka bir cihaza taşıyabilirsiniz. İsterseniz Google Drive'a da yedekleyebilirsiniz."
   },
   {
+   "id": "yazi_tipi",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Yazı tipi ve punto",
+   "adimlar": [
+    "68 hazır yazı tipi",
+    "Kütüphanede 1.800'den fazla seçenek",
+    "Ekran yazısını büyütün ya da küçültün"
+   ],
+   "ekran": "k_yazi_tipi",
+   "hedef": 0,
+   "metin": "Ayarlar'ın Görünüm bölümünde uygulamanın ve belgelerin yazı tipini seçin. Altmış sekiz hazır yazı tipi var; kütüphane düğmesiyle bin sekiz yüzden fazla yazı tipini dile göre arayıp indirebilirsiniz. Yazı boyutu ayarı bütün ekranlardaki yazıları büyütür. Belgelerin yazı tipi kitapçıklara, raporlara ve karnelere geçer."
+  },
+  {
+   "id": "rozet",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Belgelerdeki mağaza rozetleri",
+   "adimlar": [
+    "Resmî mağaza rozetleri ve karekod",
+    "Nerede görüneceğini seçin",
+    "Pro ile kapatılabilir"
+   ],
+   "ekran": "k_rozet",
+   "hedef": 0,
+   "metin": "Netice'nin hazırladığı raporların, karnelerin, kitapçıkların ve optik formların altında resmî mağaza rozetleri ve indirme karekodu bulunur. Belgeyi gören meslektaşlarınız Netice'yi buradan indirebilir. Ayarlar, Belgeler bölümünden nerede görüneceğini, mağazaları, karekodu ve rozet boyunu seçersiniz. Ücretsiz sürümde rozetler açık kalır; Netice Pro ile kapatabilirsiniz."
+  },
+  {
+   "id": "muzik",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Çalışırken müzik",
+   "adimlar": [
+    "Telifsiz klasik eserler",
+    "Kendi çalma listeleriniz",
+    "Telifsiz müzik bulun ve ekleyin"
+   ],
+   "ekran": "k_muzik",
+   "hedef": 0,
+   "metin": "Çalışırken arka planda ünlü bestecilerin telifsiz eserlerini dinleyebilirsiniz. Profil'den Müzik'i açın, bir parçaya dokunun ya da karışık çalın. Yeni çalma listesi ile kendi listelerinizi kurun; Telifsiz müzik bul ile konuya göre yeni parçalar bulup ekleyin. Uygulamada gezinirken müzik çalmaya devam eder; ekranın altındaki küçük çalardan durdurursunuz. Bir parça ilk çalışında cihaza iner, sonra internetsiz de çalar."
+  },
+  {
    "id": "sil",
    "tur": "ekran",
    "bolum": 12,
    "baslik": "Sınavları seçip silin",
    "adimlar": [
     "Son sınavlar'da Seç ve sil",
-    "Sınavlara dokunun ya da Tümünü seç",
+    "Seçim dairesine dokunun ya da Tümünü seç",
     "Yanlışlıkla mı? 6 saniye içinde Geri al"
    ],
    "ekran": "k_secildi",
    "hedef": 0,
-   "metin": "Eski sınavları temizlemek için ana sayfadaki Son sınavlar bölümünde Seç ve sil'e dokunun, silmek istediklerinizi seçin ve çöp kutusuna basın. Öğrencileriniz ve sınıflarınız silinmez. Yanlışlıkla silerseniz altta beliren Geri al düğmesine altı saniye içinde dokunun."
+   "metin": "Eski sınavları temizlemek için ana sayfadaki Son sınavlar bölümünde Seç ve sil'e dokunun. Her kartın köşesinde bir seçim dairesi çıkar; silmek istediklerinizi seçin ve çöp kutusuna basın. Öğrencileriniz ve sınıflarınız silinmez. Aynı seçme düzeni öğrenci listelerinde, kâğıtlarda ve kütüphanede de vardır. Yanlışlıkla silerseniz altta beliren Geri al düğmesine altı saniye içinde dokunun."
   },
   {
    "id": "yardim",

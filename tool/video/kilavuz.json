@@ -3,6 +3,7 @@
   "start": [
    "02_ana",
    "11_kurum",
+   "k_telefonsuz",
    "03_siniflar"
   ],
   "exam": [
@@ -11,16 +12,25 @@
   ],
   "print": [
    "05_form_yazdir",
-   "k_sablon"
+   "k_sablon",
+   "k_toplu_form"
   ],
   "scan": [
    "06_okut",
    "07_okut_ekrani",
+   "k_toplu_okut",
+   "k_telefon_okut",
+   "k_bilgisayara_okut",
    "k_kontrol"
   ],
   "report": [
    "08_sonuclar",
    "09_analiz",
+   "k_sinav_menu",
+   "k_veli",
+   "k_sonuclarim",
+   "k_telefonsuz_sonuc",
+   "k_toplu_belge",
    "10_ogrenci",
    "k_donem",
    "k_sinif_analiz",
@@ -32,9 +42,13 @@
    "k_soru_kes",
    "k_soru_yaz",
    "k_notlar",
+   "k_klasor",
    "k_sihirbaz",
+   "k_zorluk_yuzde",
+   "k_kapak",
    "k_kitapcik_turu",
    "k_banka_analiz",
+   "k_logolar",
    "k_yz_soru",
    "k_cocuk",
    "k_cocuk_rapor"
@@ -47,6 +61,9 @@
   ],
   "data": [
    "12_ayarlar",
+   "k_yazi_tipi",
+   "k_rozet",
+   "k_muzik",
    "k_yedek"
   ],
   "pro": [
@@ -56,6 +73,7 @@
   ]
  },
  "kareler": {
-  "k_kontrol": "08_sonuclar"
+  "k_kontrol": "08_sonuclar",
+  "k_telefonsuz": "11_kurum"
  }
 }

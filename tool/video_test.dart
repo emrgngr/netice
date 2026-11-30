@@ -12,7 +12,11 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice/bank/bank_models.dart';
 import 'package:netice/bank/bank_store.dart';
+import 'package:netice/core/ads.dart';
 import 'package:netice/core/campaigns.dart';
+import 'package:netice/core/lan_sync.dart';
+import 'package:netice/core/music.dart';
+import 'package:netice/core/phone_link.dart';
 import 'package:netice/core/pro.dart';
 import 'package:netice/core/store.dart';
 import 'package:netice/l10n/l10n.dart';
@@ -23,7 +27,18 @@ import 'package:netice/ui/bank/image_tools.dart';
 import 'package:netice/ui/bank/import_screens.dart';
 import 'package:netice/ui/bank/library_screen.dart';
 import 'package:netice/ui/bank/question_editor_screen.dart';
+import 'package:netice/ui/batch_forms_screen.dart';
+import 'package:netice/ui/bulk_scan_ui.dart';
 import 'package:netice/ui/exam_screen.dart';
+import 'package:netice/ui/music_screen.dart';
+import 'package:netice/ui/doc_badges_screen.dart';
+import 'package:netice/ui/parent_send_screen.dart';
+import 'package:netice/ui/offline_results_screen.dart';
+import 'package:netice/ui/results_publish_screen.dart';
+import 'package:netice/core/result_codes.dart';
+import 'package:netice/ui/phone_link_screen.dart';
+import 'package:netice/ui/student_bundle_screen.dart';
+import 'package:image/image.dart' as img;
 import 'package:netice/ui/exam_settings_screen.dart';
 import 'package:netice/ui/compare_screen.dart';
 import 'package:netice/ui/general_stats_screen.dart';
@@ -119,6 +134,10 @@ void main() {
     });
     store.onboardingDone = true;
     store.ratePrompted = true;
+    store.hidePromo(const Duration(days: 3650));
+    // Reklam ve "reklamınız olsun" kartları videoya girmesin.
+    AdService.instance.debugSet(const [], const {}, settings: const AdSettings(promoCard: false));
+    MusicService.testMode = true;
 
     const size = Size(360, 760);
     tester.view.physicalSize = size * 3;
@@ -199,7 +218,7 @@ void main() {
     Finder tip(String s) => find.byTooltip(s);
 
     await scene('01_tanitim', const OnboardingScreen(), () => [find.textContaining(tr('Devam'))]);
-    await scene('02_ana', const HomeScreen(), () => [tip(tr('Yeni sınav')), text(tr('Okut')), text(tr('Örnekleri sil'))]);
+    await scene('02_ana', const HomeScreen(), () => [tip(tr('Yeni sınav')), text(tr('Okut')), text(tr('Öğrenci, sınav, soru ya da özellik arayın'))]);
     await scene(
       '03_siniflar',
       const Scaffold(body: StudentsScreen(embedded: true)),
@@ -391,16 +410,126 @@ void main() {
     }
     await scene('k_sec_sil', const HomeScreen(), () => [text(tr('Seç ve sil'))], then: toSelect);
     await scene('k_secildi', const HomeScreen(),
-        () => [find.byIcon(Icons.check_rounded), text(tr('Tümünü seç')), tip(tr('Seçilenleri sil'))], then: () async {
+        () => [find.byIcon(Icons.check_rounded), tip(tr('Tümünü seç')), tip(tr('Seçilenleri sil (Delete)'))], then: () async {
       await toSelect();
       await tester.tap(find.text(tr('Seç ve sil')).first);
       await settle();
       await tester.tap(find.text(tr('Fizik Quiz 1 (örnek)')).first);
     });
     await scene('k_okuma_sil', const ExamScreen(examId: 'demo_exam'), () => [text(tr('Bu okumayı sil'))], then: () async {
-      await reveal(find.byType(ListTile).at(2));
-      await tester.tap(find.byType(ListTile).at(2));
+      // Sonuç satırları artık kart: üçüncü öğrencinin adına dokunulur.
+      final ids = [for (final r in store.resultsOf(store.examById('demo_exam')!)) r.sheet.studentId].whereType<String>().toList();
+      final name = find.text(store.studentById[ids[ids.length > 2 ? 2 : 0]]!.fullName);
+      await reveal(name);
+      await tester.tap(name.first);
     });
+    // 1.0.5 ve sonrası yeni özellikler.
+    final demoExam = store.exams.firstWhere((e) => e.id == 'demo_exam');
+    Widget opener(void Function(BuildContext) open) => Scaffold(
+          body: Builder(
+            builder: (ctx) => Center(
+              child: FilledButton(key: const Key('ac'), onPressed: () => open(ctx), child: const Text('…')),
+            ),
+          ),
+        );
+    await scene('k_toplu_form', const BatchFormsScreen(),
+        () => [text(tr('Dersler (sınavlar)')), text(tr('Sınıflar')), text(tr('Önizle ve yazdır'))]);
+    await scene('k_toplu_okut', opener((c) => showScanModeSheet(c, demoExam)),
+        () => [text(tr('Tüm sınıfları toplu okut')), text(tr('Sınıfları seçerek okut'))], then: () async {
+      await tester.tap(find.byKey(const Key('ac')));
+      await settle();
+    });
+    await scene('k_telefon_okut', const HomeScreen(), () => [text(tr('Bilgisayara okut'))],
+        then: () async => tester.tap(find.text(tr('Okut')).first));
+    PhoneLinkScreen.debugPeers = [
+      LanPeer('192.168.1.20', phoneLinkPort, store.school.teacher.isEmpty ? 'Netice' : store.school.teacher, demoExam.name),
+    ];
+    await scene('k_bilgisayara_okut', const PhoneLinkScreen(), () => [find.byType(ListTile).first]);
+    PhoneLinkScreen.debugPeers = null;
+    await scene('k_sinav_menu', const ExamScreen(examId: 'demo_exam'),
+        () => [text(tr('Toplu belge çıktısı')), text(tr("Classroom / Moodle'a aktar")), text(tr('Kişiye özel tekrar testi'))],
+        then: () async => tester.tap(find.byIcon(Icons.more_vert).first));
+    // Veliye gönder: örnek veli telefonları ve e-postaları.
+    {
+      final ids = [for (final r in store.resultsOf(store.examById('demo_exam')!)) r.sheet.studentId].whereType<String>().toList();
+      for (final (i, id) in ids.indexed) {
+        final k = store.students.indexWhere((s) => s.id == id);
+        if (k < 0) continue;
+        store.students[k] = store.students[k].copyWith(
+          parentPhone: i % 4 == 3 ? '' : '0532 ${(100 + i * 7) % 900 + 100} ${10 + i} ${20 + i}',
+          parentEmail: i % 2 == 0 ? 'veli${i + 1}@ornek.com' : '',
+        );
+      }
+      if (ids.length > 1) {
+        store.markParentSent('demo_exam', ids[0]);
+        store.markParentSent('demo_exam', ids[1]);
+      }
+    }
+    parentSendDebugMobile = true;
+    await scene('k_veli', const ParentSendScreen(examId: 'demo_exam'), () => [
+          find.textContaining(tr('Gönderim yolu: {0}', ['@@']).split('@@').first),
+          find.textContaining(tr('Sıradaki: {0}', ['@@']).split('@@').first),
+          text(tr('Mesajı düzenle')),
+        ]);
+    parentSendDebugMobile = null;
+    ResultCodes.dirOverride ??= Directory.systemTemp.createTempSync('sonuc_kodlari');
+    await scene('k_sonuclarim', const ResultsPublishScreen(examId: 'demo_exam'), () => [
+          text(tr('Öğrenci sonucu neyle açsın?')),
+          text(tr('Önizle')),
+          text(tr('Yazdır')),
+        ]);
+    await scene('k_telefonsuz_sonuc', const OfflineResultsScreen(examId: 'demo_exam'), () => [
+          text(tr('Kod kartları')),
+          text(tr('Kapalı sonuç fişi')),
+          text(tr('Kodlu ilan listesi')),
+        ]);
+    await scene('k_toplu_belge', const StudentBundleScreen(examId: 'demo_exam'),
+        () => [text(tr('1. Hangi belgeler?')), text(tr('Yazdır'))]);
+    final topics = (guideBankData(lang)['konular'] as List).cast<String>();
+    final folders = [for (final t in topics.take(3)) bank.addFolder(t, FolderKind.notes)];
+    for (final (i, n) in bank.notes.toList().indexed) {
+      if (i < 4) bank.moveNotes([n.id], folders[i % folders.length].id);
+    }
+    await scene('k_klasor', const LibraryScreen(initialTab: 1), () => [text(topics.first), fab()]);
+    await scene('k_zorluk_yuzde', const Scaffold(body: AutoPickSheet(used: {})),
+        () => [text(tr('Zorluk dağılımı')), text(tr('Dengeli 30/50/20'))],
+        then: () => reveal(text(tr('Dengeli 30/50/20')), dy: -200, lazy: true));
+    final logoIm = img.Image(width: 300, height: 300, numChannels: 4)..clear(img.ColorRgba8(0, 0, 0, 0));
+    img.fillCircle(logoIm, x: 150, y: 150, radius: 145, color: img.ColorRgb8(19, 37, 79));
+    img.fillCircle(logoIm, x: 150, y: 150, radius: 110, color: img.ColorRgb8(255, 255, 255));
+    img.fillCircle(logoIm, x: 150, y: 150, radius: 70, color: img.ColorRgb8(246, 182, 50));
+    final logo = await tester.runAsync(() => bank.addLogo(Uint8List.fromList(img.encodePng(logoIm)), store.school.name));
+    final k1 = bank.bookletById('k1')!;
+    bank.upsertBooklet(k1.copyWith(
+        options: k1.options.copyWith(coverPage: true, coverDesign: CoverDesign.official, logoId: logo!.imageId)));
+    await scene('k_kapak', BookletWizardScreen(booklet: bank.bookletById('k1')),
+        () => [text(tr('Kapak tasarımı')), text(tr('Kurum logosu'))], then: () async {
+      await tester.tap(find.text(tr('İleri')).last);
+      await settle();
+      await reveal(text(tr('Kapak tasarımı')), dy: -200, lazy: true);
+      for (var i = 0; i < 5; i++) {
+        await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 200)));
+        await settle();
+      }
+    });
+    bank.upsertBooklet(k1);
+    await scene('k_logolar', const LibraryScreen(initialTab: 4), () => [text(store.school.name)], then: () async {
+      for (var i = 0; i < 5; i++) {
+        await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 200)));
+        await settle();
+      }
+    });
+    await scene('k_yazi_tipi', const SettingsScreen(), () => [text(tr('Yazı tipi')), text(tr('Yazı boyutu'))],
+        then: () => reveal(text(tr('Yazı tipi')), dy: -200));
+    await scene('k_rozet', const DocBadgesScreen(),
+        () => [text(tr('Belgelerde mağaza rozetleri')), text(tr('Raporlar, karneler ve kitapçıklar'))]);
+    MusicService.instance.debugSetTracks(_tracks, playingIndex: 0, isPlaying: true);
+    MusicService.instance.duration = Duration(seconds: _tracks.first.seconds);
+    MusicService.instance.position = const Duration(minutes: 1, seconds: 12);
+    MusicService.instance.createPlaylist(tr('Sabah çalışması'), trackIds: const ['m1', 'm3', 'm5']);
+    await scene('k_muzik', const MusicScreen(), () => [tip(tr('Karışık çal')), text(tr('Telifsiz müzik bul')), text(tr('Yeni çalma listesi'))]);
+    MusicService.instance.debugSetTracks(const []);
+
     // Netice Pro (bölüm videosu "pro"): kampanyasız bir gün, deneme bitmiş.
     Campaign.debugNow = DateTime(2026, 10, 15);
     AppStore.proFreeOnThisPlatform = false;
@@ -419,6 +548,7 @@ void main() {
 
     File('${out.path}/hedefler.json').writeAsStringSync(const JsonEncoder.withIndent(' ').convert(targets));
     L10n.use('tr');
+    debugDisableShadows = true;
   });
 }
 
@@ -455,3 +585,12 @@ const _city = {
   'id': 'Jakarta',
   'ko': '서울',
 };
+
+const _tracks = [
+  MusicTrack(id: 'm1', title: 'Für Elise', composer: 'Ludwig van Beethoven', file: 'm1.mp3', seconds: 176, kind: 'bati'),
+  MusicTrack(id: 'm2', title: 'Eine kleine Nachtmusik', composer: 'Wolfgang Amadeus Mozart', file: 'm2.mp3', seconds: 342, kind: 'bati'),
+  MusicTrack(id: 'm3', title: 'Clair de lune', composer: 'Claude Debussy', file: 'm3.mp3', seconds: 301, kind: 'bati'),
+  MusicTrack(id: 'm4', title: 'Gymnopédie No. 1', composer: 'Erik Satie', file: 'm4.mp3', seconds: 205, kind: 'bati'),
+  MusicTrack(id: 'm5', title: 'Hicaz taksim', composer: 'Geleneksel', file: 'm5.mp3', seconds: 188, kind: 'turk'),
+  MusicTrack(id: 'm6', title: 'Hüseyni saz semaisi', composer: 'Geleneksel', file: 'm6.mp3', seconds: 240, kind: 'turk'),
+];

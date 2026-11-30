@@ -61,6 +61,8 @@ text, pill, check_icon = E.text, E.pill, E.check_icon
 UI = {
     'tr': dict(bolum='BÖLÜM', ogren='Bu bölümde öğrenecekleriniz', sayfa='Sayfa', dakika='dakika', bolum_s='bölüm'),
     'en': dict(bolum='CHAPTER', ogren='In this chapter you will learn', sayfa='Page', dakika='minutes', bolum_s='chapters'),
+    'ru': dict(bolum='ГЛАВА', ogren='В этой главе вы узнаете', sayfa='Страница', dakika='мин', bolum_s='глав'),
+    'es': dict(bolum='CAPÍTULO', ogren='En este capítulo aprenderá', sayfa='Página', dakika='minutos', bolum_s='capítulos'),
 }.get(LANG) or dict(bolum='CHAPTER', ogren='In this chapter', sayfa='Page', dakika='min', bolum_s='chapters')
 
 DATA = json.load(open(f'{ROOT}/tool/video/akademi_{LANG}.json', encoding='utf-8'))
@@ -977,7 +979,7 @@ def main():
         marks.append((st, f"{no}. {b['ad']}"))
         mux(video, scenes, total, f"{OUT}/bolumler/{no:02d}_{slug(b['ad'])}.mp4", st, en)
         print('bölüm videosu:', no, b['ad'])
-    marks.append((end_of_course, 'Kapanış' if LANG == 'tr' else 'Closing'))
+    marks.append((end_of_course, {'tr': 'Kapanış', 'ru': 'Заключение', 'es': 'Cierre'}.get(LANG, 'Closing')))
     with open(f'{OUT}/bolumler.txt', 'w', encoding='utf-8') as f:
         for st, name in marks:
             f.write(f'{int(st // 60):02d}:{int(st % 60):02d} {name}\n')

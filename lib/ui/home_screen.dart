@@ -464,7 +464,15 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
                         style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13)),
                   ),
                   const Spacer(),
-                  if (rs.isNotEmpty) ScoreRing(value: st.mean / e.rule.maxScore * 100, size: 50),
+                  // Dar telefonda seçim dairesiyle birlikte sığsın diye gerekirse küçülür.
+                  if (rs.isNotEmpty)
+                    Flexible(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: AlignmentDirectional.centerEnd,
+                        child: ScoreRing(value: st.mean / e.rule.maxScore * 100, size: 50),
+                      ),
+                    ),
                 ],
               ),
               const SizedBox(height: 14),

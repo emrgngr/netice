@@ -26,7 +26,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'video'))
-from seslendir import MODEL, RELEASE, api  # noqa: E402
+from seslendir import EGITIM_RELEASE, MODEL, RELEASE, api  # noqa: E402
 
 LIAM = 'TX3LPaxmHKxFdv7VOQHJ'
 SES_ETIKETI = 'erkek_murat'
@@ -83,15 +83,16 @@ def promo_voice_id():
 
 
 def _indir(asset, out):
-    return subprocess.run(['gh', 'release', 'download', RELEASE, '-p', asset, '-O', out, '--clobber'],
-                          capture_output=True).returncode == 0
+    # Yeni sesler egitim-sesleri'nde; eskiler rehber-videolari'nda (1000 dosya sınırı doldu).
+    return any(subprocess.run(['gh', 'release', 'download', r, '-p', asset, '-O', out, '--clobber'],
+                              capture_output=True).returncode == 0 for r in (EGITIM_RELEASE, RELEASE))
 
 
 def _yukle(folder, asset, data):
     tmp = os.path.join(folder, asset)
     with open(tmp, 'wb') as f:
         f.write(data)
-    subprocess.run(['gh', 'release', 'upload', RELEASE, tmp, '--clobber'], check=False)
+    subprocess.run(['gh', 'release', 'upload', EGITIM_RELEASE, tmp, '--clobber'], check=False)
     os.remove(tmp)
 
 

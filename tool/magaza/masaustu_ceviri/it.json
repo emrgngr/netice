@@ -1,0 +1,230 @@
+{
+ "_kaynak_ozet": "671fcf43c9",
+ "_not": "Elle yazılmış çeviri; Türkçe masaustu.json değişirse geçersiz olur.",
+ "sahneler": [
+  {
+   "kare": "giris",
+   "metin": "Netice ora è sul tuo computer! Lettura ottica, banca domande e analisi delle prove, tutto in un solo programma.",
+   "baslik": [
+    "ORA",
+    "sul computer"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Lettura ottica",
+    "Banca domande",
+    "Analisi delle prove"
+   ],
+   "etiket_kelime": [
+    "Lettura ottica",
+    "banca domande",
+    "analisi delle prove"
+   ]
+  },
+  {
+   "kare": "ana_sayfa",
+   "metin": "Dalla home clicca su Leggi fogli: scansioni e PDF letti in blocco, oppure leggi i fogli con il telefono e inviali al computer. E qui vedi subito quanto tempo hai risparmiato.",
+   "baslik": [
+    "DAL FOGLIO",
+    "AL RISULTATO",
+    "in pochi secondi"
+   ],
+   "ust": "01 · HOME",
+   "isaret": [
+    {
+     "etiket": "Lettura in un clic",
+     "kelime": "Leggi fogli"
+    },
+    {
+     "etiket": "Tempo risparmiato",
+     "kelime": "tempo hai risparmiato"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "sonuclar",
+   "metin": "Risultati subito pronti. Media, voto più alto e più basso a colpo d'occhio. E il report della prova in PDF con un clic.",
+   "baslik": [
+    "RISULTATI",
+    "subito",
+    "PRONTI"
+   ],
+   "ust": "02 · RISULTATI",
+   "isaret": [
+    {
+     "etiket": "Media a colpo d'occhio",
+     "kelime": "Media"
+    },
+    {
+     "etiket": "Report PDF",
+     "kelime": "report della prova"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "analiz",
+   "metin": "L'analisi delle domande calcola l'affidabilità del test e la difficoltà di ogni quesito. Report della prova, pagelle e documenti in blocco sono pronti in un clic.",
+   "baslik": [
+    "OGNI DOMANDA",
+    "analizzata",
+    "A FONDO"
+   ],
+   "ust": "03 · ANALISI DOMANDE",
+   "isaret": [
+    {
+     "etiket": "Affidabilità",
+     "kelime": "affidabilità"
+    },
+    {
+     "etiket": "Report in un clic",
+     "kelime": "Report della prova"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kutuphane",
+   "metin": "Crea la tua banca domande nella Libreria. Domande, riassunti, pillole di sapere e loghi in un unico posto; organizzali in cartelle e filtra per difficoltà.",
+   "baslik": [
+    "LA TUA BANCA",
+    "sempre",
+    "CON TE"
+   ],
+   "ust": "04 · LIBRERIA",
+   "isaret": [
+    {
+     "etiket": "Quiz · sintesi · pillole",
+     "kelime": "Domande"
+    },
+    {
+     "etiket": "Cartelle",
+     "kelime": "cartelle"
+    },
+    {
+     "etiket": "Filtra per difficoltà",
+     "kelime": "difficoltà"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kitapcik",
+   "metin": "Prepara da solo il tuo fascicolo d'esame. Versioni dalla A alla H, domande e risposte mescolate; in PDF o in Word.",
+   "baslik": [
+    "FASCICOLI",
+    "fatti",
+    "DA TE"
+   ],
+   "ust": "05 · FASCICOLO",
+   "isaret": [
+    {
+     "etiket": "Dalla A alla H",
+     "kelime": "dalla A"
+    },
+    {
+     "etiket": "Mescola in un clic",
+     "kelime": "mescolate"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "veli",
+   "metin": "Invia le pagelle ai genitori in blocco: via WhatsApp, e-mail, SMS, Telegram o Viber. Con un messaggio pronto, un clic e passi al successivo.",
+   "baslik": [
+    "INVIA",
+    "con un clic",
+    "AI GENITORI"
+   ],
+   "ust": "06 · INVIO AI GENITORI",
+   "isaret": [
+    {
+     "etiket": "A quanti genitori?",
+     "kelime": "in blocco"
+    },
+    {
+     "etiket": "Modalità di invio",
+     "kelime": "WhatsApp"
+    },
+    {
+     "etiket": "Successivo",
+     "kelime": "successivo"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "istatistik",
+   "metin": "Nell'analisi generale tutte le classi a colpo d'occhio. Rendimento generale, mediana, deviazione standard e partecipazione insieme.",
+   "baslik": [
+    "TUTTE",
+    "LE CLASSI",
+    "a colpo d'occhio"
+   ],
+   "ust": "07 · ANALISI GENERALE",
+   "isaret": [
+    {
+     "etiket": "Rendimento generale",
+     "kelime": "tutte le classi"
+    },
+    {
+     "etiket": "Mediana · DS · presenze",
+     "kelime": "mediana"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "donem",
+   "metin": "Il report di fine periodo calcola da solo il voto ponderato. E con un clic prepara le pagelle per obiettivi e la scheda di monitoraggio.",
+   "baslik": [
+    "VOTO PONDERATO",
+    "e",
+    "PAGELLA OBIETTIVI"
+   ],
+   "ust": "08 · REPORT FINE PERIODO",
+   "isaret": [
+    {
+     "etiket": "1° · 2° periodo · anno",
+     "kelime": "ponderato"
+    },
+    {
+     "etiket": "Pagelle e scheda",
+     "kelime": "pagelle per obiettivi"
+    }
+   ],
+   "etiketler": [],
+   "etiket_kelime": []
+  },
+  {
+   "kare": "kapanis",
+   "metin": "Scarica subito Netice per Windows e Mac. Provalo gratis per quattordici giorni, senza registrazione.",
+   "baslik": [
+    "SCARICALO",
+    "subito"
+   ],
+   "ust": "",
+   "isaret": [],
+   "etiketler": [
+    "Windows",
+    "Mac",
+    "14 giorni gratis"
+   ],
+   "etiket_kelime": [
+    "Windows",
+    "Mac",
+    "quattordici giorni"
+   ]
+  }
+ ]
+}
