@@ -143,6 +143,8 @@ class _StudentsScreenState extends State<StudentsScreen> with SelectableState<St
     final no = TextEditingController(text: existing?.number ?? '');
     final cls = TextEditingController(text: existing?.className ?? _class ?? store.classNames.firstOrNull ?? '');
     final phone = TextEditingController(text: existing?.parentPhone ?? '');
+    final phone2 = TextEditingController(text: existing?.parentPhone2 ?? '');
+    final pmail = TextEditingController(text: existing?.parentEmail ?? '');
     final mail = TextEditingController(text: existing?.email ?? '');
     final nid = TextEditingController(text: existing?.nationalId ?? '');
     final goal = TextEditingController(text: existing?.goal == null ? '' : '${existing!.goal!.round()}');
@@ -187,8 +189,24 @@ class _StudentsScreenState extends State<StudentsScreen> with SelectableState<St
                   decoration: InputDecoration(
                       labelText: tr('Veli telefonu (isteğe bağlı)'),
                       hintText: tr('ör. 0532 123 45 67'),
-                      helperText: tr('Karneyi WhatsApp\'tan doğrudan veliye açmak için. Yalnız bu cihazda kalır.'),
-                      helperMaxLines: 2)),
+                      helperText: tr('Karneyi WhatsApp, SMS veya Telegram ile doğrudan veliye göndermek için. Yalnız bu cihazda kalır.'),
+                      helperMaxLines: 2,
+                      prefixIcon: const Icon(Icons.phone_outlined))),
+              const SizedBox(height: 10),
+              TextField(controller: phone2, keyboardType: TextInputType.phone,
+                  decoration: InputDecoration(
+                      labelText: tr('2. veli telefonu (isteğe bağlı)'),
+                      helperText: tr('Anne ve baba ayrı ayrı alsın diye. Yalnız bu cihazda kalır.'),
+                      helperMaxLines: 2,
+                      prefixIcon: const Icon(Icons.phone_outlined))),
+              const SizedBox(height: 10),
+              TextField(controller: pmail, keyboardType: TextInputType.emailAddress,
+                  decoration: InputDecoration(
+                      labelText: tr('Veli e-postası (isteğe bağlı)'),
+                      hintText: tr('ör. veli@ornek.com'),
+                      helperText: tr('Karneyi e-postayla göndermek için. Birden çok adresi virgülle ayırın. Yalnız bu cihazda kalır.'),
+                      helperMaxLines: 3,
+                      prefixIcon: const Icon(Icons.alternate_email_rounded))),
               const SizedBox(height: 10),
               TextField(controller: mail, keyboardType: TextInputType.emailAddress,
                   decoration: InputDecoration(
@@ -253,6 +271,8 @@ class _StudentsScreenState extends State<StudentsScreen> with SelectableState<St
       number: number,
       className: className,
       parentPhone: phone.text.trim(),
+      parentPhone2: phone2.text.trim(),
+      parentEmail: pmail.text.trim(),
       email: mail.text.trim(),
       parentLanguage: lang,
       nationalId: IdFields.normalizeId(nid.text),
