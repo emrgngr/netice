@@ -100,7 +100,7 @@ Future<Uint8List> buildNotesPdf({
         pw.Text('${c.pageNumber} / ${c.pagesCount}', style: const pw.TextStyle(fontSize: 7.5, color: _muted)),
       ]),
       pw.SizedBox(height: 3),
-      brandStrip(),
+      brandStrip(ctx: c),
     ]),
     build: (c) => [
       pw.Container(

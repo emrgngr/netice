@@ -17,7 +17,7 @@ import 'package:netice/core/term.dart';
 import 'package:netice/reports/pdf_documents.dart';
 import 'package:netice/reports/booklet_docx.dart';
 import 'package:netice/reports/review_pdf.dart';
-import 'package:netice/ui/parent_send_screen.dart' show whatsappNumber;
+import 'package:netice/ui/parent_send_screen.dart' show whatsappNumber, fillParentTemplate, defaultParentTemplate, ParentChannel;
 
 BankQuestion q(String id, {String topic = 'Kuvvet', Difficulty d = Difficulty.medium, int correct = 0, QuestionType type = QuestionType.multiple, String? imageId}) =>
     BankQuestion(
@@ -119,6 +119,51 @@ void main() {
     final lines = '${py.stdout}'.trim().split('\n');
     expect(int.parse(lines[0]), greaterThan(20));
     expect(int.parse(lines[1]), 2); // A ve B kitapçığında birer görsel
+  });
+
+  test('veli e-postası ve 2. veli telefonu: Excel sütunları, gizlilik', () {
+    final rows = [
+      ['Okul No', 'Adı', 'Soyadı', 'Sınıf', 'Veli Telefonu', '2. Veli Telefonu', 'E-posta', 'Veli E-posta'],
+      ['12', 'Ali', 'Kaya', '9-A', '0532 111 22 33', '0533 444 55 66', 'ali@okul.com', 'anne@x.com, baba@y.com'],
+    ];
+    final st = StudentImport.parseRows(rows).single;
+    expect(st.parentPhone, '0532 111 22 33');
+    expect(st.parentPhone2, '0533 444 55 66');
+    expect(st.email, 'ali@okul.com');
+    expect(st.parentEmail, 'anne@x.com, baba@y.com');
+    expect(st.parentPhones, ['0532 111 22 33', '0533 444 55 66']);
+    expect(st.parentEmails, ['anne@x.com', 'baba@y.com']);
+    final back = Student.fromJson(st.toJson());
+    expect((back.parentPhone2, back.parentEmail), (st.parentPhone2, st.parentEmail));
+    final pub = st.withoutPrivate().toJson();
+    for (final k in ['parentPhone', 'parentPhone2', 'parentEmail', 'nationalId']) {
+      expect(pub.containsKey(k), isFalse);
+    }
+    // Anne/baba sütunları: genel "telefon" araması ikinci sütunu almaz.
+    final ab = StudentImport.parseRows([
+      ['No', 'Ad Soyad', 'Anne Telefonu', 'Baba Telefonu'],
+      ['3', 'Can Er', '111 111 11 11', '222 222 22 22'],
+    ]).single;
+    expect((ab.parentPhone, ab.parentPhone2), ('111 111 11 11', '222 222 22 22'));
+  });
+
+  test('veli mesajı şablonu: yer tutucular, boş satırın atlanması', () {
+    const tpl = 'Sayın Velimiz,\n{student} ({class}) {exam}: {score}/{max}\nKonular: {topics}\n\n{teacher}\n{school}';
+    final out = fillParentTemplate(tpl, {
+      '{student}': 'Ali Kaya',
+      '{class}': '9-A',
+      '{exam}': 'Deneme 1',
+      '{score}': '85,0',
+      '{max}': '100,0',
+      '{topics}': '',
+      '{teacher}': 'Ayşe Hoca',
+      '{school}': '',
+    });
+    expect(out, 'Sayın Velimiz,\nAli Kaya (9-A) Deneme 1: 85,0/100,0\n\nAyşe Hoca');
+    expect(defaultParentTemplate(), contains('{student}'));
+    expect(defaultParentTemplate(), contains('{topics}'));
+    expect(ParentChannel.byName('telegram'), ParentChannel.telegram);
+    expect(ParentChannel.byName('yok'), ParentChannel.auto);
   });
 
   test('veli telefonu: Excel sütunu, WhatsApp biçimi ve ortak sınav dosyasına yazılmaması', () {

@@ -1,3 +1,4 @@
+import 'dart:io' show Platform;
 import 'dart:math' as math;
 
 import 'package:file_picker/file_picker.dart';
@@ -7,16 +8,19 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:printing/printing.dart';
 
+import '../core/lan_sync.dart' show LanHost;
 import '../core/models.dart';
+import '../core/phone_link.dart';
 import '../core/pdf_pages.dart';
 import '../core/scoring.dart';
-import '../core/store.dart' show AppStore, ScanStatus, specFor;
+import '../core/store.dart' show AppStore, BulkScan, ScanStatus, mixedSpecFor, specFor;
 import '../main.dart';
 import '../omr/form_layout.dart';
 import '../omr/form_raster.dart';
 import '../omr/omr_reader.dart';
 import '../omr/sheet_reader.dart';
 import 'review_screen.dart' show autoMatchNote, unmatchedLabel, unmatchedReason;
+import 'bulk_scan_ui.dart';
 import 'scan_feedback.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -31,7 +35,17 @@ class ScanScreen extends StatefulWidget {
   /// (kaynak, kâğıt; kâğıt yoksa hata metni ve okunamayan bölge).
   @visibleForTesting
   final List<(String, Sheet?, String?, String?)>? preview;
-  const ScanScreen({super.key, required this.examId, this.preview});
+
+  /// Tüm sınıfların toplu okunması: okunacak sınıfların sınavları
+  /// (null = yalnız [examId] sınıfı).
+  final List<String>? classIds;
+
+  /// Toplu okumada formdaki sınav kodu sınıfı belirlesin mi.
+  final bool trustCode;
+
+  /// Yalnız önizleme görselleri için: "Telefondan al" panelinde bağlı telefon ve gelen kâğıt sayısı.
+  static (String, int)? debugPhone;
+  const ScanScreen({super.key, required this.examId, this.preview, this.classIds, this.trustCode = false});
 
   @override
   State<ScanScreen> createState() => _ScanScreenState();
@@ -67,6 +81,7 @@ class _ScanScreenState extends State<ScanScreen> {
 
   @override
   void dispose() {
+    _phone?.stop();
     _flash.dispose();
     super.dispose();
   }
@@ -87,6 +102,16 @@ class _ScanScreenState extends State<ScanScreen> {
       final e = store.examById(id);
       if (e != null) n += store.resolveUnmatched(e).length;
     }
+    if (_group != null) {
+      final seen = <String>{};
+      for (final id in examIds) {
+        final e = store.examById(id);
+        final g = e == null ? null : _groupFor(store, e);
+        if (g != null && seen.add(g.map((x) => x.id).join(','))) n += store.resolveUnplaced(g).length;
+      }
+      final g = _group!;
+      if (seen.add(g.map((x) => x.id).join(','))) n += store.resolveUnplaced(g).length;
+    }
     if (n > 0 && mounted) {
       toast(context, tr('{0} kâğıdın sahibi sınıf listesinden bulundu.', [n]));
       setState(() {});
@@ -98,52 +123,159 @@ class _ScanScreenState extends State<ScanScreen> {
   bool _cancel = false;
   bool _onlyProblems = false;
 
+  /// Toplu okumada listeyi bir sınıfa (ya da sınıfı bulunamayanlara) süzer.
+  String? _classFilter;
+
+  /// Toplu okumada sınıfların sınavları (yoksa null).
+  List<Exam>? get _group {
+    final ids = widget.classIds;
+    if (ids == null || ids.length < 2) return null;
+    final store = StoreScope.of(context);
+    return [for (final id in ids) ?store.examById(id)];
+  }
+
   static bool get _mobile => defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS;
 
   Exam get _exam => StoreScope.of(context).examById(widget.examId)!;
 
+  /// Toplu okumada kâğıdın dersinin sınıfları: başlatılan dersse seçilen
+  /// sınıflar, karışık PDF'te başka bir dersse o dersin bütün sınıfları.
+  List<Exam>? _groupFor(AppStore store, Exam exam) {
+    final group = _group;
+    if (group == null || group.any((e) => e.id == exam.id)) return group;
+    final g = store.classGroupOf(exam);
+    return g.length > 1 ? g : null;
+  }
+
+  /// Aynı anda okunan sayfa sayısı: bilgisayarda çekirdek sayısına göre
+  /// (en çok 4), telefonda 2. Sayfalar sırayla kaydedilir.
+  static int get _parallel => _mobile ? 2 : (Platform.numberOfProcessors - 1).clamp(1, 4);
+
   Future<void> _readGray(String source, GrayImage gray) =>
-      _read(source, (spec) => compute(_readJob, _Job(gray, spec)));
+      _finish(source, _launchGray(gray, mixedSpecFor(StoreScope.of(context), _exam)));
+
+  /// Okumayı arka planda başlatır; sonuç (ya da hata) [_finish] ile işlenir.
+  static Future<Object> _launchGray(GrayImage gray, MixedSpec spec) =>
+      compute(_readJob, _Job(gray, spec)).then<Object>((v) => v, onError: (Object e) => e);
 
   /// PDF sayfası: renkli piksellerin griye çevrilmesi de arka planda yapılır,
   /// uzun taramalarda ekran donmasın.
-  Future<void> _readRgba(String source, Uint8List rgba, int w, int h) =>
-      _read(source, (spec) => compute(_readRgbaJob, _RgbaJob(rgba, w, h, spec)));
+  static Future<Object> _launchRgba(Uint8List rgba, int w, int h, MixedSpec spec) =>
+      compute(_readRgbaJob, _RgbaJob(rgba, w, h, spec)).then<Object>((v) => v, onError: (Object e) => e);
 
-  Future<void> _read(String source, Future<(OmrResult, Uint8List?)> Function(ReadSpec spec) job) async {
-    final exam = _exam;
-    try {
-      final (r, jpeg) = await job(specFor(StoreScope.of(context), exam));
-      if (!mounted) return;
-      final store = StoreScope.of(context);
-      final sheet = store.addScan(exam, r);
-      final status = store.lastScanStatus;
-      if (jpeg != null && status != ScanStatus.duplicate) store.attachSheetImage(sheet, jpeg);
-      if (status == ScanStatus.duplicate) {
-        ScanFeedback.duplicate(store);
-        toast(context, tr('Bu kâğıt zaten okunmuştu; tekrar eklenmedi.'));
-        return;
-      }
-      if (status == ScanStatus.conflict) {
-        toast(context, tr('Bu numarayla farklı cevaplı bir kâğıt zaten var. Kâğıt "Kontrol" listesine alındı.'));
-      }
-      if (sheet.examId != exam.id) {
-        toast(context, tr('Bu kâğıt "{0}" sınavına ait; oraya kaydedildi.', [store.examById(sheet.examId)?.name]));
-      }
-      if (sheet.studentId == null) {
-        // Cevaplar okundu ama öğrenci bulunamadı: kırmızı X.
-        ScanFeedback.failed(store);
-      } else {
-        ScanFeedback.success(store);
-        _flash.value++;
-      }
-      setState(() => _entries.insert(0, _ScanEntry(source, sheet: sheet)));
-      _resolve([sheet.examId]);
-    } on OmrException catch (e) {
-      _fail(source, tr(e.message), region: _regionOf(e.message));
-    } catch (e) {
-      _fail(source, tr('Okunamadı: {0}', [e]), region: tr('formun tamamı'));
+  Future<void> _finish(String source, Future<Object> work) async {
+    final out = await work;
+    if (!mounted) return;
+    if (out is OmrException) {
+      _fail(source, tr(out.message), region: _regionOf(out.message));
+      return;
     }
+    if (out is! (OmrResult, Uint8List?, String?)) {
+      _fail(source, tr('Okunamadı: {0}', [out]), region: tr('formun tamamı'));
+      return;
+    }
+    final (r, jpeg, otherId) = out;
+    // Kâğıt başka dersin (yerleşimi farklı sınavın) formuysa o sınavın
+    // yerleşimiyle okundu; oraya kaydedilir.
+    final exam = (otherId == null ? null : StoreScope.of(context).examById(otherId)) ?? _exam;
+    _save(source, exam, r, jpeg);
+  }
+
+  /// Okunan kâğıdı kaydeder, listeye ekler ve geri bildirim verir.
+  /// Kâğıt zaten okunmuşsa null döner.
+  (Sheet?, ScanStatus) _save(String source, Exam exam, OmrResult r, Uint8List? jpeg) {
+    final store = StoreScope.of(context);
+    final group = _groupFor(store, exam);
+    final sheet = store.addScan(exam, r, bulk: group == null ? null : BulkScan(group, trustCode: widget.trustCode));
+    final status = store.lastScanStatus;
+    if (jpeg != null && status != ScanStatus.duplicate) store.attachSheetImage(sheet, jpeg);
+    if (status == ScanStatus.duplicate) {
+      ScanFeedback.duplicate(store);
+      toast(context, tr('Bu kâğıt zaten okunmuştu; tekrar eklenmedi.'));
+      return (null, status);
+    }
+    if (status == ScanStatus.conflict) {
+      toast(context, tr('Bu numarayla farklı cevaplı bir kâğıt zaten var. Kâğıt "Kontrol" listesine alındı.'));
+    }
+    if (sheet.examId != exam.id && _group == null) {
+      toast(context, tr('Bu kâğıt "{0}" sınavına ait; oraya kaydedildi.', [store.examById(sheet.examId)?.name]));
+    }
+    if (sheet.studentId == null) {
+      // Cevaplar okundu ama öğrenci bulunamadı: kırmızı X.
+      ScanFeedback.failed(store);
+    } else {
+      ScanFeedback.success(store);
+      _flash.value++;
+    }
+    setState(() => _entries.insert(0, _ScanEntry(source, sheet: sheet)));
+    _resolve([sheet.examId]);
+    return (_current(store, sheet), status);
+  }
+
+  // ———————————————————————————— Telefondan al
+
+  PhoneLinkHost? _phone;
+  List<String> _phoneAddrs = const [];
+  String? _phoneName;
+  int _phoneCount = 0;
+
+  Future<void> _startPhone() async {
+    final store = StoreScope.of(context);
+    final host = PhoneLinkHost(
+      name: store.school.teacher.trim().isEmpty ? 'Netice' : store.school.teacher.trim(),
+      exam: () {
+        final e = _exam;
+        return PhoneLinkExam(e.name, e.className, specFor(store, e));
+      },
+      onConnect: (phone) {
+        if (mounted) setState(() => _phoneName = phone.isEmpty ? tr('Telefon') : phone);
+      },
+      onSheet: (r, jpeg, phone) {
+        if (!mounted) return const PhoneLinkReply('closed');
+        final exam = _exam;
+        final (sheet, status) = _save(tr('Telefon'), exam, r, jpeg);
+        setState(() {
+          _phoneCount++;
+          _phoneName = phone.isEmpty ? (_phoneName ?? tr('Telefon')) : phone;
+        });
+        final st = sheet?.studentId == null ? null : store.studentById[sheet!.studentId];
+        return PhoneLinkReply(
+          switch (status) {
+            ScanStatus.duplicate => 'duplicate',
+            ScanStatus.conflict => 'conflict',
+            ScanStatus.replaced => 'replaced',
+            _ => st == null ? 'unknown' : 'added',
+          },
+          student: st?.fullName,
+          number: st?.number,
+          read: store.sheetsOf(exam.id).length,
+          total: store.studentsOf(exam.className).length,
+          otherExam: sheet != null && sheet.examId != exam.id ? store.examById(sheet.examId)?.name : null,
+        );
+      },
+    );
+    try {
+      await host.start();
+    } catch (e) {
+      if (mounted) toast(context, tr('Ağ bağlantısı açılamadı: {0}', [e]));
+      return;
+    }
+    final addrs = await LanHost.localAddresses();
+    if (!mounted) {
+      await host.stop();
+      return;
+    }
+    setState(() {
+      _phone = host;
+      _phoneAddrs = addrs;
+      _phoneName = null;
+      _phoneCount = 0;
+    });
+  }
+
+  Future<void> _stopPhone() async {
+    await _phone?.stop();
+    if (mounted) setState(() => _phone = null);
   }
 
   Future<void> _pickFiles({bool pdfOnly = false}) async {
@@ -195,6 +327,20 @@ class _ScanScreenState extends State<ScanScreen> {
     }
     if (!mounted) return;
     setState(() => _batchTotal = units.fold(0, (a, b) => a + b));
+    // Okuma bilgileri bir kez hazırlanır. Sayfalar arka planda birkaç tane
+    // aynı anda okunur, sonuçlar sayfa sırasıyla kaydedilir.
+    final spec = mixedSpecFor(StoreScope.of(context), _exam);
+    final par = _parallel;
+    final pending = <(String, Future<Object>, VoidCallback)>[];
+    Future<void> drain(int keep) async {
+      while (pending.length > keep) {
+        final (src, work, done) = pending.removeAt(0);
+        await _finish(src, work);
+        if (!mounted) return;
+        setState(done);
+      }
+    }
+
     for (var i = 0; i < inputs.length; i++) {
       final f = inputs[i];
       if (_cancel || !mounted) break;
@@ -207,19 +353,25 @@ class _ScanScreenState extends State<ScanScreen> {
           await for (final raster in Printing.raster(bytes, dpi: 150)) {
             if (_cancel || !mounted) break;
             page++;
+            final p = page;
             setState(() => _status = pages == null
                 ? tr('{0} · sayfa {1} okunuyor', [f.name, page])
                 : tr('{0} · sayfa {1} / {2} okunuyor', [f.name, page, pages]));
-            await _readRgba('${f.name} · s.$page', raster.pixels, raster.width, raster.height);
+            pending.add((
+              '${f.name} · s.$page',
+              _launchRgba(raster.pixels, raster.width, raster.height, spec),
+              // Tahmin edilen sayıdan fazla sayfa çıkarsa çubuk taşmasın.
+              () {
+                if (p <= known) _batchDone++;
+              },
+            ));
+            await drain(par - 1);
             if (!mounted) return;
-            // Tahmin edilen sayıdan fazla sayfa çıkarsa çubuk taşmasın.
-            setState(() {
-              if (page <= known) _batchDone++;
-            });
           }
         } catch (e) {
           if (mounted) _fail(f.name, tr('PDF açılamadı: {0}', [e]));
         }
+        await drain(0);
         if (!mounted) return;
         if (page == 0 && !_cancel) {
           _fail(f.name, tr('PDF\'te okunacak sayfa bulunamadı.'));
@@ -232,12 +384,14 @@ class _ScanScreenState extends State<ScanScreen> {
         if (!mounted) return;
         if (gray == null) {
           _fail(f.name, tr('Görüntü açılamadı.'));
+          setState(() => _batchDone++);
         } else {
-          await _readGray(f.name, gray);
+          pending.add((f.name, _launchGray(gray, spec), () => _batchDone++));
+          await drain(par - 1);
         }
-        if (mounted) setState(() => _batchDone++);
       }
     }
+    await drain(0);
     if (!mounted) return;
     final store = StoreScope.of(context);
     final batch = [
@@ -247,7 +401,9 @@ class _ScanScreenState extends State<ScanScreen> {
     _resolve([_exam.id, ...batch.map((s) => s.examId)]);
     final now = [for (final s in batch) _current(store, s)];
     final ok = now.where((s) => !s.needsReview).length;
-    final unknown = now.where((s) => s.studentId == null).length;
+    final lost = now.where((s) => s.studentId == null && s.unplaced).length;
+    final unknown = now.where((s) => s.studentId == null).length - lost;
+    final classes = now.where((s) => s.studentId != null).map((s) => s.examId).toSet().length;
     final review = now.where((s) => s.studentId != null && s.needsReview).length;
     final err = _failed - startFailed;
     setState(() {
@@ -256,6 +412,8 @@ class _ScanScreenState extends State<ScanScreen> {
       _status = [
         if (_cancel) tr('Durduruldu'),
         tr('{0} okundu', [ok]),
+        if (_group != null && classes > 0) tr('{0} sınıfa yerleşti', [classes]),
+        if (lost > 0) tr('{0} kâğıdın sınıfı bulunamadı', [lost]),
         if (review > 0) tr('{0} kontrol bekliyor', [review]),
         if (unknown > 0) tr('{0} öğrenci tespit edilemedi', [unknown]),
         if (err > 0) tr('{0} okunamadı', [err]),
@@ -267,10 +425,12 @@ class _ScanScreenState extends State<ScanScreen> {
   /// Ekranda örnek bir doldurulmuş form üretip okur: öğretmen sistemi
   /// kâğıt basmadan deneyebilir.
   Future<void> _trySample() async {
-    final exam = _exam;
     final store = StoreScope.of(context);
-    final students = store.studentsOf(exam.className);
     final rnd = math.Random();
+    final group = _group;
+    // Toplu okumada örnek form rastgele bir sınıftan bir öğrenciye ait olur.
+    final exam = group == null ? _exam : group[rnd.nextInt(group.length)];
+    final students = store.studentsOf(exam.className);
     final st = students.isEmpty ? null : students[rnd.nextInt(students.length)];
     final answers = <int, List<int>>{
       for (var q = 0; q < exam.questionCount; q++)
@@ -280,7 +440,7 @@ class _ScanScreenState extends State<ScanScreen> {
     final number = st == null ? null : (int.tryParse(st.number) ?? 0).toString().padLeft(exam.numberDigits, '0');
     setState(() => _busy = true);
     final gray = await compute(_sampleJob, _Sample(exam.questionCount, exam.choiceCount, answers, number, exam.numberDigits));
-    await _readGray(tr('Örnek form{0}', [st == null ? '' : ' · ${st.fullName}']), gray);
+    await _readGray(tr('Örnek form{0}', [st == null ? '' : ' · ${st.fullName}${group == null ? '' : ' · ${exam.className}'}']), gray);
     setState(() => _busy = false);
   }
 
@@ -289,13 +449,22 @@ class _ScanScreenState extends State<ScanScreen> {
     final exam = _exam;
     final store = StoreScope.of(context);
     final students = store.studentById;
-    final read = store.sheetsOf(exam.id).length;
-    final total = store.studentsOf(exam.className).length;
+    final group = _group;
+    final all = group ?? [exam];
+    final read = all.fold<int>(0, (n, e) => n + store.sheetsOf(e.id).length);
+    final total = all.fold<int>(0, (n, e) => n + store.studentsOf(e.className).length);
     final t = Theme.of(context);
     bool problem(_ScanEntry e) => e.sheet == null || _current(store, e.sheet!).needsReview;
-    final shown = _onlyProblems ? _entries.where(problem).toList() : _entries;
+    bool inClass(_ScanEntry e) {
+      final f = _classFilter;
+      if (f == null) return true;
+      final s = e.sheet == null ? null : _current(store, e.sheet!);
+      if (f == ClassProgressStrip.unplacedKey) return s != null && s.unplaced && s.studentId == null;
+      return s != null && s.examId == f && !(s.unplaced && s.studentId == null);
+    }
+    final shown = _entries.where((e) => (!_onlyProblems || problem(e)) && inClass(e)).toList();
     // Kâğıdı henüz okunmayan öğrenciler (okunamayan form kimin olabilir?).
-    final missing = store.missingStudents(exam);
+    final missing = [for (final e in all) ...store.missingStudents(e)];
 
     return Scaffold(
       backgroundColor: NColors.darkBg,
@@ -303,8 +472,12 @@ class _ScanScreenState extends State<ScanScreen> {
         backgroundColor: NColors.darkBg,
         foregroundColor: Colors.white,
         title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text('${exam.className} · ${exam.name}', style: const TextStyle(color: Colors.white)),
-          Text(tr('{0} soru · {1} şık', [exam.questionCount, exam.choiceCount]),
+          Text(group == null ? '${exam.className} · ${exam.name}' : '${exam.name} · ${tr('Tüm sınıflar')}',
+              style: const TextStyle(color: Colors.white)),
+          Text(
+              group == null
+                  ? tr('{0} soru · {1} şık', [exam.questionCount, exam.choiceCount])
+                  : tr('{0} sınıf · {1} soru · {2} şık', [group.length, exam.questionCount, exam.choiceCount]),
               style: t.textTheme.bodySmall?.copyWith(color: Colors.white70)),
         ]),
       ),
@@ -326,6 +499,17 @@ class _ScanScreenState extends State<ScanScreen> {
                   if (_busy) const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2)),
                 ]),
               ),
+              if (group != null)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: ClassProgressStrip(
+                    exams: group,
+                    // Geniş ekranda bütün sınıflar görünsün (alt alta sarılır).
+                    wrap: !_mobile && MediaQuery.sizeOf(context).width >= 700,
+                    selected: _classFilter,
+                    onSelect: (v) => setState(() => _classFilter = v),
+                  ),
+                ),
               if (_batchTotal > 0)
                 Padding(
                   padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
@@ -362,6 +546,7 @@ class _ScanScreenState extends State<ScanScreen> {
                       ),
                   ]),
                 ),
+              if (_phone != null) _PhonePanel(host: _phone!, addresses: _phoneAddrs, phone: _phoneName ?? ScanScreen.debugPhone?.$1, count: ScanScreen.debugPhone?.$2 ?? _phoneCount, onStop: _stopPhone),
               Expanded(
                 child: _entries.isEmpty
                     ? Padding(
@@ -374,6 +559,14 @@ class _ScanScreenState extends State<ScanScreen> {
                             textAlign: TextAlign.center,
                             style: TextStyle(color: Colors.white70, height: 1.5),
                           ),
+                          if (!_mobile && _phone == null) ...[
+                            const SizedBox(height: 10),
+                            Text(
+                              tr('Telefonla okutmak için "Telefondan al"a basın: telefonda Netice ile okuttuğunuz her kâğıt aynı Wi-Fi üzerinden anında buraya gelir.'),
+                              textAlign: TextAlign.center,
+                              style: const TextStyle(color: Colors.white70, height: 1.5),
+                            ),
+                          ],
                           const SizedBox(height: 16),
                           TextButton(
                             onPressed: _busy ? null : _trySample,
@@ -390,6 +583,7 @@ class _ScanScreenState extends State<ScanScreen> {
                           exam: exam,
                           students: students,
                           missing: missing,
+                          group: group,
                         ),
                       ),
               ),
@@ -416,7 +610,7 @@ class _ScanScreenState extends State<ScanScreen> {
                           label: Text(tr('Taranmış PDF')),
                         ),
                       ),
-                    ] else
+                    ] else ...[
                       Expanded(
                         child: FilledButton.icon(
                           onPressed: _busy ? null : _pickFiles,
@@ -424,6 +618,19 @@ class _ScanScreenState extends State<ScanScreen> {
                           label: Text(tr('Fotoğraf / PDF seç')),
                         ),
                       ),
+                      // Telefonda Netice ile okunan kâğıtlar Wi-Fi ile buraya gelir
+                      // (açıkken kod paneli üstte görünür).
+                      if (_phone == null) ...[
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: FilledButton.tonalIcon(
+                          onPressed: _startPhone,
+                          icon: const Icon(Icons.phonelink_rounded),
+                          label: Text(tr('Telefondan al')),
+                        ),
+                      ),
+                      ],
+                    ],
                   ]),
                   const SizedBox(height: 6),
                   TextButton.icon(
@@ -449,6 +656,94 @@ class _ScanScreenState extends State<ScanScreen> {
   }
 }
 
+/// "Telefondan al" açıkken: eşleşme kodu, adres ve telefondaki adımlar.
+class _PhonePanel extends StatelessWidget {
+  final PhoneLinkHost host;
+  final List<String> addresses;
+  final String? phone;
+  final int count;
+  final VoidCallback onStop;
+  const _PhonePanel({required this.host, required this.addresses, required this.phone, required this.count, required this.onStop});
+
+  @override
+  Widget build(BuildContext context) {
+    const muted = TextStyle(color: Colors.white70, height: 1.45);
+    Widget step(int n, String text) => Padding(
+          padding: const EdgeInsets.only(bottom: 6),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Container(
+              width: 22,
+              height: 22,
+              alignment: Alignment.center,
+              decoration: const BoxDecoration(color: NColors.emerald, shape: BoxShape.circle),
+              child: Text('$n', style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w800)),
+            ),
+            const SizedBox(width: 10),
+            Expanded(child: Text(text, style: muted)),
+          ]),
+        );
+    final connected = phone != null;
+    return Container(
+      margin: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: NColors.darkSurface,
+        borderRadius: BorderRadius.circular(20),
+        border: Border.all(color: NColors.emerald.withValues(alpha: 0.55)),
+      ),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          Icon(connected ? Icons.phonelink_ring_rounded : Icons.wifi_tethering_rounded, color: NColors.emerald),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(
+              connected
+                  ? tr('{0} bağlı · {1} kâğıt geldi', [phone, count])
+                  : tr('Telefon bekleniyor · bu ekranı açık tutun'),
+              style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800),
+            ),
+          ),
+          TextButton.icon(
+            style: TextButton.styleFrom(foregroundColor: Colors.white),
+            onPressed: onStop,
+            icon: const Icon(Icons.stop_rounded, size: 18),
+            label: Text(tr('Durdur')),
+          ),
+        ]),
+        const SizedBox(height: 12),
+        LayoutBuilder(builder: (context, c) {
+          final code = Column(children: [
+            Text(tr('EŞLEŞME KODU'), style: const TextStyle(fontSize: 11, letterSpacing: 1.2, color: Colors.white60, fontWeight: FontWeight.w700)),
+            Text(host.pin,
+                style: const TextStyle(color: Colors.white, fontSize: 44, fontWeight: FontWeight.w800, letterSpacing: 10, fontFeatures: tabular)),
+            if (addresses.isNotEmpty)
+              Text(tr('Adres: {0}', [addresses.map((a) => host.port == phoneLinkPort ? a : '$a:${host.port}').join(' · ')]),
+                  style: const TextStyle(color: Colors.white60, fontSize: 12.5)),
+          ]);
+          final steps = Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            step(1, tr('Telefonu bu bilgisayarla aynı Wi-Fi ağına bağlayın.')),
+            step(2, tr('Telefonda Netice\'yi açın, "Okut"a basın ve "Bilgisayara okut"u seçin.')),
+            step(3, tr('Listede bu bilgisayara dokunun ve yandaki kodu yazın.')),
+            step(4, tr('Kâğıtları telefonun kamerasına gösterin. Her kâğıt anında buraya gelir.')),
+          ]);
+          return c.maxWidth >= 560
+              ? Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
+                  SizedBox(width: 200, child: code),
+                  const SizedBox(width: 16),
+                  Expanded(child: steps),
+                ])
+              : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [code, const SizedBox(height: 12), steps]);
+        }),
+        if (Platform.isWindows) ...[
+          const SizedBox(height: 4),
+          Text(tr('Windows güvenlik duvarı izin sorarsa "Erişime izin ver"e basın.'),
+              style: const TextStyle(color: Colors.white54, fontSize: 12)),
+        ],
+      ]),
+    );
+  }
+}
+
 /// Kâğıdın depodaki güncel hâli (görüntü eklendi, öğrencisi bulundu…).
 Sheet _current(AppStore store, Sheet s) =>
     store.sheets.where((x) => identical(x, s)).firstOrNull ??
@@ -463,7 +758,8 @@ class _EntryCard extends StatelessWidget {
   final Exam exam;
   final Map<String, Student> students;
   final List<Student> missing;
-  const _EntryCard({required this.entry, required this.exam, required this.students, required this.missing});
+  final List<Exam>? group;
+  const _EntryCard({required this.entry, required this.exam, required this.students, required this.missing, this.group});
 
   @override
   Widget build(BuildContext context) {
@@ -506,16 +802,59 @@ class _EntryCard extends StatelessWidget {
       );
     }
     final sheet = _current(store, raw);
-    final r = Scorer.score(exam, sheet);
+    final placedIn = store.examById(sheet.examId) ?? exam;
+    final r = Scorer.score(placedIn, sheet);
     final st = students[sheet.studentId];
     final reviewN = sheet.answers.where((a) => a.needsReview).length;
+    final g = group;
+    Widget titled(String text, {bool badge = true}) => Row(children: [
+          if (g != null && badge) ...[ClassBadge(placedIn.className), const SizedBox(width: 8)],
+          Expanded(child: Text(text, style: const TextStyle(fontWeight: FontWeight.w700))),
+        ]);
+    // Toplu okuma: kâğıdın sınıfı bulunamadı; öğretmen sınıfı ve öğrenciyi seçer.
+    if (st == null && g != null && sheet.unplaced) {
+      return Card(
+        shape: redBorder,
+        child: Padding(
+          padding: const EdgeInsets.only(bottom: 10),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            ListTile(
+              leading: redX,
+              title: titled(tr('Sınıfı bulunamadı'), badge: false),
+              subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                line(entry.source, t.colorScheme.onSurfaceVariant),
+                line(unplacedReason(store, sheet, g), NColors.coral, bold: true),
+              ]),
+              trailing: Text(fmt1(r.score),
+                  style: t.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w800, fontFeatures: tabular)),
+            ),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              child: Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: FilledButton.icon(
+                  key: const Key('sinif_sec'),
+                  style: FilledButton.styleFrom(
+                    backgroundColor: NColors.buttonBg(t.brightness == Brightness.dark),
+                    foregroundColor: NColors.buttonFg(t.brightness == Brightness.dark),
+                  ),
+                  onPressed: () => showPlaceSheet(context, sheet, g),
+                  icon: const Icon(Icons.how_to_reg_rounded),
+                  label: Text(tr('Sınıf ve öğrenci seç')),
+                ),
+              ),
+            ),
+          ]),
+        ),
+      );
+    }
     if (st == null) {
       final sug = store.suggestStudents(sheet);
       return Card(
         shape: redBorder,
         child: ListTile(
           leading: redX,
-          title: Text(tr('Öğrenci tespit edilemedi'), style: const TextStyle(fontWeight: FontWeight.w700)),
+          title: titled(tr('Öğrenci tespit edilemedi')),
           subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             line('${entry.source} · ${unmatchedLabel(sheet)}', t.colorScheme.onSurfaceVariant),
             line(tr('Okunamayan bölge: {0}', [unmatchedReason(store, sheet)]), NColors.coral, bold: true),
@@ -534,7 +873,7 @@ class _EntryCard extends StatelessWidget {
     return Card(
       child: ListTile(
         leading: warn ? mark(NColors.amber, Icons.priority_high) : mark(NColors.emerald, Icons.check),
-        title: Text('${st.fullName} · ${st.number}', style: const TextStyle(fontWeight: FontWeight.w700)),
+        title: titled('${st.fullName} · ${st.number}'),
         subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           if (note != null) line(note, NColors.emerald, bold: true),
           warn
@@ -566,27 +905,27 @@ GrayImage _rgbaToGray(Uint8List rgba, int w, int h) {
 
 class _Job {
   final GrayImage image;
-  final ReadSpec spec;
+  final MixedSpec spec;
   _Job(this.image, this.spec);
 }
 
-(OmrResult, Uint8List?) _readJob(_Job j) {
-  final r = readSheet(j.image, j.spec, fromFile: true);
+(OmrResult, Uint8List?, String?) _readJob(_Job j) {
+  final (r, used, other) = readSheetMixed(j.image, j.spec);
   Uint8List? jpeg;
   try {
-    jpeg = sheetJpeg(j.image, r, j.spec);
+    jpeg = sheetJpeg(j.image, r, used);
   } catch (_) {}
-  return (r, jpeg);
+  return (r, jpeg, other);
 }
 
 class _RgbaJob {
   final Uint8List rgba;
   final int w, h;
-  final ReadSpec spec;
+  final MixedSpec spec;
   _RgbaJob(this.rgba, this.w, this.h, this.spec);
 }
 
-(OmrResult, Uint8List?) _readRgbaJob(_RgbaJob j) => _readJob(_Job(_rgbaToGray(j.rgba, j.w, j.h), j.spec));
+(OmrResult, Uint8List?, String?) _readRgbaJob(_RgbaJob j) => _readJob(_Job(_rgbaToGray(j.rgba, j.w, j.h), j.spec));
 
 int? _pageCountJob(Uint8List bytes) => pdfPageCount(bytes);
 

@@ -39,6 +39,14 @@ class Student {
   /// Yalnızca bu cihazda tutulur; ortak sınav dosyalarına yazılmaz.
   final String parentPhone;
 
+  /// İkinci velinin telefonu (anne/baba ayrı ayrı; isteğe bağlı).
+  /// Yalnızca bu cihazda tutulur; ortak sınav dosyalarına yazılmaz.
+  final String parentPhone2;
+
+  /// Velinin e-postası (isteğe bağlı; karneyi e-postayla göndermek için).
+  /// Birden çok adres virgülle yazılabilir. Yalnızca bu cihazda tutulur.
+  final String parentEmail;
+
   /// Öğrencinin e-postası (isteğe bağlı). Google Classroom ve Moodle'a not
   /// aktarırken öğrenciyi kesin eşleştirmek için kullanılır.
   final String email;
@@ -62,6 +70,8 @@ class Student {
     required this.number,
     required this.className,
     this.parentPhone = '',
+    this.parentPhone2 = '',
+    this.parentEmail = '',
     this.email = '',
     this.parentLanguage = '',
     this.goal,
@@ -72,6 +82,8 @@ class Student {
     String? number,
     String? className,
     String? parentPhone,
+    String? parentPhone2,
+    String? parentEmail,
     String? email,
     String? parentLanguage,
     double? goal,
@@ -85,11 +97,23 @@ class Student {
         number: number ?? this.number,
         className: className ?? this.className,
         parentPhone: parentPhone ?? this.parentPhone,
+        parentPhone2: parentPhone2 ?? this.parentPhone2,
+        parentEmail: parentEmail ?? this.parentEmail,
         email: email ?? this.email,
         parentLanguage: parentLanguage ?? this.parentLanguage,
         goal: clearGoal ? null : (goal ?? this.goal),
         nationalId: nationalId ?? this.nationalId,
       );
+
+  /// Cihazdan çıkan dosyalar için: veli iletişim bilgileri ve kimlik no silinir.
+  Student withoutPrivate() => copyWith(parentPhone: '', parentPhone2: '', parentEmail: '', nationalId: '');
+
+  /// Kayıtlı veli telefonları (boş olmayanlar).
+  List<String> get parentPhones => [for (final p in [parentPhone, parentPhone2]) if (p.trim().isNotEmpty) p.trim()];
+
+  /// Kayıtlı veli e-postaları (virgül/noktalı virgülle ayrılmış olabilir).
+  List<String> get parentEmails =>
+      [for (final e in parentEmail.split(RegExp(r'[,;\s]+'))) if (e.contains('@')) e.trim()];
 
   /// Çince ve Japonca adlar arasında boşluk bırakılmaz (王伟).
   String get fullName => _cjk.hasMatch(firstName) && _cjk.hasMatch(lastName) ? '$firstName$lastName' : '$firstName $lastName';
@@ -102,6 +126,8 @@ class Student {
         'number': number,
         'className': className,
         if (parentPhone.isNotEmpty) 'parentPhone': parentPhone,
+        if (parentPhone2.isNotEmpty) 'parentPhone2': parentPhone2,
+        if (parentEmail.isNotEmpty) 'parentEmail': parentEmail,
         if (email.isNotEmpty) 'email': email,
         if (parentLanguage.isNotEmpty) 'parentLanguage': parentLanguage,
         if (goal != null) 'goal': goal,
@@ -115,6 +141,8 @@ class Student {
         number: j['number'] as String,
         className: j['className'] as String,
         parentPhone: j['parentPhone'] as String? ?? '',
+        parentPhone2: j['parentPhone2'] as String? ?? '',
+        parentEmail: j['parentEmail'] as String? ?? '',
         email: j['email'] as String? ?? '',
         parentLanguage: j['parentLanguage'] as String? ?? '',
         goal: (j['goal'] as num?)?.toDouble(),
@@ -818,6 +846,11 @@ class Sheet {
   /// Öğretmen elle seçince ya da tam okununca null.
   final String? autoMatch;
 
+  /// Tüm sınıfların toplu okunmasında kâğıdın hangi sınıfa ait olduğu
+  /// bulunamadı (numara hiçbir sınıf listesinde yok ya da birden çok sınıfta
+  /// var). Kâğıt başlanan sınıfta bekler; öğretmen sınıfı ve öğrenciyi seçer.
+  final bool unplaced;
+
   const Sheet({
     required this.examId,
     this.studentId,
@@ -832,12 +865,14 @@ class Sheet {
     this.classicForm = false,
     this.rubricLevels = const {},
     this.autoMatch,
+    this.unplaced = false,
   });
 
   bool get needsReview =>
       studentId == null || answers.any((a) => a.needsReview);
 
   Sheet copyWith({
+    String? examId,
     String? studentId,
     List<Answer>? answers,
     List<double?>? openScores,
@@ -845,9 +880,10 @@ class Sheet {
     Map<int, List<int>>? rubricLevels,
     String? autoMatch,
     bool clearAutoMatch = false,
+    bool? unplaced,
   }) =>
       Sheet(
-        examId: examId,
+        examId: examId ?? this.examId,
         studentId: studentId ?? this.studentId,
         answers: answers ?? this.answers,
         booklet: booklet,
@@ -860,6 +896,7 @@ class Sheet {
         classicForm: classicForm,
         rubricLevels: rubricLevels ?? this.rubricLevels,
         autoMatch: clearAutoMatch ? null : (autoMatch ?? this.autoMatch),
+        unplaced: unplaced ?? this.unplaced,
       );
 
   Map<String, dynamic> toJson() => {
@@ -876,6 +913,7 @@ class Sheet {
         if (classicForm) 'classicForm': true,
         if (rubricLevels.isNotEmpty) 'rubricLevels': {for (final e in rubricLevels.entries) '${e.key}': e.value},
         if (autoMatch != null) 'autoMatch': autoMatch,
+        if (unplaced) 'unplaced': true,
       };
 
   factory Sheet.fromJson(Map<String, dynamic> j) => Sheet(
@@ -897,6 +935,7 @@ class Sheet {
             if (int.tryParse('${e.key}') != null) int.parse('${e.key}'): (e.value as List).cast<int>()
         },
         autoMatch: j['autoMatch'] as String?,
+        unplaced: j['unplaced'] == true,
       );
 }
 

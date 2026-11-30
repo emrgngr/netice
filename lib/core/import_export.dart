@@ -322,8 +322,25 @@ class StudentImport {
     var iLast = find(['soyad']);
     var iFull = find(['adsoyad', 'adisoyadi', 'adsoyadi']);
     final iClass = find(['sinif', 'sube']);
-    final iPhone = find(['velitelefonu', 'velitelefon', 'velitel', 'velicep', 'telefon', 'gsm', 'cep', 'phone']);
-    final iMail = find(['eposta', 'email', 'mail', 'epostaadresi', 'emailaddress']);
+    // Önce ikinci veli ve veli e-postası sütunları bulunur; genel "telefon"
+    // ve "e-posta" aramaları bu sütunları atlar.
+    final iPhone2 = find(['2velitelefonu', 'velitelefonu2', '2velitel', 'velitel2', 'ikincivelitelefonu', 'ikinciveli',
+        'babatelefonu', 'babatel', 'babacep', 'parentphone2', 'secondparentphone', 'guardian2phone', 'fatherphone', 'mobile2', 'phone2', 'telefon2']);
+    final iParentMail = find(['velieposta', 'velieposta1', 'veliemail', 'velimail', 'parentemail', 'parentmail', 'guardianemail', 'parentsemail']);
+    int findExcept(List<String> keys, Set<int> skip) {
+      for (final k in keys) {
+        final i = header.indexed.where((e) => !skip.contains(e.$1) && e.$2 == k).firstOrNull?.$1;
+        if (i != null) return i;
+      }
+      for (final k in keys) {
+        final i = header.indexed.where((e) => !skip.contains(e.$1) && e.$2.contains(k)).firstOrNull?.$1;
+        if (i != null) return i;
+      }
+      return -1;
+    }
+
+    final iPhone = findExcept(['velitelefonu', 'velitelefon', 'velitel', 'velicep', 'annetelefonu', 'annetel', 'parentphone', 'guardianphone', 'mothersphone', 'motherphone', 'telefon', 'gsm', 'cep', 'phone', 'mobile'], {iPhone2});
+    final iMail = findExcept(['eposta', 'email', 'mail', 'epostaadresi', 'emailaddress'], {iParentMail});
     final iLang = find(['velidili', 'velidil', 'parentlanguage', 'homelanguage', 'evdili', 'anadili']);
     final iNid = find(['tckimlikno', 'tckimlik', 'tcno', 'yabancikimlikno', 'kimlikno', 'kimlik', 'pasaportno', 'pasaport', 'passport', 'nationalid', 'idnumber', 'tc']);
     final hasHeader = iNo >= 0 || iFirst >= 0 || iFull >= 0;
@@ -356,6 +373,8 @@ class StudentImport {
         number: no,
         className: at(iClass).isNotEmpty ? at(iClass) : defaultClass,
         parentPhone: iPhone >= 0 ? at(iPhone).trim() : '',
+        parentPhone2: iPhone2 >= 0 ? at(iPhone2).trim() : '',
+        parentEmail: iParentMail >= 0 && at(iParentMail).contains('@') ? at(iParentMail).trim() : '',
         email: iMail >= 0 && at(iMail).contains('@') ? at(iMail).trim() : '',
         parentLanguage: iLang >= 0 ? languageCodeOf(at(iLang)) : '',
         nationalId: iNid >= 0 ? IdFields.normalizeId(at(iNid)) : '',

@@ -45,6 +45,27 @@ enum AiDifficulty {
       };
 }
 
+/// Üretim planı: [pcts] (kolay, orta, zor yüzdeleri, toplam 100) verilmişse
+/// [count] soru bu oranla üç zorluğa paylaştırılır (ör. 20 soru, %30/%50/%20
+/// → 6 kolay, 10 orta, 4 zor); verilmemişse tek zorlukla [count] soru.
+List<(AiDifficulty, int)> aiDifficultyPlan(int count, AiDifficulty difficulty, {(int, int, int)? pcts}) {
+  if (pcts == null) return [(difficulty, count)];
+  final parts = BankStore.apportion(count, [pcts.$1, pcts.$2, pcts.$3]);
+  return [
+    for (final (i, d) in const [AiDifficulty.easy, AiDifficulty.medium, AiDifficulty.hard].indexed)
+      if (parts[i] > 0) (d, parts[i]),
+  ];
+}
+
+/// Belirli bir zorlukla istenen sorular o zorlukla etiketlenir (kitapçıkta
+/// yüzdeyle seçim doğru çalışsın); karışıkta yapay zekânın etiketi kalır.
+Difficulty? aiDifficultyTag(AiDifficulty d) => switch (d) {
+      AiDifficulty.mixed => null,
+      AiDifficulty.easy => Difficulty.easy,
+      AiDifficulty.medium => Difficulty.medium,
+      AiDifficulty.hard => Difficulty.hard,
+    };
+
 class AiOptions {
   final int count;
   final int choices;

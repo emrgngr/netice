@@ -8,6 +8,7 @@ import 'package:pdf/pdf.dart';
 import 'package:pdf/src/pdf/font/arabic.dart' as arabic_text;
 import 'package:pdf/widgets.dart' as pw;
 
+import '../core/batch_forms.dart';
 import '../core/bloom.dart';
 import '../core/font_downloads.dart';
 import '../core/fonts.dart';
@@ -31,6 +32,7 @@ import 'kid_pdf.dart';
 import 'kid_reports_pdf.dart';
 
 part 'teaching_pdf.dart';
+part 'student_pages_pdf.dart';
 
 const _ink = PdfColor.fromInt(0xFF0F1B3D);
 const _emerald = PdfColor.fromInt(0xFF10B981);
@@ -200,6 +202,167 @@ Future<Uint8List> buildClassFormsPdf(List<(Exam, List<Student>)> groups,
   return doc.save();
 }
 
+/// Toplu optik form çıktısı ([planBatchForms]): birden çok dersin ve sınıfın
+/// isimli formları, ayırıcı sayfalar ve yedek formlar tek PDF'te. Her form
+/// kendi sınavının makine koduyla basılır.
+Future<Uint8List> buildBatchFormsPdf(List<BatchPage> pages,
+    {SchoolInfo school = const SchoolInfo(), Uint8List? logo, String title = ''}) async {
+  final fonts = await _Fonts.load();
+  final doc = pw.Document(
+      theme: fonts.theme, title: title.isEmpty ? tr('Toplu optik form') : title, author: tr('Netice'));
+  final logoImg = logo == null ? null : pw.MemoryImage(logo);
+  final layouts = <String, FormLayout>{};
+  FormLayout layoutOf(Exam exam) => layouts.putIfAbsent(
+      exam.id,
+      () => FormLayout(
+          questionCount: exam.questionCount,
+          choiceCount: exam.choiceCount,
+          booklets: exam.bookletCount,
+          digits: exam.numberDigits,
+          ids: FormLayout.fittingIds(exam.idFields,
+              questions: exam.questionCount, digits: exam.numberDigits, booklets: exam.bookletCount)));
+  for (final p in pages) {
+    switch (p) {
+      case BatchFormPage(:final exam, :final student, :final booklet):
+        doc.addPage(_formPage(layoutOf(exam), exam, fonts, school, student: student, booklet: booklet, logo: logoImg));
+      case BatchDividerPage():
+        doc.addPage(_batchDivider(p, school, logoImg));
+      case BatchBlankPage():
+        doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, build: (_) => pw.SizedBox()));
+    }
+  }
+  if (pages.isEmpty) doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, build: (_) => pw.SizedBox()));
+  return doc.save();
+}
+
+/// Ayırıcı sayfa: sınıf / ders başlığı, özet ve isteğe bağlı teslim listesi.
+/// Köşe kareleri ve okuma dairesi yoktur; yanlışlıkla okutulursa form sayılmaz.
+pw.Page _batchDivider(BatchDividerPage p, SchoolInfo school, pw.ImageProvider? logo) {
+  const band = PdfColor.fromInt(0xFF059669); // koyu zümrüt: üstünde beyaz yazı
+  final list = p.students;
+  final cols = list.length > 30 ? 2 : 1;
+  const perCol = 42;
+  final shown = list.take(perCol * cols).toList();
+  pw.Widget row(int i, Student s) => pw.Container(
+        height: 15,
+        padding: const pw.EdgeInsets.symmetric(horizontal: 6),
+        decoration: pw.BoxDecoration(
+          color: i.isEven ? _ivory : PdfColors.white,
+          border: const pw.Border(bottom: pw.BorderSide(color: _line, width: 0.4)),
+        ),
+        child: pw.Row(children: [
+          pw.SizedBox(width: 18, child: pw.Text('${i + 1}', style: const pw.TextStyle(fontSize: 7, color: _muted))),
+          pw.SizedBox(width: 42, child: pw.Text(s.number, style: pw.TextStyle(fontSize: 8, fontWeight: pw.FontWeight.bold, color: _ink))),
+          pw.Expanded(
+              child: pw.Text('${s.firstName} ${s.lastName}'.trim(),
+                  maxLines: 1, style: const pw.TextStyle(fontSize: 8, color: _ink))),
+          pw.Container(
+            width: cols == 2 ? 46 : 90,
+            height: 10,
+            decoration: const pw.BoxDecoration(border: pw.Border(bottom: pw.BorderSide(color: _gray, width: 0.5))),
+          ),
+        ]),
+      );
+  pw.Widget head() => pw.Container(
+        height: 15,
+        padding: const pw.EdgeInsets.symmetric(horizontal: 6),
+        decoration: const pw.BoxDecoration(color: _ink),
+        child: pw.Row(children: [
+          pw.SizedBox(width: 18, child: pw.Text('#', style: pw.TextStyle(fontSize: 7, color: PdfColors.white, fontWeight: pw.FontWeight.bold))),
+          pw.SizedBox(width: 42, child: pw.Text(tr('No'), style: pw.TextStyle(fontSize: 7, color: PdfColors.white, fontWeight: pw.FontWeight.bold))),
+          pw.Expanded(child: pw.Text(tr('Ad Soyad'), style: pw.TextStyle(fontSize: 7, color: PdfColors.white, fontWeight: pw.FontWeight.bold))),
+          pw.SizedBox(
+              width: cols == 2 ? 46 : 90,
+              child: pw.Text(tr('İmza'), style: pw.TextStyle(fontSize: 7, color: PdfColors.white, fontWeight: pw.FontWeight.bold))),
+        ]),
+      );
+  return pw.Page(
+    textDirection: _dir,
+    pageFormat: PdfPageFormat.a4,
+    margin: const pw.EdgeInsets.fromLTRB(40, 36, 40, 32),
+    build: (ctx) => pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.stretch, children: [
+      pw.Container(
+        padding: const pw.EdgeInsets.fromLTRB(22, 18, 22, 18),
+        decoration: pw.BoxDecoration(color: band, borderRadius: pw.BorderRadius.circular(14)),
+        child: pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.center, children: [
+          pw.Expanded(
+            child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+              pw.Text(tr('Optik form · ayırıcı sayfa'),
+                  style: const pw.TextStyle(color: PdfColors.white, fontSize: 9, letterSpacing: 0.4)),
+              pw.SizedBox(height: 6),
+              pw.Text(p.title,
+                  maxLines: 2,
+                  style: pw.TextStyle(color: PdfColors.white, fontSize: 30, fontWeight: pw.FontWeight.bold)),
+              if (p.subtitle.isNotEmpty) ...[
+                pw.SizedBox(height: 4),
+                pw.Text(p.subtitle,
+                    maxLines: 2,
+                    style: pw.TextStyle(color: PdfColors.white, fontSize: 14, fontWeight: pw.FontWeight.bold)),
+              ],
+            ]),
+          ),
+          if (logo != null) ...[
+            pw.SizedBox(width: 12),
+            pw.Container(
+              width: 58,
+              height: 58,
+              padding: const pw.EdgeInsets.all(6),
+              decoration: pw.BoxDecoration(color: PdfColors.white, borderRadius: pw.BorderRadius.circular(12)),
+              child: pw.Image(logo, fit: pw.BoxFit.contain),
+            ),
+          ],
+        ]),
+      ),
+      pw.SizedBox(height: 14),
+      pw.Wrap(spacing: 8, runSpacing: 8, children: [
+        if (p.forms > 0)
+          pw.Container(
+            padding: const pw.EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+            decoration: pw.BoxDecoration(color: _ink, borderRadius: pw.BorderRadius.circular(20)),
+            child: pw.Text(tr('{0} form', [p.forms]),
+                style: pw.TextStyle(color: PdfColors.white, fontSize: 10, fontWeight: pw.FontWeight.bold)),
+          ),
+        for (final l in p.lines)
+          pw.Container(
+            padding: const pw.EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+            decoration: pw.BoxDecoration(
+                color: _ivory, borderRadius: pw.BorderRadius.circular(20), border: pw.Border.all(color: _line, width: 0.6)),
+            child: pw.Text(l, style: const pw.TextStyle(color: _ink, fontSize: 10)),
+          ),
+      ]),
+      if (school.name.trim().isNotEmpty) ...[
+        pw.SizedBox(height: 10),
+        pw.Text(school.name.trim(), style: pw.TextStyle(color: _muted, fontSize: 9, fontWeight: pw.FontWeight.bold)),
+      ],
+      if (shown.isNotEmpty) ...[
+        pw.SizedBox(height: 16),
+        pw.Text(tr('Teslim listesi'), style: pw.TextStyle(color: _ink, fontSize: 11, fontWeight: pw.FontWeight.bold)),
+        pw.SizedBox(height: 6),
+        pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+          for (var c = 0; c < cols; c++) ...[
+            if (c > 0) pw.SizedBox(width: 10),
+            pw.Expanded(
+              child: pw.Column(children: [
+                head(),
+                for (var i = c * perCol; i < math.min(shown.length, (c + 1) * perCol); i++) row(i, shown[i]),
+              ]),
+            ),
+          ],
+        ]),
+        if (list.length > shown.length)
+          pw.Padding(
+            padding: const pw.EdgeInsets.only(top: 4),
+            child: pw.Text(tr('+{0} öğrenci daha', [list.length - shown.length]),
+                style: const pw.TextStyle(color: _muted, fontSize: 8)),
+          ),
+      ],
+      pw.Spacer(),
+      pw.Text(tr('Bu sayfa okutulmaz; formları dağıtırken ayırıcı olarak kullanın.'),
+          textAlign: pw.TextAlign.center, style: const pw.TextStyle(color: _muted, fontSize: 8)),
+    ]),
+  );
+}
+
 /// Cevap anahtarı formu. [filled] ise doğru şıklar karartılmış basılır ve
 /// ikinci sayfada okunaklı bir anahtar listesi yer alır; değilse öğretmenin
 /// elle dolduracağı boş bir anahtar formu üretilir.
@@ -314,8 +477,17 @@ pw.Page _formPage(FormLayout layout, Exam exam, _Fonts fonts, SchoolInfo school,
           size: PdfPoint(PdfPageFormat.a4.width, PdfPageFormat.a4.height),
           painter: (canvas, size) => _paintForm(canvas, size, layout, exam, student,
               (String t, {bool bold = false}) => fonts.pick(ctx, t, bold: bold),
-              key: key, keyFilled: keyFilled, school: school, booklet: booklet, logo: logo != null),
+              key: key, keyFilled: keyFilled, school: school, booklet: booklet, logo: logo != null, badges: brandStripOn(form: true)),
         ),
+        // Mağaza rozetleri: alt köşe kareleri arasında, karelerden en az
+        // 7 mm uzakta ve okuma alanlarının dışında (tool/form_rozet_kontrol_test.dart).
+        if (brandStripOn(form: true))
+          pw.Positioned(
+            left: _formBadgeLeft * PdfPageFormat.mm,
+            top: _formBadgeTop * PdfPageFormat.mm,
+            child: formBadgeStrip(
+                width: (210 - 2 * _formBadgeLeft) * PdfPageFormat.mm, height: _formBadgeHeight * PdfPageFormat.mm),
+          ),
         if (logo != null)
           pw.Positioned(
             left: _formLogoLeft * PdfPageFormat.mm,
@@ -329,6 +501,12 @@ pw.Page _formPage(FormLayout layout, Exam exam, _Fonts fonts, SchoolInfo school,
       ]),
     );
 
+/// Optik formdaki rozet şeridi (mm): köşe kareleri x 10–20 ve 190–200,
+/// y 277–287; rozetler x 27–183, y 279,5–289,5.
+const _formBadgeLeft = 27.0;
+const _formBadgeTop = 279.5;
+const _formBadgeHeight = 10.0;
+
 const _frame = PdfColor.fromInt(0xFFB9B3A6);
 const _tint = PdfColor.fromInt(0xFFF3F1EB);
 // Formdaki etiketler: gri değil, koyu ve okunaklı.
@@ -340,7 +518,7 @@ const _label = PdfColor.fromInt(0xFF374151);
 typedef _FontPicker = (PdfFont, String) Function(String t, {bool bold});
 
 void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Student? s, _FontPicker fonts,
-    {bool key = false, bool keyFilled = false, SchoolInfo school = const SchoolInfo(), int? booklet, bool logo = false}) {
+    {bool key = false, bool keyFilled = false, SchoolInfo school = const SchoolInfo(), int? booklet, bool logo = false, bool badges = false}) {
   const mm = PdfPageFormat.mm;
   // PDF koordinatları sol alttan başlar; form mm koordinatları sol üstten.
   double x(double v) => v * mm;
@@ -780,6 +958,9 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
   text(tr('Formu %100 ölçekle yazdırın; fotokopiyle çoğaltabilirsiniz.'), 186, 271.5, fitPt(tr('Formu %100 ölçekle yazdırın; fotokopiyle çoğaltabilirsiniz.'), 6.4, 95), right: true, color: _label);
 
   // ---- Tanıtım (alt köşe kareleri arasında; okuma alanlarının dışında) ----
+  // Mağaza rozetleri açıksa bu alanı rozetler kullanır (_formPage çizer);
+  // rozetler kapalıysa (Pro) tanıtım yazısı da çizilmez.
+  if (badges || !brandStripOn(form: true)) return;
   g.setStrokeColor(_frame);
   g.setLineWidth(0.4);
   g.drawLine(x(24), y(277.6), x(186), y(277.6));
@@ -973,7 +1154,7 @@ class _Kit {
       ],
     ),
     pw.SizedBox(height: 3),
-    brandStrip(),
+    brandStrip(ctx: ctx),
   ]);
 
   pw.Widget title(String t, [String? sub]) => pw.Padding(
@@ -1609,6 +1790,8 @@ Future<Uint8List> buildStudentCardsPdf({
 
   /// Çocuk sınavlarında gelişim grafiği için öğrencinin tüm sınavları.
   Map<String, List<HistoryEntry>> history = const {},
+  /// Verilirse sayfalar bu belgeye eklenir (toplu öğrenci belgeleri); boş bayt döner.
+  pw.Document? into,
 }) async {
   if (exam.kidStyle) {
     return buildKidStudentCardsPdf(
@@ -1619,14 +1802,15 @@ Future<Uint8List> buildStudentCardsPdf({
         onlyStudentId: onlyStudentId,
         notes: notes,
         studyTopics: studyTopics,
-        history: history);
+        history: history,
+        into: into);
   }
   final fonts = await _Fonts.load(school.fontFamily);
   final r = ExamReport.build(exam, results);
   final deneme = exam.isMultiSubject ? DenemeReport.build(exam, results) : null;
   final k = _Kit(exam, school, docTitle: tr('Öğrenci Sınav Karnesi'), letterheadEveryPage: true);
   final max = exam.rule.maxScore;
-  final doc = pw.Document(
+  final doc = into ?? pw.Document(
     theme: fonts.theme,
     title: tr('{0} öğrenci karneleri', [exam.name]),
     author: tr('Netice'),
@@ -1658,7 +1842,7 @@ Future<Uint8List> buildStudentCardsPdf({
         if (res.outcomes[i] == Outcome.wrong || res.outcomes[i] == Outcome.blank) i,
     ];
     doc.addPage(
-      pw.Page(textDirection: _dir, 
+      pw.Page(theme: fonts.theme, textDirection: _dir, 
         pageFormat: PdfPageFormat.a4,
         margin: const pw.EdgeInsets.fromLTRB(36, 30, 36, 30),
         build: (ctx) => pw.Column(
@@ -1886,10 +2070,10 @@ Future<Uint8List> buildStudentCardsPdf({
       ),
     );
   }
-  if (r.standings.isEmpty) {
-    doc.addPage(pw.Page(textDirection: _dir, build: (_) => pw.Center(child: pw.Text(tr('Henüz okunan kâğıt yok.')))));
+  if (into == null && r.standings.isEmpty) {
+    doc.addPage(pw.Page(theme: fonts.theme, textDirection: _dir, build: (_) => pw.Center(child: pw.Text(tr('Henüz okunan kâğıt yok.')))));
   }
-  return doc.save();
+  return into != null ? Uint8List(0) : doc.save();
 }
 
 PdfColor _heatColor(double v) => v >= 0.7
@@ -2296,19 +2480,23 @@ Future<Uint8List> buildTermGradesPdf(TermReport t, {SchoolInfo school = const Sc
 
 /// Dönem kazanım karnesi: her öğrenciye bir sayfa; dönemdeki sınavları,
 /// gelişim grafiği ve kazanım bazında birikimli başarısı.
-Future<Uint8List> buildTermCardsPdf(TermReport t, {SchoolInfo school = const SchoolInfo(), String? onlyStudentId}) async {
+Future<Uint8List> buildTermCardsPdf(TermReport t, {SchoolInfo school = const SchoolInfo(), String? onlyStudentId,
+  /// Verilirse sayfalar bu belgeye eklenir (toplu öğrenci belgeleri); boş bayt döner.
+  pw.Document? into,
+}) async {
   // Dönemin bütün sınavları çocuk görünümündeyse çocuk dönem karnesi.
   if (t.exams.isNotEmpty && t.exams.every((e) => e.exam.kidStyle)) {
-    return buildKidTermCardsPdf(t, school: school, onlyStudentId: onlyStudentId);
+    return buildKidTermCardsPdf(t, school: school, onlyStudentId: onlyStudentId, into: into);
   }
   final fonts = await _Fonts.load(school.fontFamily);
   final k = _termKit(t, school, tr('Dönem Kazanım Karnesi'), everyPage: true);
-  final doc = pw.Document(
+  final doc = into ?? pw.Document(
       theme: fonts.theme, title: tr('Dönem kazanım karnesi'), author: tr('Netice'));
   final rows = t.rows.where((r) => r.average != null && (onlyStudentId == null || r.student.id == onlyStudentId)).toList();
   if (rows.isEmpty) {
-    doc.addPage(pw.Page(textDirection: _dir, build: (_) => pw.Center(child: pw.Text(tr('Bu dönemde sonucu olan öğrenci yok.')))));
-    return doc.save();
+    if (into != null) return Uint8List(0);
+    doc.addPage(pw.Page(theme: fonts.theme, textDirection: _dir, build: (_) => pw.Center(child: pw.Text(tr('Bu dönemde sonucu olan öğrenci yok.')))));
+    return into != null ? Uint8List(0) : doc.save();
   }
   PdfColor tone(double v) => v >= 0.7 ? _emerald : (v >= 0.5 ? _amber : _coral);
 
@@ -2317,7 +2505,7 @@ Future<Uint8List> buildTermCardsPdf(TermReport t, {SchoolInfo school = const Sch
     final strong = out.where((e) => e.value.$1 >= 0.7).map((e) => e.key).take(4).toList();
     final weak = out.reversed.where((e) => e.value.$1 < 0.5).map((e) => e.key).take(4).toList();
     final taken = [for (var i = 0; i < t.exams.length; i++) if (r.scores[i] != null) i];
-    doc.addPage(pw.Page(textDirection: _dir, 
+    doc.addPage(pw.Page(theme: fonts.theme, textDirection: _dir, 
       pageFormat: PdfPageFormat.a4,
       margin: const pw.EdgeInsets.fromLTRB(36, 30, 36, 30),
       build: (ctx) => pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
@@ -2416,7 +2604,7 @@ Future<Uint8List> buildTermCardsPdf(TermReport t, {SchoolInfo school = const Sch
       ]),
     ));
   }
-  return doc.save();
+  return into != null ? Uint8List(0) : doc.save();
 }
 
 

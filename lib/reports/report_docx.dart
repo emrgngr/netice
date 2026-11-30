@@ -15,6 +15,7 @@ import '../core/report.dart';
 import '../core/scoring.dart';
 import '../core/term.dart';
 import '../l10n/l10n.dart';
+import 'docx_badges.dart';
 
 String _x(String s) => s
     .replaceAll('&', '&amp;')
@@ -190,8 +191,10 @@ class DocxReport {
 
   Uint8List save({String title = ''}) {
     final w = landscape ? 16838 : 11906, h = landscape ? 11906 : 16838;
+    // Mağaza rozetleri ve karekod (Ayarlar > Belgelerdeki mağaza rozetleri).
+    final badges = docxBadgeFooter(textWidthTwips: w - 1800);
     final footer = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
-        '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+        '<w:ftr ${DocxBadgeFooter.namespaces}>'
         '<w:p><w:pPr><w:jc w:val="center"/></w:pPr>'
         '${_run(tr('Netice ile hazırlandı'), size: 8, color: '6B7280')}${_run('  ·  ', size: 8, color: '6B7280')}'
         '<w:r><w:rPr><w:color w:val="6B7280"/><w:sz w:val="16"/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r>'
@@ -199,7 +202,7 @@ class DocxReport {
         '<w:r><w:rPr><w:color w:val="6B7280"/><w:sz w:val="16"/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r>'
         '<w:r><w:rPr><w:color w:val="6B7280"/><w:sz w:val="16"/></w:rPr><w:t>1</w:t></w:r>'
         '<w:r><w:rPr><w:color w:val="6B7280"/><w:sz w:val="16"/></w:rPr><w:fldChar w:fldCharType="end"/></w:r>'
-        '</w:p></w:ftr>';
+        '</w:p>${badges?.paragraphs ?? ''}</w:ftr>';
     final doc = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
         '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" '
         'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><w:body>$_body'
@@ -220,6 +223,7 @@ class DocxReport {
           '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
           '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'
           '<Default Extension="xml" ContentType="application/xml"/>'
+          '<Default Extension="png" ContentType="image/png"/>'
           '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>'
           '<Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>'
           '<Override PartName="/word/footer1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>'
@@ -239,12 +243,16 @@ class DocxReport {
       'word/styles.xml': styles,
       'word/footer1.xml': footer,
       'docProps/core.xml': core,
+      if (badges != null) 'word/_rels/footer1.xml.rels': badges.relsFile,
     };
     final arc = Archive();
     files.forEach((name, content) {
       final bytes = utf8.encode(content);
       arc.addFile(ArchiveFile(name, bytes.length, bytes));
     });
+    for (final (name, bytes) in badges?.media ?? const <(String, Uint8List)>[]) {
+      arc.addFile(ArchiveFile('word/media/$name', bytes.length, bytes));
+    }
     return Uint8List.fromList(ZipEncoder().encode(arc));
   }
 }

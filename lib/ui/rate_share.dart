@@ -2,9 +2,9 @@ import 'dart:io' show Platform;
 
 import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../core/legal.dart';
+import '../core/store_open.dart';
 import '../main.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -40,7 +40,7 @@ Future<void> showRateDialog(BuildContext context, {VoidCallback? onFeedback}) as
     final apple = Platform.isIOS || (Platform.isMacOS && macAppStore && macAppStoreLive);
     final url = apple ? appStoreReviewUrl : (storePublished && Platform.isAndroid ? playStoreUrl : null);
     if (url != null) {
-      final ok = await launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
+      final ok = await openStoreLink(url);
       if (!ok && context.mounted) toast(context, tr('Mağaza açılamadı.'));
     } else {
       toast(context, tr('Teşekkürler! Netice mağazaya çıkınca bu düğme sizi doğrudan yorum sayfasına götürecek.'));

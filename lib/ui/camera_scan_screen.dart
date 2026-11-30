@@ -5,8 +5,9 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../core/models.dart';
+import '../core/phone_link.dart';
 import '../core/scoring.dart';
-import '../core/store.dart' show ScanStatus, specFor;
+import '../core/store.dart' show BulkScan, ScanStatus, specFor;
 import '../main.dart';
 import '../omr/form_layout.dart';
 import '../omr/frame_quality.dart';
@@ -14,6 +15,7 @@ import '../omr/omr_reader.dart';
 import '../omr/sheet_reader.dart';
 import '../omr/kid_layout.dart';
 import '../omr/serial_scanner.dart';
+import 'bulk_scan_ui.dart';
 import 'scan_feedback.dart';
 import 'exam_screen.dart';
 import 'review_screen.dart' show autoMatchNote, unmatchedReason;
@@ -32,7 +34,19 @@ class CameraScanScreen extends StatefulWidget {
   /// Sınav ekranından açıldıysa "Bitir" o ekrana geri döner (aynı sınav
   /// ekranı ikinci kez açılmaz; geri tuşu tek basışta öncekine gider).
   final bool fromExam;
-  const CameraScanScreen({super.key, required this.examId, this.fromExam = false});
+
+  /// Tüm sınıfların toplu okunması: okunacak sınıfların sınavları
+  /// (null = yalnız [examId] sınıfı).
+  final List<String>? classIds;
+
+  /// Toplu okumada formdaki sınav kodu sınıfı belirlesin mi.
+  final bool trustCode;
+
+  /// Telefondan bilgisayara okutma: kâğıtlar bu telefonda kaydedilmez,
+  /// okunur okunmaz Wi-Fi ile bilgisayara gönderilir ([examId] kullanılmaz).
+  final PhoneLinkSession? remote;
+  const CameraScanScreen(
+      {super.key, required this.examId, this.fromExam = false, this.classIds, this.trustCode = false, this.remote});
 
   @override
   State<CameraScanScreen> createState() => _CameraScanScreenState();
@@ -48,7 +62,11 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
   bool _torch = false;
   DateTime _lastFrame = DateTime.fromMillisecondsSinceEpoch(0);
   /// Çocuk sınavı: köşedeki küçük cevap kutusu okunur.
-  late final bool _kid = StoreScope.of(context).examById(widget.examId)?.kidForm ?? false;
+  late final bool _kid = widget.remote?.exam.spec.kids ?? StoreScope.of(context).examById(widget.examId)?.kidForm ?? false;
+
+  /// Bilgisayara okutmada son yanıt (öğrenci, sayaç).
+  PhoneLinkReply? _reply;
+  int _sending = 0;
   late final _scanner = SerialScanner(releaseAfter: _kid ? 3 : 0);
   Sheet? _lastSheet;
   String get _frameHint => _kid
@@ -67,6 +85,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
   /// Başarılı bir okuma oturumundan (en az 10 kâğıt, yeni kontrol gerektiren
   /// kâğıt yok) çıkarken, daha önce puan verilmediyse yıldız penceresi açılır.
   bool _shouldAskRating(int review) {
+    if (widget.remote != null) return false;
     final store = StoreScope.of(context);
     return !_rateAsked && _sessionCount >= 10 && review <= (_reviewAtStart ?? review) && store.rating == 0 && !store.ratePrompted;
   }
@@ -152,7 +171,8 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
     if (_busy || now.difference(_lastFrame).inMilliseconds < 250) return;
     _busy = true;
     _lastFrame = now;
-    final exam = StoreScope.of(context).examById(widget.examId)!;
+    final remote = widget.remote;
+    final exam = remote == null ? StoreScope.of(context).examById(widget.examId)! : null;
     final p = frame.planes.first;
     final job = _FrameJob(
       bytes: Uint8List.fromList(p.bytes),
@@ -161,7 +181,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
       bytesPerRow: p.bytesPerRow,
       bgra: frame.format.group == ImageFormatGroup.bgra8888,
       quarterTurns: (_controller?.description.sensorOrientation ?? 90) ~/ 90,
-      spec: specFor(StoreScope.of(context), exam),
+      spec: remote?.exam.spec ?? specFor(StoreScope.of(context), exam!),
     );
     compute(_readFrame, job).then((out) {
       if (!mounted) return;
@@ -169,7 +189,11 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
       if (r != null) _lastJob = job;
       final accepted = _scanner.feed(r);
       if (accepted != null) {
-        _accept(exam, accepted);
+        if (remote != null) {
+          _sendToPc(remote, accepted);
+        } else {
+          _accept(exam!, accepted);
+        }
       } else {
         _showAdvice(r != null ? FrameAdvice.ok : advice);
       }
@@ -197,9 +221,18 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
     });
   }
 
+  /// Toplu okumada sınıfların sınavları (yoksa null).
+  List<Exam>? get _group {
+    final ids = widget.classIds;
+    if (ids == null || ids.length < 2) return null;
+    final store = StoreScope.of(context);
+    return [for (final id in ids) ?store.examById(id)];
+  }
+
   void _accept(Exam exam, OmrResult r) {
     final store = StoreScope.of(context);
-    final sheet = store.addScan(exam, r);
+    final group = _group;
+    final sheet = store.addScan(exam, r, bulk: group == null ? null : BulkScan(group, trustCode: widget.trustCode));
     final status = store.lastScanStatus;
     if (status == ScanStatus.duplicate) {
       ScanFeedback.duplicate(store);
@@ -216,7 +249,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
         if (jpeg != null) store.attachSheetImage(sheet, jpeg);
       });
     }
-    if (sheet.examId != exam.id) {
+    if (sheet.examId != exam.id && group == null) {
       toast(context, tr('Bu kâğıt "{0}" sınavına ait; oraya kaydedildi.', [store.examById(sheet.examId)?.name]));
     }
     if (status == ScanStatus.conflict) {
@@ -225,6 +258,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
     // Numarası eksik kâğıtlar sınıf listesinden tamamlanır (bu kâğıt ya da
     // daha önce eşleşmeyen bir kâğıt: kalan tek öğrenci gibi).
     final found = store.resolveUnmatched(store.examById(sheet.examId) ?? exam);
+    if (group != null) found.addAll(store.resolveUnplaced(group));
     final current = found[sheet] ?? sheet;
     final unknown = current.studentId == null;
     if (unknown) {
@@ -238,13 +272,65 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
     setState(() {
       _lastSheet = current;
       _sessionCount++;
-      _hint = unknown
-          ? tr('Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı')
-          : status == ScanStatus.replaced
-              ? tr('Yeniden okundu · önceki okumanın yerine geçti')
-              : tr('Okundu · sıradaki kâğıdı koyun');
+      final cls = store.examById(current.examId)?.className ?? '';
+      _hint = current.unplaced
+          ? tr('Sınıfı bulunamadı · kâğıt ayrı listede bekliyor')
+          : unknown
+              ? tr('Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı')
+              : status == ScanStatus.replaced
+                  ? tr('Yeniden okundu · önceki okumanın yerine geçti')
+                  : group != null
+                      ? tr('Okundu · {0} sınıfına yerleşti · sıradakini koyun', [cls])
+                      : tr('Okundu · sıradaki kâğıdı koyun');
       _warn = unknown;
     });
+  }
+
+  /// Bilgisayara okutma: kâğıdı (işaretler + düzleştirilmiş görüntü)
+  /// bilgisayara gönderir; kayıt ve öğrenci eşleştirme orada yapılır.
+  Future<void> _sendToPc(PhoneLinkSession remote, OmrResult r) async {
+    final store = StoreScope.of(context);
+    final job = _lastJob;
+    setState(() {
+      _sending++;
+      _hint = tr('Bilgisayara gönderiliyor…');
+      _warn = false;
+    });
+    try {
+      final jpeg = job == null ? null : await compute(_rectifyFrame, job);
+      final reply = await remote.client.sendSheet(r, jpeg);
+      if (!mounted) return;
+      final unknown = reply.status == 'unknown';
+      if (reply.status == 'duplicate') {
+        ScanFeedback.duplicate(store);
+      } else if (unknown) {
+        ScanFeedback.failed(store);
+      } else {
+        ScanFeedback.success(store);
+        _flash.value++;
+      }
+      setState(() {
+        _reply = reply;
+        if (reply.status != 'duplicate') _sessionCount++;
+        _hint = switch (reply.status) {
+          'duplicate' => tr('Bu kâğıt zaten okunmuştu · sıradakini koyun'),
+          'unknown' => tr('Öğrenci tespit edilemedi · kâğıt Kontrol listesine alındı'),
+          'replaced' => tr('Yeniden okundu · önceki okumanın yerine geçti'),
+          'conflict' => tr('Bu numarayla farklı cevaplı bir kâğıt zaten var. Kâğıt "Kontrol" listesine alındı.'),
+          _ => tr('Bilgisayara gönderildi · sıradaki kâğıdı koyun'),
+        };
+        _warn = unknown || reply.status == 'duplicate' || reply.status == 'conflict';
+      });
+    } catch (_) {
+      if (!mounted) return;
+      ScanFeedback.failed(store);
+      setState(() {
+        _hint = tr('Bilgisayara ulaşılamadı. Bilgisayarda "Telefondan al" açık mı? Kâğıdı çekip yeniden gösterin.');
+        _warn = true;
+      });
+    } finally {
+      _sending--;
+    }
   }
 
   Future<void> _toggleTorch() async {
@@ -256,65 +342,11 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
     } catch (_) {}
   }
 
-  @override
-  Widget build(BuildContext context) {
-    final store = StoreScope.of(context);
-    final exam = store.examById(widget.examId)!;
-    final read = store.sheetsOf(exam.id).length;
-    final total = store.studentsOf(exam.className).length;
-    final review = store.sheetsOf(exam.id).where((s) => s.needsReview).length;
-    _reviewAtStart ??= review;
-    final c = _controller;
 
-    return PopScope(
-      canPop: !_shouldAskRating(review),
-      onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) _close(review);
-      },
-      child: SuccessFlash(pulse: _flash, child: Scaffold(
-      backgroundColor: NColors.darkBg,
-      body: SafeArea(
-        child: Column(children: [
-          // Üst çubuk
-          Padding(
-            padding: const EdgeInsets.fromLTRB(8, 8, 8, 0),
-            child: Row(children: [
-              IconButton(
-                onPressed: () => _close(review),
-                icon: const Icon(Icons.arrow_back, color: Colors.white),
-              ),
-              Expanded(
-                child: Column(children: [
-                  Text('${exam.className} · ${exam.name}',
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 16)),
-                  Text(tr('{0} soru · {1} şık', [exam.questionCount, exam.choiceCount]),
-                      style: const TextStyle(color: Colors.white60, fontSize: 12)),
-                ]),
-              ),
-              IconButton(
-                tooltip: tr('Fener'),
-                onPressed: _toggleTorch,
-                icon: Icon(_torch ? Icons.flashlight_on : Icons.flashlight_off_outlined, color: Colors.white),
-              ),
-            ]),
-          ),
-          Padding(
-            padding: const EdgeInsets.symmetric(vertical: 8),
-            child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-              _Pill(
-                icon: Icons.circle,
-                iconColor: NColors.emerald,
-                text: tr('Seri mod açık'),
-              ),
-              const SizedBox(width: 8),
-              _Pill(text: tr('{0} okundu', ['$read${total > 0 ? ' / $total' : ''}'])),
-            ]),
-          ),
-          // Kamera
-          Expanded(
-            child: Padding(
+  /// Kamera görüntüsü, köşe kılavuzu ve canlı ipucu.
+  Widget _cameraView(double? ratio) {
+    final c = _controller;
+    return Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: ClipRRect(
                 borderRadius: BorderRadius.circular(28),
@@ -338,7 +370,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
                                   child: CameraPreview(c),
                                 ),
                               ),
-                              IgnorePointer(child: CustomPaint(painter: _GuidePainter(active: _scanner.formVisible, ratio: _kid ? 1 / kidLayoutFor(StoreScope.of(context).examById(widget.examId)!)!.aspect : null))),
+                              IgnorePointer(child: CustomPaint(painter: _GuidePainter(active: _scanner.formVisible, ratio: ratio))),
                               Positioned(
                                 top: 14,
                                 left: 0,
@@ -358,8 +390,153 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
                             ]),
                 ),
               ),
+            );
+  }
+
+  /// Telefondan bilgisayara okutma görünümü: kâğıtlar bilgisayara gider.
+  Widget _buildRemote(BuildContext context, PhoneLinkSession remote) {
+    final x = remote.exam;
+    final reply = _reply;
+    return SuccessFlash(
+      pulse: _flash,
+      child: Scaffold(
+        backgroundColor: NColors.darkBg,
+        body: SafeArea(
+          child: Column(children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(8, 8, 8, 0),
+              child: Row(children: [
+                IconButton(onPressed: () => Navigator.pop(context), icon: const Icon(Icons.arrow_back, color: Colors.white)),
+                Expanded(
+                  child: Column(children: [
+                    Text('${x.className} · ${x.name}',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 16)),
+                    Text(tr('{0} soru · {1} şık', [x.spec.questions, x.spec.choices]),
+                        style: const TextStyle(color: Colors.white60, fontSize: 12)),
+                  ]),
+                ),
+                IconButton(
+                  tooltip: tr('Fener'),
+                  onPressed: _toggleTorch,
+                  icon: Icon(_torch ? Icons.flashlight_on : Icons.flashlight_off_outlined, color: Colors.white),
+                ),
+              ]),
             ),
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 12),
+              child: Wrap(alignment: WrapAlignment.center, spacing: 8, runSpacing: 6, children: [
+                _Pill(
+                  icon: Icons.computer_rounded,
+                  iconColor: NColors.emerald,
+                  text: tr('Bilgisayara bağlı: {0}', [remote.client.pc.teacher.isEmpty ? remote.client.pc.address : remote.client.pc.teacher]),
+                ),
+                _Pill(text: tr('{0} okundu', ['${reply?.read ?? 0}${(reply?.total ?? 0) > 0 ? ' / ${reply!.total}' : ''}'])),
+              ]),
+            ),
+            Expanded(child: _cameraView(_kid ? 1 / x.spec.kidLayout.aspect : null)),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+              child: AnimatedSwitcher(
+                duration: const Duration(milliseconds: 250),
+                child: reply == null || reply.status == 'duplicate'
+                    ? const SizedBox(height: 76, key: ValueKey('empty'))
+                    : _RemoteCard(key: ValueKey(_sessionCount), reply: reply),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
+              child: GlowButton(
+                height: 54,
+                label: _sending > 0 ? tr('Bilgisayara gönderiliyor…') : tr('Bitir'),
+                icon: Icons.check_rounded,
+                onPressed: () => Navigator.pop(context),
+              ),
+            ),
+          ]),
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final store = StoreScope.of(context);
+    final remote = widget.remote;
+    if (remote != null) return _buildRemote(context, remote);
+    final exam = store.examById(widget.examId)!;
+    final group = _group;
+    final all = group ?? [exam];
+    final read = all.fold<int>(0, (n, e) => n + store.sheetsOf(e.id).length);
+    final total = all.fold<int>(0, (n, e) => n + store.studentsOf(e.className).length);
+    final review = all.fold<int>(0, (n, e) => n + store.sheetsOf(e.id).where((s) => s.needsReview).length);
+    final lost = group == null ? 0 : store.unplacedIn(group).length;
+    _reviewAtStart ??= review;
+
+    return PopScope(
+      canPop: !_shouldAskRating(review),
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _close(review);
+      },
+      child: SuccessFlash(pulse: _flash, child: Scaffold(
+      backgroundColor: NColors.darkBg,
+      body: SafeArea(
+        child: Column(children: [
+          // Üst çubuk
+          Padding(
+            padding: const EdgeInsets.fromLTRB(8, 8, 8, 0),
+            child: Row(children: [
+              IconButton(
+                onPressed: () => _close(review),
+                icon: const Icon(Icons.arrow_back, color: Colors.white),
+              ),
+              Expanded(
+                child: Column(children: [
+                  Text(group == null ? '${exam.className} · ${exam.name}' : '${exam.name} · ${tr('Tüm sınıflar')}',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 16)),
+                  Text(
+                      group == null
+                          ? tr('{0} soru · {1} şık', [exam.questionCount, exam.choiceCount])
+                          : tr('{0} sınıf · {1} soru · {2} şık', [group.length, exam.questionCount, exam.choiceCount]),
+                      style: const TextStyle(color: Colors.white60, fontSize: 12)),
+                ]),
+              ),
+              IconButton(
+                tooltip: tr('Fener'),
+                onPressed: _toggleTorch,
+                icon: Icon(_torch ? Icons.flashlight_on : Icons.flashlight_off_outlined, color: Colors.white),
+              ),
+            ]),
           ),
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 8),
+            child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              _Pill(
+                icon: Icons.circle,
+                iconColor: NColors.emerald,
+                text: tr('Seri mod açık'),
+              ),
+              const SizedBox(width: 8),
+              _Pill(text: tr('{0} okundu', ['$read${total > 0 ? ' / $total' : ''}'])),
+              if (group != null) ...[
+                const SizedBox(width: 8),
+                GestureDetector(
+                  key: const Key('sinif_ilerleme'),
+                  onTap: () => showBulkProgressSheet(context, group),
+                  child: _Pill(
+                    icon: lost > 0 ? Icons.help_outline_rounded : Icons.grid_view_rounded,
+                    iconColor: lost > 0 ? NColors.coral : NColors.emerald,
+                    text: lost > 0 ? tr('Sınıfı bulunamadı: {0}', [lost]) : tr('Sınıflar'),
+                  ),
+                ),
+              ],
+            ]),
+          ),
+          // Kamera
+          Expanded(child: _cameraView(_kid ? 1 / kidLayoutFor(exam)!.aspect : null)),
           // Son okunan
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
@@ -371,7 +548,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
               ),
               child: _lastSheet == null
                   ? const SizedBox(height: 76, key: ValueKey('empty'))
-                  : _LastCard(key: ValueKey(_sessionCount), exam: exam, sheet: _lastSheet!),
+                  : _LastCard(key: ValueKey(_sessionCount), exam: exam, sheet: _lastSheet!, group: group),
             ),
           ),
           Padding(
@@ -385,7 +562,8 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
                     backgroundColor: Colors.white.withValues(alpha: 0.04),
                     minimumSize: const Size(0, 54),
                   ),
-                  onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => ScanScreen(examId: exam.id))),
+                  onPressed: () => Navigator.of(context).push(MaterialPageRoute(
+                      builder: (_) => ScanScreen(examId: exam.id, classIds: widget.classIds, trustCode: widget.trustCode))),
                   icon: Icon(review > 0 ? Icons.priority_high_rounded : Icons.photo_library_outlined),
                   label: Text(review > 0 ? 'Kontrol ($review)' : tr('Galeri / PDF')),
                 ),
@@ -432,16 +610,69 @@ class _Pill extends StatelessWidget {
       );
 }
 
+/// Bilgisayara okutmada son kâğıt: bilgisayarın bulduğu öğrenci.
+class _RemoteCard extends StatelessWidget {
+  final PhoneLinkReply reply;
+  const _RemoteCard({super.key, required this.reply});
+
+  @override
+  Widget build(BuildContext context) {
+    final unknown = reply.status == 'unknown';
+    final warn = reply.status == 'conflict';
+    return Container(
+      padding: const EdgeInsets.fromLTRB(14, 12, 18, 12),
+      decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(20)),
+      child: Row(children: [
+        Container(
+          width: 46,
+          height: 46,
+          decoration: BoxDecoration(
+            gradient: unknown || warn ? null : emeraldGradient,
+            color: unknown ? NColors.coral : (warn ? NColors.amber.withValues(alpha: 0.2) : null),
+            shape: BoxShape.circle,
+          ),
+          child: Icon(unknown ? Icons.close_rounded : (warn ? Icons.priority_high_rounded : Icons.check_rounded),
+              color: warn ? NColors.amber : Colors.white),
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(reply.student == null ? tr('Öğrenci tespit edilemedi') : '${reply.student} · ${reply.number ?? ''}',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(color: NColors.ink, fontWeight: FontWeight.w700, fontSize: 16)),
+            const SizedBox(height: 2),
+            Text(
+              reply.otherExam != null
+                  ? tr('Bu kâğıt "{0}" sınavına ait; oraya kaydedildi.', [reply.otherExam])
+                  : unknown
+                      ? tr('Bilgisayarda Kontrol listesinden öğrenciyi seçin.')
+                      : tr('Bilgisayara kaydedildi'),
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(color: unknown ? const Color(0xFFC2410C) : const Color(0xFF047857), fontWeight: FontWeight.w600),
+            ),
+          ]),
+        ),
+        const Icon(Icons.computer_rounded, color: Color(0xFF047857)),
+      ]),
+    );
+  }
+}
+
 class _LastCard extends StatelessWidget {
   final Exam exam;
   final Sheet sheet;
-  const _LastCard({super.key, required this.exam, required this.sheet});
+  final List<Exam>? group;
+  const _LastCard({super.key, required this.exam, required this.sheet, this.group});
 
   @override
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
     final st = store.studentById[sheet.studentId];
-    final r = Scorer.score(exam, sheet);
+    final placedIn = store.examById(sheet.examId) ?? exam;
+    final r = Scorer.score(placedIn, sheet);
+    final lost = group != null && sheet.unplaced;
     final warn = sheet.needsReview;
     // Öğrenci bulunamadı: kırmızı X, okunamayan bölge.
     final unknown = st == null;
@@ -464,12 +695,27 @@ class _LastCard extends StatelessWidget {
         const SizedBox(width: 12),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(st == null ? tr('Öğrenci tespit edilemedi') : '${st.fullName} · ${st.number}',
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(color: NColors.ink, fontWeight: FontWeight.w700, fontSize: 16)),
+            Row(children: [
+              if (group != null && !lost) ...[ClassBadge(placedIn.className), const SizedBox(width: 6)],
+              Expanded(
+                child: Text(
+                    lost
+                        ? tr('Sınıfı bulunamadı')
+                        : st == null
+                            ? tr('Öğrenci tespit edilemedi')
+                            : '${st.fullName} · ${st.number}',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(color: NColors.ink, fontWeight: FontWeight.w700, fontSize: 16)),
+              ),
+            ]),
             const SizedBox(height: 2),
-            if (unknown)
+            if (lost)
+              Text(unplacedReason(store, sheet, group!),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(color: Color(0xFFC2410C), fontWeight: FontWeight.w600))
+            else if (unknown)
               Text(tr('Okunamayan bölge: {0}', [unmatchedReason(store, sheet)]),
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
@@ -578,11 +824,13 @@ Uint8List? _rectifyFrame(_FrameJob j) {
   }
 }
 
-/// Telefonda kamera, masaüstünde dosya/PDF okuma ekranı.
-Route<void> scanRoute(String examId, {bool fromExam = false}) => MaterialPageRoute(
+/// Telefonda kamera, masaüstünde dosya/PDF okuma ekranı. [classIds] verilirse
+/// bu sınıfların kâğıtları birlikte (karışık) okutulur.
+Route<void> scanRoute(String examId, {bool fromExam = false, List<String>? classIds, bool trustCode = false}) =>
+    MaterialPageRoute(
       builder: (_) => (defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS)
-          ? CameraScanScreen(examId: examId, fromExam: fromExam)
-          : ScanScreen(examId: examId),
+          ? CameraScanScreen(examId: examId, fromExam: fromExam, classIds: classIds, trustCode: trustCode)
+          : ScanScreen(examId: examId, classIds: classIds, trustCode: trustCode),
     );
 
 /// Kullanılmayan değişken uyarısını önlemek için zamanlayıcı türü dışa açılır.

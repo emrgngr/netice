@@ -5,7 +5,6 @@ import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:printing/printing.dart';
 
 import '../core/analysis.dart';
 import '../core/bloom.dart';
@@ -25,15 +24,18 @@ import '../reports/pdf_documents.dart';
 import 'review_screen.dart';
 import 'deneme_screen.dart';
 import 'sections_screen.dart';
-import 'camera_scan_screen.dart';
+import 'bulk_scan_ui.dart';
 import 'bank/bank_widgets.dart' show bank;
 import 'bank/logos_tab.dart' show addLogoFromFile;
+import 'batch_forms_screen.dart';
 import 'exam_settings_screen.dart';
 import 'grade_export_screen.dart';
 import 'id_fields_picker.dart';
 import 'open_scores_screen.dart';
 import 'report_preview_screen.dart';
 import 'student_detail_screen.dart';
+import 'student_bundle_screen.dart';
+import '../reports/student_bundle.dart' show StudentDoc;
 import 'teaching_screen.dart';
 import 'pro_screen.dart';
 import 'personal_review_ui.dart';
@@ -134,6 +136,16 @@ class ExamScreen extends StatelessWidget {
                         ),
                       );
                     }),
+                  Card(
+                    margin: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                    child: ListTile(
+                      leading: const Icon(Icons.dynamic_feed_rounded),
+                      title: Text(tr('Toplu optik form'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                      subtitle: Text(tr('Birden çok ders ve sınıf için isimli formlar tek PDF\'te')),
+                      trailing: const Icon(Icons.chevron_right_rounded),
+                      onTap: () => Navigator.pop(ctx, 'batch'),
+                    ),
+                  ),
                   Builder(builder: (_) {
                     final cls = studentsIn(chosen);
                     return ListTile(
@@ -300,6 +312,8 @@ class ExamScreen extends StatelessWidget {
       final logo = bank.logoOnForms && !exam.kidForm ? bank.defaultLogoBytes : null;
       final name = _safe(cur.name);
       switch (choice) {
+        case 'batch':
+          await BatchFormsScreen.open(context, examId: examId);
         case 'named':
           final classes = [for (final c in allClasses) if (chosen.contains(c) && store.studentsOf(c).isNotEmpty) c];
           if (classes.isEmpty) return toast(context, tr('Seçilen sınıflarda kayıtlı öğrenci yok'));
@@ -472,6 +486,7 @@ class ExamScreen extends StatelessWidget {
       _Action(Icons.picture_as_pdf_outlined, tr('Sınav raporu'), pdfReport),
       if (exam.isMultiSubject) _Action(Icons.view_column_outlined, tr('Ders ders sonuçlar'), () => DenemeScreen.open(context, exam.id)),
       _Action(Icons.badge_outlined, tr('Öğrenci karnesi'), studentCards),
+      _Action(Icons.print_rounded, tr('Toplu belge çıktısı'), () => StudentBundleScreen.open(context, exam)),
       if (exam.kidStyle) _Action(Icons.workspace_premium_outlined, tr('Tebrik belgeleri'), certificates),
       _Action(Icons.table_view_outlined, tr('Excel'), excel),
       _Action(Icons.school_outlined, tr('e-Okul listesi'), eokul),
@@ -531,7 +546,7 @@ class ExamScreen extends StatelessWidget {
           child: FloatingActionButton.extended(
             backgroundColor: NColors.buttonBg(Theme.of(context).brightness == Brightness.dark),
             foregroundColor: NColors.buttonFg(Theme.of(context).brightness == Brightness.dark),
-            onPressed: () => Navigator.of(context).push(scanRoute(exam.id, fromExam: true)),
+            onPressed: () => startExamScan(context, exam, fromExam: true),
             icon: const Icon(Icons.document_scanner_outlined),
             label: Text(tr('Okut'), style: TextStyle(fontWeight: FontWeight.w700)),
           ),
@@ -672,6 +687,16 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
         all: order,
         label: (n) => tr('{0} kâğıt seçildi', [n]),
         onDelete: _deleteSelected,
+        actions: [
+          IconButton(
+            tooltip: tr('Seçilenlerin belgelerini yazdır'),
+            icon: const Icon(Icons.print_rounded),
+            onPressed: () => StudentBundleScreen.open(context, exam, students: {
+              for (final r in results)
+                if (sel.has(r.sheet) && r.sheet.studentId != null) r.sheet.studentId!,
+            }),
+          ),
+        ],
         margin: EdgeInsets.zero,
       ),
       child: LayoutBuilder(builder: (context, box) {
@@ -819,6 +844,12 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
       SectionTitle(tr('Öğrenciler'),
           full: true,
           trailing: Row(mainAxisSize: MainAxisSize.min, children: [
+            if (!sel.active)
+              TextButton.icon(
+                onPressed: () => StudentBundleScreen.open(context, exam),
+                icon: const Icon(Icons.print_rounded, size: 18),
+                label: Text(tr('Toplu çıktı')),
+              ),
             if (!sel.active) SelectButton(sel, label: tr('Seç ve sil')),
             if (board) const LayoutToggle(),
           ])),
@@ -904,6 +935,18 @@ void showSheetDetail(BuildContext context, Exam exam, Result r) {
                 label: Text(tr('İşaretli kâğıdı gör')),
               ),
             ),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: TextButton.icon(
+              onPressed: () {
+                Navigator.pop(ctx);
+                StudentBundleScreen.open(context, exam,
+                    docs: {StudentDoc.card, StudentDoc.history, if (hasSheetImage(context, r.sheet)) StudentDoc.sheet});
+              },
+              icon: const Icon(Icons.print_rounded, size: 18),
+              label: Text(tr('Tüm öğrencilerin belgelerini toplu yazdır')),
+            ),
+          ),
           if (st != null)
             Align(
               alignment: Alignment.centerLeft,
@@ -1805,44 +1848,14 @@ Future<void> openCardsPreview(BuildContext context, Exam exam, {String? studentI
   ));
 }
 
-/// Tek öğrencinin karnesini PDF olarak oluşturup telefonun paylaşım
-/// menüsünü açar (WhatsApp, e-posta, Drive…). Hazır bir veli mesajı eklenir.
-/// Paylaşım menüsü açıldıysa true döner.
+/// Tek öğrencinin karnesini veliye gönderme penceresini açar: WhatsApp
+/// (iki veli telefonu), e-posta, SMS, Telegram, Viber, LINE, paylaşım menüsü,
+/// PDF kaydetme ve mesajı kopyalama. Gönderildiyse true döner.
 Future<bool> shareStudentCard(BuildContext context, Exam exam, String studentId, {bool askPro = true}) async {
   if (askPro && (!await requirePro(context, ProFeature.parentShare) || !context.mounted)) return false;
-  final store = StoreScope.of(context);
-  final messenger = ScaffoldMessenger.maybeOf(context);
-  final st = store.studentById[studentId];
-  final results = store.resultsOf(exam);
-  final r = results.where((x) => x.sheet.studentId == studentId).firstOrNull;
-  if (st == null || r == null) return false;
-  try {
-    final lang = st.parentLanguage;
-    final bytes = await inLanguage(
-        lang,
-        () => buildStudentCardsPdf(
-            exam: exam,
-            results: results,
-            students: store.studentById,
-            onlyStudentId: studentId,
-            school: store.reportSchool,
-            notes: developmentNotes(store, [studentId]),
-            history: developmentHistory(store, exam, [studentId]),
-            studyTopics: BankAnalysis.studyTopics(exam, results, BankStore.instance, only: [studentId])));
-    final rep = ExamReport.build(exam, results);
-    final (subject, body) = inLanguageSync(
-        lang, () => (tr('{0} – {1} sınav karnesi', [st.fullName, exam.name]), parentMessage(store, exam, st, r, rep.stats.mean)));
-    await Printing.sharePdf(
-      bytes: bytes,
-      filename: '${_safe(st.fullName)}_${_safe(exam.name)}_karne.pdf',
-      subject: subject,
-      body: body,
-    );
-    return true;
-  } catch (e) {
-    messenger?.showSnackBar(SnackBar(content: Text(tr('Karne paylaşılamadı: {0}', [e]))));
-    return false;
-  }
+  final st = StoreScope.of(context).studentById[studentId];
+  if (st == null) return false;
+  return showParentSendSheet(context, exam, st);
 }
 
 /// Veliye gidecek hazır mesaj. [withSummary] ise karne eki olmadan da
