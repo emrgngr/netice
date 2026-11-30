@@ -1,0 +1,96 @@
+name: Eksik çeviriler (uygulama, kılavuz, video, Akademi)
+
+# Türkçesi eklenen ya da değişen metinleri 14 dile Claude API ile çevirir
+# (tool/eksik_ceviriler.py) ve sonucu aynı dala işler. Var olan çevirilere dokunulmaz.
+#   * Uygulama metinleri (l10n), kılavuz PDF'i, rehber ve bölüm videosu anlatımları: 14 dil
+#   * Netice Akademi senaryosu: "akademi" girdisindeki diller
+# Gerekenler: ANTHROPIC_API_KEY.
+on:
+  workflow_dispatch:
+    inputs:
+      diller:
+        description: 'Diller (boşlukla)'
+        default: 'en de fr es it pt ru ar az zh ja ko hi id'
+      akademi:
+        description: 'Akademi dilleri (boşlukla, boş = yok)'
+        default: 'en ru es'
+  push:
+    branches: ['claude/**']
+    paths: ['tool/eksik_ceviriler.py', '.github/workflows/eksik-ceviriler.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eksik-ceviriler-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      isler: ${{ steps.p.outputs.isler }}
+    steps:
+      - id: p
+        run: |
+          python3 - <<'E' >> "$GITHUB_OUTPUT"
+          import json, os
+          d = os.environ['DILLER'].split()
+          a = set(os.environ['AKADEMI'].split())
+          isler = [{'dil': x, 'akademi': ''} for x in d] + [{'dil': x, 'akademi': '--akademi'} for x in d if x in a]
+          print('isler=' + json.dumps(isler))
+          E
+        env:
+          DILLER: ${{ inputs.diller || 'en de fr es it pt ru ar az zh ja ko hi id' }}
+          AKADEMI: ${{ github.event_name == 'push' && 'en ru es' || inputs.akademi }}
+
+  cevir:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        is: ${{ fromJson(needs.plan.outputs.isler) }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install --quiet anthropic
+      - name: Çevir
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 tool/eksik_ceviriler.py ${{ matrix.is.dil }} ${{ matrix.is.akademi }}
+      - name: Değişen dosyalar
+        run: |
+          mkdir -p /tmp/cikti
+          git status --porcelain -uall | awk '{print $2}' | tee /tmp/liste
+          tar -czf /tmp/cikti/degisen.tgz -T /tmp/liste --ignore-failed-read || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ceviri-${{ matrix.is.dil }}${{ matrix.is.akademi && '-akademi' || '' }}
+          path: /tmp/cikti/degisen.tgz
+
+  isle:
+    needs: cevir
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/parcalar
+      - name: Birleştir ve denetle
+        run: |
+          for f in /tmp/parcalar/*/degisen.tgz; do tar -xzf "$f"; done
+          python3 tool/l10n_merge.py en de fr es it pt ru ar az zh ja ko hi id
+          python3 tool/l10n.py
+          python3 tool/l10n_check.py
+          git status --short
+      - name: İşle
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A l10n lib/l10n tool/kilavuz/ceviri tool/video
+          git diff --cached --quiet && { echo "Değişiklik yok"; exit 0; }
+          git commit -m "Eksik çeviriler: uygulama, kılavuz, video anlatımları, Akademi"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep $((i*10)); done

@@ -87,7 +87,7 @@ def main(lang):
         for k, name in json.load(open(kp)).items():
             if name == 'elevenlabs':
                 jobs.append((k, extra[k], f'build/video/audio/{lang}/{k}.mp3'))
-    produce(lang, jobs)
+    produce(lang, jobs, release=EGITIM_RELEASE)
 
 
 def produce(lang, jobs, release=RELEASE):
