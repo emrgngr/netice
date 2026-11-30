@@ -28,6 +28,7 @@ import 'sections_screen.dart';
 import 'camera_scan_screen.dart';
 import 'bank/bank_widgets.dart' show bank;
 import 'bank/logos_tab.dart' show addLogoFromFile;
+import 'batch_forms_screen.dart';
 import 'exam_settings_screen.dart';
 import 'grade_export_screen.dart';
 import 'id_fields_picker.dart';
@@ -134,6 +135,16 @@ class ExamScreen extends StatelessWidget {
                         ),
                       );
                     }),
+                  Card(
+                    margin: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                    child: ListTile(
+                      leading: const Icon(Icons.dynamic_feed_rounded),
+                      title: Text(tr('Toplu optik form'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                      subtitle: Text(tr('Birden çok ders ve sınıf için isimli formlar tek PDF\'te')),
+                      trailing: const Icon(Icons.chevron_right_rounded),
+                      onTap: () => Navigator.pop(ctx, 'batch'),
+                    ),
+                  ),
                   Builder(builder: (_) {
                     final cls = studentsIn(chosen);
                     return ListTile(
@@ -300,6 +311,8 @@ class ExamScreen extends StatelessWidget {
       final logo = bank.logoOnForms && !exam.kidForm ? bank.defaultLogoBytes : null;
       final name = _safe(cur.name);
       switch (choice) {
+        case 'batch':
+          await BatchFormsScreen.open(context, examId: examId);
         case 'named':
           final classes = [for (final c in allClasses) if (chosen.contains(c) && store.studentsOf(c).isNotEmpty) c];
           if (classes.isEmpty) return toast(context, tr('Seçilen sınıflarda kayıtlı öğrenci yok'));
