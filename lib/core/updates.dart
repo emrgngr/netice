@@ -6,7 +6,7 @@ import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:in_app_update/in_app_update.dart';
 import 'package:flutter/widgets.dart' show WidgetsBinding, WidgetsBindingObserver, AppLifecycleState;
-import 'package:url_launcher/url_launcher.dart';
+import 'store_open.dart';
 
 import '../l10n/l10n.dart';
 import 'legal.dart';
@@ -168,7 +168,7 @@ class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
         if (r != AppUpdateResult.inAppUpdateFailed) return;
       } catch (_) {}
     }
-    await launchUrl(Uri.parse(updateUrl), mode: LaunchMode.externalApplication);
+    await openStoreLink(updateUrl);
   }
 
   DateTime? _lastCheck;
