@@ -1,6 +1,7 @@
 import 'dart:ui' show ImageFilter;
 
 import 'package:flutter/services.dart';
+import 'package:flutter/foundation.dart' show defaultTargetPlatform;
 import 'package:material_ui/material_ui.dart';
 
 import 'batch_forms_screen.dart';
@@ -39,6 +40,7 @@ import 'students_screen.dart';
 import 'promo_card.dart';
 import 'pro_screen.dart';
 import '../core/pro.dart';
+import 'phone_link_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'why_screen.dart';
@@ -258,39 +260,67 @@ class _HomeScreenState extends State<HomeScreen> {
 /// hiç sınav yoksa yeni sınav ekranını açar.
 Future<void> startScanFlow(BuildContext context) async {
   final store = StoreScope.of(context);
-  if (store.exams.isEmpty) {
+  // Telefonda: kâğıtları bilgisayardaki sınava okutma seçeneği de sunulur.
+  final mobile = defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS;
+  if (store.exams.isEmpty && !mobile) {
     Navigator.of(context).push(MaterialPageRoute(builder: (_) => const NewExamScreen()));
     return;
   }
-  Exam? exam = store.exams.first;
-  if (store.exams.length > 1) {
-    exam = await showModalBottomSheet<Exam>(
+  Object? choice = store.exams.firstOrNull;
+  if (store.exams.length > 1 || mobile) {
+    choice = await showModalBottomSheet<Object>(
       context: context,
       showDragHandle: true,
+      isScrollControlled: true,
       builder: (ctx) => SafeArea(
-        child: ListView(
-          shrinkWrap: true,
-          children: [
-            Padding(
-              padding: EdgeInsets.fromLTRB(20, 0, 20, 8),
-              child: Text(
-                tr('Hangi sınavı okutacaksınız?'),
-                style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
+        child: ConstrainedBox(
+          constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(ctx).height * 0.8),
+          child: ListView(
+            shrinkWrap: true,
+            children: [
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),
+                child: Text(
+                  tr('Hangi sınavı okutacaksınız?'),
+                  style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
+                ),
               ),
-            ),
-            for (final e in store.exams)
-              ListTile(
-                title: Text(e.name),
-                subtitle: Text('${e.className} · ${tr('{0} soru', [e.questionCount])}'),
-                onTap: () => Navigator.pop(ctx, e),
-              ),
-          ],
+              for (final e in store.exams)
+                ListTile(
+                  title: Text(e.name),
+                  subtitle: Text('${e.className} · ${tr('{0} soru', [e.questionCount])}'),
+                  onTap: () => Navigator.pop(ctx, e),
+                ),
+              if (store.exams.isEmpty)
+                ListTile(
+                  leading: const IconBadge(Icons.add_rounded),
+                  title: Text(tr('Yeni sınav'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                  subtitle: Text(tr('Cevap anahtarıyla başlayın')),
+                  onTap: () => Navigator.pop(ctx, 'new'),
+                ),
+              if (mobile) ...[
+                const Divider(height: 16),
+                ListTile(
+                  leading: const IconBadge(Icons.computer_rounded),
+                  title: Text(tr('Bilgisayara okut'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                  subtitle: Text(tr('Bilgisayardaki sınavın kâğıtlarını bu telefonla okutun (aynı Wi-Fi)')),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => Navigator.pop(ctx, 'pc'),
+                ),
+              ],
+            ],
+          ),
         ),
       ),
     );
   }
-  if (exam != null && context.mounted) {
-    Navigator.of(context).push(scanRoute(exam.id));
+  if (!context.mounted) return;
+  if (choice == 'pc') {
+    await PhoneLinkScreen.open(context);
+  } else if (choice == 'new') {
+    await Navigator.of(context).push(MaterialPageRoute(builder: (_) => const NewExamScreen()));
+  } else if (choice is Exam) {
+    await Navigator.of(context).push(scanRoute(choice.id));
   }
 }
 
@@ -810,7 +840,7 @@ class _QuickActions extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final items = [
-      (Section.scan, tr('Kâğıt okut'), tr('PDF, tarama veya telefondan'), NColors.emerald, onScan),
+      (Section.scan, tr('Kâğıt okut'), tr('Fotoğraf, taranmış PDF ya da telefondan'), NColors.emerald, onScan),
       (Section.newExam, tr('Yeni sınav'), tr('Cevap anahtarıyla başlayın'), const Color(0xFF15803D), onNewExam),
       (
         Section.booklet,

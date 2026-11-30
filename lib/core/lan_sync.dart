@@ -48,7 +48,7 @@ class LanException implements Exception {
 const _maxMessage = 32 * 1024 * 1024;
 
 /// Soketten tek satırlık JSON mesajı okur.
-Future<Map<String, dynamic>> _readMessage(Socket s, {Duration timeout = const Duration(seconds: 20)}) async {
+Future<Map<String, dynamic>> lanReadMessage(Socket s, {Duration timeout = const Duration(seconds: 20)}) async {
   final buf = BytesBuilder(copy: false);
   final done = Completer<Map<String, dynamic>>();
   late StreamSubscription<List<int>> sub;
@@ -83,7 +83,7 @@ Future<Map<String, dynamic>> _readMessage(Socket s, {Duration timeout = const Du
   });
 }
 
-void _send(Socket s, Map<String, dynamic> j) => s.add(utf8.encode('${jsonEncode(j)}\n'));
+void lanSend(Socket s, Map<String, dynamic> j) => s.add(utf8.encode('${jsonEncode(j)}\n'));
 
 /// Toplayıcı (sunucu) taraf.
 class LanHost {
@@ -153,31 +153,31 @@ class LanHost {
 
   Future<void> _handle(Socket s) async {
     try {
-      final req = await _readMessage(s);
+      final req = await lanReadMessage(s);
       if (req['app'] != 'netice') throw const LanException('bad app');
       final op = req['op'];
       if (op == 'hello') {
-        _send(s, {'ok': true, 'teacher': teacher, 'exam': examName});
+        lanSend(s, {'ok': true, 'teacher': teacher, 'exam': examName});
       } else if (req['pin'] != pin) {
-        _send(s, {'ok': false, 'error': 'pin'});
+        lanSend(s, {'ok': false, 'error': 'pin'});
       } else if (op == 'exam') {
-        _send(s, {'ok': true, 'text': examText()});
+        lanSend(s, {'ok': true, 'text': examText()});
       } else if (op == 'results') {
         final text = '${req['data'] ?? ''}';
         if (commonFileKind(text) != CommonExamFile.resultsKind) {
-          _send(s, {'ok': false, 'error': 'kind'});
+          lanSend(s, {'ok': false, 'error': 'kind'});
         } else if ((jsonDecode(text) as Map)['commonId'] != commonId) {
-          _send(s, {'ok': false, 'error': 'exam'});
+          lanSend(s, {'ok': false, 'error': 'exam'});
         } else {
           try {
             final summary = onResults(text, '${req['from'] ?? ''}');
-            _send(s, {'ok': true, 'summary': summary});
+            lanSend(s, {'ok': true, 'summary': summary});
           } on FormatException catch (e) {
-            _send(s, {'ok': false, 'error': 'format', 'message': e.message});
+            lanSend(s, {'ok': false, 'error': 'format', 'message': e.message});
           }
         }
       } else {
-        _send(s, {'ok': false, 'error': 'op'});
+        lanSend(s, {'ok': false, 'error': 'op'});
       }
       await s.flush();
     } catch (_) {
@@ -221,9 +221,9 @@ class LanClient {
       {Duration connectTimeout = const Duration(seconds: 4), Duration timeout = const Duration(seconds: 30)}) async {
     final s = await Socket.connect(address, port, timeout: connectTimeout);
     try {
-      _send(s, {'app': 'netice', ...body});
+      lanSend(s, {'app': 'netice', ...body});
       await s.flush();
-      return await _readMessage(s, timeout: timeout);
+      return await lanReadMessage(s, timeout: timeout);
     } finally {
       s.destroy();
     }
@@ -271,6 +271,7 @@ class LanClient {
     Duration timeout = const Duration(seconds: 4),
     void Function(LanPeer)? onFound,
     int port = lanPort,
+    String kind = 'lan-host',
   }) async {
     final found = <LanPeer>{};
     void add(LanPeer? p) {
@@ -286,7 +287,7 @@ class LanClient {
         if (d == null) return;
         try {
           final j = jsonDecode(utf8.decode(d.data)) as Map;
-          if (j['app'] == 'netice' && j['kind'] == 'lan-host') {
+          if (j['app'] == 'netice' && j['kind'] == kind) {
             add(LanPeer(d.address.address, (j['port'] as num).toInt(), '${j['teacher'] ?? ''}', '${j['exam'] ?? ''}'));
           }
         } catch (_) {}
