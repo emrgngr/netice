@@ -476,8 +476,17 @@ pw.Page _formPage(FormLayout layout, Exam exam, _Fonts fonts, SchoolInfo school,
           size: PdfPoint(PdfPageFormat.a4.width, PdfPageFormat.a4.height),
           painter: (canvas, size) => _paintForm(canvas, size, layout, exam, student,
               (String t, {bool bold = false}) => fonts.pick(ctx, t, bold: bold),
-              key: key, keyFilled: keyFilled, school: school, booklet: booklet, logo: logo != null),
+              key: key, keyFilled: keyFilled, school: school, booklet: booklet, logo: logo != null, badges: brandStripOn(form: true)),
         ),
+        // Mağaza rozetleri: alt köşe kareleri arasında, karelerden en az
+        // 7 mm uzakta ve okuma alanlarının dışında (tool/form_rozet_kontrol_test.dart).
+        if (brandStripOn(form: true))
+          pw.Positioned(
+            left: _formBadgeLeft * PdfPageFormat.mm,
+            top: _formBadgeTop * PdfPageFormat.mm,
+            child: formBadgeStrip(
+                width: (210 - 2 * _formBadgeLeft) * PdfPageFormat.mm, height: _formBadgeHeight * PdfPageFormat.mm),
+          ),
         if (logo != null)
           pw.Positioned(
             left: _formLogoLeft * PdfPageFormat.mm,
@@ -491,6 +500,12 @@ pw.Page _formPage(FormLayout layout, Exam exam, _Fonts fonts, SchoolInfo school,
       ]),
     );
 
+/// Optik formdaki rozet şeridi (mm): köşe kareleri x 10–20 ve 190–200,
+/// y 277–287; rozetler x 27–183, y 279,5–289,5.
+const _formBadgeLeft = 27.0;
+const _formBadgeTop = 279.5;
+const _formBadgeHeight = 10.0;
+
 const _frame = PdfColor.fromInt(0xFFB9B3A6);
 const _tint = PdfColor.fromInt(0xFFF3F1EB);
 // Formdaki etiketler: gri değil, koyu ve okunaklı.
@@ -502,7 +517,7 @@ const _label = PdfColor.fromInt(0xFF374151);
 typedef _FontPicker = (PdfFont, String) Function(String t, {bool bold});
 
 void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Student? s, _FontPicker fonts,
-    {bool key = false, bool keyFilled = false, SchoolInfo school = const SchoolInfo(), int? booklet, bool logo = false}) {
+    {bool key = false, bool keyFilled = false, SchoolInfo school = const SchoolInfo(), int? booklet, bool logo = false, bool badges = false}) {
   const mm = PdfPageFormat.mm;
   // PDF koordinatları sol alttan başlar; form mm koordinatları sol üstten.
   double x(double v) => v * mm;
@@ -942,6 +957,9 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
   text(tr('Formu %100 ölçekle yazdırın; fotokopiyle çoğaltabilirsiniz.'), 186, 271.5, fitPt(tr('Formu %100 ölçekle yazdırın; fotokopiyle çoğaltabilirsiniz.'), 6.4, 95), right: true, color: _label);
 
   // ---- Tanıtım (alt köşe kareleri arasında; okuma alanlarının dışında) ----
+  // Mağaza rozetleri açıksa bu alanı rozetler kullanır (_formPage çizer);
+  // rozetler kapalıysa (Pro) tanıtım yazısı da çizilmez.
+  if (badges || !brandStripOn(form: true)) return;
   g.setStrokeColor(_frame);
   g.setLineWidth(0.4);
   g.drawLine(x(24), y(277.6), x(186), y(277.6));
@@ -1135,7 +1153,7 @@ class _Kit {
       ],
     ),
     pw.SizedBox(height: 3),
-    brandStrip(),
+    brandStrip(ctx: ctx),
   ]);
 
   pw.Widget title(String t, [String? sub]) => pw.Padding(

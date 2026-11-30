@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:printing/printing.dart';
 
 import '../core/pro.dart';
+import '../reports/brand_footer.dart';
 import 'pro_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -14,6 +15,8 @@ import '../l10n/l10n.dart';
 /// Raporun Word (.docx) sürümünü kaydeder (Pro).
 Future<void> saveReportDocx(BuildContext context, String pdfFileName, Uint8List Function() build) async {
   if (!await requirePro(context, ProFeature.wordExport) || !context.mounted) return;
+  await BrandAssets.load(); // alt bilgideki mağaza rozetleri
+  if (!context.mounted) return;
   try {
     final name = pdfFileName.toLowerCase().endsWith('.pdf') ? '${pdfFileName.substring(0, pdfFileName.length - 4)}.docx' : '$pdfFileName.docx';
     final path = await FilePicker.saveFile(

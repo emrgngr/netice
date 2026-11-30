@@ -14,6 +14,7 @@ import '../bank/booklet_builder.dart';
 import '../core/fonts.dart';
 import '../core/models.dart';
 import '../l10n/l10n.dart';
+import 'docx_badges.dart';
 
 String _x(String s) => s
     .replaceAll('&', '&amp;')
@@ -164,10 +165,14 @@ Uint8List buildBookletDocx(
   final wanted = variants.isEmpty ? {for (final v in plan.variants) v.index} : variants;
   final chosen = plan.variants.where((v) => wanted.contains(v.index)).toList();
 
+  // Alt bilgide mağaza rozetleri ve karekod (Ayarlar > Belgelerdeki mağaza rozetleri).
+  final badges = docxBadgeFooter(textWidthTwips: textW);
+  final footerRef = badges == null ? '' : '<w:footerReference w:type="default" r:id="rIdFtr"/>';
+
   // Bölümler: başlık tek sütun, sorular [cols] sütun. Word'de sütun değişimi
   // bölüm sonuyla yapılır.
   String sect({required int columns, bool continuous = true}) =>
-      '<w:p><w:pPr><w:sectPr>${continuous ? '<w:type w:val="continuous"/>' : ''}'
+      '<w:p><w:pPr><w:sectPr>$footerRef${continuous ? '<w:type w:val="continuous"/>' : ''}'
       '<w:pgSz w:w="$pageW" w:h="$pageH"/>'
       '<w:pgMar w:top="$margin" w:right="$margin" w:bottom="$margin" w:left="$margin" w:header="567" w:footer="567" w:gutter="0"/>'
       '<w:cols w:num="$columns" w:space="567"${o.columnRule && columns > 1 ? ' w:sep="1"' : ''}/>'
@@ -301,7 +306,7 @@ Uint8List buildBookletDocx(
     }
   }
   // Son bölüm özellikleri gövdenin sonunda.
-  final lastSect = '<w:sectPr><w:type w:val="continuous"/><w:pgSz w:w="$pageW" w:h="$pageH"/>'
+  final lastSect = '<w:sectPr>$footerRef<w:type w:val="continuous"/><w:pgSz w:w="$pageW" w:h="$pageH"/>'
       '<w:pgMar w:top="$margin" w:right="$margin" w:bottom="$margin" w:left="$margin" w:header="567" w:footer="567" w:gutter="0"/>'
       '<w:cols w:num="1"/></w:sectPr>';
 
@@ -318,6 +323,9 @@ Uint8List buildBookletDocx(
       '<Relationship Id="rIdStyles" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>');
   for (var i = 0; i < d.media.length; i++) {
     rels.write('<Relationship Id="rIdImg${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/${d.media[i].$1}"/>');
+  }
+  if (badges != null) {
+    rels.write('<Relationship Id="rIdFtr" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/>');
   }
   rels.write('</Relationships>');
 
@@ -338,6 +346,7 @@ Uint8List buildBookletDocx(
       '<Default Extension="jpeg" ContentType="image/jpeg"/>'
       '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>'
       '<Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>'
+      '${badges == null ? '' : '<Override PartName="/word/footer1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>'}'
       '<Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/>'
       '</Types>';
   const rootRels = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
@@ -366,6 +375,13 @@ Uint8List buildBookletDocx(
   add('word/_rels/document.xml.rels', rels.toString());
   for (final (name, bytes) in d.media) {
     a.addFile(ArchiveFile('word/media/$name', bytes.length, bytes));
+  }
+  if (badges != null) {
+    add('word/footer1.xml', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:ftr ${DocxBadgeFooter.namespaces}>${badges.paragraphs}</w:ftr>');
+    add('word/_rels/footer1.xml.rels', badges.relsFile);
+    for (final (name, bytes) in badges.media) {
+      a.addFile(ArchiveFile('word/media/$name', bytes.length, bytes));
+    }
   }
   return Uint8List.fromList(ZipEncoder().encode(a));
 }
