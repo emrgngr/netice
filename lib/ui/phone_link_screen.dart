@@ -15,7 +15,6 @@ class PhoneLinkScreen extends StatefulWidget {
   const PhoneLinkScreen({super.key});
 
   /// Yalnız önizleme görselleri için: aramadan gösterilecek bilgisayarlar.
-  @visibleForTesting
   static List<LanPeer>? debugPeers;
 
   static Future<void> open(BuildContext context) =>
