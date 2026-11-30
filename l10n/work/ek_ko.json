@@ -2147,5 +2147,13 @@
 "Belgeler": "문서",
 "Küçük (6 mm)": "작게(6mm)",
 "Orta (8 mm)": "중간(8mm)",
-"Küçük ve orta boyda yazı, karekod ve rozetler tek satırda durur. Apple basılı belgede 10 mm ve üstünü önerir. Sığmayan rozet alt satıra geçer.": "작게·중간 크기에서는 문구, QR 코드, 배지가 한 줄에 놓입니다. Apple은 인쇄물에 10mm 이상을 권장합니다. 들어가지 않는 배지는 다음 줄로 넘어갑니다."
+"Küçük ve orta boyda yazı, karekod ve rozetler tek satırda durur. Apple basılı belgede 10 mm ve üstünü önerir. Sığmayan rozet alt satıra geçer.": "작게·중간 크기에서는 문구, QR 코드, 배지가 한 줄에 놓입니다. Apple은 인쇄물에 10mm 이상을 권장합니다. 들어가지 않는 배지는 다음 줄로 넘어갑니다.",
+"Her derse ayrı zorluk oranı": "과목별 난이도 비율 따로 설정",
+"Kapalıysa aşağıdaki oran bütün derslere uygulanır.": "끄면 아래 비율이 모든 과목에 적용됩니다.",
+"Derslere göre zorluk dağılımı": "과목별 난이도 분포",
+"{0} kolay, {1} orta, {2} zor": "쉬움 {0}, 보통 {1}, 어려움 {2}",
+"Toplam %{0}": "합계 {0}%",
+"Yüzdeyle": "비율로",
+"{0} kolay, {1} orta, {2} zor soru üretilir.": "쉬운 문제 {0}개, 보통 {1}개, 어려운 문제 {2}개를 만듭니다.",
+"Zorluk yüzdelerinin toplamı %100 olmalı.": "난이도 비율의 합은 100%여야 합니다."
 }

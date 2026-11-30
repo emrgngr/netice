@@ -40,6 +40,16 @@ Map<String, dynamic> okBody(int n) => {
     };
 
 void main() {
+  test('yüzdeyle zorluk: 20 soru %30/%50/%20 → 6 kolay, 10 orta, 4 zor', () {
+    expect(aiDifficultyPlan(20, AiDifficulty.mixed, pcts: (30, 50, 20)),
+        [(AiDifficulty.easy, 6), (AiDifficulty.medium, 10), (AiDifficulty.hard, 4)]);
+    // Sıfır olan zorluk istenmez; yüzde yoksa tek zorluk.
+    expect(aiDifficultyPlan(10, AiDifficulty.mixed, pcts: (0, 50, 50)), [(AiDifficulty.medium, 5), (AiDifficulty.hard, 5)]);
+    expect(aiDifficultyPlan(7, AiDifficulty.hard), [(AiDifficulty.hard, 7)]);
+    expect(aiDifficultyTag(AiDifficulty.easy), Difficulty.easy);
+    expect(aiDifficultyTag(AiDifficulty.mixed), isNull);
+  });
+
   late Directory dir;
   late AiUsage usage;
   late BankStore store;

@@ -1180,6 +1180,16 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
   /// Birden fazla derste her dersten kaç soru alınacağı.
   final Map<String, int> _perSubject = {};
 
+  /// Birden fazla derste her derse ayrı zorluk oranı verilsin mi?
+  bool _perPct = false;
+
+  /// Ders → (kolay, orta, zor) yüzdeleri; verilmemişse genel oran.
+  final Map<String, (int, int, int)> _subjectPct = {};
+
+  (int, int, int) _pctOf(String s) => _subjectPct[s] ?? (_easy, _medium, _hard);
+
+  static int _sum((int, int, int) p) => p.$1 + p.$2 + p.$3;
+
   @override
   void initState() {
     super.initState();
@@ -1237,8 +1247,9 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
     final count = split
         ? _perSubject.values.fold(0, (a, b) => a + b)
         : _count.clamp(1, pool.isEmpty ? 1 : pool.length);
-    final ok = _total == 100;
-    final want = ok ? BankStore.apportion(count, [_easy, _medium, _hard]) : [for (final p in [_easy, _medium, _hard]) (count * p / 100).round()];
+    final perPct = split && _perPct;
+    final ok = perPct ? subjectList.every((s) => _sum(_pctOf(s)) == 100) : _total == 100;
+    final want = _total == 100 ? BankStore.apportion(count, [_easy, _medium, _hard]) : [for (final p in [_easy, _medium, _hard]) (count * p / 100).round()];
     final topics = _f.subjects.isEmpty ? bank.topicsOf() : {for (final s in _f.subjects) ...bank.topicsOf(s)}.toList();
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.65);
     Widget head(String s) => Padding(
@@ -1326,33 +1337,46 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
                       ),
                     ]),
                   ),
-              ],
-              head(tr('Zorluk dağılımı')),
-              Text(tr('Her zorluk için yüzde girin; toplam %100 olmalı. Soru sayısı bu oranla paylaştırılır.'),
-                  style: t.textTheme.bodySmall?.copyWith(color: muted)),
-              const SizedBox(height: 8),
-              Wrap(spacing: 8, runSpacing: 8, children: [
-                ActionChip(label: Text(tr('Dengeli 30/50/20')), onPressed: () => _preset(30, 50, 20)),
-                ActionChip(label: Text(tr('Kolay ağırlıklı 50/40/10')), onPressed: () => _preset(50, 40, 10)),
-                ActionChip(label: Text(tr('Seçici 20/40/40')), onPressed: () => _preset(20, 40, 40)),
-                ActionChip(label: Text(tr('Eşit')), onPressed: () => _preset(34, 33, 33)),
-              ]),
-              const SizedBox(height: 8),
-              _pctRow(Difficulty.easy, _easy, want[0], poolCounts[0], (v) => setState(() => _easy = v)),
-              _pctRow(Difficulty.medium, _medium, want[1], poolCounts[1], (v) => setState(() => _medium = v)),
-              _pctRow(Difficulty.hard, _hard, want[2], poolCounts[2], (v) => setState(() => _hard = v)),
-              const SizedBox(height: 4),
-              Row(children: [
-                Icon(ok ? Icons.check_circle_rounded : Icons.error_outline_rounded, size: 18, color: ok ? NColors.emerald : NColors.coral),
-                const SizedBox(width: 6),
-                Expanded(
-                  child: Text(
-                    ok ? tr('Toplam %100 · {0} kolay, {1} orta, {2} zor soru', want) : tr('Toplam %{0}. Oranların toplamı %100 olmalı.', [_total]),
-                    style: TextStyle(fontWeight: FontWeight.w700, color: ok ? null : NColors.coral, fontFeatures: tabular),
-                  ),
+                SwitchListTile(
+                  contentPadding: EdgeInsets.zero,
+                  title: Text(tr('Her derse ayrı zorluk oranı')),
+                  subtitle: Text(tr('Kapalıysa aşağıdaki oran bütün derslere uygulanır.')),
+                  value: _perPct,
+                  onChanged: (v) => setState(() => _perPct = v),
                 ),
-                if (!ok && _total > 0) TextButton(onPressed: _normalize, child: Text(tr('%100\'e tamamla'))),
-              ]),
+                if (perPct) ...[
+                  head(tr('Derslere göre zorluk dağılımı')),
+                  for (final s in subjectList) _subjectPctRow(s, pool),
+                ],
+              ],
+              if (!perPct) ...[
+                head(tr('Zorluk dağılımı')),
+                Text(tr('Her zorluk için yüzde girin; toplam %100 olmalı. Soru sayısı bu oranla paylaştırılır.'),
+                    style: t.textTheme.bodySmall?.copyWith(color: muted)),
+                const SizedBox(height: 8),
+                Wrap(spacing: 8, runSpacing: 8, children: [
+                  ActionChip(label: Text(tr('Dengeli 30/50/20')), onPressed: () => _preset(30, 50, 20)),
+                  ActionChip(label: Text(tr('Kolay ağırlıklı 50/40/10')), onPressed: () => _preset(50, 40, 10)),
+                  ActionChip(label: Text(tr('Seçici 20/40/40')), onPressed: () => _preset(20, 40, 40)),
+                  ActionChip(label: Text(tr('Eşit')), onPressed: () => _preset(34, 33, 33)),
+                ]),
+                const SizedBox(height: 8),
+                _pctRow(Difficulty.easy, _easy, want[0], poolCounts[0], (v) => setState(() => _easy = v)),
+                _pctRow(Difficulty.medium, _medium, want[1], poolCounts[1], (v) => setState(() => _medium = v)),
+                _pctRow(Difficulty.hard, _hard, want[2], poolCounts[2], (v) => setState(() => _hard = v)),
+                const SizedBox(height: 4),
+                Row(children: [
+                  Icon(ok ? Icons.check_circle_rounded : Icons.error_outline_rounded, size: 18, color: ok ? NColors.emerald : NColors.coral),
+                  const SizedBox(width: 6),
+                  Expanded(
+                    child: Text(
+                      ok ? tr('Toplam %100 · {0} kolay, {1} orta, {2} zor soru', want) : tr('Toplam %{0}. Oranların toplamı %100 olmalı.', [_total]),
+                      style: TextStyle(fontWeight: FontWeight.w700, color: ok ? null : NColors.coral, fontFeatures: tabular),
+                    ),
+                  ),
+                  if (!ok && _total > 0) TextButton(onPressed: _normalize, child: Text(tr('%100\'e tamamla'))),
+                ]),
+              ],
               const SizedBox(height: 4),
               SwitchListTile(
                 contentPadding: EdgeInsets.zero,
@@ -1413,7 +1437,8 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
                         Navigator.pop(
                           context,
                           split
-                              ? BankStore.autoPickBySubject(pool, p, {for (final s in subjectList) s: _perSubject[s] ?? 0}, used: widget.used)
+                              ? BankStore.autoPickBySubject(pool, p, {for (final s in subjectList) s: _perSubject[s] ?? 0},
+                                  used: widget.used, pcts: perPct ? {for (final s in subjectList) s: _pctOf(s)} : const {})
                               : BankStore.autoPick(pool, p, used: widget.used),
                         );
                       },
@@ -1422,6 +1447,50 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
           ),
         ]),
       ),
+    );
+  }
+
+  /// Bir dersin kolay/orta/zor yüzdeleri (her derse ayrı oran açıkken).
+  Widget _subjectPctRow(String s, List<BankQuestion> pool) {
+    final t = Theme.of(context);
+    final p = _pctOf(s);
+    final pcts = [p.$1, p.$2, p.$3];
+    final sum = _sum(p);
+    final n = _perSubject[s] ?? 0;
+    final want = sum == 100 ? BankStore.apportion(n, pcts) : const [0, 0, 0];
+    final avail = [for (final d in Difficulty.values) pool.where((q) => q.subject == s && q.difficulty == d).length];
+    void set(int i, int v) => setState(() {
+          final cur = [...pcts]..[i] = v;
+          _subjectPct[s] = (cur[0], cur[1], cur[2]);
+        });
+    return Container(
+      margin: const EdgeInsets.only(bottom: 8),
+      padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: sum == 100 ? t.dividerColor : NColors.coral),
+      ),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          Expanded(child: Text(s, style: const TextStyle(fontWeight: FontWeight.w800), overflow: TextOverflow.ellipsis)),
+          Text(
+            sum == 100 ? tr('{0} kolay, {1} orta, {2} zor', want) : tr('Toplam %{0}', [sum]),
+            style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: sum == 100 ? null : NColors.coral, fontFeatures: tabular),
+          ),
+        ]),
+        const SizedBox(height: 8),
+        Wrap(spacing: 10, runSpacing: 8, crossAxisAlignment: WrapCrossAlignment.center, children: [
+          for (final (i, d) in Difficulty.values.indexed)
+            Row(mainAxisSize: MainAxisSize.min, children: [
+              Icon(Icons.circle, size: 10, color: difficultyColor(d)),
+              const SizedBox(width: 4),
+              // Bankada bu zorlukta yeterli soru yoksa kırmızı.
+              Text(d.label, style: TextStyle(fontSize: 13, color: want[i] > avail[i] ? NColors.coral : null)),
+              const SizedBox(width: 6),
+              _NumberBox(value: pcts[i], max: 100, prefix: '%', onChanged: (v) => set(i, v)),
+            ]),
+        ]),
+      ]),
     );
   }
 
