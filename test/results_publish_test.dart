@@ -3,10 +3,12 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:netice/core/models.dart';
 import 'package:netice/core/report.dart';
+import 'package:netice/core/result_codes.dart';
 import 'package:netice/core/results_inbox.dart';
 import 'package:netice/core/results_link.dart';
 import 'package:netice/core/results_publish.dart';
 import 'package:netice/core/store.dart';
+import 'package:netice/reports/result_slips_pdf.dart';
 import 'package:netice/reports/results_cards_pdf.dart';
 
 void main() {
@@ -99,5 +101,45 @@ void main() {
     expect(inbox.items.length, 1);
     await inbox.remove(inbox.items.first);
     expect(inbox.items, isEmpty);
+  });
+
+  test('Telefonsuz dağıtım: sınava özel kalıcı kodlar, son 4 karakter tekil; fiş, liste, kart PDF', () async {
+    ResultCodes.dirOverride = await Directory.systemTemp.createTemp('kodlar');
+    final ids = [for (var i = 0; i < 300; i++) 's$i'];
+    final a = await ResultCodes.instance.codesFor('e1', ids);
+    expect(a.values.every((c) => RegExp('^[${ResultCodes.alphabet}]{8}\$').hasMatch(c)), isTrue);
+    expect(a.values.map(ResultCodes.tail).toSet().length, ids.length);
+    expect(await ResultCodes.instance.codesFor('e1', ids.take(5)), {for (final id in ids.take(5)) id: a[id]});
+    expect(ResultCodes.normalize(' ${ResultCodes.pretty(a['s0']!).toLowerCase()} '), a['s0']);
+    await ResultCodes.instance.reset('e1');
+    expect((await ResultCodes.instance.codesFor('e1', ['s0']))['s0'], isNot(a['s0']));
+
+    final store = AppStore()..seedDemo();
+    final exam = store.exams.first;
+    final results = store.resultsOf(exam).where((r) => store.studentById[r.sheet.studentId] != null).toList();
+    final report = ExamReport.build(exam, results);
+    final codes = await ResultCodes.instance.codesFor(exam.id, [for (final r in results) r.sheet.studentId!]);
+    final items = [
+      for (final r in results)
+        SlipItem(
+            store.studentById[r.sheet.studentId]!,
+            codes[r.sheet.studentId]!,
+            buildResultPayload(
+                exam: exam,
+                result: r,
+                student: store.studentById[r.sheet.studentId]!,
+                report: report,
+                school: const SchoolInfo(),
+                options: const ResultShareOptions(),
+                language: 'tr')),
+    ];
+    const school = SchoolInfo(name: 'Jandarma Okulu');
+    for (final pdf in [
+      await buildSealedSlipsPdf(exam: exam, items: items, school: school),
+      await buildCodedListPdf(exam: exam, items: items, school: school, landscape: true),
+      await buildCodeCardsPdf(exam: exam, items: items, school: school),
+    ]) {
+      expect(String.fromCharCodes(pdf.take(5)), '%PDF-');
+    }
   });
 }

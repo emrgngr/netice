@@ -48,6 +48,7 @@ import 'students_screen.dart';
 import 'template_screen.dart';
 import 'term_screen.dart';
 import 'theme.dart';
+import 'offline_results_screen.dart';
 import 'results_inbox_screen.dart';
 import 'results_publish_screen.dart';
 import 'video_guide_screen.dart';
@@ -223,6 +224,9 @@ List<SearchEntry> featureEntries() => [
   _feature(tr('Sonuçlarım'), tr('Öğrenci ve veli: karekodlu sonuç kartını okutun, sonuç bu cihazda açılır'),
       'sonuclarim ogrenci veli sonuc karekod okut kart sifre results',
       _Target(page: () => const ResultsInboxScreen(), icon: Icons.qr_code_scanner_rounded)),
+  _feature(tr('Telefonsuz sonuç dağıtımı'), tr('Sonuç köşesi, akıllı tahta, kapalı fiş ve kodlu ilan listesi'),
+      'telefonsuz askeri polis jandarma sonuc kosesi kiosk akilli tahta kapali fis kodlu liste pano kod karti',
+      _Target(exam: (c, e) => OfflineResultsScreen.open(c, e), icon: Icons.desktop_windows_rounded)),
   _feature(tr('Sonuçlarım karekodu'), tr('Her öğrenciye sonucunu taşıyan şifreli karekod; sunucu yok'),
       'sonuclarim karekod qr ogrenci sonuc sayfasi sifre kart telefon site results',
       _Target(exam: (c, e) => ResultsPublishScreen.open(c, e), icon: Icons.qr_code_2_rounded)),

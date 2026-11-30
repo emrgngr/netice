@@ -290,7 +290,8 @@ Widget _scoreBadge(BuildContext context, Map<String, Object?> d) {
   return const Icon(Icons.assignment_turned_in_outlined);
 }
 
-String _num(Object? v) {
+/// Sonuç sayısını dile göre yazar (ondalık virgül/nokta, gereksiz sıfırsız).
+String resultNumber(Object? v) {
   if (v is! num) return '$v';
   final s = v == v.roundToDouble() ? v.toInt().toString() : v.toStringAsFixed(2).replaceFirst(RegExp(r'0$'), '');
   return L10n.code == 'en' || L10n.code == 'zh' || L10n.code == 'ja' || L10n.code == 'ko' || L10n.code == 'hi'
@@ -311,10 +312,10 @@ class ResultView extends StatelessWidget {
     final tiles = <(String, String)>[
       if (d['lv'] is String) ('${d['lv']}', tr('Düzey')),
       if (d['dyb'] case [final c, final w, final b]) ...[('$c', tr('Doğru')), ('$w', tr('Yanlış')), ('$b', tr('Boş'))],
-      if (d['nt'] is num) (_num(d['nt']), tr('Net')),
-      if (d['wp'] is num) (_num(d['wp']), tr('Ağırlıklı puan')),
+      if (d['nt'] is num) (resultNumber(d['nt']), tr('Net')),
+      if (d['wp'] is num) (resultNumber(d['wp']), tr('Ağırlıklı puan')),
       if (d['r'] is num) ('${d['r']}${d['rn'] is num ? ' / ${d['rn']}' : ''}', tr('Sıra')),
-      if (d['av'] is num) (_num(d['av']), tr('Sınıf ortalaması')),
+      if (d['av'] is num) (resultNumber(d['av']), tr('Sınıf ortalaması')),
     ];
     final sections = (d['ds'] as List?)?.whereType<List>().toList() ?? const [];
     final outcomes = (d['k'] as List?)?.whereType<List>().toList() ?? const [];
@@ -343,8 +344,8 @@ class ResultView extends StatelessWidget {
             decoration: BoxDecoration(color: green, borderRadius: BorderRadius.circular(16)),
             // Yeşil zeminde yazı daima beyaz.
             child: Column(children: [
-              Text(_num(d['p']), style: const TextStyle(color: Colors.white, fontSize: 30, fontWeight: FontWeight.w800)),
-              Text('${tr('Puan')}${d['m'] is num ? ' / ${_num(d['m'])}' : ''}', style: const TextStyle(color: Colors.white)),
+              Text(resultNumber(d['p']), style: const TextStyle(color: Colors.white, fontSize: 30, fontWeight: FontWeight.w800)),
+              Text('${tr('Puan')}${d['m'] is num ? ' / ${resultNumber(d['m'])}' : ''}', style: const TextStyle(color: Colors.white)),
             ]),
           ),
       ]),
@@ -378,7 +379,7 @@ class ResultView extends StatelessWidget {
             ],
             rows: [
               for (final r in sections)
-                DataRow(cells: [for (var i = 0; i < 5; i++) DataCell(Text(i < r.length ? (i == 0 ? '${r[i]}' : _num(r[i])) : ''))]),
+                DataRow(cells: [for (var i = 0; i < 5; i++) DataCell(Text(i < r.length ? (i == 0 ? '${r[i]}' : resultNumber(r[i])) : ''))]),
             ],
           ),
         ),
@@ -413,10 +414,10 @@ class ResultView extends StatelessWidget {
           for (var i = 0; i < answers.length; i++)
             () {
               final (bg, fg, mark) = switch (answers[i]) {
-                '+' => (green, Colors.white, '✓'),
-                '-' => (const Color(0xFFDC2626), Colors.white, '✗'),
-                'x' => (t.colorScheme.outlineVariant, t.colorScheme.onSurfaceVariant, '×'),
-                _ => (t.colorScheme.surfaceContainerHighest, t.colorScheme.onSurface, '–'),
+                '+' => (green, Colors.white, Icons.check_rounded),
+                '-' => (const Color(0xFFDC2626), Colors.white, Icons.close_rounded),
+                'x' => (t.colorScheme.outlineVariant, t.colorScheme.onSurfaceVariant, Icons.block_rounded),
+                _ => (t.colorScheme.surfaceContainerHighest, t.colorScheme.onSurface, Icons.remove_rounded),
               };
               return Container(
                 width: 32,
@@ -425,7 +426,7 @@ class ResultView extends StatelessWidget {
                 decoration: BoxDecoration(color: bg, borderRadius: BorderRadius.circular(7)),
                 child: Column(mainAxisSize: MainAxisSize.min, children: [
                   Text('${i + 1}', style: TextStyle(color: fg, fontSize: 9)),
-                  Text(mark, style: TextStyle(color: fg, fontSize: 12, fontWeight: FontWeight.w700)),
+                  Icon(mark, color: fg, size: 14),
                 ]),
               );
             }(),
