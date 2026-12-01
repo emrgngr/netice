@@ -12,6 +12,8 @@ import 'pro_screen.dart';
 import 'report_preview_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Sınav sonrası öğretim önerileri: kavram yanılgıları, çalışma grupları ve
 /// benzer yanlış uyarısı.
@@ -37,6 +39,7 @@ class TeachingScreen extends StatelessWidget {
       length: 3,
       initialIndex: initialTab,
       child: Scaffold(
+        bottomNavigationBar: const AdBannerBar(AdPage.teaching),
         appBar: AppBar(
           title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(tr('Öğretim önerileri')),

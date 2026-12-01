@@ -18,6 +18,8 @@ import 'theme.dart';
 import 'widgets.dart';
 import 'zoom_view.dart';
 import '../l10n/l10n.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Başka firma formları için şablon listesi.
 class TemplatesScreen extends StatefulWidget {
@@ -520,6 +522,7 @@ class _TemplateEditorScreenState extends State<TemplateEditorScreen> {
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
     final editing = widget.template != null;
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.templates),
       appBar: AppBar(
         title: Text(editing ? tr('Şablonu düzenle') : tr('Yeni şablon')),
         actions: [

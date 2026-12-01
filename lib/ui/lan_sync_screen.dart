@@ -13,6 +13,8 @@ import 'pro_screen.dart';
 import 'theme.dart';
 import 'service_cards.dart' show PanelBoard;
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Wi-Fi eşitleme ekranını açar. [examId] verilirse o ortak sınav için
 /// toplayıcı olunabilir ya da o şubenin sonuçları gönderilebilir; verilmezse
@@ -193,6 +195,7 @@ class _LanSyncScreenState extends State<LanSyncScreen> {
     final scanned = exam != null && store.sheetsOf(exam.id).isNotEmpty;
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.lanSync),
       appBar: AppBar(title: Text(tr('Wi-Fi ile eşitle'))),
       body: SafeArea(
         child: PanelBoard(padding: const EdgeInsets.fromLTRB(16, 12, 16, 32), children: [

@@ -31,6 +31,8 @@ import 'blueprint_view.dart';
 import 'library_screen.dart';
 import 'logos_tab.dart';
 import 'note_source_sheet.dart';
+import '../ad_slot.dart';
+import '../../core/ads.dart';
 
 /// Soru kitapçığı sihirbazı: soruları seç → görünüm → kitapçık ve puan → önizle.
 class BookletWizardScreen extends StatefulWidget {
@@ -437,7 +439,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
             _ => _previewStep(t),
           },
         ),
-        bottomNavigationBar: SafeArea(
+        bottomNavigationBar: AdBottomBar(page: AdPage.booklet, child: SafeArea(
           child: Padding(
             padding: const EdgeInsets.fromLTRB(16, 6, 16, 10),
             child: Row(children: [
@@ -465,7 +467,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
                 ),
             ]),
           ),
-        ),
+        )),
       ),
     );
   }

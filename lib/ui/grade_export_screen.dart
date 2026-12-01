@@ -16,6 +16,8 @@ import '../main.dart';
 import 'pro_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Sınav ekranındaki "Classroom / Moodle'a aktar" menüsü.
 Future<void> openGradeExport(BuildContext context, Exam exam) async {
@@ -321,7 +323,7 @@ class _ClassroomExportScreenState extends State<ClassroomExportScreen> {
     return Scaffold(
       appBar: AppBar(title: Text(tr('Google Classroom\'a gönder'))),
       body: body,
-      bottomNavigationBar: _done != null || _theirs == null
+      bottomNavigationBar: AdBottomBar(page: AdPage.gradeExport, child: _done != null || _theirs == null
           ? null
           : SafeArea(
               child: Padding(
@@ -334,7 +336,7 @@ class _ClassroomExportScreenState extends State<ClassroomExportScreen> {
                   label: Text(tr('{0} notu gönder', [matched])),
                 ),
               ),
-            ),
+            )),
     );
   }
 

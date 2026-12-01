@@ -565,7 +565,8 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                         Text(
                           '${switch (a.type) {
                             AdType.video => 'Video',
-                            AdType.slider => 'Slider · ${a.style.label} · ${a.seconds} sn · ${a.slides.length} görsel',
+                            AdType.slider => 'Slider · ${a.style.label} · ${a.seconds} sn · ${a.slides.length} görsel'
+                                '${a.slideLinks.any((l) => l.isNotEmpty) ? ' · ${a.slideLinks.where((l) => l.isNotEmpty).length} görsele özel bağlantı' : ''}',
                             AdType.image => 'Sabit görsel',
                           }} · ${a.format == AdFormat.card ? 'Kart' : 'Şerit'}',
                           style: TextStyle(color: muted, fontSize: 12),
@@ -1007,6 +1008,11 @@ class _AdEditScreenState extends State<AdEditScreen> {
   late DateTime? _end = widget.ad?.end;
   late int _seconds = widget.ad?.seconds ?? 8;
   late List<String> _slides = [...?widget.ad?.slides];
+
+  /// Her slider görselinin kendi bağlantısı (_slides ile aynı sırada, boş: ana bağlantı).
+  late List<String> _slideLinks = [
+    for (var i = 0; i < _slides.length; i++) i < (widget.ad?.slideLinks.length ?? 0) ? widget.ad!.slideLinks[i] : '',
+  ];
   late SlideStyle _style = widget.ad?.style ?? SlideStyle.slide;
   late final _cta = TextEditingController(text: widget.ad?.cta ?? '');
   late final _code = TextEditingController(text: widget.ad?.code ?? '');
@@ -1021,6 +1027,14 @@ class _AdEditScreenState extends State<AdEditScreen> {
   late RangeValues _hours = RangeValues((widget.ad?.hourFrom ?? 0).toDouble(), (widget.ad?.hourTo ?? 24).toDouble());
   late final Set<int> _weekdays = {...?widget.ad?.weekdays};
   late bool _draft = widget.ad?.draft ?? false;
+  late VideoFit _videoFit = widget.ad?.videoFit ?? VideoFit.cover;
+  late VideoFocus _videoFocus = widget.ad?.videoFocus ?? VideoFocus.center;
+  late String _videoBg = widget.ad?.videoBg ?? '#000000';
+  late bool _videoSound = widget.ad?.videoSound ?? false;
+  late bool _videoTapSound = widget.ad?.videoTapSound ?? false;
+  late bool _videoLoop = widget.ad?.videoLoop ?? true;
+
+  static const _bgColors = ['#000000', '#FFFFFF', '#0F1B3D', '#05875F', '#E8613C', '#F2B33D', '#6C3FC5', '#1E88E5'];
   bool _loading = false;
 
   static const _ctaIdeas = ['Hemen al', 'İncele', 'Sipariş ver', 'İndir', 'Fırsatı yakala'];
@@ -1125,18 +1139,238 @@ class _AdEditScreenState extends State<AdEditScreen> {
     );
   }
 
+  /// Video görünüm seçenekleri: alana yerleşim (örnek şemalarla), kırpma odağı,
+  /// zemin rengi, ses ve tekrar.
+  Widget _videoOptions(Color muted) {
+    final slotRatio = _format == AdFormat.card ? 16 / 9 : 5.0;
+    // Şemada dikey (9:16) bir video, seçilen alana nasıl yerleşir.
+    Widget sketch(VideoFit f) {
+      const vid = Color(0xFF1E88E5);
+      Widget clip(Widget c) => ClipRRect(borderRadius: BorderRadius.circular(6), child: c);
+      final frame = switch (f) {
+        VideoFit.cover => Container(
+          color: vid,
+          child: const Center(child: Icon(Icons.play_arrow_rounded, color: Colors.white, size: 18)),
+        ),
+        VideoFit.stretch => Container(
+          color: vid,
+          child: Transform.scale(
+            scaleX: 1.6,
+            child: const Center(child: Icon(Icons.play_arrow_rounded, color: Colors.white, size: 18)),
+          ),
+        ),
+        VideoFit.blur || VideoFit.color => Container(
+          color: f == VideoFit.blur ? vid.withValues(alpha: 0.35) : adHexColor(_videoBg),
+          alignment: Alignment.center,
+          child: AspectRatio(
+            aspectRatio: 9 / 16,
+            child: Container(
+              color: vid,
+              child: const Center(child: Icon(Icons.play_arrow_rounded, color: Colors.white, size: 14)),
+            ),
+          ),
+        ),
+      };
+      return clip(AspectRatio(aspectRatio: slotRatio, child: frame));
+    }
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const Text('Videonun alana yerleşimi', style: TextStyle(fontWeight: FontWeight.w700)),
+        const SizedBox(height: 4),
+        Text(
+          'Reklam alanı ${_format == AdFormat.card ? 'yatay (16:9)' : 'şerit (5:1)'}. Dikey (9:16), kare (1:1), 4:5 '
+          'ya da başka oranlı videolar için aşağıdan seçin; örnekler dikey bir videoyu gösterir.',
+          style: TextStyle(color: muted, fontSize: 12),
+        ),
+        const SizedBox(height: 8),
+        LayoutBuilder(
+          builder: (context, c) {
+            final cols = c.maxWidth >= 640 ? 4 : 2;
+            final w = (c.maxWidth - (cols - 1) * 8) / cols;
+            return Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (final f in VideoFit.values)
+                  InkWell(
+                    borderRadius: BorderRadius.circular(12),
+                    onTap: () => setState(() => _videoFit = f),
+                    child: Container(
+                      width: w,
+                      padding: const EdgeInsets.all(6),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                        color: f == _videoFit ? NColors.emerald.withValues(alpha: 0.12) : null,
+                        border: Border.all(
+                          color: f == _videoFit ? NColors.emerald : muted.withValues(alpha: 0.3),
+                          width: f == _videoFit ? 2 : 1,
+                        ),
+                      ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          sketch(f),
+                          const SizedBox(height: 5),
+                          Row(
+                            children: [
+                              if (f == _videoFit) ...[
+                                const Icon(Icons.check_circle_rounded, size: 15, color: NColors.emerald),
+                                const SizedBox(width: 3),
+                              ],
+                              Expanded(
+                                child: Text(
+                                  f.label,
+                                  maxLines: 2,
+                                  style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12.5),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+              ],
+            );
+          },
+        ),
+        const SizedBox(height: 6),
+        Text(_videoFit.detail, style: TextStyle(color: muted, fontSize: 12)),
+        if (_videoFit == VideoFit.cover) ...[
+          const SizedBox(height: 12),
+          const Text('Kırpılınca görünür kalacak kısım', style: TextStyle(fontWeight: FontWeight.w700)),
+          const SizedBox(height: 6),
+          Wrap(
+            spacing: 6,
+            runSpacing: 4,
+            children: [
+              for (final v in VideoFocus.values)
+                ChoiceChip(
+                  label: Text(v.label),
+                  selected: v == _videoFocus,
+                  onSelected: (_) => setState(() => _videoFocus = v),
+                ),
+            ],
+          ),
+        ],
+        if (_videoFit == VideoFit.color) ...[
+          const SizedBox(height: 12),
+          const Text('Zemin rengi', style: TextStyle(fontWeight: FontWeight.w700)),
+          const SizedBox(height: 6),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              for (final hex in _bgColors)
+                Tooltip(
+                  message: hex,
+                  child: InkResponse(
+                    onTap: () => setState(() => _videoBg = hex),
+                    child: Container(
+                      width: 34,
+                      height: 34,
+                      decoration: BoxDecoration(
+                        color: adHexColor(hex),
+                        shape: BoxShape.circle,
+                        border: Border.all(
+                          color: hex == _videoBg ? NColors.emerald : muted.withValues(alpha: 0.4),
+                          width: hex == _videoBg ? 3 : 1,
+                        ),
+                      ),
+                      child: hex == _videoBg
+                          ? Icon(
+                              Icons.check_rounded,
+                              size: 18,
+                              color: adHexColor(hex).computeLuminance() > 0.5 ? Colors.black : Colors.white,
+                            )
+                          : null,
+                    ),
+                  ),
+                ),
+              SizedBox(
+                width: 120,
+                child: TextFormField(
+                  key: ValueKey('zemin/$_videoBg'),
+                  initialValue: _videoBg,
+                  decoration: const InputDecoration(
+                    isDense: true,
+                    labelText: 'Renk kodu',
+                    border: OutlineInputBorder(),
+                  ),
+                  onFieldSubmitted: (v) {
+                    final t = v.trim().startsWith('#') ? v.trim() : '#${v.trim()}';
+                    if (RegExp(r'^#[0-9A-Fa-f]{6}$').hasMatch(t)) setState(() => _videoBg = t.toUpperCase());
+                  },
+                ),
+              ),
+            ],
+          ),
+        ],
+        const SizedBox(height: 8),
+        const Text('Oynatma', style: TextStyle(fontWeight: FontWeight.w700)),
+        const SizedBox(height: 6),
+        SegmentedButton<bool>(
+          showSelectedIcon: false,
+          segments: const [
+            ButtonSegment(value: true, icon: Icon(Icons.repeat_rounded), label: Text('Döngü')),
+            ButtonSegment(value: false, icon: Icon(Icons.playlist_play_rounded), label: Text('Sıralı')),
+          ],
+          selected: {_videoLoop},
+          onSelectionChanged: (v) => setState(() => _videoLoop = v.first),
+        ),
+        const SizedBox(height: 4),
+        Text(
+          _videoLoop
+              ? 'Döngü: video bitince baştan başlar. Aynı alanda başka reklam varsa video bitince sıradakine geçilir.'
+              : 'Sıralı: video bir kez oynar; aynı alanda başka reklam varsa sıradakine geçer, yoksa son karede durur.',
+          style: TextStyle(color: muted, fontSize: 12),
+        ),
+        const SizedBox(height: 12),
+        const Text('Ses', style: TextStyle(fontWeight: FontWeight.w700)),
+        const SizedBox(height: 6),
+        SegmentedButton<int>(
+          showSelectedIcon: false,
+          segments: const [
+            ButtonSegment(value: 0, icon: Icon(Icons.volume_off_rounded), label: Text('Sessiz')),
+            ButtonSegment(value: 1, icon: Icon(Icons.touch_app_rounded), label: Text('Dokununca sesli')),
+            ButtonSegment(value: 2, icon: Icon(Icons.volume_up_rounded), label: Text('Sesli')),
+          ],
+          selected: {_videoSound ? 2 : (_videoTapSound ? 1 : 0)},
+          onSelectionChanged: (v) => setState(() {
+            _videoSound = v.first == 2;
+            _videoTapSound = v.first == 1;
+          }),
+        ),
+        const SizedBox(height: 4),
+        Text(
+          _videoSound
+              ? 'Sesli: video sesli başlar (kullanıcı ses düğmesiyle kapatabilir).'
+              : _videoTapSound
+              ? 'Dokununca sesli: sessiz başlar; videoya ilk dokunuşta ses açılır, sonraki dokunuşta bağlantı açılır.'
+              : 'Sessiz: sessiz başlar; kullanıcı köşedeki ses düğmesiyle açar (önerilen).',
+          style: TextStyle(color: muted, fontSize: 12),
+        ),
+      ],
+    );
+  }
+
   Future<void> _devicePreview() async {
     final ad = _build();
     if (ad == null) return;
     await Navigator.of(context).push(MaterialPageRoute(builder: (_) => AdDevicePreviewScreen(ad: ad)));
   }
 
-  static const maxSlides = 10;
+  static const maxSlides = 20;
 
   void _setType(AdType t) => setState(() {
     if (t == AdType.slider && _type != AdType.slider) {
       _seconds = 3;
-      if (_slides.isEmpty && _media != null && _type == AdType.image) _slides = [_media!];
+      if (_slides.isEmpty && _media != null && _type == AdType.image) {
+        _slides = [_media!];
+        _slideLinks = [''];
+      }
     } else if (t != AdType.slider && _type == AdType.slider) {
       _seconds = 8;
     }
@@ -1204,6 +1438,14 @@ class _AdEditScreenState extends State<AdEditScreen> {
     final l = [..._slides];
     l.insert(to, l.removeAt(from));
     _slides = l;
+    final b = [..._slideLinks];
+    b.insert(to, b.removeAt(from));
+    _slideLinks = b;
+  });
+
+  void _removeSlide(int i) => setState(() {
+    _slides = [..._slides]..removeAt(i);
+    _slideLinks = [..._slideLinks]..removeAt(i);
   });
 
   /// Slider'a birden çok görsel ekler.
@@ -1229,7 +1471,12 @@ class _AdEditScreenState extends State<AdEditScreen> {
           continue;
         }
         final path = await AdAdmin.instance.importBytes(bytes, f.name, '${_id}_s');
-        if (mounted) setState(() => _slides = [..._slides, path]);
+        if (mounted) {
+          setState(() {
+            _slides = [..._slides, path];
+            _slideLinks = [..._slideLinks, ''];
+          });
+        }
         if (_name.text.trim().isEmpty) {
           _name.text = f.name.contains('.') ? f.name.substring(0, f.name.lastIndexOf('.')) : f.name;
         }
@@ -1289,6 +1536,34 @@ class _AdEditScreenState extends State<AdEditScreen> {
             ? 'En az 2 görsel ekleyin (en çok $maxSlides). Görseller seçtiğiniz sırayla, $_seconds saniyede bir değişir.'
             : '${_slides.length} görsel · $_seconds saniyede bir değişir',
         style: TextStyle(color: muted, fontSize: 12),
+      ),
+      const SizedBox(height: 10),
+      // Görsel (slayt) sayısı: + yeni görsel seçtirir, − sondakini bağlantısıyla birlikte çıkarır.
+      Row(
+        children: [
+          const Expanded(
+            child: Text('Görsel sayısı', style: TextStyle(fontWeight: FontWeight.w700)),
+          ),
+          IconButton.outlined(
+            tooltip: 'Son görseli çıkar',
+            onPressed: _loading || _slides.isEmpty ? null : () => _removeSlide(_slides.length - 1),
+            icon: const Icon(Icons.remove_rounded),
+          ),
+          SizedBox(
+            width: 64,
+            child: Text(
+              '${_slides.length}',
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800),
+            ),
+          ),
+          IconButton.filled(
+            tooltip: 'Görsel ekle',
+            style: IconButton.styleFrom(backgroundColor: NColors.nightEmerald, foregroundColor: Colors.white),
+            onPressed: _loading || _slides.length >= maxSlides ? null : _addSlides,
+            icon: const Icon(Icons.add_rounded),
+          ),
+        ],
       ),
       const SizedBox(height: 10),
       LayoutBuilder(
@@ -1364,7 +1639,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
                               tool(
                                 Icons.delete_outline_rounded,
                                 'Bu görseli çıkar',
-                                () => setState(() => _slides = [..._slides]..removeAt(i)),
+                                () => _removeSlide(i),
                                 bg: NColors.coral,
                               ),
                               Opacity(
@@ -1376,6 +1651,31 @@ class _AdEditScreenState extends State<AdEditScreen> {
                             ],
                           ),
                         ),
+                        Padding(
+                          padding: const EdgeInsets.fromLTRB(6, 0, 6, 6),
+                          child: TextFormField(
+                            key: ValueKey(('baglanti', i, src)),
+                            initialValue: _slideLinks[i],
+                            keyboardType: TextInputType.url,
+                            style: const TextStyle(fontSize: 12.5),
+                            onChanged: (v) => setState(() {
+                              _slideLinks = [..._slideLinks]..[i] = v.trim();
+                            }),
+                            decoration: InputDecoration(
+                              isDense: true,
+                              border: const OutlineInputBorder(),
+                              prefixIcon: Icon(
+                                Icons.link_rounded,
+                                size: 18,
+                                color: _slideLinks[i].isEmpty ? muted : NColors.emerald,
+                              ),
+                              prefixIconConstraints: const BoxConstraints(minWidth: 30, minHeight: 30),
+                              hintText: 'Satış sayfası adresi',
+                              hintStyle: TextStyle(fontSize: 12, color: muted),
+                              contentPadding: const EdgeInsets.symmetric(horizontal: 6, vertical: 9),
+                            ),
+                          ),
+                        ),
                       ],
                     ),
                   ),
@@ -1383,7 +1683,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
               if (_slides.length < maxSlides)
                 SizedBox(
                   width: w,
-                  height: h.clamp(40.0, 200.0) + 44,
+                  height: h.clamp(40.0, 200.0) + 96,
                   child: InkWell(
                     borderRadius: BorderRadius.circular(12),
                     onTap: _loading ? null : _addSlides,
@@ -1415,7 +1715,8 @@ class _AdEditScreenState extends State<AdEditScreen> {
       if (_slides.isNotEmpty) ...[
         const SizedBox(height: 6),
         Text(
-          'Sırayı oklarla değiştirin; çöp kutusu görseli slider\'dan çıkarır.',
+          'Sırayı oklarla değiştirin; çöp kutusu görseli slider\'dan çıkarır. Her görselin altına, dokununca açılacak '
+          'satış sayfasının adresini yazın; boş bıraktığınız görselde aşağıdaki ana bağlantı açılır.',
           style: TextStyle(color: muted, fontSize: 12),
         ),
       ],
@@ -1509,7 +1810,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
           final picked = await FilePicker.pickFiles(
             dialogTitle: 'Reklam videosu seçin',
             type: FileType.custom,
-            allowedExtensions: ['mp4', 'mov', 'm4v'],
+            allowedExtensions: ['mp4', 'mov', 'm4v', 'webm'],
           );
           files = [for (final f in picked) (name: f.name, bytes: f.readAsBytes)];
         }
@@ -1598,6 +1899,13 @@ class _AdEditScreenState extends State<AdEditScreen> {
       toast(context, 'Bağlantı http:// ya da https:// ile başlamalı.');
       return null;
     }
+    final slideLinks = [for (final l in _slideLinks) l.trim()];
+    for (final (i, l) in slideLinks.indexed) {
+      if (_type == AdType.slider && l.isNotEmpty && !l.startsWith('http')) {
+        toast(context, '${i + 1}. görselin bağlantısı http:// ya da https:// ile başlamalı.');
+        return null;
+      }
+    }
     if (_start != null && _end != null && _end!.isBefore(_start!)) {
       toast(context, 'Bitiş tarihi başlangıçtan önce olamaz.');
       return null;
@@ -1627,6 +1935,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
       end: _end,
       seconds: _seconds,
       slides: type == AdType.slider ? _slides : const [],
+      slideLinks: type == AdType.slider && slideLinks.any((l) => l.isNotEmpty) ? slideLinks : const [],
       style: _style,
       cta: cta,
       code: _code.text.trim().toUpperCase(),
@@ -1645,6 +1954,12 @@ class _AdEditScreenState extends State<AdEditScreen> {
           if (_weekdays.contains(d)) d,
       ],
       draft: _draft,
+      videoFit: _videoFit,
+      videoFocus: _videoFocus,
+      videoBg: _videoBg,
+      videoSound: _videoSound,
+      videoTapSound: _videoTapSound,
+      videoLoop: _videoLoop,
     );
   }
 
@@ -1705,6 +2020,22 @@ class _AdEditScreenState extends State<AdEditScreen> {
                               child: Text('Henüz dosya seçilmedi', style: TextStyle(color: muted)),
                             ),
                           )
+                        : preview.type == AdType.video && preview.isLocal && File(preview.media).existsSync()
+                        ? AdView(
+                            key: ValueKey(
+                              'video/${preview.media}/${_videoFit.key}/${_videoFocus.key}/$_videoBg/$_videoSound/$_videoTapSound/$_videoLoop/${_format.name}',
+                            ),
+                            ad: preview.copyWith(
+                              videoFit: _videoFit,
+                              videoFocus: _videoFocus,
+                              videoBg: _videoBg,
+                              videoSound: _videoSound,
+                              videoTapSound: _videoTapSound,
+                              videoLoop: _videoLoop,
+                            ),
+                            files: [File(preview.media)],
+                            banner: _format == AdFormat.banner,
+                          )
                         : AdThumb(ad: preview),
                   ),
                 ),
@@ -1716,8 +2047,9 @@ class _AdEditScreenState extends State<AdEditScreen> {
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  'Görsel en çok 5 MB (JPG/PNG), video en çok 40 MB (MP4, kısa ve sessiz izlenebilir olmalı; '
-                  'ses kullanıcı açarsa çalar).',
+                  'Görsel en çok 5 MB (JPG/PNG/WEBP), video en çok 40 MB. Video biçimi: MP4 (H.264) her cihazda oynar; '
+                  'MOV ve M4V de olur. WEBM iPhone ve Mac\'te oynamaz. Önerilen boyut: kart 1280×720, '
+                  'şerit 1200×240; dikey ve kare videolar için yerleşimi aşağıdan seçin.',
                   style: TextStyle(color: muted, fontSize: 12),
                 ),
                 const SizedBox(height: 10),
@@ -1729,6 +2061,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
                     border: OutlineInputBorder(),
                   ),
                 ),
+                if (_type == AdType.video) ...[const SizedBox(height: 14), _videoOptions(muted)],
                 if (_type == AdType.image) ...[
                   const SizedBox(height: 12),
                   _extraImage(dark: true, muted: muted),

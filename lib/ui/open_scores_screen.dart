@@ -8,6 +8,8 @@ import 'theme.dart';
 import 'service_cards.dart' show AutoGrid, LayoutToggle, wideLayout;
 import 'widgets.dart';
 import '../l10n/l10n.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Klasik (açık uçlu) soru puanlarının girişi. Her değişiklik anında kaydedilir.
 class OpenScoresScreen extends StatefulWidget {
@@ -95,6 +97,7 @@ class _OpenScoresScreenState extends State<OpenScoresScreen> {
     final done = entries.where((e) => !Scorer.score(exam, _sheets[e.$1]!).openMissing).length;
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.openScores),
       appBar: AppBar(
         title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(tr('Klasik puan girişi')),

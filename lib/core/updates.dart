@@ -50,6 +50,15 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.6', [
+        ReleaseItem(tr('Tüm sınıfları tek seferde okutun; karışık formlar kendiliğinden doğru sınıfa yerleşir.')),
+        ReleaseItem(tr('Bilgisayarda "Telefondan al": telefonla okutun, sonuçlar bilgisayara gelsin.')),
+        ReleaseItem(tr('Öğrenci belgelerini toplu çıktı alın: tek PDF ya da ZIP.')),
+        ReleaseItem(tr('Sonuçlarım karekodu ve telefonsuz sonuç dağıtımı: Sonuç köşesi, tahta listesi, kapalı fiş.')),
+        ReleaseItem(tr('Çok dersli denemeler: birden çok ders tek PDF\'te, daha hızlı okuma, ders başına zorluk.')),
+        ReleaseItem(tr('Veliye gönder: WhatsApp, e-posta, SMS ya da Telegram seçimi; müzikte çalma listeleri.')),
+        ReleaseItem(tr('Küçük düzeltmeler ve hız iyileştirmeleri.')),
+      ]),
       ReleaseNote('1.0.5', [
         ReleaseItem(tr('Yeni ferah tasarım: telefonda ve bilgisayarda iç sayfalar kart görünümünde.')),
         ReleaseItem(tr('Kütüphanede klasörler, belge türüne göre bölümler ve birden çok PDF ekleme.')),

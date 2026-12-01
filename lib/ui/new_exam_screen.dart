@@ -10,6 +10,8 @@ import 'key_import_ui.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Hızlı sınav oluşturma: soru sayısı, şık sayısı, kitapçıklar, her
 /// kitapçığın cevap anahtarı (tuş takımı, klavye, belge ya da görselden)
@@ -296,7 +298,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
     final letterMax = letter(_choices - 1);
     return Scaffold(
       appBar: AppBar(title: Text(tr('Yeni sınav'))),
-      bottomNavigationBar: SafeArea(
+      bottomNavigationBar: AdBottomBar(page: AdPage.newExam, child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 12),
           child: Center(
@@ -310,7 +312,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
             ),
           ),
         ),
-      ),
+      )),
       body: Watermark(child: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 720),

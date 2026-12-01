@@ -5,6 +5,8 @@ import '../core/fonts.dart';
 import '../l10n/l10n.dart';
 import 'font_settings.dart' show fontGroups, fontMatches, prepareFont;
 import 'theme.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Yazı tipi kütüphanesi: uygulamayla gelen yazı tipleri ve Google Fonts'taki
 /// 1.700'ü aşkın açık lisanslı yazı tipi. Arama, grup ve dil süzgeci vardır;
@@ -98,6 +100,7 @@ class _FontLibraryScreenState extends State<FontLibraryScreen> {
           ),
         );
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.fonts),
       appBar: AppBar(
         title: Text(tr('Yazı tipi kütüphanesi')),
         bottom: PreferredSize(

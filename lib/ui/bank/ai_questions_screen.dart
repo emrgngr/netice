@@ -16,6 +16,8 @@ import 'bank_widgets.dart';
 import 'booklet_wizard_screen.dart';
 import 'note_screens.dart';
 import 'question_editor_screen.dart';
+import '../ad_slot.dart';
+import '../../core/ads.dart';
 
 /// Bir notu seçtirip soru üretme ekranını açar.
 Future<void> pickNoteForAi(BuildContext context) async {
@@ -288,7 +290,7 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
       },
       child: Scaffold(
         appBar: AppBar(title: Text(tr('Nottan soru üret'))),
-        bottomNavigationBar: selected == 0 && added.isEmpty
+        bottomNavigationBar: AdBottomBar(page: AdPage.aiQuestions, child: selected == 0 && added.isEmpty
             ? null
             : SafeArea(
                 child: Padding(
@@ -318,7 +320,7 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
                           label: Text(tr('{0} soruyla kitapçık ve cevap anahtarı oluştur', [added.length])),
                         ),
                 ),
-              ),
+              )),
         body: Center(
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 820),

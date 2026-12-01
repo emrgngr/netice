@@ -97,6 +97,29 @@ void main() {
       }
     }
 
+    // Video görünüm seçenekleri.
+    for (final (size, label) in [(const Size(390, 2000), 'telefon'), (const Size(1280, 1500), 'bilgisayar')]) {
+      await _shot(
+        tester,
+        _themed(
+          store,
+          AdEditScreen(
+            ad: const Ad(
+              id: 'vid',
+              name: 'Deneme video',
+              type: AdType.video,
+              media: 'https://x/v.mp4',
+              videoFit: VideoFit.color,
+            ),
+          ),
+        ),
+        size,
+        'video_secenekleri_$label',
+      );
+      expect(find.text('Videonun alana yerleşimi'), findsOneWidget);
+      expect(find.text('Zemin rengi'), findsOneWidget);
+    }
+
     // Çıkarma ve sıralama.
     tester.view.physicalSize = const Size(390, 1400) * 2;
     await tester.pumpWidget(_themed(store, AdEditScreen(ad: ad([src[0], src[1], src[2]]))));
@@ -106,7 +129,14 @@ void main() {
     await tester.pump();
     expect(find.text('2 görsel · 3 saniyede bir değişir'), findsOneWidget);
     List<String> order() => [
-      for (final e in find.byWidgetPredicate((w) => w.key is ValueKey<(String, int, String)>).evaluate())
+      for (final e
+          in find
+              .byWidgetPredicate(
+                (w) =>
+                    w.key is ValueKey<(String, int, String)> &&
+                    (w.key! as ValueKey<(String, int, String)>).value.$1 == 'slayt',
+              )
+              .evaluate())
         (e.widget.key! as ValueKey<(String, int, String)>).value.$3,
     ];
     expect(order(), [src[0], src[2]]);
@@ -122,6 +152,53 @@ void main() {
     await tester.tap(find.text('Kaydet'));
     await tester.pump();
     expect(find.text('Slider için en az 2 görsel ekleyin.'), findsOneWidget);
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 5));
+
+    // Her görsele ayrı satış sayfası bağlantısı: sırayla birlikte taşınır ve kaydedilir.
+    Ad? saved;
+    await tester.pumpWidget(
+      _themed(
+        store,
+        Builder(
+          builder: (context) => Scaffold(
+            body: Center(
+              child: FilledButton(
+                onPressed: () async =>
+                    saved = await Navigator.of(context)
+                        .push<Ad>(MaterialPageRoute(builder: (_) => AdEditScreen(ad: ad([src[0], src[1], src[2]])))),
+                child: const Text('aç'),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.tap(find.text('aç'));
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
+    final fields = find.widgetWithText(TextFormField, 'Satış sayfası adresi');
+    expect(fields, findsNWidgets(3));
+    await tester.enterText(fields.at(0), 'https://a.com/urun');
+    await tester.enterText(fields.at(2), 'https://c.com/urun');
+    await tester.pump();
+    // 3. görseli öne al: bağlantısı da onunla gider.
+    await tester.tap(find.byTooltip('Öne al').at(2));
+    await tester.pump();
+    await tester.tap(find.text('Kaydet').first);
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
+    expect(saved, isNotNull);
+    expect(saved!.slides, [src[0], src[2], src[1]]);
+    expect(saved!.slideLinks, ['https://a.com/urun', 'https://c.com/urun', '']);
+    // Yanlış adres kaydedilmez.
+    await tester.tap(find.text('aç'));
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
+    await tester.enterText(find.widgetWithText(TextFormField, 'Satış sayfası adresi').at(1), 'a.com');
+    await tester.tap(find.text('Kaydet').first);
+    await tester.pump();
+    expect(find.text('2. görselin bağlantısı http:// ya da https:// ile başlamalı.'), findsOneWidget);
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 5));
     tester.view.resetPhysicalSize();

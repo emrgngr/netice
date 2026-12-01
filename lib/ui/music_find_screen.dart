@@ -9,6 +9,8 @@ import 'music_screen.dart' show MusicScreen, addTrackToPlaylistDialog, musicErro
 import 'service_cards.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Konunun kullanıcıya görünen adı.
 String musicTopicName(String key) => switch (key) {
@@ -128,6 +130,7 @@ class _MusicFindScreenState extends State<MusicFindScreen> {
         final green = NColors.buttonBg(dark);
         final results = _results;
         return Scaffold(
+          bottomNavigationBar: const AdBannerBar(AdPage.musicFind),
           appBar: AppBar(title: Text(tr('Telifsiz müzik bul'))),
           body: Watermark(
             child: ListView(
