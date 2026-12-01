@@ -7,7 +7,8 @@ import 'form_layout.dart';
 /// Şerit 44 küçük kareden oluşur (dolu = 1):
 ///   0       başlangıç (her zaman 1)
 ///   1..16   sınav kodu (16 bit)
-///   17..36  öğrenci numarası (20 bit; tamamı 1 = boş form)
+///   17..36  öğrenci numarası (20 bit; tamamı 1 = boş form). 1.048.575'ten
+///           büyük numaralar (ör. 23330001) [keyOf] ile kısaltılır.
 ///   37      kitapçığın en düşük biti (A, C, E, G = 0; B, D, F, H = 1)
 ///   38..42  sağlama (5 bit)
 ///   43      bitiş (her zaman 1)
@@ -35,6 +36,18 @@ class FormCode {
   /// Kare [i]'nin merkezi (mm).
   static Pt cell(int i) => Pt(15, 27 + i * 5.5);
 
+  /// Öğrenci numarasının şeride sığan karşılığı. Küçük numaralar aynen
+  /// kalır; 20 bite sığmayan uzun numaralar (okul numarası 23330001 gibi)
+  /// kalanıyla yazılır, okurken sınıf listesindeki numarayla [matches]
+  /// karşılaştırılır.
+  static int? keyOf(String number) {
+    final n = int.tryParse(number.replaceAll(RegExp(r'\D'), ''));
+    return n == null || n < 0 ? null : n % _noStudent;
+  }
+
+  /// Şeritten okunan [code] numarası listedeki [number] numarasına ait mi?
+  static bool matches(String number, int code) => keyOf(number) == code;
+
   /// Sınav kimliğinden 16 bitlik kısa kod (FNV-1a).
   static int examCodeOf(String examId) {
     var h = 0x811c9dc5;
@@ -57,7 +70,7 @@ class FormCode {
 
   List<bool> encode() {
     final n = studentNumber;
-    final sn = n == null || n < 0 || n >= _noStudent ? _noStudent : n;
+    final sn = n == null || n < 0 ? _noStudent : n % _noStudent;
     final b = List<bool>.filled(cells, false);
     b[0] = true;
     final k = booklet.clamp(0, 7);
