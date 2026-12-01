@@ -11,6 +11,8 @@ import 'pro_screen.dart';
 import 'service_cards.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Kurum ve eğitici bilgileri. Okul, üniversite, polis ve askerî eğitim
 /// kurumları ile kurslar için; tüm PDF rapor ve listelerde resmi yazı başlığı
@@ -216,6 +218,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
       decoration: _hUnder ? TextDecoration.underline : null,
     );
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.school),
       appBar: AppBar(title: Text(tr('Kurum bilgileri')), actions: [
         Padding(
           padding: const EdgeInsets.only(right: 8),

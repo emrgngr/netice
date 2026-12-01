@@ -9,6 +9,8 @@ import '../theme.dart';
 import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'image_tools.dart';
+import '../ad_slot.dart';
+import '../../core/ads.dart';
 
 class PassageEditorScreen extends StatefulWidget {
   final BankPassage? passage;
@@ -76,6 +78,7 @@ class _PassageEditorScreenState extends State<PassageEditorScreen> {
     final muted = t.colorScheme.onSurfaceVariant;
     final linked = widget.passage == null ? const <BankQuestion>[] : bank.questionsOfPassage(_p.id);
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.passage),
       appBar: AppBar(
         title: Text(widget.passage == null ? tr('Yeni okuma parçası') : tr('Okuma parçası')),
         actions: [

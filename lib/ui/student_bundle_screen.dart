@@ -33,6 +33,8 @@ import 'select_delete.dart' show SelectCheck;
 import 'service_cards.dart' show ServiceGrid;
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Okutulan kâğıdın fotoğrafına sonuçları çizip JPEG olarak verir
 /// (toplu çıktıdaki "İşaretli kâğıt" sayfası için). Görüntü yoksa null.
@@ -571,7 +573,7 @@ class _StudentBundleScreenState extends State<StudentBundleScreen> {
 
     return Scaffold(
       appBar: AppBar(title: Text(tr('Toplu belge çıktısı'))),
-      bottomNavigationBar: bar,
+      bottomNavigationBar: AdBottomBar(page: AdPage.bundle, child: bar),
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 1100),

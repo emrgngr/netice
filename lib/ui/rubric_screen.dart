@@ -4,6 +4,8 @@ import '../core/models.dart';
 import '../l10n/l10n.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 String _num(double v) => v == v.roundToDouble() ? v.toInt().toString() : v.toStringAsFixed(2).replaceAll('.', L10n.decimal);
 
@@ -87,6 +89,7 @@ class _RubricEditorState extends State<RubricEditor> {
     final t = Theme.of(context);
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.rubric),
       appBar: AppBar(
         title: Text(tr('Ölçütler · {0}', [widget.title])),
         actions: [

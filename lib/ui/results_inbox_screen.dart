@@ -9,6 +9,8 @@ import '../core/results_inbox.dart';
 import '../core/results_link.dart';
 import '../l10n/l10n.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Öğrenci ya da veli için "Sonuçlarım": eğitmenin verdiği karekodlu
 /// kartlardaki sonuçlar. Karekod okutulur ya da bağlantı yapıştırılır,
@@ -233,6 +235,7 @@ class _ResultsInboxScreenState extends State<ResultsInboxScreen> {
     final items = _items;
     final now = DateTime.now();
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.inbox),
       appBar: AppBar(title: Text(tr('Sonuçlarım'))),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: _addMenu,

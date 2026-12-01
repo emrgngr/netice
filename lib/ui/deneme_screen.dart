@@ -14,6 +14,8 @@ import 'sections_screen.dart';
 import 'student_detail_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 String _f(double v) => v.toStringAsFixed(2).replaceAll(RegExp(r'\.?0+$'), '').replaceAll('.', L10n.decimal);
 
@@ -79,6 +81,7 @@ class DenemeScreen extends StatelessWidget {
         );
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.deneme),
       appBar: AppBar(
         title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(tr('Ders ders sonuçlar')),

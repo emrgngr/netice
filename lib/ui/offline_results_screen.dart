@@ -19,6 +19,8 @@ import 'report_preview_screen.dart';
 import 'results_inbox_screen.dart' show ResultView, resultNumber;
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Akıllı telefon kullanılmayan kurumlar için sonuç dağıtımı: kişisel sonuç
 /// kodları, kapalı sonuç fişi, adsız kodlu ilan listesi, kurum bilgisayarında
@@ -201,6 +203,7 @@ class _OfflineResultsScreenState extends State<OfflineResultsScreen> {
         );
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.offline),
       appBar: AppBar(title: Text(tr('Telefonsuz sonuç dağıtımı'))),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 12, 16, 32), children: [
         Card(

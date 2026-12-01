@@ -11,6 +11,8 @@ import '../service_cards.dart' show ActionTiles, TileAction;
 import '../theme.dart';
 import '../widgets.dart';
 import 'bank_widgets.dart';
+import '../ad_slot.dart';
+import '../../core/ads.dart';
 
 /// Hazır kazanım listeleri: resmi müfredatın kazanımlarını bir kez içe
 /// aktarın; soru ve sınav etiketlerinde öneri olarak çıksın.
@@ -152,6 +154,7 @@ class _OutcomeListsScreenState extends State<OutcomeListsScreen> with Selectable
         bar: SelectionBar<String>(
             sel: sel, all: order, label: (n) => tr('{0} liste seçildi', [n]), onDelete: () => _delete(sel.picked), margin: EdgeInsets.zero),
         child: Scaffold(
+        bottomNavigationBar: const AdBannerBar(AdPage.outcomes),
         appBar: AppBar(title: Text(tr('Kazanım listeleri'))),
         body: SafeArea(
           child: Center(

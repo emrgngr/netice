@@ -154,7 +154,9 @@ class _AdSlotState extends State<AdSlot> {
 
   @override
   Widget build(BuildContext context) {
-    final store = StoreScope.of(context);
+    // Uygulama verisi olmayan yerde (ör. tek başına açılan önizleme) reklam yok.
+    final store = context.dependOnInheritedWidgetOfExactType<StoreScope>()?.notifier;
+    if (store == null) return const SizedBox.shrink();
     final hl = _ads.isHighlighted(widget.page, widget.format);
     if (!hl && (store.adFree || _ads.isDismissed(widget.page, widget.format))) return const SizedBox.shrink();
     final list = _eligible(store);
@@ -1050,6 +1052,28 @@ class AdBannerBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) =>
       SafeArea(top: false, child: AdSlot.banner(page, padding: const EdgeInsets.fromLTRB(12, 6, 12, 8)));
+}
+
+/// Kendi alt düğme çubuğu olan sayfalarda şerit reklam: çubuğun hemen üstünde.
+/// [child] boşsa [AdBannerBar] gibi davranır.
+class AdBottomBar extends StatelessWidget {
+  final AdPage page;
+  final Widget? child;
+  const AdBottomBar({super.key, required this.page, this.child});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = child;
+    if (c == null) return AdBannerBar(page);
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        AdSlot.banner(page, padding: const EdgeInsets.fromLTRB(12, 6, 12, 2)),
+        c,
+      ],
+    );
+  }
 }
 
 /// Birden çok görseli [seconds] saniyede bir, seçilen geçişle değiştiren slider.

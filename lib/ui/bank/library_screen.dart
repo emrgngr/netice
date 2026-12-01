@@ -19,6 +19,8 @@ import 'import_screens.dart';
 import 'logos_tab.dart';
 import 'note_screens.dart';
 import 'question_editor_screen.dart';
+import '../ad_slot.dart';
+import '../../core/ads.dart';
 
 /// Kütüphane: soru bankası, konu özetleri / hap bilgiler, kitapçıklar ve analiz.
 class LibraryScreen extends StatefulWidget {
@@ -146,6 +148,7 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
     return ListenableBuilder(
       listenable: bank,
       builder: (context, _) => Scaffold(
+        bottomNavigationBar: widget.embedded ? null : const AdBannerBar(AdPage.library),
         backgroundColor: widget.embedded ? Colors.transparent : null,
         appBar: AppBar(
           automaticallyImplyLeading: !widget.embedded,

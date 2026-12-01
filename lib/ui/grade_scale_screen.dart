@@ -7,6 +7,8 @@ import '../l10n/l10n.dart';
 import '../main.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Not sistemi: hazır bir ülke sistemi seçilir ya da düzeyler ve yüzde
 /// sınırları elle yazılır. Raporlar, karneler ve düzey dağılımı bunu kullanır.
@@ -119,7 +121,7 @@ class _GradeScaleScreenState extends State<GradeScaleScreen> {
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
     return Scaffold(
       appBar: AppBar(title: Text(tr('Not sistemi'))),
-      bottomNavigationBar: SafeArea(
+      bottomNavigationBar: AdBottomBar(page: AdPage.gradeScale, child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
           child: FilledButton.icon(
@@ -129,7 +131,7 @@ class _GradeScaleScreenState extends State<GradeScaleScreen> {
             label: Text(tr('Kaydet')),
           ),
         ),
-      ),
+      )),
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 720),

@@ -11,6 +11,8 @@ import '../core/pro.dart';
 import 'pro_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 class SectionsScreen extends StatefulWidget {
   final String examId;
@@ -163,12 +165,12 @@ class _SectionsScreenState extends State<SectionsScreen> {
         if (_exam.sections.isNotEmpty)
           TextButton(onPressed: _clear, child: Text(tr('Kaldır'))),
       ]),
-      bottomNavigationBar: SafeArea(
+      bottomNavigationBar: AdBottomBar(page: AdPage.sections, child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 12),
           child: FilledButton(onPressed: _save, child: Text(tr('Kaydet ve yeniden hesapla'))),
         ),
-      ),
+      )),
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 760),

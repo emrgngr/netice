@@ -8,6 +8,8 @@ import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'image_tools.dart';
 import 'passage_screen.dart';
+import '../ad_slot.dart';
+import '../../core/ads.dart';
 
 /// Soru ekleme / düzenleme.
 class QuestionEditorScreen extends StatefulWidget {
@@ -427,6 +429,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
         }
       },
       child: Scaffold(
+        bottomNavigationBar: const AdBannerBar(AdPage.questionEdit),
         appBar: AppBar(
           title: Text(_isNew ? tr('Yeni soru') : tr('Soruyu düzenle')),
           actions: [

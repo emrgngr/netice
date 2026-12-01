@@ -10,6 +10,8 @@ import 'section_icons.dart';
 import 'service_cards.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Hata kodunun kullanıcıya görünen açıklaması.
 String musicErrorText(String code) => switch (code) {
@@ -207,6 +209,7 @@ class _MusicScreenState extends State<MusicScreen> {
               for (final track in list) _TrackCard(track: track, inList: view),
             ]);
         return Scaffold(
+          bottomNavigationBar: const AdBannerBar(AdPage.music),
           appBar: AppBar(
             title: Text(tr('Müzik')),
             actions: [
