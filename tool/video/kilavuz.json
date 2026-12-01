@@ -28,14 +28,22 @@
    "09_analiz",
    "k_sinav_menu",
    "k_veli",
-   "k_sonuclarim",
-   "k_telefonsuz_sonuc",
    "k_toplu_belge",
    "10_ogrenci",
    "k_donem",
    "k_sinif_analiz",
    "k_genel_istatistik",
    "k_not_sistemi"
+  ],
+  "results": [
+   "k_sonuclarim",
+   "k_sonuc_liste",
+   "k_sonuc_ac",
+   "k_telefonsuz_sonuc",
+   "k_sonuc_kosesi",
+   "k_sonuc_kosesi_ac",
+   "k_akilli_tahta",
+   "k_tahta_sinif"
   ],
   "library": [
    "12_kutuphane",

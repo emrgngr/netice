@@ -8,7 +8,8 @@
   "data": "Ayarlar və məlumatlarınız",
   "library": "Sual bankı və kitabça",
   "pro": "Netice Pro",
-  "fix": "Silmə və düzəliş"
+  "fix": "Silmə və düzəliş",
+  "results": "Nəticələrim"
  },
  "k_sinav_ayar": "İmtahan ayarlarında tam balı, keçid balını və səhvlərin düzü aparmasını təyin edin. Variant növlərini və yazılı sualları da buradan əlavə edin.",
  "k_sablon": "Nəşriyyatın və ya başqa şirkətin vərəqindən istifadə edirsinizsə, Ayarlardakı Digər vərəqlər bölməsində bir dəfə şablon yaradın.",
@@ -49,5 +50,11 @@
  "k_rozet": "Netice-nin hazırladığı hesabatların, karnelərin, kitabçaların və optik formaların altında rəsmi mağaza nişanları və yükləmə QR kodu olur. Ayarlar, Sənədlər bölməsində onların harada görünəcəyini, mağazaları, QR kodu və görünüşü seçirsiniz. Pulsuz versiyada nişanlar açıq qalır; Netice Pro ilə onları bağlaya bilərsiniz.",
  "k_telefonsuz": "Hərbi məktəblər, polis akademiyaları və jandarma məktəbləri kimi tələbələrin ağıllı telefondan istifadə etmədiyi qurumlarda Netice-i tamamilə kompüterdə istifadə edirsiniz. Qurum növünü seçin, formaları PDF kimi skan edib oxudun, nəticələri toplu çapla çap edin və təhlili ağıllı lövhədə siniflə birlikdə nəzərdən keçirin. İnternet və hesab lazım deyil.",
  "k_sonuclarim": "Şagirdlərin nəticəni öz telefonunda görməsini istəyirsinizsə, imtahan menyusundan Nəticələrim QR kodunu açın. Nəticənin nə ilə açılacağını seçin: şəxsi şifrə, məktəb nömrəsi və ya valideyn telefonunun son dörd rəqəmi. Müddəti və görünəcək məlumatları təyin edib kartları çap edin. Şagird QR kodu oxutduqda nəticə neticeoptik.com/sonuc səhifəsində və ya Netice tətbiqində açılır. Nəticə heç bir serverə göndərilmir.",
- "k_telefonsuz_sonuc": "Şagirdlərin telefon istifadə etmədiyi qurumlarda imtahan menyusundan Telefonsuz nəticə paylanmasını açın. Hər şagirdə bu imtahan üçün nəticə kodu verilir. Kod kartlarını və ya bağlı nəticə vərəqlərini çap edib paylayın, ya da adsız kodlu siyahını lövhəyə vurun. Nəticə guşəsində və ya ağıllı lövhədə şagird kodunu yazır və yalnız öz nəticəsini görür."
+ "k_telefonsuz_sonuc": "Şagirdlərin telefon istifadə etmədiyi qurumlarda imtahan menyusundan Telefonsuz nəticə paylanmasını açın. Hər şagirdə bu imtahan üçün nəticə kodu verilir. Kod kartlarını və ya bağlı nəticə vərəqlərini çap edib paylayın, ya da adsız kodlu siyahını lövhəyə vurun. Nəticə guşəsində və ya ağıllı lövhədə şagird kodunu yazır və yalnız öz nəticəsini görür.",
+ "k_sonuc_liste": "Şagird və ya valideyn kartdakı QR kodu telefon kamerası ilə oxudur. Netice yüklüdürsə, Profildəki Nəticələrim bölməsində Nəticə əlavə et düyməsinə toxunur, QR kodu oxudur və açarını yazır. Nəticə yalnız həmin cihazda saxlanılır; valideyn bir neçə uşağının nəticələrini burada birlikdə görə bilər.",
+ "k_sonuc_ac": "Açılan səhifədə bal, səviyyə, düzgün, səhv və boş cavabların sayı, net, sinifdəki yer və sinif ortalaması görünür. Aşağıda mövzu-mövzu və sual-sual nəticələr var. Netice yüklü deyilsə, eyni səhifə neticeoptik.com/sonuc ünvanında açılır.",
+ "k_sonuc_kosesi": "Telefon istifadə olunmayan qurumlarda qurumun kompüterini Nəticə guşəsi kimi açın. Ekran tam ekran olur, şagird kartındakı səkkiz simvollu nəticə kodunu ekrandakı düymələrlə yazır.",
+ "k_sonuc_kosesi_ac": "Kod düzgündürsə, yalnız həmin şagirdin nəticəsi görünür. Vaxt bitəndə ekran özü bağlanır və növbəti şagird üçün hazır olur. Çox səhv cəhddən sonra ekran qısa müddət gözlədir.",
+ "k_akilli_tahta": "Ağıllı lövhədə şagirdlər növbə ilə gəlir. Kod gizli yazılır, nəticə bulanıq görünür; şagird sahəni basılı saxladıqca oxunur. Beləliklə yoldaşları nəticəni görə bilmir.",
+ "k_tahta_sinif": "Sinif görünüşündə ad yoxdur. Hər kəs öz nəticəsini kodunun son dörd simvolu ilə tapır. Yanında sual-sual sinif uğuru və bal paylanması siniflə birlikdə nəzərdən keçirilir."
 }

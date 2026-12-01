@@ -8,7 +8,8 @@
   "data": "Impostazioni e dati",
   "library": "Banca domande e fascicoli",
   "pro": "Netice Pro",
-  "fix": "Eliminare e correggere"
+  "fix": "Eliminare e correggere",
+  "results": "I miei risultati"
  },
  "k_sinav_ayar": "Nelle impostazioni della verifica scegli il punteggio massimo, la soglia di sufficienza e se le risposte errate tolgono punti. Qui aggiungi anche i tipi di fascicolo e le domande scritte.",
  "k_sablon": "Se usi il foglio di un editore o di un'altra azienda, crea una volta un modello in Impostazioni, alla voce Altri fogli.",
@@ -49,5 +50,11 @@
  "k_rozet": "In fondo a report, pagelle, fascicoli e moduli ottici creati da Netice ci sono i badge ufficiali degli store e un codice QR per scaricare l'app. In Impostazioni, nella sezione Documenti, scegli dove mostrarli, quali store usare, il codice QR e l'aspetto. Nella versione gratuita i badge restano attivi. Con Netice Pro puoi disattivarli.",
  "k_telefonsuz": "Negli istituti in cui gli studenti non usano lo smartphone, come scuole militari, accademie di polizia e scuole dei carabinieri, usate Netice interamente al computer. Scegliete il tipo di istituto, scansionate i moduli in PDF e leggeteli, stampate i risultati con la stampa cumulativa e analizzateli con la classe sulla lavagna interattiva. Non servono internet né account.",
  "k_sonuclarim": "Se vuoi che gli studenti vedano il risultato sul proprio telefono, apri Codice QR I miei risultati dal menu della prova. Scegli con cosa si apre il risultato: password personale, numero di matricola o le ultime quattro cifre del telefono del genitore. Imposta la durata e cosa mostrare, poi stampa le schede. Quando lo studente inquadra il codice QR, il risultato si apre su neticeoptik.com/sonuc o nell'app Netice. Il risultato non viene inviato a nessun server.",
- "k_telefonsuz_sonuc": "Negli istituti dove gli studenti non usano il telefono, apri Consegna dei risultati senza telefono dal menu della prova. Ogni studente riceve un codice risultato per questa prova. Stampa schede codice o fogli risultato chiusi e consegnali, oppure appendi in bacheca l'elenco per codice senza nomi. Nell'Angolo risultati o sulla lavagna interattiva lo studente digita il suo codice e vede solo il proprio risultato."
+ "k_telefonsuz_sonuc": "Negli istituti dove gli studenti non usano il telefono, apri Consegna dei risultati senza telefono dal menu della prova. Ogni studente riceve un codice risultato per questa prova. Stampa schede codice o fogli risultato chiusi e consegnali, oppure appendi in bacheca l'elenco per codice senza nomi. Nell'Angolo risultati o sulla lavagna interattiva lo studente digita il suo codice e vede solo il proprio risultato.",
+ "k_sonuc_liste": "Lo studente o il genitore inquadra il codice QR della scheda con la fotocamera del telefono. Se ha Netice, tocca Aggiungi risultato in I miei risultati del Profilo, inquadra il codice QR e digita la sua chiave. Il risultato resta solo su quel dispositivo; un genitore può vedere qui insieme i risultati di più figli.",
+ "k_sonuc_ac": "La pagina mostra punteggio, livello, risposte giuste, sbagliate e vuote, netto, posizione in classe e media della classe. Sotto ci sono i risultati per argomento e domanda per domanda. Senza Netice, la stessa pagina si apre su neticeoptik.com/sonuc.",
+ "k_sonuc_kosesi": "Negli istituti dove non si usano telefoni, apri il computer dell'istituto come Angolo risultati. Va a schermo intero e lo studente digita con i tasti sullo schermo il codice risultato di otto caratteri della sua scheda.",
+ "k_sonuc_kosesi_ac": "Se il codice è giusto, compare solo il risultato di quello studente. Allo scadere del tempo lo schermo si chiude da solo ed è pronto per il successivo. Dopo troppi tentativi errati bisogna attendere un momento.",
+ "k_akilli_tahta": "Alla lavagna interattiva gli studenti passano uno alla volta. Il codice si digita nascosto e il risultato appare sfocato; diventa leggibile finché lo studente tiene premuta l'area. Così i compagni non lo vedono.",
+ "k_tahta_sinif": "La vista di classe non mostra nomi. Ognuno trova il proprio risultato con gli ultimi quattro caratteri del suo codice. Accanto, il successo della classe domanda per domanda e la distribuzione dei punteggi si esaminano insieme."
 }

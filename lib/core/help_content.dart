@@ -157,18 +157,6 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Öğrencileri ve sıralamayı (numara, ad, soyad, puan) seçin; belgeler öğrenci öğrenci ya da belge belge dizilebilir.'),
       tr('Hepsini tek PDF olarak yazdırın, kaydedin ya da paylaşın. İsterseniz her öğrenci ayrı PDF olarak tek ZIP dosyasında gelir.'),
     ], tip: tr('"Çift taraflı baskıya hazırla" ile her öğrencinin belgeleri yeni yaprakta başlar; kâğıtlar karışmaz.')),
-    GuideTopic(tr('Sonuçlarım karekodu'), [
-      tr('Sınav ekranındaki menüden Sonuçlarım karekodu\'nu açın. Her öğrenci kendi sonucunu taşıyan şifreli bir karekod alır; sonuç hiçbir sunucuya gönderilmez.'),
-      tr('Öğrencinin sonucu neyle açacağını seçin: kişisel şifre, okul numarası, veli telefonunun ya da kimlik numarasının son 4 hanesi ya da sınıfa ortak şifre.'),
-      tr('Süreyi ve görünecek bilgileri (puan, net, sıra, kazanım…) seçtikten sonra karekod kartlarını önizleyin; sayfada 8 kart, 4 büyük kart ya da her öğrenciye bir sayfa.'),
-      tr('Kartları yazdırın ya da PDF olarak kaydedin. Bağlantı listesi, karekod bağlantılarını Excel dosyası olarak verir.'),
-    ], tip: tr('Öğrenci ya da veli karekodu telefon kamerasıyla okutur; sonuç neticeoptik.com/sonuc sayfasında ya da Netice uygulamasında Profil › Sonuçlarım\'da açılır. Hesap gerekmez.')),
-    GuideTopic(tr('Telefonsuz sonuç dağıtımı'), [
-      tr('Öğrencilerin akıllı telefon kullanmadığı askerî okul, polis ve jandarma okulları için. Sınav menüsünden Telefonsuz sonuç dağıtımı\'nı açın; her öğrenciye bu sınava özel bir sonuç kodu verilir.'),
-      tr('Her öğrencinin adı ve sonuç kodu yazılı kartları basıp kesin, elden dağıtın.'),
-      tr('Adı dışta, sonucu içeride kalan fişi katlayıp kenarlarından yapıştırın.'),
-      tr('Ad yazmayan listeyi panoya asın ya da projeksiyonda gösterin; öğrenci kendini kodunun son 4 karakteriyle bulur.'),
-    ], tip: tr('Sonuç köşesi ve akıllı tahtada öğrenci kodunu yazar, yalnız kendi sonucunu görür; ekran kendiliğinden kapanır. Tam ekrandan çıkmak için eğitmen şifresi koyabilirsiniz. İnternet ve sunucu gerekmez.')),
     GuideTopic(tr('Sınav menüsündeki diğer işler'), [
       tr('Sınav ekranının sağ üstündeki üç nokta menüsünde raporların yanında hazır işler de vardır.'),
       tr('"Classroom / Moodle\'a aktar" notları Google Classroom ya da Moodle\'ın içe aktarabildiği dosyaya kaydeder.'),
@@ -205,6 +193,20 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Genel başarı, katılım, sınıf sıralaması, başarı düzeyleri ve sınav listesi herkese açıktır; Pro ile puan dağılımı, gelişim çizgileri, en başarılı, en çok gelişen ve desteğe ihtiyaç duyan öğrenciler ile kazanım özeti eklenir.'),
       tr('Sağ üstteki PDF düğmesiyle tüm istatistiği rapor olarak alabilirsiniz.'),
     ]),
+  ]),
+  GuideSection(tr('Sonuçlarım'), 'results', [
+    GuideTopic(tr('Sonuçlarım karekodu'), [
+      tr('Sınav ekranındaki menüden Sonuçlarım karekodu\'nu açın. Her öğrenci kendi sonucunu taşıyan şifreli bir karekod alır; sonuç hiçbir sunucuya gönderilmez.'),
+      tr('Öğrencinin sonucu neyle açacağını seçin: kişisel şifre, okul numarası, veli telefonunun ya da kimlik numarasının son 4 hanesi ya da sınıfa ortak şifre.'),
+      tr('Süreyi ve görünecek bilgileri (puan, net, sıra, kazanım…) seçtikten sonra karekod kartlarını önizleyin; sayfada 8 kart, 4 büyük kart ya da her öğrenciye bir sayfa.'),
+      tr('Kartları yazdırın ya da PDF olarak kaydedin. Bağlantı listesi, karekod bağlantılarını Excel dosyası olarak verir.'),
+    ], tip: tr('Öğrenci ya da veli karekodu telefon kamerasıyla okutur; sonuç neticeoptik.com/sonuc sayfasında ya da Netice uygulamasında Profil › Sonuçlarım\'da açılır. Hesap gerekmez.')),
+    GuideTopic(tr('Telefonsuz sonuç dağıtımı'), [
+      tr('Öğrencilerin akıllı telefon kullanmadığı askerî okul, polis ve jandarma okulları için. Sınav menüsünden Telefonsuz sonuç dağıtımı\'nı açın; her öğrenciye bu sınava özel bir sonuç kodu verilir.'),
+      tr('Her öğrencinin adı ve sonuç kodu yazılı kartları basıp kesin, elden dağıtın.'),
+      tr('Adı dışta, sonucu içeride kalan fişi katlayıp kenarlarından yapıştırın.'),
+      tr('Ad yazmayan listeyi panoya asın ya da projeksiyonda gösterin; öğrenci kendini kodunun son 4 karakteriyle bulur.'),
+    ], tip: tr('Sonuç köşesi ve akıllı tahtada öğrenci kodunu yazar, yalnız kendi sonucunu görür; ekran kendiliğinden kapanır. Tam ekrandan çıkmak için eğitmen şifresi koyabilirsiniz. İnternet ve sunucu gerekmez.')),
   ]),
   GuideSection(tr('Soru bankası ve kitapçık'), 'library', [
     GuideTopic(tr('Soru bankasına soru ekleyin'), [

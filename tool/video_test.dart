@@ -36,6 +36,11 @@ import 'package:netice/ui/parent_send_screen.dart';
 import 'package:netice/ui/offline_results_screen.dart';
 import 'package:netice/ui/results_publish_screen.dart';
 import 'package:netice/core/result_codes.dart';
+import 'package:netice/core/report.dart';
+import 'package:netice/core/results_inbox.dart';
+import 'package:netice/core/results_publish.dart';
+import 'package:netice/reports/result_slips_pdf.dart';
+import 'package:netice/ui/results_inbox_screen.dart';
 import 'package:netice/ui/phone_link_screen.dart';
 import 'package:netice/ui/student_bundle_screen.dart';
 import 'package:image/image.dart' as img;
@@ -483,6 +488,85 @@ void main() {
           text(tr('Kapalı sonuç fişi')),
           text(tr('Kodlu ilan listesi')),
         ]);
+    // Öğrencinin gördüğü ekranlar: Sonuçlarım listesi, açılan sonuç, sonuç köşesi, akıllı tahta.
+    {
+      final exam = store.examById('demo_exam')!;
+      final results = store.resultsOf(exam).where((r) => store.studentById[r.sheet.studentId] != null).toList();
+      final report = ExamReport.build(exam, results);
+      ResultsInbox.dirOverride ??= Directory.systemTemp.createTempSync('sonuc_kutu');
+      final codes = (await tester.runAsync(
+          () => ResultCodes.instance.codesFor(exam.id, [for (final r in results) r.sheet.studentId!])))!;
+      final items = [
+        for (final r in results)
+          SlipItem(
+            store.studentById[r.sheet.studentId]!,
+            codes[r.sheet.studentId]!,
+            buildResultPayload(
+                exam: exam,
+                result: r,
+                student: store.studentById[r.sheet.studentId]!,
+                report: report,
+                school: store.reportSchool,
+                options: const ResultShareOptions(rank: true),
+                language: lang),
+          ),
+      ];
+      await tester.runAsync(() async {
+        for (final it in items.take(2)) {
+          await ResultsInbox.instance.add(SavedResult(
+              link: 'https://neticeoptik.com/sonuc#AX${it.code}', secret: '1', data: it.data, added: DateTime.now()));
+        }
+      });
+      await scene('k_sonuc_liste', const ResultsInboxScreen(), () => [find.byType(Card)]);
+      await scene(
+          'k_sonuc_ac',
+          Scaffold(
+              appBar: AppBar(title: Text(tr('Sonuçlarım'))),
+              body: SingleChildScrollView(padding: const EdgeInsets.all(16), child: ResultView(data: items.first.data))),
+          () => []);
+      final kiosk = ResultKioskScreen(
+          title: tr('Sonuç köşesi'), examTitle: '${exam.name} · ${exam.className}', items: items, seconds: 60, board: false, exitPin: '');
+      await scene('k_sonuc_kosesi', kiosk, () => [find.byType(FilledButton)]);
+      await scene('k_sonuc_kosesi_ac', kiosk, () => [], then: () async {
+        for (final ch in items.first.code.split('')) {
+          final b = find.widgetWithText(FilledButton, ch);
+          if (b.evaluate().isEmpty) continue;
+          await tester.tap(b.first, warnIfMissed: false);
+          await tester.pump();
+        }
+      });
+      final board = ResultKioskScreen(
+          title: tr('Akıllı tahta'), examTitle: '${exam.name} · ${exam.className}', items: items, seconds: 15, board: true, exitPin: '');
+      await scene('k_akilli_tahta', board, () => [], then: () async {
+        for (final ch in items[1].code.split('')) {
+          final b = find.widgetWithText(FilledButton, ch);
+          if (b.evaluate().isEmpty) continue;
+          await tester.tap(b.first, warnIfMissed: false);
+          await tester.pump();
+        }
+      });
+      // Sınıf görünümü geniş tahta için tasarlandı: yatay ekran olarak, ortada küçültülmüş gösterilir.
+      await scene(
+          'k_tahta_sinif',
+          ColoredBox(
+            color: const Color(0xFF0B1430),
+            child: Center(
+              child: FittedBox(
+                child: SizedBox(
+                  width: 1366,
+                  height: 768,
+                  child: MediaQuery(
+                    data: const MediaQueryData(size: Size(1366, 768)),
+                    child: ClassBoardScreen(exam: exam, items: items, exitPin: ''),
+                  ),
+                ),
+              ),
+            ),
+          ),
+          () => []);
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 70));
+    }
     await scene('k_toplu_belge', const StudentBundleScreen(examId: 'demo_exam'),
         () => [text(tr('1. Hangi belgeler?')), text(tr('Yazdır'))]);
     final topics = (guideBankData(lang)['konular'] as List).cast<String>();

@@ -8,7 +8,8 @@
   "data": "Settings and your data",
   "library": "Question bank and booklets",
   "pro": "Netice Pro",
-  "fix": "Deleting and fixing"
+  "fix": "Deleting and fixing",
+  "results": "My Results"
  },
  "k_sinav_ayar": "In Exam settings, set the full score, the passing score and whether wrong answers deduct. You can also add booklet types and written questions here.",
  "k_sablon": "If you use a publisher's or another company's form, create a template for it once under Other forms in Settings.",
@@ -49,5 +50,11 @@
  "k_rozet": "The reports, report cards, booklets and bubble sheets that Netice creates have official store badges and a download QR code at the bottom. In Settings, under Documents, you choose where they appear, which stores to show, the QR code and the look. Badges stay on in the free version. With Netice Pro, you can turn them off.",
  "k_telefonsuz": "At institutions where students don't use smartphones, such as military schools, police academies and gendarmerie schools, you use Netice entirely on a computer. Choose the institution type, scan the forms as PDF and read them, print the results with bulk document printing, and review the analysis with the class on the smart board. No internet or account needed.",
  "k_sonuclarim": "If you want students to see their result on their own phone, open My Results QR code from the exam menu. Choose what opens the result: a personal password, the school number or the last four digits of the parent's phone. Set the time limit and what is shown, then print the cards. When a student scans the QR code, the result opens on neticeoptik.com/sonuc or in the Netice app. The result is never sent to a server.",
- "k_telefonsuz_sonuc": "In institutions where students don't use phones, open Phone-free result handout from the exam menu. Each student gets a result code for this exam. Print code cards or sealed result slips and hand them out, or put the coded list without names on the notice board. In the Result corner or on the smart board, the student types their code and sees only their own result."
+ "k_telefonsuz_sonuc": "In institutions where students don't use phones, open Phone-free result handout from the exam menu. Each student gets a result code for this exam. Print code cards or sealed result slips and hand them out, or put the coded list without names on the notice board. In the Result corner or on the smart board, the student types their code and sees only their own result.",
+ "k_sonuc_liste": "The student or parent scans the QR code on the card with the phone camera. If Netice is installed, they tap Add result under My Results in Profile, scan the QR code and type their key. The result is stored only on that device; a parent can see several children's results together here.",
+ "k_sonuc_ac": "The page shows the score, level, numbers of correct, wrong and blank answers, net score, rank in the class and the class average. Below are results by topic and question by question. If Netice isn't installed, the same page opens at neticeoptik.com/sonuc.",
+ "k_sonuc_kosesi": "In institutions where phones aren't used, open the institution's computer as the Result corner. It goes full screen, and the student types the eight-character result code from their card with the on-screen keys.",
+ "k_sonuc_kosesi_ac": "If the code is right, only that student's result appears. When the time is up, the screen closes by itself and is ready for the next student. After too many wrong attempts, the screen makes them wait a moment.",
+ "k_akilli_tahta": "On the smart board, students come up one by one. The code is typed hidden and the result appears blurred; it becomes readable while the student holds the area. So classmates can't see it.",
+ "k_tahta_sinif": "The class view shows no names. Everyone finds their own result by the last four characters of their code. Next to it, question-by-question class success and the score distribution are reviewed together with the class."
 }

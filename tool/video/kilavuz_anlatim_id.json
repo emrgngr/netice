@@ -8,7 +8,8 @@
   "data": "Pengaturan dan data Anda",
   "library": "Bank soal dan buklet",
   "pro": "Netice Pro",
-  "fix": "Menghapus dan memperbaiki"
+  "fix": "Menghapus dan memperbaiki",
+  "results": "Hasil Saya"
  },
  "k_sinav_ayar": "Di Pengaturan ujian, tentukan nilai maksimum, nilai kelulusan, dan pengurangan untuk jawaban salah. Tambahkan juga jenis buklet dan soal uraian di sini.",
  "k_sablon": "Jika memakai formulir dari penerbit atau perusahaan lain, buat templatnya sekali saja di bagian Formulir lain pada Pengaturan.",
@@ -49,5 +50,11 @@
  "k_rozet": "Di bagian bawah laporan, rapor, buklet soal, dan lembar jawaban optik yang dibuat Netice, ada lencana resmi toko aplikasi dan kode QR untuk mengunduh. Di Pengaturan, bagian Dokumen, Anda bisa memilih di mana lencana muncul, toko mana yang ditampilkan, kode QR, dan tampilannya. Di versi gratis lencana tetap aktif. Dengan Netice Pro, Anda bisa menonaktifkannya.",
  "k_telefonsuz": "Di lembaga yang siswanya tidak memakai ponsel pintar, seperti sekolah militer, akademi kepolisian, dan sekolah gendarmeri, Anda memakai Netice sepenuhnya di komputer. Pilih jenis lembaga, pindai lembar jawaban menjadi PDF lalu baca, cetak hasilnya dengan cetak dokumen massal, dan bahas analisisnya bersama kelas di papan pintar. Tidak perlu internet maupun akun.",
  "k_sonuclarim": "Jika ingin siswa melihat hasil di ponsel mereka sendiri, buka Kode QR Hasil Saya dari menu ujian. Pilih dengan apa hasil dibuka: kata sandi pribadi, nomor induk, atau empat digit terakhir telepon orang tua. Tentukan masa berlaku dan apa yang ditampilkan, lalu cetak kartunya. Saat siswa memindai kode QR, hasil terbuka di neticeoptik.com/sonuc atau di aplikasi Netice. Hasil tidak dikirim ke server mana pun.",
- "k_telefonsuz_sonuc": "Di lembaga yang siswanya tidak memakai ponsel, buka Pembagian hasil tanpa ponsel dari menu ujian. Setiap siswa mendapat kode hasil untuk ujian ini. Cetak kartu kode atau slip hasil tertutup lalu bagikan, atau tempel daftar pengumuman berkode tanpa nama di papan. Di Pojok Hasil atau papan pintar, siswa mengetik kodenya dan hanya melihat hasilnya sendiri."
+ "k_telefonsuz_sonuc": "Di lembaga yang siswanya tidak memakai ponsel, buka Pembagian hasil tanpa ponsel dari menu ujian. Setiap siswa mendapat kode hasil untuk ujian ini. Cetak kartu kode atau slip hasil tertutup lalu bagikan, atau tempel daftar pengumuman berkode tanpa nama di papan. Di Pojok Hasil atau papan pintar, siswa mengetik kodenya dan hanya melihat hasilnya sendiri.",
+ "k_sonuc_liste": "Siswa atau orang tua memindai kode QR di kartu dengan kamera ponsel. Jika Netice terpasang, mereka mengetuk Tambah hasil di Hasil Saya pada Profil, memindai kode QR, lalu mengetik kuncinya. Hasil hanya disimpan di perangkat itu; orang tua dapat melihat hasil beberapa anak sekaligus di sini.",
+ "k_sonuc_ac": "Halaman menampilkan nilai, tingkat, jumlah jawaban benar, salah, dan kosong, net, peringkat di kelas, serta rata-rata kelas. Di bawahnya ada hasil per topik dan per soal. Jika Netice tidak terpasang, halaman yang sama terbuka di neticeoptik.com/sonuc.",
+ "k_sonuc_kosesi": "Di lembaga yang tidak memakai ponsel, buka komputer lembaga sebagai Pojok Hasil. Layar menjadi penuh dan siswa mengetik kode hasil delapan karakter dari kartunya dengan tombol di layar.",
+ "k_sonuc_kosesi_ac": "Jika kodenya benar, hanya hasil siswa itu yang tampil. Saat waktu habis, layar menutup sendiri dan siap untuk siswa berikutnya. Setelah terlalu banyak percobaan salah, layar meminta menunggu sebentar.",
+ "k_akilli_tahta": "Di papan pintar, siswa maju satu per satu. Kode diketik tersembunyi dan hasil tampil buram; baru terbaca selama siswa menahan area tersebut. Jadi teman-temannya tidak bisa melihat.",
+ "k_tahta_sinif": "Tampilan kelas tidak menampilkan nama. Setiap siswa menemukan hasilnya dari empat karakter terakhir kodenya. Di sampingnya, keberhasilan kelas per soal dan sebaran nilai dibahas bersama kelas."
 }
