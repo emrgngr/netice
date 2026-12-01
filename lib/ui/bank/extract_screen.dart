@@ -23,6 +23,8 @@ import '../theme.dart';
 import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'image_tools.dart';
+import '../ad_slot.dart';
+import '../../core/ads.dart';
 
 bool get _mobile => !kIsWeb && (Platform.isAndroid || Platform.isIOS);
 
@@ -352,7 +354,7 @@ class _ExtractQuestionsScreenState extends State<ExtractQuestionsScreen> {
 
     return Scaffold(
       appBar: AppBar(title: Text(tr('Belgeden soruları ayıkla'))),
-      bottomNavigationBar: selected == 0
+      bottomNavigationBar: AdBottomBar(page: AdPage.extract, child: selected == 0
           ? null
           : SafeArea(
               child: Padding(
@@ -363,7 +365,7 @@ class _ExtractQuestionsScreenState extends State<ExtractQuestionsScreen> {
                   label: Text(tr('Seçilen {0} soruyu bankaya ekle', [selected])),
                 ),
               ),
-            ),
+            )),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 32), children: [
         Center(
           child: ConstrainedBox(

@@ -8,6 +8,8 @@ import 'rate_share.dart';
 import 'section_icons.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Karşılaştırma tablosunda bir hücrenin durumu.
 enum Has { yes, part, no }
@@ -122,6 +124,7 @@ class WhyNeticeScreen extends StatelessWidget {
     final wide = w >= 900;
     final pad = wide ? 28.0 : 16.0;
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.why),
       appBar: AppBar(title: Text(tr('Neden Netice?'))),
       body: SafeArea(
         child: Center(

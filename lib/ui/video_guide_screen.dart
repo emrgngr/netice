@@ -13,6 +13,8 @@ import '../core/legal.dart';
 import '../l10n/l10n.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Seslendirmeli kullanım rehberi videoları (her uygulama dili için ayrı).
 /// Videolar GitHub'daki "rehber-videolari" sürümünden oynatılır; internet gerekir.
@@ -269,6 +271,7 @@ class _VideoGuideScreenState extends State<VideoGuideScreen> {
   Widget build(BuildContext context) {
     final c = _c;
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.videoGuide),
       backgroundColor: NColors.ink,
       appBar: AppBar(
         backgroundColor: NColors.ink,

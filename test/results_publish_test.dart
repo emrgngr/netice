@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -141,5 +142,21 @@ void main() {
     ]) {
       expect(String.fromCharCodes(pdf.take(5)), '%PDF-');
     }
+  });
+
+  test('ilerleme geri çağrısı gönderilemeyen nesne taşısa da karekodlar hazırlanır', () async {
+    // Ekran durumunu taşıyan geri çağrı gibi: Completer başka isolate'a gönderilemez.
+    final c = Completer<void>();
+    var seen = 0;
+    final links = await encodeResultLinks([
+      for (var i = 0; i < 3; i++) (<String, Object?>{'p': i}, ResultKeyType.pin, '123456', null),
+    ], onProgress: (d, t) {
+      seen = d;
+      if (d == t && !c.isCompleted) c.complete();
+    });
+    await c.future;
+    expect(links.length, 3);
+    expect(seen, 3);
+    expect((await ResultLink.decode(links[1], '123456'))!['p'], 1);
   });
 }

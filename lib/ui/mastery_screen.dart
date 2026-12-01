@@ -10,6 +10,8 @@ import 'bank/booklet_wizard_screen.dart';
 import 'pro_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Bir sınıfın kazanım ustalığı ve hatırlatma (aralıklı tekrar) önerileri.
 class MasteryScreen extends StatelessWidget {
@@ -63,6 +65,7 @@ class MasteryScreen extends StatelessWidget {
     }
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.mastery),
       appBar: AppBar(
         title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(tr('Ustalık takibi')),

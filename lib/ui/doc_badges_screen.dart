@@ -8,11 +8,12 @@ import '../core/legal.dart';
 import '../core/pro.dart';
 import '../l10n/l10n.dart';
 import '../main.dart';
-import 'ad_slot.dart' show AdQr;
+import 'ad_slot.dart' show AdQr, AdBannerBar;
 import 'download_links.dart' show StoreBadge;
 import 'pro_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../core/ads.dart';
 
 /// Ayarlar listesindeki giriş kartı.
 class DocBadgesEntryCard extends StatelessWidget {
@@ -82,6 +83,7 @@ class DocBadgesScreen extends StatelessWidget {
         );
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.docBadges),
       appBar: AppBar(title: Text(tr('Belgelerdeki mağaza rozetleri'))),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 40), children: [
         Padding(

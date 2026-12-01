@@ -8,6 +8,8 @@ import 'camera_scan_screen.dart';
 import 'service_cards.dart' show PanelBoard;
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Telefonda "Bilgisayara okut": aynı Wi-Fi'daki bilgisayarı bulur, kodu
 /// sorar ve kamerayı açar. Okunan kâğıtlar bilgisayardaki sınava gider.
@@ -144,6 +146,7 @@ class _PhoneLinkScreenState extends State<PhoneLinkScreen> {
         );
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.phoneLink),
       appBar: AppBar(title: Text(tr('Bilgisayara okut'))),
       body: SafeArea(
         child: PanelBoard(padding: const EdgeInsets.fromLTRB(16, 12, 16, 32), children: [

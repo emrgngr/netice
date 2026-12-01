@@ -14,6 +14,8 @@ import 'widgets.dart';
 import 'template_screen.dart';
 import 'id_fields_picker.dart';
 import '../l10n/l10n.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Sınav ayarları: ad, tarih, puanlama, geçme puanı ve soru bazında
 /// cevap anahtarı / puan / kazanım / iptal. Kaydedince tüm kâğıtlar
@@ -272,12 +274,12 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
       appBar: AppBar(title: Text(tr('Sınav ayarları')), actions: [
         IconButton(tooltip: tr('Sınavı sil'), onPressed: _delete, icon: const Icon(Icons.delete_outline)),
       ]),
-      bottomNavigationBar: SafeArea(
+      bottomNavigationBar: AdBottomBar(page: AdPage.examSettings, child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 12),
           child: FilledButton(onPressed: _save, child: Text(tr('Kaydet ve yeniden puanla'))),
         ),
-      ),
+      )),
       body: Watermark(
         child: Center(
           child: ConstrainedBox(

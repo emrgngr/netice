@@ -27,6 +27,8 @@ import 'student_bundle_screen.dart';
 import 'theme.dart';
 import 'service_cards.dart' show LayoutToggle, TileGrid;
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Velilere toplu gönderim ekranını açar.
 Future<void> openBulkParentSend(BuildContext context, Exam exam) async {
@@ -804,6 +806,7 @@ class _ParentSendScreenState extends State<ParentSendScreen> {
     final dark = t.brightness == Brightness.dark;
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.parentSend),
       appBar: AppBar(
         title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(tr('Velilere toplu gönder')),

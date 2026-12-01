@@ -376,13 +376,24 @@ class AppStore extends ChangeNotifier {
     return set.toList()..sort();
   }
 
-  List<Student> studentsOf(String className) => students.where((s) => s.className == className).toList()
+  /// Sınıfın öğrencileri. Sınavın sınıf adı listedekinden farklı yazılmışsa
+  /// ("9-A" ↔ "9/A", "9 A", "9. Sınıf A Şubesi", sonda boşluk) yazımı
+  /// farklı ama aynı sınıf olan öğrenciler verilir.
+  List<Student> studentsOf(String className) => _studentsOf(className)
     ..sort((a, b) {
       // Sayıca sırala (2, 10); sayı değilse yazı olarak.
       final x = int.tryParse(a.number), y = int.tryParse(b.number);
       if (x != null && y != null && x != y) return x.compareTo(y);
       return a.number.compareTo(b.number);
     });
+
+  List<Student> _studentsOf(String className) {
+    final exact = students.where((s) => s.className == className).toList();
+    if (exact.isNotEmpty) return exact;
+    final key = groupKey(className);
+    if (key.isEmpty) return exact;
+    return students.where((s) => groupKey(s.className) == key).toList();
+  }
 
   List<Sheet> sheetsOf(String examId) => sheets.where((s) => s.examId == examId).toList();
 
@@ -391,6 +402,40 @@ class AppStore extends ChangeNotifier {
   Exam? examById(String id) => exams.where((e) => e.id == id).firstOrNull;
 
   bool _migrated = false;
+
+  /// Eski sürümlerde Excel'in birden çok sayfası aynı anda okunduğunda
+  /// (Windows'ta saat çözünürlüğü düşük) farklı sınıflardaki öğrenciler aynı
+  /// kimliği alabiliyordu. Tekrarlananlara yeni kimlik verilir; kâğıtlar,
+  /// sınavının sınıfındaki öğrenciye bağlanır.
+  bool _fixDuplicateStudentIds() {
+    final byId = <String, List<int>>{};
+    for (var i = 0; i < students.length; i++) {
+      byId.putIfAbsent(students[i].id, () => []).add(i);
+    }
+    var changed = false;
+    var n = 0;
+    for (final e in byId.entries.where((e) => e.value.length > 1)) {
+      final classOf = {for (final i in e.value) i: students[i].className};
+      // İlki kimliğini korur; diğerleri yeni kimlik alır.
+      final newIds = <String, String>{};
+      for (final i in e.value.skip(1)) {
+        final id = '${e.key}_d${n++}';
+        students[i] = students[i].copyWith(id: id);
+        newIds.putIfAbsent(classOf[i]!, () => id);
+      }
+      final firstClass = classOf[e.value.first]!;
+      for (var k = 0; k < sheets.length; k++) {
+        final sh = sheets[k];
+        if (sh.studentId != e.key) continue;
+        final cls = examById(sh.examId)?.className;
+        if (cls == null || cls == firstClass) continue;
+        final id = newIds[cls];
+        if (id != null) sheets[k] = sh.copyWith(studentId: id);
+      }
+      changed = true;
+    }
+    return changed;
+  }
 
   Future<void> load({Directory? dir}) async {
     final base = dir ?? await getApplicationSupportDirectory();
@@ -514,6 +559,7 @@ class AppStore extends ChangeNotifier {
     sheets
       ..clear()
       ..addAll(sh);
+    if (_fixDuplicateStudentIds()) _migrated = true;
     templates
       ..clear()
       ..addAll([for (final t in (j['templates'] as List?) ?? const []) FormTemplate.fromJson((t as Map).cast<String, dynamic>())]);
@@ -1233,12 +1279,15 @@ class AppStore extends ChangeNotifier {
     }
     final numbers = [
       if (r.studentNumber != null) int.tryParse(r.studentNumber!),
-      code?.studentNumber,
       for (final o in r.otherNumbers) int.tryParse(o),
     ].whereType<int>();
     for (final n in numbers) {
       if (st != null || unplaced) break;
       st = studentsOf(target.className).where((s) => int.tryParse(s.number) == n).firstOrNull;
+    }
+    // Öğrenciye özel basılmış formun makine kodundaki numara.
+    if (st == null && !unplaced && code?.studentNumber != null) {
+      st = studentsOf(target.className).where((s) => FormCode.matches(s.number, code!.studentNumber!)).firstOrNull;
     }
     // Numara yoksa ya da listede yoksa: kimlik numarası (T.C. kimlik no vb.).
     if (st == null && !unplaced && r.nationalId != null) {
@@ -1486,9 +1535,9 @@ class AppStore extends ChangeNotifier {
   (Exam, Student, String?)? placeInGroup(List<Exam> group, OmrResult r) {
     final numbers = {
       if (r.studentNumber != null && !r.studentNumber!.contains('?')) int.tryParse(r.studentNumber!),
-      r.code?.studentNumber,
       for (final o in r.otherNumbers) int.tryParse(o),
     }.whereType<int>();
+    final coded = r.code?.studentNumber;
     final readName = r.name;
     final nid = r.nationalId;
     bool nameFits(Student s) =>
@@ -1496,12 +1545,12 @@ class AppStore extends ChangeNotifier {
     bool idFits(Student s) =>
         nid != null && !nid.contains('?') && s.nationalId.isNotEmpty && IdFields.normalizeId(s.nationalId) == nid;
 
-    // 1) Tam numara.
-    for (final n in numbers) {
+    // 1) Tam numara (formda işaretlenen; yoksa öğrenciye özel formun kodu).
+    for (final (n, fromCode) in [for (final n in numbers) (n, false), if (coded != null) (coded, true)]) {
       final hits = [
         for (final e in group)
           for (final s in studentsOf(e.className))
-            if (int.tryParse(s.number) == n) (e, s)
+            if (fromCode ? FormCode.matches(s.number, n) : int.tryParse(s.number) == n) (e, s)
       ];
       if (hits.length == 1) return (hits.first.$1, hits.first.$2, null);
       if (hits.length > 1) {
@@ -1729,10 +1778,12 @@ class AppStore extends ChangeNotifier {
   }
 
   /// Sınıf/şube karşılaştırması için: "9-A", "9/A", "9. Sınıf A Şubesi" → "9A";
-  /// "09" → "9".
+  /// "09" → "9"; "9-İ" → "9I".
   static String groupKey(String s) {
     var u = s.toUpperCase().replaceAll(RegExp(r'SINIF[Iİ]?|ŞUBES[Iİ]|ŞUBE|CLASS|GRADE|GRU[PB]'), '');
     u = u.replaceAll(RegExp(r'[^\p{L}\p{N}]', unicode: true), '');
+    // Türkçe "İ" şubesi formdaki "I" harfiyle aynı sayılır.
+    u = u.replaceAll('İ', 'I');
     return u.replaceFirst(RegExp(r'^0+(?=\d)'), '');
   }
 
@@ -1802,7 +1853,8 @@ class AppStore extends ChangeNotifier {
   /// Okunan numara ile öğrenci numarası arasındaki rakam farkı; numara
   /// karşılaştırılamıyorsa null.
   static int? numberDistance(String read, String number) {
-    final digits = number.replaceAll(RegExp(r'\D'), '');
+    // Listede numara başında sıfırlarla yazılmış olabilir (0023330001).
+    final digits = number.replaceAll(RegExp(r'\D'), '').replaceFirst(RegExp(r'^0+(?=\d)'), '');
     if (digits.isEmpty || digits.length > read.length) return null;
     final n = digits.padLeft(read.length, '0');
     var d = 0;

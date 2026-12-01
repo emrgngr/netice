@@ -20,6 +20,8 @@ import 'report_preview_screen.dart';
 import 'section_icons.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// "Sonuçlarım karekodu": her öğrenciye sonucunu taşıyan şifreli karekod.
 /// Sonuç hiçbir sunucuya gitmez; karekodun içindedir ve öğrencinin bildiği
@@ -475,7 +477,7 @@ class _ResultsPublishScreenState extends State<ResultsPublishScreen> {
           Text(tr('{0} öğrenciye karekod hazırlanacak.', [count]), style: t.textTheme.titleSmall),
         ],
       ),
-      bottomNavigationBar: SafeArea(
+      bottomNavigationBar: AdBottomBar(page: AdPage.publish, child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
           child: Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [
@@ -486,7 +488,7 @@ class _ResultsPublishScreenState extends State<ResultsPublishScreen> {
                 onPressed: count == 0 ? null : _saveList, icon: const Icon(Icons.table_view_outlined), label: Text(tr('Bağlantı listesi'))),
           ]),
         ),
-      ),
+      )),
     );
   }
 }

@@ -213,6 +213,12 @@ class _Job {
 
 /// Bağlantıları ayrı iş parçacıklarında üretir (her biri ~0,5 sn sürer:
 /// anahtar türetme bilerek yavaştır). [onProgress] (biten, toplam).
+/// Ayrı fonksiyon: Isolate.run'a verilen kapanış yalnız [j]'yi taşısın.
+/// encodeResultLinks içinde yazılınca kapanış ilerleme geri çağrısını (ve
+/// onunla ekranın durumunu) da yakalıyor, "object is unsendable" hatası veriyordu.
+Future<String> _encodeInIsolate(_Job j) =>
+    Isolate.run(() => ResultLink.encode(j.payload, keyType: j.type, secret: j.secret, expires: j.expires));
+
 Future<List<String>> encodeResultLinks(
   List<(Map<String, Object?>, ResultKeyType, String, DateTime?)> jobs, {
   void Function(int done, int total)? onProgress,
@@ -224,8 +230,7 @@ Future<List<String>> encodeResultLinks(
     while (next < jobs.length) {
       final i = next++;
       final j = _Job(jobs[i].$1, jobs[i].$2, jobs[i].$3, jobs[i].$4);
-      out[i] = await Isolate.run(
-          () => ResultLink.encode(j.payload, keyType: j.type, secret: j.secret, expires: j.expires));
+      out[i] = await _encodeInIsolate(j);
       done++;
       onProgress?.call(done, jobs.length);
     }

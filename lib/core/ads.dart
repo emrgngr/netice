@@ -33,6 +33,39 @@ enum SlideStyle {
   static SlideStyle byKey(String? k) => values.where((v) => v.key == k).firstOrNull ?? SlideStyle.slide;
 }
 
+/// Videonun reklam alanına yerleşimi. Alan şekli sabittir (kart 16:9, şerit 5:1);
+/// dikey (9:16), kare (1:1) ya da farklı oranlı videolar bu seçenekle uyarlanır.
+enum VideoFit {
+  cover('doldur', 'Alanı doldur', 'Video alanı tamamen kaplar; taşan kenarları kırpılır.'),
+  blur('bulanik', 'Tamamı + bulanık zemin', 'Videonun tamamı görünür; boş kalan yerlerde videonun bulanık hâli olur.'),
+  color('renkli', 'Tamamı + düz zemin', 'Videonun tamamı görünür; boş kalan yerler seçtiğiniz renkle dolar.'),
+  stretch('uzat', 'Alana uzat', 'Video alana göre esnetilir (oranı bozulabilir).');
+
+  final String key;
+  final String label;
+  final String detail;
+  const VideoFit(this.key, this.label, this.detail);
+
+  static VideoFit byKey(String? k) => values.where((v) => v.key == k).firstOrNull ?? VideoFit.cover;
+}
+
+/// "Alanı doldur"da videonun hangi kısmı görünür kalsın.
+enum VideoFocus {
+  center('orta', 'Orta', 0, 0),
+  top('ust', 'Üst', 0, -1),
+  bottom('alt', 'Alt', 0, 1),
+  start('sol', 'Sol', -1, 0),
+  end('sag', 'Sağ', 1, 0);
+
+  final String key;
+  final String label;
+  final double x;
+  final double y;
+  const VideoFocus(this.key, this.label, this.x, this.y);
+
+  static VideoFocus byKey(String? k) => values.where((v) => v.key == k).firstOrNull ?? VideoFocus.center;
+}
+
 /// Şerit: sayfanın altında ince bant (önerilen 1200×240).
 /// Kart: sayfa içinde büyük kutu (önerilen 1280×720).
 enum AdFormat { banner, card }
@@ -48,7 +81,42 @@ enum AdPage {
   compare('karsilastirma', 'Şube karşılaştırması'),
   help('yardim', 'Yardım'),
   profile('profil', 'Profil'),
-  settings('ayarlar', 'Ayarlar');
+  settings('ayarlar', 'Ayarlar'),
+  library('kutuphane', 'Kütüphane'),
+  aiQuestions('yz_soru', 'Yapay zekâ ile soru üretme'),
+  booklet('kitapcik', 'Kitapçık oluşturucu'),
+  extract('soru_ayikla', 'PDF\'ten soru ayırma'),
+  outcomes('kazanim_listesi', 'Kazanım listeleri'),
+  passage('parca', 'Parça / ortak görsel'),
+  questionEdit('soru_duzenle', 'Soru düzenleme'),
+  batchForms('toplu_form', 'Toplu optik form'),
+  deneme('deneme', 'Çok dersli deneme'),
+  examSettings('sinav_ayar', 'Sınav ayarları'),
+  newExam('yeni_sinav', 'Yeni sınav'),
+  sections('subeler', 'Şubeler / sınıf seçimi'),
+  openScores('acik_uclu', 'Açık uçlu puanlar'),
+  rubric('rubrik', 'Rubrik'),
+  mastery('kazanim_takip', 'Kazanım takibi'),
+  teaching('ogretim', 'Öğretim önerileri'),
+  bundle('toplu_cikti', 'Toplu çıktı'),
+  parentSend('veli', 'Veliye gönder'),
+  publish('sonuc_yayin', 'Sonuçlarım karekodu'),
+  offline('telefonsuz', 'Telefonsuz sonuç dağıtımı'),
+  inbox('sonuclarim', 'Sonuçlarım (öğrenci/veli)'),
+  gradeExport('not_aktar', 'Not aktarımı'),
+  gradeScale('not_sistemi', 'Not sistemi'),
+  docBadges('belge_rozet', 'Belge rozetleri'),
+  templates('sablon', 'Form şablonları'),
+  fonts('yazi_tipi', 'Yazı tipleri'),
+  school('okul', 'Okul / kurum bilgileri'),
+  lanSync('wifi', 'Wi-Fi eşitleme'),
+  phoneLink('telefondan_al', 'Telefondan al'),
+  music('muzik', 'Müzik'),
+  musicFind('muzik_bul', 'Müzik bul'),
+  invite('davet', 'Davet et'),
+  samples('ornek_rapor', 'Örnek raporlar'),
+  videoGuide('video_rehber', 'Video rehber'),
+  why('neden', 'Neden Netice');
 
   final String key;
   final String label;
@@ -97,6 +165,10 @@ class Ad {
 
   /// Slider görselleri (sırayla). Diğer türlerde boştur.
   final List<String> slides;
+
+  /// Slider'da her görselin kendi bağlantısı ([slides] ile aynı sırada).
+  /// Boş olan görselde ana [link] açılır.
+  final List<String> slideLinks;
   final SlideStyle style;
 
   /// Görselin üstündeki düğme yazısı (boşsa düğme yok) ve kopyalanan indirim kodu.
@@ -131,6 +203,17 @@ class Ad {
   /// Taslak: yalnız yöneticinin cihazında kalır, yayınlanmaz.
   final bool draft;
 
+  /// Video: alana yerleşim, kırpma odağı, düz zemin rengi (#RRGGBB),
+  /// sesli başlama ve sürekli tekrar (false: bir kez oynar, son karede durur).
+  final VideoFit videoFit;
+  final VideoFocus videoFocus;
+  final String videoBg;
+  final bool videoSound;
+
+  /// "Dokununca sesli": sessiz başlar; videoya ilk dokunuş sesi açar, sonraki dokunuş bağlantıyı açar.
+  final bool videoTapSound;
+  final bool videoLoop;
+
   const Ad({
     required this.id,
     this.name = '',
@@ -144,6 +227,7 @@ class Ad {
     this.end,
     this.seconds = 8,
     this.slides = const [],
+    this.slideLinks = const [],
     this.style = SlideStyle.slide,
     this.cta = '',
     this.code = '',
@@ -159,11 +243,24 @@ class Ad {
     this.hourTo = 24,
     this.weekdays = const [],
     this.draft = false,
+    this.videoFit = VideoFit.cover,
+    this.videoFocus = VideoFocus.center,
+    this.videoBg = '#000000',
+    this.videoSound = false,
+    this.videoTapSound = false,
+    this.videoLoop = true,
   });
 
   static bool isLocalPath(String s) => !s.startsWith('https://');
 
   /// Ana görseller (slider'da tüm görseller).
+  /// [i]. slider görseline dokununca açılacak adres (yoksa ana bağlantı).
+  String linkAt(int i) =>
+      type == AdType.slider && i >= 0 && i < slideLinks.length && slideLinks[i].isNotEmpty ? slideLinks[i] : link;
+
+  /// Reklamın herhangi bir yerinde açılacak bir bağlantı var mı?
+  bool get hasAnyLink => link.isNotEmpty || (type == AdType.slider && slideLinks.any((l) => l.isNotEmpty));
+
   List<String> get mainSources => type == AdType.slider && slides.isNotEmpty ? slides : [media];
 
   /// İndirilmesi gereken tüm dosyalar (gece ve B görseli dahil).
@@ -224,6 +321,7 @@ class Ad {
     bool clearEnd = false,
     int? seconds,
     List<String>? slides,
+    List<String>? slideLinks,
     SlideStyle? style,
     String? cta,
     String? code,
@@ -239,6 +337,12 @@ class Ad {
     int? hourTo,
     List<int>? weekdays,
     bool? draft,
+    VideoFit? videoFit,
+    VideoFocus? videoFocus,
+    String? videoBg,
+    bool? videoSound,
+    bool? videoTapSound,
+    bool? videoLoop,
   }) => Ad(
     id: id ?? this.id,
     name: name ?? this.name,
@@ -252,6 +356,7 @@ class Ad {
     end: clearEnd ? null : (end ?? this.end),
     seconds: seconds ?? this.seconds,
     slides: slides ?? this.slides,
+    slideLinks: slideLinks ?? this.slideLinks,
     style: style ?? this.style,
     cta: cta ?? this.cta,
     code: code ?? this.code,
@@ -267,6 +372,12 @@ class Ad {
     hourTo: hourTo ?? this.hourTo,
     weekdays: weekdays ?? this.weekdays,
     draft: draft ?? this.draft,
+    videoFit: videoFit ?? this.videoFit,
+    videoFocus: videoFocus ?? this.videoFocus,
+    videoBg: videoBg ?? this.videoBg,
+    videoSound: videoSound ?? this.videoSound,
+    videoTapSound: videoTapSound ?? this.videoTapSound,
+    videoLoop: videoLoop ?? this.videoLoop,
   );
 
   static String _d(DateTime d) =>
@@ -284,6 +395,7 @@ class Ad {
     'dosya': type == AdType.slider && slides.isNotEmpty ? slides.first : media,
     if (type == AdType.slider) 'gorseller': slides,
     if (type == AdType.slider) 'gecis': style.key,
+    if (type == AdType.slider && slideLinks.any((l) => l.isNotEmpty)) 'baglantilar': slideLinks,
     'baglanti': link,
     'bicim': format == AdFormat.banner ? 'serit' : 'kart',
     'sayfalar': pages.isEmpty ? ['hepsi'] : [for (final p in pages) p.key],
@@ -304,6 +416,12 @@ class Ad {
     if (hourFrom > 0 || hourTo < 24) 'saat': [hourFrom, hourTo],
     if (weekdays.isNotEmpty) 'gunler': weekdays,
     if (draft) 'taslak': true,
+    if (type == AdType.video && videoFit != VideoFit.cover) 'videoYerlesim': videoFit.key,
+    if (type == AdType.video && videoFocus != VideoFocus.center) 'videoOdak': videoFocus.key,
+    if (type == AdType.video && videoFit == VideoFit.color) 'videoZemin': videoBg,
+    if (type == AdType.video && videoSound) 'sesli': true,
+    if (type == AdType.video && !videoSound && videoTapSound) 'dokununcaSes': true,
+    if (type == AdType.video && !videoLoop) 'tekrar': false,
   };
 
   static Ad? fromJson(Map<String, dynamic> j) {
@@ -337,6 +455,9 @@ class Ad {
       end: date(j['bitis']),
       seconds: ((j['sure'] as num?) ?? (type == AdType.slider ? 3 : 8)).toInt().clamp(2, 60),
       slides: type == AdType.slider ? slides : const [],
+      slideLinks: type == AdType.slider && j['baglantilar'] is List
+          ? [for (final l in (j['baglantilar'] as List).take(slides.length)) '${l ?? ''}'.trim()]
+          : const [],
       style: SlideStyle.byKey(j['gecis'] as String?),
       cta: '${j['dugme'] ?? ''}'.trim(),
       code: '${j['kod'] ?? ''}'.trim(),
@@ -355,6 +476,12 @@ class Ad {
           if (d is num && d >= 1 && d <= 7) d.toInt(),
       ],
       draft: j['taslak'] == true,
+      videoFit: VideoFit.byKey(j['videoYerlesim'] as String?),
+      videoFocus: VideoFocus.byKey(j['videoOdak'] as String?),
+      videoBg: RegExp(r'^#[0-9A-Fa-f]{6}$').hasMatch('${j['videoZemin'] ?? ''}') ? '${j['videoZemin']}' : '#000000',
+      videoSound: j['sesli'] == true,
+      videoTapSound: j['dokununcaSes'] == true,
+      videoLoop: j['tekrar'] != false,
     );
   }
 
@@ -641,6 +768,272 @@ class AdPlacement {
       0.7,
     ),
     AdPlacement(17, AdPage.settings, AdFormat.banner, 'Ayarlar · şerit', 'Ayarlar sayfasının en altında.', 0.92),
+    AdPlacement(
+      18,
+      AdPage.library,
+      AdFormat.banner,
+      'Kütüphane · şerit',
+      'Kütüphane (soru bankası) ayrı sayfa olarak açıldığında en altta.',
+      0.92,
+    ),
+    AdPlacement(
+      19,
+      AdPage.aiQuestions,
+      AdFormat.banner,
+      'Yapay zekâ ile soru üretme · şerit',
+      'Nottan soru üretme sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      20,
+      AdPage.booklet,
+      AdFormat.banner,
+      'Kitapçık oluşturucu · şerit',
+      'Kitapçık sihirbazının en altında, düğmelerin üstünde.',
+      0.92,
+    ),
+    AdPlacement(
+      21,
+      AdPage.extract,
+      AdFormat.banner,
+      'PDF\'ten soru ayırma · şerit',
+      'Sorulara ayırma sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      22,
+      AdPage.outcomes,
+      AdFormat.banner,
+      'Kazanım listeleri · şerit',
+      'Kazanım listeleri sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      23,
+      AdPage.passage,
+      AdFormat.banner,
+      'Parça / ortak görsel · şerit',
+      'Ortak parça düzenleme sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      24,
+      AdPage.questionEdit,
+      AdFormat.banner,
+      'Soru düzenleme · şerit',
+      'Soru ekleme ve düzenleme sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      25,
+      AdPage.batchForms,
+      AdFormat.banner,
+      'Toplu optik form · şerit',
+      'Toplu optik form sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      26,
+      AdPage.deneme,
+      AdFormat.banner,
+      'Çok dersli deneme · şerit',
+      'Deneme (çok dersli sınav) sonuç sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      27,
+      AdPage.examSettings,
+      AdFormat.banner,
+      'Sınav ayarları · şerit',
+      'Sınav ayarları sayfasının en altında, Kaydet düğmesinin üstünde.',
+      0.92,
+    ),
+    AdPlacement(
+      28,
+      AdPage.newExam,
+      AdFormat.banner,
+      'Yeni sınav · şerit',
+      'Yeni sınav oluşturma sayfasının en altında, düğmenin üstünde.',
+      0.92,
+    ),
+    AdPlacement(
+      29,
+      AdPage.sections,
+      AdFormat.banner,
+      'Şubeler / sınıf seçimi · şerit',
+      'Sınavın şube seçimi sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      30,
+      AdPage.openScores,
+      AdFormat.banner,
+      'Açık uçlu puanlar · şerit',
+      'Açık uçlu soru puanları sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      31,
+      AdPage.rubric,
+      AdFormat.banner,
+      'Rubrik · şerit',
+      'Rubrik (dereceli puanlama) sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      32,
+      AdPage.mastery,
+      AdFormat.banner,
+      'Kazanım takibi · şerit',
+      'Sınıfın kazanım takibi sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      33,
+      AdPage.teaching,
+      AdFormat.banner,
+      'Öğretim önerileri · şerit',
+      'Sınav sonrası öğretim önerileri sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      34,
+      AdPage.bundle,
+      AdFormat.banner,
+      'Toplu çıktı · şerit',
+      'Öğrenci belgelerini toplu çıktı sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      35,
+      AdPage.parentSend,
+      AdFormat.banner,
+      'Veliye gönder · şerit',
+      'Veliye gönder sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      36,
+      AdPage.publish,
+      AdFormat.banner,
+      'Sonuçlarım karekodu · şerit',
+      'Sonuçlarım karekodu (sonuç yayınlama) sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      37,
+      AdPage.offline,
+      AdFormat.banner,
+      'Telefonsuz sonuç dağıtımı · şerit',
+      'Telefonsuz sonuç dağıtımı sayfasının en altında (Sonuç köşesi ekranında reklam yok).',
+      0.92,
+    ),
+    AdPlacement(
+      38,
+      AdPage.inbox,
+      AdFormat.banner,
+      'Sonuçlarım (öğrenci/veli) · şerit',
+      'Öğrenci ve velinin sonuç baktığı Sonuçlarım sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      39,
+      AdPage.gradeExport,
+      AdFormat.banner,
+      'Not aktarımı · şerit',
+      'Notları e-Okul/Classroom\'a aktarma sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      40,
+      AdPage.gradeScale,
+      AdFormat.banner,
+      'Not sistemi · şerit',
+      'Not sistemi ayarı sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      41,
+      AdPage.docBadges,
+      AdFormat.banner,
+      'Belge rozetleri · şerit',
+      'Belgelerdeki mağaza rozetleri sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      42,
+      AdPage.templates,
+      AdFormat.banner,
+      'Form şablonları · şerit',
+      'Optik form şablonları sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      43,
+      AdPage.fonts,
+      AdFormat.banner,
+      'Yazı tipleri · şerit',
+      'Yazı tipi kütüphanesi sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      44,
+      AdPage.school,
+      AdFormat.banner,
+      'Okul / kurum bilgileri · şerit',
+      'Okul ve kurum bilgileri sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      45,
+      AdPage.lanSync,
+      AdFormat.banner,
+      'Wi-Fi eşitleme · şerit',
+      'Wi-Fi ile eşitleme sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      46,
+      AdPage.phoneLink,
+      AdFormat.banner,
+      'Telefondan al · şerit',
+      'Bilgisayarda Telefondan al sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(47, AdPage.music, AdFormat.banner, 'Müzik · şerit', 'Müzik sayfasının en altında.', 0.92),
+    AdPlacement(
+      48,
+      AdPage.musicFind,
+      AdFormat.banner,
+      'Müzik bul · şerit',
+      'Telifsiz müzik bulma sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      49,
+      AdPage.invite,
+      AdFormat.banner,
+      'Davet et · şerit',
+      'Davet kampanyası sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      50,
+      AdPage.samples,
+      AdFormat.banner,
+      'Örnek raporlar · şerit',
+      'Örnek raporlar galerisinin en altında.',
+      0.92,
+    ),
+    AdPlacement(
+      51,
+      AdPage.videoGuide,
+      AdFormat.banner,
+      'Video rehber · şerit',
+      'Video rehber sayfasının en altında.',
+      0.92,
+    ),
+    AdPlacement(52, AdPage.why, AdFormat.banner, 'Neden Netice · şerit', 'Neden Netice sayfasının en altında.', 0.92),
   ];
 }
 

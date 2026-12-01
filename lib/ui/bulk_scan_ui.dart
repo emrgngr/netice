@@ -511,6 +511,9 @@ String unplacedReason(AppStore store, Sheet s, List<Exam> group) {
   }
   if (read == null) return tr('Öğrenci numarası alanı boş ya da okunamadı');
   if (read.contains('?')) return tr('Öğrenci numarasının bazı haneleri okunamadı: {0}', [read.replaceAll('?', '•')]);
+  if (classes.length == 1) {
+    return tr('{0} numarası {1} listesinde var ama kâğıt yerleştirilemedi; sınıfı seçin', [read, classes.first]);
+  }
   return tr('{0} numarası hiçbir sınıf listesinde yok', [read]);
 }
 

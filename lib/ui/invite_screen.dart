@@ -11,6 +11,8 @@ import '../main.dart';
 import 'service_cards.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Arkadaşını davet et: kendi davet kodunu paylaşma, arkadaşın kodunu girme
 /// (%15 indirim) ve arkadaştan gelen teşekkür kodunu girme (1 ay ek Pro).
@@ -76,6 +78,7 @@ class _InviteScreenState extends State<InviteScreen> {
       [code, playStoreUrl],
     );
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.invite),
       appBar: AppBar(title: Text(tr('Arkadaşını davet et'))),
       body: Watermark(
         child: SectionedList(

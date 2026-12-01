@@ -10,6 +10,8 @@ import 'section_icons.dart';
 import 'service_cards.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Hata kodunun kullanıcıya görünen açıklaması.
 String musicErrorText(String code) => switch (code) {
@@ -207,6 +209,7 @@ class _MusicScreenState extends State<MusicScreen> {
               for (final track in list) _TrackCard(track: track, inList: view),
             ]);
         return Scaffold(
+          bottomNavigationBar: const AdBannerBar(AdPage.music),
           appBar: AppBar(
             title: Text(tr('Müzik')),
             actions: [
@@ -396,8 +399,13 @@ class _EmptyState extends StatelessWidget {
 class _NowPlayingPanel extends StatelessWidget {
   const _NowPlayingPanel();
 
+  // Sabit (const) bir parça olduğu için üstteki sayfa yenilenince yeniden
+  // çizilmez; ses düzeyi, ilerleme ve çalma durumu değiştikçe kendisi yenilenir.
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) =>
+      ListenableBuilder(listenable: MusicService.instance, builder: (context, _) => _content(context));
+
+  Widget _content(BuildContext context) {
     final music = MusicService.instance;
     final dark = Theme.of(context).brightness == Brightness.dark;
     final cur = music.current;
@@ -522,7 +530,12 @@ class _NowPlayingPanel extends StatelessWidget {
         ],
         const SizedBox(height: 4),
         Row(children: [
-          Icon(music.volume == 0 ? Icons.volume_off_rounded : Icons.volume_down_rounded, color: white70, size: 20),
+          IconButton(
+            key: const Key('muzik_kis'),
+            tooltip: tr('Sesi kıs'),
+            onPressed: () => music.stepVolume(-1),
+            icon: Icon(music.volume == 0 ? Icons.volume_off_rounded : Icons.volume_down_rounded, color: white70, size: 22),
+          ),
           Expanded(
             child: SliderTheme(
               data: SliderTheme.of(context).copyWith(
@@ -531,10 +544,27 @@ class _NowPlayingPanel extends StatelessWidget {
                 thumbColor: Colors.white,
                 trackHeight: 3,
               ),
-              child: Slider(key: const Key('muzik_ses'), value: music.volume, onChanged: music.setVolume),
+              child: Slider(
+                key: const Key('muzik_ses'),
+                value: music.volume,
+                divisions: 100,
+                label: '%${(music.volume * 100).round()}',
+                onChanged: music.setVolume,
+              ),
             ),
           ),
-          Icon(Icons.volume_up_rounded, color: white70, size: 20),
+          IconButton(
+            key: const Key('muzik_ac'),
+            tooltip: tr('Sesi aç'),
+            onPressed: () => music.stepVolume(1),
+            icon: Icon(Icons.volume_up_rounded, color: white70, size: 22),
+          ),
+          SizedBox(
+            width: 44,
+            child: Text('%${(music.volume * 100).round()}',
+                textAlign: TextAlign.center,
+                style: const TextStyle(color: Colors.white, fontSize: 13, fontWeight: FontWeight.w700)),
+          ),
         ]),
       ]),
     );

@@ -11,6 +11,8 @@ import 'report_preview_screen.dart';
 import 'section_icons.dart';
 import 'service_cards.dart' show RoundedPanel;
 import 'theme.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 import 'widgets.dart' show SectionTitle, toast;
 
 /// Toplu optik form: birden çok ders ve sınıf için isimli formları tek
@@ -271,6 +273,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
     );
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.batchForms),
       appBar: AppBar(title: Text(tr('Toplu optik form'))),
       body: LayoutBuilder(builder: (context, c) {
         if (c.maxWidth >= 900) {

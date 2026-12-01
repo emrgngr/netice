@@ -79,6 +79,7 @@ class Student {
   });
 
   Student copyWith({
+    String? id,
     String? number,
     String? className,
     String? parentPhone,
@@ -91,7 +92,7 @@ class Student {
     String? nationalId,
   }) =>
       Student(
-        id: id,
+        id: id ?? this.id,
         firstName: firstName,
         lastName: lastName,
         number: number ?? this.number,

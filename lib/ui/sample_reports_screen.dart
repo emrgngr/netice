@@ -11,6 +11,8 @@ import 'sample_reports.dart';
 import 'section_icons.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// "Örnek raporlar": Netice'nin hazırladığı tüm raporların örnek bir sınıfın
 /// verisiyle üretilmiş hâli. Kartlarda ilk sayfanın küçük görüntüsü durur;
@@ -73,6 +75,7 @@ class _SampleReportsScreenState extends State<SampleReportsScreen> {
     final d = _Cache.dataFor(context);
     final reports = [for (final r in SampleReport.values) if (r.available) r];
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.samples),
       appBar: AppBar(title: Text(tr('Örnek raporlar'))),
       body: LayoutBuilder(builder: (context, c) {
         final w = c.maxWidth.clamp(0.0, 1280.0);

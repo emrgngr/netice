@@ -41,6 +41,65 @@ void main() {
     expect(back[0].showsOn(AdPage.term), isFalse);
   });
 
+  test('video görünüm seçenekleri JSON\'a yazılır ve okunur', () {
+    const v = Ad(
+      id: 'v1',
+      type: AdType.video,
+      media: 'https://x/a.mp4',
+      videoFit: VideoFit.color,
+      videoFocus: VideoFocus.top,
+      videoBg: '#05875F',
+      videoSound: true,
+      videoLoop: false,
+    );
+    final j = v.toJson();
+    expect(j['videoYerlesim'], 'renkli');
+    expect(j['videoOdak'], 'ust');
+    expect(j['videoZemin'], '#05875F');
+    expect(j['sesli'], isTrue);
+    expect(j['tekrar'], isFalse);
+    final back = Ad.fromJson(jsonDecode(jsonEncode(j)) as Map<String, dynamic>)!;
+    expect(back.videoFit, VideoFit.color);
+    expect(back.videoFocus, VideoFocus.top);
+    expect(back.videoBg, '#05875F');
+    expect(back.videoSound, isTrue);
+    expect(back.videoLoop, isFalse);
+    final tap = Ad.fromJson(v.copyWith(videoSound: false, videoTapSound: true).toJson())!;
+    expect(tap.videoTapSound, isTrue);
+    expect(tap.videoSound, isFalse);
+    // Varsayılanlar yazılmaz; eski kayıtlar varsayılanla okunur.
+    final d = const Ad(id: 'v2', type: AdType.video, media: 'https://x/b.mp4').toJson();
+    expect(d.keys.where((k) => k.startsWith('video') || k == 'sesli' || k == 'tekrar'), isEmpty);
+    final old = Ad.fromJson(d)!;
+    expect(old.videoFit, VideoFit.cover);
+    expect(old.videoLoop, isTrue);
+    expect(Ad.fromJson({...d, 'videoZemin': 'kirmizi', 'videoYerlesim': 'renkli'})!.videoBg, '#000000');
+  });
+
+  test('slider: her görselin kendi bağlantısı', () {
+    const ad = Ad(
+      id: 's2',
+      type: AdType.slider,
+      media: 'https://x/a.jpg',
+      link: 'https://ana.com/',
+      slides: ['https://x/a.jpg', 'https://x/b.jpg', 'https://x/c.jpg'],
+      slideLinks: ['https://a.com/urun', '', 'https://c.com/urun'],
+    );
+    expect(ad.linkAt(0), 'https://a.com/urun');
+    expect(ad.linkAt(1), 'https://ana.com/');
+    expect(ad.linkAt(2), 'https://c.com/urun');
+    expect(ad.linkAt(7), 'https://ana.com/');
+    final j = ad.toJson();
+    expect(j['baglantilar'], ['https://a.com/urun', '', 'https://c.com/urun']);
+    final back = Ad.fromJson(jsonDecode(jsonEncode(j)) as Map<String, dynamic>)!;
+    expect(back.slideLinks, ad.slideLinks);
+    expect(back.linkAt(1), 'https://ana.com/');
+    // Bağlantısız slider'da alan yazılmaz; ana bağlantı yoksa da görsel bağlantısı yeter.
+    expect(ad.copyWith(slideLinks: ['', '', '']).toJson().containsKey('baglantilar'), isFalse);
+    expect(ad.copyWith(link: '').hasAnyLink, isTrue);
+    expect(ad.copyWith(link: '', slideLinks: const []).hasAnyLink, isFalse);
+  });
+
   test('slider reklam: görseller, geçiş ve eski sürüm uyumu', () {
     const urls = ['https://x/1.jpg', 'https://x/2.jpg', 'https://x/3.jpg'];
     const ad = Ad(
@@ -446,7 +505,9 @@ void main() {
       StoreScope(
         store: AppStore(),
         child: const MaterialApp(
-          home: Scaffold(body: Center(child: SecretAdminTap(child: SizedBox.square(dimension: 40)))),
+          home: Scaffold(
+            body: Center(child: SecretAdminTap(child: SizedBox.square(dimension: 40))),
+          ),
         ),
       ),
     );

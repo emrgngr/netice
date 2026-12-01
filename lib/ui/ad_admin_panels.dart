@@ -7,6 +7,39 @@ import '../core/ad_admin.dart';
 import '../core/ads.dart';
 import '../main.dart';
 import 'ad_slot.dart';
+import 'bank/booklet_wizard_screen.dart';
+import 'bank/extract_screen.dart';
+import 'bank/library_screen.dart';
+import 'bank/outcome_lists_screen.dart';
+import 'bank/passage_screen.dart';
+import 'bank/question_editor_screen.dart';
+import 'batch_forms_screen.dart';
+import 'deneme_screen.dart';
+import 'doc_badges_screen.dart';
+import 'exam_settings_screen.dart';
+import 'font_library_screen.dart';
+import 'grade_export_screen.dart';
+import 'grade_scale_screen.dart';
+import 'invite_screen.dart';
+import 'lan_sync_screen.dart';
+import 'mastery_screen.dart';
+import 'music_find_screen.dart';
+import 'music_screen.dart';
+import 'new_exam_screen.dart';
+import 'offline_results_screen.dart';
+import 'open_scores_screen.dart';
+import 'parent_send_screen.dart';
+import 'phone_link_screen.dart';
+import 'results_inbox_screen.dart';
+import 'results_publish_screen.dart';
+import 'sample_reports_screen.dart';
+import 'school_screen.dart';
+import 'sections_screen.dart';
+import 'student_bundle_screen.dart';
+import 'teaching_screen.dart';
+import 'template_screen.dart';
+import 'video_guide_screen.dart';
+import 'why_screen.dart';
 import 'compare_screen.dart';
 import 'exam_screen.dart';
 import 'help_screen.dart';
@@ -241,6 +274,7 @@ class _OnPageFrameState extends State<_OnPageFrame> {
 /// (düğme ya da geri hareketi) yönetim ekranına dönülür; PIN yeniden sorulmaz.
 Future<void> showPlacementOnPage(BuildContext context, AdPlacement p) async {
   final store = StoreScope.of(context);
+  final exam = store.exams.isEmpty ? null : store.exams.first.id;
   Widget? page = switch (p.page) {
     AdPage.home => const HomeScreen(previewTab: 0),
     AdPage.classes => const HomeScreen(previewTab: 1),
@@ -251,14 +285,50 @@ Future<void> showPlacementOnPage(BuildContext context, AdPlacement p) async {
     AdPage.compare => const CompareScreen(),
     AdPage.exam => store.exams.isEmpty ? null : ExamScreen(examId: store.exams.first.id),
     AdPage.student => store.students.isEmpty ? null : StudentDetailScreen(studentId: store.students.first.id),
+    AdPage.library => const LibraryScreen(),
+    AdPage.booklet => const BookletWizardScreen(),
+    AdPage.extract => const ExtractQuestionsScreen(),
+    AdPage.outcomes => const OutcomeListsScreen(),
+    AdPage.passage => const PassageEditorScreen(),
+    AdPage.questionEdit => const QuestionEditorScreen(),
+    AdPage.batchForms => const BatchFormsScreen(),
+    AdPage.newExam => const NewExamScreen(),
+    AdPage.gradeScale => const GradeScaleScreen(),
+    AdPage.docBadges => const DocBadgesScreen(),
+    AdPage.templates => const TemplatesScreen(),
+    AdPage.fonts => const FontLibraryScreen(selected: ''),
+    AdPage.school => const SchoolScreen(),
+    AdPage.lanSync => const LanSyncScreen(),
+    AdPage.phoneLink => const PhoneLinkScreen(),
+    AdPage.music => const MusicScreen(),
+    AdPage.musicFind => const MusicFindScreen(),
+    AdPage.invite => const InviteScreen(),
+    AdPage.samples => const SampleReportsScreen(),
+    AdPage.videoGuide => const VideoGuideScreen(),
+    AdPage.why => const WhyNeticeScreen(),
+    AdPage.inbox => const ResultsInboxScreen(),
+    AdPage.mastery => store.classNames.isEmpty ? null : MasteryScreen(className: store.classNames.first),
+    AdPage.deneme => exam == null ? null : DenemeScreen(examId: exam),
+    AdPage.examSettings => exam == null ? null : ExamSettingsScreen(examId: exam),
+    AdPage.sections => exam == null ? null : SectionsScreen(examId: exam),
+    AdPage.openScores => exam == null ? null : OpenScoresScreen(examId: exam),
+    AdPage.teaching => exam == null ? null : TeachingScreen(examId: exam),
+    AdPage.bundle => exam == null ? null : StudentBundleScreen(examId: exam),
+    AdPage.parentSend => exam == null ? null : ParentSendScreen(examId: exam),
+    AdPage.publish => exam == null ? null : ResultsPublishScreen(examId: exam),
+    AdPage.offline => exam == null ? null : OfflineResultsScreen(examId: exam),
+    AdPage.gradeExport => exam == null ? null : ClassroomExportScreen(examId: exam),
+    // Bir nota ya da soruya bağlı açılan sayfalar buradan açılamaz.
+    AdPage.aiQuestions || AdPage.rubric => null,
   };
   if (page == null) {
-    toast(
-      context,
-      p.page == AdPage.exam
-          ? 'Bu alanı görmek için önce bir sınav oluşturun.'
-          : 'Bu alanı görmek için önce bir öğrenci ekleyin.',
-    );
+    toast(context, switch (p.page) {
+      AdPage.student => 'Bu alanı görmek için önce bir öğrenci ekleyin.',
+      AdPage.mastery => 'Bu alanı görmek için önce bir sınıf ekleyin.',
+      AdPage.aiQuestions => 'Bu sayfa Kütüphane › Notlar\'da bir nottan "soru üret" ile açılır.',
+      AdPage.rubric => 'Bu sayfa açık uçlu bir sorunun rubriği düzenlenirken açılır.',
+      _ => 'Bu alanı görmek için önce bir sınav oluşturun.',
+    });
     return;
   }
   AdService.instance.highlight(p);

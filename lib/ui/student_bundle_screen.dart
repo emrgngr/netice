@@ -33,6 +33,8 @@ import 'select_delete.dart' show SelectCheck;
 import 'service_cards.dart' show ServiceGrid;
 import 'theme.dart';
 import 'widgets.dart';
+import 'ad_slot.dart';
+import '../core/ads.dart';
 
 /// Okutulan kâğıdın fotoğrafına sonuçları çizip JPEG olarak verir
 /// (toplu çıktıdaki "İşaretli kâğıt" sayfası için). Görüntü yoksa null.
@@ -58,13 +60,17 @@ Future<Uint8List?> renderMarkedSheet(AppStore store, Exam exam, Result r, {doubl
     final data = await out.toByteData(format: ui.ImageByteFormat.rawRgba);
     if (data == null) return null;
     final (iw, ih, raw) = (out.width, out.height, data.buffer.asUint8List());
-    return await Isolate.run(() => Uint8List.fromList(img.encodeJpg(
-        img.Image.fromBytes(width: iw, height: ih, bytes: raw.buffer, numChannels: 4, order: img.ChannelOrder.rgba),
-        quality: 86)));
+    return await _jpegInIsolate(iw, ih, raw);
   } catch (_) {
     return null;
   }
 }
+
+/// Ayrı fonksiyon: Isolate.run'a verilen kapanış yalnız piksel verisini
+/// taşısın (ekranı/görüntüyü yakalarsa gönderilemez).
+Future<Uint8List> _jpegInIsolate(int iw, int ih, Uint8List raw) => Isolate.run(() => Uint8List.fromList(img.encodeJpg(
+    img.Image.fromBytes(width: iw, height: ih, bytes: raw.buffer, numChannels: 4, order: img.ChannelOrder.rgba),
+    quality: 86)));
 
 /// Sınavın dönemi: sınavın tarihine düşen dönemde aynı sınıfın okunan sınavları.
 TermReport? termReportFor(AppStore store, Exam exam) {
@@ -571,7 +577,7 @@ class _StudentBundleScreenState extends State<StudentBundleScreen> {
 
     return Scaffold(
       appBar: AppBar(title: Text(tr('Toplu belge çıktısı'))),
-      bottomNavigationBar: bar,
+      bottomNavigationBar: AdBottomBar(page: AdPage.bundle, child: bar),
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 1100),
