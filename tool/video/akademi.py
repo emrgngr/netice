@@ -63,6 +63,17 @@ UI = {
     'en': dict(bolum='CHAPTER', ogren='In this chapter you will learn', sayfa='Page', dakika='minutes', bolum_s='chapters'),
     'ru': dict(bolum='ГЛАВА', ogren='В этой главе вы узнаете', sayfa='Страница', dakika='мин', bolum_s='глав'),
     'es': dict(bolum='CAPÍTULO', ogren='En este capítulo aprenderá', sayfa='Página', dakika='minutos', bolum_s='capítulos'),
+    'ar': dict(bolum='القسم', ogren='ستتعلم في هذا القسم', sayfa='الصفحة', dakika='دقيقة', bolum_s='أقسام'),
+    'fr': dict(bolum='CHAPITRE', ogren='Dans ce chapitre, vous apprendrez', sayfa='Page', dakika='minutes', bolum_s='chapitres'),
+    'pt': dict(bolum='CAPÍTULO', ogren='Neste capítulo você vai aprender', sayfa='Página', dakika='minutos', bolum_s='capítulos'),
+    'de': dict(bolum='KAPITEL', ogren='In diesem Kapitel lernen Sie', sayfa='Seite', dakika='Minuten', bolum_s='Kapitel'),
+    'hi': dict(bolum='भाग', ogren='इस भाग में आप सीखेंगे', sayfa='पृष्ठ', dakika='मिनट', bolum_s='भाग'),
+    'id': dict(bolum='BAB', ogren='Di bab ini Anda akan belajar', sayfa='Halaman', dakika='menit', bolum_s='bab'),
+    'zh': dict(bolum='章节', ogren='本章内容', sayfa='页', dakika='分钟', bolum_s='章'),
+    'ja': dict(bolum='チャプター', ogren='この章で学ぶこと', sayfa='ページ', dakika='分', bolum_s='章'),
+    'ko': dict(bolum='챕터', ogren='이 챕터에서 배울 내용', sayfa='페이지', dakika='분', bolum_s='챕터'),
+    'it': dict(bolum='CAPITOLO', ogren='In questo capitolo imparerai', sayfa='Pagina', dakika='minuti', bolum_s='capitoli'),
+    'az': dict(bolum='BÖLMƏ', ogren='Bu bölmədə öyrənəcəkləriniz', sayfa='Səhifə', dakika='dəqiqə', bolum_s='bölmə'),
 }.get(LANG) or dict(bolum='CHAPTER', ogren='In this chapter', sayfa='Page', dakika='min', bolum_s='chapters')
 
 DATA = json.load(open(f'{ROOT}/tool/video/akademi_{LANG}.json', encoding='utf-8'))
