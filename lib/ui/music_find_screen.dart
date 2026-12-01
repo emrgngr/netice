@@ -219,6 +219,12 @@ class _MusicFindScreenState extends State<MusicFindScreen> {
                           padding: const EdgeInsets.symmetric(vertical: 24),
                           child: Column(children: [
                             Text(musicErrorText('aranamadi'), textAlign: TextAlign.center),
+                            if ((music.lastSearchError ?? '').isNotEmpty)
+                              Padding(
+                                padding: const EdgeInsets.only(top: 6),
+                                child: SelectableText(music.lastSearchError!,
+                                    textAlign: TextAlign.center, style: TextStyle(color: muted, fontSize: 12)),
+                              ),
                             const SizedBox(height: 10),
                             FilledButton.icon(
                               onPressed: _searchText,
