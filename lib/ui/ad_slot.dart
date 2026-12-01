@@ -1400,6 +1400,17 @@ class _AdVideoState extends State<_AdVideo> {
             ],
           ),
         },
+        // "Dokununca sesli": sessizken ilk dokunuş sesi açar (bağlantı açılmaz).
+        if (ad.videoTapSound && _muted)
+          Positioned.fill(
+            child: GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              onTap: () {
+                setState(() => _muted = false);
+                c.setVolume(1);
+              },
+            ),
+          ),
         PositionedDirectional(
           end: 6,
           bottom: 6,

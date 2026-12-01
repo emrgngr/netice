@@ -1031,6 +1031,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
   late VideoFocus _videoFocus = widget.ad?.videoFocus ?? VideoFocus.center;
   late String _videoBg = widget.ad?.videoBg ?? '#000000';
   late bool _videoSound = widget.ad?.videoSound ?? false;
+  late bool _videoTapSound = widget.ad?.videoTapSound ?? false;
   late bool _videoLoop = widget.ad?.videoLoop ?? true;
 
   static const _bgColors = ['#000000', '#FFFFFF', '#0F1B3D', '#05875F', '#E8613C', '#F2B33D', '#6C3FC5', '#1E88E5'];
@@ -1308,21 +1309,48 @@ class _AdEditScreenState extends State<AdEditScreen> {
           ),
         ],
         const SizedBox(height: 8),
-        SwitchListTile(
-          contentPadding: EdgeInsets.zero,
-          value: _videoSound,
-          onChanged: (v) => setState(() => _videoSound = v),
-          title: const Text('Sesli başlasın'),
-          subtitle: const Text('Kapalıyken sessiz başlar; kullanıcı ses düğmesiyle açar (önerilen).'),
+        const Text('Oynatma', style: TextStyle(fontWeight: FontWeight.w700)),
+        const SizedBox(height: 6),
+        SegmentedButton<bool>(
+          showSelectedIcon: false,
+          segments: const [
+            ButtonSegment(value: true, icon: Icon(Icons.repeat_rounded), label: Text('Döngü')),
+            ButtonSegment(value: false, icon: Icon(Icons.playlist_play_rounded), label: Text('Sıralı')),
+          ],
+          selected: {_videoLoop},
+          onSelectionChanged: (v) => setState(() => _videoLoop = v.first),
         ),
-        SwitchListTile(
-          contentPadding: EdgeInsets.zero,
-          value: _videoLoop,
-          onChanged: (v) => setState(() => _videoLoop = v),
-          title: const Text('Sürekli tekrar etsin'),
-          subtitle: const Text(
-            'Kapalıyken bir kez oynar ve son karede durur. Aynı alanda başka reklam varsa sıradakine geçer.',
-          ),
+        const SizedBox(height: 4),
+        Text(
+          _videoLoop
+              ? 'Döngü: video bitince baştan başlar. Aynı alanda başka reklam varsa video bitince sıradakine geçilir.'
+              : 'Sıralı: video bir kez oynar; aynı alanda başka reklam varsa sıradakine geçer, yoksa son karede durur.',
+          style: TextStyle(color: muted, fontSize: 12),
+        ),
+        const SizedBox(height: 12),
+        const Text('Ses', style: TextStyle(fontWeight: FontWeight.w700)),
+        const SizedBox(height: 6),
+        SegmentedButton<int>(
+          showSelectedIcon: false,
+          segments: const [
+            ButtonSegment(value: 0, icon: Icon(Icons.volume_off_rounded), label: Text('Sessiz')),
+            ButtonSegment(value: 1, icon: Icon(Icons.touch_app_rounded), label: Text('Dokununca sesli')),
+            ButtonSegment(value: 2, icon: Icon(Icons.volume_up_rounded), label: Text('Sesli')),
+          ],
+          selected: {_videoSound ? 2 : (_videoTapSound ? 1 : 0)},
+          onSelectionChanged: (v) => setState(() {
+            _videoSound = v.first == 2;
+            _videoTapSound = v.first == 1;
+          }),
+        ),
+        const SizedBox(height: 4),
+        Text(
+          _videoSound
+              ? 'Sesli: video sesli başlar (kullanıcı ses düğmesiyle kapatabilir).'
+              : _videoTapSound
+              ? 'Dokununca sesli: sessiz başlar; videoya ilk dokunuşta ses açılır, sonraki dokunuşta bağlantı açılır.'
+              : 'Sessiz: sessiz başlar; kullanıcı köşedeki ses düğmesiyle açar (önerilen).',
+          style: TextStyle(color: muted, fontSize: 12),
         ),
       ],
     );
@@ -1930,6 +1958,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
       videoFocus: _videoFocus,
       videoBg: _videoBg,
       videoSound: _videoSound,
+      videoTapSound: _videoTapSound,
       videoLoop: _videoLoop,
     );
   }
@@ -1994,13 +2023,14 @@ class _AdEditScreenState extends State<AdEditScreen> {
                         : preview.type == AdType.video && preview.isLocal && File(preview.media).existsSync()
                         ? AdView(
                             key: ValueKey(
-                              'video/${preview.media}/${_videoFit.key}/${_videoFocus.key}/$_videoBg/$_videoSound/$_videoLoop/${_format.name}',
+                              'video/${preview.media}/${_videoFit.key}/${_videoFocus.key}/$_videoBg/$_videoSound/$_videoTapSound/$_videoLoop/${_format.name}',
                             ),
                             ad: preview.copyWith(
                               videoFit: _videoFit,
                               videoFocus: _videoFocus,
                               videoBg: _videoBg,
                               videoSound: _videoSound,
+                              videoTapSound: _videoTapSound,
                               videoLoop: _videoLoop,
                             ),
                             files: [File(preview.media)],

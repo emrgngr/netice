@@ -209,6 +209,9 @@ class Ad {
   final VideoFocus videoFocus;
   final String videoBg;
   final bool videoSound;
+
+  /// "Dokununca sesli": sessiz başlar; videoya ilk dokunuş sesi açar, sonraki dokunuş bağlantıyı açar.
+  final bool videoTapSound;
   final bool videoLoop;
 
   const Ad({
@@ -244,6 +247,7 @@ class Ad {
     this.videoFocus = VideoFocus.center,
     this.videoBg = '#000000',
     this.videoSound = false,
+    this.videoTapSound = false,
     this.videoLoop = true,
   });
 
@@ -337,6 +341,7 @@ class Ad {
     VideoFocus? videoFocus,
     String? videoBg,
     bool? videoSound,
+    bool? videoTapSound,
     bool? videoLoop,
   }) => Ad(
     id: id ?? this.id,
@@ -371,6 +376,7 @@ class Ad {
     videoFocus: videoFocus ?? this.videoFocus,
     videoBg: videoBg ?? this.videoBg,
     videoSound: videoSound ?? this.videoSound,
+    videoTapSound: videoTapSound ?? this.videoTapSound,
     videoLoop: videoLoop ?? this.videoLoop,
   );
 
@@ -414,6 +420,7 @@ class Ad {
     if (type == AdType.video && videoFocus != VideoFocus.center) 'videoOdak': videoFocus.key,
     if (type == AdType.video && videoFit == VideoFit.color) 'videoZemin': videoBg,
     if (type == AdType.video && videoSound) 'sesli': true,
+    if (type == AdType.video && !videoSound && videoTapSound) 'dokununcaSes': true,
     if (type == AdType.video && !videoLoop) 'tekrar': false,
   };
 
@@ -473,6 +480,7 @@ class Ad {
       videoFocus: VideoFocus.byKey(j['videoOdak'] as String?),
       videoBg: RegExp(r'^#[0-9A-Fa-f]{6}$').hasMatch('${j['videoZemin'] ?? ''}') ? '${j['videoZemin']}' : '#000000',
       videoSound: j['sesli'] == true,
+      videoTapSound: j['dokununcaSes'] == true,
       videoLoop: j['tekrar'] != false,
     );
   }

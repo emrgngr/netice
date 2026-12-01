@@ -64,6 +64,9 @@ void main() {
     expect(back.videoBg, '#05875F');
     expect(back.videoSound, isTrue);
     expect(back.videoLoop, isFalse);
+    final tap = Ad.fromJson(v.copyWith(videoSound: false, videoTapSound: true).toJson())!;
+    expect(tap.videoTapSound, isTrue);
+    expect(tap.videoSound, isFalse);
     // Varsayılanlar yazılmaz; eski kayıtlar varsayılanla okunur.
     final d = const Ad(id: 'v2', type: AdType.video, media: 'https://x/b.mp4').toJson();
     expect(d.keys.where((k) => k.startsWith('video') || k == 'sesli' || k == 'tekrar'), isEmpty);
