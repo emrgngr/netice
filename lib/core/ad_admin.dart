@@ -213,10 +213,12 @@ class AdAdmin extends ChangeNotifier {
   static String newId() => 'r${DateTime.now().millisecondsSinceEpoch.toRadixString(36)}';
 
   /// Seçilen dosyayı taslak klasörüne yazar.
+  static int _importSeq = 0;
+
   Future<String> importBytes(List<int> bytes, String name, String id) async {
     final ext = name.contains('.') ? name.substring(name.lastIndexOf('.')).toLowerCase() : '';
     final dest = File(
-      '${(await mediaDir()).path}${Platform.pathSeparator}${id}_${DateTime.now().millisecondsSinceEpoch}$ext',
+      '${(await mediaDir()).path}${Platform.pathSeparator}${id}_${DateTime.now().microsecondsSinceEpoch}_${_importSeq++}$ext',
     );
     await dest.writeAsBytes(bytes, flush: true);
     return dest.path;
@@ -277,7 +279,10 @@ class AdAdmin extends ChangeNotifier {
       if (r.statusCode == 200) {
         final j = jsonDecode(utf8.decode(r.bodyBytes));
         final list = (j is Map && j['basvurular'] is List) ? j['basvurular'] as List : const [];
-        final out = [for (final e in list) if (e is Map) AdApplication.fromJson(e)];
+        final out = [
+          for (final e in list)
+            if (e is Map) AdApplication.fromJson(e),
+        ];
         _seenApplications(out);
         return (out, null);
       }
