@@ -1,13 +1,23 @@
+import 'dart:convert';
 import 'dart:io';
+
+import 'package:flutter/services.dart' show rootBundle;
 
 /// Windows'ta Dart'ın ağ istemcisi sistemin vekil sunucu (proxy) ayarını
 /// kendiliğinden kullanmaz: okul/kurum ağlarında ya da vekil kullanan
 /// güvenlik programlarında tarayıcı açılırken uygulamanın aramaları ve
 /// indirmeleri bağlanamaz. Burada Windows'un "Internet Settings" kaydındaki
 /// vekil okunur ve tüm HttpClient'lara uygulanır.
+///
+/// Ayrıca Windows'ta Dart yalnız bilgisayarda o an kurulu kök sertifikalara
+/// güvenir; Windows eksik kökleri ancak tarayıcı gibi bir program isteyince
+/// indirir. Bu yüzden bazı sitelerde (ör. Wikimedia) "HandshakeException"
+/// alınıyordu. Mozilla'nın kök sertifika listesi uygulamayla gelir ve
+/// Windows'un kendi kökleriyle birlikte kullanılır.
 class SystemProxy {
   static String? _proxy;
   static List<String> _bypass = const [];
+  static SecurityContext? _context;
 
   /// Uygulama açılışında bir kez çağrılır (yalnız Windows).
   static Future<void> init() async {
@@ -15,15 +25,34 @@ class SystemProxy {
     try {
       const key = r'HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings';
       final r = await Process.run('reg', ['query', key]);
-      if (r.exitCode != 0) return;
-      final cfg = parseRegQuery(r.stdout.toString());
-      if (cfg == null) return;
-      _proxy = cfg.$1;
-      _bypass = cfg.$2;
-      HttpOverrides.global = _ProxyOverrides();
+      final cfg = r.exitCode == 0 ? parseRegQuery(r.stdout.toString()) : null;
+      if (cfg != null) {
+        _proxy = cfg.$1;
+        _bypass = cfg.$2;
+      }
     } catch (_) {
       // Kayıt okunamazsa doğrudan bağlanılır.
     }
+    try {
+      final pem = (await rootBundle.load('assets/certs/mozilla_roots.pem')).buffer.asUint8List();
+      _context = contextWithRoots(utf8.decode(pem));
+    } catch (_) {
+      // Liste okunamazsa yalnız Windows'un kökleri kullanılır.
+    }
+    HttpOverrides.global = _ProxyOverrides();
+  }
+
+  /// Sistemin köklerine [pem] içindeki kök sertifikaları ekler. Zaten kurulu
+  /// olan bir kök hata verirse o tek sertifika atlanır.
+  static SecurityContext contextWithRoots(String pem, {bool system = true}) {
+    final ctx = SecurityContext(withTrustedRoots: system);
+    final certs = RegExp(r'-----BEGIN CERTIFICATE-----[\s\S]*?-----END CERTIFICATE-----').allMatches(pem);
+    for (final m in certs) {
+      try {
+        ctx.setTrustedCertificatesBytes(utf8.encode(m.group(0)!));
+      } catch (_) {}
+    }
+    return ctx;
   }
 
   /// `reg query` çıktısından (vekil, atlanacaklar) çıkarır; vekil kapalıysa null.
@@ -77,5 +106,5 @@ class SystemProxy {
 class _ProxyOverrides extends HttpOverrides {
   @override
   HttpClient createHttpClient(SecurityContext? context) =>
-      super.createHttpClient(context)..findProxy = SystemProxy.findProxy;
+      super.createHttpClient(context ?? SystemProxy._context)..findProxy = SystemProxy.findProxy;
 }

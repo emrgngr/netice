@@ -625,9 +625,9 @@ class MusicService extends ChangeNotifier {
   static String describeNetError(Object? e) {
     if (e == null) return '';
     if (e is TimeoutException) return 'timeout';
-    if (e is HandshakeException || e is TlsException) return 'TLS: ${e.toString().split('\n').first}';
+    if (e is HandshakeException || e is TlsException) return 'TLS: ${e.toString().replaceAll(RegExp(r'\s+'), ' ')}';
     if (e is SocketException) return 'Socket: ${e.osError?.message ?? e.message}'.trim();
-    final s = e.toString().split('\n').first;
+    final s = e.toString().replaceAll(RegExp(r'\s+'), ' ');
     return s.length > 160 ? s.substring(0, 160) : s;
   }
 
