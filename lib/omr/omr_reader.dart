@@ -246,26 +246,32 @@ class OmrReader {
       questions.add(OmrQuestion(classify(fills), fills));
     }
 
-    final digits = StringBuffer();
-    var numberOk = true;
+    // Her sütun: okunan rakam, boş bırakılmış sütun ('-') ya da belirsiz ('?').
+    // Öğrenciler kısa numarayı (ör. 1234) çoğu zaman soldan yazar, kalan
+    // sütunları boş bırakır; numara sağa yaslı da yazılabilir. Baştaki ve
+    // sondaki boş sütunlar atılır; aradaki boş sütun okunamayan rakam sayılır.
+    final cols = <String>[];
     for (var d = 0; d < layout.digits; d++) {
       final fills = [for (var v = 0; v < 10; v++) fillAt(layout.studentBubble(d, v), layout.numberR)];
       final a = classify(fills);
       if (a.state == MarkState.filled && a.marked.length == 1) {
-        digits.write(a.marked.first);
+        cols.add('${a.marked.first}');
       } else {
         // Her sütunda tam bir rakam beklenir: açık kalemle ya da gölgede
         // eşiğin altında kalsa da diğerlerinden belirgin koyu olanı kabul et.
         final order = [for (var v = 0; v < 10; v++) v]..sort((x, y) => fills[y].compareTo(fills[x]));
         final best = fills[order[0]], second = fills[order[1]];
         if (best >= 0.25 && best - second >= 0.18 && second < thresholds.empty) {
-          digits.write(order[0]);
+          cols.add('${order[0]}');
+        } else if (best < thresholds.empty) {
+          cols.add('-');
         } else {
-          numberOk = false;
-          digits.write('?');
+          cols.add('?');
         }
       }
     }
+    final digits = cols.join().replaceAll(RegExp(r'^-+|-+$'), '').replaceAll('-', '?');
+    final numberOk = digits.isNotEmpty && !digits.contains('?');
 
     // Kitapçık türü.
     int? booklet;
@@ -347,8 +353,8 @@ class OmrReader {
 
     return OmrResult(
       questions: questions,
-      studentNumber: numberOk ? digits.toString() : null,
-      numberPattern: digits.toString().replaceAll('?', '').isEmpty ? null : digits.toString(),
+      studentNumber: numberOk ? digits : null,
+      numberPattern: digits.replaceAll('?', '').isEmpty ? null : digits,
       markers: markers,
       code: FormCode.decode(bits),
       booklet: booklet,
