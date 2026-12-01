@@ -257,6 +257,11 @@ class AiUsage extends ChangeNotifier {
 }
 
 /// Görseli sunucuya uygun boyuta getirir (en uzun kenar 1568 px, JPEG).
+/// Görselleri ayrı iş parçacığında küçültüp base64'e çevirir. Ayrı fonksiyon:
+/// kapanış yalnız görselleri taşısın (çağıranın durumu gönderilemez).
+Future<List<String>> shrinkAllForAi(List<Uint8List> raws) =>
+    Isolate.run(() => [for (final b in raws) base64Encode(shrinkForAi(b))]);
+
 Uint8List shrinkForAi(Uint8List bytes) {
   final im = img.decodeImage(bytes);
   if (im == null) return bytes;
@@ -403,7 +408,7 @@ Future<AiResult> generateAiQuestions(
 
   // Görseller (en fazla 6) küçültülüp gönderilir.
   final raws = [for (final id in note.imageIds.take(6)) store.imageBytes(id)].whereType<Uint8List>().toList();
-  final images = raws.isEmpty ? const <String>[] : await Isolate.run(() => [for (final b in raws) base64Encode(shrinkForAi(b))]);
+  final images = raws.isEmpty ? const <String>[] : await shrinkAllForAi(raws);
   if (note.body.trim().length < 40 && images.isEmpty) {
     throw AiException(tr('Not çok kısa. Soru üretmek için biraz daha metin ya da bir görsel ekleyin.'));
   }

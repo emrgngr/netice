@@ -10,7 +10,6 @@
 
 import 'dart:convert';
 import 'dart:io';
-import 'dart:isolate';
 import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
@@ -255,7 +254,7 @@ Future<ExtractResult> extractQuestions(
     throw AiException(quotaMessage(tier), quota: true);
   }
   final raws = [...chunk.pages, if (chunk.keyPage != null) chunk.keyPage!];
-  final images = raws.isEmpty ? const <String>[] : await Isolate.run(() => [for (final b in raws) base64Encode(shrinkForAi(b))]);
+  final images = raws.isEmpty ? const <String>[] : await shrinkAllForAi(raws);
 
   final c = client ?? http.Client();
   http.Response r;
