@@ -25,8 +25,7 @@ class VideoOffline {
   static Future<int> cachedCount(String lang) async {
     var n = 0;
     for (final s in all()) {
-      final f = await VideoGuide.cacheFile(lang, s);
-      if (await f.exists() && await f.length() > 0) n++;
+      if (await VideoGuide.cached(lang, s) != null) n++;
     }
     return n;
   }
@@ -42,6 +41,12 @@ class VideoOffline {
       final list = all();
       for (var i = 0; i < list.length; i++) {
         onProgress?.call(i, list.length);
+        // Kullanıcı bir video izliyorsa onun indirmesi öne geçer.
+        if (onProgress == null) {
+          while (VideoGuide.watching > 0) {
+            await Future<void>.delayed(const Duration(seconds: 2));
+          }
+        }
         try {
           await VideoGuide.fetch(lang, list[i]);
         } catch (_) {
@@ -68,6 +73,8 @@ class VideoOffline {
     for (final s in all()) {
       final f = await VideoGuide.cacheFile(lang, s);
       if (await f.exists()) await f.delete();
+      final part = File('${f.path}.part');
+      if (await part.exists()) await part.delete();
     }
   }
 

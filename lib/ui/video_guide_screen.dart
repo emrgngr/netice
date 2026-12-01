@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:http/http.dart' as http;
@@ -86,34 +87,87 @@ class VideoGuide {
   }
 
   /// Videoyu bu cihaza indirir ([onProgress] 0–1). İndirilmişse yeniden indirmez.
+  /// Aynı video aynı anda iki kez indirilmez (izlerken arka plan kaydı + toplu
+  /// indirme); ikinci çağıran da ilerlemeyi görür.
   static final _inflight = <String, Future<File>>{};
+  static final _listeners = <String, Set<void Function(double)>>{};
+
+  /// Ekranda video açıkken toplu indirme bekler; izlenen video öncelikli iner.
+  static int watching = 0;
 
   static Future<File> fetch(String lang, String? section, {void Function(double)? onProgress}) {
     final key = urlFor(lang, section);
-    // Aynı video aynı anda iki kez indirilmesin (izlerken arka plan kaydı + toplu indirme).
-    return _inflight[key] ??= _fetch(lang, section, onProgress).whenComplete(() => _inflight.remove(key));
+    if (onProgress != null) (_listeners[key] ??= {}).add(onProgress);
+    return _inflight[key] ??= _fetch(lang, section, (p) {
+      for (final l in [...?_listeners[key]]) {
+        l(p);
+      }
+    }).whenComplete(() {
+      _inflight.remove(key);
+      _listeners.remove(key);
+    });
   }
 
-  static Future<File> _fetch(String lang, String? section, void Function(double)? onProgress) async {
+  /// İndirilmiş, tam dosya varsa onu döndürür.
+  static Future<File?> cached(String lang, [String? section]) async {
     final f = await cacheFile(lang, section);
-    if (await f.exists() && await f.length() > 0) return f;
+    return await f.exists() && await f.length() > 1024 ? f : null;
+  }
+
+  static Future<File> _fetch(String lang, String? section, void Function(double) onProgress) async {
+    final have = await cached(lang, section);
+    if (have != null) return have;
+    final f = await cacheFile(lang, section);
     final client = http.Client();
+    final tmp = File('${f.path}.part');
     try {
-      final res = await client.send(http.Request('GET', Uri.parse(urlFor(lang, section))));
+      final res = await client
+          .send(http.Request('GET', Uri.parse(urlFor(lang, section))))
+          .timeout(const Duration(seconds: 25));
       if (res.statusCode != 200) throw HttpException('${res.statusCode}');
       final total = res.contentLength ?? 0;
-      final tmp = File('${f.path}.part');
       final sink = tmp.openWrite();
       var got = 0;
-      await for (final chunk in res.stream) {
-        sink.add(chunk);
-        got += chunk.length;
-        if (total > 0) onProgress?.call(got / total);
+      try {
+        // Bağlantı takılırsa sonsuza dek beklenmez.
+        await for (final chunk in res.stream.timeout(const Duration(seconds: 30))) {
+          sink.add(chunk);
+          got += chunk.length;
+          if (total > 0) onProgress(got / total);
+        }
+      } finally {
+        await sink.close();
       }
-      await sink.close();
+      // Yarım kalan indirme kaydedilmez; yoksa video hiç açılmaz.
+      if (total > 0 && got != total) throw const HttpException('eksik indirme');
+      if (await f.exists()) await f.delete();
       return await tmp.rename(f.path);
+    } catch (_) {
+      try {
+        if (await tmp.exists()) await tmp.delete();
+      } catch (_) {}
+      rethrow;
     } finally {
       client.close();
+    }
+  }
+
+  /// GitHub adresi asıl dosyaya yönlendirir; bazı oynatıcılar (Windows) bunu
+  /// izleyemediği için son adres önceden bulunur.
+  static Future<Uri> directUrl(String lang, String? section) async {
+    final url = Uri.parse(urlFor(lang, section));
+    final client = HttpClient();
+    try {
+      final req = await client.headUrl(url).timeout(const Duration(seconds: 15));
+      req.followRedirects = false;
+      final res = await req.close().timeout(const Duration(seconds: 15));
+      await res.drain<void>();
+      final loc = res.headers.value(HttpHeaders.locationHeader);
+      return loc == null ? url : url.resolve(loc);
+    } catch (_) {
+      return url;
+    } finally {
+      client.close(force: true);
     }
   }
 
@@ -221,6 +275,7 @@ class _VideoGuideScreenState extends State<VideoGuideScreen> {
   @override
   void initState() {
     super.initState();
+    VideoGuide.watching++;
     _load();
   }
 
@@ -234,47 +289,78 @@ class _VideoGuideScreenState extends State<VideoGuideScreen> {
       _progress = null;
     });
     await old?.dispose();
-    VideoPlayerController c;
-    try {
-      final cached = await VideoGuide.cacheFile(_lang, widget.section);
-      if (await cached.exists() && await cached.length() > 0) {
-        // Daha önce indirildi: internet olmadan da dosyadan oynar.
-        c = VideoPlayerController.file(cached);
-      } else if (VideoGuide.playFromFile) {
-        final lang = _lang;
-        final f = await VideoGuide.fetch(lang, widget.section, onProgress: (p) {
-          if (mounted && lang == _lang) setState(() => _progress = p);
+    final lang = _lang;
+    final section = widget.section;
+    bool stale() => !mounted || lang != _lang;
+
+    // 1) Bu cihaza indirilmişse dosyadan (internetsiz de açılır).
+    final have = await VideoGuide.cached(lang, section);
+    if (have != null) {
+      if (await _start(VideoPlayerController.file(have))) return;
+      if (stale()) return;
+      // Dosya açılmadıysa bozuktur: silinir, aşağıda yeniden denenir.
+      try {
+        await have.delete();
+      } catch (_) {}
+    }
+
+    // 2) Bilgisayarda önce indirilir (Windows oynatıcısı yönlendirmeli adresi her zaman açamıyor).
+    if (VideoGuide.playFromFile) {
+      try {
+        final f = await VideoGuide.fetch(lang, section, onProgress: (p) {
+          if (!stale()) setState(() => _progress = p);
         });
-        if (!mounted || lang != _lang) return;
-        c = VideoPlayerController.file(f);
-      } else {
-        c = VideoPlayerController.networkUrl(Uri.parse(VideoGuide.urlFor(_lang, widget.section)));
-        // İzlenen video arka planda bu cihaza da kaydedilir; sonra internetsiz açılır.
-        VideoGuide.fetch(_lang, widget.section).ignore();
-      }
-    } catch (_) {
-      if (mounted) setState(() => _error = true);
+        if (stale()) return;
+        if (await _start(VideoPlayerController.file(f))) return;
+        try {
+          await f.delete();
+        } catch (_) {}
+      } catch (_) {}
+      if (stale()) return;
+      setState(() => _progress = null);
+    }
+
+    // 3) İnternetten doğrudan oynatma.
+    // Telefonda asıl adres verilir (imzalı son adresin süresi dolabilir); Windows'ta yönlendirme önceden çözülür.
+    final url = VideoGuide.playFromFile
+        ? await VideoGuide.directUrl(lang, section)
+        : Uri.parse(VideoGuide.urlFor(lang, section));
+    if (stale()) return;
+    if (await _start(VideoPlayerController.networkUrl(url))) {
+      // İzlenen video arka planda bu cihaza da kaydedilir; sonra internetsiz açılır.
+      if (!VideoGuide.playFromFile) VideoGuide.fetch(lang, section).ignore();
       return;
     }
+    if (!stale()) setState(() => _error = true);
+  }
+
+  /// Oynatıcıyı açar; açılamaz ya da takılırsa false döndürür (dönen halka sonsuza dek kalmaz).
+  Future<bool> _start(VideoPlayerController c) async {
+    final lang = _lang;
     try {
-      await c.initialize();
-      if (!mounted) {
-        await c.dispose();
-        return;
+      await c.initialize().timeout(const Duration(seconds: 25));
+      if (!c.value.isInitialized || c.value.hasError || c.value.duration == Duration.zero) {
+        throw StateError('açılamadı');
       }
-      c.addListener(() {
-        if (mounted) setState(() {});
-      });
-      await c.play();
-      setState(() => _c = c);
     } catch (_) {
-      await c.dispose();
-      if (mounted) setState(() => _error = true);
+      unawaited(c.dispose().catchError((_) {}));
+      return false;
     }
+    if (!mounted || lang != _lang) {
+      await c.dispose();
+      return true;
+    }
+    c.addListener(() {
+      if (mounted) setState(() {});
+    });
+    setState(() => _c = c);
+    await c.play();
+    return true;
   }
 
   @override
   void dispose() {
+    VideoGuide.watching--;
     _c?.dispose();
     super.dispose();
   }
