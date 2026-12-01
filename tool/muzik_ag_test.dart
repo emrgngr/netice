@@ -6,6 +6,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:netice/core/music.dart';
+import 'package:netice/core/net_proxy.dart';
 
 bool _isMp3(List<int> b) =>
     b.length > 3 && ((b[0] == 0x49 && b[1] == 0x44 && b[2] == 0x33) || (b[0] == 0xFF && (b[1] & 0xE0) == 0xE0));
@@ -48,4 +49,22 @@ void main() {
     expect(m.playlists.single.trackIds.length, n);
   }, skip: const String.fromEnvironment('COMMONS').isNotEmpty ? false : 'Wikimedia bu ortamdan erişilemiyor; CI\'da COMMONS=1 ile çalışır',
       timeout: const Timeout(Duration(minutes: 5)));
+
+  test('uygulamayla gelen kök sertifikalar Wikimedia ve GitHub için yeter (Windows)', () async {
+    final ctx = SystemProxy.contextWithRoots(File('assets/certs/mozilla_roots.pem').readAsStringSync(), system: false);
+    final c = HttpClient(context: ctx);
+    for (final u in [
+      'https://commons.wikimedia.org/w/api.php?action=query&format=json&meta=siteinfo',
+      'https://upload.wikimedia.org/',
+      '${MusicService.baseUrl}/muzik.json',
+    ]) {
+      final req = await c.getUrl(Uri.parse(u));
+      req.headers.set('User-Agent', 'NeticeApp/1.0 (https://www.neticeoptik.com)');
+      final res = await req.close();
+      await res.drain<void>();
+      // ignore: avoid_print
+      print('$u -> ${res.statusCode}');
+    }
+    c.close();
+  }, skip: const String.fromEnvironment('COMMONS').isNotEmpty ? false : 'yalnız CI', timeout: const Timeout(Duration(minutes: 2)));
 }
