@@ -82,4 +82,16 @@ void main() {
     expect(AppStore.groupKey('9-İ'), AppStore.groupKey('9I'));
     expect(AppStore.groupKey('İ'), 'I');
   });
+
+  test('listede başında sıfırla yazılmış numara (0023330353) da eşleşir', () {
+    final e = exam('İ');
+    final store = AppStore()
+      ..students.addAll([
+        Student(id: 's1', firstName: 'Ali', lastName: 'Kaya', number: '0023330353', className: 'İ'),
+        Student(id: 's2', firstName: 'Can', lastName: 'Öz', number: '000023330354', className: 'İ'),
+      ])
+      ..exams.add(e);
+    expect(store.addScan(e, readWith('0023330353')).studentId, 's1');
+    expect(AppStore.numberDistance('00233303?4', '000023330354'), 0);
+  });
 }

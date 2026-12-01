@@ -45,3 +45,4 @@ void main() {
     expect(byId[st.sheetsOf('ec').single.studentId]!.className, 'C');
   });
 }
+

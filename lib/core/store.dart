@@ -1853,7 +1853,8 @@ class AppStore extends ChangeNotifier {
   /// Okunan numara ile öğrenci numarası arasındaki rakam farkı; numara
   /// karşılaştırılamıyorsa null.
   static int? numberDistance(String read, String number) {
-    final digits = number.replaceAll(RegExp(r'\D'), '');
+    // Listede numara başında sıfırlarla yazılmış olabilir (0023330001).
+    final digits = number.replaceAll(RegExp(r'\D'), '').replaceFirst(RegExp(r'^0+(?=\d)'), '');
     if (digits.isEmpty || digits.length > read.length) return null;
     final n = digits.padLeft(read.length, '0');
     var d = 0;
