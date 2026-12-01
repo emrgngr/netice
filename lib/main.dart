@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'core/net_proxy.dart';
 import 'bank/bank_store.dart';
 import 'core/ad_admin.dart';
 import 'core/ads.dart';
@@ -18,6 +19,8 @@ import 'ui/theme.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+  // Windows'ta sistemin vekil sunucu ayarı ağ isteklerine uygulanır.
+  SystemProxy.init();
   final store = AppStore();
   L10n.use(null);
   runApp(NeticeApp(store: store));

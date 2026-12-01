@@ -602,9 +602,33 @@ class MusicService extends ChangeNotifier {
       'viextmetadatafilter': 'LicenseShortName|LicenseUrl|Artist|ObjectName',
       'origin': '*',
     });
-    final r = await http.get(uri, headers: _headers).timeout(const Duration(seconds: 30));
-    if (r.statusCode != 200) throw HttpException('HTTP ${r.statusCode}');
-    return parseCommonsSearch(utf8.decode(r.bodyBytes));
+    // Yavaş ya da kesik bağlantıda ikinci deneme daha küçük bir yanıtla yapılır.
+    Object? last;
+    for (final (n, wait) in [(limit, 30), (min(limit, 15), 60)]) {
+      try {
+        final u = uri.replace(queryParameters: {...uri.queryParameters, 'gsrlimit': '$n'});
+        final r = await http.get(u, headers: _headers).timeout(Duration(seconds: wait));
+        if (r.statusCode != 200) throw HttpException('HTTP ${r.statusCode}');
+        return parseCommonsSearch(utf8.decode(r.bodyBytes));
+      } catch (e) {
+        last = e;
+      }
+    }
+    lastSearchError = describeNetError(last);
+    throw last ?? const HttpException('arama');
+  }
+
+  /// Son arama hatasının kısa açıklaması (ekranda küçük yazıyla gösterilir;
+  /// kullanıcı ekran görüntüsü gönderdiğinde nedeni anlaşılsın).
+  String? lastSearchError;
+
+  static String describeNetError(Object? e) {
+    if (e == null) return '';
+    if (e is TimeoutException) return 'timeout';
+    if (e is HandshakeException || e is TlsException) return 'TLS: ${e.toString().split('\n').first}';
+    if (e is SocketException) return 'Socket: ${e.osError?.message ?? e.message}'.trim();
+    final s = e.toString().split('\n').first;
+    return s.length > 160 ? s.substring(0, 160) : s;
   }
 
   /// Commons arama yanıtını parçalara çevirir (testte örnek yanıtla denenir).
