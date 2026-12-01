@@ -76,6 +76,17 @@ Future<Uint8List> buildBookletPdf(
   int? examCode,
 }) async {
   final o = plan.options;
+  // Sorunun kaynağı (not adı, bölüm, cümle); seçeneğe göre, yoksa boş.
+  String srcOf(BankQuestion q) => (q.parent ?? q).sourceLabel(o.keySource);
+  pw.Widget srcLine(String s, double size) => pw.Padding(
+        padding: const pw.EdgeInsets.only(top: 2),
+        child: pw.RichText(
+          text: pw.TextSpan(children: [
+            pw.TextSpan(text: '${tr('Kaynak')}: ', style: pw.TextStyle(fontSize: size, fontWeight: pw.FontWeight.bold, color: _muted)),
+            pw.TextSpan(text: s, style: pw.TextStyle(fontSize: size, color: _muted)),
+          ]),
+        ),
+      );
   final kids = o.kids;
   if (kids || (o.coverPage && o.coverDesign == CoverDesign.kids)) useKidTheme(o.kidTheme);
   // Kitapçıkta ayrıca yazı tipi seçildiyse o, yoksa Kurum bilgilerindeki yazı tipi.
@@ -462,6 +473,7 @@ Future<Uint8List> buildBookletPdf(
                 padding: const pw.EdgeInsets.only(top: 3),
                 child: pw.Text(g.solution.trim(), style: pw.TextStyle(fontSize: fs - 1, color: _ink)),
               ),
+            if (withAnswer && srcOf(g).isNotEmpty) srcLine(srcOf(g), fs - 2),
             if (o.showTopic && g.topicLabel.isNotEmpty)
               pw.Padding(
                 padding: const pw.EdgeInsets.only(top: 2),
@@ -531,6 +543,7 @@ Future<Uint8List> buildBookletPdf(
                       child: pw.Text(q.solution.trim(), style: pw.TextStyle(fontSize: fs - 1, color: _ink)),
                     ),
                   if (q.solutionImageId != null) imageBox(q.solutionImageId, inner, math.max(80, maxH - 60)),
+                  if (srcOf(q).isNotEmpty) srcLine(srcOf(q), fs - 2),
                 ],
                 if (o.showTopic && q.topicLabel.isNotEmpty)
                   pw.Padding(
@@ -1139,6 +1152,16 @@ Future<Uint8List> buildBookletPdf(
     final bold = cell.copyWith(fontWeight: pw.FontWeight.bold);
     final head = pw.TextStyle(fontSize: 8, fontWeight: pw.FontWeight.bold, color: PdfColors.white);
     pw.Widget pad(pw.Widget w) => pw.Padding(padding: const pw.EdgeInsets.symmetric(horizontal: 4, vertical: 3), child: w);
+    // Açıklama hücresi: çözüm ve (seçildiyse) sorunun nottaki kaynağı.
+    pw.Widget explain(BankQuestion q) {
+      final sol = (q.parent ?? q).solution.trim();
+      final src = srcOf(q);
+      if (src.isEmpty) return pw.Text(sol.isEmpty ? '—' : sol, style: cell);
+      return pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+        if (sol.isNotEmpty) pw.Text(sol, style: cell),
+        srcLine(src, 7),
+      ]);
+    }
     pw.Widget sectionTitle(String t) => pw.Padding(
           padding: const pw.EdgeInsets.only(top: 12, bottom: 5),
           child: pw.Text(SchoolInfo.upper(t), style: pw.TextStyle(fontSize: 10, fontWeight: pw.FontWeight.bold, color: _ink)),
@@ -1294,7 +1317,7 @@ Future<Uint8List> buildBookletPdf(
                   pad(pw.Text(tr('Zorluk'), style: head)),
                   pad(pw.Text(byOutcome ? tr('Alt konu') : tr('Konu'), style: head)),
                   for (final w in others) pad(pw.Text(tr('{0} kit. no', [w.letter]), style: head)),
-                  pad(pw.Text(tr('Dayanak / kısa açıklama'), style: head)),
+                  pad(pw.Text(o.keySource == KeySource.off ? tr('Dayanak / kısa açıklama') : tr('Açıklama ve kaynak'), style: head)),
                 ],
               ),
               for (final p in qs)
@@ -1304,7 +1327,7 @@ Future<Uint8List> buildBookletPdf(
                   pad(pw.Text(p.question.difficulty.label, style: cell)),
                   pad(pw.Text(topicCell(p.question), style: cell)),
                   for (final w in others) pad(pw.Text('${noIn(w, p.question) ?? '—'}', style: cell, textAlign: pw.TextAlign.center)),
-                  pad(pw.Text(p.question.solution.trim().isEmpty ? '—' : p.question.solution.trim(), style: cell)),
+                  pad(explain(p.question)),
                 ]),
             ],
           ),
@@ -1334,7 +1357,7 @@ Future<Uint8List> buildBookletPdf(
                   pad(pw.Text(tr('Puan'), style: head)),
                   pad(pw.Text(tr('Konu'), style: head)),
                   pad(pw.Text(tr('Beklenen cevap'), style: head)),
-                  pad(pw.Text(tr('Dayanak / kısa açıklama'), style: head)),
+                  pad(pw.Text(o.keySource == KeySource.off ? tr('Dayanak / kısa açıklama') : tr('Açıklama ve kaynak'), style: head)),
                 ]),
                 for (var i = 0; i < plan.openMaster.length; i++)
                   pw.TableRow(decoration: pw.BoxDecoration(color: i.isOdd ? _soft : PdfColors.white), children: [
@@ -1342,7 +1365,7 @@ Future<Uint8List> buildBookletPdf(
                     pad(pw.Text(_fmt(plan.openPoints[i]), style: cell, textAlign: pw.TextAlign.center)),
                     pad(pw.Text(topicCell(plan.openMaster[i]), style: cell)),
                     pad(pw.Text(plan.openMaster[i].answerText.trim().isEmpty ? '—' : plan.openMaster[i].answerText.trim(), style: cell)),
-                    pad(pw.Text(plan.openMaster[i].solution.trim().isEmpty ? '—' : plan.openMaster[i].solution.trim(), style: cell)),
+                    pad(explain(plan.openMaster[i])),
                   ]),
               ],
             ),

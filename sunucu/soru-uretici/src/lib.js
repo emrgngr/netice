@@ -130,6 +130,7 @@ Rules:
 - For each question give "topic": the specific sub-topic or learning outcome it tests, as a short phrase (2–8 words) taken from the note's own headings or terms, so a teacher can group the answer key by topic.
 - Write the solution as a short explanation (1–3 sentences) of why the correct choice is right, in the same language. Start it with the basis in the note when there is one (article/section number, rule, law, formula or definition, e.g. "m.7:", "Newton's 2nd law:"), and say briefly why the main distractor is wrong when that helps.
 - Spread the correct answers evenly over the choice positions across the whole set.
+- For each question give its source in the note, so the teacher can show it in the answer key: "source_quote" is the sentence (or at most two consecutive sentences) of the note that the correct answer rests on, copied EXACTLY as written in the note (same words, same language, no paraphrase, at most 300 characters); "source_section" is the heading of the note section that sentence is under, copied exactly (empty if the note has no headings); "source_image" is the 1-based number of the note image the question is based on, or 0 if it is based on the text. If the question comes from an image and the image has no copyable sentence, "source_quote" is empty.
 - Use plain text. For formulas use ordinary characters (x², √, π, ≤, →); no LaTeX, no Markdown.
 - Do not put choice letters (A), B) …) inside the choice texts.
 
@@ -330,7 +331,7 @@ export function outputSchema() {
         items: {
           type: "object",
           additionalProperties: false,
-          required: ["type", "text", "topic", "choices", "correct_index", "answer", "items", "item_keys", "difficulty", "solution"],
+          required: ["type", "text", "topic", "choices", "correct_index", "answer", "items", "item_keys", "difficulty", "solution", "source_quote", "source_section", "source_image"],
           properties: {
             type: { type: "string", enum: TYPES },
             text: { type: "string" },
@@ -342,6 +343,9 @@ export function outputSchema() {
             item_keys: { type: "array", items: { type: "integer" } },
             difficulty: { type: "string", enum: ["easy", "medium", "hard"] },
             solution: { type: "string" },
+            source_quote: { type: "string" },
+            source_section: { type: "string" },
+            source_image: { type: "integer" },
           },
         },
       },
@@ -414,6 +418,10 @@ export function cleanOutput(parsed, req) {
       item_keys: itemKeys,
       difficulty: ["easy", "medium", "hard"].includes(q.difficulty) ? q.difficulty : "medium",
       solution: str(q?.solution, 2000),
+      source_quote: str(q?.source_quote, 400),
+      source_section: str(q?.source_section, 200),
+      source_image:
+        Number.isInteger(q?.source_image) && q.source_image > 0 && q.source_image <= (req.note?.images?.length ?? 0) ? q.source_image : 0,
     });
     if (out.length >= req.count) break;
   }

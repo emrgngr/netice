@@ -230,6 +230,19 @@ class BankQuestion {
   /// Kaynak notu (ör. "Kendi notlarım, s. 12").
   final String source;
 
+  /// Sorunun üretildiği kütüphane notu (yoksa null).
+  final String? noteId;
+
+  /// Notta sorunun dayandığı bölüm başlığı (ör. "2. Newton'un Yasaları").
+  final String sourceSection;
+
+  /// Notta sorunun dayandığı cümle(ler), nottan aynen alıntı.
+  final String sourceQuote;
+
+  /// Soru notun bir görselinden (sayfa, fotoğraf) üretildiyse görselin
+  /// sırası (1'den başlar); 0 = metinden.
+  final int sourceImage;
+
   /// Önerilen puan (kitapçıkta değiştirilebilir).
   final double points;
 
@@ -285,6 +298,10 @@ class BankQuestion {
     this.solutionImageId,
     this.tags = const [],
     this.source = '',
+    this.noteId,
+    this.sourceSection = '',
+    this.sourceQuote = '',
+    this.sourceImage = 0,
     this.points = 1,
     this.answerLines = 4,
     this.items = const [],
@@ -323,6 +340,29 @@ class BankQuestion {
   int get opticalRows => type.grouped ? items.length : (type.optical ? 1 : 0);
 
   bool get hasImage => imageId != null;
+
+  /// Kaynak bilgisi var mı (cevap anahtarında gösterilebilir mi)?
+  bool get hasSourceInfo =>
+      source.trim().isNotEmpty || sourceSection.trim().isNotEmpty || sourceQuote.trim().isNotEmpty || sourceImage > 0;
+
+  /// Cevap anahtarında basılacak kaynak metni ([detail] ne kadar ayrıntı).
+  /// Bilgi yoksa boş döner.
+  String sourceLabel(KeySource detail) {
+    if (detail == KeySource.off) return '';
+    final parts = <String>[
+      if (source.trim().isNotEmpty) source.trim(),
+      if (detail.index >= KeySource.section.index && sourceSection.trim().isNotEmpty && sourceSection.trim() != source.trim())
+        sourceSection.trim(),
+      if (detail.index >= KeySource.section.index && sourceImage > 0) tr('{0}. görsel', [sourceImage]),
+    ];
+    var out = parts.join(' › ');
+    final quote = sourceQuote.trim();
+    if (detail == KeySource.quote && quote.isNotEmpty) {
+      out = out.isEmpty ? '“$quote”' : '$out: “$quote”';
+    }
+    return out;
+  }
+
   bool get hasSolution => solution.trim().isNotEmpty || solutionImageId != null;
 
   /// Şıklar yazıyla verilmiş mi (karıştırılabilir mi)?
@@ -353,7 +393,9 @@ class BankQuestion {
 
   /// Bütün alanları içinde arama için tek satır.
   String get searchText =>
-      [subject, grade, topic, outcome, text, ...choices, ...items, answerText, solution, ...tags, source].join(' ').toLowerCase();
+      [subject, grade, topic, outcome, text, ...choices, ...items, answerText, solution, ...tags, source, sourceSection, sourceQuote]
+          .join(' ')
+          .toLowerCase();
 
   /// Bu soru kullanılabilir durumda mı (çoktan seçmelide cevap seçilmiş mi)?
   bool get complete => switch (type) {
@@ -475,6 +517,11 @@ class BankQuestion {
     bool clearSolutionImage = false,
     List<String>? tags,
     String? source,
+    String? noteId,
+    bool clearNote = false,
+    String? sourceSection,
+    String? sourceQuote,
+    int? sourceImage,
     double? points,
     int? answerLines,
     List<String>? items,
@@ -508,6 +555,10 @@ class BankQuestion {
         solutionImageId: clearSolutionImage ? null : (solutionImageId ?? this.solutionImageId),
         tags: tags ?? this.tags,
         source: source ?? this.source,
+        noteId: clearNote ? null : (noteId ?? this.noteId),
+        sourceSection: sourceSection ?? this.sourceSection,
+        sourceQuote: sourceQuote ?? this.sourceQuote,
+        sourceImage: sourceImage ?? this.sourceImage,
         points: points ?? this.points,
         answerLines: answerLines ?? this.answerLines,
         items: items ?? this.items,
@@ -541,6 +592,10 @@ class BankQuestion {
         if (solutionImageId != null) 'solutionImageId': solutionImageId,
         if (tags.isNotEmpty) 'tags': tags,
         if (source.isNotEmpty) 'source': source,
+        if (noteId != null) 'noteId': noteId,
+        if (sourceSection.isNotEmpty) 'sourceSection': sourceSection,
+        if (sourceQuote.isNotEmpty) 'sourceQuote': sourceQuote,
+        if (sourceImage > 0) 'sourceImage': sourceImage,
         'points': points,
         'answerLines': answerLines,
         if (items.isNotEmpty) 'items': items,
@@ -574,6 +629,10 @@ class BankQuestion {
         solutionImageId: j['solutionImageId'] as String?,
         tags: (j['tags'] as List?)?.cast<String>() ?? const [],
         source: j['source'] as String? ?? '',
+        noteId: j['noteId'] as String?,
+        sourceSection: j['sourceSection'] as String? ?? '',
+        sourceQuote: j['sourceQuote'] as String? ?? '',
+        sourceImage: (j['sourceImage'] as num?)?.toInt() ?? 0,
         points: (j['points'] as num?)?.toDouble() ?? 1,
         answerLines: j['answerLines'] as int? ?? 4,
         items: (j['items'] as List?)?.cast<String>() ?? const [],
@@ -935,6 +994,28 @@ enum PaperSize {
 }
 
 /// Kitapçık oluştururken seçilebilen her ayar.
+/// Cevap anahtarında soruların kaynağı ne kadar ayrıntılı gösterilsin?
+enum KeySource {
+  /// Gösterilmez.
+  off,
+
+  /// Yalnız kaynak (not adı).
+  note,
+
+  /// Not adı ve notun bölümü (başlık, görsel sırası).
+  section,
+
+  /// Not adı, bölüm ve sorunun dayandığı cümle (alıntı).
+  quote;
+
+  String get label => switch (this) {
+        KeySource.off => tr('Gösterme'),
+        KeySource.note => tr('Yalnız not adı'),
+        KeySource.section => tr('Not adı ve bölüm'),
+        KeySource.quote => tr('Not adı, bölüm ve cümle'),
+      };
+}
+
 class BookletOptions {
   // — Başlık ve kapak
   final String title;
@@ -985,6 +1066,9 @@ class BookletOptions {
 
   /// Her sorunun altında konusu (küçük, gri) yazsın mı?
   final bool showTopic;
+
+  /// Cevap anahtarında (ve çözümlü kitapçıkta) her sorunun kaynağı.
+  final KeySource keySource;
 
   /// Şıklar yan yana mı (kısa şıklarda) yoksa alt alta mı?
   final bool compactChoices;
@@ -1063,6 +1147,7 @@ class BookletOptions {
     this.questionRule = false,
     this.showPoints = false,
     this.showTopic = false,
+    this.keySource = KeySource.quote,
     this.compactChoices = true,
     this.nextPageHint = true,
     this.sectionHeaders = true,
@@ -1111,6 +1196,7 @@ class BookletOptions {
     bool? questionRule,
     bool? showPoints,
     bool? showTopic,
+    KeySource? keySource,
     bool? compactChoices,
     bool? nextPageHint,
     bool? sectionHeaders,
@@ -1154,6 +1240,7 @@ class BookletOptions {
         questionRule: questionRule ?? this.questionRule,
         showPoints: showPoints ?? this.showPoints,
         showTopic: showTopic ?? this.showTopic,
+        keySource: keySource ?? this.keySource,
         compactChoices: compactChoices ?? this.compactChoices,
         nextPageHint: nextPageHint ?? this.nextPageHint,
         sectionHeaders: sectionHeaders ?? this.sectionHeaders,
@@ -1198,6 +1285,7 @@ class BookletOptions {
         'questionRule': questionRule,
         'showPoints': showPoints,
         'showTopic': showTopic,
+        'keySource': keySource.name,
         'compactChoices': compactChoices,
         'nextPageHint': nextPageHint,
         'sectionHeaders': sectionHeaders,
@@ -1245,6 +1333,7 @@ class BookletOptions {
       questionRule: v('questionRule', d.questionRule),
       showPoints: v('showPoints', d.showPoints),
       showTopic: v('showTopic', d.showTopic),
+      keySource: KeySource.values.asNameMap()[j['keySource']] ?? d.keySource,
       compactChoices: v('compactChoices', d.compactChoices),
       nextPageHint: v('nextPageHint', d.nextPageHint),
       sectionHeaders: v('sectionHeaders', d.sectionHeaders),

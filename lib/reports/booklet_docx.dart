@@ -296,13 +296,25 @@ Uint8List buildBookletDocx(
     d.para(d.run(SchoolInfo.upper(tr('Cevap anahtarı')), bold: true, size: fs + 2), pageBreakBefore: true, after: 120);
     for (final v in chosen) {
       if (multi) d.para(d.run(tr('{0} kitapçığı', [v.letter]), bold: true), before: 80, after: 40);
+      // Seçildiyse her sorunun nottaki kaynağı (not adı, bölüm, cümle).
+      String src(BankQuestion q) => (q.parent ?? q).sourceLabel(o.keySource);
+      final withSrc = o.keySource != KeySource.off && [...v.test, ...v.open].any((p) => src(p.question).isNotEmpty);
       final rows = <List<String>>[
-        [tr('Soru'), tr('Cevap'), tr('Konu')],
+        [tr('Soru'), tr('Cevap'), tr('Konu'), if (withSrc) tr('Kaynak')],
         for (final p in v.test)
-          ['${p.no}', (p.printedCorrect.toList()..sort()).map(_letter).join('/'), p.question.topicLabel],
-        for (final p in v.open) ['K${p.no}', p.question.answerLabel, p.question.topicLabel],
+          [
+            '${p.no}',
+            (p.printedCorrect.toList()..sort()).map(_letter).join('/'),
+            p.question.topicLabel,
+            if (withSrc) src(p.question),
+          ],
+        for (final p in v.open) ['K${p.no}', p.question.answerLabel, p.question.topicLabel, if (withSrc) src(p.question)],
       ];
-      d.table(rows, header: true, widths: [textW ~/ 8, textW ~/ 4, textW * 5 ~/ 8]);
+      d.table(rows,
+          header: true,
+          widths: withSrc
+              ? [textW ~/ 10, textW ~/ 8, textW * 11 ~/ 40, textW - textW ~/ 10 - textW ~/ 8 - textW * 11 ~/ 40]
+              : [textW ~/ 8, textW ~/ 4, textW * 5 ~/ 8]);
     }
   }
   // Son bölüm özellikleri gövdenin sonunda.

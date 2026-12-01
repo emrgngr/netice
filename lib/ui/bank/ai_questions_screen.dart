@@ -724,6 +724,23 @@ class _DraftCard extends StatelessWidget {
                   style: TextStyle(fontSize: 13, color: muted, height: 1.4),
                 ),
               ],
+              // Sorunun nottaki kaynağı: bölüm ve dayandığı cümle.
+              if (q.sourceLabel(KeySource.quote) case final src when src.isNotEmpty) ...[
+                const SizedBox(height: 8),
+                Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Icon(Icons.format_quote_rounded, size: 18, color: muted),
+                  const SizedBox(width: 6),
+                  Expanded(
+                    child: Text.rich(
+                      TextSpan(children: [
+                        TextSpan(text: '${tr('Kaynak')}: ', style: const TextStyle(fontWeight: FontWeight.w700)),
+                        TextSpan(text: src),
+                      ]),
+                      style: TextStyle(fontSize: 12.5, color: muted, height: 1.4),
+                    ),
+                  ),
+                ]),
+              ],
             ]),
           ),
         ]),
