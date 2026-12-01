@@ -32,6 +32,8 @@ jobs:
     name: Mac uygulaması (Mac App Store)
     runs-on: macos-latest
     env:
+      # Commit mesajında [yalniz-durum] varsa yalnız App Store kaydının durumu yazılır, derleme yapılmaz.
+      YALNIZ_DURUM: ${{ contains(github.event.head_commit.message, '[yalniz-durum]') }}
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
@@ -57,11 +59,13 @@ jobs:
           echo "## Mac App Store" >> "$GITHUB_STEP_SUMMARY"
           MAC_VERSION=$(grep '^version:' pubspec.yaml | sed 's/version: *//;s/+.*//') python3 tool/mac_imza.py kontrol
       - uses: subosito/flutter-action@v2
+        if: env.YALNIZ_DURUM != 'true'
         with:
           flutter-version: 3.50.0
           channel: stable
           cache: true
       - name: Flutter derlemesi
+        if: env.YALNIZ_DURUM != 'true'
         run: |
           flutter pub get
           flutter build macos --release --build-number=${{ github.run_number }} \
@@ -70,6 +74,7 @@ jobs:
             --dart-define=GOOGLE_DESKTOP_CLIENT_ID=${{ secrets.GOOGLE_DESKTOP_CLIENT_ID }} \
             --dart-define=GOOGLE_DESKTOP_CLIENT_SECRET=${{ secrets.GOOGLE_DESKTOP_CLIENT_SECRET }}
       - name: Sertifikalar ve profil (App Store Connect API)
+        if: env.YALNIZ_DURUM != 'true'
         run: |
           python3 tool/mac_imza.py hazirla
           D=build/imza-mac
@@ -96,6 +101,7 @@ jobs:
           echo "INSTALLER_IDENTITY=$INST" >> "$GITHUB_ENV"
           python3 tool/mac_imza.py runner
       - name: Arşiv (imzalı)
+        if: env.YALNIZ_DURUM != 'true'
         run: |
           set -o pipefail
           xcodebuild -workspace macos/Runner.xcworkspace -scheme Runner -configuration Release \
@@ -104,6 +110,7 @@ jobs:
           test -d build/Netice.xcarchive
           codesign -dv --entitlements - build/Netice.xcarchive/Products/Applications/Netice.app 2>&1 | head -40
       - name: Kurulum paketi (.pkg)
+        if: env.YALNIZ_DURUM != 'true'
         run: |
           cat > build/ExportOptions.plist <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
@@ -124,18 +131,19 @@ jobs:
           ls -la build/pkg
           test -n "$(ls build/pkg/*.pkg)"
       - uses: actions/upload-artifact@v5
+        if: env.YALNIZ_DURUM != 'true'
         with:
           name: Netice-MacAppStore-PKG
           path: build/pkg/*.pkg
           compression-level: 0
       - name: App Store Connect'e yükle
-        if: github.event_name == 'push' || inputs.yukle
+        if: env.YALNIZ_DURUM != 'true' && (github.event_name == 'push' || inputs.yukle)
         run: |
           xcrun altool --upload-app --type macos -f build/pkg/*.pkg \
             --apiKey "$ASC_KID" --apiIssuer "$ASC_ISS"
           echo "- Derleme ${{ github.run_number }} App Store Connect'e yüklendi (işlenmesi 10–30 dk)." >> "$GITHUB_STEP_SUMMARY"
       - name: Mac App Store sayfasını doldur ve derlemeyi bağla
-        if: github.event_name == 'push' || inputs.yukle
+        if: env.YALNIZ_DURUM != 'true' && (github.event_name == 'push' || inputs.yukle)
         continue-on-error: true
         run: |
           export MAC_VERSION=$(grep '^version:' pubspec.yaml | sed 's/version: *//;s/+.*//')
