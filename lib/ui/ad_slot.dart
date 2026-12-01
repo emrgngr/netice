@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:io';
 import 'dart:math' as math;
+import 'dart:ui' as ui;
 
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
@@ -390,7 +391,13 @@ class _AdViewState extends State<AdView> {
     final media = switch (ad.type) {
       AdType.video =>
         adVideoSupported
-            ? _AdVideo(key: ValueKey('${ad.id}${file.path}'), file: file, loop: loopVideo, onEnd: onCycle ?? () {})
+            ? _AdVideo(
+                key: ValueKey('${ad.id}${file.path}${ad.videoSound}'),
+                file: file,
+                ad: ad,
+                loop: loopVideo && ad.videoLoop,
+                onEnd: onCycle ?? () {},
+              )
             : const SizedBox.shrink(),
       AdType.slider => AdSlider.files(
         files,
@@ -1245,11 +1252,18 @@ class _AdSliderState extends State<AdSlider> with SingleTickerProviderStateMixin
 
 /// Sessiz, kendiliğinden başlayan video. Ses düğmesiyle açılır; sayfa
 /// arkada kalınca durur.
+/// "#RRGGBB" → renk (hatalıysa siyah).
+Color adHexColor(String hex) {
+  final v = int.tryParse(hex.replaceFirst('#', ''), radix: 16);
+  return v == null || hex.length != 7 ? Colors.black : Color(0xFF000000 | v);
+}
+
 class _AdVideo extends StatefulWidget {
   final File file;
+  final Ad ad;
   final bool loop;
   final VoidCallback onEnd;
-  const _AdVideo({super.key, required this.file, required this.loop, required this.onEnd});
+  const _AdVideo({super.key, required this.file, required this.ad, required this.loop, required this.onEnd});
 
   @override
   State<_AdVideo> createState() => _AdVideoState();
@@ -1257,7 +1271,7 @@ class _AdVideo extends StatefulWidget {
 
 class _AdVideoState extends State<_AdVideo> {
   VideoPlayerController? _c;
-  bool _muted = true;
+  late bool _muted = !widget.ad.videoSound;
   bool _ended = false;
   bool _failed = false;
 
@@ -1271,7 +1285,7 @@ class _AdVideoState extends State<_AdVideo> {
     final c = VideoPlayerController.file(widget.file, videoPlayerOptions: VideoPlayerOptions(mixWithOthers: true));
     try {
       await c.initialize();
-      await c.setVolume(0);
+      await c.setVolume(_muted ? 0 : 1);
       await c.setLooping(widget.loop);
       if (!mounted) {
         await c.dispose();
@@ -1333,14 +1347,35 @@ class _AdVideoState extends State<_AdVideo> {
     if (c == null) {
       return const Center(child: SizedBox.square(dimension: 22, child: CircularProgressIndicator(strokeWidth: 2)));
     }
+    final ad = widget.ad;
+    final size = c.value.size.isEmpty ? const Size(16, 9) : c.value.size;
+    Widget video(BoxFit fit, {Alignment align = Alignment.center}) => ClipRect(
+      child: FittedBox(
+        fit: fit,
+        alignment: align,
+        clipBehavior: Clip.hardEdge,
+        child: SizedBox(width: size.width, height: size.height, child: VideoPlayer(c)),
+      ),
+    );
     return Stack(
       fit: StackFit.expand,
       children: [
-        FittedBox(
-          fit: BoxFit.cover,
-          clipBehavior: Clip.hardEdge,
-          child: SizedBox(width: c.value.size.width, height: c.value.size.height, child: VideoPlayer(c)),
-        ),
+        switch (ad.videoFit) {
+          VideoFit.cover => video(BoxFit.cover, align: Alignment(ad.videoFocus.x, ad.videoFocus.y)),
+          VideoFit.stretch => video(BoxFit.fill),
+          VideoFit.color => ColoredBox(color: adHexColor(ad.videoBg), child: video(BoxFit.contain)),
+          VideoFit.blur => Stack(
+            fit: StackFit.expand,
+            children: [
+              ImageFiltered(
+                imageFilter: ui.ImageFilter.blur(sigmaX: 18, sigmaY: 18, tileMode: TileMode.clamp),
+                child: video(BoxFit.cover),
+              ),
+              const ColoredBox(color: Color(0x33000000)),
+              video(BoxFit.contain),
+            ],
+          ),
+        },
         PositionedDirectional(
           end: 6,
           bottom: 6,

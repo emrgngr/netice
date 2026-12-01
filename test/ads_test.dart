@@ -41,6 +41,38 @@ void main() {
     expect(back[0].showsOn(AdPage.term), isFalse);
   });
 
+  test('video görünüm seçenekleri JSON\'a yazılır ve okunur', () {
+    const v = Ad(
+      id: 'v1',
+      type: AdType.video,
+      media: 'https://x/a.mp4',
+      videoFit: VideoFit.color,
+      videoFocus: VideoFocus.top,
+      videoBg: '#05875F',
+      videoSound: true,
+      videoLoop: false,
+    );
+    final j = v.toJson();
+    expect(j['videoYerlesim'], 'renkli');
+    expect(j['videoOdak'], 'ust');
+    expect(j['videoZemin'], '#05875F');
+    expect(j['sesli'], isTrue);
+    expect(j['tekrar'], isFalse);
+    final back = Ad.fromJson(jsonDecode(jsonEncode(j)) as Map<String, dynamic>)!;
+    expect(back.videoFit, VideoFit.color);
+    expect(back.videoFocus, VideoFocus.top);
+    expect(back.videoBg, '#05875F');
+    expect(back.videoSound, isTrue);
+    expect(back.videoLoop, isFalse);
+    // Varsayılanlar yazılmaz; eski kayıtlar varsayılanla okunur.
+    final d = const Ad(id: 'v2', type: AdType.video, media: 'https://x/b.mp4').toJson();
+    expect(d.keys.where((k) => k.startsWith('video') || k == 'sesli' || k == 'tekrar'), isEmpty);
+    final old = Ad.fromJson(d)!;
+    expect(old.videoFit, VideoFit.cover);
+    expect(old.videoLoop, isTrue);
+    expect(Ad.fromJson({...d, 'videoZemin': 'kirmizi', 'videoYerlesim': 'renkli'})!.videoBg, '#000000');
+  });
+
   test('slider: her görselin kendi bağlantısı', () {
     const ad = Ad(
       id: 's2',

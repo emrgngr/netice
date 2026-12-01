@@ -97,6 +97,29 @@ void main() {
       }
     }
 
+    // Video görünüm seçenekleri.
+    for (final (size, label) in [(const Size(390, 2000), 'telefon'), (const Size(1280, 1500), 'bilgisayar')]) {
+      await _shot(
+        tester,
+        _themed(
+          store,
+          AdEditScreen(
+            ad: const Ad(
+              id: 'vid',
+              name: 'Deneme video',
+              type: AdType.video,
+              media: 'https://x/v.mp4',
+              videoFit: VideoFit.color,
+            ),
+          ),
+        ),
+        size,
+        'video_secenekleri_$label',
+      );
+      expect(find.text('Videonun alana yerleşimi'), findsOneWidget);
+      expect(find.text('Zemin rengi'), findsOneWidget);
+    }
+
     // Çıkarma ve sıralama.
     tester.view.physicalSize = const Size(390, 1400) * 2;
     await tester.pumpWidget(_themed(store, AdEditScreen(ad: ad([src[0], src[1], src[2]]))));

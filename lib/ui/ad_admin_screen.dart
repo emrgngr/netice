@@ -1027,6 +1027,13 @@ class _AdEditScreenState extends State<AdEditScreen> {
   late RangeValues _hours = RangeValues((widget.ad?.hourFrom ?? 0).toDouble(), (widget.ad?.hourTo ?? 24).toDouble());
   late final Set<int> _weekdays = {...?widget.ad?.weekdays};
   late bool _draft = widget.ad?.draft ?? false;
+  late VideoFit _videoFit = widget.ad?.videoFit ?? VideoFit.cover;
+  late VideoFocus _videoFocus = widget.ad?.videoFocus ?? VideoFocus.center;
+  late String _videoBg = widget.ad?.videoBg ?? '#000000';
+  late bool _videoSound = widget.ad?.videoSound ?? false;
+  late bool _videoLoop = widget.ad?.videoLoop ?? true;
+
+  static const _bgColors = ['#000000', '#FFFFFF', '#0F1B3D', '#05875F', '#E8613C', '#F2B33D', '#6C3FC5', '#1E88E5'];
   bool _loading = false;
 
   static const _ctaIdeas = ['Hemen al', 'İncele', 'Sipariş ver', 'İndir', 'Fırsatı yakala'];
@@ -1131,13 +1138,203 @@ class _AdEditScreenState extends State<AdEditScreen> {
     );
   }
 
+  /// Video görünüm seçenekleri: alana yerleşim (örnek şemalarla), kırpma odağı,
+  /// zemin rengi, ses ve tekrar.
+  Widget _videoOptions(Color muted) {
+    final slotRatio = _format == AdFormat.card ? 16 / 9 : 5.0;
+    // Şemada dikey (9:16) bir video, seçilen alana nasıl yerleşir.
+    Widget sketch(VideoFit f) {
+      const vid = Color(0xFF1E88E5);
+      Widget clip(Widget c) => ClipRRect(borderRadius: BorderRadius.circular(6), child: c);
+      final frame = switch (f) {
+        VideoFit.cover => Container(
+          color: vid,
+          child: const Center(child: Icon(Icons.play_arrow_rounded, color: Colors.white, size: 18)),
+        ),
+        VideoFit.stretch => Container(
+          color: vid,
+          child: Transform.scale(
+            scaleX: 1.6,
+            child: const Center(child: Icon(Icons.play_arrow_rounded, color: Colors.white, size: 18)),
+          ),
+        ),
+        VideoFit.blur || VideoFit.color => Container(
+          color: f == VideoFit.blur ? vid.withValues(alpha: 0.35) : adHexColor(_videoBg),
+          alignment: Alignment.center,
+          child: AspectRatio(
+            aspectRatio: 9 / 16,
+            child: Container(
+              color: vid,
+              child: const Center(child: Icon(Icons.play_arrow_rounded, color: Colors.white, size: 14)),
+            ),
+          ),
+        ),
+      };
+      return clip(AspectRatio(aspectRatio: slotRatio, child: frame));
+    }
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const Text('Videonun alana yerleşimi', style: TextStyle(fontWeight: FontWeight.w700)),
+        const SizedBox(height: 4),
+        Text(
+          'Reklam alanı ${_format == AdFormat.card ? 'yatay (16:9)' : 'şerit (5:1)'}. Dikey (9:16), kare (1:1), 4:5 '
+          'ya da başka oranlı videolar için aşağıdan seçin; örnekler dikey bir videoyu gösterir.',
+          style: TextStyle(color: muted, fontSize: 12),
+        ),
+        const SizedBox(height: 8),
+        LayoutBuilder(
+          builder: (context, c) {
+            final cols = c.maxWidth >= 640 ? 4 : 2;
+            final w = (c.maxWidth - (cols - 1) * 8) / cols;
+            return Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (final f in VideoFit.values)
+                  InkWell(
+                    borderRadius: BorderRadius.circular(12),
+                    onTap: () => setState(() => _videoFit = f),
+                    child: Container(
+                      width: w,
+                      padding: const EdgeInsets.all(6),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                        color: f == _videoFit ? NColors.emerald.withValues(alpha: 0.12) : null,
+                        border: Border.all(
+                          color: f == _videoFit ? NColors.emerald : muted.withValues(alpha: 0.3),
+                          width: f == _videoFit ? 2 : 1,
+                        ),
+                      ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          sketch(f),
+                          const SizedBox(height: 5),
+                          Row(
+                            children: [
+                              if (f == _videoFit) ...[
+                                const Icon(Icons.check_circle_rounded, size: 15, color: NColors.emerald),
+                                const SizedBox(width: 3),
+                              ],
+                              Expanded(
+                                child: Text(
+                                  f.label,
+                                  maxLines: 2,
+                                  style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12.5),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+              ],
+            );
+          },
+        ),
+        const SizedBox(height: 6),
+        Text(_videoFit.detail, style: TextStyle(color: muted, fontSize: 12)),
+        if (_videoFit == VideoFit.cover) ...[
+          const SizedBox(height: 12),
+          const Text('Kırpılınca görünür kalacak kısım', style: TextStyle(fontWeight: FontWeight.w700)),
+          const SizedBox(height: 6),
+          Wrap(
+            spacing: 6,
+            runSpacing: 4,
+            children: [
+              for (final v in VideoFocus.values)
+                ChoiceChip(
+                  label: Text(v.label),
+                  selected: v == _videoFocus,
+                  onSelected: (_) => setState(() => _videoFocus = v),
+                ),
+            ],
+          ),
+        ],
+        if (_videoFit == VideoFit.color) ...[
+          const SizedBox(height: 12),
+          const Text('Zemin rengi', style: TextStyle(fontWeight: FontWeight.w700)),
+          const SizedBox(height: 6),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              for (final hex in _bgColors)
+                Tooltip(
+                  message: hex,
+                  child: InkResponse(
+                    onTap: () => setState(() => _videoBg = hex),
+                    child: Container(
+                      width: 34,
+                      height: 34,
+                      decoration: BoxDecoration(
+                        color: adHexColor(hex),
+                        shape: BoxShape.circle,
+                        border: Border.all(
+                          color: hex == _videoBg ? NColors.emerald : muted.withValues(alpha: 0.4),
+                          width: hex == _videoBg ? 3 : 1,
+                        ),
+                      ),
+                      child: hex == _videoBg
+                          ? Icon(
+                              Icons.check_rounded,
+                              size: 18,
+                              color: adHexColor(hex).computeLuminance() > 0.5 ? Colors.black : Colors.white,
+                            )
+                          : null,
+                    ),
+                  ),
+                ),
+              SizedBox(
+                width: 120,
+                child: TextFormField(
+                  key: ValueKey('zemin/$_videoBg'),
+                  initialValue: _videoBg,
+                  decoration: const InputDecoration(
+                    isDense: true,
+                    labelText: 'Renk kodu',
+                    border: OutlineInputBorder(),
+                  ),
+                  onFieldSubmitted: (v) {
+                    final t = v.trim().startsWith('#') ? v.trim() : '#${v.trim()}';
+                    if (RegExp(r'^#[0-9A-Fa-f]{6}$').hasMatch(t)) setState(() => _videoBg = t.toUpperCase());
+                  },
+                ),
+              ),
+            ],
+          ),
+        ],
+        const SizedBox(height: 8),
+        SwitchListTile(
+          contentPadding: EdgeInsets.zero,
+          value: _videoSound,
+          onChanged: (v) => setState(() => _videoSound = v),
+          title: const Text('Sesli başlasın'),
+          subtitle: const Text('Kapalıyken sessiz başlar; kullanıcı ses düğmesiyle açar (önerilen).'),
+        ),
+        SwitchListTile(
+          contentPadding: EdgeInsets.zero,
+          value: _videoLoop,
+          onChanged: (v) => setState(() => _videoLoop = v),
+          title: const Text('Sürekli tekrar etsin'),
+          subtitle: const Text(
+            'Kapalıyken bir kez oynar ve son karede durur. Aynı alanda başka reklam varsa sıradakine geçer.',
+          ),
+        ),
+      ],
+    );
+  }
+
   Future<void> _devicePreview() async {
     final ad = _build();
     if (ad == null) return;
     await Navigator.of(context).push(MaterialPageRoute(builder: (_) => AdDevicePreviewScreen(ad: ad)));
   }
 
-  static const maxSlides = 10;
+  static const maxSlides = 20;
 
   void _setType(AdType t) => setState(() {
     if (t == AdType.slider && _type != AdType.slider) {
@@ -1311,6 +1508,34 @@ class _AdEditScreenState extends State<AdEditScreen> {
             ? 'En az 2 görsel ekleyin (en çok $maxSlides). Görseller seçtiğiniz sırayla, $_seconds saniyede bir değişir.'
             : '${_slides.length} görsel · $_seconds saniyede bir değişir',
         style: TextStyle(color: muted, fontSize: 12),
+      ),
+      const SizedBox(height: 10),
+      // Görsel (slayt) sayısı: + yeni görsel seçtirir, − sondakini bağlantısıyla birlikte çıkarır.
+      Row(
+        children: [
+          const Expanded(
+            child: Text('Görsel sayısı', style: TextStyle(fontWeight: FontWeight.w700)),
+          ),
+          IconButton.outlined(
+            tooltip: 'Son görseli çıkar',
+            onPressed: _loading || _slides.isEmpty ? null : () => _removeSlide(_slides.length - 1),
+            icon: const Icon(Icons.remove_rounded),
+          ),
+          SizedBox(
+            width: 64,
+            child: Text(
+              '${_slides.length}',
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800),
+            ),
+          ),
+          IconButton.filled(
+            tooltip: 'Görsel ekle',
+            style: IconButton.styleFrom(backgroundColor: NColors.nightEmerald, foregroundColor: Colors.white),
+            onPressed: _loading || _slides.length >= maxSlides ? null : _addSlides,
+            icon: const Icon(Icons.add_rounded),
+          ),
+        ],
       ),
       const SizedBox(height: 10),
       LayoutBuilder(
@@ -1557,7 +1782,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
           final picked = await FilePicker.pickFiles(
             dialogTitle: 'Reklam videosu seçin',
             type: FileType.custom,
-            allowedExtensions: ['mp4', 'mov', 'm4v'],
+            allowedExtensions: ['mp4', 'mov', 'm4v', 'webm'],
           );
           files = [for (final f in picked) (name: f.name, bytes: f.readAsBytes)];
         }
@@ -1701,6 +1926,11 @@ class _AdEditScreenState extends State<AdEditScreen> {
           if (_weekdays.contains(d)) d,
       ],
       draft: _draft,
+      videoFit: _videoFit,
+      videoFocus: _videoFocus,
+      videoBg: _videoBg,
+      videoSound: _videoSound,
+      videoLoop: _videoLoop,
     );
   }
 
@@ -1761,6 +1991,21 @@ class _AdEditScreenState extends State<AdEditScreen> {
                               child: Text('Henüz dosya seçilmedi', style: TextStyle(color: muted)),
                             ),
                           )
+                        : preview.type == AdType.video && preview.isLocal && File(preview.media).existsSync()
+                        ? AdView(
+                            key: ValueKey(
+                              'video/${preview.media}/${_videoFit.key}/${_videoFocus.key}/$_videoBg/$_videoSound/$_videoLoop/${_format.name}',
+                            ),
+                            ad: preview.copyWith(
+                              videoFit: _videoFit,
+                              videoFocus: _videoFocus,
+                              videoBg: _videoBg,
+                              videoSound: _videoSound,
+                              videoLoop: _videoLoop,
+                            ),
+                            files: [File(preview.media)],
+                            banner: _format == AdFormat.banner,
+                          )
                         : AdThumb(ad: preview),
                   ),
                 ),
@@ -1772,8 +2017,9 @@ class _AdEditScreenState extends State<AdEditScreen> {
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  'Görsel en çok 5 MB (JPG/PNG), video en çok 40 MB (MP4, kısa ve sessiz izlenebilir olmalı; '
-                  'ses kullanıcı açarsa çalar).',
+                  'Görsel en çok 5 MB (JPG/PNG/WEBP), video en çok 40 MB. Video biçimi: MP4 (H.264) her cihazda oynar; '
+                  'MOV ve M4V de olur. WEBM iPhone ve Mac\'te oynamaz. Önerilen boyut: kart 1280×720, '
+                  'şerit 1200×240; dikey ve kare videolar için yerleşimi aşağıdan seçin.',
                   style: TextStyle(color: muted, fontSize: 12),
                 ),
                 const SizedBox(height: 10),
@@ -1785,6 +2031,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
                     border: OutlineInputBorder(),
                   ),
                 ),
+                if (_type == AdType.video) ...[const SizedBox(height: 14), _videoOptions(muted)],
                 if (_type == AdType.image) ...[
                   const SizedBox(height: 12),
                   _extraImage(dark: true, muted: muted),

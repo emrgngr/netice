@@ -33,6 +33,39 @@ enum SlideStyle {
   static SlideStyle byKey(String? k) => values.where((v) => v.key == k).firstOrNull ?? SlideStyle.slide;
 }
 
+/// Videonun reklam alanına yerleşimi. Alan şekli sabittir (kart 16:9, şerit 5:1);
+/// dikey (9:16), kare (1:1) ya da farklı oranlı videolar bu seçenekle uyarlanır.
+enum VideoFit {
+  cover('doldur', 'Alanı doldur', 'Video alanı tamamen kaplar; taşan kenarları kırpılır.'),
+  blur('bulanik', 'Tamamı + bulanık zemin', 'Videonun tamamı görünür; boş kalan yerlerde videonun bulanık hâli olur.'),
+  color('renkli', 'Tamamı + düz zemin', 'Videonun tamamı görünür; boş kalan yerler seçtiğiniz renkle dolar.'),
+  stretch('uzat', 'Alana uzat', 'Video alana göre esnetilir (oranı bozulabilir).');
+
+  final String key;
+  final String label;
+  final String detail;
+  const VideoFit(this.key, this.label, this.detail);
+
+  static VideoFit byKey(String? k) => values.where((v) => v.key == k).firstOrNull ?? VideoFit.cover;
+}
+
+/// "Alanı doldur"da videonun hangi kısmı görünür kalsın.
+enum VideoFocus {
+  center('orta', 'Orta', 0, 0),
+  top('ust', 'Üst', 0, -1),
+  bottom('alt', 'Alt', 0, 1),
+  start('sol', 'Sol', -1, 0),
+  end('sag', 'Sağ', 1, 0);
+
+  final String key;
+  final String label;
+  final double x;
+  final double y;
+  const VideoFocus(this.key, this.label, this.x, this.y);
+
+  static VideoFocus byKey(String? k) => values.where((v) => v.key == k).firstOrNull ?? VideoFocus.center;
+}
+
 /// Şerit: sayfanın altında ince bant (önerilen 1200×240).
 /// Kart: sayfa içinde büyük kutu (önerilen 1280×720).
 enum AdFormat { banner, card }
@@ -135,6 +168,14 @@ class Ad {
   /// Taslak: yalnız yöneticinin cihazında kalır, yayınlanmaz.
   final bool draft;
 
+  /// Video: alana yerleşim, kırpma odağı, düz zemin rengi (#RRGGBB),
+  /// sesli başlama ve sürekli tekrar (false: bir kez oynar, son karede durur).
+  final VideoFit videoFit;
+  final VideoFocus videoFocus;
+  final String videoBg;
+  final bool videoSound;
+  final bool videoLoop;
+
   const Ad({
     required this.id,
     this.name = '',
@@ -164,6 +205,11 @@ class Ad {
     this.hourTo = 24,
     this.weekdays = const [],
     this.draft = false,
+    this.videoFit = VideoFit.cover,
+    this.videoFocus = VideoFocus.center,
+    this.videoBg = '#000000',
+    this.videoSound = false,
+    this.videoLoop = true,
   });
 
   static bool isLocalPath(String s) => !s.startsWith('https://');
@@ -252,6 +298,11 @@ class Ad {
     int? hourTo,
     List<int>? weekdays,
     bool? draft,
+    VideoFit? videoFit,
+    VideoFocus? videoFocus,
+    String? videoBg,
+    bool? videoSound,
+    bool? videoLoop,
   }) => Ad(
     id: id ?? this.id,
     name: name ?? this.name,
@@ -281,6 +332,11 @@ class Ad {
     hourTo: hourTo ?? this.hourTo,
     weekdays: weekdays ?? this.weekdays,
     draft: draft ?? this.draft,
+    videoFit: videoFit ?? this.videoFit,
+    videoFocus: videoFocus ?? this.videoFocus,
+    videoBg: videoBg ?? this.videoBg,
+    videoSound: videoSound ?? this.videoSound,
+    videoLoop: videoLoop ?? this.videoLoop,
   );
 
   static String _d(DateTime d) =>
@@ -319,6 +375,11 @@ class Ad {
     if (hourFrom > 0 || hourTo < 24) 'saat': [hourFrom, hourTo],
     if (weekdays.isNotEmpty) 'gunler': weekdays,
     if (draft) 'taslak': true,
+    if (type == AdType.video && videoFit != VideoFit.cover) 'videoYerlesim': videoFit.key,
+    if (type == AdType.video && videoFocus != VideoFocus.center) 'videoOdak': videoFocus.key,
+    if (type == AdType.video && videoFit == VideoFit.color) 'videoZemin': videoBg,
+    if (type == AdType.video && videoSound) 'sesli': true,
+    if (type == AdType.video && !videoLoop) 'tekrar': false,
   };
 
   static Ad? fromJson(Map<String, dynamic> j) {
@@ -373,6 +434,11 @@ class Ad {
           if (d is num && d >= 1 && d <= 7) d.toInt(),
       ],
       draft: j['taslak'] == true,
+      videoFit: VideoFit.byKey(j['videoYerlesim'] as String?),
+      videoFocus: VideoFocus.byKey(j['videoOdak'] as String?),
+      videoBg: RegExp(r'^#[0-9A-Fa-f]{6}$').hasMatch('${j['videoZemin'] ?? ''}') ? '${j['videoZemin']}' : '#000000',
+      videoSound: j['sesli'] == true,
+      videoLoop: j['tekrar'] != false,
     );
   }
 
