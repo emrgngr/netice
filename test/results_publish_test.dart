@@ -1,8 +1,10 @@
 import 'dart:async';
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:netice/core/models.dart';
+import 'package:netice/core/pdf_pages.dart';
 import 'package:netice/core/report.dart';
 import 'package:netice/core/result_codes.dart';
 import 'package:netice/core/results_inbox.dart';
@@ -89,6 +91,11 @@ void main() {
           exam: exam, items: items, keyType: ResultKeyType.pin, school: school, expires: DateTime(2027, 6, 30), layout: l);
       expect(String.fromCharCodes(pdf.take(5)), '%PDF-');
       File('${out.path}/sonuclarim_${l.name}.pdf').writeAsBytesSync(pdf);
+      // Her öğrencinin kartı basılmalı (son satır sayfadan taşıp kaybolmasın).
+      final per = switch (l) { ResultCardLayout.eight => 8, ResultCardLayout.four => 4, ResultCardLayout.single => 1 };
+      expect(pdfPageCount(pdf), (items.length / per).ceil());
+      final cards = _cardsIn(pdf);
+      if (cards >= 0) expect(cards, items.length, reason: l.name);
     }
     final list = await buildResultCardsPdf(
         exam: exam, items: items, keyType: ResultKeyType.pin, school: school, pinOnCard: false);
@@ -142,6 +149,26 @@ void main() {
     ]) {
       expect(String.fromCharCodes(pdf.take(5)), '%PDF-');
     }
+
+    // Kod kartlarında her öğrencinin kartı basılır (8. satır kaybolmaz).
+    final many = [for (var i = 0; i < 30; i++) items[i % items.length]];
+    final cards = await buildCodeCardsPdf(exam: exam, items: many, school: school);
+    final n = _count(cards, 'Sonuç kodu');
+    if (n >= 0) expect(n, 30);
+  });
+
+  test('okul numarası anahtarı: listede başında sıfır olsa da öğrenci sıfırsız yazarak açar', () async {
+    const st = Student(id: 'a', firstName: 'Ali', lastName: 'Kaya', number: '0023330001', className: 'A');
+    final secret = resultSecretFor(st, ResultKeyType.number)!;
+    expect(secret, '23330001');
+    final link = await ResultLink.encode({'p': 90}, keyType: ResultKeyType.number, secret: secret, iterations: 1000);
+    expect((await ResultLink.decode(link, '23330001'))!['p'], 90);
+    expect((await ResultLink.decode(link, '0023330001'))!['p'], 90);
+    expect((await ResultLink.decodeInBackground(link, ' 2333-0001 '))!['p'], 90);
+    expect(await ResultLink.decode(link, '23330002'), isNull);
+    // Eski kartlar (sıfırlı şifrelenmiş) yazıldığı gibi açılmaya devam eder.
+    final old = await ResultLink.encode({'p': 1}, keyType: ResultKeyType.number, secret: '0023330001', iterations: 1000);
+    expect((await ResultLink.decode(old, '0023330001'))!['p'], 1);
   });
 
   test('ilerleme geri çağrısı gönderilemeyen nesne taşısa da karekodlar hazırlanır', () async {
@@ -159,4 +186,20 @@ void main() {
     expect(seen, 3);
     expect((await ResultLink.decode(links[1], '123456'))!['p'], 1);
   });
+}
+
+/// PDF'teki kart sayısı: her kartta bir karekod (görüntü değil, vektör) ve
+/// bir "Son gün" yazısı vardır; pdftotext yoksa sayfa sayısıyla yetinilir.
+int _cardsIn(Uint8List pdf) => _count(pdf, 'Son gün');
+
+int _count(Uint8List pdf, String text) {
+  final dir = Directory.systemTemp.createTempSync('kart');
+  final f = File('${dir.path}/k.pdf')..writeAsBytesSync(pdf);
+  try {
+    final r = Process.runSync('pdftotext', [f.path, '-']);
+    if (r.exitCode != 0) return -1;
+    return RegExp(text).allMatches('${r.stdout}').length;
+  } catch (_) {
+    return -1;
+  }
 }

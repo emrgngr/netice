@@ -115,9 +115,14 @@ Future<Uint8List> buildResultCardsPdf({
                         borderRadius: pw.BorderRadius.circular(3 * fs)),
                     child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
                       pw.Text(tr('Şifre'), style: pw.TextStyle(fontSize: 6 * fs, color: _muted)),
-                      pw.Text('${it.pin!.substring(0, 3)} ${it.pin!.substring(3)}',
-                          style: pw.TextStyle(
-                              fontSize: 13 * fs, fontWeight: pw.FontWeight.bold, color: _ink, letterSpacing: 1.5)),
+                      // Dar kartta şifre iki satıra bölünmesin: sığmazsa küçülür.
+                      pw.FittedBox(
+                        fit: pw.BoxFit.scaleDown,
+                        child: pw.Text('${it.pin!.substring(0, 3)} ${it.pin!.substring(3)}',
+                            maxLines: 1,
+                            style: pw.TextStyle(
+                                fontSize: 13 * fs, fontWeight: pw.FontWeight.bold, color: _ink, letterSpacing: 1.5)),
+                      ),
                     ]),
                   ),
                 ],
@@ -138,10 +143,14 @@ Future<Uint8List> buildResultCardsPdf({
 
   final (cols, rows, w, h, qrSize, scale, format) = switch (layout) {
     ResultCardLayout.eight => (2, 4, 105 * mm, 74.25 * mm, 36 * mm, 1.0, PdfPageFormat.a4),
-    ResultCardLayout.four => (2, 2, 105 * mm, 148.5 * mm, 60 * mm, 1.45, PdfPageFormat.a4),
+    ResultCardLayout.four => (2, 2, 105 * mm, 148.5 * mm, 56 * mm, 1.35, PdfPageFormat.a4),
     ResultCardLayout.single => (1, 1, 210 * mm, 148 * mm, 80 * mm, 1.8, PdfPageFormat(210 * mm, 148 * mm)),
   };
   final per = cols * rows;
+  // Kartlar sayfayı tam dolduruyordu (4 × 74,25 mm = 297 mm); yuvarlama
+  // payıyla son satır sayfaya sığmıyor ve o öğrencilerin kartları hiç
+  // basılmıyordu. Her karttan bir nokta (0,35 mm) kısılır.
+  final cardH = h - 1;
   for (var p = 0; p < items.length; p += per) {
     final page = items.skip(p).take(per).toList();
     doc.addPage(pw.Page(
@@ -150,7 +159,7 @@ Future<Uint8List> buildResultCardsPdf({
       margin: pw.EdgeInsets.zero,
       build: (_) => pw.Column(children: [
         for (var r = 0; r < (page.length / cols).ceil(); r++)
-          pw.Row(children: [for (final it in page.skip(r * cols).take(cols)) card(it, w, h, qrSize, scale)]),
+          pw.Row(children: [for (final it in page.skip(r * cols).take(cols)) card(it, w, cardH, qrSize, scale)]),
       ]),
     ));
   }

@@ -325,7 +325,8 @@ Future<Uint8List> buildCodeCardsPdf({
             for (final it in page.skip(r * 3).take(3))
               pw.Container(
                 width: 70 * mm,
-                height: 37.125 * mm,
+                // 8 × 37,125 mm sayfayı tam doldurur; son satır taşıp kaybolmasın.
+                height: 37.125 * mm - 1,
                 padding: const pw.EdgeInsets.fromLTRB(10, 8, 10, 6),
                 decoration: const pw.BoxDecoration(
                   border: pw.Border(

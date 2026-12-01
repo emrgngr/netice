@@ -179,7 +179,7 @@ String? resultSecretFor(Student s, ResultKeyType type, {String? pin, String shar
     case ResultKeyType.pin:
       return pin;
     case ResultKeyType.number:
-      final n = ResultLink.normalizeSecret(s.number);
+      final n = ResultLink.numberSecret(s.number);
       return n.isEmpty ? null : n;
     case ResultKeyType.phone:
       final d = digits(s.parentPhone);
