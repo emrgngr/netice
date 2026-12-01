@@ -1,4 +1,8 @@
+import 'dart:io';
+import 'dart:typed_data';
+
 import 'package:file_picker/file_picker.dart';
+import 'package:image_picker/image_picker.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -810,9 +814,11 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                 const SizedBox(height: 18),
                 const Text('Sosyal medya hesapları', style: bold),
                 const SizedBox(height: 2),
-                Text('Kullanıcı adını ya da tam adresi yazın. Uygulamada Ayarlar\'ın en altında, '
-                    'bilgisayar programında ve sitenin alt kısmında simge olarak çıkar. Boş bırakılan gösterilmez.',
-                    style: sub()),
+                Text(
+                  'Kullanıcı adını ya da tam adresi yazın. Uygulamada Ayarlar\'ın en altında, '
+                  'bilgisayar programında ve sitenin alt kısmında simge olarak çıkar. Boş bırakılan gösterilmez.',
+                  style: sub(),
+                ),
                 const SizedBox(height: 8),
                 for (final n in SocialNetwork.values) ...[
                   TextFormField(
@@ -1035,15 +1041,15 @@ class _AdEditScreenState extends State<AdEditScreen> {
 
   /// Gece görseli ya da A/B için ikinci görsel.
   Future<void> _pickExtra(bool dark) async {
-    final files = await FilePicker.pickFiles(
-      dialogTitle: dark ? 'Gece modu görseli seçin' : 'İkinci (B) görseli seçin',
-      type: FileType.custom,
-      allowedExtensions: ['jpg', 'jpeg', 'png', 'webp', 'gif'],
+    final files = await _pickImages(
+      title: dark ? 'Gece modu görseli seçin' : 'İkinci (B) görseli seçin',
+      max: 1,
+      gif: true,
     );
     if (files.isEmpty) return;
     try {
       final f = files.first;
-      final bytes = await f.readAsBytes();
+      final bytes = await f.bytes();
       if (bytes.length > AdAdmin.maxImageBytes) {
         if (mounted) toast(context, 'Görsel en çok ${AdAdmin.maxImageBytes ~/ 1048576} MB olabilir.');
         return;
@@ -1137,31 +1143,99 @@ class _AdEditScreenState extends State<AdEditScreen> {
     _type = t;
   });
 
+  static bool get _mobile => Platform.isAndroid || Platform.isIOS;
+  static const _imageExts = ['jpg', 'jpeg', 'png', 'webp'];
+
+  /// Görsel seçer. Telefonda galeri (Fotoğraflar) açılır, büyük fotoğraflar
+  /// küçültülür; bilgisayarda dosya penceresi açılır.
+  Future<List<({String name, Future<Uint8List> Function() bytes})>> _pickImages({
+    required String title,
+    required int max,
+    bool gif = false,
+  }) async {
+    if (max <= 0) return const [];
+    try {
+      if (_mobile) {
+        final picker = ImagePicker();
+        final List<XFile> picked;
+        if (max == 1) {
+          final f = await picker.pickImage(
+            source: ImageSource.gallery,
+            maxWidth: 2400,
+            maxHeight: 2400,
+            imageQuality: 90,
+            requestFullMetadata: false,
+          );
+          picked = [?f];
+        } else {
+          picked = await picker.pickMultiImage(
+            maxWidth: 2400,
+            maxHeight: 2400,
+            imageQuality: 90,
+            limit: max,
+            requestFullMetadata: false,
+          );
+        }
+        final ok = [
+          for (final f in picked)
+            if (_imageExts.contains(_extOf(f.name)) || (gif && _extOf(f.name) == 'gif')) f,
+        ];
+        if (ok.length < picked.length && mounted) {
+          toast(context, 'Bazı görseller atlandı: yalnızca JPG, PNG ve WEBP kullanılabilir.');
+        }
+        return [for (final f in ok) (name: f.name, bytes: f.readAsBytes)];
+      }
+      final files = await FilePicker.pickFiles(
+        dialogTitle: title,
+        type: FileType.custom,
+        allowedExtensions: [..._imageExts, if (gif) 'gif'],
+      );
+      return [for (final f in files) (name: f.name, bytes: f.readAsBytes)];
+    } catch (e) {
+      if (mounted) toast(context, 'Görsel seçilemedi: $e');
+      return const [];
+    }
+  }
+
+  static String _extOf(String name) =>
+      name.contains('.') ? name.substring(name.lastIndexOf('.') + 1).toLowerCase() : '';
+
+  void _moveSlide(int from, int to) => setState(() {
+    final l = [..._slides];
+    l.insert(to, l.removeAt(from));
+    _slides = l;
+  });
+
   /// Slider'a birden çok görsel ekler.
   Future<void> _addSlides() async {
-    final files = await FilePicker.pickFiles(
-      dialogTitle: 'Slider görsellerini seçin (birden çok seçebilirsiniz)',
-      type: FileType.custom,
-      allowedExtensions: ['jpg', 'jpeg', 'png', 'webp'],
-    );
+    final room = maxSlides - _slides.length;
+    if (room <= 0) {
+      toast(context, 'Bir slider\'da en çok $maxSlides görsel olabilir.');
+      return;
+    }
+    final files = await _pickImages(title: 'Slider görsellerini seçin (birden çok seçebilirsiniz)', max: room);
     if (files.isEmpty) return;
     setState(() => _loading = true);
     try {
+      var skipped = 0;
       for (final f in files) {
         if (_slides.length >= maxSlides) {
-          if (mounted) toast(context, 'Bir slider\'da en çok $maxSlides görsel olabilir.');
-          break;
+          skipped++;
+          continue;
         }
-        final bytes = await f.readAsBytes();
+        final bytes = await f.bytes();
         if (bytes.length > AdAdmin.maxImageBytes) {
           if (mounted) toast(context, '${f.name} çok büyük (en çok 5 MB).');
           continue;
         }
         final path = await AdAdmin.instance.importBytes(bytes, f.name, '${_id}_s');
-        _slides = [..._slides, path];
+        if (mounted) setState(() => _slides = [..._slides, path]);
         if (_name.text.trim().isEmpty) {
           _name.text = f.name.contains('.') ? f.name.substring(0, f.name.lastIndexOf('.')) : f.name;
         }
+      }
+      if (skipped > 0 && mounted) {
+        toast(context, 'Bir slider\'da en çok $maxSlides görsel olabilir; $skipped görsel eklenmedi.');
       }
     } catch (e) {
       if (mounted) toast(context, 'Dosya okunamadı: $e');
@@ -1202,7 +1276,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
           child: _loading
               ? const Center(child: CircularProgressIndicator())
               : AdSlider(
-                  key: ValueKey('onizleme/${_style.key}/$_seconds/${_slides.length}'),
+                  key: ValueKey('onizleme/${_style.key}/$_seconds/${Object.hashAll(_slides)}'),
                   items: _sliderItems,
                   style: _style,
                   seconds: _seconds,
@@ -1217,91 +1291,134 @@ class _AdEditScreenState extends State<AdEditScreen> {
         style: TextStyle(color: muted, fontSize: 12),
       ),
       const SizedBox(height: 10),
-      SizedBox(
-        height: 74,
-        child: ListView(
-          scrollDirection: Axis.horizontal,
-          children: [
-            for (final (i, src) in _slides.indexed)
-              Padding(
-                padding: const EdgeInsetsDirectional.only(end: 8),
-                child: Stack(
-                  children: [
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(10),
-                      child: SizedBox(width: 110, height: 74, child: _srcImage(src)),
+      LayoutBuilder(
+        builder: (context, c) {
+          // Telefonda 2, geniş ekranda 3–5 sütun; hepsi görünür, kaydırma gerekmez.
+          final cols = (c.maxWidth / 170).floor().clamp(2, 5);
+          final w = (c.maxWidth - (cols - 1) * 10) / cols;
+          final h = _format == AdFormat.card ? w * 9 / 16 : w / 5;
+          Widget tool(IconData icon, String tip, VoidCallback onTap, {Color bg = Colors.black54}) => Tooltip(
+            message: tip,
+            child: Material(
+              color: bg,
+              shape: const CircleBorder(),
+              child: InkWell(
+                customBorder: const CircleBorder(),
+                onTap: _loading ? null : onTap,
+                child: Padding(
+                  padding: const EdgeInsets.all(7),
+                  child: Icon(icon, size: 18, color: Colors.white),
+                ),
+              ),
+            ),
+          );
+          return Wrap(
+            spacing: 10,
+            runSpacing: 10,
+            children: [
+              for (final (i, src) in _slides.indexed)
+                SizedBox(
+                  key: ValueKey(('slayt', i, src)),
+                  width: w,
+                  child: Container(
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(12),
+                      border: Border.all(color: muted.withValues(alpha: 0.3)),
                     ),
-                    PositionedDirectional(
-                      start: 4,
-                      top: 4,
-                      child: CircleAvatar(
-                        radius: 10,
-                        backgroundColor: Colors.black54,
-                        child: Text(
-                          '${i + 1}',
-                          style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w700),
+                    clipBehavior: Clip.antiAlias,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Stack(
+                          children: [
+                            SizedBox(height: h.clamp(40.0, 200.0), child: _srcImage(src)),
+                            PositionedDirectional(
+                              start: 6,
+                              top: 6,
+                              child: CircleAvatar(
+                                radius: 12,
+                                backgroundColor: Colors.black54,
+                                child: Text(
+                                  '${i + 1}',
+                                  style: const TextStyle(
+                                    color: Colors.white,
+                                    fontSize: 12,
+                                    fontWeight: FontWeight.w700,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ],
                         ),
-                      ),
-                    ),
-                    PositionedDirectional(
-                      end: 2,
-                      top: 2,
-                      child: InkResponse(
-                        onTap: () => setState(() => _slides = [..._slides]..removeAt(i)),
-                        child: const CircleAvatar(
-                          radius: 11,
-                          backgroundColor: Colors.black54,
-                          child: Icon(Icons.close_rounded, size: 14, color: Colors.white),
-                        ),
-                      ),
-                    ),
-                    if (i > 0)
-                      PositionedDirectional(
-                        start: 2,
-                        bottom: 2,
-                        child: InkResponse(
-                          onTap: () => setState(() {
-                            final l = [..._slides];
-                            final x = l.removeAt(i);
-                            l.insert(i - 1, x);
-                            _slides = l;
-                          }),
-                          child: const CircleAvatar(
-                            radius: 11,
-                            backgroundColor: Colors.black54,
-                            child: Icon(Icons.arrow_back_rounded, size: 14, color: Colors.white),
+                        Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 4),
+                          child: Row(
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                            children: [
+                              Opacity(
+                                opacity: i > 0 ? 1 : 0.3,
+                                child: tool(Icons.chevron_left_rounded, 'Öne al', () {
+                                  if (i > 0) _moveSlide(i, i - 1);
+                                }),
+                              ),
+                              tool(
+                                Icons.delete_outline_rounded,
+                                'Bu görseli çıkar',
+                                () => setState(() => _slides = [..._slides]..removeAt(i)),
+                                bg: NColors.coral,
+                              ),
+                              Opacity(
+                                opacity: i < _slides.length - 1 ? 1 : 0.3,
+                                child: tool(Icons.chevron_right_rounded, 'Sona al', () {
+                                  if (i < _slides.length - 1) _moveSlide(i, i + 1);
+                                }),
+                              ),
+                            ],
                           ),
                         ),
-                      ),
-                  ],
-                ),
-              ),
-            if (_slides.length < maxSlides)
-              InkWell(
-                borderRadius: BorderRadius.circular(10),
-                onTap: _loading ? null : _addSlides,
-                child: Ink(
-                  width: 110,
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: muted.withValues(alpha: 0.4)),
-                  ),
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Icon(Icons.add_photo_alternate_outlined, color: muted),
-                      const SizedBox(height: 4),
-                      Text(
-                        'Görsel ekle',
-                        style: TextStyle(color: muted, fontSize: 12, fontWeight: FontWeight.w600),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
                 ),
-              ),
-          ],
-        ),
+              if (_slides.length < maxSlides)
+                SizedBox(
+                  width: w,
+                  height: h.clamp(40.0, 200.0) + 44,
+                  child: InkWell(
+                    borderRadius: BorderRadius.circular(12),
+                    onTap: _loading ? null : _addSlides,
+                    child: Ink(
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                        border: Border.all(color: NColors.emerald.withValues(alpha: 0.6), width: 1.5),
+                        color: NColors.emerald.withValues(alpha: 0.06),
+                      ),
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          const Icon(Icons.add_photo_alternate_outlined, color: NColors.emerald, size: 28),
+                          const SizedBox(height: 4),
+                          Text(
+                            _slides.isEmpty ? 'Görselleri seç' : 'Görsel ekle',
+                            style: const TextStyle(color: NColors.emerald, fontSize: 13, fontWeight: FontWeight.w700),
+                          ),
+                          Text('${_slides.length}/$maxSlides', style: TextStyle(color: muted, fontSize: 11)),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+            ],
+          );
+        },
       ),
+      if (_slides.isNotEmpty) ...[
+        const SizedBox(height: 6),
+        Text(
+          'Sırayı oklarla değiştirin; çöp kutusu görseli slider\'dan çıkarır.',
+          style: TextStyle(color: muted, fontSize: 12),
+        ),
+      ],
       const SizedBox(height: 14),
       const Text('Geçiş çeşidi', style: TextStyle(fontWeight: FontWeight.w700)),
       const SizedBox(height: 8),
@@ -1382,17 +1499,32 @@ class _AdEditScreenState extends State<AdEditScreen> {
   );
 
   Future<void> _pick(AdType type) async {
-    final exts = type == AdType.video ? ['mp4', 'mov', 'm4v'] : ['jpg', 'jpeg', 'png', 'webp', 'gif'];
-    final files = await FilePicker.pickFiles(
-      dialogTitle: type == AdType.video ? 'Reklam videosu seçin' : 'Reklam görseli seçin',
-      type: FileType.custom,
-      allowedExtensions: exts,
-    );
+    List<({String name, Future<Uint8List> Function() bytes})> files;
+    if (type == AdType.video) {
+      try {
+        if (_mobile) {
+          final v = await ImagePicker().pickVideo(source: ImageSource.gallery);
+          files = [if (v != null) (name: v.name, bytes: v.readAsBytes)];
+        } else {
+          final picked = await FilePicker.pickFiles(
+            dialogTitle: 'Reklam videosu seçin',
+            type: FileType.custom,
+            allowedExtensions: ['mp4', 'mov', 'm4v'],
+          );
+          files = [for (final f in picked) (name: f.name, bytes: f.readAsBytes)];
+        }
+      } catch (e) {
+        if (mounted) toast(context, 'Video seçilemedi: $e');
+        return;
+      }
+    } else {
+      files = await _pickImages(title: 'Reklam görseli seçin', max: 1, gif: true);
+    }
     if (files.isEmpty) return;
     setState(() => _loading = true);
     try {
       final f = files.first;
-      final bytes = await f.readAsBytes();
+      final bytes = await f.bytes();
       final limit = type == AdType.video ? AdAdmin.maxVideoBytes : AdAdmin.maxImageBytes;
       if (bytes.length > limit) {
         if (mounted) {
@@ -1532,426 +1664,436 @@ class _AdEditScreenState extends State<AdEditScreen> {
           ),
         ],
       ),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 8, 16, 40),
-        children: [
-          SectionTitle('1. Reklam türü'),
-          SegmentedButton<AdType>(
-            showSelectedIcon: false,
-            segments: const [
-              ButtonSegment(value: AdType.image, icon: Icon(Icons.image_outlined), label: Text('Sabit')),
-              ButtonSegment(value: AdType.slider, icon: Icon(Icons.view_carousel_outlined), label: Text('Slider')),
-              ButtonSegment(value: AdType.video, icon: Icon(Icons.movie_outlined), label: Text('Video')),
-            ],
-            selected: {_type},
-            onSelectionChanged: (s) => _setType(s.first),
-          ),
-          const SizedBox(height: 6),
-          Text(switch (_type) {
-            AdType.image => 'Tek görsel, sabit durur.',
-            AdType.slider => 'Birden çok görsel, seçtiğiniz geçişle sırayla değişir.',
-            AdType.video => 'Sessiz başlayan video; kullanıcı isterse sesi açar.',
-          }, style: TextStyle(color: muted, fontSize: 12)),
-          const SizedBox(height: 12),
-          if (_type == AdType.slider)
-            _sliderEditor(muted)
-          else ...[
-            ClipRRect(
-              borderRadius: BorderRadius.circular(_format == AdFormat.card ? 18 : 10),
-              child: AspectRatio(
-                aspectRatio: _format == AdFormat.card ? 16 / 9 : 5,
-                child: _loading
-                    ? const Center(child: CircularProgressIndicator())
-                    : preview == null
-                    ? Container(
-                        color: NColors.ink.withValues(alpha: 0.06),
-                        child: Center(
-                          child: Text('Henüz dosya seçilmedi', style: TextStyle(color: muted)),
-                        ),
-                      )
-                    : AdThumb(ad: preview),
+      // Geniş ekranda form ortada, okunur genişlikte kalsın.
+      body: LayoutBuilder(
+        builder: (context, box) {
+          final side = box.maxWidth > 892 ? (box.maxWidth - 860) / 2 : 16.0;
+          return ListView(
+            padding: EdgeInsets.fromLTRB(side, 8, side, 40),
+            children: [
+              SectionTitle('1. Reklam türü'),
+              SegmentedButton<AdType>(
+                showSelectedIcon: false,
+                segments: const [
+                  ButtonSegment(value: AdType.image, icon: Icon(Icons.image_outlined), label: Text('Sabit')),
+                  ButtonSegment(value: AdType.slider, icon: Icon(Icons.view_carousel_outlined), label: Text('Slider')),
+                  ButtonSegment(value: AdType.video, icon: Icon(Icons.movie_outlined), label: Text('Video')),
+                ],
+                selected: {_type},
+                onSelectionChanged: (s) => _setType(s.first),
               ),
-            ),
-            const SizedBox(height: 10),
-            OutlinedButton.icon(
-              onPressed: _loading ? null : () => _pick(_type),
-              icon: Icon(_type == AdType.video ? Icons.movie_outlined : Icons.image_outlined),
-              label: Text(_type == AdType.video ? 'Video seç' : 'Görsel seç'),
-            ),
-            const SizedBox(height: 6),
-            Text(
-              'Görsel en çok 5 MB (JPG/PNG), video en çok 40 MB (MP4, kısa ve sessiz izlenebilir olmalı; '
-              'ses kullanıcı açarsa çalar).',
-              style: TextStyle(color: muted, fontSize: 12),
-            ),
-            const SizedBox(height: 10),
-            TextField(
-              controller: _url,
-              decoration: const InputDecoration(
-                labelText: 'ya da dosya adresi (isteğe bağlı)',
-                hintText: 'https://…/reklam.jpg veya .mp4',
-                border: OutlineInputBorder(),
-              ),
-            ),
-            if (_type == AdType.image) ...[
+              const SizedBox(height: 6),
+              Text(switch (_type) {
+                AdType.image => 'Tek görsel, sabit durur.',
+                AdType.slider => 'Birden çok görsel, seçtiğiniz geçişle sırayla değişir.',
+                AdType.video => 'Sessiz başlayan video; kullanıcı isterse sesi açar.',
+              }, style: TextStyle(color: muted, fontSize: 12)),
               const SizedBox(height: 12),
-              _extraImage(dark: true, muted: muted),
-              _extraImage(dark: false, muted: muted),
-            ],
-          ],
-          SectionTitle('2. Bilgiler'),
-          TextField(
-            controller: _name,
-            decoration: const InputDecoration(
-              labelText: 'Reklam / firma adı (yalnızca siz görürsünüz)',
-              border: OutlineInputBorder(),
-            ),
-          ),
-          const SizedBox(height: 12),
-          TextField(
-            controller: _link,
-            keyboardType: TextInputType.url,
-            decoration: const InputDecoration(
-              labelText: 'Dokununca açılacak adres (isteğe bağlı)',
-              hintText: 'https://www.ornek.com/kampanya',
-              border: OutlineInputBorder(),
-            ),
-          ),
-          const SizedBox(height: 8),
-          Wrap(
-            spacing: 8,
-            runSpacing: 4,
-            children: [
-              for (final site in _ownSites)
-                ActionChip(
-                  avatar: const Icon(Icons.storefront_outlined, size: 18),
-                  label: Text(site),
-                  onPressed: () => setState(() {
-                    _link.text = 'https://$site/';
-                    _link.selection = TextSelection.collapsed(offset: _link.text.length);
-                  }),
+              if (_type == AdType.slider)
+                _sliderEditor(muted)
+              else ...[
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(_format == AdFormat.card ? 18 : 10),
+                  child: AspectRatio(
+                    aspectRatio: _format == AdFormat.card ? 16 / 9 : 5,
+                    child: _loading
+                        ? const Center(child: CircularProgressIndicator())
+                        : preview == null
+                        ? Container(
+                            color: NColors.ink.withValues(alpha: 0.06),
+                            child: Center(
+                              child: Text('Henüz dosya seçilmedi', style: TextStyle(color: muted)),
+                            ),
+                          )
+                        : AdThumb(ad: preview),
+                  ),
                 ),
-            ],
-          ),
-          Text(
-            'Kendi siteleriniz için düğmeye dokunup ürün sayfasının adresini tamamlayın. Başka bir firmanın reklamı için '
-            'o firmanın adresini yukarıdaki kutuya yazın ya da yapıştırın.',
-            style: TextStyle(color: muted, fontSize: 12),
-          ),
-          const SizedBox(height: 14),
-          TextField(
-            controller: _cta,
-            maxLength: 24,
-            onChanged: (_) => setState(() {}),
-            decoration: const InputDecoration(
-              labelText: 'Görsel üstünde düğme (isteğe bağlı)',
-              hintText: 'Örn. Hemen al',
-              border: OutlineInputBorder(),
-            ),
-          ),
-          Wrap(
-            spacing: 6,
-            runSpacing: 2,
-            children: [
-              for (final c in _ctaIdeas) ActionChip(label: Text(c), onPressed: () => setState(() => _cta.text = c)),
-            ],
-          ),
-          const SizedBox(height: 12),
-          TextField(
-            controller: _code,
-            textCapitalization: TextCapitalization.characters,
-            maxLength: 20,
-            decoration: const InputDecoration(
-              labelText: 'İndirim kodu (isteğe bağlı)',
-              hintText: 'Örn. NETICE15',
-              helperText: 'Görselin üstünde çıkar; kullanıcı dokununca kod kopyalanır.',
-              border: OutlineInputBorder(),
-            ),
-          ),
-          SectionTitle('3. Biçim'),
-          SegmentedButton<AdFormat>(
-            segments: const [
-              ButtonSegment(value: AdFormat.card, icon: Icon(Icons.crop_16_9_rounded), label: Text('Kart (1280×720)')),
-              ButtonSegment(
-                value: AdFormat.banner,
-                icon: Icon(Icons.view_stream_rounded),
-                label: Text('Şerit (1200×240)'),
-              ),
-            ],
-            selected: {_format},
-            onSelectionChanged: (s) => setState(() => _format = s.first),
-          ),
-          const SizedBox(height: 6),
-          Text(
-            _format == AdFormat.card
-                ? 'Kart sayfanın içinde, içeriklerin arasında görünür.'
-                : 'Şerit sayfanın en altında, menünün üstünde ince bir bant olarak görünür.',
-            style: TextStyle(color: muted, fontSize: 12),
-          ),
-          SectionTitle('4. Sayfalar'),
-          Wrap(
-            spacing: 8,
-            runSpacing: 4,
-            children: [
-              FilterChip(
-                label: const Text('Tüm sayfalar'),
-                selected: _pages.isEmpty,
-                onSelected: (_) => setState(() => _pages = {}),
-              ),
-              for (final p in AdPage.values)
-                FilterChip(
-                  label: Text(p.label),
-                  selected: _pages.contains(p),
-                  onSelected: (v) => setState(() => v ? _pages.add(p) : _pages.remove(p)),
+                const SizedBox(height: 10),
+                OutlinedButton.icon(
+                  onPressed: _loading ? null : () => _pick(_type),
+                  icon: Icon(_type == AdType.video ? Icons.movie_outlined : Icons.image_outlined),
+                  label: Text(_type == AdType.video ? 'Video seç' : 'Görsel seç'),
                 ),
-            ],
-          ),
-          const SizedBox(height: 12),
-          Text(
-            'Reklamınız burada çıkar',
-            style: TextStyle(color: muted, fontSize: 12.5, fontWeight: FontWeight.w700),
-          ),
-          const SizedBox(height: 8),
-          SizedBox(
-            height: 140,
-            child: ListView(
-              scrollDirection: Axis.horizontal,
-              children: [
-                for (final p in AdPlacement.all.where(
-                  (p) => p.format == _format && (_pages.isEmpty || _pages.contains(p.page)),
-                ))
-                  Padding(
-                    padding: const EdgeInsets.only(right: 12),
-                    child: SizedBox(
-                      width: 70,
-                      child: Column(
-                        children: [
-                          AdPhoneMock(placement: p, width: 54),
-                          const SizedBox(height: 5),
-                          Text(
-                            '${p.no} · ${p.title.split(' · ').first}',
-                            maxLines: 2,
-                            textAlign: TextAlign.center,
-                            style: TextStyle(color: muted, fontSize: 10, fontWeight: FontWeight.w700),
+                const SizedBox(height: 6),
+                Text(
+                  'Görsel en çok 5 MB (JPG/PNG), video en çok 40 MB (MP4, kısa ve sessiz izlenebilir olmalı; '
+                  'ses kullanıcı açarsa çalar).',
+                  style: TextStyle(color: muted, fontSize: 12),
+                ),
+                const SizedBox(height: 10),
+                TextField(
+                  controller: _url,
+                  decoration: const InputDecoration(
+                    labelText: 'ya da dosya adresi (isteğe bağlı)',
+                    hintText: 'https://…/reklam.jpg veya .mp4',
+                    border: OutlineInputBorder(),
+                  ),
+                ),
+                if (_type == AdType.image) ...[
+                  const SizedBox(height: 12),
+                  _extraImage(dark: true, muted: muted),
+                  _extraImage(dark: false, muted: muted),
+                ],
+              ],
+              SectionTitle('2. Bilgiler'),
+              TextField(
+                controller: _name,
+                decoration: const InputDecoration(
+                  labelText: 'Reklam / firma adı (yalnızca siz görürsünüz)',
+                  border: OutlineInputBorder(),
+                ),
+              ),
+              const SizedBox(height: 12),
+              TextField(
+                controller: _link,
+                keyboardType: TextInputType.url,
+                decoration: const InputDecoration(
+                  labelText: 'Dokununca açılacak adres (isteğe bağlı)',
+                  hintText: 'https://www.ornek.com/kampanya',
+                  border: OutlineInputBorder(),
+                ),
+              ),
+              const SizedBox(height: 8),
+              Wrap(
+                spacing: 8,
+                runSpacing: 4,
+                children: [
+                  for (final site in _ownSites)
+                    ActionChip(
+                      avatar: const Icon(Icons.storefront_outlined, size: 18),
+                      label: Text(site),
+                      onPressed: () => setState(() {
+                        _link.text = 'https://$site/';
+                        _link.selection = TextSelection.collapsed(offset: _link.text.length);
+                      }),
+                    ),
+                ],
+              ),
+              Text(
+                'Kendi siteleriniz için düğmeye dokunup ürün sayfasının adresini tamamlayın. Başka bir firmanın reklamı için '
+                'o firmanın adresini yukarıdaki kutuya yazın ya da yapıştırın.',
+                style: TextStyle(color: muted, fontSize: 12),
+              ),
+              const SizedBox(height: 14),
+              TextField(
+                controller: _cta,
+                maxLength: 24,
+                onChanged: (_) => setState(() {}),
+                decoration: const InputDecoration(
+                  labelText: 'Görsel üstünde düğme (isteğe bağlı)',
+                  hintText: 'Örn. Hemen al',
+                  border: OutlineInputBorder(),
+                ),
+              ),
+              Wrap(
+                spacing: 6,
+                runSpacing: 2,
+                children: [
+                  for (final c in _ctaIdeas) ActionChip(label: Text(c), onPressed: () => setState(() => _cta.text = c)),
+                ],
+              ),
+              const SizedBox(height: 12),
+              TextField(
+                controller: _code,
+                textCapitalization: TextCapitalization.characters,
+                maxLength: 20,
+                decoration: const InputDecoration(
+                  labelText: 'İndirim kodu (isteğe bağlı)',
+                  hintText: 'Örn. NETICE15',
+                  helperText: 'Görselin üstünde çıkar; kullanıcı dokununca kod kopyalanır.',
+                  border: OutlineInputBorder(),
+                ),
+              ),
+              SectionTitle('3. Biçim'),
+              SegmentedButton<AdFormat>(
+                segments: const [
+                  ButtonSegment(
+                    value: AdFormat.card,
+                    icon: Icon(Icons.crop_16_9_rounded),
+                    label: Text('Kart (1280×720)'),
+                  ),
+                  ButtonSegment(
+                    value: AdFormat.banner,
+                    icon: Icon(Icons.view_stream_rounded),
+                    label: Text('Şerit (1200×240)'),
+                  ),
+                ],
+                selected: {_format},
+                onSelectionChanged: (s) => setState(() => _format = s.first),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                _format == AdFormat.card
+                    ? 'Kart sayfanın içinde, içeriklerin arasında görünür.'
+                    : 'Şerit sayfanın en altında, menünün üstünde ince bir bant olarak görünür.',
+                style: TextStyle(color: muted, fontSize: 12),
+              ),
+              SectionTitle('4. Sayfalar'),
+              Wrap(
+                spacing: 8,
+                runSpacing: 4,
+                children: [
+                  FilterChip(
+                    label: const Text('Tüm sayfalar'),
+                    selected: _pages.isEmpty,
+                    onSelected: (_) => setState(() => _pages = {}),
+                  ),
+                  for (final p in AdPage.values)
+                    FilterChip(
+                      label: Text(p.label),
+                      selected: _pages.contains(p),
+                      onSelected: (v) => setState(() => v ? _pages.add(p) : _pages.remove(p)),
+                    ),
+                ],
+              ),
+              const SizedBox(height: 12),
+              Text(
+                'Reklamınız burada çıkar',
+                style: TextStyle(color: muted, fontSize: 12.5, fontWeight: FontWeight.w700),
+              ),
+              const SizedBox(height: 8),
+              SizedBox(
+                height: 140,
+                child: ListView(
+                  scrollDirection: Axis.horizontal,
+                  children: [
+                    for (final p in AdPlacement.all.where(
+                      (p) => p.format == _format && (_pages.isEmpty || _pages.contains(p.page)),
+                    ))
+                      Padding(
+                        padding: const EdgeInsets.only(right: 12),
+                        child: SizedBox(
+                          width: 70,
+                          child: Column(
+                            children: [
+                              AdPhoneMock(placement: p, width: 54),
+                              const SizedBox(height: 5),
+                              Text(
+                                '${p.no} · ${p.title.split(' · ').first}',
+                                maxLines: 2,
+                                textAlign: TextAlign.center,
+                                style: TextStyle(color: muted, fontSize: 10, fontWeight: FontWeight.w700),
+                              ),
+                            ],
                           ),
-                        ],
+                        ),
                       ),
+                  ],
+                ),
+              ),
+              SectionTitle('5. Yayın tarihi ve saatleri'),
+              Row(
+                children: [
+                  Expanded(
+                    child: OutlinedButton.icon(
+                      onPressed: () => _pickDate(true),
+                      icon: const Icon(Icons.event_outlined),
+                      label: Text(_start == null ? 'Başlangıç: hemen' : 'Başlangıç: ${dmy(_start!)}'),
                     ),
                   ),
+                  if (_start != null)
+                    IconButton(onPressed: () => setState(() => _start = null), icon: const Icon(Icons.close_rounded)),
+                ],
+              ),
+              const SizedBox(height: 8),
+              Row(
+                children: [
+                  Expanded(
+                    child: OutlinedButton.icon(
+                      onPressed: () => _pickDate(false),
+                      icon: const Icon(Icons.event_busy_outlined),
+                      label: Text(_end == null ? 'Bitiş: süresiz' : 'Bitiş: ${dmy(_end!)}'),
+                    ),
+                  ),
+                  if (_end != null)
+                    IconButton(onPressed: () => setState(() => _end = null), icon: const Icon(Icons.close_rounded)),
+                ],
+              ),
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                title: const Text('Geri sayım rozeti', style: TextStyle(fontWeight: FontWeight.w700)),
+                subtitle: Text(
+                  _end == null
+                      ? 'Önce bitiş tarihi seçin. Son 7 günde "Bitmesine 3 gün" gibi kırmızı rozet çıkar.'
+                      : 'Son 7 günde görselin köşesinde "Bitmesine 3 gün", son gün "Bitmesine 5 saat" yazar.',
+                ),
+                value: _countdown && _end != null,
+                onChanged: _end == null ? null : (v) => setState(() => _countdown = v),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                'Haftanın günleri',
+                style: TextStyle(fontWeight: FontWeight.w700, color: muted),
+              ),
+              const SizedBox(height: 4),
+              Wrap(
+                spacing: 6,
+                runSpacing: 4,
+                children: [
+                  FilterChip(
+                    label: const Text('Her gün'),
+                    selected: _weekdays.isEmpty,
+                    onSelected: (_) => setState(_weekdays.clear),
+                  ),
+                  for (var d = 1; d <= 7; d++)
+                    FilterChip(
+                      label: Text(_dayNames[d - 1]),
+                      selected: _weekdays.contains(d),
+                      onSelected: (v) => setState(() => v ? _weekdays.add(d) : _weekdays.remove(d)),
+                    ),
+                ],
+              ),
+              const SizedBox(height: 10),
+              Text(
+                _hours.start == 0 && _hours.end == 24
+                    ? 'Saat: gün boyu'
+                    : 'Saat: ${_hours.start.round().toString().padLeft(2, '0')}:00 – ${_hours.end.round().toString().padLeft(2, '0')}:00 arası',
+                style: TextStyle(fontWeight: FontWeight.w700, color: muted),
+              ),
+              RangeSlider(
+                values: _hours,
+                min: 0,
+                max: 24,
+                divisions: 24,
+                labels: RangeLabels('${_hours.start.round()}:00', '${_hours.end.round()}:00'),
+                onChanged: (v) {
+                  if (v.end - v.start >= 1) setState(() => _hours = v);
+                },
+              ),
+              Text(
+                'Örn. okul saatleri için 08:00 – 17:00. Saat, kullanıcının telefonundaki saattir.',
+                style: TextStyle(color: muted, fontSize: 12),
+              ),
+              SectionTitle('6. Hedef kitle'),
+              Text('Hiçbiri seçilmezse herkes görür.', style: TextStyle(color: muted, fontSize: 12.5)),
+              const SizedBox(height: 8),
+              Text(
+                'Uygulama dili',
+                style: TextStyle(fontWeight: FontWeight.w700, color: muted),
+              ),
+              const SizedBox(height: 4),
+              Wrap(
+                spacing: 6,
+                runSpacing: 4,
+                children: [
+                  for (final l in AppLanguage.all)
+                    FilterChip(
+                      label: Text('${l.flag} ${l.name}'),
+                      selected: _langs.contains(l.code),
+                      onSelected: (v) => setState(() => v ? _langs.add(l.code) : _langs.remove(l.code)),
+                    ),
+                ],
+              ),
+              const SizedBox(height: 12),
+              TextField(
+                controller: _countries,
+                textCapitalization: TextCapitalization.characters,
+                decoration: const InputDecoration(
+                  labelText: 'Ülkeler (isteğe bağlı)',
+                  hintText: 'TR, AZ, DE',
+                  helperText: 'İki harfli ülke kodlarını virgülle yazın. Boşsa tüm ülkeler.',
+                  border: OutlineInputBorder(),
+                ),
+              ),
+              const SizedBox(height: 12),
+              Text(
+                'Kurum türü',
+                style: TextStyle(fontWeight: FontWeight.w700, color: muted),
+              ),
+              const SizedBox(height: 4),
+              Wrap(
+                spacing: 6,
+                runSpacing: 4,
+                children: [
+                  for (final e in _instNames.entries)
+                    FilterChip(
+                      label: Text(e.value),
+                      selected: _insts.contains(e.key),
+                      onSelected: (v) => setState(() => v ? _insts.add(e.key) : _insts.remove(e.key)),
+                    ),
+                ],
+              ),
+              SectionTitle('7. Sıklık ve öncelik'),
+              Text(
+                _dailyCap == 0 ? 'Günlük sınır: yok' : 'Bir kullanıcı günde en çok $_dailyCap kez görür',
+                style: TextStyle(fontWeight: FontWeight.w700, color: muted),
+              ),
+              Slider(
+                value: _dailyCap.toDouble(),
+                min: 0,
+                max: 20,
+                divisions: 20,
+                label: _dailyCap == 0 ? 'Sınırsız' : '$_dailyCap',
+                onChanged: (v) => setState(() => _dailyCap = v.round()),
+              ),
+              Text(
+                'Öncelik (sık görünme)',
+                style: TextStyle(fontWeight: FontWeight.w700, color: muted),
+              ),
+              const SizedBox(height: 6),
+              SegmentedButton<int>(
+                showSelectedIcon: false,
+                segments: [for (var w = 1; w <= 5; w++) ButtonSegment(value: w, label: Text('$w'))],
+                selected: {_weight},
+                onSelectionChanged: (v) => setState(() => _weight = v.first),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                'Aynı alanda birden çok reklam varsa öncelik 3 olan, 1 olana göre 3 kat sık çıkar.',
+                style: TextStyle(color: muted, fontSize: 12),
+              ),
+              if (_type == AdType.image) ...[
+                const SizedBox(height: 12),
+                Text(
+                  'Birden çok reklam varsa bu görsel $_seconds saniye görünür',
+                  style: TextStyle(color: muted, fontSize: 12.5),
+                ),
+                Slider(
+                  value: _seconds.toDouble(),
+                  min: 3,
+                  max: 30,
+                  divisions: 27,
+                  label: '$_seconds sn',
+                  onChanged: (v) => setState(() => _seconds = v.round()),
+                ),
               ],
-            ),
-          ),
-          SectionTitle('5. Yayın tarihi ve saatleri'),
-          Row(
-            children: [
-              Expanded(
-                child: OutlinedButton.icon(
-                  onPressed: () => _pickDate(true),
-                  icon: const Icon(Icons.event_outlined),
-                  label: Text(_start == null ? 'Başlangıç: hemen' : 'Başlangıç: ${dmy(_start!)}'),
-                ),
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                title: const Text('Yayında', style: TextStyle(fontWeight: FontWeight.w700)),
+                subtitle: const Text('Kapalıysa listede kalır ama gösterilmez'),
+                value: _active,
+                onChanged: (v) => setState(() => _active = v),
               ),
-              if (_start != null)
-                IconButton(onPressed: () => setState(() => _start = null), icon: const Icon(Icons.close_rounded)),
-            ],
-          ),
-          const SizedBox(height: 8),
-          Row(
-            children: [
-              Expanded(
-                child: OutlinedButton.icon(
-                  onPressed: () => _pickDate(false),
-                  icon: const Icon(Icons.event_busy_outlined),
-                  label: Text(_end == null ? 'Bitiş: süresiz' : 'Bitiş: ${dmy(_end!)}'),
-                ),
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                title: const Text('Taslak', style: TextStyle(fontWeight: FontWeight.w700)),
+                subtitle: const Text('Yalnızca sizde kalır, "yayınla"ya bassanız da kullanıcılara gitmez'),
+                value: _draft,
+                onChanged: (v) => setState(() => _draft = v),
               ),
-              if (_end != null)
-                IconButton(onPressed: () => setState(() => _end = null), icon: const Icon(Icons.close_rounded)),
-            ],
-          ),
-          SwitchListTile(
-            contentPadding: EdgeInsets.zero,
-            title: const Text('Geri sayım rozeti', style: TextStyle(fontWeight: FontWeight.w700)),
-            subtitle: Text(
-              _end == null
-                  ? 'Önce bitiş tarihi seçin. Son 7 günde "Bitmesine 3 gün" gibi kırmızı rozet çıkar.'
-                  : 'Son 7 günde görselin köşesinde "Bitmesine 3 gün", son gün "Bitmesine 5 saat" yazar.',
-            ),
-            value: _countdown && _end != null,
-            onChanged: _end == null ? null : (v) => setState(() => _countdown = v),
-          ),
-          const SizedBox(height: 4),
-          Text(
-            'Haftanın günleri',
-            style: TextStyle(fontWeight: FontWeight.w700, color: muted),
-          ),
-          const SizedBox(height: 4),
-          Wrap(
-            spacing: 6,
-            runSpacing: 4,
-            children: [
-              FilterChip(
-                label: const Text('Her gün'),
-                selected: _weekdays.isEmpty,
-                onSelected: (_) => setState(_weekdays.clear),
+              const SizedBox(height: 8),
+              OutlinedButton.icon(
+                style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(48)),
+                onPressed: _loading ? null : _devicePreview,
+                icon: const Icon(Icons.devices_rounded),
+                label: const Text('Telefon, tablet ve bilgisayarda önizle'),
               ),
-              for (var d = 1; d <= 7; d++)
-                FilterChip(
-                  label: Text(_dayNames[d - 1]),
-                  selected: _weekdays.contains(d),
-                  onSelected: (v) => setState(() => v ? _weekdays.add(d) : _weekdays.remove(d)),
-                ),
+              const SizedBox(height: 10),
+              FilledButton.icon(
+                style: _whiteOnGreen.merge(FilledButton.styleFrom(minimumSize: const Size.fromHeight(50))),
+                onPressed: _loading ? null : _save,
+                icon: const Icon(Icons.check_rounded),
+                label: const Text('Kaydet'),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                'Kaydettikten sonra listede "Değişiklikleri yayınla"ya basmayı unutmayın.',
+                textAlign: TextAlign.center,
+                style: TextStyle(color: muted, fontSize: 12),
+              ),
             ],
-          ),
-          const SizedBox(height: 10),
-          Text(
-            _hours.start == 0 && _hours.end == 24
-                ? 'Saat: gün boyu'
-                : 'Saat: ${_hours.start.round().toString().padLeft(2, '0')}:00 – ${_hours.end.round().toString().padLeft(2, '0')}:00 arası',
-            style: TextStyle(fontWeight: FontWeight.w700, color: muted),
-          ),
-          RangeSlider(
-            values: _hours,
-            min: 0,
-            max: 24,
-            divisions: 24,
-            labels: RangeLabels('${_hours.start.round()}:00', '${_hours.end.round()}:00'),
-            onChanged: (v) {
-              if (v.end - v.start >= 1) setState(() => _hours = v);
-            },
-          ),
-          Text(
-            'Örn. okul saatleri için 08:00 – 17:00. Saat, kullanıcının telefonundaki saattir.',
-            style: TextStyle(color: muted, fontSize: 12),
-          ),
-          SectionTitle('6. Hedef kitle'),
-          Text('Hiçbiri seçilmezse herkes görür.', style: TextStyle(color: muted, fontSize: 12.5)),
-          const SizedBox(height: 8),
-          Text(
-            'Uygulama dili',
-            style: TextStyle(fontWeight: FontWeight.w700, color: muted),
-          ),
-          const SizedBox(height: 4),
-          Wrap(
-            spacing: 6,
-            runSpacing: 4,
-            children: [
-              for (final l in AppLanguage.all)
-                FilterChip(
-                  label: Text('${l.flag} ${l.name}'),
-                  selected: _langs.contains(l.code),
-                  onSelected: (v) => setState(() => v ? _langs.add(l.code) : _langs.remove(l.code)),
-                ),
-            ],
-          ),
-          const SizedBox(height: 12),
-          TextField(
-            controller: _countries,
-            textCapitalization: TextCapitalization.characters,
-            decoration: const InputDecoration(
-              labelText: 'Ülkeler (isteğe bağlı)',
-              hintText: 'TR, AZ, DE',
-              helperText: 'İki harfli ülke kodlarını virgülle yazın. Boşsa tüm ülkeler.',
-              border: OutlineInputBorder(),
-            ),
-          ),
-          const SizedBox(height: 12),
-          Text(
-            'Kurum türü',
-            style: TextStyle(fontWeight: FontWeight.w700, color: muted),
-          ),
-          const SizedBox(height: 4),
-          Wrap(
-            spacing: 6,
-            runSpacing: 4,
-            children: [
-              for (final e in _instNames.entries)
-                FilterChip(
-                  label: Text(e.value),
-                  selected: _insts.contains(e.key),
-                  onSelected: (v) => setState(() => v ? _insts.add(e.key) : _insts.remove(e.key)),
-                ),
-            ],
-          ),
-          SectionTitle('7. Sıklık ve öncelik'),
-          Text(
-            _dailyCap == 0 ? 'Günlük sınır: yok' : 'Bir kullanıcı günde en çok $_dailyCap kez görür',
-            style: TextStyle(fontWeight: FontWeight.w700, color: muted),
-          ),
-          Slider(
-            value: _dailyCap.toDouble(),
-            min: 0,
-            max: 20,
-            divisions: 20,
-            label: _dailyCap == 0 ? 'Sınırsız' : '$_dailyCap',
-            onChanged: (v) => setState(() => _dailyCap = v.round()),
-          ),
-          Text(
-            'Öncelik (sık görünme)',
-            style: TextStyle(fontWeight: FontWeight.w700, color: muted),
-          ),
-          const SizedBox(height: 6),
-          SegmentedButton<int>(
-            showSelectedIcon: false,
-            segments: [for (var w = 1; w <= 5; w++) ButtonSegment(value: w, label: Text('$w'))],
-            selected: {_weight},
-            onSelectionChanged: (v) => setState(() => _weight = v.first),
-          ),
-          const SizedBox(height: 4),
-          Text(
-            'Aynı alanda birden çok reklam varsa öncelik 3 olan, 1 olana göre 3 kat sık çıkar.',
-            style: TextStyle(color: muted, fontSize: 12),
-          ),
-          if (_type == AdType.image) ...[
-            const SizedBox(height: 12),
-            Text(
-              'Birden çok reklam varsa bu görsel $_seconds saniye görünür',
-              style: TextStyle(color: muted, fontSize: 12.5),
-            ),
-            Slider(
-              value: _seconds.toDouble(),
-              min: 3,
-              max: 30,
-              divisions: 27,
-              label: '$_seconds sn',
-              onChanged: (v) => setState(() => _seconds = v.round()),
-            ),
-          ],
-          SwitchListTile(
-            contentPadding: EdgeInsets.zero,
-            title: const Text('Yayında', style: TextStyle(fontWeight: FontWeight.w700)),
-            subtitle: const Text('Kapalıysa listede kalır ama gösterilmez'),
-            value: _active,
-            onChanged: (v) => setState(() => _active = v),
-          ),
-          SwitchListTile(
-            contentPadding: EdgeInsets.zero,
-            title: const Text('Taslak', style: TextStyle(fontWeight: FontWeight.w700)),
-            subtitle: const Text('Yalnızca sizde kalır, "yayınla"ya bassanız da kullanıcılara gitmez'),
-            value: _draft,
-            onChanged: (v) => setState(() => _draft = v),
-          ),
-          const SizedBox(height: 8),
-          OutlinedButton.icon(
-            style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(48)),
-            onPressed: _loading ? null : _devicePreview,
-            icon: const Icon(Icons.devices_rounded),
-            label: const Text('Telefon, tablet ve bilgisayarda önizle'),
-          ),
-          const SizedBox(height: 10),
-          FilledButton.icon(
-            style: _whiteOnGreen.merge(FilledButton.styleFrom(minimumSize: const Size.fromHeight(50))),
-            onPressed: _loading ? null : _save,
-            icon: const Icon(Icons.check_rounded),
-            label: const Text('Kaydet'),
-          ),
-          const SizedBox(height: 6),
-          Text(
-            'Kaydettikten sonra listede "Değişiklikleri yayınla"ya basmayı unutmayın.',
-            textAlign: TextAlign.center,
-            style: TextStyle(color: muted, fontSize: 12),
-          ),
-        ],
+          );
+        },
       ),
     );
   }
