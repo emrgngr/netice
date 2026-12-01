@@ -47,9 +47,27 @@
   }
   function sade(s) { return s.replace(/[\s\-.]/g, '').toUpperCase(); }
 
+  // Okul numarası: listede başında sıfırlarla yazılmış olabilir; karekod
+  // sıfırsız numarayla şifrelenir. Önce sıfırsız, sonra yazıldığı gibi denenir
+  // (lib/core/results_link.dart secretCandidates ile aynı).
+  function adaylar(v, anahtar) {
+    var n = sade(anahtar);
+    if (v.tur !== 'n' || !/^\d+$/.test(n)) return [n];
+    var z = n.replace(/^0+(?=\d)/, '');
+    return z === n ? [n] : [z, n];
+  }
+
   async function coz(v, anahtar) {
+    var liste = adaylar(v, anahtar), son;
+    for (var i = 0; i < liste.length; i++) {
+      try { return await cozBir(v, liste[i]); } catch (e) { son = e; }
+    }
+    throw son;
+  }
+
+  async function cozBir(v, anahtar) {
     var enc = new TextEncoder();
-    var ham = await crypto.subtle.importKey('raw', enc.encode(sade(anahtar)), 'PBKDF2', false, ['deriveKey']);
+    var ham = await crypto.subtle.importKey('raw', enc.encode(anahtar), 'PBKDF2', false, ['deriveKey']);
     var key = await crypto.subtle.deriveKey(
       { name: 'PBKDF2', salt: v.b.slice(6, 22), iterations: v.tekrar, hash: 'SHA-256' },
       ham, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);

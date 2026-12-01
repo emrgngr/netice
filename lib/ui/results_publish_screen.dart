@@ -84,9 +84,13 @@ class _ResultsPublishScreenState extends State<ResultsPublishScreen> {
     };
   }
 
+  /// Son [_pairs] çağrısındaki bütün sonuçlar (eşleşmeyen kâğıtlar dahil).
+  List<Result>? _allResults;
+
   List<(Student, Result)> _pairs(AppStore store, Exam exam) {
+    final all = _allResults = store.resultsOf(exam);
     final list = [
-      for (final r in store.resultsOf(exam))
+      for (final r in all)
         if (store.studentById[r.sheet.studentId] case final s?) (s, r),
     ];
     list.sort((a, b) => a.$1.fullName.compareTo(b.$1.fullName));
@@ -130,7 +134,9 @@ class _ResultsPublishScreenState extends State<ResultsPublishScreen> {
       [for (final (s, r) in pairs) '${s.id}:${r.score}'],
     ]);
     if (key == _cacheKey && _cache != null) return _cache;
-    final results = [for (final (_, r) in pairs) r];
+    // Sıra ve sınıf ortalaması sınav raporuyla aynı olsun: öğrencisi
+    // eşleşmemiş kâğıtlar da hesaba katılır.
+    final results = _allResults ?? [for (final (_, r) in pairs) r];
     final report = ExamReport.build(exam, results);
     final deneme = exam.isMultiSubject ? DenemeReport.build(exam, results) : null;
     final school = store.reportSchool;

@@ -62,11 +62,13 @@ class _OfflineResultsScreenState extends State<OfflineResultsScreen> {
   Future<List<SlipItem>> _items() async {
     final store = StoreScope.of(context);
     final exam = _exam!;
+    // Sıra ve sınıf ortalaması sınav raporuyla aynı olsun: öğrencisi
+    // eşleşmemiş kâğıtlar da hesaba katılır.
+    final results = store.resultsOf(exam);
     final pairs = [
-      for (final r in store.resultsOf(exam))
+      for (final r in results)
         if (store.studentById[r.sheet.studentId] case final s?) (s, r),
     ]..sort((a, b) => a.$1.fullName.compareTo(b.$1.fullName));
-    final results = [for (final (_, r) in pairs) r];
     final report = ExamReport.build(exam, results);
     final deneme = exam.isMultiSubject ? DenemeReport.build(exam, results) : null;
     final codes = await ResultCodes.instance.codesFor(exam.id, [for (final (s, _) in pairs) s.id]);

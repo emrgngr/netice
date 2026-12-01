@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io' show ZLibCodec;
+import 'dart:isolate';
 import 'dart:math' as math;
 import 'dart:typed_data';
 
@@ -100,8 +101,40 @@ class ResultLink {
     );
   }
 
+  /// Okul numarası anahtarı: listede numara başında sıfırlarla yazılmış
+  /// olabilir (0023330001); öğrenci çoğu zaman sıfırsız yazar. Karekod
+  /// sıfırsız biçimle şifrelenir (site aynı kuralı uygular).
+  static String numberSecret(String s) {
+    final n = normalizeSecret(s);
+    return RegExp(r'^\d+$').hasMatch(n) ? n.replaceFirst(RegExp(r'^0+(?=\d)'), '') : n;
+  }
+
+  /// Yazılan anahtarın denenecek biçimleri. Okul numarasında önce sıfırsız
+  /// biçim, sonra (eski kartlar için) yazıldığı gibi.
+  static List<String> secretCandidates(ResultKeyType type, String typed) {
+    final n = normalizeSecret(typed);
+    if (type != ResultKeyType.number) return [n];
+    final z = numberSecret(typed);
+    return {z, n}.toList();
+  }
+
+  /// [decode]'u ayrı iş parçacığında çalıştırır: anahtar türetme bilerek
+  /// yavaştır, ekran donmasın.
+  static Future<Map<String, Object?>?> decodeInBackground(String link, String secret) =>
+      Isolate.run(() => decode(link, secret));
+
   /// Şifreyi çözer. Anahtar yanlışsa ya da veri bozuksa null.
   static Future<Map<String, Object?>?> decode(String link, String secret) async {
+    final info = inspect(link);
+    if (info == null) return null;
+    for (final c in secretCandidates(info.keyType, secret)) {
+      final r = await _decodeWith(link, c);
+      if (r != null) return r;
+    }
+    return null;
+  }
+
+  static Future<Map<String, Object?>?> _decodeWith(String link, String secret) async {
     final bytes = _bytes(link);
     final info = inspect(link);
     if (bytes == null || info == null) return null;

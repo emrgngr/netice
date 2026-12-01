@@ -94,7 +94,8 @@ class _ResultsInboxScreenState extends State<ResultsInboxScreen> {
         ],
       ),
     );
-    c.dispose();
+    // Pencere kapanış animasyonu bitmeden alan silinmesin.
+    Future<void>.delayed(const Duration(seconds: 1), c.dispose);
     if (link != null && link.trim().isNotEmpty) await _addLink(link);
   }
 
@@ -120,7 +121,7 @@ class _ResultsInboxScreenState extends State<ResultsInboxScreen> {
               busy = true;
               error = '';
             });
-            final data = await ResultLink.decode(link, c.text);
+            final data = await ResultLink.decodeInBackground(link, c.text);
             if (!ctx.mounted) return;
             if (data == null) {
               tries++;
@@ -171,7 +172,8 @@ class _ResultsInboxScreenState extends State<ResultsInboxScreen> {
         },
       ),
     );
-    c.dispose();
+    // Pencere kapanış animasyonu bitmeden alan silinmesin.
+    Future<void>.delayed(const Duration(seconds: 1), c.dispose);
     if (saved == null || !mounted) return;
     await ResultsInbox.instance.add(saved);
     if (!mounted) return;
