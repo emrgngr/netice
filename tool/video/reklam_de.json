@@ -1,0 +1,39 @@
+{
+ "_not": "Kısa dikey reklam videoları (tool/video/egitim.py --reklam=15|30 --dikey). Her satır egitim_<dil>.json'daki bir sahneyi kısa anlatımla kullanır.",
+ "15": [
+  {
+   "id": "kanca",
+   "metin": "Eine Prüfung kostet Lehrkräfte Stunden. Mit Netice sind es Minuten."
+  },
+  {
+   "id": "okut",
+   "metin": "Bogen vor die Kamera halten: in Sekunden gelesen, Analyse und Zeugnis fertig."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Laden Sie Netice heute kostenlos."
+  }
+ ],
+ "30": [
+  {
+   "id": "kanca",
+   "metin": "Fragen schreiben, Bögen auswerten, Berichte erstellen... Eine Prüfung dauert Stunden. Mit Netice nur Minuten."
+  },
+  {
+   "id": "hazirla_soru",
+   "metin": "Laden Sie Ihre Unterrichtsnotizen hoch; Netice macht daraus Fragen, Hefte und Lösungsschlüssel."
+  },
+  {
+   "id": "okut",
+   "metin": "Kamera auf den Bogen halten: Jeder Antwortbogen ist in Sekunden gelesen."
+  },
+  {
+   "id": "raporla",
+   "metin": "Analyse, Zeugnis und offizieller Bericht mit einem Tipp, und die Ergebnisse gehen auch an die Eltern."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Das Auswerten ist immer kostenlos. Laden Sie Netice noch heute."
+  }
+ ]
+}

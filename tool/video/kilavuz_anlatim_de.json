@@ -8,7 +8,8 @@
   "data": "Einstellungen und Ihre Daten",
   "library": "Fragenbank und Aufgabenhefte",
   "pro": "Netice Pro",
-  "fix": "Löschen und Korrigieren"
+  "fix": "Löschen und Korrigieren",
+  "results": "Meine Ergebnisse"
  },
  "k_sinav_ayar": "In den Prüfungseinstellungen legen Sie die volle Punktzahl, die Bestehensgrenze und den Abzug für falsche Antworten fest. Hier fügen Sie auch Hefttypen und schriftliche Fragen hinzu.",
  "k_sablon": "Wenn Sie den Bogen eines Verlags oder einer anderen Firma verwenden, legen Sie dafür einmal eine Vorlage unter Andere Bögen in den Einstellungen an.",
@@ -49,5 +50,11 @@
  "k_rozet": "Unter den Berichten, Zeugnissen, Testheften und optischen Antwortbögen, die Netice erstellt, stehen offizielle Store-Badges und ein QR-Code zum Herunterladen. Unter Einstellungen, Dokumente wählen Sie aus, wo sie erscheinen, welche Stores angezeigt werden, ob der QR-Code dabei ist und wie alles aussieht. In der kostenlosen Version bleiben die Badges an. Mit Netice Pro können Sie sie ausschalten.",
  "k_telefonsuz": "In Einrichtungen, in denen Lernende keine Smartphones nutzen, etwa Militärschulen, Polizeiakademien und Gendarmerieschulen, nutzen Sie Netice ganz am Computer. Wählen Sie die Art der Einrichtung, scannen Sie die Bögen als PDF und lesen Sie sie ein, drucken Sie die Ergebnisse gesammelt aus und besprechen Sie die Analyse mit der Klasse am Smartboard. Kein Internet und kein Konto nötig.",
  "k_sonuclarim": "Sollen Schüler ihr Ergebnis auf dem eigenen Handy sehen, öffnen Sie im Prüfungsmenü QR-Code für Meine Ergebnisse. Wählen Sie, womit das Ergebnis geöffnet wird: persönliches Passwort, Schülernummer oder die letzten vier Ziffern der Telefonnummer der Eltern. Legen Sie Gültigkeit und angezeigte Angaben fest und drucken Sie die Karten. Scannt ein Schüler den QR-Code, öffnet sich das Ergebnis auf neticeoptik.com/sonuc oder in der Netice-App. Das Ergebnis wird an keinen Server gesendet.",
- "k_telefonsuz_sonuc": "In Einrichtungen, in denen Schüler kein Handy nutzen, öffnen Sie im Prüfungsmenü Ergebnisausgabe ohne Handy. Jeder Schüler erhält einen Ergebniscode für diese Prüfung. Drucken Sie Codekarten oder verschlossene Ergebniszettel und teilen Sie sie aus, oder hängen Sie die Liste mit Codes ohne Namen ans Schwarze Brett. In der Ergebnisecke oder am Smartboard gibt der Schüler seinen Code ein und sieht nur sein eigenes Ergebnis."
+ "k_telefonsuz_sonuc": "In Einrichtungen, in denen Schüler kein Handy nutzen, öffnen Sie im Prüfungsmenü Ergebnisausgabe ohne Handy. Jeder Schüler erhält einen Ergebniscode für diese Prüfung. Drucken Sie Codekarten oder verschlossene Ergebniszettel und teilen Sie sie aus, oder hängen Sie die Liste mit Codes ohne Namen ans Schwarze Brett. In der Ergebnisecke oder am Smartboard gibt der Schüler seinen Code ein und sieht nur sein eigenes Ergebnis.",
+ "k_sonuc_liste": "Schüler oder Eltern scannen den QR-Code auf der Karte mit der Handykamera. Ist Netice installiert, tippen sie unter Profil bei Meine Ergebnisse auf Ergebnis hinzufügen, scannen den QR-Code und geben ihren Schlüssel ein. Das Ergebnis bleibt nur auf diesem Gerät; Eltern sehen hier die Ergebnisse mehrerer Kinder zusammen.",
+ "k_sonuc_ac": "Die Seite zeigt Punkte, Niveau, richtige, falsche und leere Antworten, Netto, Rang in der Klasse und den Klassendurchschnitt. Darunter stehen die Ergebnisse nach Themen und Frage für Frage. Ist Netice nicht installiert, öffnet sich dieselbe Seite unter neticeoptik.com/sonuc.",
+ "k_sonuc_kosesi": "In Einrichtungen ohne Handys öffnen Sie den Computer der Einrichtung als Ergebnisecke. Er läuft im Vollbild, und der Schüler gibt den achtstelligen Ergebniscode von seiner Karte mit den Tasten auf dem Bildschirm ein.",
+ "k_sonuc_kosesi_ac": "Stimmt der Code, erscheint nur das Ergebnis dieses Schülers. Ist die Zeit abgelaufen, schließt sich der Bildschirm von selbst und ist für den nächsten bereit. Nach zu vielen Fehlversuchen muss kurz gewartet werden.",
+ "k_akilli_tahta": "Am Smartboard kommen die Schüler nacheinander. Der Code wird verdeckt eingegeben und das Ergebnis erscheint unscharf; lesbar wird es, solange der Schüler die Fläche gedrückt hält. So sehen Mitschüler es nicht.",
+ "k_tahta_sinif": "Die Klassenansicht zeigt keine Namen. Jeder findet sein Ergebnis über die letzten vier Zeichen seines Codes. Daneben werden der Klassenerfolg Frage für Frage und die Punkteverteilung gemeinsam besprochen."
 }

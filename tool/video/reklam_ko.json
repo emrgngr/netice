@@ -1,0 +1,39 @@
+{
+ "_not": "Kısa dikey reklam videoları (tool/video/egitim.py --reklam=15|30 --dikey). Her satır egitim_<dil>.json'daki bir sahneyi kısa anlatımla kullanır.",
+ "15": [
+  {
+   "id": "kanca",
+   "metin": "시험 한 번에 선생님은 몇 시간을 씁니다. Netice라면 몇 분이면 됩니다."
+  },
+  {
+   "id": "okut",
+   "metin": "답안지를 카메라에 비추면 몇 초 만에 읽고, 분석과 성적표까지 완성됩니다."
+  },
+  {
+   "id": "kapanis",
+   "metin": "지금 Netice를 무료로 내려받으세요."
+  }
+ ],
+ "30": [
+  {
+   "id": "kanca",
+   "metin": "문제 출제, 채점, 보고서 작성까지… 시험 한 번에 몇 시간이 걸립니다. Netice라면 몇 분이면 됩니다."
+  },
+  {
+   "id": "hazirla_soru",
+   "metin": "수업 노트를 올리면 Netice가 문제, 시험지, 정답표를 만들어 줍니다."
+  },
+  {
+   "id": "okut",
+   "metin": "카메라를 답안지에 비추세요. 모든 OMR 답안지를 몇 초 만에 읽습니다."
+  },
+  {
+   "id": "raporla",
+   "metin": "분석, 성적표, 공식 보고서가 한 번에 완성되고 결과는 보호자에게도 전달됩니다."
+  },
+  {
+   "id": "kapanis",
+   "metin": "채점은 언제나 무료입니다. 지금 Netice를 내려받으세요."
+  }
+ ]
+}

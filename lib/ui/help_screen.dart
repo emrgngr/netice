@@ -7,6 +7,7 @@ import 'section_icons.dart';
 import 'service_cards.dart';
 import 'theme.dart';
 import 'video_guide_screen.dart';
+import 'video_offline.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 import '../core/ads.dart';
@@ -26,12 +27,20 @@ class HelpScreen extends StatefulWidget {
 class _HelpScreenState extends State<HelpScreen> {
   String _q = '';
 
+  @override
+  void initState() {
+    super.initState();
+    // Bilgisayarda kılavuz videoları arka planda indirilir; sonra internetsiz izlenir.
+    VideoOffline.autoOnDesktop();
+  }
+
   static IconData _icon(String name) => switch (name) {
         'start' => Icons.rocket_launch_outlined,
         'exam' => Icons.edit_note_rounded,
         'print' => Icons.print_outlined,
         'scan' => Icons.document_scanner_outlined,
         'report' => Icons.insights_rounded,
+        'results' => Icons.qr_code_2_rounded,
         'library' => Icons.local_library_outlined,
         'fix' => Icons.delete_sweep_outlined,
         'data' => Icons.shield_outlined,
@@ -143,6 +152,7 @@ class _HelpScreenState extends State<HelpScreen> {
           ]);
         }),
       ),
+      if (VideoGuide.inApp) const Padding(padding: EdgeInsets.fromLTRB(16, 12, 16, 0), child: VideoOfflineCard()),
       const AdSlot.card(AdPage.help, padding: EdgeInsets.fromLTRB(16, 12, 16, 0)),
       search(tr('Kılavuzda ara (ör. yedek, kitapçık)')),
       TwoColumns(wide: wide, children: [

@@ -8,7 +8,8 @@
   "data": "Réglages et données",
   "library": "Banque de questions et sujets",
   "pro": "Netice Pro",
-  "fix": "Supprimer et corriger"
+  "fix": "Supprimer et corriger",
+  "results": "Mes résultats"
  },
  "k_sinav_ayar": "Dans les réglages de l'évaluation, fixez la note maximale, le seuil de réussite et la pénalité des réponses fausses. Vous y ajoutez aussi les types de sujet et les questions écrites.",
  "k_sablon": "Si vous utilisez la grille d'un éditeur ou d'une autre société, créez-en une fois un modèle dans Réglages, rubrique Autres grilles.",
@@ -49,5 +50,11 @@
  "k_rozet": "Les rapports, bulletins, livrets et feuilles optiques préparés par Netice portent en bas les badges officiels des magasins d'applications et un QR code de téléchargement. Dans Réglages, section Documents, vous choisissez où ils apparaissent, quels magasins afficher, le QR code et l'apparence. Les badges restent affichés dans la version gratuite ; avec Netice Pro, vous pouvez les masquer.",
  "k_telefonsuz": "Dans les établissements où les élèves n’utilisent pas de smartphone, comme les écoles militaires, les académies de police et les écoles de gendarmerie, vous utilisez Netice entièrement sur ordinateur. Choisissez le type d’établissement, numérisez les feuilles en PDF et lisez-les, imprimez les résultats en lot et étudiez l’analyse avec la classe au tableau interactif. Ni internet ni compte nécessaires.",
  "k_sonuclarim": "Si vous voulez que les élèves voient leur résultat sur leur propre téléphone, ouvrez QR code Mes résultats depuis le menu de l'examen. Choisissez avec quoi le résultat s'ouvre : mot de passe personnel, numéro d'élève ou les quatre derniers chiffres du téléphone du parent. Fixez la durée et les informations affichées, puis imprimez les cartes. Quand l'élève scanne le QR code, le résultat s'ouvre sur neticeoptik.com/sonuc ou dans l'application Netice. Le résultat n'est envoyé à aucun serveur.",
- "k_telefonsuz_sonuc": "Dans les établissements où les élèves n'utilisent pas de téléphone, ouvrez Remise des résultats sans téléphone depuis le menu de l'examen. Chaque élève reçoit un code de résultat pour cet examen. Imprimez des cartes de code ou des bulletins fermés et distribuez-les, ou affichez la liste par code sans noms. Au Coin des résultats ou sur le tableau interactif, l'élève saisit son code et ne voit que son propre résultat."
+ "k_telefonsuz_sonuc": "Dans les établissements où les élèves n'utilisent pas de téléphone, ouvrez Remise des résultats sans téléphone depuis le menu de l'examen. Chaque élève reçoit un code de résultat pour cet examen. Imprimez des cartes de code ou des bulletins fermés et distribuez-les, ou affichez la liste par code sans noms. Au Coin des résultats ou sur le tableau interactif, l'élève saisit son code et ne voit que son propre résultat.",
+ "k_sonuc_liste": "L'élève ou le parent scanne le QR code de la carte avec l'appareil photo du téléphone. Si Netice est installé, il touche Ajouter un résultat dans Mes résultats du Profil, scanne le QR code et saisit sa clé. Le résultat reste sur cet appareil ; un parent peut y voir ensemble les résultats de plusieurs enfants.",
+ "k_sonuc_ac": "La page affiche la note, le niveau, les réponses justes, fausses et vides, le net, le rang dans la classe et la moyenne de la classe. En dessous figurent les résultats par thème et question par question. Sans Netice, la même page s'ouvre sur neticeoptik.com/sonuc.",
+ "k_sonuc_kosesi": "Dans les établissements sans téléphone, ouvrez l'ordinateur de l'établissement en Coin des résultats. Il passe en plein écran et l'élève saisit avec les touches à l'écran le code de résultat à huit caractères de sa carte.",
+ "k_sonuc_kosesi_ac": "Si le code est correct, seul le résultat de cet élève s'affiche. Une fois le temps écoulé, l'écran se ferme tout seul et attend l'élève suivant. Après trop d'essais erronés, il faut patienter un instant.",
+ "k_akilli_tahta": "Au tableau interactif, les élèves passent un par un. Le code est saisi masqué et le résultat apparaît flou ; il devient lisible tant que l'élève maintient la zone appuyée. Ainsi, les camarades ne le voient pas.",
+ "k_tahta_sinif": "La vue de classe n'affiche aucun nom. Chacun retrouve son résultat grâce aux quatre derniers caractères de son code. À côté, la réussite de la classe question par question et la répartition des notes sont étudiées ensemble."
 }

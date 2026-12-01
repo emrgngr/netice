@@ -8,7 +8,8 @@
   "data": "Ayarlar ve verileriniz",
   "library": "Soru bankası ve kitapçık",
   "pro": "Netice Pro",
-  "fix": "Silme ve düzeltme"
+  "fix": "Silme ve düzeltme",
+  "results": "Sonuçlarım"
  },
  "k_sinav_ayar": "Sınav ayarlarında tam puanı, geçme puanını ve yanlış götürmeyi belirleyin. Kitapçık türlerini ve klasik soruları da buradan ekleyin.",
  "k_sablon": "Yayınevi ya da başka bir firmanın formunu kullanacaksanız Ayarlar'daki Başka firma formları bölümünden bir kez şablon oluşturun.",
@@ -49,5 +50,11 @@
  "k_rozet": "Netice'nin hazırladığı raporların, karnelerin, kitapçıkların ve optik formların altında resmî mağaza rozetleri ve indirme karekodu bulunur. Ayarlar, Belgeler bölümünden nerede görüneceğini, mağazaları, karekodu ve görünümü seçersiniz. Ücretsiz sürümde rozetler açık kalır; Netice Pro ile kapatabilirsiniz.",
  "k_telefonsuz": "Askerî okullar, polis akademisi ve jandarma okulları gibi öğrencilerin akıllı telefon kullanmadığı kurumlarda Netice'yi tamamen bilgisayardan kullanırsınız. Kurum türünü seçin, formları tarayıcıyla PDF olarak tarayıp okutun, sonuçları toplu belge çıktısıyla yazdırın ve analizi akıllı tahtada sınıfla birlikte inceleyin. İnternet ve hesap gerekmez.",
  "k_sonuclarim": "Öğrenciler sonucunu kendi telefonunda görsün isterseniz sınav menüsünden Sonuçlarım karekodu'nu açın. Sonucun neyle açılacağını seçin: kişisel şifre, okul numarası ya da veli telefonunun son dört hanesi. Süreyi ve görünecek bilgileri belirleyip kartları yazdırın. Öğrenci karekodu okuttuğunda sonucu neticeoptik.com/sonuc sayfasında ya da Netice uygulamasında açılır. Sonuç hiçbir sunucuya gönderilmez.",
- "k_telefonsuz_sonuc": "Öğrencilerin telefon kullanmadığı kurumlarda sınav menüsünden Telefonsuz sonuç dağıtımı'nı açın. Her öğrenciye bu sınava özel bir sonuç kodu verilir. Kod kartlarını ya da kapalı sonuç fişlerini basıp elden dağıtın, adsız kodlu ilan listesini panoya asın. Sonuç köşesinde ya da akıllı tahtada öğrenci kodunu yazar ve yalnız kendi sonucunu görür."
+ "k_telefonsuz_sonuc": "Öğrencilerin telefon kullanmadığı kurumlarda sınav menüsünden Telefonsuz sonuç dağıtımı'nı açın. Her öğrenciye bu sınava özel bir sonuç kodu verilir. Kod kartlarını ya da kapalı sonuç fişlerini basıp elden dağıtın, adsız kodlu ilan listesini panoya asın. Sonuç köşesinde ya da akıllı tahtada öğrenci kodunu yazar ve yalnız kendi sonucunu görür.",
+ "k_sonuc_liste": "Öğrenci ya da veli, kartındaki karekodu telefon kamerasıyla okutur. Netice yüklüyse Profil'deki Sonuçlarım bölümünde Sonuç ekle'ye dokunur, karekodu okutur ve anahtarını yazar. Sonuç yalnız o cihazda saklanır; bir veli birden çok çocuğunun sonuçlarını burada birlikte görebilir.",
+ "k_sonuc_ac": "Açılan sayfada puan, düzey, doğru, yanlış ve boş sayıları, net, sınıftaki sıra ve sınıf ortalaması görünür. Altında konu konu başarı ve soru soru doğru yanlışlar yer alır. Netice yüklü değilse aynı sayfa neticeoptik.com/sonuc adresinde açılır.",
+ "k_sonuc_kosesi": "Telefon kullanılmayan kurumlarda kurum bilgisayarını Sonuç köşesi olarak açın. Ekran tam ekran olur; öğrenci kartındaki sekiz karakterlik sonuç kodunu ekrandaki tuşlarla yazar.",
+ "k_sonuc_kosesi_ac": "Kod doğruysa yalnız o öğrencinin sonucu görünür. Süre dolunca ekran kendiliğinden kapanır ve sıradaki öğrenciye hazır olur. Çok fazla yanlış denemede ekran kısa bir süre bekletir.",
+ "k_akilli_tahta": "Akıllı tahtada öğrenciler sırayla gelir. Kod gizli yazılır ve sonuç bulanık görünür; öğrenci alanı basılı tuttuğunda okunur. Böylece arkadaşları sonucu göremez.",
+ "k_tahta_sinif": "Sınıf görünümünde isim yoktur. Herkes kendi sonucunu kodunun son dört karakteriyle bulur. Yanında soru soru sınıf başarısı ve puan dağılımı sınıfla birlikte incelenir."
 }

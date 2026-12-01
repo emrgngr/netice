@@ -1,0 +1,39 @@
+{
+ "_not": "Kısa dikey reklam videoları (tool/video/egitim.py --reklam=15|30 --dikey). Her satır egitim_<dil>.json'daki bir sahneyi kısa anlatımla kullanır.",
+ "15": [
+  {
+   "id": "kanca",
+   "metin": "一回の試験で先生は何時間も使います。Netice なら数分です。"
+  },
+  {
+   "id": "okut",
+   "metin": "用紙をカメラにかざすだけ。数秒で読み取り、分析も通知表も完成。"
+  },
+  {
+   "id": "kapanis",
+   "metin": "Netice を今すぐ無料でダウンロード。"
+  }
+ ],
+ "30": [
+  {
+   "id": "kanca",
+   "metin": "問題作り、採点、報告書づくり……一回の試験に何時間もかかります。Netice なら数分です。"
+  },
+  {
+   "id": "hazirla_soru",
+   "metin": "授業ノートをアップロードすれば、Netice が問題、冊子、解答を作ります。"
+  },
+  {
+   "id": "okut",
+   "metin": "カメラを用紙に向けるだけ。どのマークシートも数秒で読み取ります。"
+  },
+  {
+   "id": "raporla",
+   "metin": "分析、通知表、公式レポートがワンタップで完成。結果は保護者にも届きます。"
+  },
+  {
+   "id": "kapanis",
+   "metin": "読み取りはいつでも無料。Netice を今すぐダウンロード。"
+  }
+ ]
+}

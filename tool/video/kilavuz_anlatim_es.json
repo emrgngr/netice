@@ -8,7 +8,8 @@
   "data": "Ajustes y tus datos",
   "library": "Banco de preguntas y cuadernillos",
   "pro": "Netice Pro",
-  "fix": "Borrar y corregir"
+  "fix": "Borrar y corregir",
+  "results": "Mis resultados"
  },
  "k_sinav_ayar": "En Ajustes del examen, fija la puntuación máxima, la nota de aprobado y si las incorrectas restan. Aquí también añades tipos de cuadernillo y preguntas escritas.",
  "k_sablon": "Si usas la hoja de una editorial o de otra empresa, crea una plantilla una sola vez en Ajustes, apartado Otras hojas.",
@@ -49,5 +50,11 @@
  "k_rozet": "Los informes, boletas, cuadernillos y hojas de respuestas que prepara Netice llevan al pie las insignias oficiales de las tiendas y un código QR de descarga. En Ajustes, sección Documentos, eliges dónde aparecen, qué tiendas mostrar, el código QR y el diseño. En la versión gratuita las insignias se mantienen; con Netice Pro puedes quitarlas.",
  "k_telefonsuz": "En instituciones donde los estudiantes no usan smartphones, como escuelas militares, academias de policía y escuelas de gendarmería, usted usa Netice por completo en la computadora. Elija el tipo de institución, escanee las hojas en PDF y léalas, imprima los resultados con la impresión masiva de documentos y revise el análisis con la clase en la pizarra digital. No se necesita internet ni cuenta.",
  "k_sonuclarim": "Si quiere que los alumnos vean su resultado en su propio teléfono, abra Código QR de Mis resultados desde el menú del examen. Elija con qué se abre el resultado: contraseña personal, número de alumno o los cuatro últimos dígitos del teléfono del tutor. Fije la duración y lo que se muestra, e imprima las tarjetas. Cuando el alumno escanea el código QR, el resultado se abre en neticeoptik.com/sonuc o en la app Netice. El resultado no se envía a ningún servidor.",
- "k_telefonsuz_sonuc": "En los centros donde los alumnos no usan teléfono, abra Entrega de resultados sin teléfono desde el menú del examen. Cada alumno recibe un código de resultado para este examen. Imprima tarjetas de código u hojas de resultado cerradas y repártalas, o cuelgue en el tablón la lista por código sin nombres. En el Rincón de resultados o en la pizarra digital, el alumno escribe su código y ve solo su propio resultado."
+ "k_telefonsuz_sonuc": "En los centros donde los alumnos no usan teléfono, abra Entrega de resultados sin teléfono desde el menú del examen. Cada alumno recibe un código de resultado para este examen. Imprima tarjetas de código u hojas de resultado cerradas y repártalas, o cuelgue en el tablón la lista por código sin nombres. En el Rincón de resultados o en la pizarra digital, el alumno escribe su código y ve solo su propio resultado.",
+ "k_sonuc_liste": "El alumno o el tutor escanea el código QR de la tarjeta con la cámara del teléfono. Si tiene Netice, toca Añadir resultado en Mis resultados del Perfil, escanea el código QR y escribe su clave. El resultado se guarda solo en ese dispositivo; un tutor puede ver aquí juntos los resultados de varios hijos.",
+ "k_sonuc_ac": "La página muestra la puntuación, el nivel, las respuestas correctas, incorrectas y en blanco, el neto, la posición en la clase y la media de la clase. Debajo aparecen los resultados por tema y pregunta por pregunta. Sin Netice, la misma página se abre en neticeoptik.com/sonuc.",
+ "k_sonuc_kosesi": "En los centros donde no se usan teléfonos, abra el ordenador del centro como Rincón de resultados. Pasa a pantalla completa y el alumno escribe con las teclas en pantalla el código de resultado de ocho caracteres de su tarjeta.",
+ "k_sonuc_kosesi_ac": "Si el código es correcto, aparece solo el resultado de ese alumno. Al acabar el tiempo, la pantalla se cierra sola y queda lista para el siguiente. Tras demasiados intentos fallidos, hay que esperar un momento.",
+ "k_akilli_tahta": "En la pizarra digital, los alumnos pasan de uno en uno. El código se escribe oculto y el resultado aparece borroso; se lee mientras el alumno mantiene pulsada la zona. Así los compañeros no lo ven.",
+ "k_tahta_sinif": "La vista de clase no muestra nombres. Cada uno encuentra su resultado por los cuatro últimos caracteres de su código. Al lado se revisan con la clase el acierto pregunta por pregunta y la distribución de notas."
 }

@@ -8,7 +8,8 @@
   "data": "Configurações e seus dados",
   "library": "Banco de questões e cadernos",
   "pro": "Netice Pro",
-  "fix": "Excluir e corrigir"
+  "fix": "Excluir e corrigir",
+  "results": "Meus resultados"
  },
  "k_sinav_ayar": "Nas configurações da prova, defina a nota máxima, a nota de aprovação e o desconto por erro. Também adicione aqui os tipos de caderno e as questões dissertativas.",
  "k_sablon": "Se for usar o formulário de uma editora ou de outra empresa, crie um modelo uma única vez na seção Outros formulários, em Configurações.",
@@ -49,5 +50,11 @@
  "k_rozet": "Os relatórios, boletins, cadernos de prova e folhas de respostas que o Netice gera trazem, no rodapé, os selos oficiais das lojas de aplicativos e um QR code para download. Em Configurações, na seção Documentos, você escolhe onde eles aparecem, quais lojas, o QR code e o visual. Na versão gratuita os selos permanecem; com o Netice Pro você pode desativá-los.",
  "k_telefonsuz": "Em instituições onde os alunos não usam smartphone, como escolas militares, academias de polícia e escolas da gendarmaria, você usa o Netice inteiramente no computador. Escolha o tipo de instituição, digitalize as folhas em PDF e leia, imprima os resultados com a impressão em lote e analise com a turma na lousa digital. Não precisa de internet nem de conta.",
  "k_sonuclarim": "Se quiser que os alunos vejam o resultado no próprio celular, abra QR code de Meus resultados no menu da prova. Escolha com o que o resultado abre: senha pessoal, número de matrícula ou os quatro últimos dígitos do telefone do responsável. Defina o prazo e o que aparece e imprima os cartões. Quando o aluno lê o QR code, o resultado abre em neticeoptik.com/sonuc ou no app Netice. O resultado não é enviado a nenhum servidor.",
- "k_telefonsuz_sonuc": "Nas instituições em que os alunos não usam celular, abra Entrega de resultados sem celular no menu da prova. Cada aluno recebe um código de resultado para esta prova. Imprima cartões de código ou folhas de resultado fechadas e entregue, ou afixe no mural a lista por código sem nomes. No Canto de resultados ou na lousa digital, o aluno digita o código e vê só o próprio resultado."
+ "k_telefonsuz_sonuc": "Nas instituições em que os alunos não usam celular, abra Entrega de resultados sem celular no menu da prova. Cada aluno recebe um código de resultado para esta prova. Imprima cartões de código ou folhas de resultado fechadas e entregue, ou afixe no mural a lista por código sem nomes. No Canto de resultados ou na lousa digital, o aluno digita o código e vê só o próprio resultado.",
+ "k_sonuc_liste": "O aluno ou o responsável lê o QR code do cartão com a câmera do celular. Se tiver o Netice, toca em Adicionar resultado em Meus resultados no Perfil, lê o QR code e digita a sua chave. O resultado fica só naquele aparelho; um responsável pode ver aqui juntos os resultados de vários filhos.",
+ "k_sonuc_ac": "A página mostra a nota, o nível, os acertos, erros e brancos, o líquido, a posição na turma e a média da turma. Abaixo estão os resultados por assunto e questão por questão. Sem o Netice, a mesma página abre em neticeoptik.com/sonuc.",
+ "k_sonuc_kosesi": "Nas instituições sem celular, abra o computador da instituição como Canto de resultados. Ele fica em tela cheia e o aluno digita, com as teclas na tela, o código de resultado de oito caracteres do seu cartão.",
+ "k_sonuc_kosesi_ac": "Se o código estiver certo, aparece só o resultado daquele aluno. Quando o tempo acaba, a tela fecha sozinha e fica pronta para o próximo. Depois de muitas tentativas erradas, é preciso esperar um pouco.",
+ "k_akilli_tahta": "Na lousa digital, os alunos vêm um de cada vez. O código é digitado oculto e o resultado aparece desfocado; fica legível enquanto o aluno mantém a área pressionada. Assim os colegas não veem.",
+ "k_tahta_sinif": "A visão da turma não mostra nomes. Cada um encontra seu resultado pelos quatro últimos caracteres do código. Ao lado, o acerto da turma questão por questão e a distribuição das notas são analisados juntos."
 }

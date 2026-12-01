@@ -1,0 +1,39 @@
+{
+ "_not": "Kısa dikey reklam videoları (tool/video/egitim.py --reklam=15|30 --dikey). Her satır egitim_<dil>.json'daki bir sahneyi kısa anlatımla kullanır.",
+ "15": [
+  {
+   "id": "kanca",
+   "metin": "Bir imtahan müəllimə saatlarla iş çıxarır. Netice ilə dəqiqələr kifayətdir."
+  },
+  {
+   "id": "okut",
+   "metin": "Vərəqi kameraya tutun: saniyələr içində oxunur, analiz və karne hazırdır."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Netice-ni bu gün pulsuz yükləyin."
+  }
+ ],
+ "30": [
+  {
+   "id": "kanca",
+   "metin": "Sual yazmaq, vərəq oxumaq, hesabat hazırlamaq... Bir imtahan saatlarla çəkir. Netice ilə dəqiqələr kifayətdir."
+  },
+  {
+   "id": "hazirla_soru",
+   "metin": "Dərs qeydlərinizi yükləyin; Netice onlardan suallar, kitabça və cavab açarı hazırlayır."
+  },
+  {
+   "id": "okut",
+   "metin": "Kameranı vərəqə tutun: hər optik vərəq saniyələr içində oxunur."
+  },
+  {
+   "id": "raporla",
+   "metin": "Analiz, karne və rəsmi hesabat bir toxunuşla hazırdır, nəticələr valideynə də gedir."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Oxumaq həmişə pulsuzdur. Netice-ni bu gün yükləyin."
+  }
+ ]
+}

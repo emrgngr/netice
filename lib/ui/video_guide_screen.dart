@@ -25,7 +25,7 @@ class VideoGuide {
   static const languages = ['tr', 'en', 'de', 'fr', 'ru', 'az', 'es', 'it', 'ar', 'zh', 'ja', 'pt', 'hi', 'id', 'ko'];
 
   /// Kılavuzun bölüm videoları (GuideSection.icon ile aynı adlar).
-  static const sections = ['start', 'exam', 'print', 'scan', 'report', 'library', 'fix', 'data', 'pro'];
+  static const sections = ['start', 'exam', 'print', 'scan', 'report', 'results', 'library', 'fix', 'data', 'pro'];
 
   /// Dikey (9:16) genel tanıtım videosu: tool/video/egitim.py --dikey,
   /// "egitim-videolari" sürümünde. Instagram Reels / YouTube Shorts için de uygun.
@@ -86,7 +86,15 @@ class VideoGuide {
   }
 
   /// Videoyu bu cihaza indirir ([onProgress] 0–1). İndirilmişse yeniden indirmez.
-  static Future<File> fetch(String lang, String? section, {void Function(double)? onProgress}) async {
+  static final _inflight = <String, Future<File>>{};
+
+  static Future<File> fetch(String lang, String? section, {void Function(double)? onProgress}) {
+    final key = urlFor(lang, section);
+    // Aynı video aynı anda iki kez indirilmesin (izlerken arka plan kaydı + toplu indirme).
+    return _inflight[key] ??= _fetch(lang, section, onProgress).whenComplete(() => _inflight.remove(key));
+  }
+
+  static Future<File> _fetch(String lang, String? section, void Function(double)? onProgress) async {
     final f = await cacheFile(lang, section);
     if (await f.exists() && await f.length() > 0) return f;
     final client = http.Client();
@@ -228,7 +236,11 @@ class _VideoGuideScreenState extends State<VideoGuideScreen> {
     await old?.dispose();
     VideoPlayerController c;
     try {
-      if (VideoGuide.playFromFile) {
+      final cached = await VideoGuide.cacheFile(_lang, widget.section);
+      if (await cached.exists() && await cached.length() > 0) {
+        // Daha önce indirildi: internet olmadan da dosyadan oynar.
+        c = VideoPlayerController.file(cached);
+      } else if (VideoGuide.playFromFile) {
         final lang = _lang;
         final f = await VideoGuide.fetch(lang, widget.section, onProgress: (p) {
           if (mounted && lang == _lang) setState(() => _progress = p);
@@ -237,6 +249,8 @@ class _VideoGuideScreenState extends State<VideoGuideScreen> {
         c = VideoPlayerController.file(f);
       } else {
         c = VideoPlayerController.networkUrl(Uri.parse(VideoGuide.urlFor(_lang, widget.section)));
+        // İzlenen video arka planda bu cihaza da kaydedilir; sonra internetsiz açılır.
+        VideoGuide.fetch(_lang, widget.section).ignore();
       }
     } catch (_) {
       if (mounted) setState(() => _error = true);
@@ -316,7 +330,7 @@ class _VideoGuideScreenState extends State<VideoGuideScreen> {
                       child: Column(mainAxisSize: MainAxisSize.min, children: [
                         const Icon(Icons.wifi_off_rounded, color: Colors.white70, size: 48),
                         const SizedBox(height: 12),
-                        Text(tr('Video açılamadı. Videoyu izlemek için internet bağlantısı gerekir.'),
+                        Text(tr('Video açılamadı. Bu video bu cihaza henüz indirilmedi; internete bağlıyken Yardım bölümündeki "İnternetsiz izleme" kartından indirebilirsiniz.'),
                             textAlign: TextAlign.center, style: const TextStyle(color: Colors.white)),
                         const SizedBox(height: 16),
                         FilledButton.icon(

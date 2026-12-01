@@ -1,0 +1,39 @@
+{
+ "_not": "Kısa dikey reklam videoları (tool/video/egitim.py --reklam=15|30 --dikey). Her satır egitim_<dil>.json'daki bir sahneyi kısa anlatımla kullanır.",
+ "15": [
+  {
+   "id": "kanca",
+   "metin": "Tek bir sınav, öğretmene saatlerce iş çıkarır. Netice ile dakikalar yeter."
+  },
+  {
+   "id": "okut",
+   "metin": "Kâğıdı kameraya tutun; saniyeler içinde okunur, analiz ve karne hazır."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Netice'yi bugün ücretsiz indirin."
+  }
+ ],
+ "30": [
+  {
+   "id": "kanca",
+   "metin": "Soru yazmak, kâğıt okumak, rapor hazırlamak... Tek bir sınav saatler sürer. Netice ile dakikalar yeter."
+  },
+  {
+   "id": "hazirla_soru",
+   "metin": "Ders notunuzu yükleyin; Netice ondan sorular, kitapçık ve cevap anahtarı hazırlar."
+  },
+  {
+   "id": "okut",
+   "metin": "Kamerayı kâğıda tutun; her optik form saniyeler içinde okunur."
+  },
+  {
+   "id": "raporla",
+   "metin": "Analiz, karne ve resmî rapor tek dokunuşla hazır; sonuçlar veliye de gider."
+  },
+  {
+   "id": "kapanis",
+   "metin": "Okumak her zaman ücretsiz. Netice'yi bugün indirin."
+  }
+ ]
+}

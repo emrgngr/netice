@@ -26,6 +26,7 @@ SIMGELER = {
     'print':    (0xf00c0, '#E879F9', '#A21CAF', '#FFFFFF'),  # Form yazdırma
     'scan':     (0xf6ce, '#34D399', '#047857', '#FFFFFF'),   # Kâğıt okut
     'report':   (0xf00ce, '#22D3EE', '#0E7490', '#FFFFFF'),  # Sonuçlar ve raporlar
+    'results':  (0xf00ca, '#34D399', '#047857', '#FFFFFF'),  # Sonuçlarım (karekod, telefonsuz dağıtım)
     'library':  (0xf872, '#FB923C', '#C2410C', '#FFFFFF'),   # Soru bankası
     'booklet':  (0xf8b4, '#FB7185', '#BE123C', '#FFFFFF'),   # Kitapçık
     'fix':      (0xf732, '#FBBF24', '#D97706', '#FFFFFF'),   # Kontrol ve düzeltme
