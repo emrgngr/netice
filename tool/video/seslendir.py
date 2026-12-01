@@ -97,6 +97,22 @@ def main(lang):
     produce(lang, jobs, release=EGITIM_RELEASE)
 
 
+REPO = os.environ.get('GITHUB_REPOSITORY', 'emrgngr/netice')
+
+
+def release_assets(tag):
+    """Sürümdeki dosya adları (okunamazsa None: o zaman her dosya denenir)."""
+    try:
+        rid = subprocess.run(['gh', 'api', f'repos/{REPO}/releases/tags/{tag}', '--jq', '.id'],
+                             capture_output=True, text=True, check=True).stdout.strip()
+        names = subprocess.run(['gh', 'api', '--paginate', f'repos/{REPO}/releases/{rid}/assets?per_page=100',
+                                '--jq', '.[].name'], capture_output=True, text=True, check=True).stdout.split()
+        return set(names)
+    except Exception as e:  # noqa: BLE001
+        print('sürüm listelenemedi:', tag, e)
+        return None
+
+
 def credit_left():
     """ElevenLabs hesabında kalan karakter (bilinmiyorsa None)."""
     try:
@@ -117,11 +133,30 @@ def produce(lang, jobs, release=RELEASE, check_credit=False):
         subprocess.run(['gh', 'release', 'create', release, '--title', 'Eğitim videosu sesleri',
                         '--notes', 'ElevenLabs seslendirme önbelleği (tool/video/seslendir.py).', '--prerelease'], check=False)
     missing = []
+    # Önbellekteki dosyalar bir kez listelenir ve API kotası harcamayan doğrudan
+    # indirme adresinden alınır (dosya başına gh release download, paralel işlerde
+    # GitHub API sınırına takılıp sesi "yok" sanıyordu).
+    chain = list(dict.fromkeys([release, EGITIM_RELEASE, RELEASE]))
+    have = {r: release_assets(r) for r in chain}
+
+    def fetch(asset, out):
+        for r in chain:
+            if have[r] is not None and asset not in have[r]:
+                continue
+            for attempt in range(4):
+                if subprocess.run(['curl', '-sSfL', '--retry', '3', '-o', out,
+                                   f'https://github.com/{REPO}/releases/download/{r}/{asset}'],
+                                  capture_output=True).returncode == 0:
+                    return True
+                if have[r] is None:
+                    break
+                time.sleep(5 * (attempt + 1))
+        return False
+
     for k, text, out in jobs:
         tag = hashlib.sha1(text.encode()).hexdigest()[:8]
         asset = f'ses_{lang}_{k}_{tag}.mp3'
-        got = any(subprocess.run(['gh', 'release', 'download', r, '-p', asset, '-O', out, '--clobber'],
-                                 capture_output=True).returncode == 0 for r in dict.fromkeys([release, EGITIM_RELEASE, RELEASE]))
+        got = fetch(asset, out)
         if got:
             print('hazır:', asset)
         else:
@@ -151,8 +186,12 @@ def produce(lang, jobs, release=RELEASE, check_credit=False):
         tmp = f'build/video/{asset}'
         with open(tmp, 'wb') as f:
             f.write(data)
-        subprocess.run(['gh', 'release', 'upload', release, tmp, '--clobber'], check=False)
+        for attempt in range(4):  # yüklenemeyen ses sonraki çalışmada yeniden ücretlenir
+            if subprocess.run(['gh', 'release', 'upload', release, tmp, '--clobber']).returncode == 0:
+                break
+            time.sleep(15 * (attempt + 1))
         print('üretildi:', asset)
+
 
 if __name__ == '__main__':
     main(sys.argv[1])
