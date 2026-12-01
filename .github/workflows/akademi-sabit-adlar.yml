@@ -1,0 +1,31 @@
+name: Akademi bölüm videoları (sabit adlar)
+
+# Programın Video rehberi bilgisayarda Akademi bölüm videolarını sabit adla açar
+# (akademi_<dil>_<NN>.mp4). Yeni üretimde akademi.yml bu kopyaları kendisi yükler;
+# bu iş, var olan Türkçe videoların yeniden çizmeden sabit adlı kopyalarını ekler.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/akademi-sabit-adlar.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  kopyala:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mkdir -p v && cd v
+          gh release view netice-akademi --json assets -q '.assets[].name' > adlar.txt
+          grep -E '^akademi_tr_[0-9]{2}_.+\.mp4$' adlar.txt | while read a; do
+            k=$(echo "$a" | sed -E 's/^(akademi_[a-z]+_[0-9]{2})_.*/\1/').mp4
+            gh release download netice-akademi -p "$a" -O "$k" --clobber
+            for i in 1 2 3; do gh release upload netice-akademi "$k" --clobber && break; sleep $((i*20)); done
+            rm -f "$k"
+            echo "$a -> $k"
+          done
