@@ -931,6 +931,52 @@ def slug(s):
     return ''.join(ch for ch in s.translate(tr) if ch.isalnum() or ch == '_').lower()
 
 
+def chapter_slug(no):
+    """Dosya adı: Latin harfli dillerde bölüm adı, diğerlerinde (Rusça, Arapça,
+    Çince…) İngilizce bölüm adı. GitHub sürümü Latin olmayan adları bozar."""
+    import unicodedata
+    s = unicodedata.normalize('NFKD', slug(CHAPTERS[no]['ad'])).encode('ascii', 'ignore').decode()
+    if len(s.strip('_')) >= 3 and s.isascii() and len(s) * 2 >= len(slug(CHAPTERS[no]['ad'])):
+        return s
+    try:
+        en = json.load(open(f'{ROOT}/tool/video/akademi_en.json', encoding='utf-8'))
+        return slug(next(b['ad'] for b in en['bolumler'] if b['no'] == no))
+    except Exception:  # noqa: BLE001
+        return f'bolum_{no:02d}'
+
+
+def youtube_package(marks, scenes, total):
+    """YouTube yükleme paketi: her bölüm için video + BAŞLIK/AÇIKLAMA metni, OKU_BENI
+    ve tam video için bölüm zamanları. build/akademi/<dil>/Netice_Akademi_YouTube_<dil>.zip"""
+    import zipfile
+    t = DATA.get('sunum', {})
+    if 'yt_baslik' not in t:
+        return
+    n = len(CHAPTERS)
+    zaman = '\n'.join(f'{int(st // 60):02d}:{int(st % 60):02d} {name}' for st, name in marks)
+    readme = (t['yt_oku_beni'] + '\n\n' + t['yt_tam'] + '\n' + f"{DATA['ad']}: {DATA['alt_baslik']} ("
+              + t['yt_dk'].replace('{0}', str(round(total / 60))) + ')\n' + t['yt_tam_aciklama'] + '\n\n' + zaman + '\n')
+    out = f'{OUT}/Netice_Akademi_YouTube_{LANG}.zip'
+    with zipfile.ZipFile(out, 'w', zipfile.ZIP_STORED) as z:
+        root = f'Netice_Akademi_YouTube_{LANG}'
+        z.writestr(f'{root}/00_README.txt', readme)
+        for no, b in sorted(CHAPTERS.items()):
+            name = f'{no:02d}_Netice_Akademi_{chapter_slug(no)}'
+            topics = [s['baslik'] for s in scenes if s.get('bolum') == no and s['tur'] != 'bolum' and s.get('baslik')]
+            title = t['yt_baslik'].replace('{0}', f'{no}/{n}').replace('{1}', b['ad'])
+            desc = '\n'.join([
+                t['yt_giris'].replace('{0}', str(no)).replace('{1}', b['ad']), '',
+                t['yt_ogrenecekler'], *[f'✅ {o}' for o in b['ogrenecekler']], '',
+                t['yt_konular'], *[f'• {x}' for x in topics], '',
+                t['yt_liste'].replace('{0}', str(n)), '',
+                f"📲 {t['yt_indir']}", '🌐 www.neticeoptik.com', '✉️ info@neticeoptik.com', '',
+                t['yt_tanim'], '', t['yt_etiketler']])
+            z.writestr(f'{root}/{name}.txt', f"{t['yt_baslik_etiket']}:\n{title}\n\n{t['yt_aciklama_etiket']}:\n{desc}\n")
+            src = next(f for f in sorted(os.listdir(f'{OUT}/bolumler')) if f.startswith(f'{no:02d}_'))
+            z.write(f'{OUT}/bolumler/{src}', f'{root}/{name}.mp4')
+    print(out)
+
+
 def main():
     global TIMELINE_CH
     scenes, total = prepare()
@@ -977,15 +1023,16 @@ def main():
         en = starts[j + 1][0] if j + 1 < len(starts) else end_of_course
         b = CHAPTERS[no]
         marks.append((st, f"{no}. {b['ad']}"))
-        mux(video, scenes, total, f"{OUT}/bolumler/{no:02d}_{slug(b['ad'])}.mp4", st, en)
+        mux(video, scenes, total, f"{OUT}/bolumler/{no:02d}_{chapter_slug(no)}.mp4", st, en)
         print('bölüm videosu:', no, b['ad'])
-    marks.append((end_of_course, {'tr': 'Kapanış', 'ru': 'Заключение', 'es': 'Cierre'}.get(LANG, 'Closing')))
+    marks.append((end_of_course, DATA.get('sunum', {}).get('kapanis') or {'tr': 'Kapanış', 'ru': 'Заключение', 'es': 'Cierre'}.get(LANG, 'Closing')))
     with open(f'{OUT}/bolumler.txt', 'w', encoding='utf-8') as f:
         for st, name in marks:
             f.write(f'{int(st // 60):02d}:{int(st % 60):02d} {name}\n')
     json.dump([{k: v for k, v in s.items() if k in ('id', 'tur', 'bolum', '_start', '_dur')} for s in scenes],
               open(f'{OUT}/zaman.json', 'w'), ensure_ascii=False, indent=0)
     os.remove(video)
+    youtube_package(marks, scenes, total)
     print(full)
 
 
