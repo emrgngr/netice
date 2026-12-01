@@ -98,3 +98,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release upload rehber-videolari build/video/rehber_${{ matrix.dil }}.mp4 build/video/kilavuz_*_${{ matrix.dil }}.mp4 --clobber
+      - name: İnternetsiz paket
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          lang=${{ matrix.dil }}
+          cd build/video
+          curl -sSfL --retry 3 -o egitim_${lang}_dikey.mp4 \
+            "https://github.com/emrgngr/netice/releases/download/egitim-videolari/egitim_${lang}_dikey.mp4" || rm -f egitim_${lang}_dikey.mp4
+          zip -0 -q rehber_paket_${lang}.zip rehber_${lang}.mp4 kilavuz_*_${lang}.mp4 $(ls egitim_${lang}_dikey.mp4 2>/dev/null)
+          ls -l rehber_paket_${lang}.zip
+          gh release upload rehber-videolari rehber_paket_${lang}.zip --clobber
