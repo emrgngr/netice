@@ -321,7 +321,7 @@ class DashedFramePainter extends CustomPainter {
 
 /// Tek bir reklamın görünümü: medya + "Reklam" etiketi, düğme, indirim kodu,
 /// geri sayım ve bilgisayarda QR kodu. Cihaz önizlemesinde de kullanılır.
-class AdView extends StatelessWidget {
+class AdView extends StatefulWidget {
   final Ad ad;
   final List<File> files;
   final bool banner;
@@ -349,16 +349,43 @@ class AdView extends StatelessWidget {
     this.now,
   });
 
+  @override
+  State<AdView> createState() => _AdViewState();
+}
+
+class _AdViewState extends State<AdView> {
+  /// Slider'da şu an ekranda olan görsel (her görselin kendi bağlantısı olabilir).
+  int _slide = 0;
+
+  Ad get ad => widget.ad;
+  List<File> get files => widget.files;
+  bool get banner => widget.banner;
+  bool get showQr => widget.showQr;
+  bool get loopVideo => widget.loopVideo;
+  VoidCallback? get onCycle => widget.onCycle;
+  VoidCallback? get onClose => widget.onClose;
+  DateTime? get now => widget.now;
+
+  String get _link => ad.linkAt(_slide);
+
+  @override
+  void didUpdateWidget(AdView old) {
+    super.didUpdateWidget(old);
+    if (old.ad.id != ad.id || old.files.length != files.length) _slide = 0;
+  }
+
   Future<void> _open() async {
-    if (ad.link.isEmpty) return;
-    onOpen?.call();
+    final link = _link;
+    if (link.isEmpty) return;
+    widget.onOpen?.call();
     try {
-      await launchUrl(Uri.parse(ad.link), mode: LaunchMode.externalApplication);
+      await launchUrl(Uri.parse(link), mode: LaunchMode.externalApplication);
     } catch (_) {}
   }
 
   @override
   Widget build(BuildContext context) {
+    final link = _link;
     final file = files.first;
     final media = switch (ad.type) {
       AdType.video =>
@@ -371,6 +398,9 @@ class AdView extends StatelessWidget {
         style: ad.style,
         seconds: ad.seconds,
         onCycle: onCycle,
+        onChanged: (i) {
+          if (mounted && i != _slide) setState(() => _slide = i);
+        },
       ),
       AdType.image => Image.file(
         file,
@@ -381,7 +411,7 @@ class AdView extends StatelessWidget {
       ),
     };
     final countdown = adCountdownText(ad, now ?? DateTime.now());
-    final qr = showQr && !banner && ad.link.isNotEmpty;
+    final qr = showQr && !banner && link.isNotEmpty;
 
     return AspectRatio(
       aspectRatio: banner ? 5 : 16 / 9,
@@ -396,7 +426,7 @@ class AdView extends StatelessWidget {
               Material(
                 color: NColors.ink.withValues(alpha: 0.06),
                 child: InkWell(
-                  onTap: ad.link.isEmpty ? null : _open,
+                  onTap: link.isEmpty ? null : _open,
                   child: AnimatedSwitcher(duration: const Duration(milliseconds: 400), child: media),
                 ),
               ),
@@ -456,8 +486,8 @@ class AdView extends StatelessWidget {
                         if (!banner) const Spacer(),
                         if (banner && showCode && ad.cta.isNotEmpty) SizedBox(width: 6 * k),
                         if (ad.cta.isNotEmpty)
-                          _CtaPill(label: ad.cta, scale: banner ? k * 0.85 : k, onTap: ad.link.isEmpty ? null : _open),
-                        if (qr) ...[SizedBox(width: 8 * k), _QrTile(data: ad.link, size: 62 * k)],
+                          _CtaPill(label: ad.cta, scale: banner ? k * 0.85 : k, onTap: link.isEmpty ? null : _open),
+                        if (qr) ...[SizedBox(width: 8 * k), _QrTile(data: link, size: 62 * k)],
                       ],
                     ),
                   ),
@@ -1024,6 +1054,9 @@ class AdSlider extends StatefulWidget {
   final int seconds;
   final VoidCallback? onCycle;
   final bool dots;
+
+  /// Ekrandaki görsel değişince sırası (görsele özel bağlantı için).
+  final ValueChanged<int>? onChanged;
   const AdSlider({
     super.key,
     required this.items,
@@ -1031,6 +1064,7 @@ class AdSlider extends StatefulWidget {
     this.seconds = 3,
     this.onCycle,
     this.dots = true,
+    this.onChanged,
   });
 
   AdSlider.files(
@@ -1040,6 +1074,7 @@ class AdSlider extends StatefulWidget {
     int seconds = 3,
     VoidCallback? onCycle,
     bool dots = true,
+    ValueChanged<int>? onChanged,
   }) : this(
          key: key,
          items: [
@@ -1055,6 +1090,7 @@ class AdSlider extends StatefulWidget {
          seconds: seconds,
          onCycle: onCycle,
          dots: dots,
+         onChanged: onChanged,
        );
 
   @override
@@ -1104,6 +1140,7 @@ class _AdSliderState extends State<AdSlider> with SingleTickerProviderStateMixin
         _i = (_i + 1) % widget.items.length;
       });
       _c.forward(from: 0);
+      widget.onChanged?.call(_i);
     });
   }
 

@@ -41,6 +41,30 @@ void main() {
     expect(back[0].showsOn(AdPage.term), isFalse);
   });
 
+  test('slider: her görselin kendi bağlantısı', () {
+    const ad = Ad(
+      id: 's2',
+      type: AdType.slider,
+      media: 'https://x/a.jpg',
+      link: 'https://ana.com/',
+      slides: ['https://x/a.jpg', 'https://x/b.jpg', 'https://x/c.jpg'],
+      slideLinks: ['https://a.com/urun', '', 'https://c.com/urun'],
+    );
+    expect(ad.linkAt(0), 'https://a.com/urun');
+    expect(ad.linkAt(1), 'https://ana.com/');
+    expect(ad.linkAt(2), 'https://c.com/urun');
+    expect(ad.linkAt(7), 'https://ana.com/');
+    final j = ad.toJson();
+    expect(j['baglantilar'], ['https://a.com/urun', '', 'https://c.com/urun']);
+    final back = Ad.fromJson(jsonDecode(jsonEncode(j)) as Map<String, dynamic>)!;
+    expect(back.slideLinks, ad.slideLinks);
+    expect(back.linkAt(1), 'https://ana.com/');
+    // Bağlantısız slider'da alan yazılmaz; ana bağlantı yoksa da görsel bağlantısı yeter.
+    expect(ad.copyWith(slideLinks: ['', '', '']).toJson().containsKey('baglantilar'), isFalse);
+    expect(ad.copyWith(link: '').hasAnyLink, isTrue);
+    expect(ad.copyWith(link: '', slideLinks: const []).hasAnyLink, isFalse);
+  });
+
   test('slider reklam: görseller, geçiş ve eski sürüm uyumu', () {
     const urls = ['https://x/1.jpg', 'https://x/2.jpg', 'https://x/3.jpg'];
     const ad = Ad(
@@ -446,7 +470,9 @@ void main() {
       StoreScope(
         store: AppStore(),
         child: const MaterialApp(
-          home: Scaffold(body: Center(child: SecretAdminTap(child: SizedBox.square(dimension: 40)))),
+          home: Scaffold(
+            body: Center(child: SecretAdminTap(child: SizedBox.square(dimension: 40))),
+          ),
         ),
       ),
     );

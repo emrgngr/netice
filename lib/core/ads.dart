@@ -97,6 +97,10 @@ class Ad {
 
   /// Slider görselleri (sırayla). Diğer türlerde boştur.
   final List<String> slides;
+
+  /// Slider'da her görselin kendi bağlantısı ([slides] ile aynı sırada).
+  /// Boş olan görselde ana [link] açılır.
+  final List<String> slideLinks;
   final SlideStyle style;
 
   /// Görselin üstündeki düğme yazısı (boşsa düğme yok) ve kopyalanan indirim kodu.
@@ -144,6 +148,7 @@ class Ad {
     this.end,
     this.seconds = 8,
     this.slides = const [],
+    this.slideLinks = const [],
     this.style = SlideStyle.slide,
     this.cta = '',
     this.code = '',
@@ -164,6 +169,13 @@ class Ad {
   static bool isLocalPath(String s) => !s.startsWith('https://');
 
   /// Ana görseller (slider'da tüm görseller).
+  /// [i]. slider görseline dokununca açılacak adres (yoksa ana bağlantı).
+  String linkAt(int i) =>
+      type == AdType.slider && i >= 0 && i < slideLinks.length && slideLinks[i].isNotEmpty ? slideLinks[i] : link;
+
+  /// Reklamın herhangi bir yerinde açılacak bir bağlantı var mı?
+  bool get hasAnyLink => link.isNotEmpty || (type == AdType.slider && slideLinks.any((l) => l.isNotEmpty));
+
   List<String> get mainSources => type == AdType.slider && slides.isNotEmpty ? slides : [media];
 
   /// İndirilmesi gereken tüm dosyalar (gece ve B görseli dahil).
@@ -224,6 +236,7 @@ class Ad {
     bool clearEnd = false,
     int? seconds,
     List<String>? slides,
+    List<String>? slideLinks,
     SlideStyle? style,
     String? cta,
     String? code,
@@ -252,6 +265,7 @@ class Ad {
     end: clearEnd ? null : (end ?? this.end),
     seconds: seconds ?? this.seconds,
     slides: slides ?? this.slides,
+    slideLinks: slideLinks ?? this.slideLinks,
     style: style ?? this.style,
     cta: cta ?? this.cta,
     code: code ?? this.code,
@@ -284,6 +298,7 @@ class Ad {
     'dosya': type == AdType.slider && slides.isNotEmpty ? slides.first : media,
     if (type == AdType.slider) 'gorseller': slides,
     if (type == AdType.slider) 'gecis': style.key,
+    if (type == AdType.slider && slideLinks.any((l) => l.isNotEmpty)) 'baglantilar': slideLinks,
     'baglanti': link,
     'bicim': format == AdFormat.banner ? 'serit' : 'kart',
     'sayfalar': pages.isEmpty ? ['hepsi'] : [for (final p in pages) p.key],
@@ -337,6 +352,9 @@ class Ad {
       end: date(j['bitis']),
       seconds: ((j['sure'] as num?) ?? (type == AdType.slider ? 3 : 8)).toInt().clamp(2, 60),
       slides: type == AdType.slider ? slides : const [],
+      slideLinks: type == AdType.slider && j['baglantilar'] is List
+          ? [for (final l in (j['baglantilar'] as List).take(slides.length)) '${l ?? ''}'.trim()]
+          : const [],
       style: SlideStyle.byKey(j['gecis'] as String?),
       cta: '${j['dugme'] ?? ''}'.trim(),
       code: '${j['kod'] ?? ''}'.trim(),

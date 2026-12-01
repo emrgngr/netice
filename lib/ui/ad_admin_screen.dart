@@ -565,7 +565,8 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                         Text(
                           '${switch (a.type) {
                             AdType.video => 'Video',
-                            AdType.slider => 'Slider · ${a.style.label} · ${a.seconds} sn · ${a.slides.length} görsel',
+                            AdType.slider => 'Slider · ${a.style.label} · ${a.seconds} sn · ${a.slides.length} görsel'
+                                '${a.slideLinks.any((l) => l.isNotEmpty) ? ' · ${a.slideLinks.where((l) => l.isNotEmpty).length} görsele özel bağlantı' : ''}',
                             AdType.image => 'Sabit görsel',
                           }} · ${a.format == AdFormat.card ? 'Kart' : 'Şerit'}',
                           style: TextStyle(color: muted, fontSize: 12),
@@ -1007,6 +1008,11 @@ class _AdEditScreenState extends State<AdEditScreen> {
   late DateTime? _end = widget.ad?.end;
   late int _seconds = widget.ad?.seconds ?? 8;
   late List<String> _slides = [...?widget.ad?.slides];
+
+  /// Her slider görselinin kendi bağlantısı (_slides ile aynı sırada, boş: ana bağlantı).
+  late List<String> _slideLinks = [
+    for (var i = 0; i < _slides.length; i++) i < (widget.ad?.slideLinks.length ?? 0) ? widget.ad!.slideLinks[i] : '',
+  ];
   late SlideStyle _style = widget.ad?.style ?? SlideStyle.slide;
   late final _cta = TextEditingController(text: widget.ad?.cta ?? '');
   late final _code = TextEditingController(text: widget.ad?.code ?? '');
@@ -1136,7 +1142,10 @@ class _AdEditScreenState extends State<AdEditScreen> {
   void _setType(AdType t) => setState(() {
     if (t == AdType.slider && _type != AdType.slider) {
       _seconds = 3;
-      if (_slides.isEmpty && _media != null && _type == AdType.image) _slides = [_media!];
+      if (_slides.isEmpty && _media != null && _type == AdType.image) {
+        _slides = [_media!];
+        _slideLinks = [''];
+      }
     } else if (t != AdType.slider && _type == AdType.slider) {
       _seconds = 8;
     }
@@ -1204,6 +1213,14 @@ class _AdEditScreenState extends State<AdEditScreen> {
     final l = [..._slides];
     l.insert(to, l.removeAt(from));
     _slides = l;
+    final b = [..._slideLinks];
+    b.insert(to, b.removeAt(from));
+    _slideLinks = b;
+  });
+
+  void _removeSlide(int i) => setState(() {
+    _slides = [..._slides]..removeAt(i);
+    _slideLinks = [..._slideLinks]..removeAt(i);
   });
 
   /// Slider'a birden çok görsel ekler.
@@ -1229,7 +1246,12 @@ class _AdEditScreenState extends State<AdEditScreen> {
           continue;
         }
         final path = await AdAdmin.instance.importBytes(bytes, f.name, '${_id}_s');
-        if (mounted) setState(() => _slides = [..._slides, path]);
+        if (mounted) {
+          setState(() {
+            _slides = [..._slides, path];
+            _slideLinks = [..._slideLinks, ''];
+          });
+        }
         if (_name.text.trim().isEmpty) {
           _name.text = f.name.contains('.') ? f.name.substring(0, f.name.lastIndexOf('.')) : f.name;
         }
@@ -1364,7 +1386,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
                               tool(
                                 Icons.delete_outline_rounded,
                                 'Bu görseli çıkar',
-                                () => setState(() => _slides = [..._slides]..removeAt(i)),
+                                () => _removeSlide(i),
                                 bg: NColors.coral,
                               ),
                               Opacity(
@@ -1376,6 +1398,31 @@ class _AdEditScreenState extends State<AdEditScreen> {
                             ],
                           ),
                         ),
+                        Padding(
+                          padding: const EdgeInsets.fromLTRB(6, 0, 6, 6),
+                          child: TextFormField(
+                            key: ValueKey(('baglanti', i, src)),
+                            initialValue: _slideLinks[i],
+                            keyboardType: TextInputType.url,
+                            style: const TextStyle(fontSize: 12.5),
+                            onChanged: (v) => setState(() {
+                              _slideLinks = [..._slideLinks]..[i] = v.trim();
+                            }),
+                            decoration: InputDecoration(
+                              isDense: true,
+                              border: const OutlineInputBorder(),
+                              prefixIcon: Icon(
+                                Icons.link_rounded,
+                                size: 18,
+                                color: _slideLinks[i].isEmpty ? muted : NColors.emerald,
+                              ),
+                              prefixIconConstraints: const BoxConstraints(minWidth: 30, minHeight: 30),
+                              hintText: 'Satış sayfası adresi',
+                              hintStyle: TextStyle(fontSize: 12, color: muted),
+                              contentPadding: const EdgeInsets.symmetric(horizontal: 6, vertical: 9),
+                            ),
+                          ),
+                        ),
                       ],
                     ),
                   ),
@@ -1383,7 +1430,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
               if (_slides.length < maxSlides)
                 SizedBox(
                   width: w,
-                  height: h.clamp(40.0, 200.0) + 44,
+                  height: h.clamp(40.0, 200.0) + 96,
                   child: InkWell(
                     borderRadius: BorderRadius.circular(12),
                     onTap: _loading ? null : _addSlides,
@@ -1415,7 +1462,8 @@ class _AdEditScreenState extends State<AdEditScreen> {
       if (_slides.isNotEmpty) ...[
         const SizedBox(height: 6),
         Text(
-          'Sırayı oklarla değiştirin; çöp kutusu görseli slider\'dan çıkarır.',
+          'Sırayı oklarla değiştirin; çöp kutusu görseli slider\'dan çıkarır. Her görselin altına, dokununca açılacak '
+          'satış sayfasının adresini yazın; boş bıraktığınız görselde aşağıdaki ana bağlantı açılır.',
           style: TextStyle(color: muted, fontSize: 12),
         ),
       ],
@@ -1598,6 +1646,13 @@ class _AdEditScreenState extends State<AdEditScreen> {
       toast(context, 'Bağlantı http:// ya da https:// ile başlamalı.');
       return null;
     }
+    final slideLinks = [for (final l in _slideLinks) l.trim()];
+    for (final (i, l) in slideLinks.indexed) {
+      if (_type == AdType.slider && l.isNotEmpty && !l.startsWith('http')) {
+        toast(context, '${i + 1}. görselin bağlantısı http:// ya da https:// ile başlamalı.');
+        return null;
+      }
+    }
     if (_start != null && _end != null && _end!.isBefore(_start!)) {
       toast(context, 'Bitiş tarihi başlangıçtan önce olamaz.');
       return null;
@@ -1627,6 +1682,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
       end: _end,
       seconds: _seconds,
       slides: type == AdType.slider ? _slides : const [],
+      slideLinks: type == AdType.slider && slideLinks.any((l) => l.isNotEmpty) ? slideLinks : const [],
       style: _style,
       cta: cta,
       code: _code.text.trim().toUpperCase(),
