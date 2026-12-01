@@ -52,7 +52,7 @@ String get currentPlatform => Platform.isAndroid
 List<ReleaseNote> releaseNotes() => [
       ReleaseNote('1.0.6', [
         ReleaseItem(tr('Tüm sınıfları tek seferde okutun; karışık formlar kendiliğinden doğru sınıfa yerleşir.')),
-        ReleaseItem(tr('Bilgisayarda \"Telefondan al\": telefonla okutun, sonuçlar bilgisayara gelsin.')),
+        ReleaseItem(tr('Bilgisayarda "Telefondan al": telefonla okutun, sonuçlar bilgisayara gelsin.')),
         ReleaseItem(tr('Öğrenci belgelerini toplu çıktı alın: tek PDF ya da ZIP.')),
         ReleaseItem(tr('Sonuçlarım karekodu ve telefonsuz sonuç dağıtımı: Sonuç köşesi, tahta listesi, kapalı fiş.')),
         ReleaseItem(tr('Çok dersli denemeler: birden çok ders tek PDF\'te, daha hızlı okuma, ders başına zorluk.')),
