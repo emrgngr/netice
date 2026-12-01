@@ -878,6 +878,29 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
       _section(Icons.library_add_check_outlined, tr('Ekler'), [
         _switch(tr('Cevap anahtarı sayfası'), tr('Her kitapçığın anahtarı tablo hâlinde, en sonda'), _o.answerKeyPage, (v) => _o.copyWith(answerKeyPage: v)),
         _switch(tr('Çözümlü kitapçık'), tr('Doğru cevap ve çözümler işaretli öğretmen nüshası'), _o.solutionsBooklet, (v) => _o.copyWith(solutionsBooklet: v)),
+        // Ders notundan üretilen sorularda notun bölümü ve cümlesi bilinir;
+        // öğretmen cevap anahtarında ne kadarını göstereceğini seçer.
+        Builder(builder: (_) {
+          final withSrc = _questions.where((q) => q.hasSourceInfo).length;
+          return Padding(
+            padding: const EdgeInsets.only(top: 6, bottom: 4),
+            child: DropdownButtonFormField<KeySource>(
+              isExpanded: true,
+              initialValue: _o.keySource,
+              decoration: InputDecoration(
+                isDense: true,
+                prefixIcon: const Icon(Icons.format_quote_rounded),
+                labelText: tr('Cevap anahtarında soru kaynağı'),
+                helperText: withSrc == 0
+                    ? tr('Seçilen sorularda kaynak bilgisi yok. Nottan üretilen sorularda not, bölüm ve cümle kendiliğinden yazılır.')
+                    : tr('{0} sorunun kaynağı cevap anahtarında ve çözümlü kitapçıkta gösterilir', [withSrc]),
+                helperMaxLines: 3,
+              ),
+              items: [for (final k in KeySource.values) DropdownMenuItem(value: k, child: Text(k.label))],
+              onChanged: (v) => _setO(_o.copyWith(keySource: v ?? KeySource.quote)),
+            ),
+          );
+        }),
         SwitchListTile(
           contentPadding: EdgeInsets.zero,
           title: Text(tr('Hap bilgi eki')),

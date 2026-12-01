@@ -2,6 +2,7 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../bank/bank_models.dart';
+import '../../bank/note_source.dart';
 import '../../l10n/l10n.dart';
 import '../theme.dart';
 import '../widgets.dart';
@@ -36,6 +37,8 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
   late final _outcome = TextEditingController(text: _q.outcome);
   late final _tags = TextEditingController(text: _q.tags.join(', '));
   late final _source = TextEditingController(text: _q.source);
+  late final _section = TextEditingController(text: _q.sourceSection);
+  late final _quote = TextEditingController(text: _q.sourceQuote);
   late final _points = TextEditingController(text: _q.points <= 0 ? '' : fmt2(_q.points).replaceAll(RegExp(r'[.,]00$'), ''));
   late final List<TextEditingController> _choices = [
     for (var i = 0; i < (_q.choices.isNotEmpty ? _q.choices.length : _q.choiceCount); i++)
@@ -51,7 +54,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
 
   @override
   void dispose() {
-    for (final c in [_text, _answer, _solution, _subject, _grade, _topic, _outcome, _tags, _source, _points, ..._choices, ..._items, ..._mis]) {
+    for (final c in [_text, _answer, _solution, _subject, _grade, _topic, _outcome, _tags, _source, _section, _quote, _points, ..._choices, ..._items, ..._mis]) {
       c.dispose();
     }
     super.dispose();
@@ -104,7 +107,63 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
       outcome: _outcome.text.trim(),
       tags: [for (final t in _tags.text.split(RegExp(r'[,;]'))) if (t.trim().isNotEmpty) t.trim()],
       source: _source.text.trim(),
+      sourceSection: _section.text.trim(),
+      sourceQuote: _quote.text.trim(),
       points: double.tryParse(_points.text.trim().replaceAll(',', '.')) ?? 0,
+    );
+  }
+
+  /// Sorunun dayandığı yeri bir ders notunda bulur (bölüm ve cümle).
+  /// Soru nottan üretildiyse o not, yoksa öğretmenin seçtiği not kullanılır.
+  Future<void> _findSource() async {
+    if (bank.notes.isEmpty) {
+      toast(context, tr('Önce bir ders notu ekleyin: PDF, Word, fotoğraf ya da elle.'));
+      return;
+    }
+    final title = _source.text.trim();
+    final known = bank.noteById(_q.noteId) ?? bank.notes.where((n) => title.isNotEmpty && n.displayTitle == title).firstOrNull;
+    final note = known ?? await _pickNote();
+    if (note == null || !mounted) return;
+    final q = withNoteSource(_collect(), note, hintQuote: _quote.text.trim());
+    setState(() {
+      _q = q;
+      _source.text = q.source;
+      _section.text = q.sourceSection;
+      _quote.text = q.sourceQuote;
+      _dirty = true;
+    });
+    toast(context, q.sourceQuote.isEmpty ? tr('Notta bu soruya uyan bir cümle bulunamadı.') : tr('Kaynak bulundu: {0}', [note.displayTitle]));
+  }
+
+  Future<BankNote?> _pickNote() {
+    final notes = [...bank.notes]..sort((a, b) => b.updated.compareTo(a.updated));
+    return showModalBottomSheet<BankNote>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      builder: (ctx) => SafeArea(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(ctx).height * 0.75),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),
+              child: Text(tr('Soru hangi nota dayanıyor?'), style: Theme.of(ctx).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+            ),
+            Flexible(
+              child: ListView(shrinkWrap: true, children: [
+                for (final x in notes)
+                  ListTile(
+                    leading: const Icon(Icons.menu_book_rounded),
+                    title: Text(x.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis),
+                    subtitle: Text([x.subject, x.topicLabel].where((s) => s.isNotEmpty).toSet().join(' · '),
+                        maxLines: 1, overflow: TextOverflow.ellipsis),
+                    onTap: () => Navigator.pop(ctx, x),
+                  ),
+              ]),
+            ),
+          ]),
+        ),
+      ),
     );
   }
 
@@ -385,6 +444,37 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
             controller: _source,
             onChanged: (_) => _dirty = true,
             decoration: InputDecoration(labelText: tr('Kaynak (isteğe bağlı)'), prefixIcon: const Icon(Icons.bookmark_border_rounded)),
+          ),
+          const SizedBox(height: 10),
+          // Cevap anahtarında "Kaynak" olarak basılır (kitapçık > Ekler).
+          TextField(
+            controller: _section,
+            onChanged: (_) => _dirty = true,
+            decoration: InputDecoration(
+              labelText: tr('Nottaki bölüm (isteğe bağlı)'),
+              hintText: tr('ör. 2. Newton\'un Yasaları'),
+              prefixIcon: const Icon(Icons.segment_rounded),
+            ),
+          ),
+          const SizedBox(height: 10),
+          TextField(
+            controller: _quote,
+            onChanged: (_) => _dirty = true,
+            minLines: 1,
+            maxLines: 4,
+            decoration: InputDecoration(
+              labelText: tr('Dayandığı cümle (isteğe bağlı)'),
+              helperText: tr('Cevap anahtarında sorunun kaynağı olarak gösterilebilir'),
+              prefixIcon: const Icon(Icons.format_quote_rounded),
+            ),
+          ),
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: TextButton.icon(
+              onPressed: _findSource,
+              icon: const Icon(Icons.manage_search_rounded),
+              label: Text(tr('Kaynağı nottan bul')),
+            ),
           ),
           const SizedBox(height: 10),
           TextField(

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { RequestError, buildContent, cleanOutput, parseRequest } from "../src/lib.js";
+import { RequestError, SYSTEM_PROMPT, buildContent, cleanOutput, parseRequest, outputSchema } from "../src/lib.js";
 
 const note = { title: "Hücre", subject: "Biyoloji", grade: "9", topic: "Hücre zarı", text: "Hücre zarı seçici geçirgendir. ".repeat(5) };
 
@@ -165,4 +165,25 @@ test("ayıklanan sorular temizlenir, cevabı bilinmeyen tutulur", () => {
 test("kota: ayıklamada 5 soru 1 hak", () => {
   assert.equal(quotaCost({ mode: "extract" }, 11), 3);
   assert.equal(quotaCost({ mode: "generate" }, 11), 11);
+});
+
+test("kaynak: notta dayandığı cümle, bölüm ve görsel sırası yanıta eklenir", () => {
+  const req = { count: 2, choices: 4, types: ["multiple"], note: { images: [{ type: "image/jpeg", data: "QUJD" }] } };
+  const out = cleanOutput(
+    {
+      note_problem: "",
+      questions: [
+        { text: "Soru 1", topic: "Zar", choices: ["a", "b", "c", "d"], correct_index: 1, difficulty: "easy", solution: "", source_quote: " Hücre zarı seçici geçirgendir. ", source_section: "1. Hücre zarı", source_image: 0 },
+        { text: "Soru 2", topic: "Zar", choices: ["a", "b", "c", "d"], correct_index: 1, difficulty: "easy", solution: "", source_quote: "", source_section: "", source_image: 5 },
+      ],
+    },
+    req,
+  );
+  assert.equal(out.questions[0].source_quote, "Hücre zarı seçici geçirgendir.");
+  assert.equal(out.questions[0].source_section, "1. Hücre zarı");
+  assert.equal(out.questions[0].source_image, 0);
+  // Notta olmayan görsel numarası yok sayılır.
+  assert.equal(out.questions[1].source_image, 0);
+  assert.match(SYSTEM_PROMPT, /source_quote/);
+  assert.ok(outputSchema().properties.questions.items.required.includes("source_quote"));
 });

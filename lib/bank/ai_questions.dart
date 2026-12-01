@@ -19,6 +19,7 @@ import '../core/store.dart';
 import '../l10n/l10n.dart';
 import 'bank_models.dart';
 import 'bank_store.dart';
+import 'note_source.dart';
 
 /// Sunucu adresi. Derlemede `--dart-define=SORU_SERVIS_URL=…` ile değiştirilebilir.
 const aiServiceUrl = String.fromEnvironment('SORU_SERVIS_URL', defaultValue: 'https://netice-soru.bilgi-7ff.workers.dev');
@@ -325,7 +326,7 @@ AiResult parseAiResponse(Map<String, dynamic> j, BankNote note, BankStore store,
     // Yapay zekânın verdiği alt konu: notta konu varsa kazanım olarak,
     // yoksa konu olarak yazılır (cevap anahtarında konu dağılımı için).
     final sub = '${raw['topic'] ?? ''}'.trim();
-    list.add(BankQuestion(
+    final q = BankQuestion(
       id: BankStore.newId('q'),
       subject: note.subject,
       grade: note.grade,
@@ -354,6 +355,14 @@ AiResult parseAiResponse(Map<String, dynamic> j, BankNote note, BankStore store,
       source: note.displayTitle,
       created: t,
       updated: t,
+    );
+    // Kaynak: notun hangi bölümü, hangi cümlesi (cevap anahtarında gösterilir).
+    list.add(withNoteSource(
+      q,
+      note,
+      hintQuote: '${raw['source_quote'] ?? ''}',
+      hintSection: '${raw['source_section'] ?? ''}',
+      image: (raw['source_image'] as num?)?.toInt() ?? 0,
     ));
   }
   return AiResult(balanceAnswers(list, seed: t.microsecondsSinceEpoch), '${j['problem'] ?? ''}'.trim());
