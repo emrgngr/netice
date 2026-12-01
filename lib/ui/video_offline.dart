@@ -84,7 +84,9 @@ class VideoOffline {
     final names = <String>{};
     for (final l in VideoGuide.languages) {
       for (final s in all()) {
-        names.add(VideoGuide.urlFor(l, s).split('/').last);
+        for (final wide in [false, true]) {
+          names.add(VideoGuide.urlFor(l, s, wide).split('/').last);
+        }
       }
     }
     final dir = (await VideoGuide.cacheFile(VideoGuide.defaultLang())).parent;

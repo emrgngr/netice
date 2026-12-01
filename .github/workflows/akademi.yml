@@ -111,7 +111,9 @@ jobs:
           O=build/akademi/$lang
           (cd $O/bolumler && zip -q -0 ../Netice_Akademi_bolumler_${lang}.zip *.mp4)
           cp $O/bolumler.txt $O/Netice_Akademi_bolumler_${lang}.txt
-          for f in $O/bolumler/*.mp4; do cp "$f" "$O/akademi_${lang}_$(basename "$f")"; done
+          # Bölüm videoları: adlı kopya (akademi_tr_01_baslarken.mp4) ve programın açtığı
+          # sabit adlı kopya (akademi_tr_01.mp4; lib/ui/video_guide_screen.dart).
+          for f in $O/bolumler/*.mp4; do b=$(basename "$f"); cp "$f" "$O/akademi_${lang}_$b"; cp "$f" "$O/akademi_${lang}_${b:0:2}.mp4"; done
           gh release view netice-akademi >/dev/null 2>&1 || \
             gh release create netice-akademi --title "Netice Akademi" \
               --notes "Netice'yi baştan sona öğreten eğitim videosu, bölüm videoları ve sunum." --prerelease --target "${{ github.sha }}"

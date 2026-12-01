@@ -33,12 +33,41 @@ class VideoGuide {
   static const promo = 'tanitim';
   static const promoUrl = 'https://github.com/emrgngr/netice/releases/download/egitim-videolari';
 
-  /// [section] verilmezse tüm uygulamayı anlatan rehber videosu.
-  static String urlFor(String lang, [String? section]) => section == null
-      ? '$baseUrl/rehber_$lang.mp4'
-      : section == promo
-          ? '$promoUrl/egitim_${lang}_dikey.mp4'
-          : '$baseUrl/kilavuz_${section}_$lang.mp4';
+  /// Bilgisayar programı: telefon için hazırlanmış dikey (9:16) videolar yerine
+  /// yatay (16:9) videolar açılır.
+  static bool get desktop => Platform.isWindows || Platform.isMacOS || Platform.isLinux;
+
+  /// Yatay videolar: bilgisayar tanıtımı (site-videolari, 15 dil), yatay tanıtım
+  /// videosu (egitim-videolari, 15 dil) ve Netice Akademi bölüm videoları.
+  static const siteUrl = 'https://github.com/emrgngr/netice/releases/download/site-videolari';
+  static const akademiUrl = 'https://github.com/emrgngr/netice/releases/download/netice-akademi';
+
+  /// Akademi bölüm videoları hazır olan diller (akademi.yml).
+  static const akademiLanguages = ['tr', 'en', 'es', 'ru', 'ar', 'fr', 'pt'];
+
+  /// Kılavuz bölümünün karşılığı olan Akademi bölümü.
+  static const akademiChapter = {
+    'start': 1, 'library': 4, 'exam': 3, 'print': 5, 'scan': 6, 'fix': 6,
+    'results': 7, 'report': 8, 'data': 12, 'pro': 13,
+  };
+
+  /// [section] verilmezse tüm uygulamayı anlatan rehber videosu. [wide] verilmezse
+  /// bilgisayarda yatay, telefonda dikey video.
+  static String urlFor(String lang, [String? section, bool? wide]) {
+    if (wide ?? desktop) {
+      if (section == null) return '$siteUrl/${lang}_bilgisayar.mp4';
+      if (section == promo) return '$promoUrl/egitim_$lang.mp4';
+      final n = akademiChapter[section];
+      if (n != null && akademiLanguages.contains(lang)) {
+        return '$akademiUrl/akademi_${lang}_${n.toString().padLeft(2, '0')}.mp4';
+      }
+    }
+    return section == null
+        ? '$baseUrl/rehber_$lang.mp4'
+        : section == promo
+            ? '$promoUrl/egitim_${lang}_dikey.mp4'
+            : '$baseUrl/kilavuz_${section}_$lang.mp4';
+  }
 
   /// Videoyu telefonun paylaşım menüsüyle gönderir (WhatsApp, e-posta…).
   /// Önce video dosyası indirilir; olmazsa bağlantısı paylaşılır.
