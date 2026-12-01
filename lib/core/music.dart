@@ -334,6 +334,11 @@ class MusicService extends ChangeNotifier {
     final existing = _player;
     if (existing != null) return existing;
     final p = AudioPlayer(playerId: 'netice_muzik');
+    // Varsayılan konum güncelleyici her karede (saniyede 60 kez) yerel
+    // oynatıcıya soru sorar ve yanıtı beklemez. Windows'ta her soru yavaş
+    // olduğundan istekler birikiyor, Duraklat/Ses gibi komutlar sıranın
+    // sonunda dakikalarca bekliyordu. Konum artık sırayla, yarım saniyede bir sorulur.
+    p.positionUpdater = SerialPositionUpdater(getPosition: p.getCurrentPosition);
     // Android'de müzik ses odağını alır; okuma bip sesleri odağı almadığı için
     // müzik onlarla kesilmez. Masaüstünde bu ayar yoktur, hata yok sayılır.
     if (Platform.isAndroid || Platform.isIOS) {
@@ -498,12 +503,30 @@ class MusicService extends ChangeNotifier {
   /// Sesi bir adım (%10) açar ya da kısar.
   void stepVolume(int dir) => setVolume(volume + dir * 0.1);
 
-  void _applyVolume() {
+  bool _volumeBusy = false;
+  bool _volumePending = false;
+
+  /// Ses düzeyini oynatıcıya iletir. Çubuk sürüklenirken art arda gelen
+  /// değerler birikmesin diye aynı anda tek istek gider; arada gelenlerden
+  /// yalnız sonuncusu uygulanır.
+  Future<void> _applyVolume() async {
     final p = _player;
     if (p == null || testMode) return;
+    if (_volumeBusy) {
+      _volumePending = true;
+      return;
+    }
+    _volumeBusy = true;
     try {
-      p.setVolume(volume).catchError((_) {});
-    } catch (_) {}
+      do {
+        _volumePending = false;
+        try {
+          await p.setVolume(volume);
+        } catch (_) {}
+      } while (_volumePending);
+    } finally {
+      _volumeBusy = false;
+    }
   }
 
   void setShuffle(bool v) {
@@ -855,4 +878,37 @@ String formatTrackTime(Duration d) {
   final m = (s % 3600) ~/ 60;
   final ss = (s % 60).toString().padLeft(2, '0');
   return h > 0 ? '$h:${m.toString().padLeft(2, '0')}:$ss' : '$m:$ss';
+}
+
+/// Çalan parçanın konumunu sırayla sorar: bir yanıt gelmeden yenisi
+/// istenmez, böylece yerel oynatıcıya giden komutlar birikmez.
+class SerialPositionUpdater extends PositionUpdater {
+  final Duration interval;
+  bool _active = false;
+  bool _loopAlive = false;
+
+  SerialPositionUpdater({required super.getPosition, this.interval = const Duration(milliseconds: 500)});
+
+  @override
+  void start() {
+    _active = true;
+    if (_loopAlive) return; // tek döngü: önceki hâlâ çalışıyorsa o devam eder
+    _loopAlive = true;
+    () async {
+      try {
+        while (_active) {
+          try {
+            await update();
+          } catch (_) {}
+          if (!_active) break;
+          await Future<void>.delayed(interval);
+        }
+      } finally {
+        _loopAlive = false;
+      }
+    }();
+  }
+
+  @override
+  void stop() => _active = false;
 }
