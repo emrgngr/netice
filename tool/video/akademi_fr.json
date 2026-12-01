@@ -1,0 +1,1934 @@
+{
+ "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
+ "ad": "Netice Akademi",
+ "alt_baslik": "Formation complète à l'utilisation",
+ "bolumler": [
+  {
+   "no": 1,
+   "ad": "Premiers pas",
+   "simge": "start",
+   "ogrenecekler": [
+    "Installer Netice et premier lancement",
+    "Découvrir l'Accueil",
+    "Informations sur l’établissement et système de notation"
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Classes et élèves",
+   "simge": "classes",
+   "ogrenecekler": [
+    "Importer depuis une liste Excel, e-Okul ou PDF",
+    "Ajouter les élèves un par un",
+    "L'importance du numéro d'élève"
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Créer une évaluation",
+   "simge": "exam",
+   "ogrenecekler": [
+    "Nouvelle évaluation et corrigé",
+    "Notation et pénalité des mauvaises réponses",
+    "Questions ouvertes et types de sujets"
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Banque de questions et sujets",
+   "simge": "library",
+   "ogrenecekler": [
+    "Écrire, découper dans une page, classer en dossiers",
+    "Des questions par IA à partir d'un cours",
+    "Sujet avec couverture et corrigé"
+   ]
+  },
+  {
+   "no": 5,
+   "ad": "Imprimer les grilles",
+   "simge": "print",
+   "ogrenecekler": [
+    "Grilles nominatives et grilles en série",
+    "Grille de quiz court",
+    "Faire reconnaître une grille d'éditeur"
+   ]
+  },
+  {
+   "no": 6,
+   "ad": "Corriger les copies",
+   "simge": "scan",
+   "ogrenecekler": [
+    "Correction en série avec l'appareil photo",
+    "Scanner toutes les classes ensemble",
+    "Corriger au téléphone et transférer sur l'ordinateur"
+   ]
+  },
+  {
+   "no": 7,
+   "ad": "Résultats et analyse de l'évaluation",
+   "simge": "report",
+   "ogrenecekler": [
+    "Liste des résultats et écran d'analyse",
+    "Rapport d'évaluation de six pages",
+    "Analyse des items et plan d'action"
+   ]
+  },
+  {
+   "no": 8,
+   "ad": "Rapports pour élèves et parents",
+   "simge": "parents",
+   "ogrenecekler": [
+    "Bulletin de l'élève et progression",
+    "Impression groupée de documents",
+    "Envoi aux parents et groupes de travail"
+   ]
+  },
+  {
+   "no": 9,
+   "ad": "Analyse de la classe et de l'établissement",
+   "simge": "compare",
+   "ogrenecekler": [
+    "Comparaison des classes",
+    "Analyse globale de l'établissement",
+    "Listes e-Okul et Excel"
+   ]
+  },
+  {
+   "no": 10,
+   "ad": "Fin de période et fin d'année",
+   "simge": "term",
+   "ogrenecekler": [
+    "Relevé de notes de fin de période",
+    "Bulletin par objectifs de la période",
+    "Suivi des objectifs et dossier de passation"
+   ]
+  },
+  {
+   "no": 11,
+   "ad": "Adapté aux enfants du primaire",
+   "simge": "booklet",
+   "ogrenecekler": [
+    "Sujet en couleur et carte-réponse",
+    "Bulletin enfant et rapport de classe",
+    "Diplôme de réussite"
+   ]
+  },
+  {
+   "no": 12,
+   "ad": "L'ordinateur et vos données",
+   "simge": "data",
+   "ogrenecekler": [
+    "Logiciel Windows et Mac",
+    "Sauvegarde, police et musique",
+    "Suppression, correction et confidentialité"
+   ]
+  },
+  {
+   "no": 13,
+   "ad": "Netice Pro",
+   "simge": "pro",
+   "ogrenecekler": [
+    "Différences entre Gratuit et Pro",
+    "Formules et offre établissement"
+   ]
+  }
+ ],
+ "sahneler": [
+  {
+   "id": "kapak",
+   "tur": "kapak",
+   "metin": "Bienvenue dans Netice Akademi. À la fin de cette formation, vous saurez utiliser Netice de A à Z, même si vous ne le connaissez pas du tout : de l'ajout de votre classe à la préparation de l'évaluation, de la correction des copies aux bulletins et aux rapports de fin de période."
+  },
+  {
+   "id": "harita",
+   "tur": "harita",
+   "baslik": "Cette formation compte 13 parties",
+   "metin": "La formation compte treize parties. Chaque partie présente une tâche, avec les vrais écrans et de vrais rapports. Dans les exemples, nous utiliserons la classe neuf A du Lycée Exemple Netice et son évaluation de physique. Si vous voulez, regardez seulement la partie dont vous avez besoin."
+  },
+  {
+   "id": "b1",
+   "tur": "bolum",
+   "bolum": 1,
+   "metin": "Première partie : Premiers pas. Nous allons installer Netice, découvrir l'accueil et saisir les informations de votre établissement."
+  },
+  {
+   "id": "kurulum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Télécharger Netice et l'ouvrir",
+   "adimlar": [
+    "Tapez « Netice » dans Google Play, l'App Store ou le Microsoft Store",
+    "Aucune inscription ni compte nécessaire",
+    "Au premier lancement, regardez la présentation et touchez Continuer"
+   ],
+   "ekran": "01_tanitim",
+   "hedef": 0,
+   "metin": "Téléchargez Netice gratuitement sur votre téléphone depuis Google Play ou l'App Store, et sur votre ordinateur depuis le Microsoft Store ou le Mac App Store. Pas besoin de vous inscrire ni de créer un compte : vos données restent uniquement sur votre appareil. Au premier lancement, une courte présentation s'affiche. Touchez Continuer."
+  },
+  {
+   "id": "ana_sayfa",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Accueil : tout à portée de doigt",
+   "adimlar": [
+    "En haut, la recherche : elle trouve toutes les fonctions",
+    "Au centre, le grand bouton Corriger",
+    "En bas : Accueil, Classes, Bibliothèque, Profil, Réglages"
+   ],
+   "ekran": "02_ana",
+   "hedef": 1,
+   "metin": "Voici l'accueil. Tapez simplement ce que vous cherchez dans la barre de recherche, tout en haut : un élève, une évaluation ou le nom d'une fonction. Le grand bouton vert Corriger, au centre, lance la correction des copies. Le menu du bas mène aux Classes, à la Bibliothèque, au Profil et aux Réglages."
+  },
+  {
+   "id": "kurum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Saisissez une seule fois les informations de l'établissement",
+   "adimlar": [
+    "Dans les Réglages, ouvrez Informations sur l’établissement",
+    "Choisissez le type d’établissement : école, université, Académie de police, centre de formation…",
+    "Province, district, établissement, matière et enseignant"
+   ],
+   "ekran": "11_kurum",
+   "hedef": 1,
+   "metin": "Dans les Réglages, ouvrez Informations sur l’établissement. Choisissez le type d’établissement : école, université, Académie de police, école militaire ou centre de formation. Saisissez une seule fois la province, le district, le nom de l'établissement, la matière, l'enseignant et le chef d'établissement. En bas, vous voyez tout de suite à quoi ressemblera l'en-tête officiel."
+  },
+  {
+   "id": "resmi_baslik",
+   "tur": "belge",
+   "bolum": 1,
+   "baslik": "En-tête officiel et signature sur chaque rapport",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.02,
+      0.92,
+      0.13
+     ],
+     "not": "En-tête officiel"
+    },
+    {
+     "kutu": [
+      0.08,
+      0.82,
+      0.92,
+      0.93
+     ],
+     "not": "Zone de signature de l'enseignant et du chef d'établissement"
+    }
+   ],
+   "metin": "Ces informations apparaissent automatiquement dans tous les rapports. Chaque document commence par l'en-tête officiel de votre établissement et se termine par une zone de signature pour l'enseignant et le chef d'établissement. Il suffit d'imprimer le rapport et de le signer."
+  },
+  {
+   "id": "not_sistemi",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Choisissez votre système de notation",
+   "adimlar": [
+    "Dans les Réglages, ouvrez Système de notation",
+    "Choisissez un système prêt ou créez le vôtre",
+    "Bulletins et rapports utilisent ces niveaux"
+   ],
+   "ekran": "k_not_sistemi",
+   "hedef": 1,
+   "metin": "Dans la section Système de notation des Réglages, choisissez le système prêt à l'emploi adapté à votre pays. Pour la Turquie, les niveaux Excellent, Bien, Moyenne, Admis et Non admis sont déjà prêts. Si votre établissement utilise un autre système, vous pouvez saisir vous-même le nom et le seuil de chaque niveau."
+  },
+  {
+   "id": "ayarlar",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Langue, affichage et son",
+   "adimlar": [
+    "Langue de l'application : 15 langues au choix",
+    "Mode sombre et clair",
+    "Son de lecture et vibration"
+   ],
+   "ekran": "12_ayarlar",
+   "hedef": 0,
+   "metin": "Dans les Réglages, vous pouvez choisir la langue de l'application parmi quinze langues, passer en mode sombre ou clair, et activer ou couper le son et la vibration à chaque copie lue. Au premier lancement, l'application affiche une classe et une évaluation d'exemple. Avant de passer à vos propres données, effacez-les avec Supprimer les données d'exemple, dans les Réglages."
+  },
+  {
+   "id": "b2",
+   "tur": "bolum",
+   "bolum": 2,
+   "metin": "Deuxième partie : Classes et élèves. Nous allons importer votre liste d'élèves en quelques secondes."
+  },
+  {
+   "id": "siniflar",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Importez la liste des élèves",
+   "adimlar": [
+    "Ouvrez l'onglet Classes, en bas",
+    "Touchez Importer Excel / PDF",
+    "Colonnes N° élève, Prénom, Nom, Classe : c'est tout"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 0,
+   "metin": "Ouvrez l'onglet Classes, en bas, et touchez Importer Excel / PDF. Cela peut être une liste exportée d'e-Okul, votre propre fichier Excel ou un PDF. Les colonnes numéro d'élève, prénom, nom et classe suffisent. Même si toutes les classes sont dans un seul fichier, Netice les répartit tout seul."
+  },
+  {
+   "id": "ogrenci_ekle",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Ajoutez et modifiez un par un",
+   "adimlar": [
+    "Ajouter un élève : saisissez nom et numéro",
+    "Touchez le crayon pour corriger",
+    "Numéro d'élève exact = copies associées automatiquement"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 1,
+   "metin": "Pour ajouter un seul élève, touchez Ajouter un élève, puis saisissez son nom et son numéro d'élève. Le crayon à côté permet de corriger les informations. Le numéro d'élève doit être exact : quand l'élève le code sur la grille de réponses, sa copie est automatiquement associée au bon élève."
+  },
+  {
+   "id": "b3",
+   "tur": "bolum",
+   "bolum": 3,
+   "metin": "Troisième partie : Créer une évaluation. Nous allons préparer une évaluation, son corrigé et ses règles de notation en quelques minutes."
+  },
+  {
+   "id": "yeni_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Nouvelle évaluation",
+   "adimlar": [
+    "À l'accueil, touchez Nouvelle évaluation",
+    "Nom, classe, date et heure",
+    "Nombre de questions et de choix (4 ou 5)",
+    "Enregistrer l'évaluation"
+   ],
+   "ekran": "04_yeni_sinav",
+   "hedef": 0,
+   "metin": "À l'accueil, touchez Nouvelle évaluation. Saisissez le nom de l'évaluation, choisissez les classes, puis la date et l'heure. Réglez le nombre de questions en faisant glisser le curseur ou avec les boutons plus et moins, choisissez quatre ou cinq choix de réponse, puis appuyez sur Enregistrer l'évaluation. Vous pouvez ouvrir la même évaluation pour plusieurs classes en une seule fois."
+  },
+  {
+   "id": "anahtar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Saisissez le corrigé",
+   "adimlar": [
+    "Touchez la bonne réponse de chaque question",
+    "Ou photographiez une grille de corrigé remplie",
+    "Ajoutez une compétence et des points par question"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": 0,
+   "metin": "Saisissez le corrigé en touchant les bonnes réponses. Vous pouvez aussi remplir à la main une grille de corrigé vierge et la prendre en photo : Netice lit le corrigé tout seul. Si vous indiquez une compétence ou un thème pour chaque question, les rapports montrent la réussite thème par thème."
+  },
+  {
+   "id": "sinav_ayar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Règles de notation",
+   "adimlar": [
+    "Note maximale et note pour être admis",
+    "Combien de mauvaises réponses annulent une bonne",
+    "Questions annulées et plusieurs bonnes réponses",
+    "Questions écrites (ouvertes)"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": null,
+   "metin": "Avec l'icône de réglages, en haut à droite de l'écran de l'évaluation, définissez la notation : la note maximale, la note pour être admis, et combien de mauvaises réponses annulent une bonne. Vous pouvez annuler une question ou accepter plusieurs bonnes réponses. Si l'évaluation contient aussi des questions rédigées, ajoutez-les avec leurs points : la partie QCM est calculée sur les points restants."
+  },
+  {
+   "id": "kitapcik_turu",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Versions de livret de A à H",
+   "adimlar": [
+    "Activez Type de sujet, choisissez le nombre",
+    "Questions et réponses mélangées",
+    "Chaque copie est corrigée selon sa version"
+   ],
+   "ekran": "k_kitapcik_turu",
+   "hedef": 0,
+   "metin": "Pour limiter la triche, vous pouvez utiliser jusqu'à huit versions de livret, de A à H. L'élève coche sa version sur la feuille. Netice remet automatiquement ses réponses dans l'ordre de la version A et les corrige avec le bon corrigé. Vous n'avez rien de plus à faire."
+  },
+  {
+   "id": "b4",
+   "tur": "bolum",
+   "bolum": 4,
+   "metin": "Quatrième partie : Banque de questions et sujets. Nous allons créer votre propre banque de questions et préparer un sujet prêt à imprimer."
+  },
+  {
+   "id": "kutuphane",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Bibliothèque : questions, notes, sujets",
+   "adimlar": [
+    "L'onglet Bibliothèque, en bas",
+    "Filtrez par matière, thème et difficulté",
+    "Nouvelle question avec Ajouter une question"
+   ],
+   "ekran": "12_kutuphane",
+   "hedef": 1,
+   "metin": "L'onglet Bibliothèque, en bas, contient quatre sections : Questions, Notes, Sujets et Analyse. Chaque question est enregistrée avec sa matière, sa classe, son thème et une étiquette facile, moyen ou difficile. Les filtres en haut vous aident à trouver ce que vous cherchez. Pour une nouvelle question, touchez Ajouter une question."
+  },
+  {
+   "id": "soru_yaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Écrivez une question : neuf types",
+   "adimlar": [
+    "Choisissez le type de question",
+    "Énoncé, réponses, image et correction",
+    "Touchez la bonne réponse, puis Enregistrer"
+   ],
+   "ekran": "k_soru_yaz",
+   "hedef": 0,
+   "metin": "Sur l'écran Écrire une question, choisissez d'abord le type : choix multiple, vrai ou faux, texte à trous, association, remise en ordre, écrit, et d'autres encore. Saisissez l'énoncé, les réponses, une image si besoin et la correction. Touchez la lettre de la bonne réponse, puis enregistrez."
+  },
+  {
+   "id": "soru_kes",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Découpez des questions dans un livre ou un PDF",
+   "adimlar": [
+    "Choisissez Découper dans un PDF ou une photo",
+    "Tracez un rectangle autour de la question",
+    "Choisissez la bonne réponse, puis Ajouter comme question"
+   ],
+   "ekran": "k_soru_kes",
+   "hedef": 0,
+   "metin": "Pour reprendre une question d'un manuel ou d'un PDF d'examen blanc, ouvrez la page et tracez du doigt un rectangle autour de la question. Choisissez la bonne réponse et appuyez sur Ajouter comme question. En quelques secondes, les questions sont dans votre banque."
+  },
+  {
+   "id": "notlar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Résumé de cours et fiche mémo",
+   "adimlar": [
+    "Ajouter une note dans l'onglet Notes",
+    "Écrivez, importez un PDF ou un Word, ou prenez une photo",
+    "Nommez le thème comme dans l'évaluation"
+   ],
+   "ekran": "k_notlar",
+   "hedef": 0,
+   "metin": "Dans l'onglet Notes, gardez vos notes de cours et vos fiches mémo. Vous pouvez les écrire vous-même, les importer depuis un PDF ou un document Word, ou photographier une page de livre. Si le thème de la note porte le même nom que dans l'évaluation, Netice propose cette note dans le bulletin des élèves en difficulté sur ce thème."
+  },
+  {
+   "id": "klasor",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Organisez avec des dossiers",
+   "adimlar": [
+    "Un dossier par thème, semaine ou chapitre",
+    "Touchez un dossier : seul son contenu s'affiche",
+    "Ajoutez plusieurs documents à la fois"
+   ],
+   "ekran": "k_klasor",
+   "hedef": 0,
+   "metin": "Quand vos notes et vos questions se multiplient, rangez-les dans des dossiers. Avec le bouton Ajouter, choisissez Nouveau dossier et donnez-lui un nom, par exemple première semaine ou Force et Mouvement. Quand vous touchez un dossier dans la barre du haut, seul son contenu s'affiche, et la note que vous ajoutez y est rangée. Vous pouvez ajouter plusieurs PDF ou documents Word en même temps et placer chacun dans son dossier."
+  },
+  {
+   "id": "yz_soru",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Des questions par IA à partir de vos notes",
+   "adimlar": [
+    "Ouvrez une note, Générer des questions à partir d'une note",
+    "Nombre de questions, réponses et difficulté",
+    "Vérifiez, ajoutez celles qui vous plaisent"
+   ],
+   "ekran": "k_yz_soru",
+   "hedef": 1,
+   "metin": "Ouvrez une note et touchez Générer des questions à partir d'une note. Choisissez le nombre de questions, le nombre de réponses proposées et la difficulté. L'IA propose des questions, les bonnes réponses et de courtes corrections. Pour chaque question, elle indique aussi la partie et la phrase de la note dont elle vient. Vérifiez chaque question, corrigez-la si besoin et ajoutez celles qui vous plaisent à la banque en une seule touche. Cette fonction utilise Internet."
+  },
+  {
+   "id": "sihirbaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "L'assistant de sujet : trois étapes",
+   "adimlar": [
+    "Questions : choix dans la banque ou automatique",
+    "Apparence : titre, durée, colonnes, taille du texte",
+    "Sujet : versions A à H, corrigé, annexes"
+   ],
+   "ekran": "k_sihirbaz",
+   "hedef": 1,
+   "metin": "Dans l'onglet Sujets, touchez Nouveau sujet. L'assistant compte trois étapes. À l'étape Questions, choisissez les questions une par une dans la banque, ou indiquez un nombre et une proportion de questions faciles, moyennes et difficiles pour un choix automatique. À l'étape Apparence, réglez le titre, la durée et les colonnes. À l'étape Sujet, choisissez les versions de livret et les annexes."
+  },
+  {
+   "id": "zorluk_yuzde",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Vous fixez le pourcentage de difficulté",
+   "adimlar": [
+    "Un pourcentage pour facile, moyen, difficile",
+    "Proportions toutes prêtes : Équilibré 30/50/20",
+    "Plusieurs matières : nombre de questions par matière"
+   ],
+   "ekran": "k_zorluk_yuzde",
+   "hedef": 0,
+   "metin": "Dans la fenêtre Choix automatique, indiquez en pourcentage la part de questions faciles, moyennes et difficiles. Le total doit faire cent pour cent. Vous pouvez aussi toucher une proportion toute prête, comme Équilibré, Plutôt facile ou Sélectif. Si vous choisissez plusieurs matières, vous indiquez le nombre de questions pour chacune. Avec l'option Depuis les notes de cours, vous pouvez aussi ajouter des questions sur les thèmes de vos notes de la bibliothèque. Avec plusieurs matières, chacune peut avoir sa propre répartition des difficultés."
+  },
+  {
+   "id": "kitapcik_kapak",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Couverture, logo et police",
+   "adimlar": [
+    "Sept modèles de page de garde",
+    "Logo de l'établissement sur la couverture et l'en-tête",
+    "Choix de la police et de la taille"
+   ],
+   "ekran": "k_kapak",
+   "hedef": 0,
+   "metin": "À l'étape Apparence, activez Page de garde. Il y a sept modèles : Sobre, Officiel, Moderne, Centre d'examen, Académie, Université et Pour enfants. Si vous choisissez le logo de l'établissement, il est imprimé sur la page de garde et dans l'en-tête de la première page. À la même étape, vous choisissez aussi la police et la taille des questions."
+  },
+  {
+   "id": "kitapcik_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Un sujet prêt à l'emploi",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.06,
+      0.02,
+      0.94,
+      0.17
+     ],
+     "not": "En-tête officiel, durée et infos élève"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.17,
+      0.52,
+      0.55
+     ],
+     "not": "Questions bien rangées sur deux colonnes"
+    }
+   ],
+   "metin": "Et voici le résultat : un sujet prêt à imprimer. En haut, un en-tête officiel avec la date, la durée et le nombre de questions. Juste en dessous, un espace où l'élève écrit son nom et son numéro. Les questions sont bien alignées sur deux colonnes. Vous obtenez le sujet en PDF ou en fichier Word modifiable."
+  },
+  {
+   "id": "anahtar_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Exemplaire de l'enseignant : le corrigé",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 3,
+   "isaretler": [
+    {
+     "bul": "Question",
+     "h": 0.09,
+     "not": "Répartition des difficultés et des réponses"
+    },
+    {
+     "bul": "RÉPARTITION DES QUESTIONS PAR THÈME",
+     "h": 0.14,
+     "not": "Répartition des questions par thème"
+    },
+    {
+     "bul": "N°",
+     "h": 0.28,
+     "not": "Réponse, difficulté et thème de chaque question"
+    }
+   ],
+   "metin": "Avec le sujet, vous recevez aussi un corrigé détaillé, l'exemplaire de l'enseignant. Sur une seule page, vous voyez la répartition des difficultés, l'équilibre des réponses, la répartition des questions par thème, ainsi que la bonne réponse, la difficulté et le thème de chaque question. Si vous avez créé des questions à partir d'une note de cours, l'étape Annexes de l'assistant de sujet permet d'afficher leur source dans le corrigé : le nom de la note, la partie et la phrase d'origine. Quand vous touchez Créer l'épreuve, ce corrigé est ajouté automatiquement à l'évaluation."
+  },
+  {
+   "id": "logolar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Importez une seule fois le logo de votre établissement",
+   "adimlar": [
+    "Bibliothèque › Logos",
+    "Le logo par défaut est utilisé automatiquement",
+    "Il peut aussi être imprimé sur la grille"
+   ],
+   "ekran": "k_logolar",
+   "hedef": 0,
+   "metin": "Dans l'onglet Logos de la Bibliothèque, importez une seule fois le logo de votre école, de votre centre de soutien ou de votre académie. Le logo par défaut, marqué d'une étoile, est utilisé automatiquement dans les nouveaux livrets. Si vous activez Imprimer le logo de l'établissement au moment d'imprimer les grilles, le logo est aussi imprimé dans le bandeau en haut de la grille de réponses. Cela ne gêne pas la lecture."
+  },
+  {
+   "id": "b5",
+   "tur": "bolum",
+   "bolum": 5,
+   "metin": "Cinquième partie : imprimer les grilles. Nous allons préparer la grille de réponses que les élèves rempliront."
+  },
+  {
+   "id": "form_yazdir",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Le menu Imprimer les grilles",
+   "adimlar": [
+    "Écran de l'évaluation : menu ⋮, Imprimer les grilles",
+    "Grilles nominatives ou grille vierge",
+    "Imprimez en A4, sans mise à l'échelle (100 %)"
+   ],
+   "ekran": "05_form_yazdir",
+   "hedef": 0,
+   "metin": "Dans le menu en haut à droite de l'écran de l'évaluation, choisissez Imprimer les grilles. Grilles nominatives produit une page par élève, avec son nom et son numéro déjà imprimés. Avec la grille vierge, vous imprimez autant de feuilles vides que vous voulez. Imprimez la grille sur du papier A4, sans mise à l'échelle, c'est-à-dire à cent pour cent."
+  },
+  {
+   "id": "toplu_form",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Toutes les matières, toutes les classes, un seul PDF",
+   "adimlar": [
+    "Choisissez les matières et les classes",
+    "Tri par classe, par matière ou par élève",
+    "Page intercalaire, liste de remise, grilles de réserve"
+   ],
+   "ekran": "k_toplu_form",
+   "hedef": 0,
+   "metin": "Pour les examens blancs ou en début de période, utilisez Grilles de réponses en lot pour imprimer d'un coup les grilles de toutes les matières. Choisissez les matières et les classes. Les grilles sont triées par classe, par matière ou par élève. Vous pouvez ajouter en tête de chaque groupe une page intercalaire avec le nom de la classe, la matière et une liste de remise. Vous pouvez aussi demander des grilles vierges de réserve. Tout arrive dans un seul PDF."
+  },
+  {
+   "id": "optik_form",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "La grille de réponses nominative",
+   "pdf": "optik_form",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.1,
+      0.07,
+      0.56,
+      0.22
+     ],
+     "not": "Nom, classe, numéro et évaluation déjà imprimés"
+    },
+    {
+     "kutu": [
+      0.56,
+      0.07,
+      0.9,
+      0.35
+     ],
+     "not": "Zone de codage du numéro d'élève"
+    },
+    {
+     "kutu": [
+      0.1,
+      0.34,
+      0.32,
+      0.8
+     ],
+     "not": "Zone des réponses"
+    },
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "not": "Carrés noirs aux quatre coins"
+    }
+   ],
+   "metin": "Voici la grille de réponses de Netice. Le nom de l'élève, sa classe, son numéro et le nom de l'évaluation sont déjà imprimés. À droite, la zone de codage du numéro. À gauche, la zone des réponses. Les carrés noirs aux quatre coins permettent à la caméra de lire la feuille vite et sans erreur. Les petits carrés à gauche forment un code machine qui identifie l'évaluation et l'élève : il ne faut rien écrire dessus."
+  },
+  {
+   "id": "kisa_quiz",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "Grille de quiz court : quatre élèves par page",
+   "pdf": "kisa_quiz_formu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "Chaque quart est la grille d'un élève"
+    }
+   ],
+   "metin": "Pour les petites interrogations jusqu'à dix questions, la grille de quiz court économise du papier : une seule page A4 contient les grilles de quatre élèves. Vous coupez la feuille en quatre et vous distribuez. Chaque morceau est lu séparément."
+  },
+  {
+   "id": "sablon",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Corrigez aussi la grille de votre éditeur",
+   "adimlar": [
+    "Réglages : Autres grilles, Nouveau modèle",
+    "Choisissez une photo de la grille",
+    "Netice trouve seul les cases, le numéro et le champ d'identité"
+   ],
+   "ekran": "k_sablon",
+   "hedef": null,
+   "metin": "Si votre école utilise la grille de réponses d'un éditeur, vous pouvez aussi la corriger. Dans Réglages, ouvrez Autres grilles, ajoutez un Nouveau modèle et choisissez une photo de la grille vierge. Netice trouve tout seul les cases de réponse, le numéro d'élève, le numéro d'identité et des champs comme le nom, le prénom ou la date de naissance. Vous pouvez partager le modèle avec vos collègues."
+  },
+  {
+   "id": "b6",
+   "tur": "bolum",
+   "bolum": 6,
+   "metin": "Sixième partie : corriger les copies. C'est là que Netice est le plus rapide."
+  },
+  {
+   "id": "okut_dugme",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Touchez Corriger",
+   "adimlar": [
+    "Bouton vert Corriger sur l'écran de l'évaluation",
+    "La caméra s'ouvre, mode rafale prêt",
+    "Posez les copies sur une surface plane"
+   ],
+   "ekran": "06_okut",
+   "hedef": 0,
+   "metin": "Sur l'écran de l'évaluation, touchez le bouton vert Corriger. La caméra s'ouvre et le mode rafale est prêt. Posez les copies sur une surface plane, comme une table. La lumière du jour ou un plafonnier, c'est l'idéal. Évitez de faire de l'ombre sur la feuille."
+  },
+  {
+   "id": "okuma",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Deux secondes par copie",
+   "sinav": "9-A · Quiz de physique 2 (exemple)",
+   "alt": "20 questions · 5 choix",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Cadrez la feuille pour voir ses quatre coins",
+    "Grille détectée · lecture",
+    "Corrigée · placez la feuille suivante"
+   ],
+   "metin": "Tenez le téléphone au-dessus de la feuille. Quand les carrés des quatre coins entrent dans le cadre à l'écran, les coins passent au vert et Netice prend la photo tout seul. Pas besoin d'appuyer sur le déclencheur. Un son et une vibration confirment la lecture, et le nom de l'élève et sa note s'affichent en bas. Vous n'avez plus qu'à poser la feuille suivante.",
+   "adimlar": [
+    "Cadrez la feuille",
+    "Photo automatique quand les coins passent au vert",
+    "Confirmation sonore, nom et note à l'écran"
+   ]
+  },
+  {
+   "id": "okuma_ipucu",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Suivez les conseils à l'écran",
+   "uyari": true,
+   "sinav": "9-A · Quiz de physique 2 (exemple)",
+   "alt": "20 questions · 5 choix",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Approchez-vous un peu",
+    "Tenez le téléphone parallèle à la feuille",
+    "Reflet · inclinez légèrement le téléphone"
+   ],
+   "metin": "Si la lecture tarde, regardez le conseil avec l'ampoule en haut de l'écran. Netice vous dit quoi faire, par exemple : Approchez-vous un peu, Tenez le téléphone parallèle à la feuille, Reflet, inclinez légèrement le téléphone, ou encore Il fait sombre, allumez la lampe. Si vous lisez deux fois la même feuille par erreur, la deuxième lecture n'est pas ajoutée.",
+   "adimlar": [
+    "Approchez-vous un peu",
+    "Tenez le téléphone parallèle à la feuille",
+    "Reflet · inclinez légèrement le téléphone",
+    "Il fait sombre · allumez la lampe"
+   ]
+  },
+  {
+   "id": "isaretli",
+   "tur": "resim",
+   "bolum": 6,
+   "baslik": "À quoi ressemble une feuille lue ?",
+   "resim": "build/screenshots/isaretli_kagit_onizleme.png",
+   "kirp": [
+    0.5,
+    0.15,
+    0.97,
+    0.95
+   ],
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.33,
+      0.38,
+      0.82
+     ],
+     "not": "Vert : juste · rouge : faux · jaune : sans réponse"
+    },
+    {
+     "kutu": [
+      0.72,
+      0.84,
+      0.92,
+      0.93
+     ],
+     "not": "Note et nombre de bonnes, mauvaises, sans réponse"
+    }
+   ],
+   "metin": "Chaque feuille lue est redressée, puis les résultats sont dessinés dessus et enregistrés. Les bonnes réponses sont entourées en vert, les mauvaises en rouge. Pour une question fausse, la bonne réponse est entourée en vert pointillé. Les questions sans réponse sont marquées en jaune. Dans le coin, vous trouvez la note et le nombre de bonnes, de mauvaises et de sans réponse. En cas de contestation, vous pouvez montrer cette image à l'élève."
+  },
+  {
+   "id": "galeri_pdf",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Photos et PDF scanné",
+   "adimlar": [
+    "Choisir dans la galerie : toutes vos photos",
+    "PDF scanné : une page, une feuille",
+    "Transfert par Wi-Fi de l'ordinateur au téléphone"
+   ],
+   "ekran": "07_okut_ekrani",
+   "hedef": 0,
+   "metin": "Si vous avez déjà photographié les feuilles, sélectionnez-les toutes d'un coup avec Choisir dans la galerie. Si vous avez un PDF de plusieurs pages sorti du scanner de l'établissement, importez-le avec PDF scanné : chaque page est lue comme une feuille séparée. Dans le logiciel pour ordinateur, vous pouvez aussi lire un PDF groupé de la même façon, et transférer vers l'ordinateur par Wi-Fi les feuilles corrigées avec le téléphone."
+  },
+  {
+   "id": "toplu_okut",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Scannez toutes les classes ensemble",
+   "adimlar": [
+    "Corriger : Netice vous demande comment scanner",
+    "Les feuilles mélangées vont dans la bonne classe",
+    "Classe introuvable : À qui est cette feuille ?"
+   ],
+   "ekran": "k_toplu_okut",
+   "hedef": 0,
+   "metin": "Si vous avez donné la même évaluation à plusieurs classes, inutile de trier les feuilles par classe. Quand vous appuyez sur Corriger, choisissez Scanner toutes les classes ensemble. Scannez les feuilles dans le désordre : chacune se range dans la bonne classe grâce au numéro d'élève, à la section, au numéro d'identité ou au nom. Si la classe d'une feuille est introuvable, Netice vous demande à qui elle appartient. Même si des formulaires de matières avec un nombre de questions différent sont mélangés dans un seul PDF, chaque feuille se range dans sa matière."
+  },
+  {
+   "id": "telefondan_al",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Corrigez avec le téléphone, tout arrive sur l'ordinateur",
+   "adimlar": [
+    "Sur l'ordinateur : Recevoir du téléphone",
+    "Sur le téléphone : Corriger › Lire vers l'ordinateur",
+    "Code à 4 chiffres, même Wi-Fi"
+   ],
+   "ekran": "k_bilgisayara_okut",
+   "hedef": 0,
+   "metin": "Si votre évaluation est sur l'ordinateur, vous pouvez quand même corriger les feuilles avec l'appareil photo du téléphone. Sur l'ordinateur, dans l'écran Lire des feuilles, appuyez sur Recevoir du téléphone : un code à quatre chiffres s'affiche. Sur le téléphone, touchez Corriger, puis choisissez Lire vers l'ordinateur. Sélectionnez l'ordinateur dans la liste et saisissez le code. Le résultat de chaque feuille arrive aussitôt dans l'évaluation sur l'ordinateur. Pas besoin d'Internet ni de compte : les deux appareils doivent simplement être sur le même réseau Wi-Fi."
+  },
+  {
+   "id": "kontrol",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Vérification et correction",
+   "adimlar": [
+    "Dans Résultats, touchez un élève",
+    "Corrigez les questions en jaune",
+    "Supprimer cette lecture, puis rescannez"
+   ],
+   "ekran": "k_okuma_sil",
+   "hedef": 0,
+   "metin": "Dans la liste des résultats, touchez un élève pour voir les réponses lues. Les questions avec deux cases cochées ou un marquage trop pâle apparaissent avec un avertissement jaune : touchez-les pour corriger. Même si le numéro d'élève commence par un zéro dans la liste, la feuille est associée au bon élève. Si une feuille reste quand même sans correspondance, choisissez l'élève dans la liste. Avec Supprimer cette lecture, vous pouvez effacer la feuille et la scanner à nouveau."
+  },
+  {
+   "id": "b7",
+   "tur": "bolum",
+   "bolum": 7,
+   "metin": "Septième partie : les résultats et l'analyse de l'évaluation. Dès que les feuilles sont lues, les résultats et les analyses sont prêts."
+  },
+  {
+   "id": "sonuclar",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Les résultats sont prêts tout de suite",
+   "adimlar": [
+    "Moyenne de la classe, médiane, fiabilité",
+    "Graphique de répartition des notes",
+    "Liste des élèves : bonnes, mauvaises, sans réponse"
+   ],
+   "ekran": "08_sonuclar",
+   "hedef": 0,
+   "metin": "Dans l'onglet Résultats, vous voyez la moyenne de la classe, la médiane, l'écart type et la fiabilité de l'évaluation. En dessous, vous trouvez le graphique de répartition des notes et, pour chaque élève, le nombre de bonnes, de mauvaises et de sans réponse, avec sa note. Les élèves qui n'ont pas été corrigés sont affichés à part."
+  },
+  {
+   "id": "analiz_ekran",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Onglet Analyse : tous les rapports au même endroit",
+   "adimlar": [
+    "Rapport d'évaluation et bulletins des élèves",
+    "Excel et liste de notes",
+    "Envoi vers Classroom et Moodle"
+   ],
+   "ekran": "09_analiz",
+   "hedef": 0,
+   "metin": "Dans l'onglet Analyse, vous trouvez la carte Rapports. D'une seule touche, vous obtenez le rapport d'évaluation, les bulletins de toute la classe, les listes Excel et les listes de notes, les étiquettes de résultats et des conseils pédagogiques. Vous pouvez aussi envoyer les résultats vers Google Classroom ou Moodle. Regardons maintenant ces rapports un par un."
+  },
+  {
+   "id": "analiz_masaustu",
+   "tur": "masaustu",
+   "bolum": 7,
+   "baslik": "L'analyse sur grand écran",
+   "adimlar": [
+    "Question par question : difficulté et discrimination",
+    "Réussite par thème et par objectif",
+    "Tous les graphiques sur un écran"
+   ],
+   "ekran": "analiz",
+   "metin": "Dans le logiciel pour ordinateur, la même analyse s'affiche en plus grand. La difficulté et le pouvoir discriminant de chaque question, la réussite par thème et par objectif, et les graphiques sont côte à côte sur un seul écran."
+  },
+  {
+   "id": "rapor_sayfalar",
+   "tur": "sayfalar",
+   "bolum": 7,
+   "baslik": "Rapport d'analyse de l'évaluation : 6 pages",
+   "pdf": "sinav_raporu",
+   "metin": "Le rapport d'évaluation est un document officiel de six pages, prêt à imprimer. Il contient les statistiques générales, des commentaires automatiques et un plan d'action, des graphiques, l'analyse des objectifs, la carte de chaleur des objectifs, la liste des résultats de la classe et l'analyse des items. Vous pouvez le présenter en réunion d'équipe pédagogique ou à la direction de l'établissement.",
+   "etiketler": [
+    "Statistiques générales",
+    "Commentaire et plan d'action",
+    "Analyse des objectifs",
+    "Carte de chaleur des objectifs",
+    "Liste des résultats de la classe",
+    "Analyse des items"
+   ]
+  },
+  {
+   "id": "rapor_s1",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Page 1 : Statistiques générales",
+   "pdf": "sinav_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "RAPPORT D'ÉVALUATION",
+     "h": 0.09,
+     "not": "Moyenne de la classe"
+    },
+    {
+     "bul": "Statistiques générales",
+     "h": 0.3,
+     "not": "Moyenne, médiane, taux de réussite, fiabilité"
+    },
+    {
+     "bul": "Résumé du graphique",
+     "h": 0.2,
+     "not": "Niveaux de réussite et répartition des réponses"
+    }
+   ],
+   "metin": "Sur la première page, la moyenne de la classe est écrite en grand. La partie Statistiques générales indique la participation, la moyenne, la médiane, le taux de réussite, la note la plus haute et la plus basse, le coefficient de fiabilité et l'erreur de mesure. Le Résumé du graphique montre les niveaux de réussite et la répartition des bonnes, mauvaises et sans réponse avec des graphiques en anneau."
+  },
+  {
+   "id": "rapor_s2",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Page 2 : Commentaire et plan d'action",
+   "pdf": "sinav_raporu",
+   "sayfa": 2,
+   "isaretler": [
+    {
+     "kutu": [
+      0.05,
+      0.07,
+      0.95,
+      0.22
+     ],
+     "not": "Les commentaires automatiques de Netice"
+    },
+    {
+     "bul": "Que faire ? Plan d'action",
+     "h": 0.13,
+     "not": "Que faire ? Plan d'action"
+    },
+    {
+     "bul": "Graphique de difficulté des questions",
+     "h": 0.17,
+     "not": "Question par question : difficulté et discrimination"
+    }
+   ],
+   "metin": "Sur la deuxième page, Netice commente l'évaluation à votre place : sa difficulté, le nombre d'élèves qui l'ont réussie, si la fiabilité est suffisante, et si une question du corrigé doit être vérifiée. Juste en dessous, vous trouvez un plan d'action intitulé Que faire, et un graphique qui montre la difficulté de chaque question."
+  },
+  {
+   "id": "rapor_s4",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Page 4 : Carte de chaleur des objectifs",
+   "pdf": "sinav_raporu",
+   "sayfa": 4,
+   "isaretler": [
+    {
+     "bul": "Carte de chaleur des objectifs",
+     "h": 0.42,
+     "not": "Réussite de chaque élève pour chaque objectif"
+    },
+    {
+     "bul": "Classe",
+     "h": 0.03,
+     "x": [
+      0.05,
+      0.95
+     ],
+     "not": "Moyenne de la classe par objectif"
+    }
+   ],
+   "metin": "La carte de chaleur des objectifs montre en couleurs la réussite de chaque élève dans chaque thème. Le vert signifie soixante-dix pour cent ou plus, le jaune entre cinquante et soixante-neuf pour cent, et le corail moins de cinquante pour cent. Vous voyez d'un coup d'œil quel élève a besoin d'aide, et sur quel thème. Tout en bas, vous trouvez la moyenne de la classe pour chaque objectif."
+  },
+  {
+   "id": "rapor_s5",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Page 5 : Liste des résultats de la classe",
+   "pdf": "sinav_raporu",
+   "sayfa": 5,
+   "isaretler": [
+    {
+     "bul": "Rang",
+     "h": 0.25,
+     "not": "Rang, bonnes, fausses, vides, net et note"
+    },
+    {
+     "bul": "Rang",
+     "h": 0.25,
+     "x": [
+      0.62,
+      0.95
+     ],
+     "not": "Centile, note T et niveau de note"
+    }
+   ],
+   "metin": "Dans la liste des résultats de la classe, les élèves sont classés par ordre de réussite : bonnes réponses, fausses, sans réponse, net et note. Les colonnes de droite indiquent le centile, c'est-à-dire le pourcentage de la classe que l'élève dépasse, la note T standard et le niveau de note."
+  },
+  {
+   "id": "rapor_s6",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Page 6 : Analyse des items",
+   "pdf": "sinav_raporu",
+   "sayfa": 6,
+   "isaretler": [
+    {
+     "bul": "Question",
+     "h": 0.3,
+     "x": [
+      0.05,
+      0.5
+     ],
+     "not": "p : difficulté · D : discrimination · r : corrélation"
+    },
+    {
+     "bul": "Question",
+     "h": 0.3,
+     "x": [
+      0.48,
+      0.95
+     ],
+     "not": "Répartition des réponses et commentaire"
+    }
+   ],
+   "metin": "La dernière page est l'analyse des items. Pour chaque question, on calcule la difficulté, le pouvoir discriminant et la corrélation item-total. On voit combien d'élèves ont coché chaque choix. Les distracteurs qui ne fonctionnent pas et les questions à revoir sont clairement indiqués dans la colonne de commentaires. Votre prochain examen n'en sera que meilleur."
+  },
+  {
+   "id": "b8",
+   "tur": "bolum",
+   "bolum": 8,
+   "metin": "Huitième partie : les rapports pour les élèves et les parents. Nous allons préparer des rapports personnels pour chaque élève."
+  },
+  {
+   "id": "ogrenci_ekran",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "La progression de l'élève",
+   "adimlar": [
+    "Touchez l'élève : historique et progression",
+    "Alerte Peut avoir besoin de soutien",
+    "Fixer un objectif personnel"
+   ],
+   "ekran": "10_ogrenci",
+   "hedef": 0,
+   "metin": "Quand vous touchez le nom d'un élève, vous voyez sa courbe de progression sur tous ses examens. Pour les élèves dont la note baisse nettement, Netice affiche l'alerte Peut avoir besoin de soutien. Seul l'enseignant voit cette alerte. Vous pouvez aussi fixer un objectif personnel pour l'élève."
+  },
+  {
+   "id": "karne",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Bulletin d'examen de l'élève",
+   "pdf": "ogrenci_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "BULLETIN DE L'ÉLÈVE",
+     "h": 0.14,
+     "not": "Note, rang, centile, bonnes et fausses"
+    },
+    {
+     "bul": "Comparaison avec la classe",
+     "h": 0.08,
+     "not": "Comparaison avec la moyenne de la classe"
+    },
+    {
+     "bul": "Réussite par objectif / thème",
+     "h": 0.11,
+     "not": "Thème par thème : élève et classe"
+    },
+    {
+     "bul": "Réponses",
+     "h": 0.2,
+     "not": "Réponses, commentaire de progression, questions à revoir"
+    }
+   ],
+   "metin": "Le bulletin de l'élève dit tout sur une seule page. En haut, on trouve la note, le rang dans la classe, le centile, le nombre de bonnes et de fausses réponses. La partie Comparaison avec la classe montre la position de l'élève par rapport à la moyenne de la classe et à la meilleure note. Dans Réussite par objectif, l'élève en vert et la classe en bleu marine sont côte à côte. Tout en bas figurent la réponse à chaque question, un commentaire sur la progression et les questions à retravailler."
+  },
+  {
+   "id": "toplu_belge",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Les documents de toute la classe en une fois",
+   "adimlar": [
+    "Choisissez les types de documents",
+    "Choisissez les élèves et l'ordre",
+    "PDF unique ou un fichier par élève"
+   ],
+   "ekran": "k_toplu_belge",
+   "hedef": 0,
+   "metin": "L'impression groupée de documents prépare, pour toute la classe et dans l'ordre, les documents de la fiche élève. Cochez ceux que vous voulez : bulletin, page de progression, copie corrigée, grille des réponses, test de révision, fiche d'autoévaluation ou diplôme de félicitations. Choisissez les élèves et l'ordre. Vous pouvez tout imprimer en un PDF unique ou obtenir un fichier séparé par élève. En recto verso, les feuilles ne se mélangent pas."
+  },
+  {
+   "id": "veli",
+   "tur": "masaustu",
+   "bolum": 8,
+   "baslik": "Envoyez le bulletin aux parents",
+   "adimlar": [
+    "WhatsApp, e-mail, SMS, Telegram, Viber, LINE",
+    "Le parent suivant en un clic",
+    "Votre propre modèle de message"
+   ],
+   "ekran": "veli",
+   "metin": "Quand vous choisissez Envoyer le bulletin aux parents, vous indiquez d'abord le moyen d'envoi : WhatsApp, e-mail, SMS, Telegram, Viber, LINE ou le menu de partage. Le bulletin part en PDF avec un message tout prêt. Avec Envoyer aux parents, vous envoyez les bulletins de toute la classe l'un après l'autre, chaque parent recevant celui de son enfant. Le bouton Suivant ouvre le parent suivant. Vous pouvez adapter le message avec votre propre modèle et importer les téléphones et e-mails des parents depuis une liste Excel."
+  },
+  {
+   "id": "sonuclarim",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Le résultat sur le téléphone de l'élève grâce au QR code",
+   "adimlar": [
+    "Ouverture du résultat : mot de passe, numéro, téléphone du parent",
+    "Durée et informations affichées",
+    "Imprimez les cartes QR code"
+   ],
+   "ekran": "k_sonuclarim",
+   "hedef": 0,
+   "metin": "Si vous voulez que les élèves voient leur résultat sur leur propre téléphone, ouvrez QR code Mes résultats dans le menu de l'examen. Choisissez d'abord comment le résultat s'ouvre : un mot de passe personnel pour chaque élève, le numéro d'élève, les quatre derniers chiffres du téléphone d'un parent ou du numéro d'identité, ou un mot de passe commun à la classe. Ensuite, fixez combien de temps il reste accessible et quelles informations s'affichent, comme la note, le net, le rang ou les objectifs. Imprimez les cartes et distribuez-les. Quand l'élève ou un parent scanne le QR code, le résultat s'ouvre sur la page neticeoptik.com/sonuc ou dans la section Mes résultats de l'application Netice. Le résultat n'est envoyé à aucun serveur. Il reste chiffré dans le QR code."
+  },
+  {
+   "id": "telefonsuz_sonuc",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Remise des résultats sans téléphone",
+   "adimlar": [
+    "Cartes de code et fiche de résultat fermée",
+    "Liste d'affichage codée, sans nom",
+    "Coin des résultats et tableau interactif"
+   ],
+   "ekran": "k_telefonsuz_sonuc",
+   "hedef": 0,
+   "metin": "Dans les écoles militaires et les écoles de police et de gendarmerie, les élèves n'utilisent pas de smartphone. Pour ces cas, le menu de l'examen propose Remise des résultats sans téléphone. Chaque élève reçoit un code de résultat propre à cet examen. Vous pouvez découper les cartes de code et les remettre en main propre, distribuer des fiches fermées avec le nom à l'extérieur et le résultat à l'intérieur, ou afficher au panneau une liste codée sans aucun nom. Dans le Coin des résultats, l'ordinateur de l'établissement s'ouvre en plein écran. L'élève tape son code, ne voit que son propre résultat, puis l'écran se ferme tout seul. Sur le tableau interactif, les résultats sont flous et deviennent lisibles quand l'élève appuie longuement. Ni Internet ni serveur ne sont nécessaires."
+  },
+  {
+   "id": "degerlendirme",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Fiche d'autoévaluation de l'élève",
+   "pdf": "degerlendirme_kagidi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Kerem Kurt",
+     "h": 0.05,
+     "not": "La note de l'élève"
+    },
+    {
+     "bul": "Question",
+     "h": 0.2,
+     "not": "L'élève coche la raison de l'erreur"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.48,
+      0.94,
+      0.8
+     ],
+     "not": "Préparation, plan et message à l'enseignant"
+    }
+   ],
+   "metin": "La fiche d'autoévaluation de l'élève l'aide, après l'examen, à réfléchir à ses propres erreurs. Pour chaque question fausse ou laissée sans réponse, il coche la raison : inattention, je ne connaissais pas le thème, j'ai mal compris la question, erreur de calcul ou manque de temps. Il écrit ensuite comment il s'est préparé et son plan pour le prochain examen."
+  },
+  {
+   "id": "etiketler",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Étiquettes de résultats",
+   "pdf": "sonuc_etiketleri",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.36,
+      0.13
+     ],
+     "not": "Une étiquette par élève"
+    }
+   ],
+   "metin": "Les étiquettes de résultats indiquent sur une petite étiquette le nom de chaque élève, son nombre de bonnes réponses, de fausses et de vides, son net et sa note. Imprimez-les et découpez-les pour les coller sur la copie ou le cahier de l'élève."
+  },
+  {
+   "id": "gruplar",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Groupes de travail",
+   "pdf": "calisma_gruplari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Groupe de soutien",
+     "h": 0.16,
+     "not": "Groupe de soutien"
+    },
+    {
+     "bul": "Groupe de consolidation",
+     "h": 0.16,
+     "not": "Groupe de consolidation"
+    },
+    {
+     "bul": "Groupe d'approfondissement",
+     "h": 0.1,
+     "not": "Groupe d'approfondissement"
+    }
+   ],
+   "metin": "Le rapport Groupes de travail répartit la classe en trois groupes selon les résultats. Les élèves sous le seuil de réussite sont dans le groupe de soutien. Ceux qui ont réussi mais restent sous quatre-vingt-cinq pour cent sont dans le groupe de consolidation. Les meilleurs sont dans le groupe d'approfondissement. Pour chaque groupe, les objectifs à travailler et les activités conseillées sont déjà prêts."
+  },
+  {
+   "id": "b9",
+   "tur": "bolum",
+   "bolum": 9,
+   "metin": "Neuvième partie : l'analyse de la classe et de l'établissement. Nous allons comparer les classes et dresser le bilan général de l'établissement."
+  },
+  {
+   "id": "sube_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "Comparaison des classes",
+   "adimlar": [
+    "Comparaison des classes sur l'Accueil",
+    "Choisissez les évaluations à comparer",
+    "Points forts et écarts"
+   ],
+   "ekran": "k_sinif_analiz",
+   "hedef": 0,
+   "metin": "Si vous avez fait passer le même examen dans plusieurs classes, Comparaison des classes, sur l'Accueil, place les classes côte à côte. Des cartes vous montrent la meilleure classe, la moyenne générale, les taux de réussite et l'écart entre les classes."
+  },
+  {
+   "id": "sube_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Rapport de comparaison des classes",
+   "pdf": "sube_karsilastirmasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Comparaison des classes",
+     "h": 0.2,
+     "not": "Tableau récapitulatif et graphique"
+    },
+    {
+     "bul": "Réussite par objectif",
+     "h": 0.1,
+     "not": "Réussite par objectif, classe par classe"
+    },
+    {
+     "bul": "Question",
+     "h": 0.08,
+     "not": "Taux de bonnes réponses, question par question"
+    }
+   ],
+   "metin": "Le rapport présente la moyenne, la médiane et le taux de réussite de chaque classe dans un tableau récapitulatif, avec des graphiques. Ensuite, la réussite par objectif et le taux de bonnes réponses à chaque question sont comparés classe par classe. À la fin, vous trouvez un classement général de toutes les classes."
+  },
+  {
+   "id": "genel_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "Analyse générale de l'établissement",
+   "adimlar": [
+    "Analyse générale sur l'Accueil",
+    "Choisissez la période et la classe",
+    "Rapport PDF en haut à droite"
+   ],
+   "ekran": "k_genel_istatistik",
+   "hedef": 0,
+   "metin": "L'écran Analyse générale réunit toutes vos classes et tous les élèves qui ont passé l'épreuve. En haut, affinez en choisissant la période, par exemple les trente derniers jours ou depuis le début, et les classes. Le bouton en haut à droite vous donne cette analyse sous forme de Rapport PDF."
+  },
+  {
+   "id": "genel_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Rapport Statistiques générales",
+   "pdf": "genel_analiz",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Réussite globale",
+     "h": 0.12,
+     "not": "Réussite globale, participation, taux de réussite"
+    },
+    {
+     "bul": "Répartition des notes",
+     "h": 0.12,
+     "not": "Répartition des notes"
+    },
+    {
+     "bul": "Classement des classes",
+     "h": 0.12,
+     "not": "Classement des classes et niveaux de réussite"
+    },
+    {
+     "bul": "Meilleurs élèves",
+     "h": 0.1,
+     "not": "Meilleurs élèves"
+    }
+   ],
+   "metin": "Le rapport Statistiques générales est conçu pour la direction de l'établissement. La réussite globale, le nombre d'évaluations et d'élèves, le taux de participation et le taux de réussite figurent en haut. Viennent ensuite la répartition des notes, le classement des classes, les niveaux de réussite et les meilleurs élèves. Les pages suivantes montrent les élèves qui ont le plus progressé et la réussite par objectif."
+  },
+  {
+   "id": "b10",
+   "tur": "bolum",
+   "bolum": 10,
+   "metin": "Dixième partie : la fin de période et la fin d'année. Nous allons réunir en un seul rapport toutes les évaluations de la période."
+  },
+  {
+   "id": "donem_ekran",
+   "tur": "ekran",
+   "bolum": 10,
+   "baslik": "Bilan de fin de période",
+   "adimlar": [
+    "Bilan de fin de période sur l'Accueil",
+    "Choisissez la classe et la période",
+    "Cochez les évaluations, donnez un poids (1×, 2×, 3×)"
+   ],
+   "ekran": "k_donem",
+   "hedef": 1,
+   "metin": "Ouvrez Bilan de fin de période sur l'Accueil, puis choisissez la classe et la période. Cochez les évaluations qui comptent dans la note de la période. Vous pouvez donner un poids double ou triple à une évaluation importante. Netice calcule lui-même la note pondérée de la période pour chaque élève."
+  },
+  {
+   "id": "donem_pdf",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Relevé de notes de fin de période",
+   "pdf": "donem_sonu_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Relevé de notes de fin de période",
+     "h": 0.06,
+     "not": "Élèves, nombre d'évaluations, moyenne de la classe"
+    },
+    {
+     "bul": "Évaluation",
+     "h": 0.05,
+     "not": "Évaluations et poids"
+    },
+    {
+     "kutu": [
+      0.05,
+      0.4,
+      0.95,
+      0.8
+     ],
+     "not": "Note de la période de chaque élève"
+    }
+   ],
+   "metin": "Le relevé de notes de fin de période présente d'abord un résumé de la période, puis les évaluations retenues et leur poids. Dans le tableau, vous voyez en ligne la note de chaque élève à chaque évaluation et sa note pondérée de la période."
+  },
+  {
+   "id": "donem_karne",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Bulletin par objectifs de la période",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.06,
+     "not": "Moyenne de la période"
+    },
+    {
+     "bul": "Évaluations",
+     "h": 0.08,
+     "not": "Évaluations et écart avec la classe"
+    },
+    {
+     "bul": "Objectifs",
+     "h": 0.14,
+     "not": "Objectifs, points forts, conseils"
+    }
+   ],
+   "metin": "Le bulletin par objectifs de la période tient sur une page par élève. On y trouve sa moyenne de la période, les évaluations passées et son écart avec la moyenne de la classe, un graphique de progression et sa réussite pour chaque objectif, comparée à la classe. Tout en bas figurent ses points forts et les thèmes à retravailler."
+  },
+  {
+   "id": "kazanim_takip",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Tableau de suivi des objectifs",
+   "pdf": "kazanim_takibi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Tableau de suivi des objectifs",
+     "h": 0.08,
+     "not": "Atteints, partiellement, non atteints"
+    },
+    {
+     "bul": "Période",
+     "h": 0.08,
+     "not": "Tendance de chaque objectif, évaluation après évaluation"
+    }
+   ],
+   "metin": "Le tableau de suivi des objectifs montre l'évolution de chaque objectif au cours de la période. Il indique combien d'élèves ont atteint l'objectif, l'ont partiellement atteint ou ne l'ont pas atteint, et une flèche montre s'il monte ou baisse d'une évaluation à l'autre. La deuxième page présente un tableau des objectifs élève par élève."
+  },
+  {
+   "id": "devir",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Dossier de transmission de l'élève",
+   "pdf": "devir_dosyasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.09,
+     "not": "Moyenne annuelle et progression"
+    },
+    {
+     "bul": "Objectifs",
+     "h": 0.08,
+     "not": "Objectifs maîtrisés"
+    },
+    {
+     "bul": "Thèmes maîtrisés",
+     "h": 0.1,
+     "not": "Note pour le nouvel enseignant"
+    }
+   ],
+   "metin": "En fin d'année, ou quand un élève change de classe, le dossier de transmission vous sera utile. Sur une seule page : sa moyenne annuelle, sa progression du premier au dernier examen, les objectifs maîtrisés et ceux pas encore acquis, ses thèmes forts et une note pour le nouvel enseignant."
+  },
+  {
+   "id": "b11",
+   "tur": "bolum",
+   "bolum": 11,
+   "metin": "Onzième partie : un design adapté aux enfants pour l'école primaire. Des sujets et des bulletins en couleur pour les plus jeunes."
+  },
+  {
+   "id": "cocuk_sablon",
+   "tur": "ekran",
+   "bolum": 11,
+   "baslik": "Modèle Enfants / Primaire",
+   "adimlar": [
+    "Étape Apparence de l'assistant de sujet",
+    "Choisissez le modèle Enfants / Primaire",
+    "Choisissez le thème de couleur : Arc-en-ciel, Forêt, Océan, Espace"
+   ],
+   "ekran": "k_cocuk",
+   "hedef": 0,
+   "metin": "Dans l'étape Apparence de l'assistant de création de sujet, choisissez le modèle Enfants, Primaire. Vous obtenez de gros caractères, des numéros de questions en couleur et des consignes adaptées aux enfants. Choisissez un thème de couleur : Arc-en-ciel, Forêt, Océan ou Espace. Jusqu'à trente questions, les réponses se cochent dans un petit cadre au coin de la première page. Pas besoin de grille optique séparée."
+  },
+  {
+   "id": "cevap_kartlari",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Cartes-réponses nominatives",
+   "pdf": "isimli_cevap_kartlari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "Une carte à son nom pour chaque enfant"
+    }
+   ],
+   "metin": "Si vous voulez, vous pouvez imprimer des cartes-réponses en couleur avec le nom de chaque enfant. L'enfant colorie le rond de la bonne réponse, et vous scannez la carte avec votre téléphone."
+  },
+  {
+   "id": "cocuk_sinif",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Le bulletin de notre classe",
+   "pdf": "cocuk_sinif_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.2
+     ],
+     "not": "Résumé de la classe"
+    },
+    {
+     "bul": "Notre classe, question par question",
+     "h": 0.16,
+     "not": "Notre classe, question par question"
+    },
+    {
+     "bul": "Nos thèmes",
+     "h": 0.12,
+     "not": "Nos thèmes et nos progrès"
+    }
+   ],
+   "metin": "Pour les évaluations des enfants, le rapport de classe est lui aussi simple et coloré. En haut figurent le nombre d'élèves qui ont passé l'épreuve, la moyenne de la classe et les élèves qui ont réussi. Viennent ensuite la réussite de la classe question par question, les questions jugées les plus faciles et celles à revoir, les thèmes et la progression de la classe."
+  },
+  {
+   "id": "cocuk_karne",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Bulletin enfant",
+   "pdf": "cocuk_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.22
+     ],
+     "not": "Note, étoiles et phrase d'encouragement"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.36,
+      0.97,
+      0.57
+     ],
+     "not": "Moi et ma classe, et mes chapitres"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.57,
+      0.97,
+      0.82
+     ],
+     "not": "Mon chemin de progrès"
+    }
+   ],
+   "metin": "Le bulletin enfant affiche la note, des étoiles et une phrase d'encouragement adaptée à l'enfant. L'enfant compare sa note à la moyenne de la classe, voit ses thèmes et son parcours de progression sur les dernières évaluations. Tout en bas, il y a de la place pour un mot de l'enseignant et la signature des parents."
+  },
+  {
+   "id": "tebrik",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Certificat de réussite",
+   "pdf": "tebrik_belgesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.15,
+      0.25,
+      0.85,
+      0.7
+     ],
+     "not": "Certificat de réussite à son nom"
+    }
+   ],
+   "metin": "Pour les élèves qui réussissent, un certificat de réussite coloré, à leur nom, se prépare aussi en une seule touche. C'est souvent le rapport préféré des enfants."
+  },
+  {
+   "id": "b12",
+   "tur": "bolum",
+   "bolum": 12,
+   "metin": "Douzième partie : le logiciel pour ordinateur et vos données."
+  },
+  {
+   "id": "masaustu",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Le logiciel Windows et Mac",
+   "adimlar": [
+    "Menu groupé à gauche",
+    "Raccourcis et évaluations récentes sur le tableau de bord",
+    "Toutes les fonctions du téléphone, aussi sur ordinateur"
+   ],
+   "ekran": "ana_sayfa",
+   "metin": "Le logiciel Netice pour Windows et Mac apporte toutes les fonctions du téléphone sur grand écran. Le menu de gauche regroupe les tâches. Le tableau de bord affiche les raccourcis et les évaluations récentes. Consulter les rapports, travailler avec la banque de questions et préparer des livrets, c'est plus confortable sur ordinateur."
+  },
+  {
+   "id": "masaustu_kitapcik",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Livret et bibliothèque sur ordinateur",
+   "adimlar": [
+    "Grand affichage en deux panneaux",
+    "Aperçu juste à côté",
+    "Lecture groupée des PDF scannés"
+   ],
+   "ekran": "kitapcik",
+   "metin": "Sur ordinateur, quand vous préparez un livret, vous choisissez les questions à gauche et vous voyez l'aperçu à droite, en direct. Vous pouvez aussi corriger en une fois, sur ordinateur, les PDF issus du scanner."
+  },
+  {
+   "id": "telefonsuz",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Établissements où les smartphones ne sont pas utilisés",
+   "adimlar": [
+    "Corrigez les grilles scannées en PDF",
+    "Distribuez les résultats imprimés en lot",
+    "Analysez au tableau interactif, sans les noms"
+   ],
+   "ekran": "analiz",
+   "metin": "Dans les écoles militaires, à l'académie de police, dans les écoles professionnelles de police et dans les écoles de gendarmerie, les élèves n'utilisent pas de smartphone. Tout le travail de Netice se fait alors sur ordinateur. Dans Informations sur l’établissement, quand vous choisissez le type d'établissement, des en-têtes, des grades et des noms de groupes comme compagnie ou section sont proposés. Scannez les grilles de réponses avec le scanner de l'établissement, en un seul PDF de plusieurs pages. Netice sur ordinateur lit chaque page comme une copie distincte. Imprimez les résultats en un seul PDF avec Impression groupée de documents, puis distribuez-les en main propre. Ouvrez l'écran d'analyse sur un tableau interactif sous Windows ou sur l'ordinateur relié au tableau. Examinez avec la classe la réussite question par question, sans afficher les noms. Ni Internet ni compte ne sont nécessaires. Les données restent sur l'ordinateur de l'établissement."
+  },
+  {
+   "id": "yedek",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Sauvegardez, restaurez",
+   "adimlar": [
+    "Sauvegarde locale automatique chaque jour",
+    "Sauvegarder / Restaurer",
+    "Sauvegarde Google Drive, si vous le souhaitez"
+   ],
+   "ekran": "k_yedek",
+   "hedef": null,
+   "metin": "Vos données restent uniquement sur votre appareil. Elles ne sont pas envoyées sur Internet. Netice fait automatiquement une sauvegarde chaque jour. Dans Réglages, le bouton Sauvegarder les enregistre dans un fichier, et Restaurer permet de les transférer sur un autre appareil. Si vous le souhaitez, vous pouvez aussi les sauvegarder sur Google Drive."
+  },
+  {
+   "id": "yazi_tipi",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Police et taille",
+   "adimlar": [
+    "68 polices prêtes à l'emploi",
+    "Plus de 1 800 choix dans la bibliothèque",
+    "Agrandissez ou réduisez le texte à l'écran"
+   ],
+   "ekran": "k_yazi_tipi",
+   "hedef": 0,
+   "metin": "Dans Réglages, section Apparence, choisissez la police de l'application et celle des documents. Soixante-huit polices sont déjà prêtes. Avec le bouton bibliothèque, vous pouvez chercher par langue et télécharger plus de mille huit cents polices. Le réglage Taille du texte agrandit les textes de tous les écrans. La police des documents s'applique aux livrets, aux rapports et aux bulletins."
+  },
+  {
+   "id": "rozet",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Badges des stores sur les documents",
+   "adimlar": [
+    "Badges officiels des stores et QR code",
+    "Choisissez où ils apparaissent",
+    "Masquables avec Pro"
+   ],
+   "ekran": "k_rozet",
+   "hedef": 0,
+   "metin": "Sous les rapports, les bulletins, les livrets et les grilles de réponses créés par Netice, on trouve les badges officiels des stores et un QR code de téléchargement. Les collègues qui voient le document peuvent télécharger Netice à partir de là. Dans Réglages, section Documents, vous choisissez où ils apparaissent, les stores, le QR code et la taille des badges. Les badges restent affichés dans la version gratuite. Avec Netice Pro, vous pouvez les masquer."
+  },
+  {
+   "id": "muzik",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "De la musique pour travailler",
+   "adimlar": [
+    "Œuvres classiques libres de droits",
+    "Vos propres playlists",
+    "Trouvez et ajoutez de la musique libre de droits"
+   ],
+   "ekran": "k_muzik",
+   "hedef": 0,
+   "metin": "Pendant que vous travaillez, vous pouvez écouter en fond des œuvres libres de droits de grands compositeurs. Dans Profil, ouvrez Musique, touchez un morceau ou lancez la lecture aléatoire. Créez vos propres listes avec Nouvelle playlist. Avec Trouver de la musique libre de droits, cherchez de nouveaux morceaux par thème et ajoutez-les. La musique continue pendant que vous naviguez dans l'application. Vous l'arrêtez depuis le petit lecteur en bas de l'écran. Un morceau est téléchargé sur l'appareil à la première écoute, puis il se lit aussi sans Internet."
+  },
+  {
+   "id": "sil",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Sélectionner et supprimer",
+   "adimlar": [
+    "Sélectionner et supprimer dans Évaluations récentes",
+    "Touchez le cercle ou Tout sélectionner",
+    "Une erreur ? Annuler dans les 6 secondes"
+   ],
+   "ekran": "k_secildi",
+   "hedef": 0,
+   "metin": "Pour faire le ménage dans les anciennes évaluations, touchez Sélectionner et supprimer dans la section Évaluations récentes de l'accueil. Un cercle de sélection apparaît au coin de chaque carte. Choisissez celles à supprimer et appuyez sur la corbeille. Vos élèves et vos classes ne sont pas supprimés. Le même mode de sélection existe dans les listes d'élèves, les copies et la bibliothèque. En cas d'erreur, touchez le bouton Annuler qui apparaît en bas, dans les six secondes."
+  },
+  {
+   "id": "yardim",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "En cas de blocage : Aide",
+   "adimlar": [
+    "Guide d'utilisation et questions fréquentes",
+    "Guides vidéo partie par partie",
+    "Téléchargez le guide en PDF"
+   ],
+   "ekran": "13_yardim",
+   "hedef": 0,
+   "metin": "Si vous êtes bloqué, ouvrez Aide dans le menu du bas. Vous y trouverez le guide d'utilisation pas à pas, une foire aux questions avec recherche, des guides vidéo partie par partie et un guide PDF à imprimer. Une fois téléchargés, les guides vidéo se regardent aussi sans Internet. Dans Exemples de rapports, vous pouvez voir des exemples de tous les rapports présentés dans cette formation."
+  },
+  {
+   "id": "b13",
+   "tur": "bolum",
+   "bolum": 13,
+   "metin": "Dernière partie : Netice Pro."
+  },
+  {
+   "id": "pro",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "Gratuit et Pro",
+   "adimlar": [
+    "Correction, résultats et Excel toujours gratuits",
+    "Pro : tous les rapports, bulletins, livrets A–H, sauvegarde Drive",
+    "Pro + IA : plus de questions disponibles"
+   ],
+   "ekran": "k_pro",
+   "hedef": 0,
+   "metin": "Corriger des copies, voir les résultats et exporter vers Excel, c'est toujours gratuit. Netice Pro débloque tous les rapports, les bulletins, les livrets de A à H, la sauvegarde Google Drive et un quota mensuel de questions par IA. Après une nouvelle installation, vous pouvez essayer Pro gratuitement pendant un certain temps. Les formules et les prix actuels se trouvent dans l'écran Netice Pro, dans Profil."
+  },
+  {
+   "id": "okul_paketi",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "Offre établissement et équipe pédagogique",
+   "adimlar": [
+    "Réduction dès 5 enseignants",
+    "Demander un devis pour votre école",
+    "Tout le monde en Pro avec le code d'établissement"
+   ],
+   "ekran": "k_okul",
+   "hedef": 1,
+   "metin": "Si cinq enseignants ou plus d'un même établissement s'abonnent ensemble, chacun bénéficie d'une réduction sur Pro. Dans l'écran Offre établissement et équipe pédagogique, saisissez les informations de votre établissement et le nombre d'enseignants, puis demandez un devis. Après validation, votre établissement reçoit un code, que chaque enseignant saisit dans sa propre application."
+  },
+  {
+   "id": "kapanis",
+   "tur": "kapanis",
+   "baslik": "De la feuille aux résultats, en quelques secondes.",
+   "faydalar": [
+    "Préparer",
+    "Corriger",
+    "Analyser",
+    "Rendre compte"
+   ],
+   "adres": "www.neticeoptik.com",
+   "eposta": "info@neticeoptik.com",
+   "magazalar": "Google Play · App Store · Microsoft Store · Mac App Store",
+   "metin": "Félicitations, vous avez terminé Netice Akademi. Vous pouvez maintenant préparer votre évaluation, corriger les copies en quelques secondes, interpréter les analyses et partager tous les types de rapports. Pour toute question, écrivez à info arobase neticeoptik point com ou rendez-vous sur w w w point neticeoptik point com. Bonnes évaluations !"
+  }
+ ],
+ "album_baslik": "Album des rapports",
+ "album_alt": "Tous les rapports de Netice en version complète, préparés avec des données d'exemple",
+ "album": [
+  [
+   "optik_form",
+   "Grille de réponses (nominative)"
+  ],
+  [
+   "kisa_quiz_formu",
+   "Grille de quiz court"
+  ],
+  [
+   "cevap_anahtari",
+   "Corrigé"
+  ],
+  [
+   "soru_kitapcigi",
+   "Sujet d'examen"
+  ],
+  [
+   "sinav_raporu",
+   "Rapport d'analyse de l'évaluation"
+  ],
+  [
+   "ogrenci_karnesi",
+   "Bulletin de l'élève"
+  ],
+  [
+   "degerlendirme_kagidi",
+   "Fiche d'autoévaluation de l'élève"
+  ],
+  [
+   "sonuc_etiketleri",
+   "Étiquettes de résultats"
+  ],
+  [
+   "calisma_gruplari",
+   "Groupes de travail"
+  ],
+  [
+   "sube_karsilastirmasi",
+   "Comparaison des classes"
+  ],
+  [
+   "genel_analiz",
+   "Analyse générale"
+  ],
+  [
+   "donem_sonu_raporu",
+   "Bilan de fin de période"
+  ],
+  [
+   "donem_karnesi",
+   "Bulletin de période"
+  ],
+  [
+   "kazanim_takibi",
+   "Suivi des objectifs"
+  ],
+  [
+   "devir_dosyasi",
+   "Dossier de transmission de l'élève"
+  ],
+  [
+   "isimli_cevap_kartlari",
+   "Cartes-réponses nominatives"
+  ],
+  [
+   "cocuk_sinif_raporu",
+   "Rapport de classe adapté aux enfants"
+  ],
+  [
+   "cocuk_karnesi",
+   "Bulletin adapté aux enfants"
+  ],
+  [
+   "tebrik_belgesi",
+   "Certificat de réussite"
+  ]
+ ],
+ "sunum": {
+  "anlatim": "Explications",
+  "icindekiler": "Sommaire",
+  "sayfa": "page",
+  "rapor_sayfa": "Album des rapports, page",
+  "kapanis": "Conclusion",
+  "yt_baslik_etiket": "TITRE",
+  "yt_aciklama_etiket": "DESCRIPTION",
+  "yt_baslik": "Netice Akademi {0} : {1} | Formation à l'utilisation de Netice",
+  "yt_giris": "Épisode {0} de Netice Akademi : {1}.",
+  "yt_ogrenecekler": "Dans cet épisode, vous apprendrez :",
+  "yt_konular": "Sujets abordés :",
+  "yt_liste": "Netice Akademi compte {0} épisodes. Vous pouvez suivre toute la formation dans l'ordre grâce à la playlist.",
+  "yt_indir": "Téléchargez Netice gratuitement : tapez « Netice » dans l'App Store. Tous les liens de téléchargement (Android, Windows, Mac) : www.neticeoptik.com",
+  "yt_tanim": "Netice est une application pour lire les grilles de réponses, analyser les évaluations et préparer bulletins et rapports. Aucune inscription n'est nécessaire, vos données restent sur votre appareil.",
+  "yt_etiketler": "#Netice #LectureOptique #AnalyseDesEvaluations #Enseignant #Education #GrilleDeReponses #Bulletin",
+  "yt_oku_beni": "NETICE AKADEMI · PACK DE MISE EN LIGNE YOUTUBE\n\nPour chaque épisode, il y a une vidéo (.mp4) et un fichier texte (.txt) du même nom. Le fichier texte contient le TITRE et la DESCRIPTION prêts à coller sur YouTube.\n\nÉtapes de mise en ligne :\n1. studio.youtube.com > Créer > Importer des vidéos ; sélectionnez les vidéos dans l'ordre, en commençant par 01.\n2. Pour chaque vidéo, collez le titre et la description du fichier .txt du même nom.\n3. Choisissez « Non, elle n'est pas conçue pour les enfants » (elle s'adresse aux enseignants).\n4. Créez une playlist et ajoutez-y les vidéos dans l'ordre.\n5. Si vous le souhaitez, choisissez l'image d'ouverture de l'épisode comme miniature.",
+  "yt_tam": "Titre, description et horodatage des épisodes pour la vidéo complète (en un seul morceau) :",
+  "yt_tam_aciklama": "Toutes les étapes pour quelqu'un qui ne connaît pas du tout Netice, de l'ajout d'une classe jusqu'aux bulletins et aux bilans de fin de période.",
+  "yt_dk": "{0} min"
+ },
+ "dil": "fr",
+ "_kaynak_ozet": {
+  "kapak": "39e3431412",
+  "harita": "db7ba77f08",
+  "b1": "4b997d8117",
+  "kurulum": "ad207b697d",
+  "ana_sayfa": "05a497a4a1",
+  "kurum": "aff2e5ace8",
+  "resmi_baslik": "929003bf6a",
+  "not_sistemi": "2ca8039ca6",
+  "ayarlar": "bf0f4029e4",
+  "b2": "6c4a2c2a97",
+  "siniflar": "2491a1fffd",
+  "ogrenci_ekle": "2bada0ab7f",
+  "b3": "4331d898f0",
+  "yeni_sinav": "4257bd81a5",
+  "anahtar": "c1a1cdee41",
+  "sinav_ayar": "bd33222fdd",
+  "kitapcik_turu": "770e8b3838",
+  "b4": "6930e30195",
+  "kutuphane": "715956e99c",
+  "soru_yaz": "24d63b8e1e",
+  "soru_kes": "3bb5c16d1c",
+  "notlar": "77b3505428",
+  "klasor": "ffafcf0e3a",
+  "yz_soru": "dd8c583bdb",
+  "sihirbaz": "556e3c2aa5",
+  "zorluk_yuzde": "5387d7878a",
+  "kitapcik_kapak": "7df6253124",
+  "kitapcik_pdf": "d200c2d7a1",
+  "anahtar_pdf": "fe6f115567",
+  "logolar": "3fd1d42b2b",
+  "b5": "72bfa11932",
+  "form_yazdir": "29269f6775",
+  "toplu_form": "12aa924eec",
+  "optik_form": "dd3469aef4",
+  "kisa_quiz": "9d4ba6f337",
+  "sablon": "b2fa504c3b",
+  "b6": "f4d659f767",
+  "okut_dugme": "636e170ff0",
+  "okuma": "9edda310ee",
+  "okuma_ipucu": "790a2191ad",
+  "isaretli": "2c95e7b960",
+  "galeri_pdf": "467a84c114",
+  "toplu_okut": "b0e66dace7",
+  "telefondan_al": "6c8b0ab2bd",
+  "kontrol": "76f980219d",
+  "b7": "33354e59be",
+  "sonuclar": "52871240eb",
+  "analiz_ekran": "156ec6cb5f",
+  "analiz_masaustu": "32fc4d55a3",
+  "rapor_sayfalar": "cae2a3c2c9",
+  "rapor_s1": "11214135b5",
+  "rapor_s2": "432ac51ec5",
+  "rapor_s4": "e3b0e24cea",
+  "rapor_s5": "628d677c01",
+  "rapor_s6": "744cc6fb42",
+  "b8": "e80b824b36",
+  "ogrenci_ekran": "8e1c06153e",
+  "karne": "99bfea6f7f",
+  "toplu_belge": "93dc856ffa",
+  "veli": "41b1ca5bcd",
+  "sonuclarim": "5f74e94554",
+  "telefonsuz_sonuc": "4611d91039",
+  "degerlendirme": "c094aab4a7",
+  "etiketler": "2c80b11ce5",
+  "gruplar": "11f15c41d8",
+  "b9": "40dc1ce3ab",
+  "sube_ekran": "05d713e786",
+  "sube_pdf": "b24e7e77e3",
+  "genel_ekran": "9a391eb233",
+  "genel_pdf": "1ac3ac7d59",
+  "eokul": "8383959201",
+  "b10": "075aa9cbf1",
+  "donem_ekran": "ad44f90825",
+  "donem_pdf": "696eac8afb",
+  "donem_karne": "5c0377f4a0",
+  "kazanim_takip": "0358b6234e",
+  "devir": "4c1ba4442b",
+  "b11": "6052dfeac9",
+  "cocuk_sablon": "1563477203",
+  "cevap_kartlari": "de1e0e65a3",
+  "cocuk_sinif": "c1c1eefc24",
+  "cocuk_karne": "f3b9e48137",
+  "tebrik": "cbcf92b994",
+  "b12": "d6388fdb79",
+  "masaustu": "40dee4eb84",
+  "masaustu_kitapcik": "d0a8dda9df",
+  "telefonsuz": "791d3f3c82",
+  "yedek": "33e8440eb6",
+  "yazi_tipi": "99c3af39c2",
+  "rozet": "a255b0d353",
+  "muzik": "bfbb146606",
+  "sil": "befcbf5099",
+  "yardim": "daf948b7fe",
+  "b13": "1d4f447cd8",
+  "pro": "cd0215af30",
+  "okul_paketi": "514235922b",
+  "kapanis": "f496b6dcde"
+ },
+ "_genel_ozet": "3ace803976"
+}

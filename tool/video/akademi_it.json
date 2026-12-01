@@ -1,0 +1,1934 @@
+{
+ "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
+ "ad": "Netice Akademi",
+ "alt_baslik": "Guida completa all'uso, passo dopo passo",
+ "bolumler": [
+  {
+   "no": 1,
+   "ad": "Per iniziare",
+   "simge": "start",
+   "ogrenecekler": [
+    "Installare Netice e primo avvio",
+    "Conoscere la Home",
+    "Dati dell’istituto e sistema di valutazione"
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Classi e studenti",
+   "simge": "classes",
+   "ogrenecekler": [
+    "Importare da un elenco Excel, e-Okul o PDF",
+    "Aggiungere gli studenti uno alla volta",
+    "L'importanza del numero di matricola"
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Creare una prova",
+   "simge": "exam",
+   "ogrenecekler": [
+    "Nuova verifica e chiave delle risposte",
+    "Punteggio e penalità per le risposte errate",
+    "Domande aperte e tipi di fascicolo"
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Banca domande e fascicoli",
+   "simge": "library",
+   "ogrenecekler": [
+    "Scrivere domande, ritagliarle da una pagina, organizzarle in cartelle",
+    "Domande dagli appunti di lezione con l'IA",
+    "Fascicolo con copertina e chiave delle risposte"
+   ]
+  },
+  {
+   "no": 5,
+   "ad": "Stampare i fogli",
+   "simge": "print",
+   "ogrenecekler": [
+    "Foglio ottico nominativo e generico",
+    "Modulo per quiz breve",
+    "Far riconoscere il foglio di un editore"
+   ]
+  },
+  {
+   "no": 6,
+   "ad": "Correggere i fogli",
+   "simge": "scan",
+   "ogrenecekler": [
+    "Correzione in serie con la fotocamera",
+    "Scansionare tutte le classi insieme",
+    "Correggere con il telefono e trasferire sul computer"
+   ]
+  },
+  {
+   "no": 7,
+   "ad": "Risultati e analisi della verifica",
+   "simge": "report",
+   "ogrenecekler": [
+    "Elenco dei risultati e schermata di analisi",
+    "Report della verifica in sei pagine",
+    "Analisi degli item e piano d'azione"
+   ]
+  },
+  {
+   "no": 8,
+   "ad": "Report per studenti e genitori",
+   "simge": "parents",
+   "ogrenecekler": [
+    "Pagella studente e progressi",
+    "Stampa cumulativa documenti",
+    "Invio ai genitori e gruppi di studio"
+   ]
+  },
+  {
+   "no": 9,
+   "ad": "Analisi della classe e della scuola",
+   "simge": "compare",
+   "ogrenecekler": [
+    "Confronto classi",
+    "Analisi generale della scuola",
+    "Elenchi e-Okul ed Excel"
+   ]
+  },
+  {
+   "no": 10,
+   "ad": "Fine periodo e fine anno",
+   "simge": "term",
+   "ogrenecekler": [
+    "Prospetto voti di fine periodo",
+    "Pagella per obiettivi del periodo",
+    "Monitoraggio obiettivi e fascicolo di passaggio"
+   ]
+  },
+  {
+   "no": 11,
+   "ad": "A misura di bambino per la primaria",
+   "simge": "booklet",
+   "ogrenecekler": [
+    "Fascicolo a colori e scheda risposte",
+    "Pagella per bambini e report di classe",
+    "Attestato di merito"
+   ]
+  },
+  {
+   "no": 12,
+   "ad": "Il computer e i tuoi dati",
+   "simge": "data",
+   "ogrenecekler": [
+    "Programma per Windows e Mac",
+    "Backup, caratteri e musica",
+    "Eliminazione, correzione e privacy"
+   ]
+  },
+  {
+   "no": 13,
+   "ad": "Netice Pro",
+   "simge": "pro",
+   "ogrenecekler": [
+    "Differenze tra Gratis e Pro",
+    "Piani e pacchetto scuola"
+   ]
+  }
+ ],
+ "sahneler": [
+  {
+   "id": "kapak",
+   "tur": "kapak",
+   "metin": "Benvenuti in Netice Akademi. Alla fine di questo corso saprai usare Netice dall'inizio alla fine, anche se non l'hai mai visto: dall'aggiunta della tua classe alla preparazione della verifica, dalla correzione dei fogli fino alle pagelle e ai report di fine periodo."
+  },
+  {
+   "id": "harita",
+   "tur": "harita",
+   "baslik": "Questo corso ha 13 capitoli",
+   "metin": "Il corso è diviso in tredici capitoli. Ogni capitolo spiega un'attività e la mostra con schermate reali e report veri. Negli esempi useremo la classe nove A del Liceo di Esempio Netice e la verifica di Fisica. Se vuoi, puoi guardare solo il capitolo che ti serve."
+  },
+  {
+   "id": "b1",
+   "tur": "bolum",
+   "bolum": 1,
+   "metin": "Capitolo uno: Per iniziare. Installeremo Netice, conosceremo la Home e inseriremo i dati del tuo istituto."
+  },
+  {
+   "id": "kurulum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Scarica Netice e aprila",
+   "adimlar": [
+    "Cerca \"Netice\" su Google Play, App Store o Microsoft Store",
+    "Nessuna registrazione né account",
+    "Al primo avvio guarda la breve presentazione e tocca Continua"
+   ],
+   "ekran": "01_tanitim",
+   "hedef": 0,
+   "metin": "Scarica Netice gratis sul telefono da Google Play o dall'App Store, sul computer dal Microsoft Store o dal Mac App Store. Non serve registrarsi né creare un account: i tuoi dati restano solo sul tuo dispositivo. Al primo avvio vedrai una breve presentazione: tocca Continua."
+  },
+  {
+   "id": "ana_sayfa",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Home: tutto a portata di tocco",
+   "adimlar": [
+    "In alto la ricerca: trova ogni funzione",
+    "Al centro il grande pulsante Correggi",
+    "In basso Home, Classi, Biblioteca, Profilo, Impostazioni"
+   ],
+   "ekran": "02_ana",
+   "hedef": 1,
+   "metin": "Questa è la Home. Nella casella di ricerca in alto basta scrivere quello che cerchi: uno studente, una verifica o il nome di una funzione. Il grande pulsante verde Correggi al centro avvia la correzione dei fogli. Dal menu in basso passi a Classi, Biblioteca, Profilo e Impostazioni."
+  },
+  {
+   "id": "kurum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Inserisci i dati dell'istituto una volta sola",
+   "adimlar": [
+    "Nelle Impostazioni apri Dati dell’istituto",
+    "Scegli il tipo di istituto: scuola, università, Accademia di polizia, corso…",
+    "Provincia, comune, nome della scuola, materia e docente"
+   ],
+   "ekran": "11_kurum",
+   "hedef": 1,
+   "metin": "Nelle Impostazioni apri Dati dell’istituto. Scegli il tipo di istituto: scuola, università, Accademia di polizia, scuola militare o corso. Inserisci una volta sola provincia, comune, nome della scuola, materia, docente e dirigente. In basso vedi subito come apparirà l'intestazione ufficiale."
+  },
+  {
+   "id": "resmi_baslik",
+   "tur": "belge",
+   "bolum": 1,
+   "baslik": "In ogni report intestazione ufficiale e firme",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.02,
+      0.92,
+      0.13
+     ],
+     "not": "Intestazione ufficiale"
+    },
+    {
+     "kutu": [
+      0.08,
+      0.82,
+      0.92,
+      0.93
+     ],
+     "not": "Spazio firme di docente e dirigente"
+    }
+   ],
+   "metin": "Questi dati vengono inseriti automaticamente in tutti i report. Ogni documento inizia con l'intestazione ufficiale del tuo istituto e termina con lo spazio firme per il docente e il dirigente scolastico. Basta stampare il report e firmarlo."
+  },
+  {
+   "id": "not_sistemi",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Scegli il tuo sistema di valutazione",
+   "adimlar": [
+    "Nelle Impostazioni apri Sistema di valutazione",
+    "Scegli un sistema pronto o crealo tu",
+    "Pagelle e report usano questi livelli"
+   ],
+   "ekran": "k_not_sistemi",
+   "hedef": 1,
+   "metin": "Nella sezione Sistema di valutazione delle Impostazioni scegli il sistema pronto adatto al tuo paese. Per la Turchia sono già pronti i livelli Eccellente, Buono, Media, Sufficiente e Insufficiente. Se il tuo istituto usa un sistema diverso, puoi scrivere tu il nome e la soglia minima di ogni livello."
+  },
+  {
+   "id": "ayarlar",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Lingua, aspetto e suono",
+   "adimlar": [
+    "Lingua dell'app tra 15 lingue",
+    "Modalità scura e chiara",
+    "Suono di lettura e vibrazione"
+   ],
+   "ekran": "12_ayarlar",
+   "hedef": 0,
+   "metin": "Nelle Impostazioni puoi cambiare la lingua dell'app scegliendo tra quindici lingue, scegliere la modalità scura o chiara e attivare o disattivare il suono e la vibrazione quando un foglio viene letto. Al primo avvio l'app mostra una classe e una verifica di esempio: prima di passare ai tuoi dati, cancellale con Elimina dati di esempio nelle Impostazioni."
+  },
+  {
+   "id": "b2",
+   "tur": "bolum",
+   "bolum": 2,
+   "metin": "Capitolo due: Classi e studenti. Porteremo il tuo elenco di studenti nell'app in pochi secondi."
+  },
+  {
+   "id": "siniflar",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Importa l'elenco degli studenti",
+   "adimlar": [
+    "Passa alla scheda Classi in basso",
+    "Tocca Importa Excel / PDF",
+    "Bastano le colonne N. studente, Nome, Cognome, Classe"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 0,
+   "metin": "Passa alla scheda Classi in basso e tocca Importa Excel / PDF. Può essere l'elenco scaricato da e-Okul, un tuo file Excel o un PDF. Bastano le colonne numero di matricola, nome, cognome e classe; anche se tutte le classi sono in un unico file, Netice le divide da solo per sezione."
+  },
+  {
+   "id": "ogrenci_ekle",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Aggiungi e modifica uno alla volta",
+   "adimlar": [
+    "Con Aggiungi studente scrivi nome e numero",
+    "Tocca la matita per correggere",
+    "Con il numero di matricola giusto i fogli si abbinano da soli"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 1,
+   "metin": "Per aggiungere un solo studente tocca Aggiungi studente e scrivi nome e numero di matricola. Con la matita accanto puoi correggere i dati. È importante che il numero di matricola sia giusto: quando lo studente lo segna sul modulo ottico, il foglio viene abbinato da solo allo studente corretto."
+  },
+  {
+   "id": "b3",
+   "tur": "bolum",
+   "bolum": 3,
+   "metin": "Capitolo tre: Creare una verifica. Prepareremo in pochi minuti una verifica, la chiave di correzione e le regole di punteggio."
+  },
+  {
+   "id": "yeni_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Nuova verifica",
+   "adimlar": [
+    "Nella Home tocca Nuova verifica",
+    "Nome, classe, data e ora",
+    "Numero di domande e di opzioni (4 o 5)",
+    "Salva verifica"
+   ],
+   "ekran": "04_yeni_sinav",
+   "hedef": 0,
+   "metin": "Nella Home tocca Nuova verifica. Scrivi il nome della verifica, scegli le classi, imposta data e ora. Regola il numero di domande scorrendo o con i pulsanti più e meno, scegli quattro o cinque opzioni e premi Salva verifica. Puoi aprire la stessa verifica per più sezioni in una volta sola."
+  },
+  {
+   "id": "anahtar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Inserisci la chiave di correzione",
+   "adimlar": [
+    "Tocca l'opzione giusta di ogni domanda",
+    "Oppure fai leggere la chiave compilata da una foto",
+    "Puoi assegnare a ogni domanda obiettivo e punteggio"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": 0,
+   "metin": "Inserisci la chiave di correzione toccando le opzioni. Se preferisci, compila a mano il modulo vuoto della chiave e fotografalo: Netice legge la chiave da solo. Se per ogni domanda scrivi un obiettivo di apprendimento o un argomento, nei report vedrai i risultati argomento per argomento."
+  },
+  {
+   "id": "sinav_ayar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Regole di punteggio",
+   "adimlar": [
+    "Punteggio massimo e punteggio di sufficienza",
+    "Quante risposte sbagliate annullano una giusta",
+    "Domande annullate e più risposte corrette",
+    "Domande scritte (aperte)"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": null,
+   "metin": "Con l'icona delle impostazioni in alto a destra nella schermata della verifica stabilisci il punteggio: punteggio massimo, punteggio di sufficienza e quante risposte sbagliate annullano una giusta. Puoi annullare una domanda o accettare più risposte corrette. Se la verifica ha anche domande aperte, aggiungile con il loro punteggio; la parte a risposta multipla viene calcolata sul punteggio restante."
+  },
+  {
+   "id": "kitapcik_turu",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Versioni del fascicolo dalla A alla H",
+   "adimlar": [
+    "Attiva Tipo di fascicolo e scegli quante versioni",
+    "Domande e opzioni in ordine diverso",
+    "Netice corregge ogni foglio secondo la sua versione"
+   ],
+   "ekran": "k_kitapcik_turu",
+   "hedef": 0,
+   "metin": "Per ridurre il rischio di copiature puoi usare fino a otto versioni del fascicolo, dalla A alla H. Lo studente segna sul modulo la propria versione. Netice riporta da solo le risposte all'ordine della versione A e le corregge con la chiave giusta. Per te nessun lavoro in più."
+  },
+  {
+   "id": "b4",
+   "tur": "bolum",
+   "bolum": 4,
+   "metin": "Quarta sezione: Banca domande e fascicoli. Creeremo la tua banca domande e prepareremo un fascicolo pronto per la stampa."
+  },
+  {
+   "id": "kutuphane",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Biblioteca: domande, note, fascicoli",
+   "adimlar": [
+    "Scheda Biblioteca in basso",
+    "Filtra per materia, argomento e difficoltà",
+    "Nuova domanda con Aggiungi domanda"
+   ],
+   "ekran": "12_kutuphane",
+   "hedef": 1,
+   "metin": "Nella scheda Biblioteca in basso ci sono quattro sezioni: Domande, Note, Fascicoli e Analisi. Ogni domanda viene salvata con materia, classe, argomento e l'etichetta facile, media o difficile. Con i filtri in alto trovi quello che cerchi. Per una nuova domanda tocca Aggiungi domanda."
+  },
+  {
+   "id": "soru_yaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Scrivi una domanda: nove tipi di domanda",
+   "adimlar": [
+    "Scegli il tipo di domanda",
+    "Testo, opzioni, immagine e soluzione",
+    "Tocca l'opzione corretta, poi Salva"
+   ],
+   "ekran": "k_soru_yaz",
+   "hedef": 0,
+   "metin": "Nella schermata Scrivi una domanda scegli prima il tipo: scelta multipla, vero o falso, completamento, abbinamento, ordinamento, aperta e altri. Scrivi il testo della domanda, le opzioni, l'eventuale immagine e la soluzione. Poi tocca la lettera dell'opzione corretta e salva."
+  },
+  {
+   "id": "soru_kes",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Ritaglia domande da un libro o da un PDF",
+   "adimlar": [
+    "Scegli Ritaglia da PDF o foto",
+    "Traccia un rettangolo intorno alla domanda",
+    "Scegli la risposta corretta e Aggiungi come domanda"
+   ],
+   "ekran": "k_soru_kes",
+   "hedef": 0,
+   "metin": "Per prendere domande da un libro di esercizi o da un PDF di simulazione, apri la pagina e traccia con il dito un rettangolo intorno alla domanda. Scegli la risposta corretta e premi Aggiungi come domanda. Le domande entrano nella tua banca in pochi secondi."
+  },
+  {
+   "id": "notlar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Riassunto e schede rapide",
+   "adimlar": [
+    "Aggiungi nota nella scheda Note",
+    "Scrivi, importa da PDF o Word, o scatta una foto",
+    "Scrivi l'argomento come nella verifica"
+   ],
+   "ekran": "k_notlar",
+   "hedef": 0,
+   "metin": "Nella scheda Note conserva i tuoi appunti e brevi schede riassuntive. Puoi scriverli a mano, importarli da un PDF o da un Documento Word, oppure fotografare la pagina di un libro. Se scrivi l'argomento della nota proprio come il nome dell'argomento nella verifica, Netice suggerirà questa nota nella scheda dei risultati degli studenti deboli su quell'argomento."
+  },
+  {
+   "id": "klasor",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Organizza con le cartelle",
+   "adimlar": [
+    "Cartelle per argomento, settimana o unità",
+    "Tocca una cartella: vedi solo il suo contenuto",
+    "Aggiungi più documenti insieme"
+   ],
+   "ekran": "k_klasor",
+   "hedef": 0,
+   "metin": "Quando note e domande aumentano, dividile in cartelle. Dal pulsante Aggiungi scegli Nuova cartella e dai un nome alla cartella, per esempio prima settimana oppure Forza e Moto. Se tocchi una cartella nella barra delle cartelle in alto, vedi solo il suo contenuto, e anche la nota che aggiungi finisce lì. Puoi aggiungere più PDF o Documenti Word insieme e mettere ciascuno nella sua cartella."
+  },
+  {
+   "id": "yz_soru",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Domande dagli appunti con l'IA",
+   "adimlar": [
+    "Apri una nota, Genera domande da una nota",
+    "Numero di domande, opzioni e difficoltà",
+    "Controlla e aggiungi alla banca quelle che ti piacciono"
+   ],
+   "ekran": "k_yz_soru",
+   "hedef": 1,
+   "metin": "Apri una nota e tocca Genera domande da una nota. Scegli il numero di domande, il numero di opzioni e la difficoltà. L'IA propone domande, risposte corrette e brevi soluzioni. Accanto a ogni domanda è indicato anche da quale sezione e da quale frase della nota proviene. Controlla ogni domanda, correggila se serve e aggiungi alla banca quelle che ti piacciono con un solo tocco. Questa funzione usa internet."
+  },
+  {
+   "id": "sihirbaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Procedura guidata del fascicolo: tre passaggi",
+   "adimlar": [
+    "Domande: scegli dalla banca o in automatico",
+    "Aspetto: titolo, durata, colonne, dimensione del testo",
+    "Fascicolo: versioni A–H, chiave delle risposte, allegati"
+   ],
+   "ekran": "k_sihirbaz",
+   "hedef": 1,
+   "metin": "Nella scheda Fascicoli tocca Nuovo fascicolo. La procedura guidata ha tre passaggi. Nel passaggio Domande scegli le domande dalla banca una per una, oppure indica il numero e la proporzione di facili, medie e difficili e lascia che la scelta sia automatica. Nel passaggio Aspetto imposta titolo, durata e colonne. Nel passaggio Fascicolo scegli le versioni del fascicolo e gli allegati."
+  },
+  {
+   "id": "zorluk_yuzde",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Decidi tu la percentuale di difficoltà",
+   "adimlar": [
+    "Percentuale per facili, medie, difficili",
+    "Proporzioni pronte: Bilanciato 30/50/20",
+    "Con più materie, numero di domande per materia"
+   ],
+   "ekran": "k_zorluk_yuzde",
+   "hedef": 0,
+   "metin": "Nella finestra Scegli automaticamente scrivi in percentuale la quota di domande facili, medie e difficili. Il totale deve fare cento per cento. Se vuoi, tocca una delle proporzioni pronte, come Bilanciato, Prevalenza facili o Selettivo. Se scegli più materie, scrivi separatamente quante domande vuoi per ogni materia. Con l'opzione Dagli appunti puoi aggiungere domande anche dagli argomenti delle tue note in biblioteca. Con più materie puoi anche dare a ciascuna una distribuzione delle difficoltà diversa."
+  },
+  {
+   "id": "kitapcik_kapak",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Copertina, logo e carattere",
+   "adimlar": [
+    "Sette modelli di copertina",
+    "Logo dell'istituto in copertina e nell'intestazione",
+    "Scelta di carattere e dimensione"
+   ],
+   "ekran": "k_kapak",
+   "hedef": 0,
+   "metin": "Nel passaggio Aspetto attiva Copertina. Ci sono sette modelli di copertina: Semplice, Ufficiale, Moderno, Centro d'esame, Accademia, Università e Per bambini. Se scegli il Logo dell'istituto, il logo viene stampato sia sulla copertina sia nell'intestazione della prima pagina. Nello stesso passaggio scegli anche il carattere e la dimensione del testo delle domande."
+  },
+  {
+   "id": "kitapcik_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Fascicolo pronto",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.06,
+      0.02,
+      0.94,
+      0.17
+     ],
+     "not": "Intestazione ufficiale, durata e dati dello studente"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.17,
+      0.52,
+      0.55
+     ],
+     "not": "Domande ordinate su due colonne"
+    }
+   ],
+   "metin": "Ecco il risultato: un fascicolo pronto per la stampa. In alto ci sono l'intestazione ufficiale, la data, la durata e il numero di domande. Sotto c'è lo spazio dove lo studente scrive nome e numero. Le domande sono disposte in ordine su due colonne. Puoi scaricare il fascicolo in PDF o come file Word modificabile."
+  },
+  {
+   "id": "anahtar_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Copia del docente: chiave delle risposte",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 3,
+   "isaretler": [
+    {
+     "bul": "Domanda",
+     "h": 0.09,
+     "not": "Distribuzione di difficoltà e opzioni"
+    },
+    {
+     "bul": "DOMANDE PER ARGOMENTO",
+     "h": 0.14,
+     "not": "Distribuzione delle domande per argomento"
+    },
+    {
+     "bul": "N.",
+     "h": 0.28,
+     "not": "Risposta, difficoltà e argomento di ogni domanda"
+    }
+   ],
+   "metin": "Insieme al fascicolo ricevi anche una chiave delle risposte dettagliata, come copia per il docente. In una sola pagina vedi la distribuzione delle difficoltà, l'equilibrio delle opzioni, la distribuzione delle domande per argomento e, per ogni domanda, la risposta corretta, la difficoltà e l'argomento. Se hai generato le domande dagli appunti, nel passaggio Allegati della procedura guidata del fascicolo puoi mostrare nella chiave anche la fonte di ogni domanda: il nome della nota, la sezione e la frase su cui si basa la domanda. Quando tocchi Crea prova, questa chiave entra automaticamente nella verifica."
+  },
+  {
+   "id": "logolar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Carica il logo dell'istituto una volta sola",
+   "adimlar": [
+    "Biblioteca › Loghi",
+    "Il logo predefinito viene usato da solo",
+    "Si può stampare anche sul foglio risposte"
+   ],
+   "ekran": "k_logolar",
+   "hedef": 0,
+   "metin": "Nella scheda Loghi della Biblioteca carica una volta sola il logo della tua scuola, del tuo corso o della tua accademia. Il logo predefinito, quello con la stella, viene usato da solo nei nuovi fascicoli. Se quando usi Stampa fogli attivi Stampa il logo dell'istituto, il logo viene stampato anche nella fascia in alto del foglio risposte. Non influisce sulla lettura."
+  },
+  {
+   "id": "b5",
+   "tur": "bolum",
+   "bolum": 5,
+   "metin": "Quinta parte: stampare i fogli. Prepariamo il foglio risposte che gli studenti compileranno."
+  },
+  {
+   "id": "form_yazdir",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Il menu Stampa fogli",
+   "adimlar": [
+    "Nella schermata della verifica: menu ⋮, Stampa fogli",
+    "Fogli nominativi degli studenti o foglio vuoto",
+    "Stampa in A4, senza ridimensionare (100%)"
+   ],
+   "ekran": "05_form_yazdir",
+   "hedef": 0,
+   "metin": "Dal menu in alto a destra nella schermata della verifica scegli Stampa fogli. Fogli nominativi degli studenti crea una pagina separata per ogni studente, con nome e numero già stampati. Con il foglio vuoto ottieni tutte le copie vuote che vuoi. Stampa il foglio su carta A4 senza ridimensionare, cioè al cento per cento."
+  },
+  {
+   "id": "toplu_form",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Tutte le materie, tutte le classi in un unico PDF",
+   "adimlar": [
+    "Scegli le materie e le classi",
+    "Ordine per classe, materia o studente",
+    "Pagina divisoria, elenco di consegna, foglio di riserva"
+   ],
+   "ekran": "k_toplu_form",
+   "hedef": 0,
+   "metin": "Per le simulazioni d'esame o a inizio periodo, usa Moduli di risposta in blocco per stampare in una volta i fogli di tutte le materie. Scegli le materie e le classi. I fogli vengono ordinati per classe, per materia o per studente. All'inizio di ogni gruppo puoi aggiungere una pagina divisoria con il nome della classe e della materia e l'elenco di consegna. Puoi anche chiedere dei fogli vuoti di riserva. Tutto arriva in un unico PDF."
+  },
+  {
+   "id": "optik_form",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "Foglio risposte nominativo",
+   "pdf": "optik_form",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.1,
+      0.07,
+      0.56,
+      0.22
+     ],
+     "not": "Nome, classe, numero e verifica già stampati"
+    },
+    {
+     "kutu": [
+      0.56,
+      0.07,
+      0.9,
+      0.35
+     ],
+     "not": "Zona di codifica del numero studente"
+    },
+    {
+     "kutu": [
+      0.1,
+      0.34,
+      0.32,
+      0.8
+     ],
+     "not": "Zona delle risposte"
+    },
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "not": "Quadrati neri nei quattro angoli"
+    }
+   ],
+   "metin": "Questo è il foglio risposte di Netice. Il nome dello studente, la classe, il numero e il nome della verifica sono già stampati. A destra c'è la zona per codificare il numero, a sinistra la zona delle risposte. I quadrati neri nei quattro angoli permettono alla fotocamera di leggere il foglio in modo rapido e preciso. I quadratini a sinistra sono invece il codice macchina che identifica la verifica e lo studente: non bisogna scriverci sopra."
+  },
+  {
+   "id": "kisa_quiz",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "Modulo per quiz breve: quattro studenti in una pagina",
+   "pdf": "kisa_quiz_formu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "Ogni quarto è il modulo di uno studente"
+    }
+   ],
+   "metin": "Per le verifiche brevi fino a dieci domande, il Modulo per quiz breve fa risparmiare carta: in un solo foglio A4 entrano i moduli di quattro studenti. Tagli il foglio in quattro e lo distribuisci. Ogni parte viene letta da sola."
+  },
+  {
+   "id": "sablon",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Correggi anche il foglio del tuo editore",
+   "adimlar": [
+    "Impostazioni: Altri fogli, Nuovo modello",
+    "Scegli una foto del foglio",
+    "Netice trova da solo bolle, numero e campo identità"
+   ],
+   "ekran": "k_sablon",
+   "hedef": null,
+   "metin": "Se la tua scuola usa il foglio risposte di un editore, puoi correggere anche quello. In Impostazioni, da Altri fogli, aggiungi un Nuovo modello e scegli una foto del foglio vuoto. Netice trova da solo le bolle delle risposte, il numero studente, il numero di identità e campi come nome, cognome e data di nascita. Puoi condividere il modello con gli altri insegnanti."
+  },
+  {
+   "id": "b6",
+   "tur": "bolum",
+   "bolum": 6,
+   "metin": "Sesta parte: correggere i fogli. È qui che Netice è più veloce."
+  },
+  {
+   "id": "okut_dugme",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Tocca Correggi",
+   "adimlar": [
+    "Pulsante verde Correggi nella schermata della verifica",
+    "Si apre la fotocamera, modalità in serie pronta",
+    "Appoggia i fogli su una superficie piana"
+   ],
+   "ekran": "06_okut",
+   "hedef": 0,
+   "metin": "Nella schermata della verifica tocca il pulsante verde Correggi. Si apre la fotocamera e la modalità in serie è pronta. Appoggia i fogli su una superficie piana, come un banco. La luce del giorno o quella del soffitto vanno benissimo. Cerca di non fare ombra sul foglio."
+  },
+  {
+   "id": "okuma",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Due secondi a foglio",
+   "sinav": "9-A · Quiz di Fisica 2 (esempio)",
+   "alt": "20 domande · 5 opzioni",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Inquadra il foglio in modo che si vedano i quattro angoli",
+    "Foglio rilevato · lettura in corso",
+    "Letto · posiziona il foglio successivo"
+   ],
+   "metin": "Tieni il telefono sopra il foglio. Quando i quadrati dei quattro angoli entrano nella cornice sullo schermo, gli angoli diventano verdi e Netice scatta la foto da solo. Non devi premere nessun pulsante. Arriva una conferma con suono e vibrazione, e in basso compaiono il nome dello studente e il punteggio. Tu devi solo mettere il foglio successivo.",
+   "adimlar": [
+    "Inquadra il foglio nella cornice",
+    "Quando gli angoli diventano verdi, scatta da solo",
+    "Conferma sonora, nome e punteggio sullo schermo"
+   ]
+  },
+  {
+   "id": "okuma_ipucu",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Segui i suggerimenti sullo schermo",
+   "uyari": true,
+   "sinav": "9-A · Quiz di Fisica 2 (esempio)",
+   "alt": "20 domande · 5 opzioni",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Avvicinati un po'",
+    "Tieni il telefono parallelo al foglio",
+    "C'è un riflesso · inclina un po' il telefono"
+   ],
+   "metin": "Se la lettura tarda, guarda il suggerimento con la lampadina in alto sullo schermo. Netice ti dice cosa fare, per esempio: Avvicinati un po', Tieni il telefono parallelo al foglio, C'è un riflesso, inclina un po' il telefono, oppure È buio, accendi la torcia. Se per sbaglio correggi due volte lo stesso foglio, la seconda lettura non viene aggiunta.",
+   "adimlar": [
+    "Avvicinati un po'",
+    "Tieni il telefono parallelo al foglio",
+    "C'è un riflesso · inclina un po' il telefono",
+    "È buio · accendi la torcia"
+   ]
+  },
+  {
+   "id": "isaretli",
+   "tur": "resim",
+   "bolum": 6,
+   "baslik": "Come appare un foglio letto?",
+   "resim": "build/screenshots/isaretli_kagit_onizleme.png",
+   "kirp": [
+    0.5,
+    0.15,
+    0.97,
+    0.95
+   ],
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.33,
+      0.38,
+      0.82
+     ],
+     "not": "Verde: corretta · rosso: errata · giallo: vuota"
+    },
+    {
+     "kutu": [
+      0.72,
+      0.84,
+      0.92,
+      0.93
+     ],
+     "not": "Punteggio e numero di corrette, errate, vuote"
+    }
+   ],
+   "metin": "Ogni foglio letto viene raddrizzato e salvato con i risultati disegnati sopra. Le risposte corrette hanno un cerchio verde, quelle errate un cerchio rosso. Nelle domande sbagliate, l'opzione giusta ha un cerchio verde tratteggiato. Le domande lasciate vuote sono segnate in giallo. Nell'angolo trovi il punteggio e il numero di risposte corrette, errate e vuote. Se uno studente contesta il voto, puoi mostrargli questa immagine."
+  },
+  {
+   "id": "galeri_pdf",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Foto e PDF scansionato",
+   "adimlar": [
+    "Scegli dalla galleria: tutte le foto già scattate",
+    "PDF scansionato: ogni pagina è un foglio",
+    "Trasferimento via Wi-Fi tra telefono e computer"
+   ],
+   "ekran": "07_okut_ekrani",
+   "hedef": 0,
+   "metin": "Se hai già fotografato i fogli, selezionali tutti insieme con Scegli dalla galleria. Se hai un PDF di più pagine uscito dallo scanner della scuola, caricalo con PDF scansionato: ogni pagina viene letta come un foglio a sé. Anche nel programma per computer puoi leggere un PDF con tanti fogli. Puoi anche trasferire sul computer, via Wi-Fi, i fogli scansionati con il telefono."
+  },
+  {
+   "id": "toplu_okut",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Scansiona tutte le classi insieme",
+   "adimlar": [
+    "Correggi: Netice ti chiede come vuoi scansionare",
+    "I fogli in ordine sparso vanno nella classe giusta",
+    "Foglio senza classe: Di chi è il foglio?"
+   ],
+   "ekran": "k_toplu_okut",
+   "hedef": 0,
+   "metin": "Se hai dato la stessa verifica a più classi, non serve dividere i fogli classe per classe. Quando premi Correggi, scegli Scansiona tutte le classi insieme. Scansiona i fogli in ordine sparso: ognuno finisce nella classe giusta grazie al numero studente, alla sezione, al codice identificativo o al nome. Se per un foglio non si trova la classe, Netice ti chiede a chi appartiene. Anche se i moduli di materie con un numero di domande diverso sono mescolati in un unico PDF, ogni foglio va nella sua materia."
+  },
+  {
+   "id": "telefondan_al",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Scansiona con il telefono, i risultati arrivano sul computer",
+   "adimlar": [
+    "Sul computer: Ricevi dal telefono",
+    "Sul telefono: Correggi › Scansiona sul computer",
+    "Codice di 4 cifre, stessa rete Wi-Fi"
+   ],
+   "ekran": "k_bilgisayara_okut",
+   "hedef": 0,
+   "metin": "Se la tua verifica è sul computer, puoi comunque scansionare i fogli con la fotocamera del telefono. Sul computer, nella schermata Scansiona fogli, premi Ricevi dal telefono: compare un codice di quattro cifre. Sul telefono tocca Correggi e scegli Scansiona sul computer, poi seleziona il computer dall'elenco e inserisci il codice. Il risultato di ogni foglio arriva subito nella verifica sul computer. Non servono internet né un account: basta che i due dispositivi siano sulla stessa rete Wi-Fi."
+  },
+  {
+   "id": "kontrol",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Verifica e correzione",
+   "adimlar": [
+    "Nei risultati, tocca lo studente",
+    "Correggi la domanda con l'avviso giallo",
+    "Scansiona di nuovo con Elimina questa lettura"
+   ],
+   "ekran": "k_okuma_sil",
+   "hedef": 0,
+   "metin": "Nell'elenco dei risultati, tocca uno studente per vedere le risposte lette. Le domande con due opzioni segnate o con segni troppo leggeri compaiono con un avviso giallo: toccale per correggerle. Il foglio viene abbinato allo studente giusto anche se nell'elenco il numero studente inizia con uno zero. Se comunque un foglio non viene abbinato, scegli lo studente dall'elenco. Con Elimina questa lettura puoi cancellare il foglio e scansionarlo di nuovo."
+  },
+  {
+   "id": "b7",
+   "tur": "bolum",
+   "bolum": 7,
+   "metin": "Settima sezione: risultati e analisi della verifica. Appena i fogli sono letti, risultati e analisi sono pronti."
+  },
+  {
+   "id": "sonuclar",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Risultati subito pronti",
+   "adimlar": [
+    "Media della classe, mediana, affidabilità",
+    "Grafico della distribuzione dei punteggi",
+    "Elenco studenti con corrette, errate, vuote"
+   ],
+   "ekran": "08_sonuclar",
+   "hedef": 0,
+   "metin": "Nella scheda Risultati trovi la media della classe, la mediana, la deviazione standard e l'affidabilità della verifica. Sotto ci sono il grafico della distribuzione dei punteggi e, per ogni studente, il numero di risposte corrette, errate e vuote con il punteggio. Gli studenti non ancora scansionati sono mostrati a parte."
+  },
+  {
+   "id": "analiz_ekran",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Scheda Analisi: tutti i report sono qui",
+   "adimlar": [
+    "Report della verifica e pagelle degli studenti",
+    "Excel ed elenco voti",
+    "Invio a Classroom e Moodle"
+   ],
+   "ekran": "09_analiz",
+   "hedef": 0,
+   "metin": "Nella scheda Analisi c'è la scheda Genera report. Da qui ottieni con un solo tocco il report della verifica, le pagelle di tutta la classe, gli elenchi Excel ed elenco voti, le etichette con i risultati e i suggerimenti didattici. Puoi anche inviare i risultati a Google Classroom o Moodle. Ora vediamo questi report uno per uno."
+  },
+  {
+   "id": "analiz_masaustu",
+   "tur": "masaustu",
+   "bolum": 7,
+   "baslik": "Analisi su grande schermo",
+   "adimlar": [
+    "Difficoltà e discriminazione domanda per domanda",
+    "Rendimento per argomento e obiettivo",
+    "Grafici in un'unica schermata"
+   ],
+   "ekran": "analiz",
+   "metin": "Nel programma per computer la stessa analisi si vede più in grande. La difficoltà e la discriminazione di ogni domanda, il rendimento per argomento e per obiettivo e i grafici stanno affiancati in un'unica schermata."
+  },
+  {
+   "id": "rapor_sayfalar",
+   "tur": "sayfalar",
+   "bolum": 7,
+   "baslik": "Report di analisi della verifica: 6 pagine",
+   "pdf": "sinav_raporu",
+   "metin": "Il report della verifica è un documento ufficiale di sei pagine, pronto da stampare. Contiene le statistiche generali, i commenti automatici e il piano d'azione, i grafici, l'analisi degli obiettivi, la mappa di calore degli obiettivi, l'elenco dei risultati della classe e l'analisi degli item. Puoi presentarlo alla riunione di dipartimento o alla dirigenza scolastica.",
+   "etiketler": [
+    "Statistiche generali",
+    "Commento e piano d'azione",
+    "Analisi degli obiettivi",
+    "Mappa di calore degli obiettivi",
+    "Elenco risultati della classe",
+    "Analisi degli item"
+   ]
+  },
+  {
+   "id": "rapor_s1",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Pagina 1: Statistiche generali",
+   "pdf": "sinav_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "REPORT DELLA VERIFICA",
+     "h": 0.09,
+     "not": "Media della classe"
+    },
+    {
+     "bul": "Statistiche generali",
+     "h": 0.3,
+     "not": "Media, mediana, tasso di rendimento, affidabilità"
+    },
+    {
+     "bul": "Riepilogo del grafico",
+     "h": 0.2,
+     "not": "Livelli di rendimento e distribuzione delle risposte"
+    }
+   ],
+   "metin": "Nella prima pagina la media della classe è scritta in grande. La sezione Statistiche generali riporta partecipazione, media, mediana, tasso di rendimento, punteggio più alto e più basso, coefficiente di affidabilità ed errore di misura. Il Riepilogo del grafico mostra con grafici ad anello i livelli di rendimento e la distribuzione di risposte corrette, errate e vuote."
+  },
+  {
+   "id": "rapor_s2",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Pagina 2: Commento e piano d'azione",
+   "pdf": "sinav_raporu",
+   "sayfa": 2,
+   "isaretler": [
+    {
+     "kutu": [
+      0.05,
+      0.07,
+      0.95,
+      0.22
+     ],
+     "not": "Commenti automatici di Netice"
+    },
+    {
+     "bul": "Cosa fare? Piano d'azione",
+     "h": 0.13,
+     "not": "Cosa fare? Piano d'azione"
+    },
+    {
+     "bul": "Grafico della difficoltà delle domande",
+     "h": 0.17,
+     "not": "Difficoltà e discriminazione domanda per domanda"
+    }
+   ],
+   "metin": "Nella seconda pagina Netice commenta la verifica al posto tuo: quanto era difficile, quanti studenti l'hanno superata, se l'affidabilità è sufficiente e se nella chiave di correzione c'è una domanda da ricontrollare. Subito sotto trovi un piano d'azione intitolato Cosa fare? e un grafico con la difficoltà di ogni domanda."
+  },
+  {
+   "id": "rapor_s4",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Pagina 4: Mappa di calore degli obiettivi",
+   "pdf": "sinav_raporu",
+   "sayfa": 4,
+   "isaretler": [
+    {
+     "bul": "Mappa di calore degli obiettivi",
+     "h": 0.42,
+     "not": "Il livello di ogni studente in ogni obiettivo"
+    },
+    {
+     "bul": "Classe",
+     "h": 0.03,
+     "x": [
+      0.05,
+      0.95
+     ],
+     "not": "Media della classe per obiettivo"
+    }
+   ],
+   "metin": "La mappa di calore degli obiettivi mostra con i colori il rendimento di ogni studente in ogni argomento. Verde significa settanta per cento o più, giallo tra cinquanta e sessantanove per cento, color corallo sotto il cinquanta per cento. Vedi a colpo d'occhio quale studente ha bisogno di aiuto e su quale argomento. In fondo c'è la media della classe per ogni obiettivo."
+  },
+  {
+   "id": "rapor_s5",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Pagina 5: Elenco risultati della classe",
+   "pdf": "sinav_raporu",
+   "sayfa": 5,
+   "isaretler": [
+    {
+     "bul": "Posizione",
+     "h": 0.25,
+     "not": "Posizione, corrette, errate, omesse, netto e punteggio"
+    },
+    {
+     "bul": "Posizione",
+     "h": 0.25,
+     "x": [
+      0.62,
+      0.95
+     ],
+     "not": "Percentile, Punteggio T e livello del voto"
+    }
+   ],
+   "metin": "Nell'Elenco risultati della classe gli studenti compaiono in ordine di rendimento: risposte corrette, errate, omesse, netto e punteggio. Nelle colonne a destra trovate il percentile, cioè la parte della classe che lo studente supera, il punteggio T standard e il livello del voto."
+  },
+  {
+   "id": "rapor_s6",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Pagina 6: Analisi degli item",
+   "pdf": "sinav_raporu",
+   "sayfa": 6,
+   "isaretler": [
+    {
+     "bul": "Domanda",
+     "h": 0.3,
+     "x": [
+      0.05,
+      0.5
+     ],
+     "not": "p: difficoltà · D: discriminazione · r: correlazione"
+    },
+    {
+     "bul": "Domanda",
+     "h": 0.3,
+     "x": [
+      0.48,
+      0.95
+     ],
+     "not": "Distribuzione delle risposte e commento"
+    }
+   ],
+   "metin": "L'ultima pagina è l'Analisi degli item. Per ogni domanda si calcolano difficoltà, potere discriminante e correlazione item-totale. Si vede quanti studenti hanno scelto ciascuna opzione; i distrattori che non funzionano e le domande da rivedere sono indicati chiaramente nella colonna dei commenti. Così la vostra prossima verifica sarà migliore."
+  },
+  {
+   "id": "b8",
+   "tur": "bolum",
+   "bolum": 8,
+   "metin": "Ottava sezione: report per studenti e genitori. Prepareremo un report personale per ogni studente."
+  },
+  {
+   "id": "ogrenci_ekran",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "I progressi dello studente",
+   "adimlar": [
+    "Toccate lo studente: storico e progressi",
+    "Avviso Potrebbe aver bisogno di supporto",
+    "Imposta un obiettivo personale"
+   ],
+   "ekran": "10_ogrenci",
+   "hedef": 0,
+   "metin": "Toccando il nome di uno studente vedete l'andamento di tutte le sue verifiche. Per gli studenti il cui punteggio cala in modo evidente, Netice vi mostra l'avviso Potrebbe aver bisogno di supporto; questo avviso è visibile solo all'insegnante. Potete anche impostare un obiettivo personale per lo studente."
+  },
+  {
+   "id": "karne",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Pagella della verifica dello studente",
+   "pdf": "ogrenci_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "PAGELLA DELLO STUDENTE",
+     "h": 0.14,
+     "not": "Punteggio, posizione, percentile, corrette ed errate"
+    },
+    {
+     "bul": "Confronto con la classe",
+     "h": 0.08,
+     "not": "Confronto con la media della classe"
+    },
+    {
+     "bul": "Rendimento per obiettivo / argomento",
+     "h": 0.11,
+     "not": "Studente e classe argomento per argomento"
+    },
+    {
+     "bul": "Risposte",
+     "h": 0.2,
+     "not": "Risposte, nota sui progressi, domande da ripassare"
+    }
+   ],
+   "metin": "La Pagella studente racconta tutto in una sola pagina. In alto ci sono punteggio, posizione in classe, percentile e numero di risposte corrette ed errate. La sezione Confronto con la classe mostra dove si colloca lo studente rispetto alla media della classe e al punteggio più alto. In Raggiungimento obiettivi lo studente, con una barra verde, e la classe, con una barra blu scuro, compaiono uno accanto all'altra. In fondo trovate la risposta a ogni domanda, una nota sui progressi e le domande consigliate da ripassare."
+  },
+  {
+   "id": "toplu_belge",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "I documenti di tutta la classe in un colpo solo",
+   "adimlar": [
+    "Scegliete i tipi di documento",
+    "Scegliete studenti e ordine",
+    "PDF unico o un file per studente"
+   ],
+   "ekran": "k_toplu_belge",
+   "hedef": 0,
+   "metin": "La Stampa cumulativa documenti prepara, uno dopo l'altro, i documenti della scheda studente per tutta la classe. Spuntate quelli che vi servono tra pagella, pagina dei progressi, foglio corretto, tabella delle risposte, test di ripasso, scheda di autovalutazione o attestato di merito. Scegliete gli studenti e l'ordine. Potete stampare tutto in un PDF unico oppure avere un file separato per ogni studente; nella stampa fronte retro i fogli non si mescolano."
+  },
+  {
+   "id": "veli",
+   "tur": "masaustu",
+   "bolum": 8,
+   "baslik": "Inviate la pagella ai genitori",
+   "adimlar": [
+    "WhatsApp, e-mail, SMS, Telegram, Viber, LINE",
+    "Al genitore successivo con un clic",
+    "Il vostro modello di messaggio"
+   ],
+   "ekran": "veli",
+   "metin": "Quando toccate Invia la pagella ai genitori, scegliete prima il canale di invio: WhatsApp, e-mail, SMS, Telegram, Viber, LINE o il menu di condivisione. La pagella parte in PDF con un messaggio già pronto. Con Invio ai genitori inviate in sequenza le pagelle di tutta la classe, a ogni genitore quella di suo figlio; il pulsante Successivo apre il genitore seguente. Potete adattare il messaggio con un vostro modello e prendere i numeri di telefono e gli indirizzi e-mail dei genitori da un elenco Excel."
+  },
+  {
+   "id": "sonuclarim",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Il risultato sul telefono dello studente con un codice QR",
+   "adimlar": [
+    "Come si apre il risultato: password, numero, telefono del genitore",
+    "Durata e informazioni visibili",
+    "Stampate le schede con il codice QR"
+   ],
+   "ekran": "k_sonuclarim",
+   "hedef": 0,
+   "metin": "Se volete che gli studenti vedano il risultato sul proprio telefono, aprite Codice QR I miei risultati dal menu della verifica. Prima scegliete come si apre il risultato: una password personale per ogni studente, il numero di matricola, le ultime quattro cifre del telefono del genitore o del numero del documento d'identità, oppure una password comune per la classe. Poi stabilite per quanto tempo resta disponibile e quali informazioni si vedono, come punteggio, netto, posizione e obiettivi. Stampate le schede e distribuitele. Quando lo studente o il genitore inquadra il codice QR, il risultato si apre sulla pagina neticeoptik punto com barra sonuc oppure nella sezione I miei risultati dell'app Netice. Il risultato non viene inviato a nessun server; resta cifrato dentro il codice QR."
+  },
+  {
+   "id": "telefonsuz_sonuc",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Consegna dei risultati senza telefono",
+   "adimlar": [
+    "Schede codice e foglietto chiuso con il risultato",
+    "Elenco con codici, senza nomi",
+    "Angolo risultati e Lavagna interattiva"
+   ],
+   "ekran": "k_telefonsuz_sonuc",
+   "hedef": 0,
+   "metin": "Nelle scuole militari, di polizia e della gendarmeria gli studenti non usano lo smartphone. Per questo nel menu della verifica c'è Consegna dei risultati senza telefono. Ogni studente riceve un codice valido solo per questa verifica. Potete ritagliare le Schede codice e consegnarle a mano, distribuire foglietti chiusi con il nome fuori e il risultato dentro, oppure appendere in bacheca un elenco con i codici, senza nomi. Nell'Angolo risultati il computer della scuola si apre a schermo intero; lo studente digita il suo codice, vede solo il proprio risultato e lo schermo si chiude da solo. Sulla Lavagna interattiva i risultati appaiono sfocati e diventano leggibili quando lo studente tiene premuto. Non servono internet né server."
+  },
+  {
+   "id": "degerlendirme",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Scheda di autovalutazione dello studente",
+   "pdf": "degerlendirme_kagidi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Kerem Kurt",
+     "h": 0.05,
+     "not": "Punteggio dello studente"
+    },
+    {
+     "bul": "Domanda",
+     "h": 0.2,
+     "not": "Lo studente segna il motivo dell'errore"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.48,
+      0.94,
+      0.8
+     ],
+     "not": "Preparazione, piano e messaggio all'insegnante"
+    }
+   ],
+   "metin": "La Scheda di autovalutazione dello studente aiuta lo studente, dopo la verifica, a riflettere sui propri errori. Per ogni domanda sbagliata o lasciata in bianco segna il motivo: distrazione, non conoscevo l'argomento, ho capito male la domanda, errore di calcolo oppure il tempo non è bastato. Poi scrive come si è preparato e il suo piano per la prossima verifica."
+  },
+  {
+   "id": "etiketler",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Etichette risultati",
+   "pdf": "sonuc_etiketleri",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.36,
+      0.13
+     ],
+     "not": "Un'etichetta per ogni studente"
+    }
+   ],
+   "metin": "Le Etichette risultati riportano su una piccola etichetta il nome di ogni studente, il numero di risposte corrette, errate e omesse, il netto e il punteggio. Potete stamparle, ritagliarle e incollarle sul foglio o sul quaderno dello studente."
+  },
+  {
+   "id": "gruplar",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Gruppi di studio",
+   "pdf": "calisma_gruplari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Gruppo di sostegno",
+     "h": 0.16,
+     "not": "Gruppo di sostegno"
+    },
+    {
+     "bul": "Gruppo di consolidamento",
+     "h": 0.16,
+     "not": "Gruppo di consolidamento"
+    },
+    {
+     "bul": "Gruppo di potenziamento",
+     "h": 0.1,
+     "not": "Gruppo di potenziamento"
+    }
+   ],
+   "metin": "Il report Gruppi di studio divide la classe in tre gruppi in base ai risultati. Chi è sotto la soglia di sufficienza va nel Gruppo di sostegno, chi la supera ma resta sotto l'ottantacinque per cento va nel Gruppo di consolidamento, i migliori vanno nel Gruppo di potenziamento. Per ogni gruppo sono già pronti gli obiettivi su cui concentrarsi e le attività consigliate."
+  },
+  {
+   "id": "b9",
+   "tur": "bolum",
+   "bolum": 9,
+   "metin": "Nona sezione: analisi della classe e della scuola. Confronteremo le classi e tracceremo il quadro generale della scuola."
+  },
+  {
+   "id": "sube_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "Confronto classi",
+   "adimlar": [
+    "Confronto classi nella Home",
+    "Scegliete le verifiche da confrontare",
+    "In evidenza e differenze"
+   ],
+   "ekran": "k_sinif_analiz",
+   "hedef": 0,
+   "metin": "Se avete svolto la stessa verifica in più classi, Confronto classi nella Home le mette una accanto all'altra. Nelle schede vedete la classe migliore, la media generale, le percentuali di promossi e la differenza tra le classi."
+  },
+  {
+   "id": "sube_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Report di confronto tra sezioni",
+   "pdf": "sube_karsilastirmasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Confronto classi",
+     "h": 0.2,
+     "not": "Tabella riepilogativa e grafico"
+    },
+    {
+     "bul": "Raggiungimento obiettivi",
+     "h": 0.1,
+     "not": "Successo negli obiettivi per sezione"
+    },
+    {
+     "bul": "Domanda",
+     "h": 0.08,
+     "not": "Risposte corrette domanda per domanda"
+    }
+   ],
+   "metin": "Nel report la media, la mediana e la percentuale di promossi di ogni sezione compaiono in una tabella riepilogativa, insieme ai grafici. Poi si confrontano, sezione per sezione, il successo negli obiettivi e la percentuale di risposte corrette per ogni domanda. Alla fine c'è la classifica generale di tutte le sezioni."
+  },
+  {
+   "id": "genel_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "Analisi generale della scuola",
+   "adimlar": [
+    "Analisi generale nella Home",
+    "Scegliete periodo e classe",
+    "Report PDF in alto a destra"
+   ],
+   "ekran": "k_genel_istatistik",
+   "hedef": 0,
+   "metin": "La schermata Analisi generale mostra insieme tutte le vostre classi e tutti gli studenti che hanno partecipato alle verifiche. In alto potete restringere la vista scegliendo il periodo, per esempio gli ultimi trenta giorni o tutto il tempo, e le classi. Con il pulsante in alto a destra ottenete questa analisi come Report PDF."
+  },
+  {
+   "id": "genel_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Report Statistiche generali",
+   "pdf": "genel_analiz",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Successo complessivo",
+     "h": 0.12,
+     "not": "Successo complessivo, partecipazione, promossi"
+    },
+    {
+     "bul": "Distribuzione dei punteggi",
+     "h": 0.12,
+     "not": "Distribuzione dei punteggi"
+    },
+    {
+     "bul": "Classifica delle classi",
+     "h": 0.12,
+     "not": "Classifica delle classi e livelli di rendimento"
+    },
+    {
+     "bul": "Studenti migliori",
+     "h": 0.1,
+     "not": "Studenti migliori"
+    }
+   ],
+   "metin": "Il report Statistiche generali è pensato per la dirigenza scolastica. In cima trovate il successo complessivo, il numero di verifiche e di studenti, la partecipazione e la percentuale di promossi. Seguono la distribuzione dei punteggi, la classifica delle classi, i livelli di rendimento e gli studenti migliori. Nelle pagine successive ci sono gli studenti che sono migliorati di più e il successo negli obiettivi."
+  },
+  {
+   "id": "b10",
+   "tur": "bolum",
+   "bolum": 10,
+   "metin": "Decima sezione: fine periodo e fine anno. Riuniremo in un unico report le verifiche fatte durante il periodo."
+  },
+  {
+   "id": "donem_ekran",
+   "tur": "ekran",
+   "bolum": 10,
+   "baslik": "Report di fine periodo",
+   "adimlar": [
+    "Report di fine periodo nella Home",
+    "Scegliete classe e periodo",
+    "Spuntate le verifiche e date un peso (1×, 2×, 3×)"
+   ],
+   "ekran": "k_donem",
+   "hedef": 1,
+   "metin": "Aprite Report di fine periodo nella Home e scegliete la classe e il periodo. Spuntate le verifiche che contano per il voto del periodo; a una verifica importante potete dare un peso doppio o triplo. Netice calcola da solo il voto ponderato del periodo per ogni studente."
+  },
+  {
+   "id": "donem_pdf",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Prospetto voti di fine periodo",
+   "pdf": "donem_sonu_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Prospetto voti di fine periodo",
+     "h": 0.06,
+     "not": "Studenti, numero di verifiche, media della classe"
+    },
+    {
+     "bul": "Verifica",
+     "h": 0.05,
+     "not": "Verifiche e pesi"
+    },
+    {
+     "kutu": [
+      0.05,
+      0.4,
+      0.95,
+      0.8
+     ],
+     "not": "Voto del periodo di ogni studente"
+    }
+   ],
+   "metin": "Nel Prospetto voti di fine periodo trovate prima il riassunto del periodo, poi le verifiche incluse e i loro pesi. Nella tabella vedete in riga il punteggio di ogni studente in ogni verifica e il voto ponderato del periodo."
+  },
+  {
+   "id": "donem_karne",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Pagella per obiettivi del periodo",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.06,
+     "not": "Media del periodo"
+    },
+    {
+     "bul": "Verifiche",
+     "h": 0.08,
+     "not": "Verifiche e differenza dalla classe"
+    },
+    {
+     "bul": "Obiettivi",
+     "h": 0.14,
+     "not": "Obiettivi, punti di forza, consigli"
+    }
+   ],
+   "metin": "La Pagella per obiettivi del periodo è una pagina separata per ogni studente. Riporta la media del periodo, le verifiche svolte e la differenza dalla media della classe, il grafico dei progressi e il successo in ogni obiettivo, confrontato con la classe. In fondo ci sono i punti di forza e gli argomenti su cui conviene lavorare."
+  },
+  {
+   "id": "kazanim_takip",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Tabella di monitoraggio degli obiettivi",
+   "pdf": "kazanim_takibi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Tabella di monitoraggio degli obiettivi",
+     "h": 0.08,
+     "not": "Raggiunti, in parte, non raggiunti"
+    },
+    {
+     "bul": "Periodo",
+     "h": 0.08,
+     "not": "Andamento di ogni obiettivo per verifica"
+    }
+   ],
+   "metin": "La Tabella di monitoraggio degli obiettivi segue l'andamento di ogni obiettivo durante il periodo. Mostra quanti studenti hanno raggiunto l'obiettivo, quanti in parte e quanti no, e con una freccia indica se sale o scende da una verifica all'altra. Nella seconda pagina c'è la tabella degli obiettivi studente per studente."
+  },
+  {
+   "id": "devir",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Fascicolo di passaggio dello studente",
+   "pdf": "devir_dosyasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.09,
+     "not": "Media dell'anno e progressi"
+    },
+    {
+     "bul": "Obiettivi",
+     "h": 0.08,
+     "not": "Obiettivi acquisiti"
+    },
+    {
+     "bul": "Argomenti forti",
+     "h": 0.1,
+     "not": "Nota per il nuovo insegnante"
+    }
+   ],
+   "metin": "A fine anno, o quando uno studente passa a un'altra classe, il fascicolo di passaggio vi sarà utile. In una sola pagina trovate la media dell'anno, i progressi dalla prima all'ultima verifica, gli obiettivi acquisiti e quelli non ancora acquisiti, gli argomenti in cui è forte e una nota per il nuovo insegnante."
+  },
+  {
+   "id": "b11",
+   "tur": "bolum",
+   "bolum": 11,
+   "metin": "Undicesima sezione: un design a misura di bambino per la scuola primaria. Fascicoli e pagelle colorati per i più piccoli."
+  },
+  {
+   "id": "cocuk_sablon",
+   "tur": "ekran",
+   "bolum": 11,
+   "baslik": "Modello Bambini / Primaria",
+   "adimlar": [
+    "Passaggio Aspetto nella procedura del fascicolo",
+    "Scegliete il modello Bambini / Primaria",
+    "Scegliete il tema colori: Arcobaleno, Foresta, Mare, Spazio"
+   ],
+   "ekran": "k_cocuk",
+   "hedef": 0,
+   "metin": "Nel passaggio Aspetto della procedura guidata del fascicolo, scegliete il modello Bambini / Primaria. Avrete caratteri grandi, numeri delle domande colorati e istruzioni adatte ai bambini. Potete scegliere uno dei temi colori: Arcobaleno, Foresta, Mare o Spazio. Fino a trenta domande, le risposte si segnano nel riquadro piccolo nell'angolo della prima pagina; non serve un foglio risposte separato."
+  },
+  {
+   "id": "cevap_kartlari",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Schede risposta con nome",
+   "pdf": "isimli_cevap_kartlari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "Una scheda con il nome per ogni bambino"
+    }
+   ],
+   "metin": "Se volete, potete stampare schede risposta colorate con il nome di ogni bambino. Il bambino colora il cerchio della risposta giusta e voi scansionate la scheda con il telefono."
+  },
+  {
+   "id": "cocuk_sinif",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "La pagella della nostra classe",
+   "pdf": "cocuk_sinif_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.2
+     ],
+     "not": "Riassunto della classe"
+    },
+    {
+     "bul": "La nostra classe, domanda per domanda",
+     "h": 0.16,
+     "not": "La nostra classe, domanda per domanda"
+    },
+    {
+     "bul": "I nostri argomenti",
+     "h": 0.12,
+     "not": "I nostri argomenti e i nostri progressi"
+    }
+   ],
+   "metin": "Nelle verifiche per bambini anche il report di classe è semplice e colorato. In cima ci sono il numero di studenti che hanno partecipato, la media della classe e gli studenti promossi. Seguono il risultato della classe domanda per domanda, le domande trovate più facili e quelle da ripassare, gli argomenti e i progressi della classe."
+  },
+  {
+   "id": "cocuk_karne",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Pagella per bambini",
+   "pdf": "cocuk_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.22
+     ],
+     "not": "Punteggio, stelline e frase di incoraggiamento"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.36,
+      0.97,
+      0.57
+     ],
+     "not": "Io e la mia classe e i miei argomenti"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.57,
+      0.97,
+      0.82
+     ],
+     "not": "Il mio percorso"
+    }
+   ],
+   "metin": "Nella pagella per bambini ci sono il punteggio, le stelline e una frase di incoraggiamento adatta al bambino. Il bambino confronta il suo punteggio con la media della classe e vede i suoi argomenti e il percorso dei suoi progressi nelle ultime verifiche. In fondo c'è spazio per una nota dell'insegnante e per la firma del genitore."
+  },
+  {
+   "id": "tebrik",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Attestato di merito",
+   "pdf": "tebrik_belgesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.15,
+      0.25,
+      0.85,
+      0.7
+     ],
+     "not": "Attestato di merito con il nome"
+    }
+   ],
+   "metin": "Per gli studenti più bravi si prepara con un tocco anche un attestato di merito colorato e personalizzato con il loro nome. Di solito è il report che i ragazzi amano di più."
+  },
+  {
+   "id": "b12",
+   "tur": "bolum",
+   "bolum": 12,
+   "metin": "Capitolo dodici: il programma per computer e i tuoi dati."
+  },
+  {
+   "id": "masaustu",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Programma per Windows e Mac",
+   "adimlar": [
+    "A sinistra, menu raggruppato",
+    "Nel Pannello riepilogo: scorciatoie e verifiche recenti",
+    "Ogni funzione del telefono c'è anche sul computer"
+   ],
+   "ekran": "ana_sayfa",
+   "metin": "Il programma di Netice per Windows e Mac porta sullo schermo grande tutte le funzioni del telefono. Il menu a sinistra raggruppa le attività. Nel pannello principale trovi le scorciatoie e le verifiche recenti. Al computer è più comodo esaminare i report, lavorare con la banca delle domande e preparare i fascicoli."
+  },
+  {
+   "id": "masaustu_kitapcik",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Fascicoli e Biblioteca sul computer",
+   "adimlar": [
+    "Vista ampia a due riquadri",
+    "Anteprima affiancata",
+    "Correzione in blocco dei PDF scansionati"
+   ],
+   "ekran": "kitapcik",
+   "metin": "Quando prepari un fascicolo al computer, scegli le domande a sinistra e vedi subito l'anteprima a destra. Puoi anche correggere in blocco al computer i PDF che escono dallo scanner."
+  },
+  {
+   "id": "telefonsuz",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Istituti in cui non si usano smartphone",
+   "adimlar": [
+    "Correggi i fogli scansionati in PDF",
+    "Consegna i risultati a mano con la stampa cumulativa",
+    "Esamina l'analisi sulla lavagna interattiva, senza nomi"
+   ],
+   "ekran": "analiz",
+   "metin": "Nelle scuole militari, nell'accademia di polizia, negli istituti professionali di polizia e nelle scuole della gendarmeria gli studenti non usano lo smartphone. Tutto il lavoro di Netice si fa dal computer. Quando scegli il tipo di istituto in Dati dell’istituto, compaiono intestazioni pronte, gradi e nomi di gruppo come compagnia e plotone. Scansiona i fogli risposte con lo scanner dell'istituto in un PDF di più pagine: Netice sul computer legge ogni pagina come un foglio a sé. Stampa i risultati in un unico PDF con Stampa cumulativa documenti e consegnali a mano. Apri la schermata di analisi sulla lavagna interattiva con Windows o sul computer collegato alla lavagna, ed esamina con la classe il rendimento domanda per domanda, senza mostrare nomi. Non servono internet né un account: i dati restano sul computer dell'istituto."
+  },
+  {
+   "id": "yedek",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Backup e ripristino",
+   "adimlar": [
+    "Backup locale automatico ogni giorno",
+    "Backup / Ripristina",
+    "Se vuoi, Backup su Google Drive"
+   ],
+   "ekran": "k_yedek",
+   "hedef": null,
+   "metin": "I tuoi dati restano solo sul tuo dispositivo e non vengono inviati in internet. Netice fa da solo un backup ogni giorno. In Impostazioni puoi salvarlo come file con Backup e spostarlo su un altro dispositivo con Ripristina. Se vuoi, puoi fare il backup anche su Google Drive."
+  },
+  {
+   "id": "yazi_tipi",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Carattere e dimensione",
+   "adimlar": [
+    "68 caratteri pronti",
+    "Oltre 1.800 opzioni nella Biblioteca",
+    "Ingrandisci o riduci il testo sullo schermo"
+   ],
+   "ekran": "k_yazi_tipi",
+   "hedef": 0,
+   "metin": "Nella sezione Aspetto delle Impostazioni scegli il carattere dell'app e dei documenti. Ci sono sessantotto caratteri pronti; con il pulsante della biblioteca puoi cercarne e scaricarne più di milleottocento, divisi per lingua. L'impostazione Dimensione del testo ingrandisce i testi in tutte le schermate. Il Carattere dei documenti si applica a fascicoli, report e pagelle."
+  },
+  {
+   "id": "rozet",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Badge degli store sui documenti",
+   "adimlar": [
+    "Badge ufficiali degli store e codice QR",
+    "Scegli dove compaiono",
+    "Disattivabili con Pro"
+   ],
+   "ekran": "k_rozet",
+   "hedef": 0,
+   "metin": "In fondo a report, pagelle, fascicoli e fogli risposte creati da Netice ci sono i badge ufficiali degli store e un codice QR per scaricare l'app. I colleghi che vedono il documento possono scaricare Netice da lì. In Impostazioni, sezione Documenti, scegli dove compaiono, quali store, il codice QR e la dimensione del badge. Nella versione gratuita i badge restano attivi; con Netice Pro puoi disattivarli."
+  },
+  {
+   "id": "muzik",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Musica mentre lavori",
+   "adimlar": [
+    "Opere classiche libere da diritti",
+    "Le tue playlist",
+    "Trova e aggiungi musica libera da diritti"
+   ],
+   "ekran": "k_muzik",
+   "hedef": 0,
+   "metin": "Mentre lavori puoi ascoltare in sottofondo opere libere da diritti di grandi compositori. Apri Musica da Profilo, tocca un brano oppure avvia la riproduzione casuale. Con Nuova playlist crei le tue playlist; con Trova musica libera da diritti cerchi nuovi brani per tema e li aggiungi. La musica continua mentre ti muovi nell'app; la fermi dal piccolo lettore in basso. Alla prima riproduzione un brano si scarica sul dispositivo, poi suona anche senza internet."
+  },
+  {
+   "id": "sil",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Seleziona ed elimina verifiche",
+   "adimlar": [
+    "Seleziona ed elimina in Verifiche recenti",
+    "Tocca il cerchio di selezione o Seleziona tutto",
+    "Per sbaglio? Annulla entro 6 secondi"
+   ],
+   "ekran": "k_secildi",
+   "hedef": 0,
+   "metin": "Per eliminare le verifiche vecchie, nella sezione Verifiche recenti della pagina principale tocca Seleziona ed elimina. Nell'angolo di ogni scheda compare un cerchio di selezione: scegli quelle da eliminare e premi il cestino. Studenti e classi non vengono eliminati. La stessa selezione c'è anche negli elenchi degli studenti, nei fogli e nella Biblioteca. Se elimini qualcosa per sbaglio, tocca entro sei secondi il pulsante Annulla che compare in basso."
+  },
+  {
+   "id": "yardim",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Se ti blocchi: Aiuto",
+   "adimlar": [
+    "Guida all'uso e domande frequenti",
+    "Guide video capitolo per capitolo",
+    "Scarica la guida in PDF"
+   ],
+   "ekran": "13_yardim",
+   "hedef": 0,
+   "metin": "Se ti blocchi da qualche parte, apri Aiuto dal menu in basso. Lì trovi la guida all'uso passo passo, le domande frequenti con la ricerca, le guide video capitolo per capitolo e la guida in PDF da stampare. Se scarichi una volta le guide video, puoi guardarle anche senza internet. Nella sezione Report di esempio vedi esempi di tutti i report mostrati in questo corso."
+  },
+  {
+   "id": "b13",
+   "tur": "bolum",
+   "bolum": 13,
+   "metin": "Ultimo capitolo: Netice Pro."
+  },
+  {
+   "id": "pro",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "Gratis e Pro",
+   "adimlar": [
+    "Correzione, risultati ed Excel sempre gratis",
+    "Pro: tutti i report, pagelle, fascicoli A–H, backup su Drive",
+    "Pro + IA: più domande disponibili"
+   ],
+   "ekran": "k_pro",
+   "hedef": 0,
+   "metin": "Correggere i fogli, vedere i risultati ed esportarli in Excel è sempre gratis. Con Netice Pro si sbloccano tutti i report, le pagelle, i fascicoli dalla A alla H, il backup su Google Drive e ogni mese un numero di domande con l'IA. Con una nuova installazione puoi provare Pro gratis per un po'. Piani e prezzi aggiornati sono nella schermata Netice Pro in Profilo."
+  },
+  {
+   "id": "okul_paketi",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "Pacchetto scuola e dipartimento",
+   "adimlar": [
+    "Sconto da 5 insegnanti in su",
+    "Richiedi un preventivo per la tua scuola",
+    "Tutti Pro con il codice dell'istituto"
+   ],
+   "ekran": "k_okul",
+   "hedef": 1,
+   "metin": "Se cinque o più insegnanti della stessa scuola acquistano insieme, Pro costa meno per ciascuno. Nella schermata Pacchetto scuola e dipartimento inserisci i dati della scuola e il numero di insegnanti e chiedi un'offerta. Dopo l'approvazione la scuola riceve un codice istituto, e ogni insegnante lo inserisce nella propria app."
+  },
+  {
+   "id": "kapanis",
+   "tur": "kapanis",
+   "baslik": "Dal foglio al risultato, in pochi secondi.",
+   "faydalar": [
+    "Prepara",
+    "Correggi",
+    "Analizza",
+    "Crea report"
+   ],
+   "adres": "www.neticeoptik.com",
+   "eposta": "info@neticeoptik.com",
+   "magazalar": "Google Play · App Store · Microsoft Store · Mac App Store",
+   "metin": "Complimenti, hai completato Netice Akademi. Ora puoi preparare la tua verifica, correggere i fogli in pochi secondi, interpretare le analisi e condividere ogni tipo di report. Per qualsiasi domanda puoi scrivere a info chiocciola neticeoptik punto com oppure visitare il sito www punto neticeoptik punto com. Buon lavoro con le tue verifiche!"
+  }
+ ],
+ "album_baslik": "Album dei report",
+ "album_alt": "Le stampe complete di tutti i report creati da Netice con dati di esempio",
+ "album": [
+  [
+   "optik_form",
+   "Foglio risposte (con nome)"
+  ],
+  [
+   "kisa_quiz_formu",
+   "Modulo per quiz breve"
+  ],
+  [
+   "cevap_anahtari",
+   "Chiave di correzione"
+  ],
+  [
+   "soru_kitapcigi",
+   "Fascicolo di domande"
+  ],
+  [
+   "sinav_raporu",
+   "Report di analisi della verifica"
+  ],
+  [
+   "ogrenci_karnesi",
+   "Pagella studente"
+  ],
+  [
+   "degerlendirme_kagidi",
+   "Scheda di autovalutazione dello studente"
+  ],
+  [
+   "sonuc_etiketleri",
+   "Etichette risultati"
+  ],
+  [
+   "calisma_gruplari",
+   "Gruppi di studio"
+  ],
+  [
+   "sube_karsilastirmasi",
+   "Confronto classi"
+  ],
+  [
+   "genel_analiz",
+   "Analisi generale"
+  ],
+  [
+   "donem_sonu_raporu",
+   "Report di fine periodo"
+  ],
+  [
+   "donem_karnesi",
+   "Pagella del quadrimestre"
+  ],
+  [
+   "kazanim_takibi",
+   "Monitoraggio obiettivi"
+  ],
+  [
+   "devir_dosyasi",
+   "Fascicolo di passaggio dello studente"
+  ],
+  [
+   "isimli_cevap_kartlari",
+   "Schede risposta con nome"
+  ],
+  [
+   "cocuk_sinif_raporu",
+   "Report di classe per bambini"
+  ],
+  [
+   "cocuk_karnesi",
+   "Pagella per bambini"
+  ],
+  [
+   "tebrik_belgesi",
+   "Attestato di merito"
+  ]
+ ],
+ "sunum": {
+  "anlatim": "Spiegazione",
+  "icindekiler": "Indice",
+  "sayfa": "pagina",
+  "rapor_sayfa": "Album dei report, pagina",
+  "kapanis": "Conclusione",
+  "yt_baslik_etiket": "TITOLO",
+  "yt_aciklama_etiket": "DESCRIZIONE",
+  "yt_baslik": "Netice Akademi {0}: {1} | Corso per usare Netice",
+  "yt_giris": "Capitolo {0} di Netice Akademi: {1}.",
+  "yt_ogrenecekler": "In questo capitolo imparerai:",
+  "yt_konular": "Argomenti del capitolo:",
+  "yt_liste": "Netice Akademi è composta da {0} capitoli. Puoi guardare tutto il corso in ordine dalla playlist.",
+  "yt_indir": "Scarica Netice gratis: cerca \"Netice\" nell'App Store. Tutti i link per il download (Android, Windows, Mac): www.neticeoptik.com",
+  "yt_tanim": "Netice è un'app per leggere i fogli risposte, analizzare le verifiche e preparare pagelle e report. Non serve registrarsi e i tuoi dati restano sul tuo dispositivo.",
+  "yt_etiketler": "#Netice #LetturaOttica #AnalisiVerifiche #Docente #Scuola #FoglioRisposte #Pagella",
+  "yt_oku_beni": "NETICE AKADEMI · PACCHETTO PER IL CARICAMENTO SU YOUTUBE\n\nPer ogni capitolo ci sono un video (.mp4) e un file di testo (.txt) con lo stesso nome. Nel file di testo trovi già pronti il TITOLO e la DESCRIZIONE da incollare su YouTube.\n\nCome caricare:\n1. studio.youtube.com > Crea > Carica video; scegli i video in ordine, partendo dallo 01.\n2. Per ogni video incolla il titolo e la descrizione dal file .txt con lo stesso nome.\n3. Scegli \"No, non è destinato ai bambini\" (è pensato per i docenti).\n4. Crea una playlist e aggiungi i video in ordine.\n5. Se vuoi, come miniatura scegli il fotogramma di apertura del capitolo.",
+  "yt_tam": "Titolo, descrizione e minutaggio dei capitoli per il video completo (in un unico file):",
+  "yt_tam_aciklama": "Tutti i passaggi per chi non conosce affatto Netice: dall'aggiunta di una classe fino alle pagelle e ai report di fine periodo.",
+  "yt_dk": "{0} min"
+ },
+ "dil": "it",
+ "_kaynak_ozet": {
+  "kapak": "39e3431412",
+  "harita": "db7ba77f08",
+  "b1": "4b997d8117",
+  "kurulum": "ad207b697d",
+  "ana_sayfa": "05a497a4a1",
+  "kurum": "aff2e5ace8",
+  "resmi_baslik": "929003bf6a",
+  "not_sistemi": "2ca8039ca6",
+  "ayarlar": "bf0f4029e4",
+  "b2": "6c4a2c2a97",
+  "siniflar": "2491a1fffd",
+  "ogrenci_ekle": "2bada0ab7f",
+  "b3": "4331d898f0",
+  "yeni_sinav": "4257bd81a5",
+  "anahtar": "c1a1cdee41",
+  "sinav_ayar": "bd33222fdd",
+  "kitapcik_turu": "770e8b3838",
+  "b4": "6930e30195",
+  "kutuphane": "715956e99c",
+  "soru_yaz": "24d63b8e1e",
+  "soru_kes": "3bb5c16d1c",
+  "notlar": "77b3505428",
+  "klasor": "ffafcf0e3a",
+  "yz_soru": "dd8c583bdb",
+  "sihirbaz": "556e3c2aa5",
+  "zorluk_yuzde": "5387d7878a",
+  "kitapcik_kapak": "7df6253124",
+  "kitapcik_pdf": "d200c2d7a1",
+  "anahtar_pdf": "fe6f115567",
+  "logolar": "3fd1d42b2b",
+  "b5": "72bfa11932",
+  "form_yazdir": "29269f6775",
+  "toplu_form": "12aa924eec",
+  "optik_form": "dd3469aef4",
+  "kisa_quiz": "9d4ba6f337",
+  "sablon": "b2fa504c3b",
+  "b6": "f4d659f767",
+  "okut_dugme": "636e170ff0",
+  "okuma": "9edda310ee",
+  "okuma_ipucu": "790a2191ad",
+  "isaretli": "2c95e7b960",
+  "galeri_pdf": "467a84c114",
+  "toplu_okut": "b0e66dace7",
+  "telefondan_al": "6c8b0ab2bd",
+  "kontrol": "76f980219d",
+  "b7": "33354e59be",
+  "sonuclar": "52871240eb",
+  "analiz_ekran": "156ec6cb5f",
+  "analiz_masaustu": "32fc4d55a3",
+  "rapor_sayfalar": "cae2a3c2c9",
+  "rapor_s1": "11214135b5",
+  "rapor_s2": "432ac51ec5",
+  "rapor_s4": "e3b0e24cea",
+  "rapor_s5": "628d677c01",
+  "rapor_s6": "744cc6fb42",
+  "b8": "e80b824b36",
+  "ogrenci_ekran": "8e1c06153e",
+  "karne": "99bfea6f7f",
+  "toplu_belge": "93dc856ffa",
+  "veli": "41b1ca5bcd",
+  "sonuclarim": "5f74e94554",
+  "telefonsuz_sonuc": "4611d91039",
+  "degerlendirme": "c094aab4a7",
+  "etiketler": "2c80b11ce5",
+  "gruplar": "11f15c41d8",
+  "b9": "40dc1ce3ab",
+  "sube_ekran": "05d713e786",
+  "sube_pdf": "b24e7e77e3",
+  "genel_ekran": "9a391eb233",
+  "genel_pdf": "1ac3ac7d59",
+  "eokul": "8383959201",
+  "b10": "075aa9cbf1",
+  "donem_ekran": "ad44f90825",
+  "donem_pdf": "696eac8afb",
+  "donem_karne": "5c0377f4a0",
+  "kazanim_takip": "0358b6234e",
+  "devir": "4c1ba4442b",
+  "b11": "6052dfeac9",
+  "cocuk_sablon": "1563477203",
+  "cevap_kartlari": "de1e0e65a3",
+  "cocuk_sinif": "c1c1eefc24",
+  "cocuk_karne": "f3b9e48137",
+  "tebrik": "cbcf92b994",
+  "b12": "d6388fdb79",
+  "masaustu": "40dee4eb84",
+  "masaustu_kitapcik": "d0a8dda9df",
+  "telefonsuz": "791d3f3c82",
+  "yedek": "33e8440eb6",
+  "yazi_tipi": "99c3af39c2",
+  "rozet": "a255b0d353",
+  "muzik": "bfbb146606",
+  "sil": "befcbf5099",
+  "yardim": "daf948b7fe",
+  "b13": "1d4f447cd8",
+  "pro": "cd0215af30",
+  "okul_paketi": "514235922b",
+  "kapanis": "f496b6dcde"
+ },
+ "_genel_ozet": "3ace803976"
+}

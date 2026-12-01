@@ -1,16 +1,16 @@
 {
  "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
  "ad": "Netice Akademi",
- "alt_baslik": "Curso completo de uso",
+ "alt_baslik": "Formación de uso de principio a fin",
  "bolumler": [
   {
    "no": 1,
    "ad": "Primeros pasos",
    "simge": "start",
    "ogrenecekler": [
-    "Instalar Netice y abrirla por primera vez",
+    "Instalar Netice y primer inicio",
     "Conocer la pantalla de Inicio",
-    "Datos de la institución y sistema de calificación"
+    "Datos de la institución y sistema de notas"
    ]
   },
   {
@@ -19,8 +19,8 @@
    "simge": "classes",
    "ogrenecekler": [
     "Importar desde una lista de Excel, e-Okul o PDF",
-    "Agregar alumnos uno por uno",
-    "La importancia del número de alumno"
+    "Añadir alumnos uno por uno",
+    "La importancia del número escolar"
    ]
   },
   {
@@ -38,17 +38,17 @@
    "ad": "Banco de preguntas y cuadernillos",
    "simge": "library",
    "ogrenecekler": [
-    "Escribir preguntas, recortarlas de una página y ordenarlas en carpetas",
-    "Preguntas con IA a partir de tus apuntes",
+    "Escribir preguntas, recortarlas de una página y organizarlas en carpetas",
+    "Preguntas con IA a partir de apuntes de clase",
     "Cuadernillo con portada y clave de respuestas"
    ]
   },
   {
    "no": 5,
-   "ad": "Imprimir las hojas",
+   "ad": "Imprimir hojas",
    "simge": "print",
    "ogrenecekler": [
-    "Hoja de respuestas con nombre y en blanco",
+    "Hoja de respuestas con nombre y en lote",
     "Hoja de quiz corto",
     "Registrar la hoja de una editorial"
    ]
@@ -79,18 +79,18 @@
    "simge": "parents",
    "ogrenecekler": [
     "Boletín del alumno y progreso",
-    "Impresión de documentos en lote",
+    "Impresión masiva de documentos",
     "Envío a las familias y grupos de estudio"
    ]
   },
   {
    "no": 9,
-   "ad": "Análisis de la clase y del centro",
+   "ad": "Análisis de clase y de centro",
    "simge": "compare",
    "ogrenecekler": [
     "Comparar grupos",
     "Análisis general del centro",
-    "Listas de notas para Excel"
+    "Listas de e-Okul y Excel"
    ]
   },
   {
@@ -100,27 +100,27 @@
    "ogrenecekler": [
     "Hoja de notas de fin de trimestre",
     "Informe de objetivos del trimestre",
-    "Seguimiento de objetivos y archivo de traspaso"
+    "Seguimiento de objetivos y expediente de traspaso"
    ]
   },
   {
    "no": 11,
-   "ad": "Pensado para niños de primaria",
+   "ad": "Infantil para primaria",
    "simge": "booklet",
    "ogrenecekler": [
-    "Cuadernillo a color y tarjeta de respuestas",
-    "Boletín infantil e informe de la clase",
-    "Diploma de logro"
+    "Cuadernillo y tarjeta de respuestas a color",
+    "Boletín infantil e informe de grupo",
+    "Certificado de logro"
    ]
   },
   {
    "no": 12,
-   "ad": "La computadora y tus datos",
+   "ad": "Tu computadora y tus datos",
    "simge": "data",
    "ogrenecekler": [
     "Programa para Windows y Mac",
-    "Copia de seguridad, fuentes y música",
-    "Eliminar, corregir y privacidad"
+    "Copia de seguridad, tipografía y música",
+    "Borrado, corrección y privacidad"
    ]
   },
   {
@@ -428,15 +428,15 @@
    "id": "yz_soru",
    "tur": "ekran",
    "bolum": 4,
-   "baslik": "Preguntas con IA a partir de sus apuntes",
+   "baslik": "Preguntas con IA a partir de apuntes de clase",
    "adimlar": [
-    "Abra una nota, Generar preguntas de una nota",
+    "Abra una nota: Generar preguntas de una nota",
     "Número de preguntas, opciones y dificultad",
     "Revise y añada al banco las que le gusten"
    ],
    "ekran": "k_yz_soru",
    "hedef": 1,
-   "metin": "Abra una nota y toque Generar preguntas de una nota. Elija el número de preguntas, el número de opciones y la dificultad. La IA propone preguntas, respuestas correctas y soluciones breves. Revise cada pregunta, corríjala si hace falta y añada al banco las que le gusten con un solo toque. Esta función usa internet."
+   "metin": "Abra una nota y toque Generar preguntas de una nota. Elija el número de preguntas, el número de opciones y la dificultad. La IA propone preguntas, respuestas correctas y soluciones breves. Junto a cada pregunta se indica de qué sección y de qué oración de la nota proviene. Revise cada pregunta, corríjala si hace falta y añada las que le gusten al banco con un solo toque. Esta función usa internet."
   },
   {
    "id": "sihirbaz",
@@ -520,7 +520,7 @@
     {
      "bul": "Pregunta",
      "h": 0.09,
-     "not": "Distribución de dificultad y de opciones"
+     "not": "Distribución de dificultad y opciones"
     },
     {
      "bul": "PREGUNTAS POR TEMA",
@@ -533,7 +533,7 @@
      "not": "Respuesta, dificultad y tema de cada pregunta"
     }
    ],
-   "metin": "Junto con el cuadernillo recibe también una clave de respuestas detallada, como copia para el docente. En una sola página ve la distribución de dificultad, el equilibrio de las opciones, el reparto de preguntas por tema, y la respuesta correcta, la dificultad y el tema de cada pregunta. Al tocar Crear examen, esta clave pasa al examen automáticamente."
+   "metin": "Junto con el cuadernillo se genera también una clave de respuestas detallada como copia para el docente. En una sola página verá la distribución de dificultad y el equilibrio de las opciones, la distribución de las preguntas por tema, y la respuesta correcta, la dificultad y el tema de cada pregunta. Si generó las preguntas a partir de apuntes de clase, en el paso Anexos del asistente de cuadernillos puede mostrar también el origen de cada pregunta en la clave: el nombre de la nota, la sección y la oración en la que se basa la pregunta. Cuando toque Crear examen, esta clave se incluye en el examen automáticamente."
   },
   {
    "id": "logolar",
@@ -820,13 +820,13 @@
    "bolum": 6,
    "baslik": "Revisión y corrección",
    "adimlar": [
-    "Toca al alumno en Resultados",
-    "Corrige la pregunta con aviso amarillo",
-    "Vuelve a escanear con Eliminar esta lectura"
+    "Toque un alumno en Resultados",
+    "Corrija la pregunta con aviso amarillo",
+    "Vuelva a escanear con Eliminar esta lectura"
    ],
    "ekran": "k_okuma_sil",
    "hedef": 0,
-   "metin": "En la lista de resultados, toca a un alumno para ver las respuestas leídas. Las preguntas con dos opciones marcadas o muy tenues aparecen con un aviso amarillo; tócalas para corregirlas. Si el número de una hoja no coincide, eliges al alumno en la lista. Con Eliminar esta lectura puedes borrar la hoja y escanearla de nuevo."
+   "metin": "Al tocar un alumno en la lista de resultados, verá las respuestas leídas. Las preguntas con dos opciones marcadas o con marcas muy tenues aparecen con un aviso amarillo; tóquelas para corregirlas. Aunque el número de alumno esté escrito con ceros a la izquierda en la lista, la hoja se asigna al alumno correcto. Si aun así alguna hoja no coincide, elija al alumno en la lista. Con Eliminar esta lectura puede borrar la hoja y volver a escanearla."
   },
   {
    "id": "b7",
@@ -1669,15 +1669,15 @@
    "id": "yardim",
    "tur": "ekran",
    "bolum": 12,
-   "baslik": "Si se atora: Ayuda",
+   "baslik": "Si se atasca: Ayuda",
    "adimlar": [
     "Guía de uso y preguntas frecuentes",
-    "Videotutoriales por capítulo",
+    "Guías en vídeo por capítulos",
     "Descargar la guía en PDF"
    ],
    "ekran": "13_yardim",
    "hedef": 0,
-   "metin": "Si se atora en algún paso, abra Ayuda en el menú inferior. Ahí están la guía de uso paso a paso, preguntas frecuentes con buscador, videotutoriales por capítulo y la guía en PDF para imprimir. En Informes de ejemplo también puede ver ejemplos de todos los informes que vio en este curso."
+   "metin": "Si se atasca en algún punto, abra Ayuda en el menú inferior. Ahí encontrará la guía de uso paso a paso, preguntas frecuentes con buscador, guías en vídeo por capítulos y una guía en PDF para imprimir. Si descarga las guías en vídeo una vez, podrá verlas también sin internet. En la sección Informes de ejemplo puede ver ejemplos de todos los informes que vio en esta formación."
   },
   {
    "id": "b13",
@@ -1730,7 +1730,7 @@
   }
  ],
  "album_baslik": "Álbum de informes",
- "album_alt": "Todos los informes de Netice completos, hechos con datos de ejemplo",
+ "album_alt": "Todos los informes completos que Netice genera con datos de ejemplo",
  "album": [
   [
    "optik_form",
@@ -1806,14 +1806,29 @@
   ],
   [
    "tebrik_belgesi",
-   "Diploma de rendimiento"
+   "Certificado de logro"
   ]
  ],
  "sunum": {
   "anlatim": "Narración",
-  "icindekiler": "Contenido",
+  "icindekiler": "Índice",
   "sayfa": "página",
-  "rapor_sayfa": "Álbum de informes, página"
+  "rapor_sayfa": "Álbum de informes, página",
+  "kapanis": "Cierre",
+  "yt_baslik_etiket": "TÍTULO",
+  "yt_aciklama_etiket": "DESCRIPCIÓN",
+  "yt_baslik": "Netice Akademi {0}: {1} | Curso de uso de Netice",
+  "yt_giris": "Capítulo {0} de Netice Akademi: {1}.",
+  "yt_ogrenecekler": "En este capítulo aprenderás:",
+  "yt_konular": "Temas del capítulo:",
+  "yt_liste": "Netice Akademi tiene {0} capítulos. Puedes ver todo el curso en orden desde la lista de reproducción.",
+  "yt_indir": "Descarga Netice gratis: escribe \"Netice\" en la App Store. Todos los enlaces de descarga (Android, Windows, Mac): www.neticeoptik.com",
+  "yt_tanim": "Netice es una app para leer hojas de respuestas, analizar exámenes y preparar boletines e informes. No necesitas registrarte y tus datos se quedan en tu dispositivo.",
+  "yt_etiketler": "#Netice #LecturaÓptica #AnálisisDeExámenes #Docente #Educación #HojaDeRespuestas #Boletín",
+  "yt_oku_beni": "NETICE AKADEMI · PAQUETE PARA SUBIR A YOUTUBE\n\nPara cada capítulo hay un video (.mp4) y un archivo de texto (.txt) con el mismo nombre. En el archivo de texto ya están listos el TÍTULO y la DESCRIPCIÓN para pegar en YouTube.\n\nPasos para subir:\n1. studio.youtube.com > Crear > Subir videos; selecciona los videos en orden, empezando por el 01.\n2. Para cada video, pega el título y la descripción del archivo .txt con el mismo nombre.\n3. Selecciona \"No, no es contenido creado para niños\" (está dirigido a docentes).\n4. Crea una lista de reproducción y agrega los videos en orden.\n5. Si quieres, elige como miniatura la imagen de apertura del capítulo.",
+  "yt_tam": "Título, descripción y marcas de tiempo de los capítulos para el video completo (en una sola parte):",
+  "yt_tam_aciklama": "Cada paso, desde agregar un grupo hasta los boletines y los informes de fin de periodo, para quien nunca ha usado Netice.",
+  "yt_dk": "{0} min"
  },
  "dil": "es",
  "_kaynak_ozet": {
@@ -1840,12 +1855,12 @@
   "soru_kes": "3bb5c16d1c",
   "notlar": "77b3505428",
   "klasor": "ffafcf0e3a",
-  "yz_soru": "8ef22c1618",
+  "yz_soru": "dd8c583bdb",
   "sihirbaz": "556e3c2aa5",
   "zorluk_yuzde": "5387d7878a",
   "kitapcik_kapak": "7df6253124",
   "kitapcik_pdf": "d200c2d7a1",
-  "anahtar_pdf": "eccf5723f6",
+  "anahtar_pdf": "fe6f115567",
   "logolar": "3fd1d42b2b",
   "b5": "72bfa11932",
   "form_yazdir": "29269f6775",
@@ -1861,7 +1876,7 @@
   "galeri_pdf": "467a84c114",
   "toplu_okut": "b0e66dace7",
   "telefondan_al": "6c8b0ab2bd",
-  "kontrol": "d8bd859147",
+  "kontrol": "76f980219d",
   "b7": "33354e59be",
   "sonuclar": "52871240eb",
   "analiz_ekran": "156ec6cb5f",
@@ -1909,11 +1924,11 @@
   "rozet": "a255b0d353",
   "muzik": "bfbb146606",
   "sil": "befcbf5099",
-  "yardim": "ed55ce7429",
+  "yardim": "daf948b7fe",
   "b13": "1d4f447cd8",
   "pro": "cd0215af30",
   "okul_paketi": "514235922b",
   "kapanis": "f496b6dcde"
  },
- "_genel_ozet": "310ae44c1f"
+ "_genel_ozet": "3ace803976"
 }

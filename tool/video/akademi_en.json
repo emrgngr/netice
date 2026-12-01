@@ -1,7 +1,7 @@
 {
  "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
  "ad": "Netice Akademi",
- "alt_baslik": "A complete training, start to finish",
+ "alt_baslik": "The complete training, start to finish",
  "bolumler": [
   {
    "no": 1,
@@ -9,7 +9,7 @@
    "simge": "start",
    "ogrenecekler": [
     "Installing Netice and first launch",
-    "Getting to know Home",
+    "Getting to know the Home screen",
     "Institution details and grading system"
    ]
   },
@@ -18,18 +18,18 @@
    "ad": "Classes and students",
    "simge": "classes",
    "ogrenecekler": [
-    "Importing from an Excel, e-Okul or PDF list",
+    "Importing from Excel, e-Okul or a PDF list",
     "Adding students one by one",
     "Why the school number matters"
    ]
   },
   {
    "no": 3,
-   "ad": "Creating an exam",
+   "ad": "Creating exams",
    "simge": "exam",
    "ogrenecekler": [
     "New exam and answer key",
-    "Scoring and wrong-answer penalties",
+    "Scoring and wrong-answer penalty",
     "Open-ended questions and booklet versions"
    ]
   },
@@ -39,8 +39,8 @@
    "simge": "library",
    "ogrenecekler": [
     "Writing questions, cropping from pages, organizing in folders",
-    "Questions from your lesson notes with AI",
-    "Booklet with cover and answer key"
+    "AI questions from your lesson notes",
+    "Booklets with a cover page, and the answer key"
    ]
   },
   {
@@ -48,9 +48,9 @@
    "ad": "Printing forms",
    "simge": "print",
    "ogrenecekler": [
-    "Named and blank answer sheets",
+    "Named and bulk bubble sheets",
     "Short quiz form",
-    "Setting up a publisher's form"
+    "Adding a publisher's form"
    ]
   },
   {
@@ -60,7 +60,7 @@
    "ogrenecekler": [
     "Serial scanning with the camera",
     "Scanning all classes together",
-    "Scanning with your phone and sending to your computer"
+    "Scanning by phone and sending to the computer"
    ]
   },
   {
@@ -79,7 +79,7 @@
    "simge": "parents",
    "ogrenecekler": [
     "Student report card and progress",
-    "Printing documents in bulk",
+    "Bulk document printing",
     "Sending to parents and study groups"
    ]
   },
@@ -90,17 +90,17 @@
    "ogrenecekler": [
     "Class comparison",
     "School-wide analysis",
-    "Grade lists for Excel"
+    "e-Okul and Excel lists"
    ]
   },
   {
    "no": 10,
-   "ad": "End of term and year",
+   "ad": "End of term and end of year",
    "simge": "term",
    "ogrenecekler": [
     "End-of-term grade sheet",
     "Term outcome report card",
-    "Outcome tracking and handover file"
+    "Outcome tracking and transfer file"
    ]
   },
   {
@@ -120,7 +120,7 @@
    "ogrenecekler": [
     "Windows and Mac app",
     "Backup, fonts and music",
-    "Deleting, editing and privacy"
+    "Deleting, fixing and privacy"
    ]
   },
   {
@@ -436,7 +436,7 @@
    ],
    "ekran": "k_yz_soru",
    "hedef": 1,
-   "metin": "Open a note and tap Generate questions from a note. Choose the number of questions, the number of options and the difficulty. The AI suggests questions, correct answers and short solutions. Check each question, fix it if needed, and add the ones you like to your bank with one tap. This feature needs an internet connection."
+   "metin": "Open a note and tap Generate questions from a note. Choose the number of questions, the number of options and the difficulty. The AI suggests questions, correct answers and short solutions. Next to each question, you'll also see which section and which sentence of the note it came from. Check every question, fix it if needed, and add the ones you like to the question bank with a single tap. This feature uses the internet."
   },
   {
    "id": "sihirbaz",
@@ -520,20 +520,20 @@
     {
      "bul": "Question",
      "h": 0.09,
-     "not": "Difficulty and answer option spread"
+     "not": "Difficulty and answer option balance"
     },
     {
      "bul": "QUESTIONS BY TOPIC",
      "h": 0.14,
-     "not": "Question distribution by topic"
+     "not": "Questions by topic"
     },
     {
      "bul": "No.",
      "h": 0.28,
-     "not": "Answer, difficulty and topic for every question"
+     "not": "Each question's answer, difficulty and topic"
     }
    ],
-   "metin": "The booklet also comes with a detailed answer key as the teacher's copy. On a single page you see the difficulty mix, the balance of answer options, how the questions spread across topics, and each question's correct answer, difficulty and topic. When you tap Create exam, this key goes into the exam automatically."
+   "metin": "The booklet also comes with a detailed answer key as the teacher's copy. On a single page, you see the difficulty mix, how balanced the answer options are, how the questions are spread across topics, and each question's correct answer, difficulty and topic. If you generated the questions from a lesson note, you can also show each question's source in the key. Just turn it on in the Appendices step of the Booklet wizard. The key then shows the note's name, the section and the sentence the question is based on. When you tap Create exam, this key goes into the exam automatically."
   },
   {
    "id": "logolar",
@@ -826,7 +826,7 @@
    ],
    "ekran": "k_okuma_sil",
    "hedef": 0,
-   "metin": "Tap a student in the results list to see their scanned answers. Questions with two choices marked or very faint marks show a yellow warning. Tap to fix them. If a sheet's number doesn't match anyone, you pick the student from the list. You can use Delete this scan to remove the sheet and scan it again."
+   "metin": "Tap a student in the results list to see the answers that were read. Questions with two options marked, or with very faint marks, show a yellow warning. Tap them to fix them. Even if a student number is written with a leading zero in the list, the sheet still matches the right student. If a sheet still doesn't match anyone, just pick the student from the list. With Delete this scan, you can delete the sheet and scan it again."
   },
   {
    "id": "b7",
@@ -1677,7 +1677,7 @@
    ],
    "ekran": "13_yardim",
    "hedef": 0,
-   "metin": "If you get stuck, open Help from the menu at the bottom. You'll find a step-by-step user guide, searchable frequently asked questions, video guides for each chapter and a printable PDF guide. In Sample reports, you can see examples of all the reports shown in this training."
+   "metin": "If you get stuck, open Help from the menu at the bottom. There you'll find a step-by-step user guide, searchable frequently asked questions, video guides for each chapter and a printable PDF guide. Once you download the video guides, you can watch them without the internet. In the Sample reports section, you can also see examples of all the reports shown in this training."
   },
   {
    "id": "b13",
@@ -1730,7 +1730,7 @@
   }
  ],
  "album_baslik": "Report album",
- "album_alt": "Full output of every report Netice creates, using sample data",
+ "album_alt": "Full printouts of every report Netice creates, using sample data",
  "album": [
   [
    "optik_form",
@@ -1806,14 +1806,29 @@
   ],
   [
    "tebrik_belgesi",
-   "Certificate of success"
+   "Certificate of achievement"
   ]
  ],
  "sunum": {
   "anlatim": "Narration",
   "icindekiler": "Contents",
   "sayfa": "page",
-  "rapor_sayfa": "Report album, page"
+  "rapor_sayfa": "Report album, page",
+  "kapanis": "Closing",
+  "yt_baslik_etiket": "TITLE",
+  "yt_aciklama_etiket": "DESCRIPTION",
+  "yt_baslik": "Netice Akademi {0}: {1} | How to Use Netice",
+  "yt_giris": "Netice Akademi, part {0}: {1}.",
+  "yt_ogrenecekler": "In this part you will learn:",
+  "yt_konular": "Topics in this part:",
+  "yt_liste": "Netice Akademi has {0} parts. You can watch the whole course in order from the playlist.",
+  "yt_indir": "Download Netice for free: search for \"Netice\" on the App Store. All download links (Android, Windows, Mac): www.neticeoptik.com",
+  "yt_tanim": "Netice is an app for scanning answer sheets, analyzing exams and preparing report cards and reports. No sign-up needed. Your data stays on your device.",
+  "yt_etiketler": "#Netice #OMR #ExamAnalysis #Teacher #Education #AnswerSheet #ReportCard",
+  "yt_oku_beni": "NETICE AKADEMI · YOUTUBE UPLOAD PACKAGE\n\nEach part has a video (.mp4) and a text (.txt) file with the same name. The text file has the TITLE and DESCRIPTION ready to paste into YouTube.\n\nUpload steps:\n1. studio.youtube.com > Create > Upload videos; select the videos in order, starting with 01.\n2. For each video, paste the title and description from the .txt file with the same name.\n3. Choose \"No, it's not made for kids\" (it's for teachers).\n4. Create a playlist and add the videos in order.\n5. If you like, choose the part's opening frame as the thumbnail.",
+  "yt_tam": "Title, description and chapter timestamps for the full (single) video:",
+  "yt_tam_aciklama": "Every step for someone new to Netice, from adding a class to report cards and end-of-term reports.",
+  "yt_dk": "{0} min"
  },
  "dil": "en",
  "_kaynak_ozet": {
@@ -1840,12 +1855,12 @@
   "soru_kes": "3bb5c16d1c",
   "notlar": "77b3505428",
   "klasor": "ffafcf0e3a",
-  "yz_soru": "8ef22c1618",
+  "yz_soru": "dd8c583bdb",
   "sihirbaz": "556e3c2aa5",
   "zorluk_yuzde": "5387d7878a",
   "kitapcik_kapak": "7df6253124",
   "kitapcik_pdf": "d200c2d7a1",
-  "anahtar_pdf": "eccf5723f6",
+  "anahtar_pdf": "fe6f115567",
   "logolar": "3fd1d42b2b",
   "b5": "72bfa11932",
   "form_yazdir": "29269f6775",
@@ -1861,7 +1876,7 @@
   "galeri_pdf": "467a84c114",
   "toplu_okut": "b0e66dace7",
   "telefondan_al": "6c8b0ab2bd",
-  "kontrol": "d8bd859147",
+  "kontrol": "76f980219d",
   "b7": "33354e59be",
   "sonuclar": "52871240eb",
   "analiz_ekran": "156ec6cb5f",
@@ -1909,11 +1924,11 @@
   "rozet": "a255b0d353",
   "muzik": "bfbb146606",
   "sil": "befcbf5099",
-  "yardim": "ed55ce7429",
+  "yardim": "daf948b7fe",
   "b13": "1d4f447cd8",
   "pro": "cd0215af30",
   "okul_paketi": "514235922b",
   "kapanis": "f496b6dcde"
  },
- "_genel_ozet": "310ae44c1f"
+ "_genel_ozet": "3ace803976"
 }

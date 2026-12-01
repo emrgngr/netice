@@ -1,0 +1,1934 @@
+{
+ "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
+ "ad": "Netice Akademi",
+ "alt_baslik": "Pelatihan penggunaan dari awal sampai akhir",
+ "bolumler": [
+  {
+   "no": 1,
+   "ad": "Memulai",
+   "simge": "start",
+   "ogrenecekler": [
+    "Memasang Netice dan membukanya pertama kali",
+    "Mengenal Beranda",
+    "Data lembaga dan sistem nilai"
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Kelas dan siswa",
+   "simge": "classes",
+   "ogrenecekler": [
+    "Impor dari daftar Excel, e-Okul, atau PDF",
+    "Menambah siswa satu per satu",
+    "Pentingnya nomor induk"
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Membuat ujian",
+   "simge": "exam",
+   "ogrenecekler": [
+    "Ujian baru dan kunci jawaban",
+    "Penilaian dan pengurangan nilai jawaban salah",
+    "Soal terbuka dan jenis buklet"
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Bank soal dan buklet",
+   "simge": "library",
+   "ogrenecekler": [
+    "Menulis soal, memotong dari halaman, menyimpan dalam folder",
+    "Soal dari catatan pelajaran dengan AI",
+    "Buklet bersampul dan kunci jawaban"
+   ]
+  },
+  {
+   "no": 5,
+   "ad": "Mencetak formulir",
+   "simge": "print",
+   "ogrenecekler": [
+    "Lembar jawaban bernama dan massal",
+    "Formulir kuis singkat",
+    "Mengenalkan formulir penerbit"
+   ]
+  },
+  {
+   "no": 6,
+   "ad": "Memindai lembar jawaban",
+   "simge": "scan",
+   "ogrenecekler": [
+    "Pemindaian beruntun dengan kamera",
+    "Memindai semua kelas sekaligus",
+    "Memindai dengan telepon lalu mengirim ke komputer"
+   ]
+  },
+  {
+   "no": 7,
+   "ad": "Hasil dan analisis ujian",
+   "simge": "report",
+   "ogrenecekler": [
+    "Daftar hasil dan layar analisis",
+    "Laporan ujian enam halaman",
+    "Analisis butir soal dan rencana tindak lanjut"
+   ]
+  },
+  {
+   "no": 8,
+   "ad": "Laporan siswa dan orang tua",
+   "simge": "parents",
+   "ogrenecekler": [
+    "Rapor siswa dan perkembangan",
+    "Cetak dokumen massal",
+    "Mengirim ke orang tua dan kelompok belajar"
+   ]
+  },
+  {
+   "no": 9,
+   "ad": "Analisis kelas dan sekolah",
+   "simge": "compare",
+   "ogrenecekler": [
+    "Perbandingan kelas",
+    "Analisis umum sekolah",
+    "Daftar e-Okul dan Excel"
+   ]
+  },
+  {
+   "no": 10,
+   "ad": "Akhir semester dan akhir tahun",
+   "simge": "term",
+   "ogrenecekler": [
+    "Daftar nilai akhir semester",
+    "Rapor capaian semester",
+    "Pemantauan tujuan pembelajaran dan berkas serah terima"
+   ]
+  },
+  {
+   "no": 11,
+   "ad": "Ramah anak untuk SD",
+   "simge": "booklet",
+   "ogrenecekler": [
+    "Buklet berwarna dan kartu jawaban",
+    "Rapor anak dan laporan kelas",
+    "Sertifikat keberhasilan"
+   ]
+  },
+  {
+   "no": 12,
+   "ad": "Komputer dan data Anda",
+   "simge": "data",
+   "ogrenecekler": [
+    "Program untuk Windows dan Mac",
+    "Cadangan, font, dan musik",
+    "Menghapus, mengoreksi, dan privasi"
+   ]
+  },
+  {
+   "no": 13,
+   "ad": "Netice Pro",
+   "simge": "pro",
+   "ogrenecekler": [
+    "Perbedaan Gratis dan Pro",
+    "Paket dan paket sekolah"
+   ]
+  }
+ ],
+ "sahneler": [
+  {
+   "id": "kapak",
+   "tur": "kapak",
+   "metin": "Selamat datang di Netice Akademi. Di akhir pelatihan ini, Anda bisa memakai Netice dari awal sampai akhir, meskipun belum pernah mengenalnya. Mulai dari menambahkan kelas dan menyiapkan ujian, sampai memindai lembar jawaban, membuat rapor, dan laporan akhir semester."
+  },
+  {
+   "id": "harita",
+   "tur": "harita",
+   "baslik": "Pelatihan ini berisi 13 bagian",
+   "metin": "Pelatihan ini terdiri dari tiga belas bagian. Setiap bagian membahas satu pekerjaan dan menampilkan layar serta hasil laporan yang sebenarnya. Dalam contoh, kita akan memakai kelas sembilan A dari SMA Contoh Netice dan ujian Fisika. Anda juga bisa menonton bagian yang Anda butuhkan saja."
+  },
+  {
+   "id": "b1",
+   "tur": "bolum",
+   "bolum": 1,
+   "metin": "Bagian pertama: Memulai. Kita akan memasang Netice, mengenal Beranda, dan mengisi data lembaga Anda."
+  },
+  {
+   "id": "kurulum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Unduh Netice dan buka",
+   "adimlar": [
+    "Ketik \"Netice\" di Google Play, App Store, atau Microsoft Store",
+    "Tidak perlu daftar atau akun",
+    "Saat pertama dibuka, lihat perkenalan singkat lalu ketuk Lanjutkan"
+   ],
+   "ekran": "01_tanitim",
+   "hedef": 0,
+   "metin": "Unduh Netice secara gratis di ponsel dari Google Play atau App Store, dan di komputer dari Microsoft Store atau Mac App Store. Anda tidak perlu mendaftar atau membuat akun. Data Anda hanya tersimpan di perangkat Anda sendiri. Saat pertama kali dibuka, Anda akan melihat perkenalan singkat. Ketuk Lanjutkan."
+  },
+  {
+   "id": "ana_sayfa",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Beranda: semuanya hanya satu ketukan",
+   "adimlar": [
+    "Kotak pencarian di atas: menemukan semua fitur",
+    "Tombol besar Pindai di tengah",
+    "Di bawah: Beranda, Kelas, Pustaka, Profil, Pengaturan"
+   ],
+   "ekran": "02_ana",
+   "hedef": 1,
+   "metin": "Ini Beranda. Cukup ketik yang Anda cari di kotak pencarian paling atas. Bisa nama siswa, ujian, atau nama fitur. Tombol hijau besar Pindai di tengah untuk mulai memindai lembar jawaban. Lewat menu paling bawah, Anda bisa pindah ke Kelas, Pustaka, Profil, dan Pengaturan."
+  },
+  {
+   "id": "kurum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Isi data lembaga satu kali",
+   "adimlar": [
+    "Di Pengaturan, buka Data lembaga",
+    "Pilih jenis lembaga: sekolah, universitas, Akademi kepolisian, kursus…",
+    "Provinsi, kabupaten, nama sekolah, mata pelajaran, dan data guru"
+   ],
+   "ekran": "11_kurum",
+   "hedef": 1,
+   "metin": "Di Pengaturan, buka Data lembaga. Pilih jenis lembaga, bisa sekolah, universitas, Akademi kepolisian, sekolah militer, atau lembaga kursus. Tulis provinsi, kabupaten, nama sekolah, mata pelajaran, nama guru, dan kepala sekolah satu kali saja. Di bagian bawah, Anda langsung melihat tampilan kop surat resminya."
+  },
+  {
+   "id": "resmi_baslik",
+   "tur": "belge",
+   "bolum": 1,
+   "baslik": "Kop resmi dan tanda tangan di setiap laporan",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.02,
+      0.92,
+      0.13
+     ],
+     "not": "Kop surat resmi"
+    },
+    {
+     "kutu": [
+      0.08,
+      0.82,
+      0.92,
+      0.93
+     ],
+     "not": "Kolom tanda tangan guru dan kepala sekolah"
+    }
+   ],
+   "metin": "Data ini otomatis masuk ke semua laporan. Setiap dokumen diawali kop resmi lembaga Anda, dan diakhiri kolom tanda tangan untuk guru dan kepala sekolah. Anda cukup mencetak laporan lalu menandatanganinya."
+  },
+  {
+   "id": "not_sistemi",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Pilih sistem penilaian Anda",
+   "adimlar": [
+    "Di Pengaturan, buka Sistem penilaian",
+    "Pilih sistem siap pakai atau buat sendiri",
+    "Rapor dan laporan disusun dengan tingkat ini"
+   ],
+   "ekran": "k_not_sistemi",
+   "hedef": 1,
+   "metin": "Di bagian Sistem penilaian pada Pengaturan, pilih sistem siap pakai yang sesuai dengan negara Anda. Untuk Turki, sudah tersedia tingkat Sangat baik, Baik, Sedang, Lulus, dan Tidak lulus. Jika lembaga Anda memakai sistem lain, Anda bisa menulis sendiri nama tingkat dan batas bawahnya."
+  },
+  {
+   "id": "ayarlar",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Bahasa, tampilan, dan suara",
+   "adimlar": [
+    "Bahasa aplikasi dari 15 bahasa",
+    "Mode gelap dan terang",
+    "Suara pindai dan getar"
+   ],
+   "ekran": "12_ayarlar",
+   "hedef": 0,
+   "metin": "Di Pengaturan, Anda bisa mengganti bahasa aplikasi dari lima belas bahasa, memilih tampilan gelap atau terang, serta menyalakan atau mematikan suara dan getar saat lembar jawaban terbaca. Saat pertama dibuka, aplikasi menampilkan contoh kelas dan ujian. Sebelum memakai data Anda sendiri, bersihkan dengan Hapus data contoh di Pengaturan."
+  },
+  {
+   "id": "b2",
+   "tur": "bolum",
+   "bolum": 2,
+   "metin": "Bagian kedua: Kelas dan siswa. Kita akan memasukkan daftar siswa Anda ke aplikasi dalam beberapa detik."
+  },
+  {
+   "id": "siniflar",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Impor daftar siswa",
+   "adimlar": [
+    "Buka tab Kelas di bawah",
+    "Ketuk Impor Excel / PDF",
+    "Cukup kolom No. Siswa, Nama depan, Nama belakang, Kelas"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 0,
+   "metin": "Buka tab Kelas di bawah, lalu ketuk Impor Excel atau PDF. Bisa daftar dari e-Okul, file Excel Anda sendiri, atau PDF. Cukup ada kolom nomor induk, nama depan, nama belakang, dan kelas. Meskipun semua kelas ada dalam satu file, Netice akan memisahkannya sendiri per rombel."
+  },
+  {
+   "id": "ogrenci_ekle",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Tambah satu per satu dan edit",
+   "adimlar": [
+    "Tulis nama dan nomor lewat Tambah siswa",
+    "Ketuk pensil untuk memperbaiki",
+    "Jika nomor induk benar, lembar jawaban otomatis cocok"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 1,
+   "metin": "Untuk menambah satu siswa, ketuk Tambah siswa, lalu tulis nama dan nomor induknya. Dengan ikon pensil di sampingnya, Anda bisa memperbaiki data. Nomor induk harus benar. Saat siswa mengisi nomornya di lembar jawaban, lembarnya otomatis dicocokkan dengan siswa yang tepat."
+  },
+  {
+   "id": "b3",
+   "tur": "bolum",
+   "bolum": 3,
+   "metin": "Bagian ketiga: Membuat ujian. Kita akan menyiapkan ujian, kunci jawaban, dan aturan penilaian dalam beberapa menit."
+  },
+  {
+   "id": "yeni_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Ujian baru",
+   "adimlar": [
+    "Di Beranda, ketuk Ujian baru",
+    "Nama, kelas, tanggal, dan jam",
+    "Jumlah soal dan jumlah pilihan (4 atau 5)",
+    "Simpan ujian"
+   ],
+   "ekran": "04_yeni_sinav",
+   "hedef": 0,
+   "metin": "Di Beranda, ketuk Ujian baru. Tulis nama ujian, pilih kelas, lalu tentukan tanggal dan jam. Atur jumlah soal dengan menggeser atau dengan tombol tambah dan kurang, pilih empat atau lima pilihan jawaban, lalu tekan Simpan ujian. Satu ujian yang sama bisa dibuka untuk beberapa rombel sekaligus."
+  },
+  {
+   "id": "anahtar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Masukkan kunci jawaban",
+   "adimlar": [
+    "Ketuk jawaban benar untuk setiap soal",
+    "Atau pindai formulir kunci yang sudah diisi dari foto",
+    "Anda bisa menulis kompetensi dan nilai per soal"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": 0,
+   "metin": "Masukkan kunci jawaban dengan mengetuk pilihan jawaban. Bisa juga isi formulir kunci jawaban kosong dengan tangan, lalu foto. Netice akan membaca kuncinya sendiri. Jika Anda menulis kompetensi atau nama materi untuk setiap soal, laporan akan menampilkan hasil per materi."
+  },
+  {
+   "id": "sinav_ayar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Aturan penilaian",
+   "adimlar": [
+    "Nilai penuh dan nilai lulus",
+    "Berapa salah mengurangi satu benar",
+    "Pembatalan soal dan lebih dari satu jawaban benar",
+    "Soal uraian (terbuka)"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": null,
+   "metin": "Lewat ikon pengaturan di kanan atas layar ujian, tentukan penilaiannya: nilai penuh, nilai lulus, dan berapa jawaban salah yang mengurangi satu jawaban benar. Anda bisa membatalkan satu soal atau memberi lebih dari satu jawaban benar. Jika ujian juga punya soal uraian, tambahkan beserta nilainya. Bagian pilihan ganda dihitung dari sisa nilainya."
+  },
+  {
+   "id": "kitapcik_turu",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Jenis buklet A sampai H",
+   "adimlar": [
+    "Aktifkan jenis buklet, pilih jumlahnya",
+    "Urutan soal dan pilihan diacak",
+    "Netice menilai tiap lembar sesuai bukletnya"
+   ],
+   "ekran": "k_kitapcik_turu",
+   "hedef": 0,
+   "metin": "Untuk mengurangi risiko mencontek, Anda bisa memakai sampai delapan jenis buklet: dari A sampai H. Siswa menandai jenis bukletnya sendiri di lembar jawaban. Netice otomatis mengubah jawabannya ke urutan buklet A dan menilainya dengan kunci yang benar. Tidak ada pekerjaan tambahan untuk Anda."
+  },
+  {
+   "id": "b4",
+   "tur": "bolum",
+   "bolum": 4,
+   "metin": "Bagian keempat: Bank soal dan buklet. Kita akan membangun bank soal Anda sendiri dan menyiapkan buklet soal yang siap cetak."
+  },
+  {
+   "id": "kutuphane",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Pustaka: soal, catatan, buklet",
+   "adimlar": [
+    "Tab Pustaka di bagian bawah",
+    "Filter menurut mata pelajaran, topik, dan tingkat kesukaran",
+    "Soal baru lewat Tambah soal"
+   ],
+   "ekran": "12_kutuphane",
+   "hedef": 1,
+   "metin": "Tab Pustaka di bagian bawah punya empat bagian: Soal, Catatan, Buklet, dan Analisis. Setiap soal disimpan dengan label mata pelajaran, kelas, topik, serta tingkat mudah, sedang, atau sulit. Gunakan filter di atas untuk menemukan yang Anda cari. Untuk soal baru, ketuk Tambah soal."
+  },
+  {
+   "id": "soru_yaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Tulis soal: sembilan jenis soal",
+   "adimlar": [
+    "Pilih jenis soal",
+    "Teks, pilihan, gambar, dan pembahasan",
+    "Ketuk pilihan yang benar, Simpan"
+   ],
+   "ekran": "k_soru_yaz",
+   "hedef": 0,
+   "metin": "Di layar Tulis soal, pilih dulu jenisnya: pilihan ganda, benar salah, isian, menjodohkan, mengurutkan, uraian, dan lainnya. Tulis teks soal, pilihan jawaban, gambar jika ada, dan pembahasannya. Lalu ketuk huruf jawaban yang benar dan simpan."
+  },
+  {
+   "id": "soru_kes",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Potong soal dari buku atau PDF",
+   "adimlar": [
+    "Pilih Potong dari PDF atau foto",
+    "Gambar persegi panjang di sekeliling soal",
+    "Pilih jawaban benar, lalu Tambah sebagai soal"
+   ],
+   "ekran": "k_soru_kes",
+   "hedef": 0,
+   "metin": "Untuk mengambil soal dari buku latihan atau PDF try out, buka halamannya, gambar persegi panjang di sekeliling soal dengan jari Anda, pilih jawaban yang benar, lalu tekan Tambah sebagai soal. Dalam hitungan detik soal masuk ke bank soal Anda."
+  },
+  {
+   "id": "notlar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Ringkasan topik dan catatan singkat",
+   "adimlar": [
+    "Tambah catatan di tab Catatan",
+    "Tulis, impor dari PDF atau Word, atau potret",
+    "Tulis nama topik sama seperti di ujian"
+   ],
+   "ekran": "k_notlar",
+   "hedef": 0,
+   "metin": "Simpan catatan pelajaran dan ringkasan singkat di tab Catatan. Anda bisa menulisnya sendiri, mengimpor dari PDF atau dokumen Word, atau memotret halaman buku. Jika topik catatan Anda tulis sama persis dengan nama topik di ujian, Netice akan menyarankan catatan itu di rapor siswa yang masih lemah di topik tersebut."
+  },
+  {
+   "id": "klasor",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Atur dengan folder",
+   "adimlar": [
+    "Folder per topik, minggu, atau unit",
+    "Ketuk folder: hanya isinya yang tampil",
+    "Tambahkan beberapa dokumen sekaligus"
+   ],
+   "ekran": "k_klasor",
+   "hedef": 0,
+   "metin": "Saat catatan dan soal Anda makin banyak, kelompokkan ke dalam folder. Dari tombol Tambah, pilih Folder baru dan beri nama, misalnya minggu pertama atau Gaya dan Gerak. Jika Anda mengetuk folder di deretan folder bagian atas, hanya isinya yang tampil, dan catatan baru juga masuk ke sana. Anda bisa menambahkan beberapa PDF atau dokumen Word sekaligus dan menaruh masing-masing di foldernya sendiri."
+  },
+  {
+   "id": "yz_soru",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Soal dari catatan pelajaran dengan AI",
+   "adimlar": [
+    "Buka catatan, Buat soal dari catatan",
+    "Jumlah soal, pilihan, dan tingkat kesukaran",
+    "Tinjau, tambahkan yang Anda sukai ke bank soal"
+   ],
+   "ekran": "k_yz_soru",
+   "hedef": 1,
+   "metin": "Buka sebuah catatan, lalu ketuk Buat soal dari catatan. Pilih jumlah soal, jumlah pilihan jawaban, dan tingkat kesukaran. AI akan menyarankan soal, jawaban benar, dan pembahasan singkat. Di samping tiap soal juga tertulis dari bagian dan kalimat mana dalam catatan soal itu diambil. Tinjau setiap soal, perbaiki bila perlu, dan tambahkan yang Anda sukai ke bank soal dengan sekali ketuk. Fitur ini memerlukan internet."
+  },
+  {
+   "id": "sihirbaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Panduan buklet: tiga langkah",
+   "adimlar": [
+    "Soal: pilih dari bank soal atau otomatis",
+    "Tampilan: judul, waktu, kolom, ukuran huruf",
+    "Buklet: jenis A–H, kunci jawaban, lampiran"
+   ],
+   "ekran": "k_sihirbaz",
+   "hedef": 1,
+   "metin": "Di tab Buklet, ketuk Buklet baru. Panduannya terdiri dari tiga langkah. Di langkah Soal, pilih soal satu per satu dari bank soal, atau tentukan jumlah serta proporsi mudah, sedang, dan sulit, lalu biarkan dipilih otomatis. Di langkah Tampilan, atur judul, waktu, dan tata letak kolom. Di langkah Buklet, tentukan jenis buklet dan lampirannya."
+  },
+  {
+   "id": "zorluk_yuzde",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Tentukan sendiri persentase tingkat kesukaran",
+   "adimlar": [
+    "Persen untuk mudah, sedang, sulit",
+    "Proporsi siap pakai: Seimbang 30/50/20",
+    "Jumlah soal per mata pelajaran"
+   ],
+   "ekran": "k_zorluk_yuzde",
+   "hedef": 0,
+   "metin": "Di jendela Pilih otomatis, tulis proporsi soal mudah, sedang, dan sulit dalam persen. Jumlahnya harus seratus persen. Atau ketuk salah satu proporsi siap pakai, misalnya Seimbang, Dominan mudah, atau Selektif. Jika Anda memilih beberapa mata pelajaran, tulis jumlah soal untuk tiap mata pelajaran secara terpisah. Dengan opsi Dari catatan pelajaran, Anda juga bisa menambahkan soal dari topik catatan di Pustaka. Untuk beberapa mata pelajaran, tiap mata pelajaran juga bisa diberi proporsi tingkat kesukaran sendiri."
+  },
+  {
+   "id": "kitapcik_kapak",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Sampul, logo, dan font",
+   "adimlar": [
+    "Tujuh desain sampul",
+    "Logo lembaga di sampul dan kop",
+    "Pilih font dan ukuran"
+   ],
+   "ekran": "k_kapak",
+   "hedef": 0,
+   "metin": "Di langkah Tampilan, aktifkan Halaman sampul. Ada tujuh desain sampul: Sederhana, Resmi, Modern, Pusat ujian, Akademi, Universitas, dan Ramah anak. Jika Anda memilih Logo lembaga, logo dicetak di sampul dan di kop halaman pertama. Di langkah yang sama, Anda juga mengatur font dan ukuran huruf soal."
+  },
+  {
+   "id": "kitapcik_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Buklet soal siap pakai",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.06,
+      0.02,
+      0.94,
+      0.17
+     ],
+     "not": "Kop resmi, waktu, dan data siswa"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.17,
+      0.52,
+      0.55
+     ],
+     "not": "Soal rapi dalam dua kolom"
+    }
+   ],
+   "metin": "Inilah hasilnya: buklet soal yang siap cetak. Paling atas ada kop resmi, tanggal, waktu, dan jumlah soal. Di bawahnya ada tempat siswa menulis nama dan nomornya. Soal tersusun rapi dalam dua kolom. Anda bisa mengambil buklet sebagai PDF atau file Word yang bisa diedit."
+  },
+  {
+   "id": "anahtar_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Salinan guru: kunci jawaban",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 3,
+   "isaretler": [
+    {
+     "bul": "Soal",
+     "h": 0.09,
+     "not": "Sebaran tingkat kesukaran dan pilihan"
+    },
+    {
+     "bul": "SOAL PER TOPIK",
+     "h": 0.14,
+     "not": "Sebaran soal per topik"
+    },
+    {
+     "bul": "No.",
+     "h": 0.28,
+     "not": "Jawaban, tingkat kesulitan, dan topik setiap soal"
+    }
+   ],
+   "metin": "Bersama buklet, Anda juga mendapat kunci jawaban lengkap sebagai salinan guru. Dalam satu halaman Anda melihat sebaran tingkat kesukaran, keseimbangan pilihan jawaban, sebaran soal per topik, serta jawaban benar, tingkat kesukaran, dan topik tiap soal. Jika soal dibuat dari catatan pelajaran, di langkah Lampiran pada panduan Buklet Anda juga bisa menampilkan sumber tiap soal di kunci jawaban: nama catatan, bagiannya, dan kalimat yang menjadi dasar soal. Saat Anda memilih Buat ujian, kunci ini otomatis masuk ke ujian."
+  },
+  {
+   "id": "logolar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Unggah logo lembaga Anda sekali saja",
+   "adimlar": [
+    "Pustaka › Logo",
+    "Logo bawaan dipakai otomatis",
+    "Bisa dicetak juga di lembar jawaban"
+   ],
+   "ekran": "k_logolar",
+   "hedef": 0,
+   "metin": "Di tab Logo pada Pustaka, unggah logo sekolah, lembaga kursus, atau akademi Anda sekali saja. Logo bawaan yang diberi bintang otomatis dipakai di buku soal baru. Jika Anda mengaktifkan Cetak logo lembaga saat mencetak formulir, logo juga dicetak di bagian atas lembar jawaban. Ini tidak memengaruhi pemindaian."
+  },
+  {
+   "id": "b5",
+   "tur": "bolum",
+   "bolum": 5,
+   "metin": "Bagian lima: Mencetak formulir. Kita akan menyiapkan lembar jawaban yang akan diisi siswa."
+  },
+  {
+   "id": "form_yazdir",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Menu Cetak formulir",
+   "adimlar": [
+    "Menu ⋮ di layar ujian, Cetak formulir",
+    "Formulir bernama atau formulir kosong",
+    "Cetak di A4 tanpa penskalaan (100%)"
+   ],
+   "ekran": "05_form_yazdir",
+   "hedef": 0,
+   "metin": "Pilih Cetak formulir dari menu di kanan atas layar ujian. Formulir bernama membuat satu halaman untuk setiap siswa, lengkap dengan nama dan nomornya. Dengan formulir siswa kosong, Anda bisa mencetak lembar kosong sebanyak yang dibutuhkan. Cetak formulir di kertas A4 tanpa penskalaan, yaitu dalam ukuran seratus persen."
+  },
+  {
+   "id": "toplu_form",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Semua mata pelajaran, semua kelas dalam satu PDF",
+   "adimlar": [
+    "Pilih mata pelajaran dan kelas",
+    "Urutkan per kelas, mata pelajaran, atau siswa",
+    "Halaman pemisah, daftar penyerahan, formulir cadangan"
+   ],
+   "ekran": "k_toplu_form",
+   "hedef": 0,
+   "metin": "Untuk mencetak formulir semua mata pelajaran sekaligus, misalnya saat ujian percobaan atau awal semester, gunakan Lembar jawaban massal. Pilih mata pelajaran dan kelas. Formulir diurutkan per kelas, per mata pelajaran, atau per siswa. Anda bisa menambahkan halaman pemisah di awal setiap kelompok yang berisi nama kelas, nama mata pelajaran, dan daftar penyerahan. Anda juga bisa meminta formulir kosong cadangan. Semuanya jadi satu PDF."
+  },
+  {
+   "id": "optik_form",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "Lembar jawaban bernama",
+   "pdf": "optik_form",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.1,
+      0.07,
+      0.56,
+      0.22
+     ],
+     "not": "Nama, kelas, nomor, dan ujian sudah tercetak"
+    },
+    {
+     "kutu": [
+      0.56,
+      0.07,
+      0.9,
+      0.35
+     ],
+     "not": "Area pengisian nomor siswa"
+    },
+    {
+     "kutu": [
+      0.1,
+      0.34,
+      0.32,
+      0.8
+     ],
+     "not": "Area jawaban"
+    },
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "not": "Kotak hitam di keempat sudut"
+    }
+   ],
+   "metin": "Ini lembar jawaban Netice. Nama siswa, kelas, nomor, dan nama ujian sudah tercetak. Di kanan ada area pengisian nomor, di kiri ada area jawaban. Kotak hitam di keempat sudut membantu kamera memindai lembar dengan cepat dan tepat. Kotak kecil di sebelah kiri adalah kode mesin yang mengenali ujian dan siswa, jadi jangan ditulisi."
+  },
+  {
+   "id": "kisa_quiz",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "Formulir kuis singkat: empat siswa dalam satu halaman",
+   "pdf": "kisa_quiz_formu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "Setiap seperempat adalah formulir satu siswa"
+    }
+   ],
+   "metin": "Untuk kuis singkat sampai sepuluh soal, formulir kuis singkat menghemat kertas: satu halaman A4 memuat formulir untuk empat siswa. Potong lembar menjadi empat lalu bagikan. Setiap potongan dipindai sendiri-sendiri."
+  },
+  {
+   "id": "sablon",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Pindai juga formulir penerbit Anda",
+   "adimlar": [
+    "Pengaturan, Formulir lain, Templat baru",
+    "Pilih foto formulir",
+    "Netice menemukan lingkaran, nomor, dan kolom NIK sendiri"
+   ],
+   "ekran": "k_sablon",
+   "hedef": null,
+   "metin": "Jika sekolah Anda memakai lembar jawaban dari penerbit, Anda juga bisa memindainya. Di Pengaturan, buka Formulir lain, tambahkan templat baru, lalu pilih foto formulir kosong. Netice sendiri yang menemukan lingkaran jawaban, nomor siswa, nomor induk kependudukan, serta kolom seperti nama lengkap dan tanggal lahir. Templat bisa dibagikan ke guru lain."
+  },
+  {
+   "id": "b6",
+   "tur": "bolum",
+   "bolum": 6,
+   "metin": "Bagian enam: Memindai lembar jawaban. Di sinilah Netice paling cepat."
+  },
+  {
+   "id": "okut_dugme",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Ketuk Pindai",
+   "adimlar": [
+    "Tombol hijau Pindai di layar ujian",
+    "Kamera terbuka, mode beruntun siap",
+    "Letakkan lembar di permukaan datar"
+   ],
+   "ekran": "06_okut",
+   "hedef": 0,
+   "metin": "Ketuk tombol hijau Pindai di layar ujian. Kamera terbuka dan mode beruntun siap. Letakkan lembar di permukaan datar seperti meja. Cahaya siang atau lampu langit-langit paling baik. Usahakan tidak ada bayangan di atas lembar."
+  },
+  {
+   "id": "okuma",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Dua detik per lembar",
+   "sinav": "9-A · Kuis Fisika 2 (contoh)",
+   "alt": "20 soal · 5 pilihan",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Masukkan lembar ke bingkai hingga keempat sudutnya terlihat",
+    "Formulir terdeteksi · membaca",
+    "Dipindai · letakkan lembar berikutnya"
+   ],
+   "metin": "Pegang ponsel di atas lembar. Saat kotak di keempat sudut masuk ke bingkai di layar, sudutnya berubah hijau dan Netice mengambil foto sendiri. Anda tidak perlu menekan tombol rana. Ada konfirmasi suara dan getar, lalu nama dan nilai siswa muncul di bawah. Anda tinggal meletakkan lembar berikutnya.",
+   "adimlar": [
+    "Masukkan lembar ke dalam bingkai",
+    "Foto otomatis saat sudut berubah hijau",
+    "Konfirmasi suara, nama dan nilai di layar"
+   ]
+  },
+  {
+   "id": "okuma_ipucu",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Ikuti petunjuk di layar",
+   "uyari": true,
+   "sinav": "9-A · Kuis Fisika 2 (contoh)",
+   "alt": "20 soal · 5 pilihan",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Dekatkan sedikit",
+    "Pegang ponsel sejajar dengan lembar",
+    "Cahaya memantul · miringkan ponsel sedikit"
+   ],
+   "metin": "Jika pemindaian lambat, lihat petunjuk berikon lampu di bagian atas layar. Netice memberi tahu apa yang perlu dilakukan, misalnya dekatkan sedikit, pegang ponsel sejajar dengan lembar, cahaya memantul, atau gelap, nyalakan senter. Jika lembar yang sama tidak sengaja dipindai dua kali, pemindaian kedua tidak ditambahkan.",
+   "adimlar": [
+    "Dekatkan sedikit",
+    "Pegang ponsel sejajar dengan lembar",
+    "Cahaya memantul · miringkan ponsel sedikit",
+    "Gelap · nyalakan senter"
+   ]
+  },
+  {
+   "id": "isaretli",
+   "tur": "resim",
+   "bolum": 6,
+   "baslik": "Seperti apa tampilan lembar dipindai?",
+   "resim": "build/screenshots/isaretli_kagit_onizleme.png",
+   "kirp": [
+    0.5,
+    0.15,
+    0.97,
+    0.95
+   ],
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.33,
+      0.38,
+      0.82
+     ],
+     "not": "Hijau: benar · merah: salah · kuning: kosong"
+    },
+    {
+     "kutu": [
+      0.72,
+      0.84,
+      0.92,
+      0.93
+     ],
+     "not": "Nilai dan jumlah benar, salah, kosong"
+    }
+   ],
+   "metin": "Setiap lembar yang dipindai diluruskan, lalu hasilnya digambar di atas lembar itu dan disimpan. Jawaban benar ditandai lingkaran hijau, jawaban salah lingkaran merah. Pada soal yang salah, pilihan yang seharusnya ditandai lingkaran hijau putus-putus. Soal yang dikosongkan ditandai kuning. Di sudut lembar tertera nilai serta jumlah benar, salah, dan kosong. Jika ada siswa yang keberatan, Anda bisa menunjukkan gambar ini kepadanya."
+  },
+  {
+   "id": "galeri_pdf",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Foto dan PDF hasil pindaian",
+   "adimlar": [
+    "Pilih dari galeri: semua foto yang sudah diambil",
+    "PDF hasil pindaian: setiap halaman satu lembar",
+    "Transfer dari komputer ke telepon lewat Wi-Fi"
+   ],
+   "ekran": "07_okut_ekrani",
+   "hedef": 0,
+   "metin": "Jika lembar sudah Anda foto sebelumnya, pilih semuanya sekaligus dengan Pilih dari galeri. Jika Anda punya PDF beberapa halaman dari pemindai sekolah, unggah dengan PDF hasil pindaian. Setiap halaman dipindai sebagai satu lembar. Di program komputer, Anda juga bisa memindai PDF sekaligus dengan cara yang sama, dan mengirim hasil pindaian dari telepon ke komputer lewat Wi-Fi."
+  },
+  {
+   "id": "toplu_okut",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Pindai semua kelas sekaligus",
+   "adimlar": [
+    "Pindai: Netice menanyakan cara memindai",
+    "Lembar acak masuk ke kelas yang benar",
+    "Lembar tanpa kelas: Lembar milik siapa?"
+   ],
+   "ekran": "k_toplu_okut",
+   "hedef": 0,
+   "metin": "Jika ujian yang sama diberikan ke beberapa kelas, Anda tidak perlu memisahkan lembar per kelas. Saat menekan Pindai, pilih Pindai semua kelas sekaligus. Pindai lembar secara acak. Setiap lembar akan masuk ke kelas yang benar berdasarkan nomor siswa, rombel, nomor identitas, atau namanya. Jika ada lembar yang kelasnya tidak ditemukan, Netice akan menanyakan lembar itu milik siapa. Meskipun formulir mata pelajaran dengan jumlah soal berbeda tercampur dalam satu PDF, setiap lembar tetap masuk ke mata pelajarannya sendiri."
+  },
+  {
+   "id": "telefondan_al",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Pindai dengan telepon, hasilnya masuk ke komputer",
+   "adimlar": [
+    "Di komputer: Terima dari ponsel",
+    "Di telepon: Pindai › Pindai ke komputer",
+    "Kode 4 digit, Wi-Fi yang sama"
+   ],
+   "ekran": "k_bilgisayara_okut",
+   "hedef": 0,
+   "metin": "Jika ujian Anda ada di komputer, lembar tetap bisa dipindai dengan kamera telepon. Di komputer, pada layar Pindai lembar, tekan Terima dari ponsel. Kode empat digit akan muncul di layar. Di telepon, ketuk Pindai lalu pilih Pindai ke komputer, pilih komputer dari daftar, dan ketik kodenya. Hasil setiap lembar yang Anda pindai langsung masuk ke ujian di komputer. Tidak perlu internet atau akun. Keduanya hanya harus berada di jaringan Wi-Fi yang sama."
+  },
+  {
+   "id": "kontrol",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Pemeriksaan dan koreksi",
+   "adimlar": [
+    "Ketuk siswa di Hasil",
+    "Perbaiki soal berperingatan kuning",
+    "Pindai ulang dengan Hapus pindaian ini"
+   ],
+   "ekran": "k_okuma_sil",
+   "hedef": 0,
+   "metin": "Saat Anda mengetuk seorang siswa di daftar hasil, jawaban yang dipindai akan terlihat. Soal yang dua pilihannya ditandai atau tandanya terlalu samar muncul dengan peringatan kuning. Ketuk untuk memperbaikinya. Meskipun nomor siswa di daftar ditulis dengan nol di depan, lembar tetap dicocokkan dengan siswa yang benar. Jika masih ada lembar yang tidak cocok, pilih siswanya dari daftar. Dengan Hapus pindaian ini, Anda bisa menghapus lembar lalu memindainya ulang."
+  },
+  {
+   "id": "b7",
+   "tur": "bolum",
+   "bolum": 7,
+   "metin": "Bagian ketujuh: Hasil dan analisis ujian. Begitu lembar dipindai, hasil dan analisis langsung siap."
+  },
+  {
+   "id": "sonuclar",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Hasil langsung siap",
+   "adimlar": [
+    "Rata-rata kelas, median, reliabilitas",
+    "Grafik sebaran nilai",
+    "Daftar siswa dengan benar, salah, kosong"
+   ],
+   "ekran": "08_sonuclar",
+   "hedef": 0,
+   "metin": "Di tab Hasil, Anda bisa melihat rata-rata kelas, median, simpangan baku, dan reliabilitas ujian. Di bawahnya ada grafik sebaran nilai, serta daftar jumlah benar, salah, kosong, dan nilai setiap siswa. Siswa yang belum dipindai ditampilkan terpisah."
+  },
+  {
+   "id": "analiz_ekran",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Tab Analisis: semua laporan ada di sini",
+   "adimlar": [
+    "Laporan ujian dan rapor siswa",
+    "Excel dan daftar nilai",
+    "Kirim ke Classroom dan Moodle"
+   ],
+   "ekran": "09_analiz",
+   "hedef": 0,
+   "metin": "Di tab Analisis ada kartu Ambil laporan. Dari sini, dengan sekali ketuk Anda mendapatkan laporan ujian, rapor seluruh kelas, daftar Excel dan daftar nilai, label hasil, serta saran pembelajaran. Hasil juga bisa dikirim ke Google Classroom atau Moodle. Sekarang mari kita lihat laporan ini satu per satu."
+  },
+  {
+   "id": "analiz_masaustu",
+   "tur": "masaustu",
+   "bolum": 7,
+   "baslik": "Analisis di layar besar",
+   "adimlar": [
+    "Kesukaran dan daya beda per soal",
+    "Keberhasilan per topik dan capaian",
+    "Grafik dalam satu layar"
+   ],
+   "ekran": "analiz",
+   "metin": "Analisis yang sama tampil lebih luas di program komputer. Tingkat kesukaran dan daya beda setiap soal, keberhasilan per topik dan capaian, serta grafik tampil berdampingan dalam satu layar."
+  },
+  {
+   "id": "rapor_sayfalar",
+   "tur": "sayfalar",
+   "bolum": 7,
+   "baslik": "Laporan analisis ujian: 6 halaman",
+   "pdf": "sinav_raporu",
+   "metin": "Laporan ujian adalah dokumen resmi enam halaman yang siap dicetak. Isinya statistik umum, komentar otomatis dan rencana tindak lanjut, grafik, analisis capaian, peta panas capaian, daftar hasil kelas, dan analisis butir soal. Laporan ini bisa Anda sajikan dalam rapat guru mata pelajaran atau kepada pimpinan sekolah.",
+   "etiketler": [
+    "Statistik umum",
+    "Komentar dan rencana tindak lanjut",
+    "Analisis capaian",
+    "Peta panas capaian",
+    "Daftar hasil kelas",
+    "Analisis butir soal"
+   ]
+  },
+  {
+   "id": "rapor_s1",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Halaman 1: Statistik umum",
+   "pdf": "sinav_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "LAPORAN UJIAN",
+     "h": 0.09,
+     "not": "Rata-rata kelas"
+    },
+    {
+     "bul": "Statistik umum",
+     "h": 0.3,
+     "not": "Rata-rata, median, tingkat keberhasilan, reliabilitas"
+    },
+    {
+     "bul": "Ringkasan grafik",
+     "h": 0.2,
+     "not": "Tingkat pencapaian dan sebaran jawaban"
+    }
+   ],
+   "metin": "Di halaman pertama, rata-rata kelas tertulis dengan huruf besar. Bagian Statistik umum memuat partisipasi, rata-rata, median, tingkat keberhasilan, nilai tertinggi dan terendah, koefisien reliabilitas, dan galat pengukuran. Ringkasan grafik menampilkan tingkat pencapaian serta sebaran benar, salah, dan kosong dalam grafik donat."
+  },
+  {
+   "id": "rapor_s2",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Halaman 2: Komentar dan rencana tindak lanjut",
+   "pdf": "sinav_raporu",
+   "sayfa": 2,
+   "isaretler": [
+    {
+     "kutu": [
+      0.05,
+      0.07,
+      0.95,
+      0.22
+     ],
+     "not": "Komentar otomatis Netice"
+    },
+    {
+     "bul": "Selanjutnya apa? Rencana tindak lanjut",
+     "h": 0.13,
+     "not": "Selanjutnya apa? Rencana tindak lanjut"
+    },
+    {
+     "bul": "Grafik tingkat kesukaran soal",
+     "h": 0.17,
+     "not": "Kesukaran dan daya beda per soal"
+    }
+   ],
+   "metin": "Di halaman kedua, Netice menafsirkan ujian untuk Anda: seberapa sulit ujiannya, berapa siswa yang lulus, apakah reliabilitasnya cukup, dan apakah ada soal yang kunci jawabannya perlu dicek. Tepat di bawahnya ada rencana tindak lanjut berjudul Selanjutnya apa, serta grafik tingkat kesukaran setiap soal."
+  },
+  {
+   "id": "rapor_s4",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Halaman 4: Peta panas capaian",
+   "pdf": "sinav_raporu",
+   "sayfa": 4,
+   "isaretler": [
+    {
+     "bul": "Peta panas capaian",
+     "h": 0.42,
+     "not": "Keberhasilan setiap siswa di setiap capaian"
+    },
+    {
+     "bul": "Kelas",
+     "h": 0.03,
+     "x": [
+      0.05,
+      0.95
+     ],
+     "not": "Rata-rata capaian kelas"
+    }
+   ],
+   "metin": "Peta panas capaian menampilkan keberhasilan setiap siswa di setiap topik dengan warna. Hijau berarti tujuh puluh persen ke atas, kuning berarti lima puluh sampai enam puluh sembilan persen, dan warna koral berarti di bawah lima puluh persen. Sekilas Anda bisa melihat siswa mana yang butuh bantuan di topik apa. Di bagian paling bawah ada rata-rata kelas untuk setiap capaian."
+  },
+  {
+   "id": "rapor_s5",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Halaman 5: Daftar hasil kelas",
+   "pdf": "sinav_raporu",
+   "sayfa": 5,
+   "isaretler": [
+    {
+     "bul": "Peringkat",
+     "h": 0.25,
+     "not": "Peringkat, benar, salah, kosong, net, dan nilai"
+    },
+    {
+     "bul": "Peringkat",
+     "h": 0.25,
+     "x": [
+      0.62,
+      0.95
+     ],
+     "not": "Persentil, Skor T, dan tingkat nilai"
+    }
+   ],
+   "metin": "Di Daftar hasil kelas, siswa diurutkan menurut peringkat: benar, salah, kosong, net, dan nilai. Di kolom kanan ada persentil, yaitu siswa lebih baik dari berapa persen teman sekelasnya, lalu Skor T standar dan tingkat nilai."
+  },
+  {
+   "id": "rapor_s6",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Halaman 6: Analisis butir soal",
+   "pdf": "sinav_raporu",
+   "sayfa": 6,
+   "isaretler": [
+    {
+     "bul": "Soal",
+     "h": 0.3,
+     "x": [
+      0.05,
+      0.5
+     ],
+     "not": "p: tingkat kesukaran · D: daya beda · r: korelasi"
+    },
+    {
+     "bul": "Soal",
+     "h": 0.3,
+     "x": [
+      0.48,
+      0.95
+     ],
+     "not": "Sebaran jawaban dan komentar"
+    }
+   ],
+   "metin": "Halaman terakhir adalah Analisis butir soal. Untuk setiap soal dihitung tingkat kesukaran, daya beda, dan korelasi butir total. Anda bisa melihat berapa siswa yang memilih setiap pilihan jawaban. Pengecoh yang tidak berfungsi dan soal yang perlu ditinjau ulang ditulis dengan jelas di kolom komentar. Dengan begitu, ujian Anda berikutnya jadi lebih baik."
+  },
+  {
+   "id": "b8",
+   "tur": "bolum",
+   "bolum": 8,
+   "metin": "Bagian kedelapan: Laporan siswa dan orang tua. Kita akan menyiapkan laporan pribadi untuk setiap siswa."
+  },
+  {
+   "id": "ogrenci_ekran",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Perkembangan siswa",
+   "adimlar": [
+    "Ketuk siswa: riwayat dan perkembangan",
+    "Peringatan Mungkin perlu bimbingan",
+    "Tetapkan target pribadi"
+   ],
+   "ekran": "10_ogrenci",
+   "hedef": 0,
+   "metin": "Saat Anda mengetuk nama siswa, Anda akan melihat grafik perkembangannya di semua ujian. Untuk siswa yang nilainya turun cukup jauh, Netice memberi peringatan Mungkin perlu bimbingan. Peringatan ini hanya terlihat oleh guru. Anda juga bisa menetapkan target pribadi untuk siswa."
+  },
+  {
+   "id": "karne",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Rapor ujian siswa",
+   "pdf": "ogrenci_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "RAPOR SISWA",
+     "h": 0.14,
+     "not": "Nilai, peringkat, persentil, benar dan salah"
+    },
+    {
+     "bul": "Perbandingan dengan kelas",
+     "h": 0.08,
+     "not": "Perbandingan dengan rata-rata kelas"
+    },
+    {
+     "bul": "Keberhasilan capaian / topik",
+     "h": 0.11,
+     "not": "Siswa dan kelas per topik"
+    },
+    {
+     "bul": "Jawaban",
+     "h": 0.2,
+     "not": "Jawaban, catatan perkembangan, soal ulangan"
+    }
+   ],
+   "metin": "Rapor siswa menjelaskan semuanya dalam satu halaman. Di bagian atas ada nilai, peringkat di kelas, persentil, serta jumlah jawaban benar dan salah. Bagian Perbandingan dengan kelas menunjukkan posisi siswa dibandingkan rata-rata kelas dan nilai tertinggi. Di Keberhasilan capaian, batang hijau untuk siswa dan batang biru tua untuk kelas ditampilkan berdampingan. Di bagian paling bawah ada jawaban setiap soal, catatan perkembangan, dan soal yang disarankan untuk diulang."
+  },
+  {
+   "id": "toplu_belge",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Dokumen seluruh kelas sekaligus",
+   "adimlar": [
+    "Pilih jenis dokumen",
+    "Pilih siswa dan urutannya",
+    "Satu PDF atau satu file per siswa"
+   ],
+   "ekran": "k_toplu_belge",
+   "hedef": 0,
+   "metin": "Cetak dokumen massal menyiapkan dokumen dari kartu siswa untuk seluruh kelas secara berurutan. Centang yang Anda perlukan: rapor, halaman perkembangan, lembar jawaban yang sudah ditandai, tabel jawaban, tes ulangan, lembar refleksi, atau sertifikat penghargaan. Pilih siswa dan urutannya. Anda bisa mencetak semuanya sebagai satu PDF atau menyimpan file terpisah untuk setiap siswa. Saat dicetak bolak-balik, lembarannya tidak tertukar."
+  },
+  {
+   "id": "veli",
+   "tur": "masaustu",
+   "bolum": 8,
+   "baslik": "Kirim rapor ke orang tua",
+   "adimlar": [
+    "WhatsApp, email, SMS, Telegram, Viber, LINE",
+    "Orang tua berikutnya dengan satu ketukan",
+    "Template pesan Anda sendiri"
+   ],
+   "ekran": "veli",
+   "metin": "Saat memilih Kirim rapor ke orang tua, Anda lebih dulu memilih cara pengiriman: WhatsApp, email, SMS, Telegram, Viber, LINE, atau menu berbagi. Rapor dikirim sebagai PDF dengan pesan yang sudah disiapkan. Dengan Kirim ke semua orang tua, Anda mengirim rapor seluruh kelas secara berurutan, setiap orang tua menerima rapor anaknya sendiri. Tombol Berikutnya membuka orang tua selanjutnya. Anda bisa mengubah pesan sesuai template sendiri, dan mengambil nomor telepon serta email orang tua dari daftar Excel."
+  },
+  {
+   "id": "sonuclarim",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Hasil di ponsel siswa lewat kode QR",
+   "adimlar": [
+    "Cara membuka hasil: sandi, nomor, telepon orang tua",
+    "Durasi dan informasi yang ditampilkan",
+    "Cetak kartu kode QR"
+   ],
+   "ekran": "k_sonuclarim",
+   "hedef": 0,
+   "metin": "Jika Anda ingin siswa melihat hasilnya di ponsel sendiri, buka Kode QR Hasil Saya dari menu ujian. Pertama, pilih cara membuka hasil: kata sandi pribadi untuk setiap siswa, nomor induk, empat digit terakhir nomor telepon orang tua atau nomor identitas, atau satu kata sandi bersama untuk kelas. Lalu tentukan berapa lama hasil bisa dibuka, dan informasi apa yang ditampilkan, misalnya nilai, net, peringkat, atau capaian. Cetak kartunya dan bagikan. Saat siswa atau orang tua memindai kode QR, hasil terbuka di halaman neticeoptik titik com garis miring sonuc, atau di bagian Hasil Saya pada aplikasi Netice. Hasil tidak dikirim ke server mana pun. Hasil tersimpan terenkripsi di dalam kode QR."
+  },
+  {
+   "id": "telefonsuz_sonuc",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Pembagian hasil tanpa ponsel",
+   "adimlar": [
+    "Kartu kode dan slip hasil tertutup",
+    "Daftar pengumuman berkode tanpa nama",
+    "Pojok Hasil dan papan pintar"
+   ],
+   "ekran": "k_telefonsuz_sonuc",
+   "hedef": 0,
+   "metin": "Di sekolah militer, akademi polisi, dan sekolah gendarmeri, siswa tidak memakai ponsel pintar. Untuk itu, di menu ujian ada Pembagian hasil tanpa ponsel. Setiap siswa mendapat kode hasil khusus untuk ujian ini. Anda bisa menggunting kartu kode dan membagikannya langsung, membagikan slip tertutup dengan nama di luar dan hasil di dalam, atau menempel daftar pengumuman berkode tanpa nama di papan. Di Pojok Hasil, komputer sekolah terbuka layar penuh. Siswa mengetik kodenya, hanya melihat hasilnya sendiri, lalu layar tertutup otomatis. Di papan pintar, hasil tampil buram dan baru terbaca saat siswa menekan dan menahannya. Tidak perlu internet atau server."
+  },
+  {
+   "id": "degerlendirme",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Lembar refleksi siswa",
+   "pdf": "degerlendirme_kagidi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Kerem Kurt",
+     "h": 0.05,
+     "not": "Nilai siswa"
+    },
+    {
+     "bul": "Soal",
+     "h": 0.2,
+     "not": "Siswa menandai alasan kesalahan"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.48,
+      0.94,
+      0.8
+     ],
+     "not": "Persiapan, rencana, dan pesan untuk guru"
+    }
+   ],
+   "metin": "Lembar refleksi siswa membantu siswa memikirkan kesalahannya sendiri setelah ujian. Untuk setiap soal yang salah atau kosong, siswa menandai alasannya: kurang teliti, belum paham materinya, salah memahami soal, salah hitung, atau waktunya tidak cukup. Setelah itu, siswa menulis bagaimana ia belajar untuk ujian dan rencananya untuk ujian berikutnya."
+  },
+  {
+   "id": "etiketler",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Label hasil",
+   "pdf": "sonuc_etiketleri",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.36,
+      0.13
+     ],
+     "not": "Satu label untuk setiap siswa"
+    }
+   ],
+   "metin": "Label hasil menuliskan nama setiap siswa, jumlah benar, salah, kosong, net, dan nilainya di label kecil. Cetak, gunting, lalu tempelkan di lembar jawaban atau buku tulis siswa."
+  },
+  {
+   "id": "gruplar",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Kelompok belajar",
+   "pdf": "calisma_gruplari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Kelompok dukungan",
+     "h": 0.16,
+     "not": "Kelompok dukungan"
+    },
+    {
+     "bul": "Kelompok penguatan",
+     "h": 0.16,
+     "not": "Kelompok penguatan"
+    },
+    {
+     "bul": "Kelompok pengayaan",
+     "h": 0.1,
+     "not": "Kelompok pengayaan"
+    }
+   ],
+   "metin": "Laporan Kelompok belajar membagi kelas menjadi tiga kelompok berdasarkan hasil. Siswa di bawah batas lulus masuk kelompok dukungan. Yang lulus tetapi di bawah delapan puluh lima persen masuk kelompok penguatan. Siswa terbaik masuk kelompok pengayaan. Untuk setiap kelompok sudah tersedia capaian yang perlu difokuskan dan kegiatan belajar yang disarankan."
+  },
+  {
+   "id": "b9",
+   "tur": "bolum",
+   "bolum": 9,
+   "metin": "Bagian kesembilan: Analisis kelas dan sekolah. Kita akan membandingkan kelas-kelas paralel dan menyusun gambaran umum sekolah."
+  },
+  {
+   "id": "sube_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "Perbandingan kelas",
+   "adimlar": [
+    "Perbandingan kelas di Beranda",
+    "Pilih ujian yang akan dibandingkan",
+    "Sorotan dan perbedaan"
+   ],
+   "ekran": "k_sinif_analiz",
+   "hedef": 0,
+   "metin": "Jika ujian yang sama diberikan di beberapa kelas, Perbandingan kelas di Beranda menampilkan kelas-kelas itu berdampingan. Anda akan melihat kelas terbaik, rata-rata keseluruhan, tingkat kelulusan, dan selisih antarkelas di kartu-kartu."
+  },
+  {
+   "id": "sube_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Laporan perbandingan kelas",
+   "pdf": "sube_karsilastirmasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Perbandingan kelas",
+     "h": 0.2,
+     "not": "Tabel ringkasan dan grafik"
+    },
+    {
+     "bul": "Keberhasilan capaian",
+     "h": 0.1,
+     "not": "Keberhasilan capaian per kelas"
+    },
+    {
+     "bul": "Soal",
+     "h": 0.08,
+     "not": "Persentase benar per soal"
+    }
+   ],
+   "metin": "Di laporan ini, rata-rata, median, dan tingkat kelulusan setiap kelas ada di satu tabel ringkasan, lengkap dengan grafiknya. Lalu keberhasilan capaian dibandingkan per kelas, begitu juga persentase jawaban benar untuk setiap soal. Di bagian akhir ada peringkat umum yang mencakup semua kelas."
+  },
+  {
+   "id": "genel_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "Analisis keseluruhan sekolah",
+   "adimlar": [
+    "Analisis keseluruhan di Beranda",
+    "Pilih periode dan kelas",
+    "Laporan PDF dari kanan atas"
+   ],
+   "ekran": "k_genel_istatistik",
+   "hedef": 0,
+   "metin": "Layar Analisis keseluruhan menampilkan semua kelas Anda dan semua siswa yang ikut ujian sekaligus. Persempit tampilannya dengan memilih periode di bagian atas, misalnya tiga puluh hari terakhir atau sepanjang waktu, lalu pilih kelasnya. Dengan tombol di kanan atas, Anda bisa mengambil analisis ini sebagai Laporan PDF."
+  },
+  {
+   "id": "genel_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Laporan Statistik umum",
+   "pdf": "genel_analiz",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Keberhasilan umum",
+     "h": 0.12,
+     "not": "Keberhasilan umum, partisipasi, tingkat kelulusan"
+    },
+    {
+     "bul": "Sebaran nilai",
+     "h": 0.12,
+     "not": "Sebaran nilai"
+    },
+    {
+     "bul": "Peringkat kelas",
+     "h": 0.12,
+     "not": "Peringkat kelas dan tingkat keberhasilan"
+    },
+    {
+     "bul": "Siswa terbaik",
+     "h": 0.1,
+     "not": "Siswa terbaik"
+    }
+   ],
+   "metin": "Laporan Statistik umum dibuat untuk pimpinan sekolah. Keberhasilan umum, jumlah ujian dan siswa, tingkat partisipasi, serta tingkat kelulusan ada di bagian paling atas. Setelah itu ada sebaran nilai, peringkat kelas, tingkat keberhasilan, dan siswa terbaik. Di halaman berikutnya ada siswa dengan kemajuan terbesar dan keberhasilan capaian."
+  },
+  {
+   "id": "b10",
+   "tur": "bolum",
+   "bolum": 10,
+   "metin": "Bagian kesepuluh: Akhir semester dan akhir tahun. Kita akan menggabungkan ujian-ujian selama semester ke dalam satu laporan."
+  },
+  {
+   "id": "donem_ekran",
+   "tur": "ekran",
+   "bolum": 10,
+   "baslik": "Laporan akhir periode",
+   "adimlar": [
+    "Laporan akhir periode di Beranda",
+    "Pilih kelas dan semester",
+    "Tandai ujian, beri bobot (1×, 2×, 3×)"
+   ],
+   "ekran": "k_donem",
+   "hedef": 1,
+   "metin": "Buka Laporan akhir periode di Beranda, lalu pilih kelas dan semesternya. Tandai ujian yang masuk ke nilai semester. Ujian yang penting bisa diberi bobot dua atau tiga kali lipat. Netice menghitung sendiri nilai semester berbobot untuk setiap siswa."
+  },
+  {
+   "id": "donem_pdf",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Daftar nilai akhir semester",
+   "pdf": "donem_sonu_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Daftar nilai akhir semester",
+     "h": 0.06,
+     "not": "Siswa, jumlah ujian, rata-rata kelas"
+    },
+    {
+     "bul": "Ujian",
+     "h": 0.05,
+     "not": "Ujian dan bobotnya"
+    },
+    {
+     "kutu": [
+      0.05,
+      0.4,
+      0.95,
+      0.8
+     ],
+     "not": "Nilai semester setiap siswa"
+    }
+   ],
+   "metin": "Daftar nilai akhir semester diawali ringkasan semester, lalu ujian yang disertakan beserta bobotnya. Di tabel, nilai setiap siswa di tiap ujian dan nilai semester berbobotnya terlihat berdampingan."
+  },
+  {
+   "id": "donem_karne",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Rapor capaian semester",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.06,
+     "not": "Rata-rata semester"
+    },
+    {
+     "bul": "Ujian",
+     "h": 0.08,
+     "not": "Ujian dan selisih dari kelas"
+    },
+    {
+     "bul": "Capaian",
+     "h": 0.14,
+     "not": "Capaian, kekuatan, saran"
+    }
+   ],
+   "metin": "Rapor capaian semester dibuat satu halaman untuk setiap siswa. Isinya rata-rata semester, ujian yang diikuti dan selisihnya dari rata-rata kelas, grafik perkembangan, serta keberhasilan di setiap capaian dibandingkan dengan kelas. Di bagian paling bawah ada kekuatan siswa dan topik yang disarankan untuk dipelajari."
+  },
+  {
+   "id": "kazanim_takip",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Tabel pemantauan capaian",
+   "pdf": "kazanim_takibi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Tabel pemantauan capaian",
+     "h": 0.08,
+     "not": "Tercapai, sebagian, belum tercapai"
+    },
+    {
+     "bul": "Semester",
+     "h": 0.08,
+     "not": "Tren tiap capaian per ujian"
+    }
+   ],
+   "metin": "Tabel pemantauan capaian mengikuti perjalanan setiap capaian selama semester. Tabel ini menunjukkan berapa siswa yang sudah menguasai capaian, menguasai sebagian, atau belum menguasai, dan memakai tanda panah untuk naik atau turunnya dari ujian ke ujian. Di halaman kedua ada tabel capaian per siswa."
+  },
+  {
+   "id": "devir",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Berkas perpindahan siswa",
+   "pdf": "devir_dosyasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.09,
+     "not": "Rata-rata tahunan dan perkembangan"
+    },
+    {
+     "bul": "Capaian",
+     "h": 0.08,
+     "not": "Capaian yang dikuasai"
+    },
+    {
+     "bul": "Topik yang dikuasai",
+     "h": 0.1,
+     "not": "Catatan untuk guru baru"
+    }
+   ],
+   "metin": "Berkas perpindahan berguna di akhir tahun atau saat siswa pindah ke kelas lain. Rata-rata tahunan, perkembangan dari ujian pertama ke terakhir, capaian yang sudah dan belum dikuasai, topik yang menjadi kekuatannya, serta catatan untuk guru baru dikumpulkan dalam satu halaman."
+  },
+  {
+   "id": "b11",
+   "tur": "bolum",
+   "bolum": 11,
+   "metin": "Bagian kesebelas: Desain ramah anak untuk SD. Buklet dan rapor berwarna untuk siswa kecil."
+  },
+  {
+   "id": "cocuk_sablon",
+   "tur": "ekran",
+   "bolum": 11,
+   "baslik": "Templat Anak / SD",
+   "adimlar": [
+    "Langkah Tampilan di panduan buklet",
+    "Pilih templat Anak / SD",
+    "Pilih tema warna: Pelangi, Hutan, Laut, Luar angkasa"
+   ],
+   "ekran": "k_cocuk",
+   "hedef": 0,
+   "metin": "Di langkah Tampilan pada panduan pembuatan buklet, pilih templat Anak atau SD. Hasilnya huruf besar, nomor soal berwarna, dan petunjuk yang cocok untuk anak. Anda bisa memilih salah satu tema warna: Pelangi, Hutan, Laut, atau Luar angkasa. Untuk ujian sampai tiga puluh soal, jawaban ditandai di kotak kecil di pojok halaman pertama, jadi tidak perlu lembar jawaban terpisah."
+  },
+  {
+   "id": "cevap_kartlari",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Kartu jawaban bernama",
+   "pdf": "isimli_cevap_kartlari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "Satu kartu bernama untuk tiap anak"
+    }
+   ],
+   "metin": "Jika mau, Anda bisa mencetak kartu jawaban berwarna yang sudah bertuliskan nama setiap anak. Anak mewarnai lingkaran jawaban yang benar, lalu Anda memindai kartunya dengan ponsel."
+  },
+  {
+   "id": "cocuk_sinif",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Rapor kelas kita",
+   "pdf": "cocuk_sinif_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.2
+     ],
+     "not": "Ringkasan kelas"
+    },
+    {
+     "bul": "Kelas kita per soal",
+     "h": 0.16,
+     "not": "Kelas kita per soal"
+    },
+    {
+     "bul": "Topik kita",
+     "h": 0.12,
+     "not": "Topik kita dan perkembangan kita"
+    }
+   ],
+   "metin": "Pada ujian anak, laporan kelas juga sederhana dan berwarna. Jumlah siswa yang ikut ujian, rata-rata kelas, dan siswa yang lulus ada di bagian atas. Setelah itu ada keberhasilan kelas per soal, soal yang paling mudah dan yang perlu diulang, topik, serta perkembangan kelas."
+  },
+  {
+   "id": "cocuk_karne",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Rapor anak",
+   "pdf": "cocuk_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.22
+     ],
+     "not": "Nilai, bintang, dan kalimat penyemangat"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.36,
+      0.97,
+      0.57
+     ],
+     "not": "Aku dan kelasku, serta topik-topikku"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.57,
+      0.97,
+      0.82
+     ],
+     "not": "Perjalanan belajarku"
+    }
+   ],
+   "metin": "Rapor anak berisi nilai, bintang, dan kalimat penyemangat yang cocok untuk anak. Anak bisa membandingkan nilainya dengan rata-rata kelas, serta melihat topiknya dan perjalanan perkembangannya di ujian-ujian terakhir. Di bagian paling bawah ada tempat untuk catatan guru dan tanda tangan orang tua."
+  },
+  {
+   "id": "tebrik",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Piagam penghargaan",
+   "pdf": "tebrik_belgesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.15,
+      0.25,
+      0.85,
+      0.7
+     ],
+     "not": "Piagam penghargaan atas nama siswa"
+    }
+   ],
+   "metin": "Untuk siswa yang berprestasi, piagam penghargaan berwarna atas nama mereka juga bisa dibuat dengan sekali sentuh. Biasanya ini laporan yang paling disukai anak-anak."
+  },
+  {
+   "id": "b12",
+   "tur": "bolum",
+   "bolum": 12,
+   "metin": "Bagian dua belas: Program komputer dan Data Anda."
+  },
+  {
+   "id": "masaustu",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Program Windows dan Mac",
+   "adimlar": [
+    "Menu berkelompok di kiri",
+    "Pintasan dan ujian terakhir di Dasbor",
+    "Semua fitur ponsel juga ada di komputer"
+   ],
+   "ekran": "ana_sayfa",
+   "metin": "Program Netice untuk Windows dan Mac membawa semua fitur di ponsel ke layar besar. Menu di kiri mengelompokkan pekerjaan. Dasbor utama berisi pintasan dan ujian terakhir. Memeriksa laporan, bekerja dengan bank soal, dan menyiapkan buku soal lebih nyaman di komputer."
+  },
+  {
+   "id": "masaustu_kitapcik",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Buku soal dan pustaka di komputer",
+   "adimlar": [
+    "Tampilan lebar dua panel",
+    "Pratinjau di sampingnya",
+    "Membaca PDF hasil pindaian sekaligus"
+   ],
+   "ekran": "kitapcik",
+   "metin": "Saat menyiapkan buku soal di komputer, Anda memilih soal di kiri dan langsung melihat pratinjaunya di kanan. PDF dari mesin pemindai juga bisa Anda pindai sekaligus di komputer."
+  },
+  {
+   "id": "telefonsuz",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Lembaga yang tidak memakai ponsel pintar",
+   "adimlar": [
+    "Pindai formulir sebagai PDF dengan mesin pemindai",
+    "Bagikan hasil langsung lewat cetak massal",
+    "Bahas analisis di papan pintar tanpa nama"
+   ],
+   "ekran": "analiz",
+   "metin": "Di sekolah militer, akademi kepolisian, sekolah tinggi kejuruan kepolisian, dan sekolah gendarmeri, siswa tidak memakai ponsel pintar. Semua pekerjaan Netice dilakukan dari komputer. Saat Anda memilih jenis lembaga di Data lembaga, judul siap pakai, pangkat, dan nama kelompok seperti kompi dan peleton langsung tersedia. Pindai lembar jawaban dengan mesin pemindai lembaga sebagai PDF beberapa halaman. Netice di komputer membaca setiap halaman sebagai lembar terpisah. Cetak hasil menjadi satu PDF dengan Cetak dokumen massal, lalu bagikan langsung. Buka layar analisis di papan pintar ber-Windows atau di komputer yang terhubung ke papan, lalu bahas keberhasilan tiap soal bersama kelas tanpa menampilkan nama. Tidak perlu internet atau akun. Data tetap tersimpan di komputer lembaga."
+  },
+  {
+   "id": "yedek",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Cadangkan dan pulihkan",
+   "adimlar": [
+    "Cadangan lokal otomatis setiap hari",
+    "Cadangkan / Pulihkan",
+    "Cadangan Google Drive jika mau"
+   ],
+   "ekran": "k_yedek",
+   "hedef": null,
+   "metin": "Data Anda hanya tersimpan di perangkat Anda sendiri dan tidak dikirim ke internet. Netice otomatis membuat cadangan setiap hari. Dengan Cadangkan di Pengaturan, Anda bisa menyimpannya sebagai file. Dengan Pulihkan, Anda bisa memindahkannya ke perangkat lain. Jika mau, Anda juga bisa mencadangkan ke Google Drive."
+  },
+  {
+   "id": "yazi_tipi",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Font dan ukuran",
+   "adimlar": [
+    "68 jenis huruf siap pakai",
+    "Lebih dari 1.800 pilihan di Pustaka",
+    "Perbesar atau perkecil tulisan di layar"
+   ],
+   "ekran": "k_yazi_tipi",
+   "hedef": 0,
+   "metin": "Pilih jenis huruf aplikasi dan dokumen di bagian Tampilan pada Pengaturan. Ada enam puluh delapan jenis huruf siap pakai. Dengan tombol pustaka, Anda bisa mencari dan mengunduh lebih dari seribu delapan ratus jenis huruf sesuai bahasa. Pengaturan Ukuran huruf memperbesar tulisan di semua layar. Font dokumen dipakai di buku soal, laporan, dan rapor."
+  },
+  {
+   "id": "rozet",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Lencana toko di dokumen",
+   "adimlar": [
+    "Lencana toko resmi dan kode QR",
+    "Pilih di mana lencana muncul",
+    "Bisa dimatikan dengan Pro"
+   ],
+   "ekran": "k_rozet",
+   "hedef": 0,
+   "metin": "Di bagian bawah laporan, rapor, buku soal, dan lembar jawaban buatan Netice ada lencana resmi toko aplikasi dan kode QR untuk mengunduh. Rekan guru yang melihat dokumen itu bisa mengunduh Netice dari sana. Di Pengaturan, bagian Dokumen, Anda bisa memilih di mana lencana muncul, tokonya, kode QR, dan ukuran lencana. Di versi gratis lencana tetap aktif. Dengan Netice Pro, Anda bisa mematikannya."
+  },
+  {
+   "id": "muzik",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Musik saat bekerja",
+   "adimlar": [
+    "Karya klasik bebas royalti",
+    "Daftar putar Anda sendiri",
+    "Cari dan tambahkan musik bebas royalti"
+   ],
+   "ekran": "k_muzik",
+   "hedef": 0,
+   "metin": "Saat bekerja, Anda bisa mendengarkan karya bebas royalti dari komponis terkenal di latar belakang. Buka Musik dari Profil, lalu sentuh sebuah lagu atau putar secara acak. Buat daftar sendiri dengan Daftar putar baru. Dengan Cari musik bebas royalti, temukan lagu baru sesuai tema lalu tambahkan. Musik tetap berputar saat Anda berpindah layar di aplikasi. Hentikan lewat pemutar kecil di bagian bawah layar. Lagu diunduh ke perangkat saat pertama kali diputar, lalu bisa diputar tanpa internet."
+  },
+  {
+   "id": "sil",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Pilih dan hapus ujian",
+   "adimlar": [
+    "Pilih dan hapus di Ujian terakhir",
+    "Sentuh lingkaran pilihan atau Pilih semua",
+    "Tidak sengaja? Urungkan dalam 6 detik"
+   ],
+   "ekran": "k_secildi",
+   "hedef": 0,
+   "metin": "Untuk membersihkan ujian lama, sentuh Pilih dan hapus di bagian Ujian terakhir pada halaman utama. Lingkaran pilihan muncul di sudut setiap kartu. Pilih yang ingin dihapus, lalu tekan ikon tempat sampah. Siswa dan kelas Anda tidak ikut terhapus. Cara memilih yang sama juga ada di daftar siswa, lembar, dan pustaka. Jika terhapus tidak sengaja, sentuh tombol Urungkan yang muncul di bawah dalam enam detik."
+  },
+  {
+   "id": "yardim",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Saat bingung: Bantuan",
+   "adimlar": [
+    "Panduan pengguna dan tanya jawab",
+    "Panduan video per bagian",
+    "Unduh panduan sebagai PDF"
+   ],
+   "ekran": "13_yardim",
+   "hedef": 0,
+   "metin": "Jika ada yang membingungkan, buka Bantuan dari menu bawah. Di sana ada panduan pengguna langkah demi langkah, tanya jawab yang bisa dicari, panduan video per bagian, dan panduan PDF yang bisa dicetak. Panduan video yang sudah diunduh sekali bisa ditonton tanpa internet. Di bagian Contoh laporan, Anda juga bisa melihat contoh semua laporan yang ada di pelatihan ini."
+  },
+  {
+   "id": "b13",
+   "tur": "bolum",
+   "bolum": 13,
+   "metin": "Bagian terakhir: Netice Pro."
+  },
+  {
+   "id": "pro",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "Gratis dan Pro",
+   "adimlar": [
+    "Pemindaian, hasil, dan Excel selalu gratis",
+    "Pro: semua laporan, rapor, buku soal A–H, cadangan Drive",
+    "Pro + AI: lebih banyak jatah soal"
+   ],
+   "ekran": "k_pro",
+   "hedef": 0,
+   "metin": "Memindai lembar, melihat hasil, dan ekspor ke Excel selalu gratis. Netice Pro membuka semua laporan, rapor, buku soal versi A sampai H, cadangan Google Drive, dan jatah soal AI setiap bulan. Di instalasi baru, Anda bisa mencoba Pro gratis selama beberapa waktu. Paket dan harga terbaru bisa dilihat di layar Netice Pro pada Profil."
+  },
+  {
+   "id": "okul_paketi",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "Paket sekolah dan kelompok mapel",
+   "adimlar": [
+    "Diskon untuk 5 guru atau lebih",
+    "Minta penawaran untuk sekolah Anda",
+    "Semua jadi Pro dengan kode lembaga"
+   ],
+   "ekran": "k_okul",
+   "hedef": 1,
+   "metin": "Jika lima guru atau lebih dari sekolah yang sama membeli bersama, setiap guru mendapat Pro dengan harga diskon. Di layar Paket sekolah dan kelompok mapel, isi data sekolah dan jumlah guru, lalu minta penawaran. Setelah disetujui, sekolah Anda mendapat kode lembaga. Setiap guru lalu memasukkan kode itu ke aplikasinya sendiri."
+  },
+  {
+   "id": "kapanis",
+   "tur": "kapanis",
+   "baslik": "Dari kertas ke hasil, dalam hitungan detik.",
+   "faydalar": [
+    "Siapkan",
+    "Pindai",
+    "Analisis",
+    "Laporkan"
+   ],
+   "adres": "www.neticeoptik.com",
+   "eposta": "info@neticeoptik.com",
+   "magazalar": "Google Play · App Store · Microsoft Store · Mac App Store",
+   "metin": "Selamat, Anda telah menyelesaikan Netice Akademi. Sekarang Anda bisa menyiapkan ujian, memindai lembar jawaban dalam hitungan detik, membaca hasil analisis, dan membagikan semua jenis laporan. Jika ada pertanyaan, kirim email ke info at neticeoptik titik com, atau kunjungi www titik neticeoptik titik com. Selamat menguji!"
+  }
+ ],
+ "album_baslik": "Album laporan",
+ "album_alt": "Hasil cetak lengkap semua laporan yang dibuat Netice dengan data contoh",
+ "album": [
+  [
+   "optik_form",
+   "Lembar jawaban (bernama)"
+  ],
+  [
+   "kisa_quiz_formu",
+   "Formulir kuis singkat"
+  ],
+  [
+   "cevap_anahtari",
+   "Kunci jawaban"
+  ],
+  [
+   "soru_kitapcigi",
+   "Buklet soal"
+  ],
+  [
+   "sinav_raporu",
+   "Laporan analisis ujian"
+  ],
+  [
+   "ogrenci_karnesi",
+   "Rapor siswa"
+  ],
+  [
+   "degerlendirme_kagidi",
+   "Lembar refleksi siswa"
+  ],
+  [
+   "sonuc_etiketleri",
+   "Label hasil"
+  ],
+  [
+   "calisma_gruplari",
+   "Kelompok belajar"
+  ],
+  [
+   "sube_karsilastirmasi",
+   "Perbandingan kelas"
+  ],
+  [
+   "genel_analiz",
+   "Analisis keseluruhan"
+  ],
+  [
+   "donem_sonu_raporu",
+   "Laporan akhir periode"
+  ],
+  [
+   "donem_karnesi",
+   "Rapor semester"
+  ],
+  [
+   "kazanim_takibi",
+   "Pemantauan tujuan pembelajaran"
+  ],
+  [
+   "devir_dosyasi",
+   "Berkas perpindahan siswa"
+  ],
+  [
+   "isimli_cevap_kartlari",
+   "Kartu jawaban bernama"
+  ],
+  [
+   "cocuk_sinif_raporu",
+   "Laporan kelas ramah anak"
+  ],
+  [
+   "cocuk_karnesi",
+   "Rapor ramah anak"
+  ],
+  [
+   "tebrik_belgesi",
+   "Piagam keberhasilan"
+  ]
+ ],
+ "sunum": {
+  "anlatim": "Penjelasan",
+  "icindekiler": "Daftar isi",
+  "sayfa": "halaman",
+  "rapor_sayfa": "Album laporan, halaman",
+  "kapanis": "Penutup",
+  "yt_baslik_etiket": "JUDUL",
+  "yt_aciklama_etiket": "DESKRIPSI",
+  "yt_baslik": "Netice Akademi {0}: {1} | Pelatihan Penggunaan Netice",
+  "yt_giris": "Bagian ke-{0} dari Netice Akademi: {1}.",
+  "yt_ogrenecekler": "Yang akan Anda pelajari di bagian ini:",
+  "yt_konular": "Topik di bagian ini:",
+  "yt_liste": "Netice Akademi terdiri dari {0} bagian. Anda bisa menonton seluruh pelatihan secara berurutan dari playlist.",
+  "yt_indir": "Unduh Netice gratis: ketik \"Netice\" di App Store. Semua tautan unduhan (Android, Windows, Mac): www.neticeoptik.com",
+  "yt_tanim": "Netice adalah aplikasi untuk memindai lembar jawaban, menganalisis ujian, serta menyiapkan rapor dan laporan. Tidak perlu daftar, data Anda tetap di perangkat Anda.",
+  "yt_etiketler": "#Netice #PemindaianLJK #AnalisisUjian #Guru #Pendidikan #LembarJawaban #Rapor",
+  "yt_oku_beni": "NETICE AKADEMI · PAKET UNGGAHAN YOUTUBE\n\nSetiap bagian punya satu video (.mp4) dan satu file teks (.txt) dengan nama yang sama. Di file teks sudah tersedia JUDUL dan DESKRIPSI untuk ditempel ke YouTube.\n\nLangkah mengunggah:\n1. studio.youtube.com > Buat > Upload video; pilih video secara berurutan mulai dari 01.\n2. Untuk setiap video, tempel judul dan deskripsi dari file .txt dengan nama yang sama.\n3. Pilih \"Tidak, konten ini tidak dibuat untuk anak-anak\" (ditujukan untuk guru).\n4. Buat playlist dan tambahkan video secara berurutan.\n5. Jika mau, pilih frame pembuka bagian sebagai thumbnail.",
+  "yt_tam": "Judul, deskripsi, dan waktu bagian untuk video lengkap (satu bagian):",
+  "yt_tam_aciklama": "Setiap langkah untuk yang belum pernah memakai Netice, mulai dari menambahkan kelas hingga rapor dan laporan akhir periode.",
+  "yt_dk": "{0} mnt"
+ },
+ "dil": "id",
+ "_kaynak_ozet": {
+  "kapak": "39e3431412",
+  "harita": "db7ba77f08",
+  "b1": "4b997d8117",
+  "kurulum": "ad207b697d",
+  "ana_sayfa": "05a497a4a1",
+  "kurum": "aff2e5ace8",
+  "resmi_baslik": "929003bf6a",
+  "not_sistemi": "2ca8039ca6",
+  "ayarlar": "bf0f4029e4",
+  "b2": "6c4a2c2a97",
+  "siniflar": "2491a1fffd",
+  "ogrenci_ekle": "2bada0ab7f",
+  "b3": "4331d898f0",
+  "yeni_sinav": "4257bd81a5",
+  "anahtar": "c1a1cdee41",
+  "sinav_ayar": "bd33222fdd",
+  "kitapcik_turu": "770e8b3838",
+  "b4": "6930e30195",
+  "kutuphane": "715956e99c",
+  "soru_yaz": "24d63b8e1e",
+  "soru_kes": "3bb5c16d1c",
+  "notlar": "77b3505428",
+  "klasor": "ffafcf0e3a",
+  "yz_soru": "dd8c583bdb",
+  "sihirbaz": "556e3c2aa5",
+  "zorluk_yuzde": "5387d7878a",
+  "kitapcik_kapak": "7df6253124",
+  "kitapcik_pdf": "d200c2d7a1",
+  "anahtar_pdf": "fe6f115567",
+  "logolar": "3fd1d42b2b",
+  "b5": "72bfa11932",
+  "form_yazdir": "29269f6775",
+  "toplu_form": "12aa924eec",
+  "optik_form": "dd3469aef4",
+  "kisa_quiz": "9d4ba6f337",
+  "sablon": "b2fa504c3b",
+  "b6": "f4d659f767",
+  "okut_dugme": "636e170ff0",
+  "okuma": "9edda310ee",
+  "okuma_ipucu": "790a2191ad",
+  "isaretli": "2c95e7b960",
+  "galeri_pdf": "467a84c114",
+  "toplu_okut": "b0e66dace7",
+  "telefondan_al": "6c8b0ab2bd",
+  "kontrol": "76f980219d",
+  "b7": "33354e59be",
+  "sonuclar": "52871240eb",
+  "analiz_ekran": "156ec6cb5f",
+  "analiz_masaustu": "32fc4d55a3",
+  "rapor_sayfalar": "cae2a3c2c9",
+  "rapor_s1": "11214135b5",
+  "rapor_s2": "432ac51ec5",
+  "rapor_s4": "e3b0e24cea",
+  "rapor_s5": "628d677c01",
+  "rapor_s6": "744cc6fb42",
+  "b8": "e80b824b36",
+  "ogrenci_ekran": "8e1c06153e",
+  "karne": "99bfea6f7f",
+  "toplu_belge": "93dc856ffa",
+  "veli": "41b1ca5bcd",
+  "sonuclarim": "5f74e94554",
+  "telefonsuz_sonuc": "4611d91039",
+  "degerlendirme": "c094aab4a7",
+  "etiketler": "2c80b11ce5",
+  "gruplar": "11f15c41d8",
+  "b9": "40dc1ce3ab",
+  "sube_ekran": "05d713e786",
+  "sube_pdf": "b24e7e77e3",
+  "genel_ekran": "9a391eb233",
+  "genel_pdf": "1ac3ac7d59",
+  "eokul": "8383959201",
+  "b10": "075aa9cbf1",
+  "donem_ekran": "ad44f90825",
+  "donem_pdf": "696eac8afb",
+  "donem_karne": "5c0377f4a0",
+  "kazanim_takip": "0358b6234e",
+  "devir": "4c1ba4442b",
+  "b11": "6052dfeac9",
+  "cocuk_sablon": "1563477203",
+  "cevap_kartlari": "de1e0e65a3",
+  "cocuk_sinif": "c1c1eefc24",
+  "cocuk_karne": "f3b9e48137",
+  "tebrik": "cbcf92b994",
+  "b12": "d6388fdb79",
+  "masaustu": "40dee4eb84",
+  "masaustu_kitapcik": "d0a8dda9df",
+  "telefonsuz": "791d3f3c82",
+  "yedek": "33e8440eb6",
+  "yazi_tipi": "99c3af39c2",
+  "rozet": "a255b0d353",
+  "muzik": "bfbb146606",
+  "sil": "befcbf5099",
+  "yardim": "daf948b7fe",
+  "b13": "1d4f447cd8",
+  "pro": "cd0215af30",
+  "okul_paketi": "514235922b",
+  "kapanis": "f496b6dcde"
+ },
+ "_genel_ozet": "3ace803976"
+}

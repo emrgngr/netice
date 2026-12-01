@@ -1,0 +1,1934 @@
+{
+ "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
+ "ad": "Netice Akademi",
+ "alt_baslik": "Treinamento completo de uso",
+ "bolumler": [
+  {
+   "no": 1,
+   "ad": "Primeiros passos",
+   "simge": "start",
+   "ogrenecekler": [
+    "Instalar o Netice e abrir pela primeira vez",
+    "Conhecer a tela Início",
+    "Dados da instituição e sistema de notas"
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Turmas e alunos",
+   "simge": "classes",
+   "ogrenecekler": [
+    "Importar de lista em Excel, e-Okul ou PDF",
+    "Adicionar alunos um a um",
+    "A importância do número de matrícula"
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Criar prova",
+   "simge": "exam",
+   "ogrenecekler": [
+    "Nova prova e gabarito",
+    "Pontuação e desconto por erro",
+    "Questões abertas e tipos de caderno"
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Banco de questões e cadernos",
+   "simge": "library",
+   "ogrenecekler": [
+    "Escrever questões, recortar da página, organizar em pastas",
+    "Questões com IA a partir das anotações de aula",
+    "Caderno com capa e gabarito"
+   ]
+  },
+  {
+   "no": 5,
+   "ad": "Imprimir formulários",
+   "simge": "print",
+   "ogrenecekler": [
+    "Folha de respostas nominal e em lote",
+    "Formulário de quiz curto",
+    "Cadastrar o formulário da editora"
+   ]
+  },
+  {
+   "no": 6,
+   "ad": "Ler as folhas",
+   "simge": "scan",
+   "ogrenecekler": [
+    "Leitura em série com a câmera",
+    "Ler todas as turmas juntas",
+    "Escanear no celular e enviar ao computador"
+   ]
+  },
+  {
+   "no": 7,
+   "ad": "Resultados e análise da prova",
+   "simge": "report",
+   "ogrenecekler": [
+    "Lista de resultados e tela de análise",
+    "Relatório da prova de seis páginas",
+    "Análise de itens e plano de ação"
+   ]
+  },
+  {
+   "no": 8,
+   "ad": "Relatórios para alunos e responsáveis",
+   "simge": "parents",
+   "ogrenecekler": [
+    "Boletim do aluno e evolução",
+    "Impressão em lote de documentos",
+    "Envio aos responsáveis e grupos de estudo"
+   ]
+  },
+  {
+   "no": 9,
+   "ad": "Análise da turma e da escola",
+   "simge": "compare",
+   "ogrenecekler": [
+    "Comparar turmas",
+    "Análise geral da escola",
+    "Listas do e-Okul e do Excel"
+   ]
+  },
+  {
+   "no": 10,
+   "ad": "Fim do período e do ano",
+   "simge": "term",
+   "ogrenecekler": [
+    "Planilha de notas do fim do período",
+    "Boletim de habilidades do período",
+    "Acompanhamento de objetivos e arquivo de transferência"
+   ]
+  },
+  {
+   "no": 11,
+   "ad": "Para os anos iniciais, feito para crianças",
+   "simge": "booklet",
+   "ogrenecekler": [
+    "Caderno colorido e cartão-resposta",
+    "Boletim infantil e relatório da turma",
+    "Certificado de desempenho"
+   ]
+  },
+  {
+   "no": 12,
+   "ad": "O computador e seus dados",
+   "simge": "data",
+   "ogrenecekler": [
+    "Programa para Windows e Mac",
+    "Backup, fontes e música",
+    "Exclusão, correção e privacidade"
+   ]
+  },
+  {
+   "no": 13,
+   "ad": "Netice Pro",
+   "simge": "pro",
+   "ogrenecekler": [
+    "Diferença entre Grátis e Pro",
+    "Planos e pacote para escolas"
+   ]
+  }
+ ],
+ "sahneler": [
+  {
+   "id": "kapak",
+   "tur": "kapak",
+   "metin": "Boas-vindas à Netice Akademi. Ao final deste treinamento, mesmo sem conhecer nada do Netice, você vai conseguir usá-lo do começo ao fim: de cadastrar sua turma a preparar a prova, de escanear as folhas aos boletins e relatórios de fim de período."
+  },
+  {
+   "id": "harita",
+   "tur": "harita",
+   "baslik": "Este treinamento tem 13 partes",
+   "metin": "O treinamento tem treze partes. Cada parte explica uma tarefa e mostra telas reais e relatórios reais. Nos exemplos, vamos usar a turma nove A do Colégio Exemplo Netice e a prova de Física. Se quiser, assista só à parte de que você precisa."
+  },
+  {
+   "id": "b1",
+   "tur": "bolum",
+   "bolum": 1,
+   "metin": "Primeira parte: Primeiros passos. Vamos instalar o Netice, conhecer a tela inicial e preencher os dados da sua instituição."
+  },
+  {
+   "id": "kurulum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Baixe o Netice e abra",
+   "adimlar": [
+    "Busque \"Netice\" no Google Play, na App Store ou na Microsoft Store",
+    "Sem cadastro e sem conta",
+    "Na primeira abertura, veja a apresentação e toque em Continuar"
+   ],
+   "ekran": "01_tanitim",
+   "hedef": 0,
+   "metin": "Baixe o Netice de graça no celular, pelo Google Play ou pela App Store, e no computador, pela Microsoft Store ou pela Mac App Store. Você não precisa se cadastrar nem criar conta; seus dados ficam só no seu aparelho. Na primeira abertura aparece uma breve apresentação. Toque em Continuar."
+  },
+  {
+   "id": "ana_sayfa",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Início: tudo a um toque",
+   "adimlar": [
+    "No topo, a busca: encontra qualquer recurso",
+    "Ao centro, o grande botão Escanear",
+    "Embaixo: Início, Turmas, Biblioteca, Perfil, Configurações"
+   ],
+   "ekran": "02_ana",
+   "hedef": 1,
+   "metin": "Esta é a tela Início. Na caixa de busca, lá em cima, é só digitar o que você procura: um aluno, uma prova ou o nome de um recurso. O grande botão verde Escanear, ao centro, começa a leitura das folhas. No menu de baixo, você vai para Turmas, Biblioteca, Perfil e Configurações."
+  },
+  {
+   "id": "kurum",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Preencha os dados da instituição uma única vez",
+   "adimlar": [
+    "Em Configurações, abra Dados da instituição",
+    "Escolha o tipo: escola, universidade, Academia de polícia, curso…",
+    "Estado, cidade, escola, disciplina e professor"
+   ],
+   "ekran": "11_kurum",
+   "hedef": 1,
+   "metin": "Em Configurações, abra Dados da instituição. Escolha o tipo de instituição: escola, universidade, academia de polícia, escola militar ou curso. Digite uma única vez o estado, a cidade, o nome da escola, a disciplina e os dados do professor e do diretor. Logo abaixo, você já vê como vai ficar o cabeçalho oficial."
+  },
+  {
+   "id": "resmi_baslik",
+   "tur": "belge",
+   "bolum": 1,
+   "baslik": "Cabeçalho oficial e assinatura em todo relatório",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.02,
+      0.92,
+      0.13
+     ],
+     "not": "Cabeçalho oficial"
+    },
+    {
+     "kutu": [
+      0.08,
+      0.82,
+      0.92,
+      0.93
+     ],
+     "not": "Assinatura do professor e do diretor"
+    }
+   ],
+   "metin": "Esses dados entram automaticamente em todos os relatórios. Cada documento começa com o cabeçalho oficial da sua instituição e termina com um espaço para a assinatura do professor e do diretor. É só imprimir e assinar."
+  },
+  {
+   "id": "not_sistemi",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Escolha seu sistema de notas",
+   "adimlar": [
+    "Em Configurações, abra Sistema de notas",
+    "Escolha um pronto ou crie o seu",
+    "Boletins e relatórios usam esses níveis"
+   ],
+   "ekran": "k_not_sistemi",
+   "hedef": 1,
+   "metin": "Em Configurações, na seção Sistema de notas, escolha o sistema pronto do seu país. Para a Turquia, já vêm prontos os níveis Excelente, Bom, Média, Aprovado e Reprovou. Se a sua instituição usa outro sistema, você mesmo pode escrever o nome de cada nível e a nota mínima."
+  },
+  {
+   "id": "ayarlar",
+   "tur": "ekran",
+   "bolum": 1,
+   "baslik": "Idioma, aparência e som",
+   "adimlar": [
+    "Idioma do app entre 15 idiomas",
+    "Modo escuro e claro",
+    "Som de leitura e vibração"
+   ],
+   "ekran": "12_ayarlar",
+   "hedef": 0,
+   "metin": "Em Configurações, você pode trocar o idioma do aplicativo entre quinze idiomas, escolher o modo escuro ou claro e ligar ou desligar o som e a vibração da leitura das folhas. Na primeira abertura, o aplicativo mostra uma turma e uma prova de exemplo; antes de usar seus próprios dados, apague tudo em Configurações, com Excluir dados de exemplo."
+  },
+  {
+   "id": "b2",
+   "tur": "bolum",
+   "bolum": 2,
+   "metin": "Segunda parte: Turmas e alunos. Vamos colocar sua lista de alunos no aplicativo em poucos segundos."
+  },
+  {
+   "id": "siniflar",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Importe a lista de alunos",
+   "adimlar": [
+    "Vá até a aba Turmas, embaixo",
+    "Toque em Importar Excel / PDF",
+    "Bastam as colunas Nº do aluno, Nome, Sobrenome, Turma"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 0,
+   "metin": "Vá até a aba Turmas, embaixo, e toque em Importar Excel / PDF. Pode ser a lista tirada do e-Okul, seu próprio arquivo Excel ou um PDF. Bastam as colunas número de matrícula, nome, sobrenome e turma; mesmo que todas as turmas estejam num único arquivo, o Netice separa cada uma sozinho."
+  },
+  {
+   "id": "ogrenci_ekle",
+   "tur": "ekran",
+   "bolum": 2,
+   "baslik": "Adicione um por um e edite",
+   "adimlar": [
+    "Em Adicionar aluno, digite nome e número",
+    "Toque no lápis para corrigir",
+    "Com o número de matrícula certo, as folhas se ligam sozinhas"
+   ],
+   "ekran": "03_siniflar",
+   "hedef": 1,
+   "metin": "Para incluir um único aluno, toque em Adicionar aluno e digite o nome e o número de matrícula. Com o lápis ao lado, você corrige os dados. O número de matrícula precisa estar certo: quando o aluno marca o número na folha de respostas, a folha é ligada automaticamente ao aluno certo."
+  },
+  {
+   "id": "b3",
+   "tur": "bolum",
+   "bolum": 3,
+   "metin": "Terceira parte: Criar prova. Vamos preparar uma prova, o gabarito e as regras de pontuação em poucos minutos."
+  },
+  {
+   "id": "yeni_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Nova prova",
+   "adimlar": [
+    "Na tela Início, toque em Nova prova",
+    "Nome, turma, data e horário",
+    "Número de questões e de alternativas (4 ou 5)",
+    "Salvar prova"
+   ],
+   "ekran": "04_yeni_sinav",
+   "hedef": 0,
+   "metin": "Na tela Início, toque em Nova prova. Digite o nome da prova, escolha as turmas e defina a data e o horário. Ajuste o número de questões deslizando ou com os botões de mais e menos, escolha quatro ou cinco alternativas e toque em Salvar prova. Você pode abrir a mesma prova para várias turmas de uma vez."
+  },
+  {
+   "id": "anahtar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Preencha o gabarito",
+   "adimlar": [
+    "Toque na alternativa certa de cada questão",
+    "Ou escaneie a foto da folha de gabarito preenchida",
+    "Dá para pôr habilidade e nota em cada questão"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": 0,
+   "metin": "Preencha o gabarito tocando nas alternativas. Se preferir, preencha à mão a folha de gabarito em branco e tire uma foto; o Netice lê o gabarito sozinho. Se você escrever uma habilidade ou um conteúdo em cada questão, os relatórios mostram o desempenho conteúdo por conteúdo."
+  },
+  {
+   "id": "sinav_ayar",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Regras de pontuação",
+   "adimlar": [
+    "Nota máxima e nota para aprovação",
+    "Quantas erradas anulam uma certa",
+    "Anulação de questões e mais de uma resposta certa",
+    "Questões discursivas (abertas)"
+   ],
+   "ekran": "k_sinav_ayar",
+   "hedef": null,
+   "metin": "No ícone de ajustes, no canto superior direito da tela da prova, defina a pontuação: a nota máxima, a nota para aprovação e quantas erradas anulam uma certa. Você pode anular uma questão ou aceitar mais de uma resposta certa. Se a prova também tiver questões dissertativas, inclua cada uma com sua nota; a parte objetiva é calculada com a nota que sobra."
+  },
+  {
+   "id": "kitapcik_turu",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Versões de caderno de A a H",
+   "adimlar": [
+    "Ative o Tipo de caderno e escolha quantas versões",
+    "Questões e alternativas em ordem embaralhada",
+    "O Netice corrige cada folha pelo caderno do aluno"
+   ],
+   "ekran": "k_kitapcik_turu",
+   "hedef": 0,
+   "metin": "Para reduzir o risco de cola, você pode usar até oito versões de caderno: de A a H. O aluno marca na folha qual é o caderno dele. O Netice converte as respostas para a ordem do caderno A automaticamente e corrige com o gabarito certo. Você não tem nenhum trabalho extra."
+  },
+  {
+   "id": "b4",
+   "tur": "bolum",
+   "bolum": 4,
+   "metin": "Quarta parte: Banco de questões e cadernos. Vamos montar o seu próprio banco de questões e preparar um caderno de questões pronto para imprimir."
+  },
+  {
+   "id": "kutuphane",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Biblioteca: questões, anotações, cadernos",
+   "adimlar": [
+    "Aba Biblioteca, na parte de baixo",
+    "Filtre por disciplina, conteúdo e dificuldade",
+    "Nova questão com Adicionar questão"
+   ],
+   "ekran": "12_kutuphane",
+   "hedef": 1,
+   "metin": "Na aba Biblioteca, na parte de baixo, há quatro seções: Questões, Anotações, Cadernos e Análise. Cada questão é salva com disciplina, turma, conteúdo e o nível fácil, médio ou difícil. Use os filtros no topo para encontrar o que procura. Para criar uma nova questão, toque em Adicionar questão."
+  },
+  {
+   "id": "soru_yaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Escreva questões: nove tipos de questão",
+   "adimlar": [
+    "Escolha o tipo de questão",
+    "Texto, alternativas, imagem e resolução",
+    "Toque na alternativa certa, Salvar"
+   ],
+   "ekran": "k_soru_yaz",
+   "hedef": 0,
+   "metin": "Na tela Escrever uma questão, escolha primeiro o tipo: múltipla escolha, verdadeiro ou falso, completar lacunas, associação, ordenação, discursiva e outros. Escreva o enunciado, as alternativas, a imagem, se houver, e a resolução. Depois toque na letra da alternativa certa e salve."
+  },
+  {
+   "id": "soru_kes",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Recorte questões de livros ou PDFs",
+   "adimlar": [
+    "Escolha Recortar de PDF ou foto",
+    "Desenhe um retângulo em volta da questão",
+    "Escolha a resposta certa e toque em Adicionar como questão"
+   ],
+   "ekran": "k_soru_kes",
+   "hedef": 0,
+   "metin": "Para pegar uma questão de um livro de exercícios ou de um simulado em PDF, abra a página, desenhe com o dedo um retângulo em volta da questão, escolha a resposta certa e toque em Adicionar como questão. As questões entram no seu banco em segundos."
+  },
+  {
+   "id": "notlar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Resumo do conteúdo e dicas rápidas",
+   "adimlar": [
+    "Adicionar anotação na aba Anotações",
+    "Digite, importe de PDF ou Word, ou tire uma foto",
+    "Escreva o nome do conteúdo igual ao da prova"
+   ],
+   "ekran": "k_notlar",
+   "hedef": 0,
+   "metin": "Na aba Anotações, guarde suas notas de aula e resumos rápidos. Você pode digitar, importar de um PDF ou de um documento do Word, ou fotografar a página de um livro. Se você der ao conteúdo da anotação o mesmo nome do conteúdo da prova, o Netice recomenda essa anotação no boletim dos alunos que foram mal nesse conteúdo."
+  },
+  {
+   "id": "klasor",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Organize em pastas",
+   "adimlar": [
+    "Pastas por conteúdo, semana ou unidade",
+    "Toque numa pasta: só aparece o que está nela",
+    "Adicione vários documentos de uma vez"
+   ],
+   "ekran": "k_klasor",
+   "hedef": 0,
+   "metin": "Conforme suas anotações e questões aumentam, separe tudo em pastas. No botão Adicionar, escolha Nova pasta e dê um nome a ela, por exemplo, primeira semana ou Força e Movimento. Quando você toca numa pasta na faixa de pastas no topo, só aparece o que está dentro dela, e a nova anotação que você adicionar também vai para lá. Você pode adicionar vários PDFs ou documentos do Word de uma vez e colocar cada um na sua pasta."
+  },
+  {
+   "id": "yz_soru",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Questões com IA a partir das notas de aula",
+   "adimlar": [
+    "Abra uma anotação, Gerar questões a partir de uma anotação",
+    "Número de questões, alternativas e dificuldade",
+    "Revise e adicione ao banco as que aprovar"
+   ],
+   "ekran": "k_yz_soru",
+   "hedef": 1,
+   "metin": "Abra uma anotação e toque em Gerar questões a partir de uma anotação. Escolha o número de questões, o número de alternativas e a dificuldade. A IA sugere questões, respostas certas e resoluções curtas. Ao lado de cada questão aparece também de qual seção e de qual frase da anotação ela veio. Revise cada questão, corrija se precisar e adicione ao banco as que você aprovar com um toque. Este recurso usa a internet."
+  },
+  {
+   "id": "sihirbaz",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Assistente de caderno: três etapas",
+   "adimlar": [
+    "Questões: escolha no banco ou use a seleção automática",
+    "Aparência: título, tempo, colunas, tamanho da fonte",
+    "Caderno: versões A–H, gabarito, anexos"
+   ],
+   "ekran": "k_sihirbaz",
+   "hedef": 1,
+   "metin": "Na aba Cadernos, toque em Novo caderno. O assistente tem três etapas. Na etapa Questões, escolha as questões do banco uma a uma, ou informe a quantidade e a proporção de fáceis, médias e difíceis e deixe a seleção ser automática. Na etapa Aparência, defina o título, o tempo e o layout das colunas. Na etapa Caderno, defina as versões de caderno e os anexos."
+  },
+  {
+   "id": "zorluk_yuzde",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Você define a porcentagem de dificuldade",
+   "adimlar": [
+    "Porcentagem para fácil, médio e difícil",
+    "Proporções prontas: Equilibrado 30/50/20",
+    "Várias disciplinas: número de questões de cada uma"
+   ],
+   "ekran": "k_zorluk_yuzde",
+   "hedef": 0,
+   "metin": "Na janela Seleção automática, digite a porcentagem de questões fáceis, médias e difíceis. O total deve dar cem por cento. Se quiser, toque numa das proporções prontas, como Equilibrado, Mais fáceis ou Seletivo. Se escolher várias disciplinas, você informa separadamente quantas questões terá cada uma. Com a opção Das notas de aula, você também pode adicionar questões sobre os conteúdos das suas anotações na biblioteca. Com várias disciplinas, dá para definir também uma mistura de dificuldade diferente para cada uma."
+  },
+  {
+   "id": "kitapcik_kapak",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Capa, logotipo e fonte",
+   "adimlar": [
+    "Sete modelos de capa",
+    "Logotipo da instituição na capa e no cabeçalho",
+    "Escolha da fonte e do tamanho"
+   ],
+   "ekran": "k_kapak",
+   "hedef": 0,
+   "metin": "Na etapa Aparência, ative a Capa. Há sete modelos de capa: Simples, Oficial, Moderno, Centro de provas, Academia, Universidade e Infantil. Quando você escolhe o Logotipo da instituição, ele é impresso na capa e no cabeçalho da primeira página. Na mesma etapa, você também define a fonte e o tamanho da letra das questões."
+  },
+  {
+   "id": "kitapcik_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Caderno de questões pronto",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.06,
+      0.02,
+      0.94,
+      0.17
+     ],
+     "not": "Cabeçalho oficial, tempo e dados do aluno"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.17,
+      0.52,
+      0.55
+     ],
+     "not": "Questões organizadas em duas colunas"
+    }
+   ],
+   "metin": "Eis o resultado: um caderno de questões pronto para imprimir. No topo ficam o cabeçalho oficial, a data, o tempo e o número de questões. Logo abaixo, há o espaço para o aluno escrever o nome e o número. As questões ficam bem organizadas em duas colunas. Você recebe o caderno em PDF ou como arquivo do Word editável."
+  },
+  {
+   "id": "anahtar_pdf",
+   "tur": "belge",
+   "bolum": 4,
+   "baslik": "Cópia do professor: gabarito",
+   "pdf": "soru_kitapcigi",
+   "sayfa": 3,
+   "isaretler": [
+    {
+     "bul": "Questão",
+     "h": 0.09,
+     "not": "Dificuldade e distribuição das alternativas"
+    },
+    {
+     "bul": "QUESTÕES POR CONTEÚDO",
+     "h": 0.14,
+     "not": "Distribuição das questões por tema"
+    },
+    {
+     "bul": "Nº",
+     "h": 0.28,
+     "not": "Resposta, dificuldade e tema de cada questão"
+    }
+   ],
+   "metin": "Junto com o caderno vem também um gabarito detalhado, como cópia do professor. Numa única página, você vê a mistura de dificuldade, o equilíbrio das alternativas, a distribuição das questões por conteúdo e, para cada questão, a resposta certa, a dificuldade e o conteúdo. Se você gerou a questão a partir de uma anotação, na etapa Anexos do assistente de caderno dá para mostrar no gabarito a origem de cada questão: o nome da anotação, a seção e a frase em que a questão se baseia. Quando você toca em Criar prova, esse gabarito entra na prova automaticamente."
+  },
+  {
+   "id": "logolar",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Envie o logotipo da instituição uma vez só",
+   "adimlar": [
+    "Biblioteca › Logotipos",
+    "O Logotipo padrão é usado automaticamente",
+    "Também pode ser impresso na folha de respostas"
+   ],
+   "ekran": "k_logolar",
+   "hedef": 0,
+   "metin": "Na aba Logotipos da Biblioteca, envie uma vez o logotipo da sua escola, do seu cursinho ou da sua academia. O logotipo padrão, marcado com estrela, é usado automaticamente nos novos cadernos de prova. Se você ativar Imprimir logotipo da instituição ao imprimir os formulários, o logotipo também sai na faixa superior da folha de respostas. Isso não atrapalha a leitura."
+  },
+  {
+   "id": "b5",
+   "tur": "bolum",
+   "bolum": 5,
+   "metin": "Quinta parte: imprimir os formulários. Vamos preparar a folha de respostas que os alunos vão preencher."
+  },
+  {
+   "id": "form_yazdir",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Menu Imprimir formulários",
+   "adimlar": [
+    "Na tela da prova, menu ⋮, Imprimir formulários",
+    "Formulários nominais ou formulário em branco",
+    "Imprima em A4, sem ajustar a escala (100%)"
+   ],
+   "ekran": "05_form_yazdir",
+   "hedef": 0,
+   "metin": "No menu do canto superior direito da tela da prova, escolha Imprimir formulários. Formulários nominais gera uma página para cada aluno, já com nome e número impressos. Com o formulário em branco, você imprime quantas folhas quiser. Imprima em papel A4, sem ajustar a escala, ou seja, em tamanho cem por cento."
+  },
+  {
+   "id": "toplu_form",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Todas as disciplinas e turmas em um só PDF",
+   "adimlar": [
+    "Escolha as disciplinas e as turmas",
+    "Ordenar por turma, disciplina ou aluno",
+    "Página divisória, lista de entrega, formulário extra"
+   ],
+   "ekran": "k_toplu_form",
+   "hedef": 0,
+   "metin": "Para imprimir de uma vez os formulários de todas as disciplinas, em simulados ou no início do período, use Folhas de respostas em lote. Escolha as disciplinas e as turmas. Os formulários são organizados por turma, por disciplina ou por aluno. Você pode colocar no início de cada grupo uma página divisória com o nome da turma e da disciplina e a lista de entrega, e também pedir formulários extras em branco. Tudo vem em um único PDF."
+  },
+  {
+   "id": "optik_form",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "Folha de respostas nominal",
+   "pdf": "optik_form",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.1,
+      0.07,
+      0.56,
+      0.22
+     ],
+     "not": "Nome, turma, número e prova já impressos"
+    },
+    {
+     "kutu": [
+      0.56,
+      0.07,
+      0.9,
+      0.35
+     ],
+     "not": "Área para marcar o número do aluno"
+    },
+    {
+     "kutu": [
+      0.1,
+      0.34,
+      0.32,
+      0.8
+     ],
+     "not": "Área de respostas"
+    },
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "not": "Quadrados pretos nos quatro cantos"
+    }
+   ],
+   "metin": "Esta é a folha de respostas do Netice. O nome, a turma e o número do aluno, além do nome da prova, já vêm impressos. À direita fica a área para marcar o número, e à esquerda a área de respostas. Os quadrados pretos nos quatro cantos permitem que a câmera leia a folha de forma rápida e correta. Já os quadradinhos à esquerda são um código de máquina que identifica a prova e o aluno. Não escreva em cima deles."
+  },
+  {
+   "id": "kisa_quiz",
+   "tur": "belge",
+   "bolum": 5,
+   "baslik": "Formulário de quiz curto: quatro alunos por página",
+   "pdf": "kisa_quiz_formu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "Cada quarto é o formulário de um aluno"
+    }
+   ],
+   "metin": "Para provas curtas de até dez questões, o formulário de quiz curto economiza papel: cabem os formulários de quatro alunos em uma única folha A4. Você corta a folha em quatro e distribui. Cada parte é lida separadamente."
+  },
+  {
+   "id": "sablon",
+   "tur": "ekran",
+   "bolum": 5,
+   "baslik": "Escaneie também o formulário da sua editora",
+   "adimlar": [
+    "Em Configurações, Outros formulários, Novo modelo",
+    "Escolha uma foto do formulário",
+    "O Netice encontra sozinho as bolinhas, o número e o campo de documento"
+   ],
+   "ekran": "k_sablon",
+   "hedef": null,
+   "metin": "Se a sua escola usa a folha de respostas de uma editora, você também pode escaneá-la. Em Configurações, vá em Outros formulários, adicione um Novo modelo e escolha uma foto do formulário em branco. O Netice encontra sozinho as bolinhas de resposta, o número do aluno, o número de documento e campos como nome completo e data de nascimento. Você pode compartilhar o modelo com outros professores."
+  },
+  {
+   "id": "b6",
+   "tur": "bolum",
+   "bolum": 6,
+   "metin": "Sexta parte: escanear as folhas. É aqui que o Netice é mais rápido."
+  },
+  {
+   "id": "okut_dugme",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Toque em Escanear",
+   "adimlar": [
+    "Botão verde Escanear na tela da prova",
+    "A câmera abre, modo contínuo pronto",
+    "Coloque as folhas sobre uma superfície plana"
+   ],
+   "ekran": "06_okut",
+   "hedef": 0,
+   "metin": "Toque no botão verde Escanear na tela da prova. A câmera abre e o modo contínuo já está pronto. Coloque as folhas sobre uma superfície plana, como uma mesa. Luz do dia ou luz do teto é o ideal. Tente não fazer sombra sobre a folha."
+  },
+  {
+   "id": "okuma",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Dois segundos por folha",
+   "sinav": "9-A · Quiz de Física 2 (exemplo)",
+   "alt": "20 questões · 5 alternativas",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Enquadre a folha com os quatro cantos visíveis",
+    "Formulário detectado · lendo",
+    "Escaneada · coloque a próxima folha"
+   ],
+   "metin": "Segure o celular sobre a folha. Quando os quadrados dos quatro cantos entram na moldura da tela, os cantos ficam verdes e o Netice tira a foto sozinho. Não precisa apertar nenhum botão. Você recebe uma confirmação com som e vibração, e o nome e a nota do aluno aparecem embaixo. Você só coloca a próxima folha.",
+   "adimlar": [
+    "Enquadre a folha",
+    "Quando os cantos ficam verdes, a foto é tirada sozinha",
+    "Confirmação sonora, nome e nota na tela"
+   ]
+  },
+  {
+   "id": "okuma_ipucu",
+   "tur": "okuma",
+   "bolum": 6,
+   "baslik": "Siga as dicas da tela",
+   "uyari": true,
+   "sinav": "9-A · Quiz de Física 2 (exemplo)",
+   "alt": "20 questões · 5 alternativas",
+   "ogrenci": "Şule Güneş · 1042",
+   "puan": "70,0",
+   "dyb": [
+    14,
+    5,
+    1
+   ],
+   "ipuclari": [
+    "Aproxime-se um pouco",
+    "Segure o celular paralelo à folha",
+    "A luz está refletindo · incline um pouco o celular"
+   ],
+   "metin": "Se a leitura demorar, veja a dica com a lâmpada no alto da tela. O Netice diz o que você precisa fazer, por exemplo: aproxime-se um pouco, segure o celular paralelo à folha, a luz está refletindo, ou está escuro, acenda a lanterna. Se você escanear a mesma folha duas vezes sem querer, a segunda leitura não é adicionada.",
+   "adimlar": [
+    "Aproxime-se um pouco",
+    "Segure o celular paralelo à folha",
+    "A luz está refletindo · incline um pouco o celular",
+    "Está escuro · acenda a lanterna"
+   ]
+  },
+  {
+   "id": "isaretli",
+   "tur": "resim",
+   "bolum": 6,
+   "baslik": "Como fica uma folha escaneada?",
+   "resim": "build/screenshots/isaretli_kagit_onizleme.png",
+   "kirp": [
+    0.5,
+    0.15,
+    0.97,
+    0.95
+   ],
+   "isaretler": [
+    {
+     "kutu": [
+      0.08,
+      0.33,
+      0.38,
+      0.82
+     ],
+     "not": "Verde: certo · vermelho: errado · amarelo: em branco"
+    },
+    {
+     "kutu": [
+      0.72,
+      0.84,
+      0.92,
+      0.93
+     ],
+     "not": "Nota e número de acertos, erros e em branco"
+    }
+   ],
+   "metin": "Cada folha escaneada é endireitada, e os resultados são desenhados sobre ela e guardados. As respostas certas aparecem com um círculo verde e as erradas com um círculo vermelho. Nas questões erradas, a alternativa correta fica marcada com um círculo verde tracejado, e as questões em branco ficam em amarelo. No canto aparecem a nota e o número de acertos, erros e questões em branco. Se um aluno contestar a correção, você pode mostrar essa imagem a ele."
+  },
+  {
+   "id": "galeri_pdf",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Fotos e PDF digitalizado",
+   "adimlar": [
+    "Escolher da galeria: todas as fotos tiradas",
+    "PDF digitalizado: cada página é uma folha",
+    "Transferência por Wi-Fi entre computador e celular"
+   ],
+   "ekran": "07_okut_ekrani",
+   "hedef": 0,
+   "metin": "Se você já fotografou as folhas antes, use Escolher da galeria e selecione todas de uma vez. Se tiver um PDF com várias páginas, gerado no scanner da escola, envie pelo PDF digitalizado. Cada página é lida como uma folha separada. No programa de computador, você também pode ler um PDF com várias folhas do mesmo jeito e transferir por Wi-Fi para o computador as folhas escaneadas no celular."
+  },
+  {
+   "id": "toplu_okut",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Leia todas as turmas juntas",
+   "adimlar": [
+    "Escanear: o Netice pergunta como você quer ler",
+    "Folhas misturadas vão para a turma certa",
+    "Folha sem turma encontrada: De quem é a folha?"
+   ],
+   "ekran": "k_toplu_okut",
+   "hedef": 0,
+   "metin": "Se você aplicou a mesma prova em várias turmas, não precisa separar as folhas por turma. Ao tocar em Escanear, escolha Ler todas as turmas juntas. Escaneie as folhas misturadas. Cada folha vai para a turma certa pelo número do aluno, pela turma, pelo número de identidade ou pelo nome. Se a turma de alguma folha não for encontrada, o Netice pergunta de quem é a folha. Mesmo que os formulários de disciplinas com número de questões diferente estejam misturados em um só PDF, cada folha vai para a sua disciplina."
+  },
+  {
+   "id": "telefondan_al",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Escaneie com o telefone e receba no computador",
+   "adimlar": [
+    "No computador: Receber do celular",
+    "No celular: Escanear › Escanear para o computador",
+    "Código de 4 dígitos, mesma rede Wi-Fi"
+   ],
+   "ekran": "k_bilgisayara_okut",
+   "hedef": 0,
+   "metin": "Se a sua prova está no computador, você pode escanear as folhas com a câmera do celular mesmo assim. No computador, na tela Ler folhas, clique em Receber do celular. Vai aparecer um código de quatro dígitos. No celular, toque em Escanear e escolha Escanear para o computador. Selecione o computador na lista e digite o código. O resultado de cada folha escaneada aparece na hora na prova do computador. Não precisa de internet nem de conta. Os dois só precisam estar na mesma rede Wi-Fi."
+  },
+  {
+   "id": "kontrol",
+   "tur": "ekran",
+   "bolum": 6,
+   "baslik": "Revisão e correção",
+   "adimlar": [
+    "Em Resultados, toque no aluno",
+    "Corrija a questão com aviso amarelo",
+    "Escaneie de novo com Excluir esta leitura"
+   ],
+   "ekran": "k_okuma_sil",
+   "hedef": 0,
+   "metin": "Na lista de resultados, toque em um aluno para ver as respostas lidas. Questões com duas alternativas marcadas ou com marcação muito fraca aparecem com um aviso amarelo. Toque nelas para corrigir. Mesmo que o número do aluno esteja na lista com zeros à esquerda, a folha é associada ao aluno certo. Se ainda assim alguma folha não for associada, é só escolher o aluno na lista. Com Excluir esta leitura, você apaga a folha e pode escaneá-la de novo."
+  },
+  {
+   "id": "b7",
+   "tur": "bolum",
+   "bolum": 7,
+   "metin": "Sétima parte: resultados e análise da prova. Assim que as folhas são lidas, os resultados e as análises já ficam prontos."
+  },
+  {
+   "id": "sonuclar",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Resultados prontos na hora",
+   "adimlar": [
+    "Média da turma, mediana, confiabilidade",
+    "Gráfico de distribuição das notas",
+    "Lista de alunos com acertos, erros e em branco"
+   ],
+   "ekran": "08_sonuclar",
+   "hedef": 0,
+   "metin": "Na aba Resultados, você vê a média da turma, a mediana, o desvio padrão e a confiabilidade da prova. Logo abaixo ficam o gráfico de distribuição das notas e a lista com a nota e o número de acertos, erros e questões em branco de cada aluno. Os alunos que ainda não tiveram a folha escaneada aparecem separados."
+  },
+  {
+   "id": "analiz_ekran",
+   "tur": "ekran",
+   "bolum": 7,
+   "baslik": "Aba Análise: todos os relatórios estão aqui",
+   "adimlar": [
+    "Relatório da prova e boletins dos alunos",
+    "Excel e lista de notas",
+    "Envio para o Classroom e o Moodle"
+   ],
+   "ekran": "09_analiz",
+   "hedef": 0,
+   "metin": "Na aba Análise, tem o cartão Gerar relatório. Com um toque, você gera o relatório da prova, os boletins de toda a turma, as planilhas de Excel e as listas de notas, as etiquetas de resultado e as sugestões de ensino. Você também pode enviar os resultados para o Google Classroom ou o Moodle. Agora vamos ver esses relatórios um por um."
+  },
+  {
+   "id": "analiz_masaustu",
+   "tur": "masaustu",
+   "bolum": 7,
+   "baslik": "Análise na tela grande",
+   "adimlar": [
+    "Dificuldade e discriminação questão por questão",
+    "Desempenho por conteúdo e habilidade",
+    "Gráficos em uma única tela"
+   ],
+   "ekran": "analiz",
+   "metin": "No programa de computador, a mesma análise aparece com mais espaço. A dificuldade e a discriminação de cada questão, o desempenho por conteúdo e por habilidade e os gráficos ficam lado a lado, em uma única tela."
+  },
+  {
+   "id": "rapor_sayfalar",
+   "tur": "sayfalar",
+   "bolum": 7,
+   "baslik": "Relatório de análise da prova: 6 páginas",
+   "pdf": "sinav_raporu",
+   "metin": "O relatório da prova é um documento oficial de seis páginas, pronto para imprimir. Ele traz as estatísticas gerais, comentários automáticos e um plano de ação, gráficos, a análise de habilidades, o mapa de calor de habilidades, a lista de resultados da turma e a análise de itens. Você pode apresentar esse relatório na reunião da equipe da área ou à direção da escola.",
+   "etiketler": [
+    "Estatísticas gerais",
+    "Comentários e plano de ação",
+    "Análise de habilidades",
+    "Mapa de calor de habilidades",
+    "Lista de resultados da turma",
+    "Análise de itens"
+   ]
+  },
+  {
+   "id": "rapor_s1",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Página 1: Estatísticas gerais",
+   "pdf": "sinav_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "RELATÓRIO DA PROVA",
+     "h": 0.09,
+     "not": "Média da turma"
+    },
+    {
+     "bul": "Estatísticas gerais",
+     "h": 0.3,
+     "not": "Média, mediana, taxa de aprovação, confiabilidade"
+    },
+    {
+     "bul": "Resumo dos gráficos",
+     "h": 0.2,
+     "not": "Níveis de desempenho e distribuição das respostas"
+    }
+   ],
+   "metin": "Na primeira página, a média da turma aparece em destaque, com números grandes. A seção Estatísticas gerais mostra a participação, a média, a mediana, a taxa de aprovação, a nota mais alta e a mais baixa, o coeficiente de confiabilidade e o erro de medida. O Resumo dos gráficos mostra os níveis de desempenho e a distribuição de acertos, erros e questões em branco em gráficos de rosca."
+  },
+  {
+   "id": "rapor_s2",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Página 2: Comentários e plano de ação",
+   "pdf": "sinav_raporu",
+   "sayfa": 2,
+   "isaretler": [
+    {
+     "kutu": [
+      0.05,
+      0.07,
+      0.95,
+      0.22
+     ],
+     "not": "Comentários automáticos do Netice"
+    },
+    {
+     "bul": "E agora? Plano de ação",
+     "h": 0.13,
+     "not": "E agora? Plano de ação"
+    },
+    {
+     "bul": "Gráfico de dificuldade das questões",
+     "h": 0.17,
+     "not": "Dificuldade e discriminação questão por questão"
+    }
+   ],
+   "metin": "Na segunda página, o Netice comenta a prova por você: se ela foi difícil, quantos alunos foram aprovados, se a confiabilidade é suficiente e se alguma questão do gabarito precisa ser conferida. Logo abaixo vem um plano de ação com o título E agora?, e um gráfico que mostra a dificuldade de cada questão."
+  },
+  {
+   "id": "rapor_s4",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Página 4: Mapa de calor de habilidades",
+   "pdf": "sinav_raporu",
+   "sayfa": 4,
+   "isaretler": [
+    {
+     "bul": "Mapa de calor de habilidades",
+     "h": 0.42,
+     "not": "Desempenho de cada aluno em cada habilidade"
+    },
+    {
+     "bul": "Turma",
+     "h": 0.03,
+     "x": [
+      0.05,
+      0.95
+     ],
+     "not": "Média da turma por habilidade"
+    }
+   ],
+   "metin": "O mapa de calor de habilidades mostra em cores o desempenho de cada aluno em cada conteúdo. Verde quer dizer setenta por cento ou mais, amarelo vai de cinquenta a sessenta e nove por cento, e coral quer dizer abaixo de cinquenta por cento. Com uma olhada, você vê qual aluno precisa de apoio em qual conteúdo. Na última linha fica a média da turma em cada habilidade."
+  },
+  {
+   "id": "rapor_s5",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Página 5: Lista de resultados da turma",
+   "pdf": "sinav_raporu",
+   "sayfa": 5,
+   "isaretler": [
+    {
+     "bul": "Posição",
+     "h": 0.25,
+     "not": "Posição, acertos, erros, em branco, líquido e nota"
+    },
+    {
+     "bul": "Posição",
+     "h": 0.25,
+     "x": [
+      0.62,
+      0.95
+     ],
+     "not": "Percentil, Escore T e nível da nota"
+    }
+   ],
+   "metin": "Na Lista de resultados da turma, os alunos aparecem em ordem de desempenho: acertos, erros, em branco, líquido e nota. Nas colunas à direita aparecem o percentil, ou seja, a porcentagem da turma que o aluno superou, o escore T padronizado e o nível da nota."
+  },
+  {
+   "id": "rapor_s6",
+   "tur": "belge",
+   "bolum": 7,
+   "baslik": "Página 6: Análise de itens",
+   "pdf": "sinav_raporu",
+   "sayfa": 6,
+   "isaretler": [
+    {
+     "bul": "Questão",
+     "h": 0.3,
+     "x": [
+      0.05,
+      0.5
+     ],
+     "not": "p: dificuldade · D: discriminação · r: correlação"
+    },
+    {
+     "bul": "Questão",
+     "h": 0.3,
+     "x": [
+      0.48,
+      0.95
+     ],
+     "not": "Distribuição das respostas e comentário"
+    }
+   ],
+   "metin": "A última página é a Análise de itens. Para cada questão, são calculados o índice de dificuldade, o índice de discriminação e a correlação item-total. Você vê quantos alunos marcaram cada alternativa. Os distratores que não funcionam e as questões que precisam ser revisadas aparecem claramente na coluna de comentários. Assim, sua próxima prova fica ainda melhor."
+  },
+  {
+   "id": "b8",
+   "tur": "bolum",
+   "bolum": 8,
+   "metin": "Capítulo oito: relatórios para alunos e responsáveis. Vamos preparar relatórios individuais para cada aluno."
+  },
+  {
+   "id": "ogrenci_ekran",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Evolução do aluno",
+   "adimlar": [
+    "Toque no aluno: histórico e evolução",
+    "Alerta Pode precisar de apoio",
+    "Definir uma meta pessoal"
+   ],
+   "ekran": "10_ogrenci",
+   "hedef": 0,
+   "metin": "Ao tocar no nome de um aluno, você vê a linha de evolução dele em todas as provas. Quando a nota de um aluno cai muito, o Netice mostra o alerta Pode precisar de apoio. Esse alerta aparece só para o professor. Você também pode definir uma meta pessoal para o aluno."
+  },
+  {
+   "id": "karne",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Boletim da prova do aluno",
+   "pdf": "ogrenci_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "BOLETIM DO ALUNO",
+     "h": 0.14,
+     "not": "Nota, posição, percentil, acertos e erros"
+    },
+    {
+     "bul": "Comparação com a turma",
+     "h": 0.08,
+     "not": "Comparação com a média da turma"
+    },
+    {
+     "bul": "Desempenho por habilidade / conteúdo",
+     "h": 0.11,
+     "not": "Aluno e turma, conteúdo por conteúdo"
+    },
+    {
+     "bul": "Respostas",
+     "h": 0.2,
+     "not": "Respostas, observação de evolução, questões para revisar"
+    }
+   ],
+   "metin": "O Boletim do aluno mostra tudo em uma única página. No topo ficam a nota, a posição na turma, o percentil e o número de acertos e erros. A seção Comparação com a turma mostra onde o aluno está em relação à média da turma e à nota mais alta. Em Desempenho por habilidade, o aluno aparece com uma barra verde e a turma com uma barra azul-marinho, lado a lado. No final, ficam a resposta de cada questão, uma observação sobre a evolução e as questões recomendadas para revisar."
+  },
+  {
+   "id": "toplu_belge",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Os documentos da turma inteira de uma vez",
+   "adimlar": [
+    "Escolha os tipos de documento",
+    "Escolha os alunos e a ordem",
+    "PDF único ou um arquivo por aluno"
+   ],
+   "ekran": "k_toplu_belge",
+   "hedef": 0,
+   "metin": "A Impressão em lote de documentos prepara, em sequência, os documentos da ficha do aluno para a turma inteira. Marque os que quiser: boletim, página de evolução, folha corrigida, quadro de respostas, teste de revisão, ficha de autoavaliação ou certificado de parabéns. Escolha os alunos e a ordem. Você pode imprimir tudo como um PDF único ou gerar um arquivo separado para cada aluno. Na impressão frente e verso, as folhas não se misturam."
+  },
+  {
+   "id": "veli",
+   "tur": "masaustu",
+   "bolum": 8,
+   "baslik": "Envie o boletim aos responsáveis",
+   "adimlar": [
+    "WhatsApp, e-mail, SMS, Telegram, Viber, LINE",
+    "Próximo responsável com um toque",
+    "Seu próprio modelo de mensagem"
+   ],
+   "ekran": "veli",
+   "metin": "Ao tocar em Enviar boletim aos responsáveis, primeiro você escolhe como enviar: WhatsApp, e-mail, SMS, Telegram, Viber, LINE ou o menu de compartilhamento. O boletim vai em PDF, com uma mensagem pronta. Com Enviar a todos os responsáveis, você envia os boletins da turma inteira em sequência, e cada responsável recebe o do próprio filho. O botão Próximo abre o responsável seguinte. Você pode trocar a mensagem pelo seu próprio modelo e importar os telefones e e-mails dos responsáveis de uma lista do Excel."
+  },
+  {
+   "id": "sonuclarim",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "O resultado no celular do aluno via QR code",
+   "adimlar": [
+    "Como abrir o resultado: senha, número, telefone do responsável",
+    "Duração e informações visíveis",
+    "Imprima os cartões com QR code"
+   ],
+   "ekran": "k_sonuclarim",
+   "hedef": 0,
+   "metin": "Se quiser que os alunos vejam o resultado no próprio celular, abra QR code de Meus resultados no menu da prova. Primeiro, escolha como o resultado será aberto: uma senha pessoal para cada aluno, o número de matrícula, os quatro últimos dígitos do telefone do responsável ou do número de identidade, ou uma senha única para a turma. Depois, defina por quanto tempo ele fica disponível e quais informações aparecem, como nota, líquido, posição e habilidades. Imprima os cartões e distribua. Quando o aluno ou o responsável escaneia o QR code, o resultado abre na página neticeoptik ponto com barra sonuc ou na seção Meus resultados do aplicativo Netice. O resultado não é enviado a nenhum servidor. Ele fica criptografado dentro do próprio QR code."
+  },
+  {
+   "id": "telefonsuz_sonuc",
+   "tur": "ekran",
+   "bolum": 8,
+   "baslik": "Entrega de resultados sem celular",
+   "adimlar": [
+    "Cartões de código e ficha de resultado fechada",
+    "Lista com códigos, sem nomes",
+    "Canto de resultados e Lousa digital"
+   ],
+   "ekran": "k_telefonsuz_sonuc",
+   "hedef": 0,
+   "metin": "Em escolas militares e escolas de polícia, os alunos não usam smartphone. Para esses casos, existe a Entrega de resultados sem celular no menu da prova. Cada aluno recebe um código de resultado exclusivo desta prova. Você pode recortar os Cartões de código e entregá-los em mãos, distribuir fichas fechadas com o nome por fora e o resultado por dentro, ou afixar no mural uma lista com códigos, sem nomes. No Canto de resultados, o computador da escola abre em tela cheia. O aluno digita o código, vê só o próprio resultado e a tela se fecha sozinha. Na Lousa digital, os resultados aparecem desfocados e ficam legíveis quando o aluno mantém o dedo pressionado. Não precisa de internet nem de servidor."
+  },
+  {
+   "id": "degerlendirme",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Ficha de autoavaliação do aluno",
+   "pdf": "degerlendirme_kagidi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Kerem Kurt",
+     "h": 0.05,
+     "not": "Nota do aluno"
+    },
+    {
+     "bul": "Questão",
+     "h": 0.2,
+     "not": "O aluno marca o motivo do erro"
+    },
+    {
+     "kutu": [
+      0.06,
+      0.48,
+      0.94,
+      0.8
+     ],
+     "not": "Preparação, plano e recado ao professor"
+    }
+   ],
+   "metin": "A Ficha de autoavaliação do aluno ajuda o aluno a refletir sobre os próprios erros depois da prova. Para cada questão que errou ou deixou em branco, ele marca o motivo: falta de atenção, não sabia o conteúdo, entendi mal a questão, erro de cálculo ou o tempo não foi suficiente. Depois, escreve como se preparou para a prova e qual é o plano para a próxima."
+  },
+  {
+   "id": "etiketler",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Rótulos dos resultados",
+   "pdf": "sonuc_etiketleri",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.36,
+      0.13
+     ],
+     "not": "Uma etiqueta para cada aluno"
+    }
+   ],
+   "metin": "Os Rótulos dos resultados trazem, em uma pequena etiqueta, o nome de cada aluno, o número de acertos, erros e em branco, o líquido e a nota. Imprima, recorte e cole na prova ou no caderno do aluno."
+  },
+  {
+   "id": "gruplar",
+   "tur": "belge",
+   "bolum": 8,
+   "baslik": "Grupos de estudo",
+   "pdf": "calisma_gruplari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Grupo de apoio",
+     "h": 0.16,
+     "not": "Grupo de apoio"
+    },
+    {
+     "bul": "Grupo de reforço",
+     "h": 0.16,
+     "not": "Grupo de reforço"
+    },
+    {
+     "bul": "Grupo de aprofundamento",
+     "h": 0.1,
+     "not": "Grupo de aprofundamento"
+    }
+   ],
+   "metin": "O relatório Grupos de estudo divide a turma em três grupos de acordo com os resultados. Quem ficou abaixo da nota mínima vai para o Grupo de apoio. Quem passou, mas ficou abaixo de oitenta e cinco por cento, vai para o Grupo de reforço. E os melhores ficam no Grupo de aprofundamento. Para cada grupo, já vêm prontas as habilidades em que focar e as atividades sugeridas."
+  },
+  {
+   "id": "b9",
+   "tur": "bolum",
+   "bolum": 9,
+   "metin": "Capítulo nove: análise da turma e da escola. Vamos comparar as turmas e montar o panorama geral da escola."
+  },
+  {
+   "id": "sube_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "Comparar turmas",
+   "adimlar": [
+    "Comparar turmas na tela Início",
+    "Selecione as provas que serão comparadas",
+    "Destaques e diferenças"
+   ],
+   "ekran": "k_sinif_analiz",
+   "hedef": 0,
+   "metin": "Se você aplicou a mesma prova em várias turmas, Comparar turmas, na tela Início, coloca as turmas lado a lado. Nos cartões, você vê a melhor turma, a média geral, as taxas de aprovação e a diferença entre as turmas."
+  },
+  {
+   "id": "sube_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Relatório de comparação entre turmas",
+   "pdf": "sube_karsilastirmasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Comparar turmas",
+     "h": 0.2,
+     "not": "Tabela-resumo e gráfico"
+    },
+    {
+     "bul": "Desempenho por habilidade",
+     "h": 0.1,
+     "not": "Desempenho nas habilidades por turma"
+    },
+    {
+     "bul": "Questão",
+     "h": 0.08,
+     "not": "Taxa de acerto questão por questão"
+    }
+   ],
+   "metin": "No relatório, a média, a mediana e a taxa de aprovação de cada turma aparecem em uma tabela-resumo, junto com gráficos. Depois, o desempenho nas habilidades é comparado turma por turma, e a taxa de acerto de cada questão também. No final, há uma classificação geral com todas as turmas."
+  },
+  {
+   "id": "genel_ekran",
+   "tur": "ekran",
+   "bolum": 9,
+   "baslik": "Análise geral da escola",
+   "adimlar": [
+    "Análise geral no Início",
+    "Selecione o período e a turma",
+    "Relatório em PDF no canto superior direito"
+   ],
+   "ekran": "k_genel_istatistik",
+   "hedef": 0,
+   "metin": "A tela Análise geral mostra todas as suas turmas e todos os alunos que fizeram a prova em um só lugar. Use os filtros no alto para escolher o período, por exemplo os últimos trinta dias ou todo o histórico, e as turmas. Com o botão no canto superior direito, você gera essa análise como Relatório em PDF."
+  },
+  {
+   "id": "genel_pdf",
+   "tur": "belge",
+   "bolum": 9,
+   "baslik": "Relatório de Estatísticas gerais",
+   "pdf": "genel_analiz",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Desempenho geral",
+     "h": 0.12,
+     "not": "Desempenho geral, participação, taxa de aprovação"
+    },
+    {
+     "bul": "Distribuição das notas",
+     "h": 0.12,
+     "not": "Distribuição das notas"
+    },
+    {
+     "bul": "Classificação das turmas",
+     "h": 0.12,
+     "not": "Classificação das turmas e níveis de desempenho"
+    },
+    {
+     "bul": "Melhores alunos",
+     "h": 0.1,
+     "not": "Melhores alunos"
+    }
+   ],
+   "metin": "O relatório de Estatísticas gerais foi feito para a direção da escola. No topo aparecem o desempenho geral, o número de provas e de alunos, a participação e a taxa de aprovação. Em seguida vêm a distribuição das notas, a classificação das turmas, os níveis de desempenho e os melhores alunos. Nas páginas seguintes estão os alunos que mais evoluíram e o desempenho nas habilidades."
+  },
+  {
+   "id": "b10",
+   "tur": "bolum",
+   "bolum": 10,
+   "metin": "Capítulo dez: fim do período e do ano. Vamos juntar em um único relatório as provas que você aplicou durante o período."
+  },
+  {
+   "id": "donem_ekran",
+   "tur": "ekran",
+   "bolum": 10,
+   "baslik": "Relatório de fim de período",
+   "adimlar": [
+    "Relatório de fim de período no Início",
+    "Selecione a turma e o período",
+    "Marque as provas e defina o peso (1×, 2×, 3×)"
+   ],
+   "ekran": "k_donem",
+   "hedef": 1,
+   "metin": "Abra o Relatório de fim de período no Início e selecione a turma e o período. Marque as provas que vão entrar na nota do período; você pode dar peso dois ou três a uma prova importante. O Netice calcula sozinho a nota do período ponderada de cada aluno."
+  },
+  {
+   "id": "donem_pdf",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Planilha de notas do fim do período",
+   "pdf": "donem_sonu_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Planilha de notas do fim do período",
+     "h": 0.06,
+     "not": "Alunos, número de provas, média da turma"
+    },
+    {
+     "bul": "Prova",
+     "h": 0.05,
+     "not": "Provas e pesos"
+    },
+    {
+     "kutu": [
+      0.05,
+      0.4,
+      0.95,
+      0.8
+     ],
+     "not": "Nota do período de cada aluno"
+    }
+   ],
+   "metin": "Na Planilha de notas do fim do período aparece primeiro o resumo do período e, depois, as provas incluídas e seus pesos. Na tabela, a nota de cada aluno em cada prova e a nota do período ponderada aparecem lado a lado."
+  },
+  {
+   "id": "donem_karne",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Boletim de habilidades do período",
+   "pdf": "donem_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.06,
+     "not": "Média do período"
+    },
+    {
+     "bul": "Provas",
+     "h": 0.08,
+     "not": "Provas e diferença em relação à turma"
+    },
+    {
+     "bul": "Habilidades",
+     "h": 0.14,
+     "not": "Habilidades, pontos fortes, sugestões"
+    }
+   ],
+   "metin": "O Boletim de habilidades do período tem uma página separada para cada aluno. Nela aparecem a média do período, as provas que ele fez e a diferença em relação à média da turma, o gráfico de evolução e o desempenho em cada habilidade comparado com a turma. No final estão os pontos fortes e os temas que o aluno deve estudar."
+  },
+  {
+   "id": "kazanim_takip",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Tabela de acompanhamento de habilidades",
+   "pdf": "kazanim_takibi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Tabela de acompanhamento de habilidades",
+     "h": 0.08,
+     "not": "Alcançadas, em parte, não alcançadas"
+    },
+    {
+     "bul": "Período",
+     "h": 0.08,
+     "not": "Tendência de cada habilidade prova a prova"
+    }
+   ],
+   "metin": "A Tabela de acompanhamento de habilidades mostra como cada habilidade evoluiu ao longo do período. Ela indica quantos alunos alcançaram a habilidade, alcançaram em parte ou não alcançaram, e uma seta mostra se o resultado subiu ou caiu de uma prova para outra. Na segunda página há uma tabela de habilidades aluno por aluno."
+  },
+  {
+   "id": "devir",
+   "tur": "belge",
+   "bolum": 10,
+   "baslik": "Dossiê de transferência do aluno",
+   "pdf": "devir_dosyasi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "bul": "Elif Kaya",
+     "h": 0.09,
+     "not": "Média do ano e evolução"
+    },
+    {
+     "bul": "Habilidades",
+     "h": 0.08,
+     "not": "Habilidades dominadas"
+    },
+    {
+     "bul": "Temas fortes",
+     "h": 0.1,
+     "not": "Nota para o novo professor"
+    }
+   ],
+   "metin": "No fim do ano, ou quando o aluno muda de turma, o Dossiê de transferência do aluno é muito útil. A média do ano, a evolução da primeira à última prova, as habilidades dominadas e as que ainda faltam, os temas em que ele vai bem e uma nota para o novo professor ficam reunidos em uma só página."
+  },
+  {
+   "id": "b11",
+   "tur": "bolum",
+   "bolum": 11,
+   "metin": "Capítulo onze: visual pensado para crianças no Fundamental um. Cadernos e boletins coloridos para os alunos pequenos."
+  },
+  {
+   "id": "cocuk_sablon",
+   "tur": "ekran",
+   "bolum": 11,
+   "baslik": "Modelo Infantil / Fundamental I",
+   "adimlar": [
+    "Etapa Aparência no assistente de cadernos",
+    "Escolha o modelo Infantil / Fundamental I",
+    "Escolha o Tema de cores: Arco-íris, Floresta, Oceano, Espaço"
+   ],
+   "ekran": "k_cocuk",
+   "hedef": 0,
+   "metin": "Na etapa Aparência do assistente de cadernos, escolha o modelo Infantil e Fundamental um. Ele traz letras grandes, números das questões coloridos e instruções adequadas para crianças. Você pode escolher um dos temas de cores: Arco-íris, Floresta, Oceano ou Espaço. Em provas de até trinta questões, as respostas são marcadas em um quadrinho no canto da primeira página, sem precisar de folha de respostas separada."
+  },
+  {
+   "id": "cevap_kartlari",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Cartões-resposta com nome",
+   "pdf": "isimli_cevap_kartlari",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.02,
+      0.02,
+      0.5,
+      0.5
+     ],
+     "not": "Um cartão com o nome de cada criança"
+    }
+   ],
+   "metin": "Se quiser, você pode imprimir cartões-resposta coloridos com o nome de cada criança. A criança pinta o círculo da resposta certa, e você lê o cartão com o celular."
+  },
+  {
+   "id": "cocuk_sinif",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "O boletim da nossa turma",
+   "pdf": "cocuk_sinif_raporu",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.2
+     ],
+     "not": "Resumo da turma"
+    },
+    {
+     "bul": "Nossa turma, questão por questão",
+     "h": 0.16,
+     "not": "Nossa turma, questão por questão"
+    },
+    {
+     "bul": "Nossos temas",
+     "h": 0.12,
+     "not": "Nossos temas e nossa evolução"
+    }
+   ],
+   "metin": "Nas provas infantis, o relatório da turma também é simples e colorido. No topo aparecem o número de alunos que fizeram a prova, a média da turma e os alunos aprovados. Depois vêm o desempenho da turma questão por questão, as questões mais fáceis e as que precisam ser revisadas, os temas e a evolução da turma."
+  },
+  {
+   "id": "cocuk_karne",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Boletim infantil",
+   "pdf": "cocuk_karnesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.03,
+      0.02,
+      0.97,
+      0.22
+     ],
+     "not": "Nota, estrelinhas e frase de incentivo"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.36,
+      0.97,
+      0.57
+     ],
+     "not": "Eu e minha turma, e meus conteúdos"
+    },
+    {
+     "kutu": [
+      0.03,
+      0.57,
+      0.97,
+      0.82
+     ],
+     "not": "Minha jornada"
+    }
+   ],
+   "metin": "O boletim infantil traz a nota, estrelinhas e uma frase de incentivo adequada para a criança. Ela compara a própria nota com a média da turma e vê seus temas e sua jornada de evolução nas últimas provas. No final, há espaço para um recado do professor e para a assinatura dos pais."
+  },
+  {
+   "id": "tebrik",
+   "tur": "belge",
+   "bolum": 11,
+   "baslik": "Certificado de desempenho",
+   "pdf": "tebrik_belgesi",
+   "sayfa": 1,
+   "isaretler": [
+    {
+     "kutu": [
+      0.15,
+      0.25,
+      0.85,
+      0.7
+     ],
+     "not": "Certificado com o nome do aluno"
+    }
+   ],
+   "metin": "Para os alunos que se destacam, um certificado de desempenho colorido e com o nome de cada um também fica pronto com um toque. Muitas vezes, é o relatório favorito das crianças."
+  },
+  {
+   "id": "b12",
+   "tur": "bolum",
+   "bolum": 12,
+   "metin": "Capítulo doze: o programa para computador e seus dados."
+  },
+  {
+   "id": "masaustu",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Programa para Windows e Mac",
+   "adimlar": [
+    "Menu agrupado à esquerda",
+    "Atalhos e provas recentes no painel",
+    "Todo recurso do celular também no computador"
+   ],
+   "ekran": "ana_sayfa",
+   "metin": "O programa do Netice para Windows e Mac leva todos os recursos do celular para a tela grande. O menu à esquerda agrupa as tarefas, e o painel principal mostra atalhos e as provas recentes. Analisar relatórios, trabalhar com o banco de questões e montar cadernos de prova é mais confortável no computador."
+  },
+  {
+   "id": "masaustu_kitapcik",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Caderno de prova e biblioteca no computador",
+   "adimlar": [
+    "Visualização ampla em dois painéis",
+    "Pré-visualização ao lado",
+    "Leitura em lote de PDFs digitalizados"
+   ],
+   "ekran": "kitapcik",
+   "metin": "Ao montar um caderno de prova no computador, você escolhe as questões à esquerda e vê a pré-visualização na hora, à direita. Também dá para ler em lote, no computador, os PDFs gerados pelo scanner."
+  },
+  {
+   "id": "telefonsuz",
+   "tur": "masaustu",
+   "bolum": 12,
+   "baslik": "Instituições onde não se usa smartphone",
+   "adimlar": [
+    "Leia as folhas digitalizadas em PDF",
+    "Entregue os resultados impressos em lote",
+    "Analise na lousa digital, sem nomes"
+   ],
+   "ekran": "analiz",
+   "metin": "Em escolas militares, na academia de polícia, em escolas superiores de formação policial e em escolas da gendarmaria, os alunos não usam smartphone. Todo o trabalho no Netice é feito pelo computador. Ao escolher o tipo de instituição em Dados da instituição, já vêm prontos títulos, patentes e nomes de grupo como companhia e pelotão. Digitalize as folhas de respostas no scanner da instituição como um PDF de várias páginas; o Netice no computador lê cada página como uma folha separada. Imprima os resultados em um único PDF com Impressão em lote de documentos e entregue em mãos. Abra a tela de análise numa lousa digital com Windows ou num computador ligado à lousa e analise o desempenho questão por questão com a turma, sem mostrar nomes. Não precisa de internet nem de conta; os dados ficam no computador da instituição."
+  },
+  {
+   "id": "yedek",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Faça backup e restaure",
+   "adimlar": [
+    "Backup local automático todo dia",
+    "Fazer backup / Restaurar",
+    "Backup no Google Drive, se quiser"
+   ],
+   "ekran": "k_yedek",
+   "hedef": null,
+   "metin": "Seus dados ficam só no seu dispositivo; nada é enviado para a internet. O Netice faz um backup automático todos os dias. Em Configurações, use Fazer backup para salvar como arquivo e Restaurar para levar tudo para outro dispositivo. Se quiser, também pode fazer backup no Google Drive."
+  },
+  {
+   "id": "yazi_tipi",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Fonte e tamanho",
+   "adimlar": [
+    "68 fontes prontas",
+    "Mais de 1.800 opções na biblioteca",
+    "Aumente ou diminua o texto da tela"
+   ],
+   "ekran": "k_yazi_tipi",
+   "hedef": 0,
+   "metin": "Na seção Aparência das Configurações, escolha a fonte do aplicativo e dos documentos. Há sessenta e oito fontes prontas; com o botão da biblioteca, você pode buscar por idioma e baixar mais de mil e oitocentas fontes. O ajuste Tamanho da fonte aumenta o texto em todas as telas. A fonte dos documentos vale para cadernos de prova, relatórios e boletins."
+  },
+  {
+   "id": "rozet",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Selos das lojas nos documentos",
+   "adimlar": [
+    "Selos oficiais das lojas e QR code",
+    "Escolha onde aparecem",
+    "Podem ser desativados no Pro"
+   ],
+   "ekran": "k_rozet",
+   "hedef": 0,
+   "metin": "No rodapé dos relatórios, boletins, cadernos de prova e folhas de respostas que o Netice gera, aparecem os selos oficiais das lojas e um QR code para baixar o app. Os colegas que virem o documento podem baixar o Netice por ali. Em Configurações, na seção Documentos, você escolhe onde eles aparecem, quais lojas, o QR code e o tamanho do selo. Na versão gratuita os selos permanecem; com o Netice Pro, você pode desativá-los."
+  },
+  {
+   "id": "muzik",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Música para trabalhar",
+   "adimlar": [
+    "Obras clássicas livres de direitos",
+    "Suas próprias playlists",
+    "Encontre e adicione música livre de direitos"
+   ],
+   "ekran": "k_muzik",
+   "hedef": 0,
+   "metin": "Enquanto trabalha, você pode ouvir ao fundo obras livres de direitos de grandes compositores. Em Perfil, abra Música e toque numa faixa ou ouça no modo aleatório. Monte suas próprias listas com Nova playlist; com Encontrar música livre de direitos, busque novas faixas por tema e adicione. A música continua tocando enquanto você navega pelo app; para parar, use o pequeno player na parte de baixo da tela. Na primeira vez que toca, a faixa é baixada para o dispositivo e depois toca até sem internet."
+  },
+  {
+   "id": "sil",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Selecione e exclua provas",
+   "adimlar": [
+    "Selecionar e excluir em Provas recentes",
+    "Toque no círculo ou em Selecionar tudo",
+    "Foi sem querer? Desfazer em até 6 segundos"
+   ],
+   "ekran": "k_secildi",
+   "hedef": 0,
+   "metin": "Para limpar provas antigas, toque em Selecionar e excluir na seção Provas recentes da tela inicial. Aparece um círculo de seleção no canto de cada cartão; marque as que quer excluir e toque na lixeira. Seus alunos e turmas não são excluídos. O mesmo jeito de selecionar existe nas listas de alunos, nas folhas e na biblioteca. Se excluir algo por engano, toque em Desfazer, que aparece embaixo, em até seis segundos."
+  },
+  {
+   "id": "yardim",
+   "tur": "ekran",
+   "bolum": 12,
+   "baslik": "Ficou com dúvida? Ajuda",
+   "adimlar": [
+    "Manual do usuário e perguntas frequentes",
+    "Guias em vídeo por capítulo",
+    "Baixe o guia em PDF"
+   ],
+   "ekran": "13_yardim",
+   "hedef": 0,
+   "metin": "Se ficar com alguma dúvida, abra Ajuda no menu de baixo. Lá estão o manual do usuário passo a passo, perguntas frequentes com busca, guias em vídeo capítulo por capítulo e um guia em PDF para imprimir. Se baixar os guias em vídeo uma vez, pode assistir sem internet. Na seção Relatórios de exemplo, você também vê exemplos de todos os relatórios mostrados neste treinamento."
+  },
+  {
+   "id": "b13",
+   "tur": "bolum",
+   "bolum": 13,
+   "metin": "Último capítulo: Netice Pro."
+  },
+  {
+   "id": "pro",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "Grátis e Pro",
+   "adimlar": [
+    "Leitura, resultados e Excel sempre grátis",
+    "Pro: todos os relatórios, boletins, cadernos A–H, backup no Drive",
+    "Pro + IA: mais questões"
+   ],
+   "ekran": "k_pro",
+   "hedef": 0,
+   "metin": "Ler folhas, ver os resultados e exportar para Excel é sempre grátis. Com o Netice Pro, você libera todos os relatórios, boletins, cadernos de prova de A a H, backup no Google Drive e uma cota mensal de questões com IA. Numa instalação nova, dá para testar o Pro de graça por um tempo. Os planos e os preços atualizados estão na tela Netice Pro, em Perfil."
+  },
+  {
+   "id": "okul_paketi",
+   "tur": "ekran",
+   "bolum": 13,
+   "baslik": "Pacote para escola e área",
+   "adimlar": [
+    "Desconto a partir de 5 professores",
+    "Pedir orçamento para sua escola",
+    "Com o código da instituição, todos viram Pro"
+   ],
+   "ekran": "k_okul",
+   "hedef": 1,
+   "metin": "Se cinco ou mais professores da mesma escola assinarem juntos, o Pro sai com desconto para cada um. Na tela Pacote para escola e área, informe os dados da escola e o número de professores e peça uma proposta. Depois da aprovação, a escola recebe um código institucional, e cada professor digita esse código no próprio app."
+  },
+  {
+   "id": "kapanis",
+   "tur": "kapanis",
+   "baslik": "Do papel ao resultado, em segundos.",
+   "faydalar": [
+    "Prepare",
+    "Escaneie",
+    "Analise",
+    "Gere relatórios"
+   ],
+   "adres": "www.neticeoptik.com",
+   "eposta": "info@neticeoptik.com",
+   "magazalar": "Google Play · App Store · Microsoft Store · Mac App Store",
+   "metin": "Parabéns, você concluiu a Netice Akademi. Agora você já pode preparar sua prova, ler as folhas em segundos, interpretar as análises e compartilhar todos os tipos de relatório. Se tiver dúvidas, escreva para info arroba neticeoptik ponto com ou visite www ponto neticeoptik ponto com. Boas provas!"
+  }
+ ],
+ "album_baslik": "Álbum de relatórios",
+ "album_alt": "Todos os relatórios completos que o Netice gera com dados de exemplo",
+ "album": [
+  [
+   "optik_form",
+   "Folha de respostas (com nome)"
+  ],
+  [
+   "kisa_quiz_formu",
+   "Formulário de quiz curto"
+  ],
+  [
+   "cevap_anahtari",
+   "Gabarito"
+  ],
+  [
+   "soru_kitapcigi",
+   "Caderno de questões"
+  ],
+  [
+   "sinav_raporu",
+   "Relatório de análise da prova"
+  ],
+  [
+   "ogrenci_karnesi",
+   "Boletim do aluno"
+  ],
+  [
+   "degerlendirme_kagidi",
+   "Ficha de autoavaliação do aluno"
+  ],
+  [
+   "sonuc_etiketleri",
+   "Rótulos dos resultados"
+  ],
+  [
+   "calisma_gruplari",
+   "Grupos de estudo"
+  ],
+  [
+   "sube_karsilastirmasi",
+   "Comparar turmas"
+  ],
+  [
+   "genel_analiz",
+   "Análise geral"
+  ],
+  [
+   "donem_sonu_raporu",
+   "Relatório de fim de período"
+  ],
+  [
+   "donem_karnesi",
+   "Boletim do período"
+  ],
+  [
+   "kazanim_takibi",
+   "Acompanhamento de objetivos"
+  ],
+  [
+   "devir_dosyasi",
+   "Dossiê de transferência do aluno"
+  ],
+  [
+   "isimli_cevap_kartlari",
+   "Cartões-resposta com nome"
+  ],
+  [
+   "cocuk_sinif_raporu",
+   "Relatório de turma infantil"
+  ],
+  [
+   "cocuk_karnesi",
+   "Boletim infantil"
+  ],
+  [
+   "tebrik_belgesi",
+   "Certificado de desempenho"
+  ]
+ ],
+ "sunum": {
+  "anlatim": "Narração",
+  "icindekiler": "Sumário",
+  "sayfa": "página",
+  "rapor_sayfa": "Álbum de relatórios, página",
+  "kapanis": "Encerramento",
+  "yt_baslik_etiket": "TÍTULO",
+  "yt_aciklama_etiket": "DESCRIÇÃO",
+  "yt_baslik": "Netice Akademi {0}: {1} | Tutorial de uso do Netice",
+  "yt_giris": "Capítulo {0} da Netice Akademi: {1}.",
+  "yt_ogrenecekler": "Neste capítulo você vai aprender:",
+  "yt_konular": "Temas do capítulo:",
+  "yt_liste": "A Netice Akademi tem {0} capítulos. Você pode assistir a todo o curso em ordem pela playlist.",
+  "yt_indir": "Baixe o Netice grátis: procure \"Netice\" na App Store. Todos os links de download (Android, Windows, Mac): www.neticeoptik.com",
+  "yt_tanim": "Netice é um app para ler folhas de respostas, analisar provas e preparar boletins e relatórios. Não precisa de cadastro, e seus dados ficam no seu aparelho.",
+  "yt_etiketler": "#Netice #LeituraÓptica #AnáliseDeProvas #Professor #Educação #FolhaDeRespostas #Boletim",
+  "yt_oku_beni": "NETICE AKADEMI · PACOTE PARA UPLOAD NO YOUTUBE\n\nPara cada capítulo há um vídeo (.mp4) e um arquivo de texto (.txt) com o mesmo nome. No arquivo de texto já estão prontos o TÍTULO e a DESCRIÇÃO para colar no YouTube.\n\nPassos para o upload:\n1. studio.youtube.com > Criar > Enviar vídeos; selecione os vídeos em ordem, começando pelo 01.\n2. Para cada vídeo, cole o título e a descrição do arquivo .txt com o mesmo nome.\n3. Selecione \"Não é conteúdo para crianças\" (é voltado para professores).\n4. Crie uma playlist e adicione os vídeos em ordem.\n5. Se quiser, escolha como miniatura o quadro de abertura do capítulo.",
+  "yt_tam": "Título, descrição e marcações de tempo dos capítulos para o vídeo completo (em uma só parte):",
+  "yt_tam_aciklama": "Todos os passos para quem nunca usou o Netice, desde adicionar uma turma até os boletins e os relatórios de fim de período.",
+  "yt_dk": "{0} min"
+ },
+ "dil": "pt",
+ "_kaynak_ozet": {
+  "kapak": "39e3431412",
+  "harita": "db7ba77f08",
+  "b1": "4b997d8117",
+  "kurulum": "ad207b697d",
+  "ana_sayfa": "05a497a4a1",
+  "kurum": "aff2e5ace8",
+  "resmi_baslik": "929003bf6a",
+  "not_sistemi": "2ca8039ca6",
+  "ayarlar": "bf0f4029e4",
+  "b2": "6c4a2c2a97",
+  "siniflar": "2491a1fffd",
+  "ogrenci_ekle": "2bada0ab7f",
+  "b3": "4331d898f0",
+  "yeni_sinav": "4257bd81a5",
+  "anahtar": "c1a1cdee41",
+  "sinav_ayar": "bd33222fdd",
+  "kitapcik_turu": "770e8b3838",
+  "b4": "6930e30195",
+  "kutuphane": "715956e99c",
+  "soru_yaz": "24d63b8e1e",
+  "soru_kes": "3bb5c16d1c",
+  "notlar": "77b3505428",
+  "klasor": "ffafcf0e3a",
+  "yz_soru": "dd8c583bdb",
+  "sihirbaz": "556e3c2aa5",
+  "zorluk_yuzde": "5387d7878a",
+  "kitapcik_kapak": "7df6253124",
+  "kitapcik_pdf": "d200c2d7a1",
+  "anahtar_pdf": "fe6f115567",
+  "logolar": "3fd1d42b2b",
+  "b5": "72bfa11932",
+  "form_yazdir": "29269f6775",
+  "toplu_form": "12aa924eec",
+  "optik_form": "dd3469aef4",
+  "kisa_quiz": "9d4ba6f337",
+  "sablon": "b2fa504c3b",
+  "b6": "f4d659f767",
+  "okut_dugme": "636e170ff0",
+  "okuma": "9edda310ee",
+  "okuma_ipucu": "790a2191ad",
+  "isaretli": "2c95e7b960",
+  "galeri_pdf": "467a84c114",
+  "toplu_okut": "b0e66dace7",
+  "telefondan_al": "6c8b0ab2bd",
+  "kontrol": "76f980219d",
+  "b7": "33354e59be",
+  "sonuclar": "52871240eb",
+  "analiz_ekran": "156ec6cb5f",
+  "analiz_masaustu": "32fc4d55a3",
+  "rapor_sayfalar": "cae2a3c2c9",
+  "rapor_s1": "11214135b5",
+  "rapor_s2": "432ac51ec5",
+  "rapor_s4": "e3b0e24cea",
+  "rapor_s5": "628d677c01",
+  "rapor_s6": "744cc6fb42",
+  "b8": "e80b824b36",
+  "ogrenci_ekran": "8e1c06153e",
+  "karne": "99bfea6f7f",
+  "toplu_belge": "93dc856ffa",
+  "veli": "41b1ca5bcd",
+  "sonuclarim": "5f74e94554",
+  "telefonsuz_sonuc": "4611d91039",
+  "degerlendirme": "c094aab4a7",
+  "etiketler": "2c80b11ce5",
+  "gruplar": "11f15c41d8",
+  "b9": "40dc1ce3ab",
+  "sube_ekran": "05d713e786",
+  "sube_pdf": "b24e7e77e3",
+  "genel_ekran": "9a391eb233",
+  "genel_pdf": "1ac3ac7d59",
+  "eokul": "8383959201",
+  "b10": "075aa9cbf1",
+  "donem_ekran": "ad44f90825",
+  "donem_pdf": "696eac8afb",
+  "donem_karne": "5c0377f4a0",
+  "kazanim_takip": "0358b6234e",
+  "devir": "4c1ba4442b",
+  "b11": "6052dfeac9",
+  "cocuk_sablon": "1563477203",
+  "cevap_kartlari": "de1e0e65a3",
+  "cocuk_sinif": "c1c1eefc24",
+  "cocuk_karne": "f3b9e48137",
+  "tebrik": "cbcf92b994",
+  "b12": "d6388fdb79",
+  "masaustu": "40dee4eb84",
+  "masaustu_kitapcik": "d0a8dda9df",
+  "telefonsuz": "791d3f3c82",
+  "yedek": "33e8440eb6",
+  "yazi_tipi": "99c3af39c2",
+  "rozet": "a255b0d353",
+  "muzik": "bfbb146606",
+  "sil": "befcbf5099",
+  "yardim": "daf948b7fe",
+  "b13": "1d4f447cd8",
+  "pro": "cd0215af30",
+  "okul_paketi": "514235922b",
+  "kapanis": "f496b6dcde"
+ },
+ "_genel_ozet": "3ace803976"
+}
