@@ -77,6 +77,18 @@ UI = {
 }.get(LANG) or dict(bolum='CHAPTER', ogren='In this chapter', sayfa='Page', dakika='min', bolum_s='chapters')
 
 DATA = json.load(open(f'{ROOT}/tool/video/akademi_{LANG}.json', encoding='utf-8'))
+try:
+    _APP = {} if LANG == 'tr' else json.load(open(f'{ROOT}/l10n/{LANG}.json', encoding='utf-8'))
+except OSError:
+    _APP = {}
+
+
+def tl(key, *args):
+    """Uygulamanın kendi çevirisi (kamera ekranı kopyasındaki yazılar)."""
+    out = _APP.get(key) or key
+    for i, a in enumerate(args):
+        out = out.replace('{%d}' % i, str(a))
+    return out
 CHAPTERS = {b['no']: b for b in DATA['bolumler']}
 
 
@@ -455,7 +467,7 @@ def camera_screen(sc, t, sp):
     f13 = F(13 * S, True)
     tot = 24
     cnt = 23 + (1 if read else 0)
-    l1, l2 = 'Seri mod açık', f'{cnt} / {tot} okundu'
+    l1, l2 = tl('Seri mod açık'), tl('{0} okundu', f'{cnt} / {tot}')
     w1 = d.textlength(l1, font=f13) + (9 + 6) * S + 24 * S
     w2 = d.textlength(l2, font=f13) + 24 * S
     x = Wp / 2 - (w1 + 8 * S + w2) / 2
@@ -531,7 +543,7 @@ def camera_screen(sc, t, sp):
     # İpucu hapı (kameranın üstünde)
     if warn:
         hi = min(n - 1, int(t / (t_detect / n))) if not detected else -1
-        hint = hints[hi] if hi >= 0 else ('Okundu · sıradaki kâğıdı koyun' if read else 'Form algılandı · okunuyor')
+        hint = hints[hi] if hi >= 0 else (tl('Okundu · sıradaki kâğıdı koyun') if read else tl('Form algılandı · okunuyor'))
         ic, icc = (0xf854, AMBER + (255,)) if hi >= 0 else (None, None)
     else:
         hint = hints[2] if read else (hints[1] if detected else hints[0])
@@ -574,7 +586,7 @@ def camera_screen(sc, t, sp):
                         outline=(255, 255, 255, 61), width=S)
     gi = mat(0xf29d, 18 * S, (255, 255, 255))
     gx = 16 * S + 52 * S
-    lab = 'Galeri / PDF'
+    lab = tl('Galeri / PDF')
     gfw = d.textlength(lab, font=F(12 * S, True))
     im.paste(gi, (int(gx - (gi.width + 6 * S + gfw) / 2), int(by0 + 27 * S - gi.height / 2)), gi)
     d.text((gx - (gi.width + 6 * S + gfw) / 2 + gi.width + 6 * S, by0 + 27 * S), lab, font=F(12 * S, True),
@@ -582,7 +594,7 @@ def camera_screen(sc, t, sp):
     bx0 = 16 * S + 104 * S + 12 * S
     d.rounded_rectangle([bx0, by0, Wp - 16 * S, by0 + 54 * S], 16 * S, fill=EMERALD_D + (255,))
     ck = mat(0xf636, 20 * S, (255, 255, 255))
-    lab2 = 'Bitir ve sonuçlar'
+    lab2 = tl('Bitir ve sonuçlar')
     lw = d.textlength(lab2, font=F(15 * S, True))
     mx = (bx0 + Wp - 16 * S) / 2
     im.paste(ck, (int(mx - (ck.width + 8 * S + lw) / 2), int(by0 + 27 * S - ck.height / 2)), ck)
