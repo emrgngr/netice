@@ -50,6 +50,9 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.9', [
+        ReleaseItem(tr('Bazı Windows bilgisayarlarda müzik araması ve indirmelerdeki bağlantı hatası giderildi.')),
+      ]),
       ReleaseNote('1.0.8', [
         ReleaseItem(tr('Bazı bilgisayarlarda açılmayan rehber videoları ve müzik araması düzeltildi.')),
         ReleaseItem(tr('Küçük düzeltmeler ve hız iyileştirmeleri.')),

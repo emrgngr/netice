@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:netice/core/net_proxy.dart';
 
@@ -15,5 +17,12 @@ HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settin
     expect(SystemProxy.parseRegQuery(on.replaceFirst('0x1', '0x0')), isNull);
     expect(SystemProxy.parseRegQuery('    ProxyEnable    REG_DWORD    0x1\n    ProxyServer    REG_SZ    proxy:3128\n')!.$1,
         'proxy:3128');
+  });
+
+  test('kök sertifika listesi eklenir, kurulu olanlar hata vermez', () {
+    final pem = File('assets/certs/mozilla_roots.pem').readAsStringSync();
+    expect(RegExp('BEGIN CERTIFICATE').allMatches(pem).length, greaterThan(100));
+    final ctx = SystemProxy.contextWithRoots(pem);
+    expect(ctx, isNotNull);
   });
 }
