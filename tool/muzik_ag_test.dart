@@ -46,6 +46,6 @@ void main() {
     final n = await m.discover(MusicTopic.all.first, 'Keşif');
     expect(n, greaterThan(0));
     expect(m.playlists.single.trackIds.length, n);
-  }, skip: const bool.fromEnvironment('COMMONS') ? false : 'Wikimedia bu ortamdan erişilemiyor; CI\'da COMMONS=1 ile çalışır',
+  }, skip: const String.fromEnvironment('COMMONS').isNotEmpty ? false : 'Wikimedia bu ortamdan erişilemiyor; CI\'da COMMONS=1 ile çalışır',
       timeout: const Timeout(Duration(minutes: 5)));
 }

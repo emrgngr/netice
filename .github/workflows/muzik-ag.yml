@@ -23,5 +23,9 @@ jobs:
         with:
           flutter-version: 3.50.0
           cache: true
+      - name: Commons yanıtı (ham)
+        run: |
+          curl -sS -m 30 -A 'NeticeApp/1.0 (https://www.neticeoptik.com; info@neticeoptik.com)' -o r.json -w 'HTTP %{http_code}\n' 'https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&generator=search&gsrnamespace=6&gsrlimit=5&gsrsearch=piano%20filetype:audio&prop=videoinfo&viprop=url|size|mime|extmetadata|derivatives&viextmetadatafilter=LicenseShortName&origin=*'
+          head -c 1500 r.json; echo
       - run: flutter pub get
       - run: flutter test tool/muzik_ag_test.dart --dart-define=COMMONS=1 -r expanded
