@@ -16,6 +16,13 @@ import '../l10n/l10n.dart';
 /// Sütunlar başlıklardan otomatik tahmin edilir: ad, soyad, (okul) no,
 /// sınıf/şube. "Ad Soyad" tek sütunsa son kelime soyad sayılır.
 class StudentImport {
+  static var _seq = 0;
+
+  /// Benzersiz öğrenci kimliği. Saat çözünürlüğü düşük bilgisayarlarda
+  /// (Windows) aynı Excel'in sayfaları aynı anda okunabildiği için zamanın
+  /// yanında artan bir sayaç da kullanılır.
+  static String _newId(int i) => 's${DateTime.now().microsecondsSinceEpoch}_${_seq++}_$i';
+
   static String _norm(String s) => s
       .toLowerCase()
       .replaceAll('ı', 'i')
@@ -162,7 +169,7 @@ class StudentImport {
       if (!seen.add('$klass|$no|${name.join(' ')}')) continue;
       final last = name.removeLast();
       out.add(Student(
-        id: 's${DateTime.now().microsecondsSinceEpoch}_${i++}',
+        id: _newId(i++),
         firstName: name.join(' '),
         lastName: last,
         number: no,
@@ -367,7 +374,7 @@ class StudentImport {
       final no = at(iNo).replaceAll(RegExp(r'\D'), '');
       if (first.isEmpty && last.isEmpty) continue;
       out.add(Student(
-        id: 's${DateTime.now().microsecondsSinceEpoch}_${i++}',
+        id: _newId(i++),
         firstName: first,
         lastName: last,
         number: no,

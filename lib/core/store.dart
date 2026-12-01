@@ -403,6 +403,40 @@ class AppStore extends ChangeNotifier {
 
   bool _migrated = false;
 
+  /// Eski sürümlerde Excel'in birden çok sayfası aynı anda okunduğunda
+  /// (Windows'ta saat çözünürlüğü düşük) farklı sınıflardaki öğrenciler aynı
+  /// kimliği alabiliyordu. Tekrarlananlara yeni kimlik verilir; kâğıtlar,
+  /// sınavının sınıfındaki öğrenciye bağlanır.
+  bool _fixDuplicateStudentIds() {
+    final byId = <String, List<int>>{};
+    for (var i = 0; i < students.length; i++) {
+      byId.putIfAbsent(students[i].id, () => []).add(i);
+    }
+    var changed = false;
+    var n = 0;
+    for (final e in byId.entries.where((e) => e.value.length > 1)) {
+      final classOf = {for (final i in e.value) i: students[i].className};
+      // İlki kimliğini korur; diğerleri yeni kimlik alır.
+      final newIds = <String, String>{};
+      for (final i in e.value.skip(1)) {
+        final id = '${e.key}_d${n++}';
+        students[i] = students[i].copyWith(id: id);
+        newIds.putIfAbsent(classOf[i]!, () => id);
+      }
+      final firstClass = classOf[e.value.first]!;
+      for (var k = 0; k < sheets.length; k++) {
+        final sh = sheets[k];
+        if (sh.studentId != e.key) continue;
+        final cls = examById(sh.examId)?.className;
+        if (cls == null || cls == firstClass) continue;
+        final id = newIds[cls];
+        if (id != null) sheets[k] = sh.copyWith(studentId: id);
+      }
+      changed = true;
+    }
+    return changed;
+  }
+
   Future<void> load({Directory? dir}) async {
     final base = dir ?? await getApplicationSupportDirectory();
     _file = File('${base.path}${Platform.pathSeparator}netice_data.json');
@@ -525,6 +559,7 @@ class AppStore extends ChangeNotifier {
     sheets
       ..clear()
       ..addAll(sh);
+    if (_fixDuplicateStudentIds()) _migrated = true;
     templates
       ..clear()
       ..addAll([for (final t in (j['templates'] as List?) ?? const []) FormTemplate.fromJson((t as Map).cast<String, dynamic>())]);
