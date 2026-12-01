@@ -200,11 +200,19 @@ class _MusicOverlayState extends State<MusicOverlay> {
           SizedBox(
             height: 44,
             child: Row(children: [
-              const SizedBox(width: 14),
-              Icon(Icons.volume_down_rounded, color: Colors.white.withValues(alpha: 0.75), size: 20),
+              const SizedBox(width: 6),
+              _btn(music.volume == 0 ? Icons.volume_off_rounded : Icons.volume_down_rounded, tr('Sesi kıs'),
+                  () => music.stepVolume(-1),
+                  key: const Key('muzik_bar_kis'), size: 20),
               Expanded(child: _VolumeBar(value: music.volume, onChanged: music.setVolume)),
-              Icon(Icons.volume_up_rounded, color: Colors.white.withValues(alpha: 0.75), size: 20),
-              const SizedBox(width: 14),
+              _btn(Icons.volume_up_rounded, tr('Sesi aç'), () => music.stepVolume(1), key: const Key('muzik_bar_ac'), size: 20),
+              SizedBox(
+                width: 40,
+                child: Text('%${(music.volume * 100).round()}',
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w700)),
+              ),
+              const SizedBox(width: 4),
             ]),
           ),
         // İnce ilerleme çizgisi (yeşil).
@@ -239,6 +247,7 @@ class _VolumeBar extends StatelessWidget {
           key: const Key('muzik_bar_ses_cubugu'),
           behavior: HitTestBehavior.opaque,
           onTapDown: (d) => set(d.localPosition),
+          onHorizontalDragStart: (d) => set(d.localPosition),
           onHorizontalDragUpdate: (d) => set(d.localPosition),
           child: SizedBox(
             height: 36,

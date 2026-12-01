@@ -433,6 +433,7 @@ class MusicService extends ChangeNotifier {
     } else if (p.source == null || error != null) {
       await play(index!);
     } else {
+      _applyVolume();
       await p.resume();
     }
   }
@@ -480,11 +481,29 @@ class MusicService extends ChangeNotifier {
     if (!testMode) await _player?.seek(d);
   }
 
+  Timer? _volumeSave;
+
+  /// Ses düzeyi (0–1). Çubuk sürüklenirken her harekette çağrılır: çizgi
+  /// hemen güncellenir, ayar dosyası ise sürükleme bitince bir kez yazılır
+  /// (Windows'ta her harekette dosya yazmak çubuğu takılı gösteriyordu).
   void setVolume(double v) {
-    volume = v.clamp(0.0, 1.0);
-    _player?.setVolume(volume);
+    volume = (v.clamp(0.0, 1.0) * 100).roundToDouble() / 100;
     notifyListeners();
-    _savePrefs();
+    _applyVolume();
+    if (testMode) return;
+    _volumeSave?.cancel();
+    _volumeSave = Timer(const Duration(milliseconds: 600), _savePrefs);
+  }
+
+  /// Sesi bir adım (%10) açar ya da kısar.
+  void stepVolume(int dir) => setVolume(volume + dir * 0.1);
+
+  void _applyVolume() {
+    final p = _player;
+    if (p == null || testMode) return;
+    try {
+      p.setVolume(volume).catchError((_) {});
+    } catch (_) {}
   }
 
   void setShuffle(bool v) {
