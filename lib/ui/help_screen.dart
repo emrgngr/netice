@@ -7,6 +7,7 @@ import 'section_icons.dart';
 import 'service_cards.dart';
 import 'theme.dart';
 import 'video_guide_screen.dart';
+import 'video_library_screen.dart';
 import 'video_offline.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
@@ -124,16 +125,15 @@ class _HelpScreenState extends State<HelpScreen> {
                     (ctx) => VideoGuide.share(ctx, lang: VideoGuide.defaultLang(), section: VideoGuide.promo, title: tr('Tanıtım videosu'))),
               ],
             ),
+            // Telefonda telefon videolarının, bilgisayarda Netice Akademi'nin tam listesi.
             ServiceCard(
-              icon: Icons.play_arrow_rounded,
+              icon: VideoGuide.desktop ? Icons.school_rounded : Icons.play_arrow_rounded,
               color: const Color(0xFF3B4BC8),
-              title: tr('Video rehber'),
-              subtitle: tr('Açılıştan raporlara kadar, sesli anlatımla adım adım.'),
-              onTap: () => VideoGuideScreen.open(context),
-              actions: [
-                mini(tr('Videoyu paylaş'), Icons.share_rounded,
-                    (ctx) => VideoGuide.share(ctx, lang: VideoGuide.defaultLang(), title: tr('Video rehber'))),
-              ],
+              title: VideoGuide.desktop ? tr('Netice Akademi videoları') : tr('Video rehber'),
+              subtitle: VideoGuide.desktop
+                  ? tr('Programın tüm özellikleri 13 bölümde, sesli anlatımla.')
+                  : tr('Açılıştan raporlara kadar, sesli anlatımla adım adım.'),
+              onTap: () => VideoLibraryScreen.open(context),
             ),
             ServiceCard(
               icon: Icons.picture_as_pdf_rounded,

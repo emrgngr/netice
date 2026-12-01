@@ -17,7 +17,11 @@ import 'widgets.dart';
 /// (`rehber_paket_<dil>.zip`) başka bir cihazda indirilip "Dosyadan yükle" ile alınır.
 class VideoOffline {
   /// Bir dilin bütün videoları: genel rehber, bölüm videoları ve tanıtım videosu.
-  static List<String?> all() => [null, ...VideoGuide.sections, VideoGuide.promo];
+  /// Bilgisayarda: bilgisayar tanıtımı, yatay tanıtım ve Akademi'nin 13 bölümü
+  /// (tek parça Akademi videosu bölümlerin aynısı olduğundan toplu indirilmez).
+  static List<String?> all({bool? wide}) => (wide ?? VideoGuide.desktop)
+      ? [null, VideoGuide.promo, for (var n = 1; n <= VideoGuide.akademiChapters; n++) VideoGuide.akademiPart(n)]
+      : [null, ...VideoGuide.sections, VideoGuide.promo];
 
   /// Paket bağlantısı (rehber.yml her dil için üretir).
   static String packageUrl(String lang) => '${VideoGuide.baseUrl}/rehber_paket_$lang.zip';
@@ -83,8 +87,8 @@ class VideoOffline {
   static Future<int> importFiles(List<String> paths) async {
     final names = <String>{};
     for (final l in VideoGuide.languages) {
-      for (final s in all()) {
-        for (final wide in [false, true]) {
+      for (final wide in [false, true]) {
+        for (final s in [...all(wide: wide), VideoGuide.akademiFull]) {
           names.add(VideoGuide.urlFor(l, s, wide).split('/').last);
         }
       }

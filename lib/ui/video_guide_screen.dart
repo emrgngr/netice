@@ -45,6 +45,18 @@ class VideoGuide {
   /// Akademi bölüm videoları hazır olan diller (akademi.yml).
   static const akademiLanguages = ['tr', 'en', 'es', 'ru', 'ar', 'fr', 'pt'];
 
+  /// Akademi'nin tamamı ve bölümleri ([section] olarak).
+  static const akademiFull = 'akademi';
+  static String akademiPart(int n) => 'akademi_${n.toString().padLeft(2, '0')}';
+  static const akademiChapters = 13;
+
+  /// Bu video bir Akademi videosu mu (bilgisayarda kılavuz bölümleri de Akademi'yi açar).
+  static bool isAkademi(String? section, [bool? wide]) =>
+      section != null && (section.startsWith(akademiFull) || ((wide ?? desktop) && akademiChapter.containsKey(section)));
+
+  /// Akademi seslendirmesi o dilde yoksa İngilizcesi açılır.
+  static String akademiLang(String lang) => akademiLanguages.contains(lang) ? lang : 'en';
+
   /// Kılavuz bölümünün karşılığı olan Akademi bölümü.
   static const akademiChapter = {
     'start': 1, 'library': 4, 'exam': 3, 'print': 5, 'scan': 6, 'fix': 6,
@@ -54,13 +66,15 @@ class VideoGuide {
   /// [section] verilmezse tüm uygulamayı anlatan rehber videosu. [wide] verilmezse
   /// bilgisayarda yatay, telefonda dikey video.
   static String urlFor(String lang, [String? section, bool? wide]) {
+    if (section == akademiFull) return '$akademiUrl/Netice_Akademi_${akademiLang(lang)}.mp4';
+    if (section != null && section.startsWith('akademi_')) {
+      return '$akademiUrl/akademi_${akademiLang(lang)}_${section.substring(8)}.mp4';
+    }
     if (wide ?? desktop) {
       if (section == null) return '$siteUrl/${lang}_bilgisayar.mp4';
       if (section == promo) return '$promoUrl/egitim_$lang.mp4';
       final n = akademiChapter[section];
-      if (n != null && akademiLanguages.contains(lang)) {
-        return '$akademiUrl/akademi_${lang}_${n.toString().padLeft(2, '0')}.mp4';
-      }
+      if (n != null) return urlFor(lang, akademiPart(n));
     }
     return section == null
         ? '$baseUrl/rehber_$lang.mp4'
@@ -429,8 +443,12 @@ class _VideoGuideScreenState extends State<VideoGuideScreen> {
             },
             itemBuilder: (_) => [
               for (final l in AppLanguage.all)
-                if (VideoGuide.languages.contains(l.code))
-                  CheckedPopupMenuItem(value: l.code, checked: l.code == _lang, child: Text('${l.flag}  ${l.name}')),
+                if ((VideoGuide.isAkademi(widget.section) ? VideoGuide.akademiLanguages : VideoGuide.languages)
+                    .contains(l.code))
+                  CheckedPopupMenuItem(
+                      value: l.code,
+                      checked: l.code == (VideoGuide.isAkademi(widget.section) ? VideoGuide.akademiLang(_lang) : _lang),
+                      child: Text('${l.flag}  ${l.name}')),
             ],
           ),
         ],
