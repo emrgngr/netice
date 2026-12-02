@@ -547,7 +547,7 @@ class OnlineExamSession extends ChangeNotifier {
   OnlineReply _joinRace(String name, String device) {
     final nick = cleanNick(name);
     final key = _fold(nick);
-    if (nick.length < 2 || key.isEmpty) return const OnlineReply.fail('nick');
+    if (!nickLongEnough(nick) || key.isEmpty) return const OnlineReply.fail('nick');
     final t = now();
     var seat = seats['n:$key'];
     if (seat != null && seat.device != device) return const OnlineReply.fail('nickTaken');
@@ -573,6 +573,12 @@ class OnlineExamSession extends ChangeNotifier {
   }
 
   /// Takma ad: boşluklar sadeleşir, en çok 20 karakter, kontrol karakteri yok.
+  /// En az 2 harf; Çince, Japonca ve Korece adlar tek karakter olabilir (ör. 伟).
+  static bool nickLongEnough(String nick) {
+    final r = nick.runes.toList();
+    return r.length >= 2 || (r.length == 1 && r.first >= 0x2E80);
+  }
+
   static String cleanNick(String s) {
     final t = s.replaceAll(RegExp(r'[\u0000-\u001f<>]'), '').replaceAll(RegExp(r'\s+'), ' ').trim();
     final r = t.runes.toList();
