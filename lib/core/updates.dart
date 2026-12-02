@@ -50,6 +50,13 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.12', [
+        ReleaseItem(tr('Excel sınıf sonuç belgesi: okul başlıklı, biçimli; her sınıf ayrı sayfada.')),
+        ReleaseItem(tr('Okunan optik formları ders ve sınıf seçerek toplu yazdırın.')),
+        ReleaseItem(tr('Boş optik formlar ders başına ayrı PDF olarak tek ZIP dosyasında.')),
+        ReleaseItem(tr('Yan taranmış formlar her yönde okunur; okunamayan kâğıtlar ayrı bölümde toplanır.')),
+        ReleaseItem(tr('İnternetsiz bilgisayarda Akademi videoları dosyadan yüklenebilir.'), {'windows', 'macos'}),
+      ]),
       ReleaseNote('1.0.11', [
         ReleaseItem(tr('Video rehberi artık yatay (16:9): Netice Akademi eğitiminin tamamı ve 13 bölüm videosu, 15 dilde.'), {'windows', 'macos'}),
         ReleaseItem(tr('Video listesi bütün rehber videolarını tek yerde gösterir.'), {'android', 'ios'}),
