@@ -643,6 +643,18 @@ class BankStore extends ChangeNotifier {
     _changed();
   }
 
+  /// Not klasörünün ("Ders › Hafta") aynı adlı karşılığını soru klasörlerinde
+  /// bulur ya da açar: nottan üretilen sorular aynı kategoriye girer.
+  String? mirrorFolder(String? folderId, FolderKind kind) {
+    final path = folderPath(folderId);
+    if (path.isEmpty) return null;
+    String? parent;
+    for (final f in path) {
+      parent = addFolder(f.name, kind, parentId: parent).id;
+    }
+    return parent;
+  }
+
   /// Notları arşive kaldırır ya da arşivden çıkarır.
   void archiveNotes(Iterable<String> ids, {bool archived = true}) {
     final set = ids.toSet();

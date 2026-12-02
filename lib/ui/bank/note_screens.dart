@@ -7,10 +7,10 @@ import '../../reports/notes_pdf.dart';
 import '../report_preview_screen.dart';
 import '../theme.dart';
 import '../widgets.dart';
-import 'ai_questions_screen.dart';
 import 'bank_widgets.dart';
 import 'folders.dart';
 import 'image_tools.dart';
+import 'note_flow.dart';
 import 'note_original.dart';
 
 Color noteColor(NoteKind k) => k == NoteKind.tip ? NColors.amber : NColors.emerald;
@@ -423,14 +423,7 @@ class NoteViewScreen extends StatelessWidget {
                       child: Text(n.topicLabel, style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
                     ),
                   const SizedBox(height: 14),
-                  Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: FilledButton.tonalIcon(
-                      onPressed: () => AiQuestionsScreen.open(context, n),
-                      icon: const Icon(Icons.auto_awesome_rounded),
-                      label: Text(tr('Bu nottan soru üret')),
-                    ),
-                  ),
+                  NoteFlowCard(note: n),
                   const SizedBox(height: 18),
                   NoteBodySwitch(
                     note: n,

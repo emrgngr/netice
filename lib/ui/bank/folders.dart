@@ -315,7 +315,12 @@ class FolderStrip extends StatelessWidget {
     final archived = notes ? bank.archivedCount : 0;
     final open = bank.folderById(selected);
     final path = bank.folderPath(selected);
-    final subs = open == null ? const <BankFolder>[] : bank.childFolders(kind, open.id);
+    // Alt klasör şeridi: açık klasörün alt klasörleri; alt klasörü yoksa
+    // kardeşleri (ör. 1. Hafta açıkken 2. ve 3. Hafta), böylece aynı düzeyde
+    // klasörler arasında tek dokunuşla geçilir.
+    final kids = open == null ? const <BankFolder>[] : bank.childFolders(kind, open.id);
+    final level = open == null || kids.isNotEmpty || bank.folderById(open.parentId) == null ? open : bank.folderById(open.parentId);
+    final subs = level == null ? const <BankFolder>[] : (identical(level, open) ? kids : bank.childFolders(kind, level.id));
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.7);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       SizedBox(

@@ -10,6 +10,8 @@ import 'package:netice/bank/bank_store.dart';
 import 'package:netice/core/doc_text.dart';
 import 'package:netice/core/store.dart';
 import 'package:netice/main.dart';
+import 'package:netice/ui/bank/folders.dart';
+import 'package:netice/ui/bank/library_screen.dart';
 import 'package:netice/ui/bank/note_original.dart';
 import 'package:netice/ui/bank/note_screens.dart';
 import 'package:netice/ui/theme.dart';
@@ -71,6 +73,29 @@ void main() {
     await shot(tester, _themed(NoteViewScreen(noteId: id), store), const Size(1280, 900), 'not_orijinal_masaustu');
     await shot(tester, _themed(NoteViewScreen(noteId: ids[0]), store), const Size(390, 1300), 'not_word');
     await shot(tester, _themed(NoteViewScreen(noteId: ids[1]), store), const Size(390, 1100), 'not_excel');
+    await shot(tester, _themed(NoteViewScreen(noteId: id), store), const Size(390, 1500), 'not_akis', then: () async {
+      await tester.tap(find.text('Bu nottan sınava'));
+    });
+    // Kategoriler: ders › hafta alt klasörleri ve arşiv.
+    late String week;
+    await tester.runAsync(() async {
+      final ders = b.addFolder('Mesleki Yazışma', FolderKind.notes);
+      final w1 = b.addFolder('1. Hafta', FolderKind.notes, parentId: ders.id);
+      b.addFolder('2. Hafta', FolderKind.notes, parentId: ders.id);
+      b.addFolder('3. Hafta', FolderKind.notes, parentId: ders.id);
+      b.addFolder('Anayasa Hukuku', FolderKind.notes);
+      b.addFolder('Ceza Hukuku', FolderKind.notes);
+      b.moveNotes([id, ...ids], w1.id);
+      final old = b.newNote().copyWith(title: 'Geçen yılın özeti', body: 'Eski not', folderId: ders.id);
+      b.upsertNote(old);
+      b.archiveNotes([old.id]);
+      week = w1.id;
+    });
+    b.openNoteFolder = week;
+    await shot(tester, _themed(const LibraryScreen(initialTab: 1), store), const Size(390, 900), 'not_klasorler');
+    b.openNoteFolder = archiveKey;
+    await shot(tester, _themed(const LibraryScreen(initialTab: 1), store), const Size(390, 700), 'not_arsiv');
+    b.openNoteFolder = null;
     debugDisableShadows = true;
   });
 }

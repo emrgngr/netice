@@ -283,3 +283,20 @@ class _OtherDocument extends StatelessWidget {
     );
   }
 }
+
+/// Notun özgün belgesinin ilk sayfaları görsel olarak (en çok [max]).
+/// Yazısı okunamayan belgelerden yapay zekâyla soru üretmek için.
+Future<List<Uint8List>> notePageImages(BankNote n, {int max = 6}) async {
+  try {
+    final pdf = await NoteBodySwitch.prepare(n);
+    if (pdf == null || !_NoteBodySwitchState._isPdf(pdf)) return const [];
+    final out = <Uint8List>[];
+    await for (final r in Printing.raster(pdf, dpi: 110)) {
+      out.add(await r.toPng());
+      if (out.length >= max) break;
+    }
+    return out;
+  } catch (_) {
+    return const [];
+  }
+}
