@@ -99,6 +99,7 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Formu basılacak dersleri (sınavları) ve sınıfları seçin.'),
       tr('"Diğer seçenekler"de sıralamayı (sınıfa, derse ya da öğrenciye göre), ayırıcı sayfayı ve teslim listesini, yedek boş formu, çift yüzlü baskıyı ve yalnız kâğıdı okutulmamış öğrencileri seçin.'),
       tr('"Önizle ve yazdır" bütün formları sırayla tek PDF\'te verir.'),
+      tr('Ders ders almak için sıralamada "Derse göre"yi seçin; "Çıktı"da "Ders başına ayrı PDF" her dersi ZIP içinde ayrı bir dosya olarak verir.'),
     ], tip: tr('Dersi olmayan bir sınıfı seçerseniz sınav o sınıf için ortak sınav olarak açılır; kâğıtlar yine doğru sınıfa okunur.')),
     GuideTopic(tr('Cevap anahtarı formu'), [
       tr('"Cevap anahtarı" seçeneği doğru cevapları işaretlenmiş bir form ve okunaklı bir liste verir.'),

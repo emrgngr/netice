@@ -1,3 +1,7 @@
+import 'dart:typed_data';
+
+import 'package:archive/archive.dart';
+import 'package:file_picker/file_picker.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../core/batch_forms.dart';
@@ -36,6 +40,9 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
   var _o = const BatchFormOptions();
   var _query = '';
   var _bigCards = false;
+
+  /// Çıktı: 0 = tek PDF, 1 = ders başına ayrı PDF (ZIP), 2 = sınıf başına ayrı PDF (ZIP).
+  var _split = 0;
   var _init = false;
 
   void _setup() {
@@ -189,6 +196,16 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
             (BatchDivider.perStudent, Icons.person_rounded, tr('Her öğrenci'), tr('Her öğrencinin formlarının başında')),
         ],
       ),
+      SectionTitle(tr('Çıktı')),
+      PickChoices<int>(
+        value: _split,
+        onChanged: (v) => setState(() => _split = v),
+        items: [
+          (0, Icons.picture_as_pdf_outlined, tr('Tek PDF'), tr('Hepsi tek dosyada; önizleyip yazdırın')),
+          (1, Icons.folder_zip_outlined, tr('Ders başına ayrı PDF'), tr('ZIP içinde her derse bir dosya')),
+          (2, Icons.folder_zip_outlined, tr('Sınıf başına ayrı PDF'), tr('ZIP içinde her sınıfa bir dosya')),
+        ],
+      ),
       SectionTitle(tr('Diğer seçenekler')),
       RoundedPanel(
         child: Column(children: [
@@ -270,6 +287,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
       skipped: plan.skipped + kidPlan.skipped,
       onPrint: plan.isEmpty ? null : () => _print(normal, pickedClasses),
       onKids: kidPlan.isEmpty ? null : () => _printKids(kids, pickedClasses),
+      zip: _split != 0,
     );
 
     return Scaffold(
@@ -318,6 +336,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
   }
 
   Future<void> _print(List<BatchExamGroup> groups, List<String> classes) async {
+    if (_split != 0) return _zip(groups, classes);
     final store = StoreScope.of(context);
     final plan = planBatchForms(store, groups, classes, _o, create: true);
     if (plan.opened > 0) toast(context, tr('{0} sınıf için aynı sınav açıldı. Sonuçlar ortak raporda birleşir.', [plan.opened]));
@@ -347,6 +366,67 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
       fileName: _fileName(groups),
       build: () => buildKidCardsPdf(cards, school: store.reportSchool, perPage: _bigCards ? 2 : 4),
     );
+  }
+}
+
+String _safeName(String s) => s.replaceAll(RegExp(r'[^\p{L}\p{N}]+', unicode: true), '_');
+
+extension on _BatchFormsScreenState {
+  /// Ders (ya da sınıf) başına ayrı PDF'ler, tek ZIP dosyasında.
+  Future<void> _zip(List<BatchExamGroup> groups, List<String> classes) async {
+    final store = StoreScope.of(context);
+    final logo = bank.logoOnForms ? bank.defaultLogoBytes : null;
+    final parts = _split == 1
+        ? [for (final g in groups) (g.name, [g], classes)]
+        : [for (final c in classes) (c, groups, [c])];
+    final nav = Navigator.of(context);
+    showDialog<void>(
+      context: context,
+      barrierDismissible: false,
+      builder: (_) => PopScope(
+        canPop: false,
+        child: AlertDialog(
+          content: Row(children: [
+            const CircularProgressIndicator(),
+            const SizedBox(width: 16),
+            Expanded(child: Text(tr('Formlar hazırlanıyor'))),
+          ]),
+        ),
+      ),
+    );
+    final archive = Archive();
+    var opened = 0;
+    try {
+      final names = <String>{};
+      for (final (name, gs, cs) in parts) {
+        final plan = planBatchForms(store, gs, cs, _o, create: true);
+        opened += plan.opened;
+        if (plan.isEmpty) continue;
+        final bytes = await buildBatchFormsPdf(plan.pages, school: store.reportSchool, logo: logo, title: name);
+        var file = _safeName(name);
+        for (var i = 2; names.contains(file); i++) {
+          file = '${_safeName(name)}_$i';
+        }
+        names.add(file);
+        archive.addFile(ArchiveFile('$file.pdf', bytes.length, bytes));
+      }
+    } catch (e) {
+      nav.pop();
+      if (mounted) toast(context, tr('Belgeler hazırlanamadı: {0}', [e]));
+      return;
+    }
+    nav.pop();
+    if (!mounted) return;
+    if (opened > 0) toast(context, tr('{0} sınıf için aynı sınav açıldı. Sonuçlar ortak raporda birleşir.', [opened]));
+    try {
+      final path = await FilePicker.saveFile(
+          fileName: _split == 1 ? 'optik_formlar_ders_ders.zip' : 'optik_formlar_sinif_sinif.zip',
+          bytes: Uint8List.fromList(ZipEncoder().encode(archive)),
+          mimeType: 'application/zip');
+      if (path != null && mounted) toast(context, tr('Kaydedildi.'));
+    } catch (_) {
+      if (mounted) toast(context, tr('Kaydedilemedi.'));
+    }
   }
 }
 
@@ -545,7 +625,8 @@ class _Summary extends StatelessWidget {
   final int skipped;
   final VoidCallback? onPrint;
   final VoidCallback? onKids;
-  const _Summary({required this.plan, required this.kidPlan, required this.skipped, this.onPrint, this.onKids});
+  final bool zip;
+  const _Summary({required this.plan, required this.kidPlan, required this.skipped, this.onPrint, this.onKids, this.zip = false});
 
   @override
   Widget build(BuildContext context) {
@@ -601,8 +682,8 @@ class _Summary extends StatelessWidget {
                   padding: const EdgeInsets.symmetric(vertical: 14),
                 ),
                 onPressed: onPrint,
-                icon: const Icon(Icons.print_rounded),
-                label: Text(tr('Önizle ve yazdır')),
+                icon: Icon(zip ? Icons.save_alt_rounded : Icons.print_rounded),
+                label: Text(zip ? tr('ZIP olarak kaydet') : tr('Önizle ve yazdır')),
               ),
             ),
           ]),
