@@ -44,6 +44,7 @@ import 'pro_screen.dart';
 import '../core/pro.dart';
 import 'phone_link_screen.dart';
 import 'theme.dart';
+import 'unread_scans.dart';
 import 'widgets.dart';
 import 'why_screen.dart';
 import '../l10n/l10n.dart';
@@ -190,6 +191,7 @@ class _HomeScreenState extends State<HomeScreen> {
       for (final e in store.exams) {
         reviewCount += store.sheetsOf(e.id).where((s) => s.needsReview).length;
       }
+      final (unreadN, missingN) = unreadCounts(store);
       DesktopNavItem item(int i, Section sec, {String? label, int? badge}) =>
           DesktopNavItem(section: sec, label: label, selected: tab == i, onTap: () => go(i), badge: badge);
       final sidebar = DesktopSidebar(
@@ -201,6 +203,9 @@ class _HomeScreenState extends State<HomeScreen> {
             DesktopNavItem(section: Section.scan, onTap: () => startScanFlow(context)),
             if (reviewCount > 0)
               DesktopNavItem(section: Section.review, badge: reviewCount, warn: true, onTap: () => go(5)),
+            if (unreadN + missingN > 0)
+              DesktopNavItem(
+                  section: Section.unread, badge: unreadN > 0 ? unreadN : missingN, warn: unreadN > 0, onTap: () => UnreadScansScreen.open(context)),
           ]),
           DesktopNavGroup(tr('Kurum'), [
             item(1, Section.classes),
@@ -802,6 +807,26 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
               ),
             ),
           SliverToBoxAdapter(child: UpdateBanner(padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 12, wide ? 28 : 16, 0))),
+          if (unreadCounts(store) case (final u, final m) when u > 0 || (!wide && m > 0))
+            SliverPadding(
+              padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 12, wide ? 28 : 16, 0),
+              sliver: SliverToBoxAdapter(
+                child: Card(
+                  margin: EdgeInsets.zero,
+                  color: (u > 0 ? NColors.coral : NColors.amber).withValues(alpha: 0.10),
+                  child: ListTile(
+                    leading: const SectionIcon(Section.unread, size: 40),
+                    title: Text(tr('Okunamayan kâğıtlar'), style: const TextStyle(fontWeight: FontWeight.w800)),
+                    subtitle: Text([
+                      if (u > 0) tr('{0} okunamayan kâğıt', [u]),
+                      if (m > 0) tr('{0} öğrencinin kâğıdı okutulmadı', [m]),
+                    ].join(' · ')),
+                    trailing: const Icon(Icons.chevron_right_rounded),
+                    onTap: () => UnreadScansScreen.open(context),
+                  ),
+                ),
+              ),
+            ),
           // Yeni kullanıcıya (ilk birkaç sınav) "Neden Netice?" karşılaştırması.
           if (store.exams.length < 3)
             SliverPadding(

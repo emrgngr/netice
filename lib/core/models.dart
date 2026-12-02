@@ -1376,3 +1376,59 @@ String idKindFormLabel(IdFields ids, SchoolInfo s) => ids.preset != null
       IdFields.custom => ids.idLabel.trim().isEmpty ? tr('KİMLİK NO') : SchoolInfo.upper(ids.idLabel.trim()),
       _ => idNumberFormLabel(s),
     };
+
+/// Okunamayan cevap kâğıdı: form bulunamadı (köşeler, bulanıklık, yanlış
+/// dosya…). Görüntüsü saklanır; öğretmen sonradan yeniden okutabilir, elle
+/// bir öğrenciye cevaplarını girebilir ya da silebilir.
+class UnreadScan {
+  final String id;
+
+  /// Okutulduğu sınav (toplu okumada başlatılan sınıfın sınavı).
+  final String examId;
+
+  /// Dosya adı ve sayfa (ör. "tarama.pdf · s.3").
+  final String source;
+
+  /// Okuyucunun hata metni (Türkçe kaynak; ekranda çevrilir).
+  final String reason;
+
+  /// Formun okunamayan bölgesi (ör. "köşe kareleri").
+  final String? region;
+  final DateTime time;
+
+  /// Görüntü dosyasının kimliği (kagitlar klasöründe).
+  final String? imageId;
+
+  const UnreadScan({
+    required this.id,
+    required this.examId,
+    required this.source,
+    required this.reason,
+    this.region,
+    required this.time,
+    this.imageId,
+  });
+
+  UnreadScan copyWith({String? examId}) => UnreadScan(
+      id: id, examId: examId ?? this.examId, source: source, reason: reason, region: region, time: time, imageId: imageId);
+
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'examId': examId,
+        'source': source,
+        'reason': reason,
+        if (region != null) 'region': region,
+        'time': time.toIso8601String(),
+        if (imageId != null) 'imageId': imageId,
+      };
+
+  factory UnreadScan.fromJson(Map<String, dynamic> j) => UnreadScan(
+        id: '${j['id']}',
+        examId: '${j['examId']}',
+        source: '${j['source'] ?? ''}',
+        reason: '${j['reason'] ?? ''}',
+        region: j['region'] as String?,
+        time: DateTime.tryParse('${j['time'] ?? ''}') ?? DateTime.now(),
+        imageId: j['imageId'] as String?,
+      );
+}

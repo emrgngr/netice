@@ -219,3 +219,13 @@ class MixedSpec {
   if (alt == null) return (r, m.primary, null);
   return (readSheet(g, alt.spec, fromFile: fromFile), alt.spec, alt.examId);
 }
+
+/// Okunamayan sayfanın küçültülmüş JPEG görüntüsü (uzun kenar en çok
+/// [maxSide]): öğretmen sonradan bakabilsin, yeniden okutabilsin.
+Uint8List previewJpeg(GrayImage g, {int maxSide = 1600}) {
+  final k = math.min(1.0, maxSide / math.max(g.width, g.height));
+  final w = math.max(1, (g.width * k).round()), h = math.max(1, (g.height * k).round());
+  final s = k < 1 ? _resize(g, w, h) : g;
+  final im = img.Image.fromBytes(width: s.width, height: s.height, bytes: s.data.buffer, numChannels: 1);
+  return Uint8List.fromList(img.encodeJpg(im, quality: 72));
+}

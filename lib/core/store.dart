@@ -38,6 +38,9 @@ class AppStore extends ChangeNotifier {
   final List<Exam> exams = [];
   final List<Sheet> sheets = [];
 
+  /// Okunamayan cevap kâğıtları (görüntüsüyle), en yenisi sonda.
+  final List<UnreadScan> unreadScans = [];
+
   /// Başka firma formları için şablonlar.
   final List<FormTemplate> templates = [];
 
@@ -92,6 +95,9 @@ class AppStore extends ChangeNotifier {
   bool errorSound = true;
   /// Masaüstünde öğrenci listelerinin görünümü: yan yana kartlar (yatay) ya da alt alta liste (dikey).
   bool studentGrid = true;
+
+  /// Masaüstü sınav listesinin düzeni: 'list' (tarih sırası), 'class' (sınıf sınıf), 'subject' (ders ders).
+  String examGrouping = 'list';
 
   /// Uyarı sesi: 'alcalan', 'cift' veya 'tok'.
   String errorMelody = 'alcalan';
@@ -485,6 +491,7 @@ class AppStore extends ChangeNotifier {
         'students': students.map((s) => s.toJson()).toList(),
         'exams': exams.map((e) => e.toJson()).toList(),
         'sheets': sheets.map((s) => s.toJson()).toList(),
+        if (unreadScans.isNotEmpty) 'unreadScans': unreadScans.map((u) => u.toJson()).toList(),
         'templates': templates.map((t) => t.toJson()).toList(),
         'school': school.toJson(),
         if (gradeScale != null) 'gradeScale': gradeScale!.toJson(),
@@ -505,6 +512,7 @@ class AppStore extends ChangeNotifier {
         'scanMelody': scanMelody,
         'errorSound': errorSound,
         'studentGrid': studentGrid,
+        if (examGrouping != 'list') 'examGrouping': examGrouping,
         'errorMelody': errorMelody,
         'scanVibrate': scanVibrate,
         'docBadges': docBadges.toJson(),
@@ -560,6 +568,12 @@ class AppStore extends ChangeNotifier {
       ..clear()
       ..addAll(sh);
     if (_fixDuplicateStudentIds()) _migrated = true;
+    unreadScans
+      ..clear()
+      ..addAll([
+        for (final u in (j['unreadScans'] as List?) ?? const [])
+          if (u is Map) UnreadScan.fromJson(u.cast<String, dynamic>()),
+      ]);
     templates
       ..clear()
       ..addAll([for (final t in (j['templates'] as List?) ?? const []) FormTemplate.fromJson((t as Map).cast<String, dynamic>())]);
@@ -600,6 +614,7 @@ class AppStore extends ChangeNotifier {
     scanMelody = j['scanMelody'] as String? ?? scanMelody;
     errorSound = j['errorSound'] as bool? ?? errorSound;
     studentGrid = j['studentGrid'] as bool? ?? studentGrid;
+    examGrouping = j['examGrouping'] as String? ?? examGrouping;
     errorMelody = j['errorMelody'] as String? ?? errorMelody;
     scanVibrate = j['scanVibrate'] as bool? ?? scanVibrate;
     if (j['docBadges'] is Map) docBadges = DocBadgePrefs.fromJson(Map<String, dynamic>.from(j['docBadges'] as Map));
@@ -795,6 +810,11 @@ class AppStore extends ChangeNotifier {
 
   void setStudentGrid(bool v) {
     studentGrid = v;
+    _changed();
+  }
+
+  void setExamGrouping(String v) {
+    examGrouping = v;
     _changed();
   }
 
@@ -1148,6 +1168,7 @@ class AppStore extends ChangeNotifier {
   void deleteExam(String id) {
     exams.removeWhere((e) => e.id == id);
     sheets.removeWhere((s) => s.examId == id);
+    unreadScans.removeWhere((u) => u.examId == id);
     _cleanImages();
     _changed();
   }
@@ -1163,6 +1184,7 @@ class AppStore extends ChangeNotifier {
     );
     exams.removeWhere((e) => set.contains(e.id));
     sheets.removeWhere((s) => set.contains(s.examId));
+    unreadScans.removeWhere((u) => set.contains(u.examId));
     _changed();
     return removed;
   }
@@ -1401,11 +1423,92 @@ class AppStore extends ChangeNotifier {
     } catch (_) {}
   }
 
+  // ———————————————————————————— Okunamayan kâğıtlar
+
+  File? unreadImageFile(UnreadScan u) {
+    final d = _imageDir;
+    if (d == null || u.imageId == null) return null;
+    final f = File('${d.path}${Platform.pathSeparator}${u.imageId}.jpg');
+    return f.existsSync() ? f : null;
+  }
+
+  /// Okunamayan kâğıdı görüntüsüyle saklar (aynı görüntü iki kez eklenmez).
+  Future<UnreadScan> addUnreadScan(String examId, String source, String reason,
+      {String? region, Uint8List? jpeg}) async {
+    String? imageId;
+    final d = _imageDir;
+    if (jpeg != null && d != null) {
+      await d.create(recursive: true);
+      imageId = 'u${DateTime.now().microsecondsSinceEpoch.toRadixString(36)}${_rnd.nextInt(1 << 20).toRadixString(36)}';
+      await File('${d.path}${Platform.pathSeparator}$imageId.jpg').writeAsBytes(jpeg, flush: true);
+    }
+    final u = UnreadScan(
+      id: 'u${DateTime.now().microsecondsSinceEpoch.toRadixString(36)}${_rnd.nextInt(1 << 16).toRadixString(36)}',
+      examId: examId,
+      source: source,
+      reason: reason,
+      region: region,
+      time: DateTime.now(),
+      imageId: imageId,
+    );
+    unreadScans.add(u);
+    _changed();
+    return u;
+  }
+
+  /// Bu sınavın (ve toplu okumada aynı ortak sınavın) okunamayan kâğıtları.
+  List<UnreadScan> unreadOf(Exam exam) => unreadScans.where((u) => u.examId == exam.id).toList();
+
+  void removeUnreadScan(UnreadScan u, {bool keepImage = false}) {
+    unreadScans.removeWhere((x) => x.id == u.id);
+    if (!keepImage) {
+      final f = unreadImageFile(u);
+      try {
+        f?.deleteSync();
+      } catch (_) {}
+    }
+    _changed();
+  }
+
+  /// Okunamayan kâğıdın cevaplarını öğretmen elle girdi: öğrenciye kâğıt
+  /// eklenir (varsa eskisinin yerine), görüntü kâğıda taşınır ve kâğıt
+  /// okunamayanlar listesinden çıkar. [printed] kâğıtta yazılı sırayla
+  /// (kitapçığın kendi sırası) cevaplardır.
+  Sheet addManualSheet(Exam exam, String studentId, List<Answer> printed, {int booklet = 0, UnreadScan? from}) {
+    var target = exam;
+    final st = students.where((s) => s.id == studentId).firstOrNull;
+    if (st != null && st.className != exam.className) {
+      target = classGroupOf(exam).where((e) => e.className == st.className).firstOrNull ?? exam;
+    }
+    final answers = [
+      for (final a in target.toMasterOrder(booklet, printed)) Answer(a.state, a.marked, confirmed: true),
+    ];
+    for (final old in sheets.where((s) => s.examId == target.id && s.studentId == studentId)) {
+      _deleteImage(old);
+    }
+    sheets.removeWhere((s) => s.examId == target.id && s.studentId == studentId);
+    final sheet = Sheet(
+      examId: target.id,
+      studentId: studentId,
+      answers: answers,
+      booklet: booklet,
+      imageId: from?.imageId,
+      autoMatch: 'manual',
+    );
+    sheets.add(sheet);
+    if (from != null) unreadScans.removeWhere((x) => x.id == from.id);
+    _changed();
+    return sheet;
+  }
+
   /// Hiçbir kâğıda bağlı olmayan görüntüleri siler.
   void _cleanImages() {
     final d = _imageDir;
     if (d == null || !d.existsSync()) return;
-    final used = {for (final s in sheets) if (s.imageId != null) '${s.imageId}.jpg'};
+    final used = {
+      for (final s in sheets) if (s.imageId != null) '${s.imageId}.jpg',
+      for (final u in unreadScans) if (u.imageId != null) '${u.imageId}.jpg',
+    };
     for (final f in d.listSync().whereType<File>()) {
       if (!used.contains(f.uri.pathSegments.last)) {
         try {

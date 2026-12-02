@@ -166,6 +166,15 @@ class _ScanScreenState extends State<ScanScreen> {
   Future<void> _finish(String source, Future<Object> work) async {
     final out = await work;
     if (!mounted) return;
+    if (out is _ReadFail) {
+      final e = out.error;
+      final msg = e is OmrException ? e.message : 'Okunamadı: {0}';
+      final region = e is OmrException ? _regionOf(e.message) : tr('formun tamamı');
+      _fail(source, e is OmrException ? tr(e.message) : tr('Okunamadı: {0}', [e]), region: region);
+      // Görüntü saklanır: "Okunamayan kâğıtlar" bölümünden yeniden okutulur ya da elle girilir.
+      StoreScope.of(context).addUnreadScan(_exam.id, source, e is OmrException ? msg : '$e', region: region, jpeg: out.preview);
+      return;
+    }
     if (out is OmrException) {
       _fail(source, tr(out.message), region: _regionOf(out.message));
       return;
@@ -909,13 +918,29 @@ class _Job {
   _Job(this.image, this.spec);
 }
 
-(OmrResult, Uint8List?, String?) _readJob(_Job j) {
-  final (r, used, other) = readSheetMixed(j.image, j.spec);
-  Uint8List? jpeg;
+/// Okunamayan sayfa: hata ve sayfanın küçük görüntüsü.
+class _ReadFail {
+  final Object error;
+  final Uint8List? preview;
+  _ReadFail(this.error, this.preview);
+}
+
+/// Okunan kâğıt (sonuç, düzleştirilmiş görüntü, başka sınavın kimliği) ya da [_ReadFail].
+Object _readJob(_Job j) {
   try {
-    jpeg = sheetJpeg(j.image, r, used);
-  } catch (_) {}
-  return (r, jpeg, other);
+    final (r, used, other) = readSheetMixed(j.image, j.spec);
+    Uint8List? jpeg;
+    try {
+      jpeg = sheetJpeg(j.image, r, used);
+    } catch (_) {}
+    return (r, jpeg, other);
+  } catch (e) {
+    Uint8List? preview;
+    try {
+      preview = previewJpeg(j.image);
+    } catch (_) {}
+    return _ReadFail(e is OmrException ? e : '$e', preview);
+  }
 }
 
 class _RgbaJob {
@@ -925,7 +950,7 @@ class _RgbaJob {
   _RgbaJob(this.rgba, this.w, this.h, this.spec);
 }
 
-(OmrResult, Uint8List?, String?) _readRgbaJob(_RgbaJob j) => _readJob(_Job(_rgbaToGray(j.rgba, j.w, j.h), j.spec));
+Object _readRgbaJob(_RgbaJob j) => _readJob(_Job(_rgbaToGray(j.rgba, j.w, j.h), j.spec));
 
 int? _pageCountJob(Uint8List bytes) => pdfPageCount(bytes);
 
