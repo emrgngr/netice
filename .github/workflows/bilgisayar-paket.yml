@@ -1,0 +1,44 @@
+name: Bilgisayar video paketi (internetsiz)
+
+# İnternet olmayan bilgisayarlar için her dilin masaüstü video paketi:
+# Netice Akademi'nin 13 bölümü (akademi_<dil>_NN.mp4), bilgisayar tanıtımı
+# (<dil>_bilgisayar.mp4) ve yatay tanıtım videosu (egitim_<dil>.mp4).
+# Program "Dosyadan yükle" ile bu zip'i alır (lib/ui/video_offline.dart).
+# Çıktı: netice-akademi sürümünde bilgisayar_paket_<dil>.zip.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/bilgisayar-paket.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  paket:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        lang: [tr, en, de, fr, ru, az, es, it, ar, zh, ja, pt, hi, id, ko]
+    steps:
+      - name: Videoları indir ve paketle
+        env:
+          GH_TOKEN: ${{ github.token }}
+          l: ${{ matrix.lang }}
+        run: |
+          B=https://github.com/${{ github.repository }}/releases/download
+          mkdir p && cd p
+          for n in 01 02 03 04 05 06 07 08 09 10 11 12 13; do
+            curl -sSfL --retry 5 -o akademi_${l}_$n.mp4 "$B/netice-akademi/akademi_${l}_$n.mp4"
+          done
+          curl -sSfL --retry 5 -o ${l}_bilgisayar.mp4 "$B/site-videolari/${l}_bilgisayar.mp4"
+          curl -sSfL --retry 5 -o egitim_${l}.mp4 "$B/egitim-videolari/egitim_${l}.mp4"
+          zip -0 -q ../bilgisayar_paket_${l}.zip *.mp4
+          cd .. && ls -l bilgisayar_paket_${l}.zip
+          echo "- $l: $(du -m bilgisayar_paket_${l}.zip | cut -f1) MB" >> "$GITHUB_STEP_SUMMARY"
+          for i in 1 2 3; do
+            gh release upload netice-akademi bilgisayar_paket_${l}.zip --clobber -R ${{ github.repository }} && break
+            sleep $((i*30))
+          done

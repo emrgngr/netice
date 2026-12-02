@@ -13,6 +13,7 @@ import '../core/music.dart';
 import '../core/legal.dart';
 import '../l10n/l10n.dart';
 import 'theme.dart';
+import 'video_offline.dart';
 import 'widgets.dart';
 import 'ad_slot.dart';
 import '../core/ads.dart';
@@ -465,9 +466,22 @@ class _VideoGuideScreenState extends State<VideoGuideScreen> {
                         const SizedBox(height: 12),
                         Text(tr('Video açılamadı. Bu video bu cihaza henüz indirilmedi; internete bağlıyken Yardım bölümündeki "İnternetsiz izleme" kartından indirebilirsiniz.'),
                             textAlign: TextAlign.center, style: const TextStyle(color: Colors.white)),
+                        const SizedBox(height: 8),
+                        Text(tr('İnternet olmayan bilgisayarlar için video paketini başka bir cihazda indirip buradan yükleyin.'),
+                            textAlign: TextAlign.center, style: const TextStyle(color: Colors.white70)),
                         const SizedBox(height: 16),
-                        FilledButton.icon(
-                            onPressed: _load, icon: const Icon(Icons.refresh_rounded), label: Text(tr('Tekrar dene'))),
+                        Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [
+                          FilledButton.icon(
+                              onPressed: _load, icon: const Icon(Icons.refresh_rounded), label: Text(tr('Tekrar dene'))),
+                          OutlinedButton.icon(
+                            style: OutlinedButton.styleFrom(foregroundColor: Colors.white, side: const BorderSide(color: Colors.white54)),
+                            onPressed: () async {
+                              if (await VideoOffline.pickAndImport(context) > 0) _load();
+                            },
+                            icon: const Icon(Icons.folder_open_rounded),
+                            label: Text(tr('Dosyadan yükle')),
+                          ),
+                        ]),
                       ]),
                     )
                   : c == null

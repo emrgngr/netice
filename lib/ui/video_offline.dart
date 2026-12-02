@@ -23,8 +23,14 @@ class VideoOffline {
       ? [null, VideoGuide.promo, for (var n = 1; n <= VideoGuide.akademiChapters; n++) VideoGuide.akademiPart(n)]
       : [null, ...VideoGuide.sections, VideoGuide.promo];
 
-  /// Paket bağlantısı (rehber.yml her dil için üretir).
-  static String packageUrl(String lang) => '${VideoGuide.baseUrl}/rehber_paket_$lang.zip';
+  /// Paket bağlantısı: telefonda rehber.yml'nin rehber_paket zip'i, bilgisayarda
+  /// bilgisayar-paket.yml'nin Akademi bölümlerini ve yatay videoları içeren zip'i.
+  static String packageUrl(String lang, {bool? wide}) => (wide ?? VideoGuide.desktop)
+      ? '${VideoGuide.akademiUrl}/bilgisayar_paket_${VideoGuide.akademiLang(lang)}.zip'
+      : '${VideoGuide.baseUrl}/rehber_paket_$lang.zip';
+
+  /// Bir dilin bütün videolarının yaklaşık boyutu (MB).
+  static int sizeMb({bool? wide}) => (wide ?? VideoGuide.desktop) ? 240 : 60;
 
   static Future<int> cachedCount(String lang) async {
     var n = 0;
@@ -79,6 +85,22 @@ class VideoOffline {
       if (await f.exists()) await f.delete();
       final part = File('${f.path}.part');
       if (await part.exists()) await part.delete();
+    }
+  }
+
+  /// Dosya seçtirip video paketini (zip) ya da mp4'leri alır; sonucu bildirir. Alınan sayısını döndürür.
+  static Future<int> pickAndImport(BuildContext context) async {
+    final files = await FilePicker.pickFiles(
+        dialogTitle: tr('Dosyadan yükle'), type: FileType.custom, allowedExtensions: const ['zip', 'mp4']);
+    final paths = [for (final f in files) if (f.path != null) f.path!];
+    if (paths.isEmpty) return 0;
+    try {
+      final n = await importFiles(paths);
+      if (context.mounted) toast(context, tr('{0} video yüklendi.', [n]));
+      return n;
+    } catch (_) {
+      if (context.mounted) toast(context, tr('Kaydedilemedi.'));
+      return 0;
     }
   }
 
@@ -159,16 +181,7 @@ class _VideoOfflineCardState extends State<VideoOfflineCard> {
   }
 
   Future<void> _import() async {
-    final files = await FilePicker.pickFiles(
-        dialogTitle: tr('Dosyadan yükle'), type: FileType.custom, allowedExtensions: const ['zip', 'mp4']);
-    final paths = [for (final f in files) if (f.path != null) f.path!];
-    if (paths.isEmpty) return;
-    try {
-      final n = await VideoOffline.importFiles(paths);
-      if (mounted) toast(context, tr('{0} video yüklendi.', [n]));
-    } catch (_) {
-      if (mounted) toast(context, tr('Kaydedilemedi.'));
-    }
+    await VideoOffline.pickAndImport(context);
     await _refresh();
   }
 
@@ -204,7 +217,7 @@ class _VideoOfflineCardState extends State<VideoOfflineCard> {
                       ? tr('Videolar indiriliyor… {0} / {1}', [p.$1, p.$2])
                       : done
                           ? tr('Videolar bu cihazda; internet olmadan izleyebilirsiniz.')
-                          : tr('Kılavuz videolarını bu cihaza indirin; sonra internet olmadan da izleyebilirsiniz (yaklaşık {0} MB).', [60]),
+                          : tr('Kılavuz videolarını bu cihaza indirin; sonra internet olmadan da izleyebilirsiniz (yaklaşık {0} MB).', [VideoOffline.sizeMb()]),
                   style: t.textTheme.bodySmall,
                 ),
               ]),
