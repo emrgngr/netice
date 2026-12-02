@@ -30,8 +30,13 @@ class NoteDraft {
   final NoteOrigin origin;
   final TextEditingController title;
   final String body;
+
+  /// Saklanan özgün dosya (notta "Orijinal" görünüm).
+  final String? docId;
   bool on;
-  NoteDraft(this.file, this.origin, String title, this.body) : title = TextEditingController(text: title), on = body.trim().isNotEmpty;
+  NoteDraft(this.file, this.origin, String title, this.body, {this.docId})
+      : title = TextEditingController(text: title),
+        on = body.trim().isNotEmpty || docId != null;
 }
 
 String _fileTitle(String name) => name.replaceAll(RegExp(r'\.[^.]+$'), '').replaceAll('_', ' ').trim();
@@ -51,7 +56,7 @@ Future<void> noteFromDocument(BuildContext context, {NoteKind kind = NoteKind.su
       context,
       message: files.length == 1 ? tr('Belge okunuyor…') : tr('{0} belge okunuyor…', [files.length]),
       () async {
-        final out = <(String, String)>[];
+        final out = <(String, String, String?)>[];
         for (final f in files) {
           final bytes = await f.readAsBytes();
           final name = f.name.toLowerCase();
@@ -59,30 +64,34 @@ Future<void> noteFromDocument(BuildContext context, {NoteKind kind = NoteKind.su
               ? utf8.decode(bytes, allowMalformed: true)
               : await compute((List<Object> a) => documentText(a[0] as Uint8List, a[1] as String), [bytes, name]);
           text = text.replaceAll(RegExp(r'\n{3,}'), '\n\n').trim();
-          out.add((f.name, text));
+          // Özgün dosya da saklanır: kullanıcı notu belgenin kendi
+          // görünümüyle (sayfa sayfa) de okuyabilsin.
+          final keep = !(name.endsWith('.txt') || name.endsWith('.md'));
+          out.add((f.name, text, keep ? await bank.saveDocument(bytes, f.name) : null));
         }
         return out;
       },
     );
     if (!context.mounted) return;
-    if (read.every((r) => r.$2.isEmpty)) {
+    if (read.every((r) => r.$2.isEmpty && !r.$1.toLowerCase().endsWith('.pdf'))) {
       toast(context, tr('Belgeden yazı okunamadı (taranmış PDF olabilir). "PDF\'ten kes" ile sayfaları görsel olarak ekleyin.'));
       return;
     }
     if (read.length == 1 && read.first.$2.length <= noteSplitLimit) {
-      final (name, text) = read.first;
-      await NoteEditorScreen.open(
-          context, bank.newNote(kind: kind).copyWith(title: _fileTitle(name), body: text, source: name, origin: NoteOrigin.ofFile(name)));
+      final (name, text, docId) = read.first;
+      await NoteEditorScreen.open(context,
+          bank.newNote(kind: kind).copyWith(title: _fileTitle(name), body: text, source: name, origin: NoteOrigin.ofFile(name), docId: docId));
       return;
     }
     final drafts = <NoteDraft>[];
-    for (final (name, text) in read) {
+    for (final (name, text, docId) in read) {
+      if (text.isEmpty && docId == null) continue;
       final parts = splitNoteText(text);
       final base = _fileTitle(name);
       for (var i = 0; i < parts.length; i++) {
         final p = parts[i];
         final t = parts.length == 1 ? base : (p.title.isEmpty ? tr('{0} · Bölüm {1}', [base, i + 1]) : '$base · ${p.title}');
-        drafts.add(NoteDraft(name, NoteOrigin.ofFile(name), t, p.body));
+        drafts.add(NoteDraft(name, NoteOrigin.ofFile(name), t, p.body, docId: docId));
       }
     }
     await Navigator.of(context).push(MaterialPageRoute(builder: (_) => DocImportScreen(drafts: drafts, kind: kind)));
@@ -147,6 +156,7 @@ class _DocImportScreenState extends State<DocImportScreen> {
           body: d.body,
           source: d.file,
           origin: d.origin,
+          docId: d.docId,
           folderId: folderFor(d),
           created: now,
           updated: now,

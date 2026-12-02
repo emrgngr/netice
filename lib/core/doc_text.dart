@@ -99,6 +99,20 @@ class _CMap {
   _CMap(this.bytes, this.map);
 }
 
+/// Yazı tipinin metin eşlemesi ve karakter genişlikleri (1000 birimde).
+/// Genişlikler, harfleri tek tek konumlayan PDF'lerde (Chrome, harf aralıklı
+/// başlıklar) gerçek boşluğu harf aralığından ayırmak için kullanılır.
+class _Font {
+  final _CMap? cmap;
+  final int bytes;
+  final Map<int, double> widths;
+  final double dw;
+  /// Glif biriminden metin birimine çarpan (Type3'te FontMatrix, diğerlerinde 1/1000).
+  final double scale;
+  _Font(this.cmap, this.bytes, this.widths, this.dw, [this.scale = 0.001]);
+  double width(int code) => widths[code] ?? dw;
+}
+
 String pdfText(Uint8List data) {
   final raw = latin1.decode(data);
   final objs = <int, _Obj>{};
@@ -206,12 +220,74 @@ String pdfText(Uint8List data) {
     return null;
   }
 
-  // Yazı tipi → ToUnicode eşlemesi.
-  final cmaps = <int, _CMap?>{};
-  _CMap? cmapOfFont(int fontObj) => cmaps.putIfAbsent(fontObj, () {
-        final r = ref(body(fontObj), 'ToUnicode');
+  // Yazı tipi → ToUnicode eşlemesi ve genişlikler.
+  String arrayOf(String dict, String key) {
+    final r = RegExp('/$key\\s+(\\d+)\\s+\\d+\\s+R').firstMatch(dict);
+    if (r != null) return body(int.parse(r.group(1)!));
+    final i = dict.indexOf('/$key');
+    if (i < 0) return '';
+    final a = dict.indexOf('[', i);
+    if (a < 0) return '';
+    var depth = 0;
+    for (var k = a; k < dict.length; k++) {
+      if (dict[k] == '[') depth++;
+      if (dict[k] == ']' && --depth == 0) return dict.substring(a, k + 1);
+    }
+    return dict.substring(a);
+  }
+
+  final fontCache = <int, _Font>{};
+  _Font fontOf(int fontObj) => fontCache.putIfAbsent(fontObj, () {
+        final fd = body(fontObj);
+        final r = ref(fd, 'ToUnicode');
         final st = r == null ? null : objs[r]?.stream;
-        return st == null ? null : _parseCMap(latin1.decode(st));
+        final cmap = st == null ? null : _parseCMap(latin1.decode(st));
+        final widths = <int, double>{};
+        var dw = 500.0;
+        var bytes = cmap?.bytes ?? 1;
+        if (fd.contains('/Type0')) {
+          bytes = 2;
+          final arr = arrayOf(fd, 'DescendantFonts');
+          final dr = RegExp(r'(\d+)\s+\d+\s+R').firstMatch(arr);
+          final desc = dr == null ? arr : body(int.parse(dr.group(1)!));
+          dw = double.tryParse(RegExp(r'/DW\s+([\d.]+)').firstMatch(desc)?.group(1) ?? '') ?? 1000;
+          final w = arrayOf(desc, 'W');
+          // [c [w1 w2 …] c1 c2 w …]
+          final toks = RegExp(r'\[|\]|-?[\d.]+').allMatches(w.length > 1 ? w.substring(1) : '').map((m) => m.group(0)!).toList();
+          var k = 0;
+          while (k < toks.length) {
+            final c = int.tryParse(toks[k]);
+            if (c == null || k + 1 >= toks.length) break;
+            if (toks[k + 1] == '[') {
+              k += 2;
+              var code = c;
+              while (k < toks.length && toks[k] != ']') {
+                widths[code++] = double.tryParse(toks[k]) ?? dw;
+                k++;
+              }
+              k++;
+            } else if (k + 2 < toks.length) {
+              final c2 = int.tryParse(toks[k + 1]) ?? c;
+              final v = double.tryParse(toks[k + 2]) ?? dw;
+              for (var code = c; code <= c2 && code - c < 65536; code++) {
+                widths[code] = v;
+              }
+              k += 3;
+            } else {
+              break;
+            }
+          }
+        } else {
+          final first = int.tryParse(RegExp(r'/FirstChar\s+(\d+)').firstMatch(fd)?.group(1) ?? '') ?? 0;
+          final ws = RegExp(r'-?[\d.]+').allMatches(arrayOf(fd, 'Widths')).map((m) => double.parse(m.group(0)!)).toList();
+          for (var k = 0; k < ws.length; k++) {
+            widths[first + k] = ws[k];
+          }
+          if (ws.isNotEmpty) dw = ws.where((v) => v > 0).fold(0.0, (a, b) => a + b) / ws.where((v) => v > 0).length.clamp(1, 1 << 30);
+        }
+        final fm = fd.contains('/Type3') ? RegExp(r'/FontMatrix\s*\[\s*(-?[\d.eE+-]+)').firstMatch(fd) : null;
+        final scale = (double.tryParse(fm?.group(1) ?? '') ?? 0.001).abs();
+        return _Font(cmap, bytes, widths, dw, scale == 0 ? 0.001 : scale);
       });
 
   Map<String, int> fontsOf(String resources) {
@@ -291,11 +367,11 @@ String pdfText(Uint8List data) {
     }
     _runContent(bytes.takeBytes(), (name) {
       final f = fonts[name];
-      return f == null ? null : cmapOfFont(f);
+      return f == null ? null : fontOf(f);
     }, out);
     out.writeln();
   }
-  return out.toString();
+  return out.toString().replaceAll(RegExp(r'[ \t]{2,}'), ' ');
 }
 
 _CMap _parseCMap(String s) {
@@ -344,9 +420,12 @@ String _latin(List<int> b) => String.fromCharCodes(b.map((c) => switch (c) {
       _ => c,
     }));
 
-void _runContent(Uint8List s, _CMap? Function(String font) fontMap, StringBuffer out) {
+void _runContent(Uint8List s, _Font? Function(String font) fontMap, StringBuffer out) {
   final ops = <Object>[];
-  _CMap? cmap;
+  _Font? font;
+  var fontSize = 12.0, charSpace = 0.0, wordSpace = 0.0, hScale = 1.0;
+  // Yatay konum (metin uzayında, satır başına göre) ve Tm ölçeği/kökü.
+  var lineX = 0.0, curX = 0.0, tmA = 1.0, tmE = 0.0;
   // Yazı konumu: satır başının y'si (Td ile göreli, Tm/BT ile mutlak).
   var lineY = 0.0;
   double? lastTextY;
@@ -373,25 +452,56 @@ void _runContent(Uint8List s, _CMap? Function(String font) fontMap, StringBuffer
     out.write(t);
   }
 
-  void text(List<int> bytes) {
-    if (cmap == null) {
-      emit(_latin(bytes));
-      return;
+  void newline() => forceBreak = true;
+  void space() => pendingSpace = true;
+
+  // İşaretli içerik (BDC … EMC) /ActualText taşıyorsa o metin yazılır: Chrome
+  // bazı harfleri (ör. "a") ToUnicode'suz Type3 glifiyle çizip ActualText verir.
+  final marked = <String?>[];
+  var actualDone = false;
+  String? actual() {
+    for (var k = marked.length - 1; k >= 0; k--) {
+      if (marked[k] != null) return marked[k];
     }
+    return null;
+  }
+
+  void text(List<int> bytes) {
+    final f = font;
+    final cmap = f?.cmap;
+    final n = cmap?.bytes ?? f?.bytes ?? 1;
     final b = StringBuffer();
-    final n = cmap.bytes;
+    var adv = 0.0;
     for (var i = 0; i + n <= bytes.length; i += n) {
       var code = 0;
       for (var k = 0; k < n; k++) {
         code = (code << 8) | bytes[i + k];
       }
-      b.write(cmap.map[code] ?? (n == 1 ? String.fromCharCode(code) : ''));
+      if (cmap == null) {
+        if (n == 1) b.write(_latin([code]));
+      } else {
+        b.write(cmap.map[code] ?? (n == 1 ? String.fromCharCode(code) : ''));
+      }
+      adv += ((f?.width(code) ?? 500) * (f?.scale ?? 0.001) * fontSize + charSpace + (n == 1 && code == 32 ? wordSpace : 0)) * hScale;
     }
-    emit(b.toString());
+    final at = actual();
+    if (at == null) {
+      emit(b.toString());
+    } else if (!actualDone) {
+      emit(at);
+      actualDone = true;
+    }
+    curX += adv;
   }
 
-  void newline() => forceBreak = true;
-  void space() => pendingSpace = true;
+  // Yeni yazı parçası önceki parçanın bittiği yerden belirgin uzaktaysa boşluk.
+  // Harfleri tek tek konumlayan PDF'lerde harf aralığı boşluk sayılmaz.
+  void gapTo(double x) {
+    final gap = (x - curX) * tmA.abs();
+    final em = fontSize * tmA.abs();
+    if (gap > 0.22 * em || gap < -0.5 * em) space();
+  }
+
 
   var i = 0;
   final n = s.length;
@@ -526,7 +636,14 @@ void _runContent(Uint8List s, _CMap? Function(String font) fontMap, StringBuffer
           i = ei < 0 ? n : i + ei + 4;
         case 'Tf':
           final k = ops.length - 2;
-          if (k >= 0 && ops[k] is String && (ops[k] as String).startsWith('/')) cmap = fontMap((ops[k] as String).substring(1));
+          if (k >= 0 && ops[k] is String && (ops[k] as String).startsWith('/')) font = fontMap((ops[k] as String).substring(1));
+          if (ops.isNotEmpty && ops.last is double) fontSize = (ops.last as double).abs();
+        case 'Tc':
+          charSpace = num(1);
+        case 'Tw':
+          wordSpace = num(1);
+        case 'Tz':
+          hScale = num(1) / 100;
         case 'Tj':
           if (ops.isNotEmpty && ops.last is List<int>) text(ops.last as List<int>);
         case "'" || '"':
@@ -537,11 +654,25 @@ void _runContent(Uint8List s, _CMap? Function(String font) fontMap, StringBuffer
             for (final e in ops.last as List<Object>) {
               if (e is List<int>) {
                 text(e);
-              } else if (e is double && e < -180) {
-                space();
+              } else if (e is double) {
+                curX -= e / 1000 * fontSize * hScale;
+                if (e < -180) space();
               }
             }
           }
+        case 'BDC' || 'BMC':
+          String? at;
+          final k = ops.indexOf('/ActualText');
+          if (tok == 'BDC' && k >= 0 && k + 1 < ops.length && ops[k + 1] is List<int>) {
+            final b = ops[k + 1] as List<int>;
+            at = b.length >= 2 && b[0] == 0xFE && b[1] == 0xFF
+                ? String.fromCharCodes([for (var j = 2; j + 1 < b.length; j += 2) (b[j] << 8) | b[j + 1]])
+                : latin1.decode(b);
+          }
+          marked.add(at);
+          if (at != null) actualDone = false;
+        case 'EMC':
+          if (marked.isNotEmpty) marked.removeLast();
         case 'q':
           stack.add((ctmD, ctmF));
         case 'Q':
@@ -554,17 +685,41 @@ void _runContent(Uint8List s, _CMap? Function(String font) fontMap, StringBuffer
           space();
         case 'BT':
           lineY = 0;
+          lineX = curX = 0;
+          tmA = 1;
+          tmE = 0;
         case 'Td' || 'TD':
           final ty = num(1), tx = num(2);
           lineY += ty;
-          if (tx.abs() > 0.5) space();
+          lineX += tx;
+          if (ty.abs() > 0.01) {
+            curX = lineX;
+          } else {
+            gapTo(lineX);
+            curX = lineX;
+          }
         case 'T*':
           newline();
+          curX = lineX;
         case 'Tm':
           // Mutlak konum: önceki T*'ın satır sonu yerine y karşılaştırılır.
-          lineY = num(1);
+          final a = num(6), e = num(2);
+          final y = num(1);
+          final oldX = tmE + curX * tmA;
+          final sameLine = (ctmD * y + ctmF - absY()).abs() <= 1;
+          lineY = y;
           forceBreak = false;
-          space();
+          final scale = a == 0 ? 1.0 : a;
+          if (sameLine) {
+            final gap = e - oldX;
+            final em = fontSize * scale.abs();
+            if (gap > 0.22 * em || gap < -0.5 * em) space();
+          } else {
+            space();
+          }
+          tmA = scale;
+          tmE = e;
+          lineX = curX = 0;
         case 'ET':
           space();
       }

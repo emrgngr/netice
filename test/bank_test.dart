@@ -52,6 +52,33 @@ void main() {
     expect(d.imageBytes(d.questions.single.imageId), isNotNull);
   });
 
+  test('nota alınan belgenin orijinali saklanır, pakete girer, kullanılmayınca silinir', () async {
+    final dir = await Directory.systemTemp.createTemp('bankdoc');
+    final b = BankStore.forTest();
+    await b.load(dir: dir);
+    final pdf = Uint8List.fromList('%PDF-1.4 deneme'.codeUnits);
+    final doc = await b.saveDocument(pdf, 'Ders_Notu.PDF');
+    expect(b.documentFile(doc)!.path, endsWith('.pdf'));
+    final n = b.newNote().copyWith(title: 'Ders notu', body: 'metin', source: 'Ders_Notu.PDF', docId: doc);
+    b.upsertNote(n);
+    await b.save();
+    final c = BankStore.forTest();
+    await c.load(dir: dir);
+    expect(c.notes.single.docId, doc);
+    expect(c.documentBytes(doc), pdf);
+    // Paketle başka cihaza: belge yeni kimlikle gelir.
+    final d = BankStore.forTest();
+    await d.load(dir: await Directory.systemTemp.createTemp('bankdoc2'));
+    await d.importPack(c.exportPack());
+    final nd = d.notes.single.docId;
+    expect(nd, isNotNull);
+    expect(d.documentBytes(nd), pdf);
+    // Not silinince belge de temizlenir.
+    c.removeNotes([n.id]);
+    c.cleanImages();
+    expect(c.documentFile(doc), isNull);
+  });
+
   test('otomatik seçim zorluk oranına ve konulara uyar', () {
     final pool = [
       for (var i = 0; i < 30; i++)
