@@ -49,7 +49,10 @@ class VideoGuide {
   /// Akademi'nin tamamı ve bölümleri ([section] olarak).
   static const akademiFull = 'akademi';
   static String akademiPart(int n) => 'akademi_${n.toString().padLeft(2, '0')}';
-  static const akademiChapters = 13;
+  static const akademiChapters = 14;
+
+  /// Yarışma başlat bölümü (Akademi 14. bölüm); telefonda da listelenir.
+  static const raceChapter = 14;
 
   /// Bu video bir Akademi videosu mu (bilgisayarda kılavuz bölümleri de Akademi'yi açar).
   static bool isAkademi(String? section, [bool? wide]) =>

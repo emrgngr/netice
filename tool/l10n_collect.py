@@ -10,10 +10,14 @@ for f in glob.glob('lib/**/*.dart', recursive=True):
         continue
     s = open(f, encoding='utf-8').read()
     for st, en, raw, isr, q in scan(s):
-        if isr or not re.search(r'\btr\(\s*$', s[max(0, st - 6):st]):
+        # tr( ile metin arasında satır sonu ve girinti olabilir (dart format uzun metni alt satıra alır).
+        if isr or not re.search(r'\btr\(\s*$', s[max(0, st - 200):st]):
             continue
         v, _ = evaluate(raw[len(q):-len(q)], q)
         keys.add(v)
+    # Başka bir metnin içinde (${tr('...')}) geçen basit çağrılar.
+    for m in re.finditer(r"\$\{tr\('((?:[^'\\$]|\\.)*)'", s):
+        keys.add(m.group(1).replace("\\'", "'"))
 extra = json.load(open('l10n/_ek.json', encoding='utf-8'))
 keys |= set(extra)
 json.dump(sorted(keys), open('l10n/_kaynak.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

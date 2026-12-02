@@ -1,7 +1,7 @@
 // Tüm videolar tek listede.
 // * Telefon: telefon için hazırlanan dikey videoların tamamı (genel rehber,
-//   kılavuzun bölüm videoları, tanıtım videosu).
-// * Bilgisayar: Netice Akademi'nin tamamı ve 13 bölümü (yatay), sesli bilgisayar
+//   kılavuzun bölüm videoları, Akademi'nin Yarışma başlat bölümü, tanıtım videosu).
+// * Bilgisayar: Netice Akademi'nin tamamı ve 14 bölümü (yatay), sesli bilgisayar
 //   tanıtımı ve yatay tanıtım videosu.
 import 'package:material_ui/material_ui.dart';
 
@@ -47,6 +47,8 @@ List<VideoItem> videoItems({bool? wide}) {
     for (final s in VideoGuide.sections)
       if (titles[s] != null)
         VideoItem(s, titles[s]!, tr('Kılavuz bölümünün videosu'), Icons.play_circle_outline_rounded, const Color(0xFF0E7490)),
+    VideoItem(VideoGuide.akademiPart(VideoGuide.raceChapter), tr('Yarışma başlat'),
+        tr('Netice Akademi · {0}. bölüm', ['${VideoGuide.raceChapter}']), Icons.emoji_events_rounded, const Color(0xFFEA580C)),
     VideoItem(VideoGuide.promo, tr('Tanıtım videosu'),
         tr('Netice\'yi 3 dakikada tanıyın. İndirip Instagram, YouTube ya da WhatsApp\'ta paylaşabilirsiniz.'),
         Icons.movie_rounded, const Color(0xFF059669)),

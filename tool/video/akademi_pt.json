@@ -131,6 +131,15 @@
     "Diferença entre Grátis e Pro",
     "Planos e pacote para escolas"
    ]
+  },
+  {
+   "no": 14,
+   "ad": "Iniciar disputa",
+   "simge": "race",
+   "ogrenecekler": [
+    "Criar uma disputa com perguntas das anotações",
+    "Entrada por QR code, fonte na hora e ranking ao vivo"
+   ]
   }
  ],
  "sahneler": [
@@ -142,8 +151,8 @@
   {
    "id": "harita",
    "tur": "harita",
-   "baslik": "Este treinamento tem 13 partes",
-   "metin": "O treinamento tem treze partes. Cada parte explica uma tarefa e mostra telas reais e relatórios reais. Nos exemplos, vamos usar a turma nove A do Colégio Exemplo Netice e a prova de Física. Se quiser, assista só à parte de que você precisa."
+   "baslik": "Este treinamento tem 14 partes",
+   "metin": "O treinamento tem catorze partes. Cada parte explica uma tarefa e mostra telas reais e relatórios reais. Nos exemplos, vamos usar a turma nove A do Colégio Exemplo Netice e a prova de Física. Se quiser, assista só à parte de que você precisa."
   },
   {
    "id": "b1",
@@ -1683,7 +1692,7 @@
    "id": "b13",
    "tur": "bolum",
    "bolum": 13,
-   "metin": "Último capítulo: Netice Pro."
+   "metin": "Capítulo treze: Netice Pro."
   },
   {
    "id": "pro",
@@ -1712,6 +1721,110 @@
    "ekran": "k_okul",
    "hedef": 1,
    "metin": "Se cinco ou mais professores da mesma escola assinarem juntos, o Pro sai com desconto para cada um. Na tela Pacote para escola e área, informe os dados da escola e o número de professores e peça uma proposta. Depois da aprovação, a escola recebe um código institucional, e cada professor digita esse código no próprio app."
+  },
+  {
+   "id": "b14",
+   "tur": "bolum",
+   "bolum": 14,
+   "metin": "Último capítulo: Iniciar disputa. Vamos reunir seus alunos ou amigos em uma disputa ao vivo com perguntas feitas a partir das suas anotações."
+  },
+  {
+   "id": "y_giris",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Onde inicio uma disputa?",
+   "adimlar": [
+    "Toque no troféu na Biblioteca",
+    "Ou em Iniciar disputa embaixo de uma nota",
+    "Também com as perguntas selecionadas"
+   ],
+   "ekran": "y_giris",
+   "hedef": 0,
+   "metin": "Quando o seu banco tem perguntas, um troféu aparece no canto de cima da Biblioteca; toque nele para iniciar uma disputa. O botão Iniciar disputa embaixo de uma nota usa só as perguntas dessa nota, e você também pode começar só com as perguntas selecionadas."
+  },
+  {
+   "id": "y_kurulum",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Escolha as perguntas",
+   "adimlar": [
+    "Dê um nome à disputa",
+    "Escolha notas, dificuldade e tipo de pergunta",
+    "Defina quantas perguntas"
+   ],
+   "ekran": "y_kurulum",
+   "hedef": 1,
+   "metin": "Primeiro dê um nome à disputa. Depois escolha de quais notas vêm as perguntas, os níveis fácil, médio e difícil, e os tipos de pergunta. Múltipla escolha, verdadeiro ou falso, completar e perguntas abertas podem ser misturadas. O Netice distribui as perguntas de forma equilibrada entre os níveis escolhidos."
+  },
+  {
+   "id": "y_ayarlar",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Ajustes da disputa",
+   "adimlar": [
+    "Resposta na hora ou no final",
+    "Ranking ao vivo, embaralhar e tempo",
+    "Grátis 10 pessoas, Pro anual 300"
+   ],
+   "ekran": "y_ayarlar",
+   "hedef": 0,
+   "metin": "Escolha se a resposta certa aparece logo após cada resposta ou no final. Aqui você também ajusta o ranking ao vivo, o embaralhamento das perguntas e o tempo. Na versão gratuita participam até dez pessoas e com o Pro anual até trezentas. Os participantes não pagam nada."
+  },
+  {
+   "id": "y_davet",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Entrada por QR code",
+   "adimlar": [
+    "Os participantes leem o QR code",
+    "Digitam um apelido e entram",
+    "Sem aplicativo e sem internet"
+   ],
+   "ekran": "y_davet",
+   "hedef": 0,
+   "metin": "Ao abrir a disputa, aparecem um QR code e um código da sala. Seus alunos ou amigos leem o código com a câmera do celular, digitam um apelido e entram, sem instalar nada. Basta o mesmo Wi-Fi ou o roteador do seu celular; não precisa de internet. Quando todos estiverem prontos, toque em Iniciar o quiz."
+  },
+  {
+   "id": "y_cevap",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "A resposta e a fonte",
+   "adimlar": [
+    "A alternativa certa aparece na hora",
+    "A solução e o trecho da anotação",
+    "Ler mais nas anotações"
+   ],
+   "ekran": "y_cevap",
+   "hedef": 0,
+   "metin": "Depois de cada resposta, a alternativa certa e a solução aparecem na hora. A grande diferença: o Netice mostra em que parte da anotação está a resposta e cita a frase. Toque em Ler mais nas anotações para ver o parágrafo inteiro. Assim, um erro vira aprendizado na mesma hora."
+  },
+  {
+   "id": "y_siralama",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Ranking ao vivo",
+   "adimlar": [
+    "Veja na hora quem acertou mais",
+    "No empate, o mais rápido fica na frente",
+    "Se quiser, jogue também"
+   ],
+   "ekran": "y_siralama",
+   "hedef": 0,
+   "metin": "A tela de quem organiza mostra um ranking ao vivo. Quantas perguntas cada um respondeu e acertou é atualizado na hora; em caso de empate, o mais rápido fica na frente. Os participantes veem no celular os dez primeiros e a própria posição. Se quiser, toque em Eu também vou jogar e participe."
+  },
+  {
+   "id": "y_sonuc",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Resultado e revisão",
+   "adimlar": [
+    "Posição, acertos e tempo",
+    "Revisão pergunta por pergunta",
+    "Perguntas salvas com respostas"
+   ],
+   "ekran": "y_sonuc",
+   "hedef": 0,
+   "metin": "No final, cada um vê a sua posição, os acertos e erros e o tempo. Cada pergunta pode ser revista com a sua fonte. As perguntas ficam salvas em Biblioteca › Cadernos com o gabarito e as fontes; com Imprimir as perguntas com respostas você as imprime. Se não houver com quem jogar, escolha Estudar sozinho e resolva as mesmas perguntas por conta própria."
   },
   {
    "id": "kapanis",

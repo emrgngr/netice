@@ -4,6 +4,7 @@
 // (hedefler 360x760 mantıksal koordinatta: x, y, genişlik, yükseklik).
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math' as math;
 import 'dart:ui' as ui;
 
 import 'package:flutter/rendering.dart';
@@ -26,6 +27,11 @@ import 'package:netice/ui/bank/booklet_wizard_screen.dart';
 import 'package:netice/ui/bank/image_tools.dart';
 import 'package:netice/ui/bank/import_screens.dart';
 import 'package:netice/ui/bank/library_screen.dart';
+import 'package:netice/ui/race_screen.dart';
+import 'package:netice/ui/bank/note_screens.dart';
+import 'package:netice/ui/ad_slot.dart' show AdQr;
+import 'package:netice/bank/online_items.dart';
+import 'package:netice/core/online_exam.dart';
 import 'package:netice/ui/bank/question_editor_screen.dart';
 import 'package:netice/ui/batch_forms_screen.dart';
 import 'package:netice/ui/bulk_scan_ui.dart';
@@ -627,6 +633,113 @@ void main() {
         () => [find.textContaining(tr('Ek soru paketi · {0} soru', [200])), text(tr('Okul / zümre paketi'))],
         then: () => reveal(find.text(tr('Okul / zümre paketi')), dy: -300, lazy: true));
     await scene('k_okul', const SchoolOfferScreen(), () => [find.byType(Card).first, find.byType(FilledButton).last]);
+    // Yarışma başlat (Akademi 14. bölüm): sorular notlara bağlanır, kaynak görünür.
+    // Ücretsiz sürüm (deneme bitmiş): katılımcı sınırı 10, büyük sayılarda PRO etiketi.
+    {
+      final gb = guideBankData(lang);
+      final rTopics = (gb['konular'] as List).cast<String>();
+      String firstSentence(String body) {
+        final t = body.replaceAll('\n', ' ').trim();
+        final m = RegExp(r'^.+?[.!?。！？।](\s|$)').firstMatch(t);
+        return (m?.group(0) ?? t).trim();
+      }
+      for (final q in bank.questions.toList()) {
+        final note = bank.notes.where((n) => n.topic == q.topic).firstOrNull;
+        if (note == null) continue;
+        bank.upsertQuestion(q.copyWith(
+          noteId: note.id,
+          source: note.title,
+          sourceSection: q.topic,
+          sourceQuote: firstSentence(note.body),
+        ));
+      }
+      final rIds = [for (final q in bank.questions) if (q.type != QuestionType.open) q.id];
+      final rQs = [for (final id in rIds) bank.questionById(id)!];
+      final rTitle = '${gb['ders']} · ${rTopics.first}';
+      // Takma adlar benzersiz olmalı (aynı adlı öğrenciler olabilir).
+      final nicks = <String>[];
+      for (final st in store.students) {
+        final nk = OnlineExamSession.cleanNick(st.firstName);
+        if (nk.isNotEmpty && !nicks.any((x) => x.toLowerCase() == nk.toLowerCase())) nicks.add(nk);
+        if (nicks.length == 14) break;
+      }
+      final hostNick = nicks.isEmpty ? 'Ela' : nicks.removeAt(0);
+      var rNow = DateTime(2026, 12, 2, 20, 0);
+      OnlineExamSession race({bool started = true, bool host = false, bool ended = false}) {
+        final (exam, items) = buildStudyRace(rQs, bank, name: rTitle, date: rNow);
+        final rs = OnlineExamSession(
+          exam: exam,
+          students: const [],
+          items: items,
+          race: true,
+          settings: OnlineExamSettings.race.copyWith(shuffleQuestions: false, shuffleChoices: false),
+          roomCode: '615204',
+          random: math.Random(4),
+          clock: () => rNow,
+        );
+        final rnd = math.Random(9);
+        for (var i = 0; i < nicks.length; i++) {
+          rs.join(code: '615204', number: '', device: 'd$i', name: nicks[i]);
+        }
+        if (host) rs.join(code: '615204', number: '', device: 'host', name: hostNick);
+        if (started) {
+          rs.start();
+          rNow = rNow.add(const Duration(minutes: 5, seconds: 40));
+          for (final seat in rs.seats.values.where((x) => x.device != 'host')) {
+            final skill = 0.35 + rnd.nextDouble() * 0.6;
+            final n = rnd.nextInt(3) == 0 ? items.length : 3 + rnd.nextInt(items.length - 3);
+            for (var v = 0; v < n; v++) {
+              final m = seat.order[v];
+              final it = items[m];
+              final good = rnd.nextDouble() < skill;
+              if (it.open) {
+                rs.answer(seat.token, v, const [], text: good ? it.answerText : '?');
+              } else {
+                final right = exam.questions[m].correct.first;
+                rs.answer(seat.token, v, [good ? right : (right + 1) % it.choiceCount]);
+              }
+            }
+            seat.lastSeen = rNow;
+            if (n == items.length) {
+              seat.submittedAt = rNow.subtract(Duration(seconds: rnd.nextInt(90)));
+              seat.how = 'student';
+            }
+          }
+        }
+        if (ended) rs.endAll();
+        return rs;
+      }
+
+      final rNote = bank.notes.firstWhere((n) => bank.questions.any((q) => q.noteId == n.id));
+      await scene('y_giris', NoteViewScreen(noteId: rNote.id), () => [text(tr('Yarışma başlat'))],
+          then: () => reveal(text(tr('Yarışma başlat')), dy: -200, lazy: true));
+      await scene('y_kurulum', RaceScreen(questionIds: rIds, title: rTitle),
+          () => [text(tr('Yarışma başlat')), find.byType(FilterChip).first]);
+      await scene('y_ayarlar', RaceScreen(questionIds: rIds, title: rTitle),
+          () => [text(tr('En çok kaç kişi katılsın?')), text(tr('Yarışmayı aç, katılımcıları davet et'))],
+          then: () => reveal(text(tr('Yarışmayı aç, katılımcıları davet et')), dy: -300, lazy: true));
+      rNow = DateTime(2026, 12, 2, 20, 0);
+      await scene('y_davet', RaceScreen(questionIds: rIds, debugSession: race(started: false), debugUrl: 'http://192.168.43.1:47830'),
+          () => [find.byType(AdQr), find.textContaining('615 204')]);
+      rNow = DateTime(2026, 12, 2, 20, 0);
+      final hs = race(host: true);
+      final hTok = hs.seats.values.firstWhere((x) => x.device == 'host').token!;
+      final m0 = hs.seats.values.firstWhere((x) => x.device == 'host').order[0];
+      hs.answer(hTok, 0, [(hs.exam.questions[m0].correct.first + 1) % hs.items[m0].choiceCount]);
+      await scene('y_cevap', RacePlayScreen(session: hs, token: hTok), () => [find.byType(RaceFeedback), text(tr('Notta devamını oku'))],
+          then: () => reveal(find.byType(RaceFeedback), dy: -200, lazy: true));
+      rNow = DateTime(2026, 12, 2, 20, 0);
+      await scene('y_siralama', RaceScreen(questionIds: rIds, debugSession: race(host: true), debugUrl: 'http://192.168.43.1:47830'),
+          () => [find.byType(RaceRow)], then: () => reveal(find.byType(RaceRow), dy: -300, lazy: true));
+      final hSeat = hs.seats.values.firstWhere((x) => x.device == 'host');
+      for (var v = 1; v < hs.items.length; v++) {
+        final m = hSeat.order[v];
+        if (!hSeat.revealed.contains(m)) hs.answer(hTok, v, [hs.exam.questions[m].correct.first]);
+      }
+      rNow = rNow.add(const Duration(minutes: 1));
+      hs.submit(hTok);
+      await scene('y_sonuc', RacePlayScreen(session: hs, token: hTok), () => [text(tr('Bitirdin!')), text(tr('Sıralama'))]);
+    }
     AppStore.proFreeOnThisPlatform = true;
     await scene('13_yardim', const HelpScreen(), () => [find.textContaining(tr('Sık sorulanlar'))]);
 

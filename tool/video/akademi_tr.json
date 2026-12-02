@@ -131,6 +131,15 @@
     "Ücretsiz ve Pro farkı",
     "Planlar ve okul paketi"
    ]
+  },
+  {
+   "no": 14,
+   "ad": "Yarışma başlat",
+   "simge": "race",
+   "ogrenecekler": [
+    "Notlardan sorularla yarışma kurmak",
+    "Karekodla katılım, anında kaynak ve canlı sıralama"
+   ]
   }
  ],
  "sahneler": [
@@ -142,8 +151,8 @@
   {
    "id": "harita",
    "tur": "harita",
-   "baslik": "Bu eğitimde 13 bölüm var",
-   "metin": "Eğitim on üç bölümden oluşuyor. Her bölüm bir işi anlatıyor ve gerçek ekranları, gerçek rapor çıktılarıyla gösteriyor. Örneklerde Netice Örnek Lisesi'nin 9-A sınıfını ve Fizik sınavını kullanacağız. İsterseniz yalnızca ihtiyacınız olan bölümü izleyebilirsiniz."
+   "baslik": "Bu eğitimde 14 bölüm var",
+   "metin": "Eğitim on dört bölümden oluşuyor. Her bölüm bir işi anlatıyor ve gerçek ekranları, gerçek rapor çıktılarıyla gösteriyor. Örneklerde Netice Örnek Lisesi'nin 9-A sınıfını ve Fizik sınavını kullanacağız. İsterseniz yalnızca ihtiyacınız olan bölümü izleyebilirsiniz."
   },
   {
    "id": "b1",
@@ -1699,7 +1708,7 @@
    "id": "b13",
    "tur": "bolum",
    "bolum": 13,
-   "metin": "Son bölüm: Netice Pro."
+   "metin": "On üçüncü bölüm: Netice Pro."
   },
   {
    "id": "pro",
@@ -1728,6 +1737,110 @@
    "ekran": "k_okul",
    "hedef": 1,
    "metin": "Aynı okuldan beş ve daha fazla öğretmen birlikte alırsa her öğretmene Pro indirimli olur. Okul ve zümre paketi ekranında okul bilgilerinizi ve öğretmen sayısını girip teklif isteyin. Onaylanınca okulunuza bir kurum kodu verilir ve her öğretmen bu kodu kendi uygulamasına girer."
+  },
+  {
+   "id": "b14",
+   "tur": "bolum",
+   "bolum": 14,
+   "metin": "Son bölüm: Yarışma başlat. Ders notlarından hazırlanan sorularla öğrencilerinizi ya da arkadaşlarınızı canlı bir yarışmada buluşturacağız."
+  },
+  {
+   "id": "y_giris",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Yarışmayı nereden başlatırım?",
+   "adimlar": [
+    "Kütüphane'de kupa simgesine dokunun",
+    "Ya da notun altındaki Yarışma başlat düğmesine",
+    "Seçtiğiniz sorularla da başlayabilirsiniz"
+   ],
+   "ekran": "y_giris",
+   "hedef": 0,
+   "metin": "Soru bankanızda soru varsa Kütüphane'nin üst köşesinde bir kupa simgesi görünür; ona dokunarak yarışma başlatırsınız. Bir notun altındaki Yarışma başlat düğmesiyle yalnız o notun sorularını, seçtiğiniz sorularla da yalnız onları kullanabilirsiniz."
+  },
+  {
+   "id": "y_kurulum",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Soruları seçin",
+   "adimlar": [
+    "Yarışmaya bir ad verin",
+    "Notları, zorluğu ve soru türünü seçin",
+    "Kaç soru olacağını belirleyin"
+   ],
+   "ekran": "y_kurulum",
+   "hedef": 1,
+   "metin": "Önce yarışmaya bir ad verin. Sonra hangi notların sorularını kullanacağınızı, kolay, orta ve zor seviyelerini ve soru türlerini seçin. Çoktan seçmeli, doğru yanlış, boşluk doldurma ve klasik sorular bir arada kullanılabilir. Netice seçtiğiniz zorluklardan dengeli bir dağılım yapar."
+  },
+  {
+   "id": "y_ayarlar",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Yarışma ayarları",
+   "adimlar": [
+    "Doğru cevap hemen ya da sonda",
+    "Canlı sıralama, karıştırma ve süre",
+    "Ücretsiz 10 kişi, yıllık Pro ile 300 kişi"
+   ],
+   "ekran": "y_ayarlar",
+   "hedef": 0,
+   "metin": "Doğru cevabın her cevaptan hemen sonra mı, yoksa yarışma bitince mi görüneceğini seçin. Canlı sıralama tablosunu, soruların karıştırılmasını ve süreyi de buradan ayarlarsınız. Ücretsiz sürümde on kişiye kadar, yıllık Pro ile üç yüz kişiye kadar yarışılır. Katılanlar hiçbir şey ödemez."
+  },
+  {
+   "id": "y_davet",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Karekodla katılım",
+   "adimlar": [
+    "Katılanlar karekodu okutur",
+    "Takma adını yazıp girer",
+    "Uygulama ya da internet gerekmez"
+   ],
+   "ekran": "y_davet",
+   "hedef": 0,
+   "metin": "Yarışmayı açınca ekranda bir karekod ve oda kodu belirir. Öğrencileriniz ya da arkadaşlarınız telefon kamerasıyla karekodu okutur, takma adını yazar ve girer; hiçbir uygulama kurmaları gerekmez. Aynı Wi-Fi ağı ya da telefonunuzun erişim noktası yeterlidir, internet gerekmez. Herkes hazır olunca Yarışmayı başlat'a basarsınız."
+  },
+  {
+   "id": "y_cevap",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Cevap ve kaynağı",
+   "adimlar": [
+    "Doğru şık hemen görünür",
+    "Çözüm ve notun ilgili bölümü",
+    "Notta devamını okuyun"
+   ],
+   "ekran": "y_cevap",
+   "hedef": 0,
+   "metin": "Her cevaptan sonra doğru şık ve çözüm hemen görünür. Asıl fark şurada: Netice, cevabın ders notunun hangi bölümünde geçtiğini gösterir ve o cümleyi alıntılar. Notta devamını oku'ya dokunarak paragrafın tamamını okuyabilirsiniz. Böylece yanlış yapılan konu anında pekişir."
+  },
+  {
+   "id": "y_siralama",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Canlı sıralama",
+   "adimlar": [
+    "Kim kaç doğru yaptı, anında görün",
+    "Eşitlikte hızlı olan önde",
+    "İsterseniz siz de yarışın"
+   ],
+   "ekran": "y_siralama",
+   "hedef": 0,
+   "metin": "Yarışmayı kuranın ekranında canlı sıralama tablosu görünür. Kimin kaç soruyu cevapladığı ve kaç doğru yaptığı anında güncellenir; doğru sayısı eşitse daha hızlı olan önde yer alır. Katılanlar da kendi telefonlarında ilk onu ve kendi sıralarını görür. İsterseniz Ben de yarışayım diyerek siz de katılabilirsiniz."
+  },
+  {
+   "id": "y_sonuc",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Sonuç ve tekrar",
+   "adimlar": [
+    "Sıra, doğru sayısı ve süre",
+    "Soru soru gözden geçirme",
+    "Sorular cevaplarıyla kütüphanede"
+   ],
+   "ekran": "y_sonuc",
+   "hedef": 0,
+   "metin": "Yarışma bitince herkes kendi sırasını, doğru ve yanlış sayısını ve süresini görür. Sorular tek tek, kaynaklarıyla birlikte gözden geçirilebilir. Sorular cevap anahtarı ve kaynaklarıyla Kütüphane › Kitapçıklar'a kaydedilir; Soruları cevaplarıyla yazdır ile çıktısını alırsınız. Yarışacak kimse yoksa Tek başıma çalış seçeneğiyle aynı soruları kendi kendinize çözebilirsiniz."
   },
   {
    "id": "kapanis",

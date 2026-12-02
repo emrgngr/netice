@@ -17,11 +17,11 @@ import 'widgets.dart';
 /// (`rehber_paket_<dil>.zip`) başka bir cihazda indirilip "Dosyadan yükle" ile alınır.
 class VideoOffline {
   /// Bir dilin bütün videoları: genel rehber, bölüm videoları ve tanıtım videosu.
-  /// Bilgisayarda: bilgisayar tanıtımı, yatay tanıtım ve Akademi'nin 13 bölümü
+  /// Bilgisayarda: bilgisayar tanıtımı, yatay tanıtım ve Akademi'nin 14 bölümü
   /// (tek parça Akademi videosu bölümlerin aynısı olduğundan toplu indirilmez).
   static List<String?> all({bool? wide}) => (wide ?? VideoGuide.desktop)
       ? [null, VideoGuide.promo, for (var n = 1; n <= VideoGuide.akademiChapters; n++) VideoGuide.akademiPart(n)]
-      : [null, ...VideoGuide.sections, VideoGuide.promo];
+      : [null, ...VideoGuide.sections, VideoGuide.akademiPart(VideoGuide.raceChapter), VideoGuide.promo];
 
   /// Paket bağlantısı: telefonda rehber.yml'nin rehber_paket zip'i, bilgisayarda
   /// bilgisayar-paket.yml'nin Akademi bölümlerini ve yatay videoları içeren zip'i.

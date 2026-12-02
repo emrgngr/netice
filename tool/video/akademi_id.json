@@ -131,6 +131,15 @@
     "Perbedaan Gratis dan Pro",
     "Paket dan paket sekolah"
    ]
+  },
+  {
+   "no": 14,
+   "ad": "Mulai kompetisi",
+   "simge": "race",
+   "ogrenecekler": [
+    "Membuat kompetisi dengan soal dari catatan",
+    "Bergabung lewat kode QR, sumber seketika, dan peringkat langsung"
+   ]
   }
  ],
  "sahneler": [
@@ -142,8 +151,8 @@
   {
    "id": "harita",
    "tur": "harita",
-   "baslik": "Pelatihan ini berisi 13 bagian",
-   "metin": "Pelatihan ini terdiri dari tiga belas bagian. Setiap bagian membahas satu pekerjaan dan menampilkan layar serta hasil laporan yang sebenarnya. Dalam contoh, kita akan memakai kelas sembilan A dari SMA Contoh Netice dan ujian Fisika. Anda juga bisa menonton bagian yang Anda butuhkan saja."
+   "baslik": "Pelatihan ini berisi 14 bagian",
+   "metin": "Pelatihan ini terdiri dari empat belas bagian. Setiap bagian membahas satu pekerjaan dan menampilkan layar serta hasil laporan yang sebenarnya. Dalam contoh, kita akan memakai kelas sembilan A dari SMA Contoh Netice dan ujian Fisika. Anda juga bisa menonton bagian yang Anda butuhkan saja."
   },
   {
    "id": "b1",
@@ -1683,7 +1692,7 @@
    "id": "b13",
    "tur": "bolum",
    "bolum": 13,
-   "metin": "Bagian terakhir: Netice Pro."
+   "metin": "Bagian tiga belas: Netice Pro."
   },
   {
    "id": "pro",
@@ -1712,6 +1721,110 @@
    "ekran": "k_okul",
    "hedef": 1,
    "metin": "Jika lima guru atau lebih dari sekolah yang sama membeli bersama, setiap guru mendapat Pro dengan harga diskon. Di layar Paket sekolah dan kelompok mapel, isi data sekolah dan jumlah guru, lalu minta penawaran. Setelah disetujui, sekolah Anda mendapat kode lembaga. Setiap guru lalu memasukkan kode itu ke aplikasinya sendiri."
+  },
+  {
+   "id": "b14",
+   "tur": "bolum",
+   "bolum": 14,
+   "metin": "Bagian terakhir: Mulai kompetisi. Kita akan mengumpulkan siswa atau teman Anda dalam kompetisi langsung dengan soal dari catatan pelajaran."
+  },
+  {
+   "id": "y_giris",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Dari mana memulai kompetisi?",
+   "adimlar": [
+    "Ketuk ikon piala di Pustaka",
+    "Atau tombol Mulai kompetisi di bawah catatan",
+    "Bisa juga dengan soal yang dipilih"
+   ],
+   "ekran": "y_giris",
+   "hedef": 0,
+   "metin": "Jika bank soal Anda berisi soal, ikon piala muncul di bagian atas Pustaka; ketuk untuk memulai kompetisi. Tombol Mulai kompetisi di bawah catatan hanya memakai soal dari catatan itu, dan Anda juga bisa memulai hanya dengan soal yang dipilih."
+  },
+  {
+   "id": "y_kurulum",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Pilih soal",
+   "adimlar": [
+    "Beri nama kompetisi",
+    "Pilih catatan, tingkat kesulitan, dan jenis soal",
+    "Tentukan jumlah soal"
+   ],
+   "ekran": "y_kurulum",
+   "hedef": 1,
+   "metin": "Pertama, beri nama kompetisi. Lalu pilih catatan sumber soal, tingkat mudah, sedang, dan sulit, serta jenis soal. Pilihan ganda, benar atau salah, isian, dan uraian bisa dicampur. Netice membagi soal secara seimbang ke tingkat yang dipilih."
+  },
+  {
+   "id": "y_ayarlar",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Pengaturan kompetisi",
+   "adimlar": [
+    "Jawaban langsung atau di akhir",
+    "Peringkat langsung, acak, dan waktu",
+    "Gratis 10 orang, Pro tahunan 300"
+   ],
+   "ekran": "y_ayarlar",
+   "hedef": 0,
+   "metin": "Pilih apakah jawaban benar muncul langsung setelah setiap jawaban atau di akhir kompetisi. Peringkat langsung, pengacakan soal, dan waktu juga diatur di sini. Versi gratis untuk hingga sepuluh orang, Pro tahunan hingga tiga ratus orang. Peserta tidak membayar apa pun."
+  },
+  {
+   "id": "y_davet",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Bergabung lewat kode QR",
+   "adimlar": [
+    "Peserta memindai kode QR",
+    "Menulis nama panggilan lalu masuk",
+    "Tanpa aplikasi dan tanpa internet"
+   ],
+   "ekran": "y_davet",
+   "hedef": 0,
+   "metin": "Saat kompetisi dibuka, muncul kode QR dan kode ruang. Siswa atau teman Anda memindai kode dengan kamera ponsel, menulis nama panggilan, lalu masuk tanpa memasang apa pun. Cukup Wi-Fi yang sama atau hotspot ponsel Anda, tanpa internet. Setelah semua siap, ketuk Mulai kuis."
+  },
+  {
+   "id": "y_cevap",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Jawaban dan sumbernya",
+   "adimlar": [
+    "Pilihan benar langsung terlihat",
+    "Pembahasan dan bagian catatan yang sesuai",
+    "Baca selengkapnya di catatan"
+   ],
+   "ekran": "y_cevap",
+   "hedef": 0,
+   "metin": "Setelah setiap jawaban, pilihan yang benar dan pembahasannya langsung terlihat. Bedanya di sini: Netice menunjukkan di bagian catatan mana jawabannya berada dan mengutip kalimat itu. Ketuk Baca selengkapnya di catatan untuk membaca seluruh paragraf, sehingga kesalahan langsung menjadi pelajaran."
+  },
+  {
+   "id": "y_siralama",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Peringkat langsung",
+   "adimlar": [
+    "Langsung lihat siapa paling banyak benar",
+    "Jika seri, yang tercepat di depan",
+    "Ikut bermain jika mau"
+   ],
+   "ekran": "y_siralama",
+   "hedef": 0,
+   "metin": "Layar penyelenggara menampilkan peringkat langsung. Berapa soal yang dijawab dan dijawab benar oleh tiap orang diperbarui seketika; jika seri, yang lebih cepat berada di depan. Peserta melihat sepuluh besar dan peringkatnya sendiri di ponsel. Jika mau, ketuk Aku ikut juga untuk bergabung."
+  },
+  {
+   "id": "y_sonuc",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Hasil dan ulasan",
+   "adimlar": [
+    "Peringkat, jawaban benar, dan waktu",
+    "Ulasan soal demi soal",
+    "Soal tersimpan di pustaka beserta jawaban"
+   ],
+   "ekran": "y_sonuc",
+   "hedef": 0,
+   "metin": "Saat kompetisi selesai, setiap orang melihat peringkat, jumlah jawaban benar dan salah, serta waktunya, dan bisa mengulas tiap soal beserta sumbernya. Soal tersimpan di Pustaka › Buklet beserta kunci jawaban dan sumbernya, dan bisa dicetak dengan Cetak soal beserta jawaban. Jika tidak ada lawan bermain, pilih Belajar sendiri dan kerjakan soal yang sama sendirian."
   },
   {
    "id": "kapanis",

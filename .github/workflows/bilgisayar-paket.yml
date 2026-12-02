@@ -1,7 +1,7 @@
 name: Bilgisayar video paketi (internetsiz)
 
 # İnternet olmayan bilgisayarlar için her dilin masaüstü video paketi:
-# Netice Akademi'nin 13 bölümü (akademi_<dil>_NN.mp4), bilgisayar tanıtımı
+# Netice Akademi'nin 14 bölümü (akademi_<dil>_NN.mp4), bilgisayar tanıtımı
 # (<dil>_bilgisayar.mp4) ve yatay tanıtım videosu (egitim_<dil>.mp4).
 # Program "Dosyadan yükle" ile bu zip'i alır (lib/ui/video_offline.dart).
 # Çıktı: netice-akademi sürümünde bilgisayar_paket_<dil>.zip.
@@ -30,7 +30,7 @@ jobs:
         run: |
           B=https://github.com/${{ github.repository }}/releases/download
           mkdir p && cd p
-          for n in 01 02 03 04 05 06 07 08 09 10 11 12 13; do
+          for n in 01 02 03 04 05 06 07 08 09 10 11 12 13 14; do
             curl -sSfL --retry 5 -o akademi_${l}_$n.mp4 "$B/netice-akademi/akademi_${l}_$n.mp4"
           done
           curl -sSfL --retry 5 -o ${l}_bilgisayar.mp4 "$B/site-videolari/${l}_bilgisayar.mp4"
