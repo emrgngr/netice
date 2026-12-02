@@ -223,7 +223,7 @@ class _DocImportScreenState extends State<DocImportScreen> {
                 ChoiceChip(
                   showCheckmark: false,
                   avatar: Icon(Icons.folder_rounded, size: 18, color: folderColor(f)),
-                  label: Text(f.name),
+                  label: Text(bank.folderLabel(f)),
                   selected: _folder == f.id,
                   onSelected: (_) => setState(() => _folder = f.id),
                 ),

@@ -71,7 +71,7 @@ class _NoteSourceSheetState extends State<NoteSourceSheet> {
     // Klasör sırası kütüphanedeki gibi (ada göre), klasörsüzler en sonda.
     final folderOrder = {for (final (i, f) in folders.indexed) f.id: i};
     int fIndex(BankNote n) => folderOrder[bank.folderById(n.folderId)?.id] ?? folders.length;
-    final list = bank.notes.where((n) => _match(n) && inFolder(n.folderId, _folder)).toList()
+    final list = bank.notes.where((n) => !n.archived && _match(n) && inFolder(n.folderId, _folder)).toList()
       ..sort((a, b) {
         final f = fIndex(a).compareTo(fIndex(b));
         if (f != 0) return f;
@@ -119,7 +119,7 @@ class _NoteSourceSheetState extends State<NoteSourceSheet> {
                   child: Row(children: [
                     for (final (id, label, color) in [
                       (null, tr('Tümü'), null),
-                      for (final f in folders) (f.id, f.name, folderColor(f)),
+                      for (final f in folders) (f.id, bank.folderLabel(f), folderColor(f)),
                       (unfiled, tr('Klasörsüz'), null),
                     ])
                       Padding(

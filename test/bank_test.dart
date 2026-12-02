@@ -79,6 +79,42 @@ void main() {
     expect(c.documentFile(doc), isNull);
   });
 
+  test('alt klasörler: ağaç sırası, yol, taşıma, silme ve arşiv', () async {
+    final b = BankStore.forTest();
+    await b.load(dir: await Directory.systemTemp.createTemp('bankfold'));
+    final ders = b.addFolder('Mesleki Yazışma', FolderKind.notes);
+    final h1 = b.addFolder('1. Hafta', FolderKind.notes, parentId: ders.id);
+    final h2 = b.addFolder('2. Hafta', FolderKind.notes, parentId: ders.id);
+    final diger = b.addFolder('Anayasa', FolderKind.notes);
+    // Aynı ad başka üst klasörde ayrı klasördür.
+    expect(b.addFolder('1. Hafta', FolderKind.notes, parentId: diger.id).id, isNot(h1.id));
+    expect(b.addFolder('1. hafta', FolderKind.notes, parentId: ders.id).id, h1.id);
+    expect(b.foldersOf(FolderKind.notes).map((f) => f.name).toList(), ['Anayasa', '1. Hafta', 'Mesleki Yazışma', '1. Hafta', '2. Hafta']);
+    expect(b.folderLabel(h2), 'Mesleki Yazışma › 2. Hafta');
+    final n1 = b.newNote().copyWith(title: 'a', body: 'a', folderId: h1.id);
+    final n2 = b.newNote().copyWith(title: 'b', body: 'b', folderId: h2.id);
+    b.upsertNote(n1);
+    b.upsertNote(n2);
+    // Ana klasörde alt klasörlerin notları da sayılır.
+    expect(b.countIn(ders), 2);
+    // Kendi alt klasörüne taşınamaz.
+    expect(b.moveFolder(ders.id, h1.id), isFalse);
+    expect(b.moveFolder(h2.id, diger.id), isTrue);
+    expect(b.countIn(ders), 1);
+    // Arşivdeki not sayılmaz ama silinmez.
+    b.archiveNotes([n1.id]);
+    expect(b.countIn(ders), 0);
+    expect(b.archivedCount, 1);
+    b.archiveNotes([n1.id], archived: false);
+    // Klasörler kaydedilip yeniden yüklenir.
+    await b.save();
+    // Ana klasör silinince alt klasörler de gider, notlar kalır.
+    b.deleteFolder(ders.id);
+    expect(b.folderById(h1.id), isNull);
+    expect(b.noteById(n1.id)!.folderId, isNull);
+    expect(b.noteById(n2.id)!.folderId, h2.id);
+  });
+
   test('otomatik seçim zorluk oranına ve konulara uyar', () {
     final pool = [
       for (var i = 0; i < 30; i++)
