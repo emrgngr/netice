@@ -317,6 +317,7 @@ class ProService {
     if (_msStore) return _msBuy(plan);
     final d = plan.details;
     if (d == null) {
+      if (applePlatform) return tr('Pro aboneliği yakında App Store\'da.');
       return tr('Abonelik henüz mağazada açılmadı. Uygulama Google Play\'de yayımlanınca satın alınabilecek.');
     }
     try {

@@ -8,6 +8,7 @@ import 'package:path_provider/path_provider.dart';
 
 import '../bank/ai_questions.dart';
 import '../l10n/l10n.dart';
+import 'legal.dart' show applePlatform;
 
 /// Cihaz sınırı sunucusu (sunucu/lisans-cihaz).
 const deviceLimitUrl = String.fromEnvironment('LISANS_SERVIS_URL', defaultValue: 'https://netice-lisans.bilgi-7ff.workers.dev');
@@ -67,9 +68,9 @@ class DeviceLimit extends ChangeNotifier {
 
   /// Cihaz türünün okunur adı.
   static String kindName(String? k) => switch (k) {
-        'android' => tr('Android telefon ya da tablet'),
+        'android' when !applePlatform => tr('Android telefon ya da tablet'),
         'iphone' || 'ipad' => tr('iPhone ya da iPad'),
-        'windows' => tr('Windows bilgisayar'),
+        'windows' when !applePlatform => tr('Windows bilgisayar'),
         'mac' => tr('Mac bilgisayar'),
         _ => tr('başka bir cihaz'),
       };

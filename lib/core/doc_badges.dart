@@ -21,6 +21,11 @@ class StoreLink {
 }
 
 List<StoreLink> get storeLinks => [
+      for (final s in _allStoreLinks)
+        if (!applePlatform || s.id == 'app_store' || s.id == 'mac_app_store') s,
+    ];
+
+List<StoreLink> get _allStoreLinks => [
       StoreLink('app_store', 'App Store', appStoreLive ? appStoreLink : downloadPageUrl, appStoreLive),
       StoreLink('google_play', 'Google Play', playStoreUrl, playStoreLive),
       StoreLink('microsoft', 'Microsoft Store', msStoreUrl.isNotEmpty ? msStoreUrl : downloadPageUrl, msStoreUrl.isNotEmpty),

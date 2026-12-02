@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../core/pro.dart';
+import '../core/legal.dart' show applePlatform;
 import '../l10n/l10n.dart';
 import 'new_exam_screen.dart';
 import 'pro_screen.dart';
@@ -100,7 +101,7 @@ List<(IconData, Color, Color, String, String)> whyReasons() => [
     const Color(0xFF60A5FA),
     const Color(0xFF1D4ED8),
     tr('Telefon ve bilgisayar birlikte'),
-    tr('iPhone, Android, Windows ve Mac. Aynı Wi-Fi ağında internetsiz aktarım.'),
+    applePlatform ? tr('iPhone, iPad ve Mac. Aynı Wi-Fi ağında internetsiz aktarım.') : tr('iPhone, Android, Windows ve Mac. Aynı Wi-Fi ağında internetsiz aktarım.'),
   ),
 ];
 

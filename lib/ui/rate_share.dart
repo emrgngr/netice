@@ -19,11 +19,32 @@ Future<void> shareApp(BuildContext context) async {
   }
 }
 
-/// Yıldız verme penceresi. 4-5 yıldız mağaza sayfasına yönlendirir,
-/// daha düşük puanlarda neyin eksik olduğu sorulur.
-/// [onFeedback] düşük puanda geri bildirim ekranını açar.
+/// Uygulamanın mağazadaki yorum sayfası (yoksa null). iPhone/iPad'de App
+/// Store; Mac App Store sürümü yayındaysa Mac'te de; Android'de Play.
+String? get rateStoreUrl {
+  if (Platform.isIOS || (Platform.isMacOS && macAppStore && macAppStoreLive)) return appStoreReviewUrl;
+  if (storePublished && Platform.isAndroid) return playStoreUrl;
+  return null;
+}
+
+/// Uygulama kendiliğinden puan istemeli mi? Mağaza yorum sayfası olan
+/// platformlarda hayır (Apple 5.6.3): orada yalnız kullanıcı Ayarlar'daki
+/// "Değerlendir"e dokununca mağaza açılır.
+bool get autoRatePromptAllowed => rateStoreUrl == null;
+
+/// Değerlendirme. Mağaza yorum sayfası olan platformlarda puan sorulmadan
+/// doğrudan o sayfa açılır; herkes aynı yere gider, puana göre ayırma yapılmaz
+/// (Apple 5.6.1, Google Play kuralları). Mağaza yoksa (ör. Windows) yıldızlar
+/// uygulamada kalır, düşük puanda [onFeedback] geri bildirim ekranını açar.
 Future<void> showRateDialog(BuildContext context, {VoidCallback? onFeedback}) async {
   final store = StoreScope.of(context);
+  final url = rateStoreUrl;
+  if (url != null) {
+    store.markRatePrompted();
+    final ok = await openStoreLink(url);
+    if (!ok && context.mounted) toast(context, tr('Mağaza açılamadı.'));
+    return;
+  }
   final stars = await showDialog<int>(
     context: context,
     builder: (ctx) => _RateDialog(initial: store.rating),
@@ -35,16 +56,7 @@ Future<void> showRateDialog(BuildContext context, {VoidCallback? onFeedback}) as
   store.setRating(stars);
   if (!context.mounted) return;
   if (stars >= 4) {
-    // iPhone/iPad App Store'da yayında: doğrudan yorum sayfası açılır.
-    // Mac App Store sürümü yayına girince Mac de aynı sayfaya gider.
-    final apple = Platform.isIOS || (Platform.isMacOS && macAppStore && macAppStoreLive);
-    final url = apple ? appStoreReviewUrl : (storePublished && Platform.isAndroid ? playStoreUrl : null);
-    if (url != null) {
-      final ok = await openStoreLink(url);
-      if (!ok && context.mounted) toast(context, tr('Mağaza açılamadı.'));
-    } else {
-      toast(context, tr('Teşekkürler! Netice mağazaya çıkınca bu düğme sizi doğrudan yorum sayfasına götürecek.'));
-    }
+    toast(context, tr('Teşekkürler! Netice mağazaya çıkınca bu düğme sizi doğrudan yorum sayfasına götürecek.'));
   } else {
     toast(context, tr('Teşekkürler. Neyi daha iyi yapabileceğimizi yazar mısınız?'));
     onFeedback?.call();
@@ -110,7 +122,7 @@ class _RateDialogState extends State<_RateDialog> {
         TextButton(onPressed: () => Navigator.pop(context), child: Text(tr('Daha sonra'))),
         FilledButton(
           onPressed: _s == 0 ? null : () => Navigator.pop(context, _s),
-          child: Text(_s >= 4 ? tr('Mağazada değerlendir') : tr('Gönder')),
+          child: Text(tr('Gönder')),
         ),
       ],
     );

@@ -71,7 +71,7 @@ List<ReleaseNote> releaseNotes() => [
         ReleaseItem(tr('Müzik çalarda düğmelerin geç tepki vermesi düzeltildi.')),
       ]),
       ReleaseNote('1.0.9', [
-        ReleaseItem(tr('Bazı Windows bilgisayarlarda müzik araması ve indirmelerdeki bağlantı hatası giderildi.')),
+        ReleaseItem(tr('Bazı Windows bilgisayarlarda müzik araması ve indirmelerdeki bağlantı hatası giderildi.'), {'windows'}),
       ]),
       ReleaseNote('1.0.8', [
         ReleaseItem(tr('Bazı bilgisayarlarda açılmayan rehber videoları ve müzik araması düzeltildi.')),

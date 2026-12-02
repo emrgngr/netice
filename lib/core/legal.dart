@@ -1,4 +1,10 @@
+import 'dart:io' show Platform;
+
 import '../l10n/l10n.dart';
+
+/// iPhone, iPad ya da Mac: App Store kuralları gereği bu cihazlarda başka
+/// platformlardan (Google Play, Android, Windows…) söz edilmez (Apple 2.3.10).
+bool get applePlatform => Platform.isIOS || Platform.isMacOS;
 /// Uygulama sürümü (pubspec.yaml ile aynı tutulur).
 const appVersion = '1.0.13';
 
@@ -58,11 +64,14 @@ String get shareText => tr('Optik kâğıtları telefonla okutup puan, analiz ve
 String _contact(String prefix) => contactEmail.isEmpty ? '' : '\n\n$prefix $contactEmail';
 
 /// Uygulama içi gizlilik politikası (mağazadaki metnin kısa hâli).
-String get privacyPolicy => [_privacy, _privacyPromo, _privacyAdForm, _privacy2, _privacyDevice, _privacyNot, _privacy3, _privacyAi].map(tr).join('\n\n') +
+String get privacyPolicy => [_privacy, _privacyPromo, _privacyAdForm, applePlatform ? _privacyProApple : _privacyPro, _privacy2, applePlatform ? _privacyDeviceApple : _privacyDevice, _privacyNot, _privacy3, _privacyAi].map(tr).join('\n\n') +
     _contact(tr('İletişim:'));
 
 const _privacyDevice = '''Cihaz sınırı (Netice Pro)
 Bir öğretmen, bir lisans: Pro aboneliği aynı anda en fazla 1 telefon ya da tablet ve 1 bilgisayarda açık olur. Bunu denetlemek için, abonelik etkinken Netice'nin lisans sunucusuna yalnızca mağaza fişinin geri çevrilemez özeti, cihaza özel rastgele bir kimlik ve cihaz türü (Android, iPhone, Windows ya da Mac) gönderilir; sunucu son kullanım zamanını tutar. Ad, e-posta, mağaza hesabı ya da öğrenci bilgisi gönderilmez, IP adresi saklanmaz. Bir yıl kullanılmayan kayıtlar kendiliğinden silinir.''';
+
+const _privacyDeviceApple = '''Cihaz sınırı (Netice Pro)
+Bir öğretmen, bir lisans: Pro aboneliği aynı anda en fazla 1 telefon ya da tablet ve 1 bilgisayarda açık olur. Bunu denetlemek için, abonelik etkinken Netice'nin lisans sunucusuna yalnızca mağaza fişinin geri çevrilemez özeti, cihaza özel rastgele bir kimlik ve cihaz türü (iPhone, iPad ya da Mac) gönderilir; sunucu son kullanım zamanını tutar. Ad, e-posta, mağaza hesabı ya da öğrenci bilgisi gönderilmez, IP adresi saklanmaz. Bir yıl kullanılmayan kayıtlar kendiliğinden silinir.''';
 
 const _privacyAi = '''Nottan soru üretme (isteğe bağlı)
 Kütüphanede "Bu nottan soru üret" dediğinizde ve onay verdiğinizde, yalnızca o notun metni ve görselleri Netice'nin soru sunucusu üzerinden yapay zekâ hizmetine (Anthropic Claude) gönderilir. Netice notu ve üretilen soruları saklamaz; sunucuda yalnızca kota için cihaza özel rastgele bir kimlik ve aylık soru sayısı tutulur. Anthropic bu içeriği yapay zekâ eğitiminde kullanmaz. Öğrenci bilgisi içeren notları göndermeyin. Bu özelliği kullanmazsanız hiçbir içerik gönderilmez.''';
@@ -81,10 +90,13 @@ Netice'de üçüncü taraf reklam ve reklam ağı yoktur. Ücretsiz sürümde ba
 const _privacyAdForm = '''Reklam başvuru formu
 Boş tanıtım alanlarında "Burada reklamınız olsun" kartı çıkabilir. Bu karttaki formu doldurmak isteğe bağlıdır ve yalnızca reklam vermek isteyenler içindir. Formu gönderirseniz yazdığınız ad, firma, telefon, e-posta ve mesaj ile uygulama dili ve ülke kodu, size dönüş yapabilmek için Netice'nin sunucusuna iletilir. Bu bilgiler başka bir amaçla kullanılmaz, kimseyle paylaşılmaz, IP adresi saklanmaz ve en geç bir yıl içinde silinir; daha önce silinmesini istediğinizde bize yazabilirsiniz.''';
 
-const _privacy2 = '''Netice Pro aboneliği
-Okuma ve temel sonuçlar ücretsizdir. Dönem raporu, karneler, veliye gönderme, Google Drive yedeği, gelişmiş grafikler ve resmi yazı başlığı Netice Pro aboneliğiyle açılır; ilk kurulumda 14 gün ücretsiz denenebilir, kart bilgisi istenmez. Ödeme Google Play tarafından alınır; kart ve ödeme bilgileriniz geliştiriciye ulaşmaz. Abonelik dönem sonunda kendiliğinden yenilenir ve Google Play > Abonelikler bölümünden istediğiniz zaman iptal edilebilir.
+const _privacyPro = '''Netice Pro aboneliği
+Okuma ve temel sonuçlar ücretsizdir. Dönem raporu, karneler, veliye gönderme, Google Drive yedeği, gelişmiş grafikler ve resmi yazı başlığı Netice Pro aboneliğiyle açılır; ilk kurulumda 14 gün ücretsiz denenebilir, kart bilgisi istenmez. Ödeme Google Play tarafından alınır; kart ve ödeme bilgileriniz geliştiriciye ulaşmaz. Abonelik dönem sonunda kendiliğinden yenilenir ve Google Play > Abonelikler bölümünden istediğiniz zaman iptal edilebilir.''';
 
-Tutulan bilgiler
+const _privacyProApple = '''Netice Pro aboneliği
+Okuma ve temel sonuçlar ücretsizdir. Dönem raporu, karneler, veliye gönderme, Google Drive yedeği, gelişmiş grafikler ve resmi yazı başlığı Netice Pro aboneliğiyle açılır; ilk kurulumda 14 gün ücretsiz denenebilir, kart bilgisi istenmez. Ödeme App Store tarafından alınır; kart ve ödeme bilgileriniz geliştiriciye ulaşmaz. Abonelik dönem sonunda kendiliğinden yenilenir ve App Store > Abonelikler bölümünden istediğiniz zaman iptal edilebilir.''';
+
+const _privacy2 = '''Tutulan bilgiler
 Öğrenci adı, soyadı, okul numarası ve sınıfı; sınav adı, tarihi, cevap anahtarı ve kazanımları; okutulan kâğıtlardaki işaretler, puanlar ve istatistikler; okul ve öğretmen bilgileri. Bu bilgiler yalnızca bu cihazda, uygulamaya ait klasörde saklanır; hiçbir sunucuya yüklenmez.
 
 Kamera ve fotoğraflar
