@@ -1,0 +1,39 @@
+name: iPhone App Store sürümünü hazırla
+
+# Yüklenmiş bir derlemeyi yeni iOS sürümüne bağlar, yenilikler metnini girer
+# (tool/ios_surum.py). Derleme yapmaz; incelemeye göndermeyi kullanıcı yapar.
+on:
+  workflow_dispatch:
+    inputs:
+      surum:
+        description: 'Sürüm (ör. 1.0.11)'
+        required: true
+      derleme:
+        description: 'iOS derleme numarası (ios.yml çalışma numarası)'
+        required: true
+  push:
+    branches: ['claude/**']
+    paths: ['tool/ios_surum.py', '.github/workflows/ios-surum.yml']
+
+jobs:
+  surum:
+    runs-on: ubuntu-latest
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: API anahtarı
+        run: |
+          KEY=$RUNNER_TEMP/AuthKey.p8
+          printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$KEY"
+          echo "ASC_KEY_PATH=$KEY" >> "$GITHUB_ENV"
+          pip3 install --quiet pyjwt cryptography
+      - name: Sürümü hazırla ve derlemeyi bağla
+        run: |
+          V=${{ inputs.surum }}; B=${{ inputs.derleme }}
+          [ -n "$V" ] || V=$(grep '^version:' pubspec.yaml | sed 's/version: *//;s/+.*//')
+          # Dala gönderimde: 1.0.11 için yüklenen satış kapalı iOS derlemesi.
+          [ -n "$B" ] || B=28
+          python3 tool/ios_surum.py "$V" "$B"
