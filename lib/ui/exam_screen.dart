@@ -37,6 +37,8 @@ import 'offline_results_screen.dart';
 import 'results_publish_screen.dart';
 import 'student_detail_screen.dart';
 import 'student_bundle_screen.dart';
+import 'class_results_xlsx_screen.dart';
+import 'marked_batch_screen.dart';
 import '../reports/student_bundle.dart' show StudentDoc;
 import 'teaching_screen.dart';
 import 'pro_screen.dart';
@@ -390,14 +392,7 @@ class ExamScreen extends StatelessWidget {
           build: () => buildKidCertificatesPdf(exam: exam, results: results, students: store.studentById, school: store.reportSchool));
     }
 
-    Future<void> excel() async {
-      final csv = resultsCsv(exam, results, store.studentById);
-      await FilePicker.saveFile(
-        fileName: '${_safe(exam.name)}_not_listesi.csv',
-        bytes: Uint8List.fromList(utf8.encode(csv)),
-        mimeType: 'text/csv',
-      );
-    }
+    Future<void> excel() => ClassResultsXlsxScreen.open(context, exam);
 
     Future<void> eokul() async {
       final cls = store.studentsOf(exam.className);
@@ -490,7 +485,8 @@ class ExamScreen extends StatelessWidget {
       _Action(Icons.badge_outlined, tr('Öğrenci karnesi'), studentCards),
       _Action(Icons.print_rounded, tr('Toplu belge çıktısı'), () => StudentBundleScreen.open(context, exam)),
       if (exam.kidStyle) _Action(Icons.workspace_premium_outlined, tr('Tebrik belgeleri'), certificates),
-      _Action(Icons.table_view_outlined, tr('Excel'), excel),
+      _Action(Icons.fact_check_rounded, tr('Okunan formlar toplu çıktı'), () => MarkedBatchScreen.open(context, examId: exam.id)),
+      _Action(Icons.table_view_outlined, tr('Excel sonuç belgesi'), excel),
       _Action(Icons.school_outlined, tr('e-Okul listesi'), eokul),
       _Action(Icons.co_present_outlined, tr('Classroom / Moodle\'a aktar'), () => openGradeExport(context, exam)),
       _Action(Icons.label_outline, tr('Sonuç etiketi'), labels),

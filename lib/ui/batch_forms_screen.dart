@@ -81,7 +81,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
         tr('Dersler (sınavlar)'),
         trailing: groups.isEmpty
             ? null
-            : _AllToggle(
+            : AllToggle(
                 all: groups.where((g) => !g.otherForm).every((g) => _groups.contains(g.key)),
                 onChanged: (v) => setState(() {
                   _groups.clear();
@@ -98,11 +98,11 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
           ),
         ),
       if (groups.isEmpty)
-        _Hint(tr('Henüz sınav yok. Önce her ders için sınav oluşturun.'))
+        PickHint(tr('Henüz sınav yok. Önce her ders için sınav oluşturun.'))
       else
-        _PickGrid(children: [
+        PickGrid(children: [
           for (final g in shown)
-            _PickCard(
+            PickCard(
               picked: _groups.contains(g.key),
               enabled: !g.otherForm,
               icon: g.kid ? Icons.child_care_rounded : Icons.description_outlined,
@@ -127,7 +127,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
         tr('Sınıflar'),
         trailing: classes.isEmpty
             ? null
-            : _AllToggle(
+            : AllToggle(
                 label: tr('Tüm sınıflar'),
                 all: classes.every(_classes.contains),
                 onChanged: (v) => setState(() {
@@ -137,11 +137,11 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
               ),
       ),
       if (classes.isEmpty)
-        _Hint(tr('Kayıtlı öğrenci yok. Sınıflar sekmesinden öğrenci listesini ekleyin.'))
+        PickHint(tr('Kayıtlı öğrenci yok. Sınıflar sekmesinden öğrenci listesini ekleyin.'))
       else
-        _PickGrid(minWidth: 150, children: [
+        PickGrid(minWidth: 150, children: [
           for (final c in classes)
-            _PickCard(
+            PickCard(
               picked: _classes.contains(c),
               icon: Icons.groups_rounded,
               title: c,
@@ -154,7 +154,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
 
     final optionsSection = [
       SectionTitle(tr('Sıralama')),
-      _Choices<BatchOrder>(
+      PickChoices<BatchOrder>(
         value: _o.order,
         onChanged: (v) => setState(() => _o = _o.copyWith(
             order: v,
@@ -166,7 +166,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
         ],
       ),
       SectionTitle(tr('Öğrenci sırası')),
-      _Choices<BatchStudentSort>(
+      PickChoices<BatchStudentSort>(
         value: _o.sort,
         compact: true,
         onChanged: (v) => setState(() => _o = _o.copyWith(sort: v)),
@@ -177,7 +177,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
         ],
       ),
       SectionTitle(tr('Ayırıcı sayfa')),
-      _Choices<BatchDivider>(
+      PickChoices<BatchDivider>(
         value: _o.divider,
         onChanged: (v) => setState(() => _o = _o.copyWith(divider: v)),
         items: [
@@ -193,7 +193,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
       RoundedPanel(
         child: Column(children: [
           if (_o.divider != BatchDivider.none && _o.divider != BatchDivider.perExam && _o.divider != BatchDivider.perStudent)
-            _Switch(
+            OptionSwitch(
               icon: Icons.checklist_rounded,
               value: _o.dividerList,
               title: tr('Ayırıcıda teslim listesi'),
@@ -201,28 +201,28 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
               onChanged: (v) => setState(() => _o = _o.copyWith(dividerList: v)),
             ),
           if (hasBooklets)
-            _Switch(
+            OptionSwitch(
               icon: Icons.style_outlined,
               value: _o.alternateBooklets,
               title: tr('Kitapçıkları sırayla dağıt'),
               subtitle: tr('A, B, C…; kapalıysa öğrenci kitapçığını kendisi işaretler'),
               onChanged: (v) => setState(() => _o = _o.copyWith(alternateBooklets: v)),
             ),
-          _Switch(
+          OptionSwitch(
             icon: Icons.person_search_rounded,
             value: _o.onlyMissing,
             title: tr('Yalnız kâğıdı okutulmamış öğrenciler'),
             subtitle: tr('Telafi ve eksikler için'),
             onChanged: (v) => setState(() => _o = _o.copyWith(onlyMissing: v)),
           ),
-          _Switch(
+          OptionSwitch(
             icon: Icons.add_business_outlined,
             value: _o.openMissingClasses,
             title: tr('Dersi olmayan sınıflara da aç'),
             subtitle: tr('Aynı sınav o sınıf için ortak sınav olarak açılır'),
             onChanged: (v) => setState(() => _o = _o.copyWith(openMissingClasses: v)),
           ),
-          _Switch(
+          OptionSwitch(
             icon: Icons.flip_rounded,
             value: _o.duplexBlank,
             title: tr('Çift yüzlü yazıcı'),
@@ -230,7 +230,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
             onChanged: (v) => setState(() => _o = _o.copyWith(duplexBlank: v)),
           ),
           if (bank.logos.isNotEmpty)
-            _Switch(
+            OptionSwitch(
               icon: Icons.shield_outlined,
               value: bank.logoOnForms,
               title: tr('Kurum logosunu bas'),
@@ -238,7 +238,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
               onChanged: (v) => setState(() => bank.setLogoOnForms(v)),
             ),
           if (kids.isNotEmpty)
-            _Switch(
+            OptionSwitch(
               icon: Icons.zoom_in_rounded,
               value: _bigCards,
               title: tr('Büyük kart (A4\'e 2 kart)'),
@@ -372,9 +372,9 @@ class _Intro extends StatelessWidget {
   }
 }
 
-class _Hint extends StatelessWidget {
+class PickHint extends StatelessWidget {
   final String text;
-  const _Hint(this.text);
+  const PickHint(this.text, {super.key});
   @override
   Widget build(BuildContext context) => RoundedPanel(
         child: Padding(padding: const EdgeInsets.all(18), child: Text(text, textAlign: TextAlign.center)),
@@ -382,24 +382,24 @@ class _Hint extends StatelessWidget {
 }
 
 /// "Tümü" seçim dairesi (başlığın sağında).
-class _AllToggle extends StatelessWidget {
+class AllToggle extends StatelessWidget {
   final bool all;
   final ValueChanged<bool> onChanged;
   final String? label;
-  const _AllToggle({required this.all, required this.onChanged, this.label});
+  const AllToggle({super.key, required this.all, required this.onChanged, this.label});
   @override
   Widget build(BuildContext context) => TextButton.icon(
         onPressed: () => onChanged(!all),
-        icon: _Circle(picked: all, size: 20),
+        icon: PickCircle(picked: all, size: 20),
         label: Text(label ?? tr('Tümünü seç')),
       );
 }
 
 /// Seçim dairesi: seçiliyken koyu zümrüt dolgu ve beyaz tik.
-class _Circle extends StatelessWidget {
+class PickCircle extends StatelessWidget {
   final bool picked;
   final double size;
-  const _Circle({required this.picked, this.size = 24});
+  const PickCircle({super.key, required this.picked, this.size = 24});
   @override
   Widget build(BuildContext context) {
     final dark = Theme.of(context).brightness == Brightness.dark;
@@ -419,10 +419,10 @@ class _Circle extends StatelessWidget {
 }
 
 /// Kartları ekran genişliğine göre sütunlara dizen ızgara.
-class _PickGrid extends StatelessWidget {
+class PickGrid extends StatelessWidget {
   final List<Widget> children;
   final double minWidth;
-  const _PickGrid({required this.children, this.minWidth = 230});
+  const PickGrid({super.key, required this.children, this.minWidth = 230});
   @override
   Widget build(BuildContext context) => LayoutBuilder(builder: (context, c) {
         const gap = 10.0;
@@ -433,7 +433,7 @@ class _PickGrid extends StatelessWidget {
 }
 
 /// Seçim daireli, yuvarlak köşeli kart.
-class _PickCard extends StatelessWidget {
+class PickCard extends StatelessWidget {
   final bool picked;
   final bool enabled;
   final IconData? icon;
@@ -441,7 +441,7 @@ class _PickCard extends StatelessWidget {
   final String subtitle;
   final String detail;
   final VoidCallback onTap;
-  const _PickCard({
+  const PickCard({super.key, 
     required this.picked,
     required this.icon,
     required this.title,
@@ -472,7 +472,7 @@ class _PickCard extends StatelessWidget {
           child: Padding(
             padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
             child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              _Circle(picked: picked),
+              PickCircle(picked: picked),
               const SizedBox(width: 10),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -505,29 +505,29 @@ class _PickCard extends StatelessWidget {
 }
 
 /// Tek seçimli seçenek kartları (seçim daireli).
-class _Choices<T> extends StatelessWidget {
+class PickChoices<T> extends StatelessWidget {
   final T value;
   final ValueChanged<T> onChanged;
   final List<(T, IconData, String, String)> items;
   final bool compact;
-  const _Choices({required this.value, required this.onChanged, required this.items, this.compact = false});
+  const PickChoices({super.key, required this.value, required this.onChanged, required this.items, this.compact = false});
   @override
-  Widget build(BuildContext context) => _PickGrid(
+  Widget build(BuildContext context) => PickGrid(
         minWidth: compact ? 105 : 260,
         children: [
           for (final (v, icon, title, sub) in items)
-            _PickCard(picked: v == value, icon: compact ? null : icon, title: title, subtitle: sub, onTap: () => onChanged(v)),
+            PickCard(picked: v == value, icon: compact ? null : icon, title: title, subtitle: sub, onTap: () => onChanged(v)),
         ],
       );
 }
 
-class _Switch extends StatelessWidget {
+class OptionSwitch extends StatelessWidget {
   final IconData icon;
   final bool value;
   final String title;
   final String subtitle;
   final ValueChanged<bool> onChanged;
-  const _Switch({required this.icon, required this.value, required this.title, required this.subtitle, required this.onChanged});
+  const OptionSwitch({super.key, required this.icon, required this.value, required this.title, required this.subtitle, required this.onChanged});
   @override
   Widget build(BuildContext context) => SwitchListTile(
         secondary: Icon(icon),

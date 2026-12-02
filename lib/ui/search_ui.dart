@@ -2,6 +2,7 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'batch_forms_screen.dart';
+import 'marked_batch_screen.dart';
 
 import '../bank/bank_models.dart';
 import '../bank/bank_store.dart';
@@ -153,6 +154,9 @@ List<SearchEntry> featureEntries() => [
   _feature(tr('Toplu optik form'), tr('Birden çok ders ve sınıf için isimli formlar tek PDF\'te'),
       'toplu optik form yazdir cikti tum siniflar dersler isimli bulk batch print answer sheets',
       _Target(page: () => const BatchFormsScreen(), section: Section.exams)),
+  _feature(tr('Okunan formlar toplu çıktı'), tr('Sınavdan sonra okutulan işaretli kâğıtlar, bütün dersler ve sınıflar için tek PDF\'te'),
+      'okunan isaretli kagit form toplu cikti yazdir pdf tum siniflar dersler marked scanned sheets print bulk',
+      _Target(page: () => const MarkedBatchScreen(), section: Section.exams)),
   _feature(tr('Şube karşılaştırması'), tr('Şubeleri yan yana karşılaştırın'), 'sube sinif karsilastir compare',
       _Target(page: () => const CompareScreen(), section: Section.compare)),
   _feature(tr('Örnek raporlar'), tr('Uygulamanın hazırladığı raporların örnekleri'),
