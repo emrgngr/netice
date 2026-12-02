@@ -24,6 +24,7 @@ import '../core/report.dart';
 import '../core/scoring.dart';
 import '../core/term.dart';
 import '../core/legal.dart';
+import '../core/marked_batch.dart';
 import '../omr/form_code.dart';
 import '../omr/form_layout.dart';
 import '../l10n/l10n.dart';
@@ -33,6 +34,7 @@ import 'kid_reports_pdf.dart';
 
 part 'teaching_pdf.dart';
 part 'student_pages_pdf.dart';
+part 'marked_sheets_pdf.dart';
 
 const _ink = PdfColor.fromInt(0xFF0F1B3D);
 const _emerald = PdfColor.fromInt(0xFF10B981);

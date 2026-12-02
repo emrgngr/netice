@@ -167,8 +167,15 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Bütün rapor, karne ve belge önizlemelerinde sağ alt köşedeki + ve − düğmeleriyle yakınlaştırıp uzaklaştırın.'),
       tr('Telefonda iki parmakla ya da çift dokunarak, bilgisayarda Ctrl + fare tekerleği ya da Ctrl + / − / 0 ile de yakınlaştırabilirsiniz.'),
     ]),
+    GuideTopic(tr('Okunan formlar toplu çıktı'), [
+      tr('Sınav ekranındaki üç nokta menüsünden ya da Sınavlar listesinin üstündeki onay işaretli kâğıt simgesinden "Okunan formlar toplu çıktı"yı açın.'),
+      tr('Dersleri (sınavları) ve sınıfları seçin; hepsi varsayılan olarak seçilidir.'),
+      tr('Sıralamayı (sınıfa, derse ya da öğrenciye göre), öğrenci sırasını, sayfaya bir ya da iki kâğıt düzenini ve ayırıcı sayfayı seçin.'),
+      tr('"Önizle ve yazdır" bütün okunan kâğıtları doğru ve yanlışları işaretlenmiş olarak tek PDF\'te verir. İsterseniz sınıf, ders ya da öğrenci başına ayrı PDF\'ler tek ZIP dosyasında gelir.'),
+    ], tip: tr('Kâğıdın fotoğrafı okutulurken saklanır; fotoğrafı olmayan kâğıtlar çıktıya giremez.')),
     GuideTopic(tr('Excel ve e-Okul'), [
-      tr('"Excel" tüm sonuçları, soru ve kazanım ayrıntılarıyla Excel\'in açabildiği bir dosyaya kaydeder.'),
+      tr('"Excel sonuç belgesi" kurum başlıklı, renkli başlık satırlı, sınıf ortalamalı ve imza alanlı bir Excel dosyası hazırlar. Ortak sınavda her sınıf ayrı sayfadadır; genel özet, tüm öğrencilerin sıralaması ve soru analizi sayfaları da eklenebilir.'),
+      tr('Kaydetmeden önce ekrandaki önizlemede sayfaları tek tek görebilirsiniz. Bütün ayrıntıların düz listesi için "Düz liste (CSV)"yi kullanın.'),
       tr('"e-Okul listesi" okul numarasına göre sıralı, tam sayıya yuvarlanmış puanları verir; e-Okul\'a not girerken yanınızda açık tutun.'),
     ]),
     GuideTopic(tr('Dönem sonu raporu'), [

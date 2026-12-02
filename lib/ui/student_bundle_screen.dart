@@ -38,7 +38,7 @@ import '../core/ads.dart';
 
 /// Okutulan kâğıdın fotoğrafına sonuçları çizip JPEG olarak verir
 /// (toplu çıktıdaki "İşaretli kâğıt" sayfası için). Görüntü yoksa null.
-Future<Uint8List?> renderMarkedSheet(AppStore store, Exam exam, Result r, {double width = 1240}) async {
+Future<Uint8List?> renderMarkedSheet(AppStore store, Exam exam, Result r, {double width = 1240, bool marks = true}) async {
   final f = store.sheetImageFile(r.sheet);
   if (f == null) return null;
   try {
@@ -55,7 +55,7 @@ Future<Uint8List?> renderMarkedSheet(AppStore store, Exam exam, Result r, {doubl
     canvas.drawRect(Rect.fromLTWH(0, 0, w, h), Paint()..color = Colors.white);
     canvas.drawImageRect(src, Rect.fromLTWH(0, 0, src.width.toDouble(), src.height.toDouble()), Rect.fromLTWH(0, 0, w, h),
         Paint()..filterQuality = FilterQuality.high);
-    SheetMarksPainter(exam: exam, result: r, booklet: r.sheet.booklet, template: template).paint(canvas, Size(w, h));
+    if (marks) SheetMarksPainter(exam: exam, result: r, booklet: r.sheet.booklet, template: template).paint(canvas, Size(w, h));
     final out = await rec.endRecording().toImage(w.round(), h.round());
     final data = await out.toByteData(format: ui.ImageByteFormat.rawRgba);
     if (data == null) return null;

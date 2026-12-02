@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart' show defaultTargetPlatform;
 import 'package:material_ui/material_ui.dart';
 
 import 'batch_forms_screen.dart';
+import 'marked_batch_screen.dart';
 
 import '../core/analysis.dart';
 import '../core/models.dart';
@@ -593,6 +594,11 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
                 tooltip: tr('Toplu optik form'),
                 onPressed: () => BatchFormsScreen.open(context),
                 icon: const Icon(Icons.dynamic_feed_rounded),
+              ),
+              IconButton(
+                tooltip: tr('Okunan formlar toplu çıktı'),
+                onPressed: () => MarkedBatchScreen.open(context),
+                icon: const Icon(Icons.fact_check_rounded),
               ),
               SelectButton(sel, label: tr('Seç ve sil')),
             ]),

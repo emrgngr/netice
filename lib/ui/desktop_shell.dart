@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'batch_forms_screen.dart';
+import 'marked_batch_screen.dart';
 
 import '../core/analysis.dart';
 import '../core/models.dart';
@@ -437,6 +438,12 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> with Sele
                     tooltip: tr('Toplu optik form'),
                     onPressed: () => BatchFormsScreen.open(context),
                     icon: const Icon(Icons.dynamic_feed_rounded),
+                  ),
+                if (store.exams.isNotEmpty)
+                  IconButton(
+                    tooltip: tr('Okunan formlar toplu çıktı'),
+                    onPressed: () => MarkedBatchScreen.open(context),
+                    icon: const Icon(Icons.fact_check_rounded),
                   ),
                 if (store.exams.isNotEmpty)
                   IconButton(
