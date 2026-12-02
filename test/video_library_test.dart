@@ -33,4 +33,11 @@ void main() {
       expect(akademiChapterNames[l]?.length, 13, reason: l);
     }
   });
+
+  test('internetsiz paket: bilgisayarda Akademi paketi, telefonda rehber paketi', () {
+    expect(VideoOffline.packageUrl('tr', wide: true), endsWith('/netice-akademi/bilgisayar_paket_tr.zip'));
+    expect(VideoOffline.packageUrl('tr', wide: false), endsWith('/rehber-videolari/rehber_paket_tr.zip'));
+    final names = [for (final s in VideoOffline.all(wide: true)) VideoGuide.urlFor('tr', s, true).split('/').last];
+    expect(names, containsAll(['tr_bilgisayar.mp4', 'egitim_tr.mp4', 'akademi_tr_01.mp4', 'akademi_tr_13.mp4']));
+  });
 }
