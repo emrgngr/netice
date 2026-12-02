@@ -806,7 +806,9 @@ class _NotesTabState extends State<NotesTab> with _BankListener {
   _NoteSort _sort = _NoteSort.type;
   final _sel = <String>{};
 
-  String? get _folder => bank.folderById(bank.openNoteFolder) != null || bank.openNoteFolder == unfiled ? bank.openNoteFolder : null;
+  String? get _folder => bank.folderById(bank.openNoteFolder) != null || bank.openNoteFolder == unfiled || bank.openNoteFolder == archiveKey
+      ? bank.openNoteFolder
+      : null;
 
   void _toggle(String id) => setState(() => _sel.contains(id) ? _sel.remove(id) : _sel.add(id));
 
@@ -860,7 +862,7 @@ class _NotesTabState extends State<NotesTab> with _BankListener {
       ]);
     }
     final folder = _folder;
-    final inView = bank.notes.where((n) => inFolder(n.folderId, folder)).toList();
+    final inView = bank.notes.where((n) => noteInView(n, folder)).toList();
     final list = inView.where((n) => (_kind == null || n.kind == _kind) && (_type == null || n.type == _type) && _f.matchesNote(n)).toList();
     switch (_sort) {
       case _NoteSort.type:
@@ -935,6 +937,14 @@ class _NotesTabState extends State<NotesTab> with _BankListener {
                 icon: const Icon(Icons.drive_file_move_outline),
                 onPressed: () async {
                   if (await moveToFolder(context, FolderKind.notes, {..._sel}) && mounted) setState(_sel.clear);
+                },
+              ),
+              IconButton(
+                tooltip: folder == archiveKey ? tr('Arşivden çıkar') : tr('Arşive kaldır'),
+                icon: Icon(folder == archiveKey ? Icons.unarchive_outlined : Icons.inventory_2_outlined),
+                onPressed: () {
+                  archiveNotesWithUndo(context, {..._sel}, archived: folder != archiveKey);
+                  setState(_sel.clear);
                 },
               ),
               IconButton(
@@ -1037,10 +1047,16 @@ class _NotesTabState extends State<NotesTab> with _BankListener {
         child: list.isEmpty
             ? ListView(children: [
                 BankEmpty(
-                  icon: folder != null && folder != unfiled ? Icons.folder_open_rounded : Icons.filter_alt_off_outlined,
-                  title: inView.isEmpty ? tr('Bu klasör boş') : tr('Eşleşen not yok'),
+                  icon: folder == archiveKey
+                      ? Icons.inventory_2_outlined
+                      : folder != null && folder != unfiled
+                          ? Icons.folder_open_rounded
+                          : Icons.filter_alt_off_outlined,
+                  title: inView.isEmpty ? (folder == archiveKey ? tr('Arşiv boş') : tr('Bu klasör boş')) : tr('Eşleşen not yok'),
                   text: inView.isEmpty
-                      ? tr('Aşağıdaki "Not ekle" düğmesiyle bu klasöre not ekleyin ya da başka notları seçip "Klasöre taşı" ile buraya alın.')
+                      ? (folder == archiveKey
+                          ? tr('Artık kullanmadığınız notları menüsünden "Arşive kaldır" ile buraya alın; silinmez, istediğinizde geri çıkarırsınız.')
+                          : tr('Aşağıdaki "Not ekle" düğmesiyle bu klasöre not ekleyin ya da başka notları seçip "Klasöre taşı" ile buraya alın.'))
                       : tr('Süzgeçleri gevşetin ya da aramayı temizleyin.'),
                   actions: [
                     if (inView.isNotEmpty)
@@ -1070,7 +1086,7 @@ class _NotesTabState extends State<NotesTab> with _BankListener {
                     note: n,
                     selected: _sel.contains(n.id),
                     selecting: _sel.isNotEmpty,
-                    showFolder: folder == null,
+                    showFolder: folder == null || folder == archiveKey || (bank.folderById(folder) != null && n.folderId != folder),
                     onTap: () => _sel.isNotEmpty ? _toggle(n.id) : NoteViewScreen.open(context, n),
                     onLongPress: () => _toggle(n.id),
                     onMenu: (v) async {
@@ -1084,6 +1100,8 @@ class _NotesTabState extends State<NotesTab> with _BankListener {
                           toast(context, tr('Klasörden çıkarıldı.'));
                         case 'select':
                           _toggle(n.id);
+                        case 'archive':
+                          archiveNotesWithUndo(context, [n.id], archived: !n.archived);
                         case 'delete':
                           _delete({n.id});
                       }
@@ -1173,7 +1191,7 @@ class NoteCard extends StatelessWidget {
                   Row(mainAxisSize: MainAxisSize.min, children: [
                     Icon(Icons.folder_rounded, size: 15, color: folderColor(folder)),
                     const SizedBox(width: 4),
-                    Flexible(child: Text(folder.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12, color: muted))),
+                    Flexible(child: Text(bank.folderLabel(folder), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12, color: muted))),
                   ]),
                 ],
               ]),
@@ -1189,6 +1207,13 @@ class NoteCard extends StatelessWidget {
                   if (folder != null)
                     PopupMenuItem(value: 'out', child: ListTile(leading: const Icon(Icons.folder_off_outlined), title: Text(tr('Klasörden çıkar')))),
                   PopupMenuItem(value: 'select', child: ListTile(leading: const Icon(Icons.checklist_rounded), title: Text(tr('Seç')))),
+                  PopupMenuItem(
+                    value: 'archive',
+                    child: ListTile(
+                      leading: Icon(n.archived ? Icons.unarchive_outlined : Icons.inventory_2_outlined),
+                      title: Text(n.archived ? tr('Arşivden çıkar') : tr('Arşive kaldır')),
+                    ),
+                  ),
                   const PopupMenuDivider(),
                   PopupMenuItem(
                     value: 'delete',

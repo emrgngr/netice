@@ -516,16 +516,78 @@ class BankStore extends ChangeNotifier {
 
   BankFolder? folderById(String? id) => id == null ? null : folders.where((f) => f.id == id).firstOrNull;
 
-  /// Türüne göre klasörler, ada göre sıralı.
-  List<BankFolder> foldersOf(FolderKind kind) =>
-      folders.where((f) => f.kind == kind).toList()..sort((a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()));
+  /// Türüne göre klasörler: ağaç sırasıyla (üst klasör, hemen altında alt
+  /// klasörleri), her düzeyde ada göre.
+  List<BankFolder> foldersOf(FolderKind kind) {
+    final all = folders.where((f) => f.kind == kind).toList();
+    final ids = {for (final f in all) f.id};
+    final out = <BankFolder>[];
+    void add(String? parent) {
+      final level = all.where((f) => (ids.contains(f.parentId) ? f.parentId : null) == parent).toList()
+        ..sort((a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()));
+      for (final f in level) {
+        if (out.contains(f)) continue;
+        out.add(f);
+        add(f.id);
+      }
+    }
 
-  /// Aynı adlı klasör varsa onu, yoksa yenisini döndürür.
-  BankFolder addFolder(String name, FolderKind kind) {
+    add(null);
+    return out;
+  }
+
+  /// Bir klasörün doğrudan alt klasörleri (null: en üsttekiler).
+  List<BankFolder> childFolders(FolderKind kind, String? parentId) => foldersOf(kind)
+      .where((f) => (folderById(f.parentId) == null ? null : f.parentId) == parentId)
+      .toList();
+
+  /// Kökten klasöre giden yol (klasörün kendisi dahil).
+  List<BankFolder> folderPath(String? id) {
+    final out = <BankFolder>[];
+    var f = folderById(id);
+    while (f != null && !out.contains(f)) {
+      out.insert(0, f);
+      f = folderById(f.parentId);
+    }
+    return out;
+  }
+
+  /// "Ders › Ünite › Hafta" biçiminde tam klasör adı.
+  String folderLabel(BankFolder f) => folderPath(f.id).map((x) => x.name).join(' › ');
+
+  /// Klasörün derinliği (en üstteki 0).
+  int folderDepth(BankFolder f) => folderPath(f.id).length - 1;
+
+  /// Klasör ve bütün alt klasörlerinin kimlikleri.
+  Set<String> folderTree(String id) {
+    final out = <String>{id};
+    var grew = true;
+    while (grew) {
+      grew = false;
+      for (final f in folders) {
+        if (f.parentId != null && out.contains(f.parentId) && out.add(f.id)) grew = true;
+      }
+    }
+    return out;
+  }
+
+  /// Aynı yerde aynı adlı klasör varsa onu, yoksa yenisini döndürür.
+  /// [parentId] verilirse alt klasör açılır.
+  BankFolder addFolder(String name, FolderKind kind, {String? parentId}) {
     final n = name.trim();
-    final same = folders.where((f) => f.kind == kind && f.name.toLowerCase() == n.toLowerCase()).firstOrNull;
+    final parent = folderById(parentId)?.id;
+    final same = folders
+        .where((f) => f.kind == kind && (folderById(f.parentId)?.id) == parent && f.name.toLowerCase() == n.toLowerCase())
+        .firstOrNull;
     if (same != null) return same;
-    final f = BankFolder(id: newId('f'), name: n, kind: kind, color: folders.where((x) => x.kind == kind).length, created: DateTime.now());
+    final f = BankFolder(
+      id: newId('f'),
+      name: n,
+      kind: kind,
+      color: parent == null ? folders.where((x) => x.kind == kind && x.parentId == null).length : folderById(parent)!.color,
+      parentId: parent,
+      created: DateTime.now(),
+    );
     folders.add(f);
     _changed();
     return f;
@@ -538,19 +600,35 @@ class BankStore extends ChangeNotifier {
     _changed();
   }
 
-  /// Klasörü siler; içindekiler silinmez, klasörsüz kalır. [withItems] ise
-  /// içindeki notlar / sorular da silinir.
+  /// Klasörü başka bir klasörün altına (ya da en üste) taşır. Kendi alt
+  /// klasörünün içine taşınamaz.
+  bool moveFolder(String id, String? parentId) {
+    final i = folders.indexWhere((f) => f.id == id);
+    if (i < 0) return false;
+    if (parentId != null && folderTree(id).contains(parentId)) return false;
+    folders[i] = folders[i].copyWith(parentId: parentId, clearParent: parentId == null);
+    _changed();
+    return true;
+  }
+
+  /// Klasörü alt klasörleriyle siler. İçindekiler silinmez, üst klasöre
+  /// (yoksa klasörsüz) geçer. [withItems] ise içindeki notlar / sorular da
+  /// silinir.
   void deleteFolder(String id, {bool withItems = false}) {
-    folders.removeWhere((f) => f.id == id);
+    final tree = folderTree(id);
+    final parent = folderById(folderById(id)?.parentId)?.id;
+    folders.removeWhere((f) => tree.contains(f.id));
     if (withItems) {
-      notes.removeWhere((n) => n.folderId == id);
-      questions.removeWhere((q) => q.folderId == id);
+      notes.removeWhere((n) => tree.contains(n.folderId));
+      questions.removeWhere((q) => tree.contains(q.folderId));
     } else {
       for (var i = 0; i < notes.length; i++) {
-        if (notes[i].folderId == id) notes[i] = notes[i].copyWith(clearFolder: true);
+        if (tree.contains(notes[i].folderId)) notes[i] = notes[i].copyWith(folderId: parent, clearFolder: parent == null);
       }
       for (var i = 0; i < questions.length; i++) {
-        if (questions[i].folderId == id) questions[i] = questions[i].copyWith(clearFolder: true, updated: questions[i].updated);
+        if (tree.contains(questions[i].folderId)) {
+          questions[i] = questions[i].copyWith(folderId: parent, clearFolder: parent == null, updated: questions[i].updated);
+        }
       }
     }
     _changed();
@@ -565,6 +643,30 @@ class BankStore extends ChangeNotifier {
     _changed();
   }
 
+  /// Not klasörünün ("Ders › Hafta") aynı adlı karşılığını soru klasörlerinde
+  /// bulur ya da açar: nottan üretilen sorular aynı kategoriye girer.
+  String? mirrorFolder(String? folderId, FolderKind kind) {
+    final path = folderPath(folderId);
+    if (path.isEmpty) return null;
+    String? parent;
+    for (final f in path) {
+      parent = addFolder(f.name, kind, parentId: parent).id;
+    }
+    return parent;
+  }
+
+  /// Notları arşive kaldırır ya da arşivden çıkarır.
+  void archiveNotes(Iterable<String> ids, {bool archived = true}) {
+    final set = ids.toSet();
+    for (var i = 0; i < notes.length; i++) {
+      if (set.contains(notes[i].id)) notes[i] = notes[i].copyWith(archived: archived);
+    }
+    _changed();
+  }
+
+  /// Arşivdeki not sayısı.
+  int get archivedCount => notes.where((n) => n.archived).length;
+
   /// Soruları klasöre taşır ([folderId] null: klasörden çıkarır).
   void moveQuestions(Iterable<String> ids, String? folderId) {
     final set = ids.toSet();
@@ -576,8 +678,13 @@ class BankStore extends ChangeNotifier {
     _changed();
   }
 
-  int countIn(BankFolder f) =>
-      f.kind == FolderKind.notes ? notes.where((n) => n.folderId == f.id).length : questions.where((q) => q.folderId == f.id).length;
+  /// Klasördeki (alt klasörleri dahil) not / soru sayısı. Arşivdeki notlar sayılmaz.
+  int countIn(BankFolder f) {
+    final tree = folderTree(f.id);
+    return f.kind == FolderKind.notes
+        ? notes.where((n) => !n.archived && tree.contains(n.folderId)).length
+        : questions.where((q) => tree.contains(q.folderId)).length;
+  }
 
   // ———————————————————————————— Kitapçıklar
 

@@ -404,6 +404,7 @@ Future<AiResult> generateAiQuestions(
   required AiUsage usage,
   required AiTier tier,
   List<String> alsoAvoid = const [],
+  List<Uint8List> pageImages = const [],
   http.Client? client,
   String? url,
 }) async {
@@ -416,7 +417,11 @@ Future<AiResult> generateAiQuestions(
   }
 
   // Görseller (en fazla 6) küçültülüp gönderilir.
-  final raws = [for (final id in note.imageIds.take(6)) store.imageBytes(id)].whereType<Uint8List>().toList();
+  // Yazısı okunamayan (taranmış) belgelerde orijinalin sayfaları gönderilir.
+  final raws = [
+    ...[for (final id in note.imageIds) store.imageBytes(id)].whereType<Uint8List>(),
+    ...pageImages,
+  ].take(6).toList();
   final images = raws.isEmpty ? const <String>[] : await shrinkAllForAi(raws);
   if (note.body.trim().length < 40 && images.isEmpty) {
     throw AiException(tr('Not çok kısa. Soru üretmek için biraz daha metin ya da bir görsel ekleyin.'));

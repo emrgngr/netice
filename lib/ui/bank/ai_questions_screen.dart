@@ -1,4 +1,5 @@
 import 'dart:math' as math;
+import 'dart:typed_data';
 
 import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -14,6 +15,7 @@ import '../theme.dart';
 import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'booklet_wizard_screen.dart';
+import 'note_original.dart';
 import 'note_screens.dart';
 import 'question_editor_screen.dart';
 import '../ad_slot.dart';
@@ -184,6 +186,8 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
     // 20'den fazlası 20'şerlik parçalarla üretilir; her parça öncekileri tekrar etmez.
     final made = <String>[];
     try {
+      // Yazısı az olan (taranmış) belgede orijinalin ilk sayfaları da gönderilir.
+      final pages = note.body.trim().length < 400 ? await notePageImages(note) : const <Uint8List>[];
       plan:
       for (final (difficulty, want) in plan) {
         final tag = aiDifficultyTag(difficulty);
@@ -197,6 +201,7 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
             usage: _usage,
             tier: tier,
             alsoAvoid: made,
+            pageImages: pages,
           );
           if (!mounted) return;
           made.addAll(r.questions.map((q) => q.text));
@@ -225,7 +230,11 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
   void _addSelected() {
     final list = [for (final d in _drafts) if (d.selected && !d.added) d];
     if (list.isEmpty) return;
-    bank.addQuestions(list.map((d) => d.q.copyWith(updated: DateTime.now())));
+    // Nottan üretilen sorular notun klasörüyle aynı adlı soru klasörüne girer
+    // (Kütüphane'de açık bir soru klasörü yoksa).
+    final note = _note;
+    final folder = bank.folderById(bank.openQuestionFolder) == null && note != null ? bank.mirrorFolder(note.folderId, FolderKind.questions) : null;
+    bank.addQuestions(list.map((d) => d.q.copyWith(updated: DateTime.now(), folderId: d.q.folderId ?? folder)));
     setState(() {
       for (final d in list) {
         d.added = true;

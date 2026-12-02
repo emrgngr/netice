@@ -7,10 +7,10 @@ import '../../reports/notes_pdf.dart';
 import '../report_preview_screen.dart';
 import '../theme.dart';
 import '../widgets.dart';
-import 'ai_questions_screen.dart';
 import 'bank_widgets.dart';
 import 'folders.dart';
 import 'image_tools.dart';
+import 'note_flow.dart';
 import 'note_original.dart';
 
 Color noteColor(NoteKind k) => k == NoteKind.tip ? NColors.amber : NColors.emerald;
@@ -315,7 +315,7 @@ class _FolderPicker extends StatelessWidget {
         ChoiceChip(
           showCheckmark: false,
           avatar: Icon(Icons.folder_rounded, size: 18, color: folderColor(x)),
-          label: Text(x.name),
+          label: Text(bank.folderLabel(x)),
           selected: x.id == f?.id,
           onSelected: (_) => onChanged(x.id),
         ),
@@ -364,6 +364,7 @@ class NoteViewScreen extends StatelessWidget {
                 tooltip: tr('Diğer'),
                 onSelected: (v) async {
                   if (v == 'move') await moveToFolder(context, FolderKind.notes, {n.id});
+                  if (v == 'archive' && context.mounted) archiveNotesWithUndo(context, [n.id], archived: !n.archived);
                   if (v == 'delete' && context.mounted) {
                     final removed = bank.removeNotes([n.id]);
                     final m = ScaffoldMessenger.of(context);
@@ -382,6 +383,13 @@ class NoteViewScreen extends StatelessWidget {
                 itemBuilder: (_) => [
                   PopupMenuItem(value: 'move', child: ListTile(leading: const Icon(Icons.drive_file_move_outline), title: Text(tr('Klasöre taşı')))),
                   PopupMenuItem(
+                    value: 'archive',
+                    child: ListTile(
+                      leading: Icon(n.archived ? Icons.unarchive_outlined : Icons.inventory_2_outlined),
+                      title: Text(n.archived ? tr('Arşivden çıkar') : tr('Arşive kaldır')),
+                    ),
+                  ),
+                  PopupMenuItem(
                     value: 'delete',
                     child: ListTile(
                       leading: const Icon(Icons.delete_outline_rounded, color: NColors.coral),
@@ -398,7 +406,7 @@ class NoteViewScreen extends StatelessWidget {
                 child: ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 40), children: [
                   Wrap(spacing: 8, runSpacing: 6, children: [
                     Pill(n.type.label, color: originColor(n.type), icon: originIcon(n.type)),
-                    if (bank.folderById(n.folderId) case final f?) Pill(f.name, color: folderColor(f), icon: Icons.folder_rounded),
+                    if (bank.folderById(n.folderId) case final f?) Pill(bank.folderLabel(f), color: folderColor(f), icon: Icons.folder_rounded),
                   ]),
                   const SizedBox(height: 8),
                   Row(children: [
@@ -415,14 +423,7 @@ class NoteViewScreen extends StatelessWidget {
                       child: Text(n.topicLabel, style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
                     ),
                   const SizedBox(height: 14),
-                  Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: FilledButton.tonalIcon(
-                      onPressed: () => AiQuestionsScreen.open(context, n),
-                      icon: const Icon(Icons.auto_awesome_rounded),
-                      label: Text(tr('Bu nottan soru üret')),
-                    ),
-                  ),
+                  NoteFlowCard(note: n),
                   const SizedBox(height: 18),
                   NoteBodySwitch(
                     note: n,

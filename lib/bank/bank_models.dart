@@ -745,6 +745,9 @@ class BankNote {
 
   /// Nota dönüştürülen özgün dosya (PDF, Word…); "Orijinal" görünüm için.
   final String? docId;
+
+  /// Arşive kaldırıldı: listelerde görünmez, "Arşiv" bölümünde durur.
+  final bool archived;
   final DateTime created;
   final DateTime updated;
 
@@ -764,6 +767,7 @@ class BankNote {
     this.folderId,
     this.origin,
     this.docId,
+    this.archived = false,
     required this.created,
     required this.updated,
   });
@@ -791,6 +795,7 @@ class BankNote {
     NoteOrigin? origin,
     String? docId,
     bool clearDoc = false,
+    bool? archived,
   }) =>
       BankNote(
         id: id,
@@ -808,6 +813,7 @@ class BankNote {
         folderId: clearFolder ? null : (folderId ?? this.folderId),
         origin: origin ?? this.origin,
         docId: clearDoc ? null : (docId ?? this.docId),
+        archived: archived ?? this.archived,
         created: created,
         updated: DateTime.now(),
       );
@@ -828,6 +834,7 @@ class BankNote {
         if (folderId != null) 'folderId': folderId,
         if (origin != null) 'origin': origin!.name,
         if (docId != null) 'docId': docId,
+        if (archived) 'archived': true,
         'created': created.toIso8601String(),
         'updated': updated.toIso8601String(),
       };
@@ -848,6 +855,7 @@ class BankNote {
         folderId: j['folderId'] as String?,
         origin: NoteOrigin.values.asNameMap()[j['origin']],
         docId: j['docId'] as String?,
+        archived: j['archived'] as bool? ?? false,
         created: DateTime.tryParse(j['created'] as String? ?? '') ?? DateTime.now(),
         updated: DateTime.tryParse(j['updated'] as String? ?? '') ?? DateTime.now(),
       );
@@ -900,18 +908,28 @@ class BankFolder {
 
   /// Renk sırası (klasör simgesinin rengi).
   final int color;
+
+  /// Üst klasör (alt klasörler için; null: en üstte).
+  final String? parentId;
   final DateTime created;
 
-  const BankFolder({required this.id, required this.name, required this.kind, this.color = 0, required this.created});
+  const BankFolder({required this.id, required this.name, required this.kind, this.color = 0, this.parentId, required this.created});
 
-  BankFolder copyWith({String? name, int? color}) =>
-      BankFolder(id: id, name: name ?? this.name, kind: kind, color: color ?? this.color, created: created);
+  BankFolder copyWith({String? name, int? color, String? parentId, bool clearParent = false}) => BankFolder(
+        id: id,
+        name: name ?? this.name,
+        kind: kind,
+        color: color ?? this.color,
+        parentId: clearParent ? null : (parentId ?? this.parentId),
+        created: created,
+      );
 
   Map<String, dynamic> toJson() => {
         'id': id,
         'name': name,
         'kind': kind.name,
         if (color != 0) 'color': color,
+        if (parentId != null) 'parentId': parentId,
         'created': created.toIso8601String(),
       };
 
@@ -920,6 +938,7 @@ class BankFolder {
         name: j['name'] as String? ?? '',
         kind: FolderKind.values.asNameMap()[j['kind']] ?? FolderKind.notes,
         color: j['color'] as int? ?? 0,
+        parentId: j['parentId'] as String?,
         created: DateTime.tryParse(j['created'] as String? ?? '') ?? DateTime.now(),
       );
 }
