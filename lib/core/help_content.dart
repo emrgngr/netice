@@ -2,6 +2,7 @@
 library;
 
 import '../l10n/l10n.dart';
+import 'legal.dart' show applePlatform;
 
 class GuideTopic {
   final String title;
@@ -36,7 +37,7 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Kurum bilgileri\'nde kurum türünü Polis Akademisi ya da askerî okul seçin. Jandarma Okulları gibi hazır başlıklar, rütbeler ve bölük, takım gibi grup adları gelir.'),
       tr('Optik formları kurumun tarayıcısında çok sayfalı PDF olarak tarayın; bilgisayardaki Netice her sayfayı ayrı kâğıt olarak okur.'),
       tr('Sonuçları "Toplu belge çıktısı" ile tek PDF olarak yazdırıp elden dağıtın: karne, işaretli kâğıt, değerlendirme kâğıdı.'),
-      tr('Netice\'yi Windows yüklü akıllı tahtada ya da tahtaya bağlı bilgisayarda açın; Analiz sekmesindeki soru soru başarıyı isim göstermeden sınıfla birlikte inceleyin.'),
+      if (!applePlatform) tr('Netice\'yi Windows yüklü akıllı tahtada ya da tahtaya bağlı bilgisayarda açın; Analiz sekmesindeki soru soru başarıyı isim göstermeden sınıfla birlikte inceleyin.'),
     ], tip: tr('Netice internet ve hesap istemez; veriler kurumun bilgisayarında kalır. İnternete kapalı ağlarda da çalışır.')),
     GuideTopic(tr('Öğrencileri ekleyin'), [
       tr('Alttaki "Sınıflar" sekmesine geçin.'),
@@ -391,7 +392,7 @@ List<Faq> get faqs => <Faq>[
   Faq(tr('Raporlar'), tr('Polis Akademisi, askerî okul ya da üniversitede kullanılabilir mi?'),
       tr('Evet. Profil > Kurum bilgileri ekranında kurum türünü seçin (üniversite, Polis Akademisi, askerî okul, kurs…). Başlık, amir ve öğretmen unvanları ile grup adı (sınıf, bölük, takım, grup) buna göre gelir; hepsini değiştirebilirsiniz. Başka ülkelerde "Türkiye resmi yazı biçimi"ni kapatın.')),
   Faq(tr('Raporlar'), tr('Öğrencilerimiz akıllı telefon kullanmıyor (askerî okul, polis, jandarma). Netice yine işe yarar mı?'),
-      tr('Evet. Netice\'nin bütün işleri Windows ya da Mac bilgisayardan yapılır. Formları kurumun tarayıcısında PDF olarak tarayıp bilgisayarda toplu okutun, sonuçları "Toplu belge çıktısı" ile yazdırıp elden dağıtın, analizi akıllı tahtada isim göstermeden sınıfla inceleyin. İnternet ve hesap gerekmez.')),
+      applePlatform ? tr('Evet. Netice\'nin bütün işleri Mac bilgisayardan yapılır. Formları kurumun tarayıcısında PDF olarak tarayıp bilgisayarda toplu okutun, sonuçları "Toplu belge çıktısı" ile yazdırıp elden dağıtın, analizi akıllı tahtada isim göstermeden sınıfla inceleyin. İnternet ve hesap gerekmez.') : tr('Evet. Netice\'nin bütün işleri Windows ya da Mac bilgisayardan yapılır. Formları kurumun tarayıcısında PDF olarak tarayıp bilgisayarda toplu okutun, sonuçları "Toplu belge çıktısı" ile yazdırıp elden dağıtın, analizi akıllı tahtada isim göstermeden sınıfla inceleyin. İnternet ve hesap gerekmez.')),
   Faq(tr('Raporlar'), tr('Ülkemin not sistemi farklı. Değiştirebilir miyim?'),
       tr('Evet. Ayarlar > "Not sistemi"nden hazır sistemlerden birini seçin ya da düzeylerin adını ve alt sınırlarını kendiniz girin. Karneler ve raporlar bu sisteme göre hazırlanır.')),
   Faq(tr('Raporlar'), tr('Karneyi veliye nasıl gönderirim?'),
@@ -407,7 +408,7 @@ List<Faq> get faqs => <Faq>[
   Faq(tr('Raporlar'), tr('Bütün sınıfın karnesini velilere nasıl gönderirim?'),
       tr('Sınav ekranında menüden "Velilere toplu gönder"i seçin. Üstten gönderim yolunu seçin: WhatsApp, e-posta (PDF karne ekli ya da yalnız mesaj), SMS, Telegram, Viber, LINE ya da cihazın paylaşım menüsü. "Sıradaki" düğmesi her öğrenci için hazır mesajı açar; gönderip Netice\'ye döndüğünüzde sıradaki kendiliğinden açılır. Veli telefonu ya da e-postası kayıtlıysa doğrudan o veliye gider. Bunları öğrenciyi düzenleyerek ya da Excel listesine "Veli Telefonu", "2. Veli Telefonu", "Veli E-posta" sütunları ekleyerek girebilirsiniz. Mesajı "Mesajı düzenle" ile kendi şablonunuza çevirebilir, tüm karneleri tek ZIP olarak indirebilirsiniz.')),
   Faq(tr('Raporlar'), tr('Veliye gönder bilgisayarda nasıl çalışır?'),
-      tr('Windows 10/11 ve Mac\'te bilgisayarın paylaşım penceresi karneyi ve mesajı birlikte açar. "WhatsApp (PDF karneyle)" ve "E-posta (PDF karne ekli)" seçilince karne İndirilenler › Netice klasörüne kaydedilir, klasör açılır ve WhatsApp ya da e-posta programı mesaj yazılmış olarak açılır; PDF\'i sohbete ya da e-postaya sürüklemeniz yeterlidir.')),
+      applePlatform ? tr('Mac\'te bilgisayarın paylaşım penceresi karneyi ve mesajı birlikte açar. "WhatsApp (PDF karneyle)" ve "E-posta (PDF karne ekli)" seçilince karne İndirilenler › Netice klasörüne kaydedilir, klasör açılır ve WhatsApp ya da e-posta programı mesaj yazılmış olarak açılır; PDF\'i sohbete ya da e-postaya sürüklemeniz yeterlidir.') : tr('Windows 10/11 ve Mac\'te bilgisayarın paylaşım penceresi karneyi ve mesajı birlikte açar. "WhatsApp (PDF karneyle)" ve "E-posta (PDF karne ekli)" seçilince karne İndirilenler › Netice klasörüne kaydedilir, klasör açılır ve WhatsApp ya da e-posta programı mesaj yazılmış olarak açılır; PDF\'i sohbete ya da e-postaya sürüklemeniz yeterlidir.')),
   Faq(tr('Raporlar'), tr('Kazanım takip çizelgesi neyi gösterir?'),
       tr('Dönem raporunda "Kazanım takip çizelgesi", seçtiğiniz sınavlarda her kazanımın sınıf başarısını sınav sınav renkli olarak, dönem ortalamasını ve ilk sınavdan son sınava değişimi gösterir. İkinci bölümde her öğrencinin kazanımlardaki dönem başarısı yer alır.')),
   Faq(tr('Ortak sınav'), tr('Sonuçları dosya göndermeden toplayabilir miyim?'),
@@ -443,9 +444,9 @@ List<Faq> get faqs => <Faq>[
   Faq(tr('Netice Pro'), tr('Ücretsiz deneme var mı?'),
       tr('Evet. Uygulamayı kurduğunuz andan itibaren 14 gün boyunca tüm Pro özellikleri ücretsizdir; kart bilgisi istenmez ve süre bitince ücret çekilmez. Eylül\'deki okula dönüş kampanyasında yeni kurulumlarda deneme 30 gündür. Kalan gün sayısını Profil > Netice Pro bölümünde görebilirsiniz.')),
   Faq(tr('Netice Pro'), tr('Aboneliğimi nasıl iptal ederim?'),
-      tr('Google Play > Profil > Ödemeler ve abonelikler > Abonelikler bölümünden Netice Pro\'yu seçip iptal edin. Abonelik dönem sonuna kadar geçerli kalır. Profil > Netice Pro > "Aboneliği yönet" de sizi aynı sayfaya götürür. iPhone\'da Ayarlar > Apple hesabınız > Abonelikler bölümünü kullanın.')),
+      applePlatform ? tr('iPhone ya da iPad\'de Ayarlar > Apple hesabınız > Abonelikler bölümünden, Mac\'te App Store > hesabınız > Abonelikler bölümünden Netice Pro\'yu seçip iptal edin. Abonelik dönem sonuna kadar geçerli kalır.') : tr('Google Play > Profil > Ödemeler ve abonelikler > Abonelikler bölümünden Netice Pro\'yu seçip iptal edin. Abonelik dönem sonuna kadar geçerli kalır. Profil > Netice Pro > "Aboneliği yönet" de sizi aynı sayfaya götürür. iPhone\'da Ayarlar > Apple hesabınız > Abonelikler bölümünü kullanın.')),
   Faq(tr('Netice Pro'), tr('Telefonu değiştirdim, Pro\'m ne olacak?'),
-      tr('Aynı Google (ya da Apple) hesabıyla girdiğiniz yeni telefonda Profil > Netice Pro > "Satın alımları geri yükle"ye dokunun.')),
+      applePlatform ? tr('Aynı Apple hesabıyla girdiğiniz yeni cihazda Profil > Netice Pro > "Satın alımları geri yükle"ye dokunun.') : tr('Aynı Google (ya da Apple) hesabıyla girdiğiniz yeni telefonda Profil > Netice Pro > "Satın alımları geri yükle"ye dokunun.')),
   Faq(tr('Netice Pro'), tr('Pro ile Pro + Yapay Zekâ arasındaki fark nedir?'),
       tr('İkisinde de bütün Pro özellikleri vardır. Fark yalnız yapay zekâ soru hakkındadır: Pro\'da ayda 50, Pro + Yapay Zekâ\'da ayda 300 soru. Nottan az soru üretiyorsanız Pro yeterlidir.')),
   Faq(tr('Netice Pro'), tr('Yapay zekâ soru hakkım bitti. Ne yapabilirim?'),

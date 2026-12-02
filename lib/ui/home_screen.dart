@@ -151,7 +151,7 @@ class _HomeScreenState extends State<HomeScreen> {
         if (await maybeShowWhatsNew(context, store)) _rateShown = true;
       });
     }
-    if (store.onboardingDone && store.shouldAskRating && !_rateShown) {
+    if (store.onboardingDone && store.shouldAskRating && autoRatePromptAllowed && !_rateShown) {
       _rateShown = true;
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) showRateDialog(context);

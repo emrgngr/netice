@@ -978,8 +978,10 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
       281.6, 7.2,
       bold: true, color: _ink);
   fitted(
-      tr('Ücretsiz indirin: Google Play ve App Store\'da "Netice" arayın · {0}',
-          ['play.google.com/store/apps/details?id=$androidPackage']),
+      applePlatform
+          ? tr('Ücretsiz indirin: App Store\'da "Netice" arayın · {0}', [downloadLabel])
+          : tr('Ücretsiz indirin: Google Play ve App Store\'da "Netice" arayın · {0}',
+              ['play.google.com/store/apps/details?id=$androidPackage']),
       285.8, 6.6,
       color: _emerald);
 }

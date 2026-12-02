@@ -85,7 +85,7 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
   /// Başarılı bir okuma oturumundan (en az 10 kâğıt, yeni kontrol gerektiren
   /// kâğıt yok) çıkarken, daha önce puan verilmediyse yıldız penceresi açılır.
   bool _shouldAskRating(int review) {
-    if (widget.remote != null) return false;
+    if (widget.remote != null || !autoRatePromptAllowed) return false;
     final store = StoreScope.of(context);
     return !_rateAsked && _sessionCount >= 10 && review <= (_reviewAtStart ?? review) && store.rating == 0 && !store.ratePrompted;
   }
