@@ -76,8 +76,10 @@ class OnlineExamServer {
       final path = req.uri.path;
       if (req.method == 'GET' && (path == '/' || path == '/index.html')) {
         res.headers.contentType = ContentType.html;
-        res.headers.set('Content-Security-Policy',
-            "default-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'");
+        res.headers.set(
+          'Content-Security-Policy',
+          "default-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'",
+        );
         res.write(onlineExamPage);
       } else if (req.method == 'GET' && path == '/api/hello') {
         _json(res, {
@@ -93,6 +95,10 @@ class OnlineExamServer {
           'questions': session.exam.questionCount,
           'fullscreen': session.settings.fullscreen,
           'warningLimit': session.settings.warningLimit,
+          'race': session.race,
+          if (session.race) 'players': session.seats.length,
+          if (session.race) 'maxPlayers': session.settings.maxPlayers,
+          'feedback': session.settings.feedback.name,
         });
       } else if (req.method == 'GET' && path.startsWith('/img/')) {
         await _image(req, path.substring(5));
@@ -141,9 +147,14 @@ class OnlineExamServer {
       case 'paper':
         r = session.paper(token);
       case 'answer':
-        r = session.answer(token, (b['q'] as num?)?.toInt() ?? -1,
-            [for (final v in (b['marked'] as List?) ?? const []) (v as num).toInt()],
-            ms: (b['ms'] as num?)?.toInt() ?? 0);
+        r = session.answer(
+          token,
+          (b['q'] as num?)?.toInt() ?? -1,
+          [for (final v in (b['marked'] as List?) ?? const []) (v as num).toInt()],
+          ms: (b['ms'] as num?)?.toInt() ?? 0,
+          text: b['text'] is String ? b['text'] as String : null,
+          check: b['check'] == true,
+        );
       case 'event':
         r = session.event(token, '${b['type'] ?? ''}', ms: (b['ms'] as num?)?.toInt() ?? 0, shown: (b['q'] as num?)?.toInt());
       case 'submit':
@@ -157,11 +168,7 @@ class OnlineExamServer {
   Future<void> _image(HttpRequest req, String id) async {
     final res = req.response;
     final allowed = <String>{
-      for (final q in session.items) ...[
-        ?q.image,
-        ?q.passageImage,
-        for (final c in q.choiceImages) ?c,
-      ],
+      for (final q in session.items) ...[?q.image, ?q.passageImage, for (final c in q.choiceImages) ?c, ?q.solutionImage],
     };
     final seat = session.seatByToken(req.uri.queryParameters['t']);
     final bytes = allowed.contains(id) && seat != null && session.started ? image(id) : null;

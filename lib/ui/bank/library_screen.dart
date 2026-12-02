@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../race_screen.dart';
 import '../../bank/bank_models.dart';
 import '../../bank/bank_store.dart';
 import '../../l10n/l10n.dart';
@@ -162,6 +163,12 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
             ),
           ]),
           actions: [
+            if (bank.questions.isNotEmpty)
+              IconButton(
+                tooltip: tr('Çalış ve arkadaşlarınla yarış'),
+                onPressed: () => RaceScreen.open(context),
+                icon: const Icon(Icons.emoji_events_outlined),
+              ),
             PopupMenuButton<String>(
               tooltip: tr('Diğer'),
               onSelected: _menu,
@@ -415,6 +422,11 @@ class _QuestionsTabState extends State<QuestionsTab> with _BankListener {
                 tooltip: tr('Bu sorularla kitapçık oluştur'),
                 onPressed: () => BookletWizardScreen.open(context, questionIds: [for (final q in list) if (_sel.contains(q.id)) q.id]),
                 icon: const Icon(Icons.auto_stories_rounded),
+              ),
+              IconButton(
+                tooltip: tr('Bu sorularla çalış ve yarış'),
+                onPressed: () => RaceScreen.open(context, questionIds: [for (final q in list) if (_sel.contains(q.id)) q.id]),
+                icon: const Icon(Icons.emoji_events_outlined),
               ),
               IconButton(
                 tooltip: tr('Klasöre taşı'),

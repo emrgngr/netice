@@ -216,4 +216,135 @@ void main() {
       await server.stop();
     }
   });
+
+  group('arkadaşlarınla yarış', () {
+    OnlineExamSession race({int max = 300, OnlineExamSettings? settings}) {
+      final exam = _exam();
+      final items = [
+        for (var i = 0; i < 4; i++)
+          OnlineItem(
+            master: i,
+            text: 'Soru ${i + 1}',
+            choices: const ['a', 'b', 'c', 'd'],
+            choiceCount: 4,
+            solution: 'Çözüm ${i + 1}',
+            source: 'Hücre notu › Organeller',
+            quote: 'Mitokondri hücrenin enerji santralidir.',
+          ),
+        const OnlineItem(master: 4, text: 'Enerji santrali?', choiceCount: 0, open: true, autoCheck: true, answerText: 'Mitokondri / mitokondriyon'),
+      ];
+      return OnlineExamSession(
+        exam: exam,
+        students: const [],
+        items: items,
+        race: true,
+        settings: (settings ?? OnlineExamSettings.race).copyWith(maxPlayers: max, shuffleChoices: false, shuffleQuestions: false),
+        roomCode: '777777',
+        random: math.Random(2),
+      );
+    }
+
+    test('takma adla giriş, aynı ad başka cihazda olmaz, sınır', () {
+      final s = race(max: 2);
+      expect(s.join(code: '777777', number: '', device: 'a', name: ' x ').error, 'nick');
+      final a = s.join(code: '777777', number: '', device: 'a', name: 'Elif  K');
+      expect(a.ok, isTrue);
+      expect(a.data['nick'], 'Elif K');
+      expect(s.join(code: '777777', number: '', device: 'b', name: 'elif k').error, 'nickTaken');
+      // Aynı cihaz yeniden girerse aynı yer.
+      expect(s.join(code: '777777', number: '', device: 'a', name: 'Başka').data['token'], a.data['token']);
+      expect(s.join(code: '777777', number: '', device: 'b', name: 'Can').ok, isTrue);
+      expect(s.join(code: '777777', number: '', device: 'c', name: 'Deniz').error, 'full');
+      expect(s.paper(a.data['token'] as String).data['student'], 'Elif K');
+    });
+
+    test('anında geri bildirim: doğru şık, çözüm, kaynak; cevap kilitlenir', () {
+      final s = race();
+      final t = s.join(code: '777777', number: '', device: 'a', name: 'Elif').data['token'] as String;
+      s.start();
+      final r = s.answer(t, 0, [1]); // doğrusu A (0)
+      final fb = r.data['fb'] as Map;
+      expect(fb['ok'], isFalse);
+      expect(fb['right'], [0]);
+      expect(fb['solution'], 'Çözüm 1');
+      expect(fb['source'], 'Hücre notu › Organeller');
+      expect(fb['quote'], contains('Mitokondri'));
+      expect(s.answer(t, 0, [0]).error, 'answered');
+      // Yazılı cevap: büyük/küçük harf ve noktalama önemsiz, seçenekler "/" ile.
+      final w = s.answer(t, 4, const [], text: 'MİTOKONDRİ.');
+      expect((w.data['fb'] as Map)['ok'], isTrue);
+      expect((w.data['fb'] as Map)['answer'], contains('Mitokondri'));
+      // Sayfa yenilenince gösterilen cevaplar yine gelir.
+      final q = s.paper(t).data['questions'] as List;
+      expect((q[0] as Map)['fb'], isNotNull);
+      expect((q[1] as Map)['fb'], isNull);
+      expect((q[4] as Map)['typed'], 'MİTOKONDRİ.');
+    });
+
+    test('sıralama: çok doğru önce, eşitlikte kısa süre; sonuçta sıra', () {
+      var now = DateTime(2026, 12, 2, 20);
+      final s = OnlineExamSession(
+        exam: _exam(),
+        students: const [],
+        items: _items(),
+        race: true,
+        settings: OnlineExamSettings.race.copyWith(shuffleChoices: false, shuffleQuestions: false),
+        roomCode: '888888',
+        clock: () => now,
+      );
+      String j(String n, String d) => s.join(code: '888888', number: '', device: d, name: n).data['token'] as String;
+      final a = j('Ali', 'a'), b = j('Banu', 'b'), c = j('Cem', 'c');
+      s.start();
+      // Doğrular: 0,1,2,3,0 (i % 4).
+      s.answer(a, 0, [0]);
+      s.answer(b, 0, [0]);
+      s.answer(b, 1, [1]);
+      s.answer(c, 0, [0]);
+      s.answer(c, 1, [1]);
+      now = now.add(const Duration(minutes: 2));
+      s.submit(c);
+      now = now.add(const Duration(minutes: 3));
+      s.submit(b);
+      final board = s.leaderboard();
+      expect([for (final r in board) r.name], ['Cem', 'Banu', 'Ali']);
+      expect(board.first.time, const Duration(minutes: 2));
+      final res = s.submit(a).data['result'] as Map;
+      expect(res['rank'], 3);
+      expect(res['total'], 3);
+      expect((res['review'] as List).length, 5);
+      final top = (s.paper(b).data['board'] as Map)['top'] as List;
+      expect((top[1] as Map)['me'], isTrue);
+    });
+
+    test('çoklu seçimde geri bildirim "kontrol et" ile açılır', () {
+      final exam = Exam(
+        id: 'm',
+        name: 'm',
+        className: '',
+        date: DateTime(2026),
+        choiceCount: 4,
+        questions: [Question(no: 1, correct: {0, 2}, multiSelect: true)],
+      );
+      final s = OnlineExamSession(
+        exam: exam,
+        students: const [],
+        items: const [OnlineItem(master: 0, text: 'x', choices: ['a', 'b', 'c', 'd'], choiceCount: 4, multi: true)],
+        race: true,
+        settings: OnlineExamSettings.race.copyWith(shuffleChoices: false),
+        roomCode: '999999',
+      );
+      final t = s.join(code: '999999', number: '', device: 'a', name: 'Ece').data['token'] as String;
+      s.start();
+      expect(s.answer(t, 0, [0]).data['fb'], isNull);
+      final fb = s.answer(t, 0, [0, 2], check: true).data['fb'] as Map;
+      expect(fb['ok'], isTrue);
+    });
+
+    test('yazılı cevap eşleştirme', () {
+      expect(OnlineExamSession.typedMatches('  çekirdek ', 'Çekirdek'), isTrue);
+      expect(OnlineExamSession.typedMatches('ribozom', 'Çekirdek; nükleus'), isFalse);
+      expect(OnlineExamSession.typedMatches('Nükleus', 'Çekirdek; nükleus'), isTrue);
+      expect(OnlineExamSession.typedMatches('', 'a'), isFalse);
+    });
+  });
 }
