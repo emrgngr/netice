@@ -50,6 +50,10 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.13', [
+        ReleaseItem(tr('PDF\'ten alınan ders notları belgenin kendi görünümüyle, sayfa sayfa okunur; tam ekran yakınlaştırılır.')),
+        ReleaseItem(tr('Bazı PDF\'lerde harflerin aralıklı ya da eksik okunması düzeltildi.')),
+      ]),
       ReleaseNote('1.0.12', [
         ReleaseItem(tr('Excel sınıf sonuç belgesi: okul başlıklı, biçimli; her sınıf ayrı sayfada.')),
         ReleaseItem(tr('Okunan optik formları ders ve sınıf seçerek toplu yazdırın.')),

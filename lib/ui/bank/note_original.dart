@@ -8,6 +8,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../bank/bank_models.dart';
 import '../../l10n/l10n.dart';
+import '../../reports/office_pdf.dart';
 import 'bank_widgets.dart';
 import 'folders.dart';
 import '../report_preview_screen.dart';
@@ -24,6 +25,9 @@ class NoteBodySwitch extends StatefulWidget {
 
   /// Önizleme araçları için: PDF sayfalarını platformsuz verir.
   static Stream<Uint8List> Function(Uint8List pdf)? debugPages;
+
+  /// Word/Excel notunun PDF hâlini önceden hazırlar.
+  static Future<Uint8List?> prepare(BankNote n) => _NoteBodySwitchState.prepare(n);
 
   @override
   State<NoteBodySwitch> createState() => _NoteBodySwitchState();
@@ -51,7 +55,7 @@ class _NoteBodySwitchState extends State<NoteBodySwitch> {
               child: SegmentedButton<bool>(
                 showSelectedIcon: false,
                 segments: [
-                  ButtonSegment(value: true, icon: const Icon(Icons.picture_as_pdf_outlined), label: Text(tr('Orijinal belge'))),
+                  ButtonSegment(value: true, icon: Icon(originIcon(n.type)), label: Text(tr('Orijinal belge'))),
                   ButtonSegment(value: false, icon: const Icon(Icons.notes_rounded), label: Text(tr('Metin'))),
                 ],
                 selected: {original},
@@ -63,10 +67,56 @@ class _NoteBodySwitchState extends State<NoteBodySwitch> {
           widget.text
         else if (isPdf)
           _PdfPages(key: ValueKey(n.docId), bytes: bytes, title: n.displayTitle, fileName: _pdfName(n))
+        else if (_ready.containsKey(n.docId))
+          _officeView(n, _ready[n.docId])
         else
-          _OtherDocument(note: n),
+          FutureBuilder<Uint8List?>(
+            key: ValueKey(n.docId),
+            future: _NoteBodySwitchState.prepare(n),
+            builder: (context, snap) {
+              if (snap.connectionState != ConnectionState.done) {
+                return Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 24),
+                  child: Column(children: [
+                    const CircularProgressIndicator(),
+                    const SizedBox(height: 10),
+                    Text(tr('Sayfalar hazırlanıyor…')),
+                  ]),
+                );
+              }
+              return _officeView(n, snap.data);
+            },
+          ),
       ],
     );
+  }
+
+  /// Word/Excel dosyalarının PDF hâli (oturum boyunca bir kez çevrilir).
+  static final _converted = <String, Future<Uint8List?>>{};
+
+  /// Word/Excel notunun sayfalarını önceden hazırlar; PDF hâlini döndürür.
+  static Future<Uint8List?> prepare(BankNote n) {
+    final bytes = bank.documentBytes(n.docId);
+    if (bytes == null || _isPdf(bytes)) return Future.value(bytes);
+    final id = n.docId!;
+    return _converted[id] ??= officeToPdf(bytes, _docName(n)).then((v) => _ready[id] = v);
+  }
+
+  static final _ready = <String, Uint8List?>{};
+
+  static String _docName(BankNote n) {
+    final f = bank.documentFile(n.docId);
+    if (f != null) return f.uri.pathSegments.last;
+    return n.source;
+  }
+
+  Widget _officeView(BankNote n, Uint8List? pdf) {
+    if (pdf == null) return _OtherDocument(note: n);
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      _PdfPages(bytes: pdf, title: n.displayTitle, fileName: _pdfName(n)),
+      const SizedBox(height: 6),
+      _OtherDocument(note: n),
+    ]);
   }
 
   static bool _isPdf(Uint8List b) => b.length > 4 && b[0] == 0x25 && b[1] == 0x50 && b[2] == 0x44 && b[3] == 0x46;
@@ -74,7 +124,7 @@ class _NoteBodySwitchState extends State<NoteBodySwitch> {
   static String _pdfName(BankNote n) {
     final s = n.source.trim();
     if (s.isEmpty) return '${safeFileName(n.displayTitle)}.pdf';
-    return s.toLowerCase().endsWith('.pdf') ? s : '$s.pdf';
+    return s.toLowerCase().endsWith('.pdf') ? s : '${s.replaceAll(RegExp(r'\.[^.]+$'), '')}.pdf';
   }
 }
 
