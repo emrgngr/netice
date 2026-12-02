@@ -250,18 +250,67 @@ class _VideoOfflineCardState extends State<VideoOfflineCard> {
                 label: Text(tr('Videoları sil')),
               ),
           ]),
-          const SizedBox(height: 8),
-          Row(children: [
-            Expanded(
-              child: Text(
-                tr('İnternet olmayan bilgisayarlar için video paketini başka bir cihazda indirip buradan yükleyin.'),
-                style: t.textTheme.bodySmall,
-              ),
-            ),
-            IconButton(tooltip: tr('Paket bağlantısını kopyala'), onPressed: _copyLink, icon: const Icon(Icons.link_rounded)),
-          ]),
+          const SizedBox(height: 12),
+          _OfflineSteps(url: VideoOffline.packageUrl(_lang), onCopy: _copyLink),
         ]),
       ),
+    );
+  }
+}
+
+/// İnterneti olmayan cihaz için adım adım yol: paketi başka cihazda indir,
+/// USB ile taşı, "Dosyadan yükle" ile seç.
+class _OfflineSteps extends StatelessWidget {
+  final String url;
+  final VoidCallback onCopy;
+  const _OfflineSteps({required this.url, required this.onCopy});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final dark = t.brightness == Brightness.dark;
+    final file = url.split('/').last;
+    Widget step(int n, Widget body) => Padding(
+          padding: const EdgeInsets.only(bottom: 10),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Container(
+              width: 24,
+              height: 24,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(color: NColors.buttonBg(dark), shape: BoxShape.circle),
+              child: Text('$n', style: TextStyle(color: NColors.buttonFg(dark), fontWeight: FontWeight.w800, fontSize: 12)),
+            ),
+            const SizedBox(width: 10),
+            Expanded(child: body),
+          ]),
+        );
+    final small = t.textTheme.bodySmall;
+    return Container(
+      padding: const EdgeInsets.fromLTRB(12, 12, 12, 2),
+      decoration: BoxDecoration(
+        color: const Color(0xFF0E7490).withValues(alpha: dark ? 0.16 : 0.07),
+        borderRadius: BorderRadius.circular(14),
+      ),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Text(tr('Bu cihazda internet yoksa'), style: const TextStyle(fontWeight: FontWeight.w800)),
+        const SizedBox(height: 8),
+        step(
+          1,
+          Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(tr('İnterneti olan başka bir bilgisayarda bu bağlantıdan video paketini ({0}) indirin:', [file]), style: small),
+            const SizedBox(height: 4),
+            SelectableText(url, style: small?.copyWith(fontWeight: FontWeight.w700)),
+            TextButton.icon(
+              style: TextButton.styleFrom(padding: EdgeInsets.zero, visualDensity: VisualDensity.compact),
+              onPressed: onCopy,
+              icon: const Icon(Icons.link_rounded, size: 18),
+              label: Text(tr('Paket bağlantısını kopyala')),
+            ),
+          ]),
+        ),
+        step(2, Text(tr('İnen {0} dosyasını USB belleğe kopyalayıp bu bilgisayara takın.', [file]), style: small)),
+        step(3, Text(tr('Yukarıdaki "Dosyadan yükle" düğmesine basın ve USB bellekteki {0} dosyasını seçin. Videolar bu cihaza kaydedilir; artık internet olmadan izlenir.', [file]), style: small)),
+      ]),
     );
   }
 }
