@@ -1,0 +1,73 @@
+"""iPhone App Store'da yeni sürümü hazırlar (App Store Connect API).
+
+python3 tool/ios_surum.py <sürüm> <derleme_no>
+
+* Düzenlenebilir bir iOS sürümü varsa onu, yoksa yeni sürüm açar ve numarasını verir,
+* "Bu sürümdeki yenilikler" metnini tool/surum_notlari.txt'den girer (Türkçe; diğer diller İngilizce),
+* işlenmiş derlemeyi sürüme bağlar.
+
+İncelemeye gönderme düğmesine kullanıcı basar. Tekrar çalıştırmak güvenlidir.
+"""
+import os
+import re
+import sys
+import time
+
+sys.path.insert(0, os.path.dirname(__file__))
+from mac_imza import call, summary  # noqa: E402
+from mac_magaza import app_id, versions  # noqa: E402
+
+EDITABLE = ('PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED', 'INVALID_BINARY')
+
+
+def notes():
+    p = os.path.join(os.path.dirname(__file__), 'surum_notlari.txt')
+    s = open(p, encoding='utf-8').read() if os.path.exists(p) else ''
+    get = lambda t: (re.search(f'<{t}>\n(.*?)</{t}>', s, re.S) or [None, ''])[1].strip()
+    return get('tr-TR'), get('en-US')
+
+
+def main(want, build_no):
+    aid = app_id()
+    ios = versions(aid, 'IOS')
+    for v in ios:
+        summary(f'- iOS {v["attributes"]["versionString"]}: {v["attributes"].get("appStoreState")}')
+    ed = next((v for v in ios if v['attributes'].get('appStoreState') in EDITABLE), None)
+    if ed is None:
+        if any(v['attributes'].get('appStoreState') in ('WAITING_FOR_REVIEW', 'IN_REVIEW') for v in ios):
+            sys.exit('İncelemede bir iOS sürümü var; önce "İncelemeden kaldır" yapılmalı.')
+        ed = call('POST', '/appStoreVersions', {'data': {'type': 'appStoreVersions',
+                  'attributes': {'platform': 'IOS', 'versionString': want},
+                  'relationships': {'app': {'data': {'type': 'apps', 'id': aid}}}}})['data']
+        summary(f'- Yeni iOS sürümü {want} açıldı.')
+    vid = ed['id']
+    if ed['attributes']['versionString'] != want:
+        r = call('PATCH', f'/appStoreVersions/{vid}', {'data': {'type': 'appStoreVersions', 'id': vid,
+                 'attributes': {'versionString': want}}}, fatal=False)
+        summary(f'- Sürüm numarası {want} yapıldı.' if r is not None else f'- Sürüm numarası {want} yapılamadı.')
+    tr, en = notes()
+    for l in call('GET', f'/appStoreVersions/{vid}/appStoreVersionLocalizations?limit=50')['data']:
+        loc = l['attributes']['locale']
+        text = tr if loc.startswith('tr') else en
+        if not text:
+            continue
+        r = call('PATCH', f'/appStoreVersionLocalizations/{l["id"]}', {'data': {'type': 'appStoreVersionLocalizations',
+                 'id': l['id'], 'attributes': {'whatsNew': text}}}, fatal=False)
+        summary(f'  - {loc}: yenilikler {"girildi" if r is not None else "girilemedi"}')
+    for _ in range(40):
+        b = call('GET', f'/builds?filter[app]={aid}&filter[version]={build_no}'
+                        f'&filter[preReleaseVersion.platform]=IOS&limit=5')['data']
+        if b and b[0]['attributes']['processingState'] == 'VALID':
+            call('PATCH', f'/appStoreVersions/{vid}/relationships/build', {'data': {'type': 'builds', 'id': b[0]['id']}})
+            summary(f'- Derleme {build_no} iOS {want} sürümüne bağlandı. İncelemeye göndermeye hazır.')
+            return
+        state = b[0]['attributes']['processingState'] if b else 'henüz görünmüyor'
+        print('Derleme durumu:', state)
+        if state in ('FAILED', 'INVALID'):
+            sys.exit(f'Apple derlemeyi reddetti: {state}')
+        time.sleep(30)
+    sys.exit(f'Derleme {build_no} bulunamadı ya da işlenmedi.')
+
+
+if __name__ == '__main__':
+    main(sys.argv[1], sys.argv[2])
