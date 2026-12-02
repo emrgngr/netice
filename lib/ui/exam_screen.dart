@@ -50,6 +50,7 @@ import 'service_cards.dart' show PanelBoard, AutoGrid, LayoutToggle, ActionTiles
 import 'bulk_delete.dart';
 import 'select_delete.dart';
 import 'theme.dart';
+import 'unread_scans.dart';
 import 'widgets.dart';
 import 'illustrations.dart';
 import 'charts.dart';
@@ -676,6 +677,8 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
     final wide = MediaQuery.sizeOf(context).width >= 900;
     final openMissing = exam.hasOpen ? results.where((r) => r.openMissing).length : 0;
     final absent = store.missingStudents(exam);
+    final unread = store.unreadOf(exam);
+    final unmatched = results.isEmpty ? 0 : store.sheetsOf(exam.id).where((s) => s.studentId == null).length;
     final order = [for (final r in sorted) r.sheet];
     sel.prune(order);
     return SelectionKeys<Sheet>(
@@ -702,7 +705,7 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
       child: LayoutBuilder(builder: (context, box) {
     final board = box.maxWidth >= 760;
     return PanelBoard(padding: const EdgeInsets.fromLTRB(20, 20, 20, 100), children: [
-      if (absent.isNotEmpty)
+      if (absent.isNotEmpty || unread.isNotEmpty)
         Padding(
           padding: const EdgeInsets.only(bottom: 14),
           child: Card(
@@ -710,15 +713,48 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
             clipBehavior: Clip.antiAlias,
             child: ExpansionTile(
               leading: const Icon(Icons.person_search_rounded, color: NColors.amber),
-              title: Text(tr('{0} öğrencinin kâğıdı okutulmadı', [absent.length]),
+              title: Text(
+                  [
+                    if (absent.isNotEmpty) tr('{0} öğrencinin kâğıdı okutulmadı', [absent.length]),
+                    if (unread.isNotEmpty) tr('{0} okunamayan kâğıt', [unread.length]),
+                  ].join(' · '),
                   style: const TextStyle(fontWeight: FontWeight.w700)),
-              subtitle: Text(tr('Sınava girmediyse sorun yok; kâğıt atlandıysa okutun.')),
+              subtitle: Text(unread.isNotEmpty || unmatched > 0
+                  ? tr('Öğrencinin adına dokunun: bilgileri, okunamayan kâğıtlar ve öğrencisi bulunamayan kâğıtlar açılır.')
+                  : tr('Sınava girmediyse sorun yok; kâğıt atlandıysa okutun. Ayrıntı için öğrencinin adına dokunun.')),
               childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 14),
               expandedAlignment: Alignment.centerLeft,
+              expandedCrossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Wrap(spacing: 8, runSpacing: 8, children: [
-                  for (final s in absent) Chip(label: Text('${s.number} · ${s.fullName}')),
+                  for (final s in absent)
+                    ActionChip(
+                      avatar: const Icon(Icons.person_search_rounded, size: 18),
+                      label: Text('${s.number} · ${s.fullName}'),
+                      tooltip: tr('Ayrıntı ve kâğıda geçiş'),
+                      onPressed: () => showMissingStudent(context, exam, s),
+                    ),
                 ]),
+                if (unread.isNotEmpty) ...[
+                  const SizedBox(height: 12),
+                  Text(tr('Okunamayan kâğıtlar ({0})', [unread.length]), style: const TextStyle(fontWeight: FontWeight.w800)),
+                  const SizedBox(height: 6),
+                  SizedBox(
+                    height: 210,
+                    child: ListView.separated(
+                      scrollDirection: Axis.horizontal,
+                      itemCount: unread.length,
+                      separatorBuilder: (_, _) => const SizedBox(width: 10),
+                      itemBuilder: (_, i) => UnreadThumb(scan: unread[unread.length - 1 - i], exam: exam),
+                    ),
+                  ),
+                ],
+                const SizedBox(height: 10),
+                TextButton.icon(
+                  onPressed: () => UnreadScansScreen.open(context, examId: exam.id),
+                  icon: const Icon(Icons.open_in_new_rounded),
+                  label: Text(tr('Okunamayan kâğıtlar bölümünü aç')),
+                ),
               ],
             ),
           ),

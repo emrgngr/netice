@@ -391,6 +391,9 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> with Sele
   String _query = '';
   int _filter = 0; // 0 tümü, 1 bu hafta, 2 kontrol bekleyen
 
+  /// Kapatılan gruplar ('düzen:anahtar').
+  final Set<String> _closed = {};
+
   @override
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
@@ -413,6 +416,133 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> with Sele
     final listBg = dark ? const Color(0xFF101B3E) : Colors.white;
     final line = t.colorScheme.outlineVariant;
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.62);
+
+    // Sınıf sınıf ya da ders ders gruplama: başlığa tıklanınca o grubun sınavları açılır.
+    final grouping = store.examGrouping;
+    final groups = <String, List<Exam>>{};
+    for (final e in exams) {
+      final k = grouping == 'class' ? e.className : (e.commonId ?? e.name.trim().toLowerCase());
+      groups.putIfAbsent(k, () => []).add(e);
+    }
+    final groupKeys = groups.keys.toList();
+    if (grouping == 'class') {
+      final names = store.classNames;
+      int pos(String c) => names.contains(c) ? names.indexOf(c) : 1 << 20;
+      groupKeys.sort((a, b) => pos(a) != pos(b) ? pos(a).compareTo(pos(b)) : a.compareTo(b));
+      for (final g in groups.values) {
+        g.sort((a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()));
+      }
+    } else if (grouping == 'subject') {
+      for (final g in groups.values) {
+        g.sort((a, b) => a.className.compareTo(b.className));
+      }
+    }
+    // Aramada ya da tek grupta hepsi açık; aksi hâlde kullanıcının kapattıkları kapalı.
+    final openKeys = {
+      for (final k in groupKeys)
+        if (q.isNotEmpty || groupKeys.length == 1 || !_closed.contains('$grouping:$k')) k,
+    };
+
+    Widget tile(Exam e, {bool sub = false}) {
+      final rs = store.resultsOf(e);
+      final mean = rs.isEmpty ? null : Analysis.examStats(e, rs).mean / e.rule.maxScore * 100;
+      final total = store.studentsOf(e.className).length;
+      final review = reviewOf(e);
+      final picked = sel.has(e.id);
+      final on = sel.active ? picked : selected?.id == e.id;
+      final c = mean == null
+          ? NColors.gray
+          : mean >= 70
+          ? NColors.emerald
+          : (mean >= 50 ? NColors.amber : NColors.coral);
+      return Padding(
+        padding: EdgeInsetsDirectional.only(bottom: 4, start: sub ? 14 : 0),
+        child: Material(
+          color: on ? NColors.emerald.withValues(alpha: dark ? 0.16 : 0.10) : Colors.transparent,
+          borderRadius: BorderRadius.circular(14),
+          clipBehavior: Clip.antiAlias,
+          child: InkWell(
+            onTap: () => sel.tap(e.id, order, () => setState(() => _selectedId = e.id)),
+            onLongPress: () => sel.longPress(e.id),
+            child: Container(
+              decoration: on
+                  ? const BoxDecoration(
+                      border: BorderDirectional(start: BorderSide(color: NColors.emerald, width: 3)),
+                    )
+                  : null,
+              padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
+              child: Row(
+                children: [
+                  if (sel.active) ...[SelectCheck(picked), const SizedBox(width: 10)],
+                  Container(
+                    width: 44,
+                    height: 44,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      color: c.withValues(alpha: dark ? 0.20 : 0.14),
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: Text(
+                      mean == null ? '–' : mean.round().toString(),
+                      style: TextStyle(
+                        fontWeight: FontWeight.w800,
+                        fontSize: 14,
+                        fontFeatures: tabular,
+                        color: NColors.readable(
+                          mean == null ? t.colorScheme.onSurface : (dark ? c : _deep(c)),
+                          dark: dark,
+                        ),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          e.name,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5),
+                        ),
+                        const SizedBox(height: 2),
+                        Text(
+                          '${e.className.isEmpty ? '–' : e.className} · ${dmy(e.date)} · '
+                          '${rs.length}${total > 0 ? '/$total' : ''}',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(color: muted, fontSize: 12),
+                        ),
+                      ],
+                    ),
+                  ),
+                  if (review > 0)
+                    Tooltip(
+                      message: tr('{0} kâğıt kontrol bekliyor', [review]),
+                      child: Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+                        decoration: BoxDecoration(
+                          color: NColors.amber,
+                          borderRadius: BorderRadius.circular(99),
+                        ),
+                        child: Text(
+                          '$review',
+                          style: const TextStyle(
+                            fontSize: 11,
+                            fontWeight: FontWeight.w800,
+                            color: Color(0xFF3A2800),
+                          ),
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+    }
 
     final list = Container(
       width: 360,
@@ -491,6 +621,20 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> with Sele
               ],
             ),
           ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+            child: SegmentedButton<String>(
+              showSelectedIcon: false,
+              style: const ButtonStyle(visualDensity: VisualDensity.compact),
+              segments: [
+                ButtonSegment(value: 'list', icon: const Icon(Icons.view_list_rounded, size: 18), label: Text(tr('Liste')), tooltip: tr('Tarih sırasıyla')),
+                ButtonSegment(value: 'class', icon: const Icon(Icons.groups_rounded, size: 18), label: Text(tr('Sınıf')), tooltip: tr('Sınıf sınıf: sınıfa tıklayınca dersleri açılır')),
+                ButtonSegment(value: 'subject', icon: const Icon(Icons.menu_book_rounded, size: 18), label: Text(tr('Ders')), tooltip: tr('Ders ders: derse tıklayınca sınıfları açılır')),
+              ],
+              selected: {store.examGrouping},
+              onSelectionChanged: (v) => store.setExamGrouping(v.first),
+            ),
+          ),
           if (sel.active)
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 10),
@@ -514,111 +658,28 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> with Sele
                       ),
                     ),
                   )
-                : ListView.builder(
-                    padding: const EdgeInsets.fromLTRB(10, 4, 10, 16),
-                    itemCount: exams.length,
-                    itemBuilder: (context, i) {
-                      final e = exams[i];
-                      final rs = store.resultsOf(e);
-                      final mean = rs.isEmpty ? null : Analysis.examStats(e, rs).mean / e.rule.maxScore * 100;
-                      final total = store.studentsOf(e.className).length;
-                      final review = reviewOf(e);
-                      final picked = sel.has(e.id);
-                      final on = sel.active ? picked : selected?.id == e.id;
-                      final c = mean == null
-                          ? NColors.gray
-                          : mean >= 70
-                          ? NColors.emerald
-                          : (mean >= 50 ? NColors.amber : NColors.coral);
-                      return Padding(
-                        padding: const EdgeInsets.only(bottom: 4),
-                        child: Material(
-                          color: on ? NColors.emerald.withValues(alpha: dark ? 0.16 : 0.10) : Colors.transparent,
-                          borderRadius: BorderRadius.circular(14),
-                          clipBehavior: Clip.antiAlias,
-                          child: InkWell(
-                            onTap: () => sel.tap(e.id, order, () => setState(() => _selectedId = e.id)),
-                            onLongPress: () => sel.longPress(e.id),
-                            child: Container(
-                              decoration: on
-                                  ? const BoxDecoration(
-                                      border: BorderDirectional(start: BorderSide(color: NColors.emerald, width: 3)),
-                                    )
-                                  : null,
-                              padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
-                              child: Row(
-                                children: [
-                                  if (sel.active) ...[SelectCheck(picked), const SizedBox(width: 10)],
-                                  Container(
-                                    width: 44,
-                                    height: 44,
-                                    alignment: Alignment.center,
-                                    decoration: BoxDecoration(
-                                      color: c.withValues(alpha: dark ? 0.20 : 0.14),
-                                      borderRadius: BorderRadius.circular(12),
-                                    ),
-                                    child: Text(
-                                      mean == null ? '–' : mean.round().toString(),
-                                      style: TextStyle(
-                                        fontWeight: FontWeight.w800,
-                                        fontSize: 14,
-                                        fontFeatures: tabular,
-                                        color: NColors.readable(
-                                          mean == null ? t.colorScheme.onSurface : (dark ? c : _deep(c)),
-                                          dark: dark,
-                                        ),
-                                      ),
-                                    ),
-                                  ),
-                                  const SizedBox(width: 12),
-                                  Expanded(
-                                    child: Column(
-                                      crossAxisAlignment: CrossAxisAlignment.start,
-                                      children: [
-                                        Text(
-                                          e.name,
-                                          maxLines: 1,
-                                          overflow: TextOverflow.ellipsis,
-                                          style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5),
-                                        ),
-                                        const SizedBox(height: 2),
-                                        Text(
-                                          '${e.className.isEmpty ? '–' : e.className} · ${dmy(e.date)} · '
-                                          '${rs.length}${total > 0 ? '/$total' : ''}',
-                                          maxLines: 1,
-                                          overflow: TextOverflow.ellipsis,
-                                          style: TextStyle(color: muted, fontSize: 12),
-                                        ),
-                                      ],
-                                    ),
-                                  ),
-                                  if (review > 0)
-                                    Tooltip(
-                                      message: tr('{0} kâğıt kontrol bekliyor', [review]),
-                                      child: Container(
-                                        padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
-                                        decoration: BoxDecoration(
-                                          color: NColors.amber,
-                                          borderRadius: BorderRadius.circular(99),
-                                        ),
-                                        child: Text(
-                                          '$review',
-                                          style: const TextStyle(
-                                            fontSize: 11,
-                                            fontWeight: FontWeight.w800,
-                                            color: Color(0xFF3A2800),
-                                          ),
-                                        ),
-                                      ),
-                                    ),
-                                ],
-                              ),
+                : grouping == 'list'
+                    ? ListView.builder(
+                        padding: const EdgeInsets.fromLTRB(10, 4, 10, 16),
+                        itemCount: exams.length,
+                        itemBuilder: (context, i) => tile(exams[i]),
+                      )
+                    : ListView(
+                        padding: const EdgeInsets.fromLTRB(10, 4, 10, 16),
+                        children: [
+                          for (final k in groupKeys) ...[
+                            _GroupHeader(
+                              title: grouping == 'class' ? (k.isEmpty ? '–' : k) : groups[k]!.first.name,
+                              icon: grouping == 'class' ? Icons.groups_rounded : Icons.menu_book_rounded,
+                              count: groups[k]!.length,
+                              review: groups[k]!.fold(0, (a, e) => a + reviewOf(e)),
+                              open: openKeys.contains(k),
+                              onTap: () => setState(() => openKeys.contains(k) ? _closed.add('$grouping:$k') : _closed.remove('$grouping:$k')),
                             ),
-                          ),
-                        ),
-                      );
-                    },
-                  ),
+                            if (openKeys.contains(k)) for (final e in groups[k]!) tile(e, sub: true),
+                          ],
+                        ],
+                      ),
           ),
         ],
       ),
@@ -665,4 +726,53 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> with Sele
 
   /// Açık zeminde rozet yazısı için rengin koyu tonu.
   static Color _deep(Color c) => Color.lerp(c, Colors.black, 0.35)!;
+}
+
+/// Gruplu sınav listesinde sınıf ya da ders başlığı (aç/kapa).
+class _GroupHeader extends StatelessWidget {
+  final String title;
+  final IconData icon;
+  final int count, review;
+  final bool open;
+  final VoidCallback onTap;
+  const _GroupHeader(
+      {required this.title, required this.icon, required this.count, required this.review, required this.open, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final dark = t.brightness == Brightness.dark;
+    const accent = Color(0xFF6D28D9);
+    return Padding(
+      padding: const EdgeInsets.only(top: 6, bottom: 4),
+      child: Material(
+        color: accent.withValues(alpha: dark ? 0.18 : 0.07),
+        borderRadius: BorderRadius.circular(14),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(12, 10, 8, 10),
+            child: Row(children: [
+              Icon(icon, size: 20, color: NColors.readable(accent, dark: dark)),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(title,
+                    maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14.5)),
+              ),
+              if (review > 0)
+                Container(
+                  margin: const EdgeInsetsDirectional.only(end: 6),
+                  padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+                  decoration: BoxDecoration(color: NColors.amber, borderRadius: BorderRadius.circular(99)),
+                  child: Text('$review', style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: Color(0xFF3A2800))),
+                ),
+              Text(tr('{0} sınav', [count]), style: TextStyle(fontSize: 12, color: t.colorScheme.onSurface.withValues(alpha: 0.65))),
+              Icon(open ? Icons.expand_less_rounded : Icons.expand_more_rounded),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
 }

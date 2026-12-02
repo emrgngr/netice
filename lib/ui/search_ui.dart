@@ -55,6 +55,7 @@ import 'results_publish_screen.dart';
 import 'video_guide_screen.dart';
 import 'video_library_screen.dart';
 import 'why_screen.dart';
+import 'unread_scans.dart';
 import 'widgets.dart';
 
 /// Arama sonucunu açan işlem. [tab] verilirse ana ekranın o sekmesine geçilir.
@@ -157,6 +158,9 @@ List<SearchEntry> featureEntries() => [
   _feature(tr('Okunan formlar toplu çıktı'), tr('Sınavdan sonra okutulan işaretli kâğıtlar, bütün dersler ve sınıflar için tek PDF\'te'),
       'okunan isaretli kagit form toplu cikti yazdir pdf tum siniflar dersler marked scanned sheets print bulk',
       _Target(page: () => const MarkedBatchScreen(), section: Section.exams)),
+  _feature(tr('Okunamayan kâğıtlar'), tr('Okunamayan cevap kâğıtları ve kâğıdı okutulmayan öğrenciler, sınıf ve derse göre'),
+      'okunamayan okunmayan kagit form hata okutulmadi girmeyen eksik elle gir yeniden oku unread failed missing sheets manual',
+      _Target(page: () => const UnreadScansScreen(), section: Section.unread)),
   _feature(tr('Şube karşılaştırması'), tr('Şubeleri yan yana karşılaştırın'), 'sube sinif karsilastir compare',
       _Target(page: () => const CompareScreen(), section: Section.compare)),
   _feature(tr('Örnek raporlar'), tr('Uygulamanın hazırladığı raporların örnekleri'),

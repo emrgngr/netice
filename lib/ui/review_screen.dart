@@ -6,6 +6,7 @@ import '../core/store.dart' show AppStore;
 import '../main.dart';
 import 'bulk_scan_ui.dart';
 import 'theme.dart';
+import 'unread_scans.dart' show SheetQuestionPreview;
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 
@@ -104,6 +105,14 @@ class _ReviewCardState extends State<_ReviewCard> {
           );
       final readName = sheet.readName;
       return ListView(padding: const EdgeInsets.all(20), children: [
+        if (exam.bookletCount > 1)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: _Info(Icons.menu_book_rounded, tr('{0} kitapçığı', [Exam.bookletLetter(sheet.booklet)]), strong: true),
+            ),
+          ),
         Text(
             read == null
                 ? tr('Bu kâğıttaki öğrenci numarası okunamadı.')
@@ -227,12 +236,22 @@ class _ReviewCardState extends State<_ReviewCard> {
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 560),
           child: ListView(padding: const EdgeInsets.all(20), children: [
-            Text('${student.fullName} · ${tr('{0}. soru', [qIndex + 1])}',
+            Text('${student.fullName} · ${tr('{0}. soru', [exam.printedIndex(sheet.booklet, qIndex) + 1])}',
                 style: t.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
-            const SizedBox(height: 4),
-            Text(reason, style: const TextStyle(color: NColors.amber)),
+            const SizedBox(height: 6),
+            Wrap(spacing: 6, runSpacing: 6, children: [
+              _Info(Icons.menu_book_rounded, tr('{0} kitapçığı', [Exam.bookletLetter(sheet.booklet)]), strong: exam.bookletCount > 1),
+              if (student.number.isNotEmpty) _Info(Icons.badge_outlined, tr('No {0}', [student.number])),
+              if (student.className.isNotEmpty) _Info(Icons.groups_outlined, student.className),
+              if (exam.bookletCount > 1 && exam.printedIndex(sheet.booklet, qIndex) != qIndex)
+                _Info(Icons.swap_vert_rounded, tr('A kitapçığında {0}. soru', [qIndex + 1])),
+            ]),
+            const SizedBox(height: 8),
+            Text(reason, style: TextStyle(color: NColors.readable(NColors.amber, dark: t.brightness == Brightness.dark))),
             Text(tr('{0} kâğıt kontrol bekliyor', [widget.remaining]), style: t.textTheme.bodySmall),
-            const SizedBox(height: 20),
+            const SizedBox(height: 12),
+            SheetQuestionPreview(exam: exam, sheet: sheet, question: qIndex),
+            const SizedBox(height: 8),
             Card(
               child: Padding(
                 padding: const EdgeInsets.symmetric(vertical: 24),
@@ -293,6 +312,31 @@ class _ReviewCardState extends State<_ReviewCard> {
   }
 }
 
+/// Kontrol kartındaki küçük bilgi etiketi.
+class _Info extends StatelessWidget {
+  final IconData icon;
+  final String text;
+  final bool strong;
+  const _Info(this.icon, this.text, {this.strong = false});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final dark = t.brightness == Brightness.dark;
+    final c = strong ? NColors.buttonBg(dark) : t.colorScheme.surfaceContainerHighest;
+    final fg = strong ? NColors.buttonFg(dark) : t.colorScheme.onSurface;
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+      decoration: BoxDecoration(color: c, borderRadius: BorderRadius.circular(99)),
+      child: Row(mainAxisSize: MainAxisSize.min, children: [
+        Icon(icon, size: 16, color: fg),
+        const SizedBox(width: 6),
+        Text(text, style: TextStyle(color: fg, fontWeight: FontWeight.w700, fontSize: 13)),
+      ]),
+    );
+  }
+}
+
 /// Eşleşmeyen kâğıt için kısa etiket (okunan numarayla).
 String unmatchedLabel(Sheet s) {
   final r = s.readNumber;
@@ -336,6 +380,7 @@ String? autoMatchNote(Sheet s) {
     'name' => tr('Okunan addan bulundu · {0}', [why]),
     'id' => tr('Kimlik numarasından bulundu · {0}', [why]),
     'list' => tr('Sınıf listesinden bulundu · kâğıdı gelmeyen tek öğrenci · {0}', [why]),
+    'manual' => tr('Cevaplar elle girildi'),
     _ => null,
   };
 }
