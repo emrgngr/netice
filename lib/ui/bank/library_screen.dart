@@ -190,7 +190,15 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
             ],
           ),
         ),
-        floatingActionButton: fabLabel == null
+        // Liste boşken boş sayfadaki düğmeler yeterli; ikinci (yüzen) düğme çıkmaz.
+        floatingActionButton: fabLabel == null ||
+                switch (_tabs.index) {
+                  0 => bank.questions.isEmpty && bank.foldersOf(FolderKind.questions).isEmpty,
+                  1 => bank.notes.isEmpty && bank.foldersOf(FolderKind.notes).isEmpty,
+                  2 => bank.booklets.isEmpty,
+                  4 => bank.logos.isEmpty,
+                  _ => false,
+                }
             ? null
             : HideWhileSelecting(
                 child: FloatingActionButton.extended(
