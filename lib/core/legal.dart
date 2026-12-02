@@ -1,6 +1,6 @@
 import '../l10n/l10n.dart';
 /// Uygulama sürümü (pubspec.yaml ile aynı tutulur).
-const appVersion = '1.0.10';
+const appVersion = '1.0.11';
 
 /// Geliştirici iletişim adresi. Mağazaya çıkmadan önce doldurulmalı; boşsa
 /// metinlerde iletişim satırı gösterilmez.
