@@ -34,6 +34,7 @@ import 'id_fields_picker.dart';
 import 'open_scores_screen.dart';
 import 'report_preview_screen.dart';
 import 'offline_results_screen.dart';
+import 'online_exam_screen.dart' show OnlineExamScreen, ScreenBadge, screenSummary;
 import 'results_publish_screen.dart';
 import 'student_detail_screen.dart';
 import 'student_bundle_screen.dart';
@@ -477,6 +478,7 @@ class ExamScreen extends StatelessWidget {
 
     final actions = [
       _Action(Icons.print_outlined, tr('Form yazdır'), printForms),
+      _Action(Icons.devices_rounded, tr('Ekrandan sınav (kâğıtsız)'), () => OnlineExamScreen.open(context, exam)),
       if (exam.hasOpen)
         _Action(Icons.edit_note_rounded, tr('Klasik puan gir'), () async {
           await Navigator.of(context).push(MaterialPageRoute(builder: (_) => OpenScoresScreen(examId: exam.id)));
@@ -910,10 +912,17 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
                     style: t.textTheme.titleSmall?.copyWith(
                         fontFeatures: tabular, fontWeight: FontWeight.w800, color: i < 3 ? NColors.onGreen : null)),
               ),
-              title: Text(students[sorted[i].sheet.studentId]?.fullName ?? tr('Eşleşmeyen kâğıt'),
-                  style: TextStyle(
-                      fontWeight: FontWeight.w600,
-                      color: sorted[i].sheet.studentId == null ? NColors.amber : null)),
+              title: Row(children: [
+                Flexible(
+                  child: Text(students[sorted[i].sheet.studentId]?.fullName ?? tr('Eşleşmeyen kâğıt'),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                          fontWeight: FontWeight.w600,
+                          color: sorted[i].sheet.studentId == null ? NColors.amber : null)),
+                ),
+                if (sorted[i].sheet.fromScreen) ...[const SizedBox(width: 6), ScreenBadge(sorted[i].sheet.screen!)],
+              ]),
               subtitle: DybText(sorted[i].correct, sorted[i].wrong, sorted[i].blank),
               trailing: Text(fmt1(sorted[i].score),
                   style: t.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800, fontFeatures: tabular)),
@@ -946,6 +955,11 @@ void showSheetDetail(BuildContext context, Exam exam, Result r) {
         child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(st?.fullName ?? tr('Eşleşmeyen kâğıt'), style: Theme.of(ctx).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
           Text('${tr('No')} ${st?.number ?? '–'} · ${tr('Puan')} ${fmt1(r.score)} · ${tr('Net')} ${fmt2(r.net)}'),
+          if (r.sheet.screen case final sc?)
+            Padding(
+              padding: const EdgeInsets.only(top: 6),
+              child: Text(screenSummary(sc)),
+            ),
           if (st != null)
             Align(
               alignment: Alignment.centerLeft,

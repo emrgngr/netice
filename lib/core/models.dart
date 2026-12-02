@@ -852,6 +852,10 @@ class Sheet {
   /// var). Kâğıt başlanan sınıfta bekler; öğretmen sınıfı ve öğrenciyi seçer.
   final bool unplaced;
 
+  /// Kâğıt değil, ekrandan (kâğıtsız online sınav) girildi: süre, uyarılar
+  /// ve soru başına süre gibi ek bilgiler. null = kâğıttan okundu.
+  final ScreenInfo? screen;
+
   const Sheet({
     required this.examId,
     this.studentId,
@@ -867,7 +871,11 @@ class Sheet {
     this.rubricLevels = const {},
     this.autoMatch,
     this.unplaced = false,
+    this.screen,
   });
+
+  /// Ekrandan (kâğıtsız) girilen sınav mı?
+  bool get fromScreen => screen != null;
 
   bool get needsReview =>
       studentId == null || answers.any((a) => a.needsReview);
@@ -898,6 +906,7 @@ class Sheet {
         rubricLevels: rubricLevels ?? this.rubricLevels,
         autoMatch: clearAutoMatch ? null : (autoMatch ?? this.autoMatch),
         unplaced: unplaced ?? this.unplaced,
+        screen: screen,
       );
 
   Map<String, dynamic> toJson() => {
@@ -914,6 +923,7 @@ class Sheet {
         if (classicForm) 'classicForm': true,
         if (rubricLevels.isNotEmpty) 'rubricLevels': {for (final e in rubricLevels.entries) '${e.key}': e.value},
         if (autoMatch != null) 'autoMatch': autoMatch,
+        if (screen != null) 'screen': screen!.toJson(),
         if (unplaced) 'unplaced': true,
       };
 
@@ -937,6 +947,62 @@ class Sheet {
         },
         autoMatch: j['autoMatch'] as String?,
         unplaced: j['unplaced'] == true,
+        screen: j['screen'] is Map ? ScreenInfo.fromJson((j['screen'] as Map).cast<String, dynamic>()) : null,
+      );
+}
+
+/// Ekrandan (kâğıtsız online sınav) girilen bir sınavın ek bilgileri.
+class ScreenInfo {
+  /// Öğrencinin sınava girdiği ve teslim ettiği an.
+  final DateTime started;
+  final DateTime submitted;
+
+  /// Ekrandan ayrılma, kopyalama gibi uyarılar.
+  final int warnings;
+
+  /// Cevap değiştirme sayısı.
+  final int changes;
+
+  /// Soru başına harcanan süre (A sırasıyla, saniye).
+  final List<int> seconds;
+
+  /// Teslim: 'student' (öğrenci teslim etti), 'time' (süre bitti),
+  /// 'teacher' (öğretmen bitirdi), 'locked' (uyarı sınırı aşıldı).
+  final String how;
+
+  /// Sınav tutanağı: giriş, uyarı, teslim olayları ("2026-12-02T10:01:03|hidden|5").
+  final List<String> log;
+
+  const ScreenInfo({
+    required this.started,
+    required this.submitted,
+    this.warnings = 0,
+    this.changes = 0,
+    this.seconds = const [],
+    this.how = 'student',
+    this.log = const [],
+  });
+
+  Duration get duration => submitted.difference(started);
+
+  Map<String, dynamic> toJson() => {
+        'started': started.toIso8601String(),
+        'submitted': submitted.toIso8601String(),
+        if (warnings != 0) 'warnings': warnings,
+        if (changes != 0) 'changes': changes,
+        if (seconds.isNotEmpty) 'seconds': seconds,
+        'how': how,
+        if (log.isNotEmpty) 'log': log,
+      };
+
+  factory ScreenInfo.fromJson(Map<String, dynamic> j) => ScreenInfo(
+        started: DateTime.tryParse('${j['started']}') ?? DateTime.now(),
+        submitted: DateTime.tryParse('${j['submitted']}') ?? DateTime.now(),
+        warnings: (j['warnings'] as num?)?.toInt() ?? 0,
+        changes: (j['changes'] as num?)?.toInt() ?? 0,
+        seconds: [for (final v in (j['seconds'] as List?) ?? const []) (v as num).toInt()],
+        how: j['how'] as String? ?? 'student',
+        log: [for (final v in (j['log'] as List?) ?? const []) '$v'],
       );
 }
 
