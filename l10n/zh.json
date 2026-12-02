@@ -4709,5 +4709,10 @@
 "Öğrenci seçin": "选择学生",
 "Öğrencinin adına dokunun: bilgileri, okunamayan kâğıtlar ve öğrencisi bulunamayan kâğıtlar açılır.": "点按学生姓名：显示其信息、无法读取的答题卡和未匹配学生的答题卡。",
 "Öğrencinin kâğıdı bunlardan biri olabilir. Açıp bakın; cevapları elle girebilir ya da yeniden okutabilirsiniz.": "该学生的答题卡可能是其中之一。打开查看；可手动录入答案或重新读取。",
-"Öğrencisi bulunamayan kâğıtlar ({0})": "未匹配学生的答题卡（{0}）"
+"Öğrencisi bulunamayan kâğıtlar ({0})": "未匹配学生的答题卡（{0}）",
+"Excel sınıf sonuç belgesi: okul başlıklı, biçimli; her sınıf ayrı sayfada.": "Excel 班级成绩文档：带格式和学校抬头；每个班级单独一个工作表。",
+"Okunan optik formları ders ve sınıf seçerek toplu yazdırın.": "按科目和班级选择，批量打印已读答题卡。",
+"Boş optik formlar ders başına ayrı PDF olarak tek ZIP dosyasında.": "空白答题卡按科目分别生成 PDF，打包在一个 ZIP 文件中。",
+"Yan taranmış formlar her yönde okunur; okunamayan kâğıtlar ayrı bölümde toplanır.": "横向扫描的答题卡可在任意方向读取；无法识别的答题卡集中在单独区域。",
+"İnternetsiz bilgisayarda Akademi videoları dosyadan yüklenebilir.": "在无网络的电脑上，可从文件加载 Akademi 视频。"
 }
