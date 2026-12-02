@@ -23,8 +23,9 @@ void main() {
     }
     expect(VideoGuide.urlFor('tr', VideoGuide.akademiFull), endsWith('/netice-akademi/Netice_Akademi_tr.mp4'));
     expect(VideoGuide.urlFor('tr', 'akademi_06'), endsWith('/netice-akademi/akademi_tr_06.mp4'));
-    // Akademi seslendirmesi olmayan dilde İngilizcesi.
-    expect(VideoGuide.urlFor('de', 'akademi_06'), endsWith('/akademi_en_06.mp4'));
+    // 15 dilin hepsinde kendi dilinde Akademi; bilinmeyen dilde İngilizcesi.
+    expect(VideoGuide.urlFor('de', 'akademi_06'), endsWith('/akademi_de_06.mp4'));
+    expect(VideoGuide.akademiLang('xx'), 'en');
     expect(VideoGuide.urlFor('tr', 'scan', true), endsWith('/akademi_tr_06.mp4'));
     expect(VideoGuide.urlFor('tr', null, true), endsWith('/site-videolari/tr_bilgisayar.mp4'));
     expect(VideoGuide.urlFor('tr', VideoGuide.promo, true), endsWith('/egitim-videolari/egitim_tr.mp4'));

@@ -42,8 +42,8 @@ class VideoGuide {
   static const siteUrl = 'https://github.com/emrgngr/netice/releases/download/site-videolari';
   static const akademiUrl = 'https://github.com/emrgngr/netice/releases/download/netice-akademi';
 
-  /// Akademi bölüm videoları hazır olan diller (akademi.yml).
-  static const akademiLanguages = ['tr', 'en', 'es', 'ru', 'ar', 'fr', 'pt'];
+  /// Akademi bölüm videoları hazır olan diller (akademi.yml): 15 dilin hepsi.
+  static const akademiLanguages = languages;
 
   /// Akademi'nin tamamı ve bölümleri ([section] olarak).
   static const akademiFull = 'akademi';
