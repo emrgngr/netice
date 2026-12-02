@@ -52,6 +52,7 @@ import 'offline_results_screen.dart';
 import 'results_inbox_screen.dart';
 import 'results_publish_screen.dart';
 import 'video_guide_screen.dart';
+import 'video_library_screen.dart';
 import 'why_screen.dart';
 import 'widgets.dart';
 
@@ -199,7 +200,7 @@ List<SearchEntry> featureEntries() => [
   _feature(tr('Sık sorulan sorular'), tr('Aranabilir cevaplar'), 'sss soru cevap faq',
       _Target(page: () => const HelpScreen(initialTab: 1), icon: Icons.quiz_outlined)),
   _feature(tr('Video rehber'), tr('Açılıştan raporlara kadar, sesli anlatımla adım adım.'), 'video rehber izle egitim',
-      _Target(action: (c) => VideoGuideScreen.open(c), icon: Icons.play_circle_outline_rounded)),
+      _Target(action: (c) => VideoLibraryScreen.open(c), icon: Icons.play_circle_outline_rounded)),
   _feature(tr('Tanıtım videosu'), tr('Netice\'yi 3 dakikada tanıyın. İndirip Instagram, YouTube ya da WhatsApp\'ta paylaşabilirsiniz.'),
       'tanitim video reels shorts paylas',
       _Target(action: (c) => VideoGuideScreen.open(c, section: VideoGuide.promo, title: tr('Tanıtım videosu')), icon: Icons.movie_rounded)),

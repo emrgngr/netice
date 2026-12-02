@@ -1,14 +1,20 @@
 name: Netice Akademi (eğitim videosu ve sunum)
 
 # Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py),
-# bölüm videoları ve sunum PDF'i (tool/video/akademi_sunum.py).
-# Seslendirme ElevenLabs'tan (seslendir.py --akademi), sesler "egitim-sesleri"
-# sürümünde önbelleğe alınır. Çıktılar "netice-akademi" sürümüne yüklenir.
+# bölüm videoları, YouTube yükleme paketi ve sunum PDF'i (tool/video/akademi_sunum.py).
+#
+# 1. "ses" işi dilleri SIRAYLA seslendirir (ElevenLabs, seslendir.py --akademi).
+#    Bir dilin eksik sesleri kalan krediden fazlaysa o dil atlanır (sonraki, daha kısa dil denenir);
+#    yarım seslendirilmiş video üretilmez. Sesler "akademi-sesleri-<dil>"
+#    sürümünde önbelleğe alınır (metni değişmeyen sahne yeniden ücretlenmez).
+# 2. Sesi tamam olan her dil için video, bölümler, YouTube paketi ve sunum paralel üretilir
+#    ve "netice-akademi" sürümüne yüklenir.
+# Diller: elle çalıştırmada "diller" girdisi, dala gönderimde tool/video/akademi_diller.txt.
 on:
   workflow_dispatch:
     inputs:
-      dil:
-        description: 'Dil (akademi_<dil>.json olmalı)'
+      diller:
+        description: 'Diller, öncelik sırasıyla (akademi_<dil>.json olmalı)'
         default: 'tr'
   push:
     branches: ['claude/**']
@@ -18,15 +24,49 @@ permissions:
   contents: write
 
 concurrency:
-  group: akademi-${{ github.ref }}-${{ inputs.dil || 'tr' }}
+  group: akademi-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  akademi:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      hazir: ${{ steps.s.outputs.hazir }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: s
+        name: Seslendirme (kredi yettiği kadar)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+          DILLER: ${{ inputs.diller }}
+        run: |
+          [ -n "$DILLER" ] || DILLER=$(grep -v '^#' tool/video/akademi_diller.txt | tr '\n' ' ')
+          hazir=()
+          for l in $DILLER; do
+            if [ ! -f tool/video/akademi_$l.json ]; then echo "::warning::akademi_$l.json yok, atlandı"; continue; fi
+            python3 tool/video/seslendir.py $l --akademi && k=0 || k=$?
+            if [ $k -eq 0 ]; then hazir+=("$l"); echo "- $l: ses tamam" >> "$GITHUB_STEP_SUMMARY"
+            elif [ $k -eq 3 ]; then echo "- $l: ElevenLabs kredisi yetmedi, atlandı (daha kısa diller denenir)" >> "$GITHUB_STEP_SUMMARY"
+            else echo "::error::$l seslendirme hatası ($k)"; fi
+          done
+          echo "Sesi hazır diller: ${hazir[*]}"
+          echo "hazir=$(python3 -c 'import json,sys;print(json.dumps(sys.argv[1:]))' "${hazir[@]}")" >> "$GITHUB_OUTPUT"
+
+  video:
+    needs: ses
+    if: needs.ses.outputs.hazir != '[]' && needs.ses.outputs.hazir != ''
     runs-on: ubuntu-latest
     timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        lang: ${{ fromJson(needs.ses.outputs.hazir) }}
     env:
-      lang: ${{ inputs.dil || 'tr' }}
+      lang: ${{ matrix.lang }}
     steps:
       - uses: actions/checkout@v5
       - uses: subosito/flutter-action@v2
@@ -50,7 +90,7 @@ jobs:
           flutter test tool/magaza/genis_ekranlar_test.dart --dart-define=LANG_SHOT=$lang
           flutter test tool/annotated_preview_test.dart
           flutter test tool/ornek_raporlar_test.dart --dart-define=LANGS=$lang
-      - name: Seslendirme
+      - name: Sesler (önbellekten)
         env:
           GH_TOKEN: ${{ github.token }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
@@ -62,7 +102,7 @@ jobs:
           python3 tool/video/seslendir.py $lang --akademi
       - name: Sunum (PDF)
         run: python3 tool/video/akademi_sunum.py $lang
-      - name: Video ve bölüm videoları
+      - name: Video, bölüm videoları ve YouTube paketi
         run: python3 tool/video/akademi.py $lang --is=$(nproc)
       - name: Sürüme yükle
         env:
@@ -71,9 +111,19 @@ jobs:
           O=build/akademi/$lang
           (cd $O/bolumler && zip -q -0 ../Netice_Akademi_bolumler_${lang}.zip *.mp4)
           cp $O/bolumler.txt $O/Netice_Akademi_bolumler_${lang}.txt
-          for f in $O/bolumler/*.mp4; do cp "$f" "$O/akademi_${lang}_$(basename "$f")"; done
+          # Bölüm videoları: adlı kopya (akademi_tr_01_baslarken.mp4) ve programın açtığı
+          # sabit adlı kopya (akademi_tr_01.mp4; lib/ui/video_guide_screen.dart).
+          for f in $O/bolumler/*.mp4; do b=$(basename "$f"); cp "$f" "$O/akademi_${lang}_$b"; cp "$f" "$O/akademi_${lang}_${b:0:2}.mp4"; done
           gh release view netice-akademi >/dev/null 2>&1 || \
             gh release create netice-akademi --title "Netice Akademi" \
               --notes "Netice'yi baştan sona öğreten eğitim videosu, bölüm videoları ve sunum." --prerelease --target "${{ github.sha }}"
-          gh release upload netice-akademi $O/Netice_Akademi_${lang}.mp4 $O/Netice_Akademi_Sunum_${lang}.pdf \
-            $O/Netice_Akademi_bolumler_${lang}.zip $O/Netice_Akademi_bolumler_${lang}.txt $O/akademi_${lang}_*.mp4 --clobber
+          # Eski, bozuk adlı (Latin olmayan) bölüm dosyaları silinir.
+          { gh release view netice-akademi --json assets -q '.assets[].name' | grep "^akademi_${lang}_" || true; } | while read a; do
+            [ -f "$O/$a" ] || gh release delete-asset netice-akademi "$a" -y || true
+          done
+          for i in 1 2 3; do
+            gh release upload netice-akademi $O/Netice_Akademi_${lang}.mp4 $O/Netice_Akademi_Sunum_${lang}.pdf \
+              $O/Netice_Akademi_YouTube_${lang}.zip \
+              $O/Netice_Akademi_bolumler_${lang}.zip $O/Netice_Akademi_bolumler_${lang}.txt $O/akademi_${lang}_*.mp4 --clobber && break
+            sleep $((i*30))
+          done

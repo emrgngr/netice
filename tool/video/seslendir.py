@@ -65,8 +65,9 @@ def main(lang):
     if '--akademi' in sys.argv:
         # Netice Akademi (tool/video/akademi.py): uzun eğitim videosu.
         scenes = json.load(open(f'tool/video/akademi_{lang}.json', encoding='utf-8'))['sahneler']
+        # egitim-sesleri 1000 dosya sınırına ulaştı: Akademi sesleri dil başına ayrı sürümde.
         produce(lang, [(f'akademi_{s["id"]}', s['metin'], f'build/video/audio/{lang}/akademi_{s["id"]}.mp3') for s in scenes],
-                release=EGITIM_RELEASE)
+                release=f'akademi-sesleri-{lang}', check_credit=True)
         return
     if '--reklam' in sys.argv:
         # Kısa reklam videoları (egitim.py --reklam=15|30): reklam_<dil>.json'daki kısa anlatımlar.
@@ -96,25 +97,85 @@ def main(lang):
     produce(lang, jobs, release=EGITIM_RELEASE)
 
 
-def produce(lang, jobs, release=RELEASE):
+REPO = os.environ.get('GITHUB_REPOSITORY', 'emrgngr/netice')
+
+
+def release_assets(tag):
+    """Sürümdeki dosya adları (okunamazsa None: o zaman her dosya denenir)."""
+    try:
+        rid = subprocess.run(['gh', 'api', f'repos/{REPO}/releases/tags/{tag}', '--jq', '.id'],
+                             capture_output=True, text=True, check=True).stdout.strip()
+        names = subprocess.run(['gh', 'api', '--paginate', f'repos/{REPO}/releases/{rid}/assets?per_page=100',
+                                '--jq', '.[].name'], capture_output=True, text=True, check=True).stdout.split()
+        return set(names)
+    except Exception as e:  # noqa: BLE001
+        print('sürüm listelenemedi:', tag, e)
+        return None
+
+
+def credit_left():
+    """ElevenLabs hesabında kalan karakter (bilinmiyorsa None)."""
+    try:
+        d = json.loads(api('/user/subscription'))
+        return int(d['character_limit']) - int(d['character_count'])
+    except Exception as e:  # noqa: BLE001
+        print('kalan kredi okunamadı:', e)
+        return None
+
+
+def produce(lang, jobs, release=RELEASE, check_credit=False):
+    """check_credit: önce önbellektekiler indirilir; eksiklerin karakter toplamı
+    kalan krediden fazlaysa hiç ses üretilmeden 3 koduyla çıkılır (yarım video olmasın)."""
     if not jobs:
         return
     os.makedirs(f'build/video/audio/{lang}', exist_ok=True)
     if release != RELEASE and subprocess.run(['gh', 'release', 'view', release], capture_output=True).returncode != 0:
         subprocess.run(['gh', 'release', 'create', release, '--title', 'Eğitim videosu sesleri',
-                        '--notes', 'ElevenLabs seslendirme önbelleği (tool/video/seslendir.py --egitim).', '--prerelease'], check=False)
-    vid = None
+                        '--notes', 'ElevenLabs seslendirme önbelleği (tool/video/seslendir.py).', '--prerelease'], check=False)
+    missing = []
+    # Önbellekteki dosyalar bir kez listelenir ve API kotası harcamayan doğrudan
+    # indirme adresinden alınır (dosya başına gh release download, paralel işlerde
+    # GitHub API sınırına takılıp sesi "yok" sanıyordu).
+    chain = list(dict.fromkeys([release, EGITIM_RELEASE, RELEASE]))
+    have = {r: release_assets(r) for r in chain}
+
+    def fetch(asset, out):
+        for r in chain:
+            if have[r] is not None and asset not in have[r]:
+                continue
+            for attempt in range(4):
+                if subprocess.run(['curl', '-sSfL', '--retry', '3', '-o', out,
+                                   f'https://github.com/{REPO}/releases/download/{r}/{asset}'],
+                                  capture_output=True).returncode == 0:
+                    return True
+                if have[r] is None:
+                    break
+                time.sleep(5 * (attempt + 1))
+        return False
+
     for k, text, out in jobs:
         tag = hashlib.sha1(text.encode()).hexdigest()[:8]
         asset = f'ses_{lang}_{k}_{tag}.mp3'
-        got = any(subprocess.run(['gh', 'release', 'download', r, '-p', asset, '-O', out, '--clobber'],
-                                 capture_output=True).returncode == 0 for r in dict.fromkeys([release, RELEASE]))
+        got = fetch(asset, out)
         if got:
             print('hazır:', asset)
-            continue
-        if not os.environ.get('ELEVENLABS_API_KEY'):
-            sys.exit(f'{asset} yok ve ELEVENLABS_API_KEY tanımlı değil')
-        vid = vid or voice_id()
+        else:
+            missing.append((k, text, out, asset))
+    if not missing:
+        return
+    need = sum(len(t) for _, t, _, _ in missing)
+    if not os.environ.get('ELEVENLABS_API_KEY'):
+        sys.exit(f'{len(missing)} ses yok ve ELEVENLABS_API_KEY tanımlı değil')
+    left = credit_left()
+    print(f'ElevenLabs: {len(missing)} ses, {need} karakter gerekli; kalan kredi: {left}')
+    if os.environ.get('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+            f.write(f'**{lang}**: {need} karakter gerekli, kalan ElevenLabs kredisi {left}\n')
+    if check_credit and left is not None and need > left:
+        print(f'KREDİ YETMİYOR: {lang} için {need} karakter gerekli, {left} kaldı')
+        sys.exit(3)
+    vid = voice_id()
+    for k, text, out, asset in missing:
         data = api(f'/text-to-speech/{vid}?output_format=mp3_44100_128', {
             'text': text,
             'model_id': MODEL,
@@ -125,7 +186,10 @@ def produce(lang, jobs, release=RELEASE):
         tmp = f'build/video/{asset}'
         with open(tmp, 'wb') as f:
             f.write(data)
-        subprocess.run(['gh', 'release', 'upload', release, tmp, '--clobber'], check=False)
+        for attempt in range(4):  # yüklenemeyen ses sonraki çalışmada yeniden ücretlenir
+            if subprocess.run(['gh', 'release', 'upload', release, tmp, '--clobber']).returncode == 0:
+                break
+            time.sleep(15 * (attempt + 1))
         print('üretildi:', asset)
 
 

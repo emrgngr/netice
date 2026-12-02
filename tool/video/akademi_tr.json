@@ -436,7 +436,7 @@
    ],
    "ekran": "k_yz_soru",
    "hedef": 1,
-   "metin": "Bir notu açıp Nottan soru üret'e dokunun. Soru sayısını, şık sayısını ve zorluğu seçin. Yapay zekâ sorular, doğru cevaplar ve kısa çözümler önerir. Her soruyu kontrol edin, gerekirse düzeltin ve beğendiklerinizi tek dokunuşla bankaya ekleyin. Bu özellik internet kullanır."
+   "metin": "Bir notu açıp Nottan soru üret'e dokunun. Soru sayısını, şık sayısını ve zorluğu seçin. Yapay zekâ sorular, doğru cevaplar ve kısa çözümler önerir. Her sorunun notun hangi bölümünden ve hangi cümlesinden geldiği de yanına yazılır. Her soruyu kontrol edin, gerekirse düzeltin ve beğendiklerinizi tek dokunuşla bankaya ekleyin. Bu özellik internet kullanır."
   },
   {
    "id": "sihirbaz",
@@ -533,7 +533,7 @@
      "not": "Her sorunun cevabı, zorluğu ve konusu"
     }
    ],
-   "metin": "Kitapçıkla birlikte öğretmen nüshası olarak ayrıntılı bir cevap anahtarı da gelir. Zorluk dağılımını ve şıkların dengesini, soruların konulara göre dağılımını, her sorunun doğru cevabını, zorluğunu ve konusunu tek sayfada görürsünüz. Sınav oluştur dediğinizde bu anahtar sınava kendiliğinden girer."
+   "metin": "Kitapçıkla birlikte öğretmen nüshası olarak ayrıntılı bir cevap anahtarı da gelir. Zorluk dağılımını ve şıkların dengesini, soruların konulara göre dağılımını, her sorunun doğru cevabını, zorluğunu ve konusunu tek sayfada görürsünüz. Soruyu ders notundan ürettiyseniz Kitapçık sihirbazının Ekler adımında, anahtarda her sorunun kaynağını da gösterebilirsiniz: notun adı, bölümü ve sorunun dayandığı cümle. Sınav oluştur dediğinizde bu anahtar sınava kendiliğinden girer."
   },
   {
    "id": "logolar",
@@ -826,7 +826,7 @@
    ],
    "ekran": "k_okuma_sil",
    "hedef": 0,
-   "metin": "Sonuç listesinde bir öğrenciye dokunduğunuzda okunan cevaplarını görürsünüz. İki şıkkı işaretlenmiş ya da çok silik sorular sarı uyarıyla çıkar; dokunarak düzeltin. Numarası eşleşmeyen bir kâğıt olursa öğrenciyi listeden seçersiniz. Bu okumayı sil ile kâğıdı silip yeniden okutabilirsiniz."
+   "metin": "Sonuç listesinde bir öğrenciye dokunduğunuzda okunan cevaplarını görürsünüz. İki şıkkı işaretlenmiş ya da çok silik sorular sarı uyarıyla çıkar; dokunarak düzeltin. Öğrenci numarası listede başında sıfırla yazılmış olsa da kâğıt doğru öğrenciye eşleşir. Yine de eşleşmeyen bir kâğıt olursa öğrenciyi listeden seçersiniz. Bu okumayı sil ile kâğıdı silip yeniden okutabilirsiniz."
   },
   {
    "id": "b7",
@@ -1693,7 +1693,7 @@
    ],
    "ekran": "13_yardim",
    "hedef": 0,
-   "metin": "Takıldığınız bir yer olursa alttaki menüden Yardım'ı açın. Adım adım kullanma kılavuzu, aranabilir sık sorulan sorular, bölüm bölüm video rehberler ve yazdırılabilir PDF kılavuz orada. Örnek raporlar bölümünde de bu eğitimde gördüğünüz tüm raporların örneklerine bakabilirsiniz."
+   "metin": "Takıldığınız bir yer olursa alttaki menüden Yardım'ı açın. Adım adım kullanma kılavuzu, aranabilir sık sorulan sorular, bölüm bölüm video rehberler ve yazdırılabilir PDF kılavuz orada. Video rehberleri bir kez indirirseniz internet olmadan da izleyebilirsiniz. Örnek raporlar bölümünde de bu eğitimde gördüğünüz tüm raporların örneklerine bakabilirsiniz."
   },
   {
    "id": "b13",
@@ -1833,6 +1833,21 @@
   "anlatim": "Anlatım",
   "icindekiler": "İçindekiler",
   "sayfa": "sayfa",
-  "rapor_sayfa": "Rapor albümü, sayfa"
+  "rapor_sayfa": "Rapor albümü, sayfa",
+  "kapanis": "Kapanış",
+  "yt_baslik_etiket": "BAŞLIK",
+  "yt_aciklama_etiket": "AÇIKLAMA",
+  "yt_baslik": "Netice Akademi {0}: {1} | Netice Kullanım Eğitimi",
+  "yt_giris": "Netice Akademi'nin {0}. bölümü: {1}.",
+  "yt_ogrenecekler": "Bu bölümde öğrenecekleriniz:",
+  "yt_konular": "Bölümdeki konular:",
+  "yt_liste": "Netice Akademi {0} bölümden oluşur. Tüm eğitimi oynatma listesinden sırayla izleyebilirsiniz.",
+  "yt_indir": "Netice'yi ücretsiz indirin: App Store'da \"Netice\" yazın. Tüm indirme bağlantıları (Android, Windows, Mac): www.neticeoptik.com",
+  "yt_tanim": "Netice; optik form okuma, sınav analizi, karne ve rapor hazırlama uygulamasıdır. Kayıt gerekmez, verileriniz cihazınızda kalır.",
+  "yt_etiketler": "#Netice #OptikOkuma #SınavAnalizi #Öğretmen #Eğitim #OptikForm #Karne",
+  "yt_oku_beni": "NETICE AKADEMİ · YOUTUBE YÜKLEME PAKETİ\n\nHer bölüm için bir video (.mp4) ve aynı adlı bir metin (.txt) dosyası var. Metin dosyasında YouTube'a yapıştıracağınız BAŞLIK ve AÇIKLAMA hazır.\n\nYükleme adımları:\n1. studio.youtube.com > Oluştur > Video yükle; 01'den başlayarak videoları sırayla seçin.\n2. Her video için aynı adlı .txt dosyasındaki başlığı ve açıklamayı yapıştırın.\n3. \"Çocuklar için hazırlanmadı\" seçin (öğretmenlere yönelik).\n4. Bir oynatma listesi oluşturun ve videoları sırayla ekleyin.\n5. İsterseniz küçük resim olarak videonun bölüm açılış karesini seçin.",
+  "yt_tam": "Tam (tek parça) video için başlık, açıklama ve bölüm zamanları:",
+  "yt_tam_aciklama": "Netice'yi hiç bilmeyen biri için sınıf eklemekten karne ve dönem sonu raporlarına kadar her adım.",
+  "yt_dk": "{0} dk"
  }
 }

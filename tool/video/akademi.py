@@ -63,9 +63,32 @@ UI = {
     'en': dict(bolum='CHAPTER', ogren='In this chapter you will learn', sayfa='Page', dakika='minutes', bolum_s='chapters'),
     'ru': dict(bolum='ГЛАВА', ogren='В этой главе вы узнаете', sayfa='Страница', dakika='мин', bolum_s='глав'),
     'es': dict(bolum='CAPÍTULO', ogren='En este capítulo aprenderá', sayfa='Página', dakika='minutos', bolum_s='capítulos'),
+    'ar': dict(bolum='القسم', ogren='ستتعلم في هذا القسم', sayfa='الصفحة', dakika='دقيقة', bolum_s='أقسام'),
+    'fr': dict(bolum='CHAPITRE', ogren='Dans ce chapitre, vous apprendrez', sayfa='Page', dakika='minutes', bolum_s='chapitres'),
+    'pt': dict(bolum='CAPÍTULO', ogren='Neste capítulo você vai aprender', sayfa='Página', dakika='minutos', bolum_s='capítulos'),
+    'de': dict(bolum='KAPITEL', ogren='In diesem Kapitel lernen Sie', sayfa='Seite', dakika='Minuten', bolum_s='Kapitel'),
+    'hi': dict(bolum='भाग', ogren='इस भाग में आप सीखेंगे', sayfa='पृष्ठ', dakika='मिनट', bolum_s='भाग'),
+    'id': dict(bolum='BAB', ogren='Di bab ini Anda akan belajar', sayfa='Halaman', dakika='menit', bolum_s='bab'),
+    'zh': dict(bolum='章节', ogren='本章内容', sayfa='页', dakika='分钟', bolum_s='章'),
+    'ja': dict(bolum='チャプター', ogren='この章で学ぶこと', sayfa='ページ', dakika='分', bolum_s='章'),
+    'ko': dict(bolum='챕터', ogren='이 챕터에서 배울 내용', sayfa='페이지', dakika='분', bolum_s='챕터'),
+    'it': dict(bolum='CAPITOLO', ogren='In questo capitolo imparerai', sayfa='Pagina', dakika='minuti', bolum_s='capitoli'),
+    'az': dict(bolum='BÖLMƏ', ogren='Bu bölmədə öyrənəcəkləriniz', sayfa='Səhifə', dakika='dəqiqə', bolum_s='bölmə'),
 }.get(LANG) or dict(bolum='CHAPTER', ogren='In this chapter', sayfa='Page', dakika='min', bolum_s='chapters')
 
 DATA = json.load(open(f'{ROOT}/tool/video/akademi_{LANG}.json', encoding='utf-8'))
+try:
+    _APP = {} if LANG == 'tr' else json.load(open(f'{ROOT}/l10n/{LANG}.json', encoding='utf-8'))
+except OSError:
+    _APP = {}
+
+
+def tl(key, *args):
+    """Uygulamanın kendi çevirisi (kamera ekranı kopyasındaki yazılar)."""
+    out = _APP.get(key) or key
+    for i, a in enumerate(args):
+        out = out.replace('{%d}' % i, str(a))
+    return out
 CHAPTERS = {b['no']: b for b in DATA['bolumler']}
 
 
@@ -444,7 +467,7 @@ def camera_screen(sc, t, sp):
     f13 = F(13 * S, True)
     tot = 24
     cnt = 23 + (1 if read else 0)
-    l1, l2 = 'Seri mod açık', f'{cnt} / {tot} okundu'
+    l1, l2 = tl('Seri mod açık'), tl('{0} okundu', f'{cnt} / {tot}')
     w1 = d.textlength(l1, font=f13) + (9 + 6) * S + 24 * S
     w2 = d.textlength(l2, font=f13) + 24 * S
     x = Wp / 2 - (w1 + 8 * S + w2) / 2
@@ -520,7 +543,7 @@ def camera_screen(sc, t, sp):
     # İpucu hapı (kameranın üstünde)
     if warn:
         hi = min(n - 1, int(t / (t_detect / n))) if not detected else -1
-        hint = hints[hi] if hi >= 0 else ('Okundu · sıradaki kâğıdı koyun' if read else 'Form algılandı · okunuyor')
+        hint = hints[hi] if hi >= 0 else (tl('Okundu · sıradaki kâğıdı koyun') if read else tl('Form algılandı · okunuyor'))
         ic, icc = (0xf854, AMBER + (255,)) if hi >= 0 else (None, None)
     else:
         hint = hints[2] if read else (hints[1] if detected else hints[0])
@@ -563,7 +586,7 @@ def camera_screen(sc, t, sp):
                         outline=(255, 255, 255, 61), width=S)
     gi = mat(0xf29d, 18 * S, (255, 255, 255))
     gx = 16 * S + 52 * S
-    lab = 'Galeri / PDF'
+    lab = tl('Galeri / PDF')
     gfw = d.textlength(lab, font=F(12 * S, True))
     im.paste(gi, (int(gx - (gi.width + 6 * S + gfw) / 2), int(by0 + 27 * S - gi.height / 2)), gi)
     d.text((gx - (gi.width + 6 * S + gfw) / 2 + gi.width + 6 * S, by0 + 27 * S), lab, font=F(12 * S, True),
@@ -571,7 +594,7 @@ def camera_screen(sc, t, sp):
     bx0 = 16 * S + 104 * S + 12 * S
     d.rounded_rectangle([bx0, by0, Wp - 16 * S, by0 + 54 * S], 16 * S, fill=EMERALD_D + (255,))
     ck = mat(0xf636, 20 * S, (255, 255, 255))
-    lab2 = 'Bitir ve sonuçlar'
+    lab2 = tl('Bitir ve sonuçlar')
     lw = d.textlength(lab2, font=F(15 * S, True))
     mx = (bx0 + Wp - 16 * S) / 2
     im.paste(ck, (int(mx - (ck.width + 8 * S + lw) / 2), int(by0 + 27 * S - ck.height / 2)), ck)
@@ -931,6 +954,52 @@ def slug(s):
     return ''.join(ch for ch in s.translate(tr) if ch.isalnum() or ch == '_').lower()
 
 
+def chapter_slug(no):
+    """Dosya adı: Latin harfli dillerde bölüm adı, diğerlerinde (Rusça, Arapça,
+    Çince…) İngilizce bölüm adı. GitHub sürümü Latin olmayan adları bozar."""
+    import unicodedata
+    s = unicodedata.normalize('NFKD', slug(CHAPTERS[no]['ad'])).encode('ascii', 'ignore').decode()
+    if len(s.strip('_')) >= 3 and s.isascii() and len(s) * 2 >= len(slug(CHAPTERS[no]['ad'])):
+        return s
+    try:
+        en = json.load(open(f'{ROOT}/tool/video/akademi_en.json', encoding='utf-8'))
+        return slug(next(b['ad'] for b in en['bolumler'] if b['no'] == no))
+    except Exception:  # noqa: BLE001
+        return f'bolum_{no:02d}'
+
+
+def youtube_package(marks, scenes, total):
+    """YouTube yükleme paketi: her bölüm için video + BAŞLIK/AÇIKLAMA metni, OKU_BENI
+    ve tam video için bölüm zamanları. build/akademi/<dil>/Netice_Akademi_YouTube_<dil>.zip"""
+    import zipfile
+    t = DATA.get('sunum', {})
+    if 'yt_baslik' not in t:
+        return
+    n = len(CHAPTERS)
+    zaman = '\n'.join(f'{int(st // 60):02d}:{int(st % 60):02d} {name}' for st, name in marks)
+    readme = (t['yt_oku_beni'] + '\n\n' + t['yt_tam'] + '\n' + f"{DATA['ad']}: {DATA['alt_baslik']} ("
+              + t['yt_dk'].replace('{0}', str(round(total / 60))) + ')\n' + t['yt_tam_aciklama'] + '\n\n' + zaman + '\n')
+    out = f'{OUT}/Netice_Akademi_YouTube_{LANG}.zip'
+    with zipfile.ZipFile(out, 'w', zipfile.ZIP_STORED) as z:
+        root = f'Netice_Akademi_YouTube_{LANG}'
+        z.writestr(f'{root}/00_README.txt', readme)
+        for no, b in sorted(CHAPTERS.items()):
+            name = f'{no:02d}_Netice_Akademi_{chapter_slug(no)}'
+            topics = [s['baslik'] for s in scenes if s.get('bolum') == no and s['tur'] != 'bolum' and s.get('baslik')]
+            title = t['yt_baslik'].replace('{0}', f'{no}/{n}').replace('{1}', b['ad'])
+            desc = '\n'.join([
+                t['yt_giris'].replace('{0}', str(no)).replace('{1}', b['ad']), '',
+                t['yt_ogrenecekler'], *[f'✅ {o}' for o in b['ogrenecekler']], '',
+                t['yt_konular'], *[f'• {x}' for x in topics], '',
+                t['yt_liste'].replace('{0}', str(n)), '',
+                f"📲 {t['yt_indir']}", '🌐 www.neticeoptik.com', '✉️ info@neticeoptik.com', '',
+                t['yt_tanim'], '', t['yt_etiketler']])
+            z.writestr(f'{root}/{name}.txt', f"{t['yt_baslik_etiket']}:\n{title}\n\n{t['yt_aciklama_etiket']}:\n{desc}\n")
+            src = next(f for f in sorted(os.listdir(f'{OUT}/bolumler')) if f.startswith(f'{no:02d}_'))
+            z.write(f'{OUT}/bolumler/{src}', f'{root}/{name}.mp4')
+    print(out)
+
+
 def main():
     global TIMELINE_CH
     scenes, total = prepare()
@@ -977,15 +1046,16 @@ def main():
         en = starts[j + 1][0] if j + 1 < len(starts) else end_of_course
         b = CHAPTERS[no]
         marks.append((st, f"{no}. {b['ad']}"))
-        mux(video, scenes, total, f"{OUT}/bolumler/{no:02d}_{slug(b['ad'])}.mp4", st, en)
+        mux(video, scenes, total, f"{OUT}/bolumler/{no:02d}_{chapter_slug(no)}.mp4", st, en)
         print('bölüm videosu:', no, b['ad'])
-    marks.append((end_of_course, {'tr': 'Kapanış', 'ru': 'Заключение', 'es': 'Cierre'}.get(LANG, 'Closing')))
+    marks.append((end_of_course, DATA.get('sunum', {}).get('kapanis') or {'tr': 'Kapanış', 'ru': 'Заключение', 'es': 'Cierre'}.get(LANG, 'Closing')))
     with open(f'{OUT}/bolumler.txt', 'w', encoding='utf-8') as f:
         for st, name in marks:
             f.write(f'{int(st // 60):02d}:{int(st % 60):02d} {name}\n')
     json.dump([{k: v for k, v in s.items() if k in ('id', 'tur', 'bolum', '_start', '_dur')} for s in scenes],
               open(f'{OUT}/zaman.json', 'w'), ensure_ascii=False, indent=0)
     os.remove(video)
+    youtube_package(marks, scenes, total)
     print(full)
 
 
