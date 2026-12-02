@@ -1285,7 +1285,7 @@ class OfflineNotice extends StatelessWidget {
 
 /// Alt menü: yüzen, yuvarlatılmış bir bar. Seçili sekme zümrüt bir hap
 /// içinde simge ve adıyla öne çıkar, diğerleri yalnızca simgeyle durur.
-/// Gece/gündüz arasında tek dokunuşla geçiş.
+/// Gece/gündüz arasında tek dokunuşla geçiş. Simge açık olan modu gösterir.
 class _ThemeToggle extends StatelessWidget {
   final bool onDark;
   const _ThemeToggle({this.onDark = false});
@@ -1300,7 +1300,8 @@ class _ThemeToggle extends StatelessWidget {
         turns: Tween(begin: 0.6, end: 1.0).animate(a),
         child: ScaleTransition(scale: a, child: child),
       ),
-      child: Icon(dark ? Icons.light_mode_rounded : Icons.dark_mode_rounded, key: ValueKey(dark)),
+      // Simge şu anki modu gösterir: gündüz güneş, gece ay (kullanıcı, 2026-12-02).
+      child: Icon(dark ? Icons.dark_mode_rounded : Icons.light_mode_rounded, key: ValueKey(dark)),
     );
     void toggle() {
       HapticFeedback.selectionClick();
