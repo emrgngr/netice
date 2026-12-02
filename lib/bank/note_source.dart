@@ -198,3 +198,25 @@ BankQuestion withNoteSource(BankQuestion q, BankNote note, {String hintQuote = '
     sourceImage: fromImage ? image : 0,
   );
 }
+
+/// Alıntının nottaki paragrafı: öğrenci cevabı gördüğünde notun ilgili
+/// bölümünü okuyabilsin diye. Alıntı bulunamazsa boş döner. En çok
+/// [max] karakter; alıntı ortada kalacak şekilde kırpılır.
+String noteExcerpt(BankNote note, String quote, {int max = 700}) {
+  final body = note.body.replaceAll('\r\n', '\n');
+  if (body.trim().isEmpty || quote.trim().isEmpty) return '';
+  final at = findQuote(body, quote);
+  if (at == null) return '';
+  var start = body.lastIndexOf('\n\n', at);
+  start = start < 0 ? 0 : start + 2;
+  var end = body.indexOf('\n\n', at);
+  if (end < 0) end = body.length;
+  if (end - start > max) {
+    final half = max ~/ 2;
+    final s = math.max(start, at - half);
+    final e = math.min(end, s + max);
+    final cut = body.substring(s, e).trim();
+    return '${s > start ? '… ' : ''}$cut${e < end ? ' …' : ''}';
+  }
+  return body.substring(start, end).trim();
+}

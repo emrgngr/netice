@@ -8,6 +8,12 @@
 // çevrilip bugünkü kâğıtlar gibi kaydedilir (Sheet.screen dolu): analiz,
 // karne ve raporlar kâğıt ve ekran sonuçlarını birlikte gösterir.
 //
+// Aynı oturum "Arkadaşlarınla yarış" (race) kipinde de çalışır: sınavı bir
+// öğrenci kendi notlarından üretilen sorularla açar, arkadaşları sınıf
+// listesi olmadan takma adla girer (en çok 300 kişi). Her cevaptan sonra
+// doğru cevap, çözüm ve notun ilgili bölümü (kaynak) gösterilir; canlı
+// sıralama tablosu doğru sayısına, eşitlikte süreye göredir.
+//
 // Hiçbir veri internete ya da bir sunucuya çıkmaz. Bu dosya ağ kodu
 // içermez; oturumun bütün kuralları burada ve test edilebilir.
 
@@ -30,6 +36,17 @@ enum OnlineResultView {
   scoreAndKey;
 
   static OnlineResultView byName(String? n) => values.where((v) => v.name == n).firstOrNull ?? none;
+}
+
+/// Doğru cevap ve kaynak ne zaman gösterilir.
+enum OnlineFeedback {
+  /// Sınav bitince (sonuç ekranında).
+  atEnd,
+
+  /// Her sorudan hemen sonra; cevaplanan soru artık değiştirilemez.
+  instant;
+
+  static OnlineFeedback byName(String? n) => values.where((v) => v.name == n).firstOrNull ?? atEnd;
 }
 
 /// Öğrencinin kimliğini doğrulama yolu.
@@ -72,6 +89,29 @@ class OnlineExamSettings {
   final OnlineIdCheck idCheck;
   final OnlineResultView result;
 
+  /// Doğru cevap, çözüm ve kaynak ne zaman görünür.
+  final OnlineFeedback feedback;
+
+  /// Katılanlar canlı sıralama tablosunu görür.
+  final bool leaderboard;
+
+  /// Yarışmaya en çok kaç kişi girebilir.
+  final int maxPlayers;
+
+  /// Yarışma için varsayılanlar: süresiz, uyarısız, anında geri bildirim,
+  /// sıralama tablosu açık.
+  static const race = OnlineExamSettings(
+    minutes: 0,
+    warningLimit: 0,
+    fullscreen: false,
+    result: OnlineResultView.scoreAndKey,
+    feedback: OnlineFeedback.instant,
+    leaderboard: true,
+  );
+
+  /// Yarışmaya girebilecek en çok kişi.
+  static const playerLimit = 300;
+
   const OnlineExamSettings({
     this.minutes = 40,
     this.shuffleQuestions = true,
@@ -82,6 +122,9 @@ class OnlineExamSettings {
     this.lateJoinMinutes = 0,
     this.idCheck = OnlineIdCheck.number,
     this.result = OnlineResultView.score,
+    this.feedback = OnlineFeedback.atEnd,
+    this.leaderboard = false,
+    this.maxPlayers = playerLimit,
   });
 
   OnlineExamSettings copyWith({
@@ -94,30 +137,38 @@ class OnlineExamSettings {
     int? lateJoinMinutes,
     OnlineIdCheck? idCheck,
     OnlineResultView? result,
-  }) =>
-      OnlineExamSettings(
-        minutes: minutes ?? this.minutes,
-        shuffleQuestions: shuffleQuestions ?? this.shuffleQuestions,
-        shuffleChoices: shuffleChoices ?? this.shuffleChoices,
-        warningLimit: warningLimit ?? this.warningLimit,
-        fullscreen: fullscreen ?? this.fullscreen,
-        allowBack: allowBack ?? this.allowBack,
-        lateJoinMinutes: lateJoinMinutes ?? this.lateJoinMinutes,
-        idCheck: idCheck ?? this.idCheck,
-        result: result ?? this.result,
-      );
+    OnlineFeedback? feedback,
+    bool? leaderboard,
+    int? maxPlayers,
+  }) => OnlineExamSettings(
+    minutes: minutes ?? this.minutes,
+    shuffleQuestions: shuffleQuestions ?? this.shuffleQuestions,
+    shuffleChoices: shuffleChoices ?? this.shuffleChoices,
+    warningLimit: warningLimit ?? this.warningLimit,
+    fullscreen: fullscreen ?? this.fullscreen,
+    allowBack: allowBack ?? this.allowBack,
+    lateJoinMinutes: lateJoinMinutes ?? this.lateJoinMinutes,
+    idCheck: idCheck ?? this.idCheck,
+    result: result ?? this.result,
+    feedback: feedback ?? this.feedback,
+    leaderboard: leaderboard ?? this.leaderboard,
+    maxPlayers: maxPlayers ?? this.maxPlayers,
+  );
 
   Map<String, dynamic> toJson() => {
-        'minutes': minutes,
-        'shuffleQuestions': shuffleQuestions,
-        'shuffleChoices': shuffleChoices,
-        'warningLimit': warningLimit,
-        'fullscreen': fullscreen,
-        'allowBack': allowBack,
-        'lateJoinMinutes': lateJoinMinutes,
-        'idCheck': idCheck.name,
-        'result': result.name,
-      };
+    'minutes': minutes,
+    'shuffleQuestions': shuffleQuestions,
+    'shuffleChoices': shuffleChoices,
+    'warningLimit': warningLimit,
+    'fullscreen': fullscreen,
+    'allowBack': allowBack,
+    'lateJoinMinutes': lateJoinMinutes,
+    'idCheck': idCheck.name,
+    'result': result.name,
+    'feedback': feedback.name,
+    'leaderboard': leaderboard,
+    'maxPlayers': maxPlayers,
+  };
 
   factory OnlineExamSettings.fromJson(Map<String, dynamic>? j) {
     if (j == null) return const OnlineExamSettings();
@@ -132,6 +183,9 @@ class OnlineExamSettings {
       lateJoinMinutes: (j['lateJoinMinutes'] as num?)?.toInt() ?? d.lateJoinMinutes,
       idCheck: OnlineIdCheck.byName(j['idCheck'] as String?),
       result: OnlineResultView.byName(j['result'] as String?),
+      feedback: OnlineFeedback.byName(j['feedback'] as String?),
+      leaderboard: j['leaderboard'] as bool? ?? d.leaderboard,
+      maxPlayers: ((j['maxPlayers'] as num?)?.toInt() ?? d.maxPlayers).clamp(2, playerLimit),
     );
   }
 }
@@ -168,6 +222,32 @@ class OnlineItem {
   /// Sorunun bulunduğu PDF sayfası (0'dan; yoksa null).
   final int? page;
 
+  /// Cevap yazılır (boşluk doldurma, klasik); şık yoktur.
+  final bool open;
+
+  /// Yazılan cevap [answerText] ile karşılaştırılıp puanlanır (boşluk
+  /// doldurma). Kapalıysa (klasik) cevap puana katılmaz, örnek cevap gösterilir.
+  final bool autoCheck;
+
+  /// Doğru / örnek cevap metni (yazılı cevaplı sorular).
+  final String answerText;
+
+  /// Çözüm açıklaması ve görseli.
+  final String solution;
+  final String? solutionImage;
+
+  /// Sorunun ders notundaki kaynağı: not adı › bölüm.
+  final String source;
+
+  /// Sorunun dayandığı cümle (nottan aynen).
+  final String quote;
+
+  /// Notta alıntının çevresindeki paragraf (ayrıntılı kaynak).
+  final String excerpt;
+
+  /// Zorluk: easy, medium, hard (boş = bilinmiyor).
+  final String difficulty;
+
   const OnlineItem({
     required this.master,
     this.passage = '',
@@ -182,16 +262,33 @@ class OnlineItem {
     this.multi = false,
     this.section = '',
     this.page,
+    this.open = false,
+    this.autoCheck = false,
+    this.answerText = '',
+    this.solution = '',
+    this.solutionImage,
+    this.source = '',
+    this.quote = '',
+    this.excerpt = '',
+    this.difficulty = '',
   });
+
+  /// Doğru cevabı, çözümü ya da kaynağı var mı?
+  bool get hasExplanation =>
+      answerText.trim().isNotEmpty || solution.trim().isNotEmpty || solutionImage != null || source.isNotEmpty || quote.isNotEmpty;
+
+  /// Puana katılır mı (klasik sorular katılmaz)?
+  bool get graded => !open || autoCheck;
 
   /// Soru metni ya da görseli ekranda mı (yoksa yalnız cevap düğmeleri)?
   bool get hasContent => text.trim().isNotEmpty || image != null || passage.trim().isNotEmpty || items.isNotEmpty;
 
   /// Şıklar yazılı mı (karıştırılabilir mi)?
   bool get choicesShown =>
-      trueFalse ||
-      (choices.length >= choiceCount && choices.take(choiceCount).every((c) => c.trim().isNotEmpty)) ||
-      (choiceImages.length >= choiceCount && choiceImages.take(choiceCount).every((c) => c != null));
+      !open &&
+      (trueFalse ||
+          (choices.length >= choiceCount && choices.take(choiceCount).every((c) => c.trim().isNotEmpty)) ||
+          (choiceImages.length >= choiceCount && choiceImages.take(choiceCount).every((c) => c != null)));
 }
 
 /// Sınav tutanağına yazılan bir olay.
@@ -243,6 +340,12 @@ class OnlineSeat {
   /// Cevaplar (A sırası → A'daki şıklar).
   final Map<int, Set<int>> answers = {};
 
+  /// Yazılı cevaplar (A sırası → metin).
+  final Map<int, String> texts = {};
+
+  /// Doğru cevabı gösterilmiş sorular (anında geri bildirimde artık değişmez).
+  final Set<int> revealed = {};
+
   /// Soru başına harcanan süre (A sırası → milisaniye).
   final Map<int, int> timeMs = {};
 
@@ -259,10 +362,38 @@ class OnlineSeat {
 
   bool get joined => joinedAt != null && !pending;
   bool get submitted => submittedAt != null;
-  int get answered => answers.values.where((v) => v.isNotEmpty).length;
+  int get answered => {
+    for (final e in answers.entries)
+      if (e.value.isNotEmpty) e.key,
+    for (final e in texts.entries)
+      if (e.value.trim().isNotEmpty) e.key,
+  }.length;
+
+  bool isAnswered(int m) => (answers[m]?.isNotEmpty ?? false) || (texts[m]?.trim().isNotEmpty ?? false);
 
   /// Son 25 saniyede tarayıcıdan haber geldi mi?
   bool onlineAt(DateTime now) => lastSeen != null && now.difference(lastSeen!) < const Duration(seconds: 25);
+}
+
+/// Yarışmada bir katılımcının durumu (sıralama tablosundaki satır).
+class RaceScore {
+  final OnlineSeat seat;
+  final int correct;
+  final int wrong;
+  final int blank;
+
+  /// Puana katılan soru sayısı.
+  final int graded;
+
+  /// Başladığından beri (teslim ettiyse teslime kadar) geçen süre.
+  final Duration time;
+
+  const RaceScore(this.seat, this.correct, this.wrong, this.blank, this.graded, this.time);
+
+  String get name => seat.student.firstName;
+
+  /// Yüzde başarı (0–100).
+  int get percent => graded == 0 ? 0 : (correct * 100 / graded).round();
 }
 
 /// Bir isteğin sonucu: hata kodu (null = başarılı).
@@ -295,6 +426,9 @@ class OnlineExamSession extends ChangeNotifier {
   /// Soruların sayfa görselleri var mı (PDF kitapçık)?
   final int pageCount;
 
+  /// Arkadaşlarınla yarış: sınıf listesi yok, takma adla girilir.
+  final bool race;
+
   final math.Random _rnd;
   DateTime Function() now;
 
@@ -315,13 +449,14 @@ class OnlineExamSession extends ChangeNotifier {
     this.teacher = '',
     this.school = '',
     this.pageCount = 0,
+    this.race = false,
     String? roomCode,
     math.Random? random,
     DateTime Function()? clock,
-  })  : _rnd = random ?? math.Random.secure(),
-        now = clock ?? DateTime.now,
-        roomCode = roomCode ?? _newCode(random ?? math.Random.secure()),
-        seats = {for (final s in students) normalizeNumber(s.number): OnlineSeat(s)};
+  }) : _rnd = random ?? math.Random.secure(),
+       now = clock ?? DateTime.now,
+       roomCode = roomCode ?? _newCode(random ?? math.Random.secure()),
+       seats = {for (final s in students) normalizeNumber(s.number): OnlineSeat(s)};
 
   static String _newCode(math.Random r) => List.generate(6, (_) => r.nextInt(10)).join();
 
@@ -364,8 +499,7 @@ class OnlineExamSession extends ChangeNotifier {
     notifyListeners();
   }
 
-  OnlineSeat? seatByToken(String? token) =>
-      token == null || token.isEmpty ? null : seats.values.where((s) => s.token == token).firstOrNull;
+  OnlineSeat? seatByToken(String? token) => token == null || token.isEmpty ? null : seats.values.where((s) => s.token == token).firstOrNull;
 
   String _newToken() => List.generate(24, (_) => '0123456789abcdefghijklmnopqrstuvwxyz'[_rnd.nextInt(36)]).join();
 
@@ -375,6 +509,7 @@ class OnlineExamSession extends ChangeNotifier {
     if (ended) return const OnlineReply.fail('closed');
     if (code.trim() != roomCode) return const OnlineReply.fail('code');
     if (paused) return const OnlineReply.fail('paused');
+    if (race) return _joinRace(name, device);
     final seat = seats[normalizeNumber(number)];
     if (seat == null) return const OnlineReply.fail('number');
     if (settings.idCheck == OnlineIdCheck.nameStart && !_nameMatches(seat.student, name)) {
@@ -402,6 +537,43 @@ class OnlineExamSession extends ChangeNotifier {
     }
     notifyListeners();
     return OnlineReply.ok({'token': seat.token, 'pending': seat.pending});
+  }
+
+  /// Takma adla yarışmaya giriş. Hata kodları: nick (çok kısa), nickTaken
+  /// (başka cihazda kullanılıyor), full (yer kalmadı).
+  OnlineReply _joinRace(String name, String device) {
+    final nick = cleanNick(name);
+    final key = _fold(nick);
+    if (nick.length < 2 || key.isEmpty) return const OnlineReply.fail('nick');
+    final t = now();
+    var seat = seats['n:$key'];
+    if (seat != null && seat.device != device) return const OnlineReply.fail('nickTaken');
+    // Aynı cihaz başka bir adla girmişse o yer kullanılır (bir cihaz, bir yarışmacı).
+    seat ??= device.isEmpty ? null : seats.values.where((s) => s.device == device).firstOrNull;
+    if (seat != null) {
+      seat.lastSeen = t;
+      seat.events.add(OnlineEvent(t, 'reconnect'));
+      notifyListeners();
+      return OnlineReply.ok({'token': seat.token, 'pending': false, 'nick': seat.student.firstName});
+    }
+    if (seats.length >= settings.maxPlayers.clamp(2, OnlineExamSettings.playerLimit)) return const OnlineReply.fail('full');
+    seat = OnlineSeat(Student(id: 'race${seats.length + 1}', firstName: nick, lastName: '', number: '${seats.length + 1}', className: ''));
+    seats['n:$key'] = seat;
+    seat.device = device;
+    seat.token = _newToken();
+    seat.lastSeen = t;
+    seat.joinedAt = t;
+    _deal(seat);
+    seat.events.add(OnlineEvent(t, 'join'));
+    notifyListeners();
+    return OnlineReply.ok({'token': seat.token, 'pending': false, 'nick': nick});
+  }
+
+  /// Takma ad: boşluklar sadeleşir, en çok 20 karakter, kontrol karakteri yok.
+  static String cleanNick(String s) {
+    final t = s.replaceAll(RegExp(r'[\u0000-\u001f<>]'), '').replaceAll(RegExp(r'\s+'), ' ').trim();
+    final r = t.runes.toList();
+    return r.length > 20 ? String.fromCharCodes(r.take(20)).trim() : t;
   }
 
   static String _fold(String s) {
@@ -522,9 +694,14 @@ class OnlineExamSession extends ChangeNotifier {
       final m = seat.order[v];
       final q = items[m];
       final map = seat.choiceMaps[m];
-      List<T> shown<T>(List<T> src) =>
-          map == null ? src : [for (final c in map) if (c < src.length) src[c]];
+      List<T> shown<T>(List<T> src) => map == null
+          ? src
+          : [
+              for (final c in map)
+                if (c < src.length) src[c],
+            ];
       final ans = seat.answers[m] ?? const <int>{};
+      final show = settings.feedback == OnlineFeedback.instant && seat.revealed.contains(m);
       list.add({
         'n': v + 1,
         if (q.section.isNotEmpty) 'section': q.section,
@@ -539,7 +716,14 @@ class OnlineExamSession extends ChangeNotifier {
         if (q.trueFalse) 'tf': true,
         if (q.multi) 'multi': true,
         if (q.page != null) 'page': q.page,
-        'marked': [for (var c = 0; c < q.choiceCount; c++) if (ans.contains(map == null ? c : map[c])) c],
+        if (q.open) 'open': true,
+        if (q.open) 'typed': seat.texts[m] ?? '',
+        if (q.difficulty.isNotEmpty) 'level': q.difficulty,
+        'marked': [
+          for (var c = 0; c < q.choiceCount; c++)
+            if (ans.contains(map == null ? c : map[c])) c,
+        ],
+        if (show) 'fb': reveal(seat, m),
       });
     }
     return OnlineReply.ok({
@@ -557,14 +741,17 @@ class OnlineExamSession extends ChangeNotifier {
       'fullscreen': settings.fullscreen,
       'allowBack': settings.allowBack,
       'pages': pageCount,
+      'race': race,
+      'feedback': settings.feedback.name,
       'questions': list,
+      if (settings.leaderboard) 'board': board(seat),
       if (seat.submitted) 'result': _resultFor(seat),
     });
   }
 
   /// Öğrencinin tarayıcısına yalnız adı ve soyadının baş harfi gider.
-  static String _shortName(Student s) =>
-      '${s.firstName} ${s.lastName.isEmpty ? '' : '${String.fromCharCode(s.lastName.runes.first)}.'}'.trim();
+  String _shortName(Student s) =>
+      race ? s.firstName : '${s.firstName} ${s.lastName.isEmpty ? '' : '${String.fromCharCode(s.lastName.runes.first)}.'}'.trim();
 
   /// Süresi dolan öğrencinin sınavını kendiliğinden teslim eder.
   void _expire(OnlineSeat seat) {
@@ -590,7 +777,7 @@ class OnlineExamSession extends ChangeNotifier {
 
   /// Öğrenci bir soruyu cevapladı. [shown] görünen sıradaki soru (0'dan),
   /// [marked] görünen şıklar. [ms] o soruda geçen süre.
-  OnlineReply answer(String? token, int shown, List<int> marked, {int ms = 0}) {
+  OnlineReply answer(String? token, int shown, List<int> marked, {int ms = 0, String? text, bool check = false}) {
     final seat = seatByToken(token);
     if (seat == null) return const OnlineReply.fail('token');
     seat.lastSeen = now();
@@ -603,19 +790,135 @@ class OnlineExamSession extends ChangeNotifier {
     if (shown < 0 || shown >= seat.order.length) return const OnlineReply.fail('bad');
     final m = seat.order[shown];
     final q = items[m];
-    final map = seat.choiceMaps[m];
-    final set = <int>{
-      for (final c in marked)
-        if (c >= 0 && c < q.choiceCount) map == null ? c : map[c],
-    };
-    if (!q.multi && set.length > 1) return const OnlineReply.fail('bad');
-    final old = seat.answers[m] ?? const <int>{};
-    if (old.isNotEmpty && !setEquals(old, set)) seat.changes++;
-    seat.answers[m] = set;
+    final instant = settings.feedback == OnlineFeedback.instant;
+    if (instant && seat.revealed.contains(m)) return const OnlineReply.fail('answered');
+    if (q.open) {
+      final typed = (text ?? '').trim();
+      if (typed.length > 4000) return const OnlineReply.fail('bad');
+      final old = seat.texts[m] ?? '';
+      if (old.isNotEmpty && old != typed) seat.changes++;
+      seat.texts[m] = typed;
+    } else {
+      final map = seat.choiceMaps[m];
+      final set = <int>{
+        for (final c in marked)
+          if (c >= 0 && c < q.choiceCount) map == null ? c : map[c],
+      };
+      if (!q.multi && set.length > 1) return const OnlineReply.fail('bad');
+      final old = seat.answers[m] ?? const <int>{};
+      if (old.isNotEmpty && !setEquals(old, set)) seat.changes++;
+      seat.answers[m] = set;
+    }
     if (ms > 0) seat.timeMs[m] = (seat.timeMs[m] ?? 0) + math.min(ms, 3 * 3600 * 1000);
     seat.events.add(OnlineEvent(now(), 'answer', '${m + 1}'));
+    Map<String, Object?>? fb;
+    // Anında geri bildirim: cevap kesinleşir, doğrusu ve kaynağı gösterilir.
+    // Çoklu seçimde öğrenci "Cevabı kontrol et" deyince (check) açılır.
+    if (instant && seat.isAnswered(m) && (!q.multi || check)) {
+      seat.revealed.add(m);
+      fb = reveal(seat, m);
+    }
     notifyListeners();
-    return const OnlineReply.ok();
+    return OnlineReply.ok({'fb': ?fb, if (settings.leaderboard) 'board': board(seat)});
+  }
+
+  /// Sorunun cevabı doğru mu? Puana katılmayan (klasik) soruda null.
+  bool? isCorrect(OnlineSeat seat, int m) {
+    final q = items[m];
+    if (q.open) {
+      if (!q.autoCheck) return null;
+      return typedMatches(seat.texts[m] ?? '', q.answerText);
+    }
+    final a = seat.answers[m] ?? const <int>{};
+    if (a.isEmpty) return false;
+    final want = m < exam.questions.length ? exam.questions[m].correct : const <int>{};
+    return want.isNotEmpty && setEquals(a, want);
+  }
+
+  /// Yazılan cevap doğru cevaplardan biri mi? Doğru cevapta "/", ";" ya da
+  /// "|" ile ayrılmış seçenekler olabilir; büyük/küçük harf, boşluk,
+  /// noktalama ve Türkçe harf farkları önemsenmez.
+  static bool typedMatches(String typed, String answer) {
+    final t = _fold(typed);
+    if (t.isEmpty) return false;
+    return answer.split(RegExp(r'[/;|]')).map(_fold).where((x) => x.isNotEmpty).any((x) => x == t);
+  }
+
+  /// Bir sorunun doğrusu, çözümü ve kaynağı (öğrencinin gördüğü şık sırasıyla).
+  Map<String, Object?> reveal(OnlineSeat seat, int m) {
+    final q = items[m];
+    final map = seat.choiceMaps[m];
+    final want = m < exam.questions.length ? exam.questions[m].correct : const <int>{};
+    return {
+      'ok': isCorrect(seat, m),
+      if (!q.open)
+        'right': [
+          for (var c = 0; c < q.choiceCount; c++)
+            if (want.contains(map == null ? c : map[c])) c,
+        ],
+      if (q.answerText.trim().isNotEmpty) 'answer': q.answerText.trim(),
+      if (q.solution.trim().isNotEmpty) 'solution': q.solution.trim(),
+      if (q.solutionImage != null) 'solutionImage': q.solutionImage,
+      if (q.source.isNotEmpty) 'source': q.source,
+      if (q.quote.isNotEmpty) 'quote': q.quote,
+      if (q.excerpt.isNotEmpty) 'excerpt': q.excerpt,
+    };
+  }
+
+  /// Bir katılımcının yarışma puanı.
+  RaceScore scoreOf(OnlineSeat seat) {
+    var c = 0, w = 0, b = 0, g = 0;
+    for (var m = 0; m < items.length; m++) {
+      final ok = isCorrect(seat, m);
+      if (ok == null) continue;
+      g++;
+      if (!seat.isAnswered(m)) {
+        b++;
+      } else if (ok) {
+        c++;
+      } else {
+        w++;
+      }
+    }
+    final from = [seat.joinedAt, startedAt].whereType<DateTime>().fold<DateTime?>(null, (a, x) => a == null || x.isAfter(a) ? x : a);
+    final to = seat.submittedAt ?? now();
+    final time = from == null || to.isBefore(from) ? Duration.zero : to.difference(from);
+    return RaceScore(seat, c, w, b, g, time);
+  }
+
+  /// Sıralama: çok doğru önce; eşitlikte çok cevaplayan, sonra kısa süre.
+  List<RaceScore> leaderboard() {
+    final list = [for (final s in seats.values.where((s) => s.joined)) scoreOf(s)];
+    list.sort((a, b) {
+      var r = b.correct.compareTo(a.correct);
+      if (r != 0) return r;
+      r = (b.correct + b.wrong).compareTo(a.correct + a.wrong);
+      if (r != 0) return r;
+      r = a.time.compareTo(b.time);
+      return r != 0 ? r : a.name.compareTo(b.name);
+    });
+    return list;
+  }
+
+  /// Öğrencinin gördüğü sıralama tablosu: ilk 10 ve kendi sırası.
+  Map<String, Object?> board(OnlineSeat seat) {
+    final list = leaderboard();
+    final me = list.indexWhere((r) => identical(r.seat, seat));
+    Map<String, Object?> row(int i) => {
+      'rank': i + 1,
+      'name': list[i].name,
+      'correct': list[i].correct,
+      'answered': list[i].correct + list[i].wrong,
+      'done': list[i].seat.submitted,
+      if (i == me) 'me': true,
+    };
+    return {
+      'top': [for (var i = 0; i < math.min(10, list.length); i++) row(i)],
+      if (me >= 10) 'mine': row(me),
+      'rank': me + 1,
+      'total': list.length,
+      'graded': items.where((q) => q.graded).length,
+    };
   }
 
   /// Tarayıcının bildirdiği olay (ekrandan ayrılma, kopyalama…).
@@ -645,15 +948,16 @@ class OnlineExamSession extends ChangeNotifier {
   }
 
   Map<String, Object?> _status(OnlineSeat s) => {
-        'started': started,
-        'ended': ended,
-        'paused': paused,
-        'pending': s.pending,
-        'locked': s.locked,
-        'warnings': s.warnings,
-        'remaining': remainingFor(s),
-        'submitted': s.submitted,
-      };
+    'started': started,
+    'ended': ended,
+    'paused': paused,
+    'pending': s.pending,
+    'locked': s.locked,
+    'warnings': s.warnings,
+    'remaining': remainingFor(s),
+    'submitted': s.submitted,
+    if (settings.leaderboard && started) 'board': board(s),
+  };
 
   /// Öğrenci teslim etti.
   OnlineReply submit(String? token) {
@@ -688,6 +992,7 @@ class OnlineExamSession extends ChangeNotifier {
   }
 
   Map<String, Object?>? _resultFor(OnlineSeat seat) {
+    if (race) return _raceResult(seat);
     if (settings.result == OnlineResultView.none) return null;
     final r = Scorer.score(exam, toSheet(seat));
     String fmt(double v) => v == v.roundToDouble() ? v.toStringAsFixed(0) : v.toStringAsFixed(2);
@@ -705,14 +1010,41 @@ class OnlineExamSession extends ChangeNotifier {
               final m = seat.order[v];
               final map = seat.choiceMaps[m];
               final q = exam.questions[m];
+              final it = items[m];
               return {
                 'n': v + 1,
+                if (it.source.isNotEmpty) 'source': it.source,
+                if (it.quote.isNotEmpty) 'quote': it.quote,
+                if (it.solution.trim().isNotEmpty) 'solution': it.solution.trim(),
                 'outcome': r.outcomes[m].name,
                 'correct': [
-                  for (var c = 0; c < items[m].choiceCount; c++) if (q.correct.contains(map == null ? c : map[c])) c
+                  for (var c = 0; c < items[m].choiceCount; c++)
+                    if (q.correct.contains(map == null ? c : map[c])) c,
                 ],
               };
             }(),
+        ],
+    };
+  }
+
+  /// Yarışmada teslim edenin sonucu: doğru/yanlış/boş, sırası ve her
+  /// sorunun doğrusu, çözümü ve kaynağı.
+  Map<String, Object?> _raceResult(OnlineSeat seat) {
+    final sc = scoreOf(seat);
+    final list = leaderboard();
+    return {
+      'race': true,
+      'correct': sc.correct,
+      'wrong': sc.wrong,
+      'blank': sc.blank,
+      'graded': sc.graded,
+      'percent': sc.percent,
+      'seconds': sc.time.inSeconds,
+      'rank': list.indexWhere((r) => identical(r.seat, seat)) + 1,
+      'total': list.length,
+      if (settings.result == OnlineResultView.scoreAndKey)
+        'review': [
+          for (var v = 0; v < seat.order.length; v++) {'n': v + 1, ...reveal(seat, seat.order[v])},
         ],
     };
   }

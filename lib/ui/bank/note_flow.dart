@@ -6,6 +6,7 @@ import '../../l10n/l10n.dart';
 import '../../main.dart';
 import '../bulk_scan_ui.dart';
 import '../exam_screen.dart';
+import '../race_screen.dart';
 import '../theme.dart';
 import 'ai_questions_screen.dart';
 import 'bank_widgets.dart';
@@ -156,6 +157,19 @@ class _NoteFlowCardState extends State<NoteFlowCard> {
               for (final (i, s) in steps.indexed) _StepRow(step: s, index: i + 1, current: i == next, last: i == steps.length - 1),
             ]),
           ),
+        // Sınav öncesi çalışma: bu notun sorularıyla tek başına ya da arkadaşlarla yarış.
+        if (qs.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(14, 0, 14, 12),
+            child: Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: OutlinedButton.icon(
+                onPressed: () => RaceScreen.open(context, questionIds: [for (final q in qs) q.id], title: note.displayTitle),
+                icon: const Icon(Icons.emoji_events_outlined),
+                label: Text(tr('Çalış ve arkadaşlarınla yarış')),
+              ),
+            ),
+          ),
       ]),
     );
   }
@@ -258,7 +272,14 @@ class NoteQuestionsScreen extends StatelessWidget {
           final n = bank.noteById(noteId);
           final qs = bank.questions.where((q) => q.noteId == noteId).toList();
           return Scaffold(
-            appBar: AppBar(title: Text(n?.displayTitle ?? tr('Sorular'))),
+            appBar: AppBar(title: Text(n?.displayTitle ?? tr('Sorular')), actions: [
+              if (qs.isNotEmpty)
+                IconButton(
+                  tooltip: tr('Çalış ve arkadaşlarınla yarış'),
+                  onPressed: () => RaceScreen.open(context, questionIds: [for (final q in qs) q.id], title: n?.displayTitle ?? ''),
+                  icon: const Icon(Icons.emoji_events_outlined),
+                ),
+            ]),
             bottomNavigationBar: qs.isEmpty
                 ? null
                 : SafeArea(
