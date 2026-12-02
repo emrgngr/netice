@@ -226,11 +226,22 @@ class KidReader {
         for (var a = 0; a < 12; a++) {
           final ang = a * math.pi / 6;
           const r = KidLayout.bubbleRadius;
-          final pr = hom.map(Pt(c.x + r * math.cos(ang), c.y + r * math.sin(ang)));
-          final pg = hom.map(Pt(c.x + r * 1.3 * math.cos(ang), c.y + r * 1.3 * math.sin(ang)));
-          if (!_inside(image, pr) || !_inside(image, pg)) return double.negativeInfinity;
-          ring += image.at(pr.x.round(), pr.y.round());
-          gap += image.at(pg.x.round(), pg.y.round());
+          final cs = math.cos(ang), sn = math.sin(ang);
+          // Dar bir bantta en koyu nokta: köşe merkezindeki küçük kaymalara dayanıklı.
+          int darkest(List<double> radii) {
+            var v = 255;
+            for (final k in radii) {
+              final p = hom.map(Pt(c.x + k * cs, c.y + k * sn));
+              if (!_inside(image, p)) return -1;
+              v = math.min(v, image.at(p.x.round(), p.y.round()));
+            }
+            return v;
+          }
+
+          final pr = darkest(const [r * 0.9, r, r * 1.1]), pg = darkest(const [r * 1.24, r * 1.3, r * 1.36]);
+          if (pr < 0 || pg < 0) return double.negativeInfinity;
+          ring += pr;
+          gap += pg;
           n++;
         }
       }
