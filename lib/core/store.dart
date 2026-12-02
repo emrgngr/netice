@@ -1470,6 +1470,18 @@ class AppStore extends ChangeNotifier {
     _changed();
   }
 
+  /// Ekrandan (kâğıtsız) sınavda teslim edilen kâğıt: öğrencinin bu sınavdaki
+  /// önceki kâğıdının (varsa) yerine geçer. Cevaplar zaten A sırasındadır.
+  Sheet addScreenSheet(Sheet sheet) {
+    for (final old in sheets.where((s) => s.examId == sheet.examId && s.studentId == sheet.studentId)) {
+      _deleteImage(old);
+    }
+    sheets.removeWhere((s) => s.examId == sheet.examId && s.studentId == sheet.studentId);
+    sheets.add(sheet);
+    _changed();
+    return sheet;
+  }
+
   /// Okunamayan kâğıdın cevaplarını öğretmen elle girdi: öğrenciye kâğıt
   /// eklenir (varsa eskisinin yerine), görüntü kâğıda taşınır ve kâğıt
   /// okunamayanlar listesinden çıkar. [printed] kâğıtta yazılı sırayla
