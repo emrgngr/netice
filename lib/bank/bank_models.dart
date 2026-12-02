@@ -742,6 +742,9 @@ class BankNote {
   /// Notun nereden geldiği (elle, PDF, Word…); eski notlarda boş, [type]
   /// kaynaktan tahmin eder.
   final NoteOrigin? origin;
+
+  /// Nota dönüştürülen özgün dosya (PDF, Word…); "Orijinal" görünüm için.
+  final String? docId;
   final DateTime created;
   final DateTime updated;
 
@@ -760,6 +763,7 @@ class BankNote {
     this.favorite = false,
     this.folderId,
     this.origin,
+    this.docId,
     required this.created,
     required this.updated,
   });
@@ -785,6 +789,8 @@ class BankNote {
     String? folderId,
     bool clearFolder = false,
     NoteOrigin? origin,
+    String? docId,
+    bool clearDoc = false,
   }) =>
       BankNote(
         id: id,
@@ -801,6 +807,7 @@ class BankNote {
         favorite: favorite ?? this.favorite,
         folderId: clearFolder ? null : (folderId ?? this.folderId),
         origin: origin ?? this.origin,
+        docId: clearDoc ? null : (docId ?? this.docId),
         created: created,
         updated: DateTime.now(),
       );
@@ -820,6 +827,7 @@ class BankNote {
         if (favorite) 'favorite': true,
         if (folderId != null) 'folderId': folderId,
         if (origin != null) 'origin': origin!.name,
+        if (docId != null) 'docId': docId,
         'created': created.toIso8601String(),
         'updated': updated.toIso8601String(),
       };
@@ -839,6 +847,7 @@ class BankNote {
         favorite: j['favorite'] as bool? ?? false,
         folderId: j['folderId'] as String?,
         origin: NoteOrigin.values.asNameMap()[j['origin']],
+        docId: j['docId'] as String?,
         created: DateTime.tryParse(j['created'] as String? ?? '') ?? DateTime.now(),
         updated: DateTime.tryParse(j['updated'] as String? ?? '') ?? DateTime.now(),
       );

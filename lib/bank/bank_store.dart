@@ -70,6 +70,7 @@ class BankStore extends ChangeNotifier {
 
   File? get _file => _dir == null ? null : File('${_dir!.path}${Platform.pathSeparator}banka.json');
   Directory? get _imageDir => _dir == null ? null : Directory('${_dir!.path}${Platform.pathSeparator}gorseller');
+  Directory? get _docDir => _dir == null ? null : Directory('${_dir!.path}${Platform.pathSeparator}belgeler');
 
   /// Kütüphanenin (sorular, notlar, kitapçıklar ve görseller) cihazda kapladığı yer, bayt.
   Future<int> diskUsage() async {
@@ -214,6 +215,68 @@ class BankStore extends ChangeNotifier {
     }
   }
 
+  // ———————————————————————————— Özgün belgeler (nota alınan PDF, Word…)
+
+  /// Nota dönüştürülen dosyanın kendisini saklar; kimliğini döndürür.
+  /// Not ekranında "Orijinal" görünüm bu dosyadan açılır.
+  Future<String> saveDocument(Uint8List bytes, String fileName) async {
+    final id = newId('b');
+    final ext = docExt(fileName);
+    final d = _docDir;
+    if (d == null) {
+      _memDocs[id] = bytes;
+      return id;
+    }
+    await d.create(recursive: true);
+    await File('${d.path}${Platform.pathSeparator}$id$ext').writeAsBytes(bytes, flush: true);
+    return id;
+  }
+
+  final _memDocs = <String, Uint8List>{};
+
+  static String docExt(String fileName) {
+    final n = fileName.toLowerCase();
+    final i = n.lastIndexOf('.');
+    final e = i < 0 ? '' : n.substring(i);
+    return RegExp(r'^\.[a-z0-9]{1,5}$').hasMatch(e) ? e : '.bin';
+  }
+
+  File? documentFile(String? id) {
+    final d = _docDir;
+    if (id == null || d == null || !d.existsSync()) return null;
+    for (final f in d.listSync().whereType<File>()) {
+      if (f.uri.pathSegments.last.startsWith('$id.')) return f;
+    }
+    return null;
+  }
+
+  Uint8List? documentBytes(String? id) {
+    if (id == null) return null;
+    final m = _memDocs[id];
+    if (m != null) return m;
+    try {
+      return documentFile(id)?.readAsBytesSync();
+    } catch (_) {
+      return null;
+    }
+  }
+
+  void _cleanDocuments() {
+    final used = {for (final n in notes) ?n.docId};
+    _memDocs.removeWhere((k, _) => !used.contains(k));
+    final d = _docDir;
+    if (d == null || !d.existsSync()) return;
+    for (final f in d.listSync().whereType<File>()) {
+      final name = f.uri.pathSegments.last;
+      final id = name.contains('.') ? name.substring(0, name.indexOf('.')) : name;
+      if (!used.contains(id)) {
+        try {
+          f.deleteSync();
+        } catch (_) {}
+      }
+    }
+  }
+
   Set<String> get _usedImages => {
         for (final q in questions) ...[if (q.imageId != null) q.imageId!, if (q.solutionImageId != null) q.solutionImageId!],
         for (final q in questions) ...q.choiceImages.whereType<String>(),
@@ -225,6 +288,7 @@ class BankStore extends ChangeNotifier {
 
   /// Hiçbir soruya ya da nota bağlı olmayan görselleri siler.
   void cleanImages() {
+    _cleanDocuments();
     final d = _imageDir;
     final used = _usedImages;
     _memImages.removeWhere((k, _) => !used.contains(k));
@@ -864,6 +928,13 @@ class BankStore extends ChangeNotifier {
       final b = imageBytes(id);
       if (b != null) a.addFile(ArchiveFile('gorseller/$id${_ext(b)}', b.length, b));
     }
+    for (final n in ns) {
+      final b = documentBytes(n.docId);
+      if (b == null) continue;
+      final f = documentFile(n.docId);
+      final ext = f == null ? docExt(n.source) : docExt(f.path);
+      a.addFile(ArchiveFile('belgeler/${n.docId}$ext', b.length, b));
+    }
     return Uint8List.fromList(ZipEncoder().encode(a));
   }
 
@@ -880,6 +951,13 @@ class BankStore extends ChangeNotifier {
       final name = f.name.substring('gorseller/'.length);
       final oldId = name.contains('.') ? name.substring(0, name.lastIndexOf('.')) : name;
       ids[oldId] = await saveImage(Uint8List.fromList(f.content as List<int>));
+    }
+    final docs = <String, String>{};
+    for (final f in a.files) {
+      if (!f.isFile || !f.name.startsWith('belgeler/')) continue;
+      final name = f.name.substring('belgeler/'.length);
+      final oldId = name.contains('.') ? name.substring(0, name.indexOf('.')) : name;
+      docs[oldId] = await saveDocument(Uint8List.fromList(f.content as List<int>), name);
     }
     String? mapId(String? id) => id == null ? null : ids[id];
     var nq = 0, nn = 0, nb = 0;
@@ -912,7 +990,12 @@ class BankStore extends ChangeNotifier {
     }
     for (final e in (j['notes'] as List? ?? [])) {
       final m = (e as Map).cast<String, dynamic>();
-      final n = BankNote.fromJson({...m, 'folderId': null, 'imageIds': [for (final id in (m['imageIds'] as List? ?? []).cast<String>()) ?ids[id]]});
+      final n = BankNote.fromJson({
+        ...m,
+        'folderId': null,
+        'imageIds': [for (final id in (m['imageIds'] as List? ?? []).cast<String>()) ?ids[id]],
+        'docId': docs[m['docId']],
+      });
       final i = notes.indexWhere((x) => x.id == n.id);
       if (i < 0) {
         notes.add(n);
@@ -952,6 +1035,7 @@ class BankStore extends ChangeNotifier {
     folders.clear();
     lastSubject = lastGrade = lastTopic = '';
     _memImages.clear();
+    _memDocs.clear();
     final d = _dir;
     if (d != null && await d.exists()) {
       try {

@@ -11,6 +11,7 @@ import 'ai_questions_screen.dart';
 import 'bank_widgets.dart';
 import 'folders.dart';
 import 'image_tools.dart';
+import 'note_original.dart';
 
 Color noteColor(NoteKind k) => k == NoteKind.tip ? NColors.amber : NColors.emerald;
 IconData noteIcon(NoteKind k) => k == NoteKind.tip ? Icons.bolt_rounded : Icons.menu_book_rounded;
@@ -423,21 +424,26 @@ class NoteViewScreen extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 18),
-                  if (n.body.isNotEmpty)
-                    Container(
-                      padding: const EdgeInsets.all(16),
-                      decoration: BoxDecoration(
-                        color: c.withValues(alpha: 0.07),
-                        borderRadius: BorderRadius.circular(16),
-                        border: BorderDirectional(start: BorderSide(color: c, width: 4)),
-                      ),
-                      child: SelectableText(n.body, style: t.textTheme.bodyLarge?.copyWith(height: 1.55)),
-                    ),
-                  for (final id in n.imageIds)
-                    Padding(
-                      padding: const EdgeInsets.only(top: 14),
-                      child: ClipRRect(borderRadius: BorderRadius.circular(12), child: ColoredBox(color: Colors.white, child: BankImage(id))),
-                    ),
+                  NoteBodySwitch(
+                    note: n,
+                    text: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                      if (n.body.isNotEmpty)
+                        Container(
+                          padding: const EdgeInsets.all(16),
+                          decoration: BoxDecoration(
+                            color: c.withValues(alpha: 0.07),
+                            borderRadius: BorderRadius.circular(16),
+                            border: BorderDirectional(start: BorderSide(color: c, width: 4)),
+                          ),
+                          child: SelectableText(n.body, style: t.textTheme.bodyLarge?.copyWith(height: 1.55)),
+                        ),
+                      for (final id in n.imageIds)
+                        Padding(
+                          padding: const EdgeInsets.only(top: 14),
+                          child: ClipRRect(borderRadius: BorderRadius.circular(12), child: ColoredBox(color: Colors.white, child: BankImage(id))),
+                        ),
+                    ]),
+                  ),
                   if (n.tags.isNotEmpty || n.source.isNotEmpty) ...[
                     const SizedBox(height: 18),
                     Wrap(spacing: 6, runSpacing: 6, children: [
