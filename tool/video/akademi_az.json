@@ -131,6 +131,15 @@
     "Pulsuz və Pro fərqi",
     "Planlar və məktəb paketi"
    ]
+  },
+  {
+   "no": 14,
+   "ad": "Yarış başlat",
+   "simge": "race",
+   "ogrenecekler": [
+    "Qeydlərdən suallarla yarış qurmaq",
+    "Karekodla qoşulma, dərhal mənbə və canlı sıralama"
+   ]
   }
  ],
  "sahneler": [
@@ -142,8 +151,8 @@
   {
    "id": "harita",
    "tur": "harita",
-   "baslik": "Bu təlimdə 13 bölmə var",
-   "metin": "Təlim on üç bölmədən ibarətdir. Hər bölmə bir işi izah edir və real ekranları, real hesabat nümunələrini göstərir. Nümunələrdə Netice Nümunə Liseyinin doqquz A sinfindən və Fizika imtahanından istifadə edəcəyik. İstəsəniz, yalnız lazım olan bölməyə baxa bilərsiniz."
+   "baslik": "Bu təlimdə 14 bölmə var",
+   "metin": "Təlim on dörd bölmədən ibarətdir. Hər bölmə bir işi izah edir və real ekranları, real hesabat nümunələrini göstərir. Nümunələrdə Netice Nümunə Liseyinin doqquz A sinfindən və Fizika imtahanından istifadə edəcəyik. İstəsəniz, yalnız lazım olan bölməyə baxa bilərsiniz."
   },
   {
    "id": "b1",
@@ -1683,7 +1692,7 @@
    "id": "b13",
    "tur": "bolum",
    "bolum": 13,
-   "metin": "Son bölmə: Netice Pro."
+   "metin": "On üçüncü bölmə: Netice Pro."
   },
   {
    "id": "pro",
@@ -1712,6 +1721,110 @@
    "ekran": "k_okul",
    "hedef": 1,
    "metin": "Eyni məktəbdən beş və daha çox müəllim birlikdə alsa, hər müəllim üçün Pro endirimli olur. Məktəb və metodbirləşmə paketi ekranında məktəb məlumatlarınızı və müəllim sayını daxil edib təklif istəyin. Təsdiqlənəndə məktəbinizə qurum kodu verilir və hər müəllim bu kodu öz tətbiqinə daxil edir."
+  },
+  {
+   "id": "b14",
+   "tur": "bolum",
+   "bolum": 14,
+   "metin": "Son bölmə: Yarış başlat. Dərs qeydlərindən hazırlanan suallarla şagirdlərinizi ya da dostlarınızı canlı yarışda bir araya gətirəcəyik."
+  },
+  {
+   "id": "y_giris",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Yarışı haradan başladım?",
+   "adimlar": [
+    "Kitabxanada kubok nişanına toxunun",
+    "Ya da qeydin altındakı Yarış başlat düyməsinə",
+    "Seçdiyiniz suallarla da başlaya bilərsiniz"
+   ],
+   "ekran": "y_giris",
+   "hedef": 0,
+   "metin": "Sual bankınızda sual varsa Kitabxananın yuxarı küncündə kubok nişanı görünür; ona toxunaraq yarış başladırsınız. Qeydin altındakı Yarış başlat düyməsi yalnız o qeydin suallarını işlədir, seçdiyiniz suallarla da başlaya bilərsiniz."
+  },
+  {
+   "id": "y_kurulum",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Sualları seçin",
+   "adimlar": [
+    "Yarışa ad verin",
+    "Qeydləri, çətinliyi və sual növünü seçin",
+    "Sual sayını təyin edin"
+   ],
+   "ekran": "y_kurulum",
+   "hedef": 1,
+   "metin": "Əvvəlcə yarışa ad verin. Sonra sualların hansı qeydlərdən gələcəyini, asan, orta və çətin səviyyələri və sual növlərini seçin. Çoxseçimli, doğru yanlış, boşluq doldurma və açıq suallar birlikdə işlədilə bilər. Netice sualları seçdiyiniz səviyyələrə tarazlı paylayır."
+  },
+  {
+   "id": "y_ayarlar",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Yarış ayarları",
+   "adimlar": [
+    "Düzgün cavab dərhal ya da sonda",
+    "Canlı sıralama, qarışdırma və vaxt",
+    "Pulsuz 10 nəfər, illik Pro 300"
+   ],
+   "ekran": "y_ayarlar",
+   "hedef": 0,
+   "metin": "Düzgün cavabın hər cavabdan dərhal sonra, yoxsa yarış bitəndə görünəcəyini seçin. Canlı sıralamanı, sualların qarışdırılmasını və vaxtı da burada ayarlayırsınız. Pulsuz versiyada on nəfərədək, illik Pro ilə üç yüz nəfərədək yarışılır. İştirakçılar heç nə ödəmir."
+  },
+  {
+   "id": "y_davet",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Karekodla qoşulma",
+   "adimlar": [
+    "İştirakçılar karekodu oxudur",
+    "Ləqəbini yazıb daxil olur",
+    "Tətbiq və internet lazım deyil"
+   ],
+   "ekran": "y_davet",
+   "hedef": 0,
+   "metin": "Yarışı açanda ekranda karekod və otaq kodu görünür. Şagirdləriniz ya da dostlarınız telefon kamerası ilə karekodu oxudur, ləqəbini yazır və daxil olur, heç nə qurmadan. Eyni Wi-Fi şəbəkəsi ya da telefonunuzun giriş nöqtəsi kifayətdir, internet lazım deyil. Hamı hazır olanda Yarışı başlat düyməsinə toxunun."
+  },
+  {
+   "id": "y_cevap",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Cavab və mənbəyi",
+   "adimlar": [
+    "Düzgün variant dərhal görünür",
+    "Həll və qeydin müvafiq hissəsi",
+    "Qeyddə davamını oxu"
+   ],
+   "ekran": "y_cevap",
+   "hedef": 0,
+   "metin": "Hər cavabdan sonra düzgün variant və həll dərhal görünür. Əsas fərq budur: Netice cavabın dərs qeydinin hansı hissəsində olduğunu göstərir və həmin cümləni sitat gətirir. Qeyddə davamını oxu ilə bütün abzası görə bilərsiniz. Belə ki, səhv dərhal öyrənməyə çevrilir."
+  },
+  {
+   "id": "y_siralama",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Canlı sıralama",
+   "adimlar": [
+    "Kimin neçə düz cavabı var, dərhal görün",
+    "Bərabərlikdə daha sürətli önə keçir",
+    "İstəsəniz siz də yarışın"
+   ],
+   "ekran": "y_siralama",
+   "hedef": 0,
+   "metin": "Yarışı quranın ekranında canlı sıralama görünür. Kimin neçə suala cavab verdiyi və neçəsini düz tapdığı dərhal yenilənir; bərabərlikdə daha sürətli olan önə keçir. İştirakçılar telefonlarında ilk onluğu və öz yerlərini görür. İstəsəniz Mən də yarışım deyərək qoşula bilərsiniz."
+  },
+  {
+   "id": "y_sonuc",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Nəticə və təkrar",
+   "adimlar": [
+    "Yer, düz cavablar və vaxt",
+    "Sual-sual nəzərdən keçirmə",
+    "Suallar cavabları ilə kitabxanada"
+   ],
+   "ekran": "y_sonuc",
+   "hedef": 0,
+   "metin": "Yarış bitəndə hər kəs öz yerini, düz və səhv cavablarının sayını və vaxtını görür. Hər sual mənbəyi ilə birlikdə yenidən nəzərdən keçirilə bilər. Suallar cavab açarı və mənbələri ilə Kitabxana › Kitabçalar bölməsinə yazılır; Sualları cavabları ilə çap et ilə çap edirsiniz. Yarışacaq kimsə yoxdursa, Tək çalış seçimi ilə eyni sualları özünüz həll edə bilərsiniz."
   },
   {
    "id": "kapanis",

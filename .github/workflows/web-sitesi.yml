@@ -87,6 +87,37 @@ jobs:
           done
           ls -la build/site/video/netice_egitim.* build/site/video/*/egitim.mp4 2>/dev/null | head -40 || true
 
+      # Yarışma başlat videosu: Netice Akademi'nin 14. bölümü (akademi.yml üretir), 15 dil.
+      # Site için 720p'ye sıkıştırılır. Türkçesi henüz yoksa sekme ve video sayfadan kaldırılır.
+      - name: Yarışma başlat videoları (netice-akademi sürümü, 15 dil)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          mkdir -p build/_y
+          gh release download netice-akademi -p 'akademi_*_14.mp4' -D build/_y --clobber || echo "Henüz Yarışma başlat videosu yok."
+          for f in build/_y/akademi_*_14.mp4; do
+            [ -e "$f" ] || continue
+            dil=$(basename "$f" _14.mp4); dil=${dil#akademi_}
+            case "$dil" in *_*) continue ;; esac  # adlı kopyalar (akademi_tr_14_...) değil, sabit ad
+            if [ "$dil" = tr ]; then hedef=build/site/video/netice_yarisma; else mkdir -p "build/site/video/$dil"; hedef="build/site/video/$dil/yarisma"; fi
+            ffmpeg -v error -y -i "$f" -vf scale=1280:-2 -c:v libx264 -preset veryfast -crf 27 -c:a aac -b:a 112k -movflags +faststart "$hedef.mp4" \
+              && ffmpeg -v error -y -ss 4 -i "$f" -frames:v 1 -vf scale=1280:-2 -q:v 4 "$hedef.jpg" \
+              || echo "::warning::$dil yarışma videosu hazırlanamadı"
+          done
+          if [ ! -f build/site/video/netice_yarisma.mp4 ]; then
+            python3 - <<'PY'
+          import re
+          p = 'web-sitesi/index.html'
+          s = open(p, encoding='utf-8').read()
+          s = re.sub(r'\n\s*<button[^>]*data-video="yarisma"[^>]*>.*?</button>', '', s)
+          s = re.sub(r'\n\s*<video data-video-panel="yarisma".*?</video>', '', s)
+          open(p, 'w', encoding='utf-8').write(s)
+          PY
+            echo "Yarışma başlat sekmesi bu yayında gizlendi (video henüz yok)."
+          fi
+          ls -la build/site/video/netice_yarisma.* build/site/video/*/yarisma.mp4 2>/dev/null | head -40 || true
+
       # Örnek raporlar sayfasının görselleri her dilde, uygulamanın kendi PDF'lerinden.
       # Bu adım başarısız olursa site Türkçe görsellerle (web-sitesi/img/raporlar) yayınlanır.
       - uses: subosito/flutter-action@v2

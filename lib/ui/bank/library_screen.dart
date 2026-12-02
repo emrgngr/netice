@@ -165,7 +165,7 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
           actions: [
             if (bank.questions.isNotEmpty)
               IconButton(
-                tooltip: tr('Çalış ve arkadaşlarınla yarış'),
+                tooltip: tr('Yarışma başlat'),
                 onPressed: () => RaceScreen.open(context),
                 icon: const Icon(Icons.emoji_events_outlined),
               ),

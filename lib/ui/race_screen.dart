@@ -12,6 +12,7 @@ import '../core/pro.dart' show ProFeature;
 import '../l10n/l10n.dart';
 import '../main.dart' show StoreScope;
 import 'ad_slot.dart' show AdQr;
+import 'bank/booklet_wizard_screen.dart';
 import 'pro_screen.dart' show ProBadge, requirePro;
 import 'service_cards.dart' show RoundedPanel;
 import 'theme.dart';
@@ -60,6 +61,12 @@ _Kind _kindOf(BankQuestion q) => switch (q.type) {
 class _RaceScreenState extends State<RaceScreen> {
   late final TextEditingController _name;
   OnlineExamSettings _settings = OnlineExamSettings.race;
+
+  /// Yarışmanın soruları Kütüphane › Kitapçıklar'a cevap anahtarı ve
+  /// kaynaklarıyla kaydedilsin mi (sonradan yazdırmak, yeniden kullanmak için)?
+  bool _archive = true;
+  String? _bookletId;
+  List<String> _usedIds = const [];
   final _levels = {...Difficulty.values};
   final _kinds = {..._Kind.values};
   Set<String> _notes = {};
@@ -78,7 +85,7 @@ class _RaceScreenState extends State<RaceScreen> {
   @override
   void initState() {
     super.initState();
-    _name = TextEditingController(text: widget.title.trim().isEmpty ? tr('Arkadaşlarla yarış') : widget.title.trim());
+    _name = TextEditingController(text: widget.title.trim().isEmpty ? tr('Yarışma') : widget.title.trim());
     _notes = {for (final q in _all) q.noteId ?? ''};
     _session = widget.debugSession;
     _session?.addListener(_changed);
@@ -147,6 +154,59 @@ class _RaceScreenState extends State<RaceScreen> {
       ? _settings.copyWith(maxPlayers: OnlineExamSettings.racePlayersFree)
       : _settings;
 
+  /// Soruları kitapçık olarak arşivler (bir kez); kitapçığın kimliğini döner.
+  String _saveBooklet(String name) {
+    final have = _bookletId == null ? null : _bank.bookletById(_bookletId!);
+    if (have != null) return have.id;
+    final now = DateTime.now();
+    final b = Booklet(
+      id: 'yarisma_${now.microsecondsSinceEpoch}',
+      name: tr('Yarışma: {0}', [name]),
+      questionIds: _usedIds,
+      options: BookletOptions(
+        title: name,
+        subtitle: tr('Yarışma soruları · {0}', [L10n.date(now)]),
+        officialHeader: false,
+        studentBox: false,
+        answerKeyPage: true,
+        solutionsBooklet: true,
+        keySource: KeySource.quote,
+      ),
+      created: now,
+      updated: now,
+    );
+    _bank.upsertBooklet(b);
+    return _bookletId = b.id;
+  }
+
+  /// Soruları cevapları, çözümleri ve kaynaklarıyla yazdırma (kitapçık sihirbazı).
+  Future<void> _printWithAnswers(OnlineExamSession s) async {
+    if (_usedIds.isEmpty) return;
+    final id = _saveBooklet(s.exam.name);
+    await BookletWizardScreen.open(context, booklet: _bank.bookletById(id));
+  }
+
+  Widget _archiveActions(OnlineExamSession s) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      OutlinedButton.icon(
+        style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(46)),
+        onPressed: _usedIds.isEmpty ? null : () => _printWithAnswers(s),
+        icon: const Icon(Icons.print_outlined),
+        label: Text(tr('Soruları cevaplarıyla yazdır')),
+      ),
+      if (_bookletId != null)
+        Padding(
+          padding: const EdgeInsets.only(top: 6),
+          child: Text(
+            tr("Sorular Kütüphane › Kitapçıklar'a cevap anahtarı ve kaynaklarıyla kaydedildi."),
+            textAlign: TextAlign.center,
+            style: TextStyle(fontSize: 12.5, color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.65)),
+          ),
+        ),
+    ],
+  );
+
   Future<void> _open({required bool solo}) async {
     final qs = _pick();
     if (qs.isEmpty) return;
@@ -154,7 +214,11 @@ class _RaceScreenState extends State<RaceScreen> {
       _starting = true;
       _error = null;
     });
-    final (exam, items) = buildStudyRace(qs, _bank, name: _name.text.trim().isEmpty ? tr('Arkadaşlarla yarış') : _name.text.trim());
+    final raceName = _name.text.trim().isEmpty ? tr('Yarışma') : _name.text.trim();
+    final (exam, items) = buildStudyRace(qs, _bank, name: raceName);
+    _usedIds = [for (final q in qs) q.id];
+    _bookletId = null;
+    if (_archive) _saveBooklet(raceName);
     final session = OnlineExamSession(
       exam: exam,
       students: const [],
@@ -219,7 +283,7 @@ class _RaceScreenState extends State<RaceScreen> {
           controller: c,
           autofocus: true,
           maxLength: 20,
-          decoration: InputDecoration(labelText: tr('Takma adın'), helperText: tr('Arkadaşların sıralamada bu adı görür.')),
+          decoration: InputDecoration(labelText: tr('Takma adın'), helperText: tr('Katılanlar sıralamada bu adı görür.')),
           onSubmitted: (v) => Navigator.pop(ctx, v),
         ),
         actions: [
@@ -293,7 +357,7 @@ class _RaceScreenState extends State<RaceScreen> {
           context: context,
           builder: (ctx) => AlertDialog(
             title: Text(tr('Yarışma sürüyor')),
-            content: Text(tr('Çıkarsanız yarışma kapanır ve arkadaşlarınızın bağlantısı kesilir.')),
+            content: Text(tr('Çıkarsanız yarışma kapanır ve katılanların bağlantısı kesilir.')),
             actions: [
               TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('Vazgeç'))),
               FilledButton(onPressed: () => Navigator.pop(ctx, true), child: Text(tr('Kapat ve çık'))),
@@ -311,7 +375,7 @@ class _RaceScreenState extends State<RaceScreen> {
           title: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(_solo ? tr('Tek başıma çalış') : tr('Arkadaşlarınla yarış')),
+              Text(_solo ? tr('Tek başıma çalış') : tr('Yarışma')),
               if (s != null) Text(s.exam.name, style: Theme.of(context).textTheme.bodySmall, maxLines: 1, overflow: TextOverflow.ellipsis),
             ],
           ),
@@ -387,7 +451,7 @@ class _RaceScreenState extends State<RaceScreen> {
               const SizedBox(height: 8),
               Text(
                 tr(
-                  'Ders notunu Kütüphane › Notlar\'a ekleyin, "Bu nottan soru üret" ile kolay, orta ve zor sorular üretin; sonra buradan arkadaşlarınızla yarışın.',
+                  'Ders notunu Kütüphane › Notlar\'a ekleyin, "Bu nottan soru üret" ile kolay, orta ve zor sorular üretin; sonra buradan öğrencilerinizle ya da arkadaşlarınızla yarışın.',
                 ),
                 textAlign: TextAlign.center,
                 style: TextStyle(color: muted),
@@ -407,13 +471,18 @@ class _RaceScreenState extends State<RaceScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  tr('Notlarından sorular, arkadaşlarınla yarış'),
+                  tr('Yarışma başlat'),
                   style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  tr('Öğrencilerinle ya da arkadaşlarınla, notlardan hazırlanan sorularla'),
+                  style: const TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.w600),
                 ),
                 const SizedBox(height: 6),
                 Text(
                   tr(
-                    'Arkadaşların hiçbir uygulama kurmadan, karekodu okutup takma adıyla girer. Her cevaptan sonra doğrusu ve ders notundaki kaynağı görünür; sıralama canlı güncellenir. Aynı Wi-Fi ya da telefonunun erişim noktası yeter, internet gerekmez.',
+                    'Öğrencilerin ya da arkadaşların hiçbir uygulama kurmadan, karekodu okutup takma adıyla girer. Her cevaptan sonra doğrusu ve ders notundaki kaynağı görünür; sıralama canlı güncellenir. Aynı Wi-Fi ya da telefonunun erişim noktası yeter, internet gerekmez.',
                   ),
                   style: const TextStyle(color: Colors.white, height: 1.4),
                 ),
@@ -445,7 +514,7 @@ class _RaceScreenState extends State<RaceScreen> {
             block(
               Icons.sticky_note_2_outlined,
               tr('Hangi notlardan?'),
-              tr('Hocanızın verdiği notlardan hangilerinin soruları gelsin?'),
+              tr('Sorular hangi ders notlarından gelsin?'),
               Wrap(
                 spacing: 8,
                 runSpacing: 8,
@@ -582,6 +651,15 @@ class _RaceScreenState extends State<RaceScreen> {
                   onChanged: (v) => setState(() => _settings = st.copyWith(allowBack: v)),
                   title: Text(tr('Önceki sorulara dönebilsin')),
                 ),
+                SwitchListTile(
+                  contentPadding: EdgeInsets.zero,
+                  value: _archive,
+                  onChanged: (v) => setState(() => _archive = v),
+                  title: Text(tr('Soruları kütüphaneye kaydet')),
+                  subtitle: Text(
+                    tr("Kütüphane › Kitapçıklar'a cevap anahtarı, çözümler ve kaynaklarıyla arşivlenir; istediğiniz zaman yazdırırsınız."),
+                  ),
+                ),
                 const SizedBox(height: 8),
                 Text(tr('Süre'), style: const TextStyle(fontWeight: FontWeight.w600)),
                 const SizedBox(height: 8),
@@ -623,7 +701,7 @@ class _RaceScreenState extends State<RaceScreen> {
                   const SizedBox(height: 8),
                   Text(
                     tr(
-                      'Ücretsiz sürümde {0} kişiye kadar. Yıllık Pro ile {1} kişiye kadar yarışabilirsiniz; katılan arkadaşlarınız hiçbir şey ödemez.',
+                      'Ücretsiz sürümde {0} kişiye kadar. Yıllık Pro ile {1} kişiye kadar yarışabilirsiniz; katılanlar hiçbir şey ödemez.',
                       [OnlineExamSettings.racePlayersFree, OnlineExamSettings.playerLimit],
                     ),
                     style: TextStyle(fontSize: 12.5, color: muted, height: 1.35),
@@ -666,7 +744,7 @@ class _RaceScreenState extends State<RaceScreen> {
             icon: _starting
                 ? const SizedBox.square(dimension: 18, child: CircularProgressIndicator(strokeWidth: 2, color: Colors.white))
                 : const Icon(Icons.wifi_tethering),
-            label: Text(tr('Yarışmayı aç, arkadaşlarını davet et'), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+            label: Text(tr('Yarışmayı aç, katılımcıları davet et'), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
           ),
           const SizedBox(height: 10),
           OutlinedButton.icon(
@@ -677,7 +755,7 @@ class _RaceScreenState extends State<RaceScreen> {
           ),
           const SizedBox(height: 8),
           Text(
-            tr('Arkadaşların bu cihazla aynı Wi-Fi ağında ya da senin telefonunun erişim noktasına (hotspot) bağlı olmalı.'),
+            tr('Katılanlar bu cihazla aynı Wi-Fi ağında ya da senin telefonunun erişim noktasına (hotspot) bağlı olmalı.'),
             textAlign: TextAlign.center,
             style: TextStyle(color: muted),
           ),
@@ -838,6 +916,8 @@ class _RaceScreenState extends State<RaceScreen> {
                 ),
               ],
             ],
+            const SizedBox(height: 8),
+            _archiveActions(s),
           ],
         ),
       ),
@@ -943,6 +1023,8 @@ class _RaceScreenState extends State<RaceScreen> {
               icon: const Icon(Icons.refresh_rounded),
               label: Text(tr('Yeni sorularla tekrar')),
             ),
+            const SizedBox(height: 12),
+            ConstrainedBox(constraints: const BoxConstraints(maxWidth: 420), child: _archiveActions(s)),
           ],
         ),
       ),

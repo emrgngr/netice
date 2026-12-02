@@ -47,7 +47,7 @@ enum ProFeature {
   similarAnswers('Benzer yanlış uyarısı', 'Aynı yanlışları yapan öğrenci çiftlerini yalnız öğretmene gösterir'),
   transferFile('Öğrenci devir dosyası', 'Yıl sonunda her öğrencinin bütün yılı tek PDF; yeni öğretmene devredilir'),
   aiQuestions('Nottan soru üretme', 'Yapay zekâ ders notunuzdan soru önerir · Pro\'da ayda 50, Pro + Yapay Zekâ\'da ayda 300 soru'),
-  studyRace('Arkadaşlarla büyük yarışma', 'Nottan hazırladığınız sorularla 300 kişiye kadar yarışma; ücretsiz sürümde 10 kişi'),
+  studyRace('Büyük yarışma', 'Nottan hazırladığınız sorularla 300 kişiye kadar yarışma; ücretsiz sürümde 10 kişi'),
   noAds('Pro\'da hiç reklam yok', 'Kendi tanıtımlarımız da gösterilmez. Ücretsiz sürümde de üçüncü taraf reklam yok.');
 
   final String _title;

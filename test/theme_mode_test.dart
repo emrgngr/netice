@@ -1,18 +1,77 @@
+// Gece/gündüz "Otomatik" seçeneği: uygulama cihazın açık/koyu ayarını izler,
+// ayar uygulama açıkken değişince de hemen geçer; Gündüz/Gece elle seçilince
+// cihaz ayarı yok sayılır; seçim yeniden açılışta korunur.
 import 'dart:io';
 
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:netice/core/store.dart';
+import 'package:netice/main.dart';
 
 void main() {
-  test('gece/gündüz seçimi kaydedilir ve geri yüklenir', () async {
-    final dir = Directory.systemTemp.createTempSync('tema');
+  late AppStore store;
+  late Directory dir;
+
+  Future<void> pumpApp(WidgetTester t, String mode, Brightness device) async {
+    dir = Directory.systemTemp.createTempSync('tema');
+    store = AppStore();
+    await t.runAsync(() => store.load(dir: dir));
+    store.onboardingDone = true;
+    store.ratePrompted = true;
+    store.themeMode = mode;
+    t.platformDispatcher.platformBrightnessTestValue = device;
+    addTearDown(t.platformDispatcher.clearPlatformBrightnessTestValue);
+    t.view.physicalSize = const Size(400, 860);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    await t.pumpWidget(NeticeApp(store: store, splash: false));
+    await t.pumpAndSettle();
+  }
+
+  Brightness shown(WidgetTester t) => Theme.of(t.element(find.byType(Scaffold).first)).brightness;
+
+  testWidgets('Otomatik: cihaz koyuysa gece, açıksa gündüz; açıkken değişince hemen geçer', (t) async {
+    await pumpApp(t, 'system', Brightness.dark);
+    expect(shown(t), Brightness.dark);
+    t.platformDispatcher.platformBrightnessTestValue = Brightness.light;
+    await t.pumpAndSettle();
+    expect(shown(t), Brightness.light);
+    t.platformDispatcher.platformBrightnessTestValue = Brightness.dark;
+    await t.pumpAndSettle();
+    expect(shown(t), Brightness.dark);
+  });
+
+  testWidgets('Otomatik: üst çubuk simgeleri temaya uyar', (t) async {
+    await pumpApp(t, 'system', Brightness.dark);
+    expect(SystemChrome.latestStyle?.statusBarIconBrightness, Brightness.light, reason: 'koyu zeminde açık simge');
+    t.platformDispatcher.platformBrightnessTestValue = Brightness.light;
+    await t.pumpAndSettle();
+    expect(SystemChrome.latestStyle?.statusBarIconBrightness, Brightness.dark, reason: 'açık zeminde koyu simge');
+  });
+
+  testWidgets('Gündüz ve Gece seçilince cihaz ayarı yok sayılır', (t) async {
+    await pumpApp(t, 'light', Brightness.dark);
+    expect(shown(t), Brightness.light);
+    store.setThemeMode('dark');
+    await t.pumpAndSettle();
+    t.platformDispatcher.platformBrightnessTestValue = Brightness.light;
+    await t.pumpAndSettle();
+    expect(shown(t), Brightness.dark);
+    store.setThemeMode('system');
+    await t.pumpAndSettle();
+    expect(shown(t), Brightness.light);
+  });
+
+  test('Otomatik seçimi yeniden açılışta korunur', () async {
+    final d = Directory.systemTemp.createTempSync('tema_kayit');
     final a = AppStore();
-    await a.load(dir: dir);
-    expect(a.themeMode, 'system');
-    a.setThemeMode('dark');
+    await a.load(dir: d);
+    a.themeMode = 'dark';
+    a.setThemeMode('system');
     await a.save();
     final b = AppStore();
-    await b.load(dir: dir);
-    expect(b.themeMode, 'dark');
+    await b.load(dir: d);
+    expect(b.themeMode, 'system');
   });
 }

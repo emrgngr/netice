@@ -131,6 +131,15 @@
     "Diferencias entre Gratis y Pro",
     "Planes y paquete para centros"
    ]
+  },
+  {
+   "no": 14,
+   "ad": "Iniciar concurso",
+   "simge": "race",
+   "ogrenecekler": [
+    "Crear un concurso con preguntas de los apuntes",
+    "Entrada con código QR, fuente al instante y clasificación en directo"
+   ]
   }
  ],
  "sahneler": [
@@ -142,8 +151,8 @@
   {
    "id": "harita",
    "tur": "harita",
-   "baslik": "Esta capacitación tiene 13 secciones",
-   "metin": "La capacitación tiene trece secciones. Cada sección explica una tarea y la muestra con pantallas reales e informes reales. En los ejemplos usaremos la clase nueve A del Liceo de Ejemplo Netice y su examen de Física. Si lo prefiere, puede ver solo la sección que necesite."
+   "baslik": "Esta capacitación tiene 14 secciones",
+   "metin": "La capacitación tiene catorce secciones. Cada sección explica una tarea y la muestra con pantallas reales e informes reales. En los ejemplos usaremos la clase nueve A del Liceo de Ejemplo Netice y su examen de Física. Si lo prefiere, puede ver solo la sección que necesite."
   },
   {
    "id": "b1",
@@ -1683,7 +1692,7 @@
    "id": "b13",
    "tur": "bolum",
    "bolum": 13,
-   "metin": "Último capítulo: Netice Pro."
+   "metin": "Capítulo trece: Netice Pro."
   },
   {
    "id": "pro",
@@ -1712,6 +1721,110 @@
    "ekran": "k_okul",
    "hedef": 1,
    "metin": "Si cinco o más docentes del mismo centro lo contratan juntos, Pro sale con descuento para cada uno. En la pantalla Paquete para centros y departamentos, ingrese los datos de su centro y el número de docentes, y solicite un presupuesto. Una vez aprobado, su centro recibe un código de la institución y cada docente lo ingresa en su propia app."
+  },
+  {
+   "id": "b14",
+   "tur": "bolum",
+   "bolum": 14,
+   "metin": "Último capítulo: Iniciar concurso. Reuniremos a sus alumnos o amigos en un concurso en directo con preguntas hechas a partir de sus apuntes."
+  },
+  {
+   "id": "y_giris",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "¿Dónde inicio un concurso?",
+   "adimlar": [
+    "Toque el trofeo en la Biblioteca",
+    "O el botón Iniciar concurso bajo una nota",
+    "También con las preguntas que seleccione"
+   ],
+   "ekran": "y_giris",
+   "hedef": 0,
+   "metin": "Cuando su banco tiene preguntas, aparece un trofeo en la esquina superior de la Biblioteca; tóquelo para iniciar un concurso. El botón Iniciar concurso bajo una nota usa solo las preguntas de esa nota, y también puede empezar solo con las preguntas que seleccione."
+  },
+  {
+   "id": "y_kurulum",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Elija las preguntas",
+   "adimlar": [
+    "Ponga un nombre al concurso",
+    "Elija notas, dificultad y tipo de pregunta",
+    "Indique cuántas preguntas"
+   ],
+   "ekran": "y_kurulum",
+   "hedef": 1,
+   "metin": "Primero ponga un nombre al concurso. Después elija de qué notas salen las preguntas, los niveles fácil, medio y difícil, y los tipos de pregunta. Se pueden mezclar opción múltiple, verdadero o falso, completar y preguntas abiertas. Netice reparte las preguntas de forma equilibrada entre los niveles elegidos."
+  },
+  {
+   "id": "y_ayarlar",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Ajustes del concurso",
+   "adimlar": [
+    "Respuesta al momento o al final",
+    "Clasificación en directo, mezcla y tiempo",
+    "Gratis 10 personas, Pro anual 300"
+   ],
+   "ekran": "y_ayarlar",
+   "hedef": 0,
+   "metin": "Elija si la respuesta correcta aparece justo después de cada respuesta o al terminar. Aquí también ajusta la clasificación en directo, la mezcla de preguntas y el tiempo. En la versión gratuita participan hasta diez personas y con Pro anual hasta trescientas. Los participantes no pagan nada."
+  },
+  {
+   "id": "y_davet",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Entrar con código QR",
+   "adimlar": [
+    "Los participantes escanean el QR",
+    "Escriben un apodo y entran",
+    "Sin aplicación ni internet"
+   ],
+   "ekran": "y_davet",
+   "hedef": 0,
+   "metin": "Al abrir el concurso aparecen un código QR y un código de sala. Sus alumnos o amigos escanean el código con la cámara del teléfono, escriben un apodo y entran, sin instalar nada. Basta con la misma Wi-Fi o el punto de acceso de su teléfono; no hace falta internet. Cuando todos estén listos, toque Iniciar el concurso."
+  },
+  {
+   "id": "y_cevap",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "La respuesta y su fuente",
+   "adimlar": [
+    "La opción correcta aparece al instante",
+    "La solución y la parte del apunte",
+    "Leer más en los apuntes"
+   ],
+   "ekran": "y_cevap",
+   "hedef": 0,
+   "metin": "Después de cada respuesta aparecen al instante la opción correcta y la solución. La gran diferencia: Netice muestra en qué parte del apunte está la respuesta y cita esa frase. Toque Leer más en los apuntes para ver el párrafo completo. Así, un error se convierte enseguida en aprendizaje."
+  },
+  {
+   "id": "y_siralama",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Clasificación en directo",
+   "adimlar": [
+    "Vea al momento quién acierta más",
+    "En empate gana el más rápido",
+    "Si quiere, juegue usted también"
+   ],
+   "ekran": "y_siralama",
+   "hedef": 0,
+   "metin": "En la pantalla de quien organiza aparece una clasificación en directo. Cuántas preguntas ha respondido y acertado cada uno se actualiza al instante; en caso de empate va delante el más rápido. Los participantes ven en su teléfono los diez primeros y su propio puesto. Si quiere, toque Yo también juego y participe."
+  },
+  {
+   "id": "y_sonuc",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Resultado y repaso",
+   "adimlar": [
+    "Puesto, aciertos y tiempo",
+    "Repaso pregunta por pregunta",
+    "Preguntas guardadas con respuestas"
+   ],
+   "ekran": "y_sonuc",
+   "hedef": 0,
+   "metin": "Al terminar, cada uno ve su puesto, sus aciertos y errores y su tiempo. Cada pregunta se puede repasar con su fuente. Las preguntas se guardan en Biblioteca › Cuadernillos con la clave de respuestas y las fuentes; con Imprimir las preguntas con respuestas obtiene la copia impresa. Si no hay con quién jugar, elija Estudiar solo y resuelva las mismas preguntas por su cuenta."
   },
   {
    "id": "kapanis",

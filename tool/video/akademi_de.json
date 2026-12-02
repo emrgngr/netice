@@ -131,6 +131,15 @@
     "Unterschied zwischen Kostenlos und Pro",
     "Pläne und Schulpaket"
    ]
+  },
+  {
+   "no": 14,
+   "ad": "Quiz starten",
+   "simge": "race",
+   "ogrenecekler": [
+    "Ein Quiz mit Fragen aus den Notizen anlegen",
+    "Beitritt per QR-Code, sofortige Quelle und Live-Rangliste"
+   ]
   }
  ],
  "sahneler": [
@@ -142,8 +151,8 @@
   {
    "id": "harita",
    "tur": "harita",
-   "baslik": "Diese Schulung hat 13 Kapitel",
-   "metin": "Die Schulung besteht aus dreizehn Kapiteln. Jedes Kapitel erklärt eine Aufgabe und zeigt echte Bildschirme und echte Berichte. In den Beispielen verwenden wir die Klasse neun A des Netice Beispiel-Gymnasiums und eine Physikprüfung. Sie können auch nur das Kapitel ansehen, das Sie gerade brauchen."
+   "baslik": "Diese Schulung hat 14 Kapitel",
+   "metin": "Die Schulung besteht aus vierzehn Kapiteln. Jedes Kapitel erklärt eine Aufgabe und zeigt echte Bildschirme und echte Berichte. In den Beispielen verwenden wir die Klasse neun A des Netice Beispiel-Gymnasiums und eine Physikprüfung. Sie können auch nur das Kapitel ansehen, das Sie gerade brauchen."
   },
   {
    "id": "b1",
@@ -1683,7 +1692,7 @@
    "id": "b13",
    "tur": "bolum",
    "bolum": 13,
-   "metin": "Letztes Kapitel: Netice Pro."
+   "metin": "Kapitel dreizehn: Netice Pro."
   },
   {
    "id": "pro",
@@ -1712,6 +1721,110 @@
    "ekran": "k_okul",
    "hedef": 1,
    "metin": "Wenn fünf oder mehr Lehrkräfte derselben Schule gemeinsam kaufen, bekommt jede Lehrkraft Pro günstiger. Geben Sie im Bildschirm Schul- und Fachgruppenpaket die Angaben Ihrer Schule und die Zahl der Lehrkräfte ein und fordern Sie ein Angebot an. Nach der Bestätigung erhält Ihre Schule einen Einrichtungscode. Jede Lehrkraft gibt diesen Code in ihrer eigenen App ein."
+  },
+  {
+   "id": "b14",
+   "tur": "bolum",
+   "bolum": 14,
+   "metin": "Letztes Kapitel: Quiz starten. Mit Fragen aus Ihren Unterrichtsnotizen bringen wir Ihre Schüler oder Freunde in einem Live-Quiz zusammen."
+  },
+  {
+   "id": "y_giris",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Wo starte ich ein Quiz?",
+   "adimlar": [
+    "In der Bibliothek auf das Pokalsymbol tippen",
+    "Oder auf Quiz starten unter einer Notiz",
+    "Auch mit ausgewählten Fragen möglich"
+   ],
+   "ekran": "y_giris",
+   "hedef": 0,
+   "metin": "Sobald Ihre Fragenbank Fragen enthält, erscheint oben in der Bibliothek ein Pokalsymbol; damit starten Sie ein Quiz. Die Schaltfläche Quiz starten unter einer Notiz verwendet nur deren Fragen, und Sie können auch nur mit ausgewählten Fragen beginnen."
+  },
+  {
+   "id": "y_kurulum",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Fragen auswählen",
+   "adimlar": [
+    "Dem Quiz einen Namen geben",
+    "Notizen, Schwierigkeit und Fragetyp wählen",
+    "Anzahl der Fragen festlegen"
+   ],
+   "ekran": "y_kurulum",
+   "hedef": 1,
+   "metin": "Geben Sie dem Quiz zuerst einen Namen. Wählen Sie dann die Notizen, die Stufen leicht, mittel und schwer sowie die Fragetypen. Multiple Choice, Richtig oder Falsch, Lückentext und offene Fragen lassen sich mischen. Netice verteilt die Fragen ausgewogen auf die gewählten Stufen."
+  },
+  {
+   "id": "y_ayarlar",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Quiz-Einstellungen",
+   "adimlar": [
+    "Antwort sofort oder am Ende zeigen",
+    "Live-Rangliste, Mischen und Zeit",
+    "Kostenlos 10 Personen, Jahres-Pro 300"
+   ],
+   "ekran": "y_ayarlar",
+   "hedef": 0,
+   "metin": "Legen Sie fest, ob die richtige Antwort direkt nach jeder Antwort oder erst am Ende erscheint. Auch die Live-Rangliste, das Mischen der Fragen und die Zeit stellen Sie hier ein. In der kostenlosen Version spielen bis zu zehn Personen, mit dem Jahres-Pro bis zu dreihundert. Die Teilnehmenden zahlen nichts."
+  },
+  {
+   "id": "y_davet",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Beitritt per QR-Code",
+   "adimlar": [
+    "Teilnehmende scannen den QR-Code",
+    "Spitzname eingeben und beitreten",
+    "Keine App, kein Internet nötig"
+   ],
+   "ekran": "y_davet",
+   "hedef": 0,
+   "metin": "Wenn Sie das Quiz öffnen, erscheinen ein QR-Code und ein Raumcode. Ihre Schüler oder Freunde scannen den Code mit der Handykamera, geben einen Spitznamen ein und sind dabei, ganz ohne App. Dasselbe WLAN oder der Hotspot Ihres Handys genügt, Internet ist nicht nötig. Sind alle bereit, tippen Sie auf Quiz starten."
+  },
+  {
+   "id": "y_cevap",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Antwort und Quelle",
+   "adimlar": [
+    "Die richtige Antwort erscheint sofort",
+    "Lösung und passende Stelle der Notiz",
+    "In den Notizen weiterlesen"
+   ],
+   "ekran": "y_cevap",
+   "hedef": 0,
+   "metin": "Nach jeder Antwort erscheinen sofort die richtige Antwort und die Lösung. Der eigentliche Unterschied: Netice zeigt, in welchem Abschnitt der Notiz die Antwort steht, und zitiert den Satz. Mit In den Notizen weiterlesen sehen Sie den ganzen Absatz. So wird ein Fehler sofort zum Lernmoment."
+  },
+  {
+   "id": "y_siralama",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Live-Rangliste",
+   "adimlar": [
+    "Sofort sehen, wer wie viele richtig hat",
+    "Bei Gleichstand liegt der Schnellere vorn",
+    "Auf Wunsch selbst mitspielen"
+   ],
+   "ekran": "y_siralama",
+   "hedef": 0,
+   "metin": "Auf dem Bildschirm des Gastgebers erscheint eine Live-Rangliste. Wie viele Fragen jemand beantwortet und richtig hat, wird sofort aktualisiert; bei Gleichstand liegt der Schnellere vorn. Die Teilnehmenden sehen auf ihrem Handy die ersten zehn und ihren eigenen Platz. Mit Ich spiele auch mit können Sie selbst teilnehmen."
+  },
+  {
+   "id": "y_sonuc",
+   "tur": "ekran",
+   "bolum": 14,
+   "baslik": "Ergebnis und Wiederholung",
+   "adimlar": [
+    "Platz, richtige Antworten und Zeit",
+    "Frage für Frage durchgehen",
+    "Fragen mit Lösungen gespeichert"
+   ],
+   "ekran": "y_sonuc",
+   "hedef": 0,
+   "metin": "Am Ende sieht jeder seinen Platz, die Zahl der richtigen und falschen Antworten und seine Zeit. Jede Frage lässt sich mit ihrer Quelle noch einmal ansehen. Die Fragen werden mit Lösungsschlüssel und Quellen unter Bibliothek › Hefte gespeichert; mit Fragen mit Lösungen drucken erhalten Sie einen Ausdruck. Ist niemand zum Mitspielen da, lösen Sie mit Allein lernen dieselben Fragen für sich."
   },
   {
    "id": "kapanis",

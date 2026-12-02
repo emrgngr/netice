@@ -1,4 +1,4 @@
-// "Çalış ve arkadaşlarınla yarış" önizlemesi (öğrenci yarışması):
+// "Yarışma başlat" önizlemesi (öğrenci ve öğretmen yarışması):
 //   flutter test tool/yarisma_onizleme_test.dart
 // Görüntüler build/screenshots/yarisma/ altına yazılır.
 import 'dart:io';

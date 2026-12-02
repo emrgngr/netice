@@ -12,13 +12,16 @@ void main() {
     expect(VideoGuide.urlFor('tr', null, false), endsWith('/rehber_tr.mp4'));
     expect(VideoGuide.urlFor('tr', 'scan', false), endsWith('/kilavuz_scan_tr.mp4'));
     expect(VideoGuide.urlFor('tr', VideoGuide.promo, false), endsWith('/egitim_tr_dikey.mp4'));
-    expect(VideoOffline.all(wide: false).length, VideoGuide.sections.length + 2);
+    expect(VideoOffline.all(wide: false).length, VideoGuide.sections.length + 3);
+    // Yarışma başlat (Akademi 14. bölüm) telefonda da listelenir.
+    expect(items.any((i) => i.section == VideoGuide.akademiPart(14)), isTrue);
+    expect(VideoGuide.urlFor('tr', VideoGuide.akademiPart(14), false), endsWith('/netice-akademi/akademi_tr_14.mp4'));
   });
 
-  test('bilgisayar: Akademi tamamı ve 13 bölümü, yatay videolar', () {
+  test('bilgisayar: Akademi tamamı ve 14 bölümü, yatay videolar', () {
     final items = videoItems(wide: true);
     expect(items.first.section, VideoGuide.akademiFull);
-    for (var n = 1; n <= 13; n++) {
+    for (var n = 1; n <= 14; n++) {
       expect(items.any((i) => i.section == VideoGuide.akademiPart(n)), isTrue);
     }
     expect(VideoGuide.urlFor('tr', VideoGuide.akademiFull), endsWith('/netice-akademi/Netice_Akademi_tr.mp4'));
@@ -30,7 +33,7 @@ void main() {
     expect(VideoGuide.urlFor('tr', null, true), endsWith('/site-videolari/tr_bilgisayar.mp4'));
     expect(VideoGuide.urlFor('tr', VideoGuide.promo, true), endsWith('/egitim-videolari/egitim_tr.mp4'));
     for (final l in VideoGuide.languages) {
-      expect(akademiChapterNames[l]?.length, 13, reason: l);
+      expect(akademiChapterNames[l]?.length, 14, reason: l);
     }
   });
 
@@ -38,6 +41,6 @@ void main() {
     expect(VideoOffline.packageUrl('tr', wide: true), endsWith('/netice-akademi/bilgisayar_paket_tr.zip'));
     expect(VideoOffline.packageUrl('tr', wide: false), endsWith('/rehber-videolari/rehber_paket_tr.zip'));
     final names = [for (final s in VideoOffline.all(wide: true)) VideoGuide.urlFor('tr', s, true).split('/').last];
-    expect(names, containsAll(['tr_bilgisayar.mp4', 'egitim_tr.mp4', 'akademi_tr_01.mp4', 'akademi_tr_13.mp4']));
+    expect(names, containsAll(['tr_bilgisayar.mp4', 'egitim_tr.mp4', 'akademi_tr_01.mp4', 'akademi_tr_13.mp4', 'akademi_tr_14.mp4']));
   });
 }
