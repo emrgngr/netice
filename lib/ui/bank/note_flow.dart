@@ -166,7 +166,7 @@ class _NoteFlowCardState extends State<NoteFlowCard> {
               child: OutlinedButton.icon(
                 onPressed: () => RaceScreen.open(context, questionIds: [for (final q in qs) q.id], title: note.displayTitle),
                 icon: const Icon(Icons.emoji_events_outlined),
-                label: Text(tr('Çalış ve arkadaşlarınla yarış')),
+                label: Text(tr('Yarışma başlat')),
               ),
             ),
           ),
@@ -275,7 +275,7 @@ class NoteQuestionsScreen extends StatelessWidget {
             appBar: AppBar(title: Text(n?.displayTitle ?? tr('Sorular')), actions: [
               if (qs.isNotEmpty)
                 IconButton(
-                  tooltip: tr('Çalış ve arkadaşlarınla yarış'),
+                  tooltip: tr('Yarışma başlat'),
                   onPressed: () => RaceScreen.open(context, questionIds: [for (final q in qs) q.id], title: n?.displayTitle ?? ''),
                   icon: const Icon(Icons.emoji_events_outlined),
                 ),
