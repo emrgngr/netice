@@ -414,14 +414,30 @@ class OmrReader {
       for (var q = 0; q < math.min(layout.questionCount, 12); q++) (layout.answerBubble(q, 1), layout.bubbleR),
       for (var d = 0; d < layout.digits; d++) (layout.studentBubble(d, 5), layout.numberR),
     ];
+    // Çember ince bir çizgidir: düşük çözünürlüklü ya da sıkıştırılıp
+    // düzeltilmiş taramada köşe merkezindeki bir iki piksellik kayma tek
+    // noktayı çizginin dışına düşürür. Bu yüzden her yönde dar bir bant
+    // taranır, en koyu değer alınır (boşluk da aynı biçimde ölçülür).
+    int darkest(Pt c, double cs, double sn, List<double> radii) {
+      var v = 255;
+      for (final k in radii) {
+        final p = hom.map(Pt(c.x + k * cs, c.y + k * sn));
+        if (!_inside(image, p)) return -1;
+        final g = image.at(p.x.round(), p.y.round());
+        if (g < v) v = g;
+      }
+      return v;
+    }
+
     for (final (c, r) in pts) {
+      final ringR = [r * 0.88, r, r * 1.12], gapR = [r * 1.26, r * 1.33, r * 1.4];
       for (var a = 0; a < 12; a++) {
         final ang = a * math.pi / 6;
-        final pr = hom.map(Pt(c.x + r * math.cos(ang), c.y + r * math.sin(ang)));
-        final pg = hom.map(Pt(c.x + r * 1.33 * math.cos(ang), c.y + r * 1.33 * math.sin(ang)));
-        if (!_inside(image, pr) || !_inside(image, pg)) return double.negativeInfinity;
-        ring += image.at(pr.x.round(), pr.y.round());
-        gap += image.at(pg.x.round(), pg.y.round());
+        final cs = math.cos(ang), sn = math.sin(ang);
+        final pr = darkest(c, cs, sn, ringR), pg = darkest(c, cs, sn, gapR);
+        if (pr < 0 || pg < 0) return double.negativeInfinity;
+        ring += pr;
+        gap += pg;
         n++;
       }
     }
