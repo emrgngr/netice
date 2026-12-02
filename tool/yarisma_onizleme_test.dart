@@ -247,6 +247,13 @@ void main() {
 
       debugDefaultTargetPlatformOverride = TargetPlatform.windows;
       await shot(tester, app(RaceScreen(questionIds: ids, title: 'Biyoloji · Hücre ve organeller'), dark), desk, 'yarisma/4_masaustu_kurulum$n');
+      // Ücretsiz sürüm: 10 kişi sınırı, büyük sayılarda PRO etiketi.
+      AppStore.proFreeOnThisPlatform = false;
+      final trial = store.trialStart;
+      store.trialStart = DateTime.now().subtract(const Duration(days: 60));
+      await shot(tester, app(RaceScreen(questionIds: ids, title: 'Biyoloji · Hücre ve organeller'), dark), desk, 'yarisma/4b_masaustu_kurulum_ucretsiz$n');
+      AppStore.proFreeOnThisPlatform = true;
+      store.trialStart = trial;
       now = DateTime(2026, 12, 2, 20, 0);
       await shot(tester, app(RaceScreen(questionIds: ids, debugSession: race(started: false), debugUrl: 'http://192.168.43.1:47830'), dark), desk,
           'yarisma/5_masaustu_bekleme$n');
