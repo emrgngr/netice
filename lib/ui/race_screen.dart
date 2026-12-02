@@ -8,8 +8,11 @@ import '../bank/bank_store.dart';
 import '../bank/online_items.dart';
 import '../core/online_exam.dart';
 import '../core/online_exam_server.dart';
+import '../core/pro.dart' show ProFeature;
 import '../l10n/l10n.dart';
+import '../main.dart' show StoreScope;
 import 'ad_slot.dart' show AdQr;
+import 'pro_screen.dart' show ProBadge, requirePro;
 import 'service_cards.dart' show RoundedPanel;
 import 'theme.dart';
 import 'widgets.dart';
@@ -136,6 +139,14 @@ class _RaceScreenState extends State<RaceScreen> {
     return out;
   }
 
+  /// Ücretsiz sürümde yarışmaya en çok [OnlineExamSettings.racePlayersFree]
+  /// kişi katılır; yıllık Pro ile [OnlineExamSettings.playerLimit] kişiye
+  /// kadar. Katılanlar hiçbir şey ödemez, sınır yalnız yarışmayı kuranda.
+  bool get _free => !(context.getInheritedWidgetOfExactType<StoreScope>()?.notifier?.isPro ?? false);
+  OnlineExamSettings get _effective => _free && _settings.maxPlayers > OnlineExamSettings.racePlayersFree
+      ? _settings.copyWith(maxPlayers: OnlineExamSettings.racePlayersFree)
+      : _settings;
+
   Future<void> _open({required bool solo}) async {
     final qs = _pick();
     if (qs.isEmpty) return;
@@ -149,7 +160,7 @@ class _RaceScreenState extends State<RaceScreen> {
       students: const [],
       items: items,
       race: true,
-      settings: solo ? _settings.copyWith(leaderboard: false, maxPlayers: 2) : _settings,
+      settings: solo ? _settings.copyWith(leaderboard: false, maxPlayers: 2) : _effective,
     );
     OnlineExamServer? server;
     if (!solo) {
@@ -319,6 +330,8 @@ class _RaceScreenState extends State<RaceScreen> {
     final all = _all;
     final pool = _pool;
     final st = _settings;
+    context.dependOnInheritedWidgetOfExactType<StoreScope>();
+    final free = _free;
     final noteIds = <String, int>{};
     for (final q in all) {
       noteIds[q.noteId ?? ''] = (noteIds[q.noteId ?? ''] ?? 0) + 1;
@@ -411,7 +424,7 @@ class _RaceScreenState extends State<RaceScreen> {
                   children: [
                     _pill(Icons.help_outline, tr('{0} soru', [picked])),
                     _pill(Icons.menu_book_outlined, tr('{0} soruda kaynak', [withSource])),
-                    _pill(Icons.groups_2_outlined, tr('En çok {0} kişi', [st.maxPlayers])),
+                    _pill(Icons.groups_2_outlined, tr('En çok {0} kişi', [_effective.maxPlayers])),
                   ],
                 ),
               ],
@@ -583,13 +596,39 @@ class _RaceScreenState extends State<RaceScreen> {
                 const SizedBox(height: 14),
                 Text(tr('En çok kaç kişi katılsın?'), style: const TextStyle(fontWeight: FontWeight.w600)),
                 const SizedBox(height: 8),
-                chips<int>(
-                  [
-                    for (final n in const [5, 10, 20, 30, 40, 50, 100, 200, 300]) (n, '$n'),
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 8,
+                  children: [
+                    for (final n in const [5, 10, 20, 30, 40, 50, 100, 200, 300])
+                      ChoiceChip(
+                        label: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text('$n'),
+                            if (free && n > OnlineExamSettings.racePlayersFree) ...[const SizedBox(width: 6), const ProBadge()],
+                          ],
+                        ),
+                        selected: n == _effective.maxPlayers,
+                        onSelected: (_) async {
+                          if (free && n > OnlineExamSettings.racePlayersFree) {
+                            if (!await requirePro(context, ProFeature.studyRace) || !mounted) return;
+                          }
+                          setState(() => _settings = _settings.copyWith(maxPlayers: n));
+                        },
+                      ),
                   ],
-                  st.maxPlayers,
-                  (v) => _settings = st.copyWith(maxPlayers: v),
                 ),
+                if (free) ...[
+                  const SizedBox(height: 8),
+                  Text(
+                    tr(
+                      'Ücretsiz sürümde {0} kişiye kadar. Yıllık Pro ile {1} kişiye kadar yarışabilirsiniz; katılan arkadaşlarınız hiçbir şey ödemez.',
+                      [OnlineExamSettings.racePlayersFree, OnlineExamSettings.playerLimit],
+                    ),
+                    style: TextStyle(fontSize: 12.5, color: muted, height: 1.35),
+                  ),
+                ],
               ],
             ),
           ),

@@ -244,6 +244,15 @@ void main() {
       );
     }
 
+    test('ücretsiz sürüm sınırı: 10 kişi dolunca 11. katılamaz', () {
+      expect(OnlineExamSettings.racePlayersFree, 10);
+      final s = race(max: OnlineExamSettings.racePlayersFree);
+      for (var i = 0; i < 10; i++) {
+        expect(s.join(code: '777777', number: '', device: 'd$i', name: 'Oyuncu $i').error, isNull);
+      }
+      expect(s.join(code: '777777', number: '', device: 'd10', name: 'Oyuncu 10').error, 'full');
+    });
+
     test('takma adla giriş, aynı ad başka cihazda olmaz, sınır', () {
       final s = race(max: 2);
       expect(s.join(code: '777777', number: '', device: 'a', name: ' x ').error, 'nick');

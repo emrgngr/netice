@@ -112,6 +112,9 @@ class OnlineExamSettings {
   /// Yarışmaya girebilecek en çok kişi.
   static const playerLimit = 300;
 
+  /// Ücretsiz sürümde yarışmaya katılabilecek en çok kişi (kurucu dahil).
+  static const racePlayersFree = 10;
+
   const OnlineExamSettings({
     this.minutes = 40,
     this.shuffleQuestions = true,
