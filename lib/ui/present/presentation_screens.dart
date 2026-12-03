@@ -722,11 +722,12 @@ class _DeckEditorScreenState extends State<DeckEditorScreen> {
       listenable: _bank,
       builder: (context, _) {
         final d = deck;
-        if (d == null)
+        if (d == null) {
           return Scaffold(
             appBar: AppBar(),
             body: Center(child: Text(tr('Sunum bulunamadı.'))),
           );
+        }
         final wide = MediaQuery.sizeOf(context).width >= 900;
         _sel = _sel.clamp(0, d.slides.length - 1);
         final vis = d.visible;

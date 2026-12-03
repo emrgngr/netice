@@ -209,7 +209,7 @@ void main() {
             ),
           ),
         ),
-        const Size(2048, 1080),
+        const Size(2048, 1160),
         '0_tum_sablonlar',
       );
     }
