@@ -50,6 +50,13 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.15', [
+        ReleaseItem(tr('Ders sunumu: notlarınızdan hap bilgi, özet, anlatım ya da tekrar sunumu; yapay zekâ ile ya da internetsiz, başlıklardan.')),
+        ReleaseItem(tr('20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.')),
+        ReleaseItem(tr('Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.')),
+        ReleaseItem(tr('Pro\'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.')),
+        ReleaseItem(tr('Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, "Tüm verileri sil"in logoları silmemesi.')),
+      ]),
       ReleaseNote('1.0.14', [
         ReleaseItem(tr('Ekrandan sınav (kâğıtsız): öğrenciler sınavı aynı Wi-Fi\'da telefon ya da tabletten çözer; sonuçlar kâğıt sınavlarla aynı raporlarda.')),
         ReleaseItem(tr('Yarışma başlat: ders notlarından hazırlanan sorularla sınıfta canlı yarışma; her cevaptan sonra çözüm ve nottaki kaynak.')),
