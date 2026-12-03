@@ -83,7 +83,9 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: saturate(1.4) blur(12px);
   border-bottom: 1px solid var(--line);
 }
-.nav .wrap { display: flex; align-items: center; gap: 20px; min-height: 66px; max-width: 1440px; }
+.nav .wrap { display: flex; align-items: center; gap: 20px; min-height: 66px;
+  /* Sayfa genişliğinde (logo ile menü arasında gereksiz boşluk olmaz); uzun dillerde menü sığsın diye gerektiği kadar genişler. */
+  width: max-content; min-width: min(var(--max), 100%); max-width: 100%; box-sizing: border-box; }
 .nav .brand { flex-shrink: 0; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.25rem; letter-spacing: -.02em; }
 .brand img { width: 34px; height: 34px; border-radius: 9px; }
