@@ -6,7 +6,7 @@ import '../l10n/l10n.dart';
 /// platformlardan (Google Play, Android, Windows…) söz edilmez (Apple 2.3.10).
 bool get applePlatform => Platform.isIOS || Platform.isMacOS;
 /// Uygulama sürümü (pubspec.yaml ile aynı tutulur).
-const appVersion = '1.0.13';
+const appVersion = '1.0.14';
 
 /// Geliştirici iletişim adresi. Mağazaya çıkmadan önce doldurulmalı; boşsa
 /// metinlerde iletişim satırı gösterilmez.
