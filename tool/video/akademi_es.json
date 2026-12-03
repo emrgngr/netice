@@ -1,7 +1,7 @@
 {
  "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
  "ad": "Netice Akademi",
- "alt_baslik": "Formación de uso de principio a fin",
+ "alt_baslik": "Capacitación completa de uso",
  "bolumler": [
   {
    "no": 1,
@@ -18,18 +18,18 @@
    "ad": "Clases y alumnos",
    "simge": "classes",
    "ogrenecekler": [
-    "Importar desde una lista de Excel, e-Okul o PDF",
-    "Añadir alumnos uno por uno",
+    "Importar desde Excel, e-Okul o una lista en PDF",
+    "Agregar alumnos uno por uno",
     "La importancia del número escolar"
    ]
   },
   {
    "no": 3,
-   "ad": "Crear un examen",
+   "ad": "Crear examen",
    "simge": "exam",
    "ogrenecekler": [
     "Nuevo examen y clave de respuestas",
-    "Puntuación y penalización por errores",
+    "Puntuación y descuento por errores",
     "Preguntas abiertas y tipos de cuadernillo"
    ]
   },
@@ -38,17 +38,17 @@
    "ad": "Banco de preguntas y cuadernillos",
    "simge": "library",
    "ogrenecekler": [
-    "Escribir preguntas, recortarlas de una página y organizarlas en carpetas",
-    "Preguntas con IA a partir de apuntes de clase",
+    "Escribir preguntas, recortarlas de una página, organizarlas en carpetas",
+    "Preguntas con IA desde sus apuntes",
     "Cuadernillo con portada y clave de respuestas"
    ]
   },
   {
    "no": 5,
-   "ad": "Imprimir hojas",
+   "ad": "Imprimir las hojas",
    "simge": "print",
    "ogrenecekler": [
-    "Hoja de respuestas con nombre y en lote",
+    "Hoja de respuestas con nombre y masiva",
     "Hoja de quiz corto",
     "Registrar la hoja de una editorial"
    ]
@@ -85,7 +85,7 @@
   },
   {
    "no": 9,
-   "ad": "Análisis de clase y de centro",
+   "ad": "Análisis de la clase y del centro",
    "simge": "compare",
    "ogrenecekler": [
     "Comparar grupos",
@@ -100,27 +100,27 @@
    "ogrenecekler": [
     "Hoja de notas de fin de trimestre",
     "Informe de objetivos del trimestre",
-    "Seguimiento de objetivos y expediente de traspaso"
+    "Seguimiento de objetivos y archivo de traspaso"
    ]
   },
   {
    "no": 11,
-   "ad": "Infantil para primaria",
+   "ad": "Pensado para niños de primaria",
    "simge": "booklet",
    "ogrenecekler": [
-    "Cuadernillo y tarjeta de respuestas a color",
-    "Boletín infantil e informe de grupo",
-    "Certificado de logro"
+    "Cuadernillo a color y tarjeta de respuestas",
+    "Boletín infantil e informe de la clase",
+    "Diploma de rendimiento"
    ]
   },
   {
    "no": 12,
-   "ad": "Tu computadora y tus datos",
+   "ad": "La computadora y tus datos",
    "simge": "data",
    "ogrenecekler": [
     "Programa para Windows y Mac",
     "Copia de seguridad, tipografía y música",
-    "Borrado, corrección y privacidad"
+    "Eliminar, corregir y privacidad"
    ]
   },
   {
@@ -137,8 +137,8 @@
    "ad": "Iniciar concurso",
    "simge": "race",
    "ogrenecekler": [
-    "Crear un concurso con preguntas de los apuntes",
-    "Entrada con código QR, fuente al instante y clasificación en directo"
+    "Crear un concurso con preguntas de tus notas",
+    "Participación con código QR, fuente al instante y ranking en vivo"
    ]
   }
  ],
@@ -151,8 +151,8 @@
   {
    "id": "harita",
    "tur": "harita",
-   "baslik": "Esta capacitación tiene 14 secciones",
-   "metin": "La capacitación tiene catorce secciones. Cada sección explica una tarea y la muestra con pantallas reales e informes reales. En los ejemplos usaremos la clase nueve A del Liceo de Ejemplo Netice y su examen de Física. Si lo prefiere, puede ver solo la sección que necesite."
+   "baslik": "Esta capacitación tiene 14 capítulos",
+   "metin": "La capacitación tiene catorce capítulos. Cada capítulo explica una tarea y la muestra con pantallas reales e informes reales. En los ejemplos usaremos la clase 9-A del Liceo de Ejemplo Netice y su examen de Física. Si quiere, puede ver solo el capítulo que necesita."
   },
   {
    "id": "b1",
@@ -1726,35 +1726,35 @@
    "id": "b14",
    "tur": "bolum",
    "bolum": 14,
-   "metin": "Último capítulo: Iniciar concurso. Reuniremos a sus alumnos o amigos en un concurso en directo con preguntas hechas a partir de sus apuntes."
+   "metin": "Último capítulo: Iniciar concurso. Reuniremos a sus alumnos o amigos en un concurso en vivo con preguntas creadas a partir de sus apuntes."
   },
   {
    "id": "y_giris",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "¿Dónde inicio un concurso?",
+   "baslik": "¿Desde dónde inicio el concurso?",
    "adimlar": [
-    "Toque el trofeo en la Biblioteca",
-    "O el botón Iniciar concurso bajo una nota",
-    "También con las preguntas que seleccione"
+    "Toque el ícono de trofeo en la Biblioteca",
+    "O el botón Iniciar concurso debajo del apunte",
+    "También puede empezar con las preguntas que seleccione"
    ],
    "ekran": "y_giris",
    "hedef": 0,
-   "metin": "Cuando su banco tiene preguntas, aparece un trofeo en la esquina superior de la Biblioteca; tóquelo para iniciar un concurso. El botón Iniciar concurso bajo una nota usa solo las preguntas de esa nota, y también puede empezar solo con las preguntas que seleccione."
+   "metin": "Si tiene preguntas en su banco de preguntas, verá un ícono de trofeo en la esquina superior de la Biblioteca; tóquelo para iniciar un concurso. Con el botón Iniciar concurso debajo de un apunte, usa solo las preguntas de ese apunte. También puede usar solo las preguntas que seleccione."
   },
   {
    "id": "y_kurulum",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Elija las preguntas",
+   "baslik": "Seleccione las preguntas",
    "adimlar": [
-    "Ponga un nombre al concurso",
-    "Elija notas, dificultad y tipo de pregunta",
-    "Indique cuántas preguntas"
+    "Póngale un nombre al concurso",
+    "Elija apuntes, dificultad y tipo de pregunta",
+    "Defina cuántas preguntas habrá"
    ],
    "ekran": "y_kurulum",
    "hedef": 1,
-   "metin": "Primero ponga un nombre al concurso. Después elija de qué notas salen las preguntas, los niveles fácil, medio y difícil, y los tipos de pregunta. Se pueden mezclar opción múltiple, verdadero o falso, completar y preguntas abiertas. Netice reparte las preguntas de forma equilibrada entre los niveles elegidos."
+   "metin": "Primero, póngale un nombre al concurso. Luego elija de qué apuntes tomará las preguntas, los niveles fácil, medio y difícil, y los tipos de pregunta. Puede combinar opción múltiple, verdadero o falso, completar espacios y preguntas abiertas. Netice reparte las preguntas de forma equilibrada entre las dificultades que elija."
   },
   {
    "id": "y_ayarlar",
@@ -1762,27 +1762,27 @@
    "bolum": 14,
    "baslik": "Ajustes del concurso",
    "adimlar": [
-    "Respuesta al momento o al final",
-    "Clasificación en directo, mezcla y tiempo",
-    "Gratis 10 personas, Pro anual 300"
+    "Respuesta correcta al momento o al final",
+    "Clasificación en vivo, orden aleatorio y tiempo",
+    "Gratis 10 personas, con Pro anual 300"
    ],
    "ekran": "y_ayarlar",
    "hedef": 0,
-   "metin": "Elija si la respuesta correcta aparece justo después de cada respuesta o al terminar. Aquí también ajusta la clasificación en directo, la mezcla de preguntas y el tiempo. En la versión gratuita participan hasta diez personas y con Pro anual hasta trescientas. Los participantes no pagan nada."
+   "metin": "Elija si la respuesta correcta aparece justo después de cada respuesta o al terminar el concurso. Aquí también ajusta la clasificación en vivo, el orden aleatorio de las preguntas y el tiempo. En la versión gratuita pueden participar hasta diez personas; con Pro anual, hasta trescientas. Los participantes no pagan nada."
   },
   {
    "id": "y_davet",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Entrar con código QR",
+   "baslik": "Participación con código QR",
    "adimlar": [
-    "Los participantes escanean el QR",
-    "Escriben un apodo y entran",
+    "Los participantes escanean el código QR",
+    "Escriben su apodo y entran",
     "Sin aplicación ni internet"
    ],
    "ekran": "y_davet",
    "hedef": 0,
-   "metin": "Al abrir el concurso aparecen un código QR y un código de sala. Sus alumnos o amigos escanean el código con la cámara del teléfono, escriben un apodo y entran, sin instalar nada. Basta con la misma Wi-Fi o el punto de acceso de su teléfono; no hace falta internet. Cuando todos estén listos, toque Iniciar el concurso."
+   "metin": "Al abrir el concurso, aparecen en pantalla un código QR y un código de sala. Sus alumnos o amigos escanean el código QR con la cámara del teléfono, escriben su apodo y entran; no necesitan instalar ninguna aplicación. Basta con la misma red Wi-Fi o el punto de acceso de su teléfono; no hace falta internet. Cuando todos estén listos, toque Iniciar el concurso."
   },
   {
    "id": "y_cevap",
@@ -1791,26 +1791,26 @@
    "baslik": "La respuesta y su fuente",
    "adimlar": [
     "La opción correcta aparece al instante",
-    "La solución y la parte del apunte",
-    "Leer más en los apuntes"
+    "Solución y la parte del apunte",
+    "Lea más en los apuntes"
    ],
    "ekran": "y_cevap",
    "hedef": 0,
-   "metin": "Después de cada respuesta aparecen al instante la opción correcta y la solución. La gran diferencia: Netice muestra en qué parte del apunte está la respuesta y cita esa frase. Toque Leer más en los apuntes para ver el párrafo completo. Así, un error se convierte enseguida en aprendizaje."
+   "metin": "Después de cada respuesta, se ven al instante la opción correcta y la solución. La gran diferencia es esta: Netice muestra en qué parte del apunte aparece la respuesta y cita esa oración. Toque Leer más en los apuntes para leer el párrafo completo. Así, el tema en el que hubo error se refuerza en el momento."
   },
   {
    "id": "y_siralama",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Clasificación en directo",
+   "baslik": "Clasificación en vivo",
    "adimlar": [
-    "Vea al momento quién acierta más",
-    "En empate gana el más rápido",
-    "Si quiere, juegue usted también"
+    "Vea al instante los aciertos de cada uno",
+    "En empate, gana el más rápido",
+    "Si quiere, participe usted también"
    ],
    "ekran": "y_siralama",
    "hedef": 0,
-   "metin": "En la pantalla de quien organiza aparece una clasificación en directo. Cuántas preguntas ha respondido y acertado cada uno se actualiza al instante; en caso de empate va delante el más rápido. Los participantes ven en su teléfono los diez primeros y su propio puesto. Si quiere, toque Yo también juego y participe."
+   "metin": "En la pantalla de quien crea el concurso aparece la clasificación en vivo. Se actualiza al instante cuántas preguntas respondió cada uno y cuántas acertó; si hay empate en aciertos, va adelante el más rápido. Los participantes también ven en su teléfono los diez primeros y su propio puesto. Si quiere, puede participar usted también con Yo también juego."
   },
   {
    "id": "y_sonuc",
@@ -1820,11 +1820,11 @@
    "adimlar": [
     "Puesto, aciertos y tiempo",
     "Repaso pregunta por pregunta",
-    "Preguntas guardadas con respuestas"
+    "Preguntas con respuestas en la Biblioteca"
    ],
    "ekran": "y_sonuc",
    "hedef": 0,
-   "metin": "Al terminar, cada uno ve su puesto, sus aciertos y errores y su tiempo. Cada pregunta se puede repasar con su fuente. Las preguntas se guardan en Biblioteca › Cuadernillos con la clave de respuestas y las fuentes; con Imprimir las preguntas con respuestas obtiene la copia impresa. Si no hay con quién jugar, elija Estudiar solo y resuelva las mismas preguntas por su cuenta."
+   "metin": "Al terminar el concurso, cada uno ve su puesto, sus aciertos y errores y su tiempo. Se pueden repasar las preguntas una por una, con sus fuentes. Las preguntas se guardan con la clave de respuestas y sus fuentes en Biblioteca, Cuadernillos; con Imprimir las preguntas con respuestas obtiene la copia impresa. Si no hay nadie con quien competir, con la opción Estudiar solo puede resolver las mismas preguntas por su cuenta."
   },
   {
    "id": "kapanis",
@@ -1843,7 +1843,7 @@
   }
  ],
  "album_baslik": "Álbum de informes",
- "album_alt": "Todos los informes completos que Netice genera con datos de ejemplo",
+ "album_alt": "Copias completas de todos los informes que Netice preparó con datos de ejemplo",
  "album": [
   [
    "optik_form",
@@ -1919,12 +1919,12 @@
   ],
   [
    "tebrik_belgesi",
-   "Certificado de logro"
+   "Certificado de rendimiento"
   ]
  ],
  "sunum": {
   "anlatim": "Narración",
-  "icindekiler": "Índice",
+  "icindekiler": "Contenido",
   "sayfa": "página",
   "rapor_sayfa": "Álbum de informes, página",
   "kapanis": "Cierre",
@@ -1936,17 +1936,17 @@
   "yt_konular": "Temas del capítulo:",
   "yt_liste": "Netice Akademi tiene {0} capítulos. Puedes ver todo el curso en orden desde la lista de reproducción.",
   "yt_indir": "Descarga Netice gratis: escribe \"Netice\" en la App Store. Todos los enlaces de descarga (Android, Windows, Mac): www.neticeoptik.com",
-  "yt_tanim": "Netice es una app para leer hojas de respuestas, analizar exámenes y preparar boletines e informes. No necesitas registrarte y tus datos se quedan en tu dispositivo.",
+  "yt_tanim": "Netice es una app para corregir hojas de respuestas, analizar exámenes y preparar boletines e informes. No necesitas registrarte y tus datos se quedan en tu dispositivo.",
   "yt_etiketler": "#Netice #LecturaÓptica #AnálisisDeExámenes #Docente #Educación #HojaDeRespuestas #Boletín",
-  "yt_oku_beni": "NETICE AKADEMI · PAQUETE PARA SUBIR A YOUTUBE\n\nPara cada capítulo hay un video (.mp4) y un archivo de texto (.txt) con el mismo nombre. En el archivo de texto ya están listos el TÍTULO y la DESCRIPCIÓN para pegar en YouTube.\n\nPasos para subir:\n1. studio.youtube.com > Crear > Subir videos; selecciona los videos en orden, empezando por el 01.\n2. Para cada video, pega el título y la descripción del archivo .txt con el mismo nombre.\n3. Selecciona \"No, no es contenido creado para niños\" (está dirigido a docentes).\n4. Crea una lista de reproducción y agrega los videos en orden.\n5. Si quieres, elige como miniatura la imagen de apertura del capítulo.",
-  "yt_tam": "Título, descripción y marcas de tiempo de los capítulos para el video completo (en una sola parte):",
-  "yt_tam_aciklama": "Cada paso, desde agregar un grupo hasta los boletines y los informes de fin de periodo, para quien nunca ha usado Netice.",
+  "yt_oku_beni": "NETICE AKADEMI · PAQUETE PARA SUBIR A YOUTUBE\n\nPara cada capítulo hay un video (.mp4) y un archivo de texto (.txt) con el mismo nombre. En el archivo de texto están listos el TÍTULO y la DESCRIPCIÓN para pegar en YouTube.\n\nPasos para subir:\n1. studio.youtube.com > Crear > Subir video; selecciona los videos en orden, empezando por el 01.\n2. Para cada video, pega el título y la descripción del archivo .txt con el mismo nombre.\n3. Elige \"No, no es contenido creado para niños\" (está dirigido a docentes).\n4. Crea una lista de reproducción y agrega los videos en orden.\n5. Si quieres, elige como miniatura el fotograma de apertura del capítulo.",
+  "yt_tam": "Título, descripción y marcas de tiempo de los capítulos para el video completo (en una sola pieza):",
+  "yt_tam_aciklama": "Cada paso, desde agregar una clase hasta los boletines y los informes de fin de trimestre, para quien nunca ha usado Netice.",
   "yt_dk": "{0} min"
  },
  "dil": "es",
  "_kaynak_ozet": {
   "kapak": "39e3431412",
-  "harita": "db7ba77f08",
+  "harita": "6c823bf44b",
   "b1": "4b997d8117",
   "kurulum": "ad207b697d",
   "ana_sayfa": "05a497a4a1",
@@ -2038,10 +2038,18 @@
   "muzik": "bfbb146606",
   "sil": "befcbf5099",
   "yardim": "daf948b7fe",
-  "b13": "1d4f447cd8",
+  "b13": "c059828c8a",
   "pro": "cd0215af30",
   "okul_paketi": "514235922b",
+  "b14": "b7811513cd",
+  "y_giris": "91e97fca38",
+  "y_kurulum": "b4facaeb23",
+  "y_ayarlar": "8e08dad320",
+  "y_davet": "d3a8c0fdb8",
+  "y_cevap": "b69d1bae77",
+  "y_siralama": "cc37677dae",
+  "y_sonuc": "40380d7fbe",
   "kapanis": "f496b6dcde"
  },
- "_genel_ozet": "3ace803976"
+ "_genel_ozet": "c467d61f66"
 }
