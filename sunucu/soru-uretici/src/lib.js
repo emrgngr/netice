@@ -1,6 +1,8 @@
 // Netice soru üretici: isteği doğrulama, istem (prompt) hazırlama ve
 // yanıtı temizleme. Ağ ve kota işleri index.js'tedir.
 
+import { SLIDES_LIMITS, parseSlidesOptions, slidesCost } from "./slides.js";
+
 export const LANGUAGES = {
   tr: "Turkish",
   en: "English",
@@ -13,6 +15,10 @@ export const LANGUAGES = {
   fr: "French",
   zh: "Simplified Chinese",
   ja: "Japanese",
+  pt: "Portuguese",
+  hi: "Hindi",
+  id: "Indonesian",
+  ko: "Korean",
 };
 
 export const DIFFICULTIES = ["mixed", "easy", "medium", "hard"];
@@ -60,15 +66,27 @@ export function parseRequest(body) {
   if (text.length < 20 && cleanImages.length === 0) {
     throw new RequestError("too_short", "The note is too short to write questions from");
   }
+  if (body.mode === "slides" && text.length < 80 && cleanImages.length === 0) {
+    throw new RequestError("too_short", "The document is too short to make a presentation from");
+  }
   if (body.mode !== "extract" && text.length < 40 && cleanImages.length === 0) {
     throw new RequestError("too_short", "The note is too short to write questions from");
   }
 
   // "extract": soru bankası belgesindeki HAZIR soruları aynen ayıklar
   // (soru yazmaz). Diğer her şey "generate" (nottan soru üretme).
-  const mode = body.mode === "extract" ? "extract" : "generate";
-  const maxCount = mode === "extract" ? LIMITS.maxExtract : LIMITS.maxQuestions;
-  const count = Math.round(Number(body.count) || (mode === "extract" ? maxCount : 5));
+  // "slides": belgeden ders sunumu (hap bilgi, özet, anlatım, tekrar).
+  const mode = body.mode === "extract" ? "extract" : body.mode === "slides" ? "slides" : "generate";
+  let slides = null;
+  if (mode === "slides") {
+    try {
+      slides = parseSlidesOptions(body);
+    } catch (e) {
+      throw new RequestError(e.code || "bad_request", e.message);
+    }
+  }
+  const maxCount = mode === "extract" ? LIMITS.maxExtract : mode === "slides" ? SLIDES_LIMITS.max : LIMITS.maxQuestions;
+  const count = mode === "slides" ? slides.count : Math.round(Number(body.count) || (mode === "extract" ? maxCount : 5));
   if (count < 1 || count > maxCount) throw new RequestError("bad_count", `count must be 1-${maxCount}`);
   const choices = Math.round(Number(body.choices) || 5);
   if (choices < 3 || choices > 5) throw new RequestError("bad_choices", "choices must be 3-5");
@@ -85,6 +103,7 @@ export function parseRequest(body) {
 
   return {
     mode,
+    slides,
     // Belgede cevap yoksa model çözsün mü (yalnız ayıklamada).
     solve: body.solve !== false,
     keyPage: body.key_page === true && cleanImages.length > 1,
@@ -270,6 +289,7 @@ export function cleanExtract(parsed, req) {
 
 /** Kotadan düşülecek miktar: ayıklamada 5 soru = 1 hak (yukarı yuvarlanır). */
 export function quotaCost(req, n) {
+  if (req.mode === "slides") return slidesCost(n);
   return req.mode === "extract" ? Math.ceil(n / 5) : n;
 }
 

@@ -256,6 +256,11 @@ void main() {
     test('takma adla giriş, aynı ad başka cihazda olmaz, sınır', () {
       final s = race(max: 2);
       expect(s.join(code: '777777', number: '', device: 'a', name: ' x ').error, 'nick');
+      // Avatar: seçilen simge-renk saklanır, geçersizi yok sayılır, sıralamada görünür.
+      expect(RaceAvatar.clean('3-11'), '3-11');
+      expect(RaceAvatar.clean('999-1'), '');
+      expect(RaceAvatar.clean('<x>'), '');
+      expect(RaceAvatar.of('', 'Ali'), RaceAvatar.of('', 'Ali'), reason: 'seçilmezse addan sabit avatar');
       // Çince/Korece tek karakterli adlar geçerli.
       expect(OnlineExamSession.nickLongEnough('伟'), isTrue);
       expect(OnlineExamSession.nickLongEnough('민'), isTrue);
@@ -269,6 +274,19 @@ void main() {
       expect(s.join(code: '777777', number: '', device: 'b', name: 'Can').ok, isTrue);
       expect(s.join(code: '777777', number: '', device: 'c', name: 'Deniz').error, 'full');
       expect(s.paper(a.data['token'] as String).data['student'], 'Elif K');
+    });
+
+    test('avatar katılımda saklanır, sıralamada ve kâğıtta görünür', () {
+      final s = race();
+      final a = s.join(code: '777777', number: '', device: 'a', name: 'Elif', avatar: '3-11');
+      expect(a.data['av'], [RaceAvatar.emojis[3], '#3b82f6']);
+      expect(s.paper(a.data['token'] as String).data['av'], [RaceAvatar.emojis[3], '#3b82f6']);
+      // Aynı cihaz avatarını değiştirebilir.
+      s.join(code: '777777', number: '', device: 'a', name: 'Elif', avatar: '5-0');
+      final b = s.join(code: '777777', number: '', device: 'b', name: 'Can', avatar: 'bozuk');
+      expect((b.data['av'] as List).length, 2, reason: 'geçersizde addan avatar');
+      final rows = s.board(s.seatByToken(b.data['token'] as String)!)['top'] as List;
+      expect(rows.map((r) => (r as Map)['av']).toList(), anyElement(equals([RaceAvatar.emojis[5], '#10b981'])));
     });
 
     test('anında geri bildirim: doğru şık, çözüm, kaynak; cevap kilitlenir', () {

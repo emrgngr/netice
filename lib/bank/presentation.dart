@@ -1,0 +1,800 @@
+// Ders sunumu: kütüphanedeki bir belgeden (ders notu, PDF, Word…) hazırlanan
+// slaytlar. Sunum belgenin en can alıcı yerlerinden oluşur: hap bilgiler,
+// tanımlar, karşılaştırmalar, önemli sayılar, adımlar, "Unutma!" uyarıları,
+// kontrol soruları ve sonda özet.
+//
+// İki yol vardır:
+// * Yapay zekâyla (internet): Netice'nin küçük sunucusu belgeyi okuyup
+//   sunumu yazar (hap bilgi, özet, anlatım ya da tekrar biçiminde).
+// * Başlıklardan (internetsiz): belgedeki başlıklar, maddeler, tanımlar,
+//   sayılar ve uyarılar cihazda ayıklanıp slayta dönüştürülür.
+//
+// Metinde **çift yıldız** arasındaki kısım slaytta vurgulanır.
+
+import 'dart:convert';
+import 'dart:io';
+import 'dart:math' as math;
+
+import 'package:flutter/foundation.dart';
+import 'package:http/http.dart' as http;
+
+import '../l10n/l10n.dart';
+import 'ai_questions.dart';
+import 'bank_models.dart';
+import 'bank_store.dart';
+import 'note_split.dart';
+
+enum SlideKind {
+  cover,
+  section,
+  bullets,
+  keyFact,
+  definition,
+  compare,
+  stats,
+  steps,
+  remember,
+  quote,
+  example,
+  question,
+  image,
+  summary,
+  end;
+
+  /// Sunucudaki adı.
+  String get wire => switch (this) {
+        SlideKind.keyFact => 'key_fact',
+        _ => name,
+      };
+
+  static SlideKind fromWire(Object? v) =>
+      v == 'key_fact' ? SlideKind.keyFact : SlideKind.values.asNameMap()['$v'] ?? SlideKind.bullets;
+
+  String get label => switch (this) {
+        SlideKind.cover => tr('Kapak'),
+        SlideKind.section => tr('Bölüm başlığı'),
+        SlideKind.bullets => tr('Maddeler'),
+        SlideKind.keyFact => tr('Hap bilgi'),
+        SlideKind.definition => tr('Tanım'),
+        SlideKind.compare => tr('Karşılaştırma'),
+        SlideKind.stats => tr('Önemli sayılar'),
+        SlideKind.steps => tr('Adım adım'),
+        SlideKind.remember => tr('Unutma!'),
+        SlideKind.quote => tr('Alıntı'),
+        SlideKind.example => tr('Örnek'),
+        SlideKind.question => tr('Kontrol sorusu'),
+        SlideKind.image => tr('Görsel'),
+        SlideKind.summary => tr('Özet'),
+        SlideKind.end => tr('Kapanış'),
+      };
+}
+
+class SlideColumn {
+  final String title;
+  final List<String> points;
+  const SlideColumn({this.title = '', this.points = const []});
+  Map<String, dynamic> toJson() => {'title': title, 'points': points};
+  factory SlideColumn.fromJson(Object? j) {
+    final m = j is Map ? j : const {};
+    return SlideColumn(title: '${m['title'] ?? ''}', points: [for (final p in (m['points'] as List?) ?? const []) '$p']);
+  }
+}
+
+class SlideStat {
+  final String value;
+  final String label;
+  const SlideStat(this.value, this.label);
+}
+
+class DeckSlide {
+  final SlideKind kind;
+  final String title;
+  final String text;
+  final String term;
+  final List<String> points;
+  final SlideColumn left;
+  final SlideColumn right;
+  final List<SlideStat> stats;
+  final List<String> choices;
+
+  /// Kontrol sorusunun doğru şıkkı (0'dan); soru değilse -1.
+  final int answer;
+  final String explanation;
+
+  /// Sunanın notları (sunum ekranında ve not sayfalı çıktıda görünür).
+  final String notes;
+
+  /// Belgedeki yeri (başlık ya da sayfa).
+  final String source;
+  final String? imageId;
+
+  /// Gizli slayt sunumda ve çıktıda atlanır.
+  final bool hidden;
+
+  const DeckSlide({
+    required this.kind,
+    this.title = '',
+    this.text = '',
+    this.term = '',
+    this.points = const [],
+    this.left = const SlideColumn(),
+    this.right = const SlideColumn(),
+    this.stats = const [],
+    this.choices = const [],
+    this.answer = -1,
+    this.explanation = '',
+    this.notes = '',
+    this.source = '',
+    this.imageId,
+    this.hidden = false,
+  });
+
+  DeckSlide copyWith({
+    SlideKind? kind,
+    String? title,
+    String? text,
+    String? term,
+    List<String>? points,
+    SlideColumn? left,
+    SlideColumn? right,
+    List<SlideStat>? stats,
+    List<String>? choices,
+    int? answer,
+    String? explanation,
+    String? notes,
+    String? source,
+    String? imageId,
+    bool clearImage = false,
+    bool? hidden,
+  }) =>
+      DeckSlide(
+        kind: kind ?? this.kind,
+        title: title ?? this.title,
+        text: text ?? this.text,
+        term: term ?? this.term,
+        points: points ?? this.points,
+        left: left ?? this.left,
+        right: right ?? this.right,
+        stats: stats ?? this.stats,
+        choices: choices ?? this.choices,
+        answer: answer ?? this.answer,
+        explanation: explanation ?? this.explanation,
+        notes: notes ?? this.notes,
+        source: source ?? this.source,
+        imageId: clearImage ? null : imageId ?? this.imageId,
+        hidden: hidden ?? this.hidden,
+      );
+
+  Map<String, dynamic> toJson() => {
+        'type': kind.wire,
+        if (title.isNotEmpty) 'title': title,
+        if (text.isNotEmpty) 'text': text,
+        if (term.isNotEmpty) 'term': term,
+        if (points.isNotEmpty) 'points': points,
+        if (left.points.isNotEmpty || left.title.isNotEmpty) 'left': left.toJson(),
+        if (right.points.isNotEmpty || right.title.isNotEmpty) 'right': right.toJson(),
+        if (stats.isNotEmpty) 'stats': [for (final s in stats) {'value': s.value, 'label': s.label}],
+        if (choices.isNotEmpty) 'choices': choices,
+        if (answer >= 0) 'answer': answer,
+        if (explanation.isNotEmpty) 'explanation': explanation,
+        if (notes.isNotEmpty) 'notes': notes,
+        if (source.isNotEmpty) 'source': source,
+        'imageId': ?imageId,
+        if (hidden) 'hidden': true,
+      };
+
+  factory DeckSlide.fromJson(Map j) => DeckSlide(
+        kind: SlideKind.fromWire(j['type']),
+        title: '${j['title'] ?? ''}'.trim(),
+        text: '${j['text'] ?? ''}'.trim(),
+        term: '${j['term'] ?? ''}'.trim(),
+        points: [for (final p in (j['points'] as List?) ?? const []) if ('$p'.trim().isNotEmpty) '$p'.trim()],
+        left: SlideColumn.fromJson(j['left']),
+        right: SlideColumn.fromJson(j['right']),
+        stats: [
+          for (final s in (j['stats'] as List?) ?? const [])
+            if (s is Map && '${s['value'] ?? ''}'.trim().isNotEmpty) SlideStat('${s['value']}'.trim(), '${s['label'] ?? ''}'.trim()),
+        ],
+        choices: [for (final c in (j['choices'] as List?) ?? const []) '$c'],
+        answer: (j['answer'] as num?)?.toInt() ?? -1,
+        explanation: '${j['explanation'] ?? ''}'.trim(),
+        notes: '${j['notes'] ?? ''}'.trim(),
+        source: '${j['source'] ?? ''}'.trim(),
+        imageId: j['imageId'] as String?,
+        hidden: j['hidden'] == true,
+      );
+
+  /// Slaydın düz metni (arama, ön izleme ve PowerPoint notu için).
+  String get plain => [
+        title,
+        term,
+        text,
+        ...points,
+        left.title,
+        ...left.points,
+        right.title,
+        ...right.points,
+        for (final s in stats) '${s.value} ${s.label}',
+        ...choices,
+      ].where((s) => s.isNotEmpty).map(stripEmphasis).join('\n');
+}
+
+/// Sunumdaki logo.
+enum DeckLogo {
+  /// Küçük Netice logosu (ücretsiz sürümde her zaman).
+  netice,
+
+  /// Kurumun logosu (Kütüphane › Logolar).
+  institution,
+
+  /// Logo yok (Pro).
+  none,
+}
+
+/// Slayt oranı.
+enum DeckRatio {
+  wide(16 / 9, '16:9'),
+  standard(4 / 3, '4:3'),
+  square(1, '1:1'),
+  portrait(9 / 16, '9:16');
+
+  final double value;
+  final String label;
+  const DeckRatio(this.value, this.label);
+}
+
+class Deck {
+  final String id;
+  final String name;
+  final String subtitle;
+
+  /// Kapakta görünen kişi / kurum satırı.
+  final String author;
+  final String? noteId;
+  final String themeId;
+
+  /// Kullanıcının seçtiği yazı tipi (boş: şablonun yazı tipi).
+  final String font;
+
+  /// Vurgu rengi (null: şablonun rengi).
+  final int? accent;
+  final DeckLogo logo;
+  final String? logoId;
+  final DeckRatio ratio;
+  final bool numbers;
+  final bool showSource;
+  final List<DeckSlide> slides;
+  final DateTime created;
+  final DateTime updated;
+
+  const Deck({
+    required this.id,
+    required this.name,
+    this.subtitle = '',
+    this.author = '',
+    this.noteId,
+    this.themeId = 'ferah',
+    this.font = '',
+    this.accent,
+    this.logo = DeckLogo.netice,
+    this.logoId,
+    this.ratio = DeckRatio.wide,
+    this.numbers = true,
+    this.showSource = false,
+    this.slides = const [],
+    required this.created,
+    required this.updated,
+  });
+
+  Deck copyWith({
+    String? name,
+    String? subtitle,
+    String? author,
+    String? themeId,
+    String? font,
+    int? accent,
+    bool clearAccent = false,
+    DeckLogo? logo,
+    String? logoId,
+    DeckRatio? ratio,
+    bool? numbers,
+    bool? showSource,
+    List<DeckSlide>? slides,
+  }) =>
+      Deck(
+        id: id,
+        name: name ?? this.name,
+        subtitle: subtitle ?? this.subtitle,
+        author: author ?? this.author,
+        noteId: noteId,
+        themeId: themeId ?? this.themeId,
+        font: font ?? this.font,
+        accent: clearAccent ? null : accent ?? this.accent,
+        logo: logo ?? this.logo,
+        logoId: logoId ?? this.logoId,
+        ratio: ratio ?? this.ratio,
+        numbers: numbers ?? this.numbers,
+        showSource: showSource ?? this.showSource,
+        slides: slides ?? this.slides,
+        created: created,
+        updated: DateTime.now(),
+      );
+
+  /// Sunumda gösterilen slaytlar (gizliler hariç).
+  List<DeckSlide> get visible => [for (final s in slides) if (!s.hidden) s];
+
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'name': name,
+        if (subtitle.isNotEmpty) 'subtitle': subtitle,
+        if (author.isNotEmpty) 'author': author,
+        'noteId': ?noteId,
+        'theme': themeId,
+        if (font.isNotEmpty) 'font': font,
+        'accent': ?accent,
+        'logo': logo.name,
+        'logoId': ?logoId,
+        'ratio': ratio.name,
+        if (!numbers) 'numbers': false,
+        if (showSource) 'showSource': true,
+        'slides': [for (final s in slides) s.toJson()],
+        'created': created.toIso8601String(),
+        'updated': updated.toIso8601String(),
+      };
+
+  factory Deck.fromJson(Map<String, dynamic> j) => Deck(
+        id: j['id'] as String? ?? BankStore.newId('d'),
+        name: j['name'] as String? ?? '',
+        subtitle: j['subtitle'] as String? ?? '',
+        author: j['author'] as String? ?? '',
+        noteId: j['noteId'] as String?,
+        themeId: j['theme'] as String? ?? 'ferah',
+        font: j['font'] as String? ?? '',
+        accent: (j['accent'] as num?)?.toInt(),
+        logo: DeckLogo.values.asNameMap()[j['logo']] ?? DeckLogo.netice,
+        logoId: j['logoId'] as String?,
+        ratio: DeckRatio.values.asNameMap()[j['ratio']] ?? DeckRatio.wide,
+        numbers: j['numbers'] != false,
+        showSource: j['showSource'] == true,
+        slides: [for (final s in (j['slides'] as List?) ?? const []) if (s is Map) DeckSlide.fromJson(s)],
+        created: DateTime.tryParse(j['created'] as String? ?? '') ?? DateTime(2026),
+        updated: DateTime.tryParse(j['updated'] as String? ?? '') ?? DateTime(2026),
+      );
+}
+
+// ———————————————————————————— Vurgu (**…**)
+
+/// Metni vurgulu ve düz parçalara ayırır: "a **b** c" → [(a,false),(b,true),(c,false)].
+List<(String, bool)> emphasisSpans(String s) {
+  final out = <(String, bool)>[];
+  final parts = s.split('**');
+  for (var i = 0; i < parts.length; i++) {
+    if (parts[i].isEmpty) continue;
+    // Kapanmamış ** düz yazılır.
+    final on = i.isOdd && i < parts.length - 1;
+    out.add((on ? parts[i] : (i.isOdd ? '**${parts[i]}' : parts[i]), on));
+  }
+  return out;
+}
+
+String stripEmphasis(String s) => s.replaceAll('**', '');
+
+// ———————————————————————————— Sunum biçimi
+
+enum DeckStyle {
+  /// Hap bilgi: kısa, vurucu, ezber kartı gibi.
+  hap,
+
+  /// Özet: konunun bütünü kısaca.
+  ozet,
+
+  /// Derste anlatım: örnekler ve sunan notları.
+  anlatim,
+
+  /// Sınav öncesi tekrar: sık hatalar ve kontrol soruları.
+  tekrar;
+
+  String get label => switch (this) {
+        DeckStyle.hap => tr('Hap bilgi'),
+        DeckStyle.ozet => tr('Özet'),
+        DeckStyle.anlatim => tr('Derste anlatım'),
+        DeckStyle.tekrar => tr('Sınav öncesi tekrar'),
+      };
+
+  String get hint => switch (this) {
+        DeckStyle.hap => tr('Kısa, vurucu bilgiler; her slayt 10 saniyede okunur.'),
+        DeckStyle.ozet => tr('Konunun bütünü sırayla, her slaytta bir ana fikir.'),
+        DeckStyle.anlatim => tr('Derste anlatmak için örnekler, karşılaştırmalar ve sunan notları.'),
+        DeckStyle.tekrar => tr('En çok sorulan yerler, sık yapılan hatalar ve kontrol soruları.'),
+      };
+}
+
+class DeckOptions {
+  final DeckStyle style;
+
+  /// Yaklaşık içerik slaytı sayısı (kapak hariç).
+  final int count;
+
+  /// Kontrol sorusu slaytı sayısı.
+  final int questions;
+
+  /// Sunan notları yazılsın mı.
+  final bool notes;
+  final bool kids;
+  final String audience;
+
+  const DeckOptions({this.style = DeckStyle.hap, this.count = 12, this.questions = 2, this.notes = true, this.kids = false, this.audience = ''});
+
+  static const minCount = 4;
+  static const maxCount = 40;
+  static const maxQuestions = 10;
+}
+
+// ———————————————————————————— İnternetsiz: başlıklardan sunum
+
+/// Belge metninden, internet kullanmadan sunum çıkarır. Başlıklar bölüm
+/// olur; maddeler, tanımlar ("X: …", "… denir"), sayılar, uyarılar ve en
+/// önemli cümleler (belgede sık geçen kavramları taşıyanlar) slayta dönüşür.
+List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()}) {
+  final clean = text.replaceAll('\r\n', '\n').replaceAll(RegExp(r'[ \t]+'), ' ').trim();
+  if (clean.isEmpty) return const [];
+  final sections = _sections(clean);
+  final freq = _wordFreq(clean);
+  final target = o.count.clamp(DeckOptions.minCount, DeckOptions.maxCount);
+  final perSection = math.max(1, ((target - 1) / math.max(1, sections.length)).floor());
+  final out = <DeckSlide>[];
+  final summary = <String>[];
+  final usedSentences = <String>{};
+
+  for (final (title, body) in sections) {
+    final lines = body.split('\n').map((l) => l.trim()).where((l) => l.isNotEmpty).toList();
+    final slides = <DeckSlide>[];
+
+    // Maddeler ve numaralı adımlar.
+    final bullets = <String>[];
+    final steps = <String>[];
+    for (final l in lines) {
+      final m = RegExp(r'^(?:[•\-–*▪●○■□►✓]|\d{1,2}[.)])\s+(.+)$').firstMatch(l);
+      if (m == null) continue;
+      (RegExp(r'^\d').hasMatch(l) ? steps : bullets).add(m[1]!.trim());
+    }
+    final sentences = _sentences(lines.where((l) => !RegExp(r'^(?:[•\-–*▪●○■□►✓]|\d{1,2}[.)])\s').hasMatch(l)).join(' '));
+
+    // Tanımlar.
+    final defs = <(String, String)>[];
+    for (final l in lines) {
+      final m = RegExp(r'^([^:：]{2,40})[:：]\s*(.{12,260})$').firstMatch(l);
+      if (m != null && !RegExp(r'\d{1,2}[:.]\d{2}').hasMatch(l)) defs.add((m[1]!.replaceAll(RegExp(r'^[•\-–*]\s*'), '').trim(), m[2]!.trim()));
+    }
+    for (final s in sentences) {
+      if (defs.length >= 3) break;
+      final m = RegExp(r'^(.{2,60}?)(?:,| ise| ;)?\s+(.{8,220})\s+(denir|adı verilir|olarak tanımlanır|olarak adlandırılır)[.!]?$', caseSensitive: false)
+              .firstMatch(s) ??
+          RegExp(r'^([A-Z][\w\s-]{1,40}?) (?:is|are|refers to|means) (.{10,220})$').firstMatch(s);
+      if (m != null) defs.add((m[1]!.trim(), s));
+    }
+
+    // Uyarılar.
+    final warn = sentences.where((s) => RegExp(
+            r'\b(dikkat|unutma|unutmayın|önemli|sık yapılan|karıştırılmamalı|asla|mutlaka|note|remember|important|never|always|warning|achtung|wichtig|attention|importante|важно|注意|중요|महत्वपूर्ण)',
+            caseSensitive: false,
+            unicode: true)
+        .hasMatch(s));
+
+    // Sayılar (yıl, yüzde, ölçü).
+    final stats = <SlideStat>[];
+    for (final s in sentences) {
+      if (stats.length >= 4) break;
+      final m = RegExp(r'(\d{1,3}(?:[.,]\d{3})*(?:[.,]\d+)?\s?(?:%|‰|°C|°|km|kg|m|cm|mm|g|L|ml|yıl|yüzyıl|milyon|milyar)?)', unicode: true).firstMatch(s);
+      if (m == null || m[1]!.trim().length < 2) continue;
+      if (s.length > 180) continue;
+      stats.add(SlideStat(m[1]!.trim(), _short(s.replaceFirst(m[1]!, '').replaceAll(RegExp(r'\s{2,}'), ' '), 90)));
+    }
+
+    // En önemli cümleler.
+    final ranked = [...sentences]..sort((a, b) => _score(b, freq).compareTo(_score(a, freq)));
+    final top = ranked.where((s) => s.length >= 25 && s.length <= 240).toList();
+
+    if (sections.length > 1 && title.isNotEmpty) {
+      slides.add(DeckSlide(kind: SlideKind.section, title: title, text: top.isEmpty ? '' : _short(top.first, 120), source: title));
+    }
+    if (top.isNotEmpty && o.style != DeckStyle.ozet) {
+      final fact = top.first;
+      usedSentences.add(fact);
+      slides.add(DeckSlide(kind: SlideKind.keyFact, title: tr('Hap bilgi'), text: _highlight(_short(fact, 200), freq), source: title));
+    }
+    for (final (term, def) in defs.take(o.style == DeckStyle.hap ? 2 : 1)) {
+      usedSentences.add(def);
+      slides.add(DeckSlide(kind: SlideKind.definition, term: term, text: _short(def, 260), source: title));
+    }
+    if (steps.length >= 3) {
+      slides.add(DeckSlide(kind: SlideKind.steps, title: title.isEmpty ? tr('Adım adım') : title, points: [for (final s in steps.take(7)) _short(s, 110)], source: title));
+    }
+    final pts = <String>[
+      ...bullets.take(6),
+      if (bullets.length < 3) ...top.where((s) => !usedSentences.contains(s)).take(5 - bullets.length),
+    ];
+    if (pts.isNotEmpty) {
+      slides.add(DeckSlide(
+        kind: SlideKind.bullets,
+        title: title.isEmpty ? (o.style == DeckStyle.ozet ? tr('Özet') : tr('Ana fikirler')) : title,
+        points: [for (final p in pts.take(6)) _highlight(_short(p, 120), freq)],
+        source: title,
+      ));
+      summary.add(_short(stripEmphasis(pts.first), 90));
+    } else if (top.isNotEmpty) {
+      summary.add(_short(top.first, 90));
+    }
+    if (stats.length >= 2 && o.style != DeckStyle.ozet) {
+      slides.add(DeckSlide(kind: SlideKind.stats, title: title.isEmpty ? tr('Önemli sayılar') : title, stats: stats, source: title));
+    }
+    final w = warn.where((s) => !usedSentences.contains(s)).firstOrNull;
+    if (w != null && o.style != DeckStyle.ozet) {
+      slides.add(DeckSlide(kind: SlideKind.remember, title: tr('Unutma!'), text: _highlight(_short(w, 220), freq), source: title));
+    }
+    // Bölüm başına düşen slayt sayısına göre en değerlileri kalır.
+    final keepSection = slides.isNotEmpty && slides.first.kind == SlideKind.section;
+    final body0 = keepSection ? slides.sublist(1) : slides;
+    final room = math.max(1, perSection - (keepSection ? 1 : 0));
+    out.addAll([if (keepSection) slides.first, ...body0.take(room)]);
+  }
+
+  // Bölüm başlıkları bazen içeriği olmadan kalır; arka arkaya gelenler atılır.
+  final pruned = <DeckSlide>[];
+  for (var i = 0; i < out.length; i++) {
+    final next = i + 1 < out.length ? out[i + 1] : null;
+    if (out[i].kind == SlideKind.section && (next == null || next.kind == SlideKind.section)) continue;
+    pruned.add(out[i]);
+  }
+  final limited = pruned.take(target).toList();
+  if (summary.isNotEmpty) {
+    limited.add(DeckSlide(kind: SlideKind.summary, title: tr('Özet'), points: summary.take(7).toList()));
+  }
+  return limited;
+}
+
+List<(String, String)> _sections(String text) {
+  final lines = text.split('\n');
+  final out = <(String, String)>[];
+  var title = '';
+  final buf = StringBuffer();
+  void flush() {
+    final b = buf.toString().trim();
+    if (b.isNotEmpty) out.add((title, b));
+    buf.clear();
+  }
+
+  // Art arda numaralı satırlar başlık değil, sıralı adımdır.
+  final numbered = RegExp(r'^\d{1,2}[.)]\s');
+  bool isItem(int i) =>
+      numbered.hasMatch(lines[i].trim()) &&
+      ((i > 0 && numbered.hasMatch(lines[i - 1].trim())) || (i + 1 < lines.length && numbered.hasMatch(lines[i + 1].trim())));
+  for (final (i, raw) in lines.indexed) {
+    final l = raw.trim();
+    final md = RegExp(r'^#{1,4}\s+(.+)$').firstMatch(l);
+    if (md != null || (!isItem(i) && looksLikeHeading(l) && !RegExp(r'^(?:[•\-–*]|\d{1,2}[.)])\s+\S+.{40,}').hasMatch(l))) {
+      flush();
+      title = (md?[1] ?? l).replaceAll(RegExp(r'^(\d+[.)]|[IVX]+[.)]|\d+\.\d+)\s*'), '').trim();
+      title = title.length > 3 && title == title.toUpperCase() ? _titleCase(title) : title;
+      continue;
+    }
+    buf.writeln(l);
+  }
+  flush();
+  // Başlıksız uzun metin: paragraf gruplarına bölünür.
+  if (out.length == 1 && out.first.$1.isEmpty && text.length > 1500) {
+    return [for (final p in splitNoteText(text, target: 1200, max: 1600)) (p.title, p.body)];
+  }
+  return out;
+}
+
+/// "HÜCRE ZARI" → "Hücre Zarı" (Türkçe ve Azericede I/ı, İ/i doğru).
+String _titleCase(String s) {
+  final turkic = L10n.code == 'tr' || L10n.code == 'az';
+  final lower = turkic ? s.replaceAll('I', 'ı').replaceAll('İ', 'i').toLowerCase() : s.toLowerCase();
+  return lower
+      .split(' ')
+      .map((w) => w.isEmpty ? w : (turkic && w[0] == 'i' ? 'İ' : w[0].toUpperCase()) + w.substring(1))
+      .join(' ');
+}
+
+List<String> _sentences(String s) => [
+      for (final m in RegExp(r'[^.!?。！？]+[.!?。！？]+|[^.!?。！？]+$').allMatches(s))
+        if (m[0]!.trim().length > 3) m[0]!.trim(),
+    ];
+
+final _stop = {
+  've', 'ile', 'bir', 'bu', 'şu', 'da', 'de', 'için', 'gibi', 'olan', 'olarak', 'daha', 'çok', 'en', 'her', 'ise', 'ya', 'veya', 'ama', 'fakat',
+  'the', 'and', 'for', 'with', 'that', 'this', 'from', 'are', 'was', 'were', 'which', 'their', 'have', 'has', 'into', 'also', 'than',
+  'der', 'die', 'das', 'und', 'les', 'des', 'une', 'pour', 'que', 'los', 'las', 'del', 'por', 'una', 'para', 'con', 'che', 'per', 'della',
+};
+
+Map<String, int> _wordFreq(String s) {
+  final m = <String, int>{};
+  for (final w in RegExp(r'[\p{L}\p{N}]{4,}', unicode: true).allMatches(s.toLowerCase())) {
+    if (_stop.contains(w[0])) continue;
+    m[w[0]!] = (m[w[0]!] ?? 0) + 1;
+  }
+  return m;
+}
+
+double _score(String s, Map<String, int> f) {
+  final words = RegExp(r'[\p{L}\p{N}]{4,}', unicode: true).allMatches(s.toLowerCase()).map((m) => m[0]!).toList();
+  if (words.isEmpty) return 0;
+  var sc = 0.0;
+  for (final w in words) {
+    sc += math.log(1 + (f[w] ?? 0));
+  }
+  sc /= math.sqrt(words.length);
+  if (RegExp(r'\d').hasMatch(s)) sc += 0.3;
+  if (RegExp(r'(önemli|temel|en |ana |denir|important|key|main|always)', caseSensitive: false).hasMatch(s)) sc += 0.5;
+  return sc;
+}
+
+/// Cümlenin en önemli kavramını **…** ile işaretler.
+String _highlight(String s, Map<String, int> f) {
+  if (s.contains('**')) return s;
+  String? best;
+  var bestN = 1;
+  for (final m in RegExp(r'[\p{L}\p{N}]{4,}', unicode: true).allMatches(s)) {
+    final n = f[m[0]!.toLowerCase()] ?? 0;
+    if (n > bestN && !_stop.contains(m[0]!.toLowerCase())) {
+      bestN = n;
+      best = m[0];
+    }
+  }
+  if (best == null) return s;
+  final i = s.indexOf(best);
+  return '${s.substring(0, i)}**$best**${s.substring(i + best.length)}';
+}
+
+/// Uzun cümleyi kelime sınırından kısaltır.
+String _short(String s, int max) {
+  final t = s.trim();
+  if (t.length <= max) return t;
+  var cut = t.lastIndexOf(' ', max - 1);
+  if (cut < max ~/ 2) cut = max - 1;
+  return '${t.substring(0, cut).replaceAll(RegExp(r'[,;:\s]+$'), '')}…';
+}
+
+// ———————————————————————————— Yapay zekâyla sunum
+
+Map<String, dynamic> deckRequestBody(BankNote note, DeckOptions o, {List<String> images = const []}) => {
+      'mode': 'slides',
+      'count': o.count,
+      'style': o.style.name,
+      'questions': o.questions,
+      'notes': o.notes,
+      if (o.kids) 'audience': 'kids',
+      if (o.audience.isNotEmpty) 'audience_level': o.audience,
+      'lang': L10n.code,
+      'note': {
+        'title': note.displayTitle,
+        'subject': note.subject,
+        'grade': note.grade,
+        'topic': note.topic,
+        'outcome': note.outcome,
+        'text': note.body.length > 60000 ? note.body.substring(0, 60000) : note.body,
+        'images': [for (final d in images) {'type': 'image/jpeg', 'data': d}],
+      },
+    };
+
+class AiDeck {
+  final String title;
+  final String subtitle;
+  final List<DeckSlide> slides;
+  final String problem;
+  final int cost;
+  const AiDeck(this.title, this.subtitle, this.slides, this.problem, this.cost);
+}
+
+AiDeck parseDeckResponse(Map<String, dynamic> j) {
+  final slides = [for (final s in (j['slides'] as List?) ?? const []) if (s is Map) DeckSlide.fromJson(s)];
+  return AiDeck('${j['title'] ?? ''}'.trim(), '${j['subtitle'] ?? ''}'.trim(), slides, '${j['problem'] ?? ''}'.trim(),
+      (j['cost'] as num?)?.toInt() ?? math.max(1, (slides.length / 5).ceil()));
+}
+
+/// Sunucudan sunumu ister. Hak: 5 slayt = 1 soru hakkı.
+Future<AiDeck> generateAiDeck(
+  BankNote note,
+  DeckOptions o, {
+  required AiUsage usage,
+  required AiTier tier,
+  List<Uint8List> pageImages = const [],
+  BankStore? store,
+  http.Client? client,
+  String? url,
+}) async {
+  final base = (url ?? aiServiceUrl).trim();
+  if (base.isEmpty) throw AiException(tr('Soru üretme hizmeti henüz açılmadı. Yakında kullanılabilecek.'));
+  final need = math.max(1, (o.count / 5).ceil());
+  if (usage.remaining(tier) < need) throw AiException(quotaMessage(tier), quota: true);
+  final st = store ?? BankStore.instance;
+  final raws = [
+    ...[for (final id in note.imageIds) st.imageBytes(id)].whereType<Uint8List>(),
+    ...pageImages,
+  ].take(6).toList();
+  final images = raws.isEmpty ? const <String>[] : await shrinkAllForAi(raws);
+  if (note.body.trim().length < 80 && images.isEmpty) {
+    throw AiException(tr('Belge çok kısa. Sunum için biraz daha metin ya da sayfa gerekli.'));
+  }
+  final c = client ?? http.Client();
+  http.Response r;
+  try {
+    r = await c
+        .post(
+          Uri.parse('${base.replaceAll(RegExp(r'/+$'), '')}/uret'),
+          headers: {'content-type': 'application/json', 'x-netice-app': 'netice-app-1', 'x-netice-device': usage.device},
+          body: jsonEncode(deckRequestBody(note, o, images: images)),
+        )
+        .timeout(const Duration(seconds: 300));
+  } on SocketException {
+    throw AiException(tr('İnternet bağlantısı yok. Yapay zekâyla sunum için internete bağlanın ya da "Başlıklardan" yolunu seçin.'));
+  } on http.ClientException {
+    throw AiException(tr('İnternet bağlantısı yok. Yapay zekâyla sunum için internete bağlanın ya da "Başlıklardan" yolunu seçin.'));
+  } catch (_) {
+    throw AiException(tr('Sunucu zamanında yanıt vermedi. Daha az slaytla yeniden deneyin.'));
+  } finally {
+    if (client == null) c.close();
+  }
+  Map<String, dynamic> j;
+  try {
+    j = jsonDecode(utf8.decode(r.bodyBytes)) as Map<String, dynamic>;
+  } catch (_) {
+    throw AiException(tr('Sunucudan beklenmeyen yanıt geldi. Biraz sonra yeniden deneyin.'));
+  }
+  if (r.statusCode != 200) {
+    final code = j['error'];
+    if (code == 'quota') usage.syncServer((j['used'] as num?)?.toInt() ?? AiUsage.aiMonthlyLimit);
+    throw AiException(
+      switch (code) {
+        'quota' => tr('Bu ayki soru üretme hakkınız doldu. Gelecek ay yenilenir.'),
+        'busy' => tr('Hizmet şu an çok yoğun. Biraz sonra yeniden deneyin.'),
+        'too_short' => tr('Belge çok kısa. Sunum için biraz daha metin ya da sayfa gerekli.'),
+        'refused' => tr('Bu belgeden sunum hazırlanamadı. Belgenin ders içeriği olduğundan emin olun.'),
+        'incomplete' => tr('Yanıt yarım kaldı. Daha az slaytla yeniden deneyin.'),
+        'not_configured' => tr('Soru üretme hizmeti henüz açılmadı. Yakında kullanılabilecek.'),
+        // Sunucu henüz güncellenmediyse sunum modunu tanımaz.
+        'bad_count' => tr('Sunum hizmeti henüz açılmadı. Şimdilik "Başlıklardan" yolunu kullanın.'),
+        _ => tr('Sunum hazırlanamadı. Biraz sonra yeniden deneyin.'),
+      },
+      quota: code == 'quota',
+    );
+  }
+  final d = parseDeckResponse(j);
+  usage.record(d.cost, tier);
+  final used = (j['used'] as num?)?.toInt();
+  if (used != null) usage.syncServer(used);
+  return d;
+}
+
+/// Yeni sunum: kapak + içerik + kapanış.
+Deck newDeck({
+  required String name,
+  String subtitle = '',
+  String author = '',
+  String? noteId,
+  required List<DeckSlide> content,
+  String themeId = 'ferah',
+  DeckLogo logo = DeckLogo.netice,
+  String? logoId,
+}) {
+  final now = DateTime.now();
+  return Deck(
+    id: BankStore.newId('d'),
+    name: name,
+    subtitle: subtitle,
+    author: author,
+    noteId: noteId,
+    themeId: themeId,
+    logo: logo,
+    logoId: logoId,
+    slides: [
+      DeckSlide(kind: SlideKind.cover, title: name, text: subtitle),
+      ...content,
+      DeckSlide(kind: SlideKind.end, title: tr('Teşekkürler'), text: tr('Sorularınız?')),
+    ],
+    created: now,
+    updated: now,
+  );
+}

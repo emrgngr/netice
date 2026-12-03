@@ -13,6 +13,7 @@ import 'package:path_provider/path_provider.dart';
 import '../core/json_io.dart';
 import '../core/models.dart';
 import 'bank_models.dart';
+import 'presentation.dart';
 
 class BankStore extends ChangeNotifier {
   BankStore._();
@@ -27,6 +28,9 @@ class BankStore extends ChangeNotifier {
   final List<BankQuestion> questions = [];
   final List<BankNote> notes = [];
   final List<Booklet> booklets = [];
+
+  /// Ders sunumları (Kütüphane › Sunumlar).
+  final List<Deck> decks = [];
 
   /// Kurum logoları (Kütüphane > Logolar).
   final List<BankLogo> logos = [];
@@ -94,6 +98,7 @@ class BankStore extends ChangeNotifier {
     questions.clear();
     notes.clear();
     booklets.clear();
+    decks.clear();
     logos.clear();
     defaultLogoId = null;
     logoOnForms = false;
@@ -122,6 +127,7 @@ class BankStore extends ChangeNotifier {
         'questions': questions.map((q) => q.toJson()).toList(),
         'notes': notes.map((n) => n.toJson()).toList(),
         'booklets': booklets.map((b) => b.toJson()).toList(),
+        if (decks.isNotEmpty) 'decks': decks.map((d) => d.toJson()).toList(),
         if (logos.isNotEmpty) 'logos': logos.map((l) => l.toJson()).toList(),
         if (defaultLogoId != null) 'defaultLogoId': defaultLogoId,
         if (logoOnForms) 'logoOnForms': true,
@@ -138,6 +144,7 @@ class BankStore extends ChangeNotifier {
     notes.addAll([for (final e in (j['notes'] as List? ?? [])) BankNote.fromJson((e as Map).cast<String, dynamic>())]);
     booklets.addAll([for (final e in (j['booklets'] as List? ?? [])) Booklet.fromJson((e as Map).cast<String, dynamic>())]);
     logos.addAll([for (final e in (j['logos'] as List? ?? [])) BankLogo.fromJson((e as Map).cast<String, dynamic>())]);
+    decks.addAll([for (final e in (j['decks'] as List? ?? [])) Deck.fromJson((e as Map).cast<String, dynamic>())]);
     defaultLogoId = j['defaultLogoId'] as String?;
     logoOnForms = j['logoOnForms'] == true;
     outcomeLists.addAll([for (final e in (j['outcomeLists'] as List? ?? [])) OutcomeList.fromJson((e as Map).cast<String, dynamic>())]);
@@ -284,6 +291,7 @@ class BankStore extends ChangeNotifier {
         for (final n in notes) ...n.imageIds,
         for (final b in booklets) ?b.options.logoId,
         for (final l in logos) l.imageId,
+        for (final d in decks) ...[?d.logoId, for (final s in d.slides) ?s.imageId],
       };
 
   /// Hiçbir soruya ya da nota bağlı olmayan görselleri siler.
@@ -742,6 +750,34 @@ class BankStore extends ChangeNotifier {
     _changed();
   }
 
+  Deck? deckById(String? id) => id == null ? null : decks.where((d) => d.id == id).firstOrNull;
+
+  void upsertDeck(Deck d) {
+    final i = decks.indexWhere((x) => x.id == d.id);
+    if (i < 0) {
+      decks.insert(0, d);
+    } else {
+      decks[i] = d;
+    }
+    _changed();
+  }
+
+  List<(int, Deck)> removeDecks(Iterable<String> ids) {
+    final set = ids.toSet();
+    final removed = <(int, Deck)>[for (var i = 0; i < decks.length; i++) if (set.contains(decks[i].id)) (i, decks[i])];
+    decks.removeWhere((d) => set.contains(d.id));
+    _changed();
+    return removed;
+  }
+
+  void restoreDecks(List<(int, Deck)> removed) {
+    for (final (i, d) in removed) {
+      if (decks.any((x) => x.id == d.id)) continue;
+      decks.insert(i.clamp(0, decks.length), d);
+    }
+    _changed();
+  }
+
   List<(int, Booklet)> removeBooklets(Iterable<String> ids) {
     final set = ids.toSet();
     final removed = <(int, Booklet)>[];
@@ -1137,6 +1173,11 @@ class BankStore extends ChangeNotifier {
     questions.clear();
     notes.clear();
     booklets.clear();
+    decks.clear();
+    // Logolar da silinir (görselleri klasörle birlikte gidiyor).
+    logos.clear();
+    defaultLogoId = null;
+    logoOnForms = false;
     outcomeLists.clear();
     passages.clear();
     folders.clear();

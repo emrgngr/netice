@@ -13,6 +13,7 @@ import 'ai_questions_screen.dart';
 import 'bank_analysis_view.dart';
 import 'bank_widgets.dart';
 import 'folders.dart';
+import '../present/presentation_screens.dart' show DeckSetupScreen, DecksTab;
 import 'outcome_lists_screen.dart';
 import 'booklet_wizard_screen.dart';
 import 'extract_screen.dart';
@@ -35,7 +36,7 @@ class LibraryScreen extends StatefulWidget {
 }
 
 class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProviderStateMixin {
-  late final _tabs = TabController(length: 5, vsync: this, initialIndex: widget.initialTab)..addListener(() => setState(() {}));
+  late final _tabs = TabController(length: 6, vsync: this, initialIndex: widget.initialTab)..addListener(() => setState(() {}));
 
   @override
   void initState() {
@@ -107,7 +108,7 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
       BookletWizardScreen.open(context);
       return;
     }
-    if (tab == 4) {
+    if (tab == 5) {
       addLogoFromFile(context);
       return;
     }
@@ -143,7 +144,7 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
       0 => tr('Soru ekle'),
       1 => tr('Not ekle'),
       2 => tr('Yeni kitapçık'),
-      4 => tr('Logo yükle'),
+      5 => tr('Logo yükle'),
       _ => null,
     };
     return ListenableBuilder(
@@ -158,7 +159,9 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
           title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(tr('Kütüphane'), style: t.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
             Text(
-              tr('{0} soru · {1} not · {2} kitapçık', [bank.questions.length, bank.notes.length, bank.booklets.length]),
+              bank.decks.isEmpty
+                  ? tr('{0} soru · {1} not · {2} kitapçık', [bank.questions.length, bank.notes.length, bank.booklets.length])
+                  : tr('{0} soru · {1} not · {2} kitapçık · {3} sunum', [bank.questions.length, bank.notes.length, bank.booklets.length, bank.decks.length]),
               style: t.textTheme.bodySmall?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.6)),
             ),
           ]),
@@ -192,6 +195,7 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
               Tab(icon: const Icon(Icons.quiz_outlined, size: 20), text: tr('Sorular'), iconMargin: const EdgeInsets.only(bottom: 2)),
               Tab(icon: const Icon(Icons.sticky_note_2_outlined, size: 20), text: tr('Notlar'), iconMargin: const EdgeInsets.only(bottom: 2)),
               Tab(icon: const Icon(Icons.auto_stories_outlined, size: 20), text: tr('Kitapçıklar'), iconMargin: const EdgeInsets.only(bottom: 2)),
+              Tab(icon: const Icon(Icons.slideshow_outlined, size: 20), text: tr('Sunumlar'), iconMargin: const EdgeInsets.only(bottom: 2)),
               Tab(icon: const Icon(Icons.insights_rounded, size: 20), text: tr('Analiz'), iconMargin: const EdgeInsets.only(bottom: 2)),
               Tab(icon: const Icon(Icons.shield_outlined, size: 20), text: tr('Logolar'), iconMargin: const EdgeInsets.only(bottom: 2)),
             ],
@@ -203,7 +207,7 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
                   0 => bank.questions.isEmpty && bank.foldersOf(FolderKind.questions).isEmpty,
                   1 => bank.notes.isEmpty && bank.foldersOf(FolderKind.notes).isEmpty,
                   2 => bank.booklets.isEmpty,
-                  4 => bank.logos.isEmpty,
+                  5 => bank.logos.isEmpty,
                   _ => false,
                 }
             ? null
@@ -211,13 +215,14 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
                 child: FloatingActionButton.extended(
                 heroTag: 'library-fab',
                 onPressed: _addMenu,
-                icon: Icon(switch (_tabs.index) { 2 => Icons.auto_stories_rounded, 4 => Icons.upload_rounded, _ => Icons.add_rounded }),
+                icon: Icon(switch (_tabs.index) { 2 => Icons.auto_stories_rounded, 5 => Icons.upload_rounded, _ => Icons.add_rounded }),
                 label: Text(fabLabel),
               )),
         body: TabBarView(controller: _tabs, children: const [
           QuestionsTab(),
           NotesTab(),
           BookletsTab(),
+          DecksTab(),
           BankAnalysisView(),
           LogosTab(),
         ]),
@@ -1124,6 +1129,8 @@ class _NotesTabState extends State<NotesTab> with _BankListener {
                           archiveNotesWithUndo(context, [n.id], archived: !n.archived);
                         case 'extract':
                           ExtractQuestionsScreen.openNote(context, n);
+                        case 'slides':
+                          DeckSetupScreen.open(context, n);
                         case 'delete':
                           _delete({n.id});
                       }
@@ -1232,6 +1239,11 @@ class NoteCard extends StatelessWidget {
                     PopupMenuItem(
                       value: 'extract',
                       child: ListTile(leading: const Icon(Icons.document_scanner_outlined), title: Text(tr('Bu belgedeki soruları ayıkla'))),
+                    ),
+                  if (n.body.trim().length >= 40 || n.imageIds.isNotEmpty)
+                    PopupMenuItem(
+                      value: 'slides',
+                      child: ListTile(leading: const Icon(Icons.slideshow_outlined), title: Text(tr('Bu belgeden sunum hazırla'))),
                     ),
                   PopupMenuItem(value: 'select', child: ListTile(leading: const Icon(Icons.checklist_rounded), title: Text(tr('Seç')))),
                   PopupMenuItem(

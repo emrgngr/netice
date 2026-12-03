@@ -33,6 +33,7 @@ SIMGELER = {
     'data':     (0xf0164, '#94A3B8', '#475569', '#FFFFFF'),  # Ayarlar ve verileriniz
     'pro':      (0xf0306, '#F7D774', '#D99A2B', '#3A2800'),  # Netice Pro
     'race':     (0xf707, '#FDBA74', '#EA580C', '#FFFFFF'),   # Yarışma başlat (kupa)
+    'slides':   (0xe41b, '#C4B5FD', '#7C3AED', '#FFFFFF'),   # Ders sunumu
     # Web sitesi ve tanıtım için ek konular
     'ai':       (0xf596, '#A5B4FC', '#4F46E5', '#FFFFFF'),   # Yapay zekâ / nottan soru
     'parents':  (0xf733, '#38BDF8', '#0369A1', '#FFFFFF'),   # Veliler ve paylaşım
