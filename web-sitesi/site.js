@@ -36,6 +36,13 @@
       });
     });
   });
+  // "Videoyu izle" bağlantısı ilgili video sekmesini de açar.
+  document.querySelectorAll('[data-video-ac]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var t = document.querySelector('[data-video="' + a.getAttribute('data-video-ac') + '"]');
+      if (t) t.click();
+    });
+  });
   // Neden Netice? süre hesaplayıcı: elle 1,5 dk, Netice ile 5 sn / kâğıt.
   var ogr = document.getElementById('c-ogr'), sinav = document.getElementById('c-sinav');
   if (ogr && sinav) {
