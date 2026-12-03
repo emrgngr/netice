@@ -50,6 +50,13 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.14', [
+        ReleaseItem(tr('Ekrandan sınav (kâğıtsız): öğrenciler sınavı aynı Wi-Fi\'da telefon ya da tabletten çözer; sonuçlar kâğıt sınavlarla aynı raporlarda.')),
+        ReleaseItem(tr('Yarışma başlat: ders notlarından hazırlanan sorularla sınıfta canlı yarışma; her cevaptan sonra çözüm ve nottaki kaynak.')),
+        ReleaseItem(tr('Yarışmada ücretsiz 10, Pro\'da 300 kişiye kadar; sorular kütüphaneye kaydedilir, cevaplarıyla yazdırılır.')),
+        ReleaseItem(tr('Netice Akademi\'ye 14. bölüm: Yarışma başlat, 15 dilde.')),
+        ReleaseItem(tr('Gece/gündüz düğmesi şu anki modu gösterir; bazı dillerde Türkçe kalan yazılar çevrildi.')),
+      ]),
       ReleaseNote('1.0.13', [
         ReleaseItem(tr('PDF, Word ve Excel\'den alınan ders notları belgenin kendi görünümüyle, sayfa sayfa okunur.')),
         ReleaseItem(tr('Kütüphane\'de iç içe klasörler (ders › ünite › hafta) ve arşiv.')),
