@@ -175,7 +175,13 @@ class AiUsage extends ChangeNotifier {
     notifyListeners();
   }
 
-  Future<void> _save() async {
+  /// Bekleyen son kayıt (testler klasörü silmeden önce bekler).
+  Future<void> get saved => _saving;
+  Future<void> _saving = Future.value();
+
+  Future<void> _save() => _saving = _saving.then((_) => _write());
+
+  Future<void> _write() async {
     try {
       await _file?.parent.create(recursive: true);
       await _file?.writeAsString(jsonEncode({

@@ -24,6 +24,7 @@ import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'image_tools.dart';
 import '../ad_slot.dart';
+import '../race_screen.dart';
 import '../../core/ads.dart';
 
 bool get _mobile => !kIsWeb && (Platform.isAndroid || Platform.isIOS);
@@ -39,21 +40,59 @@ class ExtractQuestionsScreen extends StatefulWidget {
   /// Önizleme ve testler için hazır sonuç.
   final List<ExtractedQuestion> initial;
   final String initialName;
-  const ExtractQuestionsScreen({super.key, this.initial = const [], this.initialName = ''});
 
-  static Future<void> open(BuildContext context) =>
-      Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ExtractQuestionsScreen()));
+  /// Kütüphanedeki bir belgeden (ders notu olarak yüklenmiş soru bankası,
+  /// test kitabı…) başlarken belgenin yazısı, adı, dersi ve sınıfı.
+  final String initialText;
+  final String initialSubject;
+  final String initialGrade;
+
+  /// Taranmış belgenin sayfaları (yazısı yoksa görsel olarak gönderilir).
+  final List<Uint8List> initialPages;
+
+  /// Sorular bir kütüphane belgesinden ayıklanıyorsa o not: sorular nota
+  /// bağlanır (notun ekranında görünür, yarışmada kaynak olarak çıkar) ve
+  /// notun klasörüne girer.
+  final String? noteId;
+  const ExtractQuestionsScreen({
+    super.key,
+    this.initial = const [],
+    this.initialName = '',
+    this.initialText = '',
+    this.initialSubject = '',
+    this.initialGrade = '',
+    this.initialPages = const [],
+    this.noteId,
+  });
+
+  /// Kütüphanedeki bir nottan (yüklenmiş soru belgesi) ayıklamaya başlar.
+  static Future<void> openNote(BuildContext context, BankNote n) {
+    final text = n.body.trim();
+    final pages = text.length >= 200 ? const <Uint8List>[] : [for (final id in n.imageIds) ?bank.imageBytes(id)];
+    return Navigator.of(context).push(MaterialPageRoute(
+        builder: (_) => ExtractQuestionsScreen(
+            initialText: pages.isEmpty ? text : '',
+            initialPages: pages,
+            initialName: n.displayTitle,
+            initialSubject: n.subject,
+            initialGrade: n.grade,
+            noteId: n.id)));
+  }
+
+  static Future<void> open(BuildContext context, {String text = '', String name = '', String subject = '', String grade = ''}) =>
+      Navigator.of(context).push(MaterialPageRoute(
+          builder: (_) => ExtractQuestionsScreen(initialText: text, initialName: name, initialSubject: subject, initialGrade: grade)));
 
   @override
   State<ExtractQuestionsScreen> createState() => _ExtractQuestionsScreenState();
 }
 
 class _ExtractQuestionsScreenState extends State<ExtractQuestionsScreen> {
-  final _subject = TextEditingController();
-  final _grade = TextEditingController();
+  late final _subject = TextEditingController(text: widget.initialSubject);
+  late final _grade = TextEditingController(text: widget.initialGrade);
   late String _name = widget.initialName;
-  String _text = '';
-  List<Uint8List> _pages = const [];
+  late String _text = widget.initialText.replaceAll(RegExp(r'\n{3,}'), '\n\n').trim();
+  late List<Uint8List> _pages = widget.initialPages;
   bool _solve = true;
   bool _keyLast = false;
   bool _loading = false;
@@ -63,6 +102,9 @@ class _ExtractQuestionsScreenState extends State<ExtractQuestionsScreen> {
   String? _error;
   final _problems = <String>[];
   late final List<_Item> _items = widget.initial.map(_Item.new).toList();
+
+  /// Bu ekranda bankaya eklenen soruların kimlikleri (hemen yarışma için).
+  final _addedIds = <String>[];
   final _usage = AiUsage.instance;
 
   bool get _hasSource => _text.trim().isNotEmpty || _pages.isNotEmpty;
@@ -205,8 +247,13 @@ class _ExtractQuestionsScreenState extends State<ExtractQuestionsScreen> {
     final list = [for (final it in _items) if (it.selected && !it.added) it];
     if (list.isEmpty) return;
     final qs = <BankQuestion>[];
+    // Kütüphanedeki bir belgeden ayıklanan sorular nota bağlanır ve notun
+    // klasörüyle aynı adlı soru klasörüne girer (açık bir soru klasörü yoksa).
+    final note = bank.noteById(widget.noteId ?? '');
+    final folder = bank.folderById(bank.openQuestionFolder) == null && note != null ? bank.mirrorFolder(note.folderId, FolderKind.questions) : null;
     for (final it in list) {
       var q = it.e.q.copyWith(updated: DateTime.now());
+      if (note != null) q = q.copyWith(noteId: note.id, folderId: q.folderId ?? folder);
       // Şekle dayanan soruya sayfanın görüntüsü eklenir (sonra kırpılabilir).
       if (it.e.needsFigure && it.e.page != null && q.imageId == null) {
         q = q.copyWith(imageId: await bank.saveImage(it.e.page!));
@@ -214,6 +261,7 @@ class _ExtractQuestionsScreenState extends State<ExtractQuestionsScreen> {
       qs.add(q);
     }
     bank.addQuestions(qs);
+    _addedIds.addAll(qs.map((q) => q.id));
     if (!mounted) return;
     setState(() {
       for (final it in list) {
@@ -354,16 +402,25 @@ class _ExtractQuestionsScreenState extends State<ExtractQuestionsScreen> {
 
     return Scaffold(
       appBar: AppBar(title: Text(tr('Belgeden soruları ayıkla'))),
-      bottomNavigationBar: AdBottomBar(page: AdPage.extract, child: selected == 0
+      bottomNavigationBar: AdBottomBar(page: AdPage.extract, child: selected == 0 && _addedIds.isEmpty
           ? null
           : SafeArea(
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
-                child: FilledButton.icon(
-                  onPressed: _addSelected,
-                  icon: const Icon(Icons.library_add_rounded),
-                  label: Text(tr('Seçilen {0} soruyu bankaya ekle', [selected])),
-                ),
+                child: Wrap(spacing: 10, runSpacing: 8, alignment: WrapAlignment.center, children: [
+                  if (selected > 0)
+                    FilledButton.icon(
+                      onPressed: _addSelected,
+                      icon: const Icon(Icons.library_add_rounded),
+                      label: Text(tr('Seçilen {0} soruyu bankaya ekle', [selected])),
+                    ),
+                  if (_addedIds.isNotEmpty)
+                    (selected > 0 ? OutlinedButton.icon : FilledButton.icon)(
+                      onPressed: () => RaceScreen.open(context, questionIds: List.of(_addedIds), title: _name),
+                      icon: const Icon(Icons.emoji_events_outlined),
+                      label: Text(tr('Bu sorularla yarışma başlat')),
+                    ),
+                ]),
               ),
             )),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 32), children: [

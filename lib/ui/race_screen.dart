@@ -82,11 +82,32 @@ class _RaceScreenState extends State<RaceScreen> {
 
   BankStore get _bank => BankStore.instance;
 
+  /// Sorunun kaynağı: ders notu, soru klasörü (ör. yüklenen soru bankası
+  /// belgesi), belge adı ya da diğer sorular. Kurulumda süzgeç olarak çıkar.
+  String _sourceKey(BankQuestion q) {
+    if (q.noteId != null && q.noteId!.isNotEmpty) return 'n:${q.noteId}';
+    if (_bank.folderById(q.folderId) != null) return 'f:${q.folderId}';
+    // Belgeden ayıklanan sorularda kaynak "Belge adı · soru 12" biçimindedir.
+    final doc = q.source.split(' · ').first.trim();
+    if (doc.isNotEmpty) return 's:$doc';
+    return '';
+  }
+
+  (IconData, String) _sourceLabel(String key) {
+    if (key.startsWith('n:')) return (Icons.sticky_note_2_outlined, _bank.noteById(key.substring(2))?.displayTitle ?? tr('Silinmiş not'));
+    if (key.startsWith('f:')) {
+      final f = _bank.folderById(key.substring(2));
+      return (Icons.folder_outlined, f == null ? tr('Klasör') : _bank.folderLabel(f));
+    }
+    if (key.startsWith('s:')) return (Icons.description_outlined, key.substring(2));
+    return (Icons.quiz_outlined, tr('Diğer sorular'));
+  }
+
   @override
   void initState() {
     super.initState();
     _name = TextEditingController(text: widget.title.trim().isEmpty ? tr('Yarışma') : widget.title.trim());
-    _notes = {for (final q in _all) q.noteId ?? ''};
+    _notes = {for (final q in _all) _sourceKey(q)};
     _session = widget.debugSession;
     _session?.addListener(_changed);
   }
@@ -113,7 +134,7 @@ class _RaceScreenState extends State<RaceScreen> {
   /// Süzgeçlerden geçen sorular (henüz sayıya göre kesilmemiş).
   List<BankQuestion> get _pool => [
     for (final q in _all)
-      if (_levels.contains(q.difficulty) && _kinds.contains(_kindOf(q)) && _notes.contains(q.noteId ?? '')) q,
+      if (_levels.contains(q.difficulty) && _kinds.contains(_kindOf(q)) && _notes.contains(_sourceKey(q))) q,
   ];
 
   /// Yarışmaya girecek sorular: kolay–orta–zor dengeli, karışık ya da sırayla.
@@ -396,9 +417,10 @@ class _RaceScreenState extends State<RaceScreen> {
     final st = _settings;
     context.dependOnInheritedWidgetOfExactType<StoreScope>();
     final free = _free;
-    final noteIds = <String, int>{};
+    final sources = <String, int>{};
     for (final q in all) {
-      noteIds[q.noteId ?? ''] = (noteIds[q.noteId ?? ''] ?? 0) + 1;
+      final k = _sourceKey(q);
+      sources[k] = (sources[k] ?? 0) + 1;
     }
     final graded = pool.where((q) => q.type != QuestionType.open).length;
     final withSource = pool.where((q) => q.hasSourceInfo).length;
@@ -476,13 +498,13 @@ class _RaceScreenState extends State<RaceScreen> {
                 ),
                 const SizedBox(height: 2),
                 Text(
-                  tr('Öğrencilerinle ya da arkadaşlarınla, notlardan hazırlanan sorularla'),
+                  tr('Öğrencilerinle ya da arkadaşlarınla; ders notlarından, soru bankandan ya da kitapçıklarından'),
                   style: const TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.w600),
                 ),
                 const SizedBox(height: 6),
                 Text(
                   tr(
-                    'Öğrencilerin ya da arkadaşların hiçbir uygulama kurmadan, karekodu okutup takma adıyla girer. Her cevaptan sonra doğrusu ve ders notundaki kaynağı görünür; sıralama canlı güncellenir. Aynı Wi-Fi ya da telefonunun erişim noktası yeter, internet gerekmez.',
+                    'Öğrencilerin ya da arkadaşların hiçbir uygulama kurmadan, karekodu okutup takma adıyla girer. Her cevaptan sonra doğrusu, varsa çözümü ve kaynağı görünür; sıralama canlı güncellenir. Aynı Wi-Fi ya da telefonunun erişim noktası yeter, internet gerekmez.',
                   ),
                   style: const TextStyle(color: Colors.white, height: 1.4),
                 ),
@@ -510,20 +532,19 @@ class _RaceScreenState extends State<RaceScreen> {
               decoration: const InputDecoration(border: OutlineInputBorder(), counterText: ''),
             ),
           ),
-          if (noteIds.length > 1)
+          if (sources.length > 1)
             block(
-              Icons.sticky_note_2_outlined,
-              tr('Hangi notlardan?'),
-              tr('Sorular hangi ders notlarından gelsin?'),
+              Icons.source_outlined,
+              tr('Sorular nereden gelsin?'),
+              tr('Ders notları, soru klasörleri ve yüklediğiniz soru belgeleri.'),
               Wrap(
                 spacing: 8,
                 runSpacing: 8,
                 children: [
-                  for (final e in noteIds.entries)
+                  for (final e in sources.entries)
                     FilterChip(
-                      label: Text(
-                        '${e.key.isEmpty ? tr('Notsuz sorular') : (_bank.noteById(e.key)?.displayTitle ?? tr('Silinmiş not'))} (${e.value})',
-                      ),
+                      avatar: Icon(_sourceLabel(e.key).$1, size: 18),
+                      label: Text('${_sourceLabel(e.key).$2} (${e.value})'),
                       selected: _notes.contains(e.key),
                       onSelected: (v) => setState(() => v ? _notes.add(e.key) : _notes.remove(e.key)),
                     ),
@@ -608,7 +629,7 @@ class _RaceScreenState extends State<RaceScreen> {
                     (
                       OnlineFeedback.instant,
                       tr('Her cevaptan hemen sonra'),
-                      tr('Doğrusu, çözümü ve notun ilgili bölümü anında görünür; cevap değiştirilemez. Çalışmak için en iyisi.'),
+                      tr('Doğrusu, çözümü ve kaynağı anında görünür; cevap değiştirilemez. Çalışmak için en iyisi.'),
                     ),
                     (
                       OnlineFeedback.atEnd,
