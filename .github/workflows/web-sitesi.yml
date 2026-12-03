@@ -133,6 +133,31 @@ jobs:
           done
           ls build/site/video/tr/akademi_* 2>/dev/null | head -30 || true
 
+      # Akademi sayfasının telefon bölümü: kılavuz bölüm videoları (dikey, rehber.yml üretir), 15 dil.
+      # Küçük oldukları için yeniden sıkıştırılmaz; kapak 6. saniyeden alınır.
+      - name: Telefon bölüm videoları (rehber-videolari sürümü, 15 dil)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          mkdir -p build/_k
+          gh release download rehber-videolari -p 'kilavuz_*.mp4' -D build/_k --clobber || echo "::warning::Kılavuz videoları indirilemedi."
+          gh release download rehber-videolari -p 'rehber_*.mp4' -D build/_k --clobber || true
+          for f in build/_k/*.mp4; do
+            [ -e "$f" ] || continue
+            b=$(basename "$f" .mp4)
+            case "$b" in
+              rehber_*) dil=${b#rehber_}; ad=genel ;;
+              kilavuz_*) dil=${b##*_}; ad=${b#kilavuz_}; ad=${ad%_*} ;;
+              *) continue ;;
+            esac
+            case "$dil" in *[!a-z]*|"") continue ;; esac
+            mkdir -p "build/site/video/$dil"
+            mv "$f" "build/site/video/$dil/kilavuz_$ad.mp4"
+            ffmpeg -v error -y -ss 6 -i "build/site/video/$dil/kilavuz_$ad.mp4" -frames:v 1 -vf scale=-2:960 -q:v 4 "build/site/video/$dil/kilavuz_$ad.jpg" || true
+          done
+          ls build/site/video/tr/kilavuz_* 2>/dev/null | head -30 || true
+
       # Örnek raporlar sayfasının görselleri her dilde, uygulamanın kendi PDF'lerinden.
       # Bu adım başarısız olursa site Türkçe görsellerle (web-sitesi/img/raporlar) yayınlanır.
       - uses: subosito/flutter-action@v2
@@ -169,8 +194,8 @@ jobs:
             mv build/site/video/tr/bilgisayar.mp4 build/site/video/netice_bilgisayar.mp4
             [ -f build/site/video/tr/bilgisayar.jpg ] && mv build/site/video/tr/bilgisayar.jpg build/site/video/netice_bilgisayar.jpg
           fi
-          # Türkçe Akademi bölümleri (akademi.html) video/tr/ altında kalır; diğer Türkçe kopyalar silinir.
-          find build/site/video/tr -maxdepth 1 -type f ! -name 'akademi_*' -delete 2>/dev/null || true
+          # Türkçe Akademi ve telefon bölümleri (akademi.html) video/tr/ altında kalır; diğer Türkçe kopyalar silinir.
+          find build/site/video/tr -maxdepth 1 -type f ! -name 'akademi_*' ! -name 'kilavuz_*' -delete 2>/dev/null || true
           find build/site -size +25M -print | sed 's/^/::error::25 MiB sınırını aşıyor: /' | grep . && exit 1 || true
 
       - uses: actions/upload-artifact@v4

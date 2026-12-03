@@ -126,6 +126,15 @@ def akademi_bolumleri(dil):
         return {}
 
 
+def rehber_basliklari(dil):
+    """Telefon kılavuz videolarının bölüm adları: tool/video/kilavuz_anlatim_<dil>.json (_baslik)."""
+    p = os.path.join(os.path.dirname(HERE), 'video', f'kilavuz_anlatim_{dil}.json')
+    try:
+        return json.load(open(p, encoding='utf-8')).get('_baslik', {})
+    except (OSError, ValueError):
+        return {}
+
+
 def parcalar(soup):
     """(tür, düğüm, ek, türkçe) listesi. tür: 'ic' (innerHTML), 'yazi' (düz metin), 'oz' (öznitelik)."""
     out = []
@@ -389,6 +398,18 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
                     v['poster'] = f'../video/{dil}/akademi_{nn}.jpg'
                 for s_ in v.find_all('source'):
                     s_['src'] = f'../video/{dil}/akademi_{nn}.mp4'
+        # Telefon bölümleri (kılavuz videoları, dikey) ve adları kilavuz_anlatim_<dil>.json'dan.
+        for v in soup.find_all('video', attrs={'data-rehber': True}):
+            k = v['data-rehber']
+            if os.path.exists(os.path.join(cikti, 'video', dil, f'kilavuz_{k}.mp4')):
+                if os.path.exists(os.path.join(cikti, 'video', dil, f'kilavuz_{k}.jpg')):
+                    v['poster'] = f'../video/{dil}/kilavuz_{k}.jpg'
+                for s_ in v.find_all('source'):
+                    s_['src'] = f'../video/{dil}/kilavuz_{k}.mp4'
+        tel_ad = rehber_basliklari(dil)
+        for el in soup.find_all(attrs={'data-rehber-ad': True}):
+            if tel_ad.get(el['data-rehber-ad']):
+                el.string = tel_ad[el['data-rehber-ad']]
         senaryo = akademi_bolumleri(dil)
         for el in soup.find_all(attrs={'data-akademi-ad': True}):
             b = senaryo.get(el['data-akademi-ad'])
