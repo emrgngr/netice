@@ -11,6 +11,7 @@ import '../theme.dart';
 import 'ai_questions_screen.dart';
 import 'bank_widgets.dart';
 import 'extract_screen.dart';
+import '../present/presentation_screens.dart' show DeckSetupScreen;
 import 'booklet_wizard_screen.dart';
 import 'library_screen.dart' show QuestionCard;
 import 'question_editor_screen.dart';
@@ -178,6 +179,12 @@ class _NoteFlowCardState extends State<NoteFlowCard> {
                     onPressed: () => ExtractQuestionsScreen.openNote(context, note),
                     icon: const Icon(Icons.document_scanner_outlined),
                     label: Text(tr('Belgedeki hazır soruları ayıkla')),
+                  ),
+                if (note.body.trim().length >= 40 || note.imageIds.isNotEmpty)
+                  OutlinedButton.icon(
+                    onPressed: () => DeckSetupScreen.open(context, note),
+                    icon: const Icon(Icons.slideshow_outlined),
+                    label: Text(tr('Bu belgeden sunum hazırla')),
                   ),
               ]),
             ),

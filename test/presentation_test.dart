@@ -1,0 +1,154 @@
+import 'dart:convert';
+import 'dart:io';
+import 'dart:typed_data';
+
+import 'package:archive/archive.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+import 'package:netice/bank/ai_questions.dart';
+import 'package:netice/bank/bank_models.dart';
+import 'package:netice/bank/bank_store.dart';
+import 'package:netice/bank/presentation.dart';
+import 'package:netice/l10n/l10n.dart';
+import 'package:netice/reports/presentation_export.dart';
+
+const note = '''HÜCRE ZARI
+Hücre zarı hücreyi dış ortamdan ayırır. Hücre zarı seçici geçirgendir ve madde alışverişini düzenler.
+Osmoz: Suyun seçici geçirgen zardan az yoğun ortamdan çok yoğun ortama geçmesidir.
+• Zar fosfolipit ve proteinlerden oluşur
+• Zar hücreler arası iletişimi sağlar
+• Zar hücreyi korur
+
+ORGANELLER
+Mitokondri hücrenin enerji santralidir ve hücre için gerekli enerjiyi üretir. Ribozom protein sentezini yapar.
+Dikkat: ribozom zarsız bir organeldir, sık karıştırılır.
+İnsan vücudunda yaklaşık 37 trilyon hücre bulunur. Robert Hooke hücreyi 1665 yılında gözlemledi.
+1. DNA'daki bilgi mRNA'ya kopyalanır
+2. mRNA sitoplazmaya geçer
+3. Ribozom mRNA'yı okur
+4. Amino asitler birleşir
+''';
+
+void main() {
+  setUp(() => L10n.use('tr'));
+
+  test('vurgu: **…** parçaları ayrılır, kapanmayan ** düz kalır', () {
+    expect(emphasisSpans('a **b** c'), [('a ', false), ('b', true), (' c', false)]);
+    expect(emphasisSpans('**x'), [('**x', false)]);
+    expect(stripEmphasis('**Mitokondri** enerji'), 'Mitokondri enerji');
+  });
+
+  test('internetsiz: başlıklardan bölüm, hap bilgi, tanım, adım, uyarı ve özet çıkar', () {
+    final s = slidesFromText(note, o: const DeckOptions(count: 20));
+    final kinds = s.map((x) => x.kind).toList();
+    expect(kinds, contains(SlideKind.section));
+    expect(kinds, contains(SlideKind.keyFact));
+    expect(kinds, contains(SlideKind.definition));
+    expect(kinds, contains(SlideKind.steps));
+    expect(kinds, contains(SlideKind.remember));
+    expect(kinds.last, SlideKind.summary);
+    expect(s.firstWhere((x) => x.kind == SlideKind.section).title, 'Hücre Zarı');
+    expect(s.firstWhere((x) => x.kind == SlideKind.definition).term, 'Osmoz');
+    expect(s.firstWhere((x) => x.kind == SlideKind.steps).points, hasLength(4));
+    // Bir cümlede en sık geçen kavram vurgulanır.
+    expect(s.where((x) => x.kind == SlideKind.keyFact || x.kind == SlideKind.bullets).any((x) => x.plain != '${x.title}\n${x.text}'), isTrue);
+    expect(s.any((x) => '${x.text}${x.points.join()}'.contains('**')), isTrue);
+    // Az slayt istenince sınır aşılmaz (özet hariç).
+    expect(slidesFromText(note, o: const DeckOptions(count: 4)).length, lessThanOrEqualTo(5));
+    expect(slidesFromText(''), isEmpty);
+  });
+
+  test('sunum JSON gidip gelir ve bankaya kaydedilir', () async {
+    final d = newDeck(name: 'Hücre', subtitle: '9. sınıf', content: slidesFromText(note)).copyWith(
+      themeId: 'tebesir',
+      accent: 0xFF2563EB,
+      logo: DeckLogo.none,
+      ratio: DeckRatio.standard,
+      font: 'Lexend',
+      numbers: false,
+    );
+    final back = Deck.fromJson(jsonDecode(jsonEncode(d.toJson())) as Map<String, dynamic>);
+    expect(back.themeId, 'tebesir');
+    expect(back.accent, 0xFF2563EB);
+    expect(back.logo, DeckLogo.none);
+    expect(back.ratio, DeckRatio.standard);
+    expect(back.font, 'Lexend');
+    expect(back.numbers, isFalse);
+    expect(back.slides.length, d.slides.length);
+    expect(back.slides.first.kind, SlideKind.cover);
+    expect(back.slides.last.kind, SlideKind.end);
+
+    final dir = Directory.systemTemp.createTempSync('deck');
+    final b = BankStore.forTest();
+    await b.load(dir: dir);
+    b.upsertDeck(d);
+    await b.save();
+    final b2 = BankStore.forTest();
+    await b2.load(dir: dir);
+    expect(b2.decks.single.name, 'Hücre');
+    final removed = b2.removeDecks([d.id]);
+    expect(b2.decks, isEmpty);
+    b2.restoreDecks(removed);
+    expect(b2.deckById(d.id), isNotNull);
+    await b2.wipe();
+    expect(b2.decks, isEmpty);
+    expect(b2.logos, isEmpty);
+  });
+
+  test('yapay zekâ isteği ve yanıtı; eski sunucu sunumu tanımazsa açık hata', () async {
+    final n = BankNote(id: 'n1', title: 'Hücre', body: note, created: DateTime(2026), updated: DateTime(2026));
+    final body = deckRequestBody(n, const DeckOptions(style: DeckStyle.tekrar, count: 15, questions: 3));
+    expect(body['mode'], 'slides');
+    expect(body['style'], 'tekrar');
+    expect(body['questions'], 3);
+    final usage = AiUsage.forTest();
+    await usage.load(dir: Directory.systemTemp.createTempSync('ai'));
+    final ok = MockClient((r) async {
+      final j = jsonDecode(r.body) as Map;
+      expect(j['count'], 15);
+      return http.Response(
+          jsonEncode({
+            'title': 'Hücre',
+            'subtitle': 'Tekrar',
+            'slides': [
+              {'type': 'key_fact', 'title': 'Hap bilgi', 'text': '**Mitokondri** enerji üretir.', 'notes': 'Sor: enerji nerede?'},
+              {'type': 'question', 'text': 'Hangisi?', 'choices': ['a', 'b', 'c', 'd'], 'answer': 2},
+              {'type': 'summary', 'points': ['x']},
+            ],
+            'problem': '',
+            'cost': 1,
+            'used': 1,
+          }),
+          200,
+          headers: {'content-type': 'application/json; charset=utf-8'});
+    });
+    final d = await generateAiDeck(n, const DeckOptions(count: 15), usage: usage, tier: AiTier.ai, client: ok, url: 'http://x', store: BankStore.forTest());
+    expect(d.slides.map((s) => s.kind), [SlideKind.keyFact, SlideKind.question, SlideKind.summary]);
+    expect(d.slides[1].answer, 2);
+    expect(d.slides.first.notes, 'Sor: enerji nerede?');
+    final old = MockClient((_) async => http.Response(jsonEncode({'error': 'bad_count'}), 400));
+    expect(
+      () => generateAiDeck(n, const DeckOptions(), usage: usage, tier: AiTier.ai, client: old, url: 'http://x', store: BankStore.forTest()),
+      throwsA(isA<AiException>().having((e) => e.message, 'message', contains('Başlıklardan'))),
+    );
+    await usage.saved;
+  });
+
+  test('PowerPoint dosyası: her slayt, görseli ve notu', () {
+    final d = newDeck(name: 'Hücre & <Zar>', content: [
+      const DeckSlide(kind: SlideKind.keyFact, text: 'Zar **seçici** geçirgendir', notes: 'Örnek ver'),
+      const DeckSlide(kind: SlideKind.question, text: 'Hangisi?', choices: ['a', 'b'], answer: 1, explanation: 'çünkü'),
+    ]);
+    final png = Uint8List.fromList(base64Decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=='));
+    final bytes = deckPptx(d, List.filled(d.visible.length, png));
+    final z = ZipDecoder().decodeBytes(bytes);
+    final names = z.files.map((f) => f.name).toSet();
+    expect(names, containsAll(['[Content_Types].xml', 'ppt/presentation.xml', 'ppt/slides/slide4.xml', 'ppt/media/image4.png', 'ppt/notesSlides/notesSlide2.xml']));
+    String read(String n) => utf8.decode(z.findFile(n)!.content as List<int>);
+    expect(read('docProps/core.xml'), contains('Hücre &amp; &lt;Zar&gt;'));
+    expect(read('ppt/notesSlides/notesSlide2.xml'), contains('Örnek ver'));
+    expect(read('ppt/notesSlides/notesSlide3.xml'), contains('Doğru cevap: B) b'));
+    expect(read('ppt/presentation.xml'), contains('cy="6858000"'));
+  });
+}

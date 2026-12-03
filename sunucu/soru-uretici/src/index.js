@@ -21,6 +21,7 @@ import {
   periods,
   quotaCost,
 } from "./lib.js";
+import { SLIDES_PROMPT, buildSlidesContent, cleanSlides, slidesSchema } from "./slides.js";
 
 const DEFAULT_APP_KEY = "netice-app-1";
 
@@ -97,14 +98,19 @@ export default {
     let response;
     try {
       // 20 soruya kadar uzun yanıt: akış (stream) ile alınır, zaman aşımı olmaz.
+      const m = {
+        extract: [EXTRACT_PROMPT, buildExtractContent, extractSchema, "low"],
+        slides: [SLIDES_PROMPT, buildSlidesContent, slidesSchema, "medium"],
+        generate: [SYSTEM_PROMPT, buildContent, outputSchema, "medium"],
+      }[req.mode];
       const stream = client.beta.messages.stream({
         model: env.MODEL || "claude-opus-5-5",
         max_tokens: 32000,
-        system: req.mode === "extract" ? EXTRACT_PROMPT : SYSTEM_PROMPT,
-        messages: [{ role: "user", content: req.mode === "extract" ? buildExtractContent(req) : buildContent(req) }],
+        system: m[0],
+        messages: [{ role: "user", content: m[1](req) }],
         output_config: {
-          effort: req.mode === "extract" ? "low" : "medium",
-          format: { type: "json_schema", schema: req.mode === "extract" ? extractSchema() : outputSchema() },
+          effort: m[3],
+          format: { type: "json_schema", schema: m[2]() },
         },
         // Yanlışlıkla reddedilen isteklerde başka modelle yeniden dener.
         betas: ["server-side-fallback-2026-07-01"],
@@ -139,15 +145,20 @@ export default {
       console.error("unparsable output", response.stop_reason);
       return fail("incomplete", "The answer was incomplete, try fewer questions", 502);
     }
-    const result = req.mode === "extract" ? cleanExtract(parsed, req) : cleanOutput(parsed, req);
+    const result =
+      req.mode === "extract" ? cleanExtract(parsed, req) : req.mode === "slides" ? cleanSlides(parsed, req) : cleanOutput(parsed, req);
+    const made = req.mode === "slides" ? result.slides.length : result.questions.length;
+    if (req.mode === "slides" && made === 0) {
+      return json({ error: "refused", message: result.problem || "No slides could be made from this document" }, 422);
+    }
 
-    const n = quotaCost(req, result.questions.length);
+    const n = quotaCost(req, made);
     await Promise.all([
       addCount(kv, keys.device, n, 40 * 24 * 3600),
       addCount(kv, keys.ip, n, 2 * 24 * 3600),
       addCount(kv, keys.all, n, 2 * 24 * 3600),
     ]);
-    console.log(JSON.stringify({ month, mode: req.mode, count: result.questions.length, in: response.usage?.input_tokens, out: response.usage?.output_tokens }));
+    console.log(JSON.stringify({ month, mode: req.mode, count: made, in: response.usage?.input_tokens, out: response.usage?.output_tokens }));
 
     return json({ ...result, cost: n, used: usedDevice + n, limit: limits.device });
   },
