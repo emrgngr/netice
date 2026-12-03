@@ -286,6 +286,12 @@ footer .wrap { display: grid; gap: 28px 32px; grid-template-columns: 1.3fr 1fr 1
 @media (max-width: 560px) { footer .wrap { grid-template-columns: 1fr; } }
 footer .f-baslik { color: var(--band-fg); font-weight: 700; letter-spacing: .02em; }
 footer address { font-style: normal; line-height: 1.5; }
+/* WhatsApp: resmî yeşil daire içinde beyaz simge (yeşil zeminde yazı/simge beyaz). */
+.wa-ikon { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #25D366; flex-shrink: 0; }
+footer .f-wa { display: inline-flex; align-items: center; gap: 8px; }
+.wa-btn { display: inline-flex; align-items: center; gap: 10px; background: #25D366; color: #fff; border: 0; font-weight: 700; }
+.wa-btn .wa-ikon { width: auto; height: auto; background: none; }
+.wa-btn:hover { background: #1EBE5A; color: #fff; }
 /* Mağaza rozetleri: resmî rozetler, hepsi aynı yükseklikte (App Store önce). */
 footer .f-rozet { display: grid; grid-template-columns: repeat(2, max-content); gap: 10px; }
 footer .f-rozet a { display: block; line-height: 0; border-radius: 8px; }
