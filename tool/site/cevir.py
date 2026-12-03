@@ -117,6 +117,15 @@ def bolum_mu(el):
     return not any(isinstance(d, Tag) and d.name in BLOK for d in el.descendants)
 
 
+def akademi_bolumleri(dil):
+    """{'1': {'ad': ..., 'ogrenecekler': [...]}, ...}: tool/video/akademi_<dil>.json'dan."""
+    p = os.path.join(os.path.dirname(HERE), 'video', f'akademi_{dil}.json')
+    try:
+        return {str(b['no']): b for b in json.load(open(p, encoding='utf-8'))['bolumler']}
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
 def parcalar(soup):
     """(tür, düğüm, ek, türkçe) listesi. tür: 'ic' (innerHTML), 'yazi' (düz metin), 'oz' (öznitelik)."""
     out = []
@@ -371,6 +380,28 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
                     s['src'] = f'../video/{dil}/{ad}.mp4'
                 if ad == 'telefon':
                     v['class'] = (v.get('class') or []) + ['dikey']
+        # Netice Akademi (akademi.html): o dilin bölüm videosu varsa onu göster,
+        # bölüm adlarını ve maddelerini o dilin senaryosundan al (videodaki seslendirmeyle aynı).
+        for v in soup.find_all('video', attrs={'data-akademi': True}):
+            nn = v['data-akademi']
+            if os.path.exists(os.path.join(cikti, 'video', dil, f'akademi_{nn}.mp4')):
+                if os.path.exists(os.path.join(cikti, 'video', dil, f'akademi_{nn}.jpg')):
+                    v['poster'] = f'../video/{dil}/akademi_{nn}.jpg'
+                for s_ in v.find_all('source'):
+                    s_['src'] = f'../video/{dil}/akademi_{nn}.mp4'
+        senaryo = akademi_bolumleri(dil)
+        for el in soup.find_all(attrs={'data-akademi-ad': True}):
+            b = senaryo.get(el['data-akademi-ad'])
+            if b:
+                el.string = b['ad']
+        for el in soup.find_all(attrs={'data-akademi-liste': True}):
+            b = senaryo.get(el['data-akademi-liste'])
+            if b:
+                el.clear()
+                for m in b.get('ogrenecekler', []):
+                    li = soup.new_tag('li')
+                    li.string = m
+                    el.append(li)
     # Örnek raporlar: o dilde üretilmiş görsel varsa onu göster (ornek_raporlar.sh);
     # yalnız bir ülkeye ait kartlar (ör. e-Okul) diğer dillerde kaldırılır.
     for el in soup.find_all(attrs={'data-yalniz': True}):
