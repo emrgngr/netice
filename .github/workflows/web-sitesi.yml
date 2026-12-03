@@ -118,6 +118,21 @@ jobs:
           fi
           ls -la build/site/video/netice_yarisma.* build/site/video/*/yarisma.mp4 2>/dev/null | head -40 || true
 
+      # Netice Akademi sayfası (akademi.html): 14 bölüm × 15 dil, site-akademi.yml hazırlar.
+      - name: Akademi bölüm videoları (site-akademi sürümü, 15 dil)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          mkdir -p build/_a
+          gh release download site-akademi -D build/_a --clobber || echo "::warning::Akademi videoları henüz yok (site-akademi.yml çalıştırılmalı)."
+          for f in build/_a/*_akademi_*; do
+            [ -e "$f" ] || continue
+            b=$(basename "$f"); dil=${b%%_*}; ad=${b#*_}
+            mkdir -p "build/site/video/$dil" && mv "$f" "build/site/video/$dil/$ad"
+          done
+          ls build/site/video/tr/akademi_* 2>/dev/null | head -30 || true
+
       # Örnek raporlar sayfasının görselleri her dilde, uygulamanın kendi PDF'lerinden.
       # Bu adım başarısız olursa site Türkçe görsellerle (web-sitesi/img/raporlar) yayınlanır.
       - uses: subosito/flutter-action@v2

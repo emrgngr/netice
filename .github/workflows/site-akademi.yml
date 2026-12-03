@@ -1,0 +1,74 @@
+name: Site Akademi videoları
+
+# Web sitesinin Netice Akademi sayfası (web-sitesi/akademi.html) için her dilde
+# 14 bölüm videosunu hazırlar ve "site-akademi" sürümüne koyar:
+#   <dil>_akademi_<NN>.mp4 / .jpg   (720p, hızlı açılış; Cloudflare Pages dosya sınırı 25 MB)
+# Kaynak: netice-akademi sürümündeki akademi_<dil>_<NN>.mp4 (akademi.yml üretir).
+# Bittiğinde web sitesi yayını (web-sitesi.yml) yeniden başlatılır.
+on:
+  workflow_dispatch:
+  push:
+    branches: [ilk-surum, main, 'claude/**']
+    paths: ['.github/workflows/site-akademi.yml']
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: site-akademi-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  hazirla:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: gh release view site-akademi >/dev/null 2>&1 || gh release create site-akademi --title "Site Akademi videoları" --notes "site-akademi.yml üretir; web-sitesi.yml kullanır (akademi.html)." --latest=false
+
+  video:
+    needs: hazirla
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        dil: [tr, en, de, fr, es, it, pt, ru, ar, az, zh, ja, ko, hi, id]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      DIL: ${{ matrix.dil }}
+    steps:
+      - name: ffmpeg
+        run: for i in 1 2 3; do command -v ffmpeg >/dev/null && break; sudo apt-get update -qq && sudo apt-get install -y -qq -o Acquire::Retries=5 ffmpeg >/dev/null && break; sleep 10; done
+      - name: Bölüm videoları
+        run: |
+          set -uo pipefail
+          mkdir -p src out
+          gh release download netice-akademi -p "akademi_${DIL}_[0-9][0-9].mp4" -D src --clobber || { echo "::warning::$DIL için Akademi videosu yok"; exit 0; }
+          for f in src/akademi_${DIL}_??.mp4; do
+            [ -e "$f" ] || continue
+            nn=$(basename "$f" .mp4); nn=${nn##*_}
+            o=out/${DIL}_akademi_${nn}
+            # 720p; dosya 24 MB'ı geçerse daha sıkı sıkıştır (Pages sınırı 25 MB).
+            for crf in 27 30 33; do
+              ffmpeg -nostdin -v error -y -i "$f" -vf scale=1280:-2 -c:v libx264 -preset veryfast -crf $crf -pix_fmt yuv420p \
+                -c:a aac -b:a 112k -movflags +faststart "$o.mp4" || break
+              [ "$(stat -c %s "$o.mp4")" -lt 24000000 ] && break
+              echo "$o.mp4 büyük (crf $crf), yeniden"
+            done
+            ffmpeg -nostdin -v error -y -ss 4 -i "$f" -frames:v 1 -vf scale=1280:-2 -q:v 4 "$o.jpg"
+          done
+          ls -la out
+          for i in 1 2 3; do gh release upload site-akademi out/* --clobber && break; sleep $((i*15)); done
+
+  siteyi-yenile:
+    needs: video
+    if: always() && (github.ref_name == 'ilk-surum' || github.ref_name == 'main')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - run: gh workflow run web-sitesi.yml --repo ${{ github.repository }} --ref ${{ github.ref_name }}
