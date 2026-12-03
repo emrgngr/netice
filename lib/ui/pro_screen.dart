@@ -9,6 +9,7 @@ import '../bank/ai_questions.dart';
 import '../core/campaigns.dart';
 import '../core/device_limit.dart';
 import '../core/legal.dart';
+import '../core/price_increase.dart';
 import '../core/pro.dart';
 import '../core/referral.dart';
 import '../main.dart';
@@ -433,38 +434,41 @@ class _FeatureRow extends StatelessWidget {
   final bool highlight;
   const _FeatureRow(this.f, {this.highlight = false});
 
-  static const _icons = {
-    ProFeature.termReport: Icons.workspace_premium_outlined,
-    ProFeature.studentCards: Icons.badge_outlined,
-    ProFeature.parentShare: Icons.send_rounded,
-    ProFeature.cloudBackup: Icons.cloud_done_outlined,
-    ProFeature.deviceSync: Icons.devices_rounded,
-    ProFeature.gradeExport: Icons.school_outlined,
-    ProFeature.advancedCharts: Icons.donut_large_rounded,
-    ProFeature.detailedStats: Icons.query_stats_rounded,
-    ProFeature.officialHeader: Icons.account_balance_outlined,
-    ProFeature.commonExam: Icons.hub_outlined,
-    ProFeature.denemeExam: Icons.view_column_outlined,
-    ProFeature.adminPanel: Icons.dashboard_customize_outlined,
-    ProFeature.bookletVariants: Icons.auto_stories_outlined,
-    ProFeature.studyTips: Icons.lightbulb_outline_rounded,
-    ProFeature.personalReview: Icons.assignment_ind_outlined,
-    ProFeature.outcomeTracking: Icons.grid_on_rounded,
-    ProFeature.wordExport: Icons.description_outlined,
-    ProFeature.lanSync: Icons.wifi_rounded,
-    ProFeature.bulkParent: Icons.forward_to_inbox_rounded,
-    ProFeature.balancedBlueprint: Icons.table_chart_outlined,
-    ProFeature.misconceptions: Icons.psychology_outlined,
-    ProFeature.parentLanguage: Icons.translate_rounded,
-    ProFeature.studyGroups: Icons.diversity_3_rounded,
-    ProFeature.mastery: Icons.military_tech_outlined,
-    ProFeature.rubrics: Icons.rule_rounded,
-    ProFeature.makeupExam: Icons.content_copy_rounded,
-    ProFeature.similarAnswers: Icons.compare_rounded,
-    ProFeature.transferFile: Icons.drive_file_move_outline,
-    ProFeature.aiQuestions: Icons.auto_awesome_outlined,
-    ProFeature.noAds: Icons.block_rounded,
-  };
+  // Her Pro özelliğinin simgesi; switch eksik özellik bırakmaz (derleyici uyarır).
+  static IconData _icon(ProFeature f) => switch (f) {
+        ProFeature.termReport => Icons.workspace_premium_outlined,
+        ProFeature.studentCards => Icons.badge_outlined,
+        ProFeature.parentShare => Icons.send_rounded,
+        ProFeature.cloudBackup => Icons.cloud_done_outlined,
+        ProFeature.deviceSync => Icons.devices_rounded,
+        ProFeature.gradeExport => Icons.school_outlined,
+        ProFeature.advancedCharts => Icons.donut_large_rounded,
+        ProFeature.detailedStats => Icons.query_stats_rounded,
+        ProFeature.officialHeader => Icons.account_balance_outlined,
+        ProFeature.commonExam => Icons.hub_outlined,
+        ProFeature.denemeExam => Icons.view_column_outlined,
+        ProFeature.adminPanel => Icons.dashboard_customize_outlined,
+        ProFeature.bookletVariants => Icons.auto_stories_outlined,
+        ProFeature.studyTips => Icons.lightbulb_outline_rounded,
+        ProFeature.personalReview => Icons.assignment_ind_outlined,
+        ProFeature.outcomeTracking => Icons.grid_on_rounded,
+        ProFeature.wordExport => Icons.description_outlined,
+        ProFeature.lanSync => Icons.wifi_rounded,
+        ProFeature.bulkParent => Icons.forward_to_inbox_rounded,
+        ProFeature.balancedBlueprint => Icons.table_chart_outlined,
+        ProFeature.misconceptions => Icons.psychology_outlined,
+        ProFeature.parentLanguage => Icons.translate_rounded,
+        ProFeature.studyGroups => Icons.diversity_3_rounded,
+        ProFeature.mastery => Icons.military_tech_outlined,
+        ProFeature.rubrics => Icons.rule_rounded,
+        ProFeature.makeupExam => Icons.content_copy_rounded,
+        ProFeature.similarAnswers => Icons.compare_rounded,
+        ProFeature.transferFile => Icons.drive_file_move_outline,
+        ProFeature.aiQuestions => Icons.auto_awesome_outlined,
+        ProFeature.presentationLogo => Icons.slideshow_outlined,
+        ProFeature.studyRace => Icons.emoji_events_outlined,
+        ProFeature.noAds => Icons.block_rounded,
+      };
 
   @override
   Widget build(BuildContext context) => Container(
@@ -483,7 +487,7 @@ class _FeatureRow extends StatelessWidget {
               shape: BoxShape.circle,
               color: const Color(0xFF7BE0B4).withValues(alpha: 0.13),
             ),
-            child: Icon(_icons[f], color: const Color(0xFF7BE0B4), size: 21),
+            child: Icon(_icon(f), color: const Color(0xFF7BE0B4), size: 21),
           ),
           const SizedBox(height: 10),
           Text(f.title, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 14, height: 1.25)),
@@ -1006,24 +1010,32 @@ class _CampaignBanner extends StatelessWidget {
   }
 }
 
-/// İlk yıl fiyat güvencesi notu.
+/// Lansman fiyatı ve fiyat güvencesi notu: bir sonraki artış gününü gösterir.
 class _PriceLock extends StatelessWidget {
   const _PriceLock();
 
   @override
-  Widget build(BuildContext context) => Padding(
-        padding: const EdgeInsets.only(top: 2),
-        child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          const Icon(Icons.lock_clock_outlined, color: Color(0xFF7BE0B4), size: 18),
-          const SizedBox(width: 8),
-          Expanded(
-            child: Text(
-              tr('Fiyat güvencesi: abone olduğunuz fiyat, aboneliğiniz sürdükçe değişmez. Yeni abonelerin fiyatı her yıl artar.'),
-              style: const TextStyle(color: Color(0xFF7BE0B4), fontSize: 12.5, fontWeight: FontWeight.w600, height: 1.35),
-            ),
+  Widget build(BuildContext context) {
+    const green = Color(0xFF7BE0B4);
+    final next = nextPriceIncrease(DateTime.now());
+    return Padding(
+      padding: const EdgeInsets.only(top: 2),
+      child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Container(
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+          decoration: BoxDecoration(color: green.withValues(alpha: 0.16), borderRadius: BorderRadius.circular(20), border: Border.all(color: green.withValues(alpha: 0.6))),
+          child: Text(tr('Lansman fiyatı'), style: const TextStyle(color: green, fontSize: 12, fontWeight: FontWeight.w800)),
+        ),
+        const SizedBox(width: 8),
+        Expanded(
+          child: Text(
+            tr('Fiyatlar {0} tarihinde yeni aboneler için artar. Şimdi abone olursanız fiyatınız, aboneliğiniz sürdükçe değişmez.', [dmy(next)]),
+            style: const TextStyle(color: green, fontSize: 12.5, fontWeight: FontWeight.w600, height: 1.35),
           ),
-        ]),
-      );
+        ),
+      ]),
+    );
+  }
 }
 
 /// Ek soru paketi: aylık hak bitince kullanılan, süresi dolmayan soru hakkı.

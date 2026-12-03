@@ -212,6 +212,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 /* ——— Fiyatlar ——— */
 .plans { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); align-items: stretch; }
 .plan { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 28px 24px; display: grid; gap: 16px; align-content: start; position: relative; }
+.launch { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 0 26px; padding: 12px 16px; border-radius: 14px; background: var(--surface); border: 1px dashed var(--mint); font-weight: 600; }
+.launch-tag { background: var(--mint-fill); color: #fff; font-size: .8rem; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
 .plan.best { border: 2px solid var(--mint); box-shadow: var(--shadow); }
 .plan .tag { position: absolute; top: -13px; left: 24px; background: var(--mint-fill); color: #fff; font-size: .78rem; font-weight: 800; padding: 4px 10px; border-radius: 999px; letter-spacing: .02em; }
 .price { display: flex; align-items: baseline; gap: 6px; font-variant-numeric: tabular-nums; }
