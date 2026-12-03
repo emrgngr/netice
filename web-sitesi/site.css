@@ -85,8 +85,6 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 }
 .nav .wrap { display: flex; align-items: center; gap: 20px; min-height: 66px; max-width: 1440px; }
 .nav .brand { flex-shrink: 0; }
-/* Geniş ekranda logo zaten ana sayfaya gider; "Ana sayfa" yalnız açılır menüde görünür. */
-@media (min-width: 821px) { .menu a[href="index.html"]:not(.btn) { display: none; } }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.25rem; letter-spacing: -.02em; }
 .brand img { width: 34px; height: 34px; border-radius: 9px; }
 .nav .brand img.logo { flex-shrink: 0; max-width: none; }
@@ -110,6 +108,16 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 html.nav-dar .nav .wrap { flex-wrap: wrap; row-gap: 0; padding-top: 6px; }
 html.nav-dar .nav .menu { order: 3; flex: 1 0 100%; margin-left: 0; justify-content: center; flex-wrap: wrap; padding: 2px 0 10px; }
 html.nav-dar .nav .wrap > :not(.brand):not(.menu):not(.menu-btn) { margin-left: auto; }
+/* İkinci satır da taşarsa önce yazılar sıkılaşır, o da yetmezse telefondaki gibi açılır menüye geçer (site.js). */
+html.nav-dar.nav-sik .nav .menu { gap: 2px; }
+html.nav-dar.nav-sik .nav .menu a { font-size: .84rem; padding: 7px 8px; }
+html.nav-acilir .nav .wrap { flex-wrap: nowrap; padding-top: 0; }
+html.nav-acilir .menu-btn { display: inline-flex; }
+html.nav-acilir .nav .menu { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: stretch; gap: 2px;
+  background: var(--surface); border-bottom: 1px solid var(--line); padding: 10px 16px 16px; margin: 0; }
+html.nav-acilir .nav .menu.open { display: flex; }
+html.nav-acilir .nav .menu a { border-radius: 10px; padding: 12px; font-size: .95rem; }
+html.nav-acilir .nav .menu .btn { margin-top: 6px; justify-content: center; }
 /* Diğer dillerde menü yazıları bir tık küçük (çeviriler Türkçeden uzun). */
 html:not([lang="tr"]) .menu a { font-size: .88rem; padding: 8px 9px; }
 html:not([lang="tr"]) .menu a.btn { font-size: .9rem; }

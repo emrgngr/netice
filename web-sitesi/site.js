@@ -7,7 +7,7 @@
   function menuOlc() {
     if (!navWrap || !menu) return;
     var kok = document.documentElement;
-    kok.classList.remove('nav-dar');
+    kok.classList.remove('nav-dar', 'nav-sik', 'nav-acilir');
     if (window.innerWidth <= 820) return; // telefonda zaten açılır menü
     var sigmiyor = navWrap.scrollWidth > navWrap.clientWidth + 1;
     var logo = navWrap.querySelector('.brand img.logo');
@@ -18,7 +18,18 @@
     var son = menu.lastElementChild, dil = navWrap.lastElementChild;
     if (son && son.getBoundingClientRect().right > navWrap.getBoundingClientRect().right + 1) sigmiyor = true;
     if (dil && dil !== menu && dil.getBoundingClientRect().right > window.innerWidth) sigmiyor = true;
-    if (sigmiyor) kok.classList.add('nav-dar');
+    if (!sigmiyor) return;
+    // İki satır: altta bütün menü. Menü satırı da kırılırsa önce sıkılaştır, yine sığmazsa açılır menü.
+    kok.classList.add('nav-dar');
+    var tekSatir = function () {
+      var ilk = menu.firstElementChild, son2 = menu.lastElementChild;
+      return !ilk || Math.abs(ilk.getBoundingClientRect().top - son2.getBoundingClientRect().top) < 8;
+    };
+    if (tekSatir()) return;
+    kok.classList.add('nav-sik');
+    if (tekSatir()) return;
+    kok.classList.remove('nav-dar', 'nav-sik');
+    kok.classList.add('nav-acilir');
   }
   menuOlc();
   window.addEventListener('resize', menuOlc);
