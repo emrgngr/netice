@@ -169,7 +169,8 @@ jobs:
             mv build/site/video/tr/bilgisayar.mp4 build/site/video/netice_bilgisayar.mp4
             [ -f build/site/video/tr/bilgisayar.jpg ] && mv build/site/video/tr/bilgisayar.jpg build/site/video/netice_bilgisayar.jpg
           fi
-          rm -rf build/site/video/tr
+          # Türkçe Akademi bölümleri (akademi.html) video/tr/ altında kalır; diğer Türkçe kopyalar silinir.
+          find build/site/video/tr -maxdepth 1 -type f ! -name 'akademi_*' -delete 2>/dev/null || true
           find build/site -size +25M -print | sed 's/^/::error::25 MiB sınırını aşıyor: /' | grep . && exit 1 || true
 
       - uses: actions/upload-artifact@v4
