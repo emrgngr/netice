@@ -256,6 +256,10 @@ void main() {
     test('takma adla giriş, aynı ad başka cihazda olmaz, sınır', () {
       final s = race(max: 2);
       expect(s.join(code: '777777', number: '', device: 'a', name: ' x ').error, 'nick');
+      // Çince/Korece tek karakterli adlar geçerli.
+      expect(OnlineExamSession.nickLongEnough('伟'), isTrue);
+      expect(OnlineExamSession.nickLongEnough('민'), isTrue);
+      expect(OnlineExamSession.nickLongEnough('A'), isFalse);
       final a = s.join(code: '777777', number: '', device: 'a', name: 'Elif  K');
       expect(a.ok, isTrue);
       expect(a.data['nick'], 'Elif K');
