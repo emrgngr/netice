@@ -2,6 +2,28 @@
 (function () {
   var btn = document.querySelector('.menu-btn');
   var menu = document.querySelector('.menu');
+  // Masaüstünde menü (özellikle çevrilmiş dillerde) tek satıra sığmıyorsa iki satıra geç; logo hiç sıkışmasın.
+  var navWrap = document.querySelector('.nav .wrap');
+  function menuOlc() {
+    if (!navWrap || !menu) return;
+    var kok = document.documentElement;
+    kok.classList.remove('nav-dar');
+    if (window.innerWidth <= 820) return; // telefonda zaten açılır menü
+    var sigmiyor = navWrap.scrollWidth > navWrap.clientWidth + 1;
+    var logo = navWrap.querySelector('.brand img.logo');
+    if (logo && logo.naturalWidth) {
+      var dogal = logo.naturalWidth / logo.naturalHeight * logo.getBoundingClientRect().height;
+      if (logo.getBoundingClientRect().width < dogal - 2) sigmiyor = true;
+    }
+    var son = menu.lastElementChild, dil = navWrap.lastElementChild;
+    if (son && son.getBoundingClientRect().right > navWrap.getBoundingClientRect().right + 1) sigmiyor = true;
+    if (dil && dil !== menu && dil.getBoundingClientRect().right > window.innerWidth) sigmiyor = true;
+    if (sigmiyor) kok.classList.add('nav-dar');
+  }
+  menuOlc();
+  window.addEventListener('resize', menuOlc);
+  window.addEventListener('load', menuOlc);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(menuOlc);
   if (btn && menu) {
     btn.addEventListener('click', function () {
       var open = menu.classList.toggle('open');
