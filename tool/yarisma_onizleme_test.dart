@@ -254,6 +254,22 @@ void main() {
       await shot(tester, app(RaceScreen(questionIds: ids, title: 'Biyoloji · Hücre ve organeller'), dark), desk, 'yarisma/4b_masaustu_kurulum_ucretsiz$n');
       AppStore.proFreeOnThisPlatform = true;
       store.trialStart = trial;
+      // Karışık kaynak: nottan üretilen + yüklenen soru bankası belgesi + soru klasörü.
+      final bank = BankStore.instance;
+      final qf = bank.addFolder('Biyoloji soru bankası', FolderKind.questions);
+      final kNow = DateTime(2026, 12, 3);
+      BankQuestion extra(String id, String text, {String? folderId, String source = ''}) => BankQuestion(
+            id: id, subject: 'Biyoloji', grade: '9. sınıf', topic: 'Hücre', text: text,
+            choices: const ['A', 'B', 'C', 'D'], choiceCount: 4, correct: const {0},
+            folderId: folderId, source: source, created: kNow, updated: kNow);
+      if (bank.questionById('kx0') == null) {
+        bank.addQuestions([
+          for (var i = 0; i < 6; i++) extra('kx$i', 'Belgedeki soru ${i + 1}', source: 'Hücre yaprak testi · soru ${i + 1}'),
+          for (var i = 0; i < 8; i++) extra('kf$i', 'Klasördeki soru ${i + 1}', folderId: qf.id),
+        ]);
+      }
+      final mixed = [...ids, for (var i = 0; i < 6; i++) 'kx$i', for (var i = 0; i < 8; i++) 'kf$i'];
+      await shot(tester, app(RaceScreen(questionIds: mixed, title: 'Biyoloji tekrar'), dark), desk, 'yarisma/4c_masaustu_kaynaklar$n');
       now = DateTime(2026, 12, 2, 20, 0);
       await shot(tester, app(RaceScreen(questionIds: ids, debugSession: race(started: false), debugUrl: 'http://192.168.43.1:47830'), dark), desk,
           'yarisma/5_masaustu_bekleme$n');

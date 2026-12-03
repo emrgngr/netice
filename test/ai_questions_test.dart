@@ -60,7 +60,10 @@ void main() {
     await usage.load(dir: dir);
     store = BankStore.forTest();
   });
-  tearDown(() => dir.delete(recursive: true));
+  tearDown(() async {
+    await usage.saved;
+    await dir.delete(recursive: true);
+  });
 
   test('cihaz kimliği üretilir ve kalıcıdır', () async {
     expect(usage.device, matches(RegExp(r'^[a-z0-9]{24}$')));

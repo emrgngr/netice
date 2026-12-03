@@ -424,7 +424,7 @@ class _QuestionsTabState extends State<QuestionsTab> with _BankListener {
                 icon: const Icon(Icons.auto_stories_rounded),
               ),
               IconButton(
-                tooltip: tr('Bu sorularla çalış ve yarış'),
+                tooltip: tr('Bu sorularla yarışma başlat'),
                 onPressed: () => RaceScreen.open(context, questionIds: [for (final q in list) if (_sel.contains(q.id)) q.id]),
                 icon: const Icon(Icons.emoji_events_outlined),
               ),
@@ -1122,6 +1122,8 @@ class _NotesTabState extends State<NotesTab> with _BankListener {
                           _toggle(n.id);
                         case 'archive':
                           archiveNotesWithUndo(context, [n.id], archived: !n.archived);
+                        case 'extract':
+                          ExtractQuestionsScreen.openNote(context, n);
                         case 'delete':
                           _delete({n.id});
                       }
@@ -1226,6 +1228,11 @@ class NoteCard extends StatelessWidget {
                   PopupMenuItem(value: 'move', child: ListTile(leading: const Icon(Icons.drive_file_move_outline), title: Text(tr('Klasöre taşı')))),
                   if (folder != null)
                     PopupMenuItem(value: 'out', child: ListTile(leading: const Icon(Icons.folder_off_outlined), title: Text(tr('Klasörden çıkar')))),
+                  if (n.body.trim().length >= 40 || n.imageIds.isNotEmpty)
+                    PopupMenuItem(
+                      value: 'extract',
+                      child: ListTile(leading: const Icon(Icons.document_scanner_outlined), title: Text(tr('Bu belgedeki soruları ayıkla'))),
+                    ),
                   PopupMenuItem(value: 'select', child: ListTile(leading: const Icon(Icons.checklist_rounded), title: Text(tr('Seç')))),
                   PopupMenuItem(
                     value: 'archive',
@@ -1383,9 +1390,11 @@ class _BookletsTabState extends State<BookletsTab> with SelectableState<Booklets
                       ));
                     }
                     if (v == 'select') sel.start(b.id);
+                    if (v == 'race') RaceScreen.open(context, questionIds: b.questionIds, title: b.name);
                     if (v == 'delete') _delete([b.id]);
                   },
                   itemBuilder: (_) => [
+                    if (b.questionIds.isNotEmpty) PopupMenuItem(value: 'race', child: Text(tr('Bu kitapçıkla yarışma başlat'))),
                     PopupMenuItem(value: 'copy', child: Text(tr('Kopyasını oluştur'))),
                     PopupMenuItem(value: 'select', child: Text(tr('Seç'))),
                     PopupMenuItem(value: 'delete', child: Text(tr('Sil'), style: const TextStyle(color: NColors.coral))),

@@ -10,6 +10,7 @@ import '../race_screen.dart';
 import '../theme.dart';
 import 'ai_questions_screen.dart';
 import 'bank_widgets.dart';
+import 'extract_screen.dart';
 import 'booklet_wizard_screen.dart';
 import 'library_screen.dart' show QuestionCard;
 import 'question_editor_screen.dart';
@@ -157,17 +158,28 @@ class _NoteFlowCardState extends State<NoteFlowCard> {
               for (final (i, s) in steps.indexed) _StepRow(step: s, index: i + 1, current: i == next, last: i == steps.length - 1),
             ]),
           ),
-        // Sınav öncesi çalışma: bu notun sorularıyla tek başına ya da arkadaşlarla yarış.
-        if (qs.isNotEmpty)
+        // Sınav öncesi çalışma: bu notun sorularıyla tek başına ya da arkadaşlarla
+        // yarış. Not, hazır soruları olan bir belgeyse (soru bankası, test kitabı)
+        // sorular yapay zekâ üretmeden belgeden ayıklanabilir.
+        if (qs.isNotEmpty || note.body.trim().length >= 40 || note.imageIds.isNotEmpty)
           Padding(
             padding: const EdgeInsets.fromLTRB(14, 0, 14, 12),
             child: Align(
               alignment: AlignmentDirectional.centerStart,
-              child: OutlinedButton.icon(
-                onPressed: () => RaceScreen.open(context, questionIds: [for (final q in qs) q.id], title: note.displayTitle),
-                icon: const Icon(Icons.emoji_events_outlined),
-                label: Text(tr('Yarışma başlat')),
-              ),
+              child: Wrap(spacing: 8, runSpacing: 8, children: [
+                if (qs.isNotEmpty)
+                  OutlinedButton.icon(
+                    onPressed: () => RaceScreen.open(context, questionIds: [for (final q in qs) q.id], title: note.displayTitle),
+                    icon: const Icon(Icons.emoji_events_outlined),
+                    label: Text(tr('Yarışma başlat')),
+                  ),
+                if (note.body.trim().length >= 40 || note.imageIds.isNotEmpty)
+                  OutlinedButton.icon(
+                    onPressed: () => ExtractQuestionsScreen.openNote(context, note),
+                    icon: const Icon(Icons.document_scanner_outlined),
+                    label: Text(tr('Belgedeki hazır soruları ayıkla')),
+                  ),
+              ]),
             ),
           ),
       ]),

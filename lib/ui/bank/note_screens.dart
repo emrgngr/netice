@@ -8,6 +8,7 @@ import '../report_preview_screen.dart';
 import '../theme.dart';
 import '../widgets.dart';
 import 'bank_widgets.dart';
+import 'extract_screen.dart';
 import 'folders.dart';
 import 'image_tools.dart';
 import 'note_flow.dart';
@@ -364,6 +365,7 @@ class NoteViewScreen extends StatelessWidget {
                 tooltip: tr('Diğer'),
                 onSelected: (v) async {
                   if (v == 'move') await moveToFolder(context, FolderKind.notes, {n.id});
+                  if (v == 'extract' && context.mounted) await ExtractQuestionsScreen.openNote(context, n);
                   if (v == 'archive' && context.mounted) archiveNotesWithUndo(context, [n.id], archived: !n.archived);
                   if (v == 'delete' && context.mounted) {
                     final removed = bank.removeNotes([n.id]);
@@ -381,6 +383,11 @@ class NoteViewScreen extends StatelessWidget {
                   }
                 },
                 itemBuilder: (_) => [
+                  if (n.body.trim().length >= 40 || n.imageIds.isNotEmpty)
+                    PopupMenuItem(
+                      value: 'extract',
+                      child: ListTile(leading: const Icon(Icons.document_scanner_outlined), title: Text(tr('Bu belgedeki soruları ayıkla'))),
+                    ),
                   PopupMenuItem(value: 'move', child: ListTile(leading: const Icon(Icons.drive_file_move_outline), title: Text(tr('Klasöre taşı')))),
                   PopupMenuItem(
                     value: 'archive',
