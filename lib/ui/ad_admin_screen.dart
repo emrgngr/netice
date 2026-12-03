@@ -776,7 +776,7 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                 ),
                 const SizedBox(height: 16),
                 TextFormField(
-                  key: ValueKey('wa-${s.whatsapp}'),
+                  key: const ValueKey('wa'),
                   initialValue: s.whatsapp,
                   keyboardType: TextInputType.phone,
                   decoration: const InputDecoration(
@@ -796,7 +796,7 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                 Text('Ülke koduyla yazın (ör. 90 532 …). Yazarsanız formda "WhatsApp" düğmesi de çıkar.', style: sub()),
                 const SizedBox(height: 12),
                 TextFormField(
-                  key: ValueKey('mail-${s.contactEmail}'),
+                  key: const ValueKey('mail'),
                   initialValue: s.contactEmail,
                   keyboardType: TextInputType.emailAddress,
                   decoration: const InputDecoration(
@@ -823,7 +823,7 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                 const SizedBox(height: 8),
                 for (final n in SocialNetwork.values) ...[
                   TextFormField(
-                    key: ValueKey('sosyal-${n.key}-${s.social[n.key] ?? ''}'),
+                    key: ValueKey('sosyal-${n.key}'),
                     initialValue: s.social[n.key] ?? '',
                     keyboardType: TextInputType.url,
                     decoration: InputDecoration(
