@@ -315,11 +315,56 @@ class OnlineEvent {
 }
 
 /// Bir öğrencinin oturumdaki yeri.
+/// Yarışmacı avatarı: hazır simgeler ve renkler (fotoğraf yok: çocuklar için
+/// güvenli, internetsiz). Biçim "simge-renk", ör. "3-11".
+class RaceAvatar {
+  static const emojis = [
+    '🦊', '🐼', '🐨', '🦁', '🐯', '🐸', '🐵', '🐧', '🦉', '🐢', '🐙', '🦄', '🐝', '🦋', '🐬', '🐳',
+    '🦖', '🐲', '🐱', '🐶', '🐰', '🐻', '🐮', '🐷', '🦒', '🦓', '🐘', '🦔', '🦦', '🦩', '🦜', '🐞',
+    '🦈', '🐺', '🦝', '🐿️', '🦥', '🐹', '🐔', '🦚', '🐠', '🦀', '🐌', '🦕', '🐊', '🦘', '🦬', '🐆',
+    '🚀', '🛸', '⚽', '🏀', '🎾', '🏐', '🎸', '🎨', '🎧', '📚', '🔭', '🧪', '🧩', '🎯', '🏆', '👑',
+    '🌟', '🌈', '🔥', '⚡', '❄️', '🌙', '☀️', '🌊', '🍀', '🌻', '🌵', '🍄', '🍉', '🍓', '🍕', '🧁',
+    '🤖', '👾', '🦸', '🧙', '🥷', '🧑‍🚀', '🧑‍🔬', '🧑‍🎨', '😎', '🤓', '🥳', '🤠', '👻', '💎', '🪐', '🌍',
+  ];
+  static const colors = [
+    0xFF10B981, 0xFF0EA5E9, 0xFF6366F1, 0xFF8B5CF6, 0xFFEC4899, 0xFFF43F5E, 0xFFF97316, 0xFFF59E0B,
+    0xFF84CC16, 0xFF14B8A6, 0xFF06B6D4, 0xFF3B82F6, 0xFFA855F7, 0xFFD946EF, 0xFF64748B, 0xFF1E293B,
+  ];
+
+  /// Gelen değeri doğrular; geçersizse boş döner.
+  static String clean(String v) {
+    final m = RegExp(r'^(\d{1,3})-(\d{1,2})$').firstMatch(v.trim());
+    if (m == null) return '';
+    final e = int.parse(m[1]!), c = int.parse(m[2]!);
+    return e < emojis.length && c < colors.length ? '$e-$c' : '';
+  }
+
+  /// Seçilmemişse addan türetilen sabit avatar.
+  static (int, int) of(String avatar, String name) {
+    final v = clean(avatar);
+    if (v.isNotEmpty) {
+      final p = v.split('-');
+      return (int.parse(p[0]), int.parse(p[1]));
+    }
+    var h = 7;
+    for (final r in name.runes) {
+      h = (h * 31 + r) & 0x7fffffff;
+    }
+    return (h % 48, (h ~/ 48) % colors.length);
+  }
+}
+
 class OnlineSeat {
   final Student student;
 
   /// Tarayıcıya verilen gizli anahtar; her istekte gelir.
   String? token;
+
+  /// Yarışmada seçilen avatar ("simge-renk", [RaceAvatar]); boşsa addan türer.
+  String avatar = '';
+
+  /// Avatar sırası ve renk sırası.
+  (int, int) get avatarOf => RaceAvatar.of(avatar, student.firstName);
 
   /// Öğrencinin tarayıcısının kimliği (aynı numara ikinci cihazdan açılamaz).
   String? device;
@@ -508,11 +553,11 @@ class OnlineExamSession extends ChangeNotifier {
 
   /// Öğrenci sınava girer. Hata kodları: code, closed, notStarted, number,
   /// name, taken, late, paused. Onay gerekiyorsa `pending: true` döner.
-  OnlineReply join({required String code, required String number, required String device, String name = ''}) {
+  OnlineReply join({required String code, required String number, required String device, String name = '', String avatar = ''}) {
     if (ended) return const OnlineReply.fail('closed');
     if (code.trim() != roomCode) return const OnlineReply.fail('code');
     if (paused) return const OnlineReply.fail('paused');
-    if (race) return _joinRace(name, device);
+    if (race) return _joinRace(name, device, avatar);
     final seat = seats[normalizeNumber(number)];
     if (seat == null) return const OnlineReply.fail('number');
     if (settings.idCheck == OnlineIdCheck.nameStart && !_nameMatches(seat.student, name)) {
@@ -544,7 +589,7 @@ class OnlineExamSession extends ChangeNotifier {
 
   /// Takma adla yarışmaya giriş. Hata kodları: nick (çok kısa), nickTaken
   /// (başka cihazda kullanılıyor), full (yer kalmadı).
-  OnlineReply _joinRace(String name, String device) {
+  OnlineReply _joinRace(String name, String device, String avatar) {
     final nick = cleanNick(name);
     final key = _fold(nick);
     if (!nickLongEnough(nick) || key.isEmpty) return const OnlineReply.fail('nick');
@@ -555,21 +600,29 @@ class OnlineExamSession extends ChangeNotifier {
     seat ??= device.isEmpty ? null : seats.values.where((s) => s.device == device).firstOrNull;
     if (seat != null) {
       seat.lastSeen = t;
+      if (RaceAvatar.clean(avatar).isNotEmpty) seat.avatar = RaceAvatar.clean(avatar);
       seat.events.add(OnlineEvent(t, 'reconnect'));
       notifyListeners();
-      return OnlineReply.ok({'token': seat.token, 'pending': false, 'nick': seat.student.firstName});
+      return OnlineReply.ok({'token': seat.token, 'pending': false, 'nick': seat.student.firstName, 'av': _av(seat)});
     }
     if (seats.length >= settings.maxPlayers.clamp(2, OnlineExamSettings.playerLimit)) return const OnlineReply.fail('full');
     seat = OnlineSeat(Student(id: 'race${seats.length + 1}', firstName: nick, lastName: '', number: '${seats.length + 1}', className: ''));
     seats['n:$key'] = seat;
     seat.device = device;
+    seat.avatar = RaceAvatar.clean(avatar);
     seat.token = _newToken();
     seat.lastSeen = t;
     seat.joinedAt = t;
     _deal(seat);
     seat.events.add(OnlineEvent(t, 'join'));
     notifyListeners();
-    return OnlineReply.ok({'token': seat.token, 'pending': false, 'nick': nick});
+    return OnlineReply.ok({'token': seat.token, 'pending': false, 'nick': nick, 'av': _av(seat)});
+  }
+
+  /// Tarayıcıya giden avatar: [simge, renk (#RRGGBB)].
+  static List<Object> _av(OnlineSeat s) {
+    final (e, c) = s.avatarOf;
+    return [RaceAvatar.emojis[e], '#${(RaceAvatar.colors[c] & 0xFFFFFF).toRadixString(16).padLeft(6, '0')}'];
   }
 
   /// Takma ad: boşluklar sadeleşir, en çok 20 karakter, kontrol karakteri yok.
@@ -696,7 +749,7 @@ class OnlineExamSession extends ChangeNotifier {
     if (seat.pending) return const OnlineReply.ok({'pending': true});
     // Sınav başlamadan sorular gönderilmez.
     if (!started) {
-      return OnlineReply.ok({'exam': exam.name, 'student': _shortName(seat.student), 'started': false, 'questions': const []});
+      return OnlineReply.ok({'exam': exam.name, 'student': _shortName(seat.student), if (race) 'av': _av(seat), 'started': false, 'questions': const []});
     }
     final list = <Map<String, Object?>>[];
     for (var v = 0; v < seat.order.length; v++) {
@@ -741,6 +794,7 @@ class OnlineExamSession extends ChangeNotifier {
       'teacher': teacher,
       'school': school,
       'student': _shortName(seat.student),
+      if (race) 'av': _av(seat),
       'started': started,
       'remaining': remainingFor(seat),
       'locked': seat.locked,
@@ -916,6 +970,7 @@ class OnlineExamSession extends ChangeNotifier {
     Map<String, Object?> row(int i) => {
       'rank': i + 1,
       'name': list[i].name,
+      'av': _av(list[i].seat),
       'correct': list[i].correct,
       'answered': list[i].correct + list[i].wrong,
       'done': list[i].seat.submitted,

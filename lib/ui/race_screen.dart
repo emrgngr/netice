@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
@@ -296,26 +297,38 @@ class _RaceScreenState extends State<RaceScreen> {
     final mine = s.seats.values.where((x) => x.device == 'host').firstOrNull;
     if (mine != null) return _play(s, mine.token!);
     final c = TextEditingController();
+    var av = RaceAvatar.of('', '${DateTime.now().microsecondsSinceEpoch}');
     final nick = await showDialog<String>(
       context: context,
-      builder: (ctx) => AlertDialog(
-        title: Text(tr('Sen de yarış')),
-        content: TextField(
-          controller: c,
-          autofocus: true,
-          maxLength: 20,
-          decoration: InputDecoration(labelText: tr('Takma adın'), helperText: tr('Katılanlar sıralamada bu adı görür.')),
-          onSubmitted: (v) => Navigator.pop(ctx, v),
+      builder: (ctx) => StatefulBuilder(
+        builder: (ctx, set) => AlertDialog(
+          title: Text(tr('Sen de yarış')),
+          content: SizedBox(
+            width: 420,
+            child: SingleChildScrollView(
+              child: Column(mainAxisSize: MainAxisSize.min, children: [
+                TextField(
+                  controller: c,
+                  autofocus: true,
+                  maxLength: 20,
+                  decoration: InputDecoration(labelText: tr('Takma adın'), helperText: tr('Katılanlar sıralamada bu adı görür.')),
+                  onSubmitted: (v) => Navigator.pop(ctx, v),
+                ),
+                const SizedBox(height: 8),
+                RaceAvatarPicker(value: av, onChanged: (v) => set(() => av = v)),
+              ]),
+            ),
+          ),
+          actions: [
+            TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('Vazgeç'))),
+            FilledButton(onPressed: () => Navigator.pop(ctx, c.text), child: Text(tr('Katıl'))),
+          ],
         ),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('Vazgeç'))),
-          FilledButton(onPressed: () => Navigator.pop(ctx, c.text), child: Text(tr('Katıl'))),
-        ],
       ),
     );
     c.dispose();
     if (nick == null || !mounted) return;
-    final r = s.join(code: s.roomCode, number: '', device: 'host', name: nick);
+    final r = s.join(code: s.roomCode, number: '', device: 'host', name: nick, avatar: '${av.$1}-${av.$2}');
     if (!r.ok) {
       toast(context, switch (r.error) {
         'nickTaken' => tr('Bu ad kullanılıyor, başka bir ad seç.'),
@@ -1054,6 +1067,116 @@ class _RaceScreenState extends State<RaceScreen> {
 }
 
 /// Sıralama tablosunda bir satır.
+/// Yarışmacının avatarı: renkli daire içinde simge.
+class RaceAvatarBadge extends StatelessWidget {
+  final (int, int) avatar;
+  final double size;
+  final bool selected;
+  const RaceAvatarBadge({super.key, required this.avatar, this.size = 34, this.selected = false});
+
+  static const emojiFonts = ['Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'];
+
+  @override
+  Widget build(BuildContext context) => Container(
+    width: size,
+    height: size,
+    alignment: Alignment.center,
+    decoration: BoxDecoration(
+      color: Color(RaceAvatar.colors[avatar.$2]),
+      shape: BoxShape.circle,
+      border: selected ? Border.all(color: Theme.of(context).colorScheme.onSurface, width: 3) : null,
+    ),
+    child: Text(
+      RaceAvatar.emojis[avatar.$1],
+      textScaler: TextScaler.noScaling,
+      style: TextStyle(fontSize: size * 0.56, height: 1.1, fontFamilyFallback: emojiFonts),
+    ),
+  );
+}
+
+/// Avatar seçici: 96 simge ve 16 renk, "Rastgele" düğmesi.
+class RaceAvatarPicker extends StatelessWidget {
+  final (int, int) value;
+  final ValueChanged<(int, int)> onChanged;
+  const RaceAvatarPicker({super.key, required this.value, required this.onChanged});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(children: [
+          RaceAvatarBadge(avatar: value, size: 56),
+          const SizedBox(width: 12),
+          Expanded(child: Text(tr('Avatarın'), style: const TextStyle(fontWeight: FontWeight.w800))),
+          TextButton.icon(
+            onPressed: () {
+              final r = math.Random();
+              onChanged((r.nextInt(RaceAvatar.emojis.length), r.nextInt(RaceAvatar.colors.length)));
+            },
+            icon: const Icon(Icons.casino_outlined),
+            label: Text(tr('Rastgele')),
+          ),
+        ]),
+        const SizedBox(height: 8),
+        SizedBox(
+          height: 180,
+          child: GridView.count(
+            crossAxisCount: 8,
+            mainAxisSpacing: 4,
+            crossAxisSpacing: 4,
+            children: [
+              for (var i = 0; i < RaceAvatar.emojis.length; i++)
+                InkWell(
+                  customBorder: const CircleBorder(),
+                  onTap: () => onChanged((i, value.$2)),
+                  child: Container(
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: i == value.$1 ? NColors.emerald.withValues(alpha: 0.18) : null,
+                      border: i == value.$1 ? Border.all(color: NColors.emerald, width: 2) : null,
+                    ),
+                    child: Text(
+                      RaceAvatar.emojis[i],
+                      textScaler: TextScaler.noScaling,
+                      style: const TextStyle(fontSize: 20, fontFamilyFallback: RaceAvatarBadge.emojiFonts),
+                    ),
+                  ),
+                ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 10),
+        Text(tr('Rengi'), style: TextStyle(color: t.colorScheme.onSurfaceVariant, fontWeight: FontWeight.w700)),
+        const SizedBox(height: 6),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          for (var c = 0; c < RaceAvatar.colors.length; c++)
+            Semantics(
+              button: true,
+              selected: c == value.$2,
+              child: InkWell(
+                customBorder: const CircleBorder(),
+                onTap: () => onChanged((value.$1, c)),
+                child: Container(
+                  width: 30,
+                  height: 30,
+                  decoration: BoxDecoration(
+                    color: Color(RaceAvatar.colors[c]),
+                    shape: BoxShape.circle,
+                    border: c == value.$2 ? Border.all(color: t.colorScheme.onSurface, width: 3) : null,
+                  ),
+                ),
+              ),
+            ),
+        ]),
+      ],
+    );
+  }
+}
+
 class RaceRow extends StatelessWidget {
   final int rank;
   final RaceScore score;
@@ -1104,6 +1227,8 @@ class RaceRow extends StatelessWidget {
               style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800),
             ),
           ),
+          const SizedBox(width: 8),
+          RaceAvatarBadge(avatar: seat.avatarOf, size: 34),
           const SizedBox(width: 10),
           Expanded(
             child: Column(

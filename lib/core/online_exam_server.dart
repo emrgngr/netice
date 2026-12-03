@@ -137,6 +137,7 @@ class OnlineExamServer {
           number: '${b['number'] ?? ''}',
           device: '${b['device'] ?? ''}',
           name: '${b['name'] ?? ''}',
+          avatar: '${b['avatar'] ?? ''}',
         );
         if (r.error == 'code' || r.error == 'number' || r.error == 'name') {
           final old = t == null || now.difference(t.$2) > const Duration(minutes: 2) ? (0, now) : t;

@@ -41,6 +41,11 @@ Future<void> loadFonts([String lang = 'tr']) async {
     loader.addFont(Future.value(ByteData.sublistView(File(f).readAsBytesSync())));
   }
   await loader.load();
+  // Renkli simgeler (yarışma avatarları vb.).
+  final emoji = File('/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf');
+  if (emoji.existsSync()) {
+    await (FontLoader('Noto Color Emoji')..addFont(Future.value(ByteData.sublistView(emoji.readAsBytesSync())))).load();
+  }
   final icons = FontLoader('MaterialIcons');
   final iconFile = File('${Platform.environment['FLUTTER_ROOT'] ?? '/opt/sdk/flutter'}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf');
   if (iconFile.existsSync()) {
