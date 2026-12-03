@@ -28,4 +28,10 @@ void main() {
     expect(monthlyNoteText('About \$6.67 a month · best value', '\$79.99 / year', 1),
         'About \$8.67 a month · best value');
   });
+
+  test('lansman fiyatı: bir sonraki artış günü', () {
+    expect(nextPriceIncrease(DateTime(2026, 12, 3)), DateTime(2027, 11, 19));
+    expect(nextPriceIncrease(DateTime(2027, 11, 18)), DateTime(2027, 11, 19));
+    expect(nextPriceIncrease(DateTime(2027, 11, 19)), DateTime(2028, 11, 19));
+  });
 }

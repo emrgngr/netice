@@ -131,3 +131,11 @@ String multiplyPriceText(String text, double factor) {
   final x = n.value * factor;
   return n.replace(text, n.decimals > 0 ? (x * 100).round() / 100 : x.roundToDouble());
 }
+
+/// Yeni aboneler için bir sonraki %30 artış günü (lansman fiyatının son günü
+/// bundan bir gün öncesidir).
+DateTime nextPriceIncrease(DateTime now, {DateTime? base}) {
+  final b = base ?? proPriceBaseDate;
+  final y = priceIncreaseYears(now, base: b) + 1;
+  return DateTime(b.year + y, b.month, b.day);
+}
