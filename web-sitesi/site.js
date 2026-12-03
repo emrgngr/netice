@@ -128,11 +128,10 @@
   var kutu = document.querySelector('[data-sosyal]');
   if (!kutu || !window.fetch) return;
   fetch('/sosyal.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) {
-    var var_ = false;
+    // Simgeler her zaman görünür; adresi girilen hesap tıklanabilir olur.
     kutu.querySelectorAll('[data-sosyal-ag]').forEach(function (a) {
       var u = j && j[a.getAttribute('data-sosyal-ag')];
-      if (typeof u === 'string' && /^https:\/\//.test(u)) { a.href = u; a.hidden = false; var_ = true; }
+      if (typeof u === 'string' && /^https:\/\//.test(u)) { a.href = u; a.classList.add('acik'); }
     });
-    kutu.hidden = !var_;
   }).catch(function () {});
 })();
