@@ -50,6 +50,9 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.17', [
+        ReleaseItem(tr('Yeni Netice logosu: uygulama simgesi, açılış ekranı ve uygulama içindeki logolar yenilendi.')),
+      ]),
       ReleaseNote('1.0.16', [
         ReleaseItem(tr('Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).')),
         ReleaseItem(tr('Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.')),
