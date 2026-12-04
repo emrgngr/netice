@@ -9,6 +9,7 @@ import 'package:material_ui/material_ui.dart';
 import '../core/progress.dart';
 import '../ui/scope.dart';
 import 'compat.dart';
+
 import 'package:qr/qr.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:video_player/video_player.dart';
@@ -296,6 +297,299 @@ class _AdSlotState extends State<AdSlot> {
   }
 }
 
+/// Sayfadaki uygun reklamlar (hedef kitle: dil, ülke, sınav grubu).
+List<Ad> adsForPage(BuildContext context, AdPage page, AdFormat format) {
+  final store = context.findAncestorWidgetOfExactType<ProgressScope>()?.notifier;
+  if (store == null) return const [];
+  final aud = AdAudience(lang: L10n.code, country: deviceCountry(), institution: store.exam.group, now: DateTime.now());
+  final list = AdService.instance.adsFor(page, format, aud);
+  return adVideoSupported ? list : list.where((a) => a.type != AdType.video).toList();
+}
+
+/// Tam ekran reklam (geçiş reklamı). Yalnız doğal duraklarda çağrılır:
+/// deneme sonucu öncesi, günlük paket sonu, hap destesi sonu. Soru
+/// çözerken asla çıkmaz. 5 saniye sonra kapatılabilir; günlük sınır ve
+/// iki reklam arası süre Reklam yönetimi > Ayarlar'dan.
+class AdInterstitial extends StatefulWidget {
+  final Ad ad;
+  final List<File> files;
+  final bool variantB;
+  final int closeAfter;
+  const AdInterstitial({super.key, required this.ad, required this.files, this.variantB = false, this.closeAfter = 5});
+
+  /// Uygunsa reklamı açar ve kapatılınca döner; uygun değilse hemen döner.
+  static Future<void> maybeShow(BuildContext context, AdPage page) async {
+    final ads = AdService.instance;
+    if (!ads.fullscreenAllowed()) return;
+    final list = adsForPage(context, page, AdFormat.fullscreen);
+    if (list.isEmpty) return;
+    final rotation = weightedRotation(list);
+    final ad = rotation[math.Random().nextInt(rotation.length)];
+    final b = ads.useVariantB(ad);
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final files = adDisplayFiles(ad, dark: dark, variantB: b) ?? ads.filesFor(ad);
+    if (files == null) return;
+    ads.markFullscreen();
+    ads.recordImpression(ad, variantB: b);
+    await Navigator.of(context).push(
+      PageRouteBuilder<void>(
+        opaque: true,
+        transitionDuration: const Duration(milliseconds: 250),
+        pageBuilder: (_, _, _) => AdInterstitial(ad: ad, files: files, variantB: b),
+        transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: child),
+      ),
+    );
+  }
+
+  @override
+  State<AdInterstitial> createState() => _AdInterstitialState();
+}
+
+class _AdInterstitialState extends State<AdInterstitial> {
+  late int _left = widget.closeAfter;
+  Timer? _t;
+
+  @override
+  void initState() {
+    super.initState();
+    _t = Timer.periodic(const Duration(seconds: 1), (t) {
+      if (!mounted) return;
+      setState(() => _left--);
+      if (_left <= 0) t.cancel();
+    });
+  }
+
+  @override
+  void dispose() {
+    _t?.cancel();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final canClose = _left <= 0;
+    return PopScope(
+      canPop: canClose,
+      child: Scaffold(
+        backgroundColor: const Color(0xFF05070D),
+        body: SafeArea(
+          child: Stack(
+            children: [
+              Center(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(12, 52, 12, 12),
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(18),
+                    child: AdView(
+                      ad: widget.ad,
+                      files: widget.files,
+                      ratio: AdFormat.fullscreen.ratio,
+                      showQr: AdSlot.isDesktop,
+                      loopVideo: true,
+                      onOpen: () => AdService.instance.recordClick(widget.ad, variantB: widget.variantB),
+                    ),
+                  ),
+                ),
+              ),
+              PositionedDirectional(
+                end: 10,
+                top: 8,
+                child: canClose
+                    ? Material(
+                        color: Colors.white.withValues(alpha: 0.16),
+                        shape: const StadiumBorder(),
+                        child: InkWell(
+                          customBorder: const StadiumBorder(),
+                          onTap: () => Navigator.of(context).maybePop(),
+                          child: const Padding(
+                            padding: EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Text(
+                                  'Kapat',
+                                  style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800),
+                                ),
+                                SizedBox(width: 6),
+                                Icon(Icons.close_rounded, color: Colors.white, size: 18),
+                              ],
+                            ),
+                          ),
+                        ),
+                      )
+                    : Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+                        decoration: BoxDecoration(
+                          color: Colors.white.withValues(alpha: 0.12),
+                          borderRadius: BorderRadius.circular(40),
+                        ),
+                        child: Text(
+                          '$_left sn sonra kapatabilirsin',
+                          style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 13),
+                        ),
+                      ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Sponsorlu hap kartı: hap bilgi destesinde kartların arasına giren,
+/// "Sponsorlu" etiketli 4:5 kart. Uygun reklam yoksa hiç yer kaplamaz.
+class AdNativeCard extends StatefulWidget {
+  final AdPage page;
+  final VoidCallback? onContinue;
+  const AdNativeCard(this.page, {super.key, this.onContinue});
+
+  /// Destede şimdi sponsorlu kart girsin mi: [shown] kart gösterildikten sonra.
+  static bool turn(BuildContext context, AdPage page, int shown) {
+    final every = AdService.instance.activeSettings.nativeEvery;
+    if (shown <= 0 || every <= 0 || shown % every != 0) return false;
+    return adsForPage(context, page, AdFormat.native).isNotEmpty;
+  }
+
+  @override
+  State<AdNativeCard> createState() => _AdNativeCardState();
+}
+
+class _AdNativeCardState extends State<AdNativeCard> {
+  Ad? _ad;
+  bool _b = false;
+
+  /// "Sayfada göster" ile açıldığında, reklam yoksa alanın yerini gösteren kutu.
+  Widget _placeholder(BuildContext context) => Column(
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      Row(
+        children: [
+          const Text('Sponsorlu', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12)),
+          const Spacer(),
+          if (widget.onContinue != null)
+            TextButton.icon(
+              onPressed: widget.onContinue,
+              icon: const Icon(Icons.skip_next_rounded),
+              label: const Text('Geç'),
+            ),
+        ],
+      ),
+      const SizedBox(height: 8),
+      Flexible(
+        child: AdAreaPlaceholder(format: AdFormat.native, title: 'Sponsorlu hap kartı'),
+      ),
+    ],
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final ads = AdService.instance;
+    final list = adsForPage(context, widget.page, AdFormat.native);
+    if (list.isEmpty) {
+      if (!ads.isHighlighted(widget.page, AdFormat.native)) return const SizedBox.shrink();
+      return _placeholder(context);
+    }
+    if (_ad == null || !list.any((a) => a.id == _ad!.id)) {
+      final rotation = weightedRotation(list);
+      _ad = rotation[math.Random().nextInt(rotation.length)];
+      _b = ads.useVariantB(_ad!);
+      ads.recordImpression(_ad!, variantB: _b);
+    }
+    final ad = _ad!;
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final files = adDisplayFiles(ad, dark: dark, variantB: _b) ?? ads.filesFor(ad);
+    if (files == null) return const SizedBox.shrink();
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Row(
+          children: [
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+              decoration: BoxDecoration(
+                color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.1),
+                borderRadius: BorderRadius.circular(20),
+              ),
+              child: const Text('Sponsorlu', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12)),
+            ),
+            const Spacer(),
+            if (widget.onContinue != null)
+              TextButton.icon(
+                onPressed: widget.onContinue,
+                icon: const Icon(Icons.skip_next_rounded),
+                label: const Text('Geç'),
+              ),
+          ],
+        ),
+        const SizedBox(height: 8),
+        Flexible(
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(24),
+            child: AdView(
+              ad: ad,
+              files: files,
+              ratio: AdFormat.native.ratio,
+              showQr: AdSlot.isDesktop,
+              loopVideo: true,
+              onOpen: () => ads.recordClick(ad, variantB: _b),
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// Reklam girilmemiş tam ekran / sponsorlu kart alanını gösteren pembe kutu
+/// (yalnız yönetim ekranındaki "Sayfada göster" ile).
+class AdAreaPlaceholder extends StatelessWidget {
+  final AdFormat format;
+  final String title;
+  const AdAreaPlaceholder({super.key, required this.format, required this.title});
+
+  @override
+  Widget build(BuildContext context) {
+    final p = AdPlacement.all.where((x) => x.format == format).firstOrNull;
+    return AspectRatio(
+      aspectRatio: format.ratio,
+      child: CustomPaint(
+        foregroundPainter: DashedFramePainter(color: const Color(0xFFEC4899), radius: 24),
+        child: Container(
+          margin: const EdgeInsets.all(5),
+          padding: const EdgeInsets.all(20),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(20),
+            gradient: const LinearGradient(
+              colors: [Color(0xFFEC4899), Color(0xFF9333EA)],
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+            ),
+          ),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              const Icon(Icons.campaign_rounded, color: Colors.white, size: 48),
+              const SizedBox(height: 12),
+              Text(
+                'REKLAM ALANI · ${title.toUpperCase()}',
+                textAlign: TextAlign.center,
+                style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 16),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                'Boyut ${format.size}. Reklam yönetimi > Yeni reklam ile bu alana reklam ekleyebilirsiniz${p == null ? '' : ' (alan ${p.no})'}.',
+                textAlign: TextAlign.center,
+                style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontSize: 13),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 /// Kesik çizgili yuvarlak çerçeve ("Sayfada göster" ve alan önizlemeleri).
 class DashedFramePainter extends CustomPainter {
   final Color color;
@@ -339,11 +633,15 @@ class AdView extends StatefulWidget {
   /// Geri sayım için "şimdi" (önizlemede sabitlenebilir).
   final DateTime? now;
 
+  /// Biçimin en-boy oranı (tam ekran, sponsorlu kart); boşsa kart/şerit.
+  final double? ratio;
+
   const AdView({
     super.key,
     required this.ad,
     required this.files,
     this.banner = false,
+    this.ratio,
     this.showQr = false,
     this.loopVideo = true,
     this.onCycle,
@@ -423,7 +721,7 @@ class _AdViewState extends State<AdView> {
     final qr = showQr && !banner && link.isNotEmpty;
 
     return AspectRatio(
-      aspectRatio: banner ? 5 : 16 / 9,
+      aspectRatio: widget.ratio ?? (banner ? 5 : 16 / 9),
       child: LayoutBuilder(
         builder: (context, box) {
           // Küçük alanlarda öğeler orantılı küçülür.

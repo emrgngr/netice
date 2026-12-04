@@ -6,6 +6,7 @@ import 'package:image_picker/image_picker.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'compat.dart';
+
 import 'package:url_launcher/url_launcher.dart';
 
 import 'ad_admin.dart';
@@ -524,7 +525,7 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                         borderRadius: BorderRadius.circular(6),
                         child: SizedBox(
                           width: 58,
-                          height: a.format == AdFormat.card ? 33 : 12,
+                          height: (58 / a.format.ratio).clamp(12.0, 64.0),
                           child: AdThumb(ad: a),
                         ),
                       ),
@@ -565,7 +566,7 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                             AdType.slider => 'Slider · ${a.style.label} · ${a.seconds} sn · ${a.slides.length} görsel'
                                 '${a.slideLinks.any((l) => l.isNotEmpty) ? ' · ${a.slideLinks.where((l) => l.isNotEmpty).length} görsele özel bağlantı' : ''}',
                             AdType.image => 'Sabit görsel',
-                          }} · ${a.format == AdFormat.card ? 'Kart' : 'Şerit'}',
+                          }} · ${a.format.label}',
                           style: TextStyle(color: muted, fontSize: 12),
                         ),
                         if (a.start != null || a.end != null)
@@ -748,7 +749,7 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                   title: const Text('"Burada reklamınız olsun" kartı', style: bold),
                   subtitle: Text(
                     'Reklam girilmemiş alanlarda, reklam vermek isteyenlerin size başvurabileceği bir kart çıkar. '
-                    'Başvurular "Başvurular" sekmesine düşer. Pro kullanıcılar görmez.',
+                    'Başvurular "Başvurular" sekmesine düşer.',
                     style: sub(),
                   ),
                   value: s.emptySlotCard,
@@ -855,15 +856,78 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
             ),
           ),
         ),
+        SectionTitle('Tam ekran ve sponsorlu kart'),
+        RoundedPanel(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Text('Tam ekran reklam: günde en çok', style: bold),
+                const SizedBox(height: 2),
+                Text(
+                  'Deneme sonucu, günlük paket sonu ve hap kartı destesi sonunda çıkar. '
+                  'Soru çözerken asla çıkmaz; 5 saniye sonra kapatılabilir.',
+                  style: sub(),
+                ),
+                const SizedBox(height: 8),
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 6,
+                  children: [
+                    for (final n in [0, 1, 2, 3, 5, 10])
+                      ChoiceChip(
+                        label: Text(n == 0 ? 'Kapalı' : '$n kez'),
+                        selected: s.fullscreenPerDay == n,
+                        onSelected: (_) => _setSettings(s.copyWith(fullscreenPerDay: n)),
+                      ),
+                  ],
+                ),
+                const SizedBox(height: 14),
+                const Text('İki tam ekran arasında en az', style: bold),
+                const SizedBox(height: 8),
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 6,
+                  children: [
+                    for (final n in [3, 5, 10, 20, 30, 60])
+                      ChoiceChip(
+                        label: Text(n < 60 ? '$n dk' : '1 saat'),
+                        selected: s.fullscreenGap == n,
+                        onSelected: s.fullscreenPerDay > 0 ? (_) => _setSettings(s.copyWith(fullscreenGap: n)) : null,
+                      ),
+                  ],
+                ),
+                const SizedBox(height: 14),
+                const Text('Sponsorlu hap kartı: kaç kartta bir', style: bold),
+                const SizedBox(height: 2),
+                Text('Hap bilgi destesinde, kartların arasına "Sponsorlu" etiketli bir kart girer.', style: sub()),
+                const SizedBox(height: 8),
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 6,
+                  children: [
+                    for (final n in [5, 8, 10, 15, 20, 30])
+                      ChoiceChip(
+                        label: Text('$n kartta 1'),
+                        selected: s.nativeEvery == n,
+                        onSelected: (_) => _setSettings(s.copyWith(nativeEvery: n)),
+                      ),
+                  ],
+                ),
+              ],
+            ),
+          ),
+        ),
         SectionTitle('Uygulamadaki öneriler'),
         RoundedPanel(
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
             child: SwitchListTile(
               contentPadding: EdgeInsets.zero,
-              title: const Text('Ürün öneri kartı (SepetMix ürünleri)', style: bold),
+              title: const Text('Netice öneri kartı', style: bold),
               subtitle: Text(
-                'Ana sayfadaki "Önerilen" ürün kartı. Kapatıp "Değişiklikleri yayınla"ya basarsanız '
+                'Ana sayfanın altındaki "Netice Optik" tanıtım kartı. Kapatıp "Değişiklikleri yayınla"ya basarsanız '
                 'tüm kullanıcılarda kaybolur.',
                 style: sub(),
               ),
@@ -1086,7 +1150,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
               borderRadius: BorderRadius.circular(8),
               child: SizedBox(
                 width: 112,
-                height: _format == AdFormat.card ? 63 : 22.4,
+                height: (112 / _format.ratio).clamp(22.4, 120.0),
                 child: src.isEmpty
                     ? Container(
                         color: (dark ? NColors.darkBg : NColors.ink.withValues(alpha: 0.06)),
@@ -1141,7 +1205,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
   /// Video görünüm seçenekleri: alana yerleşim (örnek şemalarla), kırpma odağı,
   /// zemin rengi, ses ve tekrar.
   Widget _videoOptions(Color muted) {
-    final slotRatio = _format == AdFormat.card ? 16 / 9 : 5.0;
+    final slotRatio = _format.ratio;
     // Şemada dikey (9:16) bir video, seçilen alana nasıl yerleşir.
     Widget sketch(VideoFit f) {
       const vid = Color(0xFF1E88E5);
@@ -1179,7 +1243,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
         const Text('Videonun alana yerleşimi', style: TextStyle(fontWeight: FontWeight.w700)),
         const SizedBox(height: 4),
         Text(
-          'Reklam alanı ${_format == AdFormat.card ? 'yatay (16:9)' : 'şerit (5:1)'}. Dikey (9:16), kare (1:1), 4:5 '
+          'Reklam alanı ${_format.label.toLowerCase()} (${_format.size}). Farklı oranlı (dikey 9:16, kare 1:1, 4:5) '
           'ya da başka oranlı videolar için aşağıdan seçin; örnekler dikey bir videoyu gösterir.',
           style: TextStyle(color: muted, fontSize: 12),
         ),
@@ -1516,9 +1580,9 @@ class _AdEditScreenState extends State<AdEditScreen> {
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
       ClipRRect(
-        borderRadius: BorderRadius.circular(_format == AdFormat.card ? 18 : 10),
+        borderRadius: BorderRadius.circular(_format.radius),
         child: AspectRatio(
-          aspectRatio: _format == AdFormat.card ? 16 / 9 : 5,
+          aspectRatio: _format.ratio,
           child: _loading
               ? const Center(child: CircularProgressIndicator())
               : AdSlider(
@@ -1570,7 +1634,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
           // Telefonda 2, geniş ekranda 3–5 sütun; hepsi görünür, kaydırma gerekmez.
           final cols = (c.maxWidth / 170).floor().clamp(2, 5);
           final w = (c.maxWidth - (cols - 1) * 10) / cols;
-          final h = _format == AdFormat.card ? w * 9 / 16 : w / 5;
+          final h = w / _format.ratio;
           Widget tool(IconData icon, String tip, VoidCallback onTap, {Color bg = Colors.black54}) => Tooltip(
             message: tip,
             child: Material(
@@ -2006,37 +2070,35 @@ class _AdEditScreenState extends State<AdEditScreen> {
               if (_type == AdType.slider)
                 _sliderEditor(muted)
               else ...[
-                ClipRRect(
-                  borderRadius: BorderRadius.circular(_format == AdFormat.card ? 18 : 10),
-                  child: AspectRatio(
-                    aspectRatio: _format == AdFormat.card ? 16 / 9 : 5,
-                    child: _loading
-                        ? const Center(child: CircularProgressIndicator())
-                        : preview == null
-                        ? Container(
-                            color: NColors.ink.withValues(alpha: 0.06),
-                            child: Center(
-                              child: Text('Henüz dosya seçilmedi', style: TextStyle(color: muted)),
-                            ),
-                          )
-                        : preview.type == AdType.video && preview.isLocal && File(preview.media).existsSync()
-                        ? AdView(
-                            key: ValueKey(
-                              'video/${preview.media}/${_videoFit.key}/${_videoFocus.key}/$_videoBg/$_videoSound/$_videoTapSound/$_videoLoop/${_format.name}',
-                            ),
-                            ad: preview.copyWith(
-                              videoFit: _videoFit,
-                              videoFocus: _videoFocus,
-                              videoBg: _videoBg,
-                              videoSound: _videoSound,
-                              videoTapSound: _videoTapSound,
-                              videoLoop: _videoLoop,
-                            ),
-                            files: [File(preview.media)],
-                            banner: _format == AdFormat.banner,
-                          )
-                        : AdThumb(ad: preview),
-                  ),
+                FormatBox(
+                  format: _format,
+                  child: _loading
+                      ? const Center(child: CircularProgressIndicator())
+                      : preview == null
+                      ? Container(
+                          color: NColors.ink.withValues(alpha: 0.06),
+                          child: Center(
+                            child: Text('Henüz dosya seçilmedi', style: TextStyle(color: muted)),
+                          ),
+                        )
+                      : preview.type == AdType.video && preview.isLocal && File(preview.media).existsSync()
+                      ? AdView(
+                          key: ValueKey(
+                            'video/${preview.media}/${_videoFit.key}/${_videoFocus.key}/$_videoBg/$_videoSound/$_videoTapSound/$_videoLoop/${_format.name}',
+                          ),
+                          ad: preview.copyWith(
+                            videoFit: _videoFit,
+                            videoFocus: _videoFocus,
+                            videoBg: _videoBg,
+                            videoSound: _videoSound,
+                            videoTapSound: _videoTapSound,
+                            videoLoop: _videoLoop,
+                          ),
+                          files: [File(preview.media)],
+                          banner: _format == AdFormat.banner,
+                          ratio: _format.ratio,
+                        )
+                      : AdThumb(ad: preview),
                 ),
                 const SizedBox(height: 10),
                 OutlinedButton.icon(
@@ -2138,28 +2200,33 @@ class _AdEditScreenState extends State<AdEditScreen> {
               ),
               SectionTitle('3. Biçim'),
               SegmentedButton<AdFormat>(
-                segments: const [
-                  ButtonSegment(
-                    value: AdFormat.card,
-                    icon: Icon(Icons.crop_16_9_rounded),
-                    label: Text('Kart (1280×720)'),
-                  ),
-                  ButtonSegment(
-                    value: AdFormat.banner,
-                    icon: Icon(Icons.view_stream_rounded),
-                    label: Text('Şerit (1200×240)'),
-                  ),
+                segments: [
+                  for (final (f, icon) in const [
+                    (AdFormat.card, Icons.crop_16_9_rounded),
+                    (AdFormat.banner, Icons.view_stream_rounded),
+                    (AdFormat.fullscreen, Icons.stay_current_portrait_rounded),
+                    (AdFormat.native, Icons.style_outlined),
+                  ])
+                    ButtonSegment(
+                      value: f,
+                      icon: Icon(icon),
+                      label: Text('${f.label}\n${f.size}', textAlign: TextAlign.center),
+                    ),
                 ],
                 selected: {_format},
                 onSelectionChanged: (s) => setState(() => _format = s.first),
               ),
               const SizedBox(height: 6),
-              Text(
-                _format == AdFormat.card
-                    ? 'Kart sayfanın içinde, içeriklerin arasında görünür.'
-                    : 'Şerit sayfanın en altında, menünün üstünde ince bir bant olarak görünür.',
-                style: TextStyle(color: muted, fontSize: 12),
-              ),
+              Text(switch (_format) {
+                AdFormat.card => 'Kart sayfanın içinde, içeriklerin arasında görünür.',
+                AdFormat.banner => 'Şerit sayfanın en altında, menünün üstünde ince bir bant olarak görünür.',
+                AdFormat.fullscreen =>
+                  'Tam ekran reklam yalnız molalarda çıkar: test sonucu, günlük paket ve hap destesi bitince. '
+                      'Soru çözerken asla çıkmaz; 5 saniye sonra kapatılır. Günlük sınır Ayarlar\'da.',
+                AdFormat.native =>
+                  'Sponsorlu hap kartı, hap bilgi destesinde kartların arasına "Sponsorlu" etiketiyle girer; '
+                      'öğrenci kaydırıp geçebilir. Sıklık Ayarlar\'da.',
+              }, style: TextStyle(color: muted, fontSize: 12)),
               SectionTitle('4. Sayfalar'),
               Wrap(
                 spacing: 8,
@@ -2675,6 +2742,24 @@ class _SecretFieldState extends State<SecretField> {
         tooltip: _show ? 'Gizle' : 'Göster',
         icon: Icon(_show ? Icons.visibility_off_outlined : Icons.visibility_outlined),
         onPressed: () => setState(() => _show = !_show),
+      ),
+    ),
+  );
+}
+
+/// Reklam önizleme kutusu: biçimin oranı ve köşesi; dikey biçimler dar tutulur.
+class FormatBox extends StatelessWidget {
+  final AdFormat format;
+  final Widget child;
+  const FormatBox({super.key, required this.format, required this.child});
+
+  @override
+  Widget build(BuildContext context) => Center(
+    child: ConstrainedBox(
+      constraints: BoxConstraints(maxWidth: format.tall ? 260 : double.infinity),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(format.radius),
+        child: AspectRatio(aspectRatio: format.ratio, child: child),
       ),
     ),
   );

@@ -48,7 +48,7 @@ class Duel {
     return '${body.substring(0, 4)}-${body.substring(4)}-$check';
   }
 
-  String get link => 'https://www.neticeoptik.com/sinav/duello?k=$code';
+  String get link => 'https://www.neticeoptik.com/duello?k=$code';
 
   /// Koddan düello; geçersizse null. Bağlantının tamamı da yapıştırılabilir.
   static Duel? parse(String input) {

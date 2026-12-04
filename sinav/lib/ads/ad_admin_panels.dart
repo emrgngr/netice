@@ -12,6 +12,7 @@ import '../ui/scope.dart';
 import '../ui/shell.dart';
 import '../ui/topic_screen.dart';
 import 'compat.dart';
+
 import 'package:url_launcher/url_launcher.dart';
 
 import 'ad_admin.dart';
@@ -82,7 +83,12 @@ class AdPhoneMock extends StatelessWidget {
     final screenW = width - 8;
     final screenH = h - 14;
     final banner = placement.banner;
-    final slotH = banner ? screenH * 0.075 : screenH * 0.2;
+    final slotH = switch (placement.format) {
+      AdFormat.banner => screenH * 0.075,
+      AdFormat.card => screenH * 0.2,
+      AdFormat.native => screenH * 0.42,
+      AdFormat.fullscreen => screenH - 4,
+    };
     final top = (screenH - slotH - 4) * placement.position.clamp(0.0, 1.0) + 2;
     final slotColor = filled ? NColors.deepEmerald : adPink;
     return Container(
@@ -242,6 +248,37 @@ class _OnPageFrameState extends State<_OnPageFrame> {
 /// alanı bir dakika boyunca pembe çerçeveyle işaretler. Geri gelince
 /// (düğme ya da geri hareketi) yönetim ekranına dönülür; PIN yeniden sorulmaz.
 Future<void> showPlacementOnPage(BuildContext context, AdPlacement p) async {
+  // Tam ekran: sayfa yerine reklamın kendisi (yoksa alanı gösteren kutu).
+  if (p.format == AdFormat.fullscreen) {
+    final ads = AdService.instance;
+    final list = ads
+        .adsFor(p.page, AdFormat.fullscreen)
+        .where((a) => a.type != AdType.video || adVideoSupported)
+        .toList();
+    final ad = list.firstOrNull;
+    final files = ad == null ? null : ads.filesFor(ad);
+    await Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => ad != null && files != null
+            ? AdInterstitial(ad: ad, files: files, closeAfter: 0)
+            : Scaffold(
+                backgroundColor: const Color(0xFF05070D),
+                appBar: AppBar(
+                  backgroundColor: Colors.transparent,
+                  foregroundColor: Colors.white,
+                  title: Text(p.title),
+                ),
+                body: Center(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: AdAreaPlaceholder(format: AdFormat.fullscreen, title: p.title),
+                  ),
+                ),
+              ),
+      ),
+    );
+    return;
+  }
   final pr = ProgressScope.read(context);
   final topic = Content.topicsOf(pr.activeExam).firstOrNull ?? Content.subjects.first.topics.first;
   final last = pr.results.lastOrNull;

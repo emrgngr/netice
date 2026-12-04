@@ -24,14 +24,22 @@ class _HapScreenState extends State<HapScreen> {
   bool flipped = false;
   int known = 0;
 
+  /// Sponsorlu kart ekranda mı (ayardaki sıklıkla kartların arasına girer).
+  bool sponsor = AdService.instance.isHighlighted(AdPage.hap, AdFormat.native);
+  int seen = 0;
+
   void _next(bool k) {
     final p = ProgressScope.read(context);
     p.seeHap(widget.haps[i].id, known: k);
     setState(() {
       if (k) known++;
       i++;
+      seen++;
       flipped = false;
+      sponsor = i < widget.haps.length && AdNativeCard.turn(context, AdPage.hap, seen);
     });
+    // Deste bitti: doğal durakta (ayarlara göre) tam ekran reklam.
+    if (i >= widget.haps.length) AdInterstitial.maybeShow(context, AdPage.hap);
   }
 
   @override
@@ -68,9 +76,20 @@ class _HapScreenState extends State<HapScreen> {
                           Expanded(child: Bar(value: (i + 1) / total)),
                         ]),
                         const SizedBox(height: 20),
-                        Expanded(child: _FlipCard(hap: widget.haps[i], flipped: flipped, onTap: () => setState(() => flipped = !flipped))),
+                        if (sponsor)
+                          Expanded(child: Center(child: AdNativeCard(AdPage.hap, onContinue: () => setState(() => sponsor = false))))
+                        else
+                          Expanded(child: _FlipCard(hap: widget.haps[i], flipped: flipped, onTap: () => setState(() => flipped = !flipped))),
                         const SizedBox(height: 20),
-                        if (!flipped)
+                        if (sponsor)
+                          SizedBox(
+                            width: double.infinity,
+                            child: FilledButton.icon(
+                                onPressed: () => setState(() => sponsor = false),
+                                icon: const Icon(Icons.arrow_forward_rounded),
+                                label: const Text('Kartlara devam et')),
+                          )
+                        else if (!flipped)
                           SizedBox(
                             width: double.infinity,
                             child: FilledButton(onPressed: () => setState(() => flipped = true), child: const Text('Cevabı göster')),

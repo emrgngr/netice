@@ -96,10 +96,12 @@ class _AdDevicePreviewScreenState extends State<AdDevicePreviewScreen> {
                             ad: ad,
                             files: files,
                             banner: ad.format == AdFormat.banner,
+                            ratio: ad.format.ratio,
                             showQr: _device == PreviewDevice.desktop,
                             onClose: () {},
                           ),
                           banner: ad.format == AdFormat.banner,
+                          fullscreen: ad.format == AdFormat.fullscreen,
                         ),
                       ),
                     ),
@@ -172,11 +174,35 @@ class MockPage extends StatelessWidget {
   final bool dark;
   final Widget ad;
   final bool banner;
-  const MockPage({super.key, required this.device, required this.dark, required this.ad, required this.banner});
+
+  /// Tam ekran reklam: sayfanın yerine koyu zeminde reklamın kendisi.
+  final bool fullscreen;
+  const MockPage({
+    super.key,
+    required this.device,
+    required this.dark,
+    required this.ad,
+    required this.banner,
+    this.fullscreen = false,
+  });
 
   @override
   Widget build(BuildContext context) {
     final ad = ClipRRect(borderRadius: BorderRadius.circular(banner ? 10 : 18), child: this.ad);
+    if (fullscreen) {
+      return Container(
+        color: const Color(0xFF05070D),
+        padding: const EdgeInsets.fromLTRB(12, 14, 12, 12),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.end,
+          children: [
+            const Text('5 sn sonra kapatabilirsin', style: TextStyle(color: Colors.white70, fontSize: 12)),
+            const SizedBox(height: 10),
+            Expanded(child: Center(child: ad)),
+          ],
+        ),
+      );
+    }
     final bg = dark ? NColors.darkBg : NColors.ivory;
     final card = dark ? NColors.darkSurface : Colors.white;
     final line = dark ? Colors.white.withValues(alpha: 0.14) : NColors.ink.withValues(alpha: 0.09);
