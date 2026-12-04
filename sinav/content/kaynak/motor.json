@@ -1,0 +1,176 @@
+{
+ "id": "motor",
+ "name": "Araç tekniği",
+ "color": "0xFF64748B",
+ "topics": [
+  {
+   "id": "motor_temel",
+   "title": "Motor ve araç tekniği",
+   "minutes": 6,
+   "summary": [
+    [
+     "Sistemler",
+     "Soğutma sistemi (radyatör, termostat, su pompası, antifriz) motoru aşırı ısınmadan korur. Yağlama sistemi sürtünmeyi azaltır. Ateşleme sistemi benzinli motorda bujiyle karışımı ateşler. Şarj sistemi (alternatör) aküyü doldurur."
+    ],
+    [
+     "Egzoz dumanı",
+     "Mavi duman: motor yağ yakıyor. Siyah duman: fazla yakıt (zengin karışım). Beyaz ve yoğun duman: soğutma suyu yanma odasına karışıyor olabilir."
+    ],
+    [
+     "İkaz lambaları",
+     "Yağ basınç lambası yanarsa araç güvenle durdurulup motor stop edilir. Hararet yükselirse sıcak motorda radyatör kapağı açılmaz: basınçlı buhar yanığa yol açar."
+    ],
+    [
+     "Güvenlik",
+     "ABS frenlemede tekerleklerin kilitlenmesini önler, direksiyon hâkimiyetini korur. Otomobillerde lastik diş derinliği en az 1,6 mm olmalıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Mavi duman = yağ yakma.",
+    "Siyah duman = fazla yakıt.",
+    "Sıcak motorda radyatör kapağı açılmaz.",
+    "Lastik diş derinliği en az 1,6 mm."
+   ],
+   "haps": [
+    {
+     "f": "Egzozdan mavi duman?",
+     "b": "Motor yağ yakıyor.",
+     "hot": true
+    },
+    {
+     "f": "Akünün şarjını sağlayan parça?",
+     "b": "Alternatör.",
+     "hot": true
+    },
+    {
+     "f": "ABS ne işe yarar?",
+     "b": "Frenlemede tekerlek kilitlenmesini önler."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Motorun aşırı ısınmasını önleyen sistem hangisidir?",
+     "o": [
+      "Soğutma sistemi",
+      "Ateşleme sistemi",
+      "Şarj sistemi",
+      "Fren sistemi",
+      "Direksiyon sistemi"
+     ],
+     "a": 0,
+     "e": "Soğutma sistemi motor sıcaklığını çalışma değerinde tutar.",
+     "l": 1
+    },
+    {
+     "q": "Kışın soğutma suyunun donmasını önlemek için ne katılır?",
+     "o": [
+      "Antifriz",
+      "Motor yağı",
+      "Fren hidroliği",
+      "Saf alkol",
+      "Benzin"
+     ],
+     "a": 0,
+     "e": "Antifriz donmayı ve paslanmayı önler.",
+     "l": 1
+    },
+    {
+     "q": "Benzinli motorlarda yakıt-hava karışımını ateşleyen parça hangisidir?",
+     "o": [
+      "Buji",
+      "Enjektör",
+      "Radyatör",
+      "Termostat",
+      "Alternatör"
+     ],
+     "a": 0,
+     "e": "Benzinli motorda ateşlemeyi buji yapar."
+    },
+    {
+     "q": "Akünün şarj edilmesini sağlayan parça hangisidir?",
+     "o": [
+      "Alternatör",
+      "Marş motoru",
+      "Distribütör",
+      "Debriyaj",
+      "Radyatör"
+     ],
+     "a": 0,
+     "e": "Alternatör motor çalışırken elektrik üretir ve aküyü şarj eder."
+    },
+    {
+     "q": "Egzozdan mavi duman çıkması genellikle neyi gösterir?",
+     "o": [
+      "Motorun yağ yaktığını",
+      "Karışımın zengin olduğunu",
+      "Motorun normal çalıştığını",
+      "Fren balatalarının bittiğini",
+      "Lastik basıncının düşük olduğunu"
+     ],
+     "a": 0,
+     "e": "Mavi duman yağın yanma odasında yandığını gösterir."
+    },
+    {
+     "q": "Egzozdan yoğun siyah duman çıkması genellikle neyi gösterir?",
+     "o": [
+      "Fazla yakıt püskürtüldüğünü",
+      "Motorun yağ yaktığını",
+      "Soğutma suyunun yandığını",
+      "Akünün zayıf olduğunu",
+      "Hararetin düşük olduğunu"
+     ],
+     "a": 0,
+     "e": "Siyah duman yakıtın tam yanmadığını, karışımın zengin olduğunu gösterir."
+    },
+    {
+     "q": "Seyir hâlindeyken yağ basınç ikaz lambası yanarsa ne yapılmalıdır?",
+     "o": [
+      "Araç güvenli yerde durdurulup motor stop ettirilmeli ve yağ kontrol edilmelidir",
+      "Yola devam edilmelidir",
+      "Hız artırılmalıdır",
+      "Radyatöre su eklenmelidir",
+      "Lastik basıncı kontrol edilmelidir"
+     ],
+     "a": 0,
+     "e": "Yağsız çalışma motora ağır hasar verir; hemen durulmalıdır."
+    },
+    {
+     "q": "Otomobillerde lastik diş derinliği en az kaç mm olmalıdır?",
+     "o": [
+      "0,8",
+      "1",
+      "1,6",
+      "2,5",
+      "3"
+     ],
+     "a": 0,
+     "e": "Otomobillerde en az diş derinliği 1,6 mm'dir."
+    },
+    {
+     "q": "Frenleme sırasında tekerleklerin kilitlenmesini önleyerek direksiyon hâkimiyetini koruyan sistem hangisidir?",
+     "o": [
+      "ABS",
+      "Klima",
+      "Turbo",
+      "Hidrolik direksiyon",
+      "Hız sabitleyici"
+     ],
+     "a": 0,
+     "e": "ABS (kilitlenme önleyici fren sistemi) tekerleklerin kilitlenmesini önler."
+    },
+    {
+     "q": "Hararet yükselmiş sıcak bir motorda radyatör kapağı neden hemen açılmamalıdır?",
+     "o": [
+      "Basınçlı sıcak su ve buhar fışkırıp yanığa yol açabilir",
+      "Motor yağı boşalır",
+      "Akü boşalır",
+      "Frenler kilitlenir",
+      "Far ampulleri yanar"
+     ],
+     "a": 0,
+     "e": "Sistem basınçlıdır; kapak açılırsa kaynar su fışkırır."
+    }
+   ]
+  }
+ ]
+}

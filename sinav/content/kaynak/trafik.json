@@ -1,0 +1,348 @@
+{
+ "id": "trafik",
+ "name": "Trafik ve çevre",
+ "color": "0xFF2563EB",
+ "topics": [
+  {
+   "id": "trafik_isaretleri",
+   "title": "Trafik işaretleri ve ışıklar",
+   "minutes": 5,
+   "summary": [
+    [
+     "İşaret grupları",
+     "Tehlike uyarı işaretleri kırmızı çerçeveli üçgendir. Trafik tanzim (yasaklama, kısıtlama) işaretleri çoğunlukla kırmızı çerçeveli dairedir; mavi daireler mecburiyet bildirir. Bilgi işaretleri genellikle mavi zeminli kare ya da dikdörtgendir. 'DUR' sekizgen, 'YOL VER' ters üçgendir."
+    ],
+    [
+     "Uyulma sırası",
+     "Trafik görevlisinin işareti → trafik ışıkları → trafik işaret levhaları → yol çizgileri."
+    ],
+    [
+     "Işıklar",
+     "Kırmızı: dur. Sarı: dur, kavşağa girmeye hazırlanma (güvenle durulamıyorsa geç). Yeşil: geç. Kırmızıyla birlikte yanan yeşil ok: diğer trafiğe yol vererek ok yönünde ilerlenebilir."
+    ],
+    [
+     "Yol çizgileri",
+     "Kesik çizgi gerektiğinde geçilebilir; sürekli çizginin üzerine basılamaz ve geçilemez."
+    ]
+   ],
+   "mustKnow": [
+    "Üçgen: uyarı. Daire: yasak ya da mecburiyet. Kare: bilgi.",
+    "Görevli işareti her şeyden önce gelir.",
+    "Sürekli çizgi geçilmez.",
+    "Ters üçgen: yol ver."
+   ],
+   "haps": [
+    {
+     "f": "Trafik işaretlerinde uyulma önceliği?",
+     "b": "Görevli → ışık → levha → yol çizgisi.",
+     "hot": true
+    },
+    {
+     "f": "Sekizgen işaret?",
+     "b": "DUR.",
+     "hot": true
+    },
+    {
+     "f": "Kırmızı çerçeveli üçgen?",
+     "b": "Tehlike uyarı işareti."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Kırmızı çerçeveli üçgen biçimindeki trafik işaretleri hangi gruptandır?",
+     "o": [
+      "Tehlike uyarı işaretleri",
+      "Trafik tanzim işaretleri",
+      "Bilgi işaretleri",
+      "Duraklama ve park etme işaretleri",
+      "Yol çizgileri"
+     ],
+     "a": 0,
+     "e": "Üçgen ve kırmızı çerçeveli işaretler tehlikeyi önceden bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Sekizgen biçimindeki kırmızı zeminli trafik işareti ne anlama gelir?",
+     "o": [
+      "Dur",
+      "Yol ver",
+      "Girişi olmayan yol",
+      "Park yasağı",
+      "Taşıt giremez"
+     ],
+     "a": 0,
+     "e": "Sekizgen işaret 'DUR' işaretidir.",
+     "l": 1
+    },
+    {
+     "q": "Ters üçgen biçimindeki trafik işareti ne anlama gelir?",
+     "o": [
+      "Yol ver",
+      "Dur",
+      "Tehlikeli viraj",
+      "Ana yol",
+      "Kaygan yol"
+     ],
+     "a": 0,
+     "e": "Ters üçgen 'YOL VER' işaretidir."
+    },
+    {
+     "q": "Mavi zeminli kare ya da dikdörtgen trafik işaretleri genellikle hangi amaçla kullanılır?",
+     "o": [
+      "Sürücülere bilgi vermek için",
+      "Tehlikeyi önceden bildirmek için",
+      "Bir hareketi yasaklamak için",
+      "Hız sınırını belirtmek için",
+      "Sollamayı yasaklamak için"
+     ],
+     "a": 0,
+     "e": "Bilgi işaretleri çoğunlukla mavi zeminli kare ya da dikdörtgendir."
+    },
+    {
+     "q": "Trafik ışıklarında sarı ışık tek başına yandığında sürücü ne yapmalıdır?",
+     "o": [
+      "Güvenle durabiliyorsa kavşağa girmeden durmalıdır",
+      "Hızlanarak kavşaktan geçmelidir",
+      "Korna çalarak geçmelidir",
+      "Geri gitmelidir",
+      "Sağ şeride geçip yoluna devam etmelidir"
+     ],
+     "a": 0,
+     "e": "Sarı ışık durma uyarısıdır; yalnız güvenle duramayacak kadar yaklaşmış araç geçer."
+    },
+    {
+     "q": "Yol üzerindeki kesik (aralıklı) çizgiler ne anlama gelir?",
+     "o": [
+      "Gerektiğinde çizgi geçilebilir, şerit değiştirilebilir",
+      "Çizgi kesinlikle geçilemez",
+      "Park yapılabilir",
+      "Yaya geçidi başlıyor",
+      "Duraklamak yasaktır"
+     ],
+     "a": 0,
+     "e": "Kesik çizgi, kurallara uyarak geçilebileceğini gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Yolun ortasındaki sürekli çizgi ne anlama gelir?",
+     "o": [
+      "Çizginin üzerine basılamaz ve geçilemez",
+      "Serbestçe sollama yapılabilir",
+      "Duraklama serbesttir",
+      "Yalnız gece geçilebilir",
+      "Yaya geçidi vardır"
+     ],
+     "a": 0,
+     "e": "Sürekli çizgi geçilmez; sollama yapılamaz."
+    },
+    {
+     "q": "Trafik görevlisinin işareti ile trafik ışığı farklı bir şey gösteriyorsa sürücü hangisine uymalıdır?",
+     "o": [
+      "Trafik görevlisinin işaretine",
+      "Trafik ışığına",
+      "Trafik işaret levhasına",
+      "Yol çizgilerine",
+      "Kendi kararına"
+     ],
+     "a": 0,
+     "e": "Uyulma sırasında görevlinin işareti en önce gelir."
+    },
+    {
+     "q": "Kırmızı ışıkla birlikte yanan yeşil ok ne anlama gelir?",
+     "o": [
+      "Diğer trafiğe yol vererek ok yönünde ilerlenebilir",
+      "Her yöne serbestçe geçilebilir",
+      "Ok yönüne dönmek yasaktır",
+      "Kavşakta beklemeden hızla dönülmelidir",
+      "Işık arızalıdır"
+     ],
+     "a": 0,
+     "e": "Yeşil ok, kırmızı yanarken o yöne yol vererek dönüş izni verir."
+    },
+    {
+     "q": "Okul geçidi işaretini gören sürücü ne yapmalıdır?",
+     "o": [
+      "Hızını azaltmalı ve çocuklara karşı dikkatli olmalıdır",
+      "Hızını artırarak bölgeyi hemen terk etmelidir",
+      "Korna çalarak çocukları uyarmalıdır",
+      "Sollama yapmalıdır",
+      "Uzağı gösteren farlarını yakmalıdır"
+     ],
+     "a": 0,
+     "e": "Okul bölgesinde hız düşürülür ve çocuklara karşı dikkatli olunur.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "trafik_kurallari",
+   "title": "Trafik kuralları",
+   "minutes": 6,
+   "summary": [
+    [
+     "Hız ve mesafe",
+     "Otomobiller için hız sınırı belirtilmemişse: yerleşim yeri içinde 50, şehirlerarası iki yönlü yolda 90, bölünmüş yolda 110, otoyolda 120 km/saat. Takip mesafesi en az hızın yarısı kadar metredir (90 km/saat → 45 m)."
+    ],
+    [
+     "Geçiş hakkı",
+     "Işık ya da görevli yoksa eşit yolların kavşağında sağdan gelene yol verilir. Dönel kavşakta geçiş önceliği kavşak içindeki araçlarındır. Geçiş üstünlüğü olan araçlara (ambulans, itfaiye, polis) sağa yanaşarak yol verilir."
+    ],
+    [
+     "Sollama yasağı",
+     "Kavşaklarda, tepe üstlerinde, dönemeçlerde, yaya ve okul geçitlerinde, demiryolu geçitlerinde, tünellerde ve sürekli çizgi bulunan yerlerde sollama yapılmaz."
+    ],
+    [
+     "Yaya ve alkol",
+     "Yaya geçidinde yayaya yol verilir. Hususi otomobil sürücüleri için yasal alkol sınırı 0,50 promildir."
+    ]
+   ],
+   "mustKnow": [
+    "Şehir içi 50, otoyol 120.",
+    "Takip mesafesi = hızın yarısı (metre).",
+    "Dönel kavşakta öncelik içerdekinindir.",
+    "Eşit yollarda sağdan gelen geçer."
+   ],
+   "haps": [
+    {
+     "f": "Takip mesafesi nasıl hesaplanır?",
+     "b": "Hızın yarısı kadar metre: 100 km/saat → 50 m.",
+     "hot": true
+    },
+    {
+     "f": "Dönel kavşakta geçiş önceliği?",
+     "b": "Kavşak içindeki araçların.",
+     "hot": true
+    },
+    {
+     "f": "Hususi otomobil alkol sınırı?",
+     "b": "0,50 promil."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Hız sınırı belirtilmemiş bir yerleşim yeri içindeki yolda otomobiller için azami hız saatte kaç km'dir?",
+     "o": [
+      "30",
+      "50",
+      "70",
+      "82",
+      "90"
+     ],
+     "a": 0,
+     "e": "Yerleşim yeri içinde otomobiller için azami hız 50 km/saattir.",
+     "l": 1
+    },
+    {
+     "q": "Otoyolda otomobiller için azami hız saatte kaç km'dir?",
+     "o": [
+      "90",
+      "100",
+      "110",
+      "120",
+      "130"
+     ],
+     "a": 0,
+     "e": "Otoyolda otomobiller için sınır 120 km/saattir."
+    },
+    {
+     "q": "Saatte 90 km hızla giden bir sürücü önündeki araçla en az kaç metre takip mesafesi bırakmalıdır?",
+     "o": [
+      "30",
+      "45",
+      "60",
+      "90",
+      "100"
+     ],
+     "a": 0,
+     "e": "Takip mesafesi hızın yarısı kadar metredir: 45 m."
+    },
+    {
+     "q": "Işıksız ve görevlinin bulunmadığı eşit önemdeki yolların kavşağında geçiş hakkı kimindir?",
+     "o": [
+      "Sağdan gelen aracın",
+      "Soldan gelen aracın",
+      "Hızlı olan aracın",
+      "Büyük aracın",
+      "Önce korna çalanın"
+     ],
+     "a": 0,
+     "e": "Eşit yollarda sağdan gelen araca yol verilir."
+    },
+    {
+     "q": "Dönel kavşakta geçiş önceliği kime aittir?",
+     "o": [
+      "Kavşak içindeki araçlara",
+      "Kavşağa girmek isteyen araçlara",
+      "Büyük araçlara",
+      "Sağdan gelen araçlara",
+      "Hızlı giden araçlara"
+     ],
+     "a": 0,
+     "e": "Dönel kavşaklarda öncelik kavşak içindeki araçlarındır."
+    },
+    {
+     "q": "Aşağıdaki yerlerin hangisinde sollama yapmak yasak değildir?",
+     "o": [
+      "Görüşün yeterli olduğu düz yolda kesik çizgili bölümde",
+      "Kavşaklarda",
+      "Tepe üstlerinde",
+      "Dönemeçlerde",
+      "Yaya geçitlerinde"
+     ],
+     "a": 0,
+     "e": "Görüşün yeterli olduğu ve kesik çizgi bulunan düz yolda kurallara uyularak sollama yapılabilir."
+    },
+    {
+     "q": "Geçiş üstünlüğüne sahip bir ambulans sireni çalarak arkadan yaklaşıyorsa sürücü ne yapmalıdır?",
+     "o": [
+      "Sağa yanaşarak yol vermeli, gerekirse durmalıdır",
+      "Hızlanarak önünden kaçmalıdır",
+      "Sola yanaşmalıdır",
+      "Olduğu yerde aniden durmalıdır",
+      "Ambulansı yakından takip etmelidir"
+     ],
+     "a": 0,
+     "e": "Geçiş üstünlüğü olan araca sağa yanaşarak yol verilir.",
+     "l": 1
+    },
+    {
+     "q": "Yaya geçidinde karşıya geçmekte olan yaya varsa sürücü ne yapmalıdır?",
+     "o": [
+      "Durarak yayaya yol vermelidir",
+      "Korna çalıp yayayı uyarmalıdır",
+      "Yayanın arkasından geçmelidir",
+      "Hızlanarak geçmelidir",
+      "Selektör yapmalıdır"
+     ],
+     "a": 0,
+     "e": "Yaya geçidinde öncelik yayanındır.",
+     "l": 1
+    },
+    {
+     "q": "Hususi otomobil sürücüleri için yasal alkol sınırı kaç promildir?",
+     "o": [
+      "0,00",
+      "0,20",
+      "0,50",
+      "0,80",
+      "1,00"
+     ],
+     "a": 0,
+     "e": "Hususi otomobil sürücüleri için sınır 0,50 promildir."
+    },
+    {
+     "q": "Kavşakta sağa dönecek bir sürücü ne yapmalıdır?",
+     "o": [
+      "Önceden sinyal verip sağ şeride geçmeli ve hızını azaltmalıdır",
+      "Sol şeritten hızla dönmelidir",
+      "Sinyal vermeden dönmelidir",
+      "Kavşağın ortasında durmalıdır",
+      "Korna çalarak dönmelidir"
+     ],
+     "a": 0,
+     "e": "Dönüşten önce sinyal verilir, uygun şeride geçilir ve hız azaltılır."
+    }
+   ]
+  }
+ ]
+}

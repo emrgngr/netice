@@ -1,0 +1,350 @@
+{
+ "id": "ilkyardim",
+ "name": "İlk yardım",
+ "color": "0xFFDC2626",
+ "topics": [
+  {
+   "id": "ilkyardim_temel",
+   "title": "İlk yardımın temelleri ve temel yaşam desteği",
+   "minutes": 6,
+   "summary": [
+    [
+     "KBK",
+     "İlk yardımın temel uygulamaları: Koruma (olay yeri ve kendi güvenliği), Bildirme (112), Kurtarma (yerinde müdahale)."
+    ],
+    [
+     "Değerlendirme",
+     "Bilinç: omuzlara hafifçe dokunup 'İyi misiniz?' diye seslenilir. Solunum: hava yolu açılır, 10 saniye boyunca bak-dinle-hisset."
+    ],
+    [
+     "Temel yaşam desteği",
+     "Yetişkinde 30 kalp masajı + 2 suni solunum. Bası göğüs kemiğinin alt yarısına, 5–6 cm derinlikte, dakikada 100–120 hızla yapılır."
+    ],
+    [
+     "Pozisyonlar",
+     "Bilinci kapalı, solunumu olan ve omurga yaralanması şüphesi olmayan kişi koma (derlenme, yan yatış) pozisyonuna alınır."
+    ],
+    [
+     "Hava yolu tıkanması",
+     "Bilinci açık yetişkinde tam tıkanmada sırta vurma ve karına bası (Heimlich) uygulanır."
+    ]
+   ],
+   "mustKnow": [
+    "Önce kendi güvenliğin.",
+    "Acil çağrı: 112.",
+    "30 : 2.",
+    "Bak-dinle-hisset 10 saniye."
+   ],
+   "haps": [
+    {
+     "f": "KBK nedir?",
+     "b": "Koruma, Bildirme, Kurtarma.",
+     "hot": true
+    },
+    {
+     "f": "Yetişkinde kalp masajı/solunum oranı?",
+     "b": "30 : 2.",
+     "hot": true
+    },
+    {
+     "f": "Koma pozisyonu kime verilir?",
+     "b": "Bilinci kapalı ama solunumu olan kişiye."
+    }
+   ],
+   "questions": [
+    {
+     "q": "İlk yardımın temel uygulamaları (KBK) hangi seçenekte doğru sırayla verilmiştir?",
+     "o": [
+      "Koruma, Bildirme, Kurtarma",
+      "Kurtarma, Bildirme, Koruma",
+      "Bildirme, Koruma, Kurtarma",
+      "Koruma, Kurtarma, Bildirme",
+      "Kurtarma, Koruma, Bildirme"
+     ],
+     "a": 0,
+     "e": "Önce olay yeri korunur, sonra 112'ye bildirilir, ardından kurtarma yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de acil yardım için aranması gereken telefon numarası hangisidir?",
+     "o": [
+      "110",
+      "112",
+      "155",
+      "156",
+      "177"
+     ],
+     "a": 0,
+     "e": "Acil çağrı numarası 112'dir.",
+     "l": 1
+    },
+    {
+     "q": "İlk yardımcı bilinç kontrolünü nasıl yapar?",
+     "o": [
+      "Omuzlarına hafifçe dokunup \"İyi misiniz?\" diye seslenir",
+      "Yüzüne su döker",
+      "Kişiyi sert biçimde sarsar",
+      "Kişiyi ayağa kaldırmaya çalışır",
+      "Ağzından su içirir"
+     ],
+     "a": 0,
+     "e": "Bilinç, hafif dokunma ve sesli uyarıyla değerlendirilir."
+    },
+    {
+     "q": "Yetişkinde temel yaşam desteğinde kalp masajı ve suni solunum hangi oranda uygulanır?",
+     "o": [
+      "30 kalp masajı, 2 solunum",
+      "15 kalp masajı, 2 solunum",
+      "5 kalp masajı, 1 solunum",
+      "30 kalp masajı, 5 solunum",
+      "10 kalp masajı, 1 solunum"
+     ],
+     "a": 0,
+     "e": "Yetişkinde oran 30 : 2'dir."
+    },
+    {
+     "q": "Yetişkinde kalp masajı göğsün neresine uygulanır?",
+     "o": [
+      "Göğüs kemiğinin alt yarısına",
+      "Göğüs kemiğinin en üst ucuna",
+      "Karın bölgesine",
+      "Sol omuza",
+      "Boynun altına"
+     ],
+     "a": 0,
+     "e": "Bası göğüs kemiğinin alt yarısına yapılır."
+    },
+    {
+     "q": "Solunum değerlendirilirken 'bak-dinle-hisset' yöntemi kaç saniye uygulanır?",
+     "o": [
+      "5",
+      "10",
+      "20",
+      "30",
+      "60"
+     ],
+     "a": 0,
+     "e": "Bak-dinle-hisset 10 saniye uygulanır."
+    },
+    {
+     "q": "Bilinci kapalı ama solunumu olan, omurga yaralanması şüphesi olmayan kişiye hangi pozisyon verilir?",
+     "o": [
+      "Koma (derlenme, yan yatış) pozisyonu",
+      "Sırtüstü düz yatış",
+      "Yarı oturuş",
+      "Yüzüstü yatış",
+      "Ayakta tutma"
+     ],
+     "a": 0,
+     "e": "Koma pozisyonu dilin geriye düşmesini ve kusmukla boğulmayı önler."
+    },
+    {
+     "q": "Yetişkinde kalp masajında göğüs ne kadar bastırılmalıdır?",
+     "o": [
+      "1–2 cm",
+      "5–6 cm",
+      "10–12 cm",
+      "15 cm",
+      "Hiç bastırılmaz"
+     ],
+     "a": 0,
+     "e": "Yetişkinde bası derinliği 5–6 cm'dir."
+    },
+    {
+     "q": "Hava yolu tamamen tıkanan, bilinci yerinde bir yetişkine ne uygulanır?",
+     "o": [
+      "Sırta vurma ve karına bası (Heimlich)",
+      "Su içirilir",
+      "Sırtüstü yatırılıp beklenir",
+      "Ayakları yukarı kaldırılır",
+      "Hemen kalp masajına başlanır"
+     ],
+     "a": 0,
+     "e": "Bilinci açık kişide sırta vurma ve karına bası ile cisim çıkarılmaya çalışılır."
+    },
+    {
+     "q": "İlk yardımcının olay yerindeki ilk önceliği nedir?",
+     "o": [
+      "Kendi güvenliğini ve olay yerinin güvenliğini sağlamak",
+      "Yaralıyı hemen araçtan çıkarmak",
+      "Yaralıya su vermek",
+      "Kırıkları düzeltmek",
+      "Fotoğraf çekmek"
+     ],
+     "a": 0,
+     "e": "İlk adım korumadır: önce ilk yardımcının ve olay yerinin güvenliği sağlanır.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "ilkyardim_durumlar",
+   "title": "Kanama, yanık, kırık ve diğer durumlar",
+   "minutes": 6,
+   "summary": [
+    [
+     "Kanama",
+     "Dış kanamada önce temiz bezle doğrudan baskı yapılır. Turnike yalnız uzuv kopmalarında ya da başka yolla durdurulamayan kanamada son çaredir. Burun kanamasında baş öne eğilir, burun kanatları yaklaşık 5 dakika sıkılır."
+    ],
+    [
+     "Yanık",
+     "Yanık bölge en az 10–20 dakika serin (çeşme) suyla soğutulur; buz, yağ, diş macunu sürülmez, kabarcıklar patlatılmaz."
+    ],
+    [
+     "Kırık ve omurga",
+     "Kırık bölge hareket ettirilmeden, altındaki ve üstündeki eklemleri içine alacak biçimde tespit edilir. Omurga yaralanması şüphesinde baş-boyun-gövde ekseni korunur."
+    ],
+    [
+     "Şok, zehirlenme, sıcak çarpması",
+     "Şokta kişi sırtüstü yatırılıp bacakları yaklaşık 30 cm kaldırılır. Bilinçsiz zehirlenmede kusturulmaz. Sıcak çarpmasında kişi serin yere alınıp ıslak bezlerle soğutulur."
+    ]
+   ],
+   "mustKnow": [
+    "Kanamada önce doğrudan baskı.",
+    "Yanığa buz değil serin su.",
+    "Kırıkta üst ve alt eklem tespit edilir.",
+    "Bilinçsiz kişi kusturulmaz."
+   ],
+   "haps": [
+    {
+     "f": "Burun kanamasında baş nasıl tutulur?",
+     "b": "Hafifçe öne eğik; geriye atılmaz.",
+     "hot": true
+    },
+    {
+     "f": "Yanığa ne uygulanır?",
+     "b": "10–20 dakika serin su.",
+     "hot": true
+    },
+    {
+     "f": "Turnike ne zaman?",
+     "b": "Uzuv kopması ya da durdurulamayan kanamada son çare olarak."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Dış kanamada ilk uygulanacak yöntem hangisidir?",
+     "o": [
+      "Kanayan yere temiz bir bezle doğrudan baskı yapmak",
+      "Hemen turnike uygulamak",
+      "Yaraya toz ya da kahve basmak",
+      "Yarayı sıcak suyla yıkamak",
+      "Yaralıyı yürütmek"
+     ],
+     "a": 0,
+     "e": "Kanamayı durdurmada ilk yöntem doğrudan baskıdır.",
+     "l": 1
+    },
+    {
+     "q": "Burun kanamasında ne yapılmalıdır?",
+     "o": [
+      "Baş hafifçe öne eğilip burun kanatları yaklaşık 5 dakika sıkılır",
+      "Baş geriye yatırılır",
+      "Kişi sırtüstü yatırılır",
+      "Buruna pamuk tıkanıp baş geriye atılır",
+      "Kişi koşturulur"
+     ],
+     "a": 0,
+     "e": "Baş geriye atılırsa kan yutulur; öne eğilip burun sıkılır."
+    },
+    {
+     "q": "Yanık bölgeye ilk olarak ne yapılmalıdır?",
+     "o": [
+      "En az 10–20 dakika serin suyla soğutulmalıdır",
+      "Buz konmalıdır",
+      "Diş macunu sürülmelidir",
+      "Su kabarcıkları patlatılmalıdır",
+      "Yağ sürülmelidir"
+     ],
+     "a": 0,
+     "e": "Yanık serin suyla soğutulur; buz ve yağ dokuya zarar verir."
+    },
+    {
+     "q": "Kırık şüphesi olan bir uzuv nasıl tespit edilir?",
+     "o": [
+      "Kırığın altındaki ve üstündeki eklemleri içine alacak şekilde",
+      "Yalnız kırık bölge sarılarak",
+      "Kırık düzeltilerek",
+      "Uzuv hareket ettirilerek",
+      "Bölgeye sıcak uygulanarak"
+     ],
+     "a": 0,
+     "e": "Atel, kırığın altındaki ve üstündeki eklemleri içine almalıdır."
+    },
+    {
+     "q": "Şok belirtileri gösteren, bilinci açık bir kişiye (uygunsa) hangi pozisyon verilir?",
+     "o": [
+      "Sırtüstü yatırılıp bacakları yaklaşık 30 cm kaldırılır",
+      "Oturtulur",
+      "Yüzüstü yatırılır",
+      "Ayağa kaldırılıp yürütülür",
+      "Baş aşağı sarkıtılır"
+     ],
+     "a": 0,
+     "e": "Bacakların kaldırılması kanın hayati organlara yönelmesine yardım eder."
+    },
+    {
+     "q": "Trafik kazasında omurga yaralanması şüphesi varsa ne yapılmalıdır?",
+     "o": [
+      "Baş-boyun-gövde ekseni korunarak yaralı hareket ettirilmez",
+      "Yaralı hemen oturtulur",
+      "Başı öne eğilir",
+      "Yaralı tek kişiyle sürüklenir",
+      "Boynu çevrilerek kontrol edilir"
+     ],
+     "a": 0,
+     "e": "Omurga yaralanmasında yanlış hareket kalıcı felce yol açabilir."
+    },
+    {
+     "q": "Zehirlenen bilinçsiz bir kişiye aşağıdakilerden hangisi yapılmamalıdır?",
+     "o": [
+      "Kusturmaya çalışılmamalıdır",
+      "112 aranmalıdır",
+      "Solunumu kontrol edilmelidir",
+      "Koma pozisyonu verilmelidir",
+      "Zehrin kaynağı öğrenilmeye çalışılmalıdır"
+     ],
+     "a": 0,
+     "e": "Bilinçsiz kişi kusturulursa kusmuk solunum yoluna kaçabilir."
+    },
+    {
+     "q": "Turnike hangi durumda uygulanır?",
+     "o": [
+      "Uzuv kopmalarında ya da başka yolla durdurulamayan kanamalarda son çare olarak",
+      "Her küçük yarada",
+      "Burun kanamasında",
+      "Yanıklarda",
+      "Bayılmada"
+     ],
+     "a": 0,
+     "e": "Turnike dokulara zarar verebileceği için son çaredir."
+    },
+    {
+     "q": "Sıcak çarpmasına uğrayan kişiye ne yapılmalıdır?",
+     "o": [
+      "Serin bir yere alınıp vücudu ıslak bezlerle soğutulmalıdır",
+      "Battaniyeye sarılmalıdır",
+      "Güneşe çıkarılmalıdır",
+      "Alkollü içecek verilmelidir",
+      "Koşturulmalıdır"
+     ],
+     "a": 0,
+     "e": "Vücut ısısı serin ortam ve ıslak bezlerle düşürülür.",
+     "l": 1
+    },
+    {
+     "q": "Gözüne yabancı cisim kaçan kişiye ne yapılmalıdır?",
+     "o": [
+      "Göz ovuşturulmamalı, bol temiz suyla yıkanmalı; cisim batmışsa çıkarılmadan iki göz kapatılmalıdır",
+      "Göz sert biçimde ovuşturulmalıdır",
+      "Cisim cımbızla çıkarılmalıdır",
+      "Göze yağ damlatılmalıdır",
+      "Göz güneşe baktırılmalıdır"
+     ],
+     "a": 0,
+     "e": "Batan cisim çıkarılmaz; göz hareketini azaltmak için iki göz de kapatılır."
+    }
+   ]
+  }
+ ]
+}
