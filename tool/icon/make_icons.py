@@ -1,7 +1,12 @@
 """Netice uygulama simgesi üretici (Konsept A "Optik N", premium sürüm).
 
 Kullanım: python3 tool/icon/make_icons.py  (repo kökünden)
-Tüm platformların simge dosyalarını yeniden üretir.
+Tüm platformların (Android, iOS, macOS, Windows) ve web sitesinin simge
+dosyalarını yeniden üretir.
+
+2026-12-04: Asıl logo artık tool/icon/kaynak_logo.png (zümrüt onaylı 4×4
+premium ikon, 1254×1254). Simgeler bu görüntüden kırpılarak üretilir; aşağıdaki
+çizim kodu yalnız Android "tek renk" (temalı) simgesi için kullanılır.
 """
 import json
 import math
@@ -99,7 +104,51 @@ def mark(size, box, with_empty=True, shadow=True):
     return layer
 
 
-def full_icon(px, rounded=False, scale=0.56):
+SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kaynak_logo.png")
+_SRC_MARK = (333, 328, 920, 921)  # kaynak görüntüde 4×4 işaretin kutusu
+
+
+def source_square(mark_ratio):
+    """Kaynak logodan, işaret kenarın [mark_ratio] kadarını kaplayacak kare.
+
+    Gerekirse kenarlar kaynağın koyu lacivert kenar rengiyle uzatılır.
+    """
+    src = Image.open(SRC).convert("RGB")
+    mw = _SRC_MARK[2] - _SRC_MARK[0]
+    cx = (_SRC_MARK[0] + _SRC_MARK[2]) / 2
+    cy = (_SRC_MARK[1] + _SRC_MARK[3]) / 2
+    side = int(round(mw / mark_ratio))
+    pad = max(0, int(math.ceil(side / 2 - min(cx, cy, src.width - cx, src.height - cy))) + 2)
+    if pad:
+        # Kenar pikselleri dışa doğru uzatılır, sonra yumuşatılır (dikiş görünmez).
+        import numpy as np
+        arr = np.pad(np.asarray(src), ((pad, pad), (pad, pad), (0, 0)), mode="edge")
+        big = Image.fromarray(arr)
+        soft = big.filter(ImageFilter.GaussianBlur(pad * 0.8))
+        m = Image.new("L", big.size, 255)
+        ImageDraw.Draw(m).rectangle([pad * 2, pad * 2, big.width - pad * 2, big.height - pad * 2], fill=0)
+        big = Image.composite(soft, big, m.filter(ImageFilter.GaussianBlur(pad * 0.6)))
+        src, cx, cy = big, cx + pad, cy + pad
+    box = (int(cx - side / 2), int(cy - side / 2), int(cx - side / 2) + side, int(cy - side / 2) + side)
+    return src.crop(box)
+
+
+def full_icon(px, rounded=False, scale=0.52):
+    """Kaynak logodan tam simge (isteğe bağlı yuvarlak köşeli, saydam köşe)."""
+    big = source_square(scale).resize((S // 4 * 2,) * 2, Image.LANCZOS).convert("RGBA")
+    n = big.width
+    edge = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+    ImageDraw.Draw(edge).rounded_rectangle([n * 0.004, n * 0.004, n * 0.996, n * 0.996], radius=n * 0.22 if rounded else 0,
+                                           outline=(255, 255, 255, 22), width=max(1, int(n * 0.006)))
+    big.alpha_composite(edge)
+    if rounded:
+        m = Image.new("L", (n, n), 0)
+        ImageDraw.Draw(m).rounded_rectangle([0, 0, n, n], radius=n * 0.225, fill=255)
+        big.putalpha(m)
+    return big.resize((px, px), Image.LANCZOS)
+
+
+def drawn_icon(px, rounded=False, scale=0.56):
     bg = background(S).convert("RGBA")
     w = S * scale
     bg.alpha_composite(mark(S, ((S - w) / 2, (S - w) / 2, w)))
@@ -113,6 +162,34 @@ def full_icon(px, rounded=False, scale=0.56):
         ImageDraw.Draw(m).rounded_rectangle([0, 0, S, S], radius=S * 0.225, fill=255)
         bg.putalpha(m)
     return bg.resize((px, px), Image.LANCZOS)
+
+
+def site_logos(web):
+    """Site üst/alt bilgi logosu: yeni simge + "Netice" yazısı (açık ve koyu zemin).
+
+    Yazı kısmı mevcut logo dosyasından korunur (x >= 168); yalnız soldaki işaret
+    yeni simgeyle değişir. İlk çalıştırmada eski dosyadan yazı alınır ve
+    tool/icon/site_yazi_*.png olarak saklanır.
+    """
+    here = os.path.dirname(os.path.abspath(__file__))
+    for name in ("logo", "logo_beyaz"):
+        word_path = f"{here}/site_yazi_{name}.png"
+        if not os.path.exists(word_path):
+            old = Image.open(f"{web}/img/{name}.png").convert("RGBA")
+            old.crop((168, 0, old.width, old.height)).save(word_path)
+        word = Image.open(word_path).convert("RGBA")
+        h = word.height
+        tile = full_icon(h * 4, rounded=True, scale=0.64).resize((h, h), Image.LANCZOS)
+        if name == "logo_beyaz":  # koyu zeminde simgenin kenarı seçilsin
+            ring = Image.new("RGBA", (h * 4, h * 4), (0, 0, 0, 0))
+            ImageDraw.Draw(ring).rounded_rectangle([2, 2, h * 4 - 3, h * 4 - 3], radius=h * 4 * 0.225,
+                                                   outline=(255, 255, 255, 70), width=5)
+            tile.alpha_composite(ring.resize((h, h), Image.LANCZOS))
+        gap = int(h * 0.30)
+        out = Image.new("RGBA", (h + gap + word.width, h), (0, 0, 0, 0))
+        out.alpha_composite(tile, (0, 0))
+        out.alpha_composite(word, (h + gap, 0))
+        save(out, f"{web}/img/{name}.png")
 
 
 def save(img, path):
@@ -129,21 +206,26 @@ def main():
     # Android: eski tip + uyarlanabilir (adaptive) simge.
     dens = {"mdpi": 1, "hdpi": 1.5, "xhdpi": 2, "xxhdpi": 3, "xxxhdpi": 4}
     res = f"{root}/android/app/src/main/res"
-    bg_big = background(S).convert("RGBA")
-    fg_big = Image.new("RGBA", (S, S), (0, 0, 0, 0))
-    w = S * 0.40  # 108dp tuvalde güvenli alan 66dp
-    fg_big.alpha_composite(mark(S, ((S - w) / 2, (S - w) / 2, w)))
+    # Uyarlanabilir simgede logonun tamamı arka plan katmanındadır (108dp
+    # tuvalde işaret ~45dp, güvenli alan 66dp içinde); ön katman saydamdır.
+    # Tek renk (temalı simge) için çizilmiş işaret kullanılır.
+    bg_big = source_square(0.42).convert("RGBA")
+    fg_big = Image.new("RGBA", (432, 432), (0, 0, 0, 0))
+    mono_big = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    w = S * 0.40
+    mono_big.alpha_composite(mark(S, ((S - w) / 2, (S - w) / 2, w), shadow=False))
     for name, f in dens.items():
         save(full_icon(int(48 * f), rounded=True), f"{res}/mipmap-{name}/ic_launcher.png")
         save(bg_big.resize((int(108 * f),) * 2, Image.LANCZOS), f"{res}/mipmap-{name}/ic_launcher_background.png")
         save(fg_big.resize((int(108 * f),) * 2, Image.LANCZOS), f"{res}/mipmap-{name}/ic_launcher_foreground.png")
+        save(mono_big.resize((int(108 * f),) * 2, Image.LANCZOS), f"{res}/mipmap-{name}/ic_launcher_monochrome.png")
     os.makedirs(f"{res}/mipmap-anydpi-v26", exist_ok=True)
     with open(f"{res}/mipmap-anydpi-v26/ic_launcher.xml", "w") as fh:
         fh.write('<?xml version="1.0" encoding="utf-8"?>\n'
                  '<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">\n'
                  '    <background android:drawable="@mipmap/ic_launcher_background"/>\n'
                  '    <foreground android:drawable="@mipmap/ic_launcher_foreground"/>\n'
-                 '    <monochrome android:drawable="@mipmap/ic_launcher_foreground"/>\n'
+                 '    <monochrome android:drawable="@mipmap/ic_launcher_monochrome"/>\n'
                  '</adaptive-icon>\n')
 
     # iOS (köşeleri sistem yuvarlar; saydamlık olmamalı).
@@ -169,6 +251,31 @@ def main():
     # Windows .ico
     win = full_icon(256, rounded=True)
     win.save(f"{root}/windows/runner/resources/app_icon.ico", sizes=[(16, 16), (24, 24), (32, 32), (48, 48), (64, 64), (128, 128), (256, 256)])
+
+    # Yerel açılış ekranı (Flutter başlamadan önce lacivert zeminde görünen logo).
+    def launch(px):
+        c = Image.new("RGBA", (px, px), (0, 0, 0, 0))
+        t = full_icon(int(px * 0.84), rounded=True)
+        c.alpha_composite(t, ((px - t.width) // 2, (px - t.height) // 2))
+        return c
+    save(launch(288), f"{res}/drawable-xxhdpi/splash_logo.png")
+    li = f"{root}/ios/Runner/Assets.xcassets/LaunchImage.imageset"
+    for sfx, px in (("", 96), ("@2x", 192), ("@3x", 288)):
+        save(launch(px), f"{li}/LaunchImage{sfx}.png")
+
+    # Belge altbilgisi logosu (raporlar, sosyal medya afişleri).
+    save(full_icon(160, rounded=True), f"{root}/assets/brand/netice_logo_160.png")
+
+    # Web sitesi: favicon, Apple dokunmatik simge, site simgesi.
+    web = f"{root}/web-sitesi"
+    if os.path.isdir(web):
+        for px in (48, 96, 192):
+            save(full_icon(px, rounded=True), f"{web}/favicon-{px}.png")
+        save(master.convert("RGB").resize((180, 180), Image.LANCZOS), f"{web}/apple-touch-icon.png")
+        full_icon(256, rounded=True).save(f"{web}/favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
+        save(full_icon(256, rounded=True), f"{web}/img/simge.png")
+        save(full_icon(64, rounded=True), f"{web}/img/favicon.png")
+        site_logos(web)
 
     # Uygulama içi önizleme
     preview = Image.new("RGB", (1400, 520), (246, 243, 236))
