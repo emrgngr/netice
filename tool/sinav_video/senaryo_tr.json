@@ -1,12 +1,12 @@
 {
- "_not": "Netice Sınav tanıtım videoları (tool/sinav_video/tanitim.py). 'kisa' 30 saniyelik dikey (9:16) sosyal medya videosu; 'bolumler' bölüm bölüm detaylı yatay (16:9) video. Kutular uygulamanın 390x844 (telefon) ya da 1366x820 (bilgisayar) mantıksal ekran noktalarıdır. 'kelime' işaretin anlatımdaki hangi sözcükte çıkacağını söyler. Ekranlar: cd sinav && flutter test tool/ekranlar_test.dart (build/ekranlar/*_gece.png).",
+ "_not": "Netice Sınav tanıtım videoları (tool/sinav_video/tanitim.py). 'kisa' 30 saniyelik dikey (9:16) sosyal medya videosu; 'bolumler' bölüm bölüm detaylı yatay (16:9) video. Kutular uygulamanın 390x844 (telefon) ya da 1366x820 (bilgisayar) mantıksal ekran noktalarıdır. 'kelime' işaretin anlatımdaki hangi sözcükte çıkacağını söyler. Ekranlar: cd sinav && flutter test tool/ekranlar_test.dart (build/ekranlar/*_gece.png). Anlatımda (metin) sınav kısaltması kullanılmaz; sınavlar tam adıyla okunur (kullanıcı kuralı).",
  "kisa": [
   {
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
    "manset": "TEK UYGULAMA.\nTÜM SINAVLAR.",
-   "metin": "KPSS, YKS, YDS... Sınava hazırlığın artık tek uygulamada: Netice Sınav.",
+   "metin": "Kamu Personeli Seçme Sınavı, Yükseköğretim Kurumları Sınavı, Yabancı Dil Bilgisi Seviye Tespit Sınavı... Hazırlığın artık tek uygulamada: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -132,7 +132,7 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Netice Sınav'a hoş geldin. Bu videoda uygulamayı baştan sona, bölüm bölüm tanıyacaksın. KPSS'den YKS'ye, YDS'den ehliyete kadar Türkiye'deki sınavlara hazırlığın için ihtiyacın olan her şey tek bir uygulamada."
+     "metin": "Netice Sınav'a hoş geldin. Bu videoda uygulamayı baştan sona, bölüm bölüm tanıyacaksın. Kamu Personeli Seçme Sınavı'ndan Yükseköğretim Kurumları Sınavı'na, Yabancı Dil Bilgisi Seviye Tespit Sınavı'ndan ehliyet sınavına kadar Türkiye'deki sınavlara hazırlığın için ihtiyacın olan her şey tek bir uygulamada."
     },
     {
      "id": "d_vaat",
