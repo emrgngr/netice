@@ -1,0 +1,529 @@
+{
+ "id": "arapca",
+ "name": "Arapça",
+ "color": "0xFF7C3AED",
+ "topics": [
+  {
+   "id": "ar_isim",
+   "title": "İsim: i'râb, tamlama, sıfat, işaret",
+   "minutes": 6,
+   "summary": [
+    [
+     "İ'râb (hal)",
+     "Merfû (-u): özne, mübteda, haber. Mansûb (-a): nesne, kâne'nin haberi, inne'nin ismi. Mecrûr (-i): harf-i cerden sonra ve tamlamada muzâfun ileyh."
+    ],
+    [
+     "İsim tamlaması (izâfet)",
+     "Tamlanan (muzâf) 'el' almaz ve tenvin almaz; tamlayan (muzâfun ileyh) mecrûr olur: كِتَابُ الطَّالِبِ (öğrencinin kitabı)."
+    ],
+    [
+     "Sıfat tamlaması",
+     "Sıfat; belirlilik, cinsiyet, sayı ve i'râbda mevsufa uyar: بِنْتًا جَمِيلَةً, الْبَيْتُ الْكَبِيرُ."
+    ],
+    [
+     "Kâne ve inne",
+     "كَانَ ve kardeşleri: ismi merfû, haberi mansûb (كَانَ الْجَوُّ بَارِدًا). إِنَّ ve kardeşleri: ismi mansûb, haberi merfû (إِنَّ الطَّالِبَ مُجْتَهِدٌ)."
+    ],
+    [
+     "Sayı ve çoğul",
+     "İkil (tesniye) merfû -âni, mansûb/mecrûr -ayni. Eril sağlam çoğul -ûne / -îne. 3–10 sayıları sayılan isimle cinsiyet bakımından ters olur: ثَلَاثَةُ كُتُبٍ."
+    ]
+   ],
+   "mustKnow": [
+    "Harf-i cerden sonraki isim mecrûr olur.",
+    "Muzâf el ve tenvin almaz.",
+    "Kâne haberi mansûb, inne ismi mansûb.",
+    "3–10 sayıları sayılana ters cinsiyette, sayılan çoğul ve mecrûr."
+   ],
+   "haps": [
+    {
+     "f": "كَانَ ismini ve haberini nasıl etkiler?",
+     "b": "İsmi merfû kalır, haberi mansûb olur.",
+     "hot": true
+    },
+    {
+     "f": "إِنَّ ismini ve haberini nasıl etkiler?",
+     "b": "İsmi mansûb olur, haberi merfû kalır.",
+     "hot": true
+    },
+    {
+     "f": "'Üç kitap' nasıl söylenir?",
+     "b": "ثَلَاثَةُ كُتُبٍ (kitap eril → sayı dişil biçimde)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "ذَهَبْتُ إِلَى ---- .",
+     "o": [
+      "الْمَدْرَسَةِ",
+      "الْمَدْرَسَةُ",
+      "الْمَدْرَسَةَ",
+      "مَدْرَسَةٌ",
+      "مَدْرَسَتَانِ"
+     ],
+     "a": 0,
+     "e": "إِلَى harf-i cerdir; ardından gelen isim mecrûr olur: إِلَى الْمَدْرَسَةِ.",
+     "l": 1
+    },
+    {
+     "q": "هٰذَا كِتَابُ ---- .",
+     "o": [
+      "الطَّالِبِ",
+      "الطَّالِبُ",
+      "الطَّالِبَ",
+      "طَالِبٌ",
+      "طَالِبًا"
+     ],
+     "a": 0,
+     "e": "İsim tamlamasında tamlayan (muzâfun ileyh) mecrûr olur.",
+     "l": 1
+    },
+    {
+     "q": "رَأَيْتُ بِنْتًا ---- .",
+     "o": [
+      "جَمِيلَةً",
+      "جَمِيلًا",
+      "جَمِيلَةٌ",
+      "الْجَمِيلَةَ",
+      "جَمِيلٍ"
+     ],
+     "a": 0,
+     "e": "Sıfat mevsufa uyar: belirsiz, dişil, mansûb → جَمِيلَةً."
+    },
+    {
+     "q": "إِنَّ ---- مُجْتَهِدٌ.",
+     "o": [
+      "الطَّالِبَ",
+      "الطَّالِبُ",
+      "الطَّالِبِ",
+      "طَالِبٌ",
+      "طَالِبٍ"
+     ],
+     "a": 0,
+     "e": "إِنَّ ismini mansûb yapar: إِنَّ الطَّالِبَ."
+    },
+    {
+     "q": "كَانَ الْجَوُّ ---- .",
+     "o": [
+      "بَارِدًا",
+      "بَارِدٌ",
+      "بَارِدٍ",
+      "الْبَارِدُ",
+      "بَارِدَةٌ"
+     ],
+     "a": 0,
+     "e": "كَانَ haberini mansûb yapar: بَارِدًا."
+    },
+    {
+     "q": "„İki öğrenci geldi.“ anlamındaki cümlede boşluğa ne gelir? جَاءَ ---- .",
+     "o": [
+      "الطَّالِبَانِ",
+      "الطَّالِبَيْنِ",
+      "الطُّلَّابُ",
+      "الطَّالِبُ",
+      "الطَّالِبَتَيْنِ"
+     ],
+     "a": 0,
+     "e": "Özne merfû; ikil (tesniye) merfûda -âni eki alır: الطَّالِبَانِ."
+    },
+    {
+     "q": "„Öğretmenler (erkek) geldi.“ anlamındaki cümlede boşluğa ne gelir? جَاءَ ---- .",
+     "o": [
+      "الْمُعَلِّمُونَ",
+      "الْمُعَلِّمِينَ",
+      "الْمُعَلِّمَاتُ",
+      "الْمُعَلِّمَانِ",
+      "الْمُعَلِّمُ"
+     ],
+     "a": 0,
+     "e": "Eril sağlam çoğul merfûda -ûne alır: الْمُعَلِّمُونَ."
+    },
+    {
+     "q": "„Onun (kadının) kitabı“ hangisidir?",
+     "o": [
+      "كِتَابُهَا",
+      "كِتَابُهُ",
+      "كِتَابُكِ",
+      "كِتَابُهُمْ",
+      "كِتَابِي"
+     ],
+     "a": 0,
+     "e": "هَا eki 'onun (dişil)' anlamındadır: كِتَابُهَا.",
+     "l": 1
+    },
+    {
+     "q": "„Masanın üstünde“ anlamındaki ifade hangisidir?",
+     "o": [
+      "عَلَى الطَّاوِلَةِ",
+      "تَحْتَ الطَّاوِلَةِ",
+      "أَمَامَ الطَّاوِلَةِ",
+      "خَلْفَ الطَّاوِلَةِ",
+      "بِجَانِبِ الطَّاوِلَةِ"
+     ],
+     "a": 0,
+     "e": "عَلَى = üstünde; تَحْتَ altında, أَمَامَ önünde, خَلْفَ arkasında, بِجَانِبِ yanında.",
+     "l": 1
+    },
+    {
+     "q": "---- الْبِنْتُ ذَكِيَّةٌ.",
+     "o": [
+      "هٰذِهِ",
+      "هٰذَا",
+      "هٰؤُلَاءِ",
+      "ذٰلِكَ",
+      "هٰذَانِ"
+     ],
+     "a": 0,
+     "e": "الْبِنْتُ tekil dişil; yakın işaret zamiri هٰذِهِ.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "ar_fiil",
+   "title": "Fiil: mâzî, muzâri, nasb, cezm, edilgen",
+   "minutes": 6,
+   "summary": [
+    [
+     "Mâzî ve muzâri",
+     "Mâzî geçmişi (كَتَبْتُ yazdım), muzâri şimdiki/geniş zamanı anlatır (أَكْتُبُ). سَـ / سَوْفَ ile gelecek olur: سَأَكْتُبُ."
+    ],
+    [
+     "Nasb ve cezm edatları",
+     "أَنْ, لَنْ, كَيْ, حَتَّى muzâriyi mansûb yapar (لَنْ أَذْهَبَ). لَمْ ve emir lâmı cezm eder (لَمْ أَفْهَمْ = anlamadım)."
+    ],
+    [
+     "Emir ve olumsuz emir",
+     "اِقْرَأْ / اُكْتُبْ (erkeğe), اِقْرَئِي (kadına). Olumsuz emir: لَا + meczûm muzâri (لَا تَقْرَأْ)."
+    ],
+    [
+     "Edilgen (meçhûl)",
+     "Mâzîde ilk harf ötre, sondan önceki esre: فَتَحَ → فُتِحَ (açıldı). Nâib-i fâil merfû olur: فُتِحَ الْبَابُ."
+    ],
+    [
+     "Türemiş isimler",
+     "Masdar: كِتَابَةٌ (yazma). İsm-i fâil (yapan): كَاتِبٌ, دَارِسٌ. İsm-i mef'ûl (yapılan): مَكْتُوبٌ."
+    ]
+   ],
+   "mustKnow": [
+    "لَنْ + mansûb muzâri = gelecekte olumsuz.",
+    "لَمْ + meczûm muzâri = geçmişte olumsuz.",
+    "أَنْ + mansûb muzâri = mastar anlamı (-mek).",
+    "فَاعِلٌ kalıbı yapanı, مَفْعُولٌ kalıbı yapılanı gösterir."
+   ],
+   "haps": [
+    {
+     "f": "لَنْ ve لَمْ farkı?",
+     "b": "لَنْ: gelecekte olumsuz, nasb eder. لَمْ: geçmişte olumsuz, cezm eder.",
+     "hot": true
+    },
+    {
+     "f": "Edilgen mâzî nasıl yapılır?",
+     "b": "İlk harf ötre, sondan önceki esre: كُتِبَ, فُتِحَ.",
+     "hot": true
+    },
+    {
+     "f": "İsm-i fâil kalıbı?",
+     "b": "فَاعِلٌ: كَاتِبٌ (yazan), دَارِسٌ (okuyan)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "أَمْسِ ---- الرِّسَالَةَ. (Dün mektubu yazdım.)",
+     "o": [
+      "كَتَبْتُ",
+      "أَكْتُبُ",
+      "سَأَكْتُبُ",
+      "اُكْتُبْ",
+      "كَتَبَ"
+     ],
+     "a": 0,
+     "e": "Geçmiş + 1. tekil şahıs: mâzî كَتَبْتُ.",
+     "l": 1
+    },
+    {
+     "q": "لَنْ ---- إِلَى السُّوقِ غَدًا.",
+     "o": [
+      "أَذْهَبَ",
+      "أَذْهَبُ",
+      "أَذْهَبْ",
+      "ذَهَبْتُ",
+      "اِذْهَبْ"
+     ],
+     "a": 0,
+     "e": "لَنْ muzâriyi mansûb yapar: لَنْ أَذْهَبَ (gitmeyeceğim)."
+    },
+    {
+     "q": "لَمْ ---- الدَّرْسَ.",
+     "o": [
+      "أَفْهَمْ",
+      "أَفْهَمُ",
+      "أَفْهَمَ",
+      "فَهِمْتُ",
+      "سَأَفْهَمُ"
+     ],
+     "a": 0,
+     "e": "لَمْ muzâriyi cezm eder ve geçmiş olumsuz anlam verir: لَمْ أَفْهَمْ (anlamadım)."
+    },
+    {
+     "q": "„Kapı açıldı.“ cümlesinin Arapçası hangisidir?",
+     "o": [
+      "فُتِحَ الْبَابُ",
+      "فَتَحَ الْبَابَ",
+      "يَفْتَحُ الْبَابَ",
+      "اِفْتَحِ الْبَابَ",
+      "فَتَحْتُ الْبَابَ"
+     ],
+     "a": 0,
+     "e": "Edilgen mâzî فُتِحَ; nâib-i fâil merfû: الْبَابُ."
+    },
+    {
+     "q": "„Kitabı oku!“ (bir erkeğe) cümlesinin Arapçası hangisidir?",
+     "o": [
+      "اِقْرَأِ الْكِتَابَ",
+      "قَرَأَ الْكِتَابَ",
+      "يَقْرَأُ الْكِتَابَ",
+      "لَا تَقْرَأِ الْكِتَابَ",
+      "اِقْرَئِي الْكِتَابَ"
+     ],
+     "a": 0,
+     "e": "Erkeğe emir اِقْرَأْ; اِقْرَئِي kadına emirdir, لَا تَقْرَأْ olumsuz emirdir.",
+     "l": 1
+    },
+    {
+     "q": "„Onlar (kadınlar) yazıyor.“ cümlesinin Arapçası hangisidir?",
+     "o": [
+      "هُنَّ يَكْتُبْنَ",
+      "هُمْ يَكْتُبُونَ",
+      "هِيَ تَكْتُبُ",
+      "هُمَا يَكْتُبَانِ",
+      "أَنْتُنَّ تَكْتُبْنَ"
+     ],
+     "a": 0,
+     "e": "Dişil çoğul 3. şahıs: هُنَّ يَكْتُبْنَ."
+    },
+    {
+     "q": "„Yarın gideceğiz.“ cümlesinin Arapçası hangisidir?",
+     "o": [
+      "سَنَذْهَبُ غَدًا",
+      "ذَهَبْنَا غَدًا",
+      "لَمْ نَذْهَبْ غَدًا",
+      "ذَهَبُوا غَدًا",
+      "اِذْهَبُوا غَدًا"
+     ],
+     "a": 0,
+     "e": "Gelecek zaman: سَـ + muzâri → سَنَذْهَبُ.",
+     "l": 1
+    },
+    {
+     "q": "أُرِيدُ أَنْ ---- الْعَرَبِيَّةَ.",
+     "o": [
+      "أَتَعَلَّمَ",
+      "أَتَعَلَّمُ",
+      "أَتَعَلَّمْ",
+      "تَعَلَّمْتُ",
+      "تَعَلَّمَ"
+     ],
+     "a": 0,
+     "e": "أَنْ muzâriyi mansûb yapar: أَنْ أَتَعَلَّمَ (öğrenmek)."
+    },
+    {
+     "q": "„كَتَبَ“ fiilinin masdarı hangisidir?",
+     "o": [
+      "كِتَابَةٌ",
+      "كَاتِبٌ",
+      "مَكْتُوبٌ",
+      "مَكْتَبٌ",
+      "كُتُبٌ"
+     ],
+     "a": 0,
+     "e": "Masdar (yazma): كِتَابَةٌ. كَاتِبٌ yazan, مَكْتُوبٌ yazılmış, مَكْتَبٌ büro."
+    },
+    {
+     "q": "„دَرَسَ“ fiilinden „ders çalışan“ anlamındaki ism-i fâil hangisidir?",
+     "o": [
+      "دَارِسٌ",
+      "مَدْرُوسٌ",
+      "مَدْرَسَةٌ",
+      "دِرَاسَةٌ",
+      "دُرُوسٌ"
+     ],
+     "a": 0,
+     "e": "İsm-i fâil فَاعِلٌ kalıbındadır: دَارِسٌ."
+    }
+   ]
+  },
+  {
+   "id": "ar_cumle",
+   "title": "İlgi zamiri, bağlaçlar, kelime ve çeviri",
+   "minutes": 6,
+   "summary": [
+    [
+     "İlgi zamirleri (ism-i mevsûl)",
+     "الَّذِي (eril tekil), الَّتِي (dişil tekil), الَّذِينَ (eril çoğul), اللَّاتِي/اللَّوَاتِي (dişil çoğul), اللَّذَانِ / اللَّتَانِ (ikil). Belirli bir isimden sonra gelir."
+    ],
+    [
+     "Bağlaçlar",
+     "لِأَنَّ (çünkü), لٰكِنَّ (ama), ثُمَّ (sonra), أَوْ (veya), حَتَّى (-e kadar / -sın diye), إِذَا (-dığında, eğer). لِأَنَّ ve لٰكِنَّ, inne gibi ismini mansûb yapar."
+    ],
+    [
+     "Sık kelimeler",
+     "مُسْتَشْفَى hastane, اِقْتِصَادٌ ekonomi, سِيَاسَةٌ siyaset, تَعْلِيمٌ eğitim, صِحَّةٌ sağlık, كَبِيرٌ ↔ صَغِيرٌ."
+    ],
+    [
+     "Karşılaştırma ve çeviri",
+     "أَفْعَلُ مِنْ kalıbı 'daha ...': أَكْبَرُ مِنْ (daha büyük). يَجِبُ عَلَى ... أَنْ = ...-mesi gerekir."
+    ]
+   ],
+   "mustKnow": [
+    "İlgi zamiri önceki isimle cinsiyet ve sayıda uyar.",
+    "لِأَنَّ / لٰكِنَّ'den sonra isim mansûb ya da bitişik zamir gelir.",
+    "أَفْعَلُ مِنْ = -den daha ...",
+    "يَجِبُ عَلَى = zorunludur, gerekir."
+   ],
+   "haps": [
+    {
+     "f": "الَّذِي / الَّتِي / الَّذِينَ farkı?",
+     "b": "Eril tekil / dişil tekil / eril çoğul ilgi zamiri.",
+     "hot": true
+    },
+    {
+     "f": "'Daha büyük' nasıl söylenir?",
+     "b": "أَكْبَرُ مِنْ (أَفْعَلُ مِنْ kalıbı).",
+     "hot": true
+    },
+    {
+     "f": "يَجِبُ عَلَى ne anlatır?",
+     "b": "Zorunluluk: ...-mesi gerekir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "جَاءَ الرَّجُلُ ---- رَأَيْتُهُ أَمْسِ.",
+     "o": [
+      "الَّذِي",
+      "الَّتِي",
+      "الَّذِينَ",
+      "اللَّاتِي",
+      "اللَّذَانِ"
+     ],
+     "a": 0,
+     "e": "الرَّجُلُ eril tekil → الَّذِي.",
+     "l": 1
+    },
+    {
+     "q": "زَارَتْنَا الْمُعَلِّمَةُ ---- تُدَرِّسُ الْكِيمِيَاءَ.",
+     "o": [
+      "الَّتِي",
+      "الَّذِي",
+      "الَّذِينَ",
+      "اللَّتَانِ",
+      "اللَّذَانِ"
+     ],
+     "a": 0,
+     "e": "الْمُعَلِّمَةُ dişil tekil → الَّتِي."
+    },
+    {
+     "q": "لَمْ أَذْهَبْ إِلَى الْعَمَلِ ---- كُنْتُ مَرِيضًا.",
+     "o": [
+      "لِأَنَّنِي",
+      "لٰكِنَّنِي",
+      "حَتَّى",
+      "ثُمَّ",
+      "أَوْ"
+     ],
+     "a": 0,
+     "e": "Neden bildirir: لِأَنَّنِي (çünkü ben)."
+    },
+    {
+     "q": "دَرَسَ كَثِيرًا ---- لَمْ يَنْجَحْ.",
+     "o": [
+      "لٰكِنَّهُ",
+      "لِأَنَّهُ",
+      "حَتَّى",
+      "إِذَا",
+      "كَيْ"
+     ],
+     "a": 0,
+     "e": "Çok çalıştı ama başaramadı: zıtlık لٰكِنَّهُ."
+    },
+    {
+     "q": "„مُسْتَشْفَى“ kelimesinin anlamı hangisidir?",
+     "o": [
+      "hastane",
+      "okul",
+      "kütüphane",
+      "pazar",
+      "havalimanı"
+     ],
+     "a": 0,
+     "e": "مُسْتَشْفَى = hastane (شِفَاء: şifa kökünden).",
+     "l": 1
+    },
+    {
+     "q": "„كَبِيرٌ“ kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "صَغِيرٌ",
+      "طَوِيلٌ",
+      "جَدِيدٌ",
+      "قَدِيمٌ",
+      "كَثِيرٌ"
+     ],
+     "a": 0,
+     "e": "كَبِيرٌ büyük; zıttı صَغِيرٌ küçük.",
+     "l": 1
+    },
+    {
+     "q": "„اِقْتِصَادٌ“ kelimesinin anlamı hangisidir?",
+     "o": [
+      "ekonomi",
+      "siyaset",
+      "eğitim",
+      "sağlık",
+      "toplum"
+     ],
+     "a": 0,
+     "e": "اِقْتِصَادٌ = ekonomi (iktisat)."
+    },
+    {
+     "q": "„يَجِبُ عَلَى الطُّلَّابِ أَنْ يَقْرَؤُوا كَثِيرًا.“ cümlesinin Türkçesi hangisidir?",
+     "o": [
+      "Öğrencilerin çok okuması gerekir.",
+      "Öğrenciler çok az okur.",
+      "Öğrenciler çok okumak istemez.",
+      "Öğretmenler öğrencilere çok okur.",
+      "Öğrencilerin okuması yasaktır."
+     ],
+     "a": 0,
+     "e": "يَجِبُ عَلَى = gerekir; كَثِيرًا = çok."
+    },
+    {
+     "q": "„Bu ev, o evden daha büyüktür.“ cümlesinin Arapçası hangisidir?",
+     "o": [
+      "هٰذَا الْبَيْتُ أَكْبَرُ مِنْ ذٰلِكَ الْبَيْتِ",
+      "هٰذَا الْبَيْتُ كَبِيرٌ مِثْلَ ذٰلِكَ الْبَيْتِ",
+      "ذٰلِكَ الْبَيْتُ أَكْبَرُ مِنْ هٰذَا الْبَيْتِ",
+      "هٰذَا الْبَيْتُ أَصْغَرُ مِنْ ذٰلِكَ الْبَيْتِ",
+      "هٰذَا الْبَيْتُ أَكْبَرُ الْبُيُوتِ"
+     ],
+     "a": 0,
+     "e": "أَكْبَرُ مِنْ = -den daha büyük; هٰذَا bu, ذٰلِكَ o.",
+     "l": 3
+    },
+    {
+     "q": "„Üç kitap“ ifadesinin doğru söylenişi hangisidir?",
+     "o": [
+      "ثَلَاثَةُ كُتُبٍ",
+      "ثَلَاثُ كُتُبٍ",
+      "ثَلَاثَةُ كِتَابٍ",
+      "ثَلَاثُ كِتَابٍ",
+      "ثَلَاثَةُ كِتَابَانِ"
+     ],
+     "a": 0,
+     "e": "3–10 sayıları sayılana ters cinsiyettedir; كِتَابٌ eril olduğundan ثَلَاثَةُ, sayılan çoğul ve mecrûr: كُتُبٍ.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

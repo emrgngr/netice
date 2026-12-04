@@ -1,0 +1,517 @@
+{
+ "id": "fransizca",
+ "name": "Fransızca",
+ "color": "0xFF1D4ED8",
+ "topics": [
+  {
+   "id": "fr_articles",
+   "title": "Artikeller, edatlar ve zamirler",
+   "minutes": 6,
+   "summary": [
+    [
+     "Artikeller",
+     "Belirli: le, la, l', les. Belirsiz: un, une, des. Parçalı (bir miktar): du, de la, de l', des (du pain, de la viande). Olumsuzda belirsiz ve parçalı artikel 'de' olur: Je n'ai pas de voiture."
+    ],
+    [
+     "Yer edatları",
+     "Şehir: à Paris. Dişil ülke: en France; eril ülke: au Japon; çoğul ülke: aux États-Unis. 'chez' kişinin yanında/evinde demektir."
+    ],
+    [
+     "Nesne zamirleri",
+     "Doğrudan nesne (COD): le, la, les. Dolaylı nesne (à + kişi, COI): lui, leur. 'y' à + yer/şey yerine, 'en' de + şey ve miktar yerine geçer."
+    ],
+    [
+     "Karşılaştırma",
+     "plus/moins/aussi + sıfat + que. 'bon' → meilleur, 'bien' → mieux. Üstünlük: le/la/les plus + sıfat."
+    ]
+   ],
+   "mustKnow": [
+    "Olumsuzda un/une/du/de la/des → de.",
+    "en + dişil ülke, au + eril ülke, aux + çoğul.",
+    "parler à qn → lui/leur; aller à un endroit → y; vouloir des pommes → en.",
+    "Zarf karşılaştırması: plus vite, mieux."
+   ],
+   "haps": [
+    {
+     "f": "Je n'ai pas ---- voiture boşluğuna ne gelir?",
+     "b": "de (olumsuzlukta belirsiz artikel de olur).",
+     "hot": true
+    },
+    {
+     "f": "'y' ve 'en' zamirleri neyin yerine geçer?",
+     "b": "y: à + yer/şey; en: de + şey ya da miktar.",
+     "hot": true
+    },
+    {
+     "f": "Ülke adlarında edat?",
+     "b": "en France (dişil), au Canada (eril), aux États-Unis (çoğul)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Je voudrais ---- pain, s'il vous plaît.",
+     "o": [
+      "du",
+      "de la",
+      "des",
+      "le",
+      "de l'"
+     ],
+     "a": 0,
+     "e": "Bir miktar ekmek: parçalı artikel; pain eril → du.",
+     "l": 1
+    },
+    {
+     "q": "Elle n'a pas ---- voiture.",
+     "o": [
+      "de",
+      "une",
+      "la",
+      "des",
+      "du"
+     ],
+     "a": 0,
+     "e": "Olumsuz cümlede belirsiz artikel 'de' olur.",
+     "l": 1
+    },
+    {
+     "q": "Nous allons ---- Paris demain.",
+     "o": [
+      "à",
+      "en",
+      "au",
+      "dans",
+      "chez"
+     ],
+     "a": 0,
+     "e": "Şehir adlarıyla 'à' kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Il habite ---- France depuis dix ans.",
+     "o": [
+      "en",
+      "au",
+      "à",
+      "aux",
+      "chez"
+     ],
+     "a": 0,
+     "e": "France dişil ülke → en France."
+    },
+    {
+     "q": "Ils sont allés ---- États-Unis.",
+     "o": [
+      "aux",
+      "en",
+      "au",
+      "à",
+      "des"
+     ],
+     "a": 0,
+     "e": "Çoğul ülke adı → aux États-Unis."
+    },
+    {
+     "q": "Tu connais Marie ? — Oui, je ---- connais bien.",
+     "o": [
+      "la",
+      "le",
+      "lui",
+      "leur",
+      "y"
+     ],
+     "a": 0,
+     "e": "connaître doğrudan nesne alır; Marie dişil → la."
+    },
+    {
+     "q": "Tu as parlé à Paul ? — Oui, je ---- ai parlé hier.",
+     "o": [
+      "lui",
+      "le",
+      "la",
+      "leur",
+      "y"
+     ],
+     "a": 0,
+     "e": "parler à + kişi → dolaylı nesne, tekil → lui."
+    },
+    {
+     "q": "Tu vas à la bibliothèque ? — Oui, j'---- vais cet après-midi.",
+     "o": [
+      "y",
+      "en",
+      "le",
+      "lui",
+      "la"
+     ],
+     "a": 0,
+     "e": "à + yer yerine 'y' gelir."
+    },
+    {
+     "q": "Tu veux des pommes ? — Oui, j'---- veux trois.",
+     "o": [
+      "en",
+      "y",
+      "les",
+      "leur",
+      "lui"
+     ],
+     "a": 0,
+     "e": "Miktar bildiren de/des + isim yerine 'en' gelir."
+    },
+    {
+     "q": "C'est la ---- maison de la rue.",
+     "o": [
+      "plus belle",
+      "plus beau",
+      "mieux",
+      "plus bien",
+      "belle plus"
+     ],
+     "a": 0,
+     "e": "Üstünlük: la plus + sıfat; maison dişil → la plus belle."
+    }
+   ]
+  },
+  {
+   "id": "fr_temps",
+   "title": "Zamanlar, subjonctif, şart ve edilgen",
+   "minutes": 6,
+   "summary": [
+    [
+     "Passé composé ve imparfait",
+     "Passé composé: belli, bitmiş olay (Hier, je suis allé...). Imparfait: geçmişteki alışkanlık, süreç, betimleme (Quand j'étais petit, j'allais...). Hareket fiilleri ve dönüşlü fiiller être ile kurulur."
+    ],
+    [
+     "Plus-que-parfait ve futur",
+     "Plus-que-parfait (avait/était + participe): geçmişten daha önce. Futur simple: irai, ferai, réussirai."
+    ],
+    [
+     "Si'li şart cümleleri",
+     "Si + présent → futur (Si tu travailles, tu réussiras). Si + imparfait → conditionnel présent (Si j'avais de l'argent, j'achèterais...)."
+    ],
+    [
+     "Subjonctif ve edilgen",
+     "il faut que, vouloir que, bien que, pour que, douter que → subjonctif (que tu fasses, qu'il ait). Edilgen: être + participe passé (Le pont a été construit)."
+    ]
+   ],
+   "mustKnow": [
+    "aller, venir, arriver, partir, naître → être ile passé composé.",
+    "Si + imparfait → conditionnel; si'den sonra futur/conditionnel gelmez.",
+    "il faut que / bien que / pour que → subjonctif.",
+    "bien (zarf) → mieux; vite (zarf) → plus vite."
+   ],
+   "haps": [
+    {
+     "f": "Si + imparfait'ten sonra ne gelir?",
+     "b": "Conditionnel présent: Si j'avais..., j'achèterais.",
+     "hot": true
+    },
+    {
+     "f": "'Il faut que' ne ister?",
+     "b": "Subjonctif: il faut que tu fasses.",
+     "hot": true
+    },
+    {
+     "f": "Passé composé mi imparfait mi?",
+     "b": "Bitmiş tek olay → passé composé; alışkanlık/betimleme → imparfait."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Hier, nous ---- au cinéma.",
+     "o": [
+      "sommes allés",
+      "avons allé",
+      "allons",
+      "irons",
+      "irions"
+     ],
+     "a": 0,
+     "e": "Belli geçmiş olay: passé composé; aller 'être' alır → sommes allés.",
+     "l": 1
+    },
+    {
+     "q": "Quand j'étais petit, je ---- souvent chez mes grands-parents.",
+     "o": [
+      "allais",
+      "suis allé",
+      "irai",
+      "vais",
+      "irais"
+     ],
+     "a": 0,
+     "e": "Geçmişteki alışkanlık imparfait ile anlatılır: j'allais."
+    },
+    {
+     "q": "Il faut que tu ---- tes devoirs.",
+     "o": [
+      "fasses",
+      "fais",
+      "feras",
+      "ferais",
+      "as fait"
+     ],
+     "a": 0,
+     "e": "il faut que → subjonctif: que tu fasses."
+    },
+    {
+     "q": "Si j'avais de l'argent, j'---- une maison.",
+     "o": [
+      "achèterais",
+      "achète",
+      "achèterai",
+      "achetais",
+      "aie acheté"
+     ],
+     "a": 0,
+     "e": "Si + imparfait → conditionnel présent: j'achèterais."
+    },
+    {
+     "q": "Si tu travailles bien, tu ---- l'examen.",
+     "o": [
+      "réussiras",
+      "réussirais",
+      "réussisses",
+      "avais réussi",
+      "réussissais"
+     ],
+     "a": 0,
+     "e": "Si + présent → futur simple: tu réussiras."
+    },
+    {
+     "q": "Le pont ---- construit en 1890.",
+     "o": [
+      "a été",
+      "est",
+      "avait",
+      "a",
+      "sera"
+     ],
+     "a": 0,
+     "e": "Geçmişte edilgen: a été + participe passé."
+    },
+    {
+     "q": "Je doute qu'il ---- raison.",
+     "o": [
+      "ait",
+      "a",
+      "aura",
+      "aurait",
+      "avait"
+     ],
+     "a": 0,
+     "e": "douter que → subjonctif: qu'il ait."
+    },
+    {
+     "q": "Quand elle est arrivée, le film ---- déjà commencé.",
+     "o": [
+      "avait",
+      "a",
+      "aura",
+      "ait",
+      "commençait"
+     ],
+     "a": 0,
+     "e": "Geçmişteki olaydan önce olan: plus-que-parfait → avait commencé."
+    },
+    {
+     "q": "Demain, nous ---- à la plage.",
+     "o": [
+      "irons",
+      "sommes allés",
+      "allions",
+      "irions",
+      "allâmes"
+     ],
+     "a": 0,
+     "e": "Gelecek: futur simple → nous irons.",
+     "l": 1
+    },
+    {
+     "q": "Elle parle ---- que son frère.",
+     "o": [
+      "plus vite",
+      "plus rapide",
+      "meilleure",
+      "plus bonne",
+      "mieux vite"
+     ],
+     "a": 0,
+     "e": "Fiili niteleyen zarf karşılaştırılır: plus vite."
+    }
+   ]
+  },
+  {
+   "id": "fr_phrase",
+   "title": "Bağlaçlar, ilgi zamirleri, kelime ve çeviri",
+   "minutes": 6,
+   "summary": [
+    [
+     "Bağlaçlar",
+     "parce que / puisque (çünkü), bien que + subjonctif (-e rağmen), pour que + subjonctif (-sın diye), donc (bu yüzden), pourtant / cependant (yine de, ancak)."
+    ],
+    [
+     "İlgi zamirleri",
+     "qui (özne), que (nesne), où (yer/zaman), dont (de ile kurulan fiil ya da isim: parler de → dont)."
+    ],
+    [
+     "Sık kelimeler",
+     "augmenter ↔ diminuer, la santé (sağlık), l'environnement (çevre), grâce à (sayesinde), à cause de (yüzünden), malgré (rağmen)."
+    ],
+    [
+     "Çeviri tekniği",
+     "Önce bağlacı ve olumlu/olumsuz yapıyı bul; grâce à = sayesinde, malgré = rağmen. Anlamı ters çeviren şıkları ele."
+    ]
+   ],
+   "mustKnow": [
+    "qui özne, que nesne yerine geçer.",
+    "parler de / avoir besoin de → dont.",
+    "bien que ve pour que subjonctif ister.",
+    "grâce à (olumlu sebep), à cause de (olumsuz sebep)."
+   ],
+   "haps": [
+    {
+     "f": "dont ne zaman kullanılır?",
+     "b": "Fiil ya da sıfat 'de' ile kurulduğunda: le livre dont je parle.",
+     "hot": true
+    },
+    {
+     "f": "bien que hangi kipi ister?",
+     "b": "Subjonctif: bien qu'il pleuve."
+    },
+    {
+     "f": "grâce à / à cause de farkı?",
+     "b": "grâce à: sayesinde (olumlu); à cause de: yüzünden (olumsuz)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Je reste à la maison ---- je suis malade.",
+     "o": [
+      "parce que",
+      "bien que",
+      "pour que",
+      "donc",
+      "pourtant"
+     ],
+     "a": 0,
+     "e": "Neden: parce que (çünkü).",
+     "l": 1
+    },
+    {
+     "q": "---- il pleuve, nous sortirons.",
+     "o": [
+      "Bien qu'",
+      "Parce qu'",
+      "Puisqu'",
+      "Comme",
+      "Donc"
+     ],
+     "a": 0,
+     "e": "pleuve subjonctiftir; zıtlık: bien que (-e rağmen)."
+    },
+    {
+     "q": "Je parle lentement ---- tu comprennes.",
+     "o": [
+      "pour que",
+      "parce que",
+      "bien que",
+      "quand",
+      "si"
+     ],
+     "a": 0,
+     "e": "Amaç: pour que + subjonctif."
+    },
+    {
+     "q": "C'est le livre ---- je t'ai parlé.",
+     "o": [
+      "dont",
+      "que",
+      "qui",
+      "où",
+      "lequel"
+     ],
+     "a": 0,
+     "e": "parler de → ilgi zamiri dont."
+    },
+    {
+     "q": "La ville ---- je suis né est petite.",
+     "o": [
+      "où",
+      "que",
+      "qui",
+      "dont",
+      "laquelle"
+     ],
+     "a": 0,
+     "e": "Yer bildiren ilgi zamiri: où."
+    },
+    {
+     "q": "L'homme ---- parle est mon professeur.",
+     "o": [
+      "qui",
+      "que",
+      "dont",
+      "où",
+      "lequel"
+     ],
+     "a": 0,
+     "e": "İlgi cümlesinin öznesi: qui.",
+     "l": 1
+    },
+    {
+     "q": "Le contraire de « augmenter » est ----.",
+     "o": [
+      "diminuer",
+      "accroître",
+      "élever",
+      "grandir",
+      "ajouter"
+     ],
+     "a": 0,
+     "e": "augmenter = artmak; zıttı diminuer = azalmak.",
+     "l": 1
+    },
+    {
+     "q": "« Pourtant » kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "yine de",
+      "bu yüzden",
+      "çünkü",
+      "ayrıca",
+      "örneğin"
+     ],
+     "a": 0,
+     "e": "pourtant = yine de, buna rağmen."
+    },
+    {
+     "q": "« La santé » kelimesinin anlamı hangisidir?",
+     "o": [
+      "sağlık",
+      "güvenlik",
+      "eğitim",
+      "kalabalık",
+      "mutluluk"
+     ],
+     "a": 0,
+     "e": "la santé = sağlık.",
+     "l": 1
+    },
+    {
+     "q": "« Grâce aux nouvelles technologies, les médecins peuvent diagnostiquer les maladies plus tôt. » cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yeni teknolojiler sayesinde doktorlar hastalıkları daha erken teşhis edebiliyor.",
+      "Yeni teknolojilere rağmen doktorlar hastalıkları daha erken teşhis edemiyor.",
+      "Doktorlar yeni teknolojiler sayesinde hastalıkları daha geç teşhis ediyor.",
+      "Yeni teknolojiler, doktorların hastalıkları tedavi etmesini zorlaştırıyor.",
+      "Doktorlar, hastalıkları erken teşhis etmek için yeni teknolojiler geliştiriyor."
+     ],
+     "a": 0,
+     "e": "grâce à = sayesinde; plus tôt = daha erken; peuvent = -ebiliyor.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

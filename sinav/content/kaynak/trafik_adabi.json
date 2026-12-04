@@ -1,0 +1,173 @@
+{
+ "id": "trafik_adabi",
+ "name": "Trafik adabı",
+ "color": "0xFF0D9488",
+ "topics": [
+  {
+   "id": "trafik_adabi",
+   "title": "Trafik adabı",
+   "minutes": 5,
+   "summary": [
+    [
+     "Temel değerler",
+     "Saygı, sabır, hoşgörü, empati ve sorumluluk. Trafik adabı, kurallara uymanın ötesinde diğer insanlara karşı nazik ve anlayışlı olmaktır."
+    ],
+    [
+     "Doğru davranışlar",
+     "Yayaya ve özellikle yaşlı, engelli ve çocuklara öncelik vermek; gereksiz korna ve selektörden kaçınmak; gece karşılaşmalarda yakını gösteren farı kullanmak; emniyet şeridini yalnız acil durumda kullanmak."
+    ],
+    [
+     "Öfke ve dikkat",
+     "Öfkeli sürücü tartışmaya girmemeli, sakinleşmelidir. Araç kullanırken telefonla mesajlaşmak dikkati dağıtır ve kaza riskini artırır."
+    ]
+   ],
+   "mustKnow": [
+    "Empati: kendini başkasının yerine koymak.",
+    "Emniyet şeridi acil durum araçları içindir.",
+    "Gece karşılaşmada yakını gösteren far.",
+    "Sürüşte telefon dikkati dağıtır."
+   ],
+   "haps": [
+    {
+     "f": "Trafikte empati nedir?",
+     "b": "Kendini diğer sürücü ve yayaların yerine koymak.",
+     "hot": true
+    },
+    {
+     "f": "Emniyet şeridi kimin içindir?",
+     "b": "Arızalı araçlar ve acil durum araçları.",
+     "hot": true
+    },
+    {
+     "f": "Öfkelenince ne yapılmalı?",
+     "b": "Sakinleşmek, tartışmaya girmemek."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Trafikte empati ne demektir?",
+     "o": [
+      "Kendini diğer sürücü ve yayaların yerine koyarak onları anlamaya çalışmak",
+      "Kurallara yalnız görevli varken uymak",
+      "Diğer sürücülerle yarışmak",
+      "Her durumda haklı olduğunu savunmak",
+      "Korna ile uyarı yapmak"
+     ],
+     "a": 0,
+     "e": "Empati, karşındakinin duygu ve düşüncesini anlamaya çalışmaktır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi trafikte saygılı bir davranıştır?",
+     "o": [
+      "Yayaya yol vermek",
+      "Gereksiz yere korna çalmak",
+      "Selektörle sürekli uyarmak",
+      "Emniyet şeridini kullanmak",
+      "Arkadaki aracı sıkıştırmak"
+     ],
+     "a": 0,
+     "e": "Yayaya yol vermek saygının göstergesidir.",
+     "l": 1
+    },
+    {
+     "q": "Trafikte öfkelenen bir sürücünün yapması gereken en doğru davranış hangisidir?",
+     "o": [
+      "Sakinleşmeye çalışmak ve tartışmaya girmemek",
+      "Karşı sürücüyle tartışmak",
+      "Aracını onun önüne kırmak",
+      "Hızlanarak takip etmek",
+      "Sürekli korna çalmak"
+     ],
+     "a": 0,
+     "e": "Öfke kontrolü kazaları ve tartışmaları önler."
+    },
+    {
+     "q": "Yağmurlu havada su birikintisinin yanından geçerken yayaları ıslatmamaya özen göstermek hangi değerin göstergesidir?",
+     "o": [
+      "Saygı ve nezaket",
+      "Bencillik",
+      "Acelecilik",
+      "Öfke",
+      "Sorumsuzluk"
+     ],
+     "a": 0,
+     "e": "Başkalarını düşünmek saygı ve nezakettir."
+    },
+    {
+     "q": "Gece karşı yönden araç gelirken uzağı gösteren farları yakını gösterene çevirmek neden önemlidir?",
+     "o": [
+      "Karşıdaki sürücünün gözünün kamaşmasını önlemek için",
+      "Yakıt tasarrufu sağlamak için",
+      "Aküyü korumak için",
+      "Hızı artırmak için",
+      "Far ampulünü korumak için"
+     ],
+     "a": 0,
+     "e": "Uzun far karşıdaki sürücünün görüşünü engeller."
+    },
+    {
+     "q": "Emniyet şeridinin keyfi olarak kullanılmasının en önemli sakıncası nedir?",
+     "o": [
+      "Acil durum araçlarının geçişini engellemesi",
+      "Yakıt tüketimini artırması",
+      "Lastikleri aşındırması",
+      "Gürültü yapması",
+      "Farları bozması"
+     ],
+     "a": 0,
+     "e": "Emniyet şeridi ambulans, itfaiye gibi araçların geçişi içindir."
+    },
+    {
+     "q": "Aşağıdakilerden hangisi trafik adabına uygun değildir?",
+     "o": [
+      "Yaşlı ve engelli yayalara karşı sabırsız davranmak",
+      "Şerit değiştirirken sinyal vermek",
+      "Yaya geçidinde durmak",
+      "Takip mesafesine uymak",
+      "Gereksiz korna çalmamak"
+     ],
+     "a": 0,
+     "e": "Yaşlı ve engelli yayalara sabır göstermek trafik adabının gereğidir."
+    },
+    {
+     "q": "Sürücünün araç kullanırken cep telefonuyla mesajlaşması hangi sonuca yol açabilir?",
+     "o": [
+      "Dikkatin dağılması ve kaza riskinin artması",
+      "Yakıt tüketiminin azalması",
+      "Motorun daha iyi çalışması",
+      "Trafiğin hızlanması",
+      "Fren mesafesinin kısalması"
+     ],
+     "a": 0,
+     "e": "Telefonla mesajlaşmak gözü ve dikkati yoldan uzaklaştırır.",
+     "l": 1
+    },
+    {
+     "q": "Kavşakta geçiş hakkı diğer sürücüde olduğu hâlde ona yol verilmemesi hangi tutumu yansıtır?",
+     "o": [
+      "Bencillik ve kurallara saygısızlık",
+      "Hoşgörü",
+      "Sabır",
+      "Empati",
+      "Nezaket"
+     ],
+     "a": 0,
+     "e": "Başkasının hakkına saygı göstermemek bencilliktir."
+    },
+    {
+     "q": "Trafikte hoşgörü en iyi hangi davranışla örneklenir?",
+     "o": [
+      "Hata yapan bir sürücüye karşı anlayışlı davranmak",
+      "Hata yapan sürücüyü korna ile cezalandırmak",
+      "Hata yapan sürücüyle yarışmak",
+      "Hata yapan sürücünün önünü kesmek",
+      "Hata yapan sürücüye bağırmak"
+     ],
+     "a": 0,
+     "e": "Hoşgörü, başkalarının hatalarına anlayışla yaklaşmaktır."
+    }
+   ]
+  }
+ ]
+}

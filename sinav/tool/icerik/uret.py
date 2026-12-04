@@ -13,7 +13,7 @@ Kaynak biçimi (bir ders):
 }
 id verilmezse h_<konu>_<n> / q_<konu>_<n> üretilir (sıra değişmemeli: ilerleme kayıtları bu kimliklere bağlı).
 
-Denetimler: benzersiz kimlikler, 4–5 şık, cevap aralıkta, boş metin yok, tekrar eden soru yok.
+Denetimler: benzersiz kimlikler, tam 5 şık, cevap aralıkta, boş metin yok, tekrar eden soru yok.
 python3 tool/icerik/uret.py
 """
 import glob
@@ -29,7 +29,7 @@ SRC = os.path.join(ROOT, 'content', 'kaynak')
 OUT = os.path.join(ROOT, 'lib', 'content')
 
 # Derslerin uygulamadaki sırası (listede olmayanlar sona, ada göre).
-ORDER = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'grammar', 'vocabulary', 'reading']
+ORDER = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'grammar', 'vocabulary', 'reading', 'almanca', 'fransizca', 'arapca', 'rusca', 'trafik', 'ilkyardim', 'motor', 'trafik_adabi']
 
 
 def s(x):
@@ -113,7 +113,7 @@ def main():
                     fail('tekrar eden kimlik ' + qid)
                 ids.add(qid)
                 o, ans = arrange(qid, q['o'], q['a'], bool(q.get('id')) or q.get('sabit'))
-                if not (2 <= len(o) <= 5):
+                if len(o) != 5:
                     fail('%s: şık sayısı %d' % (qid, len(o)))
                 if len(set(o)) != len(o):
                     fail('%s: aynı şık iki kez' % qid)

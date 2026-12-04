@@ -1,93 +1,512 @@
 {
-  "id": "vocabulary",
-  "name": "Vocabulary",
-  "color": "0xFF14B8A6",
-  "topics": [
+ "id": "vocabulary",
+ "name": "Vocabulary",
+ "color": "0xFF14B8A6",
+ "topics": [
+  {
+   "id": "academic_verbs",
+   "title": "Akademik Fiiller 1",
+   "minutes": 3,
+   "summary": [
+    [
+     "Neden önemli?",
+     "YDS ve YÖKDİL kelime sorularında akademik fiiller sık çıkar. Anlamı yakın fiilleri bağlamdan ayırt etmek gerekir."
+    ],
+    [
+     "Sık çıkanlar",
+     "enhance (geliştirmek, artırmak), undermine (zayıflatmak), derive (elde etmek, türemek), comprise (oluşmak), mitigate (hafifletmek), sustain (sürdürmek), allocate (tahsis etmek), assess (değerlendirmek)."
+    ]
+   ],
+   "mustKnow": [
+    "mitigate = alleviate = hafifletmek.",
+    "undermine ≈ weaken (zayıflatmak); enhance ≈ improve."
+   ],
+   "haps": [
     {
-      "id": "academic_verbs",
-      "title": "Akademik Fiiller 1",
-      "minutes": 3,
-      "summary": [
-        [
-          "Neden önemli?",
-          "YDS ve YÖKDİL kelime sorularında akademik fiiller sık çıkar. Anlamı yakın fiilleri bağlamdan ayırt etmek gerekir."
-        ],
-        [
-          "Sık çıkanlar",
-          "enhance (geliştirmek, artırmak), undermine (zayıflatmak), derive (elde etmek, türemek), comprise (oluşmak), mitigate (hafifletmek), sustain (sürdürmek), allocate (tahsis etmek), assess (değerlendirmek)."
-        ]
-      ],
-      "mustKnow": [
-        "mitigate = alleviate = hafifletmek.",
-        "undermine ≈ weaken (zayıflatmak); enhance ≈ improve."
-      ],
-      "haps": [
-        {
-          "id": "h_voc_1",
-          "f": "mitigate",
-          "b": "hafifletmek (≈ alleviate, ease)",
-          "hot": true
-        },
-        {
-          "id": "h_voc_2",
-          "f": "undermine",
-          "b": "zayıflatmak, baltalamak (≈ weaken)",
-          "hot": true
-        },
-        {
-          "id": "h_voc_3",
-          "f": "allocate",
-          "b": "tahsis etmek, ayırmak (≈ assign)"
-        },
-        {
-          "id": "h_voc_4",
-          "f": "comprise",
-          "b": "oluşmak, içermek (≈ consist of)"
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_voc_1",
-          "q": "Planting trees along the river is expected to ---- the effects of seasonal flooding.",
-          "o": [
-            "mitigate",
-            "comprise",
-            "derive",
-            "allocate",
-            "assess"
-          ],
-          "a": 0,
-          "e": "\"Etkilerini hafifletmek\" anlamı: mitigate.",
-          "l": 1
-        },
-        {
-          "id": "q_voc_2",
-          "q": "Repeated budget cuts may seriously ---- the quality of public education.",
-          "o": [
-            "enhance",
-            "undermine",
-            "sustain",
-            "allocate",
-            "derive"
-          ],
-          "a": 1,
-          "e": "Bütçe kesintileri kaliteyi zayıflatır: undermine."
-        },
-        {
-          "id": "q_voc_3",
-          "q": "The committee will ---- additional funds to projects that support rural schools.",
-          "o": [
-            "allocate",
-            "undermine",
-            "mitigate",
-            "comprise",
-            "resemble"
-          ],
-          "a": 0,
-          "e": "Kaynak ayırmak: allocate.",
-          "l": 1
-        }
-      ]
+     "id": "h_voc_1",
+     "f": "mitigate",
+     "b": "hafifletmek (≈ alleviate, ease)",
+     "hot": true
+    },
+    {
+     "id": "h_voc_2",
+     "f": "undermine",
+     "b": "zayıflatmak, baltalamak (≈ weaken)",
+     "hot": true
+    },
+    {
+     "id": "h_voc_3",
+     "f": "allocate",
+     "b": "tahsis etmek, ayırmak (≈ assign)"
+    },
+    {
+     "id": "h_voc_4",
+     "f": "comprise",
+     "b": "oluşmak, içermek (≈ consist of)"
     }
-  ]
+   ],
+   "questions": [
+    {
+     "id": "q_voc_1",
+     "q": "Planting trees along the river is expected to ---- the effects of seasonal flooding.",
+     "o": [
+      "mitigate",
+      "comprise",
+      "derive",
+      "allocate",
+      "assess"
+     ],
+     "a": 0,
+     "e": "\"Etkilerini hafifletmek\" anlamı: mitigate.",
+     "l": 1
+    },
+    {
+     "id": "q_voc_2",
+     "q": "Repeated budget cuts may seriously ---- the quality of public education.",
+     "o": [
+      "enhance",
+      "undermine",
+      "sustain",
+      "allocate",
+      "derive"
+     ],
+     "a": 1,
+     "e": "Bütçe kesintileri kaliteyi zayıflatır: undermine."
+    },
+    {
+     "id": "q_voc_3",
+     "q": "The committee will ---- additional funds to projects that support rural schools.",
+     "o": [
+      "allocate",
+      "undermine",
+      "mitigate",
+      "comprise",
+      "resemble"
+     ],
+     "a": 0,
+     "e": "Kaynak ayırmak: allocate.",
+     "l": 1
+    },
+    {
+     "q": "The new evidence ---- the theory that the disease spreads through water.",
+     "o": [
+      "supports",
+      "refuses",
+      "ignores",
+      "delays",
+      "forbids"
+     ],
+     "a": 0,
+     "e": "support = desteklemek; kanıt bir teoriyi destekler."
+    },
+    {
+     "q": "Scientists are trying to ---- the causes of the sudden climate change.",
+     "o": [
+      "identify",
+      "abandon",
+      "postpone",
+      "neglect",
+      "oppose"
+     ],
+     "a": 0,
+     "e": "identify = belirlemek, tespit etmek."
+    },
+    {
+     "q": "The company had to ---- 200 workers due to financial problems.",
+     "o": [
+      "dismiss",
+      "recruit",
+      "promote",
+      "train",
+      "reward"
+     ],
+     "a": 0,
+     "e": "Mali sorun → işten çıkarmak: dismiss."
+    },
+    {
+     "q": "Regular exercise can significantly ---- the risk of heart disease.",
+     "o": [
+      "reduce",
+      "raise",
+      "cause",
+      "create",
+      "ignore"
+     ],
+     "a": 0,
+     "e": "Egzersiz riski azaltır: reduce.",
+     "l": 1
+    },
+    {
+     "q": "The researchers failed to ---- their findings because of the small sample size.",
+     "o": [
+      "verify",
+      "deny",
+      "damage",
+      "avoid",
+      "refuse"
+     ],
+     "a": 0,
+     "e": "Küçük örneklem → bulguları doğrulayamamak: verify."
+    },
+    {
+     "q": "Many species are struggling to ---- to rapidly changing environments.",
+     "o": [
+      "adapt",
+      "adopt",
+      "admit",
+      "attend",
+      "attach"
+     ],
+     "a": 0,
+     "e": "adapt to = uyum sağlamak; adopt = benimsemek."
+    },
+    {
+     "q": "The government plans to ---- a new law to protect endangered animals.",
+     "o": [
+      "introduce",
+      "reduce",
+      "deduce",
+      "produce",
+      "seduce"
+     ],
+     "a": 0,
+     "e": "introduce a law = yasa getirmek."
+    }
+   ]
+  },
+  {
+   "id": "en_adj_adv",
+   "title": "Sıfat, zarf ve isimler",
+   "minutes": 5,
+   "summary": [
+    [
+     "Kelime türü",
+     "Fiili ya da sıfatı zarf (-ly) niteler: completely different. İsmi sıfat niteler: a serious problem. Artikel ve 'of'tan önce isim gelir: the effectiveness of..."
+    ],
+    [
+     "Sık akademik sıfatlar",
+     "essential (vazgeçilmez), sufficient / insufficient (yeterli/yetersiz), enormous (çok büyük), contradictory (çelişkili), consistent (tutarlı)."
+    ],
+    [
+     "Sık zarflar",
+     "severely (ağır biçimde), barely / hardly (zar zor, neredeyse hiç), significantly (önemli ölçüde), gradually (giderek)."
+    ]
+   ],
+   "mustKnow": [
+    "barely/hardly olumsuz anlam taşır.",
+    "sufficient ↔ insufficient.",
+    "consistent ↔ contradictory.",
+    "Boşluk türünü (isim/sıfat/zarf) önce belirle."
+   ],
+   "haps": [
+    {
+     "f": "barely ne demektir?",
+     "b": "Zar zor, neredeyse hiç.",
+     "hot": true
+    },
+    {
+     "f": "essential ne demektir?",
+     "b": "Vazgeçilmez, temel.",
+     "hot": true
+    },
+    {
+     "f": "contradictory ne demektir?",
+     "b": "Çelişkili."
+    }
+   ],
+   "questions": [
+    {
+     "q": "The results were ---- different from what the scientists had expected.",
+     "o": [
+      "completely",
+      "completed",
+      "complete",
+      "completion",
+      "completing"
+     ],
+     "a": 0,
+     "e": "Sıfatı (different) zarf niteler: completely.",
+     "l": 1
+    },
+    {
+     "q": "The bridge was ---- damaged in the storm and had to be closed.",
+     "o": [
+      "severely",
+      "hardly",
+      "rarely",
+      "barely",
+      "merely"
+     ],
+     "a": 0,
+     "e": "Kapatılacak kadar ağır hasar: severely."
+    },
+    {
+     "q": "There is ---- evidence that the drug works; more research is needed.",
+     "o": [
+      "insufficient",
+      "abundant",
+      "conclusive",
+      "overwhelming",
+      "plenty"
+     ],
+     "a": 0,
+     "e": "Daha fazla araştırma gerekiyorsa kanıt yetersizdir: insufficient."
+    },
+    {
+     "q": "Rainforests are home to an ---- variety of plant and animal species.",
+     "o": [
+      "enormous",
+      "empty",
+      "idle",
+      "ignorant",
+      "invisible"
+     ],
+     "a": 0,
+     "e": "enormous variety = çok büyük çeşitlilik."
+    },
+    {
+     "q": "The professor's explanation was so ---- that even beginners could understand it.",
+     "o": [
+      "clear",
+      "vague",
+      "complex",
+      "obscure",
+      "confusing"
+     ],
+     "a": 0,
+     "e": "Yeni başlayanlar bile anladıysa açıklama nettir: clear.",
+     "l": 1
+    },
+    {
+     "q": "Water is ---- for all living things.",
+     "o": [
+      "essential",
+      "optional",
+      "harmful",
+      "useless",
+      "rare"
+     ],
+     "a": 0,
+     "e": "essential = vazgeçilmez.",
+     "l": 1
+    },
+    {
+     "q": "The ---- of the new vaccine was tested on thousands of volunteers.",
+     "o": [
+      "effectiveness",
+      "effective",
+      "effectively",
+      "affect",
+      "effecting"
+     ],
+     "a": 0,
+     "e": "the ... of → isim gerekir: effectiveness."
+    },
+    {
+     "q": "He was ---- able to walk after the accident; he needed help.",
+     "o": [
+      "barely",
+      "greatly",
+      "fully",
+      "highly",
+      "deeply"
+     ],
+     "a": 0,
+     "e": "Yardıma ihtiyaç duydu → zar zor: barely."
+    },
+    {
+     "q": "Air pollution has become a ---- problem in large cities.",
+     "o": [
+      "serious",
+      "seriously",
+      "seriousness",
+      "series",
+      "serial"
+     ],
+     "a": 0,
+     "e": "İsmi (problem) sıfat niteler: serious.",
+     "l": 1
+    },
+    {
+     "q": "The two studies reached ---- conclusions: one supported the theory, the other rejected it.",
+     "o": [
+      "contradictory",
+      "identical",
+      "similar",
+      "parallel",
+      "consistent"
+     ],
+     "a": 0,
+     "e": "Biri destekliyor, öbürü reddediyor → çelişkili: contradictory."
+    }
+   ]
+  },
+  {
+   "id": "en_phrasal",
+   "title": "Phrasal verbs ve edatlar",
+   "minutes": 5,
+   "summary": [
+    [
+     "Sık phrasal verbs",
+     "call off / put off (iptal etmek / ertelemek), carry out (yürütmek), give up (bırakmak), look up (sözlükte bakmak), look after (bakmak), look into (incelemek)."
+    ],
+    [
+     "Fiil + edat",
+     "depend on, cope with, interested in, responsible for, result in, consist of."
+    ],
+    [
+     "YDS ipucu",
+     "Phrasal verb sorularında boşluktan sonraki nesneye ve cümlenin anlamına bak; aynı fiilin farklı edatları seçeneklerde birlikte verilir."
+    ]
+   ],
+   "mustKnow": [
+    "call off = iptal etmek.",
+    "carry out = (deney, araştırma) yürütmek.",
+    "look into = araştırmak.",
+    "cope with = başa çıkmak."
+   ],
+   "haps": [
+    {
+     "f": "carry out ne demektir?",
+     "b": "Yürütmek, gerçekleştirmek (deney, araştırma).",
+     "hot": true
+    },
+    {
+     "f": "look into ne demektir?",
+     "b": "İncelemek, araştırmak.",
+     "hot": true
+    },
+    {
+     "f": "cope ---- ?",
+     "b": "cope with: başa çıkmak."
+    }
+   ],
+   "questions": [
+    {
+     "q": "The meeting was ---- because the manager was ill.",
+     "o": [
+      "called off",
+      "called on",
+      "called up",
+      "called in",
+      "called for"
+     ],
+     "a": 0,
+     "e": "call off = iptal etmek."
+    },
+    {
+     "q": "Scientists are ---- a new experiment to test the theory.",
+     "o": [
+      "carrying out",
+      "carrying on",
+      "giving up",
+      "putting off",
+      "turning down"
+     ],
+     "a": 0,
+     "e": "carry out an experiment = deney yürütmek."
+    },
+    {
+     "q": "She ---- smoking last year and feels much healthier now.",
+     "o": [
+      "gave up",
+      "gave in",
+      "took up",
+      "put up",
+      "looked up"
+     ],
+     "a": 0,
+     "e": "give up = bırakmak."
+    },
+    {
+     "q": "I'll ---- the word in the dictionary.",
+     "o": [
+      "look up",
+      "look after",
+      "look into",
+      "look for",
+      "look forward"
+     ],
+     "a": 0,
+     "e": "look up = sözlükte bakmak.",
+     "l": 1
+    },
+    {
+     "q": "Who will ---- the children while you are at work?",
+     "o": [
+      "look after",
+      "look up",
+      "put off",
+      "give in",
+      "take off"
+     ],
+     "a": 0,
+     "e": "look after = bakmak, ilgilenmek.",
+     "l": 1
+    },
+    {
+     "q": "The police are ---- the cause of the accident.",
+     "o": [
+      "looking into",
+      "looking up",
+      "looking after",
+      "putting on",
+      "giving away"
+     ],
+     "a": 0,
+     "e": "look into = incelemek, soruşturmak."
+    },
+    {
+     "q": "Many people find it hard to ---- with stress at work.",
+     "o": [
+      "cope",
+      "tackle",
+      "handle",
+      "overcome",
+      "solve"
+     ],
+     "a": 0,
+     "e": "Yalnız 'cope' with ile kullanılır: cope with."
+    },
+    {
+     "q": "The success of the project depends ---- teamwork.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "to",
+      "with"
+     ],
+     "a": 0,
+     "e": "depend on.",
+     "l": 1
+    },
+    {
+     "q": "She is interested ---- modern art.",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "for",
+      "with"
+     ],
+     "a": 0,
+     "e": "interested in.",
+     "l": 1
+    },
+    {
+     "q": "The flight was ---- because of the heavy fog.",
+     "o": [
+      "put off",
+      "put on",
+      "put up",
+      "put out",
+      "put through"
+     ],
+     "a": 0,
+     "e": "put off = ertelemek."
+    }
+   ]
+  }
+ ]
 }

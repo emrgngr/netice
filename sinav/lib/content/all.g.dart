@@ -7,6 +7,15 @@ import 'turkce.g.dart';
 import 'matematik.g.dart';
 import 'grammar.g.dart';
 import 'vocabulary.g.dart';
+import 'reading.g.dart';
+import 'almanca.g.dart';
+import 'fransizca.g.dart';
+import 'arapca.g.dart';
+import 'rusca.g.dart';
+import 'trafik.g.dart';
+import 'ilkyardim.g.dart';
+import 'motor.g.dart';
+import 'trafik_adabi.g.dart';
 
 /// Uygulamadaki tüm dersler.
 const allSubjects = <Subject>[
@@ -17,4 +26,13 @@ const allSubjects = <Subject>[
   subject_matematik,
   subject_grammar,
   subject_vocabulary,
+  subject_reading,
+  subject_almanca,
+  subject_fransizca,
+  subject_arapca,
+  subject_rusca,
+  subject_trafik,
+  subject_ilkyardim,
+  subject_motor,
+  subject_trafik_adabi,
 ];
