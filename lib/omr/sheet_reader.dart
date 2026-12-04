@@ -134,12 +134,15 @@ bool _empty(OmrResult r) =>
 
 /// Bu okumaya güvenilir mi, yoksa yan tarama ihtimali de denensin mi?
 bool _trusted(GrayImage g, OmrResult r, ReadSpec s) {
+  // Makine kodu sağlamasıyla okunduysa köşeler ve yön doğrudur.
+  if (r.code != null && !s.kids && s.template == null) return true;
   final f = _fit(g, r, s);
   if (f != null) return f >= _goodFit;
   return !_empty(r);
 }
 
 bool _better(GrayImage ga, OmrResult a, GrayImage gb, OmrResult b, ReadSpec s) {
+  if ((a.code != null) != (b.code != null) && !s.kids && s.template == null) return a.code != null;
   final fa = _fit(ga, a, s), fb = _fit(gb, b, s);
   if (fa != null && fb != null) return fa > fb;
   return _empty(b) && !_empty(a);
@@ -226,6 +229,44 @@ Uint8List previewJpeg(GrayImage g, {int maxSide = 1600}) {
   final k = math.min(1.0, maxSide / math.max(g.width, g.height));
   final w = math.max(1, (g.width * k).round()), h = math.max(1, (g.height * k).round());
   final s = k < 1 ? _resize(g, w, h) : g;
-  final im = img.Image.fromBytes(width: s.width, height: s.height, bytes: s.data.buffer, numChannels: 1);
-  return Uint8List.fromList(img.encodeJpg(im, quality: 72));
+  return grayJpeg(s, quality: 72);
+}
+
+/// Gri görüntünün JPEG'i. Tek kanallı görüntü JPEG'e üç kanal olarak yazılır
+/// ve yalnız kırmızı kanalı dolar (görüntü kırmızı görünür): önce üç kanala
+/// çevrilir.
+Uint8List grayJpeg(GrayImage g, {int quality = 80}) {
+  final im = img.Image.fromBytes(width: g.width, height: g.height, bytes: g.data.buffer, numChannels: 1);
+  return Uint8List.fromList(img.encodeJpg(im.convert(numChannels: 3), quality: quality));
+}
+
+/// 1.0.15 ve öncesinde okunamayan kâğıtların görüntüsü yalnız kırmızı
+/// kanalla kaydediliyordu: ekranda kırmızı görünüyor, yeniden okumada da
+/// çok koyu kalıyordu. Böyle bir görüntüyse gri hâlini döndürür, değilse null.
+GrayImage? redOnlyToGray(img.Image im) {
+  if (im.numChannels < 3) return null;
+  var bright = 0;
+  final stepX = math.max(1, im.width ~/ 24), stepY = math.max(1, im.height ~/ 24);
+  for (var y = 0; y < im.height; y += stepY) {
+    for (var x = 0; x < im.width; x += stepX) {
+      final p = im.getPixel(x, y);
+      if (p.g > 24 || p.b > 24) return null;
+      if (p.r > 120) bright++;
+    }
+  }
+  if (bright < 20) return null;
+  final out = Uint8List(im.width * im.height);
+  var i = 0;
+  for (final p in im) {
+    out[i++] = p.r.toInt().clamp(0, 255);
+  }
+  return GrayImage(im.width, im.height, out);
+}
+
+/// Kırmızı kaydedilmiş görüntünün düzeltilmiş JPEG'i; düzeltme gerekmiyorsa null.
+Uint8List? fixRedJpeg(Uint8List bytes) {
+  final im = img.decodeImage(bytes);
+  if (im == null) return null;
+  final g = redOnlyToGray(im);
+  return g == null ? null : grayJpeg(g, quality: 85);
 }

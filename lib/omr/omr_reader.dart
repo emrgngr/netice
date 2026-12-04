@@ -243,7 +243,7 @@ class OmrReader {
         for (var c = 0; c < layout.choiceCount; c++)
           fillAt(layout.answerBubble(q, c))
       ];
-      questions.add(OmrQuestion(classify(fills), fills));
+      questions.add(OmrQuestion(faintOrClassify(fills), fills));
     }
 
     // Her sütun: okunan rakam, boş bırakılmış sütun ('-') ya da belirsiz ('?').
@@ -340,16 +340,7 @@ class OmrReader {
     }
 
     // Makine kodu şeridi.
-    final bits = <bool>[];
-    for (var i = 0; i < FormCode.cells; i++) {
-      final p = FormCode.cell(i);
-      final c = hom.map(p);
-      final scale = hom.scaleAt(p);
-      final white = localWhite(image, c, 2.6 * scale);
-      final mean = meanInDisk(image, c, 0.9 * scale);
-      final range = white - black;
-      bits.add(range >= 20 && (white - mean) / range > 0.5);
-    }
+    final bits = _codeBits(image, hom, black);
 
     return OmrResult(
       questions: questions,
@@ -391,19 +382,127 @@ class OmrReader {
   /// olup olmadığına bakılır ve en tutarlı yön seçilir.
   List<Pt> _orient(GrayImage image, List<Pt> m) => _orientScored(image, m).$1;
 
+  /// Makine kodunun çözüldüğü yöne eklenen puan (çember puanı en çok ~100).
+  static const codeBonus = 1000.0;
+
+  /// Makine kodu şeridinin kareleri bu yönde görünüyorsa eklenen puan.
+  static const stripBonus = 500.0;
+
   (List<Pt>, double) _orientScored(GrayImage image, List<Pt> m) {
     var best = m;
     var bestScore = double.negativeInfinity;
     for (var k = 0; k < 4; k++) {
       final cand = [for (var i = 0; i < 4; i++) m[(i + k) % 4]];
       final hom = Homography.fromPoints(FormLayout.markerCenters, cand);
-      final score = _ringScore(image, hom);
+      var score = _ringScore(image, hom);
+      // Makine kodu bu yönde çözülüyorsa yön kesindir.
+      if (score > double.negativeInfinity) {
+        if (_codeAt(image, hom, cand)) {
+          score += codeBonus;
+        } else {
+          // Sağlama tutmasa da (tarayıcı besleyicisinin kâğıdı esnetmesi,
+          // silik baskı) şeridin kareleri yalnız doğru yönde sol kenardadır.
+          final strip = stripCells(image, hom, cand);
+          if (strip >= 6) score += stripBonus + strip;
+        }
+      }
       if (score > bestScore) {
         bestScore = score;
         best = cand;
       }
     }
     return (best, bestScore);
+  }
+
+  /// Sol kenardaki makine kodu şeridinin bitleri ([black]: köşe karelerinin koyuluğu).
+  ///
+  /// Tarayıcının besleyicisinden geçen kâğıt hafifçe esner: şeridin ortası
+  /// köşelerden hesaplanan yerden 1–2 mm kayabilir. Bu yüzden her kare
+  /// dikeyde biraz aranır ve bulunan kayma sonraki karelere taşınır.
+  static List<bool> _codeBits(GrayImage image, Homography hom, double black) {
+    final bits = <bool>[];
+    var drift = 0.0;
+    for (var i = 0; i < FormCode.cells; i++) {
+      final p = FormCode.cell(i);
+      if (!_inside(image, hom.map(p))) return const [];
+      final scale = hom.scaleAt(p);
+      var bestMean = double.infinity, bestDy = drift;
+      for (var k = -4; k <= 4; k++) {
+        final dy = drift + k * 0.3;
+        final c = hom.map(Pt(p.x, p.y + dy));
+        if (!_inside(image, c)) continue;
+        final m = meanInDisk(image, c, 0.9 * scale);
+        if (m < bestMean) {
+          bestMean = m;
+          bestDy = dy;
+        }
+      }
+      final c = hom.map(Pt(p.x, p.y + bestDy));
+      final white = localWhite(image, c, 2.6 * scale);
+      final range = white - black;
+      final on = range >= 20 && (white - bestMean) / range > 0.5;
+      bits.add(on);
+      // Kayma yalnız dolu karelerden öğrenilir; çok büyürse sıfırlanmaz,
+      // ama bir adımda en çok 1,2 mm değişebilir.
+      if (on) drift = bestDy.clamp(-3.0, 3.0);
+    }
+    return bits;
+  }
+
+  /// Bu yönde makine kodu şeridi sağlamasıyla birlikte okunuyor mu? Şerit
+  /// yalnız formun sol kenarındadır: yön için daire çemberlerinden çok daha
+  /// güvenilir bir işarettir (silik basılmış ya da fotokopi formlarda
+  /// çemberler kâğıttan zor ayrılır ve kâğıt ters okunabiliyordu).
+  static bool _codeAt(GrayImage image, Homography hom, List<Pt> markers) {
+    final r = FormLayout.markerSize * 0.3 * hom.scaleAt(markers.first);
+    var black = 0.0;
+    for (final m in markers) {
+      black += meanInDisk(image, m, r);
+    }
+    return FormCode.decode(_codeBits(image, hom, black / 4)) != null;
+  }
+
+  /// Bu yönde sol kenardaki makine kodu şeridinde kaç kare görünüyor? Şeridin
+  /// ilk ve son karesi her formda doludur; ikisi de görünmüyorsa 0. Bir kare:
+  /// ortası köşe kareleri kadar koyu, iki yanı kâğıt beyazı. Kâğıdın tarayıcıda
+  /// esnemesine karşı her kare dikeyde biraz aranır.
+  static int stripCells(GrayImage image, Homography hom, List<Pt> markers) {
+    final r = FormLayout.markerSize * 0.3 * hom.scaleAt(markers.first);
+    var black = 0.0;
+    for (final m in markers) {
+      black += meanInDisk(image, m, r);
+    }
+    black /= 4;
+    bool cellAt(int i) {
+      final p0 = FormCode.cell(i);
+      final scale = hom.scaleAt(p0);
+      final rr = math.max(1.0, 0.7 * scale);
+      double? best;
+      Pt? bestP;
+      for (final dy in const [0.0, -0.6, 0.6, -1.2, 1.2]) {
+        final c = hom.map(Pt(p0.x, p0.y + dy));
+        if (!_inside(image, c)) return false;
+        final v = meanInDisk(image, c, rr);
+        if (best == null || v < best) {
+          best = v;
+          bestP = Pt(p0.x, p0.y + dy);
+        }
+      }
+      final left = hom.map(Pt(bestP!.x - 4.2, bestP.y)), right = hom.map(Pt(bestP.x + 4.2, bestP.y));
+      if (!_inside(image, left) || !_inside(image, right)) return false;
+      final wl = meanInDisk(image, left, rr), wr = meanInDisk(image, right, rr);
+      final white = math.min(wl, wr);
+      final range = white - black;
+      if (range < 40) return false;
+      return best! < black + range * 0.4 && math.max(wl, wr) - white < range * 0.3;
+    }
+
+    if (!cellAt(0) || !cellAt(FormCode.cells - 1)) return 0;
+    var n = 0;
+    for (var i = 0; i < FormCode.cells; i++) {
+      if (cellAt(i)) n++;
+    }
+    return n;
   }
 
   /// Daire çemberi üzerindeki noktalar, daireler arasındaki boşluktan ne kadar koyu?
@@ -448,6 +547,36 @@ class OmrReader {
 
   /// Bir sorunun doluluk değerlerinden kararı verir.
   Answer classify(FillValues fills) => classifyFills(fills, thresholds);
+
+  /// [classify]; satır boş çıkıyorsa ama bir şık ötekilerden belirgin koyuysa
+  /// (öğrenci yeterince karalamamış, açık kalem) boş sayılmaz: "silik işaret"
+  /// olarak öğretmenin kontrolüne gönderilir.
+  ///
+  /// Açık renk kurşun kalem ya da açık taranmış kâğıtta işaret köşe
+  /// kareleri kadar koyu çıkmaz (0,40–0,50): tek şık ötekilerden açık farkla
+  /// koyuysa ve diğerleri boşsa işaret sayılır, kontrole düşmez.
+  Answer faintOrClassify(FillValues fills) {
+    final a = classify(fills);
+    if (a.state == MarkState.uncertain && a.marked.length == 1 && fills.length > 1) {
+      final order = [for (var v = 0; v < fills.length; v++) v]..sort((x, y) => fills[y].compareTo(fills[x]));
+      final best = fills[order[0]], second = fills[order[1]];
+      if (best >= 0.36 && best - second >= 0.22 && second < thresholds.empty) return Answer(MarkState.filled, {order[0]});
+    }
+    if (a.state != MarkState.blank) return a;
+    final i = faintPick(fills);
+    return i == null ? a : Answer(MarkState.uncertain, {i});
+  }
+
+  /// Boş görünen satırda silik işaretli şık (yoksa null).
+  static int? faintPick(FillValues fills) {
+    if (fills.length < 2) return null;
+    final order = [for (var v = 0; v < fills.length; v++) v]..sort((x, y) => fills[y].compareTo(fills[x]));
+    final best = fills[order[0]], second = fills[order[1]];
+    return best >= faintMin && best - second >= faintLead ? order[0] : null;
+  }
+
+  /// Silik işaretin en az doluluğu ve diğer şıklardan farkı.
+  static const faintMin = 0.15, faintLead = 0.11;
 
   /// [classify]'ın okuyucudan bağımsız hâli (başka form düzenleri için).
   static Answer classifyFills(FillValues fills, OmrThresholds thresholds) {
@@ -615,17 +744,87 @@ class OmrReader {
       }
       chosen.add(best!.center);
     }
+    bool distinct(List<Pt> c) {
+      for (var i = 0; i < c.length; i++) {
+        for (var j = i + 1; j < c.length; j++) {
+          final a = c[i], b = c[j];
+          if ((a.x - b.x).abs() + (a.y - b.y).abs() < math.min(w, h) * f * 0.2) return false;
+        }
+      }
+      return true;
+    }
+
+    if (distinct(chosen)) return chosen;
+    // Bir köşe kesik, katlanmış ya da tarayıcının koyu kenarına karışmış
+    // olabilir (besleyiciden kıvrılarak geçen kâğıt): kalan üç köşe formun
+    // en-boy oranına uyuyorsa dördüncüsü onlardan bulunur.
+    final recovered = _recoverCorner(image, candidates);
+    if (recovered != null) return recovered;
     // Aynı aday iki köşeye seçildiyse form bütünüyle görünmüyordur.
-    for (var i = 0; i < 4; i++) {
-      for (var j = i + 1; j < 4; j++) {
-        final a = chosen[i], b = chosen[j];
-        if ((a.x - b.x).abs() + (a.y - b.y).abs() < math.min(w, h) * f * 0.2) {
-          throw const OmrException(
-              'Formun köşeleri net görünmüyor. Kâğıdı düz bir zemine koyup tamamını çerçeveye alın.');
+    throw const OmrException('Formun köşeleri net görünmüyor. Kâğıdı düz bir zemine koyup tamamını çerçeveye alın.');
+  }
+
+  /// Üç köşe karesi bulunup dördüncüsü görünmüyorsa dördüncüyü paralelkenar
+  /// kuralıyla tamamlar (tarayıcı görüntüsünde perspektif yoktur). Üç köşe
+  /// birbirine dik ve formun köşe kareleri arasındaki oranla uyumlu olmalıdır.
+  static List<Pt>? _recoverCorner(GrayImage image, List<MarkerBlob> candidates) {
+    final mc = FormLayout.markerCenters;
+    final formW = mc[1].x - mc[0].x, formH = mc[3].y - mc[0].y;
+    final W = image.width.toDouble(), H = image.height.toDouble();
+    final corners = [const Pt(0, 0), Pt(W, 0), Pt(W, H), Pt(0, H)];
+    // Köşe kareleri boyutunda adaylar (en büyükler yanıltıcı olabilir: koyu kenar).
+    final sizes = [for (final c in candidates) c.side]..sort();
+    if (sizes.isEmpty) return null;
+    List<Pt>? best;
+    var bestErr = double.infinity;
+    for (var miss = 0; miss < 4; miss++) {
+      // Eksik köşenin karşısındaki köşe (dik açı) ve iki komşusu.
+      final o = (miss + 2) % 4, a = (miss + 1) % 4, b = (miss + 3) % 4;
+      MarkerBlob? nearest(int k, double side) {
+        MarkerBlob? bb;
+        var bd = double.infinity;
+        for (final c in candidates) {
+          if ((c.side - side).abs() > side * 0.35) continue;
+          final d = (c.center.x - corners[k].x).abs() + (c.center.y - corners[k].y).abs();
+          if (d < bd) {
+            bd = d;
+            bb = c;
+          }
+        }
+        return bb;
+      }
+
+      for (final side in sizes.reversed.take(8).toSet()) {
+        final po = nearest(o, side), pa = nearest(a, side), pb = nearest(b, side);
+        if (po == null || pa == null || pb == null) continue;
+        final va = Pt(pa.center.x - po.center.x, pa.center.y - po.center.y);
+        final vb = Pt(pb.center.x - po.center.x, pb.center.y - po.center.y);
+        final la = math.sqrt(va.x * va.x + va.y * va.y), lb = math.sqrt(vb.x * vb.x + vb.y * vb.y);
+        if (la < math.min(W, H) * 0.3 || lb < math.min(W, H) * 0.3) continue;
+        // Dik açı.
+        final cos = (va.x * vb.x + va.y * vb.y) / (la * lb);
+        if (cos.abs() > 0.06) continue;
+        // En-boy oranı (kâğıt yan da olabilir).
+        final ratio = la / lb, want = formW / formH;
+        final err = math.min((ratio - want).abs() / want, (ratio - 1 / want).abs() * want);
+        if (err > 0.08) continue;
+        // Köşe karesinin boyu forma göre makul mü?
+        final side0 = (po.side + pa.side + pb.side) / 3;
+        final mm = math.max(la, lb) / formH;
+        if (side0 < FormLayout.markerSize * mm * 0.6 || side0 > FormLayout.markerSize * mm * 1.6) continue;
+        final p = Pt(pa.center.x + pb.center.x - po.center.x, pa.center.y + pb.center.y - po.center.y);
+        if (p.x < -W * 0.05 || p.y < -H * 0.05 || p.x > W * 1.05 || p.y > H * 1.05) continue;
+        final score = err + cos.abs();
+        if (score < bestErr) {
+          bestErr = score;
+          best = List<Pt>.filled(4, p);
+          best[o] = po.center;
+          best[a] = pa.center;
+          best[b] = pb.center;
         }
       }
     }
-    return chosen;
+    return best;
   }
 
   static int _otsu(Uint8List data) {

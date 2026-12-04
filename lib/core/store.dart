@@ -1785,6 +1785,7 @@ class AppStore extends ChangeNotifier {
   /// Numarası eksik/okunamayan kâğıdın sahibini sınıf listesinden bulur.
   /// Yalnız bu sınavda kâğıdı olmayan öğrencilere bakılır:
   /// - okunan rakamlara ('?' her rakama uyar, en az 2 rakam okunmuş) uyan tek öğrenci → 'number';
+  /// - uyan yoksa, en az 6 rakam okunmuşsa tek hane farkla uyan tek öğrenci → 'near';
   /// - birden çok uyan varsa ya da numara hiç yoksa okunan ada en yakın tek öğrenci → 'name'.
   (Student?, String?) inferStudent(Exam exam, String? pattern, String? name) {
     final taken = sheetsOf(exam.id).map((s) => s.studentId).whereType<String>().toSet();
@@ -1795,7 +1796,15 @@ class AppStore extends ChangeNotifier {
     if (pattern != null && known >= 2) {
       cands = free.where((s) => numberDistance(pattern, s.number) == 0).toList();
       if (cands.length == 1) return (cands.first, 'number');
-      if (cands.isEmpty) return (null, null);
+      if (cands.isEmpty) {
+        // Öğrenci bir haneyi yanlış kodlamış olabilir (0 yerine 9): en az 6
+        // rakamı okunan numaraya tek hane farkla uyan tek öğrenci.
+        if (known >= 6) {
+          final near = free.where((s) => numberDistance(pattern, s.number) == 1).toList();
+          if (near.length == 1) return (near.first, 'near');
+        }
+        return (null, null);
+      }
     }
     if (name == null) return (null, null);
     final letters = normalizeName(name.replaceAll('?', '')).length;

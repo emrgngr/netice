@@ -45,6 +45,24 @@ class UnreadScansScreen extends StatefulWidget {
 class _UnreadScansScreenState extends State<UnreadScansScreen> {
   bool _byClass = true;
 
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _fixRed());
+  }
+
+  /// Eski sürümlerin kırmızı kaydettiği görüntüleri griye çevirir.
+  Future<void> _fixRed() async {
+    final store = StoreScope.of(context);
+    for (final u in [...store.unreadScans]) {
+      final f = store.unreadImageFile(u);
+      if (f == null) continue;
+      final fixed = await compute(fixRedJpeg, await f.readAsBytes());
+      if (fixed != null && mounted) await store.replaceUnreadImage(u, fixed);
+      if (!mounted) return;
+    }
+  }
+
   /// Tümünü yeniden okuma sürüyorsa (okunan, toplam).
   (int, int)? _rereading;
 
@@ -441,13 +459,13 @@ class _RetryOut {
 _RetryOut _retryJob(_RetryJob j) {
   Uint8List? rotated;
   try {
-    var g = GrayImage.decode(j.bytes);
-    if (g == null) return _RetryOut(error: 'Görüntü açılamadı.');
-    if (j.turns % 4 != 0) {
-      g = g.rotate(j.turns);
-      final im = img.Image.fromBytes(width: g.width, height: g.height, bytes: g.data.buffer, numChannels: 1);
-      rotated = Uint8List.fromList(img.encodeJpg(im, quality: 85));
-    }
+    final decoded = img.decodeImage(j.bytes);
+    if (decoded == null) return _RetryOut(error: 'Görüntü açılamadı.');
+    // Eski sürümlerin kırmızı kaydettiği görüntü griye çevrilir ve öyle saklanır.
+    final red = redOnlyToGray(decoded);
+    var g = red ?? GrayImage.fromImage(img.bakeOrientation(decoded));
+    if (j.turns % 4 != 0) g = g.rotate(j.turns);
+    if (red != null || j.turns % 4 != 0) rotated = grayJpeg(g, quality: 85);
     Object? first;
     for (var k = 0; k < 4; k++) {
       final view = g.rotate(k);
