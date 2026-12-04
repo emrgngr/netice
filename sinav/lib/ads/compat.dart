@@ -55,8 +55,7 @@ class NColors {
   }
 
   /// [readable] için kısa yol: temanın parlaklığına göre.
-  static Color on(BuildContext context, Color c) =>
-      readable(c, dark: Theme.of(context).brightness == Brightness.dark);
+  static Color on(BuildContext context, Color c) => readable(c, dark: Theme.of(context).brightness == Brightness.dark);
 
   static double _contrast(Color a, Color b) {
     final la = a.computeLuminance(), lb = b.computeLuminance();
@@ -112,8 +111,12 @@ class _GlyphPainter extends CustomPainter {
     switch (n) {
       case SocialNetwork.instagram:
         canvas.drawRRect(
-            RRect.fromRectAndRadius(Rect.fromCenter(center: c, width: w * .52, height: w * .52), Radius.circular(w * .15)),
-            stroke);
+          RRect.fromRectAndRadius(
+            Rect.fromCenter(center: c, width: w * .52, height: w * .52),
+            Radius.circular(w * .15),
+          ),
+          stroke,
+        );
         canvas.drawCircle(c, w * .12, stroke);
         canvas.drawCircle(Offset(w * .645, w * .355), w * .035, white);
       case SocialNetwork.facebook:
@@ -131,8 +134,9 @@ class _GlyphPainter extends CustomPainter {
         canvas.drawLine(Offset(w * .35, w * .47), Offset(w * .63, w * .47), p);
       case SocialNetwork.youtube:
         canvas.drawRRect(
-            RRect.fromRectAndRadius(Rect.fromCenter(center: c, width: w * .56, height: w * .4), Radius.circular(w * .1)),
-            white);
+          RRect.fromRectAndRadius(Rect.fromCenter(center: c, width: w * .56, height: w * .4), Radius.circular(w * .1)),
+          white,
+        );
         final tri = Path()
           ..moveTo(w * .45, w * .39)
           ..lineTo(w * .62, w * .5)
@@ -182,6 +186,16 @@ class AppLanguage {
     AppLanguage('az', 'Azərbaycan', '🇦🇿'),
     AppLanguage('de', 'Deutsch', '🇩🇪'),
     AppLanguage('ar', 'العربية', '🇸🇦'),
+    AppLanguage('es', 'Español', '🇪🇸'),
+    AppLanguage('ru', 'Русский', '🇷🇺'),
+    AppLanguage('it', 'Italiano', '🇮🇹'),
+    AppLanguage('fr', 'Français', '🇫🇷'),
+    AppLanguage('zh', '中文', '🇨🇳'),
+    AppLanguage('ja', '日本語', '🇯🇵'),
+    AppLanguage('pt', 'Português (Brasil)', '🇧🇷'),
+    AppLanguage('hi', 'हिन्दी', '🇮🇳'),
+    AppLanguage('id', 'Bahasa Indonesia', '🇮🇩'),
+    AppLanguage('ko', '한국어', '🇰🇷'),
   ];
 }
 
@@ -203,13 +217,19 @@ class SectionTitle extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-        padding: const EdgeInsets.fromLTRB(4, 20, 4, 10),
-        child: Row(children: [
-          Expanded(child: Text(text, style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700))),
-          if (trailing != null)
-            Flexible(child: FittedBox(fit: BoxFit.scaleDown, alignment: AlignmentDirectional.centerEnd, child: trailing)),
-        ]),
-      );
+    padding: const EdgeInsets.fromLTRB(4, 20, 4, 10),
+    child: Row(
+      children: [
+        Expanded(
+          child: Text(text, style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
+        ),
+        if (trailing != null)
+          Flexible(
+            child: FittedBox(fit: BoxFit.scaleDown, alignment: AlignmentDirectional.centerEnd, child: trailing),
+          ),
+      ],
+    ),
+  );
 }
 
 class RoundedPanel extends StatelessWidget {
@@ -224,12 +244,17 @@ class RoundedPanel extends StatelessWidget {
     return DecoratedBox(
       decoration: BoxDecoration(
         borderRadius: r,
-        boxShadow: [if (!dark) BoxShadow(color: NColors.ink.withValues(alpha: 0.07), blurRadius: 18, offset: const Offset(0, 8))],
+        boxShadow: [
+          if (!dark) BoxShadow(color: NColors.ink.withValues(alpha: 0.07), blurRadius: 18, offset: const Offset(0, 8)),
+        ],
       ),
       child: Material(
         color: t.colorScheme.surface,
         clipBehavior: Clip.antiAlias,
-        shape: RoundedRectangleBorder(borderRadius: r, side: BorderSide(color: t.colorScheme.outlineVariant)),
+        shape: RoundedRectangleBorder(
+          borderRadius: r,
+          side: BorderSide(color: t.colorScheme.outlineVariant),
+        ),
         child: Theme(
           data: t.copyWith(cardTheme: t.cardTheme.copyWith(elevation: 0, shape: const RoundedRectangleBorder())),
           child: child,

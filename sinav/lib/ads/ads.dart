@@ -66,9 +66,37 @@ enum VideoFocus {
   static VideoFocus byKey(String? k) => values.where((v) => v.key == k).firstOrNull ?? VideoFocus.center;
 }
 
-/// Şerit: sayfanın altında ince bant (önerilen 1200×240).
-/// Kart: sayfa içinde büyük kutu (önerilen 1280×720).
-enum AdFormat { banner, card }
+/// Reklam biçimleri. Netice'deki şerit ve kart aynen; Netice Sınav'a ek olarak
+/// tam ekran geçiş reklamı ve hap kartlarının arasında sponsorlu kart.
+enum AdFormat {
+  /// Sayfanın altında ince bant (önerilen 1200×240).
+  banner('serit', 'Şerit', 5, '1200×240'),
+
+  /// Sayfa içinde büyük kutu (önerilen 1280×720).
+  card('kart', 'Kart', 16 / 9, '1280×720'),
+
+  /// Tam ekran geçiş reklamı (dikey 9:16, önerilen 1080×1920). Yalnız doğal
+  /// molalarda çıkar (test sonucu, günlük paket ve hap destesi bitince);
+  /// soru çözerken asla çıkmaz. 5 saniye sonra kapatılabilir.
+  fullscreen('tam_ekran', 'Tam ekran', 9 / 16, '1080×1920'),
+
+  /// Hap bilgi kartlarının arasında, kart görünümünde sponsorlu içerik
+  /// (4:5, önerilen 1080×1350).
+  native('hap_kart', 'Sponsorlu hap kartı', 4 / 5, '1080×1350');
+
+  final String key;
+  final String label;
+  final double ratio;
+  final String size;
+  const AdFormat(this.key, this.label, this.ratio, this.size);
+
+  double get radius => this == banner ? 10 : 18;
+
+  /// Dikey biçimler (önizlemede dar tutulur).
+  bool get tall => ratio < 1;
+
+  static AdFormat byKey(String? k) => values.where((v) => v.key == k).firstOrNull ?? AdFormat.card;
+}
 
 /// Reklam gösterilebilen sayfalar. Okuma (kamera, kâğıt kontrolü) ekranları
 /// bilerek reklamsızdır.
@@ -364,7 +392,7 @@ class Ad {
     if (type == AdType.slider) 'gecis': style.key,
     if (type == AdType.slider && slideLinks.any((l) => l.isNotEmpty)) 'baglantilar': slideLinks,
     'baglanti': link,
-    'bicim': format == AdFormat.banner ? 'serit' : 'kart',
+    'bicim': format.key,
     'sayfalar': pages.isEmpty ? ['hepsi'] : [for (final p in pages) p.key],
     'aktif': active,
     'baslangic': ?(start == null ? null : _d(start!)),
@@ -415,7 +443,7 @@ class Ad {
       type: type,
       media: media,
       link: '${j['baglanti'] ?? ''}'.trim(),
-      format: '${j['bicim']}' == 'serit' ? AdFormat.banner : AdFormat.card,
+      format: AdFormat.byKey('${j['bicim']}'),
       pages: pages,
       active: j['aktif'] != false,
       start: date(j['baslangic']),
@@ -498,6 +526,14 @@ class AdSettings {
   /// tam adres). Boş olanlar uygulamada ve sitede gösterilmez.
   final Map<String, String> social;
 
+  /// Tam ekran reklam: günde en çok kaç kez (0 = kapalı) ve iki reklam
+  /// arasında en az kaç dakika.
+  final int fullscreenPerDay;
+  final int fullscreenGap;
+
+  /// Sponsorlu hap kartı kaç kartta bir araya girsin.
+  final int nativeEvery;
+
   const AdSettings({
     this.emptySlotCard = false,
     this.contactEmail = 'info@neticeoptik.com',
@@ -506,6 +542,9 @@ class AdSettings {
     this.whatsapp = '',
     this.promoCard = true,
     this.social = const {},
+    this.fullscreenPerDay = 3,
+    this.fullscreenGap = 10,
+    this.nativeEvery = 8,
   });
 
   AdSettings copyWith({
@@ -516,6 +555,9 @@ class AdSettings {
     String? whatsapp,
     bool? promoCard,
     Map<String, String>? social,
+    int? fullscreenPerDay,
+    int? fullscreenGap,
+    int? nativeEvery,
   }) => AdSettings(
     emptySlotCard: emptySlotCard ?? this.emptySlotCard,
     contactEmail: contactEmail ?? this.contactEmail,
@@ -524,6 +566,9 @@ class AdSettings {
     whatsapp: whatsapp ?? this.whatsapp,
     promoCard: promoCard ?? this.promoCard,
     social: social ?? this.social,
+    fullscreenPerDay: fullscreenPerDay ?? this.fullscreenPerDay,
+    fullscreenGap: fullscreenGap ?? this.fullscreenGap,
+    nativeEvery: nativeEvery ?? this.nativeEvery,
   );
 
   Map<String, dynamic> toJson() => {
@@ -534,6 +579,9 @@ class AdSettings {
     if (whatsapp.isNotEmpty) 'whatsapp': whatsapp,
     'oneriKarti': promoCard,
     if (social.isNotEmpty) 'sosyal': social,
+    'tamEkranGunluk': fullscreenPerDay,
+    'tamEkranAra': fullscreenGap,
+    'hapKartSiklik': nativeEvery,
   };
 
   factory AdSettings.fromJson(Object? j) {
@@ -552,6 +600,9 @@ class AdSettings {
           for (final n in SocialNetwork.values)
             n.key: ?SocialNetwork.normalize(n, '${(j['sosyal'] as Map)[n.key] ?? ''}'),
       },
+      fullscreenPerDay: (int.tryParse('${j['tamEkranGunluk'] ?? 3}') ?? 3).clamp(0, 10),
+      fullscreenGap: (int.tryParse('${j['tamEkranAra'] ?? 10}') ?? 10).clamp(1, 240),
+      nativeEvery: (int.tryParse('${j['hapKartSiklik'] ?? 8}') ?? 8).clamp(3, 30),
     );
   }
 }
@@ -613,20 +664,100 @@ class AdPlacement {
   static AdPlacement? byKey(String k) => all.where((p) => p.key == k).firstOrNull;
 
   static const all = [
-    AdPlacement(1, AdPage.home, AdFormat.card, 'Ana sayfa · kart', 'Ana sayfada sınavlarım bölümünün altında büyük kart. En çok görülen alan.', 0.8),
-    AdPlacement(2, AdPage.home, AdFormat.banner, 'Ana sayfa · şerit', 'Ana sayfanın en altında, menünün hemen üstünde ince bant.', 0.95),
+    AdPlacement(
+      1,
+      AdPage.home,
+      AdFormat.card,
+      'Ana sayfa · kart',
+      'Ana sayfada sınavlarım bölümünün altında büyük kart. En çok görülen alan.',
+      0.8,
+    ),
+    AdPlacement(
+      2,
+      AdPage.home,
+      AdFormat.banner,
+      'Ana sayfa · şerit',
+      'Ana sayfanın en altında, menünün hemen üstünde ince bant.',
+      0.95,
+    ),
     AdPlacement(3, AdPage.study, AdFormat.banner, 'Çalış · şerit', 'Konu haritası sayfasının altında ince bant.', 0.95),
-    AdPlacement(4, AdPage.topic, AdFormat.card, 'Konu özeti · kart', 'Konu özetinin sonunda, "Sınavda çıkar" kutusunun altında.', 0.75),
-    AdPlacement(5, AdPage.hap, AdFormat.banner, 'Hap bilgi · şerit', 'Hap bilgi kartlarının altında ince bant (kart dönerken görünür).', 0.95),
+    AdPlacement(
+      4,
+      AdPage.topic,
+      AdFormat.card,
+      'Konu özeti · kart',
+      'Konu özetinin sonunda, "Sınavda çıkar" kutusunun altında.',
+      0.75,
+    ),
+    AdPlacement(
+      5,
+      AdPage.hap,
+      AdFormat.banner,
+      'Hap bilgi · şerit',
+      'Hap bilgi kartlarının altında ince bant (kart dönerken görünür).',
+      0.95,
+    ),
     AdPlacement(6, AdPage.tests, AdFormat.card, 'Deneme · kart', 'Deneme sayfasında ders testlerinin altında.', 0.6),
-    AdPlacement(7, AdPage.result, AdFormat.card, 'Test sonucu · kart', 'Sonuç ekranında doğru/yanlış kutularının altında.', 0.5),
-    AdPlacement(8, AdPage.notebook, AdFormat.banner, 'Yanlış defteri · şerit', 'Defter sayfasının altında ince bant.', 0.95),
+    AdPlacement(
+      7,
+      AdPage.result,
+      AdFormat.card,
+      'Test sonucu · kart',
+      'Sonuç ekranında doğru/yanlış kutularının altında.',
+      0.5,
+    ),
+    AdPlacement(
+      8,
+      AdPage.notebook,
+      AdFormat.banner,
+      'Yanlış defteri · şerit',
+      'Defter sayfasının altında ince bant.',
+      0.95,
+    ),
     AdPlacement(9, AdPage.profile, AdFormat.card, 'Profil · kart', 'Profilde rozetlerin altında.', 0.6),
     AdPlacement(10, AdPage.duel, AdFormat.banner, 'Düello · şerit', 'Düello sayfasının altında ince bant.', 0.95),
-    AdPlacement(11, AdPage.examDay, AdFormat.banner, 'Sınav günü · şerit', 'Sınav günü listesinin altında ince bant.', 0.95),
-    AdPlacement(12, AdPage.dailyPack, AdFormat.card, 'Günlük paket · kart', 'Günlük paket bittiğinde tebrik yazısının altında.', 0.6),
+    AdPlacement(
+      11,
+      AdPage.examDay,
+      AdFormat.banner,
+      'Sınav günü · şerit',
+      'Sınav günü listesinin altında ince bant.',
+      0.95,
+    ),
+    AdPlacement(
+      12,
+      AdPage.dailyPack,
+      AdFormat.card,
+      'Günlük paket · kart',
+      'Günlük paket bittiğinde tebrik yazısının altında.',
+      0.6,
+    ),
+    AdPlacement(
+      13,
+      AdPage.hap,
+      AdFormat.native,
+      'Hap bilgi · sponsorlu kart',
+      'Hap bilgi destesinde, ayarlardaki sıklıkla kartların arasında; "Geç" ile geçilir.',
+      0.45,
+    ),
+    AdPlacement(
+      14,
+      AdPage.result,
+      AdFormat.fullscreen,
+      'Test sonucu · tam ekran',
+      'Test ya da deneme bitip sonuç açılmadan önce; 5 sn sonra kapatılır.',
+      0.5,
+    ),
+    AdPlacement(
+      15,
+      AdPage.dailyPack,
+      AdFormat.fullscreen,
+      'Günlük paket · tam ekran',
+      'Günlük paket bitince, tebrik ekranından önce.',
+      0.5,
+    ),
+    AdPlacement(16, AdPage.hap, AdFormat.fullscreen, 'Hap bilgi · tam ekran', 'Hap bilgi destesi bitince.', 0.5),
   ];
-
 }
 
 class AdService extends ChangeNotifier {
@@ -784,6 +915,30 @@ class AdService extends ChangeNotifier {
 
   /// Toplam gösterim (A/B sırası için).
   int seenTotal(String id) => _seen['toplam/$id'] ?? 0;
+
+  static int _minuteOfDay() {
+    final n = DateTime.now();
+    return n.hour * 60 + n.minute;
+  }
+
+  /// Tam ekran reklam şimdi çıkabilir mi: günlük sınır ve iki reklam arası
+  /// en az süre (Reklam yönetimi > Ayarlar). Önizlemede sınır yok.
+  bool fullscreenAllowed() {
+    if (preview != null) return true;
+    final s = activeSettings;
+    if (s.fullscreenPerDay <= 0) return false;
+    final t = _today();
+    if ((_seen['$t/#tam'] ?? 0) >= s.fullscreenPerDay) return false;
+    final last = _seen['$t/#tam_son'];
+    return last == null || _minuteOfDay() - last >= s.fullscreenGap;
+  }
+
+  /// Tam ekran gösterildi (sayaç cihazda; recordImpression ile kaydedilir).
+  void markFullscreen() {
+    final t = _today();
+    _seen['$t/#tam'] = (_seen['$t/#tam'] ?? 0) + 1;
+    _seen['$t/#tam_son'] = _minuteOfDay();
+  }
 
   // ---- Kimliksiz sayaç: yalnız (gün, reklam, A/B, tür, adet) toplamları,
   // birkaç dakikada bir toplu gönderilir. Cihaz kimliği gönderilmez. ----

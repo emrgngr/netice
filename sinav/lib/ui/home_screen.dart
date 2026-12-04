@@ -11,6 +11,7 @@ import 'exam_day_screen.dart';
 import 'exam_picker.dart';
 import 'focus_screen.dart';
 import 'hap_screen.dart';
+import 'promo_card.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
 import 'shell.dart';
@@ -96,6 +97,7 @@ class HomeScreen extends StatelessWidget {
         ]),
       ),
       const AdSlot.card(AdPage.home, padding: EdgeInsets.only(top: 14)),
+      const PromoCard(),
     ];
 
     return Scaffold(

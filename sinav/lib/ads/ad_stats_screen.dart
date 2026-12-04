@@ -136,7 +136,7 @@ class _AdStatsScreenState extends State<AdStatsScreen> {
           const SizedBox(height: 8),
           Text(
             'Sayılar kimliksizdir: her reklamın günlük toplamı tutulur, kimin gördüğü bilinmez. '
-            'Pro kullanıcılar reklam görmediği için sayılmaz. Yeni sayılar birkaç dakika gecikmeyle gelir.',
+            'Yeni sayılar birkaç dakika gecikmeyle gelir.',
             style: TextStyle(color: muted, fontSize: 12),
           ),
           if (_days > 1 && daily.isNotEmpty)

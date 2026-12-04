@@ -8,6 +8,7 @@ import '../core/badges.dart';
 import '../core/content.dart';
 import 'exam_picker.dart';
 import 'scope.dart';
+import 'social_links.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -153,6 +154,8 @@ class ProfileScreen extends StatelessWidget {
           value: 'www.neticeoptik.com/sinav',
           onTap: () => launchUrl(Uri.parse('https://www.neticeoptik.com/sinav'), mode: LaunchMode.externalApplication),
         ),
+        const SizedBox(height: 18),
+        const SocialLinks(),
         const SizedBox(height: 18),
         // Gizli yönetici hareketi: logoya 4 sn içinde 5 dokunuş → Reklam yönetimi (PIN ile).
         const Center(child: SecretAdminTap(child: BrandLockup(height: 34))),

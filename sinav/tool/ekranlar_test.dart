@@ -8,6 +8,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/ads/ad_admin_screen.dart';
+import 'package:netice_sinav/ads/ad_slot.dart';
+import 'package:netice_sinav/ads/ads.dart';
 import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/duel.dart';
 import 'package:netice_sinav/core/progress.dart';
@@ -111,13 +113,41 @@ void main() {
       await shot(tester, app(p, night, const ExamDayScreen()), tel, 'tel_12_sinav_gunu_$m');
       await shot(tester, app(p, night, const FocusScreen()), tel, 'tel_13_odak_$m');
       await shot(tester, app(demoProgress(fresh: true), night, const OnboardingScreen()), tel, 'tel_00_ilk_acilis_$m');
-      for (final (i, n) in const [(0, 'reklamlar'), (1, 'alanlar'), (2, 'ayarlar')]) {
+      for (final (i, n) in const [(0, 'reklamlar'), (1, 'alanlar'), (4, 'ayarlar')]) {
         await shot(tester, app(p, night, AdAdminScreen(initialTab: i)), tel, 'tel_20_reklam_yonetimi_${n}_$m');
       }
       await shot(tester, app(p, night, const AdAdminScreen()), pc, 'pc_20_reklam_yonetimi_$m');
       await shot(tester, app(p, night, const Shell()), pc, 'pc_02_konu_$m', then: () async {
         await tester.tap(find.text('Çalış').last);
       });
+    }
+    // Yeni reklam türleri: tam ekran ve sponsorlu hap kartı (örnek görsellerle).
+    final dir = Directory('build/demo_reklam').absolute.path;
+    final tam = Ad(id: 's_tam', type: AdType.image, media: '$dir/tam.png', format: AdFormat.fullscreen, cta: 'Hemen katıl', link: 'https://example.com');
+    final hap = Ad(id: 's_hap', type: AdType.image, media: '$dir/hap.png', format: AdFormat.native, cta: 'İncele', link: 'https://example.com');
+    if (File('$dir/tam.png').existsSync()) {
+      AdService.instance.debugSet([tam, hap], {}, settings: const AdSettings(nativeEvery: 3));
+      for (final night in [false, true]) {
+        final m = night ? 'gece' : 'gunduz';
+        final p = demoProgress();
+        Future<void> decode() async {
+          for (var k = 0; k < 3; k++) {
+            await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 600)));
+            await tester.pump(const Duration(milliseconds: 100));
+          }
+        }
+        await shot(tester, app(p, night, AdInterstitial(ad: tam, files: [File(tam.media)])), tel, 'tel_21_tam_ekran_reklam_$m', then: decode);
+        await shot(tester, app(p, night, HapScreen(title: topic.title, haps: topic.haps)), tel, 'tel_22_sponsorlu_hap_karti_$m', then: () async {
+          for (var k = 0; k < 3; k++) {
+            await tester.tap(find.text('Cevabı göster'));
+            await tester.pump(const Duration(milliseconds: 500));
+            await tester.tap(find.text('Biliyorum'));
+            await tester.pump(const Duration(milliseconds: 500));
+          }
+          await decode();
+        });
+      }
+      AdService.instance.debugSet([], {});
     }
     // Düello kodu örneği konsola
     // ignore: avoid_print
