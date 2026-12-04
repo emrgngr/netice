@@ -230,14 +230,16 @@ class _AdSlotState extends State<AdSlot> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'REKLAM ALANI · $title',
+                      tr('REKLAM ALANI · {0}', [title]),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 13.5),
                     ),
                     const SizedBox(height: 3),
                     Text(
-                      'Reklam yönetimi > Yeni reklam ile bu alana reklam ekleyebilirsiniz (alan ${p?.no ?? '-'}).',
+                      tr('Reklam yönetimi > Yeni reklam ile bu alana reklam ekleyebilirsiniz (alan {0}).', [
+                        p?.no ?? '-',
+                      ]),
                       maxLines: banner ? 1 : 3,
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontSize: 12),
@@ -265,7 +267,7 @@ class _AdSlotState extends State<AdSlot> {
                   borderRadius: BorderRadius.vertical(top: Radius.circular(6)),
                 ),
                 child: Text(
-                  'REKLAM ALANI · $title (${p?.no ?? '-'})',
+                  tr('REKLAM ALANI · {0} ({1})', [title, p?.no ?? '-']),
                   style: const TextStyle(color: Colors.white, fontSize: 10.5, fontWeight: FontWeight.w900),
                 ),
               ),
@@ -401,13 +403,13 @@ class _AdInterstitialState extends State<AdInterstitial> {
                         child: InkWell(
                           customBorder: const StadiumBorder(),
                           onTap: () => Navigator.of(context).maybePop(),
-                          child: const Padding(
+                          child: Padding(
                             padding: EdgeInsets.symmetric(horizontal: 14, vertical: 8),
                             child: Row(
                               mainAxisSize: MainAxisSize.min,
                               children: [
                                 Text(
-                                  'Kapat',
+                                  tr('Kapat'),
                                   style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800),
                                 ),
                                 SizedBox(width: 6),
@@ -424,7 +426,7 @@ class _AdInterstitialState extends State<AdInterstitial> {
                           borderRadius: BorderRadius.circular(40),
                         ),
                         child: Text(
-                          '$_left sn sonra kapatabilirsin',
+                          tr('{0} sn sonra kapatabilirsin', [_left]),
                           style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 13),
                         ),
                       ),
@@ -465,19 +467,19 @@ class _AdNativeCardState extends State<AdNativeCard> {
     children: [
       Row(
         children: [
-          const Text('Sponsorlu', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12)),
+          Text(tr('Sponsorlu'), style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12)),
           const Spacer(),
           if (widget.onContinue != null)
             TextButton.icon(
               onPressed: widget.onContinue,
               icon: const Icon(Icons.skip_next_rounded),
-              label: const Text('Geç'),
+              label: Text(tr('Geç')),
             ),
         ],
       ),
       const SizedBox(height: 8),
       Flexible(
-        child: AdAreaPlaceholder(format: AdFormat.native, title: 'Sponsorlu hap kartı'),
+        child: AdAreaPlaceholder(format: AdFormat.native, title: tr('Sponsorlu hap kartı')),
       ),
     ],
   );
@@ -511,14 +513,14 @@ class _AdNativeCardState extends State<AdNativeCard> {
                 color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.1),
                 borderRadius: BorderRadius.circular(20),
               ),
-              child: const Text('Sponsorlu', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12)),
+              child: Text(tr('Sponsorlu'), style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12)),
             ),
             const Spacer(),
             if (widget.onContinue != null)
               TextButton.icon(
                 onPressed: widget.onContinue,
                 icon: const Icon(Icons.skip_next_rounded),
-                label: const Text('Geç'),
+                label: Text(tr('Geç')),
               ),
           ],
         ),
@@ -572,13 +574,16 @@ class AdAreaPlaceholder extends StatelessWidget {
               const Icon(Icons.campaign_rounded, color: Colors.white, size: 48),
               const SizedBox(height: 12),
               Text(
-                'REKLAM ALANI · ${title.toUpperCase()}',
+                tr('REKLAM ALANI · {0}', [title.toUpperCase()]),
                 textAlign: TextAlign.center,
                 style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 16),
               ),
               const SizedBox(height: 8),
               Text(
-                'Boyut ${format.size}. Reklam yönetimi > Yeni reklam ile bu alana reklam ekleyebilirsiniz${p == null ? '' : ' (alan ${p.no})'}.',
+                tr('Boyut {0}. Reklam yönetimi > Yeni reklam ile bu alana reklam ekleyebilirsiniz{1}.', [
+                  format.size,
+                  p == null ? '' : ' (alan ${p.no})',
+                ]),
                 textAlign: TextAlign.center,
                 style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontSize: 13),
               ),

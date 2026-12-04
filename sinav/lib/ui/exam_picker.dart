@@ -4,6 +4,7 @@ import '../core/content.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Sınav seçimi, sınav tarihi ve hedef ayarları.
 class ExamPicker {
@@ -25,9 +26,9 @@ class ExamPicker {
       initialDate: p.examDate(examId),
       firstDate: DateTime(now.year, now.month, now.day),
       lastDate: DateTime(now.year + 3, 12, 31),
-      helpText: '${Content.exam(examId).name} tarihi',
-      cancelText: 'Vazgeç',
-      confirmText: 'Kaydet',
+      helpText: tr('{0} tarihi', [Content.exam(examId).name]),
+      cancelText: tr('Vazgeç'),
+      confirmText: tr('Kaydet'),
     );
     if (d != null) p.setExamDate(examId, d);
   }
@@ -42,16 +43,16 @@ class ExamPicker {
           final c = ctx.c;
           return AlertDialog(
             backgroundColor: c.card,
-            title: Text('Hedef başarı', style: TextStyle(color: c.ink, fontWeight: FontWeight.w800)),
+            title: Text(tr('Hedef başarı'), style: TextStyle(color: c.ink, fontWeight: FontWeight.w800)),
             content: Column(mainAxisSize: MainAxisSize.min, children: [
               Text('%${v.round()}', style: TextStyle(fontSize: 40, fontWeight: FontWeight.w800, color: c.em)),
               Slider(value: v, min: 10, max: 100, divisions: 18, activeColor: c.btn, onChanged: (x) => set(() => v = x)),
-              Text('Denemelerdeki net yüzden ne kadarı olsun? Uygulama her denemede hedefe ne kadar yaklaştığını gösterir.',
+              Text(tr('Denemelerdeki net yüzden ne kadarı olsun? Uygulama her denemede hedefe ne kadar yaklaştığını gösterir.'),
                   textAlign: TextAlign.center, style: TextStyle(color: c.sub, fontSize: 13)),
             ]),
             actions: [
-              TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Vazgeç')),
-              FilledButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Kaydet')),
+              TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('Vazgeç'))),
+              FilledButton(onPressed: () => Navigator.pop(ctx, true), child: Text(tr('Kaydet'))),
             ],
           );
         },
@@ -78,9 +79,9 @@ class _PickerSheet extends StatelessWidget {
         children: [
           Center(child: Container(width: 44, height: 5, decoration: BoxDecoration(color: c.line, borderRadius: BorderRadius.circular(4)))),
           const SizedBox(height: 16),
-          Text('Sınavlarım', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w800, color: c.ink)),
+          Text(tr('Sınavlarım'), style: TextStyle(fontSize: 22, fontWeight: FontWeight.w800, color: c.ink)),
           const SizedBox(height: 4),
-          Text('Birden çok sınav seçebilirsin. Dokunduğun sınav ana ekranda öne gelir.', style: TextStyle(color: c.sub)),
+          Text(tr('Birden çok sınav seçebilirsin. Dokunduğun sınav ana ekranda öne gelir.'), style: TextStyle(color: c.sub)),
           for (final g in Content.groups) ...[
             SectionTitle(g),
             for (final e in Content.exams.where((e) => e.group == g))
@@ -98,13 +99,13 @@ class _PickerSheet extends StatelessWidget {
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                         Text(e.name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
                         const SizedBox(height: 2),
-                        Text('${e.detail} · ${e.questionCount} soru · ${e.minutes} dk', style: TextStyle(fontSize: 12.5, color: c.sub)),
-                        if (!e.hasContent) ...[const SizedBox(height: 6), Pill('İçerik yakında', bg: c.line, fg: c.sub)],
+                        Text(tr('{0} · {1} soru · {2} dk', [e.detail, e.questionCount, e.minutes]), style: TextStyle(fontSize: 12.5, color: c.sub)),
+                        if (!e.hasContent) ...[const SizedBox(height: 6), Pill(tr('İçerik yakında'), bg: c.line, fg: c.sub)],
                       ]),
                     ),
                     if (p.exams.contains(e.id))
                       IconButton(
-                        tooltip: 'Takvim',
+                        tooltip: tr('Takvim'),
                         onPressed: () => ExamPicker.pickDate(context, e.id),
                         icon: Icon(Icons.edit_calendar_outlined, color: c.sub),
                       ),

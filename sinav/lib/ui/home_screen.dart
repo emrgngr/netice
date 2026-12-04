@@ -19,6 +19,7 @@ import 'shell.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -71,10 +72,10 @@ class HomeScreen extends StatelessWidget {
     final right = <Widget>[
       _TargetCard(p: p),
       if (weak.isNotEmpty) ...[
-        SectionTitle('Zayıf konu radarı', action: 'Teste başla', onAction: () => _weakTest(context, p, weak)),
+        SectionTitle(tr('Zayıf konu radarı'), action: tr('Teste başla'), onAction: () => _weakTest(context, p, weak)),
         for (final t in weak) ...[_WeakRow(topic: t, rate: p.topicRate(t.id)!), const SizedBox(height: 8)],
       ],
-      SectionTitle('Sınavlarım', action: 'Düzenle', onAction: () => ExamPicker.open(context)),
+      SectionTitle(tr('Sınavlarım'), action: tr('Düzenle'), onAction: () => ExamPicker.open(context)),
       _ExamGrid(p: p),
       const SizedBox(height: 12),
       SCard(
@@ -89,9 +90,9 @@ class HomeScreen extends StatelessWidget {
           const SizedBox(width: 14),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('Sınav günü kontrol listesi', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+              Text(tr('Sınav günü kontrol listesi'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
               const SizedBox(height: 2),
-              Text('Kimlik, giriş belgesi, bina, kalkış saati', style: TextStyle(color: c.sub, fontSize: 13)),
+              Text(tr('Kimlik, giriş belgesi, bina, kalkış saati'), style: TextStyle(color: c.sub, fontSize: 13)),
             ]),
           ),
           Icon(Icons.chevron_right_rounded, color: c.mute),
@@ -122,7 +123,7 @@ class HomeScreen extends StatelessWidget {
   static void _weakTest(BuildContext context, Progress p, List<Topic> weak) {
     final qs = [for (final t in weak) ...t.questions];
     Navigator.of(context).push(MaterialPageRoute(
-      builder: (_) => QuizScreen(title: 'Zayıf konular testi', examId: p.activeExam, questions: qs, mode: QuizMode.practice),
+      builder: (_) => QuizScreen(title: tr('Zayıf konular testi'), examId: p.activeExam, questions: qs, mode: QuizMode.practice),
     ));
   }
 }
@@ -136,7 +137,7 @@ class _Header extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.c;
     final hour = DateTime.now().hour;
-    final greet = hour < 6 ? 'İyi geceler' : hour < 12 ? 'Günaydın' : hour < 18 ? 'İyi günler' : 'İyi akşamlar';
+    final greet = hour < 6 ? tr('İyi geceler') : hour < 12 ? tr('Günaydın') : hour < 18 ? tr('İyi günler') : tr('İyi akşamlar');
     return Row(children: [
       if (!wide) const BrandLockup(height: 38),
       if (wide)
@@ -144,14 +145,14 @@ class _Header extends StatelessWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(p.nickname.isEmpty ? greet : '$greet, ${p.nickname}', style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: c.ink)),
             const SizedBox(height: 4),
-            Text('Bugün küçük bir adım, sınav günü büyük fark.', style: TextStyle(color: c.sub)),
+            Text(tr('Bugün küçük bir adım, sınav günü büyük fark.'), style: TextStyle(color: c.sub)),
           ]),
         )
       else
         const Spacer(),
-      _RoundButton(icon: Icons.swap_horiz_rounded, tooltip: 'Sınav değiştir', onTap: () => ExamPicker.open(context)),
+      _RoundButton(icon: Icons.swap_horiz_rounded, tooltip: tr('Sınav değiştir'), onTap: () => ExamPicker.open(context)),
       const SizedBox(width: 8),
-      _RoundButton(icon: Icons.person_outline_rounded, tooltip: 'Profil', onTap: () => Shell.go(context, 4)),
+      _RoundButton(icon: Icons.person_outline_rounded, tooltip: tr('Profil'), onTap: () => Shell.go(context, 4)),
     ]);
   }
 }
@@ -203,14 +204,14 @@ class _Hero extends StatelessWidget {
               Row(crossAxisAlignment: CrossAxisAlignment.baseline, textBaseline: TextBaseline.alphabetic, children: [
                 Text('$days', style: const TextStyle(color: Colors.white, fontSize: 46, fontWeight: FontWeight.w800, height: 1)),
                 const SizedBox(width: 6),
-                const Text('gün', style: TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w700)),
+                Text(tr('gün'), style: TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w700)),
               ]),
               const SizedBox(height: 6),
               InkWell(
                 onTap: () => ExamPicker.pickDate(context, exam.id),
                 child: Row(mainAxisSize: MainAxisSize.min, children: [
                   Flexible(
-                    child: Text(est ? 'Tahmini tarih: ${fmtDate(date)}' : 'Sınav günü: ${fmtDate(date)}',
+                    child: Text(est ? tr('Tahmini tarih: {0}', [fmtDate(date)]) : tr('Sınav günü: {0}', [fmtDate(date)]),
                         style: TextStyle(color: Colors.white.withValues(alpha: .85), fontSize: 13.5)),
                   ),
                   const SizedBox(width: 4),
@@ -238,8 +239,8 @@ class _Hero extends StatelessWidget {
           Expanded(
             child: Text(
               next == null
-                  ? 'Bu sınavın içeriği yakında geliyor. Geri sayım, hedef ve odak modu şimdiden çalışıyor.'
-                  : 'Bugün: ${next.title} · ${next.haps.length} hap bilgi · ${next.questions.length} soru',
+                  ? tr('Bu sınavın içeriği yakında geliyor. Geri sayım, hedef ve odak modu şimdiden çalışıyor.')
+                  : tr('Bugün: {0} · {1} hap bilgi · {2} soru', [next.title, next.haps.length, next.questions.length]),
               style: const TextStyle(color: Colors.white, fontSize: 14, height: 1.35, fontWeight: FontWeight.w500),
             ),
           ),
@@ -248,7 +249,7 @@ class _Hero extends StatelessWidget {
             FilledButton.icon(
               onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => TopicScreen(topic: next))),
               icon: const Icon(Icons.play_arrow_rounded),
-              label: const Text('Devam et'),
+              label: Text(tr('Devam et')),
             ),
           ],
         ]),
@@ -272,10 +273,10 @@ class _StreakCard extends StatelessWidget {
         Row(children: [
           const Text('🔥', style: TextStyle(fontSize: 22)),
           const SizedBox(width: 6),
-          Expanded(child: Text('$streak gün', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c.ink))),
+          Expanded(child: Text(tr('{0} gün', [streak]), style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c.ink))),
         ]),
         const SizedBox(height: 2),
-        Text(p.streakAtRisk ? 'Bugün 1 konu çalış, seri sürsün.' : 'Seri sürüyor',
+        Text(p.streakAtRisk ? tr('Bugün 1 konu çalış, seri sürsün.') : tr('Seri sürüyor'),
             style: TextStyle(fontSize: 12.5, color: p.streakAtRisk ? c.accInk : c.sub, fontWeight: FontWeight.w600)),
         const SizedBox(height: 10),
         Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
@@ -287,7 +288,7 @@ class _StreakCard extends StatelessWidget {
             ),
         ]),
         const SizedBox(height: 8),
-        Text('❄️ ${p.freezesLeft} dondurma hakkı', style: TextStyle(fontSize: 12, color: c.mute, fontWeight: FontWeight.w600)),
+        Text(tr('❄️ {0} dondurma hakkı', [p.freezesLeft]), style: TextStyle(fontSize: 12, color: c.mute, fontWeight: FontWeight.w600)),
       ]),
     );
   }
@@ -310,14 +311,14 @@ class _PackCard extends StatelessWidget {
         Row(children: [
           Icon(done ? Icons.check_circle_rounded : Icons.bolt_rounded, color: done ? c.em : c.accInk, size: 24),
           const SizedBox(width: 6),
-          Expanded(child: Text('5 dakika', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c.ink))),
+          Expanded(child: Text(tr('5 dakika'), style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c.ink))),
         ]),
         const SizedBox(height: 2),
-        Text(done ? 'Bugünkü paket bitti' : 'Günlük paket', style: TextStyle(fontSize: 12.5, color: c.sub, fontWeight: FontWeight.w600)),
+        Text(done ? tr('Bugünkü paket bitti') : tr('Günlük paket'), style: TextStyle(fontSize: 12.5, color: c.sub, fontWeight: FontWeight.w600)),
         const SizedBox(height: 10),
-        Text('1 hap bilgi · 3 soru · 1 tekrar', style: TextStyle(fontSize: 12, color: c.mute, fontWeight: FontWeight.w600)),
+        Text(tr('1 hap bilgi · 3 soru · 1 tekrar'), style: TextStyle(fontSize: 12, color: c.mute, fontWeight: FontWeight.w600)),
         const SizedBox(height: 8),
-        Text(done ? 'Yarın yenisi gelir' : 'Başlamak için dokun', style: TextStyle(fontSize: 12, color: done ? c.em : c.accInk, fontWeight: FontWeight.w700)),
+        Text(done ? tr('Yarın yenisi gelir') : tr('Başlamak için dokun'), style: TextStyle(fontSize: 12, color: done ? c.em : c.accInk, fontWeight: FontWeight.w700)),
       ]),
     );
   }
@@ -332,19 +333,19 @@ class _QuickGrid extends StatelessWidget {
     void push(Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
     final examId = p.activeExam;
     final items = [
-      QuickTile(icon: Icons.menu_book_outlined, label: 'Konu\nözetleri', onTap: () => Shell.go(context, 1)),
-      QuickTile(icon: Icons.medication_outlined, label: 'Hap\nbilgi', onTap: () => push(HapScreen(title: 'Hap bilgi', haps: Content.hapsOf(examId)))),
-      QuickTile(icon: Icons.timer_outlined, label: 'Deneme', onTap: () => Shell.go(context, 2)),
+      QuickTile(icon: Icons.menu_book_outlined, label: tr('Konu\nözetleri'), onTap: () => Shell.go(context, 1)),
+      QuickTile(icon: Icons.medication_outlined, label: tr('Hap\nbilgi'), onTap: () => push(HapScreen(title: tr('Hap bilgi'), haps: Content.hapsOf(examId)))),
+      QuickTile(icon: Icons.timer_outlined, label: tr('Deneme'), onTap: () => Shell.go(context, 2)),
       QuickTile(
         icon: Icons.sticky_note_2_outlined,
-        label: 'Yanlış\ndefteri',
+        label: tr('Yanlış\ndefteri'),
         badge: p.wrongBook.isEmpty ? null : '${p.wrongBook.length}',
         onTap: () => Shell.go(context, 3),
       ),
-      QuickTile(icon: Icons.center_focus_strong_outlined, label: 'Odak\nmodu', onTap: () => push(const FocusScreen())),
-      QuickTile(icon: Icons.sports_kabaddi_outlined, label: 'Düello', onTap: () => push(const DuelScreen())),
-      QuickTile(icon: Icons.backpack_outlined, label: 'Sınav\ngünü', onTap: () => push(const ExamDayScreen())),
-      QuickTile(icon: Icons.headphones_rounded, label: 'Podcast', onTap: () => push(const LibraryScreen())),
+      QuickTile(icon: Icons.center_focus_strong_outlined, label: tr('Odak\nmodu'), onTap: () => push(const FocusScreen())),
+      QuickTile(icon: Icons.sports_kabaddi_outlined, label: tr('Düello'), onTap: () => push(const DuelScreen())),
+      QuickTile(icon: Icons.backpack_outlined, label: tr('Sınav\ngünü'), onTap: () => push(const ExamDayScreen())),
+      QuickTile(icon: Icons.headphones_rounded, label: tr('Podcast'), onTap: () => push(const LibraryScreen())),
     ];
     return LayoutBuilder(builder: (context, box) {
       final cols = box.maxWidth > 560 ? 8 : 4;
@@ -365,7 +366,7 @@ class _HapOfDay extends StatelessWidget {
     final c = context.c;
     return SCard(
       color: c.accSoft,
-      onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => HapScreen(title: 'Günün hap bilgisi', haps: [hap]))),
+      onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => HapScreen(title: tr('Günün hap bilgisi'), haps: [hap]))),
       child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Container(
           width: 44,
@@ -376,7 +377,7 @@ class _HapOfDay extends StatelessWidget {
         const SizedBox(width: 14),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(hap.hot ? 'GÜNÜN HAP BİLGİSİ · SINAVDA ÇIKAR' : 'GÜNÜN HAP BİLGİSİ',
+            Text(hap.hot ? tr('GÜNÜN HAP BİLGİSİ · SINAVDA ÇIKAR') : tr('GÜNÜN HAP BİLGİSİ'),
                 style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, letterSpacing: .8, color: c.accInk)),
             const SizedBox(height: 6),
             Text(hap.front, style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: c.ink, height: 1.35)),
@@ -412,16 +413,16 @@ class _TargetCard extends StatelessWidget {
         const SizedBox(width: 14),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(target == null ? 'Hedefini belirle' : 'Hedefim: %$target başarı', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 16)),
+            Text(target == null ? tr('Hedefini belirle') : tr('Hedefim: %{0} başarı', [target]), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 16)),
             const SizedBox(height: 4),
             Text(
               target == null
-                  ? 'Hedef koyunca her denemede ne kadar yaklaştığını görürsün.'
+                  ? tr('Hedef koyunca her denemede ne kadar yaklaştığını görürsün.')
                   : now == null
-                      ? 'İlk denemeni çöz, hedefe uzaklığını görelim.'
+                      ? tr('İlk denemeni çöz, hedefe uzaklığını görelim.')
                       : now >= target
-                          ? 'Son denemelerde hedefin üstündesin. Böyle devam!'
-                          : 'Hedefe ${(target - now).round()} puan kaldı.',
+                          ? tr('Son denemelerde hedefin üstündesin. Böyle devam!')
+                          : tr('Hedefe {0} puan kaldı.', [(target - now).round()]),
               style: TextStyle(color: c.sub, fontSize: 13, height: 1.35),
             ),
           ]),
@@ -486,7 +487,7 @@ class _ExamGrid extends StatelessWidget {
                 const SizedBox(height: 10),
                 Bar(value: p.examProgress(id)),
                 const SizedBox(height: 6),
-                Text(Content.exam(id).hasContent ? '%${(p.examProgress(id) * 100).round()} tamamlandı' : 'İçerik yakında',
+                Text(Content.exam(id).hasContent ? tr('%{0} tamamlandı', [(p.examProgress(id) * 100).round()]) : tr('İçerik yakında'),
                     style: TextStyle(fontSize: 12, color: c.sub)),
               ]),
             ),

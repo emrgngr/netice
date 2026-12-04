@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:material_ui/material_ui.dart';
 
 import 'theme.dart';
+import '../l10n/l10n.dart';
 
 /// Netice ızgarası (4×4 daire, sağ üstte onay) + altında SINAV.
 class BrandMark extends StatelessWidget {
@@ -353,6 +354,6 @@ String fmtDuration(int seconds) {
 
 String fmtNet(double v) => v == v.roundToDouble() ? v.toStringAsFixed(0) : v.toStringAsFixed(2).replaceAll('.', ',');
 
-const trMonths = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+List<String> get trMonths => [tr('Ocak'), tr('Şubat'), tr('Mart'), tr('Nisan'), tr('Mayıs'), tr('Haziran'), tr('Temmuz'), tr('Ağustos'), tr('Eylül'), tr('Ekim'), tr('Kasım'), tr('Aralık')];
 
 String fmtDate(DateTime d) => '${d.day} ${trMonths[d.month - 1]} ${d.year}';

@@ -122,6 +122,9 @@ class Progress extends ChangeNotifier {
   String themeMode = 'system'; // system | light | dark
   double textScale = 1.0;
 
+  /// Arayüz dili (boş: cihazın dili).
+  String language = '';
+
   List<String> exams = [];
   String activeExam = 'kpss_lisans';
   final Map<String, String> examDates = {}; // sınav → yyyy-mm-dd
@@ -242,6 +245,11 @@ class Progress extends ChangeNotifier {
 
   void setTheme(String m) {
     themeMode = m;
+    _changed();
+  }
+
+  void setLanguage(String code) {
+    language = code;
     _changed();
   }
 
@@ -495,6 +503,7 @@ class Progress extends ChangeNotifier {
         'nickname': nickname,
         'theme': themeMode,
         'textScale': textScale,
+        'lang': language,
         'exams': exams,
         'active': activeExam,
         'examDates': examDates,
@@ -525,6 +534,7 @@ class Progress extends ChangeNotifier {
     nickname = '${m['nickname'] ?? ''}';
     themeMode = '${m['theme'] ?? 'system'}';
     textScale = (m['textScale'] as num?)?.toDouble() ?? 1.0;
+    language = '${m['lang'] ?? ''}';
     exams = strs(m['exams']);
     activeExam = '${m['active'] ?? 'kpss_lisans'}';
     if (exams.isEmpty) exams = [activeExam];

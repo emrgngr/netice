@@ -1,0 +1,60 @@
+name: Netice Sınav çevirileri
+
+# Netice Sınav arayüz metinlerinin eksik çevirilerini 14 dile Claude API ile
+# tamamlar (sinav/tool/l10n/cevir.py) ve aynı dala işler. Var olan çevirilere dokunulmaz.
+# Gerekenler: ANTHROPIC_API_KEY.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['sinav/tool/l10n/_kaynak.json', 'sinav/tool/l10n/cevir.py', '.github/workflows/sinav-ceviri.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sinav-ceviri-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  cevir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        dil: [en, az, de, ar, es, ru, it, fr, zh, ja, pt, hi, id, ko]
+    defaults:
+      run:
+        working-directory: sinav
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install --quiet anthropic
+      - name: Çevir
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 tool/l10n/cevir.py ${{ matrix.dil }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sinav-ceviri-${{ matrix.dil }}
+          path: sinav/assets/l10n/${{ matrix.dil }}.json
+
+  isle:
+    needs: cevir
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/parcalar
+      - name: İşle
+        run: |
+          for f in /tmp/parcalar/*/*.json; do cp "$f" sinav/assets/l10n/; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add sinav/assets/l10n
+          git diff --cached --quiet && { echo "Değişiklik yok"; exit 0; }
+          git commit -m "Netice Sınav: eksik arayüz çevirileri"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep $((i*10)); done

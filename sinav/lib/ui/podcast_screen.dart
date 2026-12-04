@@ -6,6 +6,7 @@ import '../core/podcast.dart';
 import '../core/podcast_player.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Podcast oynatıcı ekranı: o an okunan cümle büyük yazılır, bölüm listesiyle
 /// istenen yere atlanır. Ekran kapatılabilir; kulaklık düğmeleri çalışır.
@@ -104,11 +105,11 @@ class _PodcastScreenState extends State<PodcastScreen> {
         ]),
         const SizedBox(height: 6),
         Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
-          _RoundBtn(Icons.skip_previous_rounded, 'Önceki bölüm', p.skipToPrevious),
-          _RoundBtn(Icons.fast_rewind_rounded, 'Geri', () => p.step(-2)),
+          _RoundBtn(Icons.skip_previous_rounded, tr('Önceki bölüm'), p.skipToPrevious),
+          _RoundBtn(Icons.fast_rewind_rounded, tr('Geri'), () => p.step(-2)),
           _PlayBtn(playing: p.playing, onTap: () => p.playing ? p.pause() : p.play()),
-          _RoundBtn(Icons.fast_forward_rounded, 'İleri', () => p.step(2)),
-          _RoundBtn(Icons.skip_next_rounded, 'Sonraki bölüm', p.skipToNext),
+          _RoundBtn(Icons.fast_forward_rounded, tr('İleri'), () => p.step(2)),
+          _RoundBtn(Icons.skip_next_rounded, tr('Sonraki bölüm'), p.skipToNext),
         ]),
       ]),
     );
@@ -118,19 +119,19 @@ class _PodcastScreenState extends State<PodcastScreen> {
         icon: Icons.speed_rounded,
         label: '${_speedText(lib.speed)}x',
         onTap: () async {
-          final v = await _pick<double>(context, 'Dinleme hızı', {for (final s in const [.75, 1.0, 1.25, 1.5, 1.75, 2.0]) s: '${_speedText(s)}x'}, lib.speed);
+          final v = await _pick<double>(context, tr('Dinleme hızı'), {for (final s in const [.75, 1.0, 1.25, 1.5, 1.75, 2.0]) s: '${_speedText(s)}x'}, lib.speed);
           if (v != null) p.setSpeed(v);
         },
       ),
       _Chip(
         icon: Icons.bedtime_outlined,
         label: p.sleepAtChapterEnd
-            ? 'Bölüm sonunda'
+            ? tr('Bölüm sonunda')
             : p.sleepAt == null
-                ? 'Uyku zamanlayıcı'
-                : '${p.sleepAt!.difference(DateTime.now()).inMinutes + 1} dk sonra',
+                ? tr('Uyku zamanlayıcı')
+                : tr('{0} dk sonra', [p.sleepAt!.difference(DateTime.now()).inMinutes + 1]),
         onTap: () async {
-          final v = await _pick<int>(context, 'Uyku zamanlayıcı', const {0: 'Kapalı', -1: 'Bu bölüm bitince', 10: '10 dakika', 15: '15 dakika', 30: '30 dakika', 45: '45 dakika', 60: '1 saat'}, null);
+          final v = await _pick<int>(context, tr('Uyku zamanlayıcı'), {0: tr('Kapalı'), -1: tr('Bu bölüm bitince'), 10: tr('10 dakika'), 15: tr('15 dakika'), 30: tr('30 dakika'), 45: tr('45 dakika'), 60: tr('1 saat')}, null);
           if (v == null) return;
           if (v == 0) {
             p.cancelSleep();
@@ -143,7 +144,7 @@ class _PodcastScreenState extends State<PodcastScreen> {
       ),
       _Chip(
         icon: lib.twoVoices ? Icons.record_voice_over_rounded : Icons.person_outline_rounded,
-        label: lib.twoVoices ? 'İki sesli' : 'Tek ses',
+        label: lib.twoVoices ? tr('İki sesli') : tr('Tek ses'),
         onTap: () {
           lib.setTwoVoices(!lib.twoVoices);
           setState(() {});
@@ -151,13 +152,13 @@ class _PodcastScreenState extends State<PodcastScreen> {
       ),
       _Chip(
         icon: Icons.ios_share_rounded,
-        label: 'Metni paylaş',
+        label: tr('Metni paylaş'),
         onTap: () => SharePlus.instance.share(ShareParams(text: e.transcript, subject: e.title)),
       ),
     ]);
 
     final chapters = Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      const SectionTitle('Bölümler'),
+      SectionTitle(tr('Bölümler')),
       for (var i = 0; i < e.chapters.length; i++)
         Padding(
           padding: const EdgeInsets.only(bottom: 6),
@@ -182,8 +183,7 @@ class _PodcastScreenState extends State<PodcastScreen> {
     ]);
 
     final tip = Text(
-      'Ekranı kapatabilir, başka uygulamaya geçebilirsin; dinleme sürer. Kulaklıktaki düğmeyle durdurup devam ettirebilirsin. '
-      'Kaldığın yer kaydedilir.',
+      tr('Ekranı kapatabilir, başka uygulamaya geçebilirsin; dinleme sürer. Kulaklıktaki düğmeyle durdurup devam ettirebilirsin. Kaldığın yer kaydedilir.'),
       textAlign: TextAlign.center,
       style: TextStyle(color: c.mute, fontSize: 12.5, height: 1.4),
     );

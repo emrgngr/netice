@@ -7,6 +7,7 @@ import 'package:flutter/foundation.dart';
 import 'package:path_provider/path_provider.dart';
 
 import 'podcast.dart';
+import '../l10n/l10n.dart';
 
 /// Kütüphaneye eklenen ders notu.
 class LibraryNote {
@@ -111,7 +112,7 @@ class Library extends ChangeNotifier {
       '$prefix${DateTime.now().microsecondsSinceEpoch.toRadixString(36)}${math.Random().nextInt(1 << 16).toRadixString(36)}';
 
   LibraryNote addNote(String title, String body, {String file = ''}) {
-    final n = LibraryNote(id: newId('n'), title: title.trim().isEmpty ? 'Adsız not' : title.trim(), body: body.trim(), file: file, created: DateTime.now());
+    final n = LibraryNote(id: newId('n'), title: title.trim().isEmpty ? tr('Adsız not') : title.trim(), body: body.trim(), file: file, created: DateTime.now());
     notes.insert(0, n);
     _changed();
     return n;

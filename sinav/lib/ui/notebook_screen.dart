@@ -9,6 +9,7 @@ import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Yanlış defteri: yanlış yapılan sorular burada toplanır. İki kez doğru
 /// çözülen soru defterden kendiliğinden çıkar. "Tekrar et" kartları da burada.
@@ -28,7 +29,7 @@ class NotebookScreen extends StatelessWidget {
 
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.notebook),
-      appBar: AppBar(title: const Text('Defter')),
+      appBar: AppBar(title: Text(tr('Defter'))),
       body: PageBody(children: [
         Row(children: [
           Expanded(
@@ -36,41 +37,41 @@ class NotebookScreen extends StatelessWidget {
               onTap: wrong.isEmpty
                   ? null
                   : () => Navigator.of(context).push(MaterialPageRoute(
-                        builder: (_) => QuizScreen(title: 'Yanlışlarımı tekrar et', examId: p.activeExam, questions: [...wrong]..shuffle(), mode: QuizMode.practice),
+                        builder: (_) => QuizScreen(title: tr('Yanlışlarımı tekrar et'), examId: p.activeExam, questions: [...wrong]..shuffle(), mode: QuizMode.practice),
                       )),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Icon(Icons.sticky_note_2_outlined, color: c.accInk),
                 const SizedBox(height: 10),
                 Text('${wrong.length}', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w800, color: c.ink)),
-                Text('yanlış soru', style: TextStyle(color: c.sub, fontWeight: FontWeight.w600)),
+                Text(tr('yanlış soru'), style: TextStyle(color: c.sub, fontWeight: FontWeight.w600)),
                 const SizedBox(height: 10),
-                Text(wrong.isEmpty ? 'Defter boş' : 'Tekrar et →', style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800)),
+                Text(wrong.isEmpty ? tr('Defter boş') : tr('Tekrar et →'), style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800)),
               ]),
             ),
           ),
           const SizedBox(width: 12),
           Expanded(
             child: SCard(
-              onTap: haps.isEmpty ? null : () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => HapScreen(title: 'Tekrar kartları', haps: haps))),
+              onTap: haps.isEmpty ? null : () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => HapScreen(title: tr('Tekrar kartları'), haps: haps))),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Icon(Icons.replay_rounded, color: c.em),
                 const SizedBox(height: 10),
                 Text('${haps.length}', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w800, color: c.ink)),
-                Text('tekrar kartı', style: TextStyle(color: c.sub, fontWeight: FontWeight.w600)),
+                Text(tr('tekrar kartı'), style: TextStyle(color: c.sub, fontWeight: FontWeight.w600)),
                 const SizedBox(height: 10),
-                Text(haps.isEmpty ? 'Hepsini biliyorsun' : 'Kartlara bak →', style: TextStyle(color: c.em, fontWeight: FontWeight.w800)),
+                Text(haps.isEmpty ? tr('Hepsini biliyorsun') : tr('Kartlara bak →'), style: TextStyle(color: c.em, fontWeight: FontWeight.w800)),
               ]),
             ),
           ),
         ]),
         if (wrong.isEmpty)
-          const EmptyState(
+          EmptyState(
             icon: Icons.task_alt_rounded,
-            title: 'Yanlış defterin temiz',
-            text: 'Yanlış yaptığın sorular buraya düşer. İki kez doğru çözdüğün soru defterden kendiliğinden çıkar.',
+            title: tr('Yanlış defterin temiz'),
+            text: tr('Yanlış yaptığın sorular buraya düşer. İki kez doğru çözdüğün soru defterden kendiliğinden çıkar.'),
           )
         else ...[
-          const SectionTitle('Sorular'),
+          SectionTitle(tr('Sorular')),
           for (final q in wrong)
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
@@ -83,11 +84,11 @@ class NotebookScreen extends StatelessWidget {
                       const SizedBox(height: 4),
                       Text(q.text, maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, height: 1.35)),
                       const SizedBox(height: 6),
-                      Text('Doğru: ${String.fromCharCode(65 + q.answer)}) ${q.options[q.answer]}', style: TextStyle(color: c.em, fontWeight: FontWeight.w700, fontSize: 13)),
+                      Text(tr('Doğru: {0}) {1}', [String.fromCharCode(65 + q.answer), q.options[q.answer]]), style: TextStyle(color: c.em, fontWeight: FontWeight.w700, fontSize: 13)),
                     ]),
                   ),
                   IconButton(
-                    tooltip: 'Öğrendim, defterden çıkar',
+                    tooltip: tr('Öğrendim, defterden çıkar'),
                     onPressed: () => p.removeFromWrongBook(q.id),
                     icon: Icon(Icons.check_circle_outline_rounded, color: c.em),
                   ),

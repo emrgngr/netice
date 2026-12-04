@@ -9,6 +9,7 @@ import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Denemeler: deneme başlat (süreli), ders testleri, geçmiş ve gelişim.
 class TestsScreen extends StatelessWidget {
@@ -23,21 +24,21 @@ class TestsScreen extends StatelessWidget {
     final history = p.results.where((r) => r.examId == exam.id).toList().reversed.toList();
     final full = history.where((r) => r.full).toList();
     return Scaffold(
-      appBar: AppBar(title: const Text('Deneme')),
+      appBar: AppBar(title: Text(tr('Deneme'))),
       body: all.isEmpty
-          ? EmptyState(icon: Icons.timer_outlined, title: 'Denemeler yakında', text: '${exam.name} denemeleri hazırlanıyor.')
+          ? EmptyState(icon: Icons.timer_outlined, title: tr('Denemeler yakında'), text: tr('{0} denemeleri hazırlanıyor.', [exam.name]))
           : PageBody(children: [
               SCard(
                 gradient: heroGradient(c),
                 radius: 26,
                 padding: const EdgeInsets.all(20),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text('KARMA DENEME', style: TextStyle(color: Colors.white.withValues(alpha: .75), fontWeight: FontWeight.w800, letterSpacing: 1.2, fontSize: 12.5)),
+                  Text(tr('KARMA DENEME'), style: TextStyle(color: Colors.white.withValues(alpha: .75), fontWeight: FontWeight.w800, letterSpacing: 1.2, fontSize: 12.5)),
                   const SizedBox(height: 8),
-                  Text('${all.length} soru · ${math.max(5, (exam.minutes * all.length / exam.questionCount).round())} dakika',
+                  Text(tr('{0} soru · {1} dakika', [all.length, math.max(5, (exam.minutes * all.length / exam.questionCount).round())]),
                       style: const TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w800)),
                   const SizedBox(height: 6),
-                  Text('Gerçek sınavdaki soru başına süreyle. Cevaplar sonda görünür, net otomatik hesaplanır.',
+                  Text(tr('Gerçek sınavdaki soru başına süreyle. Cevaplar sonda görünür, net otomatik hesaplanır.'),
                       style: TextStyle(color: Colors.white.withValues(alpha: .85), height: 1.4)),
                   const SizedBox(height: 16),
                   FilledButton.icon(
@@ -45,7 +46,7 @@ class TestsScreen extends StatelessWidget {
                       final qs = [...all]..shuffle();
                       Navigator.of(context).push(MaterialPageRoute(
                         builder: (_) => QuizScreen(
-                          title: '${exam.name} karma deneme',
+                          title: tr('{0} karma deneme', [exam.name]),
                           examId: exam.id,
                           questions: qs,
                           mode: QuizMode.exam,
@@ -54,11 +55,11 @@ class TestsScreen extends StatelessWidget {
                       ));
                     },
                     icon: const Icon(Icons.play_arrow_rounded),
-                    label: const Text('Denemeyi başlat'),
+                    label: Text(tr('Denemeyi başlat')),
                   ),
                 ]),
               ),
-              const SectionTitle('Ders testleri'),
+              SectionTitle(tr('Ders testleri')),
               for (final s in Content.subjectsOf(exam.id))
                 Padding(
                   padding: const EdgeInsets.only(bottom: 8),
@@ -66,7 +67,7 @@ class TestsScreen extends StatelessWidget {
                     padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
                     onTap: () => Navigator.of(context).push(MaterialPageRoute(
                       builder: (_) => QuizScreen(
-                        title: '${s.name} testi',
+                        title: tr('{0} testi', [s.name]),
                         examId: exam.id,
                         questions: [for (final t in s.topics) ...t.questions],
                         mode: QuizMode.practice,
@@ -76,7 +77,7 @@ class TestsScreen extends StatelessWidget {
                       Container(width: 10, height: 36, decoration: BoxDecoration(color: Color(s.color), borderRadius: BorderRadius.circular(6))),
                       const SizedBox(width: 12),
                       Expanded(child: Text(s.name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
-                      Text('${s.topics.fold<int>(0, (a, t) => a + t.questions.length)} soru', style: TextStyle(color: c.sub)),
+                      Text(tr('{0} soru', [s.topics.fold<int>(0, (a, t) => a + t.questions.length)]), style: TextStyle(color: c.sub)),
                       const SizedBox(width: 6),
                       Icon(Icons.chevron_right_rounded, color: c.mute),
                     ]),
@@ -84,12 +85,12 @@ class TestsScreen extends StatelessWidget {
                 ),
               const AdSlot.card(AdPage.tests, padding: EdgeInsets.only(top: 10)),
               if (full.length >= 2) ...[
-                const SectionTitle('Gelişim'),
+                SectionTitle(tr('Gelişim')),
                 SCard(child: SizedBox(height: 140, child: _Trend(values: [for (final r in full.reversed.take(10).toList().reversed) r.percent]))),
               ],
-              SectionTitle('Geçmiş', action: history.isEmpty ? null : '${history.length} test'),
+              SectionTitle(tr('Geçmiş'), action: history.isEmpty ? null : tr('{0} test', [history.length])),
               if (history.isEmpty)
-                Text('Henüz test çözmedin. İlk denemen burada görünecek.', style: TextStyle(color: c.sub))
+                Text(tr('Henüz test çözmedin. İlk denemen burada görünecek.'), style: TextStyle(color: c.sub))
               else
                 for (final r in history.take(20))
                   Padding(
@@ -105,7 +106,7 @@ class TestsScreen extends StatelessWidget {
                             Text('${fmtDate(r.date)} · ${r.correct} D ${r.wrong} Y ${r.empty} B', style: TextStyle(fontSize: 12.5, color: c.sub)),
                           ]),
                         ),
-                        Text('${fmtNet(r.net)} net', style: TextStyle(fontWeight: FontWeight.w800, color: c.em)),
+                        Text(tr('{0} net', [fmtNet(r.net)]), style: TextStyle(fontWeight: FontWeight.w800, color: c.em)),
                       ]),
                     ),
                   ),

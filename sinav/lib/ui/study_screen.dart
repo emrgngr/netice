@@ -9,6 +9,7 @@ import 'scope.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Konu haritası: ders › konu. Okunan konular yeşil onaylı, çözülen soruların
 /// başarısı konu kartında görünür.
@@ -23,10 +24,10 @@ class StudyScreen extends StatelessWidget {
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.study),
       appBar: AppBar(
-        title: const Text('Çalış'),
+        title: Text(tr('Çalış')),
         actions: [
           IconButton(
-            tooltip: 'Kütüphane ve podcast',
+            tooltip: tr('Kütüphane ve podcast'),
             onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const LibraryScreen())),
             icon: const Icon(Icons.headphones_rounded),
           ),
@@ -37,9 +38,9 @@ class StudyScreen extends StatelessWidget {
       body: subjects.isEmpty
           ? EmptyState(
               icon: Icons.hourglass_top_rounded,
-              title: 'İçerik yakında',
-              text: '${p.exam.name} için konu özetleri ve sorular hazırlanıyor. Şimdilik KPSS GY-GK ve YDS içerikleri hazır.',
-              action: FilledButton(onPressed: () => ExamPicker.open(context), child: const Text('Başka sınav seç')),
+              title: tr('İçerik yakında'),
+              text: tr('{0} için konu özetleri ve sorular hazırlanıyor. Şimdilik KPSS GY-GK ve YDS içerikleri hazır.', [p.exam.name]),
+              action: FilledButton(onPressed: () => ExamPicker.open(context), child: Text(tr('Başka sınav seç'))),
             )
           : PageBody(children: [
               const _PodcastBanner(),
@@ -51,7 +52,7 @@ class StudyScreen extends StatelessWidget {
                 ],
               ],
               const SizedBox(height: 8),
-              Text('Yeni konular içerik güncellemeleriyle eklenir.', textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
+              Text(tr('Yeni konular içerik güncellemeleriyle eklenir.'), textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
             ]),
     );
   }
@@ -83,7 +84,7 @@ class _TopicCard extends StatelessWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(t.title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15.5)),
             const SizedBox(height: 4),
-            Text('${t.minutes} dk okuma · ${t.haps.length} hap bilgi · ${t.questions.length} soru', style: TextStyle(fontSize: 12.5, color: c.sub)),
+            Text(tr('{0} dk okuma · {1} hap bilgi · {2} soru', [t.minutes, t.haps.length, t.questions.length]), style: TextStyle(fontSize: 12.5, color: c.sub)),
           ]),
         ),
         if (rate != null)
@@ -112,9 +113,9 @@ class _PodcastBanner extends StatelessWidget {
           const SizedBox(width: 14),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('Kütüphane ve podcast', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15.5)),
+              Text(tr('Kütüphane ve podcast'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15.5)),
               const SizedBox(height: 2),
-              Text('Notlarını ekle, özetini kulaklıkla dinle.', style: TextStyle(color: c.sub, fontSize: 13)),
+              Text(tr('Notlarını ekle, özetini kulaklıkla dinle.'), style: TextStyle(color: c.sub, fontSize: 13)),
             ]),
           ),
           Icon(Icons.chevron_right_rounded, color: c.mute),

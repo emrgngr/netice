@@ -7,6 +7,7 @@ import 'package:flutter_tts/flutter_tts.dart';
 
 import 'library.dart';
 import 'podcast.dart';
+import '../l10n/l10n.dart';
 
 /// Podcast oynatıcı: bölümü cihazın konuşma motoruyla satır satır okur.
 /// İnternet gerekmez. audio_service sayesinde ekran kapalıyken, kilit
@@ -33,10 +34,10 @@ class PodcastPlayer extends BaseAudioHandler {
         try {
           p = await AudioService.init(
             builder: PodcastPlayer._,
-            config: const AudioServiceConfig(
+            config: AudioServiceConfig(
               androidNotificationChannelId: 'com.netice.sinav.podcast',
-              androidNotificationChannelName: 'Podcast',
-              androidNotificationChannelDescription: 'Netice Sınav podcast oynatıcısı',
+              androidNotificationChannelName: tr('Podcast'),
+              androidNotificationChannelDescription: tr('Netice Sınav podcast oynatıcısı'),
               androidNotificationOngoing: true,
               androidStopForegroundOnPause: true,
               fastForwardInterval: Duration(seconds: 15),
@@ -102,8 +103,7 @@ class PodcastPlayer extends BaseAudioHandler {
       }
       final ok = await _tts.isLanguageAvailable('tr-TR');
       if (ok == false) {
-        problem = 'Cihazında Türkçe konuşma sesi yüklü değil. Telefon ayarlarında '
-            '"Metin okuma" ya da "Konuşulan içerik" bölümünden Türkçe sesi indirebilirsin.';
+        problem = tr('Cihazında Türkçe konuşma sesi yüklü değil. Telefon ayarlarında "Metin okuma" ya da "Konuşulan içerik" bölümünden Türkçe sesi indirebilirsin.');
       }
       await _tts.setLanguage('tr-TR');
       await _tts.setVolume(1.0);
@@ -126,7 +126,7 @@ class PodcastPlayer extends BaseAudioHandler {
       mediaItem.add(MediaItem(
         id: e.id,
         title: e.title,
-        album: 'Netice Sınav podcast',
+        album: tr('Netice Sınav podcast'),
         artist: 'Netice Sınav',
         duration: e.estimate,
       ));

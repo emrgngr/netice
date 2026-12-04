@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'scope.dart';
 import 'theme.dart';
+import '../l10n/l10n.dart';
 
 /// Yeni kazanılan rozeti kısa bir kartla kutlar.
 class BadgeToastHost extends StatefulWidget {
@@ -34,7 +35,7 @@ class _BadgeToastHostState extends State<BadgeToastHost> {
           const SizedBox(width: 12),
           Expanded(
             child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('Yeni rozet: ${b.title}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
+              Text(tr('Yeni rozet: {0}', [b.title]), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
               Text(b.detail, style: TextStyle(color: Colors.white.withValues(alpha: .8), fontSize: 12.5)),
             ]),
           ),

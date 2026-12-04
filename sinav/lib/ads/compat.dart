@@ -6,6 +6,8 @@ import 'package:material_ui/material_ui.dart';
 
 import 'ads.dart';
 
+export '../l10n/l10n.dart';
+
 class NColors {
   static const ink = Color(0xFF0F1B3D); // derin lacivert-mürekkep
   static const emerald = Color(0xFF10B981); // tek vurgu: doğru, onay
@@ -159,44 +161,6 @@ class _GlyphPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_GlyphPainter old) => old.n != n;
-}
-
-/// Netice Sınav şimdilik Türkçe; çeviri altyapısı gelince buraya bağlanır.
-class L10n {
-  static String code = 'tr';
-}
-
-String tr(String source, [List<Object?> args = const []]) {
-  var s = source;
-  for (var i = 0; i < args.length; i++) {
-    s = s.replaceAll('{$i}', '${args[i]}');
-  }
-  return s;
-}
-
-class AppLanguage {
-  final String code;
-  final String name;
-  final String flag;
-  const AppLanguage(this.code, this.name, this.flag);
-
-  static const all = [
-    AppLanguage('tr', 'Türkçe', '🇹🇷'),
-    AppLanguage('en', 'English', '🇬🇧'),
-    AppLanguage('az', 'Azərbaycan', '🇦🇿'),
-    AppLanguage('de', 'Deutsch', '🇩🇪'),
-    AppLanguage('ar', 'العربية', '🇸🇦'),
-    AppLanguage('es', 'Español', '🇪🇸'),
-    AppLanguage('ru', 'Русский', '🇷🇺'),
-    AppLanguage('it', 'Italiano', '🇮🇹'),
-    AppLanguage('fr', 'Français', '🇫🇷'),
-    AppLanguage('zh', '中文', '🇨🇳'),
-    AppLanguage('ja', '日本語', '🇯🇵'),
-    AppLanguage('pt', 'Português (Brasil)', '🇧🇷'),
-    AppLanguage('hi', 'हिन्दी', '🇮🇳'),
-    AppLanguage('id', 'Bahasa Indonesia', '🇮🇩'),
-    AppLanguage('ko', '한국어', '🇰🇷'),
-  ];
 }
 
 void toast(BuildContext context, String msg) {

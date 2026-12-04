@@ -12,6 +12,7 @@ import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// 5 dakikalık günlük paket: 1 hap bilgi + 3 soru + 1 tekrar.
 /// Her gün aynı paket gelir (tarihe göre seçilir), ertesi gün yenisi.
@@ -52,25 +53,25 @@ class _DailyPackScreenState extends State<DailyPackScreen> {
     final c = context.c;
     final (hap, qs, review) = pack;
     final steps = [
-      ('1 hap bilgi', Icons.medication_outlined, hap == null ? 'Yok' : hap.front),
-      ('3 soru', Icons.quiz_outlined, '${qs.length} soru, anında çözüm'),
-      ('1 tekrar', Icons.replay_rounded, review == null ? 'Tekrar edilecek soru yok' : 'Yanlış defterinden ya da yeni bir soru'),
+      (tr('1 hap bilgi'), Icons.medication_outlined, hap == null ? tr('Yok') : hap.front),
+      (tr('3 soru'), Icons.quiz_outlined, tr('{0} soru, anında çözüm', [qs.length])),
+      (tr('1 tekrar'), Icons.replay_rounded, review == null ? tr('Tekrar edilecek soru yok') : tr('Yanlış defterinden ya da yeni bir soru')),
     ];
 
     Future<void> run() async {
       final nav = Navigator.of(context);
       if (step == 0 && hap != null) {
-        await nav.push(MaterialPageRoute(builder: (_) => HapScreen(title: 'Günlük paket · hap bilgi', haps: [hap])));
+        await nav.push(MaterialPageRoute(builder: (_) => HapScreen(title: tr('Günlük paket · hap bilgi'), haps: [hap])));
         setState(() => step = 1);
       } else if (step <= 1) {
         await nav.push(MaterialPageRoute(
-          builder: (_) => QuizScreen(title: 'Günlük paket · 3 soru', examId: p.activeExam, questions: qs, mode: QuizMode.practice, showResult: false),
+          builder: (_) => QuizScreen(title: tr('Günlük paket · 3 soru'), examId: p.activeExam, questions: qs, mode: QuizMode.practice, showResult: false),
         ));
         setState(() => step = 2);
       } else if (step == 2) {
         if (review != null) {
           await nav.push(MaterialPageRoute(
-            builder: (_) => QuizScreen(title: 'Günlük paket · tekrar', examId: p.activeExam, questions: [review], mode: QuizMode.practice, showResult: false),
+            builder: (_) => QuizScreen(title: tr('Günlük paket · tekrar'), examId: p.activeExam, questions: [review], mode: QuizMode.practice, showResult: false),
           ));
         }
         p.finishDailyPack();
@@ -81,11 +82,11 @@ class _DailyPackScreenState extends State<DailyPackScreen> {
     }
 
     return Scaffold(
-      appBar: AppBar(title: const Text('5 dakikalık paket')),
+      appBar: AppBar(title: Text(tr('5 dakikalık paket'))),
       body: PageBody(max: 560, children: [
-        Text(step == 3 ? 'Bugünkü paket bitti 🎉' : 'Bugünün paketi', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
+        Text(step == 3 ? tr('Bugünkü paket bitti 🎉') : tr('Bugünün paketi'), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
         const SizedBox(height: 6),
-        Text(step == 3 ? 'Serin bugün de sürdü. Yarın yeni paket seni bekliyor.' : 'Toplam yaklaşık 5 dakika. Adımları sırayla tamamla.',
+        Text(step == 3 ? tr('Serin bugün de sürdü. Yarın yeni paket seni bekliyor.') : tr('Toplam yaklaşık 5 dakika. Adımları sırayla tamamla.'),
             style: TextStyle(color: c.sub)),
         const SizedBox(height: 18),
         for (var k = 0; k < steps.length; k++) ...[
@@ -112,9 +113,9 @@ class _DailyPackScreenState extends State<DailyPackScreen> {
         ],
         const SizedBox(height: 8),
         if (step < 3)
-          FilledButton.icon(onPressed: run, icon: const Icon(Icons.play_arrow_rounded), label: Text(step == 0 ? 'Başla' : 'Sonraki adım'))
+          FilledButton.icon(onPressed: run, icon: const Icon(Icons.play_arrow_rounded), label: Text(step == 0 ? tr('Başla') : tr('Sonraki adım')))
         else
-          FilledButton(onPressed: () => Navigator.of(context).pop(), child: const Text('Ana sayfaya dön')),
+          FilledButton(onPressed: () => Navigator.of(context).pop(), child: Text(tr('Ana sayfaya dön'))),
         if (step == 3) const AdSlot.card(AdPage.dailyPack, padding: EdgeInsets.only(top: 18)),
       ]),
     );

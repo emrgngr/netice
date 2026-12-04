@@ -12,6 +12,7 @@ import 'report.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 enum QuizMode {
   /// Konu testi: her sorudan sonra doğru cevap ve açıklama görünür.
@@ -97,11 +98,11 @@ class _QuizScreenState extends State<QuizScreen> {
       final ok = await showDialog<bool>(
         context: context,
         builder: (ctx) => AlertDialog(
-          title: const Text('Testi bitir'),
-          content: Text('$empty soru boş. Yine de bitirmek istiyor musun?'),
+          title: Text(tr('Testi bitir')),
+          content: Text(tr('{0} soru boş. Yine de bitirmek istiyor musun?', [empty])),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Devam et')),
-            FilledButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Bitir')),
+            TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('Devam et'))),
+            FilledButton(onPressed: () => Navigator.pop(ctx, true), child: Text(tr('Bitir'))),
           ],
         ),
       );
@@ -121,7 +122,7 @@ class _QuizScreenState extends State<QuizScreen> {
       final q = widget.questions[k];
       final a = answers[k];
       final t = Content.topicOfQuestion(q.id);
-      final s = t == null ? 'Diğer' : (Content.subjectOfTopic(t.id)?.name ?? 'Diğer');
+      final s = t == null ? tr('Diğer') : (Content.subjectOfTopic(t.id)?.name ?? tr('Diğer'));
       final row = bySubject.putIfAbsent(s, () => [0, 0, 0]);
       if (a == null) {
         row[2]++;
@@ -178,7 +179,7 @@ class _QuizScreenState extends State<QuizScreen> {
                 fg: left != null && left < 60 ? c.bad : null),
           ),
           IconButton(
-            tooltip: 'Hatalı soru bildir',
+            tooltip: tr('Hatalı soru bildir'),
             onPressed: () => ReportSheet.open(context, q),
             icon: const Icon(Icons.flag_outlined),
           ),
@@ -228,7 +229,7 @@ class _QuizScreenState extends State<QuizScreen> {
             ),
             Expanded(
               child: ListView(padding: const EdgeInsets.fromLTRB(16, 12, 16, 16), children: [
-                Text('Soru ${i + 1}', style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800)),
+                Text(tr('Soru {0}', [i + 1]), style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800)),
                 const SizedBox(height: 8),
                 Text(q.text, style: TextStyle(fontSize: 17, height: 1.5, fontWeight: FontWeight.w600, color: c.ink)),
                 const SizedBox(height: 18),
@@ -261,15 +262,15 @@ class _QuizScreenState extends State<QuizScreen> {
                   const SizedBox(width: 10),
                   Expanded(
                     child: i == n - 1
-                        ? FilledButton(onPressed: _confirmFinish, child: Text(practice ? 'Bitir' : 'Testi bitir'))
+                        ? FilledButton(onPressed: _confirmFinish, child: Text(practice ? tr('Bitir') : tr('Testi bitir')))
                         : FilledButton(
                             onPressed: () => setState(() => i++),
-                            child: Text(practice && !shown ? 'Boş geç' : 'Sonraki'),
+                            child: Text(practice && !shown ? tr('Boş geç') : tr('Sonraki')),
                           ),
                   ),
                   if (!practice && i < n - 1) ...[
                     const SizedBox(width: 10),
-                    OutlinedButton(onPressed: _confirmFinish, child: const Text('Bitir')),
+                    OutlinedButton(onPressed: _confirmFinish, child: Text(tr('Bitir'))),
                   ],
                 ]),
               ),
@@ -350,13 +351,13 @@ class _Explanation extends StatelessWidget {
         Row(children: [
           Icon(ok ? Icons.check_circle_rounded : Icons.info_outline_rounded, color: ok ? c.em : c.accInk, size: 20),
           const SizedBox(width: 6),
-          Text(ok ? 'Doğru!' : 'Doğru cevap: ${String.fromCharCode(65 + q.answer)}', style: TextStyle(fontWeight: FontWeight.w800, color: ok ? c.em : c.accInk)),
+          Text(ok ? tr('Doğru!') : tr('Doğru cevap: {0}', [String.fromCharCode(65 + q.answer)]), style: TextStyle(fontWeight: FontWeight.w800, color: ok ? c.em : c.accInk)),
         ]),
         const SizedBox(height: 6),
         Text(q.explanation, style: TextStyle(height: 1.45, color: c.ink)),
         if (!ok) ...[
           const SizedBox(height: 6),
-          Text('Bu soru yanlış defterine eklendi.', style: TextStyle(fontSize: 12.5, color: c.sub, fontWeight: FontWeight.w600)),
+          Text(tr('Bu soru yanlış defterine eklendi.'), style: TextStyle(fontSize: 12.5, color: c.sub, fontWeight: FontWeight.w600)),
         ],
       ]),
     );
@@ -378,7 +379,7 @@ class ResultScreen extends StatelessWidget {
     final target = p.targets[r.examId];
     final penalty = wrongPenalty(r.examId);
     return Scaffold(
-      appBar: AppBar(title: const Text('Sonuç')),
+      appBar: AppBar(title: Text(tr('Sonuç'))),
       body: PageBody(children: [
         SCard(
           gradient: heroGradient(c),
@@ -400,12 +401,12 @@ class ResultScreen extends StatelessWidget {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(r.title, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: Colors.white.withValues(alpha: .8), fontWeight: FontWeight.w700)),
                 const SizedBox(height: 6),
-                Text('%${r.percent.round()} başarı', style: const TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w800)),
+                Text(tr('%{0} başarı', [r.percent.round()]), style: const TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w800)),
                 const SizedBox(height: 4),
-                Text('Süre ${fmtDuration(r.seconds)}', style: TextStyle(color: Colors.white.withValues(alpha: .75))),
+                Text(tr('Süre {0}', [fmtDuration(r.seconds)]), style: TextStyle(color: Colors.white.withValues(alpha: .75))),
                 if (target != null && r.full) ...[
                   const SizedBox(height: 8),
-                  Text(r.percent >= target ? 'Hedefini yakaladın 🎯' : 'Hedefe ${(target - r.percent).round()} puan',
+                  Text(r.percent >= target ? tr('Hedefini yakaladın 🎯') : tr('Hedefe {0} puan', [(target - r.percent).round()]),
                       style: TextStyle(color: c.acc2, fontWeight: FontWeight.w800)),
                 ],
               ]),
@@ -414,18 +415,18 @@ class ResultScreen extends StatelessWidget {
         ),
         const SizedBox(height: 14),
         Row(children: [
-          Expanded(child: _Stat('Doğru', '${r.correct}', c.em)),
+          Expanded(child: _Stat(tr('Doğru'), '${r.correct}', c.em)),
           const SizedBox(width: 10),
-          Expanded(child: _Stat('Yanlış', '${r.wrong}', c.bad)),
+          Expanded(child: _Stat(tr('Yanlış'), '${r.wrong}', c.bad)),
           const SizedBox(width: 10),
-          Expanded(child: _Stat('Boş', '${r.empty}', c.mute)),
+          Expanded(child: _Stat(tr('Boş'), '${r.empty}', c.mute)),
         ]),
         const SizedBox(height: 8),
-        Text(penalty == 0 ? 'Bu sınavda yanlışlar doğruları götürmez.' : '$penalty yanlış 1 doğruyu götürür.',
+        Text(penalty == 0 ? tr('Bu sınavda yanlışlar doğruları götürmez.') : tr('{0} yanlış 1 doğruyu götürür.', [penalty]),
             textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
         const AdSlot.card(AdPage.result, padding: EdgeInsets.only(top: 10)),
         if (r.bySubject.length > 1) ...[
-          const SectionTitle('Ders ders'),
+          SectionTitle(tr('Ders ders')),
           for (final e in r.bySubject.entries)
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
@@ -435,7 +436,7 @@ class ResultScreen extends StatelessWidget {
                   Expanded(child: Text(e.key, style: TextStyle(fontWeight: FontWeight.w700, color: c.ink))),
                   Text('${e.value[0]} D · ${e.value[1]} Y · ${e.value[2]} B', style: TextStyle(color: c.sub, fontWeight: FontWeight.w600)),
                   const SizedBox(width: 12),
-                  Text('${fmtNet(netOf(r.examId, e.value[0], e.value[1]))} net', style: TextStyle(fontWeight: FontWeight.w800, color: c.accInk)),
+                  Text(tr('{0} net', [fmtNet(netOf(r.examId, e.value[0], e.value[1]))]), style: TextStyle(fontWeight: FontWeight.w800, color: c.accInk)),
                 ]),
               ),
             ),
@@ -445,17 +446,17 @@ class ResultScreen extends StatelessWidget {
           Expanded(
             child: OutlinedButton.icon(
               onPressed: () => SharePlus.instance.share(ShareParams(
-                text: 'Netice Sınav ile ${r.title}: ${fmtNet(r.net)} net, %${r.percent.round()} başarı! '
-                    'Sen de dene: https://www.neticeoptik.com/sinav',
+                text: '${tr('Netice Sınav ile {0}: {1} net, %{2} başarı!', [r.title, fmtNet(r.net), r.percent.round()])} '
+                    '${tr('Sen de dene:')} https://www.neticeoptik.com/sinav',
               )),
               icon: const Icon(Icons.ios_share_rounded),
-              label: const Text('Paylaş'),
+              label: Text(tr('Paylaş')),
             ),
           ),
           const SizedBox(width: 10),
-          Expanded(child: FilledButton(onPressed: () => Navigator.of(context).pop(), child: const Text('Tamam'))),
+          Expanded(child: FilledButton(onPressed: () => Navigator.of(context).pop(), child: Text(tr('Tamam')))),
         ]),
-        const SectionTitle('Çözümler'),
+        SectionTitle(tr('Çözümler')),
         for (var k = 0; k < questions.length; k++) ...[
           _ReviewTile(index: k, q: questions[k], answer: answers[k]),
           const SizedBox(height: 8),
@@ -508,10 +509,10 @@ class _ReviewTile extends StatelessWidget {
           title: Text(q.text, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 14, color: c.ink, fontWeight: FontWeight.w600)),
           subtitle: Text(
             answer == null
-                ? 'Boş · Doğru: ${String.fromCharCode(65 + q.answer)}'
+                ? tr('Boş · Doğru: {0}', [String.fromCharCode(65 + q.answer)])
                 : ok
-                    ? 'Doğru'
-                    : 'Senin: ${String.fromCharCode(65 + answer!)} · Doğru: ${String.fromCharCode(65 + q.answer)}',
+                    ? tr('Doğru')
+                    : tr('Senin: {0} · Doğru: {1}', [String.fromCharCode(65 + answer!), String.fromCharCode(65 + q.answer)]),
             style: TextStyle(color: color, fontWeight: FontWeight.w700, fontSize: 12.5),
           ),
           childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 14),
@@ -524,7 +525,7 @@ class _ReviewTile extends StatelessWidget {
             Text(q.explanation, style: TextStyle(color: c.sub, height: 1.45)),
             Align(
               alignment: Alignment.centerRight,
-              child: TextButton.icon(onPressed: () => ReportSheet.open(context, q), icon: const Icon(Icons.flag_outlined, size: 18), label: const Text('Hatalı soru bildir')),
+              child: TextButton.icon(onPressed: () => ReportSheet.open(context, q), icon: const Icon(Icons.flag_outlined, size: 18), label: Text(tr('Hatalı soru bildir'))),
             ),
           ],
         ),

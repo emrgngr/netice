@@ -4,6 +4,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../ads/ads.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Ana sayfanın altındaki Netice öneri kartı: aynı ailedeki Netice Optik
 /// Okuyucu'yu tanıtır. Reklam yönetimi > Ayarlar > "Netice öneri kartı" ile
@@ -36,16 +37,16 @@ class _PromoCardState extends State<PromoCard> {
               const SizedBox(width: 14),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text('NETİCE AİLESİNDEN', style: TextStyle(color: c.accInk, fontSize: 11, fontWeight: FontWeight.w800, letterSpacing: .8)),
+                  Text(tr('NETİCE AİLESİNDEN'), style: TextStyle(color: c.accInk, fontSize: 11, fontWeight: FontWeight.w800, letterSpacing: .8)),
                   const SizedBox(height: 2),
-                  Text('Netice Optik Okuyucu', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                  Text(tr('Netice Optik Okuyucu'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
                   const SizedBox(height: 2),
-                  Text('Öğretmenine öner: optik formları telefonla saniyede okur, sonucu hemen verir.',
+                  Text(tr('Öğretmenine öner: optik formları telefonla saniyede okur, sonucu hemen verir.'),
                       style: TextStyle(color: c.sub, fontSize: 13, height: 1.35)),
                 ]),
               ),
               IconButton(
-                tooltip: 'Kapat',
+                tooltip: tr('Kapat'),
                 onPressed: () => setState(() => PromoCard._hidden = true),
                 icon: Icon(Icons.close_rounded, color: c.mute, size: 20),
               ),
