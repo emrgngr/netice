@@ -182,10 +182,13 @@ jobs:
           gh release download kilavuz-pdf -D build/site/kilavuz --clobber 2>/dev/null || echo "Henüz kılavuz sürümü yok; bağlantılar GitHub sürümüne gider."
           ls -la build/site/kilavuz
 
+      # Maliyet (2026-12-04): PR önizlemesinde çeviri yapılmaz (yeni cümleler orada Türkçe kalır);
+      # dal birleşince bir kez çevrilir. Model: CEVIRI_MODEL değişkeni (varsayılan Haiku).
       - name: 15 dile çevir (yalnız değişen cümleler çevrilir)
         env:
           GH_TOKEN: ${{ github.token }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ github.event_name != 'pull_request' && secrets.ANTHROPIC_API_KEY || '' }}
+          CEVIRI_MODEL: ${{ vars.CEVIRI_MODEL }}
         run: python3 tool/site/cevir.py web-sitesi build/site
 
       - name: Türkçe bilgisayar videosu (yüksek kaliteli sürüm varsa)
