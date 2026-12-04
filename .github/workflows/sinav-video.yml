@@ -1,0 +1,81 @@
+name: Netice Sınav tanıtım videoları
+
+# 30 sn dikey tanıtım videosu ve bölüm bölüm detaylı video (tool/sinav_video/tanitim.py).
+# Ekranlar uygulamanın gerçek görüntüleri (sinav/tool/ekranlar_test.dart), seslendirme
+# ElevenLabs (tool/video/seslendir.py --sinav, önbellek 'sinav-sesleri' sürümü).
+# Çıktı: iş çıktısı + 'sinav-tanitim' sürümü.
+on:
+  workflow_dispatch:
+    inputs:
+      tur:
+        description: 'Hangi video: hepsi, kisa ya da detay'
+        default: 'hepsi'
+  push:
+    branches: [ilk-surum, 'claude/**']
+    paths: ['tool/sinav_video/**', '.github/workflows/sinav-video.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sinav-video-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: |
+          for i in 1 2 3 4 5; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq -o Acquire::Retries=5 ffmpeg fonts-noto-color-emoji >/dev/null && break
+            sleep $((i*20))
+          done
+      - run: pip install --quiet pillow numpy
+      - name: Uygulama ekranları
+        working-directory: sinav
+        run: |
+          flutter pub get
+          flutter test tool/ekranlar_test.dart
+          ls build/ekranlar | grep -c gece
+      - name: Seslendirme
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+        run: |
+          B=https://d8j0ntlcm91z4.cloudfront.net/user_3HBbhHFwxHnCS5yFDPNhwCMiEXw
+          mkdir -p build/video
+          curl -sSf --retry 3 -o build/video/muzik.mp3 "$B/$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['muzik'])")" || echo "müzik indirilemedi, müziksiz"
+          python3 tool/video/seslendir.py tr --sinav
+      - name: Videolar
+        run: |
+          tur="${{ inputs.tur || 'hepsi' }}"
+          if [ "$tur" != "detay" ]; then python3 tool/sinav_video/tanitim.py kisa; fi
+          if [ "$tur" != "kisa" ]; then python3 tool/sinav_video/tanitim.py detay; fi
+          ls -la build/sinav_video build/sinav_video/bolumler || true
+      - uses: actions/upload-artifact@v5
+        with:
+          name: netice-sinav-tanitim
+          path: |
+            build/sinav_video/*.mp4
+            build/sinav_video/*.txt
+            build/sinav_video/bolumler/*.mp4
+          compression-level: 0
+      - name: Sürüme yükle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view sinav-tanitim >/dev/null 2>&1 || \
+            gh release create sinav-tanitim --title "Netice Sınav tanıtım videoları" \
+              --notes "30 sn dikey tanıtım ve bölüm bölüm detaylı video (tool/sinav_video)." --prerelease --target "${{ github.sha }}"
+          gh release upload sinav-tanitim build/sinav_video/*.mp4 build/sinav_video/*.txt --clobber 2>/dev/null || true
+          if ls build/sinav_video/bolumler/*.mp4 >/dev/null 2>&1; then
+            gh release upload sinav-tanitim build/sinav_video/bolumler/*.mp4 --clobber
+          fi

@@ -7,6 +7,7 @@ import 'exam_picker.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Sınav günü kontrol listesi. Sınav yaklaşınca ana ekranda öne çıkar.
 class ExamDayScreen extends StatelessWidget {
@@ -21,7 +22,7 @@ class ExamDayScreen extends StatelessWidget {
     final days = p.daysLeft(exam.id);
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.examDay),
-      appBar: AppBar(title: const Text('Sınav günü')),
+      appBar: AppBar(title: Text(tr('Sınav günü'))),
       body: PageBody(max: 620, children: [
         SCard(
           gradient: heroGradient(c),
@@ -40,7 +41,7 @@ class ExamDayScreen extends StatelessWidget {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(exam.name, style: TextStyle(color: Colors.white.withValues(alpha: .8), fontWeight: FontWeight.w700)),
                 const SizedBox(height: 4),
-                Text(days == 0 ? 'Sınav bugün, başarılar!' : '$days gün kaldı',
+                Text(days == 0 ? tr('Sınav bugün, başarılar!') : tr('{0} gün kaldı', [days]),
                     style: const TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w800)),
                 const SizedBox(height: 4),
                 InkWell(
@@ -76,7 +77,7 @@ class ExamDayScreen extends StatelessWidget {
             ),
           ),
         const SizedBox(height: 8),
-        Text('Kurallar sınavdan sınava değişir. Son bilgiyi sınavı yapan kurumun (ÖSYM, MEB) sitesinden kontrol et.',
+        Text(tr('Kurallar sınavdan sınava değişir. Son bilgiyi sınavı yapan kurumun (ÖSYM, MEB) sitesinden kontrol et.'),
             textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
       ]),
     );

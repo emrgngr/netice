@@ -36,6 +36,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/brand/
+    - assets/l10n/
   fonts:
     - family: PlusJakartaSans
       fonts:

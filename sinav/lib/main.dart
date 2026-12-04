@@ -4,15 +4,18 @@ import 'ads/ad_admin.dart';
 import 'ads/ads.dart';
 import 'core/library.dart';
 import 'core/progress.dart';
+import 'l10n/l10n.dart';
 import 'ui/onboarding_screen.dart';
 import 'ui/scope.dart';
 import 'ui/shell.dart';
 import 'ui/theme.dart';
 
-void main() {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final p = Progress.instance;
-  p.load();
+  await p.load();
+  // Arayüz dili: kullanıcının seçtiği ya da cihazın dili (ders içerikleri Türkçe kalır).
+  await L10n.use(p.language);
   // Kütüphane: notlar, podcastler ve kalınan yerler.
   Library.instance.load();
   // Reklamlar (Netice'deki sistemin aynısı, ayrı liste): yönetici ayarları ve yayın listesi.
@@ -32,7 +35,12 @@ class SinavApp extends StatelessWidget {
       child: ListenableBuilder(
         listenable: progress,
         builder: (context, _) => MaterialApp(
+          // Dil değişince tüm ekranlar yeni dille yeniden kurulur.
+          key: ValueKey(L10n.code),
           title: 'Netice Sınav',
+          locale: L10n.locale,
+          supportedLocales: [for (final l in AppLanguage.all) Locale(l.code)],
+          localizationsDelegates: GlobalMaterialLocalizations.delegates,
           debugShowCheckedModeBanner: false,
           theme: buildTheme(SinavColors.day),
           darkTheme: buildTheme(SinavColors.night),

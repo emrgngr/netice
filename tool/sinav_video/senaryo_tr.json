@@ -1,0 +1,734 @@
+{
+ "_not": "Netice Sınav tanıtım videoları (tool/sinav_video/tanitim.py). 'kisa' 30 saniyelik dikey (9:16) sosyal medya videosu; 'bolumler' bölüm bölüm detaylı yatay (16:9) video. Kutular uygulamanın 390x844 (telefon) ya da 1366x820 (bilgisayar) mantıksal ekran noktalarıdır. 'kelime' işaretin anlatımdaki hangi sözcükte çıkacağını söyler. Ekranlar: cd sinav && flutter test tool/ekranlar_test.dart (build/ekranlar/*_gece.png).",
+ "kisa": [
+  {
+   "id": "k_kanca",
+   "tur": "ekran",
+   "ekran": "tel_00_ilk_acilis",
+   "manset": "TEK UYGULAMA.\nTÜM SINAVLAR.",
+   "metin": "KPSS, YKS, YDS... Sınava hazırlığın artık tek uygulamada: Netice Sınav.",
+   "isaretler": [
+    {
+     "kutu": [
+      18,
+      344,
+      372,
+      570
+     ],
+     "kelime": "tek",
+     "yazi": "Hepsi bir arada"
+    }
+   ]
+  },
+  {
+   "id": "k_ozet",
+   "tur": "ekran",
+   "ekran": "tel_03_konu_ozeti",
+   "ekran2": "tel_04_hap_bilgi",
+   "manset": "5 DAKİKADA\nKONU TEKRARI",
+   "metin": "Beş dakikalık özetler ve sınavda çıkan hap bilgilerle hızlı tekrar.",
+   "isaretler": [
+    {
+     "kutu": [
+      14,
+      124,
+      330,
+      156
+     ],
+     "kelime": "Beş",
+     "yazi": "5 dk okuma"
+    },
+    {
+     "kutu": [
+      18,
+      140,
+      370,
+      738
+     ],
+     "kelime": "hap",
+     "yazi": "Sınavda çıkar!",
+     "ekran2": true
+    }
+   ]
+  },
+  {
+   "id": "k_deneme",
+   "tur": "ekran",
+   "ekran": "tel_06_sonuc",
+   "manset": "NETİN\nANINDA HAZIR",
+   "metin": "Denemeni çöz; netin anında çıksın, yanlışların deftere düşsün.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      88,
+      372,
+      302
+     ],
+     "kelime": "netin",
+     "yazi": "Net ve başarı"
+    },
+    {
+     "kutu": [
+      16,
+      272,
+      372,
+      358
+     ],
+     "kelime": "yanlışların",
+     "yazi": "Deftere düşer"
+    }
+   ]
+  },
+  {
+   "id": "k_podcast",
+   "tur": "ekran",
+   "ekran": "tel_31_podcast_oynatici",
+   "manset": "NOTUNU\nPODCASTE ÇEVİR",
+   "metin": "Notlarını podcaste çevir, kulaklıkla her yerde dinle.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      92,
+      372,
+      430
+     ],
+     "kelime": "kulaklıkla",
+     "yazi": "Kulaklıkla dinle"
+    }
+   ]
+  },
+  {
+   "id": "k_duello",
+   "tur": "ekran",
+   "ekran": "tel_11_duello",
+   "manset": "ARKADAŞINA\nDÜELLO AT",
+   "metin": "Arkadaşına düello at, serini koru.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      92,
+      372,
+      274
+     ],
+     "kelime": "düello",
+     "yazi": "10 soru, kim kazanır?"
+    }
+   ]
+  },
+  {
+   "id": "k_kapanis",
+   "tur": "kapanis",
+   "metin": "Hesap gerekmez. Netice Sınav'ı hemen ücretsiz indir."
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "giris",
+   "baslik": "Netice Sınav nedir?",
+   "sahneler": [
+    {
+     "id": "d_kapak",
+     "tur": "kapak",
+     "metin": "Netice Sınav'a hoş geldin. Bu videoda uygulamayı baştan sona, bölüm bölüm tanıyacaksın. KPSS'den YKS'ye, YDS'den ehliyete kadar Türkiye'deki sınavlara hazırlığın için ihtiyacın olan her şey tek bir uygulamada."
+    },
+    {
+     "id": "d_vaat",
+     "tur": "ekran",
+     "ekran": "tel_00_ilk_acilis",
+     "baslik": "Oku. Çöz. Neticeyi gör.",
+     "maddeler": [
+      "3–5 dakikalık konu özetleri",
+      "Sınavda çıkan hap bilgiler",
+      "Gerçek süreli denemeler",
+      "Hesap yok, veriler cihazında"
+     ],
+     "metin": "Uygulamanın fikri basit: kısa özetle oku, soruyla çöz, sonucu hemen gör. Üstelik hesap açman gerekmez; çalışma verilerin yalnızca senin cihazında kalır.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        344,
+        372,
+        570
+       ],
+       "kelime": "kısa",
+       "yazi": "Dört temel özellik"
+      }
+     ]
+    },
+    {
+     "id": "d_bilgisayar",
+     "tur": "pc",
+     "ekran": "pc_01_ana",
+     "baslik": "Telefonda ve bilgisayarda",
+     "metin": "Netice Sınav telefonda da bilgisayarda da çalışır. Büyük ekranda her şey iki sütunda, rahatça görünür."
+    }
+   ]
+  },
+  {
+   "id": "baslarken",
+   "baslik": "Başlarken ve ana sayfa",
+   "sahneler": [
+    {
+     "id": "d_ana",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "Sınavına kaç gün kaldı?",
+     "maddeler": [
+      "Sınavını seç: KPSS, YKS, YDS, ALES, DGS, LGS, ehliyet, TUS…",
+      "Geri sayım ve günlük hedef halkası",
+      "Bugün ne çalışacağın hazır"
+     ],
+     "metin": "İlk açılışta hazırlandığın sınavı seçersin. Ana sayfada sınavına kaç gün kaldığını ve günlük hedef halkanı görürsün. Bugün ne çalışacağın da hazırdır; Devam et düğmesine basman yeter.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        374,
+        302
+       ],
+       "kelime": "kaç",
+       "yazi": "Geri sayım + hedef"
+      }
+     ]
+    },
+    {
+     "id": "d_seri",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "Seri ve 5 dakikalık paket",
+     "maddeler": [
+      "Her gün çalış, serin büyüsün",
+      "Ayda 2 dondurma hakkı",
+      "Zamanın azsa: 5 dakikalık paket"
+     ],
+     "metin": "Her gün biraz çalıştıkça serin büyür. Bir gün kaçırırsan, ayda iki kez seri dondurma hakkın serini korur. Zamanın azsa beş dakikalık günlük paketle günü kapatırsın.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        196,
+        445
+       ],
+       "kelime": "serin",
+       "yazi": "Seri"
+      },
+      {
+       "kutu": [
+        196,
+        330,
+        374,
+        445
+       ],
+       "kelime": "beş",
+       "yazi": "5 dk paket"
+      }
+     ]
+    },
+    {
+     "id": "d_paket",
+     "tur": "ekran",
+     "ekran": "tel_10_gunluk_paket",
+     "baslik": "Bugünün paketi",
+     "maddeler": [
+      "1 hap bilgi",
+      "3 soru, anında çözüm",
+      "1 tekrar"
+     ],
+     "metin": "Günlük paket sırayla bir hap bilgi, üç soru ve bir tekrar sunar. Otobüste, kuyrukta ya da ders arasında rahatça bitirirsin.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        166,
+        374,
+        436
+       ],
+       "kelime": "sırayla",
+       "yazi": "Toplam 5 dakika"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calis",
+   "baslik": "Konu özetleri ve hap bilgiler",
+   "sahneler": [
+    {
+     "id": "d_harita",
+     "tur": "ekran",
+     "ekran": "tel_02_calis",
+     "baslik": "Konu haritası",
+     "maddeler": [
+      "Dersler ve konular sıralı",
+      "Her konuda okuma süresi, hap ve soru sayısı",
+      "Ne kadar tamamladığın yüzdeyle"
+     ],
+     "metin": "Çalış sekmesi sınavının konu haritasıdır. Her konunun okuma süresini, hap bilgi ve soru sayısını, ne kadarını tamamladığını yüzdeyle görürsün.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        228,
+        374,
+        300
+       ],
+       "kelime": "yüzdeyle",
+       "yazi": "İlerlemen"
+      }
+     ]
+    },
+    {
+     "id": "d_ozet",
+     "tur": "ekran",
+     "ekran": "tel_03_konu_ozeti",
+     "baslik": "3–5 dakikalık konu özeti",
+     "maddeler": [
+      "Kısa, sade, sınava yönelik",
+      "Okundu olarak işaretle",
+      "İstersen sesli dinle"
+     ],
+     "metin": "Konu özetleri kısa ve sınava yöneliktir; üç ile beş dakikada okunur. Okuduğunda konu işaretlenir. Sağ üstteki kulaklık simgesiyle özeti podcast gibi dinleyebilirsin.",
+     "isaretler": [
+      {
+       "kutu": [
+        14,
+        124,
+        330,
+        156
+       ],
+       "kelime": "üç",
+       "yazi": "Okuma süresi"
+      },
+      {
+       "kutu": [
+        338,
+        36,
+        384,
+        72
+       ],
+       "kelime": "kulaklık",
+       "yazi": "Dinle"
+      }
+     ]
+    },
+    {
+     "id": "d_hap",
+     "tur": "ekran",
+     "ekran": "tel_04_hap_bilgi",
+     "baslik": "Hap bilgi kartları",
+     "maddeler": [
+      "Sınavda çıkan bilgiler kart kart",
+      "Çevir, cevabı gör",
+      "Bilmediklerin tekrar listene eklenir"
+     ],
+     "metin": "Hap bilgi kartları sınavda en sık çıkan bilgileri soru gibi sorar. Kartı çevirip cevabı görürsün. Biliyorum ya da Tekrar et dersin; bilmediğin kartlar tekrar listene eklenir.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        140,
+        370,
+        738
+       ],
+       "kelime": "çevirip",
+       "yazi": "Dokun, çevir"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soru",
+   "baslik": "Soru çözme ve denemeler",
+   "sahneler": [
+    {
+     "id": "d_soru",
+     "tur": "ekran",
+     "ekran": "tel_05_soru",
+     "baslik": "Soru çöz, çözümü hemen gör",
+     "maddeler": [
+      "Doğru cevap ve kısa açıklama",
+      "Süre sayacı",
+      "Hatalı soruyu tek dokunuşla bildir"
+     ],
+     "metin": "Konu sonundaki sorularda işaretlediğin anda doğru cevabı ve kısa açıklamasını görürsün. Hatalı bulduğun bir soruyu sağ üstteki bayrakla bize bildirebilirsin.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        482,
+        372,
+        552
+       ],
+       "kelime": "doğru",
+       "yazi": "Doğru cevap"
+      },
+      {
+       "kutu": [
+        16,
+        636,
+        372,
+        740
+       ],
+       "kelime": "açıklamasını",
+       "yazi": "Çözüm"
+      }
+     ]
+    },
+    {
+     "id": "d_deneme",
+     "tur": "ekran",
+     "ekran": "tel_07_deneme",
+     "baslik": "Gerçek süreli denemeler",
+     "maddeler": [
+      "Karma deneme ve ders testleri",
+      "Gerçek sınav temposunda süre",
+      "Net otomatik hesaplanır"
+     ],
+     "metin": "Deneme sekmesinde karma denemeler ve ders testleri bulunur. Süre gerçek sınavdaki soru başına süreye göre ayarlanır; cevaplar sonda görünür ve netin otomatik hesaplanır.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        370,
+        298
+       ],
+       "kelime": "Süre",
+       "yazi": "Gerçek tempo"
+      }
+     ]
+    },
+    {
+     "id": "d_sonuc",
+     "tur": "ekran",
+     "ekran": "tel_06_sonuc",
+     "baslik": "Sonuç ve ders ders analiz",
+     "maddeler": [
+      "Net, başarı yüzdesi, süre",
+      "Ders ders doğru, yanlış, boş",
+      "Sonucu paylaş"
+     ],
+     "metin": "Sonuç ekranında netini, başarı yüzdeni ve süreni görürsün. Ders ders analizle hangi derste puan kaybettiğin hemen ortaya çıkar. İstersen sonucu arkadaşlarınla paylaşırsın.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        302
+       ],
+       "kelime": "netini",
+       "yazi": "Net"
+      },
+      {
+       "kutu": [
+        16,
+        445,
+        372,
+        545
+       ],
+       "kelime": "Ders",
+       "yazi": "Ders ders"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "defter",
+   "baslik": "Yanlış defteri ve tekrar",
+   "sahneler": [
+    {
+     "id": "d_defter",
+     "tur": "ekran",
+     "ekran": "tel_08_defter",
+     "baslik": "Yanlışların kaybolmaz",
+     "maddeler": [
+      "Yanlış soruların kendiliğinden deftere düşer",
+      "Tekrar et ile yeniden çöz",
+      "Doğru bildiklerin defterden çıkar"
+     ],
+     "metin": "Yanlış yaptığın her soru kendiliğinden yanlış defterine düşer. Tekrar et dediğinde bu soruları yeniden çözersin; doğru bildiklerin defterden çıkar. Böylece sınava eksiksiz girersin.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        196,
+        245
+       ],
+       "kelime": "yanlış",
+       "yazi": "Yanlışlar"
+      },
+      {
+       "kutu": [
+        200,
+        88,
+        372,
+        245
+       ],
+       "kelime": "Tekrar",
+       "yazi": "Tekrar kartları"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "podcast",
+   "baslik": "Kütüphane ve podcast",
+   "sahneler": [
+    {
+     "id": "d_kutuphane",
+     "tur": "ekran",
+     "ekran": "tel_30_kutuphane_podcast",
+     "baslik": "Notların podcast olsun",
+     "maddeler": [
+      "PDF, Word ya da metin notu ekle",
+      "En önemli yerler özetlenir",
+      "4, 8 ya da 15 dakikalık bölüm"
+     ],
+     "metin": "Kütüphaneye kendi ders notlarını ekleyebilirsin: PDF, Word ya da yapıştırdığın bir metin. Podcast yap dediğinde uygulama notun en önemli yerlerini özetler ve dört, sekiz ya da on beş dakikalık sesli bir bölüme çevirir. İnternet gerekmez.",
+     "isaretler": [
+      {
+       "kutu": [
+        200,
+        698,
+        358,
+        750
+       ],
+       "kelime": "Podcast",
+       "yazi": "Tek dokunuş"
+      },
+      {
+       "kutu": [
+        16,
+        306,
+        372,
+        530
+       ],
+       "kelime": "dört,",
+       "yazi": "Podcastlerim"
+      }
+     ]
+    },
+    {
+     "id": "d_oynatici",
+     "tur": "ekran",
+     "ekran": "tel_31_podcast_oynatici",
+     "baslik": "Kulaklıkla, istediğin yerden",
+     "maddeler": [
+      "Ekran kapalıyken de çalar",
+      "Kulaklık düğmesiyle durdur, sürdür",
+      "Hız, uyku zamanlayıcı, iki sesli anlatım",
+      "Kaldığın yerden devam"
+     ],
+     "metin": "Oynatıcı o an okunan cümleyi büyük yazar. Ekranı kapatsan da dinleme sürer; kulaklıktaki düğmeyle durdurup devam ettirirsin. Hızı ayarlayabilir, uyku zamanlayıcısı kurabilir, bölüm listesinden istediğin yere atlayabilirsin.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        430
+       ],
+       "kelime": "cümleyi",
+       "yazi": "Okunan cümle"
+      },
+      {
+       "kutu": [
+        16,
+        456,
+        372,
+        548
+       ],
+       "kelime": "Hızı",
+       "yazi": "Hız ve uyku"
+      },
+      {
+       "kutu": [
+        16,
+        606,
+        372,
+        844
+       ],
+       "kelime": "bölüm",
+       "yazi": "İstediğin yere atla"
+      }
+     ]
+    },
+    {
+     "id": "d_podcast_pc",
+     "tur": "pc",
+     "ekran": "pc_31_podcast_oynatici",
+     "baslik": "Bilgisayarda da dinle",
+     "metin": "Aynı podcastleri bilgisayarda da dinleyebilirsin; büyük ekranda bölüm listesi yanda durur."
+    }
+   ]
+  },
+  {
+   "id": "motivasyon",
+   "baslik": "Rozetler ve odak modu",
+   "sahneler": [
+    {
+     "id": "d_rozet",
+     "tur": "ekran",
+     "ekran": "tel_09_profil_rozetler",
+     "baslik": "Rozetlerle motivasyon",
+     "maddeler": [
+      "Seri, soru ve süre rozetleri",
+      "En uzun serin ve toplam çalışman",
+      "Hesapsız profil"
+     ],
+     "metin": "Profilde serini, en uzun serini, çözdüğün soru sayısını ve toplam çalışma süreni görürsün. Çalıştıkça yeni rozetler açılır ve her rozet seni bir sonrakine taşır.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        205,
+        372,
+        290
+       ],
+       "kelime": "serini,",
+       "yazi": "Senin istatistiğin"
+      },
+      {
+       "kutu": [
+        12,
+        328,
+        376,
+        752
+       ],
+       "kelime": "rozetler",
+       "yazi": "55 rozet"
+      }
+     ]
+    },
+    {
+     "id": "d_odak",
+     "tur": "ekran",
+     "ekran": "tel_13_odak",
+     "baslik": "Odak modu",
+     "maddeler": [
+      "25, 50 ya da 90 dakika",
+      "Telefonu ters çevir, bildirimleri sustur",
+      "Süre seriye eklenir"
+     ],
+     "metin": "Odak modunda yirmi beş, elli ya da doksan dakikalık bir çalışma süresi başlatırsın. Telefonu ters çevirip bildirimleri susturursun; çalıştığın süre serine ve günlük çalışmana eklenir.",
+     "isaretler": [
+      {
+       "kutu": [
+        62,
+        252,
+        326,
+        516
+       ],
+       "kelime": "çalışma",
+       "yazi": "Odak sayacı"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "duello",
+   "baslik": "Arkadaşınla düello",
+   "sahneler": [
+    {
+     "id": "d_duello",
+     "tur": "ekran",
+     "ekran": "tel_11_duello",
+     "baslik": "10 soruluk düello",
+     "maddeler": [
+      "Aynı 10 soruyu ikiniz de çözersiniz",
+      "Çok doğru yapan kazanır",
+      "Eşitlikte hızlı olan",
+      "Hesap ya da sunucu gerekmez: kodla katıl"
+     ],
+     "metin": "Düelloda aynı on soruyu sen ve arkadaşın çözersiniz. Çok doğru yapan kazanır, eşitlikte hızlı olan. Önce sen çözer, sonra kodu arkadaşına gönderirsin; o da Koda katıl kısmına kodu yazarak düelloya girer.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        274
+       ],
+       "kelime": "aynı",
+       "yazi": "Kurallar"
+      },
+      {
+       "kutu": [
+        16,
+        512,
+        372,
+        704
+       ],
+       "kelime": "Koda",
+       "yazi": "Kodla katıl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sinav_gunu",
+   "baslik": "Sınav günü",
+   "sahneler": [
+    {
+     "id": "d_sinav_gunu",
+     "tur": "ekran",
+     "ekran": "tel_12_sinav_gunu",
+     "baslik": "Sınav sabahı hiçbir şeyi unutma",
+     "maddeler": [
+      "Kimlik, giriş belgesi, sınav binası",
+      "Kalkış saati, uyku, yiyecek",
+      "İşaretledikçe ilerleme halkası dolar"
+     ],
+     "metin": "Sınav günü listesi, sınav sabahı unutulmaması gerekenleri sıralar: kimlik, sınava giriş belgesi, sınav binası, kalkış saati. İşaretledikçe üstteki halka dolar; böylece sınava sakin ve hazır girersin.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        226,
+        372,
+        768
+       ],
+       "kelime": "kimlik,",
+       "yazi": "Kontrol listesi"
+      },
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        210
+       ],
+       "kelime": "halka",
+       "yazi": "Hazırlık"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kapanis",
+   "baslik": "Hemen başla",
+   "sahneler": [
+    {
+     "id": "d_kapanis",
+     "tur": "kapanis",
+     "metin": "Hepsi bu kadar. Netice Sınav ücretsiz indirilir, hesap gerekmez ve verilerin cihazında kalır. Oku, çöz, neticeyi gör. Sınavında başarılar!"
+    }
+   ]
+  }
+ ]
+}

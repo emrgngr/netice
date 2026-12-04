@@ -12,6 +12,7 @@ import 'podcast_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Kütüphane: ders notları ve onlardan derlenen podcastler. Not eklenir
 /// (PDF, Word, metin ya da yapıştırma), tek dokunuşla özetlenip sesli
@@ -29,11 +30,11 @@ class LibraryScreen extends StatelessWidget {
       builder: (context, _) {
         final lib = Library.instance;
         return Scaffold(
-          appBar: AppBar(title: const Text('Kütüphane ve podcast')),
+          appBar: AppBar(title: Text(tr('Kütüphane ve podcast'))),
           floatingActionButton: FloatingActionButton.extended(
             onPressed: () => addNote(context),
             icon: const Icon(Icons.note_add_outlined),
-            label: const Text('Not ekle'),
+            label: Text(tr('Not ekle')),
           ),
           body: PageBody(max: 720, children: [
             SCard(
@@ -50,10 +51,10 @@ class LibraryScreen extends StatelessWidget {
                 const SizedBox(width: 16),
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    const Text('Notların podcast olsun', style: TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w800)),
+                    Text(tr('Notların podcast olsun'), style: TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w800)),
                     const SizedBox(height: 6),
                     Text(
-                      'Ders notunu ekle; en önemli yerleri özetleyip sesli bölüme çevirelim. Kulaklığını tak, otobüste, yürürken, ekran kapalıyken dinle.',
+                      tr('Ders notunu ekle; en önemli yerleri özetleyip sesli bölüme çevirelim. Kulaklığını tak, otobüste, yürürken, ekran kapalıyken dinle.'),
                       style: TextStyle(color: Colors.white.withValues(alpha: .85), height: 1.4),
                     ),
                   ]),
@@ -61,27 +62,27 @@ class LibraryScreen extends StatelessWidget {
               ]),
             ),
             if (lib.episodes.isNotEmpty) ...[
-              SectionTitle('Podcastlerim', action: '${lib.episodes.length}'),
+              SectionTitle(tr('Podcastlerim'), action: '${lib.episodes.length}'),
               for (final e in lib.episodes) ...[_EpisodeCard(e), const SizedBox(height: 8)],
             ],
-            SectionTitle('Notlarım', action: lib.notes.isEmpty ? null : '${lib.notes.length}'),
+            SectionTitle(tr('Notlarım'), action: lib.notes.isEmpty ? null : '${lib.notes.length}'),
             if (lib.notes.isEmpty)
               SCard(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text('Henüz not yok', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                  Text(tr('Henüz not yok'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
                   const SizedBox(height: 4),
-                  Text('PDF, Word (.docx) ya da metin dosyası ekleyebilir veya notunu yapıştırabilirsin.', style: TextStyle(color: c.sub)),
+                  Text(tr('PDF, Word (.docx) ya da metin dosyası ekleyebilir veya notunu yapıştırabilirsin.'), style: TextStyle(color: c.sub)),
                   const SizedBox(height: 12),
                   Wrap(spacing: 8, runSpacing: 8, children: [
-                    FilledButton.icon(onPressed: () => importNotes(context), icon: const Icon(Icons.upload_file_rounded), label: const Text('Dosyadan ekle')),
-                    OutlinedButton.icon(onPressed: () => editNote(context), icon: const Icon(Icons.edit_note_rounded), label: const Text('Yaz ya da yapıştır')),
+                    FilledButton.icon(onPressed: () => importNotes(context), icon: const Icon(Icons.upload_file_rounded), label: Text(tr('Dosyadan ekle'))),
+                    OutlinedButton.icon(onPressed: () => editNote(context), icon: const Icon(Icons.edit_note_rounded), label: Text(tr('Yaz ya da yapıştır'))),
                   ]),
                 ]),
               )
             else
               for (final n in lib.notes) ...[_NoteCard(n), const SizedBox(height: 8)],
             if (topics.isNotEmpty) ...[
-              SectionTitle('Konu özetlerini dinle', action: p.exam.name),
+              SectionTitle(tr('Konu özetlerini dinle'), action: p.exam.name),
               for (final t in topics) ...[_TopicListenCard(t), const SizedBox(height: 8)],
             ],
             const SizedBox(height: 72),
@@ -101,14 +102,14 @@ Future<void> addNote(BuildContext context) async {
       child: Column(mainAxisSize: MainAxisSize.min, children: [
         ListTile(
           leading: const Icon(Icons.upload_file_rounded),
-          title: const Text('Dosyadan ekle'),
-          subtitle: const Text('PDF, Word (.docx), metin (.txt, .md); birden çok seçebilirsin'),
+          title: Text(tr('Dosyadan ekle')),
+          subtitle: Text(tr('PDF, Word (.docx), metin (.txt, .md); birden çok seçebilirsin')),
           onTap: () => Navigator.pop(ctx, 'dosya'),
         ),
         ListTile(
           leading: const Icon(Icons.edit_note_rounded),
-          title: const Text('Yaz ya da yapıştır'),
-          subtitle: const Text('Ders notunu, özetini ya da kitaptan bir bölümü'),
+          title: Text(tr('Yaz ya da yapıştır')),
+          subtitle: Text(tr('Ders notunu, özetini ya da kitaptan bir bölümü')),
           onTap: () => Navigator.pop(ctx, 'yaz'),
         ),
         const SizedBox(height: 8),
@@ -126,7 +127,7 @@ Future<void> addNote(BuildContext context) async {
 Future<void> importNotes(BuildContext context) async {
   try {
     final files = await FilePicker.pickFiles(
-      dialogTitle: 'Ders notu seç (birden çok seçebilirsin)',
+      dialogTitle: tr('Ders notu seç (birden çok seçebilirsin)'),
       type: FileType.custom,
       allowedExtensions: const ['pdf', 'docx', 'txt', 'md'],
     );
@@ -147,13 +148,13 @@ Future<void> importNotes(BuildContext context) async {
     if (!context.mounted) return;
     if (empty > 0) {
       toast(context, added == 0
-          ? 'Dosyadan yazı okunamadı. Taranmış (fotoğraf) PDF olabilir; notu yapıştırarak ekleyebilirsin.'
-          : '$added not eklendi; $empty dosyadan yazı okunamadı.');
+          ? tr('Dosyadan yazı okunamadı. Taranmış (fotoğraf) PDF olabilir; notu yapıştırarak ekleyebilirsin.')
+          : tr('{0} not eklendi; {1} dosyadan yazı okunamadı.', [added, empty]));
     } else {
-      toast(context, added == 1 ? 'Not eklendi. Şimdi "Podcast yap"a dokun.' : '$added not eklendi.');
+      toast(context, added == 1 ? tr('Not eklendi. Şimdi "Podcast yap"a dokun.') : tr('{0} not eklendi.', [added]));
     }
   } catch (e) {
-    if (context.mounted) toast(context, 'Dosya açılamadı: $e');
+    if (context.mounted) toast(context, tr('Dosya açılamadı: {0}', [e]));
   }
 }
 
@@ -182,7 +183,7 @@ class _NoteEditorState extends State<_NoteEditor> {
 
   void _save() {
     if (body.text.trim().split(RegExp(r'\s+')).length < 20) {
-      toast(context, 'Podcast için biraz daha uzun bir not gerekli (en az 20 kelime).');
+      toast(context, tr('Podcast için biraz daha uzun bir not gerekli (en az 20 kelime).'));
       return;
     }
     final n = widget.note;
@@ -199,8 +200,8 @@ class _NoteEditorState extends State<_NoteEditor> {
     final c = context.c;
     return Scaffold(
       appBar: AppBar(
-        title: Text(widget.note == null ? 'Yeni not' : 'Notu düzenle'),
-        actions: [TextButton(onPressed: _save, child: const Text('Kaydet')), const SizedBox(width: 8)],
+        title: Text(widget.note == null ? tr('Yeni not') : tr('Notu düzenle')),
+        actions: [TextButton(onPressed: _save, child: Text(tr('Kaydet'))), const SizedBox(width: 8)],
       ),
       body: Center(
         child: ConstrainedBox(
@@ -211,7 +212,7 @@ class _NoteEditorState extends State<_NoteEditor> {
               TextField(
                 controller: title,
                 textCapitalization: TextCapitalization.sentences,
-                decoration: InputDecoration(labelText: 'Başlık', filled: true, fillColor: c.card, border: OutlineInputBorder(borderRadius: BorderRadius.circular(14))),
+                decoration: InputDecoration(labelText: tr('Başlık'), filled: true, fillColor: c.card, border: OutlineInputBorder(borderRadius: BorderRadius.circular(14))),
               ),
               const SizedBox(height: 12),
               Expanded(
@@ -221,7 +222,7 @@ class _NoteEditorState extends State<_NoteEditor> {
                   maxLines: null,
                   textAlignVertical: TextAlignVertical.top,
                   decoration: InputDecoration(
-                    hintText: 'Notunu buraya yaz ya da yapıştır.\n\nİpucu: Kısa satırlar başlık sayılır; podcast bu başlıklara göre bölümlere ayrılır.',
+                    hintText: tr('Notunu buraya yaz ya da yapıştır.\n\nİpucu: Kısa satırlar başlık sayılır; podcast bu başlıklara göre bölümlere ayrılır.'),
                     filled: true,
                     fillColor: c.card,
                     border: OutlineInputBorder(borderRadius: BorderRadius.circular(14)),
@@ -251,15 +252,15 @@ Future<void> makePodcast(BuildContext context, {LibraryNote? note, Topic? topic}
           child: Padding(
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
             child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-              Text('Podcast hazırla', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c.ink)),
+              Text(tr('Podcast hazırla'), style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c.ink)),
               const SizedBox(height: 4),
               Text(note?.title ?? topic?.title ?? '', style: TextStyle(color: c.sub)),
               const SizedBox(height: 16),
-              Text('Ne kadar sürsün?', style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
+              Text(tr('Ne kadar sürsün?'), style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
               const SizedBox(height: 8),
               SegmentedButton<PodcastLength>(
                 segments: [
-                  for (final l in PodcastLength.values) ButtonSegment(value: l, label: Text('${l.label}\n~${l.minutes} dk', textAlign: TextAlign.center)),
+                  for (final l in PodcastLength.values) ButtonSegment(value: l, label: Text('${tr(l.label)}\n~${tr('{0} dk', [l.minutes])}', textAlign: TextAlign.center)),
                 ],
                 selected: {length},
                 showSelectedIcon: false,
@@ -275,21 +276,20 @@ Future<void> makePodcast(BuildContext context, {LibraryNote? note, Topic? topic}
                   contentPadding: EdgeInsets.zero,
                   value: quiz,
                   activeThumbColor: c.btn,
-                  title: const Text('Sonunda "Kendini dene" soruları'),
-                  subtitle: const Text('Soru okunur, düşünmen için 5 saniye beklenir, sonra cevap gelir.'),
+                  title: Text(tr('Sonunda "Kendini dene" soruları')),
+                  subtitle: Text(tr('Soru okunur, düşünmen için 5 saniye beklenir, sonra cevap gelir.')),
                   onChanged: (v) => set(() => quiz = v),
                 ),
               const SizedBox(height: 8),
               Text(
-                'İnternet gerekmez: notun en önemli cümleleri (tanımlar, tarihler, sayılar, "önemli" vurguları) seçilir, '
-                'başlıklara göre bölümlenir ve cihazındaki sesle okunur.',
+                tr('İnternet gerekmez: notun en önemli cümleleri (tanımlar, tarihler, sayılar, "önemli" vurguları) seçilir, başlıklara göre bölümlenir ve cihazındaki sesle okunur.'),
                 style: TextStyle(color: c.mute, fontSize: 12.5, height: 1.4),
               ),
               const SizedBox(height: 16),
               FilledButton.icon(
                 onPressed: () => Navigator.pop(ctx, true),
                 icon: const Icon(Icons.headphones_rounded),
-                label: const Text('Podcasti hazırla ve dinle'),
+                label: Text(tr('Podcasti hazırla ve dinle')),
               ),
             ]),
           ),
@@ -311,7 +311,7 @@ Future<void> makePodcast(BuildContext context, {LibraryNote? note, Topic? topic}
     );
   }
   if (e.chapters.length <= 2) {
-    toast(context, 'Bu nottan podcast çıkarılamadı. Not çok kısa olabilir.');
+    toast(context, tr('Bu nottan podcast çıkarılamadı. Not çok kısa olabilir.'));
     return;
   }
   Library.instance.saveEpisode(e);
@@ -345,7 +345,7 @@ class _EpisodeCard extends StatelessWidget {
             Text(e.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
             const SizedBox(height: 3),
             Text(
-              '${e.length.label} · ${fmtDuration(e.estimate.inSeconds)} · ${e.chapters.length - 2} bölüm${done > 0 ? ' · %${(done * 100).round()} dinlendi' : ''}',
+              tr('{0} · {1} · {2} bölüm{3}', [tr(e.length.label), fmtDuration(e.estimate.inSeconds), e.chapters.length - 2, done > 0 ? tr(' · %{0} dinlendi', [(done * 100).round()]) : '']),
               style: TextStyle(color: c.sub, fontSize: 12.5),
             ),
             if (done > 0) ...[const SizedBox(height: 6), Bar(value: done)],
@@ -357,9 +357,9 @@ class _EpisodeCard extends StatelessWidget {
             if (v == 'bas') openPodcast(context, e, restart: true);
             if (v == 'sil') Library.instance.removeEpisode(e.id);
           },
-          itemBuilder: (_) => const [
-            PopupMenuItem(value: 'bas', child: Text('Baştan dinle')),
-            PopupMenuItem(value: 'sil', child: Text('Sil')),
+          itemBuilder: (_) => [
+            PopupMenuItem(value: 'bas', child: Text(tr('Baştan dinle'))),
+            PopupMenuItem(value: 'sil', child: Text(tr('Sil'))),
           ],
         ),
       ]),
@@ -388,20 +388,20 @@ class _NoteCard extends StatelessWidget {
                 final ok = await showDialog<bool>(
                   context: context,
                   builder: (ctx) => AlertDialog(
-                    title: const Text('Not silinsin mi?'),
-                    content: Text('"${n.title}" kütüphaneden silinecek. Ondan yapılan podcastler kalır.'),
+                    title: Text(tr('Not silinsin mi?')),
+                    content: Text(tr('"{0}" kütüphaneden silinecek. Ondan yapılan podcastler kalır.', [n.title])),
                     actions: [
-                      TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Vazgeç')),
-                      FilledButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Sil')),
+                      TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('Vazgeç'))),
+                      FilledButton(onPressed: () => Navigator.pop(ctx, true), child: Text(tr('Sil'))),
                     ],
                   ),
                 );
                 if (ok == true) Library.instance.removeNote(n.id);
               }
             },
-            itemBuilder: (_) => const [
-              PopupMenuItem(value: 'duzenle', child: Text('Düzenle')),
-              PopupMenuItem(value: 'sil', child: Text('Sil')),
+            itemBuilder: (_) => [
+              PopupMenuItem(value: 'duzenle', child: Text(tr('Düzenle'))),
+              PopupMenuItem(value: 'sil', child: Text(tr('Sil'))),
             ],
           ),
         ]),
@@ -414,14 +414,14 @@ class _NoteCard extends StatelessWidget {
         const SizedBox(height: 10),
         Row(children: [
           Expanded(
-            child: Text('${n.words} kelime${n.file.isEmpty ? '' : ' · ${n.file}'}',
+            child: Text(tr('{0} kelime{1}', [n.words, n.file.isEmpty ? '' : ' · ${n.file}']),
                 maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.mute, fontSize: 12)),
           ),
           const SizedBox(width: 8),
           FilledButton.icon(
             onPressed: () => makePodcast(context, note: n),
             icon: const Icon(Icons.headphones_rounded, size: 18),
-            label: const Text('Podcast yap'),
+            label: Text(tr('Podcast yap')),
           ),
         ]),
       ]),
@@ -443,7 +443,7 @@ class _TopicListenCard extends StatelessWidget {
         Icon(Icons.graphic_eq_rounded, color: c.em),
         const SizedBox(width: 12),
         Expanded(child: Text(t.title, style: TextStyle(fontWeight: FontWeight.w700, color: c.ink))),
-        Text('${t.summary.length} başlık', style: TextStyle(color: c.mute, fontSize: 12.5)),
+        Text(tr('{0} başlık', [t.summary.length]), style: TextStyle(color: c.mute, fontSize: 12.5)),
         const SizedBox(width: 6),
         Icon(Icons.headphones_rounded, color: c.accInk, size: 20),
       ]),

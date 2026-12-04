@@ -42,7 +42,7 @@ class SocialLinks extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             if (showTitle) ...[
-              Text('Bizi takip edin', style: TextStyle(color: muted, fontSize: 12, fontWeight: FontWeight.w600)),
+              Text(tr('Bizi takip edin'), style: TextStyle(color: muted, fontSize: 12, fontWeight: FontWeight.w600)),
               const SizedBox(height: 8),
             ],
             Wrap(

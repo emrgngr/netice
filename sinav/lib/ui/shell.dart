@@ -11,6 +11,7 @@ import 'study_screen.dart';
 import 'tests_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Ana iskelet: telefonda alt menü, bilgisayarda/tablette geniş yan menü.
 class Shell extends StatefulWidget {
@@ -30,12 +31,12 @@ class _ShellState extends State<Shell> {
 
   void go(int t) => setState(() => tab = t);
 
-  static const _items = [
-    (Icons.home_outlined, Icons.home_rounded, 'Ana sayfa'),
-    (Icons.layers_outlined, Icons.layers_rounded, 'Çalış'),
-    (Icons.timer_outlined, Icons.timer_rounded, 'Deneme'),
-    (Icons.sticky_note_2_outlined, Icons.sticky_note_2_rounded, 'Defter'),
-    (Icons.person_outline_rounded, Icons.person_rounded, 'Profil'),
+  static List<(IconData, IconData, String)> get _items => [
+    (Icons.home_outlined, Icons.home_rounded, tr('Ana sayfa')),
+    (Icons.layers_outlined, Icons.layers_rounded, tr('Çalış')),
+    (Icons.timer_outlined, Icons.timer_rounded, tr('Deneme')),
+    (Icons.sticky_note_2_outlined, Icons.sticky_note_2_rounded, tr('Defter')),
+    (Icons.person_outline_rounded, Icons.person_rounded, tr('Profil')),
   ];
 
   Widget _page() => switch (tab) {
@@ -85,7 +86,7 @@ class _ShellState extends State<Shell> {
                       Text('🔥', style: TextStyle(fontSize: 22, color: c.ink)),
                       const SizedBox(width: 10),
                       Expanded(
-                        child: Text('${p.liveStreak} günlük seri', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                        child: Text(tr('{0} günlük seri', [p.liveStreak]), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
                       ),
                     ]),
                   ),
@@ -127,8 +128,16 @@ class _ShellState extends State<Shell> {
                           ),
                       ]),
                       const SizedBox(height: 3),
-                      Text(_items[i].$3,
-                          style: TextStyle(fontSize: 11.5, fontWeight: tab == i ? FontWeight.w800 : FontWeight.w600, color: tab == i ? c.accInk : c.mute)),
+                      // Uzun dillerde (Almanca vb.) ad tek satıra sığacak kadar küçülür.
+                      Padding(
+                        padding: const EdgeInsets.symmetric(horizontal: 2),
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: Text(_items[i].$3,
+                              maxLines: 1,
+                              style: TextStyle(fontSize: 11.5, fontWeight: tab == i ? FontWeight.w800 : FontWeight.w600, color: tab == i ? c.accInk : c.mute)),
+                        ),
+                      ),
                     ]),
                   ),
                 ),

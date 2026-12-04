@@ -2,9 +2,11 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/content.dart';
 import '../core/progress.dart';
+import 'profile_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// İlk açılış: sınav seçimi, tarih, hedef ve günlük soru hedefi.
 /// Hesap gerekmez; takma ad isteğe bağlıdır.
@@ -64,6 +66,12 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         decoration: BoxDecoration(color: i <= step ? c.acc : c.line, borderRadius: BorderRadius.circular(4)),
                       ),
                     ),
+                  // İlk açılışta dil seçimi (yabancı öğrenciler için).
+                  const SizedBox(width: 8),
+                  TextButton(
+                    onPressed: () => ProfileScreen.pickLanguage(context),
+                    child: Text('${AppLanguage.byCode(L10n.code).flag} ${L10n.code.toUpperCase()}'),
+                  ),
                 ]),
               ),
               Expanded(child: AnimatedSwitcher(duration: const Duration(milliseconds: 250), child: KeyedSubtree(key: ValueKey(step), child: pages[step]))),
@@ -71,7 +79,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 padding: const EdgeInsets.fromLTRB(20, 8, 20, 18),
                 child: Row(children: [
                   if (step > 0)
-                    OutlinedButton(onPressed: () => setState(() => step--), child: const Text('Geri')),
+                    OutlinedButton(onPressed: () => setState(() => step--), child: Text(tr('Geri'))),
                   if (step > 0) const SizedBox(width: 12),
                   Expanded(
                     child: FilledButton(
@@ -84,7 +92,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                                 _finish();
                               }
                             },
-                      child: Text(step == 0 ? 'Başlayalım' : step == 1 ? 'Devam' : 'Hazırım'),
+                      child: Text(step == 0 ? tr('Başlayalım') : step == 1 ? tr('Devam') : tr('Hazırım')),
                     ),
                   ),
                 ]),
@@ -100,16 +108,16 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         const SizedBox(height: 30),
         const Center(child: BrandLockup(height: 64)),
         const SizedBox(height: 36),
-        Text('Oku. Çöz. Neticeyi gör.', textAlign: TextAlign.center, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: c.ink)),
+        Text(tr('Oku. Çöz. Neticeyi gör.'), textAlign: TextAlign.center, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: c.ink)),
         const SizedBox(height: 12),
-        Text('Konu özetleri, hap bilgiler, denemeler ve yanlış defteri tek yerde. Hesap açman gerekmez; verilerin cihazında kalır.',
+        Text(tr('Konu özetleri, hap bilgiler, denemeler ve yanlış defteri tek yerde. Hesap açman gerekmez; verilerin cihazında kalır.'),
             textAlign: TextAlign.center, style: TextStyle(fontSize: 15.5, color: c.sub, height: 1.45)),
         const SizedBox(height: 28),
-        for (final (i, t) in const [
-          (Icons.menu_book_outlined, '3–5 dakikalık konu özetleri'),
-          (Icons.medication_outlined, 'Sınavda çıkan hap bilgiler'),
-          (Icons.timer_outlined, 'Gerçek süreli denemeler ve net hesabı'),
-          (Icons.sports_kabaddi_outlined, 'Arkadaşınla 10 soruluk düello'),
+        for (final (i, t) in [
+          (Icons.menu_book_outlined, tr('3–5 dakikalık konu özetleri')),
+          (Icons.medication_outlined, tr('Sınavda çıkan hap bilgiler')),
+          (Icons.timer_outlined, tr('Gerçek süreli denemeler ve net hesabı')),
+          (Icons.sports_kabaddi_outlined, tr('Arkadaşınla 10 soruluk düello')),
         ])
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
@@ -121,9 +129,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       ]);
 
   Widget _exams(SinavColors c) => ListView(padding: const EdgeInsets.all(20), children: [
-        Text('Hangi sınava hazırlanıyorsun?', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
+        Text(tr('Hangi sınava hazırlanıyorsun?'), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
         const SizedBox(height: 6),
-        Text('Birden çok seçebilirsin. Sonra da değiştirebilirsin.', style: TextStyle(color: c.sub)),
+        Text(tr('Birden çok seçebilirsin. Sonra da değiştirebilirsin.'), style: TextStyle(color: c.sub)),
         for (final g in Content.groups) ...[
           SectionTitle(g),
           Wrap(spacing: 8, runSpacing: 8, children: [
@@ -155,9 +163,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     final p = ProgressScope.read(context);
     final shown = date ?? p.examDate(a);
     return ListView(padding: const EdgeInsets.all(20), children: [
-      Text('Planını kuralım', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
+      Text(tr('Planını kuralım'), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
       const SizedBox(height: 6),
-      Text('Ana sınavın: ${Content.exam(a).name}', style: TextStyle(color: c.sub)),
+      Text(tr('Ana sınavın: {0}', [Content.exam(a).name]), style: TextStyle(color: c.sub)),
       if (selected.length > 1) ...[
         const SizedBox(height: 10),
         Wrap(spacing: 8, runSpacing: 8, children: [
@@ -184,8 +192,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             initialDate: shown,
             firstDate: DateTime(now.year, now.month, now.day),
             lastDate: DateTime(now.year + 3, 12, 31),
-            cancelText: 'Vazgeç',
-            confirmText: 'Seç',
+            cancelText: tr('Vazgeç'),
+            confirmText: tr('Seç'),
           );
           if (d != null) setState(() => date = d);
         },
@@ -194,8 +202,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('Sınav tarihi', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-              Text(date == null ? 'Tahmini: ${fmtDate(shown)} (dokunup değiştir)' : fmtDate(shown), style: TextStyle(color: c.sub, fontSize: 13)),
+              Text(tr('Sınav tarihi'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+              Text(date == null ? tr('Tahmini: {0} (dokunup değiştir)', [fmtDate(shown)]) : fmtDate(shown), style: TextStyle(color: c.sub, fontSize: 13)),
             ]),
           ),
         ]),
@@ -203,15 +211,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       const SizedBox(height: 12),
       SCard(
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text('Hedef başarı: %${target.round()}', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+          Text(tr('Hedef başarı: %{0}', [target.round()]), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
           Slider(value: target, min: 10, max: 100, divisions: 18, activeColor: c.btn, onChanged: (v) => setState(() => target = v)),
-          Text('Denemelerde netlerin bu orana ulaşsın.', style: TextStyle(color: c.sub, fontSize: 13)),
+          Text(tr('Denemelerde netlerin bu orana ulaşsın.'), style: TextStyle(color: c.sub, fontSize: 13)),
         ]),
       ),
       const SizedBox(height: 12),
       SCard(
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text('Günlük soru hedefi', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+          Text(tr('Günlük soru hedefi'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
           const SizedBox(height: 10),
           Wrap(spacing: 8, children: [
             for (final g in const [20, 40, 60, 100, 150])
@@ -231,8 +239,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         controller: name,
         textCapitalization: TextCapitalization.words,
         decoration: InputDecoration(
-          labelText: 'Takma ad (isteğe bağlı)',
-          helperText: 'Düellolarda ve paylaşılan kartlarda görünür.',
+          labelText: tr('Takma ad (isteğe bağlı)'),
+          helperText: tr('Düellolarda ve paylaşılan kartlarda görünür.'),
           filled: true,
           fillColor: c.card,
           border: OutlineInputBorder(borderRadius: BorderRadius.circular(14)),

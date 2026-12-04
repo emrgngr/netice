@@ -10,6 +10,7 @@ import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Konu özeti: kısa bölümler + "Sınavda çıkar" kutusu + hap bilgi ve test.
 class TopicScreen extends StatelessWidget {
@@ -23,17 +24,17 @@ class TopicScreen extends StatelessWidget {
     final s = Content.subjectOfTopic(topic.id);
     final read = p.readTopics.contains(topic.id);
     return Scaffold(
-      appBar: AppBar(title: Text(s?.name ?? 'Konu'), actions: [
-        IconButton(tooltip: 'Podcast olarak dinle', onPressed: () => makePodcast(context, topic: topic), icon: const Icon(Icons.headphones_rounded)),
+      appBar: AppBar(title: Text(s?.name ?? tr('Konu')), actions: [
+        IconButton(tooltip: tr('Podcast olarak dinle'), onPressed: () => makePodcast(context, topic: topic), icon: const Icon(Icons.headphones_rounded)),
         const SizedBox(width: 4),
       ]),
       body: PageBody(children: [
         Text(topic.title, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: c.ink, height: 1.2)),
         const SizedBox(height: 8),
         Wrap(spacing: 8, runSpacing: 8, children: [
-          Pill('${topic.minutes} dk okuma', icon: Icons.schedule_rounded),
-          Pill('${topic.haps.length} hap bilgi', icon: Icons.medication_outlined, bg: c.emSoft, fg: c.em),
-          if (read) Pill('Okundu', icon: Icons.check_rounded, bg: c.emSoft, fg: c.em),
+          Pill(tr('{0} dk okuma', [topic.minutes]), icon: Icons.schedule_rounded),
+          Pill(tr('{0} hap bilgi', [topic.haps.length]), icon: Icons.medication_outlined, bg: c.emSoft, fg: c.em),
+          if (read) Pill(tr('Okundu'), icon: Icons.check_rounded, bg: c.emSoft, fg: c.em),
         ]),
         const SizedBox(height: 18),
         for (final part in topic.summary) ...[
@@ -53,7 +54,7 @@ class TopicScreen extends StatelessWidget {
             Row(children: [
               Icon(Icons.star_rounded, color: c.accInk, size: 20),
               const SizedBox(width: 6),
-              Text('SINAVDA ÇIKAR', style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: 1, color: c.accInk, fontSize: 13)),
+              Text(tr('SINAVDA ÇIKAR'), style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: 1, color: c.accInk, fontSize: 13)),
             ]),
             const SizedBox(height: 10),
             for (final m in topic.mustKnow)
@@ -72,13 +73,13 @@ class TopicScreen extends StatelessWidget {
           FilledButton.icon(
             onPressed: () => p.markTopicRead(topic.id),
             icon: const Icon(Icons.check_rounded),
-            label: const Text('Okudum'),
+            label: Text(tr('Okudum')),
           ),
         if (!read) const SizedBox(height: 10),
         OutlinedButton.icon(
           onPressed: () => makePodcast(context, topic: topic),
           icon: const Icon(Icons.headphones_rounded),
-          label: const Text('Podcast olarak dinle'),
+          label: Text(tr('Podcast olarak dinle')),
         ),
         const SizedBox(height: 10),
         Row(children: [
@@ -86,7 +87,7 @@ class TopicScreen extends StatelessWidget {
             child: OutlinedButton.icon(
               onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => HapScreen(title: topic.title, haps: topic.haps))),
               icon: const Icon(Icons.medication_outlined),
-              label: const Text('Hap bilgiler'),
+              label: Text(tr('Hap bilgiler')),
             ),
           ),
           const SizedBox(width: 10),
@@ -99,7 +100,7 @@ class TopicScreen extends StatelessWidget {
                 ));
               },
               icon: const Icon(Icons.quiz_outlined),
-              label: Text('${topic.questions.length} soru çöz'),
+              label: Text(tr('{0} soru çöz', [topic.questions.length])),
             ),
           ),
         ]),

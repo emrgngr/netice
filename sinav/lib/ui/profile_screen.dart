@@ -11,6 +11,7 @@ import 'scope.dart';
 import 'social_links.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Profil: istatistik, rozetler ve ayarlar. Hesap yok; veriler cihazda.
 class ProfileScreen extends StatelessWidget {
@@ -22,15 +23,45 @@ class ProfileScreen extends StatelessWidget {
     final v = await showDialog<String>(
       context: context,
       builder: (ctx) => AlertDialog(
-        title: const Text('Takma ad'),
+        title: Text(tr('Takma ad')),
         content: TextField(controller: ctrl, autofocus: true, maxLength: 24, textCapitalization: TextCapitalization.words),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Vazgeç')),
-          FilledButton(onPressed: () => Navigator.pop(ctx, ctrl.text), child: const Text('Kaydet')),
+          TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('Vazgeç'))),
+          FilledButton(onPressed: () => Navigator.pop(ctx, ctrl.text), child: Text(tr('Kaydet'))),
         ],
       ),
     );
     if (v != null) p.setNickname(v);
+  }
+
+  /// Arayüz dili. Ders içerikleri (özet, hap, soru) Türkiye'deki sınavlara ait olduğu için Türkçe kalır.
+  static Future<void> pickLanguage(BuildContext context) async {
+    final p = ProgressScope.read(context);
+    final v = await showDialog<String>(
+      context: context,
+      builder: (ctx) => SimpleDialog(
+        title: Text(tr('Dil')),
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(24, 0, 24, 8),
+            child: Text(tr('Ders içerikleri Türkçedir; menüler ve düğmeler seçtiğin dilde görünür.'),
+                style: TextStyle(color: ctx.c.sub, fontSize: 13, height: 1.35)),
+          ),
+          SimpleDialogOption(
+            onPressed: () => Navigator.pop(ctx, ''),
+            child: Text('📱  ${tr('Cihazın dili')}${p.language.isEmpty ? '  ✓' : ''}', style: const TextStyle(fontSize: 16)),
+          ),
+          for (final l in AppLanguage.all)
+            SimpleDialogOption(
+              onPressed: () => Navigator.pop(ctx, l.code),
+              child: Text('${l.flag}  ${l.name}${p.language == l.code ? '  ✓' : ''}', style: const TextStyle(fontSize: 16)),
+            ),
+        ],
+      ),
+    );
+    if (v == null) return;
+    await L10n.use(v);
+    p.setLanguage(v);
   }
 
   Future<void> _goal(BuildContext context) async {
@@ -38,12 +69,12 @@ class ProfileScreen extends StatelessWidget {
     final v = await showDialog<int>(
       context: context,
       builder: (ctx) => SimpleDialog(
-        title: const Text('Günlük soru hedefi'),
+        title: Text(tr('Günlük soru hedefi')),
         children: [
           for (final g in const [10, 20, 40, 60, 100, 150, 200])
             SimpleDialogOption(
               onPressed: () => Navigator.pop(ctx, g),
-              child: Text('$g soru${g == p.dailyGoal ? '  ✓' : ''}', style: const TextStyle(fontSize: 16)),
+              child: Text(tr('{0} soru{1}', [g, g == p.dailyGoal ? '  ✓' : '']), style: const TextStyle(fontSize: 16)),
             ),
         ],
       ),
@@ -57,7 +88,7 @@ class ProfileScreen extends StatelessWidget {
     final c = context.c;
     final earned = Badges.all.where((b) => p.badges.containsKey(b.id)).length;
     return Scaffold(
-      appBar: AppBar(title: const Text('Profil')),
+      appBar: AppBar(title: Text(tr('Profil'))),
       body: PageBody(children: [
         SCard(
           child: Row(children: [
@@ -70,9 +101,9 @@ class ProfileScreen extends StatelessWidget {
             const SizedBox(width: 14),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(p.nickname.isEmpty ? 'Takma ad ekle' : p.nickname, style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: c.ink)),
+                Text(p.nickname.isEmpty ? tr('Takma ad ekle') : p.nickname, style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: c.ink)),
                 const SizedBox(height: 2),
-                Text('Hesap gerekmez · verilerin cihazında', style: TextStyle(color: c.sub, fontSize: 13)),
+                Text(tr('Hesap gerekmez · verilerin cihazında'), style: TextStyle(color: c.sub, fontSize: 13)),
               ]),
             ),
             IconButton(onPressed: () => _editName(context), icon: Icon(Icons.edit_outlined, color: c.sub)),
@@ -80,15 +111,15 @@ class ProfileScreen extends StatelessWidget {
         ),
         const SizedBox(height: 12),
         Row(children: [
-          Expanded(child: _Stat('🔥', '${p.liveStreak}', 'seri')),
+          Expanded(child: _Stat('🔥', '${p.liveStreak}', tr('seri'))),
           const SizedBox(width: 8),
-          Expanded(child: _Stat('🏅', '${p.bestStreak}', 'en uzun')),
+          Expanded(child: _Stat('🏅', '${p.bestStreak}', tr('en uzun'))),
           const SizedBox(width: 8),
-          Expanded(child: _Stat('✏️', '${p.totalAnswered}', 'soru')),
+          Expanded(child: _Stat('✏️', '${p.totalAnswered}', tr('soru'))),
           const SizedBox(width: 8),
-          Expanded(child: _Stat('🎧', (p.totalFocus / 60).toStringAsFixed(1).replaceAll('.', ','), 'saat')),
+          Expanded(child: _Stat('🎧', (p.totalFocus / 60).toStringAsFixed(1).replaceAll('.', ','), tr('saat'))),
         ]),
-        SectionTitle('Rozetler', action: '$earned / ${Badges.all.length}'),
+        SectionTitle(tr('Rozetler'), action: '$earned / ${Badges.all.length}'),
         LayoutBuilder(builder: (context, box) {
           final cols = box.maxWidth > 600 ? 6 : 4;
           final w = (box.maxWidth - (cols - 1) * 8) / cols;
@@ -98,35 +129,41 @@ class ProfileScreen extends StatelessWidget {
           ]);
         }),
         const AdSlot.card(AdPage.profile, padding: EdgeInsets.only(top: 14)),
-        const SectionTitle('Ayarlar'),
-        _Setting(icon: Icons.school_outlined, title: 'Sınavlarım', value: p.exams.map((e) => Content.exam(e).name).join(', '), onTap: () => ExamPicker.open(context)),
+        SectionTitle(tr('Ayarlar')),
+        _Setting(icon: Icons.school_outlined, title: tr('Sınavlarım'), value: p.exams.map((e) => Content.exam(e).name).join(', '), onTap: () => ExamPicker.open(context)),
         _Setting(
           icon: Icons.event_outlined,
-          title: 'Sınav tarihi',
-          value: '${fmtDate(p.examDate(p.activeExam))}${p.examDateEstimated(p.activeExam) ? ' (tahmini)' : ''}',
+          title: tr('Sınav tarihi'),
+          value: '${fmtDate(p.examDate(p.activeExam))}${p.examDateEstimated(p.activeExam) ? ' (${tr('tahmini')})' : ''}',
           onTap: () => ExamPicker.pickDate(context, p.activeExam),
         ),
         _Setting(
           icon: Icons.flag_outlined,
-          title: 'Hedef başarı',
-          value: p.targets[p.activeExam] == null ? 'Belirlenmedi' : '%${p.targets[p.activeExam]}',
+          title: tr('Hedef başarı'),
+          value: p.targets[p.activeExam] == null ? tr('Belirlenmedi') : '%${p.targets[p.activeExam]}',
           onTap: () => ExamPicker.pickTarget(context, p.activeExam),
         ),
-        _Setting(icon: Icons.track_changes_outlined, title: 'Günlük soru hedefi', value: '${p.dailyGoal} soru', onTap: () => _goal(context)),
+        _Setting(
+          icon: Icons.translate_rounded,
+          title: tr('Dil'),
+          value: '${AppLanguage.byCode(L10n.code).flag}  ${AppLanguage.byCode(L10n.code).name}',
+          onTap: () => pickLanguage(context),
+        ),
+        _Setting(icon: Icons.track_changes_outlined, title: tr('Günlük soru hedefi'), value: tr('{0} soru', [p.dailyGoal]), onTap: () => _goal(context)),
         SCard(
           padding: const EdgeInsets.all(14),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [
               Icon(Icons.dark_mode_outlined, color: c.accInk),
               const SizedBox(width: 12),
-              Text('Görünüm', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+              Text(tr('Görünüm'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
             ]),
             const SizedBox(height: 10),
             SegmentedButton<String>(
-              segments: const [
-                ButtonSegment(value: 'system', label: Text('Sistem')),
-                ButtonSegment(value: 'light', label: Text('Gündüz')),
-                ButtonSegment(value: 'dark', label: Text('Gece')),
+              segments: [
+                ButtonSegment(value: 'system', label: Text(tr('Sistem'))),
+                ButtonSegment(value: 'light', label: Text(tr('Gündüz'))),
+                ButtonSegment(value: 'dark', label: Text(tr('Gece'))),
               ],
               selected: {p.themeMode},
               showSelectedIcon: false,
@@ -137,20 +174,20 @@ class ProfileScreen extends StatelessWidget {
               onSelectionChanged: (s) => p.setTheme(s.first),
             ),
             const SizedBox(height: 14),
-            Text('Yazı boyutu', style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
+            Text(tr('Yazı boyutu'), style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
             Slider(value: p.textScale, min: .85, max: 1.4, divisions: 11, activeColor: c.btn, label: '%${(p.textScale * 100).round()}', onChanged: p.setTextScale),
           ]),
         ),
-        const SectionTitle('Netice Sınav'),
+        SectionTitle(tr('Netice Sınav')),
         _Setting(
           icon: Icons.mail_outline_rounded,
-          title: 'Bize yaz',
+          title: tr('Bize yaz'),
           value: 'info@neticeoptik.com',
           onTap: () => launchUrl(Uri.parse('mailto:info@neticeoptik.com?subject=Netice%20S%C4%B1nav')),
         ),
         _Setting(
           icon: Icons.language_rounded,
-          title: 'Web sitesi',
+          title: tr('Web sitesi'),
           value: 'www.neticeoptik.com/sinav',
           onTap: () => launchUrl(Uri.parse('https://www.neticeoptik.com/sinav'), mode: LaunchMode.externalApplication),
         ),
@@ -160,7 +197,7 @@ class ProfileScreen extends StatelessWidget {
         // Gizli yönetici hareketi: logoya 4 sn içinde 5 dokunuş → Reklam yönetimi (PIN ile).
         const Center(child: SecretAdminTap(child: BrandLockup(height: 34))),
         const SizedBox(height: 8),
-        Text('Sürüm 1.0.0 · Netice ailesinden', textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
+        Text(tr('Sürüm 1.0.0 · Netice ailesinden'), textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
       ]),
     );
   }

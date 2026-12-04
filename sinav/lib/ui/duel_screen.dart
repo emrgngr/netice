@@ -10,6 +10,7 @@ import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// 10 soruluk düello: arkadaşına kodla ya da karekodla meydan oku.
 /// Sunucu ve hesap gerekmez; iki taraf aynı soruları çözer, sonuç kodla
@@ -38,7 +39,7 @@ class _DuelScreenState extends State<DuelScreen> {
     int? c, s;
     await Navigator.of(context).push(MaterialPageRoute(
       builder: (_) => QuizScreen(
-        title: answering ? 'Düello · meydan okumaya cevap' : 'Düello · 10 soru',
+        title: answering ? tr('Düello · meydan okumaya cevap') : tr('Düello · 10 soru'),
         examId: d.examId,
         questions: qs,
         mode: QuizMode.duel,
@@ -62,7 +63,7 @@ class _DuelScreenState extends State<DuelScreen> {
   void _join() {
     final d = Duel.parse(codeCtrl.text);
     if (d == null) {
-      setState(() => error = 'Kod geçersiz. Harfleri ve rakamları kontrol et.');
+      setState(() => error = tr('Kod geçersiz. Harfleri ve rakamları kontrol et.'));
       return;
     }
     setState(() {
@@ -75,10 +76,10 @@ class _DuelScreenState extends State<DuelScreen> {
 
   void _share(Duel d, {required bool reply}) {
     final p = ProgressScope.read(context);
-    final who = p.nickname.isEmpty ? 'Bir arkadaşın' : p.nickname;
+    final who = p.nickname.isEmpty ? tr('Bir arkadaşın') : p.nickname;
     final text = reply
-        ? '$who düellona cevap verdi: ${d.correct}/${Duel.size} doğru, ${fmtDuration(d.seconds)}. Netice Sınav\'da kodu gir: ${d.code}\n${d.link}'
-        : '$who seni Netice Sınav düellosuna çağırıyor! ${Content.exam(d.examId).name}, 10 soru. Kod: ${d.code}\n${d.link}';
+        ? tr('{0} düellona cevap verdi: {1}/{2} doğru, {3}. Netice Sınav\'da kodu gir: {4}\n{5}', [who, d.correct, Duel.size, fmtDuration(d.seconds), d.code, d.link])
+        : tr('{0} seni Netice Sınav düellosuna çağırıyor! {1}, 10 soru. Kod: {2}\n{3}', [who, Content.exam(d.examId).name, d.code, d.link]);
     SharePlus.instance.share(ShareParams(text: text));
   }
 
@@ -89,21 +90,21 @@ class _DuelScreenState extends State<DuelScreen> {
     final canPlay = Content.questionsOf(p.activeExam).isNotEmpty;
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.duel),
-      appBar: AppBar(title: const Text('Düello')),
+      appBar: AppBar(title: Text(tr('Düello'))),
       body: PageBody(max: 620, children: [
         SCard(
           gradient: heroGradient(c),
           radius: 26,
           padding: const EdgeInsets.all(20),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            const Text('⚔️  10 soruluk düello', style: TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
+            Text(tr('⚔️  10 soruluk düello'), style: TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
             const SizedBox(height: 8),
-            Text('Aynı 10 soruyu sen ve arkadaşın çözersiniz. Çok doğru yapan kazanır; eşitlikte hızlı olan.',
+            Text(tr('Aynı 10 soruyu sen ve arkadaşın çözersiniz. Çok doğru yapan kazanır; eşitlikte hızlı olan.'),
                 style: TextStyle(color: Colors.white.withValues(alpha: .85), height: 1.4)),
             const SizedBox(height: 16),
             Row(children: [
-              Expanded(child: _MiniStat('Oynanan', '${p.duelsPlayed}')),
-              Expanded(child: _MiniStat('Kazanılan', '${p.duelsWon}')),
+              Expanded(child: _MiniStat(tr('Oynanan'), '${p.duelsPlayed}')),
+              Expanded(child: _MiniStat(tr('Kazanılan'), '${p.duelsWon}')),
             ]),
           ]),
         ),
@@ -111,10 +112,10 @@ class _DuelScreenState extends State<DuelScreen> {
           const SizedBox(height: 16),
           _ResultCard(mine: mine!, theirs: theirs, onShare: () => _share(mine!, reply: theirs != null)),
         ],
-        const SectionTitle('Meydan oku'),
+        SectionTitle(tr('Meydan oku')),
         SCard(
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-            Text('${p.exam.name} sorularıyla yeni bir düello başlat. Önce sen çöz, sonra kodu arkadaşına gönder.',
+            Text(tr('{0} sorularıyla yeni bir düello başlat. Önce sen çöz, sonra kodu arkadaşına gönder.', [p.exam.name]),
                 style: TextStyle(color: c.sub, height: 1.4)),
             const SizedBox(height: 12),
             FilledButton.icon(
@@ -125,18 +126,18 @@ class _DuelScreenState extends State<DuelScreen> {
                     }
                   : null,
               icon: const Icon(Icons.bolt_rounded),
-              label: Text(canPlay ? 'Yeni düello' : 'Bu sınavın içeriği yakında'),
+              label: Text(canPlay ? tr('Yeni düello') : tr('Bu sınavın içeriği yakında')),
             ),
           ]),
         ),
-        const SectionTitle('Koda katıl'),
+        SectionTitle(tr('Koda katıl')),
         SCard(
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             TextField(
               controller: codeCtrl,
               textCapitalization: TextCapitalization.characters,
               decoration: InputDecoration(
-                hintText: 'ABCD-EFGH-JK ya da bağlantı',
+                hintText: tr('ABCD-EFGH-JK ya da bağlantı'),
                 errorText: error,
                 filled: true,
                 fillColor: c.bg,
@@ -145,7 +146,7 @@ class _DuelScreenState extends State<DuelScreen> {
               onSubmitted: (_) => _join(),
             ),
             const SizedBox(height: 12),
-            OutlinedButton.icon(onPressed: _join, icon: const Icon(Icons.login_rounded), label: const Text('Düelloya katıl')),
+            OutlinedButton.icon(onPressed: _join, icon: const Icon(Icons.login_rounded), label: Text(tr('Düelloya katıl'))),
           ]),
         ),
       ]),
@@ -175,13 +176,13 @@ class _ResultCard extends StatelessWidget {
     final c = context.c;
     String head;
     if (theirs == null) {
-      head = 'Sen ${mine.correct}/${Duel.size} yaptın. Şimdi arkadaşına gönder!';
+      head = tr('Sen {0}/{1} yaptın. Şimdi arkadaşına gönder!', [mine.correct, Duel.size]);
     } else if (mine.correct > theirs!.correct || (mine.correct == theirs!.correct && mine.seconds < theirs!.seconds)) {
-      head = 'Kazandın! 🏆';
+      head = tr('Kazandın! 🏆');
     } else if (mine.correct == theirs!.correct && mine.seconds == theirs!.seconds) {
-      head = 'Berabere!';
+      head = tr('Berabere!');
     } else {
-      head = 'Bu sefer arkadaşın kazandı. Rövanş?';
+      head = tr('Bu sefer arkadaşın kazandı. Rövanş?');
     }
     return SCard(
       color: c.emSoft,
@@ -189,8 +190,8 @@ class _ResultCard extends StatelessWidget {
         Text(head, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c.ink)),
         const SizedBox(height: 12),
         Row(children: [
-          Expanded(child: _Side('Sen', mine.correct, mine.seconds)),
-          if (theirs != null) Expanded(child: _Side('Arkadaşın', theirs!.correct, theirs!.seconds)),
+          Expanded(child: _Side(tr('Sen'), mine.correct, mine.seconds)),
+          if (theirs != null) Expanded(child: _Side(tr('Arkadaşın'), theirs!.correct, theirs!.seconds)),
         ]),
         const SizedBox(height: 16),
         Center(
@@ -203,10 +204,10 @@ class _ResultCard extends StatelessWidget {
         const SizedBox(height: 12),
         SelectableText(mine.code, textAlign: TextAlign.center, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, letterSpacing: 2, color: c.ink)),
         const SizedBox(height: 4),
-        Text(theirs == null ? 'Arkadaşın bu kodu Düello › Koda katıl bölümüne yazar.' : 'Sonucunu arkadaşına göndermek için paylaş.',
+        Text(theirs == null ? tr('Arkadaşın bu kodu Düello › Koda katıl bölümüne yazar.') : tr('Sonucunu arkadaşına göndermek için paylaş.'),
             textAlign: TextAlign.center, style: TextStyle(color: c.sub, fontSize: 13)),
         const SizedBox(height: 12),
-        FilledButton.icon(onPressed: onShare, icon: const Icon(Icons.ios_share_rounded), label: const Text('Kodu paylaş')),
+        FilledButton.icon(onPressed: onShare, icon: const Icon(Icons.ios_share_rounded), label: Text(tr('Kodu paylaş'))),
       ]),
     );
   }

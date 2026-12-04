@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Odak modu (Pomodoro): 25/50/90 dakika çalışma + mola. Biten süre günlük
 /// çalışmaya ve seriye eklenir.
@@ -61,7 +62,7 @@ class _FocusScreenState extends State<FocusScreen> {
           onBreak = !onBreak;
           left = onBreak ? (minutes >= 50 ? 10 : 5) * 60 : minutes * 60;
         });
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(onBreak ? 'Harika! Şimdi kısa bir mola.' : 'Mola bitti, yeni oturuma hazırsın.')));
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(onBreak ? tr('Harika! Şimdi kısa bir mola.') : tr('Mola bitti, yeni oturuma hazırsın.'))));
       }
     });
   }
@@ -85,7 +86,7 @@ class _FocusScreenState extends State<FocusScreen> {
       appBar: AppBar(
         backgroundColor: Colors.transparent,
         foregroundColor: Colors.white,
-        title: const Text('Odak modu', style: TextStyle(color: Colors.white)),
+        title: Text(tr('Odak modu'), style: TextStyle(color: Colors.white)),
       ),
       body: SafeArea(
         child: Center(
@@ -94,7 +95,7 @@ class _FocusScreenState extends State<FocusScreen> {
             child: Padding(
               padding: const EdgeInsets.all(24),
               child: Column(children: [
-                Text(onBreak ? 'MOLA' : 'ÇALIŞMA', style: TextStyle(color: c.acc2, fontWeight: FontWeight.w800, letterSpacing: 2)),
+                Text(onBreak ? 'MOLA' : tr('ÇALIŞMA'), style: TextStyle(color: c.acc2, fontWeight: FontWeight.w800, letterSpacing: 2)),
                 const Spacer(),
                 Ring(
                   value: 1 - left / total,
@@ -103,7 +104,7 @@ class _FocusScreenState extends State<FocusScreen> {
                   color: onBreak ? const Color(0xFF34D399) : c.acc2,
                   child: Column(mainAxisSize: MainAxisSize.min, children: [
                     Text(fmtDuration(left), style: const TextStyle(color: Colors.white, fontSize: 56, fontWeight: FontWeight.w800, fontFeatures: [FontFeature.tabularFigures()])),
-                    Text('Bugün ${p.today.focusMinutes} dk odak', style: TextStyle(color: Colors.white.withValues(alpha: .7), fontWeight: FontWeight.w600)),
+                    Text(tr('Bugün {0} dk odak', [p.today.focusMinutes]), style: TextStyle(color: Colors.white.withValues(alpha: .7), fontWeight: FontWeight.w600)),
                   ]),
                 ),
                 const Spacer(),
@@ -126,11 +127,11 @@ class _FocusScreenState extends State<FocusScreen> {
                   child: FilledButton.icon(
                     onPressed: _toggle,
                     icon: Icon(running ? Icons.pause_rounded : Icons.play_arrow_rounded),
-                    label: Text(running ? 'Duraklat' : (left == total ? 'Başla' : 'Sürdür')),
+                    label: Text(running ? tr('Duraklat') : (left == total ? tr('Başla') : tr('Sürdür'))),
                   ),
                 ),
                 const SizedBox(height: 10),
-                Text('İpucu: telefonu ters çevir, bildirimleri sustur. Süre seriye ve günlük çalışmana eklenir.',
+                Text(tr('İpucu: telefonu ters çevir, bildirimleri sustur. Süre seriye ve günlük çalışmana eklenir.'),
                     textAlign: TextAlign.center, style: TextStyle(color: Colors.white.withValues(alpha: .65), fontSize: 13)),
               ]),
             ),

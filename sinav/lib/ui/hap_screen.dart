@@ -8,6 +8,7 @@ import '../core/models.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../l10n/l10n.dart';
 
 /// Hap bilgi kartları: dokununca döner; "Biliyorum" / "Tekrar et".
 class HapScreen extends StatefulWidget {
@@ -50,18 +51,18 @@ class _HapScreenState extends State<HapScreen> {
       bottomNavigationBar: const AdBannerBar(AdPage.hap),
       appBar: AppBar(title: Text(widget.title)),
       body: total == 0
-          ? const EmptyState(icon: Icons.medication_outlined, title: 'Hap bilgi yok', text: 'Bu sınav için hap bilgiler yakında eklenecek.')
+          ? EmptyState(icon: Icons.medication_outlined, title: tr('Hap bilgi yok'), text: tr('Bu sınav için hap bilgiler yakında eklenecek.'))
           : i >= total
               ? EmptyState(
                   icon: Icons.celebration_outlined,
-                  title: 'Tamamlandı',
-                  text: '$total kartın $known tanesini biliyordun. Bilmediklerin tekrar listende.',
+                  title: tr('Tamamlandı'),
+                  text: tr('{0} kartın {1} tanesini biliyordun. Bilmediklerin tekrar listende.', [total, known]),
                   action: FilledButton(
                     onPressed: () => setState(() {
                       i = 0;
                       known = 0;
                     }),
-                    child: const Text('Baştan başla'),
+                    child: Text(tr('Baştan başla')),
                   ),
                 )
               : Center(
@@ -87,18 +88,18 @@ class _HapScreenState extends State<HapScreen> {
                             child: FilledButton.icon(
                                 onPressed: () => setState(() => sponsor = false),
                                 icon: const Icon(Icons.arrow_forward_rounded),
-                                label: const Text('Kartlara devam et')),
+                                label: Text(tr('Kartlara devam et'))),
                           )
                         else if (!flipped)
                           SizedBox(
                             width: double.infinity,
-                            child: FilledButton(onPressed: () => setState(() => flipped = true), child: const Text('Cevabı göster')),
+                            child: FilledButton(onPressed: () => setState(() => flipped = true), child: Text(tr('Cevabı göster'))),
                           )
                         else
                           Row(children: [
-                            Expanded(child: OutlinedButton.icon(onPressed: () => _next(false), icon: const Icon(Icons.replay_rounded), label: const Text('Tekrar et'))),
+                            Expanded(child: OutlinedButton.icon(onPressed: () => _next(false), icon: const Icon(Icons.replay_rounded), label: Text(tr('Tekrar et')))),
                             const SizedBox(width: 12),
-                            Expanded(child: FilledButton.icon(onPressed: () => _next(true), icon: const Icon(Icons.check_rounded), label: const Text('Biliyorum'))),
+                            Expanded(child: FilledButton.icon(onPressed: () => _next(true), icon: const Icon(Icons.check_rounded), label: Text(tr('Biliyorum')))),
                           ]),
                       ]),
                     ),
@@ -144,7 +145,7 @@ class _FlipCard extends StatelessWidget {
                 ),
                 child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
                   if (hap.hot && !back) ...[
-                    Pill('SINAVDA ÇIKAR', bg: c.acc, fg: c.dark ? const Color(0xFF08102A) : Colors.white),
+                    Pill(tr('SINAVDA ÇIKAR'), bg: c.acc, fg: c.dark ? const Color(0xFF08102A) : Colors.white),
                     const SizedBox(height: 18),
                   ],
                   if (back) ...[Icon(Icons.lightbulb_outline_rounded, color: c.em, size: 34), const SizedBox(height: 14)],
@@ -155,7 +156,7 @@ class _FlipCard extends StatelessWidget {
                   ),
                   if (!back) ...[
                     const SizedBox(height: 22),
-                    Text('Çevirmek için dokun', style: TextStyle(color: Colors.white.withValues(alpha: .65), fontWeight: FontWeight.w600)),
+                    Text(tr('Çevirmek için dokun'), style: TextStyle(color: Colors.white.withValues(alpha: .65), fontWeight: FontWeight.w600)),
                   ],
                 ]),
               ),
