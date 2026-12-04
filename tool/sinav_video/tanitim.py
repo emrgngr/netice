@@ -707,11 +707,11 @@ def concat(parts, out, music):
               '[0:a]asplit=2[v][sc];[m][sc]sidechaincompress=threshold=0.02:ratio=10:attack=20:release=400[md];'
               '[v][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]')
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-stream_loop', '-1', '-i', music, '-filter_complex', fc,
-                        '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', f'{total:.3f}',
+                        '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', f'{total:.3f}',
                         '-movflags', '+faststart', out], check=True)
     else:
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:v', 'copy',
-                        '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out], check=True)
+                        '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', out], check=True)
     os.remove(raw)
     os.remove(lst)
 
