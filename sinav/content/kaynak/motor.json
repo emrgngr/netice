@@ -45,6 +45,26 @@
     {
      "f": "ABS ne işe yarar?",
      "b": "Frenlemede tekerlek kilitlenmesini önler."
+    },
+    {
+     "f": "Dört zaman sırası?",
+     "b": "Emme - sıkıştırma - ateşleme (iş) - egzoz."
+    },
+    {
+     "f": "Dizel motorda ateşleme?",
+     "b": "Sıkıştırılıp ısınan havaya püskürtülen yakıt kendiliğinden yanar."
+    },
+    {
+     "f": "Virajda tekerleklerin farklı hızda dönmesini sağlayan?",
+     "b": "Diferansiyel."
+    },
+    {
+     "f": "Akü sökme sırası?",
+     "b": "Önce eksi (-), sonra artı (+)."
+    },
+    {
+     "f": "ABS'li araçta acil fren?",
+     "b": "Pedala kuvvetle ve sürekli basılır, pompalanmaz."
     }
    ],
    "questions": [
@@ -169,6 +189,528 @@
      ],
      "a": 0,
      "e": "Sistem basınçlıdır; kapak açılırsa kaynar su fışkırır."
+    },
+    {
+     "q": "Dört zamanlı bir motorda zamanların doğru sırası hangisidir?",
+     "o": [
+      "Sıkıştırma - emme - egzoz - ateşleme",
+      "Emme - sıkıştırma - ateşleme (iş) - egzoz",
+      "Egzoz - emme - ateşleme - sıkıştırma",
+      "Ateşleme - emme - sıkıştırma - egzoz",
+      "Emme - egzoz - sıkıştırma - ateşleme"
+     ],
+     "a": 1,
+     "e": "Dört zamanlı motorda karışım önce emilir, sıkıştırılır, ateşlenerek iş üretir ve sonra egzozdan atılır.",
+     "l": 2
+    },
+    {
+     "q": "Dizel motorlarda yakıt nasıl ateşlenir?",
+     "o": [
+      "Buji kıvılcımıyla",
+      "Marş motorunun ısısıyla",
+      "Akünün doğrudan akımıyla",
+      "Sıkıştırılarak ısınan havanın içine püskürtülen yakıtın kendiliğinden tutuşmasıyla",
+      "Egzoz gazlarının ısısıyla"
+     ],
+     "a": 3,
+     "e": "Dizel motorda buji yoktur; yüksek basınçla ısınan havaya püskürtülen yakıt kendiliğinden yanar.",
+     "l": 2
+    },
+    {
+     "q": "Dizel motorlarda, özellikle soğuk havada ilk çalıştırmayı kolaylaştıran parça hangisidir?",
+     "o": [
+      "Kızdırma bujisi",
+      "Ateşleme bobini",
+      "Distribütör",
+      "Karbüratör",
+      "Termostat"
+     ],
+     "a": 0,
+     "e": "Kızdırma bujisi yanma odasını ısıtarak soğuk motorun daha kolay çalışmasını sağlar.",
+     "l": 3
+    },
+    {
+     "q": "Motorun ilk hareketini sağlayarak çalışmasına yardım eden parça hangisidir?",
+     "o": [
+      "Alternatör",
+      "Radyatör",
+      "Marş motoru",
+      "Amortisör",
+      "Diferansiyel"
+     ],
+     "a": 2,
+     "e": "Kontak çevrildiğinde marş motoru krank milini döndürerek motorun ilk hareketini sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Motorun ürettiği hareketi vites kutusuna ileten ya da bu bağlantıyı geçici olarak kesen sistem hangisidir?",
+     "o": [
+      "Diferansiyel",
+      "Direksiyon",
+      "Debriyaj",
+      "Fren",
+      "Süspansiyon"
+     ],
+     "a": 2,
+     "e": "Debriyaj, vites değiştirme ve kalkışta motor ile vites kutusu arasındaki bağlantıyı kurar ya da keser.",
+     "l": 1
+    },
+    {
+     "q": "Virajlarda iç ve dış tekerleklerin farklı hızlarda dönmesini sağlayan parça hangisidir?",
+     "o": [
+      "Debriyaj",
+      "Kardan mili",
+      "Volan",
+      "Diferansiyel",
+      "Termostat"
+     ],
+     "a": 3,
+     "e": "Virajda dış tekerlek daha uzun yol alır; diferansiyel tekerleklerin farklı hızda dönmesine izin verir.",
+     "l": 2
+    },
+    {
+     "q": "Arkadan itişli araçlarda vites kutusundan gelen hareketi diferansiyele ileten parça hangisidir?",
+     "o": [
+      "Krank mili",
+      "Kam mili",
+      "Rot",
+      "Kardan mili",
+      "Amortisör"
+     ],
+     "a": 3,
+     "e": "Kardan mili, vites kutusu ile arka diferansiyel arasında hareket iletimini sağlar.",
+     "l": 3
+    },
+    {
+     "q": "Motorun soğukken çabuk ısınmasını sağlayan ve çalışma sıcaklığını düzenleyen soğutma sistemi parçası hangisidir?",
+     "o": [
+      "Radyatör kapağı",
+      "Fan kayışı",
+      "Hava filtresi",
+      "Termostat",
+      "Yağ pompası"
+     ],
+     "a": 3,
+     "e": "Termostat, motor soğukken suyun radyatöre gitmesini engelleyerek motorun çabuk ısınmasını sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Seyir hâlinde gösterge panelindeki şarj (akü) ikaz lambasının yanması genellikle neyi gösterir?",
+     "o": [
+      "Yakıtın bittiğini",
+      "Lastik basıncının yüksek olduğunu",
+      "Farların açık olduğunu",
+      "Şarj sisteminde (alternatör ya da kayış) arıza olduğunu",
+      "Kapının açık olduğunu"
+     ],
+     "a": 3,
+     "e": "Şarj lambası, alternatörün aküyü doldurmadığını gösterir; çoğunlukla alternatör ya da kayış arızası vardır.",
+     "l": 2
+    },
+    {
+     "q": "Akü kutup başları sökülürken hangi sıra izlenmelidir?",
+     "o": [
+      "Önce artı (+), sonra eksi (-) kutup sökülür",
+      "İki kutup aynı anda sökülür",
+      "Önce eksi (-), sonra artı (+) kutup sökülür",
+      "Sıra önemli değildir",
+      "Yalnız artı kutup sökülür"
+     ],
+     "a": 2,
+     "e": "Önce eksi kutup sökülürse anahtar gövdeye değdiğinde kısa devre ve kıvılcım riski azalır.",
+     "l": 3
+    },
+    {
+     "q": "Motor yağ seviyesi kontrolü için en doğru koşul hangisidir?",
+     "o": [
+      "Motor çalışırken ve yokuşta",
+      "Araç hareket hâlindeyken",
+      "Motor yüksek devirdeyken",
+      "Araç eğimli bir yerde, motor sıcakken hemen",
+      "Araç düz zeminde ve motor durdurulduktan bir süre sonra"
+     ],
+     "a": 4,
+     "e": "Yağın karterde toplanması için motor durdurulduktan sonra beklenir ve araç düz zeminde olmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Yağ seviye çubuğunda yağ izi hangi aralıkta olmalıdır?",
+     "o": [
+      "Alt (min) ile üst (max) işaretleri arasında",
+      "Alt işaretin altında",
+      "Üst işaretin üstünde",
+      "Çubuğun en ucunda",
+      "Çubukta hiç yağ izi olmamalı"
+     ],
+     "a": 0,
+     "e": "Yağ seviyesi çubuktaki iki işaret arasında olmalıdır; eksiklik de fazlalık da motora zarar verir.",
+     "l": 1
+    },
+    {
+     "q": "Lastik basıncı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Lastik basıncı uzun yolculuktan hemen sonra ölçülmelidir",
+      "Lastik basıncı lastikler soğukken ölçülmelidir",
+      "Lastik basıncının yakıt tüketimine etkisi yoktur",
+      "Lastik basıncı yalnız yazın kontrol edilir",
+      "Basınç ne kadar yüksekse o kadar güvenlidir"
+     ],
+     "a": 1,
+     "e": "Sıcak lastikte basınç yükseldiği için doğru değer lastikler soğukken ölçülür.",
+     "l": 2
+    },
+    {
+     "q": "Lastiklerin her iki kenarından (omuzlarından) fazla aşınması genellikle neyi gösterir?",
+     "o": [
+      "Lastik basıncının düşük olduğunu",
+      "Lastik basıncının yüksek olduğunu",
+      "Frenlerin çok iyi olduğunu",
+      "Akünün zayıf olduğunu",
+      "Yağın eksik olduğunu"
+     ],
+     "a": 0,
+     "e": "Düşük basınçlı lastik ortadan çöker ve yükü kenarlarına bindirir; bu yüzden kenarlar aşınır.",
+     "l": 3
+    },
+    {
+     "q": "Lastiklerin yalnızca orta kısmından fazla aşınması genellikle neyi gösterir?",
+     "o": [
+      "Lastik basıncının düşük olduğunu",
+      "Rot ayarının çok iyi olduğunu",
+      "Amortisörlerin yeni olduğunu",
+      "Fren hidroliğinin eksik olduğunu",
+      "Lastik basıncının fazla olduğunu"
+     ],
+     "a": 4,
+     "e": "Fazla şişirilen lastik ortadan kabarır ve yolla en çok orta kısmı temas eder.",
+     "l": 3
+    },
+    {
+     "q": "Belirli bir hızda direksiyonda titreme oluşması genellikle hangi arızayı gösterir?",
+     "o": [
+      "Tekerlek balans ayarının bozuk olmasını",
+      "Yakıtın az olmasını",
+      "Akünün zayıf olmasını",
+      "Farların ayarsız olmasını",
+      "Silecek lastiğinin eskimesini"
+     ],
+     "a": 0,
+     "e": "Balansı bozuk tekerlek belirli hızlarda titreşim yapar ve bu titreşim direksiyona yansır.",
+     "l": 2
+    },
+    {
+     "q": "Düz yolda giderken aracın sürekli bir tarafa çekmesi ve lastiklerin düzensiz aşınması genellikle hangi ayarın bozuk olduğunu gösterir?",
+     "o": [
+      "Far ayarı",
+      "Rot (ön düzen) ayarı",
+      "Koltuk ayarı",
+      "Ayna ayarı",
+      "Rölanti ayarı"
+     ],
+     "a": 1,
+     "e": "Rot ayarı bozuk olan araç bir yöne çeker ve lastikleri düzensiz aşındırır.",
+     "l": 2
+    },
+    {
+     "q": "Yol sarsıntılarını sönümleyerek aracın yol tutuşunu ve konforunu sağlayan parça hangisidir?",
+     "o": [
+      "Alternatör",
+      "Radyatör",
+      "Buji",
+      "Diferansiyel",
+      "Amortisör"
+     ],
+     "a": 4,
+     "e": "Amortisör, yay hareketlerini sönümleyerek tekerleklerin yola temasını ve sürüş konforunu korur.",
+     "l": 1
+    },
+    {
+     "q": "Egzoz gazındaki zararlı maddeleri daha az zararlı gazlara dönüştüren parça hangisidir?",
+     "o": [
+      "Susturucu",
+      "Hava filtresi",
+      "Katalitik konvertör",
+      "Yakıt filtresi",
+      "Termostat"
+     ],
+     "a": 2,
+     "e": "Katalitik konvertör, egzozdaki zehirli gazları kimyasal tepkimeyle daha az zararlı hâle getirir.",
+     "l": 2
+    },
+    {
+     "q": "Hava filtresinin tıkanması motorda hangi sonuca yol açar?",
+     "o": [
+      "Motor gücünün düşmesine ve yakıt tüketiminin artmasına",
+      "Yağ tüketiminin tamamen durmasına",
+      "Akünün daha hızlı dolmasına",
+      "Frenlerin daha iyi tutmasına",
+      "Lastik ömrünün uzamasına"
+     ],
+     "a": 0,
+     "e": "Tıkalı filtre motora yeterli hava gitmesini engeller; güç düşer ve yakıt tüketimi artar.",
+     "l": 2
+    },
+    {
+     "q": "Fren hidroliği seviyesinin azalması hangi sonuca yol açabilir?",
+     "o": [
+      "Motorun hararet yapmasına",
+      "Akünün boşalmasına",
+      "Fren pedalının boşa gitmesine ve frenlerin tutmamasına",
+      "Farların sönmesine",
+      "Direksiyonun ağırlaşmasına"
+     ],
+     "a": 2,
+     "e": "Hidrolik frenlerde basıncı ileten sıvı azalırsa pedal boşa gider ve fren etkisi kaybolur.",
+     "l": 2
+    },
+    {
+     "q": "Uzun yokuş inişlerinde frenlerin aşırı ısınıp tutmamasını önlemek için ne yapılmalıdır?",
+     "o": [
+      "Vites boşa alınmalıdır",
+      "Düşük vitese geçilerek motor freninden yararlanılmalıdır",
+      "Kontak kapatılmalıdır",
+      "Frene sürekli basılı tutulmalıdır",
+      "El freni çekilerek inilmelidir"
+     ],
+     "a": 1,
+     "e": "Düşük vites motor frenini devreye sokar; frenler sürekli kullanılmadığı için ısınmaz.",
+     "l": 2
+    },
+    {
+     "q": "ABS donanımlı bir araçta ani frenleme gereken durumda sürücü ne yapmalıdır?",
+     "o": [
+      "Fren pedalına aralıklarla pompalayarak basmalıdır",
+      "El frenini çekmelidir",
+      "Vitesi boşa alıp fren yapmamalıdır",
+      "Fren pedalına kuvvetle ve sürekli basmalıdır",
+      "Direksiyonu bırakmalıdır"
+     ],
+     "a": 3,
+     "e": "ABS kilitlenmeyi kendisi önlediğinden pedal pompalanmaz; kuvvetle ve kesintisiz basılır.",
+     "l": 3
+    },
+    {
+     "q": "Kaygan zeminde aracın savrulmasını, tekerleklerin frenlenmesini ve motor gücünü ayarlayarak önlemeye çalışan güvenlik sistemi hangisidir?",
+     "o": [
+      "Klima",
+      "Hız sabitleyici",
+      "Park sensörü",
+      "Navigasyon",
+      "ESP (elektronik denge programı)"
+     ],
+     "a": 4,
+     "e": "ESP, aracın savrulmaya başladığını algılayıp tekerlekleri ayrı ayrı frenleyerek denge sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Su birikintisinden geçtikten sonra frenleri ıslanan sürücü ne yapmalıdır?",
+     "o": [
+      "Hızını artırmalıdır",
+      "El frenini çekerek gitmelidir",
+      "Hiç fren yapmamalıdır",
+      "Vitesi boşa almalıdır",
+      "Güvenli bir yerde hafifçe frene basarak frenleri kurutmalıdır"
+     ],
+     "a": 4,
+     "e": "Islanan balatalar iyi tutmaz; kısa ve hafif frenlemelerle ısıtılıp kurutulur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi yakıt tasarrufu sağlayan bir sürüş alışkanlığıdır?",
+     "o": [
+      "Lastik basıncını düşük tutmak",
+      "Araçta gereksiz yük taşımak",
+      "Motoru uzun süre rölantide çalıştırmak",
+      "Yüksek devirde düşük viteste gitmek",
+      "Ani hızlanma ve ani frenden kaçınmak"
+     ],
+     "a": 4,
+     "e": "Yumuşak hızlanıp yavaşlamak, yakıt tüketimini ve egzoz salınımını azaltır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi yakıt tüketimini artıran bir durumdur?",
+     "o": [
+      "Hava filtresinin temiz olması",
+      "Lastik basıncının düşük olması",
+      "Motorun düzenli bakımlı olması",
+      "Uygun viteste gitmek",
+      "Sabit hızla seyretmek"
+     ],
+     "a": 1,
+     "e": "Düşük basınçlı lastiklerin yuvarlanma direnci artar, bu da daha fazla yakıt harcanmasına yol açar.",
+     "l": 1
+    },
+    {
+     "q": "Krank milinin hareketini kam miline ileten kayış koparsa ne olabilir?",
+     "o": [
+      "Yalnızca klima çalışmaz",
+      "Farlar söner ama motor çalışmaya devam eder",
+      "Motor durur ve supaplar hasar görebilir",
+      "Hiçbir etkisi olmaz",
+      "Yalnızca radyo çalışmaz"
+     ],
+     "a": 2,
+     "e": "Triger kayışı koparsa motor zamanlaması bozulur; motor durur ve pistonlar supaplara çarparak hasar verebilir.",
+     "l": 3
+    },
+    {
+     "q": "Radyatördeki soğutma suyunun eksilmesi hangi sonucu doğurur?",
+     "o": [
+      "Akünün aşırı dolmasına",
+      "Lastiklerin aşınmasına",
+      "Motorun hararet yapmasına",
+      "Farların zayıflamasına",
+      "Fren mesafesinin kısalmasına"
+     ],
+     "a": 2,
+     "e": "Soğutma suyu azalırsa motor ısısı atılamaz ve motor aşırı ısınır.",
+     "l": 1
+    },
+    {
+     "q": "Gösterge panelindeki ikaz lambaları kırmızı renkteyse bu genellikle ne anlama gelir?",
+     "o": [
+      "Sadece bilgi verildiğini",
+      "Acil müdahale gerektiren ciddi bir durumu",
+      "Sistemin normal çalıştığını",
+      "Farların açık olduğunu",
+      "Müzik sisteminin açık olduğunu"
+     ],
+     "a": 1,
+     "e": "Kırmızı ikaz lambaları genellikle aracın durdurulmasını gerektirebilecek ciddi arızaları bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Akünün görevi aşağıdakilerden hangisidir?",
+     "o": [
+      "Motoru soğutmak",
+      "Elektrik enerjisini depolayıp motor çalışmazken araca elektrik sağlamak",
+      "Yakıtı püskürtmek",
+      "Egzoz gazlarını temizlemek",
+      "Frenleri hidrolikle beslemek"
+     ],
+     "a": 1,
+     "e": "Akü, elektriği kimyasal enerji olarak depolar; marş için ve motor çalışmazken elektrik verir.",
+     "l": 1
+    },
+    {
+     "q": "Benzinli motorlarda bujinin kıvılcım üretebilmesi için gereken yüksek gerilimi sağlayan parça hangisidir?",
+     "o": [
+      "Ateşleme bobini",
+      "Alternatör",
+      "Marş motoru",
+      "Termostat",
+      "Yakıt pompası"
+     ],
+     "a": 0,
+     "e": "Ateşleme bobini akünün düşük gerilimini bujiye gidecek yüksek gerilime dönüştürür.",
+     "l": 3
+    },
+    {
+     "q": "Motor yağının görevleri arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Sürtünmeyi azaltmak",
+      "Motor parçalarının aşınmasını önlemek",
+      "Motorun soğutulmasına yardım etmek",
+      "Yakıtı ateşlemek",
+      "Parçaları temiz tutmak"
+     ],
+     "a": 3,
+     "e": "Yağ; yağlama, soğutmaya yardım, temizleme ve sızdırmazlık görevi yapar; ateşleme bujinin işidir.",
+     "l": 2
+    },
+    {
+     "q": "Yakıt deposundan gelen yakıttaki kir ve tortuyu tutan parça hangisidir?",
+     "o": [
+      "Hava filtresi",
+      "Yağ filtresi",
+      "Yakıt filtresi",
+      "Polen filtresi",
+      "Susturucu"
+     ],
+     "a": 2,
+     "e": "Yakıt filtresi, enjektörlerin tıkanmaması için yakıttaki yabancı maddeleri süzer.",
+     "l": 1
+    },
+    {
+     "q": "Egzozdan beyaz ve yoğun duman çıkmasının olası nedeni hangisidir?",
+     "o": [
+      "Hava filtresinin temiz olması",
+      "Silindir kapak contasının yanması nedeniyle soğutma suyunun yanma odasına karışması",
+      "Akünün tam dolu olması",
+      "Lastik basıncının fazla olması",
+      "Yakıt deposunun dolu olması"
+     ],
+     "a": 1,
+     "e": "Yoğun beyaz duman, soğutma suyunun yanma odasında yandığını gösterebilir; genellikle conta arızasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aracın far ayarı bozuksa en önemli sakıncası ne olur?",
+     "o": [
+      "Yakıt tüketimi azalır",
+      "Motor hararet yapar",
+      "Frenler tutmaz",
+      "Vites geçişleri zorlaşır",
+      "Yolu yeterince aydınlatamaz ya da karşı sürücülerin gözünü kamaştırır"
+     ],
+     "a": 4,
+     "e": "Ayarı bozuk farlar ya yolu iyi göstermez ya da karşıdan gelenleri kamaştırarak kazaya yol açar.",
+     "l": 2
+    },
+    {
+     "q": "Motorun hararet yapmasının nedenleri arasında aşağıdakilerden hangileri sayılabilir?\nI. Soğutma suyunun eksik olması\nII. Termostatın kapalı konumda arızalanması\nIII. Vantilatör (fan) kayışının kopması",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Su eksikliği, kapalı kalan termostat ve kopan fan kayışı soğutma sistemini bozarak hararete yol açar.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Lastiklerle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Kış koşullarında kış lastiği yol tutuşunu artırır.\nII. Diş derinliği azaldıkça ıslak zeminde fren mesafesi uzar.\nIII. Aynı dingildeki lastiklerin farklı tip ve ebatta olması önerilir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Kış lastiği soğukta tutuşu artırır ve aşınmış diş fren mesafesini uzatır; aynı dingilde lastiklerin ise aynı tip ve ebatta olması gerekir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Araçta bulundurulması gereken ve arıza durumunda diğer sürücüleri uyarmak için yola konan üçgen biçimli gereç hangisidir?",
+     "o": [
+      "Yansıtıcı uyarı üçgeni (reflektör)",
+      "Takoz",
+      "Kriko",
+      "Çekme halatı",
+      "Kar zinciri"
+     ],
+     "a": 0,
+     "e": "Reflektör arızalı aracın gerisine ve önüne konarak diğer sürücüleri önceden uyarır.",
+     "l": 1
+    },
+    {
+     "q": "Kontak açıkken yanan, motor çalıştıktan kısa süre sonra sönmesi gereken yağ basınç ikaz lambası seyir hâlinde yanık kalırsa ne düşünülmelidir?",
+     "o": [
+      "Motorda yağ basıncının yetersiz olduğu",
+      "Akünün tam dolu olduğu",
+      "Farların açık kaldığı",
+      "Lastik basıncının fazla olduğu",
+      "Yakıt deposunun dolu olduğu"
+     ],
+     "a": 0,
+     "e": "Yağ basınç lambası seyir hâlinde yanıyorsa motor yeterince yağlanmıyordur ve ciddi hasar riski vardır.",
+     "l": 2
     }
    ]
   }

@@ -41,6 +41,26 @@
     {
      "f": "Öfkelenince ne yapılmalı?",
      "b": "Sakinleşmek, tartışmaya girmemek."
+    },
+    {
+     "f": "Trafik adabı nedir?",
+     "b": "Kurallara uymanın ötesinde saygılı, nazik ve anlayışlı davranmak."
+    },
+    {
+     "f": "Saldırgan sürücüyle karşılaşınca?",
+     "b": "Karşılık vermeden, sakin kalıp uzaklaşmak."
+    },
+    {
+     "f": "Yorgunluk hissedince?",
+     "b": "Güvenli yerde mola verip dinlenmek."
+    },
+    {
+     "f": "Kural ile adap farkı?",
+     "b": "Kural yazılı ve yaptırımlı; adap nezakete dayalı, kuralı tamamlar."
+    },
+    {
+     "f": "Kaldırıma park kimin hakkını ihlal eder?",
+     "b": "Yayaların (özellikle engelli ve bebek arabalılar)."
     }
    ],
    "questions": [
@@ -166,6 +186,528 @@
      ],
      "a": 0,
      "e": "Hoşgörü, başkalarının hatalarına anlayışla yaklaşmaktır."
+    },
+    {
+     "q": "Trafik adabı en doğru şekilde nasıl tanımlanır?",
+     "o": [
+      "Yalnızca hız sınırlarına uymak",
+      "Sadece trafik cezası almamaya çalışmak",
+      "Aracın bakımlarını zamanında yaptırmak",
+      "Trafikte kurallara uymanın yanında diğer insanlara saygılı, nazik ve anlayışlı davranmak",
+      "Her zaman en hızlı yolu seçmek"
+     ],
+     "a": 3,
+     "e": "Trafik adabı, yazılı kuralların ötesinde trafikteki herkese karşı saygı ve nezaket göstermektir.",
+     "l": 1
+    },
+    {
+     "q": "Yaya geçidinde yavaş yürüyen yaşlı bir kişiyi bekleyen sürücünün sabırlı davranması hangi değeri gösterir?",
+     "o": [
+      "Bencillik",
+      "Aceleci olmak",
+      "Bilgisizlik",
+      "Kayıtsızlık",
+      "Saygı ve hoşgörü"
+     ],
+     "a": 4,
+     "e": "Yaşlı yayaya sabırla yol vermek saygı ve hoşgörünün göstergesidir.",
+     "l": 1
+    },
+    {
+     "q": "Kavşakta önünü kesen sürücüye öfkeyle el kol hareketi yapmak yerine sakin kalmak hangi davranışı yansıtır?",
+     "o": [
+      "Saldırganlık",
+      "Rekabet",
+      "Öfke kontrolü",
+      "Dikkatsizlik",
+      "Bencillik"
+     ],
+     "a": 2,
+     "e": "Olumsuz bir durumda sakin kalmak öfkenin kontrol altında tutulduğunu gösterir ve olası tartışmaları önler.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi trafik adabına aykırı bir davranıştır?",
+     "o": [
+      "Sırasını beklemek",
+      "Trafik sıkışıklığında emniyet şeridinden ilerlemek",
+      "Yayaya yol vermek",
+      "Sinyal vererek şerit değiştirmek",
+      "Gece kısa far kullanmak"
+     ],
+     "a": 1,
+     "e": "Emniyet şeridi acil durumlar içindir; orayı kullanmak hem kural ihlali hem de saygısızlıktır.",
+     "l": 1
+    },
+    {
+     "q": "Trafikte gereksiz yere korna çalmanın başlıca olumsuz etkisi nedir?",
+     "o": [
+      "Gürültü kirliliğine ve insanların rahatsız olmasına yol açar",
+      "Trafiğin hızlanmasını sağlar",
+      "Kazaları önler",
+      "Yakıt tasarrufu sağlar",
+      "Yayaların daha hızlı geçmesini sağlar"
+     ],
+     "a": 0,
+     "e": "Gereksiz korna gürültü kirliliği yaratır, insanları gerer ve stres düzeyini artırır.",
+     "l": 1
+    },
+    {
+     "q": "Şerit değiştirmek için sinyal veren bir sürücüye aralık bırakarak geçiş imkânı tanımak hangi değerle ilgilidir?",
+     "o": [
+      "Rekabet",
+      "Bencillik",
+      "Aşırı hız",
+      "Kural ihlali",
+      "Nezaket ve yardımlaşma"
+     ],
+     "a": 4,
+     "e": "Diğer sürücüye geçiş kolaylığı sağlamak nezaketin ve yardımlaşmanın bir örneğidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir sürücünün kendi hatasını kabul edip el işaretiyle özür dilemesi trafikte hangi sonuca katkı sağlar?",
+     "o": [
+      "Tartışmanın büyümesine",
+      "Gerginliğin azalmasına",
+      "Kural ihlalinin artmasına",
+      "Trafiğin yavaşlamasına",
+      "Kazanın artmasına"
+     ],
+     "a": 1,
+     "e": "Hatayı kabullenmek karşı tarafın öfkesini yatıştırır ve trafikte gerginliği azaltır.",
+     "l": 2
+    },
+    {
+     "q": "Sürücünün yorgun ve uykusuzken araç kullanmaması hangi değerle ilgilidir?",
+     "o": [
+      "Sorumluluk",
+      "Hoşgörü",
+      "Cömertlik",
+      "Rekabet",
+      "Alçakgönüllülük"
+     ],
+     "a": 0,
+     "e": "Kendi ve başkalarının güvenliğini düşünerek yorgunken araç kullanmamak sorumluluk bilincidir.",
+     "l": 2
+    },
+    {
+     "q": "Uzun yolculukta yorgunluk hisseden bir sürücü için en doğru davranış hangisidir?",
+     "o": [
+      "Güvenli bir yerde mola verip dinlenmek",
+      "Hızını artırarak yolu bir an önce bitirmek",
+      "Camları açıp yoluna devam etmek",
+      "Yüksek sesle müzik açarak devam etmek",
+      "Önündeki araca yakın giderek dikkatini toplamak"
+     ],
+     "a": 0,
+     "e": "Yorgunluk dikkat ve tepki süresini düşürür; tek güvenli çözüm mola verip dinlenmektir.",
+     "l": 1
+    },
+    {
+     "q": "Engelli park yerine park etmek neden trafik adabına aykırıdır?",
+     "o": [
+      "Park yeri çok geniş olduğu için",
+      "Ücretsiz olduğu için",
+      "Yolun ortasında bulunduğu için",
+      "Engelli bireylerin kullanımına ayrılmış hakkı gasp ettiği için",
+      "Gece kullanılamadığı için"
+     ],
+     "a": 3,
+     "e": "Engelli park yerleri ihtiyacı olanlar için ayrılmıştır; başkalarının kullanması onların hakkını engeller.",
+     "l": 1
+    },
+    {
+     "q": "Trafikte 'empati' kavramına en uygun örnek hangisidir?",
+     "o": [
+      "Bisiklet yolunu park için kullanmak",
+      "Bisikletliye korna çalmak",
+      "Bisikletlinin önünü kesmek",
+      "Bisikletliyi çok yakından sollamak",
+      "Bisikletli birini sollarken onun yerinde olsa nasıl hissedeceğini düşünerek mesafe bırakmak"
+     ],
+     "a": 4,
+     "e": "Empati, kendini başkasının yerine koymaktır; bisikletli için güvenli mesafe bırakmak bunun bir örneğidir.",
+     "l": 2
+    },
+    {
+     "q": "Araç içinden yola çöp atmak hangi açıdan yanlış bir davranıştır?",
+     "o": [
+      "Çevreyi kirletir ve diğer sürücüler için tehlike oluşturabilir",
+      "Aracın hızını düşürür",
+      "Yakıt tüketimini artırır",
+      "Aracın değerini düşürür",
+      "Farları bozar"
+     ],
+     "a": 0,
+     "e": "Yola atılan çöp hem çevreyi kirletir hem de diğer araçların sürücüleri için tehlike yaratabilir.",
+     "l": 1
+    },
+    {
+     "q": "Trafikte öfkeyi artıran durumlardan biri olan 'acele etme' davranışını azaltmak için sürücü ne yapabilir?",
+     "o": [
+      "Daha hızlı araç almak",
+      "Kırmızı ışıkta geçmek",
+      "Sürekli şerit değiştirmek",
+      "Yolculuğa zamanında ve yeterli süre ayırarak çıkmak",
+      "Korna çalmak"
+     ],
+     "a": 3,
+     "e": "Yolculuğu planlayıp erken çıkan sürücü acele etmez, bu da daha sakin ve güvenli sürüş sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Bir sürücünün önündeki araca çok yakın giderek ışık yakıp sindirmeye çalışması nasıl değerlendirilir?",
+     "o": [
+      "Nazik bir uyarıdır",
+      "Trafik adabına uygundur",
+      "Yardımlaşmadır",
+      "Saldırgan ve tehlikeli bir davranıştır",
+      "Sabır göstergesidir"
+     ],
+     "a": 3,
+     "e": "Öndeki aracı sıkıştırmak saldırgan bir davranıştır ve ani frende arkadan çarpmaya yol açabilir.",
+     "l": 2
+    },
+    {
+     "q": "Yağışlı havada otobüs durağında bekleyen insanları ıslatmamak için hızını düşüren sürücü hangi değeri gösterir?",
+     "o": [
+      "Bencillik",
+      "Aşırı temkin",
+      "Kural dışılık",
+      "Kayıtsızlık",
+      "Duyarlılık ve nezaket"
+     ],
+     "a": 4,
+     "e": "Başkalarının rahatını düşünmek ve onları ıslatmamaya özen göstermek duyarlılık ve nezakettir.",
+     "l": 1
+    },
+    {
+     "q": "Trafik kazası yerine merakla bakmak için yavaşlayan sürücülerin bu davranışı neye yol açabilir?",
+     "o": [
+      "Yardım ekiplerinin hızlanmasına",
+      "Yaralıların daha iyi olmasına",
+      "Trafik sıkışıklığına ve yeni kazalara",
+      "Yolun açılmasına",
+      "Kazanın daha iyi anlaşılmasına"
+     ],
+     "a": 2,
+     "e": "Merakla yavaşlayan sürücüler trafiği yığar, ekiplerin işini zorlaştırır ve zincirleme kazalara yol açabilir.",
+     "l": 2
+    },
+    {
+     "q": "Kaza yerinde toplanıp cep telefonuyla yaralıların fotoğrafını çekmek hangi değerle bağdaşmaz?",
+     "o": [
+      "Merak",
+      "İnsan onuruna ve mahremiyete saygı",
+      "Haber verme",
+      "Hız",
+      "Teknoloji kullanımı"
+     ],
+     "a": 1,
+     "e": "Yaralıların görüntülenmesi onların mahremiyetini çiğner ve yardım çalışmalarını aksatır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi trafik adabına uygun bir davranıştır?",
+     "o": [
+      "Sıra beklerken araya girmek",
+      "Yaya geçidinde park etmek",
+      "Dar sokakta karşıdan gelen araca uygun yerde durarak yol vermek",
+      "Gece uzun farla karşı sürücüyü kamaştırmak",
+      "Arkadaki aracı yavaşlayarak sinirlendirmek"
+     ],
+     "a": 2,
+     "e": "Dar yolda geçiş kolaylığı sağlamak nezaket ve yardımlaşma örneğidir.",
+     "l": 1
+    },
+    {
+     "q": "Trafikte kendini daima haklı gören ve hatalarını kabul etmeyen sürücüde hangi özellik eksiktir?",
+     "o": [
+      "Özeleştiri ve alçakgönüllülük",
+      "Güçlü fren refleksi",
+      "Teknik bilgi",
+      "Yol bilgisi",
+      "Hızlı karar verme"
+     ],
+     "a": 0,
+     "e": "Hatayı kabul etmemek özeleştiri eksikliğidir ve tartışmalara zemin hazırlar.",
+     "l": 2
+    },
+    {
+     "q": "Trafikte stresli bir sürücünün sakinleşmesi için aşağıdakilerden hangisi önerilmez?",
+     "o": [
+      "Diğer sürücülerle tartışarak rahatlamaya çalışmak",
+      "Derin nefes almak",
+      "Uygun bir yerde mola vermek",
+      "Olaya karşı tarafın gözünden bakmaya çalışmak",
+      "Hızını azaltmak"
+     ],
+     "a": 0,
+     "e": "Tartışmak öfkeyi artırır ve tehlikeli davranışlara yol açabilir; sakinleşmek için tartışmadan kaçınılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Çocukların trafikte doğru davranışları öğrenmesinde en etkili yöntem hangisidir?",
+     "o": [
+      "Çocuklara yalnız kural listesi ezberletmek",
+      "Anne babanın trafikte kurallara uyarak örnek olması",
+      "Çocukları trafikten tamamen uzak tutmak",
+      "Kurallara uymamayı mazur göstermek",
+      "Kural ihlallerine gülerek tepki vermek"
+     ],
+     "a": 1,
+     "e": "Çocuklar büyüklerini model alır; kurallara uyan ebeveyn en etkili eğitimi verir.",
+     "l": 2
+    },
+    {
+     "q": "Yolda engelli bir yayanın karşıya geçmekte zorlandığını gören sürücünün en doğru davranışı hangisidir?",
+     "o": [
+      "Korna çalarak acele ettirmek",
+      "Durup yayanın güvenle geçmesini beklemek",
+      "Yayanın yanından hızla geçmek",
+      "Selektör yapmak",
+      "Yayaya yolu kapattığı için kızmak"
+     ],
+     "a": 1,
+     "e": "Engelli yayaya sabırla yol vermek hem kural hem de trafik adabının gereğidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi trafikte 'sorumluluk' değerine örnek değildir?",
+     "o": [
+      "Araç bakımını zamanında yaptırmak",
+      "Emniyet kemeri takmak",
+      "Alkollü olduğu hâlde 'nasılsa yakın' diyerek araç kullanmak",
+      "Hız sınırlarına uymak",
+      "Yolculuktan önce dinlenmek"
+     ],
+     "a": 2,
+     "e": "Alkollüyken araç kullanmak kendini ve başkalarını tehlikeye atan sorumsuz bir davranıştır.",
+     "l": 2
+    },
+    {
+     "q": "Bir sürücü trafik ışığı yeşile döner dönmez öndeki araca korna çalıyor. Bu davranış neyin göstergesidir?",
+     "o": [
+      "Hoşgörü",
+      "Nezaket",
+      "Empati",
+      "Sabırsızlık",
+      "Yardımlaşma"
+     ],
+     "a": 3,
+     "e": "Öndeki sürücüye hareket etmesi için zaman tanımadan korna çalmak sabırsızlığın göstergesidir.",
+     "l": 2
+    },
+    {
+     "q": "Çift yönlü bir yolda ağır seyreden bir kamyon sürücüsünün uygun yerde sağa yanaşarak arkadaki araçlara geçiş imkânı vermesi hangi değeri gösterir?",
+     "o": [
+      "Rekabet",
+      "Yardımlaşma ve paylaşım",
+      "Bencillik",
+      "Aceleci davranış",
+      "Kural tanımazlık"
+     ],
+     "a": 1,
+     "e": "Yolu paylaşarak arkadaki araçlara güvenli geçiş imkânı tanımak yardımlaşmadır.",
+     "l": 2
+    },
+    {
+     "q": "Trafikte saldırgan sürücü davranışlarına aşağıdakilerden hangisi örnek gösterilebilir?",
+     "o": [
+      "Sinyal vermek",
+      "Bir sürücüyü cezalandırmak için önüne geçip ani fren yapmak",
+      "Takip mesafesi bırakmak",
+      "Yayaya yol vermek",
+      "Hızını yol koşullarına uydurmak"
+     ],
+     "a": 1,
+     "e": "Kasıtlı olarak önü kesip fren yapmak saldırgandır ve ciddi kazalara yol açabilir.",
+     "l": 2
+    },
+    {
+     "q": "Trafikte saldırgan davranışlar sergileyen bir sürücüyle karşılaşıldığında en doğru tutum hangisidir?",
+     "o": [
+      "Aynı şekilde karşılık vermek",
+      "Aracından inip tartışmak",
+      "Göz teması kurmadan ve karşılık vermeden uzaklaşmak",
+      "Onu takip etmek",
+      "Önünü kesmek"
+     ],
+     "a": 2,
+     "e": "Saldırgan sürücüye karşılık vermek olayı büyütür; sakin kalıp uzaklaşmak en güvenli yoldur.",
+     "l": 3
+    },
+    {
+     "q": "Kural ile adap arasındaki ilişki için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Adap kurallardan daha bağlayıcı yasal düzenlemedir",
+      "Kurallara uymak adabı gereksiz kılar",
+      "Kurallar yazılı ve yaptırımlıdır, adap ise toplumun benimsediği nezaket kurallarıdır",
+      "Adap yalnızca yayalar için geçerlidir",
+      "Kurallar ve adap birbirine zıttır"
+     ],
+     "a": 2,
+     "e": "Kurallar yasayla belirlenir ve cezası vardır; adap ise karşılıklı saygıya dayanan, kuralları tamamlayan davranışlardır.",
+     "l": 3
+    },
+    {
+     "q": "Trafik ışıklarının bulunmadığı bir yerde yaya geçidine yaklaşan sürücü, geçmek için bekleyen bir yaya görürse en doğru davranış hangisidir?",
+     "o": [
+      "Yayanın kendisini beklemesini beklemek",
+      "Korna çalarak geçmek",
+      "Hızlanarak geçmek",
+      "Yavaşlayıp durarak yayaya geçiş önceliği tanımak",
+      "Selektör yaparak uyarmak"
+     ],
+     "a": 3,
+     "e": "Yaya geçitlerinde öncelik yayanındır; sürücü durarak yayaya yol vermelidir.",
+     "l": 1
+    },
+    {
+     "q": "Hız sınırına uyan bir sürücünün arkasındaki aracın sürekli selektör yapması üzerine fren yaparak tepki vermesi nasıl değerlendirilir?",
+     "o": [
+      "Doğrudur; karşı tarafa ders verir",
+      "Kural gereğidir",
+      "Trafik adabına uygundur",
+      "Arkadaki aracı korur",
+      "Yanlıştır; tehlikeli bir karşılıktır, güvenli biçimde yol vermek daha doğrudur"
+     ],
+     "a": 4,
+     "e": "Kasıtlı fren arkadan çarpmaya yol açabilir; uygun olduğunda sağa geçip yol vermek daha güvenlidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir sürücünün trafik kurallarını yalnızca polis ya da kamera olan yerlerde uygulaması neyin eksikliğini gösterir?",
+     "o": [
+      "Araç bakımının",
+      "İç denetim ve kurallara gönüllü bağlılığın",
+      "Yol bilgisinin",
+      "Hız göstergesinin",
+      "Sürüş deneyiminin"
+     ],
+     "a": 1,
+     "e": "Kurallara yalnız denetim varken uymak, iç denetimin ve sorumluluk bilincinin zayıf olduğunu gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Trafikte 'paylaşım' değeriyle en çok ilgili davranış hangisidir?",
+     "o": [
+      "Her zaman sol şeritte gitmek",
+      "Park yerini başkasına bırakmamak",
+      "Yolun yalnızca kendisine ait olmadığını bilip başkalarına da yer bırakmak",
+      "İki park yerini birden kullanmak",
+      "Kavşakta aracı ilerletip yolu kapatmak"
+     ],
+     "a": 2,
+     "e": "Yol herkese aittir; paylaşım, diğer kullanıcılara da hak ettikleri alanı bırakmaktır.",
+     "l": 2
+    },
+    {
+     "q": "Sürücünün yolculuk sırasında yolcuların uyarısına rağmen hız yapmaya devam etmesi hangi değere aykırıdır?",
+     "o": [
+      "Cesarete",
+      "Özgüvene",
+      "Yeteneğe",
+      "Pratikliğe",
+      "Başkalarının güvenliğine ve isteğine saygıya"
+     ],
+     "a": 4,
+     "e": "Yolcuların güvenliği sürücünün sorumluluğundadır; uyarılara rağmen hız yapmak onlara saygısızlıktır.",
+     "l": 2
+    },
+    {
+     "q": "Araç kullanırken yüksek sesle müzik dinlemenin olası sakıncası nedir?",
+     "o": [
+      "Çevredeki uyarı seslerinin (siren, korna) duyulmasını engelleyebilir ve başkalarını rahatsız eder",
+      "Yakıt tüketimini azaltır",
+      "Görüş açısını genişletir",
+      "Dikkati artırır",
+      "Motoru korur"
+     ],
+     "a": 0,
+     "e": "Yüksek ses ambulans sireni gibi önemli uyarıların duyulmasını engelleyebilir ve çevreyi rahatsız eder.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangileri trafik adabına uygun davranışlardır?\nI. Sağa ve sola dönüşlerde zamanında sinyal vermek\nII. Kırmızı ışıkta yayalar geçerken araçla yaya geçidinin üzerinde beklemek\nIII. Yolu kapatan arızalı bir araca yardım etmek için güvenli şekilde durmak",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Zamanında sinyal vermek ve güvenle yardım etmek adaba uygundur; yaya geçidinin üzerinde beklemek yayaların yolunu keser.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki ifadelerden hangileri trafikte öfke yönetimiyle ilgili doğru bir öneridir?\nI. Diğer sürücülerin hatalarını kişisel algılamamak\nII. Yolculuğu aceleye getirmeyecek şekilde planlamak\nIII. Kızgınken araç kullanmaya ara vermek",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Hataları kişisel algılamamak, plansız aceleden kaçınmak ve kızgınken ara vermek öfkeyi yönetmeye yardım eder.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Bir sürücünün kavşağa yaklaşırken trafiğin sıkıştığını görüp kavşak içinde kalmamak için girmeden beklemesi hangi değerle ilgilidir?",
+     "o": [
+      "Bencillik",
+      "Aşırı hız",
+      "Rekabet",
+      "Başkalarının hakkına saygı",
+      "Dikkatsizlik"
+     ],
+     "a": 3,
+     "e": "Kavşağı tıkamamak diğer yönlerden gelenlerin geçiş hakkına saygıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aracını kaldırım üzerine park eden bir sürücü en çok kimlerin hakkını ihlal eder?",
+     "o": [
+      "Diğer sürücülerin park hakkının",
+      "Trafik polisinin",
+      "Yayaların, özellikle bebek arabalı ve tekerlekli sandalyeli kişilerin",
+      "Otobüs şoförlerinin",
+      "Bisiklet yarışçılarının"
+     ],
+     "a": 2,
+     "e": "Kaldırıma park edilen araç yayaları yola inmeye zorlar; bu özellikle engelliler ve bebek arabalılar için tehlikelidir.",
+     "l": 3
+    },
+    {
+     "q": "Trafikte hoşgörülü olmak aşağıdakilerden hangisi anlamına gelmez?",
+     "o": [
+      "Başkalarının küçük hatalarına anlayış göstermek",
+      "Acemi sürücülere sabırlı olmak",
+      "Yaşlı yayaları beklemek",
+      "Hatalı sürücüye öfkelenmemek",
+      "Kural ihlallerini görmezden gelip kuralları çiğnemek"
+     ],
+     "a": 4,
+     "e": "Hoşgörü başkalarının hatalarına anlayış göstermektir; kuralları ihlal etmeyi meşru kılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Bir sürücünün otoparkta aracını iki park yerini kaplayacak şekilde bırakması hangi değere aykırıdır?",
+     "o": [
+      "Paylaşım ve başkalarının hakkına saygı",
+      "Hız sınırlarına uyma",
+      "Araç bakımı",
+      "Yakıt tasarrufu",
+      "Doğru sinyal kullanımı"
+     ],
+     "a": 0,
+     "e": "Ortak kullanılan park alanında fazla yer kaplamak başkalarının hakkını almak demektir.",
+     "l": 2
     }
    ]
   }

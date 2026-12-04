@@ -40,6 +40,26 @@
      "id": "h_tur_2",
      "f": "Yan anlam ile mecaz anlamı ayıran temel fark nedir?",
      "b": "Yan anlamda gerçek anlamla ilgi sürer; mecazda tamamen kopar."
+    },
+    {
+     "f": "Somut ve soyut ad nasıl ayrılır?",
+     "b": "Beş duyudan biriyle algılanan somuttur (rüzgâr, ses); yalnızca zihinde var olan soyuttur (umut, sevgi)."
+    },
+    {
+     "f": "Ad aktarması (mecaz-ı mürsel) nedir?",
+     "b": "Benzetme amacı olmadan bir sözcüğün ilgili olduğu başka bir kavram yerine kullanılması: \"Bütün salon alkışladı.\" (salondakiler)"
+    },
+    {
+     "f": "Sesteş (eş sesli) sözcük nedir?",
+     "b": "Yazılışı ve okunuşu aynı, anlamları arasında ilgi olmayan sözcükler: yüz (sayı) – yüz (surat)."
+    },
+    {
+     "f": "Deyim ile atasözü arasındaki temel fark nedir?",
+     "b": "Atasözü öğüt veren, yargı bildiren kalıp sözdür; deyim çoğunlukla mecaz anlamlı kalıptır ve öğüt vermez."
+    },
+    {
+     "f": "Yansıma sözcük nedir?",
+     "b": "Doğadaki seslerin taklidiyle oluşan sözcüktür: şırıl, gıcırdamak, cıvıldamak."
     }
    ],
    "questions": [
@@ -176,6 +196,386 @@
      ],
      "a": 1,
      "e": "\"Ev tutmak\" evi kiralamak anlamındadır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"göz\" sözcüğü yan anlamıyla kullanılmıştır?",
+     "o": [
+      "Toz kaçınca gözünü ovuşturdu.",
+      "Onun gözü hep başkalarının malındaydı.",
+      "Çekmecenin üst gözünde eski fotoğraflar duruyordu.",
+      "Bu işte gözüm yok, rahat olabilirsin.",
+      "Annesinin gözünde hâlâ küçük bir çocuktu."
+     ],
+     "a": 2,
+     "e": "Çekmecenin bölmesine \"göz\" denmesi, gerçek anlamla benzerlik bağı korunarak yapılmış bir aktarmadır; bu yan anlamdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Ağır\" sözcüğü aşağıdakilerin hangisinde \"ciddi, tehlikeli\" anlamında kullanılmıştır?",
+     "o": [
+      "Kazada yaralananlardan ikisinin durumu ağırmış.",
+      "Bavul o kadar ağırdı ki tek başıma kaldıramadım.",
+      "Toplantıda ağır sözler işitince sustu.",
+      "Yaşlı adam ağır adımlarla yokuşu tırmandı.",
+      "Bu akşamki yemek bana biraz ağır geldi."
+     ],
+     "a": 0,
+     "e": "Yaralının durumunun \"ağır\" olması, ciddi ve tehlikeli olduğunu anlatır. Diğerlerinde kırıcı, yavaş, sindirimi zor gibi anlamlar vardır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"ünlü\" sözcüğü dil bilgisi terimi olarak kullanılmıştır?",
+     "o": [
+      "Ünlü sanatçı konserin sonunda seyircileri selamladı.",
+      "Bu kasabanın ünlü bir peyniri var.",
+      "Ünlü olmak onu hiç değiştirmedi.",
+      "Ünlü lokantalarda yemekler pahalıdır.",
+      "Sözcük sonundaki ünlü, ek alırken düşebilir."
+     ],
+     "a": 4,
+     "e": "Ses bilgisi bağlamında \"ünlü\", sesli harf anlamında bir terimdir; diğerlerinde \"tanınmış\" anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcük çiftlerinden hangisi eş anlamlı değildir?",
+     "o": [
+      "ırak – uzak",
+      "etken – etkin",
+      "konuk – misafir",
+      "öykü – hikâye",
+      "us – akıl"
+     ],
+     "a": 1,
+     "e": "\"Etken\" bir sonucu doğuran neden, \"etkin\" ise etkili, faal demektir; anlamları farklıdır. Diğer çiftler eş anlamlıdır."
+    },
+    {
+     "q": "Aşağıdaki sözcük çiftlerinden hangisi zıt (karşıt) anlamlıdır?",
+     "o": [
+      "yoksul – fakir",
+      "bilgin – âlim",
+      "cimri – pinti",
+      "kıt – bol",
+      "yalvarmak – yakarmak"
+     ],
+     "a": 3,
+     "e": "\"Kıt\" azlığı, \"bol\" çokluğu anlatır; karşıt anlamlıdır. Diğer çiftler eş anlamlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"yüz\" sözcüğü, ötekilerle sesteş (eş sesli) olan farklı bir sözcüktür?",
+     "o": [
+      "Yüzünü yıkayıp kahvaltıya indi.",
+      "Sınava yüz kişi başvurmuş.",
+      "Kumaşın yüzü daha parlak duruyordu.",
+      "Onun yüzünden herkes cezalandırıldı.",
+      "Bu yüzle karşıma nasıl çıkarsın?"
+     ],
+     "a": 1,
+     "e": "Sayı bildiren \"yüz\", surat anlamındaki \"yüz\" ile yalnızca yazılış ve söyleyişte aynıdır; anlamca ilgisi yoktur, bu yüzden sesteştir.",
+     "l": 3
+    },
+    {
+     "q": "\"Ağzı kulaklarına varmak\" deyiminin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "Çok konuşmak",
+      "Sır saklayamamak",
+      "Çok şaşırmak",
+      "Çok sevinmek",
+      "Kendini övmek"
+     ],
+     "a": 3,
+     "e": "Bu deyim, sevinçten yüzünün gülmesi, çok sevinmek anlamına gelir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"büyük güçlük çekmek\" anlamında bir deyim kullanılmıştır?",
+     "o": [
+      "Bu evi alana kadar akla karayı seçtik.",
+      "Onun sözlerine hiç kulak asmadı.",
+      "Toplantı boyunca ağzını bıçak açmadı.",
+      "Yeni işine kısa sürede ısındı.",
+      "Bu küçük hatasına göz yumdu."
+     ],
+     "a": 0,
+     "e": "\"Akla karayı seçmek\" bir işi başarmak için çok sıkıntı çekmek demektir."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi somut anlamlıdır?",
+     "o": [
+      "özlem",
+      "cesaret",
+      "umut",
+      "düşünce",
+      "rüzgâr"
+     ],
+     "a": 4,
+     "e": "Rüzgâr beş duyudan biriyle (dokunma, işitme) algılanabildiği için somuttur; diğerleri yalnızca zihinde var olan soyut kavramlardır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcük çiftlerinin hangisinde genel–özel anlam ilişkisi vardır?",
+     "o": [
+      "kalem – defter",
+      "kapı – pencere",
+      "meyve – elma",
+      "masa – sandalye",
+      "gök – yer"
+     ],
+     "a": 2,
+     "e": "\"Meyve\" genel bir kavramdır, \"elma\" bu kavramın içindeki özel bir türdür."
+    },
+    {
+     "q": "\"Bütün salon ayağa kalkıp sanatçıyı alkışladı.\" cümlesinde \"salon\" sözcüğü hangi yolla anlam kazanmıştır?",
+     "o": [
+      "Kişileştirme",
+      "Abartma",
+      "Ad aktarması",
+      "Benzetme",
+      "Dolaylama"
+     ],
+     "a": 2,
+     "e": "\"Salon\", salondaki insanlar yerine kullanılmıştır; benzetme amacı olmadan yapılan bu aktarma ad aktarmasıdır (mecaz-ı mürsel)."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bir yazarın adı, onun eserleri yerine kullanılmıştır?",
+     "o": [
+      "Bu yaz tatilde yine Sait Faik okudum.",
+      "Sait Faik, Burgazada'yı çok severdi.",
+      "Sait Faik'in hayatını anlatan bir belgesel izledim.",
+      "Sait Faik hakkında bir konferans düzenlendi.",
+      "Sait Faik, öykücülüğümüzün önemli adlarındandır."
+     ],
+     "a": 0,
+     "e": "\"Sait Faik okudum\" denirken yazarın kendisi değil, öyküleri kastedilmiştir; bu bir ad aktarmasıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Yedi tepeli şehir\" sözü, Türkçede genellikle aşağıdaki illerimizden hangisi yerine kullanılan bir dolaylamadır?",
+     "o": [
+      "Ankara",
+      "İzmir",
+      "Bursa",
+      "Trabzon",
+      "İstanbul"
+     ],
+     "a": 4,
+     "e": "İstanbul, yedi tepe üzerine kurulduğu kabul edildiği için \"yedi tepeli şehir\" diye anılır; bu bir dolaylamadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde eş anlamlı sözcüklerden oluşan bir ikileme kullanılmıştır?",
+     "o": [
+      "Gece gündüz çalıştı.",
+      "Yorgun argın eve döndü.",
+      "Ağlaya ağlaya başından geçenleri anlattı.",
+      "Er geç bu gerçeği anlayacak.",
+      "Aşağı yukarı iki saat bekledik."
+     ],
+     "a": 1,
+     "e": "\"Argın\" da yorgun demektir; \"yorgun argın\" eş anlamlı sözcüklerle kurulmuştur. Diğerleri karşıt anlamlı ya da tekrar yoluyla kurulmuş ikilemelerdir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"çıkmak\" sözcüğü \"bir yerden ayrılmak\" anlamında kullanılmıştır?",
+     "o": [
+      "Dağın zirvesine üç saatte çıktık.",
+      "Bu lekeler yıkayınca kolay kolay çıkmaz.",
+      "Ali'nin söylediği doğru çıktı.",
+      "Sabah erkenden evden çıktı.",
+      "Yeni dergi her ay düzenli olarak çıkıyor."
+     ],
+     "a": 3,
+     "e": "Evden çıkmak, bulunulan yerden ayrılmak anlamındadır; diğerlerinde yükselmek, silinmek, anlaşılmak ve yayımlanmak anlamları vardır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"düşmek\" sözcüğü gerçek anlamıyla kullanılmıştır?",
+     "o": [
+      "Fiyatlar bu ay biraz düştü.",
+      "Elindeki bardak yere düştü.",
+      "Bu yıl bayram pazara düşüyor.",
+      "Ateşi sabaha doğru düştü.",
+      "Yolu bir gün bizim sokağa düştü."
+     ],
+     "a": 1,
+     "e": "Bir nesnenin yukarıdan yere inmesi \"düşmek\" sözcüğünün temel, gerçek anlamıdır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yansıma (doğadaki seslerden türemiş) bir sözcük yoktur?",
+     "o": [
+      "Kapı gıcırdayarak açıldı.",
+      "Kuşlar sabah erkenden cıvıldaşıyordu.",
+      "Dere şırıl şırıl akıyordu.",
+      "Rüzgâr pencereyi hafifçe araladı.",
+      "Saatin tıkırtısı uykumu kaçırdı."
+     ],
+     "a": 3,
+     "e": "\"Gıcırdamak, cıvıldaşmak, şırıl şırıl, tıkırtı\" seslerin taklidinden doğmuştur; ilk cümlede böyle bir sözcük yoktur."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde soyut bir kavram somutlaştırılmıştır?",
+     "o": [
+      "Umutlarını bir bavula koyup yola çıktı.",
+      "Bavulunu kapının önüne koydu.",
+      "Çocuk umutla kapıya baktı.",
+      "Yeni evleri çok ferah ve aydınlıktı.",
+      "Mektubu zarfa koyup postaya verdi."
+     ],
+     "a": 0,
+     "e": "Soyut olan \"umut\", bavula konabilen bir nesneymiş gibi anlatılmıştır; bu somutlaştırmadır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"kör\" sözcüğü \"keskin olmayan\" anlamında kullanılmıştır?",
+     "o": [
+      "Kör adam bastonuyla yolunu buluyordu.",
+      "Hırs, gözünü kör etmişti.",
+      "Kör bir inatla bildiğini okudu.",
+      "Kör kuyunun dibinden ses gelmiyordu.",
+      "Bu kör bıçakla domates kesilmez."
+     ],
+     "a": 4,
+     "e": "Kesmeyen bıçak için \"kör\" denir; diğerlerinde görmeyen, gerçeği görmeyen, aşırı ve dibi görünmeyen anlamları vardır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"sağlam\" sözcüğü \"güvenilir\" anlamında kullanılmıştır?",
+     "o": [
+      "Masanın ayakları çok sağlamdı.",
+      "Dedem doksan yaşında ama hâlâ sağlam.",
+      "Bu bilgiyi sağlam bir kaynaktan aldım.",
+      "Vazolardan yalnızca biri sağlam kalmıştı.",
+      "Sağlam bir ipe tutunarak kayalıktan indi."
+     ],
+     "a": 2,
+     "e": "Sağlam kaynak, doğruluğuna güvenilen kaynak demektir. Diğerlerinde dayanıklı, sağlıklı, kırılmamış gibi anlamlar vardır."
+    },
+    {
+     "q": "I. Kapının \"kolu\" kırılmış.\nII. Bu haber hepimizi derinden \"sarstı\".\nIII. Sabah \"kahvaltısını\" yapmadan çıktı.\nIV. Dağın \"eteğinde\" küçük bir köy vardı.\n\nNumaralanmış cümlelerin hangilerinde tırnak içindeki sözcük yan anlamıyla kullanılmıştır?",
+     "o": [
+      "I ve II",
+      "I ve IV",
+      "II ve III",
+      "III ve IV",
+      "I, II ve IV"
+     ],
+     "a": 1,
+     "e": "\"Kapı kolu\" ve \"dağın eteği\" gerçek anlamla benzerlik bağı korunarak oluşmuş yan anlamlardır. II mecaz, III gerçek anlamdır.",
+     "sabit": true
+    },
+    {
+     "q": "I. \"Tatlı\" bir rüzgâr yüzümüzü okşuyordu.\nII. Pastanın üstüne bol \"çilek\" koymuş.\nIII. Annesinin \"kırık\" sesi içimi acıttı.\nIV. Kış gelince köydeki göl \"dondu\".\n\nNumaralanmış cümlelerin hangilerinde tırnak içindeki sözcük mecaz anlamıyla kullanılmıştır?",
+     "o": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "III ve IV",
+      "I, III ve IV"
+     ],
+     "a": 1,
+     "e": "\"Tatlı rüzgâr\" hoş, \"kırık ses\" üzüntülü anlamında mecazdır. II ve IV'te sözcükler gerçek anlamdadır.",
+     "sabit": true,
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"geçmek\" sözcüğü \"son bulmak, etkisi kalmamak\" anlamında kullanılmıştır?",
+     "o": [
+      "Köprüden geçerken denizi seyrettik.",
+      "Sınavı geçmek için çok çalıştı.",
+      "İlacı içince baş ağrım geçti.",
+      "Kitapta bu kasabanın adı birkaç kez geçiyor.",
+      "Okulun önünden her gün geçerim."
+     ],
+     "a": 2,
+     "e": "Baş ağrısının geçmesi, ağrının sona ermesi demektir; diğerlerinde bir yerden öbür yana gitmek, başarmak, anılmak anlamları vardır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"perde\" sözcüğü tiyatro terimi olarak kullanılmıştır?",
+     "o": [
+      "Oyunun ikinci perdesinde baş kahraman sahneye girdi.",
+      "Salonun perdelerini yıkamaya verdik.",
+      "Gözüne öfkeden bir perde inmişti.",
+      "Aramızdaki utanma perdesi zamanla kalktı.",
+      "Sisin perdesi yavaş yavaş aralandı."
+     ],
+     "a": 0,
+     "e": "Tiyatroda \"perde\", oyunun bölümlerinden her biridir; bu kullanım terimdir."
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir atasözüdür?",
+     "o": [
+      "Etekleri zil çalmak",
+      "Dili dolaşmak",
+      "Kulak kabartmak",
+      "Göze girmek",
+      "Damlaya damlaya göl olur."
+     ],
+     "a": 4,
+     "e": "\"Damlaya damlaya göl olur.\" küçük birikimlerin büyük sonuç doğuracağını öğütleyen, yargı bildiren bir atasözüdür; diğerleri deyimdir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bin işit, bir söyle.\" atasözüyle verilmek istenen öğüt aşağıdakilerden hangisidir?",
+     "o": [
+      "Duyduklarını herkese anlatmalısın.",
+      "Çok dinleyip az konuşmak gerekir.",
+      "Her söylenene inanmamak gerekir.",
+      "Sözünü tekrar tekrar söylemelisin.",
+      "Konuşmadan önce izin almalısın."
+     ],
+     "a": 1,
+     "e": "Atasözü, konuşmadan önce çok dinlemeyi, az ve öz konuşmayı öğütler.",
+     "l": 1
+    },
+    {
+     "q": "\"Yazarın son romanı, ilk kitaplarındaki \"coşkuyu\" taşımıyor.\" cümlesinde tırnak içindeki sözcüğün yerine aşağıdakilerden hangisi getirilirse cümlenin anlamı değişmez?",
+     "o": [
+      "düşünceyi",
+      "kurguyu",
+      "dili",
+      "heyecanı",
+      "üslubu"
+     ],
+     "a": 3,
+     "e": "\"Coşku\", güçlü bir heyecan ve duygu taşkınlığı demektir; \"heyecan\" sözcüğü bu anlamı karşılar.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"ince\" sözcüğü, \"Ona karşı her zaman ince davranırdı.\" cümlesindeki anlamıyla kullanılmıştır?",
+     "o": [
+      "İnce bir kazakla dışarı çıkma.",
+      "Misafirlerine gösterdiği ince ilgi herkesi etkiledi.",
+      "Defterin ince sayfaları kolayca yırtılıyordu.",
+      "Çocuk ince bir sesle şarkı söylüyordu.",
+      "Bu işin ince ayrıntılarını bilmiyorum."
+     ],
+     "a": 1,
+     "e": "Örnek cümlede \"ince\" nazik, düşünceli demektir; \"ince ilgi\" de aynı anlamı taşır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"açık\" sözcüğü \"anlaşılır, net\" anlamında kullanılmıştır?",
+     "o": [
+      "Pencere açık kalmış, oda soğumuş.",
+      "Açık mavi bir gömlek giymişti.",
+      "Market pazar günleri de açık.",
+      "Öğretmen konuyu çok açık bir dille anlattı.",
+      "Bütçede büyük bir açık var."
+     ],
+     "a": 3,
+     "e": "Açık bir dil, kolay anlaşılan, net bir anlatım demektir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde ad aktarması (mecaz-ı mürsel) yoktur?",
+     "o": [
+      "Kardeşim akşam yemeğini erkenden yedi.",
+      "Ankara bu konuda henüz açıklama yapmadı.",
+      "Bütün sınıf kahkahalarla gülmeye başladı.",
+      "Sobayı yaktık, oda hemen ısındı.",
+      "Acıkmıştı, bir tabak daha yedi."
+     ],
+     "a": 0,
+     "e": "İlk cümlede sözcükler kendi anlamlarındadır. Diğerlerinde Ankara (hükûmet), sınıf (öğrenciler), soba (içindeki yakıt), tabak (içindeki yemek) yerine kullanılmıştır.",
+     "l": 3
     }
    ]
   },
@@ -225,6 +625,26 @@
     {
      "f": "Üslup ne demek?",
      "b": "Yazarın dil ve anlatım özelliği: yalın, akıcı, süslü..."
+    },
+    {
+     "f": "Öznel ve nesnel yargı nasıl ayrılır?",
+     "b": "Nesnel yargı kanıtlanabilir, herkes için aynıdır; öznel yargı kişisel görüş, beğeni ya da duygu içerir."
+    },
+    {
+     "f": "\"-ebil\" ekinin cümleye kattığı anlamlar nelerdir?",
+     "b": "Yeterlilik (taşıyabilir), olasılık (yağabilir), izin (girebilirsiniz), rica (gelebilir misin?)."
+    },
+    {
+     "f": "Örtülü anlam nedir?",
+     "b": "Açıkça söylenmeyip \"bile, de, yine, bu kez\" gibi sözlerle sezdirilen anlamdır."
+    },
+    {
+     "f": "Sitem nedir?",
+     "b": "Kırgınlığın, yakınmanın sevilen birine serzenişle dile getirilmesidir."
+    },
+    {
+     "f": "Ön yargı ile eleştiri arasındaki fark nedir?",
+     "b": "Ön yargı tanımadan, peşin hükümle yargılamaktır; eleştiri inceleyip olumlu-olumsuz yanları gerekçeyle ortaya koymaktır."
     }
    ],
    "questions": [
@@ -352,6 +772,383 @@
      ],
      "a": 0,
      "e": "Kitabı okumadan hüküm vermek ön yargıdır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisi öznel bir yargı içerir?",
+     "o": [
+      "Su, deniz seviyesinde 100 derecede kaynar.",
+      "Kitap on iki bölümden oluşuyor.",
+      "Bu filmin müzikleri insanı derinden etkiliyor.",
+      "Toplantı saat onda başladı.",
+      "Yeni köprünün uzunluğu iki kilometredir."
+     ],
+     "a": 2,
+     "e": "Müziklerin \"insanı derinden etkilediği\" kişisel bir değerlendirmedir, kanıtlanamaz; bu yüzden özneldir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde amaç-sonuç ilişkisi yoktur?",
+     "o": [
+      "Yorgun olduğundan erkenden yattı.",
+      "Sınavı kazanmak için gece gündüz çalıştı.",
+      "Herkes duysun diye yüksek sesle konuştu.",
+      "Treni yakalamak amacıyla koşmaya başladı.",
+      "Üşümemek için kalın giyindi."
+     ],
+     "a": 0,
+     "e": "Yorgunluk erken yatmanın nedenidir; bu cümlede neden-sonuç ilişkisi vardır. Diğerlerinde eylem bir amaca yöneliktir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde koşul anlamı yoktur?",
+     "o": [
+      "Hava güzel olursa pikniğe gideriz.",
+      "Ödevini bitirdiysen dışarı çıkabilirsin.",
+      "Sen gelmezsen ben de gitmem.",
+      "Erken kalkarsan kahvaltıyı birlikte yaparız.",
+      "Kar yağdığı için okullar tatil edildi."
+     ],
+     "a": 4,
+     "e": "Kar yağması, okulların tatil edilmesinin nedenidir; bu cümle koşul değil neden-sonuç bildirir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde gelecekle ilgili bir tasarı dile getirilmiştir?",
+     "o": [
+      "Geçen yaz Karadeniz'i baştan sona gezdik.",
+      "Önümüzdeki yaz Doğu Karadeniz'i gezmeyi düşünüyorum.",
+      "Karadeniz'de her mevsim bol yağış düşer.",
+      "Keşke o yaz seninle Karadeniz'e gelseydim.",
+      "Karadeniz yaylaları çok güzeldir."
+     ],
+     "a": 1,
+     "e": "Konuşan, ileride yapmak istediği bir işi planladığını söylüyor; bu tasarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde pişmanlık anlamı vardır?",
+     "o": [
+      "Yarın erkenden yola çıkacağız.",
+      "Belki akşama doğru yağmur yağar.",
+      "Bu kitabı mutlaka okumalısın.",
+      "Keşke o gün onu kırmasaydım.",
+      "O gün gerçekten çok güzel bir gündü."
+     ],
+     "a": 3,
+     "e": "\"Keşke ... -saydım\" yapısı, yapılan bir davranıştan duyulan pişmanlığı anlatır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde olasılık anlamı vardır?",
+     "o": [
+      "Yollar bu saatte her zaman boştur.",
+      "Saat geç oldu, yollar boşalmış olabilir.",
+      "Yollar boş olduğu için erken geldik.",
+      "Trafiği azaltmak için yeni önlemler alındı.",
+      "Bu yolu ilk kez kullanıyoruz."
+     ],
+     "a": 1,
+     "e": "\"Boşalmış olabilir\" ifadesi kesinlik bildirmez, bir ihtimali dile getirir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde abartma yapılmıştır?",
+     "o": [
+      "Seni görmeyeli iki yıl oldu.",
+      "Seni görünce çok sevindim.",
+      "Onu en son geçen bayram görmüştüm.",
+      "Seni görmeyeli yüz yıl oldu.",
+      "Uzun zamandır görüşemiyoruz."
+     ],
+     "a": 3,
+     "e": "Aradan geçen süreyi \"yüz yıl\" diye anlatmak, durumu olduğundan büyük göstermektir; bu abartmadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bir eser eleştirilmektedir?",
+     "o": [
+      "Yazar, karakterleri yeterince derinleştirmediği için roman yüzeysel kalmış.",
+      "Romanın ilk baskısı üç bin adet yapılmış.",
+      "Romanda olaylar küçük bir köyde geçiyor.",
+      "Romanın kahramanı genç bir öğretmen.",
+      "Roman üç bölümden oluşuyor."
+     ],
+     "a": 0,
+     "e": "İlk cümlede romanın eksik yönü gerekçesiyle ortaya konmuştur; bu bir eleştiridir. Diğerleri bilgi veren cümlelerdir."
+    },
+    {
+     "q": "\"Ahmet bile bu soruyu çözebildi.\" cümlesinde örtülü olarak anlatılan aşağıdakilerden hangisidir?",
+     "o": [
+      "Ahmet'in sınıfın en başarılısı olduğu",
+      "Sorunun hiç kimse tarafından çözülemediği",
+      "Ahmet'in soruyu yanlış çözdüğü",
+      "Ahmet'in soruyu çözmek istemediği",
+      "Ahmet'in bu tür soruları çözmekte genellikle zorlandığı"
+     ],
+     "a": 4,
+     "e": "\"Bile\" sözcüğü, Ahmet'in bu soruyu çözmesinin beklenmediğini, yani normalde bu tür sorularda zorlandığını sezdirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bir konuda söz sahibi olmak için önce o konuda çok okumak gerekir.\" cümlesiyle anlamca en yakın olan aşağıdakilerden hangisidir?",
+     "o": [
+      "Çok okuyan herkes her konuda konuşabilir.",
+      "Okumak, konuşmaktan daha önemlidir.",
+      "Bir konuda görüş bildirebilmek, o konuda geniş bir birikime sahip olmayı gerektirir.",
+      "Söz sahibi olanlar genellikle az okur.",
+      "Okumadan da bir konuda uzmanlaşılabilir."
+     ],
+     "a": 2,
+     "e": "Her iki cümle de bir konuda konuşabilmek için önce bilgi birikimi gerektiğini söyler."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde eserin üslubuyla değil içeriğiyle ilgili bilgi verilmiştir?",
+     "o": [
+      "Kısa ve yalın cümleler, anlatıma hız katıyor.",
+      "Yazarın şiirsel dili okuru büyülüyor.",
+      "Yazar bu kitabında göç eden bir ailenin yaşadıklarını anlatıyor.",
+      "Betimlemeler süsten uzak, sade bir dille yapılmış.",
+      "Yazar, devrik cümleleri ustalıkla kullanmış."
+     ],
+     "a": 2,
+     "e": "Eserin neyi anlattığı (göç eden bir ailenin yaşadıkları) içerikle ilgilidir; diğerleri anlatım biçimini, yani üslubu değerlendirir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde karşılaştırma yoktur?",
+     "o": [
+      "Akşam yemeğinden sonra bahçede yürüyüş yaptık.",
+      "Bu yol öbüründen daha kısa.",
+      "Kardeşim benden iki yaş büyük.",
+      "Bu yılki hasat geçen yılki kadar bol değil.",
+      "Şehirde hayat köydekinden çok daha hızlı."
+     ],
+     "a": 0,
+     "e": "İlk cümlede iki varlık ya da durum arasında bir ölçüştürme yapılmamıştır; diğerlerinde \"daha, kadar, -den büyük\" gibi karşılaştırma ifadeleri vardır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde sitem vardır?",
+     "o": [
+      "Hastaneye gitmeden önce beni ara.",
+      "Doktor birkaç gün dinlenmemi önerdi.",
+      "Hastalığım sayesinde çok kitap okudum.",
+      "Yarın kontrol için hastaneye gideceğim.",
+      "Hasta olduğumu duyduğun hâlde bir kez bile aramadın."
+     ],
+     "a": 4,
+     "e": "Konuşan, karşısındakinin ilgisizliğinden duyduğu kırgınlığı serzenişle dile getiriyor; bu sitemdir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde uyarı anlamı vardır?",
+     "o": [
+      "Yerleri sabah erkenden sildik.",
+      "Yerler ıslak, dikkatli yürü.",
+      "Yerler bu kumaşla daha kolay temizlenir.",
+      "Islak yerler çabuk kurudu.",
+      "Bu evin yerleri ahşaptan yapılmış."
+     ],
+     "a": 1,
+     "e": "\"Dikkatli yürü\" sözü, karşıdakini olası bir tehlikeye karşı uyarmaktadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde öz eleştiri vardır?",
+     "o": [
+      "Takım arkadaşlarım yeterince çalışmadı.",
+      "Hakem kararları maçın sonucunu belirledi.",
+      "Bu yenilgiden hepimiz ders çıkarmalıyız.",
+      "Bu başarısızlıkta benim de payım var, yeterince hazırlanmadım.",
+      "Rakibimiz bizden daha iyi oynadı."
+     ],
+     "a": 3,
+     "e": "Konuşan, kendi eksikliğini kabul ederek kendini eleştiriyor; bu öz eleştiridir."
+    },
+    {
+     "q": "\"Usta bir yazar, okuruna her şeyi söylemez; ...\" cümlesi aşağıdakilerden hangisiyle sürdürülürse anlamca en uygun olur?",
+     "o": [
+      "her ayrıntıyı titizlikle açıklar.",
+      "bazı boşlukları onun hayal gücüyle doldurmasına izin verir.",
+      "kitaplarını kısa tutmaya özen gösterir.",
+      "okurun beğenisini hiç önemsemez.",
+      "yalnızca gerçek olayları anlatır."
+     ],
+     "a": 1,
+     "e": "\"Her şeyi söylemez\" ifadesinin doğal devamı, bazı noktaları okurun yorumuna bırakmasıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu kez sınava zamanında yetiştim.\" cümlesinden aşağıdakilerden hangisi çıkarılabilir?",
+     "o": [
+      "Sınavı kazanmıştır.",
+      "Sınavlara hiç geç kalmamıştır.",
+      "Sınav ertelenmiştir.",
+      "Daha önce en az bir kez sınava geç kalmıştır.",
+      "Sınava arkadaşıyla gitmiştir."
+     ],
+     "a": 3,
+     "e": "\"Bu kez\" sözü, daha önceki durumların farklı olduğunu, yani daha önce geç kaldığını sezdirir."
+    },
+    {
+     "q": "I. Kitap, yazarın çocukluk anılarından oluşuyor.\nII. Anılar, okuru gülümseten sıcak bir dille aktarılmış.\nIII. Eser toplam yirmi iki bölümden oluşuyor.\nIV. Kitabın son bölümü bence gereksiz yere uzatılmış.\n\nNumaralanmış cümlelerden hangileri nesneldir?",
+     "o": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "III ve IV",
+      "I, III ve IV"
+     ],
+     "a": 1,
+     "e": "I ve III kanıtlanabilir bilgi verir; II ve IV kişisel değerlendirme içerdiği için özneldir.",
+     "sabit": true,
+     "l": 3
+    },
+    {
+     "q": "\"Bir şehri tanımak için onun sokaklarında kaybolmak gerekir.\" cümlesinde anlatılmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Bir yeri gerçekten tanımak, orayı plansızca dolaşıp yakından deneyimlemekle mümkündür.",
+      "Şehirlerde kaybolmak tehlikelidir.",
+      "Büyük şehirlerde yol bulmak çok zordur.",
+      "Bir şehri tanımak için harita kullanmak gerekir.",
+      "Sokakları dar olan şehirler daha ilginçtir."
+     ],
+     "a": 0,
+     "e": "\"Kaybolmak\" burada mecazdır; bir şehri tanımanın, onu rehbersiz ve içten içe yaşamakla olacağı anlatılmaktadır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yeterlilik (bir işi yapabilme gücü) anlamı vardır?",
+     "o": [
+      "Yarın yağmur yağabilir.",
+      "İsterseniz içeri girebilirsiniz.",
+      "Biraz daha erken gelebilir misin?",
+      "Akşam bize uğrayabilirsin.",
+      "Bu ağır kutuyu tek başına taşıyabilir."
+     ],
+     "a": 4,
+     "e": "Kutuyu taşıyabilecek güçte olduğu anlatıldığından \"-ebil\" yeterlilik bildirir. Diğerlerinde olasılık, izin ve rica anlamları vardır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde alay (ironi) vardır?",
+     "o": [
+      "Bugün çok çalıştın, biraz dinlen.",
+      "Çalışkan öğrenciler ödüllendirildi.",
+      "Ne kadar da çalışkansın, bütün gün uyudun!",
+      "Bütün gün uyuyunca kendini dinç hissetti.",
+      "Çalışmak için erkenden kalktı."
+     ],
+     "a": 2,
+     "e": "Bütün gün uyuyan birine \"çalışkansın\" denmesi, söylenenin tersinin kastedildiği alaycı bir anlatımdır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisi kesinlik bildirir?",
+     "o": [
+      "Toplantı belki ertelenir.",
+      "Galiba yarın kar yağacak.",
+      "Su, sıfır derecede donar.",
+      "Akşama kadar gelir herhalde.",
+      "Sanırım bu yol daha kısa."
+     ],
+     "a": 2,
+     "e": "Suyun sıfır derecede donması kesin bir bilgidir; diğer cümlelerde \"belki, galiba, herhalde, sanırım\" gibi olasılık bildiren sözler vardır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bir sanatçının kendinden önceki sanatçılardan etkilendiği vurgulanmaktadır?",
+     "o": [
+      "Şair, ilk şiirlerinde ustalarının izinden gitmiş, kendi sesini ancak sonraki kitaplarında bulabilmiştir.",
+      "Şair, hiçbir akıma bağlı kalmadan özgün bir yol çizmiştir.",
+      "Şairin şiirleri birçok dile çevrilmiştir.",
+      "Şair, kendinden sonra gelen kuşağı derinden etkilemiştir.",
+      "Şair, şiirlerinde doğa ve yalnızlık temalarını işlemiştir."
+     ],
+     "a": 0,
+     "e": "\"Ustalarının izinden gitmek\", kendinden öncekilerin etkisinde kalmak demektir. D seçeneğinde ise şairin sonrakileri etkilediği söylenmektedir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yazar okura doğrudan seslenmektedir?",
+     "o": [
+      "Kasabanın çarşısında yüz yıllık bir kahve vardır.",
+      "Kahvenin duvarları eski fotoğraflarla doludur.",
+      "Kasaba halkı akşamları bu kahvede toplanır.",
+      "Kahvenin sahibi, kasabanın en yaşlı insanıdır.",
+      "Siz de bu kasabaya bir gün yolunuz düşerse çarşıdaki eski kahveye mutlaka uğrayın."
+     ],
+     "a": 4,
+     "e": "\"Siz de ... uğrayın\" sözleri doğrudan okura yöneliktir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu romanı okurken insan, kendi çocukluğunun sokaklarında dolaşıyormuş gibi hissediyor.\" cümlesinde roman için aşağıdakilerden hangisi vurgulanmaktadır?",
+     "o": [
+      "Çocuklar için yazıldığı",
+      "Okura kendi geçmişini hatırlattığı",
+      "Gerçek bir sokakta geçtiği",
+      "Okurun dikkatini dağıttığı",
+      "Olay örgüsünün karmaşık olduğu"
+     ],
+     "a": 1,
+     "e": "Romanın okuru kendi çocukluğuna götürdüğü, yani okurda geçmişi canlandıran bir etki yarattığı vurgulanıyor."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi \"-dan/-den\" ekiyle kurulmuştur?",
+     "o": [
+      "Okuldan erkenden döndü.",
+      "Bu masa ceviz ağacından yapılmış.",
+      "Sabahtan beri seni bekliyorum.",
+      "Heyecandan elleri titriyordu.",
+      "Ağabeyinden daha uzun boylu."
+     ],
+     "a": 3,
+     "e": "Ellerin titremesinin nedeni heyecandır; \"-den\" burada neden bildirir. Diğerlerinde ayrılma, malzeme, zaman ve karşılaştırma anlamı vardır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"için\" sözcüğü neden anlamı katmıştır?",
+     "o": [
+      "Senin için güzel bir hediye aldım.",
+      "Hava soğuk olduğu için kalın giyindi.",
+      "Ders çalışmak için kütüphaneye gitti.",
+      "Bu iş için iki gün yeterli olur.",
+      "Kardeşin için neler söylediler?"
+     ],
+     "a": 1,
+     "e": "\"Soğuk olduğu için\" giyinmenin nedenini bildirir; C'de amaç, B'de yönelme, E'de \"hakkında\" anlamı vardır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde koşul anlamı, şart eki (-sa/-se) kullanılmadan sağlanmıştır?",
+     "o": [
+      "Erken gelirsen beklemek zorunda kalmazsın.",
+      "Yağmur yağarsa maç ertelenir.",
+      "Sen istersen ben de gelirim.",
+      "Kuralları öğrenmedikçe bu oyunu kazanamazsın.",
+      "Param olsa o evi hemen alırdım."
+     ],
+     "a": 3,
+     "e": "\"-medikçe\" eki, kazanmanın kuralları öğrenme koşuluna bağlı olduğunu anlatır; diğerlerinde koşul \"-sa/-se\" ile kurulmuştur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde benzetme yapılmıştır?",
+     "o": [
+      "Kızın yanakları elma gibi kıpkırmızıydı.",
+      "Kız, bahçeden elma topladı.",
+      "Elmaları sepete doldurdu.",
+      "Kırmızı elmalar dalda parlıyordu.",
+      "Bu yıl elma ağaçları çok verdi."
+     ],
+     "a": 0,
+     "e": "Yanakların rengi \"gibi\" sözüyle elmaya benzetilmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde giderek artan (aşamalı) bir durum anlatılmaktadır?",
+     "o": [
+      "Hava bugün çok soğuk.",
+      "Hava soğuk olduğu için dışarı çıkmadık.",
+      "Hava soğusa da yürüyüşe çıkacağız.",
+      "Hava soğuk mu, yoksa sana mı öyle geliyor?",
+      "Hava gittikçe soğuyor."
+     ],
+     "a": 4,
+     "e": "\"Gittikçe\" sözü, soğumanın derece derece arttığını anlatır."
     }
    ]
   },
@@ -397,6 +1194,26 @@
     {
      "f": "Tanık gösterme nedir?",
      "b": "Bir düşünceyi uzman ya da ünlü birinin sözüyle desteklemek."
+    },
+    {
+     "f": "Paragrafta ana düşünce genellikle nerede bulunur?",
+     "b": "Çoğunlukla giriş ya da sonuç cümlesinde; yazarın okura vermek istediği temel mesajdır."
+    },
+    {
+     "f": "Konu ile ana düşünce nasıl ayrılır?",
+     "b": "Konu \"Neden söz ediliyor?\", ana düşünce \"Ne anlatılmak isteniyor?\" sorusunun cevabıdır."
+    },
+    {
+     "f": "Bir cümlenin giriş cümlesi olamayacağını gösteren işaretler nelerdir?",
+     "b": "\"Bu, ama, çünkü, ayrıca, bu nedenle, örneğin\" gibi önceki cümleye bağlanan sözlerle başlaması."
+    },
+    {
+     "f": "Örneklendirme ile tanık gösterme farkı nedir?",
+     "b": "Örneklendirmede somut bir örnek verilir; tanık göstermede tanınmış bir kişinin sözüne başvurulur."
+    },
+    {
+     "f": "Tartışmacı anlatımın temel özelliği nedir?",
+     "b": "Karşıt bir görüş ele alınır, gerekçelerle çürütülür; okurun düşüncesini değiştirmek amaçlanır."
     }
    ],
    "questions": [
@@ -524,6 +1341,386 @@
      ],
      "a": 0,
      "e": "Parçanın tamamı uzun ekran süresinin çocuklara zararlarını anlatır."
+    },
+    {
+     "q": "\"Yeni bir dil öğrenmeye başlayan pek çok kişi, ilk haftalarda büyük bir hevesle çalışır; ancak birkaç ay sonra bu heves söner. Oysa dil öğrenmek, kısa süreli yoğun çabalardan çok her gün yapılan küçük tekrarlarla ilerler. Günde on beş dakika düzenli çalışan biri, ayda bir gün saatlerce çalışan birinden çok daha hızlı yol alır.\"\n\nBu paragrafta asıl anlatılmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Dil öğrenmek için özel bir yetenek gerekir.",
+      "Yabancı bir dil birkaç ayda öğrenilebilir.",
+      "Dil öğreniminde başarı, düzenli ve sürekli çalışmaya bağlıdır.",
+      "Uzun süre aralıksız çalışmak her zaman daha verimlidir.",
+      "Dil öğrenmeye çocuk yaşta başlanmalıdır."
+     ],
+     "a": 2,
+     "e": "Paragraf, az ama her gün yapılan çalışmanın yoğun ama düzensiz çalışmadan daha etkili olduğunu vurgular.",
+     "l": 1
+    },
+    {
+     "q": "\"Kentlerde yaşayan insanlar çoğu zaman gece gökyüzünde yalnızca birkaç yıldız görebilir. Bunun nedeni, sokak lambalarından, reklam panolarından ve binalardan yayılan yapay ışıktır. Bu ışık kirliliği yalnızca gökyüzü manzarasını yok etmekle kalmaz, gece göç eden kuşların yönünü de şaşırtır.\"\n\nBu paragrafın konusu aşağıdakilerden hangisidir?",
+     "o": [
+      "Işık kirliliği ve etkileri",
+      "Kentlerde yıldız gözlemi yapmanın yolları",
+      "Göçmen kuşların yaşam alanları",
+      "Sokak lambalarının enerji tüketimi",
+      "Gökyüzündeki yıldızların sayısı"
+     ],
+     "a": 0,
+     "e": "Paragrafta yapay ışığın neden olduğu ışık kirliliği ve bunun gökyüzüne ve kuşlara etkisi anlatılmaktadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Zeytin ağacı, Akdeniz iklimine uyum sağlamış en eski kültür bitkilerinden biridir. Kurak yazlara dayanıklıdır ve yüzlerce yıl yaşayabilir. Meyvesi hem sofralık olarak tüketilir hem de yağı çıkarılır. Yaprakları ise bazı yörelerde çay gibi demlenerek içilir.\"\n\nBu paragrafta zeytin ağacıyla ilgili aşağıdakilerden hangisine değinilmemiştir?",
+     "o": [
+      "Uzun ömürlü olduğuna",
+      "Kuraklığa dayanıklı olduğuna",
+      "Meyvesinin farklı biçimlerde değerlendirildiğine",
+      "Yapraklarının içecek olarak kullanıldığına",
+      "Meyvesinin hangi aylarda toplandığına"
+     ],
+     "a": 4,
+     "e": "Paragrafta hasat zamanından söz edilmemiştir; diğer bilgilerin hepsi metinde yer alır.",
+     "l": 1
+    },
+    {
+     "q": "\"(I) Bisiklet, kent içi ulaşımda hem çevreci hem de ekonomik bir seçenektir. (II) Yakıt gerektirmediği için havayı kirletmez. (III) Bakım masrafları da otomobile göre çok düşüktür. (IV) İlk bisikletler on dokuzuncu yüzyılda üretilmiş ve pedalsızdı. (V) Ayrıca düzenli bisiklet kullanımı, kişinin sağlığına da katkı sağlar.\"\n\nBu paragrafta numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf bisikletin bugünkü yararlarını anlatıyor; IV. cümle bisikletin tarihine geçtiği için akışı bozar.",
+     "sabit": true
+    },
+    {
+     "q": "\"Bir romanı beyaz perdeye uyarlamak sanıldığı kadar kolay değildir. Romanda yüzlerce sayfaya yayılan iç dünyalar, sinemada iki saatlik bir süreye sığdırılmak zorundadır. Yazarın kelimelerle kurduğu atmosferi görüntüye dönüştürmek de ayrı bir ustalık ister. ----\"\n\nBu paragraf aşağıdaki cümlelerden hangisiyle tamamlanırsa en uygun olur?",
+     "o": [
+      "Sinema, on dokuzuncu yüzyılın sonlarında doğmuş bir sanattır.",
+      "Bu yüzden pek çok seyirci, uyarlama filmleri izledikten sonra kitabın daha güzel olduğunu düşünür.",
+      "Romanlar genellikle tek bir yazarın emeğiyle ortaya çıkar.",
+      "Bazı yönetmenler yalnızca belgesel çekmeyi tercih eder.",
+      "Kitap okuma alışkanlığı son yıllarda azalmıştır."
+     ],
+     "a": 1,
+     "e": "Paragraf uyarlamanın zorluklarını anlatıyor; bu zorlukların sonucunu bildiren cümle akışa en uygun olanıdır."
+    },
+    {
+     "q": "\"Kapı çalındığında Ayşe Hanım mutfakta hamur yoğuruyordu. Ellerini önlüğüne silip koridora koştu. Kapıyı açınca karşısında yıllardır görmediği kardeşini buldu. Bir an ne diyeceğini bilemedi, sonra ona sımsıkı sarıldı.\"\n\nBu paragrafta ağır basan anlatım biçimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Betimleme",
+      "Tartışma",
+      "Açıklama",
+      "Öyküleme",
+      "Tanımlama"
+     ],
+     "a": 3,
+     "e": "Paragrafta bir kişinin başından geçen olay, zaman sırasıyla anlatılmıştır; bu öykülemedir.",
+     "l": 1
+    },
+    {
+     "q": "\"İnsan, en büyük buluşlarını çoğu zaman bir rastlantıya borçludur. Örneğin bir bilim insanı, laboratuvarda unuttuğu bir kaptaki küfün bakterileri öldürdüğünü fark etmiş ve bu gözlem tıpta yeni bir çağ açmıştır.\"\n\nBu paragrafta düşünceyi geliştirmek için aşağıdakilerden hangisine başvurulmuştur?",
+     "o": [
+      "Sayısal verilerden yararlanma",
+      "Örneklendirme",
+      "Tanık gösterme",
+      "Karşılaştırma",
+      "Benzetme"
+     ],
+     "a": 1,
+     "e": "Buluşların rastlantıyla ortaya çıkabileceği düşüncesi, somut bir olay örnek verilerek desteklenmiştir.",
+     "l": 1
+    },
+    {
+     "q": "\"Okumak, yazmanın ön koşuludur. Usta bir romancı, genç yazarlara verdiği öğütlerde 'Bir sayfa yazabilmek için önce yüz sayfa okumalısınız.' der.\"\n\nBu paragrafta kullanılan düşünceyi geliştirme yolu aşağıdakilerden hangisidir?",
+     "o": [
+      "Örneklendirme",
+      "Karşılaştırma",
+      "Sayısal verilerden yararlanma",
+      "Tanık gösterme",
+      "Tanımlama"
+     ],
+     "a": 3,
+     "e": "Düşünceyi desteklemek için alanında usta bir kişinin sözüne başvurulmuştur; bu tanık göstermedir."
+    },
+    {
+     "q": "\"Kâğıt kitap ile e-kitap, okurlar arasında süregelen bir tartışmanın konusudur. Kâğıt kitap, sayfalarının kokusu ve elde tutulma hissiyle duygusal bir bağ kurar; e-kitap ise yüzlerce kitabı tek bir cihazda taşımaya olanak tanır. Kâğıt kitap gözü daha az yorarken e-kitap, ekran ışığı nedeniyle uzun okumalarda yorgunluk yaratabilir.\"\n\nBu paragrafta ağırlıklı olarak kullanılan düşünceyi geliştirme yolu aşağıdakilerden hangisidir?",
+     "o": [
+      "Karşılaştırma",
+      "Tanık gösterme",
+      "Örneklendirme",
+      "Sayısal verilerden yararlanma",
+      "Benzetme"
+     ],
+     "a": 0,
+     "e": "Kâğıt kitap ile e-kitabın benzer ve farklı yönleri ortaya konmuştur; bu karşılaştırmadır."
+    },
+    {
+     "q": "\"(I) Kahve, ilk olarak Etiyopya'da keşfedilmiş ve oradan Yemen'e geçmiştir. (II) On altıncı yüzyılda İstanbul'a ulaşan kahve, kısa sürede kahvehanelerle birlikte toplumsal bir alışkanlığa dönüştü. (III) Bugün ise kahvenin sağlığa etkileri sıkça araştırılmaktadır. (IV) Yapılan çalışmalar, ölçülü tüketildiğinde dikkati artırabileceğini gösteriyor. (V) Ancak aşırı tüketimin uykusuzluk ve çarpıntıya yol açabileceği de biliniyor.\"\n\nBu paragraf iki paragrafa ayrılmak istense ikinci paragraf hangi cümleyle başlar?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "I ve II. cümleler kahvenin tarihini, III. cümleden sonrası ise sağlığa etkilerini anlatır; konu III. cümlede değişir.",
+     "sabit": true
+    },
+    {
+     "q": "\"Dünyadaki suyun yalnızca küçük bir bölümü içilebilir tatlı sudur. Nüfus arttıkça bu sınırlı kaynak üzerindeki baskı da büyüyor. Musluğu açık bırakmamak, damla sulamaya geçmek ve atık suyu arıtıp yeniden kullanmak, suyu korumak için atılabilecek basit ama etkili adımlardır.\"\n\nBu paragrafa en uygun başlık aşağıdakilerden hangisidir?",
+     "o": [
+      "Okyanusların Gizemi",
+      "Nüfus Artışının Nedenleri",
+      "Damla Sulamanın Tarihi",
+      "Yağmurun Oluşumu",
+      "Tatlı Su Kaynaklarını Korumak"
+     ],
+     "a": 4,
+     "e": "Paragraf, sınırlı tatlı suyun önemini ve korunma yollarını anlatmaktadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Arkeologlar, kazı alanında buldukları çanak çömlek parçalarından o dönemin insanlarının ne yediğini, kimlerle ticaret yaptığını ve hangi teknikleri kullandığını anlayabiliyor. Kırık bir testi parçası bile, üzerindeki süslemelerle bir uygarlığın sanat anlayışını ortaya koyabilir.\"\n\nBu paragraftan aşağıdakilerden hangisi çıkarılamaz?",
+     "o": [
+      "Küçük buluntular geçmiş hakkında önemli bilgiler verebilir.",
+      "Süslemeler, bir topluluğun sanat anlayışını yansıtabilir.",
+      "Çanak çömlek parçaları, en değerli arkeolojik buluntulardır.",
+      "Buluntulardan eski toplulukların ticaret ilişkileri öğrenilebilir.",
+      "Eski insanların beslenme alışkanlıkları buluntulardan anlaşılabilir."
+     ],
+     "a": 2,
+     "e": "Paragrafta çanak çömleğin bilgi verdiği söylenir ama onun \"en değerli\" buluntu olduğu yönünde bir karşılaştırma yapılmaz."
+    },
+    {
+     "q": "\"(I) Sonra hamuru ince ince açıp tepsiye yerleştirdi. (II) Önce un, su ve tuzu karıştırarak bir hamur yoğurdu. (III) En son tepsiyi fırına sürdü ve kırk dakika bekledi. (IV) Hazırladığı ıspanaklı harcı da katların arasına serpiştirdi.\"\n\nNumaralanmış cümlelerle anlamlı bir paragraf oluşturulmak istendiğinde sıralama nasıl olmalıdır?",
+     "o": [
+      "I - II - III - IV",
+      "II - IV - I - III",
+      "II - I - IV - III",
+      "IV - II - I - III",
+      "II - I - III - IV"
+     ],
+     "a": 2,
+     "e": "\"Önce\" ile başlayan II giriştir; ardından hamur açılır (I), harç serilir (IV) ve \"en son\" fırına verilir (III)."
+    },
+    {
+     "q": "\"Bazıları, ödevlerin öğrencileri gereksiz yere yorduğunu ve oyun zamanlarını çaldığını savunur. Bu görüş bütünüyle yanlış değildir; ancak ödevlerin tamamen kaldırılması da doğru olmaz. Çünkü ödev, öğrencinin sınıfta öğrendiklerini pekiştirmesini ve sorumluluk duygusu kazanmasını sağlar. Önemli olan, ödevin miktarını ve niteliğini dengeli tutmaktır.\"\n\nBu paragrafta ağır basan anlatım biçimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Tartışma",
+      "Öyküleme",
+      "Betimleme",
+      "Açıklama",
+      "Tanımlama"
+     ],
+     "a": 0,
+     "e": "Yazar karşıt bir görüşü ele alıp gerekçelerle kendi görüşünü savunmuştur; bu tartışmacı anlatımdır."
+    },
+    {
+     "q": "\"Eskiden mahallede herkes birbirini tanırdı. Bir evde hastalık olsa komşular çorba taşır, düğün olsa bütün sokak seferber olurdu. Şimdi yıllardır aynı apartmanda oturduğumuz insanların adını bile bilmiyoruz. Asansörde karşılaştığımızda kısa bir selamla yetinip başımızı telefonumuza eğiyoruz.\"\n\nBu paragrafta yazarın yakındığı durum aşağıdakilerden hangisidir?",
+     "o": [
+      "Apartmanlarda asansör bulunmaması",
+      "Düğünlerin çok kalabalık yapılması",
+      "Hastalara yeterince bakılmaması",
+      "Telefonların çok pahalı olması",
+      "Komşuluk ilişkilerinin zayıflaması"
+     ],
+     "a": 4,
+     "e": "Yazar, eskiden güçlü olan komşuluk bağlarının bugün kopmasından yakınmaktadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Bir sanat eserinin değeri, ilk ortaya çıktığı dönemde her zaman anlaşılmaz. Pek çok ressam, yaşadığı sürece eserlerine alıcı bulamamış; ölümünden yıllar sonra ise tabloları müzelerin en değerli parçaları arasına girmiştir. Demek ki zaman, sanatın en adil eleştirmenidir.\"\n\nBu paragrafın ana düşüncesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Ressamlar yaşarken eserlerini satmamalıdır.",
+      "Bir sanat eserinin gerçek değeri çoğu zaman zamanla ortaya çıkar.",
+      "Müzeler yalnızca ünlü sanatçıların eserlerini sergiler.",
+      "Sanat eleştirmenleri çoğunlukla yanılır.",
+      "Sanatçılar her dönemde zor koşullarda yaşamıştır."
+     ],
+     "a": 1,
+     "e": "Paragrafın sonundaki \"zaman, sanatın en adil eleştirmenidir\" yargısı, eserin değerinin zamanla anlaşılacağını vurgular.",
+     "l": 3
+    },
+    {
+     "q": "\"---- Örneğin bazı insanlar sabahın erken saatlerinde zihinsel olarak en verimli dönemlerini yaşarken bazıları ancak gece geç saatlerde odaklanabilir. Bu nedenle herkese aynı çalışma saatini dayatmak, verimliliği artırmak yerine düşürebilir.\"\n\nBu paragraf aşağıdakilerden hangisiyle başlatılırsa en uygun olur?",
+     "o": [
+      "Erken kalkmak sağlıklı yaşamın ilk kuralıdır.",
+      "Gece çalışmak gözleri çok yorar.",
+      "İş yerlerinde öğle arası bir saat olmalıdır.",
+      "Her insanın en verimli olduğu saatler birbirinden farklıdır.",
+      "Uykusuzluk, günümüzün en yaygın sorunudur."
+     ],
+     "a": 3,
+     "e": "\"Örneğin\" ile başlayan cümle, insanların verimli saatlerinin farklı olduğu düşüncesini örneklendirmektedir; giriş cümlesi bu düşünceyi vermelidir."
+    },
+    {
+     "q": "\"Kasabaya ilk kar düştüğünde sokaklar bembeyaz bir örtüyle kaplandı. Çatılardan sarkan buz salkımları, güneşin ilk ışıklarıyla elmas gibi parıldıyordu. Uzaktan, odun sobalarından yükselen dumanın kokusu geliyordu.\"\n\nBu paragrafla ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Betimleyici anlatımdan yararlanılmıştır.",
+      "Tartışmacı bir anlatım benimsenmiştir.",
+      "Benzetmeye yer verilmiştir.",
+      "Farklı duyulara seslenen ayrıntılar kullanılmıştır.",
+      "Bir yerin görünümü anlatılmıştır."
+     ],
+     "a": 1,
+     "e": "Paragrafta bir görüş savunulmamış, kasabanın görüntüsü ve kokusu betimlenmiştir; tartışmacı anlatım yoktur.",
+     "l": 3
+    },
+    {
+     "q": "\"Çoğu insan başarısızlığı bir son olarak görür ve ilk engelde vazgeçer. Oysa başarılı insanların hikâyelerine bakıldığında, hemen hepsinin defalarca yanıldığı görülür. Onları farklı kılan, hata yapmamaları değil; her hatadan bir ders çıkararak yeniden denemeleridir.\"\n\nBu paragrafta asıl vurgulanmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Başarılı insanlar hiç hata yapmaz.",
+      "Başarısızlık kaçınılmaz bir sondur.",
+      "Hata yapmamak için çok dikkatli olmak gerekir.",
+      "Başarıyı belirleyen, hatalardan ders alıp denemeyi sürdürmektir.",
+      "Başarılı insanların hikâyeleri mutlaka okunmalıdır."
+     ],
+     "a": 3,
+     "e": "Son cümle, başarılı insanları farklı kılanın hatalardan ders alıp yeniden denemeleri olduğunu vurgular."
+    },
+    {
+     "q": "\"Düzenli yürüyüş, kalp sağlığını korumanın en kolay yollarından biridir. Özel bir donanım gerektirmez; rahat bir ayakkabı yeterlidir. Günde yarım saat tempolu yürümek, kan dolaşımını hızlandırır ve stresi azaltır. Ayrıca yürüyüş, yaş sınırı olmadan herkesin yapabileceği bir etkinliktir.\"\n\nBu paragrafta yürüyüşle ilgili aşağıdakilerden hangisi söylenmemiştir?",
+     "o": [
+      "Kilo vermenin en hızlı yolu olduğu",
+      "Pahalı bir donanım gerektirmediği",
+      "Stresi azalttığı",
+      "Her yaştan insanın yapabileceği",
+      "Kalp sağlığına katkı sağladığı"
+     ],
+     "a": 0,
+     "e": "Paragrafta yürüyüşün kilo verdirdiğinden hiç söz edilmemiştir.",
+     "l": 1
+    },
+    {
+     "q": "\"Fotoğraf makinesi icat edildiğinde pek çok ressam, resim sanatının sonunun geldiğini düşündü. ---- Ressamlar, gerçeği birebir kopyalamak yerine duyguları, ışığı ve renkleri kendi bakışlarıyla yorumlamaya yöneldi. Böylece resim, yeni akımlarla kendini yeniden keşfetti.\"\n\nBu paragrafta boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Fotoğraf makineleri o dönemde çok pahalıydı.",
+      "Gerçekten de resim sanatı kısa sürede ortadan kalktı.",
+      "Bu yüzden ressamların çoğu fotoğrafçılığa geçti.",
+      "Fotoğrafın icadı tarihte hâlâ tartışmalıdır.",
+      "Ancak bu korku, resmin yeni bir yola girmesine neden oldu."
+     ],
+     "a": 4,
+     "e": "Boşluktan sonra ressamların yeni bir yöne gittiği anlatılıyor; önceki korku ile bu değişimi bağlayan cümle akışı sağlar.",
+     "l": 3
+    },
+    {
+     "q": "\"Bir dilde bir kavram için çok sayıda sözcük bulunması, o kavramın o toplumun yaşamında önemli bir yer tuttuğunu gösterir. Örneğin hayvancılıkla geçinen toplulukların dillerinde, hayvanların yaşına, rengine ve cinsiyetine göre değişen onlarca ad bulunur.\"\n\nBu paragraftan aşağıdakilerin hangisi çıkarılabilir?",
+     "o": [
+      "Hayvancılık insanlığın en eski geçim kaynağıdır.",
+      "Sözcük sayısı fazla olan diller daha üstündür.",
+      "Bir dilin söz varlığı, o dili konuşan toplumun yaşam biçimi hakkında ipucu verir.",
+      "Bütün diller aynı sayıda sözcüğe sahiptir.",
+      "Hayvan adları her dilde aynıdır."
+     ],
+     "a": 2,
+     "e": "Paragraf, sözcük zenginliğinin toplumun önem verdiği alanları yansıttığını söyler; bu da dilin yaşam biçimine ipucu verdiği anlamına gelir.",
+     "l": 3
+    },
+    {
+     "q": "\"Deniz kıyısındaki küçük kahvede oturuyorduk. Dalgalar, sanki kıyıya bir sır fısıldıyormuş gibi usulca vuruyordu. Garson, buğusu tüten çaylarımızı getirdiğinde güneş çoktan denize doğru inmeye başlamıştı.\"\n\nBu paragrafta aşağıdaki söz sanatlarından hangisine yer verilmiştir?",
+     "o": [
+      "Konuşturma",
+      "Tezat (karşıtlık)",
+      "Kişileştirme",
+      "Soru sorma",
+      "Tariz (iğneleme)"
+     ],
+     "a": 2,
+     "e": "Dalgalara insana özgü \"fısıldamak\" eylemi yüklenmiştir; bu kişileştirmedir. Dalgalar konuşturulmadığı için konuşturma yoktur.",
+     "l": 3
+    },
+    {
+     "q": "\"Eski kentlerdeki ahşap evler, bir zamanlar bu kentlerin kimliğini oluşturuyordu. Ancak yangınlar, bakımsızlık, sahiplerinin evleri terk etmesi ve yerlerine yapılan beton binalar yüzünden bu evlerin çoğu yok oldu. Kalanların onarımı ise hem pahalı hem de uzmanlık gerektiren bir iş.\"\n\nBu paragrafta ahşap evlerin azalmasının nedenleri arasında aşağıdakilerden hangisi gösterilmemiştir?",
+     "o": [
+      "Depremler",
+      "Yangınlar",
+      "Bakımsızlık",
+      "Evlerin terk edilmesi",
+      "Beton yapılaşma"
+     ],
+     "a": 0,
+     "e": "Paragrafta yangın, bakımsızlık, terk edilme ve beton yapılaşmadan söz edilmiş; depremlerden söz edilmemiştir.",
+     "l": 1
+    },
+    {
+     "q": "\"Dedem az konuşur, çok dinlerdi. Birine kızdığında bile sesini yükseltmez, sözünü tartarak söylerdi. Köyde bir anlaşmazlık çıktığında herkes ona danışır, verdiği karara da itiraz etmezdi.\"\n\nBu paragrafta sözü edilen dedeyle ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Sözlerini düşünerek söylediği",
+      "Çevresinde saygı gördüğü",
+      "Konuşmaktan çok dinlemeyi tercih ettiği",
+      "Sorunların çözümünde başvurulan biri olduğu",
+      "Öfkesini yüksek sesle dile getirdiği"
+     ],
+     "a": 4,
+     "e": "Paragrafta dedenin kızdığında bile sesini yükseltmediği belirtilmiştir; bu yüzden ilk yargı söylenemez."
+    },
+    {
+     "q": "\"Bazı yayınevleri, yalnızca çok satacağını düşündükleri kitapları basıyor. Bu yüzden genç ve tanınmamış yazarların nitelikli eserleri çoğu zaman çekmecelerde kalıyor. Okur da raflarda birbirine benzeyen kapaklar ve konular arasında seçim yapmak zorunda kalıyor.\"\n\nBu paragrafta yazarın eleştirdiği asıl durum aşağıdakilerden hangisidir?",
+     "o": [
+      "Okurların kitap seçerken kapağa bakması",
+      "Yayınevlerinin yalnızca ticari kazancı gözetmesi",
+      "Genç yazarların yeterince çalışmaması",
+      "Kitap fiyatlarının yüksek olması",
+      "Yazarların hep aynı konuları işlemesi"
+     ],
+     "a": 1,
+     "e": "Sorunların kaynağı olarak yayınevlerinin yalnızca çok satacak kitapları basması gösterilmiştir; diğerleri bunun sonucudur ya da metinde yoktur.",
+     "l": 3
+    },
+    {
+     "q": "\"Bir kenti yalnızca turistik yerlerini gezerek tanıdığını sanan gezginler, aslında onun vitrinine bakmış olur. Kentin gerçek yüzü, arka sokaklardaki çay ocaklarında, pazar yerlerinde ve mahalle fırınlarında saklıdır.\"\n\nBu paragrafta \"vitrin\" sözüyle anlatılmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Kentin alışveriş merkezleri",
+      "Kentin en eski mahalleleri",
+      "Halkın günlük yaşamı",
+      "Kentin göze çarpan ama yüzeysel kalan yönü",
+      "Kentin tarihsel geçmişi"
+     ],
+     "a": 3,
+     "e": "\"Vitrin\", kentin gösterişli ama gerçek yüzünü yansıtmayan turistik yönünü anlatmak için mecaz olarak kullanılmıştır."
+    },
+    {
+     "q": "\"Ebru, kitre adı verilen bir bitki özüyle kıvam kazandırılmış suyun üzerine boyaların serpilmesiyle yapılan geleneksel bir sanattır. Sanatçı, su üzerinde oluşan desenleri fırça ve bizlerle biçimlendirir, ardından kâğıdı suyun yüzeyine yatırarak deseni ona aktarır.\"\n\nBu paragrafta aşağıdaki sorulardan hangisinin cevabı yoktur?",
+     "o": [
+      "Ebruda suya kıvam vermek için ne kullanılır?",
+      "Ebru sanatı ilk kez nerede ortaya çıkmıştır?",
+      "Desenler hangi araçlarla biçimlendirilir?",
+      "Desen kâğıda nasıl aktarılır?",
+      "Ebru nasıl bir sanattır?"
+     ],
+     "a": 1,
+     "e": "Paragrafta ebrunun nasıl yapıldığı anlatılmış, ancak nerede doğduğu bilgisine yer verilmemiştir."
+    },
+    {
+     "q": "\"(I) Uykudan önce ekrana bakmak, uykuya dalmayı zorlaştırır. (II) Çünkü ekranlardan yayılan mavi ışık, uykuyu düzenleyen melatonin hormonunun salgılanmasını baskılar. (III) Akıllı telefonların ekranları her yıl biraz daha büyüyor. (IV) Uzmanlar bu nedenle yatmadan en az bir saat önce ekranlardan uzak durulmasını öneriyor. (V) Bunun yerine kitap okumak ya da hafif bir müzik dinlemek, zihni uykuya hazırlayabilir.\"\n\nBu paragrafta numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Paragraf ekranın uykuya etkisini anlatıyor; III. cümle ekran boyutlarından söz ederek konudan uzaklaşır.",
+     "sabit": true
+    },
+    {
+     "q": "\"(I) Lale, Osmanlı kültüründe öylesine sevilmişti ki bir döneme adını vermiştir. (II) Bu dönemde saray bahçelerinde lale yetiştirmek bir tutku hâline gelmiş, nadir soğanlar yüksek fiyatlarla alınıp satılmıştır. (III) Lale, botanik açıdan bakıldığında soğanlı bir bitkidir. (IV) Soğanları sonbaharda toprağa dikilir ve kışın soğuğunu yaşaması gerekir. (V) İlkbaharda ise çiçek açarak bahçelere renk katar.\"\n\nBu paragraf iki paragrafa ayrılmak istense ikinci paragraf hangi cümleyle başlar?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "İlk iki cümle lalenin kültürel önemini, III. cümleden sonrası ise bitki olarak özelliklerini anlatır.",
+     "sabit": true,
+     "l": 3
     }
    ]
   },
@@ -569,6 +1766,26 @@
     {
      "f": "Kaynaştırma ünsüzleri?",
      "b": "y, ş, s, n."
+    },
+    {
+     "f": "Ünsüz düşmesine örnek verir misin?",
+     "b": "\"-cık/-cik\" ekinde k düşer: küçük → küçücük, ufak → ufacık."
+    },
+    {
+     "f": "Ünsüz türemesi nerede görülür?",
+     "b": "Arapçadan gelen bazı tek heceli sözcüklere ünlüyle başlayan ek ya da \"etmek\" gelince: hak → hakkı, af → affetmek."
+    },
+    {
+     "f": "Büyük ünlü uyumuna uymayan ekler hangileridir?",
+     "b": "-yor, -ken, -ki, -leyin, -daş, -gil, -mtırak (ör. geliyor, okurken)."
+    },
+    {
+     "f": "Tek heceli sözcüklerde ünsüz yumuşaması olur mu?",
+     "b": "Genellikle olmaz (top → topu, saç → saçı); kap → kabı, dip → dibi gibi istisnalar vardır."
+    },
+    {
+     "f": "\"De-\" ve \"ye-\" fiillerinde hangi ses olayı yazıya yansır?",
+     "b": "-y ile başlayan ek alınca ünlü daralır: diyecek, yiyen."
     }
    ],
    "questions": [
@@ -695,6 +1912,382 @@
      ],
      "a": 0,
      "e": "Tek heceli 'top' sözcüğünde yumuşama olmaz."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde ünsüz yumuşaması yoktur?",
+     "o": [
+      "ağacı",
+      "dolabı",
+      "saçı",
+      "kanadı",
+      "rengi"
+     ],
+     "a": 2,
+     "e": "Tek heceli \"saç\" ek alınca yumuşamaz (saç-ı). Diğerlerinde ç→c, p→b, t→d, k→g değişimi vardır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde ünsüz benzeşmesi görülür?",
+     "o": [
+      "kitapçı",
+      "evde",
+      "gözcü",
+      "okulda",
+      "kalemci"
+     ],
+     "a": 0,
+     "e": "\"Kitap\" sert ünsüzle bittiği için \"-cı\" eki \"-çı\" olmuştur; bu ünsüz benzeşmesidir."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde, ek aldığında ikinci hecedeki dar ünlü düşmüştür?",
+     "o": [
+      "kolu",
+      "eli",
+      "dişi",
+      "yüzü",
+      "burnu"
+     ],
+     "a": 4,
+     "e": "\"Burun\" sözcüğü ünlüyle başlayan ek alınca ikinci hecedeki \"u\" düşer: burnu.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki birleşik sözcüklerin hangisinde ünlü düşmesi vardır?",
+     "o": [
+      "hanımeli",
+      "kahvaltı",
+      "aslanağzı",
+      "bilgisayar",
+      "ayakkabı"
+     ],
+     "a": 1,
+     "e": "\"Kahve\" ve \"altı\" birleşirken \"kahve\"deki \"e\" düşmüştür: kahvaltı."
+    },
+    {
+     "q": "\"-yor\" ekinin etkisiyle ünlü daralması aşağıdaki sözcüklerin hangisinde görülür?",
+     "o": [
+      "geliyor",
+      "okuyor",
+      "koşuyor",
+      "bekliyor",
+      "bakıyor"
+     ],
+     "a": 3,
+     "e": "\"Bekle-\" fiilinin sonundaki \"e\", \"-yor\" ekiyle \"i\"ye daralmıştır. \"Oku-\" ve \"koş-\" gibi fiillerde daralma yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki çekimli fiillerin hangisinde ünlü daralması yoktur?",
+     "o": [
+      "anlıyor",
+      "gidiyor",
+      "söylüyor",
+      "atlıyor",
+      "izliyor"
+     ],
+     "a": 1,
+     "e": "\"Git-\" ünsüzle bittiği için daralacak bir ünlü yoktur; burada yalnızca t→d yumuşaması vardır. Diğerlerinde \"a/e\" ünlüsü daralmıştır."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisinde ünsüz türemesi görülür?",
+     "o": [
+      "kaybetmek",
+      "sabretmek",
+      "yardım etmek",
+      "affetmek",
+      "kabul etmek"
+     ],
+     "a": 3,
+     "e": "\"Af\" sözcüğü \"etmek\" ile birleşirken \"f\" ünsüzü ikileşmiştir; bu ünsüz türemesidir. \"Kaybetmek\" ve \"sabretmek\"te ünlü düşmesi vardır."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde ünsüz düşmesi vardır?",
+     "o": [
+      "ufacık",
+      "evcil",
+      "gözlük",
+      "yeşilimsi",
+      "kitapçık"
+     ],
+     "a": 0,
+     "e": "\"Ufak\" sözcüğüne \"-cık\" eki gelince sondaki \"k\" düşmüştür: ufacık."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi büyük ünlü uyumuna uyar?",
+     "o": [
+      "kitap",
+      "kalem",
+      "otobüs",
+      "elma",
+      "kapı"
+     ],
+     "a": 4,
+     "e": "\"Kapı\" sözcüğünde yalnızca kalın ünlüler (a, ı) vardır. Diğerlerinde kalın ve ince ünlüler bir aradadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi küçük ünlü uyumuna uyar?",
+     "o": [
+      "yağmur",
+      "çamur",
+      "hayvan",
+      "kavun",
+      "tavuk"
+     ],
+     "a": 2,
+     "e": "\"Hayvan\" sözcüğünde düz ünlüden sonra yine düz ünlü (a-a) gelmiştir. Diğerlerinde düz \"a\" ünlüsünden sonra yuvarlak \"u\" gelmiştir."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisi, aldığı ek nedeniyle büyük ünlü uyumunun dışında kalmıştır?",
+     "o": [
+      "evler",
+      "kuşlar",
+      "gidiyor",
+      "gözlük",
+      "okulda"
+     ],
+     "a": 2,
+     "e": "\"-yor\" eki tek biçimlidir; \"gidiyor\" sözcüğünde ince \"i\"den sonra kalın \"o\" geldiği için uyum bozulmuştur."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde \"n\" kaynaştırma ünsüzü kullanılmıştır?",
+     "o": [
+      "kapısına",
+      "kapıya",
+      "bahçeye",
+      "masada",
+      "okulu"
+     ],
+     "a": 0,
+     "e": "\"Kapı-sı\" iyelik ekinden sonra \"-a\" hal eki gelirken araya \"n\" kaynaştırma ünsüzü girmiştir: kapı-sı-n-a."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde \"s\" kaynaştırma ünsüzü vardır?",
+     "o": [
+      "evi",
+      "gözü",
+      "yolu",
+      "eli",
+      "annesi"
+     ],
+     "a": 4,
+     "e": "Ünlüyle biten \"anne\" sözcüğüne üçüncü kişi iyelik eki gelirken \"s\" kaynaştırma ünsüzü kullanılmıştır.",
+     "l": 1
+    },
+    {
+     "q": "\"Gönül\" sözcüğüne \"-ü\" eki getirildiğinde aşağıdaki ses olaylarından hangisi görülür?",
+     "o": [
+      "Ünsüz yumuşaması",
+      "Ünlü düşmesi",
+      "Ünsüz benzeşmesi",
+      "Ünlü daralması",
+      "Ünsüz türemesi"
+     ],
+     "a": 1,
+     "e": "\"Gönül\" + \"-ü\" → \"gönlü\"; ikinci hecedeki dar ünlü düşmüştür."
+    },
+    {
+     "q": "\"Hak\" sözcüğüne \"-ı\" eki getirildiğinde aşağıdaki ses olaylarından hangisi görülür?",
+     "o": [
+      "Ünlü düşmesi",
+      "Ünsüz yumuşaması",
+      "Ünlü daralması",
+      "Ünsüz türemesi",
+      "Ünsüz düşmesi"
+     ],
+     "a": 3,
+     "e": "\"Hak\" + \"-ı\" → \"hakkı\"; \"k\" ünsüzü ikileşmiştir."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde birden fazla ses olayı birlikte görülür?",
+     "o": [
+      "karnı",
+      "kaybetmek",
+      "dolabı",
+      "sınıfta",
+      "affetmek"
+     ],
+     "a": 1,
+     "e": "\"Kayıp + etmek → kaybetmek\": ikinci hecedeki \"ı\" düşmüş (ünlü düşmesi), \"p\" de \"b\"ye dönüşmüştür (ünsüz yumuşaması). Diğerlerinde tek ses olayı vardır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde ünsüz yumuşamasına uğramış bir sözcük yoktur?",
+     "o": [
+      "Ağacın dalları rüzgârla sallanıyordu.",
+      "Kitabını masada unutmuş.",
+      "Köpeğin havlaması herkesi uyandırdı.",
+      "Sokakta çocuklar top oynuyordu.",
+      "Gideceğimiz yer çok uzak."
+     ],
+     "a": 3,
+     "e": "\"Sokakta\"da benzeşme, \"oynuyordu\"da daralma vardır; yumuşama yoktur. Diğerlerinde \"ağacın, kitabını, köpeğin, gideceğimiz\" sözcüklerinde yumuşama görülür.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisinde ünlü düşmesi yoktur?",
+     "o": [
+      "akılcı",
+      "alnı",
+      "omzu",
+      "fikri",
+      "beyni"
+     ],
+     "a": 0,
+     "e": "\"Akıl\" sözcüğüne ünsüzle başlayan \"-cı\" eki geldiği için ünlü düşmemiştir. Diğerlerinde ünlüyle başlayan ek nedeniyle ikinci hecedeki ünlü düşmüştür.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde \"-yor\" eki dışında bir ekin etkisiyle ünlü daralması görülür?",
+     "o": [
+      "gelecek",
+      "okuyacak",
+      "yazacak",
+      "bekleyecek",
+      "diyecek"
+     ],
+     "a": 4,
+     "e": "\"De-\" fiili \"-y\" ile başlayan ek alınca \"e\" ünlüsü \"i\"ye daralır: diyecek. Bu durum yalnızca \"de-\" ve \"ye-\" fiillerinde yazıya yansır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde ünsüz benzeşmesi yoktur?",
+     "o": [
+      "seçti",
+      "baktı",
+      "gözcü",
+      "işçi",
+      "yaptı"
+     ],
+     "a": 2,
+     "e": "\"Göz\" sözcüğü yumuşak ünsüzle bittiği için \"-cü\" eki değişmemiştir. Diğerlerinde sert ünsüzden sonra \"c\" ve \"d\", \"ç\" ve \"t\"ye dönüşmüştür.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi ünlüyle başlayan bir ek aldığında sonundaki ünsüz yumuşamaz?",
+     "o": [
+      "ağaç",
+      "kitap",
+      "hukuk",
+      "renk",
+      "kanat"
+     ],
+     "a": 2,
+     "e": "\"Hukuk\" sözcüğü ek aldığında \"hukuku\" biçiminde yazılır, yumuşama olmaz. Diğerleri ağacı, kitabı, rengi, kanadı olur."
+    },
+    {
+     "q": "Aşağıdaki tek heceli sözcüklerden hangisi ünlüyle başlayan bir ek aldığında yumuşamaya uğrar?",
+     "o": [
+      "kap",
+      "top",
+      "saç",
+      "ok",
+      "at"
+     ],
+     "a": 0,
+     "e": "Tek heceli sözcükler genellikle yumuşamaz; ancak \"kap\" bir istisnadır ve \"kabı\" biçimini alır.",
+     "l": 3
+    },
+    {
+     "q": "\"Gidecek\" sözcüğünde görülen ses olayı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ünlü düşmesi",
+      "Ünlü daralması",
+      "Ünsüz türemesi",
+      "Ünsüz düşmesi",
+      "Ünsüz yumuşaması"
+     ],
+     "a": 4,
+     "e": "\"Git-\" fiiline \"-ecek\" eki gelince \"t\" ünsüzü \"d\"ye dönüşmüştür."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi üç heceden oluşur?",
+     "o": [
+      "okul",
+      "öğretmen",
+      "defter",
+      "bilgisayar",
+      "çanta"
+     ],
+     "a": 1,
+     "e": "\"Öğ-ret-men\" üç hecelidir; \"bilgisayar\" dört, diğerleri iki hecelidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki fiillerin hangisinde, ek aldığında kökteki bir ünlünün düşmesi söz konusudur?",
+     "o": [
+      "yazılmak",
+      "kesilmek",
+      "bulunmak",
+      "ayrılmak",
+      "seçilmek"
+     ],
+     "a": 3,
+     "e": "\"Ayır-\" fiiline \"-ıl\" eki gelince ikinci hecedeki \"ı\" düşmüştür: ayrıl-mak.",
+     "l": 3
+    },
+    {
+     "q": "\"Çocuk\" sözcüğüne aşağıdaki eklerden hangisi getirilirse ünsüz yumuşaması olur?",
+     "o": [
+      "-lar",
+      "-u",
+      "-ta",
+      "-luk",
+      "-tan"
+     ],
+     "a": 1,
+     "e": "Ünlüyle başlayan \"-u\" eki gelince \"k\" ünsüzü \"ğ\"ye döner: çocuğu. Diğer ekler ünsüzle başladığı için yumuşama olmaz."
+    },
+    {
+     "q": "\"Kitaplıktaki eski defterleri sabahleyin topladık.\" cümlesinde aşağıdaki ses olaylarından hangisi vardır?",
+     "o": [
+      "Ünsüz yumuşaması",
+      "Ünlü düşmesi",
+      "Ünlü daralması",
+      "Ünsüz benzeşmesi",
+      "Ünsüz türemesi"
+     ],
+     "a": 3,
+     "e": "\"Kitaplık\" sert ünsüzle bittiği için \"-da\" eki \"-ta\" olmuştur (kitaplıkta-ki); diğer ses olayları cümlede yoktur."
+    },
+    {
+     "q": "\"Oğul\" sözcüğü üçüncü teklik kişi iyelik eki aldığında aşağıdakilerden hangisi olur?",
+     "o": [
+      "oğlu",
+      "oğulu",
+      "oğulı",
+      "oğlü",
+      "oğuldu"
+     ],
+     "a": 0,
+     "e": "Ünlüyle başlayan ek gelince ikinci hecedeki \"u\" düşer: oğlu.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde ünsüz benzeşmesi bir yapım ekinde görülmüştür?",
+     "o": [
+      "baktı",
+      "sokakta",
+      "yaptık",
+      "kitaptan",
+      "gözlükçü"
+     ],
+     "a": 4,
+     "e": "\"Gözlük\" sözcüğüne gelen \"-cü\" yapım eki \"-çü\" olmuştur. Diğerlerinde benzeşme \"-dı, -da, -dan\" gibi çekim eklerinde görülür.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde kaynaştırma ünsüzü yoktur?",
+     "o": [
+      "odaya",
+      "kedisi",
+      "evde",
+      "çantası",
+      "okumaya"
+     ],
+     "a": 2,
+     "e": "\"Ev\" ünsüzle bittiği için araya kaynaştırma ünsüzü girmemiştir. Diğerlerinde \"y\" ya da \"s\" kaynaştırma ünsüzü vardır.",
+     "l": 1
     }
    ]
   },
@@ -740,6 +2333,26 @@
     {
      "f": "Edat mı bağlaç mı: 'ile'?",
      "b": "'ve' anlamındaysa bağlaç, 'birlikte/aracılığıyla' anlamındaysa edat."
+    },
+    {
+     "f": "\"Ki\"nin türleri ve yazımı nasıldır?",
+     "b": "Bağlaç \"ki\" ayrı yazılır (Duydum ki); ilgi zamiri \"-ki\" (seninki) ve sıfat yapan \"-ki\" (evdeki) bitişik yazılır."
+    },
+    {
+     "f": "Yer-yön zarfı ile ad nasıl ayrılır?",
+     "b": "\"İçeri, dışarı, yukarı, aşağı, ileri, geri\" hal eki almadan fiili belirtirse zarftır; hal eki alırsa addır (yukarıya çıktı)."
+    },
+    {
+     "f": "Fiilimsi türleri ve ekleri nelerdir?",
+     "b": "İsim-fiil: -ma, -ış, -mak; sıfat-fiil: -an, -ası, -maz, -ar, -dık, -acak, -mış; zarf-fiil: -ıp, -arak, -ınca, -dıkça vb."
+    },
+    {
+     "f": "Zaman kayması nedir?",
+     "b": "Bir kip ekinin kendi zamanı dışında kullanılmasıdır: \"Yarın gidiyoruz.\" (şimdiki zaman, gelecek anlamında)."
+    },
+    {
+     "f": "Topluluk adına örnekler?",
+     "b": "Tekil biçimde birden çok varlığı karşılayan adlar: ordu, sürü, orman, takım, kurul."
     }
    ],
    "questions": [
@@ -867,6 +2480,382 @@
      ],
      "a": 0,
      "e": "-arak eki zarf-fiil ekidir; 'geldi' fiilini durum yönünden niteler."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"eski\" sözcüğü ad (isim) olarak kullanılmıştır?",
+     "o": [
+      "Eski bir evde oturuyorlar.",
+      "Eski arkadaşlarıyla buluştu.",
+      "Eskiler bu konuda çok şey bilirdi.",
+      "Eski bir şarkı mırıldanıyordu.",
+      "Eski kitaplarını kütüphaneye bağışladı."
+     ],
+     "a": 2,
+     "e": "\"Eskiler\" sözcüğü bir varlığı nitelemiyor, doğrudan kişileri karşılıyor ve çoğul eki alıyor; bu yüzden addır. Diğerlerinde sıfattır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde zaman zarfı kullanılmıştır?",
+     "o": [
+      "Yarın sabah yola çıkacağız.",
+      "Çocuk koşarak içeri girdi.",
+      "Çok yorulmuştu.",
+      "Sessizce kapıyı kapattı.",
+      "Neden gelmedin?"
+     ],
+     "a": 0,
+     "e": "\"Yarın sabah\" yüklemi zaman bakımından belirtir. Diğerlerinde yer-yön, miktar, durum ve soru zarfları vardır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yer-yön zarfı vardır?",
+     "o": [
+      "Yukarı kat çok gürültülü.",
+      "Yukarısı daha serin.",
+      "Biraz bekle, hemen geliyorum.",
+      "Kapıyı yavaşça kapattı.",
+      "Misafirler yukarı çıktı."
+     ],
+     "a": 4,
+     "e": "\"Yukarı\" hal eki almadan fiili yön bakımından belirttiği için zarftır. \"Yukarı kat\"ta sıfat, \"yukarısı\"nda addır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde belgisiz sıfat vardır?",
+     "o": [
+      "Üç kalem satın aldı.",
+      "Bazı öğrenciler sınava geç kaldı.",
+      "Bu masa çok eski.",
+      "Hangi kitabı okudun?",
+      "Kırmızı elbiseyi giydi."
+     ],
+     "a": 1,
+     "e": "\"Bazı\" sözcüğü öğrencileri sayıca belirsiz biçimde belirtir; bu belgisiz sıfattır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"bu\" sözcüğü ek alarak zamir olarak kullanılmıştır?",
+     "o": [
+      "Bu kitap kimin?",
+      "Bu çanta çok ağır.",
+      "Bu sokakta oturuyoruz.",
+      "Bunu sana kim söyledi?",
+      "Bu akşam sinemaya gidelim."
+     ],
+     "a": 3,
+     "e": "\"Bunu\" bir adın yerini tutar; işaret zamiridir. Diğerlerinde \"bu\" bir adı işaret ederek belirttiği için sıfattır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde belgisiz zamir vardır?",
+     "o": [
+      "Her öğrenci bir kitap getirdi.",
+      "Herkes toplantıya katıldı.",
+      "Ben de geleceğim.",
+      "Bunlar kimin?",
+      "Kim aradı?"
+     ],
+     "a": 1,
+     "e": "\"Herkes\" belirli olmayan kişilerin yerini tutan belgisiz zamirdir. \"Her öğrenci\"de \"her\" sıfattır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"-ki\" ilgi zamiri olarak kullanılmıştır?",
+     "o": [
+      "Duydum ki başka bir şehre taşınıyormuşsun.",
+      "Evdeki hesap çarşıya uymaz.",
+      "Öyle yoruldum ki hemen uyudum.",
+      "Benim kalemim kırıldı, seninkini verir misin?",
+      "Sabahki toplantı ertelendi."
+     ],
+     "a": 3,
+     "e": "\"Seninki\" sözcüğündeki \"-ki\", \"senin kalemin\" yerine geçen ilgi zamiridir. \"Evdeki, sabahki\"de sıfat yapan \"-ki\", diğerlerinde bağlaç vardır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"ile\" bağlaç olarak kullanılmıştır?",
+     "o": [
+      "Ali ile Ayşe bahçede oynuyor.",
+      "Arkadaşıyla sinemaya gitti.",
+      "Bu mektubu kurşun kalemle yazdım.",
+      "Okula otobüsle geldik.",
+      "Sevinçle haykırdı."
+     ],
+     "a": 0,
+     "e": "\"Ali ile Ayşe\"de \"ile\" yerine \"ve\" getirilebilir; bu yüzden bağlaçtır. Diğerlerinde birliktelik, araç ya da durum bildiren edattır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"de\" bağlaç olarak kullanılmıştır?",
+     "o": [
+      "Kitabı masada bıraktım.",
+      "Evde kimse yok.",
+      "Sınıfta beş öğrenci kaldı.",
+      "Bahçede çiçekler açtı.",
+      "Annem de bu filmi izlemek istiyor."
+     ],
+     "a": 4,
+     "e": "\"Annem de\" ifadesindeki \"de\" \"dahi\" anlamı katar ve ayrı yazılır; bu bağlaçtır. Diğerlerinde bulunma hal eki vardır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde isim-fiil (ad-eylem) vardır?",
+     "o": [
+      "Okuyan çocuk ödül aldı.",
+      "Okuyarak öğrendi.",
+      "Kitap okumayı çok severim.",
+      "Okudu ve anladı.",
+      "Okulda çok mutluydu."
+     ],
+     "a": 2,
+     "e": "\"Okumayı\" sözcüğünde \"-ma\" isim-fiil eki vardır. B'de sıfat-fiil, C'de zarf-fiil kullanılmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde sıfat-fiil (ortaç) vardır?",
+     "o": [
+      "Yürümek sağlığa yararlıdır.",
+      "Eve gelince yemek yedi.",
+      "Koşan atlar tozu dumana kattı.",
+      "Dün çok koştuk.",
+      "Gülerek yanıma geldi."
+     ],
+     "a": 2,
+     "e": "\"Koşan\" sözcüğü \"-an\" ekini almış, \"atlar\" adını nitelemiştir; sıfat-fiildir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde zarf-fiil (ulaç) kullanılmamıştır?",
+     "o": [
+      "Gülmekten karnı ağrıdı.",
+      "Kapıyı açıp içeri girdi.",
+      "Eve varınca seni ararım.",
+      "Yağmur yağdıkça hava serinliyor.",
+      "Merdivenleri koşarak çıktı."
+     ],
+     "a": 0,
+     "e": "\"Gülmek\" isim-fiildir. Diğerlerinde \"-ıp, -ınca, -dıkça, -arak\" zarf-fiil ekleri vardır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde tırnak içindeki sözcük fiilimsi değil, kalıcı addır?",
+     "o": [
+      "\"Yüzmeyi\" çok seviyor.",
+      "\"Okumak\" insanı geliştirir.",
+      "\"Koşan\" çocuk düştü.",
+      "\"Bakmadan\" geçip gitti.",
+      "Çocuklara \"dondurma\" aldık."
+     ],
+     "a": 4,
+     "e": "\"Dondurma\" bir yiyeceğin adı olarak kalıcılaşmıştır, eylem anlamı taşımaz. Diğerleri cümlede eylem anlamını koruyan fiilimsilerdir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde yalnızca çekim eki vardır?",
+     "o": [
+      "gözlükçü",
+      "evlerde",
+      "yazıcı",
+      "balıkçılar",
+      "kitaplık"
+     ],
+     "a": 1,
+     "e": "\"Ev-ler-de\": \"-ler\" çoğul, \"-de\" hal ekidir; ikisi de çekim ekidir. Diğerlerinde yapım eki vardır."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi yapı bakımından türemiştir?",
+     "o": [
+      "kalemler",
+      "kitabı",
+      "evde",
+      "yolcu",
+      "gözler"
+     ],
+     "a": 3,
+     "e": "\"Yol\" sözcüğüne \"-cu\" yapım eki gelerek yeni bir sözcük türemiştir. Diğerlerinde yalnızca çekim eki vardır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi yapı bakımından birleşiktir?",
+     "o": [
+      "bilgili",
+      "bilgisayar",
+      "sayılar",
+      "bilginler",
+      "sayısal"
+     ],
+     "a": 1,
+     "e": "\"Bilgi\" ve \"sayar\" sözcüklerinin birleşmesiyle oluşmuştur. Diğerleri türemiş ya da çekimli sözcüklerdir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde ünlem seslenme amacıyla kullanılmıştır?",
+     "o": [
+      "Of, çok sıkıldım!",
+      "Vay, ne güzel olmuş!",
+      "Eyvah, cüzdanımı unuttum!",
+      "Hey, biraz bekler misin?",
+      "Oh, nihayet bitti!"
+     ],
+     "a": 3,
+     "e": "\"Hey\" birine seslenmek için kullanılmıştır. Diğerleri sıkıntı, beğeni, telaş ve rahatlama duygularını bildirir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde edilgen çatılı bir fiil vardır?",
+     "o": [
+      "Mektup dün postaya verildi.",
+      "Çocuk merdivenden düştü.",
+      "Kardeşiyle uzun uzun tartıştı.",
+      "Kardeşim aynada uzun uzun süslendi.",
+      "Ödevini akşama kadar bitirdi."
+     ],
+     "a": 0,
+     "e": "\"Verildi\" fiilinde işi yapan belli değildir; özne işten etkilenen \"mektup\"tur. Bu edilgen çatıdır. C'de işteş, D'de dönüşlü çatı vardır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde işteş çatılı bir fiil vardır?",
+     "o": [
+      "Kuşlar göğe doğru uçtu.",
+      "Kitap bir günde okundu.",
+      "Sabah erkenden giyindi.",
+      "Çay demlendi.",
+      "İki eski dost yıllar sonra kucaklaştı."
+     ],
+     "a": 4,
+     "e": "\"Kucaklaşmak\" eylemi karşılıklı olarak yapılmıştır; bu işteş çatıdır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde soru sözcüğü zamir görevindedir?",
+     "o": [
+      "Hangi renk daha güzel?",
+      "Kaç kişi geldi?",
+      "Kimi aradın?",
+      "Nasıl geldin?",
+      "Ne zaman döneceksin?"
+     ],
+     "a": 2,
+     "e": "\"Kimi\" bir kişinin yerini tutar ve hal eki almıştır; soru zamiridir. \"Hangi, kaç\" sıfat; \"nasıl, ne zaman\" zarftır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde pekiştirmeli sıfat vardır?",
+     "o": [
+      "Çok güzel bir gün geçirdik.",
+      "Beyaz bir gömlek giymişti.",
+      "Bembeyaz bir gömlek giymişti.",
+      "Gömleği beyazdı.",
+      "En güzel elbisesini giydi."
+     ],
+     "a": 2,
+     "e": "\"Bembeyaz\", \"beyaz\" sıfatının pekiştirilmiş biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"güzel\" sözcüğü zarf olarak kullanılmıştır?",
+     "o": [
+      "Çok güzel konuşuyor.",
+      "Güzel bir manzara vardı.",
+      "Güzeller güzeli bir kızdı.",
+      "Bu bahçe çok güzel.",
+      "Güzel günler göreceğiz."
+     ],
+     "a": 0,
+     "e": "\"Güzel\" burada \"konuşuyor\" eylemini nasıl sorusuyla belirttiği için durum zarfıdır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde zarf, bir sıfatı nitelemektedir?",
+     "o": [
+      "Çok koştuk.",
+      "Hızlı koştu.",
+      "Oldukça erken geldi.",
+      "Az konuştu.",
+      "Çok uzun bir yol yürüdük."
+     ],
+     "a": 4,
+     "e": "\"Çok\" zarfı, \"uzun\" sıfatının derecesini belirtmiştir. D'de zarf başka bir zarfı, diğerlerinde fiili belirtir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde edat, karşılaştırma (eşitlik) ilgisi kurmuştur?",
+     "o": [
+      "Bana göre bu karar yanlıştı.",
+      "Senin kadar çalışkan biri yok.",
+      "Akşama kadar seni bekledim.",
+      "Arkadaşı için çok çabaladı.",
+      "Sabahtan beri yağmur yağıyor."
+     ],
+     "a": 1,
+     "e": "\"Senin kadar\" ifadesinde \"kadar\" edatı iki kişi arasında eşitlik karşılaştırması yapar. C'de \"kadar\" sınır bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bağlaç, cümleye karşıtlık anlamı katmıştır?",
+     "o": [
+      "Hem okuyor hem çalışıyor.",
+      "Ya bugün ya yarın gelecek.",
+      "Ne kitap okudu ne de film izledi.",
+      "Çok çalıştı ama sınavı geçemedi.",
+      "Kitabını ve defterini aldı."
+     ],
+     "a": 3,
+     "e": "\"Ama\" bağlacı, birbirine ters düşen iki yargıyı bağlamıştır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde ek eylem (ek fiil) kullanılmıştır?",
+     "o": [
+      "Dedem okula gitti.",
+      "Dedem eskiden öğretmendi.",
+      "Dedem gazete okuyor.",
+      "Dedem bahçede çalışacak.",
+      "Dedem bize masal anlattı."
+     ],
+     "a": 1,
+     "e": "\"Öğretmen-di\": ad soylu sözcüğe gelen \"-di\" ek eylemdir ve onu yüklem yapmıştır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde gereklilik kipi kullanılmıştır?",
+     "o": [
+      "Formu dün doldurdum.",
+      "Formu doldursan iyi olur.",
+      "Formu doldurmuş.",
+      "Bu formu bugün doldurmalısın.",
+      "Formu yarın dolduracağım."
+     ],
+     "a": 3,
+     "e": "\"-malı\" eki gereklilik kipinin ekidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde zaman kayması vardır?",
+     "o": [
+      "Yarın sabah erkenden yola çıkıyoruz.",
+      "Şu an kitap okuyorum.",
+      "Dün sinemaya gittik.",
+      "Haftaya toplantı yapacağız.",
+      "Akşamları kitap okurum."
+     ],
+     "a": 0,
+     "e": "Şimdiki zaman eki \"-yor\", \"yarın\" sözüyle gelecek zaman anlamında kullanılmıştır; bu zaman kaymasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"yalnız\" sözcüğü bağlaç olarak kullanılmıştır?",
+     "o": [
+      "Yalnız bir adamdı.",
+      "Bu evde yalnız yaşıyor.",
+      "Yalnızlık insanı yorar.",
+      "Yalnız kalmaktan hiç korkmaz.",
+      "Gelebilirsin, yalnız geç kalma."
+     ],
+     "a": 4,
+     "e": "\"Yalnız\" burada \"ama\" anlamında iki cümleyi bağlar; bağlaçtır. Diğerlerinde sıfat, zarf ya da ad soyludur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde topluluk adı kullanılmıştır?",
+     "o": [
+      "Kuşlar göğe yükseldi.",
+      "Öğrenciler bahçeye çıktı.",
+      "Ordu sabahleyin şehre girdi.",
+      "Ağaçlar yaprak döktü.",
+      "Çocuklar parkta oynadı."
+     ],
+     "a": 2,
+     "e": "\"Ordu\" tekil biçimdeyken birçok askeri karşılar; topluluk adıdır. Diğerleri çoğul eki almış adlardır."
     }
    ]
   },
@@ -912,6 +2901,26 @@
     {
      "f": "İsim cümlesi nedir?",
      "b": "Yüklemi isim soylu sözcük olan cümle: Hava soğuk."
+    },
+    {
+     "f": "Sözde özne nedir?",
+     "b": "Edilgen çatılı fiillerde işi yapan değil, işten etkilenen ögedir: \"Köprü açıldı.\""
+    },
+    {
+     "f": "Ara söz hangi işaretlerle ayrılır?",
+     "b": "İki virgül ya da iki kısa çizgiyle; açıkladığı ögenin hemen ardından gelir."
+    },
+    {
+     "f": "Cümle dışı unsurlar nelerdir?",
+     "b": "Hitaplar, ünlemler ve cümleleri bağlayan bağlaçlar; ögelere dâhil edilmez."
+    },
+    {
+     "f": "Söz öbekleri öge bulunurken bölünür mü?",
+     "b": "Hayır; tamlamalar ve fiilimsi öbekleri bir bütün olarak tek öge sayılır."
+    },
+    {
+     "f": "Gizli özne nasıl bulunur?",
+     "b": "Yüklemdeki kişi ekinden: \"Geldik.\" → biz."
     }
    ],
    "questions": [
@@ -1039,6 +3048,383 @@
      "a": 0,
      "e": "Yüklem 'okudum' sonda olmadığı için devrik cümledir.",
      "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde belirtisiz nesne vardır?",
+     "o": [
+      "Kitabı rafa koydu.",
+      "Okula erken geldi.",
+      "Annem bize kek yaptı.",
+      "Ali bahçede oynuyor.",
+      "Sabah çok yağmur yağdı."
+     ],
+     "a": 2,
+     "e": "\"Kek\" yükleme sorulan \"ne\" sorusunun cevabıdır ve belirtme hal eki almamıştır; belirtisiz nesnedir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu yaz bütün köy halkı hasata yardım etti.\" cümlesinin öznesi hangisidir?",
+     "o": [
+      "bütün köy halkı",
+      "Bu yaz",
+      "köy",
+      "hasata",
+      "yardım etti"
+     ],
+     "a": 0,
+     "e": "Yardım etme işini yapan \"bütün köy halkı\"dır; bu söz öbeği bir bütün olarak öznedir.",
+     "l": 1
+    },
+    {
+     "q": "\"Akşam yemeğinden sonra parkta biraz yürüdük.\" cümlesinin öznesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Gizli öznedir ve \"onlar\"dır.",
+      "Sözde öznedir.",
+      "Açık öznedir: \"akşam yemeği\".",
+      "Açık öznedir: \"park\".",
+      "Gizli öznedir ve \"biz\"dir."
+     ],
+     "a": 4,
+     "e": "Yüklemdeki \"-k\" kişi eki işi yapanın \"biz\" olduğunu gösterir; özne cümlede yazılmadığı için gizlidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde sözde özne vardır?",
+     "o": [
+      "Çocuklar bahçede top oynadı.",
+      "Yeni köprü geçen ay hizmete açıldı.",
+      "Babam sabah erkenden işe gitti.",
+      "Kedi pencerenin önünde uyuyordu.",
+      "Öğretmen sınav sonuçlarını açıkladı."
+     ],
+     "a": 1,
+     "e": "\"Açıldı\" edilgen bir fiildir; köprü işi yapan değil, işten etkilenendir. Bu yüzden \"yeni köprü\" sözde öznedir."
+    },
+    {
+     "q": "\"Mektubu dün akşam postaneden gönderdim.\" cümlesinde dolaylı tümleç hangisidir?",
+     "o": [
+      "Mektubu",
+      "dün akşam",
+      "gönderdim",
+      "postaneden",
+      "dün"
+     ],
+     "a": 3,
+     "e": "\"Nereden gönderdim?\" sorusunun cevabı olan \"postaneden\" dolaylı tümleçtir.",
+     "l": 1
+    },
+    {
+     "q": "\"Kardeşim sınav sonuçlarını büyük bir heyecanla bekliyordu.\" cümlesinde zarf tümleci hangisidir?",
+     "o": [
+      "Kardeşim",
+      "büyük bir heyecanla",
+      "sınav sonuçlarını",
+      "sınav",
+      "bekliyordu"
+     ],
+     "a": 1,
+     "e": "\"Nasıl bekliyordu?\" sorusunun cevabı \"büyük bir heyecanla\"dır; bu zarf tümlecidir."
+    },
+    {
+     "q": "\"Öğrenciler, müzeyi gezdikten sonra okula döndü.\" cümlesinin öge dizilişi aşağıdakilerden hangisidir?",
+     "o": [
+      "Özne – Belirtili nesne – Zarf tümleci – Dolaylı tümleç – Yüklem",
+      "Özne – Belirtili nesne – Dolaylı tümleç – Yüklem",
+      "Zarf tümleci – Özne – Dolaylı tümleç – Yüklem",
+      "Özne – Zarf tümleci – Dolaylı tümleç – Yüklem",
+      "Özne – Dolaylı tümleç – Zarf tümleci – Yüklem"
+     ],
+     "a": 3,
+     "e": "\"Müzeyi gezdikten sonra\" bir bütün olarak zaman bildiren zarf tümlecidir; içindeki \"müzeyi\" ayrı bir öge sayılmaz. \"Okula\" dolaylı tümleç, \"döndü\" yüklemdir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu şehirde yaşamak, her geçen gün biraz daha zorlaşıyor.\" cümlesinin öznesi hangisidir?",
+     "o": [
+      "Bu şehirde yaşamak",
+      "Bu şehirde",
+      "yaşamak",
+      "her geçen gün",
+      "biraz daha"
+     ],
+     "a": 0,
+     "e": "Zorlaşan şey \"bu şehirde yaşamak\"tır; isim-fiil öbeği bir bütün olarak öznedir."
+    },
+    {
+     "q": "\"Ödevlerini zamanında teslim eden öğrencileri öğretmen tebrik etti.\" cümlesinde nesne hangisidir?",
+     "o": [
+      "Ödevlerini",
+      "öğretmen",
+      "zamanında",
+      "öğrencileri",
+      "Ödevlerini zamanında teslim eden öğrencileri"
+     ],
+     "a": 4,
+     "e": "Sıfat-fiil öbeği öğe olarak bölünmez; \"kimi tebrik etti?\" sorusunun cevabı öbeğin tamamıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinin yüklemi ad (isim) soyludur?",
+     "o": [
+      "Sonbaharda yapraklar dökülür.",
+      "Sonbaharı her yıl sabırsızlıkla beklerim.",
+      "En sevdiğim mevsim sonbahardır.",
+      "Sonbahar erken geldi.",
+      "Yapraklar sararmaya başladı."
+     ],
+     "a": 2,
+     "e": "\"Sonbahardır\" yüklemi bir ad ile ek eylemden oluşur; ad soyludur. Diğerlerinin yüklemi fiildir.",
+     "l": 1
+    },
+    {
+     "q": "\"Ankara'ya, Türkiye'nin başkentine, ilk kez geçen yıl gittim.\" cümlesindeki ara söz hangi ögeyi açıklamaktadır?",
+     "o": [
+      "Özneyi",
+      "Belirtili nesneyi",
+      "Dolaylı tümleci",
+      "Zarf tümlecini",
+      "Yüklemi"
+     ],
+     "a": 2,
+     "e": "Ara söz \"Türkiye'nin başkentine\", hemen önündeki \"Ankara'ya\" dolaylı tümlecini açıklar."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde cümle dışı unsur vardır?",
+     "o": [
+      "Arkadaşlar, toplantı yarın saat onda başlayacak.",
+      "Toplantı yarın saat onda başlayacak.",
+      "Yarın herkes toplantıya katılmalı.",
+      "Müdür toplantıyı bir gün erteledi.",
+      "Toplantıda yeni kararlar alındı."
+     ],
+     "a": 0,
+     "e": "\"Arkadaşlar\" bir hitaptır; cümlenin ögelerinden biri değildir, cümle dışı unsurdur."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde dolaylı tümleç kullanılmamıştır?",
+     "o": [
+      "Kitabı kardeşine verdi.",
+      "Eve geç döndü.",
+      "Bu sorunu öğretmenine sor.",
+      "Pazardan taze meyve aldı.",
+      "Sabah erkenden kalkıp kahvaltı hazırladı."
+     ],
+     "a": 4,
+     "e": "İlk cümlede \"sabah erkenden kalkıp\" zarf tümleci, \"kahvaltı\" nesnedir; -e, -de, -den hal eki almış bir öge yoktur."
+    },
+    {
+     "q": "\"Arkadaşının evi okula çok yakındı.\" cümlesinde \"arkadaşının evi\" hangi ögedir?",
+     "o": [
+      "Belirtili nesne",
+      "Özne",
+      "Dolaylı tümleç",
+      "Zarf tümleci",
+      "Yüklem"
+     ],
+     "a": 1,
+     "e": "\"Okula çok yakın olan ne?\" sorusunun cevabıdır; tamlamadaki \"-ı\" iyelik ekidir, belirtme eki değildir. Bu yüzden öznedir."
+    },
+    {
+     "q": "\"Unutmadım o günü hâlâ.\" cümlesinin yüklemi hangisidir?",
+     "o": [
+      "o günü",
+      "hâlâ",
+      "o",
+      "Unutmadım",
+      "günü"
+     ],
+     "a": 3,
+     "e": "Devrik cümlede yüklem başa gelmiştir; yargıyı bildiren \"unutmadım\"dır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde tırnak içindeki söz grubu, zaman bildiren zarf tümlecidir?",
+     "o": [
+      "\"Sabahları\" çok severim.",
+      "\"Her sabah\" parkta koşar.",
+      "\"Sabah kahvaltısı\" hazırdı.",
+      "\"Bu sabahki\" toplantı uzun sürdü.",
+      "\"Sabahın serinliği\" yüzüme vurdu."
+     ],
+     "a": 1,
+     "e": "\"Ne zaman koşar?\" sorusunun cevabı \"her sabah\"tır. B'de nesne, C ve E'de özne, D'de öznenin bir parçası vardır."
+    },
+    {
+     "q": "\"Yaşlı adam, torununa her akşam eski masallar anlatırdı.\" cümlesi kaç ögeden oluşur?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 3,
+     "e": "Özne (yaşlı adam), dolaylı tümleç (torununa), zarf tümleci (her akşam), nesne (eski masallar) ve yüklem (anlatırdı): toplam beş öge.",
+     "sabit": true,
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde nesne, dolaylı tümleçten önce gelmiştir?",
+     "o": [
+      "Arkadaşına kitabı uzattı.",
+      "Okula erkenden gitti.",
+      "Bahçeye fidan dikti.",
+      "Kitabı arkadaşına uzattı.",
+      "Annesine bir mektup yazdı."
+     ],
+     "a": 3,
+     "e": "İlk cümlede \"kitabı\" (nesne) önce, \"arkadaşına\" (dolaylı tümleç) sonra gelmiştir."
+    },
+    {
+     "q": "\"Eskiden insanlar, uzak şehirlerdeki yakınlarına aylarca süren yolculuklarla ulaşırdı.\" cümlesinde aşağıdaki ögelerden hangisi yoktur?",
+     "o": [
+      "Nesne",
+      "Özne",
+      "Dolaylı tümleç",
+      "Zarf tümleci",
+      "Yüklem"
+     ],
+     "a": 0,
+     "e": "Eskiden (zarf tümleci), insanlar (özne), uzak şehirlerdeki yakınlarına (dolaylı tümleç), aylarca süren yolculuklarla (zarf tümleci), ulaşırdı (yüklem); nesne yoktur.",
+     "l": 3
+    },
+    {
+     "q": "\"Sınavı kazandığını duyunca annesinin gözleri doldu.\" cümlesinin öznesi hangisidir?",
+     "o": [
+      "Sınavı",
+      "kazandığını",
+      "annesinin",
+      "doldu",
+      "annesinin gözleri"
+     ],
+     "a": 4,
+     "e": "Dolan şey \"annesinin gözleri\"dir; tamlama bir bütün olarak öznedir. \"Sınavı kazandığını duyunca\" zarf tümlecidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yüklem birden fazla sözcükten oluşmaktadır?",
+     "o": [
+      "Kardeşim okula gitti.",
+      "Annem bize yemek yaptı.",
+      "Kardeşim çok çalışkan bir öğrencidir.",
+      "Çocuklar bahçede koşuyor.",
+      "Dün akşam yağmur yağdı."
+     ],
+     "a": 2,
+     "e": "Yüklem \"çok çalışkan bir öğrencidir\" söz öbeğinin tamamıdır. Diğerlerinde yüklem tek sözcüktür."
+    },
+    {
+     "q": "\"Kimse bu soruya doğru cevabı veremedi.\" cümlesinde \"bu soruya\" hangi ögedir?",
+     "o": [
+      "Özne",
+      "Belirtili nesne",
+      "Dolaylı tümleç",
+      "Zarf tümleci",
+      "Yüklem"
+     ],
+     "a": 2,
+     "e": "\"Neye veremedi?\" sorusunun cevabıdır ve \"-a\" yönelme hal ekini almıştır; dolaylı tümleçtir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde belirtili nesne vardır?",
+     "o": [
+      "Pencereyi kim açtı?",
+      "Bahçenin kapısı açık kalmış.",
+      "Evin çatısı aktı.",
+      "Okulun bahçesi çok geniş.",
+      "Kardeşimin arabası yeni."
+     ],
+     "a": 0,
+     "e": "\"Pencereyi\" belirtme hal eki almış, \"neyi açtı?\" sorusunun cevabıdır. Diğerlerindeki \"-ı/-sı\" iyelik ekidir.",
+     "l": 1
+    },
+    {
+     "q": "\"Toplantıda alınan kararlar bütün çalışanlara e-postayla duyuruldu.\" cümlesinde \"e-postayla\" hangi ögedir?",
+     "o": [
+      "Özne",
+      "Belirtili nesne",
+      "Dolaylı tümleç",
+      "Yüklem",
+      "Zarf tümleci"
+     ],
+     "a": 4,
+     "e": "\"Ne ile / nasıl duyuruldu?\" sorusunun cevabıdır; araç bildiren bu öge zarf tümlecidir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde özne gizlidir?",
+     "o": [
+      "Otobüs yarın erkenden kalkacak.",
+      "Yarın erkenden yola çıkacağız.",
+      "Herkes yarın erkenden gelecek.",
+      "Babam yarın erkenden dönecek.",
+      "Misafirler yarın erkenden gidecek."
+     ],
+     "a": 1,
+     "e": "İlk cümlede işi yapan \"biz\" yalnızca yüklemdeki kişi ekinden anlaşılır; özne gizlidir.",
+     "l": 1
+    },
+    {
+     "q": "\"Okulun önündeki ağaçları geçen yıl belediye görevlileri dikmişti.\" cümlesinin öge dizilişi aşağıdakilerden hangisidir?",
+     "o": [
+      "Özne – Zarf tümleci – Belirtili nesne – Yüklem",
+      "Dolaylı tümleç – Belirtili nesne – Zarf tümleci – Özne – Yüklem",
+      "Belirtili nesne – Özne – Zarf tümleci – Yüklem",
+      "Belirtili nesne – Zarf tümleci – Özne – Yüklem",
+      "Zarf tümleci – Belirtili nesne – Özne – Yüklem"
+     ],
+     "a": 3,
+     "e": "\"Okulun önündeki ağaçları\" bir bütün olarak belirtili nesnedir; ardından zarf tümleci (geçen yıl), özne (belediye görevlileri) ve yüklem gelir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu kadar zor bir soruyu çözebileceğini hiç düşünmemiştim.\" cümlesinde nesne hangisidir?",
+     "o": [
+      "Bu kadar zor bir soruyu",
+      "Bu kadar zor bir soruyu çözebileceğini",
+      "soruyu",
+      "hiç",
+      "çözebileceğini"
+     ],
+     "a": 1,
+     "e": "\"Neyi düşünmemiştim?\" sorusunun cevabı öbeğin tamamıdır; içindeki \"soruyu\" ayrı bir öge sayılmaz.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu güzel haberi en yakın arkadaşımdan öğrendim.\" cümlesinde \"en yakın arkadaşımdan\" hangi ögedir?",
+     "o": [
+      "Özne",
+      "Belirtili nesne",
+      "Zarf tümleci",
+      "Dolaylı tümleç",
+      "Yüklem"
+     ],
+     "a": 3,
+     "e": "\"Kimden öğrendim?\" sorusunun cevabıdır ve \"-dan\" ayrılma hal ekini almıştır; dolaylı tümleçtir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde özne yüklemden sonra gelmiştir?",
+     "o": [
+      "Geldi sonunda beklediğimiz bahar.",
+      "Bahar sonunda geldi.",
+      "Sonunda bahar geldi.",
+      "Beklediğimiz bahar geldi sonunda.",
+      "Baharı hepimiz sabırsızlıkla bekliyorduk."
+     ],
+     "a": 0,
+     "e": "\"Geldi\" yüklemi başta, \"beklediğimiz bahar\" öznesi yüklemden sonradır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde zarf tümleci yoktur?",
+     "o": [
+      "Dün akşam erken yattım.",
+      "Yavaşça kapıyı kapattı.",
+      "Her gün kitap okur.",
+      "Sessizce odadan çıktı.",
+      "Kardeşim bu kitabı bana hediye etti."
+     ],
+     "a": 4,
+     "e": "İlk cümlede özne, nesne, dolaylı tümleç ve yüklem vardır; zaman, durum, miktar bildiren bir öge yoktur."
     }
    ]
   },
@@ -1088,6 +3474,26 @@
     {
      "f": "TBMM'ye mi TBMM'ne mi?",
      "b": "TBMM'ye (okunuşa göre)."
+    },
+    {
+     "f": "\"Türkçe\"ye gelen ekler nasıl yazılır?",
+     "b": "Kesme işareti kullanılmaz: Türkçenin, Türkçeye."
+    },
+    {
+     "f": "Kurum adlarına gelen ekler nasıl yazılır?",
+     "b": "Kesmeyle ayrılmaz: Türk Dil Kurumuna, Millî Eğitim Bakanlığına."
+    },
+    {
+     "f": "Sıra sayıları rakamla nasıl yazılır?",
+     "b": "\"3.\" ya da \"3'üncü\"; \"3.üncü\" yanlıştır."
+    },
+    {
+     "f": "Noktalı virgül ne zaman kullanılır?",
+     "b": "İçinde virgül bulunan eş görevli öbekleri ayırmak için: \"Erkeklere Ali, Can; kızlara Elif, Zeynep...\""
+    },
+    {
+     "f": "\"Bir şey\" mi \"birşey\" mi?",
+     "b": "\"Bir şey\" ve \"her şey\" ayrı; \"birçok, hiçbir, herhangi\" bitişik yazılır."
     }
    ],
    "questions": [
@@ -1214,6 +3620,382 @@
      ],
      "a": 0,
      "e": "Ses olayına uğrayan birleşik fiil bitişik yazılır: affedin."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"mi\" soru ekinin yazımı doğrudur?",
+     "o": [
+      "Akşam bize gelirmisin?",
+      "Sınavı geçtinmi?",
+      "Bu kitabı sen mi aldın?",
+      "Haberin varmı?",
+      "Okula gidiyormusun?"
+     ],
+     "a": 2,
+     "e": "Soru eki \"mi\" her zaman ayrı yazılır: \"sen mi\". Diğer seçeneklerde bitişik yazılmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"ki\"nin yazımı doğrudur?",
+     "o": [
+      "Masadaki kitapları topla.",
+      "Öyleki bir daha gelmedi.",
+      "Biliyorumki haklısın.",
+      "Bahçede ki çiçekler soldu.",
+      "Akşam ki yemek çok güzeldi."
+     ],
+     "a": 0,
+     "e": "\"Masadaki\" sözcüğündeki \"-ki\" sıfat yapan ektir ve bitişik yazılır. \"Öyle ki, biliyorum ki\" ayrı; \"bahçedeki, akşamki\" bitişik olmalıdır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımı doğrudur?",
+     "o": [
+      "Geçen yıl ağrı dağı'na tırmandık.",
+      "Tatilde Ege denizi'nde yüzdük.",
+      "Çocuklar her yıl 23 nisan bayramını coşkuyla kutlar.",
+      "Kitabı Pazartesi getireceğim.",
+      "Yazın Karadeniz'e gideceğiz."
+     ],
+     "a": 4,
+     "e": "\"Karadeniz\" özel addır ve doğru yazılmıştır. Doğrusu: Ağrı Dağı'na, Ege Denizi'nde, 23 Nisan, pazartesi."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde ay adının yazımı doğrudur?",
+     "o": [
+      "Toplantı 15 mart 2025'te yapıldı.",
+      "Okullar eylül ayında açılır.",
+      "Bu yıl Ocak ayı çok soğuk geçti.",
+      "Haziran Ayında tatile çıkacağız.",
+      "Kayıtlar 3 ağustos 2026 tarihinde başlayacak."
+     ],
+     "a": 1,
+     "e": "Belirli bir tarih bildirmeyen ay adları küçük harfle yazılır: \"eylül ayında\". Belirli tarihlerde ise büyük yazılır: 15 Mart 2025, 3 Ağustos 2026."
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde sayının yazımı yanlıştır?",
+     "o": [
+      "iki yüz elli",
+      "bin dokuz yüz",
+      "yüz yirmi",
+      "otuzbeş",
+      "on iki"
+     ],
+     "a": 3,
+     "e": "Sayılar ayrı yazılır: \"otuz beş\".",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde sıra sayısı yanlış yazılmıştır?",
+     "o": [
+      "3.",
+      "3.üncü",
+      "3'üncü",
+      "III.",
+      "üçüncü"
+     ],
+     "a": 1,
+     "e": "Rakamla yazılan sıra sayısında ya yalnızca nokta (3.) ya da kesme ile ek (3'üncü) kullanılır; nokta ile ek birlikte kullanılmaz."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde kısaltmaya getirilen ekin yazımı doğrudur?",
+     "o": [
+      "Haberi TRT'ya verdiler.",
+      "Türkiye NATO'ye 1952'de katıldı.",
+      "Kargo PTT'na teslim edildi.",
+      "Bu belgeyi TDK'ye gönderdik.",
+      "Başvuru AB'ne iletildi."
+     ],
+     "a": 3,
+     "e": "Kısaltmalara gelen ek, kısaltmanın son harfinin okunuşuna uyar: TDK (te-de-ke) → TDK'ye. Doğruları: TRT'ye, NATO'ya, PTT'ye, AB'ye.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bir kurum adına gelen ekin yazımı yanlıştır?",
+     "o": [
+      "Dilekçeyi Türk Dil Kurumu'na gönderdi.",
+      "Ahmet'in kitabı masada kaldı.",
+      "İzmir'e yarın gideceğiz.",
+      "1923'te Ankara başkent oldu.",
+      "Yunus Emre'nin şiirlerini okudu."
+     ],
+     "a": 0,
+     "e": "Kurum ve kuruluş adlarına gelen ekler kesmeyle ayrılmaz: \"Türk Dil Kurumuna\".",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"de\"nin yazımı yanlıştır?",
+     "o": [
+      "Bu akşam bizde kalabilirsin.",
+      "Sen de bizimle gel.",
+      "Kitabı çantamda unuttum.",
+      "Ben de onu düşünüyordum.",
+      "Kardeşimde bu okulda okuyor."
+     ],
+     "a": 4,
+     "e": "\"Dahi\" anlamındaki bağlaç ayrı yazılmalıdır: \"Kardeşim de\". \"Bizde\" ise \"bizim evde\" anlamında hal ekidir, bitişik yazımı doğrudur."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisinin yazımı yanlıştır?",
+     "o": [
+      "hanımeli",
+      "ayakkabı",
+      "bilgi sayar",
+      "kayınpeder",
+      "Boğaziçi"
+     ],
+     "a": 2,
+     "e": "Kalıplaşmış birleşik sözcük olan \"bilgisayar\" bitişik yazılır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki birleşik fiillerden hangisinin yazımı yanlıştır?",
+     "o": [
+      "kaybetmek",
+      "sabretmek",
+      "yardımetmek",
+      "fark etmek",
+      "reddetmek"
+     ],
+     "a": 2,
+     "e": "Ses olayına uğramayan birleşik fiiller ayrı yazılır: \"yardım etmek\". Ses olayına uğrayanlar (kaybetmek, sabretmek, reddetmek) bitişik yazılır."
+    },
+    {
+     "q": "Aşağıdaki pekiştirmeli sözcüklerden hangisinin yazımı yanlıştır?",
+     "o": [
+      "çırıl çıplak",
+      "masmavi",
+      "tertemiz",
+      "yapayalnız",
+      "kıpkırmızı"
+     ],
+     "a": 0,
+     "e": "Pekiştirmeli sözcükler bitişik yazılır: \"çırılçıplak\"."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde virgül yanlış kullanılmıştır?",
+     "o": [
+      "Ahmet, bu kitabı okudun mu?",
+      "Sınıfa girdi, çantasını bıraktı, pencereyi açtı.",
+      "Evet, yarın geleceğim.",
+      "Annem, babam ve kardeşim bize katıldı.",
+      "Pazardan elma, armut, ve üzüm aldım."
+     ],
+     "a": 4,
+     "e": "\"Ve\" bağlacından önce virgül konmaz: \"elma, armut ve üzüm\".",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde noktalı virgül (;) doğru kullanılmıştır?",
+     "o": [
+      "Bugün; çok yorgunum.",
+      "Erkek çocuklara Ali, Can; kız çocuklara Elif, Zeynep adları verilmiş.",
+      "Sabah kalktım; ve kahvaltı yaptım.",
+      "Kitap; defter ve kalem aldım.",
+      "Annem şöyle dedi; \"Erken gel.\""
+     ],
+     "a": 1,
+     "e": "Noktalı virgül, içinde virgül bulunan eş görevli öbekleri ayırmak için kullanılır. Son seçenekte iki nokta gerekir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde ayraç içine iki nokta (:) konması gerekir?",
+     "o": [
+      "Yarın( ) erkenden geleceğim.",
+      "Ahmet( ) bu kitabı okudun mu?",
+      "Eyvah( ) geç kaldık!",
+      "Çantaya şunları koydum( ) kalem, defter ve silgi.",
+      "Bu kitabı kim aldı( )"
+     ],
+     "a": 3,
+     "e": "Kendisinden sonra örnek ya da açıklama verilecek cümlenin sonuna iki nokta konur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinin sonuna soru işareti konmalıdır?",
+     "o": [
+      "Onun neden gelmediğini bilmiyorum",
+      "Hangi kitabı okumak istersin",
+      "Ne kadar güzel bir gün",
+      "Kimin geleceğini ona sordum",
+      "Nerede olduğunu öğrenmek istiyorum"
+     ],
+     "a": 1,
+     "e": "Yalnızca ilk cümle soru bildirir. Diğerleri içinde soru sözcüğü bulunsa da bildirme ya da ünlem cümlesidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde kesme işaretinin gereksiz yere kullanıldığı bir sözcük vardır?",
+     "o": [
+      "Atatürk'ün hayatını anlatan bir kitap okudum.",
+      "Mardin'e ilk kez gittim.",
+      "Ali'yle kütüphanede buluştuk.",
+      "Türkçe'nin söz varlığı çok zengindir.",
+      "Ayşe'nin defteri kayboldu."
+     ],
+     "a": 3,
+     "e": "Dil adlarına gelen ekler kesmeyle ayrılmaz: \"Türkçenin\".",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde unvanın yazımı yanlıştır?",
+     "o": [
+      "Mehmet bey",
+      "Ali Bey",
+      "Ayşe Hanım",
+      "Prof. Dr. Ali Yılmaz",
+      "Kaymakam Ahmet Bey"
+     ],
+     "a": 0,
+     "e": "Özel addan sonra gelen \"Bey, Hanım\" gibi unvanlar büyük harfle başlar: \"Mehmet Bey\"."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yön ya da bölge adının yazımı yanlıştır?",
+     "o": [
+      "Kuşlar kışın güneye göç eder.",
+      "Rüzgâr kuzeyden esiyordu.",
+      "Güneydoğu Anadolu'da yazlar çok sıcak geçer.",
+      "Evimiz batıya bakıyor.",
+      "Bu yaz doğu Karadeniz'i gezdik."
+     ],
+     "a": 4,
+     "e": "Bölge adı olarak kullanılan yön sözcükleri büyük harfle başlar: \"Doğu Karadeniz\". Yalnızca yön bildirenler küçük yazılır."
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisinin yazımı doğrudur?",
+     "o": [
+      "herkez",
+      "yanlız",
+      "orijinal",
+      "kiprik",
+      "eşortman"
+     ],
+     "a": 2,
+     "e": "Doğru yazım \"orijinal\"dir. Diğerlerinin doğrusu: herkes, yalnız, kirpik, eşofman.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde sayıya getirilen ekin yazımı yanlıştır?",
+     "o": [
+      "1990'lı yıllar",
+      "2025'te",
+      "3'de",
+      "5'er kişi",
+      "10'dan fazla"
+     ],
+     "a": 2,
+     "e": "Ek, sayının okunuşuna göre yazılır: üç → \"3'te\"."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"bir\" sözcüğüyle kurulan yapının yazımı yanlıştır?",
+     "o": [
+      "Bu konuda birşey söylemedi.",
+      "Toplantıya birçok kişi geldi.",
+      "Hiçbir zaman vazgeçmedi.",
+      "Herhangi bir sorun yok.",
+      "Hepsi bir arada duruyordu."
+     ],
+     "a": 0,
+     "e": "\"Bir şey\" ayrı yazılır. \"Birçok, hiçbir, herhangi\" ise kalıplaşmış oldukları için bitişik yazılır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinin sonuna ünlem işareti konmalıdır?",
+     "o": [
+      "Ne zaman bu kadar büyüdün",
+      "Kaç yaşına girdin",
+      "Büyüdüğünü duydum",
+      "Büyüyünce ne olacaksın",
+      "Ne kadar da büyümüşsün"
+     ],
+     "a": 4,
+     "e": "Şaşkınlık ve beğeni bildiren ilk cümlenin sonuna ünlem işareti konur; diğerleri soru ya da bildirme cümlesidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisinin yazımında kesme işareti yanlış kullanılmıştır?",
+     "o": [
+      "İstanbullu",
+      "Avrupa'lı",
+      "Ankaralı",
+      "Konyalı",
+      "Türkçe"
+     ],
+     "a": 1,
+     "e": "Özel adlara gelen yapım ekleri kesmeyle ayrılmaz: \"Avrupalı\"."
+    },
+    {
+     "q": "Kalıplaşmış \"ki\"li sözcüklerden hangisinin yazımı yanlıştır?",
+     "o": [
+      "belki",
+      "çünkü",
+      "sanki",
+      "hâl buki",
+      "mademki"
+     ],
+     "a": 3,
+     "e": "Kalıplaşmış \"ki\"li sözcükler bitişik yazılır: \"hâlbuki\"."
+    },
+    {
+     "q": "\"Bu yıl şirketin kar oranı yüzde on arttı.\" cümlesinde hangi sözcük düzeltme işaretiyle yazılmalıdır?",
+     "o": [
+      "yıl",
+      "kar",
+      "şirketin",
+      "oranı",
+      "arttı"
+     ],
+     "a": 1,
+     "e": "Kazanç anlamındaki sözcük, yağan \"kar\"dan ayırt edilmek için düzeltme işaretiyle \"kâr\" yazılır."
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde tarihin yazımı yanlıştır?",
+     "o": [
+      "29.10.1923",
+      "29/10/1923",
+      "29 Ekim 1923",
+      "29 ekim 1923",
+      "29 Ekim 1923 Pazartesi"
+     ],
+     "a": 3,
+     "e": "Belirli bir tarih bildiren ay adı büyük harfle başlar: \"29 Ekim 1923\"."
+    },
+    {
+     "q": "I. Ayşe( ) bana bakar mısın?\nII. Kardeşim( ) annem ve ben sinemaya gittik.\nIII. Bir sınavda( ) başarılı olmak için düzenli çalışmak gerekir.\n\nAyraçla belirtilen yerlerin hangilerine virgül konmalıdır?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 2,
+     "e": "Hitaptan sonra (I) ve eş görevli sözcükler arasına (II) virgül konur. III'te virgül gerektiren bir durum yoktur.",
+     "sabit": true,
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yazım yanlışı yoktur?",
+     "o": [
+      "Ders çalışmak için kütüphaneye gitti.",
+      "Herşeyi zamanında yapmaya çalışır.",
+      "Yarın İzmir'e gidiceğim.",
+      "Bu konuyu hiç bir zaman unutmam.",
+      "Toplantı Salı günü yapılacak."
+     ],
+     "a": 0,
+     "e": "Diğerlerinin doğrusu: her şeyi, gideceğim, hiçbir, salı günü.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde kullanılması gereken kesme işareti eksik bırakılmıştır?",
+     "o": [
+      "Türkçenin kuralları öğretildi.",
+      "Türk Dil Kurumuna dilekçe verdi.",
+      "Türkler bu topraklara yüzyıllar önce yerleşti.",
+      "Ankaralı bir arkadaşım var.",
+      "Ahmetin bisikleti bahçede duruyor."
+     ],
+     "a": 4,
+     "e": "Kişi adlarına gelen çekim ekleri kesmeyle ayrılır: \"Ahmet'in\". Diğerlerinde kesme gerekmez.",
+     "l": 3
     }
    ]
   },
@@ -1255,6 +4037,26 @@
     {
      "f": "'Etken' ile 'etkin' farkı?",
      "b": "Etken: sebep olan; etkin: etkili, aktif."
+    },
+    {
+     "f": "\"Geri iade\" neden anlatım bozukluğudur?",
+     "b": "\"İade\" zaten geri vermek demektir; \"geri\" gereksizdir."
+    },
+    {
+     "f": "\"Ne ... ne\" bağlacıyla yüklem nasıl olmalıdır?",
+     "b": "Olumlu olmalıdır: \"Ne aradı ne yazdı.\" Olumsuz yüklem çift olumsuzluk yaratır."
+    },
+    {
+     "f": "Çatı uyuşmazlığına örnek?",
+     "b": "\"Konular tartışılacak ve karara bağlayacağız.\" Edilgen ve etken yüklemler ortak özneye bağlanamaz."
+    },
+    {
+     "f": "Sayı sıfatından sonra ad çoğul eki alır mı?",
+     "b": "Almaz: \"üç ağaçlar\" değil \"üç ağaç\"; \"birçok öğrenciler\" değil \"birçok öğrenci\"."
+    },
+    {
+     "f": "\"Hem çocuklar hem de yetişkinlerin ilgisi\" neden bozuktur?",
+     "b": "Ortak tamlananda her tamlayan ilgi eki almalıdır: \"hem çocukların hem de yetişkinlerin\"."
     }
    ],
    "questions": [
@@ -1380,6 +4182,383 @@
      ],
      "a": 0,
      "e": "'Geri iade', 'ondan sonra daha sonra', 'karşılıklı anlaşmak', 'yaklaşık ... kadar' gereksiz sözcük içerir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde aynı anlamı taşıyan sözcüklerin birlikte kullanılmasından kaynaklanan bir anlatım bozukluğu vardır?",
+     "o": [
+      "Sorunu uzun uzun konuşarak çözdük.",
+      "Toplantı saat üçte başladı.",
+      "Bu sorunu karşılıklı olarak birbirimizle konuşarak çözdük.",
+      "Bu kitabı mutlaka okumalısın.",
+      "Yarın sabah erkenden yola çıkacağız."
+     ],
+     "a": 2,
+     "e": "\"Karşılıklı olarak\" ile \"birbirimizle\" aynı anlamı verir; biri gereksizdir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bir sözcük çıkarılırsa anlamda bir eksilme olmaz?",
+     "o": [
+      "Aldığım ceketi mağazaya geri iade ettim.",
+      "Mağazadan yeni bir ceket aldım.",
+      "Ceketin rengini çok beğendim.",
+      "Kışlık bir ceket almak istiyorum.",
+      "Ceketi annem seçti."
+     ],
+     "a": 0,
+     "e": "\"İade\" zaten geri vermek demektir; \"geri\" sözcüğü gereksizdir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bir sözcük, cümlenin anlamına uygun düşmeyecek biçimde kullanılmıştır?",
+     "o": [
+      "Hava kararmadan eve dönmeliyiz.",
+      "Yoğun yağış nedeniyle sel tehlikesi var.",
+      "Her işi zamanında yapmaya özen gösterir.",
+      "Sınavı kazanma olasılığı oldukça yüksek.",
+      "Bu yıl sınavı kazanma tehlikesi var."
+     ],
+     "a": 4,
+     "e": "\"Tehlike\" olumsuz durumlar için kullanılır; sınavı kazanmak olumlu bir durumdur, \"olasılık\" denmelidir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde çokluk bildiren bir sıfattan sonra gelen addaki çoğul eki anlatım bozukluğuna yol açmıştır?",
+     "o": [
+      "Kütüphanede öğrenciler ders çalışıyordu.",
+      "Kütüphanede birçok öğrenciler ders çalışıyordu.",
+      "Kütüphanede birçok öğrenci ders çalışıyordu.",
+      "Öğrencilerin çoğu kütüphanedeydi.",
+      "Kütüphanedeki öğrenciler sessizdi."
+     ],
+     "a": 1,
+     "e": "\"Birçok\" sözcüğü zaten çokluk bildirdiği için ardından gelen ad çoğul eki almaz: \"birçok öğrenci\"."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yüklem eksikliğinden kaynaklanan bir anlatım bozukluğu vardır?",
+     "o": [
+      "Bu konuda sana elimden geldiğince yardım edeceğim.",
+      "Sana her zaman destek olacağım.",
+      "Bu konuda sana yardım edecek birini bulacağım.",
+      "Bu konuda sana hem yardım hem de destek olacağım.",
+      "Sana yardım etmek beni mutlu eder."
+     ],
+     "a": 3,
+     "e": "\"Yardım olacağım\" denemeyeceği için \"yardım edeceğim\" yüklemi eksiktir: \"hem yardım edeceğim hem de destek olacağım\".",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde dolaylı tümleç eksikliğinden kaynaklanan bir anlatım bozukluğu vardır?",
+     "o": [
+      "Eski arkadaşlarına sık sık mektup yazıyor.",
+      "Eski arkadaşlarını çok özlüyor ama hiç mektup yazmıyor.",
+      "Eski arkadaşlarını çok özlüyor ve onlara sık sık mektup yazıyor.",
+      "Arkadaşlarından gelen mektupları saklıyor.",
+      "Eski arkadaşlarıyla her yıl buluşuyor."
+     ],
+     "a": 1,
+     "e": "\"Arkadaşlarını\" nesnedir; \"mektup yazmıyor\" eylemi \"onlara\" dolaylı tümlecini gerektirir ve bu öge eksiktir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde çatı uyumsuzluğundan kaynaklanan bir anlatım bozukluğu vardır?",
+     "o": [
+      "Bu konuları toplantıda tartışıp karara bağlayacağız.",
+      "Bu konular toplantıda tartışılıp karara bağlanacak.",
+      "Toplantıda alınan kararlar herkese duyuruldu.",
+      "Bu konular toplantıda tartışılacak ve karara bağlayacağız.",
+      "Bu konuyu toplantıda konuşmalıyız."
+     ],
+     "a": 3,
+     "e": "\"Tartışılacak\" edilgen, \"bağlayacağız\" etken çatılıdır; aynı cümlede ortak bir özneye bağlanamaz."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde birbiriyle çelişen anlatımlar bir arada kullanılmıştır?",
+     "o": [
+      "Kuşkusuz bu yıl belki tatile gideriz.",
+      "Bu yıl büyük olasılıkla tatile gideriz.",
+      "Kuşkusuz bu yıl tatile gideceğiz.",
+      "Belki bu yıl tatile gideriz.",
+      "Bu yıl tatile gidip gitmeyeceğimiz belli değil."
+     ],
+     "a": 0,
+     "e": "\"Kuşkusuz\" kesinlik, \"belki\" olasılık bildirir; ikisi aynı yargıda birlikte kullanılamaz."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bir sözcüğün yanlış yerde kullanılmasından kaynaklanan anlatım bozukluğu vardır?",
+     "o": [
+      "Bu yıl okulumuzdan yaklaşık iki yüz öğrenci mezun oldu.",
+      "Okulumuzdan bu yıl iki yüz öğrenci mezun oldu.",
+      "Mezun olan öğrencilere törenle diplomaları verildi.",
+      "Mezuniyet töreni okul bahçesinde yapıldı.",
+      "Bu yıl yaklaşık okulumuzdan iki yüz öğrenci mezun oldu."
+     ],
+     "a": 4,
+     "e": "\"Yaklaşık\" sayıyı belirttiği için \"iki yüz\"ün hemen önünde yer almalıdır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yanlış hal eki kullanılmasından kaynaklanan bir anlatım bozukluğu vardır?",
+     "o": [
+      "Bu konuyla hiç ilgilenmiyorum.",
+      "Bu konuya hiç ilgi duymuyorum.",
+      "Bu konuya hiç ilgilenmiyorum.",
+      "Bu konu beni hiç ilgilendirmiyor.",
+      "Bu konuda hiç bilgim yok."
+     ],
+     "a": 2,
+     "e": "\"İlgilenmek\" eylemi \"-le\" ile kullanılır: \"konuyla ilgilenmek\".",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bir sıfatın hangi adı nitelediğinin anlaşılamaması anlam belirsizliğine yol açmıştır?",
+     "o": [
+      "Yeni öğretmenler törene katıldı.",
+      "Öğretmenler ve yeni öğrenciler törene katıldı.",
+      "Yeni öğretmen ve öğrenciler törene katıldı.",
+      "Yeni gelen öğretmen törene katıldı.",
+      "Öğrenciler yeni öğretmeni törende tanıdı."
+     ],
+     "a": 2,
+     "e": "\"Yeni\" sıfatının yalnızca öğretmeni mi, yoksa öğrencileri de mi nitelediği anlaşılmamaktadır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde, tamlayanın kullanılmaması nedeniyle anlam belirsizliği vardır?",
+     "o": [
+      "Kardeşini dün parkta gördüm.",
+      "Benim kardeşim dün parkta oynuyordu.",
+      "Kardeşim dün parkta oynuyordu.",
+      "Dün parkta çocuklar oynuyordu.",
+      "Annemin kardeşi dün bize geldi."
+     ],
+     "a": 0,
+     "e": "\"Kardeşini\" sözcüğünün \"senin kardeşini\" mi, \"onun kardeşini\" mi anlattığı belli değildir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde özne ile yüklem arasında kişi bakımından uyumsuzluk vardır?",
+     "o": [
+      "Sen ve ben bu işi birlikte başaracağız.",
+      "Herkes yerine oturdu.",
+      "Öğrenciler bahçeye çıktılar.",
+      "Biz bu yaz köye gideceğiz.",
+      "Sen ve ben bu işi birlikte başaracaksınız."
+     ],
+     "a": 4,
+     "e": "Birinci ve ikinci kişiden oluşan özne, birinci çoğul kişiyle uyum sağlar: \"başaracağız\"."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"en\" sözcüğünün kullanımı anlatım bozukluğuna yol açmıştır?",
+     "o": [
+      "Takımın en genç oyuncusu o.",
+      "Bu, sorunun en optimum çözümüdür.",
+      "En sevdiğim mevsim ilkbahardır.",
+      "Bu yolun en kısa yol olduğunu düşünüyorum.",
+      "Sınıfın en uzun boylusu Ahmet'tir."
+     ],
+     "a": 1,
+     "e": "\"Optimum\" zaten \"en uygun\" anlamındadır; önüne \"en\" getirmek gereksizdir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde ögeler arasındaki ortaklıktan kaynaklanan bir anlatım bozukluğu vardır?",
+     "o": [
+      "Doğayı sevmeli ve korumalıyız.",
+      "Ormanlara sahip çıkmalı ve onları korumalıyız.",
+      "Çevreyi her zaman temiz tutmalıyız.",
+      "Doğaya saygı göstermeli ve korumalıyız.",
+      "Atıkları ayrıştırmalı ve geri dönüşüme göndermeliyiz."
+     ],
+     "a": 3,
+     "e": "\"Doğaya\" ilk yüklemin dolaylı tümlecidir; \"korumalıyız\" yüklemi ise \"doğayı\" nesnesini ister. Bu nesne eksiktir."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde akla ve mantığa aykırı bir anlatım vardır?",
+     "o": [
+      "Bu dergi her hafta düzenli olarak yayımlanıyor.",
+      "Haftada bir yayımlanan bu dergi her gün yeni bir sayı çıkarıyor.",
+      "Derginin yeni sayısı yarın çıkacak.",
+      "Bu dergiyi yıllardır okuyorum.",
+      "Dergide ilginç yazılar var."
+     ],
+     "a": 1,
+     "e": "Haftada bir yayımlanan bir derginin her gün yeni sayı çıkarması mantıkla çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bir deyim, anlamına uygun olmayan bir bağlamda kullanılmıştır?",
+     "o": [
+      "Sevinçten etekleri zil çalıyordu.",
+      "Bu işi bitirmek için kolları sıvadı.",
+      "Gözünü budaktan sakınmayan biridir.",
+      "Sınavı kazandığını duyunca etekleri tutuştu.",
+      "Bu haberi duyunca küplere bindi."
+     ],
+     "a": 3,
+     "e": "\"Etekleri tutuşmak\" telaşa ve korkuya kapılmak demektir; sevindirici bir haber karşısında kullanılması uygun değildir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde anlamca birbirini kapsayan iki sözcük birlikte kullanılmıştır?",
+     "o": [
+      "Toplantıya bütün herkes katıldı.",
+      "Toplantıya herkes katıldı.",
+      "Toplantıya bütün çalışanlar katıldı.",
+      "Toplantıya çalışanların çoğu katıldı.",
+      "Toplantıya katılanlar memnun kaldı."
+     ],
+     "a": 0,
+     "e": "\"Herkes\" zaten bütün kişileri kapsar; \"bütün\" sözcüğü gereksizdir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde birleşik fiilin yardımcı eylemi yanlış seçilmiştir?",
+     "o": [
+      "Bize çok yardım etti.",
+      "Kardeşimi çok merak ettim.",
+      "Bu konuda hemen karar verdi.",
+      "Ona içtenlikle teşekkür ettim.",
+      "Toplantıda önemli bir konuşma etti."
+     ],
+     "a": 4,
+     "e": "\"Konuşma\" sözcüğü \"etmek\" ile değil \"yapmak\" ile kullanılır: \"konuşma yaptı\"."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde virgül kullanılmaması anlam belirsizliğine yol açmıştır?",
+     "o": [
+      "Askerlere su dağıttı.",
+      "O, yorgun askerlere su dağıttı.",
+      "Yorgun askerlere su dağıttı.",
+      "Kadın, askerlere su dağıttı.",
+      "Askerler çok yorgundu."
+     ],
+     "a": 2,
+     "e": "\"Yorgun\" sözcüğünün askerleri mi nitelediği, yoksa su dağıtan kişiyi mi anlattığı belli değildir; virgül bu belirsizliği giderir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bağlaç yanlış seçildiği için anlatım bozukluğu oluşmuştur?",
+     "o": [
+      "Çok çalıştı ve sınavı kazandı.",
+      "Çok çalıştı ama sınavı kazanamadı.",
+      "Çok çalıştı ama sınavı kazandı.",
+      "Çok çalıştığı için sınavı kazandı.",
+      "Hem çalıştı hem de sınavı kazandı."
+     ],
+     "a": 2,
+     "e": "\"Ama\" karşıtlık bildirir; çok çalışıp kazanmak arasında karşıtlık olmadığı için bağlaç yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"ne ... ne\" bağlacının olumsuz yüklemle kullanılmasından kaynaklanan bir bozukluk vardır?",
+     "o": [
+      "Ne aradı ne de mesaj göndermedi.",
+      "Ne aradı ne de mesaj gönderdi.",
+      "Ne aradı ne de bir haber verdi.",
+      "Ne arıyor ne de mesaj gönderiyor.",
+      "Ne yemek yedi ne de su içti."
+     ],
+     "a": 0,
+     "e": "\"Ne ... ne\" bağlacı zaten olumsuzluk anlamı taşıdığından yüklem olumlu olmalıdır: \"gönderdi\"."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi yanlış kurulduğu için anlatım bozukluğu vardır?",
+     "o": [
+      "Hava çok sıcak olduğu için denize girdik.",
+      "Hava soğuk olduğu için kalın giyindik.",
+      "Yağmur yağdığı için şemsiye aldık.",
+      "Hava güzel olduğu için pikniğe gittik.",
+      "Hava çok soğuk olduğu için denize girdik."
+     ],
+     "a": 4,
+     "e": "Havanın soğuk olması denize girmenin nedeni olamaz; neden ile sonuç uyuşmamaktadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde olumsuzluk bildiren bir sözcüğün olumlu yüklemle kullanılmasından kaynaklanan bir anlatım bozukluğu vardır?",
+     "o": [
+      "Bu konuda hiçbir bilgim yok.",
+      "Bu konuda hiçbir bilgim var.",
+      "Bu konuda biraz bilgim var.",
+      "Bu konuda yeterince bilgim var.",
+      "Bu konuda bilgim oldukça az."
+     ],
+     "a": 1,
+     "e": "\"Hiçbir\" sözcüğü olumsuz yüklem gerektirir: \"hiçbir bilgim yok\"."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde zaman bildiren söz ile yüklemin zamanı uyuşmamaktadır?",
+     "o": [
+      "Gelecek yıl bu şehre taşınacağız.",
+      "Geçen yıl bu şehre taşındık.",
+      "Birkaç yıl önce bu şehre taşınmıştık.",
+      "Geçen yıl bu şehre taşınacağız.",
+      "Şu sıralar yeni bir ev arıyoruz."
+     ],
+     "a": 3,
+     "e": "\"Geçen yıl\" geçmiş zamanı, \"taşınacağız\" gelecek zamanı bildirir; ikisi uyuşmaz.",
+     "l": 1
+    },
+    {
+     "q": "I. Bu konuyu sizinle daha önce görüşmüştük.\nII. Kardeşim ve ben her sabah birlikte koşarız.\nIII. Arkadaşına çok kızdı ve bir daha hiç konuşmadı.\nIV. Sorunun çözümü hakkında herkes fikrini söyledi.\n\nNumaralanmış cümlelerin hangilerinde anlatım bozukluğu yoktur?",
+     "o": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "I, II ve IV",
+      "II, III ve IV"
+     ],
+     "a": 3,
+     "e": "III'te \"arkadaşına\" kızmak eylemine uyar; \"konuşmadı\" ise \"arkadaşıyla\" ögesini ister. Bu öge eksik olduğu için III bozuktur.",
+     "sabit": true,
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi dil bilgisi ve anlam bakımından kusursuzdur?",
+     "o": [
+      "Yaklaşık beş kilo kadar elma aldık.",
+      "Bu soruna kalıcı bir çözüm bulunmalı.",
+      "Biz bu konuyu toplantıda konuşacaklar.",
+      "Dün akşam size uğrayacağım.",
+      "Bu ilaç belki kesinlikle işe yarar."
+     ],
+     "a": 1,
+     "e": "Diğerlerinde sırasıyla gereksiz sözcük, özne-yüklem uyumsuzluğu, zaman uyumsuzluğu ve çelişki vardır."
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde sayı sıfatından sonra gelen addaki ek gereksizdir?",
+     "o": [
+      "Bahçeye üç ağaç diktik.",
+      "Bahçeye birkaç fidan diktik.",
+      "Bahçedeki ağaçlar çiçek açtı.",
+      "Bahçeye üç ağaçlar diktik.",
+      "Bahçeye dikilen ağaçlar büyüdü."
+     ],
+     "a": 3,
+     "e": "Sayı sıfatından sonra gelen ad çoğul eki almaz: \"üç ağaç\".",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde tırnak içindeki sözcük çıkarılırsa anlatım bozukluğu giderilir?",
+     "o": [
+      "Bu olay \"tekrar\" yeniden gündeme geldi.",
+      "Bu konuda \"kesin\" bir karar vermedik.",
+      "Toplantı \"tam\" saat beşte başladı.",
+      "Konuyu \"ayrıntılı\" bir biçimde inceledi.",
+      "Yarın \"mutlaka\" bize uğra."
+     ],
+     "a": 0,
+     "e": "\"Tekrar\" ve \"yeniden\" aynı anlamdadır; \"tekrar\" çıkarılınca gereksiz sözcük kullanımı ortadan kalkar."
+    },
+    {
+     "q": "\"Bu kitap hem çocuklar hem de yetişkinlerin ilgisini çekiyor.\" cümlesindeki anlatım bozukluğu nasıl giderilir?",
+     "o": [
+      "\"hem\" sözcükleri çıkarılarak",
+      "\"yetişkinlerin\" yerine \"yetişkinler\" getirilerek",
+      "\"ilgisini\" yerine \"ilgilerini\" getirilerek",
+      "\"kitap\" yerine \"kitaplar\" getirilerek",
+      "\"çocuklar\" sözcüğü \"çocukların\" biçiminde yazılarak"
+     ],
+     "a": 4,
+     "e": "Ortak tamlananı olan tamlamalarda her tamlayan ilgi eki almalıdır: \"hem çocukların hem de yetişkinlerin ilgisini\".",
+     "l": 3
     }
    ]
   }
