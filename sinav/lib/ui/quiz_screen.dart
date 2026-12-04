@@ -7,6 +7,7 @@ import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/models.dart';
 import '../core/progress.dart';
+import 'ai_screens.dart';
 import 'report.dart';
 import 'scope.dart';
 import 'scratch.dart';
@@ -270,7 +271,7 @@ class _QuizScreenState extends State<QuizScreen> {
                 ],
                 if (shown) ...[
                   const SizedBox(height: 4),
-                  _Explanation(q: q, ok: answers[i] == q.answer),
+                  _Explanation(q: q, chosen: answers[i]),
                 ],
                     const SizedBox(height: 80),
                   ]),
@@ -374,12 +375,13 @@ class _Option extends StatelessWidget {
 
 class _Explanation extends StatelessWidget {
   final Question q;
-  final bool ok;
-  const _Explanation({required this.q, required this.ok});
+  final int? chosen;
+  const _Explanation({required this.q, required this.chosen});
 
   @override
   Widget build(BuildContext context) {
     final c = context.c;
+    final ok = chosen == q.answer;
     return Container(
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(color: ok ? c.emSoft : c.accSoft, borderRadius: BorderRadius.circular(16)),
@@ -395,6 +397,7 @@ class _Explanation extends StatelessWidget {
           const SizedBox(height: 6),
           Text(tr('Bu soru yanlış defterine eklendi.'), style: TextStyle(fontSize: 12.5, color: c.sub, fontWeight: FontWeight.w600)),
         ],
+        Align(alignment: AlignmentDirectional.centerEnd, child: ExplainButton(q: q, chosen: chosen)),
       ]),
     );
   }
@@ -556,10 +559,10 @@ class _ReviewTile extends StatelessWidget {
             Text('${String.fromCharCode(65 + q.answer)}) ${q.options[q.answer]}', style: TextStyle(color: c.em, fontWeight: FontWeight.w700)),
             const SizedBox(height: 8),
             Text(q.explanation, style: TextStyle(color: c.sub, height: 1.45)),
-            Align(
-              alignment: Alignment.centerRight,
-              child: TextButton.icon(onPressed: () => ReportSheet.open(context, q), icon: const Icon(Icons.flag_outlined, size: 18), label: Text(tr('Hatalı soru bildir'))),
-            ),
+            Wrap(alignment: WrapAlignment.end, children: [
+              ExplainButton(q: q, chosen: answer),
+              TextButton.icon(onPressed: () => ReportSheet.open(context, q), icon: const Icon(Icons.flag_outlined, size: 18), label: Text(tr('Hatalı soru bildir'))),
+            ]),
           ],
         ),
       ),
