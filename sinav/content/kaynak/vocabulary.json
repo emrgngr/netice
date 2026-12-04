@@ -1,0 +1,93 @@
+{
+  "id": "vocabulary",
+  "name": "Vocabulary",
+  "color": "0xFF14B8A6",
+  "topics": [
+    {
+      "id": "academic_verbs",
+      "title": "Akademik Fiiller 1",
+      "minutes": 3,
+      "summary": [
+        [
+          "Neden önemli?",
+          "YDS ve YÖKDİL kelime sorularında akademik fiiller sık çıkar. Anlamı yakın fiilleri bağlamdan ayırt etmek gerekir."
+        ],
+        [
+          "Sık çıkanlar",
+          "enhance (geliştirmek, artırmak), undermine (zayıflatmak), derive (elde etmek, türemek), comprise (oluşmak), mitigate (hafifletmek), sustain (sürdürmek), allocate (tahsis etmek), assess (değerlendirmek)."
+        ]
+      ],
+      "mustKnow": [
+        "mitigate = alleviate = hafifletmek.",
+        "undermine ≈ weaken (zayıflatmak); enhance ≈ improve."
+      ],
+      "haps": [
+        {
+          "id": "h_voc_1",
+          "f": "mitigate",
+          "b": "hafifletmek (≈ alleviate, ease)",
+          "hot": true
+        },
+        {
+          "id": "h_voc_2",
+          "f": "undermine",
+          "b": "zayıflatmak, baltalamak (≈ weaken)",
+          "hot": true
+        },
+        {
+          "id": "h_voc_3",
+          "f": "allocate",
+          "b": "tahsis etmek, ayırmak (≈ assign)"
+        },
+        {
+          "id": "h_voc_4",
+          "f": "comprise",
+          "b": "oluşmak, içermek (≈ consist of)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_voc_1",
+          "q": "Planting trees along the river is expected to ---- the effects of seasonal flooding.",
+          "o": [
+            "mitigate",
+            "comprise",
+            "derive",
+            "allocate",
+            "assess"
+          ],
+          "a": 0,
+          "e": "\"Etkilerini hafifletmek\" anlamı: mitigate.",
+          "l": 1
+        },
+        {
+          "id": "q_voc_2",
+          "q": "Repeated budget cuts may seriously ---- the quality of public education.",
+          "o": [
+            "enhance",
+            "undermine",
+            "sustain",
+            "allocate",
+            "derive"
+          ],
+          "a": 1,
+          "e": "Bütçe kesintileri kaliteyi zayıflatır: undermine."
+        },
+        {
+          "id": "q_voc_3",
+          "q": "The committee will ---- additional funds to projects that support rural schools.",
+          "o": [
+            "allocate",
+            "undermine",
+            "mitigate",
+            "comprise",
+            "resemble"
+          ],
+          "a": 0,
+          "e": "Kaynak ayırmak: allocate.",
+          "l": 1
+        }
+      ]
+    }
+  ]
+}

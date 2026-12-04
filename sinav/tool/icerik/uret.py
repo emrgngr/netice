@@ -1,0 +1,151 @@
+"""İçerik üretici: content/kaynak/*.json → lib/content/*.g.dart (const veri).
+
+Kaynak biçimi (bir ders):
+{
+  "id": "tarih", "name": "Tarih", "color": "0xFFE8467C",
+  "topics": [{
+    "id": "osmanli_kurulus", "title": "...", "minutes": 5,
+    "summary": [["Başlık", "Metin"], ...],
+    "mustKnow": ["..."],
+    "haps": [{"id"?: "...", "f": "ön", "b": "arka", "hot"?: true}],
+    "questions": [{"id"?: "...", "q": "soru", "o": ["A", "B", ...], "a": 0, "e": "açıklama", "l"?: 1|2|3}]
+  }]
+}
+id verilmezse h_<konu>_<n> / q_<konu>_<n> üretilir (sıra değişmemeli: ilerleme kayıtları bu kimliklere bağlı).
+
+Denetimler: benzersiz kimlikler, 4–5 şık, cevap aralıkta, boş metin yok, tekrar eden soru yok.
+python3 tool/icerik/uret.py
+"""
+import glob
+import hashlib
+import random
+import re
+import json
+import os
+import sys
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
+SRC = os.path.join(ROOT, 'content', 'kaynak')
+OUT = os.path.join(ROOT, 'lib', 'content')
+
+# Derslerin uygulamadaki sırası (listede olmayanlar sona, ada göre).
+ORDER = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'grammar', 'vocabulary', 'reading']
+
+
+def s(x):
+    return "'" + str(x).replace('\\', '\\\\').replace("'", "\\'").replace('$', '\\$').replace('\n', '\\n') + "'"
+
+
+def arrange(qid, o, a, fixed):
+    """Şıkları dengeler: sayısal şıklar küçükten büyüğe dizilir; diğerleri
+    soru kimliğiyle tohumlanmış karıştırılır (her derlemede aynı sonuç), böylece
+    doğru cevaplar A–E arasında dengeli dağılır. Elle kimlik verilmiş eski
+    sorular ve "sabit" işaretliler olduğu gibi kalır."""
+    if fixed:
+        return o, a
+    right = o[a]
+    if all(re.match(r'^[-−]?[0-9]', x.strip()) for x in o):
+        def num(x):
+            m = re.match(r'^[-−]?[0-9][0-9.,/]*', x.strip())
+            try:
+                return float(m.group(0).replace('−', '-').replace('.', '').replace(',', '.').split('/')[0])
+            except ValueError:
+                return 0.0
+        o2 = sorted(o, key=num)
+        return o2, o2.index(right)
+    rnd = random.Random(int(hashlib.md5(qid.encode()).hexdigest(), 16))
+    o2 = list(o)
+    rnd.shuffle(o2)
+    return o2, o2.index(right)
+
+
+def fail(msg):
+    print('HATA:', msg)
+    sys.exit(1)
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    for old in glob.glob(os.path.join(OUT, '*.g.dart')):
+        os.remove(old)
+    ids = set()
+    qtexts = {}
+    subjects = []
+    stats = []
+    for path in sorted(glob.glob(os.path.join(SRC, '*.json'))):
+        d = json.load(open(path, encoding='utf-8'))
+        sid = d['id']
+        lines = [
+            '// Üretildi: tool/icerik/uret.py — elle değiştirme, content/kaynak/%s.json dosyasını düzenle.' % sid,
+            '// ignore_for_file: constant_identifier_names',
+            "import '../core/models.dart';",
+            '',
+            'const subject_%s = Subject(id: %s, name: %s, color: %s, topics: [' % (sid, s(sid), s(d['name']), d['color']),
+        ]
+        nq = nh = 0
+        for t in d['topics']:
+            tid = t['id']
+            if tid in ids:
+                fail('tekrar eden kimlik ' + tid)
+            ids.add(tid)
+            if not t.get('summary') or not t.get('title'):
+                fail('özet/başlık yok: ' + tid)
+            lines.append('  Topic(id: %s, title: %s, minutes: %d, summary: [' % (s(tid), s(t['title']), int(t.get('minutes', 5))))
+            for h, b in t['summary']:
+                lines.append('    SummaryPart(%s, %s),' % (s(h), s(b)))
+            lines.append('  ], mustKnow: [')
+            for m in t.get('mustKnow', []):
+                lines.append('    %s,' % s(m))
+            lines.append('  ], haps: [')
+            for i, h in enumerate(t.get('haps', [])):
+                hid = h.get('id') or 'h_%s_%d' % (tid, i + 1)
+                if hid in ids:
+                    fail('tekrar eden kimlik ' + hid)
+                ids.add(hid)
+                if not h['f'].strip() or not h['b'].strip():
+                    fail('boş hap ' + hid)
+                lines.append('    Hap(%s, %s, %s%s),' % (s(hid), s(h['f']), s(h['b']), ', hot: true' if h.get('hot') else ''))
+                nh += 1
+            lines.append('  ], questions: [')
+            for i, q in enumerate(t.get('questions', [])):
+                qid = q.get('id') or 'q_%s_%d' % (tid, i + 1)
+                if qid in ids:
+                    fail('tekrar eden kimlik ' + qid)
+                ids.add(qid)
+                o, ans = arrange(qid, q['o'], q['a'], bool(q.get('id')) or q.get('sabit'))
+                if not (2 <= len(o) <= 5):
+                    fail('%s: şık sayısı %d' % (qid, len(o)))
+                if len(set(o)) != len(o):
+                    fail('%s: aynı şık iki kez' % qid)
+                if not (0 <= ans < len(o)):
+                    fail('%s: cevap aralık dışında' % qid)
+                key = q['q'].strip().lower()
+                if key in qtexts:
+                    fail('%s: soru tekrar ediyor (%s)' % (qid, qtexts[key]))
+                qtexts[key] = qid
+                if not q.get('e', '').strip():
+                    fail('%s: açıklama yok' % qid)
+                lvl = int(q.get('l', 2))
+                lines.append('    Question(%s, %s, [%s], %d, %s%s),' % (
+                    s(qid), s(q['q']), ', '.join(s(x) for x in o), ans, s(q['e']), '' if lvl == 2 else ', level: %d' % lvl))
+                nq += 1
+            lines.append('  ]),')
+        lines.append(']);')
+        lines.append('')
+        open(os.path.join(OUT, '%s.g.dart' % sid), 'w', encoding='utf-8').write('\n'.join(lines))
+        subjects.append(sid)
+        stats.append((sid, len(d['topics']), nh, nq))
+    subjects.sort(key=lambda x: (ORDER.index(x) if x in ORDER else 99, x))
+    allf = ['// Üretildi: tool/icerik/uret.py', "import '../core/models.dart';"]
+    allf += ["import '%s.g.dart';" % x for x in subjects]
+    allf += ['', '/// Uygulamadaki tüm dersler.', 'const allSubjects = <Subject>[']
+    allf += ['  subject_%s,' % x for x in subjects]
+    allf += ['];', '']
+    open(os.path.join(OUT, 'all.g.dart'), 'w', encoding='utf-8').write('\n'.join(allf))
+    for sid, nt, nh, nq in stats:
+        print('%-14s %3d konu %4d hap %4d soru' % (sid, nt, nh, nq))
+    print('TOPLAM %d konu, %d soru' % (sum(x[1] for x in stats), sum(x[3] for x in stats)))
+
+
+if __name__ == '__main__':
+    main()
