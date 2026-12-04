@@ -56,16 +56,12 @@ class SinavApp extends StatelessWidget {
           ),
           home: !progress.loaded
               ? const _Loading()
-              : _withSplash(progress, progress.onboarded ? const Shell() : const OnboardingScreen()),
+              : SplashScreen(next: progress.onboarded ? const Shell() : const OnboardingScreen()),
         ),
       ),
     );
   }
 }
-
-/// Açılış animasyonu uygulama her açıldığında bir kez oynar (kapatılabilir).
-Widget _withSplash(Progress p, Widget next) =>
-    SplashScreen.played || p.splashStyle == 'kapali' ? next : SplashScreen(next: next);
 
 class _Loading extends StatelessWidget {
   const _Loading();

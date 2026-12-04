@@ -13,7 +13,10 @@ class SplashScreen extends StatefulWidget {
 
   static const styles = ['sinav', 'tarama', 'kapali'];
 
-  /// Sonraki sayfa; null ise (önizleme) animasyon bitince geri döner.
+  /// Açılıştan sonra gösterilen sayfa (uygulamanın ana sayfası). Açılış bu
+  /// sayfanın yerinde oynar, bitince yumuşakça ona geçer; böylece ana sayfa
+  /// sonradan değişirse (ör. ilk kurulum bitince) yine doğru sayfa görünür.
+  /// null ise (önizleme) animasyon bitince geri döner.
   final Widget? next;
 
   /// null: saate göre (19:00–07:00 gece); önizlemede zorla gece/gündüz.
@@ -39,10 +42,15 @@ class SplashScreen extends StatefulWidget {
 class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderStateMixin {
   late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 3200));
   late final bool _night = widget.night ?? SplashScreen.isNightNow();
+  bool _done = false;
 
   @override
   void initState() {
     super.initState();
+    if (widget.next != null && widget.freezeAt == null && (SplashScreen.played || ProgressScope.read(context).splashStyle == 'kapali')) {
+      _done = true;
+      return;
+    }
     if (widget.freezeAt != null) {
       _c.value = widget.freezeAt!;
       return;
@@ -62,14 +70,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
         return;
       }
       SplashScreen.played = true;
-      Navigator.of(context).pushReplacement(PageRouteBuilder(
-        transitionDuration: const Duration(milliseconds: 600),
-        pageBuilder: (_, _, _) => widget.next!,
-        transitionsBuilder: (_, a, _, child) => FadeTransition(
-          opacity: CurvedAnimation(parent: a, curve: Curves.easeOut),
-          child: ScaleTransition(scale: Tween(begin: 1.04, end: 1.0).animate(CurvedAnimation(parent: a, curve: Curves.easeOutCubic)), child: child),
-        ),
-      ));
+      setState(() => _done = true);
     });
   }
 
@@ -92,6 +93,18 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
 
   @override
   Widget build(BuildContext context) {
+    return AnimatedSwitcher(
+      duration: const Duration(milliseconds: 600),
+      switchInCurve: Curves.easeOutCubic,
+      transitionBuilder: (child, a) => FadeTransition(
+        opacity: a,
+        child: ScaleTransition(scale: Tween(begin: 1.04, end: 1.0).animate(a), child: child),
+      ),
+      child: _done ? KeyedSubtree(key: const ValueKey('next'), child: widget.next!) : KeyedSubtree(key: const ValueKey('splash'), child: _splash(context)),
+    );
+  }
+
+  Widget _splash(BuildContext context) {
     final style = widget.style ?? ProgressScope.of(context).splashStyle;
     return Scaffold(
       backgroundColor: _night ? const Color(0xFF0B1026) : const Color(0xFFF4F6FB),
