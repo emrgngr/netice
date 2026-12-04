@@ -4,6 +4,7 @@ import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/models.dart';
+import 'ai_screens.dart';
 import 'hap_screen.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
@@ -86,6 +87,11 @@ class NotebookScreen extends StatelessWidget {
                       const SizedBox(height: 6),
                       Text(tr('Doğru: {0}) {1}', [String.fromCharCode(65 + q.answer), q.options[q.answer]]), style: TextStyle(color: c.em, fontWeight: FontWeight.w700, fontSize: 13)),
                     ]),
+                  ),
+                  IconButton(
+                    tooltip: tr('Yanlışımı açıkla'),
+                    onPressed: () => ExplainScreen.open(context, q, null, knownChoice: false),
+                    icon: Icon(Icons.auto_awesome_rounded, color: c.accInk),
                   ),
                   IconButton(
                     tooltip: tr('Öğrendim, defterden çıkar'),

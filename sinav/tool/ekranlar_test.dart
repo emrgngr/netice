@@ -37,6 +37,10 @@ import 'package:netice_sinav/ui/calendar_screen.dart';
 import 'package:netice_sinav/ui/collection_screen.dart';
 import 'package:netice_sinav/ui/word_games_screen.dart';
 import 'package:netice_sinav/ui/share_card.dart';
+import 'package:netice_sinav/ui/ai_screens.dart';
+import 'package:netice_sinav/core/ai.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
 
 import '../test/demo.dart';
 
@@ -286,6 +290,14 @@ void main() {
         await tester.dragFrom(g + const Offset(40, 60), const Offset(-60, 120));
         await tester.pump();
       });
+      SinavAi.client = MockClient((r) async => http.Response(jsonEncode(_aiExplain), 200, headers: {'content-type': 'application/json; charset=utf-8'}));
+      final q0 = topic.questions.first;
+      await shot(tester, app(p, night, ExplainScreen(q: q0, chosen: (q0.answer + 1) % q0.options.length)), tel, 'tel_51_yanlisimi_acikla_$m');
+      p.aiPlan = jsonEncode({..._aiPlan, 'exam': p.activeExam, 'made': DateTime.now().toIso8601String()});
+      await shot(tester, app(p, night, const WeeklyPlanScreen()), tel, 'tel_52_haftalik_plan_$m');
+      await shot(tester, app(p, night, const PhotoSolveScreen()), tel, 'tel_53_fotograftan_soru_$m');
+      await shot(tester, app(p, night, const WeeklyPlanScreen()), pc, 'pc_52_haftalik_plan_$m');
+      SinavAi.client = null;
       await shot(tester, app(p, night, const ToolsScreen()), pc, 'pc_40_araclar_$m');
       await shot(tester, app(p, night, const ScoreScreen()), pc, 'pc_41_puan_hesaplama_$m', then: fillScore);
       await shot(tester, app(p, night, const ConquerScreen()), pc, 'pc_45_konu_haritasi_$m');
@@ -294,6 +306,34 @@ void main() {
     debugDisableShadows = true;
   });
 }
+
+const _aiExplain = {
+  'steps': [
+    'Osmanlı Beyliği 1299 civarında Söğüt ve Domaniç çevresinde kuruldu; kurucusu Osman Bey kabul edilir.',
+    'Bizans sınırında olması, gaza ve cihat anlayışıyla sürekli fetih yapmasını sağladı.',
+    'Ahilik teşkilatı ve Türkmen göçleri beyliğin hızla büyümesine destek oldu.',
+  ],
+  'why_wrong': 'Seçtiğin şık Anadolu Selçuklu dönemine ait bir bilgi. Soru kuruluş dönemi Osmanlı Beyliğini soruyor; dönemleri karıştırmak bu sorunun en sık yapılan hatası.',
+  'remember': 'Sınırda doğan beylik büyür: Bizans komşuluğu + gaza anlayışı = hızlı büyüme.',
+  'practice_question': 'Osmanlının ilk başkenti neresidir?',
+  'practice_answer': 'Bursa (1326, Orhan Bey döneminde alındı). Söğüt ise ilk merkezdir.',
+  'note': '',
+  'used': 4,
+  'limit': 60,
+};
+
+const _aiPlan = {
+  'advice': 'Zayıf konuların Osmanlı kuruluş ve anayasa. İlk üç gün bunlara ağırlık ver, cumartesi hafif tut.',
+  'days': [
+    {'title': 'Osmanlı kuruluş dönemi', 'tasks': ['Konu özetini oku', 'Hap bilgileri tekrar et', '30 soru çöz'], 'minutes': 90},
+    {'title': 'Anayasa ve temel haklar', 'tasks': ['Konu özetini oku', '25 soru çöz', 'Yanlış defterini tekrar et'], 'minutes': 85},
+    {'title': 'Coğrafya: iklim', 'tasks': ['Haritalı hap bilgiler', '40 soru çöz'], 'minutes': 80},
+    {'title': 'Matematik: problemler', 'tasks': ['Yaş ve işçi problemleri', '20 dakikalık süreli mini test'], 'minutes': 75},
+    {'title': 'Türkçe: paragraf', 'tasks': ['30 paragraf sorusu', 'Süre tutarak çöz'], 'minutes': 70},
+    {'title': 'Hafif gün', 'tasks': ['Hap koleksiyonunu gözden geçir', 'Kelime oyunu'], 'minutes': 35},
+    {'title': 'Haftalık deneme', 'tasks': ['Tam deneme çöz', 'Yanlışları açıkla ile incele'], 'minutes': 150},
+  ],
+};
 
 const _demoNote = '''
 Anayasa Kavramı

@@ -163,6 +163,12 @@ class Progress extends ChangeNotifier {
   final Map<String, int> studyHours = {}; // saat (0–23) → çalışma olayı sayısı (akıllı hatırlatma saati)
   final Set<String> wordsKnown = {}; // kelime oyunlarında bilinen kelimeler
   int wordBest = 0; // hızlı kelime oyunu en yüksek puan
+
+  /// Rastgele cihaz kimliği: yalnız yapay zekâ kotası için (kişisel bilgi değil).
+  String deviceId = '';
+
+  /// Son haftalık yapay zekâ planı (JSON); her açılışta yeniden istenmez.
+  String aiPlan = '';
   int duelsPlayed = 0;
   int duelsWon = 0;
 
@@ -317,6 +323,21 @@ class Progress extends ChangeNotifier {
 
   void wordScore(int v) {
     if (v > wordBest) wordBest = v;
+    _changed();
+  }
+
+  /// Yapay zekâ kotası için rastgele cihaz kimliği (ilk istekte üretilir).
+  String ensureDeviceId() {
+    if (deviceId.isEmpty) {
+      final r = math.Random.secure();
+      deviceId = 'ns-${List.generate(24, (_) => '0123456789abcdef'[r.nextInt(16)]).join()}';
+      _changed();
+    }
+    return deviceId;
+  }
+
+  void setAiPlan(String v) {
+    aiPlan = v;
     _changed();
   }
 
@@ -597,6 +618,8 @@ class Progress extends ChangeNotifier {
         'hours': studyHours,
         'wordsKnown': wordsKnown.toList(),
         'wordBest': wordBest,
+        'deviceId': deviceId,
+        'aiPlan': aiPlan,
         'exams': exams,
         'active': activeExam,
         'examDates': examDates,
@@ -644,6 +667,8 @@ class Progress extends ChangeNotifier {
       ..clear()
       ..addAll(strs(m['wordsKnown']));
     wordBest = (m['wordBest'] as num?)?.toInt() ?? 0;
+    deviceId = '${m['deviceId'] ?? ''}';
+    aiPlan = '${m['aiPlan'] ?? ''}';
     exams = strs(m['exams']);
     activeExam = '${m['active'] ?? 'kpss_lisans'}';
     if (exams.isEmpty) exams = [activeExam];

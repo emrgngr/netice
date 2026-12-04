@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../core/content.dart';
 import '../core/models.dart';
 import '../core/vocab.dart';
+import 'ai_screens.dart';
 import 'calendar_screen.dart';
 import 'collection_screen.dart';
 import 'quiz_screen.dart';
@@ -55,6 +56,8 @@ class ToolsScreen extends StatelessWidget {
     void push(Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
     final lang = Vocab.forExam(p.activeExam);
     final items = <(IconData, String, String, VoidCallback)>[
+      (Icons.document_scanner_outlined, tr('Fotoğraftan soru'), tr('Çözemediğin soruyu çek, adım adım öğren'), () => push(const PhotoSolveScreen())),
+      (Icons.auto_awesome_rounded, tr('Haftalık plan'), tr('Zayıf konularına göre 7 günlük plan'), () => push(const WeeklyPlanScreen())),
       (Icons.calculate_outlined, tr('Puan hesaplama'), tr('Netlerini yaz, tahmini puanını gör'), () => push(const ScoreScreen())),
       (Icons.fact_check_outlined, tr('Cevap kontrolü'), tr('Sınav sonrası anahtarla karşılaştır'), () => push(const ScoreScreen(tab: 1))),
       (Icons.event_note_outlined, tr('Sınav takvimi'), tr('Sınav, başvuru ve hatırlatıcılar'), () => push(const CalendarScreen())),

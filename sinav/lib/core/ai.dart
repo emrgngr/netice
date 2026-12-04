@@ -1,0 +1,118 @@
+/// Netice Sınav yapay zekâ asistanı (Netice sunucusu üzerinden).
+///
+/// Üç iş: yanlışımı açıkla, fotoğraftan soru çöz, haftalık çalışma planı.
+/// Hesap gerekmez; kota rastgele bir cihaz kimliğiyle sayılır. Soru ve
+/// fotoğraflar sunucuda saklanmaz.
+library;
+
+import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
+import 'dart:typed_data';
+
+import 'package:http/http.dart' as http;
+
+import '../l10n/l10n.dart';
+import 'content.dart';
+import 'models.dart';
+import 'progress.dart';
+
+/// Asistan hatası; [code] sunucunun hata kodu (quota, busy, offline...).
+class AiError implements Exception {
+  final String code;
+  final int? used, limit;
+  const AiError(this.code, {this.used, this.limit});
+
+  /// Öğrenciye gösterilecek kısa açıklama.
+  String get message => switch (code) {
+        'quota' => tr('Bu ayki yapay zekâ hakkın doldu ({0}/{1}). Gelecek ay yenilenir.', [used ?? 0, limit ?? 0]),
+        'busy' => tr('Asistan şu an çok yoğun. Biraz sonra tekrar dene.'),
+        'offline' => tr('İnternet bağlantısı yok. Bağlanınca tekrar dene.'),
+        'bad_image' => tr('Fotoğraf okunamadı ya da çok büyük. Daha yakından, net bir fotoğraf çek.'),
+        'refused' => tr('Asistan bu isteğe yardımcı olamıyor.'),
+        'not_configured' => tr('Asistan henüz hazır değil. Yakında açılacak.'),
+        _ => tr('Asistana ulaşılamadı. Biraz sonra tekrar dene.'),
+      };
+
+  @override
+  String toString() => 'AiError($code)';
+}
+
+/// Sunucunun döndürdüğü cevap + kota bilgisi.
+class AiAnswer {
+  final Map<String, dynamic> data;
+  final int used, limit;
+  const AiAnswer(this.data, this.used, this.limit);
+
+  String s(String k) => '${data[k] ?? ''}'.trim();
+  List<String> list(String k) => [for (final x in (data[k] as List?) ?? const []) '$x'.trim()].where((x) => x.isNotEmpty).toList();
+}
+
+class SinavAi {
+  static const url = 'https://netice-soru.bilgi-7ff.workers.dev/sinav';
+  static const appKey = 'netice-sinav-1';
+
+  /// Testlerde sahte istemci verilebilir.
+  static http.Client? client;
+
+  static Future<AiAnswer> _send(Progress p, Map<String, Object?> body) async {
+    final c = client ?? http.Client();
+    try {
+      final res = await c
+          .post(
+            Uri.parse(url),
+            headers: {'content-type': 'application/json', 'x-netice-app': appKey, 'x-netice-device': p.ensureDeviceId()},
+            body: jsonEncode({...body, 'lang': L10n.code, 'exam': p.exam.name}),
+          )
+          .timeout(const Duration(seconds: 150));
+      Map<String, dynamic> m;
+      try {
+        m = jsonDecode(utf8.decode(res.bodyBytes)) as Map<String, dynamic>;
+      } catch (_) {
+        throw const AiError('upstream');
+      }
+      if (res.statusCode != 200) {
+        throw AiError('${m['error'] ?? 'upstream'}', used: (m['used'] as num?)?.toInt(), limit: (m['limit'] as num?)?.toInt());
+      }
+      return AiAnswer(m, (m['used'] as num?)?.toInt() ?? 0, (m['limit'] as num?)?.toInt() ?? 0);
+    } on SocketException {
+      throw const AiError('offline');
+    } on TimeoutException {
+      throw const AiError('upstream');
+    } on http.ClientException {
+      throw const AiError('offline');
+    } finally {
+      if (client == null) c.close();
+    }
+  }
+
+  /// "Yanlışımı açıkla": [chosen] öğrencinin cevabı (boşsa null).
+  static Future<AiAnswer> explain(Progress p, Question q, int? chosen) => _send(p, {
+        'kind': 'explain',
+        'question': {'text': q.text, 'options': q.options, 'answer': q.answer, 'chosen': chosen, 'explanation': q.explanation},
+      });
+
+  /// "Fotoğraftan soru": JPEG/PNG baytları ve isteğe bağlı not.
+  static Future<AiAnswer> photo(Progress p, Uint8List bytes, {bool png = false, String note = ''}) {
+    if (bytes.lengthInBytes > 2900000) throw const AiError('bad_image');
+    return _send(p, {
+      'kind': 'photo',
+      'image': {'type': png ? 'image/png' : 'image/jpeg', 'data': base64Encode(bytes)},
+      'note': note,
+    });
+  }
+
+  /// Haftalık plan: zayıf ve okunmamış konular ilerlemeden alınır.
+  static Future<AiAnswer> plan(Progress p) {
+    final id = p.activeExam;
+    final topics = Content.topicsOf(id);
+    return _send(p, {
+      'kind': 'plan',
+      'daysLeft': p.daysLeft(id),
+      'dailyGoal': p.dailyGoal,
+      'subjects': [for (final s in Content.subjectsOf(id)) s.name],
+      'weak': [for (final t in p.weakTopics(id)) t.title],
+      'unread': [for (final t in topics.where((t) => !p.readTopics.contains(t.id)).take(12)) t.title],
+    });
+  }
+}
