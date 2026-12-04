@@ -4134,5 +4134,10 @@
 "Tümünü yeniden oku ({0})": "Rileggi tutti ({0})",
 "Yeniden okunuyor… {0} / {1}": "Rilettura in corso… {0} / {1}",
 "{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "Letti {1} fogli su {0}; {2} ancora illeggibili.",
-"Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "Studente il cui numero differisce di una cifra · numero codificato male, controlla"
+"Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "Studente il cui numero differisce di una cifra · numero codificato male, controlla",
+"Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "I fogli scansionati capovolti o di lato vengono letti nel verso giusto: l'orientamento si ricava dalla striscia di quadrati sul bordo sinistro (anche nei moduli stampati chiari).",
+"Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "Un foglio con un angolo piegato o tagliato viene letto dagli altri tre angoli.",
+"Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "I segni tenui non contano più come vuoti: sono mostrati con un anello arancione e un punto interrogativo e finiscono nell'elenco Controllo. I segni netti fatti con matita chiara vengono letti direttamente.",
+"Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "Lo studente che ha codificato male una cifra del numero viene trovato dall'elenco della classe.",
+"Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "Fogli illeggibili: ruota e leggi, rileggi tutti; corrette le immagini dei fogli che apparivano rosse."
 }

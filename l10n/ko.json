@@ -5147,5 +5147,10 @@
 "Tümünü yeniden oku ({0})": "모두 다시 판독 ({0})",
 "Yeniden okunuyor… {0} / {1}": "다시 판독 중… {0} / {1}",
 "{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{0}장 중 {1}장 판독됨, {2}장은 아직 판독할 수 없습니다.",
-"Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "번호가 한 자리 다른 학생 · 번호가 잘못 마킹되었습니다. 확인하세요"
+"Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "번호가 한 자리 다른 학생 · 번호가 잘못 마킹되었습니다. 확인하세요",
+"Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "거꾸로 또는 옆으로 스캔된 답안지도 올바른 방향으로 판독합니다. 방향은 왼쪽 가장자리의 사각형 띠로 찾습니다(흐리게 인쇄된 답안지도).",
+"Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "모서리가 접히거나 잘린 채 스캔된 답안지는 나머지 세 모서리로 판독합니다.",
+"Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "흐린 마킹은 더 이상 빈칸으로 처리되지 않습니다. 주황색 원과 물음표로 표시되고 검토 목록에 들어갑니다. 연한 연필로 한 뚜렷한 마킹은 바로 판독합니다.",
+"Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "번호 한 자리를 잘못 마킹한 학생을 학급 명단에서 찾습니다.",
+"Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "판독할 수 없는 답안지: 회전 후 판독, 모두 다시 판독; 빨갛게 보이던 답안지 이미지를 수정했습니다."
 }

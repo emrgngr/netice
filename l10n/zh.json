@@ -5212,5 +5212,10 @@
 "Tümünü yeniden oku ({0})": "全部重新识别（{0}）",
 "Yeniden okunuyor… {0} / {1}": "正在重新识别… {0} / {1}",
 "{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{0} 张中已识别 {1} 张；仍有 {2} 张无法识别。",
-"Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "学号仅差一位的学生 · 学号填涂有误，请核对"
+"Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "学号仅差一位的学生 · 学号填涂有误，请核对",
+"Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "倒置或横向扫描的答题卡可按正确方向识别：方向由左侧边缘的方块条确定（印刷较浅的答题卡也可以）。",
+"Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "角被折起或被裁掉的答题卡可通过其余三个角识别。",
+"Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "浅淡的填涂不再算作空白：以橙色圆圈和问号显示，并进入核对列表。用浅色铅笔清晰填涂的答案会直接识别。",
+"Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "学号有一位填错的学生可从班级名单中找到。",
+"Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "无法识别的答题卡：旋转后识别、全部重新识别；修复了显示为红色的答题卡图像。"
 }

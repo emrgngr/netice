@@ -4134,5 +4134,10 @@
 "Tümünü yeniden oku ({0})": "Alle erneut lesen ({0})",
 "Yeniden okunuyor… {0} / {1}": "Wird erneut gelesen… {0} / {1}",
 "{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{1} von {0} Blättern gelesen; {2} weiterhin nicht lesbar.",
-"Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "Schüler, dessen Nummer um eine Ziffer abweicht · Nummer falsch markiert, bitte prüfen"
+"Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "Schüler, dessen Nummer um eine Ziffer abweicht · Nummer falsch markiert, bitte prüfen",
+"Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "Verkehrt herum oder seitlich gescannte Bögen werden richtig gelesen: Die Ausrichtung wird am Quadratstreifen am linken Rand erkannt (auch bei blass gedruckten Bögen).",
+"Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "Ein Blatt mit umgeknickter oder abgeschnittener Ecke wird über die anderen drei Ecken gelesen.",
+"Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "Schwache Markierungen zählen nicht mehr als leer: Sie werden mit orangem Ring und Fragezeichen angezeigt und landen in der Prüfliste. Klare Markierungen mit hellem Stift werden direkt gelesen.",
+"Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "Ein Schüler, der eine Ziffer seiner Nummer falsch markiert hat, wird über die Klassenliste gefunden.",
+"Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "Unlesbare Blätter: drehen und lesen, alle erneut lesen; rot erscheinende Blattbilder behoben."
 }
