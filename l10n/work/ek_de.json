@@ -4139,5 +4139,12 @@
 "Tüm dersler": "Alle Fächer",
 "Belge yapay zekâ için çok uzun. Belgeyi bölümlere ayırıp her bölümden ayrı sunum hazırlayın.": "Das Dokument ist für die KI zu lang. Teilen Sie es in Abschnitte und erstellen Sie für jeden eine eigene Präsentation.",
 "Belgenin sayfa görselleri gönderilemedi. Biraz sonra yeniden deneyin.": "Die Seitenbilder des Dokuments konnten nicht gesendet werden. Versuchen Sie es gleich noch einmal.",
-"Yapay zekâ hizmeti şu an yanıt vermedi; sunum belgenin başlıklarından hazırlandı.": "Der KI-Dienst hat nicht geantwortet; die Präsentation wurde aus den Überschriften des Dokuments erstellt."
+"Yapay zekâ hizmeti şu an yanıt vermedi; sunum belgenin başlıklarından hazırlandı.": "Der KI-Dienst hat nicht geantwortet; die Präsentation wurde aus den Überschriften des Dokuments erstellt.",
+"Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "Verkehrt herum oder seitlich gescannte Bögen werden richtig gelesen: Die Ausrichtung wird am Quadratstreifen am linken Rand erkannt (auch bei blass gedruckten Bögen).",
+"Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "Ein Blatt mit umgeknickter oder abgeschnittener Ecke wird über die anderen drei Ecken gelesen.",
+"Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "Schwache Markierungen zählen nicht mehr als leer: Sie werden mit orangem Ring und Fragezeichen angezeigt und landen in der Prüfliste. Klare Markierungen mit hellem Stift werden direkt gelesen.",
+"Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "Ein Schüler, der eine Ziffer seiner Nummer falsch markiert hat, wird über die Klassenliste gefunden.",
+"Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "Unlesbare Blätter: drehen und lesen, alle erneut lesen; rot erscheinende Blattbilder behoben.",
+"Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.": "Die letzten Prüfungen auf der Startseite werden gesammelt oder nach Fächern angezeigt; die Zahl der gelesenen Blätter auf den Prüfungskarten wurde korrigiert.",
+"Ders notundan sunum: yapay zekâ hizmetine ulaşılamazsa sunum not başlıklarından hazırlanır.": "Präsentation aus Unterrichtsnotizen: Ist der KI-Dienst nicht erreichbar, wird die Präsentation aus den Überschriften erstellt."
 }

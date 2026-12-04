@@ -5217,5 +5217,12 @@
 "Tüm dersler": "All subjects",
 "Belge yapay zekâ için çok uzun. Belgeyi bölümlere ayırıp her bölümden ayrı sunum hazırlayın.": "The document is too long for AI. Split it into sections and make a presentation from each.",
 "Belgenin sayfa görselleri gönderilemedi. Biraz sonra yeniden deneyin.": "The document's page images couldn't be sent. Please try again in a moment.",
-"Yapay zekâ hizmeti şu an yanıt vermedi; sunum belgenin başlıklarından hazırlandı.": "The AI service didn't respond, so the presentation was made from the document's headings."
+"Yapay zekâ hizmeti şu an yanıt vermedi; sunum belgenin başlıklarından hazırlandı.": "The AI service didn't respond, so the presentation was made from the document's headings.",
+"Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "Sheets scanned upside down or sideways are read the right way: orientation is found from the square strip on the left edge (also on faintly printed forms).",
+"Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "A sheet scanned with a folded or cut-off corner is read from the other three corners.",
+"Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "Faint marks are no longer counted as blank: they are shown with an orange ring and a question mark and go to the Review list. Clear marks made with a light pencil are read directly.",
+"Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "A student who coded one digit of their number wrong is found from the class list.",
+"Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "Unreadable sheets: rotate and read, read all again; sheet images that looked red are fixed.",
+"Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.": "Recent exams on the home page can be shown all together or by subject; the number of sheets read on exam cards is fixed.",
+"Ders notundan sunum: yapay zekâ hizmetine ulaşılamazsa sunum not başlıklarından hazırlanır.": "Presentation from lesson notes: if the AI service can't be reached, the presentation is built from the note's headings."
 }

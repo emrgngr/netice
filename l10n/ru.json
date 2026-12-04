@@ -5217,5 +5217,12 @@
 "Tüm dersler": "Все предметы",
 "Belge yapay zekâ için çok uzun. Belgeyi bölümlere ayırıp her bölümden ayrı sunum hazırlayın.": "Документ слишком длинный для ИИ. Разделите его на части и создайте презентацию для каждой.",
 "Belgenin sayfa görselleri gönderilemedi. Biraz sonra yeniden deneyin.": "Не удалось отправить изображения страниц. Попробуйте чуть позже.",
-"Yapay zekâ hizmeti şu an yanıt vermedi; sunum belgenin başlıklarından hazırlandı.": "Сервис ИИ не ответил, поэтому презентация создана по заголовкам документа."
+"Yapay zekâ hizmeti şu an yanıt vermedi; sunum belgenin başlıklarından hazırlandı.": "Сервис ИИ не ответил, поэтому презентация создана по заголовкам документа.",
+"Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "Бланки, отсканированные вверх ногами или боком, читаются в правильной ориентации: она определяется по полосе квадратов у левого края (и на бледно напечатанных бланках).",
+"Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "Лист с загнутым или обрезанным углом читается по остальным трём углам.",
+"Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "Бледные отметки больше не считаются пустыми: показываются оранжевым кольцом и вопросительным знаком и попадают в список проверки. Чёткие отметки светлым карандашом читаются сразу.",
+"Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "Ученик, неверно закодировавший одну цифру номера, находится по списку класса.",
+"Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "Нечитаемые листы: повернуть и прочитать, прочитать все заново; исправлены изображения листов, выглядевшие красными.",
+"Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.": "Последние экзамены на главной странице показываются все вместе или по предметам; исправлено число прочитанных листов на карточках экзаменов.",
+"Ders notundan sunum: yapay zekâ hizmetine ulaşılamazsa sunum not başlıklarından hazırlanır.": "Презентация из конспекта: если сервис ИИ недоступен, презентация строится по заголовкам конспекта."
 }

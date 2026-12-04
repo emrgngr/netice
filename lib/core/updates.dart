@@ -50,6 +50,15 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.16', [
+        ReleaseItem(tr('Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).')),
+        ReleaseItem(tr('Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.')),
+        ReleaseItem(tr('Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.')),
+        ReleaseItem(tr('Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.')),
+        ReleaseItem(tr('Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.')),
+        ReleaseItem(tr('Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.')),
+        ReleaseItem(tr('Ders notundan sunum: yapay zekâ hizmetine ulaşılamazsa sunum not başlıklarından hazırlanır.')),
+      ]),
       ReleaseNote('1.0.15', [
         ReleaseItem(tr('Ders sunumu: notlarınızdan hap bilgi, özet, anlatım ya da tekrar sunumu; yapay zekâ ile ya da internetsiz, başlıklardan.')),
         ReleaseItem(tr('20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.')),
