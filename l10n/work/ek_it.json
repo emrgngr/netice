@@ -3596,7 +3596,6 @@
 "Kâğıdı okut": "Scansiona il foglio",
 "Kâğıdı okutulmayan öğrenciler ({0})": "Studenti senza foglio letto ({0})",
 "Kâğıdın tamamı": "Foglio intero",
-"Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Se il foglio è stato scansionato storto, sfocato o con gli angoli tagliati, scansionalo di nuovo. Se l'immagine è abbastanza chiara, puoi inserire le risposte a mano qui sotto.",
 "Kâğıt okundu: {0}": "Foglio letto: {0}",
 "Kâğıt okundu; öğrencisi \"Kontrol\" listesinde seçilecek.": "Foglio letto; scegli lo studente nell'elenco \"Controllo\".",
 "Kâğıt okunmadığı için bilinmiyor ({0})": "Sconosciuto perché il foglio non è stato letto ({0})",
@@ -4128,5 +4127,11 @@
 "20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.": "20 modelli con scelta di colore, carattere e proporzioni; vista relatore, esportazione PDF e PowerPoint.",
 "Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.": "Avatar nella gara: i partecipanti scelgono un'icona e un colore accanto al soprannome.",
 "Pro'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.": "In Pro: il logo del tuo istituto sulle slide, o nessun logo; nota sul prezzo di lancio.",
-"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Correzioni: l'IA rispondeva in turco in alcune lingue e «Elimina tutti i dati» non rimuoveva i loghi."
+"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Correzioni: l'IA rispondeva in turco in alcune lingue e «Elimina tutti i dati» non rimuoveva i loghi.",
+"Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Se il foglio appare di lato o capovolto, premi i pulsanti di rotazione sopra l'immagine: il foglio viene ruotato e riletto. Se è stato scansionato storto, sfocato o con gli angoli tagliati, scansionalo di nuovo; se l'immagine è abbastanza nitida, puoi inserire le risposte manualmente qui sotto.",
+"Sağa döndür ve oku": "Ruota a destra e leggi",
+"Sola döndür ve oku": "Ruota a sinistra e leggi",
+"Tümünü yeniden oku ({0})": "Rileggi tutti ({0})",
+"Yeniden okunuyor… {0} / {1}": "Rilettura in corso… {0} / {1}",
+"{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "Letti {1} fogli su {0}; {2} ancora illeggibili."
 }

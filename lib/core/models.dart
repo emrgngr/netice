@@ -1475,8 +1475,14 @@ class UnreadScan {
     this.imageId,
   });
 
-  UnreadScan copyWith({String? examId}) => UnreadScan(
-      id: id, examId: examId ?? this.examId, source: source, reason: reason, region: region, time: time, imageId: imageId);
+  UnreadScan copyWith({String? examId, String? imageId}) => UnreadScan(
+      id: id,
+      examId: examId ?? this.examId,
+      source: source,
+      reason: reason,
+      region: region,
+      time: time,
+      imageId: imageId ?? this.imageId);
 
   Map<String, dynamic> toJson() => {
         'id': id,

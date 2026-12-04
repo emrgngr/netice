@@ -4674,7 +4674,6 @@
 "Kâğıdı okut": "Bogen scannen",
 "Kâğıdı okutulmayan öğrenciler ({0})": "Schüler ohne ausgewerteten Bogen ({0})",
 "Kâğıdın tamamı": "Ganzer Bogen",
-"Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Wurde der Bogen schief, unscharf oder mit abgeschnittenen Ecken gescannt, scannen Sie ihn erneut. Ist das Bild klar genug, können Sie die Antworten unten manuell eingeben.",
 "Kâğıt okundu: {0}": "Bogen ausgewertet: {0}",
 "Kâğıt okundu; öğrencisi \"Kontrol\" listesinde seçilecek.": "Bogen ausgewertet; den Schüler wählen Sie in der Liste „Prüfen“.",
 "Kâğıt okunmadığı için bilinmiyor ({0})": "Unbekannt, da der Bogen nicht ausgewertet wurde ({0})",
@@ -5206,5 +5205,11 @@
 "20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.": "20 Vorlagen mit Farbe, Schrift und Seitenverhältnis; Referentenansicht, PDF- und PowerPoint-Export.",
 "Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.": "Avatare im Quiz: Teilnehmende wählen ein Symbol und eine Farbe zum Spitznamen.",
 "Pro'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.": "Pro: eigenes Institutionslogo auf Folien oder ohne Logo; Hinweis zum Einführungspreis.",
-"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Korrekturen: KI antwortete in einigen Sprachen auf Türkisch; „Alle Daten löschen\" entfernte keine Logos."
+"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Korrekturen: KI antwortete in einigen Sprachen auf Türkisch; „Alle Daten löschen\" entfernte keine Logos.",
+"Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Wenn das Blatt seitlich oder auf dem Kopf erscheint, tippen Sie auf die Drehknöpfe über dem Bild: Das Blatt wird gedreht und erneut gelesen. Wurde es schief, unscharf oder mit abgeschnittenen Ecken gescannt, scannen Sie es erneut; ist das Bild deutlich genug, können Sie die Antworten unten manuell eingeben.",
+"Sağa döndür ve oku": "Nach rechts drehen und lesen",
+"Sola döndür ve oku": "Nach links drehen und lesen",
+"Tümünü yeniden oku ({0})": "Alle erneut lesen ({0})",
+"Yeniden okunuyor… {0} / {1}": "Wird erneut gelesen… {0} / {1}",
+"{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{1} von {0} Blättern gelesen; {2} weiterhin nicht lesbar."
 }

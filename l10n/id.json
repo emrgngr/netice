@@ -4604,7 +4604,6 @@
 "Kâğıdı okut": "Pindai lembar",
 "Kâğıdı okutulmayan öğrenciler ({0})": "Siswa tanpa lembar terpindai ({0})",
 "Kâğıdın tamamı": "Seluruh lembar",
-"Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Jika lembar dipindai miring, buram, atau sudutnya terpotong, pindai ulang. Jika gambar cukup jelas, Anda dapat memasukkan jawaban secara manual di bawah.",
 "Kâğıt okundu: {0}": "Lembar terpindai: {0}",
 "Kâğıt okundu; öğrencisi \"Kontrol\" listesinde seçilecek.": "Lembar terpindai; pilih siswanya di daftar \"Periksa\".",
 "Kâğıt okunmadığı için bilinmiyor ({0})": "Tidak diketahui karena lembar belum dipindai ({0})",
@@ -5141,5 +5140,11 @@
 "20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.": "20 templat dengan pilihan warna, fon, dan rasio layar; tampilan penyaji, ekspor PDF dan PowerPoint.",
 "Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.": "Avatar dalam kuis: peserta memilih ikon dan warna di samping nama panggilan.",
 "Pro'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.": "Di Pro: logo lembaga Anda di slide, atau tanpa logo; catatan harga peluncuran.",
-"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Perbaikan: AI menjawab dalam bahasa Turki untuk beberapa bahasa, dan \"Hapus semua data\" tidak menghapus logo."
+"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Perbaikan: AI menjawab dalam bahasa Turki untuk beberapa bahasa, dan \"Hapus semua data\" tidak menghapus logo.",
+"Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Jika lembar terlihat menyamping atau terbalik, tekan tombol putar di atas gambar: lembar diputar lalu dibaca ulang. Jika dipindai miring, buram, atau sudutnya terpotong, pindai ulang; jika gambar cukup jelas, Anda dapat memasukkan jawaban secara manual di bawah.",
+"Sağa döndür ve oku": "Putar ke kanan dan baca",
+"Sola döndür ve oku": "Putar ke kiri dan baca",
+"Tümünü yeniden oku ({0})": "Baca ulang semua ({0})",
+"Yeniden okunuyor… {0} / {1}": "Membaca ulang… {0} / {1}",
+"{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{1} dari {0} lembar terbaca; {2} masih tidak dapat dibaca."
 }

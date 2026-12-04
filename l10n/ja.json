@@ -4674,7 +4674,6 @@
 "Kâğıdı okut": "用紙を読み取る",
 "Kâğıdı okutulmayan öğrenciler ({0})": "用紙未読み取りの生徒（{0}）",
 "Kâğıdın tamamı": "用紙全体",
-"Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "用紙が傾いたり、ぼやけたり、角が切れて読み取られた場合はもう一度スキャンしてください。画像が十分鮮明なら、下で解答を手入力できます。",
 "Kâğıt okundu: {0}": "用紙を読み取りました：{0}",
 "Kâğıt okundu; öğrencisi \"Kontrol\" listesinde seçilecek.": "用紙を読み取りました。生徒は「確認」一覧で選びます。",
 "Kâğıt okunmadığı için bilinmiyor ({0})": "用紙が未読み取りのため不明（{0}）",
@@ -5206,5 +5205,11 @@
 "20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.": "20 種類のテンプレート（色・フォント・画面比率を選択）、発表者ビュー、PDF と PowerPoint 書き出し。",
 "Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.": "クイズのアバター：参加者はニックネームの横にアイコンと色を選べます。",
 "Pro'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.": "Pro：スライドに自分の機関のロゴ、またはロゴなし。発売記念価格の表示。",
-"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "修正：一部の言語で AI がトルコ語で回答していた問題、「すべてのデータを削除」でロゴが消えなかった問題。"
+"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "修正：一部の言語で AI がトルコ語で回答していた問題、「すべてのデータを削除」でロゴが消えなかった問題。",
+"Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "用紙が横向きや逆さまに見える場合は、画像の上にある回転ボタンを押してください。用紙が回転され、もう一度読み取られます。斜め・ぼやけ・角が切れた状態でスキャンされた場合はスキャンし直してください。画像が十分鮮明なら、下から解答を手入力できます。",
+"Sağa döndür ve oku": "右に回転して読み取る",
+"Sola döndür ve oku": "左に回転して読み取る",
+"Tümünü yeniden oku ({0})": "すべて再読み取り（{0}）",
+"Yeniden okunuyor… {0} / {1}": "再読み取り中… {0} / {1}",
+"{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{0} 枚中 {1} 枚を読み取りました。{2} 枚はまだ読み取れません。"
 }

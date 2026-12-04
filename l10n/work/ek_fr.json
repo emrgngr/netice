@@ -3596,7 +3596,6 @@
 "Kâğıdı okut": "Scanner la feuille",
 "Kâğıdı okutulmayan öğrenciler ({0})": "Élèves sans feuille corrigée ({0})",
 "Kâğıdın tamamı": "Feuille entière",
-"Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Si la feuille a été scannée de travers, floue ou avec les coins coupés, rescannez-la. Si l'image est assez nette, vous pouvez saisir les réponses manuellement ci-dessous.",
 "Kâğıt okundu: {0}": "Feuille corrigée : {0}",
 "Kâğıt okundu; öğrencisi \"Kontrol\" listesinde seçilecek.": "Feuille corrigée ; choisissez son élève dans la liste « Vérification ».",
 "Kâğıt okunmadığı için bilinmiyor ({0})": "Inconnu car la feuille n'a pas été corrigée ({0})",
@@ -4128,5 +4127,11 @@
 "20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.": "20 modèles avec choix de couleur, police et format ; mode présentateur, export PDF et PowerPoint.",
 "Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.": "Avatars dans le quiz : les participants choisissent une icône et une couleur à côté de leur pseudo.",
 "Pro'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.": "Dans Pro : le logo de votre établissement sur les diapositives, ou sans logo ; mention du prix de lancement.",
-"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Corrections : l'IA répondait en turc dans certaines langues et « Supprimer toutes les données » n'effaçait pas les logos."
+"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Corrections : l'IA répondait en turc dans certaines langues et « Supprimer toutes les données » n'effaçait pas les logos.",
+"Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Si la feuille apparaît de côté ou à l'envers, appuyez sur les boutons de rotation au-dessus de l'image : la feuille est tournée puis relue. Si elle a été numérisée de travers, floue ou avec des coins coupés, numérisez-la à nouveau ; si l'image est assez nette, vous pouvez saisir les réponses manuellement ci-dessous.",
+"Sağa döndür ve oku": "Tourner à droite et lire",
+"Sola döndür ve oku": "Tourner à gauche et lire",
+"Tümünü yeniden oku ({0})": "Tout relire ({0})",
+"Yeniden okunuyor… {0} / {1}": "Relecture… {0} / {1}",
+"{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{1} feuilles sur {0} lues ; {2} toujours illisibles."
 }

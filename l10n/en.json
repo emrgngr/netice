@@ -4674,7 +4674,6 @@
 "Kâğıdı okut": "Scan the sheet",
 "Kâğıdı okutulmayan öğrenciler ({0})": "Students with no scanned sheet ({0})",
 "Kâğıdın tamamı": "Whole sheet",
-"Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "If the sheet was scanned crooked, blurry or with cut corners, rescan it. If the image is clear enough, you can enter the answers manually below.",
 "Kâğıt okundu: {0}": "Sheet scanned: {0}",
 "Kâğıt okundu; öğrencisi \"Kontrol\" listesinde seçilecek.": "Sheet scanned; choose its student in the \"Review\" list.",
 "Kâğıt okunmadığı için bilinmiyor ({0})": "Unknown because the sheet was not scanned ({0})",
@@ -5206,5 +5205,11 @@
 "20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.": "20 slide templates with color, font and aspect ratio choices; presenter view, PDF and PowerPoint export.",
 "Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.": "Avatars in quizzes: players pick an icon and a color next to their nickname.",
 "Pro'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.": "Pro: your own institution logo on slides, or no logo; launch price note.",
-"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Fixes: AI replying in Turkish for some languages, and \"Delete all data\" not removing logos."
+"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Fixes: AI replying in Turkish for some languages, and \"Delete all data\" not removing logos.",
+"Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "If the sheet looks sideways or upside down, press the rotate buttons above the image: the sheet is rotated and read again. If it was scanned skewed, blurry or with cut-off corners, scan it again; if the image is clear enough, you can enter the answers manually below.",
+"Sağa döndür ve oku": "Rotate right and read",
+"Sola döndür ve oku": "Rotate left and read",
+"Tümünü yeniden oku ({0})": "Read all again ({0})",
+"Yeniden okunuyor… {0} / {1}": "Reading again… {0} / {1}",
+"{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{1} of {0} sheets were read; {2} still cannot be read."
 }
