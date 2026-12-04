@@ -104,7 +104,7 @@ jobs:
         if: steps.hazir.outputs.tamam == '1' && env.ADRES != ''
         run: |
           if [ "${{ inputs.gercek_deneme }}" = "true" ]; then echo "yap=1" >> "$GITHUB_OUTPUT"; exit 0; fi
-          if [ "${{ github.event_name }}" = "push" ] && git diff --name-only HEAD^ HEAD -- sunucu/soru-uretici/src sunucu/soru-uretici/wrangler.toml | grep -q .; then
+          if [ "${{ github.event_name }}" = "push" ] && git diff --name-only HEAD^ HEAD -- ":/sunucu/soru-uretici/src" ":/sunucu/soru-uretici/wrangler.toml" ":/.github/workflows/soru-sunucusu.yml" | grep -q .; then
             echo "yap=1" >> "$GITHUB_OUTPUT"
           else
             echo "Sunucu kodu değişmedi; ücretli Claude denemesi atlandı."
