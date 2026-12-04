@@ -5213,9 +5213,12 @@
 "Yeniden okunuyor… {0} / {1}": "Volviendo a leer… {0} / {1}",
 "{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "Se leyeron {1} de {0} hojas; {2} siguen sin poder leerse.",
 "Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "Alumno cuyo número difiere en una cifra · el número se codificó mal, compruébelo",
+"Derslere göre": "Por asignatura",
+"Tüm dersler": "Todas las asignaturas",
 "Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "Las hojas escaneadas al revés o de lado se leen en la orientación correcta: se detecta por la franja de cuadrados del borde izquierdo (también en formularios impresos tenues).",
 "Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "Una hoja con una esquina doblada o cortada se lee a partir de las otras tres esquinas.",
 "Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "Las marcas tenues ya no cuentan como en blanco: se muestran con un aro naranja y un signo de interrogación y pasan a la lista de Revisión. Las marcas claras con lápiz suave se leen directamente.",
 "Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "Se encuentra en la lista de clase al alumno que codificó mal una cifra de su número.",
-"Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "Hojas ilegibles: girar y leer, volver a leer todas; corregidas las imágenes de hojas que se veían rojas."
+"Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "Hojas ilegibles: girar y leer, volver a leer todas; corregidas las imágenes de hojas que se veían rojas.",
+"Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.": "Los exámenes recientes de la página de inicio se muestran todos juntos o por asignatura; se corrigió el número de hojas leídas en las tarjetas de examen."
 }

@@ -99,6 +99,9 @@ class AppStore extends ChangeNotifier {
   /// Masaüstü sınav listesinin düzeni: 'list' (tarih sırası), 'class' (sınıf sınıf), 'subject' (ders ders).
   String examGrouping = 'list';
 
+  /// Ana sayfadaki "Son sınavlar": 'all' (hepsi tek tek) ya da 'subject' (ders kartları, içine girince şubeler).
+  String homeExamView = 'all';
+
   /// Uyarı sesi: 'alcalan', 'cift' veya 'tok'.
   String errorMelody = 'alcalan';
 
@@ -513,6 +516,7 @@ class AppStore extends ChangeNotifier {
         'errorSound': errorSound,
         'studentGrid': studentGrid,
         if (examGrouping != 'list') 'examGrouping': examGrouping,
+        if (homeExamView != 'all') 'homeExamView': homeExamView,
         'errorMelody': errorMelody,
         'scanVibrate': scanVibrate,
         'docBadges': docBadges.toJson(),
@@ -615,6 +619,7 @@ class AppStore extends ChangeNotifier {
     errorSound = j['errorSound'] as bool? ?? errorSound;
     studentGrid = j['studentGrid'] as bool? ?? studentGrid;
     examGrouping = j['examGrouping'] as String? ?? examGrouping;
+    homeExamView = j['homeExamView'] as String? ?? homeExamView;
     errorMelody = j['errorMelody'] as String? ?? errorMelody;
     scanVibrate = j['scanVibrate'] as bool? ?? scanVibrate;
     if (j['docBadges'] is Map) docBadges = DocBadgePrefs.fromJson(Map<String, dynamic>.from(j['docBadges'] as Map));
@@ -815,6 +820,11 @@ class AppStore extends ChangeNotifier {
 
   void setExamGrouping(String v) {
     examGrouping = v;
+    _changed();
+  }
+
+  void setHomeExamView(String v) {
+    homeExamView = v;
     _changed();
   }
 

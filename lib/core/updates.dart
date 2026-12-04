@@ -56,6 +56,7 @@ List<ReleaseNote> releaseNotes() => [
         ReleaseItem(tr('Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.')),
         ReleaseItem(tr('Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.')),
         ReleaseItem(tr('Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.')),
+        ReleaseItem(tr('Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.')),
       ]),
       ReleaseNote('1.0.15', [
         ReleaseItem(tr('Ders sunumu: notlarınızdan hap bilgi, özet, anlatım ya da tekrar sunumu; yapay zekâ ile ya da internetsiz, başlıklardan.')),

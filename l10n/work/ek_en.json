@@ -4135,9 +4135,12 @@
 "Yeniden okunuyor… {0} / {1}": "Reading again… {0} / {1}",
 "{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{1} of {0} sheets were read; {2} still cannot be read.",
 "Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "Student whose number differs by one digit · number was coded incorrectly, please check",
+"Derslere göre": "By subject",
+"Tüm dersler": "All subjects",
 "Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "Sheets scanned upside down or sideways are read the right way: orientation is found from the square strip on the left edge (also on faintly printed forms).",
 "Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "A sheet scanned with a folded or cut-off corner is read from the other three corners.",
 "Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "Faint marks are no longer counted as blank: they are shown with an orange ring and a question mark and go to the Review list. Clear marks made with a light pencil are read directly.",
 "Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "A student who coded one digit of their number wrong is found from the class list.",
-"Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "Unreadable sheets: rotate and read, read all again; sheet images that looked red are fixed."
+"Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "Unreadable sheets: rotate and read, read all again; sheet images that looked red are fixed.",
+"Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.": "Recent exams on the home page can be shown all together or by subject; the number of sheets read on exam cards is fixed."
 }
