@@ -11,7 +11,9 @@ import os
 import re
 import sys
 
-MODEL = 'claude-opus-5-5'
+# Maliyet: çeviri en ucuz modelle ve düşük çabayla yapılır (Netice'deki çeviri betikleriyle aynı);
+# daha yüksek kalite gerekirse GitHub'da CEVIRI_MODEL değişkeni (ör. claude-sonnet-5-5).
+MODEL = os.environ.get('CEVIRI_MODEL') or 'claude-haiku-5-5'
 DIL_ADI = {
     'en': 'English', 'de': 'German', 'fr': 'French', 'es': 'Spanish (neutral, Latin American friendly)',
     'it': 'Italian', 'pt': 'Brazilian Portuguese', 'ru': 'Russian', 'ar': 'Modern Standard Arabic',
@@ -53,9 +55,10 @@ def main(dil):
         istek = [{'id': str(i + j), 'turkce': t} for j, t in enumerate(parca)]
         with client.beta.messages.stream(
             model=MODEL, max_tokens=64000,
-            betas=['server-side-fallback-2026-07-01'], fallbacks='default',
+            # Sunucu taraflı yedek model yalnız Sonnet/Opus'ta var; Haiku'da gönderilmez.
+            **({} if 'haiku' in MODEL else {'betas': ['server-side-fallback-2026-07-01'], 'fallbacks': 'default'}),
             system=SISTEM.format(dil=DIL_ADI[dil]),
-            output_config={'format': {'type': 'json_schema', 'schema': sema}},
+            output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': sema}},
             messages=[{'role': 'user', 'content': 'Translate every item; return the same ids.\n'
                        + json.dumps(istek, ensure_ascii=False, indent=1)}],
         ) as stream:

@@ -8,6 +8,7 @@ import 'package:path_provider/path_provider.dart';
 
 import 'badges.dart';
 import 'content.dart';
+import 'home_widget.dart';
 import 'models.dart';
 
 String dayKey(DateTime d) =>
@@ -575,6 +576,7 @@ class Progress extends ChangeNotifier {
       final tmp = File('${f.path}.tmp');
       await tmp.writeAsString(jsonEncode(toJson()), flush: true);
       await tmp.rename(f.path);
+      await HomeWidget.push(this);
     } catch (e) {
       debugPrint('Netice Sınav verisi kaydedilemedi: $e');
     }

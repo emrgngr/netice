@@ -34,6 +34,7 @@ jobs:
       - name: Çevir
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CEVIRI_MODEL: ${{ vars.CEVIRI_MODEL }}
         run: python3 tool/l10n/cevir.py ${{ matrix.dil }}
       - uses: actions/upload-artifact@v4
         with:
