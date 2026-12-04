@@ -1,5 +1,5 @@
 {
- "_not": "Netice Sınav tanıtım videoları (tool/sinav_video/tanitim.py). 'kisa' 30 saniyelik dikey (9:16) sosyal medya videosu; 'bolumler' bölüm bölüm detaylı yatay (16:9) video. Kutular uygulamanın 390x844 (telefon) ya da 1366x820 (bilgisayar) mantıksal ekran noktalarıdır. 'kelime' işaretin anlatımdaki hangi sözcükte çıkacağını söyler. Ekranlar: cd sinav && flutter test tool/ekranlar_test.dart (build/ekranlar/*_gece.png). Anlatımda (metin) sınav kısaltması kullanılmaz; sınavlar tam adıyla okunur (kullanıcı kuralı).",
+ "_not": "Netice Sınav tanıtım videoları (tool/sinav_video/tanitim.py). 'kisa' 30 saniyelik tanıtım, 'bolumler' bölüm bölüm detaylı video; ikisi de mobil (9:16, telefon ekranı 'ekran'/'kutu') ve masaüstü (16:9, bilgisayar ekranı 'ekran_pc'/'kutu_pc') için ayrı üretilir. Kutular uygulamanın 390x844 (telefon) ya da 1366x820 (bilgisayar) mantıksal ekran noktalarıdır. 'kelime' işaretin anlatımdaki hangi sözcükte çıkacağını söyler. Ekranlar: cd sinav && flutter test tool/ekranlar_test.dart (build/ekranlar/*_gece.png). Anlatımda (metin) sınav kısaltması kullanılmaz; sınavlar tam adıyla okunur (kullanıcı kuralı).",
  "kisa": [
   {
    "id": "k_kanca",
@@ -16,9 +16,16 @@
       570
      ],
      "kelime": "tek",
-     "yazi": "Hepsi bir arada"
+     "yazi": "Hepsi bir arada",
+     "kutu_pc": [
+      396,
+      340,
+      970,
+      570
+     ]
     }
-   ]
+   ],
+   "ekran_pc": "pc_00_ilk_acilis"
   },
   {
    "id": "k_ozet",
@@ -36,7 +43,13 @@
       156
      ],
      "kelime": "Beş",
-     "yazi": "5 dk okuma"
+     "yazi": "5 dk okuma",
+     "kutu_pc": [
+      336,
+      116,
+      586,
+      138
+     ]
     },
     {
      "kutu": [
@@ -47,9 +60,17 @@
      ],
      "kelime": "hap",
      "yazi": "Sınavda çıkar!",
-     "ekran2": true
+     "ekran2": true,
+     "kutu_pc": [
+      424,
+      136,
+      942,
+      750
+     ]
     }
-   ]
+   ],
+   "ekran_pc": "pc_03_konu_ozeti",
+   "ekran2_pc": "pc_04_hap_bilgi"
   },
   {
    "id": "k_deneme",
@@ -66,7 +87,13 @@
       302
      ],
      "kelime": "netin",
-     "yazi": "Net ve başarı"
+     "yazi": "Net ve başarı",
+     "kutu_pc": [
+      320,
+      64,
+      1046,
+      216
+     ]
     },
     {
      "kutu": [
@@ -76,9 +103,16 @@
       358
      ],
      "kelime": "yanlışların",
-     "yazi": "Deftere düşer"
+     "yazi": "Deftere düşer",
+     "kutu_pc": [
+      564,
+      232,
+      802,
+      320
+     ]
     }
-   ]
+   ],
+   "ekran_pc": "pc_06_sonuc"
   },
   {
    "id": "k_podcast",
@@ -95,9 +129,16 @@
       430
      ],
      "kelime": "kulaklıkla",
-     "yazi": "Kulaklıkla dinle"
+     "yazi": "Kulaklıkla dinle",
+     "kutu_pc": [
+      156,
+      80,
+      768,
+      426
+     ]
     }
-   ]
+   ],
+   "ekran_pc": "pc_31_podcast_oynatici"
   },
   {
    "id": "k_duello",
@@ -114,9 +155,16 @@
       274
      ],
      "kelime": "düello",
-     "yazi": "10 soru, kim kazanır?"
+     "yazi": "10 soru, kim kazanır?",
+     "kutu_pc": [
+      406,
+      86,
+      992,
+      270
+     ]
     }
-   ]
+   ],
+   "ekran_pc": "pc_11_duello"
   },
   {
    "id": "k_kapanis",
@@ -155,9 +203,16 @@
         570
        ],
        "kelime": "kısa",
-       "yazi": "Dört temel özellik"
+       "yazi": "Dört temel özellik",
+       "kutu_pc": [
+        396,
+        340,
+        970,
+        570
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_00_ilk_acilis"
     },
     {
      "id": "d_bilgisayar",
@@ -192,9 +247,16 @@
         302
        ],
        "kelime": "kaç",
-       "yazi": "Geri sayım + hedef"
+       "yazi": "Geri sayım + hedef",
+       "kutu_pc": [
+        292,
+        96,
+        856,
+        296
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_01_ana"
     },
     {
      "id": "d_seri",
@@ -216,7 +278,13 @@
         445
        ],
        "kelime": "serin",
-       "yazi": "Seri"
+       "yazi": "Seri",
+       "kutu_pc": [
+        292,
+        316,
+        568,
+        450
+       ]
       },
       {
        "kutu": [
@@ -226,9 +294,16 @@
         445
        ],
        "kelime": "beş",
-       "yazi": "5 dk paket"
+       "yazi": "5 dk paket",
+       "kutu_pc": [
+        582,
+        316,
+        856,
+        450
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_01_ana"
     },
     {
      "id": "d_paket",
@@ -250,9 +325,16 @@
         436
        ],
        "kelime": "sırayla",
-       "yazi": "Toplam 5 dakika"
+       "yazi": "Toplam 5 dakika",
+       "kutu_pc": [
+        420,
+        164,
+        946,
+        424
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_10_gunluk_paket"
     }
    ]
   },
@@ -280,9 +362,16 @@
         300
        ],
        "kelime": "yüzdeyle",
-       "yazi": "İlerlemen"
+       "yazi": "İlerlemen",
+       "kutu_pc": [
+        444,
+        218,
+        1170,
+        298
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_02_konu"
     },
     {
      "id": "d_ozet",
@@ -304,7 +393,13 @@
         156
        ],
        "kelime": "üç",
-       "yazi": "Okuma süresi"
+       "yazi": "Okuma süresi",
+       "kutu_pc": [
+        336,
+        116,
+        586,
+        138
+       ]
       },
       {
        "kutu": [
@@ -314,9 +409,16 @@
         72
        ],
        "kelime": "kulaklık",
-       "yazi": "Dinle"
+       "yazi": "Dinle",
+       "kutu_pc": [
+        1330,
+        20,
+        1366,
+        54
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_03_konu_ozeti"
     },
     {
      "id": "d_hap",
@@ -338,9 +440,16 @@
         738
        ],
        "kelime": "çevirip",
-       "yazi": "Dokun, çevir"
+       "yazi": "Dokun, çevir",
+       "kutu_pc": [
+        424,
+        136,
+        942,
+        750
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_04_hap_bilgi"
     }
    ]
   },
@@ -368,7 +477,13 @@
         552
        ],
        "kelime": "doğru",
-       "yazi": "Doğru cevap"
+       "yazi": "Doğru cevap",
+       "kutu_pc": [
+        336,
+        420,
+        1062,
+        480
+       ]
       },
       {
        "kutu": [
@@ -378,9 +493,16 @@
         740
        ],
        "kelime": "açıklamasını",
-       "yazi": "Çözüm"
+       "yazi": "Çözüm",
+       "kutu_pc": [
+        336,
+        564,
+        1062,
+        660
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_05_soru"
     },
     {
      "id": "d_deneme",
@@ -402,9 +524,16 @@
         298
        ],
        "kelime": "Süre",
-       "yazi": "Gerçek tempo"
+       "yazi": "Gerçek tempo",
+       "kutu_pc": [
+        460,
+        64,
+        1186,
+        256
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_07_deneme"
     },
     {
      "id": "d_sonuc",
@@ -426,7 +555,13 @@
         302
        ],
        "kelime": "netini",
-       "yazi": "Net"
+       "yazi": "Net",
+       "kutu_pc": [
+        320,
+        64,
+        1046,
+        216
+       ]
       },
       {
        "kutu": [
@@ -436,9 +571,16 @@
         545
        ],
        "kelime": "Ders",
-       "yazi": "Ders ders"
+       "yazi": "Ders ders",
+       "kutu_pc": [
+        318,
+        368,
+        1048,
+        504
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_06_sonuc"
     }
    ]
   },
@@ -466,7 +608,13 @@
         245
        ],
        "kelime": "yanlış",
-       "yazi": "Yanlışlar"
+       "yazi": "Yanlışlar",
+       "kutu_pc": [
+        444,
+        74,
+        804,
+        230
+       ]
       },
       {
        "kutu": [
@@ -476,9 +624,16 @@
         245
        ],
        "kelime": "Tekrar",
-       "yazi": "Tekrar kartları"
+       "yazi": "Tekrar kartları",
+       "kutu_pc": [
+        810,
+        74,
+        1170,
+        230
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_08_defter"
     }
    ]
   },
@@ -506,7 +661,13 @@
         750
        ],
        "kelime": "Podcast",
-       "yazi": "Tek dokunuş"
+       "yazi": "Tek dokunuş",
+       "kutu_pc": [
+        854,
+        610,
+        1010,
+        660
+       ]
       },
       {
        "kutu": [
@@ -516,9 +677,16 @@
         530
        ],
        "kelime": "dört,",
-       "yazi": "Podcastlerim"
+       "yazi": "Podcastlerim",
+       "kutu_pc": [
+        340,
+        250,
+        1026,
+        430
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_30_kutuphane_podcast"
     },
     {
      "id": "d_oynatici",
@@ -541,7 +709,13 @@
         430
        ],
        "kelime": "cümleyi",
-       "yazi": "Okunan cümle"
+       "yazi": "Okunan cümle",
+       "kutu_pc": [
+        156,
+        80,
+        768,
+        426
+       ]
       },
       {
        "kutu": [
@@ -551,7 +725,13 @@
         548
        ],
        "kelime": "Hızı",
-       "yazi": "Hız ve uyku"
+       "yazi": "Hız ve uyku",
+       "kutu_pc": [
+        156,
+        446,
+        666,
+        488
+       ]
       },
       {
        "kutu": [
@@ -561,9 +741,16 @@
         844
        ],
        "kelime": "bölüm",
-       "yazi": "İstediğin yere atla"
+       "yazi": "İstediğin yere atla",
+       "kutu_pc": [
+        792,
+        88,
+        1210,
+        622
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_31_podcast_oynatici"
     },
     {
      "id": "d_podcast_pc",
@@ -598,7 +785,13 @@
         290
        ],
        "kelime": "serini,",
-       "yazi": "Senin istatistiğin"
+       "yazi": "Senin istatistiğin",
+       "kutu_pc": [
+        460,
+        180,
+        1186,
+        286
+       ]
       },
       {
        "kutu": [
@@ -608,9 +801,16 @@
         752
        ],
        "kelime": "rozetler",
-       "yazi": "55 rozet"
+       "yazi": "55 rozet",
+       "kutu_pc": [
+        460,
+        344,
+        1186,
+        816
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_09_profil_rozetler"
     },
     {
      "id": "d_odak",
@@ -632,9 +832,16 @@
         516
        ],
        "kelime": "çalışma",
-       "yazi": "Odak sayacı"
+       "yazi": "Odak sayacı",
+       "kutu_pc": [
+        570,
+        236,
+        828,
+        496
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_13_odak"
     }
    ]
   },
@@ -663,7 +870,13 @@
         274
        ],
        "kelime": "aynı",
-       "yazi": "Kurallar"
+       "yazi": "Kurallar",
+       "kutu_pc": [
+        406,
+        86,
+        992,
+        270
+       ]
       },
       {
        "kutu": [
@@ -673,9 +886,16 @@
         704
        ],
        "kelime": "Koda",
-       "yazi": "Kodla katıl"
+       "yazi": "Kodla katıl",
+       "kutu_pc": [
+        406,
+        526,
+        992,
+        680
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_11_duello"
     }
    ]
   },
@@ -703,7 +923,13 @@
         768
        ],
        "kelime": "kimlik,",
-       "yazi": "Kontrol listesi"
+       "yazi": "Kontrol listesi",
+       "kutu_pc": [
+        390,
+        204,
+        976,
+        752
+       ]
       },
       {
        "kutu": [
@@ -713,9 +939,16 @@
         210
        ],
        "kelime": "halka",
-       "yazi": "Hazırlık"
+       "yazi": "Hazırlık",
+       "kutu_pc": [
+        390,
+        64,
+        976,
+        186
+       ]
       }
-     ]
+     ],
+     "ekran_pc": "pc_12_sinav_gunu"
     }
    ]
   },

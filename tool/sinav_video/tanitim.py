@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Netice Sınav tanıtım videoları.
 
-  python3 tool/sinav_video/tanitim.py kisa   [--sessiz]   30 sn dikey (1080x1920)
-  python3 tool/sinav_video/tanitim.py detay  [--sessiz]   bölüm bölüm yatay (1920x1080)
-  python3 tool/sinav_video/tanitim.py kisa --kare=k_ozet:2.5   tek kare (PNG) deneme
+  python3 tool/sinav_video/tanitim.py kisa|detay [--cihaz=mobil|masaustu] [--sessiz]
+      kisa  = 30 sn tanıtım, detay = bölüm bölüm rehber
+      mobil = dikey 1080x1920, telefon ekranları ('ekran', 'kutu')
+      masaustu = yatay 1920x1080, bilgisayar ekranları ('ekran_pc', 'kutu_pc')
+  python3 tool/sinav_video/tanitim.py kisa --cihaz=masaustu --kare=k_ozet:2.5   tek kare (PNG) deneme
 
 Girdi
   tool/sinav_video/senaryo_<dil>.json     sahneler, anlatım, işaretler
@@ -11,9 +13,9 @@ Girdi
   build/sinav_video/audio/<sahne>.mp3      seslendirme (seslendir.py --sinav); yoksa süre
                                            metin uzunluğundan tahmin edilir (--sessiz)
   build/video/muzik.mp3                    isteğe bağlı fon müziği (konuşmada kısılır)
-Çıktı (build/sinav_video/)
-  kisa:  netice_sinav_30sn_dikey.mp4
-  detay: netice_sinav_tanitim_detayli.mp4, bolumler/netice_sinav_NN_<bölüm>.mp4,
+Çıktı (build/sinav_video/<cihaz>/; yön = dikey | yatay)
+  kisa:  netice_sinav_30sn_<yön>.mp4
+  detay: netice_sinav_tanitim_detayli_<yön>.mp4, bolumler/netice_sinav_NN_<bölüm>_<yön>.mp4,
          youtube_bolum_zamanlari.txt
 """
 import json
@@ -34,9 +36,13 @@ LANG = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--dil=')), 't
 SILENT = '--sessiz' in sys.argv
 KARE = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--kare=')), None)
 SHOTS = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--ekranlar=')), f'{ROOT}/sinav/build/ekranlar')
-OUT = f'{ROOT}/build/sinav_video'
-AUDIO = f'{OUT}/audio'
-VERT = MODE == 'kisa'
+# Cihaz: mobil = dikey 9:16 telefon ekranlarıyla; masaustu = yatay 16:9 bilgisayar ekranlarıyla.
+CIHAZ = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--cihaz=')), 'mobil')
+ROOT_OUT = f'{ROOT}/build/sinav_video'
+AUDIO = f'{ROOT_OUT}/audio'
+OUT = f'{ROOT_OUT}/{CIHAZ}'
+VERT = CIHAZ == 'mobil'
+PC = not VERT
 W, H, FPS = (1080, 1920, 30) if VERT else (1920, 1080, 30)
 LEAD = 0.25 if MODE == 'kisa' else 0.35   # sahne başında sesten önceki boşluk
 TAIL = 0.3 if MODE == 'kisa' else 0.75
@@ -384,9 +390,7 @@ def subtitle(frame, seg, t):
     tur = seg.sc.get('tur')
     # Yatayda telefonlu sahnede alt yazı sol sütunda kalır (telefonun üstüne binmez).
     cx, width, base = W / 2, W - (160 if VERT else 520), (H - 150 if VERT else H - 92)
-    if not VERT and tur == 'ekran':
-        cx, width, base = 560, 860, H - 120
-    elif not VERT and tur == 'pc':
+    if PC and tur in ('ekran', 'pc'):
         base = H - 46
     lines = wrap(d, x, fnt, width)
     lh = (66 if VERT else 48)
@@ -407,8 +411,9 @@ def marks(frame, seg, t, to_frame, second=False):
         if bool(m.get('ekran2')) != second:
             continue
         st = seg.at(m['kelime'])
-        x1, y1 = to_frame(m['kutu'][0], m['kutu'][1])
-        x2, y2 = to_frame(m['kutu'][2], m['kutu'][3])
+        kutu = m['kutu_pc'] if PC else m['kutu']
+        x1, y1 = to_frame(kutu[0], kutu[1])
+        x2, y2 = to_frame(kutu[2], kutu[3])
         ring(frame, (x1, y1, x2, y2), t - st, m.get('yazi'))
 
 
@@ -417,22 +422,35 @@ def swap_time(seg):
     return seg.at(m2[0]['kelime']) - 0.6 if m2 else seg.dur / 2
 
 
+def screen(sc, key='ekran'):
+    """Sahnenin bu cihazdaki ekran görüntüsü (masaüstünde bilgisayar ekranı)."""
+    if PC and sc['tur'] == 'ekran':
+        return sc.get(key + '_pc')
+    return sc.get(key)
+
+
+def device(sc, name, size):
+    return laptop(name, size) if (PC or sc['tur'] == 'pc') else phone(name, size)
+
+
 def draw_phone(frame, seg, t, cx, top, h):
+    """Cihazı (telefon ya da bilgisayar) çizer; h telefonda yükseklik, bilgisayarda genişliktir."""
     sc = seg.sc
     zoom = 1.0 + 0.035 * ease_out(t / seg.dur)
-    if sc.get('ekran2'):
+    e1, e2 = screen(sc), screen(sc, 'ekran2')
+    if e2:
         ts = swap_time(seg)
         k = clamp((t - ts) / 0.5)
         if k < 1:
             f1 = Image.new('RGBA', frame.size, (0, 0, 0, 0))
-            tf = place(f1, phone(sc['ekran'], h), cx, top + 40 * ease_out(k), zoom)
+            tf = place(f1, device(sc, e1, h), cx, top + 40 * ease_out(k), zoom)
             marks(f1, seg, t, tf)
             if k > 0:
                 f1.putalpha(f1.getchannel('A').point(lambda v: round(v * (1 - k))))
             frame.alpha_composite(f1)
         if k > 0:
             f2 = Image.new('RGBA', frame.size, (0, 0, 0, 0))
-            tf = place(f2, phone(sc['ekran2'], h), cx, top + 40 * (1 - ease_out(k)), zoom)
+            tf = place(f2, device(sc, e2, h), cx, top + 40 * (1 - ease_out(k)), zoom)
             marks(f2, seg, t, tf, second=True)
             if k < 1:
                 f2.putalpha(f2.getchannel('A').point(lambda v: round(v * k)))
@@ -440,65 +458,61 @@ def draw_phone(frame, seg, t, cx, top, h):
         return
     # Telefon aşağıdan kayarak gelir.
     rise = 1 - ease_out(t / 0.6)
-    tf = place(frame, phone(sc['ekran'], h), cx, top + 120 * rise, zoom)
+    tf = place(frame, device(sc, e1, h), cx, top + 120 * rise, zoom)
     marks(frame, seg, t, tf)
 
 
 def scene_vertical_screen(frame, seg, t):
     sc = seg.sc
-    # Manşet: iki satır, ikincisi turkuaz.
-    lines = sc.get('manset', '').split('\n')
-    fnt = F('anton', 120)
-    for i, ln in enumerate(lines):
-        k = ease_out((t - 0.08 * i) / 0.5)
-        text(frame, (W / 2, 300 + i * 138 + 40 * (1 - k)), ln, fnt, INK if i == 0 else TEAL2, a=k, anchor='mm')
-    draw_phone(frame, seg, t, W / 2, 560, 1080)
-
-
-def scene_horizontal_screen(frame, seg, t):
-    sc = seg.sc
-    x0, col = 120, 880
-    d = ImageDraw.Draw(frame)
-    ch = seg.chapter
-    if ch:
-        tag = f'BÖLÜM {seg.chapter_no} · {ch["baslik"].upper()}' if seg.chapter_no else ch['baslik'].upper()
+    if sc.get('manset'):
+        # Manşet: iki satır, ikincisi turkuaz.
+        lines = sc['manset'].split('\n')
+        fnt = F('anton', 120)
+        for i, ln in enumerate(lines):
+            k = ease_out((t - 0.08 * i) / 0.5)
+            text(frame, (W / 2, 300 + i * 138 + 40 * (1 - k)), ln, fnt, INK if i == 0 else TEAL2, a=k, anchor='mm')
+        top = 560
+    else:
+        # Bölüm videosu: bölüm etiketi + sahne başlığı.
+        ch = seg.chapter
         k = ease_out(t / 0.4)
-        pill(frame, x0, 190, tag, F('bebas', 40), (45, 212, 191, 40), fg=TEAL2, a=k, pad=(22, 8), anchor='lm')
-    tf = F('xbold', 66)
-    lines = wrap(d, sc.get('baslik', ''), tf, col)
-    y = 250
-    for i, ln in enumerate(lines):
-        k = ease_out((t - 0.1 - 0.06 * i) / 0.5)
-        text(frame, (x0 + 30 * (1 - k), y), ln, tf, INK, a=k)
-        y += 80
-    y += 30
-    items = sc.get('maddeler', [])
-    bf = F('semi', 38)
-    span = max(1.0, seg.voice * 0.7)
-    for i, it in enumerate(items):
-        st = LEAD + 0.3 + span * i / max(1, len(items))
-        k = ease_out((t - st) / 0.45)
-        if k <= 0:
-            continue
-        check(frame, x0 + 22, y + 26, 20, k)
-        bl = wrap(d, it, bf, col - 70)
-        for j, ln in enumerate(bl):
-            text(frame, (x0 + 66 + 24 * (1 - k), y + 4 + j * 50), ln, bf, SUB if j else INK, a=k)
-        y += 50 * len(bl) + 26
-    draw_phone(frame, seg, t, 1440, 40, 900)
+        if ch:
+            tag = f'BÖLÜM {seg.chapter_no} · {ch["baslik"].upper()}' if seg.chapter_no else ch['baslik'].upper()
+            pill(frame, W / 2, 215, tag, F('bebas', 44), (45, 212, 191, 40), fg=TEAL2, a=k, pad=(24, 8))
+        d = ImageDraw.Draw(frame)
+        tf = F('xbold', 64)
+        lines = wrap(d, sc.get('baslik', ''), tf, W - 140)[:2]
+        for i, ln in enumerate(lines):
+            k = ease_out((t - 0.1 - 0.06 * i) / 0.5)
+            text(frame, (W / 2, 300 + i * 78 + 24 * (1 - k)), ln, tf, INK, a=k, anchor='mm')
+        top = 300 + 78 * len(lines) + 10
+    if sc['tur'] == 'pc':
+        draw_phone(frame, seg, t, W / 2, top + 260, 860)
+    else:
+        draw_phone(frame, seg, t, W / 2, top, min(1080, H - 330 - top))
 
 
 def scene_pc(frame, seg, t):
+    """Yatay (masaüstü) sahne: üstte bölüm etiketi ve başlık, ortada bilgisayar ekranı ve işaretler."""
     sc = seg.sc
     ch = seg.chapter
     k = ease_out(t / 0.5)
     if ch and seg.chapter_no:
         pill(frame, W / 2, 70, f'BÖLÜM {seg.chapter_no} · {ch["baslik"].upper()}', F('bebas', 36), (45, 212, 191, 40),
              fg=TEAL2, a=k, pad=(22, 6))
-    text(frame, (W / 2, 140 + 20 * (1 - k)), sc.get('baslik', ''), F('xbold', 58), INK, a=k, anchor='mm')
-    zoom = 1.0 + 0.03 * ease_out(t / seg.dur)
-    rise = 1 - ease_out(t / 0.7)
-    place(frame, laptop(sc['ekran'], 1120), W / 2, 150 + 80 * rise, zoom)
+    if sc.get('manset'):
+        parts = sc['manset'].split('\n')
+        fnt = F('anton', 72)
+        d = ImageDraw.Draw(frame)
+        widths = [d.textlength(x, font=fnt) for x in parts]
+        x = W / 2 - (sum(widths) + 30 * (len(parts) - 1)) / 2
+        for i, (ln, w) in enumerate(zip(parts, widths)):
+            ki = ease_out((t - 0.08 * i) / 0.5)
+            text(frame, (x, 112 + 20 * (1 - ki)), ln, fnt, INK if i == 0 else TEAL2, a=ki, anchor='lm')
+            x += w + 30
+    else:
+        text(frame, (W / 2, 140 + 20 * (1 - k)), sc.get('baslik', ''), F('xbold', 58), INK, a=k, anchor='mm')
+    draw_phone(frame, seg, t, W / 2, 150, 1120)
 
 
 EXAMS = ['KPSS', 'YKS', 'YDS', 'YÖKDİL', 'ALES', 'DGS', 'LGS', 'Ehliyet', 'TUS', 'DUS', 'ÖABT', 'HMGS', 'EKPSS']
@@ -554,7 +568,9 @@ def scene_title(frame, seg, t):
     names = [s.get('baslik') for s in ch['sahneler'] if s.get('baslik')]
     k3 = ease_out((t - 0.7) / 0.5)
     if names:
-        text(frame, (W / 2, H / 2 + 200), ' · '.join(names), F('semi', 34), SUB, a=k3, anchor='mm')
+        d = ImageDraw.Draw(frame)
+        for i, ln in enumerate(wrap(d, ' · '.join(names), F('semi', 34), W - 160)):
+            text(frame, (W / 2, H / 2 + 200 + i * 50), ln, F('semi', 34), SUB, a=k3, anchor='mm')
 
 
 def scene_end(frame, seg, t):
@@ -613,16 +629,15 @@ def chrome(frame, seg, t, gstart, total):
 def render_frame(seg, t, gstart, total):
     frame = BG.copy()
     tur = 'bolum' if seg.title_card else seg.sc['tur']
-    if tur == 'ekran':
-        (scene_vertical_screen if VERT else scene_horizontal_screen)(frame, seg, t)
+    if tur in ('ekran', 'pc'):
+        (scene_vertical_screen if VERT else scene_pc)(frame, seg, t)
     elif tur == 'kapak':
         scene_cover(frame, seg, t)
     elif tur == 'kapanis':
         scene_end(frame, seg, t)
     elif tur == 'bolum':
         scene_title(frame, seg, t)
-    if tur != 'pc':
-        subtitle(frame, seg, t)
+    subtitle(frame, seg, t)
     # Sahne geçişi: içerik zeminden belirir ve kaybolur.
     a = clamp(t / FADE_IN) * clamp((seg.dur - t) / FADE_OUT)
     if a < 1:
@@ -631,27 +646,14 @@ def render_frame(seg, t, gstart, total):
     return frame.convert('RGB')
 
 
-def render_pc_frame(seg, t, gstart, total):
-    frame = BG.copy()
-    scene_pc(frame, seg, t)
-    subtitle(frame, seg, t)
-    a = clamp(t / FADE_IN) * clamp((seg.dur - t) / FADE_OUT)
-    if a < 1:
-        frame = Image.blend(BG, frame, a)
-    chrome(frame, seg, t, gstart, total)
-    return frame.convert('RGB')
-
-
 def frame_at(seg, t, gstart, total):
-    if not seg.title_card and seg.sc['tur'] == 'pc':
-        return render_pc_frame(seg, t, gstart, total)
     return render_frame(seg, t, gstart, total)
 
 
 # ---------------------------------------------------------------- akış
 def build_segments(data):
     segs = []
-    if VERT:
+    if MODE == 'kisa':
         for i, sc in enumerate(data['kisa']):
             segs.append(Seg(sc, i))
         return segs, []
@@ -754,25 +756,27 @@ def main():
         print(p)
         return
     tmp = f'{OUT}/parca_{MODE}'
+    os.makedirs(OUT, exist_ok=True)
     shutil.rmtree(tmp, ignore_errors=True)
     os.makedirs(tmp, exist_ok=True)
     jobs = [(s, starts[i], total, f'{tmp}/{i:03d}.mp4') for i, s in enumerate(segs)]
     with Pool(max(1, (os.cpu_count() or 2)), initializer=init_worker) as pool:
         parts = pool.map(render_segment, jobs, chunksize=1)
     music = f'{ROOT}/build/video/muzik.mp3'
-    if VERT:
-        out = f'{OUT}/netice_sinav_30sn_dikey.mp4'
+    yon = 'dikey' if VERT else 'yatay'
+    if MODE == 'kisa':
+        out = f'{OUT}/netice_sinav_30sn_{yon}.mp4'
         concat(parts, out, music)
         print(out, round(duration(out), 1), 'sn')
     else:
-        out = f'{OUT}/netice_sinav_tanitim_detayli.mp4'
+        out = f'{OUT}/netice_sinav_tanitim_detayli_{yon}.mp4'
         concat(parts, out, music)
         print(out, round(duration(out), 1), 'sn')
         os.makedirs(f'{OUT}/bolumler', exist_ok=True)
         lines = []
         for ci, ch, a, b in chapters:
             lines.append(f'{fmt(starts[a])} {ch["baslik"]}')
-            co = f'{OUT}/bolumler/netice_sinav_{ci:02d}_{ch["id"]}.mp4'
+            co = f'{OUT}/bolumler/netice_sinav_{ci:02d}_{ch["id"]}_{yon}.mp4'
             concat(parts[a:b], co, music)
             print(co, round(duration(co), 1), 'sn')
         with open(f'{OUT}/youtube_bolum_zamanlari.txt', 'w', encoding='utf-8') as f:

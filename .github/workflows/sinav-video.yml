@@ -1,9 +1,10 @@
 name: Netice Sınav tanıtım videoları
 
-# 30 sn dikey tanıtım videosu ve bölüm bölüm detaylı video (tool/sinav_video/tanitim.py).
+# 30 sn tanıtım ve bölüm bölüm detaylı video, mobil (dikey, telefon ekranları) ve masaüstü
+# (yatay, bilgisayar ekranları) için ayrı ayrı (tool/sinav_video/tanitim.py).
 # Ekranlar uygulamanın gerçek görüntüleri (sinav/tool/ekranlar_test.dart), seslendirme
 # ElevenLabs (tool/video/seslendir.py --sinav, önbellek 'sinav-sesleri' sürümü).
-# Çıktı: iş çıktısı + 'sinav-tanitim' sürümü.
+# Çıktı: iş çıktısı + 'sinav-tanitim' sürümü; web sitesi (/sinav) için 720p kopyalar 'site-sinav' sürümüne.
 on:
   workflow_dispatch:
     inputs:
@@ -57,16 +58,38 @@ jobs:
       - name: Videolar
         run: |
           tur="${{ inputs.tur || 'hepsi' }}"
-          if [ "$tur" != "detay" ]; then python3 tool/sinav_video/tanitim.py kisa; fi
-          if [ "$tur" != "kisa" ]; then python3 tool/sinav_video/tanitim.py detay; fi
-          ls -la build/sinav_video build/sinav_video/bolumler || true
+          for c in mobil masaustu; do
+            if [ "$tur" != "detay" ]; then python3 tool/sinav_video/tanitim.py kisa --cihaz=$c; fi
+            if [ "$tur" != "kisa" ]; then python3 tool/sinav_video/tanitim.py detay --cihaz=$c; fi
+          done
+          ls -la build/sinav_video/*/ build/sinav_video/*/bolumler || true
+      - name: Web sitesi kopyaları (720p)
+        run: |
+          mkdir -p build/sinav_site
+          for c in mobil masaustu; do
+            if [ $c = mobil ]; then yon=dikey; sc=720:1280; else yon=yatay; sc=1280:720; fi
+            d=build/sinav_video/$c
+            kopya() {
+              [ -f "$1" ] || return 0
+              ffmpeg -v error -y -i "$1" -vf scale=$sc -c:v libx264 -preset slow -crf 27 -pix_fmt yuv420p \
+                -c:a aac -b:a 96k -movflags +faststart "build/sinav_site/sinav_${yon}_$2.mp4"
+              ffmpeg -v error -y -ss 3 -i "$1" -frames:v 1 -vf scale=$sc -q:v 4 "build/sinav_site/sinav_${yon}_$2.jpg"
+            }
+            kopya $d/netice_sinav_30sn_$yon.mp4 tanitim
+            for f in $d/bolumler/netice_sinav_*_$yon.mp4; do
+              [ -e "$f" ] || continue
+              ad=$(basename "$f" _$yon.mp4); ad=${ad#netice_sinav_}
+              kopya "$f" "$ad"
+            done
+          done
+          ls -la build/sinav_site
       - uses: actions/upload-artifact@v5
         with:
           name: netice-sinav-tanitim
           path: |
-            build/sinav_video/*.mp4
-            build/sinav_video/*.txt
-            build/sinav_video/bolumler/*.mp4
+            build/sinav_video/*/*.mp4
+            build/sinav_video/*/*.txt
+            build/sinav_video/*/bolumler/*.mp4
           compression-level: 0
       - name: Sürüme yükle
         env:
@@ -74,8 +97,16 @@ jobs:
         run: |
           gh release view sinav-tanitim >/dev/null 2>&1 || \
             gh release create sinav-tanitim --title "Netice Sınav tanıtım videoları" \
-              --notes "30 sn dikey tanıtım ve bölüm bölüm detaylı video (tool/sinav_video)." --prerelease --target "${{ github.sha }}"
-          gh release upload sinav-tanitim build/sinav_video/*.mp4 build/sinav_video/*.txt --clobber 2>/dev/null || true
-          if ls build/sinav_video/bolumler/*.mp4 >/dev/null 2>&1; then
-            gh release upload sinav-tanitim build/sinav_video/bolumler/*.mp4 --clobber
-          fi
+              --notes "30 sn tanıtım ve bölüm bölüm detaylı video, mobil (dikey) ve masaüstü (yatay) (tool/sinav_video)." --prerelease --target "${{ github.sha }}"
+          for c in mobil masaustu; do
+            ls build/sinav_video/$c/*.mp4 >/dev/null 2>&1 && gh release upload sinav-tanitim build/sinav_video/$c/*.mp4 --clobber
+            [ -f build/sinav_video/$c/youtube_bolum_zamanlari.txt ] && cp build/sinav_video/$c/youtube_bolum_zamanlari.txt build/youtube_bolum_zamanlari_$c.txt && \
+              gh release upload sinav-tanitim build/youtube_bolum_zamanlari_$c.txt --clobber
+            if ls build/sinav_video/$c/bolumler/*.mp4 >/dev/null 2>&1; then
+              gh release upload sinav-tanitim build/sinav_video/$c/bolumler/*.mp4 --clobber
+            fi
+          done
+          gh release view site-sinav >/dev/null 2>&1 || \
+            gh release create site-sinav --title "Netice Sınav site videoları" \
+              --notes "neticeoptik.com/sinav video bölümü için 720p kopyalar (web-sitesi.yml indirir)." --prerelease --target "${{ github.sha }}"
+          gh release upload site-sinav build/sinav_site/* --clobber

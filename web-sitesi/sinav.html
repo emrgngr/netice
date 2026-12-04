@@ -23,6 +23,16 @@
 .sinav-sayfa .teller { display: flex; gap: 18px; justify-content: center; }
 .sinav-sayfa .teller .tel { width: min(46%, 260px); border-radius: 26px; overflow: hidden; border: 6px solid #151C30; box-shadow: var(--shadow); }
 .sinav-sayfa .teller .tel img { display: block; width: 100%; height: auto; }
+.sinav-sayfa .sv-sekmeler { margin: 18px 0 20px; }
+.sinav-sayfa .sv-sekme { border: 0; cursor: pointer; font: inherit; font-weight: 600; color: inherit; }
+.sinav-sayfa .sv-sekme.secili { background: #05875F; color: #fff; }
+.sinav-sayfa .sv-no { display: inline-block; min-width: 22px; height: 22px; line-height: 22px; border-radius: 999px; background: rgba(5,135,95,.16); text-align: center; margin-right: 8px; font-size: .82rem; }
+.sinav-sayfa .sv-sekme.secili .sv-no { background: rgba(255,255,255,.22); color: #fff; }
+.sinav-sayfa .sv-cerceve { border-radius: 18px; overflow: hidden; background: #08102A; box-shadow: var(--shadow); aspect-ratio: 16 / 9; margin: 0 auto; max-width: 1100px; }
+.sinav-sayfa .sv-cerceve.dikey { aspect-ratio: 9 / 16; max-width: 400px; }
+.sinav-sayfa .sv-cerceve video { display: block; width: 100%; height: 100%; object-fit: contain; background: #08102A; }
+.sinav-sayfa .sv-not { text-align: center; margin-top: 12px; }
+.sinav-sayfa .sv-yon { background: none; border: 0; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; }
 .duello-kod { font-family: var(--mono); font-size: clamp(28px, 7vw, 44px); font-weight: 600; letter-spacing: .08em; padding: 18px 22px; border-radius: var(--radius); background: var(--surface); border: 2px dashed var(--mint); text-align: center; word-break: break-all; }
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,6 +68,7 @@
         <p class="lead">Netice Sınav; konu özetleri, hap bilgi kartları, sorular ve denemelerle sınava hazırlandığın uygulama. Yanlışların kendiliğinden tekrar listene düşer; sınav geri sayımı ve günlük 5 dakikalık paket seni her gün çalıştırır.</p>
         <div class="row">
           <a class="btn primary" href="#indir">Çıkınca haber ver</a>
+          <a class="btn ghost" href="#videolar">Videoları izle</a>
           <a class="btn ghost" href="#ozellikler">Neler var?</a>
         </div>
         <div class="trust"><span>Kayıt gerekmez</span><span>İnternetsiz çalışır</span><span>Verilerin cihazında</span><span>Gündüz ve gece görünümü</span></div>
@@ -66,6 +77,19 @@
         <div class="laptop"><img src="img/sinav/pc_ana.jpg" alt="Netice Sınav bilgisayar sürümü: sınav geri sayımı, hedef halkası ve günlük paket" width="1600" height="960"></div>
         <div class="phone-float"><img src="img/sinav/tel_ana_gece.jpg" alt="Telefonda Netice Sınav ana sayfası, gece görünümü" width="560" height="1212"></div>
       </div>
+    </div>
+  </section>
+
+  <section class="band" id="videolar">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Videolar</span>
+        <h2>Netice Sınav'ı bölüm bölüm izle</h2>
+        <p class="lead">Telefonda dikey, bilgisayarda yatay sürüm açılır: telefon videolarında uygulamanın telefon ekranlarını, bilgisayar videolarında bilgisayar ekranlarını görürsün.</p>
+      </div>
+      <div class="chips sv-sekmeler" role="group" aria-label="Video bölümleri"><button type="button" class="chip sv-sekme secili" data-video="tanitim" aria-pressed="true">30 sn tanıtım</button><button type="button" class="chip sv-sekme" data-video="00_giris" aria-pressed="false"><span class="sv-no">1</span>Netice Sınav nedir?</button><button type="button" class="chip sv-sekme" data-video="01_baslarken" aria-pressed="false"><span class="sv-no">2</span>Başlarken ve ana sayfa</button><button type="button" class="chip sv-sekme" data-video="02_calis" aria-pressed="false"><span class="sv-no">3</span>Konu özetleri ve hap bilgiler</button><button type="button" class="chip sv-sekme" data-video="03_soru" aria-pressed="false"><span class="sv-no">4</span>Soru çözme ve denemeler</button><button type="button" class="chip sv-sekme" data-video="04_defter" aria-pressed="false"><span class="sv-no">5</span>Yanlış defteri ve tekrar</button><button type="button" class="chip sv-sekme" data-video="05_podcast" aria-pressed="false"><span class="sv-no">6</span>Kütüphane ve podcast</button><button type="button" class="chip sv-sekme" data-video="06_motivasyon" aria-pressed="false"><span class="sv-no">7</span>Rozetler ve odak modu</button><button type="button" class="chip sv-sekme" data-video="07_duello" aria-pressed="false"><span class="sv-no">8</span>Arkadaşınla düello</button><button type="button" class="chip sv-sekme" data-video="08_sinav_gunu" aria-pressed="false"><span class="sv-no">9</span>Sınav günü</button></div>
+      <div class="sv-cerceve" id="sv-cerceve"><video id="sv-video" controls playsinline preload="none"></video></div>
+      <p class="muted sv-not"><button type="button" class="sv-yon" id="sv-yon">Yatay (bilgisayar) sürümü aç</button><span id="sv-yon-diger" hidden>Dikey (telefon) sürümü aç</span></p>
     </div>
   </section>
 
@@ -197,5 +221,35 @@
   <div class="wrap f-alt"><span>© 2026 Netice</span></div>
 </footer>
 <script src="site.js"></script>
+<script>
+(function () {
+  // Telefonda (dar ya da dikey ekran) dikey video, bilgisayarda yatay video. Dosyalar: video/sinav/<dikey|yatay>/<ad>.mp4
+  var v = document.getElementById('sv-video'), kutu = document.getElementById('sv-cerceve'), yonBtn = document.getElementById('sv-yon');
+  if (!v) return;
+  var sekmeler = Array.prototype.slice.call(document.querySelectorAll('.sv-sekme'));
+  var yon = window.matchMedia('(max-width: 760px), (orientation: portrait)').matches ? 'dikey' : 'yatay';
+  var ad = 'tanitim';
+  var metin = { dikey: yonBtn.textContent, yatay: document.getElementById('sv-yon-diger').textContent };
+  function yukle(oynat) {
+    kutu.classList.toggle('dikey', yon === 'dikey');
+    yonBtn.textContent = yon === 'dikey' ? metin.dikey : metin.yatay;
+    var yol = 'video/sinav/' + yon + '/' + ad;
+    v.poster = yol + '.jpg';
+    v.src = yol + '.mp4';
+    if (oynat) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  }
+  sekmeler.forEach(function (b) {
+    b.addEventListener('click', function () {
+      sekmeler.forEach(function (x) { x.classList.remove('secili'); x.setAttribute('aria-pressed', 'false'); });
+      b.classList.add('secili'); b.setAttribute('aria-pressed', 'true');
+      ad = b.getAttribute('data-video');
+      yukle(true);
+    });
+  });
+  yonBtn.addEventListener('click', function () { yon = yon === 'dikey' ? 'yatay' : 'dikey'; yukle(true); });
+  v.addEventListener('error', function () { if (ad === 'tanitim') document.getElementById('videolar').hidden = true; });
+  yukle(false);
+})();
+</script>
 </body>
 </html>
