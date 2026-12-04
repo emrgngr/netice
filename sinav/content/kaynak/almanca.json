@@ -1,0 +1,517 @@
+{
+ "id": "almanca",
+ "name": "Almanca",
+ "color": "0xFFB45309",
+ "topics": [
+  {
+   "id": "de_kasus",
+   "title": "Artikel, haller ve edatlar",
+   "minutes": 6,
+   "summary": [
+    [
+     "Dört hal (Kasus)",
+     "Nominativ (özne: der/die/das), Akkusativ (nesne: den/die/das), Dativ (-e hali: dem/der/dem, çoğulda den + -n), Genitiv (-in hali: des/der/des; eril ve nötr isim -s/-es alır)."
+    ],
+    [
+     "Edatların istediği hal",
+     "Hep Akkusativ: durch, für, gegen, ohne, um. Hep Dativ: aus, bei, mit, nach, seit, von, zu, gegenüber. Genitiv: trotz, wegen, während, statt, innerhalb."
+    ],
+    [
+     "İki yönlü edatlar",
+     "an, auf, hinter, in, neben, über, unter, vor, zwischen: 'Wohin?' (hareket, yön) → Akkusativ; 'Wo?' (durum, yer) → Dativ. Er legt das Buch auf den Tisch / Das Buch liegt auf dem Tisch."
+    ],
+    [
+     "Sıfat çekimi",
+     "Belirli artikelden sonra çoğunlukla -e/-en (der neue Wagen, den neuen Wagen); belirsiz artikelde sıfat cinsiyeti gösterir (ein neuer Wagen, ein neues Auto). Akkusativ eril her zaman -en: einen neuen Wagen."
+    ]
+   ],
+   "mustKnow": [
+    "helfen, danken, gefallen, gehören fiilleri Dativ ister.",
+    "Şehir ve ülke adına gidiş: nach Berlin; kişiye ya da yere: zum Arzt, zur Schule.",
+    "Wechselpräpositionen: wohin → Akk, wo → Dat.",
+    "Dativ çoğulda isim -n alır: mit den Kindern."
+   ],
+   "haps": [
+    {
+     "f": "Hep Akkusativ isteyen edatlar?",
+     "b": "durch, für, gegen, ohne, um (kısaca: DOGFU).",
+     "hot": true
+    },
+    {
+     "f": "Hep Dativ isteyen edatlar?",
+     "b": "aus, bei, mit, nach, seit, von, zu.",
+     "hot": true
+    },
+    {
+     "f": "trotz / wegen hangi hali ister?",
+     "b": "Genitiv: trotz des Regens, wegen des Streiks."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ich helfe ---- alten Mann beim Einsteigen.",
+     "o": [
+      "dem",
+      "den",
+      "der",
+      "des",
+      "das"
+     ],
+     "a": 0,
+     "e": "helfen Dativ ister; Mann eril → dem alten Mann.",
+     "l": 1
+    },
+    {
+     "q": "Wir fahren morgen ---- Berlin.",
+     "o": [
+      "nach",
+      "zu",
+      "in",
+      "bei",
+      "an"
+     ],
+     "a": 0,
+     "e": "Artikelsiz şehir ve ülke adlarına gidişte 'nach' kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Trotz ---- schlechten Wetters fand das Konzert statt.",
+     "o": [
+      "des",
+      "dem",
+      "den",
+      "die",
+      "der"
+     ],
+     "a": 0,
+     "e": "trotz Genitiv ister; Wetter nötr → des schlechten Wetters."
+    },
+    {
+     "q": "Er legt das Buch auf ---- Tisch.",
+     "o": [
+      "den",
+      "dem",
+      "der",
+      "des",
+      "die"
+     ],
+     "a": 0,
+     "e": "legen hareket bildirir (Wohin?) → Akkusativ: auf den Tisch."
+    },
+    {
+     "q": "Das Buch liegt auf ---- Tisch.",
+     "o": [
+      "dem",
+      "den",
+      "der",
+      "des",
+      "die"
+     ],
+     "a": 0,
+     "e": "liegen durum bildirir (Wo?) → Dativ: auf dem Tisch."
+    },
+    {
+     "q": "Ich habe einen ---- Wagen gekauft.",
+     "o": [
+      "neuen",
+      "neue",
+      "neuer",
+      "neues",
+      "neuem"
+     ],
+     "a": 0,
+     "e": "Akkusativ eril, belirsiz artikel: einen neuen Wagen."
+    },
+    {
+     "q": "Das ist das Auto ---- Lehrerin.",
+     "o": [
+      "der",
+      "die",
+      "den",
+      "dem",
+      "des"
+     ],
+     "a": 0,
+     "e": "Sahiplik Genitiv; Lehrerin dişil → der Lehrerin."
+    },
+    {
+     "q": "Sie wartet schon seit ---- Stunde auf den Bus.",
+     "o": [
+      "einer",
+      "eine",
+      "einen",
+      "eines",
+      "ein"
+     ],
+     "a": 0,
+     "e": "seit Dativ ister; Stunde dişil → seit einer Stunde."
+    },
+    {
+     "q": "Ohne ---- Hilfe hätte ich es nicht geschafft.",
+     "o": [
+      "deine",
+      "deiner",
+      "deinem",
+      "deinen",
+      "dein"
+     ],
+     "a": 0,
+     "e": "ohne Akkusativ ister; Hilfe dişil → ohne deine Hilfe."
+    },
+    {
+     "q": "Mit ---- Kindern spielt der Vater im Garten.",
+     "o": [
+      "den",
+      "die",
+      "der",
+      "dem",
+      "des"
+     ],
+     "a": 0,
+     "e": "mit Dativ ister; Dativ çoğul → mit den Kindern.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "de_verben",
+   "title": "Fiiller: zamanlar, edilgen, kip",
+   "minutes": 6,
+   "summary": [
+    [
+     "Perfekt ve Präteritum",
+     "Konuşmada geçmiş çoğunlukla Perfekt: haben/sein + Partizip II. Hareket ve durum değişikliği fiilleri (gehen, fahren, kommen, abfahren, sterben) 'sein' ile kurulur."
+    ],
+    [
+     "Plusquamperfekt",
+     "Geçmişteki bir olaydan daha önce olanı anlatır: hatte/war + Partizip II. 'nachdem' çoğunlukla bu zamanla gelir."
+    ],
+    [
+     "Passiv",
+     "werden + Partizip II: Das Haus wird gebaut. Geçmiş: wurde gebaut. Kip fiiliyle: muss gemacht werden."
+    ],
+    [
+     "Konjunktiv II ve I",
+     "Gerçek dışı dilek ve şart: hätte, wäre, würde + mastar (Wenn ich Zeit hätte, würde ich reisen). Dolaylı anlatımda Konjunktiv I: Er sagte, er sei krank."
+    ]
+   ],
+   "mustKnow": [
+    "dürfen = izinli olmak; nicht dürfen = yasak.",
+    "müssen = zorunluluk; nicht müssen = gerek yok.",
+    "Edatlı fiiller: sich freuen auf (gelecek), sich freuen über (olmuş), warten auf, denken an.",
+    "Yan cümlede çekimli fiil sona gider."
+   ],
+   "haps": [
+    {
+     "f": "gehen, fahren, kommen Perfekt'te hangi yardımcı fiili alır?",
+     "b": "sein: ich bin gegangen.",
+     "hot": true
+    },
+    {
+     "f": "Edilgen (Passiv) nasıl kurulur?",
+     "b": "werden + Partizip II (geçmişte: wurde).",
+     "hot": true
+    },
+    {
+     "f": "sich freuen auf / über farkı?",
+     "b": "auf: beklenen gelecek; über: olmuş, sahip olunan şey."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Gestern ---- ich ins Kino gegangen.",
+     "o": [
+      "bin",
+      "habe",
+      "war",
+      "hatte",
+      "wurde"
+     ],
+     "a": 0,
+     "e": "gehen hareket fiilidir; Perfekt 'sein' ile: ich bin gegangen.",
+     "l": 1
+    },
+    {
+     "q": "Als ich ankam, ---- der Zug schon abgefahren.",
+     "o": [
+      "war",
+      "hatte",
+      "ist",
+      "hat",
+      "wurde"
+     ],
+     "a": 0,
+     "e": "Geçmişten daha önce: Plusquamperfekt; abfahren 'sein' alır → war abgefahren."
+    },
+    {
+     "q": "Das Haus ---- im Jahr 1900 gebaut.",
+     "o": [
+      "wurde",
+      "hat",
+      "wird",
+      "worden",
+      "hatte"
+     ],
+     "a": 0,
+     "e": "Geçmiş zamanda edilgen: wurde + Partizip II."
+    },
+    {
+     "q": "Wenn ich mehr Zeit ----, würde ich eine neue Sprache lernen.",
+     "o": [
+      "hätte",
+      "habe",
+      "hatte",
+      "haben",
+      "hat"
+     ],
+     "a": 0,
+     "e": "Gerçek dışı şart: Konjunktiv II → hätte."
+    },
+    {
+     "q": "Hier ---- man nicht rauchen. Es ist verboten.",
+     "o": [
+      "darf",
+      "muss",
+      "will",
+      "möchte",
+      "mag"
+     ],
+     "a": 0,
+     "e": "Yasak 'nicht dürfen' ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "Die Briefe müssen heute noch ---- werden.",
+     "o": [
+      "geschickt",
+      "schicken",
+      "schickt",
+      "geschickten",
+      "schickend"
+     ],
+     "a": 0,
+     "e": "Kip fiilli edilgen: müssen + Partizip II + werden."
+    },
+    {
+     "q": "Er sagte, er ---- krank.",
+     "o": [
+      "sei",
+      "seien",
+      "seid",
+      "sein",
+      "gewesen"
+     ],
+     "a": 0,
+     "e": "Dolaylı anlatımda Konjunktiv I: er sei."
+    },
+    {
+     "q": "Sie hat das Fenster ----, weil es kalt war.",
+     "o": [
+      "geschlossen",
+      "geschliessen",
+      "schließen",
+      "schloss",
+      "geschlosst"
+     ],
+     "a": 0,
+     "e": "schließen düzensizdir: Partizip II 'geschlossen'.",
+     "l": 1
+    },
+    {
+     "q": "Nachdem er gegessen ----, ging er spazieren.",
+     "o": [
+      "hatte",
+      "hat",
+      "war",
+      "ist",
+      "habe"
+     ],
+     "a": 0,
+     "e": "nachdem + Plusquamperfekt; essen 'haben' alır → hatte gegessen."
+    },
+    {
+     "q": "Ich freue mich schon ---- das nächste Wochenende.",
+     "o": [
+      "auf",
+      "über",
+      "an",
+      "für",
+      "mit"
+     ],
+     "a": 0,
+     "e": "Gelecekte beklenen şey için 'sich freuen auf'."
+    }
+   ]
+  },
+  {
+   "id": "de_satz",
+   "title": "Bağlaçlar, yan cümle, kelime ve çeviri",
+   "minutes": 6,
+   "summary": [
+    [
+     "Yan cümle bağlaçları",
+     "weil (çünkü), obwohl (-e rağmen), damit (-sın diye), dass (-dığını), ob (-ıp -madığını), als (geçmişte bir kez -dığında), wenn (her -dığında / -ırsa). Çekimli fiil sona gider."
+    ],
+    [
+     "Bağlaç zarfları",
+     "deshalb/deswegen (bu yüzden), trotzdem (yine de), dann (sonra): kendinden sonra fiil gelir (Er war müde, trotzdem arbeitete er)."
+    ],
+    [
+     "İlgi zamirleri",
+     "der/die/das, Dativ'de dem/der/dem, çoğul Dativ denen, Genitiv dessen/deren. Hal, ilgi cümlesindeki görevine göre seçilir."
+    ],
+    [
+     "Okuma ve çeviri",
+     "YDS'de anlamca en yakın Türkçe cümle aranır: önce bağlacı (obwohl, weil, damit) ve zamanı belirle, sonra olumsuzluk ve karşılaştırmaya bak."
+    ]
+   ],
+   "mustKnow": [
+    "als: geçmişte tek olay; wenn: tekrar eden ya da şart.",
+    "ob: dolaylı soru (Ich weiß nicht, ob...).",
+    "trotzdem / deshalb'tan sonra özne-fiil yer değiştirir.",
+    "Çeviride bağlacın anlamı cevabı belirler."
+   ],
+   "haps": [
+    {
+     "f": "weil ile denn farkı?",
+     "b": "İkisi de 'çünkü'; weil yan cümle (fiil sonda), denn ana cümle (fiil ikinci).",
+     "hot": true
+    },
+    {
+     "f": "als / wenn farkı?",
+     "b": "als: geçmişte bir kez; wenn: her seferinde ya da şart."
+    },
+    {
+     "f": "obwohl ile trotzdem farkı?",
+     "b": "obwohl yan cümle bağlacı; trotzdem ana cümlede zarf (fiil hemen ardından)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ich bleibe zu Hause, ---- ich krank bin.",
+     "o": [
+      "weil",
+      "obwohl",
+      "damit",
+      "trotzdem",
+      "deshalb"
+     ],
+     "a": 0,
+     "e": "Neden bildirir: weil (çünkü).",
+     "l": 1
+    },
+    {
+     "q": "---- es regnet, gehen wir spazieren.",
+     "o": [
+      "Obwohl",
+      "Weil",
+      "Damit",
+      "Deshalb",
+      "Denn"
+     ],
+     "a": 0,
+     "e": "Yağmura rağmen yürüyüş: zıtlık bağlacı obwohl."
+    },
+    {
+     "q": "Er spart Geld, ---- er sich ein Auto kaufen kann.",
+     "o": [
+      "damit",
+      "weil",
+      "obwohl",
+      "ob",
+      "als"
+     ],
+     "a": 0,
+     "e": "Amaç bildirir: damit (-sın diye)."
+    },
+    {
+     "q": "Ich weiß nicht, ---- er morgen kommt.",
+     "o": [
+      "ob",
+      "dass",
+      "wenn",
+      "als",
+      "weil"
+     ],
+     "a": 0,
+     "e": "Dolaylı evet-hayır sorusu: ob (-ıp -mayacağını)."
+    },
+    {
+     "q": "---- ich ein Kind war, wohnten wir in Hamburg.",
+     "o": [
+      "Als",
+      "Wenn",
+      "Wann",
+      "Ob",
+      "Seit"
+     ],
+     "a": 0,
+     "e": "Geçmişte tek bir dönem: als."
+    },
+    {
+     "q": "Das ist der Mann, ---- ich gestern geholfen habe.",
+     "o": [
+      "dem",
+      "den",
+      "der",
+      "dessen",
+      "die"
+     ],
+     "a": 0,
+     "e": "helfen Dativ ister; eril ilgi zamiri Dativ → dem."
+    },
+    {
+     "q": "Er war müde; ---- arbeitete er weiter.",
+     "o": [
+      "trotzdem",
+      "deshalb",
+      "weil",
+      "obwohl",
+      "damit"
+     ],
+     "a": 0,
+     "e": "Yorgun olmasına rağmen devam etti: trotzdem (ardından fiil)."
+    },
+    {
+     "q": "Das Gegenteil von „billig“ ist ----.",
+     "o": [
+      "teuer",
+      "günstig",
+      "preiswert",
+      "kostenlos",
+      "arm"
+     ],
+     "a": 0,
+     "e": "billig = ucuz; zıttı teuer = pahalı. günstig ve preiswert eş anlamlıdır.",
+     "l": 1
+    },
+    {
+     "q": "„Die Ursache“ kelimesinin Türkçesi hangisidir?",
+     "o": [
+      "neden",
+      "sonuç",
+      "çözüm",
+      "deney",
+      "amaç"
+     ],
+     "a": 0,
+     "e": "die Ursache = neden, sebep. Sonuç: die Folge / das Ergebnis.",
+     "l": 1
+    },
+    {
+     "q": "„Obwohl die Forschung viel Geld kostete, brachte sie keine Ergebnisse.“ cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Araştırma çok paraya mal olmasına rağmen sonuç getirmedi.",
+      "Araştırma çok paraya mal olduğu için sonuç getirmedi.",
+      "Araştırma sonuç getirmediği için çok paraya mal oldu.",
+      "Araştırma çok paraya mal olsaydı sonuç getirirdi.",
+      "Araştırma az paraya mal olmasına rağmen sonuç getirdi."
+     ],
+     "a": 0,
+     "e": "obwohl = -e rağmen; keine Ergebnisse = sonuç yok.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

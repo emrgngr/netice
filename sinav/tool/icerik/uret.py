@@ -29,7 +29,7 @@ SRC = os.path.join(ROOT, 'content', 'kaynak')
 OUT = os.path.join(ROOT, 'lib', 'content')
 
 # Derslerin uygulamadaki sırası (listede olmayanlar sona, ada göre).
-ORDER = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'grammar', 'vocabulary', 'reading']
+ORDER = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'grammar', 'vocabulary', 'reading', 'almanca', 'fransizca', 'arapca', 'rusca']
 
 
 def s(x):

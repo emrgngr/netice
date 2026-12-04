@@ -1,7 +1,7 @@
 import '../content/all.g.dart';
 import 'models.dart';
 
-/// Sınav kataloğu ve ilk sürümle gelen içerik (KPSS GY-GK + YDS İngilizce).
+/// Sınav kataloğu ve içerik (KPSS GY-GK, YDS/YÖKDİL/YDT: İngilizce, Almanca, Fransızca, Arapça, Rusça).
 ///
 /// Sorular Netice Sınav için özgün yazılmıştır; ÖSYM/MEB soruları kopyalanmaz.
 /// Diğer sınavların içeriği sonraki paketlerle gelir; sınav listesinde
@@ -15,6 +15,36 @@ class Content {
     Exam(id: 'kpss_ortaogretim', name: 'KPSS GY-GK (Ortaöğretim)', group: 'Kamu', detail: 'Genel Yetenek + Genel Kültür', questionCount: 120, minutes: 130, usualMonth: 10, subjectIds: _kpss),
     Exam(id: 'yds', name: 'YDS İngilizce', group: 'Dil', detail: 'Dil bilgisi, kelime, okuma', questionCount: 80, minutes: 180, usualMonth: 4, subjectIds: _yds),
     Exam(id: 'yokdil', name: 'YÖKDİL İngilizce', group: 'Dil', detail: 'Fen, sağlık, sosyal alanları', questionCount: 80, minutes: 180, usualMonth: 3, subjectIds: _yds),
+    Exam(id: 'yds_almanca', name: 'YDS Almanca', group: 'Dil', detail: 'Dil bilgisi, kelime, okuma, çeviri', questionCount: 80, minutes: 180, usualMonth: 4, subjectIds: ['almanca']),
+    Exam(id: 'yds_fransizca', name: 'YDS Fransızca', group: 'Dil', detail: 'Dil bilgisi, kelime, okuma, çeviri', questionCount: 80, minutes: 180, usualMonth: 4, subjectIds: ['fransizca']),
+    Exam(id: 'yds_arapca', name: 'YDS Arapça', group: 'Dil', detail: 'Dil bilgisi, kelime, okuma, çeviri', questionCount: 80, minutes: 180, usualMonth: 4, subjectIds: ['arapca']),
+    Exam(id: 'yds_rusca', name: 'YDS Rusça', group: 'Dil', detail: 'Dil bilgisi, kelime, okuma, çeviri', questionCount: 80, minutes: 180, usualMonth: 4, subjectIds: ['rusca']),
+    Exam(id: 'yokdil_almanca', name: 'YÖKDİL Almanca', group: 'Dil', detail: 'Fen, sağlık, sosyal alanları', questionCount: 80, minutes: 180, usualMonth: 3, subjectIds: ['almanca']),
+    Exam(id: 'yokdil_fransizca', name: 'YÖKDİL Fransızca', group: 'Dil', detail: 'Fen, sağlık, sosyal alanları', questionCount: 80, minutes: 180, usualMonth: 3, subjectIds: ['fransizca']),
+    Exam(id: 'yokdil_arapca', name: 'YÖKDİL Arapça', group: 'Dil', detail: 'Fen, sağlık, sosyal alanları', questionCount: 80, minutes: 180, usualMonth: 3, subjectIds: ['arapca']),
+    Exam(id: 'yokdil_rusca', name: 'YÖKDİL Rusça', group: 'Dil', detail: 'Fen, sağlık, sosyal alanları', questionCount: 80, minutes: 180, usualMonth: 3, subjectIds: ['rusca']),
+    Exam(id: 'ydt_almanca', name: 'YKS YDT Almanca', group: 'Üniversite', detail: 'Yabancı Dil Testi', questionCount: 80, minutes: 120, usualMonth: 6, subjectIds: ['almanca']),
+    Exam(id: 'ydt_fransizca', name: 'YKS YDT Fransızca', group: 'Üniversite', detail: 'Yabancı Dil Testi', questionCount: 80, minutes: 120, usualMonth: 6, subjectIds: ['fransizca']),
+    Exam(id: 'ydt_arapca', name: 'YKS YDT Arapça', group: 'Üniversite', detail: 'Yabancı Dil Testi', questionCount: 80, minutes: 120, usualMonth: 6, subjectIds: ['arapca']),
+    Exam(id: 'ydt_rusca', name: 'YKS YDT Rusça', group: 'Üniversite', detail: 'Yabancı Dil Testi', questionCount: 80, minutes: 120, usualMonth: 6, subjectIds: ['rusca']),
+    Exam(id: 'yds_arnavutca', name: 'YDS Arnavutça', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_bosnakca', name: 'YDS Boşnakça', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_cince', name: 'YDS Çince', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_danimarkaca', name: 'YDS Danimarkaca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_ermenice', name: 'YDS Ermenice', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_gurcuce', name: 'YDS Gürcüce', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_hollandaca', name: 'YDS Hollandaca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_japonca', name: 'YDS Japonca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_korece', name: 'YDS Korece', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_lehce', name: 'YDS Lehçe', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_macarca', name: 'YDS Macarca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_portekizce', name: 'YDS Portekizce', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_rumence', name: 'YDS Rumence', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_sirpca', name: 'YDS Sırpça', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_ukraynaca', name: 'YDS Ukraynaca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_farsca', name: 'YDS Farsça', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_yunanca', name: 'YDS Yunanca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_bulgarca', name: 'YDS Bulgarca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
     Exam(id: 'ales', name: 'ALES', group: 'Lisansüstü', detail: 'Sayısal + Sözel', questionCount: 100, minutes: 150, usualMonth: 5),
     Exam(id: 'dgs', name: 'DGS', group: 'Lisansüstü', detail: 'Sayısal + Sözel', questionCount: 100, minutes: 150, usualMonth: 7),
     Exam(id: 'yks_tyt', name: 'YKS TYT', group: 'Üniversite', detail: 'Temel Yeterlilik Testi', questionCount: 120, minutes: 165, usualMonth: 6),
