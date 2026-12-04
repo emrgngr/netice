@@ -40,7 +40,7 @@ class TopicScreen extends StatelessWidget {
         for (final part in topic.summary) ...[
           Text(part.heading, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: c.ink)),
           const SizedBox(height: 6),
-          Text(part.body, style: TextStyle(fontSize: 15.5, height: 1.6, color: c.ink.withValues(alpha: .88))),
+          Text(part.body, style: TextStyle(fontSize: 15.5, height: p.lineHeight, color: c.ink.withValues(alpha: .88))),
           const SizedBox(height: 18),
         ],
         Container(

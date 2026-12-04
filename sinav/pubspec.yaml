@@ -49,3 +49,19 @@ flutter:
           weight: 700
         - asset: assets/fonts/PlusJakartaSans_800ExtraBold.ttf
           weight: 800
+    # Okuma kolaylığı yazı tipleri (Profil › Okuma ve ses): disleksi dostu, harfleri kolay ayırt edilen.
+    - family: AtkinsonHyperlegible
+      fonts:
+        - asset: assets/fonts/AtkinsonHyperlegibleNext-Regular.ttf
+        - asset: assets/fonts/AtkinsonHyperlegibleNext-Bold.ttf
+          weight: 700
+    - family: Lexend
+      fonts:
+        - asset: assets/fonts/Lexend-Regular.ttf
+        - asset: assets/fonts/Lexend-Bold.ttf
+          weight: 700
+    - family: Andika
+      fonts:
+        - asset: assets/fonts/Andika-Regular.ttf
+        - asset: assets/fonts/Andika-Bold.ttf
+          weight: 700

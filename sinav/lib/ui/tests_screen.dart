@@ -6,6 +6,8 @@ import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
 import 'quiz_screen.dart';
+import 'score_screen.dart';
+import 'tools_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -57,6 +59,48 @@ class TestsScreen extends StatelessWidget {
                     icon: const Icon(Icons.play_arrow_rounded),
                     label: Text(tr('Denemeyi başlat')),
                   ),
+                ]),
+              ),
+              const SizedBox(height: 12),
+              SCard(
+                onTap: () => openMyExam(context),
+                child: Row(children: [
+                  Container(
+                    width: 44,
+                    height: 44,
+                    decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(14)),
+                    child: Icon(Icons.person_search_outlined, color: c.accInk),
+                  ),
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text(tr('Benim sınavım'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                      const SizedBox(height: 2),
+                      Text(tr('Yalnız yanlış yaptığın ve zayıf olduğun konulardan 20 soruluk deneme'), style: TextStyle(color: c.sub, fontSize: 13)),
+                    ]),
+                  ),
+                  Icon(Icons.chevron_right_rounded, color: c.mute),
+                ]),
+              ),
+              const SizedBox(height: 8),
+              SCard(
+                onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ScoreScreen())),
+                child: Row(children: [
+                  Container(
+                    width: 44,
+                    height: 44,
+                    decoration: BoxDecoration(color: c.emSoft, borderRadius: BorderRadius.circular(14)),
+                    child: Icon(Icons.calculate_outlined, color: c.em),
+                  ),
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text(tr('Puan hesaplama ve cevap kontrolü'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                      const SizedBox(height: 2),
+                      Text(tr('Netlerinden tahmini puanını gör'), style: TextStyle(color: c.sub, fontSize: 13)),
+                    ]),
+                  ),
+                  Icon(Icons.chevron_right_rounded, color: c.mute),
                 ]),
               ),
               SectionTitle(tr('Ders testleri')),

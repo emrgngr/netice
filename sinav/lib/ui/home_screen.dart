@@ -14,6 +14,10 @@ import 'hap_screen.dart';
 import 'library_screen.dart';
 import 'promo_card.dart';
 import 'quiz_screen.dart';
+import 'calendar_screen.dart';
+import 'collection_screen.dart';
+import 'score_screen.dart';
+import 'tools_screen.dart';
 import 'scope.dart';
 import 'shell.dart';
 import 'theme.dart';
@@ -69,7 +73,24 @@ class HomeScreen extends StatelessWidget {
         _HapOfDay(hap: hap),
       ],
     ];
+    final applyId = p.exams.where((id) => p.applyDaysLeft(id) != null).firstOrNull;
     final right = <Widget>[
+      if (applyId != null) ...[
+        SCard(
+          color: c.warn.withValues(alpha: .14),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const CalendarScreen())),
+          child: Row(children: [
+            Icon(Icons.how_to_reg_outlined, color: c.warn),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Text(tr('{0} başvurusunun bitmesine {1} gün kaldı.', [Content.exam(applyId).name, p.applyDaysLeft(applyId)!]),
+                  style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+            ),
+            Icon(Icons.chevron_right_rounded, color: c.mute),
+          ]),
+        ),
+        const SizedBox(height: 12),
+      ],
       _TargetCard(p: p),
       if (weak.isNotEmpty) ...[
         SectionTitle(tr('Zayıf konu radarı'), action: tr('Teste başla'), onAction: () => _weakTest(context, p, weak)),
@@ -346,9 +367,13 @@ class _QuickGrid extends StatelessWidget {
       QuickTile(icon: Icons.sports_kabaddi_outlined, label: tr('Düello'), onTap: () => push(const DuelScreen())),
       QuickTile(icon: Icons.backpack_outlined, label: tr('Sınav\ngünü'), onTap: () => push(const ExamDayScreen())),
       QuickTile(icon: Icons.headphones_rounded, label: tr('Podcast'), onTap: () => push(const LibraryScreen())),
+      QuickTile(icon: Icons.calculate_outlined, label: tr('Puan\nhesapla'), onTap: () => push(const ScoreScreen())),
+      QuickTile(icon: Icons.event_note_outlined, label: tr('Sınav\ntakvimi'), onTap: () => push(const CalendarScreen())),
+      QuickTile(icon: Icons.hexagon_outlined, label: tr('Konu\nharitası'), onTap: () => push(const ConquerScreen())),
+      QuickTile(icon: Icons.apps_rounded, label: tr('Tüm\naraçlar'), onTap: () => push(const ToolsScreen())),
     ];
     return LayoutBuilder(builder: (context, box) {
-      final cols = box.maxWidth > 560 ? 8 : 4;
+      final cols = box.maxWidth > 560 ? 6 : 4;
       return Wrap(
         runSpacing: 10,
         children: [for (final w in items) SizedBox(width: box.maxWidth / cols, child: w)],

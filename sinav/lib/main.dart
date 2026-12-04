@@ -42,8 +42,8 @@ class SinavApp extends StatelessWidget {
           supportedLocales: [for (final l in AppLanguage.all) Locale(l.code)],
           localizationsDelegates: GlobalMaterialLocalizations.delegates,
           debugShowCheckedModeBanner: false,
-          theme: buildTheme(SinavColors.day),
-          darkTheme: buildTheme(SinavColors.night),
+          theme: buildTheme(SinavColors.day, font: progress.font),
+          darkTheme: buildTheme(SinavColors.night, font: progress.font),
           themeMode: switch (progress.themeMode) {
             'light' => ThemeMode.light,
             'dark' => ThemeMode.dark,

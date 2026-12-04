@@ -31,6 +31,12 @@ import 'package:netice_sinav/ui/scope.dart';
 import 'package:netice_sinav/ui/shell.dart';
 import 'package:netice_sinav/ui/theme.dart';
 import 'package:netice_sinav/ui/topic_screen.dart';
+import 'package:netice_sinav/ui/tools_screen.dart';
+import 'package:netice_sinav/ui/score_screen.dart';
+import 'package:netice_sinav/ui/calendar_screen.dart';
+import 'package:netice_sinav/ui/collection_screen.dart';
+import 'package:netice_sinav/ui/word_games_screen.dart';
+import 'package:netice_sinav/ui/share_card.dart';
 
 import '../test/demo.dart';
 
@@ -40,6 +46,17 @@ Future<void> loadFonts() async {
     loader.addFont(Future.value(ByteData.sublistView(File('assets/fonts/PlusJakartaSans_$w.ttf').readAsBytesSync())));
   }
   await loader.load();
+  for (final (fam, files) in const [
+    ('AtkinsonHyperlegible', ['AtkinsonHyperlegibleNext-Regular', 'AtkinsonHyperlegibleNext-Bold']),
+    ('Lexend', ['Lexend-Regular', 'Lexend-Bold']),
+    ('Andika', ['Andika-Regular', 'Andika-Bold']),
+  ]) {
+    final l = FontLoader(fam);
+    for (final f in files) {
+      l.addFont(Future.value(ByteData.sublistView(File('assets/fonts/$f.ttf').readAsBytesSync())));
+    }
+    await l.load();
+  }
   final emoji = File('/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf');
   if (emoji.existsSync()) {
     await (FontLoader('Noto Color Emoji')..addFont(Future.value(ByteData.sublistView(emoji.readAsBytesSync())))).load();
@@ -218,6 +235,62 @@ void main() {
     // Düello kodu örneği konsola
     // ignore: avoid_print
     print(Duel.create('kpss_lisans').withResult(8, 312).code);
+    debugDisableShadows = true;
+  });
+
+  // Öneri belgesi araçları: puan hesaplama, cevap kontrolü, takvim, koleksiyon,
+  // konu haritası, kelime oyunları, paylaşılabilir kartlar, okuma ve ses.
+  testWidgets('araçlar', (tester) async {
+    debugDisableShadows = false;
+    final topic = Content.topic('osmanli_kurulus')!;
+    await tester.runAsync(loadFonts);
+    const tel = Size(390, 844);
+    const pc = Size(1366, 820);
+    Future<void> fillScore() async {
+      final fields = find.byType(TextField);
+      const vals = ['26', '3', '21', '6', '22', '4', '14', '3', '8', '1', '5', '1'];
+      for (var k = 0; k < vals.length && k < fields.evaluate().length; k++) {
+        await tester.enterText(fields.at(k), vals[k]);
+      }
+      await tester.pump();
+    }
+
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      final p = demoProgress();
+      p.applyDates['kpss_lisans'] = [dayKey(DateTime.now().subtract(const Duration(days: 2))), dayKey(DateTime.now().add(const Duration(days: 6)))];
+      for (var k = 0; k < 30; k++) {
+        p.studyHours.update('21', (v) => v + 1, ifAbsent: () => 1);
+      }
+      await shot(tester, app(p, night, const ToolsScreen()), tel, 'tel_40_araclar_$m');
+      await shot(tester, app(p, night, const ScoreScreen()), tel, 'tel_41_puan_hesaplama_$m', then: fillScore);
+      await shot(tester, app(p, night, const ScoreScreen(tab: 1)), tel, 'tel_42_cevap_kontrolu_$m', then: () async {
+        final f = find.byType(TextField);
+        await tester.enterText(f.at(0), 'ABCDEABCDEABCDEABCDEABCDEABCDEEDCBAEDCBAEDCBAEDCBAEDCBAEDCBA' * 2);
+        await tester.enterText(f.at(1), 'ABCDEABCDAABCDEAB-DEABCDEABC-EEDCBAEDCBAEDCB-EDCBAEDDBAEDCBA' * 2);
+        await tester.pump();
+      });
+      await shot(tester, app(p, night, const CalendarScreen()), tel, 'tel_43_sinav_takvimi_$m');
+      await shot(tester, app(p, night, const CollectionScreen()), tel, 'tel_44_hap_koleksiyonu_$m');
+      await shot(tester, app(p, night, const ConquerScreen()), tel, 'tel_45_konu_haritasi_$m');
+      await shot(tester, app(p, night, const WordGamesScreen()), tel, 'tel_46_kelime_oyunlari_$m');
+      await shot(tester, app(p, night, ShareCardScreen(kind: ShareKind.result, result: p.results.last)), tel, 'tel_47_sonuc_karti_$m');
+      await shot(tester, app(p, night, const ShareCardScreen(kind: ShareKind.weekly)), tel, 'tel_48_haftalik_ozet_$m');
+      await shot(tester, app(p, night, const ReadingSettingsScreen()), tel, 'tel_49_okuma_ses_$m');
+      await shot(tester, app(p, night, QuizScreen(title: topic.title, examId: 'kpss_lisans', questions: topic.questions, mode: QuizMode.exam)), tel, 'tel_50_karalama_$m',
+          then: () async {
+        await tester.tap(find.byIcon(Icons.draw_outlined));
+        await tester.pump();
+        final g = tester.getCenter(find.text(topic.questions.first.text));
+        await tester.dragFrom(g + const Offset(-120, 10), const Offset(180, 30));
+        await tester.dragFrom(g + const Offset(40, 60), const Offset(-60, 120));
+        await tester.pump();
+      });
+      await shot(tester, app(p, night, const ToolsScreen()), pc, 'pc_40_araclar_$m');
+      await shot(tester, app(p, night, const ScoreScreen()), pc, 'pc_41_puan_hesaplama_$m', then: fillScore);
+      await shot(tester, app(p, night, const ConquerScreen()), pc, 'pc_45_konu_haritasi_$m');
+      await shot(tester, app(p, night, const CollectionScreen()), pc, 'pc_44_hap_koleksiyonu_$m');
+    }
     debugDisableShadows = true;
   });
 }
