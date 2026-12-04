@@ -393,6 +393,9 @@ class _Dashboard extends StatefulWidget {
 }
 
 class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard, String> {
+  /// "Derslere göre" görünümünde içine girilen dersin anahtarı (null = ders kartları).
+  String? _subject;
+
   Future<void> _deleteSelected() async {
     if (await deleteExamsFlow(context, sel.picked) && mounted) sel.end();
   }
@@ -449,8 +452,24 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
     void newExam() => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const NewExamScreen()));
     void openHelp() => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const HelpScreen()));
 
+    // Derslere göre: aynı ders (ortak sınav ya da aynı ad) tek kartta toplanır.
+    String subjectKey(Exam e) => e.commonId ?? e.name.trim().toLowerCase();
+    final subjects = <String, List<Exam>>{};
+    for (final e in store.exams) {
+      subjects.putIfAbsent(subjectKey(e), () => []).add(e);
+    }
+    for (final g in subjects.values) {
+      g.sort((a, b) => AppStore.compareClassNames(a.className, b.className));
+    }
+    final bySubject = store.homeExamView == 'subject';
+    if (!bySubject || !subjects.containsKey(_subject)) _subject = null;
+    final openGroup = _subject == null ? null : subjects[_subject]!;
+    // Ekranda görünen sınavlar (seçimde "tümünü seç" bunlara uygulanır).
+    final shown = openGroup ?? store.exams;
+
+
     // Kare kart: sınıf rozeti ve puan halkası üstte, ad ve bilgiler altta.
-    Widget examTileBody(Exam e, bool picked, List rs, dynamic st, int review, int total) => Padding(
+    Widget examTileBody(Exam e, bool picked, List rs, dynamic st, int review, int read, int total) => Padding(
           padding: const EdgeInsets.all(16),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -485,28 +504,56 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
               Text(e.name, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5)),
               const SizedBox(height: 4),
               Text(
-                '${dmy(e.date)} · ${tr('{0} soru', [e.questionCount])}\n${rs.length}${total > 0 ? '/$total' : ''} okundu',
+                '${dmy(e.date)} · ${tr('{0} soru', [e.questionCount])}\n${tr('{0} okundu', ['$read${total > 0 ? '/$total' : ''}'])}',
                 maxLines: 2,
                 style: t.textTheme.bodySmall?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.6), height: 1.4),
               ),
+              if (review > 0) ...[
+                const SizedBox(height: 4),
+                Row(
+                  children: [
+                    const Icon(Icons.priority_high_rounded, size: 14, color: NColors.amber),
+                    Flexible(
+                      child: Text(
+                        tr(' {0} kâğıt kontrol bekliyor', [review]),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: t.textTheme.bodySmall?.copyWith(color: NColors.amber, fontWeight: FontWeight.w600),
+                      ),
+                    ),
+                  ],
+                ),
+              ],
             ],
           ),
         );
 
+    // Okunan sayısı: sınıf listesindeki öğrencilerden kâğıdı okunanlar. Öğrencisi
+    // bulunamayan kâğıtlar bu sayıya katılmaz (yoksa 49/44 gibi taşar); onlar
+    // "kontrol bekliyor" satırında görünür.
+    ({int read, int total, int review}) readCounts(Exam e, int results) {
+      final sheets = store.sheetsOf(e.id);
+      final roster = store.studentsOf(e.className);
+      final ids = {for (final s in roster) s.id};
+      final read = roster.isEmpty
+          ? results
+          : {for (final s in sheets) if (s.studentId != null && ids.contains(s.studentId)) s.studentId}.length;
+      return (read: read, total: roster.length, review: sheets.where((s) => s.needsReview).length);
+    }
+
     Widget examTile(Exam e, {bool tile = false}) {
       final rs = store.resultsOf(e);
       final st = Analysis.examStats(e, rs);
-      final review = store.sheetsOf(e.id).where((s) => s.needsReview).length;
-      final total = store.studentsOf(e.className).length;
+      final (:read, :total, :review) = readCounts(e, rs.length);
       final picked = sel.has(e.id);
       return Card(
         clipBehavior: Clip.antiAlias,
         shape: selectedShape(picked),
         child: InkWell(
-          onTap: () => sel.tap(e.id, [for (final x in store.exams) x.id],
+          onTap: () => sel.tap(e.id, [for (final x in shown) x.id],
               () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => ExamScreen(examId: e.id)))),
           onLongPress: () => sel.longPress(e.id),
-          child: tile ? examTileBody(e, picked, rs, st, review, total) : Padding(
+          child: tile ? examTileBody(e, picked, rs, st, review, read, total) : Padding(
             padding: const EdgeInsets.fromLTRB(16, 14, 14, 14),
             child: Row(
               children: [
@@ -533,7 +580,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
                       const SizedBox(height: 3),
                       Text(
                         '${dmy(e.date)} ${hm(e.date)} · ${tr('{0} soru', [e.questionCount])} · '
-                        '${rs.length}${total > 0 ? '/$total' : ''} okundu',
+                        '${tr('{0} okundu', ['$read${total > 0 ? '/$total' : ''}'])}',
                         style: t.textTheme.bodySmall?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.6)),
                       ),
                       if (review > 0) ...[
@@ -562,15 +609,143 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
       );
     }
 
-    // Son sınavlar: tasarım yönüne göre kart ızgarası, tek panel ya da satırlar.
-    Widget examList(int perRow) {
+    Widget classBadge(String c, {double size = 28}) => Container(
+          constraints: BoxConstraints(minWidth: size),
+          height: size,
+          padding: const EdgeInsets.symmetric(horizontal: 6),
+          decoration: BoxDecoration(gradient: NDesign.heroOf(context), borderRadius: BorderRadius.circular(size * 0.32)),
+          child: Center(
+            widthFactor: 1,
+            child: Text(c.isEmpty ? '–' : c,
+                maxLines: 1, style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: size * 0.42)),
+          ),
+        );
+
+    Widget subjectCard(List<Exam> g, {bool tile = false}) {
+      var read = 0, total = 0, review = 0;
+      final scores = <double>[];
+      for (final e in g) {
+        final rs = store.resultsOf(e);
+        scores.addAll(rs.map((r) => r.score / e.rule.maxScore * 100));
+        final c = readCounts(e, rs.length);
+        read += c.read;
+        total += c.total;
+        review += c.review;
+      }
+      final mean = scores.isEmpty ? null : scores.reduce((a, b) => a + b) / scores.length;
+      final last = g.map((e) => e.date).reduce((a, b) => a.isAfter(b) ? a : b);
+      final ids = [for (final e in g) e.id];
+      final picked = sel.active && sel.allOf(ids);
+      final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
+      const maxBadges = 10;
+      final classes = [for (final e in g) e.className];
+      final badges = Wrap(spacing: 6, runSpacing: 6, children: [
+        for (final c in classes.take(maxBadges)) classBadge(c),
+        if (classes.length > maxBadges)
+          Container(
+            height: 28,
+            padding: const EdgeInsets.symmetric(horizontal: 8),
+            decoration: BoxDecoration(
+              color: t.colorScheme.onSurface.withValues(alpha: 0.08),
+              borderRadius: BorderRadius.circular(9),
+            ),
+            child: Center(
+              widthFactor: 1,
+              child: Text('+${classes.length - maxBadges}', style: TextStyle(fontWeight: FontWeight.w700, color: muted)),
+            ),
+          ),
+      ]);
+      final info = Text(
+        '${tr('{0} sınıf', [g.length])} · ${tr('{0} soru', [g.first.questionCount])} · ${dmy(last)}\n'
+        '${tr('{0} okundu', ['$read${total > 0 ? '/$total' : ''}'])}',
+        maxLines: 4,
+        style: t.textTheme.bodySmall?.copyWith(color: muted, height: 1.4),
+      );
+      final warn = review > 0
+          ? Row(children: [
+              const Icon(Icons.priority_high_rounded, size: 14, color: NColors.amber),
+              Flexible(
+                child: Text(
+                  tr(' {0} kâğıt kontrol bekliyor', [review]),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: t.textTheme.bodySmall?.copyWith(color: NColors.amber, fontWeight: FontWeight.w600),
+                ),
+              ),
+            ])
+          : null;
+      final icon = Container(
+        width: 44,
+        height: 44,
+        decoration: BoxDecoration(gradient: NDesign.heroOf(context), borderRadius: BorderRadius.circular(14)),
+        alignment: Alignment.center,
+        child: const Icon(Icons.menu_book_rounded, color: Colors.white, size: 22),
+      );
+      final ring = mean == null
+          ? Icon(Icons.chevron_right, color: t.colorScheme.onSurface.withValues(alpha: 0.4))
+          : ScoreRing(value: mean, size: tile ? 50 : 54);
+      final title = Text(g.first.name,
+          maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5));
+      return Card(
+        clipBehavior: Clip.antiAlias,
+        shape: selectedShape(picked),
+        child: InkWell(
+          onTap: () => sel.active ? sel.toggleAll(ids) : setState(() => _subject = subjectKey(g.first)),
+          onLongPress: () {
+            if (!sel.active) sel.start();
+            sel.selectAll(ids);
+          },
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: tile
+                ? Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Row(children: [
+                      if (sel.active) ...[SelectCheck(picked), const SizedBox(width: 10)],
+                      icon,
+                      const Spacer(),
+                      Flexible(
+                        child: FittedBox(fit: BoxFit.scaleDown, alignment: AlignmentDirectional.centerEnd, child: ring),
+                      ),
+                    ]),
+                    const SizedBox(height: 14),
+                    title,
+                    const SizedBox(height: 4),
+                    info,
+                    if (warn != null) ...[const SizedBox(height: 4), warn],
+                    const SizedBox(height: 10),
+                    badges,
+                  ])
+                : Row(children: [
+                    if (sel.active) ...[SelectCheck(picked), const SizedBox(width: 12)],
+                    icon,
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        title,
+                        const SizedBox(height: 3),
+                        info,
+                        if (warn != null) ...[const SizedBox(height: 4), warn],
+                        const SizedBox(height: 8),
+                        badges,
+                      ]),
+                    ),
+                    const SizedBox(width: 10),
+                    ring,
+                  ]),
+          ),
+        ),
+      );
+    }
+
+    // Kartları tasarım yönüne göre dizer: kart ızgarası, tek panel ya da satırlar.
+    Widget layout(int n, Widget Function(int i, bool tile) item, int perRow) {
       final style = NDesign.current.lists;
       if (style == 'grouped') {
         return RoundedPanel(
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-            for (final (i, e) in store.exams.indexed) ...[
+            for (var i = 0; i < n; i++) ...[
               if (i > 0) const Divider(height: 1),
-              examTile(e),
+              item(i, false),
             ],
           ]),
         );
@@ -580,13 +755,74 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
           const gap = 14.0;
           final w = (c.maxWidth - gap * (perRow - 1)) / perRow;
           return Wrap(spacing: gap, runSpacing: gap, children: [
-            for (final e in store.exams) SizedBox(width: w, child: examTile(e, tile: true)),
+            for (var i = 0; i < n; i++) SizedBox(width: w, child: item(i, true)),
           ]);
         });
       }
       return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        for (final (i, e) in store.exams.indexed) Padding(padding: EdgeInsets.only(top: i == 0 ? 0 : 12), child: examTile(e)),
+        for (var i = 0; i < n; i++) Padding(padding: EdgeInsets.only(top: i == 0 ? 0 : 12), child: item(i, false)),
       ]);
+    }
+
+    // "Tümü / Derslere göre" seçimi ve bir dersin içindeyken geri dönüş başlığı.
+    Widget viewBar() {
+      final toggle = SegmentedButton<String>(
+        showSelectedIcon: false,
+        style: const ButtonStyle(visualDensity: VisualDensity.compact),
+        segments: [
+          ButtonSegment(value: 'all', icon: const Icon(Icons.view_module_rounded, size: 18), label: Text(tr('Tümü'))),
+          ButtonSegment(
+            value: 'subject',
+            icon: const Icon(Icons.menu_book_rounded, size: 18),
+            label: Text(tr('Derslere göre')),
+            tooltip: tr('Ders ders: derse tıklayınca sınıfları açılır'),
+          ),
+        ],
+        selected: {store.homeExamView},
+        onSelectionChanged: (v) => setState(() {
+          _subject = null;
+          store.setHomeExamView(v.first);
+        }),
+      );
+      return Padding(
+        padding: const EdgeInsets.only(bottom: 12),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Align(alignment: AlignmentDirectional.centerStart, child: toggle),
+          if (openGroup != null) ...[
+            const SizedBox(height: 10),
+            Row(children: [
+              IconButton.filledTonal(
+                tooltip: tr('Tüm dersler'),
+                onPressed: () => setState(() => _subject = null),
+                icon: const Icon(Icons.arrow_back_rounded),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(openGroup.first.name,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+                  Text(
+                    tr('{0} sınıf', [openGroup.length]),
+                    style: t.textTheme.bodySmall?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.6)),
+                  ),
+                ]),
+              ),
+            ]),
+          ],
+        ]),
+      );
+    }
+
+    Widget examList(int perRow) {
+      final groups = subjects.values.toList();
+      final body = !bySubject
+          ? layout(store.exams.length, (i, tile) => examTile(store.exams[i], tile: tile), perRow)
+          : openGroup == null
+          ? layout(groups.length, (i, tile) => subjectCard(groups[i], tile: tile), perRow)
+          : layout(openGroup.length, (i, tile) => examTile(openGroup[i], tile: tile), perRow);
+      return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [viewBar(), body]);
     }
 
     sel.prune(store.exams.map((e) => e.id));
@@ -698,11 +934,11 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
 
     return SelectionKeys<String>(
       sel: sel,
-      all: () => [for (final e in store.exams) e.id],
+      all: () => [for (final e in shown) e.id],
       onDelete: _deleteSelected,
       bar: SelectionBar<String>(
         sel: sel,
-        all: [for (final e in store.exams) e.id],
+        all: [for (final e in shown) e.id],
         label: (n) => tr('{0} sınav seçildi', [n]),
         onDelete: _deleteSelected,
         margin: EdgeInsets.zero,
