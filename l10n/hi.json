@@ -4604,7 +4604,6 @@
 "Kâğıdı okut": "शीट स्कैन करें",
 "Kâğıdı okutulmayan öğrenciler ({0})": "बिना स्कैन शीट वाले छात्र ({0})",
 "Kâğıdın tamamı": "पूरी शीट",
-"Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "यदि शीट टेढ़ी, धुंधली या कटे कोनों के साथ स्कैन हुई है तो फिर से स्कैन करें। यदि छवि पर्याप्त साफ है तो नीचे उत्तर हाथ से दर्ज कर सकते हैं।",
 "Kâğıt okundu: {0}": "शीट पढ़ी गई: {0}",
 "Kâğıt okundu; öğrencisi \"Kontrol\" listesinde seçilecek.": "शीट पढ़ी गई; उसका छात्र \"जाँच\" सूची में चुनें।",
 "Kâğıt okunmadığı için bilinmiyor ({0})": "शीट न पढ़े जाने के कारण अज्ञात ({0})",
@@ -5141,5 +5140,11 @@
 "20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.": "20 टेम्पलेट, रंग, फ़ॉन्ट और अनुपात का चयन; प्रस्तुतकर्ता दृश्य, PDF और PowerPoint निर्यात।",
 "Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.": "प्रतियोगिता में अवतार: प्रतिभागी उपनाम के साथ चिह्न और रंग चुनते हैं।",
 "Pro'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.": "Pro में: स्लाइड पर अपनी संस्था का लोगो या बिना लोगो; लॉन्च मूल्य सूचना।",
-"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "सुधार: कुछ भाषाओं में AI का तुर्की में उत्तर देना, और \"सभी डेटा हटाएँ\" से लोगो न हटना।"
+"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "सुधार: कुछ भाषाओं में AI का तुर्की में उत्तर देना, और \"सभी डेटा हटाएँ\" से लोगो न हटना।",
+"Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "यदि शीट तिरछी या उलटी दिखे, तो छवि के ऊपर घुमाने वाले बटन दबाएँ: शीट घुमाकर फिर से पढ़ी जाएगी। यदि वह टेढ़ी, धुंधली या कटे कोनों के साथ स्कैन हुई है, तो फिर से स्कैन करें; यदि छवि पर्याप्त स्पष्ट है, तो नीचे उत्तर हाथ से दर्ज कर सकते हैं।",
+"Sağa döndür ve oku": "दाएँ घुमाएँ और पढ़ें",
+"Sola döndür ve oku": "बाएँ घुमाएँ और पढ़ें",
+"Tümünü yeniden oku ({0})": "सभी फिर से पढ़ें ({0})",
+"Yeniden okunuyor… {0} / {1}": "फिर से पढ़ा जा रहा है… {0} / {1}",
+"{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{0} में से {1} शीट पढ़ी गईं; {2} अभी भी नहीं पढ़ी जा सकीं।"
 }

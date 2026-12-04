@@ -1456,6 +1456,26 @@ class AppStore extends ChangeNotifier {
     return u;
   }
 
+  /// Okunamayan kâğıdın görüntüsünü yenisiyle değiştirir (ör. elle
+  /// döndürülmüş hâli). Yeni dosya adı verilir: ekrandaki eski görüntü
+  /// önbellekte kalmasın.
+  Future<UnreadScan?> replaceUnreadImage(UnreadScan u, Uint8List jpeg) async {
+    final d = _imageDir;
+    final i = unreadScans.indexWhere((x) => x.id == u.id);
+    if (d == null || i < 0) return null;
+    await d.create(recursive: true);
+    final id = 'u${DateTime.now().microsecondsSinceEpoch.toRadixString(36)}${_rnd.nextInt(1 << 20).toRadixString(36)}';
+    await File('${d.path}${Platform.pathSeparator}$id.jpg').writeAsBytes(jpeg, flush: true);
+    final old = unreadImageFile(unreadScans[i]);
+    try {
+      old?.deleteSync();
+    } catch (_) {}
+    final updated = unreadScans[i].copyWith(imageId: id);
+    unreadScans[i] = updated;
+    _changed();
+    return updated;
+  }
+
   /// Bu sınavın (ve toplu okumada aynı ortak sınavın) okunamayan kâğıtları.
   List<UnreadScan> unreadOf(Exam exam) => unreadScans.where((u) => u.examId == exam.id).toList();
 

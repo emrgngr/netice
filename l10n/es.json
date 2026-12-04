@@ -4674,7 +4674,6 @@
 "Kâğıdı okut": "Escanear la hoja",
 "Kâğıdı okutulmayan öğrenciler ({0})": "Alumnos sin hoja escaneada ({0})",
 "Kâğıdın tamamı": "Hoja completa",
-"Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Si la hoja se escaneó torcida, borrosa o con las esquinas cortadas, vuelve a escanearla. Si la imagen es lo bastante clara, puedes introducir las respuestas a mano abajo.",
 "Kâğıt okundu: {0}": "Hoja escaneada: {0}",
 "Kâğıt okundu; öğrencisi \"Kontrol\" listesinde seçilecek.": "Hoja escaneada; elige su alumno en la lista \"Revisar\".",
 "Kâğıt okunmadığı için bilinmiyor ({0})": "Desconocido porque la hoja no se escaneó ({0})",
@@ -5206,5 +5205,11 @@
 "20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.": "20 plantillas con elección de color, fuente y proporción; vista del presentador, exportación a PDF y PowerPoint.",
 "Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.": "Avatares en el concurso: cada participante elige un icono y un color junto a su apodo.",
 "Pro'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.": "En Pro: el logotipo de tu institución en las diapositivas, o sin logotipo; aviso de precio de lanzamiento.",
-"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Correcciones: la IA respondía en turco en algunos idiomas y «Borrar todos los datos» no eliminaba los logotipos."
+"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Correcciones: la IA respondía en turco en algunos idiomas y «Borrar todos los datos» no eliminaba los logotipos.",
+"Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Si la hoja aparece de lado o al revés, pulse los botones de girar sobre la imagen: la hoja se gira y se vuelve a leer. Si se escaneó torcida, borrosa o con las esquinas cortadas, escanéela de nuevo; si la imagen es lo bastante nítida, puede introducir las respuestas manualmente abajo.",
+"Sağa döndür ve oku": "Girar a la derecha y leer",
+"Sola döndür ve oku": "Girar a la izquierda y leer",
+"Tümünü yeniden oku ({0})": "Volver a leer todas ({0})",
+"Yeniden okunuyor… {0} / {1}": "Volviendo a leer… {0} / {1}",
+"{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "Se leyeron {1} de {0} hojas; {2} siguen sin poder leerse."
 }

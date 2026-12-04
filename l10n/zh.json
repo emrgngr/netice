@@ -4674,7 +4674,6 @@
 "Kâğıdı okut": "扫描答题卡",
 "Kâğıdı okutulmayan öğrenciler ({0})": "未读取答题卡的学生（{0}）",
 "Kâğıdın tamamı": "整张答题卡",
-"Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "如果答题卡扫描歪斜、模糊或四角被裁切，请重新扫描。如果图像足够清晰，可在下方手动录入答案。",
 "Kâğıt okundu: {0}": "答题卡已读取：{0}",
 "Kâğıt okundu; öğrencisi \"Kontrol\" listesinde seçilecek.": "答题卡已读取；请在“核对”列表中选择学生。",
 "Kâğıt okunmadığı için bilinmiyor ({0})": "答题卡未读取，暂不清楚（{0}）",
@@ -5206,5 +5205,11 @@
 "20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.": "20 个模板，可选颜色、字体和画面比例；演讲者视图，导出 PDF 和 PowerPoint。",
 "Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.": "竞赛头像：参与者可在昵称旁选择图标和颜色。",
 "Pro'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.": "Pro：幻灯片可使用本机构标志或不显示标志；首发价说明。",
-"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "修复：部分语言下 AI 以土耳其语回复；“删除所有数据”未删除标志。"
+"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "修复：部分语言下 AI 以土耳其语回复；“删除所有数据”未删除标志。",
+"Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "如果答题卡看起来是横向或倒置的，请点按图像上方的旋转按钮：答题卡会被旋转并重新识别。如果扫描时歪斜、模糊或角被裁掉，请重新扫描；如果图像足够清晰，可以在下方手动输入答案。",
+"Sağa döndür ve oku": "向右旋转并识别",
+"Sola döndür ve oku": "向左旋转并识别",
+"Tümünü yeniden oku ({0})": "全部重新识别（{0}）",
+"Yeniden okunuyor… {0} / {1}": "正在重新识别… {0} / {1}",
+"{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{0} 张中已识别 {1} 张；仍有 {2} 张无法识别。"
 }

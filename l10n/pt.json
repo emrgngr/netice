@@ -4604,7 +4604,6 @@
 "Kâğıdı okut": "Ler a folha",
 "Kâğıdı okutulmayan öğrenciler ({0})": "Alunos sem folha lida ({0})",
 "Kâğıdın tamamı": "Folha inteira",
-"Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Se a folha foi digitalizada torta, desfocada ou com os cantos cortados, digitalize de novo. Se a imagem estiver nítida o bastante, insira as respostas manualmente abaixo.",
 "Kâğıt okundu: {0}": "Folha lida: {0}",
 "Kâğıt okundu; öğrencisi \"Kontrol\" listesinde seçilecek.": "Folha lida; escolha o aluno na lista \"Revisão\".",
 "Kâğıt okunmadığı için bilinmiyor ({0})": "Desconhecido porque a folha não foi lida ({0})",
@@ -5141,5 +5140,11 @@
 "20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.": "20 modelos com escolha de cor, fonte e proporção; modo apresentador, exportação em PDF e PowerPoint.",
 "Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.": "Avatares na competição: os participantes escolhem um ícone e uma cor ao lado do apelido.",
 "Pro'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.": "No Pro: o logotipo da sua instituição nos slides, ou sem logotipo; aviso de preço de lançamento.",
-"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Correções: a IA respondia em turco em alguns idiomas e «Apagar todos os dados» não removia os logotipos."
+"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "Correções: a IA respondia em turco em alguns idiomas e «Apagar todos os dados» não removia os logotipos.",
+"Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "Se a folha aparecer de lado ou de cabeça para baixo, toque nos botões de girar acima da imagem: a folha é girada e lida novamente. Se foi digitalizada torta, borrada ou com cantos cortados, digitalize de novo; se a imagem estiver nítida o bastante, você pode inserir as respostas manualmente abaixo.",
+"Sağa döndür ve oku": "Girar à direita e ler",
+"Sola döndür ve oku": "Girar à esquerda e ler",
+"Tümünü yeniden oku ({0})": "Ler todas novamente ({0})",
+"Yeniden okunuyor… {0} / {1}": "Lendo novamente… {0} / {1}",
+"{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{1} de {0} folhas lidas; {2} ainda não podem ser lidas."
 }

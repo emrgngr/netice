@@ -2,6 +2,7 @@ import 'dart:io';
 
 
 import 'package:flutter/foundation.dart';
+import 'package:image/image.dart' as img;
 import 'package:material_ui/material_ui.dart';
 
 import '../core/models.dart';
@@ -44,6 +45,27 @@ class UnreadScansScreen extends StatefulWidget {
 class _UnreadScansScreenState extends State<UnreadScansScreen> {
   bool _byClass = true;
 
+  /// Tümünü yeniden okuma sürüyorsa (okunan, toplam).
+  (int, int)? _rereading;
+
+  /// Listedeki okunamayan kâğıtların hepsini yeniden okur (yan ya da ters
+  /// taranmışlar dört yönde denenir). Program güncellendikten sonra eski
+  /// kâğıtlar yeniden taranmadan okunabilir.
+  Future<void> _rereadAll(List<UnreadScan> scans) async {
+    final store = StoreScope.of(context);
+    var ok = 0;
+    setState(() => _rereading = (0, scans.length));
+    for (final (i, u) in scans.indexed) {
+      if (!mounted) return;
+      final (info, _) = await retryUnread(store, u);
+      if (info != null) ok++;
+      if (mounted) setState(() => _rereading = (i + 1, scans.length));
+    }
+    if (!mounted) return;
+    setState(() => _rereading = null);
+    toast(context, tr('{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.', [scans.length, ok, scans.length - ok]));
+  }
+
   /// 0 hepsi, 1 yalnız okunamayan kâğıtlar, 2 yalnız okutulmayan öğrenciler.
   int _show = 0;
   bool? _grid;
@@ -78,6 +100,7 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
       g.sort((a, b) => _byClass ? a.name.compareTo(b.name) : naturalCompare(a.className, b.className));
     }
     final (unread, missing) = unreadCounts(store);
+    final allUnread = [for (final e in exams) ...store.unreadOf(e)];
 
     return Scaffold(
       appBar: AppBar(title: Text(tr('Okunamayan kâğıtlar'))),
@@ -118,6 +141,21 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
           ].indexed)
             ChoiceChip(label: Text(label), selected: _show == i, showCheckmark: false, onSelected: (_) => setState(() => _show = i)),
         ]),
+        if (_show != 2 && allUnread.isNotEmpty) ...[
+          const SizedBox(height: 10),
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: OutlinedButton.icon(
+              onPressed: _rereading != null ? null : () => _rereadAll(allUnread),
+              icon: _rereading != null
+                  ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2))
+                  : const Icon(Icons.refresh_rounded),
+              label: Text(_rereading != null
+                  ? tr('Yeniden okunuyor… {0} / {1}', [_rereading!.$1, _rereading!.$2])
+                  : tr('Tümünü yeniden oku ({0})', [allUnread.length])),
+            ),
+          ),
+        ],
         const SizedBox(height: 14),
         if (keys.isEmpty)
           Padding(
@@ -383,55 +421,99 @@ class UnreadScanScreen extends StatefulWidget {
 class _RetryJob {
   final Uint8List bytes;
   final MixedSpec spec;
-  _RetryJob(this.bytes, this.spec);
+
+  /// Görüntü önce saat yönünde bu kadar çeyrek tur döndürülür (kalıcı).
+  final int turns;
+  _RetryJob(this.bytes, this.spec, [this.turns = 0]);
 }
 
-/// Saklanan görüntüyü yeniden okur: (sonuç, düzleştirilmiş görüntü, başka sınav) ya da hata metni.
-Object _retryJob(_RetryJob j) {
+/// Yeniden okumanın sonucu: okunduysa sonuç, düzleştirilmiş görüntü ve başka
+/// sınavın kimliği; okunamadıysa hata metni. Görüntü döndürüldüyse yeni hâli.
+class _RetryOut {
+  final (OmrResult, Uint8List?, String?)? read;
+  final String? error;
+  final Uint8List? rotated;
+  _RetryOut({this.read, this.error, this.rotated});
+}
+
+/// Saklanan görüntüyü yeniden okur. Kâğıt yan ya da ters taranmışsa diye
+/// dört yön de denenir (kullanıcı elle döndürdüyse önce o yön).
+_RetryOut _retryJob(_RetryJob j) {
+  Uint8List? rotated;
   try {
-    final g = GrayImage.decode(j.bytes);
-    if (g == null) return 'Görüntü açılamadı.';
-    final (r, used, other) = readSheetMixed(g, j.spec);
-    Uint8List? jpeg;
-    try {
-      jpeg = sheetJpeg(g, r, used);
-    } catch (_) {}
-    return (r, jpeg, other);
-  } on OmrException catch (e) {
-    return e.message;
+    var g = GrayImage.decode(j.bytes);
+    if (g == null) return _RetryOut(error: 'Görüntü açılamadı.');
+    if (j.turns % 4 != 0) {
+      g = g.rotate(j.turns);
+      final im = img.Image.fromBytes(width: g.width, height: g.height, bytes: g.data.buffer, numChannels: 1);
+      rotated = Uint8List.fromList(img.encodeJpg(im, quality: 85));
+    }
+    Object? first;
+    for (var k = 0; k < 4; k++) {
+      final view = g.rotate(k);
+      try {
+        final (r, used, other) = readSheetMixed(view, j.spec);
+        Uint8List? jpeg;
+        try {
+          jpeg = sheetJpeg(view, r, used);
+        } catch (_) {}
+        return _RetryOut(read: (r, jpeg, other), rotated: rotated);
+      } catch (e) {
+        first ??= e;
+      }
+    }
+    final e = first;
+    return _RetryOut(error: e is OmrException ? e.message : '$e', rotated: rotated);
   } catch (e) {
-    return '$e';
+    return _RetryOut(error: e is OmrException ? e.message : '$e', rotated: rotated);
   }
+}
+
+/// Okunamayan kâğıdı yeniden okur; okunursa sınava ekler ve listeden çıkarır.
+/// [turns]: görüntü önce kalıcı olarak döndürülür. Dönüş: okunduysa kâğıt
+/// için kısa bilgi, okunamadıysa null ve hata metni.
+Future<(String?, String?)> retryUnread(AppStore store, UnreadScan scan, {int turns = 0}) async {
+  final exam = store.examById(scan.examId);
+  final f = store.unreadImageFile(scan);
+  if (exam == null || f == null) return (null, 'Görüntü açılamadı.');
+  final out = await compute(_retryJob, _RetryJob(await f.readAsBytes(), mixedSpecFor(store, exam), turns));
+  var live = scan;
+  if (out.rotated != null) live = await store.replaceUnreadImage(scan, out.rotated!) ?? scan;
+  final read = out.read;
+  if (read == null) return (null, out.error ?? '');
+  final (r, jpeg, otherId) = read;
+  final target = (otherId == null ? null : store.examById(otherId)) ?? exam;
+  final sheet = store.addScan(target, r);
+  String info;
+  if (store.lastScanStatus == ScanStatus.duplicate) {
+    info = tr('Bu kâğıt zaten okunmuştu; tekrar eklenmedi.');
+  } else {
+    if (jpeg != null) await store.attachSheetImage(sheet, jpeg);
+    final st = store.studentById[sheet.studentId];
+    info = st == null ? tr('Kâğıt okundu; öğrencisi "Kontrol" listesinde seçilecek.') : tr('Kâğıt okundu: {0}', [st.fullName]);
+  }
+  store.removeUnreadScan(live);
+  return (info, null);
 }
 
 class _UnreadScanScreenState extends State<UnreadScanScreen> {
   bool _busy = false;
 
-  Future<void> _retry(Exam exam) async {
+  /// [turns]: önce görüntüyü saat yönünde bu kadar çeyrek tur döndür.
+  Future<void> _retry({int turns = 0}) async {
     final store = StoreScope.of(context);
-    final f = store.unreadImageFile(widget.scan);
-    if (f == null) return;
+    final scan = store.unreadScans.where((u) => u.id == widget.scan.id).firstOrNull;
+    if (scan == null) return;
     setState(() => _busy = true);
-    final out = await compute(_retryJob, _RetryJob(await f.readAsBytes(), mixedSpecFor(store, exam)));
+    final (info, error) = await retryUnread(store, scan, turns: turns);
     if (!mounted) return;
     setState(() => _busy = false);
-    if (out is! (OmrResult, Uint8List?, String?)) {
-      toast(context, tr('Yine okunamadı: {0}', [tr(out as String)]));
+    if (info == null) {
+      toast(context, tr('Yine okunamadı: {0}', [tr(error ?? '')]));
       return;
     }
-    final (r, jpeg, otherId) = out;
-    final target = (otherId == null ? null : store.examById(otherId)) ?? exam;
-    final sheet = store.addScan(target, r);
-    if (store.lastScanStatus == ScanStatus.duplicate) {
-      toast(context, tr('Bu kâğıt zaten okunmuştu; tekrar eklenmedi.'));
-    } else {
-      if (jpeg != null) await store.attachSheetImage(sheet, jpeg);
-      final st = store.studentById[sheet.studentId];
-      if (!mounted) return;
-      toast(context, st == null ? tr('Kâğıt okundu; öğrencisi "Kontrol" listesinde seçilecek.') : tr('Kâğıt okundu: {0}', [st.fullName]));
-    }
-    store.removeUnreadScan(widget.scan);
-    if (mounted) Navigator.of(context).pop();
+    toast(context, info);
+    Navigator.of(context).pop();
   }
 
   Future<void> _delete() async {
@@ -456,15 +538,39 @@ class _UnreadScanScreenState extends State<UnreadScanScreen> {
     final store = StoreScope.of(context);
     final t = Theme.of(context);
     final exam = store.examById(widget.scan.examId);
-    final live = store.unreadScans.any((u) => u.id == widget.scan.id);
-    if (exam == null || !live) {
+    final live = store.unreadScans.where((u) => u.id == widget.scan.id).firstOrNull;
+    if (exam == null || live == null) {
       return Scaffold(appBar: AppBar(), body: Center(child: Text(tr('Bu kâğıt artık listede yok.'))));
     }
-    final s = widget.scan;
+    final s = live;
     final wide = MediaQuery.sizeOf(context).width >= 900;
-    final image = ZoomableImageView(
-      child: Center(child: Padding(padding: const EdgeInsets.all(12), child: UnreadImage(scan: s, fit: BoxFit.contain))),
-    );
+    final canRotate = !_busy && store.unreadImageFile(s) != null;
+    final image = Stack(children: [
+      Positioned.fill(
+        child: ZoomableImageView(
+          child: Center(child: Padding(padding: const EdgeInsets.all(12), child: UnreadImage(scan: s, fit: BoxFit.contain))),
+        ),
+      ),
+      // Yan ya da ters taranmış kâğıt: döndürülür ve hemen yeniden okunur.
+      Positioned(
+        top: 8,
+        right: 8,
+        child: Card(
+          child: Row(mainAxisSize: MainAxisSize.min, children: [
+            IconButton(
+              tooltip: tr('Sola döndür ve oku'),
+              onPressed: canRotate ? () => _retry(turns: 3) : null,
+              icon: const Icon(Icons.rotate_left_rounded),
+            ),
+            IconButton(
+              tooltip: tr('Sağa döndür ve oku'),
+              onPressed: canRotate ? () => _retry(turns: 1) : null,
+              icon: const Icon(Icons.rotate_right_rounded),
+            ),
+          ]),
+        ),
+      ),
+    ]);
     final info = ListView(padding: const EdgeInsets.all(16), children: [
       Card(
         color: NColors.coral.withValues(alpha: 0.10),
@@ -491,7 +597,7 @@ class _UnreadScanScreenState extends State<UnreadScanScreen> {
       Text(tr('Ne yapabilirsiniz?'), style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
       const SizedBox(height: 4),
       Text(
-        tr('Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.'),
+        tr('Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.'),
         style: t.textTheme.bodySmall,
       ),
       const SizedBox(height: 12),
@@ -508,7 +614,7 @@ class _UnreadScanScreenState extends State<UnreadScanScreen> {
       const SizedBox(height: 8),
       OutlinedButton.icon(
         style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(48)),
-        onPressed: _busy || store.unreadImageFile(s) == null ? null : () => _retry(exam),
+        onPressed: _busy || store.unreadImageFile(s) == null ? null : () => _retry(),
         icon: _busy ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2)) : const Icon(Icons.refresh_rounded),
         label: Text(tr('Yeniden oku')),
       ),

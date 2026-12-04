@@ -4604,7 +4604,6 @@
 "Kâğıdı okut": "답안지 스캔",
 "Kâğıdı okutulmayan öğrenciler ({0})": "답안지를 읽지 않은 학생 ({0})",
 "Kâğıdın tamamı": "답안지 전체",
-"Kâğıt eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun. Görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "답안지가 비뚤어지거나 흐리거나 모서리가 잘려 스캔되었다면 다시 스캔하세요. 이미지가 충분히 선명하면 아래에서 답을 직접 입력할 수 있습니다.",
 "Kâğıt okundu: {0}": "답안지 읽음: {0}",
 "Kâğıt okundu; öğrencisi \"Kontrol\" listesinde seçilecek.": "답안지를 읽었습니다. 학생은 \"확인\" 목록에서 선택하세요.",
 "Kâğıt okunmadığı için bilinmiyor ({0})": "답안지를 읽지 않아 알 수 없음 ({0})",
@@ -5141,5 +5140,11 @@
 "20 sunum şablonu, renk, yazı tipi ve ekran oranı seçimi; sunan görünümü, PDF ve PowerPoint çıktısı.": "색상, 글꼴, 화면 비율을 고를 수 있는 템플릿 20종; 발표자 보기, PDF 및 PowerPoint 내보내기.",
 "Yarışmada avatar: katılımcılar takma adın yanında simge ve renk seçer.": "퀴즈 아바타: 참가자가 닉네임 옆에 아이콘과 색상을 고릅니다.",
 "Pro'da sunuma kendi kurum logonuz ya da logosuz sunum; lansman fiyatı notu.": "Pro: 슬라이드에 기관 로고를 넣거나 로고 없이; 출시 기념가 안내.",
-"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "수정: 일부 언어에서 AI가 튀르키예어로 답하던 문제, \"모든 데이터 삭제\"가 로고를 지우지 않던 문제."
+"Düzeltmeler: bazı dillerde yapay zekânın Türkçe yanıt vermesi, \"Tüm verileri sil\"in logoları silmemesi.": "수정: 일부 언어에서 AI가 튀르키예어로 답하던 문제, \"모든 데이터 삭제\"가 로고를 지우지 않던 문제.",
+"Kâğıt yan ya da ters görünüyorsa görüntünün üstündeki döndürme düğmelerine basın: kâğıt döndürülüp yeniden okunur. Eğri, bulanık ya da köşeleri kesik tarandıysa yeniden tarayıp okutun; görüntü yeterince netse cevapları aşağıdan elle girebilirsiniz.": "답안지가 옆으로 누웠거나 뒤집혀 보이면 이미지 위의 회전 버튼을 누르세요. 답안지가 회전된 뒤 다시 판독됩니다. 비뚤어지거나 흐리거나 모서리가 잘린 채 스캔되었다면 다시 스캔하세요. 이미지가 충분히 선명하면 아래에서 답을 직접 입력할 수 있습니다.",
+"Sağa döndür ve oku": "오른쪽으로 회전 후 판독",
+"Sola döndür ve oku": "왼쪽으로 회전 후 판독",
+"Tümünü yeniden oku ({0})": "모두 다시 판독 ({0})",
+"Yeniden okunuyor… {0} / {1}": "다시 판독 중… {0} / {1}",
+"{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{0}장 중 {1}장 판독됨, {2}장은 아직 판독할 수 없습니다."
 }
