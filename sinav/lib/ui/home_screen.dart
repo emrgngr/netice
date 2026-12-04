@@ -230,7 +230,7 @@ class _Hero extends StatelessWidget {
                 TextSpan(text: '$done', style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: Colors.white)),
                 TextSpan(text: '/${p.dailyGoal}', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: Colors.white.withValues(alpha: .75))),
               ])),
-              Text('soru', style: TextStyle(fontSize: 11.5, color: Colors.white.withValues(alpha: .75))),
+              Text(tr('soru'), style: TextStyle(fontSize: 11.5, color: Colors.white.withValues(alpha: .75))),
             ]),
           ),
         ]),

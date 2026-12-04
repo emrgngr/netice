@@ -128,8 +128,16 @@ class _ShellState extends State<Shell> {
                           ),
                       ]),
                       const SizedBox(height: 3),
-                      Text(_items[i].$3,
-                          style: TextStyle(fontSize: 11.5, fontWeight: tab == i ? FontWeight.w800 : FontWeight.w600, color: tab == i ? c.accInk : c.mute)),
+                      // Uzun dillerde (Almanca vb.) ad tek satıra sığacak kadar küçülür.
+                      Padding(
+                        padding: const EdgeInsets.symmetric(horizontal: 2),
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: Text(_items[i].$3,
+                              maxLines: 1,
+                              style: TextStyle(fontSize: 11.5, fontWeight: tab == i ? FontWeight.w800 : FontWeight.w600, color: tab == i ? c.accInk : c.mute)),
+                        ),
+                      ),
                     ]),
                   ),
                 ),

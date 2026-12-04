@@ -19,6 +19,8 @@ for f in glob.glob('lib/**/*.dart', recursive=True):
     # Başka bir metnin içinde (${tr('...')}) geçen çağrılar.
     for m in re.finditer(r"\$\{tr\('((?:[^'\\$]|\\.)*)'", s):
         keys.add(m.group(1).replace("\\'", "'"))
+# Değişkenden çevrilen metinler (ör. podcast uzunluk adları).
+keys |= set(json.load(open('tool/l10n/ek.json', encoding='utf-8')))
 json.dump(sorted(keys), open('tool/l10n/_kaynak.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(keys), 'metin')
 

@@ -260,7 +260,7 @@ Future<void> makePodcast(BuildContext context, {LibraryNote? note, Topic? topic}
               const SizedBox(height: 8),
               SegmentedButton<PodcastLength>(
                 segments: [
-                  for (final l in PodcastLength.values) ButtonSegment(value: l, label: Text('${l.label}\n~${l.minutes} dk', textAlign: TextAlign.center)),
+                  for (final l in PodcastLength.values) ButtonSegment(value: l, label: Text('${tr(l.label)}\n~${tr('{0} dk', [l.minutes])}', textAlign: TextAlign.center)),
                 ],
                 selected: {length},
                 showSelectedIcon: false,
@@ -345,7 +345,7 @@ class _EpisodeCard extends StatelessWidget {
             Text(e.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
             const SizedBox(height: 3),
             Text(
-              tr('{0} · {1} · {2} bölüm{3}', [e.length.label, fmtDuration(e.estimate.inSeconds), e.chapters.length - 2, done > 0 ? tr(' · %{0} dinlendi', [(done * 100).round()]) : '']),
+              tr('{0} · {1} · {2} bölüm{3}', [tr(e.length.label), fmtDuration(e.estimate.inSeconds), e.chapters.length - 2, done > 0 ? tr(' · %{0} dinlendi', [(done * 100).round()]) : '']),
               style: TextStyle(color: c.sub, fontSize: 12.5),
             ),
             if (done > 0) ...[const SizedBox(height: 6), Bar(value: done)],

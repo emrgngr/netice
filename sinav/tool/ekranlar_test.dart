@@ -1,5 +1,6 @@
 // Netice Sınav ekran görüntüleri: build/ekranlar/*.png
 // flutter test tool/ekranlar_test.dart
+import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' as ui;
 
@@ -18,6 +19,7 @@ import 'package:netice_sinav/core/podcast_player.dart';
 import 'package:netice_sinav/ui/library_screen.dart';
 import 'package:netice_sinav/ui/podcast_screen.dart';
 import 'package:netice_sinav/core/progress.dart';
+import 'package:netice_sinav/l10n/l10n.dart';
 import 'package:netice_sinav/ui/onboarding_screen.dart';
 import 'package:netice_sinav/ui/daily_pack_screen.dart';
 import 'package:netice_sinav/ui/duel_screen.dart';
@@ -52,6 +54,9 @@ Future<void> loadFonts() async {
 Widget app(Progress p, bool night, Widget home) => ProgressScope(
       progress: p,
       child: MaterialApp(
+        locale: L10n.locale,
+        supportedLocales: [for (final l in AppLanguage.all) Locale(l.code)],
+        localizationsDelegates: GlobalMaterialLocalizations.delegates,
         debugShowCheckedModeBanner: false,
         theme: buildTheme(night ? SinavColors.night : SinavColors.day),
         home: home,
@@ -74,13 +79,20 @@ Future<void> shot(WidgetTester tester, Widget w, Size size, String name, {Future
     final b = tester.renderObject<RenderRepaintBoundary>(find.byKey(const ValueKey('shot')));
     final img = await b.toImage(pixelRatio: 2);
     final data = await img.toByteData(format: ui.ImageByteFormat.png);
-    final f = File('build/ekranlar/$name.png');
+    final f = File(_dil == 'tr' ? 'build/ekranlar/$name.png' : 'build/ekranlar/$_dil/$name.png');
     f.parent.createSync(recursive: true);
     f.writeAsBytesSync(data!.buffer.asUint8List());
   });
 }
 
+/// Başka dilde ekranlar: flutter test tool/ekranlar_test.dart --dart-define=DIL=de → build/ekranlar/de/
+const _dil = String.fromEnvironment('DIL', defaultValue: 'tr');
+
 void main() {
+  if (_dil != 'tr') {
+    Map<String, String> load(String c) => (jsonDecode(File('assets/l10n/$c.json').readAsStringSync()) as Map).cast<String, String>();
+    L10n.debugSet(_dil, {...load('en'), ...load(_dil)});
+  }
   testWidgets('ekranlar', (tester) async {
     debugDisableShadows = false;
     await tester.runAsync(loadFonts);
@@ -93,7 +105,7 @@ void main() {
       await shot(tester, app(p, night, const Shell()), tel, 'tel_01_ana_$m');
       await shot(tester, app(p, night, const Shell()), pc, 'pc_01_ana_$m');
       await shot(tester, app(p, night, const Shell()), tel, 'tel_02_calis_$m', then: () async {
-        await tester.tap(find.text('Çalış').last);
+        await tester.tap(find.text(tr('Çalış')).last);
       });
       await shot(tester, app(p, night, TopicScreen(topic: topic)), tel, 'tel_03_konu_ozeti_$m');
       await shot(tester, app(p, night, HapScreen(title: topic.title, haps: topic.haps)), tel, 'tel_04_hap_bilgi_$m');
@@ -105,13 +117,13 @@ void main() {
       await shot(tester, app(p, night, ResultScreen(result: last, questions: Content.questionsOf('kpss_lisans').take(18).toList(), answers: List.generate(18, (i) => i % 5 == 0 ? null : (i % 3)))), tel,
           'tel_06_sonuc_$m');
       await shot(tester, app(p, night, const Shell()), tel, 'tel_07_deneme_$m', then: () async {
-        await tester.tap(find.text('Deneme').last);
+        await tester.tap(find.text(tr('Deneme')).last);
       });
       await shot(tester, app(p, night, const Shell()), tel, 'tel_08_defter_$m', then: () async {
-        await tester.tap(find.text('Defter').last);
+        await tester.tap(find.text(tr('Defter')).last);
       });
       await shot(tester, app(p, night, const Shell()), tel, 'tel_09_profil_rozetler_$m', then: () async {
-        await tester.tap(find.text('Profil').last);
+        await tester.tap(find.text(tr('Profil')).last);
       });
       await shot(tester, app(p, night, const DailyPackScreen()), tel, 'tel_10_gunluk_paket_$m');
       await shot(tester, app(p, night, const DuelScreen()), tel, 'tel_11_duello_$m');
@@ -123,7 +135,7 @@ void main() {
       }
       await shot(tester, app(p, night, const AdAdminScreen()), pc, 'pc_20_reklam_yonetimi_$m');
       await shot(tester, app(p, night, const Shell()), pc, 'pc_02_konu_$m', then: () async {
-        await tester.tap(find.text('Çalış').last);
+        await tester.tap(find.text(tr('Çalış')).last);
       });
     }
     // Yeni reklam türleri: tam ekran ve sponsorlu hap kartı (örnek görsellerle).
@@ -144,9 +156,9 @@ void main() {
         await shot(tester, app(p, night, AdInterstitial(ad: tam, files: [File(tam.media)])), tel, 'tel_21_tam_ekran_reklam_$m', then: decode);
         await shot(tester, app(p, night, HapScreen(title: topic.title, haps: topic.haps)), tel, 'tel_22_sponsorlu_hap_karti_$m', then: () async {
           for (var k = 0; k < 3; k++) {
-            await tester.tap(find.text('Cevabı göster'));
+            await tester.tap(find.text(tr('Cevabı göster')));
             await tester.pump(const Duration(milliseconds: 500));
-            await tester.tap(find.text('Biliyorum'));
+            await tester.tap(find.text(tr('Biliyorum')));
             await tester.pump(const Duration(milliseconds: 500));
           }
           await decode();

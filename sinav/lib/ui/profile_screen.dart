@@ -111,13 +111,13 @@ class ProfileScreen extends StatelessWidget {
         ),
         const SizedBox(height: 12),
         Row(children: [
-          Expanded(child: _Stat('🔥', '${p.liveStreak}', 'seri')),
+          Expanded(child: _Stat('🔥', '${p.liveStreak}', tr('seri'))),
           const SizedBox(width: 8),
           Expanded(child: _Stat('🏅', '${p.bestStreak}', tr('en uzun'))),
           const SizedBox(width: 8),
-          Expanded(child: _Stat('✏️', '${p.totalAnswered}', 'soru')),
+          Expanded(child: _Stat('✏️', '${p.totalAnswered}', tr('soru'))),
           const SizedBox(width: 8),
-          Expanded(child: _Stat('🎧', (p.totalFocus / 60).toStringAsFixed(1).replaceAll('.', ','), 'saat')),
+          Expanded(child: _Stat('🎧', (p.totalFocus / 60).toStringAsFixed(1).replaceAll('.', ','), tr('saat'))),
         ]),
         SectionTitle(tr('Rozetler'), action: '$earned / ${Badges.all.length}'),
         LayoutBuilder(builder: (context, box) {
