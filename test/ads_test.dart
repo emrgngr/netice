@@ -9,7 +9,7 @@ import 'package:netice/core/store.dart';
 import 'package:netice/main.dart';
 import 'package:netice/ui/ad_admin_screen.dart';
 import 'package:netice/ui/ad_slot.dart';
-import 'package:netice/ui/logo.dart';
+import 'package:netice/ui/widgets.dart';
 import 'package:netice/ui/settings_screen.dart';
 
 void main() {
@@ -414,7 +414,7 @@ void main() {
       ),
     );
     await tester.pump();
-    final logo = find.byType(NeticeMark);
+    final logo = find.byType(AppLogo);
     await tester.scrollUntilVisible(logo, 400, scrollable: find.byType(Scrollable).first);
     await tester.pump();
     Future<void> taps(int n) => tester.runAsync(() async {
