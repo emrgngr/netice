@@ -58,6 +58,9 @@ class PodcastEpisode {
   final DateTime created;
   final List<PodChapter> chapters;
 
+  /// Yapay zekâyla özetlendi mi (yoksa internetsiz cümle seçimi).
+  final bool ai;
+
   const PodcastEpisode({
     required this.id,
     required this.title,
@@ -65,6 +68,7 @@ class PodcastEpisode {
     required this.length,
     required this.created,
     required this.chapters,
+    this.ai = false,
   });
 
   int get words => chapters.fold(0, (a, c) => a + c.lines.fold(0, (b, l) => b + l.words));
@@ -102,6 +106,7 @@ class PodcastEpisode {
         'uzunluk': length.key,
         'tarih': created.toIso8601String(),
         'bolumler': [for (final c in chapters) c.toJson()],
+        if (ai) 'yz': true,
       };
 
   factory PodcastEpisode.fromJson(Map<String, dynamic> j) => PodcastEpisode(
@@ -114,6 +119,7 @@ class PodcastEpisode {
           for (final c in (j['bolumler'] as List? ?? const []))
             if (c is Map) PodChapter.fromJson(c.cast<String, dynamic>()),
         ],
+        ai: j['yz'] == true,
       );
 }
 
@@ -203,6 +209,57 @@ class PodcastBuilder {
       length: length,
       created: now ?? DateTime.now(),
       chapters: [_intro(title, body), ...body],
+    );
+  }
+
+  /// Yapay zekânın yazdığı iki sunuculu metinden: [data] sunucunun cevabı
+  /// (`chapters[{title, lines[{host, text}]}]`, `key_points`, `quiz`).
+  static PodcastEpisode fromAi({
+    required String id,
+    required String title,
+    required Map<String, dynamic> data,
+    String source = '',
+    PodcastLength length = PodcastLength.medium,
+    DateTime? now,
+  }) {
+    final chapters = <PodChapter>[];
+    for (final c in (data['chapters'] as List? ?? const [])) {
+      if (c is! Map) continue;
+      final lines = <PodLine>[
+        for (final l in (c['lines'] as List? ?? const []))
+          if (l is Map && '${l['text'] ?? ''}'.trim().isNotEmpty) PodLine(speakable('${l['text']}'), second: l['host'] == 'B'),
+      ];
+      if (lines.isNotEmpty) chapters.add(PodChapter('${c['title'] ?? ''}'.trim().isEmpty ? '${chapters.length + 1}. bölüm' : '${c['title']}'.trim(), lines));
+    }
+    final keys = [for (final k in (data['key_points'] as List? ?? const [])) '$k'.trim()].where((k) => k.isNotEmpty).toList();
+    if (keys.isNotEmpty) {
+      chapters.add(PodChapter('Unutma!', [
+        const PodLine('Şimdi sınavdan önce mutlaka aklında kalması gerekenler.', second: true),
+        for (var i = 0; i < keys.length; i++) PodLine('${_ordinal(i)} ${speakable(keys[i])}'),
+      ]));
+    }
+    final quiz = <Question>[
+      for (final (i, q) in (data['quiz'] as List? ?? const []).indexed)
+        if (q is Map && (q['options'] as List?) != null)
+          Question('yz$i', '${q['question']}', [for (final o in q['options'] as List) '$o'], (q['answer'] as num?)?.toInt() ?? 0, '${q['explanation'] ?? ''}'),
+    ].where((q) => q.answer >= 0 && q.answer < q.options.length && q.options.length >= 2).toList();
+    if (quiz.isNotEmpty) chapters.add(_quiz(quiz));
+    final body = [
+      ...chapters,
+      PodChapter('Kapanış', [
+        PodLine('"${speakable(title)}" bölümünün sonuna geldik.'),
+        if (keys.isNotEmpty) PodLine('Kısaca hatırlatalım: ${speakable(keys.first)}', second: true),
+        const PodLine('Tekrar dinlemek istediğin yere bölüm listesinden dönebilirsin. Başarılar, bir sonraki bölümde görüşmek üzere!'),
+      ]),
+    ];
+    return PodcastEpisode(
+      id: id,
+      title: title,
+      source: source,
+      length: length,
+      created: now ?? DateTime.now(),
+      chapters: [_intro(title, body), ...body],
+      ai: true,
     );
   }
 

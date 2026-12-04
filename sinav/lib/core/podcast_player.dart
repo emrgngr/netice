@@ -107,8 +107,83 @@ class PodcastPlayer extends BaseAudioHandler {
       }
       await _tts.setLanguage('tr-TR');
       await _tts.setVolume(1.0);
+      if (Platform.isAndroid) {
+        // Doğal duraklamalar ve kuyruğun kesilmemesi için.
+        await _tts.setQueueMode(0);
+      }
     } catch (_) {}
   }
+
+  /// Cihazdaki [lang] sesleri, en doğal olan önce. Kurulu olmayan (indirilmemiş)
+  /// sesler sona konur.
+  Future<List<TtsVoice>> voices([String lang = 'tr']) async {
+    if (debugSilent) return const [];
+    await _initTts();
+    try {
+      final raw = await _tts.getVoices;
+      final out = <TtsVoice>[];
+      final seen = <String>{};
+      for (final v in (raw as List? ?? const [])) {
+        if (v is! Map) continue;
+        final m = v.map((k, x) => MapEntry('$k', '$x'));
+        final loc = (m['locale'] ?? '').replaceAll('_', '-');
+        if (!loc.toLowerCase().startsWith(lang.toLowerCase())) continue;
+        final name = m['name'] ?? '';
+        if (name.isEmpty || !seen.add(name)) continue;
+        out.add(TtsVoice(name, loc, quality: m['quality'] ?? '', network: m['network_required'] == '1', notInstalled: (m['features'] ?? '').contains('notInstalled'), gender: m['gender'] ?? ''));
+      }
+      out.sort((a, b) => b.score.compareTo(a.score));
+      return out;
+    } catch (_) {
+      return const [];
+    }
+  }
+
+  /// Seçili sesler (A öğretmen, B öğrenci). Kullanıcı seçmediyse en iyi iki
+  /// farklı ses; mümkünse biri kadın biri erkek.
+  Future<(TtsVoice?, TtsVoice?)> _pickVoices() async {
+    if (_picked != null) return _picked!;
+    final list = (await voices()).where((v) => !v.notInstalled).toList();
+    TtsVoice? byName(String n) => n.isEmpty ? null : list.where((v) => v.name == n).firstOrNull;
+    final a = byName(_lib.voiceA) ?? list.firstOrNull;
+    var b = byName(_lib.voiceB);
+    if (b == null && a != null) {
+      final others = list.where((v) => v.name != a.name && v.network == a.network).toList();
+      b = others.where((v) => a.gender.isNotEmpty && v.gender.isNotEmpty && v.gender != a.gender).firstOrNull ??
+          others.firstOrNull ??
+          list.where((v) => v.name != a.name).firstOrNull;
+    }
+    return _picked = (a, b);
+  }
+
+  (TtsVoice?, TtsVoice?)? _picked;
+  String? _voice;
+
+  /// Ses seçimi değişince çağrılır.
+  void resetVoices() {
+    _picked = null;
+    _voice = null;
+  }
+
+  /// Bir sesi dener (seçim ekranında "Dinle").
+  Future<void> preview(TtsVoice v, String text) async {
+    if (debugSilent) return;
+    await _initTts();
+    await _halt();
+    _bump();
+    try {
+      await _tts.setVoice({'name': v.name, 'locale': v.locale});
+      _voice = null;
+      _lang = null;
+      await _tts.setSpeechRate(_rate);
+      await _tts.setPitch(1.0);
+      await _tts.speak(text);
+    } catch (_) {}
+  }
+
+  /// Platforma göre doğal hız: Android'de 0.5, iOS/macOS'ta 0.5 normaldir;
+  /// Windows'ta 1.0.
+  double get _rate => Platform.isWindows ? (1.0 * _lib.speed).clamp(0.5, 3.0) : (0.5 * _lib.speed).clamp(0.1, 1.0);
 
   /// Bölümü açar; [restart] değilse kalınan yerden başlar.
   Future<void> open(PodcastEpisode e, {bool autoplay = true, bool restart = false}) async {
@@ -230,9 +305,22 @@ class PodcastPlayer extends BaseAudioHandler {
       if (lang != _lang) {
         await _tts.setLanguage(lang);
         _lang = lang;
+        _voice = null;
       }
-      await _tts.setSpeechRate((0.5 * _lib.speed).clamp(0.1, 1.0));
-      await _tts.setPitch(_lib.twoVoices && l.second ? 1.18 : 1.0);
+      var pitch = 1.0;
+      if (lang == 'tr-TR') {
+        final (a, b) = await _pickVoices();
+        final second = _lib.twoVoices && l.second;
+        final v = second ? (b ?? a) : a;
+        if (v != null && v.name != _voice) {
+          await _tts.setVoice({'name': v.name, 'locale': v.locale});
+          _voice = v.name;
+        }
+        // Tek ses varsa ikinci sunucu hafif farklı tonla konuşur.
+        if (second && (b == null || b.name == a?.name)) pitch = 1.1;
+      }
+      await _tts.setSpeechRate(_rate);
+      await _tts.setPitch(pitch);
       await _tts.speak(l.text);
     } catch (_) {
       await Future<void>.delayed(const Duration(seconds: 1));
@@ -336,5 +424,37 @@ class PodcastPlayer extends BaseAudioHandler {
         if (e.elapsed(c, l) >= position) return _jump(c, l);
       }
     }
+  }
+}
+
+/// Cihazın bir konuşma sesi.
+class TtsVoice {
+  final String name, locale, quality, gender;
+  final bool network, notInstalled;
+  const TtsVoice(this.name, this.locale, {this.quality = '', this.network = false, this.notInstalled = false, this.gender = ''});
+
+  /// Doğallık sırası: premium/enhanced (iOS), very high/high (Android).
+  int get score {
+    final q = switch (quality.toLowerCase()) {
+      'premium' || 'very high' => 50,
+      'enhanced' || 'high' => 40,
+      'normal' || 'default' => 20,
+      'low' => 10,
+      _ => 15,
+    };
+    return q + (network ? 3 : 5) - (notInstalled ? 100 : 0) - (name.toLowerCase().contains('compact') ? 15 : 0);
+  }
+
+  /// Seçim listesinde gösterilecek ad.
+  String label(int i) {
+    final q = switch (quality.toLowerCase()) {
+      'premium' => tr('Çok doğal'),
+      'very high' || 'enhanced' => tr('Doğal'),
+      'high' => tr('İyi'),
+      _ => tr('Standart'),
+    };
+    final g = switch (gender.toLowerCase()) { 'female' => tr('Kadın'), 'male' => tr('Erkek'), _ => '' };
+    final short = name.contains('#') ? name.split('#').last : name;
+    return [tr('Ses {0}', [i + 1]), q, if (g.isNotEmpty) g, if (network) tr('İnternetle'), short].join(' · ');
   }
 }

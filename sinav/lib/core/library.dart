@@ -50,6 +50,12 @@ class Library extends ChangeNotifier {
   double speed = 1.0;
   bool twoVoices = true;
 
+  /// Podcast metnini yapay zekâ yazsın mı (son seçim hatırlanır).
+  bool podcastAi = true;
+
+  /// Seçilen sesler (cihazın ses adları; boşsa en iyi ses otomatik seçilir).
+  String voiceA = '', voiceB = '';
+
   bool _loaded = false;
   Timer? _save;
 
@@ -87,6 +93,9 @@ class Library extends ChangeNotifier {
       }
       speed = ((j['hiz'] as num?)?.toDouble() ?? 1.0).clamp(.75, 2.0);
       twoVoices = j['ikiSes'] != false;
+      podcastAi = j['podYz'] != false;
+      voiceA = '${j['sesA'] ?? ''}';
+      voiceB = '${j['sesB'] ?? ''}';
       notifyListeners();
     } catch (_) {}
   }
@@ -103,6 +112,9 @@ class Library extends ChangeNotifier {
           'konumlar': positions,
           'hiz': speed,
           'ikiSes': twoVoices,
+          'podYz': podcastAi,
+          'sesA': voiceA,
+          'sesB': voiceB,
         }));
       } catch (_) {}
     });
@@ -158,6 +170,17 @@ class Library extends ChangeNotifier {
 
   void setTwoVoices(bool v) {
     twoVoices = v;
+    _changed();
+  }
+
+  void setPodcastAi(bool v) {
+    podcastAi = v;
+    _changed();
+  }
+
+  void setVoices({String? a, String? b}) {
+    if (a != null) voiceA = a;
+    if (b != null) voiceB = b;
     _changed();
   }
 }

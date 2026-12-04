@@ -180,6 +180,9 @@ class Progress extends ChangeNotifier {
   String splashStyle = 'sinav';
   bool splashSound = true;
 
+  /// Açılış sesi çeşidi: sinematik, piyano, kristal, enerjik, klasik.
+  String splashTune = 'sinematik';
+
   /// Rastgele cihaz kimliği: yalnız yapay zekâ kotası için (kişisel bilgi değil).
   String deviceId = '';
 
@@ -406,9 +409,10 @@ class Progress extends ChangeNotifier {
     _changed();
   }
 
-  void setSplash({String? style, bool? sound}) {
+  void setSplash({String? style, bool? sound, String? tune}) {
     if (style != null) splashStyle = style;
     if (sound != null) splashSound = sound;
+    if (tune != null) splashTune = tune;
     _changed();
   }
 
@@ -700,6 +704,7 @@ class Progress extends ChangeNotifier {
         'mockWeeks': mockWeeks.toList(),
         'prefs': prefs,
         'splashSound': splashSound,
+        'splashTune': splashTune,
         'aiPlan': aiPlan,
         'exams': exams,
         'active': activeExam,
@@ -762,6 +767,7 @@ class Progress extends ChangeNotifier {
         for (final x in (m['prefs'] as List?) ?? const []) {for (final e in (x as Map).entries) '${e.key}': '${e.value}'}
       ]);
     splashSound = m['splashSound'] != false;
+    splashTune = splashTunes.contains(m['splashTune']) ? m['splashTune'] as String : 'sinematik';
     aiPlan = '${m['aiPlan'] ?? ''}';
     exams = strs(m['exams']);
     activeExam = '${m['active'] ?? 'kpss_lisans'}';
@@ -819,3 +825,8 @@ class Progress extends ChangeNotifier {
     duelsWon = (m['duelsWon'] as num?)?.toInt() ?? 0;
   }
 }
+
+/// Açılış sesi çeşitleri (assets/sounds/acilis_ADI.mp3; klasik → acilis_sinav.mp3).
+const splashTunes = ['sinematik', 'piyano', 'kristal', 'enerjik', 'klasik'];
+
+String splashTuneAsset(String tune) => 'sounds/acilis_${tune == 'klasik' ? 'sinav' : tune}.mp3';

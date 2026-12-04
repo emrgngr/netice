@@ -1,6 +1,7 @@
 /// Netice Sınav yapay zekâ asistanı (Netice sunucusu üzerinden).
 ///
-/// Üç iş: yanlışımı açıkla, fotoğraftan soru çöz, haftalık çalışma planı.
+/// İşler: yanlışımı açıkla, fotoğraftan soru çöz, haftalık çalışma planı,
+/// nottan/konudan iki sunuculu podcast metni.
 /// Hesap gerekmez; kota rastgele bir cihaz kimliğiyle sayılır. Soru ve
 /// fotoğraflar sunucuda saklanmaz.
 library;
@@ -30,6 +31,7 @@ class AiError implements Exception {
         'offline' => tr('İnternet bağlantısı yok. Bağlanınca tekrar dene.'),
         'bad_image' => tr('Fotoğraf okunamadı ya da çok büyük. Daha yakından, net bir fotoğraf çek.'),
         'refused' => tr('Asistan bu isteğe yardımcı olamıyor.'),
+        'too_short' => tr('Metin çok kısa. Biraz daha uzun bir not ekle.'),
         'not_configured' => tr('Asistan henüz hazır değil. Yakında açılacak.'),
         _ => tr('Asistana ulaşılamadı. Biraz sonra tekrar dene.'),
       };
@@ -115,4 +117,14 @@ class SinavAi {
       'unread': [for (final t in topics.where((t) => !p.readTopics.contains(t.id)).take(12)) t.title],
     });
   }
+
+  /// Podcast: metin gerçekten özetlenir, iki sunuculu sohbete çevrilir.
+  /// [minutes] 4, 8 ya da 15; [quiz] sonda sorulacak soru sayısı (0–4).
+  static Future<AiAnswer> podcast(Progress p, {required String title, required String text, required int minutes, int quiz = 0}) => _send(p, {
+        'kind': 'podcast',
+        'title': title,
+        'text': text.length > 24000 ? text.substring(0, 24000) : text,
+        'minutes': minutes,
+        'quiz': quiz,
+      });
 }

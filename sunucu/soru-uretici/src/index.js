@@ -248,7 +248,7 @@ export async function handleSinav(request, env) {
     ip: Number(env.SINAV_DAILY_IP_LIMIT) || 100,
     allMonth: Number(env.SINAV_MONTHLY_LIMIT) || 3000,
   };
-  const need = sinavCost(req.kind);
+  const need = sinavCost(req.kind, req);
   const [usedDevice, usedIp, usedAll] = await Promise.all([readCount(kv, keys.device), readCount(kv, keys.ip), readCount(kv, keys.allMonth)]);
   if (usedDevice + need > limits.device) return json({ error: "quota", message: "Monthly limit reached", used: usedDevice, limit: limits.device }, 429);
   if (usedIp + need > limits.ip || usedAll + need > limits.allMonth) return fail("busy", "Daily limit reached, try again tomorrow", 429);
@@ -260,7 +260,7 @@ export async function handleSinav(request, env) {
     response = await client.messages
       .stream({
         model,
-        max_tokens: 4000,
+        max_tokens: req.kind === "podcast" ? 16000 : 4000,
         system: SINAV_SYSTEM,
         messages: [{ role: "user", content: sinavPrompt(req) }],
         output_config: { effort: "low", format: { type: "json_schema", schema: sinavSchema(req.kind) } },

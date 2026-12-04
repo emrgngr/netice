@@ -4,6 +4,7 @@
 //   explain  "Yanlışımı açıkla": soru, şıklar, doğru cevap ve öğrencinin cevabı → adım adım anlatım
 //   photo    "Fotoğraftan soru": çözemediği sorunun fotoğrafı → adım adım çözüm (cevabı en sonda)
 //   plan     "Haftalık plan": sınav, kalan gün, zayıf konular, günlük hedef → 7 günlük plan
+//   podcast  "Podcast": not ya da konu metni → iki sunuculu, gerçekten özetlenmiş sohbet metni
 //
 // Soru ve fotoğraflar saklanmaz; yalnız kota sayaçları tutulur (cihaz kimliği, ay, adet).
 // Maliyet: anlatım ve plan en ucuz modelle (MODEL_LIGHT), fotoğraf çözümü orta modelle (MODEL).
@@ -20,10 +21,14 @@ export const SINAV_LIMITS = {
   maxText: 4000,
   maxImageChars: 4_000_000, // ~3 MB görsel (base64)
   maxTopics: 20,
+  maxPodcastText: 24000,
 };
 
+/** Podcast süresi (dakika) → hedef kelime (Türkçe ~130 kelime/dk). */
+export const podcastWords = (minutes) => Math.round(minutes * 130);
+
 /** İş başına kota birimi (fotoğraf çözümü daha pahalı model kullanır). */
-export const sinavCost = (kind) => (kind === "photo" ? 3 : 1);
+export const sinavCost = (kind, req) => (kind === "photo" ? 3 : kind === "podcast" ? (req?.minutes >= 12 ? 3 : 2) : 1);
 
 const str = (v, max) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 
@@ -58,7 +63,13 @@ export function parseSinavRequest(body) {
     const list = (v) => (Array.isArray(v) ? v.slice(0, SINAV_LIMITS.maxTopics).map((x) => str(x, 120)).filter(Boolean) : []);
     return { kind, lang, exam, daysLeft: days, dailyGoal: goal, weak: list(body.weak), unread: list(body.unread), subjects: list(body.subjects) };
   }
-  throw new SinavError("bad_kind", "kind must be explain, photo or plan");
+  if (kind === "podcast") {
+    const text = str(body.text, SINAV_LIMITS.maxPodcastText);
+    if (text.split(/\s+/).filter(Boolean).length < 15) throw new SinavError("too_short", "Text is too short");
+    const minutes = [4, 8, 15].includes(Number(body.minutes)) ? Number(body.minutes) : 8;
+    return { kind, lang, exam, title: str(body.title, 160), text, minutes, quiz: Math.max(0, Math.min(4, Math.round(Number(body.quiz) || 0))) };
+  }
+  throw new SinavError("bad_kind", "kind must be explain, photo, plan or podcast");
 }
 
 const LANG_RULE = (lang) =>
@@ -97,6 +108,32 @@ Explain to the student, step by step, why ${L(q.answer)} is correct${q.chosen >=
         text: `${LANG_RULE(req.lang)}
 Exam: ${req.exam || "unknown"}. ${req.note ? `Student's note: ${req.note}` : ""}
 The photo shows a question the student could not solve. Read it carefully (transcribe it in "question"). Solve it step by step, explaining the idea behind each step so the student learns the method, and give the final answer last. If the photo is unreadable or is not a question, set "problem" and leave the rest empty.`,
+      },
+    ];
+  }
+  if (req.kind === "podcast") {
+    const words = podcastWords(req.minutes);
+    return [
+      {
+        type: "text",
+        text: `${LANG_RULE(req.lang)}
+Exam: ${req.exam || "unknown"}
+Title: ${req.title || "(none)"}
+
+<source>
+${req.text}
+</source>
+
+Turn the source into a study podcast episode of about ${words} spoken words (≈${req.minutes} minutes), for a student who will only LISTEN (no screen).
+Two hosts talk: "A" is the teacher-host who explains, "B" is a curious student-host who asks the questions a real student would ask, reacts briefly, and sometimes summarises in their own words.
+Rules:
+- Really summarise: rewrite in natural spoken language, do not read the source sentence by sentence. Keep every fact correct and taken from the source; never add facts that are not in the source.
+- Order: what matters most for the exam first. Group into 3-6 chapters with short titles.
+- Explain hard terms simply, give one memorable example or mnemonic per chapter, and point out typical exam traps.
+- Lines are short (1-3 sentences) so they sound natural when read by text-to-speech. Write numbers, dates, abbreviations and symbols the way they are spoken (e.g. "yüzde 40", "on dokuzuncu yüzyıl", "milattan önce"). No Markdown, emojis, brackets or lists.
+- "key_points": 3-6 must-remember sentences for the final recap.
+${req.quiz > 0 ? `- "quiz": ${req.quiz} short multiple-choice questions (A-D) testing the most important points, answer index 0-3 and a one-sentence explanation.` : `- "quiz": empty array.`}
+Do not write a greeting or a goodbye; the app adds them.`,
       },
     ];
   }
@@ -144,6 +181,45 @@ export function sinavSchema(kind) {
       },
     };
   }
+  if (kind === "podcast") {
+    return {
+      type: "object",
+      additionalProperties: false,
+      required: ["chapters", "key_points", "quiz"],
+      properties: {
+        chapters: {
+          type: "array",
+          items: {
+            type: "object",
+            additionalProperties: false,
+            required: ["title", "lines"],
+            properties: {
+              title: { type: "string" },
+              lines: {
+                type: "array",
+                items: {
+                  type: "object",
+                  additionalProperties: false,
+                  required: ["host", "text"],
+                  properties: { host: { type: "string", enum: ["A", "B"] }, text: { type: "string" } },
+                },
+              },
+            },
+          },
+        },
+        key_points: { type: "array", items: { type: "string" } },
+        quiz: {
+          type: "array",
+          items: {
+            type: "object",
+            additionalProperties: false,
+            required: ["question", "options", "answer", "explanation"],
+            properties: { question: { type: "string" }, options: { type: "array", items: { type: "string" } }, answer: { type: "integer" }, explanation: { type: "string" } },
+          },
+        },
+      },
+    };
+  }
   return {
     type: "object",
     additionalProperties: false,
@@ -172,6 +248,18 @@ export function cleanSinav(kind, o) {
   }
   if (kind === "photo") {
     return { question: s(o.question, 3000), steps: arr(o.steps, 12), answer: s(o.answer, 600), remember: s(o.remember, 400), problem: s(o.problem, 400) };
+  }
+  if (kind === "podcast") {
+    const chapters = (Array.isArray(o.chapters) ? o.chapters : []).slice(0, 10).map((c) => ({
+      title: s(c?.title, 120),
+      lines: (Array.isArray(c?.lines) ? c.lines : []).slice(0, 120).map((l) => ({ host: l?.host === "B" ? "B" : "A", text: s(l?.text, 900) })).filter((l) => l.text),
+    })).filter((c) => c.lines.length);
+    const quiz = (Array.isArray(o.quiz) ? o.quiz : []).slice(0, 4).map((q) => {
+      const options = arr(q?.options, 5, 300);
+      const answer = Math.round(Number(q?.answer));
+      return { question: s(q?.question, 800), options, answer, explanation: s(q?.explanation, 600) };
+    }).filter((q) => q.question && q.options.length >= 2 && q.answer >= 0 && q.answer < q.options.length);
+    return { chapters, key_points: arr(o.key_points, 8, 400), quiz };
   }
   const days = Array.isArray(o.days) ? o.days.slice(0, 7) : [];
   return {

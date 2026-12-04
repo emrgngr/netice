@@ -54,3 +54,27 @@ test("cihaz kotası dolunca Claude'a gitmeden durur", async () => {
   assert.equal(res.status, 429);
   assert.equal((await res.json()).error, "quota");
 });
+
+test("podcast: ayrıştırma, kota, istem, temizleme", () => {
+  const text = "Tanzimat Fermanı 1839 yılında ilan edildi. Can, mal ve namus güvenliği güvence altına alındı. Vergiler adil toplanacaktı.";
+  const r = parseSinavRequest({ kind: "podcast", title: "Tanzimat", text, minutes: 15, quiz: 9 });
+  assert.equal(r.minutes, 15);
+  assert.equal(r.quiz, 4);
+  assert.equal(parseSinavRequest({ kind: "podcast", text, minutes: 7 }).minutes, 8);
+  assert.throws(() => parseSinavRequest({ kind: "podcast", text: "çok kısa" }));
+  assert.equal(sinavCost("podcast", r), 3);
+  assert.equal(sinavCost("podcast", { minutes: 4 }), 2);
+  assert.equal(sinavModel({}, "podcast"), "claude-haiku-5-5");
+  const p = sinavPrompt(r)[0].text;
+  assert.match(p, /about 1950 spoken words/);
+  assert.match(p, /<source>\nTanzimat/);
+  const c = cleanSinav("podcast", {
+    chapters: [{ title: "Giriş", lines: [{ host: "B", text: "Neden önemli?" }, { host: "X", text: "Çünkü..." }, { host: "A", text: "" }] }, { title: "Boş", lines: [] }],
+    key_points: ["1839", ""],
+    quiz: [{ question: "Ne zaman?", options: ["1839", "1856"], answer: 0, explanation: "" }, { question: "Bozuk", options: ["a"], answer: 3, explanation: "" }],
+  });
+  assert.equal(c.chapters.length, 1);
+  assert.deepEqual(c.chapters[0].lines.map((l) => l.host), ["B", "A"]);
+  assert.deepEqual(c.key_points, ["1839"]);
+  assert.equal(c.quiz.length, 1);
+});
