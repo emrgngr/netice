@@ -115,6 +115,8 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     await SchedulerBinding.instance.endOfFrame;
     await SchedulerBinding.instance.endOfFrame;
     if (!mounted) return;
+    // Açılışın sonunda beliren logo görüntüsü önceden çözülür (geç belirmesin).
+    unawaited(precacheImage(const AssetImage('assets/icon/netice_icon_1024.png'), context).catchError((_) {}));
     final store = StoreScope.of(context);
     for (var i = 0; i < 40 && !store.loaded; i++) {
       await Future<void>.delayed(const Duration(milliseconds: 25));

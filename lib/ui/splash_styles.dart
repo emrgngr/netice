@@ -48,9 +48,29 @@ class SplashScene extends StatelessWidget {
     final cw = math.min(s.width * 0.62, wide ? 290.0 : 250.0);
     final ch = cw * 1.32;
     final pillA = seg(0.50, 0.56) * (1 - seg(0.58, 0.64));
+    final logoA = seg(0.68, 0.80);
     return Stack(fit: StackFit.expand, children: [
       CustomPaint(painter: _SoftBg(night: night, t: t, glowA: const Color(0xFF8B9CFF), glowB: NColors.emerald)),
       CustomPaint(painter: _ScanPainter(t: t, night: night, cy: cy, tile: tile, wide: wide)),
+      // Kart simgeye dönüşünce asıl Netice logosu (uygulama simgesi) belirir,
+      // ışık onun üzerinden geçer.
+      if (logoA > 0)
+        Positioned(
+          left: s.width / 2 - tile / 2,
+          top: cy - tile / 2,
+          child: Opacity(
+            opacity: logoA,
+            child: SizedBox.square(
+              dimension: tile,
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(tile * 0.26),
+                child: Image.asset('assets/icon/netice_icon_1024.png',
+                    width: tile, height: tile, fit: BoxFit.cover, filterQuality: FilterQuality.high, gaplessPlayback: true),
+              ),
+            ),
+          ),
+        ),
+      if (logoA > 0) CustomPaint(painter: _ScanSweepPainter(t: t, night: night, cy: cy, tile: tile)),
       // "Okundu" rozeti: zümrüt zemin, beyaz yazı.
       if (pillA > 0)
         Positioned(
@@ -583,6 +603,39 @@ class _ScanPainter extends CustomPainter {
 }
 
 double _lerp(double a, double b, double t) => a + (b - a) * t;
+
+/// Logo belirdikten sonra üzerinden geçen ışık (logonun üstünde çizilir).
+class _ScanSweepPainter extends CustomPainter {
+  final double t;
+  final bool night;
+  final double cy;
+  final double tile;
+  _ScanSweepPainter({required this.t, required this.night, required this.cy, required this.tile});
+
+  @override
+  void paint(Canvas canvas, Size s) {
+    final sw = Curves.easeInOutCubic.transform(_clamp01((t - 0.70) / 0.18));
+    if (sw <= 0 || sw >= 1) return;
+    final card = Rect.fromCenter(center: Offset(s.width / 2, cy), width: tile, height: tile);
+    canvas.save();
+    canvas.clipRRect(RRect.fromRectAndRadius(card, Radius.circular(tile * 0.26)));
+    canvas.translate(card.left - tile * 0.7 + sw * tile * 2.2, 0);
+    canvas.skew(-0.45, 0);
+    final band = Rect.fromLTWH(0, card.top - tile * 0.2, tile * 0.32, tile * 1.4);
+    canvas.drawRect(
+        band,
+        Paint()
+          ..shader = LinearGradient(colors: [
+            Colors.white.withValues(alpha: 0),
+            Colors.white.withValues(alpha: 0.28),
+            Colors.white.withValues(alpha: 0),
+          ]).createShader(band));
+    canvas.restore();
+  }
+
+  @override
+  bool shouldRepaint(_ScanSweepPainter o) => o.t != t || o.night != night;
+}
 
 // ======================================================================
 // Zümrüt

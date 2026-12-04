@@ -613,7 +613,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   child: const NeticeMark(size: 30, ink: NColors.ink, showEmpty: false),
                 )
               else
-                const NeticeMark(size: 36),
+                const AppLogo(size: 40),
               const SizedBox(height: 6),
               Text(tr('Netice {0}', [appVersion]), style: const TextStyle(fontWeight: FontWeight.w700)),
               Text(tr('Kâğıttan sonuca, saniyeler içinde.'), style: TextStyle(color: muted, fontSize: 12)),

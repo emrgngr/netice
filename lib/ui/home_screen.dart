@@ -33,7 +33,6 @@ import 'term_screen.dart';
 import '../core/updates.dart';
 import 'update_ui.dart';
 import 'exam_screen.dart';
-import 'logo.dart';
 import 'new_exam_screen.dart';
 import 'bulk_scan_ui.dart';
 import 'camera_scan_screen.dart';
@@ -133,7 +132,7 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
     if (!store.loaded) {
-      return const Scaffold(body: Center(child: NeticeMark(size: 72)));
+      return const Scaffold(body: Center(child: AppLogo(size: 72)));
     }
     if (!store.onboardingDone && !_guideShown) {
       _guideShown = true;
