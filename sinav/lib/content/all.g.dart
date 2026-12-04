@@ -7,6 +7,7 @@ import 'turkce.g.dart';
 import 'matematik.g.dart';
 import 'grammar.g.dart';
 import 'vocabulary.g.dart';
+import 'reading.g.dart';
 import 'almanca.g.dart';
 import 'fransizca.g.dart';
 import 'arapca.g.dart';
@@ -21,6 +22,7 @@ const allSubjects = <Subject>[
   subject_matematik,
   subject_grammar,
   subject_vocabulary,
+  subject_reading,
   subject_almanca,
   subject_fransizca,
   subject_arapca,

@@ -1,0 +1,498 @@
+{
+ "id": "reading",
+ "name": "Reading",
+ "color": "0xFF0891B2",
+ "topics": [
+  {
+   "id": "en_sentence",
+   "title": "Cümle tamamlama",
+   "minutes": 6,
+   "summary": [
+    [
+     "Yöntem",
+     "Önce boşluk dışındaki yarımın bağlacını bul (although, unless, since, even though, if). Bağlaç anlam ilişkisini (zıtlık, şart, sebep) belirler."
+    ],
+    [
+     "Zaman uyumu",
+     "Since + geçmiş → ana cümlede Present Perfect; If + had V3 → would (have) V3; It was not until ... that ..."
+    ],
+    [
+     "Mantık kontrolü",
+     "Dil bilgisi olarak doğru ama anlamca ters düşen şıkları ele: 'Although' varsa iki yarım birbiriyle çelişmelidir."
+    ]
+   ],
+   "mustKnow": [
+    "Although/Even though → beklenmedik sonuç.",
+    "Unless → olumsuz şart (-mazsa).",
+    "The more ..., the more ...",
+    "It was not until X that Y = Y ancak X'te oldu."
+   ],
+   "haps": [
+    {
+     "f": "The more ... kalıbı nasıl tamamlanır?",
+     "b": "the + karşılaştırma: The more you read, the better you write.",
+     "hot": true
+    },
+    {
+     "f": "Since + geçmiş zaman ana cümlede ne ister?",
+     "b": "Present Perfect.",
+     "hot": true
+    }
+   ],
+   "questions": [
+    {
+     "q": "Although the new law was intended to reduce traffic accidents, ----.",
+     "o": [
+      "the number of accidents has actually increased",
+      "it has been very successful so far",
+      "drivers have become much more careful",
+      "the roads are now safer than ever",
+      "the police strongly supported it"
+     ],
+     "a": 0,
+     "e": "Although beklenmedik bir sonuç ister: kazalar azalmadı, arttı."
+    },
+    {
+     "q": "Unless urgent measures are taken, ----.",
+     "o": [
+      "many species may disappear within a few decades",
+      "the environment has been protected successfully",
+      "scientists celebrated their discovery",
+      "the forests were saved last year",
+      "people had planted more trees"
+     ],
+     "a": 0,
+     "e": "Unless + present → gelecekte olası olumsuz sonuç."
+    },
+    {
+     "q": "Since the invention of the printing press, ----.",
+     "o": [
+      "books have become far more accessible to ordinary people",
+      "few people would be able to read",
+      "manuscripts will be copied by hand",
+      "writing had not existed",
+      "people didn't learn to read until recently"
+     ],
+     "a": 0,
+     "e": "Since + geçmiş olay → ana cümlede Present Perfect ve mantıklı sonuç."
+    },
+    {
+     "q": "The more people exercise regularly, ----.",
+     "o": [
+      "the healthier they tend to be",
+      "they will become ill",
+      "so they need less sleep",
+      "as long as they are young",
+      "even though they eat less"
+     ],
+     "a": 0,
+     "e": "The more ..., the + karşılaştırma ...",
+     "l": 1
+    },
+    {
+     "q": "----, the company decided to open new branches abroad.",
+     "o": [
+      "As its sales in the domestic market had grown steadily",
+      "Although it had serious financial problems",
+      "Unless it gets permission",
+      "Even if nobody buys its products",
+      "While it was closing all its factories"
+     ],
+     "a": 0,
+     "e": "Yurt dışında şube açma kararının mantıklı sebebi: iç satışların artması."
+    },
+    {
+     "q": "If governments had invested more in renewable energy decades ago, ----.",
+     "o": [
+      "we would be less dependent on fossil fuels today",
+      "we will reduce pollution next year",
+      "oil prices have fallen sharply",
+      "people use more coal now",
+      "the climate is not changing"
+     ],
+     "a": 0,
+     "e": "Karma şart: geçmiş koşul + bugünkü sonuç (would + V1, today).",
+     "l": 3
+    },
+    {
+     "q": "Just as plants need sunlight to grow, ----.",
+     "o": [
+      "children need care and attention to develop",
+      "animals live in different habitats",
+      "the sun is a star",
+      "some plants grow in deserts",
+      "flowers are colourful"
+     ],
+     "a": 0,
+     "e": "Just as ... benzetme kurar: aynı şekilde çocuklar da gelişmek için ilgiye ihtiyaç duyar."
+    },
+    {
+     "q": "Even though he had little formal education, ----.",
+     "o": [
+      "he became one of the most successful inventors of his time",
+      "he couldn't find any job",
+      "he went to university",
+      "he studied for many years",
+      "he was a teacher at school"
+     ],
+     "a": 0,
+     "e": "Even though zıtlık ister: az eğitime rağmen büyük başarı."
+    },
+    {
+     "q": "----, so scientists are developing drought-resistant crops.",
+     "o": [
+      "Water shortages are expected to become more common",
+      "Rainfall has increased in most regions",
+      "Farmers no longer need water",
+      "Crops grow faster in wet seasons",
+      "Rivers are overflowing every year"
+     ],
+     "a": 0,
+     "e": "Kuraklığa dayanıklı ürün geliştirmenin sebebi su kıtlığıdır."
+    },
+    {
+     "q": "It was not until the 19th century ----.",
+     "o": [
+      "that scientists understood how diseases spread",
+      "when people discovered fire",
+      "which doctors used antibiotics",
+      "because hospitals were built",
+      "while the Romans built roads"
+     ],
+     "a": 0,
+     "e": "It was not until ... that ... kalıbı.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "en_translation",
+   "title": "Çeviri (İngilizce ↔ Türkçe)",
+   "minutes": 6,
+   "summary": [
+    [
+     "Yöntem",
+     "Önce yüklemi ve zamanı, sonra bağlacı (despite, although, not only ... but also), en son ayrıntıları karşılaştır."
+    ],
+    [
+     "Tuzaklar",
+     "Olumsuzluğu ters çeviren, zamanı değiştiren (will/had), miktarı değiştiren (nearly half ↔ more than half) şıklar elenir."
+    ],
+    [
+     "Kalıplar",
+     "It is estimated that = tahmin ediliyor; the longer ..., the less ... = ne kadar ..., o kadar az ...; be consistent with = ile tutarlı olmak."
+    ]
+   ],
+   "mustKnow": [
+    "Despite = -e rağmen; thanks to = sayesinde.",
+    "nearly = neredeyse/yaklaşık; more than = -den fazla.",
+    "Not only ... but also = yalnız ... değil, ... de.",
+    "Edilgen yapı Türkçede -ıl/-ın ile verilir."
+   ],
+   "haps": [
+    {
+     "f": "Çeviride ilk neye bakılır?",
+     "b": "Yüklem, zaman ve bağlaca.",
+     "hot": true
+    },
+    {
+     "f": "It is estimated that ...?",
+     "b": "... olduğu tahmin ediliyor."
+    }
+   ],
+   "questions": [
+    {
+     "q": "„Climate change is one of the most serious threats facing humanity today.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "İklim değişikliği, bugün insanlığın karşı karşıya olduğu en ciddi tehditlerden biridir.",
+      "İklim değişikliği, geçmişte insanlığı tehdit eden tek sorundu.",
+      "İnsanlık bugün iklim değişikliğine karşı ciddi önlemler alıyor.",
+      "İklim değişikliği, insanlığın yakında çözeceği bir tehdittir.",
+      "Bugün insanlık için en ciddi tehdit iklim değişikliği değildir."
+     ],
+     "a": 0,
+     "e": "one of the most serious threats = en ciddi tehditlerden biri; facing = karşı karşıya olduğu.",
+     "l": 1
+    },
+    {
+     "q": "„Despite recent advances in medicine, many diseases still cannot be cured.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Tıptaki son gelişmelere rağmen pek çok hastalık hâlâ tedavi edilemiyor.",
+      "Tıptaki son gelişmeler sayesinde pek çok hastalık artık tedavi edilebiliyor.",
+      "Pek çok hastalık tedavi edilemediği için tıpta yeni gelişmeler yaşanıyor.",
+      "Tıp son yıllarda hiçbir hastalığı tedavi edemedi.",
+      "Son gelişmeler tıbbın pek çok hastalığı önleyebileceğini gösteriyor."
+     ],
+     "a": 0,
+     "e": "Despite = rağmen; still cannot be cured = hâlâ tedavi edilemiyor."
+    },
+    {
+     "q": "„Bu araştırmanın sonuçları daha önceki çalışmalarla tutarlıdır.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The results of this research are consistent with previous studies.",
+      "The results of this research contradict previous studies.",
+      "Previous studies were based on the results of this research.",
+      "This research will be consistent with future studies.",
+      "The results of previous studies were not published in this research."
+     ],
+     "a": 0,
+     "e": "tutarlı = consistent with; daha önceki = previous."
+    },
+    {
+     "q": "„Eğer çocuklar erken yaşta kitap okumaya teşvik edilirse, dil becerileri daha hızlı gelişir.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "If children are encouraged to read books at an early age, their language skills develop more quickly.",
+      "Children whose language skills develop quickly are encouraged to read books.",
+      "If children had read books early, their language skills would have developed.",
+      "Children should not be forced to read books at an early age.",
+      "Reading books at a later age helps children develop language skills more quickly."
+     ],
+     "a": 0,
+     "e": "teşvik edilirse = if ... are encouraged; daha hızlı gelişir = develop more quickly (genel doğru)."
+    },
+    {
+     "q": "„The museum, which was built in the 15th century, attracts thousands of visitors every year.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "15. yüzyılda inşa edilen müze her yıl binlerce ziyaretçi çekiyor.",
+      "Müze 15. yüzyıldan beri her yıl yeniden inşa ediliyor.",
+      "Binlerce ziyaretçi 15. yüzyılda müzeyi inşa etti.",
+      "15. yüzyılda müzeyi ziyaret eden binlerce kişi vardı.",
+      "Müze, her yıl binlerce ziyaretçiye rağmen 15. yüzyıldaki gibi korunuyor."
+     ],
+     "a": 0,
+     "e": "which was built = inşa edilen; attracts = çekiyor.",
+     "l": 1
+    },
+    {
+     "q": "„Not only does exercise improve physical health, but it also reduces stress.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Egzersiz yalnızca fiziksel sağlığı iyileştirmekle kalmaz, stresi de azaltır.",
+      "Egzersiz fiziksel sağlığı iyileştirmez, yalnızca stresi azaltır.",
+      "Stres, fiziksel sağlığı egzersizden daha çok etkiler.",
+      "Egzersiz stresi artırsa da fiziksel sağlığı iyileştirir.",
+      "Fiziksel sağlığı iyi olanlar daha az stres yaşar."
+     ],
+     "a": 0,
+     "e": "Not only ... but also = yalnız ... değil, ... de."
+    },
+    {
+     "q": "„Bilim insanları, bu türün yaklaşık on bin yıl önce ortadan kaybolduğuna inanıyor.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Scientists believe that this species disappeared about ten thousand years ago.",
+      "Scientists believe that this species will disappear in ten thousand years.",
+      "This species was discovered by scientists about ten thousand years ago.",
+      "Scientists don't believe that this species ever existed.",
+      "About ten thousand scientists believe this species has disappeared."
+     ],
+     "a": 0,
+     "e": "on bin yıl önce = ten thousand years ago; ortadan kaybolduğuna = disappeared."
+    },
+    {
+     "q": "„The longer the negotiations last, the less likely it is that an agreement will be reached.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Görüşmeler ne kadar uzun sürerse bir anlaşmaya varılma ihtimali o kadar azalır.",
+      "Görüşmeler uzun sürdüğü için kesinlikle anlaşmaya varılacak.",
+      "Anlaşmaya varılması için görüşmelerin uzun sürmesi gerekir.",
+      "Görüşmeler kısa sürerse anlaşma imkânsız olur.",
+      "Görüşmeler uzadıkça anlaşma ihtimali artar."
+     ],
+     "a": 0,
+     "e": "the longer ..., the less ... = ne kadar uzun ..., o kadar az ...",
+     "l": 3
+    },
+    {
+     "q": "„Teknoloji hayatımızı kolaylaştırsa da bazı yeni sorunlar da yaratmıştır.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Although technology has made our lives easier, it has also created some new problems.",
+      "Because technology has made our lives easier, it hasn't created any problems.",
+      "Technology will make our lives easier if it solves new problems.",
+      "Technology has created new problems instead of making our lives easier.",
+      "Our lives were easier before technology created problems."
+     ],
+     "a": 0,
+     "e": "-sa da = although; yaratmıştır = has created."
+    },
+    {
+     "q": "„It is estimated that nearly half of the world's population lives in cities.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Dünya nüfusunun yaklaşık yarısının şehirlerde yaşadığı tahmin ediliyor.",
+      "Dünya nüfusunun yarısından fazlası kesinlikle şehirlerde yaşıyor.",
+      "Şehirlerde yaşayanların yarısının köylere taşınacağı tahmin ediliyor.",
+      "Dünya nüfusunun neredeyse tamamı şehirlerde yaşıyor.",
+      "Şehirlerin yarısının nüfusu tahmin edilemiyor."
+     ],
+     "a": 0,
+     "e": "It is estimated = tahmin ediliyor; nearly half = yaklaşık yarısı."
+    }
+   ]
+  },
+  {
+   "id": "en_paragraph",
+   "title": "Paragraf: anlam, bütünlük, eş anlam",
+   "minutes": 7,
+   "summary": [
+    [
+     "Anlam bütünlüğü",
+     "Parçanın konusunu ilk iki cümleden çıkar. Konudan sapan, başka bir konuya geçen cümle bütünlüğü bozar (aynı kelime geçse bile)."
+    ],
+    [
+     "Ana fikir ve çıkarım",
+     "'According to the passage' sorularında yalnız parçada söyleneni seç; aşırı genelleme (always, never, completely) içeren şıklar çoğunlukla yanlıştır."
+    ],
+    [
+     "Paragraf tamamlama",
+     "Boşluktan sonraki cümleye bak: 'That is why / As a result' geliyorsa boşluk sebebi vermelidir."
+    ],
+    [
+     "Eş anlamlı cümle",
+     "Hardly ... when = -er -mez; by no means = hiç de değil, asla. Anlamı aynı, yapısı farklı olan şık aranır."
+    ]
+   ],
+   "mustKnow": [
+    "Konu dışı cümle, parçanın kelimesini içerse de konudan sapar.",
+    "always/never/completely içeren şıklara dikkat.",
+    "Hardly had ... when ... = -ır -mez.",
+    "by no means = kesinlikle değil."
+   ],
+   "haps": [
+    {
+     "f": "Anlam bütünlüğünü bozan cümle nasıl bulunur?",
+     "b": "Konuyu ilk cümlelerden belirle; başka konuya geçen cümleyi seç.",
+     "hot": true
+    },
+    {
+     "f": "Hardly had X when Y ne demek?",
+     "b": "X olur olmaz Y oldu.",
+     "hot": true
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Honeybees play a vital role in pollinating crops. (II) Without them, the production of many fruits and vegetables would fall sharply. (III) In recent years, however, bee populations have declined in many countries. (IV) Honey has been used as a medicine since ancient times. (V) Scientists believe pesticides and habitat loss are the main causes.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça arıların tozlaşmadaki rolü ve azalmasının nedenleri hakkındadır; IV. cümle balın ilaç olarak kullanımına geçer.",
+     "sabit": true
+    },
+    {
+     "q": "„Sleep is not simply a period of rest. During sleep, the brain organises memories, removes waste products and prepares itself for the next day. People who regularly sleep less than six hours perform worse on memory tests and are more likely to develop health problems.“ According to the passage, ----.",
+     "o": [
+      "sleep plays an active role in brain health and memory",
+      "the brain is completely inactive during sleep",
+      "sleeping less than six hours improves memory",
+      "health problems have nothing to do with sleep",
+      "memory tests should be done at night"
+     ],
+     "a": 0,
+     "e": "Parça uykuda beynin anıları düzenlediğini ve atık temizlediğini söylüyor: uyku etkin bir süreçtir."
+    },
+    {
+     "q": "„Many cities are replacing car lanes with bicycle paths. Supporters argue that this reduces air pollution and traffic, while critics say it makes life harder for people who live far from the city centre.“ It is clear from the passage that ----.",
+     "o": [
+      "the new bicycle paths have both supporters and critics",
+      "everybody agrees that bicycle paths are useful",
+      "bicycle paths increase air pollution",
+      "people living far from the centre prefer bicycles",
+      "cities are building more car lanes"
+     ],
+     "a": 0,
+     "e": "Parça destekçilerin ve eleştirenlerin görüşlerini birlikte veriyor."
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) The Great Wall of China was built over many centuries. (II) Its main purpose was to protect the empire from invasions from the north. (III) Chinese cuisine is famous for its variety of regional dishes. (IV) Millions of workers took part in its construction. (V) Today, it is one of the most visited monuments in the world.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Parça Çin Seddi hakkındadır; III. cümle Çin mutfağına geçerek bütünlüğü bozar.",
+     "sabit": true
+    },
+    {
+     "q": "„Although electric cars produce no exhaust emissions, their environmental impact depends largely on how the electricity they use is produced. If it comes from coal, the overall benefit is much smaller.“ The passage mainly suggests that ----.",
+     "o": [
+      "the environmental benefit of electric cars depends on the source of electricity",
+      "electric cars are always harmful to the environment",
+      "coal is a clean source of energy",
+      "electric cars produce a lot of exhaust emissions",
+      "electricity is never produced from coal"
+     ],
+     "a": 0,
+     "e": "Ana fikir: elektrikli aracın çevreye faydası elektriğin nasıl üretildiğine bağlıdır.",
+     "l": 3
+    },
+    {
+     "q": "„Social media allows people to stay in touch with friends around the world. ----. As a result, some experts recommend limiting daily screen time.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "However, spending too much time on it can harm mental health",
+      "It was invented in the early 2000s",
+      "Many companies use it for advertising",
+      "Friends often share photos of their holidays",
+      "Some people prefer writing letters"
+     ],
+     "a": 0,
+     "e": "'As a result ... limiting screen time' sonucunun sebebi boşlukta olmalı: aşırı kullanımın zararı."
+    },
+    {
+     "q": "„Antibiotics are powerful medicines that fight bacterial infections. ----. That is why doctors warn against using antibiotics for colds and flu.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "However, they are useless against viruses",
+      "They were discovered by accident",
+      "They are expensive in some countries",
+      "Bacteria are found everywhere",
+      "Many people take vitamins in winter"
+     ],
+     "a": 0,
+     "e": "Soğuk algınlığı ve grip virüs kaynaklıdır; 'That is why' bu sebebi ister."
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Volcanoes form where magma rises to the Earth's surface. (II) When pressure builds up, an eruption can occur. (III) Eruptions can destroy towns and change local climates. (IV) Some volcanic soils are very fertile, so farmers settle near volcanoes. (V) Mountaineering has become a popular hobby in recent years.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça volkanlar hakkındadır; V. cümle dağcılık hobisine geçer.",
+     "sabit": true
+    },
+    {
+     "q": "„Hardly had the meeting started when the fire alarm went off.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The fire alarm went off just after the meeting had started.",
+      "The meeting started after the fire alarm went off.",
+      "The fire alarm didn't go off during the meeting.",
+      "The meeting was cancelled because of the fire alarm.",
+      "The fire alarm went off long after the meeting started."
+     ],
+     "a": 0,
+     "e": "Hardly ... when = -er -mez: toplantı başlar başlamaz alarm çaldı.",
+     "l": 3
+    },
+    {
+     "q": "„The new treatment is by no means as effective as the doctors had hoped.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The new treatment is much less effective than the doctors had expected.",
+      "The new treatment is more effective than expected.",
+      "The doctors had no expectations about the new treatment.",
+      "The new treatment is exactly as effective as the doctors had hoped.",
+      "The doctors don't use the new treatment at all."
+     ],
+     "a": 0,
+     "e": "by no means as ... as = hiç de ... kadar değil: beklenenden çok daha az etkili."
+    }
+   ]
+  }
+ ]
+}

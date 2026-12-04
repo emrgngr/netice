@@ -63,7 +63,7 @@ class Content {
   static const groups = ['Kamu', 'Dil', 'Lisansüstü', 'Üniversite', 'Lise', 'Sürücü', 'Sağlık'];
 
   static const _kpss = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik'];
-  static const _yds = ['grammar', 'vocabulary'];
+  static const _yds = ['grammar', 'vocabulary', 'reading'];
 
   static Exam exam(String id) => exams.firstWhere((e) => e.id == id, orElse: () => exams.first);
 
