@@ -2,6 +2,8 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import '../core/content.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
@@ -80,6 +82,7 @@ class TestsScreen extends StatelessWidget {
                     ]),
                   ),
                 ),
+              const AdSlot.card(AdPage.tests, padding: EdgeInsets.only(top: 10)),
               if (full.length >= 2) ...[
                 const SectionTitle('Gelişim'),
                 SCard(child: SizedBox(height: 140, child: _Trend(values: [for (final r in full.reversed.take(10).toList().reversed) r.percent]))),

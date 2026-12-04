@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/models.dart';
 import 'hap_screen.dart';
@@ -91,6 +93,7 @@ class TopicScreen extends StatelessWidget {
             ),
           ),
         ]),
+        const AdSlot.card(AdPage.topic, padding: EdgeInsets.only(top: 18)),
       ]),
     );
   }

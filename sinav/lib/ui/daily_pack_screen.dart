@@ -2,6 +2,8 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/models.dart';
 import '../core/progress.dart';
@@ -111,6 +113,7 @@ class _DailyPackScreenState extends State<DailyPackScreen> {
           FilledButton.icon(onPressed: run, icon: const Icon(Icons.play_arrow_rounded), label: Text(step == 0 ? 'Başla' : 'Sonraki adım'))
         else
           FilledButton(onPressed: () => Navigator.of(context).pop(), child: const Text('Ana sayfaya dön')),
+        if (step == 3) const AdSlot.card(AdPage.dailyPack, padding: EdgeInsets.only(top: 18)),
       ]),
     );
   }

@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/models.dart';
 import '../core/progress.dart';
@@ -93,9 +95,11 @@ class HomeScreen extends StatelessWidget {
           Icon(Icons.chevron_right_rounded, color: c.mute),
         ]),
       ),
+      const AdSlot.card(AdPage.home, padding: EdgeInsets.only(top: 14)),
     ];
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.home),
       body: SafeArea(
         child: wide
             ? ListView(padding: const EdgeInsets.fromLTRB(28, 18, 28, 32), children: [

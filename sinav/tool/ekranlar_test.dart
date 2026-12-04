@@ -7,6 +7,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:netice_sinav/ads/ad_admin_screen.dart';
 import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/duel.dart';
 import 'package:netice_sinav/core/progress.dart';
@@ -110,6 +111,10 @@ void main() {
       await shot(tester, app(p, night, const ExamDayScreen()), tel, 'tel_12_sinav_gunu_$m');
       await shot(tester, app(p, night, const FocusScreen()), tel, 'tel_13_odak_$m');
       await shot(tester, app(demoProgress(fresh: true), night, const OnboardingScreen()), tel, 'tel_00_ilk_acilis_$m');
+      for (final (i, n) in const [(0, 'reklamlar'), (1, 'alanlar'), (2, 'ayarlar')]) {
+        await shot(tester, app(p, night, AdAdminScreen(initialTab: i)), tel, 'tel_20_reklam_yonetimi_${n}_$m');
+      }
+      await shot(tester, app(p, night, const AdAdminScreen()), pc, 'pc_20_reklam_yonetimi_$m');
       await shot(tester, app(p, night, const Shell()), pc, 'pc_02_konu_$m', then: () async {
         await tester.tap(find.text('Çalış').last);
       });

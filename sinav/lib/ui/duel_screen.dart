@@ -1,4 +1,6 @@
 import 'package:material_ui/material_ui.dart';
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import 'package:qr/qr.dart';
 import 'package:share_plus/share_plus.dart';
 
@@ -86,6 +88,7 @@ class _DuelScreenState extends State<DuelScreen> {
     final c = context.c;
     final canPlay = Content.questionsOf(p.activeExam).isNotEmpty;
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.duel),
       appBar: AppBar(title: const Text('Düello')),
       body: PageBody(max: 620, children: [
         SCard(
