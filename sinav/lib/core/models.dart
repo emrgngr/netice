@@ -1,0 +1,85 @@
+/// Netice Sınav içerik modelleri. İçerik uygulamayla gelir (internetsiz
+/// çalışır); yeni içerik paketleri sonraki sürümlerde eklenir.
+library;
+
+/// Bir sınav (KPSS GY-GK, YDS, ALES...).
+class Exam {
+  final String id;
+  final String name;
+  final String group; // Kamu, Dil, Lisansüstü, Üniversite, Lise, Sürücü, Sağlık
+  final String detail;
+  final int questionCount;
+  final int minutes;
+
+  /// Sınavın genellikle yapıldığı ay (1–12). Gerçek tarihi kullanıcı girer;
+  /// girmezse bu aya göre tahmini geri sayım gösterilir.
+  final int usualMonth;
+  final List<String> subjectIds;
+
+  const Exam({
+    required this.id,
+    required this.name,
+    required this.group,
+    required this.detail,
+    required this.questionCount,
+    required this.minutes,
+    required this.usualMonth,
+    this.subjectIds = const [],
+  });
+
+  bool get hasContent => subjectIds.isNotEmpty;
+}
+
+/// Ders (Tarih, Coğrafya, Grammar...).
+class Subject {
+  final String id;
+  final String name;
+  final int color; // vurgu rengi (ARGB)
+  final List<Topic> topics;
+  const Subject({required this.id, required this.name, required this.color, required this.topics});
+}
+
+/// Konu: kısa özet + "Sınavda çıkar" kutuları + hap bilgiler + sorular.
+class Topic {
+  final String id;
+  final String title;
+  final int minutes; // okuma süresi
+  final List<SummaryPart> summary;
+  final List<String> mustKnow; // "Sınavda çıkar"
+  final List<Hap> haps;
+  final List<Question> questions;
+  const Topic({
+    required this.id,
+    required this.title,
+    required this.minutes,
+    required this.summary,
+    required this.mustKnow,
+    required this.haps,
+    required this.questions,
+  });
+}
+
+class SummaryPart {
+  final String heading;
+  final String body;
+  const SummaryPart(this.heading, this.body);
+}
+
+/// Hap bilgi kartı: ön yüz soru/ipucu, arka yüz cevap.
+class Hap {
+  final String id;
+  final String front;
+  final String back;
+  final bool hot; // sınavda sık çıkar
+  const Hap(this.id, this.front, this.back, {this.hot = false});
+}
+
+class Question {
+  final String id;
+  final String text;
+  final List<String> options;
+  final int answer;
+  final String explanation;
+  final int level; // 1 kolay, 2 orta, 3 zor
+  const Question(this.id, this.text, this.options, this.answer, this.explanation, {this.level = 2});
+}

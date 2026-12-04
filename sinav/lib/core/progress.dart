@@ -1,0 +1,583 @@
+import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
+import 'dart:math' as math;
+
+import 'package:flutter/foundation.dart';
+import 'package:path_provider/path_provider.dart';
+
+import 'badges.dart';
+import 'content.dart';
+import 'models.dart';
+
+String dayKey(DateTime d) =>
+    '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+
+DateTime _parseDay(String k) => DateTime.parse(k);
+
+/// Bir günün çalışma özeti.
+class DayLog {
+  int answered = 0;
+  int correct = 0;
+  int focusMinutes = 0;
+  int topicsRead = 0;
+  int hapsSeen = 0;
+
+  DayLog();
+
+  bool get active => answered > 0 || focusMinutes > 0 || topicsRead > 0 || hapsSeen > 0;
+
+  Map<String, Object> toJson() => {'a': answered, 'c': correct, 'f': focusMinutes, 't': topicsRead, 'h': hapsSeen};
+
+  factory DayLog.fromJson(Map m) => DayLog()
+    ..answered = (m['a'] as num?)?.toInt() ?? 0
+    ..correct = (m['c'] as num?)?.toInt() ?? 0
+    ..focusMinutes = (m['f'] as num?)?.toInt() ?? 0
+    ..topicsRead = (m['t'] as num?)?.toInt() ?? 0
+    ..hapsSeen = (m['h'] as num?)?.toInt() ?? 0;
+}
+
+/// Tamamlanan deneme ya da test.
+class TestResult {
+  final DateTime date;
+  final String examId;
+  final String title;
+  final int total, correct, wrong;
+  final int seconds;
+  final bool full; // deneme mi (true), kısa test mi
+  final Map<String, List<int>> bySubject; // ders → [doğru, yanlış, boş]
+
+  TestResult({
+    required this.date,
+    required this.examId,
+    required this.title,
+    required this.total,
+    required this.correct,
+    required this.wrong,
+    required this.seconds,
+    required this.full,
+    required this.bySubject,
+  });
+
+  int get empty => total - correct - wrong;
+  double get net => netOf(examId, correct, wrong);
+  double get percent => total == 0 ? 0 : (net / total * 100).clamp(0, 100).toDouble();
+
+  Map<String, Object> toJson() => {
+        'd': date.toIso8601String(),
+        'e': examId,
+        'ti': title,
+        't': total,
+        'c': correct,
+        'w': wrong,
+        's': seconds,
+        'f': full,
+        'b': bySubject,
+      };
+
+  factory TestResult.fromJson(Map m) => TestResult(
+        date: DateTime.tryParse('${m['d']}') ?? DateTime.now(),
+        examId: '${m['e']}',
+        title: '${m['ti'] ?? ''}',
+        total: (m['t'] as num).toInt(),
+        correct: (m['c'] as num).toInt(),
+        wrong: (m['w'] as num).toInt(),
+        seconds: (m['s'] as num?)?.toInt() ?? 0,
+        full: m['f'] == true,
+        bySubject: {
+          for (final e in ((m['b'] as Map?) ?? {}).entries)
+            '${e.key}': [for (final v in e.value as List) (v as num).toInt()],
+        },
+      );
+}
+
+/// Yanlış sayısı netten kaç doğruyu götürür (0 = götürmez).
+int wrongPenalty(String examId) {
+  if (examId.startsWith('lgs')) return 3;
+  if (examId.startsWith('yds') || examId.startsWith('yokdil') || examId.startsWith('yks_ydt')) {
+    return examId == 'yks_ydt' ? 4 : 0;
+  }
+  if (examId == 'ehliyet') return 0;
+  return 4;
+}
+
+double netOf(String examId, int correct, int wrong) {
+  final p = wrongPenalty(examId);
+  return p == 0 ? correct.toDouble() : correct - wrong / p;
+}
+
+/// Kullanıcının tüm ilerlemesi. Hesap gerekmez; veriler cihazda tek bir JSON
+/// dosyasında saklanır.
+class Progress extends ChangeNotifier {
+  Progress({this.persist = true});
+
+  /// Testlerde dosyaya yazılmaz.
+  final bool persist;
+
+  static final Progress instance = Progress();
+
+  bool loaded = false;
+  bool onboarded = false;
+  String nickname = '';
+  String themeMode = 'system'; // system | light | dark
+  double textScale = 1.0;
+
+  List<String> exams = [];
+  String activeExam = 'kpss_lisans';
+  final Map<String, String> examDates = {}; // sınav → yyyy-mm-dd
+  final Map<String, int> targets = {}; // sınav → hedef başarı yüzdesi
+  int dailyGoal = 40; // günlük soru hedefi
+
+  // Seri
+  int streak = 0;
+  int bestStreak = 0;
+  String? lastActiveDay;
+  final List<String> freezesUsed = []; // seriyi koruyan günler
+
+  final Map<String, DayLog> days = {};
+  final Set<String> readTopics = {};
+  final Set<String> seenHaps = {};
+  final Set<String> knownHaps = {};
+  final Map<String, List<int>> topicStats = {}; // konu → [doğru, yanlış]
+  final Map<String, int> wrongBook = {}; // soru → yanlış sayısı
+  final List<TestResult> results = [];
+  final Map<String, String> badges = {}; // rozet → kazanıldığı gün
+  final Map<String, Set<String>> checklist = {}; // sınav → işaretli maddeler
+  final Set<String> reported = {};
+  final Set<String> dailyPacks = {}; // günlük paket tamamlanan günler
+  int duelsPlayed = 0;
+  int duelsWon = 0;
+
+  /// Yeni kazanılan rozetler (ekranda kutlama için bir kez gösterilir).
+  final List<BadgeDef> newBadges = [];
+
+  Exam get exam => Content.exam(activeExam);
+  DayLog get today => days.putIfAbsent(dayKey(DateTime.now()), DayLog.new);
+
+  int get totalAnswered => days.values.fold(0, (a, d) => a + d.answered);
+  int get totalCorrect => days.values.fold(0, (a, d) => a + d.correct);
+  int get totalFocus => days.values.fold(0, (a, d) => a + d.focusMinutes);
+
+  /// Bu ay kullanılabilecek seri dondurma hakkı (ayda 2).
+  int get freezesLeft {
+    final now = DateTime.now();
+    final used = freezesUsed.where((d) {
+      final x = _parseDay(d);
+      return x.year == now.year && x.month == now.month;
+    }).length;
+    return math.max(0, 2 - used);
+  }
+
+  // ---------------------------------------------------------------------------
+  // Sınav tarihi
+  // ---------------------------------------------------------------------------
+
+  /// Kullanıcının girdiği tarih; yoksa sınavın genellikle yapıldığı aya göre
+  /// tahmini tarih (ayın 15'i). Ehliyet gibi her ay yapılan sınavlarda 30 gün.
+  DateTime examDate(String id) {
+    final s = examDates[id];
+    if (s != null) return DateTime.parse(s);
+    final e = Content.exam(id);
+    final now = DateTime.now();
+    if (e.usualMonth == 0) return DateTime(now.year, now.month, now.day + 30);
+    var d = DateTime(now.year, e.usualMonth, 15);
+    if (!d.isAfter(now)) d = DateTime(now.year + 1, e.usualMonth, 15);
+    return d;
+  }
+
+  bool examDateEstimated(String id) => !examDates.containsKey(id);
+
+  int daysLeft(String id) {
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+    return math.max(0, examDate(id).difference(today).inDays);
+  }
+
+  // ---------------------------------------------------------------------------
+  // Kayıt olayları
+  // ---------------------------------------------------------------------------
+
+  void finishOnboarding({required List<String> selected, required String active, String? date, int? target, int? goal, String? name}) {
+    exams = [...selected];
+    activeExam = active;
+    if (date != null) examDates[active] = date;
+    if (target != null) targets[active] = target;
+    if (goal != null) dailyGoal = goal;
+    if (name != null) nickname = name.trim();
+    onboarded = true;
+    _changed();
+  }
+
+  void setActiveExam(String id) {
+    if (!exams.contains(id)) exams.add(id);
+    activeExam = id;
+    _changed();
+  }
+
+  void toggleExam(String id) {
+    if (exams.contains(id)) {
+      if (exams.length == 1) return;
+      exams.remove(id);
+      if (activeExam == id) activeExam = exams.first;
+    } else {
+      exams.add(id);
+    }
+    _changed();
+  }
+
+  void setExamDate(String id, DateTime d) {
+    examDates[id] = dayKey(d);
+    _changed();
+  }
+
+  void setTarget(String id, int v) {
+    targets[id] = v.clamp(10, 100);
+    _changed();
+  }
+
+  void setDailyGoal(int v) {
+    dailyGoal = v.clamp(5, 300);
+    _changed();
+  }
+
+  void setTheme(String m) {
+    themeMode = m;
+    _changed();
+  }
+
+  void setTextScale(double v) {
+    textScale = v.clamp(.85, 1.4);
+    _changed();
+  }
+
+  void setNickname(String v) {
+    nickname = v.trim();
+    _changed();
+  }
+
+  void markTopicRead(String topicId) {
+    if (readTopics.add(topicId)) today.topicsRead++;
+    _activity();
+  }
+
+  void seeHap(String id, {bool known = false}) {
+    if (seenHaps.add(id)) today.hapsSeen++;
+    if (known) {
+      knownHaps.add(id);
+    } else {
+      knownHaps.remove(id);
+    }
+    _activity();
+  }
+
+  /// Bir soru cevaplandı (boş bırakılanlar için çağrılmaz).
+  void answer(Question q, bool correct) {
+    final t = Content.topicOfQuestion(q.id);
+    if (t != null) {
+      final s = topicStats.putIfAbsent(t.id, () => [0, 0]);
+      s[correct ? 0 : 1]++;
+    }
+    today.answered++;
+    if (correct) {
+      today.correct++;
+      // Yanlış defterindeki soru doğru çözülürse bir adım iyileşir; iki kez
+      // doğru çözülünce defterden çıkar.
+      if (wrongBook.containsKey(q.id)) {
+        final v = wrongBook[q.id]! - 1;
+        if (v <= -1) {
+          wrongBook.remove(q.id);
+        } else {
+          wrongBook[q.id] = v;
+        }
+      }
+    } else {
+      wrongBook[q.id] = math.max(1, (wrongBook[q.id] ?? 0) + 1);
+    }
+    _activity();
+  }
+
+  void removeFromWrongBook(String qid) {
+    wrongBook.remove(qid);
+    _changed();
+  }
+
+  void addResult(TestResult r) {
+    results.add(r);
+    _activity();
+  }
+
+  void addFocus(int minutes) {
+    if (minutes <= 0) return;
+    today.focusMinutes += minutes;
+    _activity();
+  }
+
+  void finishDailyPack() {
+    dailyPacks.add(dayKey(DateTime.now()));
+    _activity();
+  }
+
+  void toggleCheck(String examId, String item) {
+    final s = checklist.putIfAbsent(examId, () => {});
+    if (!s.remove(item)) s.add(item);
+    _changed();
+  }
+
+  void report(String qid) {
+    reported.add(qid);
+    _changed();
+  }
+
+  void duelFinished({required bool won}) {
+    duelsPlayed++;
+    if (won) duelsWon++;
+    _changed();
+  }
+
+  /// Seriyi bugünkü çalışmayla günceller. Kaçırılan günler için bu ay hakkı
+  /// varsa dondurma kullanılır (ayda 2).
+  void _activity() {
+    final now = DateTime.now();
+    final todayKey = dayKey(now);
+    if (lastActiveDay != todayKey) {
+      if (lastActiveDay == null) {
+        streak = 1;
+      } else {
+        final last = _parseDay(lastActiveDay!);
+        final gap = DateTime(now.year, now.month, now.day).difference(last).inDays;
+        if (gap == 1) {
+          streak++;
+        } else if (gap > 1) {
+          final missed = gap - 1;
+          if (missed <= freezesLeft) {
+            for (var i = 1; i <= missed; i++) {
+              freezesUsed.add(dayKey(last.add(Duration(days: i))));
+            }
+            streak++;
+          } else {
+            streak = 1;
+          }
+        }
+      }
+      lastActiveDay = todayKey;
+      bestStreak = math.max(bestStreak, streak);
+    }
+    _changed();
+  }
+
+  /// Bugün çalışılmadıysa ve dün çalışıldıysa seri tehlikede.
+  bool get streakAtRisk {
+    if (lastActiveDay == null) return false;
+    return lastActiveDay != dayKey(DateTime.now()) && streak > 0;
+  }
+
+  /// Seri bugün hâlâ geçerli mi (dün ya da bugün çalışılmış / dondurma hakkı var).
+  int get liveStreak {
+    if (lastActiveDay == null) return 0;
+    final now = DateTime.now();
+    final gap = DateTime(now.year, now.month, now.day).difference(_parseDay(lastActiveDay!)).inDays;
+    if (gap <= 1) return streak;
+    return gap - 1 <= freezesLeft ? streak : 0;
+  }
+
+  // ---------------------------------------------------------------------------
+  // Analiz
+  // ---------------------------------------------------------------------------
+
+  /// Konu başarısı (0–1); hiç soru çözülmediyse null.
+  double? topicRate(String topicId) {
+    final s = topicStats[topicId];
+    if (s == null || s[0] + s[1] == 0) return null;
+    return s[0] / (s[0] + s[1]);
+  }
+
+  /// En zayıf 3 konu (en az 2 soru çözülmüş olanlar arasından).
+  List<Topic> weakTopics(String examId) {
+    final list = Content.topicsOf(examId).where((t) {
+      final s = topicStats[t.id];
+      return s != null && s[0] + s[1] >= 2;
+    }).toList()
+      ..sort((a, b) => topicRate(a.id)!.compareTo(topicRate(b.id)!));
+    return list.where((t) => topicRate(t.id)! < .8).take(3).toList();
+  }
+
+  /// Sınav içeriğinin ne kadarının tamamlandığı (okunan konu + çözülen soru).
+  double examProgress(String examId) {
+    final topics = Content.topicsOf(examId);
+    if (topics.isEmpty) return 0;
+    var done = 0.0;
+    for (final t in topics) {
+      if (readTopics.contains(t.id)) done += .5;
+      final s = topicStats[t.id];
+      if (s != null && t.questions.isNotEmpty) done += .5 * math.min(1, (s[0] + s[1]) / t.questions.length);
+    }
+    return done / topics.length;
+  }
+
+  /// Son denemelerin ortalama başarısı (hedefle karşılaştırma için).
+  double? recentPercent(String examId) {
+    final r = results.where((x) => x.examId == examId).toList();
+    if (r.isEmpty) return null;
+    final last = r.reversed.take(5);
+    return last.fold<double>(0, (a, x) => a + x.percent) / last.length;
+  }
+
+  /// Son 7 gün (bugün dahil) etkinlik.
+  List<DayLog> lastWeek() {
+    final now = DateTime.now();
+    return [
+      for (var i = 6; i >= 0; i--) days[dayKey(now.subtract(Duration(days: i)))] ?? DayLog(),
+    ];
+  }
+
+  // ---------------------------------------------------------------------------
+  // Rozetler ve kayıt
+  // ---------------------------------------------------------------------------
+
+  void _checkBadges() {
+    for (final b in Badges.all) {
+      if (badges.containsKey(b.id)) continue;
+      if (b.earned(this)) {
+        badges[b.id] = dayKey(DateTime.now());
+        newBadges.add(b);
+      }
+    }
+  }
+
+  BadgeDef? takeNewBadge() => newBadges.isEmpty ? null : newBadges.removeAt(0);
+
+  void _changed() {
+    _checkBadges();
+    notifyListeners();
+    _scheduleSave();
+  }
+
+  Timer? _saveTimer;
+  void _scheduleSave() {
+    if (!persist || !loaded) return;
+    _saveTimer?.cancel();
+    _saveTimer = Timer(const Duration(milliseconds: 400), save);
+  }
+
+  Future<File> _file() async {
+    final dir = await getApplicationSupportDirectory();
+    return File('${dir.path}${Platform.pathSeparator}netice_sinav.json');
+  }
+
+  Future<void> load() async {
+    if (persist) {
+      try {
+        final f = await _file();
+        if (await f.exists()) fromJson(jsonDecode(await f.readAsString()) as Map);
+      } catch (e) {
+        debugPrint('Netice Sınav verisi okunamadı: $e');
+      }
+    }
+    loaded = true;
+    notifyListeners();
+  }
+
+  Future<void> save() async {
+    if (!persist) return;
+    try {
+      final f = await _file();
+      final tmp = File('${f.path}.tmp');
+      await tmp.writeAsString(jsonEncode(toJson()), flush: true);
+      await tmp.rename(f.path);
+    } catch (e) {
+      debugPrint('Netice Sınav verisi kaydedilemedi: $e');
+    }
+  }
+
+  Map<String, Object?> toJson() => {
+        'v': 1,
+        'onboarded': onboarded,
+        'nickname': nickname,
+        'theme': themeMode,
+        'textScale': textScale,
+        'exams': exams,
+        'active': activeExam,
+        'examDates': examDates,
+        'targets': targets,
+        'dailyGoal': dailyGoal,
+        'streak': streak,
+        'bestStreak': bestStreak,
+        'lastActive': lastActiveDay,
+        'freezes': freezesUsed,
+        'days': {for (final e in days.entries) e.key: e.value.toJson()},
+        'read': readTopics.toList(),
+        'seen': seenHaps.toList(),
+        'known': knownHaps.toList(),
+        'topicStats': topicStats,
+        'wrong': wrongBook,
+        'results': [for (final r in results) r.toJson()],
+        'badges': badges,
+        'checklist': {for (final e in checklist.entries) e.key: e.value.toList()},
+        'reported': reported.toList(),
+        'packs': dailyPacks.toList(),
+        'duels': duelsPlayed,
+        'duelsWon': duelsWon,
+      };
+
+  void fromJson(Map m) {
+    List<String> strs(Object? v) => [for (final x in (v as List?) ?? const []) '$x'];
+    onboarded = m['onboarded'] == true;
+    nickname = '${m['nickname'] ?? ''}';
+    themeMode = '${m['theme'] ?? 'system'}';
+    textScale = (m['textScale'] as num?)?.toDouble() ?? 1.0;
+    exams = strs(m['exams']);
+    activeExam = '${m['active'] ?? 'kpss_lisans'}';
+    if (exams.isEmpty) exams = [activeExam];
+    examDates
+      ..clear()
+      ..addAll({for (final e in ((m['examDates'] as Map?) ?? {}).entries) '${e.key}': '${e.value}'});
+    targets
+      ..clear()
+      ..addAll({for (final e in ((m['targets'] as Map?) ?? {}).entries) '${e.key}': (e.value as num).toInt()});
+    dailyGoal = (m['dailyGoal'] as num?)?.toInt() ?? 40;
+    streak = (m['streak'] as num?)?.toInt() ?? 0;
+    bestStreak = (m['bestStreak'] as num?)?.toInt() ?? 0;
+    lastActiveDay = m['lastActive'] as String?;
+    freezesUsed
+      ..clear()
+      ..addAll(strs(m['freezes']));
+    days
+      ..clear()
+      ..addAll({for (final e in ((m['days'] as Map?) ?? {}).entries) '${e.key}': DayLog.fromJson(e.value as Map)});
+    readTopics
+      ..clear()
+      ..addAll(strs(m['read']));
+    seenHaps
+      ..clear()
+      ..addAll(strs(m['seen']));
+    knownHaps
+      ..clear()
+      ..addAll(strs(m['known']));
+    topicStats
+      ..clear()
+      ..addAll({
+        for (final e in ((m['topicStats'] as Map?) ?? {}).entries)
+          '${e.key}': [for (final v in e.value as List) (v as num).toInt()],
+      });
+    wrongBook
+      ..clear()
+      ..addAll({for (final e in ((m['wrong'] as Map?) ?? {}).entries) '${e.key}': (e.value as num).toInt()});
+    results
+      ..clear()
+      ..addAll([for (final r in (m['results'] as List?) ?? const []) TestResult.fromJson(r as Map)]);
+    badges
+      ..clear()
+      ..addAll({for (final e in ((m['badges'] as Map?) ?? {}).entries) '${e.key}': '${e.value}'});
+    checklist
+      ..clear()
+      ..addAll({for (final e in ((m['checklist'] as Map?) ?? {}).entries) '${e.key}': strs(e.value).toSet()});
+    reported
+      ..clear()
+      ..addAll(strs(m['reported']));
+    dailyPacks
+      ..clear()
+      ..addAll(strs(m['packs']));
+    duelsPlayed = (m['duels'] as num?)?.toInt() ?? 0;
+    duelsWon = (m['duelsWon'] as num?)?.toInt() ?? 0;
+  }
+}

@@ -1,0 +1,165 @@
+import 'package:material_ui/material_ui.dart';
+
+import 'badge_toast.dart';
+import 'home_screen.dart';
+import 'notebook_screen.dart';
+import 'profile_screen.dart';
+import 'scope.dart';
+import 'study_screen.dart';
+import 'tests_screen.dart';
+import 'theme.dart';
+import 'widgets.dart';
+
+/// Ana iskelet: telefonda alt menü, bilgisayarda/tablette geniş yan menü.
+class Shell extends StatefulWidget {
+  const Shell({super.key});
+
+  static void go(BuildContext context, int tab) => context.findAncestorStateOfType<_ShellState>()?.go(tab);
+
+  @override
+  State<Shell> createState() => _ShellState();
+}
+
+class _ShellState extends State<Shell> {
+  int tab = 0;
+
+  void go(int t) => setState(() => tab = t);
+
+  static const _items = [
+    (Icons.home_outlined, Icons.home_rounded, 'Ana sayfa'),
+    (Icons.layers_outlined, Icons.layers_rounded, 'Çalış'),
+    (Icons.timer_outlined, Icons.timer_rounded, 'Deneme'),
+    (Icons.sticky_note_2_outlined, Icons.sticky_note_2_rounded, 'Defter'),
+    (Icons.person_outline_rounded, Icons.person_rounded, 'Profil'),
+  ];
+
+  Widget _page() => switch (tab) {
+        0 => const HomeScreen(),
+        1 => const StudyScreen(),
+        2 => const TestsScreen(),
+        3 => const NotebookScreen(),
+        _ => const ProfileScreen(),
+      };
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final p = ProgressScope.of(context);
+    final wide = MediaQuery.sizeOf(context).width >= 900;
+    final body = BadgeToastHost(child: KeyedSubtree(key: ValueKey(tab), child: _page()));
+    final wrong = p.wrongBook.length;
+
+    if (wide) {
+      return Scaffold(
+        body: Row(children: [
+          Container(
+            width: 248,
+            decoration: BoxDecoration(color: c.bg2, border: Border(right: BorderSide(color: c.line))),
+            child: SafeArea(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                const Padding(padding: EdgeInsets.fromLTRB(22, 22, 22, 26), child: BrandLockup(height: 40)),
+                for (var i = 0; i < _items.length; i++)
+                  _SideItem(
+                    icon: tab == i ? _items[i].$2 : _items[i].$1,
+                    label: _items[i].$3,
+                    selected: tab == i,
+                    badge: i == 3 && wrong > 0 ? '$wrong' : null,
+                    onTap: () => go(i),
+                  ),
+                const Spacer(),
+                Padding(
+                  padding: const EdgeInsets.all(16),
+                  child: SCard(
+                    padding: const EdgeInsets.all(14),
+                    child: Row(children: [
+                      Text('🔥', style: TextStyle(fontSize: 22, color: c.ink)),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Text('${p.liveStreak} günlük seri', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                      ),
+                    ]),
+                  ),
+                ),
+              ]),
+            ),
+          ),
+          Expanded(child: body),
+        ]),
+      );
+    }
+
+    return Scaffold(
+      body: body,
+      bottomNavigationBar: Container(
+        decoration: BoxDecoration(color: c.bg2, border: Border(top: BorderSide(color: c.line))),
+        child: SafeArea(
+          top: false,
+          child: SizedBox(
+            height: 66,
+            child: Row(children: [
+              for (var i = 0; i < _items.length; i++)
+                Expanded(
+                  child: InkWell(
+                    onTap: () => go(i),
+                    child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                      Stack(clipBehavior: Clip.none, children: [
+                        AnimatedContainer(
+                          duration: const Duration(milliseconds: 200),
+                          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+                          decoration: BoxDecoration(color: tab == i ? c.accSoft : Colors.transparent, borderRadius: BorderRadius.circular(16)),
+                          child: Icon(tab == i ? _items[i].$2 : _items[i].$1, color: tab == i ? c.accInk : c.mute, size: 24),
+                        ),
+                        if (i == 3 && wrong > 0)
+                          Positioned(
+                            right: 6,
+                            top: -2,
+                            child: Container(width: 9, height: 9, decoration: BoxDecoration(color: c.acc, shape: BoxShape.circle)),
+                          ),
+                      ]),
+                      const SizedBox(height: 3),
+                      Text(_items[i].$3,
+                          style: TextStyle(fontSize: 11.5, fontWeight: tab == i ? FontWeight.w800 : FontWeight.w600, color: tab == i ? c.accInk : c.mute)),
+                    ]),
+                  ),
+                ),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _SideItem extends StatelessWidget {
+  final IconData icon;
+  final String label;
+  final bool selected;
+  final String? badge;
+  final VoidCallback onTap;
+  const _SideItem({required this.icon, required this.label, required this.selected, required this.onTap, this.badge});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 2),
+      child: Material(
+        color: selected ? c.accSoft : Colors.transparent,
+        borderRadius: BorderRadius.circular(14),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(14),
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
+            child: Row(children: [
+              Icon(icon, color: selected ? c.accInk : c.sub),
+              const SizedBox(width: 14),
+              Expanded(child: Text(label, style: TextStyle(fontWeight: selected ? FontWeight.w800 : FontWeight.w600, color: selected ? c.accInk : c.ink))),
+              if (badge != null) Pill(badge!),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+}

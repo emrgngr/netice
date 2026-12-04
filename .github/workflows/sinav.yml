@@ -1,0 +1,51 @@
+name: Netice Sınav
+
+on:
+  pull_request:
+    paths: ['sinav/**', '.github/workflows/sinav.yml']
+  push:
+    branches: [ilk-surum, main]
+    paths: ['sinav/**']
+  workflow_dispatch:
+
+defaults:
+  run:
+    working-directory: sinav
+
+jobs:
+  test:
+    name: Netice Sınav testleri
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+
+  android:
+    name: Android deneme paketi (APK)
+    needs: test
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter build apk --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: netice-sinav-apk
+          path: sinav/build/app/outputs/flutter-apk/app-release.apk
