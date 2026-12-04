@@ -132,6 +132,18 @@ void main() {
       () => generateAiDeck(n, const DeckOptions(), usage: usage, tier: AiTier.ai, client: old, url: 'http://x', store: BankStore.forTest()),
       throwsA(isA<AiException>().having((e) => e.message, 'message', contains('Başlıklardan'))),
     );
+    // Sunucu hatası: hizmet hatası olarak döner (ekran internetsiz yola geçer), kod iletide görünür.
+    final down = MockClient((_) async => http.Response(jsonEncode({'error': 'upstream'}), 502));
+    await expectLater(
+      () => generateAiDeck(n, const DeckOptions(), usage: usage, tier: AiTier.ai, client: down, url: 'http://x', store: BankStore.forTest()),
+      throwsA(isA<AiServiceException>().having((e) => e.message, 'message', contains('upstream'))),
+    );
+    // Kota hatası hizmet hatası sayılmaz.
+    final quota = MockClient((_) async => http.Response(jsonEncode({'error': 'quota', 'used': 600}), 429));
+    await expectLater(
+      () => generateAiDeck(n, const DeckOptions(), usage: usage, tier: AiTier.ai, client: quota, url: 'http://x', store: BankStore.forTest()),
+      throwsA(isA<AiException>().having((e) => e is AiServiceException, 'service', false)),
+    );
     await usage.saved;
   });
 
@@ -150,5 +162,12 @@ void main() {
     expect(read('ppt/notesSlides/notesSlide2.xml'), contains('Örnek ver'));
     expect(read('ppt/notesSlides/notesSlide3.xml'), contains('Doğru cevap: B) b'));
     expect(read('ppt/presentation.xml'), contains('cy="6858000"'));
+  });
+
+  test('Yapay zekâ metni: iki parçalı karakter ortadan bölünmez', () {
+    final s = '${'a' * 9}😀b';
+    expect(clipForAi(s, 10), 'a' * 9);
+    expect(clipForAi(s, 11), '${'a' * 9}😀');
+    expect(clipForAi('kısa', 10), 'kısa');
   });
 }

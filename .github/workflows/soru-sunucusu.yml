@@ -111,3 +111,12 @@ jobs:
           test "$(jq '.questions | length' ayikla_cevap.json)" = "2"
           test "$(jq -r '.questions[0].choices[.questions[0].correct]' ayikla_cevap.json)" = "Mitokondri"
           test "$(jq -r '.questions[1].answer_source' ayikla_cevap.json)" = "document"
+          # Sunum denemesi (bilgi amaçlı: başarısızsa uyarı verir, yayını durdurmaz).
+          SUNUM=$'Türk Tarihi Hap Bilgiler\nGöktürkler, Türk adını resmî devlet adı olarak kullanan ilk Türk devletidir. Orhun Yazıtları Türk tarihinin ilk yazılı belgeleridir.\nUygurlar yerleşik hayata geçen ilk Türk topluluğudur. Karahanlılar İslamiyeti resmî din olarak kabul eden ilk Türk devletidir.\nMalazgirt Savaşı 1071 yılında yapılmış, Anadolu\'nun kapıları Türklere açılmıştır.'
+          jq -n --arg t "$SUNUM" '{mode:"slides",count:4,style:"hap",questions:1,notes:true,lang:"tr",note:{title:"Türk Tarihi",subject:"Tarih",text:$t}}' > sunum.json
+          KOD=$(curl -sS -m 300 -o sunum_cevap.json -w '%{http_code}' -X POST "$ADRES/uret" \
+            -H 'content-type: application/json' -H 'x-netice-app: netice-app-1' -H 'x-netice-device: github-deneme-01' \
+            --data @sunum.json)
+          echo "Sunum HTTP $KOD"
+          jq '{baslik: .title, slaytlar: [.slides[]? | {tur: .type, baslik: .title}], hata: .error, mesaj: .message}' sunum_cevap.json || cat sunum_cevap.json
+          if [ "$KOD" != "200" ]; then echo "::warning::Sunum denemesi başarısız (HTTP $KOD): $(cat sunum_cevap.json)"; fi
