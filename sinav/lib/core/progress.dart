@@ -17,6 +17,18 @@ String dayKey(DateTime d) =>
 DateTime _parseDay(String k) => DateTime.parse(k);
 
 /// Bir günün çalışma özeti.
+/// Katıldığım ya da kurduğum grup (sınıf, kurs, dershane).
+class CommunityGroup {
+  final String code, name, exam;
+
+  /// Grubu ben kurduysam öğretmen anahtarı (yalnız bu cihazda durur).
+  final String ownerKey;
+  const CommunityGroup({required this.code, required this.name, required this.exam, this.ownerKey = ''});
+  bool get owner => ownerKey.isNotEmpty;
+  Map<String, Object> toJson() => {'c': code, 'n': name, 'e': exam, if (owner) 'o': ownerKey};
+  factory CommunityGroup.fromJson(Map m) => CommunityGroup(code: '${m['c']}', name: '${m['n']}', exam: '${m['e']}', ownerKey: '${m['o'] ?? ''}');
+}
+
 class DayLog {
   int answered = 0;
   int correct = 0;
@@ -170,6 +182,15 @@ class Progress extends ChangeNotifier {
 
   /// Rastgele cihaz kimliği: yalnız yapay zekâ kotası için (kişisel bilgi değil).
   String deviceId = '';
+
+  /// Katıldığım gruplar (sınıf/kurs): kod, ad, sınav ve kurduysam öğretmen anahtarı.
+  final List<CommunityGroup> groups = [];
+
+  /// Kadro/tercih listem: her satır {kurum, il, kod, not}; sıra tercih sırasıdır.
+  final List<Map<String, String>> prefs = [];
+
+  /// Türkiye geneli denemeyi çözdüğüm haftalar ("2026-W49:kpss_lisans").
+  final Set<String> mockWeeks = {};
 
   /// Son haftalık yapay zekâ planı (JSON); her açılışta yeniden istenmez.
   String aiPlan = '';
@@ -338,6 +359,51 @@ class Progress extends ChangeNotifier {
       _changed();
     }
     return deviceId;
+  }
+
+  /// Bu haftanın (pazartesiden bugüne) lig puanı: doğru 10, yanlış 2, odak dakikası 2,
+  /// okunan konu 15, görülen hap bilgi 1.
+  int get weekXp {
+    final now = DateTime.now();
+    final monday = DateTime(now.year, now.month, now.day - (now.weekday - 1));
+    var xp = 0;
+    for (var d = monday; !d.isAfter(now); d = DateTime(d.year, d.month, d.day + 1)) {
+      final l = days[dayKey(d)];
+      if (l == null) continue;
+      xp += l.correct * 10 + (l.answered - l.correct) * 2 + l.focusMinutes * 2 + l.topicsRead * 15 + l.hapsSeen;
+    }
+    return xp;
+  }
+
+  /// Bu haftanın günlük çözülen soru sayıları (pazartesiden pazara).
+  List<int> get weekDays {
+    final now = DateTime.now();
+    final monday = DateTime(now.year, now.month, now.day - (now.weekday - 1));
+    return [for (var i = 0; i < 7; i++) days[dayKey(DateTime(monday.year, monday.month, monday.day + i))]?.answered ?? 0];
+  }
+
+  void addGroup(CommunityGroup g) {
+    groups.removeWhere((x) => x.code == g.code);
+    groups.add(g);
+    _changed();
+  }
+
+  void removeGroup(String code) {
+    groups.removeWhere((x) => x.code == code);
+    _changed();
+  }
+
+  /// Tercih listesine ekler/çıkarır/sıralar; [list] yeni sıra.
+  void setPrefs(List<Map<String, String>> list) {
+    prefs
+      ..clear()
+      ..addAll(list);
+    _changed();
+  }
+
+  void markMock(String key) {
+    mockWeeks.add(key);
+    _changed();
   }
 
   void setSplash({String? style, bool? sound}) {
@@ -630,6 +696,9 @@ class Progress extends ChangeNotifier {
         'wordBest': wordBest,
         'deviceId': deviceId,
         'splash': splashStyle,
+        'groups': [for (final g in groups) g.toJson()],
+        'mockWeeks': mockWeeks.toList(),
+        'prefs': prefs,
         'splashSound': splashSound,
         'aiPlan': aiPlan,
         'exams': exams,
@@ -681,6 +750,17 @@ class Progress extends ChangeNotifier {
     wordBest = (m['wordBest'] as num?)?.toInt() ?? 0;
     deviceId = '${m['deviceId'] ?? ''}';
     splashStyle = '${m['splash'] ?? 'sinav'}';
+    groups
+      ..clear()
+      ..addAll([for (final g in (m['groups'] as List?) ?? const []) CommunityGroup.fromJson(g as Map)]);
+    mockWeeks
+      ..clear()
+      ..addAll(strs(m['mockWeeks']));
+    prefs
+      ..clear()
+      ..addAll([
+        for (final x in (m['prefs'] as List?) ?? const []) {for (final e in (x as Map).entries) '${e.key}': '${e.value}'}
+      ]);
     splashSound = m['splashSound'] != false;
     aiPlan = '${m['aiPlan'] ?? ''}';
     exams = strs(m['exams']);

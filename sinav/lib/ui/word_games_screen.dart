@@ -14,17 +14,26 @@ import '../l10n/l10n.dart';
 class Speaker {
   Speaker._();
   static final FlutterTts _tts = FlutterTts();
-  static bool _ready = false;
+  static String _lang = '';
 
-  static Future<void> say(String text, double rate) async {
+  /// [lang] okunuş dili (kelimeler en-US, konu anlatımı tr-TR). [wait] true ise
+  /// okuma bitince tamamlanır (kısa anlatımlarda sonraki karta geçmek için).
+  static Future<void> say(String text, double rate, {String lang = 'en-US', bool wait = false}) async {
     try {
-      if (!_ready) {
-        await _tts.setLanguage('en-US');
-        _ready = true;
+      if (_lang != lang) {
+        await _tts.setLanguage(lang);
+        _lang = lang;
       }
+      await _tts.awaitSpeakCompletion(wait);
       await _tts.setSpeechRate((0.45 * rate).clamp(0.1, 1.0));
       await _tts.stop();
       await _tts.speak(text);
+    } catch (_) {}
+  }
+
+  static Future<void> stop() async {
+    try {
+      await _tts.stop();
     } catch (_) {}
   }
 }
