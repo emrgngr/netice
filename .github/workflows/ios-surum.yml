@@ -11,6 +11,10 @@ on:
       derleme:
         description: 'iOS derleme numarası (ios.yml çalışma numarası)'
         required: true
+      geri_cek:
+        description: 'İncelemedeki eski iOS sürümünü geri çekip yenisini hazırla'
+        type: boolean
+        default: false
   push:
     branches: ['claude/**']
     paths: ['tool/ios_surum.py', '.github/workflows/ios-surum.yml']
@@ -34,6 +38,7 @@ jobs:
         run: |
           V=${{ inputs.surum }}; B=${{ inputs.derleme }}
           [ -n "$V" ] || V=$(grep '^version:' pubspec.yaml | sed 's/version: *//;s/+.*//')
-          # Dala gönderimde: 1.0.11 için yüklenen satış kapalı iOS derlemesi.
-          [ -n "$B" ] || B=28
+          # Dala gönderimde derleme numarası verilmez: hiçbir şey yapma (eski derleme bağlanmasın).
+          if [ -z "$B" ]; then echo "Derleme numarası yok; elle başlatın."; exit 0; fi
+          export GERI_CEK=${{ inputs.geri_cek && '1' || '0' }}
           python3 tool/ios_surum.py "$V" "$B"
