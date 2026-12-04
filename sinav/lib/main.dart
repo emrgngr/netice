@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'ads/ad_admin.dart';
+import 'ads/ads.dart';
 import 'core/progress.dart';
 import 'ui/onboarding_screen.dart';
 import 'ui/scope.dart';
@@ -10,6 +12,9 @@ void main() {
   WidgetsFlutterBinding.ensureInitialized();
   final p = Progress.instance;
   p.load();
+  // Reklamlar (Netice'deki sistemin aynısı, ayrı liste): yönetici ayarları ve yayın listesi.
+  AdAdmin.instance.load();
+  AdService.instance.refresh();
   runApp(SinavApp(progress: p));
 }
 

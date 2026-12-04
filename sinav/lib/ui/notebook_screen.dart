@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/models.dart';
 import 'hap_screen.dart';
@@ -25,6 +27,7 @@ class NotebookScreen extends StatelessWidget {
     final haps = Content.hapsOf(p.activeExam).where((h) => p.seenHaps.contains(h.id) && !p.knownHaps.contains(h.id)).toList();
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.notebook),
       appBar: AppBar(title: const Text('Defter')),
       body: PageBody(children: [
         Row(children: [

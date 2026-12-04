@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import '../core/content.dart';
 import 'exam_picker.dart';
 import 'scope.dart';
@@ -18,6 +20,7 @@ class StudyScreen extends StatelessWidget {
     final c = context.c;
     final subjects = Content.subjectsOf(p.activeExam);
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.study),
       appBar: AppBar(
         title: const Text('Çalış'),
         actions: [

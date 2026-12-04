@@ -1,6 +1,8 @@
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../core/content.dart';
@@ -418,6 +420,7 @@ class ResultScreen extends StatelessWidget {
         const SizedBox(height: 8),
         Text(penalty == 0 ? 'Bu sınavda yanlışlar doğruları götürmez.' : '$penalty yanlış 1 doğruyu götürür.',
             textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
+        const AdSlot.card(AdPage.result, padding: EdgeInsets.only(top: 10)),
         if (r.bySubject.length > 1) ...[
           const SectionTitle('Ders ders'),
           for (final e in r.bySubject.entries)

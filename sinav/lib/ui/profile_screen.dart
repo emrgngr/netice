@@ -1,4 +1,7 @@
 import 'package:material_ui/material_ui.dart';
+import '../ads/ad_slot.dart';
+import '../ads/ad_admin_screen.dart';
+import '../ads/ads.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/badges.dart';
@@ -93,6 +96,7 @@ class ProfileScreen extends StatelessWidget {
               SizedBox(width: w, child: _BadgeTile(id: b.id, earned: p.badges.containsKey(b.id))),
           ]);
         }),
+        const AdSlot.card(AdPage.profile, padding: EdgeInsets.only(top: 14)),
         const SectionTitle('Ayarlar'),
         _Setting(icon: Icons.school_outlined, title: 'Sınavlarım', value: p.exams.map((e) => Content.exam(e).name).join(', '), onTap: () => ExamPicker.open(context)),
         _Setting(
@@ -150,7 +154,8 @@ class ProfileScreen extends StatelessWidget {
           onTap: () => launchUrl(Uri.parse('https://www.neticeoptik.com/sinav'), mode: LaunchMode.externalApplication),
         ),
         const SizedBox(height: 18),
-        const Center(child: BrandLockup(height: 34)),
+        // Gizli yönetici hareketi: logoya 4 sn içinde 5 dokunuş → Reklam yönetimi (PIN ile).
+        const Center(child: SecretAdminTap(child: BrandLockup(height: 34))),
         const SizedBox(height: 8),
         Text('Sürüm 1.0.0 · Netice ailesinden', textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
       ]),

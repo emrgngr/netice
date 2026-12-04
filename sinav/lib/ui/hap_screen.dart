@@ -2,6 +2,8 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import '../core/models.dart';
 import 'scope.dart';
 import 'theme.dart';
@@ -37,6 +39,7 @@ class _HapScreenState extends State<HapScreen> {
     final c = context.c;
     final total = widget.haps.length;
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.hap),
       appBar: AppBar(title: Text(widget.title)),
       body: total == 0
           ? const EmptyState(icon: Icons.medication_outlined, title: 'Hap bilgi yok', text: 'Bu sınav için hap bilgiler yakında eklenecek.')

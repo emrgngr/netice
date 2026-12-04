@@ -12,7 +12,10 @@ import 'widgets.dart';
 
 /// Ana iskelet: telefonda alt menü, bilgisayarda/tablette geniş yan menü.
 class Shell extends StatefulWidget {
-  const Shell({super.key});
+  const Shell({super.key, this.initialTab = 0});
+
+  /// Reklam yönetimindeki "Sayfada göster" için açılış sekmesi.
+  final int initialTab;
 
   static void go(BuildContext context, int tab) => context.findAncestorStateOfType<_ShellState>()?.go(tab);
 
@@ -21,7 +24,7 @@ class Shell extends StatefulWidget {
 }
 
 class _ShellState extends State<Shell> {
-  int tab = 0;
+  late int tab = widget.initialTab;
 
   void go(int t) => setState(() => tab = t);
 

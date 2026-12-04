@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import '../core/badges.dart';
 import 'exam_picker.dart';
 import 'scope.dart';
@@ -18,6 +20,7 @@ class ExamDayScreen extends StatelessWidget {
     final done = p.checklist[exam.id] ?? {};
     final days = p.daysLeft(exam.id);
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.examDay),
       appBar: AppBar(title: const Text('Sınav günü')),
       body: PageBody(max: 620, children: [
         SCard(
