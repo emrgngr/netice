@@ -62,6 +62,13 @@ def voice_id():
 
 
 def main(lang):
+    if '--sinav' in sys.argv:
+        # Netice Sınav tanıtım videoları (tool/sinav_video/tanitim.py): kısa + bölüm bölüm.
+        d = json.load(open(f'tool/sinav_video/senaryo_{lang}.json', encoding='utf-8'))
+        scenes = d['kisa'] + [s for b in d['bolumler'] for s in b['sahneler']]
+        produce(lang, [(f'sinav_{s["id"]}', s['metin'], f'build/sinav_video/audio/{s["id"]}.mp3') for s in scenes],
+                release='sinav-sesleri', check_credit=True)
+        return
     if '--akademi' in sys.argv:
         # Netice Akademi (tool/video/akademi.py): uzun eğitim videosu.
         scenes = json.load(open(f'tool/video/akademi_{lang}.json', encoding='utf-8'))['sahneler']
@@ -129,6 +136,8 @@ def produce(lang, jobs, release=RELEASE, check_credit=False):
     if not jobs:
         return
     os.makedirs(f'build/video/audio/{lang}', exist_ok=True)
+    for _, _, out in jobs:
+        os.makedirs(os.path.dirname(out), exist_ok=True)
     if release != RELEASE and subprocess.run(['gh', 'release', 'view', release], capture_output=True).returncode != 0:
         subprocess.run(['gh', 'release', 'create', release, '--title', 'Eğitim videosu sesleri',
                         '--notes', 'ElevenLabs seslendirme önbelleği (tool/video/seslendir.py).', '--prerelease'], check=False)
