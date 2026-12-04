@@ -70,4 +70,49 @@ void main() {
     expect(PodcastPlayer.looksEnglish('The passive voice is used when the action is more important than the doer.'), isTrue);
     expect(PodcastPlayer.looksEnglish('Edilgen yapı, eylemi yapan önemli olmadığında kullanılır.'), isFalse);
   });
+
+  test('yapay zekâ podcasti: iki sunucu, Unutma, sorular, kayıt', () {
+    final e = PodcastBuilder.fromAi(
+      id: 'not:1:orta:yz',
+      title: 'Tanzimat',
+      source: 'not:1',
+      data: {
+        'chapters': [
+          {
+            'title': 'Neden ilan edildi?',
+            'lines': [
+              {'host': 'B', 'text': 'Tanzimat neden bu kadar önemli?'},
+              {'host': 'A', 'text': 'Çünkü padişah ilk kez kendi yetkisini sınırladı, vb. haklar tanındı.'},
+              {'host': 'A', 'text': ''},
+            ],
+          },
+          {'title': 'Boş', 'lines': []},
+        ],
+        'key_points': ['Tanzimat 1839’da ilan edildi.'],
+        'quiz': [
+          {'question': 'Tanzimat ne zaman ilan edildi?', 'options': ['1839', '1856'], 'answer': 0, 'explanation': ''},
+          {'question': 'Bozuk', 'options': ['a'], 'answer': 2, 'explanation': ''},
+        ],
+      },
+    );
+    expect(e.ai, isTrue);
+    expect([for (final c in e.chapters) c.title], ['Giriş', 'Neden ilan edildi?', 'Unutma!', 'Kendini dene', 'Kapanış']);
+    expect(e.chapters[1].lines.first.second, isTrue);
+    expect(e.chapters[1].lines[1].second, isFalse);
+    expect(e.chapters[1].lines[1].text, contains('ve benzeri'));
+    final back = PodcastEpisode.fromJson(e.toJson());
+    expect(back.ai, isTrue);
+    expect(back.lineCount, e.lineCount);
+  });
+
+  test('ses sırası: doğal ve kurulu sesler önce', () {
+    final vs = [
+      const TtsVoice('tr-tr-x-ama-network', 'tr-TR', quality: 'very high', network: true),
+      const TtsVoice('tr-tr-x-cfs-local', 'tr-TR', quality: 'normal'),
+      const TtsVoice('tr-tr-x-efu-local', 'tr-TR', quality: 'very high', notInstalled: true),
+      const TtsVoice('Yelda (Enhanced)', 'tr-TR', quality: 'enhanced', gender: 'female'),
+    ]..sort((a, b) => b.score.compareTo(a.score));
+    expect(vs.first.name, 'tr-tr-x-ama-network');
+    expect(vs.last.notInstalled, isTrue);
+  });
 }

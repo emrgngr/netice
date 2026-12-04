@@ -151,6 +151,11 @@ class _PodcastScreenState extends State<PodcastScreen> {
         },
       ),
       _Chip(
+        icon: Icons.tune_rounded,
+        label: tr('Sesleri seç'),
+        onTap: () => _voices(context, p),
+      ),
+      _Chip(
         icon: Icons.ios_share_rounded,
         label: tr('Metni paylaş'),
         onTap: () => SharePlus.instance.share(ShareParams(text: e.transcript, subject: e.title)),
@@ -219,6 +224,71 @@ class _PodcastScreenState extends State<PodcastScreen> {
               const SizedBox(height: 8),
               tip,
             ]),
+    );
+  }
+
+  /// Öğretmen (A) ve öğrenci (B) sesini seçme; her ses "Dinle" ile denenir.
+  Future<void> _voices(BuildContext context, PodcastPlayer p) async {
+    final list = await p.voices();
+    if (!context.mounted) return;
+    final lib = Library.instance;
+    await showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      builder: (ctx) => StatefulBuilder(builder: (ctx, set) {
+        final c = ctx.c;
+        Widget section(String title, bool a) {
+          final cur = a ? lib.voiceA : lib.voiceB;
+          return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Padding(padding: const EdgeInsets.fromLTRB(4, 12, 4, 4), child: Text(title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
+            RadioGroup<String>(
+              groupValue: cur,
+              onChanged: (v) {
+                lib.setVoices(a: a ? v : null, b: a ? null : v);
+                p.resetVoices();
+                set(() {});
+              },
+              child: Column(children: [
+                RadioListTile<String>(dense: true, value: '', title: Text(tr('Otomatik (en doğal ses)'))),
+                for (var i = 0; i < list.length; i++)
+                  RadioListTile<String>(
+                    dense: true,
+                    value: list[i].name,
+                    enabled: !list[i].notInstalled,
+                    title: Text(list[i].label(i), style: TextStyle(color: c.ink)),
+                    subtitle: list[i].notInstalled ? Text(tr('İndirilmemiş')) : null,
+                    secondary: IconButton(
+                      tooltip: tr('Dinle'),
+                      icon: Icon(Icons.play_circle_outline_rounded, color: c.accInk),
+                      onPressed: list[i].notInstalled
+                          ? null
+                          : () => p.preview(list[i], a ? tr('Merhaba, bugün bu konuyu birlikte özetleyeceğiz.') : tr('Harika, peki sınavda en çok neresi soruluyor?')),
+                    ),
+                  ),
+              ]),
+            ),
+          ]);
+        }
+
+        return SafeArea(
+          child: ConstrainedBox(
+            constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(ctx).height * .85),
+            child: ListView(padding: const EdgeInsets.fromLTRB(16, 0, 16, 20), shrinkWrap: true, children: [
+              Text(tr('Podcast sesleri'), style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c.ink)),
+              const SizedBox(height: 6),
+              Text(
+                list.isEmpty
+                    ? tr('Cihazında seçilebilir Türkçe ses bulunamadı. Telefon ayarlarında "Metin okuma" bölümünden Türkçe sesi indirebilirsin.')
+                    : tr('Daha doğal ses için: Ayarlar › Erişilebilirlik › Metin okuma (iPhone: Konuşulan içerik › Sesler) bölümünden Türkçe "yüksek kaliteli / geliştirilmiş" sesi indir. İndirdiğin ses burada görünür.'),
+                style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.4),
+              ),
+              section(tr('Anlatan (öğretmen) sesi'), true),
+              section(tr('Soran (öğrenci) sesi'), false),
+            ]),
+          ),
+        );
+      }),
     );
   }
 

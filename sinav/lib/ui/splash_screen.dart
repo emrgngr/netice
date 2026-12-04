@@ -2,6 +2,7 @@ import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../core/progress.dart' show splashTuneAsset;
 import 'scope.dart';
 import 'splash_scene.dart';
 
@@ -62,7 +63,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     await SchedulerBinding.instance.endOfFrame;
     if (!mounted) return;
     final p = ProgressScope.read(context);
-    if (p.splashSound) _playSound();
+    if (p.splashSound) _playSound(p.splashTune);
     _c.forward().whenComplete(() {
       if (!mounted || _c.value < 1) return;
       if (widget.next == null) {
@@ -75,15 +76,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   }
 
   /// Açılış sesi; çalınamazsa sessizce geçer.
-  Future<void> _playSound() async {
-    try {
-      final p = AudioPlayer();
-      p.onPlayerComplete.first.then((_) => p.dispose()).catchError((_) {});
-      await p.setReleaseMode(ReleaseMode.release);
-      await p.setVolume(0.8);
-      await p.play(AssetSource('sounds/acilis_sinav.mp3'), mode: PlayerMode.lowLatency);
-    } catch (_) {}
-  }
+  Future<void> _playSound(String tune) => playSplashTune(tune);
 
   @override
   void dispose() {
@@ -114,4 +107,15 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
       ),
     );
   }
+}
+
+/// Açılış sesini çalar (ayarlarda "Dinle" de bunu kullanır); çalınamazsa sessizce geçer.
+Future<void> playSplashTune(String tune) async {
+  try {
+    final p = AudioPlayer();
+    p.onPlayerComplete.first.then((_) => p.dispose()).catchError((_) {});
+    await p.setReleaseMode(ReleaseMode.release);
+    await p.setVolume(0.9);
+    await p.play(AssetSource(splashTuneAsset(tune)));
+  } catch (_) {}
 }

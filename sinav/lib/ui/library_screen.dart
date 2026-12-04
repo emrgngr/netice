@@ -3,6 +3,7 @@ import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../ads/compat.dart' show toast;
+import '../core/ai.dart';
 import '../core/content.dart';
 import '../core/doc_text.dart';
 import '../core/library.dart';
@@ -241,6 +242,7 @@ class _NoteEditorState extends State<_NoteEditor> {
 Future<void> makePodcast(BuildContext context, {LibraryNote? note, Topic? topic}) async {
   var length = PodcastLength.medium;
   var quiz = true;
+  var ai = Library.instance.podcastAi;
   final ok = await showModalBottomSheet<bool>(
     context: context,
     showDragHandle: true,
@@ -280,11 +282,19 @@ Future<void> makePodcast(BuildContext context, {LibraryNote? note, Topic? topic}
                   subtitle: Text(tr('Soru okunur, düşünmen için 5 saniye beklenir, sonra cevap gelir.')),
                   onChanged: (v) => set(() => quiz = v),
                 ),
-              const SizedBox(height: 8),
-              Text(
-                tr('İnternet gerekmez: notun en önemli cümleleri (tanımlar, tarihler, sayılar, "önemli" vurguları) seçilir, başlıklara göre bölümlenir ve cihazındaki sesle okunur.'),
-                style: TextStyle(color: c.mute, fontSize: 12.5, height: 1.4),
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                value: ai,
+                activeThumbColor: c.btn,
+                title: Text(tr('Yapay zekâ ile özetle (önerilen)')),
+                subtitle: Text(tr('Metin gerçekten özetlenir; bir öğretmen ve bir öğrenci sohbet eder gibi anlatır, örnek ve sınav tuzaklarını söyler. İnternet gerekir, aylık yapay zekâ hakkından 2–3 birim düşer.')),
+                onChanged: (v) => set(() => ai = v),
               ),
+              if (!ai)
+                Text(
+                  tr('İnternetsiz hızlı özet: notun en önemli cümleleri (tanımlar, tarihler, sayılar, "önemli" vurguları) seçilip olduğu gibi okunur.'),
+                  style: TextStyle(color: c.mute, fontSize: 12.5, height: 1.4),
+                ),
               const SizedBox(height: 16),
               FilledButton.icon(
                 onPressed: () => Navigator.pop(ctx, true),
@@ -298,8 +308,15 @@ Future<void> makePodcast(BuildContext context, {LibraryNote? note, Topic? topic}
     ),
   );
   if (ok != true || !context.mounted) return;
-  final PodcastEpisode e;
-  if (topic != null) {
+  Library.instance.setPodcastAi(ai);
+  PodcastEpisode? e;
+  if (ai) {
+    e = await _aiPodcast(context, note: note, topic: topic, length: length, quiz: quiz);
+    if (!context.mounted) return;
+  }
+  if (e != null) {
+    // Yapay zekâ metni hazır.
+  } else if (topic != null) {
     e = PodcastBuilder.fromTopic(topic, length: length, withQuiz: quiz);
   } else {
     e = PodcastBuilder.fromText(
@@ -316,6 +333,64 @@ Future<void> makePodcast(BuildContext context, {LibraryNote? note, Topic? topic}
   }
   Library.instance.saveEpisode(e);
   await openPodcast(context, e, restart: true);
+}
+
+/// Yapay zekâyla podcast metni ister; olmazsa nedenini söyler ve null döner
+/// (çağıran internetsiz özete geçer).
+Future<PodcastEpisode?> _aiPodcast(BuildContext context, {LibraryNote? note, Topic? topic, required PodcastLength length, required bool quiz}) async {
+  final p = ProgressScope.read(context);
+  final title = topic?.title ?? note!.title;
+  final text = topic != null
+      ? [
+          for (final s in topic.summary) '${s.heading}\n${s.body}',
+          if (topic.mustKnow.isNotEmpty) 'Sınavda çıkar:\n${topic.mustKnow.join('\n')}',
+          if (topic.haps.isNotEmpty) 'Hap bilgiler:\n${[for (final h in topic.haps) '${h.front}: ${h.back}'].join('\n')}',
+        ].join('\n\n')
+      : note!.body;
+  final quizCount = !quiz ? 0 : switch (length) { PodcastLength.short => 1, PodcastLength.medium => 2, PodcastLength.long => 4 };
+  var cancelled = false;
+  showDialog<void>(
+    context: context,
+    barrierDismissible: false,
+    builder: (ctx) => PopScope(
+      canPop: false,
+      child: AlertDialog(
+        content: Row(children: [
+          const SizedBox(width: 28, height: 28, child: CircularProgressIndicator(strokeWidth: 3)),
+          const SizedBox(width: 18),
+          Expanded(child: Text(tr('Podcast yazılıyor… Metin özetleniyor ve sohbete çevriliyor. Bu 20–60 saniye sürebilir.'))),
+        ]),
+        actions: [
+          TextButton(
+            onPressed: () {
+              cancelled = true;
+              Navigator.pop(ctx);
+            },
+            child: Text(tr('Vazgeç')),
+          ),
+        ],
+      ),
+    ),
+  );
+  try {
+    final a = await SinavAi.podcast(p, title: title, text: text, minutes: length.minutes, quiz: quizCount);
+    if (cancelled || !context.mounted) return null;
+    Navigator.of(context, rootNavigator: true).pop();
+    final e = PodcastBuilder.fromAi(
+      id: '${topic != null ? 'konu:${topic.id}' : 'not:${note!.id}'}:${length.key}:yz',
+      title: title,
+      data: a.data,
+      source: topic != null ? 'konu:${topic.id}' : 'not:${note!.id}',
+      length: length,
+    );
+    if (e.chapters.length <= 2) throw const AiError('incomplete');
+    return e;
+  } on AiError catch (err) {
+    if (cancelled || !context.mounted) return null;
+    Navigator.of(context, rootNavigator: true).pop();
+    toast(context, '${err.message} ${tr('İnternetsiz hızlı özet hazırlandı.')}');
+    return null;
+  }
 }
 
 Future<void> openPodcast(BuildContext context, PodcastEpisode e, {bool restart = false}) =>

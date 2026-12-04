@@ -215,6 +215,36 @@ class ReadingSettingsScreen extends StatelessWidget {
           onChanged: (v) => p.setSplash(sound: v),
           title: Text(tr('Açılış sesi'), style: TextStyle(color: c.ink, fontWeight: FontWeight.w700)),
         ),
+        if (p.splashSound)
+          for (final (id, name, text) in [
+            ('sinematik', tr('Sinematik'), tr('Tel tınısı, yükselen hava, sıcak akor ve derin vuruş')),
+            ('piyano', tr('Piyano'), tr('Yumuşak piyano arpeji ve dolgun akor')),
+            ('kristal', tr('Kristal'), tr('Cam çanlar ve ışıltı')),
+            ('enerjik', tr('Enerjik'), tr('Modern synth notaları, davul ve el çırpma')),
+            ('klasik', tr('Klasik'), tr('İlk sürümdeki sade ses')),
+          ])
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: SCard(
+                onTap: () {
+                  p.setSplash(tune: id);
+                  playSplashTune(id);
+                },
+                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                child: Row(children: [
+                  Icon(Icons.music_note_rounded, color: c.accInk),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text(name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                      Text(text, style: TextStyle(color: c.sub, fontSize: 12.5)),
+                    ]),
+                  ),
+                  IconButton(tooltip: tr('Dinle'), onPressed: () => playSplashTune(id), icon: Icon(Icons.play_circle_outline_rounded, color: c.accInk)),
+                  Icon(p.splashTune == id ? Icons.radio_button_checked_rounded : Icons.radio_button_off_rounded, color: p.splashTune == id ? c.em : c.mute),
+                ]),
+              ),
+            ),
       ]),
     );
   }
