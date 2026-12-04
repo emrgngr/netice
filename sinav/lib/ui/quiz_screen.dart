@@ -3,13 +3,14 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
-import 'package:share_plus/share_plus.dart';
 
 import '../core/content.dart';
 import '../core/models.dart';
 import '../core/progress.dart';
 import 'report.dart';
 import 'scope.dart';
+import 'scratch.dart';
+import 'share_card.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
@@ -63,6 +64,11 @@ class _QuizScreenState extends State<QuizScreen> {
   int seconds = 0;
   Timer? timer;
   bool finished = false;
+
+  /// Soru üzerine karalama (soru başına ayrı).
+  final Map<int, List<ScratchStroke>> scratch = {};
+  bool drawing = false;
+  Color pen = scratchColors.first;
 
   bool get practice => widget.mode == QuizMode.practice;
 
@@ -179,6 +185,13 @@ class _QuizScreenState extends State<QuizScreen> {
                 fg: left != null && left < 60 ? c.bad : null),
           ),
           IconButton(
+            tooltip: drawing ? tr('Karalamayı kapat') : tr('Soru üzerine karala'),
+            isSelected: drawing,
+            onPressed: () => setState(() => drawing = !drawing),
+            icon: const Icon(Icons.draw_outlined),
+            selectedIcon: Icon(Icons.draw_rounded, color: c.accInk),
+          ),
+          IconButton(
             tooltip: tr('Hatalı soru bildir'),
             onPressed: () => ReportSheet.open(context, q),
             icon: const Icon(Icons.flag_outlined),
@@ -227,8 +240,20 @@ class _QuizScreenState extends State<QuizScreen> {
                 ),
               ),
             ),
+            if (drawing)
+              ScratchToolbar(
+                pen: pen,
+                onPen: (v) => setState(() => pen = v),
+                onUndo: (scratch[i]?.isEmpty ?? true) ? null : () => setState(() => scratch[i]!.removeLast()),
+                onClear: (scratch[i]?.isEmpty ?? true) ? null : () => setState(() => scratch[i]!.clear()),
+                onClose: () => setState(() => drawing = false),
+              ),
             Expanded(
-              child: ListView(padding: const EdgeInsets.fromLTRB(16, 12, 16, 16), children: [
+              child: SingleChildScrollView(
+                physics: drawing ? const NeverScrollableScrollPhysics() : null,
+                padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
+                child: Stack(children: [
+                  Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                 Text(tr('Soru {0}', [i + 1]), style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800)),
                 const SizedBox(height: 8),
                 Text(q.text, style: TextStyle(fontSize: 17, height: 1.5, fontWeight: FontWeight.w600, color: c.ink)),
@@ -247,7 +272,18 @@ class _QuizScreenState extends State<QuizScreen> {
                   const SizedBox(height: 4),
                   _Explanation(q: q, ok: answers[i] == q.answer),
                 ],
-              ]),
+                    const SizedBox(height: 80),
+                  ]),
+                  Positioned.fill(
+                    child: ScratchLayer(
+                      strokes: scratch.putIfAbsent(i, () => []),
+                      active: drawing,
+                      pen: pen,
+                      onChanged: () => setState(() {}),
+                    ),
+                  ),
+                ]),
+              ),
             ),
             Container(
               padding: const EdgeInsets.fromLTRB(16, 10, 16, 14),
@@ -445,10 +481,7 @@ class ResultScreen extends StatelessWidget {
         Row(children: [
           Expanded(
             child: OutlinedButton.icon(
-              onPressed: () => SharePlus.instance.share(ShareParams(
-                text: '${tr('Netice Sınav ile {0}: {1} net, %{2} başarı!', [r.title, fmtNet(r.net), r.percent.round()])} '
-                    '${tr('Sen de dene:')} https://www.neticeoptik.com/sinav',
-              )),
+              onPressed: () => ShareCardScreen.open(context, ShareKind.result, result: r),
               icon: const Icon(Icons.ios_share_rounded),
               label: Text(tr('Paylaş')),
             ),

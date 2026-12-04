@@ -133,6 +133,21 @@ jobs:
           done
           ls build/site/video/tr/akademi_* 2>/dev/null | head -30 || true
 
+      # Netice Sınav sayfası (/sinav) videoları: telefonda dikey, bilgisayarda yatay (sinav-video.yml hazırlar).
+      - name: Netice Sınav videoları (site-sinav sürümü)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          mkdir -p build/_s
+          gh release download site-sinav -D build/_s --clobber || echo "::warning::Netice Sınav videoları henüz yok (sinav-video.yml çalıştırılmalı)."
+          for f in build/_s/sinav_*; do
+            [ -e "$f" ] || continue
+            b=$(basename "$f"); b=${b#sinav_}; yon=${b%%_*}; ad=${b#*_}
+            mkdir -p "build/site/video/sinav/$yon" && mv "$f" "build/site/video/sinav/$yon/$ad"
+          done
+          ls build/site/video/sinav/*/ 2>/dev/null | head -40 || true
+
       # Akademi sayfasının telefon bölümü: kılavuz bölüm videoları (dikey, rehber.yml üretir), 15 dil.
       # Küçük oldukları için yeniden sıkıştırılmaz; kapak 6. saniyeden alınır.
       - name: Telefon bölüm videoları (rehber-videolari sürümü, 15 dil)

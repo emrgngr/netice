@@ -8,6 +8,7 @@ import 'package:path_provider/path_provider.dart';
 
 import 'badges.dart';
 import 'content.dart';
+import 'home_widget.dart';
 import 'models.dart';
 
 String dayKey(DateTime d) =>
@@ -125,10 +126,21 @@ class Progress extends ChangeNotifier {
   /// Arayüz dili (boş: cihazın dili).
   String language = '';
 
+  /// Arayüz yazı tipi (okuma kolaylığı: AtkinsonHyperlegible, Lexend, Andika).
+  String font = 'PlusJakartaSans';
+
+  /// Satır aralığı çarpanı (konu özeti ve hap bilgide).
+  double lineHeight = 1.55;
+
+  /// Sesli okuma hızı (0,5–2) ve sesi (konu özeti, kelime okunuşu).
+  double ttsRate = 1.0;
+
   List<String> exams = [];
   String activeExam = 'kpss_lisans';
   final Map<String, String> examDates = {}; // sınav → yyyy-mm-dd
   final Map<String, int> targets = {}; // sınav → hedef başarı yüzdesi
+  final Map<String, List<String>> applyDates = {}; // sınav → [başvuru başlangıç, bitiş] yyyy-mm-dd
+  final Map<String, int> targetScores = {}; // sınav → hedef puan (puan hesaplama)
   int dailyGoal = 40; // günlük soru hedefi
 
   // Seri
@@ -148,6 +160,9 @@ class Progress extends ChangeNotifier {
   final Map<String, Set<String>> checklist = {}; // sınav → işaretli maddeler
   final Set<String> reported = {};
   final Set<String> dailyPacks = {}; // günlük paket tamamlanan günler
+  final Map<String, int> studyHours = {}; // saat (0–23) → çalışma olayı sayısı (akıllı hatırlatma saati)
+  final Set<String> wordsKnown = {}; // kelime oyunlarında bilinen kelimeler
+  int wordBest = 0; // hızlı kelime oyunu en yüksek puan
   int duelsPlayed = 0;
   int duelsWon = 0;
 
@@ -258,6 +273,74 @@ class Progress extends ChangeNotifier {
     _changed();
   }
 
+  void setFont(String v) {
+    font = v;
+    _changed();
+  }
+
+  void setLineHeight(double v) {
+    lineHeight = v.clamp(1.2, 2.0);
+    _changed();
+  }
+
+  void setTtsRate(double v) {
+    ttsRate = v.clamp(.5, 2.0);
+    _changed();
+  }
+
+  void setApplyDates(String id, DateTime? start, DateTime? end) {
+    if (start == null && end == null) {
+      applyDates.remove(id);
+    } else {
+      applyDates[id] = [start == null ? '' : dayKey(start), end == null ? '' : dayKey(end)];
+    }
+    _changed();
+  }
+
+  void setTargetScore(String id, int? v) {
+    if (v == null) {
+      targetScores.remove(id);
+    } else {
+      targetScores[id] = v;
+    }
+    _changed();
+  }
+
+  void wordResult(String word, bool known) {
+    if (known) {
+      wordsKnown.add(word);
+    } else {
+      wordsKnown.remove(word);
+    }
+    _activity();
+  }
+
+  void wordScore(int v) {
+    if (v > wordBest) wordBest = v;
+    _changed();
+  }
+
+  /// En çok çalışılan saat (en az 5 çalışma olayından sonra); yoksa null.
+  int? get bestHour {
+    if (studyHours.values.fold(0, (a, b) => a + b) < 5) return null;
+    final e = studyHours.entries.reduce((a, b) => a.value >= b.value ? a : b);
+    return int.tryParse(e.key);
+  }
+
+  /// Başvuru dönemi: bitişe 14 günden az kaldıysa ya da dönem açıksa kalan gün.
+  int? applyDaysLeft(String id) {
+    final a = applyDates[id];
+    if (a == null || a.length < 2 || a[1].isEmpty) return null;
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+    final end = DateTime.tryParse(a[1]);
+    if (end == null || end.isBefore(today)) return null;
+    final start = a[0].isEmpty ? null : DateTime.tryParse(a[0]);
+    final left = end.difference(today).inDays;
+    if (start != null && start.isAfter(today) && start.difference(today).inDays > 14) return null;
+    return left;
+  }
+
   void setNickname(String v) {
     nickname = v.trim();
     _changed();
@@ -346,6 +429,7 @@ class Progress extends ChangeNotifier {
   /// varsa dondurma kullanılır (ayda 2).
   void _activity() {
     final now = DateTime.now();
+    studyHours.update('${now.hour}', (v) => v + 1, ifAbsent: () => 1);
     final todayKey = dayKey(now);
     if (lastActiveDay != todayKey) {
       if (lastActiveDay == null) {
@@ -492,6 +576,7 @@ class Progress extends ChangeNotifier {
       final tmp = File('${f.path}.tmp');
       await tmp.writeAsString(jsonEncode(toJson()), flush: true);
       await tmp.rename(f.path);
+      await HomeWidget.push(this);
     } catch (e) {
       debugPrint('Netice Sınav verisi kaydedilemedi: $e');
     }
@@ -504,6 +589,14 @@ class Progress extends ChangeNotifier {
         'theme': themeMode,
         'textScale': textScale,
         'lang': language,
+        'font': font,
+        'lineHeight': lineHeight,
+        'ttsRate': ttsRate,
+        'applyDates': applyDates,
+        'targetScores': targetScores,
+        'hours': studyHours,
+        'wordsKnown': wordsKnown.toList(),
+        'wordBest': wordBest,
         'exams': exams,
         'active': activeExam,
         'examDates': examDates,
@@ -535,6 +628,22 @@ class Progress extends ChangeNotifier {
     themeMode = '${m['theme'] ?? 'system'}';
     textScale = (m['textScale'] as num?)?.toDouble() ?? 1.0;
     language = '${m['lang'] ?? ''}';
+    font = '${m['font'] ?? 'PlusJakartaSans'}';
+    lineHeight = (m['lineHeight'] as num?)?.toDouble() ?? 1.55;
+    ttsRate = (m['ttsRate'] as num?)?.toDouble() ?? 1.0;
+    applyDates
+      ..clear()
+      ..addAll({for (final e in ((m['applyDates'] as Map?) ?? {}).entries) '${e.key}': strs(e.value)});
+    targetScores
+      ..clear()
+      ..addAll({for (final e in ((m['targetScores'] as Map?) ?? {}).entries) '${e.key}': (e.value as num).toInt()});
+    studyHours
+      ..clear()
+      ..addAll({for (final e in ((m['hours'] as Map?) ?? {}).entries) '${e.key}': (e.value as num).toInt()});
+    wordsKnown
+      ..clear()
+      ..addAll(strs(m['wordsKnown']));
+    wordBest = (m['wordBest'] as num?)?.toInt() ?? 0;
     exams = strs(m['exams']);
     activeExam = '${m['active'] ?? 'kpss_lisans'}';
     if (exams.isEmpty) exams = [activeExam];

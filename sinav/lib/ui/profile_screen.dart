@@ -8,6 +8,8 @@ import '../core/badges.dart';
 import '../core/content.dart';
 import 'exam_picker.dart';
 import 'scope.dart';
+import 'share_card.dart';
+import 'tools_screen.dart';
 import 'social_links.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -150,6 +152,24 @@ class ProfileScreen extends StatelessWidget {
           onTap: () => pickLanguage(context),
         ),
         _Setting(icon: Icons.track_changes_outlined, title: tr('Günlük soru hedefi'), value: tr('{0} soru', [p.dailyGoal]), onTap: () => _goal(context)),
+        _Setting(
+          icon: Icons.text_fields_rounded,
+          title: tr('Okuma ve ses'),
+          value: ReadingSettingsScreen.fonts.firstWhere((f) => f.$1 == p.font, orElse: () => ReadingSettingsScreen.fonts.first).$2,
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ReadingSettingsScreen())),
+        ),
+        _Setting(
+          icon: Icons.family_restroom_outlined,
+          title: tr('Haftalık özet'),
+          value: tr('Veline ya da öğretmenine gönder'),
+          onTap: () => ShareCardScreen.open(context, ShareKind.weekly),
+        ),
+        _Setting(
+          icon: Icons.apps_rounded,
+          title: tr('Araçlar'),
+          value: tr('Puan hesaplama, takvim, kelime oyunları ve daha fazlası'),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ToolsScreen())),
+        ),
         SCard(
           padding: const EdgeInsets.all(14),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

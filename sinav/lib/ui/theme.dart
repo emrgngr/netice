@@ -100,7 +100,8 @@ extension SinavThemeX on BuildContext {
   SinavColors get c => Theme.of(this).extension<SinavColors>() ?? SinavColors.day;
 }
 
-ThemeData buildTheme(SinavColors c) {
+/// [font]: arayüz yazı tipi (Profil › Okuma ve ses; okuma kolaylığı için Atkinson, Lexend, Andika).
+ThemeData buildTheme(SinavColors c, {String font = 'PlusJakartaSans'}) {
   final scheme = ColorScheme(
     brightness: c.dark ? Brightness.dark : Brightness.light,
     primary: c.btn,
@@ -115,7 +116,7 @@ ThemeData buildTheme(SinavColors c) {
   final base = ThemeData(
     useMaterial3: true,
     colorScheme: scheme,
-    fontFamily: 'PlusJakartaSans',
+    fontFamily: font,
     // Rozet ve seri simgeleri (emoji) her platformda renkli görünsün.
     fontFamilyFallback: const ['Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'],
     scaffoldBackgroundColor: c.bg,
@@ -129,14 +130,14 @@ ThemeData buildTheme(SinavColors c) {
       elevation: 0,
       scrolledUnderElevation: 0,
       centerTitle: false,
-      titleTextStyle: TextStyle(fontFamily: 'PlusJakartaSans', fontSize: 19, fontWeight: FontWeight.w800, color: c.ink),
+      titleTextStyle: TextStyle(fontFamily: font, fontSize: 19, fontWeight: FontWeight.w800, color: c.ink),
     ),
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(
         backgroundColor: c.btn,
         foregroundColor: Colors.white,
         minimumSize: const Size(48, 50),
-        textStyle: const TextStyle(fontFamily: 'PlusJakartaSans', fontWeight: FontWeight.w700, fontSize: 15),
+        textStyle: TextStyle(fontFamily: font, fontWeight: FontWeight.w700, fontSize: 15),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
       ),
     ),
@@ -145,18 +146,18 @@ ThemeData buildTheme(SinavColors c) {
         foregroundColor: c.ink,
         minimumSize: const Size(48, 50),
         side: BorderSide(color: c.line, width: 1.5),
-        textStyle: const TextStyle(fontFamily: 'PlusJakartaSans', fontWeight: FontWeight.w700, fontSize: 15),
+        textStyle: TextStyle(fontFamily: font, fontWeight: FontWeight.w700, fontSize: 15),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
       ),
     ),
     textButtonTheme: TextButtonThemeData(
-      style: TextButton.styleFrom(foregroundColor: c.accInk, textStyle: const TextStyle(fontFamily: 'PlusJakartaSans', fontWeight: FontWeight.w700)),
+      style: TextButton.styleFrom(foregroundColor: c.accInk, textStyle: TextStyle(fontFamily: font, fontWeight: FontWeight.w700)),
     ),
     dividerTheme: DividerThemeData(color: c.line, space: 1),
     snackBarTheme: SnackBarThemeData(
       behavior: SnackBarBehavior.floating,
       backgroundColor: c.dark ? c.card : c.ink,
-      contentTextStyle: const TextStyle(fontFamily: 'PlusJakartaSans', color: Colors.white, fontWeight: FontWeight.w600),
+      contentTextStyle: TextStyle(fontFamily: font, color: Colors.white, fontWeight: FontWeight.w600),
     ),
     switchTheme: SwitchThemeData(
       thumbColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? Colors.white : c.mute),
