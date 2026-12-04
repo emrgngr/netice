@@ -1,96 +1,1383 @@
 {
-  "id": "matematik",
-  "name": "Matematik",
-  "color": "0xFF10B981",
-  "topics": [
+ "id": "matematik",
+ "name": "Matematik",
+ "color": "0xFF10B981",
+ "topics": [
+  {
+   "id": "temel_kavramlar",
+   "title": "Temel Kavramlar",
+   "minutes": 5,
+   "summary": [
+    [
+     "Sayı kümeleri",
+     "Doğal sayılar 0, 1, 2, ... Tam sayılar negatifleri de içerir. Rasyonel sayılar a/b (b ≠ 0) biçiminde yazılabilir."
+    ],
+    [
+     "Asal sayılar",
+     "Yalnız 1'e ve kendisine bölünebilen 1'den büyük doğal sayılardır. En küçük asal sayı 2'dir ve çift olan tek asal sayıdır. 1 asal değildir."
+    ],
+    [
+     "Tek ve çift",
+     "Tek + tek = çift, tek × tek = tek; çarpanlardan biri çiftse çarpım çifttir. Sıfır çift sayıdır."
+    ],
+    [
+     "Ardışık sayılar",
+     "n'den başlayan ardışık k terimin toplamı: k × (ilk + son) / 2. 1'den n'ye kadar toplam n(n+1)/2'dir."
+    ]
+   ],
+   "mustKnow": [
+    "1 asal değildir; 2 tek çift asaldır.",
+    "0 çift sayıdır.",
+    "1 + 2 + ... + n = n(n+1)/2."
+   ],
+   "haps": [
     {
-      "id": "temel_kavramlar",
-      "title": "Temel Kavramlar",
-      "minutes": 5,
-      "summary": [
-        [
-          "Sayı kümeleri",
-          "Doğal sayılar 0, 1, 2, ... Tam sayılar negatifleri de içerir. Rasyonel sayılar a/b (b ≠ 0) biçiminde yazılabilir."
-        ],
-        [
-          "Asal sayılar",
-          "Yalnız 1'e ve kendisine bölünebilen 1'den büyük doğal sayılardır. En küçük asal sayı 2'dir ve çift olan tek asal sayıdır. 1 asal değildir."
-        ],
-        [
-          "Tek ve çift",
-          "Tek + tek = çift, tek × tek = tek; çarpanlardan biri çiftse çarpım çifttir. Sıfır çift sayıdır."
-        ],
-        [
-          "Ardışık sayılar",
-          "n'den başlayan ardışık k terimin toplamı: k × (ilk + son) / 2. 1'den n'ye kadar toplam n(n+1)/2'dir."
-        ]
-      ],
-      "mustKnow": [
-        "1 asal değildir; 2 tek çift asaldır.",
-        "0 çift sayıdır.",
-        "1 + 2 + ... + n = n(n+1)/2."
-      ],
-      "haps": [
-        {
-          "id": "h_mat_1",
-          "f": "1'den 20'ye kadar doğal sayıların toplamı kaçtır?",
-          "b": "20 × 21 / 2 = 210.",
-          "hot": true
-        },
-        {
-          "id": "h_mat_2",
-          "f": "Çift olan tek asal sayı hangisidir?",
-          "b": "2."
-        },
-        {
-          "id": "h_mat_3",
-          "f": "0 tek mi çift mi?",
-          "b": "Çift."
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_mat_1",
-          "q": "1'den 30'a kadar olan doğal sayıların toplamı kaçtır?",
-          "o": [
-            "435",
-            "450",
-            "465",
-            "480",
-            "496"
-          ],
-          "a": 2,
-          "e": "30 × 31 / 2 = 465.",
-          "l": 1
-        },
-        {
-          "id": "q_mat_2",
-          "q": "a, b ve c birer tam sayı olmak üzere a × b tek ve b + c çift ise aşağıdakilerden hangisi kesinlikle tektir?",
-          "o": [
-            "a + c",
-            "a × c",
-            "a + b",
-            "b × c + 1",
-            "a + b + c + 1"
-          ],
-          "a": 1,
-          "e": "a × b tek ise a ve b tektir. b + c çift ve b tek olduğundan c de tektir. Tek × tek = tek, dolayısıyla a × c tektir.",
-          "l": 3
-        },
-        {
-          "id": "q_mat_3",
-          "q": "10 ile 30 arasında kaç tane asal sayı vardır?",
-          "o": [
-            "4",
-            "5",
-            "6",
-            "7",
-            "8"
-          ],
-          "a": 2,
-          "e": "11, 13, 17, 19, 23, 29: toplam 6 asal sayı."
-        }
-      ]
+     "id": "h_mat_1",
+     "f": "1'den 20'ye kadar doğal sayıların toplamı kaçtır?",
+     "b": "20 × 21 / 2 = 210.",
+     "hot": true
+    },
+    {
+     "id": "h_mat_2",
+     "f": "Çift olan tek asal sayı hangisidir?",
+     "b": "2."
+    },
+    {
+     "id": "h_mat_3",
+     "f": "0 tek mi çift mi?",
+     "b": "Çift."
     }
-  ]
+   ],
+   "questions": [
+    {
+     "id": "q_mat_1",
+     "q": "1'den 30'a kadar olan doğal sayıların toplamı kaçtır?",
+     "o": [
+      "435",
+      "450",
+      "465",
+      "480",
+      "496"
+     ],
+     "a": 2,
+     "e": "30 × 31 / 2 = 465.",
+     "l": 1
+    },
+    {
+     "id": "q_mat_2",
+     "q": "a, b ve c birer tam sayı olmak üzere a × b tek ve b + c çift ise aşağıdakilerden hangisi kesinlikle tektir?",
+     "o": [
+      "a + c",
+      "a × c",
+      "a + b",
+      "b × c + 1",
+      "a + b + c + 1"
+     ],
+     "a": 1,
+     "e": "a × b tek ise a ve b tektir. b + c çift ve b tek olduğundan c de tektir. Tek × tek = tek, dolayısıyla a × c tektir.",
+     "l": 3
+    },
+    {
+     "id": "q_mat_3",
+     "q": "10 ile 30 arasında kaç tane asal sayı vardır?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "a": 2,
+     "e": "11, 13, 17, 19, 23, 29: toplam 6 asal sayı."
+    },
+    {
+     "id": "q_mat_4",
+     "q": "Ardışık üç çift sayının toplamı 78'dir. En büyüğü kaçtır?",
+     "o": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+     ],
+     "a": 2,
+     "e": "Sayılar x−2, x, x+2: 3x = 78, x = 26. En büyüğü 28."
+    },
+    {
+     "id": "q_mat_5",
+     "q": "İki basamaklı en büyük asal sayı ile iki basamaklı en küçük asal sayının toplamı kaçtır?",
+     "o": [
+      "106",
+      "108",
+      "110",
+      "112",
+      "114"
+     ],
+     "a": 1,
+     "e": "En büyük 97, en küçük 11: 97 + 11 = 108."
+    },
+    {
+     "id": "q_mat_6",
+     "q": "a ve b pozitif tam sayılardır. a + b = 12 olduğuna göre a · b en çok kaçtır?",
+     "o": [
+      "11",
+      "20",
+      "32",
+      "35",
+      "36"
+     ],
+     "a": 4,
+     "e": "Toplamı sabit iki sayının çarpımı, sayılar birbirine en yakınken en büyüktür: 6 · 6 = 36."
+    },
+    {
+     "id": "q_mat_7",
+     "q": "3x − 7 = 2x + 5 olduğuna göre x kaçtır?",
+     "o": [
+      "-2",
+      "2",
+      "10",
+      "12",
+      "17"
+     ],
+     "a": 3,
+     "e": "3x − 2x = 5 + 7 → x = 12.",
+     "l": 1
+    },
+    {
+     "id": "q_mat_8",
+     "q": "1'den 50'ye kadar (50 dahil) kaç tane tek sayı vardır?",
+     "o": [
+      "24",
+      "25",
+      "26",
+      "49",
+      "50"
+     ],
+     "a": 1,
+     "e": "1, 3, ..., 49: (49 − 1)/2 + 1 = 25.",
+     "l": 1
+    },
+    {
+     "id": "q_mat_9",
+     "q": "Rakamları birbirinden farklı üç basamaklı en büyük çift sayı kaçtır?",
+     "o": [
+      "978",
+      "986",
+      "988",
+      "996",
+      "998"
+     ],
+     "a": 1,
+     "e": "998, 996 ve 988'de tekrar eden rakam var; 987 tektir. Cevap 986."
+    },
+    {
+     "id": "q_mat_10",
+     "q": "(−2)³ + (−1)⁴ − 3⁰ işleminin sonucu kaçtır?",
+     "o": [
+      "-10",
+      "-8",
+      "-6",
+      "6",
+      "8"
+     ],
+     "a": 1,
+     "e": "(−2)³ = −8, (−1)⁴ = 1, 3⁰ = 1: −8 + 1 − 1 = −8."
+    }
+   ]
+  },
+  {
+   "id": "bolunebilme",
+   "title": "Bölünebilme ve bölme",
+   "minutes": 5,
+   "summary": [
+    [
+     "Bölünebilme kuralları",
+     "2: son rakam çift. 3: rakamlar toplamı 3'ün katı. 4: son iki basamak 4'ün katı. 5: son rakam 0 ya da 5. 6: hem 2 hem 3. 9: rakamlar toplamı 9'un katı. 10: son rakam 0. 11: sağdan başlayarak rakamlar +, −, +, − ile toplanınca 11'in katı."
+    ],
+    [
+     "Bölme",
+     "A = B · Bölüm + Kalan ve 0 ≤ Kalan < B. Bir sayının kalanını bulmak için uygun biçimde yeniden yaz: 6k + 4 = 3(2k + 1) + 1."
+    ],
+    [
+     "Asal çarpanlar ve bölen sayısı",
+     "A = aˣ · bʸ · cᶻ ise pozitif bölen sayısı (x+1)(y+1)(z+1)."
+    ],
+    [
+     "Sayma",
+     "1'den n'ye kadar k ile bölünebilen sayı adedi: n/k'nın tam kısmı."
+    ]
+   ],
+   "mustKnow": [
+    "9 kuralı: rakamlar toplamı 9'un katı.",
+    "4 kuralı: son iki basamak.",
+    "Bölen sayısı: üslerin bir fazlalarının çarpımı.",
+    "Kalan bölenden küçüktür."
+   ],
+   "haps": [
+    {
+     "f": "11 ile bölünebilme kuralı?",
+     "b": "Sağdan başlayarak rakamlara +, −, +, − verip topla; sonuç 11'in katıysa bölünür.",
+     "hot": true
+    },
+    {
+     "f": "Pozitif bölen sayısı nasıl bulunur?",
+     "b": "Asal çarpanların üslerinin birer fazlası çarpılır.",
+     "hot": true
+    },
+    {
+     "f": "6 ile bölünebilme?",
+     "b": "Hem 2 hem 3 ile bölünebilmeli."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Dört basamaklı 3a45 sayısı 9 ile tam bölünebildiğine göre a kaçtır?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "a": 0,
+     "e": "3 + a + 4 + 5 = 12 + a, 9'un katı olmalı: a = 6.",
+     "l": 1
+    },
+    {
+     "q": "Üç basamaklı 52a sayısı 4 ile bölünebildiğine göre a'nın alabileceği değerlerin toplamı kaçtır?",
+     "o": [
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+     ],
+     "a": 0,
+     "e": "Son iki basamak 2a; 20, 24, 28 → a = 0, 4, 8; toplam 12."
+    },
+    {
+     "q": "Üç basamaklı 7a2 sayısı 6 ile bölünebildiğine göre a kaç farklı değer alabilir?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 0,
+     "e": "Sayı çift; 7 + a + 2 = 9 + a, 3'ün katı olmalı: a = 0, 3, 6, 9 → 4 değer."
+    },
+    {
+     "q": "Aşağıdaki sayılardan hangisi 11 ile tam bölünür?",
+     "o": [
+      "1234",
+      "1500",
+      "2002",
+      "2021",
+      "3456"
+     ],
+     "a": 0,
+     "e": "2002: 2 − 0 + 0 − 2 = 0, 11'in katıdır."
+    },
+    {
+     "q": "4567 sayısının 5 ile bölümünden kalan kaçtır?",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 0,
+     "e": "5 ile bölümden kalan, son rakamın 5 ile bölümünden kalandır: 7 → 2.",
+     "l": 1
+    },
+    {
+     "q": "Bir doğal sayının 6 ile bölümünden kalan 4'tür. Bu sayının 3 ile bölümünden kalan kaçtır?",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 0,
+     "e": "6k + 4 = 3(2k + 1) + 1 → kalan 1."
+    },
+    {
+     "q": "A sayısı 5 ile bölündüğünde bölüm 7, kalan 3'tür. A kaçtır?",
+     "o": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "40"
+     ],
+     "a": 0,
+     "e": "A = 5 · 7 + 3 = 38.",
+     "l": 1
+    },
+    {
+     "q": "1'den 100'e kadar (100 dahil) 3 ile bölünebilen kaç sayı vardır?",
+     "o": [
+      "30",
+      "32",
+      "33",
+      "34",
+      "35"
+     ],
+     "a": 0,
+     "e": "100/3 = 33,3 → 33 sayı."
+    },
+    {
+     "q": "360 sayısının kaç tane pozitif tam sayı böleni vardır?",
+     "o": [
+      "18",
+      "20",
+      "22",
+      "24",
+      "30"
+     ],
+     "a": 0,
+     "e": "360 = 2³ · 3² · 5 → (3+1)(2+1)(1+1) = 24.",
+     "l": 3
+    },
+    {
+     "q": "84 sayısının farklı asal çarpanlarının toplamı kaçtır?",
+     "o": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "19"
+     ],
+     "a": 0,
+     "e": "84 = 2² · 3 · 7 → 2 + 3 + 7 = 12."
+    }
+   ]
+  },
+  {
+   "id": "ebob_ekok",
+   "title": "EBOB ve EKOK",
+   "minutes": 5,
+   "summary": [
+    [
+     "Tanım",
+     "EBOB: sayıların ortak bölenlerinin en büyüğü (ortak asal çarpanların küçük üslüleri). EKOK: ortak katların en küçüğü (tüm asal çarpanların büyük üslüleri)."
+    ],
+    [
+     "Formül",
+     "İki sayı için a · b = EBOB(a, b) · EKOK(a, b)."
+    ],
+    [
+     "EBOB problemleri",
+     "Parçalara bölme, en büyük eş kare kesme, eşit aralıkla ağaç dikme: en büyük ortak bölen aranır. Kapalı alan çevresine ağaç sayısı = çevre / aralık."
+    ],
+    [
+     "EKOK problemleri",
+     "Birlikte çalma/kalkma, küp oluşturma, kalanlı sayma: ortak kat aranır. Kalanlar 'bölen − kalan' eşitse x + fark EKOK'un katıdır."
+    ]
+   ],
+   "mustKnow": [
+    "a · b = EBOB · EKOK.",
+    "Kesme/bölme → EBOB; buluşma/tekrar → EKOK.",
+    "Kapalı çevrede ağaç sayısı = çevre ÷ aralık.",
+    "Her seferinde 1 artıyorsa sayı = EKOK + 1."
+   ],
+   "haps": [
+    {
+     "f": "EBOB mu EKOK mu: 'birlikte ne zaman çalarlar?'",
+     "b": "EKOK.",
+     "hot": true
+    },
+    {
+     "f": "EBOB mu EKOK mu: 'en büyük eş kare'?",
+     "b": "EBOB.",
+     "hot": true
+    },
+    {
+     "f": "İki sayının çarpımı?",
+     "b": "EBOB · EKOK."
+    }
+   ],
+   "questions": [
+    {
+     "q": "12 ve 18 sayılarının EBOB'u kaçtır?",
+     "o": [
+      "2",
+      "3",
+      "6",
+      "9",
+      "36"
+     ],
+     "a": 0,
+     "e": "12 = 2² · 3, 18 = 2 · 3² → EBOB = 2 · 3 = 6.",
+     "l": 1
+    },
+    {
+     "q": "12 ve 18 sayılarının EKOK'u kaçtır?",
+     "o": [
+      "6",
+      "18",
+      "24",
+      "36",
+      "216"
+     ],
+     "a": 0,
+     "e": "EKOK = 2² · 3² = 36.",
+     "l": 1
+    },
+    {
+     "q": "Boyutları 24 cm ve 36 cm olan dikdörtgen bir kartondan hiç artmayacak biçimde en büyük eş kareler kesilecektir. Kaç kare elde edilir?",
+     "o": [
+      "4",
+      "6",
+      "8",
+      "12",
+      "24"
+     ],
+     "a": 0,
+     "e": "Kare kenarı EBOB(24, 36) = 12: (24/12) · (36/12) = 2 · 3 = 6."
+    },
+    {
+     "q": "İki zil 6 ve 8 dakikada bir çalıyor. İkisi birlikte saat 09.00'da çaldıysa bir sonraki birlikte çalışları saat kaçtadır?",
+     "o": [
+      "09.14",
+      "09.24",
+      "09.36",
+      "09.48",
+      "10.00"
+     ],
+     "a": 0,
+     "e": "EKOK(6, 8) = 24 dakika → 09.24."
+    },
+    {
+     "q": "Bir sepetteki elmalar 4'erli, 5'erli ve 6'şarlı sayıldığında her seferinde 1 elma artıyor. Sepette en az kaç elma vardır? (Elma sayısı 1'den büyüktür.)",
+     "o": [
+      "31",
+      "41",
+      "59",
+      "61",
+      "121"
+     ],
+     "a": 0,
+     "e": "EKOK(4, 5, 6) = 60 → 60 + 1 = 61."
+    },
+    {
+     "q": "EBOB(a, b) = 6 ve EKOK(a, b) = 72 ise a · b kaçtır?",
+     "o": [
+      "78",
+      "216",
+      "432",
+      "864",
+      "1296"
+     ],
+     "a": 0,
+     "e": "a · b = EBOB · EKOK = 6 · 72 = 432."
+    },
+    {
+     "q": "Boyutları 6 cm, 8 cm ve 12 cm olan dikdörtgenler prizması biçimindeki tuğlalarla oluşturulabilecek en küçük küpün bir kenarı kaç cm'dir?",
+     "o": [
+      "12",
+      "24",
+      "48",
+      "72",
+      "96"
+     ],
+     "a": 0,
+     "e": "Küp kenarı EKOK(6, 8, 12) = 24."
+    },
+    {
+     "q": "A = 2³ · 3² · 5 ve B = 2² · 3³ · 7 ise EBOB(A, B) kaçtır?",
+     "o": [
+      "12",
+      "18",
+      "36",
+      "72",
+      "108"
+     ],
+     "a": 0,
+     "e": "Ortak asal çarpanların küçük üslüleri: 2² · 3² = 36."
+    },
+    {
+     "q": "Kenarları 90 m ve 60 m olan dikdörtgen bir arsanın çevresine, köşelere de gelmek şartıyla eşit aralıklarla en az sayıda ağaç dikilecektir. Kaç ağaç gerekir?",
+     "o": [
+      "8",
+      "10",
+      "12",
+      "15",
+      "20"
+     ],
+     "a": 0,
+     "e": "Aralık EBOB(90, 60) = 30; çevre 300 m → 300/30 = 10 ağaç.",
+     "l": 3
+    },
+    {
+     "q": "15 ile bölündüğünde 7, 20 ile bölündüğünde 12 kalanını veren en küçük pozitif tam sayı kaçtır?",
+     "o": [
+      "52",
+      "60",
+      "68",
+      "112",
+      "120"
+     ],
+     "a": 0,
+     "e": "15 − 7 = 20 − 12 = 8 → x + 8, EKOK(15, 20) = 60'ın katı: x = 52.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uslu_koklu",
+   "title": "Üslü ve köklü sayılar",
+   "minutes": 5,
+   "summary": [
+    [
+     "Üs kuralları",
+     "aᵐ · aⁿ = aᵐ⁺ⁿ, aᵐ / aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ, a⁰ = 1 (a ≠ 0), a⁻ⁿ = 1/aⁿ. Negatif sayının çift kuvveti pozitif, tek kuvveti negatiftir."
+    ],
+    [
+     "Kök kuralları",
+     "√(a·b) = √a · √b. √(a²·b) = a√b: √50 = 5√2. Benzer kökler toplanır: 5√2 + 3√2 = 8√2."
+    ],
+    [
+     "Ondalık ve kuvvet",
+     "10⁻³ = 0,001; √0,09 = 0,3. Aynı terimlerin toplamı: 3ⁿ + 3ⁿ + 3ⁿ = 3 · 3ⁿ = 3ⁿ⁺¹."
+    ]
+   ],
+   "mustKnow": [
+    "a⁰ = 1.",
+    "a⁻ⁿ = 1/aⁿ.",
+    "Kökte kare çarpanı dışarı çıkar.",
+    "Toplamada yalnız benzer kökler toplanır."
+   ],
+   "haps": [
+    {
+     "f": "(aᵐ)ⁿ = ?",
+     "b": "aᵐ·ⁿ.",
+     "hot": true
+    },
+    {
+     "f": "√50 sadeleşince?",
+     "b": "5√2.",
+     "hot": true
+    },
+    {
+     "f": "3ⁿ + 3ⁿ + 3ⁿ = ?",
+     "b": "3ⁿ⁺¹."
+    }
+   ],
+   "questions": [
+    {
+     "q": "2⁵ · 2³ işleminin sonucu kaçtır?",
+     "o": [
+      "64",
+      "128",
+      "256",
+      "512",
+      "1024"
+     ],
+     "a": 0,
+     "e": "2⁵ · 2³ = 2⁸ = 256.",
+     "l": 1
+    },
+    {
+     "q": "(3²)³ ifadesinin değeri kaçtır?",
+     "o": [
+      "81",
+      "243",
+      "729",
+      "2187",
+      "6561"
+     ],
+     "a": 0,
+     "e": "(3²)³ = 3⁶ = 729."
+    },
+    {
+     "q": "5⁻² ifadesinin değeri kaçtır?",
+     "o": [
+      "-25",
+      "-10",
+      "0,04",
+      "0,4",
+      "25"
+     ],
+     "a": 0,
+     "e": "5⁻² = 1/25 = 0,04."
+    },
+    {
+     "q": "√50 + √18 işleminin sonucu kaçtır?",
+     "o": [
+      "8√2",
+      "2√17",
+      "√68",
+      "4√2",
+      "15√2"
+     ],
+     "a": 0,
+     "e": "√50 = 5√2, √18 = 3√2 → 8√2."
+    },
+    {
+     "q": "√0,09 kaçtır?",
+     "o": [
+      "0,003",
+      "0,03",
+      "0,3",
+      "0,9",
+      "3"
+     ],
+     "a": 0,
+     "e": "0,3 · 0,3 = 0,09."
+    },
+    {
+     "q": "2ˣ = 32 ise x kaçtır?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "16"
+     ],
+     "a": 0,
+     "e": "32 = 2⁵ → x = 5.",
+     "l": 1
+    },
+    {
+     "q": "a = √3 olduğuna göre a⁴ kaçtır?",
+     "o": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "27"
+     ],
+     "a": 0,
+     "e": "a² = 3 → a⁴ = 9."
+    },
+    {
+     "q": "10⁻³ sayısının ondalık gösterimi hangisidir?",
+     "o": [
+      "0,0001",
+      "0,001",
+      "0,01",
+      "0,1",
+      "1000"
+     ],
+     "a": 0,
+     "e": "10⁻³ = 1/1000 = 0,001.",
+     "l": 1
+    },
+    {
+     "q": "√12 · √3 işleminin sonucu kaçtır?",
+     "o": [
+      "3",
+      "4",
+      "6",
+      "9",
+      "36"
+     ],
+     "a": 0,
+     "e": "√12 · √3 = √36 = 6."
+    },
+    {
+     "q": "3¹⁰ + 3¹⁰ + 3¹⁰ toplamı aşağıdakilerden hangisine eşittir?",
+     "o": [
+      "9¹⁰",
+      "3¹¹",
+      "3³⁰",
+      "9³⁰",
+      "27¹⁰"
+     ],
+     "a": 1,
+     "e": "3 · 3¹⁰ = 3¹¹.",
+     "l": 3,
+     "sabit": true
+    }
+   ]
+  },
+  {
+   "id": "rasyonel",
+   "title": "Rasyonel ve ondalık sayılar",
+   "minutes": 5,
+   "summary": [
+    [
+     "Kesirlerde işlem",
+     "Toplama/çıkarma: paydalar eşitlenir. Çarpma: pay paya, payda paydaya. Bölme: ikinci kesir ters çevrilip çarpılır."
+    ],
+    [
+     "Sıralama",
+     "Kesirleri karşılaştırmak için ondalığa çevir ya da paydaları eşitle: 2/3 ≈ 0,667 > 5/8 = 0,625."
+    ],
+    [
+     "Ondalık sayılar",
+     "Çarpmada virgülden sonraki basamak sayıları toplanır: 0,25 · 0,4 = 0,100. Devirli sayı: 0,333... = 1/3."
+    ],
+    [
+     "Kesir problemleri",
+     "'Kalanın' ifadesine dikkat: önce 1/3'ü okundu, kalan 2/3'ün yarısı okundu → geriye x/3 kalır."
+    ]
+   ],
+   "mustKnow": [
+    "Bölmede ikinci kesir ters çevrilir.",
+    "Bir sayının a/b'si = sayı · a/b.",
+    "'Kalanın' kesri kalana uygulanır.",
+    "0,333... = 1/3."
+   ],
+   "haps": [
+    {
+     "f": "Kesirlerde bölme?",
+     "b": "İkinci kesri ters çevir, çarp.",
+     "hot": true
+    },
+    {
+     "f": "0,2 devirli kaçtır?",
+     "b": "2/9.",
+     "hot": true
+    },
+    {
+     "f": "Bir sayının 3/4'ü 36 ise sayı?",
+     "b": "36 · 4/3 = 48."
+    }
+   ],
+   "questions": [
+    {
+     "q": "1/2 + 1/3 işleminin sonucu kaçtır?",
+     "o": [
+      "2/5",
+      "1/2",
+      "2/3",
+      "5/6",
+      "1"
+     ],
+     "a": 3,
+     "e": "Paydalar 6'da eşitlenir: 3/6 + 2/6 = 5/6.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "3/4 ÷ 3/8 işleminin sonucu kaçtır?",
+     "o": [
+      "9/32",
+      "1/2",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 2,
+     "e": "3/4 · 8/3 = 2.",
+     "sabit": true
+    },
+    {
+     "q": "0,25 · 0,4 işleminin sonucu kaçtır?",
+     "o": [
+      "0,01",
+      "0,1",
+      "0,65",
+      "1",
+      "10"
+     ],
+     "a": 0,
+     "e": "25 · 4 = 100; virgülden sonra 3 basamak: 0,100 = 0,1."
+    },
+    {
+     "q": "Aşağıdaki kesirlerden hangisi en büyüktür?",
+     "o": [
+      "4/7",
+      "7/12",
+      "3/5",
+      "5/8",
+      "2/3"
+     ],
+     "a": 4,
+     "e": "Ondalık: 0,571; 0,583; 0,6; 0,625; 0,667 → en büyük 2/3.",
+     "sabit": true
+    },
+    {
+     "q": "0,333... (3 devirli) sayısının kesir olarak değeri nedir?",
+     "o": [
+      "1/30",
+      "3/10",
+      "1/3",
+      "3/5",
+      "3"
+     ],
+     "a": 2,
+     "e": "0,333... = 3/9 = 1/3.",
+     "sabit": true
+    },
+    {
+     "q": "2/5 sayısının ondalık gösterimi hangisidir?",
+     "o": [
+      "0,04",
+      "0,25",
+      "0,4",
+      "2,5",
+      "4"
+     ],
+     "a": 0,
+     "e": "2/5 = 4/10 = 0,4.",
+     "l": 1
+    },
+    {
+     "q": "Bir sayının 3/4'ü 36 ise bu sayı kaçtır?",
+     "o": [
+      "27",
+      "36",
+      "45",
+      "48",
+      "54"
+     ],
+     "a": 0,
+     "e": "x · 3/4 = 36 → x = 48."
+    },
+    {
+     "q": "(1 − 1/3) · (1 − 1/4) işleminin sonucu kaçtır?",
+     "o": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3",
+      "3/4"
+     ],
+     "a": 2,
+     "e": "2/3 · 3/4 = 1/2.",
+     "sabit": true
+    },
+    {
+     "q": "1,2 + 0,35 − 0,5 işleminin sonucu kaçtır?",
+     "o": [
+      "0,85",
+      "1,05",
+      "1,15",
+      "1,25",
+      "2,05"
+     ],
+     "a": 0,
+     "e": "1,20 + 0,35 = 1,55; 1,55 − 0,50 = 1,05."
+    },
+    {
+     "q": "Bir öğrenci kitabının önce 1/3'ünü, sonra kalanın 1/2'sini okudu. Geriye 40 sayfa kaldığına göre kitap kaç sayfadır?",
+     "o": [
+      "80",
+      "100",
+      "120",
+      "150",
+      "240"
+     ],
+     "a": 0,
+     "e": "Kalan 2x/3'ün yarısı okununca geriye x/3 kalır: x/3 = 40 → x = 120.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "oran_yuzde",
+   "title": "Oran-orantı ve yüzde",
+   "minutes": 5,
+   "summary": [
+    [
+     "Oran-orantı",
+     "a/b = c/d ise a · d = b · c. Doğru orantı: biri artınca diğeri aynı oranda artar (x/y sabit). Ters orantı: biri artınca diğeri azalır (x · y sabit)."
+    ],
+    [
+     "Sabit oran",
+     "a/2 = b/3 = c/5 = k ise a = 2k, b = 3k, c = 5k."
+    ],
+    [
+     "Yüzde",
+     "Bir sayının %p'si = sayı · p/100. %20 artış: × 1,2; %10 indirim: × 0,9. Ard arda %10 artış ve %10 indirim: 1,1 · 0,9 = 0,99 → %1 azalma."
+    ],
+    [
+     "Kâr-zarar",
+     "Kâr yüzdesi maliyet üzerinden hesaplanır: 80 TL maliyetli ürün %25 kârla 80 · 1,25 = 100 TL'ye satılır."
+    ]
+   ],
+   "mustKnow": [
+    "İşçi-gün ters orantılıdır.",
+    "%x artış → × (1 + x/100).",
+    "Kâr maliyet üzerinden hesaplanır.",
+    "Ölçek: harita uzunluğu × ölçek = gerçek uzunluk."
+   ],
+   "haps": [
+    {
+     "f": "İşçi sayısı ile gün sayısı nasıl orantılı?",
+     "b": "Ters orantılı: işçi × gün sabittir.",
+     "hot": true
+    },
+    {
+     "f": "%10 artış sonra %10 indirim?",
+     "b": "Sonuçta %1 azalma.",
+     "hot": true
+    },
+    {
+     "f": "%20 artmış fiyat 240 ise ilk fiyat?",
+     "b": "240 / 1,2 = 200."
+    }
+   ],
+   "questions": [
+    {
+     "q": "a/b = 3/5 ve a + b = 40 ise a kaçtır?",
+     "o": [
+      "12",
+      "15",
+      "18",
+      "24",
+      "25"
+     ],
+     "a": 0,
+     "e": "a = 3k, b = 5k → 8k = 40, k = 5, a = 15."
+    },
+    {
+     "q": "4 işçi bir işi 12 günde bitiriyor. Aynı hızda çalışan 6 işçi bu işi kaç günde bitirir?",
+     "o": [
+      "6",
+      "8",
+      "9",
+      "10",
+      "18"
+     ],
+     "a": 0,
+     "e": "Ters orantı: 4 · 12 = 6 · x → x = 8."
+    },
+    {
+     "q": "Bir malın fiyatı %20 artırılarak 240 TL olmuştur. Malın ilk fiyatı kaç TL'dir?",
+     "o": [
+      "180",
+      "192",
+      "200",
+      "210",
+      "220"
+     ],
+     "a": 0,
+     "e": "x · 1,2 = 240 → x = 200."
+    },
+    {
+     "q": "300 sayısının %15'i kaçtır?",
+     "o": [
+      "15",
+      "30",
+      "45",
+      "50",
+      "60"
+     ],
+     "a": 0,
+     "e": "300 · 15/100 = 45.",
+     "l": 1
+    },
+    {
+     "q": "Bir ürünün fiyatı önce %10 artırılıp sonra %10 indiriliyor. Son fiyat ilk fiyata göre nasıl değişmiştir?",
+     "o": [
+      "%1 azalmıştır",
+      "Değişmemiştir",
+      "%1 artmıştır",
+      "%10 azalmıştır",
+      "%2 artmıştır"
+     ],
+     "a": 0,
+     "e": "1,1 · 0,9 = 0,99 → %1 azalma."
+    },
+    {
+     "q": "Bir haritada 1 cm, gerçekte 5 km'ye karşılık geliyor. Haritada 7 cm olan iki kent arasındaki gerçek uzaklık kaç km'dir?",
+     "o": [
+      "12",
+      "25",
+      "30",
+      "35",
+      "70"
+     ],
+     "a": 0,
+     "e": "7 · 5 = 35 km.",
+     "l": 1
+    },
+    {
+     "q": "x ile y doğru orantılıdır. x = 6 iken y = 9 ise x = 10 iken y kaçtır?",
+     "o": [
+      "12",
+      "13",
+      "15",
+      "18",
+      "20"
+     ],
+     "a": 0,
+     "e": "y/x = 9/6 = 3/2 → y = 10 · 3/2 = 15."
+    },
+    {
+     "q": "Maliyeti 80 TL olan bir ürün %25 kârla satılıyor. Satış fiyatı kaç TL'dir?",
+     "o": [
+      "90",
+      "96",
+      "100",
+      "105",
+      "120"
+     ],
+     "a": 0,
+     "e": "80 · 1,25 = 100 TL."
+    },
+    {
+     "q": "Bir sınıfta kızların sayısının erkeklerin sayısına oranı 4/5'tir. Sınıfta 36 öğrenci varsa kaç kız vardır?",
+     "o": [
+      "12",
+      "15",
+      "16",
+      "18",
+      "20"
+     ],
+     "a": 0,
+     "e": "4k + 5k = 36 → k = 4; kız sayısı 16."
+    },
+    {
+     "q": "a/2 = b/3 = c/5 ve a + b + c = 50 ise c kaçtır?",
+     "o": [
+      "10",
+      "15",
+      "20",
+      "25",
+      "30"
+     ],
+     "a": 0,
+     "e": "2k + 3k + 5k = 50 → k = 5; c = 25.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "problemler",
+   "title": "Problemler",
+   "minutes": 6,
+   "summary": [
+    [
+     "Sayı ve yaş",
+     "Sayıyı x kabul et, cümleyi denkleme çevir. Yaş problemlerinde iki kişinin yaş farkı hiç değişmez; n yıl sonra herkesin yaşı n artar."
+    ],
+    [
+     "Hareket",
+     "Yol = hız · zaman. Karşılıklı hareket: hızlar toplanır. Aynı yönde: hızlar çıkarılır. Tren tünelden geçerken yol = tren + tünel uzunluğu."
+    ],
+    [
+     "İşçi ve havuz",
+     "Birim zamanda yapılan iş 1/t. Birlikte: 1/a + 1/b = 1/t. Boşaltan musluk eksi alınır."
+    ],
+    [
+     "Para ve test",
+     "İki bilinmeyenli denklem kur: adet toplamı ve değer toplamı. Doğru-yanlış: net puan = doğru · puan − yanlış · ceza."
+    ]
+   ],
+   "mustKnow": [
+    "Yaş farkı sabittir.",
+    "Karşılaşma süresi = yol / (v₁ + v₂).",
+    "Birlikte iş: 1/a + 1/b.",
+    "Tünel: tren boyu da yola eklenir."
+   ],
+   "haps": [
+    {
+     "f": "Karşılıklı hareket eden iki araç ne zaman karşılaşır?",
+     "b": "Yol / (hızların toplamı).",
+     "hot": true
+    },
+    {
+     "f": "Birlikte iş formülü?",
+     "b": "1/a + 1/b = 1/t.",
+     "hot": true
+    },
+    {
+     "f": "Tren tüneli geçerken alınan yol?",
+     "b": "Tünel + tren uzunluğu."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir sayının 3 katının 5 fazlası 29'dur. Bu sayı kaçtır?",
+     "o": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "a": 0,
+     "e": "3x + 5 = 29 → x = 8.",
+     "l": 1
+    },
+    {
+     "q": "Annenin yaşı kızının yaşının 3 katıdır. 10 yıl sonra annenin yaşı kızının yaşının 2 katı olacaktır. Kızın bugünkü yaşı kaçtır?",
+     "o": [
+      "8",
+      "10",
+      "12",
+      "14",
+      "15"
+     ],
+     "a": 0,
+     "e": "3x + 10 = 2(x + 10) → x = 10."
+    },
+    {
+     "q": "Saatte 60 km hızla giden bir araç 210 km'lik yolu kaç saatte alır?",
+     "o": [
+      "3",
+      "3,5",
+      "4",
+      "4,5",
+      "5"
+     ],
+     "a": 0,
+     "e": "210 / 60 = 3,5 saat.",
+     "l": 1
+    },
+    {
+     "q": "Aralarında 300 km bulunan iki kentten saatte 70 km ve 80 km hızla iki araç aynı anda birbirine doğru hareket ediyor. Kaç saat sonra karşılaşırlar?",
+     "o": [
+      "1,5",
+      "2",
+      "2,5",
+      "3",
+      "4"
+     ],
+     "a": 0,
+     "e": "300 / (70 + 80) = 2 saat."
+    },
+    {
+     "q": "Bir işi Ali 6 günde, Ayşe 12 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "9"
+     ],
+     "a": 0,
+     "e": "1/6 + 1/12 = 3/12 = 1/4 → 4 gün."
+    },
+    {
+     "q": "Bir havuzu A musluğu 4 saatte dolduruyor, B musluğu 6 saatte boşaltıyor. Boş havuz için ikisi birlikte açılırsa havuz kaç saatte dolar?",
+     "o": [
+      "8",
+      "10",
+      "12",
+      "18",
+      "24"
+     ],
+     "a": 0,
+     "e": "1/4 − 1/6 = 1/12 → 12 saat."
+    },
+    {
+     "q": "Ardışık iki tek sayının toplamı 64 ise büyük olan kaçtır?",
+     "o": [
+      "29",
+      "31",
+      "33",
+      "35",
+      "37"
+     ],
+     "a": 0,
+     "e": "x + x + 2 = 64 → x = 31; büyük olan 33."
+    },
+    {
+     "q": "Bir kumbarada 5 TL ve 10 TL'lik toplam 20 madenî para vardır ve toplam para 140 TL'dir. Kumbarada kaç tane 10 TL'lik var?",
+     "o": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+     ],
+     "a": 0,
+     "e": "x + y = 20, 5x + 10y = 140 → 5(20 − y) + 10y = 140 → y = 8."
+    },
+    {
+     "q": "40 soruluk bir testte her doğru 3 puan kazandırıyor, her yanlış 1 puan kaybettiriyor. Tüm soruları cevaplayan bir öğrenci 80 puan aldıysa kaç doğrusu vardır?",
+     "o": [
+      "25",
+      "28",
+      "30",
+      "32",
+      "35"
+     ],
+     "a": 0,
+     "e": "3d − (40 − d) = 80 → 4d = 120 → d = 30."
+    },
+    {
+     "q": "200 m uzunluğundaki bir tren saniyede 20 m hızla 400 m uzunluğundaki bir tüneli kaç saniyede tamamen geçer?",
+     "o": [
+      "10",
+      "20",
+      "25",
+      "30",
+      "40"
+     ],
+     "a": 0,
+     "e": "Alınan yol 400 + 200 = 600 m; 600 / 20 = 30 saniye.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "kumeler_olasilik",
+   "title": "Kümeler, sayma ve olasılık",
+   "minutes": 5,
+   "summary": [
+    [
+     "Kümeler",
+     "n elemanlı kümenin alt küme sayısı 2ⁿ. s(A ∪ B) = s(A) + s(B) − s(A ∩ B)."
+    ],
+    [
+     "Sayma",
+     "n farklı nesnenin sıralanması n! (5! = 120). n kişiden r kişilik grup seçimi C(n, r) = n! / (r!(n − r)!)."
+    ],
+    [
+     "Olasılık",
+     "P(A) = istenen durum sayısı / tüm durumlar. Bağımsız olaylarda olasılıklar çarpılır: iki yazı = 1/2 · 1/2 = 1/4."
+    ]
+   ],
+   "mustKnow": [
+    "Alt küme sayısı 2ⁿ.",
+    "Birleşim: toplam − kesişim.",
+    "Sıralama n!, seçim C(n, r).",
+    "Bağımsız olaylarda çarp."
+   ],
+   "haps": [
+    {
+     "f": "4 elemanlı kümenin alt küme sayısı?",
+     "b": "2⁴ = 16.",
+     "hot": true
+    },
+    {
+     "f": "6 kişiden 2 kişilik ekip sayısı?",
+     "b": "C(6, 2) = 15.",
+     "hot": true
+    },
+    {
+     "f": "Zarda asal gelme olasılığı?",
+     "b": "2, 3, 5 → 3/6 = 1/2."
+    }
+   ],
+   "questions": [
+    {
+     "q": "A = {1, 2, 3, 4} kümesinin kaç alt kümesi vardır?",
+     "o": [
+      "4",
+      "8",
+      "12",
+      "15",
+      "16"
+     ],
+     "a": 0,
+     "e": "2⁴ = 16.",
+     "l": 1
+    },
+    {
+     "q": "s(A) = 12, s(B) = 15 ve s(A ∩ B) = 5 ise s(A ∪ B) kaçtır?",
+     "o": [
+      "17",
+      "20",
+      "22",
+      "27",
+      "32"
+     ],
+     "a": 0,
+     "e": "12 + 15 − 5 = 22."
+    },
+    {
+     "q": "30 kişilik bir sınıfta 18 öğrenci futbol, 14 öğrenci voleybol oynuyor. Her öğrenci en az birini oynadığına göre ikisini de oynayan kaç öğrenci vardır?",
+     "o": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "a": 0,
+     "e": "18 + 14 − x = 30 → x = 2."
+    },
+    {
+     "q": "Bir zar atıldığında üst yüze asal sayı gelme olasılığı kaçtır?",
+     "o": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3",
+      "5/6"
+     ],
+     "a": 2,
+     "e": "Asal sayılar 2, 3, 5 → 3/6 = 1/2.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "İçinde 3 kırmızı ve 5 mavi top bulunan bir torbadan rastgele bir top çekiliyor. Topun kırmızı olma olasılığı kaçtır?",
+     "o": [
+      "1/8",
+      "1/5",
+      "1/3",
+      "3/8",
+      "5/8"
+     ],
+     "a": 3,
+     "e": "3 / (3 + 5) = 3/8.",
+     "sabit": true
+    },
+    {
+     "q": "5 kişi bir sıraya kaç farklı şekilde dizilebilir?",
+     "o": [
+      "24",
+      "60",
+      "100",
+      "120",
+      "720"
+     ],
+     "a": 0,
+     "e": "5! = 120."
+    },
+    {
+     "q": "6 kişilik bir gruptan 2 kişilik kaç farklı ekip seçilebilir?",
+     "o": [
+      "12",
+      "15",
+      "20",
+      "30",
+      "36"
+     ],
+     "a": 0,
+     "e": "C(6, 2) = 6 · 5 / 2 = 15."
+    },
+    {
+     "q": "Bir madenî para iki kez atılıyor. İkisinde de yazı gelme olasılığı kaçtır?",
+     "o": [
+      "1/8",
+      "1/4",
+      "1/3",
+      "1/2",
+      "3/4"
+     ],
+     "a": 1,
+     "e": "1/2 · 1/2 = 1/4.",
+     "sabit": true
+    },
+    {
+     "q": "ELMA kelimesinin harflerinin tamamı kullanılarak anlamlı ya da anlamsız 4 harfli kaç farklı kelime yazılabilir?",
+     "o": [
+      "12",
+      "16",
+      "24",
+      "48",
+      "120"
+     ],
+     "a": 0,
+     "e": "4 farklı harf: 4! = 24."
+    },
+    {
+     "q": "A = {a, b, c} kümesinin 2 elemanlı kaç alt kümesi vardır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "8"
+     ],
+     "a": 0,
+     "e": "C(3, 2) = 3.",
+     "l": 1
+    }
+   ]
+  }
+ ]
 }
