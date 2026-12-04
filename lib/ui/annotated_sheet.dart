@@ -13,7 +13,8 @@ import '../l10n/l10n.dart';
 
 /// İşaretli kâğıt: düzleştirilmiş kâğıt fotoğrafının üzerine her soru için
 /// doğru (yeşil halka), yanlış (kırmızı halka + doğru şık yeşil kesik halka),
-/// boş (doğru şık sarı kesik halka) ve iptal (gri çizgi) işaretleri çizilir.
+/// boş (doğru şık gri kesik halka), silik/belirsiz işaret (turuncu halka ve
+/// soru işareti: öğretmen kontrol edecek) ve iptal (gri çizgi) işaretleri çizilir.
 class AnnotatedSheet extends StatelessWidget {
   final Uint8List jpeg;
   final Exam exam;
@@ -99,14 +100,16 @@ class SheetMarksPainter extends CustomPainter {
         continue;
       }
       final outcome = result.outcomes[i];
+      // Silik ya da belirsiz işaret (öğretmen henüz bakmadı): ayrı renk.
+      final pending = result.sheet.answers[i].needsReview;
       for (final c in marked) {
         canvas.drawCircle(at(bubble(row, exam.printedChoice(booklet, i, c))), r,
-            ring(q.correct.contains(c) && outcome == Outcome.correct ? NColors.emerald : NColors.coral));
+            ring(pending ? NColors.amber : (q.correct.contains(c) && outcome == Outcome.correct ? NColors.emerald : NColors.coral)));
       }
       if (outcome != Outcome.correct) {
         for (final c in q.correct) {
           if (marked.contains(c)) continue;
-          dashed(at(bubble(row, exam.printedChoice(booklet, i, c))), outcome == Outcome.blank ? NColors.amber : NColors.emerald);
+          dashed(at(bubble(row, exam.printedChoice(booklet, i, c))), outcome == Outcome.blank ? NColors.gray : NColors.emerald);
         }
       }
       // Satır sonunda onay / çarpı / çizgi
@@ -117,6 +120,15 @@ class SheetMarksPainter extends CustomPainter {
         ..strokeWidth = sw * 1.3
         ..strokeCap = StrokeCap.round
         ..strokeJoin = StrokeJoin.round;
+      if (pending) {
+        // Soru işareti: kontrol bekliyor.
+        final tp = TextPainter(
+          text: TextSpan(text: '?', style: TextStyle(color: NColors.amber, fontSize: m * 2.2, fontWeight: FontWeight.w900, height: 1)),
+          textDirection: TextDirection.ltr,
+        )..layout();
+        tp.paint(canvas, end + Offset(m * 0.6 - tp.width / 2, -tp.height / 2));
+        continue;
+      }
       switch (outcome) {
         case Outcome.correct:
           canvas.drawPath(
@@ -130,7 +142,7 @@ class SheetMarksPainter extends CustomPainter {
           canvas.drawLine(end + Offset(0, -m * 0.6), end + Offset(m * 1.2, m * 0.6), p);
           canvas.drawLine(end + Offset(0, m * 0.6), end + Offset(m * 1.2, -m * 0.6), p);
         default:
-          canvas.drawLine(end, end + Offset(m * 1.2, 0), p..color = NColors.amber);
+          canvas.drawLine(end, end + Offset(m * 1.2, 0), p..color = NColors.gray);
       }
     }
 

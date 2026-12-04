@@ -377,6 +377,7 @@ String? autoMatchNote(Sheet s) {
           : tr('numara hatalı kodlanmıştı');
   return switch (s.autoMatch) {
     'number' => tr('Sınıf listesinden bulundu · {0}', [why]),
+    'near' => tr('Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin'),
     'name' => tr('Okunan addan bulundu · {0}', [why]),
     'id' => tr('Kimlik numarasından bulundu · {0}', [why]),
     'list' => tr('Sınıf listesinden bulundu · kâğıdı gelmeyen tek öğrenci · {0}', [why]),
