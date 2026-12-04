@@ -1,0 +1,340 @@
+import 'dart:async';
+import 'dart:io';
+
+import 'package:audio_service/audio_service.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter_tts/flutter_tts.dart';
+
+import 'library.dart';
+import 'podcast.dart';
+
+/// Podcast oynatıcı: bölümü cihazın konuşma motoruyla satır satır okur.
+/// İnternet gerekmez. audio_service sayesinde ekran kapalıyken, kilit
+/// ekranından ve kulaklık/araç düğmeleriyle (oynat-duraklat, ileri-geri)
+/// yönetilir. Kalınan yer kaydedilir; aynı bölüm açılınca oradan devam eder.
+class PodcastPlayer extends BaseAudioHandler {
+  PodcastPlayer._();
+
+  static PodcastPlayer? _instance;
+  static Future<PodcastPlayer>? _starting;
+
+  /// Ekran görüntüsü ve testlerde: konuşma motorunu ve sistem servisini açmaz.
+  static bool debugSilent = false;
+
+  /// Uygulamadaki tek oynatıcı. Sistem medya servisi açılamazsa (ör. Windows)
+  /// oynatıcı yine çalışır; yalnız kilit ekranı denetimleri olmaz.
+  static Future<PodcastPlayer> get() {
+    if (_instance != null) return Future.value(_instance);
+    return _starting ??= () async {
+      PodcastPlayer p;
+      if (debugSilent || !(Platform.isAndroid || Platform.isIOS || Platform.isMacOS)) {
+        p = PodcastPlayer._();
+      } else {
+        try {
+          p = await AudioService.init(
+            builder: PodcastPlayer._,
+            config: const AudioServiceConfig(
+              androidNotificationChannelId: 'com.netice.sinav.podcast',
+              androidNotificationChannelName: 'Podcast',
+              androidNotificationChannelDescription: 'Netice Sınav podcast oynatıcısı',
+              androidNotificationOngoing: true,
+              androidStopForegroundOnPause: true,
+              fastForwardInterval: Duration(seconds: 15),
+              rewindInterval: Duration(seconds: 15),
+            ),
+          );
+        } catch (_) {
+          p = PodcastPlayer._();
+        }
+      }
+      _instance = p;
+      return p;
+    }();
+  }
+
+  /// Ekranda göstermek için (oynatıcı hiç açılmadıysa null).
+  static PodcastPlayer? get current => _instance;
+
+  /// Arayüz bu sayacı dinler: her değişiklikte artar.
+  final revision = ValueNotifier<int>(0);
+
+  final FlutterTts _tts = FlutterTts();
+  bool _ttsReady = false;
+
+  PodcastEpisode? episode;
+  int chapter = 0;
+  int line = 0;
+  bool playing = false;
+
+  /// Uyku zamanlayıcısı: bu ana gelince ya da bölüm sonunda durur.
+  DateTime? sleepAt;
+  bool sleepAtChapterEnd = false;
+  Timer? _sleepTimer;
+
+  /// Konuşma motoru yoksa (ör. Türkçe ses yüklü değil) gösterilecek uyarı.
+  String? problem;
+
+  int _gen = 0;
+
+  Library get _lib => Library.instance;
+
+  void _bump() {
+    revision.value++;
+    _publish();
+  }
+
+  Future<void> _initTts() async {
+    if (_ttsReady || debugSilent) return;
+    _ttsReady = true;
+    try {
+      await _tts.awaitSpeakCompletion(true);
+      if (Platform.isIOS) {
+        await _tts.setSharedInstance(true);
+        await _tts.setIosAudioCategory(
+          IosTextToSpeechAudioCategory.playback,
+          [
+            IosTextToSpeechAudioCategoryOptions.allowBluetooth,
+            IosTextToSpeechAudioCategoryOptions.allowBluetoothA2DP,
+            IosTextToSpeechAudioCategoryOptions.allowAirPlay,
+          ],
+          IosTextToSpeechAudioMode.spokenAudio,
+        );
+      }
+      final ok = await _tts.isLanguageAvailable('tr-TR');
+      if (ok == false) {
+        problem = 'Cihazında Türkçe konuşma sesi yüklü değil. Telefon ayarlarında '
+            '"Metin okuma" ya da "Konuşulan içerik" bölümünden Türkçe sesi indirebilirsin.';
+      }
+      await _tts.setLanguage('tr-TR');
+      await _tts.setVolume(1.0);
+    } catch (_) {}
+  }
+
+  /// Bölümü açar; [restart] değilse kalınan yerden başlar.
+  Future<void> open(PodcastEpisode e, {bool autoplay = true, bool restart = false}) async {
+    if (episode?.id != e.id || restart) {
+      await _halt();
+      episode = e;
+      final pos = restart ? null : _lib.positions[e.id];
+      chapter = (pos?.firstOrNull ?? 0).clamp(0, e.chapters.length - 1);
+      line = (pos != null && pos.length > 1 ? pos[1] : 0).clamp(0, e.chapters[chapter].lines.length - 1);
+      // Bitmiş bölüm baştan başlar.
+      if (chapter == e.chapters.length - 1 && line >= e.chapters[chapter].lines.length - 1) {
+        chapter = 0;
+        line = 0;
+      }
+      mediaItem.add(MediaItem(
+        id: e.id,
+        title: e.title,
+        album: 'Netice Sınav podcast',
+        artist: 'Netice Sınav',
+        duration: e.estimate,
+      ));
+      _bump();
+    }
+    if (autoplay) await play();
+  }
+
+  PodChapter? get currentChapter => episode == null ? null : episode!.chapters[chapter];
+  PodLine? get currentLine => currentChapter?.lines[line];
+
+  Duration get position => episode?.elapsed(chapter, line) ?? Duration.zero;
+
+  @override
+  Future<void> play() async {
+    final e = episode;
+    if (e == null || playing) return;
+    await _initTts();
+    playing = true;
+    _bump();
+    unawaited(_run(++_gen));
+  }
+
+  @override
+  Future<void> pause() async {
+    if (!playing) return;
+    await _halt();
+    _bump();
+  }
+
+  @override
+  Future<void> stop() async {
+    await _halt();
+    cancelSleep();
+    episode = null;
+    playbackState.add(playbackState.value.copyWith(processingState: AudioProcessingState.idle, playing: false));
+    revision.value++;
+    await super.stop();
+  }
+
+  Future<void> _halt() async {
+    playing = false;
+    _gen++;
+    if (!debugSilent) {
+      try {
+        await _tts.stop();
+      } catch (_) {}
+    }
+  }
+
+  /// Satırları sırayla okur; [gen] değişince (duraklat, atla) bırakır.
+  Future<void> _run(int gen) async {
+    while (gen == _gen && playing) {
+      final e = episode!;
+      final l = e.chapters[chapter].lines[line];
+      _lib.setPosition(e.id, chapter, line);
+      if (l.pause > 0) {
+        await Future<void>.delayed(Duration(seconds: l.pause));
+        if (gen != _gen) return;
+      }
+      await _speak(l);
+      if (gen != _gen) return;
+      // Sonraki satır.
+      if (line + 1 < e.chapters[chapter].lines.length) {
+        line++;
+      } else if (chapter + 1 < e.chapters.length) {
+        chapter++;
+        line = 0;
+        if (sleepAtChapterEnd) {
+          sleepAtChapterEnd = false;
+          await pause();
+          return;
+        }
+        await Future<void>.delayed(const Duration(milliseconds: 700));
+      } else {
+        playing = false;
+        _lib.setPosition(e.id, chapter, line);
+        _bump();
+        return;
+      }
+      _bump();
+    }
+  }
+
+  static final _englishWords = RegExp(r'\b(the|and|of|is|are|to|in|that|which|with|was|were|have|has|for|this)\b', caseSensitive: false);
+  static final _turkishLetters = RegExp(r'[çğışöüÇĞİŞÖÜ]');
+
+  /// İngilizce satırı (ör. YDS notu) İngilizce sesle okur.
+  static bool looksEnglish(String s) =>
+      !_turkishLetters.hasMatch(s) && _englishWords.allMatches(s).length >= 2;
+
+  String? _lang;
+
+  Future<void> _speak(PodLine l) async {
+    if (debugSilent) {
+      await Future<void>.delayed(const Duration(milliseconds: 10));
+      return;
+    }
+    try {
+      final lang = looksEnglish(l.text) ? 'en-US' : 'tr-TR';
+      if (lang != _lang) {
+        await _tts.setLanguage(lang);
+        _lang = lang;
+      }
+      await _tts.setSpeechRate((0.5 * _lib.speed).clamp(0.1, 1.0));
+      await _tts.setPitch(_lib.twoVoices && l.second ? 1.18 : 1.0);
+      await _tts.speak(l.text);
+    } catch (_) {
+      await Future<void>.delayed(const Duration(seconds: 1));
+    }
+  }
+
+  Future<void> _jump(int c, int l) async {
+    final e = episode;
+    if (e == null) return;
+    final was = playing;
+    await _halt();
+    chapter = c.clamp(0, e.chapters.length - 1);
+    line = l.clamp(0, e.chapters[chapter].lines.length - 1);
+    _lib.setPosition(e.id, chapter, line);
+    _bump();
+    if (was) await play();
+  }
+
+  Future<void> goToChapter(int c) => _jump(c, 0);
+
+  /// Bir cümle ileri/geri.
+  Future<void> step(int delta) async {
+    final e = episode;
+    if (e == null) return;
+    var c = chapter, l = line + delta;
+    while (l < 0 && c > 0) {
+      c--;
+      l += e.chapters[c].lines.length;
+    }
+    while (l >= e.chapters[c].lines.length && c + 1 < e.chapters.length) {
+      l -= e.chapters[c].lines.length;
+      c++;
+    }
+    await _jump(c, l);
+  }
+
+  @override
+  Future<void> skipToNext() => chapter + 1 < (episode?.chapters.length ?? 0) ? goToChapter(chapter + 1) : Future.value();
+
+  @override
+  Future<void> skipToPrevious() => line > 1 || chapter == 0 ? goToChapter(chapter) : goToChapter(chapter - 1);
+
+  @override
+  Future<void> fastForward() => step(2);
+
+  @override
+  Future<void> rewind() => step(-2);
+
+  @override
+  Future<void> setSpeed(double speed) async {
+    _lib.setSpeed(speed);
+    _bump();
+  }
+
+  void sleepIn(Duration? d, {bool chapterEnd = false}) {
+    _sleepTimer?.cancel();
+    sleepAt = d == null ? null : DateTime.now().add(d);
+    sleepAtChapterEnd = chapterEnd;
+    if (d != null) {
+      _sleepTimer = Timer(d, () {
+        sleepAt = null;
+        pause();
+      });
+    }
+    _bump();
+  }
+
+  void cancelSleep() => sleepIn(null);
+
+  void _publish() {
+    playbackState.add(PlaybackState(
+      controls: [
+        MediaControl.skipToPrevious,
+        MediaControl.rewind,
+        if (playing) MediaControl.pause else MediaControl.play,
+        MediaControl.fastForward,
+        MediaControl.skipToNext,
+      ],
+      androidCompactActionIndices: const [1, 2, 3],
+      systemActions: const {MediaAction.seek, MediaAction.skipToNext, MediaAction.skipToPrevious},
+      processingState: episode == null ? AudioProcessingState.idle : AudioProcessingState.ready,
+      playing: playing,
+      updatePosition: position,
+      speed: playing ? _lib.speed : 0,
+    ));
+    final e = episode;
+    final m = mediaItem.value;
+    if (e != null && m != null && m.id == e.id) {
+      final sub = e.chapters[chapter].title;
+      if (m.displaySubtitle != sub) mediaItem.add(m.copyWith(displaySubtitle: sub, artist: sub));
+    }
+  }
+
+  /// Sistemin ileri sarma çubuğu: süreye en yakın satıra gider.
+  @override
+  Future<void> seek(Duration position) async {
+    final e = episode;
+    if (e == null) return;
+    for (var c = 0; c < e.chapters.length; c++) {
+      for (var l = 0; l < e.chapters[c].lines.length; l++) {
+        if (e.elapsed(c, l) >= position) return _jump(c, l);
+      }
+    }
+  }
+}
