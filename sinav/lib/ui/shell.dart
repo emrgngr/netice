@@ -1,10 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../ads/ad_admin_screen.dart';
 import 'badge_toast.dart';
 import 'home_screen.dart';
 import 'notebook_screen.dart';
 import 'profile_screen.dart';
 import 'scope.dart';
+import 'social_links.dart';
 import 'study_screen.dart';
 import 'tests_screen.dart';
 import 'theme.dart';
@@ -60,7 +62,11 @@ class _ShellState extends State<Shell> {
             decoration: BoxDecoration(color: c.bg2, border: Border(right: BorderSide(color: c.line))),
             child: SafeArea(
               child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                const Padding(padding: EdgeInsets.fromLTRB(22, 22, 22, 26), child: BrandLockup(height: 40)),
+                // Gizli yönetici hareketi (telefonda Profil altındaki logo): 4 sn içinde 5 dokunuş.
+                const Padding(
+                  padding: EdgeInsets.fromLTRB(22, 22, 22, 26),
+                  child: Align(alignment: Alignment.centerLeft, child: SecretAdminTap(child: BrandLockup(height: 40))),
+                ),
                 for (var i = 0; i < _items.length; i++)
                   _SideItem(
                     icon: tab == i ? _items[i].$2 : _items[i].$1,
@@ -70,6 +76,7 @@ class _ShellState extends State<Shell> {
                     onTap: () => go(i),
                   ),
                 const Spacer(),
+                const SocialLinks(showTitle: false, size: 32),
                 Padding(
                   padding: const EdgeInsets.all(16),
                   child: SCard(

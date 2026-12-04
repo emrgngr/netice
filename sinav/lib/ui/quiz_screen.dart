@@ -110,7 +110,7 @@ class _QuizScreenState extends State<QuizScreen> {
     _finish();
   }
 
-  void _finish() {
+  Future<void> _finish() async {
     if (finished) return;
     finished = true;
     timer?.cancel();
@@ -152,6 +152,9 @@ class _QuizScreenState extends State<QuizScreen> {
       Navigator.of(context).pop();
       return;
     }
+    // Doğal durak: sonuç açılmadan önce (ayarlara göre) tam ekran reklam.
+    await AdInterstitial.maybeShow(context, AdPage.result);
+    if (!mounted) return;
     Navigator.of(context).pushReplacement(MaterialPageRoute(
       builder: (_) => ResultScreen(result: r, questions: widget.questions, answers: List.of(answers)),
     ));

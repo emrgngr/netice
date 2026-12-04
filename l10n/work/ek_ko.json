@@ -3210,10 +3210,14 @@
 "Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "번호가 한 자리 다른 학생 · 번호가 잘못 마킹되었습니다. 확인하세요",
 "Derslere göre": "과목별",
 "Tüm dersler": "모든 과목",
+"Belge yapay zekâ için çok uzun. Belgeyi bölümlere ayırıp her bölümden ayrı sunum hazırlayın.": "문서가 AI에 비해 너무 깁니다. 여러 부분으로 나누어 각각 프레젠테이션을 만드세요.",
+"Belgenin sayfa görselleri gönderilemedi. Biraz sonra yeniden deneyin.": "문서 페이지 이미지를 보낼 수 없습니다. 잠시 후 다시 시도하세요.",
+"Yapay zekâ hizmeti şu an yanıt vermedi; sunum belgenin başlıklarından hazırlandı.": "AI 서비스가 응답하지 않아 문서 제목으로 프레젠테이션을 만들었습니다.",
 "Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "거꾸로 또는 옆으로 스캔된 답안지도 올바른 방향으로 판독합니다. 방향은 왼쪽 가장자리의 사각형 띠로 찾습니다(흐리게 인쇄된 답안지도).",
 "Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "모서리가 접히거나 잘린 채 스캔된 답안지는 나머지 세 모서리로 판독합니다.",
 "Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "흐린 마킹은 더 이상 빈칸으로 처리되지 않습니다. 주황색 원과 물음표로 표시되고 검토 목록에 들어갑니다. 연한 연필로 한 뚜렷한 마킹은 바로 판독합니다.",
 "Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "번호 한 자리를 잘못 마킹한 학생을 학급 명단에서 찾습니다.",
 "Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "판독할 수 없는 답안지: 회전 후 판독, 모두 다시 판독; 빨갛게 보이던 답안지 이미지를 수정했습니다.",
-"Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.": "홈 화면의 최근 시험을 전체 또는 과목별로 표시합니다. 시험 카드의 판독 매수를 수정했습니다."
+"Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.": "홈 화면의 최근 시험을 전체 또는 과목별로 표시합니다. 시험 카드의 판독 매수를 수정했습니다.",
+"Ders notundan sunum: yapay zekâ hizmetine ulaşılamazsa sunum not başlıklarından hazırlanır.": "수업 노트로 발표 자료 만들기: AI 서비스에 연결할 수 없으면 노트 제목으로 발표 자료를 만듭니다."
 }

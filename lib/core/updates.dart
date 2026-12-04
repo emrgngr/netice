@@ -57,6 +57,7 @@ List<ReleaseNote> releaseNotes() => [
         ReleaseItem(tr('Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.')),
         ReleaseItem(tr('Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.')),
         ReleaseItem(tr('Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.')),
+        ReleaseItem(tr('Ders notundan sunum: yapay zekâ hizmetine ulaşılamazsa sunum not başlıklarından hazırlanır.')),
       ]),
       ReleaseNote('1.0.15', [
         ReleaseItem(tr('Ders sunumu: notlarınızdan hap bilgi, özet, anlatım ya da tekrar sunumu; yapay zekâ ile ya da internetsiz, başlıklardan.')),

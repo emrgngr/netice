@@ -74,6 +74,8 @@ class _DailyPackScreenState extends State<DailyPackScreen> {
           ));
         }
         p.finishDailyPack();
+        if (!context.mounted) return;
+        await AdInterstitial.maybeShow(context, AdPage.dailyPack);
         setState(() => step = 3);
       }
     }

@@ -5215,10 +5215,14 @@
 "Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "Élève dont le numéro diffère d'un chiffre · numéro mal codé, veuillez vérifier",
 "Derslere göre": "Par matière",
 "Tüm dersler": "Toutes les matières",
+"Belge yapay zekâ için çok uzun. Belgeyi bölümlere ayırıp her bölümden ayrı sunum hazırlayın.": "Le document est trop long pour l'IA. Divisez-le en sections et préparez une présentation pour chacune.",
+"Belgenin sayfa görselleri gönderilemedi. Biraz sonra yeniden deneyin.": "Impossible d'envoyer les images des pages. Réessayez dans un moment.",
+"Yapay zekâ hizmeti şu an yanıt vermedi; sunum belgenin başlıklarından hazırlandı.": "Le service d'IA n'a pas répondu ; la présentation a été préparée à partir des titres du document.",
 "Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "Les feuilles numérisées à l'envers ou de côté sont lues dans le bon sens : l'orientation est trouvée grâce à la bande de carrés du bord gauche (même sur les formulaires imprimés pâles).",
 "Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "Une feuille au coin plié ou coupé est lue à partir des trois autres coins.",
 "Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "Les marques pâles ne comptent plus comme vides : elles s'affichent avec un anneau orange et un point d'interrogation et vont dans la liste À vérifier. Les marques nettes au crayon clair sont lues directement.",
 "Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "L'élève qui a mal codé un chiffre de son numéro est retrouvé dans la liste de la classe.",
 "Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "Feuilles illisibles : tourner et lire, tout relire ; les images de feuilles qui apparaissaient en rouge sont corrigées.",
-"Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.": "Les examens récents de l'accueil s'affichent tous ensemble ou par matière ; le nombre de feuilles lues sur les cartes d'examen est corrigé."
+"Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.": "Les examens récents de l'accueil s'affichent tous ensemble ou par matière ; le nombre de feuilles lues sur les cartes d'examen est corrigé.",
+"Ders notundan sunum: yapay zekâ hizmetine ulaşılamazsa sunum not başlıklarından hazırlanır.": "Présentation à partir des notes : si le service d'IA est injoignable, la présentation est créée à partir des titres de la note."
 }

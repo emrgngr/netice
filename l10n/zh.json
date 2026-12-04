@@ -5215,10 +5215,14 @@
 "Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "学号仅差一位的学生 · 学号填涂有误，请核对",
 "Derslere göre": "按科目",
 "Tüm dersler": "全部科目",
+"Belge yapay zekâ için çok uzun. Belgeyi bölümlere ayırıp her bölümden ayrı sunum hazırlayın.": "文档对 AI 来说太长。请将其分成几部分，分别制作演示文稿。",
+"Belgenin sayfa görselleri gönderilemedi. Biraz sonra yeniden deneyin.": "无法发送文档页面图片。请稍后重试。",
+"Yapay zekâ hizmeti şu an yanıt vermedi; sunum belgenin başlıklarından hazırlandı.": "AI 服务暂未响应，已根据文档标题制作演示文稿。",
 "Ters ya da yan taranan formlar doğru yönde okunur: yön formun sol kenarındaki kare şeridinden bulunur (silik basılı formlarda da).": "倒置或横向扫描的答题卡可按正确方向识别：方向由左侧边缘的方块条确定（印刷较浅的答题卡也可以）。",
 "Köşesi katlanmış ya da kesik taranan kâğıt diğer üç köşeden okunur.": "角被折起或被裁掉的答题卡可通过其余三个角识别。",
 "Silik işaretler boş sayılmaz: turuncu halka ve soru işaretiyle gösterilir, Kontrol listesine düşer. Açık kalemle net işaretler doğrudan okunur.": "浅淡的填涂不再算作空白：以橙色圆圈和问号显示，并进入核对列表。用浅色铅笔清晰填涂的答案会直接识别。",
 "Numarasını tek hane yanlış kodlayan öğrenci sınıf listesinden bulunur.": "学号有一位填错的学生可从班级名单中找到。",
 "Okunamayan kâğıtlar: döndürüp okuma, tümünü yeniden okuma; kırmızı görünen kâğıt görüntüsü düzeltildi.": "无法识别的答题卡：旋转后识别、全部重新识别；修复了显示为红色的答题卡图像。",
-"Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.": "首页的最近考试可全部显示或按科目显示；修正了考试卡片上的已识别答题卡数量。"
+"Ana sayfadaki son sınavlar tümü ya da derslere göre gösterilir; sınav kartlarındaki okunan kâğıt sayısı düzeltildi.": "首页的最近考试可全部显示或按科目显示；修正了考试卡片上的已识别答题卡数量。",
+"Ders notundan sunum: yapay zekâ hizmetine ulaşılamazsa sunum not başlıklarından hazırlanır.": "由课堂笔记生成演示：无法连接 AI 服务时，将根据笔记标题生成演示。"
 }
