@@ -19,7 +19,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'site'))
-from cevir import DIL_ADI, MODEL  # noqa: E402
+from cevir import DIL_ADI, MODEL, model_ek  # noqa: E402
 
 RELEASE = 'site-ceviri'
 # Büyük/küçük harfi olan yazı sistemleri: afiş başlıkları büyük harf.
@@ -78,9 +78,9 @@ def cevir(dil, tr):
     }
     with client.beta.messages.stream(
         model=MODEL, max_tokens=32000,
-        betas=['server-side-fallback-2026-07-01'], fallbacks='default',
+        **model_ek(),
         system=SISTEM.format(dil=DIL_ADI[dil], harf=harf, harf2='in CAPITAL letters' if harf else ''),
-        output_config={'format': {'type': 'json_schema', 'schema': sema}},
+        output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': sema}},
         messages=[{'role': 'user', 'content': 'Scenes (Turkish). Missing fields: return empty strings/lists.\n'
                    + json.dumps(alanlar, ensure_ascii=False, indent=1)}],
     ) as stream:

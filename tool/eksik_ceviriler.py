@@ -26,7 +26,18 @@ import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 sys.path.insert(0, os.path.join(ROOT, 'tool', 'kilavuz'))
-MODEL = 'claude-opus-5-5'
+# Maliyet (2026-12-04): çeviri en ucuz modelle (Haiku 5.5, Opus'tan ~40 kat ucuz) ve düşük
+# "düşünme" ile yapılır. Daha yüksek kalite gerekirse GitHub'da CEVIRI_MODEL değişkeni
+# claude-sonnet-5-5 yapılabilir.
+MODEL = os.environ.get('CEVIRI_MODEL') or 'claude-haiku-5-5'
+
+
+def model_ek(model=None):
+    """Sunucu taraflı yedek model (fallback) yalnız Sonnet/Opus'ta var; Haiku'da gönderilmez."""
+    model = model or MODEL
+    if 'haiku' in model:
+        return {}
+    return {'betas': ['server-side-fallback-2026-07-01'], 'fallbacks': 'default'}
 
 DIL_ADI = {
     'en': 'English', 'de': 'German', 'fr': 'French', 'es': 'Spanish (neutral, Latin American friendly)',
@@ -85,9 +96,9 @@ def cevir(dil, uyg, ogeler, ek=''):
         istek = [{'id': k, 'turkce': t, **({'not': n} if n else {})} for k, t, n in parca]
         with client.beta.messages.stream(
             model=MODEL, max_tokens=64000,
-            betas=['server-side-fallback-2026-07-01'], fallbacks='default',
+            **model_ek(),
             system=sistem,
-            output_config={'format': {'type': 'json_schema', 'schema': sema}},
+            output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': sema}},
             messages=[{'role': 'user', 'content': 'Translate every item; return the same ids.\n'
                        + json.dumps(istek, ensure_ascii=False, indent=1)}],
         ) as stream:

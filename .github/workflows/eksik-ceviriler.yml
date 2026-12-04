@@ -59,6 +59,7 @@ jobs:
       - name: Çevir
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CEVIRI_MODEL: ${{ vars.CEVIRI_MODEL }}
         run: python3 tool/eksik_ceviriler.py ${{ matrix.is.dil }} ${{ matrix.is.akademi }}
       - name: Değişen dosyalar
         run: |

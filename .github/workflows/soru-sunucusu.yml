@@ -9,6 +9,11 @@ name: Soru sunucusu
 
 on:
   workflow_dispatch:
+    inputs:
+      gercek_deneme:
+        description: 'Yayından sonra Claude API ile gerçek deneme yap (az da olsa ücretlidir)'
+        type: boolean
+        default: false
   push:
     branches: [main, ilk-surum]
     paths:
@@ -31,6 +36,8 @@ jobs:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -89,6 +96,23 @@ jobs:
           done
           # Yeni sürümün her yere ulaşması birkaç saniye sürebilir.
           sleep 20
+
+      # Maliyet (2026-12-04): Claude API'ye gerçek istek yalnız sunucu kodu ya da model
+      # ayarı değiştiğinde ya da elle "gerçek deneme" seçilince yapılır.
+      - name: Gerçek deneme gerekli mi?
+        id: deneme
+        if: steps.hazir.outputs.tamam == '1' && env.ADRES != ''
+        run: |
+          if [ "${{ inputs.gercek_deneme }}" = "true" ]; then echo "yap=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "${{ github.event_name }}" = "push" ] && git diff --name-only HEAD^ HEAD -- sunucu/soru-uretici/src sunucu/soru-uretici/wrangler.toml | grep -q .; then
+            echo "yap=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "Sunucu kodu değişmedi; ücretli Claude denemesi atlandı."
+          fi
+
+      - name: Claude ile gerçek deneme
+        if: steps.deneme.outputs.yap == '1'
+        run: |
           # Gerçek bir deneme: her türden 1 soru üretir (anahtar, model ve türler çalışıyor mu).
           NOT='Fotosentez, yeşil bitkilerin ışık enerjisini kullanarak karbondioksit ve sudan glikoz ve oksijen ürettiği olaydır. Kloroplastlarda gerçekleşir; klorofil ışığı soğurur.'
           jq -n --arg t "$NOT" '{note:{subject:"Biyoloji",topic:"Fotosentez",text:$t},count:4,choices:5,lang:"tr",types:["multiple","true_false","fill","open"]}' > deneme.json

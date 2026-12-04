@@ -25,6 +25,32 @@ import { SLIDES_PROMPT, buildSlidesContent, cleanSlides, slidesSchema } from "./
 
 const DEFAULT_APP_KEY = "netice-app-1";
 
+// Maliyet: soru yazmak (ve çözüm gerektiren ayıklama) orta model, sunum ve
+// cevaplı belgeden ayıklama en ucuz model ile yapılır. wrangler.toml'dan değişir.
+const DEFAULT_MODEL = "claude-sonnet-5-5";
+const DEFAULT_LIGHT_MODEL = "claude-haiku-5-5";
+// Yanıt için üst sınır (yalnız yazılan kadar ücretlenir; 40 soruluk ayıklama sığsın diye yüksek).
+const MAX_TOKENS = 32000;
+
+/** İşe göre model: soru üretme MODEL, sunum ve ayıklama MODEL_LIGHT. */
+export function pickModel(env, mode, req) {
+  const main = env.MODEL || DEFAULT_MODEL;
+  const light = env.MODEL_LIGHT || DEFAULT_LIGHT_MODEL;
+  if (mode === "slides") return light;
+  if (mode === "extract") return req?.solve ? main : light;
+  return main;
+}
+
+/** Sunucu tarafı fallback yalnız Sonnet/Opus/Fable'da var; Haiku'da gönderilmez. */
+const hasFallback = (model) => !/haiku/.test(model);
+
+/** Aynı belge/ayar tekrar gönderilirse (ör. iki kez dokunma) Claude'a sormadan önceki yanıt. */
+async function cacheKey(req) {
+  const data = new TextEncoder().encode(JSON.stringify(req));
+  const hash = await crypto.subtle.digest("SHA-256", data);
+  return "c:" + [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), {
     status,
@@ -48,7 +74,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (request.method === "GET" && url.pathname === "/") {
-      return json({ ok: true, service: "netice-soru", model: env.MODEL || "claude-opus-5-5" });
+      return json({ ok: true, service: "netice-soru", model: pickModel(env, "generate", {}) });
     }
     if (request.method !== "POST" || url.pathname !== "/uret") return fail("not_found", "Not found", 404);
 
@@ -75,22 +101,38 @@ export default {
       device: `d:${device}:${month}`,
       ip: `i:${ip}:${day}`,
       all: `g:${day}`,
+      allMonth: `gm:${month}`,
     };
     const limits = {
       device: Number(env.MONTHLY_DEVICE_LIMIT) || 600,
       ip: Number(env.DAILY_IP_LIMIT) || 200,
-      all: Number(env.DAILY_LIMIT) || 5000,
+      all: Number(env.DAILY_LIMIT) || 400,
+      allMonth: Number(env.MONTHLY_LIMIT) || 4000,
     };
-    const [usedDevice, usedIp, usedAll] = await Promise.all([
+
+    // Önbellek: ayıklama ve sunumda aynı istek 7 gün içinde yeniden gelirse
+    // Claude'a sorulmaz, kotadan da düşülmez. (Soru üretmede her seferinde yeni sorular istenir.)
+    const cacheable = kv && (req.mode === "extract" || req.mode === "slides");
+    const ck = cacheable ? await cacheKey(req) : null;
+    if (ck) {
+      const hit = await kv.get(ck);
+      if (hit) {
+        const usedNow = await readCount(kv, keys.device);
+        return json({ ...JSON.parse(hit), cost: 0, used: usedNow, limit: limits.device, cached: true });
+      }
+    }
+
+    const [usedDevice, usedIp, usedAll, usedAllMonth] = await Promise.all([
       readCount(kv, keys.device),
       readCount(kv, keys.ip),
       readCount(kv, keys.all),
+      readCount(kv, keys.allMonth),
     ]);
     const need = quotaCost(req, req.count);
     if (usedDevice + need > limits.device) {
       return json({ error: "quota", message: "Monthly limit reached", used: usedDevice, limit: limits.device }, 429);
     }
-    if (usedIp + need > limits.ip || usedAll + need > limits.all) {
+    if (usedIp + need > limits.ip || usedAll + need > limits.all || usedAllMonth + need > limits.allMonth) {
       return fail("busy", "Daily limit reached, try again tomorrow", 429);
     }
 
@@ -101,10 +143,11 @@ export default {
       generate: [SYSTEM_PROMPT, buildContent, outputSchema, "medium"],
     }[req.mode];
     // 20 soruya kadar uzun yanıt: akış (stream) ile alınır, zaman aşımı olmaz.
+    const model = pickModel(env, req.mode, req);
     const ask = (simple) => {
       const params = {
-        model: env.MODEL || "claude-opus-5-5",
-        max_tokens: 32000,
+        model,
+        max_tokens: MAX_TOKENS,
         system: m[0],
         messages: [{ role: "user", content: m[1](req) }],
         output_config: {
@@ -112,7 +155,7 @@ export default {
           format: { type: "json_schema", schema: m[2]() },
         },
       };
-      if (simple) return client.messages.stream(params).finalMessage();
+      if (simple || !hasFallback(model)) return client.messages.stream(params).finalMessage();
       // Yanlışlıkla reddedilen isteklerde başka modelle yeniden dener.
       return client.beta.messages
         .stream({ ...params, betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" })
@@ -168,8 +211,10 @@ export default {
       addCount(kv, keys.device, n, 40 * 24 * 3600),
       addCount(kv, keys.ip, n, 2 * 24 * 3600),
       addCount(kv, keys.all, n, 2 * 24 * 3600),
+      addCount(kv, keys.allMonth, n, 40 * 24 * 3600),
+      ck ? kv.put(ck, JSON.stringify(result), { expirationTtl: 7 * 24 * 3600 }) : null,
     ]);
-    console.log(JSON.stringify({ month, mode: req.mode, count: made, in: response.usage?.input_tokens, out: response.usage?.output_tokens }));
+    console.log(JSON.stringify({ month, mode: req.mode, model, count: made, in: response.usage?.input_tokens, out: response.usage?.output_tokens }));
 
     return json({ ...result, cost: n, used: usedDevice + n, limit: limits.device });
   },

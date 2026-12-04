@@ -38,7 +38,18 @@ BELLEK = os.path.join(HERE, 'ceviri')
 SITE = 'https://www.neticeoptik.com'
 RELEASE = 'site-ceviri'
 KILAVUZ_SURUM = 'https://github.com/emrgngr/netice/releases/download/kilavuz-pdf'
-MODEL = 'claude-opus-5-5'
+# Maliyet (2026-12-04): çeviri en ucuz modelle (Haiku 5.5, Opus'tan ~40 kat ucuz) ve düşük
+# "düşünme" ile yapılır. Daha yüksek kalite gerekirse GitHub'da CEVIRI_MODEL değişkeni
+# claude-sonnet-5-5 yapılabilir.
+MODEL = os.environ.get('CEVIRI_MODEL') or 'claude-haiku-5-5'
+
+
+def model_ek(model=None):
+    """Sunucu taraflı yedek model (fallback) yalnız Sonnet/Opus'ta var; Haiku'da gönderilmez."""
+    model = model or MODEL
+    if 'haiku' in model:
+        return {}
+    return {'betas': ['server-side-fallback-2026-07-01'], 'fallbacks': 'default'}
 
 # (kod, menüde görünen ad, çeviri isteminde dilin adı)
 DILLER = [
@@ -273,10 +284,9 @@ def cevir_toplu(dil, istekler):
     with client.beta.messages.stream(
         model=MODEL,
         max_tokens=64000,
-        betas=['server-side-fallback-2026-07-01'],
-        fallbacks='default',
+        **model_ek(),
         system=SISTEM.format(dil=DIL_ADI[dil]),
-        output_config={'format': {'type': 'json_schema', 'schema': sema}},
+        output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': sema}},
         messages=[{'role': 'user', 'content': 'Translate each "tr" into ' + DIL_ADI[dil] + '. Return JSON.\n\n'
                    + json.dumps([{'id': i, 'tr': t} for i, t in istekler], ensure_ascii=False, indent=0)}],
     ) as stream:
