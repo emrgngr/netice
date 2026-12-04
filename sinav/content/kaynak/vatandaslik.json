@@ -1,92 +1,1223 @@
 {
-  "id": "vatandaslik",
-  "name": "Vatandaşlık",
-  "color": "0xFF8B5CF6",
-  "topics": [
+ "id": "vatandaslik",
+ "name": "Vatandaşlık",
+ "color": "0xFF8B5CF6",
+ "topics": [
+  {
+   "id": "anayasa_temel",
+   "title": "Anayasa: temel ilkeler",
+   "minutes": 4,
+   "summary": [
+    [
+     "Değiştirilemez maddeler",
+     "Anayasanın ilk üç maddesi değiştirilemez ve değiştirilmesi teklif edilemez (4. madde). 1. madde: Türkiye Devleti bir Cumhuriyettir. 2. madde: Cumhuriyetin nitelikleri. 3. madde: Devletin bütünlüğü, resmî dili (Türkçe), bayrağı, millî marşı (İstiklal Marşı) ve başkenti (Ankara)."
+    ],
+    [
+     "Cumhuriyetin nitelikleri",
+     "2. maddeye göre Türkiye Cumhuriyeti; toplumun huzuru, millî dayanışma ve adalet anlayışı içinde, insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, başlangıçta belirtilen temel ilkelere dayanan, demokratik, laik ve sosyal bir hukuk Devletidir."
+    ],
+    [
+     "Yasama",
+     "TBMM 600 milletvekilinden oluşur. Seçimler beş yılda bir yapılır. 18 yaşını dolduran her Türk milletvekili seçilebilir (diğer şartlar saklıdır)."
+    ]
+   ],
+   "mustKnow": [
+    "Değiştirilemez: 1, 2 ve 3. maddeler (4. madde güvencesiyle).",
+    "TBMM: 600 milletvekili, seçim 5 yılda bir.",
+    "Milletvekili seçilme yaşı: 18."
+   ],
+   "haps": [
     {
-      "id": "anayasa_temel",
-      "title": "1982 Anayasası Temel İlkeler",
-      "minutes": 4,
-      "summary": [
-        [
-          "Değiştirilemez maddeler",
-          "Anayasanın ilk üç maddesi değiştirilemez ve değiştirilmesi teklif edilemez (4. madde). 1. madde: Türkiye Devleti bir Cumhuriyettir. 2. madde: Cumhuriyetin nitelikleri. 3. madde: Devletin bütünlüğü, resmî dili (Türkçe), bayrağı, millî marşı (İstiklal Marşı) ve başkenti (Ankara)."
-        ],
-        [
-          "Cumhuriyetin nitelikleri",
-          "2. maddeye göre Türkiye Cumhuriyeti; toplumun huzuru, millî dayanışma ve adalet anlayışı içinde, insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, başlangıçta belirtilen temel ilkelere dayanan, demokratik, laik ve sosyal bir hukuk Devletidir."
-        ],
-        [
-          "Yasama",
-          "TBMM 600 milletvekilinden oluşur. Seçimler beş yılda bir yapılır. 18 yaşını dolduran her Türk milletvekili seçilebilir (diğer şartlar saklıdır)."
-        ]
-      ],
-      "mustKnow": [
-        "Değiştirilemez: 1, 2 ve 3. maddeler (4. madde güvencesiyle).",
-        "TBMM: 600 milletvekili, seçim 5 yılda bir.",
-        "Milletvekili seçilme yaşı: 18."
-      ],
-      "haps": [
-        {
-          "id": "h_vat_1",
-          "f": "Anayasanın hangi maddeleri değiştirilemez?",
-          "b": "İlk üç madde; güvencesi 4. maddededir.",
-          "hot": true
-        },
-        {
-          "id": "h_vat_2",
-          "f": "TBMM kaç milletvekilinden oluşur?",
-          "b": "600."
-        },
-        {
-          "id": "h_vat_3",
-          "f": "Başkent, bayrak ve millî marş Anayasanın hangi maddesindedir?",
-          "b": "3. madde."
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_vat_1",
-          "q": "1982 Anayasası'na göre aşağıdakilerden hangisi değiştirilemez hükümler arasında yer almaz?",
-          "o": [
-            "Devletin şeklinin Cumhuriyet olması",
-            "Cumhuriyetin nitelikleri",
-            "Başkentin Ankara olması",
-            "Resmî dilin Türkçe olması",
-            "Seçimlerin beş yılda bir yapılması"
-          ],
-          "a": 4,
-          "e": "Seçimlerin süresi değiştirilemez hükümler arasında değildir; nitekim 2017'de 4 yıldan 5 yıla çıkarılmıştır.",
-          "l": 1
-        },
-        {
-          "id": "q_vat_2",
-          "q": "Türkiye Büyük Millet Meclisi kaç milletvekilinden oluşur?",
-          "o": [
-            "450",
-            "500",
-            "550",
-            "600",
-            "650"
-          ],
-          "a": 3,
-          "e": "2017 Anayasa değişikliği ile milletvekili sayısı 550'den 600'e çıkarılmıştır.",
-          "l": 1
-        },
-        {
-          "id": "q_vat_3",
-          "q": "İlk üç maddenin değiştirilemeyeceğini ve değiştirilmesinin teklif edilemeyeceğini düzenleyen madde hangisidir?",
-          "o": [
-            "2. madde",
-            "4. madde",
-            "5. madde",
-            "6. madde",
-            "10. madde"
-          ],
-          "a": 1,
-          "e": "Anayasanın 4. maddesi ilk üç maddeyi güvence altına alır."
-        }
-      ]
+     "id": "h_vat_1",
+     "f": "Anayasanın hangi maddeleri değiştirilemez?",
+     "b": "İlk üç madde; güvencesi 4. maddededir.",
+     "hot": true
+    },
+    {
+     "id": "h_vat_2",
+     "f": "TBMM kaç milletvekilinden oluşur?",
+     "b": "600."
+    },
+    {
+     "id": "h_vat_3",
+     "f": "Başkent, bayrak ve millî marş Anayasanın hangi maddesindedir?",
+     "b": "3. madde."
     }
-  ]
+   ],
+   "questions": [
+    {
+     "id": "q_vat_1",
+     "q": "1982 Anayasası'na göre aşağıdakilerden hangisi değiştirilemez hükümler arasında yer almaz?",
+     "o": [
+      "Devletin şeklinin Cumhuriyet olması",
+      "Cumhuriyetin nitelikleri",
+      "Başkentin Ankara olması",
+      "Resmî dilin Türkçe olması",
+      "Seçimlerin beş yılda bir yapılması"
+     ],
+     "a": 4,
+     "e": "Seçimlerin süresi değiştirilemez hükümler arasında değildir; nitekim 2017'de 4 yıldan 5 yıla çıkarılmıştır.",
+     "l": 1
+    },
+    {
+     "id": "q_vat_2",
+     "q": "Türkiye Büyük Millet Meclisi kaç milletvekilinden oluşur?",
+     "o": [
+      "450",
+      "500",
+      "550",
+      "600",
+      "650"
+     ],
+     "a": 3,
+     "e": "2017 Anayasa değişikliği ile milletvekili sayısı 550'den 600'e çıkarılmıştır.",
+     "l": 1
+    },
+    {
+     "id": "q_vat_3",
+     "q": "İlk üç maddenin değiştirilemeyeceğini ve değiştirilmesinin teklif edilemeyeceğini düzenleyen madde hangisidir?",
+     "o": [
+      "2. madde",
+      "4. madde",
+      "5. madde",
+      "6. madde",
+      "10. madde"
+     ],
+     "a": 1,
+     "e": "Anayasanın 4. maddesi ilk üç maddeyi güvence altına alır."
+    },
+    {
+     "id": "q_vat_4",
+     "q": "1982 Anayasası nasıl kabul edilmiştir?",
+     "o": [
+      "TBMM tarafından doğrudan kabul edildi",
+      "Danışma Meclisi ve MGK'den oluşan Kurucu Meclis hazırladı, halkoylamasıyla kabul edildi",
+      "Seçilmiş bir Kurucu Meclis tarafından halkoylamasız kabul edildi",
+      "Bakanlar Kurulu kararnamesiyle yürürlüğe girdi",
+      "Cumhurbaşkanı tarafından ilan edildi"
+     ],
+     "a": 1,
+     "e": "1982 Anayasası'nı Danışma Meclisi ile Millî Güvenlik Konseyi'nden oluşan Kurucu Meclis hazırladı; 7 Kasım 1982 halkoylamasıyla kabul edildi."
+    },
+    {
+     "id": "q_vat_5",
+     "q": "Aşağıdakilerden hangisi 2017 Anayasa değişikliğiyle gerçekleşmemiştir?",
+     "o": [
+      "Cumhurbaşkanlığı Hükümet Sistemi'ne geçilmesi",
+      "Milletvekili sayısının 600'e çıkarılması",
+      "Milletvekili seçilme yaşının 18'e indirilmesi",
+      "Askerî yüksek mahkemelerin kaldırılması",
+      "Cumhurbaşkanının halk tarafından seçilmeye başlanması"
+     ],
+     "a": 4,
+     "e": "Cumhurbaşkanının halk tarafından seçilmesi 2007 değişikliğiyle geldi (ilk seçim 2014). Diğerleri 2017 değişikliğidir."
+    },
+    {
+     "id": "q_vat_6",
+     "q": "Anayasa değişikliği teklifi için en az kaç milletvekilinin imzası gerekir?",
+     "o": [
+      "151",
+      "200",
+      "301",
+      "360",
+      "400"
+     ],
+     "a": 1,
+     "e": "Teklif için üye tamsayısının en az üçte biri gerekir: 600'ün üçte biri 200."
+    },
+    {
+     "id": "q_vat_7",
+     "q": "Anayasa değişikliğinin TBMM'de kabul edilebilmesi için gereken en az oy sayısı kaçtır?",
+     "o": [
+      "200",
+      "301",
+      "360",
+      "400",
+      "450"
+     ],
+     "a": 2,
+     "e": "Kabul için üye tamsayısının beşte üçü (360) gerekir. 360–399 oyla kabul edilen değişiklik halkoylamasına gider; 400 ve üzeri oyda Cumhurbaşkanı yayımlayabilir ya da halkoylamasına sunabilir."
+    },
+    {
+     "id": "q_vat_8",
+     "q": "Anayasanın Başlangıç kısmı ile ilgili hangisi doğrudur?",
+     "o": [
+      "Anayasa metnine dahil değildir",
+      "Anayasa metnine dahildir",
+      "Yalnız yol gösterici bir bildirgedir, bağlayıcı değildir",
+      "Kanunla değiştirilebilir",
+      "Cumhurbaşkanlığı kararnamesiyle değiştirilebilir"
+     ],
+     "a": 1,
+     "e": "Anayasanın 176. maddesine göre Başlangıç kısmı Anayasa metnine dahildir."
+    },
+    {
+     "id": "q_vat_9",
+     "q": "Aşağıdakilerden hangisi Anayasada sayılan Cumhuriyetin niteliklerinden biri değildir?",
+     "o": [
+      "Demokratik devlet",
+      "Laik devlet",
+      "Sosyal devlet",
+      "Hukuk devleti",
+      "Federal devlet"
+     ],
+     "a": 4,
+     "e": "Türkiye üniter (tekil) bir devlettir; 'federal' Cumhuriyetin nitelikleri arasında yoktur.",
+     "l": 1
+    },
+    {
+     "id": "q_vat_10",
+     "q": "Bir kanunun Anayasaya aykırılığı iddiasıyla Anayasa Mahkemesinde iptal davası açma süresi, kanunun Resmî Gazete'de yayımlanmasından itibaren kaç gündür?",
+     "o": [
+      "30",
+      "45",
+      "60",
+      "90",
+      "120"
+     ],
+     "a": 2,
+     "e": "Anayasanın 151. maddesine göre iptal davası açma hakkı yayımdan başlayarak 60 gün sonra düşer.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "hukuk_temel",
+   "title": "Hukukun temel kavramları",
+   "minutes": 5,
+   "summary": [
+    [
+     "Hukukun kaynakları",
+     "Yazılı asli kaynaklar: Anayasa, uluslararası antlaşmalar, kanun, Cumhurbaşkanlığı kararnamesi, yönetmelik. Yazısız asli kaynak: örf ve âdet. Yardımcı (tali) kaynaklar: yargı kararları ve bilimsel görüşler (doktrin)."
+    ],
+    [
+     "Normlar hiyerarşisi",
+     "Anayasa en üsttedir; alt norm üst norma aykırı olamaz. Sıralama: Anayasa → kanun → Cumhurbaşkanlığı kararnamesi → yönetmelik → diğer düzenlemeler."
+    ],
+    [
+     "Kişilik ve ehliyet",
+     "Hak ehliyeti, tam ve sağ doğmak şartıyla ana rahmine düşüldüğü anda başlar, ölümle biter. Fiil ehliyeti için ayırt etme gücü, erginlik (18 yaş, evlenme ya da 15 yaşını doldurmuş küçüğün mahkeme kararıyla ergin kılınması) ve kısıtlı olmamak gerekir."
+    ],
+    [
+     "Yaptırımlar",
+     "Ceza, cebri icra (zorla yerine getirme), tazminat, hükümsüzlük (butlan) ve iptal. Kanunun emredici hükmüne aykırı sözleşme kesin hükümsüzdür."
+    ],
+    [
+     "Hukuk dalları",
+     "Kamu hukuku: anayasa, idare, ceza, vergi hukuku. Özel hukuk: medeni hukuk, borçlar, ticaret hukuku."
+    ]
+   ],
+   "mustKnow": [
+    "Örf ve âdet yazısız asli kaynaktır.",
+    "Yargı kararları ve doktrin yardımcı kaynaktır.",
+    "Erginlik: 18 yaş, evlenme, mahkeme kararı.",
+    "Kişilik ölüm ya da gaiplik kararıyla sona erer."
+   ],
+   "haps": [
+    {
+     "f": "Hak ehliyeti ne zaman başlar?",
+     "b": "Sağ doğmak şartıyla ana rahmine düşüldüğü andan itibaren.",
+     "hot": true
+    },
+    {
+     "f": "Fiil ehliyetinin şartları?",
+     "b": "Ayırt etme gücü, erginlik, kısıtlı olmamak.",
+     "hot": true
+    },
+    {
+     "f": "Cebri icra nedir?",
+     "b": "Borcun devlet zoruyla yerine getirilmesi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdakilerden hangisi yazılı hukuk kaynaklarından biri değildir?",
+     "o": [
+      "Örf ve âdet hukuku",
+      "Anayasa",
+      "Kanun",
+      "Cumhurbaşkanlığı kararnamesi",
+      "Yönetmelik"
+     ],
+     "a": 0,
+     "e": "Örf ve âdet yazısız asli kaynaktır.",
+     "l": 1
+    },
+    {
+     "q": "Normlar hiyerarşisinde en üstte yer alan kaynak hangisidir?",
+     "o": [
+      "Anayasa",
+      "Kanun",
+      "Yönetmelik",
+      "Cumhurbaşkanlığı kararnamesi",
+      "Genelge"
+     ],
+     "a": 0,
+     "e": "Anayasa en üst normdur; diğer düzenlemeler ona aykırı olamaz.",
+     "l": 1
+    },
+    {
+     "q": "Hak ehliyeti ne zaman başlar?",
+     "o": [
+      "Tam ve sağ doğmak koşuluyla ana rahmine düşüldüğü andan itibaren",
+      "18 yaşın doldurulmasıyla",
+      "Evlenmeyle",
+      "Ayırt etme gücüne sahip olunmasıyla",
+      "Nüfusa kayıtla"
+     ],
+     "a": 0,
+     "e": "Medeni Kanun: kişilik sağ doğumla başlar; çocuk, sağ doğmak koşuluyla ana rahmine düştüğü andan itibaren hak ehliyetine sahiptir."
+    },
+    {
+     "q": "Aşağıdakilerden hangisi fiil ehliyetinin şartlarından biri değildir?",
+     "o": [
+      "Türk vatandaşı olmak",
+      "Ayırt etme gücüne sahip olmak",
+      "Ergin olmak",
+      "Kısıtlı olmamak"
+     ],
+     "a": 0,
+     "e": "Fiil ehliyeti için vatandaşlık şartı yoktur."
+    },
+    {
+     "q": "Erginlik aşağıdakilerden hangisiyle kazanılmaz?",
+     "o": [
+      "Askerlik hizmetine başlamak",
+      "18 yaşını doldurmak",
+      "Evlenmek",
+      "15 yaşını doldurmuş küçüğün mahkeme kararıyla ergin kılınması"
+     ],
+     "a": 0,
+     "e": "Erginlik yaşla, evlenmeyle ya da mahkeme kararıyla kazanılır; askerlik erginlik sebebi değildir."
+    },
+    {
+     "q": "Bir sözleşmenin kanunun emredici hükmüne aykırı olması durumunda uygulanacak yaptırım hangisidir?",
+     "o": [
+      "Kesin hükümsüzlük (butlan)",
+      "Cebri icra",
+      "Tazminat",
+      "Ceza",
+      "Disiplin cezası"
+     ],
+     "a": 0,
+     "e": "Emredici hükme aykırı sözleşme kesin hükümsüzdür; hiç doğmamış sayılır."
+    },
+    {
+     "q": "Borcunu ödemeyen kişinin malının devlet zoruyla satılarak alacaklıya ödeme yapılması hangi yaptırım türüdür?",
+     "o": [
+      "Cebri icra",
+      "İptal",
+      "Tazminat",
+      "Hükümsüzlük",
+      "Ceza"
+     ],
+     "a": 0,
+     "e": "Borcun devlet gücüyle yerine getirilmesi cebri icradır."
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kamu hukuku dallarından biridir?",
+     "o": [
+      "Ceza hukuku",
+      "Borçlar hukuku",
+      "Ticaret hukuku",
+      "Medeni hukuk",
+      "Eşya hukuku"
+     ],
+     "a": 0,
+     "e": "Ceza hukuku devlet ile birey arasındaki ilişkiyi düzenler; kamu hukukudur."
+    },
+    {
+     "q": "Kişiliği sona erdiren durumlar hangi seçenekte birlikte verilmiştir?",
+     "o": [
+      "Ölüm ve gaiplik kararı",
+      "Ölüm ve kısıtlanma",
+      "Gaiplik ve iflas",
+      "Evlenme ve boşanma",
+      "Kısıtlanma ve iflas"
+     ],
+     "a": 0,
+     "e": "Kişilik ölümle sona erer; gaiplik kararı da ölüme bağlı sonuçları doğurur."
+    },
+    {
+     "q": "Mahkeme kararları ve bilim insanlarının görüşleri hukukun hangi tür kaynağıdır?",
+     "o": [
+      "Yardımcı (tali) kaynak",
+      "Asli yazılı kaynak",
+      "Asli yazısız kaynak",
+      "Uluslararası kaynak",
+      "Kanun hükmünde kaynak"
+     ],
+     "a": 0,
+     "e": "Yargı kararları ve doktrin hâkime yol gösteren yardımcı kaynaklardır."
+    }
+   ]
+  },
+  {
+   "id": "temel_haklar",
+   "title": "Temel hak ve ödevler",
+   "minutes": 5,
+   "summary": [
+    [
+     "Hak grupları",
+     "Kişinin hakları ve ödevleri (yaşam, kişi dokunulmazlığı, özel hayat, konut dokunulmazlığı, haberleşme, seyahat, din ve vicdan, düşünce). Sosyal ve ekonomik haklar (aile, eğitim, çalışma, sendika, sağlık, konut). Siyasi haklar ve ödevler (vatandaşlık, seçme-seçilme, parti kurma, kamu hizmetine girme, vatan hizmeti, vergi ödevi, dilekçe)."
+    ],
+    [
+     "Statü ayrımı",
+     "Negatif statü (koruyucu): devletin karışmaması. Pozitif statü (isteme): devletin hizmet vermesi (eğitim, sağlık). Aktif statü (katılma): yönetime katılma (seçme-seçilme)."
+    ],
+    [
+     "Sınırlama (md. 13)",
+     "Temel haklar yalnızca kanunla, özüne dokunulmadan, ölçülülük ilkesine, demokratik toplum düzeninin ve laik Cumhuriyetin gereklerine uygun olarak sınırlanabilir."
+    ],
+    [
+     "Dokunulamaz çekirdek (md. 15)",
+     "Olağanüstü durumlarda bile: yaşam hakkı (savaş hukukuna uygun ölümler hariç), maddi ve manevi bütünlük, din ve vicdan hürriyeti, suç ve cezaların geriye yürümezliği, masumiyet karinesi."
+    ],
+    [
+     "Bireysel başvuru",
+     "Anayasal hakkı kamu gücüyle ihlal edilen kişi, olağan yollar tükendikten sonra Anayasa Mahkemesine bireysel başvuru yapabilir."
+    ]
+   ],
+   "mustKnow": [
+    "Sendika hakkı sosyal ve ekonomik haklardandır.",
+    "Vergi ödevi ve kamu hizmetine girme siyasi haklar bölümündedir.",
+    "Sınırlama yalnız kanunla yapılır.",
+    "İlköğretim zorunlu, devlet okullarında parasız."
+   ],
+   "haps": [
+    {
+     "f": "Negatif statü hakları ne demek?",
+     "b": "Devletin bireyin alanına karışmaması: koruyucu haklar.",
+     "hot": true
+    },
+    {
+     "f": "Hiçbir durumda dokunulamayan haklar?",
+     "b": "Yaşam, maddi-manevi bütünlük, din-vicdan, geriye yürümezlik, masumiyet karinesi.",
+     "hot": true
+    },
+    {
+     "f": "Bireysel başvuru nereye yapılır?",
+     "b": "Anayasa Mahkemesine."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdakilerden hangisi sosyal ve ekonomik haklardan biridir?",
+     "o": [
+      "Sendika kurma hakkı",
+      "Seçme ve seçilme hakkı",
+      "Konut dokunulmazlığı",
+      "Haberleşme hürriyeti",
+      "Dilekçe hakkı"
+     ],
+     "a": 0,
+     "e": "Sendika kurma hakkı Anayasada sosyal ve ekonomik haklar arasında düzenlenir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi siyasi haklardan biridir?",
+     "o": [
+      "Kamu hizmetlerine girme hakkı",
+      "Eğitim hakkı",
+      "Çalışma hakkı",
+      "Özel hayatın gizliliği",
+      "Mülkiyet hakkı"
+     ],
+     "a": 0,
+     "e": "Kamu hizmetine girme hakkı 'Siyasi Haklar ve Ödevler' bölümündedir."
+    },
+    {
+     "q": "Devletin bireyin özel alanına karışmamasını sağlayan haklara ne ad verilir?",
+     "o": [
+      "Negatif statü hakları",
+      "Pozitif statü hakları",
+      "Aktif statü hakları",
+      "Siyasi haklar",
+      "Sosyal haklar"
+     ],
+     "a": 0,
+     "e": "Koruyucu haklar negatif statü haklarıdır: devlet karışmamalıdır."
+    },
+    {
+     "q": "Temel hak ve hürriyetler hangi araçla sınırlanabilir?",
+     "o": [
+      "Yalnızca kanunla",
+      "Cumhurbaşkanlığı kararnamesiyle",
+      "Yönetmelikle",
+      "Genelgeyle",
+      "Bakanlık kararıyla"
+     ],
+     "a": 0,
+     "e": "Anayasanın 13. maddesine göre sınırlama yalnızca kanunla yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Savaş, seferberlik veya olağanüstü hallerde bile dokunulamayan haklar arasında aşağıdakilerden hangisi yoktur?",
+     "o": [
+      "Toplantı ve gösteri yürüyüşü hakkı",
+      "Kişinin maddi ve manevi bütünlüğü",
+      "Din ve vicdan hürriyeti",
+      "Suç ve cezaların geriye yürümezliği",
+      "Masumiyet karinesi"
+     ],
+     "a": 0,
+     "e": "15. maddedeki dokunulamaz çekirdekte toplantı ve gösteri hakkı yoktur; bu hak olağanüstü durumlarda sınırlanabilir."
+    },
+    {
+     "q": "Aşağıdakilerden hangisi devletten hizmet istemeyi sağlayan pozitif statü haklarındandır?",
+     "o": [
+      "Sağlık hakkı",
+      "Konut dokunulmazlığı",
+      "Seyahat hürriyeti",
+      "Din ve vicdan hürriyeti",
+      "Düşünce hürriyeti"
+     ],
+     "a": 0,
+     "e": "Sağlık hakkı devletin hizmet sunmasını gerektirir; diğerleri koruyucu haklardır."
+    },
+    {
+     "q": "Anayasaya göre vergi ödevi hangi bölümde yer alır?",
+     "o": [
+      "Siyasi haklar ve ödevler",
+      "Kişinin hakları ve ödevleri",
+      "Sosyal ve ekonomik haklar ve ödevler",
+      "Temel haklar ve hürriyetlerin korunması",
+      "Genel esaslar"
+     ],
+     "a": 0,
+     "e": "Vergi ödevi (md. 73) 'Siyasi Haklar ve Ödevler' bölümündedir."
+    },
+    {
+     "q": "Anayasaya göre ilköğretimle ilgili hangisi doğrudur?",
+     "o": [
+      "Kız ve erkek bütün vatandaşlar için zorunludur ve devlet okullarında parasızdır",
+      "Yalnızca isteyenler için zorunludur",
+      "Özel okullarda da parasızdır",
+      "Yalnızca erkek vatandaşlar için zorunludur",
+      "Zorunlu değildir"
+     ],
+     "a": 0,
+     "e": "Anayasanın 42. maddesine göre ilköğretim zorunludur ve devlet okullarında parasızdır.",
+     "l": 1
+    },
+    {
+     "q": "Anayasal hakkı kamu gücüyle ihlal edilen kişi, olağan yollar tükendikten sonra hangi yola başvurabilir?",
+     "o": [
+      "Anayasa Mahkemesine bireysel başvuru",
+      "Danıştaya itiraz",
+      "Sayıştaya şikâyet",
+      "Yüce Divana başvuru",
+      "Uyuşmazlık Mahkemesine başvuru"
+     ],
+     "a": 0,
+     "e": "Bireysel başvuru Anayasa Mahkemesine yapılır."
+    },
+    {
+     "q": "Temel haklar sınırlanırken aşağıdakilerden hangisine uyulması gerekmez?",
+     "o": [
+      "Siyasi iktidarın programına uygunluk",
+      "Hakkın özüne dokunmama",
+      "Ölçülülük ilkesi",
+      "Demokratik toplum düzeninin gereklerine uygunluk",
+      "Laik Cumhuriyetin gereklerine uygunluk"
+     ],
+     "a": 0,
+     "e": "13. madde sınırlamada özüne dokunmama, ölçülülük, demokratik toplum ve laik Cumhuriyet gereklerini sayar; iktidar programı ölçüt değildir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "yasama",
+   "title": "Yasama (TBMM)",
+   "minutes": 5,
+   "summary": [
+    [
+     "Yapı",
+     "TBMM 600 milletvekilinden oluşur; seçimler 5 yılda bir, Cumhurbaşkanı seçimiyle aynı gün yapılır. 18 yaşını dolduran her Türk milletvekili seçilebilir."
+    ],
+    [
+     "Sayılar",
+     "Toplantı yeter sayısı üye tamsayısının üçte biri (200). Karar yeter sayısı katılanların salt çoğunluğudur, ancak 151'den az olamaz. Seçimlerin yenilenmesi kararı 3/5 (360). Geri gönderilen kanunun aynen kabulü salt çoğunluk (301)."
+    ],
+    [
+     "Görevler",
+     "Kanun koymak, değiştirmek, kaldırmak; bütçeyi kabul etmek; savaş ilanı; uluslararası antlaşmaları onaylamayı uygun bulmak; genel ve özel af. Kanun teklifini yalnız milletvekilleri verir. Bütçe teklifini Cumhurbaşkanı sunar."
+    ],
+    [
+     "Denetim yolları",
+     "Meclis araştırması, genel görüşme, meclis soruşturması, yazılı soru. 2017'den sonra gensoru ve sözlü soru kaldırıldı."
+    ],
+    [
+     "Milletvekili güvenceleri",
+     "Yasama sorumsuzluğu: Meclis'teki oy ve sözlerinden sorumlu tutulamaz. Yasama dokunulmazlığı: seçimden önce ya da sonra suç işlediği ileri sürülen milletvekili, Meclis kararı olmadan tutulamaz, yargılanamaz (ağır cezalık suçüstü ve seçimden önce soruşturmaya başlanmış 14. madde hâlleri hariç)."
+    ]
+   ],
+   "mustKnow": [
+    "Toplantı yeter sayısı 200, karar yeter sayısı en az 151.",
+    "Seçim yenileme kararı 360.",
+    "Kanun teklifi yalnız milletvekillerinden.",
+    "Gensoru 2017'de kaldırıldı."
+   ],
+   "haps": [
+    {
+     "f": "TBMM karar yeter sayısı en az kaç olabilir?",
+     "b": "151 (üye tamsayısının 1/4'ünün bir fazlası).",
+     "hot": true
+    },
+    {
+     "f": "TBMM seçimleri yenileme kararı kaç oyla alır?",
+     "b": "360 (beşte üç).",
+     "hot": true
+    },
+    {
+     "f": "2017'den sonra kalan denetim yolları?",
+     "b": "Meclis araştırması, genel görüşme, meclis soruşturması, yazılı soru."
+    }
+   ],
+   "questions": [
+    {
+     "q": "TBMM seçimleri kaç yılda bir yapılır?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "a": 0,
+     "e": "2017 değişikliğiyle TBMM ve Cumhurbaşkanı seçimleri 5 yılda bir, aynı gün yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Kanun teklif etme yetkisi kime aittir?",
+     "o": [
+      "Milletvekillerine",
+      "Cumhurbaşkanına",
+      "Bakanlara",
+      "Anayasa Mahkemesine",
+      "Cumhurbaşkanı yardımcılarına"
+     ],
+     "a": 0,
+     "e": "2017'den sonra kanun teklifini yalnız milletvekilleri verebilir."
+    },
+    {
+     "q": "TBMM'nin karar yeter sayısı hiçbir şekilde kaçtan az olamaz?",
+     "o": [
+      "120",
+      "151",
+      "200",
+      "301",
+      "360"
+     ],
+     "a": 0,
+     "e": "Karar yeter sayısı üye tamsayısının dörtte birinin bir fazlasından (151) az olamaz."
+    },
+    {
+     "q": "TBMM'nin seçimlerin yenilenmesine karar verebilmesi için gereken oy sayısı kaçtır?",
+     "o": [
+      "151",
+      "200",
+      "301",
+      "360",
+      "400"
+     ],
+     "a": 0,
+     "e": "Üye tamsayısının beşte üçü: 360."
+    },
+    {
+     "q": "Cumhurbaşkanının yeniden görüşülmek üzere geri gönderdiği kanunun aynen kabul edilmesi için gereken en az oy sayısı kaçtır?",
+     "o": [
+      "151",
+      "200",
+      "301",
+      "360",
+      "400"
+     ],
+     "a": 0,
+     "e": "Geri gönderilen kanun üye tamsayısının salt çoğunluğuyla (301) aynen kabul edilebilir.",
+     "l": 3
+    },
+    {
+     "q": "2017 değişikliğinden sonra aşağıdakilerden hangisi TBMM'nin bilgi edinme ve denetim yolları arasında yer almaz?",
+     "o": [
+      "Gensoru",
+      "Meclis araştırması",
+      "Genel görüşme",
+      "Meclis soruşturması",
+      "Yazılı soru"
+     ],
+     "a": 0,
+     "e": "Gensoru 2017 değişikliğiyle kaldırıldı."
+    },
+    {
+     "q": "Milletvekillerinin Meclis çalışmalarındaki oy ve sözlerinden dolayı sorumlu tutulamamasına ne ad verilir?",
+     "o": [
+      "Yasama sorumsuzluğu",
+      "Yasama dokunulmazlığı",
+      "Meclis soruşturması",
+      "Yüce Divan",
+      "Bağdaşmazlık"
+     ],
+     "a": 0,
+     "e": "Mutlak ve sürekli olan bu güvence yasama sorumsuzluğudur."
+    },
+    {
+     "q": "Merkezî yönetim bütçe kanun teklifini TBMM'ye kim sunar?",
+     "o": [
+      "Cumhurbaşkanı",
+      "TBMM Başkanı",
+      "Hazine ve Maliye Bakanı",
+      "Plan ve Bütçe Komisyonu",
+      "Sayıştay Başkanı"
+     ],
+     "a": 0,
+     "e": "Anayasanın 161. maddesine göre bütçe teklifini Cumhurbaşkanı sunar."
+    },
+    {
+     "q": "Aşağıdakilerden hangisi TBMM'nin görev ve yetkilerinden biri değildir?",
+     "o": [
+      "Kanun hükmünde kararname çıkarmak",
+      "Kanun koymak, değiştirmek ve kaldırmak",
+      "Bütçe kanununu kabul etmek",
+      "Savaş ilanına karar vermek",
+      "Genel ve özel af ilanına karar vermek"
+     ],
+     "a": 0,
+     "e": "KHK yürütmeye aitti ve 2017'de tamamen kaldırıldı; TBMM'nin görevi değildir."
+    },
+    {
+     "q": "Milletvekili seçilebilmek için gereken en küçük yaş kaçtır?",
+     "o": [
+      "18",
+      "21",
+      "25",
+      "30",
+      "40"
+     ],
+     "a": 0,
+     "e": "2017 değişikliğiyle milletvekili seçilme yaşı 18'e indirildi.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "yurutme",
+   "title": "Yürütme (Cumhurbaşkanı)",
+   "minutes": 5,
+   "summary": [
+    [
+     "Seçilme şartları",
+     "40 yaşını doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşı. Görev süresi 5 yıl; bir kişi kural olarak en fazla iki defa seçilebilir."
+    ],
+    [
+     "Seçim",
+     "Halk tarafından seçilir. Geçerli oyların salt çoğunluğunu alan seçilir; alınamazsa ilk iki aday arasında ikinci tur yapılır."
+    ],
+    [
+     "Yetkiler",
+     "Cumhurbaşkanı yardımcılarını ve bakanları atar ve görevden alır; kanunları 15 gün içinde yayımlar ya da geri gönderir; Cumhurbaşkanlığı kararnamesi çıkarır; olağanüstü hal ilan eder (en fazla 6 ay, TBMM onayı); Millî Güvenlik Kuruluna başkanlık eder."
+    ],
+    [
+     "Kararname sınırları",
+     "Temel haklar, kişi hakları ve siyasi haklar Cumhurbaşkanlığı kararnamesiyle düzenlenemez; kanunda açıkça düzenlenen konularda kararname çıkarılamaz."
+    ],
+    [
+     "Bağlı kurumlar",
+     "Devlet Denetleme Kurulu Cumhurbaşkanlığına bağlıdır; idarede inceleme, araştırma ve denetim yapar."
+    ]
+   ],
+   "mustKnow": [
+    "Cumhurbaşkanı adayı: 40 yaş + yükseköğrenim.",
+    "Kanunları 15 gün içinde yayımlar.",
+    "Olağanüstü hal en fazla 6 ay.",
+    "Siyasi haklar kararnameyle düzenlenemez."
+   ],
+   "haps": [
+    {
+     "f": "Cumhurbaşkanı adaylığı için yaş şartı?",
+     "b": "40.",
+     "hot": true
+    },
+    {
+     "f": "Cumhurbaşkanı kanunları kaç günde yayımlar?",
+     "b": "15 gün içinde (ya da geri gönderir).",
+     "hot": true
+    },
+    {
+     "f": "Devlet Denetleme Kurulu nereye bağlı?",
+     "b": "Cumhurbaşkanlığına."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Cumhurbaşkanı seçilebilmek için gereken en küçük yaş kaçtır?",
+     "o": [
+      "25",
+      "30",
+      "35",
+      "40",
+      "45"
+     ],
+     "a": 0,
+     "e": "Cumhurbaşkanı adayı 40 yaşını doldurmuş olmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Anayasaya göre bir kişi kural olarak en fazla kaç defa Cumhurbaşkanı seçilebilir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 0,
+     "e": "Kural olarak iki defa. İkinci döneminde TBMM seçimlerin yenilenmesine karar verirse bir kez daha aday olabilir."
+    },
+    {
+     "q": "Cumhurbaşkanı seçiminde ilk turda seçilmek için ne gerekir?",
+     "o": [
+      "Geçerli oyların salt çoğunluğu",
+      "Kullanılan oyların üçte ikisi",
+      "Geçerli oyların en fazlası",
+      "Seçmen sayısının yarısı",
+      "TBMM üye tamsayısının üçte ikisi"
+     ],
+     "a": 0,
+     "e": "İlk turda geçerli oyların salt çoğunluğunu alan aday seçilir."
+    },
+    {
+     "q": "Cumhurbaşkanı yardımcılarını ve bakanları kim atar?",
+     "o": [
+      "Cumhurbaşkanı",
+      "TBMM",
+      "TBMM Başkanı",
+      "Anayasa Mahkemesi",
+      "Halk"
+     ],
+     "a": 0,
+     "e": "Cumhurbaşkanı yardımcıları ve bakanlar Cumhurbaşkanınca atanır ve görevden alınır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Cumhurbaşkanlığı kararnamesiyle düzenlenemez?",
+     "o": [
+      "Siyasi haklar ve ödevler",
+      "Bakanlıkların kuruluşu",
+      "Üst kademe kamu yöneticilerinin atanma usulü",
+      "Cumhurbaşkanlığı teşkilatı",
+      "Yürütme yetkisine ilişkin konular"
+     ],
+     "a": 0,
+     "e": "Temel haklar, kişi hakları ve siyasi haklar kararnameyle düzenlenemez."
+    },
+    {
+     "q": "Cumhurbaşkanı, TBMM'nin kabul ettiği kanunları kaç gün içinde yayımlar?",
+     "o": [
+      "7",
+      "10",
+      "15",
+      "30",
+      "45"
+     ],
+     "a": 0,
+     "e": "15 gün içinde yayımlar ya da yeniden görüşülmek üzere TBMM'ye geri gönderir."
+    },
+    {
+     "q": "Devlet Denetleme Kurulu hangi makama bağlıdır?",
+     "o": [
+      "Cumhurbaşkanlığı",
+      "TBMM",
+      "Sayıştay",
+      "İçişleri Bakanlığı",
+      "Danıştay"
+     ],
+     "a": 0,
+     "e": "Devlet Denetleme Kurulu Cumhurbaşkanlığına bağlıdır."
+    },
+    {
+     "q": "2017 değişikliğinden sonra olağanüstü hal ilanına kim karar verir?",
+     "o": [
+      "Cumhurbaşkanı",
+      "TBMM Başkanı",
+      "Millî Güvenlik Kurulu",
+      "İçişleri Bakanı",
+      "Anayasa Mahkemesi"
+     ],
+     "a": 0,
+     "e": "Olağanüstü hali Cumhurbaşkanı ilan eder; karar aynı gün TBMM'nin onayına sunulur."
+    },
+    {
+     "q": "Olağanüstü hal bir defada en fazla kaç ay için ilan edilebilir?",
+     "o": [
+      "1",
+      "3",
+      "4",
+      "6",
+      "12"
+     ],
+     "a": 0,
+     "e": "Olağanüstü hal en fazla 6 ay için ilan edilir; TBMM her defasında 4 ayı geçmemek üzere uzatabilir.",
+     "l": 3
+    },
+    {
+     "q": "Millî Güvenlik Kurulunun başkanı kimdir?",
+     "o": [
+      "Cumhurbaşkanı",
+      "Genelkurmay Başkanı",
+      "Millî Savunma Bakanı",
+      "TBMM Başkanı",
+      "İçişleri Bakanı"
+     ],
+     "a": 0,
+     "e": "MGK'ye Cumhurbaşkanı başkanlık eder.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "yargi",
+   "title": "Yargı",
+   "minutes": 5,
+   "summary": [
+    [
+     "Yüksek mahkemeler",
+     "Anayasa Mahkemesi, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi. 2017'de Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi kaldırıldı."
+    ],
+    [
+     "Anayasa Mahkemesi",
+     "15 üye: 12'sini Cumhurbaşkanı, 3'ünü TBMM seçer. Görev süresi 12 yıl, ikinci kez seçilemez. Yüce Divan sıfatıyla Cumhurbaşkanı, yardımcıları, bakanlar, yüksek yargı üyeleri, Genelkurmay Başkanı gibi üst düzey görevlileri yargılar."
+    ],
+    [
+     "Danıştay ve Yargıtay",
+     "Danıştay idari yargının, Yargıtay adli yargının son inceleme merciidir. Uyuşmazlık Mahkemesi adli, idari yargı arasındaki görev ve hüküm uyuşmazlıklarını çözer."
+    ],
+    [
+     "HSK",
+     "Hâkimler ve Savcılar Kurulu 13 üyedir. Başkanı Adalet Bakanı, Adalet Bakan Yardımcısı doğal üyedir; 4 üyeyi Cumhurbaşkanı, 7 üyeyi TBMM seçer. Görev süresi 4 yıl."
+    ],
+    [
+     "Sayıştay",
+     "Merkezî yönetim bütçesi kapsamındaki idarelerin ve sosyal güvenlik kurumlarının gelir ve giderlerini TBMM adına denetler."
+    ]
+   ],
+   "mustKnow": [
+    "AYM 15 üye, 12 yıl.",
+    "HSK 13 üye, başkanı Adalet Bakanı.",
+    "Askerî yüksek mahkemeler 2017'de kaldırıldı.",
+    "Sayıştay TBMM adına denetler."
+   ],
+   "haps": [
+    {
+     "f": "Anayasa Mahkemesi kaç üyeli?",
+     "b": "15 (12'si Cumhurbaşkanı, 3'ü TBMM).",
+     "hot": true
+    },
+    {
+     "f": "HSK başkanı kim?",
+     "b": "Adalet Bakanı.",
+     "hot": true
+    },
+    {
+     "f": "İdari yargının en üst mahkemesi?",
+     "b": "Danıştay."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Anayasa Mahkemesi kaç üyeden oluşur?",
+     "o": [
+      "11",
+      "13",
+      "15",
+      "17",
+      "21"
+     ],
+     "a": 0,
+     "e": "Anayasa Mahkemesi 15 üyeden oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Anayasa Mahkemesi üyelerinin görev süresi kaç yıldır?",
+     "o": [
+      "4",
+      "7",
+      "9",
+      "12",
+      "15"
+     ],
+     "a": 0,
+     "e": "Üyeler 12 yıl için seçilir ve ikinci kez seçilemez."
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 2017 değişikliğinden sonra yüksek mahkemeler arasında yer almaz?",
+     "o": [
+      "Askerî Yargıtay",
+      "Anayasa Mahkemesi",
+      "Yargıtay",
+      "Danıştay",
+      "Uyuşmazlık Mahkemesi"
+     ],
+     "a": 0,
+     "e": "Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi 2017'de kaldırıldı."
+    },
+    {
+     "q": "Hâkimler ve Savcılar Kurulunun başkanı kimdir?",
+     "o": [
+      "Adalet Bakanı",
+      "Cumhurbaşkanı",
+      "Yargıtay Başkanı",
+      "Anayasa Mahkemesi Başkanı",
+      "TBMM Başkanı"
+     ],
+     "a": 0,
+     "e": "HSK'nin başkanı Adalet Bakanıdır."
+    },
+    {
+     "q": "Hâkimler ve Savcılar Kurulu kaç üyeden oluşur?",
+     "o": [
+      "7",
+      "11",
+      "13",
+      "15",
+      "22"
+     ],
+     "a": 0,
+     "e": "HSK 13 üyelidir: Adalet Bakanı, Bakan Yardımcısı, Cumhurbaşkanının seçtiği 4 ve TBMM'nin seçtiği 7 üye."
+    },
+    {
+     "q": "Adli ve idari yargı arasındaki görev uyuşmazlıklarını çözen mahkeme hangisidir?",
+     "o": [
+      "Uyuşmazlık Mahkemesi",
+      "Danıştay",
+      "Yargıtay",
+      "Anayasa Mahkemesi",
+      "Bölge İdare Mahkemesi"
+     ],
+     "a": 0,
+     "e": "Görev ve hüküm uyuşmazlıklarını Uyuşmazlık Mahkemesi çözer."
+    },
+    {
+     "q": "Anayasa Mahkemesi Yüce Divan sıfatıyla aşağıdakilerden hangisini yargılayamaz?",
+     "o": [
+      "Belediye başkanlarını",
+      "Cumhurbaşkanını",
+      "Bakanları",
+      "Yargıtay üyelerini",
+      "Genelkurmay Başkanını"
+     ],
+     "a": 0,
+     "e": "Belediye başkanları Yüce Divan'da yargılananlar arasında sayılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Kamu idarelerinin gelir ve giderlerini TBMM adına denetleyen kurum hangisidir?",
+     "o": [
+      "Sayıştay",
+      "Danıştay",
+      "Devlet Denetleme Kurulu",
+      "Kamu Denetçiliği Kurumu",
+      "Yargıtay"
+     ],
+     "a": 0,
+     "e": "Sayıştay TBMM adına mali denetim yapar."
+    },
+    {
+     "q": "İdari yargının en üst mahkemesi hangisidir?",
+     "o": [
+      "Danıştay",
+      "Yargıtay",
+      "Sayıştay",
+      "Anayasa Mahkemesi",
+      "Bölge Adliye Mahkemesi"
+     ],
+     "a": 0,
+     "e": "Danıştay idari yargının son inceleme merciidir.",
+     "l": 1
+    },
+    {
+     "q": "Anayasa Mahkemesi üyelerinden kaçını TBMM seçer?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "12",
+      "15"
+     ],
+     "a": 0,
+     "e": "15 üyeden 3'ünü TBMM, 12'sini Cumhurbaşkanı seçer."
+    }
+   ]
+  },
+  {
+   "id": "idare",
+   "title": "İdare (merkezî ve yerel yönetim)",
+   "minutes": 5,
+   "summary": [
+    [
+     "Merkezden yönetim",
+     "Başkent teşkilatı: Cumhurbaşkanlığı ve bakanlıklar. Taşra teşkilatı: iller ve ilçeler. Valiler Cumhurbaşkanı kararıyla atanır; il idaresi yetki genişliği esasına dayanır."
+    ],
+    [
+     "Yerinden yönetim",
+     "Yer bakımından (mahalli idareler): il özel idaresi, belediye, köy. Hizmet bakımından: üniversiteler, TRT gibi kamu kurumları. Mahalli idare seçimleri 5 yılda bir yapılır."
+    ],
+    [
+     "Organlar",
+     "Belediye: belediye meclisi (karar organı), encümen, başkan. İl özel idaresi: il genel meclisi, il encümeni, vali. Köy: köy derneği, ihtiyar meclisi, muhtar."
+    ],
+    [
+     "Denetim",
+     "Hiyerarşi: aynı idare içinde üstün asta denetimi. İdari vesayet: merkezî idarenin yerinden yönetim kuruluşları üzerindeki sınırlı denetimi."
+    ]
+   ],
+   "mustKnow": [
+    "Valilik merkezî idarenin taşra birimidir, mahalli idare değildir.",
+    "Belediyenin karar organı belediye meclisidir.",
+    "Hiyerarşi: aynı idare içinde; vesayet: farklı tüzel kişiler arasında.",
+    "Mahalli seçimler 5 yılda bir."
+   ],
+   "haps": [
+    {
+     "f": "Mahalli idareler hangileri?",
+     "b": "İl özel idaresi, belediye, köy.",
+     "hot": true
+    },
+    {
+     "f": "İdari vesayet nedir?",
+     "b": "Merkezî idarenin yerel yönetimler üzerindeki sınırlı denetimi.",
+     "hot": true
+    },
+    {
+     "f": "Köyün organları?",
+     "b": "Köy derneği, ihtiyar meclisi, muhtar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdakilerden hangisi mahalli idarelerden biri değildir?",
+     "o": [
+      "Valilik",
+      "Belediye",
+      "İl özel idaresi",
+      "Köy",
+      "Büyükşehir belediyesi"
+     ],
+     "a": 0,
+     "e": "Valilik merkezî idarenin taşra teşkilatıdır.",
+     "l": 1
+    },
+    {
+     "q": "Valiler nasıl atanır?",
+     "o": [
+      "Cumhurbaşkanı kararıyla",
+      "Halk tarafından seçilerek",
+      "İl genel meclisi tarafından",
+      "TBMM kararıyla",
+      "Belediye meclisi tarafından"
+     ],
+     "a": 0,
+     "e": "Valiler Cumhurbaşkanı kararıyla atanır."
+    },
+    {
+     "q": "Mahalli idare seçimleri kaç yılda bir yapılır?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "a": 0,
+     "e": "Mahalli idare seçimleri 5 yılda bir yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Merkezî idarenin mahalli idareler üzerindeki denetim yetkisine ne ad verilir?",
+     "o": [
+      "İdari vesayet",
+      "Hiyerarşi",
+      "Yargısal denetim",
+      "Meclis denetimi",
+      "Kamuoyu denetimi"
+     ],
+     "a": 0,
+     "e": "Farklı tüzel kişiler arasındaki sınırlı denetim idari vesayettir."
+    },
+    {
+     "q": "Aynı idare içinde üstün astı üzerindeki denetim yetkisine ne denir?",
+     "o": [
+      "Hiyerarşi",
+      "İdari vesayet",
+      "Yetki genişliği",
+      "Yerinden yönetim",
+      "Özerklik"
+     ],
+     "a": 0,
+     "e": "Aynı tüzel kişilik içindeki üst-ast denetimi hiyerarşidir."
+    },
+    {
+     "q": "Aşağıdakilerden hangisi hizmet yerinden yönetim kuruluşudur?",
+     "o": [
+      "Üniversiteler",
+      "Valilikler",
+      "Kaymakamlıklar",
+      "Bakanlıklar",
+      "Cumhurbaşkanlığı"
+     ],
+     "a": 0,
+     "e": "Üniversiteler belli bir hizmeti özerk biçimde yürüten hizmet yerinden yönetim kuruluşlarıdır."
+    },
+    {
+     "q": "Belediyenin karar organı hangisidir?",
+     "o": [
+      "Belediye meclisi",
+      "Belediye başkanı",
+      "Belediye encümeni",
+      "Vali",
+      "Muhtar"
+     ],
+     "a": 0,
+     "e": "Belediyenin karar organı belediye meclisidir; başkan yürütme organıdır."
+    },
+    {
+     "q": "Köyün organları hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Köy derneği, ihtiyar meclisi, muhtar",
+      "Köy meclisi, encümen, muhtar",
+      "Muhtar, kaymakam, köy derneği",
+      "İl genel meclisi, muhtar, encümen",
+      "Belediye meclisi, muhtar, ihtiyar meclisi"
+     ],
+     "a": 0,
+     "e": "Köy Kanunu'na göre köyün organları köy derneği, ihtiyar meclisi ve muhtardır."
+    },
+    {
+     "q": "İl özel idaresinin başı ve tüzel kişiliğinin temsilcisi kimdir?",
+     "o": [
+      "Vali",
+      "Kaymakam",
+      "İl genel meclisi başkanı",
+      "Belediye başkanı",
+      "İçişleri Bakanı"
+     ],
+     "a": 0,
+     "e": "İl özel idaresinin başı validir.",
+     "l": 3
+    },
+    {
+     "q": "Merkezî idarenin taşra teşkilatı hangi birimlerden oluşur?",
+     "o": [
+      "İl ve ilçe",
+      "Belediye ve köy",
+      "Bakanlık ve genel müdürlük",
+      "Bölge ve belde",
+      "İl özel idaresi ve belediye"
+     ],
+     "a": 0,
+     "e": "Anayasaya göre Türkiye merkezî idare bakımından illere, iller de ilçelere ayrılır."
+    }
+   ]
+  }
+ ]
 }
