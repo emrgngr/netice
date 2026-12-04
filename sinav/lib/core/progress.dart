@@ -164,6 +164,10 @@ class Progress extends ChangeNotifier {
   final Set<String> wordsKnown = {}; // kelime oyunlarında bilinen kelimeler
   int wordBest = 0; // hızlı kelime oyunu en yüksek puan
 
+  /// Açılış animasyonu: sinav | tarama | kapali; açılış sesi.
+  String splashStyle = 'sinav';
+  bool splashSound = true;
+
   /// Rastgele cihaz kimliği: yalnız yapay zekâ kotası için (kişisel bilgi değil).
   String deviceId = '';
 
@@ -334,6 +338,12 @@ class Progress extends ChangeNotifier {
       _changed();
     }
     return deviceId;
+  }
+
+  void setSplash({String? style, bool? sound}) {
+    if (style != null) splashStyle = style;
+    if (sound != null) splashSound = sound;
+    _changed();
   }
 
   void setAiPlan(String v) {
@@ -619,6 +629,8 @@ class Progress extends ChangeNotifier {
         'wordsKnown': wordsKnown.toList(),
         'wordBest': wordBest,
         'deviceId': deviceId,
+        'splash': splashStyle,
+        'splashSound': splashSound,
         'aiPlan': aiPlan,
         'exams': exams,
         'active': activeExam,
@@ -668,6 +680,8 @@ class Progress extends ChangeNotifier {
       ..addAll(strs(m['wordsKnown']));
     wordBest = (m['wordBest'] as num?)?.toInt() ?? 0;
     deviceId = '${m['deviceId'] ?? ''}';
+    splashStyle = '${m['splash'] ?? 'sinav'}';
+    splashSound = m['splashSound'] != false;
     aiPlan = '${m['aiPlan'] ?? ''}';
     exams = strs(m['exams']);
     activeExam = '${m['active'] ?? 'kpss_lisans'}';

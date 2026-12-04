@@ -38,6 +38,7 @@ import 'package:netice_sinav/ui/collection_screen.dart';
 import 'package:netice_sinav/ui/word_games_screen.dart';
 import 'package:netice_sinav/ui/share_card.dart';
 import 'package:netice_sinav/ui/ai_screens.dart';
+import 'package:netice_sinav/ui/splash_screen.dart';
 import 'package:netice_sinav/core/ai.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -54,6 +55,7 @@ Future<void> loadFonts() async {
     ('AtkinsonHyperlegible', ['AtkinsonHyperlegibleNext-Regular', 'AtkinsonHyperlegibleNext-Bold']),
     ('Lexend', ['Lexend-Regular', 'Lexend-Bold']),
     ('Andika', ['Andika-Regular', 'Andika-Bold']),
+    ('Anton', ['Anton-Regular']),
   ]) {
     final l = FontLoader(fam);
     for (final f in files) {
@@ -304,6 +306,24 @@ void main() {
       await shot(tester, app(p, night, const CollectionScreen()), pc, 'pc_44_hap_koleksiyonu_$m');
     }
     debugDisableShadows = true;
+  });
+
+  testWidgets('açılış', (tester) async {
+    await tester.runAsync(loadFonts);
+    const tel = Size(390, 844);
+    const pc = Size(1366, 820);
+    final p = demoProgress();
+    for (final style in ['sinav', 'tarama']) {
+      for (final night in [false, true]) {
+        final m = night ? 'gece' : 'gunduz';
+        for (final t in [0.10, 0.30, 0.50, 0.62, 0.70, 0.80, 0.97]) {
+          final k = (t * 100).round().toString().padLeft(2, '0');
+          await shot(tester, app(p, night, SplashScreen(style: style, night: night, freezeAt: t)), tel, 'acilis/${style}_tel_${m}_$k');
+        }
+        await shot(tester, app(p, night, SplashScreen(style: style, night: night, freezeAt: 0.97)), pc, 'acilis/${style}_pc_${m}_97');
+        await shot(tester, app(p, night, SplashScreen(style: style, night: night, freezeAt: 0.40)), pc, 'acilis/${style}_pc_${m}_40');
+      }
+    }
   });
 }
 

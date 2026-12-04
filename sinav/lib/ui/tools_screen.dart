@@ -8,6 +8,7 @@ import 'calendar_screen.dart';
 import 'collection_screen.dart';
 import 'quiz_screen.dart';
 import 'score_screen.dart';
+import 'splash_screen.dart';
 import 'scope.dart';
 import 'share_card.dart';
 import 'theme.dart';
@@ -172,6 +173,43 @@ class ReadingSettingsScreen extends StatelessWidget {
           IconButton(tooltip: tr('Dinle'), onPressed: () => Speaker.say('Netice, unprecedented, vulnerable', p.ttsRate), icon: Icon(Icons.volume_up_rounded, color: c.accInk)),
         ]),
         Text(tr('Kelime okunuşlarında kullanılır. Podcast hızını oynatıcıdan ayrıca seçebilirsin.'), style: TextStyle(color: c.sub, fontSize: 13)),
+        SectionTitle(tr('Açılış')),
+        for (final (id, name, text) in [
+          ('sinav', tr('SINAV'), tr('Cevap daireleri kodlanır, harfler büyük SINAV yazısına dönüşür')),
+          ('tarama', tr('Optik tarama'), tr('Optik form taranır, Netice logosuna dönüşür')),
+          ('kapali', tr('Kapalı'), tr('Uygulama doğrudan açılır')),
+        ])
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: SCard(
+              onTap: () => p.setSplash(style: id),
+              padding: const EdgeInsets.all(14),
+              child: Row(children: [
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(name, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5, color: c.ink)),
+                    const SizedBox(height: 2),
+                    Text(text, style: TextStyle(color: c.sub, fontSize: 13)),
+                  ]),
+                ),
+                if (id != 'kapali')
+                  IconButton(
+                    tooltip: tr('Önizle'),
+                    onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => SplashScreen(style: id))),
+                    icon: Icon(Icons.play_circle_outline_rounded, color: c.accInk),
+                  ),
+                Icon(p.splashStyle == id ? Icons.radio_button_checked_rounded : Icons.radio_button_off_rounded, color: p.splashStyle == id ? c.em : c.mute),
+              ]),
+            ),
+          ),
+        SwitchListTile(
+          contentPadding: EdgeInsets.zero,
+          value: p.splashSound,
+          activeThumbColor: Colors.white,
+          activeTrackColor: c.btn,
+          onChanged: (v) => p.setSplash(sound: v),
+          title: Text(tr('Açılış sesi'), style: TextStyle(color: c.ink, fontWeight: FontWeight.w700)),
+        ),
       ]),
     );
   }

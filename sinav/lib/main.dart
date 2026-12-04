@@ -8,6 +8,7 @@ import 'l10n/l10n.dart';
 import 'ui/onboarding_screen.dart';
 import 'ui/scope.dart';
 import 'ui/shell.dart';
+import 'ui/splash_screen.dart';
 import 'ui/theme.dart';
 
 Future<void> main() async {
@@ -55,14 +56,16 @@ class SinavApp extends StatelessWidget {
           ),
           home: !progress.loaded
               ? const _Loading()
-              : progress.onboarded
-                  ? const Shell()
-                  : const OnboardingScreen(),
+              : _withSplash(progress, progress.onboarded ? const Shell() : const OnboardingScreen()),
         ),
       ),
     );
   }
 }
+
+/// Açılış animasyonu uygulama her açıldığında bir kez oynar (kapatılabilir).
+Widget _withSplash(Progress p, Widget next) =>
+    SplashScreen.played || p.splashStyle == 'kapali' ? next : SplashScreen(next: next);
 
 class _Loading extends StatelessWidget {
   const _Loading();
