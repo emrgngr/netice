@@ -39,6 +39,9 @@ import 'package:netice_sinav/ui/word_games_screen.dart';
 import 'package:netice_sinav/ui/share_card.dart';
 import 'package:netice_sinav/ui/ai_screens.dart';
 import 'package:netice_sinav/ui/splash_screen.dart';
+import 'package:netice_sinav/ui/community_screens.dart';
+import 'package:netice_sinav/ui/guide_screens.dart';
+import 'package:netice_sinav/core/community.dart';
 import 'package:netice_sinav/core/ai.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -324,6 +327,86 @@ void main() {
         await shot(tester, app(p, night, SplashScreen(style: style, night: night, freezeAt: 0.40)), pc, 'acilis/${style}_pc_${m}_40');
       }
     }
+  });
+
+  testWidgets('topluluk', (tester) async {
+    debugDisableShadows = false;
+    await tester.runAsync(loadFonts);
+    const tel = Size(390, 844);
+    const pc = Size(1366, 820);
+    final names = ['Kartal', 'Elif.K', 'Mert 34', 'Zeynep', 'Ayaz', 'Deniz', 'Ece_06', 'Can', 'Nisa', 'Emir', 'Defne', 'Yusuf', 'Asel', 'Ömer', 'Duru'];
+    final ends = DateTime.now().add(const Duration(days: 2, hours: 5)).millisecondsSinceEpoch;
+    Community.client = MockClient((r) async {
+      final path = r.url.path;
+      Object body;
+      if (path == '/t/lig') {
+        body = {
+          'week': '2026-W49', 'ends': ends, 'tier': 2, 'up': 5, 'down': 5,
+          'players': [for (var i = 0; i < names.length; i++) {'nick': i == 6 ? 'Zeynep' : i == 3 ? 'Ece_06' : names[i], 'xp': i == 6 ? 1445 : 2400 - i * 130 - (i * i * 3), 'me': i == 6}],
+        };
+      } else if (path == '/t/deneme') {
+        body = {'week': '2026-W49', 'ends': ends, 'done': true, 'net': 41.25, 'rank': 128, 'percentile': 87, 'count': 1012, 'avg': 29.4, 'best': 57.5, 'total': 60, 'histogram': [8, 21, 64, 132, 210, 248, 180, 96, 41, 12]};
+      } else if (path == '/t/grup') {
+        body = {
+          'code': 'K7M2QX', 'name': '12-A KPSS Kursu', 'exam': 'kpss_lisans', 'task': 'Bu hafta Paragraf konusundan 200 soru ve Türkiye geneli deneme.', 'owner': true, 'mockAvg': 38.6, 'mockCount': 9,
+          'members': [
+            for (var i = 0; i < 6; i++)
+              {
+                'nick': names[i + 1], 'xp': 1900 - i * 210, 'net': i < 4 ? 44.0 - i * 3.5 : null, 'me': false,
+                if (i != 4) 'stats': {'minutes': 320 - i * 40, 'answered': 410 - i * 50, 'correct': 300 - i * 45, 'streak': 12 - i, 'weak': i.isEven ? ['Paragraf', 'Sayı problemleri'] : ['Coğrafi konum'], 'days': [40, 75, 60, 90, 30, 110, 55 - i * 5]},
+                if (i == 4) 'private': true,
+              },
+          ],
+        };
+      } else if (path == '/t/kurumlar') {
+        body = {'week': '2026-W49', 'ends': ends, 'groups': [
+          {'name': 'Ankara Kızılay Kurs Merkezi', 'members': 48, 'avg': 44.12},
+          {'name': '12-A KPSS Kursu', 'members': 9, 'avg': 38.6},
+          {'name': 'İzmir Bornova Etüt', 'members': 22, 'avg': 36.25},
+          {'name': 'Trabzon Gençlik Kursu', 'members': 15, 'avg': 33.8},
+          {'name': 'Konya Meram Dershanesi', 'members': 31, 'avg': 31.05},
+        ]};
+      } else if (path == '/t/yorum') {
+        body = {'q': 'x', 'comments': [
+          {'id': 1, 'nick': 'Elif.K', 'text': 'Önce "değildir" kelimesinin altını çizdim. Sonra her şıkkı Orhan Bey dönemine ait mi diye tek tek kontrol ettim; devşirme I. Murat dönemi.', 'likes': 24, 'liked': true, 'mine': false, 'created': 0},
+          {'id': 2, 'nick': 'Mert 34', 'text': 'Kısaca: Orhan Bey = ilk para, ilk medrese, ilk düzenli ordu. Devşirme ve Pençik I. Murat.', 'likes': 11, 'liked': false, 'mine': false, 'created': 0},
+          {'id': 3, 'nick': 'Zeynep', 'text': 'Ben bunu hap bilgi kartlarıyla ezberledim, deneme sınavlarında hep çıkıyor.', 'likes': 3, 'liked': false, 'mine': true, 'created': 0},
+        ]};
+      } else if (path == '/t/oda') {
+        body = {'room': 'genel', 'count': 27, 'everywhere': 140, 'people': [for (var i = 0; i < 12; i++) {'nick': names[i], 'left': 20 - i, 'me': i == 0}]};
+      } else {
+        body = {'ok': true};
+      }
+      return http.Response(jsonEncode(body), 200, headers: {'content-type': 'application/json; charset=utf-8'});
+    });
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      final p = demoProgress()..nickname = 'Zeynep';
+      p.groups.add(const CommunityGroup(code: 'K7M2QX', name: '12-A KPSS Kursu', exam: 'kpss_lisans', ownerKey: 'xxxxxxxxxxxxxxxxxxxxxxxx'));
+      p.prefs.addAll([
+        {'kurum': 'Adalet Bakanlığı · Zabıt Kâtibi', 'il': 'Ankara', 'kod': '2010101', 'not': 'Geçen dönem 84,1'},
+        {'kurum': 'Sağlık Bakanlığı · VHKİ', 'il': 'İzmir', 'kod': '', 'not': ''},
+        {'kurum': 'Milli Eğitim Bakanlığı · Memur', 'il': 'Ankara', 'kod': '', 'not': 'Nitelik 4001'},
+      ]);
+      await shot(tester, app(p, night, const CommunityScreen()), tel, 'tel_60_topluluk_$m');
+      await shot(tester, app(p, night, const LeagueScreen()), tel, 'tel_61_lig_$m');
+      p.markMock('${Community.isoWeek(DateTime.now())}:${p.activeExam}');
+      await shot(tester, app(p, night, const NationalMockScreen()), tel, 'tel_62_turkiye_geneli_$m');
+      await shot(tester, app(p, night, GroupScreen(group: p.groups.first)), tel, 'tel_63_ogretmen_panosu_$m', then: () async {
+        await tester.tap(find.text('Elif.K').first);
+        await tester.pump(const Duration(seconds: 1));
+      });
+      await shot(tester, app(p, night, const InstitutionsScreen()), tel, 'tel_64_kurum_ligi_$m');
+      await shot(tester, app(p, night, const CommentsScreen(q: 'q', title: 'Tartışma', hint: 'Bu soruyu nasıl çözdün?', questionText: 'Aşağıdakilerden hangisi Orhan Bey döneminde gerçekleşen gelişmelerden biri değildir?')), tel, 'tel_65_tartisma_$m');
+      await shot(tester, app(p, night, const PreferenceGuideScreen()), tel, 'tel_66_tercih_rehberi_$m');
+      await shot(tester, app(p, night, const ShortLessonsScreen()), tel, 'tel_67_kisa_anlatim_$m', then: () async {
+        await tester.pump(const Duration(seconds: 4));
+      });
+      await shot(tester, app(p, night, const LeagueScreen()), pc, 'pc_61_lig_$m');
+      await shot(tester, app(p, night, GroupScreen(group: p.groups.first)), pc, 'pc_63_ogretmen_panosu_$m');
+    }
+    Community.client = null;
+    debugDisableShadows = true;
   });
 }
 

@@ -15,6 +15,7 @@ import 'library_screen.dart';
 import 'promo_card.dart';
 import 'quiz_screen.dart';
 import 'calendar_screen.dart';
+import 'community_screens.dart';
 import 'collection_screen.dart';
 import 'score_screen.dart';
 import 'tools_screen.dart';
@@ -365,6 +366,9 @@ class _QuickGrid extends StatelessWidget {
       ),
       QuickTile(icon: Icons.center_focus_strong_outlined, label: tr('Odak\nmodu'), onTap: () => push(const FocusScreen())),
       QuickTile(icon: Icons.sports_kabaddi_outlined, label: tr('Düello'), onTap: () => push(const DuelScreen())),
+      QuickTile(icon: Icons.emoji_events_outlined, label: tr('Haftalık\nlig'), onTap: () => push(const LeagueScreen())),
+      QuickTile(icon: Icons.public_rounded, label: tr('Türkiye\ngeneli'), onTap: () => push(const NationalMockScreen())),
+      QuickTile(icon: Icons.diversity_3_rounded, label: tr('Topluluk'), onTap: () => push(const CommunityScreen())),
       QuickTile(icon: Icons.backpack_outlined, label: tr('Sınav\ngünü'), onTap: () => push(const ExamDayScreen())),
       QuickTile(icon: Icons.headphones_rounded, label: tr('Podcast'), onTap: () => push(const LibraryScreen())),
       QuickTile(icon: Icons.calculate_outlined, label: tr('Puan\nhesapla'), onTap: () => push(const ScoreScreen())),

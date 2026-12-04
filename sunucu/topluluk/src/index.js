@@ -216,7 +216,8 @@ export async function mockSubmit(env, device, body, now = Date.now()) {
   const net = Math.max(-total, Math.min(total, Number(body.net) || 0));
   const seconds = int(body.seconds, 0, 6 * 3600);
   const { key: week, ends } = weekOf(now);
-  if (body.week && body.week !== week) throw new ApiError("week_over");
+  // Saat dilimi farkı için bir gün pay: önceki/sonraki haftanın anahtarı da kabul edilir.
+  if (body.week && ![week, weekOf(now - 86400000).key, weekOf(now + 86400000).key].includes(body.week)) throw new ApiError("week_over");
   await env.DB
     .prepare("INSERT OR IGNORE INTO mock (week, exam, device, nick, net, total, seconds, created) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)")
     .bind(week, exam, device, nick, Math.round(net * 100) / 100, total, seconds, now)

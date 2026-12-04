@@ -2,6 +2,9 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../core/community.dart';
+import '../core/progress.dart';
+import 'community_screens.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -17,6 +20,57 @@ class FocusScreen extends StatefulWidget {
 }
 
 class _FocusScreenState extends State<FocusScreen> {
+  Widget _togetherCard(Progress p) {
+    final people = [for (final x in (roomData?['people'] as List?) ?? const []) x as Map];
+    final rooms = <(String, String)>[('genel-${p.activeExam}', tr('Herkes')), for (final g in p.groups) (g.code.toLowerCase(), g.name)];
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(color: Colors.white.withValues(alpha: .08), borderRadius: BorderRadius.circular(16)),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          const Icon(Icons.groups_2_outlined, color: Colors.white),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(
+              !together
+                  ? tr('Birlikte çalış')
+                  : roomData == null
+                      ? tr('Odaya bağlanılıyor...')
+                      : tr('Şu an {0} kişi seninle çalışıyor', [roomData!['count']]),
+              style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800),
+            ),
+          ),
+          Switch(value: together, activeThumbColor: Colors.white, activeTrackColor: const Color(0xFF059669), onChanged: _together),
+        ]),
+        if (together) ...[
+          if (rooms.length > 1)
+            Wrap(spacing: 6, children: [
+              for (final r in rooms)
+                ChoiceChip(
+                  label: Text(r.$2),
+                  selected: room == r.$1,
+                  showCheckmark: false,
+                  selectedColor: const Color(0xFF059669),
+                  backgroundColor: Colors.white.withValues(alpha: .1),
+                  side: BorderSide.none,
+                  labelStyle: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700),
+                  onSelected: (_) => _setRoom(r.$1),
+                ),
+            ]),
+          if (people.isNotEmpty) ...[
+            const SizedBox(height: 6),
+            Text(
+              people.take(8).map((x) => '${x['nick']}${x['me'] == true ? ' (${tr('sen')})' : ''}').join(' · ') + (people.length > 8 ? ' +${people.length - 8}' : ''),
+              style: TextStyle(color: Colors.white.withValues(alpha: .75), fontSize: 12.5),
+            ),
+          ],
+        ] else
+          Text(tr('Aç: odak modundaki diğer öğrencileri gör, sessiz kitaplık gibi.'), style: TextStyle(color: Colors.white.withValues(alpha: .65), fontSize: 12.5)),
+      ]),
+    );
+  }
+
   int minutes = 25;
   int left = 25 * 60;
   bool running = false;
@@ -24,18 +78,73 @@ class _FocusScreenState extends State<FocusScreen> {
   int creditedSeconds = 0;
   Timer? timer;
 
+  /// Birlikte çalış (çalışma odası): açıkken her dakika "çalışıyorum" sinyali gider.
+  bool together = false;
+  String room = '';
+  Map<String, dynamic>? roomData;
+  Timer? ping;
+
+  /// dispose sırasında bağlamdan okunamaz; önceden saklanır.
+  Progress? _progress;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _progress = ProgressScope.read(context);
+  }
+
   @override
   void dispose() {
     timer?.cancel();
+    ping?.cancel();
+    if (together && room.isNotEmpty && _progress != null) _leave(_progress!, room);
     _credit();
     super.dispose();
+  }
+
+  static void _leave(Progress p, String room) => Community.room(p, room, leave: true).then((_) {}, onError: (_) {});
+
+  Future<void> _ping() async {
+    if (!together || !mounted) return;
+    final p = ProgressScope.read(context);
+    try {
+      final d = await Community.room(p, room, minutes: (left / 60).ceil().clamp(1, 180));
+      if (mounted) setState(() => roomData = d);
+    } catch (_) {}
+  }
+
+  Future<void> _together(bool on) async {
+    final p = ProgressScope.read(context);
+    if (on && !await ensureNick(context)) return;
+    if (!mounted) return;
+    if (!on && room.isNotEmpty) _leave(p, room);
+    setState(() {
+      together = on;
+      roomData = null;
+      if (room.isEmpty) room = 'genel-${p.activeExam}';
+    });
+    ping?.cancel();
+    if (on) {
+      _ping();
+      ping = Timer.periodic(const Duration(seconds: 60), (_) => _ping());
+    }
+  }
+
+  void _setRoom(String r) {
+    final p = ProgressScope.read(context);
+    if (together && room.isNotEmpty && room != r) _leave(p, room);
+    setState(() {
+      room = r;
+      roomData = null;
+    });
+    _ping();
   }
 
   /// Çalışılan tam dakikaları kaydeder.
   void _credit() {
     final m = creditedSeconds ~/ 60;
     if (m > 0) {
-      ProgressScope.read(context).addFocus(m);
+      (_progress ?? ProgressScope.read(context)).addFocus(m);
       creditedSeconds -= m * 60;
     }
   }
@@ -130,6 +239,8 @@ class _FocusScreenState extends State<FocusScreen> {
                     label: Text(running ? tr('Duraklat') : (left == total ? tr('Başla') : tr('Sürdür'))),
                   ),
                 ),
+                const SizedBox(height: 12),
+                _togetherCard(p),
                 const SizedBox(height: 10),
                 Text(tr('İpucu: telefonu ters çevir, bildirimleri sustur. Süre seriye ve günlük çalışmana eklenir.'),
                     textAlign: TextAlign.center, style: TextStyle(color: Colors.white.withValues(alpha: .65), fontSize: 13)),
