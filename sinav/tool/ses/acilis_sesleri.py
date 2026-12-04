@@ -4,6 +4,7 @@ Animasyon 3,2 sn: beş harf dairesi 0,51 / 0,74 / 0,96 / 1,18 / 1,41 sn'de
 dolar, harfler 1,73–2,37 sn arasında SINAV yazısına dönüşür, onay anı 2,38 sn.
 
 Çeşitler (assets/sounds/acilis_<ad>.mp3):
+  birlesik   sinematik + enerjik (varsayılan)
   sinematik  tel tınısı (Karplus-Strong) + yükselen hava + sıcak akor ve alt vuruş
   piyano     yumuşak piyano arpeji + Cmaj9 akoru
   kristal    cam/celesta çanları + ışıltı + yumuşak pad
@@ -292,7 +293,28 @@ def enerjik():
     master(m.L, m.R, 'enerjik')
 
 
-ALL = {'sinematik': sinematik, 'piyano': piyano, 'kristal': kristal, 'enerjik': enerjik}
+def birlesik():
+    """Sinematik + Enerjik: tel ve synth notaları, harflerde hafif vuruş,
+    yükselen hava; onay anında davul + el çırpma + derin vuruş, sıcak akor ve çanlar."""
+    m = Mix()
+    notes = [64, 67, 69, 71, 76]
+    for i, (st, n) in enumerate(zip(FILLS, notes)):
+        m.add(st, pluck(midi(n + 12), 1.6, bright=0.55, seed=i), amp=0.26, pan=PANS[i])
+        m.add(st, synth_pluck(midi(n), 0.8, seed=i), amp=0.22, pan=-PANS[i] * 0.6)
+        m.add(st, kick(0.25), amp=0.10 + 0.02 * i)
+    m.add(MORPH[0] - 0.3, noise_riser(HIT - MORPH[0] + 0.3, 400, 8000), amp=0.08, pan=-0.2)
+    m.add(MORPH[0] - 0.25, noise_riser(HIT - MORPH[0] + 0.25, 400, 8000, seed=6), amp=0.08, pan=0.2)
+    m.add(HIT, kick(), amp=0.55)
+    m.add(HIT, clap(), amp=0.26)
+    m.add(HIT, sub_boom(), amp=0.40)
+    m.add(HIT, pad([midi(52), midi(59), midi(64), midi(67), midi(71), midi(76)], 2.0, 2800, 1100, a=0.01, r=1.3), amp=0.40)
+    m.add(HIT, synth_pluck(midi(88), 1.2, seed=7), amp=0.12, pan=0.3)
+    for k, n in enumerate([88, 91, 95, 100]):
+        m.add(HIT + 0.03 * k, fm_bell(midi(n), 2.0, index=1.5, ratio=2.0), amp=0.06, pan=PANS[k + 1] * 0.8)
+    master(m.L, m.R, 'birlesik')
+
+
+ALL = {'birlesik': birlesik, 'sinematik': sinematik, 'piyano': piyano, 'kristal': kristal, 'enerjik': enerjik}
 
 if __name__ == '__main__':
     for name in (sys.argv[1:] or ALL):

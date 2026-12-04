@@ -217,6 +217,7 @@ class ReadingSettingsScreen extends StatelessWidget {
         ),
         if (p.splashSound)
           for (final (id, name, text) in [
+            ('birlesik', tr('Sinematik + Enerjik'), tr('Tel ve synth notaları, davul, derin vuruş ve sıcak akor')),
             ('sinematik', tr('Sinematik'), tr('Tel tınısı, yükselen hava, sıcak akor ve derin vuruş')),
             ('piyano', tr('Piyano'), tr('Yumuşak piyano arpeji ve dolgun akor')),
             ('kristal', tr('Kristal'), tr('Cam çanlar ve ışıltı')),
