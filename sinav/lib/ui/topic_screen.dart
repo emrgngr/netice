@@ -1,0 +1,97 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../core/content.dart';
+import '../core/models.dart';
+import 'hap_screen.dart';
+import 'quiz_screen.dart';
+import 'scope.dart';
+import 'theme.dart';
+import 'widgets.dart';
+
+/// Konu özeti: kısa bölümler + "Sınavda çıkar" kutusu + hap bilgi ve test.
+class TopicScreen extends StatelessWidget {
+  final Topic topic;
+  const TopicScreen({super.key, required this.topic});
+
+  @override
+  Widget build(BuildContext context) {
+    final p = ProgressScope.of(context);
+    final c = context.c;
+    final s = Content.subjectOfTopic(topic.id);
+    final read = p.readTopics.contains(topic.id);
+    return Scaffold(
+      appBar: AppBar(title: Text(s?.name ?? 'Konu')),
+      body: PageBody(children: [
+        Text(topic.title, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: c.ink, height: 1.2)),
+        const SizedBox(height: 8),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          Pill('${topic.minutes} dk okuma', icon: Icons.schedule_rounded),
+          Pill('${topic.haps.length} hap bilgi', icon: Icons.medication_outlined, bg: c.emSoft, fg: c.em),
+          if (read) Pill('Okundu', icon: Icons.check_rounded, bg: c.emSoft, fg: c.em),
+        ]),
+        const SizedBox(height: 18),
+        for (final part in topic.summary) ...[
+          Text(part.heading, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: c.ink)),
+          const SizedBox(height: 6),
+          Text(part.body, style: TextStyle(fontSize: 15.5, height: 1.6, color: c.ink.withValues(alpha: .88))),
+          const SizedBox(height: 18),
+        ],
+        Container(
+          padding: const EdgeInsets.all(16),
+          decoration: BoxDecoration(
+            color: c.accSoft,
+            borderRadius: BorderRadius.circular(18),
+            border: Border(left: BorderSide(color: c.acc, width: 4)),
+          ),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Row(children: [
+              Icon(Icons.star_rounded, color: c.accInk, size: 20),
+              const SizedBox(width: 6),
+              Text('SINAVDA ÇIKAR', style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: 1, color: c.accInk, fontSize: 13)),
+            ]),
+            const SizedBox(height: 10),
+            for (final m in topic.mustKnow)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 6),
+                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Padding(padding: const EdgeInsets.only(top: 7), child: Container(width: 6, height: 6, decoration: BoxDecoration(color: c.acc, shape: BoxShape.circle))),
+                  const SizedBox(width: 10),
+                  Expanded(child: Text(m, style: TextStyle(fontSize: 15, height: 1.45, fontWeight: FontWeight.w600, color: c.ink))),
+                ]),
+              ),
+          ]),
+        ),
+        const SizedBox(height: 22),
+        if (!read)
+          FilledButton.icon(
+            onPressed: () => p.markTopicRead(topic.id),
+            icon: const Icon(Icons.check_rounded),
+            label: const Text('Okudum'),
+          ),
+        if (!read) const SizedBox(height: 10),
+        Row(children: [
+          Expanded(
+            child: OutlinedButton.icon(
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => HapScreen(title: topic.title, haps: topic.haps))),
+              icon: const Icon(Icons.medication_outlined),
+              label: const Text('Hap bilgiler'),
+            ),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: (read ? FilledButton.icon : OutlinedButton.icon)(
+              onPressed: () {
+                p.markTopicRead(topic.id);
+                Navigator.of(context).push(MaterialPageRoute(
+                  builder: (_) => QuizScreen(title: topic.title, examId: p.activeExam, questions: topic.questions, mode: QuizMode.practice),
+                ));
+              },
+              icon: const Icon(Icons.quiz_outlined),
+              label: Text('${topic.questions.length} soru çöz'),
+            ),
+          ),
+        ]),
+      ]),
+    );
+  }
+}
