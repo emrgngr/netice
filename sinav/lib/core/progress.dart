@@ -180,8 +180,8 @@ class Progress extends ChangeNotifier {
   String splashStyle = 'sinav';
   bool splashSound = true;
 
-  /// Açılış sesi çeşidi: birlesik, sinematik, piyano, kristal, enerjik, klasik.
-  String splashTune = 'birlesik';
+  /// Açılış sesi çeşidi: enerjik (varsayılan), sinematik, piyano, kristal, enerjik, klasik.
+  String splashTune = 'enerjik';
 
   /// Rastgele cihaz kimliği: yalnız yapay zekâ kotası için (kişisel bilgi değil).
   String deviceId = '';
@@ -704,7 +704,7 @@ class Progress extends ChangeNotifier {
         'mockWeeks': mockWeeks.toList(),
         'prefs': prefs,
         'splashSound': splashSound,
-        'splashTune': splashTune,
+        'splashTune3': splashTune,
         'aiPlan': aiPlan,
         'exams': exams,
         'active': activeExam,
@@ -767,7 +767,8 @@ class Progress extends ChangeNotifier {
         for (final x in (m['prefs'] as List?) ?? const []) {for (final e in (x as Map).entries) '${e.key}': '${e.value}'}
       ]);
     splashSound = m['splashSound'] != false;
-    splashTune = splashTunes.contains(m['splashTune']) ? m['splashTune'] as String : 'birlesik';
+    // Eski sürümlerin kaydettiği varsayılan okunmaz (anahtar değişti): herkes Enerjik ile başlar.
+    splashTune = splashTunes.contains(m['splashTune3']) ? m['splashTune3'] as String : 'enerjik';
     aiPlan = '${m['aiPlan'] ?? ''}';
     exams = strs(m['exams']);
     activeExam = '${m['active'] ?? 'kpss_lisans'}';
@@ -827,6 +828,6 @@ class Progress extends ChangeNotifier {
 }
 
 /// Açılış sesi çeşitleri (assets/sounds/acilis_ADI.mp3; klasik → acilis_sinav.mp3).
-const splashTunes = ['birlesik', 'sinematik', 'piyano', 'kristal', 'enerjik', 'klasik'];
+const splashTunes = ['enerjik', 'sinematik', 'piyano', 'kristal', 'klasik'];
 
 String splashTuneAsset(String tune) => 'sounds/acilis_${tune == 'klasik' ? 'sinav' : tune}.mp3';
