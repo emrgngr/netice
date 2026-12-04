@@ -5214,5 +5214,8 @@
 "{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.": "{1} of {0} sheets were read; {2} still cannot be read.",
 "Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin": "Student whose number differs by one digit · number was coded incorrectly, please check",
 "Derslere göre": "By subject",
-"Tüm dersler": "All subjects"
+"Tüm dersler": "All subjects",
+"Belge yapay zekâ için çok uzun. Belgeyi bölümlere ayırıp her bölümden ayrı sunum hazırlayın.": "The document is too long for AI. Split it into sections and make a presentation from each.",
+"Belgenin sayfa görselleri gönderilemedi. Biraz sonra yeniden deneyin.": "The document's page images couldn't be sent. Please try again in a moment.",
+"Yapay zekâ hizmeti şu an yanıt vermedi; sunum belgenin başlıklarından hazırlandı.": "The AI service didn't respond, so the presentation was made from the document's headings."
 }

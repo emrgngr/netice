@@ -89,6 +89,31 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
     super.dispose();
   }
 
+  /// İnternetsiz ("Başlıklardan") sunum: belgenin başlık ve maddeleri + bankadaki kontrol soruları.
+  List<DeckSlide> _offlineSlides(DeckOptions o) {
+    final content = slidesFromText(n.body, o: o);
+    // Kontrol soruları: bu belgeden bankaya eklenmiş sorular.
+    final qs = _noteQuestions.take(o.questions).toList();
+    if (qs.isNotEmpty) {
+      final at = content.isNotEmpty && content.last.kind == SlideKind.summary ? content.length - 1 : content.length;
+      content.insertAll(at, [
+        for (final q in qs)
+          DeckSlide(
+            kind: SlideKind.question,
+            title: tr('Kontrol sorusu'),
+            text: q.text,
+            choices: q.choices.take(5).toList(),
+            answer: q.correct.first,
+            explanation: q.solution,
+          ),
+      ]);
+    }
+    if (content.isEmpty) {
+      throw AiException(tr('Bu belgede sunuma dönüşecek yazı bulunamadı. Taranmış belgeler için "Yapay zekâyla" yolunu seçin.'));
+    }
+    return content;
+  }
+
   Future<void> _make() async {
     if (_busy) return;
     setState(() {
@@ -100,6 +125,7 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
       var title = n.displayTitle;
       var subtitle = [n.subject, n.grade, n.topic].where((s) => s.trim().isNotEmpty).join(' · ');
       List<DeckSlide> content;
+      String? fellBack;
       if (_ai) {
         final store = StoreScope.of(context);
         final tier = AiUsage.tierOf(store);
@@ -122,32 +148,25 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
           usage.giveConsent();
         }
         // Taranmış belgede notun sayfa görselleri de gider (generateAiDeck ekler).
-        final d = await generateAiDeck(n, o, usage: usage, tier: tier);
-        if (d.title.isNotEmpty) title = d.title;
-        if (d.subtitle.isNotEmpty) subtitle = d.subtitle;
-        content = d.slides;
-        if (content.isEmpty) throw AiException(d.problem.isNotEmpty ? d.problem : tr('Sunum hazırlanamadı. Biraz sonra yeniden deneyin.'));
+        try {
+          final d = await generateAiDeck(n, o, usage: usage, tier: tier);
+          if (d.title.isNotEmpty) title = d.title;
+          if (d.subtitle.isNotEmpty) subtitle = d.subtitle;
+          content = d.slides;
+          if (content.isEmpty) {
+            throw AiServiceException(d.problem.isNotEmpty ? d.problem : tr('Sunum hazırlanamadı. Biraz sonra yeniden deneyin.'));
+          }
+        } on AiServiceException catch (e) {
+          // Hizmet yanıt vermediyse ve belgede yazı varsa sunumu yine de başlıklardan hazırla.
+          try {
+            content = _offlineSlides(o);
+          } on AiException {
+            throw e;
+          }
+          fellBack = e.message;
+        }
       } else {
-        content = slidesFromText(n.body, o: o);
-        // Kontrol soruları: bu belgeden bankaya eklenmiş sorular.
-        final qs = _noteQuestions.take(o.questions).toList();
-        if (qs.isNotEmpty) {
-          final at = content.isNotEmpty && content.last.kind == SlideKind.summary ? content.length - 1 : content.length;
-          content.insertAll(at, [
-            for (final q in qs)
-              DeckSlide(
-                kind: SlideKind.question,
-                title: tr('Kontrol sorusu'),
-                text: q.text,
-                choices: q.choices.take(5).toList(),
-                answer: q.correct.first,
-                explanation: q.solution,
-              ),
-          ]);
-        }
-        if (content.isEmpty) {
-          throw AiException(tr('Bu belgede sunuma dönüşecek yazı bulunamadı. Taranmış belgeler için "Yapay zekâyla" yolunu seçin.'));
-        }
+        content = _offlineSlides(o);
       }
       if (!mounted) return;
       final store = StoreScope.of(context);
@@ -163,6 +182,14 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
         logoId: logo == DeckLogo.institution ? (_bank.defaultLogoId ?? _bank.logos.first.imageId) : null,
       );
       _bank.upsertDeck(d);
+      if (fellBack != null) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            duration: const Duration(seconds: 8),
+            content: Text('${tr('Yapay zekâ hizmeti şu an yanıt vermedi; sunum belgenin başlıklarından hazırlandı.')}\n$fellBack'),
+          ),
+        );
+      }
       await Navigator.of(context).pushReplacement(MaterialPageRoute(builder: (_) => DeckEditorScreen(deckId: d.id)));
     } on AiException catch (e) {
       if (mounted) setState(() => _error = e.message);

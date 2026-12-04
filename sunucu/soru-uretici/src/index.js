@@ -86,37 +86,48 @@ export default {
       readCount(kv, keys.ip),
       readCount(kv, keys.all),
     ]);
-    const ask = quotaCost(req, req.count);
-    if (usedDevice + ask > limits.device) {
+    const need = quotaCost(req, req.count);
+    if (usedDevice + need > limits.device) {
       return json({ error: "quota", message: "Monthly limit reached", used: usedDevice, limit: limits.device }, 429);
     }
-    if (usedIp + ask > limits.ip || usedAll + ask > limits.all) {
+    if (usedIp + need > limits.ip || usedAll + need > limits.all) {
       return fail("busy", "Daily limit reached, try again tomorrow", 429);
     }
 
     const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 2, timeout: 280_000 });
-    let response;
-    try {
-      // 20 soruya kadar uzun yanıt: akış (stream) ile alınır, zaman aşımı olmaz.
-      const m = {
-        extract: [EXTRACT_PROMPT, buildExtractContent, extractSchema, "low"],
-        slides: [SLIDES_PROMPT, buildSlidesContent, slidesSchema, "medium"],
-        generate: [SYSTEM_PROMPT, buildContent, outputSchema, "medium"],
-      }[req.mode];
-      const stream = client.beta.messages.stream({
+    const m = {
+      extract: [EXTRACT_PROMPT, buildExtractContent, extractSchema, "low"],
+      slides: [SLIDES_PROMPT, buildSlidesContent, slidesSchema, "medium"],
+      generate: [SYSTEM_PROMPT, buildContent, outputSchema, "medium"],
+    }[req.mode];
+    // 20 soruya kadar uzun yanıt: akış (stream) ile alınır, zaman aşımı olmaz.
+    const ask = (simple) => {
+      const params = {
         model: env.MODEL || "claude-opus-5-5",
         max_tokens: 32000,
         system: m[0],
         messages: [{ role: "user", content: m[1](req) }],
         output_config: {
-          effort: m[3],
+          effort: simple ? "low" : m[3],
           format: { type: "json_schema", schema: m[2]() },
         },
-        // Yanlışlıkla reddedilen isteklerde başka modelle yeniden dener.
-        betas: ["server-side-fallback-2026-07-01"],
-        fallbacks: "default",
-      });
-      response = await stream.finalMessage();
+      };
+      if (simple) return client.messages.stream(params).finalMessage();
+      // Yanlışlıkla reddedilen isteklerde başka modelle yeniden dener.
+      return client.beta.messages
+        .stream({ ...params, betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" })
+        .finalMessage();
+    };
+    let response;
+    try {
+      try {
+        response = await ask(false);
+      } catch (e) {
+        // Sunum: hizmet hatasında (hız sınırı dışında) bir kez sade istekle yeniden dener.
+        if (req.mode !== "slides" || e instanceof Anthropic.RateLimitError) throw e;
+        console.error("slides first try failed", e?.status, String(e?.message || e));
+        response = await ask(true);
+      }
     } catch (e) {
       if (e instanceof Anthropic.RateLimitError) return fail("busy", "Service is busy, try again shortly", 503);
       if (e instanceof Anthropic.BadRequestError) {

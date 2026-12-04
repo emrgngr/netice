@@ -674,10 +674,26 @@ Map<String, dynamic> deckRequestBody(BankNote note, DeckOptions o, {List<String>
         'grade': note.grade,
         'topic': note.topic,
         'outcome': note.outcome,
-        'text': note.body.length > 60000 ? note.body.substring(0, 60000) : note.body,
+        'text': clipForAi(note.body),
         'images': [for (final d in images) {'type': 'image/jpeg', 'data': d}],
       },
     };
+
+/// Sunucu ya da bağlantı kaynaklı hata: belgede yazı varsa sunum internetsiz
+/// "Başlıklardan" yoluyla yine hazırlanabilir.
+class AiServiceException extends AiException {
+  const AiServiceException(super.message);
+}
+
+/// Metni sunucu sınırına (60.000 karakter) kısaltır; iki parçalı bir karakteri
+/// (emoji vb.) ortadan bölmez, yoksa istek geçersiz olur.
+String clipForAi(String s, [int max = 60000]) {
+  if (s.length <= max) return s;
+  var cut = max;
+  final u = s.codeUnitAt(cut - 1);
+  if (u >= 0xD800 && u <= 0xDBFF) cut--;
+  return s.substring(0, cut);
+}
 
 class AiDeck {
   final String title;
@@ -729,11 +745,11 @@ Future<AiDeck> generateAiDeck(
         )
         .timeout(const Duration(seconds: 300));
   } on SocketException {
-    throw AiException(tr('İnternet bağlantısı yok. Yapay zekâyla sunum için internete bağlanın ya da "Başlıklardan" yolunu seçin.'));
+    throw AiServiceException(tr('İnternet bağlantısı yok. Yapay zekâyla sunum için internete bağlanın ya da "Başlıklardan" yolunu seçin.'));
   } on http.ClientException {
-    throw AiException(tr('İnternet bağlantısı yok. Yapay zekâyla sunum için internete bağlanın ya da "Başlıklardan" yolunu seçin.'));
+    throw AiServiceException(tr('İnternet bağlantısı yok. Yapay zekâyla sunum için internete bağlanın ya da "Başlıklardan" yolunu seçin.'));
   } catch (_) {
-    throw AiException(tr('Sunucu zamanında yanıt vermedi. Daha az slaytla yeniden deneyin.'));
+    throw AiServiceException(tr('Sunucu zamanında yanıt vermedi. Daha az slaytla yeniden deneyin.'));
   } finally {
     if (client == null) c.close();
   }
@@ -741,13 +757,12 @@ Future<AiDeck> generateAiDeck(
   try {
     j = jsonDecode(utf8.decode(r.bodyBytes)) as Map<String, dynamic>;
   } catch (_) {
-    throw AiException(tr('Sunucudan beklenmeyen yanıt geldi. Biraz sonra yeniden deneyin.'));
+    throw AiServiceException('${tr('Sunucudan beklenmeyen yanıt geldi. Biraz sonra yeniden deneyin.')} (HTTP ${r.statusCode})');
   }
   if (r.statusCode != 200) {
     final code = j['error'];
     if (code == 'quota') usage.syncServer((j['used'] as num?)?.toInt() ?? AiUsage.aiMonthlyLimit);
-    throw AiException(
-      switch (code) {
+    final msg = switch (code) {
         'quota' => tr('Bu ayki soru üretme hakkınız doldu. Gelecek ay yenilenir.'),
         'busy' => tr('Hizmet şu an çok yoğun. Biraz sonra yeniden deneyin.'),
         'too_short' => tr('Belge çok kısa. Sunum için biraz daha metin ya da sayfa gerekli.'),
@@ -756,10 +771,14 @@ Future<AiDeck> generateAiDeck(
         'not_configured' => tr('Soru üretme hizmeti henüz açılmadı. Yakında kullanılabilecek.'),
         // Sunucu henüz güncellenmediyse sunum modunu tanımaz.
         'bad_count' => tr('Sunum hizmeti henüz açılmadı. Şimdilik "Başlıklardan" yolunu kullanın.'),
-        _ => tr('Sunum hazırlanamadı. Biraz sonra yeniden deneyin.'),
-      },
-      quota: code == 'quota',
-    );
+        'too_long' => tr('Belge yapay zekâ için çok uzun. Belgeyi bölümlere ayırıp her bölümden ayrı sunum hazırlayın.'),
+        'bad_image' || 'too_many_images' => tr('Belgenin sayfa görselleri gönderilemedi. Biraz sonra yeniden deneyin.'),
+        _ => '${tr('Sunum hazırlanamadı. Biraz sonra yeniden deneyin.')} (${code ?? 'HTTP ${r.statusCode}'})',
+      };
+    // Kota ve içerik dışındaki hatalarda sunum internetsiz yoldan yine hazırlanabilir.
+    const userSide = {'quota', 'too_short', 'refused', 'too_long'};
+    if (userSide.contains(code)) throw AiException(msg, quota: code == 'quota');
+    throw AiServiceException(msg);
   }
   final d = parseDeckResponse(j);
   usage.record(d.cost, tier);
