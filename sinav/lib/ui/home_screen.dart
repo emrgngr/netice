@@ -11,6 +11,7 @@ import 'exam_day_screen.dart';
 import 'exam_picker.dart';
 import 'focus_screen.dart';
 import 'hap_screen.dart';
+import 'library_screen.dart';
 import 'promo_card.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
@@ -343,7 +344,7 @@ class _QuickGrid extends StatelessWidget {
       QuickTile(icon: Icons.center_focus_strong_outlined, label: 'Odak\nmodu', onTap: () => push(const FocusScreen())),
       QuickTile(icon: Icons.sports_kabaddi_outlined, label: 'Düello', onTap: () => push(const DuelScreen())),
       QuickTile(icon: Icons.backpack_outlined, label: 'Sınav\ngünü', onTap: () => push(const ExamDayScreen())),
-      QuickTile(icon: Icons.emoji_events_outlined, label: 'Rozetler', onTap: () => Shell.go(context, 4)),
+      QuickTile(icon: Icons.headphones_rounded, label: 'Podcast', onTap: () => push(const LibraryScreen())),
     ];
     return LayoutBuilder(builder: (context, box) {
       final cols = box.maxWidth > 560 ? 8 : 4;

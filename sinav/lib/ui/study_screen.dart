@@ -4,6 +4,7 @@ import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
 import 'exam_picker.dart';
+import 'library_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
@@ -24,6 +25,11 @@ class StudyScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Çalış'),
         actions: [
+          IconButton(
+            tooltip: 'Kütüphane ve podcast',
+            onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const LibraryScreen())),
+            icon: const Icon(Icons.headphones_rounded),
+          ),
           TextButton.icon(onPressed: () => ExamPicker.open(context), icon: const Icon(Icons.swap_horiz_rounded), label: Text(p.exam.name)),
           const SizedBox(width: 8),
         ],
@@ -36,6 +42,7 @@ class StudyScreen extends StatelessWidget {
               action: FilledButton(onPressed: () => ExamPicker.open(context), child: const Text('Başka sınav seç')),
             )
           : PageBody(children: [
+              const _PodcastBanner(),
               for (final s in subjects) ...[
                 SectionTitle(s.name),
                 for (final t in s.topics) ...[
@@ -84,6 +91,35 @@ class _TopicCard extends StatelessWidget {
         else
           Icon(Icons.chevron_right_rounded, color: c.mute),
       ]),
+    );
+  }
+}
+
+/// Kütüphane ve podcast girişi: notlarını ekle, kulaklıkla dinle.
+class _PodcastBanner extends StatelessWidget {
+  const _PodcastBanner();
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return Padding(
+      padding: const EdgeInsets.only(top: 4, bottom: 4),
+      child: SCard(
+        color: c.accSoft,
+        onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const LibraryScreen())),
+        child: Row(children: [
+          Icon(Icons.headphones_rounded, color: c.accInk, size: 30),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('Kütüphane ve podcast', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15.5)),
+              const SizedBox(height: 2),
+              Text('Notlarını ekle, özetini kulaklıkla dinle.', style: TextStyle(color: c.sub, fontSize: 13)),
+            ]),
+          ),
+          Icon(Icons.chevron_right_rounded, color: c.mute),
+        ]),
+      ),
     );
   }
 }

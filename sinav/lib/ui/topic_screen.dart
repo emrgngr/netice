@@ -5,6 +5,7 @@ import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/models.dart';
 import 'hap_screen.dart';
+import 'library_screen.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
@@ -22,7 +23,10 @@ class TopicScreen extends StatelessWidget {
     final s = Content.subjectOfTopic(topic.id);
     final read = p.readTopics.contains(topic.id);
     return Scaffold(
-      appBar: AppBar(title: Text(s?.name ?? 'Konu')),
+      appBar: AppBar(title: Text(s?.name ?? 'Konu'), actions: [
+        IconButton(tooltip: 'Podcast olarak dinle', onPressed: () => makePodcast(context, topic: topic), icon: const Icon(Icons.headphones_rounded)),
+        const SizedBox(width: 4),
+      ]),
       body: PageBody(children: [
         Text(topic.title, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: c.ink, height: 1.2)),
         const SizedBox(height: 8),
@@ -71,6 +75,12 @@ class TopicScreen extends StatelessWidget {
             label: const Text('Okudum'),
           ),
         if (!read) const SizedBox(height: 10),
+        OutlinedButton.icon(
+          onPressed: () => makePodcast(context, topic: topic),
+          icon: const Icon(Icons.headphones_rounded),
+          label: const Text('Podcast olarak dinle'),
+        ),
+        const SizedBox(height: 10),
         Row(children: [
           Expanded(
             child: OutlinedButton.icon(

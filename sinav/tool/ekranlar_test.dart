@@ -12,6 +12,11 @@ import 'package:netice_sinav/ads/ad_slot.dart';
 import 'package:netice_sinav/ads/ads.dart';
 import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/duel.dart';
+import 'package:netice_sinav/core/library.dart';
+import 'package:netice_sinav/core/podcast.dart';
+import 'package:netice_sinav/core/podcast_player.dart';
+import 'package:netice_sinav/ui/library_screen.dart';
+import 'package:netice_sinav/ui/podcast_screen.dart';
 import 'package:netice_sinav/core/progress.dart';
 import 'package:netice_sinav/ui/onboarding_screen.dart';
 import 'package:netice_sinav/ui/daily_pack_screen.dart';
@@ -149,9 +154,48 @@ void main() {
       }
       AdService.instance.debugSet([], {});
     }
+    // Kütüphane ve podcast.
+    PodcastPlayer.debugSilent = true;
+    final lib = Library.instance..debugNoSave = true;
+    lib.notes.clear();
+    lib.episodes.clear();
+    final note = lib.addNote('Anayasa hukuku: temel kavramlar', _demoNote, file: 'anayasa_notlari.pdf');
+    lib.addNote('YDS: Passive voice', 'The passive voice is used when the action is more important than the doer. It is formed with be and the past participle. '
+        'In academic texts the passive is very common because it sounds objective. Modal verbs can also be used in the passive form, such as can be done.');
+    final ep = PodcastBuilder.fromText(id: 'not:${note.id}:orta', title: note.title, text: note.body, source: 'not:${note.id}');
+    lib.saveEpisode(ep);
+    final ep2 = PodcastBuilder.fromTopic(topic);
+    lib.saveEpisode(ep2);
+    lib.setPosition(ep2.id, 3, 1);
+    lib.setPosition(ep.id, 2, 2);
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      final p = demoProgress();
+      await shot(tester, app(p, night, const LibraryScreen()), tel, 'tel_30_kutuphane_podcast_$m');
+      await shot(tester, app(p, night, PodcastScreen(episode: ep, autoplay: false)), tel, 'tel_31_podcast_oynatici_$m', then: () async {
+        await tester.pump(const Duration(milliseconds: 500));
+      });
+      await shot(tester, app(p, night, PodcastScreen(episode: ep2, autoplay: false)), pc, 'pc_31_podcast_oynatici_$m', then: () async {
+        await tester.pump(const Duration(milliseconds: 500));
+      });
+    }
     // Düello kodu örneği konsola
     // ignore: avoid_print
     print(Duel.create('kpss_lisans').withResult(8, 312).code);
     debugDisableShadows = true;
   });
 }
+
+const _demoNote = '''
+Anayasa Kavramı
+Anayasa, devletin temel yapısını, organlarını ve bu organlar arasındaki ilişkileri düzenleyen en üst hukuk normudur. Bir ülkede kanunlar anayasaya aykırı olamaz. Anayasaya uygunluk denetimini Türkiye'de Anayasa Mahkemesi yapar.
+
+Türk Anayasa Tarihi
+İlk anayasamız 1876 Kanun-i Esasi'dir ve Birinci Meşrutiyet ile ilan edilmiştir. 1921 Teşkilat-ı Esasiye, olağanüstü dönemde hazırlanan kısa bir anayasadır ve egemenliğin kayıtsız şartsız millete ait olduğunu belirtir. 1924 Anayasası Cumhuriyet döneminin ilk anayasasıdır. 1961 Anayasası ile Anayasa Mahkemesi kurulmuştur. Bugün yürürlükte olan anayasa 1982 Anayasası'dır.
+
+Temel Hak ve Özgürlükler
+Temel haklar kişinin doğuştan sahip olduğu, devredilemez haklardır. Bu haklar ancak kanunla ve anayasada belirtilen sebeplerle sınırlanabilir. Sınırlama hakkın özüne dokunamaz; buna öz güvencesi denir. Olağanüstü hallerde bile yaşam hakkı, din ve vicdan özgürlüğü gibi çekirdek haklara dokunulamaz.
+
+Yasama
+Yasama yetkisi Türk milleti adına Türkiye Büyük Millet Meclisine aittir ve bu yetki devredilemez. Meclis 600 milletvekilinden oluşur. Milletvekili seçilme yaşı 18'dir. Seçimler beş yılda bir yapılır.
+''';

@@ -1,0 +1,321 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:share_plus/share_plus.dart';
+
+import '../core/library.dart';
+import '../core/podcast.dart';
+import '../core/podcast_player.dart';
+import 'theme.dart';
+import 'widgets.dart';
+
+/// Podcast oynatıcı ekranı: o an okunan cümle büyük yazılır, bölüm listesiyle
+/// istenen yere atlanır. Ekran kapatılabilir; kulaklık düğmeleri çalışır.
+class PodcastScreen extends StatefulWidget {
+  final PodcastEpisode episode;
+  final bool restart;
+  final bool autoplay;
+  const PodcastScreen({super.key, required this.episode, this.restart = false, this.autoplay = true});
+
+  @override
+  State<PodcastScreen> createState() => _PodcastScreenState();
+}
+
+class _PodcastScreenState extends State<PodcastScreen> {
+  PodcastPlayer? player;
+
+  @override
+  void initState() {
+    super.initState();
+    PodcastPlayer.get().then((p) async {
+      if (!mounted) return;
+      setState(() => player = p);
+      await p.open(widget.episode, restart: widget.restart, autoplay: widget.autoplay);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final p = player;
+    if (p == null) return Scaffold(appBar: AppBar(), body: const Center(child: CircularProgressIndicator()));
+    return ValueListenableBuilder<int>(
+      valueListenable: p.revision,
+      builder: (context, _, _) => _body(context, p),
+    );
+  }
+
+  Widget _body(BuildContext context, PodcastPlayer p) {
+    final c = context.c;
+    final e = p.episode ?? widget.episode;
+    final ch = p.episode == null ? 0 : p.chapter;
+    final ln = p.episode == null ? 0 : p.line;
+    final line = e.chapters[ch].lines[ln];
+    final total = e.estimate.inSeconds.clamp(1, 1 << 30);
+    final at = e.elapsed(ch, ln).inSeconds;
+    final lib = Library.instance;
+    final wide = MediaQuery.sizeOf(context).width >= 900;
+
+    final playerCard = SCard(
+      gradient: heroGradient(c),
+      radius: 28,
+      padding: const EdgeInsets.fromLTRB(20, 20, 20, 14),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Row(children: [
+          Pill('${ch + 1}/${e.chapters.length} · ${trUpper(e.chapters[ch].title)}',
+              bg: Colors.white.withValues(alpha: .14), fg: Colors.white),
+          const Spacer(),
+          Icon(Icons.headphones_rounded, color: Colors.white.withValues(alpha: .7), size: 20),
+        ]),
+        const SizedBox(height: 18),
+        SizedBox(
+          height: 150,
+          child: Center(
+            child: AnimatedSwitcher(
+              duration: const Duration(milliseconds: 300),
+              child: Text(
+                line.text,
+                key: ValueKey('$ch/$ln'),
+                textAlign: TextAlign.center,
+                maxLines: 6,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                  color: line.second && lib.twoVoices ? const Color(0xFFFBCFE8) : Colors.white,
+                  fontSize: 19,
+                  height: 1.4,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+            ),
+          ),
+        ),
+        const SizedBox(height: 14),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(4),
+          child: LinearProgressIndicator(
+            value: at / total,
+            minHeight: 6,
+            backgroundColor: Colors.white.withValues(alpha: .16),
+            valueColor: AlwaysStoppedAnimation(c.acc2),
+          ),
+        ),
+        const SizedBox(height: 6),
+        Row(children: [
+          Text(fmtDuration(at), style: TextStyle(color: Colors.white.withValues(alpha: .75), fontSize: 12.5)),
+          const Spacer(),
+          Text('-${fmtDuration((total - at).clamp(0, total))}', style: TextStyle(color: Colors.white.withValues(alpha: .75), fontSize: 12.5)),
+        ]),
+        const SizedBox(height: 6),
+        Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
+          _RoundBtn(Icons.skip_previous_rounded, 'Önceki bölüm', p.skipToPrevious),
+          _RoundBtn(Icons.fast_rewind_rounded, 'Geri', () => p.step(-2)),
+          _PlayBtn(playing: p.playing, onTap: () => p.playing ? p.pause() : p.play()),
+          _RoundBtn(Icons.fast_forward_rounded, 'İleri', () => p.step(2)),
+          _RoundBtn(Icons.skip_next_rounded, 'Sonraki bölüm', p.skipToNext),
+        ]),
+      ]),
+    );
+
+    final options = Wrap(spacing: 8, runSpacing: 8, children: [
+      _Chip(
+        icon: Icons.speed_rounded,
+        label: '${_speedText(lib.speed)}x',
+        onTap: () async {
+          final v = await _pick<double>(context, 'Dinleme hızı', {for (final s in const [.75, 1.0, 1.25, 1.5, 1.75, 2.0]) s: '${_speedText(s)}x'}, lib.speed);
+          if (v != null) p.setSpeed(v);
+        },
+      ),
+      _Chip(
+        icon: Icons.bedtime_outlined,
+        label: p.sleepAtChapterEnd
+            ? 'Bölüm sonunda'
+            : p.sleepAt == null
+                ? 'Uyku zamanlayıcı'
+                : '${p.sleepAt!.difference(DateTime.now()).inMinutes + 1} dk sonra',
+        onTap: () async {
+          final v = await _pick<int>(context, 'Uyku zamanlayıcı', const {0: 'Kapalı', -1: 'Bu bölüm bitince', 10: '10 dakika', 15: '15 dakika', 30: '30 dakika', 45: '45 dakika', 60: '1 saat'}, null);
+          if (v == null) return;
+          if (v == 0) {
+            p.cancelSleep();
+          } else if (v < 0) {
+            p.sleepIn(null, chapterEnd: true);
+          } else {
+            p.sleepIn(Duration(minutes: v));
+          }
+        },
+      ),
+      _Chip(
+        icon: lib.twoVoices ? Icons.record_voice_over_rounded : Icons.person_outline_rounded,
+        label: lib.twoVoices ? 'İki sesli' : 'Tek ses',
+        onTap: () {
+          lib.setTwoVoices(!lib.twoVoices);
+          setState(() {});
+        },
+      ),
+      _Chip(
+        icon: Icons.ios_share_rounded,
+        label: 'Metni paylaş',
+        onTap: () => SharePlus.instance.share(ShareParams(text: e.transcript, subject: e.title)),
+      ),
+    ]);
+
+    final chapters = Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      const SectionTitle('Bölümler'),
+      for (var i = 0; i < e.chapters.length; i++)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 6),
+          child: SCard(
+            color: i == ch ? c.emSoft : null,
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 11),
+            onTap: () => p.goToChapter(i),
+            child: Row(children: [
+              SizedBox(
+                width: 26,
+                child: i == ch && p.playing
+                    ? Icon(Icons.graphic_eq_rounded, color: c.em, size: 20)
+                    : Text('${i + 1}', style: TextStyle(color: c.mute, fontWeight: FontWeight.w800)),
+              ),
+              const SizedBox(width: 8),
+              Expanded(child: Text(e.chapters[i].title, style: TextStyle(color: c.ink, fontWeight: i == ch ? FontWeight.w800 : FontWeight.w600))),
+              Text(fmtDuration((e.elapsed(i + 1 < e.chapters.length ? i + 1 : i, i + 1 < e.chapters.length ? 0 : e.chapters[i].lines.length) - e.elapsed(i, 0)).inSeconds),
+                  style: TextStyle(color: c.mute, fontSize: 12.5)),
+            ]),
+          ),
+        ),
+    ]);
+
+    final tip = Text(
+      'Ekranı kapatabilir, başka uygulamaya geçebilirsin; dinleme sürer. Kulaklıktaki düğmeyle durdurup devam ettirebilirsin. '
+      'Kaldığın yer kaydedilir.',
+      textAlign: TextAlign.center,
+      style: TextStyle(color: c.mute, fontSize: 12.5, height: 1.4),
+    );
+
+    return Scaffold(
+      appBar: AppBar(title: Text(e.title, maxLines: 1, overflow: TextOverflow.ellipsis)),
+      body: wide
+          ? Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 1100),
+                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Expanded(
+                    flex: 6,
+                    child: ListView(padding: const EdgeInsets.all(24), children: [
+                      if (p.problem != null) _Problem(p.problem!),
+                      playerCard,
+                      const SizedBox(height: 16),
+                      options,
+                      const SizedBox(height: 16),
+                      tip,
+                    ]),
+                  ),
+                  Expanded(flex: 4, child: ListView(padding: const EdgeInsets.fromLTRB(0, 12, 24, 24), children: [chapters])),
+                ]),
+              ),
+            )
+          : PageBody(max: 620, children: [
+              if (p.problem != null) _Problem(p.problem!),
+              playerCard,
+              const SizedBox(height: 14),
+              options,
+              chapters,
+              const SizedBox(height: 8),
+              tip,
+            ]),
+    );
+  }
+
+  static String _speedText(double s) => s == s.roundToDouble() ? s.toStringAsFixed(0) : s.toString().replaceAll('.', ',');
+
+  Future<T?> _pick<T>(BuildContext context, String title, Map<T, String> items, T? selected) => showDialog<T>(
+        context: context,
+        builder: (ctx) => SimpleDialog(
+          title: Text(title),
+          children: [
+            for (final e in items.entries)
+              SimpleDialogOption(
+                onPressed: () => Navigator.pop(ctx, e.key),
+                child: Text('${e.value}${e.key == selected ? '  ✓' : ''}', style: const TextStyle(fontSize: 16)),
+              ),
+          ],
+        ),
+      );
+}
+
+class _Problem extends StatelessWidget {
+  final String text;
+  const _Problem(this.text);
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: SCard(
+        color: c.accSoft,
+        child: Row(children: [
+          Icon(Icons.info_outline_rounded, color: c.accInk),
+          const SizedBox(width: 10),
+          Expanded(child: Text(text, style: TextStyle(color: c.ink, height: 1.4))),
+        ]),
+      ),
+    );
+  }
+}
+
+class _RoundBtn extends StatelessWidget {
+  final IconData icon;
+  final String tip;
+  final VoidCallback onTap;
+  const _RoundBtn(this.icon, this.tip, this.onTap);
+
+  @override
+  Widget build(BuildContext context) => IconButton(
+        tooltip: tip,
+        onPressed: onTap,
+        iconSize: 30,
+        color: Colors.white,
+        icon: Icon(icon),
+      );
+}
+
+class _PlayBtn extends StatelessWidget {
+  final bool playing;
+  final VoidCallback onTap;
+  const _PlayBtn({required this.playing, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return Material(
+      color: c.btn,
+      shape: const CircleBorder(),
+      elevation: 3,
+      child: InkWell(
+        customBorder: const CircleBorder(),
+        onTap: onTap,
+        child: SizedBox.square(
+          dimension: 68,
+          child: Icon(playing ? Icons.pause_rounded : Icons.play_arrow_rounded, color: Colors.white, size: 40),
+        ),
+      ),
+    );
+  }
+}
+
+class _Chip extends StatelessWidget {
+  final IconData icon;
+  final String label;
+  final VoidCallback onTap;
+  const _Chip({required this.icon, required this.label, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return ActionChip(
+      avatar: Icon(icon, size: 18, color: c.accInk),
+      label: Text(label, style: TextStyle(color: c.ink, fontWeight: FontWeight.w700)),
+      backgroundColor: c.card,
+      side: BorderSide(color: c.line),
+      shape: const StadiumBorder(),
+      onPressed: onTap,
+    );
+  }
+}

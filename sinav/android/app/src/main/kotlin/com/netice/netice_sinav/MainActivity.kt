@@ -1,5 +1,7 @@
 package com.netice.netice_sinav
 
-import io.flutter.embedding.android.FlutterActivity
+import com.ryanheise.audioservice.AudioServiceActivity
 
-class MainActivity : FlutterActivity()
+// Podcast'in arka planda, kilit ekranında ve kulaklık düğmeleriyle
+// çalışması için (audio_service).
+class MainActivity : AudioServiceActivity()
