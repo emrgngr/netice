@@ -98,7 +98,8 @@ jobs:
           sleep 20
 
       # Maliyet (2026-12-04): Claude API'ye gerçek istek yalnız sunucu kodu ya da model
-      # ayarı değiştiğinde ya da elle "gerçek deneme" seçilince yapılır.
+      # ayarı ya da bu iş akışı değiştiğinde veya elle "gerçek deneme" seçilince yapılır.
+      # (İş sunucu/soru-uretici klasöründe çalışır; yollar ":/" ile depo kökünden verilir.)
       - name: Gerçek deneme gerekli mi?
         id: deneme
         if: steps.hazir.outputs.tamam == '1' && env.ADRES != ''
