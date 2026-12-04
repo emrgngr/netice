@@ -274,7 +274,8 @@
       "Türk vatandaşı olmak",
       "Ayırt etme gücüne sahip olmak",
       "Ergin olmak",
-      "Kısıtlı olmamak"
+      "Kısıtlı olmamak",
+      "Ayırt etme gücünü sürekli kaybetmemiş olmak"
      ],
      "a": 0,
      "e": "Fiil ehliyeti için vatandaşlık şartı yoktur."
@@ -285,7 +286,8 @@
       "Askerlik hizmetine başlamak",
       "18 yaşını doldurmak",
       "Evlenmek",
-      "15 yaşını doldurmuş küçüğün mahkeme kararıyla ergin kılınması"
+      "15 yaşını doldurmuş küçüğün mahkeme kararıyla ergin kılınması",
+      "Mahkemenin kazai rüşt kararı"
      ],
      "a": 0,
      "e": "Erginlik yaşla, evlenmeyle ya da mahkeme kararıyla kazanılır; askerlik erginlik sebebi değildir."
@@ -769,7 +771,8 @@
       "1",
       "2",
       "3",
-      "4"
+      "4",
+      "5"
      ],
      "a": 0,
      "e": "Kural olarak iki defa. İkinci döneminde TBMM seçimlerin yenilenmesine karar verirse bir kez daha aday olabilir."
