@@ -137,6 +137,29 @@ void main() {
       await shot(tester, app(p, night, const Shell()), pc, 'pc_02_konu_$m', then: () async {
         await tester.tap(find.text(tr('Çalış')).last);
       });
+      // Bilgisayar ekranları (masaüstü tanıtım videoları için).
+      await shot(tester, app(demoProgress(fresh: true), night, const OnboardingScreen()), pc, 'pc_00_ilk_acilis_$m');
+      await shot(tester, app(p, night, TopicScreen(topic: topic)), pc, 'pc_03_konu_ozeti_$m');
+      await shot(tester, app(p, night, HapScreen(title: topic.title, haps: topic.haps)), pc, 'pc_04_hap_bilgi_$m');
+      await shot(tester, app(p, night, QuizScreen(title: topic.title, examId: 'kpss_lisans', questions: topic.questions, mode: QuizMode.practice)), pc,
+          'pc_05_soru_$m', then: () async {
+        await tester.tap(find.text('Bursa\'nın başkent yapılması').first);
+      });
+      await shot(tester, app(p, night, ResultScreen(result: last, questions: Content.questionsOf('kpss_lisans').take(18).toList(), answers: List.generate(18, (i) => i % 5 == 0 ? null : (i % 3)))), pc,
+          'pc_06_sonuc_$m');
+      await shot(tester, app(p, night, const Shell()), pc, 'pc_07_deneme_$m', then: () async {
+        await tester.tap(find.text(tr('Deneme')).last);
+      });
+      await shot(tester, app(p, night, const Shell()), pc, 'pc_08_defter_$m', then: () async {
+        await tester.tap(find.text(tr('Defter')).last);
+      });
+      await shot(tester, app(p, night, const Shell()), pc, 'pc_09_profil_rozetler_$m', then: () async {
+        await tester.tap(find.text(tr('Profil')).last);
+      });
+      await shot(tester, app(p, night, const DailyPackScreen()), pc, 'pc_10_gunluk_paket_$m');
+      await shot(tester, app(p, night, const DuelScreen()), pc, 'pc_11_duello_$m');
+      await shot(tester, app(p, night, const ExamDayScreen()), pc, 'pc_12_sinav_gunu_$m');
+      await shot(tester, app(p, night, const FocusScreen()), pc, 'pc_13_odak_$m');
     }
     // Yeni reklam türleri: tam ekran ve sponsorlu hap kartı (örnek görsellerle).
     final dir = Directory('build/demo_reklam').absolute.path;
@@ -187,6 +210,7 @@ void main() {
       await shot(tester, app(p, night, PodcastScreen(episode: ep, autoplay: false)), tel, 'tel_31_podcast_oynatici_$m', then: () async {
         await tester.pump(const Duration(milliseconds: 500));
       });
+      await shot(tester, app(p, night, const LibraryScreen()), pc, 'pc_30_kutuphane_podcast_$m');
       await shot(tester, app(p, night, PodcastScreen(episode: ep2, autoplay: false)), pc, 'pc_31_podcast_oynatici_$m', then: () async {
         await tester.pump(const Duration(milliseconds: 500));
       });
