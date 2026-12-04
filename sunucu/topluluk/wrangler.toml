@@ -1,0 +1,18 @@
+# Netice Sınav topluluk sunucusu (Cloudflare Worker + Durable Object SQLite).
+# Yayın: .github/workflows/topluluk-sunucusu.yml. Ayrı veritabanı izni gerekmez.
+name = "netice-topluluk"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Bir cihazın ve bir IP adresinin günde yapabileceği en fazla yazma (yorum, lig, oda...).
+DEVICE_DAILY_WRITES = "400"
+IP_DAILY_WRITES = "3000"
+
+[[durable_objects.bindings]]
+name = "TOPLULUK"
+class_name = "Topluluk"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Topluluk"]

@@ -1,0 +1,13 @@
+{
+  "name": "netice-topluluk",
+  "private": true,
+  "type": "module",
+  "description": "Netice Sınav topluluk sunucusu (Cloudflare Worker + Durable Object SQLite): lig, Türkiye geneli deneme, çalışma odası, gruplar, tartışma. Hesap yok.",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "test": "node --no-warnings --test test/*.test.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.167.0"
+  }
+}
