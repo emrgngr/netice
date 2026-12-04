@@ -61,6 +61,23 @@ def arrange(qid, o, a, fixed):
     return o2, o2.index(right)
 
 
+def _mentions(text, opt):
+    text, opt = text.replace('−', '-'), opt.replace('−', '-')
+    return re.search(r'(?<![\d,.])' + re.escape(opt.strip()) + r'(?![\d,])', text) is not None
+
+
+def warn_numeric(qid, q):
+    """Sayısal şıklarda açıklama başka bir şıkkı cevap gibi anıyor, doğru şıkkı hiç anmıyorsa durdurur
+    (yanlış 'a' değerini yakalamak için)."""
+    o, a, e = q['o'], q['a'], q.get('e', '')
+    if not all(re.match(r'^[-−]?[0-9][0-9.,/]*$', x.strip()) for x in o):
+        return
+    if not (0 <= a < len(o)):
+        return
+    if not _mentions(e, o[a]) and any(_mentions(e, x) for i, x in enumerate(o) if i != a):
+        fail('%s: açıklama doğru şıkkı (%s) anmıyor; cevap (a) yanlış olabilir' % (qid, o[a]))
+
+
 def fail(msg):
     print('HATA:', msg)
     sys.exit(1)
@@ -117,6 +134,7 @@ def main():
                 if qid in ids:
                     fail('tekrar eden kimlik ' + qid)
                 ids.add(qid)
+                warn_numeric(qid, q)
                 o, ans = arrange(qid, q['o'], q['a'], bool(q.get('id')) or q.get('sabit'))
                 if len(o) != 5:
                     fail('%s: şık sayısı %d' % (qid, len(o)))

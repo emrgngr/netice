@@ -11,6 +11,9 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import uret  # noqa: E402
+
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 SRC = os.path.join(ROOT, 'content', 'kaynak')
 EK = os.path.join(ROOT, 'content', 'ek')
@@ -60,6 +63,10 @@ def check(path, subjects, texts):
                 errs.append(where + ': açıklama (e) yok')
             if q.get('l', 2) not in (1, 2, 3):
                 errs.append(where + ': l 1, 2 ya da 3 olmalı')
+            try:
+                uret.warn_numeric(where, q)
+            except SystemExit:
+                errs.append(where + ': sayısal cevap açıklamayla uyuşmuyor')
             if 'id' in q:
                 errs.append(where + ': id verme')
             k = str(q.get('q', '')).strip().lower()
