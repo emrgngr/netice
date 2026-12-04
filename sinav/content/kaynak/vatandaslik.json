@@ -1,0 +1,92 @@
+{
+  "id": "vatandaslik",
+  "name": "Vatandaşlık",
+  "color": "0xFF8B5CF6",
+  "topics": [
+    {
+      "id": "anayasa_temel",
+      "title": "1982 Anayasası Temel İlkeler",
+      "minutes": 4,
+      "summary": [
+        [
+          "Değiştirilemez maddeler",
+          "Anayasanın ilk üç maddesi değiştirilemez ve değiştirilmesi teklif edilemez (4. madde). 1. madde: Türkiye Devleti bir Cumhuriyettir. 2. madde: Cumhuriyetin nitelikleri. 3. madde: Devletin bütünlüğü, resmî dili (Türkçe), bayrağı, millî marşı (İstiklal Marşı) ve başkenti (Ankara)."
+        ],
+        [
+          "Cumhuriyetin nitelikleri",
+          "2. maddeye göre Türkiye Cumhuriyeti; toplumun huzuru, millî dayanışma ve adalet anlayışı içinde, insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, başlangıçta belirtilen temel ilkelere dayanan, demokratik, laik ve sosyal bir hukuk Devletidir."
+        ],
+        [
+          "Yasama",
+          "TBMM 600 milletvekilinden oluşur. Seçimler beş yılda bir yapılır. 18 yaşını dolduran her Türk milletvekili seçilebilir (diğer şartlar saklıdır)."
+        ]
+      ],
+      "mustKnow": [
+        "Değiştirilemez: 1, 2 ve 3. maddeler (4. madde güvencesiyle).",
+        "TBMM: 600 milletvekili, seçim 5 yılda bir.",
+        "Milletvekili seçilme yaşı: 18."
+      ],
+      "haps": [
+        {
+          "id": "h_vat_1",
+          "f": "Anayasanın hangi maddeleri değiştirilemez?",
+          "b": "İlk üç madde; güvencesi 4. maddededir.",
+          "hot": true
+        },
+        {
+          "id": "h_vat_2",
+          "f": "TBMM kaç milletvekilinden oluşur?",
+          "b": "600."
+        },
+        {
+          "id": "h_vat_3",
+          "f": "Başkent, bayrak ve millî marş Anayasanın hangi maddesindedir?",
+          "b": "3. madde."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_vat_1",
+          "q": "1982 Anayasası'na göre aşağıdakilerden hangisi değiştirilemez hükümler arasında yer almaz?",
+          "o": [
+            "Devletin şeklinin Cumhuriyet olması",
+            "Cumhuriyetin nitelikleri",
+            "Başkentin Ankara olması",
+            "Resmî dilin Türkçe olması",
+            "Seçimlerin beş yılda bir yapılması"
+          ],
+          "a": 4,
+          "e": "Seçimlerin süresi değiştirilemez hükümler arasında değildir; nitekim 2017'de 4 yıldan 5 yıla çıkarılmıştır.",
+          "l": 1
+        },
+        {
+          "id": "q_vat_2",
+          "q": "Türkiye Büyük Millet Meclisi kaç milletvekilinden oluşur?",
+          "o": [
+            "450",
+            "500",
+            "550",
+            "600",
+            "650"
+          ],
+          "a": 3,
+          "e": "2017 Anayasa değişikliği ile milletvekili sayısı 550'den 600'e çıkarılmıştır.",
+          "l": 1
+        },
+        {
+          "id": "q_vat_3",
+          "q": "İlk üç maddenin değiştirilemeyeceğini ve değiştirilmesinin teklif edilemeyeceğini düzenleyen madde hangisidir?",
+          "o": [
+            "2. madde",
+            "4. madde",
+            "5. madde",
+            "6. madde",
+            "10. madde"
+          ],
+          "a": 1,
+          "e": "Anayasanın 4. maddesi ilk üç maddeyi güvence altına alır."
+        }
+      ]
+    }
+  ]
+}

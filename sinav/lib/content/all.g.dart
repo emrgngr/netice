@@ -1,0 +1,20 @@
+// Üretildi: tool/icerik/uret.py
+import '../core/models.dart';
+import 'tarih.g.dart';
+import 'cografya.g.dart';
+import 'vatandaslik.g.dart';
+import 'turkce.g.dart';
+import 'matematik.g.dart';
+import 'grammar.g.dart';
+import 'vocabulary.g.dart';
+
+/// Uygulamadaki tüm dersler.
+const allSubjects = <Subject>[
+  subject_tarih,
+  subject_cografya,
+  subject_vatandaslik,
+  subject_turkce,
+  subject_matematik,
+  subject_grammar,
+  subject_vocabulary,
+];

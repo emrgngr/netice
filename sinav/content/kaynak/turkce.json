@@ -1,0 +1,76 @@
+{
+  "id": "turkce",
+  "name": "Türkçe",
+  "color": "0xFFF59E0B",
+  "topics": [
+    {
+      "id": "sozcukte_anlam",
+      "title": "Sözcükte Anlam",
+      "minutes": 4,
+      "summary": [
+        [
+          "Gerçek anlam",
+          "Sözcüğün akla gelen ilk ve temel anlamıdır. \"Ağacın dalı kırıldı.\" cümlesinde \"dal\" gerçek anlamdadır."
+        ],
+        [
+          "Yan anlam",
+          "Gerçek anlamla ilgisi koparılmadan kazanılan yeni anlamdır. \"Masanın ayağı\", \"kapının kolu\" yan anlama örnektir."
+        ],
+        [
+          "Mecaz anlam",
+          "Gerçek anlamından tamamen uzaklaşan kullanımdır. \"Bu konuda çok kırıldım.\" cümlesinde \"kırılmak\" üzülmek anlamında mecazdır."
+        ],
+        [
+          "Terim anlam",
+          "Bir bilim, sanat ya da meslek alanına özgü anlamdır. \"Açı\" geometride terimdir; \"Konuya farklı bir açıdan bak.\" cümlesinde ise terim değildir."
+        ]
+      ],
+      "mustKnow": [
+        "Yan anlamda gerçek anlamla bağ kopmaz; mecazda kopar.",
+        "Terim, yalnız o alanın bağlamında kullanılınca terimdir."
+      ],
+      "haps": [
+        {
+          "id": "h_tur_1",
+          "f": "\"Masanın ayağı\" hangi anlama örnektir?",
+          "b": "Yan anlam (benzetme yoluyla, bağ kopmadan).",
+          "hot": true
+        },
+        {
+          "id": "h_tur_2",
+          "f": "Yan anlam ile mecaz anlamı ayıran temel fark nedir?",
+          "b": "Yan anlamda gerçek anlamla ilgi sürer; mecazda tamamen kopar."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_tur_1",
+          "q": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük yan anlamda kullanılmıştır? (altı çizili sözcükler tırnak içindedir)",
+          "o": [
+            "Bahçedeki \"ağaç\" çok yaşlıydı.",
+            "Bu \"soğuk\" tavrına anlam veremedim.",
+            "Dolabın \"kapağı\" yine açık kalmış.",
+            "Çocuk \"tatlı\" sözlerle herkesi güldürdü.",
+            "Toplantıda \"ağır\" bir dil kullandı."
+          ],
+          "a": 2,
+          "e": "\"Kapak\" dolaba benzetme yoluyla aktarılmıştır, temel anlamla bağı sürer: yan anlam. B, D ve E mecazdır; A gerçek anlamdır."
+        },
+        {
+          "id": "q_tur_2",
+          "q": "Aşağıdaki cümlelerin hangisinde \"açı\" sözcüğü terim anlamıyla kullanılmıştır?",
+          "o": [
+            "Olaya onun açısından bakmalısın.",
+            "Dik üçgende iki dar açının toplamı 90 derecedir.",
+            "Bu konuda farklı açılar ortaya kondu.",
+            "Fotoğrafı güzel bir açıdan çekmiş.",
+            "Bu bakış açısını paylaşmıyorum."
+          ],
+          "a": 1,
+          "e": "Geometri bağlamında \"açı\" terimdir; diğerlerinde bakış yönü anlamındadır.",
+          "l": 1
+        }
+      ]
+    }
+  ]
+}

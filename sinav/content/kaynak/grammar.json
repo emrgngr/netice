@@ -1,0 +1,86 @@
+{
+  "id": "grammar",
+  "name": "Grammar",
+  "color": "0xFF2563EB",
+  "topics": [
+    {
+      "id": "tenses_perfect",
+      "title": "Present Perfect vs Past Simple",
+      "minutes": 4,
+      "summary": [
+        [
+          "Past Simple",
+          "Geçmişte belli bir zamanda bitmiş eylem: \"I visited Rome in 2019.\" Zaman ifadeleri: yesterday, last year, in 2019, ago."
+        ],
+        [
+          "Present Perfect",
+          "Zamanı belirtilmeyen ya da etkisi bugüne uzanan eylem: \"I have visited Rome twice.\" Zaman ifadeleri: since, for, already, yet, so far, recently, up to now."
+        ],
+        [
+          "YDS ipucu",
+          "Cümlede \"since 2010\", \"so far\", \"over the last decade\" varsa Present Perfect; \"in 2010\", \"two years ago\" varsa Past Simple seçilir."
+        ]
+      ],
+      "mustKnow": [
+        "since / for / so far / over the past … → Present Perfect.",
+        "ago / last … / in + yıl → Past Simple."
+      ],
+      "haps": [
+        {
+          "id": "h_gr_1",
+          "f": "\"Over the last two decades\" ifadesi hangi zamanla kullanılır?",
+          "b": "Present Perfect (ya da Present Perfect Continuous).",
+          "hot": true
+        },
+        {
+          "id": "h_gr_2",
+          "f": "\"… ago\" hangi zamanla kullanılır?",
+          "b": "Past Simple."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_gr_1",
+          "q": "Scientists ---- significant progress in battery technology over the last decade.",
+          "o": [
+            "made",
+            "have made",
+            "had made",
+            "make",
+            "were making"
+          ],
+          "a": 1,
+          "e": "\"Over the last decade\" bugüne uzanan süreyi anlatır: Present Perfect \"have made\".",
+          "l": 1
+        },
+        {
+          "id": "q_gr_2",
+          "q": "The ancient library ---- by fire nearly two thousand years ago.",
+          "o": [
+            "has been destroyed",
+            "is destroyed",
+            "was destroyed",
+            "had destroyed",
+            "has destroyed"
+          ],
+          "a": 2,
+          "e": "\"Ago\" geçmişte belirli zamanı gösterir; edilgen Past Simple \"was destroyed\"."
+        },
+        {
+          "id": "q_gr_3",
+          "q": "Since the new policy ----, the number of applications ---- steadily.",
+          "o": [
+            "was introduced / has risen",
+            "has introduced / rose",
+            "is introduced / had risen",
+            "had been introduced / rises",
+            "introduced / has been risen"
+          ],
+          "a": 0,
+          "e": "\"Since\" yan cümlesi geçmişte başlangıç noktası verir (Past Simple), ana cümle bugüne uzanır (Present Perfect).",
+          "l": 3
+        }
+      ]
+    }
+  ]
+}
