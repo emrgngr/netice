@@ -22,6 +22,7 @@ import {
   quotaCost,
 } from "./lib.js";
 import { SLIDES_PROMPT, buildSlidesContent, cleanSlides, slidesSchema } from "./slides.js";
+import { SINAV_SYSTEM, SinavError, cleanSinav, parseSinavRequest, sinavCost, sinavModel, sinavPrompt, sinavSchema } from "./sinav.js";
 
 const DEFAULT_APP_KEY = "netice-app-1";
 
@@ -76,6 +77,7 @@ export default {
     if (request.method === "GET" && url.pathname === "/") {
       return json({ ok: true, service: "netice-soru", model: pickModel(env, "generate", {}) });
     }
+    if (request.method === "POST" && url.pathname === "/sinav") return handleSinav(request, env);
     if (request.method !== "POST" || url.pathname !== "/uret") return fail("not_found", "Not found", 404);
 
     if (request.headers.get("x-netice-app") !== (env.APP_KEY || DEFAULT_APP_KEY)) {
@@ -219,3 +221,73 @@ export default {
     return json({ ...result, cost: n, used: usedDevice + n, limit: limits.device });
   },
 };
+
+/**
+ * Netice Sınav asistanı: yanlışımı açıkla, fotoğraftan soru, haftalık plan.
+ * Ayrı kota: cihaz başına aylık SINAV_DEVICE_LIMIT birim, IP başına günlük,
+ * herkes için aylık SINAV_MONTHLY_LIMIT (maliyet emniyeti).
+ */
+export async function handleSinav(request, env) {
+  if (request.headers.get("x-netice-app") !== (env.SINAV_APP_KEY || "netice-sinav-1")) return fail("forbidden", "Unknown client", 403);
+  const device = request.headers.get("x-netice-device") || "";
+  if (!/^[A-Za-z0-9-]{8,64}$/.test(device)) return fail("bad_device", "Device id missing", 400);
+  if (!env.ANTHROPIC_API_KEY) return fail("not_configured", "Service is not configured yet", 503);
+  let req;
+  try {
+    req = parseSinavRequest(await request.json());
+  } catch (e) {
+    if (e instanceof SinavError) return fail(e.code, e.message, e.status);
+    return fail("bad_request", "Invalid JSON", 400);
+  }
+  const kv = env.KOTA;
+  const { month, day } = periods();
+  const ip = request.headers.get("cf-connecting-ip") || "unknown";
+  const keys = { device: `sd:${device}:${month}`, ip: `si:${ip}:${day}`, allMonth: `sgm:${month}` };
+  const limits = {
+    device: Number(env.SINAV_DEVICE_LIMIT) || 60,
+    ip: Number(env.SINAV_DAILY_IP_LIMIT) || 100,
+    allMonth: Number(env.SINAV_MONTHLY_LIMIT) || 3000,
+  };
+  const need = sinavCost(req.kind);
+  const [usedDevice, usedIp, usedAll] = await Promise.all([readCount(kv, keys.device), readCount(kv, keys.ip), readCount(kv, keys.allMonth)]);
+  if (usedDevice + need > limits.device) return json({ error: "quota", message: "Monthly limit reached", used: usedDevice, limit: limits.device }, 429);
+  if (usedIp + need > limits.ip || usedAll + need > limits.allMonth) return fail("busy", "Daily limit reached, try again tomorrow", 429);
+
+  const model = sinavModel(env, req.kind);
+  const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 2, timeout: 120_000 });
+  let response;
+  try {
+    response = await client.messages
+      .stream({
+        model,
+        max_tokens: 4000,
+        system: SINAV_SYSTEM,
+        messages: [{ role: "user", content: sinavPrompt(req) }],
+        output_config: { effort: "low", format: { type: "json_schema", schema: sinavSchema(req.kind) } },
+      })
+      .finalMessage();
+  } catch (e) {
+    if (e instanceof Anthropic.RateLimitError) return fail("busy", "Service is busy, try again shortly", 503);
+    if (e instanceof Anthropic.BadRequestError) {
+      console.error("sinav bad request", e.message);
+      return fail("bad_request", "The request could not be processed", 400);
+    }
+    console.error("sinav upstream", e?.status, String(e?.message || e));
+    return fail("upstream", "Assistant unreachable, try again", 502);
+  }
+  if (response.stop_reason === "refusal") return fail("refused", "The assistant cannot help with this", 422);
+  let parsed;
+  try {
+    parsed = JSON.parse(response.content.filter((b) => b.type === "text").map((b) => b.text).join(""));
+  } catch {
+    return fail("incomplete", "The answer was incomplete, try again", 502);
+  }
+  const result = cleanSinav(req.kind, parsed);
+  await Promise.all([
+    addCount(kv, keys.device, need, 40 * 24 * 3600),
+    addCount(kv, keys.ip, need, 2 * 24 * 3600),
+    addCount(kv, keys.allMonth, need, 40 * 24 * 3600),
+  ]);
+  console.log(JSON.stringify({ month, app: "sinav", kind: req.kind, model, in: response.usage?.input_tokens, out: response.usage?.output_tokens }));
+  return json({ ...result, cost: need, used: usedDevice + need, limit: limits.device });
+}
