@@ -1,0 +1,957 @@
+{
+ "id": "ae_edebiyat",
+ "name": "Edebiyat Alan Eğitimi",
+ "color": "0xFF5B3A8E",
+ "topics": [
+  {
+   "id": "aee_yaklasim",
+   "title": "Edebiyat Öğretim Programı, Yaklaşımlar ve Ölçme",
+   "minutes": 7,
+   "summary": [
+    [
+     "Programın çıkış noktası",
+     "Türk Dili ve Edebiyatı dersi öğretim programı metin merkezli ve tema/tür esaslıdır. Edebiyat tarihi bilgisi ezber bir dönem-yazar-eser listesi olarak değil, okunan metinden hareketle, metnin oluştuğu dönem ve gelenekle ilişkilendirilerek kazandırılır."
+    ],
+    [
+     "Öğrenme alanları",
+     "Program okuma, yazma ve sözlü iletişim (dinleme-konuşma) öğrenme alanlarından oluşur. Okuma kazanımları metnin türünü, temasını, yapı unsurlarını, dil ve anlatım özelliklerini, dönemle ilişkisini belirleme ve metni yorumlama-değerlendirme basamaklarını kapsar. Dil bilgisi okuma ve yazma içinde metinden verilir."
+    ],
+    [
+     "Ünite düzeni",
+     "Üniteler büyük ölçüde türlere göre (hikâye, şiir, roman, tiyatro, öğretici metinler gibi) düzenlenir; her türde metinler farklı dönemlerden seçilerek türün tarihsel gelişimi metin üzerinden izletilir. Ünite ve tür sırası program güncellemelerine göre değişebilir."
+    ],
+    [
+     "Metin inceleme basamakları",
+     "Metni anlama (konu, olay, söz varlığı), yapı çözümlemesi (tür, biçim, anlatıcı, ahenk), anlamlandırma-yorumlama (tema, imge, sembol, metinlerarası ilişkiler) ve değerlendirme (dönem, gelenek, estetik ve kişisel yargı) basamakları sırayla ve iç içe işletilir."
+    ],
+    [
+     "Eleştiri yaklaşımları",
+     "Yapısalcı/biçimci ve yeni eleştiri metnin kendisine (yakın okuma); biyografik ve tarihsel yaklaşım yazar ve çağa; sosyolojik yaklaşım toplum-metin ilişkisine; psikanalitik yaklaşım bilinçaltı ve karakter ruhuna; okur tepkisi (alımlama) yaklaşımı okurun metinle etkileşimine odaklanır."
+    ],
+    [
+     "Okur tepkisi ve estetik okuma",
+     "Rosenblatt'a göre okuma, bilgi edinmeye dönük (efferent) ve yaşantıya dönük estetik okuma ucu arasında bir süreklilik üzerindedir. Edebî metinde estetik okuma öne çıkarılmalı; öğrencinin kişisel tepkisi metindeki kanıtlarla desteklenen yorumlara dönüştürülmelidir."
+    ],
+    [
+     "Etkinlik ve teknikler",
+     "Yakın okuma, sesli ve ifadeli okuma, edebiyat çemberleri (rol dağılımlı okuma grupları), Sokratik seminer, okuma günlüğü (yansıtıcı günlük), karşılaştırmalı okuma, metinlerarası çalışmalar, dramatizasyon ve yaratıcı yazma edebiyat derslerinin temel teknikleridir."
+    ],
+    [
+     "Ölçme ve değerlendirme",
+     "Edebiyatta yorum ve değerlendirme düzeyi açık uçlu, gerekçe ve metinden kanıt isteyen sorularla ölçülür. Analitik rubrik, okuma günlüğü, ürün dosyası, sunum ve proje değerlendirmesi kullanılır. Yalnızca 'Bu eserin yazarı kimdir?' türü bilgi soruları programın amaçlarını ölçmede yetersizdir."
+    ],
+    [
+     "Sınav bakışı",
+     "Sorular sınıf senaryosundaki yaklaşımı (yapısalcı, biyografik, okur tepkisi), metin inceleme basamağını, kazanım-etkinlik uyumunu ve ölçme aracının geçerliğini sorar. Anahtar: Metinden hareket, kanıta dayalı yorum ve ezber yerine çözümleme."
+    ]
+   ],
+   "mustKnow": [
+    "TDE programı metin merkezlidir; edebiyat tarihi okunan metinden hareketle verilir.",
+    "Öğrenme alanları: okuma, yazma, sözlü iletişim; dil bilgisi okuma ve yazma içinde metinden.",
+    "Yeni eleştiri ve yapısalcılık metni yazar ve çağdan bağımsız, iç yapısıyla inceler (yakın okuma).",
+    "Biyografik yaklaşım metni yazarın hayatıyla; tarihsel yaklaşım dönemin koşullarıyla açıklar.",
+    "Okur tepkisi (alımlama) yaklaşımında anlam okur ile metnin etkileşiminde oluşur.",
+    "Rosenblatt: bilgi edinmeye dönük (efferent) ve estetik okuma; edebî metinde estetik okuma öne çıkar.",
+    "Metin inceleme sırası: anlama → yapı çözümlemesi → yorumlama → değerlendirme.",
+    "Edebiyat çemberinde öğrenciler tartışma lideri, bağlantı kurucu, kelime ustası, özetleyici gibi roller üstlenir.",
+    "Sokratik seminerde öğretmen yanıt vermez; açık uçlu sorularla metne dayalı tartışmayı derinleştirir.",
+    "Yorum soruları metinden kanıt istemelidir; kanıt istemeyen 'sence' soruları değerlendirmeyi zayıflatır."
+   ],
+   "haps": [
+    {
+     "f": "Metin merkezli edebiyat öğretiminin özü?",
+     "b": "Önce metin okunur ve çözümlenir; tür, dönem, akım ve yazar bilgisi metinden hareketle kurulur. Dönem-yazar-eser listesi ezberi hedef değildir.",
+     "hot": true
+    },
+    {
+     "f": "Yeni eleştiri ile biyografik yaklaşımın farkı?",
+     "b": "Yeni eleştiri metnin iç yapısına (imge, ironi, gerilim) odaklanır, yazarı dışarıda bırakır. Biyografik yaklaşım metni yazarın hayatıyla açıklar.",
+     "hot": true
+    },
+    {
+     "f": "Okur tepkisi yaklaşımı sınıfta nasıl görünür?",
+     "b": "Okuma günlüğü, kişisel tepki yazıları, 'Bu dize sende ne uyandırdı?' soruları; sonra tepkiyi metinden kanıtla destekleme."
+    },
+    {
+     "f": "Metin inceleme basamakları?",
+     "b": "Anlama → yapı çözümlemesi → anlamlandırma/yorumlama → değerlendirme (dönem, gelenek, estetik yargı)."
+    },
+    {
+     "f": "Sokratik seminerin özelliği?",
+     "b": "Metin önceden okunur; öğretmen kolaylaştırıcıdır; öğrenciler açık uçlu sorular üzerinden metne dayanarak birbirleriyle tartışır."
+    },
+    {
+     "f": "Edebiyatta yorum sorusunun iyi özelliği?",
+     "b": "Tek doğru cevabı yoktur ama kanıt ister: 'Görüşünü metinden iki örnekle destekle.' Rubrikle puanlanır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Türk Dili ve Edebiyatı dersi öğretim programında edebiyat tarihi bilgisinin kazandırılma biçimi için aşağıdakilerden hangisi en doğrudur?",
+     "o": [
+      "Dönem, yazar ve eser listelerinin kronolojik sırayla ezberletilmesiyle",
+      "Yazarların biyografilerinin ayrıntılı olarak not ettirilmesiyle",
+      "Okunan metinden hareketle, metnin ait olduğu dönem ve gelenekle ilişkilendirilerek",
+      "Yalnızca 12. sınıfta, bütün dönemlerin bir arada özetlenmesiyle",
+      "Edebî metin okutulmadan yalnızca dönemlerin siyasi tarihi anlatılarak"
+     ],
+     "a": 2,
+     "e": "Program metin merkezlidir: Öğrenci önce metni okur ve çözümler, ardından metnin özelliklerinden hareketle dönem, akım ve gelenek bilgisine ulaşır. Liste ezberi, metinsiz tarih anlatımı ya da biyografi notu programın anlayışına aykırıdır; edebiyat tarihi bilgisi bütün sınıf düzeylerine metinlerle dağıtılmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Bir edebiyat öğretmeni bir şiiri incelerken öğrencilerden şairin hayatı, dönemi ve diğer eserleri hakkında hiçbir bilgiye başvurmadan yalnızca dizelerdeki imgeleri, ses tekrarlarını, karşıtlıkları ve ironiyi çözümlemelerini istiyor. Öğretmenin benimsediği yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Sosyolojik yaklaşım",
+      "Psikanalitik yaklaşım",
+      "Biyografik yaklaşım",
+      "Yeni eleştiri (yakın okuma)",
+      "Tarihsel yaklaşım"
+     ],
+     "a": 3,
+     "e": "Metni yazar ve çağ bilgisinden bağımsız, iç yapısındaki imge, ironi, paradoks ve gerilimler üzerinden inceleyen yaklaşım yeni eleştiridir; yakın okuma bu yaklaşımın temel yöntemidir. Biyografik ve tarihsel yaklaşımlar yazar ve dönem bilgisine, sosyolojik yaklaşım toplum-metin ilişkisine, psikanalitik yaklaşım bilinçaltına başvurur.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen, Tevfik Fikret'in bir şiirini incelerken öğrencilerden şiirin yazıldığı dönemin siyasi baskı ortamını, sansürü ve aydınların karamsarlığını araştırmalarını ve şiirdeki kapalı anlatımı bu koşullarla ilişkilendirmelerini istiyor. Bu yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Okur tepkisi yaklaşımı",
+      "Tarihsel (tarihsel-toplumsal bağlamcı) yaklaşım",
+      "Yeni eleştiri",
+      "Yapısalcı yaklaşım",
+      "Göstergebilimsel yaklaşım"
+     ],
+     "a": 1,
+     "e": "Metni yazıldığı dönemin siyasi, toplumsal ve kültürel koşullarıyla açıklamak tarihsel yaklaşımın özelliğidir. Yeni eleştiri ve yapısalcılık metnin iç yapısıyla sınırlı kalır; okur tepkisi yaklaşımı okurun deneyimine; göstergebilim metindeki gösterge sistemlerine odaklanır.",
+     "l": 1
+    },
+    {
+     "q": "Okur tepkisi (alımlama) yaklaşımını benimseyen bir öğretmenin sınıfta yapması en olası etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencilerden hikâyeyi okurken kendilerinde uyanan duygu ve çağrışımları okuma günlüğüne yazmalarını, sonra bunları metindeki ifadelerle ilişkilendirmelerini istemek",
+      "Yazarın doğum ve ölüm tarihlerini ezberletmek",
+      "Hikâyenin yazıldığı dönemin ekonomik verilerini tablolaştırmak",
+      "Hikâyedeki cümlelerin ögelerini bulmak",
+      "Hikâyenin tek doğru yorumunu öğretmenin açıklayıp öğrencilere not ettirmesi"
+     ],
+     "a": 0,
+     "e": "Okur tepkisi yaklaşımında anlam, okurun metinle etkileşiminde oluşur; öğrencinin kişisel tepkisi değerli bir başlangıç noktasıdır. Okuma günlüğüne tepki yazmak ve bunu metindeki ifadelere bağlamak bu yaklaşımın tipik uygulamasıdır. Tek doğru yorumu dikte etmek yaklaşıma aykırıdır; tarih ezberi, ekonomik veri ve öge bulma ise başka amaçlara yöneliktir.",
+     "l": 1
+    },
+    {
+     "q": "Rosenblatt'ın okuma kuramına göre bir öğrencinin bir şiiri yalnızca 'Bu şiirde hangi söz sanatları var?' sorusuna cevap bulmak için taraması ağırlıklı olarak hangi tür okumadır ve edebiyat öğretimi açısından neden sınırlıdır?",
+     "o": [
+      "Eleştirel okumadır; yazarın amacını sorguladığı için sınırlıdır.",
+      "Estetik okumadır; şiirin bilgisini öne çıkardığı için sınırlıdır.",
+      "Yaratıcı okumadır; yeni ürün ortaya koyduğu için sınırlıdır.",
+      "Hızlı okumadır; metni yavaş okumayı gerektirdiği için sınırlıdır.",
+      "Bilgi edinmeye dönük (efferent) okumadır; metnin uyandırdığı estetik yaşantıyı geri plana ittiği için sınırlıdır."
+     ],
+     "a": 4,
+     "e": "Rosenblatt okumayı bilgi edinmeye dönük (efferent) uç ile estetik uç arasında bir süreklilik olarak görür. Yalnızca söz sanatı bulmak için şiiri taramak, okuru metinden 'bilgi çıkarmaya' yöneltir; şiirin sesi, imgesi ve uyandırdığı yaşantı ihmal edilir. Edebî metinlerde önce estetik okuma yaşatılmalı, çözümleme bunun üzerine kurulmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen Halit Ziya'nın bir romanını incelerken karakterlerin bilinçaltı çatışmalarını, bastırılmış arzularını ve rüya sahnelerinin anlamını tartıştırıyor. Bu inceleme hangi yaklaşıma dayanmaktadır?",
+     "o": [
+      "Psikanalitik yaklaşım",
+      "Biyografik yaklaşım",
+      "Yeni eleştiri",
+      "Sosyolojik yaklaşım",
+      "Arketipçi (mitolojik) yaklaşım"
+     ],
+     "a": 0,
+     "e": "Karakterlerin bilinçaltı süreçlerini, bastırılmış arzularını ve rüyaları yorumlamak psikanalitik eleştirinin alanıdır. Sosyolojik yaklaşım toplumsal yapı ve sınıf ilişkilerine, biyografik yaklaşım yazarın hayatına, yeni eleştiri metnin biçimsel yapısına, arketipçi yaklaşım evrensel imge ve mit kalıplarına odaklanır.",
+     "l": 2
+    },
+    {
+     "q": "Edebî metin incelemesinde aşağıdaki basamakların doğru sıralaması hangisidir?\nI. Metnin dönemi ve gelenekle ilişkisini kurup estetik değerini tartışma\nII. Metnin konusunu, olayını ve bilinmeyen kelimelerini anlama\nIII. Metnin türünü, biçimini, anlatıcısını ve ahenk unsurlarını çözümleme\nIV. Temayı, imgeleri ve sembolleri yorumlama",
+     "o": [
+      "II – IV – I – III",
+      "I – II – III – IV",
+      "III – II – I – IV",
+      "IV – III – II – I",
+      "II – III – IV – I"
+     ],
+     "a": 4,
+     "e": "Metin incelemesi anlamadan (konu, olay, söz varlığı) başlar, yapı çözümlemesiyle (tür, biçim, anlatıcı, ahenk) sürer, yorumlamayla (tema, imge, sembol) derinleşir ve değerlendirmeyle (dönem, gelenek, estetik yargı) tamamlanır. Değerlendirmeyle başlamak, öğrenciyi metni anlamadan yargıya zorlar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki etkinliklerden hangisi 'Metnin oluşumu ile edebî dönemin özellikleri arasındaki ilişkiyi açıklar.' türünde bir kazanıma en uygun olanıdır?",
+     "o": [
+      "Şiiri ezberleyip sınıfta okumak",
+      "Bir Servetifünun şiirini okuyup dil, nazım biçimi ve tema özelliklerinden hareketle dönemin sanat anlayışını çıkarsamak",
+      "Şiirin yazım yanlışlarını düzeltmek",
+      "Şiirdeki kelimelerin hece sayılarını bulmak",
+      "Servetifünun sanatçılarının adlarını ezberlemek"
+     ],
+     "a": 1,
+     "e": "Kazanım metin ile dönem arasında ilişki kurmayı istemektedir; bunun yolu metnin dil, biçim ve tema özelliklerinden dönemin sanat anlayışına ulaşmaktır (metinden döneme). Ad ezberi metinden kopuktur; hece sayısı, ezber ve yazım düzeltme kazanımın davranışıyla ilgili değildir.",
+     "l": 1
+    },
+    {
+     "q": "Bir lise öğretmeni bir hikâyeyi incelettikten sonra öğrencilere şu soruyu soruyor: 'Hikâyenin sonunda kahramanın pencereyi kapatması ne anlama gelebilir? Görüşünü metinden en az iki ifadeyle destekle.' Bu soru öncelikle hangi düzeyi ölçmektedir?",
+     "o": [
+      "Sözcük anlamını bilme",
+      "Metindeki olayları sıralama",
+      "Yazım kurallarını uygulama",
+      "Kanıta dayalı yorumlama",
+      "Bilgiyi hatırlama"
+     ],
+     "a": 3,
+     "e": "Soru bir ayrıntının (pencereyi kapatma) sembolik anlamını sormakta ve yorumun metinden kanıtla desteklenmesini istemektedir; bu üst düzey, kanıta dayalı yorumlamadır. Tek doğru cevabı olmamakla birlikte gerekçesiz cevap kabul görmez. Hatırlama, sözcük anlamı ve sıralama alt düzey; yazım kuralı ise ilgisizdir.",
+     "l": 2
+    },
+    {
+     "q": "Edebiyat çemberi (literature circles) uygulamasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Her öğrenci farklı bir eseri tek başına okuyup yalnızca yazılı sınava girer.",
+      "Gruplar yalnızca eserin yazarının biyografisini araştırır.",
+      "Öğrenciler küçük gruplarda aynı eseri okur ve tartışma lideri, bağlantı kurucu, kelime ustası gibi roller üstlenerek tartışır.",
+      "Öğretmen eseri sınıfa baştan sona kendisi okur ve yorumlar.",
+      "Roller öğretmen tarafından dönem boyunca değiştirilmeden sabit tutulur."
+     ],
+     "a": 2,
+     "e": "Edebiyat çemberlerinde öğrenciler küçük gruplarda ortak bir eseri okur; tartışma lideri, bağlantı kurucu, kelime ustası, özetleyici, sahne ya da bölüm seçici gibi roller dönüşümlü üstlenilir. Amaç öğrenci merkezli, metne dayalı tartışmadır. Öğretmenin tek başına yorumlaması, bireysel okuma-sınav ya da yalnız biyografi araştırması bu uygulamanın özünü yansıtmaz.",
+     "l": 2
+    },
+    {
+     "q": "Sokratik seminer tekniğinde öğretmenin rolü için aşağıdakilerden hangisi en doğrudur?",
+     "o": [
+      "Tartışmaya katılmayıp yalnızca zamanı tutan gözlemci",
+      "Tartışmayı izleyip yalnızca kazanan grubu belirleyen jüri",
+      "Doğru yorumu açıklayan ve öğrencilerin not almasını sağlayan anlatıcı",
+      "Açık uçlu sorularla tartışmayı başlatan ve derinleştiren, öğrencilerin metne dayanarak birbirleriyle konuşmasını sağlayan kolaylaştırıcı",
+      "Öğrencilerin sorularını tek tek cevaplayan uzman"
+     ],
+     "a": 3,
+     "e": "Sokratik seminerde metin önceden okunur; öğretmen açık uçlu, metne dayalı sorular yöneltir ve tartışmanın öğrenciler arasında sürmesini sağlar. Kendi yorumunu dayatmaz, cevap vermez; ama tartışmayı yönlendirir, kanıt istemeyi teşvik eder. Jüri münazaraya, anlatıcı ve uzman rolleri geleneksel derse aittir; yalnız zaman tutmak ise kolaylaştırıcılığın eksik bir tanımıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen dönem sonu sınavında 'Mai ve Siyah romanının yazarı kimdir?', 'Sergüzeşt hangi yıl yayımlanmıştır?' gibi sorular soruyor. Bu ölçme uygulamasının programın amaçları açısından temel sorunu aşağıdakilerden hangisidir?",
+     "o": [
+      "Soruların açık uçlu olması",
+      "Yazar adı sorulmasının program dışı olması",
+      "Metni çözümleme ve yorumlama becerisini değil, yalnızca bilgi hatırlamayı ölçmesi",
+      "Sınavın puanlanmasının zor olması",
+      "Soruların çok uzun ve karmaşık olması"
+     ],
+     "a": 2,
+     "e": "Programın amacı öğrencinin metni okuyup çözümleyebilmesi, yorumlayabilmesi ve değerlendirebilmesidir; yalnız yazar ve tarih soran maddeler bu becerileri ölçmez, dolayısıyla kapsam geçerliği düşüktür. Bu sorular kısa, kapalı uçlu ve kolay puanlanır; yazar bilgisi programda yer alabilir ama ölçmenin tamamını oluşturamaz.",
+     "l": 3
+    },
+    {
+     "q": "Edebiyat derslerinde açık uçlu yorum sorularının puanlanmasıyla ilgili olarak\nI. Önceden belirlenmiş ölçütleri olan analitik rubrik güvenirliği artırır.\nII. Öğrencinin yorumu öğretmeninkinden farklıysa puan verilmemelidir.\nIII. Yorumun metinden kanıtla desteklenmesi bir ölçüt olarak yer almalıdır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Açık ölçütlü analitik rubrik puanlayıcı tutarlılığını artırır (I doğru). Yorum sorularında tek doğru cevap yoktur; öğretmenin yorumundan farklı ama metinle tutarlı ve kanıtlı yorumlar puan almalıdır (II yanlış). Kanıta dayalılık edebî yorumun temel ölçütüdür ve rubrikte yer almalıdır (III doğru).",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen Yunus Emre'nin bir ilahisi ile Cahit Sıtkı Tarancı'nın ölümü konu alan bir şiirini yan yana okutup iki şiirde ölüme bakışı, dil ve nazım özelliklerini karşılaştırtıyor. Bu etkinliğin öncelikli katkısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Şiirlerdeki yazım yanlışlarını bulma",
+      "İki şairin biyografisini ezberleme",
+      "Şiirleri yalnızca hece sayısına göre sınıflandırma",
+      "Şiirlerin yazıldığı yılları sıralama",
+      "Aynı temanın farklı dönem ve geleneklerde nasıl işlendiğini görerek karşılaştırmalı okuma becerisi kazanma"
+     ],
+     "a": 4,
+     "e": "Tematik ve karşılaştırmalı okuma, ortak bir temanın (ölüm) farklı dönem, gelenek ve şairlerde nasıl ele alındığını gösterir; öğrenci dil, biçim ve bakış açısı farklarını metinden çıkararak edebiyatın tarihsel sürekliliğini ve değişimini kavrar. Biyografi ezberi, yazım yanlışı, yalnız hece sayısı ya da yıl sıralama bu etkinliğin amacı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen bir romanın sınıfta işlenmesinde öğrencilere 'Romandaki köy ile şehir arasındaki karşıtlık, dönemin toplumsal değişimini nasıl yansıtıyor?' sorusunu yöneltiyor. Bu soru hangi eleştiri yaklaşımına dayanır?",
+     "o": [
+      "Sosyolojik yaklaşım",
+      "Okur tepkisi yaklaşımı",
+      "Biyografik yaklaşım",
+      "Yeni eleştiri",
+      "Psikanalitik yaklaşım"
+     ],
+     "a": 0,
+     "e": "Edebî metni toplumsal yapı, sınıf, köy-kent ilişkisi ve toplumsal değişmenin bir yansıması olarak okumak sosyolojik yaklaşımdır. Psikanalitik yaklaşım bireyin iç dünyasına, yeni eleştiri biçimsel yapıya, biyografik yaklaşım yazarın hayatına, okur tepkisi okurun deneyimine odaklanır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen, öğrencilerinin dönem boyunca okudukları eserlerle ilgili kişisel tepkilerini, sorularını, beğendikleri alıntıları ve bunların gerekçelerini yazdıkları bir defter tutmalarını istiyor ve bu defteri belirli aralıklarla okuyup yazılı geri bildirim veriyor. Bu araç aşağıdakilerden hangisidir?",
+     "o": [
+      "Çoktan seçmeli test",
+      "Okuma günlüğü (yansıtıcı günlük)",
+      "Sosyometri",
+      "Dereceleme ölçeği",
+      "Kontrol listesi"
+     ],
+     "a": 1,
+     "e": "Okuma günlüğü, öğrencinin okuma sürecindeki kişisel tepkilerini, sorularını ve yorumlarını düzenli olarak kaydettiği yansıtıcı bir araçtır; okur tepkisi yaklaşımıyla uyumludur ve süreç değerlendirmesine olanak verir. Kontrol listesi ve dereceleme ölçeği gözlem araçlarıdır; sosyometri sosyal ilişkileri ölçer.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci, okunan bir hikâye hakkında 'Bu hikâye bence çok sıkıcıydı, hiç sevmedim.' diye yazmıştır. Okur tepkisi yaklaşımını benimseyen bir öğretmenin bu yanıta en uygun tepkisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencinin görüşünü yanlış ilan edip hikâyenin değerli bir eser olduğunu açıklamak",
+      "Tepkiyi kabul edip 'Hangi bölümler sana sıkıcı geldi? Yazar bu bölümlerde neden yavaş bir anlatım seçmiş olabilir?' diye sorarak tepkiyi metinsel çözümlemeye dönüştürmek",
+      "Öğrenciye hikâyeyi beğenmesi gerektiğini söylemek",
+      "Kişisel tepkilerin derste yeri olmadığını belirtmek",
+      "Öğrencinin yanıtına düşük not verip başka yorum istememek"
+     ],
+     "a": 1,
+     "e": "Okur tepkisi yaklaşımında öğrencinin kişisel tepkisi (olumsuz olsa da) meşru bir başlangıçtır. Öğretmenin görevi bu tepkiyi reddetmek değil, onu metindeki kanıtlara ve yazarın tercihlerine bağlayarak derinleştirmektir. Görüşü yanlış ilan etmek, cezalandırmak ya da beğeniyi dayatmak öğrencinin metinle bağını koparır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen 'Metindeki söz sanatlarını belirleyip işlevlerini açıklar.' kazanımını ölçmek istiyor. Aşağıdaki maddelerden hangisi bu kazanımı en geçerli biçimde ölçer?",
+     "o": [
+      "'Aşağıdakilerden hangisi bir söz sanatı değildir?'",
+      "'Teşbihin dört unsurunu sayın.'",
+      "'Söz sanatlarının adlarını alfabetik sırayla yazın.'",
+      "'Kişileştirmenin tanımını yazın.'",
+      "'Verilen dizelerdeki kişileştirmeyi bulun ve şairin bu sanatla hangi duyguyu güçlendirdiğini açıklayın.'"
+     ],
+     "a": 4,
+     "e": "Kazanımın iki boyutu vardır: söz sanatını metinde belirleme ve işlevini açıklama. Yalnızca ilk madde metinden belirlemeyi ve işlevi (duyguyu güçlendirme) birlikte ister. Tanım yazmak, unsur saymak, ad listesi oluşturmak ve 'hangisi değildir' maddesi bilgiyi ölçer; işlevi açıklama boyutunu ölçmez.",
+     "l": 2
+    },
+    {
+     "q": "Bir edebiyat öğretmeninin hazırladığı ders planında şu etkinlikler yer alıyor:\nI. Öğrenciler şiiri önce sessiz, sonra ifadeli okuyor ve şiirin kendilerinde uyandırdığı duyguyu tek kelimeyle yazıyor.\nII. Öğrenciler şiirdeki ses tekrarlarını, uyak düzenini ve imgeleri çözümlüyor.\nIII. Öğrenciler şiirin yazıldığı dönemin sanat anlayışıyla şiirin özellikleri arasında ilişki kuruyor.\nBu etkinliklerle sırasıyla ilişkili yaklaşımlar aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Yeni eleştiri – okur tepkisi – biyografik",
+      "Tarihsel – yapısalcı – okur tepkisi",
+      "Okur tepkisi – yeni eleştiri/yapısalcı – tarihsel",
+      "Psikanalitik – sosyolojik – yapısalcı",
+      "Okur tepkisi – tarihsel – yeni eleştiri"
+     ],
+     "a": 2,
+     "e": "Şiirin uyandırdığı kişisel duyguyu yazmak okur tepkisi; ses, uyak ve imgeyi metnin içinden çözümlemek yeni eleştiri/yapısalcı yaklaşım; şiiri dönemin sanat anlayışıyla ilişkilendirmek tarihsel yaklaşımdır. İyi bir ders planı bu yaklaşımları birbirini dışlamadan, sıralı biçimde birleştirebilir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen 11. sınıfta bir romanı işlerken öğrencileri romanın konusu, kahramanları, mekân ve zamanı hakkında hiçbir bilgi vermeden doğrudan 'Bu romanın Türk romanı içindeki yeri nedir?' sorusuyla tartışmaya başlatıyor. Öğrenciler soruyu cevaplayamıyor. Bu durumun en olası nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Sorunun alt düzey bir bilgi sorusu olması",
+      "Romanın lise öğrencileri için fazla kısa olması",
+      "Sınıfta grup çalışması yapılmaması",
+      "Metni anlama ve yapı çözümlemesi basamakları atlanarak doğrudan değerlendirme basamağına geçilmesi",
+      "Öğrencilerin okur tepkisi yaklaşımını bilmemesi"
+     ],
+     "a": 3,
+     "e": "Bir eserin edebiyat tarihindeki yerini değerlendirmek en üst basamaktır ve metnin anlaşılmasını, yapısının çözümlenmesini, yorumlanmasını önkoşul olarak gerektirir. Bu basamaklar atlanınca öğrenci yargıda bulunacak dayanaktan yoksun kalır. Soru alt düzey değil, üst düzeydir; diğer şıklar senaryodaki sorunu açıklamaz.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen Divan şiirini sevdirmek amacıyla bir gazeli okutmadan önce öğrencilerle aşk, ayrılık ve özlem temalı güncel şarkı sözlerini tartışıyor, ardından gazelin aynı temaları hangi imgelerle işlediğini inceletiyor. Öğretmenin uyguladığı öğretim ilkesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Bilinenden bilinmeyene ve hayata yakınlık",
+      "Tümdengelim",
+      "Somuttan soyuta yalnızca",
+      "Ekonomiklik",
+      "Kolaydan zora yalnızca"
+     ],
+     "a": 0,
+     "e": "Öğrencinin tanıdığı güncel metinlerden (şarkı sözleri) başlayıp henüz bilmediği geleneksel metne (gazel) geçmek bilinenden bilinmeyene ilkesidir; öğrencinin kendi kültürel deneyimiyle bağ kurmak hayata yakınlık ilkesini de karşılar. Ekonomiklik verimlilikle ilgilidir; 'yalnızca' ifadesi taşıyan seçenekler senaryoyu eksik açıklar.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen öğrencilerin bir hikâyeyi yorumlama becerisini değerlendirmek için 'Tema', 'Kanıt kullanımı', 'Metinlerarası bağlantı' ve 'Dil ve anlatım' ölçütlerinin her biri için dört düzey tanımlayan bir araç hazırlıyor. Bu aracın en önemli üstünlüğü aşağıdakilerden hangisidir?",
+     "o": [
+      "Hiçbir ön hazırlık gerektirmemesi",
+      "Öğrencilerin yorumlarını tek doğru cevaba göre puanlaması",
+      "Puanlamayı tek bir genel izlenime indirgeyerek hızlandırması",
+      "Öğrencinin hangi boyutta güçlü, hangisinde gelişmeye açık olduğunu gösteren tanılayıcı geri bildirim sağlaması",
+      "Yalnızca bilgi düzeyindeki öğrenmeyi ölçmesi"
+     ],
+     "a": 3,
+     "e": "Her ölçüt için ayrı düzey tanımlayan araç analitik dereceli puanlama anahtarıdır; ölçüt bazında puan verdiği için tanılayıcıdır ve geri bildirim için idealdir. Tek genel izlenim bütüncül puanlamanın özelliğidir; analitik rubrik üst düzey becerileri ölçer, tek doğru cevaba dayanmaz ve hazırlanması emek ister.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen öğrencilerden Orhan Veli'nin 'İstanbul'u Dinliyorum' şiiri ile kendi yaşadıkları şehri anlatan bir şiir arasında bağ kurmalarını, ardından aynı yapıyı kullanarak 'Kendi şehrimi dinliyorum' başlıklı bir şiir yazmalarını istiyor. Bu etkinlik öncelikle hangi kavramla ilişkilidir?",
+     "o": [
+      "Psikanalitik çözümleme",
+      "Metinlerarasılık ve model metinden yaratıcı yazma",
+      "Edebiyat tarihi ezberi",
+      "Biyografik eleştiri",
+      "Yazım kurallarının denetimi"
+     ],
+     "a": 1,
+     "e": "Bir metnin yapısını, söyleyişini ya da temasını model alarak yeni bir metin üretmek metinlerarası ilişkiye dayalı yaratıcı yazmadır; öğrenci hem model metni daha derinden kavrar hem de kendi deneyimini edebî biçimde ifade eder. Biyografik ya da psikanalitik çözümleme, edebiyat tarihi ezberi ve yazım denetimi bu etkinliğin odağı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir edebiyat öğretmeni ünite sonunda öğrencilere 'Okuduğun bir hikâyeyi seç; hikâyenin temasını, anlatıcısını ve dönemle ilişkisini çözümleyen bir sunum hazırla, sunumda en az üç alıntı kullan.' görevini veriyor. Bu ölçme etkinliğinin türü ve en uygun puanlama aracı hangisidir?",
+     "o": [
+      "Çoktan seçmeli test – cevap anahtarı",
+      "Sosyometri – sosyogram",
+      "Doğru-yanlış testi – cevap anahtarı",
+      "Kısa cevaplı test – kontrol listesi",
+      "Performans görevi – analitik dereceli puanlama anahtarı"
+     ],
+     "a": 4,
+     "e": "Öğrencinin bilgi ve becerisini bir ürün (sunum) ortaya koyarak göstermesi performans görevidir. Tema, anlatıcı, dönem ilişkisi ve alıntı kullanımı gibi çok boyutlu bir ürünü değerlendirmenin en uygun aracı ölçüt bazında puan veren analitik rubriktir. Cevap anahtarlı testler ve sosyometri bu ürünü değerlendiremez.",
+     "l": 1
+    },
+    {
+     "q": "Metin merkezli edebiyat öğretimiyle ilgili olarak\nI. Dil bilgisi ve anlatım konuları okunan metinlerden hareketle ele alınır.\nII. Akım ve dönem özellikleri, metin okunmadan önce tanım olarak verilip ardından ezberletilir.\nIII. Öğrencinin metne ilişkin yorumu metindeki kanıtlarla desteklenmelidir.\nifadelerinden hangileri bu anlayışla uyumludur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Metin merkezli yaklaşımda dil bilgisi ve anlatım metinden hareketle ele alınır (I) ve yorumlar metindeki kanıtlara dayandırılır (III). Akım ve dönem özelliklerini metinden önce tanım olarak verip ezberletmek (II) metinden hareket etme ilkesine ters düşer; özellikler metinden çıkarılmalı ya da metinle sınanmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen bir hikâyeyi incelerken öğrencilerden hikâyeyi önce yazarın hayatıyla ilişkilendirmelerini istiyor; ancak bir öğrenci 'Hikâyedeki baba, yazarın kendi babası mı? Öyleyse hikâye gerçek mi?' diye soruyor. Öğretmenin bu durumda öğrencilere kazandırması gereken en önemli kavram aşağıdakilerden hangisidir?",
+     "o": [
+      "Yazar ile anlatıcı/kurgusal karakter arasındaki ayrım ve kurmacanın gerçeklikle ilişkisi",
+      "Biyografik bilginin edebî incelemede hiçbir zaman kullanılamayacağı",
+      "Hikâyelerin her zaman yazarın yaşadıklarını birebir aktardığı",
+      "Edebî metinlerin tarihsel belge olarak okunması gerektiği",
+      "Hikâyenin yalnızca yapı unsurlarıyla incelenmesi gerektiği"
+     ],
+     "a": 0,
+     "e": "Biyografik yaklaşımın sık yol açtığı yanılgı, anlatıcı ve karakterleri doğrudan yazarla, kurmacayı da gerçekle özdeşleştirmektir. Öğrenciye yazarın gerçek kişi, anlatıcının metin içi ses, olayların ise yaşanmışlıktan beslense bile kurmaca olduğu öğretilmelidir. Biyografik bilgi tamamen yasak değildir; ama metni açıklamanın tek ya da birebir yolu değildir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen 9. sınıfta edebiyat dersine başlarken öğrencilerin okuma ilgilerini, en son okudukları kitapları ve edebiyata karşı tutumlarını belirlemek için kısa bir anket ve bir okuma metni uyguluyor. Bu uygulamanın amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dönem sonu başarısını belgelemek",
+      "Öğrencilerin sosyal ilişkilerini belirlemek",
+      "Öğrencileri başarı sırasına koymak",
+      "Tanılayıcı değerlendirme yaparak öğretimi öğrencilerin hazır bulunuşluğuna göre planlamak",
+      "Öğrencilere dönem notu vermek"
+     ],
+     "a": 3,
+     "e": "Öğretim başında ilgi, tutum ve ön bilgiyi belirleyip öğretimi buna göre biçimlendirmek tanılayıcı değerlendirmedir. Not verme ve sıralama özetleyici değerlendirmenin, sosyal ilişkileri belirleme ise sosyometrinin amacıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen, öğrencilerinin bir şiirde 'gül' ve 'bülbül' kelimelerini yalnızca bir çiçek ve bir kuş olarak anladığını, Divan şiirindeki sevgili-âşık ilişkisini kavrayamadığını fark ediyor. Bu kavram yanılgısını gidermek için en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Şiiri yalnızca sesli okutup geçmek",
+      "Gül ve bülbülün biyolojik özelliklerini araştırtmak",
+      "Divan şairlerinin adlarını ezberletmek",
+      "Mazmunların listesini anlamlarıyla birlikte dikte etmek",
+      "Farklı beyitlerde gül ve bülbülün kullanıldığı bağlamları karşılaştırtıp ortak sembolik anlamı öğrencilere buldurmak, ardından mazmun kavramını tanıtmak"
+     ],
+     "a": 4,
+     "e": "Öğrencilerin sorunu kelimelerin geleneğe özgü sembolik anlamını (mazmun) bilmemeleridir. Farklı beyitlerdeki kullanımları karşılaştırarak ortak anlamı tümevarımla buldurmak hem kavramı kalıcı kılar hem de metinden hareket ilkesine uyar. Biyolojik araştırma ilgisizdir; ad ezberi ya da mazmun listesini dikte etmek bağlamdan kopuk ezbere dayanır; şiiri sadece okumak yanılgıyı gidermez.",
+     "l": 3
+    },
+    {
+     "q": "Yeni eleştiri yaklaşımıyla şiir inceleten bir öğretmenin sınıfında bir öğrenci 'Şair bu dizeyi yazarken kesinlikle eşinden ayrıldığı için üzgündü, şiirin anlamı budur.' diyor. Yeni eleştiri açısından bu yorumun temel sorunu nedir?",
+     "o": [
+      "Okurun kişisel tepkisini metinden kanıtla desteklemesi",
+      "Metnin anlamını yazarın niyetine ve yaşamına indirgeyerek niyet yanılgısına düşmesi",
+      "Şiirdeki imgeleri ve ses düzenini fazla ayrıntılı incelemesi",
+      "Şiirdeki ironi ve paradoksları göstermesi",
+      "Şiiri dönemin sanat anlayışıyla ilişkilendirmesi"
+     ],
+     "a": 1,
+     "e": "Yeni eleştiri, şiirin anlamının yazarın niyeti ya da yaşam öyküsüyle belirlenemeyeceğini, metnin kendi yapısında aranması gerektiğini savunur; anlamı yazarın niyetine bağlamak bu yaklaşımda 'niyet yanılgısı' olarak adlandırılır. Öğrencinin yorumu metinden değil, varsayılan biyografik bilgiden çıkmaktadır. İmge, ses düzeni, ironi ve paradoks çözümlemesi tam da yeni eleştirinin önerdiği şeylerdir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen dönem boyunca hikâye, şiir ve tiyatro ünitelerini işlemiş; ancak dönem sonu sınavındaki bütün soruları şiir ünitesinden hazırlamıştır. Bu sınavla ilgili en temel sorun ve önlem aşağıdakilerden hangisidir?",
+     "o": [
+      "Kapsam geçerliğinin düşük olması; soruları belirtke tablosuyla ünite ve kazanımlara dengeli dağıtmak",
+      "Sınavın çok kolay olması; süreyi kısaltmak",
+      "Güvenirliğin aşırı yüksek olması; soru sayısını azaltmak",
+      "Puanlamanın nesnel olması; puanlayıcı sayısını artırmak",
+      "Ayırt ediciliğin yüksek olması; soruları açık uçlu yapmak"
+     ],
+     "a": 0,
+     "e": "Bir sınavın, öğretilen bütün içerik ve kazanımları temsil edecek biçimde hazırlanmaması kapsam geçerliği sorunudur. Belirtke tablosu, soruların üniteler ve kazanım düzeyleri arasında dengeli dağıtılmasını sağlar. Diğer şıklar senaryodaki sorunla ilgisiz ya da yanlış nitelemeler içerir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "aee_uygulama",
+   "title": "Türlerin Öğretimi, Yaratıcı Yazma ve Lisede Dil-Anlatım",
+   "minutes": 7,
+   "summary": [
+    [
+     "Şiir öğretimi",
+     "Şiir önce sesli ve ifadeli okunarak yaşatılır; ardından ahenk unsurları (ölçü, uyak, redif, ses tekrarları), imge ve söz sanatları, nazım biçimi ve tema işlevleriyle çözümlenir. Söz sanatı avı yerine sanatın anlama ve duyguya katkısı sorulur; şiir dinletisi ve şiir yazma çalışmaları beğeniyi geliştirir."
+    ],
+    [
+     "Hikâye ve roman öğretimi",
+     "Olay örgüsü, kişiler, zaman, mekân, anlatıcı ve bakış açısı, tema yapı unsurlarıdır. Olay hikâyesi (Maupassant tarzı) ile durum hikâyesi (Çehov tarzı) ayrımı metinden fark ettirilir. Hikâye haritası, karakter analizi tablosu, bakış açısını değiştirerek yeniden yazma yaygın etkinliklerdir."
+    ],
+    [
+     "Tiyatro öğretimi",
+     "Tiyatro metni sahnelenmek için yazılır; diyalog, monolog, sahne yönergeleri, perde-sahne yapısı ve çatışma esastır. Metin yalnızca okunmamalı; okuyucu tiyatrosu, dramatizasyon ve sahneleme ile canlandırılmalıdır. Geleneksel Türk tiyatrosu (Karagöz, orta oyunu, meddah) Batılı tiyatroyla karşılaştırılarak işlenir."
+    ],
+    [
+     "Öğretici metinler",
+     "Makale, deneme, fıkra (köşe yazısı), eleştiri, söyleşi, anı, biyografi, mektup, gezi yazısı gibi türlerde amaç bilgi vermek, düşünce aktarmak ya da ikna etmektir. Öğretimde düşünceyi geliştirme yolları (tanımlama, örnekleme, karşılaştırma, tanık gösterme, sayısal veri) ve türün iletişim amacı vurgulanır."
+    ],
+    [
+     "Yaratıcı yazma",
+     "Model metinden yazma, bakış açısını değiştirme, metnin sonunu yeniden yazma, nazire ve parodi, kelime kartlarıyla hikâye kurma, mektup/günlük biçiminde kurmaca, şiirden hikâye ya da hikâyeden tiyatro üretme gibi tür dönüştürme etkinlikleri öğrencinin metin bilgisini üretime taşır."
+    ],
+    [
+     "Anlatım biçimleri",
+     "Açıklayıcı anlatım bilgi verir; tartışmacı anlatım bir düşünceyi savunur ve karşıt görüşü çürütür; öyküleyici anlatım olayları zaman içinde aktarır; betimleyici anlatım bir varlığı duyularla algılanır biçimde resmeder. Metinlerde bu biçimler çoğunlukla bir arada kullanılır."
+    ],
+    [
+     "Lisede dil bilgisi",
+     "Dil bilgisi metnin anlamına ve etkisine katkısıyla, işlevsel biçimde öğretilir: Fiil kiplerinin anlatıma etkisi, devrik cümlenin şiirdeki işlevi, bağlaçların düşünceler arası ilişkiyi kurması gibi. Anlatım bozuklukları öğrencinin kendi yazılarından seçilen örneklerle ele alınır."
+    ],
+    [
+     "Bağdaşıklık ve tutarlılık",
+     "Bağdaşıklık metindeki biçimsel bağlantılardır (gönderim, bağlaç, eksiltme, sözcüksel tekrar). Tutarlılık metindeki anlamsal bütünlük ve mantıksal akıştır. Bir metin biçimce bağlı ama anlamca tutarsız olabilir; ikisi ayrı ayrı öğretilir ve değerlendirilir."
+    ],
+    [
+     "Sınav bakışı",
+     "Sorular çoğunlukla türün öğretimine uygun etkinliği, öğrencinin türle ilgili yanılgısını, yaratıcı yazma etkinliğinin türünü, anlatım biçimi tespitini ve dil bilgisinin işlevsel öğretimini sorar. Anahtar: Türün doğasına uygun etkinlik (tiyatroyu canlandırma, şiiri seslendirme)."
+    ]
+   ],
+   "mustKnow": [
+    "Şiir öğretiminde önce sesli/ifadeli okuma ve estetik yaşantı, sonra çözümleme gelir.",
+    "Söz sanatlarının yalnız adını bulmak yetmez; anlama ve duyguya katkısı (işlevi) sorulmalıdır.",
+    "Olay hikâyesi: serim-düğüm-çözüm, merak ve sürpriz son; durum hikâyesi: kesit, atmosfer, kesin sonsuz.",
+    "Kahraman anlatıcı birinci kişiyle anlatır; ilahi (hâkim) anlatıcı her şeyi bilir; gözlemci anlatıcı yalnız görüneni aktarır.",
+    "Tiyatro metni canlandırılarak öğretilir: okuyucu tiyatrosu, dramatizasyon, sahne yönergelerini yorumlama.",
+    "Geleneksel Türk tiyatrosu: Karagöz (gölge oyunu), orta oyunu, meddah; doğaçlamaya dayanır.",
+    "Tartışmacı anlatım: iddia, kanıt, karşı görüş ve çürütme; açıklayıcı anlatım: bilgi aktarımı.",
+    "Bağdaşıklık biçimsel bağlılık (gönderim, bağlaç), tutarlılık anlamsal bütünlüktür.",
+    "Nazire aynı biçim ve uyakla ciddi yanıt; parodi bir metni taklit ederek alaycı dönüşüm üretir.",
+    "Anlatım bozukluğu öğretiminde öğrencinin kendi yazılarındaki hatalar en anlamlı malzemedir."
+   ],
+   "haps": [
+    {
+     "f": "Şiir öğretiminde ilk adım?",
+     "b": "Şiiri sesli, ifadeli okumak/dinletmek ve öğrencinin şiiri duygusal olarak yaşamasını sağlamak; çözümleme sonra gelir.",
+     "hot": true
+    },
+    {
+     "f": "Olay hikâyesi ve durum hikâyesi?",
+     "b": "Olay: merak, serim-düğüm-çözüm, belirgin son (Ömer Seyfettin). Durum: hayattan kesit, atmosfer, kesin sonuç yok (Sait Faik)."
+    },
+    {
+     "f": "Tiyatro metni nasıl öğretilir?",
+     "b": "Yalnız okunmaz; okuyucu tiyatrosu, rol dağıtarak canlandırma, sahne yönergelerini yorumlama, kısa sahneleme ile yaşatılır.",
+     "hot": true
+    },
+    {
+     "f": "Bağdaşıklık ve tutarlılık farkı?",
+     "b": "Bağdaşıklık: biçimsel bağlar (zamir, bağlaç, tekrar, eksiltme). Tutarlılık: anlam bütünlüğü ve mantıksal akış."
+    },
+    {
+     "f": "Dört anlatım biçimi?",
+     "b": "Açıklayıcı (bilgi), tartışmacı (savunma-çürütme), öyküleyici (olay-zaman), betimleyici (duyularla resmetme)."
+    },
+    {
+     "f": "Bakış açısını değiştirerek yazma ne kazandırır?",
+     "b": "Anlatıcının metin içi bir tercih olduğunu fark ettirir; karakterin iç dünyasına empatiyle girmeyi ve kurguyu yeniden kurmayı sağlar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir şiirin sınıfta işlenmesine başlarken aşağıdaki etkinliklerden hangisi öncelikli olarak yapılmalıdır?",
+     "o": [
+      "Şiiri sesli ve ifadeli okuyarak ya da dinleterek öğrencilerin şiirin ses ve duygu dünyasını yaşamasını sağlamak",
+      "Şairin hayatını ve eserlerini not ettirmek",
+      "Şiirdeki söz sanatlarının listesini çıkarmak",
+      "Şiiri düz yazıya çevirmek",
+      "Şiirin hece sayısını ve uyak şemasını hemen tahtaya yazmak"
+     ],
+     "a": 0,
+     "e": "Şiir önce ses ve duygu bütünlüğüyle yaşanmalıdır; sesli ve ifadeli okuma ya da şairin kendi sesinden dinletme, estetik deneyimi başlatır. Söz sanatı listesi, ölçü-uyak çözümlemesi ve parafraz sonraki çözümleme basamaklarıdır; şairin biyografisi ise metinden önce verildiğinde şiiri bilgiye indirger.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen şiir incelemesinde öğrencilerden yalnızca söz sanatlarının adlarını bulmalarını istiyor; öğrenciler 'teşbih, istiare, kişileştirme' diye listeler yapıyor ancak şiiri anlamadıklarını söylüyor. Bu uygulamanın temel eksikliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Şiirin dönemine ilişkin bilgi verilmemesi",
+      "Söz sanatlarının fazla ayrıntılı tanımlanması",
+      "Öğrencilere grup çalışması yaptırılması",
+      "Şiirin yüksek sesle okunması",
+      "Söz sanatlarının şiirin anlamına ve duygusuna katkısının (işlevinin) sorgulanmaması"
+     ],
+     "a": 4,
+     "e": "Söz sanatı avı şiiri bir etiketleme alıştırmasına dönüştürür. Asıl hedef sanatın işlevini sorgulamaktır: 'Şair sevgiliyi neden aya benzetmiş? Bu benzetme hangi duyguyu güçlendiriyor?' Böylece çözümleme anlama ve estetik yaşantıya hizmet eder. Diğer şıklar senaryodaki sorunu açıklamaz.",
+     "l": 1
+    },
+    {
+     "q": "Bir hikâyede okur, kahramanın bir yaz öğleden sonrası kahvehanede geçirdiği birkaç saati, belirgin bir düğüm ve çözüm olmadan, atmosfer ve iç dünyayı öne çıkaran bir anlatımla izliyor; hikâye kesin bir sonla bitmiyor. Öğretmen bu hikâyeyi hangi hikâye anlayışına örnek olarak kullanabilir?",
+     "o": [
+      "Destan",
+      "Olay hikâyesi – Maupassant tarzı",
+      "Durum (kesit) hikâyesi – Çehov tarzı",
+      "Masal",
+      "Fabl"
+     ],
+     "a": 2,
+     "e": "Belirgin bir olay örgüsü yerine hayattan bir kesit sunan, atmosferi ve iç dünyayı öne çıkaran, kesin bir sonla bitmeyen hikâye durum (kesit) hikâyesidir; Türk edebiyatında Sait Faik bu anlayışın önemli temsilcisidir. Olay hikâyesi serim-düğüm-çözüm planıyla ilerler ve merak ile belirgin son içerir. Fabl, destan ve masal farklı türlerdir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen öğrencilerin olay hikâyesi ile durum hikâyesi arasındaki farkı keşfetmesi için aşağıdaki etkinliklerden hangisini kullanması en uygundur?",
+     "o": [
+      "İki yazarın doğum tarihlerini karşılaştırtmak",
+      "Yalnız bir hikâyeyi okutup türünü öğretmenin söylemesi",
+      "İki hikâye türünün tanımlarını deftere yazdırmak",
+      "Ömer Seyfettin ve Sait Faik'ten birer hikâye okutup olay örgüsü, son ve anlatım özelliklerini karşılaştırma tablosuyla inceletmek",
+      "İki yazarın eser listelerini ezberletmek"
+     ],
+     "a": 3,
+     "e": "Kavramın tümevarımla keşfi için iki tipik örnek metin okutulup ölçütlere göre (olay örgüsü, son, atmosfer, anlatım) karşılaştırılmalıdır; öğrenci farkı kendi gözlemiyle bulur. Tanım yazdırmak, tarih ve eser listesi ezberi metinden kopuktur; tek metin karşılaştırma imkânı vermez ve türü öğretmenin söylemesi keşfi engeller.",
+     "l": 2
+    },
+    {
+     "q": "Bir hikâyede anlatıcının olayları dışarıdan aktardığı, ancak bütün kahramanların düşüncelerini, geçmişini ve geleceğini bildiği görülmektedir. Bu anlatıcı türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Tanık anlatıcı",
+      "İlahi (hâkim, her şeyi bilen) anlatıcı",
+      "Gözlemci anlatıcı",
+      "Kahraman anlatıcı",
+      "Monolog anlatıcı"
+     ],
+     "a": 1,
+     "e": "Olayların dışında durup bütün karakterlerin iç dünyasını, geçmişini ve geleceğini bilen anlatıcı ilahi (hâkim) anlatıcıdır; genellikle üçüncü kişi ağzından anlatır. Kahraman anlatıcı birinci kişiyle kendi yaşadıklarını, gözlemci anlatıcı yalnızca görülebileni aktarır; karakterlerin iç dünyasına giremez.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen tiyatro ünitesinde bir oyunu öğrencilere yalnızca sessiz okutup sonra oyunun konusu ve kişileri hakkında yazılı sorular soruyor. Öğrenciler oyunu sıkıcı bulduklarını belirtiyor. Bu uygulamanın temel sorunu ve öneri aşağıdakilerden hangisidir?",
+     "o": [
+      "Yazılı sorular azdır; soru sayısı artırılmalıdır.",
+      "Tiyatro lise programında yer almamalıdır.",
+      "Oyunun yazarı tanıtılmamıştır; yazarın biyografisi okutulmalıdır.",
+      "Oyun çok kısa seçilmiş; daha uzun bir oyun okutulmalıdır.",
+      "Tiyatro metninin sahnelenmek için yazıldığı göz ardı edilmiş; rol dağılımıyla okuyucu tiyatrosu ve dramatizasyon yapılmalıdır."
+     ],
+     "a": 4,
+     "e": "Tiyatro metni okunmak kadar canlandırılmak için yazılır; diyalog, ses tonu, sahne yönergeleri ve beden dili ancak seslendirme ve canlandırmayla anlam kazanır. Rol dağıtarak okuyucu tiyatrosu, kısa sahneleri dramatize etme ve sahne yönergelerini yorumlama türün doğasına uygun etkinliklerdir. Diğer öneriler sorunu çözmez.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen geleneksel Türk tiyatrosunu öğretirken öğrencilerle bir Karagöz oyununu perde üzerinde gölge tasvirleriyle canlandırıyor, ardından oyunun bölümlerini ve Karagöz ile Hacivat'ın karakter farklarını tartıştırıyor. Bu etkinlik için aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Yalnızca dil bilgisi öğretimi amaçlanmıştır.",
+      "Öğrenciler pasif dinleyici konumunda kalmıştır.",
+      "Batı tiyatrosunun perde-sahne düzeni öğretilmiştir.",
+      "Türün doğasına uygun biçimde canlandırma yoluyla öğretim yapılmış ve karakter karşıtlığı incelenmiştir.",
+      "Etkinlik halk edebiyatı ile ilgisizdir."
+     ],
+     "a": 3,
+     "e": "Karagöz bir gölge oyunudur; perde ve tasvirlerle canlandırmak türün özüne uygun, öğrenciyi etkin kılan bir öğretimdir. Karagöz (halk kültürünü temsil eden, açık sözlü) ile Hacivat (medrese görmüş, süslü dil kullanan) arasındaki karşıtlık oyunun mizahının temelidir. Etkinlik dil bilgisiyle sınırlı değildir, Batı tiyatrosunu değil geleneksel tiyatroyu ele alır ve halk kültürüyle doğrudan ilişkilidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki paragraflardan hangisi tartışmacı anlatıma örnektir?",
+     "o": [
+      "'Fotosentez, yeşil bitkilerin ışık enerjisini kullanarak besin üretmesidir. Bu süreçte karbondioksit ve su kullanılır.'",
+      "'Kimileri sınavların öğrenmeyi ölçmenin en adil yolu olduğunu söyler. Oysa tek bir sınav, öğrencinin o günkü kaygısını da ölçer. Araştırmalar süreç değerlendirmesinin öğrenmeyi daha doğru yansıttığını göstermektedir.'",
+      "'Sınav haftası başladı. İlk gün matematik, ikinci gün edebiyat sınavı var.'",
+      "'Odanın duvarları sararmış, pencerenin kenarındaki eski perde rüzgârda hafifçe kıpırdıyordu.'",
+      "'Sabah erkenden yola çıktık. Öğleye doğru köye vardık, dedem bizi kapıda karşıladı.'"
+     ],
+     "a": 1,
+     "e": "Tartışmacı anlatımda karşıt görüş belirtilir ('Kimileri... söyler'), bu görüş çürütülür ('Oysa...') ve yazarın görüşü kanıtla desteklenir ('Araştırmalar...'). Fotosentez paragrafı açıklayıcı, yolculuk paragrafı öyküleyici, oda tasviri betimleyici, son paragraf ise yalnızca bilgi aktaran açıklayıcı anlatımdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 'Düşünceyi geliştirme yollarını kullanarak metin yazar.' kazanımı için öğrencilerden 'Teknolojinin gençler üzerindeki etkileri' konulu bir makale yazmalarını ve her paragrafta farklı bir düşünceyi geliştirme yolu kullanmalarını istiyor. Bir öğrencinin paragrafında 'Türkiye İstatistik Kurumu verilerine göre...' ifadesiyle başlayan bir bölüm vardır. Bu bölümde kullanılan yol aşağıdakilerden hangisidir?",
+     "o": [
+      "Sayısal verilerden yararlanma",
+      "Örneklendirme",
+      "Benzetme",
+      "Tanık gösterme",
+      "Tanımlama"
+     ],
+     "a": 0,
+     "e": "Görüşü desteklemek için istatistik ve rakamlara başvurmak sayısal verilerden yararlanmadır. Tanık göstermede bir uzmanın ya da ünlü bir kişinin sözü aktarılır; benzetme iki varlık arasında ortaklık kurar; tanımlama bir kavramın ne olduğunu açıklar; örneklendirme somut örneklerle düşünceyi açıklar. Kurumun adının geçmesi tek başına tanık gösterme sayılmaz; aktarılan şey bir söz değil, sayısal veridir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen öğrencilerinden Nasreddin Hoca fıkrası olarak bilinen bir anlatıyı, fıkradaki eşeğin bakış açısından birinci kişi ağzıyla yeniden yazmalarını istiyor. Bu yaratıcı yazma etkinliğinin öncelikli kazanımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hece ölçüsünü öğrenme",
+      "Atasözlerinin anlamlarını açıklama",
+      "Anlatıcı ve bakış açısının metnin anlamını nasıl değiştirdiğini deneyimleme",
+      "Yazım ve noktalama kurallarını ezberleme",
+      "Fıkranın tarihî kaynağını araştırma"
+     ],
+     "a": 2,
+     "e": "Bakış açısını değiştirerek yeniden yazma, öğrencinin anlatıcının metin içi bir tercih olduğunu ve aynı olayın farklı bir gözden nasıl başka anlamlar kazandığını deneyimlemesini sağlar; empati ve kurgu becerisini de geliştirir. Diğer şıklar etkinliğin öncelikli amacı değildir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci, bir divan şairinin gazelini model alarak aynı vezin, kafiye ve redifi kullanan, aynı temayı ciddi bir üslupla işleyen bir şiir yazmıştır. Öğrencinin yazdığı metin türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Parodi",
+      "Nazire",
+      "Eleştiri",
+      "Fıkra (köşe yazısı)",
+      "Deneme"
+     ],
+     "a": 1,
+     "e": "Bir şiire aynı vezin, kafiye ve redifle, genellikle benzer bir temayı ciddi bir tavırla işleyerek yazılan karşılık nazire olarak adlandırılır; divan edebiyatında yaygın bir gelenektir ve sınıfta model metinden yaratıcı yazma etkinliği olarak kullanılabilir. Parodi taklit edilen metni alaycı ya da gülünç biçimde dönüştürür. Deneme, fıkra ve eleştiri düz yazı türleridir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen, okul dergisi için tanınmış bir edebiyatçıyla öğrencilerin söyleşi yapmasını planlıyor. Bu çalışmanın aşamaları için en uygun sıralama aşağıdakilerden hangisidir?",
+     "o": [
+      "Soru hazırlama → yayımlama → söyleşiyi yapma → metne dökme",
+      "Metne dökme → soru hazırlama → eserleri okuma → söyleşiyi yapma",
+      "Konuğun eserlerini okuma ve soru hazırlama → söyleşiyi yapma ve kaydetme → metne dökme ve düzenleme → yayımlama",
+      "Söyleşiyi yapma → soru hazırlama → yayımlama → eserleri okuma",
+      "Yayımlama → metne dökme → söyleşiyi yapma → soru hazırlama"
+     ],
+     "a": 2,
+     "e": "Söyleşi bir süreçtir: Önce konuk ve eserleri tanınır, amaca uygun açık uçlu sorular hazırlanır (planlama); söyleşi yapılır ve kaydedilir; konuşma metne dökülüp düzenlenir (gerekirse konuğun onayı alınır); son olarak okul dergisinde yayımlanır. Bu, süreç temelli yazma ile sözlü iletişimi bütünleştiren bir performans görevidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki metin parçasında hangi bağdaşıklık aracı ağırlıklı olarak kullanılmıştır?\n'Ahmet Hamdi Tanpınar zamanı romanlarının merkezine koyar. O, geçmişle bugün arasında bir köprü kurmaya çalışır.'",
+     "o": [
+      "Sebep-sonuç bağlacı",
+      "Eksiltme",
+      "Karşıtlık bağlacı",
+      "Gönderim (zamirle önceki ögeye gönderme)",
+      "Eş anlamlı kelimeyle değiştirme"
+     ],
+     "a": 3,
+     "e": "İkinci cümledeki 'O' zamiri birinci cümledeki 'Ahmet Hamdi Tanpınar'a gönderme yapar; bu gönderim yoluyla kurulan bağdaşıklıktır. Eksiltme bir ögenin söylenmeden bırakılmasıdır; parçada karşıtlık ya da sebep-sonuç bağlacı yoktur; özne başka bir kelimeyle değil zamirle karşılanmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrencinin yazdığı paragrafta bütün cümleler 've, ayrıca, bu nedenle' gibi bağlaçlarla birbirine bağlanmış; ancak paragraf önce çevre kirliliğinden söz edip birden futbol takımlarına, ardından da sınav sistemine geçmektedir. Öğretmenin bu paragraf için yapacağı en doğru tespit aşağıdakilerden hangisidir?",
+     "o": [
+      "Paragrafta biçimsel bağdaşıklık araçları bulunmasına karşın anlamsal tutarlılık yoktur.",
+      "Paragrafta tutarlılık vardır, ancak bağdaşıklık yoktur.",
+      "Paragraf betimleyici anlatıma örnektir.",
+      "Paragraf hem bağdaşık hem tutarlıdır.",
+      "Paragrafın tek sorunu yazım yanlışlarıdır."
+     ],
+     "a": 0,
+     "e": "Bağlaçların varlığı metnin biçimce bağlı (bağdaşık) olduğunu gösterir; ancak konuların ilgisizce değişmesi anlam bütünlüğünü (tutarlılığı) bozar. Bu örnek, bağdaşıklık ile tutarlılığın ayrı kavramlar olduğunu ve bağlaç kullanmanın tek başına iyi metin üretmediğini gösterir. Paragraf tutarlı değildir; sorun yazım değil, anlam bütünlüğüdür.",
+     "l": 3
+    },
+    {
+     "q": "Bir lise öğretmeni anlatım bozukluklarını öğretmek için aşağıdaki yollardan hangisini tercih ederse işlevsel dil bilgisi anlayışına en uygun davranmış olur?",
+     "o": [
+      "Anlatım bozukluğu türlerinin tanımlarını ezberletmek",
+      "Yalnızca test kitaplarından çoktan seçmeli soru çözdürmek",
+      "Bozukluk türlerini tabloya döküp kopyalatmak",
+      "Anlatım bozukluklarını yalnızca sınav öncesinde tekrar etmek",
+      "Öğrencilerin kendi yazılarından seçtiği anlatım bozukluğu örneklerini isimsiz olarak sınıfta tartıştırıp birlikte düzelttirmek"
+     ],
+     "a": 4,
+     "e": "İşlevsel dil bilgisinde öğretimin malzemesi öğrencinin kendi dil kullanımıdır; kendi yazılarındaki bozuklukları tartışmak hem anlamlı hem kalıcı öğrenme sağlar, öğrenci yazma sürecinde aynı hatayı fark etmeyi öğrenir. İsimsiz kullanmak öğrenciyi incitmeyi önler. Tanım ezberi, tablo kopyalama ve yalnız test çözme bağlamsız ve biçimseldir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 'Devrik cümle' konusunu işlerken Necip Fazıl'ın bir dizesini kurallı cümle hâline getirtip iki biçimi sesli okutuyor ve öğrencilere 'Hangisi daha etkili? Neden?' diye soruyor. Bu etkinlik dil bilgisi öğretiminin hangi yönünü öne çıkarır?",
+     "o": [
+      "Hece ölçüsünü hesaplamayı",
+      "Kelimelerin kökenini araştırmayı",
+      "Yazım kurallarını öğretmeyi",
+      "Dil yapılarının anlam ve anlatım etkisine katkısını (üslup işlevini) fark ettirmeyi",
+      "Cümle türlerinin tanımlarını ezberletmeyi"
+     ],
+     "a": 3,
+     "e": "Aynı içeriği kurallı ve devrik biçimde karşılaştırmak, devrik yapının vurgu, ritim ve duygu yoğunluğuna katkısını fark ettirir; bu, dil bilgisinin üslup ve anlatım işleviyle öğretilmesidir. Tanım ezberi, yazım kuralı, köken araştırması ya da hece sayma bu etkinliğin odağı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Yaratıcı yazma etkinlikleriyle ilgili olarak\nI. Bir hikâyeyi tiyatro metnine dönüştürmek, türlerin yapı farklarını fark ettirir.\nII. Yaratıcı yazmada ürün, yazım kurallarına uygunluk dışında hiçbir ölçütle değerlendirilmemelidir.\nIII. Model metinden yazma, öğrencinin türün kalıplarını içselleştirmesine yardımcı olur.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Tür dönüştürme (hikâyeden tiyatroya) anlatım ile diyalog, sahne yönergesi gibi yapı farklarını görünür kılar (I doğru). Model metinden yazma türün kalıplarını içselleştirmeyi sağlar (III doğru). Yaratıcı yazmanın değerlendirilmesinde özgünlük, kurgu tutarlılığı, imge ve dil kullanımı gibi ölçütler de yer alır; yalnızca yazım kuralına indirgemek yaratıcılığı göz ardı eder (II yanlış).",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen deneme türünü öğretirken öğrencilerin denemeyi makale ile karıştırdığını fark ediyor. İki türün farkını öğretmek için en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Aynı konuda yazılmış bir deneme ile bir makaleyi okutup kanıtlama biçimi, üslup ve yazarın kişisel tavrını karşılaştırma tablosunda inceletmek",
+      "İki türün ortaya çıktığı yılları ezberletmek",
+      "Deneme ve makalenin sözlük tanımlarını yazdırmak",
+      "Makaleyi okutmadan yalnızca denemeyi incelemek",
+      "Yalnızca deneme yazarlarının listesini ezberletmek"
+     ],
+     "a": 0,
+     "e": "Deneme kişisel, samimi ve kanıtlama kaygısı taşımayan bir düşünce yazısıdır; makale ise bir görüşü kanıtlarla, nesnel ve sistemli biçimde savunur. Aynı konudaki iki örneği ölçütlere göre karşılaştırmak farkı öğrencinin kendisinin keşfetmesini sağlar. Tanım yazma, yazar listesi ve tarih ezberi metinden kopuktur; tek türü incelemek karşılaştırma imkânı vermez.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci bir romanın kahramanını değerlendirirken 'Bu kahraman kötü biri, çünkü yalan söylüyor.' demekle yetiniyor. Öğretmenin bu öğrencinin karakter çözümlemesini derinleştirmek için sorabileceği en uygun soru aşağıdakilerden hangisidir?",
+     "o": [
+      "'Roman kaç bölümden oluşuyor?'",
+      "'Kahramanın adı nedir?'",
+      "'Romanda kaç kişi yalan söylüyor?'",
+      "'Yazar bu romanı hangi yıl yazmış?'",
+      "'Kahraman hangi koşullar altında yalan söylüyor? Bu davranışın arkasında hangi korku ya da istek olabilir? Romanda bu değişiyor mu?'"
+     ],
+     "a": 4,
+     "e": "Öğrencinin yorumu tek boyutlu ve yargılayıcıdır. Karakterin davranışlarının nedenlerini, koşullarını ve roman boyunca değişimini sorgulamak, onu çok boyutlu bir karakter çözümlemesine yönlendirir ve yorumu metinsel kanıta bağlar. Diğer sorular alt düzey bilgi ya da sayım sorularıdır, çözümlemeyi derinleştirmez.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen, bir şiiri öğrencilerin okumasından önce şiirde geçen bütün imgeleri ve şiirin 'doğru' anlamını ayrıntılı olarak açıklıyor, ardından öğrencilerden şiiri okumalarını istiyor. Bu uygulamanın şiir öğretimi açısından en önemli sakıncası aşağıdakilerden hangisidir?",
+     "o": [
+      "Şiirin sesli okunmasını engellemesi",
+      "Öğrencinin şiirle kendi estetik karşılaşmasını ve yorum kurma fırsatını ortadan kaldırması",
+      "Öğrencilere çok az bilgi vermesi",
+      "Şiiri yalnızca okuma ünitesiyle sınırlaması",
+      "Şiirin dönemini ön plana çıkarması"
+     ],
+     "a": 1,
+     "e": "Şiirin anlamını önceden 'tek doğru' olarak vermek, öğrencinin metinle kendi estetik karşılaşmasını ve yorum kurma sürecini ortadan kaldırır; şiir bir bilgi nesnesine dönüşür. Şiir öğretiminde önce öğrencinin okuması ve tepkisi, ardından rehberli çözümleme ve yorum gelir. Diğer şıklar senaryodaki asıl sorunu yansıtmaz.",
+     "l": 3
+    },
+    {
+     "q": "Bir 10. sınıf öğretmeni roman ünitesinde öğrencilerin uzun romanları okumakta zorlandığını görüyor. Okuma motivasyonunu ve anlamayı artırmak için aşağıdakilerden hangisi en uygun düzenlemedir?",
+     "o": [
+      "Romanın yalnızca internetteki özetini okutmak",
+      "Romanın yalnızca son bölümünü okutmak",
+      "Romanı bölümlere ayıran bir okuma takvimi oluşturup her bölüm sonunda küçük grup tartışması ve okuma günlüğü kullanmak",
+      "Romanı okutmaktan vazgeçip yazarın biyografisini anlatmak",
+      "Romanı bir haftada bitirme koşulu koymak ve okumayanları cezalandırmak"
+     ],
+     "a": 2,
+     "e": "Uzun metinlerde okuma, bölümlere ayrılmış bir takvimle yönetilebilir hâle gelir; düzenli grup tartışmaları ve okuma günlüğü anlamayı destekler, okumayı sosyal ve anlamlı kılar. Özet okutmak estetik deneyimi yok eder; biyografi anlatmak metinden uzaklaştırır; cezalandırıcı süre baskısı motivasyonu düşürür; yalnız son bölüm bütünlüğü bozar.",
+     "l": 2
+    },
+    {
+     "q": "'Ali sabah erkenden kalktı. Pencereyi açtı ve dışarıya baktı. Sonra kahvaltısını yapıp okula gitti.' Bu paragrafta ağırlıklı olarak kullanılan anlatım biçimi ve onu belirleyen temel özellik aşağıdakilerden hangisidir?",
+     "o": [
+      "Öyküleyici anlatım – olayların zaman sırası içinde aktarılması",
+      "Açıklayıcı anlatım – bir kavramın tanımlanması",
+      "Betimleyici anlatım – kişinin iç dünyasının resmedilmesi",
+      "Tartışmacı anlatım – karşıt görüşün çürütülmesi",
+      "Betimleyici anlatım – varlıkların duyularla algılanan özelliklerinin verilmesi"
+     ],
+     "a": 0,
+     "e": "Paragrafta bir kişinin eylemleri ('kalktı, açtı, baktı, gitti') zaman sırası içinde verilmektedir; bu öyküleyici anlatımın belirleyici özelliğidir. Betimleme için varlıkların renk, ses, biçim gibi duyusal özelliklerinin resmedilmesi gerekir; açıklayıcı anlatım bilgi verir; tartışmacı anlatım görüş savunur.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen, öğrencilerinden bir gezi yazısı okuduktan sonra kendi şehirlerini tanıtan bir gezi yazısı yazmalarını, yazıda gözlemlerini betimleme ile, yaşadıklarını öyküleme ile ve şehrin tarihine ilişkin bilgileri açıklama ile vermelerini istiyor. Bu etkinlik öncelikle hangi anlayışı yansıtır?",
+     "o": [
+      "Gezi yazısının yalnızca açıklayıcı anlatımla yazılması",
+      "Yazmanın okumadan bağımsız öğretilmesi",
+      "Anlatım biçimlerinin birbirinden kesin çizgilerle ayrı tutulması",
+      "Dil bilgisinin tanımlarla öğretilmesi",
+      "Okuma-yazma bütünleşmesi ve bir metinde anlatım biçimlerinin işlevsel olarak birlikte kullanılması"
+     ],
+     "a": 4,
+     "e": "Model metinden hareketle aynı türde yazı üretmek okuma ile yazmayı bütünleştirir. Gerçek metinlerde anlatım biçimleri iç içe ve işlevsel olarak kullanılır; gezi yazısı bunun tipik örneğidir. Anlatım biçimlerinin kesin çizgilerle ayrıldığı varsayımı ya da tek biçimle sınırlama gerçek metin yapısına aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen öğrencilerin şiir yazma kaygısını azaltmak ve başlangıç için bir yapı sağlamak amacıyla aşağıdaki etkinliklerden hangisini kullanması en uygundur?",
+     "o": [
+      "Şiirleri sınıf önünde öğretmenin eleştirmesi",
+      "Yazılan şiirleri yalnızca yazım hatalarına göre puanlamak",
+      "Öğrencilerden ilk denemede aruz ölçüsüyle gazel yazmalarını istemek",
+      "Her dizesi 'Ben ...' kalıbıyla başlayan, duyulara dayalı yönergeli bir kalıp şiir yazdırmak",
+      "Şiir yazmayı yalnızca yetenekli öğrencilere bırakmak"
+     ],
+     "a": 3,
+     "e": "Kalıp (yapılandırılmış) şiirler, yönergeli başlangıçlar ve duyusal ipuçları öğrencinin boş sayfa kaygısını azaltır ve herkesin başarılı olabileceği bir başlangıç sunar; zamanla yapı gevşetilerek serbest yazmaya geçilir. İlk denemede aruzla gazel istemek aşırı zordur; yalnız yazım puanlaması, yetenekle sınırlama ve herkesin önünde eleştiri kaygıyı artırır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen tiyatro ünitesinde şu etkinlikleri planlıyor:\nI. Oyunun bir sahnesini sahne yönergelerine göre canlandırmak\nII. Oyundaki bir monoloğu karakterin iç dünyasını yansıtacak tonlamayla seslendirmek\nIII. Oyunun bir sahnesini hikâyeye dönüştürüp anlatıcı eklemek\nBu etkinliklerden hangileri tiyatro metninin türsel özelliklerini fark ettirmeye yöneliktir?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Sahne yönergelerine göre canlandırma (I) ve monoloğu tonlamayla seslendirme (II), tiyatronun sahne ve ses boyutunu yaşatır. Sahneyi hikâyeye dönüştürmek (III) ise tür dönüştürme yoluyla tiyatronun anlatıcısız, diyaloğa dayalı yapısını hikâyenin anlatıcılı yapısıyla karşılaştırma imkânı verir; bu da türsel özellikleri fark ettirir. Üç etkinlik de amaca hizmet eder.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen öğrencilerden bir gazetedeki köşe yazısını incelemelerini, yazarın görüşünü, kullandığı kanıtları ve okuru etkilemek için başvurduğu dil araçlarını belirlemelerini, ardından aynı konuda karşıt görüşü savunan bir köşe yazısı yazmalarını istiyor. Bu etkinlik hangi becerileri birlikte geliştirir?",
+     "o": [
+      "Yalnızca sesli okuma ve akıcılık",
+      "Eleştirel okuma ve tartışmacı-ikna edici yazma",
+      "Yalnızca yazım kuralları",
+      "Hece ölçüsü ve uyak bilgisi",
+      "Masal anlatıcılığı"
+     ],
+     "a": 1,
+     "e": "Bir görüşün kanıtlarını ve ikna araçlarını sorgulamak eleştirel okumadır; karşıt görüşü gerekçelendirerek savunan bir yazı yazmak tartışmacı ve ikna edici yazma becerisidir. Fıkra (köşe yazısı) türünün yapısı da bu süreçte öğrenilir. Diğer şıklar etkinlikle ilgisizdir.",
+     "l": 2
+    },
+    {
+     "q": "Bir lise öğrencisi yazılı anlatım ödevinde 'Kitap okumak insanı geliştirir. Kitap okumak hayal gücünü artırır. Kitap okumak bilgiyi artırır.' biçiminde cümleler kurmuştur. Öğretmenin öğrenciyle yapacağı birebir görüşmede öncelikle ele alması gereken konu aşağıdakilerden hangisidir?",
+     "o": [
+      "Ünlü uyumlarına uyma",
+      "Satır sonunda kelime bölme",
+      "Kesme işaretinin kullanımı",
+      "Cümleler arasında bağlayıcı, gönderim ve eksiltme kullanarak tekrarları azaltma ve düşünceleri ilişkilendirme",
+      "Büyük harflerin kullanımı"
+     ],
+     "a": 3,
+     "e": "Cümleler dil bilgisi bakımından doğru ama aynı özne tekrar ediliyor ve düşünceler arasında ilişki kurulmuyor; metin bağdaşıklık araçlarından yoksun, liste gibidir. Gönderim (bu, o), eksiltme ve bağlayıcılarla (ayrıca, bunun yanında, üstelik) cümleleri bağlamak metni akıcılaştırır. Büyük harf, ünlü uyumu, satır sonu bölme ve kesme işareti burada sorun değildir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen öğrencilerinin bir hikâyedeki zamanın akışını kavramakta zorlandığını görüyor; hikâye geriye dönüşlerle (geri dönüş tekniğiyle) kurulmuştur. Bu güçlüğü gidermek için en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Hikâyenin yazarının biyografisini okutmak",
+      "Geri dönüş tekniğinin tanımını ezberletmek",
+      "Olayları önce metindeki anlatım sırasıyla, sonra kronolojik sırayla iki ayrı zaman çizelgesine yerleştirip karşılaştırtmak",
+      "Hikâyeyi atlayıp daha kısa bir hikâyeye geçmek",
+      "Yalnızca hikâyenin son paragrafını okutmak"
+     ],
+     "a": 2,
+     "e": "Anlatım sırası (olay örgüsünün sunuluş düzeni) ile kronolojik sıra (olayların gerçekleşme düzeni) arasındaki farkı görselleştirmek, geri dönüşün nasıl çalıştığını ve yazarın bu tekniği neden seçtiğini kavratır. Metinden kaçmak, tanım ezberi, yalnız son paragraf ya da biyografi güçlüğü gidermez.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci dörtlüklerden oluşan, her dizesi on bir heceli ve 'abab' uyak düzenli bir şiirin ahengini yalnızca 'Kafiyeleri var, o yüzden ahenkli.' diye açıklıyor. Öğretmenin öğrencinin ahenk kavramını genişletmek için yönelteceği en uygun yönlendirme aşağıdakilerden hangisidir?",
+     "o": [
+      "'Kafiyeler ahengi tek başına sağlar, başka bir şeye bakmana gerek yok.'",
+      "'Hece ölçüsünün ritmine, dizelerdeki ses tekrarlarına ve redife de bak; bunlar şiirin ahengine nasıl katkı sağlıyor?'",
+      "'Şiirdeki kelimelerin anlamlarını sözlükten bul.'",
+      "'Şairin doğduğu yeri araştır.'",
+      "'Şiirin konusunu yazman yeterli.'"
+     ],
+     "a": 1,
+     "e": "Şiirde ahenk yalnız uyaktan değil; ölçü (ritim), redif, aliterasyon ve asonans gibi ses tekrarları, ses uyumu ve dizelerin duraklarından da doğar. Öğrenciyi bu unsurlara yöneltmek kavramı genişletir. Kafiyeyi tek ölçüt saymak yanılgıyı pekiştirir; diğer yönlendirmeler ahenk kavramıyla ilgisizdir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen öğretici metinler ünitesinde öğrencilerin anı ile biyografiyi karıştırdığını görüyor. İki türü ayırt etmede öğrencilere verilecek en belirleyici ölçüt aşağıdakilerden hangisidir?",
+     "o": [
+      "Anıda yazar kendi yaşadığı ya da tanık olduğu olayları aktarır; biyografide ise başka bir kişinin hayatı anlatılır.",
+      "Anı yalnızca ünlü kişilerce, biyografi yalnızca öğrencilerce yazılır.",
+      "Anı yalnızca şiir biçiminde, biyografi yalnızca roman biçiminde yazılır.",
+      "Anıda gerçek kişiler yer almaz, biyografide yer alır.",
+      "Biyografi kurmaca, anı tamamen hayal ürünüdür."
+     ],
+     "a": 0,
+     "e": "Anı, yazarın kendi yaşadığı ya da tanık olduğu olayları, kendi bakış açısıyla aktardığı türdür; biyografi ise bir kişinin hayatının başka biri tarafından belgelere dayanarak yazılmasıdır (kişinin kendi hayatını bütünüyle anlatması otobiyografidir). Her iki tür de gerçeğe dayanır ve düz yazıyla yazılır; diğer şıklardaki ayrımlar yanlıştır.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}
