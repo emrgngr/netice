@@ -375,7 +375,7 @@ Future<PodcastEpisode?> _aiPodcast(BuildContext context, {LibraryNote? note, Top
     ),
   );
   try {
-    final a = await SinavAi.podcast(p, title: title, text: text, minutes: length.minutes, quiz: quizCount);
+    final a = await SinavAi.podcast(p, title: title, text: text, minutes: length.minutes, quiz: quizCount, shared: topic != null);
     if (cancelled || !context.mounted) return null;
     Navigator.of(context, rootNavigator: true).pop();
     final e = PodcastBuilder.fromAi(

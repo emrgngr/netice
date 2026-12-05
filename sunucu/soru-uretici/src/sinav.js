@@ -68,7 +68,7 @@ export function parseSinavRequest(body) {
     const text = str(body.text, SINAV_LIMITS.maxPodcastText);
     if (text.split(/\s+/).filter(Boolean).length < 15) throw new SinavError("too_short", "Text is too short");
     const minutes = [4, 8, 15].includes(Number(body.minutes)) ? Number(body.minutes) : 8;
-    return { kind, lang, exam, title: str(body.title, 160), text, minutes, quiz: Math.max(0, Math.min(4, Math.round(Number(body.quiz) || 0))) };
+    return { kind, lang, exam, title: str(body.title, 160), text, minutes, quiz: Math.max(0, Math.min(4, Math.round(Number(body.quiz) || 0))), shared: body.shared === true };
   }
   if (kind === "summary") {
     const text = str(body.text, SINAV_LIMITS.maxPodcastText);

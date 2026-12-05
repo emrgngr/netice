@@ -97,6 +97,9 @@ class Library extends ChangeNotifier {
   double speed = 1.0;
   bool twoVoices = true;
 
+  /// Stüdyo ses (ElevenLabs) kullanılsın mı; kapalıysa hep cihazın sesi.
+  bool studio = true;
+
   /// Podcast metnini yapay zekâ yazsın mı (son seçim hatırlanır).
   bool podcastAi = true;
 
@@ -146,6 +149,7 @@ class Library extends ChangeNotifier {
       }
       speed = ((j['hiz'] as num?)?.toDouble() ?? 1.0).clamp(.75, 2.0);
       twoVoices = j['ikiSes'] != false;
+      studio = j['studyo'] != false;
       podcastAi = j['podYz'] != false;
       voiceA = '${j['sesA'] ?? ''}';
       voiceB = '${j['sesB'] ?? ''}';
@@ -166,6 +170,7 @@ class Library extends ChangeNotifier {
           'konumlar': positions,
           'hiz': speed,
           'ikiSes': twoVoices,
+          'studyo': studio,
           'podYz': podcastAi,
           'sesA': voiceA,
           'sesB': voiceB,
@@ -225,6 +230,11 @@ class Library extends ChangeNotifier {
 
   void setSpeed(double v) {
     speed = v.clamp(.75, 2.0);
+    _changed();
+  }
+
+  void setStudio(bool v) {
+    studio = v;
     _changed();
   }
 

@@ -66,6 +66,8 @@ class ProFeature {
         ProFeature(tr('Hiç reklam yok'), tr('Ana sayfa, test arası ve hap kartlarında reklam gösterilmez.')),
         ProFeature(tr('Daha çok yapay zekâ'),
             tr('Ücretsiz sürümde ayda {0} hak; Pro\'da {1}, Pro + Yapay Zekâ\'da {2}.', [SinavPro.aiLimitFree, SinavPro.aiLimitPro, SinavPro.aiLimitProAi])),
+        ProFeature(tr('Stüdyo sesli podcast'),
+            tr('Konu podcastleri sınırsız stüdyo sesle; kendi notlarından ayda 10 (Pro + Yapay Zekâ\'da 30). Ücretsiz sürümde ayda 2.')),
         ProFeature(tr('Yanlışımı açıkla'), tr('Yanlış yaptığın sorunun adım adım açıklaması ve benzer soru.')),
         ProFeature(tr('Fotoğraftan soru çöz'), tr('Kitaptaki soruyu çek, çözümü ve konusunu gör.')),
         ProFeature(tr('Podcast özeti'), tr('Notlarından ve konulardan iki sunuculu sesli özet.')),
@@ -120,6 +122,10 @@ class SinavPro extends ChangeNotifier {
   String get serverPlan => plan?.server ?? 'free';
 
   int get aiLimit => plan?.aiLimit ?? aiLimitFree;
+
+  /// Aylık stüdyo sesli not podcasti hakkı (sunucudaki SES_*_LIMIT ile aynı).
+  /// Uygulamadaki konuların podcastleri Pro'da sınırsızdır.
+  int get studioLimit => switch (plan) { ProPlan.aiYearly => 30, ProPlan.monthly || ProPlan.yearly => 10, null => 2 };
 
   /// Mağazadan okunan fiyatlar (ürün kimliği → ürün).
   final products = <String, ProductDetails>{};

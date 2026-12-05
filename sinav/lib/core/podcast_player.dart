@@ -2,11 +2,13 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:audio_service/audio_service.dart';
+import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 
 import 'library.dart';
 import 'podcast.dart';
+import 'studio_voice.dart';
 import '../l10n/l10n.dart';
 
 /// Podcast oynatıcı: bölümü cihazın konuşma motoruyla satır satır okur.
@@ -60,6 +62,10 @@ class PodcastPlayer extends BaseAudioHandler {
   final revision = ValueNotifier<int>(0);
 
   final FlutterTts _tts = FlutterTts();
+
+  /// Stüdyo ses dosyalarını çalan oynatıcı (ilk kullanımda açılır).
+  AudioPlayer? _audio;
+  Completer<void>? _audioDone;
   bool _ttsReady = false;
 
   PodcastEpisode? episode;
@@ -249,6 +255,32 @@ class PodcastPlayer extends BaseAudioHandler {
       try {
         await _tts.stop();
       } catch (_) {}
+      try {
+        await _audio?.stop();
+      } catch (_) {}
+      if (_audioDone?.isCompleted == false) _audioDone!.complete();
+    }
+  }
+
+  /// Satırın stüdyo sesi hazırsa onu çalar; değilse false döner.
+  Future<bool> _playStudio(int chapterIndex, int lineIndex) async {
+    final e = episode;
+    if (e == null || !_lib.studio) return false;
+    final f = StudioVoice.instance.fileFor(e, chapterIndex, lineIndex);
+    if (f == null) return false;
+    try {
+      final a = _audio ??= AudioPlayer()..setReleaseMode(ReleaseMode.stop);
+      final done = _audioDone = Completer<void>();
+      final sub = a.onPlayerComplete.listen((_) {
+        if (!done.isCompleted) done.complete();
+      });
+      await a.setPlaybackRate(_lib.speed.clamp(0.5, 2.0));
+      await a.play(DeviceFileSource(f.path));
+      await done.future.timeout(const Duration(minutes: 3), onTimeout: () {});
+      await sub.cancel();
+      return true;
+    } catch (_) {
+      return false;
     }
   }
 
@@ -262,7 +294,10 @@ class PodcastPlayer extends BaseAudioHandler {
         await Future<void>.delayed(Duration(seconds: l.pause));
         if (gen != _gen) return;
       }
-      await _speak(l);
+      if (!await _playStudio(chapter, line)) {
+        if (gen != _gen) return;
+        await _speak(l);
+      }
       if (gen != _gen) return;
       // Sonraki satır.
       if (line + 1 < e.chapters[chapter].lines.length) {

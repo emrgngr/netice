@@ -133,11 +133,13 @@ class SinavAi {
 
   /// Podcast: metin gerçekten özetlenir, iki sunuculu sohbete çevrilir.
   /// [minutes] 4, 8 ya da 15; [quiz] sonda sorulacak soru sayısı (0–4).
-  static Future<AiAnswer> podcast(Progress p, {required String title, required String text, required int minutes, int quiz = 0}) => _send(p, {
+  static Future<AiAnswer> podcast(Progress p, {required String title, required String text, required int minutes, int quiz = 0, bool shared = false}) => _send(p, {
         'kind': 'podcast',
         'title': title,
         'text': text.length > 24000 ? text.substring(0, 24000) : text,
         'minutes': minutes,
         'quiz': quiz,
+        // Uygulamadaki konu: metin herkes için aynı, sunucuda saklanır (stüdyo sesi de paylaşılır).
+        if (shared) 'shared': true,
       });
 }

@@ -22,6 +22,7 @@ import {
   quotaCost,
 } from "./lib.js";
 import { SLIDES_PROMPT, buildSlidesContent, cleanSlides, slidesSchema } from "./slides.js";
+import { SesError, handleSesRequest, parseSesRequest } from "./sinav_ses.js";
 import { SINAV_SYSTEM, SinavError, cleanSinav, parseSinavRequest, sinavCost, sinavModel, sinavPrompt, sinavSchema } from "./sinav.js";
 
 const DEFAULT_APP_KEY = "netice-app-1";
@@ -78,6 +79,7 @@ export default {
       return json({ ok: true, service: "netice-soru", model: pickModel(env, "generate", {}) });
     }
     if (request.method === "POST" && url.pathname === "/sinav") return handleSinav(request, env);
+    if (request.method === "POST" && url.pathname === "/sinav/ses") return handleSes(request, env);
     if (request.method !== "POST" || url.pathname !== "/uret") return fail("not_found", "Not found", 404);
 
     if (request.headers.get("x-netice-app") !== (env.APP_KEY || DEFAULT_APP_KEY)) {
@@ -260,6 +262,16 @@ export async function handleSinav(request, env) {
     allMonth: Number(env.SINAV_MONTHLY_LIMIT) || 3000,
   };
   const need = sinavCost(req.kind, req);
+  // Uygulamadaki konuların podcast metni herkes için aynıdır: 90 gün saklanır,
+  // böylece stüdyo sesleri de paylaşılır ve tekrar istenince kotadan düşülmez.
+  const shareKey = kv && req.kind === "podcast" && req.shared ? `spc:${await sha40(JSON.stringify([req.lang, req.minutes, req.quiz, req.title, req.text]))}` : null;
+  if (shareKey) {
+    const hit = await kv.get(shareKey);
+    if (hit) {
+      const usedNow = await readCount(kv, keys.device);
+      return json({ ...JSON.parse(hit), cost: 0, used: usedNow, limit: limits.device, cached: true });
+    }
+  }
   const [usedDevice, usedIp, usedAll] = await Promise.all([readCount(kv, keys.device), readCount(kv, keys.ip), readCount(kv, keys.allMonth)]);
   if (usedDevice + need > limits.device) return json({ error: "quota", message: "Monthly limit reached", used: usedDevice, limit: limits.device }, 429);
   if (usedIp + need > limits.ip || usedAll + need > limits.allMonth) return fail("busy", "Daily limit reached, try again tomorrow", 429);
@@ -295,10 +307,40 @@ export async function handleSinav(request, env) {
   }
   const result = cleanSinav(req.kind, parsed);
   await Promise.all([
+    shareKey ? kv.put(shareKey, JSON.stringify(result), { expirationTtl: 90 * 24 * 3600 }) : null,
     addCount(kv, keys.device, need, 40 * 24 * 3600),
     addCount(kv, keys.ip, need, 2 * 24 * 3600),
     addCount(kv, keys.allMonth, need, 40 * 24 * 3600),
   ]);
   console.log(JSON.stringify({ month, app: "sinav", kind: req.kind, model, in: response.usage?.input_tokens, out: response.usage?.output_tokens }));
   return json({ ...result, cost: need, used: usedDevice + need, limit: limits.device });
+}
+
+async function sha40(text) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 40);
+}
+
+/** Netice Sınav stüdyo ses: podcast satırlarını ElevenLabs ile seslendirir (bkz. sinav_ses.js). */
+export async function handleSes(request, env) {
+  if (request.headers.get("x-netice-app") !== (env.SINAV_APP_KEY || "netice-sinav-1")) return fail("forbidden", "Unknown client", 403);
+  const device = request.headers.get("x-netice-device") || "";
+  if (!/^[A-Za-z0-9-]{8,64}$/.test(device)) return fail("bad_device", "Device id missing", 400);
+  if (!env.ELEVENLABS_API_KEY) return fail("not_configured", "Voice service is not configured yet", 503);
+  let req;
+  try {
+    req = parseSesRequest(await request.json());
+  } catch (e) {
+    if (e instanceof SesError) return fail(e.code, e.message, e.status);
+    return fail("bad_request", "Invalid JSON", 400);
+  }
+  const { month } = periods();
+  try {
+    const r = await handleSesRequest(req, { env, kv: env.KOTA, device, plan: request.headers.get("x-netice-plan") || "free", month, fetcher: fetch, readCount, addCount });
+    return json(r.body, r.status);
+  } catch (e) {
+    if (e instanceof SesError) return fail(e.code, e.message, e.status);
+    console.error("ses", String(e?.message || e));
+    return fail("upstream", "Voice service error", 502);
+  }
 }

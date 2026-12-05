@@ -64,6 +64,7 @@ List<ReleaseNote> releaseNotes() => [
         ReleaseItem(tr('Fiziki yeterlilik kronometresi, mülakat provası, nöbet modu ve terfi takvimi.')),
         ReleaseItem(tr('Düello kodları tüm sınavlarda çalışır.')),
         ReleaseItem(tr('Kütüphanede "Özet çıkar": notundan yapay zekâyla bölüm bölüm özet, hap kartları, kavramlar ve sorular.')),
+        ReleaseItem(tr('Podcast\'te stüdyo ses: iki sunucu gerçek insan sesiyle konuşur; konu podcastleri Pro\'da sınırsız.')),
         ReleaseItem(tr('Netice Sınav Pro: reklamsız kullanım ve daha çok yapay zekâ hakkı (satışa açıldığında Profil\'den).')),
       ]),
       ReleaseNote('1.0.0', [
