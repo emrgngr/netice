@@ -28,7 +28,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      # Zamanlanmış çalışma varsayılan daldan (main) başlar; betikler ilk-surum dalında.
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event_name == 'schedule' && 'ilk-surum' || '' }}
       - name: osym.py denetimi
         run: python3 tool/takvim/osym_test.py
       - name: reklamlar dalını al
