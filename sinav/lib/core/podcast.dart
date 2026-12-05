@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import 'mevzuat.dart';
 import 'models.dart';
 
 /// Podcast uzunluğu. Türkçe konuşma ortalama dakikada ~130 kelime.
@@ -286,7 +287,7 @@ class PodcastBuilder {
       text: text,
       source: 'konu:${t.id}',
       length: length,
-      quiz: t.questions.take(quizCount).toList(),
+      quiz: validQuestions(t.questions).take(quizCount).toList(),
       now: now,
     );
     final extra = <PodChapter>[

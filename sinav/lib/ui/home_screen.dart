@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
+import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/progress.dart';
 import 'daily_pack_screen.dart';
@@ -20,9 +21,11 @@ import 'collection_screen.dart';
 import 'score_screen.dart';
 import 'tools_screen.dart';
 import 'scope.dart';
+import 'security_screen.dart';
 import 'shell.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
+import 'update_ui.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 
@@ -58,6 +61,9 @@ class HomeScreen extends StatelessWidget {
     final weak = p.weakTopics(exam.id);
 
     final left = <Widget>[
+      // Yeni sürüm ve mevzuat değişikliği kartları (yoksa yer kaplamaz).
+      const UpdateBanner(),
+      const MevzuatBanner(),
       _Hero(p: p),
       const SizedBox(height: 16),
       IntrinsicHeight(
@@ -143,7 +149,7 @@ class HomeScreen extends StatelessWidget {
   }
 
   static void _weakTest(BuildContext context, Progress p, List<Topic> weak) {
-    final qs = [for (final t in weak) ...t.questions];
+    final qs = validQuestions([for (final t in weak) ...t.questions]);
     Navigator.of(context).push(MaterialPageRoute(
       builder: (_) => QuizScreen(title: tr('Zayıf konular testi'), examId: p.activeExam, questions: qs, mode: QuizMode.practice),
     ));
@@ -262,7 +268,7 @@ class _Hero extends StatelessWidget {
             child: Text(
               next == null
                   ? tr('Bu sınavın içeriği yakında geliyor. Geri sayım, hedef ve odak modu şimdiden çalışıyor.')
-                  : tr('Bugün: {0} · {1} hap bilgi · {2} soru', [next.title, next.haps.length, next.questions.length]),
+                  : tr('Bugün: {0} · {1} hap bilgi · {2} soru', [next.title, next.haps.length, validQuestions(next.questions).length]),
               style: const TextStyle(color: Colors.white, fontSize: 14, height: 1.35, fontWeight: FontWeight.w500),
             ),
           ),
@@ -355,6 +361,7 @@ class _QuickGrid extends StatelessWidget {
     void push(Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
     final examId = p.activeExam;
     final items = [
+      if (p.exam.group == 'Güvenlik') QuickTile(icon: Icons.shield_outlined, label: tr('Güvenlik\nmerkezi'), onTap: () => push(const SecurityScreen())),
       QuickTile(icon: Icons.menu_book_outlined, label: tr('Konu\nözetleri'), onTap: () => Shell.go(context, 1)),
       QuickTile(icon: Icons.medication_outlined, label: tr('Hap\nbilgi'), onTap: () => push(HapScreen(title: tr('Hap bilgi'), haps: Content.hapsOf(examId)))),
       QuickTile(icon: Icons.timer_outlined, label: tr('Deneme'), onTap: () => Shell.go(context, 2)),

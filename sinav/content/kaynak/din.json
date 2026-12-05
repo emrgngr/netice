@@ -1,0 +1,3026 @@
+{
+ "id": "din",
+ "name": "Din Kültürü ve Ahlak Bilgisi",
+ "color": "0xFF0D9488",
+ "topics": [
+  {
+   "id": "din_kader",
+   "title": "Kader İnancı",
+   "minutes": 6,
+   "summary": [
+    [
+     "Evrendeki ölçü ve düzen",
+     "Allah evreni ve içindeki her şeyi belli bir ölçü, düzen ve uyum içinde yaratmıştır. Gece ile gündüzün art arda gelmesi, mevsimlerin oluşması, gezegenlerin yörüngelerinde dönmesi bu düzenin örnekleridir. Kur'an'da \"Biz her şeyi bir ölçüye göre yarattık.\" (Kamer suresi, 49. ayet) buyrulur."
+    ],
+    [
+     "Evrendeki yasalar",
+     "Allah'ın evrende koyduğu değişmez yasalara sünnetullah denir. Fiziksel yasalar (yer çekimi, suyun belli sıcaklıkta kaynaması), biyolojik yasalar (canlıların doğması, büyümesi, ölmesi) ve toplumsal yasalar (adaletin toplumu güçlendirmesi, haksızlığın çöküşe götürmesi) bunlardandır. İnsan bu yasaları öğrenerek bilim ve teknolojide ilerler."
+    ],
+    [
+     "Kader ve kaza",
+     "Kader; Allah'ın ezelden ebede kadar olmuş ve olacak her şeyi, zamanını, yerini ve özelliklerini önceden bilmesi ve belirlemesidir. Kaza ise takdir edilen bu şeylerin zamanı gelince Allah tarafından yaratılması, gerçekleştirilmesidir. Kader ve kazaya iman, imanın esaslarından biridir."
+    ],
+    [
+     "İnsanın iradesi ve sorumluluğu",
+     "İnsan akıl ve irade sahibi bir varlıktır; iyiyi ve kötüyü seçme özgürlüğüne (cüz'i irade) sahiptir. Allah'ın her şeyi kuşatan sonsuz iradesine külli irade denir. Allah'ın her şeyi bilmesi insanı belli bir davranışa zorlamaz. İnsan kendi seçimlerinden sorumludur: \"İnsan için ancak çalıştığının karşılığı vardır.\" (Necm suresi, 39. ayet)"
+    ],
+    [
+     "Sorumluluğun şartları",
+     "Dinî sorumluluk için akıllı olmak, ergenlik çağına girmek (buluğ) ve dinin hükümlerinden haberdar olmak gerekir. Akıl hastası, küçük çocuk gibi iradesini kullanamayanlar dinen sorumlu tutulmaz. İnsan, iradesi dışında gerçekleşen olaylardan (doğduğu yer, anne-babası, ten rengi gibi) sorumlu değildir."
+    ],
+    [
+     "Kaderle ilgili kavramlar",
+     "Ömür: canlının doğumundan ölümüne kadar geçen süre. Ecel: ömrün sona erdiği an. Rızık: Allah'ın canlılara verdiği yiyecek, içecek, sağlık, bilgi gibi her türlü nimet; insan rızkını helal yoldan çalışarak kazanmalıdır. Tevekkül: üzerine düşen her şeyi yaptıktan sonra sonucu Allah'a bırakmak. Peygamberimizin \"Deveni bağla, sonra tevekkül et.\" sözü önce tedbir almayı öğütler."
+    ],
+    [
+     "Tedbir ve sorumluluk",
+     "Kadere inanmak tembelliğe gerekçe olamaz. Hastalığa karşı tedavi olmak, depreme dayanıklı bina yapmak, emniyet kemeri takmak gibi tedbirler hem akla hem dine uygundur. Olumsuz sonuçları kadere yüklemek yerine insan kendi ihmalini sorgulamalıdır."
+    ],
+    [
+     "Kader inancının kazandırdıkları",
+     "Kader inancı insanı başarıda kibirden, başarısızlıkta ümitsizlikten korur. Sabırlı, umutlu ve çalışkan olmayı öğretir; sıkıntılar karşısında insana iç huzuru verir."
+    ],
+    [
+     "Ayete'l-Kürsî ve anlamı",
+     "Ayete'l-Kürsî, Bakara suresinin 255. ayetidir. Bu ayette Allah'ın diri (Hayy) ve her şeyi ayakta tutan (Kayyûm) olduğu, O'nu uyuklama ve uykunun tutmadığı, göklerde ve yerde ne varsa O'na ait olduğu, izni olmadan kimsenin şefaat edemeyeceği, bilgisinin her şeyi kuşattığı ve kürsüsünün gökleri ve yeri kapladığı anlatılır."
+    ]
+   ],
+   "mustKnow": [
+    "Kader: Allah'ın olacak her şeyi önceden bilmesi ve belirlemesi; kaza: bunların zamanı gelince gerçekleşmesi.",
+    "Allah'ın evrene koyduğu değişmez yasalar: sünnetullah (fiziksel, biyolojik, toplumsal yasalar).",
+    "Cüz'i irade: insanın seçme özgürlüğü; külli irade: Allah'ın sonsuz iradesi.",
+    "Sorumluluğun şartları: akıl, ergenlik (buluğ), dinî hükümlerden haberdar olmak.",
+    "Ömür: doğumdan ölüme süre; ecel: ömrün bittiği an; rızık: Allah'ın verdiği her türlü nimet.",
+    "Tevekkül: önce tedbir ve çalışma, sonra sonucu Allah'a bırakmak (\"Deveni bağla, sonra tevekkül et.\").",
+    "\"Biz her şeyi bir ölçüye göre yarattık.\" — Kamer suresi 49.",
+    "Ayete'l-Kürsî: Bakara suresi 255. ayet; Allah'ın sıfatlarını anlatır."
+   ],
+   "haps": [
+    {
+     "f": "Kaza nedir?",
+     "b": "Allah'ın ezelde takdir ettiği şeylerin zamanı gelince gerçekleşmesi (yaratılması).",
+     "hot": true
+    },
+    {
+     "f": "Sünnetullah ne demektir?",
+     "b": "Allah'ın evrene koyduğu değişmez yasalar (fiziksel, biyolojik, toplumsal).",
+     "hot": true
+    },
+    {
+     "f": "Cüz'i irade nedir?",
+     "b": "İnsanın iyiyi ya da kötüyü seçme özgürlüğü; insan bu seçimlerinden sorumludur."
+    },
+    {
+     "f": "Ecel ile ömür arasındaki fark nedir?",
+     "b": "Ömür doğumdan ölüme kadar geçen süre; ecel bu sürenin sona erdiği andır."
+    },
+    {
+     "f": "Tevekkülü özetleyen hadis hangisidir?",
+     "b": "\"Deveni bağla, sonra tevekkül et.\" Önce tedbir, sonra Allah'a güven.",
+     "hot": true
+    },
+    {
+     "f": "Ayete'l-Kürsî hangi surenin kaçıncı ayetidir?",
+     "b": "Bakara suresi, 255. ayet."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Allah'ın ezelden ebede kadar olmuş ve olacak her şeyi, zamanını, yerini ve özelliklerini önceden bilmesi ve belirlemesine ne ad verilir?",
+     "o": [
+      "Kader",
+      "Rızık",
+      "Ecel",
+      "Kaza",
+      "Tevekkül"
+     ],
+     "a": 0,
+     "e": "Allah'ın her şeyi önceden bilip belirlemesine kader denir; bunların zamanı gelince gerçekleşmesi ise kazadır.",
+     "l": 1
+    },
+    {
+     "q": "Allah'ın takdir ettiği şeylerin zamanı geldiğinde yaratılması ve gerçekleşmesine ne denir?",
+     "o": [
+      "Kaza",
+      "Ömür",
+      "Sünnetullah",
+      "Kader",
+      "İrade"
+     ],
+     "a": 0,
+     "e": "Takdir edilen şeylerin vakti gelince gerçekleşmesi kazadır.",
+     "l": 1
+    },
+    {
+     "q": "Canlının doğumundan ölümüne kadar geçen süreye ne ad verilir?",
+     "o": [
+      "Rızık",
+      "Tevekkül",
+      "Ömür",
+      "Kaza",
+      "Ecel"
+     ],
+     "a": 2,
+     "e": "Doğumdan ölüme kadar geçen süre ömürdür; bu sürenin bittiği an ise eceldir.",
+     "l": 1
+    },
+    {
+     "q": "Bir canlının ömrünün sona erdiği ana ne denir?",
+     "o": [
+      "Ömür",
+      "Kader",
+      "Rızık",
+      "Nisap",
+      "Ecel"
+     ],
+     "a": 4,
+     "e": "Ömrün sona erdiği vakit eceldir.",
+     "l": 1
+    },
+    {
+     "q": "Üzerine düşen her şeyi yaptıktan sonra sonucu Allah'a bırakmaya ne ad verilir?",
+     "o": [
+      "Tevekkül",
+      "Tembellik",
+      "Külli irade",
+      "Kaza",
+      "Ecel"
+     ],
+     "a": 0,
+     "e": "Tevekkül, önce gerekli tedbir ve çabayı gösterip sonra Allah'a güvenmektir.",
+     "l": 1
+    },
+    {
+     "q": "Allah'ın evrene koyduğu değişmez yasalara ne ad verilir?",
+     "o": [
+      "Sünnetullah",
+      "Cüz'i irade",
+      "Sadaka",
+      "Tefsir",
+      "Ecel"
+     ],
+     "a": 0,
+     "e": "Evrendeki fiziksel, biyolojik ve toplumsal yasaların bütününe sünnetullah denir.",
+     "l": 1
+    },
+    {
+     "q": "\"Biz her şeyi bir ölçüye göre yarattık.\" ayetinde vurgulanan düşünce aşağıdakilerden hangisidir?",
+     "o": [
+      "Evrende bir ölçü ve düzen olduğu",
+      "Doğa olaylarının rastgele gerçekleştiği",
+      "İnsanın sorumluluktan muaf olduğu",
+      "Kaderin tembelliği gerektirdiği",
+      "Rızkın yalnızca para olduğu"
+     ],
+     "a": 0,
+     "e": "Kamer suresi 49. ayet, Allah'ın her şeyi belli bir ölçü ve düzen içinde yarattığını bildirir.",
+     "l": 1
+    },
+    {
+     "q": "İnsanın iyi ya da kötü davranışlardan birini seçme özgürlüğüne ne ad verilir?",
+     "o": [
+      "Sünnetullah",
+      "Cüz'i irade",
+      "Kaza",
+      "Ecel",
+      "Külli irade"
+     ],
+     "a": 1,
+     "e": "İnsana verilen sınırlı seçme gücüne cüz'i irade denir.",
+     "l": 1
+    },
+    {
+     "q": "Ayete'l-Kürsî hangi surede yer alır?",
+     "o": [
+      "Fâtiha",
+      "Asr",
+      "Mâûn",
+      "Bakara",
+      "Kevser"
+     ],
+     "a": 3,
+     "e": "Ayete'l-Kürsî, Bakara suresinin 255. ayetidir.",
+     "l": 1
+    },
+    {
+     "q": "Peygamberimizin \"Deveni bağla, sonra tevekkül et.\" sözüyle öğütlediği tutum aşağıdakilerden hangisidir?",
+     "o": [
+      "Malı başkalarına emanet etmek",
+      "Önce tedbir alıp sonra Allah'a güvenmek",
+      "Hiçbir tedbir almadan beklemek",
+      "Sonucu tamamen şansa bırakmak",
+      "Hayvanları serbest bırakmak"
+     ],
+     "a": 1,
+     "e": "Hadis, tedbiri ihmal etmeden çalıştıktan sonra Allah'a güvenmeyi öğütler.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi biyolojik yasalara örnektir?",
+     "o": [
+      "Cisimlerin yere düşmesi",
+      "Dünya'nın Güneş etrafında dönmesi",
+      "Adaletin toplumu güçlendirmesi",
+      "Suyun 100 °C'de kaynaması",
+      "Canlıların doğup büyümesi ve ölmesi"
+     ],
+     "a": 4,
+     "e": "Canlıların doğum, büyüme ve ölüm süreçleri biyolojik yasalara bağlıdır; diğerlerinin çoğu fiziksel ya da toplumsal yasadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Haksızlık ve adaletsizliğin yaygınlaştığı toplumlar zamanla çöker.\" ifadesi hangi tür yasaya örnektir?",
+     "o": [
+      "Toplumsal yasa",
+      "Kimyasal yasa",
+      "Fiziksel yasa",
+      "Astronomik yasa",
+      "Biyolojik yasa"
+     ],
+     "a": 0,
+     "e": "Toplumların yükselişi ve çöküşüyle ilgili kurallar toplumsal yasalardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi fiziksel yasalara örnek gösterilemez?",
+     "o": [
+      "Gece ile gündüzün oluşması",
+      "Yer çekimi nedeniyle cisimlerin düşmesi",
+      "Suyun ısıtılınca buharlaşması",
+      "Canlıların zamanla yaşlanması",
+      "Mevsimlerin art arda gelmesi"
+     ],
+     "a": 3,
+     "e": "Canlıların yaşlanması biyolojik bir yasadır; diğerleri fiziksel yasalara örnektir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi dinen sorumlu olmanın şartlarından biri değildir?",
+     "o": [
+      "İradesini kullanabilecek durumda olmak",
+      "Ergenlik çağına girmek",
+      "Dinî hükümlerden haberdar olmak",
+      "Akıllı olmak",
+      "Zengin olmak"
+     ],
+     "a": 4,
+     "e": "Dinî sorumluluk için akıl, ergenlik ve bilgi şarttır; zenginlik genel sorumluluğun şartı değildir.",
+     "l": 2
+    },
+    {
+     "q": "İnsan aşağıdakilerden hangisinden dolayı sorumlu tutulmaz?",
+     "o": [
+      "Arkadaşına yalan söylemesi",
+      "Derslerini ihmal etmesi",
+      "Sözünü tutmaması",
+      "Doğduğu ülke ve ailesi",
+      "Kul hakkı yemesi"
+     ],
+     "a": 3,
+     "e": "İnsan iradesi dışında gerçekleşen doğduğu yer, ailesi, ten rengi gibi durumlardan sorumlu değildir.",
+     "l": 2
+    },
+    {
+     "q": "Kader inancının insana kazandırdıklarıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Başarıda kibirden korur.",
+      "Başarısızlıkta ümitsizlikten korur.",
+      "Sıkıntılarda sabrı öğretir.",
+      "Çalışmayı gereksiz kılar.",
+      "İç huzuru sağlar."
+     ],
+     "a": 3,
+     "e": "Kader inancı tembelliğe değil çalışmaya ve tedbire yönlendirir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci sınava hiç hazırlanmadan girdiği için başarısız olduğunu fark etmesine rağmen \"Kaderimde varmış.\" diyor. Bu öğrencinin tutumu için ne söylenebilir?",
+     "o": [
+      "Sünnetullaha uygun davranmıştır.",
+      "Cüz'i iradesini en iyi şekilde kullanmıştır.",
+      "Kendi ihmalini kadere yüklemektedir.",
+      "Gerekli tedbiri almıştır.",
+      "Tevekkülü doğru anlamıştır."
+     ],
+     "a": 2,
+     "e": "İnsan kendi seçimlerinden sorumludur; çalışmayı ihmal edip sonucu kadere bağlamak doğru değildir.",
+     "l": 2
+    },
+    {
+     "q": "\"İnsan için ancak çalıştığının karşılığı vardır.\" ayeti aşağıdaki kavramlardan hangisiyle en yakından ilgilidir?",
+     "o": [
+      "Kaza",
+      "Sorumluluk ve emek",
+      "Ecel",
+      "Ömür uzunluğu",
+      "Evrendeki fiziksel düzen"
+     ],
+     "a": 1,
+     "e": "Necm suresi 39. ayet, insanın emeği ve seçimleriyle karşılık bulacağını vurgular.",
+     "l": 2
+    },
+    {
+     "q": "Deprem bölgesinde yaşayan bir ailenin evini depreme dayanıklı hâle getirmesi aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Sünnetullahı değiştirme",
+      "Tevekkülü terk etme",
+      "Tedbir alarak sorumluluğunu yerine getirme",
+      "Tembellik",
+      "Kadere karşı gelme"
+     ],
+     "a": 2,
+     "e": "Tedbir almak dinin de aklın da gereğidir; kadere aykırı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Rızık kavramıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yalnızca para ve maldan ibarettir.",
+      "Yalnızca zenginlere verilir.",
+      "Çalışmadan kendiliğinden gelir.",
+      "Helal ya da haram yoldan kazanılması fark etmez.",
+      "Yiyecek, içecek, sağlık, bilgi gibi her türlü nimeti kapsar."
+     ],
+     "a": 4,
+     "e": "Rızık, Allah'ın canlılara verdiği her türlü nimettir; insan onu helal yoldan çalışarak kazanmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Allah'ın her şeyi kuşatan, sınırsız iradesine ne ad verilir?",
+     "o": [
+      "Rızık",
+      "Kaza",
+      "Külli irade",
+      "Cüz'i irade",
+      "Tevekkül"
+     ],
+     "a": 2,
+     "e": "Allah'ın sonsuz iradesine külli irade denir.",
+     "l": 2
+    },
+    {
+     "q": "Ayete'l-Kürsî'de Allah'la ilgili aşağıdakilerden hangisi anlatılmaz?",
+     "o": [
+      "Uyuklama ve uykunun O'nu tutmadığı",
+      "Göklerde ve yerde ne varsa O'na ait olduğu",
+      "İnsanlara her konuda zorunlu davranışlar yüklediği",
+      "Diri ve her şeyi ayakta tutan olduğu",
+      "Bilgisinin her şeyi kuşattığı"
+     ],
+     "a": 2,
+     "e": "Ayete'l-Kürsî Allah'ın sıfatlarını anlatır; insanı zorladığına dair bir ifade yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Ayete'l-Kürsî'de geçen \"Hayy\" ve \"Kayyûm\" isimleri Allah'ın hangi özelliklerini ifade eder?",
+     "o": [
+      "Yaratıcı ve şekil verici olması",
+      "Rızık verici ve cömert olması",
+      "Diri olması ve her şeyi ayakta tutması",
+      "Affedici ve merhametli olması",
+      "Adil ve hikmet sahibi olması"
+     ],
+     "a": 2,
+     "e": "Hayy diri, Kayyûm ise her şeyi ayakta tutan, yöneten demektir.",
+     "l": 2
+    },
+    {
+     "q": "Ayete'l-Kürsî'ye göre Allah'ın izni olmadan aşağıdakilerden hangisi gerçekleşemez?",
+     "o": [
+      "İnsanların dua etmesi",
+      "Huzurunda şefaat etmek",
+      "Yağmurun yağması",
+      "Gece ile gündüzün oluşması",
+      "Canlıların uyuması"
+     ],
+     "a": 1,
+     "e": "Ayette O'nun izni olmadan huzurunda kimsenin şefaat edemeyeceği bildirilir.",
+     "l": 2
+    },
+    {
+     "q": "Hastalanan bir kişinin doktora gidip tedavi olması kader inancı açısından nasıl değerlendirilir?",
+     "o": [
+      "Kadere karşı gelmektir.",
+      "Sünnetullahı yok saymaktır.",
+      "Tedbir almak kader inancına uygundur.",
+      "Tevekküle aykırıdır.",
+      "Ecelini değiştirmeye çalışmaktır ve yasaktır."
+     ],
+     "a": 2,
+     "e": "Peygamberimiz tedavi olmayı tavsiye etmiştir; tedbir almak kader inancıyla çelişmez.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi insanın cüz'i iradesiyle yaptığı bir davranıştır?",
+     "o": [
+      "Hangi ailede doğacağı",
+      "Göz renginin belirlenmesi",
+      "Boyunun uzaması",
+      "Arkadaşına yardım etmeye karar vermesi",
+      "Kalbinin atması"
+     ],
+     "a": 3,
+     "e": "Yardım etmeye karar vermek insanın seçimidir; diğerleri iradesi dışındadır.",
+     "l": 2
+    },
+    {
+     "q": "İnsanın Allah'ın koyduğu yasaları keşfetmesi aşağıdakilerden hangisine imkân sağlar?",
+     "o": [
+      "Sorumluluktan kurtulmaya",
+      "Ecelini bilmeye",
+      "Bilim ve teknolojide ilerlemeye",
+      "Kaderi değiştirmeye",
+      "İbadetten muaf olmaya"
+     ],
+     "a": 2,
+     "e": "Evrendeki yasalar değişmez olduğu için insan onları öğrenerek bilimsel çalışmalar yapar ve teknoloji üretir.",
+     "l": 2
+    },
+    {
+     "q": "I. Allah'ın her şeyi önceden bilmesi\nII. İnsanın seçme özgürlüğü\nIII. İnsanın sorumluluğu\nKader inancıyla ilgili yukarıdaki ifadelerden hangileri birbiriyle çelişmez?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Allah'ın bilmesi insanı zorlamaz; insan seçme özgürlüğüne sahiptir ve bu yüzden sorumludur. Üçü birlikte kabul edilir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "\"Allah'ın her şeyi önceden bilmesi, insanı o davranışa zorladığı anlamına gelmez.\" Bu yargıyı en iyi açıklayan örnek aşağıdakilerden hangisidir?",
+     "o": [
+      "Yer çekimi yüzünden taşın düşmesi",
+      "Bir öğretmenin öğrencisinin sınav sonucunu tahmin etmesinin, öğrenciyi o sonuca zorlamaması",
+      "Çocuğun anne-babasını seçememesi",
+      "Güneşin her gün doğması",
+      "Mevsimlerin sırayla gelmesi"
+     ],
+     "a": 1,
+     "e": "Bilmek zorlamak değildir; öğretmen örneği bunu gösterir. Diğerleri fiziksel yasalar ve irade dışı durumlardır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki durumların hangisinde kişi tevekkül kavramını doğru uygulamıştır?",
+     "o": [
+      "Hiç çalışmadan sınavı kazanmayı beklemek",
+      "Hastalığına rağmen ilaçlarını kullanmamak",
+      "Kapısını kilitlemeden yolculuğa çıkmak",
+      "Tarlasını sürüp ekip zamanında sulayan çiftçinin bereket için dua etmesi",
+      "Emniyet kemeri takmadan hızlı araç kullanmak"
+     ],
+     "a": 3,
+     "e": "Tevekkül, gerekli tüm emeği verdikten sonra sonucu Allah'a bırakmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Dinen sorumlu tutulmanın şartlarıyla ilgili aşağıdaki durumlardan hangisinde kişi sorumluluk taşımaz?",
+     "o": [
+      "İsrafa yol açan bir yetişkin",
+      "Akıl hastalığı nedeniyle ne yaptığını bilmeyen bir yetişkin",
+      "Arkadaşının eşyasını izinsiz alan bir genç",
+      "Okula gitmeyi ihmal eden bir genç",
+      "Söz verip tutmayan bir yetişkin"
+     ],
+     "a": 1,
+     "e": "Akıl, sorumluluğun temel şartıdır; aklını kullanamayan kişi dinen sorumlu tutulmaz.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci şu çıkarımı yapıyor: \"Kaderimde başarılı olmak yazıldıysa çalışmasam da başarırım.\" Bu düşünce hangi gerçeği göz ardı etmektedir?",
+     "o": [
+      "Külli iradenin insana ait olduğunu",
+      "Rızkın yalnızca maddi olduğunu",
+      "Evrendeki fiziksel yasaların değişebildiğini",
+      "Ecelin önceden bilinebileceğini",
+      "Allah'ın sonuçları sebeplere bağladığını ve insanın emeğinden sorumlu olduğunu"
+     ],
+     "a": 4,
+     "e": "Allah sonuçları sebeplere bağlamıştır; insan çalışmaktan ve tedbirden sorumludur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi evrende ölçü ve düzen olduğunun kanıtı olarak gösterilemez?",
+     "o": [
+      "Mevsimlerin belli bir sırayla gelmesi",
+      "İnsanların farklı meslekleri seçmesi",
+      "Su döngüsünün sürekli işlemesi",
+      "Dünya'nın kendi ekseni etrafında dönmesi",
+      "Gezegenlerin yörüngelerinde hareket etmesi"
+     ],
+     "a": 1,
+     "e": "Meslek seçimi insanın iradesine bağlı bir tercihtir; diğerleri evrendeki düzeni gösterir.",
+     "l": 3
+    },
+    {
+     "q": "\"Başarılı olduğunda kibirlenmeyen, başarısız olduğunda ümitsizliğe düşmeyen\" bir insan, kader inancının hangi yönünü yansıtmaktadır?",
+     "o": [
+      "Tembelliği haklı göstermesi",
+      "Tedbiri gereksiz kılması",
+      "Bilimsel çalışmaları engellemesi",
+      "Ruhsal dengeyi ve iç huzuru sağlaması",
+      "Sorumluluğu ortadan kaldırması"
+     ],
+     "a": 3,
+     "e": "Kader inancı insanı aşırı sevinç ve kederden koruyarak dengeli kılar.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde kişi rızkını kazanma konusunda dinin öğütlerine aykırı davranmıştır?",
+     "o": [
+      "Borcunu zamanında ödeyen bir tüccar",
+      "Müşterisini tartıda aldatan bir satıcı",
+      "Ürününü kusuruyla birlikte satan bir esnaf",
+      "Gece vardiyasında çalışan bir hemşire",
+      "Emeğiyle geçimini sağlayan bir işçi"
+     ],
+     "a": 1,
+     "e": "Rızık helal yoldan kazanılmalıdır; tartıda hile yapmak haram kazançtır.",
+     "l": 3
+    },
+    {
+     "q": "Allah'ın evrende koyduğu yasalar değişmez olduğu için insanlar ileriye dönük planlar yapabilir. Bu bilgiye göre aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Yasalar insanı sorumluluktan kurtarır.",
+      "İnsanın iradesi yoktur.",
+      "Evrendeki olaylar tesadüfidir.",
+      "Bilimsel çalışmalara gerek yoktur.",
+      "Yasaların değişmezliği insan hayatına güven ve düzen getirir."
+     ],
+     "a": 4,
+     "e": "Yasaların değişmezliği güvenilir bir düzen sağlar; insan bu düzene göre plan yapar ve bilim üretir.",
+     "l": 3
+    },
+    {
+     "q": "Bakara suresi 255. ayette \"O'nun kürsüsü gökleri ve yeri kaplamıştır; onları korumak O'na ağır gelmez.\" anlamındaki ifade öncelikle neyi vurgular?",
+     "o": [
+      "İbadetlerin vakitlerini",
+      "İnsanın sınırsız iradesini",
+      "Meleklerin görevlerini",
+      "Kâinatın kendi kendine oluştuğunu",
+      "Allah'ın kudret ve hükümranlığının sınırsızlığını"
+     ],
+     "a": 4,
+     "e": "İfade, Allah'ın gücünün ve egemenliğinin her şeyi kuşattığını anlatır.",
+     "l": 3
+    },
+    {
+     "q": "Kader inancı ile ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Kaza – Takdir edilenin zamanı gelince gerçekleşmesi",
+      "Cüz'i irade – İnsanın seçme özgürlüğü",
+      "Tevekkül – Tedbirden sonra Allah'a güvenmek",
+      "Ecel – Doğumdan ölüme kadar geçen süre",
+      "Sünnetullah – Allah'ın evrene koyduğu yasalar"
+     ],
+     "a": 3,
+     "e": "Doğumdan ölüme kadar geçen süre ömürdür; ecel ise ömrün sona erdiği andır.",
+     "l": 3
+    },
+    {
+     "q": "Bir ülkede trafik kurallarına uyulmaması sonucu kazalar artmıştır. Bu durumu \"Kaderleri buymuş.\" diyerek açıklayan birine en uygun cevap hangisidir?",
+     "o": [
+      "Kurallara uymamak insanın iradesiyle yaptığı bir seçimdir ve sorumluluk doğurur.",
+      "Kazalar insan iradesinin tamamen dışındadır.",
+      "Tedbir almak kadere karşı gelmektir.",
+      "Trafik kuralları sünnetullaha aykırıdır.",
+      "Kaza kavramı yalnızca trafik kazalarını ifade eder."
+     ],
+     "a": 0,
+     "e": "Kurallara uymamak insanın seçimidir; doğan zararlardan insan sorumludur.",
+     "l": 3
+    },
+    {
+     "q": "I. Ömür\nII. Ecel\nIII. Nisap\nYukarıdaki kavramlardan hangileri kaderle ilgili kavramlar arasında yer alır?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Ömür ve ecel kaderle ilgili kavramlardır; nisap ise zekâtla ilgili bir kavramdır.",
+     "l": 2,
+     "sabit": true
+    }
+   ]
+  },
+  {
+   "id": "din_zekat",
+   "title": "Zekât ve Sadaka",
+   "minutes": 6,
+   "summary": [
+    [
+     "Paylaşma ve yardımlaşma",
+     "İslam, sahip olunan nimetlerin ihtiyaç sahipleriyle paylaşılmasını ister. Mal ve servet Allah'ın insana verdiği bir emanettir. Kur'an'da \"Sevdiğiniz şeylerden Allah yolunda harcamadıkça iyiliğe erişemezsiniz.\" (Âl-i İmrân suresi, 92. ayet) buyrulur. Allah rızası için mal harcamaya infak denir."
+    ],
+    [
+     "Zekât",
+     "Zekât sözlükte temizlik, artma ve bereket demektir. Terim olarak, dinen zengin sayılan Müslümanın malının belli bir kısmını yılda bir kez, Allah rızası için ve belirlenen kişilere vermesidir. Zekât İslam'ın beş şartından biri olan, mal ile yapılan (mali) bir ibadettir."
+    ],
+    [
+     "Zekâtla yükümlü olmanın şartları",
+     "Müslüman, akıllı ve ergen olmak; temel ihtiyaçları ve borçları dışında nisap miktarı mala sahip olmak; bu malın artıcı (nema) özellikte olması ve üzerinden bir yıl geçmesi gerekir. Nisap, zekât vermek için gereken asgari mal ölçüsüdür; altın için 80,18 gramdır. Para, altın ve ticaret mallarında zekât oranı kırkta birdir (%2,5)."
+    ],
+    [
+     "Toprak ürünleri ve hayvanlar",
+     "Toprak ürünlerinden verilen zekâta öşür denir. Yağmurla ya da doğal yollarla sulanan ürünlerde onda bir, emek ve masrafla sulananlarda yirmide bir verilir. Belli sayıya ulaşan koyun, keçi, sığır ve deve gibi hayvanlar için de zekât verilir."
+    ],
+    [
+     "Zekât kimlere verilir?",
+     "Tevbe suresinin 60. ayetinde zekâtın verileceği sekiz grup sayılır: fakirler, yoksullar (miskinler), zekât toplama görevlileri, kalpleri İslam'a ısındırılmak istenenler, özgürlüğüne kavuşturulacak köleler, borçlular, Allah yolunda olanlar ve yolda kalmışlar. Kişi zekâtını anne-babasına, dedesine-ninesine, çocuklarına, torunlarına ve eşine veremez; çünkü bunların bakımı zaten onun sorumluluğundadır."
+    ],
+    [
+     "Sadaka",
+     "Sadaka, karşılık beklemeden Allah rızası için yapılan her türlü iyiliktir. Maddi yardımın yanında güler yüz, güzel söz, yoldan eziyet veren bir şeyi kaldırmak da sadakadır. Peygamberimiz \"Kardeşine gülümsemen sadakadır.\" buyurmuştur. Sadaka gösterişten uzak, kimseyi incitmeden ve mümkünse gizlice verilmelidir."
+    ],
+    [
+     "Sadaka-i cariye ve fitre",
+     "Sevabı sürekli devam eden sadakaya sadaka-i cariye denir; okul, cami, çeşme, kütüphane, hastane yaptırmak, ağaç dikmek, faydalı bir eser bırakmak bu türdendir. Ramazan ayında, bayram namazından önce ihtiyaç sahiplerine verilen sadakaya fıtır sadakası (fitre) denir."
+    ],
+    [
+     "Bireysel ve toplumsal faydaları",
+     "Zekât ve sadaka insanı cimrilikten, mala aşırı düşkünlükten korur; malı temizler ve bereketlendirir. Zenginle yoksul arasındaki uçurumu azaltır, kıskançlık ve düşmanlığı önler, toplumda sevgi, kardeşlik ve sosyal dayanışmayı güçlendirir. Tarihte vakıflar ve sadaka taşları bu yardımlaşma anlayışının örnekleridir."
+    ],
+    [
+     "Mâûn suresi ve anlamı",
+     "Mâûn suresi Mekke döneminde inmiş, 7 ayetlik bir suredir. Dini yalanlayanların yetimi itip kakan, yoksulu doyurmaya teşvik etmeyen kimseler olduğunu; namazlarını önemsemeyenleri, gösteriş yapanları ve en küçük yardımı bile esirgeyenleri uyarır. Sure, ibadetle sosyal sorumluluğun birlikte olması gerektiğini öğretir."
+    ]
+   ],
+   "mustKnow": [
+    "Zekât: sözlükte temizlik, artma, bereket; İslam'ın beş şartından biri, mali ibadet.",
+    "Zekât şartları: Müslüman, akıllı, ergen, nisap miktarı mal, artıcı mal, üzerinden bir yıl geçmesi.",
+    "Nisap: altın için 80,18 gram; para ve ticaret malında oran kırkta bir (%2,5).",
+    "Öşür: toprak ürünlerinin zekâtı; doğal sulamada 1/10, emekle sulamada 1/20.",
+    "Zekâtın verileceği 8 grup: Tevbe suresi 60. ayet.",
+    "Zekât verilemeyenler: anne-baba, dede-nine, çocuk, torun ve eş.",
+    "Sadaka-i cariye: sevabı sürekli devam eden sadaka (okul, çeşme, ağaç, faydalı eser).",
+    "Fitre (fıtır sadakası): Ramazan'da, bayram namazından önce verilir.",
+    "Mâûn suresi: yetimi itip kakanları ve yardımı esirgeyenleri uyarır."
+   ],
+   "haps": [
+    {
+     "f": "Zekât kelimesinin sözlük anlamı nedir?",
+     "b": "Temizlik, artma, bereket.",
+     "hot": true
+    },
+    {
+     "f": "Zekâtın verileceği yerler hangi ayette sayılır?",
+     "b": "Tevbe suresi, 60. ayet (sekiz grup).",
+     "hot": true
+    },
+    {
+     "f": "Para ve altında zekât oranı nedir?",
+     "b": "Kırkta bir (%2,5)."
+    },
+    {
+     "f": "Öşür nedir?",
+     "b": "Toprak ürünlerinden verilen zekât: doğal sulamada 1/10, emekle sulamada 1/20."
+    },
+    {
+     "f": "Sadaka-i cariye nedir?",
+     "b": "Sevabı sürekli devam eden sadaka: okul, çeşme, kütüphane yaptırmak, ağaç dikmek gibi.",
+     "hot": true
+    },
+    {
+     "f": "Mâûn suresinin ana mesajı nedir?",
+     "b": "İbadet ile yardımlaşma birlikte olmalı; yetimi ve yoksulu gözetmeyen, yardımı esirgeyen kınanır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Zekât kelimesinin sözlük anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "Okumak, toplamak",
+      "Temizlik, artma, bereket",
+      "Danışmak, görüşmek",
+      "Yolculuk, göç",
+      "Oruç, sabır, perhiz"
+     ],
+     "a": 1,
+     "e": "Zekât sözlükte temizlik, artma ve bereket anlamına gelir.",
+     "l": 1
+    },
+    {
+     "q": "Zekât aşağıdaki ibadet türlerinden hangisine girer?",
+     "o": [
+      "Yalnızca bedenle yapılan ibadet",
+      "Yalnızca dil ile yapılan ibadet",
+      "Yalnızca toplu yapılan ibadet",
+      "Yalnızca kalp ile yapılan ibadet",
+      "Mal ile yapılan (mali) ibadet"
+     ],
+     "a": 4,
+     "e": "Zekât, malın bir kısmının verilmesiyle yapılan mali bir ibadettir.",
+     "l": 1
+    },
+    {
+     "q": "Zekât verebilmek için gereken asgari mal miktarına ne ad verilir?",
+     "o": [
+      "Fitre",
+      "Öşür",
+      "İnfak",
+      "Nisap",
+      "Sadaka"
+     ],
+     "a": 3,
+     "e": "Zekât yükümlülüğü için sahip olunması gereken en az mal ölçüsüne nisap denir.",
+     "l": 1
+    },
+    {
+     "q": "Altın, para ve ticaret mallarında zekât oranı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kırkta bir",
+      "Beşte bir",
+      "Yirmide bir",
+      "Yüzde bir",
+      "Onda bir"
+     ],
+     "a": 0,
+     "e": "Bu mallarda zekât oranı kırkta birdir, yani %2,5.",
+     "l": 1
+    },
+    {
+     "q": "Toprak ürünlerinden verilen zekâta ne ad verilir?",
+     "o": [
+      "Sadaka-i cariye",
+      "Fitre",
+      "Kurban",
+      "Öşür",
+      "Nisap"
+     ],
+     "a": 3,
+     "e": "Toprak ürünlerinin zekâtına öşür denir.",
+     "l": 1
+    },
+    {
+     "q": "Karşılık beklemeden Allah rızası için yapılan her türlü iyiliğe ne ad verilir?",
+     "o": [
+      "Öşür",
+      "Sadaka",
+      "Nisap",
+      "Tefsir",
+      "Ecel"
+     ],
+     "a": 1,
+     "e": "Sadaka, maddi ya da manevi her türlü karşılıksız iyiliktir.",
+     "l": 1
+    },
+    {
+     "q": "Sevabı sürekli devam eden sadakaya ne ad verilir?",
+     "o": [
+      "Fıtır sadakası",
+      "Öşür",
+      "Kefaret",
+      "Nisap",
+      "Sadaka-i cariye"
+     ],
+     "a": 4,
+     "e": "Okul, çeşme, kütüphane yaptırmak gibi sevabı süren hayırlara sadaka-i cariye denir.",
+     "l": 1
+    },
+    {
+     "q": "Ramazan ayında, bayram namazından önce ihtiyaç sahiplerine verilen sadaka hangisidir?",
+     "o": [
+      "Sadaka-i cariye",
+      "Öşür",
+      "Fitre (fıtır sadakası)",
+      "Nisap",
+      "Kurban"
+     ],
+     "a": 2,
+     "e": "Fıtır sadakası Ramazan'da, bayram namazından önce verilir.",
+     "l": 1
+    },
+    {
+     "q": "Zekâtın kimlere verileceği hangi surede açıklanmıştır?",
+     "o": [
+      "Asr",
+      "Fâtiha",
+      "Tevbe",
+      "Nâs",
+      "Kevser"
+     ],
+     "a": 2,
+     "e": "Zekâtın verileceği sekiz grup Tevbe suresinin 60. ayetinde sayılmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Peygamberimizin \"Kardeşine gülümsemen sadakadır.\" sözünden çıkarılabilecek sonuç aşağıdakilerden hangisidir?",
+     "o": [
+      "Sadaka yalnızca maddi yardımla sınırlı değildir.",
+      "Sadaka yılda bir kez verilir.",
+      "Sadaka yalnızca akrabalara verilir.",
+      "Sadaka yalnızca zenginlere farzdır.",
+      "Sadaka yalnızca para ile verilir."
+     ],
+     "a": 0,
+     "e": "Güler yüz de sadakadır; sadaka manevi iyilikleri de kapsar.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi zekât vermekle yükümlü olmanın şartlarından biri değildir?",
+     "o": [
+      "Nisap miktarı mala sahip olmak",
+      "Malın üzerinden bir yıl geçmiş olması",
+      "Müslüman olmak",
+      "Akıllı ve ergen olmak",
+      "Hac görevini yapmış olmak"
+     ],
+     "a": 4,
+     "e": "Hac yapmış olmak zekâtın şartı değildir; diğerleri zekâtın şartlarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Tevbe suresi 60. ayette zekât verilecek yerler arasında sayılmaz?",
+     "o": [
+      "Zengin akrabalar",
+      "Borçlular",
+      "Fakirler",
+      "Zekât toplama görevlileri",
+      "Yolda kalmışlar"
+     ],
+     "a": 0,
+     "e": "Zekât ihtiyaç sahiplerine verilir; zenginler zekât verilecekler arasında değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir kişi zekâtını aşağıdakilerden hangisine veremez?",
+     "o": [
+      "İhtiyaç sahibi bir öğrenciye",
+      "Yolda kalmış bir yolcuya",
+      "Borcunu ödeyemeyen birine",
+      "Kendi annesine",
+      "Yoksul komşusuna"
+     ],
+     "a": 3,
+     "e": "Kişi anne-babasına, dede-ninesine, çocuklarına, torunlarına ve eşine zekât veremez; onların bakımı zaten görevidir.",
+     "l": 2
+    },
+    {
+     "q": "Yağmur suyuyla sulanan bir tarladan elde edilen üründe öşür oranı ne kadardır?",
+     "o": [
+      "Otuzda bir",
+      "Yirmide bir",
+      "Kırkta bir",
+      "Beşte bir",
+      "Onda bir"
+     ],
+     "a": 4,
+     "e": "Doğal yollarla sulanan ürünlerde öşür onda birdir.",
+     "l": 2
+    },
+    {
+     "q": "Masraf ve emekle sulanan bir bahçenin ürünlerinden verilecek öşür oranı aşağıdakilerden hangisidir?",
+     "o": [
+      "Onda bir",
+      "Kırkta bir",
+      "Yirmide bir",
+      "Üçte bir",
+      "Yüzde bir"
+     ],
+     "a": 2,
+     "e": "Emek ve masrafla sulanan ürünlerde öşür yirmide birdir.",
+     "l": 2
+    },
+    {
+     "q": "Altında nisap miktarı aşağıdakilerden hangisidir?",
+     "o": [
+      "80,18 gram",
+      "40 gram",
+      "1 kilogram",
+      "10 gram",
+      "200 gram"
+     ],
+     "a": 0,
+     "e": "Altın için zekât nisabı 80,18 gramdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi sadaka-i cariyeye örnek değildir?",
+     "o": [
+      "Ağaç dikmek",
+      "Yol kenarına çeşme yaptırmak",
+      "Halk kütüphanesi kurmak",
+      "Köye okul yaptırmak",
+      "Bir yoksula bir öğün yemek ısmarlamak"
+     ],
+     "a": 4,
+     "e": "Bir öğün yemek değerli bir sadakadır, ancak faydası sürekli değildir; diğerlerinin faydası uzun süre devam eder.",
+     "l": 2
+    },
+    {
+     "q": "Zekât ve sadakanın toplumsal faydalarıyla ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Yoksulların ihtiyaçlarının karşılanmasına katkı sağlar.",
+      "Yardımlaşma ve dayanışmayı güçlendirir.",
+      "Toplumda sınıf farklarını artırır.",
+      "Sevgi ve kardeşliği pekiştirir.",
+      "Kıskançlık ve düşmanlığı azaltır."
+     ],
+     "a": 2,
+     "e": "Zekât ve sadaka zengin ile yoksul arasındaki farkı azaltır, artırmaz.",
+     "l": 2
+    },
+    {
+     "q": "Zekâtın bireye kazandırdıklarından biri aşağıdakilerden hangisidir?",
+     "o": [
+      "İbadetlerden muaf olmak",
+      "Hiç çalışmadan zengin olmak",
+      "Cimrilik ve mal hırsından korunmak",
+      "Başkalarından üstün görülmek",
+      "Vergi yükümlülüğünden kurtulmak"
+     ],
+     "a": 2,
+     "e": "Zekât insanı cimrilikten ve mala aşırı bağlılıktan korur.",
+     "l": 2
+    },
+    {
+     "q": "Sadakanın verilme şekliyle ilgili aşağıdakilerden hangisi doğru değildir?",
+     "o": [
+      "Gösterişten uzak durulmalıdır.",
+      "Karşıdakinin onuru incitilmemelidir.",
+      "Yardım edilen kişi herkesin önünde başa kakılmalıdır.",
+      "Allah rızası gözetilmelidir.",
+      "Mümkünse gizli verilmelidir."
+     ],
+     "a": 2,
+     "e": "Yapılan iyiliği başa kakmak sadakanın sevabını yok eder ve insanı incitir.",
+     "l": 2
+    },
+    {
+     "q": "Mâûn suresinde dini yalanlayan kişinin özelliği olarak aşağıdakilerden hangisi belirtilmiştir?",
+     "o": [
+      "Hacca gitmesi",
+      "Yetimi itip kakması",
+      "Ticaret yapması",
+      "İlim öğrenmesi",
+      "Çok oruç tutması"
+     ],
+     "a": 1,
+     "e": "Mâûn suresi, yetimi itip kakan ve yoksulu doyurmaya teşvik etmeyeni dini yalanlayan olarak tanıtır.",
+     "l": 2
+    },
+    {
+     "q": "Mâûn suresi hakkında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kur'an'ın ilk suresidir.",
+      "Mekke döneminde inmiş, 7 ayetlik bir suredir.",
+      "Medine döneminde inmiş, 3 ayetlik bir suredir.",
+      "Kur'an'ın en uzun suresidir.",
+      "Ayete'l-Kürsî'yi içerir."
+     ],
+     "a": 1,
+     "e": "Mâûn suresi Mekke döneminde inmiş ve 7 ayetten oluşur.",
+     "l": 2
+    },
+    {
+     "q": "\"Sevdiğiniz şeylerden Allah yolunda harcamadıkça iyiliğe erişemezsiniz.\" ayeti aşağıdakilerden hangisini teşvik eder?",
+     "o": [
+      "Gösterişi",
+      "Cimriliği",
+      "İnfakı",
+      "İsrafı",
+      "Biriktirmeyi"
+     ],
+     "a": 2,
+     "e": "Âl-i İmrân 92. ayet, sevilen şeylerden Allah yolunda harcamayı, yani infakı teşvik eder.",
+     "l": 2
+    },
+    {
+     "q": "Allah rızası için malı ihtiyaç sahiplerine harcamaya ne ad verilir?",
+     "o": [
+      "Tevekkül",
+      "Nisap",
+      "İsraf",
+      "Öşür",
+      "İnfak"
+     ],
+     "a": 4,
+     "e": "Allah yolunda mal harcamaya infak denir.",
+     "l": 2
+    },
+    {
+     "q": "Osmanlı döneminde ihtiyaç sahiplerinin kimseye görünmeden yardım alabilmesi için kullanılan uygulama aşağıdakilerden hangisidir?",
+     "o": [
+      "Rasathaneler",
+      "Kervansaraylar",
+      "Bedestenler",
+      "Sadaka taşları",
+      "Darphaneler"
+     ],
+     "a": 3,
+     "e": "Sadaka taşlarına varlıklı kişiler para bırakır, ihtiyaç sahipleri ihtiyacı kadarını alırdı; böylece veren ve alan birbirini görmezdi.",
+     "l": 2
+    },
+    {
+     "q": "Zekât verilecek yerler arasında sayılan \"ibnü's-sebil\" kimdir?",
+     "o": [
+      "Yolda kalmış yolcu",
+      "İlim öğrencisi",
+      "Yetim çocuk",
+      "Zekât toplayan görevli",
+      "Borçlu kişi"
+     ],
+     "a": 0,
+     "e": "İbnü's-sebil, memleketinde malı olsa bile yolculukta parasız kalmış kişidir.",
+     "l": 2
+    },
+    {
+     "q": "I. Bir yoksula giysi almak\nII. Yoldaki taşı kenara çekmek\nIII. Bir kişiye güzel söz söylemek\nYukarıdakilerden hangileri sadaka kapsamında değerlendirilir?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Maddi yardımın yanında yoldan eziyet veren şeyi kaldırmak ve güzel söz de sadakadır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki durumların hangisinde zekât yükümlülüğü doğmaz?",
+     "o": [
+      "Nisabın üzerinde altını bir yıldır elinde tutan bir kişi",
+      "Bankada nisabın üzerinde birikimi olan bir emekli",
+      "Nisabın üzerinde ticaret malı olan bir esnaf",
+      "Temel ihtiyaçlarını zor karşılayan ve birikimi olmayan bir memur",
+      "Bir yıldır kasasında nisabın üzerinde para bulunan bir tüccar"
+     ],
+     "a": 3,
+     "e": "Zekât için temel ihtiyaçlar ve borçlar dışında nisap miktarı mal gerekir; birikimi olmayan kişi zekâtla yükümlü değildir.",
+     "l": 3
+    },
+    {
+     "q": "Mâûn suresinde namazlarını gösteriş için kılanlarla yardımı esirgeyenlerin birlikte kınanması aşağıdaki düşüncelerden hangisini destekler?",
+     "o": [
+      "İbadet yalnızca bireysel bir konudur.",
+      "İbadet ve sosyal sorumluluk birbirinden ayrılmamalıdır.",
+      "Sosyal sorumluluk yalnızca zenginlere aittir.",
+      "Gösteriş, ibadetin sevabını artırır.",
+      "Yardımlaşma ibadetten daha az önemlidir."
+     ],
+     "a": 1,
+     "e": "Sure, ibadet eden kişinin toplumsal sorumluluklarını da yerine getirmesi gerektiğini öğretir.",
+     "l": 3
+    },
+    {
+     "q": "Zekâtın \"temizlik\" anlamına gelmesi aşağıdakilerden hangisiyle ilişkilendirilebilir?",
+     "o": [
+      "Zekâtın abdestle verilmesi",
+      "Zekâtın yalnızca camilere verilmesi",
+      "Zekât verilen paranın yıkanması",
+      "Zekâtın temizlik malzemesi olarak verilmesi",
+      "Malın içindeki fakirin hakkının verilmesiyle malın arınması"
+     ],
+     "a": 4,
+     "e": "Zekât verildiğinde maldaki ihtiyaç sahiplerinin hakkı ödenir; mal ve kalp cimrilikten arınır.",
+     "l": 3
+    },
+    {
+     "q": "Bir kişinin elinde bir yıldır nisap miktarı altın bulunmakta, ancak bu kişinin altından daha büyük bir borcu vardır. Bu kişiyle ilgili hangisi söylenebilir?",
+     "o": [
+      "Altınının tamamını zekât olarak vermelidir.",
+      "Borcu düşüldüğünde nisaba ulaşmadığı için zekât vermesi gerekmez.",
+      "Öşür vermesi gerekir.",
+      "Fitre vermesi yeterlidir.",
+      "Borcu ne olursa olsun zekât vermek zorundadır."
+     ],
+     "a": 1,
+     "e": "Zekât için borç ve temel ihtiyaçlar düşüldükten sonra nisap miktarı mal kalmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Malını Allah yolunda harcayanların durumu, yedi başak bitiren ve her başakta yüz tane bulunan bir tohum gibidir.\" anlamındaki ayetin ana fikri aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnızca tohum bağışı yapılmalıdır.",
+      "Allah yolunda yapılan harcamanın karşılığı kat kat artar.",
+      "Tarım en değerli meslektir.",
+      "Harcama yapmak malı azaltır.",
+      "Mal biriktirmek bereket getirir."
+     ],
+     "a": 1,
+     "e": "Bakara 261. ayet, Allah rızası için yapılan infakın karşılığının kat kat artacağını bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki kurumlardan hangisi İslam medeniyetinde yardımlaşmanın kalıcı hâle getirilmesinin en belirgin örneğidir?",
+     "o": [
+      "Vakıflar",
+      "Lonca mahkemeleri",
+      "Darphane",
+      "Divan",
+      "Tımar"
+     ],
+     "a": 0,
+     "e": "Vakıflar, okul, imaret, çeşme, hastane gibi hizmetleri sürekli kılan yardımlaşma kurumlarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Zekât ile sadaka arasındaki farkla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Sadakanın miktarı ve zamanı kesin olarak belirlenmiştir.",
+      "Sadaka yalnızca zenginlere, zekât herkese farzdır.",
+      "Zekât yalnızca Ramazan'da verilir.",
+      "Zekât belirli şartları taşıyanlara farzdır; sadaka ise her zaman ve herkes tarafından yapılabilecek bir iyiliktir.",
+      "Zekât manevi, sadaka maddi iyiliktir."
+     ],
+     "a": 3,
+     "e": "Zekâtın miktarı, şartları ve verileceği yerler bellidir; sadaka ise maddi ya da manevi her iyiliği kapsar.",
+     "l": 3
+    },
+    {
+     "q": "Mâûn suresinde geçen \"mâûn\" kelimesi ayette hangi anlamda kullanılmıştır?",
+     "o": [
+      "Büyük servet",
+      "Kutsal mekân",
+      "Namaz vakti",
+      "Küçük yardım, ödünç verilen ev eşyası gibi basit iyilik",
+      "Yetim çocuk"
+     ],
+     "a": 3,
+     "e": "Sure, en küçük yardımı (mâûn) bile esirgeyenleri kınayarak sona erer.",
+     "l": 3
+    },
+    {
+     "q": "\"Veren el alan elden üstündür.\" hadisinin öğütlediği tutum aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnızca zenginlere yardım etmek",
+      "Yardımı gösterişle yapmak",
+      "Hiç kimseden yardım istememek için yardımlaşmayı terk etmek",
+      "Yardım edileni küçük görmek",
+      "Çalışıp başkalarına yardım edebilecek duruma gelmek"
+     ],
+     "a": 4,
+     "e": "Hadis, çalışarak başkalarına el uzatabilecek konuma gelmeyi teşvik eder; yardım alanı küçümsemek anlamı taşımaz.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde verilen yardım, Tevbe suresi 60. ayette sayılan gruplardan \"borçlular\" kapsamına girer?",
+     "o": [
+      "Yolculukta parası çalınan bir yolcuya yardım",
+      "Zekât toplama memuruna ödenen ücret",
+      "Esnaflığında iflas eden ve borcunu ödeyemeyen bir kişiye yardım",
+      "Yeni Müslüman olmuş birinin gönlünün kazanılması",
+      "Ailesine bakamayan bir fakire yardım"
+     ],
+     "a": 2,
+     "e": "Borcunu ödeyemeyecek durumdaki kişiler zekât verilecek borçlular grubundadır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi zekât verilebilecek bir maldır?",
+     "o": [
+      "Ev eşyaları",
+      "Oturulan ev",
+      "Giyilen elbiseler",
+      "Bir yıldır elde tutulan ticaret malı",
+      "Kullanılan binek araç"
+     ],
+     "a": 3,
+     "e": "Zekât artıcı (nema) özellikteki mallardan verilir; oturulan ev, eşya gibi temel ihtiyaçlardan zekât verilmez.",
+     "l": 2
+    },
+    {
+     "q": "Zekâtın İslam dinindeki yeriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Beş şarttan biri",
+      "İsteğe bağlı bir yardım",
+      "Hac ibadetinin bir parçası",
+      "Yalnızca sünnet bir ibadet",
+      "Altı iman esasından biri"
+     ],
+     "a": 0,
+     "e": "Zekât; kelime-i şehadet, namaz, oruç ve hac ile birlikte İslam'ın beş şartından biridir.",
+     "l": 1
+    },
+    {
+     "q": "Zekâtla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Mal ile yapılan bir ibadettir.\nII. Zekât, anne ve babaya verilebilir.\nIII. Malın üzerinden bir yıl geçmesi gerekir.",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Zekât mali bir ibadettir ve malın üzerinden bir yıl geçmesi şarttır; ancak anne ve babaya zekât verilemez.",
+     "l": 3,
+     "sabit": true
+    }
+   ]
+  },
+  {
+   "id": "din_hayat",
+   "title": "Din ve Hayat",
+   "minutes": 6,
+   "summary": [
+    [
+     "Din nedir?",
+     "Din; Allah tarafından peygamberler aracılığıyla insanlara bildirilen inanç, ibadet ve ahlak esaslarının bütünüdür. Din, insanın varoluşla ilgili \"Nereden geldim, nereye gidiyorum, hayatın anlamı nedir?\" gibi sorularına cevap verir. Dinin muhatabı akıl sahibi insandır."
+    ],
+    [
+     "Din ve birey",
+     "Din, insana hayatın anlamını ve amacını gösterir; ona iç huzuru, umut ve güven verir. Kişiyi iyiye, doğruya ve güzele yönlendirir; sorumluluk bilincini geliştirir. İbadetler insanın Allah ile bağını güçlendirir, ahlaki değerler ise davranışlarını düzenler."
+    ],
+    [
+     "Din ve toplum",
+     "Din, toplumda ortak değerlerin oluşmasına, yardımlaşma ve dayanışmanın güçlenmesine katkı sağlar. Bayramlar, cenaze ve düğün gibi törenler, kandil geceleri toplumsal birliği pekiştirir. Doğruluk, adalet, merhamet, kul hakkına saygı gibi değerler toplum huzurunun temelidir."
+    ],
+    [
+     "Dinin temel gayesi",
+     "Dinin temel amacı insanın dünya ve ahiret mutluluğunu sağlamaktır. Bunun için din beş temel değerin korunmasını ister: dinin (inanç özgürlüğünün), canın, aklın, neslin ve malın korunması."
+    ],
+    [
+     "Can ve akıl",
+     "İnsan hayatı dokunulmazdır. Kur'an'da haksız yere bir cana kıyanın bütün insanları öldürmüş, bir canı kurtaranın bütün insanları kurtarmış gibi olduğu bildirilir (Mâide suresi, 32. ayet). Aklı korumak için içki, uyuşturucu ve akla zarar veren her şey yasaklanmıştır."
+    ],
+    [
+     "Din, nesil ve mal",
+     "İnanç özgürlüğü korunmuştur: \"Dinde zorlama yoktur.\" (Bakara suresi, 256. ayet). Neslin korunması için aile kurumu önemsenir, evlilik teşvik edilir, zina yasaklanır. Malın korunması için hırsızlık, gasp, rüşvet, haksız kazanç ve israf yasaklanmış; helal kazanç teşvik edilmiştir."
+    ],
+    [
+     "Din, kültür ve sanat",
+     "Din, toplumların kültürünü ve sanatını derinden etkilemiştir. Camiler, külliyeler, hat, tezhip, ebru ve çini sanatları; ilahiler, mevlit ve tasavvuf edebiyatı dinin kültürel etkisini gösterir. Mimar Sinan'ın Selimiye Camii, Yunus Emre'nin ilahileri ve Süleyman Çelebi'nin Mevlid'i bu mirasın örnekleridir."
+    ],
+    [
+     "Asr suresi ve anlamı",
+     "Asr suresi Mekke döneminde inmiş, 3 ayetlik bir suredir. Allah asra (zamana) yemin ederek insanın ziyanda olduğunu bildirir; ancak iman edip salih amel işleyenler, birbirlerine hakkı ve sabrı tavsiye edenler bu ziyandan kurtulur. Sure zamanın değerini ve iman-iyi davranış birlikteliğini vurgular."
+    ]
+   ],
+   "mustKnow": [
+    "Din: Allah'ın peygamberler aracılığıyla bildirdiği inanç, ibadet ve ahlak esasları.",
+    "Dinin temel gayesi: insanın dünya ve ahiret mutluluğu.",
+    "Korunan beş temel değer: din, can, akıl, nesil, mal.",
+    "Can: Mâide 32 — bir canı öldüren bütün insanlığı öldürmüş gibidir.",
+    "Akıl: içki ve uyuşturucu yasağı; nesil: aile ve evlilik; mal: hırsızlık, rüşvet, israf yasağı.",
+    "\"Dinde zorlama yoktur.\" — Bakara suresi 256.",
+    "Asr suresi: zamanın değeri; iman, salih amel, hakkı ve sabrı tavsiye etmek.",
+    "Dinin muhatabı akıllı insandır; din, kültür ve sanatı (mimari, hat, musiki) etkiler."
+   ],
+   "haps": [
+    {
+     "f": "Dinin korunmasını istediği beş temel değer nelerdir?",
+     "b": "Din, can, akıl, nesil ve mal.",
+     "hot": true
+    },
+    {
+     "f": "İçki ve uyuşturucu yasağı hangi temel değeri korur?",
+     "b": "Aklın korunmasını."
+    },
+    {
+     "f": "\"Dinde zorlama yoktur\" ayeti hangi surededir?",
+     "b": "Bakara suresi, 256. ayet.",
+     "hot": true
+    },
+    {
+     "f": "Bir canı kurtarmanın bütün insanlığı kurtarmak gibi olduğunu bildiren ayet hangisidir?",
+     "b": "Mâide suresi, 32. ayet."
+    },
+    {
+     "f": "Asr suresine göre ziyandan kurtulanlar kimlerdir?",
+     "b": "İman edip salih amel işleyen, birbirine hakkı ve sabrı tavsiye edenler.",
+     "hot": true
+    },
+    {
+     "f": "Dinin temel gayesi nedir?",
+     "b": "İnsanın dünya ve ahiret mutluluğunu sağlamak."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Allah tarafından peygamberler aracılığıyla bildirilen inanç, ibadet ve ahlak esaslarının bütününe ne ad verilir?",
+     "o": [
+      "Gelenek",
+      "Din",
+      "Kültür",
+      "Bilim",
+      "Felsefe"
+     ],
+     "a": 1,
+     "e": "Din, Allah'ın peygamberler aracılığıyla bildirdiği inanç, ibadet ve ahlak esaslarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Dinin temel gayesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Bilimsel buluşlar yapmak",
+      "İnsanları birbirinden ayırmak",
+      "Yalnızca ekonomik kalkınmayı sağlamak",
+      "İnsanın dünya ve ahiret mutluluğunu sağlamak",
+      "Siyasi güç elde etmek"
+     ],
+     "a": 3,
+     "e": "Din, insanın hem dünyada hem ahirette mutlu olmasını amaçlar.",
+     "l": 1
+    },
+    {
+     "q": "İçki ve uyuşturucunun yasaklanması dinin hangi temel değeri korumasıyla ilgilidir?",
+     "o": [
+      "Can",
+      "Din",
+      "Nesil",
+      "Mal",
+      "Akıl"
+     ],
+     "a": 4,
+     "e": "İçki ve uyuşturucu akla zarar verdiği için yasaklanmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Hırsızlık, gasp ve rüşvetin yasaklanması dinin hangi temel değeri korumayı amaçladığını gösterir?",
+     "o": [
+      "Nesil",
+      "Can",
+      "Akıl",
+      "Din",
+      "Mal"
+     ],
+     "a": 4,
+     "e": "Bu yasaklar malın ve mülkiyetin korunmasına yöneliktir.",
+     "l": 1
+    },
+    {
+     "q": "\"Dinde zorlama yoktur.\" ayeti dinin hangi temel değeri koruduğunu gösterir?",
+     "o": [
+      "Din (inanç özgürlüğü)",
+      "Nesil",
+      "Akıl",
+      "Mal",
+      "Can"
+     ],
+     "a": 0,
+     "e": "Bakara 256. ayet inanç özgürlüğünü, yani dinin korunmasını vurgular.",
+     "l": 1
+    },
+    {
+     "q": "Aile kurumunun önemsenmesi ve evliliğin teşvik edilmesi dinin hangi temel değeri korumasıyla ilgilidir?",
+     "o": [
+      "Akıl",
+      "Din",
+      "Nesil",
+      "Mal",
+      "Can"
+     ],
+     "a": 2,
+     "e": "Aile ve evlilik, neslin sağlıklı biçimde devam etmesini sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Asr suresinde Allah neye yemin etmektedir?",
+     "o": [
+      "Zamana (asra)",
+      "Şafak vaktine",
+      "Kaleme",
+      "İncire",
+      "Güneşe"
+     ],
+     "a": 0,
+     "e": "Asr suresi \"Asra (zamana) andolsun\" anlamındaki ayetle başlar.",
+     "l": 1
+    },
+    {
+     "q": "Asr suresi kaç ayettir?",
+     "o": [
+      "6",
+      "7",
+      "4",
+      "3",
+      "5"
+     ],
+     "a": 3,
+     "e": "Asr suresi 3 ayetten oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Dinin muhatabı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnızca yaşlılar",
+      "Akıl sahibi insan",
+      "Bütün canlılar",
+      "Yalnızca din bilginleri",
+      "Yalnızca yetişkin erkekler"
+     ],
+     "a": 1,
+     "e": "Din akıl sahibi insanlara hitap eder; akıl sorumluluğun temel şartıdır.",
+     "l": 1
+    },
+    {
+     "q": "Mimar Sinan'ın \"ustalık eserim\" dediği yapı aşağıdakilerden hangisidir?",
+     "o": [
+      "Selimiye Camii",
+      "Topkapı Sarayı",
+      "Ayasofya",
+      "Mescid-i Nebevi",
+      "Kâbe"
+     ],
+     "a": 0,
+     "e": "Mimar Sinan, Edirne'deki Selimiye Camii'ni ustalık eseri olarak nitelendirmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Mâide suresi 32. ayette haksız yere bir cana kıyanın bütün insanları öldürmüş gibi olduğu bildirilir. Bu ayet dinin hangi temel değeri korumasıyla doğrudan ilgilidir?",
+     "o": [
+      "Mal",
+      "Can",
+      "Din",
+      "Nesil",
+      "Akıl"
+     ],
+     "a": 1,
+     "e": "Ayet insan hayatının dokunulmazlığını, yani canın korunmasını vurgular.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi dinin bireye kazandırdıklarından biri değildir?",
+     "o": [
+      "Hayatın anlamını kavrama",
+      "Sorumluluk bilinci",
+      "Başkalarını küçük görme",
+      "İç huzuru ve umut",
+      "İyiye ve doğruya yönelme"
+     ],
+     "a": 2,
+     "e": "Din, insana kibir ve başkalarını küçük görmeyi değil tevazuyu öğretir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi dinin toplumsal hayata etkilerinden biri değildir?",
+     "o": [
+      "Ortak değerlerin oluşması",
+      "Bayramlarda toplumsal birliğin pekişmesi",
+      "Toplumu sürekli çatışmaya sürüklemesi",
+      "Kul hakkına saygının yaygınlaşması",
+      "Yardımlaşma ve dayanışmanın güçlenmesi"
+     ],
+     "a": 2,
+     "e": "Din, toplumda barış ve birlik sağlayan değerleri güçlendirir.",
+     "l": 2
+    },
+    {
+     "q": "Asr suresine göre aşağıdakilerden hangisi insanı ziyandan kurtaran özelliklerden biri değildir?",
+     "o": [
+      "Birbirine sabrı tavsiye etmek",
+      "Salih amel işlemek",
+      "Birbirine hakkı tavsiye etmek",
+      "İman etmek",
+      "Çok mal biriktirmek"
+     ],
+     "a": 4,
+     "e": "Surede ziyandan kurtulmanın yolu iman, salih amel, hakkı ve sabrı tavsiye etmek olarak belirtilir; mal biriktirmek sayılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Asr suresinin ana mesajı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mutluluk yalnızca dünya hayatındadır.",
+      "Sabır gereksiz bir davranıştır.",
+      "İnsan yalnızca kendini düşünmelidir.",
+      "Zaman değerlidir; iman ve iyi davranışlarla değerlendirilmelidir.",
+      "Zaman sınırsızdır, acele etmeye gerek yoktur."
+     ],
+     "a": 3,
+     "e": "Sure zamanın değerini ve onu iman, salih amel ve iyiliği tavsiye ederek değerlendirmeyi öğütler.",
+     "l": 2
+    },
+    {
+     "q": "Sigara ve uyuşturucu bağımlılığına karşı yürütülen bir kampanya, dinin korunmasını istediği hangi iki değerle doğrudan ilişkilidir?",
+     "o": [
+      "Din ve mal",
+      "Mal ve nesil",
+      "Nesil ve din",
+      "Akıl ve mal",
+      "Can ve akıl"
+     ],
+     "a": 4,
+     "e": "Bu maddeler hem sağlığa (cana) hem de akla zarar verir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi malın korunmasına yönelik bir dinî ilke değildir?",
+     "o": [
+      "Hırsızlığın yasaklanması",
+      "İsraftan kaçınılması",
+      "Rüşvetin yasaklanması",
+      "İnsanlara güler yüz göstermek",
+      "Helal kazancın teşvik edilmesi"
+     ],
+     "a": 3,
+     "e": "Güler yüz güzel bir ahlak ilkesidir ancak doğrudan malın korunmasıyla ilgili değildir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi dinin kültür ve sanata etkisine örnek gösterilemez?",
+     "o": [
+      "Hat sanatıyla yazılmış levhalar",
+      "Yunus Emre'nin ilahileri",
+      "Mevlit geleneği",
+      "Camilerde kullanılan çini süslemeleri",
+      "Bir fabrikanın üretim kapasitesini artırması"
+     ],
+     "a": 4,
+     "e": "Fabrika üretimi dinin sanat ve kültüre etkisiyle ilgili değildir.",
+     "l": 2
+    },
+    {
+     "q": "Süleyman Çelebi'nin yazdığı ve Peygamberimizin doğumunu anlatan eser aşağıdakilerden hangisidir?",
+     "o": [
+      "Mesnevi",
+      "Divanü Lugati't-Türk",
+      "Dede Korkut Hikâyeleri",
+      "Mevlid (Vesîletü'n-Necât)",
+      "Kutadgu Bilig"
+     ],
+     "a": 3,
+     "e": "Süleyman Çelebi'nin Vesîletü'n-Necât adlı eseri Mevlid olarak bilinir.",
+     "l": 2
+    },
+    {
+     "q": "Kâğıt üzerine Kur'an ayetleri ve dinî sözlerin estetik biçimde yazılmasına dayanan sanat dalı hangisidir?",
+     "o": [
+      "Çini",
+      "Hat",
+      "Kakma",
+      "Ebru",
+      "Minyatür"
+     ],
+     "a": 1,
+     "e": "Yazının güzel ve estetik biçimde yazılması sanatına hat denir.",
+     "l": 2
+    },
+    {
+     "q": "Kitap sayfaları ve levhaların altın yaldız ve boyalarla süslenmesi sanatına ne ad verilir?",
+     "o": [
+      "Oymacılık",
+      "Ebru",
+      "Hat",
+      "Tezhip",
+      "Çini"
+     ],
+     "a": 3,
+     "e": "Tezhip, eserlerin altın ve boyayla süslenmesi sanatıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bayram namazlarının topluca kılınması ve bayramlarda akraba ziyaretlerinin yapılması dinin hangi işlevini öne çıkarır?",
+     "o": [
+      "Yalnızca bireysel huzur sağlama",
+      "Toplumsal birlik ve beraberliği güçlendirme",
+      "Bireyi toplumdan uzaklaştırma",
+      "Ekonomik rekabeti artırma",
+      "Toplumsal sınıfları belirginleştirme"
+     ],
+     "a": 1,
+     "e": "Ortak ibadetler ve bayram gelenekleri toplumsal dayanışmayı pekiştirir.",
+     "l": 2
+    },
+    {
+     "q": "Dinin, insanın \"Nereden geldim, nereye gidiyorum?\" sorularına cevap vermesi, dinin hangi işlevini gösterir?",
+     "o": [
+      "Ekonomik düzen kurma",
+      "Siyasi yönetim belirleme",
+      "Hayata anlam kazandırma",
+      "Bilimsel deney yapma",
+      "Sanat eseri üretme"
+     ],
+     "a": 2,
+     "e": "Din, insanın varoluşla ilgili sorularına cevap vererek hayatına anlam katar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi neslin korunmasıyla doğrudan ilgili değildir?",
+     "o": [
+      "Çocukların iyi yetiştirilmesi",
+      "Zinanın yasaklanması",
+      "Hırsızlığın yasaklanması",
+      "Aile bağlarının güçlendirilmesi",
+      "Evliliğin teşvik edilmesi"
+     ],
+     "a": 2,
+     "e": "Hırsızlık yasağı malın korunmasıyla ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "İntiharın dinen yasak olması aşağıdakilerden hangisinin göstergesidir?",
+     "o": [
+      "Din özgürlüğünün",
+      "Malın korunmasının",
+      "Aklın sınırsız olduğunun",
+      "Nesil güvenliğinin",
+      "İnsan hayatının kendisine de ait olmayan bir emanet olduğunun"
+     ],
+     "a": 4,
+     "e": "İnsan hayatı Allah'ın verdiği bir emanettir; kişi kendi canına da kıyamaz.",
+     "l": 2
+    },
+    {
+     "q": "I. Trafik kurallarına uymak\nII. Sağlıklı beslenmek\nIII. Tehlikeli işlerde koruyucu ekipman kullanmak\nYukarıdaki davranışlardan hangileri canın korunması ilkesiyle ilişkilendirilebilir?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Üç davranış da insan hayatını ve sağlığını korumaya yöneliktir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Dinin korunmasını istediği değerler ile ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Faiz ve rüşvet yasağı – Neslin korunması",
+      "Haksız yere adam öldürme yasağı – Canın korunması",
+      "Evliliğin teşvik edilmesi – Neslin korunması",
+      "İçki yasağı – Aklın korunması",
+      "Dinde zorlama olmaması – Dinin korunması"
+     ],
+     "a": 0,
+     "e": "Faiz ve rüşvet yasakları malın korunmasıyla ilgilidir, neslin korunmasıyla değil.",
+     "l": 3
+    },
+    {
+     "q": "Bir ülkede herkesin inancını özgürce yaşayabilmesi, ibadet yerlerine saygı gösterilmesi, dinin hangi temel ilkesiyle örtüşür?",
+     "o": [
+      "Dinin korunması",
+      "Neslin korunması",
+      "Canın korunması",
+      "Malın korunması",
+      "Aklın korunması"
+     ],
+     "a": 0,
+     "e": "İnanç ve ibadet özgürlüğü dinin korunması ilkesinin gereğidir.",
+     "l": 3
+    },
+    {
+     "q": "Asr suresinde \"birbirine hakkı tavsiye etmek\" ifadesi aşağıdakilerden hangisine işaret eder?",
+     "o": [
+      "Zenginlerin fakirlerden üstün olduğuna",
+      "Zamanın önemsiz olduğuna",
+      "İnsanın yalnızca kendi kurtuluşunu değil toplumun iyiliğini de gözetmesine",
+      "Tartışmadan kaçınılması gerektiğine",
+      "Yalnızca bireysel ibadetin yeterli olduğuna"
+     ],
+     "a": 2,
+     "e": "Hakkı ve sabrı tavsiye etmek, insanın topluma karşı sorumluluğunu gösterir.",
+     "l": 3
+    },
+    {
+     "q": "\"İnsan, hayatın anlamını arayan, ölüm ötesini merak eden bir varlıktır.\" Bu ifade dinin hangi özelliğini açıklamaya yöneliktir?",
+     "o": [
+      "Dinin yalnızca toplumu düzenlemesi",
+      "Dinin bilimle aynı yöntemi kullanması",
+      "Dinin yalnızca bir gelenek olması",
+      "Dinin insan aklını devre dışı bırakması",
+      "Dinin insanın fıtratında bulunan bir ihtiyaca cevap vermesi"
+     ],
+     "a": 4,
+     "e": "İnsan, yaratılışı gereği anlam ve inanç arayışındadır; din bu ihtiyaca cevap verir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki davranışlardan hangisi dinin korunmasını istediği beş temel değerden birine zarar vermez?",
+     "o": [
+      "Birini inancından dolayı aşağılamak",
+      "Bilimsel bir yayını okuyup tartışmak",
+      "Başkasının malını izinsiz almak",
+      "Sağlığa zararlı madde kullanmak",
+      "İnsanların canını tehlikeye atacak şekilde araç kullanmak"
+     ],
+     "a": 1,
+     "e": "Bilimsel yayın okumak aklı geliştirir; diğerleri mal, can, akıl ya da din özgürlüğüne zarar verir.",
+     "l": 3
+    },
+    {
+     "q": "Dinin bireyi \"sorumluluk sahibi\" kıldığı söylenir. Bu durumu en iyi açıklayan ifade hangisidir?",
+     "o": [
+      "İnsan, davranışlarının sonuçlarını önemsemez.",
+      "İnsan, yaptıklarının hesabını vereceği bilinciyle davranışlarını kontrol eder.",
+      "İnsan, tüm sorumluluğu başkalarına bırakır.",
+      "İnsan, yalnızca başkalarının görebileceği iyilikleri yapar.",
+      "İnsan, hiçbir kurala bağlı olmadan yaşar."
+     ],
+     "a": 1,
+     "e": "Hesap verme bilinci, insanın davranışlarını sorumlulukla düzenlemesini sağlar.",
+     "l": 3
+    },
+    {
+     "q": "\"Din, yalnızca ibadetlerden ibaret değildir; ticaretten komşuluğa, çevreden aileye kadar hayatın her alanında yol gösterir.\" Bu görüşü destekleyen örnek hangisidir?",
+     "o": [
+      "Ölçü ve tartıda hile yapmanın yasaklanması",
+      "Kâbe'nin kıble olması",
+      "Kur'an'ın Arapça indirilmiş olması",
+      "Ramazan ayında oruç tutulması",
+      "Namaz vakitlerinin belirlenmiş olması"
+     ],
+     "a": 0,
+     "e": "Ölçü ve tartıda hile yasağı, dinin ticari hayata dair yönlendirmesidir; diğerleri doğrudan ibadetlerle ilgilidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki eserlerden hangisi dinin mimari alandaki etkisinin örneği değildir?",
+     "o": [
+      "Selimiye Camii",
+      "Divriği Ulu Camii",
+      "Bursa Ulu Camii",
+      "Kutadgu Bilig",
+      "Süleymaniye Külliyesi"
+     ],
+     "a": 3,
+     "e": "Kutadgu Bilig bir edebî eserdir; diğerleri dinî mimari örnekleridir.",
+     "l": 3
+    },
+    {
+     "q": "\"Dinin korunmasını istediği değerler insan onurunun korunmasının temelidir.\" Bu değerlerin korunması için aşağıdakilerden hangisi en etkili yoldur?",
+     "o": [
+      "Değerleri yalnızca kitaplarda bırakmak",
+      "Bu değerleri bazı gruplarla sınırlı tutmak",
+      "Bu değerlere yönelik bilinçlendirme ve kurallara uyma",
+      "Kurallara yalnızca denetim varken uymak",
+      "Değerleri yalnızca ibadet zamanlarında hatırlamak"
+     ],
+     "a": 2,
+     "e": "Değerler, bilinçlenme ve günlük hayatta kurallara uymakla korunur.",
+     "l": 3
+    },
+    {
+     "q": "Yunus Emre'nin ilahileri, camilerdeki hat levhaları ve bayram gelenekleri birlikte düşünüldüğünde hangi sonuca varılır?",
+     "o": [
+      "Din, toplumun kültürünü ve sanatını şekillendirmiştir.",
+      "Din yalnızca bireysel bir duygudur.",
+      "Gelenekler dinden tamamen bağımsızdır.",
+      "Din yalnızca mimariyi etkilemiştir.",
+      "Sanat dinle hiçbir şekilde ilişkili değildir."
+     ],
+     "a": 0,
+     "e": "Edebiyat, sanat ve gelenekteki bu örnekler dinin kültüre etkisini gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Bir kişinin \"Benim malım, istediğim gibi harcarım.\" diyerek israf etmesi dinî açıdan neden doğru değildir?",
+     "o": [
+      "İsraf yalnızca başkasının malında yasaktır.",
+      "Mal yalnızca zekât için kazanılır.",
+      "Mal, Allah'ın insana verdiği bir emanettir ve israf yasaklanmıştır.",
+      "İsraf yalnızca yiyeceklerde söz konusudur.",
+      "Mal harcamak her durumda günahtır."
+     ],
+     "a": 2,
+     "e": "Din, malı Allah'ın emaneti sayar ve israfı yasaklar; bu, malın korunması ilkesinin gereğidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde dinin insan aklına verdiği değer vurgulanmıştır?",
+     "o": [
+      "Orucun Ramazan'da tutulması",
+      "Kur'an'da insanların sık sık düşünmeye ve akletmeye çağrılması",
+      "Kurbanın belirli günlerde kesilmesi",
+      "Haccın belirli günlerde yapılması",
+      "Namaz vakitlerinin belli olması"
+     ],
+     "a": 1,
+     "e": "Kur'an insanı düşünmeye ve aklını kullanmaya çağırır; bu dinin akla verdiği değeri gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Asr suresiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ayete'l-Kürsî'yi içerir.",
+      "Zekâtın verileceği yerleri sayar.",
+      "İlk inen suredir.",
+      "Kur'an'ın en uzun suresidir.",
+      "Mekke döneminde inmiştir."
+     ],
+     "a": 4,
+     "e": "Asr suresi Mekke döneminde inmiş, 3 ayetlik kısa bir suredir.",
+     "l": 2
+    },
+    {
+     "q": "Dinin korunmasını istediği beş temel değer aşağıdakilerin hangisinde doğru verilmiştir?",
+     "o": [
+      "Din, can, akıl, nesil, mal",
+      "Din, can, akıl, nesil, şöhret",
+      "Can, mal, makam, akıl, din",
+      "Akıl, nesil, güç, mal, can",
+      "Din, mal, servet, şöhret, can"
+     ],
+     "a": 0,
+     "e": "Dinin korunmasını istediği temel değerler din, can, akıl, nesil ve maldır.",
+     "l": 2,
+     "sabit": true
+    }
+   ]
+  },
+  {
+   "id": "din_hz_muhammed",
+   "title": "Hz. Muhammed'in Örnekliği",
+   "minutes": 6,
+   "summary": [
+    [
+     "Güzel örnek (üsve-i hasene)",
+     "Hz. Muhammed (s.a.v.) inancıyla, ibadetiyle ve ahlakıyla insanlığa en güzel örnektir. Kur'an'da \"Andolsun ki Resulullah'ta sizin için güzel bir örnek vardır.\" (Ahzâb suresi, 21. ayet) ve \"Sen elbette yüce bir ahlak üzeresin.\" (Kalem suresi, 4. ayet) buyrulur. Hz. Âişe, onun ahlakının Kur'an olduğunu söylemiştir."
+    ],
+    [
+     "Görevleri ve sünnet",
+     "Peygamberimiz vahyi insanlara tebliğ etmiş, Kur'an'ı açıklamış ve hayatında uygulayarak örnek olmuştur. Onun sözlerine, davranışlarına ve onaylarına sünnet denir. Sünnet, Kur'an'dan sonra İslam'ın ikinci temel kaynağıdır."
+    ],
+    [
+     "Doğruluk ve güvenilirlik",
+     "Hz. Muhammed peygamberlikten önce de doğruluğu ve güvenilirliği nedeniyle Mekkelilerce \"Muhammedü'l-Emin\" (güvenilir Muhammed) diye anıldı. Hicret sırasında bile kendisine bırakılan emanetleri sahiplerine vermesi için Hz. Ali'yi Mekke'de bıraktı."
+    ],
+    [
+     "Merhamet ve affedicilik",
+     "Kur'an'da \"Seni ancak âlemlere rahmet olarak gönderdik.\" (Enbiyâ suresi, 107. ayet) buyrulur. Peygamberimiz çocuklara, yaşlılara, yetimlere ve hayvanlara şefkat gösterirdi. Taif'te taşlandığında beddua etmedi; Mekke'nin fethinde kendisine eziyet edenleri affetti."
+    ],
+    [
+     "Adalet",
+     "Peygamberimiz insanlar arasında ayrım yapmadan adaletle hükmederdi. Gençliğinde haksızlığa uğrayanları korumak için kurulan Hilfu'l-Fudûl (Erdemliler Birliği) topluluğunda yer aldı. Kâbe onarımında Hacerülesved'in yerine konması sırasında çıkan anlaşmazlığı herkesi memnun edecek şekilde çözdü."
+    ],
+    [
+     "İstişare (danışma)",
+     "Peygamberimiz önemli konularda arkadaşlarının görüşünü alırdı. Kur'an'da \"İşlerde onlara danış.\" (Âl-i İmrân suresi, 159. ayet) buyrulur. Hendek Savaşı'nda Selman-ı Farisî'nin önerisiyle Medine'nin çevresine hendek kazdırması istişarenin bilinen bir örneğidir."
+    ],
+    [
+     "Cesaret, sabır ve tevazu",
+     "Peygamberimiz zor durumlarda cesur ve kararlıydı; Mekke'deki baskılara karşı sabırla tebliğe devam etti. Alçakgönüllüydü: ev işlerinde ailesine yardım eder, eşyasını kendisi onarır, kendisini diğer insanlardan üstün görmezdi."
+    ],
+    [
+     "Çalışkanlık ve kul hakkı",
+     "Peygamberimiz gençliğinde çobanlık ve ticaret yaptı; helal kazancı ve çalışmayı övdü. Kul hakkına çok dikkat eder, sözünde durur, emanete hıyanet etmezdi. Onun örnekliği her çağda insanlara yol gösterir."
+    ]
+   ],
+   "mustKnow": [
+    "Ahzâb 21: Resulullah'ta sizin için güzel bir örnek (üsve-i hasene) vardır.",
+    "Kalem 4: \"Sen elbette yüce bir ahlak üzeresin.\"",
+    "Enbiyâ 107: Hz. Muhammed âlemlere rahmet olarak gönderilmiştir.",
+    "Muhammedü'l-Emin: peygamberlikten önce verilen \"güvenilir\" lakabı.",
+    "Sünnet: Peygamberimizin söz, fiil ve onayları; İslam'ın ikinci kaynağı.",
+    "Hilfu'l-Fudûl: haksızlığa uğrayanları korumak için kurulan topluluk.",
+    "Âl-i İmrân 159: işlerde istişare; Hendek'te hendek kazılması istişareyle.",
+    "Mekke'nin fethinde genel af: affediciliğin örneği."
+   ],
+   "haps": [
+    {
+     "f": "Hz. Muhammed'in peygamberlikten önceki lakabı nedir?",
+     "b": "Muhammedü'l-Emin (güvenilir Muhammed).",
+     "hot": true
+    },
+    {
+     "f": "\"Resulullah'ta sizin için güzel bir örnek vardır\" ayeti hangi surededir?",
+     "b": "Ahzâb suresi, 21. ayet.",
+     "hot": true
+    },
+    {
+     "f": "Hilfu'l-Fudûl nedir?",
+     "b": "Mekke'de haksızlığa uğrayanları korumak için kurulan topluluk; Peygamberimiz gençliğinde katıldı."
+    },
+    {
+     "f": "Hendek kazılması fikri kime aittir?",
+     "b": "Selman-ı Farisî; Peygamberimiz istişare ederek bu öneriyi uyguladı."
+    },
+    {
+     "f": "Sünnet nedir?",
+     "b": "Peygamberimizin söz, davranış ve onayları; Kur'an'dan sonra ikinci kaynak.",
+     "hot": true
+    },
+    {
+     "f": "Hicrette emanetleri sahiplerine vermek için Mekke'de kim kaldı?",
+     "b": "Hz. Ali."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Hz. Muhammed'e peygamberlikten önce Mekkeliler tarafından verilen ve \"güvenilir\" anlamına gelen lakap aşağıdakilerden hangisidir?",
+     "o": [
+      "Halilullah",
+      "Seyfullah",
+      "Faruk",
+      "Kelimullah",
+      "Muhammedü'l-Emin"
+     ],
+     "a": 4,
+     "e": "Doğruluğu ve güvenilirliği nedeniyle ona Muhammedü'l-Emin denmiştir.",
+     "l": 1
+    },
+    {
+     "q": "\"Andolsun ki Resulullah'ta sizin için güzel bir örnek vardır.\" anlamındaki ayet hangi surededir?",
+     "o": [
+      "Mâûn",
+      "Asr",
+      "Enbiyâ",
+      "Ahzâb",
+      "Kalem"
+     ],
+     "a": 3,
+     "e": "Bu ayet Ahzâb suresinin 21. ayetidir.",
+     "l": 1
+    },
+    {
+     "q": "\"Sen elbette yüce bir ahlak üzeresin.\" ayeti kimden söz etmektedir?",
+     "o": [
+      "Hz. Muhammed",
+      "Hz. Musa",
+      "Hz. İbrahim",
+      "Hz. İsa",
+      "Hz. Nuh"
+     ],
+     "a": 0,
+     "e": "Kalem suresi 4. ayette Allah, Peygamberimizin yüce ahlakını övmektedir.",
+     "l": 1
+    },
+    {
+     "q": "Peygamberimizin sözlerine, davranışlarına ve onaylarına ne ad verilir?",
+     "o": [
+      "Meal",
+      "Sünnet",
+      "Fıkıh",
+      "Farz",
+      "Tefsir"
+     ],
+     "a": 1,
+     "e": "Peygamberimizin söz, fiil ve takrirlerinin bütünü sünnettir.",
+     "l": 1
+    },
+    {
+     "q": "\"Seni ancak âlemlere rahmet olarak gönderdik.\" ayeti Peygamberimizin hangi özelliğini öne çıkarır?",
+     "o": [
+      "Hitabet",
+      "Cesaret",
+      "Askerî deha",
+      "Merhamet",
+      "Ticaret ahlakı"
+     ],
+     "a": 3,
+     "e": "Enbiyâ 107. ayet onun bütün âlemlere rahmet olarak gönderildiğini bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Peygamberimizin gençliğinde haksızlığa uğrayanları korumak amacıyla kurulan ve kendisinin de içinde yer aldığı topluluk aşağıdakilerden hangisidir?",
+     "o": [
+      "Ensar",
+      "Muhacirler",
+      "Ehl-i Suffe",
+      "Dârü'n-Nedve",
+      "Hilfu'l-Fudûl"
+     ],
+     "a": 4,
+     "e": "Hilfu'l-Fudûl (Erdemliler Birliği), Mekke'de mazlumları korumak için kurulmuştur.",
+     "l": 1
+    },
+    {
+     "q": "Hendek Savaşı'nda Medine'nin çevresine hendek kazılmasını öneren sahabi kimdir?",
+     "o": [
+      "Hz. Hamza",
+      "Selman-ı Farisî",
+      "Halid bin Velid",
+      "Hz. Ali",
+      "Hz. Ömer"
+     ],
+     "a": 1,
+     "e": "Peygamberimiz istişare sonunda Selman-ı Farisî'nin hendek önerisini uygulamıştır.",
+     "l": 1
+    },
+    {
+     "q": "Hz. Âişe'nin Peygamberimizin ahlakıyla ilgili \"Onun ahlakı ... idi.\" sözünde boş bırakılan yere hangisi gelir?",
+     "o": [
+      "Cömertlik",
+      "Savaş",
+      "Ticaret",
+      "Kur'an",
+      "Sessizlik"
+     ],
+     "a": 3,
+     "e": "Hz. Âişe, Peygamberimizin ahlakının Kur'an olduğunu söylemiştir.",
+     "l": 1
+    },
+    {
+     "q": "Hicret sırasında Peygamberimizin kendisine bırakılan emanetleri sahiplerine vermesi için Mekke'de bıraktığı kişi kimdir?",
+     "o": [
+      "Hz. Ömer",
+      "Hz. Hamza",
+      "Hz. Ali",
+      "Hz. Osman",
+      "Hz. Ebubekir"
+     ],
+     "a": 2,
+     "e": "Peygamberimiz emanetleri iade etmesi için Hz. Ali'yi Mekke'de bırakmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Peygamberimizin gençliğinde yaptığı meslekler arasında aşağıdakilerden hangisi vardır?",
+     "o": [
+      "Kâtiplik",
+      "Denizcilik",
+      "Hekimlik",
+      "Demircilik",
+      "Ticaret"
+     ],
+     "a": 4,
+     "e": "Peygamberimiz gençliğinde çobanlık ve ticaret yapmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Kâbe'nin onarımı sırasında Hacerülesved'in yerine konmasıyla ilgili anlaşmazlığı Peygamberimizin herkesi memnun eden bir yolla çözmesi onun hangi özelliğini gösterir?",
+     "o": [
+      "Şiir yazması",
+      "Savaşçı olması",
+      "Zengin olması",
+      "Uzun yolculuklara çıkması",
+      "Adaletli ve hakem olarak güvenilir olması"
+     ],
+     "a": 4,
+     "e": "Taşı bir örtüye koyup kabile temsilcilerine birlikte taşıtması, onun adaletini ve güvenilirliğini gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Peygamberimizin Mekke'nin fethinde kendisine yıllarca eziyet edenleri affetmesi onun hangi özelliğini yansıtır?",
+     "o": [
+      "Öfke",
+      "Cimrilik",
+      "Kayıtsızlık",
+      "Affedicilik",
+      "İntikamcılık"
+     ],
+     "a": 3,
+     "e": "Fetih günü verilen genel af, Peygamberimizin affediciliğinin en güzel örneklerindendir.",
+     "l": 2
+    },
+    {
+     "q": "Peygamberimiz Taif'te taşlanıp yaralandığında o halk için beddua etmemiş, hidayetleri için dua etmiştir. Bu davranış onun hangi özelliğini gösterir?",
+     "o": [
+      "İntikamı",
+      "Korkuyu",
+      "Merhamet ve sabrı",
+      "Kayıtsızlığı",
+      "Öfkeyi"
+     ],
+     "a": 2,
+     "e": "Taif'teki tutumu onun merhametini ve sabrını gösterir.",
+     "l": 2
+    },
+    {
+     "q": "\"İşlerde onlara danış.\" anlamındaki ayetin Peygamberimize öğütlediği ilke aşağıdakilerden hangisidir?",
+     "o": [
+      "Tevekkül",
+      "İstişare",
+      "Tebliğ",
+      "İnfak",
+      "Hicret"
+     ],
+     "a": 1,
+     "e": "Âl-i İmrân 159. ayet, işlerde istişare edilmesini emreder.",
+     "l": 2
+    },
+    {
+     "q": "Peygamberimizin evde ailesine yardım etmesi, eşyalarını kendisinin onarması onun hangi özelliğini gösterir?",
+     "o": [
+      "Komutanlık",
+      "Tevazu (alçakgönüllülük)",
+      "Cesaret",
+      "Zenginlik",
+      "Hitabet"
+     ],
+     "a": 1,
+     "e": "Bu davranışlar onun alçakgönüllülüğünü gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Peygamberimizin \"Allah'a yemin ederim ki Muhammed'in kızı Fâtıma bile hırsızlık yapsa onun da cezasını verirdim.\" sözü hangi değeri vurgular?",
+     "o": [
+      "Mal biriktirmenin gerekliliğini",
+      "Affın sınırsız olmasını",
+      "Ticaretin önemini",
+      "Adaletin herkese eşit uygulanmasını",
+      "Ailenin her durumda kayrılmasını"
+     ],
+     "a": 3,
+     "e": "Peygamberimiz adaletin yakınlık gözetilmeden herkese eşit uygulanması gerektiğini vurgulamıştır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Peygamberimizin görevlerinden biri değildir?",
+     "o": [
+      "Kur'an'ı hayatında uygulamak",
+      "Vahyi insanlara tebliğ etmek",
+      "Vahyi değiştirerek yeni hükümler koymak",
+      "İnsanlara güzel örnek olmak",
+      "Kur'an'ı açıklamak"
+     ],
+     "a": 2,
+     "e": "Peygamber vahyi olduğu gibi tebliğ eder; vahyi değiştirmek söz konusu değildir.",
+     "l": 2
+    },
+    {
+     "q": "Sünnetin İslam dinindeki yeri ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kur'an'dan sonra ikinci temel kaynaktır.",
+      "Yalnızca ibadetlerle ilgilidir.",
+      "Yalnızca tarih bilgisidir.",
+      "Kur'an'dan önce gelen ilk kaynaktır.",
+      "Dinî bir kaynak değildir."
+     ],
+     "a": 0,
+     "e": "Sünnet, Kur'an'dan sonra İslam'ın ikinci temel kaynağıdır.",
+     "l": 2
+    },
+    {
+     "q": "Peygamberimizin çocuklarla oyun oynaması, torunları Hz. Hasan ve Hz. Hüseyin'i sevip öpmesi onun hangi özelliğini gösterir?",
+     "o": [
+      "İstişare",
+      "Adalet",
+      "Ticaret ahlakı",
+      "Cesaret",
+      "Şefkat ve sevgi"
+     ],
+     "a": 4,
+     "e": "Çocuklara gösterdiği ilgi ve sevgi onun şefkatini yansıtır.",
+     "l": 2
+    },
+    {
+     "q": "Uhud Savaşı öncesinde Peygamberimiz kendi görüşü farklı olduğu hâlde çoğunluğun düşüncesine uyarak Medine dışında savaşmaya karar vermiştir. Bu durum hangi ilkenin uygulanmasıdır?",
+     "o": [
+      "Tevekkül",
+      "İstişare",
+      "Hicret",
+      "İtikâf",
+      "İnfak"
+     ],
+     "a": 1,
+     "e": "Peygamberimiz Uhud öncesi ashabıyla istişare ederek çoğunluğun görüşüne uymuştur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Peygamberimizin doğruluk ve güvenilirliğine örnek olarak gösterilebilir?",
+     "o": [
+      "Hilfu'l-Fudûl'a katılması",
+      "İnanmayanların bile değerli eşyalarını ona emanet etmesi",
+      "Ticaret yapması",
+      "Torunlarını sevmesi",
+      "Hendek kazdırması"
+     ],
+     "a": 1,
+     "e": "Kendisine inanmayanların bile emanetlerini ona bırakması onun güvenilirliğini gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Peygamberimizin hayatıyla ilgili bilgiler aşağıdaki kaynaklardan hangisinde topluca anlatılır?",
+     "o": [
+      "Tecvit",
+      "Kıraat",
+      "Siyer",
+      "Tefsir",
+      "Meal"
+     ],
+     "a": 2,
+     "e": "Peygamberimizin hayatını anlatan eserlere siyer denir.",
+     "l": 2
+    },
+    {
+     "q": "Peygamberimizin \"Kolaylaştırınız, zorlaştırmayınız; müjdeleyiniz, nefret ettirmeyiniz.\" sözü insanlarla ilişkilerde hangi tutumu öğütler?",
+     "o": [
+      "Kayıtsızlık",
+      "Korkutma",
+      "İlgisizlik",
+      "Sertlik ve katılık",
+      "Hoşgörü ve kolaylık"
+     ],
+     "a": 4,
+     "e": "Hadis insanlara dini sevdirmeyi, kolaylık ve hoşgörüyle yaklaşmayı öğütler.",
+     "l": 2
+    },
+    {
+     "q": "Peygamberimizin \"Hiç kimse kendi elinin emeğinden daha hayırlı bir yemek yememiştir.\" sözü aşağıdakilerden hangisini teşvik eder?",
+     "o": [
+      "Çalışmayı ve helal kazancı",
+      "Mal biriktirmeyi",
+      "Tembelliği",
+      "İsrafı",
+      "Dilenmeyi"
+     ],
+     "a": 0,
+     "e": "Hadis, insanın kendi emeğiyle kazanmasının değerini vurgular.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Peygamberimizin hayvanlara karşı merhametini gösteren bir öğüt olarak değerlendirilebilir?",
+     "o": [
+      "Hayvanlarla hiç ilgilenilmemesi",
+      "Hayvanların yalnızca ticarette kullanılması",
+      "Hayvanların bakımsız bırakılması",
+      "Hayvanlara güçlerinin üzerinde yük yüklenmemesi",
+      "Hayvanların aç bırakılması"
+     ],
+     "a": 3,
+     "e": "Peygamberimiz hayvanlara iyi davranılmasını, onlara eziyet edilmemesini öğütlemiştir.",
+     "l": 2
+    },
+    {
+     "q": "Peygamberimizin Medine'ye hicretinden sonra Medine'de yaşayan farklı topluluklarla bir antlaşma yapması onun hangi yönünü gösterir?",
+     "o": [
+      "Medine'den ayrılmak istemesi",
+      "Toplulukları birbirinden ayırması",
+      "Savaştan yana olması",
+      "Toplumsal barış ve birlikte yaşamaya önem vermesi",
+      "Ticareti yasaklaması"
+     ],
+     "a": 3,
+     "e": "Medine Sözleşmesi farklı toplulukların barış içinde yaşamasını amaçlamıştır.",
+     "l": 2
+    },
+    {
+     "q": "I. Hilfu'l-Fudûl'a katılması\nII. Hacerülesved anlaşmazlığını çözmesi\nIII. Hendek kazdırması\nPeygamberimizin hayatından verilen yukarıdaki olaylardan hangileri peygamberlikten önce gerçekleşmiştir?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Hilfu'l-Fudûl ve Hacerülesved hakemliği peygamberlikten öncedir; Hendek Savaşı ise Medine döneminde (627) olmuştur.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Hz. Muhammed'in örnekliği ile ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Mekke'nin fethinde genel af – Affedicilik",
+      "Ev işlerinde yardım etmesi – Tevazu",
+      "Hilfu'l-Fudûl'a katılması – Adalet",
+      "Muhammedü'l-Emin lakabı – Güvenilirlik",
+      "Hendek'te hendek kazılması – Affedicilik"
+     ],
+     "a": 4,
+     "e": "Hendek kazılması istişarenin örneğidir, affedicilikle ilgili değildir.",
+     "l": 3
+    },
+    {
+     "q": "Bir sınıf başkanı, sınıf gezisinin yerini belirlerken arkadaşlarının görüşlerini alıyor ve ortak karara uyuyor. Bu öğrenci Peygamberimizin hangi örnek davranışını uygulamaktadır?",
+     "o": [
+      "İstişare",
+      "Hicret",
+      "Tebliğ",
+      "İnfak",
+      "İtikâf"
+     ],
+     "a": 0,
+     "e": "Ortak meselelerde başkalarının görüşünü almak istişaredir.",
+     "l": 3
+    },
+    {
+     "q": "Peygamberimizin Uhud Savaşı'nda yaralanmasına rağmen ordusunu toparlaması ve Huneyn'de dağılan orduyu cesaretle bir araya getirmesi hangi özelliğini öne çıkarır?",
+     "o": [
+      "Cimrilik",
+      "Kibir",
+      "Cesaret ve kararlılık",
+      "Korkaklık",
+      "Kayıtsızlık"
+     ],
+     "a": 2,
+     "e": "Zor anlarda geri çekilmemesi onun cesaretini ve kararlılığını gösterir.",
+     "l": 3
+    },
+    {
+     "q": "\"Peygamberimiz kendisine kötülük edenlere bile iyilikle karşılık verirdi.\" Bu ifadeyi destekleyen olay aşağıdakilerden hangisidir?",
+     "o": [
+      "Mekke'nin fethinde eski düşmanlarını affetmesi",
+      "Ticaretle uğraşması",
+      "Medine'ye hicret etmesi",
+      "Hira'da tefekkür etmesi",
+      "Hendek kazdırması"
+     ],
+     "a": 0,
+     "e": "Mekke'nin fethinde intikam yerine af yolunu seçmesi bu ifadeyi destekler.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Peygamberimizin \"Kur'an'ı açıklama\" görevine örnek gösterilebilir?",
+     "o": [
+      "Hendek kazdırması",
+      "Çobanlık yapması",
+      "Namazın nasıl kılınacağını uygulamalı olarak göstermesi",
+      "Hilfu'l-Fudûl'a katılması",
+      "Ticaret yapması"
+     ],
+     "a": 2,
+     "e": "Kur'an namazı emreder; nasıl kılınacağını Peygamberimiz uygulamasıyla açıklamıştır.",
+     "l": 3
+    },
+    {
+     "q": "Peygamberimizin örnekliği ile ilgili aşağıdaki yargılardan hangisi doğru değildir?",
+     "o": [
+      "Hayatın her alanında insanlara yol gösterir.",
+      "Ahlaki değerleri yaşayarak öğretmiştir.",
+      "İnanç, ibadet ve ahlak alanlarını kapsar.",
+      "Aile, toplum ve devlet ilişkilerinde örnektir.",
+      "Onun örnekliği yalnızca yaşadığı döneme özgüdür."
+     ],
+     "a": 4,
+     "e": "Onun örnekliği evrenseldir; her çağda insanlara yol gösterir.",
+     "l": 3
+    },
+    {
+     "q": "\"Müslüman, elinden ve dilinden insanların güvende olduğu kimsedir.\" hadisinden aşağıdaki sonuçlardan hangisi çıkarılamaz?",
+     "o": [
+      "Müslüman yalnızca ibadet ederek sorumluluklarını tamamlamış olur.",
+      "Güvenilir olmak imanın gereğidir.",
+      "İnsanlarla ilişkilerde dikkatli olmak gerekir.",
+      "Müslüman başkalarına zarar vermemelidir.",
+      "Söz ile verilen zarar da önemlidir."
+     ],
+     "a": 0,
+     "e": "Hadis, ibadetin yanında insanlara zarar vermemenin de Müslümanlığın gereği olduğunu vurgular.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde Peygamberimizin kul hakkına verdiği önem görülür?",
+     "o": [
+      "Ramazan'da itikâfa girmesi",
+      "Borçlu ölen bir kişinin cenaze namazını, borcu üstlenilinceye kadar kıldırmaması",
+      "Kâbe'yi tavaf etmesi",
+      "Hendek kazdırması",
+      "Hira mağarasına gitmesi"
+     ],
+     "a": 1,
+     "e": "Peygamberimiz borç gibi kul haklarının ödenmesine büyük önem vermiş, borcu üstlenilmeden borçlunun cenaze namazını kıldırmamıştır.",
+     "l": 3
+    },
+    {
+     "q": "Peygamberimizin herkese karşı güler yüzlü olması, selamlaşmayı yaygınlaştırmayı öğütlemesi, onun hangi alanda örnek olduğunu gösterir?",
+     "o": [
+      "Ticari hesaplamalar",
+      "Astronomi",
+      "Sosyal ilişkiler ve nezaket",
+      "Mimari",
+      "Askerî strateji"
+     ],
+     "a": 2,
+     "e": "Bu davranışlar, onun insan ilişkilerinde örnek olduğunu gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Kâfirûn suresinin son ayetinde yer alan \"Sizin dininiz size, benim dinim bana.\" ifadesi aşağıdakilerden hangisini öğretir?",
+     "o": [
+      "İnançların birbirine karıştırılması gerektiğini",
+      "İnançta zorlama olmadığını ve farklı inançlara saygıyı",
+      "Dinin yalnızca bir topluluğa ait olduğunu",
+      "Farklı inançtakilerle konuşulmaması gerektiğini",
+      "İbadetlerin gizli yapılması gerektiğini"
+     ],
+     "a": 1,
+     "e": "Ayet, kişinin kendi inancında kararlı olmasını ve inançta zorlamanın olmadığını öğretir.",
+     "l": 3
+    },
+    {
+     "q": "Peygamberimizin vefatından sonra onun örnekliğini öğrenmek isteyen biri aşağıdaki kaynaklardan hangisine başvurmalıdır?",
+     "o": [
+      "Yalnızca halk efsaneleri",
+      "Rastgele internet yorumları",
+      "Yalnızca günümüz romanları",
+      "Kur'an ve hadis-siyer kaynakları",
+      "Mitolojik anlatılar"
+     ],
+     "a": 3,
+     "e": "Peygamberimizin hayatı ve örnekliği Kur'an'dan, güvenilir hadis ve siyer kaynaklarından öğrenilir.",
+     "l": 3
+    },
+    {
+     "q": "Peygamberimizle ilgili aşağıdaki olayları kronolojik sıraya koyunuz:\nI. Mekke'nin fethi\nII. Hicret\nIII. Hilfu'l-Fudûl'a katılması",
+     "o": [
+      "I - II - III",
+      "II - I - III",
+      "II - III - I",
+      "III - II - I",
+      "III - I - II"
+     ],
+     "a": 3,
+     "e": "Önce gençliğinde Hilfu'l-Fudûl'a katıldı, sonra 622'de hicret etti, 630'da da Mekke fethedildi.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Hz. Muhammed hangi şehirde doğmuştur?",
+     "o": [
+      "Mekke",
+      "Taif",
+      "Şam",
+      "Kudüs",
+      "Medine"
+     ],
+     "a": 0,
+     "e": "Peygamberimiz 571 yılında Mekke'de doğmuştur.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "din_kuran",
+   "title": "Kur'an-ı Kerim ve Özellikleri",
+   "minutes": 6,
+   "summary": [
+    [
+     "Kur'an'ın inişi",
+     "Kur'an-ı Kerim, Allah'ın Cebrail aracılığıyla Hz. Muhammed'e indirdiği son ilahi kitaptır. İnişi 610 yılında Ramazan ayındaki Kadir gecesinde, Hira mağarasında Alak suresinin ilk beş ayetiyle (\"Oku!\") başlamış ve yaklaşık 23 yıl sürmüştür."
+    ],
+    [
+     "Yapısı",
+     "Kur'an 114 sure ve 6 binden fazla ayetten oluşur; 30 cüze ayrılır. Mushaftaki ilk sure Fâtiha, son sure Nâs'tır. En uzun sure Bakara, en kısa sure Kevser'dir. Hicretten önce inen surelere Mekki, sonra inenlere Medeni sureler denir."
+    ],
+    [
+     "Yazılması ve korunması",
+     "Ayetler indikçe vahiy kâtiplerince yazıldı ve sahabe tarafından ezberlendi. Hz. Ebubekir döneminde Zeyd bin Sâbit başkanlığındaki heyet tarafından kitap hâline getirildi (mushaf); Hz. Osman döneminde çoğaltılarak önemli merkezlere gönderildi. Kur'an, \"Zikri biz indirdik, onu koruyan da biziz.\" (Hicr suresi, 9. ayet) ayetinde belirtildiği gibi koruma altındadır."
+    ],
+    [
+     "Ana konuları",
+     "Kur'an'ın ana konuları inanç (Allah'ın birliği, peygamberlik, ahiret), ibadet, ahlak ve kıssalardır. Kıssalar geçmiş peygamberlerin ve toplumların ibret verici hikâyeleridir. Kur'an ayrıca dua, öğüt, insan ve evren üzerine düşünme gibi konulara da yer verir."
+    ],
+    [
+     "Temel özellikleri",
+     "Kur'an Arapça indirilmiş, evrensel ve son ilahi kitaptır; bütün insanlığa seslenir. Önceki kitapları doğrular; değiştirilmeden günümüze ulaşmıştır. Peygamberimizin en büyük mucizesidir. Okunması, anlaşılması ve hayata geçirilmesi için indirilmiştir; insanı \"Düşünmez misiniz?\" gibi ifadelerle akıl yürütmeye çağırır."
+    ],
+    [
+     "Evrensel mesajları",
+     "Kur'an'ın evrensel mesajları arasında Allah'ın birliği, insan onurunun korunması, adalet, bilgi ve düşünme, iyilik ve yardımlaşma, doğruluk, emanete riayet, israftan kaçınma, doğanın korunması ve barış yer alır. Bu mesajlar her çağda ve her toplumda geçerlidir."
+    ],
+    [
+     "Kur'an'ı anlama",
+     "Kur'an'ın başka bir dile çevirisine meal, ayetlerin açıklanmasına ve yorumlanmasına tefsir denir. Kur'an'ı doğru ve güzel okuma kurallarını öğreten bilgiye tecvit, Kur'an'ı ezberleyen kişiye hafız denir."
+    ],
+    [
+     "Yâsîn suresinden ahiret ayetleri",
+     "Yâsîn suresinin son ayetlerinde (78-83) çürümüş kemiklerin nasıl dirileceğini soran inkârcılara, onları ilk kez yaratanın yeniden dirilteceği cevabı verilir. Ayetler Allah'ın yaratma gücünü ve öldükten sonra dirilişi anlatır."
+    ]
+   ],
+   "mustKnow": [
+    "İnişin başlangıcı: 610, Kadir gecesi, Hira mağarası, Alak suresinin ilk 5 ayeti.",
+    "İniş süresi yaklaşık 23 yıl; 114 sure, 30 cüz.",
+    "İlk sure Fâtiha, son sure Nâs; en uzun Bakara, en kısa Kevser.",
+    "Kitap hâline getirilmesi: Hz. Ebubekir; çoğaltılması: Hz. Osman.",
+    "Hicr 9: Kur'an Allah'ın koruması altındadır.",
+    "Ana konular: inanç, ibadet, ahlak, kıssalar.",
+    "Meal: çeviri; tefsir: açıklama; tecvit: doğru okuma kuralları; hafız: ezberleyen.",
+    "Kur'an Peygamberimizin en büyük mucizesidir; evrensel ve son ilahi kitaptır."
+   ],
+   "haps": [
+    {
+     "f": "Kur'an'ın ilk inen ayetleri hangileridir?",
+     "b": "Alak suresinin ilk beş ayeti (\"Oku!\").",
+     "hot": true
+    },
+    {
+     "f": "Kur'an kimin döneminde kitap hâline getirildi?",
+     "b": "Hz. Ebubekir döneminde; Hz. Osman döneminde çoğaltıldı.",
+     "hot": true
+    },
+    {
+     "f": "Mekki ve Medeni sure ayrımı neye göredir?",
+     "b": "Hicretten önce inenler Mekki, sonra inenler Medeni."
+    },
+    {
+     "f": "Meal ile tefsir arasındaki fark nedir?",
+     "b": "Meal ayetlerin başka dile çevirisi; tefsir ayetlerin açıklanması ve yorumlanmasıdır.",
+     "hot": true
+    },
+    {
+     "f": "Kur'an'ın korunduğunu bildiren ayet hangisidir?",
+     "b": "Hicr suresi, 9. ayet."
+    },
+    {
+     "f": "Kur'an'ın en uzun ve en kısa sureleri hangileridir?",
+     "b": "En uzun Bakara, en kısa Kevser."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Kur'an-ı Kerim'in ilk inen ayetleri hangi sureye aittir?",
+     "o": [
+      "Fâtiha",
+      "Alak",
+      "Nâs",
+      "Bakara",
+      "Yâsîn"
+     ],
+     "a": 1,
+     "e": "İlk vahiy, Alak suresinin ilk beş ayetidir.",
+     "l": 1
+    },
+    {
+     "q": "Kur'an-ı Kerim'in ilk ayetleri nerede indirilmiştir?",
+     "o": [
+      "Uhud dağı",
+      "Kâbe",
+      "Hira mağarası",
+      "Sevr mağarası",
+      "Mescid-i Nebevi"
+     ],
+     "a": 2,
+     "e": "İlk vahiy Mekke yakınlarındaki Hira mağarasında gelmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Kur'an-ı Kerim'in indirilmeye başlandığı gece aşağıdakilerden hangisidir?",
+     "o": [
+      "Mevlit gecesi",
+      "Regaip gecesi",
+      "Berat gecesi",
+      "Miraç gecesi",
+      "Kadir gecesi"
+     ],
+     "a": 4,
+     "e": "Kur'an, Ramazan ayındaki Kadir gecesinde indirilmeye başlanmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Kur'an-ı Kerim'de kaç sure vardır?",
+     "o": [
+      "120",
+      "100",
+      "110",
+      "30",
+      "114"
+     ],
+     "a": 4,
+     "e": "Kur'an-ı Kerim 114 sureden oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Kur'an-ı Kerim kaç cüzden oluşur?",
+     "o": [
+      "30",
+      "12",
+      "40",
+      "20",
+      "114"
+     ],
+     "a": 0,
+     "e": "Kur'an-ı Kerim 30 cüze ayrılır.",
+     "l": 1
+    },
+    {
+     "q": "Mushafın ilk suresi aşağıdakilerden hangisidir?",
+     "o": [
+      "İhlâs",
+      "Alak",
+      "Bakara",
+      "Nâs",
+      "Fâtiha"
+     ],
+     "a": 4,
+     "e": "Mushaf sıralamasında ilk sure Fâtiha'dır.",
+     "l": 1
+    },
+    {
+     "q": "Kur'an-ı Kerim'in en uzun suresi hangisidir?",
+     "o": [
+      "Fâtiha",
+      "Âl-i İmrân",
+      "Yâsîn",
+      "Bakara",
+      "Kevser"
+     ],
+     "a": 3,
+     "e": "En uzun sure Bakara suresidir.",
+     "l": 1
+    },
+    {
+     "q": "Kur'an-ı Kerim'in en kısa suresi hangisidir?",
+     "o": [
+      "Asr",
+      "Fâtiha",
+      "Nâs",
+      "İhlâs",
+      "Kevser"
+     ],
+     "a": 4,
+     "e": "En kısa sure, 3 kısa ayetten oluşan Kevser suresidir.",
+     "l": 1
+    },
+    {
+     "q": "Kur'an ayetlerinin başka bir dile çevirisine ne ad verilir?",
+     "o": [
+      "Meal",
+      "Hafız",
+      "Cüz",
+      "Tecvit",
+      "Tefsir"
+     ],
+     "a": 0,
+     "e": "Ayetlerin anlamının başka dile aktarılmasına meal denir.",
+     "l": 1
+    },
+    {
+     "q": "Kur'an'ı ezberleyen kişiye ne ad verilir?",
+     "o": [
+      "Müezzin",
+      "Muhaddis",
+      "Kâtip",
+      "Müfessir",
+      "Hafız"
+     ],
+     "a": 4,
+     "e": "Kur'an'ı ezberleyen kişiye hafız denir.",
+     "l": 1
+    },
+    {
+     "q": "Kur'an ayetlerinin açıklanması ve yorumlanmasına ne ad verilir?",
+     "o": [
+      "Tefsir",
+      "Hat",
+      "Siyer",
+      "Meal",
+      "Tecvit"
+     ],
+     "a": 0,
+     "e": "Ayetlerin açıklanması ve yorumlanması tefsirdir.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an-ı Kerim'i doğru ve güzel okuma kurallarını öğreten bilgi dalı hangisidir?",
+     "o": [
+      "Tefsir",
+      "Fıkıh",
+      "Tecvit",
+      "Siyer",
+      "Kelam"
+     ],
+     "a": 2,
+     "e": "Tecvit, Kur'an'ı doğru ve güzel okuma kurallarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Hicretten önce inen surelere ne ad verilir?",
+     "o": [
+      "Medeni sureler",
+      "Kısa sureler",
+      "Cüz sureleri",
+      "Mekki sureler",
+      "Uzun sureler"
+     ],
+     "a": 3,
+     "e": "Hicretten önce inen sureler Mekki, sonra inenler Medeni surelerdir.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an-ı Kerim'in kitap hâline getirilmesi (mushaf olarak toplanması) hangi halife döneminde gerçekleşmiştir?",
+     "o": [
+      "Muaviye",
+      "Hz. Ömer",
+      "Hz. Ebubekir",
+      "Hz. Ali",
+      "Hz. Osman"
+     ],
+     "a": 2,
+     "e": "Kur'an, Hz. Ebubekir döneminde bir heyet tarafından kitap hâline getirilmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an-ı Kerim'in çoğaltılarak önemli merkezlere gönderilmesi hangi halife döneminde olmuştur?",
+     "o": [
+      "Hz. Osman",
+      "Ömer bin Abdülaziz",
+      "Hz. Ebubekir",
+      "Hz. Ali",
+      "Hz. Ömer"
+     ],
+     "a": 0,
+     "e": "Hz. Osman döneminde mushaf çoğaltılarak İslam beldelerine gönderilmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Hz. Ebubekir döneminde Kur'an'ı bir araya toplamakla görevlendirilen heyetin başkanı kimdir?",
+     "o": [
+      "Zeyd bin Sâbit",
+      "Hz. Hamza",
+      "Selman-ı Farisî",
+      "Bilal-i Habeşi",
+      "Halid bin Velid"
+     ],
+     "a": 0,
+     "e": "Vahiy kâtiplerinden Zeyd bin Sâbit bu heyetin başında bulunmuştur.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an'ın indirilişi yaklaşık ne kadar sürmüştür?",
+     "o": [
+      "10 yıl",
+      "40 yıl",
+      "3 yıl",
+      "23 yıl",
+      "1 yıl"
+     ],
+     "a": 3,
+     "e": "Kur'an 610 yılından itibaren yaklaşık 23 yılda indirilmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an'ın Allah'ın koruması altında olduğunu bildiren \"Zikri biz indirdik, onu koruyan da biziz.\" anlamındaki ayet hangi surededir?",
+     "o": [
+      "Nâs",
+      "Hicr",
+      "Alak",
+      "Kevser",
+      "Asr"
+     ],
+     "a": 1,
+     "e": "Bu ayet Hicr suresinin 9. ayetidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Kur'an'ın ana konularından biri değildir?",
+     "o": [
+      "Ahlak",
+      "Kıssalar",
+      "Gezegenlerin kesin uzaklık tabloları",
+      "İnanç",
+      "İbadet"
+     ],
+     "a": 2,
+     "e": "Kur'an bir hidayet kitabıdır; ana konuları inanç, ibadet, ahlak ve kıssalardır.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an'da geçmiş peygamberler ve toplumlarla ilgili anlatılan ibret verici olaylara ne ad verilir?",
+     "o": [
+      "Meal",
+      "Cüz",
+      "Tecvit",
+      "Kıssa",
+      "Ayet"
+     ],
+     "a": 3,
+     "e": "Geçmiş peygamber ve toplumların ibret verici hikâyelerine kıssa denir.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an'ı Kerim'in Peygamberimizin en büyük mucizesi olarak kabul edilmesinin nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnızca Araplara hitap etmesi",
+      "Benzerinin getirilememesi ve her çağda etkisini sürdürmesi",
+      "İçinde hiç kıssa bulunmaması",
+      "Tek seferde indirilmiş olması",
+      "Yalnızca dualardan oluşması"
+     ],
+     "a": 1,
+     "e": "Kur'an'ın benzeri getirilememiştir; etkisi ve mesajı her çağda devam eden kalıcı bir mucizedir.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an'ın evrensel olması aşağıdakilerden hangisi ile açıklanır?",
+     "o": [
+      "Yalnızca Arapça bilenlere hitap etmesi",
+      "Yalnızca bir kavme indirilmesi",
+      "Bütün insanlığa ve her çağa seslenmesi",
+      "Sadece belli bir döneme ait hükümler içermesi",
+      "Sadece ibadetleri konu edinmesi"
+     ],
+     "a": 2,
+     "e": "Kur'an'ın mesajları zaman ve mekânla sınırlı değildir; bütün insanlığa hitap eder.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an hangi dilde indirilmiştir?",
+     "o": [
+      "Süryanice",
+      "Arapça",
+      "Grekçe",
+      "İbranice",
+      "Farsça"
+     ],
+     "a": 1,
+     "e": "Kur'an-ı Kerim Arapça olarak indirilmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an'da sık sık geçen \"Düşünmez misiniz?\", \"Akletmez misiniz?\" gibi ifadeler Kur'an'ın hangi özelliğini gösterir?",
+     "o": [
+      "Akla önem vermemesi",
+      "Yalnızca geçmişi anlatması",
+      "Şiir kitabı olması",
+      "İnsanı düşünmeye ve akıl yürütmeye çağırması",
+      "Yalnızca emirlerden oluşması"
+     ],
+     "a": 3,
+     "e": "Kur'an insanı aklını kullanmaya ve düşünmeye davet eder.",
+     "l": 2
+    },
+    {
+     "q": "Yâsîn suresinin son ayetlerinde çürümüş kemikleri kimin dirilteceğini soran inkârcılara verilen cevap aşağıdakilerden hangisidir?",
+     "o": [
+      "İnsanlar kendileri dirilecektir.",
+      "Onları ilk defa yaratan diriltecektir.",
+      "Melekler diriltecektir.",
+      "Diriliş yalnızca dünyada olacaktır.",
+      "Hiç kimse diriltemez."
+     ],
+     "a": 1,
+     "e": "Yâsîn suresi, onları ilk kez yaratanın yeniden dirilteceğini bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Yâsîn suresinin son ayetlerinin (78-83) ana konusu aşağıdakilerden hangisidir?",
+     "o": [
+      "Öldükten sonra diriliş ve Allah'ın yaratma gücü",
+      "Zekâtın verileceği yerler",
+      "Orucun hükümleri",
+      "Mirasın paylaşımı",
+      "Namazın vakitleri"
+     ],
+     "a": 0,
+     "e": "Bu ayetler Allah'ın yaratma kudretini ve ahiretteki yeniden dirilişi anlatır.",
+     "l": 2
+    },
+    {
+     "q": "I. Kur'an 114 sureden oluşur.\nII. Kur'an tek seferde toplu hâlde indirilmiştir.\nIII. Mushafın son suresi Nâs'tır.\nKur'an-ı Kerim'le ilgili yukarıdaki bilgilerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Kur'an 114 suredir ve son suresi Nâs'tır; ancak yaklaşık 23 yılda parça parça indirilmiştir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Kur'an'ın olaylara ve ihtiyaçlara göre parça parça indirilmesinin faydalarından biri aşağıdakilerden hangisi olamaz?",
+     "o": [
+      "Ortaya çıkan sorunlara cevap vermek",
+      "Ayetlerin kolayca ezberlenmesini sağlamak",
+      "İnsanların hükümleri hiç uygulamadan unutmasını sağlamak",
+      "Hükümlerin toplum tarafından aşamalı olarak benimsenmesini sağlamak",
+      "Müminlerin kalbini güçlendirmek"
+     ],
+     "a": 2,
+     "e": "Parça parça iniş ezberlemeyi ve uygulamayı kolaylaştırmıştır; hükümlerin unutulmasıyla ilgisi yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Kur'an-ı Kerim ile ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Mushaf – Kitap hâline getirilmiş Kur'an",
+      "Tecvit – Ayetlerin anlamının açıklanması",
+      "Kıssa – Geçmiş toplumların ibret verici hikâyeleri",
+      "Meal – Ayetlerin başka dile çevirisi",
+      "Hafız – Kur'an'ı ezberleyen kişi"
+     ],
+     "a": 1,
+     "e": "Ayetlerin açıklanması tefsirdir; tecvit ise doğru okuma kurallarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Kur'an'ın evrensel mesajları göz önüne alındığında aşağıdakilerden hangisi bu mesajlar arasında yer almaz?",
+     "o": [
+      "Doğanın korunması",
+      "Belli bir ırkın diğerlerinden üstün olduğu",
+      "Adaletin gözetilmesi",
+      "İsraftan kaçınılması",
+      "İnsan onurunun korunması"
+     ],
+     "a": 1,
+     "e": "Kur'an üstünlüğün ırkla değil takvayla olduğunu bildirir; ırk üstünlüğü onun mesajlarına aykırıdır.",
+     "l": 3
+    },
+    {
+     "q": "Kur'an'da \"Ey insanlar!\" hitabıyla başlayan ayetlerin bulunması Kur'an'ın hangi özelliğini destekler?",
+     "o": [
+      "Yalnızca hukuk kitabı olduğunu",
+      "Şiir kitabı olduğunu",
+      "Evrenselliğini",
+      "Yalnızca Mekkelilere hitap ettiğini",
+      "Yalnızca tarih kitabı olduğunu"
+     ],
+     "a": 2,
+     "e": "\"Ey insanlar\" hitabı, mesajın bütün insanlığa yönelik olduğunu gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Kur'an'ın önceki ilahi kitapları doğrulaması (tasdik etmesi) aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "Kur'an'ın yalnızca önceki kitapların tekrarı olduğunu",
+      "Önceki kitapların hiç var olmadığını",
+      "Kur'an'ın tarihsel bir belge olduğunu",
+      "İlahi kitapların kaynağının ve temel mesajının aynı olduğunu",
+      "Önceki kitaplara inanmanın yasak olduğunu"
+     ],
+     "a": 3,
+     "e": "Kur'an, ilahi kitapların aynı kaynaktan geldiğini ve tevhid mesajını taşıdığını bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Kur'an'ı okuyup anlamak isteyen bir öğrenci için en uygun yol aşağıdakilerden hangisidir?",
+     "o": [
+      "Kaynağı belirsiz yorumlara güvenmek",
+      "Yalnızca tek bir ayeti okuyup genel hüküm çıkarmak",
+      "Anlamını hiç önemsememek",
+      "Güvenilir meal ve tefsirlerden yararlanarak ayetleri bütünlük içinde okumak",
+      "Ayetleri bağlamından kopararak yorumlamak"
+     ],
+     "a": 3,
+     "e": "Kur'an'ı doğru anlamak için güvenilir meal ve tefsirlerden yararlanmak ve ayetleri bütünlük içinde değerlendirmek gerekir.",
+     "l": 3
+    },
+    {
+     "q": "Kur'an'ın Hz. Ebubekir döneminde kitap hâline getirilmesinin temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Kur'an'ın yeni ayetlerle tamamlanması",
+      "Arapçanın unutulması",
+      "Savaşlarda çok sayıda hafızın şehit olması",
+      "Ayetlerin değiştirilmek istenmesi",
+      "Kâğıdın icat edilmesi"
+     ],
+     "a": 2,
+     "e": "Yemâme Savaşı'nda birçok hafızın şehit olması üzerine Kur'an'ın kitap hâlinde toplanmasına karar verilmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Kur'an'ın değiştirilmeden günümüze ulaşmasında aşağıdakilerden hangisinin etkisi yoktur?",
+     "o": [
+      "Ayetlerin indikçe yazılması",
+      "Hz. Ebubekir döneminde mushaf hâline getirilmesi",
+      "Sahabenin ayetleri ezberlemesi",
+      "Hz. Osman döneminde çoğaltılması",
+      "Her dönemde ayetlerin yeniden yazılması"
+     ],
+     "a": 4,
+     "e": "Kur'an yazılarak ve ezberlenerek korunmuş, aslı değiştirilmeden çoğaltılmıştır; yeniden yazılma (değiştirilme) söz konusu değildir.",
+     "l": 3
+    },
+    {
+     "q": "\"Kur'an'ın ana konuları\" ile ilgili verilen örneklerden hangisi yanlış eşleştirilmiştir?",
+     "o": [
+      "Ahiretin anlatılması – İnanç",
+      "Doğruluğun öğütlenmesi – Ahlak",
+      "Namazın emredilmesi – İbadet",
+      "Allah'ın birliğinin anlatılması – İnanç",
+      "Hz. Yusuf'un hayatının anlatılması – İbadet"
+     ],
+     "a": 4,
+     "e": "Hz. Yusuf'un hayatı bir kıssadır; ibadet konusu değildir.",
+     "l": 3
+    },
+    {
+     "q": "Kur'an'ın mesajlarının her çağda geçerli olduğunu söyleyen biri, görüşünü desteklemek için aşağıdakilerden hangisini kullanabilir?",
+     "o": [
+      "Kur'an'ın 30 cüz olması",
+      "Bazı surelerin kısa olması",
+      "Kur'an'ın Arapça olması",
+      "Adalet, dürüstlük ve merhamet gibi değerlerin her toplumda ihtiyaç olması",
+      "İlk vahyin Hira'da gelmesi"
+     ],
+     "a": 3,
+     "e": "Kur'an'ın öğütlediği temel değerler her toplumun ve her çağın ihtiyacıdır.",
+     "l": 3
+    },
+    {
+     "q": "Alak suresinin ilk ayetlerinin \"Oku!\" emriyle başlaması aşağıdakilerden hangisine işaret eder?",
+     "o": [
+      "Savaşın gerekliliğine",
+      "İslam'ın bilgiye ve öğrenmeye verdiği öneme",
+      "Yolculuğun önemine",
+      "Ticaretin gerekliliğine",
+      "Yalnızca ibadetin önemine"
+     ],
+     "a": 1,
+     "e": "İlk emrin \"Oku!\" olması, bilgi ve öğrenmenin önemini vurgular.",
+     "l": 3
+    },
+    {
+     "q": "Kur'an'la ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+     "o": [
+      "Kur'an'ın ilk inen suresi Fâtiha'dır.",
+      "Kur'an Cebrail aracılığıyla indirilmiştir.",
+      "Kur'an Arapça indirilmiştir.",
+      "Kur'an son ilahi kitaptır.",
+      "Kur'an önceki kitapları doğrular."
+     ],
+     "a": 0,
+     "e": "Fâtiha mushafın ilk suresidir; ilk inen ayetler ise Alak suresinin ilk beş ayetidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki olayları oluş sırasına göre dizdiğimizde hangisi doğru olur?\nI. Kur'an'ın Hz. Osman döneminde çoğaltılması\nII. İlk vahyin Hira'da gelmesi\nIII. Kur'an'ın Hz. Ebubekir döneminde kitap hâline getirilmesi",
+     "o": [
+      "I - II - III",
+      "II - I - III",
+      "II - III - I",
+      "III - II - I",
+      "III - I - II"
+     ],
+     "a": 2,
+     "e": "Önce ilk vahiy geldi (610), sonra Hz. Ebubekir döneminde Kur'an toplandı, ardından Hz. Osman döneminde çoğaltıldı.",
+     "l": 2,
+     "sabit": true
+    }
+   ]
+  }
+ ]
+}

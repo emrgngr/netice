@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../ads/compat.dart' show toast;
 import '../core/ai.dart';
 import '../core/content.dart';
+import '../core/mevzuat.dart';
 import '../core/doc_text.dart';
 import '../core/library.dart';
 import '../core/models.dart';
@@ -273,7 +274,7 @@ Future<void> makePodcast(BuildContext context, {LibraryNote? note, Topic? topic}
                 ),
                 onSelectionChanged: (s) => set(() => length = s.first),
               ),
-              if (topic != null && topic.questions.isNotEmpty)
+              if (topic != null && validQuestions(topic.questions).isNotEmpty)
                 SwitchListTile(
                   contentPadding: EdgeInsets.zero,
                   value: quiz,

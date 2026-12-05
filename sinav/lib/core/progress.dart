@@ -10,6 +10,7 @@ import 'badges.dart';
 import 'content.dart';
 import 'home_widget.dart';
 import 'models.dart';
+import 'security.dart';
 
 String dayKey(DateTime d) =>
     '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
@@ -205,8 +206,20 @@ class Progress extends ChangeNotifier {
   int duelsPlayed = 0;
   int duelsWon = 0;
 
+  /// "Bu sürümde yenilikler" penceresi için son görülen uygulama sürümü (ilk kurulumda null).
+  String? lastSeenVersion;
+
+  /// "Yeni sürüm hazır" kartını kapattığı sürüm (sonraki sürümde kart yine çıkar).
+  String? dismissedUpdate;
+
+  /// "Anladım" denen mevzuat güncellemeleri.
+  final Set<String> mevzuatSeen = {};
+
   /// Yeni kazanılan rozetler (ekranda kutlama için bir kez gösterilir).
   final List<BadgeDef> newBadges = [];
+
+  /// Güvenlik ve askerî bölüm: fiziki yeterlilik, mülakat provası, nöbet düzeni, kişisel tarihler.
+  final SecurityData security = SecurityData();
 
   Exam get exam => Content.exam(activeExam);
   DayLog get today => days.putIfAbsent(dayKey(DateTime.now()), DayLog.new);
@@ -532,6 +545,26 @@ class Progress extends ChangeNotifier {
     _changed();
   }
 
+  void markVersionSeen(String v) {
+    lastSeenVersion = v;
+    _changed();
+  }
+
+  void dismissUpdate(String v) {
+    dismissedUpdate = v;
+    _changed();
+  }
+
+  /// Güvenlik bölümü verisini değiştirir ve kaydeder.
+  void updateSecurity(void Function(SecurityData s) change) {
+    change(security);
+    _changed();
+  }
+
+  void markMevzuatSeen(String id) {
+    if (mevzuatSeen.add(id)) _changed();
+  }
+
   void duelFinished({required bool won}) {
     duelsPlayed++;
     if (won) duelsWon++;
@@ -743,6 +776,10 @@ class Progress extends ChangeNotifier {
         'packs': dailyPacks.toList(),
         'duels': duelsPlayed,
         'duelsWon': duelsWon,
+        'seenVersion': lastSeenVersion,
+        'dismissedUpdate': dismissedUpdate,
+        'mevzuatSeen': mevzuatSeen.toList(),
+        if (!security.isEmpty) 'security': security.toJson(),
       };
 
   void fromJson(Map m) {
@@ -845,6 +882,12 @@ class Progress extends ChangeNotifier {
       ..addAll(strs(m['packs']));
     duelsPlayed = (m['duels'] as num?)?.toInt() ?? 0;
     duelsWon = (m['duelsWon'] as num?)?.toInt() ?? 0;
+    lastSeenVersion = m['seenVersion'] as String?;
+    dismissedUpdate = m['dismissedUpdate'] as String?;
+    mevzuatSeen
+      ..clear()
+      ..addAll(strs(m['mevzuatSeen']));
+    security.fromJson(m['security'] as Map?);
   }
 }
 

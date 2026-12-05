@@ -68,11 +68,14 @@ def main(dil):
         gelen = {g['id']: g['metin'] for g in json.loads(next(b.text for b in msg.content if b.type == 'text'))['ceviriler']}
         for j, t in enumerate(parca):
             v = gelen.get(str(i + j), '').strip('\n')
+            # Hatalı tek metin bütün dili durdurmaz: atlanır, sonraki çalıştırmada yeniden denenir.
             if not v:
-                raise SystemExit(f'{dil}: çevrilmeyen metin: {t!r}')
+                print(f'{dil}: UYARI çevrilmeyen metin atlandı: {t!r}')
+                continue
             # Yer tutucular korunmalı.
             if sorted(re.findall(r'\{\d+\}', v)) != sorted(re.findall(r'\{\d+\}', t)):
-                raise SystemExit(f'{dil}: yer tutucu uyuşmuyor: {t!r} -> {v!r}')
+                print(f'{dil}: UYARI yer tutucu uyuşmuyor, atlandı: {t!r} -> {v!r}')
+                continue
             # Baştaki/sondaki boşluk kaynakla aynı olsun.
             lead = t[:len(t) - len(t.lstrip(' '))]
             tail = t[len(t.rstrip(' ')):]

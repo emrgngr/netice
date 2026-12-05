@@ -606,7 +606,7 @@ def scene_end(frame, seg, t):
             x += w + 30
         ys = cy + 470
     a4 = ease_out((t - 2.0) / 0.6)
-    text(frame, (W / 2, ys), 'App Store  ·  Google Play  ·  Microsoft Store', F('semi', 40 if VERT else 34), SUB, a=a4, anchor='mm')
+    text(frame, (W / 2, ys), 'App Store  ·  Google Play  ·  Microsoft Store  ·  Mac', F('semi', 36 if VERT else 34), SUB, a=a4, anchor='mm')
     text(frame, (W / 2, ys + (80 if VERT else 64)), 'neticeoptik.com/sinav', F('xbold', 52 if VERT else 44), INK, a=a4, anchor='mm')
 
 

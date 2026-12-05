@@ -1,0 +1,3550 @@
+{
+ "id": "kolluk",
+ "name": "Kolluk Meslek Bilgisi",
+ "color": "0xFF1E3A8A",
+ "topics": [
+  {
+   "id": "kol_teskilat",
+   "title": "Kolluk Teşkilatlarının Yapısı",
+   "minutes": 6,
+   "summary": [
+    [
+     "Kolluk nedir?",
+     "Kolluk; kamu düzenini, genel güvenliği, kişilerin can ve mal güvenliğini korumakla görevli, devlet adına zor kullanma yetkisi bulunan kamu gücüdür. Türkiye'de genel kolluk kuvvetleri Emniyet Teşkilatı (polis), Jandarma ve Sahil Güvenliktir. Bunların yanında belirli alanlarda görev yapan özel kolluk birimleri de vardır."
+    ],
+    [
+     "Genel kolluk – özel kolluk",
+     "Genel kolluk, sorumluluk bölgesinde her türlü asayiş ve güvenlik işiyle ilgilenir. Özel kolluk ise yalnızca kanunla belirlenmiş dar bir alanda görev yapar; gümrük muhafaza memurları, orman muhafaza memurları, belediye zabıtası, ceza infaz kurumu koruma memurları ve özel güvenlik görevlileri bu gruba örnek verilir."
+    ],
+    [
+     "Emniyet Teşkilatı",
+     "Emniyet Genel Müdürlüğü İçişleri Bakanlığına bağlıdır. Polis genel olarak il ve ilçe merkezlerinde, belediye sınırları içinde görev yapar. Türk Polis Teşkilatının kuruluşu 10 Nisan 1845 kabul edilir; bu nedenle her yıl 10 Nisan Polis Haftası olarak kutlanır. Teşkilatın temel kanunları Emniyet Teşkilatı Kanunu ve Polis Vazife ve Salahiyet Kanunu'dur."
+    ],
+    [
+     "Polis rütbeleri",
+     "Polis amirlerinde rütbe sıralaması küçükten büyüğe komiser yardımcısı, komiser, başkomiser, emniyet amiri ve sınıflı emniyet müdürlüğü şeklindedir. Polis memurları ise bu amir rütbelerinin altında görev yapan personeldir. Çarşı ve mahalle bekçileri de emniyet teşkilatı bünyesinde, polisle birlikte önleyici görev yürütür."
+    ],
+    [
+     "Jandarma",
+     "Jandarma Genel Komutanlığı; emniyet ve asayiş ile kamu düzeninin korunması görevlerini yerine getiren, silahlı ve askerî nitelikte bir genel kolluk kuvvetidir. 2016'daki düzenlemeyle doğrudan İçişleri Bakanlığına bağlanmıştır. Jandarma, polis sorumluluk alanı dışında kalan yerlerde (genellikle kırsal alanlarda) görev yapar. Kuruluş yıldönümü 14 Haziran 1839 olarak kutlanır."
+    ],
+    [
+     "Sahil Güvenlik",
+     "Sahil Güvenlik Komutanlığı 1982'de kurulmuştur; silahlı ve askerî nitelikte bir genel kolluk kuvvetidir ve İçişleri Bakanlığına bağlıdır. Kıyılarda, karasularında, iç sularda ve deniz yetki alanlarında kaçakçılığı, düzensiz göçü önler; deniz kirliliğini takip eder ve denizde arama-kurtarma faaliyetlerine katılır."
+    ],
+    [
+     "Mülki idare ile ilişki",
+     "İlde valiler, ilçede kaymakamlar mülki amirdir ve genel kolluk kuvvetlerinin idari (önleyici) görevleri bakımından en üst amiri konumundadır. Kolluk, idari görevlerde mülki amire; adli görevlerde ise Cumhuriyet savcısının emir ve talimatına göre hareket eder."
+    ],
+    [
+     "Diğer kolluk birimleri",
+     "Gümrük muhafaza Ticaret Bakanlığına, ceza infaz kurumu koruma memurları Adalet Bakanlığına bağlıdır. Özel güvenlik görevlileri, genel kolluğun yerine geçmez; onu tamamlayıcı nitelikte, izin verilen alanlarla sınırlı görev yapar ve İçişleri Bakanlığının denetimine tabidir. Türk Silahlı Kuvvetleri ise Millî Savunma Bakanlığına bağlıdır ve bir kolluk kuvveti değildir."
+    ]
+   ],
+   "mustKnow": [
+    "Genel kolluk: Emniyet (polis), Jandarma, Sahil Güvenlik.",
+    "Üçü de İçişleri Bakanlığına bağlıdır.",
+    "Polis Teşkilatının kuruluşu: 10 Nisan 1845 (Polis Haftası).",
+    "Jandarmanın kuruluş yıldönümü: 14 Haziran 1839.",
+    "Sahil Güvenlik Komutanlığı: 1982.",
+    "Polis rütbesi sırası: komiser yardımcısı → komiser → başkomiser → emniyet amiri → emniyet müdürü.",
+    "İlde vali, ilçede kaymakam mülki amirdir.",
+    "Gümrük muhafaza: Ticaret Bakanlığı; infaz koruma: Adalet Bakanlığı.",
+    "Özel güvenlik genel kolluğu tamamlayıcıdır, onun yerine geçmez."
+   ],
+   "haps": [
+    {
+     "f": "Türkiye'nin genel kolluk kuvvetleri hangileridir?",
+     "b": "Emniyet Teşkilatı (polis), Jandarma ve Sahil Güvenlik."
+    },
+    {
+     "f": "Jandarma hangi bakanlığa bağlıdır?",
+     "b": "İçişleri Bakanlığına (2016'dan beri doğrudan)."
+    },
+    {
+     "f": "Polis Haftası neden 10 Nisan'dadır?",
+     "b": "Türk Polis Teşkilatının kuruluşu 10 Nisan 1845 kabul edilir."
+    },
+    {
+     "f": "Sahil Güvenlik Komutanlığı hangi yıl kuruldu?",
+     "b": "1982."
+    },
+    {
+     "f": "Komiserin bir üst rütbesi nedir?",
+     "b": "Başkomiser."
+    },
+    {
+     "f": "Gümrük muhafaza hangi bakanlığa bağlıdır?",
+     "b": "Ticaret Bakanlığına."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Emniyet Genel Müdürlüğü hangi bakanlığa bağlı olarak görev yapar?",
+     "o": [
+      "Millî Savunma Bakanlığı",
+      "Ticaret Bakanlığı",
+      "İçişleri Bakanlığı",
+      "Dışişleri Bakanlığı",
+      "Adalet Bakanlığı"
+     ],
+     "a": 2,
+     "e": "Emniyet Genel Müdürlüğü, İçişleri Bakanlığına bağlı genel kolluk teşkilatıdır.",
+     "l": 1
+    },
+    {
+     "q": "2016 yılında yapılan düzenlemeyle Jandarma Genel Komutanlığı doğrudan hangi bakanlığa bağlanmıştır?",
+     "o": [
+      "Adalet Bakanlığı",
+      "İçişleri Bakanlığı",
+      "Millî Savunma Bakanlığı",
+      "Ticaret Bakanlığı",
+      "Dışişleri Bakanlığı"
+     ],
+     "a": 1,
+     "e": "2016'daki düzenlemeyle Jandarma Genel Komutanlığı doğrudan İçişleri Bakanlığına bağlanmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Sahil Güvenlik Komutanlığı hangi yıl kurulmuştur?",
+     "o": [
+      "2009",
+      "1999",
+      "1923",
+      "1982",
+      "1965"
+     ],
+     "a": 3,
+     "e": "Sahil Güvenlik Komutanlığı 1982 yılında kurulmuştur.",
+     "l": 1
+    },
+    {
+     "q": "Türk Polis Teşkilatının kuruluş yıldönümü olarak her yıl kutlanan gün hangisidir?",
+     "o": [
+      "10 Nisan",
+      "19 Mayıs",
+      "14 Haziran",
+      "23 Nisan",
+      "29 Ekim"
+     ],
+     "a": 0,
+     "e": "Polis Nizamnamesi'nin hazırlandığı 10 Nisan 1845 kuruluş tarihi kabul edilir; 10 Nisan Polis Haftası olarak kutlanır.",
+     "l": 1
+    },
+    {
+     "q": "Jandarma teşkilatının kuruluş yıldönümü olarak kabul edilen tarih hangisidir?",
+     "o": [
+      "29 Ekim 1923",
+      "13 Temmuz 1982",
+      "10 Nisan 1845",
+      "23 Nisan 1920",
+      "14 Haziran 1839"
+     ],
+     "a": 4,
+     "e": "Jandarmanın kuruluş yıldönümü, Tanzimat dönemindeki düzenlemeye dayanarak 14 Haziran 1839 olarak kutlanır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi özel kolluk görevlisine örnektir?",
+     "o": [
+      "Orman muhafaza memuru",
+      "Jandarma astsubayı",
+      "Sahil güvenlik astsubayı",
+      "Polis memuru",
+      "Komiser"
+     ],
+     "a": 0,
+     "e": "Orman muhafaza memurları yalnızca ormanların korunması gibi kanunla belirlenmiş dar bir alanda görev yapan özel kolluktur.",
+     "l": 2
+    },
+    {
+     "q": "Gümrük muhafaza teşkilatı hangi bakanlığa bağlıdır?",
+     "o": [
+      "Adalet Bakanlığı",
+      "Millî Savunma Bakanlığı",
+      "Dışişleri Bakanlığı",
+      "İçişleri Bakanlığı",
+      "Ticaret Bakanlığı"
+     ],
+     "a": 4,
+     "e": "Gümrük ve gümrük muhafaza hizmetleri Ticaret Bakanlığı bünyesinde yürütülür.",
+     "l": 2
+    },
+    {
+     "q": "Ceza infaz kurumlarında güvenliği sağlayan infaz ve koruma memurları hangi bakanlığa bağlı olarak çalışır?",
+     "o": [
+      "Aile ve Sosyal Hizmetler Bakanlığı",
+      "İçişleri Bakanlığı",
+      "Millî Savunma Bakanlığı",
+      "Adalet Bakanlığı",
+      "Ticaret Bakanlığı"
+     ],
+     "a": 3,
+     "e": "Ceza infaz kurumları ve buradaki infaz koruma personeli Adalet Bakanlığına bağlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Polis amirlerinin rütbeleri küçükten büyüğe doğru hangi seçenekte doğru sıralanmıştır?",
+     "o": [
+      "Komiser yardımcısı – komiser – emniyet amiri – başkomiser",
+      "Komiser yardımcısı – başkomiser – komiser – emniyet amiri",
+      "Komiser yardımcısı – komiser – başkomiser – emniyet amiri",
+      "Emniyet amiri – başkomiser – komiser – komiser yardımcısı",
+      "Komiser – komiser yardımcısı – başkomiser – emniyet amiri"
+     ],
+     "a": 2,
+     "e": "Polis amirlerinde sıralama komiser yardımcısı, komiser, başkomiser ve emniyet amiri şeklindedir; ardından emniyet müdürlüğü rütbeleri gelir.",
+     "l": 2
+    },
+    {
+     "q": "Emniyet teşkilatında komiser rütbesinin bir üst rütbesi hangisidir?",
+     "o": [
+      "Polis memuru",
+      "Başkomiser",
+      "4. sınıf emniyet müdürü",
+      "Komiser yardımcısı",
+      "Emniyet amiri"
+     ],
+     "a": 1,
+     "e": "Komiserden sonra gelen rütbe başkomiserdir.",
+     "l": 1
+    },
+    {
+     "q": "Emniyet amiri rütbesinden sonra terfi edilen ilk rütbe aşağıdakilerden hangisidir?",
+     "o": [
+      "Başkomiser",
+      "Komiser",
+      "4. sınıf emniyet müdürü",
+      "2. sınıf emniyet müdürü",
+      "1. sınıf emniyet müdürü"
+     ],
+     "a": 2,
+     "e": "Emniyet müdürlüğü rütbeleri 4. sınıftan başlar ve 1. sınıfa doğru yükselir; emniyet amirinin üstü 4. sınıf emniyet müdürüdür.",
+     "l": 3
+    },
+    {
+     "q": "Jandarma Genel Komutanlığının niteliği aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Silahlı ve askerî nitelikte genel kolluk kuvveti",
+      "Sivil nitelikte özel kolluk birimi",
+      "Kara Kuvvetlerine bağlı muharip birlik",
+      "Adalet Bakanlığına bağlı infaz birimi",
+      "Belediyelere bağlı zabıta teşkilatı"
+     ],
+     "a": 0,
+     "e": "Jandarma, emniyet ve asayiş görevlerini yürüten silahlı ve askerî nitelikte bir genel kolluk kuvvetidir.",
+     "l": 2
+    },
+    {
+     "q": "Jandarmanın sorumluluk alanı genel olarak aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnızca il merkezleri",
+      "Yalnızca sınır kapıları",
+      "Yalnızca karasuları ve kıyılar",
+      "Yalnızca havalimanları",
+      "Polis sorumluluk alanı dışında kalan yerler"
+     ],
+     "a": 4,
+     "e": "Jandarma, polis sorumluluk alanı dışındaki yerlerde, genellikle kırsal alanlarda görev yapar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Sahil Güvenlik Komutanlığının görevleri arasında yer almaz?",
+     "o": [
+      "Denizde arama ve kurtarmaya katılmak",
+      "Denizde kaçakçılığı önlemek",
+      "Düzensiz göçle mücadele etmek",
+      "Hava sahası ihlallerine karşı önleme uçuşu yapmak",
+      "Deniz kirliliğini tespit etmek"
+     ],
+     "a": 3,
+     "e": "Hava sahasının korunması Hava Kuvvetlerinin görevidir; diğerleri Sahil Güvenliğin görevleri arasındadır.",
+     "l": 2
+    },
+    {
+     "q": "Bir ilde genel kolluk kuvvetlerinin idari görevler bakımından en üst amiri kimdir?",
+     "o": [
+      "Belediye başkanı",
+      "Vali",
+      "İl emniyet müdürü",
+      "Cumhuriyet başsavcısı",
+      "İl jandarma komutanı"
+     ],
+     "a": 1,
+     "e": "İlde mülki amir validir; genel kolluk idari görevlerde valinin emir ve denetimindedir.",
+     "l": 2
+    },
+    {
+     "q": "İlçede mülki idare amiri aşağıdakilerden hangisidir?",
+     "o": [
+      "Kaymakam",
+      "Vali",
+      "İlçe emniyet müdürü",
+      "Muhtar",
+      "Belediye başkanı"
+     ],
+     "a": 0,
+     "e": "İlçenin mülki amiri kaymakamdır.",
+     "l": 1
+    },
+    {
+     "q": "Özel güvenlik görevlileri ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Adalet Bakanlığına bağlı kamu personelidir",
+      "Genel kolluğun yerine geçerek her yerde görev yaparlar",
+      "Genel kolluğu tamamlayıcı nitelikte ve izin verilen alanla sınırlı görev yaparlar",
+      "Soruşturmanın yöneticisidir",
+      "Askerî nitelikte bir kolluk kuvvetidir"
+     ],
+     "a": 2,
+     "e": "Özel güvenlik, genel kolluğun yerine geçmez; onu tamamlayıcı nitelikte ve izin verilen alanda görev yapar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir kolluk kuvveti değildir?",
+     "o": [
+      "Gümrük muhafaza teşkilatı",
+      "Sahil Güvenlik Komutanlığı",
+      "Emniyet Genel Müdürlüğü",
+      "Kara Kuvvetleri Komutanlığı",
+      "Jandarma Genel Komutanlığı"
+     ],
+     "a": 3,
+     "e": "Kara Kuvvetleri, Millî Savunma Bakanlığına bağlı Türk Silahlı Kuvvetlerinin bir unsurudur; kolluk kuvveti değildir.",
+     "l": 2
+    },
+    {
+     "q": "I. Emniyet Genel Müdürlüğü\nII. Jandarma Genel Komutanlığı\nIII. Sahil Güvenlik Komutanlığı\nIV. Gümrük muhafaza teşkilatı\nYukarıdakilerden hangileri İçişleri Bakanlığına bağlıdır?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Emniyet, Jandarma ve Sahil Güvenlik İçişleri Bakanlığına bağlıdır; gümrük muhafaza ise Ticaret Bakanlığına bağlıdır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Çarşı ve mahalle bekçileri hangi teşkilat bünyesinde görev yapar?",
+     "o": [
+      "Özel güvenlik şirketleri",
+      "Emniyet Genel Müdürlüğü",
+      "Jandarma Genel Komutanlığı",
+      "Sahil Güvenlik Komutanlığı",
+      "Belediye zabıta müdürlüğü"
+     ],
+     "a": 1,
+     "e": "Çarşı ve mahalle bekçileri emniyet teşkilatı bünyesinde, polisle birlikte önleyici görev yürütür.",
+     "l": 2
+    },
+    {
+     "q": "Belediye zabıtası kolluk türleri açısından nasıl sınıflandırılır?",
+     "o": [
+      "Silahlı Kuvvetler birimi",
+      "Genel kolluk kuvveti",
+      "Askerî kolluk",
+      "Yargı mercii",
+      "Özel kolluk birimi"
+     ],
+     "a": 4,
+     "e": "Zabıta, belde düzeni gibi sınırlı bir alanda görev yaptığı için özel kolluk birimi sayılır.",
+     "l": 2
+    },
+    {
+     "q": "Genel kolluk ile özel kolluk arasındaki temel fark aşağıdakilerden hangisidir?",
+     "o": [
+      "Genel kolluk her türlü asayiş işiyle, özel kolluk kanunla belirlenmiş sınırlı bir alanla ilgilenir",
+      "Genel kolluk silahsız, özel kolluk silahlıdır",
+      "Genel kolluk yalnız gece, özel kolluk yalnız gündüz çalışır",
+      "Özel kolluk genel kolluğun amiridir",
+      "Genel kolluk yalnız kırsalda, özel kolluk yalnız şehirde görev yapar"
+     ],
+     "a": 0,
+     "e": "Genel kolluğun görev alanı geniştir; özel kolluk ise yalnız kanunun gösterdiği belirli bir alanda yetkilidir.",
+     "l": 3
+    },
+    {
+     "q": "Emniyet teşkilatının görev ve yetkilerini düzenleyen temel kanunlardan biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Kat Mülkiyeti Kanunu",
+      "Tebligat Kanunu",
+      "Polis Vazife ve Salahiyet Kanunu",
+      "Harçlar Kanunu",
+      "Türk Ticaret Kanunu"
+     ],
+     "a": 2,
+     "e": "Polis Vazife ve Salahiyet Kanunu, polisin görev ve yetkilerini düzenleyen temel kanundur.",
+     "l": 2
+    },
+    {
+     "q": "Polis genel olarak hangi alanlarda görev yapar?",
+     "o": [
+      "Yalnızca köylerde",
+      "İl ve ilçe merkezlerinde, belediye sınırları içinde",
+      "Yalnızca karasularında",
+      "Yalnızca sınır hattında",
+      "Yalnızca askerî bölgelerde"
+     ],
+     "a": 1,
+     "e": "Polis genel olarak il ve ilçe merkezlerinde, belediye sınırları içinde görev yapar.",
+     "l": 2
+    },
+    {
+     "q": "Polis sorumluluk alanı dışında kalan bir köyde meydana gelen hırsızlık olayında ilk müdahale hangi kolluk birimine düşer?",
+     "o": [
+      "Belediye zabıtası",
+      "Gümrük muhafaza",
+      "Özel güvenlik",
+      "Jandarma",
+      "Sahil Güvenlik"
+     ],
+     "a": 3,
+     "e": "Polis sorumluluk alanı dışındaki kırsal yerlerde genel kolluk görevini jandarma yürütür.",
+     "l": 3
+    },
+    {
+     "q": "Karasularında seyreden bir teknede kaçak eşya taşındığı ihbarı alınmıştır. Denizde bu olaya müdahale edecek genel kolluk kuvveti hangisidir?",
+     "o": [
+      "Jandarma Genel Komutanlığı",
+      "Özel güvenlik",
+      "Belediye zabıtası",
+      "Deniz Kuvvetleri Komutanlığı",
+      "Sahil Güvenlik Komutanlığı"
+     ],
+     "a": 4,
+     "e": "Karasularında kaçakçılığı önlemek ve izlemek Sahil Güvenlik Komutanlığının görevidir.",
+     "l": 2
+    },
+    {
+     "q": "I. Kolluk idari görevlerde mülki amirin emrindedir.\nII. Kolluk adli görevlerde Cumhuriyet savcısının emir ve talimatıyla hareket eder.\nIII. Soruşturmayı mülki amir yönetir.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Kolluk idari görevlerde mülki amire, adli görevlerde savcıya bağlıdır; soruşturmayı yöneten Cumhuriyet savcısıdır, mülki amir değildir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Türkiye'de polis teşkilatının merkez yönetim birimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Genelkurmay Başkanlığı",
+      "Jandarma Genel Komutanlığı",
+      "Emniyet Genel Müdürlüğü",
+      "Millî İstihbarat Teşkilatı",
+      "Afet ve Acil Durum Yönetimi Başkanlığı"
+     ],
+     "a": 2,
+     "e": "Polis teşkilatının merkez birimi Emniyet Genel Müdürlüğüdür.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Sahil Güvenlik Komutanlığının görev alanına girmez?",
+     "o": [
+      "Şehir merkezindeki kavşaklarda trafik denetimi yapmak",
+      "Kıyılarda düzensiz göçü engellemek",
+      "Denizdeki kirliliği tespit etmek",
+      "Karasularında kaçakçılığı önlemek",
+      "Denizde arama ve kurtarmaya katılmak"
+     ],
+     "a": 0,
+     "e": "Şehir içi trafik denetimi Sahil Güvenliğin değil, polisin görev alanındadır.",
+     "l": 2
+    },
+    {
+     "q": "Jandarma ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Askerî niteliktedir",
+      "Adalet Bakanlığına bağlıdır",
+      "Silahlı bir teşkilattır",
+      "Genel kolluk kuvvetidir",
+      "Kırsal alanlarda asayişi sağlar"
+     ],
+     "a": 1,
+     "e": "Jandarma Adalet Bakanlığına değil, İçişleri Bakanlığına bağlıdır; diğer ifadeler doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Bir alışveriş merkezinde girişte üst ve çanta kontrolü yapan, merkez yönetimince istihdam edilen görevliler hangi gruba girer?",
+     "o": [
+      "Polis memuru",
+      "Çarşı ve mahalle bekçisi",
+      "Jandarma personeli",
+      "Belediye zabıtası",
+      "Özel güvenlik görevlisi"
+     ],
+     "a": 4,
+     "e": "Bir işletme tarafından istihdam edilip izin verilen alanda görev yapan bu kişiler özel güvenlik görevlisidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Orman muhafaza memuru – özel kolluk",
+      "Sahil Güvenlik – genel kolluk",
+      "Belediye zabıtası – özel kolluk",
+      "Gümrük muhafaza memuru – genel kolluk",
+      "Jandarma – genel kolluk"
+     ],
+     "a": 3,
+     "e": "Gümrük muhafaza memurları yalnızca gümrük alanında görev yapan özel kolluktur; genel kolluk değildir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kolluğun temel görevlerinden biri değildir?",
+     "o": [
+      "Kamu düzenini korumak",
+      "Suçları önlemek",
+      "Suç delillerini toplamak",
+      "Mahkûmiyet kararı vermek",
+      "Can ve mal güvenliğini sağlamak"
+     ],
+     "a": 3,
+     "e": "Mahkûmiyet kararı vermek mahkemelerin görevidir; kolluk yargılama yapmaz.",
+     "l": 1
+    },
+    {
+     "q": "Sahil Güvenlik Komutanlığı denizde aşağıdaki faaliyetlerden hangisini yürütür?",
+     "o": [
+      "Gümrük vergisi tahakkuk ettirmek",
+      "Deniz Kuvvetlerinin harp tatbikatını yönetmek",
+      "Arama ve kurtarma faaliyetlerine katılmak",
+      "Gemi inşa izni vermek",
+      "Liman işletmelerine ruhsat vermek"
+     ],
+     "a": 2,
+     "e": "Sahil Güvenlik, denizde can ve mal kurtarma amaçlı arama-kurtarma faaliyetlerine katılır.",
+     "l": 1
+    },
+    {
+     "q": "Kolluğu diğer kamu hizmeti birimlerinden ayıran temel yetki aşağıdakilerden hangisidir?",
+     "o": [
+      "Kanuna uygun olarak gerektiğinde zor kullanabilme",
+      "Bütçe hazırlama",
+      "Kanun yapma",
+      "Vergi toplama",
+      "Ceza verme ve hüküm kurma"
+     ],
+     "a": 0,
+     "e": "Kolluk, devlet adına ve kanunun sınırları içinde zor kullanma yetkisine sahiptir.",
+     "l": 3
+    },
+    {
+     "q": "Sahil Güvenlik Komutanlığı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Özel güvenlik şirketidir",
+      "Silahlı ve askerî nitelikte, İçişleri Bakanlığına bağlı genel kolluk kuvvetidir",
+      "Belediyelere bağlı bir özel kolluktur",
+      "Ticaret Bakanlığına bağlı sivil bir birimdir",
+      "Deniz Kuvvetleri Komutanlığının alt birimidir"
+     ],
+     "a": 1,
+     "e": "Sahil Güvenlik Komutanlığı, İçişleri Bakanlığına bağlı, silahlı ve askerî nitelikte bir genel kolluk kuvvetidir.",
+     "l": 2
+    },
+    {
+     "q": "Çarşı ve mahalle bekçilerinin temel görev anlayışı aşağıdakilerden hangisidir?",
+     "o": [
+      "Denizde arama kurtarma",
+      "Cezaevlerinde koruma",
+      "Mahkemelerde duruşma güvenliği",
+      "Gümrük kapılarında eşya kontrolü",
+      "Devriye ve gözetimle suçları önlemeye yönelik önleyici kolluk"
+     ],
+     "a": 4,
+     "e": "Bekçiler mahallelerde devriye ve gözetim yaparak suçların önlenmesine katkı sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Jandarma Genel Komutanlığı ile Sahil Güvenlik Komutanlığının ortak özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "İkisi de yalnızca denizde görev yapar",
+      "İkisi de özel kolluktur",
+      "İkisi de sivil nitelikli birimdir",
+      "İkisi de Ticaret Bakanlığına bağlıdır",
+      "İkisi de askerî nitelikte ve İçişleri Bakanlığına bağlıdır"
+     ],
+     "a": 4,
+     "e": "Jandarma ve Sahil Güvenlik askerî nitelikte genel kolluk kuvvetleridir ve İçişleri Bakanlığına bağlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Emniyet teşkilatında emniyet müdürü rütbesi kaç sınıfa ayrılır?",
+     "o": [
+      "2",
+      "4",
+      "3",
+      "6",
+      "5"
+     ],
+     "a": 1,
+     "e": "Emniyet müdürü rütbesi 4 sınıftır; en alttaki 4. sınıf, en üstteki 1. sınıf emniyet müdürlüğüdür.",
+     "l": 2
+    },
+    {
+     "q": "Türk Silahlı Kuvvetleri hangi bakanlığa bağlıdır?",
+     "o": [
+      "Ticaret Bakanlığı",
+      "İçişleri Bakanlığı",
+      "Adalet Bakanlığı",
+      "Millî Savunma Bakanlığı",
+      "Dışişleri Bakanlığı"
+     ],
+     "a": 3,
+     "e": "Türk Silahlı Kuvvetleri Millî Savunma Bakanlığına bağlıdır; genel kolluk kuvvetleri ise İçişleri Bakanlığına bağlıdır.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "kol_yetki_kavram",
+   "title": "Kolluk Görev ve Yetkilerinde Temel Kavramlar",
+   "minutes": 6,
+   "summary": [
+    [
+     "İdari kolluk",
+     "İdari (önleyici) kolluk, suç işlenmeden önce kamu düzenini korumaya ve tehlikeleri önlemeye yönelik faaliyettir: devriye, trafik denetimi, toplantılarda güvenlik, önleme araması gibi. İdari görevlerde kolluk, mülki amirin (vali, kaymakam) emir ve denetimindedir."
+    ],
+    [
+     "Adli kolluk",
+     "Adli kolluk, suç işlendikten sonra suçu ve faili araştırmak, delilleri toplamak ve korumakla ilgilidir. Adli kolluk görevlileri adli görevler bakımından Cumhuriyet savcısının emir ve talimatıyla hareket eder. Soruşturmanın yöneticisi savcıdır; kolluk onun adına ve onun talimatıyla işlem yapar."
+    ],
+    [
+     "Yakalama",
+     "Yakalama, bir kişinin özgürlüğünün kısa süreli ve geçici olarak kısıtlanmasıdır. Suçüstü hâlinde veya izlenirken kaçma şüphesi bulunan ya da kimliği hemen belirlenemeyen kişiyi herkes geçici olarak yakalayabilir. Yakalanan kişiye yakalama nedeni ve hakları derhâl bildirilir, durum yakınına haber verilir."
+    ],
+    [
+     "Gözaltı",
+     "Gözaltı, yakalanan kişinin soruşturmanın gerektirdiği hâllerde Cumhuriyet savcısının emriyle hâkim önüne çıkarılıncaya kadar özgürlüğünün kısıtlanmasıdır. Gözaltı, yakalamadan daha ağır bir tedbirdir ve yasal süreleri aşamaz. Kişi gözaltı süresi bitmeden hâkim önüne çıkarılır ya da serbest bırakılır."
+    ],
+    [
+     "Arama ve el koyma",
+     "Arama; suç delillerini ya da şüpheliyi bulmak amacıyla kişinin üstünün, eşyasının, konutunun veya aracının incelenmesidir. Kural olarak hâkim kararı gerekir; kanunun saydığı istisnalar dışında bu kurala uyulur. Adli arama suçtan sonra, önleme araması ise suçu önlemek için yapılır. El koyma, delil niteliğindeki veya müsadereye konu eşyanın zilyedin elinden alınarak muhafazaya alınmasıdır; tutanakla belgelenir."
+    ],
+    [
+     "Koruma tedbirlerinin ilkeleri",
+     "Yakalama, gözaltı, arama, el koyma gibi tedbirler temel hakları sınırladığından kanunilik, gereklilik ve ölçülülük (orantılılık) ilkelerine bağlıdır. Ölçülülük; uygulanan tedbirin amaca uygun, amaç için gerekli ve ulaşılmak istenen sonuçla dengeli olmasıdır. Daha hafif bir tedbir yeterliyse ağır tedbire başvurulmaz."
+    ],
+    [
+     "Zor ve silah kullanma",
+     "Kolluk, direnmeyi etkisiz kılmak için zor kullanabilir; ancak zor kullanma kademeli ve orantılı olmalıdır: önce ihtar, sonra bedenî kuvvet, gerekirse maddi güç ve en son çare olarak silah. Silah kullanma son çaredir; meşru müdafaa ve kanunun açıkça izin verdiği hâllerle sınırlıdır."
+    ],
+    [
+     "Kimlik sorma ve durdurma",
+     "Kolluk, makul bir sebebin varlığı hâlinde kişileri ve araçları durdurabilir, kimlik sorabilir. Durdurma keyfî olamaz; yalnızca kişilerin uğrayabileceği bir tehlikeyi önlemek ya da suç işlenmesini engellemek gibi nedenlere dayanmalıdır. Durdurulan kişiye neden durdurulduğu açıklanmalıdır."
+    ]
+   ],
+   "mustKnow": [
+    "İdari kolluk önler (suçtan önce), adli kolluk araştırır (suçtan sonra).",
+    "İdari görevde mülki amir, adli görevde Cumhuriyet savcısı yetkilidir.",
+    "Soruşturmanın yöneticisi Cumhuriyet savcısıdır.",
+    "Suçüstünde herkes geçici yakalama yapabilir.",
+    "Gözaltı için Cumhuriyet savcısının emri gerekir.",
+    "Aramada kural hâkim kararıdır.",
+    "Koruma tedbirleri: kanunilik, gereklilik, ölçülülük.",
+    "Zor kullanma kademelidir; silah son çaredir.",
+    "El koyma ve arama tutanakla belgelenir."
+   ],
+   "haps": [
+    {
+     "f": "İdari kolluk ile adli kolluk arasındaki temel fark nedir?",
+     "b": "İdari kolluk suçu önler; adli kolluk işlenmiş suçu araştırır."
+    },
+    {
+     "f": "Adli görevlerde kolluk kimin emrindedir?",
+     "b": "Cumhuriyet savcısının."
+    },
+    {
+     "f": "Suçüstü hâlinde kim geçici yakalama yapabilir?",
+     "b": "Herkes."
+    },
+    {
+     "f": "Ölçülülük ilkesinin üç unsuru nedir?",
+     "b": "Elverişlilik, gereklilik ve orantılılık (dengelilik)."
+    },
+    {
+     "f": "Zor kullanmanın kademeleri nelerdir?",
+     "b": "İhtar → bedenî kuvvet → maddi güç → son çare olarak silah."
+    },
+    {
+     "f": "El koyma nedir?",
+     "b": "Delil ya da müsadereye konu eşyanın muhafaza altına alınması."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Suç işlenmeden önce kamu düzenini korumaya ve tehlikeleri önlemeye yönelik kolluk faaliyetine ne ad verilir?",
+     "o": [
+      "Adli kolluk",
+      "İnfaz",
+      "Kovuşturma",
+      "İdari (önleyici) kolluk",
+      "Yargısal denetim"
+     ],
+     "a": 3,
+     "e": "Suçu ve tehlikeyi önceden önlemeye yönelik faaliyet idari (önleyici) kolluktur.",
+     "l": 1
+    },
+    {
+     "q": "İşlenmiş bir suçun failini ve delillerini araştırmaya yönelik kolluk faaliyeti hangisidir?",
+     "o": [
+      "Disiplin soruşturması",
+      "Önleme araması",
+      "İdari kolluk",
+      "Mülki idare",
+      "Adli kolluk"
+     ],
+     "a": 4,
+     "e": "Suç işlendikten sonra fail ve delilleri araştırmak adli kolluğun görevidir.",
+     "l": 1
+    },
+    {
+     "q": "Ceza muhakemesinde soruşturmanın yöneticisi kimdir?",
+     "o": [
+      "Vali",
+      "Cumhuriyet savcısı",
+      "Jandarma komutanı",
+      "İl emniyet müdürü",
+      "Kaymakam"
+     ],
+     "a": 1,
+     "e": "Soruşturmayı Cumhuriyet savcısı yönetir; adli kolluk onun emir ve talimatıyla çalışır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi idari (önleyici) kolluk faaliyetine örnektir?",
+     "o": [
+      "Bayram öncesi çarşı çevresinde caydırıcı devriye yapılması",
+      "Olay yeri inceleme raporu hazırlanması",
+      "Şüphelinin ifadesinin alınması",
+      "Savcı talimatıyla delil toplanması",
+      "Hırsızlık olayından sonra parmak izi alınması"
+     ],
+     "a": 0,
+     "e": "Henüz işlenmemiş suçları caydırmaya yönelik devriye önleyici (idari) kolluk faaliyetidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi adli kolluk faaliyetine örnektir?",
+     "o": [
+      "Trafikte rutin hız denetimi",
+      "Okul çevresinde önleyici devriye",
+      "Gasp olayından sonra olay yerindeki kamera kayıtlarının toplanması",
+      "Maç öncesi stadyum çevresinde güvenlik önlemi",
+      "Toplantı alanında kalabalığın yönlendirilmesi"
+     ],
+     "a": 2,
+     "e": "İşlenmiş bir suça ilişkin delil toplamak adli kolluk faaliyetidir.",
+     "l": 2
+    },
+    {
+     "q": "Suçüstü hâlinde, kaçma şüphesi bulunan kişiyi kimler geçici olarak yakalayabilir?",
+     "o": [
+      "Yalnızca jandarma",
+      "Yalnızca Cumhuriyet savcısı",
+      "Yalnızca hâkim",
+      "Yalnızca polis",
+      "Herkes"
+     ],
+     "a": 4,
+     "e": "Suçüstü hâlinde kaçma şüphesi bulunan veya kimliği hemen belirlenemeyen kişiyi herkes geçici olarak yakalayabilir.",
+     "l": 1
+    },
+    {
+     "q": "Yakalama kavramı aşağıdakilerden hangisinde doğru tanımlanmıştır?",
+     "o": [
+      "Kişinin özgürlüğünün kısa süreli ve geçici olarak kısıtlanması",
+      "Kişinin hâkim kararıyla tutuklanması",
+      "Kişinin mahkûmiyet sonrası cezaevine konulması",
+      "Kişinin yurt dışına çıkışının yasaklanması",
+      "Kişinin malvarlığına el konulması"
+     ],
+     "a": 0,
+     "e": "Yakalama, kişinin özgürlüğünün geçici ve kısa süreli olarak kısıtlanmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Yakalanan kişinin gözaltına alınmasına kim karar verir?",
+     "o": [
+      "Kolluk amiri",
+      "Mağdur",
+      "Cumhuriyet savcısı",
+      "Mülki amir",
+      "Belediye başkanı"
+     ],
+     "a": 2,
+     "e": "Yakalanan kişinin gözaltına alınması Cumhuriyet savcısının emriyle olur.",
+     "l": 2
+    },
+    {
+     "q": "Yakalama ve gözaltı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yakalama ve gözaltı aynı anlama gelir",
+      "Yakalama ancak hâkim kararıyla yapılabilir",
+      "Gözaltı için mülki amirin onayı yeterlidir",
+      "Gözaltı, yakalamadan sonra savcı emriyle uygulanan ve yakalamaya göre daha ağır bir tedbirdir",
+      "Gözaltı süresiz olarak uygulanabilir"
+     ],
+     "a": 3,
+     "e": "Yakalama ilk adımdır; soruşturmanın gerektirdiği hâllerde savcının emriyle kişi gözaltına alınır ve gözaltı yasal süreleri aşamaz.",
+     "l": 3
+    },
+    {
+     "q": "Yakalanan kişiye derhâl bildirilmesi gereken husus aşağıdakilerden hangisidir?",
+     "o": [
+      "Mahkemenin vereceği karar",
+      "Yakalama nedeni ve kanuni hakları",
+      "Hakkında verilecek ceza miktarı",
+      "Tanıkların kimlikleri",
+      "Soruşturmayı yürüten savcının özel telefonu"
+     ],
+     "a": 1,
+     "e": "Yakalanan kişiye yakalama nedeni ve kanuni hakları derhâl bildirilir.",
+     "l": 2
+    },
+    {
+     "q": "Ceza Muhakemesi Kanunu'na göre bireysel suçlarda gözaltı süresi, yakalama yerine en yakın hâkime gönderilme için gereken zorunlu süre hariç, yakalama anından itibaren kaç saati geçemez?",
+     "o": [
+      "24",
+      "36",
+      "12",
+      "48",
+      "72"
+     ],
+     "a": 0,
+     "e": "Bireysel suçlarda gözaltı süresi, zorunlu yol süresi hariç 24 saati geçemez.",
+     "l": 3
+    },
+    {
+     "q": "Kolluk tarafından uygulanan tedbirin amaca uygun, amaç için gerekli ve ulaşılmak istenen sonuçla dengeli olmasını öngören ilke hangisidir?",
+     "o": [
+      "Geriye yürümezlik ilkesi",
+      "Kıyas yasağı",
+      "Aleniyet ilkesi",
+      "Ölçülülük (orantılılık) ilkesi",
+      "Yazılılık ilkesi"
+     ],
+     "a": 3,
+     "e": "Tedbirin elverişli, gerekli ve orantılı olması ölçülülük ilkesinin gereğidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi ölçülülük ilkesinin unsurlarından biri değildir?",
+     "o": [
+      "Gereklilik",
+      "Amaca uygunluk",
+      "Geriye yürüme",
+      "Elverişlilik",
+      "Orantılılık"
+     ],
+     "a": 2,
+     "e": "Ölçülülük; elverişlilik (amaca uygunluk), gereklilik ve orantılılıktan oluşur. Geriye yürüme bu ilkenin unsuru değildir.",
+     "l": 3
+    },
+    {
+     "q": "Kolluğun zor kullanmasından önce yapılması gereken ilk adım aşağıdakilerden hangisidir?",
+     "o": [
+      "Kişiyi kelepçelemek",
+      "Direnmeye devam edilirse zor kullanılacağı ihtarını yapmak",
+      "Biber gazı kullanmak",
+      "Doğrudan maddi güç kullanmak",
+      "Silahla uyarı atışı yapmak"
+     ],
+     "a": 1,
+     "e": "Zor kullanmadan önce kural olarak direnmeye devam edilmesi hâlinde zor kullanılacağı ihtar edilir.",
+     "l": 2
+    },
+    {
+     "q": "Zor kullanmanın kademeleri aşağıdakilerden hangisinde doğru sıralanmıştır?",
+     "o": [
+      "İhtar – silah – bedenî kuvvet – maddi güç",
+      "Silah – maddi güç – bedenî kuvvet – ihtar",
+      "Bedenî kuvvet – ihtar – silah – maddi güç",
+      "Maddi güç – ihtar – bedenî kuvvet – silah",
+      "İhtar – bedenî kuvvet – maddi güç – silah"
+     ],
+     "a": 4,
+     "e": "Zor kullanma kademelidir: ihtar, bedenî kuvvet, maddi güç ve en son çare olarak silah.",
+     "l": 2
+    },
+    {
+     "q": "Kolluğun silah kullanmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Son çare olarak, meşru müdafaa ve kanunun açıkça izin verdiği hâllerle sınırlıdır",
+      "Sadece amirden izin alınarak her durumda kullanılabilir",
+      "Her türlü kurala uymayan kişiye karşı kullanılabilir",
+      "Görevlinin keyfine bırakılmıştır",
+      "İlk başvurulacak araçtır"
+     ],
+     "a": 0,
+     "e": "Silah kullanma son çaredir ve kanunun izin verdiği sınırlı hâllerde başvurulabilir.",
+     "l": 2
+    },
+    {
+     "q": "Kimlik sorulan ancak hiçbir direnç göstermeden yalnızca itiraz eden bir vatandaşa karşı aşağıdaki davranışlardan hangisi ölçülülük ilkesine en uygundur?",
+     "o": [
+      "Kişinin aracına el koymak",
+      "Hemen silah doğrultmak",
+      "Kişiyi yere yatırarak kelepçelemek",
+      "Kişiye hakaret ederek uzaklaştırmak",
+      "Durdurma nedenini açıklayıp yasal kimlik tespit işlemlerini sakin biçimde yürütmek"
+     ],
+     "a": 4,
+     "e": "Direnmeyen kişiye zor kullanılmaz; nedeni açıklayıp yasal işlemi yürütmek ölçülü davranıştır.",
+     "l": 3
+    },
+    {
+     "q": "Arama tedbirinde kural olarak hangi merciin kararı gerekir?",
+     "o": [
+      "Mülki amir",
+      "Mağdur",
+      "Muhtar",
+      "Hâkim",
+      "Belediye başkanı"
+     ],
+     "a": 3,
+     "e": "Arama kural olarak hâkim kararıyla yapılır; istisnalar kanunla sınırlı tutulmuştur.",
+     "l": 2
+    },
+    {
+     "q": "Adli arama ile önleme araması arasındaki temel fark aşağıdakilerden hangisidir?",
+     "o": [
+      "İkisi arasında hiçbir fark yoktur",
+      "Önleme araması yalnız konutlarda yapılır",
+      "Adli arama işlenmiş suçun delilini bulmak, önleme araması suçun işlenmesini önlemek için yapılır",
+      "Adli arama yalnız gündüz, önleme araması yalnız gece yapılır",
+      "Adli arama hiçbir karar gerektirmez"
+     ],
+     "a": 2,
+     "e": "Adli arama suç sonrası delil ve şüpheliyi bulmaya, önleme araması ise suçun önlenmesine yöneliktir.",
+     "l": 2
+    },
+    {
+     "q": "Delil niteliğindeki veya müsadereye konu olabilecek eşyanın zilyedin elinden alınarak muhafaza altına alınmasına ne denir?",
+     "o": [
+      "Haciz",
+      "El koyma",
+      "Yakalama",
+      "Gözaltı",
+      "Tebligat"
+     ],
+     "a": 1,
+     "e": "Delil ya da müsadereye konu eşyanın muhafazaya alınması el koymadır.",
+     "l": 2
+    },
+    {
+     "q": "Kolluğun yaptığı arama ve el koyma işlemleri nasıl belgelenir?",
+     "o": [
+      "Tutanakla",
+      "Belgelenmesine gerek yoktur",
+      "Sosyal medya paylaşımıyla",
+      "Yalnızca fotoğrafla",
+      "Sözlü beyanla"
+     ],
+     "a": 0,
+     "e": "Arama ve el koyma işlemleri tutanağa bağlanır.",
+     "l": 1
+    },
+    {
+     "q": "Kolluğun kişileri durdurmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Durdurulan kişiye neden açıklanmaz",
+      "Makul bir sebebe dayanmalı, keyfî olmamalıdır",
+      "Durdurma yalnız hâkim kararıyla olur",
+      "Hiçbir sebep olmadan herkes istendiği kadar durdurulabilir",
+      "Durdurma bir ceza türüdür"
+     ],
+     "a": 1,
+     "e": "Durdurma makul bir sebebe dayanmalı ve keyfî olmamalıdır; nedeni kişiye açıklanır.",
+     "l": 2
+    },
+    {
+     "q": "I. Temel hak ve özgürlükleri sınırlar.\nII. Geçici niteliktedir.\nIII. Kanunda öngörülmüş olması gerekir.\nIV. Kesin hüküm niteliğindedir.\nYukarıdakilerden hangileri koruma tedbirlerinin özelliklerindendir?",
+     "o": [
+      "I ve II",
+      "II ve IV",
+      "I, II ve III",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Koruma tedbirleri temel hakları sınırlayan, geçici ve kanunda öngörülmüş tedbirlerdir; kesin hüküm niteliği taşımazlar.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir koruma tedbiri değildir?",
+     "o": [
+      "Gözaltı",
+      "Yakalama",
+      "Arama",
+      "El koyma",
+      "Hapis cezası"
+     ],
+     "a": 4,
+     "e": "Hapis cezası yargılama sonunda verilen bir yaptırımdır; koruma tedbiri değildir.",
+     "l": 2
+    },
+    {
+     "q": "Adli kolluk görevlileri, Cumhuriyet savcısının adli görevlere ilişkin emirleri karşısında nasıl davranmakla yükümlüdür?",
+     "o": [
+      "Mülki amir onaylamadıkça uygulamaz",
+      "Yalnızca yazılı emirleri uygular, sözlüleri reddeder",
+      "Emirleri yerine getirmekle yükümlüdür",
+      "Emri mağdura danışarak uygular",
+      "Uygulayıp uygulamamakta serbesttir"
+     ],
+     "a": 2,
+     "e": "Adli kolluk görevlileri adli görevler bakımından Cumhuriyet savcısının emir ve talimatlarını yerine getirmekle yükümlüdür.",
+     "l": 2
+    },
+    {
+     "q": "Gece devriyesindeki bir polis, bir dükkânın camını kırıp içeri giren kişiyi görür. Bu durumda polisin görevine ilişkin hangisi doğrudur?",
+     "o": [
+      "Polis ancak ertesi gün işlem yapabilir",
+      "Olay suçüstü sayılmaz",
+      "Polis önce mülki amirden izin almalıdır",
+      "Önleyici devriye olarak başlayan görev, suçun işlenmesiyle adli kolluk görevine dönüşmüştür",
+      "Görev idari kolluk olarak kalır, polis müdahale edemez"
+     ],
+     "a": 3,
+     "e": "Devriye idari kolluk faaliyetidir; suç işlendiğinde kolluk adli kolluk sıfatıyla müdahale eder ve suçüstü hâli vardır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi suçüstü hâline örnektir?",
+     "o": [
+      "Hakkında ihbar bulunan ancak izi bulunmayan kişi",
+      "Kapkaç yaptıktan hemen sonra kaçarken takip edilen kişi",
+      "Mahkemede yargılanmakta olan sanık",
+      "Cezasını tamamlamış hükümlü",
+      "Bir yıl önce işlenmiş suç nedeniyle aranan kişi"
+     ],
+     "a": 1,
+     "e": "Suçun işlenmesinden hemen sonra takip edilen kişi suçüstü hâlindedir.",
+     "l": 2
+    },
+    {
+     "q": "Soruşturma evresinde suç şüphesi altında bulunan kişiye ne ad verilir?",
+     "o": [
+      "Şüpheli",
+      "Hükümlü",
+      "Sanık",
+      "Katılan",
+      "Tanık"
+     ],
+     "a": 0,
+     "e": "Soruşturma evresinde suç şüphesi altındaki kişi şüphelidir; kovuşturma başlayınca sanık adını alır.",
+     "l": 2
+    },
+    {
+     "q": "Kovuşturmanın başlamasından hükmün kesinleşmesine kadar suç şüphesi altındaki kişiye ne denir?",
+     "o": [
+      "Hükümlü",
+      "Müşteki",
+      "Bilirkişi",
+      "Şüpheli",
+      "Sanık"
+     ],
+     "a": 4,
+     "e": "Kovuşturma evresinde suç şüphesi altındaki kişi sanıktır.",
+     "l": 2
+    },
+    {
+     "q": "Şüpheli veya sanığın ceza muhakemesinde savunmasını yapan avukata ne ad verilir?",
+     "o": [
+      "Bilirkişi",
+      "Vekil",
+      "Müdafi",
+      "Katılan",
+      "Tanık"
+     ],
+     "a": 2,
+     "e": "Şüpheli veya sanığın avukatı müdafidir; mağdur ya da katılanın avukatına vekil denir.",
+     "l": 2
+    },
+    {
+     "q": "Adli kolluk görevlileri el koydukları olayları derhâl kime bildirmekle yükümlüdür?",
+     "o": [
+      "Valiye",
+      "Basına",
+      "Belediye başkanına",
+      "Cumhuriyet savcısına",
+      "Mahalle muhtarına"
+     ],
+     "a": 3,
+     "e": "Adli kolluk, el koyduğu olayları derhâl emrinde çalıştığı Cumhuriyet savcısına bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Önleme aramasının temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Suç işlenmesini önlemek",
+      "Vergi kaçakçılığını tahakkuk ettirmek",
+      "Tanıkları belirlemek",
+      "Mahkûmiyet kararını infaz etmek",
+      "İşlenmiş suçun delilini mahkemeye sunmak"
+     ],
+     "a": 0,
+     "e": "Önleme araması, suç işlenmesini önlemeye yönelik idari kolluk faaliyetidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki uygulamalardan hangisi ölçülülük ilkesine en aykırıdır?",
+     "o": [
+      "Tehlikeli şekilde direnen kişiye kademeli zor kullanılması",
+      "Suçüstü yakalanan kişinin üstünün güvenlik amaçlı kontrol edilmesi",
+      "Kaçma şüphesi olan failin yakalanması",
+      "Hırsızlık delilinin tutanakla muhafaza altına alınması",
+      "Basit bir park ihlali nedeniyle sürücünün gözaltına alınması"
+     ],
+     "a": 4,
+     "e": "Hafif bir idari ihlal için özgürlüğü kısıtlayan ağır bir tedbir uygulamak amaçla orantısızdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi gözaltındaki kişinin haklarından biri değildir?",
+     "o": [
+      "Müdafi (avukat) yardımından yararlanma",
+      "Yakalama nedenini öğrenme",
+      "Susma",
+      "Sorgulayacak kolluk görevlisini seçme",
+      "Yakınlarına haber verilmesini isteme"
+     ],
+     "a": 3,
+     "e": "Gözaltındaki kişinin müdafi, susma, yakınına haber verilmesi ve nedeni öğrenme hakları vardır; görevliyi seçme hakkı yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Şüphelinin susma hakkını kullanmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Susma hakkı yalnız mahkemede vardır",
+      "Susması suçu kabul ettiği anlamına gelir",
+      "Susması aleyhine delil olarak yorumlanamaz",
+      "Susma hakkı yalnızca avukatı olanlara tanınır",
+      "Susarsa gözaltı süresi kendiliğinden uzar"
+     ],
+     "a": 2,
+     "e": "Kimse kendini suçlamaya zorlanamaz; şüphelinin susması aleyhine delil sayılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Kolluk, idari (önleyici) görevleri bakımından kimin emir ve denetimindedir?",
+     "o": [
+      "Belediye meclisinin",
+      "Mülki amirin",
+      "Cumhuriyet savcısının",
+      "Anayasa Mahkemesinin",
+      "Ağır ceza mahkemesinin"
+     ],
+     "a": 1,
+     "e": "İdari görevlerde kolluk, vali ve kaymakam gibi mülki amirlerin emir ve denetimindedir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kolluk işleminin hukuka uygunluk şartlarından biri değildir?",
+     "o": [
+      "Ölçülü olması",
+      "Kanunda dayanağının bulunması",
+      "Kamu yararı amacı taşıması",
+      "Yetkili görevlice yapılması",
+      "Görevlinin kişisel kanaati"
+     ],
+     "a": 4,
+     "e": "Kolluk işlemi kanunilik, yetki, amaç ve ölçülülüğe dayanır; görevlinin kişisel kanaati hukuka uygunluk şartı değildir.",
+     "l": 3
+    },
+    {
+     "q": "Trafikte yapılan alkol kontrolü öncelikle hangi kolluk faaliyetine örnektir?",
+     "o": [
+      "Askerî kolluk",
+      "İdari (önleyici) kolluk",
+      "Adli kolluk",
+      "Yargısal kolluk",
+      "Özel güvenlik"
+     ],
+     "a": 1,
+     "e": "Alkol kontrolü, kazaları ve tehlikeleri önlemeye yönelik idari kolluk faaliyetidir.",
+     "l": 1
+    },
+    {
+     "q": "Yasal gözaltı süresi dolduğunda kolluğun yapması gereken aşağıdakilerden hangisidir?",
+     "o": [
+      "Kişiyi başka birime devrederek süreyi yeniden başlatmak",
+      "Kişiyi mülki amirin onayıyla bekletmeye devam etmek",
+      "Kişiyi hâkim önüne çıkarmak ya da serbest bırakmak",
+      "Süreyi kendi kararıyla uzatmak",
+      "Kişinin ifadesini tekrar alarak süreyi sıfırlamak"
+     ],
+     "a": 2,
+     "e": "Gözaltı süresi aşılamaz; süre bitiminde kişi hâkim önüne çıkarılır veya serbest bırakılır.",
+     "l": 3
+    },
+    {
+     "q": "Kolluğun zor kullanmasındaki amaç aşağıdakilerden hangisidir?",
+     "o": [
+      "Direnmeyi etkisiz hâle getirmek",
+      "İtiraf elde etmek",
+      "Topluma ibret göstermek",
+      "Şüpheliden ifade almak",
+      "Şüpheliyi cezalandırmak"
+     ],
+     "a": 0,
+     "e": "Zor kullanma cezalandırma aracı değildir; yalnız direnmeyi etkisiz kılmak için ve ölçülü şekilde kullanılır.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "kol_insan_haklari",
+   "title": "İnsan Hakları ve Kolluk Etiği",
+   "minutes": 6,
+   "summary": [
+    [
+     "Temel hak kavramı",
+     "Temel haklar kişinin insan olması nedeniyle sahip olduğu, dokunulmaz, devredilmez ve vazgeçilmez haklardır (Anayasa m.12). Bu haklar ancak kanunla, Anayasada belirtilen sebeplerle ve ölçülülük ilkesine uygun olarak sınırlanabilir; sınırlama hakkın özüne dokunamaz."
+    ],
+    [
+     "Dokunulamaz çekirdek",
+     "Savaş, seferberlik veya olağanüstü hâllerde bile kişinin yaşama hakkına (savaş hukukuna uygun fiiller dışında), maddi ve manevi varlığının bütünlüğüne dokunulamaz; kimse din, vicdan, düşünce ve kanaatlerini açıklamaya zorlanamaz; suç ve cezalar geçmişe yürütülemez; suçluluğu mahkeme kararıyla saptanıncaya kadar kimse suçlu sayılamaz (Anayasa m.15)."
+    ],
+    [
+     "İşkence yasağı",
+     "Anayasa'ya göre kimseye işkence ve eziyet yapılamaz; kimse insan haysiyetiyle bağdaşmayan bir cezaya veya muameleye tabi tutulamaz. Avrupa İnsan Hakları Sözleşmesi'nin 3. maddesi de işkence, insanlık dışı ve aşağılayıcı muameleyi kesin olarak yasaklar. Bu yasak mutlaktır; hiçbir gerekçe, emir ya da olağanüstü durum işkenceyi haklı kılmaz."
+    ],
+    [
+     "AİHS ve AİHM",
+     "Avrupa İnsan Hakları Sözleşmesi 1950'de Avrupa Konseyi çerçevesinde imzalanmış, Türkiye tarafından 1954'te onaylanmıştır. Sözleşmeye aykırılık iddialarını Strazburg'daki Avrupa İnsan Hakları Mahkemesi inceler. Başvuru için kural olarak iç hukuk yollarının tüketilmesi gerekir."
+    ],
+    [
+     "Eşitlik ve ayrımcılık yasağı",
+     "Herkes dil, ırk, renk, cinsiyet, siyasi düşünce, felsefi inanç, din, mezhep ve benzeri sebeplerle ayırım gözetilmeksizin kanun önünde eşittir (Anayasa m.10). Kolluk, hizmetini kişilerin kökeni, inancı ya da görüşüne göre farklılaştıramaz. Engelli, çocuk, yaşlı gibi korunmaya muhtaç kişilere yönelik pozitif tedbirler eşitliğe aykırı sayılmaz."
+    ],
+    [
+     "Ceza muhakemesi güvenceleri",
+     "Kimse kendisini veya kanunda gösterilen yakınlarını suçlayan beyanda bulunmaya zorlanamaz. Kanuna aykırı olarak elde edilen bulgular delil olarak kabul edilemez (Anayasa m.38). Şüphelinin susma hakkı, müdafi (avukat) yardımından yararlanma hakkı ve yakınına haber verilmesini isteme hakkı vardır."
+    ],
+    [
+     "Kamu görevlileri etik ilkeleri",
+     "Kamu görevlilerinin uyması gereken etik davranış ilkeleri arasında kamu hizmeti bilinci, halka hizmet bilinci, dürüstlük ve tarafsızlık, saygınlık ve güven, nezaket ve saygı, çıkar çatışmasından kaçınma, görevi menfaat sağlamak için kullanmama, hediye alma yasağı, kamu malını amacı dışında kullanmama, savurganlıktan kaçınma, saydamlık ve hesap verebilirlik yer alır."
+    ],
+    [
+     "Uluslararası belgeler ve denetim",
+     "BM İnsan Hakları Evrensel Beyannamesi 1948'de kabul edilmiştir. BM, 1979'da Kolluk Görevlileri Davranış Kurallarını, 1984'te İşkenceye Karşı Sözleşmeyi kabul etmiştir. Avrupa İşkencenin Önlenmesi Komitesi (CPT) gözaltı yerlerini habersiz ziyaret edebilir. İçte ise Kamu Denetçiliği Kurumu (Ombudsman) ve Türkiye İnsan Hakları ve Eşitlik Kurumu başvuruları inceler."
+    ]
+   ],
+   "mustKnow": [
+    "Temel haklar ancak kanunla ve ölçülü biçimde sınırlanır; özüne dokunulamaz.",
+    "İşkence yasağı mutlaktır; emir veya olağanüstü hâl gerekçe olamaz.",
+    "AİHS m.3: işkence, insanlık dışı ve aşağılayıcı muamele yasağı.",
+    "AİHS: 1950'de imzalandı, Türkiye 1954'te onayladı; AİHM Strazburg'dadır.",
+    "Hukuka aykırı elde edilen delil kullanılamaz.",
+    "Kimse kendini ve yakınlarını suçlamaya zorlanamaz.",
+    "Masumiyet karinesi: suçluluk hükmüne kadar herkes masumdur.",
+    "Etik ilkeler: tarafsızlık, dürüstlük, hediye alma yasağı, çıkar çatışmasından kaçınma.",
+    "İnsan Hakları Evrensel Beyannamesi: 1948."
+   ],
+   "haps": [
+    {
+     "f": "İşkence yasağının en önemli özelliği nedir?",
+     "b": "Mutlak olması: savaş, olağanüstü hâl ya da amir emri gibi hiçbir gerekçeyle askıya alınamaz."
+    },
+    {
+     "f": "AİHS'in işkence yasağını düzenleyen maddesi hangisidir?",
+     "b": "3. madde."
+    },
+    {
+     "f": "AİHM nerededir?",
+     "b": "Strazburg (Fransa)."
+    },
+    {
+     "f": "Hukuka aykırı elde edilen delilin akıbeti nedir?",
+     "b": "Delil olarak kabul edilemez."
+    },
+    {
+     "f": "Masumiyet karinesi nedir?",
+     "b": "Suçluluğu mahkeme kararıyla sabit olana kadar kimsenin suçlu sayılamaması."
+    },
+    {
+     "f": "BM Kolluk Görevlileri Davranış Kuralları hangi yıl kabul edildi?",
+     "b": "1979."
+    }
+   ],
+   "questions": [
+    {
+     "q": "İşkence yasağının en belirgin özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Olağanüstü hâlde askıya alınabilmesi",
+      "Yalnızca çocuklar için geçerli olması",
+      "Mutlak olması; hiçbir gerekçeyle askıya alınamaması",
+      "Amir emri varsa uygulanmaması",
+      "Yalnızca barış zamanında uygulanması"
+     ],
+     "a": 2,
+     "e": "İşkence yasağı mutlaktır; savaş, olağanüstü hâl veya amir emri gibi hiçbir gerekçe onu haklı kılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Avrupa İnsan Hakları Sözleşmesi'nde işkence, insanlık dışı ve aşağılayıcı muamele yasağı kaçıncı maddede düzenlenmiştir?",
+     "o": [
+      "3",
+      "8",
+      "2",
+      "6",
+      "5"
+     ],
+     "a": 0,
+     "e": "İşkence yasağı AİHS'in 3. maddesinde düzenlenmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Avrupa İnsan Hakları Mahkemesi hangi şehirdedir?",
+     "o": [
+      "Viyana",
+      "Lahey",
+      "Brüksel",
+      "Strazburg",
+      "Cenevre"
+     ],
+     "a": 3,
+     "e": "AİHM, Fransa'nın Strazburg şehrindedir.",
+     "l": 1
+    },
+    {
+     "q": "İnsan Hakları Evrensel Beyannamesi Birleşmiş Milletler tarafından hangi yıl kabul edilmiştir?",
+     "o": [
+      "1945",
+      "1948",
+      "1984",
+      "1966",
+      "1950"
+     ],
+     "a": 1,
+     "e": "İnsan Hakları Evrensel Beyannamesi 1948'de BM Genel Kurulunda kabul edilmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Avrupa İnsan Hakları Sözleşmesi hangi yıl imzalanmıştır?",
+     "o": [
+      "1948",
+      "1954",
+      "1961",
+      "1945",
+      "1950"
+     ],
+     "a": 4,
+     "e": "AİHS 1950'de Avrupa Konseyi çerçevesinde imzalanmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye Avrupa İnsan Hakları Sözleşmesi'ni hangi yıl onaylamıştır?",
+     "o": [
+      "1950",
+      "2004",
+      "1949",
+      "1954",
+      "1987"
+     ],
+     "a": 3,
+     "e": "Türkiye AİHS'i 1954'te onaylamıştır.",
+     "l": 2
+    },
+    {
+     "q": "Anayasa'ya göre aşağıdakilerden hangisi temel hak ve hürriyetlerin niteliklerinden biri değildir?",
+     "o": [
+      "Devredilmez olmak",
+      "Dokunulmaz olmak",
+      "Vazgeçilmez olmak",
+      "Kişiliğe bağlı olmak",
+      "Devredilebilir olmak"
+     ],
+     "a": 4,
+     "e": "Temel haklar kişiliğe bağlı, dokunulmaz, devredilmez ve vazgeçilmezdir; devredilebilir değildir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi temel hak ve hürriyetlerin sınırlanmasında aranan şartlardan biri değildir?",
+     "o": [
+      "Sınırlamanın yönetmelikle yapılabilmesi",
+      "Anayasada belirtilen sebebe dayanılması",
+      "Sınırlamanın kanunla yapılması",
+      "Ölçülülük ilkesine uyulması",
+      "Hakkın özüne dokunulmaması"
+     ],
+     "a": 0,
+     "e": "Temel haklar ancak kanunla sınırlanabilir; yönetmelikle sınırlama yapılamaz.",
+     "l": 2
+    },
+    {
+     "q": "I. Savaş hukukuna uygun fiiller dışında yaşama hakkı\nII. Maddi ve manevi varlığın bütünlüğü\nIII. Toplantı ve gösteri yürüyüşü hakkı\nIV. Suç ve cezaların geçmişe yürümemesi\nAnayasa'ya göre savaş, seferberlik veya olağanüstü hâllerde bile dokunulamayan haklar hangileridir?",
+     "o": [
+      "I ve II",
+      "II ve III",
+      "I, II ve IV",
+      "II, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Anayasa m.15'e göre yaşama hakkı, maddi-manevi bütünlük ve suç-cezaların geçmişe yürümezliği dokunulamaz çekirdektedir; toplantı hakkı bu çekirdekte yer almaz.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Kanuna aykırı yöntemlerle elde edilen bulgular hakkında Anayasa'daki kural hangisidir?",
+     "o": [
+      "Hâkim izin verirse delil olur",
+      "Delil olarak kabul edilemez",
+      "Şüpheli kabul ederse delil olur",
+      "Yalnızca ağır suçlarda delil olur",
+      "Savcı onaylarsa delil olur"
+     ],
+     "a": 1,
+     "e": "Anayasa m.38'e göre kanuna aykırı olarak elde edilen bulgular delil olarak kabul edilemez.",
+     "l": 2
+    },
+    {
+     "q": "\"Kimse kendisini veya kanunda gösterilen yakınlarını suçlayan bir beyanda bulunmaya zorlanamaz.\" kuralı en çok hangi hakla ilgilidir?",
+     "o": [
+      "Mülkiyet hakkı",
+      "Seyahat özgürlüğü",
+      "Susma ve kendini suçlamama hakkı",
+      "Eğitim hakkı",
+      "Dilekçe hakkı"
+     ],
+     "a": 2,
+     "e": "Bu kural, şüphelinin susma ve kendini suçlamaya zorlanmama hakkının dayanağıdır.",
+     "l": 2
+    },
+    {
+     "q": "Masumiyet karinesi aşağıdakilerden hangisini ifade eder?",
+     "o": [
+      "Gözaltına alınan herkesin suçlu kabul edilmesini",
+      "Tanıkların her zaman doğru söylediğini",
+      "Kolluğun tutanaklarının kesin delil olduğunu",
+      "Şüphelinin kendini savunma zorunluluğunu",
+      "Suçluluğu mahkeme kararıyla sabit oluncaya kadar kimsenin suçlu sayılamamasını"
+     ],
+     "a": 4,
+     "e": "Masumiyet karinesine göre kişi, suçluluğu hükümle sabit oluncaya kadar suçsuz sayılır.",
+     "l": 2
+    },
+    {
+     "q": "Bir amir, gözaltındaki şüpheliye ifade vermesi için fiziksel baskı yapılmasını emrediyor. Görevlinin bu durumdaki doğru tutumu hangisidir?",
+     "o": [
+      "Konusu suç oluşturan emri yerine getirmemek",
+      "Şüpheliye emri haber verip yine de uygulamak",
+      "Emri uygulayıp sonra rapor yazmak",
+      "Emri uygulayıp sorumluluğu amire bırakmak",
+      "Emri yarı yarıya uygulamak"
+     ],
+     "a": 0,
+     "e": "Konusu suç teşkil eden emir hiçbir şekilde yerine getirilmez; yerine getiren kişi sorumluluktan kurtulamaz.",
+     "l": 3
+    },
+    {
+     "q": "Anayasa'ya göre konusu suç teşkil eden bir emri yerine getiren kamu görevlisinin durumu nedir?",
+     "o": [
+      "Sorumluluk yalnız amire aittir",
+      "Sorumluluktan kurtulamaz",
+      "Hiçbir sorumluluğu olmaz",
+      "Sorumluluğu yarıya iner",
+      "Ödül alır"
+     ],
+     "a": 1,
+     "e": "Konusu suç olan emir yerine getirilmez; yerine getiren sorumluluktan kurtulamaz.",
+     "l": 2
+    },
+    {
+     "q": "Kolluk hizmeti sunarken aşağıdaki davranışlardan hangisi eşitlik ilkesine aykırı değildir?",
+     "o": [
+      "Belirli bir bölgeden gelenlere daha sert davranmak",
+      "Siyasi görüşü bilinen kişinin şikâyetini işleme koymamak",
+      "Yabancı uyruklu mağdurun ihbarını önemsiz saymak",
+      "Tekerlekli sandalye kullanan bir vatandaşın başvurusunu kapıda alarak ona kolaylık sağlamak",
+      "Başvuranın dinine göre farklı sıra uygulamak"
+     ],
+     "a": 3,
+     "e": "Engelliler gibi korunmaya muhtaç kişiler için alınan pozitif tedbirler eşitlik ilkesine aykırı sayılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kanun önünde eşitlik ilkesine aykırıdır?",
+     "o": [
+      "Çocuk mağdur için uzman desteği istenmesi",
+      "Yaşlı vatandaşa oturacak yer gösterilmesi",
+      "Şikâyetçinin mezhebine göre başvurusunun öncelik sırasının belirlenmesi",
+      "Herkese aynı kurallarla hizmet verilmesi",
+      "Tercüman ihtiyacı olan kişiye tercüman sağlanması"
+     ],
+     "a": 2,
+     "e": "Din veya mezhep temelinde ayrım yapmak Anayasa m.10'daki eşitlik ilkesine aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Devriye bölgesindeki bir esnafın kendisine her gün ücretsiz yemek ikram etmesini kabul eden kolluk görevlisi hangi etik ilkeyi zedeler?",
+     "o": [
+      "Kanunilik ilkesi",
+      "Yasama dokunulmazlığı",
+      "Hak arama hürriyeti",
+      "Bilgi edinme hakkı",
+      "Hediye alma ve menfaat sağlama yasağı"
+     ],
+     "a": 4,
+     "e": "Görevi nedeniyle bir menfaat kabul etmek hediye alma yasağına aykırıdır ve tarafsızlığı zedeler.",
+     "l": 2
+    },
+    {
+     "q": "Bir kolluk görevlisinin, yakın akrabasının taraf olduğu bir olayın işlemlerini kendisi yürütmesi hangi etik ilkeyle çelişir?",
+     "o": [
+      "Mal bildiriminde bulunma",
+      "Savurganlıktan kaçınma",
+      "Çıkar çatışmasından kaçınma",
+      "Nezaket ve saygı",
+      "Bilgi verme"
+     ],
+     "a": 2,
+     "e": "Kişisel ilişkilerin görev kararını etkileyebileceği durumlarda görevli çıkar çatışmasından kaçınmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Görevine tahsis edilen resmî aracı hafta sonu ailesiyle tatile gitmek için kullanan personel hangi etik ilkeye aykırı davranmıştır?",
+     "o": [
+      "Hizmet standartlarına uyma",
+      "Eski kamu görevlileriyle ilişkiler",
+      "Halka hizmet bilinci",
+      "Kamu mallarını ve kaynaklarını amacı dışında kullanmama",
+      "Yöneticilerin hesap verme sorumluluğu"
+     ],
+     "a": 3,
+     "e": "Kamu malları yalnızca kamu hizmeti amacıyla kullanılabilir; özel işte kullanmak bu ilkeye aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kamu görevlilerinin etik davranış ilkeleri arasında yer almaz?",
+     "o": [
+      "Saydamlık",
+      "Amirin her emrine hukuka uygunluğunu düşünmeden itaat",
+      "Nezaket ve saygı",
+      "Hesap verebilirlik",
+      "Dürüstlük ve tarafsızlık"
+     ],
+     "a": 1,
+     "e": "Etik ilkeler hukuka bağlılığı esas alır; hukuka aykırı emre sorgusuz itaat bir etik ilke değildir.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'de kamu yönetiminin işleyişiyle ilgili şikâyetleri inceleyen ve ombudsmanlık görevini yürüten kurum hangisidir?",
+     "o": [
+      "Kamu Denetçiliği Kurumu",
+      "Anayasa Mahkemesi",
+      "Sayıştay",
+      "Yükseköğretim Kurulu",
+      "Danıştay"
+     ],
+     "a": 0,
+     "e": "Türkiye'de ombudsman işlevini Kamu Denetçiliği Kurumu yürütür.",
+     "l": 2
+    },
+    {
+     "q": "İşkence ve kötü muamele iddialarının etkili biçimde soruşturulması ve tıbbi olarak belgelenmesine ilişkin uluslararası el kitabı hangi adla bilinir?",
+     "o": [
+      "Montrö Sözleşmesi",
+      "Lozan Antlaşması",
+      "Kyoto Protokolü",
+      "Paris Anlaşması",
+      "İstanbul Protokolü"
+     ],
+     "a": 4,
+     "e": "İşkencenin etkin soruşturulması ve belgelenmesine dair BM el kitabı İstanbul Protokolü olarak bilinir.",
+     "l": 2
+    },
+    {
+     "q": "Gözaltı ve tutulma yerlerini önceden haber vermeden ziyaret edebilen Avrupa Konseyi organı hangisidir?",
+     "o": [
+      "Avrupa İşkencenin Önlenmesi Komitesi (CPT)",
+      "Avrupa Komisyonu",
+      "Avrupa Parlamentosu",
+      "Avrupa Merkez Bankası",
+      "Avrupa Savunma Ajansı"
+     ],
+     "a": 0,
+     "e": "CPT, gözaltı yerlerini habersiz ziyaret ederek kötü muameleyi önlemeye çalışır.",
+     "l": 2
+    },
+    {
+     "q": "AİHS'e göre savaş veya olağanüstü hâlde bile askıya alınamayan hak aşağıdakilerden hangisidir?",
+     "o": [
+      "Dernek kurma özgürlüğü",
+      "İşkence yasağı",
+      "Özel hayata saygı hakkı",
+      "Toplantı özgürlüğü",
+      "İfade özgürlüğü"
+     ],
+     "a": 1,
+     "e": "AİHS m.15'e göre işkence yasağı hiçbir durumda askıya alınamaz.",
+     "l": 3
+    },
+    {
+     "q": "Avrupa İnsan Hakları Mahkemesine bireysel başvuru için kural olarak hangi şart aranır?",
+     "o": [
+      "Başvurucunun milletvekili olması",
+      "Başvurucunun avukat olması",
+      "Başvurunun BM aracılığıyla yapılması",
+      "İç hukuk yollarının tüketilmiş olması",
+      "Devletin onay vermesi"
+     ],
+     "a": 3,
+     "e": "AİHM'ye başvurmadan önce kural olarak iç hukuk yollarının tüketilmesi gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi insan haklarının özelliklerinden biri değildir?",
+     "o": [
+      "Devredilmez olması",
+      "Evrensel olması",
+      "Satın alınabilir olması",
+      "Vazgeçilmez olması",
+      "Dokunulmaz olması"
+     ],
+     "a": 2,
+     "e": "İnsan hakları evrensel, devredilmez, vazgeçilmez ve dokunulmazdır; satın alınarak kazanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi gözaltında kötü muameleyi önlemeye yönelik bir güvence değildir?",
+     "o": [
+      "Gözaltı işlemlerinin kayda geçirilmesi",
+      "Avukatla görüşme imkânı",
+      "Gözaltı işlemlerinin kayıt dışı yürütülmesi",
+      "Gözaltına giriş ve çıkışta sağlık muayenesi",
+      "Yakınlara haber verilmesi"
+     ],
+     "a": 2,
+     "e": "Kayıt dışı işlem kötü muameleye zemin hazırlar; diğerleri kötü muameleyi önleyen güvencelerdir.",
+     "l": 2
+    },
+    {
+     "q": "Tanıdığı olduğu için trafik kuralını ihlal eden sürücüye işlem yapmayan görevli hangi ilkeyi ihlal etmiştir?",
+     "o": [
+      "Tarafsızlık ve eşitlik",
+      "Bilgi edinme hakkı",
+      "Savurganlıktan kaçınma",
+      "Mal bildirimi",
+      "Hak arama hürriyeti"
+     ],
+     "a": 0,
+     "e": "Kişisel tanışıklığa göre işlem yapıp yapmamak tarafsızlık ve eşitlik ilkelerine aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Görev dışındaki saatlerde sosyal medyada vatandaşları aşağılayan paylaşımlar yapan bir kolluk görevlisi en çok hangi etik ilkeyi zedeler?",
+     "o": [
+      "Hizmet standartlarına uyma",
+      "Saygınlık ve güven",
+      "Savurganlıktan kaçınma",
+      "Mal bildiriminde bulunma",
+      "Eski kamu görevlileriyle ilişkiler"
+     ],
+     "a": 1,
+     "e": "Kamu görevlisi, halkın kamu hizmetine güvenini sarsacak davranışlardan görev dışında da kaçınmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Birleşmiş Milletler'in 1984 yılında kabul ettiği sözleşme aşağıdaki konulardan hangisiyle ilgilidir?",
+     "o": [
+      "İklim değişikliği",
+      "Uluslararası ticaret",
+      "Fikrî mülkiyet",
+      "Deniz hukuku",
+      "İşkence ve diğer zalimane, insanlık dışı veya onur kırıcı muamelenin önlenmesi"
+     ],
+     "a": 4,
+     "e": "BM'nin 1984 tarihli sözleşmesi işkenceye ve diğer zalimane muamelelere karşıdır.",
+     "l": 2
+    },
+    {
+     "q": "Kolluk görevlilerinin zor kullanmaya ancak kesinlikle gerekli olduğunda ve görevin gerektirdiği ölçüde başvurmasını öngören 1979 tarihli BM belgesi hangisidir?",
+     "o": [
+      "Viyana Diplomatik İlişkiler Sözleşmesi",
+      "Çocuk Hakları Sözleşmesi",
+      "Montrö Boğazlar Sözleşmesi",
+      "Kolluk Görevlileri Davranış Kuralları",
+      "Kyoto Protokolü"
+     ],
+     "a": 3,
+     "e": "1979'da kabul edilen BM Kolluk Görevlileri Davranış Kuralları zor kullanmanın zorunluluk ve ölçülülükle sınırlı olduğunu belirtir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi insan onuruyla bağdaşmayan (aşağılayıcı) muameleye örnektir?",
+     "o": [
+      "Şüpheliye haklarının okunması",
+      "Şüpheliye yemek ve su verilmesi",
+      "Şüphelinin sağlık kontrolünün yapılması",
+      "Gözaltındaki kişinin hakarete uğratılarak kamuoyuna teşhir edilmesi",
+      "Şüphelinin avukatıyla görüştürülmesi"
+     ],
+     "a": 3,
+     "e": "Kişiyi küçük düşürmek ve teşhir etmek aşağılayıcı muamele yasağına aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "I. Gözaltına alınan kişinin yakınına haber verilmesi\nII. Kişinin avukatla görüşmesine imkân tanınması\nIII. İfade vermesi için kişinin uykusuz bırakılması\nYukarıdakilerden hangileri gözaltında kolluğun hukuka uygun davranışlarındandır?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Yakına haber verme ve avukat hakkı yasal güvencelerdir; uykusuz bırakma kötü muamele sayılır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Kişi dokunulmazlığı, ifade özgürlüğü ve konut dokunulmazlığı gibi devlete karşı kişiyi koruyan haklar hangi kuşak haklar arasında yer alır?",
+     "o": [
+      "İkinci kuşak haklar",
+      "Birinci kuşak haklar",
+      "Sosyal güvenlik hakları",
+      "Dayanışma hakları",
+      "Üçüncü kuşak haklar"
+     ],
+     "a": 1,
+     "e": "Kişisel ve siyasal haklar birinci kuşak haklardır; devletin müdahale etmemesini gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi sosyal ve ekonomik haklardan (pozitif statü hakları) biridir?",
+     "o": [
+      "Sosyal güvenlik hakkı",
+      "Haberleşme hürriyeti",
+      "Kişi hürriyeti ve güvenliği",
+      "Din ve vicdan hürriyeti",
+      "Konut dokunulmazlığı"
+     ],
+     "a": 0,
+     "e": "Sosyal güvenlik hakkı devletten hizmet ve destek isteme hakkıdır; sosyal ve ekonomik haklar arasındadır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi siyasi haklardan (aktif statü hakları) biridir?",
+     "o": [
+      "Eğitim hakkı",
+      "Çalışma hakkı",
+      "Mülkiyet hakkı",
+      "Sağlık hakkı",
+      "Seçme ve seçilme hakkı"
+     ],
+     "a": 4,
+     "e": "Seçme ve seçilme hakkı, kişinin devlet yönetimine katılmasını sağlayan siyasi haklardandır.",
+     "l": 2
+    },
+    {
+     "q": "AİHM içtihadına göre kolluk tarafından kötü muamele yapıldığı iddiası karşısında devletin yükümlülüğü aşağıdakilerden hangisidir?",
+     "o": [
+      "Başvurucudan şikâyetini geri almasını istemek",
+      "İddiayı basın açıklamasıyla reddetmek",
+      "Etkili, bağımsız ve hızlı bir soruşturma yürütmek",
+      "İddiayı soruşturmadan dosyalamak",
+      "Konuyu yalnızca disiplin yoluyla kapatmak"
+     ],
+     "a": 2,
+     "e": "AİHM, kötü muamele iddialarının etkili, bağımsız ve hızlı biçimde soruşturulmasını devletin yükümlülüğü sayar.",
+     "l": 3
+    },
+    {
+     "q": "Herkesin yargı mercileri önünde iddia ve savunmada bulunma ile adil yargılanma hakkı Anayasa'da hangi hürriyet kapsamında düzenlenmiştir?",
+     "o": [
+      "Seyahat hürriyeti",
+      "Dernek kurma hürriyeti",
+      "Hak arama hürriyeti",
+      "Çalışma hürriyeti",
+      "Sözleşme hürriyeti"
+     ],
+     "a": 2,
+     "e": "Anayasa m.36'daki hak arama hürriyeti adil yargılanma hakkını da kapsar.",
+     "l": 1
+    },
+    {
+     "q": "Bir vatandaşın kolluk hizmetiyle ilgili şikâyetini yazılı olarak yetkili makama iletmesi hangi hakkın kullanılmasıdır?",
+     "o": [
+      "Dilekçe hakkı",
+      "Toplantı hakkı",
+      "Grev hakkı",
+      "Seçme hakkı",
+      "Mülkiyet hakkı"
+     ],
+     "a": 0,
+     "e": "Kendileriyle veya kamuyla ilgili dilek ve şikâyetlerini yetkili makamlara yazıyla bildirmek dilekçe hakkıdır.",
+     "l": 2
+    },
+    {
+     "q": "Ayrımcılık iddialarına ilişkin başvuruları inceleyen ve insan haklarının korunması alanında görev yapan ulusal kurum hangisidir?",
+     "o": [
+      "Sermaye Piyasası Kurulu",
+      "Rekabet Kurumu",
+      "Radyo ve Televizyon Üst Kurulu",
+      "Türkiye İnsan Hakları ve Eşitlik Kurumu",
+      "Türk Patent ve Marka Kurumu"
+     ],
+     "a": 3,
+     "e": "Türkiye İnsan Hakları ve Eşitlik Kurumu ayrımcılık başvurularını inceleyen ulusal insan hakları kurumudur.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "kol_iletisim",
+   "title": "Halkla İlişkiler, İletişim ve Stres Yönetimi",
+   "minutes": 6,
+   "summary": [
+    [
+     "İletişim süreci",
+     "İletişim; kaynak (gönderici), mesaj, kanal, alıcı ve geri bildirim öğelerinden oluşan bir süreçtir. Mesajın anlaşılmasını bozan her türlü etkene gürültü denir. Geri bildirim, mesajın doğru anlaşılıp anlaşılmadığını gösterir; iletişimi tek yönlüden çift yönlüye dönüştürür."
+    ],
+    [
+     "Sözlü ve sözsüz iletişim",
+     "Ses tonu, yüz ifadesi, göz teması, duruş, jestler ve mesafe sözsüz iletişimin parçalarıdır. Kolluk görevlisinin üniforması, duruşu ve ses tonu vatandaşa söylediği sözlerden önce bir mesaj verir. Sözlü mesaj ile beden dili çeliştiğinde karşı taraf genellikle beden diline güvenir."
+    ],
+    [
+     "Etkin dinleme ve empati",
+     "Etkin dinleme; karşıdakinin sözünü kesmeden dinlemek, anlaşıldığını göstermek ve söylenenleri özetleyip doğrulamaktır. Empati, kendini karşısındakinin yerine koyarak onun duygu ve düşüncelerini anlamaktır; sempati ise onun duygularını paylaşmak, ona duygusal olarak yakınlık duymaktır."
+    ],
+    [
+     "Ben dili",
+     "\"Sen dili\" suçlayıcıdır ve savunmaya iter (\"Sen hep kural ihlal ediyorsun\"). \"Ben dili\" ise davranışı, onun etkisini ve duyguyu ifade eder (\"Yolu kapattığınızda ambulansın geçemeyeceğinden endişe ediyorum\"). Ben dili çatışmayı azaltır ve işbirliğini artırır."
+    ],
+    [
+     "Halkla ilişkiler",
+     "Kolluğun halkla ilişkileri; güven oluşturma, şeffaflık, toplum destekli polislik ve vatandaşın katılımı üzerine kuruludur. Nazik, tarafsız ve tutarlı davranış kurumun itibarını güçlendirir. Toplum destekli kolluk anlayışında halk, güvenliğin ortağı olarak görülür."
+    ],
+    [
+     "Kriz anında iletişim",
+     "Kriz ve gerginlik anında görevli sakin ve yavaş konuşmalı, kısa ve açık cümleler kurmalı, güvenli mesafeyi korumalı, tehditkâr beden dilinden kaçınmalı ve karşı tarafa seçenek sunmalıdır. Müzakerede zaman kazanmak, gerilimi düşürmek ve güven kurmak temel amaçtır."
+    ],
+    [
+     "Stres ve tükenmişlik",
+     "Hans Selye'nin genel uyum sendromuna göre strese tepki alarm, direnç ve tükenme evrelerinden geçer. Tükenmişlik sendromu duygusal tükenme, duyarsızlaşma ve kişisel başarı hissinde azalma ile kendini gösterir. Düzenli uyku, fiziksel egzersiz, sosyal destek, nefes teknikleri ve olay sonrası psikolojik destek stresle başa çıkmayı kolaylaştırır."
+    ],
+    [
+     "Tanık ve mağdurla iletişim",
+     "Mağdurla görüşmede güven veren, yargılamayan bir tutum benimsenir; olayın tekrar tekrar anlatılması gibi ikincil mağduriyete yol açan uygulamalardan kaçınılır. Çocuk mağdurlarla görüşmeler mümkün olduğunca uzmanlar eşliğinde ve çocuğa uygun ortamlarda (Çocuk İzlem Merkezleri gibi) yapılır. Tanığa açık uçlu sorular sorulmalı, yönlendirici sorulardan kaçınılmalıdır."
+    ]
+   ],
+   "mustKnow": [
+    "İletişimin öğeleri: kaynak, mesaj, kanal, alıcı, geri bildirim.",
+    "Mesajı bozan etken: gürültü.",
+    "Empati: karşısındakinin yerine kendini koyarak anlamak.",
+    "Ben dili çatışmayı azaltır, sen dili suçlar.",
+    "Kriz iletişimi: sakin ses, kısa cümle, güvenli mesafe, seçenek sunma.",
+    "Selye: alarm → direnç → tükenme.",
+    "Tükenmişlik: duygusal tükenme, duyarsızlaşma, başarı hissinde azalma.",
+    "Mağdurla görüşmede ikincil mağduriyetten kaçınılır.",
+    "Tanıkla görüşmede açık uçlu, yönlendirmeyen sorular sorulur."
+   ],
+   "haps": [
+    {
+     "f": "İletişimde geri bildirimin işlevi nedir?",
+     "b": "Mesajın doğru anlaşılıp anlaşılmadığını göstermek."
+    },
+    {
+     "f": "Empati ile sempati farkı nedir?",
+     "b": "Empati anlamaktır; sempati duyguyu paylaşmak ve yakınlık duymaktır."
+    },
+    {
+     "f": "Ben dili nedir?",
+     "b": "Suçlamadan, davranışın etkisini ve kendi duygunu anlatan ifade biçimi."
+    },
+    {
+     "f": "Selye'ye göre stresin evreleri nelerdir?",
+     "b": "Alarm, direnç, tükenme."
+    },
+    {
+     "f": "İkincil mağduriyet nedir?",
+     "b": "Mağdurun, olay sonrası kurumların tutum ve işlemleri nedeniyle yeniden zarar görmesi."
+    },
+    {
+     "f": "Tanığa ne tür sorular sorulmalıdır?",
+     "b": "Açık uçlu, yönlendirmeyen sorular."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdakilerden hangisi iletişim sürecinin temel öğelerinden biri değildir?",
+     "o": [
+      "Alıcı",
+      "Kaynak",
+      "Mesaj",
+      "Kanal",
+      "Hiyerarşi"
+     ],
+     "a": 4,
+     "e": "İletişimin temel öğeleri kaynak, mesaj, kanal, alıcı ve geri bildirimdir; hiyerarşi bu öğelerden değildir.",
+     "l": 1
+    },
+    {
+     "q": "İletişim sürecinde mesajın doğru anlaşılmasını engelleyen her türlü etkene ne ad verilir?",
+     "o": [
+      "Gürültü",
+      "Kanal",
+      "Kod",
+      "Geri bildirim",
+      "Bağlam"
+     ],
+     "a": 0,
+     "e": "Mesajın anlaşılmasını bozan fiziksel, psikolojik veya anlamsal etkenlere gürültü denir.",
+     "l": 1
+    },
+    {
+     "q": "Alıcının mesaja verdiği ve mesajın nasıl anlaşıldığını gösteren tepkiye ne denir?",
+     "o": [
+      "Kodlama",
+      "Gürültü",
+      "Geri bildirim",
+      "Kanal",
+      "Önyargı"
+     ],
+     "a": 2,
+     "e": "Geri bildirim mesajın doğru anlaşılıp anlaşılmadığını gösterir ve iletişimi çift yönlü yapar.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi sözsüz iletişime örnek değildir?",
+     "o": [
+      "Ses tonu",
+      "Beden duruşu",
+      "Göz teması",
+      "Yazılı olay raporu",
+      "Yüz ifadesi"
+     ],
+     "a": 3,
+     "e": "Yazılı rapor sözlü (dile dayalı) iletişimdir; diğerleri sözsüz iletişim öğeleridir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi etkin dinleme davranışlarından biri değildir?",
+     "o": [
+      "Anlaşıldığını baş sallayarak göstermek",
+      "Karşıdakinin sözünü keserek hemen çözüm dayatmak",
+      "Açıklayıcı sorular sormak",
+      "Söyleneni özetleyerek doğrulamak",
+      "Göz teması kurmak"
+     ],
+     "a": 1,
+     "e": "Etkin dinlemede söz kesilmez; dinleyen anladığını gösterir ve doğrular.",
+     "l": 2
+    },
+    {
+     "q": "Kişinin kendini karşısındakinin yerine koyarak onun duygu ve düşüncelerini anlamasına ne ad verilir?",
+     "o": [
+      "Antipati",
+      "Sempati",
+      "Projeksiyon",
+      "Önyargı",
+      "Empati"
+     ],
+     "a": 4,
+     "e": "Empati, karşıdakinin bakış açısından olaya bakarak onu anlamaktır.",
+     "l": 2
+    },
+    {
+     "q": "Bir görevli, öfkeli bir mağdura \"Yaşadığınız korkuyu ve neden bu kadar sinirlendiğinizi anlıyorum.\" diyor. Bu ifade en çok hangi iletişim becerisini yansıtır?",
+     "o": [
+      "Sempati",
+      "Suçlama",
+      "Empati",
+      "Yönlendirme",
+      "Savunma"
+     ],
+     "a": 2,
+     "e": "Görevli, duygunun nedenini anladığını ifade ederek empati kurmaktadır; duyguyu paylaşmak ise sempati olurdu.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki ifadelerden hangisi \"ben dili\"ne örnektir?",
+     "o": [
+      "Siz zaten hiç söz dinlemezsiniz.",
+      "Aracınızı buraya park ettiğinizde ambulansın geçemeyeceğinden endişe ediyorum.",
+      "Senin yüzünden yol kapandı.",
+      "Bu ne biçim davranış?",
+      "Sen hep kuralları çiğniyorsun."
+     ],
+     "a": 1,
+     "e": "Ben dili davranışı, etkisini ve konuşanın duygusunu suçlamadan ifade eder.",
+     "l": 2
+    },
+    {
+     "q": "\"Sen dili\" kullanımının karşı tarafta en çok yol açtığı sonuç hangisidir?",
+     "o": [
+      "Güven duygusunun güçlenmesi",
+      "Empati kurulması",
+      "İşbirliğinin artması",
+      "Savunmaya geçme ve çatışmanın artması",
+      "Sorunun hızla çözülmesi"
+     ],
+     "a": 3,
+     "e": "Suçlayıcı sen dili karşıdakini savunmaya iter ve çatışmayı büyütür.",
+     "l": 2
+    },
+    {
+     "q": "Kriz anında gergin bir kişiyle iletişimde aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Sakin ve yavaş konuşmak, kısa ve açık cümleler kurmak",
+      "Uzun ve karmaşık açıklamalar yapmak",
+      "Karşı tarafı küçümsemek",
+      "Kişiye çok yakın durarak baskı kurmak",
+      "Sesini yükseltip emir vermek"
+     ],
+     "a": 0,
+     "e": "Kriz iletişiminde sakin ses, kısa ve açık cümleler gerilimi azaltır.",
+     "l": 2
+    },
+    {
+     "q": "Gerginlik anında aşağıdaki davranışlardan hangisi gerilimi artırma riski taşır?",
+     "o": [
+      "Güvenli mesafeyi korumak",
+      "Adıyla hitap etmek",
+      "Etkin dinlemek",
+      "Karşı tarafa seçenek sunmak",
+      "Ses tonunu yükselterek kişiye tehditkâr biçimde yaklaşmak"
+     ],
+     "a": 4,
+     "e": "Tehditkâr beden dili ve yüksek ses gerginliği artırır; diğerleri gerilimi düşürür.",
+     "l": 3
+    },
+    {
+     "q": "Kriz müzakeresinin temel amaçları arasında aşağıdakilerden hangisi önceliklidir?",
+     "o": [
+      "Karşı tarafı hemen suçlamak",
+      "Zaman kazanmak, gerilimi düşürmek ve güven kurmak",
+      "Kalabalığı olay yerine toplamak",
+      "Görüşmeyi en kısa sürede kesmek",
+      "Kişiye son ihtarı vermek"
+     ],
+     "a": 1,
+     "e": "Müzakerede zaman kazanmak ve gerilimi azaltmak can kayıplarını önlemenin temelidir.",
+     "l": 2
+    },
+    {
+     "q": "Hans Selye'nin genel uyum sendromuna göre stres evreleri hangi sırayla gerçekleşir?",
+     "o": [
+      "Alarm – direnç – tükenme",
+      "Direnç – tükenme – alarm",
+      "Alarm – tükenme – direnç",
+      "Tükenme – alarm – direnç",
+      "Direnç – alarm – tükenme"
+     ],
+     "a": 0,
+     "e": "Selye'ye göre beden strese önce alarm, sonra direnç ve en sonunda tükenme evresiyle tepki verir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi tükenmişlik sendromunun belirtilerinden biri değildir?",
+     "o": [
+      "Kişisel başarı hissinde azalma",
+      "Duygusal tükenme",
+      "İşe karşı artan heyecan ve motivasyon",
+      "Sürekli yorgunluk hissi",
+      "Duyarsızlaşma"
+     ],
+     "a": 2,
+     "e": "Tükenmişlikte motivasyon azalır; artan heyecan tükenmişlik belirtisi değildir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi stresle başa çıkmada sağlıklı bir yöntemdir?",
+     "o": [
+      "Uyku süresini azaltmak",
+      "Alkol tüketimini artırmak",
+      "Duyguları sürekli bastırmak",
+      "Düzenli fiziksel egzersiz yapmak",
+      "Sosyal çevreden uzaklaşmak"
+     ],
+     "a": 3,
+     "e": "Düzenli egzersiz stres hormonlarını dengeler; diğerleri stresi artıran sağlıksız davranışlardır.",
+     "l": 2
+    },
+    {
+     "q": "Suç mağdurunun, olay sonrasında kurumların tutum ve işlemleri nedeniyle yeniden zarar görmesine ne ad verilir?",
+     "o": [
+      "Meşru müdafaa",
+      "Birincil mağduriyet",
+      "Haksız tahrik",
+      "İkincil mağduriyet",
+      "Zorunluluk hâli"
+     ],
+     "a": 3,
+     "e": "Mağdurun yargılayıcı tutumlar veya olayın tekrar tekrar anlattırılması gibi nedenlerle yeniden zarar görmesi ikincil mağduriyettir.",
+     "l": 2
+    },
+    {
+     "q": "Mağdurla yapılan görüşmede aşağıdaki davranışlardan hangisi yanlıştır?",
+     "o": [
+      "Haklarını açıkça anlatmak",
+      "Gerekirse destek birimlerine yönlendirmek",
+      "Mağdurun mahremiyetine özen göstermek",
+      "Güven veren bir tutum sergilemek",
+      "Olayı neden önlemediğini sorgulayarak mağduru suçlamak"
+     ],
+     "a": 4,
+     "e": "Mağduru suçlamak ikincil mağduriyete yol açar; görüşmede yargılamayan bir tutum benimsenir.",
+     "l": 3
+    },
+    {
+     "q": "Bir tanıkla görüşmede aşağıdakilerden hangisi açık uçlu bir soruya örnektir?",
+     "o": [
+      "Olay anında gördüklerinizi baştan anlatır mısınız?",
+      "Kişi koşarak mı kaçtı?",
+      "Saldırgan uzun boylu muydu?",
+      "Araç kırmızı mıydı?",
+      "Saat 10'da mı oradaydınız?"
+     ],
+     "a": 0,
+     "e": "Açık uçlu sorular tanığın kendi ifadesiyle ayrıntılı anlatım yapmasını sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sorulardan hangisi tanığı yönlendirici niteliktedir?",
+     "o": [
+      "Olay nasıl başladı?",
+      "O sırada neredeydiniz?",
+      "Saldırgan siyah mont giyiyordu, değil mi?",
+      "Başka ne hatırlıyorsunuz?",
+      "Ne gördünüz?"
+     ],
+     "a": 2,
+     "e": "Cevabı soru içinde veren ve onay bekleyen sorular tanığı yönlendirir; bu tanıklığın güvenilirliğini azaltır.",
+     "l": 2
+    },
+    {
+     "q": "Cinsel istismar mağduru çocuklarla görüşmelerin uzmanlar eşliğinde ve çocuğa uygun ortamda tek seferde yapılmasını amaçlayan birimler hangisidir?",
+     "o": [
+      "Rehberlik ve Araştırma Merkezleri",
+      "Çocuk İzlem Merkezleri",
+      "Halk Eğitim Merkezleri",
+      "Aile Sağlığı Merkezleri",
+      "Gençlik Merkezleri"
+     ],
+     "a": 1,
+     "e": "Çocuk İzlem Merkezleri, çocuğun ikincil mağduriyetini önlemek için görüşme ve işlemleri tek çatı altında yapar.",
+     "l": 2
+    },
+    {
+     "q": "Toplum destekli kolluk anlayışının temel yaklaşımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Halkla teması en aza indirmek",
+      "Vatandaşı yalnızca şüpheli olarak görmek",
+      "Güvenlik konusunu tamamen gizli yürütmek",
+      "Yalnızca suç sonrası müdahale etmek",
+      "Halkı güvenliğin ortağı olarak görmek ve işbirliği kurmak"
+     ],
+     "a": 4,
+     "e": "Toplum destekli kolluk, vatandaşla işbirliği ve güven ilişkisine dayanır.",
+     "l": 2
+    },
+    {
+     "q": "Kolluğun halkla ilişkiler çalışmalarının temel amacı nedir?",
+     "o": [
+      "Basını kontrol altına almak",
+      "Vatandaşın şikâyetlerini engellemek",
+      "Kurum ile halk arasında karşılıklı güven ve anlayış oluşturmak",
+      "Kurumun eksiklerini gizlemek",
+      "Yalnızca reklam yapmak"
+     ],
+     "a": 2,
+     "e": "Halkla ilişkiler, şeffaflık ve tutarlılık yoluyla karşılıklı güveni amaçlar.",
+     "l": 2
+    },
+    {
+     "q": "Johari penceresinde kişinin kendisinin bilmediği ancak başkalarının bildiği özelliklerin bulunduğu alan hangisidir?",
+     "o": [
+      "Bilinmeyen alan",
+      "Kör alan",
+      "Açık alan",
+      "Ortak alan",
+      "Gizli alan"
+     ],
+     "a": 1,
+     "e": "Kör alan, başkalarının gördüğü fakat kişinin kendisinin farkında olmadığı özellikleri kapsar.",
+     "l": 3
+    },
+    {
+     "q": "Johari penceresinde hem kişinin kendisinin hem de başkalarının bildiği özelliklerin yer aldığı alan hangisidir?",
+     "o": [
+      "Açık alan",
+      "Yasak alan",
+      "Kör alan",
+      "Gizli alan",
+      "Bilinmeyen alan"
+     ],
+     "a": 0,
+     "e": "Açık alan, kişinin ve çevresinin ortak olarak bildiği bilgileri içerir.",
+     "l": 2
+    },
+    {
+     "q": "Göz teması, jestler ve mimikler iletişimin hangi türüne girer?",
+     "o": [
+      "Kitle iletişimi",
+      "Resmî yazışma",
+      "Sözlü iletişim",
+      "Sözsüz iletişim",
+      "Yazılı iletişim"
+     ],
+     "a": 3,
+     "e": "Göz teması, jest ve mimikler sözsüz iletişim öğeleridir.",
+     "l": 1
+    },
+    {
+     "q": "Bir görevlinin sözleri ile beden dili birbiriyle çeliştiğinde karşı taraf genellikle neye daha çok güvenir?",
+     "o": [
+      "Kurumun logosuna",
+      "Konuşmanın süresine",
+      "Kullanılan kelimelere",
+      "Beden diline",
+      "Yazılı belgelere"
+     ],
+     "a": 3,
+     "e": "Sözlü mesaj ile sözsüz mesaj çeliştiğinde insanlar genellikle beden dilini daha inandırıcı bulur.",
+     "l": 3
+    },
+    {
+     "q": "Ağır bir olaya müdahale eden personelde haftalar sonra kâbuslar, olayı tekrar tekrar yaşama ve olayı hatırlatan yerlerden kaçınma görülüyorsa öncelikle hangi durumdan şüphelenilmelidir?",
+     "o": [
+      "Kısa süreli yorgunluk",
+      "Vitamin eksikliği",
+      "Normal iş stresi",
+      "Mevsimsel alerji",
+      "Travma sonrası stres bozukluğu"
+     ],
+     "a": 4,
+     "e": "Kâbus, yeniden yaşama ve kaçınma belirtileri travma sonrası stres bozukluğunu düşündürür; uzman desteği gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Psikolojik ilk yardım uygulamasında aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Kişinin güvenliğini sağlamak",
+      "Kişiyi olayı en ince ayrıntısıyla anlatmaya zorlamak",
+      "Temel ihtiyaçlarını karşılamak",
+      "Sakin biçimde dinlemek",
+      "Destek kaynaklarına yönlendirmek"
+     ],
+     "a": 1,
+     "e": "Psikolojik ilk yardımda kişi anlatmaya zorlanmaz; güvenlik, temel ihtiyaçlar ve destek önceliklidir.",
+     "l": 2
+    },
+    {
+     "q": "Kendisine haksızlık yapıldığını düşünerek bağıran bir vatandaşa karşı en uygun ilk yaklaşım hangisidir?",
+     "o": [
+      "Duygusunu kabul ettiğini belirterek sakin biçimde dinlemek",
+      "Aynı ses tonuyla karşılık vermek",
+      "Onu görmezden gelmek",
+      "Alay ederek ortamı yumuşatmaya çalışmak",
+      "Hemen gözaltına almakla tehdit etmek"
+     ],
+     "a": 0,
+     "e": "Öfkeli kişinin duygusunu kabul etmek ve sakin dinlemek gerilimi düşürür.",
+     "l": 2
+    },
+    {
+     "q": "İşitme engelli bir vatandaşla iletişimde aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ağzını kapatarak hızlı konuşmak",
+      "Yalnızca refakatçisiyle konuşup kişiyi muhatap almamak",
+      "Yüzüne dönerek, dudak okumayı kolaylaştıracak şekilde açık ve net konuşmak",
+      "Bağırarak konuşmak",
+      "Arkasından seslenmek"
+     ],
+     "a": 2,
+     "e": "İşitme engelli kişiyle yüz yüze, açık ve net konuşmak dudak okumayı kolaylaştırır ve kişiyi muhatap alır.",
+     "l": 2
+    },
+    {
+     "q": "Türkçe bilmeyen bir yabancı uyruklu mağdurun ifadesi alınırken aşağıdakilerden hangisi yapılmalıdır?",
+     "o": [
+      "İfade hiç alınmamalıdır",
+      "Mağdur Türkçe öğrenene kadar beklenmelidir",
+      "Tercüman sağlanmalıdır",
+      "Yanındaki çocuktan çeviri yapması istenmelidir",
+      "El kol işaretleriyle anlaşılmalıdır"
+     ],
+     "a": 2,
+     "e": "Dili bilmeyen kişinin ifadesi tercüman aracılığıyla alınır; bu hem adil hem güvenilir bir süreç sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Trafik kontrolünde görevli, sürücüye önce kendini tanıtıyor ve durdurma nedenini açıklıyor. Bu davranış en çok neyi sağlar?",
+     "o": [
+      "Şeffaflık yoluyla güven ve işbirliği",
+      "Sürücünün korkmasını",
+      "Görevlinin yetkisinin azalmasını",
+      "Sürücünün itiraz etmesini",
+      "Kontrolün uzamasını"
+     ],
+     "a": 0,
+     "e": "Kendini tanıtmak ve nedeni açıklamak işlemi şeffaf kılar, güveni ve işbirliğini artırır.",
+     "l": 3
+    },
+    {
+     "q": "Kriz dönemlerinde kurumun kamuoyunu bilgilendirmesinde aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Her personelin kendi bildiğini açıklaması",
+      "Doğrulanmış bilgiyi zamanında ve tutarlı biçimde yetkili sözcü aracılığıyla paylaşmak",
+      "Farklı birimlerden çelişkili açıklamalar yapmak",
+      "Hiçbir açıklama yapmamak",
+      "Doğrulanmamış bilgileri hızla yaymak"
+     ],
+     "a": 1,
+     "e": "Kriz iletişiminde tek ağızdan, doğrulanmış ve zamanında bilgi vermek söylentileri önler.",
+     "l": 2
+    },
+    {
+     "q": "Kamuoyunu yanıltmak amacıyla kasıtlı olarak üretilip yayılan yanlış bilgiye ne ad verilir?",
+     "o": [
+      "Basın bülteni",
+      "Kamu spotu",
+      "Empati",
+      "Dezenformasyon",
+      "Geri bildirim"
+     ],
+     "a": 3,
+     "e": "Kasıtlı olarak yayılan yanlış bilgi dezenformasyondur.",
+     "l": 2
+    },
+    {
+     "q": "İletişimde bireyler arasındaki fiziksel mesafenin kullanımını inceleyen alana ne ad verilir?",
+     "o": [
+      "Retorik",
+      "Etimoloji",
+      "Semantik",
+      "Fonetik",
+      "Proksemik"
+     ],
+     "a": 4,
+     "e": "Proksemik, iletişimde mekân ve mesafe kullanımını inceler.",
+     "l": 2
+    },
+    {
+     "q": "Edward Hall'un iletişimde tanımladığı mesafe bölgeleri arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Sosyal mesafe",
+      "Genel (kamusal) mesafe",
+      "Kişisel mesafe",
+      "Mahrem (samimi) mesafe",
+      "Hiyerarşik mesafe"
+     ],
+     "a": 4,
+     "e": "Hall dört mesafe bölgesi tanımlar: mahrem, kişisel, sosyal ve genel mesafe.",
+     "l": 3
+    },
+    {
+     "q": "Bir görevlinin \"Anladığım kadarıyla aracınız park hâlindeyken başka bir araç çarpıp kaçmış.\" demesi hangi etkin dinleme tekniğidir?",
+     "o": [
+      "Söyleneni özetleyerek doğrulama (yansıtma)",
+      "Öğüt verme",
+      "Konuyu değiştirme",
+      "Yargılama",
+      "Yönlendirme"
+     ],
+     "a": 0,
+     "e": "Söyleneni kendi cümleleriyle özetlemek anlaşıldığını gösterir ve yanlış anlamayı önler.",
+     "l": 2
+    },
+    {
+     "q": "Görevlinin karşısındakini dış görünüşüne bakarak önceden yargılaması hangi iletişim engeline örnektir?",
+     "o": [
+      "Empati",
+      "Önyargı",
+      "Geri bildirim",
+      "Etkin dinleme",
+      "Açık uçlu soru"
+     ],
+     "a": 1,
+     "e": "Kişiyi tanımadan dış görünüşe göre yargılamak önyargıdır ve iletişimi bozar.",
+     "l": 2
+    },
+    {
+     "q": "Karakola başvuran bir vatandaşa hitapta aşağıdaki ifadelerden hangisi en uygundur?",
+     "o": [
+      "Sırana geç, bekle.",
+      "Ne istiyorsun?",
+      "Buyurun, size nasıl yardımcı olabilirim?",
+      "Yine mi sen?",
+      "Şu an meşgulüm, sonra gel."
+     ],
+     "a": 2,
+     "e": "Nazik ve yardıma açık bir hitap, kamu hizmetinde güveni artırır.",
+     "l": 1
+    },
+    {
+     "q": "Uzun süre yoğun strese maruz kalan bir personelin, başlangıçta uyum sağlamasına rağmen zamanla enerjisinin bitmesi ve hastalıklara açık hâle gelmesi Selye'ye göre hangi evreyi gösterir?",
+     "o": [
+      "Alarm",
+      "Toparlanma",
+      "Uyum",
+      "Tükenme",
+      "Direnç"
+     ],
+     "a": 3,
+     "e": "Stres uzun sürdüğünde direnç kaynakları biter ve kişi tükenme evresine girer.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "kol_afet_kriz",
+   "title": "Afet, Kriz ve Olay Yeri Yönetimi",
+   "minutes": 6,
+   "summary": [
+    [
+     "Afet ve acil durum",
+     "Afet; toplumun tamamını veya belli kesimlerini etkileyen, normal hayatı durduran ya da kesintiye uğratan ve etkilenen toplumun kendi imkânlarıyla baş edemediği doğa, teknoloji veya insan kaynaklı olaydır. Deprem, sel, heyelan, çığ, yangın, endüstriyel kaza ve salgın hastalıklar başlıca afet türleridir."
+    ],
+    [
+     "AFAD",
+     "Afet ve Acil Durum Yönetimi Başkanlığı (AFAD) 2009'da kurulmuştur ve İçişleri Bakanlığına bağlıdır. Afet öncesi, sırası ve sonrası çalışmaları koordine eder. İllerde AFAD il müdürlükleri, valinin yönetiminde çalışır. Türkiye Afet Müdahale Planı (TAMP), afet anında kurumların görev ve sorumluluklarını belirler."
+    ],
+    [
+     "Afet yönetimi döngüsü",
+     "Bütünleşik afet yönetimi dört aşamadan oluşur: zarar azaltma ve hazırlık (afet öncesi), müdahale (afet anı) ve iyileştirme (afet sonrası). Risk yönetimi afet öncesini, kriz yönetimi afet anı ve sonrasını kapsar. Modern anlayış, krize tepki yerine riski önceden azaltmayı esas alır."
+    ],
+    [
+     "Kolluğun afetteki rolü",
+     "Afet bölgesinde kolluk; güvenlik çemberi oluşturur, yağma ve hırsızlığı önler, trafik ve tahliye yollarını düzenler, ekiplerin bölgeye ulaşmasını sağlar, kayıp kişi ve kimlik tespitine yardım eder. Haberleşme ve koordinasyon, olay yeri yönetiminin en kritik unsurudur."
+    ],
+    [
+     "Triyaj",
+     "Çok sayıda yaralının olduğu olaylarda yaralılar öncelik sırasına göre sınıflandırılır (triyaj). Yaygın renk kodlamasında kırmızı hemen müdahale gerekenleri, sarı müdahalesi bir süre ertelenebilenleri, yeşil yürüyebilen hafif yaralıları, siyah ise hayatını kaybedenleri gösterir."
+    ],
+    [
+     "Kalabalık yönetimi",
+     "Kalabalık yönetiminde önce iletişim ve diyalog esastır. Kalabalığa açık ve anlaşılır duyurular yapılmalı, kaçış ve dağılma yolları açık bırakılmalı, panik ve izdiham riski azaltılmalıdır. Barışçıl katılımcılar ile şiddete başvuranlar birbirinden ayrılmalı; müdahale gerekiyorsa kademeli ve ölçülü olmalıdır."
+    ],
+    [
+     "Olay yeri güvenliği",
+     "Olay yerine ilk ulaşan görevlinin önceliği can güvenliğidir: kendi güvenliğini sağlar, yaralılara yardım ulaştırır, tehlikeyi ortadan kaldırır. Ardından olay yeri şerit veya kordonla güvenlik altına alınır, giriş-çıkışlar kayıt altına alınır, yetkisiz kişilerin girişi engellenir ve delillerin bozulması önlenir."
+    ],
+    [
+     "Delil koruma",
+     "Locard değişim ilkesine göre her temas iz bırakır; bu nedenle olay yerine gereksiz girilmemeli, hiçbir şeye dokunulmamalı, yer değiştirilmemelidir. Deliller fotoğraflanıp kayda geçirildikten sonra uygun şekilde ambalajlanır. Delilin el değiştirdiği her aşamanın kayıt altına alınmasına delil zinciri (gözetim zinciri) denir; zincir koparsa delilin güvenilirliği tartışmalı hâle gelir."
+    ]
+   ],
+   "mustKnow": [
+    "AFAD: 2009'da kuruldu, İçişleri Bakanlığına bağlı.",
+    "Afet yönetimi: zarar azaltma, hazırlık, müdahale, iyileştirme.",
+    "Risk yönetimi afet öncesi; kriz yönetimi afet anı ve sonrası.",
+    "Triyaj renkleri: kırmızı acil, sarı ertelenebilir, yeşil hafif, siyah ölü.",
+    "Kalabalık yönetiminde kaçış yolları açık bırakılır.",
+    "Olay yerinde öncelik can güvenliğidir.",
+    "Locard: her temas iz bırakır.",
+    "Delil zinciri: delilin el değiştirmesinin kesintisiz kaydı.",
+    "Türkiye'de tek acil çağrı numarası 112'dir."
+   ],
+   "haps": [
+    {
+     "f": "AFAD hangi bakanlığa bağlıdır?",
+     "b": "İçişleri Bakanlığına."
+    },
+    {
+     "f": "Afet yönetiminin dört aşaması nelerdir?",
+     "b": "Zarar azaltma, hazırlık, müdahale, iyileştirme."
+    },
+    {
+     "f": "Triyajda sarı kart ne anlama gelir?",
+     "b": "Müdahalesi bir süre ertelenebilen yaralı."
+    },
+    {
+     "f": "Locard değişim ilkesi nedir?",
+     "b": "Her temas iz bırakır; fail olay yerine iz bırakır, olay yerinden iz alır."
+    },
+    {
+     "f": "Delil zinciri neden önemlidir?",
+     "b": "Delilin değiştirilmediğini ve güvenilir olduğunu kanıtlar."
+    },
+    {
+     "f": "Olay yerine ilk ulaşan görevlinin önceliği nedir?",
+     "b": "Can güvenliği: kendi güvenliği ve yaralıların kurtarılması."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Afet ve Acil Durum Yönetimi Başkanlığı (AFAD) hangi bakanlığa bağlıdır?",
+     "o": [
+      "Sağlık Bakanlığı",
+      "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+      "Millî Savunma Bakanlığı",
+      "İçişleri Bakanlığı",
+      "Ulaştırma ve Altyapı Bakanlığı"
+     ],
+     "a": 3,
+     "e": "AFAD, İçişleri Bakanlığına bağlı olarak afet ve acil durum yönetimini koordine eder.",
+     "l": 1
+    },
+    {
+     "q": "AFAD hangi yıl kurulmuştur?",
+     "o": [
+      "2023",
+      "1999",
+      "2009",
+      "2003",
+      "2016"
+     ],
+     "a": 2,
+     "e": "AFAD 2009 yılında kurulmuştur.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de acil durumlarda aranacak tek acil çağrı numarası hangisidir?",
+     "o": [
+      "112",
+      "911",
+      "110",
+      "199",
+      "118"
+     ],
+     "a": 0,
+     "e": "Türkiye'de acil çağrılar tek numara olan 112 üzerinden karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "Bütünleşik afet yönetiminde afet öncesine ait aşamalar hangileridir?",
+     "o": [
+      "Hazırlık ve müdahale",
+      "İyileştirme ve yeniden yapılanma",
+      "Müdahale ve iyileştirme",
+      "Müdahale ve zarar azaltma",
+      "Zarar azaltma ve hazırlık"
+     ],
+     "a": 4,
+     "e": "Zarar azaltma ve hazırlık afet öncesinde; müdahale afet anında; iyileştirme afet sonrasında yapılır.",
+     "l": 2
+    },
+    {
+     "q": "Afet yönetiminde arama-kurtarma, ilk yardım ve tahliye çalışmaları hangi aşamada yürütülür?",
+     "o": [
+      "Risk analizi",
+      "Müdahale",
+      "Hazırlık",
+      "Zarar azaltma",
+      "İyileştirme"
+     ],
+     "a": 1,
+     "e": "Afet anında hayat kurtarmaya yönelik çalışmalar müdahale aşamasında yapılır.",
+     "l": 2
+    },
+    {
+     "q": "Afetten etkilenen bölgede kalıcı konutların yapılması ve normal hayata dönüşün sağlanması hangi aşamaya aittir?",
+     "o": [
+      "Zarar azaltma",
+      "Müdahale",
+      "Hazırlık",
+      "Erken uyarı",
+      "İyileştirme"
+     ],
+     "a": 4,
+     "e": "Afet sonrası yeniden yapılanma ve normal hayata dönüş iyileştirme aşamasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Risk yönetimi ile kriz yönetimi arasındaki ayrım hangisinde doğru verilmiştir?",
+     "o": [
+      "Risk yönetimi afet öncesini, kriz yönetimi afet anı ve sonrasını kapsar",
+      "Risk yönetimi yalnız kolluğun, kriz yönetimi yalnız belediyenin işidir",
+      "Kriz yönetimi yalnız afet öncesini kapsar",
+      "İkisi de yalnızca afet anını kapsar",
+      "Risk yönetimi yalnız afet sonrasını kapsar"
+     ],
+     "a": 0,
+     "e": "Risk yönetimi zarar azaltma ve hazırlığı; kriz yönetimi müdahale ve iyileştirmeyi kapsar.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi zarar azaltma çalışmasına örnektir?",
+     "o": [
+      "Afetzedelere çadır dağıtılması",
+      "Yıkılan köprünün yeniden yapılması",
+      "Enkaz altından yaralı çıkarılması",
+      "Binaların depreme dayanıklı şekilde yapılması",
+      "Yaralılara ilk yardım yapılması"
+     ],
+     "a": 3,
+     "e": "Afetin zararını önceden azaltmaya yönelik yapısal önlemler zarar azaltma kapsamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi hazırlık aşamasında yapılan bir çalışmadır?",
+     "o": [
+      "Hasarlı binaları yıkmak",
+      "Yaralıları tahliye etmek",
+      "Kurumlar arası afet tatbikatı düzenlemek",
+      "Kalıcı konut inşa etmek",
+      "Enkaz kaldırmak"
+     ],
+     "a": 2,
+     "e": "Tatbikatlar, kurumların afete hazırlıklı olması için hazırlık aşamasında yapılır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi doğa kaynaklı bir afettir?",
+     "o": [
+      "Maden kazası",
+      "Çığ",
+      "Kimyasal tesis yangını",
+      "Endüstriyel patlama",
+      "Nükleer sızıntı"
+     ],
+     "a": 1,
+     "e": "Çığ doğa kaynaklı bir afettir; diğerleri teknoloji kaynaklıdır.",
+     "l": 1
+    },
+    {
+     "q": "Afet anında kurumların görev ve sorumluluklarını ulusal düzeyde belirleyen plan hangisidir?",
+     "o": [
+      "İmar Planı",
+      "Orta Vadeli Program",
+      "Türkiye Afet Müdahale Planı (TAMP)",
+      "Bütçe Kanunu",
+      "Kalkınma Planı"
+     ],
+     "a": 2,
+     "e": "TAMP, afet ve acil durumlarda kurumların görevlerini ve koordinasyonunu belirler.",
+     "l": 2
+    },
+    {
+     "q": "İl düzeyinde afet ve acil durum yönetiminden sorumlu en üst idari amir kimdir?",
+     "o": [
+      "Cumhuriyet başsavcısı",
+      "Vali",
+      "Belediye başkanı",
+      "İl emniyet müdürü",
+      "İl sağlık müdürü"
+     ],
+     "a": 1,
+     "e": "İlde afet ve acil durum çalışmaları valinin yönetiminde yürütülür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kolluğun afet bölgesindeki görevleri arasında yer almaz?",
+     "o": [
+      "Trafik ve tahliye yollarını düzenlemek",
+      "Kayıp kişi ve kimlik tespitine yardım etmek",
+      "Güvenlik çemberi oluşturmak",
+      "Yağma ve hırsızlığı önlemek",
+      "Hasarlı binalar için yapı ruhsatı vermek"
+     ],
+     "a": 4,
+     "e": "Yapı ruhsatı vermek imar yetkisi olan idarelerin işidir; kolluğun görevi değildir.",
+     "l": 2
+    },
+    {
+     "q": "Çok sayıda yaralının bulunduğu olaylarda yaralıların tıbbi önceliğe göre sınıflandırılmasına ne ad verilir?",
+     "o": [
+      "Triyaj",
+      "Rehabilitasyon",
+      "Karantina",
+      "Tahliye",
+      "Otopsi"
+     ],
+     "a": 0,
+     "e": "Triyaj, kısıtlı kaynakla en fazla hayatı kurtarmak için yaralıların önceliklendirilmesidir.",
+     "l": 2
+    },
+    {
+     "q": "Triyaj renk kodlamasında kırmızı renk neyi ifade eder?",
+     "o": [
+      "Yürüyebilen hafif yaralıyı",
+      "Müdahalesi ertelenebilen yaralıyı",
+      "Hayatını kaybetmiş kişiyi",
+      "Hemen müdahale gereken yaralıyı",
+      "Hiç yaralanmamış kişiyi"
+     ],
+     "a": 3,
+     "e": "Kırmızı, hayati tehlikesi olan ve hemen müdahale gereken yaralıyı gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Triyajda yeşil renkle işaretlenen kişiler hangi gruptur?",
+     "o": [
+      "Yürüyebilen hafif yaralılar",
+      "Hemen ameliyat gerekenler",
+      "Bilinci kapalı olanlar",
+      "Hayatını kaybedenler",
+      "Müdahalesi kısa süre ertelenebilen ağır yaralılar"
+     ],
+     "a": 0,
+     "e": "Yeşil, kendi başına yürüyebilen hafif yaralıları gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Triyajın temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hayatını kaybedenleri kayda geçirmek",
+      "Sınırlı kaynaklarla en fazla sayıda hayatı kurtarmak",
+      "Yalnızca en ağır yaralıyla ilgilenmek",
+      "Yaralıları hastanelere eşit dağıtmak",
+      "Yaralıları geliş sırasına göre tedavi etmek"
+     ],
+     "a": 1,
+     "e": "Triyaj, kısıtlı imkânları en çok hayatı kurtaracak şekilde önceliklendirmeyi amaçlar.",
+     "l": 3
+    },
+    {
+     "q": "Triyajda siyah renk neyi ifade eder?",
+     "o": [
+      "Hemen müdahale gerekeni",
+      "Olay yeri görevlisini",
+      "Hafif yaralıyı",
+      "Müdahalesi ertelenebileni",
+      "Hayatını kaybetmiş ya da yaşam beklentisi olmayan kişiyi"
+     ],
+     "a": 4,
+     "e": "Siyah, hayatını kaybetmiş veya yaşam beklentisi bulunmayan kişileri gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Kalabalık yönetiminde aşağıdakilerden hangisi temel bir ilkedir?",
+     "o": [
+      "Kalabalığa hiçbir duyuru yapılmaması",
+      "Tüm çıkışların kapatılması",
+      "İlk anda en sert müdahalenin yapılması",
+      "Kaçış ve dağılma yollarının açık bırakılması",
+      "Kalabalığın her yönden kuşatılması"
+     ],
+     "a": 3,
+     "e": "Kaçış yolları açık bırakılmazsa panik ve izdiham riski artar.",
+     "l": 2
+    },
+    {
+     "q": "I. Kalabalığa açık ve anlaşılır duyurular yapmak\nII. Dağılma ve kaçış yollarını açık bırakmak\nIII. Barışçıl katılımcıları şiddete başvuranlardan ayırmak\nIV. Diyalog denenmeden en sert yöntemle müdahale etmek\nYukarıdakilerden hangileri kalabalık yönetiminin temel ilkelerindendir?",
+     "o": [
+      "I ve II",
+      "II ve IV",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Kalabalık yönetiminde iletişim, açık kaçış yolları ve ayrıştırma esastır; müdahale ise kademeli ve ölçülü olmalıdır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Kalabalık bir stadyumda izdiham riskini en çok artıran durum aşağıdakilerden hangisidir?",
+     "o": [
+      "Yönlendirme tabelalarının bulunması",
+      "Tribünlerin bölümlere ayrılması",
+      "Çıkış kapılarının kilitli veya daraltılmış olması",
+      "Görevlilerin çıkışlarda bulunması",
+      "Anons sisteminin çalışması"
+     ],
+     "a": 2,
+     "e": "Kapalı veya daraltılmış çıkışlar kalabalığın sıkışmasına ve ezilmelere yol açar.",
+     "l": 2
+    },
+    {
+     "q": "Olay yerine ilk ulaşan kolluk görevlisinin önceliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Hemen tanık ifadesi almak",
+      "Delilleri toplayıp karakola götürmek",
+      "Olay yerini temizlemek",
+      "Can güvenliği: kendi güvenliğini sağlamak ve yaralılara yardım ulaştırmak",
+      "Basına açıklama yapmak"
+     ],
+     "a": 3,
+     "e": "Olay yerinde ilk öncelik can güvenliğidir; ardından olay yeri korunur.",
+     "l": 2
+    },
+    {
+     "q": "Olay yerinin şerit veya kordonla çevrilmesinin temel amacı nedir?",
+     "o": [
+      "Yetkisiz girişi ve delillerin bozulmasını önlemek",
+      "Olay yerini süslemek",
+      "Trafiği hızlandırmak",
+      "Basının fotoğraf çekmesini kolaylaştırmak",
+      "Meraklıların toplanmasını sağlamak"
+     ],
+     "a": 0,
+     "e": "Kordon, olay yerine yetkisiz girişi engeller ve delillerin bozulmasını önler.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki davranışlardan hangisi olay yeri güvenliğine aykırıdır?",
+     "o": [
+      "Delillere dokunmadan uzmanları beklemek",
+      "Olay yerini şeritle çevirmek",
+      "Meraklı bakışlardan korumak amacıyla cesedin yanındaki eşyaları toplayıp bir kenara koymak",
+      "Olay yerine giren ve çıkanları kaydetmek",
+      "Yetkisiz kişileri kordon dışında tutmak"
+     ],
+     "a": 2,
+     "e": "Eşyaların yerinin değiştirilmesi delilleri bozar; olay yerindeki hiçbir şey uzman gelmeden yerinden oynatılmamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Her temas iz bırakır.\" şeklinde özetlenen olay yeri inceleme ilkesi hangisidir?",
+     "o": [
+      "Masumiyet karinesi",
+      "Locard değişim ilkesi",
+      "Ölçülülük ilkesi",
+      "Tabii hâkim ilkesi",
+      "Kanunilik ilkesi"
+     ],
+     "a": 1,
+     "e": "Locard değişim ilkesine göre fail olay yerine iz bırakır ve olay yerinden iz alır.",
+     "l": 2
+    },
+    {
+     "q": "Delilin olay yerinde bulunmasından mahkemeye sunulmasına kadar el değiştirdiği her aşamanın kesintisiz kayıt altına alınmasına ne ad verilir?",
+     "o": [
+      "Delil serbestliği",
+      "Delil tespiti",
+      "Delil karartma",
+      "Delil yasağı",
+      "Delil zinciri (gözetim zinciri)"
+     ],
+     "a": 4,
+     "e": "Delil zinciri, delilin her el değiştirmesinin kaydedilmesidir ve güvenilirliğini kanıtlar.",
+     "l": 2
+    },
+    {
+     "q": "Delil zincirinde kopukluk olmasının en önemli sonucu aşağıdakilerden hangisidir?",
+     "o": [
+      "Soruşturmanın kendiliğinden düşmesi",
+      "Şüphelinin otomatik olarak suçlu sayılması",
+      "Delilin güvenilirliğinin tartışmalı hâle gelmesi",
+      "Delilin yeniden üretilebilmesi",
+      "Delilin değerinin artması"
+     ],
+     "a": 2,
+     "e": "Zincir koptuğunda delilin değiştirilmediği kanıtlanamaz ve güvenilirliği sorgulanır.",
+     "l": 3
+    },
+    {
+     "q": "Olay yerine giren ve çıkan herkesin kayıt altına alınmasının amacı nedir?",
+     "o": [
+      "Olay yerini halka açmak",
+      "Basın akreditasyonu vermek",
+      "Görevlilerin mesai saatini hesaplamak",
+      "Olay yerine kimlerin girdiğini belirleyip iz karışmasını değerlendirebilmek",
+      "Ziyaretçi sayısını artırmak"
+     ],
+     "a": 3,
+     "e": "Giriş-çıkış kaydı, olay yerinde bulunan izlerin kime ait olabileceğinin değerlendirilmesini sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Olay yerindeki bir delil ile ilgili ilk yapılması gereken işlem aşağıdakilerden hangisidir?",
+     "o": [
+      "Şüpheliye gösterilmesi",
+      "Yerinden oynatılmadan önce fotoğraflanıp konumunun kayda geçirilmesi",
+      "Hemen cebe konularak karakola götürülmesi",
+      "Olay yerinde bırakılıp unutulması",
+      "Temizlenerek parlatılması"
+     ],
+     "a": 1,
+     "e": "Delil önce bulunduğu konumda fotoğraflanır ve kaydedilir; sonra uygun şekilde ambalajlanır.",
+     "l": 2
+    },
+    {
+     "q": "Nemli biyolojik delillerin ambalajlanmasında genellikle plastik poşet yerine kâğıt ambalaj tercih edilmesinin nedeni nedir?",
+     "o": [
+      "Plastiğin daha ağır olması",
+      "Kâğıdın şeffaf olması",
+      "Plastik ambalajın yasak olması",
+      "Kâğıdın daha ucuz olması",
+      "Plastikte nem kalarak delilin bozulmasına ve küflenmesine yol açması"
+     ],
+     "a": 4,
+     "e": "Plastik ambalaj nemi hapseder; bu da biyolojik delilin çürümesine ve bozulmasına neden olur.",
+     "l": 3
+    },
+    {
+     "q": "Olay yerinde oluşturulan iç güvenlik çemberine kimlerin girmesine izin verilir?",
+     "o": [
+      "Yalnızca olay yeri inceleme ve yetkili uzman ekibin",
+      "Olay yerindeki esnafın",
+      "Tüm meraklı vatandaşların",
+      "Basın mensuplarının",
+      "Şüphelinin yakınlarının"
+     ],
+     "a": 0,
+     "e": "İç çember, delillerin korunması için yalnızca yetkili inceleme ekibine açıktır.",
+     "l": 2
+    },
+    {
+     "q": "Olay yerine toplanan meraklı vatandaşlara karşı doğru tutum hangisidir?",
+     "o": [
+      "Fotoğraf çekmelerine izin vermek",
+      "Kordon dışında tutarak olay yerine yaklaşmalarını engellemek",
+      "Delilleri göstermek",
+      "Olay yerinde dolaşmalarına izin vermek",
+      "Tanık olsun diye içeri almak"
+     ],
+     "a": 1,
+     "e": "Meraklıların olay yerine girmesi delilleri bozabilir; kordon dışında tutulmalıdırlar.",
+     "l": 2
+    },
+    {
+     "q": "Depremden sonra boşaltılan konut ve işyerlerinde yağmanın önlenmesi öncelikle hangi birimin görevidir?",
+     "o": [
+      "Kızılay'ın",
+      "Okulların",
+      "Sağlık ekiplerinin",
+      "Kolluk kuvvetlerinin",
+      "Meteorolojinin"
+     ],
+     "a": 3,
+     "e": "Afet bölgesinde kamu düzenini korumak ve yağmayı önlemek kolluğun görevidir.",
+     "l": 2
+    },
+    {
+     "q": "Afet sonrasında halkın güvenle bir araya gelmesi için önceden belirlenen yerlere ne ad verilir?",
+     "o": [
+      "Hal binası",
+      "Askerî bölge",
+      "Afet ve acil durum toplanma alanı",
+      "Gözaltı merkezi",
+      "Sanayi sitesi"
+     ],
+     "a": 2,
+     "e": "Toplanma alanları, afet sonrası halkın güvenle toplanması için önceden belirlenmiş açık alanlardır.",
+     "l": 1
+    },
+    {
+     "q": "Kimyasal madde sızıntısı olan bir olay yerine yaklaşırken aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Rüzgârı arkaya alarak ve güvenli mesafeden yaklaşmak",
+      "Dumanın içine girerek kaynağı aramak",
+      "Rüzgârın estiği yöne doğru yürüyerek yaklaşmak",
+      "Koruyucu donanım olmadan sızıntıya dokunmak",
+      "Çukur alanlarda beklemek"
+     ],
+     "a": 0,
+     "e": "Rüzgârı arkaya almak gaz ve buharın görevliye doğru gelmesini önler; yükseltide ve mesafeli durulur.",
+     "l": 3
+    },
+    {
+     "q": "Sahipsiz ve şüpheli bir paket bulunduğunda kolluğun ilk yapması gereken hangisidir?",
+     "o": [
+      "Paketin fotoğrafını sosyal medyada paylaşmak",
+      "Paketi açıp içine bakmak",
+      "Paketi suya atmak",
+      "Paketi güvenli bir yere taşımak",
+      "Pakete dokunmadan alanı boşaltıp uzman ekibe haber vermek"
+     ],
+     "a": 4,
+     "e": "Şüpheli pakete dokunulmaz; alan boşaltılır ve uzman ekip çağrılır.",
+     "l": 2
+    },
+    {
+     "q": "Bir olayın afet sayılması için en belirleyici unsur aşağıdakilerden hangisidir?",
+     "o": [
+      "Olayın gece meydana gelmesi",
+      "Olayın tamamen önceden bilinmesi",
+      "Olayın basında yer alması",
+      "Etkilenen toplumun kendi imkânlarıyla baş edememesi",
+      "Olayın yalnızca bir kişiyi etkilemesi"
+     ],
+     "a": 3,
+     "e": "Afet, etkilenen toplumun kendi kaynaklarıyla baş edemediği ve normal hayatı kesintiye uğratan olaydır.",
+     "l": 1
+    },
+    {
+     "q": "Afet bölgesinde çok sayıda kurumun etkin çalışabilmesi için en kritik unsur hangisidir?",
+     "o": [
+      "Koordinasyon ve haberleşme",
+      "Personelin sürekli yer değiştirmesi",
+      "Her kurumun bağımsız hareket etmesi",
+      "Kurumların bilgi paylaşmaması",
+      "Basına sık açıklama yapılması"
+     ],
+     "a": 0,
+     "e": "Afet yönetiminde başarı, kurumlar arası koordinasyona ve sağlıklı haberleşmeye bağlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Olay yerinde yaralı bir kişi varken delil koruma ile can kurtarma çatışırsa nasıl hareket edilmelidir?",
+     "o": [
+      "Olay yeri tamamen boşaltılır, yaralı bekletilir",
+      "Uzman ekip gelene kadar yaralıya dokunulmaz",
+      "Önce deliller toplanır, sonra yaralıya bakılır",
+      "Yaralı olay yerinde bırakılıp fotoğraf çekilir",
+      "Önce hayat kurtarılır; müdahale sırasında yapılan değişiklikler not edilir"
+     ],
+     "a": 4,
+     "e": "İnsan hayatı her şeyden önce gelir; ancak müdahalede bozulan unsurlar kayda geçirilerek delil değeri korunmaya çalışılır.",
+     "l": 3
+    },
+    {
+     "q": "Kitlesel ölümlü afetlerde hayatını kaybedenlerin parmak izi, DNA ve diş kayıtları gibi bilimsel yöntemlerle tanımlanması çalışmasına ne ad verilir?",
+     "o": [
+      "Risk analizi",
+      "Afet kurbanlarının kimliklendirilmesi",
+      "Tahliye",
+      "Hasar tespiti",
+      "Triyaj"
+     ],
+     "a": 1,
+     "e": "Afet kurbanlarının kimliklendirilmesi, ölenlerin bilimsel yöntemlerle tanımlanmasını sağlar.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "kol_genel_kultur",
+   "title": "Güvenlik Tarihi ve Genel Kültür",
+   "minutes": 6,
+   "summary": [
+    [
+     "Osmanlı'da güvenlik",
+     "Osmanlı'da şehirlerde güvenlik ilk dönemlerde subaşı, asesbaşı ve yeniçeri ağası gibi görevlilerce sağlanırdı; kadı hem yargı hem belediye işlerinde etkiliydi. Yeniçeri Ocağının 1826'da kaldırılmasıyla güvenlik hizmetlerinde yeni düzenlemeler gerekti. Tanzimat döneminde modern anlamda kolluk teşkilatları kuruldu."
+    ],
+    [
+     "Polisin doğuşu",
+     "Türk Polis Teşkilatının kuruluşu 10 Nisan 1845 olarak kabul edilir; bu tarihte hazırlanan Polis Nizamnamesi ile İstanbul'da modern polis teşkilatı kurulmuştur. Cumhuriyet döneminde teşkilat İçişleri (Dahiliye) Bakanlığına bağlı Emniyet Genel Müdürlüğü yapısı altında gelişmiştir."
+    ],
+    [
+     "Jandarmanın doğuşu",
+     "Jandarma, Tanzimat'ın ilanıyla birlikte asayiş hizmetleri için kurulan Zaptiye teşkilatından gelişmiştir; kuruluş yıldönümü 14 Haziran 1839 olarak kutlanır. Kurtuluş Savaşı'nda ve Cumhuriyet'in ilk yıllarında asayişin sağlanmasında önemli görevler üstlenmiştir."
+    ],
+    [
+     "Cumhuriyet dönemi",
+     "1930'larda kolluğun temel kanunları çıkarıldı: 1934'te Polis Vazife ve Salahiyet Kanunu, 1937'de Emniyet Teşkilatı Kanunu yürürlüğe girdi. Jandarma Teşkilat, Görev ve Yetkileri Kanunu 1983'te çıkarıldı. Sahil Güvenlik Komutanlığı 1982'de kuruldu. 2016'da Jandarma ve Sahil Güvenlik doğrudan İçişleri Bakanlığına bağlandı."
+    ],
+    [
+     "İstihbarat ve diğer kurumlar",
+     "Millî istihbarat alanında 1926'da Millî Emniyet Hizmeti (MAH) kuruldu; 1965'te Millî İstihbarat Teşkilatı (MİT) adını aldı. AFAD 2009'da kuruldu. Türk Silahlı Kuvvetleri; Kara, Deniz ve Hava Kuvvetleri komutanlıklarından oluşur ve Millî Savunma Bakanlığına bağlıdır. Askerî eğitim kurumları 2016'da kurulan Millî Savunma Üniversitesi çatısında toplanmıştır."
+    ],
+    [
+     "Uluslararası işbirliği",
+     "INTERPOL (Uluslararası Kriminal Polis Teşkilatı) 1923'te Viyana'da kurulmuştur; merkezi bugün Fransa'nın Lyon şehrindedir ve Türkiye 1930'dan beri üyedir. Kırmızı bülten, aranan kişilerin yakalanması için yayımlanan uluslararası bildirimdir. EUROPOL Avrupa Birliği'nin kolluk işbirliği ajansıdır ve Lahey'dedir. Türk kolluğu BM barış misyonlarına da personel göndermektedir."
+    ],
+    [
+     "Misyon ve koruma görevleri",
+     "Yurt dışındaki diplomatik temsilciliklerin ve personelin korunması, BM barış gücü ve uluslararası misyonlarda görev; dil bilgisi, uluslararası insancıl hukuk ve insan hakları bilgisi, kültürlerarası iletişim ve stres yönetimi becerisi gerektirir. Diplomatik misyonlar uluslararası hukukta 1961 Viyana Diplomatik İlişkiler Sözleşmesi ile düzenlenir."
+    ],
+    [
+     "Millî semboller",
+     "İstiklal Marşı 12 Mart 1921'de TBMM tarafından kabul edilmiştir; sözleri Mehmet Âkif Ersoy'a aittir. Türk bayrağının şekli ve ölçüleri kanunla belirlenmiştir. Bayrak; yıpranmış, yırtık veya rengi solmuş hâlde asılamaz. Resmî törenlerde bayrağa ve İstiklal Marşı'na saygı göstermek kolluk personelinin örnek olması gereken davranıştır."
+    ]
+   ],
+   "mustKnow": [
+    "Polis Teşkilatı kuruluşu: 10 Nisan 1845.",
+    "Jandarma kuruluş yıldönümü: 14 Haziran 1839.",
+    "Polis Vazife ve Salahiyet Kanunu: 1934; Emniyet Teşkilatı Kanunu: 1937.",
+    "Sahil Güvenlik: 1982; AFAD: 2009.",
+    "MAH 1926'da kuruldu; 1965'te MİT oldu.",
+    "INTERPOL: 1923 Viyana'da kuruldu, merkezi Lyon; Türkiye 1930'dan beri üye.",
+    "EUROPOL'ün merkezi Lahey'dir.",
+    "Diplomatik ilişkiler: 1961 Viyana Sözleşmesi.",
+    "İstiklal Marşı: 12 Mart 1921, Mehmet Âkif Ersoy."
+   ],
+   "haps": [
+    {
+     "f": "Polis Vazife ve Salahiyet Kanunu hangi yıl çıkarıldı?",
+     "b": "1934."
+    },
+    {
+     "f": "MİT hangi kurumun devamıdır?",
+     "b": "1926'da kurulan Millî Emniyet Hizmeti (MAH); 1965'te MİT adını aldı."
+    },
+    {
+     "f": "INTERPOL'ün merkezi nerededir?",
+     "b": "Lyon (Fransa)."
+    },
+    {
+     "f": "Kırmızı bülten ne için yayımlanır?",
+     "b": "Aranan bir kişinin yakalanması ve iadesi amacıyla uluslararası arama için."
+    },
+    {
+     "f": "İstiklal Marşı ne zaman kabul edildi?",
+     "b": "12 Mart 1921."
+    },
+    {
+     "f": "Diplomatik ilişkileri düzenleyen temel sözleşme hangisidir?",
+     "b": "1961 Viyana Diplomatik İlişkiler Sözleşmesi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Türk Polis Teşkilatının kuruluşuna dayanak kabul edilen Polis Nizamnamesi hangi yıl hazırlanmıştır?",
+     "o": [
+      "1826",
+      "1839",
+      "1923",
+      "1876",
+      "1845"
+     ],
+     "a": 4,
+     "e": "Polis Nizamnamesi 1845'te hazırlanmış ve 10 Nisan kuruluş günü kabul edilmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Jandarma teşkilatı, hangi dönemde asayiş hizmetleri için kurulan Zaptiye teşkilatından gelişmiştir?",
+     "o": [
+      "Kuruluş Dönemi",
+      "Tanzimat",
+      "Meşrutiyet sonrası Cumhuriyet",
+      "Fetret Devri",
+      "Lale Devri"
+     ],
+     "a": 1,
+     "e": "Jandarma, Tanzimat döneminde kurulan Zaptiye teşkilatından gelişmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Osmanlı'da güvenlik hizmetlerinde köklü değişiklik gerektiren Yeniçeri Ocağının kaldırılması hangi yıldadır?",
+     "o": [
+      "1845",
+      "1839",
+      "1908",
+      "1826",
+      "1876"
+     ],
+     "a": 3,
+     "e": "Yeniçeri Ocağı 1826'da kaldırılmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Osmanlı şehirlerinde özellikle geceleri güvenliği sağlamaktan sorumlu görevli aşağıdakilerden hangisidir?",
+     "o": [
+      "Nişancı",
+      "Defterdar",
+      "Asesbaşı",
+      "Kaptan-ı derya",
+      "Reisülküttap"
+     ],
+     "a": 2,
+     "e": "Asesbaşı, Osmanlı şehirlerinde gece güvenliğinden sorumlu görevliydi.",
+     "l": 2
+    },
+    {
+     "q": "Osmanlı'da hem yargı hem de belediye işlerinde etkili olan görevli hangisidir?",
+     "o": [
+      "Kadı",
+      "Sadrazam",
+      "Muhtesip",
+      "Subaşı",
+      "Beylerbeyi"
+     ],
+     "a": 0,
+     "e": "Kadı yargı görevinin yanında şehrin belediye işlerinde de yetkiliydi.",
+     "l": 2
+    },
+    {
+     "q": "Polis Vazife ve Salahiyet Kanunu hangi yıl çıkarılmıştır?",
+     "o": [
+      "1950",
+      "1934",
+      "1983",
+      "1923",
+      "1937"
+     ],
+     "a": 1,
+     "e": "Polis Vazife ve Salahiyet Kanunu 1934 yılında çıkarılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Emniyet Teşkilatı Kanunu hangi yıl yürürlüğe girmiştir?",
+     "o": [
+      "1924",
+      "1934",
+      "1982",
+      "1937",
+      "1960"
+     ],
+     "a": 3,
+     "e": "Emniyet Teşkilatı Kanunu 1937 yılında çıkarılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki kanun–yıl eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Jandarma Teşkilat, Görev ve Yetkileri Kanunu – 1934",
+      "AFAD'ın kuruluşu – 2009",
+      "Sahil Güvenlik Komutanlığı'nın kuruluşu – 1982",
+      "Emniyet Teşkilatı Kanunu – 1937",
+      "Polis Vazife ve Salahiyet Kanunu – 1934"
+     ],
+     "a": 0,
+     "e": "Jandarma Teşkilat, Görev ve Yetkileri Kanunu 1983'te çıkarılmıştır; diğer eşleştirmeler doğrudur.",
+     "l": 3
+    },
+    {
+     "q": "Millî Emniyet Hizmeti (MAH) hangi yıl Millî İstihbarat Teşkilatı (MİT) adını almıştır?",
+     "o": [
+      "1980",
+      "2000",
+      "1965",
+      "1926",
+      "1950"
+     ],
+     "a": 2,
+     "e": "1926'da kurulan MAH, 1965'te MİT adını almıştır.",
+     "l": 2
+    },
+    {
+     "q": "Millî İstihbarat Teşkilatı (MİT), 1926'da kurulan hangi kurumun devamıdır?",
+     "o": [
+      "Jandarma Genel Komutanlığı",
+      "Teşkilat-ı Mahsusa",
+      "Zaptiye Nezareti",
+      "Emniyet-i Umumiye",
+      "Millî Emniyet Hizmeti (MAH)"
+     ],
+     "a": 4,
+     "e": "MİT'in kökeni 1926'da kurulan Millî Emniyet Hizmeti'ne (MAH) dayanır.",
+     "l": 2
+    },
+    {
+     "q": "Uluslararası Kriminal Polis Teşkilatı (INTERPOL) genel sekreterliğinin merkezi hangi şehirdedir?",
+     "o": [
+      "Brüksel",
+      "Lyon",
+      "Viyana",
+      "Cenevre",
+      "Lahey"
+     ],
+     "a": 1,
+     "e": "INTERPOL'ün merkezi Fransa'nın Lyon şehrindedir.",
+     "l": 1
+    },
+    {
+     "q": "INTERPOL hangi yıl ve hangi şehirde kurulmuştur?",
+     "o": [
+      "1923 – Viyana",
+      "1949 – Brüksel",
+      "1950 – Paris",
+      "1945 – New York",
+      "1923 – Lyon"
+     ],
+     "a": 0,
+     "e": "INTERPOL 1923'te Viyana'da kurulmuştur; merkezi daha sonra Lyon'a taşınmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye INTERPOL'e hangi yıl üye olmuştur?",
+     "o": [
+      "1952",
+      "1945",
+      "1964",
+      "1923",
+      "1930"
+     ],
+     "a": 4,
+     "e": "Türkiye 1930'dan beri INTERPOL üyesidir.",
+     "l": 3
+    },
+    {
+     "q": "INTERPOL'ün kırmızı bülteni hangi amaçla yayımlanır?",
+     "o": [
+      "Kayıp çocukların bulunması",
+      "Bir suç yöntemi hakkında bilgi verilmesi",
+      "Aranan bir kişinin yakalanması ve iadesi amacıyla bulunması",
+      "Kimliği belirsiz cesetlerin tanımlanması",
+      "Ülkeler arası ticaret anlaşmalarının duyurulması"
+     ],
+     "a": 2,
+     "e": "Kırmızı bülten, aranan kişinin bulunup geçici olarak yakalanması ve iadesi için yayımlanır.",
+     "l": 2
+    },
+    {
+     "q": "Avrupa Birliği'nin kolluk işbirliği ajansı EUROPOL'ün merkezi hangi şehirdedir?",
+     "o": [
+      "Strazburg",
+      "Varşova",
+      "Lyon",
+      "Lahey",
+      "Roma"
+     ],
+     "a": 3,
+     "e": "EUROPOL'ün merkezi Hollanda'nın Lahey şehrindedir.",
+     "l": 2
+    },
+    {
+     "q": "Devletler arasındaki diplomatik ilişkileri ve diplomatik misyonların statüsünü düzenleyen temel sözleşme hangisidir?",
+     "o": [
+      "1936 Montrö Sözleşmesi",
+      "1923 Lozan Antlaşması",
+      "1982 BM Deniz Hukuku Sözleşmesi",
+      "1961 Viyana Diplomatik İlişkiler Sözleşmesi",
+      "1949 Cenevre Sözleşmeleri"
+     ],
+     "a": 3,
+     "e": "Diplomatik ilişkiler 1961 tarihli Viyana Diplomatik İlişkiler Sözleşmesi ile düzenlenir.",
+     "l": 2
+    },
+    {
+     "q": "Viyana Diplomatik İlişkiler Sözleşmesi'ne göre kabul eden devletin görevlileri yabancı bir büyükelçiliğin binasına hangi şartla girebilir?",
+     "o": [
+      "Hiçbir izin gerekmeden",
+      "Kolluk amirinin yazılı emriyle",
+      "Komşuların şikâyeti üzerine",
+      "Belediye başkanının onayıyla",
+      "Misyon şefinin izniyle"
+     ],
+     "a": 4,
+     "e": "Misyon binaları dokunulmazdır; kabul eden devletin görevlileri misyon şefinin izni olmadan giremez.",
+     "l": 3
+    },
+    {
+     "q": "Yabancı bir büyükelçiliğin binasını saldırı ve zarara karşı korumak kimin yükümlülüğüdür?",
+     "o": [
+      "Kabul eden devletin",
+      "NATO'nun",
+      "BM Güvenlik Konseyinin",
+      "Gönderen devletin özel güvenliğinin",
+      "INTERPOL'ün"
+     ],
+     "a": 0,
+     "e": "Viyana Sözleşmesi'ne göre kabul eden devlet, misyon binalarını her türlü saldırıya karşı korumakla özel olarak yükümlüdür.",
+     "l": 2
+    },
+    {
+     "q": "Viyana Diplomatik İlişkiler Sözleşmesi'ne göre bir diplomatik ajanın kişi dokunulmazlığı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Dokunulmazlığı yalnız tatil günlerinde geçerlidir",
+      "Yalnızca trafik suçlarında tutuklanabilir",
+      "Herhangi bir biçimde tutuklanamaz veya gözaltına alınamaz",
+      "Her suçta gözaltına alınabilir",
+      "Kolluk amirinin kararıyla tutuklanabilir"
+     ],
+     "a": 2,
+     "e": "Diplomatik ajanın kişiliği dokunulmazdır; tutuklanamaz ve gözaltına alınamaz, kabul eden devlet ona saygıyla davranır.",
+     "l": 3
+    },
+    {
+     "q": "Sözleri Mehmet Âkif Ersoy'a ait olan millî marşımız Türkiye Büyük Millet Meclisinde hangi tarihte kabul edilmiştir?",
+     "o": [
+      "23 Nisan 1920",
+      "12 Mart 1921",
+      "24 Temmuz 1923",
+      "30 Ağustos 1922",
+      "29 Ekim 1923"
+     ],
+     "a": 1,
+     "e": "İstiklal Marşı 12 Mart 1921'de TBMM'de kabul edilmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Türk bayrağının kullanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Bayrak yere değecek şekilde asılabilir",
+      "Bayrak paspas olarak kullanılabilir",
+      "Rengi solmuş bayrak gönderde bırakılabilir",
+      "Yırtık, sökük veya rengi solmuş bayrak kullanılamaz",
+      "Bayrak üzerine reklam yazılabilir"
+     ],
+     "a": 3,
+     "e": "Türk bayrağı yırtık, sökük, kirli veya rengi solmuş hâlde kullanılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Türk Silahlı Kuvvetlerini oluşturan kuvvet komutanlıklarından biri değildir?",
+     "o": [
+      "Kara Kuvvetleri Komutanlığı",
+      "Deniz Kuvvetleri Komutanlığı",
+      "Sahil Güvenlik Komutanlığı",
+      "Hava Kuvvetleri Komutanlığı",
+      "Hiçbiri; hepsi TSK'nın kuvvet komutanlığıdır"
+     ],
+     "a": 2,
+     "e": "Sahil Güvenlik Komutanlığı İçişleri Bakanlığına bağlı bir genel kolluk kuvvetidir; TSK'nın kuvvet komutanlığı değildir.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Harp okulları ve astsubay meslek yüksekokullarını bünyesinde toplayan Millî Savunma Üniversitesi hangi yıl kurulmuştur?",
+     "o": [
+      "2010",
+      "1999",
+      "2020",
+      "2005",
+      "2016"
+     ],
+     "a": 4,
+     "e": "Millî Savunma Üniversitesi 2016'da kurulmuştur.",
+     "l": 2
+    },
+    {
+     "q": "\"Mavi bereliler\" olarak bilinen barış gücü personeli hangi uluslararası örgütün görevlerinde bulunur?",
+     "o": [
+      "Avrupa Birliği",
+      "Birleşmiş Milletler",
+      "Avrupa Konseyi",
+      "NATO",
+      "INTERPOL"
+     ],
+     "a": 1,
+     "e": "Mavi bereli personel, Birleşmiş Milletler barışı koruma misyonlarında görev yapar.",
+     "l": 1
+    },
+    {
+     "q": "Silahlı çatışmalarda yaralıların, esirlerin ve sivillerin korunmasını düzenleyen temel uluslararası belgeler hangileridir?",
+     "o": [
+      "1961 Viyana Sözleşmesi",
+      "1997 Kyoto Protokolü",
+      "1949 Cenevre Sözleşmeleri",
+      "1936 Montrö Sözleşmesi",
+      "1919 Versay Antlaşması"
+     ],
+     "a": 2,
+     "e": "Uluslararası insancıl hukukun temelini 1949 Cenevre Sözleşmeleri oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Silahlı çatışmalarda sağlık personelini ve birimlerini korumak için kullanılan ayırt edici işaretlerden biri hangisidir?",
+     "o": [
+      "Mavi baret",
+      "Kızılay / Kızılhaç amblemi",
+      "Siyah bayrak",
+      "Beyaz güvercin",
+      "Zeytin dalı"
+     ],
+     "a": 1,
+     "e": "Kızılay ve Kızılhaç amblemleri uluslararası insancıl hukukta koruyucu işaret olarak tanınır.",
+     "l": 2
+    },
+    {
+     "q": "NATO'nun genel merkezi hangi şehirdedir?",
+     "o": [
+      "Brüksel",
+      "Cenevre",
+      "Paris",
+      "Londra",
+      "Lahey"
+     ],
+     "a": 0,
+     "e": "NATO'nun genel merkezi Belçika'nın Brüksel şehrindedir.",
+     "l": 2
+    },
+    {
+     "q": "Birleşmiş Milletler hangi yıl kurulmuştur?",
+     "o": [
+      "1950",
+      "1939",
+      "1948",
+      "1945",
+      "1919"
+     ],
+     "a": 3,
+     "e": "Birleşmiş Milletler 1945'te kurulmuştur; merkezi New York'tadır.",
+     "l": 2
+    },
+    {
+     "q": "Atatürk'ün dış politikasının temel ilkesini özetleyen söz aşağıdakilerden hangisidir?",
+     "o": [
+      "Hayatta en hakiki mürşit ilimdir",
+      "Egemenlik kayıtsız şartsız milletindir",
+      "Muasır medeniyet seviyesinin üstüne çıkmak",
+      "Yurtta sulh, cihanda sulh",
+      "Ne mutlu Türküm diyene"
+     ],
+     "a": 3,
+     "e": "\"Yurtta sulh, cihanda sulh\" Atatürk'ün barışçı dış politika anlayışını özetler.",
+     "l": 2
+    },
+    {
+     "q": "Kişileri sahte e-posta, mesaj veya internet siteleriyle kandırarak şifre ve banka bilgilerini ele geçirmeye yönelik siber saldırı türüne ne ad verilir?",
+     "o": [
+      "Yedekleme",
+      "Şifreleme",
+      "Güvenlik duvarı",
+      "Antivirüs taraması",
+      "Oltalama (phishing)"
+     ],
+     "a": 4,
+     "e": "Oltalama, sahte iletişimle kişisel ve finansal bilgileri ele geçirmeyi amaçlayan dolandırıcılık yöntemidir.",
+     "l": 3
+    },
+    {
+     "q": "Uyuşturucu ve organize suçla mücadelede uluslararası düzeyde çalışan Birleşmiş Milletler birimi hangisidir?",
+     "o": [
+      "UNICEF",
+      "BM Uyuşturucu ve Suç Ofisi (UNODC)",
+      "Dünya Sağlık Örgütü (WHO)",
+      "UNESCO",
+      "Dünya Ticaret Örgütü (WTO)"
+     ],
+     "a": 1,
+     "e": "UNODC, uyuşturucu, organize suç ve terörle mücadelede BM'nin uzman birimidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki ülkelerden hangisi Türkiye ile kara sınırı bulunan ülkelerden biri değildir?",
+     "o": [
+      "Romanya",
+      "Ermenistan",
+      "Gürcistan",
+      "İran",
+      "Bulgaristan"
+     ],
+     "a": 0,
+     "e": "Romanya ile Türkiye arasında kara sınırı yoktur; iki ülke Karadeniz ile ayrılır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'nin en uzun kara sınırı hangi ülkeyledir?",
+     "o": [
+      "Gürcistan",
+      "İran",
+      "Irak",
+      "Yunanistan",
+      "Suriye"
+     ],
+     "a": 4,
+     "e": "Türkiye'nin en uzun kara sınırı Suriye iledir.",
+     "l": 3
+    },
+    {
+     "q": "Tamamen Türkiye toprakları içinde kalan iç deniz hangisidir?",
+     "o": [
+      "Hazar Denizi",
+      "Ege Denizi",
+      "Marmara Denizi",
+      "Karadeniz",
+      "Akdeniz"
+     ],
+     "a": 2,
+     "e": "Marmara Denizi tamamen Türkiye sınırları içinde kalan bir iç denizdir.",
+     "l": 1
+    },
+    {
+     "q": "Türk Boğazlarından gemilerin geçiş rejimini düzenleyen sözleşme hangisidir?",
+     "o": [
+      "Montrö Boğazlar Sözleşmesi",
+      "Paris Antlaşması",
+      "Viyana Sözleşmesi",
+      "Lozan Barış Antlaşması",
+      "Cenevre Sözleşmesi"
+     ],
+     "a": 0,
+     "e": "Boğazlardan geçiş rejimi 1936 tarihli Montrö Boğazlar Sözleşmesi ile düzenlenir.",
+     "l": 2
+    },
+    {
+     "q": "Avrupa İnsan Hakları Sözleşmesi hangi uluslararası örgütün bünyesinde hazırlanmıştır?",
+     "o": [
+      "Birleşmiş Milletler",
+      "Avrupa Güvenlik ve İşbirliği Teşkilatı",
+      "NATO",
+      "Avrupa Konseyi",
+      "Avrupa Birliği"
+     ],
+     "a": 3,
+     "e": "AİHS, Avrupa Konseyi bünyesinde hazırlanmıştır; Avrupa Birliği ile karıştırılmamalıdır.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}
