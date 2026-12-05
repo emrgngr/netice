@@ -33,6 +33,20 @@ def main(want, build_no):
     for v in ios:
         summary(f'- iOS {v["attributes"]["versionString"]}: {v["attributes"].get("appStoreState")}')
     ed = next((v for v in ios if v['attributes'].get('appStoreState') in EDITABLE), None)
+    if ed is None and os.environ.get('GERI_CEK') == '1':
+        # Kullanıcının isteğiyle incelemedeki eski iOS sürümünü geri çek (yalnız iOS gönderimi).
+        subs = call('GET', f'/reviewSubmissions?filter[app]={aid}&filter[platform]=IOS'
+                           f'&filter[state]=WAITING_FOR_REVIEW,IN_REVIEW,READY_FOR_REVIEW&limit=5')['data']
+        for s in subs:
+            r = call('PATCH', f'/reviewSubmissions/{s["id"]}', {'data': {'type': 'reviewSubmissions', 'id': s['id'],
+                     'attributes': {'canceled': True}}}, fatal=False)
+            summary('- İncelemedeki iOS gönderimi geri çekildi.' if r is not None else '- iOS gönderimi geri çekilemedi.')
+        for _ in range(20):
+            ios = versions(aid, 'IOS')
+            ed = next((v for v in ios if v['attributes'].get('appStoreState') in EDITABLE), None)
+            if ed is not None:
+                break
+            time.sleep(15)
     if ed is None:
         if any(v['attributes'].get('appStoreState') in ('WAITING_FOR_REVIEW', 'IN_REVIEW') for v in ios):
             sys.exit('İncelemede bir iOS sürümü var; önce "İncelemeden kaldır" yapılmalı.')
