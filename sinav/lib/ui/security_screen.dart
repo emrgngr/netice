@@ -324,7 +324,8 @@ class _FitnessScreenState extends State<FitnessScreen> {
               const SizedBox(width: 8),
               Expanded(
                 child: OutlinedButton(
-                  style: OutlinedButton.styleFrom(foregroundColor: Colors.white, side: BorderSide(color: Colors.white.withValues(alpha: .5), width: 1.5)),
+                  style: OutlinedButton.styleFrom(
+                      foregroundColor: Colors.white, disabledForegroundColor: Colors.white.withValues(alpha: .45), side: BorderSide(color: Colors.white.withValues(alpha: .5), width: 1.5)),
                   onPressed: watch.isRunning ? _lap : (watch.elapsedMilliseconds > 0 ? _reset : null),
                   child: Text(watch.isRunning ? tr('Tur') : tr('Sıfırla')),
                 ),

@@ -11,6 +11,7 @@ import 'exam_picker.dart';
 import 'guide_screens.dart';
 import 'pro_screen.dart';
 import '../core/pro.dart';
+import '../core/updates.dart' show appVersion;
 import 'report.dart';
 import 'scope.dart';
 import 'share_card.dart';
@@ -284,7 +285,7 @@ class ProfileScreen extends StatelessWidget {
         // Gizli yönetici hareketi: logoya 4 sn içinde 5 dokunuş → Reklam yönetimi (PIN ile).
         const Center(child: SecretAdminTap(child: BrandLockup(height: 34))),
         const SizedBox(height: 8),
-        Text(tr('Sürüm 1.0.0 · Netice ailesinden'), textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
+        Text(tr('Sürüm {0} · Netice ailesinden', [appVersion]), textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
       ]),
     );
   }

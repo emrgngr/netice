@@ -314,15 +314,18 @@ class Progress extends ChangeNotifier {
     _changed();
   }
 
-  void toggleExam(String id) {
+  /// Sınavı ekler ya da çıkarır. Son kalan sınav çıkarılamaz (false döner);
+  /// arayüz kullanıcıya önce başka sınav seçmesini söyler.
+  bool toggleExam(String id) {
     if (exams.contains(id)) {
-      if (exams.length == 1) return;
+      if (exams.length == 1) return false;
       exams.remove(id);
       if (activeExam == id) activeExam = exams.first;
     } else {
       exams.add(id);
     }
     _changed();
+    return true;
   }
 
   void setExamDate(String id, DateTime d) {
