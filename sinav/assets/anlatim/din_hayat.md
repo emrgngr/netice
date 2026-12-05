@@ -34,6 +34,32 @@ Dinler, genel olarak şu unsurlar etrafında şekillenir:
 
 Bu dört unsur birbirinden bağımsız değildir. İnanç ibadeti, ibadet ahlakı, ahlak da sosyal ilişkileri besler. Örneğin namaz kılan kişinin "kötülüklerden uzak durması" beklenir; oruç tutan kişinin yoksulun hâlini anlaması hedeflenir.
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıda dinin temel unsurları (I–IV) ile İslam'dan örnekler (a–d) verilmiştir.
+
+I. İnanç (itikat)
+
+II. İbadet
+
+III. Ahlak
+
+IV. Muamelat
+
+a) Mirasın paylaştırılmasına ilişkin kurallar — b) Ahiret gününe iman — c) Ramazan ayında oruç tutmak — d) Kendisine bırakılan emanete sahip çıkmak
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-b, II-c, III-d, IV-a
+B) I-b, II-d, III-c, IV-a
+C) I-c, II-b, III-d, IV-a
+D) I-b, II-c, III-a, IV-d
+E) I-a, II-c, III-d, IV-b
+---
+Ahirete iman, kabul edilmesi istenen bir esas olduğu için **inanç** unsuruna (I-b); oruç, Allah'a bağlılığı gösteren bir **ibadet**e (II-c); emanete riayet, insanın çevresine karşı davranış ilkesi olarak **ahlak**a (III-d); miras kuralları ise insanlar arası ilişkileri düzenlediği için **muamelat**a (IV-a) aittir. B ve C ibadet ile ahlakı ya da inanç ile ibadeti karıştırır; D ahlak ile muamelatı yer değiştirir; E ise miras kurallarını inanç esası sayar. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Din tanımı sorularında üç anahtar kelimeyi arayın: kaynağın Allah, muhatabın akıl sahibi insan, yönelişin özgür irade olması. "Zorla", "akıl dışı" ya da "yalnızca bireysel" ifadeleri içeren şıklar tanıma aykırıdır.
+
 ## 2. Din ve İnsan: Fıtrat ve Anlam Arayışı
 
 ### Din, insanın fıtri bir ihtiyacıdır
@@ -62,6 +88,22 @@ Bilim, evrenin **nasıl** işlediğini açıklar; ancak varoluşun **niçin** so
 
 İbadetler insanın Allah ile bağını güçlendirir ve ona manevi bir disiplin kazandırır. Namaz günü belirli aralıklarla bölerek insana zamanı ve kendini hatırlatır; oruç sabrı ve iradeyi güçlendirir; zekât paylaşmayı öğretir. Ahlaki ilkeler de bu manevi bağın günlük davranışlara yansımasını sağlar.
 
+:::ornek Örnek 2 — Yorum/çıkarım
+Yıllarını yıldızların doğuşunu ve ölümünü incelemeye vermiş bir gökbilimci şöyle diyor: "Teleskobum bana evrenin nasıl genişlediğini, yıldızların hangi süreçlerden geçtiğini gösteriyor. Ancak gece gökyüzüne baktığımda 'Bütün bunlar neden var, benim bu evrendeki yerim ve sorumluluğum ne?' sorusunun cevabını hiçbir ölçüm aletinde bulamıyorum."
+
+Bu sözlerden çıkarılabilecek en kapsamlı yargı aşağıdakilerden hangisidir?
+
+A) Bilimsel bilgi ile dinî inanç her zaman birbiriyle çatışır.
+B) Bilimsel çalışmalar ilerledikçe insanın dine ihtiyacı ortadan kalkar.
+C) Din, evrenin fiziksel işleyişini bilimden daha ayrıntılı açıklar.
+D) Gökbilimciler mesleklerini dinî amaçlarla yaparlar.
+E) Din, varoluşun anlamına ve amacına dair, bilimin alanını aşan sorulara cevap arayan insanın ihtiyacını karşılar.
+---
+Gökbilimci, bilimin evrenin **nasıl** işlediğini açıkladığını, varoluşun **niçin**ine ve insanın sorumluluğuna ilişkin soruların ise ölçümle cevaplanamadığını söylüyor. Bu, dinin insanın anlam arayışına cevap veren **fıtri** bir ihtiyaç olduğu fikriyle örtüşür (E). Metinde bilim ile din arasında bir çatışmadan söz edilmez (A); bilimin ilerlemesinin dine ihtiyacı ortadan kaldırdığı değil, tam tersine bazı soruların bilimin alanı dışında kaldığı vurgulanır (B). Din fiziksel işleyişi açıklama iddiasında değildir (C); gökbilimcinin mesleğini hangi amaçla yaptığına dair bir bilgi yoktur (D). **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** "Dinin bireye kazandırdıkları" sorularında toplumsal işlevleri (yardımlaşma, sosyal kontrol, birlik) çeldirici olarak kullanılır. Kök "bireysel" diyorsa iç huzur, anlam, umut, öz denetim; "toplumsal" diyorsa ortak değer, dayanışma, aile gibi kazanımları seçin.
+
 ## 3. Din ve Toplum
 
 Din yalnızca bireysel bir inanç değildir; toplumsal hayatın da en güçlü belirleyicilerinden biridir. Dinin toplumsal işlevleri şöyle sıralanabilir:
@@ -86,7 +128,7 @@ Din, aileyi toplumun temeli olarak görür. Evliliği teşvik eder, anne-babaya 
 
 Din, bireylere iç denetim kazandırarak suç ve haksızlıkların önlenmesine katkı sağlar. Hukuk kuralları dış denetim sağlar; dinî ve ahlaki değerler ise insanın vicdanında bir iç denetim oluşturur.
 
-:::ornek Örnek 1 — Dinin işlevleri
+:::ornek Örnek 3 — Dinin işlevleri
 Bayram sabahı topluca bayram namazı kılınması, ardından akraba ve komşuların ziyaret edilmesi, büyüklerin ellerinin öpülmesi ve küslerin barışması dinin hangi işlevini **öne çıkarır**?
 
 A) Hayata anlam kazandırma
@@ -97,6 +139,8 @@ E) Bireysel öz denetimi sağlama
 ---
 Anlatılan uygulamaların ortak özelliği insanları bir araya getirmesi, akrabalık ve komşuluk bağlarını güçlendirmesidir. Bu da dinin **toplumsal** işlevlerinden birlik ve beraberliği güçlendirme ile ilgilidir. A ve E dinin daha çok bireysel işlevleridir. C ve D ise metinde anlatılan durumla doğrudan ilgili değildir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Toplumsal işlev sorularında verilen davranışın doğrudan hangi işlevi örneklediğine bakın: bayram ziyaretleri birlik–beraberlik, zekât ve fitre yardımlaşma, helal–haram bilinciyle kişinin kendini frenlemesi sosyal kontrol, nikâh ve aile hakları aile kurumunu güçlendirme işlevidir.
 
 ## 4. Dinin Temel Gayesi
 
@@ -111,6 +155,20 @@ Bu amaca ulaşmak için din, insan hayatının temel alanlarını koruma altına
 5. **Malın korunması**
 
 Bu beş değer, insanın onurlu bir hayat sürmesi için vazgeçilmezdir. Biri zarar gördüğünde diğerleri de etkilenir: Aklı zarar gören kişi malını ve canını koruyamaz; canı güvende olmayan kişi inancını özgürce yaşayamaz.
+
+:::ornek Örnek 4 — Olumsuz kök
+İslam âlimlerinin dinin hükümlerini inceleyerek ortaya koyduğu ve "zarûriyyât" olarak adlandırılan temel değerler arasında aşağıdakilerden hangisi **yer almaz**?
+
+A) Makam ve mevkinin korunması
+B) Aklın korunması
+C) Neslin korunması
+D) Canın korunması
+E) Dinin (inanç özgürlüğünün) korunması
+---
+Gazzâlî ve Şâtıbî gibi âlimlerin ortaya koyduğu beş temel değer **din, can, akıl, nesil ve mal**dır. B, C, D ve E bu listede yer alır. Makam ve mevki ise insanın onurlu yaşaması için vazgeçilmez kabul edilen zorunlu değerler arasında sayılmaz; aksine İslam ahlakı makam hırsını yerer (A). Sınavlarda "mal" ile "makam" ya da "nesil" ile "soy üstünlüğü" gibi kavramların karıştırılmasına dikkat edilmelidir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Dinin temel gayesi sorularında "yalnızca ahiret" ya da "yalnızca dünya" vurgusu taşıyan şıklar yanlıştır; doğru cevap dünya ve ahiret mutluluğunun dengesini içerir. Beş temel değeri "Din–Can–Akıl–Nesil–Mal" sırasıyla ezberleyin.
 
 ## 5. Korunması İstenen Beş Temel Değer
 
@@ -173,7 +231,7 @@ Mal, insanın hayatını sürdürmesi için gerekli bir imkândır. İslam, **he
 Bazı yasaklar birden fazla değeri korur; soruda "**doğrudan**" ya da "**öncelikle**" kelimesine dikkat edin. Örneğin uyuşturucu yasağı **hem aklı hem canı** korur; ancak "içki ve uyuşturucu yasağı hangi değeri korur?" sorusunun ders kitaplarındaki temel cevabı **akıl**dır. Benzer şekilde israf yasağı **mal**, intihar yasağı **can**, zina yasağı **nesil**, "Dinde zorlama yoktur" ilkesi **din** ile eşleştirilir. "Faiz ve rüşvet yasağı – neslin korunması" gibi eşleştirmeler yanlıştır; bunlar malın korunmasıyla ilgilidir.
 :::
 
-:::ornek Örnek 2 — Eşleştirme
+:::ornek Örnek 5 — Eşleştirme
 Dinin korunmasını istediği temel değerlerle ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) İntiharın yasaklanması — Canın korunması
@@ -185,7 +243,7 @@ E) Evliliğin teşvik edilmesi — Neslin korunması
 Rüşvet, başkasının hakkını haksız yollarla almak anlamına geldiği için **malın** korunmasıyla ilgilidir; nesil ile ilgisi yoktur. Diğer eşleştirmelerin hepsi doğrudur: İntihar yasağı canı, içki yasağı aklı, inançta zorlamanın reddi dini, evliliğin teşviki nesli korur. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 3 — Günlük hayata uygulama
+:::ornek Örnek 6 — Günlük hayata uygulama
 I. Motosiklet kullanırken kask takmak
 II. Düzenli spor yapıp sağlıklı beslenmek
 III. Fabrikada çalışırken koruyucu ekipman kullanmak
@@ -201,6 +259,8 @@ E) I, II ve III
 Üç davranış da insanın hayatını ve sağlığını korumaya yöneliktir. Kask ve koruyucu ekipman kazalara karşı tedbir, sağlıklı beslenme ve spor ise hastalıklara karşı korunmadır. Canın korunması yalnızca öldürme yasağını değil, sağlığı korumayı ve tehlikelere karşı tedbir almayı da kapsar. **Doğru cevap: E.**
 :::
 
+**Sınav ipucu:** Bir yasak ya da emir verildiğinde hangi değeri koruduğunu sorun: alkol ve uyuşturucu yasağı aklı, adam öldürme ve intihar yasağı canı, zina yasağı ve aile kurumu nesli, hırsızlık–faiz–israf yasağı malı, dinde zorlama olmaması ilkesi dini korur. Bir hüküm birden fazla değeri koruyabilir; soru kökündeki "doğrudan" kelimesine dikkat edin.
+
 ## 6. Din, Kültür ve Sanat
 
 ### Din ve kültür ilişkisi
@@ -208,6 +268,26 @@ E) I, II ve III
 **Kültür**, bir toplumun tarih içinde oluşturduğu maddi ve manevi değerlerin bütünüdür: dil, gelenek, görenek, sanat, mimari, giyim, yemek, inançlar. Din, kültürün en güçlü şekillendiricilerinden biridir. Bir toplumun selamlaşma biçimi, bayramları, doğum ve ölümle ilgili gelenekleri, yemek alışkanlıkları ve günlük dilindeki pek çok ifade ("inşallah", "maşallah", "Allah kabul etsin", "hayırlı olsun") dinî inançlardan beslenir.
 
 Bu etkileşim iki yönlüdür: Din kültürü şekillendirir; kültür de dinin yaşanma biçimine renk katar. Bu nedenle aynı dine mensup farklı toplumlarda bazı geleneklerin farklılık göstermesi doğaldır. Ancak burada önemli bir ayrım vardır: **Dinin özü ile yöresel gelenekler aynı şey değildir.** Dinin temel kaynaklarına (Kur'an ve sünnet) dayanmayan, hatta onlarla çelişen bazı uygulamalar zamanla dinmiş gibi algılanabilir. Bunlara **hurafe** ya da **batıl inanç** denir (ör. bir ağaca çaput bağlayarak dilek dilemek, nazar için kurşun döktürmek). Din eğitiminin önemli amaçlarından biri, dinin özünü bu tür hurafelerden ayırt edebilmektir.
+
+:::ornek Örnek 7 — Öncüllü
+Toplumda dinî bir uygulama gibi algılanan aşağıdaki davranışlardan;
+
+I. Bayram sabahı büyüklerin ziyaret edilip ellerinin öpülmesi
+
+II. Bir ağaca çaput bağlayarak dilek dilemek
+
+III. Nazardan korunmak için kurşun döktürmek
+
+hangileri dinin temel kaynaklarına dayanmayan **hurafe** örneğidir?
+
+A) Yalnız I
+B) Yalnız II
+C) II ve III
+D) I ve III
+E) I, II ve III
+---
+Ağaca çaput bağlamak ve kurşun döktürmek, Kur'an ve sünnette dayanağı olmayan, hatta tevhit inancıyla çelişen uygulamalardır; bu nedenle **hurafe** sayılır (II ve III). Bayramlarda büyükleri ziyaret etmek ise akrabalık bağlarını güçlendirmeyi ve büyüklere saygıyı teşvik eden dinî öğütlerle uyumlu, kültürün dinden beslenen güzel bir geleneğidir (I hurafe değildir). Bu nedenle I'i içeren A, D ve E elenir; B ise III'ü dışarıda bırakır. **Doğru cevap: C.**
+:::
 
 ### Din ve sanat ilişkisi
 
@@ -229,7 +309,7 @@ Bu tabloda dikkat edilmesi gereken bazı noktalar:
 - **Hat ve tezhip** çoğu zaman birlikte kullanılır: Hattat yazıyı yazar, müzehhip (tezhip ustası) onu süsler.
 - Mimar Sinan'ın eserleri hakkında sıkça aktarılan bir değerlendirmeye göre Şehzade Camii çıraklık, Süleymaniye kalfalık, Selimiye ise ustalık eseridir.
 
-:::ornek Örnek 4 — Din ve sanat
+:::ornek Örnek 8 — Din ve sanat
 Aşağıdakilerden hangisi dinin **mimari** alandaki etkisine örnek **gösterilemez**?
 
 A) Selimiye Camii
@@ -240,6 +320,8 @@ E) Edirne'deki bir medrese
 ---
 A, B, C ve E seçeneklerindeki yapılar dinî ihtiyaçlar doğrultusunda inşa edilmiş mimari eserlerdir. Kutadgu Bilig ise Yusuf Has Hâcib'in Karahanlılar döneminde yazdığı, devlet yönetimi ve ahlakla ilgili bir **edebî eserdir;** mimari yapı değildir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Sanat sorularında eser–sanatçı–sanat dalı üçlüsü sorulur: Selimiye–Mimar Sinan–mimari, Mevlid (Vesîletü'n-Necât)–Süleyman Çelebi–edebiyat, ilahiler–Yunus Emre. Hat yazının kendisi, tezhip yazının süslenmesidir; ebruda boyalar su yüzeyinden kâğıda aktarılır.
 
 ## 7. Asr Suresi ve Anlamı
 
@@ -266,7 +348,7 @@ Sure kısa olmasına karşın İslam'ın temel öğretilerini özetler. Bazı â
 
 Surenin bütününden çıkan sonuç şudur: Ziyandan kurtulmak için dört şart birlikte gereklidir. Bu şartların ikisi (**iman** ve **salih amel**) bireysel, ikisi (**hakkı** ve **sabrı tavsiye**) toplumsaldır. Böylece sure, bireysel dindarlıkla toplumsal sorumluluğun dengesini kurar. Surede mal biriktirmek, şöhret ya da makam sahibi olmak gibi ölçütler kurtuluş sebebi olarak sayılmaz.
 
-:::ornek Örnek 5 — Sure yorumu
+:::ornek Örnek 9 — Sure yorumu
 Asr suresine göre aşağıdakilerden hangisi insanı ziyandan kurtaran özelliklerden biri **değildir**?
 
 A) İman etmek
@@ -278,7 +360,7 @@ E) Birbirine sabrı tavsiye etmek
 Asr suresinde ziyandan kurtulanlar iman eden, salih amel işleyen, birbirine hakkı ve sabrı tavsiye eden kimseler olarak tanımlanmıştır. Mal biriktirmek bu özellikler arasında yer almaz; hatta sure, insanın gerçek sermayesinin zaman ve onu değerlendirme biçimi olduğunu vurgular. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Ayet yorumlama
+:::ornek Örnek 10 — Ayet yorumlama
 Asr suresinde geçen "birbirlerine hakkı tavsiye etmek" ifadesi aşağıdakilerden hangisine **işaret eder**?
 
 A) Yalnızca kendi ibadetleriyle ilgilenmenin yeterli olduğuna
@@ -293,6 +375,8 @@ E) Zamanın önemsiz olduğuna
 :::dikkat Karıştırılan sureler
 Asr ve Mâûn sureleri sık karıştırılır. **Asr** (3 ayet) zamanın değerini ve kurtuluşun dört şartını (iman, salih amel, hakkı ve sabrı tavsiye) anlatır. **Mâûn** (7 ayet) yetimi itip kakanları, yoksulu doyurmaya teşvik etmeyenleri ve gösteriş için namaz kılanları kınar. Soruda "zaman", "ziyan", "sabır" kelimeleri varsa Asr; "yetim", "yoksul", "küçük yardım", "gösteriş" kelimeleri varsa Mâûn suresidir.
 :::
+
+**Sınav ipucu:** Asr suresi sorularında kurtuluşa erenlerin dört niteliği (iman etmek, salih amel işlemek, birbirine hakkı tavsiye etmek, birbirine sabrı tavsiye etmek) ve zamanın değeri vurgusu sorulur. "Zaman" temalı bir paragraf görürseniz Asr suresini düşünün.
 
 ## 8. Özet Tablo
 
@@ -315,6 +399,8 @@ Asr ve Mâûn sureleri sık karıştırılır. **Asr** (3 ayet) zamanın değeri
 Beş temel değeri "**D-C-A-N-M**" sırasıyla hatırlayın: **D**in, **C**an, **A**kıl, **N**esil, **M**al. Her biri için bir yasak eşleyin: zorlama (din), intihar (can), içki (akıl), zina (nesil), hırsızlık (mal). Asr suresinde kurtuluşun dört şartı vardır: ikisi bireysel (iman, salih amel), ikisi toplumsal (hakkı tavsiye, sabrı tavsiye).
 :::
 
+**Sınav ipucu:** Özet tablodaki kavramları kısa bir örnek cümleyle eşleştirerek tekrar edin; sınav soruları çoğunlukla tanımı değil, tanıma uyan bir günlük hayat durumunu verir.
+
 ## 9. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -331,6 +417,8 @@ Beş temel değeri "**D-C-A-N-M**" sırasıyla hatırlayın: **D**in, **C**an, *
 - Beş temel değerin her biri için bir "koruyan" ve bir "yasaklanan" davranış listesi hazırlayın.
 - Günlük hayattan (trafik, sağlık, okul, internet kullanımı) örnekleri bu değerlerle eşleştirerek pratik yapın.
 - Asr suresinin mealini ezberleyin; dört şartı kendi cümlelerinizle açıklayabilecek düzeye gelin.
+
+**Sınav ipucu:** Ayet ya da hadis içeren paragraf sorularında metne dışarıdan bilgi eklemeyin; doğru cevap, metindeki anahtar kavramın (ör. sorumluluk, denge, paylaşma) en genel ifadesidir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı'nın 8. sınıf "Din ve Hayat" ünitesi kazanımları ile ortaöğretim programının din-birey-toplum ilişkisine dair konuları esas alınarak özgün olarak hazırlanmıştır. Ayet mealleri Diyanet İşleri Başkanlığı meali üslubunda kısaltılarak verilmiştir. "Beş temel değer" sınıflaması İslam hukuk usulündeki makâsıd (dinin amaçları) anlayışına dayanır; bazı âlimler bu listeye farklı değerler de eklemiştir.

@@ -19,6 +19,8 @@ Türk edebiyatı tarihi, genellikle Türklerin kabul ettiği din ve uygarlık ç
 
 Bu konu, birinci dönemin tamamını, İslamiyet'in kabulünden sonraki **geçiş dönemi**ni ve İslami dönemin iki büyük kolundan biri olan **halk edebiyatı**nı kapsar. Divan edebiyatı ayrı bir konuda ele alınır. Ancak şunu baştan bilmek gerekir: Halk edebiyatı ve divan edebiyatı aynı yüzyıllarda, yan yana yaşamış iki ayrı gelenektir; biri halkın, öteki saray ve medrese çevresinin sesidir.
 
+**Sınav ipucu:** Dönem sorularında İslamiyet öncesi (sözlü ve yazılı), geçiş dönemi ve İslami dönem (divan, halk) sırasını ve her dönemin ölçü–dil–nazım birimi tercihini birlikte düşünün. Hece ölçüsü ve dörtlük İslamiyet öncesinden halk edebiyatına uzanan ortak çizgidir.
+
 ## 2. İslamiyet Öncesi Türk Edebiyatı: Sözlü Dönem
 
 ### Sözlü edebiyatın ortamı
@@ -59,9 +61,33 @@ Bugünkü Türkçeyle anlamı kabaca şöyledir: "Alp Er Tunga öldü mü, köt�
 
 **Destan:** Toplumu derinden etkileyen olayları (göç, savaş, kıtlık, yeni yurt bulma, bağımsızlık) olağanüstü kahramanlar etrafında anlatan uzun, manzum anlatılardır. Destanlar ayrıntılı olarak bir sonraki bölümde ele alınacaktır.
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıda İslamiyet öncesi sözlü edebiyatın türleri (I–III) ile halk edebiyatındaki karşılıkları (a–c) verilmiştir.
+
+I. Koşuk
+
+II. Sagu
+
+III. Sav
+
+a) Atasözü — b) Koşma — c) Ağıt
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-b, II-c, III-a
+B) I-c, II-b, III-a
+C) I-a, II-c, III-b
+D) I-b, II-a, III-c
+E) I-c, II-a, III-b
+---
+**Koşuk**, sığır ve şölenlerde söylenen doğa, aşk ve yiğitlik konulu lirik şiirdir; halk edebiyatındaki karşılığı **koşma**dır (I-b). **Sagu**, yuğ törenlerinde ölen kişinin ardından söylenir; halk edebiyatında **ağıt**, divan edebiyatında mersiye ile karşılanır (II-c). **Sav** ise öğüt veren özlü sözdür; bugünkü **atasözü**nün karşılığıdır (III-a). B ve E koşuk ile saguyu karıştırır; C ve D ise sav ile koşuk ya da ağıt arasında yanlış ilişki kurar. **Doğru cevap: A.**
+:::
+
 :::bilgi Biliyor muydunuz?
 Koşuk, sagu ve sav örneklerinin büyük bölümünü bugün okuyabilmemizi, XI. yüzyılda yazılan **Divanü Lügati't-Türk**'e borçluyuz. Kaşgarlı Mahmut, Türkçe sözcüklerin anlamlarını açıklarken bunların cümle ve şiir içindeki kullanımını göstermek için halk arasında yaşayan şiir ve atasözü örneklerini kitabına almıştır. Böylece sözlü dönemin unutulmaya yüz tutmuş ürünleri yazıya geçmiştir.
 :::
+
+**Sınav ipucu:** Sözlü dönem sorularında tören–tür ilişkisi belirleyicidir: sığır (av) ve şölen → koşuk; yuğ (yas) → sagu. Bu dönemin sanatçı tipi kam, ozan, baksı ve şamandır; ürünler anonimdir, hece ölçüsü ve dörtlük kullanılır.
 
 ## 3. Türk Destanları
 
@@ -103,6 +129,20 @@ Bu açıdan destanlar ikiye ayrılır:
 **Ergenekon** ile **Bozkurt** destanlarının ikisi de **Göktürklere** aittir; **Türeyiş** ve **Göç** destanları ise **Uygurlara**. "Türeyiş" adı Bozkurt destanının konusuna benzediği için Göktürklere mal edilir; bu bir tuzaktır. **Oğuz Kağan** Hunlara, **Alp Er Tunga** ve **Şu** Sakalara, **Manas** Kırgızlara aittir. Tabloyu "topluluk adı + destan" ikilileri olarak ezberleyin.
 :::
 
+:::ornek Örnek 2 — Olumsuz kök
+Aşağıdaki destan–topluluk eşleştirmelerinden hangisi **yanlıştır**?
+
+A) Alp Er Tunga — Sakalar
+B) Türeyiş — Göktürkler
+C) Oğuz Kağan — Hunlar
+D) Manas — Kırgızlar
+E) Ergenekon — Göktürkler
+---
+**Türeyiş** destanı, Uygurların kurttan türeyişini anlatır ve **Uygurlara** aittir (B). Konusu Göktürklere ait Bozkurt destanına benzediği için sık karıştırılır. Alp Er Tunga Sakalara (A), Oğuz Kağan Hunlara (C), Manas Kırgızlara (D), Ergenekon ise Göktürklere (E) aittir; bu eşleştirmeler doğrudur. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Destan–topluluk sorularında iki çifti mutlaka ayırın: Bozkurt ve Ergenekon Göktürklere, Türeyiş ve Göç Uygurlara aittir. İslamiyet sonrası destanlarda Satuk Buğra Han Karahanlıları, Battal Gazi ve Danişmend Gazi Anadolu'nun fethini, Köroğlu ise kahramanlık geleneğini temsil eder.
+
 ## 4. Yazılı Dönem: Yazıtlar ve Uygur Metinleri
 
 ### Göktürk (Orhun) Yazıtları
@@ -124,6 +164,26 @@ Yazıtların edebî ve tarihî önemi şöyle sıralanabilir:
 
 Bilge Kağan'ın milletine, "üstte gök çökmedikçe, altta yer delinmedikçe Türk milletinin ilini ve töresini kimsenin bozamayacağını" anlatan sözleri, yazıtların coşkulu ve öğütleyici dilinin bilinen örneğidir. Yazıtlar **1893**'te Danimarkalı dil bilimci **Vilhelm Thomsen** tarafından çözülmüştür.
 
+:::ornek Örnek 3 — Öncüllü
+Göktürk (Orhun) Yazıtları ile ilgili olarak;
+
+I. Türk adının geçtiği ve bilinen ilk büyük Türkçe metinlerdir.
+
+II. Arap alfabesiyle yazılmıştır.
+
+III. Hükümdarın milletine seslendiği hitabet (söylev) üslubuyla kaleme alınmıştır.
+
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+---
+Orhun Yazıtları, Türk adının geçtiği bilinen ilk büyük Türkçe metinlerdir (I doğru). Bilge Kağan ve Kül Tigin yazıtlarında hükümdar milletine seslenir, öğüt verir ve geçmişin hatalarını hatırlatır; bu yüzden yazıtlar Türk söylev türünün ilk örnekleri sayılır (III doğru). Ancak yazıtlar Arap alfabesiyle değil, **Göktürk alfabesiyle** yazılmıştır (II yanlış). Arap alfabesine geçiş, İslamiyet'in kabulünden sonraki geçiş döneminde gerçekleşmiştir. **Doğru cevap: D.**
+:::
+
 ### Yenisey Yazıtları
 
 Yenisey ırmağı çevresinde bulunan, Kırgızlarla ilişkilendirilen mezar taşı yazıtlarıdır. Orhun Yazıtları kadar uzun ve edebî değildir; çoğunlukla ölen kişinin ağzından kısa ifadeler içerir.
@@ -138,6 +198,8 @@ Uygurlar yerleşik hayata geçen ve **Uygur alfabesi**ni kullanan bir topluluk o
 - **Irk Bitig:** Göktürk alfabesiyle yazılmış bir fal kitabı.
 
 Uygur döneminde Budist ve Maniheist ilahiler, şiirler ve çeviri metinlerle birlikte **dinî terimler** Türkçeye girmeye başlamış, dil ilk kez yoğun biçimde yabancı bir kültürle etkileşmiştir.
+
+**Sınav ipucu:** Yazıt sorularında üç yazıtın adı ve yazarı (Tonyukuk'u kendisi, Kül Tigin ve Bilge Kağan'ı Yolluğ Tigin), çözümleyen bilgin (Vilhelm Thomsen, 1893) ve türsel nitelikleri (ilk söylev, ilk tarih, siyasetname) sorulur. Uygur metinlerinde Maniheizm ve Budizm etkisini, Sekiz Yükmek gibi dinî metinleri hatırlayın.
 
 ## 5. Geçiş Dönemi (Karahanlı ve Sonrası)
 
@@ -202,7 +264,7 @@ Bir giriş ve on iki hikâyeden oluşur. Oğuz Türklerinin konar-göçer yaşay
 Geçiş dönemi eserlerinde **ölçü** en çok sorulan ayrıntıdır. **Kutadgu Bilig** ve **Atabetü'l-Hakayık** aruzla yazılmıştır; **Divan-ı Hikmet** ise hece ölçüsü ve dörtlüklerle. **Dede Korkut Hikâyeleri** bütünüyle manzum değildir; ağırlıklı olarak nesirdir ve aruzla yazılmamıştır. **Divanü Lügati't-Türk** ise bir sözlüktür, edebî eser değil; ama içindeki şiir örnekleri nedeniyle edebiyat tarihinin temel kaynaklarındandır.
 :::
 
-:::ornek Örnek 1 — Eser–özellik eşleştirmesi
+:::ornek Örnek 4 — Eser–özellik eşleştirmesi
 Aşağıdaki eser–özellik eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Kutadgu Bilig — Aruzla, mesnevi biçiminde yazılmış siyasetname
@@ -213,6 +275,8 @@ E) Dede Korkut Hikâyeleri — Baştan sona aruzla yazılmış manzum eser
 ---
 Dede Korkut Hikâyeleri ağırlıklı olarak **düzyazıdır**; arada soylama adı verilen ritmik bölümler bulunur. Aruzla yazılmış manzum bir eser değildir. Diğer eşleştirmeler doğrudur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Geçiş dönemi eserlerini "ilk" nitelikleriyle eşleştirin: Kutadgu Bilig İslami dönemin bilinen ilk büyük Türkçe eseri, aruzlu bir mesnevi ve siyasetname; Divanü Lügati't-Türk ilk Türkçe sözlük ve ansiklopedik eser; Divan-ı Hikmet tasavvufi hikmetler; Atabetü'l-Hakayık ahlaki öğütler. Eserlerin ölçüsü ve yazıldığı dil de ayrı bir soru tipidir.
 
 ## 6. Halk Edebiyatı: Genel Özellikler ve Üç Kol
 
@@ -232,6 +296,8 @@ Halk edebiyatı üç kola ayrılır:
 | Anonim halk edebiyatı | Söyleyeni bilinmez | Halkın ortak malı; mani, türkü, ninni, ağıt, masal, fıkra |
 | Âşık (saz şairi) edebiyatı | Âşıklar | Saz eşliği, mahlas; koşma, semai, varsağı, destan |
 | Tekke (dinî-tasavvufi) edebiyatı | Tarikat şairleri | Tasavvufu halka anlatma; ilahi, nefes, nutuk, devriye, şathiye |
+
+**Sınav ipucu:** Halk edebiyatının üç kolunu yaratıcıya ve ortama göre ayırın: sanatçısı bilinmeyen ürünler anonim; saz eşliğinde, kahvehane ve meydanlarda söyleyen sanatçılar âşık; tekke çevresinde dinî–tasavvufi şiir söyleyenler tekke edebiyatı.
 
 ## 7. Anonim Halk Edebiyatı
 
@@ -268,9 +334,25 @@ Türküler ezgilerine göre **uzun hava** (bozlak, hoyrat) ve **kırık hava** (
 - **Fıkra:** Kısa, düşündürürken güldüren, bir nükteye dayalı anlatılar. **Nasreddin Hoca** fıkraları en bilinen örneklerdir; Bektaşi, İncili Çavuş, Bekri Mustafa ve Temel fıkraları da yaygındır.
 - **Atasözü ve deyim:** Atasözleri yargı bildirir ve öğüt verir; deyimler ise kalıplaşmış anlatımlardır ve genellikle yargı bildirmez.
 
+:::ornek Örnek 5 — Vaka/senaryo
+Bir derleme çalışmasında köyün yaşlıları şunu anlatıyor: "Köyün yukarısındaki o iki kaya, eskiden birbirini seven ama kavuşamayan bir kızla bir delikanlıdır. Kızın babası onları ayırınca kız, Allah'a yalvarıp ikisinin taş olmasını dilemiş; o günden beri o kayalar orada durur." Anlatıcılar bu olayın gerçekten yaşandığına inanmaktadır.
+
+Bu anlatı, anonim halk edebiyatının hangi türüne örnektir?
+
+A) Efsane
+B) Masal
+C) Fıkra
+D) Halk hikâyesi
+E) Tekerleme
+---
+Anlatı, belirli bir yerdeki iki kayanın oluşumunu olağanüstü bir nedene bağlıyor ve anlatıcılar bunun gerçek olduğuna inanıyor; bu iki özellik **efsane**yi belirler (A). Masalda yer ve zaman belirsizdir, kalıplaşmış tekerlemelerle başlar ve gerçekliğine inanılmaz (B). Fıkra kısa ve nükteye dayalıdır (C). Halk hikâyesi nazım–nesir karışık, uzun bir aşk ya da kahramanlık anlatısıdır (D). Tekerleme ise ahenge dayalı söz dizisidir (E). **Doğru cevap: A.**
+:::
+
 ### Halk tiyatrosu
 
 Anonim edebiyatın bir kolu olan halk tiyatrosu, **Karagöz (gölge oyunu)**, **ortaoyunu**, **meddah** ve **köy seyirlik oyunları**ndan oluşur. Karagöz oyunu mukaddime (giriş), muhavere (söyleşme), fasıl (asıl oyun) ve bitiş bölümlerinden oluşur.
+
+**Sınav ipucu:** Anonim nazım türlerinde mani (7'li hece, aaxa, asıl duygu son dizelerde) ve türkü (bent + kavuştak) en sık sorulanlardır. Nesir türlerinde masal ile efsaneyi "inanılırlık" ve "yer–zamanın belirliliği" ölçütleriyle, atasözü ile deyimi "yargı bildirme" ölçütüyle ayırın.
 
 ## 8. Âşık Edebiyatı
 
@@ -320,7 +402,7 @@ Anonim edebiyatın bir kolu olan halk tiyatrosu, **Karagöz (gölge oyunu)**, **
 
 Dadaloğlu'nun ünlü "Ferman padişahın, dağlar bizimdir" dizesi, konar-göçer Türkmenlerin devletin iskân politikasına karşı direnişini simgeler ve koçaklamanın meydan okuyan sesine güzel bir örnektir.
 
-:::ornek Örnek 2 — Âşık edebiyatı kavramları
+:::ornek Örnek 6 — Âşık edebiyatı kavramları
 Aşağıdakilerden hangisi âşık edebiyatı geleneğiyle **ilgili değildir**?
 
 A) Leb değmez
@@ -332,7 +414,7 @@ E) Vasıta beyti
 Leb değmez (dudak seslerini kullanmadan söyleme), atışma (karşılıklı doğaçlama), mahlas (son dörtlükte takma ad) ve badeli âşık kavramları âşıklık geleneğine aittir. **Vasıta beyti** ise divan şiirinde terkibibent ve terciibentteki bentleri birbirine bağlayan beyittir. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 3 — Koşma türü
+:::ornek Örnek 7 — Koşma türü
 "Yiğit olan meydanda belli olur
 Kırk atlıya bir başıma yeterim
 Kılıç kuşanmışım, kalkan elimde
@@ -348,6 +430,8 @@ E) Nefes
 ---
 Dörtlükte yiğitlik, meydan okuma ve savaş konusu işlenmektedir; bu, koşmanın **koçaklama** türünün özelliğidir. Güzelleme sevgili ve doğayı (A), taşlama yergiyi (C), ağıt ölümü (D) işler; nefes ise tekke edebiyatına ait bir türdür (E). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Âşık edebiyatında koşma, semai, varsağı, destan biçimlerini ölçü ve konuya göre ayırın: koşma 11'li hece ve lirik; semai 8'li hece ve özel ezgi; varsağı 8'li hece, "bre, behey" gibi ünlemler ve meydan okuyan söyleyiş; destan ise bir olayı anlatan uzun şiirdir. Mahlasın son dörtlükte kullanılması âşık şiirinin ayırt edici özelliğidir.
 
 ## 9. Tekke (Dinî-Tasavvufi) Edebiyatı
 
@@ -391,7 +475,7 @@ Yunus Emre'nin "Gelin tanış olalım / İşin kolay kılalım / Sevelim sevilel
 Tekke türlerinde **devriye** ile **şathiye**, **nefes** ile **nutuk** karıştırılır. Devriyede anahtar sözcük **"devir"**dir: varlığın Allah'tan gelip O'na dönmesi. Şathiyede anahtar **"şaka gibi görünen"** söyleyiştir. **Nefes** Alevi-Bektaşi şiiridir; **nutuk** ise tarikata yeni girenlere **öğüt ve kural** öğretir. Ayrıca Yunus Emre'yi âşık edebiyatı temsilcisi sanmayın; o **tekke** şairidir.
 :::
 
-:::ornek Örnek 4 — Halk edebiyatı kolları
+:::ornek Örnek 8 — Halk edebiyatı kolları
 Aşağıdaki sanatçı–kol eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Karacaoğlan — Âşık edebiyatı
@@ -402,6 +486,8 @@ E) Kaygusuz Abdal — Âşık edebiyatı
 ---
 Kaygusuz Abdal, **şathiyeleriyle** tanınan bir **tekke** şairidir. Karacaoğlan ve Dadaloğlu âşık edebiyatının, Yunus Emre ve Pir Sultan Abdal tekke edebiyatının temsilcileridir. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Tekke nazım türlerini konuya göre eşleştirin: ilahi Allah sevgisi, nefes Bektaşi şiiri, nutuk tarikat adaylarına öğüt, devriye varlığın Allah'tan gelip yine O'na dönüşü, şathiye ise dışı alaycı görünen ama derin anlam taşıyan söyleyiştir. Yunus Emre bu koluna en çok soru düşen şairdir.
 
 ## 10. Karşılaştırmalı Tablo: Dönemler Arası Tür Karşılıkları
 
@@ -416,6 +502,8 @@ Sınavda en çok kazandıran bilgi, aynı işlevi gören türlerin farklı döne
 | Özlü söz | Sav | Atasözü | (İrsalimesel sanatıyla dizelerde) |
 | Şair | Ozan, kam, baksı | Âşık | Divan şairi |
 | Çalgı | Kopuz | Saz (bağlama) | (Şiir bestelenirse ney, ud, tanbur vb.) |
+
+**Sınav ipucu:** Dönemler arası karşılık sorularında tabloyu satır satır okuyun: koşuk–koşma–gazel, sagu–ağıt–mersiye, sav–atasözü, şölen–âşık meclisi. Bir satırdaki öğeyi başka bir satırdan seçen şık her zaman çeldiricidir.
 
 ## 11. Özet Tablo
 
@@ -438,6 +526,8 @@ Sınavda en çok kazandıran bilgi, aynı işlevi gören türlerin farklı döne
 **Ölçü haritası:** Kutadgu Bilig ve Atabetü'l-Hakayık → **aruz** • Divan-ı Hikmet → **hece** • **Mani 7, semai 8, varsağı 8, koşma 11.** • **"Bre, hey, behey"** gördüğünüz anda varsağıyı düşünün. • **Sagu = ağıt = mersiye** üçlüsünü tek kartta öğrenin.
 :::
 
+**Sınav ipucu:** Özet tabloyu "eser – yazar – dönem – özellik" dörtlüsüyle tekrar edin; geçiş dönemi eserleri ile destan–topluluk eşleştirmeleri bu konunun en verimli soru kaynaklarıdır.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -448,7 +538,7 @@ Sınavda en çok kazandıran bilgi, aynı işlevi gören türlerin farklı döne
 4. **Karşılaştırma:** "Sagunun halk edebiyatındaki karşılığı nedir?" gibi dönemler arası eşleştirmeler.
 5. **Öncüllü yargı:** Âşık edebiyatı ya da Dede Korkut hakkında doğru-yanlış yargılar.
 
-:::ornek Örnek 5 — Metinden tür tanıma
+:::ornek Örnek 9 — Metinden tür tanıma
 "Behey ağalar, beyler hey
 Bre yiğitler, sözüm dinle
 Dağlar bizim, ovam bizim
@@ -465,7 +555,7 @@ E) Tuyuğ
 "Hey, bre, behey" gibi seslenmeler ve meydan okuyan, yiğitçe söyleyiş **varsağı**nın en belirgin özellikleridir. Mani tek dörtlüklü, 7'li hece ölçülü ve aaxa kafiyelidir (A); semai bu seslenmeleri taşımaz (B); ilahi dinî-tasavvufi bir türdür (D); tuyuğ ise aruzla yazılan bir divan şiiri biçimidir (E). Semai de 8'li olduğu için ayırt edici ipucu ölçü değil, söyleyiştir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Öncüllü soru
+:::ornek Örnek 10 — Öncüllü soru
 İslamiyet öncesi sözlü Türk edebiyatıyla ilgili aşağıdaki yargılardan hangileri doğrudur?
 
 I. Ürünler sığır, şölen ve yuğ gibi törenlerde kopuz eşliğinde söylenmiştir.
@@ -486,6 +576,8 @@ I doğrudur: Sözlü dönem ürünleri törenlerde ozan, kam, baksı gibi sanat�
 - Geçiş dönemi eserlerini **yazar – ölçü – biçim – amaç** sütunlarıyla bir tabloya yazın ve her gün bir kez kapatıp doldurun.
 - Destanları topluluk adıyla eşleştiren küçük kartlar hazırlayın; Türeyiş-Bozkurt karışıklığına özellikle dikkat edin.
 - Halk şiirinden bir dörtlük okuduğunuzda üç soruyu sorun: Mahlas var mı (âşık ya da tekke)? Tasavvufi kavram var mı (tekke)? Söyleyeni bilinmiyor mu (anonim)?
+
+**Sınav ipucu:** Metin verilen sorularda önce ölçüye (hece sayısı) ve nazım birimine bakın, sonra mahlas ve konuya geçin: mahlas yoksa anonim ya da İslamiyet öncesi, mahlas varsa âşık ya da tekke şiiri olabilir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Türk Dili ve Edebiyatı Dersi Öğretim Programı'nın İslamiyet öncesi, geçiş dönemi ve halk edebiyatı kazanımları ile ÖSYM AYT Türk Dili ve Edebiyatı kapsamı esas alınarak, alanda genel kabul gören edebiyat tarihi bilgisi doğrultusunda özgün olarak hazırlanmıştır. Bazı sanatçıların yüzyılları, destanların hangi topluluğa ait olduğu ve tür sınıflandırmaları kaynaklara göre küçük farklılıklar gösterebilir. Kalıbı göstermek amacıyla kurulan örnek dörtlükler özgündür; diğer dizeler halk ve tekke şiirinden kısa alıntılardır.

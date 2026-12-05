@@ -24,6 +24,20 @@ Tür belirlerken sorulacak dört soru işinizi kolaylaştırır:
 3. **Anlatıcı kim?** Yazarın kendisi mi, kurgusal bir anlatıcı mı?
 4. **Zaman ve kayıt biçimi nasıl?** Günü gününe tarih atılmış mı, yıllar sonra hatırlanarak mı yazılmış?
 
+:::ornek Örnek 1 — Sınıflandırma
+Aşağıdakilerin hangisinde verilen türlerin **hepsi öğretici (bilgilendirici) metin** grubundadır?
+
+A) Makale – anı – gezi yazısı
+B) Roman – deneme – fıkra
+C) Masal – biyografi – sohbet
+D) Hikâye – eleştiri – günlük
+E) Fabl – mektup – röportaj
+---
+Makale, anı ve gezi yazısı, bilgi vermeyi ya da yaşanmış olanı aktarmayı amaçlayan **öğretici** türlerdir (A). Diğer seçeneklerin her birinde bir **kurmaca (sanatsal)** tür vardır: B'de roman, C'de masal, D'de hikâye, E'de fabl. Anı ve gezi yazısında yazarın kişisel üslubu belirgin olabilir; ancak anlatılanlar yaşanmış olduğu için bu türler kurmaca sayılmaz. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Tür sorularında ilk ayrım "kurmaca mı, gerçek mi?" sorusudur. Bu ayrımı yaptıktan sonra amaç (kanıtlama, sohbet, değerlendirme, anlatma) ve kayıt biçimi (günü gününe mi, yıllar sonra mı) ölçütleriyle seçenekleri daraltın.
+
 ## 2. Roman
 
 ### Tanım ve yapı unsurları
@@ -57,6 +71,20 @@ Modern romanda sık kullanılan teknikler sınavlarda da sorulur:
 - **Montaj ve kolaj:** Gazete haberi, mektup, belge gibi farklı metinlerin anlatıya yerleştirilmesi.
 - **Üstkurmaca:** Yazarın, eserin bir kurmaca olduğunu okura hissettirmesi, romanın yazılış sürecini romanın içine katması.
 
+:::ornek Örnek 2 — Anlatım tekniği
+"Kapıyı kapattı. Yağmur... Annemin mutfağı hep tarçın kokardı, neden şimdi aklıma geldi bu? Tren düdüğü, o sabah da çalmıştı, geç kalmıştım yine, hep geç kalırım zaten. Çay soğumuş. Mektubu yazmalı mıyım, yoksa..."
+
+Bu parçada ağırlıklı olarak kullanılan anlatım tekniği aşağıdakilerden hangisidir?
+
+A) Geriye dönüş
+B) Montaj
+C) Üstkurmaca
+D) Leitmotiv
+E) Bilinç akışı
+---
+Parçada kişinin zihninden geçen düşünceler, anılar ve izlenimler (yağmur, annenin mutfağı, tren düdüğü, soğuyan çay, mektup) mantıksal bir sıraya konmadan, çağrışımlarla ve yarım cümlelerle, bilinçte belirdiği gibi aktarılmaktadır; bu **bilinç akışı** tekniğidir (E). Parçada geçmişe kısa göndermeler olsa da anlatı düzenli biçimde geçmişe dönmez (A). Gazete haberi ya da belge gibi başka metinler yerleştirilmemiştir (B). Yazar eserin kurmaca olduğunu okura hissettirmez (C). Eser boyunca anlamlı biçimde tekrarlanan bir motiften söz etmek için tek bir parça yeterli değildir (D). **Doğru cevap: E.**
+:::
+
 ### Roman türleri
 
 Konusuna göre romanlar: **tarihî roman, macera romanı, psikolojik roman, köy romanı, polisiye roman, bilim kurgu romanı, sosyal (toplumsal) roman, aile romanı, fantastik roman, otobiyografik roman** vb. Akımlara göre de romantik, realist, natüralist, modernist, postmodern romanlardan söz edilir.
@@ -78,7 +106,7 @@ Sınavlarda "ilk" bilgileri sıkça sorulur. Bu bilgiler Tanzimat dönemiyle ilg
 | Batılı teknikte ilk başarılı roman | Mai ve Siyah — Halit Ziya Uşaklıgil |
 | İlk psikolojik roman | Eylül — Mehmet Rauf |
 
-:::ornek Örnek 1 — Bakış açısı
+:::ornek Örnek 3 — Bakış açısı
 "Orhan, odanın kapısını yavaşça kapattı. Masanın üzerindeki mektubu ikinci kez okumaya cesaret edemiyordu. Annesinin yıllar önce bu evde nasıl ağladığını, babasının o gece neden geri dönmediğini şimdi daha iyi anlıyordu. Oysa kardeşi Leyla, alt kattaki salonda, hiçbir şeyden habersiz piyano çalıyor ve bu akşamki davette ne giyeceğini düşünüyordu."
 
 Bu parçada kullanılan bakış açısı aşağıdakilerden hangisidir?
@@ -91,6 +119,8 @@ E) Mektup biçiminde anlatım
 ---
 Anlatıcı üçüncü kişiyle anlatır ve hem Orhan'ın iç dünyasını (cesaret edemediğini, ne anladığını) hem de başka bir odadaki Leyla'nın ne düşündüğünü bilir. Birden fazla kişinin iç dünyasına girebilen anlatıcı **ilahi (hâkim)** anlatıcıdır. Gözlemci anlatıcı kişilerin düşüncelerini bilemez; kahraman anlatıcı ise "ben" diliyle konuşur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bakış açısı sorularında anlatıcının kişilerin iç dünyasını bilip bilmediğine bakın: Biliyorsa ilahi, yalnızca kendini biliyorsa kahraman, hiç bilmeyip kamera gibi gözlüyorsa gözlemci bakış açısıdır. "İlk" sorularında romanın sıfatına (çeviri, yerli, edebî, realist, köy, tarihî) dikkat edin.
 
 ## 3. Hikâye (Öykü)
 
@@ -118,6 +148,28 @@ Türk edebiyatında hikâye türünün ilk örnekleri Tanzimat döneminde verilm
 "Olay hikâyesi = içinde olay olan hikâye, durum hikâyesi = olay olmayan hikâye" şeklinde düşünmek yanlıştır. Her hikâyede bir şeyler olur. Ayrım, **olay örgüsünün kuruluşunda**dır: Olay hikâyesinde serim-düğüm-çözüm düzeni ve merak belirgindir; durum hikâyesinde ise olay yalnızca bir atmosferi ve duyguyu sezdirmek için vardır, belirli bir çözüme bağlanmaz. Ayrıca Maupassant'ın olay, Çehov'un durum hikâyesiyle eşleştiğini ters çevirmeyin.
 :::
 
+:::ornek Örnek 4 — Öncüllü
+Aşağıdaki özelliklerden;
+
+I. Serim, düğüm ve çözüm bölümlerinin belirgin olması
+
+II. Merak unsurunun öne çıkması ve hikâyenin çoğu zaman şaşırtıcı bir sonla bitmesi
+
+III. Hayattan bir kesitin, bir atmosferin sezdirilmesi ve hikâyenin açık uçlu bırakılması
+
+hangileri **olay (Maupassant) hikâyesinin** özelliklerindendir?
+
+A) Yalnız I
+B) I ve II
+C) II ve III
+D) Yalnız III
+E) I, II ve III
+---
+Olay hikâyesi serim–düğüm–çözüm düzenine dayanır (I) ve merakı canlı tutarak çoğu zaman beklenmedik bir sonla biter (II). Hayattan bir kesit sunmak, atmosfer ve duyguyu öne çıkarmak ve açık uçlu bitiş ise Memduh Şevket Esendal ile Sait Faik'in temsil ettiği **durum (Çehov) hikâyesinin** özellikleridir (III). Bu nedenle III'ü içeren C, D ve E elenir; A ise II'yi dışarıda bıraktığı için eksiktir. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Hikâye–roman ayrımında uzunluk tek başına yetmez; olay örgüsünün darlığı, kişi sayısının azlığı ve zaman–mekânın sınırlılığı birlikte değerlendirilir. Olay hikâyesi Ömer Seyfettin, durum hikâyesi Sait Faik ile eşleştirilir; ilk hikâye denemeleri Letaif-i Rivayat, Batılı anlamda ilk örnekler Küçük Şeyler'dir.
+
 ## 4. Tiyatro
 
 ### Tanım ve temel kavramlar
@@ -142,6 +194,30 @@ Tiyatroda anlatıcı yoktur; olaylar kişilerin konuşmaları ve hareketleriyle 
 
 **Diğer türler:** **Vodvil** (entrikaya dayalı, şarkılı hafif komedi), **melodram** (aşırı duygusal, müzikli dram), **opera** (sözlerin bestelenerek söylendiği müzikli tiyatro), **operet** (hafif konulu, kısa opera), **pandomim** (sözsüz, yalnızca hareketle anlatım), **skeç** (kısa, güldürü amaçlı oyun).
 
+:::ornek Örnek 5 — Kavram eşleştirme
+Aşağıda bazı tiyatro türleri (I–IV) ve özellikleri (a–d) verilmiştir.
+
+I. Trajedi
+
+II. Komedi
+
+III. Dram
+
+IV. Pandomim
+
+a) Sözsüz, yalnızca hareketle anlatıma dayanır. — b) İzleyicide korku ve acıma uyandırarak ruhsal arınma (katarsis) sağlamayı amaçlar. — c) İnsanların ve toplumun gülünç yönlerini işleyerek güldürürken düşündürür. — d) Romantiklerin geliştirdiği, acıklı ile gülüncü bir arada sunan türdür.
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-b, II-c, III-d, IV-a
+B) I-d, II-c, III-b, IV-a
+C) I-b, II-d, III-c, IV-a
+D) I-b, II-c, III-a, IV-d
+E) I-c, II-b, III-d, IV-a
+---
+**Trajedi**, kahramanın acıklı yazgısıyla izleyicide korku ve acıma uyandırıp katarsis sağlar (I-b). **Komedi**, kusurları güldürerek eleştirir (II-c). **Dram**, romantiklerin trajedi ile komediyi birleştirerek geliştirdiği türdür; Victor Hugo kuramını Cromwell önsözünde ortaya koymuştur (III-d). **Pandomim** ise sözsüz, yalnızca hareketle yapılan anlatımdır (IV-a). B trajedi ile dramı, C komedi ile dramı, D dram ile pandomimi, E ise trajedi ile komediyi yer değiştirir. **Doğru cevap: A.**
+:::
+
 ### Üç birlik kuralı
 
 Klasik (özellikle 17. yüzyıl Fransız) tiyatrosunda uyulan kuraldır:
@@ -162,7 +238,7 @@ Romantikler bu kuralı reddetmiştir.
 
 Batılı anlamda ilk yerli tiyatro eseri **Şinasi**'nin **Şair Evlenmesi** adlı tek perdelik komedisidir. Namık Kemal'in **Vatan yahut Silistre**'si ise sahnelendiğinde büyük yankı uyandırmış, vatan sevgisini işleyen oyunların öncüsü olmuştur.
 
-:::ornek Örnek 2 — Tiyatro türü
+:::ornek Örnek 6 — Tiyatro türü
 "Bu oyunda yazar, seyircinin sahnedeki olaylara kapılıp kahramanla özdeşleşmesini istemez. Oyuncular zaman zaman rollerinden çıkarak seyirciye döner, olayları yorumlar; şarkılar oyunun akışını keser. Amaç, seyircinin perde kapandığında 'Bu düzen neden böyle?' diye düşünmesidir."
 
 Bu parçada sözü edilen tiyatro anlayışı ve temsilcisi aşağıdakilerin hangisinde birlikte verilmiştir?
@@ -175,6 +251,8 @@ E) Dram — Victor Hugo
 ---
 Seyircinin kendini kaptırmasını engelleme, oyuncunun seyirciye doğrudan seslenmesi, şarkılarla akışın kesilmesi ve eleştirel düşünceye yönlendirme, **epik tiyatronun** yabancılaştırma tekniklerini gösterir; kuramcısı Brecht'tir. Trajedi ise tam tersine seyircinin duygusal olarak etkilenmesini (korku ve acıma) amaçlar. Absürt tiyatro anlamsızlığı ve iletişimsizliği işler. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Tiyatro sorularında anahtar kelimeleri eşleyin: "katarsis, soylu kahraman, manzum" trajedi; "güldürürken düşündürme" komedi; "üç birliğe uymama, acıklı ve gülünç bir arada" dram; "yabancılaştırma, Brecht" epik tiyatro; "iletişimsizlik, anlamsızlık" absürt tiyatro. Türk edebiyatında ilk yerli tiyatro eseri Şinasi'nin Şair Evlenmesi'dir.
 
 ## 5. Geleneksel Türk Tiyatrosu
 
@@ -208,7 +286,7 @@ Bir kişinin, genellikle kahvehane gibi kalabalık yerlerde, yüksekçe bir iske
 
 Anadolu köylerinde düğün, bayram, mevsim dönümü gibi zamanlarda oynanan oyunlardır. Kökleri eski inanç ve törenlere dayanır; doğanın uyanışı, bereket, ölüm-diriliş gibi temalar işlenir.
 
-:::ornek Örnek 3 — Geleneksel tiyatro
+:::ornek Örnek 7 — Geleneksel tiyatro
 Aşağıdakilerden hangisi geleneksel Türk tiyatrosu ile ilgili **yanlış** bir eşleştirmedir?
 
 A) Karagöz — Perdeye yansıtılan tasvirlerle oynanan gölge oyunu
@@ -219,6 +297,8 @@ E) Meddah — Açık alanda, birden fazla oyuncuyla oynanan oyun
 ---
 Meddah **tek kişilik** bir anlatı gösterisidir; meddah bütün kişileri kendisi canlandırır. Açık alanda (meydan) birden fazla oyuncuyla oynanan oyun **ortaoyunu**dur. A, B, C ve D seçeneklerindeki bilgiler doğrudur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Geleneksel tiyatroyu sahne ve anlatıcı ölçütüyle ayırın: perde ve tasvirlerle oynanan gölge oyunu Karagöz; açık alanda, meydanda oynanan ve dekoru basit olan ortaoyunu; tek kişinin taklitlerle hikâye anlattığı meddah. Karagöz'ün bölümleri (mukaddime, muhavere, fasıl, bitiş) ve ortaoyununun Pişekâr–Kavuklu ikilisi sık sorulur.
 
 ## 6. Düşünce Yazıları
 
@@ -261,7 +341,7 @@ Bir sanat eserini ya da sanatçıyı **olumlu ve olumsuz yönleriyle** inceleyip
 **Deneme ile sohbet** sıkça karıştırılır: İkisi de samimidir ve kanıtlama kaygısı taşımaz. Fark şudur: **Denemede yazar kendi kendisiyle konuşur**, düşünceyi derinleştirir; **sohbette okurla konuşur** ("Siz de bilirsiniz ki...", "Ne dersiniz?"), konuyu derinleştirmez. **Makale ile deneme** ayrımı ise "kanıtlama" ölçütüne dayanır: Makale kanıtlar, deneme kanıtlamaz. Fıkrayı ayırt etmenin anahtarı da **güncellik**tir.
 :::
 
-:::ornek Örnek 4 — Düşünce yazısı türü
+:::ornek Örnek 8 — Düşünce yazısı türü
 "Sevgili okuyucum, bu sabah Kadıköy vapurunda yine o simitçiyi gördüm. Hani geçen hafta size anlattığım, martılara simit atan ihtiyar... Siz hiç vapurda simit yediniz mi? Yemediyseniz bir deneyin derim. Martıların çığlıkları arasında, çayınızın buharı yüzünüze vururken İstanbul'u bir başka seversiniz."
 
 Bu parçanın türü aşağıdakilerden hangisidir?
@@ -274,6 +354,8 @@ E) Fıkra
 ---
 Yazar okura doğrudan seslenir ("Sevgili okuyucum", "Siz hiç ... yediniz mi?"), konuşur gibi samimi bir dil kullanır ve konuyu derinleştirmez. Bunlar **sohbet** türünün belirgin özellikleridir. Makale kanıtlamaya dayanır, eleştiri bir eseri değerlendirir. Deneme de samimidir; ancak denemede yazar okura değil kendi kendine konuşur ve bir düşünceyi derinleştirir. Fıkrada ise güncel bir sorun hakkında görüş bildirme esastır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Düşünce yazılarında amaç ve üslup belirleyicidir: kanıtlamaya çalışan, nesnel ve ciddi yazı makale; kesin yargıdan kaçınan, kişisel ve samimi yazı deneme; güncel bir konuyu kısa ve esprili biçimde işleyen köşe yazısı fıkra; okurla konuşur gibi yazılan yazı sohbet; bir eseri değerlendiren yazı eleştiridir.
 
 ## 7. Öğretici Anlatım Türleri (Yaşanmış Hayatı Anlatan Türler)
 
@@ -314,7 +396,7 @@ Bir kişinin başka bir kişiye ya da kuruma duygu, düşünce veya bilgi iletme
 - **Mülakat (söyleşi-görüşme):** Belirli bir konuda bilgi sahibi ya da tanınmış bir kişiyle **soru-cevap** biçiminde yapılan görüşmedir. Türk edebiyatında ilk örneklerden biri **Ruşen Eşref Ünaydın**'ın **Diyorlar ki**'sidir.
 - **Söylev (nutuk):** Bir topluluğu belirli bir düşünce ya da amaç doğrultusunda etkilemek, coşturmak için yapılan konuşmadır. Atatürk'ün Nutuk'u ve Gençliğe Hitabe'si bilinen örneklerdir.
 
-:::ornek Örnek 5 — Anı ve günlük ayrımı
+:::ornek Örnek 9 — Anı ve günlük ayrımı
 "Bu satırları yazarken aradan tam otuz yıl geçmiş. O sonbahar, babamın memuriyeti nedeniyle küçük bir Anadolu kasabasına taşınmıştık. Hatırlıyorum, istasyonda bizi karşılayan arabacı, babama kasabanın bütün dedikodularını daha yolda anlatmıştı..."
 
 Bu parçanın türüyle ilgili aşağıdakilerden hangisi söylenebilir?
@@ -327,6 +409,8 @@ E) Güncel bir sorun üzerine yazılmış bir fıkradır.
 ---
 "Aradan tam otuz yıl geçmiş", "hatırlıyorum" gibi ifadeler, yazarın **kendi yaşadıklarını zaman geçtikten sonra** anlattığını gösterir; bu **anı** türüdür. Günlükte olaylar sıcağı sıcağına ve tarih atılarak yazılır. Biyografi başka birinin hayatını anlatır. Makale ve fıkra düşünce yazılarıdır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Anı–günlük ayrımında zaman belirleyicidir: Günlük günü gününe ve tarih atılarak yazılır, anı yıllar sonra hatırlanarak yazılır ve toplumsal olaylara da yer verir. Biyografi başkasının, otobiyografi yazarın kendi hayatını anlatır; gezi yazısında gözlem ve yer adı ipuçları öne çıkar.
 
 ## 8. Fabl, Masal, Efsane ve Destan
 
@@ -347,7 +431,7 @@ Bu dört tür anonim ya da halk kaynaklı anlatılarla ilişkilidir ve birbirine
 | Efsane | Olağanüstü varlık, yer, olay | Evet | Belirli bir yere bağlanır |
 | Destan | Millî kahramanlar | Evet (toplum hafızası) | Milletin büyük olayları |
 
-:::ornek Örnek 6 — Türler arası ayrım
+:::ornek Örnek 10 — Türler arası ayrım
 "Köyün yukarısındaki iki büyük kayanın, birbirine kavuşamayan iki sevgilinin taşa dönüşmüş hâli olduğuna inanılır. Yaşlılar, dolunaylı gecelerde kayaların arasından bir inilti duyulduğunu anlatır ve gençleri o yoldan geçerken dua etmeleri için uyarır."
 
 Bu parça aşağıdaki türlerden hangisine örnektir?
@@ -361,7 +445,7 @@ E) Hikâye
 Parçada belirli bir yere (köyün yukarısındaki kayalar) bağlanan olağanüstü bir olay anlatılmakta ve bu olaya halk arasında **inanılmaktadır**. Bunlar efsanenin iki temel özelliğidir. Masalda yer ve zaman belirsizdir ve anlatılana inanılmaz; fablda hayvanlar konuşturulur; destan ise bir milletin büyük olaylarını anlatır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Öncüllü tür-temsilci
+:::ornek Örnek 11 — Öncüllü tür-temsilci
 Aşağıdaki tür-temsilci eşleştirmelerinden hangileri doğrudur?
 
 I. Sohbet — Ahmet Rasim
@@ -377,6 +461,8 @@ E) I, III ve IV
 ---
 Ahmet Rasim sohbetin, Nurullah Ataç denemenin, Ruşen Eşref Ünaydın mülakatın Türk edebiyatındaki önemli temsilcileridir. Montaigne ise **denemenin** kurucusudur; Batı'da modern eleştirinin kurucusu **Sainte-Beuve**'dür. Bu nedenle IV numaralı eşleştirme yanlıştır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Fabl ile masalı karıştırmayın: Fablda kişiler çoğunlukla hayvanlardır ve sonda açık bir ders (kıssadan hisse) verilir; masalda olağanüstü varlıklar ve kalıplaşmış başlangıç–bitiş formülleri bulunur. Efsane gerçek olduğuna inanılan kısa anlatı, destan ise bir topluluğun ortak hayatını etkileyen olayları anlatan uzun anlatıdır.
 
 ## 9. Özet Tablo: Türler ve Temsilciler
 
@@ -412,6 +498,8 @@ Ahmet Rasim sohbetin, Nurullah Ataç denemenin, Ruşen Eşref Ünaydın mülakat
 - **Masal inanılmaz, efsane inanılır.**
 :::
 
+**Sınav ipucu:** Özet tabloyu "tür – amaç – ayırt edici özellik – temsilci" sütunlarıyla kendiniz yeniden yazın; tür tespiti sorularının neredeyse tamamı "ayırt edici özellik" sütunundan gelir.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -429,6 +517,8 @@ Ahmet Rasim sohbetin, Nurullah Ataç denemenin, Ruşen Eşref Ünaydın mülakat
 - Bakış açısı sorularında, anlatıcının **kaç kişinin iç dünyasını** bildiğine bakın: hiç bilmiyorsa gözlemci, yalnızca kendisininkini biliyorsa kahraman, birden fazla kişininkini biliyorsa ilahi.
 - Tiyatro sorularında **seyircinin konumuna** dikkat edin: kendini kaptırıp arınıyorsa trajedi, mesafeli ve eleştirelse epik tiyatro.
 - Eser adları verilen sorularda adın içindeki ipuçları yanıltıcı olabilir: "Avrupa Mektupları" mektup değil, gezi yazısıdır; "Şehir Mektupları" sohbet türündedir.
+
+**Sınav ipucu:** Paragraf verilen tür sorularında önce kişi zamirine (ben/biz mi, o mu?), sonra zaman ifadelerine (tarih, yıllar sonra), en son amaca bakın; bu üç ipucu çoğu zaman seçenekleri bire indirir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Türk Dili ve Edebiyatı Dersi Öğretim Programı'nın edebî türlerle ilgili kazanımları ve ÖSYM AYT Türk Dili ve Edebiyatı kapsamı esas alınarak, edebiyat bilgi ve kuramları alanındaki genel kabul görmüş bilgiler doğrultusunda özgün olarak hazırlanmıştır. Örnek parçalar ve sorular özgündür. Bazı türlerin sınıflandırılmasında (ör. Sabahattin Ali'nin hikâyelerinin olay ya da durum hikâyesi sayılması, bazı eserlerin anı ya da gezi olarak nitelendirilmesi) kaynaklar arasında farklılıklar bulunabilir.

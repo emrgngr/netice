@@ -21,6 +21,8 @@ Dönemin genel çerçevesini belirleyen etkenler şunlardır:
 
 Bu bölümde şiiri ve düzyazıyı ayrı ayrı inceleyeceğiz. Önce dönemin şiirindeki temel çizgiyi bir zaman şeridi gibi akılda tutmak işinizi kolaylaştırır: **Beş Hececiler → Yedi Meşaleciler → saf şiir / toplumcu gerçekçi şiir → Garip (1941) → İkinci Yeni (1950'ler) → Hisarcılar ve diğer yönelimler.**
 
+**Sınav ipucu:** Cumhuriyet dönemi sorularında önce şiirin ölçü–kafiye tutumunu (hece mi, serbest mi), sonra dil ve imge anlayışını (sade mi, kapalı mı), en son konu tercihini (memleket, birey, toplum) belirleyin; bu üç soru topluluğu büyük ölçüde ortaya çıkarır.
+
 ## 2. Millî Zevki Sürdüren Şiir: Beş Hececiler ve Memleketçi Şairler
 
 ### Beş Hececiler
@@ -56,6 +58,20 @@ Beş Hececiler'in açtığı yolda hece ölçüsüyle Anadolu'yu, Atatürk'ü, b
 "Beş Hececiler"in kadrosu sabittir ve beş kişidir. Aynı çizgide şiir yazan **Ahmet Kutsi Tecer, Kemalettin Kamu, Arif Nihat Asya** bu beşlinin üyesi **değildir**. Saf şiir şairi **Cahit Sıtkı Tarancı** da Beş Hececiler'den değildir. Beşliyi akılda tutmak için baş harf dizisini kullanabilirsiniz: **Faruk – Enis – Halit – Orhan – Yusuf.**
 :::
 
+:::ornek Örnek 1 — Olumsuz kök
+Aşağıdaki şairlerden hangisi **Beş Hececiler** arasında yer almaz?
+
+A) Ahmet Kutsi Tecer
+B) Faruk Nafiz Çamlıbel
+C) Enis Behiç Koryürek
+D) Halit Fahri Ozansoy
+E) Yusuf Ziya Ortaç
+---
+Beş Hececiler; Faruk Nafiz Çamlıbel, Enis Behiç Koryürek, Halit Fahri Ozansoy, Orhan Seyfi Orhon ve Yusuf Ziya Ortaç'tır (B, C, D, E). **Ahmet Kutsi Tecer** ("Orda Bir Köy Var Uzakta") hece ölçüsüyle aynı memleketçi çizgide şiir yazmış olsa da bu beşlinin üyesi değildir (A). Soru kökündeki "yer almaz" ifadesi, aynı çizgideki memleketçi şairlerin çeldirici olarak kullanılacağının işaretidir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** "Han Duvarları" ve "Çoban Çeşmesi" Faruk Nafiz'i, "Orda Bir Köy Var Uzakta" Ahmet Kutsi Tecer'i, "Bayrak" Arif Nihat Asya'yı, "Bingöl Çobanları" Kemalettin Kamu'yu çağırır. Şiir adı–şair eşleştirmeleri bu bölümün en sık soru kalıbıdır.
+
 ## 3. Yedi Meşaleciler ve Saf (Öz) Şiir
 
 ### Yedi Meşaleciler
@@ -88,6 +104,28 @@ Saf şiirin ortak özellikleri:
 
 **Necip Fazıl Kısakürek** de ilk döneminde (Örümcek Ağı, Kaldırımlar) şehir, yalnızlık, korku ve ölüm temalarıyla saf şiire yakın bir çizgide durur; ancak sonraki döneminde mistik-metafizik şiire yönelir.
 
+:::ornek Örnek 2 — Öncüllü
+Aşağıdaki özelliklerden;
+
+I. Ahenge, musikiye ve imgeye büyük önem verilmesi
+
+II. Şiirin toplumsal bir mesajı iletmenin aracı olarak görülmesi
+
+III. Ölüm, çocukluk, yalnızlık ve geçmişe özlem temalarının öne çıkması
+
+hangileri **saf (öz) şiir** anlayışının özelliklerindendir?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I ve III
+---
+Saf şiir, şiiri toplumsal ve öğretici amaçlardan arındırarak bir **ahenk, duygu ve imge** sanatı olarak görür (I). Cahit Sıtkı Tarancı'nın ölüm korkusu, Ziya Osman Saba'nın çocukluk ve ev özlemi, Tanpınar'ın zaman ve rüya temaları bu anlayışın tipik konularıdır (III). Şiiri toplumsal mesajın aracı saymak ise saf şiirin tam karşısındaki **toplumcu** anlayışa aittir (II). II'yi içeren B, C ve D elenir; A ise III'ü dışarıda bırakır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Yedi Meşaleciler'i 1928, "Yedi Meşale" kitabı ve "canlılık, samimilik, yenilik" ilkesiyle; saf şiiri ise Ahmet Haşim–Yahya Kemal çizgisinin devamı olarak Tanpınar, Dıranas, Tarancı ve Saba ile hatırlayın. "Yaş otuz beş! Yolun yarısı eder." dizesi Cahit Sıtkı'nındır.
+
 ## 4. Toplumcu Gerçekçi Şiir
 
 Toplumcu gerçekçilik, sanatı **toplumu değiştirme aracı** olarak gören, sınıf çatışması ve emekçi halkın sorunlarını merkeze alan anlayıştır. Bu anlayış Türk şiirinde 1920'lerin sonundan itibaren görülür ve özellikle 1940'lar ile 1960'larda güçlenir.
@@ -113,7 +151,7 @@ Türk şiirinde toplumcu gerçekçiliğin öncüsüdür. Rus fütürizminden (ö
 
 **Attila İlhan**, 1950'lerin başında **Mavi** dergisi çevresinde toplanan gençlerle birlikte **Garip'e karşı** çıkarak toplumcu gerçekçiliği bireysel duyarlıkla ve lirizmle birleştiren bir şiir savunmuştur ("sosyal realizm"). Şiirlerinde şehir, aşk, bunalım ve tarih bir aradadır. Şiir kitapları: **Duvar, Sisler Bulvarı, Yağmur Kaçağı, Ben Sana Mecburum**. Romanları: Sokaktaki Adam, Kurtlar Sofrası.
 
-:::ornek Örnek 1 — Akım özelliği
+:::ornek Örnek 3 — Akım özelliği
 Aşağıdakilerden hangisi toplumcu gerçekçi şiirin özelliklerinden biri **değildir**?
 
 A) Sanatı toplumsal değişimin aracı olarak görmesi
@@ -124,6 +162,8 @@ E) Serbest ölçünün yaygın biçimde kullanılması
 ---
 A, B, C ve E seçenekleri toplumcu gerçekçi şiiri, özellikle de Nâzım Hikmet çizgisini doğrudan tanımlar. Şiiri toplumsal amaçlardan arındırıp ahenk ve imgeye indirgeme düşüncesi ise **saf şiir** anlayışıdır; toplumcu gerçekçiliğin tam karşıtıdır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Toplumcu gerçekçi şiirde "sınıf bilinci, emekçi, ezilen halk, serbest ölçü ve yer yer destan havası" ipuçları Nâzım Hikmet ve çevresini gösterir. Attila İlhan'ı Mavi hareketi ve toplumcu çizgiye bireysel–lirik bir duyarlık katmasıyla ayırın.
 
 ## 5. Garip (Birinci Yeni) Hareketi
 
@@ -148,7 +188,7 @@ Garip şairleri, şiirde yüzyıllardır süren kalıpları yıkmayı amaçladı
 - **Oktay Rifat**: Garip sonrasında **İkinci Yeni**'ye yaklaşan şiirler yazmıştır (Perçemli Sokak). Oyun da yazmıştır.
 - **Melih Cevdet Anday**: Zamanla düşünsel, felsefi ve mitolojik öğelere yönelmiştir (Kolları Bağlı Odysseus). Romanları ve denemeleri de vardır.
 
-:::ornek Örnek 2 — Akım tespiti
+:::ornek Örnek 4 — Akım tespiti
 "Bu şiir anlayışına göre ne kafiyeye ne de ölçüye ihtiyaç vardır; teşbih ve istiare, gerçeği olduğundan başka gösterir. Şiir, sokakta yürüyen, otobüs bekleyen, maaşını düşünen sıradan insanın diliyle ve onun hayatından söz etmelidir."
 
 Bu parçada sözü edilen şiir anlayışı aşağıdakilerden hangisidir?
@@ -161,6 +201,8 @@ E) Saf şiir
 ---
 Ölçü, kafiye ve söz sanatlarının reddi ile sıradan insanın gündelik hayatının konuşma diliyle anlatılması **Garip** hareketinin temel ilkeleridir. Beş Hececiler hece ölçüsüne bağlıdır; saf şiir ahenk ve imgeye önem verir; Hisarcılar geleneğe bağlı ölçülü bir şiiri savunur. İkinci Yeni ise sadeliği değil, imge yoğunluğunu ve anlam kapalılığını öne çıkarır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Garip sorularında "ölçü, uyak ve söz sanatlarını reddetme", "sıradan insanı ve gündelik hayatı konu edinme", "şairanelikten kaçınma" ve "nükte" ipuçlarını arayın. Kadro Orhan Veli Kanık, Oktay Rifat ve Melih Cevdet Anday'dan oluşur.
 
 ## 6. İkinci Yeni
 
@@ -193,7 +235,7 @@ E) Saf şiir
 **Garip** ile **İkinci Yeni** birbirinin tam karşıtı gibi düşünülmelidir: Garip **sade, anlaşılır, konuşma diline yakın** bir şiir isterken İkinci Yeni **kapalı, imgeci, dili zorlayan** bir şiir kurar. İkisinin ortak noktası yalnızca ölçü ve kafiyeyi kullanmamalarıdır. "İkinci Yeni şairleri herkesin kolayca anlayabileceği şiirler yazdı" ya da "Orhan Veli İkinci Yeni'nin temsilcisidir" ifadeleri yanlıştır. Oktay Rifat'ın Garip'ten sonra İkinci Yeni'ye yaklaşması ise istisnadır ve ayrıca sorulabilir.
 :::
 
-:::ornek Örnek 3 — Akım-şair eşleştirme
+:::ornek Örnek 5 — Akım-şair eşleştirme
 Aşağıdaki akım-şair eşleştirmelerinden hangileri doğrudur?
 
 I. İkinci Yeni — Turgut Uyar
@@ -209,6 +251,8 @@ E) II, III ve IV
 ---
 Turgut Uyar İkinci Yeni'nin, Melih Cevdet Anday Garip'in, Ahmed Arif toplumcu gerçekçi şiirin temsilcisidir. Faruk Nafiz Çamlıbel ise saf şiir değil, **Beş Hececiler** ve memleketçi şiir çizgisindedir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** İkinci Yeni'yi Garip'ten ayıran temel özellik anlamın kapalılaşması, imge ve çağrışımın öne çıkması ve dilin olağan kullanımının zorlanmasıdır. Sorudaki şiir "anlaşılması güç, imge yüklü" ise İkinci Yeni; "sade, gündelik, esprili" ise Garip düşünün.
 
 ## 7. Diğer Şiir Yönelimleri
 
@@ -230,6 +274,32 @@ Turgut Uyar İkinci Yeni'nin, Melih Cevdet Anday Garip'in, Ahmed Arif toplumcu g
 - **Bedri Rahmi Eyüboğlu**: Ressam-şair; halk kültürü ve renk duyarlığı (Karadut, Yaradana Mektuplar).
 - **Cahit Külebi**: Anadolu ve köy temalarını lirik ve sade bir dille işler (Adamın Biri, Rüzgâr).
 - **Ümit Yaşar Oğuzcan**: Duygusal, kolay söyleyişli şiirler.
+
+:::ornek Örnek 6 — Kavram eşleştirme
+Aşağıda bazı sanatçılar ve topluluklar (I–IV) ile çıkardıkları ya da çevresinde toplandıkları dergiler (a–d) verilmiştir.
+
+I. Necip Fazıl Kısakürek
+
+II. Sezai Karakoç
+
+III. Mehmet Çınarlı ve arkadaşları
+
+IV. Yaşar Nabi Nayır
+
+a) Diriliş — b) Büyük Doğu — c) Hisar — d) Varlık
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-b, II-a, III-c, IV-d
+B) I-a, II-b, III-c, IV-d
+C) I-b, II-c, III-a, IV-d
+D) I-b, II-a, III-d, IV-c
+E) I-d, II-a, III-c, IV-b
+---
+Necip Fazıl **Büyük Doğu** dergisini (I-b), Sezai Karakoç **Diriliş** dergisini (II-a) çıkarmıştır. Mehmet Çınarlı, Munis Faik Ozansoy ve Yavuz Bülent Bakiler 1950'de yayımlanmaya başlayan **Hisar** dergisi çevresinde toplanmıştır (III-c). Yedi Meşaleciler'den Yaşar Nabi ise uzun ömürlü **Varlık** dergisini çıkarmıştır (IV-d). B, Necip Fazıl ile Sezai Karakoç'un dergilerini; C, Karakoç ile Hisarcıları; D, Hisar ile Varlık'ı; E ise Necip Fazıl ile Yaşar Nabi'yi yer değiştirir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Bağımsız şairler sorularında şair–tema eşleştirmesi belirleyicidir: Dağlarca "Çocuk ve Allah", Necatigil "ev ve orta sınıf", Bedri Rahmi "halk kültürü ve renk", Cahit Külebi "Anadolu ve köy". Hisarcıları "gelenekle bağı koparmayan ölçülü modernlik" ilkesiyle tanıyın.
 
 ## 8. Cumhuriyet Dönemi Hikâyesi
 
@@ -260,7 +330,7 @@ Hem hikâye hem roman türünde toplumcu gerçekçi çizginin güçlü yazarlar�
 - **Tarık Buğra**, **Mustafa Kutlu**, **Rasim Özdenören**: Geleneksel değerleri ve modernleşmenin bireydeki yansımalarını işleyen hikâyeciler.
 - **Vüs'at O. Bener**, **Bilge Karasu**, **Ferit Edgü**, **Füruzan**: Modernist ve bireyci hikâyeciliğin temsilcileri (Füruzan: Parasız Yatılı).
 
-:::ornek Örnek 4 — Hikâye tipi
+:::ornek Örnek 7 — Hikâye tipi
 "Burgazada'da bir sabah kahvesi... Yaşlı bir balıkçı ağlarını onarırken martılara bakıyor, kahveci çay demliyor; anlatıcı da onları seyrediyor ve içinden bu insanları ne kadar sevdiğini düşünüyor. Hikâyede ne bir düğüm vardır ne de şaşırtıcı bir son; okurun aklında yalnızca bir sabahın havası kalır."
 
 Parçada tanıtılan hikâye anlayışı ve bu anlayışın Türk edebiyatındaki en önemli temsilcisi aşağıdakilerin hangisinde birlikte verilmiştir?
@@ -273,6 +343,8 @@ E) Olay hikâyesi — Sabahattin Ali
 ---
 Parçada belirgin bir olay örgüsünün, düğümün ve sonun bulunmadığı; bir atmosferin ve duygunun öne çıktığı vurgulanır. Bu, **durum (Çehov) hikâyesinin** tanımıdır. Burgazada, balıkçılar ve insan sevgisi de Sait Faik'i işaret eder. Ömer Seyfettin olay hikâyesinin ustasıdır; D seçeneğindeki eşleştirme bu yüzden yanlıştır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Hikâye sorularında Maupassant tarzı (olay hikâyesi; serim–düğüm–çözüm) ile Çehov tarzı (durum hikâyesi; kesit, atmosfer) ayrımı temel ölçüttür. Memduh Şevket Esendal ve Sait Faik durum hikâyesinin, Sabahattin Ali ise Cumhuriyet döneminde olay hikâyesinin anahtar adlarıdır.
 
 ## 9. Cumhuriyet Dönemi Romanı
 
@@ -330,7 +402,7 @@ Köy Enstitüleri'nde yetişen yazarlar, köyü dışarıdan gözlemleyen aydın
 
 1980 sonrasında **postmodern** anlatı teknikleri (üstkurmaca, metinlerarasılık, tarihin yeniden kurgulanması, türlerin karışması) ve bireysel kimlik arayışları öne çıktı. **Orhan Pamuk** (Kara Kitap, Benim Adım Kırmızı; Nobel Edebiyat Ödülü), **Latife Tekin** (Sevgili Arsız Ölüm; gecekondu ve göç), **Nazlı Eray**, **Buket Uzuner** bu dönemin tanınmış adlarındandır. Ayrıca mizahi roman ve hikâyede **Aziz Nesin** (Zübük, Yaşar Ne Yaşar Ne Yaşamaz) ve Rıfat Ilgaz öne çıkar.
 
-:::ornek Örnek 5 — Yazar-eser eşleştirme
+:::ornek Örnek 8 — Yazar-eser eşleştirme
 Aşağıdaki yazar-eser eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Kemal Tahir — Devlet Ana
@@ -342,7 +414,7 @@ E) Peyami Safa — Fatih-Harbiye
 Tutunamayanlar **Oğuz Atay**'ın romanıdır. Yusuf Atılgan'ın romanları Aylak Adam ve Anayurt Oteli'dir. İki yazar da modernist roman çizgisinde bireyin yalnızlığını işlediği için sıkça karıştırılır. Diğer eşleştirmeler doğrudur. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Eserden yazara
+:::ornek Örnek 9 — Eserden yazara
 "Romanın kahramanı, bir müzeye dönüşmüş geçmiş ile yeni hayat arasındaki boşlukta yaşayan bir aydındır. Yazar; İstanbul'un semtlerini, Boğaz'ı, eski musikiyi, rüyaları ve zamanın insan üzerindeki ağırlığını şiirsel bir dille anlatır. Aşk hikâyesi, aslında bir medeniyetin kendi kendisiyle hesaplaşmasının arka planıdır."
 
 Bu parçada sözü edilen roman ve yazarı aşağıdakilerden hangisidir?
@@ -356,6 +428,8 @@ E) Kürk Mantolu Madonna — Sabahattin Ali
 İstanbul, musiki, rüya, zaman ve medeniyet krizinin aşk hikâyesiyle iç içe işlenmesi, Tanpınar'ın **Huzur** romanının ayırt edici özellikleridir. Fatih-Harbiye de Doğu-Batı meselesini işler; ancak orada zaman ve musiki temaları bu derinlikte değildir ve kahraman genç bir kızdır. Kiralık Konak kuşak çatışmasını, Aylak Adam şehirdeki yalnız bireyi, Kürk Mantolu Madonna ise bireysel bir aşk ve yalnızlık hikâyesini anlatır. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Roman sorularında eser adından yazara ulaşmak en hızlı yoldur; bu nedenle her eğilimin iki üç temel eserini kesin olarak ezberleyin. "Köy Enstitüsü kökenli" ifadesi Mahmut Makal, Fakir Baykurt, Talip Apaydın gibi adları; "bireyin yabancılaşması, bilinç akışı" ifadesi modernist romanı çağırır.
+
 ## 10. Cumhuriyet Dönemi Tiyatrosu
 
 Cumhuriyet döneminde tiyatro, Darülbedayi'nin (sonradan İstanbul Şehir Tiyatroları) ve Devlet Tiyatroları'nın kurumsallaşmasıyla gelişti. Dönemin öne çıkan oyun yazarları:
@@ -366,6 +440,22 @@ Cumhuriyet döneminde tiyatro, Darülbedayi'nin (sonradan İstanbul Şehir Tiyat
 - **Haldun Taner**: Türk tiyatrosunda **epik tiyatronun** en önemli temsilcisidir. Brecht'in epik tiyatro anlayışını geleneksel Türk tiyatrosunun (ortaoyunu, meddah) imkânlarıyla birleştirmiştir. **Keşanlı Ali Destanı** (bir gecekondu mahallesinde "kabadayı" efsanesinin nasıl üretildiğini eleştirel bir bakışla anlatır), Gözlerimi Kaparım Vazifemi Yaparım.
 - **Orhan Asena** (Hürrem Sultan), **Güngör Dilmen** (Kurban), **Turgut Özakman** (Ah Şu Gençler), **Necati Cumalı** (Nalınlar): tarihî, mitolojik ve toplumsal konulu oyunlar.
 - **Aziz Nesin**, **Oğuz Atay** (Oyunlarla Yaşayanlar), **Melih Cevdet Anday**: Farklı türlerde oyunlar yazmış öteki önemli adlar.
+
+:::ornek Örnek 10 — Metinden sanatçıya
+Bir tiyatro eleştirmeni izlediği oyun için şunları yazıyor: "Oyunda bir anlatıcı sık sık seyirciye doğrudan sesleniyor; sahne yanılsaması bilinçli olarak kırılıyor ve seyirci, olaylara duygusal olarak kapılmak yerine onları eleştirel bir mesafeden izlemeye çağrılıyor. Yazar, ortaoyunu ve meddah geleneğinin imkânlarından yararlanarak bir gecekondu mahallesinde bir 'kabadayı' efsanesinin nasıl üretildiğini gözler önüne seriyor."
+
+Bu eleştiride sözü edilen oyun ve yazarı aşağıdakilerden hangisidir?
+
+A) Paydos – Cevat Fehmi Başkut
+B) Bir Adam Yaratmak – Necip Fazıl Kısakürek
+C) İstanbul Efendisi – Musahipzade Celal
+D) Kurban – Güngör Dilmen
+E) Keşanlı Ali Destanı – Haldun Taner
+---
+Anlatıcının seyirciye seslenmesi, yanılsamanın kırılması ve eleştirel mesafe **epik tiyatronun** özellikleridir. Türk tiyatrosunda epik tiyatroyu ortaoyunu ve meddah gibi geleneksel unsurlarla birleştiren yazar **Haldun Taner**, gecekondu mahallesinde kabadayı efsanesinin üretilişini anlatan oyun ise **Keşanlı Ali Destanı**'dır (E). Paydos toplumsal bir komedi (A), Bir Adam Yaratmak metafizik ve psikolojik bir dram (B), İstanbul Efendisi Osmanlı dönemini mizahi biçimde anlatan bir oyun (C), Kurban ise mitolojik–trajik bir eserdir (D). **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Tiyatro sorularında "epik tiyatro, Brecht, ortaoyunu–meddah" ipuçları Haldun Taner'i; "metafizik dram" Necip Fazıl'ı; "toplumsal komedi" Cevat Fehmi Başkut'u gösterir.
 
 ## 11. Özet Tablo: Cumhuriyet Dönemi Şiir Toplulukları
 
@@ -408,6 +498,8 @@ Cumhuriyet döneminde tiyatro, Darülbedayi'nin (sonradan İstanbul Şehir Tiyat
 - **Tutunamayanlar** Oğuz Atay; **Aylak Adam** Yusuf Atılgan; **Keşanlı Ali Destanı** Haldun Taner (epik tiyatro).
 :::
 
+**Sınav ipucu:** Topluluk tablosunu "dönem – ölçü tutumu – dil – temsilciler" sütunlarıyla kendiniz yeniden çizin; aynı tabloyu iki üç kez ezbere yazabildiğinizde topluluk tespit sorularının neredeyse tamamı çözülür.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -424,6 +516,8 @@ Cumhuriyet döneminde tiyatro, Darülbedayi'nin (sonradan İstanbul Şehir Tiyat
 - Şiir parçası verilen sorularda önce **biçime** bakın: ölçü ve kafiye var mı? Varsa Beş Hececiler, saf şiir, Hisarcılar ya da mistik şiir; yoksa Garip, İkinci Yeni veya toplumcu gerçekçi şiir olabilir. Sonra **dile** bakın: sade ve esprili ise Garip, kapalı ve imgeli ise İkinci Yeni, destansı ve toplumsal ise toplumcu gerçekçi.
 - Romancıları **mekân ve tema** ile eşleştirin: Çukurova → Yaşar Kemal ve Orhan Kemal; köy enstitüsü → Mahmut Makal, Fakir Baykurt, Talip Apaydın; Osmanlı'nın kuruluşu → Kemal Tahir (Devlet Ana) ve Tarık Buğra (Osmancık).
 - Bir yazarın birden fazla türde eser verdiğini unutmayın: Tanpınar şiir-roman-deneme, Necip Fazıl şiir-tiyatro, Nâzım Hikmet şiir-tiyatro-roman. "Hangisi ... türündedir?" sorularında bu çok yönlülük çeldirici olarak kullanılır.
+
+**Sınav ipucu:** Alıntı şiir verilen sorularda şair adını tahmin etmeye çalışmadan önce metnin ölçü, dil ve tema özelliklerinden topluluğu bulun; seçeneklerde yalnızca o topluluğa ait şair kalacaktır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Türk Dili ve Edebiyatı Dersi Öğretim Programı'nın Cumhuriyet dönemi Türk edebiyatıyla ilgili kazanımları ve ÖSYM AYT Türk Dili ve Edebiyatı kapsamı esas alınarak, Türk edebiyatı tarihi alanındaki genel kabul görmüş bilgiler doğrultusunda özgün olarak hazırlanmıştır. Örnek sorular ve örnek parçalar özgündür. Cahit Sıtkı Tarancı'nın "Otuz Beş Yaş" şiirinden ve Ahmet Hamdi Tanpınar'ın "Ne İçindeyim Zamanın" şiirinden yalnızca birer iki dizelik kısa alıntı yapılmıştır. Toplulukların kadroları ve bazı eserlerin dönem sınıflandırmaları kaynaklara göre küçük farklılıklar gösterebilir.

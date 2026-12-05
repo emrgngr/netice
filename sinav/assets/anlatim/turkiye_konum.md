@@ -32,6 +32,8 @@ Enlem, bir yerin **iklimini** (sıcaklık, mevsimler, gündüz süresi) doğruda
 | Değişir mi? | Değişmez | Zamanla önemi değişebilir (ör. yeni enerji hatları) |
 | Başlıca sonuçları | Mevsimler, ışın açısı, gölge, gündüz süresi, yerel saat | Yükselti etkisi, deniz etkisi, jeopolitik önem, ticaret, turizm |
 
+**Sınav ipucu:** Soru kökünde derece, enlem, boylam, saat ya da ışın açısı geçiyorsa matematik konum; komşular, denizler, yer şekilleri, boğazlar ya da enerji yolları geçiyorsa özel konum aranmaktadır. Önce bu ayrımı yapmak çeldiricilerin yarısını eler.
+
 ## 2. Türkiye'nin Matematik Konumu
 
 ### Enlem ve boylam değerleri
@@ -54,11 +56,37 @@ Türkiye, yaklaşık olarak **36°–42° kuzey enlemleri** ile **26°–45° do
 
 Burada sık karıştırılan bir ayrıntı vardır: **Anadolu kıyılarının** en güney noktası Mersin'deki **Anamur Burnu**dur; ancak **Türkiye'nin** en güney noktası Hatay'daki Beysun Köyü'dür. Benzer biçimde Türkiye'nin **ana karadaki** en batı noktası Çanakkale'deki **Bababurnu**dur; adalar hesaba katıldığında en batı uç Gökçeada'daki Avlaka Burnu olur. Soruda "Anadolu Yarımadası", "kıyı" ya da "ana kara" ifadesine dikkat edilmelidir.
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıda Türkiye'nin uç noktaları (I–IV) ile bulundukları iller (a–d) verilmiştir.
+
+I. İnceburun
+
+II. Beysun Köyü
+
+III. Dilucu
+
+IV. Avlaka Burnu
+
+a) Iğdır — b) Çanakkale — c) Sinop — d) Hatay
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-c, II-d, III-a, IV-b
+B) I-c, II-a, III-d, IV-b
+C) I-d, II-c, III-a, IV-b
+D) I-c, II-d, III-b, IV-a
+E) I-b, II-d, III-a, IV-c
+---
+İnceburun Türkiye'nin en kuzey ucudur ve **Sinop**'tadır (I-c). Beysun Köyü en güney uçtur ve **Hatay**'ın Yayladağı ilçesindedir (II-d). Dilucu en doğu uçtur ve Nahçıvan sınırında, **Iğdır**'dadır (III-a). Avlaka Burnu en batı uçtur ve **Gökçeada (Çanakkale)**'dadır (IV-b). B ve C kuzey–güney uçlarını karıştırır; D doğu ile batıyı yer değiştirir; E ise kuzey ucunu Çanakkale'ye bağlar. Anamur Burnu'nun yalnızca Anadolu kıyılarının en güney noktası olduğu unutulmamalıdır. **Doğru cevap: A.**
+:::
+
 ### Yüzölçümü ve şekil
 
 Türkiye'nin yüzölçümü göllerle birlikte **yaklaşık 783 bin km²**dir. Topraklarının yaklaşık **%97'si Asya'da (Anadolu)**, yaklaşık **%3'ü Avrupa'da (Doğu Trakya)** bulunur. Doğu Trakya, Balkan Yarımadası'nın bir parçası olduğundan Türkiye aynı zamanda bir **Balkan ülkesi**dir. Yüzölçümü en büyük il **Konya**, en küçük il **Yalova**dır. En büyük ada **Gökçeada**dır; ikinci büyük Ege adası Bozcaada'dır.
 
 Türkiye'nin şekli **doğu–batı doğrultusunda uzanmış bir dikdörtgene** benzer. Doğu ile batı arasındaki kuş uçuşu uzaklık yaklaşık 1.600 km iken kuzey ile güney arasındaki uzaklık yaklaşık 666 km'dir. Bu şeklin iki önemli sonucu vardır: Doğu–batı yönünde **yerel saat farkı** büyüktür; kuzey–güney yönündeki **enlem farkı** ise görece küçük olduğundan, Türkiye'de sıcaklık farklarını enlemden çok **yükselti** ve **denizellik–karasallık** belirler.
+
+**Sınav ipucu:** "Kaç paralel/meridyen geçer?" sorusunda fark + 1 (7 paralel, 20 meridyen), "kaç derece fark vardır?" sorusunda yalnız çıkarma (6 enlem, 19 boylam) kullanılır. Uç nokta sorularında "Anadolu", "ana kara", "adalar dâhil" ifadelerinin altını çizin.
 
 ## 3. Enlemin (Paralellerin) Türkiye'ye Etkileri
 
@@ -110,7 +138,7 @@ Türkiye'nin orta kuşakta bulunması; **dört mevsimin belirgin** yaşanmasına
 
 Kısaca: 90°'den, bulunulan yer ile ışınların dik geldiği paralel arasındaki enlem farkı çıkarılır. Hesaplarda 23°27′ yerine çoğu zaman 23,5° alınır.
 
-:::ornek Örnek 1 — Işın açısı hesabı
+:::ornek Örnek 2 — Işın açısı hesabı
 Yaklaşık 40° K enlemindeki Ankara'da 21 Haziran ve 21 Aralık günlerinde öğle vakti Güneş ışınlarının geliş açıları arasındaki fark kaç derecedir? (Dönenceleri 23,5° alınız.)
 
 A) 23,5
@@ -129,6 +157,8 @@ Ardışık iki paralel arasındaki uzaklık her yerde **yaklaşık 111 km**dir. 
 Meridyenler arası uzaklık ise sabit değildir: Ekvator'da yaklaşık 111 km olan bu uzaklık, meridyenler kutuplarda birleştiği için kutuplara doğru azalır. Türkiye'nin enlemlerinde iki meridyen arası Ekvator'dakinden belirgin biçimde kısadır (yaklaşık 85–90 km). Bu yüzden doğu–batı uzaklığı hesaplanırken 111 km kullanılamaz.
 
 **Kutup Yıldızı'nın ufuk düzlemiyle yaptığı açı, bulunulan yerin enlemine eşittir.** Sinop'ta bu açı yaklaşık 42°, Antakya'da yaklaşık 36°'dir. Kuzeye gidildikçe açı büyür.
+
+**Sınav ipucu:** Enlem sorularında önce tarihi (21 Haziran, 21 Aralık, ekinokslar) ve ışınların dik geldiği paraleli belirleyin; geliş açısı = 90 − (iki paralel arasındaki fark) formülü hemen hemen her hesabı çözer. Sıcaklıkla ilgili şıklarda "yalnızca enlem" ifadesine şüpheyle bakın; Türkiye'de yükselti ve denizellik çoğu zaman daha belirleyicidir.
 
 ## 4. Boylamın (Meridyenlerin) Türkiye'ye Etkileri
 
@@ -153,7 +183,7 @@ Türkiye **2016'dan bu yana** yıl boyunca **UTC+3** saatini sabit olarak kullan
 - Kış aylarında özellikle **batı illerinde** sabahlar geç aydınlanır; doğu illerinde ise akşam erken kararır (ortak saate göre).
 - Kars'tan İzmir'e giden yolcu saatini değiştirmez, çünkü ülkenin her yerinde aynı ortak saat geçerlidir; ama iki ilin **yerel** saatleri farklıdır.
 
-:::ornek Örnek 2 — Yerel saat hesabı
+:::ornek Örnek 3 — Yerel saat hesabı
 A şehri 29° D, B şehri 41° D meridyeni üzerindedir. A'da yerel saat 10.15 iken B'de yerel saat ve aynı anda Türkiye'nin ortak saati (UTC+3) sırasıyla kaçtır?
 
 A) 11.03 – 11.19
@@ -167,6 +197,26 @@ E) 10.63 – 11.15
 Kontrol: B ile 45° D arasındaki fark 4° × 4 = 16 dakika; 11.03 + 0.16 = 11.19. Sonuç tutarlıdır. C seçeneği B'yi geri alarak (doğu–batı yönünü ters kurarak), E ise dakikaları 60'tan büyük bırakarak yapılan hatayı yansıtır. **Doğru cevap: A.**
 :::
 
+:::ornek Örnek 4 — Tablo yorumu
+Türkiye'deki K, L ve M merkezlerinin yaklaşık koordinatları şöyledir: K için 38° K enlemi – 27° D boylamı; L için 41° K enlemi – 33° D boylamı; M için 38° K enlemi – 44° D boylamı.
+
+| Merkez | Enlem | Boylam |
+|---|---|---|
+| K | 38° K | 27° D |
+| L | 41° K | 33° D |
+| M | 38° K | 44° D |
+
+Tabloya göre aşağıdakilerden hangisi doğrudur?
+
+A) K ile M'de Güneş aynı anda doğar.
+B) 21 Haziran'da gündüz süresi L'de K'dekinden kısadır.
+C) M'nin yerel saati K'nin yerel saatinden 68 dakika ileridir.
+D) 21 Mart'ta öğle vakti K ve M'de Güneş ışınlarının geliş açısı farklıdır.
+E) L'de ortak saat, K'deki ortak saatten 24 dakika ileridir.
+---
+K ile M arasındaki boylam farkı 44 − 27 = 17°'dir; 17 × 4 = **68 dakika** ve M doğuda olduğu için yerel saati ileridir (C). A yanlıştır; farklı boylamlarda Güneş önce doğudaki yerde (M) doğar. B yanlıştır; 21 Haziran'da Kuzey Yarım Küre'de kuzeye gidildikçe gündüz uzar, L daha kuzeydedir. D yanlıştır; K ve M aynı enlemde olduğundan aynı gün aynı geliş açısına sahiptir. E yanlıştır; Türkiye'nin her yerinde aynı ortak saat (UTC+3) kullanılır, 24 dakikalık fark yalnızca K ile L'nin **yerel** saatleri arasındadır. **Doğru cevap: C.**
+:::
+
 ### Ters soru tipi: saat farkından boylam bulmak
 
 Saat farkı verilip boylam farkı istendiğinde dakika cinsinden fark 4'e bölünür. Örneğin 1 saat 8 dakika = 68 dakika; 68 ÷ 4 = **17 boylam**. Ortak saat 12.36 iken yerel saatin 12.00 olduğu yerin boylamı: 36 dk ÷ 4 = 9°; 45 − 9 = **36° D**. Uluslararası saat sorularında ise saat dilimi farkı kullanılır: Türkiye (UTC+3) ile UTC−5 kullanan bir şehir arasında 8 saat fark vardır; Türkiye'de 12.00 iken orada 04.00'tür.
@@ -177,6 +227,8 @@ Aşağıdaki ayrımı ezberleyin:
 - **Aynı meridyendeki** iki yerde **yerel saat** ve **öğle anı** aynıdır. Gündüz süreleri ve ışın açıları farklıdır.
 - "Güneş'in Van'da İzmir'den önce doğması" boylamın; "Van'da kışın daha soğuk olması" ise yükseltinin (özel konumun) sonucudur. Sıcaklık farkını boylama bağlamayın.
 :::
+
+**Sınav ipucu:** Yerel saat sorularında iki adımı ayrı yazın: boylam farkı × 4 dakika, sonra yön (doğu ileri, batı geri). Dakika 60'ı aşarsa saate çevirmeyi unutmayın. "Ortak saat" geçen her soruda 45° D meridyeninin yerel saatini düşünün ve ortak saatin ülke içinde her yerde aynı olduğunu hatırlayın.
 
 ## 5. Türkiye'nin Özel (Göreceli) Konumu
 
@@ -195,6 +247,26 @@ Ancak denizlerin etkisi iç kesimlere her yerde aynı ölçüde ulaşamaz. **Kuz
 ### Türk Boğazları
 
 **İstanbul Boğazı** Karadeniz'i Marmara'ya, **Çanakkale Boğazı** Marmara'yı Ege'ye bağlar. Karadeniz'den Ege'ye giden bir gemi sırasıyla İstanbul Boğazı – Marmara Denizi – Çanakkale Boğazı yolunu izler. Türk Boğazları, Karadeniz'i dünya denizlerine bağlayan **tek su yolu** olduğundan Karadeniz'e kıyısı olan ülkelerin (Rusya, Ukrayna, Romanya, Bulgaristan, Gürcistan) açık denizlere ulaşımını doğrudan etkiler. Boğazlardan geçiş rejimi, **1936'da imzalanan Montrö Boğazlar Sözleşmesi** ile düzenlenmiştir. Sözleşme ticaret gemilerine barış zamanında geçiş serbestisi tanırken savaş gemilerinin geçişine çeşitli sınırlamalar getirir ve Boğazların denetimini Türkiye'ye bırakır.
+
+:::ornek Örnek 5 — Öncüllü
+Türk Boğazları ile ilgili olarak;
+
+I. Karadeniz'i dünya denizlerine bağlayan tek su yoludur.
+
+II. Boğazlardan geçiş rejimi 1936'da imzalanan Montrö Boğazlar Sözleşmesi ile düzenlenmiştir.
+
+III. Karadeniz'e kıyısı olan ülkelerin açık denizlere ulaşımını doğrudan etkiler.
+
+ifadelerinden hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Karadeniz'den Ege'ye ve oradan okyanuslara açılan tek doğal yol İstanbul Boğazı – Marmara – Çanakkale Boğazı hattıdır (I doğru). Geçiş rejimi 1936 tarihli **Montrö Boğazlar Sözleşmesi**'ne dayanır (II doğru). Rusya, Ukrayna, Romanya, Bulgaristan ve Gürcistan'ın ticaret ve donanma hareketleri bu yola bağlı olduğundan Boğazlar Türkiye'nin jeopolitik önemini artırır (III doğru). Öncüllerin hepsi doğru olduğundan yalnız birini ya da ikisini içeren seçenekler eksiktir. **Doğru cevap: E.**
+:::
 
 ### Komşular ve kara sınırları
 
@@ -225,7 +297,7 @@ Türkiye, dünyanın önemli petrol ve doğal gaz kaynaklarının bulunduğu **O
 
 Çok sayıda ülkeyle komşu olmak; Balkanlar, Kafkasya ve Orta Doğu gibi hareketli bölgelerin kesişiminde bulunmak; Boğazlara sahip olmak ve enerji yolları üzerinde yer almak Türkiye'nin **jeopolitik (siyasi-coğrafi) önemini** artırır. Aynı durum, komşu bölgelerdeki krizlerin (göç dalgaları, güvenlik sorunları) Türkiye'yi doğrudan etkilemesine de yol açar.
 
-:::ornek Örnek 3 — Konum türünü ayırt etme
+:::ornek Örnek 6 — Konum türünü ayırt etme
 Türkiye'de görülen;
 I. Güneş'in Iğdır'da Edirne'den yaklaşık bir saat önce doğması
 II. Karadeniz kıyılarının her mevsim yağışlı olması
@@ -242,13 +314,15 @@ E) III ve IV
 I, iki yer arasındaki **boylam** farkının; III, **enlem** farkının sonucudur. İkisi de matematik konumla açıklanır. II, nemli hava kütlelerinin kıyıya paralel dağlara çarpmasıyla (yer şekilleri ve denize komşuluk); IV ise kıyı dağlarının deniz etkisini engellemesiyle ilgilidir. Bu ikisi **özel konumun** sonucudur. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Komşu sorularında üç bilgi kalıbı sık döner: en uzun sınır Suriye, en kısa sınır Nahçıvan, Karadeniz'e kıyısı olan komşular Bulgaristan ve Gürcistan. Sınır kapısı–komşu ülke eşleştirmelerini (Kapıkule, Sarp, Gürbulak, Habur, Cilvegözü) mutlaka ezberleyin.
+
 ## 6. Matematik ve Özel Konumun Birlikte Değerlendirilmesi
 
 Gerçek coğrafi olaylarda çoğu zaman iki konum türü birlikte etkilidir. Örneğin Akdeniz kıyılarında turizm sezonunun Karadeniz'e göre uzun olması öncelikle **enlemle** (daha güneyde olma, ışınların daha dik gelmesi) açıklanır; ancak denize kıyısı olmak (özel konum) turizmin varlık koşuludur. Soruda "öncelikli", "temel" ya da "doğrudan" neden istendiğinde, karşılaştırılan iki yeri gerçekten ayıran etmen aranmalıdır: Antalya ile Samsun'un ikisi de kıyıdadır; aralarındaki farkı yaratan enlemdir.
 
 Benzer şekilde **aynı enlemde** bulunan iki yer arasındaki sıcaklık farkı matematik konumla açıklanamaz; çünkü bu iki yerde ışınlar aynı açıyla gelir. Ankara ile Erzurum yaklaşık aynı enlemdedir, ama Erzurum çok daha soğuktur. Bu farkın nedeni **yükselti**dir. Aynı enlemdeki Samsun ile Sivas karşılaştırıldığında ise kıyı–iç kesim farkı, yani **denize uzaklık** ve dağların deniz etkisini engellemesi öne çıkar.
 
-:::ornek Örnek 4 — Aynı enlem, farklı sıcaklık
+:::ornek Örnek 7 — Aynı enlem, farklı sıcaklık
 Ankara ve Erzurum yaklaşık aynı enlem üzerindedir. Buna göre bu iki şehir için aşağıdakilerden hangisi **büyük ölçüde aynıdır**?
 
 A) Ocak ayı ortalama sıcaklığı
@@ -260,7 +334,7 @@ E) Bitki örtüsünün yetişme süresi
 Aynı enlemdeki yerlerde aynı gün ışınların geliş açısı ve gündüz süresi aynıdır; bu nedenle D doğrudur. Ocak sıcaklığı, kar örtüsü süresi ve vejetasyon süresi **yükseltiye** bağlıdır; Erzurum daha yüksek olduğu için bu değerler farklıdır (A, C, E). Yerel saat ise **boylama** bağlıdır; Erzurum daha doğuda olduğu için yerel saati ileridir (B). **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 5 — Özel konumun ekonomik sonucu
+:::ornek Örnek 8 — Özel konumun ekonomik sonucu
 Aşağıdakilerden hangisi Türkiye'nin **özel konumunun** ekonomiye yansımalarından biri **değildir**?
 
 A) Boru hatlarıyla enerji taşımacılığından gelir elde edilmesi
@@ -272,7 +346,7 @@ E) Komşu ülkelerle sınır kapıları aracılığıyla ticaret yapılması
 D seçeneğinde anlatılan olgunlaşma farkı, kuzeye gidildikçe ışınların daha eğik gelmesi ve sıcaklığın azalmasıyla, yani **enlemle** (matematik konum) ilgilidir. A (enerji koridoru), B (denizlere kıyı), C (Boğazlar) ve E (komşular) özel konumun ekonomik sonuçlarıdır. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Uzaklık hesabı
+:::ornek Örnek 9 — Uzaklık hesabı
 Aynı meridyen üzerinde bulunan ve enlemleri 37° K ile 41° K olan iki yer arasındaki kuş uçuşu uzaklık yaklaşık kaç km'dir? Bu iki yerden hangisinde 21 Aralık'ta gündüz daha uzundur?
 
 A) 444 km – 41° K'deki yer
@@ -283,6 +357,8 @@ E) 444 km – Gündüz süreleri eşittir
 ---
 Enlem farkı 41 − 37 = 4°; 4 × 111 = **444 km**. 21 Aralık'ta Kuzey Yarım Küre'de kuzeye gidildikçe gündüz kısalır; bu nedenle gündüz **güneydeki (37° K)** yerde daha uzundur. A, 21 Haziran için doğru olurdu; E ise aynı meridyende yerel saatin eşit olmasıyla gündüz süresini karıştırır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Aynı enlemde olup farklı sıcaklık, kar süresi veya bitki örtüsü gösteren iki yer verilirse açıklama hiçbir zaman enlem olamaz; yükselti, denizellik ya da dağların uzanışı aranır. Aynı enlemde eşit kalan şeyler yalnızca ışın açısı ve gündüz süresidir.
 
 ## 7. Özet Tablo
 
@@ -307,6 +383,8 @@ Enlem farkı 41 − 37 = 4°; 4 × 111 = **444 km**. 21 Aralık'ta Kuzey Yarım 
 **Enlem → iklim, boylam → zaman.** Işın açısı, gölge, gündüz süresi, mevsim, kar sınırı ve Kutup Yıldızı enlemdir; yerel saat, Güneş'in doğuş–batış anı ve saat farkı boylamdır. Yükselti, deniz, Boğazlar, komşular, yer altı kaynakları ve enerji hatları ise **özel konum**dur. "Her boylam 4 dakika, her paralel 111 km, ortak saat 45° D."
 :::
 
+**Sınav ipucu:** Özet tabloyu sınavdan önce "sonuç → konum türü" biçiminde ters çevirerek tekrar edin: bir olgu okuduğunuzda hangi konuma ait olduğunu iki saniyede söyleyebiliyorsanız konu oturmuş demektir.
+
 ## 8. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -318,7 +396,7 @@ Enlem farkı 41 − 37 = 4°; 4 × 111 = **444 km**. 21 Aralık'ta Kuzey Yarım 
 5. **Sınır, komşu ve uç nokta bilgileri:** Uç noktalar, en uzun–en kısa sınır, sınır antlaşmaları, sınır kapısı–il–ülke eşleştirmeleri.
 6. **Jeopolitik yorum:** Boğazlar, enerji hatları, ticaret yolları ve komşu bölgelerdeki gelişmelerin Türkiye'ye etkileri.
 
-:::ornek Örnek 7 — Saat dilimi ve ortak saat yorumu
+:::ornek Örnek 10 — Saat dilimi ve ortak saat yorumu
 Türkiye'de kış aylarında aşağıdaki illerden hangisinde, ortak saate göre, sabah Güneş **en geç** doğar?
 
 A) Van
@@ -336,6 +414,8 @@ Güneş önce doğudaki yerlerde doğar. Ülkenin her yerinde aynı ortak saat k
 - Her gün üç–dört yerel saat ve ışın açısı sorusu çözün; bu soru tipleri işlem hatasına açıktır ve düzenli pratikle kolaylaşır.
 - Sınır kapılarını il ve komşu ülke ile birlikte bir tabloya yazın; "Sarp–Gürcistan, Gürbulak–İran, Habur–Irak, Cilvegözü–Suriye, Kapıkule–Bulgaristan" eşleştirmeleri sık sorulur.
 - Uygulamadaki hap bilgi kartlarıyla "aynı enlem–aynı meridyen" karşılaştırmasını düzenli tekrar edin.
+
+**Sınav ipucu:** İşlem sorularında seçeneklere bakmadan önce kendi sonucunuzu bulun; çeldiriciler çoğunlukla yön hatasının (doğu–batı) ya da fark + 1 karışıklığının sonucudur.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Coğrafya Dersi Öğretim Programı'nın Türkiye'nin coğrafi konumu ile ilgili kazanımları ve KPSS Genel Kültür–Coğrafya kapsamı esas alınarak, genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Uç nokta koordinatları, yüzölçümü, kıyı ve sınır uzunlukları ölçüm yöntemine göre kaynaklarda küçük farklarla verilebilir; sınavlarda yuvarlatılmış değerler esas alınır. Boğazlardan geçiş rejimi Montrö Boğazlar Sözleşmesi'ne (1936) dayanır.

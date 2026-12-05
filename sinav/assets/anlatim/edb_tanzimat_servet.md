@@ -33,9 +33,33 @@ Tanzimat aydınları gazeteyi bir **eğitim aracı** olarak gördü. Halkı bilg
 | Hürriyet (1868) | Namık Kemal ve Ziya Paşa'nın yurt dışında (Londra'da) çıkardığı gazete |
 | İbret | Namık Kemal'in yazılarıyla öne çıkan gazete |
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıda Tanzimat dönemi basınına ait bazı gazeteler (I–III) ile önemleri (a–c) verilmiştir.
+
+I. Takvim-i Vekayi
+
+II. Tercüman-ı Ahval
+
+III. Hürriyet
+
+a) Namık Kemal ve Ziya Paşa'nın yurt dışında (Londra'da) çıkardığı gazete — b) İlk resmî Türk gazetesi — c) İlk özel Türk gazetesi ve Tanzimat edebiyatının başlangıcı
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-b, II-c, III-a
+B) I-c, II-b, III-a
+C) I-b, II-a, III-c
+D) I-a, II-c, III-b
+E) I-c, II-a, III-b
+---
+**Takvim-i Vekayi** (1831) devletin çıkardığı ilk **resmî** Türk gazetesidir (I-b). **Tercüman-ı Ahval** (1860), Şinasi ile Agâh Efendi'nin çıkardığı ilk **özel** Türk gazetesidir ve Tanzimat edebiyatının başlangıcı kabul edilir (II-c). **Hürriyet** (1868) ise Namık Kemal ve Ziya Paşa'nın Londra'da çıkardığı gazetedir (III-a). B ve E resmî ile özel gazeteyi karıştırır; C ve D ise Hürriyet'i yanlış yere koyar. "İlk resmî" ve "ilk özel" ayrımı bu konunun klasik tuzağıdır. **Doğru cevap: A.**
+:::
+
 ### Batı'dan alınan yeni türler
 
 Tanzimat'la birlikte Türk edebiyatına Batı'dan şu türler girdi: **roman, hikâye, tiyatro, makale, eleştiri, gazete yazısı (fıkra), anı**. Bu türlerin ilk örnekleri teknik açıdan kusurlu olsa da Türk edebiyatının yönünü kalıcı olarak değiştirmiştir.
+
+**Sınav ipucu:** Başlangıç sorularında "1839 Tanzimat Fermanı" ile "1860 Tercüman-ı Ahval" tarihlerini karıştırmayın: Ferman siyasi dönemi, gazete ise edebî dönemi başlatır. Batı'dan alınan türler (roman, hikâye, tiyatro, makale, eleştiri, anı) "Tanzimat'ın getirdiği yenilikler" sorularının cevabıdır.
 
 ## 2. Tanzimat Edebiyatının Genel Özellikleri
 
@@ -48,6 +72,20 @@ Tanzimat'la birlikte Türk edebiyatına Batı'dan şu türler girdi: **roman, hi
 - Konular: **Esaret**, **görücü usulüyle evlilik**, **yanlış Batılılaşma**, **kadın hakları**, **vatan ve hürriyet**, **kölelik ve cariyelik**.
 
 Tanzimat edebiyatı, sanat anlayışı ve dönemin siyasi koşullarına göre **iki kuşakta** incelenir. Kuşaklar arasındaki çizgi genellikle **1876** (Kanun-ı Esasi ve ardından gelen baskı dönemi) olarak kabul edilir.
+
+:::ornek Örnek 2 — Olumsuz kök
+Aşağıdakilerden hangisi Tanzimat edebiyatının genel özelliklerinden biri **değildir**?
+
+A) Edebiyatın toplumu eğitmek için bir araç olarak görülmesi
+B) Romantizm etkisinin baskın olması, tesadüf ve olağanüstülüklere sık yer verilmesi
+C) Şiirde aruz ve divan biçimleri sürerken vatan, hürriyet, adalet gibi yeni konuların işlenmesi
+D) Batılı roman tekniğinin kusursuz uygulanması ve yazarın kendini tamamen gizlemesi
+E) Esaret, görücü usulüyle evlilik ve yanlış Batılılaşma gibi toplumsal konuların işlenmesi
+---
+A, B, C ve E Tanzimat edebiyatının bilinen özellikleridir. Tanzimat romanında ise **yazar sık sık araya girer**, okura seslenir ve olayları yorumlar; olay örgüsü zayıf, kişiler tek boyutludur. Batılı tekniğin başarıyla uygulanması ve yazarın kendini gizlemesi Tanzimat'ın değil, **Servetifünun** romanının (özellikle Halit Ziya'nın) özelliğidir (D). **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Tanzimat'ta değişimin "biçimden çok içerikte" olduğunu unutmayın: Şiirde aruz ve divan biçimleri sürer, konu yenilenir. Kuşaklar arası sınır olarak 1876 tarihini, birinci kuşak için "toplum için sanat", ikinci kuşak için "sanat için sanat" ilkesini hatırlayın.
 
 ## 3. Birinci Kuşak: Toplum İçin Sanat
 
@@ -111,7 +149,7 @@ Halkı eğitmek ve ona okuma alışkanlığı kazandırmak için çok sayıda ro
 "İlk roman" ifadesini mutlaka sıfatıyla okuyun. **İlk çeviri roman**: Telemak (Yusuf Kâmil Paşa). **İlk yerli roman**: Taaşşuk-ı Talat ve Fıtnat (Şemsettin Sami). **İlk edebî roman**: İntibah (Namık Kemal). **İlk tarihî roman**: Cezmi (Namık Kemal). **İlk realist roman**: Araba Sevdası (Recaizade Mahmut Ekrem). **İlk psikolojik roman**: Eylül (Mehmet Rauf). Ayrıca **Vatan yahut Silistre bir tiyatrodur**, roman değil.
 :::
 
-:::ornek Örnek 1 — Sanatçı–eser
+:::ornek Örnek 3 — Sanatçı–eser
 Aşağıdaki eserlerden hangisi Namık Kemal'e **ait değildir**?
 
 A) İntibah
@@ -122,6 +160,8 @@ E) Harabat
 ---
 **Harabat**, Ziya Paşa'nın divan şiirinden örnekler topladığı üç ciltlik antolojidir. Namık Kemal bu eseri **Tahrib-i Harabat** ile eleştirmiştir; adlarının benzerliği bu soruyu çeldirici kılar. İntibah ve Cezmi Namık Kemal'in romanları, Vatan yahut Silistre ise tiyatrosudur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Birinci kuşakta "ilk"ler sık sorulur: Şair Evlenmesi (ilk yerli tiyatro, Şinasi), Letaif-i Rivayat (ilk hikâye denemeleri, Ahmet Mithat), Taaşşuk-ı Talat ve Fıtnat (ilk yerli roman, Şemsettin Sami), İntibah (ilk edebî roman, Namık Kemal). Ziya Paşa'yı Terkib-i Bent, Terci-i Bent ve Harabat ile hatırlayın.
 
 ## 4. İkinci Kuşak: Sanat İçin Sanat
 
@@ -169,7 +209,7 @@ E) Harabat
 
 Tanzimat'ın ikinci kuşağında yeni edebiyatı savunanlar (Recaizade, Abdülhak Hamit çevresi) ile eski edebiyatı savunanlar (Muallim Naci ve çevresi) arasında tartışmalar yaşanmıştır. Tartışmanın bilinen başlıklarından biri **kafiye**dir: Eskiler kafiyenin **göz için** (yazılışa göre) olması gerektiğini, yeniler (Recaizade) ise **kulak için** (söylenişe göre) olması gerektiğini savunmuştur. Bu tartışmalar Servetifünun'un doğuşunu hazırlamıştır.
 
-:::ornek Örnek 2 — Kuşak karşılaştırması
+:::ornek Örnek 4 — Kuşak karşılaştırması
 Tanzimat edebiyatının ikinci kuşağıyla ilgili aşağıdaki yargılardan hangileri doğrudur?
 
 I. "Sanat için sanat" anlayışı ağır basmıştır.
@@ -185,6 +225,8 @@ E) I, II ve III
 İkinci kuşak, 1876 sonrasının baskı ortamında toplumsal konulardan uzaklaşmış, bireysel konulara ve "sanat için sanat" anlayışına yönelmiştir (I ve II doğru). Dilleri ise birinci kuşağa göre **ağırlaşmıştır**; bu nedenle III yanlıştır. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** İkinci kuşakta Recaizade Mahmut Ekrem'in Araba Sevdası (ilk realist roman) ve Talim-i Edebiyat'ı, Abdülhak Hamit'in Makber'i ve tiyatroları, Sami Paşazade Sezai'nin Sergüzeşt'i, Nabizade Nazım'ın Karabibik'i (köy hayatını işleyen ilk eser) en sık sorulan eserlerdir. Muallim Naci eski edebiyatın savunucusu olarak eski–yeni tartışmasında anılır.
+
 ## 5. Tanzimat'ta Türler: Kısa Değerlendirme
 
 | Tür | Gelişim ve ilk örnekler |
@@ -196,6 +238,28 @@ E) I, II ve III
 | Makale ve eleştiri | Şinasi'nin mukaddimesi ilk makale; Tahrib-i Harabat, Takip gibi eleştiriler |
 
 Tanzimat tiyatrosu, **Gedikpaşa Tiyatrosu** gibi sahnelerde oynanan oyunlarla gelişmiştir. Ahmet Vefik Paşa'nın Molière uyarlamaları, Batı komedisinin yerli ortama aktarılması açısından önemlidir.
+
+:::ornek Örnek 5 — Kronolojik sıralama
+Aşağıdaki eserlerin Türk romanının gelişimindeki yerine göre (çeviri roman → ilk yerli roman → ilk edebî roman → ilk realist roman) doğru sıralanışı hangisidir?
+
+I. İntibah
+
+II. Telemak (çeviri)
+
+III. Araba Sevdası
+
+IV. Taaşşuk-ı Talat ve Fıtnat
+
+A) IV – II – I – III
+B) II – IV – I – III
+C) II – I – IV – III
+D) IV – I – II – III
+E) II – IV – III – I
+---
+Türk romanı önce **çeviri** ile başlar: Yusuf Kâmil Paşa'nın Fénelon'dan çevirdiği **Telemak** (II). İlk **yerli** roman Şemsettin Sami'nin **Taaşşuk-ı Talat ve Fıtnat**'ıdır (IV). İlk **edebî** roman Namık Kemal'in **İntibah**'ıdır (I). İlk **realist** roman ise Recaizade Mahmut Ekrem'in **Araba Sevdası**'dır (III). Bu sıralama B'de verilmiştir. A ve D çeviriyi yerli romandan sonraya atar; C, İntibah ile Taaşşuk-ı Talat ve Fıtnat'ın yerini değiştirir; E ise ilk edebî romanı realist romandan sonraya koyar. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Türlerin gelişim sırasını "çeviri → yerli → edebî → realist" kalıbıyla öğrenin. Hikâyede Letaif-i Rivayat'tan Küçük Şeyler'e, tiyatroda Şair Evlenmesi'nden Hamit'in okunmak için yazılmış oyunlarına uzanan çizgi de aynı mantıkla sorulur.
 
 ## 6. Servetifünun (Edebiyat-ı Cedide)
 
@@ -280,7 +344,7 @@ Servetifünun'un ve Türk romanının Batılı anlamdaki en önemli romancısıd
 - **Ahmet Hikmet Müftüoğlu**: **Çağlayanlar** (hikâye) ve **Haristan ve Gülistan**; Servetifünun içinde **millî** duyarlılığı ve Türkçülük düşüncesiyle ayrılır.
 - **Süleyman Nazif**: Topluluğun çevresinde yer almış, daha çok makale ve hitabet üslubuyla tanınmıştır.
 
-:::ornek Örnek 3 — Servetifünun özellikleri
+:::ornek Örnek 6 — Servetifünun özellikleri
 Servetifünun edebiyatıyla ilgili aşağıdakilerden hangisi **yanlıştır**?
 
 A) "Sanat için sanat" anlayışı benimsenmiştir.
@@ -295,6 +359,8 @@ Servetifünuncular **aruz** ölçüsünü kullanmış ve Arapça-Farsça sözcü
 :::dikkat Sık yapılan hata
 Servetifünun'un dağılmasına yol açan makale "**Edebiyat ve Hukuk**"tur ve onu **çeviren** Hüseyin Cahit'tir (yazarı Fransızdır). Ayrıca topluluk "kuruldu" sorularında **1896** ve **Tevfik Fikret**'in dergiyi yönetmeye başlaması; "dağıldı" sorularında **1901** esas alınır. Derginin kendisi bu tarihten önce de yayımlanıyordu; 1896 topluluğun kuruluşudur, derginin değil.
 :::
+
+**Sınav ipucu:** Servetifünun'u Tanzimat'tan ayıran ipuçları şunlardır: sanat için sanat, ağır ve süslü dil, Batılı tekniğin başarıyla uygulanması, karamsarlık ve kaçış teması, serbest müstezat ve sone. Konular İstanbul'un üst sınıfına ve bireyin iç dünyasına daralır; bunun bir nedeni II. Abdülhamit dönemindeki sansürdür.
 
 ## 7. Fecriati
 
@@ -331,7 +397,7 @@ Ahmet Haşim, Fecriati dağıldıktan sonra da hiçbir topluluğa katılmadan, *
 - **Yakup Kadri Karaosmanoğlu** ve **Refik Halit Karay**: Önce Fecriati'de yer almış, daha sonra **Millî Edebiyat** anlayışına geçmiştir.
 - **Fuat Köprülü**: Başlangıçta topluluk içinde yer almış, sonra Millî Edebiyat çizgisine yönelmiştir.
 
-:::ornek Örnek 4 — Fecriati
+:::ornek Örnek 7 — Fecriati
 Fecriati topluluğuyla ilgili aşağıdakilerden hangisi **yanlıştır**?
 
 A) II. Meşrutiyet'ten sonra, 1909'da kurulmuştur.
@@ -342,6 +408,8 @@ E) En önemli şairi Ahmet Haşim'dir.
 ---
 Millî konular, hece ölçüsü ve sade dil **Millî Edebiyat** akımının (Genç Kalemler) ilkeleridir. Fecriati bireyci, sanat için sanat anlayışında ve Servetifünun çizgisinde bir topluluktur; aruz ve ağır dili sürdürmüştür. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Fecriati'yi "Sanat şahsi ve muhteremdir." ilkesi, 1909 beyannamesi ve II. Meşrutiyet ortamıyla hatırlayın. Topluluğun kalıcı başarısı sınırlıdır; Ahmet Haşim ise sembolist şiiriyle topluluktan bağımsız bir değer kazanmıştır.
 
 ## 8. Üç Dönemin Karşılaştırması
 
@@ -354,6 +422,29 @@ Millî konular, hece ölçüsü ve sade dil **Millî Edebiyat** akımının (Gen
 | Etkilenilen akım | Romantizm, kısmen realizm | Realizm, natüralizm, parnasizm, sembolizm | Sembolizm |
 | Teknik | Yazar araya girer, kusurlar var | Batılı teknik başarıyla uygulanır | Şiirde sembolist teknik |
 | Siyasi ortam | Tanzimat ve Islahat; 1876 sonrası baskı | II. Abdülhamit baskısı | II. Meşrutiyet özgürlüğü |
+
+:::ornek Örnek 8 — Tablo yorumu
+Aşağıdaki tabloda Servetifünun ve Fecriati dönemlerinin bazı özellikleri verilmiştir.
+
+| Ölçüt | Servetifünun | Fecriati |
+|---|---|---|
+| Sanat anlayışı | Sanat için sanat | Sanat şahsi ve muhteremdir |
+| Dil | Ağır, süslü | Ağır |
+| Etkilenilen akımlar | Realizm, natüralizm, parnasizm, sembolizm | Sembolizm |
+| Siyasi ortam | II. Abdülhamit baskısı | II. Meşrutiyet özgürlüğü |
+
+Tabloya göre aşağıdakilerden hangisi **söylenemez**?
+
+A) Fecriati, Servetifünun'dan farklı olarak sanatı topluma hizmetin aracı olarak görmüştür.
+B) İki topluluk da sade dil yerine ağır bir dil kullanmıştır.
+C) Fecriati'nin yararlandığı akım Servetifünun'un etkilendiği akımlar arasında da yer alır.
+D) İki topluluk farklı siyasi ortamlarda ortaya çıkmıştır.
+E) Servetifünun daha çok sayıda Batı akımından etkilenmiştir.
+---
+Tabloda Fecriati'nin "Sanat şahsi ve muhteremdir." ilkesini benimsediği görülür; bu, sanatın topluma hizmet aracı olduğu anlayışının tam tersidir. Fecriati de Servetifünun gibi "sanat için sanat" çizgisindedir (A söylenemez). İkisinin de dili ağırdır (B); sembolizm her iki topluluğun etkilendiği akımlar arasındadır (C); biri baskı, diğeri özgürlük ortamında doğmuştur (D); Servetifünun dört akımdan, Fecriati ise bir akımdan etkilenmiştir (E). **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Üç dönem karşılaştırmasında "sanat anlayışı, dil, ölçü, akım, siyasi ortam" sütunlarını tek tek okuyun. Fecriati ile Servetifünun'u ayıran en belirgin fark sanat anlayışı değil, siyasi ortam ve topluluğun etkisidir.
 
 ## 9. Özet Tablo: Sanatçı–Eser ve İlkler
 
@@ -382,6 +473,8 @@ Millî konular, hece ölçüsü ve sade dil **Millî Edebiyat** akımının (Gen
 **Şinasi şairi evlendirdi** (Şair Evlenmesi), **Kemal vatanı uyandırdı** (İntibah = uyanış), **Ekrem Bihruz'u arabaya bindirdi** (Araba Sevdası), **Sezai küçük şeyleri anlattı** (Küçük Şeyler), **Rauf eylülde iç dünyaya daldı** (Eylül). • **1860 başlar, 1896 Fikret gelir, 1901 Hukuk dağıtır, 1909 şafak söker** (Fecr-i Âtî = geleceğin şafağı).
 :::
 
+**Sınav ipucu:** "İlkler" listesini bir kartta toplayın ve sınavdan önce iki kez yazarak tekrar edin; Tanzimat–Servetifünun sorularının önemli bir kısmı bu listeden gelir.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -392,7 +485,7 @@ Millî konular, hece ölçüsü ve sade dil **Millî Edebiyat** akımının (Gen
 4. **Eserin konusu:** Sergüzeşt esaret, Felatun Bey ile Rakım Efendi ve Araba Sevdası yanlış Batılılaşma, Taaşşuk-ı Talat ve Fıtnat ve Şair Evlenmesi görücü usulü evlilik.
 5. **Neden-sonuç:** Servetifünun karamsarlığının nedeni (baskı rejimi), topluluğun dağılma nedeni, Fecriati'nin kısa ömürlü olması.
 
-:::ornek Örnek 5 — Eser–konu eşleştirmesi
+:::ornek Örnek 9 — Eser–konu eşleştirmesi
 Aşağıdaki eser–konu eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Şair Evlenmesi — Görücü usulüyle evlilik
@@ -404,7 +497,7 @@ E) Vatan yahut Silistre — Kadın hakları ve eğitimi
 **Vatan yahut Silistre**, Kırım Savaşı sırasındaki **Silistre savunmasını** konu alan, **vatan sevgisi** ve kahramanlık temalı bir tiyatrodur. Diğer eşleştirmeler doğrudur: Şair Evlenmesi görücü usulünü, Sergüzeşt cariyeliği, Araba Sevdası ile Felatun Bey ile Rakım Efendi ise yanlış Batılılaşmayı işler. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 6 — Neden-sonuç
+:::ornek Örnek 10 — Neden-sonuç
 Servetifünun sanatçılarının eserlerinde karamsarlık, hayal-hakikat çatışması ve uzak ülkelere kaçış özleminin belirgin olmasının temel nedeni aşağıdakilerden hangisidir?
 
 A) Halk edebiyatına duyulan ilgi
@@ -421,6 +514,8 @@ Servetifünun dönemi, II. Abdülhamit'in **baskı ve sansür** yönetimine denk
 - Sanatçıları dört sütunlu kartlarla çalışın: **sanatçı – roman/hikâye – şiir – tiyatro/eleştiri**. Böylece "hangisi tiyatrodur?" türündeki sorularda tür ayrımını da yapabilirsiniz.
 - "İlk" tablosunu her gün bir kez kapatıp doldurun; sıfatlarla eserleri eşleştirin.
 - Dönemleri bir zaman şeridine yerleştirin (1860 – 1876 – 1896 – 1901 – 1909 – 1912) ve her tarihin yanına bir olay yazın. Bu şerit, Millî Edebiyat konusuna geçerken de işinize yarayacaktır.
+
+**Sınav ipucu:** Eser adı verilen sorularda önce dönemi, sonra kuşağı belirleyin; seçeneklerde aynı döneme ait iki sanatçı varsa eserin konusu (esaret, aşk, yanlış Batılılaşma, köy) son kararı verdirir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Türk Dili ve Edebiyatı Dersi Öğretim Programı'nın Tanzimat, Servetifünun ve Fecriati kazanımları ile ÖSYM AYT Türk Dili ve Edebiyatı kapsamı esas alınarak, alanda genel kabul gören edebiyat tarihi bilgisi doğrultusunda özgün olarak hazırlanmıştır. "İlk" nitelemeleri (ör. ilk yerli roman, ilk tarihî roman) ve topluluğun dağılış tarihleri kaynaklara göre farklılık gösterebilir; burada ders kitaplarında yaygın kabul gören bilgiler esas alınmıştır. Alıntılanan dizeler telif süresi dolmuş şairlere aittir ve kısa tutulmuştur.

@@ -16,6 +16,8 @@ Kur'an, Hz. Muhammed'in insanüstü bir varlık olmadığını, insanlar gibi bi
 
 Hz. Muhammed'in hayatını anlatan ilim dalına **siyer**, onun söz, davranış ve onaylarını konu edinen ilim dalına ise **hadis** denir. Bu konudaki bilgiler başta Kur'an olmak üzere hadis ve siyer kaynaklarından öğrenilir.
 
+**Sınav ipucu:** Bu konudaki soruların büyük bölümü bir olay ya da hadis verip onun hangi ahlaki özelliği (doğruluk, merhamet, adalet, istişare, tevazu vb.) örneklediğini sorar. Olayı okurken "Burada öne çıkan davranış nedir?" sorusunu kendinize sorun.
+
 ## 2. Hayatının Ana Hatları
 
 | Dönem / olay | Tarih (genel kabule göre) | Not |
@@ -51,6 +53,20 @@ E) III - IV - I - II
 Hilfu'l-Fudûl'a katılım gençlik yıllarında, Hacerülesved hakemliği 35 yaşında, yani ikisi de peygamberlikten **önce** gerçekleşmiştir; önce Hilfu'l-Fudûl gelir. Hicret 622'de, Mekke'nin fethi 630'da olmuştur. Doğru sıra: III - IV - II - I. **Doğru cevap: A.**
 :::
 
+:::ornek Örnek 2 — Olumsuz kök
+Aşağıdaki olaylardan hangisi Hz. Muhammed'in peygamberlik hayatının **Medine döneminde** gerçekleşmemiştir?
+
+A) Bedir Savaşı'nın yapılması
+B) Hudeybiye Antlaşması'nın imzalanması
+C) Hira mağarasında ilk vahyin gelmesi
+D) Hendek Savaşı'nın yapılması
+E) Mekke'nin fethedilmesi
+---
+Medine dönemi 622'deki hicretle başlar ve 632'deki vefata kadar sürer. Bedir (624), Hendek (627), Hudeybiye (628) ve Mekke'nin fethi (630) bu dönemdedir. Mekke'nin fethi Mekke'de gerçekleşmiş olsa da peygamberliğin Medine döneminde yer alır; yer adına aldanılmamalıdır (E). İlk vahiy ise 610'da, Hz. Muhammed 40 yaşındayken Hira mağarasında gelmiştir ve **Mekke döneminin** başlangıcıdır (C). **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Kronoloji sorularında 571 (doğum), 610 (ilk vahiy), 622 (hicret), 630 (Mekke'nin fethi), 632 (vefat) tarihlerini çapa olarak kullanın; diğer olayları bunların arasına yerleştirin. Olayın gerçekleştiği şehir ile ait olduğu dönem her zaman aynı değildir.
+
 ## 3. Güzel Örnek (Üsve-i Hasene) ve Temel Ayetler
 
 ### Üsve-i hasene
@@ -73,6 +89,8 @@ Ayet, Hz. Muhammed'in örnekliğinin **inanç, ibadet ve ahlakı** kapsayan büt
 | Ahzâb 40 | O, Allah'ın elçisi ve peygamberlerin sonuncusudur. | Son peygamber oluşu |
 
 Hz. Âişe'ye Hz. Peygamber'in ahlakı sorulduğunda **"Onun ahlakı Kur'an idi."** cevabını verdiği nakledilir. Bu söz, Hz. Muhammed'in Kur'an'ın öğrettiği değerleri hayatında eksiksiz uyguladığını, adeta "yaşayan bir Kur'an" olduğunu anlatır. Hz. Muhammed'in kendisi de *"Ben ancak güzel ahlakı tamamlamak için gönderildim."* buyurmuştur.
+
+**Sınav ipucu:** "Üsve-i hasene" kavramı sorulduğunda Ahzâb suresindeki "güzel örnek" ifadesini, "yüce ahlak" sorulduğunda Kalem suresindeki ifadeyi, "âlemlere rahmet" sorulduğunda Enbiyâ suresini hatırlayın; ayet–kavram eşleştirmeleri sık sorulur.
 
 ## 4. Peygamberin Görevleri ve Sünnet
 
@@ -108,7 +126,7 @@ Hadis ile sünnet kavramları birbirine yakındır: **Hadis**, Hz. Peygamber'in 
 - İnsan olarak örnek alınması, onun ilahlaştırılması anlamına gelmez; Kur'an onun "sizin gibi bir insan" olduğunu vurgular (Kehf 110).
 :::
 
-:::ornek Örnek 2 — Görevler
+:::ornek Örnek 3 — Görevler
 Aşağıdakilerden hangisi Hz. Muhammed'in **Kur'an'ı açıklama (tebyin)** görevine örnek gösterilebilir?
 
 A) Gençliğinde ticaretle uğraşması
@@ -119,6 +137,8 @@ E) Hicret sırasında Hz. Ebubekir ile yolculuk etmesi
 ---
 Kur'an'da namaz emredilmiş, ancak nasıl kılınacağı ayrıntılı olarak anlatılmamıştır. Hz. Peygamber'in namazı uygulamalı göstermesi, Kur'an'ın genel bir emrini açıklaması anlamına gelir. A ve C onun hayatından olaylardır; D ve E ise biyografik bilgilerdir. Bunlar Kur'an'ı açıklama görevine örnek değildir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Görevler sorularında "tebliğ" (vahyi eksiksiz ulaştırmak), "tebyin" (açıklamak), "örnek olmak" (temsil) ve "hüküm bildirmek" kavramlarını birbirinden ayırın; "vahyi değiştirmek" ya da "vahye ekleme yapmak" içeren şıklar her zaman yanlıştır. Sünnetin "söz, fiil, takrir" türleri de ayrı bir eşleştirme sorusu olarak gelebilir.
 
 ## 5. Doğruluk ve Güvenilirlik
 
@@ -132,6 +152,22 @@ Doğruluk ve güvenilirliğinin örnekleri:
 - **Ticaret hayatı:** Hz. Hatice'nin kervanını yönetirken gösterdiği dürüstlük, ona olan güveni artırmıştır.
 
 Hz. Muhammed, doğruluğu imanla, yalanı ise nifakla (ikiyüzlülükle) ilişkilendirmiştir. Onun bir hadisinde Müslümanın, **elinden ve dilinden insanların güvende olduğu kimse** olduğu bildirilir.
+
+:::ornek Örnek 4 — Vaka/senaryo
+Hicret gecesi Hz. Muhammed'in evi, onu öldürmek isteyen kişilerce kuşatılmıştı. Hz. Muhammed buna rağmen Hz. Ali'yi evde bırakarak Mekkelilerin kendisine emanet ettiği eşyaları sahiplerine geri vermesini istedi. Oysa bu eşyaların sahiplerinin çoğu onun peygamberliğini kabul etmemiş kişilerdi.
+
+Bu olay Hz. Muhammed'in öncelikle hangi özelliğini örneklendirir?
+
+A) Cesaret ve kararlılığını
+B) İstişareye verdiği önemi
+C) Doğruluk ve güvenilirliğini
+D) Tevazu ve alçakgönüllülüğünü
+E) Çalışkanlığını
+---
+Olayın merkezinde **emanete riayet** vardır: Hz. Peygamber, canına kastedildiği bir gecede bile ve kendisine inanmayan insanlara karşı emanetlere hıyanet etmemiştir. Bu, onun "Muhammedü'l-Emîn" lakabıyla anılmasını sağlayan **doğruluk ve güvenilirliğinin** en güçlü örneğidir (C). Olayda tehlike altındaki bir kararlılık sezilse de soruda vurgulanan davranış emanetlerin teslimidir (A). Herhangi bir danışma (B), alçakgönüllülük (D) ya da emek ve kazançla ilgili bir durum (E) anlatılmamaktadır. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** "Muhammedü'l-Emîn" lakabı, Safa tepesi konuşması, emanetlerin Hz. Ali aracılığıyla iadesi ve ticaretteki dürüstlüğü doğruluk–güvenilirlik sorularının anahtar örnekleridir. Lakabın peygamberlikten önce, inanmayanlarca da verildiği bilgisine dikkat edin.
 
 ## 6. Merhamet ve Affedicilik
 
@@ -152,7 +188,7 @@ Hz. Muhammed, doğruluğu imanla, yalanı ise nifakla (ikiyüzlülükle) ilişki
 - **Mekke'nin fethi:** Yıllarca kendisine ve Müslümanlara eziyet eden, onları yurtlarından çıkaran, savaş açan Mekkelilere fetih gününde **genel af** ilan etti. Rivayetlere göre onlara, Hz. Yusuf'un kardeşlerine söylediği "Bugün size kınama yok" sözünü hatırlattı.
 - **Kişisel kötülüklere karşı:** Kendisine kaba davrananlara sabırla karşılık verdi; kişisel olarak intikam almadı.
 
-:::ornek Örnek 3 — Davranış ve özellik
+:::ornek Örnek 5 — Davranış ve özellik
 Hz. Muhammed'in Taif'te taşlanıp yaralandığı hâlde Taif halkına beddua etmeyip onların hidayeti için dua etmesi, onun hangi özelliğini **en iyi** yansıtır?
 
 A) Cesaret ve kahramanlık
@@ -164,6 +200,8 @@ E) Ticarette dürüstlük
 Kendisine zarar verenlere bile kötülük dilememesi, onların iyiliği için dua etmesi merhametinin ve sabrının göstergesidir. A'daki cesaret bu olayda öne çıkan özellik değildir; C, D ve E ise olayla ilgisizdir. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Mekke'nin fethinde ilan edilen genel af, Taif dönüşü beddua etmemesi ve çocuklara, hayvanlara karşı şefkati merhamet ve affedicilik sorularının temel örnekleridir. "Güçlü olduğu hâlde affetmek" ifadesini gördüğünüzde affediciliği seçin.
+
 ## 7. Adalet
 
 Hz. Muhammed, insanlar arasında **dil, din, ırk, renk, zenginlik ve akrabalık ayrımı yapmadan** adaletle hükmederdi.
@@ -172,6 +210,28 @@ Hz. Muhammed, insanlar arasında **dil, din, ırk, renk, zenginlik ve akrabalık
 - **Hacerülesved hakemliği:** Kâbe onarımı sırasında Hacerülesved'i yerine koyma şerefini hangi kabilenin alacağı konusunda büyük bir anlaşmazlık çıktı. Mesele, kapıdan ilk girecek kişinin hakemliğine bırakıldı ve o kişi Hz. Muhammed oldu. Hz. Muhammed taşı bir örtünün üzerine koydu, her kabilenin temsilcisinin örtünün bir ucundan tutmasını sağladı ve taşı kendi eliyle yerine yerleştirdi. Böylece olası bir çatışma, herkesi memnun eden **adil** bir çözümle önlendi.
 - **Hukuk önünde eşitlik:** Soylu bir aileden bir kadının hırsızlık yapması üzerine cezanın affedilmesi için aracı olunmak istendiğinde, öncekilerin güçlüleri kayırıp güçsüzleri cezalandırdıkları için helak olduklarını belirtmiş ve *"Muhammed'in kızı Fâtıma bile hırsızlık yapsa onun da cezasını verirdim."* demiştir.
 - **Veda Hutbesi:** Hz. Peygamber, Veda Haccı'nda yaptığı konuşmada insanların eşit olduğunu, üstünlüğün ırk ve renkte değil takvada (Allah'a saygı ve sorumluluk bilincinde) olduğunu vurgulamış; can, mal ve namus dokunulmazlığını ilan etmiştir.
+
+:::ornek Örnek 6 — Öncüllü
+Hz. Muhammed'in hayatından aktarılan;
+
+I. Gençliğinde, haksızlığa uğrayanları korumak için kurulan Hilfu'l-Fudûl'a katılması
+
+II. Kâbe onarımında Hacerülesved'i bütün kabilelerin temsilcilerinin tutacağı bir örtüyle yerine koyarak anlaşmazlığı çözmesi
+
+III. Çocukluğunda çobanlık yaparak geçimine katkıda bulunması
+
+olaylarından hangileri onun **adalet** anlayışını örneklendirir?
+
+A) Yalnız I
+B) Yalnız III
+C) I ve III
+D) II ve III
+E) I ve II
+---
+Hilfu'l-Fudûl'a katılması, inanç ya da kabile ayrımı gözetmeden mazlumun hakkını savunmasını gösterir (I). Hacerülesved hakemliğinde ise hiçbir kabileyi mağdur etmeyen, herkesi memnun eden **hakkaniyetli** bir çözüm üretmiştir (II). Çobanlık yapması ise **çalışkanlık** ve alın teriyle kazanmanın örneğidir; adaletle doğrudan ilgili değildir (III). Bu nedenle III'ü içeren B, C ve D elenir; A ise II'yi dışarıda bıraktığı için eksiktir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Adalet sorularında "ayrım yapmadan", "güçlüyü kayırmadan", "hukuk önünde eşitlik" ifadeleri belirleyicidir. "Fâtıma bile hırsızlık yapsa" hadisi ve Veda Hutbesi'ndeki eşitlik vurgusu bu başlığın en sık sorulan dayanaklarıdır.
 
 ## 8. İstişare (Danışma)
 
@@ -188,7 +248,7 @@ Hz. Muhammed, vahiyle bildirilmeyen konularda sahabesine sık sık danışırdı
 
 Bu örnekler üç önemli ilkeyi gösterir: Birincisi, Hz. Peygamber kendi görüşünü dayatmamıştır. İkincisi, danıştığı kişiler arasında farklı kökenden gelenler (Selmân-ı Fârisî İranlıydı) ve kadınlar da vardır. Üçüncüsü, istişare sonucunda alınan karara kendisi de uymuştur.
 
-:::ornek Örnek 4 — İstişare
+:::ornek Örnek 7 — İstişare
 Hz. Muhammed'in Uhud Savaşı öncesinde, kendi görüşü farklı olduğu hâlde çoğunluğun düşüncesine uyarak Medine dışında savaşmaya karar vermesi aşağıdakilerden hangisini **gösterir**?
 
 A) Sahabenin görüşlerini önemsemediğini
@@ -199,6 +259,8 @@ E) Kararlarını yalnızca akrabalarına danışarak verdiğini
 ---
 Hz. Peygamber'in kendi görüşüne rağmen çoğunluğun görüşünü benimsemesi, istişareye verdiği önemi ve ortak karara uyma tutumunu gösterir. A ve C bu davranışın tam tersidir. D yanlıştır; bu bir istişare konusudur. E de yanlıştır; danıştığı kişiler akrabalarıyla sınırlı değildir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** İstişare sorularında Bedir'de ordunun konaklama yeri, Uhud öncesi savaşın şehir içinde mi dışında mı yapılacağı ve Hendek'te hendek kazma önerisi gibi örnekler kullanılır. Vahyin açık hüküm koyduğu konularda istişare yapılmadığını, istişarenin dünyevi ve yönetimsel konularda olduğunu unutmayın.
 
 ## 9. Cesaret, Sabır ve Tevazu
 
@@ -231,6 +293,8 @@ Olay-özellik eşleştirmelerinde en sık yapılan hata, aynı olayı farklı ö
 - **Hilfu'l-Fudûl** → adalet, haksızlığa karşı durmak
 :::
 
+**Sınav ipucu:** Tevazu sorularında ev işlerine yardım etmesi, ayakkabısını kendisinin tamir etmesi, meclislerde kendisine özel bir yer ayrılmasını istememesi gibi örnekler; sabır sorularında Mekke dönemindeki baskı ve boykot yılları öne çıkar. Cesareti "öfke" ile, tevazuyu "kendini değersiz görme" ile karıştıran şıklar yanlıştır.
+
 ## 10. Çalışkanlık, Helal Kazanç ve Kul Hakkı
 
 ### Çalışkanlık
@@ -250,6 +314,30 @@ Hz. Muhammed çocukluğunda ve gençliğinde **çobanlık**, daha sonra **ticare
 
 Hz. Muhammed verdiği sözü tutardı. Hudeybiye Antlaşması'nın Müslümanlar aleyhine görünen maddelerine bile, antlaşma yürürlükte kaldığı sürece sadık kaldı.
 
+:::ornek Örnek 8 — Kavram eşleştirme
+Aşağıda Hz. Muhammed'in bazı söz ve davranışları (I–III) ile bunların öne çıkardığı değerler (a–c) verilmiştir.
+
+I. "Veren el, alan elden üstündür." buyurması
+
+II. İşçinin ücretinin alnının teri kurumadan verilmesini öğütlemesi
+
+III. Müslümanlar aleyhine görünen maddelerine rağmen Hudeybiye Antlaşması'na sadık kalması
+
+a) Sözünde durmak — b) Kul hakkına titizlik — c) Çalışarak başkalarına muhtaç olmamak
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-a, II-b, III-c
+B) I-b, II-c, III-a
+C) I-c, II-a, III-b
+D) I-a, II-c, III-b
+E) I-c, II-b, III-a
+---
+"Veren el, alan elden üstündür." sözü, insanı dilenmek yerine çalışarak kazanmaya ve başkalarına yardım edebilecek duruma gelmeye teşvik eder (I-c). İşçinin ücretini geciktirmemek, emeğin karşılığı olan **kul hakkına** titizliktir (II-b). Hudeybiye Antlaşması'na sadakat ise **verilen sözün** her koşulda tutulmasının örneğidir (III-a). Diğer seçenekler değerleri karıştırır; özellikle II'nin "sözünde durmak" ile eşleştirilmesi, ücretin sözleşmeden doğduğu düşüncesiyle yapılan bir hatadır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Kul hakkı sorularında borç, işçi ücreti, ölçü–tartı hilesi ve emanet örnekleri birlikte verilir. Kul hakkının ancak hak sahibinin rızasıyla düşeceği bilgisi, "yalnızca tövbe ile affedilir" gibi çeldiricileri eler.
+
 ## 11. İnsan İlişkilerinde ve Toplumsal Hayatta Örneklik
 
 ### Güler yüz, nezaket ve kolaylık
@@ -266,7 +354,7 @@ Eşlerine karşı nazik ve vefalıydı. *"Sizin en hayırlınız ailesine karş�
 - **Kâfirûn suresi:** Mekkeli müşriklerin "Bir yıl sen bizim ilahlarımıza tap, bir yıl biz senin ilahına tapalım." şeklindeki önerisine karşı inen bu surenin son ayeti *"Sizin dininiz size, benim dinim bana."* ifadesiyle inançta zorlama olmadığını ve inanç konusunda taviz verilmeyeceğini birlikte öğretir.
 - Bir Yahudi'nin cenazesi geçerken ayağa kalkması ve bunun nedeni sorulduğunda "O da bir insan değil mi?" demesi, insan onuruna verdiği değerin örneği olarak aktarılır.
 
-:::ornek Örnek 5 — Hadis yorumu
+:::ornek Örnek 9 — Hadis yorumu
 "Müslüman, elinden ve dilinden insanların güvende olduğu kimsedir."
 
 Bu hadisten aşağıdaki sonuçlardan hangisi **çıkarılamaz**?
@@ -280,7 +368,7 @@ E) Başkalarına fiziksel zarar vermek İslam ahlakına aykırıdır.
 Hadis, Müslümanlığın ölçütlerinden birini insanlara söz (dil) ve davranış (el) yoluyla zarar vermemek olarak koyar. A, B, C ve E bu anlamla uyumludur. D ise hadisin vurguladığı toplumsal sorumluluğu yok sayar; hadise göre ibadetin yanında insanlara güven vermek de dindarlığın bir parçasıdır. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Öncüllü soru
+:::ornek Örnek 10 — Öncüllü soru
 I. Hilfu'l-Fudûl'a katılması
 II. Hacerülesved anlaşmazlığını çözmesi
 III. Hendek kazdırması
@@ -296,6 +384,8 @@ E) I, II, III ve IV
 ---
 Hilfu'l-Fudûl'a katılması gençlik yıllarında, Hacerülesved hakemliği 35 yaşında gerçekleşmiştir. "Muhammedü'l-Emîn" lakabı da peygamberlikten önce verilmiştir; hatta Hacerülesved olayında hakemliğinin herkesçe kabul edilmesi bu güvenden kaynaklanır. Hendek ise 627'de, Medine döneminde kazılmıştır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Toplumsal hayatla ilgili hadis yorumu sorularında kolaylaştırma, güler yüz, aile içi şefkat ve farklı inançlara saygı temaları sorulur. Medine Sözleşmesi'ni, farklı inanç gruplarıyla birlikte yaşamanın hukuki örneği olarak hatırlayın.
 
 ## 12. Özet Tablo
 
@@ -319,6 +409,8 @@ Hilfu'l-Fudûl'a katılması gençlik yıllarında, Hacerülesved hakemliği 35 
 Ayet numaralarını özellikle eşleştirin: **Ahzâb 21 = örnek**, **Kalem 4 = ahlak**, **Enbiyâ 107 = rahmet**, **Âl-i İmrân 159 = istişare**. Peygamberlikten **önce**: Muhammedü'l-Emîn, Hilfu'l-Fudûl, Hacerülesved. Peygamberlikten **sonra**: Taif, hicret, Hendek, Mekke'nin fethi. Onun örnekliği belli bir döneme değil, **her çağa** yöneliktir.
 :::
 
+**Sınav ipucu:** Özet tabloyu "özellik → olay → ayet/hadis" sırasıyla çalışın. Sınavda olay verildiğinde özelliği, özellik verildiğinde örnek olayı hızlıca bulabilmek puan kazandırır.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -335,6 +427,8 @@ Ayet numaralarını özellikle eşleştirin: **Ahzâb 21 = örnek**, **Kalem 4 =
 - Hz. Peygamber'in hayatını bir zaman çizelgesi üzerinde çalışın ve her olayın yanına ilgili ahlaki özelliği yazın.
 - Dört temel ayeti (Ahzâb 21, Kalem 4, Enbiyâ 107, Âl-i İmrân 159) kart hâline getirip uygulamadaki hap bilgilerle tekrar edin.
 - Her ahlaki özellik için kendi hayatınızdan bir uygulama örneği düşünün; sınavlarda bu tür günlük hayat senaryoları sıkça sorulur.
+
+**Sınav ipucu:** Öncüllü sorularda her öncülü ayrı ayrı "doğru/yanlış" diye işaretleyip sonra seçeneklere geçin; özellikle tek öncülün başka bir ahlaki değere ait olduğu tuzaklara dikkat edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı'nın 8. sınıf "Hz. Muhammed'in Örnekliği" ünitesi kazanımları ile ortaöğretim programının Hz. Muhammed'le ilgili konuları esas alınarak özgün olarak hazırlanmıştır. Ayet mealleri Diyanet İşleri Başkanlığı meali üslubunda kısaltılarak verilmiştir. Hadisler anlam olarak aktarılmıştır. Doğum yılı ve bazı olayların tarihleri genel kabule göre verilmiş olup siyer kaynaklarında küçük farklılıklar bulunabilir.
