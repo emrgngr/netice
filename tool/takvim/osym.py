@@ -25,7 +25,9 @@ import re
 import sys
 import urllib.request
 
-KAYNAK = 'https://www.osym.gov.tr/TR,8797/takvim.html'
+KAYNAK = 'https://www.osym.gov.tr/Sayfa/SinavTakvimi'
+# Sayfa adresi değişirse sırayla denenir.
+YEDEK = ['https://www.osym.gov.tr/TR,8797/takvim.html']
 UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) '
       'Chrome/124.0 Safari/537.36')
 
@@ -250,11 +252,28 @@ def main(argv=None):
                 f.write(s + '\n')
 
     try:
-        belge = open(a.dosya, encoding='utf-8').read() if a.dosya else getir(a.url)
+        if a.dosya:
+            belge = open(a.dosya, encoding='utf-8').read()
+        else:
+            belge, hata = None, None
+            for u in [a.url] + [y for y in YEDEK if y != a.url]:
+                try:
+                    belge = getir(u)
+                    a.url = u
+                    break
+                except Exception as e:  # noqa: BLE001
+                    hata = f'{u}: {e}'
+            if belge is None:
+                raise RuntimeError(hata)
     except Exception as e:  # noqa: BLE001
         ozet(f'::warning::ÖSYM takvimi açılamadı: {e}')
         return 0
     if a.dok:
+        print(f'--- adres {a.url} ({len(belge)} karakter)')
+        for l in sorted(set(re.findall(r'(?:href|src)=["\']([^"\']+)["\']', belge))):
+            if re.search(r'pdf|takvim|api|json|ajax', l, re.I):
+                print('bağlantı:', l)
+        print(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', belge))[:4000])
         for i, t in enumerate(tablolar(belge)):
             print(f'--- tablo {i} ({len(t)} satır)')
             for r in t[:60]:
