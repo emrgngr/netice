@@ -1,0 +1,2868 @@
+{
+ "id": "rehberlik",
+ "name": "Rehberlik ve Psikolojik Danışmanlık",
+ "color": "0xFFA21CAF",
+ "topics": [
+  {
+   "id": "reh_kuramlar",
+   "title": "Psikolojik Danışma Kuramları",
+   "minutes": 8,
+   "summary": [
+    [
+     "Psikanalitik yaklaşım (Freud)",
+     "Davranışı bilinçdışı güdüler, erken çocukluk yaşantıları ve id-ego-süperego çatışması belirler. Kaygıyla baş etmek için ego savunma mekanizmalarına (bastırma, yansıtma, yer değiştirme, karşıt tepki, akılcılaştırma, yüceltme, gerileme) başvurur. Teknikler: serbest çağrışım, rüya analizi, aktarım ve direnç analizi, yorum. İnsan doğası belirlenimci görülür."
+    ],
+    [
+     "Bireysel psikoloji (Adler)",
+     "İnsan sosyal bir varlıktır ve amaca yöneliktir (teleolojik). Aşağılık duygusu üstünlük çabasını doğurur; kişi kurgusal amaçlar doğrultusunda bir yaşam stili geliştirir. Sosyal ilgi ruh sağlığının ölçütüdür. Aile atmosferi, doğum sırası ve erken anılar incelenir; 'sanki gibi davranma', 'çorbaya tükürme', 'kendini yakalama' teknikleri kullanılır."
+    ],
+    [
+     "Varoluşçu yaklaşım",
+     "Bir teknikler bütünü değil, felsefi bir bakış açısıdır. Özgürlük ve sorumluluk, anlam arayışı, ölüm, yalnızlık (yalıtılmışlık) ve anlamsızlık temel kaygılardır (Yalom). Frankl'ın logoterapisi anlam bulmayı merkeze alır; paradoksal niyet ve derefleksiyon tekniklerini kullanır. May ve Yalom öne çıkan isimlerdir."
+    ],
+    [
+     "Danışan merkezli yaklaşım (Rogers)",
+     "İnsan doğuştan iyi, güvenilir ve kendini gerçekleştirme eğilimindedir. Benlik ile yaşantı arasındaki uyumsuzluk kaygıya yol açar. Değişim için gerekli ve yeterli koşullar: koşulsuz olumlu kabul, empatik anlayış ve tutarlılık (içtenlik). Danışman yönlendirmez; ilişkinin kendisi iyileştiricidir."
+    ],
+    [
+     "Gestalt yaklaşımı (Perls)",
+     "Burada ve şimdi, farkındalık ve bütünlük esastır. Bitmemiş işler şimdiki işlevselliği bozar. Temas sınırı bozuklukları: içe atma, yansıtma, kendine döndürme (retrofleksiyon), iç içe geçme (konfluens) ve saptırma. Teknikler: boş sandalye, abartma, diyalog oyunu, rüya çalışması, 'yapabilir misin' cümleleri, 'ama' yerine 've' kullanma."
+    ],
+    [
+     "Davranışçı ve bilişsel yaklaşımlar",
+     "Davranışçı yaklaşım öğrenilmiş davranışı değiştirir: sistematik duyarsızlaştırma (Wolpe), taşırma, model alma, pekiştirme, sönme, şekil verme, token ekonomisi, atılganlık eğitimi. Ellis'in AKDT'si ABCDE modeliyle akılcı olmayan inançları tartışır; Beck'in bilişsel terapisi otomatik düşünceleri ve bilişsel çarpıtmaları ele alır; Meichenbaum öz yönerge ve stres aşılama eğitimini geliştirmiştir."
+    ],
+    [
+     "Gerçeklik terapisi (Glasser)",
+     "Seçim kuramına dayanır: Tüm davranışlar seçilir ve beş temel ihtiyacı karşılamaya yöneliktir (hayatta kalma, sevgi-ait olma, güç, özgürlük, eğlence). Geçmiş ve duygular yerine şimdiki davranış ve sorumluluk öne çıkar; mazeret kabul edilmez, ceza ve eleştiri yoktur. Wubbolding'in WDEP sistemi: İstekler, Yapılanlar, Değerlendirme, Plan."
+    ],
+    [
+     "Postmodern yaklaşımlar",
+     "Çözüm odaklı kısa terapi (de Shazer, Berg) sorun yerine çözüme ve istisnalara odaklanır: mucize sorusu, ölçekleme, istisna ve baş etme soruları, iltifat ve ev ödevi. Danışan ziyaretçi, yakınan ya da müşteri tipinde ilişki kurabilir. Öyküsel terapi (White, Epston) sorunu kişiden ayırır (dışsallaştırma) ve baskın öyküyü yeniden yazar."
+    ],
+    [
+     "Sistemik ve aile yaklaşımları",
+     "Birey ailenin bir parçası olarak ele alınır; sorun sistemin işlevidir. Bowen: benliğin farklılaşması, üçgenleme, kuşaklararası aktarım, genogram. Minuchin'in yapısal yaklaşımı: alt sistemler, sınırlar (katı-kopuk, belirsiz-iç içe), yeniden yapılandırma. Satir iletişim biçimleri: suçlayıcı, yatıştırıcı, hesapçı (süper akılcı), ilgisiz (konu dışı) ve tutarlı (uyumlu)."
+    ]
+   ],
+   "mustKnow": [
+    "Freud'da kişilik: id (haz ilkesi), ego (gerçeklik ilkesi), süperego (ahlak ilkesi).",
+    "Aktarım danışanın, karşı aktarım danışmanın geçmiş ilişkilerinden kaynaklanan duygularını karşısındakine yöneltmesidir.",
+    "Adler: aşağılık duygusu, üstünlük çabası, yaşam stili, sosyal ilgi, doğum sırası, erken anılar.",
+    "Rogers'ın üç temel koşulu: koşulsuz olumlu kabul, empati, tutarlılık (içtenlik).",
+    "Gestalt: burada ve şimdi, farkındalık, bitmemiş işler, boş sandalye tekniği.",
+    "Wolpe'nin sistematik duyarsızlaştırması: gevşeme eğitimi + kaygı hiyerarşisi + aşamalı eşleştirme.",
+    "Ellis ABCDE: A olay, B inanç, C sonuç, D tartışma, E yeni etkili felsefe.",
+    "Glasser'ın beş ihtiyacı: hayatta kalma, sevgi-ait olma, güç, özgürlük, eğlence; WDEP sistemi Wubbolding'e aittir.",
+    "Çözüm odaklı teknikler: mucize sorusu, ölçekleme, istisna soruları; öyküsel terapide dışsallaştırma.",
+    "Bowen: benliğin farklılaşması, üçgenleme, genogram; Minuchin: sınırlar ve alt sistemler."
+   ],
+   "haps": [
+    {
+     "f": "Sınıfta azarlanan öğrencinin evde küçük kardeşine bağırması hangi savunma mekanizmasıdır?",
+     "b": "Yer değiştirme: Duygu, tehlikesiz bir hedefe yöneltilir.",
+     "hot": true
+    },
+    {
+     "f": "Rogers'a göre değişimin gerekli ve yeterli üç danışman koşulu?",
+     "b": "Koşulsuz olumlu kabul, empatik anlayış, tutarlılık (içtenlik/kongruans).",
+     "hot": true
+    },
+    {
+     "f": "'Bu gece mucize olsa ve sorun çözülse, sabah neyin farklı olduğunu fark ederdin?'",
+     "b": "Çözüm odaklı kısa terapinin mucize sorusu (de Shazer, Berg)."
+    },
+    {
+     "f": "ABCDE'de D ne anlama gelir?",
+     "b": "Disputing: Akılcı olmayan inancın tartışılması, sorgulanması (Ellis, AKDT)."
+    },
+    {
+     "f": "Glasser'ın gerçeklik terapisindeki beş temel ihtiyaç?",
+     "b": "Hayatta kalma, sevgi-ait olma, güç (başarı), özgürlük, eğlence."
+    },
+    {
+     "f": "'Sorun kişi değildir, sorun sorundur' ilkesi ve dışsallaştırma hangi yaklaşıma aittir?",
+     "b": "Öyküsel (narrative) terapi: Michael White ve David Epston."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir öğrenci, sınavda kendisi kopya çekmeyi düşündüğü hâlde arkadaşlarının sürekli kopya çektiğinden yakınmaktadır. Bu öğrencinin kullandığı savunma mekanizması aşağıdakilerden hangisidir?",
+     "o": [
+      "Yansıtma",
+      "Gerileme",
+      "Karşıt tepki geliştirme",
+      "Yüceltme",
+      "Yer değiştirme"
+     ],
+     "a": 0,
+     "e": "Kabul edilemeyen kendi dürtüsünü (kopya çekme isteğini) başkalarına atfetmek yansıtmadır. Yüceltmede dürtü toplumca onaylanan bir etkinliğe dönüştürülür; gerilemede önceki gelişim dönemine ait davranışlara dönülür; karşıt tepkide dürtünün tam tersi abartılı biçimde sergilenir; yer değiştirmede ise duygu daha güvenli bir hedefe yöneltilir.",
+     "l": 1
+    },
+    {
+     "q": "Bireysel psikolojide ruh sağlığının temel ölçütü olarak kabul edilen, kişinin başkalarıyla iş birliği yapma ve topluma katkıda bulunma eğilimini anlatan kavram hangisidir?",
+     "o": [
+      "Benlik saygısı",
+      "Libido",
+      "Kendini gerçekleştirme",
+      "Sosyal ilgi",
+      "Benliğin farklılaşması"
+     ],
+     "a": 3,
+     "e": "Adler'e göre sosyal ilgi (Gemeinschaftsgefühl) ruh sağlığının ölçütüdür; sosyal ilgisi düşük bireyler yaşam görevlerinde zorlanır. Kendini gerçekleştirme Rogers ve Maslow'la, libido Freud'la, benliğin farklılaşması Bowen'la ilişkilidir; benlik saygısı ise kuramdan bağımsız genel bir kavramdır.",
+     "l": 1
+    },
+    {
+     "q": "Uykusuzluk sorunu yaşayan danışanına 'Bu gece mümkün olduğunca uzun süre uyanık kalmaya çalış' diyen danışman, hangi kuramsal yaklaşıma ait tekniği kullanmaktadır?",
+     "o": [
+      "Gerçeklik terapisi – WDEP",
+      "Psikanalitik yaklaşım – serbest çağrışım",
+      "Logoterapi – paradoksal niyet",
+      "Gestalt – abartma",
+      "Davranışçı yaklaşım – taşırma"
+     ],
+     "a": 2,
+     "e": "Frankl'ın logoterapisinde paradoksal niyet, danışandan korktuğu ya da kaçındığı şeyi bilerek istemesini ister; böylece beklenti kaygısının döngüsü kırılır. Gestalt'ta abartma bir jest ya da ifadenin büyütülerek farkındalık kazandırılmasıdır. Taşırma kaygı uyarıcısına yoğun ve uzun süreli maruz bırakmadır; WDEP planlama sistemidir; serbest çağrışım ise bilinçdışı malzemeyi açığa çıkarma tekniğidir.",
+     "l": 2
+    },
+    {
+     "q": "Danışan merkezli yaklaşıma göre terapötik değişim için danışmanda bulunması gereken temel koşullarla ilgili\nI. Koşulsuz olumlu kabul\nII. Empatik anlayış\nIII. Tutarlılık (içtenlik)\nIV. Danışanın akılcı olmayan inançlarını tartışma\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "I, II ve III",
+      "II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 1,
+     "e": "Rogers'ın gerekli ve yeterli koşulları arasında danışman açısından öne çıkan üçü koşulsuz olumlu kabul, empatik anlayış ve tutarlılıktır. Akılcı olmayan inançları tartışmak Ellis'in AKDT'sine özgüdür ve danışan merkezli yaklaşımın yönlendirici olmayan doğasıyla bağdaşmaz; bu nedenle IV dışarıda kalır.",
+     "l": 1
+    },
+    {
+     "q": "Rogers'a göre bireyde kaygı ve uyumsuzluk aşağıdakilerden hangisinin sonucunda ortaya çıkar?",
+     "o": [
+      "İd ile süperego arasındaki çatışma",
+      "Uyarıcı ile kaygı tepkisinin koşullanması",
+      "Benlik kavramı ile organizmanın yaşantıları arasındaki tutarsızlık",
+      "Temel ihtiyaçların sorumsuz yollarla karşılanması",
+      "Erken çocuklukta oluşan aşağılık duygusu"
+     ],
+     "a": 2,
+     "e": "Danışan merkezli yaklaşımda değer koşulları nedeniyle benlik kavramıyla uyuşmayan yaşantılar bilince alınmaz ya da çarpıtılır; benlik ile yaşantı arasındaki bu tutarsızlık kaygının kaynağıdır. İd-süperego çatışması Freud'a, sorumsuz ihtiyaç karşılama Glasser'a, aşağılık duygusu Adler'e, koşullanma davranışçılara aittir.",
+     "l": 2
+    },
+    {
+     "q": "Danışan babasından söz ederken farkında olmadan yumruklarını sıkmaktadır. Danışman, 'Bu hareketi biraz daha büyüterek yap; şimdi elin konuşabilseydi ne söylerdi?' demektedir. Danışmanın kullandığı teknik ve yaklaşım hangisidir?",
+     "o": [
+      "Serbest çağrışım – psikanalitik",
+      "Yüzleştirme – danışan merkezli",
+      "Model alma – davranışçı",
+      "Paradoksal niyet – logoterapi",
+      "Abartma – Gestalt"
+     ],
+     "a": 4,
+     "e": "Gestalt terapisinde abartma tekniği, danışanın farkında olmadan yaptığı bir jest ya da hareketi büyütmesini isteyerek o davranışın taşıdığı duyguya (burada öfkeye) farkındalık kazandırır; beden diline 'ses verdirme' de Gestalt'a özgüdür. Danışan merkezli yaklaşım teknik kullanmaz; paradoksal niyet korkulanı istemeyi, serbest çağrışım aklına geleni söylemeyi, model alma gözlem yoluyla öğrenmeyi içerir.",
+     "l": 1
+    },
+    {
+     "q": "Gestalt yaklaşımına göre, öfkesini başkalarına ifade etmek yerine tırnaklarını yiyerek ve kendini suçlayarak kendisine yönelten bir danışanda görülen temas sınırı bozukluğu hangisidir?",
+     "o": [
+      "İçe atma (introjeksiyon)",
+      "Kendine döndürme (retrofleksiyon)",
+      "Yansıtma (projeksiyon)",
+      "İç içe geçme (konfluens)",
+      "Saptırma (defleksiyon)"
+     ],
+     "a": 1,
+     "e": "Retrofleksiyonda kişi başkasına yapmak istediğini kendisine yapar; öfkenin kendine yöneltilmesi tipik örnektir. İçe atma başkalarının değerlerini sindirmeden almak, yansıtma kendine ait olanı başkasına yüklemek, iç içe geçme kendisiyle çevresi arasındaki sınırı yitirmek, saptırma ise doğrudan temastan kaçınmaktır (konuyu değiştirme, şaka yapma gibi).",
+     "l": 3
+    },
+    {
+     "q": "Topluluk önünde konuşmaktan yoğun kaygı duyan bir öğrenciye önce kas gevşetme öğretilmiş, ardından en az kaygı veren durumdan en çok kaygı verene doğru sıralanan sahneleri gevşemiş hâlde zihninde canlandırması istenmiştir. Kullanılan teknik hangisidir?",
+     "o": [
+      "Sistematik duyarsızlaştırma",
+      "Şekil verme",
+      "İtici (aversif) koşullanma",
+      "Model alma",
+      "Taşırma (flooding)"
+     ],
+     "a": 0,
+     "e": "Wolpe'nin sistematik duyarsızlaştırması karşıt koşullanmaya dayanır: gevşeme eğitimi, kaygı hiyerarşisi ve hiyerarşinin gevşeme ile aşamalı eşleştirilmesi. Taşırmada kademelendirme yoktur, kişi doğrudan en yoğun uyarıcıya uzun süre maruz bırakılır. Model alma gözlem yoluyla, şekil verme hedef davranışa yaklaşan adımların pekiştirilmesiyle, aversif koşullanma ise istenmeyen davranışın hoş olmayan uyarıcıyla eşleştirilmesiyle yürür.",
+     "l": 1
+    },
+    {
+     "q": "Ellis'in ABCDE modeline göre 'Basketbol takımına seçilmedim (…) ve kendimi tamamen işe yaramaz hissediyorum' diyen bir öğrencinin ifadesindeki boşluğa gelmesi gereken öğe ve danışmanın asıl müdahale noktası hangisidir?",
+     "o": [
+      "B – 'Seçilmeliydim, seçilmediysem işe yaramazın tekiyim' inancı",
+      "D – Danışmanın verdiği ev ödevi",
+      "E – Öğrencinin antrenörüyle yaptığı görüşme",
+      "C – İşe yaramazlık duygusu",
+      "A – Takıma seçilmemenin kendisi"
+     ],
+     "a": 0,
+     "e": "AKDT'de olay (A) doğrudan duygusal sonuca (C) yol açmaz; aradaki inanç sistemi (B) belirleyicidir. Danışman akılcı olmayan 'mutlaka, -meli/-malı' içeren inancı D aşamasında tartışarak E'de yeni etkili felsefeye ulaşmayı hedefler. Bu nedenle boşluğa ve müdahaleye konu olan öğe B'dir; A olay, C sonuçtur.",
+     "l": 2
+    },
+    {
+     "q": "Sınıf arkadaşı koridorda selamına karşılık vermeyince Elif, 'Benden hoşlanmadığını düşünüyor, belli' diye kendi kendine sonuca varmaktadır. Beck'in bilişsel terapisine göre bu düşüncede en belirgin bilişsel çarpıtma hangisidir?",
+     "o": [
+      "Zihin okuma",
+      "Aşırı genelleme",
+      "Seçici soyutlama",
+      "Büyütme-küçültme",
+      "Etiketleme"
+     ],
+     "a": 0,
+     "e": "Başkasının ne düşündüğünü kanıt olmadan bildiğini varsaymak zihin okumadır (keyfî çıkarsamanın bir türü olarak da ele alınır). Aşırı genelleme tek olaydan genel kural çıkarmak, seçici soyutlama bütünü göz ardı edip tek ayrıntıya odaklanmak, etiketleme olumsuz bir kimlik yapıştırmak, büyütme-küçültme ise olayın önemini çarpıtmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Beck'in depresyonu açıklarken kullandığı 'bilişsel üçlü' aşağıdakilerden hangisini kapsar?",
+     "o": [
+      "İd, ego ve süperego",
+      "İstek, yapılan ve plan",
+      "Olay, inanç ve sonuç",
+      "Kendine, dünyaya ve geleceğe yönelik olumsuz görüş",
+      "Düşünce, duygu ve davranış"
+     ],
+     "a": 3,
+     "e": "Bilişsel üçlü, depresif bireyin kendini değersiz, dünyayı engelleyici ve geleceği umutsuz görmesidir. Düşünce-duygu-davranış BDT'nin genel etkileşim modelidir; olay-inanç-sonuç Ellis'in ABC'sidir; id-ego-süperego Freud'a, istek-yapılan-plan WDEP sistemine aittir.",
+     "l": 2
+    },
+    {
+     "q": "Glasser'ın 'toplam davranış' kavramına göre davranışın dört bileşeninden bireyin en doğrudan denetleyebildiği bileşenler hangileridir?",
+     "o": [
+      "Fizyoloji ve eylem",
+      "Düşünme ve duygu",
+      "Eylem ve düşünme",
+      "Yalnızca duygu",
+      "Duygu ve fizyoloji"
+     ],
+     "a": 2,
+     "e": "Glasser'a göre toplam davranış eylem, düşünme, duygu ve fizyoloji bileşenlerinden oluşur; bunların arabaya benzetilmesinde ön tekerlekler eylem ve düşünme, arka tekerlekler duygu ve fizyolojidir. Birey eylem ve düşüncesini doğrudan seçebilir; duygu ve fizyoloji ise bu seçimler aracılığıyla dolaylı olarak değişir. Bu nedenle gerçeklik terapisi duygulardan çok yapılanlara odaklanır.",
+     "l": 3
+    },
+    {
+     "q": "Gerçeklik terapisinde kullanılan WDEP sistemindeki 'E' harfi aşağıdakilerden hangisini ifade eder?",
+     "o": [
+      "Danışmanın danışanın geçmişini incelemesi",
+      "Danışanın bilinçdışı çatışmalarının yorumlanması",
+      "Danışanın duygularını ayrıntılı biçimde ifade etmesi",
+      "Danışanın şu anki davranışının ihtiyaçlarını karşılayıp karşılamadığını değerlendirmesi",
+      "Danışanın başarısızlık durumunda cezalandırılması"
+     ],
+     "a": 3,
+     "e": "Wubbolding'in WDEP'i Wants (istekler), Doing (yapılanlar), Evaluation (değerlendirme) ve Planning (plan) aşamalarından oluşur. Değerlendirme, 'Yaptığın şey istediğini almana yardım ediyor mu?' sorusuyla danışanın öz değerlendirmesidir. Gerçeklik terapisi geçmişe, duygulara ve bilinçdışına odaklanmaz; ceza ve eleştiriyi de kabul etmez.",
+     "l": 2
+    },
+    {
+     "q": "Danışman, danışanına '0 ile 10 arasında bir ölçekte, 0 sorunun en kötü hâli 10 ise çözülmüş hâli olsun; bugün kaçtasın ve bir puan yukarı çıktığında ne farklı olur?' diye sormaktadır. Bu soru hangi yaklaşımın tipik tekniğidir?",
+     "o": [
+      "Psikanalitik yaklaşım",
+      "Varoluşçu yaklaşım",
+      "Gestalt terapi",
+      "Bowen aile terapisi",
+      "Çözüm odaklı kısa terapi"
+     ],
+     "a": 4,
+     "e": "Ölçekleme soruları de Shazer ve Berg'in çözüm odaklı kısa terapisinin temel araçlarındandır; danışanın ilerlemesini somutlaştırır ve küçük adımlara odaklar. Diğer yaklaşımlar ilerlemeyi ölçeklemeyle izlemeyi temel teknik olarak kullanmaz.",
+     "l": 1
+    },
+    {
+     "q": "Çözüm odaklı yaklaşımda, bir sorun olduğunu kabul eden ancak çözümün başkalarının değişmesine bağlı olduğunu düşünen ve kendisinin bir şey yapmaya henüz hazır olmadığı danışanla kurulan ilişki türü hangisidir?",
+     "o": [
+      "Aktarım ilişkisi",
+      "Müşteri ilişkisi",
+      "Ziyaretçi ilişkisi",
+      "Tamamlayıcı ilişki",
+      "Yakınan (şikâyetçi) ilişkisi"
+     ],
+     "a": 4,
+     "e": "Çözüm odaklı yaklaşımda ziyaretçi danışana bir başkası tarafından gönderilmiştir ve sorun tanımlamaz; yakınan sorunu tanımlar ama çözümü başkalarında görür; müşteri ise sorunu tanımlar ve kendisi bir şey yapmaya isteklidir. Aktarım psikanalitik, tamamlayıcı ilişki ise iletişim kuramına ait kavramlardır.",
+     "l": 3
+    },
+    {
+     "q": "Danışman, sürekli kaygı yaşayan bir öğrenciye 'Bu kaygı en çok ne zaman ortaya çıkıp seni etkisi altına alıyor? Ona karşı koyabildiğin anlar oluyor mu?' diye sormaktadır. Danışmanın kullandığı teknik hangisidir?",
+     "o": [
+      "Dışsallaştırma",
+      "Paradoksal niyet",
+      "Bilişsel yeniden yapılandırma",
+      "Yüzleştirme",
+      "Serbest çağrışım"
+     ],
+     "a": 0,
+     "e": "Öyküsel terapide sorun kişiden ayrı bir varlık gibi adlandırılır ('kaygı seni etkisi altına alıyor'); böylece kişi sorunla ilişkisini yeniden tanımlar ve sorunun etkisinin az olduğu 'benzersiz sonuçları' keşfeder. Yüzleştirme tutarsızlıkları göstermek, paradoksal niyet korkulanı istemek, serbest çağrışım aklına geleni söylemek, bilişsel yeniden yapılandırma ise düşünceleri değiştirmektir.",
+     "l": 2
+    },
+    {
+     "q": "Anne ve baba arasındaki gerginlik arttığında annenin sürekli olarak ergen oğluyla dertleşmesi ve onu eşine karşı kendi yanına çekmesi, Bowen'ın aile sistemleri kuramındaki hangi kavramla açıklanır?",
+     "o": [
+      "Üçgenleme",
+      "Duygusal kopma",
+      "Kuşaklararası aktarım süreci",
+      "Kardeş konumu",
+      "Benliğin farklılaşması"
+     ],
+     "a": 0,
+     "e": "Bowen'a göre iki kişilik ilişkide kaygı arttığında gerginliği azaltmak için üçüncü bir kişi ilişkiye çekilir; buna üçgenleme denir. Benliğin farklılaşması duygu ve düşünceyi ayırabilme düzeyi, duygusal kopma aileyle çözülmemiş bağı uzaklaşarak yönetme, kuşaklararası aktarım ise işlev bozukluğunun kuşaktan kuşağa geçmesidir.",
+     "l": 3
+    },
+    {
+     "q": "Minuchin'in yapısal aile terapisine göre aile üyelerinin birbirinin her işine karıştığı, mahremiyetin ve bireysel özerkliğin çok zayıf olduğu ailelerde görülen sınır türü hangisidir?",
+     "o": [
+      "Katı sınırlar – kopuk aile",
+      "Net sınırlar – işlevsel aile",
+      "Hiyerarşik sınırlar – otoriter aile",
+      "Belirsiz (dağınık) sınırlar – iç içe geçmiş aile",
+      "Açık sistem sınırları – esnek aile"
+     ],
+     "a": 3,
+     "e": "Yapısal yaklaşımda belirsiz sınırlar iç içe geçmiş (enmeshed) aileyi, katı sınırlar kopuk (disengaged) aileyi oluşturur; net sınırlar ise hem bağlılık hem de özerkliğe izin veren sağlıklı aileyi tanımlar. Soruda tarif edilen aşırı karışma ve özerklik eksikliği belirsiz sınırların göstergesidir.",
+     "l": 2
+    },
+    {
+     "q": "Satir'in iletişim biçimlerine göre, duygularını tümüyle göz ardı edip yalnızca mantık, kurallar ve verilerle konuşan; soğuk ve mesafeli görünen bireyin iletişim tarzı hangisidir?",
+     "o": [
+      "Hesapçı (süper akılcı)",
+      "Tutarlı (uyumlu)",
+      "Yatıştırıcı",
+      "İlgisiz (konu dışı)",
+      "Suçlayıcı"
+     ],
+     "a": 0,
+     "e": "Satir'e göre hesapçı tarz kendini ve karşısındakini değil yalnızca bağlamı önemser, duygusuz bir akılcılıkla konuşur. Suçlayıcı başkasını, yatıştırıcı kendini yok sayar; ilgisiz tarz konuyu dağıtır ve hiçbirini önemsemez; tutarlı iletişimde ise söz, duygu ve beden dili uyumludur.",
+     "l": 3
+    },
+    {
+     "q": "Danışan, danışmanına karşı çocukluğunda kendisini sürekli eleştiren annesine duyduğu öfkeye benzer duygular hissetmeye ve bunları danışmana yöneltmeye başlamıştır. Psikanalitik yaklaşıma göre bu durum nasıl adlandırılır?",
+     "o": [
+      "İçgörü",
+      "Karşı aktarım",
+      "Yüceltme",
+      "Direnç",
+      "Aktarım"
+     ],
+     "a": 4,
+     "e": "Aktarım, danışanın geçmişteki önemli kişilere yönelik duygularını danışmana yöneltmesidir ve psikanalitik süreçte analiz edilmesi gereken değerli bir malzemedir. Karşı aktarım danışmanın danışana yönelik bu tür tepkileridir; direnç bilinçdışı malzemenin açığa çıkmasına karşı koyma, içgörü ise anlayış kazanmadır.",
+     "l": 1
+    },
+    {
+     "q": "Psikanalitik danışmada danışanın aklına gelen her şeyi, mantıksız ya da utandırıcı görünse bile sansürsüz biçimde söylemesini sağlayan tekniğin temel amacı nedir?",
+     "o": [
+      "Akılcı olmayan inançları tartışmak",
+      "Davranışı pekiştirme yoluyla değiştirmek",
+      "Bilinçdışındaki bastırılmış malzemeyi bilince çıkarmak",
+      "Sorunun yaşanmadığı istisnaları bulmak",
+      "Burada ve şimdideki farkındalığı artırmak"
+     ],
+     "a": 2,
+     "e": "Soruda serbest çağrışım tekniği anlatılmaktadır. Psikanalizde amaç bilinçdışını bilince çıkarmak ve içgörü kazandırmaktır. İnanç tartışma AKDT'ye, farkındalık Gestalt'a, istisna bulma çözüm odaklı terapiye, pekiştirme davranışçı yaklaşıma özgüdür.",
+     "l": 2
+    },
+    {
+     "q": "'İnsan doğası özünde iyidir, güvenilirdir ve uygun bir ortam sağlandığında kendini gerçekleştirmeye yönelir.' görüşü hangi kuramın insan doğası anlayışını yansıtır?",
+     "o": [
+      "Yapısal aile terapisi",
+      "Akılcı duygusal davranışçı terapi",
+      "Psikanalitik yaklaşım",
+      "Davranışçı yaklaşım",
+      "Danışan merkezli yaklaşım"
+     ],
+     "a": 4,
+     "e": "Rogers insanı olumlu, ileriye dönük ve kendini gerçekleştirme eğiliminde görür. Psikanaliz insanı biyolojik dürtüler ve bilinçdışı tarafından belirlenmiş, davranışçılık ise çevre tarafından biçimlendirilmiş görür. AKDT insanın hem akılcı hem akılcı olmayan düşünme potansiyeli taşıdığını savunur; yapısal aile terapisi ise bireyi aile sisteminin parçası olarak ele alır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki kuram-teknik eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Adler – erken anılar",
+      "Öyküsel terapi – dışsallaştırma",
+      "Gestalt – boş sandalye",
+      "Gerçeklik terapisi – rüya analizi",
+      "Davranışçı yaklaşım – token ekonomisi"
+     ],
+     "a": 3,
+     "e": "Rüya analizi psikanalitik yaklaşımın (Gestalt'ta da farklı biçimde rüya çalışmasının) tekniğidir; gerçeklik terapisi şimdiki davranışa odaklandığı için rüya analizi yapmaz. Diğer eşleştirmeler doğrudur: Adler erken anıları yaşam stilini anlamak için kullanır, boş sandalye Gestalt'a, token ekonomisi davranışçılara, dışsallaştırma öyküsel terapiye aittir.",
+     "l": 2
+    },
+    {
+     "q": "Danışman, kendisini sürekli kurban olarak gören danışanının 'zavallıyım' tutumunu sürdürmesinin gizli kazancını açığa çıkarmış; böylece danışanın bu davranışı artık eskisi kadar rahat sürdüremeyeceğini düşünmektedir. Danışmanın kullandığı Adler tekniği hangisidir?",
+     "o": [
+      "Düğmeye basma",
+      "Çorbaya tükürme",
+      "Kendini yakalama",
+      "Erken anılar",
+      "Sanki gibi davranma"
+     ],
+     "a": 1,
+     "e": "Çorbaya tükürme tekniğinde davranışın gizli amacı ya da kazancı ortaya konur; danışan davranışı sürdürebilir ama artık 'çorbası bozulmuştur', bu davranış eskisi kadar tatmin edici değildir. Sanki gibi davranmada danışan istediği gibiymiş gibi davranır; kendini yakalamada eski davranışı yaparken kendini fark eder; düğmeye basmada olumlu ve olumsuz anıları canlandırarak duygularını kendisinin yarattığını görür.",
+     "l": 3
+    },
+    {
+     "q": "Yalom'a göre varoluşçu yaklaşımın ele aldığı temel varoluşsal kaygılar arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Özgürlük",
+      "Aşağılık duygusu",
+      "Yalnızlık (yalıtılmışlık)",
+      "Ölüm",
+      "Anlamsızlık"
+     ],
+     "a": 1,
+     "e": "Yalom dört temel varoluşsal kaygıyı ölüm, özgürlük (ve sorumluluk), varoluşsal yalnızlık ve anlamsızlık olarak tanımlar. Aşağılık duygusu Adler'in bireysel psikolojisine ait bir kavramdır.",
+     "l": 3
+    },
+    {
+     "q": "Ödevini yapmadığı için mazeret sıralayan öğrenciye danışman 'Neden yapmadığını konuşmak yerine, bundan sonra ne yapacağına bakalım' demektedir. Bu yaklaşım hangi kuramın ilkeleriyle en çok örtüşür?",
+     "o": [
+      "Psikanalitik yaklaşım",
+      "Gerçeklik terapisi",
+      "Danışan merkezli yaklaşım",
+      "Varoluşçu yaklaşım",
+      "Bireysel psikoloji"
+     ],
+     "a": 1,
+     "e": "Gerçeklik terapisi mazeret kabul etmez, geçmişin ve 'neden' sorularının üzerinde durmaz; şimdiki davranışa ve sorumluluğa, ardından da uygulanabilir bir plana odaklanır. Psikanaliz geçmişi araştırır; danışan merkezli yaklaşım yönlendirmez; Adler yaşam stilini ve erken yaşantıları inceler; varoluşçu yaklaşım teknikten çok anlam ve sorumluluk temalarıyla çalışır.",
+     "l": 1
+    },
+    {
+     "q": "Danışman, 'Herkes beni onaylamalı, onaylamazsa bu korkunç olur' diyen danışanına 'Bunun böyle olması gerektiğinin kanıtı nedir? Biri onaylamazsa gerçekten dayanılmaz mı?' sorularını yöneltmektedir. Danışman hangi yaklaşımın hangi aşamasını uygulamaktadır?",
+     "o": [
+      "Psikanalitik – yorum",
+      "Çözüm odaklı – istisna sorusu",
+      "Gestalt – farkındalık deneyi",
+      "Danışan merkezli – empatik yansıtma",
+      "AKDT – tartışma (D)"
+     ],
+     "a": 4,
+     "e": "Danışanın akılcı olmayan 'mutlaklaştırıcı' ve 'felaketleştirici' inancına mantıksal ve ampirik sorularla meydan okumak Ellis'in AKDT'sindeki tartışma (disputing) aşamasıdır. Empatik yansıtma duygu ve anlamı geri vermeyi, istisna sorusu sorunun olmadığı zamanları aramayı, yorum ise bilinçdışı anlam kazandırmayı amaçlar.",
+     "l": 1
+    },
+    {
+     "q": "Meichenbaum'un geliştirdiği stres aşılama eğitiminin aşamaları doğru sırayla hangisinde verilmiştir?",
+     "o": [
+      "Olay – inanç – sonuç – tartışma",
+      "Kavramsallaştırma – beceri kazanma ve prova – uygulama ve sürdürme",
+      "Beceri kazanma – kavramsallaştırma – değerlendirme",
+      "Gevşeme – kaygı hiyerarşisi – eşleştirme",
+      "İstekler – yapılanlar – değerlendirme – plan"
+     ],
+     "a": 1,
+     "e": "Stres aşılama eğitimi; danışanın stresin doğasını anladığı kavramsallaştırma, baş etme becerilerinin (gevşeme, öz yönerge vb.) öğrenilip prova edildiği beceri kazanma ve gerçek durumlara aktarılıp sürdürüldüğü uygulama aşamalarından oluşur. Diğer seçenekler sırasıyla sistematik duyarsızlaştırma, WDEP ve ABCD modeline aittir ya da sırası bozuktur.",
+     "l": 3
+    },
+    {
+     "q": "Freud'un kişilik yapısında haz ilkesiyle çalışan, doğuştan gelen ve dürtülerin anında doyurulmasını isteyen bölüm hangisidir?",
+     "o": [
+      "Ego ideali",
+      "Süperego",
+      "İd",
+      "Ego",
+      "Bilinç öncesi"
+     ],
+     "a": 2,
+     "e": "İd haz ilkesine göre işler ve dürtülerin hemen doyurulmasını ister. Ego gerçeklik ilkesine göre id ile süperego arasında arabuluculuk yapar; süperego ve onun bir parçası olan ego ideali ahlak ilkesini temsil eder. Bilinç öncesi ise kişilik yapısı değil, Freud'un topografik modelindeki bilinç düzeylerinden biridir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki ifadelerden hangileri hem Gestalt terapisi hem de gerçeklik terapisi için ortak bir özelliktir?\nI. Şimdiye odaklanma\nII. Bireyin kendi davranışının sorumluluğunu alması\nIII. Bilinçdışı çatışmaların yorumlanması",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Her iki yaklaşım da geçmiş yerine şimdiye odaklanır ve bireyin kendi seçimlerinin, davranışlarının sorumluluğunu almasını vurgular. Bilinçdışı çatışmaların yorumlanması ise psikanalitik yaklaşıma özgüdür; Gestalt da gerçeklik terapisi de yorum yerine farkındalık ve eylemi öne çıkarır.",
+     "l": 2
+    },
+    {
+     "q": "Bir danışman çalışmalarında danışanın 'Sorunlarımı nasıl anlatırsam hayatım öyle şekilleniyor' farkındalığını kazanmasını, sorunun egemen olduğu öykünün yerine alternatif bir öykü oluşturmasını amaçlamaktadır. Bu danışmanın dayandığı felsefi temel aşağıdakilerden hangisidir?",
+     "o": [
+      "Fenomenoloji ve hümanizm",
+      "Sosyal inşacılık (postmodernizm)",
+      "Pozitivist nesnelcilik",
+      "Biyolojik belirlenimcilik",
+      "Klasik koşullanma"
+     ],
+     "a": 1,
+     "e": "Öyküsel terapi, gerçekliğin dil ve ilişkiler içinde toplumsal olarak inşa edildiğini savunan sosyal inşacı/postmodern anlayışa dayanır; tek bir nesnel gerçeklik kabul etmez. Biyolojik belirlenimcilik Freud'a, klasik koşullanma davranışçılığa, fenomenoloji-hümanizm Rogers ve Gestalt'a daha yakındır; pozitivist nesnelcilik ise postmodernizmin karşı çıktığı anlayıştır.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "reh_teknik_beceri",
+   "title": "Psikolojik Danışma İlke, Süreç ve Becerileri",
+   "minutes": 8,
+   "summary": [
+    [
+     "Psikolojik danışmanın tanımı ve ilkeleri",
+     "Psikolojik danışma, uzman bir danışmanla danışan arasında, danışanın kendini anlaması, karar vermesi ve sorun çözmesi amacıyla kurulan profesyonel yardım ilişkisidir. Temel ilkeler: gönüllülük, gizlilik, bireye saygı ve kabul, danışanın kendi kararlarını verme hakkı, bireysel farklılıklara duyarlılık ve süreklilik. Öğüt verme, telkin ve arkadaşça sohbet psikolojik danışma değildir."
+    ],
+    [
+     "Danışma ilişkisinin nitelikleri",
+     "Etkili danışma ilişkisinin temelinde empati, koşulsuz kabul, saygı, içtenlik (tutarlılık) ve somutluk vardır. İlişki amaçlıdır, belirli bir süre ve yapı içinde yürür, tek yönlü bir yardım ilişkisidir ve gizlilik güvencesi taşır."
+    ],
+    [
+     "Süreç aşamaları",
+     "Süreç genel olarak ilişki kurma ve yapılandırma, sorunu keşfetme ve tanımlama, amaç belirleme, müdahale ve eylem (alternatif üretme, uygulama), sonlandırma ve izleme aşamalarından oluşur. Yapılandırmada sürenin, gizliliğin ve sınırlarının, rollerin ve beklentilerin açıklanması yer alır."
+    ],
+    [
+     "Temel dinleme becerileri",
+     "Dikkat verme davranışları (göz teması, açık beden duruşu, öne eğilme, rahat olma: SOLER), konuşmaya davet (kapı aralayıcılar), minimal teşvikler ('hı hı', 'devam et'), açık ve kapalı sorular, susma. Açık sorular ayrıntı ve keşif sağlar; kapalı sorular belirli bilgi toplar. 'Neden' soruları savunmaya itebileceği için dikkatli kullanılır."
+    ],
+    [
+     "Yansıtma ve özetleme",
+     "İçeriği yeniden ifade etme danışanın söylediğinin özünü danışmanın kendi sözcükleriyle geri vermesidir. Duygu yansıtma, açık ya da örtük duyguyu adlandırarak geri vermektir. Anlam yansıtma, duygu ile içeriği birleştirerek olayın danışan için ne ifade ettiğini yansıtır. Özetleme, bir oturumun ya da bölümün önemli öğelerini bir araya getirir; geçiş, başlangıç ve kapanışta kullanılır."
+    ],
+    [
+     "Etkileme becerileri",
+     "Somutlaştırma belirsiz ifadeleri açık hâle getirir. Yüzleştirme, danışanın söz-davranış, söz-söz, söz-duygu ya da ideal-gerçek arasındaki tutarsızlıklarını yargılamadan gösterir. Yorum, olaylara yeni bir çerçeve kazandırır. Kendini açma, bilgi verme, yönlendirme ve anındalık (şimdi ve burada ilişkiyi ele alma) da etkileme becerileridir."
+    ],
+    [
+     "Empati düzeyleri",
+     "Carkhuff'ın beş düzeyli ölçeğinde 1. ve 2. düzey tepkiler danışanın duygusunu göz ardı eder ya da eksiltir; 3. düzey birbirinin yerine geçebilen (eşdeğer) tepkidir ve etkili empatinin alt sınırı kabul edilir; 4. ve 5. düzey tepkiler danışanın ifade ettiğinin ötesine geçerek derin anlam ve yönelim katar."
+    ],
+    [
+     "Direnç ve özel durumlar",
+     "Direnç, değişimin yarattığı kaygıya karşı danışanın sürece katılmaktan kaçınmasıdır (geç kalma, susma, konu değiştirme, entelektüelleştirme). Danışman direnci kişisel algılamaz, kabul eder ve anlamaya çalışır. Gönülsüz danışan, ağlama, sessizlik ve gizliliğin sınırları özel dikkat isteyen durumlardır."
+    ],
+    [
+     "Sonlandırma ve sevk",
+     "Sonlandırma, amaçlara ulaşıldığında ya da danışmanın yeterlik sınırı aşıldığında planlı biçimde yapılır; danışan sürece hazırlanır, kazanımlar özetlenir, izleme planlanır. Danışmanın yeterlik alanı dışındaki durumlarda danışan uygun uzmana sevk edilir; sevk danışanın bilgisi ve onayıyla yapılır."
+    ]
+   ],
+   "mustKnow": [
+    "Psikolojik danışmanın temel ilkeleri: gönüllülük, gizlilik, kabul ve saygı, danışanın karar hakkı.",
+    "Açık uçlu sorular keşfi artırır; kapalı sorular kısa ve belirli bilgi toplar.",
+    "İçerik yansıtma (yeniden ifade) olayı, duygu yansıtma duyguyu, anlam yansıtma ikisinin danışan için anlamını geri verir.",
+    "Özetleme oturumun başında, bölümler arası geçişte ve sonunda kullanılır.",
+    "Yüzleştirme tutarsızlığı yargılamadan gösterir; güçlü bir ilişki kurulmadan kullanılmamalıdır.",
+    "Carkhuff ölçeğinde 3. düzey eşdeğer (birbirinin yerine geçebilen) empatik tepkidir.",
+    "Yapılandırma: sürenin, gizliliğin ve sınırlarının, rollerin ve beklentilerin açıklanması.",
+    "Güvence verme, öğüt verme, yargılama ve soru bombardımanı iletişimi engelleyen tepkilerdir.",
+    "Sonlandırma planlı olmalı; danışmanın yeterliğini aşan durumlarda sevk edilmelidir."
+   ],
+   "haps": [
+    {
+     "f": "'Arkadaşın seni bir kez bile aramadığı için kırgın hissediyorsun.' Bu hangi beceri?",
+     "b": "Duygu yansıtma (duygu + ilgili içerik birlikte geri verilmiş).",
+     "hot": true
+    },
+    {
+     "f": "'Derslerine çok önem verdiğini söylüyorsun; ama bu hafta hiç çalışmadığını da belirttin.'",
+     "b": "Yüzleştirme: söz ile davranış arasındaki tutarsızlığı gösterme.",
+     "hot": true
+    },
+    {
+     "f": "Carkhuff empati ölçeğinde etkili empatinin alt sınırı?",
+     "b": "3. düzey: Danışanın ifadesini eksiltmeden ve abartmadan karşılayan eşdeğer tepki."
+    },
+    {
+     "f": "SOLER ne anlatır?",
+     "b": "Egan'ın dikkat verme davranışları: karşıya dön, açık duruş, öne eğil, göz teması, rahat ol."
+    },
+    {
+     "f": "'Merak etme, her şey yoluna girecek.' Neden uygun değil?",
+     "b": "Güvence verme: Duyguyu geçiştirir, danışanı anlaşılmamış hissettirir."
+    },
+    {
+     "f": "Sonlandırmada yapılması gerekenler?",
+     "b": "Önceden hazırlık, kazanımları özetleme, duyguları ele alma, izleme ve gerekirse sevk planı."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdakilerden hangisi psikolojik danışmanın temel ilkelerinden biri değildir?",
+     "o": [
+      "Gizlilik",
+      "Danışanı koşulsuz kabul",
+      "Danışmanın danışan adına en doğru kararı vermesi",
+      "Danışanın kendi kararlarını verme hakkına saygı",
+      "Gönüllülük"
+     ],
+     "a": 2,
+     "e": "Psikolojik danışma danışanın kendi kararını verebilmesine yardım eder; danışmanın danışan adına karar vermesi bu amaçla çelişir ve bağımlılık yaratır. Gizlilik, gönüllülük, koşulsuz kabul ve kendi kararını verme hakkına saygı temel ilkelerdir.",
+     "l": 1
+    },
+    {
+     "q": "Danışmanın 'Bana biraz okulundaki ilişkilerinden söz eder misin?' sorusu hangi soru türüne örnektir ve temel işlevi nedir?",
+     "o": [
+      "Açık uçlu soru – danışanın kendini ayrıntılı ifade etmesini sağlamak",
+      "Kapalı soru – belirli bir bilgiyi doğrulamak",
+      "Çoklu soru – farklı konuları aynı anda açmak",
+      "Yönlendirici soru – danışanı belirli bir cevaba götürmek",
+      "Neden sorusu – davranışın gerekçesini sorgulamak"
+     ],
+     "a": 0,
+     "e": "'Söz eder misin', 'nasıl', 'neler' gibi kalıplarla kurulan açık uçlu sorular danışana konuşma alanı açar ve keşfi derinleştirir. Kapalı sorular 'evet/hayır' ya da tek sözcükle yanıtlanır; yönlendirici soru cevabı içinde barındırır; çoklu soru birden fazla soruyu birlikte sorar; 'neden' soruları savunmacılığa yol açabilir.",
+     "l": 1
+    },
+    {
+     "q": "Danışan: 'Bu dönem üç dersten düşük aldım, babam da çok kızdı, artık ne yapacağımı bilmiyorum.' Danışman: 'Notların düştü, baban da buna tepki gösterdi ve şu an önünü göremiyorsun.' Danışmanın kullandığı beceri hangisidir?",
+     "o": [
+      "Yüzleştirme",
+      "Somutlaştırma",
+      "Kendini açma",
+      "Yorum",
+      "İçeriği yeniden ifade etme"
+     ],
+     "a": 4,
+     "e": "Danışman, danışanın anlattığı olayları kendi sözcükleriyle ve özünü koruyarak geri vermektedir; yeni bir anlam katmadığı, tutarsızlık göstermediği ve kendinden söz etmediği için bu içeriği yeniden ifade etmedir. Yorum yeni bir çerçeve sunar; yüzleştirme çelişkiyi gösterir; somutlaştırma belirsiz ifadeyi netleştirmeye çalışır.",
+     "l": 1
+    },
+    {
+     "q": "Danışan: 'Herkes sınavlara hazırlanırken ben hâlâ hangi bölümü istediğime karar veremedim.' Aşağıdaki danışman tepkilerinden hangisi duygu yansıtmaya en uygun örnektir?",
+     "o": [
+      "Arkadaşlarının bir hedefi varken senin henüz karar verememiş olman seni kaygılandırıyor.",
+      "Neden hâlâ karar veremediğini düşünüyorsun?",
+      "Birçok öğrenci senin yaşında karar veremez, endişelenme.",
+      "Bence önce ilgi envanteri doldurmalısın.",
+      "Hangi bölümleri düşünüyorsun?"
+     ],
+     "a": 0,
+     "e": "Duygu yansıtma, danışanın açıkça söylemediği ama ifadesinde sezilen duyguyu adlandırarak ve ilgili içerikle birlikte geri vermektir; 'kaygılandırıyor' ifadesi bunu sağlar. Diğer seçenekler sırasıyla bilgi toplama (soru), öğüt verme, güvence verme ve 'neden' sorusudur; bunlar danışanın duygusunu karşılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Danışan: 'Annemle babam boşanırken ben hep ortada kaldım, şimdi de kardeşime ben bakıyorum ama kimse bunu görmüyor.' Danışman: 'Ailen için bu kadar sorumluluk taşımana rağmen emeğinin görülmemesi sana değersiz olduğunu hissettiriyor; senin için önemli olan, ailende fark edilmek.' Bu tepki en çok hangi beceriyi yansıtır?",
+     "o": [
+      "Minimal teşvik",
+      "Anlam yansıtma",
+      "Kapalı soru",
+      "Bilgi verme",
+      "İçeriği yeniden ifade etme"
+     ],
+     "a": 1,
+     "e": "Danışman yalnızca olayı ya da yalnızca duyguyu değil, bu yaşantının danışan için taşıdığı derin anlamı ve değeri (fark edilme ihtiyacı) geri vermektedir; bu anlam yansıtmadır. Yeniden ifade yalnızca içeriği yansıtır; minimal teşvik 'hı hı' gibi kısa cesaretlendirmelerdir; kapalı soru ve bilgi verme ise bu tepkide yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Özetleme becerisinin kullanım amaçları arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Dağınık anlatılan konuları bir araya getirip odak oluşturmak",
+      "Danışana ne yapması gerektiğini söylemek",
+      "Bir konudan diğerine geçişi kolaylaştırmak",
+      "Önceki oturumla yeni oturum arasında bağ kurmak",
+      "Oturumun sonunda konuşulanları toparlamak"
+     ],
+     "a": 1,
+     "e": "Özetleme; oturumu başlatmak (önceki oturumu bağlamak), dağınık içeriği odaklamak, konular arası geçiş yapmak ve oturumu kapatmak için kullanılır. Danışana ne yapacağını söylemek özetleme değil, yönlendirme ya da öğüt vermedir.",
+     "l": 1
+    },
+    {
+     "q": "Danışan: 'Arkadaşlarımı çok önemserim, onlarsız yapamam.' (Aynı oturumun ilerleyen bölümünde) 'Hafta sonları onlarla buluşmak yerine evde tek başıma oyun oynuyorum.' Danışman: 'Arkadaşlarını çok önemsediğini söylüyorsun, öte yandan hafta sonları onlarla görüşmek yerine yalnız kalmayı tercih ediyorsun.' Danışmanın kullandığı beceri ve gösterdiği tutarsızlık türü hangisidir?",
+     "o": [
+      "Somutlaştırma – genelleme içeren ifade",
+      "Özetleme – oturumun kapanışı",
+      "Yüzleştirme – söz ile davranış arasındaki tutarsızlık",
+      "Yorum – bilinçdışı güdü",
+      "Yüzleştirme – iki duygu arasındaki tutarsızlık"
+     ],
+     "a": 2,
+     "e": "Danışman, danışanın sözü (arkadaşlarımı önemserim) ile davranışı (onlarla görüşmemek) arasındaki çelişkiyi yargılamadan yan yana koymaktadır; bu yüzleştirmedir ve tutarsızlık söz-davranış türündedir. Yorumda danışman bir neden ya da anlam önerir; özetleme çelişki göstermeden toparlar; somutlaştırma belirsiz ifadeyi netleştirir.",
+     "l": 2
+    },
+    {
+     "q": "Danışan 'Her şey berbat gidiyor' dediğinde danışmanın 'Senin için berbat gitmek tam olarak ne anlama geliyor, en son ne zaman böyle hissettin?' sorusunu yöneltmesi hangi becerinin kullanımıdır?",
+     "o": [
+      "Özetleme",
+      "Yorum",
+      "Duygu yansıtma",
+      "Somutlaştırma",
+      "Anındalık"
+     ],
+     "a": 3,
+     "e": "Somutlaştırma; genel, belirsiz ve soyut ifadeleri (her şey, berbat) belirli olay, davranış ve duygulara dönüştürmeyi amaçlar. Duygu yansıtma duyguyu adlandırır; yorum yeni anlam önerir; özetleme toparlar; anındalık ise danışman-danışan arasındaki o anki ilişkiyi ele alır.",
+     "l": 1
+    },
+    {
+     "q": "Danışman: 'Şu an fark ediyorum ki ailenden söz etmeye başladığımızda sesin alçalıyor ve benimle göz temasından kaçınıyorsun. Bu konuyu burada konuşmak seni nasıl etkiliyor?' Bu tepki hangi beceriye örnektir?",
+     "o": [
+      "Yeniden çerçeveleme",
+      "Kapalı soru",
+      "Kendini açma",
+      "Bilgi verme",
+      "Anındalık (şimdi ve burada)"
+     ],
+     "a": 4,
+     "e": "Anındalık, danışmanın danışma ilişkisinde o anda olup biteni (danışanın sözsüz tepkileri, aradaki ilişki) dile getirmesidir. Kendini açmada danışman kendi yaşantısını paylaşır; kapalı soru tek yanıtlı sorudur; bilgi verme nesnel bilgi aktarımıdır; yeniden çerçeveleme olaya farklı bir bakış açısı kazandırır.",
+     "l": 2
+    },
+    {
+     "q": "Danışan: 'Hep son dakikada çalışıyorum, galiba tembelim.' Danışman: 'Belki de son dakikaya bırakman, başarısız olursan bunu çalışmamış olmana bağlayarak yeteneğini korumanın bir yolu olabilir.' Danışmanın kullandığı beceri hangisidir?",
+     "o": [
+      "İçeriği yeniden ifade etme",
+      "Minimal teşvik",
+      "Yüzleştirme",
+      "Yorum",
+      "Özetleme"
+     ],
+     "a": 3,
+     "e": "Danışman, danışanın davranışına danışanın kendisinin dile getirmediği yeni bir açıklama ve çerçeve sunmaktadır; bu yorumdur. Yeniden ifade danışanın söylediğini yeni bir anlam katmadan geri verir; yüzleştirme iki öğe arasındaki tutarsızlığı gösterir; özetleme birden çok öğeyi toparlar; minimal teşvik kısa sözel cesaretlendirmedir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki danışman tepkilerinden hangisi iletişimi kolaylaştıran değil, engelleyen bir tepkidir?",
+     "o": [
+      "Sınavdan sonra kendini yalnız hissettiğini anlıyorum.",
+      "Bu konuda biraz daha konuşmak ister misin?",
+      "Yani en çok zorlandığın şey, arkadaşlarının bunu bilmesi.",
+      "Seni dinliyorum, devam et.",
+      "Bu kadar küçük bir şeye takılmaman gerekir, büyüyünce gülüp geçeceksin."
+     ],
+     "a": 4,
+     "e": "Danışanın yaşantısını küçümseyen, ahlak dersi veren ve güvence içeren tepkiler (–meli/–malı, 'gülüp geçeceksin') iletişimi engeller; danışan anlaşılmadığını hisseder. Diğer seçenekler sırasıyla açık davet, minimal teşvik, duygu yansıtma ve içerik yansıtmadır; hepsi kolaylaştırıcıdır.",
+     "l": 1
+    },
+    {
+     "q": "Danışan: 'Sınıfta sunum yaparken herkes bana bakınca elim ayağım titriyor, sesim kısılıyor.' Bu ifadeye verilen tepkiler Carkhuff'ın empati ölçeğine göre değerlendirildiğinde, aşağıdakilerden hangisi 3. düzey (eşdeğer) bir tepkidir?",
+     "o": [
+      "Sunumlar hiç de zor değil, biraz çalışırsan geçer.",
+      "Herkesin gözü üzerindeyken sunum yapmak seni çok geriyor.",
+      "Ben de senin yaşında sunumlardan korkardım.",
+      "Herkesin önünde konuşurken yaşadığın bu gerginlik, aslında başkalarının seni yargılayacağı ve değersiz bulacağı endişesinden besleniyor gibi; belki de bu, onaylanmaya duyduğun güçlü ihtiyaçla ilgili.",
+      "Hangi derste sunum yaptın?"
+     ],
+     "a": 1,
+     "e": "3. düzey tepki danışanın ifade ettiği duygu ve anlamı eksiltmeden ve aşmadan, eşdeğer biçimde yansıtır. Küçümseme ve öğüt 1. düzeydir; konuyu değiştiren ya da danışanı değil danışmanı merkeze alan tepkiler (soru, kendini açma) duyguyu karşılamadığı için alt düzeydedir. Son seçenek danışanın söylemediği derin anlamları eklediği için 4-5. düzeye yöneliktir; eşdeğer değildir.",
+     "l": 3
+    },
+    {
+     "q": "Psikolojik danışma sürecinin ilk oturumunda yapılan yapılandırma ile ilgili\nI. Gizliliğin ve sınırlarının açıklanması\nII. Oturum süresinin ve sıklığının belirtilmesi\nIII. Danışana sorunun çözümünün hazır olarak sunulması\nIV. Danışan ve danışmanın rollerinin açıklanması\nifadelerinden hangileri yapılandırma kapsamındadır?",
+     "o": [
+      "I ve II",
+      "II ve III",
+      "I, II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Yapılandırma, sürecin nasıl işleyeceğine ilişkin ortak bir anlayış oluşturmaktır: süre ve sıklık, gizlilik ve sınırları (yaşamsal tehlike, yasal zorunluluk gibi), rol ve beklentiler bu kapsamdadır. Hazır çözüm sunmak psikolojik danışmanın doğasına aykırıdır ve yapılandırma değildir.",
+     "l": 2
+    },
+    {
+     "q": "Danışan oturuma geç gelmekte, konuşurken sık sık konuyu değiştirmekte ve önemli konulara yaklaşıldığında şaka yapmaktadır. Bu durumla ilgili aşağıdaki değerlendirmelerden hangisi en uygundur?",
+     "o": [
+      "Danışan psikolojik danışmaya uygun değildir, hemen sevk edilmelidir.",
+      "Danışanın davranışları başarılı bir sonlandırmanın göstergesidir.",
+      "Danışan direnç gösteriyor olabilir; danışman bunu kişisel algılamadan anlamaya çalışmalıdır.",
+      "Danışman danışanı uyararak kurallara uymasını sağlamalıdır.",
+      "Danışan danışmana aktarım geliştirmiştir, bu bir kriz belirtisidir."
+     ],
+     "a": 2,
+     "e": "Geç kalma, konu değiştirme, şakaya vurma ve entelektüelleştirme direncin tipik görünümleridir. Direnç sürecin doğal bir parçasıdır; danışman bunu kişisel algılamaz, kabul eder ve danışanın kaygısını anlamaya çalışır. Hemen sevk etmek, uyarmak ya da krize yorumlamak yanlıştır; sonlandırma göstergesi ise hiç değildir.",
+     "l": 2
+    },
+    {
+     "q": "Psikolojik danışma sürecinin aşamaları doğru sırayla hangisinde verilmiştir?",
+     "o": [
+      "İlişki kurma – eylem – sorunu keşfetme – amaç belirleme – sonlandırma",
+      "Eylem – ilişki kurma – amaç belirleme – sorunu keşfetme – sonlandırma",
+      "İlişki kurma – sorunu keşfetme – amaç belirleme – eylem – sonlandırma",
+      "Sorunu keşfetme – ilişki kurma – eylem – amaç belirleme – sonlandırma",
+      "Amaç belirleme – ilişki kurma – sorunu keşfetme – sonlandırma – eylem"
+     ],
+     "a": 2,
+     "e": "Güven ilişkisi kurulmadan sorun derinlemesine keşfedilemez; sorun anlaşılmadan gerçekçi amaçlar konamaz; amaçlar belirlenmeden eyleme geçilemez; süreç planlı bir sonlandırma ve izlemeyle tamamlanır. Kaynaklara göre aşamaların adları değişse de mantıksal sıra aynıdır.",
+     "l": 1
+    },
+    {
+     "q": "Danışman: 'Ben de lisede ailemden uzakta yatılı okudum ve ilk aylarda kendimi çok yalnız hissetmiştim.' Kendini açma becerisinin bu biçimde kullanımıyla ilgili hangisi doğrudur?",
+     "o": [
+      "Danışmanın kendi sorunlarını çözmesine yardım ettiği için ilk oturumda yapılmalıdır.",
+      "Psikolojik danışmada kesinlikle kullanılmaması gereken bir tepkidir.",
+      "Danışanla danışman arasındaki rolleri eşitlemek için sık sık kullanılmalıdır.",
+      "Kısa, danışanın yaşantısıyla ilgili olmalı ve odağı hemen danışana geri döndürmelidir.",
+      "Danışanın danışmana duygusal destek vermesini sağlamak amacıyla kullanılır."
+     ],
+     "a": 3,
+     "e": "Kendini açma; danışanın yaşantısını normalleştirmek ve ilişkiyi güçlendirmek için, kısa, uygun zamanda ve danışanın yararına kullanılabilir; ardından odak danışana döndürülmelidir. Sık kullanım odağı danışmana kaydırır; danışmanın kendi ihtiyaçlarını karşılamak ya da danışandan destek almak etik değildir. Tamamen yasak bir beceri de değildir.",
+     "l": 2
+    },
+    {
+     "q": "Egan'ın SOLER kısaltmasıyla özetlediği dikkat verme davranışları arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Danışanın sözünü sık sık keserek ilgi göstermek",
+      "Açık bir beden duruşu sergilemek",
+      "Uygun göz teması kurmak",
+      "Danışana doğru dönük oturmak",
+      "Danışana doğru hafifçe eğilmek"
+     ],
+     "a": 0,
+     "e": "SOLER; Squarely (karşıya dönük), Open (açık duruş), Lean (hafifçe eğilme), Eye contact (göz teması) ve Relaxed (rahat olma) öğelerinden oluşur. Danışanın sözünü sık sık kesmek ilgiyi değil sabırsızlığı gösterir ve dinlemeyi engeller.",
+     "l": 1
+    },
+    {
+     "q": "Danışan 10 dakikadır konuşmadan pencereden dışarı bakmaktadır; gözleri dolmuştur. Bu durumda danışmanın en uygun davranışı hangisidir?",
+     "o": [
+      "Sessizliği hemen bozmak için yeni bir konu açmak",
+      "Danışana ağlamamasını, güçlü olması gerektiğini söylemek",
+      "Sessizliğe saygı gösterip uygun bir anda yaşadığı duyguyu nazikçe yansıtmak",
+      "Oturumu sonlandırıp danışanı bir sonraki haftaya çağırmak",
+      "Peş peşe sorular sorarak danışanı konuşmaya zorlamak"
+     ],
+     "a": 2,
+     "e": "Sessizlik danışanın duygularını yaşadığı ve düşündüğü üretken bir an olabilir. Danışman sessizliğe saygı göstermeli, sözsüz ipuçlarını izlemeli ve uygun zamanda duyguyu yansıtmalıdır. Konuyu değiştirmek, ağlamayı engellemek, oturumu kesmek ya da soru bombardımanı yapmak danışanın yaşantısını göz ardı eder.",
+     "l": 2
+    },
+    {
+     "q": "Sonlandırmayla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Danışanın ayrılığa ilişkin duyguları ele alınabilir.",
+      "Sonlandırmadan sonra izleme oturumu planlanabilir.",
+      "Sonlandırmada danışanın kazanımları gözden geçirilir.",
+      "Sonlandırma son oturumda danışana haber verilerek ani biçimde yapılmalıdır.",
+      "Sonlandırma süreci danışma başında yapılan yapılandırmayla da ilişkilidir."
+     ],
+     "a": 3,
+     "e": "Sonlandırma, danışan önceden hazırlanarak birkaç oturuma yayılan planlı bir süreçtir; ani sonlandırma terk edilmişlik duygusuna ve kazanımların kaybına yol açabilir. Kazanımların gözden geçirilmesi, ayrılık duygularının ele alınması ve izleme planlaması sağlıklı sonlandırmanın öğeleridir; sürecin sınırlı olduğu ise baştaki yapılandırmada belirtilir.",
+     "l": 2
+    },
+    {
+     "q": "Okul psikolojik danışmanı, danışma sürecinde öğrencide yeme bozukluğuna ilişkin ciddi belirtiler fark etmiştir. Danışmanın bu durumda öncelikle yapması gereken hangisidir?",
+     "o": [
+      "Bu konuda deneyimi olmasa da tedaviyi kendisi üstlenmek",
+      "Gizlilik ilkesi gereği kimseye bilgi vermeden görüşmelere devam etmek",
+      "Öğrencinin beslenme programını hazırlayıp uygulatmak",
+      "Öğrencinin sınıf arkadaşlarından bilgi toplamak",
+      "Yeterlik sınırını gözeterek öğrenciyi ve aileyi bilgilendirip uygun sağlık kuruluşuna sevk etmek"
+     ],
+     "a": 4,
+     "e": "Yeme bozuklukları tıbbi ve psikiyatrik değerlendirme gerektirebilir; okul danışmanı yeterlik sınırını aşan durumlarda danışanı uygun uzmana sevk eder. Sağlık ve yaşamı tehdit eden durumlarda gizliliğin sınırları devreye girer ve veli bilgilendirilir. Yetkinlik dışı tedavi, bilgiyi saklamak, arkadaşlardan bilgi toplamak ya da diyet programı hazırlamak etik ve mesleki açıdan uygunsuzdur.",
+     "l": 2
+    },
+    {
+     "q": "Danışan: 'Bilmiyorum, öyle işte…' Danışman: 'Hı hı… Devam et.' Danışmanın kullandığı beceri hangisidir?",
+     "o": [
+      "Minimal teşvik",
+      "Özetleme",
+      "Yüzleştirme",
+      "Somutlaştırma",
+      "Yorum"
+     ],
+     "a": 0,
+     "e": "'Hı hı', 'evet', 'devam et' gibi kısa sözel ve baş sallama gibi sözsüz tepkiler minimal teşviklerdir; danışanı yönlendirmeden konuşmayı sürdürmesini sağlar. Diğer beceriler daha kapsamlı danışman müdahaleleri gerektirir.",
+     "l": 1
+    },
+    {
+     "q": "Danışan 'Bölümümü değiştirirsem ailem üzülür, değiştirmezsem ben mutsuz olurum' demektedir. Danışmanın danışanın her iki seçeneğin olası sonuçlarını sistematik biçimde değerlendirmesine yardım etmesi sürecin hangi aşamasında yer alır?",
+     "o": [
+      "İlişki kurma aşaması",
+      "Eylem (alternatif üretme ve karar verme) aşaması",
+      "İzleme aşaması",
+      "Sonlandırma aşaması",
+      "Yapılandırma aşaması"
+     ],
+     "a": 1,
+     "e": "Seçeneklerin sonuçlarını değerlendirmek, karar vermek ve uygulamaya geçmek eylem aşamasının işidir. İlişki kurma güveni oluşturur; yapılandırma sürecin kurallarını belirler; sonlandırma kazanımları toparlar; izleme ise sonlandırma sonrası değişimin sürdüğünü kontrol eder.",
+     "l": 2
+    },
+    {
+     "q": "Danışan: 'Öğretmenim beni hiç sevmiyor, hep bana kızıyor.' Aşağıdaki danışman tepkilerinden hangisi yargılama (değerlendirme) türünde bir engelleyici tepkidir?",
+     "o": [
+      "Öğretmeninle ilişkini biraz daha anlatır mısın?",
+      "Öğretmeninin sana karşı tutumu seni üzüyor.",
+      "Hı hı, anlıyorum.",
+      "Sen de derste çok konuşuyorsun, kızması normal.",
+      "Kızdığı durumlara bir örnek verebilir misin?"
+     ],
+     "a": 3,
+     "e": "Danışanın davranışını eleştiren ve öğretmeni haklı çıkaran tepki yargılayıcıdır; danışanı savunmaya iter. Diğer seçenekler sırasıyla duygu yansıtma, somutlaştırma, açık uçlu soru ve minimal teşviktir.",
+     "l": 1
+    },
+    {
+     "q": "Danışan: 'Okul bitince ne olacak bilmiyorum, ailem bir şey istiyor, ben başka bir şey, arkadaşlarım da herkes yoluna gidiyor.' Aşağıdaki tepkilerden hangisi aynı anda hem duygu hem de içeriği en iyi yansıtır?",
+     "o": [
+      "Arkadaşların nereye gidiyor?",
+      "Ailenin beklentileriyle kendi isteğin arasında kalıp gelecek belirsizleşince kendini sıkışmış hissediyorsun.",
+      "Ailen ne istiyor?",
+      "Herkes bu dönemde böyle hisseder.",
+      "Gelecek konusunda kafan karışık."
+     ],
+     "a": 1,
+     "e": "Etkili bir yansıtma; duyguyu (sıkışmışlık) ve bu duyguyu doğuran içeriği (aile beklentisi, kendi isteği, belirsiz gelecek) birlikte verir. 'Kafan karışık' tepkisi doğru yönde ama yüzeyseldir; sorular bilgi toplar; son seçenek ise güvence/normalleştirme ile duyguyu geçiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Yüzleştirme becerisinin etkili kullanımıyla ilgili hangisi doğrudur?",
+     "o": [
+      "Danışmanın kendi değerlerini danışana kabul ettirme aracıdır.",
+      "İlk oturumda ilişki kurulmadan önce kullanılmalıdır.",
+      "Danışanı hatalı olduğu konusunda ikna etmeyi amaçlar.",
+      "Yalnızca danışanın söz ve davranışı arasındaki tutarsızlıkları kapsar.",
+      "Güvene dayalı bir ilişki kurulduktan sonra, yargılamadan ve betimleyici bir dille kullanılmalıdır."
+     ],
+     "a": 4,
+     "e": "Yüzleştirme güçlü bir beceridir; güven kurulmadan kullanılırsa saldırı gibi algılanabilir. 'Bir yandan … öte yandan …' kalıbıyla betimleyici ve yargısız yapılır; amaç danışanın kendi çelişkisini fark etmesidir, ikna etmek ya da değer dayatmak değildir. Tutarsızlıklar yalnız söz-davranış değil; söz-söz, söz-sözsüz davranış, ideal-gerçek benlik gibi türleri de kapsar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki eşleştirmelerden hangileri doğrudur?\nI. 'Yani bu durumda en çok seni yaralayan, sana danışılmamış olması.' – Anlam yansıtma\nII. 'Kaç kardeşsiniz?' – Açık uçlu soru\nIII. 'Bugün konuştuklarımızı toparlarsak, önce…, sonra…, en son da…' – Özetleme",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "I'de danışanın yaşantısının onun için taşıdığı önem (danışılmamak, değer görmemek) yansıtılmaktadır; anlam yansıtmadır. III oturumun önemli öğelerini toparlayan bir özetlemedir. II ise tek bir sayıyla yanıtlanabilen kapalı bir sorudur; açık uçlu değildir.",
+     "l": 3
+    },
+    {
+     "q": "Danışman, danışanın 'Ben matematiği hiç beceremiyorum' sözü karşısında 'Geometride son sınavda 80 aldığını söylemiştin; bu, matematiğin bazı alanlarında oldukça başarılı olabildiğini gösteriyor.' demektedir. Danışmanın bu tepkisinin temel işlevi hangisidir?",
+     "o": [
+      "Danışana güvence vererek kaygısını bastırmak",
+      "Danışanın genellemesine karşıt kanıt sunarak algısını genişletmek",
+      "Danışanın aktarımını yorumlamak",
+      "Oturumu sonlandırmaya hazırlamak",
+      "Danışanı koşulsuz kabul ettiğini göstermek"
+     ],
+     "a": 1,
+     "e": "Danışman, danışanın kendi verdiği bilgiyi kullanarak 'hiç beceremiyorum' genellemesiyle çelişen kanıtı ortaya koymaktadır; bu, yüzleştirme ve yeniden çerçeveleme işlevi taşıyan, algıyı genişletmeye yönelik bir tepkidir. Koşulsuz kabul danışanın değerine yönelik bir tutumdur; güvence vermede kanıta değil teselliye dayanılır; aktarım ve sonlandırmayla ilişkisi yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Gönülsüz (kendi isteğiyle gelmeyen, öğretmen tarafından gönderilen) bir öğrenciyle yapılan ilk görüşmede danışmanın en uygun yaklaşımı hangisidir?",
+     "o": [
+      "Öğrencinin sınıf arkadaşlarını da görüşmeye çağırmak",
+      "Öğrenciye öğretmeninin şikâyetlerini tek tek okuyup açıklama istemek",
+      "Öğrenci konuşmak istemese de testler uygulayarak süreci başlatmak",
+      "Gönderilme durumunu açıkça konuşup öğrencinin duygularını kabul etmek ve ona seçim hakkı tanımak",
+      "Öğrencinin işbirliği yapmaması durumunda disiplin kuruluna bildirileceğini söylemek"
+     ],
+     "a": 3,
+     "e": "Gönüllülük psikolojik danışmanın temel ilkesidir. Gönderilmiş öğrenciyle çalışırken gönderilme durumu şeffaf biçimde konuşulur, öğrencinin kızgınlık ya da kaygısı kabul edilir, sürecin onu nasıl yararlandırabileceği birlikte keşfedilir ve öğrenciye seçim alanı tanınır. Suçlayıcı, tehdit edici ya da zorlayıcı tutumlar direnci artırır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi psikolojik danışmanın 'öğüt verme' ve 'arkadaşça sohbet' gibi günlük yardım ilişkilerinden ayrılan özelliklerinden biri değildir?",
+     "o": [
+      "Danışmanın kendi yaşam deneyimlerine dayanarak doğru yolu göstermesi",
+      "Kuramsal bilgi ve mesleki becerilere dayanması",
+      "Gizlilik ve etik ilkelerle çerçevelenmesi",
+      "Odağın tümüyle danışanın ihtiyaçları üzerinde olması",
+      "Belirli bir amaca yönelik ve yapılandırılmış olması"
+     ],
+     "a": 0,
+     "e": "Kendi deneyimine dayanarak 'doğru yolu göstermek' günlük öğüt ilişkisinin özelliğidir; psikolojik danışmada danışman danışanın kendi çözümünü bulmasına yardım eder. Amaçlılık, yapı, kuramsal temel, etik çerçeve ve danışan odaklılık psikolojik danışmayı profesyonel bir yardım ilişkisi hâline getirir.",
+     "l": 3
+    },
+    {
+     "q": "Danışan 'Hep bir şeyleri yarım bırakıyorum' dedikten sonra danışmanın aşağıdaki tepkilerinden hangisi 'neden' sorusuna göre daha işlevsel bir keşif sorusudur?",
+     "o": [
+      "Yarım bıraktığın en son işte, bırakmaya karar verdiğin anda neler oluyordu?",
+      "Bitirmen gerektiğini biliyorsun, değil mi?",
+      "Neden hiçbir şeyi bitiremiyorsun?",
+      "Sence tembel misin?",
+      "Neden daha disiplinli olmuyorsun?"
+     ],
+     "a": 0,
+     "e": "'Ne', 'nasıl', 'ne zaman' ile kurulan ve belirli bir yaşantıya odaklanan açık sorular danışanın davranışını savunmaya geçmeden incelemesini sağlar. 'Neden' soruları suçlayıcı algılanabilir; 'tembel misin' etiketleyici ve kapalıdır; 'değil mi' kalıbı yönlendirici kapalı sorudur.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "reh_grup",
+   "title": "Grupla Psikolojik Danışma",
+   "minutes": 7,
+   "summary": [
+    [
+     "Grup çalışmalarının türleri",
+     "ASGW sınıflamasına göre grup çalışmaları görev (iş) grupları, psikoeğitim grupları, psikolojik danışma grupları ve psikoterapi gruplarıdır. Grup rehberliği önleyici ve bilgi vericidir, büyük gruplarla yapılabilir. Grupla psikolojik danışma, normal gelişim gösteren bireylerin kişilerarası ve gelişimsel sorunlarına odaklanır. Grup terapisi daha derin kişilik sorunları ve psikopatolojiyle çalışır."
+    ],
+    [
+     "Grubun yapısal özellikleri",
+     "Gruplar kapalı (üyelik sabit) ya da açık (yeni üye katılabilir), yapılandırılmış (önceden planlanmış etkinlikler) ya da yapılandırılmamış, homojen ya da heterojen olabilir. Grupla psikolojik danışmada üye sayısı genellikle 6–12 arasında, okullarda ergenlerle daha küçük tutulur; oturumlar düzenli aralıklarla yapılır."
+    ],
+    [
+     "Ön hazırlık ve üye seçimi",
+     "Grup öncesinde amaç ve kapsam belirlenir, ön görüşmelerle üyeler seçilir ve bilgilendirilir. Ön görüşmede bireyin grup için uygunluğu, gönüllülüğü ve beklentileri değerlendirilir; grup kuralları ve gizlilik açıklanır. Ağır kriz yaşayan, saldırgan ya da grubu tekelleştirme eğilimi yüksek bireyler danışma grubuna uygun olmayabilir."
+    ],
+    [
+     "Grup süreci aşamaları",
+     "Corey'e göre aşamalar: başlangıç (tanışma, güven, kurallar, kaygı), geçiş (direnç, çatışma, kontrol mücadelesi), çalışma (birlik, derin paylaşım, değişim) ve sonlandırma (kazanımları pekiştirme, ayrılık duyguları, aktarım). Tuckman'ın modelinde oluşma, çatışma, normlaşma, performans ve dağılma evreleri yer alır."
+    ],
+    [
+     "Liderlik becerileri",
+     "Etkin dinleme, yansıtma, açıklığa kavuşturma ve özetlemenin yanında grup liderine özgü beceriler: bağlama (üyelerin ortak yönlerini ilişkilendirme), engelleme (zarar verici davranışı durdurma), koruma, üyeyi katılıma çekme, kolaylaştırma, model olma, geri bildirim verme, başlatma ve sonlandırma. Lider, içerikle birlikte grup sürecini de izler."
+    ],
+    [
+     "Yalom'un terapötik faktörleri",
+     "Umut aşılama, evrensellik (yalnız olmadığını görme), bilgi paylaşımı, özgecilik, birincil aile grubunun düzeltici yinelenmesi, sosyalleşme tekniklerinin gelişimi, taklitçi davranış, kişilerarası öğrenme, grup birliği (kohezyon), katarsis ve varoluşsal etkenler. Kohezyon, bireysel danışmadaki ilişkinin grup içindeki karşılığı olarak görülür."
+    ],
+    [
+     "Sorunlu üye davranışları",
+     "Tekelci (sürekli konuşan), sessiz, soru soran, öğüt veren, kurtarıcı (başkasının acısını hemen yatıştıran), yardımı reddeden şikâyetçi, alaycı ya da düşmanca üye davranışları grup sürecini etkiler. Lider bu davranışları üyeyi etiketlemeden, grubun ve üyenin yararını gözeterek ele alır."
+    ],
+    [
+     "Liderlik stilleri ve yardımcı liderlik",
+     "Otoriter, demokratik ve serbest bırakıcı (laissez-faire) stiller tanımlanır; danışma gruplarında genellikle demokratik ve kolaylaştırıcı stil tercih edilir. Yardımcı lider (eş lider) ile çalışmak, süreci izlemeyi kolaylaştırır, farklı modeller sunar ve sonlandırma sonrası değerlendirmeye katkı sağlar; liderler arasında uyum ve önceden planlama gerekir."
+    ],
+    [
+     "Grupta etik",
+     "Gizlilik grup içinde liderin tam olarak garanti edemeyeceği bir ilkedir; bu sınır baştan açıklanır ve üyelerden gizlilik sözü alınır. Gönüllülük, bilgilendirilmiş onam, grubu bırakma hakkı, üyeleri baskı ve zorlamadan koruma, ikili ilişkilerden kaçınma temel etik ilkelerdir."
+    ]
+   ],
+   "mustKnow": [
+    "ASGW grup türleri: görev, psikoeğitim, psikolojik danışma, psikoterapi.",
+    "Grup rehberliği önleyici ve bilgi verici; grupla psikolojik danışma kişilerarası ve gelişimsel sorunlara odaklıdır.",
+    "Corey'in aşamaları: başlangıç – geçiş – çalışma – sonlandırma.",
+    "Geçiş aşamasının belirgin özellikleri direnç, kaygı, çatışma ve kontrol mücadelesidir.",
+    "Kohezyon (grup birliği) çalışma aşamasında en yüksek düzeydedir.",
+    "Evrensellik: 'Bu sorunu yaşayan yalnız ben değilmişim' duygusu.",
+    "Bağlama becerisi üyelerin benzer yaşantılarını ilişkilendirir; engelleme zarar verici davranışı durdurur.",
+    "Kapalı grupta üyelik sabittir; açık grupta yeni üye alınabilir.",
+    "Grup içinde gizlilik lider tarafından tam güvence altına alınamaz; bu sınır açıklanmalıdır."
+   ],
+   "haps": [
+    {
+     "f": "Üye: 'Bunu yaşayan tek kişinin ben olduğumu sanıyordum.' Hangi terapötik faktör?",
+     "b": "Evrensellik (Yalom).",
+     "hot": true
+    },
+    {
+     "f": "Grubun en çok direnç ve çatışma görülen aşaması?",
+     "b": "Geçiş aşaması (Corey); Tuckman'da çatışma (fırtına) evresi.",
+     "hot": true
+    },
+    {
+     "f": "Lider: 'Ayşe'nin anlattığı yalnızlık, geçen hafta Mert'in söylediklerine çok benziyor.'",
+     "b": "Bağlama (linking) becerisi."
+    },
+    {
+     "f": "Bir üyeye toplu saldırı başladığında liderin kullanacağı beceri?",
+     "b": "Engelleme (blocking) ve koruma."
+    },
+    {
+     "f": "Başka üyelere yardım ederek değerli hissetme hangi faktör?",
+     "b": "Özgecilik (altruizm)."
+    },
+    {
+     "f": "Açık grup – kapalı grup farkı?",
+     "b": "Açık grupta süreç içinde yeni üye alınabilir; kapalı grupta üyelik baştan sona sabittir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir grup üyesi, oturum sırasında 'Annemle babamın sürekli kavga etmesinin yalnız benim başıma geldiğini düşünüyordum; meğer burada başkaları da aynı şeyi yaşıyormuş' demektedir. Bu ifade Yalom'un hangi terapötik faktörüyle açıklanır?",
+     "o": [
+      "Katarsis",
+      "Evrensellik",
+      "Özgecilik",
+      "Taklitçi davranış",
+      "Umut aşılama"
+     ],
+     "a": 1,
+     "e": "Kişinin sorununun yalnızca kendisine özgü olmadığını, başkalarının da benzer yaşantılar içinde olduğunu fark etmesi evrenselliktir. Özgecilik başkasına yardım ederek değerli hissetmek, katarsis duyguları dışa vurmak, umut aşılama başkalarının ilerlemesini görerek umutlanmak, taklitçi davranış ise lider ya da üyeleri model almaktır.",
+     "l": 1
+    },
+    {
+     "q": "Corey'in grup süreci aşamalarına göre üyelerin kaygı ve savunmacılığının arttığı, liderin otoritesinin sınandığı, üyeler arası çatışmaların ve direncin belirginleştiği aşama hangisidir?",
+     "o": [
+      "Sonlandırma aşaması",
+      "Ön hazırlık aşaması",
+      "Başlangıç aşaması",
+      "Geçiş aşaması",
+      "Çalışma aşaması"
+     ],
+     "a": 3,
+     "e": "Geçiş aşaması; kaygı, direnç, kontrol mücadelesi, liderle ve üyeler arasında çatışma ile tanımlanır. Başlangıçta tanışma ve güven arayışı, çalışma aşamasında birlik ve derin paylaşım, sonlandırmada kazanımların gözden geçirilmesi ve ayrılık duyguları öne çıkar. Ön hazırlık ise grup kurulmadan önceki planlama dönemidir.",
+     "l": 1
+    },
+    {
+     "q": "Lider: 'Elif'in sınav öncesinde yaşadığı çarpıntıyı dinlerken, geçen oturumda Can'ın sunum öncesi anlattığı hisleri hatırladım; ikinizin yaşantısı birbirine çok benziyor.' Liderin kullandığı beceri hangisidir?",
+     "o": [
+      "Yüzleştirme",
+      "Koruma",
+      "Engelleme",
+      "Özetleme",
+      "Bağlama"
+     ],
+     "a": 4,
+     "e": "Bağlama (linking), üyelerin benzer duygu, düşünce ve yaşantılarını birbirine ilişkilendirerek üyeler arası etkileşimi ve grup birliğini artırır. Engelleme zararlı davranışı durdurur; özetleme konuşulanları toparlar; koruma üyeyi psikolojik zarardan korur; yüzleştirme tutarsızlığı gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Grupla psikolojik danışma oturumunda bir üye, kendini açan diğer bir üyeye alaycı yorumlar yapmaya başlamış ve birkaç üye de buna katılmıştır. Liderin öncelikle kullanması gereken beceri hangisidir?",
+     "o": [
+      "Kolaylaştırma",
+      "Engelleme",
+      "Yorum",
+      "Bağlama",
+      "Kendini açma"
+     ],
+     "a": 1,
+     "e": "Bir üyenin hedef alındığı, grubun güvenliğini bozan zarar verici etkileşimlerde lider önce bu davranışı durdurmalı (engelleme) ve hedef alınan üyeyi korumalıdır. Ardından durumu grup süreci açısından ele alabilir. Bağlama, kolaylaştırma, kendini açma ve yorum bu acil durumda öncelikli değildir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi grup rehberliğini grupla psikolojik danışmadan ayıran bir özelliktir?",
+     "o": [
+      "Önleyici ve bilgi verici olması, daha kalabalık gruplarla yürütülebilmesi",
+      "Grup birliğinin ve üyeler arası etkileşimin merkezde olması",
+      "Üyelerin kişisel sorunlarını derinlemesine paylaşması",
+      "Lider tarafından ön görüşmeyle üye seçimi yapılması",
+      "Üye sayısının genellikle 6–12 kişiyle sınırlı tutulması"
+     ],
+     "a": 0,
+     "e": "Grup rehberliği (ör. sınıf rehberlik etkinlikleri) önleyici, eğitsel ve bilgi verici niteliktedir; sınıf büyüklüğünde gruplarla yapılabilir. Kişisel sorunların derinlemesine paylaşılması, kohezyon ve etkileşimin merkezde olması, küçük grup ve ön görüşmeyle üye seçimi grupla psikolojik danışmanın özellikleridir.",
+     "l": 2
+    },
+    {
+     "q": "ASGW'nin grup çalışmaları sınıflamasıyla ilgili aşağıdaki eşleştirmelerden hangileri doğrudur?\nI. Okulda öğretmenlerden oluşan bir komisyonun program hazırlaması – Görev grubu\nII. Lise öğrencilerine sınav kaygısıyla baş etme becerilerinin yapılandırılmış etkinliklerle öğretilmesi – Psikoeğitim grubu\nIII. Kişilerarası ilişkilerde güçlük yaşayan ergenlerin yaşantılarını paylaştığı süreç – Psikolojik danışma grubu",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Görev (iş) grupları belirli bir işi tamamlamaya odaklanır (I doğru). Psikoeğitim grupları beceri ve bilgi kazandırmaya yönelik, genellikle yapılandırılmış gruplardır (II doğru). Psikolojik danışma grupları kişilerarası ve gelişimsel sorunlar üzerinde, etkileşim yoluyla çalışır (III doğru).",
+     "l": 2
+    },
+    {
+     "q": "Grup süreci boyunca yeni üye kabul edilmeyen, başlangıçtaki üyelerle sonlandırılan gruplara ne ad verilir?",
+     "o": [
+      "Görev grubu",
+      "Yapılandırılmamış grup",
+      "Heterojen grup",
+      "Kapalı grup",
+      "Açık grup"
+     ],
+     "a": 3,
+     "e": "Kapalı gruplarda üyelik baştan sona sabittir; bu durum güven ve birliğin gelişmesini kolaylaştırır. Açık gruplara süreç içinde yeni üye katılabilir. Heterojenlik üye özelliklerinin çeşitliliğiyle, yapılandırılmamışlık oturum içeriğinin önceden planlanmamasıyla, görev grubu ise grubun amacıyla ilgilidir.",
+     "l": 1
+    },
+    {
+     "q": "Grup oturumunda bir üye hiç konuşmamakta, ancak diğerleri paylaşım yaparken gözleri dolmaktadır. Liderin bu üyeye yönelik en uygun müdahalesi hangisidir?",
+     "o": [
+      "Grubun kuralı gereği herkesin konuşması gerektiğini hatırlatıp sözü ona vermek",
+      "Sessizliği görmezden gelerek oturumu sürdürmek",
+      "Üyeyi zorlamadan, gözlemini paylaşarak katılıma davet etmek",
+      "Diğer üyelerden onu konuşturmalarını istemek",
+      "Üyeyi oturum sonunda gruptan çıkarmak"
+     ],
+     "a": 2,
+     "e": "Sessiz üye mutlaka direnç göstermiyor olabilir; düşünüyor, gözlem yapıyor ya da yoğun bir duygu yaşıyor olabilir. Lider zorlamadan, gözlemini paylaşarak ('Paylaşımlar sırasında duygulandığını fark ettim, şu an neler hissediyorsun?') üyeyi davet eder (katılıma çekme). Zorlamak, gruptan çıkarmak, grubu baskı aracı yapmak ya da tümüyle görmezden gelmek uygun değildir.",
+     "l": 2
+    },
+    {
+     "q": "Grupla psikolojik danışmada üyelerin birbirine güvendiği, kendini açmanın arttığı, geri bildirimlerin yapıcı biçimde verildiği ve grup birliğinin en yüksek düzeye ulaştığı aşama hangisidir?",
+     "o": [
+      "Ön görüşme aşaması",
+      "Çalışma aşaması",
+      "Geçiş aşaması",
+      "Sonlandırma aşaması",
+      "Başlangıç aşaması"
+     ],
+     "a": 1,
+     "e": "Çalışma aşaması grubun en verimli dönemidir: kohezyon yüksektir, üyeler risk alır, derin paylaşım ve davranış değişikliği denemeleri yapılır. Başlangıçta güven henüz oluşmamıştır; geçişte direnç ve çatışma baskındır; sonlandırmada odak kazanımların pekiştirilmesi ve ayrılıktır.",
+     "l": 1
+    },
+    {
+     "q": "Yalom'a göre grup üyelerinin, grupta yaşadıkları ilişkiler sayesinde çocukluktaki aile içi çatışmalarını yeniden yaşayıp bu kez daha sağlıklı biçimde çözümlemesi hangi terapötik faktörle açıklanır?",
+     "o": [
+      "Varoluşsal etkenler",
+      "Kişilerarası öğrenme",
+      "Bilgi paylaşımı",
+      "Sosyalleşme tekniklerinin gelişimi",
+      "Birincil aile grubunun düzeltici yinelenmesi"
+     ],
+     "a": 4,
+     "e": "Grup bir anlamda aileyi temsil eder; üyeler liderleri ebeveyn, diğer üyeleri kardeş gibi algılayarak eski örüntüleri yeniden yaşar ve bu kez düzeltici bir deneyim edinir. Kişilerarası öğrenme genel olarak etkileşim yoluyla kendini anlamayı, sosyalleşme teknikleri sosyal becerilerin gelişmesini, varoluşsal etkenler sorumluluk ve yaşamın sınırlılıklarını kabulü, bilgi paylaşımı ise öğüt ve bilgi alışverişini anlatır.",
+     "l": 3
+    },
+    {
+     "q": "Grubun ilk oturumunda liderin öncelikli görevleri arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Gizliliği ve sınırlarını açıklamak",
+      "Tanışma etkinlikleriyle güvenli bir ortam oluşturmaya başlamak",
+      "Üyelerin beklenti ve kaygılarını ifade etmelerine fırsat vermek",
+      "Grup kurallarını üyelerle birlikte belirlemek",
+      "Üyelerin en derin sorunlarını hemen paylaşmalarını sağlamak"
+     ],
+     "a": 4,
+     "e": "Başlangıç aşamasında güven henüz oluşmamıştır; üyelerin derin paylaşıma zorlanması kaygıyı artırır ve gruba zarar verebilir. Kurallar, gizlilik, beklentiler ve tanışma bu aşamanın temel görevleridir.",
+     "l": 1
+    },
+    {
+     "q": "Bir grup üyesi her oturumda sözü alıp uzun uzun kendi sorunlarını anlatmakta, diğer üyelerin konuşmasına fırsat bırakmamaktadır. Lider açısından en uygun müdahale hangisidir?",
+     "o": [
+      "Üyenin katkısını kabul ederek sözü nazikçe sınırlandırmak ve diğer üyeleri sürece katmak",
+      "Üyenin konuşmasını oturum boyunca sürdürmesine izin vermek",
+      "Diğer üyelerin bu üyeyle yüzleşmesini teşvik edip lider olarak geri çekilmek",
+      "Üyeyi grubun önünde bencillikle eleştirmek",
+      "Üyeyi bir sonraki oturuma çağırmamak"
+     ],
+     "a": 0,
+     "e": "Tekelci üye davranışında lider, üyeyi etiketlemeden ve küçük düşürmeden onun katkısını kabul eder, sözü sınırlar ve etkileşimi diğer üyelere açar (gerekirse bunu grup süreci olarak ele alır). Eleştirmek, görmezden gelmek, grubu üyeye karşı kışkırtmak ya da üyeyi dışlamak etik ve terapötik açıdan uygun değildir.",
+     "l": 2
+    },
+    {
+     "q": "Tuckman'ın grup gelişim modelinde üyelerin ortak kurallar ve roller üzerinde uzlaştığı, 'biz' duygusunun gelişmeye başladığı evre hangisidir?",
+     "o": [
+      "Normlaşma",
+      "Performans",
+      "Çatışma",
+      "Oluşma",
+      "Dağılma"
+     ],
+     "a": 0,
+     "e": "Tuckman'ın modelinde oluşma tanışma ve belirsizlik, çatışma (fırtına) güç mücadelesi, normlaşma kural ve rollerde uzlaşma ve birlik, performans verimli çalışma, dağılma ise grubun sona ermesidir. Soruda tarif edilen uzlaşma ve 'biz' duygusu normlaşmaya aittir.",
+     "l": 2
+    },
+    {
+     "q": "Grupla psikolojik danışmada gizlilik ilkesiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Gizlilik yalnızca sonlandırma aşamasında ele alınır.",
+      "Lider grup içi paylaşımları velilerle düzenli olarak paylaşmalıdır.",
+      "Lider, üyelerin gizliliğe uyacağını tam olarak garanti edemeyeceğini baştan açıklamalıdır.",
+      "Grup üyeleri lider gibi yasal gizlilik yükümlülüğü altındadır.",
+      "Gizlilik grup danışmanlığında söz konusu değildir."
+     ],
+     "a": 2,
+     "e": "Lider kendi açısından gizliliği korur, ancak üyelerin davranışlarını tümüyle kontrol edemez; bu sınır ön görüşme ve ilk oturumda açıklanır, üyelerden gizlilik sözü alınır. Üyeler lider gibi mesleki yükümlülük altında değildir; gizlilik grupta da temel ilkedir; paylaşımlar velilerle aktarılmaz; konu baştan ele alınır.",
+     "l": 2
+    },
+    {
+     "q": "Lider: 'Bugün kızgınlık, yalnızlık ve ailenin beklentileri üzerine konuştuk; Selin ailesinin baskısını, Kerem okul değiştirmenin yalnızlığını paylaştı ve birçoğunuz kızgınlığınızı nasıl ifade edeceğinizi düşündüğünüzü söylediniz.' Liderin kullandığı beceri ve bunun kullanıldığı an hakkında en doğru seçenek hangisidir?",
+     "o": [
+      "Yorum – çalışma aşaması",
+      "Engelleme – geçiş aşaması",
+      "Özetleme – oturumun kapanışı",
+      "Bağlama – oturumun başlangıcı",
+      "Yansıtma – ön görüşme"
+     ],
+     "a": 2,
+     "e": "Lider oturumda ele alınan temaları ve üyelerin katkılarını bir araya getirmektedir; bu özetlemedir ve oturum kapanışında sık kullanılır. Bağlama üyeleri birbirine ilişkilendirmeyi hedefler, yorum yeni bir anlam önerir, engelleme zararlı davranışı durdurur; yansıtma ise tek bir üyenin duygu ya da içeriğine yöneliktir.",
+     "l": 2
+    },
+    {
+     "q": "Grupta bir üye ağlamaya başladığında, başka bir üyenin hemen 'Ağlama, her şey düzelecek, bak biz yanındayız' diyerek konuyu kapatmaya çalışması hangi sorunlu üye davranışına örnektir?",
+     "o": [
+      "Yardımı reddeden şikâyetçilik",
+      "Entelektüelleştirme",
+      "Tekelcilik",
+      "Soru sorma",
+      "Kurtarıcılık (yara bandı yapıştırma)"
+     ],
+     "a": 4,
+     "e": "Kurtarıcı üye, başkasının acısını hemen yatıştırarak hem o üyenin duygusunu yaşamasını hem de grubun bu duyguyla çalışmasını engeller; çoğu zaman kendi rahatsızlığını azaltmaya çalışır. Tekelcilik sürekli konuşma, yardımı reddeden şikâyetçilik her öneriye 'evet ama' deme, soru sorma başkasını sorguya çekme, entelektüelleştirme ise duygudan kaçıp kuramsal konuşmadır.",
+     "l": 2
+    },
+    {
+     "q": "Gruba yeni katılan üyelerin, daha önce benzer sorunları aşmış üyeleri görerek kendi durumları için iyimserlik geliştirmesi Yalom'un hangi terapötik faktörüne karşılık gelir?",
+     "o": [
+      "Umut aşılama",
+      "Grup birliği",
+      "Özgecilik",
+      "Evrensellik",
+      "Katarsis"
+     ],
+     "a": 0,
+     "e": "Başkalarının ilerlemesini görmek ve 'ben de yapabilirim' duygusu kazanmak umut aşılamadır; özellikle açık gruplarda ve kendine yardım gruplarında belirgindir. Evrensellik yalnız olmadığını görmek, grup birliği ait olma ve kabul, katarsis duyguların dışavurumu, özgecilik başkalarına yardım ederek değer kazanmaktır.",
+     "l": 1
+    },
+    {
+     "q": "Grupla psikolojik danışma için ön görüşmede yapılması gerekenlerle ilgili\nI. Adayın grup amaçlarına uygunluğunun değerlendirilmesi\nII. Grup kuralları, gizlilik ve grubu bırakma hakkı hakkında bilgi verilmesi\nIII. Adaya grupta hangi sırayla konuşacağının kesin olarak bildirilmesi\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Ön görüşmede adayın gruba uygunluğu ve beklentileri değerlendirilir (I) ve bilgilendirilmiş onam kapsamında kurallar, gizlilik ve bırakma hakkı açıklanır (II). Grupta konuşma sırasının kesin olarak belirlenmesi ise grup sürecinin doğasına aykırıdır ve ön görüşmenin işlevi değildir (III).",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki bireylerden hangisinin okulda yürütülecek kısa süreli bir grupla psikolojik danışma çalışmasına alınması en az uygundur?",
+     "o": [
+      "İntihar düşünceleri olan ve yoğun bir kriz yaşayan öğrenci",
+      "Sınav kaygısı yaşayan öğrenci",
+      "Anne babası boşanma sürecinde olan ve bunu paylaşmak isteyen öğrenci",
+      "Arkadaşlık ilişkilerinde çekingen davranan öğrenci",
+      "Yeni okula uyum sağlamaya çalışan öğrenci"
+     ],
+     "a": 0,
+     "e": "Akut kriz ve intihar riski taşıyan bireyler öncelikle bireysel müdahale ve gerekiyorsa sevk gerektirir; grup ortamı bu ihtiyaçları güvenli biçimde karşılayamayabilir. Uyum, çekingenlik, sınav kaygısı ve ailedeki boşanma süreci gibi gelişimsel ve durumsal sorunlar grupla psikolojik danışma için uygun konulardır.",
+     "l": 2
+    },
+    {
+     "q": "Grubun sonlandırma aşamasında liderin yapması gerekenler arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Öğrenilenlerin günlük yaşama aktarılması için plan yapmak",
+      "Tamamlanmamış işleri ele almak ve gerekirse izleme planlamak",
+      "Ayrılıkla ilgili duyguların ifade edilmesini sağlamak",
+      "Grup birliğini artırmak için yeni ve derin konular açmak",
+      "Üyelerin kazanımlarını gözden geçirmelerine yardım etmek"
+     ],
+     "a": 3,
+     "e": "Sonlandırma aşamasında yeni ve derin konular açmak üyeleri çözümsüz bırakabilir; bu aşamanın görevleri kazanımları pekiştirmek, ayrılık duygularını ele almak, öğrenilenlerin aktarımını planlamak ve tamamlanmamış işleri kapatmaktır.",
+     "l": 1
+    },
+    {
+     "q": "Bir grup oturumunda lider, 'Zeynep, Burak'ın az önce sana söylediği şeyi duyduğunda ne hissettin? Bunu doğrudan ona söyleyebilir misin?' demektedir. Liderin bu müdahaleyle amaçladığı temel süreç hangisidir?",
+     "o": [
+      "Üyeler arası doğrudan etkileşimi ve geri bildirimi artırmak",
+      "Grubu liderin etrafında toplamak",
+      "Zararlı bir davranışı engellemek",
+      "Üyelere bilgi vermek",
+      "Oturumu sonlandırmak"
+     ],
+     "a": 0,
+     "e": "Lider, üyenin duygusunu liderle değil doğrudan ilgili üyeyle paylaşmasını isteyerek 'burada ve şimdi' etkileşimi ve kişilerarası öğrenmeyi artırır. Danışma gruplarında hedef, iletişimin liderde toplanması değil, üyeler arasında dolaşmasıdır. Sonlandırma, bilgi verme ya da engelleme bu müdahalenin amacı değildir.",
+     "l": 3
+    },
+    {
+     "q": "Yardımcı liderle (eş liderle) grup yürütmenin yararları arasında aşağıdakilerden hangisi gösterilemez?",
+     "o": [
+      "Liderlerden birinin yokluğunda sürecin kesintiye uğramaması",
+      "Oturum sonrası birlikte değerlendirme yapılabilmesi",
+      "Liderler arasındaki çatışmaların gruba hiçbir etkisinin olmaması",
+      "Üyelere farklı kişilik ve iletişim modelleri sunulması",
+      "Grup sürecinin iki ayrı gözle izlenebilmesi"
+     ],
+     "a": 2,
+     "e": "Eş liderlik süreç izleme, farklı modeller sunma, süreklilik ve oturum sonrası değerlendirme gibi yararlar sağlar. Ancak liderler arasında uyum yoksa veya çözülmemiş rekabet varsa bu durum gruba olumsuz yansır; liderler arası çatışmanın etkisiz olduğu söylenemez. Bu nedenle eş liderlerin önceden planlama yapması gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Bir üye, gruptaki diğer üyelerden aldığı geri bildirimler sayesinde başkalarının kendisini 'soğuk ve mesafeli' algıladığını fark etmiş ve bu algıyı değiştirmek için grupta yeni davranışlar denemeye başlamıştır. Bu durum en çok hangi terapötik faktörle açıklanır?",
+     "o": [
+      "Evrensellik",
+      "Kişilerarası öğrenme",
+      "Bilgi paylaşımı",
+      "Varoluşsal etkenler",
+      "Umut aşılama"
+     ],
+     "a": 1,
+     "e": "Kişilerarası öğrenme, üyenin grup içi etkileşimler ve geri bildirimlerle kendi kişilerarası tarzını fark etmesi ve yeni davranışları güvenli ortamda denemesidir; grup bir 'sosyal mikrokozmos' işlevi görür. Bilgi paylaşımı öğüt ve bilgi alışverişi, umut aşılama başkalarının ilerlemesinden cesaret alma, varoluşsal etkenler yaşamın sınırlılıklarını ve sorumluluğu kabul, evrensellik yalnız olmadığını görmektir.",
+     "l": 2
+    },
+    {
+     "q": "Lider, geçiş aşamasında kendisine yöneltilen 'Bu grup hiçbir işe yaramıyor, siz de bize bir şey söylemiyorsunuz' eleştirisi karşısında aşağıdakilerden hangisini yaparsa en uygun davranmış olur?",
+     "o": [
+      "Eleştiriyi duymamış gibi yaparak etkinliğe devam etmek",
+      "Kendi deneyim ve yeterliğini ayrıntılı biçimde anlatmak",
+      "Grubu bir sonraki oturuma kadar ara vermeye çağırmak",
+      "Eleştiren üyeyi grubun huzurunu bozduğu için uyarmak",
+      "Savunmaya geçmeden eleştiriyi kabul edip üyenin hayal kırıklığını ve grubun beklentilerini konuşmaya açmak"
+     ],
+     "a": 4,
+     "e": "Geçiş aşamasında lidere meydan okuma beklenen bir süreçtir. Lider savunmasız ve açık bir tutumla eleştiriyi kabul ettiğinde hem model olur hem de grubun güven ve kontrol meselelerini çalışılabilir kılar. Uyarmak, ara vermek, kendini savunmak ya da görmezden gelmek direnci artırır.",
+     "l": 3
+    },
+    {
+     "q": "Gruplarda sorunlu davranışlardan biri olan 'yardımı reddeden şikâyetçi' üyenin en belirgin özelliği hangisidir?",
+     "o": [
+      "Hiç konuşmaz ve yalnızca gözlem yapar.",
+      "Duygularından kaçıp konuları kuramsal düzeyde tartışır.",
+      "Diğer üyelerin acısını hemen yatıştırmaya çalışır.",
+      "Sürekli yardım ister gibi sorununu anlatır, ancak her öneriyi 'evet ama…' diyerek geri çevirir.",
+      "Sürekli olarak diğer üyelere sorular sorar."
+     ],
+     "a": 3,
+     "e": "Yardımı reddeden şikâyetçi sorunu ile ilgiyi üzerine çeker ama önerilen her çözümü reddeder; böylece grubun hayal kırıklığı ve öfkesi artar. Diğer seçenekler sırasıyla kurtarıcı, soru soran, sessiz ve entelektüelleştiren üye davranışlarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki durumların hangilerinde grup liderinin 'koruma' becerisini kullanması gerekir?\nI. Bir üyenin, kendini açmaya hazır olmadığı hâlde diğer üyeler tarafından paylaşım yapmaya zorlanması\nII. Bir üyenin başka bir üyeyi küçük düşürecek biçimde eleştirmesi\nIII. Üyelerin birbirine olumlu ve somut geri bildirim vermesi",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Koruma, üyeleri gereksiz psikolojik riskten, baskıdan ve saldırıdan korumaktır. Paylaşıma zorlanma (I) ve küçük düşürücü eleştiri (II) koruma gerektirir. Olumlu ve somut geri bildirim (III) ise grubun sağlıklı işleyişinin bir göstergesidir; lider bunu desteklemelidir, engellememelidir.",
+     "l": 3
+    },
+    {
+     "q": "Lider, grubun dördüncü oturumunda 'Bugün odada bir sessizlik ve gerginlik hissediyorum; geçen hafta yaşanan tartışmanın grupta hâlâ etkisi var gibi' demektedir. Liderin bu tepkisi aşağıdakilerden hangisine odaklanır?",
+     "o": [
+      "Grup içeriğine (konuşulan konuya)",
+      "Tek bir üyenin geçmiş yaşantısına",
+      "Önceden planlanmış etkinliğin uygulanmasına",
+      "Grup dışındaki aile ilişkilerine",
+      "Grup sürecine (etkileşimlerin nasıl yaşandığına)"
+     ],
+     "a": 4,
+     "e": "Grup çalışmasında içerik ne konuşulduğunu, süreç ise üyeler arasında neler yaşandığını, nasıl etkileşildiğini anlatır. Liderin 'odadaki gerginliği' ve önceki tartışmanın etkisini dile getirmesi sürece odaklanan bir müdahaledir (grup düzeyinde anındalık). Diğer seçenekler içerik, bireysel geçmiş, grup dışı ilişkiler ve etkinlik uygulamasıyla ilgilidir.",
+     "l": 3
+    },
+    {
+     "q": "Sınav kaygısı yaşayan 9. sınıf öğrencileriyle sekiz oturumluk, her oturumu önceden planlanmış etkinlikler içeren bir grup çalışması yürütülecektir. Bu grup için aşağıdaki nitelendirmelerden hangisi en uygundur?",
+     "o": [
+      "Kapalı, heterojen, psikoterapi grubu",
+      "Açık, heterojen, görev grubu",
+      "Yapılandırılmamış, heterojen, psikoterapi grubu",
+      "Yapılandırılmış, homojen, psikoeğitim ağırlıklı grup",
+      "Yapılandırılmamış, homojen, görev grubu"
+     ],
+     "a": 3,
+     "e": "Oturumların önceden planlanmış etkinliklerle yürütülmesi yapılandırılmış grubu, üyelerin aynı sorunu (sınav kaygısı) ve aynı sınıf düzeyini paylaşması homojen grubu, beceri kazandırma amacı da psikoeğitim niteliğini gösterir. Psikoterapi ve görev grubu nitelendirmeleri amaca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Grup çalışmalarında liderin üyelere zarar verebilecek baskı ve zorlamalardan kaçınması, üyelerin istedikleri zaman gruptan ayrılabileceklerini bilmeleri hangi etik ilkeyle doğrudan ilgilidir?",
+     "o": [
+      "Lider otoritesinin korunması",
+      "Sosyometrik eşleştirme",
+      "Gönüllülük ve bilgilendirilmiş onam",
+      "Eşit katılım zorunluluğu",
+      "Grup kohezyonunun artırılması"
+     ],
+     "a": 2,
+     "e": "Grupla psikolojik danışmada üyeler gönüllü olarak katılır, sürecin işleyişi hakkında bilgilendirilir ve grubu bırakma hakkına sahiptir; bu, gönüllülük ve bilgilendirilmiş onam ilkeleridir. Diğer seçenekler etik ilke değildir ya da bu durumla doğrudan ilgili değildir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi grupla psikolojik danışmanın bireysel psikolojik danışmaya göre sağladığı bir üstünlük değildir?",
+     "o": [
+      "Üyelerin yeni davranışları gerçek bir sosyal ortamda deneyebilmesi",
+      "Her üyenin bireysel gizliliğinin daha güçlü biçimde güvence altına alınması",
+      "Aynı zamanda daha çok bireye ulaşılabilmesi",
+      "Birden çok kaynaktan geri bildirim alınabilmesi",
+      "Evrensellik ve aidiyet duygusunun yaşanması"
+     ],
+     "a": 1,
+     "e": "Grup çalışmasında gizlilik bireysel danışmaya göre daha kırılgandır; çünkü lider üyelerin davranışını garanti edemez. Sosyal ortamda davranış deneme, çoklu geri bildirim, evrensellik-aidiyet ve daha çok bireye ulaşma ise grubun bireysel danışmaya göre üstünlükleridir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "reh_bireyi_tanima",
+   "title": "Bireyi Tanıma Teknikleri ve Psikolojik Testler",
+   "minutes": 8,
+   "summary": [
+    [
+     "Bireyi tanımanın amacı ve ilkeleri",
+     "Bireyi tanıma hizmeti, öğrencinin yetenek, ilgi, kişilik özellikleri, gereksinimleri ve çevresine ilişkin bilgilerin toplanması ve yorumlanmasıdır. Amaç öğrencinin kendini tanımasına yardım etmektir; etiketleme değil. Bilgiler birden çok teknikle toplanmalı, gizlilik korunmalı, sonuçlar öğrenciyle paylaşılmalı ve bilgi güncel tutulmalıdır."
+    ],
+    [
+     "Gözlem ve kayıt araçları",
+     "Gözlem doğal ya da kontrollü, katılımlı ya da katılımsız, sistematik ya da gelişigüzel olabilir. Kayıt araçları: anekdot (olay) kaydı, kontrol listesi (davranışın var-yok durumu), dereceleme ölçeği (davranışın derecesi). Değerlendirme hataları: hale etkisi, merkeze yığılma, cömertlik (hoşgörü), katılık ve mantıksal hata."
+    ],
+    [
+     "Görüşme ve anket",
+     "Görüşme yapılandırılmış, yarı yapılandırılmış ya da yapılandırılmamış olabilir; derinlemesine ve esnek bilgi sağlar ama zaman alır ve görüşmeci yanlılığına açıktır. Anket, çok sayıda kişiden kısa sürede yazılı bilgi toplar; açık uçlu ve kapalı uçlu sorular içerebilir; yanıtların içtenliği sınırlılığıdır."
+    ],
+    [
+     "Sosyometri",
+     "Grup içindeki sosyal ilişkileri belirli bir ölçüt (birlikte çalışmak, oturmak) üzerinden seçimlerle ortaya koyar. Sosyogramda yıldız (çok seçilen), ihmal edilen (hiç seçilmeyen), reddedilen (olumsuz seçilen), karşılıklı seçim, zincir ve klik (kapalı alt grup) görülür. Sosyometrik değer: alınan seçim sayısı / (N − 1)."
+    ],
+    [
+     "Kimdir bu, otobiyografi ve diğerleri",
+     "Kimdir bu (Bu kim?) tekniğinde öğrenciler olumlu ve olumsuz nitelik betimlemelerine uyan arkadaşlarını yazar; olumlu seçimler artı, olumsuzlar eksi puanlanır. Otobiyografi serbest ya da yapılandırılmış olabilir; öznel bilgi verir. Problem tarama listesi, öğrenci kişisel dosyası, vaka incelemesi, vaka konferansı, ev ziyareti ve günlükler de test dışı tekniklerdir."
+    ],
+    [
+     "Test türleri",
+     "Yetenek testleri (genel yetenek/zekâ, özel yetenek), başarı testleri, ilgi envanterleri ve kişilik testleridir. Kişilik testleri objektif (MMPI gibi öz bildirim envanterleri) ve projektif (Rorschach, TAT, CAT, cümle tamamlama, resim çizme) olarak ayrılır. Testler bireysel ya da grup, hız ya da güç, sözel ya da performans testi olabilir."
+    ],
+    [
+     "Zekâ testleri",
+     "Binet ilk kullanışlı zekâ testini geliştirmiştir; Stanford-Binet zekâ bölümü kavramını yaygınlaştırmıştır. Wechsler testleri (WISC-R vb.) sözel ve performans alt testlerinden oluşur ve sapma zekâ bölümü (ortalama 100, standart sapma 15) kullanır. Zekâ testleri bireysel uygulanır ve uzmanlık gerektirir."
+    ],
+    [
+     "Puanların yorumu",
+     "Ham puan tek başına anlamlı değildir. Yüzdelik sıra, bireyin altında kalanların yüzdesini gösterir. z = (X − ortalama) / ss; T = 50 + 10z; stanin 1–9 arası, ortalama 5, ss yaklaşık 2'dir. Normal dağılımda ortalama ±1 ss arasında yaklaşık %68, ±2 ss arasında yaklaşık %95 kişi bulunur."
+    ],
+    [
+     "Güvenirlik, geçerlik ve etik",
+     "Güvenirlik ölçmenin tutarlılığı, geçerlik ölçülmek isteneni ölçme derecesidir; geçerlik için güvenirlik ön koşuldur. Standart ölçme hatası puanın bir aralık olarak yorumlanmasını gerektirir. Testler eğitimli kişilerce uygulanmalı, sonuçlar gizli tutulmalı, öğrenciye anlaşılır biçimde aktarılmalı ve tek bir test sonucuyla karar verilmemelidir."
+    ]
+   ],
+   "mustKnow": [
+    "Kontrol listesi davranışın varlığını-yokluğunu, dereceleme ölçeği derecesini kaydeder.",
+    "Hale etkisi: bireyin bir özelliğine dair genel izlenimin diğer özelliklerin değerlendirmesine yansıması.",
+    "Anekdot kaydında gözlenen olay ile gözlemcinin yorumu ayrı yazılır.",
+    "Sosyometride yıldız çok seçilen, ihmal edilen hiç seçilmeyen, reddedilen olumsuz seçilen öğrencidir.",
+    "Sosyometrik değer = alınan seçim / (grup mevcudu − 1).",
+    "Kimdir bu tekniğinde olumlu nitelikler artı, olumsuz nitelikler eksi puan alır.",
+    "Projektif testler: Rorschach, TAT, CAT, cümle tamamlama; objektif kişilik envanteri: MMPI.",
+    "T = 50 + 10z; sapma zekâ bölümünde ortalama 100, standart sapma 15.",
+    "Yüzdelik sıra 80: öğrencinin puanı grubun %80'inin puanından yüksek demektir.",
+    "Tek bir teknik ya da test sonucuyla öğrenci hakkında karar verilmez."
+   ],
+   "haps": [
+    {
+     "f": "Davranışın var-yok durumu mu, derecesi mi? Kontrol listesi – dereceleme ölçeği",
+     "b": "Kontrol listesi var-yok; dereceleme ölçeği derece (her zaman, bazen, hiçbir zaman).",
+     "hot": true
+    },
+    {
+     "f": "30 kişilik sınıfta 9 seçim alan öğrencinin sosyometrik değeri?",
+     "b": "9 / (30 − 1) = 9 / 29 ≈ 0,31.",
+     "hot": true
+    },
+    {
+     "f": "z = 1,5 ise T puanı?",
+     "b": "T = 50 + 10 · 1,5 = 65."
+    },
+    {
+     "f": "Belirsiz uyarıcılara verilen tepkilerden kişiliği anlamaya çalışan testler?",
+     "b": "Projektif testler: Rorschach mürekkep lekeleri, TAT, CAT, cümle tamamlama."
+    },
+    {
+     "f": "Öğretmenin sevdiği öğrenciye her alanda yüksek puan vermesi?",
+     "b": "Hale (halo) etkisi."
+    },
+    {
+     "f": "Vaka konferansı nedir?",
+     "b": "Bir öğrenciyi tanıyan kişilerin (öğretmen, danışman, veli, uzman) bir araya gelip bilgileri birleştirerek öğrenciye yardım yollarını planlaması."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Öğretmen, öğrencinin sınıf içindeki davranışlarını 'her zaman', 'sık sık', 'bazen', 'hiçbir zaman' seçenekleriyle işaretleyerek değerlendirmektedir. Öğretmenin kullandığı kayıt aracı hangisidir?",
+     "o": [
+      "Otobiyografi",
+      "Sosyogram",
+      "Anekdot kaydı",
+      "Dereceleme ölçeği",
+      "Kontrol listesi"
+     ],
+     "a": 3,
+     "e": "Davranışın derecesini ya da sıklığını belirli kategoriler üzerinden değerlendiren araç dereceleme ölçeğidir. Kontrol listesi yalnızca davranışın var olup olmadığını (evet-hayır) kaydeder; anekdot kaydı tek bir olayın betimlenmesidir; sosyogram grup içi ilişkilerin şemasıdır; otobiyografi öğrencinin kendini yazmasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen, matematik dersinde çok başarılı olan öğrencisini sosyal beceriler, düzenlilik ve dürüstlük gibi alanlarda da hiç gözlem yapmadan yüksek düzeyde değerlendirmiştir. Bu değerlendirmede yapılan hata hangisidir?",
+     "o": [
+      "Cömertlik hatası",
+      "Mantıksal hata",
+      "Merkeze yığılma",
+      "Katılık hatası",
+      "Hale etkisi"
+     ],
+     "a": 4,
+     "e": "Bireyin bir özelliğine ilişkin olumlu (ya da olumsuz) genel izlenimin, diğer özelliklerinin değerlendirilmesine de yansıması hale etkisidir. Merkeze yığılma herkese orta puan verme, katılık herkese düşük puan verme, cömertlik herkese yüksek puan verme eğilimidir; mantıksal hata ise birbiriyle ilişkili sanılan özelliklerin aynı biçimde değerlendirilmesidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi anekdot kaydı tutulurken dikkat edilmesi gereken bir ilke değildir?",
+     "o": [
+      "Tek bir kayıtla öğrenci hakkında genelleme yapılmaması",
+      "Gözlenen olay ile gözlemcinin yorumunun aynı cümlede birleştirilerek yazılması",
+      "Olayın geçtiği yer, zaman ve bağlamın belirtilmesi",
+      "Olayın gözlendikten sonra mümkün olan en kısa sürede kaydedilmesi",
+      "Yalnızca olumsuz değil, olumlu davranışların da kaydedilmesi"
+     ],
+     "a": 1,
+     "e": "Anekdot kaydında olayın nesnel betimlemesi ile gözlemcinin yorumu ayrı bölümlerde yazılmalıdır; aksi hâlde kayıt öznelleşir. Kaydın hemen yapılması, bağlamın belirtilmesi, olumlu davranışların da kaydedilmesi ve tek kayıtla genelleme yapılmaması uyulması gereken ilkelerdir.",
+     "l": 2
+    },
+    {
+     "q": "31 kişilik bir sınıfta yapılan sosyometri uygulamasında bir öğrenci 12 seçim almıştır. Bu öğrencinin sosyometrik değeri yaklaşık kaçtır?",
+     "o": [
+      "0,12",
+      "0,39",
+      "0,40",
+      "0,30",
+      "2,50"
+     ],
+     "a": 2,
+     "e": "Sosyometrik değer, öğrencinin aldığı seçim sayısının kendisi dışındaki grup üyesi sayısına (N − 1) bölünmesiyle bulunur: 12 / (31 − 1) = 12 / 30 = 0,40. 0,39 yanlışlıkla 31'e bölünerek bulunur; diğer değerler işlemin hatalı yapılmasıyla oluşan çeldiricilerdir.",
+     "l": 2
+    },
+    {
+     "q": "Bir sosyogramda Ahmet'in Burak'ı, Burak'ın Cem'i, Cem'in de Deniz'i seçtiği, ancak bu seçimlerin hiçbirine karşılık verilmediği görülmüştür. Bu seçim örüntüsü hangi kavramla adlandırılır?",
+     "o": [
+      "Karşılıklı seçim",
+      "Zincir",
+      "Yıldız",
+      "Klik",
+      "Üçgen"
+     ],
+     "a": 1,
+     "e": "Bir bireyin diğerini, onun da bir başkasını karşılıksız olarak seçtiği tek yönlü seçim dizisine zincir denir. Klik birbirini seçen ve dışa kapalı alt gruptur; karşılıklı seçimde iki kişi birbirini seçer; yıldız çok sayıda seçim alan bireydir; üçgen ise üç kişinin birbirini karşılıklı seçmesiyle oluşan kapalı yapıdır.",
+     "l": 1
+    },
+    {
+     "q": "Sosyometri tekniğinin uygulanmasıyla ilgili\nI. Seçim ölçütü öğrencilerin gerçek yaşamda karşılaşacağı somut bir durumla ilgili olmalıdır.\nII. Sonuçlar sınıfa açıklanarak en az seçilen öğrencilerin farkındalığı artırılmalıdır.\nIII. Grup üyelerinin birbirini yeterince tanıyacak kadar süre birlikte bulunmuş olması gerekir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Sosyometride ölçüt gerçekçi ve uygulanabilir olmalıdır (birlikte proje yapmak, yan yana oturmak gibi) (I doğru); grup üyeleri birbirini tanıyacak kadar süre birlikte bulunmalıdır (III doğru). Sonuçlar gizlidir; sınıfa açıklanması ihmal edilen ve reddedilen öğrencileri incitir ve etiketler (II yanlış).",
+     "l": 2
+    },
+    {
+     "q": "'Kimdir bu?' tekniğinde 30 kişilik bir sınıfta bir öğrencinin adı olumlu niteliklerin karşısına 14 kez, olumsuz niteliklerin karşısına 5 kez yazılmıştır. Bu öğrencinin toplam puanı kaçtır?",
+     "o": [
+      "+9",
+      "+5",
+      "−9",
+      "+19",
+      "+14"
+     ],
+     "a": 0,
+     "e": "Kimdir bu tekniğinde olumlu nitelik betimlemelerinde adı geçen öğrenciye her biri için +1, olumsuz niteliklerde adı geçene her biri için −1 verilir ve toplam alınır: 14 − 5 = +9. 19 olumlu ve olumsuzların toplanmasıyla, −9 işaretin ters alınmasıyla, 14 ve 5 ise yalnızca birinin dikkate alınmasıyla bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki testlerden hangisi projektif bir kişilik testi değildir?",
+     "o": [
+      "Minnesota Çok Yönlü Kişilik Envanteri (MMPI)",
+      "Rorschach Mürekkep Lekesi Testi",
+      "Tematik Algı Testi (TAT)",
+      "Cümle Tamamlama Testi",
+      "Çocuklar İçin Algı Testi (CAT)"
+     ],
+     "a": 0,
+     "e": "MMPI, bireyin maddelere 'doğru/yanlış' biçiminde yanıt verdiği, standart puanlanan objektif (öz bildirim) bir kişilik envanteridir. Rorschach, TAT, CAT ve cümle tamamlama testleri belirsiz uyarıcılara verilen serbest tepkiler aracılığıyla kişiliği anlamaya çalışan projektif tekniklerdir.",
+     "l": 1
+    },
+    {
+     "q": "Ortalaması 60, standart sapması 8 olan bir testte 72 puan alan öğrencinin T puanı kaçtır?",
+     "o": [
+      "70",
+      "65",
+      "62",
+      "75",
+      "57"
+     ],
+     "a": 1,
+     "e": "Önce z puanı bulunur: z = (72 − 60) / 8 = 12 / 8 = 1,5. T puanı T = 50 + 10z formülüyle hesaplanır: T = 50 + 15 = 65. 70 ve 75 z'nin yanlış hesaplanmasıyla, 62 ham puanla karıştırılmasıyla, 57 ise işlemin eksik yapılmasıyla elde edilir.",
+     "l": 2
+    },
+    {
+     "q": "Normal dağılım gösteren ve ortalaması 100, standart sapması 15 olan bir zekâ testinde 85 ile 115 arasında puan alanların oranı yaklaşık yüzde kaçtır?",
+     "o": [
+      "95",
+      "50",
+      "34",
+      "68",
+      "99,7"
+     ],
+     "a": 3,
+     "e": "85 ile 115 arası ortalamanın bir standart sapma altı ve üstüdür (100 ± 15). Normal dağılımda ±1 ss arasında yaklaşık %68, ±2 ss arasında yaklaşık %95, ±3 ss arasında yaklaşık %99,7 kişi bulunur. %34 yalnızca ortalama ile +1 ss arasındaki orandır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrencinin matematik testindeki yüzdelik sırasının 75 olması ne anlama gelir?",
+     "o": [
+      "Öğrenci testteki soruların %75'ini doğru yanıtlamıştır.",
+      "Öğrencinin z puanı 0,75'tir.",
+      "Öğrencinin ham puanı 75'tir.",
+      "Öğrenci, testi alan gruptakilerin %75'inden daha yüksek puan almıştır.",
+      "Öğrenci grubun en başarılı %75'lik dilimindedir."
+     ],
+     "a": 3,
+     "e": "Yüzdelik sıra, bireyin puanının altında kalan kişilerin yüzdesini gösteren göreli bir puandır. Doğru yanıt yüzdesi (başarı yüzdesi) ile karıştırılmamalıdır. Öğrenci aslında en başarılı %25'lik dilimdedir; yüzdelik sıra z puanıyla da aynı şey değildir.",
+     "l": 1
+    },
+    {
+     "q": "Wechsler zekâ ölçeklerinin (ör. WISC-R) aşağıdaki özelliklerinden hangisi doğru değildir?",
+     "o": [
+      "Uygulayıcının bu test için eğitim almış olması gerekir.",
+      "Sözel ve performans alt testlerinden oluşur.",
+      "Bireysel olarak uygulanır.",
+      "Sapma zekâ bölümü kullanılır.",
+      "Grup hâlinde uygulanabilen kâğıt-kalem testleridir."
+     ],
+     "a": 4,
+     "e": "Wechsler ölçekleri bireysel olarak, eğitimli uzmanlarca uygulanan testlerdir; grup testi değildir. Sözel ve performans alt testleri vardır (güncel sürümlerde farklı indeks puanları da hesaplanır) ve ortalaması 100, standart sapması 15 olan sapma zekâ bölümü kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Bir okul psikolojik danışmanı, uyum sorunu yaşayan bir öğrenci hakkında sınıf öğretmeni, branş öğretmenleri, veli ve okul yöneticisini bir araya getirerek öğrenciye ilişkin bilgileri birleştirmek ve ortak bir yardım planı oluşturmak istemektedir. Bu uygulama hangisidir?",
+     "o": [
+      "Sosyodrama",
+      "Vaka incelemesi",
+      "Problem tarama listesi",
+      "Ev ziyareti",
+      "Vaka konferansı"
+     ],
+     "a": 4,
+     "e": "Vaka konferansı, öğrenciyi tanıyan farklı kişilerin bir araya gelerek bilgi paylaştığı ve öğrenciye yardım için ortak karar aldığı toplantıdır. Vaka incelemesi tek bir öğrenciye ilişkin tüm bilgilerin derinlemesine incelenmesidir; ev ziyareti öğrencinin aile ortamını tanımaya yöneliktir; sosyodrama bir grup tekniği, problem tarama listesi ise öğrencinin sorunlarını işaretlediği bir araçtır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrencilerin kendilerini sorunlu gördükleri alanları (sağlık, okul, aile, arkadaşlık, gelecek vb.) hazır maddelerden işaretleyerek belirledikleri test dışı tekniğe ne ad verilir?",
+     "o": [
+      "Otobiyografi",
+      "Problem tarama listesi",
+      "Kimdir bu",
+      "Sosyometri",
+      "Anekdot kaydı"
+     ],
+     "a": 1,
+     "e": "Problem tarama listeleri (Mooney Problem Tarama Listesi gibi) öğrencinin farklı alanlarda yaşadığını düşündüğü sorunları hazır maddeleri işaretleyerek belirtmesini sağlar; danışma ihtiyacını belirlemede kullanılır. Sosyometri ve kimdir bu akran değerlendirmesine, otobiyografi serbest ya da yönlendirilmiş yazıya, anekdot kaydı öğretmen gözlemine dayanır.",
+     "l": 1
+    },
+    {
+     "q": "Otobiyografi tekniğiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Öğrencinin kendi yaşantılarını nasıl algıladığını gösterir.",
+      "Yazma becerisi sınırlı öğrencilerde yeterli bilgi sağlamayabilir.",
+      "Öğrenci hakkında nesnel ve doğrulanmış bilgi sağladığı için tek başına karar vermek için yeterlidir.",
+      "Serbest ya da yapılandırılmış (yönlendirilmiş) biçimde yazdırılabilir.",
+      "Öğrencinin yazdıklarının gizliliği korunmalıdır."
+     ],
+     "a": 2,
+     "e": "Otobiyografi öznel bir tekniktir; öğrencinin kendi algısını ve seçtiği yaşantıları yansıtır, bu nedenle tek başına karar vermek için yeterli değildir ve başka tekniklerle desteklenmelidir. Serbest ya da yapılandırılmış olabilmesi, algıyı yansıtması, yazma becerisine bağlılığı ve gizlilik gerekliliği doğrudur.",
+     "l": 1
+    },
+    {
+     "q": "Ortalaması 50, standart sapması 10 olan bir testte z puanı −1,2 olan öğrencinin ham puanı kaçtır?",
+     "o": [
+      "48,8",
+      "62",
+      "51,2",
+      "38",
+      "40"
+     ],
+     "a": 3,
+     "e": "z = (X − ortalama) / ss formülünden X = ortalama + z · ss bulunur: X = 50 + (−1,2) · 10 = 50 − 12 = 38. 62 işaretin ihmal edilmesiyle, 48,8 ve 51,2 z'nin standart sapmayla çarpılmadan doğrudan ortalamaya eklenmesiyle, 40 ise yuvarlama hatasıyla oluşan çeldiricilerdir.",
+     "l": 3
+    },
+    {
+     "q": "Ali'nin Türkçe testinden aldığı z puanı 0,5, matematik testinden aldığı T puanı 60'tır. Buna göre aşağıdaki yorumlardan hangisi doğrudur?",
+     "o": [
+      "Ali matematikte kendi grubuna göre Türkçeden daha başarılıdır.",
+      "Ali Türkçede matematikten daha başarılıdır.",
+      "Ali her iki testte de grup ortalamasının altındadır.",
+      "Puanlar farklı ölçeklerde olduğu için karşılaştırma yapılamaz.",
+      "Ali'nin iki testteki göreli başarısı eşittir."
+     ],
+     "a": 0,
+     "e": "T = 60, z = (60 − 50) / 10 = 1 demektir. Matematikteki z puanı (1), Türkçedeki z puanından (0,5) büyüktür; dolayısıyla Ali matematikte grubuna göre daha başarılıdır. Standart puanlar (z, T) farklı testlerdeki göreli başarıyı karşılaştırmaya olanak verir; iki puan da ortalamanın üstündedir.",
+     "l": 3
+    },
+    {
+     "q": "Gözlem tekniğiyle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Kontrollü gözlem – Öğrencinin teneffüste kendiliğinden oynadığı oyunların izlenmesi",
+      "Sistematik gözlem – Önceden belirlenmiş davranışların planlı biçimde gözlenmesi",
+      "Katılımlı gözlem – Gözlemcinin grubun etkinliğine katılarak gözlem yapması",
+      "Katılımsız gözlem – Gözlemcinin etkinliğe katılmadan dışarıdan izlemesi",
+      "Doğal gözlem – Davranışın olağan ortamında, müdahale edilmeden izlenmesi"
+     ],
+     "a": 0,
+     "e": "Teneffüste kendiliğinden oynanan oyunların izlenmesi, ortama müdahale edilmediği için doğal gözlemdir. Kontrollü gözlemde ortam ve koşullar gözlemci tarafından düzenlenir (ör. belirli bir görev verilip tepkinin izlenmesi). Diğer eşleştirmeler doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Bir sosyogramda Ayşe, Zehra ve Melis'in yalnızca birbirlerini seçtiği, sınıftaki diğer öğrencilerle hiç seçim ilişkisi olmadığı görülmüştür. Bu yapı hangi kavramla açıklanır?",
+     "o": [
+      "Yıldız",
+      "Karşılıklı seçim",
+      "Klik",
+      "Zincir",
+      "İhmal edilen grup"
+     ],
+     "a": 2,
+     "e": "Üyelerinin birbirini seçtiği, dışarıyla seçim ilişkisi olmayan kapalı alt gruba klik denir; sınıf bütünleşmesi açısından dikkat edilmesi gereken bir yapıdır. Zincir, A'nın B'yi, B'nin C'yi seçtiği tek yönlü dizidir; yıldız çok seçilen bireydir; karşılıklı seçim iki kişi arasındadır.",
+     "l": 2
+    },
+    {
+     "q": "Psikolojik testlerle ilgili aşağıdaki eşleştirmelerden hangileri doğrudur?\nI. Belirli bir alanda öğrenilmiş bilgi ve becerileri ölçen test – Başarı testi\nII. Bireyin hangi etkinliklerden hoşlandığını belirlemeye yönelik araç – İlgi envanteri\nIII. Bireyin ileride bir alanda başarılı olma gizil gücünü ölçen test – Yetenek testi",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Başarı testleri öğrenilmiş bilgi ve becerileri, yetenek testleri bir alandaki gelecekteki başarı potansiyelini (gizil gücü), ilgi envanterleri ise bireyin hoşlandığı etkinlik ve meslek alanlarını belirler. Üç eşleştirme de doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci aynı testi iki hafta arayla iki kez almış ve iki uygulamadan çok farklı puanlar elde etmiştir. Öğrencinin özelliklerinde bu sürede kayda değer bir değişim olmadığı biliniyorsa, testin hangi özelliği sorgulanmalıdır?",
+     "o": [
+      "Kapsam geçerliği",
+      "Norm grubu büyüklüğü",
+      "Güvenirlik",
+      "Ölçüt geçerliği",
+      "Kullanışlılık"
+     ],
+     "a": 2,
+     "e": "Aynı özelliğin tekrarlanan ölçümlerde tutarlı sonuçlar vermesi güvenirliktir; test-tekrar test yöntemi bu tutarlılığı inceler. Kapsam ve ölçüt geçerliği testin ölçmek istediğini ölçüp ölçmediğiyle, kullanışlılık uygulama kolaylığı ve maliyetle, norm grubu ise puan yorumuyla ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir test uygulamasında stanin puanı 9 olan öğrenci için aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "z puanı negatiftir.",
+      "Grubun ortalamasındadır.",
+      "Grubun en alt dilimindedir.",
+      "Grubun en üst dilimindedir.",
+      "Testteki soruların %90'ını doğru yanıtlamıştır."
+     ],
+     "a": 3,
+     "e": "Stanin (standart dokuz) 1–9 arası değer alan, ortalaması 5 ve standart sapması yaklaşık 2 olan bir standart puandır. 9, en üst dilimi (dağılımın yaklaşık en üst %4'ü) gösterir; 5 ortalama, 1 en alt dilimdir. Stanin doğru yanıt yüzdesi değildir; 9 değeri pozitif bir z puanına karşılık gelir.",
+     "l": 2
+    },
+    {
+     "q": "Okul psikolojik danışmanının bir öğrenciye uyguladığı ilgi envanterinin sonuçlarıyla ilgili aşağıdaki davranışlarından hangisi etik açıdan uygundur?",
+     "o": [
+      "Sonuçları öğrenciye hiç açıklamadan dosyada saklamak",
+      "Sonuçlara dayanarak öğrencinin hangi mesleği seçmesi gerektiğine karar vermek",
+      "Sonuçları sınıf panosuna asarak öğrencileri motive etmek",
+      "Öğrenci istemese de sonuçları tüm öğretmenlerle paylaşmak",
+      "Sonuçları öğrenciyle anlaşılır biçimde konuşup başka bilgilerle birlikte yorumlamak"
+     ],
+     "a": 4,
+     "e": "Test sonuçları gizlidir; öğrenciyle anlaşılır biçimde paylaşılmalı ve tek başına değil, diğer bilgilerle birlikte yorumlanmalıdır. Sonuçları panoya asmak gizliliği ihlal eder; meslek kararını danışman veremez; öğrencinin rızası olmadan paylaşmak ve hiç açıklamamak da uygun değildir.",
+     "l": 1
+    },
+    {
+     "q": "Belirsiz resimler karşısında bireyden bir öykü anlatmasını isteyen, Murray ve Morgan tarafından geliştirilen kişilik testi hangisidir?",
+     "o": [
+      "Tematik Algı Testi (TAT)",
+      "Cümle Tamamlama Testi",
+      "Bender-Gestalt Testi",
+      "Rorschach Mürekkep Lekesi Testi",
+      "Minnesota Çok Yönlü Kişilik Envanteri"
+     ],
+     "a": 0,
+     "e": "TAT'ta bireye belirsiz durumları gösteren resim kartları sunulur ve her biri için bir öykü anlatması istenir; öykülerdeki temalar ihtiyaç ve çatışmalar hakkında ipucu verir. Rorschach mürekkep lekelerine verilen tepkilere, cümle tamamlama yarım cümlelere dayanır; MMPI objektif bir envanterdir; Bender-Gestalt ise görsel-motor algıyı değerlendirir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen tüm öğrencilerini dereceleme ölçeğinde 'orta' düzeyde işaretlemekte, uç değerleri neredeyse hiç kullanmamaktadır. Bu durum hangi değerlendirme hatasını yansıtır?",
+     "o": [
+      "Katılık hatası",
+      "Cömertlik hatası",
+      "Hale etkisi",
+      "Merkeze yığılma (orta eğilim) hatası",
+      "Mantıksal hata"
+     ],
+     "a": 3,
+     "e": "Gözlemcinin uç kategorilerden kaçınıp herkesi ortada değerlendirmesi merkeze yığılma hatasıdır; bu durum öğrenciler arasındaki gerçek farkları gizler. Cömertlik herkesi yüksek, katılık herkesi düşük değerlendirme; hale etkisi genel izlenimin yansıması; mantıksal hata ise ilişkili sanılan özelliklerin aynı biçimde değerlendirilmesidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangileri test dışı bireyi tanıma tekniklerinin genel sınırlılıklarındandır?\nI. Standart puanlama ve norm grubunun çoğunlukla bulunmaması\nII. Uygulayıcının öznel yargılarından etkilenebilmesi\nIII. Öğrencinin kendini tanımasına hiçbir katkı sağlamaması",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Test dışı teknikler çoğunlukla standartlaştırılmamıştır ve norm grubu bulunmaz (I); gözlem, görüşme, anekdot kaydı gibi teknikler uygulayıcının öznel yargısından etkilenebilir (II). Ancak bu teknikler öğrencinin kendini tanımasına önemli katkı sağlar; otobiyografi, problem tarama listesi gibi araçlar özellikle öz farkındalığı destekler (III yanlış).",
+     "l": 3
+    },
+    {
+     "q": "Bir testten 70 puan alan öğrencinin standart ölçme hatası 4 olarak bildirilmiştir. Bu bilgiye göre aşağıdaki yorumlardan hangisi en uygundur?",
+     "o": [
+      "Test geçersiz olduğu için puan yorumlanamaz.",
+      "Öğrencinin gerçek puanı kesin olarak 70'tir.",
+      "Öğrenci 4 soruyu yanlış yanıtlamıştır.",
+      "Öğrencinin puanı 4 standart sapma ortalamanın üstündedir.",
+      "Öğrencinin gerçek puanının büyük olasılıkla 66 ile 74 arasında olduğu düşünülmelidir."
+     ],
+     "a": 4,
+     "e": "Standart ölçme hatası, gözlenen puanın gerçek puan etrafında ne kadar dalgalanabileceğini gösterir. Gözlenen puan ± 1 SÖH aralığı (70 ± 4) gerçek puanın yaklaşık %68 olasılıkla bulunduğu aralıktır. Ölçme hatası her ölçmede vardır; bu nedenle puan kesin bir nokta olarak değil, aralık olarak yorumlanmalıdır. Hata, yanlış soru sayısı ya da standart sapma değildir; geçersizlik anlamına da gelmez.",
+     "l": 3
+    },
+    {
+     "q": "Ortalaması 100, standart sapması 15 olan bir zekâ testinde 130 puan alan bir öğrencinin T puanı kaçtır?",
+     "o": [
+      "65",
+      "70",
+      "80",
+      "60",
+      "130"
+     ],
+     "a": 1,
+     "e": "Önce z puanı hesaplanır: z = (130 − 100) / 15 = 2. T = 50 + 10 · 2 = 70. 60 ve 65 z'nin yanlış hesaplanmasından, 80 formülün 50 + 15z gibi karıştırılmasından, 130 ise ham puanın doğrudan kullanılmasından kaynaklanan çeldiricilerdir.",
+     "l": 3
+    },
+    {
+     "q": "Bir sınıfta sosyometri uygulamasına göre Emre 'birlikte proje yapmak istemediğin arkadaşın' sorusunda sınıfın yarısından fazlası tarafından seçilmiş, olumlu seçim ise almamıştır. Bu bulgu karşısında psikolojik danışmanın en uygun tutumu hangisidir?",
+     "o": [
+      "Emre'yi çağırıp arkadaşlarının onu istemediğini bildirmek",
+      "Emre'yi başka bir sınıfa aldırmak için yönetime başvurmak",
+      "Bulguyu tek uygulamaya dayandığı için tümüyle göz ardı etmek",
+      "Sonucu sınıfla paylaşıp öğrencilerden Emre'ye daha iyi davranmalarını istemek",
+      "Bulguyu gizli tutarak Emre'nin ilişkilerini destekleyecek bireysel ve sınıf düzeyinde çalışmalar planlamak"
+     ],
+     "a": 4,
+     "e": "Reddedilen öğrenciye ilişkin bilgi gizlidir; danışman bulguyu başka kaynaklarla doğrularken öğrencinin sosyal becerilerini ve sınıf içi ilişkilerini güçlendirecek çalışmalar (bireysel görüşme, işbirlikli grup etkinlikleri, oturma düzeni düzenlemesi) planlar. Sonucu paylaşmak öğrenciyi damgalar; sınıf değiştirmek sorunun kaynağını ele almaz; bilgiyi göz ardı etmek de bir yardım fırsatını kaçırmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir zekâ testi ile bir başarı testini ayıran temel özelliktir?",
+     "o": [
+      "Zekâ testleri yalnızca grup hâlinde, başarı testleri yalnızca bireysel uygulanır.",
+      "Zekâ testi genel bilişsel potansiyeli, başarı testi belirli bir öğretimin sonucunu ölçer.",
+      "Başarı testleri kişilik özelliklerini de ölçer.",
+      "Zekâ testleri öğretimden tamamen bağımsız ve kalıtsal özellikleri ölçer.",
+      "Başarı testleri standart puan vermez, zekâ testleri verir."
+     ],
+     "a": 1,
+     "e": "Zekâ (genel yetenek) testleri bireyin öğrenme ve problem çözme potansiyelini, başarı testleri ise belirli bir eğitim-öğretim sürecinde kazanılmış bilgi ve becerileri ölçer. Her iki test türü de bireysel ya da grup olarak uygulanabilir ve standart puan verebilir. Zekâ testleri de çevre ve öğrenmeden tümüyle bağımsız değildir; başarı testleri kişilik ölçmez.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "reh_kariyer",
+   "title": "Mesleki Rehberlik ve Kariyer Danışmanlığı",
+   "minutes": 8,
+   "summary": [
+    [
+     "Özellik-faktör kuramı (Parsons)",
+     "Parsons'a göre akıllıca meslek seçimi üç adımdan oluşur: bireyin kendini (yetenek, ilgi, değer, sınırlılık) tanıması, mesleklerin gerekleri ve koşullarını bilmesi ve bu iki bilgi grubu arasında doğru akıl yürütmeyle eşleştirme yapması. Kuram, testlerle bireyin ölçülmesine ve eşleştirmeye dayanır; Williamson yönlendirici danışma ile geliştirmiştir. Kariyer gelişimini tek seferlik bir karar olarak görmesi eleştirilir."
+    ],
+    [
+     "Holland'ın tipoloji kuramı",
+     "Bireyler ve iş çevreleri altı tipte toplanır: Gerçekçi, Araştırıcı, Artistik, Sosyal, Girişimci, Geleneksel (RIASEC). Tipler bir altıgen üzerinde dizilir; komşu tipler benzer, karşıt tipler zıttır. Temel kavramlar: tutarlılık (kodun altıgende komşu tiplerden oluşması), farklılaşma (bir tipin belirgin baskınlığı), uyum (kişi tipi ile çevre tipinin örtüşmesi) ve kimlik."
+    ],
+    [
+     "Super'in yaşam boyu-yaşam alanı yaklaşımı",
+     "Meslek seçimi benlik kavramının uygulanmasıdır ve yaşam boyu süren bir gelişimdir. Dönemler: büyüme, keşfetme, yerleşme, sürdürme ve çöküş (bırakma). Mesleki olgunluk bireyin yaşına uygun gelişim görevlerini yerine getirmeye hazır oluşudur. Yaşam gökkuşağı, bireyin çocuk, öğrenci, boş zaman değerlendiren, yurttaş, çalışan, ev bakımı yapan gibi rollerini yaşam boyunca gösterir."
+    ],
+    [
+     "Ginzberg ve arkadaşlarının gelişim kuramı",
+     "Meslek seçimi geri dönüşü güç bir süreçtir ve uzlaşmayla sonuçlanır (sonradan yaşam boyu sürebileceği kabul edilmiştir). Dönemler: hayal dönemi (yaklaşık 11 yaşına kadar), deneme dönemi (ilgi, yetenek, değer ve geçiş evreleri) ve gerçekçi dönem (keşif, billurlaşma, belirleme evreleri)."
+    ],
+    [
+     "Roe'nun kişilik kuramı",
+     "Erken çocukluktaki ana baba tutumları ve bunların doyurduğu ihtiyaçlar (Maslow) meslek yönelimini etkiler. Sıcak ve kabul edici ortamda büyüyenler insana yönelik, soğuk ve reddedici ortamda büyüyenler insana yönelik olmayan mesleklere yönelme eğilimindedir. Roe meslekleri sekiz alan ve altı düzeyde sınıflamıştır."
+    ],
+    [
+     "Krumboltz'un sosyal öğrenme kuramı",
+     "Kariyer kararlarını etkileyen dört etken: genetik özellikler ve özel yetenekler, çevresel koşullar ve olaylar, öğrenme yaşantıları (araçsal ve çağrışımsal) ve görev yaklaşım becerileri. Sonraki çalışmalarda planlı rastlantı (happenstance) kavramını geliştirmiştir: Beklenmedik olaylardan yararlanmak için merak, sebat, esneklik, iyimserlik ve risk alma becerileri önemlidir."
+    ],
+    [
+     "Gottfredson'ın sınırlama ve uzlaşma kuramı",
+     "Çocuklar yaşla birlikte uygun olmayan meslekleri eleyerek (sınırlama) bir kabul edilebilir seçenekler alanı oluşturur. Aşamalar: büyüklük ve güce yönelim, cinsiyet rollerine yönelim, sosyal değerlere (prestije) yönelim, iç benliğe yönelim. Uzlaşmada genellikle önce ilgiden, sonra prestijden, en son cinsiyet tipinden vazgeçilir."
+    ],
+    [
+     "Sosyal bilişsel kariyer kuramı",
+     "Lent, Brown ve Hackett tarafından Bandura'nın kuramına dayanarak geliştirilmiştir. Temel kavramlar öz yeterlik inançları, sonuç beklentileri ve kişisel hedeflerdir. İlgi, seçim, performans ve doyum modelleri vardır; bağlamsal destek ve engeller (ekonomik olanaklar, aile, ayrımcılık) seçimleri etkiler."
+    ],
+    [
+     "Okulda kariyer rehberliği",
+     "Kariyer rehberliği okul öncesinden itibaren gelişimsel olarak yürütülür: ilkokulda meslekleri tanıma ve farkındalık, ortaokulda keşfetme ve kendini tanıma, lisede planlama ve karar verme. İlgi envanterleri, meslek tanıtımları, iş yeri ziyaretleri, gölge uygulamaları ve karar verme becerisi çalışmaları kullanılır."
+    ]
+   ],
+   "mustKnow": [
+    "Parsons'ın üç adımı: kendini tanıma, meslekleri tanıma, akıllıca eşleştirme.",
+    "Holland tipleri: Gerçekçi, Araştırıcı, Artistik, Sosyal, Girişimci, Geleneksel (RIASEC).",
+    "Holland'da uyum (congruence) kişi tipi ile çevre tipinin örtüşmesidir; doyum ve başarıyı artırır.",
+    "Super'de meslek seçimi benlik kavramının gerçekleştirilmesidir; dönemler büyüme, keşfetme, yerleşme, sürdürme, çöküş.",
+    "Ginzberg: hayal, deneme (ilgi-yetenek-değer-geçiş), gerçekçi (keşif-billurlaşma-belirleme).",
+    "Roe: ana baba tutumları; insana yönelik ve insana yönelik olmayan meslekler; 8 alan, 6 düzey.",
+    "Krumboltz: genetik özellikler, çevresel koşullar, öğrenme yaşantıları, görev yaklaşım becerileri; planlı rastlantı.",
+    "Gottfredson: sınırlama ve uzlaşma; uzlaşmada önce ilgiden vazgeçilir, cinsiyet tipi en son.",
+    "SBKK: öz yeterlik, sonuç beklentisi, kişisel hedefler; bağlamsal destek ve engeller.",
+    "Mesleki olgunluk kavramı Super'e aittir."
+   ],
+   "haps": [
+    {
+     "f": "RIASEC'te altıgende Sosyal tipin tam karşısındaki tip?",
+     "b": "Gerçekçi (Realistic). Karşıt tipler: R-S, I-E, A-C.",
+     "hot": true
+    },
+    {
+     "f": "'Meslek seçimi benlik kavramının uygulanmasıdır.' Kimin görüşü?",
+     "b": "Donald Super (yaşam boyu-yaşam alanı yaklaşımı).",
+     "hot": true
+    },
+    {
+     "f": "Ginzberg'in deneme dönemi evreleri?",
+     "b": "İlgi, yetenek, değer ve geçiş evreleri."
+    },
+    {
+     "f": "Krumboltz'un planlı rastlantı için gerekli beceriler?",
+     "b": "Merak, sebat (azim), esneklik, iyimserlik, risk alma."
+    },
+    {
+     "f": "Gottfredson'da uzlaşma sırasında en son vazgeçilen?",
+     "b": "Cinsiyet tipine uygunluk; önce ilgi, sonra prestij feda edilir."
+    },
+    {
+     "f": "SBKK'nin üç temel bilişsel değişkeni?",
+     "b": "Öz yeterlik inançları, sonuç beklentileri, kişisel hedefler (Lent, Brown, Hackett)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Parsons'ın özellik-faktör kuramına göre akıllıca bir meslek seçimi için gereken üç adımdan biri aşağıdakilerden hangisi değildir?",
+     "o": [
+      "Bu iki bilgi grubu arasında doğru akıl yürütmeyle eşleştirme yapması",
+      "Kendine ilişkin bilgileri meslek bilgileriyle karşılaştırması",
+      "Bireyin kendi yetenek, ilgi ve sınırlılıklarını tanıması",
+      "Bireyin erken çocukluk yaşantılarındaki ana baba tutumlarını çözümlemek",
+      "Mesleklerin gerektirdiği nitelikleri ve koşulları bilmesi"
+     ],
+     "a": 3,
+     "e": "Parsons'ın üç adımı kendini tanıma, meslekleri tanıma ve bu ikisi arasında akıllıca eşleştirme yapmaktır; son seçenek de bu eşleştirmenin başka bir anlatımıdır. Ana baba tutumlarının meslek yönelimine etkisi Anne Roe'nun kuramına aittir.",
+     "l": 1
+    },
+    {
+     "q": "Holland'ın kuramına göre makine, alet ve hayvanlarla çalışmayı seven, somut ve fiziksel beceri gerektiren işlerden hoşlanan, sosyal etkileşimden çok nesnelerle uğraşmayı tercih eden bireyin kişilik tipi hangisidir?",
+     "o": [
+      "Sosyal",
+      "Araştırıcı",
+      "Girişimci",
+      "Geleneksel",
+      "Gerçekçi"
+     ],
+     "a": 4,
+     "e": "Gerçekçi tip nesneler, aletler, makineler, bitki ve hayvanlarla somut ve fiziksel etkinlikleri tercih eder. Araştırıcı tip gözlem, analiz ve bilimsel düşünmeyi; sosyal tip insanlara yardım etmeyi ve öğretmeyi; geleneksel tip veri düzenleme ve kurallı işleri; girişimci tip ikna etme ve yönetmeyi sever.",
+     "l": 1
+    },
+    {
+     "q": "Holland kodu 'SAE' olan bir öğrenci için aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "En baskın tipi Girişimcidir.",
+      "En baskın tipi Sosyal, ikinci tipi Artistik, üçüncü tipi Girişimcidir.",
+      "Bu öğrencinin geleneksel ilgileri en yüksektir.",
+      "Kodu altıgende karşıt tiplerden oluştuğu için tutarsızdır.",
+      "Kod, öğrencinin iş çevresinin tipini gösterir."
+     ],
+     "a": 1,
+     "e": "Holland kodunda harfler baskınlık sırasına göre yazılır: S en baskın, A ikinci, E üçüncüdür. Altıgende S, A ve E birbirine komşu tiplerdir (A-S-E sıralaması), bu nedenle kod tutarlıdır; geleneksel tip kodda yer almaz. Kod bireyin kişilik tipini gösterir; çevre tipi ayrıca belirlenir.",
+     "l": 2
+    },
+    {
+     "q": "Holland'ın kuramında bireyin kişilik tipi ile çalıştığı iş çevresinin tipi arasındaki örtüşmeyi ifade eden ve iş doyumunu yordadığı kabul edilen kavram hangisidir?",
+     "o": [
+      "Billurlaşma",
+      "Farklılaşma",
+      "Uyum (congruence)",
+      "Tutarlılık",
+      "Kimlik"
+     ],
+     "a": 2,
+     "e": "Uyum, kişinin tipi ile çevrenin tipinin örtüşme derecesidir; sosyal tipteki birinin sosyal bir çevrede çalışması yüksek uyumdur ve doyumla ilişkilidir. Tutarlılık kişinin kodundaki tiplerin altıgendeki yakınlığı, farklılaşma bir tipin diğerlerinden belirgin biçimde ayrışması, kimlik amaç ve yeteneklerin netliğidir. Billurlaşma Ginzberg'in gerçekçi dönemindeki bir evredir.",
+     "l": 2
+    },
+    {
+     "q": "Holland'ın altıgen modeline göre aşağıdaki tip çiftlerinden hangisi altıgende birbirinin tam karşısında yer alır?",
+     "o": [
+      "Geleneksel – Gerçekçi",
+      "Gerçekçi – Araştırıcı",
+      "Artistik – Sosyal",
+      "Sosyal – Girişimci",
+      "Araştırıcı – Girişimci"
+     ],
+     "a": 4,
+     "e": "Altıgende tipler R-I-A-S-E-C sırasıyla dizilir; karşıt çiftler R-S, I-E ve A-C'dir. Araştırıcı ile Girişimci birbirinin karşısındadır ve ilgileri en az benzeşen tiplerdendir. Diğer seçeneklerdeki çiftler altıgende komşudur (C ile R de altıgenin kapanmasıyla komşudur).",
+     "l": 2
+    },
+    {
+     "q": "Super'in kariyer gelişim kuramına göre bireyin farklı meslekleri denediği, okulda, boş zamanlarda ve yarı zamanlı işlerde kendini sınadığı, tercihlerini daralttığı ve ilk iş seçimini yaptığı dönem hangisidir?",
+     "o": [
+      "Keşfetme",
+      "Büyüme",
+      "Yerleşme",
+      "Sürdürme",
+      "Çöküş (bırakma)"
+     ],
+     "a": 0,
+     "e": "Super'e göre ergenlik ve genç yetişkinliği kapsayan keşfetme döneminde birey kendini ve meslekleri tanır, denemeler yapar, tercihlerini billurlaştırıp belirler ve uygular. Büyüme çocukluk dönemidir; yerleşme seçilen alanda kalıcılaşma, sürdürme kazanılan konumu koruma, çöküş ise iş yaşamından çekilme dönemidir.",
+     "l": 1
+    },
+    {
+     "q": "Super'in kuramında bireyin yaşına ve gelişim dönemine uygun mesleki gelişim görevlerini yerine getirmeye hazır olma derecesini ifade eden kavram hangisidir?",
+     "o": [
+      "Mesleki uyum",
+      "Sınırlama",
+      "Öz yeterlik",
+      "Mesleki olgunluk",
+      "Görev yaklaşım becerisi"
+     ],
+     "a": 3,
+     "e": "Mesleki olgunluk, bireyin yaşıtlarına göre mesleki gelişim görevlerini karşılama düzeyidir ve Super'in temel kavramlarındandır (sonraki çalışmalarda yetişkinler için kariyer uyumu kavramı da kullanılmıştır). Öz yeterlik Bandura ve SBKK'ye, sınırlama Gottfredson'a, görev yaklaşım becerisi Krumboltz'a aittir.",
+     "l": 2
+    },
+    {
+     "q": "Ginzberg ve arkadaşlarının kuramında, ergenin 'Ben neyi seviyorum?' sorusundan sonra 'Ben neyi yapabilirim?' sorusuna yöneldiği, mesleklerin gerektirdiği yetenekleri kendi yetenekleriyle karşılaştırmaya başladığı evre hangisidir?",
+     "o": [
+      "Değer evresi",
+      "Geçiş evresi",
+      "Yetenek evresi",
+      "Billurlaşma evresi",
+      "İlgi evresi"
+     ],
+     "a": 2,
+     "e": "Deneme döneminde ilgi evresinde birey hoşlandıklarına göre, yetenek evresinde yapabildiklerine göre, değer evresinde mesleklerin kendi değerleriyle uyumuna göre düşünür; geçiş evresinde gerçek koşulları dikkate almaya başlar. Billurlaşma gerçekçi döneme ait bir evredir.",
+     "l": 2
+    },
+    {
+     "q": "Ginzberg'in kuramındaki dönem-evre eşleştirmeleriyle ilgili\nI. Hayal dönemi – oyunlarda yetişkin rollerine bürünme\nII. Deneme dönemi – keşif, billurlaşma, belirleme\nIII. Gerçekçi dönem – ilgi, yetenek, değer, geçiş\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "Hayal döneminde çocuk gerçeklikten bağımsız olarak, oyunlarda yetişkin rollerini canlandırarak meslek düşler (I doğru). Keşif, billurlaşma ve belirleme gerçekçi dönemin; ilgi, yetenek, değer ve geçiş ise deneme döneminin evreleridir. II ve III'te evreler yer değiştirmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Anne Roe'ya göre soğuk, mesafeli ya da reddedici bir aile ortamında büyüyen bireylerin hangi tür mesleklere yönelmesi beklenir?",
+     "o": [
+      "En yüksek prestijli mesleklere",
+      "İnsana yönelik olmayan (teknoloji, açık hava, bilim gibi) mesleklere",
+      "Hizmet ve ticari ilişkiler gibi insana yönelik mesleklere",
+      "Yalnızca sanat ve eğlence alanındaki mesleklere",
+      "Ailenin en çok önerdiği mesleklere"
+     ],
+     "a": 1,
+     "e": "Roe'ya göre erken çocuklukta sıcak ve kabul edici ilişkiler yaşayanlar insana yönelik mesleklere, soğuk ve reddedici ilişkiler yaşayanlar ise insana yönelik olmayan (nesneye, fikre yönelik) mesleklere yönelme eğilimindedir. Kuramın bu varsayımı araştırmalarla sınırlı düzeyde desteklenmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Krumboltz'un sosyal öğrenme kuramına göre kariyer kararlarını etkileyen etkenlerden biri değildir?",
+     "o": [
+      "Bilinçdışı dürtülerin yüceltilmesi",
+      "Genetik özellikler ve özel yetenekler",
+      "Çevresel koşullar ve olaylar",
+      "Görev yaklaşım becerileri",
+      "Öğrenme yaşantıları"
+     ],
+     "a": 0,
+     "e": "Krumboltz dört etken tanımlar: genetik özellikler ve özel yetenekler, çevresel koşullar ve olaylar, öğrenme yaşantıları (araçsal ve çağrışımsal) ve görev yaklaşım becerileri (hedef belirleme, bilgi toplama, karar verme gibi). Bilinçdışı dürtülerin yüceltilmesi psikanalitik bir açıklamadır.",
+     "l": 1
+    },
+    {
+     "q": "Lise yıllarında bir arkadaşının ısrarıyla katıldığı gönüllü bir hayvan barınağı etkinliği sonrasında veterinerliğe ilgi duyan ve bu alanda araştırma yapmaya başlayan öğrencinin durumu, Krumboltz'un hangi kavramıyla en iyi açıklanır?",
+     "o": [
+      "Mesleki olgunluk",
+      "Tutarlılık",
+      "Billurlaşma",
+      "Sınırlama",
+      "Planlı rastlantı"
+     ],
+     "a": 4,
+     "e": "Krumboltz'un planlı rastlantı (happenstance) kavramı, beklenmedik olayların kariyer gelişiminde önemli fırsatlar yaratabileceğini ve bireyin merak, sebat, esneklik, iyimserlik ve risk alma becerileriyle bu fırsatları değerlendirebileceğini vurgular. Öğrencinin rastlantısal bir deneyimi merakla değerlendirip araştırmaya yönelmesi bunun örneğidir.",
+     "l": 2
+    },
+    {
+     "q": "Gottfredson'ın kuramına göre çocukların meslekleri 'kadın işi' ve 'erkek işi' olarak ayırmaya başladığı ve kendi cinsiyetine uygun görmediği meslekleri elediği aşama hangisidir?",
+     "o": [
+      "Uzlaşma",
+      "Sosyal değerlere yönelim",
+      "İç benliğe yönelim",
+      "Cinsiyet rollerine yönelim",
+      "Büyüklük ve güce yönelim"
+     ],
+     "a": 3,
+     "e": "Gottfredson'a göre okul öncesi dönemde çocuk büyüklük ve güce, yaklaşık 6–8 yaşlarında cinsiyet rollerine, ardından sosyal değer ve prestije, ergenlikte de iç benliğe (ilgi, değer, yetenek) yönelir. Cinsiyete uygun olmayan mesleklerin elenmesi cinsiyet rollerine yönelim aşamasının özelliğidir. Uzlaşma ise bir aşama değil, gerçekçi engeller karşısında seçeneklerden vazgeçme sürecidir.",
+     "l": 2
+    },
+    {
+     "q": "Gottfredson'a göre birey ulaşılabilirlik sorunları nedeniyle tercihlerinden uzlaşmaya gitmek zorunda kaldığında, genellikle hangi özellikten vazgeçmeye en az isteklidir?",
+     "o": [
+      "Mesleğin çalışma saatleri",
+      "Mesleğin prestiji",
+      "Mesleğin coğrafi konumu",
+      "Mesleğin ilgi alanına uygunluğu",
+      "Mesleğin cinsiyet tipine uygunluğu"
+     ],
+     "a": 4,
+     "e": "Gottfredson'ın özgün kuramında uzlaşma sırasında bireyler önce ilgiden, sonra prestijden ödün verir; cinsiyet tipine uygunluk en erken oluşan ve en derin olan kısıt olduğu için en son feda edilir. Kuramın sonraki gözden geçirmelerinde bu sıralamanın durumun ciddiyetine göre değişebileceği belirtilmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Sosyal bilişsel kariyer kuramına göre 'Mühendislik fakültesinde başarılı olabilirim' düşüncesi hangi değişkene, 'Mühendis olursam iyi bir gelirim ve saygınlığım olur' düşüncesi hangi değişkene örnektir?",
+     "o": [
+      "Öz yeterlik inancı – sonuç beklentisi",
+      "Sonuç beklentisi – öz yeterlik inancı",
+      "Bağlamsal destek – sonuç beklentisi",
+      "Kişisel hedef – öz yeterlik inancı",
+      "Öğrenme yaşantısı – kişisel hedef"
+     ],
+     "a": 0,
+     "e": "Öz yeterlik, bireyin belirli bir davranışı başarıyla yapabileceğine ilişkin inancıdır ('başarılı olabilirim'). Sonuç beklentisi, bir davranışın getireceği sonuçlara ilişkin inançtır ('iyi gelir ve saygınlık'). Kişisel hedef ise belirli bir etkinliğe girişme ya da belirli bir sonuca ulaşma niyetidir.",
+     "l": 2
+    },
+    {
+     "q": "Matematik yeteneği yüksek olmasına karşın ailesinin ekonomik olanakları nedeniyle başka şehirdeki bir üniversiteye gidemeyeceğini düşünen öğrencinin durumu, sosyal bilişsel kariyer kuramında hangi kavramla açıklanır?",
+     "o": [
+      "Hayal dönemi",
+      "Bağlamsal engeller",
+      "Sonuç beklentisi",
+      "Farklılaşma",
+      "Mesleki olgunluk"
+     ],
+     "a": 1,
+     "e": "SBKK'de ilgi ve hedeflerin seçime dönüşmesini etkileyen çevresel etkenler bağlamsal destek ve engeller olarak adlandırılır; ekonomik olanaksızlık tipik bir bağlamsal engeldir. Sonuç beklentisi bireyin kendi inancıdır; mesleki olgunluk Super'e, farklılaşma Holland'a, hayal dönemi Ginzberg'e aittir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki kuram-kavram eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Holland – altıgen model",
+      "Super – yaşam gökkuşağı",
+      "Roe – planlı rastlantı",
+      "Gottfredson – sınırlama ve uzlaşma",
+      "Lent, Brown, Hackett – öz yeterlik"
+     ],
+     "a": 2,
+     "e": "Planlı rastlantı Krumboltz'a aittir. Roe ise ana baba tutumları, ihtiyaçlar ve meslek sınıflaması (sekiz alan, altı düzey) ile bilinir. Diğer eşleştirmeler doğrudur.",
+     "l": 1
+    },
+    {
+     "q": "Super'in yaşam gökkuşağı modeli öncelikle aşağıdakilerden hangisini vurgular?",
+     "o": [
+      "Mesleklerin altı kişilik tipine göre sınıflandığını",
+      "Meslek seçiminin tek seferlik bir eşleştirme olduğunu",
+      "Kariyer kararlarının yalnızca öz yeterlikle açıklandığını",
+      "Bireyin yaşam boyunca aynı anda birden çok rolü farklı ağırlıklarla üstlendiğini",
+      "Ana baba tutumlarının meslek seçimini belirlediğini"
+     ],
+     "a": 3,
+     "e": "Yaşam gökkuşağı; çocuk, öğrenci, boş zaman değerlendiren, yurttaş, çalışan ve ev bakımı yapan gibi rollerin yaşam süresi (yaşam boyu) ve yaşam alanı boyutlarında nasıl değiştiğini ve iç içe geçtiğini gösterir. Diğer seçenekler Holland, Parsons, Roe ve SBKK'ye ait görüşlerdir ya da onların çarpıtılmış biçimleridir.",
+     "l": 2
+    },
+    {
+     "q": "Okul psikolojik danışmanı, bir öğrencinin Holland kodunun 'RAE' çıktığını ve tiplerin puanlarının birbirine çok yakın olduğunu görmüştür. Bu sonuçla ilgili hangi yorum en uygundur?",
+     "o": [
+      "Kod yalnızca iş çevresiyle ilgili olduğu için yorumlanamaz.",
+      "Kod tutarlılığı düşüktür ve farklılaşma zayıftır; öğrencinin ilgilerinin daha ayrıntılı keşfedilmesi gerekir.",
+      "Öğrencinin kesinlikle girişimci bir meslek seçmesi gerekir.",
+      "Tiplerin puanlarının yakın olması uyumun yüksek olduğunu gösterir.",
+      "Kod tutarlıdır ve farklılaşma yüksektir; öğrenci kararını vermiştir."
+     ],
+     "a": 1,
+     "e": "R ile A altıgende komşu değildir (aralarında I vardır), A ile E de komşu değildir; bu nedenle kod tutarlılığı düşüktür. Tip puanlarının birbirine yakın olması farklılaşmanın zayıf olduğunu, yani belirgin bir baskın ilgi örüntüsü olmadığını gösterir. Bu durumda ilgilerin daha ayrıntılı keşfi ve deneyim kazanılması önerilir. Uyum kişi ile çevre arasındaki örtüşmedir.",
+     "l": 3
+    },
+    {
+     "q": "Krumboltz'a göre 'Ben sayısal derslerde hiçbir zaman başarılı olamam, bu yüzden mühendis olamam' biçimindeki genellemeler kariyer gelişimini nasıl etkiler ve danışman ne yapmalıdır?",
+     "o": [
+      "Öğrencinin mesleki olgunluğunun tam olduğunu gösterir.",
+      "Öğrenme yaşantılarıyla oluşmuş işlevsel olmayan inançlardır; danışman bunları sınamaya ve yeni öğrenme yaşantıları sağlamaya çalışmalıdır.",
+      "Bilinçdışı çatışmaların ürünüdür; rüya analizi yapılmalıdır.",
+      "Genetik ve değiştirilemez olduğu için danışman bunları kabul etmelidir.",
+      "Holland koduyla belirlendiği için ilgi envanteri yeniden uygulanmalıdır."
+     ],
+     "a": 1,
+     "e": "Krumboltz'a göre bireyin kendisi ve dünya hakkındaki genellemeleri (öz gözlem genellemeleri ve dünya görüşü genellemeleri) öğrenme yaşantılarıyla oluşur; işlevsel olmayan inançlar kariyer seçeneklerini gereksiz yere daraltır. Danışman bu inançları sınar, öğrencinin yeni öğrenme yaşantıları edinmesine ve seçeneklerini genişletmesine yardım eder.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangileri gelişimsel kariyer kuramlarının (Super, Ginzberg) ortak varsayımlarındandır?\nI. Meslek seçimi zaman içinde gelişen bir süreçtir.\nII. Bireyin farklı yaşlarda farklı mesleki gelişim görevleri vardır.\nIII. Meslek seçimi tek seferlik, test sonuçlarına dayalı bir eşleştirmedir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Gelişimsel kuramlar meslek seçimini çocukluktan başlayan ve dönemler boyunca gelişen bir süreç olarak görür (I) ve her dönemin kendine özgü gelişim görevleri olduğunu kabul eder (II). Tek seferlik, test sonuçlarına dayalı eşleştirme ise özellik-faktör yaklaşımının görüşüdür (III).",
+     "l": 1
+    },
+    {
+     "q": "Roe'nun meslek sınıflamasında yer alan iki boyut hangisinde doğru verilmiştir?",
+     "o": [
+      "Alanlar (ilgi grupları) ve düzeyler (sorumluluk, yetenek ve eğitim derecesi)",
+      "Sınırlama ve uzlaşma",
+      "Gelişim dönemleri ve yaşam rolleri",
+      "Öz yeterlik ve sonuç beklentileri",
+      "Kişilik tipleri ve iş çevreleri"
+     ],
+     "a": 0,
+     "e": "Roe meslekleri sekiz alanda (hizmet, ticari ilişkiler, organizasyon, teknoloji, açık hava, bilim, genel kültür, sanat ve eğlence) ve sorumluluk, yetenek, eğitim gereksinimine göre altı düzeyde sınıflamıştır. Diğer seçenekler sırasıyla Holland, Super, SBKK ve Gottfredson'a aittir.",
+     "l": 2
+    },
+    {
+     "q": "Kariyer danışmanlığında Parsons'ın özellik-faktör yaklaşımına yöneltilen başlıca eleştiri hangisidir?",
+     "o": [
+      "Bireyin kendini tanımasını önemsememesi",
+      "Yalnızca bilinçdışı süreçlere odaklanması",
+      "Kariyer gelişimini zaman içinde süren bir süreç olarak değil, tek seferlik bir eşleştirme olarak ele alması",
+      "Mesleklere ilişkin bilgiyi gereksiz görmesi",
+      "Testlere ve nesnel bilgiye hiç yer vermemesi"
+     ],
+     "a": 2,
+     "e": "Özellik-faktör yaklaşımı bireyin özellikleriyle mesleklerin gereklerini eşleştirmeye dayanır; ancak bireyin ve iş dünyasının değiştiğini, kariyerin gelişimsel bir süreç olduğunu yeterince dikkate almadığı için eleştirilir. Kuram tam tersine testlere, meslek bilgisine ve kendini tanımaya büyük önem verir; bilinçdışıyla ilgilenmez.",
+     "l": 2
+    },
+    {
+     "q": "İlkokul düzeyinde yürütülecek kariyer rehberliği etkinlikleri için aşağıdakilerden hangisi en uygundur?",
+     "o": [
+      "İş görüşmesi simülasyonları",
+      "Çevredeki meslekleri tanıma ve mesleklerdeki cinsiyet kalıp yargılarını sorgulama etkinlikleri",
+      "Alan ve dal seçimine yönelik karar verme çalışmaları",
+      "Üniversite tercih listesi hazırlama",
+      "Yetenek sınavlarına başvuru planlaması"
+     ],
+     "a": 1,
+     "e": "İlkokul düzeyinde kariyer rehberliği farkındalık amaçlıdır: meslekleri tanıma, çalışmanın önemini kavrama ve Gottfredson'ın da vurguladığı gibi erken yaşta oluşan cinsiyet kalıp yargılarının meslek seçeneklerini daraltmasını önleme. Tercih listesi, yetenek sınavı başvurusu, iş görüşmesi ve alan seçimi ortaöğretim ve sonrasına uygun etkinliklerdir.",
+     "l": 1
+    },
+    {
+     "q": "Super'e göre mesleki benlik kavramının gerçekleştirildiği, bireyin seçtiği alanda kalıcı olmaya çalıştığı ve ilerlediği dönem yaklaşık hangi yaşları kapsar?",
+     "o": [
+      "25–44 yaş, yerleşme dönemi",
+      "65 yaş ve sonrası, çöküş dönemi",
+      "0–14 yaş, büyüme dönemi",
+      "45–64 yaş, sürdürme dönemi",
+      "15–24 yaş, keşfetme dönemi"
+     ],
+     "a": 0,
+     "e": "Super'in dönemleri yaklaşık olarak büyüme (0–14), keşfetme (15–24), yerleşme (25–44), sürdürme (45–64) ve çöküş (65 ve sonrası) olarak verilir. Seçilen alanda kalıcılaşma ve ilerleme yerleşme döneminin özelliğidir. Super, bu yaş sınırlarının kesin olmadığını ve bireyin dönemleri yeniden döngüsel olarak yaşayabileceğini de belirtmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci, 'Herkes bu bölümü çok beğeniyor ama ben gerçekten bu işte başarılı olabilir miyim, emin değilim; bu yüzden hiç başvurmayacağım' demektedir. Sosyal bilişsel kariyer kuramına göre danışmanın öncelikle üzerinde çalışması gereken değişken ve en uygun müdahale hangisidir?",
+     "o": [
+      "Sınırlama – cinsiyet kalıp yargılarını tartışma",
+      "Bağlamsal engeller – burs olanaklarını araştırma",
+      "Öz yeterlik – başarı yaşantıları, model alma ve sözel destekle öz yeterlik kaynaklarını güçlendirme",
+      "Holland tipi – ilgi envanteri uygulama",
+      "Sonuç beklentisi – mesleğin maaşı hakkında bilgi verme"
+     ],
+     "a": 2,
+     "e": "Öğrencinin sorunu bölümün sonuçlarına değil, kendi başarı olasılığına ilişkin inancına (öz yeterlik) yöneliktir. SBKK, Bandura'nın öz yeterlik kaynaklarını (performans başarıları, dolaylı yaşantılar/model alma, sözel ikna, fizyolojik ve duygusal durumlar) kullanarak bu inancın güçlendirilmesini önerir. Diğer müdahaleler öğrencinin dile getirdiği soruna doğrudan yanıt vermez.",
+     "l": 3
+    },
+    {
+     "q": "Gottfredson'ın kuramında ergenlikle birlikte bireyin ilgi, değer ve yeteneklerine göre kabul edilebilir seçenekler alanı içinde tercih yapmaya başladığı aşama hangisidir?",
+     "o": [
+      "İç benliğe yönelim",
+      "Hayal dönemi",
+      "Sosyal değerlere yönelim",
+      "Cinsiyet rollerine yönelim",
+      "Büyüklük ve güce yönelim"
+     ],
+     "a": 0,
+     "e": "Gottfredson'ın dördüncü aşaması olan iç benliğe yönelimde (yaklaşık 14 yaş ve sonrası) birey, önceki aşamalarda daralttığı kabul edilebilir seçenekler alanı içinde kendi ilgi, değer ve yeteneklerine göre arayışa girer. Hayal dönemi Ginzberg'e aittir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki öğrencilerden hangisinin durumu Holland'ın kuramına göre en düşük uyuma (congruence) örnektir?",
+     "o": [
+      "Artistik tipteki bireyin grafik tasarımcı olarak çalışması",
+      "Geleneksel tipteki bireyin muhasebe bölümünde çalışması",
+      "Girişimci tipteki bireyin satış müdürü olarak çalışması",
+      "Sosyal tipteki bir bireyin yalnız başına makine onarımı yapılan bir atölyede çalışması",
+      "Araştırıcı tipteki bireyin bir laboratuvarda araştırmacı olarak çalışması"
+     ],
+     "a": 3,
+     "e": "Sosyal tipin altıgendeki karşıtı gerçekçi tiptir; insanlarla etkileşimi seven birinin yalnız başına makinelerle çalıştığı gerçekçi bir çevrede bulunması en düşük uyumu gösterir. Diğer seçeneklerde kişi tipi ile çevre tipi örtüşmektedir.",
+     "l": 3
+    },
+    {
+     "q": "Holland'ın kuramında veri, kayıt ve dosyalarla düzenli çalışmayı seven, açık kurallar ve yönergeler çerçevesinde iş yapmaktan hoşlanan bireyin tipi hangisidir?",
+     "o": [
+      "Sosyal",
+      "Gerçekçi",
+      "Araştırıcı",
+      "Artistik",
+      "Geleneksel"
+     ],
+     "a": 4,
+     "e": "Geleneksel tip düzen, kayıt tutma, veri işleme ve kurallara dayalı çalışmayı tercih eder; muhasebe, bankacılık, sekreterlik gibi çevreler bu tipe uygundur. Artistik tip ise yapılandırılmamış, yaratıcı ve özgür etkinlikleri sever; altıgende geleneksel tipin karşısındadır.",
+     "l": 1
+    },
+    {
+     "q": "Super'in kuramına göre çocuğun ailesi ve okuldaki önemli kişilerle özdeşim kurarak benlik kavramının temellerini attığı, ilgi ve yeteneklerinin farkına varmaya başladığı dönem hangisidir?",
+     "o": [
+      "Yerleşme",
+      "Keşfetme",
+      "Büyüme",
+      "Sürdürme",
+      "Billurlaşma"
+     ],
+     "a": 2,
+     "e": "Büyüme dönemi çocukluğu kapsar; çocuk önemli kişilerle özdeşim kurar, merak, hayal ve ilgiler aracılığıyla benlik kavramını geliştirmeye başlar. Keşfetme ergenlik ve genç yetişkinlikte, yerleşme ve sürdürme yetişkinlikte yaşanır. Billurlaşma ise dönem değil, keşfetme sürecindeki bir gelişim görevidir.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "reh_psikopatoloji_etik",
+   "title": "Psikopatoloji, Krize Müdahale, Etik ve Okul Rehberlik Modeli",
+   "minutes": 8,
+   "summary": [
+    [
+     "Normal ve anormal davranış",
+     "Anormallik tek bir ölçütle tanımlanamaz: istatistiksel nadirlik, toplumsal normlardan sapma, öznel rahatsızlık (sıkıntı) ve işlevsellikte bozulma (uyumsuzluk) birlikte değerlendirilir. Kültür ve gelişim dönemi davranışın yorumunu etkiler; çocuklukta bazı davranışlar yaşa uygun olabilir."
+    ],
+    [
+     "DSM sınıflaması",
+     "Amerikan Psikiyatri Birliği'nin DSM-5 (ve DSM-5-TR) sınıflaması tanıları kategoriler hâlinde sunar ve önceki baskıların çok eksenli sistemini kaldırmıştır. Ana gruplar: nörogelişimsel, şizofreni spektrumu, bipolar, depresif, kaygı, obsesif-kompulsif, travma ve stresörle ilişkili, dissosiyatif, somatik belirti, beslenme ve yeme, dışa atım, uyku, yıkıcı-dürtü kontrol-davranım, madde ile ilişkili, nörobilişsel ve kişilik bozuklukları."
+    ],
+    [
+     "Çocuk ve ergenlerde sık bozukluklar",
+     "Nörogelişimsel bozukluklar: zihinsel yetersizlik, otizm spektrum bozukluğu (sosyal iletişimde güçlük + sınırlı, yineleyici davranışlar), dikkat eksikliği ve hiperaktivite bozukluğu (dikkatsizlik, hiperaktivite-dürtüsellik), özgül öğrenme bozukluğu (okuma, yazılı anlatım, matematik). Ayrıca ayrılık kaygısı, seçici konuşmazlık, karşıt olma karşı gelme bozukluğu, davranım bozukluğu, enürezis ve enkoprezis, yeme bozuklukları, depresyon ve tik bozuklukları sık görülür."
+    ],
+    [
+     "Kaygı, depresyon ve travma",
+     "Kaygı bozuklukları: ayrılık kaygısı, özgül fobi, sosyal kaygı, panik bozukluğu, yaygın kaygı bozukluğu. Ergen depresyonunda çökkün duygudurum yerine huzursuzluk (irritabilite) görülebilir. Travma sonrası stres bozukluğu yeniden yaşantılama, kaçınma, olumsuz bilişsel ve duygusal değişiklikler, aşırı uyarılmışlık belirtileriyle tanımlanır; OKB DSM-5'te ayrı bir gruptadır."
+    ],
+    [
+     "Kriz ve krize müdahale",
+     "Kriz, bireyin alışılmış baş etme yollarının yetersiz kaldığı, dengenin bozulduğu ve zamanla sınırlı bir durumdur; gelişimsel, durumsal ve varoluşsal olabilir. Krize müdahale kısa süreli, şimdiye ve güvenliğe odaklı, yönlendirici olabilen bir yaklaşımdır. Bir modelde adımlar: sorunu tanımlama, güvenliği sağlama, destek sağlama, seçenekleri inceleme, plan yapma ve bağlılık alma."
+    ],
+    [
+     "İntihar riskinin değerlendirilmesi",
+     "İntihar düşüncesi doğrudan ve açıkça sorulmalıdır; sormak düşünceyi artırmaz. Risk değerlendirmesinde plan, araç ve olanak, zamanlama, önceki girişimler, umutsuzluk ve destek kaynakları incelenir. Yaşamsal tehlike gizliliğin sınırıdır: Veli ve ilgili birimler bilgilendirilir, öğrenci yalnız bırakılmaz, uygun sağlık kuruluşuna yönlendirilir."
+    ],
+    [
+     "Etik ilkeler",
+     "Temel etik ilkeler: özerkliğe saygı, zarar vermeme, yarar sağlama, adalet ve sadakat (güvenilirlik). Gizlilik, bilgilendirilmiş onam, yeterlik sınırları, ikili ilişkilerden kaçınma, kayıtların güvenliği, süpervizyon ve sevk temel uygulama başlıklarıdır. Küçüklerle çalışırken öğrencinin gizlilik hakkı ile velinin yasal hakları dengelenir."
+    ],
+    [
+     "Gelişimsel (kapsamlı) okul rehberlik modeli",
+     "Rehberlik hizmetleri tüm öğrencilere yöneliktir, önleyici ve gelişimseldir, okulun eğitim programının ayrılmaz parçasıdır ve iş birliğiyle yürütülür. Hizmet bileşenleri: sınıf rehberlik programı (rehberlik müfredatı), bireysel planlama, duyarlı (müdahale) hizmetler ve sistem desteği. Gelişim alanları akademik (eğitsel), kariyer (mesleki) ve sosyal-duygusal alanlardır."
+    ],
+    [
+     "Önleme düzeyleri ve okulda iş birliği",
+     "Birincil önleme sorun ortaya çıkmadan tüm öğrencilere yönelik çalışmalardır; ikincil önleme risk grubundaki öğrencilerin erken belirlenip desteklenmesidir; üçüncül önleme ortaya çıkmış sorunun etkilerinin azaltılmasıdır. Psikolojik danışman öğretmen, yönetici, veli ve rehberlik ve araştırma merkezi gibi kurumlarla müşavirlik ve sevk yoluyla iş birliği yapar."
+    ]
+   ],
+   "mustKnow": [
+    "Anormallik ölçütleri: istatistiksel nadirlik, toplumsal norm, öznel sıkıntı, işlevsellikte bozulma.",
+    "DSM-5 çok eksenli tanı sistemini kaldırmıştır.",
+    "DEHB, otizm spektrum bozukluğu, özgül öğrenme bozukluğu ve zihinsel yetersizlik nörogelişimsel bozukluklardır.",
+    "Davranım bozukluğu başkalarının temel haklarını ve yaşa uygun toplumsal kuralları ihlal eden davranış örüntüsüdür; karşıt olma karşı gelme daha hafif, otoriteye yönelik olumsuzluktur.",
+    "Kriz zamanla sınırlıdır; krize müdahale kısa süreli, şimdiye ve güvenliğe odaklıdır.",
+    "İntihar düşüncesi açıkça sorulmalıdır; plan, araç ve önceki girişim riski artırır.",
+    "Yaşamsal tehlike, istismar şüphesi ve yasal zorunluluk gizliliğin sınırlarıdır.",
+    "Temel etik ilkeler: özerklik, zarar vermeme, yarar sağlama, adalet, sadakat.",
+    "Gelişimsel rehberlik modeli: sınıf rehberlik programı, bireysel planlama, duyarlı hizmetler, sistem desteği.",
+    "Birincil önleme tüm öğrencilere, ikincil risk grubuna, üçüncül sorunu yaşayanlara yöneliktir."
+   ],
+   "haps": [
+    {
+     "f": "Okulda tüm öğrencilere yönelik akran zorbalığını önleme etkinliği hangi önleme düzeyi?",
+     "b": "Birincil önleme (sorun ortaya çıkmadan, herkese yönelik).",
+     "hot": true
+    },
+    {
+     "f": "Öğrenci intihar planından söz ederse gizlilik?",
+     "b": "Yaşamsal tehlike gizliliğin sınırıdır; öğrenci yalnız bırakılmaz, veli ve ilgili birimler bilgilendirilir, sevk edilir.",
+     "hot": true
+    },
+    {
+     "f": "DEHB'nin iki ana belirti kümesi?",
+     "b": "Dikkatsizlik ile hiperaktivite-dürtüsellik; belirtiler birden fazla ortamda ve 12 yaştan önce başlamış olmalıdır."
+    },
+    {
+     "f": "Seçici konuşmazlık hangi grupta yer alır?",
+     "b": "DSM-5'te kaygı bozuklukları grubunda."
+    },
+    {
+     "f": "Gelişimsel rehberlik modelinin dört hizmet bileşeni?",
+     "b": "Sınıf rehberlik programı, bireysel planlama, duyarlı hizmetler, sistem desteği."
+    },
+    {
+     "f": "Danışmanın kendi öğrencisinin velisiyle ticari ilişkiye girmesi hangi etik sorun?",
+     "b": "İkili (çoklu) ilişki: nesnelliği bozar, sömürü riskine yol açar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir davranışın anormal olarak değerlendirilmesinde kullanılan ölçütlerden biri değildir?",
+     "o": [
+      "Davranışın toplumsal normlardan sapması",
+      "Bireyin günlük işlevselliğini bozması",
+      "Davranışın danışmanın kişisel değerleriyle uyuşmaması",
+      "Bireyde belirgin öznel sıkıntıya yol açması",
+      "Davranışın toplumda istatistiksel olarak nadir görülmesi"
+     ],
+     "a": 2,
+     "e": "Anormallik değerlendirmesinde istatistiksel nadirlik, toplumsal normlardan sapma, öznel sıkıntı ve işlevsellikte bozulma ölçütleri birlikte kullanılır. Danışmanın kişisel değerlerine uymamak bir anormallik ölçütü değildir; aksine danışmanın kendi değerlerini danışana dayatmaması etik bir gerekliliktir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi DSM-5'te nörogelişimsel bozukluklar grubunda yer almaz?",
+     "o": [
+      "Dikkat eksikliği ve hiperaktivite bozukluğu",
+      "Zihinsel yetersizlik",
+      "Özgül öğrenme bozukluğu",
+      "Otizm spektrum bozukluğu",
+      "Ayrılık kaygısı bozukluğu"
+     ],
+     "a": 4,
+     "e": "Ayrılık kaygısı bozukluğu DSM-5'te kaygı bozuklukları grubunda yer alır. DEHB, otizm spektrum bozukluğu, özgül öğrenme bozukluğu ve zihinsel yetersizlik gelişim döneminde başlayan nörogelişimsel bozukluklardır; iletişim bozuklukları ve motor bozukluklar (tik bozuklukları dahil) da bu gruptadır.",
+     "l": 2
+    },
+    {
+     "q": "Sınıf öğretmeni, 3. sınıftaki bir öğrencisinin hem evde hem okulda sürekli yerinde duramadığını, sırasını beklemekte zorlandığını, sık sık başkalarının sözünü kestiğini, ödevlerini dikkatsizlikle yarım bıraktığını ve eşyalarını sürekli kaybettiğini belirtmiştir. Bu belirtiler en çok hangi bozuklukla ilişkilidir?",
+     "o": [
+      "Otizm spektrum bozukluğu",
+      "Karşıt olma karşı gelme bozukluğu",
+      "Özgül öğrenme bozukluğu",
+      "Dikkat eksikliği ve hiperaktivite bozukluğu",
+      "Seçici konuşmazlık"
+     ],
+     "a": 3,
+     "e": "Yerinde duramama, sıra bekleyememe, söz kesme (hiperaktivite-dürtüsellik) ve dikkatsizlik hataları, işleri yarım bırakma, eşya kaybetme (dikkatsizlik) belirtilerinin birden fazla ortamda görülmesi DEHB'yi düşündürür. Otizmde sosyal iletişim güçlüğü ve sınırlı-yineleyici davranışlar, karşıt olma karşı gelmede otoriteye karşı olumsuz tutum, özgül öğrenme bozukluğunda belirli akademik becerilerde güçlük, seçici konuşmazlıkta belirli ortamlarda konuşamama öne çıkar. Tanıyı yalnızca uzman koyar; öğretmen gözlemi yönlendirme için kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Göz teması kurmakta ve akranlarıyla karşılıklı ilişki başlatmakta belirgin güçlük çeken, oyuncaklarını sürekli aynı sırayla dizen, rutini değiştiğinde aşırı tepki gösteren ve belirli bir konuya yoğun ilgi duyan bir çocuğun belirtileri en çok hangi bozuklukla uyumludur?",
+     "o": [
+      "Dikkat eksikliği ve hiperaktivite bozukluğu",
+      "Davranım bozukluğu",
+      "Otizm spektrum bozukluğu",
+      "Obsesif-kompulsif bozukluk",
+      "Sosyal kaygı bozukluğu"
+     ],
+     "a": 2,
+     "e": "Otizm spektrum bozukluğu iki temel alanla tanımlanır: sosyal iletişim ve etkileşimde süreğen güçlükler ile sınırlı, yineleyici davranış, ilgi ve etkinlikler (aynılık ısrarı, rutinlere bağlılık, yoğun ve sınırlı ilgiler). Sosyal kaygıda sosyal ilişki isteği vardır ama değerlendirilme korkusu engeller; OKB'de takıntı ve zorlantılar kaygıyı azaltmaya yöneliktir.",
+     "l": 1
+    },
+    {
+     "q": "Ortalama zekâya sahip, eğitim olanakları yeterli olan ve görme-işitme sorunu bulunmayan bir öğrencinin okuma hızı ve okuduğunu anlama becerisi yaşıtlarının belirgin biçimde altında kalmakta, bu güçlük uygun müdahalelere karşın sürmektedir. Bu tablo için en uygun açıklama hangisidir?",
+     "o": [
+      "Dikkat eksikliği ve hiperaktivite bozukluğu",
+      "Seçici konuşmazlık",
+      "Uyum bozukluğu",
+      "Zihinsel yetersizlik",
+      "Özgül öğrenme bozukluğu (okumada güçlük)"
+     ],
+     "a": 4,
+     "e": "Özgül öğrenme bozukluğu; zihinsel yetersizlik, duyusal sorunlar ya da yetersiz eğitim olanaklarıyla açıklanamayan ve uygun müdahalelere karşın süren, belirli akademik becerilerde (okuma, yazılı anlatım, matematik) belirgin güçlükle tanımlanır. Zekânın ortalama olması zihinsel yetersizliği dışlar.",
+     "l": 2
+    },
+    {
+     "q": "Davranım bozukluğu ile karşıt olma karşı gelme bozukluğunu ayırt eden temel özellik hangisidir?",
+     "o": [
+      "Karşıt olma karşı gelme bozukluğu nörogelişimsel bir bozukluktur.",
+      "Davranım bozukluğunda öfke ve inatlaşma hiç görülmez.",
+      "Karşıt olma karşı gelme bozukluğu yalnızca yetişkinlerde görülür.",
+      "Davranım bozukluğunda başkalarının temel haklarının ve önemli toplumsal kuralların ihlali (saldırganlık, mala zarar, hırsızlık gibi) bulunur.",
+      "Davranım bozukluğu yalnızca okul ortamında görülür."
+     ],
+     "a": 3,
+     "e": "Karşıt olma karşı gelme bozukluğu öfkeli-huzursuz duygudurum, tartışmacı-karşı gelen davranış ve kin gütmeyle tanımlanan, otoriteye yönelik olumsuzluk örüntüsüdür. Davranım bozukluğu ise insanlara ve hayvanlara saldırganlık, mala zarar verme, hile-hırsızlık ve ciddi kural ihlallerini içerir. Her ikisi de çocuklukta başlayabilir ve yıkıcı, dürtü kontrol ve davranım bozuklukları grubundadır.",
+     "l": 2
+    },
+    {
+     "q": "Ailesiyle birlikteyken rahatça konuşan, ancak okulda aylardır öğretmen ve arkadaşlarıyla hiç konuşmayan, konuşma ve dil gelişimi normal olan bir öğrencinin durumu hangi bozuklukla uyumludur?",
+     "o": [
+      "Tik bozukluğu",
+      "Dil bozukluğu",
+      "Otizm spektrum bozukluğu",
+      "Seçici konuşmazlık",
+      "Zihinsel yetersizlik"
+     ],
+     "a": 3,
+     "e": "Seçici konuşmazlık, konuşma becerisi olduğu hâlde konuşmanın beklendiği belirli sosyal ortamlarda (genellikle okulda) sürekli olarak konuşamama durumudur ve DSM-5'te kaygı bozuklukları grubunda yer alır. Dil gelişiminin normal olması dil bozukluğunu, ailedeki iletişimin yeterli olması otizmi düşündürmez.",
+     "l": 1
+    },
+    {
+     "q": "Deprem yaşamış bir öğrencinin aylardır kâbuslar görmesi, depremi sürekli zihninde yeniden yaşaması, deprem haberlerinden ve sarsıntıyı hatırlatan yerlerden kaçınması, en küçük seste irkilmesi ve dikkatini toplayamaması en çok hangi tanıyla uyumludur?",
+     "o": [
+      "Travma sonrası stres bozukluğu",
+      "Özgül fobi",
+      "Panik bozukluğu",
+      "Obsesif-kompulsif bozukluk",
+      "Yaygın kaygı bozukluğu"
+     ],
+     "a": 0,
+     "e": "Travmatik bir olay sonrasında yeniden yaşantılama (kâbus, istemsiz anılar), kaçınma, olumsuz bilişsel ve duygusal değişiklikler ve aşırı uyarılmışlık (irkilme, dikkat güçlüğü) belirtilerinin uzun süre devam etmesi TSSB ile uyumludur. Yaygın kaygı bozukluğunda kaygı birçok konuya yayılmıştır; panik bozukluğunda beklenmedik panik ataklar, özgül fobide belirli bir nesne ya da durumdan korku öne çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Ergenlik dönemindeki depresyonla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Depresyon yalnızca ailesel sorunlar sonucunda ortaya çıkar.",
+      "Akademik başarıda düşme depresyonla hiçbir zaman ilişkili değildir.",
+      "Çökkün duygudurum yerine huzursuzluk ve öfke patlamaları (irritabilite) ön planda olabilir.",
+      "Ergenlerde depresyon görülmez, belirtiler gelişimin doğal parçasıdır.",
+      "Depresif ergenler duygularını her zaman açıkça ifade eder."
+     ],
+     "a": 2,
+     "e": "Çocuk ve ergenlerde depresyon, yetişkinlerden farklı olarak çökkün duygudurum yerine irritabiliteyle kendini gösterebilir; ilgi kaybı, uyku ve iştah değişiklikleri, akademik düşüş, sosyal çekilme de görülebilir. Ergen depresyonu gerçek ve tedavi gerektiren bir durumdur; nedenleri çok etkenlidir.",
+     "l": 2
+    },
+    {
+     "q": "Kriz kavramıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Okul değiştirme ya da ergenliğe geçiş gelişimsel krize yol açabilir.",
+      "Krizler zamanla sınırlıdır.",
+      "Kriz, kişilik yapısındaki kalıcı bir bozukluğun göstergesidir.",
+      "Kriz, bireyin alışılmış baş etme yollarının yetersiz kaldığı bir durumdur.",
+      "Kriz hem tehlike hem de büyüme fırsatı içerebilir."
+     ],
+     "a": 2,
+     "e": "Kriz, olay ya da durumun bireyin baş etme kaynaklarını aştığı, geçici ve zamanla sınırlı bir dengesizlik hâlidir; kişilik bozukluğu ya da kalıcı psikopatoloji anlamına gelmez. Kriz tehlike ile birlikte yeni baş etme becerileri kazanma fırsatı da sunar. Gelişimsel krizler yaşam geçişlerine, durumsal krizler beklenmedik olaylara (kaza, kayıp) bağlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Okulda bir öğrencinin ani ölümü sonrasında sınıf arkadaşlarına yönelik yapılan ilk müdahalede aşağıdakilerden hangisi önceliklidir?",
+     "o": [
+      "Tüm öğrencilere kapsamlı kişilik testleri uygulamak",
+      "Öğrencilerin güvenlik duygusunu sağlamak, duygularını ifade etmelerine olanak tanımak ve risk altındakileri belirlemek",
+      "Öğrencilere olayın ayrıntılarını tekrar tekrar anlatmalarını zorunlu tutmak",
+      "Olayı yalnızca velilere bildirip öğrencilerle konuşmamak",
+      "Ölüm hakkında konuşmayı yasaklayarak normal derslere hemen devam etmek"
+     ],
+     "a": 1,
+     "e": "Krize müdahalenin ilk ilkesi güvenlik ve destektir: Öğrencilere doğru ve yaşına uygun bilgi verilir, duygularını ifade etme fırsatı sunulur ve yakın arkadaşlar gibi risk altındaki öğrenciler belirlenerek izlenir. Ayrıntıları anlatmaya zorlamak yeniden travmatize edebilir; konuyu yasaklamak ya da yalnızca velilerle konuşmak duyguların işlenmesini engeller; kişilik testleri bu aşamada amaca uygun değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci psikolojik danışmana 'Artık yaşamanın bir anlamı yok, bu hafta sonu her şeyi bitireceğim, annemin ilaçlarını biriktirdim' demektedir. Danışmanın yapması gereken ilk ve en uygun davranış hangisidir?",
+     "o": [
+      "Gizlilik ilkesi gereği kimseye bilgi vermeden bir sonraki hafta görüşmeye devam etmek",
+      "Öğrenciyi yalnız bırakmadan güvenliğini sağlamak, okul yönetimi ve veliyi bilgilendirmek, acil sağlık hizmetine yönlendirmek",
+      "Öğrenciye bu düşüncelerin geçici olduğunu söyleyip sınıfına göndermek",
+      "Öğrencinin intihar hakkında konuşmasını engellemek için konuyu değiştirmek",
+      "Öğrenciye sorunlarını yazmasını önerip ertesi gün yeniden çağırmak"
+     ],
+     "a": 1,
+     "e": "Öğrencinin belirli bir zaman (hafta sonu), plan ve araçtan (biriktirilmiş ilaçlar) söz etmesi yüksek risk göstergesidir. Yaşamsal tehlike gizliliğin sınırıdır; danışman öğrenciyi yalnız bırakmaz, ilgili kişileri bilgilendirir ve öğrencinin acil sağlık değerlendirmesi almasını sağlar. Diğer seçenekler riski göz ardı eder ve etik açıdan kabul edilemez.",
+     "l": 1
+    },
+    {
+     "q": "İntihar riskinin değerlendirilmesiyle ilgili aşağıdaki inanışlardan hangisi doğrudur?",
+     "o": [
+      "İntihar girişimi her zaman uyarı işareti olmadan gerçekleşir.",
+      "Bir kez intihar girişiminde bulunan kişi için risk tümüyle ortadan kalkmıştır.",
+      "İntihar düşüncesini açık ve doğrudan sormak, kişide bu düşünceyi artırmaz.",
+      "Ruh hâli birdenbire düzelen kişide risk her zaman sona ermiştir.",
+      "İntihardan söz eden kişi intihar girişiminde bulunmaz."
+     ],
+     "a": 2,
+     "e": "İntihar düşüncesini açıkça sormak riski artırmaz; tersine kişinin konuşmasına alan açar ve değerlendirme için zorunludur. 'Söz eden yapmaz' bir mittir; girişimlerin çoğunda uyarı işaretleri bulunur; önceki girişim riski artıran önemli bir etkendir; ağır depresyondan sonra ani 'düzelme' bazen karar verilmiş olmasının göstergesi olabilir.",
+     "l": 2
+    },
+    {
+     "q": "Psikolojik danışmanın, danışanın kendi yaşamıyla ilgili kararları verme hakkına saygı göstermesi ve onun yerine karar vermemesi hangi etik ilkeyle doğrudan ilgilidir?",
+     "o": [
+      "Sadakat",
+      "Yarar sağlama",
+      "Adalet",
+      "Zarar vermeme",
+      "Özerkliğe saygı"
+     ],
+     "a": 4,
+     "e": "Özerklik, bireyin kendi yaşamıyla ilgili seçim yapma ve karar verme hakkına saygıdır. Zarar vermeme danışana zarar verecek uygulamalardan kaçınmak, yarar sağlama danışanın iyiliğine katkıda bulunmak, adalet hizmeti ayrım gözetmeden eşit ve hakkaniyetli sunmak, sadakat ise verilen sözlere bağlılık ve güvenilirliktir.",
+     "l": 1
+    },
+    {
+     "q": "Okul psikolojik danışmanının aşağıdaki davranışlarından hangisi ikili (çoklu) ilişki nedeniyle etik açıdan sorunludur?",
+     "o": [
+      "Danışma sürecindeki bir öğrencisine özel ders vererek ücret alması",
+      "Yeterlik alanı dışındaki bir durumda öğrenciyi sevk etmesi",
+      "Süpervizyon için vaka hakkında kimlik bilgilerini gizleyerek danışması",
+      "Danışma kayıtlarını kilitli dolapta saklaması",
+      "Öğrencinin rızasıyla sınıf öğretmeniyle iş birliği yapması"
+     ],
+     "a": 0,
+     "e": "Danışmanın danışanıyla mesleki ilişkinin yanında ticari bir ilişki (ücretli özel ders) kurması nesnelliğini bozar, çıkar çatışması ve sömürü riski yaratır; bu tipik bir ikili ilişki sorunudur. Rızaya dayalı iş birliği, sevk, kayıtların güvenliği ve kimlik gizlenerek alınan süpervizyon etik açıdan uygun davranışlardır.",
+     "l": 2
+    },
+    {
+     "q": "Psikolojik danışmada gizliliğin sınırlarıyla ilgili\nI. Danışanın kendisine ya da başkalarına ciddi zarar verme riski\nII. Çocuk istismarı ya da ihmali şüphesi\nIII. Danışanın danışmana sınav notunu söylememiş olması\nIV. Mahkeme kararı gibi yasal zorunluluklar\ndurumlarından hangileri gizliliğin sınırlandırılmasını gerektirebilir?",
+     "o": [
+      "I ve II",
+      "II ve III",
+      "I, II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Yaşamsal tehlike (I), istismar ya da ihmal şüphesi (II) ve yasal zorunluluklar (IV) gizliliğin sınırlarıdır ve bu sınırlar sürecin başında danışana açıklanır. Danışanın bir bilgiyi paylaşmaması (III) gizliliği sınırlayan bir durum değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir okul psikolojik danışmanı, alanda eğitimini almadığı ve süpervizyon desteği bulunmayan bir travma terapisi tekniğini, internette izlediği bir videoya dayanarak öğrencilere uygulamaya başlamıştır. Danışmanın bu davranışı öncelikle hangi etik standardı ihlal eder?",
+     "o": [
+      "Kültürel duyarlılık",
+      "Bilgilendirilmiş onam",
+      "Adalet",
+      "Kayıt tutma",
+      "Mesleki yeterlik"
+     ],
+     "a": 4,
+     "e": "Psikolojik danışman yalnızca eğitimini aldığı, süpervizyon altında deneyim kazandığı alanlarda hizmet verir; yeterliği olmayan bir tekniği uygulamak mesleki yeterlik standardının ihlalidir ve zarar verme riski taşır. Diğer standartlar bu vakanın temel sorunu değildir.",
+     "l": 1
+    },
+    {
+     "q": "Gelişimsel (kapsamlı) okul rehberlik modelinin temel özelliklerinden biri değildir?",
+     "o": [
+      "Okulun eğitim programının ayrılmaz bir parçası olması",
+      "Öğretmen, veli ve yöneticilerle iş birliği içinde yürütülmesi",
+      "Hizmetlerin yalnızca sorunu olan öğrencilere yönelik olması",
+      "Önleyici ve gelişimsel bir yaklaşımı benimsemesi",
+      "Tüm öğrencilere yönelik olması"
+     ],
+     "a": 2,
+     "e": "Gelişimsel model; yalnızca sorunlu öğrencilere tepkisel hizmet veren geleneksel (krize odaklı) yaklaşımın aksine tüm öğrencilere yönelik, önleyici, programlı ve iş birliğine dayalıdır. Sorunu olan öğrencilere yönelik hizmetler (duyarlı hizmetler) modelin yalnızca bir bileşenidir.",
+     "l": 1
+    },
+    {
+     "q": "Gelişimsel okul rehberlik modelinde, ani bir kayıp yaşayan öğrenciyle yapılan bireysel görüşme ve akran zorbalığına maruz kalan öğrencilere yönelik küçük grup çalışması hangi hizmet bileşenine aittir?",
+     "o": [
+      "Duyarlı (müdahale) hizmetler",
+      "Sınıf rehberlik programı",
+      "Mesleki gelişim",
+      "Sistem desteği",
+      "Bireysel planlama"
+     ],
+     "a": 0,
+     "e": "Duyarlı hizmetler, öğrencilerin acil ya da özel ihtiyaçlarına yanıt veren bireysel ve grupla danışma, krize müdahale, müşavirlik ve sevk gibi hizmetlerdir. Sınıf rehberlik programı tüm öğrencilere yönelik planlı etkinlikleri, bireysel planlama öğrencinin eğitsel ve mesleki planlarını, sistem desteği ise programın yürütülmesini destekleyen yönetim ve mesleki gelişim etkinliklerini kapsar.",
+     "l": 2
+    },
+    {
+     "q": "Bir ortaokulda tüm 6. sınıf öğrencilerine yönelik 'arkadaşlık becerileri ve akran zorbalığını önleme' konulu sınıf rehberlik etkinlikleri düzenlenmesi hangi önleme düzeyine örnektir?",
+     "o": [
+      "Birincil önleme",
+      "Krize müdahale",
+      "İkincil önleme",
+      "Rehabilitasyon",
+      "Üçüncül önleme"
+     ],
+     "a": 0,
+     "e": "Birincil önleme, sorun ortaya çıkmadan önce tüm gruba yönelik yapılan, risk etkenlerini azaltıp koruyucu etkenleri güçlendiren çalışmalardır. İkincil önleme risk grubunun erken belirlenip desteklenmesi, üçüncül önleme ise ortaya çıkmış bir sorunun etkilerinin azaltılması ve yinelenmesinin önlenmesidir.",
+     "l": 1
+    },
+    {
+     "q": "Okul psikolojik danışmanı, devamsızlığı artmaya ve notları düşmeye başlayan öğrencileri belirleyerek onlarla küçük grup çalışmaları başlatmıştır. Bu uygulama hangi önleme düzeyine en uygun örnektir?",
+     "o": [
+      "İkincil önleme",
+      "Bireysel planlama",
+      "Sistem desteği",
+      "Üçüncül önleme",
+      "Birincil önleme"
+     ],
+     "a": 0,
+     "e": "Risk belirtileri göstermeye başlayan öğrencilerin erken dönemde belirlenip desteklenmesi ikincil önlemedir; amaç sorunun ağırlaşmasını önlemektir. Tüm öğrencilere yönelik çalışma birincil, okulu bırakmış ya da ciddi sorun yaşayan öğrencinin yeniden uyumuna yönelik çalışma üçüncül önlemedir.",
+     "l": 2
+    },
+    {
+     "q": "Okul psikolojik danışmanının, öğrencinin davranış sorunlarıyla nasıl baş edeceği konusunda sınıf öğretmenine danışmanlık yapması ve öğretmenin öğrenciyle çalışmasını desteklemesi hangi hizmet türüdür?",
+     "o": [
+      "Bireysel psikolojik danışma",
+      "Oryantasyon",
+      "Sevk",
+      "Bireyi tanıma",
+      "Müşavirlik (konsültasyon)"
+     ],
+     "a": 4,
+     "e": "Müşavirlik, danışmanın öğretmen, veli ya da yönetici gibi üçüncü kişilerle çalışarak onların öğrenciye daha etkili yardım etmesini sağlamasıdır; hizmet dolaylıdır. Bireysel danışma doğrudan öğrenciyle yapılır; sevk başka bir uzmana yönlendirmedir; oryantasyon yeni ortama uyum hizmetidir.",
+     "l": 1
+    },
+    {
+     "q": "Bilgilendirilmiş onamla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Danışanın süreçten istediği zaman ayrılabileceği belirtilir.",
+      "Gizlilik ve sınırları onam sürecinde paylaşılır.",
+      "Danışana sürecin amacı, işleyişi ve olası riskleri açıklanır.",
+      "Küçüklerle çalışırken yasal düzenlemelere göre veli onamı da gerekebilir.",
+      "Onam yalnızca ilk oturumda alınır ve süreçte yeniden ele alınmaz."
+     ],
+     "a": 4,
+     "e": "Bilgilendirilmiş onam sürekli bir süreçtir; süreçte yeni bir yönteme geçildiğinde, kayıt alınacağında ya da koşullar değiştiğinde yeniden ele alınır. Amaç, işleyiş, riskler, gizlilik ve sınırları, ayrılma hakkı ve küçüklerde veli onamı bu sürecin öğeleridir.",
+     "l": 2
+    },
+    {
+     "q": "Kitchener'ın etik ilkelerinden 'sadakat' (güvenilirlik) ilkesine en uygun danışman davranışı hangisidir?",
+     "o": [
+      "Danışanın kararlarına saygı göstermek",
+      "Danışana verdiği randevu ve sözlere bağlı kalmak, güven ilişkisini zedeleyecek davranışlardan kaçınmak",
+      "Danışanın iyiliğine katkı sağlayacak müdahaleleri seçmek",
+      "Danışana zarar verebilecek tekniklerden kaçınmak",
+      "Hizmeti tüm öğrencilere ayrım gözetmeksizin sunmak"
+     ],
+     "a": 1,
+     "e": "Sadakat ilkesi danışmanın verdiği sözleri tutması, sorumluluklarını yerine getirmesi ve danışanın güvenini korumasıdır. Ayrım gözetmeme adalet, kararlara saygı özerklik, zarardan kaçınma zarar vermeme, iyiliğe katkı ise yarar sağlama ilkeleriyle ilgilidir.",
+     "l": 3
+    },
+    {
+     "q": "15 yaşındaki bir öğrenci, danışmanla görüşmelerinde ailesinin bilmesini istemediği bir arkadaşlık sorununu paylaşmıştır. Velisi danışmana gelerek 'Çocuğum size neler anlattı, her şeyi bilmek istiyorum' demektedir. Danışmanın en uygun tutumu hangisidir?",
+     "o": [
+      "Velinin kaygısını anlayıp genel bilgi vermek, ayrıntıları öğrencinin rızası olmadan paylaşmamak ve gerekirse öğrenciyle veliyi birlikte görüşmeye teşvik etmek",
+      "Veli yasal temsilci olduğu için tüm ayrıntıları anlatmak",
+      "Veliyi görüşmeye kabul etmemek ve okuldan uzaklaştırmak",
+      "Öğrenciyi çağırıp velisinin her şeyi öğrendiğini söylemek",
+      "Görüşme notlarını veliye teslim etmek"
+     ],
+     "a": 0,
+     "e": "Küçüklerle çalışırken danışman öğrencinin gizlilik hakkı ile velinin yasal haklarını dengeler. Yaşamsal tehlike ya da istismar gibi bir durum yoksa ayrıntılar öğrencinin rızası olmadan paylaşılmaz; veliye sürecin genel gidişatı hakkında bilgi verilebilir ve aile içi iletişimi güçlendirmek için ortak görüşme önerilebilir. Her şeyi anlatmak güveni zedeler; veliyi dışlamak ise iş birliğini bozar.",
+     "l": 3
+    },
+    {
+     "q": "DSM-5 ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Okul psikolojik danışmanlarının öğrencilere tanı koyması için hazırlanmıştır.",
+      "Dünya Sağlık Örgütü tarafından yayımlanan bir sınıflamadır.",
+      "Obsesif-kompulsif bozukluk kaygı bozuklukları grubunda yer alır.",
+      "Önceki baskılardaki çok eksenli tanı sistemi kaldırılmıştır.",
+      "Otizm spektrum bozukluğu kişilik bozuklukları grubundadır."
+     ],
+     "a": 3,
+     "e": "DSM-5, DSM-IV'teki beş eksenli tanı sistemini kaldırmıştır. DSM, Amerikan Psikiyatri Birliği'nin yayınıdır (Dünya Sağlık Örgütü'nün sınıflaması ICD'dir). Tanı koyma yetkisi ruh sağlığı alanındaki ilgili uzmanlara aittir; okul danışmanı tanı koymaz. Otizm nörogelişimsel bozukluklar, OKB ise DSM-5'te ayrı bir 'obsesif-kompulsif ve ilişkili bozukluklar' grubundadır.",
+     "l": 3
+    },
+    {
+     "q": "Krize müdahalenin özellikleriyle ilgili\nI. Kısa süreli ve zamanla sınırlıdır.\nII. Danışman gerektiğinde daha etkin ve yönlendirici bir rol üstlenir.\nIII. Öncelik, kişilik yapısında köklü değişiklik sağlamaktır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Krize müdahale kısa süreli, şimdiye ve güvenliğe odaklı bir yaklaşımdır (I); bireyin baş etme kapasitesi geçici olarak azaldığı için danışman gerektiğinde daha etkin ve yönlendirici olabilir (II). Amaç kişilik yapısını değiştirmek değil, bireyin kriz öncesi işlevsellik düzeyine dönmesine yardım etmektir (III yanlış).",
+     "l": 3
+    },
+    {
+     "q": "Bir okulda psikolojik danışma servisinin hizmetlerini değerlendirmek amacıyla öğrenci kazanımlarına ilişkin veri toplanması ve sonuçların okul yönetimi ve paydaşlarla paylaşılması, kapsamlı okul rehberlik programlarında hangi işlevle ilgilidir?",
+     "o": [
+      "Duyarlı hizmetler",
+      "Hesap verebilirlik",
+      "Sevk",
+      "Bireyi tanıma",
+      "Oryantasyon"
+     ],
+     "a": 1,
+     "e": "Kapsamlı okul rehberlik programlarında (ASCA ulusal modelinde de vurgulandığı gibi) hesap verebilirlik, programın öğrenci kazanımlarına etkisinin verilerle gösterilmesi, değerlendirilmesi ve paydaşlarla paylaşılmasıdır. Duyarlı hizmetler öğrenci ihtiyaçlarına doğrudan müdahale, oryantasyon uyum, sevk ise uzmana yönlendirmedir.",
+     "l": 3
+    },
+    {
+     "q": "Yeme bozukluklarıyla ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "o": [
+      "Bulimiya nervoza – yalnızca aşırı yeme atakları, hiçbir telafi davranışı yok",
+      "Anoreksiya nervoza – düşük beden ağırlığına karşın kilo almaktan yoğun korku ve beden algısında bozulma",
+      "Bulimiya nervoza – yalnızca erkek çocuklarda görülme",
+      "Anoreksiya nervoza – beden ağırlığına ilişkin hiçbir kaygı taşımama",
+      "Tıkınırcasına yeme bozukluğu – sürekli kusma ve aşırı egzersizle kilo kontrolü"
+     ],
+     "a": 1,
+     "e": "Anoreksiya nervoza; enerji alımının kısıtlanması sonucu düşük beden ağırlığı, kilo almaktan yoğun korku ve beden algısında bozulma ile tanımlanır. Bulimiyada tekrarlayan tıkınma atakları ile kusma, laksatif kullanımı, aşırı egzersiz gibi telafi davranışları birlikte görülür. Tıkınırcasına yeme bozukluğunda ise düzenli telafi davranışı yoktur. Yeme bozuklukları her iki cinsiyette de görülebilir.",
+     "l": 2
+    },
+    {
+     "q": "Babası işini kaybettikten sonra ailesi ekonomik sıkıntıya giren bir öğrencide, bu olaydan sonraki haftalarda başlayan, olayın beklenen etkisinden daha yoğun üzüntü, ders çalışamama ve arkadaşlarından uzaklaşma görülmektedir; belirtiler başka bir ruhsal bozukluğun ölçütlerini karşılamamaktadır. Bu tablo en çok hangi tanıyla uyumludur?",
+     "o": [
+      "Bipolar bozukluk",
+      "Uyum bozukluğu",
+      "Travma sonrası stres bozukluğu",
+      "Yaygın kaygı bozukluğu",
+      "Davranım bozukluğu"
+     ],
+     "a": 1,
+     "e": "Uyum bozukluğu, tanımlanabilir bir stres etkeninden sonraki kısa süre içinde başlayan, stres etkeninin beklenen etkisinden daha yoğun ya da işlevselliği bozan duygusal ve davranışsal belirtilerle tanımlanır ve başka bir bozukluğun ölçütlerini karşılamaz. TSSB yaşamı tehdit eden travmatik bir olay ve özgül belirtiler gerektirir; bipolar bozuklukta mani/hipomani dönemleri, davranım bozukluğunda kural ihlali, yaygın kaygıda birçok konuya yayılmış kaygı öne çıkar.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}
