@@ -1,0 +1,2853 @@
+{
+ "id": "ileri_matematik",
+ "name": "İleri Matematik (Alan Bilgisi)",
+ "color": "0xFF155E75",
+ "topics": [
+  {
+   "id": "imat_analiz",
+   "title": "Analiz",
+   "minutes": 9,
+   "summary": [
+    [
+     "Limit ve süreklilik",
+     "lim(x→a) f(x) = L, x a'ya yaklaştıkça f(x)'in L'ye keyfî yakın olması demektir (ε-δ tanımı). f'nin a'da sürekli olması için f(a) tanımlı, limit var ve limit f(a)'ya eşit olmalıdır. Parçalı fonksiyonlarda süreklilik, sağdan-soldan limitlerin ve fonksiyon değerinin eşitlenmesiyle sınanır. Kapalı aralıkta sürekli fonksiyon maksimum ve minimumunu alır; ara değer teoremi kök varlığını garanti eder."
+    ],
+    [
+     "Belirsizlikler ve özel limitler",
+     "lim(x→0) sin x / x = 1, lim(x→∞) (1 + a/x)^x = eᵃ, lim(x→0) (eˣ − 1)/x = 1 temel limitlerdir. 0/0 ve ∞/∞ belirsizliklerinde L'Hôpital kuralı uygulanır; 0·∞, ∞ − ∞, 1^∞, 0⁰, ∞⁰ biçimleri önce bu iki biçimden birine dönüştürülür (genellikle logaritma alarak)."
+    ],
+    [
+     "Türev ve kuralları",
+     "f'(a) = lim(h→0) [f(a + h) − f(a)]/h. Türevlenebilen fonksiyon süreklidir; tersi doğru değildir (|x| fonksiyonu 0'da). Çarpım, bölüm ve zincir kuralı; kapalı türev (dy/dx = −Fₓ/F_y) ve ters fonksiyonun türevi (f⁻¹)'(b) = 1/f'(a) sınavın temel araçlarıdır."
+    ],
+    [
+     "Türevin uygulamaları",
+     "Teğet doğrusu y − f(a) = f'(a)(x − a). f' > 0 artan, f' < 0 azalan; f'nin işaret değiştirdiği kritik noktalar yerel ekstremumdur. f'' > 0 konveks (yukarı bükey), f'' < 0 konkav; f''nin işaret değiştirdiği nokta büküm noktasıdır. Rolle ve ortalama değer teoremi f'(c) = [f(b) − f(a)]/(b − a) koşulunu sağlayan c'nin varlığını söyler."
+    ],
+    [
+     "İntegral ve teknikleri",
+     "Belirsiz integral ters türevdir. Değişken değiştirme, kısmi integrasyon (∫u dv = uv − ∫v du) ve basit kesirlere ayırma temel tekniklerdir. Analizin temel teoremi: F(x) = ∫ₐ^{g(x)} f(t) dt ise F'(x) = f(g(x))·g'(x); ∫ₐᵇ f(x) dx = F(b) − F(a)."
+    ],
+    [
+     "İntegralin uygulamaları",
+     "İki eğri arası alan ∫ₐᵇ |f − g| dx; x ekseni etrafında dönel cisim hacmi V = π∫ₐᵇ f(x)² dx (disk), y ekseni etrafında kabuk yöntemi V = 2π∫ x·f(x) dx; yay uzunluğu L = ∫ₐᵇ √(1 + f'(x)²) dx. Riemann toplamının limiti belirli integrale eşittir."
+    ],
+    [
+     "Has olmayan integraller",
+     "Sınırı sonsuz ya da integrandı sınırsız olan integraller limit olarak tanımlanır. ∫₁^∞ dx/xᵖ yalnız p > 1 için, ∫₀¹ dx/xᵖ yalnız p < 1 için yakınsar. Karşılaştırma testi ile pozitif integrandlarda yakınsaklık belirlenir."
+    ],
+    [
+     "Diziler ve seriler",
+     "Geometrik seri Σ arⁿ, |r| < 1 iken a/(1 − r)'ye yakınsar. p-serisi Σ 1/nᵖ yalnız p > 1 için yakınsar; harmonik seri ıraksar. Terim testi (aₙ → 0 değilse ıraksak), oran, kök, integral, karşılaştırma ve alterne seri (Leibniz) testleri kullanılır. Kuvvet serisinin yakınsaklık yarıçapı R = lim |aₙ/aₙ₊₁|; uç noktalar ayrıca incelenir."
+    ],
+    [
+     "Çok değişkenli fonksiyonlar",
+     "Kısmi türevlerde diğer değişkenler sabit tutulur; sürekli ikinci türevlerde f_xy = f_yx (Clairaut). Gradyan ∇f = (fₓ, f_y); birim u yönünde yönlü türev D_u f = ∇f · u. Kritik noktada D = fₓₓ·f_yy − (fₓ_y)² > 0 ve fₓₓ > 0 ise yerel minimum, fₓₓ < 0 ise yerel maksimum; D < 0 ise eyer noktasıdır. Çift katlı integralde sınırlar bölge çizilerek ve gerekirse sıra değiştirilerek yazılır."
+    ]
+   ],
+   "mustKnow": [
+    "lim(x→0) sin(ax)/(bx) = a/b; lim(x→∞) (1 + a/x)^(bx) = e^(ab).",
+    "Türevlenebilirlik süreklilik gerektirir; süreklilik türevlenebilirliği gerektirmez (|x − 2|, x = 2).",
+    "L'Hôpital yalnız 0/0 ve ∞/∞ biçimlerinde doğrudan uygulanır.",
+    "Ortalama değer teoremi: f, [a, b]'de sürekli ve (a, b)'de türevli ise f'(c) = [f(b) − f(a)]/(b − a) olan bir c vardır.",
+    "Kısmi integrasyon: ∫u dv = uv − ∫v du; ∫x·eˣ dx = (x − 1)eˣ + C.",
+    "d/dx ∫ₐ^{g(x)} f(t) dt = f(g(x))·g'(x).",
+    "Disk yöntemi V = π∫ y² dx; yay uzunluğu L = ∫ √(1 + (y')²) dx.",
+    "Σ 1/nᵖ ve ∫₁^∞ dx/xᵖ yalnız p > 1 iken yakınsar; harmonik seri ıraksar.",
+    "Σ xⁿ/(n·Rⁿ) serisinin yakınsaklık aralığı [−R, R)'dir: sol uç alterne harmonik, sağ uç harmonik seri.",
+    "İkinci türev testi (iki değişken): D = fₓₓf_yy − fₓ_y²; D < 0 ise eyer noktası."
+   ],
+   "haps": [
+    {
+     "f": "lim(x→∞) (1 + 2/x)^(3x) = ?",
+     "b": "e⁶ (genel kural: (1 + a/x)^(bx) → e^(ab))",
+     "hot": true
+    },
+    {
+     "f": "f(x) = |x| x = 0'da türevli midir?",
+     "b": "Hayır. Sürekli ama sağdan türev 1, soldan türev −1; köşe noktası."
+    },
+    {
+     "f": "∫₁^∞ dx/xᵖ ne zaman yakınsar?",
+     "b": "p > 1 iken; değeri 1/(p − 1)."
+    },
+    {
+     "f": "F(x) = ∫₀^{x²} g(t) dt ise F'(x) = ?",
+     "b": "g(x²)·2x (temel teorem + zincir kuralı)",
+     "hot": true
+    },
+    {
+     "f": "Σ 1/(n(n + 1)) (n = 1'den ∞'a) = ?",
+     "b": "1 (teleskopik: 1/n − 1/(n + 1))"
+    },
+    {
+     "f": "D = fₓₓf_yy − fₓ_y² < 0 ise kritik nokta nedir?",
+     "b": "Eyer (semer) noktası; ekstremum değildir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "lim(x→0) sin(5x) / (3x) limitinin değeri kaçtır?",
+     "o": [
+      "3/5",
+      "1",
+      "5",
+      "5/3",
+      "0"
+     ],
+     "a": 3,
+     "e": "sin(5x)/(3x) = (5/3)·[sin(5x)/(5x)] ve lim(u→0) sin u / u = 1 olduğundan limit 5/3'tür. 3/5 oranı ters kurmaktan, 1 ise katsayıları göz ardı etmekten doğan çeldiricidir.",
+     "l": 1
+    },
+    {
+     "q": "lim(x→∞) (1 + 2/x)^(3x) limitinin değeri aşağıdakilerden hangisidir?",
+     "o": [
+      "e²",
+      "e³",
+      "e^(2/3)",
+      "1",
+      "e⁶"
+     ],
+     "a": 4,
+     "e": "1^∞ belirsizliğidir. (1 + a/x)^(bx) → e^(ab) kuralıyla a = 2, b = 3 için sonuç e⁶ olur. Logaritma alınarak da gösterilebilir: 3x·ln(1 + 2/x) → 3x·(2/x) = 6. Sonucu 1 sanmak 1^∞'un belirsiz olduğunu unutmaktır.",
+     "l": 2
+    },
+    {
+     "q": "f(x) = ax + 1 (x < 2) ve f(x) = x² − a (x ≥ 2) biçiminde tanımlı f fonksiyonu her x için sürekli olduğuna göre a kaçtır?",
+     "o": [
+      "2",
+      "1",
+      "3",
+      "−1",
+      "1/3"
+     ],
+     "a": 1,
+     "e": "Süreklilik için x = 2'de soldan limit, sağdan limit ve f(2) eşit olmalıdır: 2a + 1 = 4 − a ⇒ 3a = 3 ⇒ a = 1. Kontrol: soldan 3, sağdan 4 − 1 = 3.",
+     "l": 1
+    },
+    {
+     "q": "f(x) = x²·eˣ fonksiyonu için f'(1) kaçtır?",
+     "o": [
+      "3e",
+      "2e",
+      "e",
+      "4e",
+      "e²"
+     ],
+     "a": 0,
+     "e": "Çarpım kuralı: f'(x) = 2x·eˣ + x²·eˣ = (x² + 2x)eˣ. x = 1 için f'(1) = 3e olur. 2e yalnız ilk terimi, e yalnız ikinci terimi almaktan kaynaklanır.",
+     "l": 1
+    },
+    {
+     "q": "y = ln x eğrisine x = e apsisli noktasında çizilen teğet doğrusunun denklemi aşağıdakilerden hangisidir?",
+     "o": [
+      "y = x/e + 1",
+      "y = x − e + 1",
+      "y = x/e",
+      "y = ex − e² + 1",
+      "y = 2x/e − 1"
+     ],
+     "a": 2,
+     "e": "Teğet noktası (e, 1), eğim y' = 1/x ⇒ 1/e. y − 1 = (1/e)(x − e) ⇒ y = x/e − 1 + 1 = x/e. İlginç biçimde teğet orijinden geçer. y = ex − e² + 1 eğimi yanlış (e) almaktan doğar.",
+     "l": 2
+    },
+    {
+     "q": "x² + xy + y² = 7 eğrisinin (1, 2) noktasındaki dy/dx değeri kaçtır?",
+     "o": [
+      "−5/4",
+      "4/5",
+      "−1/2",
+      "−2",
+      "−4/5"
+     ],
+     "a": 4,
+     "e": "Kapalı türev: 2x + y + x·y' + 2y·y' = 0 ⇒ y' = −(2x + y)/(x + 2y). (1, 2) için y' = −(2 + 2)/(1 + 4) = −4/5. −5/4 değeri pay ile paydayı ters yazmaktan gelir.",
+     "l": 2
+    },
+    {
+     "q": "lim(x→0) (eˣ − 1 − x) / x² limitinin değeri kaçtır?",
+     "o": [
+      "1",
+      "0",
+      "2",
+      "1/2",
+      "Limit yoktur"
+     ],
+     "a": 3,
+     "e": "0/0 belirsizliği. L'Hôpital: (eˣ − 1)/(2x) yine 0/0; bir kez daha: eˣ/2 → 1/2. Maclaurin ile de eˣ − 1 − x = x²/2 + x³/6 + … olduğundan sonuç 1/2'dir.",
+     "l": 2
+    },
+    {
+     "q": "f(x) = x³ fonksiyonu [0, 3] aralığında ortalama değer teoremini sağlayan c değeri kaçtır?",
+     "o": [
+      "3/2",
+      "√2",
+      "√3",
+      "1",
+      "3"
+     ],
+     "a": 2,
+     "e": "[f(3) − f(0)]/(3 − 0) = 27/3 = 9. f'(c) = 3c² = 9 ⇒ c² = 3 ⇒ c = √3 (aralığın içinde olan değer). −√3 aralık dışında kaldığından alınmaz; 3/2 aralığın orta noktasıdır, teoremle ilgisi yoktur.",
+     "l": 2
+    },
+    {
+     "q": "f(x) = x³ − 3x² − 9x + 5 fonksiyonunun yerel maksimum değeri kaçtır?",
+     "o": [
+      "10",
+      "−22",
+      "5",
+      "−1",
+      "3"
+     ],
+     "a": 0,
+     "e": "f'(x) = 3x² − 6x − 9 = 3(x − 3)(x + 1); kritik noktalar x = −1 ve x = 3. f''(x) = 6x − 6; f''(−1) = −12 < 0 olduğundan x = −1 yerel maksimum. f(−1) = −1 − 3 + 9 + 5 = 10. −22 ise x = 3'teki yerel minimum değeridir; −1 ve 3 apsis olup değer değildir.",
+     "l": 2
+    },
+    {
+     "q": "f(x) = x⁴ − 6x² fonksiyonu için verilen ifadelerden hangileri doğrudur?\nI. f, (−1, 1) aralığında konkavdır (aşağı bükey).\nII. x = 0 noktasında f'nin yerel maksimumu vardır.\nIII. f'nin büküm noktalarının apsisleri ±√3'tür.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "f'(x) = 4x³ − 12x = 4x(x² − 3), f''(x) = 12x² − 12. I: |x| < 1 için f'' < 0, konkav; doğru. II: f'(0) = 0 ve f''(0) = −12 < 0, yerel maksimum; doğru. III: büküm noktaları f'' = 0 ⇒ x = ±1'dir; ±√3 kritik noktalardır (yerel minimumlar). III yanlış; cevap I ve II.",
+     "l": 3
+    },
+    {
+     "q": "∫₀¹ x·eˣ dx integralinin değeri kaçtır?",
+     "o": [
+      "e",
+      "1",
+      "e − 1",
+      "e − 2",
+      "1/2"
+     ],
+     "a": 1,
+     "e": "Kısmi integrasyon: u = x, dv = eˣ dx ⇒ ∫x·eˣ dx = x·eˣ − eˣ = (x − 1)eˣ. Sınırlar: (1 − 1)e − (0 − 1)·1 = 0 + 1 = 1. e − 1 sonucu, −∫eˣ dx terimini unutmaktan doğar.",
+     "l": 1
+    },
+    {
+     "q": "∫ dx / (x² − 1) belirsiz integrali aşağıdakilerden hangisidir?",
+     "o": [
+      "ln|x² − 1| + C",
+      "(1/2)·ln|(x + 1)/(x − 1)| + C",
+      "arctan x + C",
+      "−1/(x² − 1) + C",
+      "(1/2)·ln|(x − 1)/(x + 1)| + C"
+     ],
+     "a": 4,
+     "e": "Basit kesirler: 1/(x² − 1) = (1/2)[1/(x − 1) − 1/(x + 1)]. İntegral (1/2)(ln|x − 1| − ln|x + 1|) + C = (1/2)ln|(x − 1)/(x + 1)| + C. arctan x, 1/(x² + 1)'in integralidir; ln|x² − 1| türevi 2x/(x² − 1) olduğundan yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "y = x² parabolü ile y = 2x doğrusu arasında kalan sınırlı bölgenin alanı kaç birim karedir?",
+     "o": [
+      "8/3",
+      "4/3",
+      "2",
+      "4",
+      "2/3"
+     ],
+     "a": 1,
+     "e": "Kesişim: x² = 2x ⇒ x = 0, x = 2. (0, 2)'de doğru üsttedir: A = ∫₀² (2x − x²) dx = [x² − x³/3]₀² = 4 − 8/3 = 4/3. 8/3 yalnız parabolün altındaki alandır; 4 yalnız doğrunun altındaki alandır.",
+     "l": 1
+    },
+    {
+     "q": "y = √x eğrisi, x = 4 doğrusu ve x ekseni arasında kalan bölgenin x ekseni etrafında 360° döndürülmesiyle oluşan cismin hacmi kaç birim küptür?",
+     "o": [
+      "8π",
+      "16π",
+      "4π",
+      "32π/3",
+      "64π/5"
+     ],
+     "a": 0,
+     "e": "Disk yöntemi: V = π∫₀⁴ (√x)² dx = π∫₀⁴ x dx = π·16/2 = 8π. 16π, 1/2 katsayısını unutmaktır; 64π/5 ise y = x² gibi başka bir eğrinin formülünü uygulamaktan doğar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki has olmayan integrallerden hangisi yakınsaktır?",
+     "o": [
+      "∫₁^∞ dx/√x",
+      "∫₁^∞ dx/x",
+      "∫₀¹ dx/x²",
+      "∫₁^∞ dx/x²",
+      "∫₀^∞ eˣ dx"
+     ],
+     "a": 3,
+     "e": "∫₁^∞ dx/xᵖ yalnız p > 1 için yakınsar; p = 2 için değeri 1'dir. p = 1/2 ve p = 1 ıraksar. ∫₀¹ dx/xᵖ ise yalnız p < 1 için yakınsar; p = 2'de ıraksar. ∫₀^∞ eˣ dx açıkça sonsuza gider.",
+     "l": 2
+    },
+    {
+     "q": "F(x) = ∫₁^{x²} √(1 + t³) dt olduğuna göre F'(1) kaçtır?",
+     "o": [
+      "√2",
+      "0",
+      "2",
+      "4√2",
+      "2√2"
+     ],
+     "a": 4,
+     "e": "Temel teorem ve zincir kuralı: F'(x) = √(1 + (x²)³)·2x = 2x·√(1 + x⁶). F'(1) = 2·√2. Yalnız √2 bulmak üst sınırın türevini (2x) unutmaktır; 0 ise F(1) = 0 ile F'(1)'i karıştırmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Σ (n = 1'den ∞'a) 1/(n(n + 1)) serisinin toplamı kaçtır?",
+     "o": [
+      "1",
+      "1/2",
+      "2",
+      "∞ (ıraksak)",
+      "π²/6"
+     ],
+     "a": 0,
+     "e": "1/(n(n + 1)) = 1/n − 1/(n + 1) teleskopik seridir: kısmi toplam Sₙ = 1 − 1/(n + 1) → 1. π²/6, Σ 1/n² serisinin toplamıdır; seri terimleri 1/n² gibi davrandığından yakınsaktır.",
+     "l": 1
+    },
+    {
+     "q": "Σ (n = 1'den ∞'a) 3·(−1/2)ⁿ serisinin toplamı kaçtır?",
+     "o": [
+      "2",
+      "−3/2",
+      "1",
+      "−1",
+      "6"
+     ],
+     "a": 3,
+     "e": "Geometrik seri: ilk terim a = 3·(−1/2) = −3/2, oran r = −1/2, |r| < 1. Toplam a/(1 − r) = (−3/2)/(3/2) = −1. 2 sonucu n = 0'dan başlatmaktan (3/(1 + 1/2) = 2) doğar.",
+     "l": 2
+    },
+    {
+     "q": "Σ (n = 1'den ∞'a) xⁿ / (n·3ⁿ) kuvvet serisinin yakınsaklık aralığı aşağıdakilerden hangisidir?",
+     "o": [
+      "(−3, 3)",
+      "[−3, 3]",
+      "[−3, 3)",
+      "(−3, 3]",
+      "(−1/3, 1/3)"
+     ],
+     "a": 2,
+     "e": "Oran testi: |aₙ₊₁/aₙ| → |x|/3 < 1 ⇒ R = 3. Uçlar: x = 3'te Σ 1/n harmonik seri, ıraksak. x = −3'te Σ (−1)ⁿ/n alterne harmonik seri, Leibniz ölçütüyle yakınsak. Aralık [−3, 3). (−1/3, 1/3) yarıçapı ters almaktır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki serilerden hangisi ıraksaktır?",
+     "o": [
+      "Σ 1/n²",
+      "Σ 1/n",
+      "Σ (−1)ⁿ/n",
+      "Σ 1/2ⁿ",
+      "Σ n/3ⁿ"
+     ],
+     "a": 1,
+     "e": "Harmonik seri Σ 1/n, terimleri sıfıra gitse de ıraksar (integral testi: ∫₁^∞ dx/x = ∞). Σ 1/n² p-serisidir (p = 2 > 1); Σ (−1)ⁿ/n Leibniz ölçütüyle; Σ 1/2ⁿ geometrik; Σ n/3ⁿ oran testiyle (oran → 1/3) yakınsaktır.",
+     "l": 1
+    },
+    {
+     "q": "f(x) = x·sin x fonksiyonunun Maclaurin serisinde x⁴'lü terimin katsayısı kaçtır?",
+     "o": [
+      "1/6",
+      "1/24",
+      "−1/24",
+      "1/120",
+      "−1/6"
+     ],
+     "a": 4,
+     "e": "sin x = x − x³/6 + x⁵/120 − … ⇒ x·sin x = x² − x⁴/6 + x⁶/120 − … x⁴'ün katsayısı −1/6'dır. ±1/24 değerleri cos x serisinin x⁴ katsayısıyla karıştırmaktan gelir.",
+     "l": 2
+    },
+    {
+     "q": "f(x, y) = x²y + e^(xy) fonksiyonu için ∂²f/∂y∂x değerinin (1, 0) noktasındaki değeri kaçtır?",
+     "o": [
+      "2",
+      "3",
+      "1",
+      "0",
+      "e"
+     ],
+     "a": 1,
+     "e": "fₓ = 2xy + y·e^(xy). Bunu y'ye göre türetince fₓ_y = 2x + e^(xy) + xy·e^(xy). (1, 0) için 2 + 1 + 0 = 3. Clairaut teoremi gereği türev sırası sonucu değiştirmez.",
+     "l": 2
+    },
+    {
+     "q": "f(x, y) = x² + 3xy fonksiyonunun (1, 2) noktasında u = (3, 4) vektörü yönündeki yönlü türevi kaçtır?",
+     "o": [
+      "36",
+      "8",
+      "11",
+      "36/5",
+      "24/5"
+     ],
+     "a": 3,
+     "e": "∇f = (2x + 3y, 3x) ⇒ (1, 2)'de ∇f = (8, 3). u birim değildir: |u| = 5, birim vektör (3/5, 4/5). D_u f = 8·3/5 + 3·4/5 = 36/5. 36 bulmak vektörü birimlemeyi unutmaktır; 11 bileşenleri toplamaktır.",
+     "l": 3
+    },
+    {
+     "q": "f(x, y) = x³ − 3x + y² fonksiyonunun kritik noktaları için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "(1, 0) yerel minimum, (−1, 0) eyer noktasıdır.",
+      "(1, 0) yerel maksimum, (−1, 0) yerel minimumdur.",
+      "Her iki nokta da yerel minimumdur.",
+      "(1, 0) eyer noktası, (−1, 0) yerel maksimumdur.",
+      "Fonksiyonun kritik noktası yoktur."
+     ],
+     "a": 0,
+     "e": "fₓ = 3x² − 3 = 0, f_y = 2y = 0 ⇒ (±1, 0). fₓₓ = 6x, f_yy = 2, fₓ_y = 0. (1, 0): D = 6·2 − 0 = 12 > 0, fₓₓ = 6 > 0 ⇒ yerel minimum. (−1, 0): D = −12 < 0 ⇒ eyer noktası. Tek değişkendeki x³ − 3x'in x = −1'deki yerel maksimumu, y² terimi nedeniyle eyer noktasına dönüşür.",
+     "l": 3
+    },
+    {
+     "q": "lim((x, y)→(0, 0)) xy / (x² + y²) limiti için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Limit 0'dır; çünkü x = 0 ve y = 0 eksenleri boyunca limit 0'dır.",
+      "Limit 1/2'dir; çünkü y = x boyunca limit 1/2'dir.",
+      "Limit yoktur; çünkü y = mx doğruları boyunca limit m/(1 + m²) olup m'ye bağlıdır.",
+      "Limit 1'dir; çünkü pay ve payda aynı derecelidir.",
+      "Limit sonsuzdur; çünkü payda sıfıra gider."
+     ],
+     "a": 2,
+     "e": "y = mx yolunda xy/(x² + y²) = m/(1 + m²) olur: m = 0 için 0, m = 1 için 1/2. Farklı yollarda farklı değerler elde edildiğinden iki değişkenli limit yoktur. Eksenler boyunca 0 bulmak limitin varlığını kanıtlamaz; tüm yollarda aynı değer gerekir.",
+     "l": 3
+    },
+    {
+     "q": "f(x) = |x − 2| fonksiyonu için x = 2 noktasında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Süreklidir ancak türevlenebilir değildir.",
+      "Türevlenebilir ancak sürekli değildir.",
+      "Hem sürekli hem türevlenebilirdir.",
+      "Ne sürekli ne türevlenebilirdir.",
+      "Limiti yoktur."
+     ],
+     "a": 0,
+     "e": "lim(x→2) |x − 2| = 0 = f(2), dolayısıyla süreklidir. Sağdan türev +1, soldan türev −1; eşit olmadıklarından türev yoktur (köşe noktası). 'Türevli ama süreksiz' seçeneği imkânsızdır; çünkü türevlenebilirlik sürekliliği gerektirir.",
+     "l": 1
+    },
+    {
+     "q": "lim(n→∞) (√(n² + 4n) − n) limitinin değeri kaçtır?",
+     "o": [
+      "4",
+      "2",
+      "0",
+      "1",
+      "∞"
+     ],
+     "a": 1,
+     "e": "∞ − ∞ belirsizliği eşlenikle çarpılarak çözülür: (n² + 4n − n²)/(√(n² + 4n) + n) = 4n/(√(n² + 4n) + n). Pay ve paydayı n'ye bölünce 4/(√(1 + 4/n) + 1) → 4/2 = 2. 4 sonucu paydadaki ikinci n'yi unutmaktan doğar.",
+     "l": 2
+    },
+    {
+     "q": "lim(n→∞) (1/n)·Σ (k = 1'den n'ye) (k/n)² limitinin değeri kaçtır?",
+     "o": [
+      "1/2",
+      "1",
+      "1/3",
+      "2/3",
+      "0"
+     ],
+     "a": 2,
+     "e": "Bu ifade f(x) = x² fonksiyonunun [0, 1] aralığındaki sağ uç Riemann toplamıdır (Δx = 1/n, xₖ = k/n). Limit ∫₀¹ x² dx = 1/3'tür. Doğrudan hesapla da Σk² = n(n + 1)(2n + 1)/6 ⇒ (n + 1)(2n + 1)/(6n²) → 2/6 = 1/3.",
+     "l": 3
+    },
+    {
+     "q": "∫₀¹ ∫_y^1 e^(x²) dx dy çift katlı integralinin değeri kaçtır?",
+     "o": [
+      "e − 1",
+      "e/2",
+      "1/2",
+      "(e − 1)/2",
+      "2(e − 1)"
+     ],
+     "a": 3,
+     "e": "e^(x²)'nin temel ters türevi olmadığından integrasyon sırası değiştirilir. Bölge 0 ≤ y ≤ x ≤ 1'dir; x'e göre dış, y'ye göre iç yazılırsa ∫₀¹ ∫₀^x e^(x²) dy dx = ∫₀¹ x·e^(x²) dx = [e^(x²)/2]₀¹ = (e − 1)/2.",
+     "l": 3
+    },
+    {
+     "q": "y = (2/3)·x^(3/2) eğrisinin x = 0 ile x = 3 arasındaki yayının uzunluğu kaç birimdir?",
+     "o": [
+      "7/3",
+      "2√3",
+      "16/3",
+      "8/3",
+      "14/3"
+     ],
+     "a": 4,
+     "e": "y' = x^(1/2) ⇒ 1 + (y')² = 1 + x. L = ∫₀³ √(1 + x) dx = (2/3)(1 + x)^(3/2) |₀³ = (2/3)(8 − 1) = 14/3. 16/3, alt sınırdaki 1'i çıkarmamaktan doğar.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "imat_lineer_cebir",
+   "title": "Lineer Cebir",
+   "minutes": 9,
+   "summary": [
+    [
+     "Matris işlemleri",
+     "Matris çarpımı birleşmeli ve dağılmalıdır ama değişmeli değildir (AB ≠ BA olabilir). (AB)ᵀ = BᵀAᵀ, (AB)⁻¹ = B⁻¹A⁻¹. 2×2 matrisin tersi [[a, b], [c, d]]⁻¹ = (1/(ad − bc))·[[d, −b], [−c, a]]; ad − bc = 0 ise ters yoktur."
+    ],
+    [
+     "Determinant",
+     "n×n matriste det(kA) = kⁿ·det A, det(AB) = det A·det B, det(Aᵀ) = det A, det(A⁻¹) = 1/det A. İki satırın yer değiştirmesi işareti değiştirir, bir satırı k ile çarpmak determinantı k ile çarpar, bir satırın katını başka satıra eklemek değiştirmez. Üçgen matrisin determinantı köşegen elemanlarının çarpımıdır."
+    ],
+    [
+     "Lineer denklem sistemleri",
+     "Ax = b sistemi rank(A) = rank([A|b]) ise tutarlıdır; bu ortak rank bilinmeyen sayısına eşitse tek çözüm, küçükse sonsuz çözüm vardır. Kare sistemde det A ≠ 0 ise tek çözüm vardır (Cramer: xᵢ = det Aᵢ / det A). Homojen sistem Ax = 0'ın sıfırdan farklı çözümü olması için det A = 0 olmalıdır."
+    ],
+    [
+     "Vektör uzayları",
+     "Alt uzay sıfır vektörünü içermeli, toplama ve skalerle çarpmaya kapalı olmalıdır. Vektörlerin lineer bağımsızlığı c₁v₁ + … + cₖvₖ = 0 ⇒ tüm cᵢ = 0 demektir; Rⁿ'de n vektör için determinant ≠ 0 koşuluna denktir. Taban hem bağımsız hem gerenen kümedir; boyut tabandaki vektör sayısıdır."
+    ],
+    [
+     "Boyut örnekleri",
+     "dim Rⁿ = n; derecesi en çok n olan polinomlar uzayı Pₙ'nin boyutu n + 1; m×n matrisler uzayının boyutu mn; n×n simetrik matrislerin boyutu n(n + 1)/2, ters simetrik matrislerin boyutu n(n − 1)/2'dir."
+    ],
+    [
+     "Lineer dönüşümler",
+     "T(u + v) = T(u) + T(v) ve T(cu) = cT(u) sağlanmalıdır; dolayısıyla T(0) = 0 olmak zorundadır. Standart matrisin sütunları taban vektörlerinin görüntüleridir. Boyut (rank-sıfırlık) teoremi: dim V = dim Çek T + dim Görüntü T. T birebir ⇔ çekirdek {0}."
+    ],
+    [
+     "Özdeğer ve özvektör",
+     "Av = λv (v ≠ 0). Özdeğerler det(A − λI) = 0 karakteristik denkleminden bulunur. Özdeğerlerin toplamı iz (trace), çarpımı determinanttır. Aᵏ'nin özdeğerleri λᵏ, A⁻¹'inkiler 1/λ, A + cI'nınkiler λ + c'dir; özvektörler aynı kalır."
+    ],
+    [
+     "Köşegenleştirme",
+     "n×n matris n bağımsız özvektöre sahipse A = PDP⁻¹ biçiminde köşegenleştirilir ve Aᵏ = PDᵏP⁻¹ olur. Farklı n özdeğer köşegenleştirilebilirliği garanti eder. Gerçel simetrik matrislerin özdeğerleri reeldir ve ortogonal olarak köşegenleştirilebilir. Cayley-Hamilton: her matris kendi karakteristik denklemini sağlar."
+    ],
+    [
+     "İç çarpım ve ortogonallik",
+     "u · v = |u||v|cos θ. v'nin u üzerine izdüşümü (u · v / u · u)·u'dur. Ortogonal matriste QᵀQ = I, Q⁻¹ = Qᵀ, det Q = ±1 ve uzunluklar korunur. Gram-Schmidt yöntemi bağımsız bir kümeden ortonormal taban üretir."
+    ]
+   ],
+   "mustKnow": [
+    "n×n matriste det(kA) = kⁿ·det A; det(A⁻¹) = 1/det A.",
+    "Satır değiştirme işaret değiştirir; satır ekleme determinantı değiştirmez.",
+    "Ax = b: rank(A) = rank([A|b]) = n ⇒ tek çözüm; rank(A) < rank([A|b]) ⇒ çözüm yok.",
+    "Homojen sistemin aşikâr olmayan çözümü ⇔ det A = 0.",
+    "Alt uzay sıfır vektörünü içermek zorundadır; x + y = 1 düzlemi alt uzay değildir.",
+    "Boyut teoremi: dim(tanım uzayı) = dim(çekirdek) + rank.",
+    "Özdeğerlerin toplamı = iz, çarpımı = determinant.",
+    "Üçgen matrisin özdeğerleri köşegen elemanlarıdır.",
+    "Cayley-Hamilton: A² − (iz A)A + (det A)I = 0 (2×2).",
+    "Gerçel simetrik matrisin özdeğerleri reeldir; farklı özdeğerlere ait özvektörleri diktir."
+   ],
+   "haps": [
+    {
+     "f": "det A = 3 olan 3×3 matris için det(2A) = ?",
+     "b": "2³·3 = 24 (kⁿ kuralı)",
+     "hot": true
+    },
+    {
+     "f": "R⁵ → R³ örten lineer dönüşümün çekirdek boyutu?",
+     "b": "5 − 3 = 2 (boyut teoremi)"
+    },
+    {
+     "f": "[[a, b], [c, d]]⁻¹ = ?",
+     "b": "(1/(ad − bc))·[[d, −b], [−c, a]]"
+    },
+    {
+     "f": "Özdeğerleri 1, 2, 3 olan A için det A ve iz A?",
+     "b": "det A = 6, iz A = 6",
+     "hot": true
+    },
+    {
+     "f": "[[1, 1], [0, 1]] köşegenleştirilebilir mi?",
+     "b": "Hayır: λ = 1 cebirsel katı 2, geometrik katı 1."
+    },
+    {
+     "f": "3×3 simetrik matrisler uzayının boyutu?",
+     "b": "n(n + 1)/2 = 6"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A = [[2, 1, 0], [1, 3, 1], [0, 1, 2]] matrisinin determinantı kaçtır?",
+     "o": [
+      "10",
+      "8",
+      "12",
+      "6",
+      "4"
+     ],
+     "a": 1,
+     "e": "Birinci satıra göre açılım: 2·(3·2 − 1·1) − 1·(1·2 − 1·0) + 0 = 2·5 − 2 = 8. 10 sonucu ikinci terimin işaretini (+) almaktan; 12 ise yalnız köşegen çarpımını (2·3·2) almaktan doğar.",
+     "l": 1
+    },
+    {
+     "q": "3×3 türünden bir A matrisi için det A = 3 olduğuna göre det(2A⁻¹) kaçtır?",
+     "o": [
+      "2/3",
+      "6",
+      "8/3",
+      "24",
+      "3/8"
+     ],
+     "a": 2,
+     "e": "det(kA) = kⁿ·det A ve det(A⁻¹) = 1/det A. n = 3 için det(2A⁻¹) = 2³·(1/3) = 8/3. 2/3, kⁿ yerine k almaktan; 24 ise ters matrisi göz ardı etmekten (det(2A)) gelir.",
+     "l": 2
+    },
+    {
+     "q": "A = [[3, 1], [5, 2]] matrisinin tersi aşağıdakilerden hangisidir?",
+     "o": [
+      "[[2, −1], [−5, 3]]",
+      "[[2, 1], [5, 3]]",
+      "[[3, −1], [−5, 2]]",
+      "[[−2, 1], [5, −3]]",
+      "[[2, −5], [−1, 3]]"
+     ],
+     "a": 0,
+     "e": "det A = 3·2 − 1·5 = 1. Ters: (1/1)·[[d, −b], [−c, a]] = [[2, −1], [−5, 3]]. Kontrol: A·A⁻¹ = [[6 − 5, −3 + 3], [10 − 10, −5 + 6]] = I. [[2, −5], [−1, 3]] seçeneği, ters yerine devriğini almakla karışmış bir sonuçtur.",
+     "l": 1
+    },
+    {
+     "q": "A = [[1, 2, 3], [2, 4, 6], [1, 1, 1]] matrisinin rankı kaçtır?",
+     "o": [
+      "1",
+      "3",
+      "0",
+      "4",
+      "2"
+     ],
+     "a": 4,
+     "e": "İkinci satır birincinin 2 katıdır; bu satır elemanter işlemle sıfırlanır. Kalan [1, 2, 3] ve [1, 1, 1] satırları orantılı değildir; bu nedenle rank 2'dir. Ayrıca det A = 0 olduğundan rank 3 olamaz.",
+     "l": 1
+    },
+    {
+     "q": "x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2 denklem sisteminin çözümünde z kaçtır?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "3",
+      "6"
+     ],
+     "a": 3,
+     "e": "Birinci ve üçüncü denklem toplanırsa 2x + 3y = 8; ikinciden birinci çıkarılırsa x − 2y = −3. Buradan x = 2y − 3 ⇒ 2(2y − 3) + 3y = 8 ⇒ y = 2, x = 1, z = 6 − 1 − 2 = 3. 1 ve 2 değerleri x ve y'dir.",
+     "l": 2
+    },
+    {
+     "q": "kx + y = 1 ve x + ky = 1 denklem sisteminin çözümünün olmaması için k kaç olmalıdır?",
+     "o": [
+      "−1",
+      "1",
+      "0",
+      "2",
+      "k = 1 ya da k = −1"
+     ],
+     "a": 0,
+     "e": "Katsayı determinantı k² − 1 = 0 ⇒ k = ±1. k = 1'de iki denklem aynıdır (x + y = 1) ve sonsuz çözüm vardır. k = −1'de −x + y = 1 ve x − y = 1, yani x − y = −1 ve x − y = 1 çelişir; çözüm yoktur. Determinantın sıfır olması tek başına 'çözüm yok' demek değildir.",
+     "l": 3
+    },
+    {
+     "q": "x + 2y + z = 0, 2x + ky + 3z = 0, x + y + 2z = 0 homojen sisteminin sıfırdan farklı (aşikâr olmayan) bir çözümü olması için k kaç olmalıdır?",
+     "o": [
+      "−3",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 3,
+     "e": "Homojen sistemin aşikâr olmayan çözümü ancak katsayı determinantı sıfırsa vardır. det = 1·(2k − 3) − 2·(4 − 3) + 1·(2 − k) = k − 3 = 0 ⇒ k = 3.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki kümelerden hangisi R³'ün bir alt uzayıdır?",
+     "o": [
+      "{(x, y, z) : x + y + z = 1}",
+      "{(x, y, z) : x + 2y − z = 0}",
+      "{(x, y, z) : xy = 0}",
+      "{(x, y, z) : x ≥ 0}",
+      "{(x, y, z) : z = x²}"
+     ],
+     "a": 1,
+     "e": "Orijinden geçen düzlem x + 2y − z = 0 sıfır vektörünü içerir; toplama ve skalerle çarpmaya kapalıdır. x + y + z = 1 sıfırı içermez. xy = 0 toplamaya kapalı değildir: (1, 0, 0) + (0, 1, 0) = (1, 1, 0). x ≥ 0 negatif skalerle çarpmaya kapalı değildir. z = x² de kapalı değildir: 2·(1, 0, 1) = (2, 0, 2) ama 2 ≠ 4.",
+     "l": 1
+    },
+    {
+     "q": "R³'te v₁ = (1, 2, 1), v₂ = (2, 1, 0), v₃ = (3, 3, 1) vektörlerinin gerdiği alt uzayın boyutu kaçtır?",
+     "o": [
+      "3",
+      "1",
+      "2",
+      "0",
+      "6"
+     ],
+     "a": 2,
+     "e": "v₃ = v₁ + v₂ olduğundan v₃ gereksizdir. v₁ ve v₂ orantılı olmadığından bağımsızdır; gerilen uzay bir düzlemdir ve boyutu 2'dir. Üç vektör olması boyutun 3 olduğunu göstermez.",
+     "l": 2
+    },
+    {
+     "q": "(1, 1, 0), (0, 1, 1) ve (1, 0, k) vektörlerinin lineer bağımlı olması için k kaç olmalıdır?",
+     "o": [
+      "1",
+      "0",
+      "2",
+      "−2",
+      "−1"
+     ],
+     "a": 4,
+     "e": "Vektörler satır (ya da sütun) olarak yazılan matrisin determinantı sıfır olmalıdır: det [[1, 0, 1], [1, 1, 0], [0, 1, k]] = 1·(k − 0) − 0 + 1·(1 − 0) = k + 1 = 0 ⇒ k = −1. Kontrol: (1, 1, 0) − (0, 1, 1) = (1, 0, −1).",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki dönüşümlerden hangisi R²'den R²'ye lineer bir dönüşümdür?",
+     "o": [
+      "T(x, y) = (2x − y, 3y)",
+      "T(x, y) = (x + 1, y)",
+      "T(x, y) = (xy, x)",
+      "T(x, y) = (x², y)",
+      "T(x, y) = (|x|, y)"
+     ],
+     "a": 0,
+     "e": "Lineer dönüşümün her bileşeni değişkenlerin sabit katsayılı doğrusal birleşimi olmalıdır. (x + 1, y) için T(0, 0) = (1, 0) ≠ 0 olduğundan lineer değildir (ötelemedir). xy, x² ve |x| içeren dönüşümler toplamayı ya da skalerle çarpmayı korumaz.",
+     "l": 1
+    },
+    {
+     "q": "T: R⁵ → R³ örten bir lineer dönüşüm olduğuna göre T'nin çekirdeğinin boyutu kaçtır?",
+     "o": [
+      "3",
+      "5",
+      "0",
+      "2",
+      "8"
+     ],
+     "a": 3,
+     "e": "Örten olduğundan görüntü uzayı R³'ün tamamıdır, rank = 3. Boyut teoremi: dim R⁵ = dim Çek T + rank ⇒ 5 = dim Çek T + 3 ⇒ 2. Çekirdek boyutunu 0 sanmak, örtenliği birebirlikle karıştırmaktır.",
+     "l": 2
+    },
+    {
+     "q": "T: R² → R² lineer dönüşümü için T(1, 0) = (2, 1) ve T(0, 1) = (−1, 3) olduğuna göre T(3, 2) aşağıdakilerden hangisidir?",
+     "o": [
+      "(8, 3)",
+      "(5, 4)",
+      "(6, 6)",
+      "(4, 7)",
+      "(4, 9)"
+     ],
+     "a": 4,
+     "e": "Lineerlikten T(3, 2) = 3·T(1, 0) + 2·T(0, 1) = (6, 3) + (−2, 6) = (4, 9). Standart matris [[2, −1], [1, 3]] ile de aynı sonuç elde edilir.",
+     "l": 1
+    },
+    {
+     "q": "A = [[4, 1], [2, 3]] matrisinin özdeğerleri aşağıdakilerden hangisidir?",
+     "o": [
+      "1 ve 6",
+      "2 ve 5",
+      "3 ve 4",
+      "−2 ve −5",
+      "2 ve 3"
+     ],
+     "a": 1,
+     "e": "det(A − λI) = (4 − λ)(3 − λ) − 2 = λ² − 7λ + 10 = (λ − 2)(λ − 5). Kontrol: toplam 7 = iz, çarpım 10 = det. 3 ve 4 köşegen elemanlarıdır; matris üçgen olmadığından özdeğer değildir.",
+     "l": 1
+    },
+    {
+     "q": "A = [[4, 1], [2, 3]] matrisinin λ = 2 özdeğerine karşılık gelen bir özvektörü aşağıdakilerden hangisidir?",
+     "o": [
+      "(1, 1)",
+      "(2, 1)",
+      "(1, −2)",
+      "(1, 2)",
+      "(−1, 1)"
+     ],
+     "a": 2,
+     "e": "(A − 2I)v = 0 ⇒ [[2, 1], [2, 1]]v = 0 ⇒ 2v₁ + v₂ = 0 ⇒ v = (1, −2). Kontrol: A·(1, −2) = (4 − 2, 2 − 6) = (2, −4) = 2·(1, −2). (1, 1) ise λ = 5'e ait özvektördür.",
+     "l": 2
+    },
+    {
+     "q": "3×3 türünden bir A matrisinin özdeğerleri 1, 2 ve 3'tür. Buna göre A⁻¹ matrisinin izi kaçtır?",
+     "o": [
+      "11/6",
+      "6",
+      "1/6",
+      "6/11",
+      "1/3"
+     ],
+     "a": 0,
+     "e": "A⁻¹'in özdeğerleri 1, 1/2 ve 1/3'tür. İz özdeğerlerin toplamıdır: 1 + 1/2 + 1/3 = 11/6. 1/6, det A⁻¹ = 1/6 değeriyle; 6 ise A'nın iziyle karıştırmaktır.",
+     "l": 3
+    },
+    {
+     "q": "A = [[1, 2], [3, 4]] matrisi için Cayley-Hamilton teoremi kullanılarak A⁻¹ aşağıdakilerden hangisi biçiminde yazılabilir?",
+     "o": [
+      "(1/2)(5I − A)",
+      "(1/2)(A − 5I)",
+      "A − 5I",
+      "(1/2)(A + 5I)",
+      "(1/5)(A − 2I)"
+     ],
+     "a": 1,
+     "e": "İz 5, det −2 ⇒ karakteristik polinom λ² − 5λ − 2. Cayley-Hamilton: A² − 5A − 2I = 0 ⇒ A(A − 5I) = 2I ⇒ A⁻¹ = (1/2)(A − 5I). Kontrol: (1/2)[[−4, 2], [3, −1]] = [[−2, 1], [3/2, −1/2]], bu da gerçekten A⁻¹'dir.",
+     "l": 3
+    },
+    {
+     "q": "A = [[1, 1], [0, 1]] matrisi için verilen ifadelerden hangileri doğrudur?\nI. A'nın tek özdeğeri 1'dir.\nII. λ = 1 özdeğerinin geometrik katı 2'dir.\nIII. A köşegenleştirilemez.",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Üçgen matris olduğundan özdeğerler köşegendedir: λ = 1 (cebirsel katı 2). (A − I)v = 0 ⇒ v₂ = 0; özuzay yalnız (1, 0) ile gerilir, geometrik kat 1'dir; II yanlış. İki bağımsız özvektör olmadığından A köşegenleştirilemez; III doğru. Cevap I ve III.",
+     "l": 3
+    },
+    {
+     "q": "A = [[2, 1], [1, 2]] olmak üzere A⁴ matrisinin sol üst köşedeki (1, 1) elemanı kaçtır?",
+     "o": [
+      "40",
+      "81",
+      "16",
+      "82",
+      "41"
+     ],
+     "a": 4,
+     "e": "A simetriktir; özdeğerleri 3 ve 1, özvektörleri (1, 1) ve (1, −1). Köşegenleştirme ile Aⁿ'nin (1, 1) elemanı (3ⁿ + 1ⁿ)/2'dir. n = 4 için (81 + 1)/2 = 41. Doğrudan hesap: A² = [[5, 4], [4, 5]], A⁴ = [[41, 40], [40, 41]]. 16, köşegen elemanın 4. kuvvetini almaktır.",
+     "l": 3
+    },
+    {
+     "q": "v = (2, 3, 1) vektörünün u = (1, 1, 0) vektörü üzerindeki dik izdüşüm vektörü aşağıdakilerden hangisidir?",
+     "o": [
+      "(5, 5, 0)",
+      "(2, 3, 0)",
+      "(5/2, 5/2, 0)",
+      "(1, 1, 0)",
+      "(5/√2, 5/√2, 0)"
+     ],
+     "a": 2,
+     "e": "İzdüşüm = (v · u / u · u)·u = (5/2)·(1, 1, 0) = (5/2, 5/2, 0). (5, 5, 0), u · u ile bölmeyi unutmaktır; (5/√2, 5/√2, 0) ise yalnız |u| ile bölmekten doğar.",
+     "l": 2
+    },
+    {
+     "q": "u = (1, 2, 2) ve v = (2, −1, 2) vektörleri arasındaki açı θ olduğuna göre cos θ kaçtır?",
+     "o": [
+      "2/3",
+      "4/3",
+      "1/3",
+      "4/9",
+      "0"
+     ],
+     "a": 3,
+     "e": "u · v = 2 − 2 + 4 = 4; |u| = |v| = √9 = 3. cos θ = 4/(3·3) = 4/9. 4/3 yalnız bir normla bölmekten doğar.",
+     "l": 1
+    },
+    {
+     "q": "2x + 3y = 7, x − y = 1 sistemi Cramer kuralıyla çözülürken x'in değeri hangi oranla bulunur ve x kaçtır?",
+     "o": [
+      "x = det[[2, 7], [1, 1]] / det[[2, 3], [1, −1]] = 1",
+      "x = det[[7, 3], [1, −1]] / det[[2, 3], [1, −1]] = 2",
+      "x = det[[2, 3], [1, −1]] / det[[7, 3], [1, −1]] = 1/2",
+      "x = det[[7, 3], [1, −1]] / det[[2, 3], [1, −1]] = −2",
+      "x = det[[3, 7], [−1, 1]] / det[[2, 3], [1, −1]] = −2"
+     ],
+     "a": 1,
+     "e": "Cramer: x = Dₓ/D. D = 2·(−1) − 3·1 = −5. Dₓ, birinci sütun sabitlerle değiştirilerek bulunur: det[[7, 3], [1, −1]] = −7 − 3 = −10. x = −10/(−5) = 2. İkinci sütunu değiştirmek y'yi verir (D_y = 2 − 7 = −5, y = 1).",
+     "l": 1
+    },
+    {
+     "q": "T(x, y, z) = (x + y, y + z) lineer dönüşümünün çekirdeği aşağıdakilerden hangisidir?",
+     "o": [
+      "{t·(1, −1, 1) : t ∈ R}",
+      "{(0, 0, 0)}",
+      "{t·(1, 1, 1) : t ∈ R}",
+      "{t·(1, −1, 0) : t ∈ R}",
+      "R³"
+     ],
+     "a": 0,
+     "e": "x + y = 0 ve y + z = 0 ⇒ y = −x, z = x. Çekirdek (x, −x, x) = x·(1, −1, 1) vektörlerinden oluşan bir doğrudur. Boyut teoremiyle de 3 = dim Çek + 2 ⇒ dim Çek = 1. (1, −1, 0) ikinci denklemi sağlamaz.",
+     "l": 2
+    },
+    {
+     "q": "4×4 türünden bir A matrisinin determinantı 5'tir. A'nın iki satırı yer değiştirilip bir satırı 3 ile çarpılarak ve ardından bir satırın 2 katı başka bir satıra eklenerek B matrisi elde ediliyor. det(2B) kaçtır?",
+     "o": [
+      "240",
+      "−30",
+      "−240",
+      "−15",
+      "−480"
+     ],
+     "a": 2,
+     "e": "Satır değiştirme: −5; bir satırı 3 ile çarpma: −15; bir satırın katını başka satıra ekleme: değişmez, det B = −15. 4×4 matriste det(2B) = 2⁴·(−15) = −240. −30, 2⁴ yerine 2 almaktan; −480 ise satır eklemeyi determinantı ikiye katlıyor sanmaktan doğar.",
+     "l": 3
+    },
+    {
+     "q": "Q gerçel elemanlı bir ortogonal matris olmak üzere aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "QᵀQ = I'dır.",
+      "det Q = 1 ya da det Q = −1'dir.",
+      "Her x için |Qx| = |x|'tir.",
+      "Q'nun sütunları ortonormal bir küme oluşturur.",
+      "Q'nun özdeğerleri daima reel sayılardır."
+     ],
+     "a": 4,
+     "e": "Ortogonal matris uzunluk ve açıları korur, Q⁻¹ = Qᵀ'dir ve det Q = ±1'dir. Ancak özdeğerleri reel olmak zorunda değildir: 90°'lik dönme matrisi [[0, −1], [1, 0]]'ın özdeğerleri ±i'dir. Özdeğerlerin mutlak değeri 1'dir, fakat karmaşık olabilirler.",
+     "l": 3
+    },
+    {
+     "q": "A gerçel elemanlı simetrik bir matris olmak üzere verilen ifadelerden hangileri her zaman doğrudur?\nI. A'nın bütün özdeğerleri reeldir.\nII. A'nın farklı özdeğerlerine karşılık gelen özvektörleri birbirine diktir.\nIII. A tersinirdir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Spektral teorem gereği gerçel simetrik matrisin özdeğerleri reeldir ve farklı özdeğerlere ait özvektörleri diktir; ayrıca ortogonal olarak köşegenleştirilebilir. Ancak tersinir olmak zorunda değildir: [[1, 2], [2, 4]] simetrik ama det = 0'dır (özdeğerleri 0 ve 5). Cevap I ve II.",
+     "l": 3
+    },
+    {
+     "q": "R²'de B = {(1, 1), (1, −1)} tabanına göre (5, 1) vektörünün koordinatları aşağıdakilerden hangisidir?",
+     "o": [
+      "(2, 3)",
+      "(5, 1)",
+      "(6, 4)",
+      "(3, 2)",
+      "(3, −2)"
+     ],
+     "a": 3,
+     "e": "a·(1, 1) + b·(1, −1) = (5, 1) ⇒ a + b = 5, a − b = 1 ⇒ a = 3, b = 2. Kontrol: 3·(1, 1) + 2·(1, −1) = (5, 1). (5, 1) standart taban koordinatlarıdır; (2, 3) sırayı karıştırmaktır.",
+     "l": 2
+    },
+    {
+     "q": "A, A ≠ 0 ve A² = 0 koşulunu sağlayan 3×3 türünden bir matris olduğuna göre verilen ifadelerden hangileri doğrudur?\nI. A'nın bütün özdeğerleri 0'dır.\nII. det(I + A) = 1'dir.\nIII. A'nın rankı 1'dir.",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "I: Av = λv ⇒ A²v = λ²v = 0 ⇒ λ = 0. II: I + A'nın özdeğerleri 1 + 0 = 1 olduğundan det(I + A) = 1. III: A² = 0 ⇒ Görüntü A ⊆ Çek A ⇒ rank ≤ 3 − rank ⇒ rank ≤ 1; A ≠ 0 olduğundan rank = 1. Üçü de doğrudur.",
+     "l": 3
+    },
+    {
+     "q": "A = [[2, 5, 7], [0, −1, 4], [0, 0, 3]] matrisinin özdeğerlerinin çarpımı kaçtır?",
+     "o": [
+      "6",
+      "−6",
+      "4",
+      "−4",
+      "210"
+     ],
+     "a": 1,
+     "e": "Üst üçgen matrisin özdeğerleri köşegen elemanlarıdır: 2, −1, 3. Çarpımları determinanta eşittir: 2·(−1)·3 = −6. 4 değeri izdir (özdeğerlerin toplamı).",
+     "l": 1
+    },
+    {
+     "q": "Gerçel elemanlı 3×3 simetrik matrislerin oluşturduğu vektör uzayının boyutu kaçtır?",
+     "o": [
+      "6",
+      "9",
+      "3",
+      "5",
+      "4"
+     ],
+     "a": 0,
+     "e": "Simetrik matris köşegendeki 3 eleman ve köşegenin üstündeki 3 elemanla belirlenir; alttakiler bunların aynısıdır. Boyut n(n + 1)/2 = 3·4/2 = 6. 9 tüm 3×3 matrislerin, 3 ise ters simetrik matrislerin (n(n − 1)/2) boyutudur.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "imat_soyut_cebir",
+   "title": "Soyut Cebir ve Sayılar Teorisi",
+   "minutes": 9,
+   "summary": [
+    [
+     "Bölünebilme ve EBOB",
+     "a | b, b = ak olacak bir k tam sayısı varsa yazılır. Bölme algoritması: a = bq + r, 0 ≤ r < b. Öklid algoritması ardışık bölmelerle EBOB'u bulur; geriye doğru izlenerek Bézout eşitliği ax + by = EBOB(a, b) elde edilir. EBOB(a, b)·EKOK(a, b) = a·b."
+    ],
+    [
+     "Asal sayılar",
+     "Aritmetiğin temel teoremi: 1'den büyük her tam sayı asalların çarpımı olarak sıra dışında tek biçimde yazılır. Asal sayılar sonsuzdur (Öklid). n'nin asal olup olmadığını anlamak için √n'e kadar olan asallara bölmek yeterlidir. Öklid lemması: p asal ve p | ab ise p | a ya da p | b."
+    ],
+    [
+     "Bölen fonksiyonları",
+     "n = p₁^a₁·…·pₖ^aₖ ise pozitif bölen sayısı (a₁ + 1)…(aₖ + 1); bölenlerin toplamı Π (pᵢ^(aᵢ + 1) − 1)/(pᵢ − 1); Euler fonksiyonu φ(n) = n·Π(1 − 1/pᵢ). φ(p) = p − 1, φ(pᵏ) = pᵏ − pᵏ⁻¹."
+    ],
+    [
+     "Kongrüanslar",
+     "a ≡ b (mod n) ⇔ n | a − b. Kongrüanslar toplanır, çarpılır ve kuvveti alınır. Fermat: p asal, p ∤ a ⇒ a^(p − 1) ≡ 1 (mod p). Euler: EBOB(a, n) = 1 ⇒ a^φ(n) ≡ 1 (mod n). Wilson: p asal ⇔ (p − 1)! ≡ −1 (mod p)."
+    ],
+    [
+     "Doğrusal kongrüans ve Çin kalan teoremi",
+     "ax ≡ b (mod n) çözümlü ⇔ d = EBOB(a, n) | b; bu durumda mod n'de tam d çözüm vardır. Modülleri ikişer ikişer aralarında asal kongrüans sistemi, modüllerin çarpımına göre tek çözüme sahiptir (Çin kalan teoremi). ax + by = c Diophantus denklemi ancak EBOB(a, b) | c iken tam sayı çözümlüdür."
+    ],
+    [
+     "Gruplar",
+     "Grup; kapalılık, birleşme, birim eleman ve her elemanın tersi aksiyomlarını sağlayan (G, ∗) yapısıdır; değişme de sağlanıyorsa abel grubudur. (Z, +), (Q∖{0}, ·), Zₙ ve Sₙ temel örneklerdir. Bir elemanın mertebesi aⁿ = e olan en küçük pozitif n'dir. Zₙ'de k'nin mertebesi n/EBOB(k, n)'dir."
+    ],
+    [
+     "Alt grup, Lagrange ve devirli gruplar",
+     "Sonlu grupta alt grubun mertebesi grubun mertebesini böler (Lagrange); dolayısıyla eleman mertebeleri de grup mertebesini böler. Asal mertebeli grup devirlidir. n mertebeli devirli grubun φ(n) üreteci vardır ve her d | n için tek bir d mertebeli alt grubu vardır. Devirli gruplar abeldir; tersi doğru değildir (Klein dörtlü grubu)."
+    ],
+    [
+     "Permütasyonlar ve homomorfizmalar",
+     "Sₙ'nin mertebesi n!'dir ve n ≥ 3 için abel değildir. Ayrık devirlerin çarpımı olan permütasyonun mertebesi devir uzunluklarının EKOK'udur; k uzunluklu devir k − 1 yer değiştirmedir. Homomorfizma φ(ab) = φ(a)φ(b) sağlar; çekirdeği normal alt gruptur ve G/Çek φ ≅ Görüntü φ (birinci izomorfizma teoremi)."
+    ],
+    [
+     "Halkalar ve cisimler",
+     "Halka, toplamaya göre abel grubu olan ve çarpması birleşmeli, dağılmalı yapıdır. Sıfır böleni olmayan değişmeli birimli halka tamlık bölgesidir; sıfırdan farklı her elemanı tersinir olan değişmeli halka cisimdir. Zₙ cisim ⇔ n asal. Zₙ'de a tersinir ⇔ EBOB(a, n) = 1. F[x]/(p(x)) cisimdir ⇔ p(x), F üzerinde indirgenemez."
+    ]
+   ],
+   "mustKnow": [
+    "EBOB(a, b)·EKOK(a, b) = a·b; Bézout: ax + by = EBOB(a, b) çözümlüdür.",
+    "Bölen sayısı: n = p^a·q^b·… ⇒ (a + 1)(b + 1)…",
+    "φ(n) = n·Π(1 − 1/p); φ(p) = p − 1.",
+    "Fermat: a^(p − 1) ≡ 1 (mod p); Euler: a^φ(n) ≡ 1 (mod n).",
+    "Wilson: (p − 1)! ≡ −1 (mod p).",
+    "ax ≡ b (mod n) çözümlü ⇔ EBOB(a, n) | b; çözüm sayısı EBOB(a, n).",
+    "Zₙ'de k'nin mertebesi n/EBOB(k, n); Zₙ'nin üreteç sayısı φ(n).",
+    "Lagrange: alt grup mertebesi grup mertebesini böler.",
+    "Permütasyon mertebesi = ayrık devir uzunluklarının EKOK'u.",
+    "Zₙ cisim ⇔ n asal; Zₙ'de sıfır bölen sayısı n − φ(n) − 1."
+   ],
+   "haps": [
+    {
+     "f": "3¹⁰⁰ mod 7 = ?",
+     "b": "4 (3⁶ ≡ 1, 100 = 6·16 + 4, 3⁴ = 81 ≡ 4)",
+     "hot": true
+    },
+    {
+     "f": "φ(360) = ?",
+     "b": "360·(1/2)·(2/3)·(4/5) = 96"
+    },
+    {
+     "f": "Z₂₀'nin kaç üreteci vardır?",
+     "b": "φ(20) = 8"
+    },
+    {
+     "f": "(1 2 3)(4 5) permütasyonunun mertebesi?",
+     "b": "EKOK(3, 2) = 6",
+     "hot": true
+    },
+    {
+     "f": "Z₁₂'de 7'nin çarpımsal tersi?",
+     "b": "7 (7·7 = 49 ≡ 1)"
+    },
+    {
+     "f": "Her abel grubu devirli midir?",
+     "b": "Hayır; Klein dörtlü grubu Z₂ × Z₂ abeldir ama devirli değildir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "EBOB(252, 198) kaçtır?",
+     "o": [
+      "6",
+      "9",
+      "36",
+      "54",
+      "18"
+     ],
+     "a": 4,
+     "e": "Öklid algoritması: 252 = 1·198 + 54; 198 = 3·54 + 36; 54 = 1·36 + 18; 36 = 2·18 + 0. Son sıfırdan farklı kalan 18'dir. Asal çarpanlarla da 252 = 2²·3²·7, 198 = 2·3²·11 ⇒ EBOB = 2·3² = 18.",
+     "l": 1
+    },
+    {
+     "q": "17x ≡ 1 (mod 43) kongrüansını sağlayan 0 ≤ x < 43 tam sayısı kaçtır?",
+     "o": [
+      "5",
+      "38",
+      "28",
+      "17",
+      "33"
+     ],
+     "a": 1,
+     "e": "17'nin mod 43'teki tersi aranır. Öklid: 43 = 2·17 + 9, 17 = 1·9 + 8, 9 = 1·8 + 1. Geriye doğru: 1 = 9 − 8 = 9 − (17 − 9) = 2·9 − 17 = 2(43 − 2·17) − 17 = 2·43 − 5·17. Yani −5·17 ≡ 1 ⇒ x ≡ −5 ≡ 38. Kontrol: 17·38 = 646 = 15·43 + 1. 5 seçeneği işareti unutmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Euler fonksiyonu için φ(360) kaçtır?",
+     "o": [
+      "72",
+      "144",
+      "120",
+      "96",
+      "48"
+     ],
+     "a": 3,
+     "e": "360 = 2³·3²·5. φ(360) = 360·(1 − 1/2)(1 − 1/3)(1 − 1/5) = 360·(1/2)·(2/3)·(4/5) = 96. 144, 3 asal çarpanını hesaba katmamaktan (360·1/2·4/5) doğar; 120 ise yalnız 3 çarpanını (360·1/3) kullanmaktır.",
+     "l": 1
+    },
+    {
+     "q": "3¹⁰⁰ sayısının 7 ile bölümünden kalan kaçtır?",
+     "o": [
+      "4",
+      "1",
+      "2",
+      "3",
+      "5"
+     ],
+     "a": 0,
+     "e": "Fermat'nın küçük teoremi: 3⁶ ≡ 1 (mod 7). 100 = 6·16 + 4 ⇒ 3¹⁰⁰ ≡ 3⁴ = 81 ≡ 81 − 77 = 4 (mod 7). Üssü 7'ye göre indirgemek (100 mod 7 = 2 ⇒ 3² = 9 ≡ 2) yaygın bir hatadır; üs p − 1'e göre indirgenir.",
+     "l": 2
+    },
+    {
+     "q": "7²⁰²⁶ sayısının son iki basamağı aşağıdakilerden hangisidir?",
+     "o": [
+      "43",
+      "07",
+      "49",
+      "01",
+      "29"
+     ],
+     "a": 2,
+     "e": "Son iki basamak mod 100'deki kalandır. 7² = 49, 7⁴ = 2401 ≡ 1 (mod 100). 2026 = 4·506 + 2 ⇒ 7²⁰²⁶ ≡ 7² = 49. 43 = 7³'ün, 01 = 7⁴'ün son iki basamağıdır.",
+     "l": 2
+    },
+    {
+     "q": "x ≡ 2 (mod 3), x ≡ 3 (mod 5) ve x ≡ 2 (mod 7) koşullarını sağlayan en küçük pozitif x tam sayısı kaçtır?",
+     "o": [
+      "53",
+      "68",
+      "38",
+      "23",
+      "8"
+     ],
+     "a": 3,
+     "e": "Modüller ikişer ikişer aralarında asal olduğundan Çin kalan teoremine göre mod 105'te tek çözüm vardır. x ≡ 2 (mod 3) ve x ≡ 2 (mod 7) ⇒ x ≡ 2 (mod 21): 2, 23, 44, … 23 ≡ 3 (mod 5) koşulunu sağlar. Kontrol: 23 = 7·3 + 2 = 5·4 + 3. 8 ve 38 mod 5 ve mod 3 koşulunu sağlar ama 8 ≡ 1, 38 ≡ 3 (mod 7)'dir.",
+     "l": 3
+    },
+    {
+     "q": "6x ≡ 4 (mod 10) kongrüansının mod 10'da kaç farklı çözümü vardır?",
+     "o": [
+      "0",
+      "2",
+      "1",
+      "4",
+      "6"
+     ],
+     "a": 1,
+     "e": "d = EBOB(6, 10) = 2 ve 2 | 4 olduğundan çözüm vardır ve mod 10'da tam 2 çözüm bulunur. Sadeleştirme: 3x ≡ 2 (mod 5) ⇒ x ≡ 4 (mod 5) ⇒ mod 10'da x = 4 ve x = 9. Kontrol: 6·4 = 24 ≡ 4, 6·9 = 54 ≡ 4.",
+     "l": 3
+    },
+    {
+     "q": "15! sayısının 17 ile bölümünden kalan kaçtır?",
+     "o": [
+      "16",
+      "15",
+      "0",
+      "2",
+      "1"
+     ],
+     "a": 4,
+     "e": "Wilson teoremi: 16! ≡ −1 (mod 17). 16! = 15!·16 ve 16 ≡ −1 olduğundan 15!·(−1) ≡ −1 ⇒ 15! ≡ 1 (mod 17). 16 cevabı Wilson teoremini doğrudan 15!'e uygulamaktır; 0 ise 17'nin asal olduğunu, dolayısıyla 15!'i bölmediğini gözden kaçırmaktır.",
+     "l": 3
+    },
+    {
+     "q": "720 sayısının kaç tane pozitif tam sayı böleni vardır?",
+     "o": [
+      "24",
+      "36",
+      "30",
+      "20",
+      "18"
+     ],
+     "a": 2,
+     "e": "720 = 2⁴·3²·5. Pozitif bölen sayısı (4 + 1)(2 + 1)(1 + 1) = 5·3·2 = 30. 24 üsleri birer artırmadan (4·3·2) çarpmaktan doğar.",
+     "l": 1
+    },
+    {
+     "q": "36 sayısının pozitif bölenlerinin toplamı kaçtır?",
+     "o": [
+      "91",
+      "55",
+      "78",
+      "90",
+      "64"
+     ],
+     "a": 0,
+     "e": "36 = 2²·3². Bölen toplamı σ(36) = (1 + 2 + 4)(1 + 3 + 9) = 7·13 = 91. Kontrol: 1 + 2 + 3 + 4 + 6 + 9 + 12 + 18 + 36 = 91. 55, 36'yı dışarıda bırakmaktır (55 + 36 = 91).",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki yapılardan hangisi bir gruptur?",
+     "o": [
+      "(N, +)",
+      "(Z, ·)",
+      "(Q, ·)",
+      "(Z, +)",
+      "(Z, −)"
+     ],
+     "a": 3,
+     "e": "(Z, +) kapalı, birleşmeli, birimi 0 ve her n'nin tersi −n olan bir abel grubudur. (N, +)'da ters eleman yoktur; (Z, ·)'da 2'nin tersi Z'de değildir; (Q, ·)'da 0'ın tersi yoktur; çıkarma işlemi birleşmeli değildir: (5 − 3) − 1 ≠ 5 − (3 − 1).",
+     "l": 1
+    },
+    {
+     "q": "(Z₁₂, +) grubunda 3 elemanının mertebesi kaçtır?",
+     "o": [
+      "3",
+      "12",
+      "4",
+      "6",
+      "2"
+     ],
+     "a": 2,
+     "e": "Zₙ'de k'nin mertebesi n/EBOB(k, n) = 12/3 = 4'tür. Kontrol: 3, 6, 9, 12 ≡ 0; dört adımda birime ulaşılır. Elemanın kendisini (3) mertebe sanmak sık yapılan hatadır.",
+     "l": 1
+    },
+    {
+     "q": "Mod 11'de sıfırdan farklı kalanların çarpma grubu U(11)'de 2 elemanının mertebesi kaçtır?",
+     "o": [
+      "5",
+      "2",
+      "11",
+      "1",
+      "10"
+     ],
+     "a": 4,
+     "e": "2¹ = 2, 2² = 4, 2³ = 8, 2⁴ = 16 ≡ 5, 2⁵ = 32 ≡ 10, …, 2¹⁰ ≡ 1. 2⁵ ≡ 10 ≡ −1 ≠ 1 olduğundan mertebe 5 değil, 10'dur. Mertebe grup mertebesi 10'u bölmelidir; 11 bu nedenle imkânsızdır. 2 mod 11'de bir ilkel köktür.",
+     "l": 3
+    },
+    {
+     "q": "15 elemanlı bir G grubunun alt grubunun eleman sayısı aşağıdakilerden hangisi olamaz?",
+     "o": [
+      "6",
+      "1",
+      "3",
+      "5",
+      "15"
+     ],
+     "a": 0,
+     "e": "Lagrange teoremine göre alt grubun mertebesi grup mertebesini böler. 15'in bölenleri 1, 3, 5, 15'tir; 6 bunlardan biri değildir. 1 ({e}) ve 15 (G) her zaman alt gruptur.",
+     "l": 1
+    },
+    {
+     "q": "(Z₂₀, +) devirli grubunun kaç tane üreteci vardır?",
+     "o": [
+      "20",
+      "8",
+      "4",
+      "10",
+      "9"
+     ],
+     "a": 1,
+     "e": "k'nin üreteç olması için EBOB(k, 20) = 1 olmalıdır. Bu tür k'ların sayısı φ(20) = 20·(1/2)·(4/5) = 8'dir: 1, 3, 7, 9, 11, 13, 17, 19. 10, yalnız tek sayıları saymaktır; oysa 5 ve 15 de 20 ile ortak bölene (5) sahip olduğundan üreteç değildir.",
+     "l": 2
+    },
+    {
+     "q": "Gruplarla ilgili verilen ifadelerden hangileri doğrudur?\nI. Asal mertebeli her grup devirlidir.\nII. Devirli her grup abeldir.\nIII. Abel olan her grup devirlidir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "I: p asal ise birimden farklı her elemanın mertebesi p'yi bölmeli ve 1 olamamalıdır; bu yüzden p'dir ve eleman grubu üretir. Doğru. II: G = ⟨a⟩ ise aᵐaⁿ = aⁿaᵐ; doğru. III: Klein dörtlü grubu Z₂ × Z₂ abeldir ama her elemanının mertebesi en çok 2'dir; 4 mertebeli eleman olmadığından devirli değildir. Yanlış.",
+     "l": 2
+    },
+    {
+     "q": "S₅ simetrik grubunda σ = (1 2 3)(4 5) permütasyonunun mertebesi kaçtır?",
+     "o": [
+      "5",
+      "3",
+      "2",
+      "120",
+      "6"
+     ],
+     "a": 4,
+     "e": "Ayrık devirlerin çarpımı olan permütasyonun mertebesi devir uzunluklarının EKOK'udur: EKOK(3, 2) = 6. Devir uzunluklarını toplamak (5) ya da çarpmak her zaman doğru değildir; uzunluklar aralarında asal olduğu için burada çarpım da 6'dır. 120, S₅'in mertebesidir.",
+     "l": 2
+    },
+    {
+     "q": "S₄'te σ = (1 2 3 4) devri için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Mertebesi 4'tür ve çift permütasyondur.",
+      "Mertebesi 4'tür ve tek permütasyondur.",
+      "Mertebesi 3'tür ve tek permütasyondur.",
+      "Mertebesi 24'tür ve çift permütasyondur.",
+      "Mertebesi 2'dir ve tek permütasyondur."
+     ],
+     "a": 1,
+     "e": "k uzunluklu devrin mertebesi k'dir: 4. (1 2 3 4) = (1 4)(1 3)(1 2) biçiminde 3 yer değiştirmeye ayrılır; 3 tek olduğundan permütasyon tektir ve A₄ alterne grubuna ait değildir. 'Devir uzunluğu çift ⇒ çift permütasyon' düşüncesi yanlıştır; işaret (−1)^(k − 1)'dir.",
+     "l": 2
+    },
+    {
+     "q": "Z₁₂'den Z₁₈'e kaç farklı grup homomorfizması tanımlanabilir?",
+     "o": [
+      "12",
+      "18",
+      "3",
+      "6",
+      "216"
+     ],
+     "a": 3,
+     "e": "Devirli gruptan homomorfizma, üretecin görüntüsüyle belirlenir. φ(1) = b ise 12·b ≡ 0 (mod 18) olmalıdır ⇒ 18 | 12b ⇒ 3 | 2b ⇒ 3 | b. b ∈ {0, 3, 6, 9, 12, 15}: 6 seçenek. Genel kural: Zₘ → Zₙ homomorfizma sayısı EBOB(m, n) = 6.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki halkalardan hangisi bir cisimdir?",
+     "o": [
+      "Z₇",
+      "Z₈",
+      "Z₉",
+      "Z₁₀",
+      "Z"
+     ],
+     "a": 0,
+     "e": "Zₙ ancak n asal iken cisimdir; çünkü bu durumda sıfırdan farklı her elemanın EBOB(a, n) = 1 olur ve tersi vardır. Z₈'de 2·4 = 0, Z₉'da 3·3 = 0, Z₁₀'da 2·5 = 0 sıfır bölenleri vardır. Z ise tamlık bölgesidir ama 2'nin çarpımsal tersi olmadığından cisim değildir.",
+     "l": 1
+    },
+    {
+     "q": "Z₁₂ halkasında sıfırdan farklı kaç tane sıfır bölen vardır?",
+     "o": [
+      "4",
+      "8",
+      "6",
+      "11",
+      "7"
+     ],
+     "a": 4,
+     "e": "Zₙ'de sıfırdan farklı bir eleman ya birimdir (EBOB(a, n) = 1) ya da sıfır bölendir. Birimler φ(12) = 4 tanedir: 1, 5, 7, 11. Sıfırdan farklı 11 elemandan 4'ü çıkarılırsa 7 sıfır bölen kalır: 2, 3, 4, 6, 8, 9, 10. 8, sıfırı da saymaktır.",
+     "l": 3
+    },
+    {
+     "q": "Z₁₂ halkasında 7 elemanının çarpımsal tersi aşağıdakilerden hangisidir?",
+     "o": [
+      "5",
+      "11",
+      "1",
+      "7",
+      "Tersi yoktur"
+     ],
+     "a": 3,
+     "e": "EBOB(7, 12) = 1 olduğundan ters vardır. 7·7 = 49 = 4·12 + 1 ≡ 1 (mod 12); 7 kendi tersidir. Aslında Z₁₂'nin bütün birimleri (1, 5, 7, 11) kendi tersidir. 5 seçeneği 7 + 5 = 12 ≡ 0 olduğundan toplamsal terstir.",
+     "l": 2
+    },
+    {
+     "q": "Z tam sayılar halkasında 12 ve 18 tarafından üretilen ideal ⟨12, 18⟩ aşağıdakilerden hangisine eşittir?",
+     "o": [
+      "36Z",
+      "6Z",
+      "3Z",
+      "2Z",
+      "216Z"
+     ],
+     "a": 1,
+     "e": "Z bir esas ideal bölgesidir; ⟨a, b⟩ = ⟨EBOB(a, b)⟩. EBOB(12, 18) = 6 olduğundan ideal 6Z'dir. 36Z (EKOK) ise iki idealin kesişimi 12Z ∩ 18Z'dir; toplamla kesişimi karıştırmamak gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki polinomlardan hangisi p(x) olarak alındığında Z₃[x]/(p(x)) bölüm halkası bir cisim olur?",
+     "o": [
+      "x² + 2",
+      "x² + x + 1",
+      "x² + 1",
+      "x² + 2x + 1",
+      "x²"
+     ],
+     "a": 2,
+     "e": "F[x]/(p(x)) cisimdir ⇔ p(x), F üzerinde indirgenemez. İkinci dereceden polinom, ancak Z₃'te kökü yoksa indirgenemez. x² + 1: 0 → 1, 1 → 2, 2 → 5 ≡ 2; kökü yok, indirgenemez ve 9 elemanlı cisim verir. x² + 2 ≡ x² − 1'in kökleri ±1; x² + x + 1'in kökü 1; x² + 2x + 1 = (x + 1)²; x²'nin kökü 0.",
+     "l": 3
+    },
+    {
+     "q": "Z₄ × Z₆ halkasının karakteristiği kaçtır?",
+     "o": [
+      "12",
+      "24",
+      "6",
+      "4",
+      "2"
+     ],
+     "a": 0,
+     "e": "Karakteristik, n·(1, 1) = (0, 0) olan en küçük pozitif n'dir. n, hem 4'ün hem 6'nın katı olmalıdır: EKOK(4, 6) = 12. 24 eleman sayısıdır; karakteristik ile eleman sayısı karıştırılmamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "2⁷⁰ + 3⁷⁰ sayısının 13 ile bölümünden kalan kaçtır?",
+     "o": [
+      "0",
+      "1",
+      "3",
+      "10",
+      "12"
+     ],
+     "a": 0,
+     "e": "Fermat: 2¹² ≡ 1 (mod 13) ⇒ 2⁷⁰ = 2⁶⁰·2¹⁰ ≡ 2¹⁰ = 1024 ≡ 1024 − 1014 = 10. 3³ = 27 ≡ 1 (mod 13) ⇒ 3⁷⁰ = 3⁶⁹·3 ≡ 3. Toplam 10 + 3 = 13 ≡ 0. 10 ve 3 seçenekleri yalnız tek terimin kalanıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sayılardan hangisi asaldır?",
+     "o": [
+      "91",
+      "127",
+      "119",
+      "133",
+      "143"
+     ],
+     "a": 1,
+     "e": "√127 < 12 olduğundan 2, 3, 5, 7, 11 ile bölünmediğini görmek yeterlidir; 127 asaldır (2⁷ − 1, bir Mersenne asalı). 91 = 7·13, 119 = 7·17, 133 = 7·19, 143 = 11·13. 7'ye bölünebilme denetimi çoğu çeldiriciyi eler.",
+     "l": 1
+    },
+    {
+     "q": "n tek bir tam sayı olmak üzere n² − 1 sayısı aşağıdakilerden hangisine her zaman tam bölünür?",
+     "o": [
+      "16",
+      "3",
+      "6",
+      "8",
+      "12"
+     ],
+     "a": 3,
+     "e": "n² − 1 = (n − 1)(n + 1) ardışık iki çift sayının çarpımıdır; bunlardan biri 4'e bölünür, dolayısıyla çarpım 2·4 = 8'e bölünür. n = 3 için n² − 1 = 8 olduğundan 16, 3, 6 ve 12 her zaman bölen değildir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Diophantus denklemlerinden hangisinin tam sayılarda çözümü vardır?",
+     "o": [
+      "15x + 21y = 7",
+      "6x + 9y = 10",
+      "4x + 10y = 5",
+      "14x + 21y = 12",
+      "12x + 18y = 30"
+     ],
+     "a": 4,
+     "e": "ax + by = c'nin tam sayı çözümü olması için EBOB(a, b) | c gerekir ve yeterlidir. EBOB(12, 18) = 6 ve 6 | 30; örneğin x = 1, y = 1 çözümdür. Diğerlerinde EBOB'lar 3, 3, 2 ve 7'dir ve sırasıyla 7, 10, 5, 12'yi bölmez.",
+     "l": 2
+    },
+    {
+     "q": "(Z₂₄, +) grubunda 18 elemanının ürettiği ⟨18⟩ alt grubu kaç elemanlıdır?",
+     "o": [
+      "18",
+      "6",
+      "4",
+      "3",
+      "8"
+     ],
+     "a": 2,
+     "e": "⟨k⟩ alt grubunun eleman sayısı k'nin mertebesidir: 24/EBOB(18, 24) = 24/6 = 4. Alt grup {0, 18, 12, 6} = ⟨6⟩'dır. 6 seçeneği EBOB değerini eleman sayısı sanmaktır.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "imat_geometri",
+   "title": "Analitik Geometri ve Geometri",
+   "minutes": 9,
+   "summary": [
+    [
+     "Doğru denklemleri",
+     "Eğimi m olan ve (x₀, y₀)'dan geçen doğru y − y₀ = m(x − x₀). Paralel doğruların eğimleri eşit, dik doğruların eğimleri çarpımı −1'dir. (x₀, y₀) noktasının ax + by + c = 0 doğrusuna uzaklığı |ax₀ + by₀ + c|/√(a² + b²). İki doğru arasındaki açı tan θ = |(m₁ − m₂)/(1 + m₁m₂)|."
+    ],
+    [
+     "Çember",
+     "(x − a)² + (y − b)² = r². Genel biçim x² + y² + Dx + Ey + F = 0'da merkez (−D/2, −E/2), r² = (D² + E²)/4 − F. Dış noktadan çizilen teğet uzunluğunun karesi, noktanın denklemde yerine yazılmasıyla elde edilen değerdir (noktanın kuvveti)."
+    ],
+    [
+     "Konikler",
+     "Elips x²/a² + y²/b² = 1 (a > b): c² = a² − b², e = c/a < 1, odaklara uzaklıklar toplamı 2a. Hiperbol x²/a² − y²/b² = 1: c² = a² + b², e > 1, uzaklıklar farkı 2a, asimptotlar y = ±(b/a)x. Parabol y² = 4px: odak (p, 0), doğrultman x = −p, e = 1; parabol üzerindeki noktanın odağa uzaklığı x + p."
+    ],
+    [
+     "Genel ikinci derece denklem",
+     "Ax² + Bxy + Cy² + Dx + Ey + F = 0 için (dejenere olmayan durumda) B² − 4AC < 0 elips (çember dâhil), = 0 parabol, > 0 hiperboldür. Bxy terimi eksenlerin döndürülmesiyle yok edilir."
+    ],
+    [
+     "Vektörler",
+     "u · v = |u||v|cos θ; u × v'nin uzunluğu |u||v|sin θ olup u ve v'nin oluşturduğu paralelkenarın alanıdır; üçgen alanı bunun yarısıdır. Karma çarpım u · (v × w), satırları u, v, w olan determinanttır; mutlak değeri paralelyüzlünün hacmidir ve sıfırsa vektörler aynı düzlemdedir."
+    ],
+    [
+     "Uzayda doğru ve düzlem",
+     "Düzlem: a(x − x₀) + b(y − y₀) + c(z − z₀) = 0, normal (a, b, c). Eksenleri a, b, c'de kesen düzlem x/a + y/b + z/c = 1. Noktanın düzleme uzaklığı |ax₀ + by₀ + cz₀ + d|/√(a² + b² + c²). Doğru: (x, y, z) = P + t·d. Aykırı doğrular arası uzaklık |PQ · (d₁ × d₂)|/|d₁ × d₂|."
+    ],
+    [
+     "Dönüşüm geometrisi",
+     "İzometriler uzaklığı korur: öteleme, dönme, yansıma ve kaymalı yansıma. Kesişen iki doğruya göre ardışık yansıma, kesişim noktası etrafında aradaki açının iki katı kadar dönmedir; paralel iki doğruya göre ardışık yansıma, aradaki uzaklığın iki katı kadar ötelemedir. k oranlı homotetide uzunluklar |k|, alanlar k² katına çıkar."
+    ],
+    [
+     "Öklid dışı geometriler",
+     "Öklid'in beşinci (paralellik) postulatı, Playfair biçiminde 'doğru dışındaki bir noktadan tek paralel çizilir' der. Hiperbolik geometride sonsuz paralel vardır ve üçgen iç açıları toplamı 180°'den küçüktür; eliptik (küresel) geometride paralel yoktur ve toplam 180°'den büyüktür. Küresel üçgenin alanı R²(A + B + C − π)'dir."
+    ]
+   ],
+   "mustKnow": [
+    "Noktanın doğruya uzaklığı: |ax₀ + by₀ + c|/√(a² + b²).",
+    "Dik doğrular: m₁·m₂ = −1; paralel: m₁ = m₂.",
+    "Elips: c² = a² − b²; hiperbol: c² = a² + b²; e = c/a.",
+    "Parabol y² = 4px: odak (p, 0), doğrultman x = −p; odak uzaklığı x + p.",
+    "B² − 4AC: negatif elips, sıfır parabol, pozitif hiperbol.",
+    "|u × v| paralelkenar alanı; |u · (v × w)| paralelyüzlü hacmi.",
+    "Eksen kesenleri a, b, c olan düzlem: x/a + y/b + z/c = 1.",
+    "Orijin etrafında 90° dönme: (x, y) → (−y, x); y = x'e göre yansıma: (x, y) → (y, x).",
+    "Kesişen iki doğruya göre iki yansıma = açının iki katı kadar dönme.",
+    "Hiperbolik: açılar toplamı < 180°; küresel: > 180°."
+   ],
+   "haps": [
+    {
+     "f": "x² + y² − 6x + 4y − 12 = 0 çemberinin merkezi ve yarıçapı?",
+     "b": "Merkez (3, −2), r = 5",
+     "hot": true
+    },
+    {
+     "f": "x²/25 + y²/9 = 1 elipsinin dış merkezliği?",
+     "b": "c = 4, e = 4/5"
+    },
+    {
+     "f": "y² = 12x parabolünün odağı ve doğrultmanı?",
+     "b": "Odak (3, 0), doğrultman x = −3"
+    },
+    {
+     "f": "Aralarında 30° açı olan iki doğruya göre ardışık yansıma?",
+     "b": "Kesişim noktası etrafında 60° dönme",
+     "hot": true
+    },
+    {
+     "f": "x² + 4xy + y² = 1 hangi koniktir?",
+     "b": "B² − 4AC = 16 − 4 = 12 > 0 ⇒ hiperbol"
+    },
+    {
+     "f": "Hiperbolik geometride üçgenin iç açıları toplamı?",
+     "b": "180°'den küçüktür (açı eksiği alanla orantılı)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "(3, 4) noktasının 3x + 4y − 5 = 0 doğrusuna uzaklığı kaç birimdir?",
+     "o": [
+      "5",
+      "20",
+      "3",
+      "4",
+      "4/5"
+     ],
+     "a": 3,
+     "e": "d = |3·3 + 4·4 − 5|/√(3² + 4²) = |20|/5 = 4. 20, paydayı unutmaktan; 5 ise yalnız normun değerini yazmaktan gelir.",
+     "l": 1
+    },
+    {
+     "q": "(1, 2) noktasından geçen ve 2x − y + 3 = 0 doğrusuna dik olan doğrunun denklemi aşağıdakilerden hangisidir?",
+     "o": [
+      "x + 2y − 5 = 0",
+      "2x − y = 0",
+      "x − 2y + 3 = 0",
+      "2x + y − 4 = 0",
+      "x + 2y − 3 = 0"
+     ],
+     "a": 0,
+     "e": "Verilen doğrunun eğimi 2'dir; dik doğrunun eğimi −1/2. y − 2 = −(1/2)(x − 1) ⇒ 2y − 4 = −x + 1 ⇒ x + 2y − 5 = 0. 2x − y = 0 paralel doğrudur; x + 2y − 3 = 0 doğru eğime sahip ama (1, 2)'den geçmez.",
+     "l": 1
+    },
+    {
+     "q": "y = 2x ve y = −3x doğruları arasındaki dar açının ölçüsü kaç derecedir?",
+     "o": [
+      "30",
+      "45",
+      "60",
+      "75",
+      "90"
+     ],
+     "a": 1,
+     "e": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = |(2 − (−3))/(1 + 2·(−3))| = |5/(−5)| = 1 ⇒ θ = 45°. Eğimlerin çarpımı −6 olduğundan doğrular dik değildir; 90° çeldiricidir.",
+     "l": 2
+    },
+    {
+     "q": "x² + y² − 6x + 4y − 12 = 0 çemberinin yarıçapı kaç birimdir?",
+     "o": [
+      "√12",
+      "25",
+      "√13",
+      "4",
+      "5"
+     ],
+     "a": 4,
+     "e": "Tam kareye tamamlama: (x − 3)² + (y + 2)² = 12 + 9 + 4 = 25 ⇒ merkez (3, −2), r = 5. √12, sabit terimi doğrudan yarıçap karesi sanmaktır; 25 ise r² ile r'yi karıştırmaktır.",
+     "l": 1
+    },
+    {
+     "q": "(8, 2) noktasından x² + y² − 6x + 4y − 12 = 0 çemberine çizilen teğet parçasının uzunluğu kaç birimdir?",
+     "o": [
+      "16",
+      "5",
+      "4",
+      "√41",
+      "3"
+     ],
+     "a": 2,
+     "e": "Noktanın çembere göre kuvveti, koordinatların denklemde yerine yazılmasıyla bulunur: 64 + 4 − 48 + 8 − 12 = 16. Teğet uzunluğu √16 = 4. Geometrik kontrol: merkeze uzaklık √(5² + 4²) = √41, teğet² = 41 − 25 = 16. √41 merkeze olan uzaklıktır.",
+     "l": 3
+    },
+    {
+     "q": "x²/25 + y²/9 = 1 elipsinin dış merkezliği (eksantrisitesi) kaçtır?",
+     "o": [
+      "3/5",
+      "5/4",
+      "4/5",
+      "3/4",
+      "√34/5"
+     ],
+     "a": 2,
+     "e": "a = 5, b = 3; elipste c² = a² − b² = 16 ⇒ c = 4. e = c/a = 4/5. 5/4 değeri e > 1 olacağından elips için imkânsızdır; √34/5, hiperbol formülünü (c² = a² + b²) uygulamaktan doğar.",
+     "l": 1
+    },
+    {
+     "q": "x²/16 − y²/9 = 1 hiperbolü için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Asimptotları y = ±(3/4)x, dış merkezliği 5/4'tür.",
+      "Asimptotları y = ±(4/3)x, dış merkezliği 5/4'tür.",
+      "Asimptotları y = ±(3/4)x, dış merkezliği 5/3'tür.",
+      "Asimptotları y = ±(3/4)x, dış merkezliği √7/4'tür.",
+      "Asimptotları y = ±(9/16)x, dış merkezliği 5/4'tür."
+     ],
+     "a": 0,
+     "e": "a = 4, b = 3; asimptotlar y = ±(b/a)x = ±(3/4)x. Hiperbolde c² = a² + b² = 25 ⇒ c = 5, e = c/a = 5/4. √7/4 elips formülüyle (c² = a² − b²), 9/16 ise a² ve b²'yi oran olarak almakla bulunur.",
+     "l": 2
+    },
+    {
+     "q": "y² = 12x parabolü üzerindeki apsisi 6 olan noktanın parabolün odağına uzaklığı kaç birimdir?",
+     "o": [
+      "6",
+      "9",
+      "3",
+      "6√2",
+      "12"
+     ],
+     "a": 1,
+     "e": "y² = 4px ⇒ 4p = 12 ⇒ p = 3; odak (3, 0), doğrultman x = −3. Parabol tanımı gereği noktanın odağa uzaklığı doğrultmana uzaklığına eşittir: 6 − (−3) = 9. Doğrudan kontrol: y² = 72, uzaklık √((6 − 3)² + 72) = √81 = 9.",
+     "l": 2
+    },
+    {
+     "q": "x² + 4xy + y² = 1 denkleminin belirttiği konik aşağıdakilerden hangisidir?",
+     "o": [
+      "Elips",
+      "Çember",
+      "Parabol",
+      "Hiperbol",
+      "Bir çift paralel doğru"
+     ],
+     "a": 3,
+     "e": "A = 1, B = 4, C = 1 için ayırt edici B² − 4AC = 16 − 4 = 12 > 0'dır; konik hiperboldür. Eksenler 45° döndürülürse denklem 3X² − Y² = 1 biçimini alır ve bu açıkça bir hiperboldür. x² ve y² katsayılarının eşit olması, xy terimi varken çember sonucunu vermez.",
+     "l": 3
+    },
+    {
+     "q": "u = (1, 2, 3) ve v = (2, 0, 1) vektörlerinin belirlediği üçgenin alanı kaç birim karedir?",
+     "o": [
+      "3√5",
+      "√45",
+      "5/2",
+      "√29/2",
+      "3√5/2"
+     ],
+     "a": 4,
+     "e": "u × v = (2·1 − 3·0, 3·2 − 1·1, 1·0 − 2·2) = (2, 5, −4). |u × v| = √(4 + 25 + 16) = √45 = 3√5; bu paralelkenarın alanıdır. Üçgen alanı yarısı, 3√5/2'dir. 3√5 (= √45) ikiye bölmeyi unutmaktır.",
+     "l": 3
+    },
+    {
+     "q": "(1, 0, 2), (0, 1, 1) ve (2, 1, 0) vektörlerinin belirlediği paralelyüzlünün hacmi kaç birim küptür?",
+     "o": [
+      "5",
+      "−5",
+      "3",
+      "1",
+      "5/6"
+     ],
+     "a": 0,
+     "e": "Hacim karma çarpımın mutlak değeridir: det [[1, 0, 2], [0, 1, 1], [2, 1, 0]] = 1·(0 − 1) − 0 + 2·(0 − 2) = −5 ⇒ hacim 5. −5 işaretli değerdir, hacim negatif olamaz. 5/6, aynı vektörlerin belirlediği dörtyüzlünün hacmidir.",
+     "l": 2
+    },
+    {
+     "q": "Koordinat eksenlerini (1, 0, 0), (0, 2, 0) ve (0, 0, 3) noktalarında kesen düzlemin denklemi aşağıdakilerden hangisidir?",
+     "o": [
+      "x + 2y + 3z = 6",
+      "x + y + z = 6",
+      "6x + 3y + 2z = 6",
+      "3x + 2y + z = 6",
+      "6x + 3y + 2z = 1"
+     ],
+     "a": 2,
+     "e": "Eksen kesenleri biçimi: x/1 + y/2 + z/3 = 1. Her iki taraf 6 ile çarpılırsa 6x + 3y + 2z = 6. Kontrol: (0, 2, 0) için 6 = 6. x + 2y + 3z = 6 seçeneği katsayı ile kesenleri karıştırmaktır.",
+     "l": 1
+    },
+    {
+     "q": "Orijinin 2x − y + 2z = 9 düzlemine uzaklığı kaç birimdir?",
+     "o": [
+      "9",
+      "1",
+      "9/5",
+      "√3",
+      "3"
+     ],
+     "a": 4,
+     "e": "d = |2·0 − 0 + 2·0 − 9|/√(4 + 1 + 4) = 9/3 = 3. 9 normun değerini unutmaktır; 9/5 ise yalnız iki bileşenin normunu (√5) kullanmaktan doğar.",
+     "l": 1
+    },
+    {
+     "q": "(x, y, z) = (1, 2, 3) + t·(1, −1, 2) doğrusunun x + y + z = 12 düzlemini kestiği nokta aşağıdakilerden hangisidir?",
+     "o": [
+      "(3, 0, 7)",
+      "(2, 1, 5)",
+      "(5, −2, 11)",
+      "(4, −1, 9)",
+      "(4, 1, 7)"
+     ],
+     "a": 3,
+     "e": "Doğrunun genel noktası (1 + t, 2 − t, 3 + 2t) düzlemde yerine yazılır: 6 + 2t = 12 ⇒ t = 3. Nokta (4, −1, 9); kontrol 4 − 1 + 9 = 12. (3, 0, 7) t = 2'ye karşılık gelir ve toplamı 10'dur. (4, 1, 7) doğru üzerinde değildir.",
+     "l": 3
+    },
+    {
+     "q": "x + y = 1 ve y + z = 2 düzlemleri arasındaki açının ölçüsü kaç derecedir?",
+     "o": [
+      "45",
+      "60",
+      "30",
+      "90",
+      "120"
+     ],
+     "a": 1,
+     "e": "Düzlemler arasındaki açı normaller arasındaki açıdır: n₁ = (1, 1, 0), n₂ = (0, 1, 1). cos θ = (n₁ · n₂)/(|n₁||n₂|) = 1/(√2·√2) = 1/2 ⇒ θ = 60°. 120° bütünler açıdır; düzlemler arası açı dar açı olarak verilir.",
+     "l": 2
+    },
+    {
+     "q": "L₁: (x, y, z) = (1, 0, 0) + t·(1, 1, 0) ve L₂: (x, y, z) = (0, 0, 1) + s·(1, −1, 0) aykırı doğruları arasındaki en kısa uzaklık kaç birimdir?",
+     "o": [
+      "√2",
+      "2",
+      "1/2",
+      "√3",
+      "1"
+     ],
+     "a": 4,
+     "e": "d₁ × d₂ = (1, 1, 0) × (1, −1, 0) = (0, 0, −2). P = (1, 0, 0), Q = (0, 0, 1) için PQ = (−1, 0, 1). Uzaklık |PQ · (d₁ × d₂)|/|d₁ × d₂| = |−2|/2 = 1. Geometrik olarak L₁ z = 0, L₂ z = 1 düzlemindedir ve ortak dikmeleri z eksenine paraleldir. √2, |PQ|'yu uzaklık sanmaktır.",
+     "l": 3
+    },
+    {
+     "q": "(2, −1) noktası orijin etrafında pozitif yönde 90° döndürüldüğünde elde edilen nokta aşağıdakilerden hangisidir?",
+     "o": [
+      "(−1, −2)",
+      "(−2, 1)",
+      "(1, −2)",
+      "(1, 2)",
+      "(−1, 2)"
+     ],
+     "a": 3,
+     "e": "Pozitif yönde 90° dönme (x, y) → (−y, x) kuralıyla (2, −1) → (1, 2). (−1, −2) negatif yönde (saat yönünde) dönmenin sonucudur; (−2, 1) ise orijine göre simetriktir (180°).",
+     "l": 1
+    },
+    {
+     "q": "Düzlemde O noktasında kesişen ve aralarındaki açı 30° olan d₁ ve d₂ doğruları veriliyor. Önce d₁'e, sonra d₂'ye göre yansıma uygulanmasıyla elde edilen bileşke dönüşüm aşağıdakilerden hangisidir?",
+     "o": [
+      "O merkezli 30° dönme",
+      "O noktasına göre yansıma",
+      "O merkezli 60° dönme",
+      "d₁'e dik bir doğruya göre yansıma",
+      "Öteleme"
+     ],
+     "a": 2,
+     "e": "Kesişen iki doğruya göre ardışık yansımaların bileşkesi, kesişim noktası etrafında doğrular arasındaki açının iki katı kadar (yönü d₁'den d₂'ye) dönmedir: 2·30° = 60°. İki yansımanın bileşkesi yönü korur; bu yüzden tek bir yansıma olamaz. Öteleme yalnız doğrular paralel olduğunda elde edilir.",
+     "l": 2
+    },
+    {
+     "q": "Birbirine paralel ve aralarındaki uzaklık 4 birim olan iki doğruya göre ardışık yansıma uygulanıyor. Bileşke dönüşüm aşağıdakilerden hangisidir?",
+     "o": [
+      "Doğrulara dik yönde 4 birimlik öteleme",
+      "Doğrulara dik yönde 8 birimlik öteleme",
+      "Doğrulara paralel yönde 8 birimlik öteleme",
+      "180°'lik dönme",
+      "Kaymalı yansıma"
+     ],
+     "a": 1,
+     "e": "Paralel iki doğruya göre ardışık yansıma, doğrulara dik yönde ve aralarındaki uzaklığın iki katı kadar ötelemedir: 2·4 = 8. Bir noktayı ilk doğruya göre yansıtıp sonra ikinciye göre yansıtarak doğrulanabilir; örneğin x = 0 ve x = 4 doğrularında (a, b) → (−a, b) → (8 + a, b).",
+     "l": 2
+    },
+    {
+     "q": "Düzlemin yönü tersine çeviren ve hiçbir sabit noktası olmayan izometrisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Kaymalı yansıma",
+      "Öteleme",
+      "Dönme",
+      "Doğruya göre yansıma",
+      "Noktaya göre yansıma"
+     ],
+     "a": 0,
+     "e": "Düzlem izometrileri dört türdür. Öteleme ve dönme yönü korur; yansıma ve kaymalı yansıma yönü tersine çevirir. Doğruya göre yansımanın, ekseni üzerindeki noktalar sabittir. Kaymalı yansıma (yansıma + eksene paralel öteleme) ise yönü ters çevirir ve hiçbir noktayı sabit bırakmaz. Noktaya göre yansıma 180° dönmedir.",
+     "l": 3
+    },
+    {
+     "q": "Alanı 5 birim kare olan bir üçgene, merkezi orijin ve oranı −2 olan homoteti uygulanıyor. Görüntü üçgenin alanı kaç birim karedir?",
+     "o": [
+      "20",
+      "−20",
+      "10",
+      "−10",
+      "40"
+     ],
+     "a": 0,
+     "e": "Homotetide uzunluklar |k|, alanlar k² katına çıkar: 5·(−2)² = 20. Negatif oran yalnızca şeklin merkeze göre ters tarafa düşmesi (180° dönme ile birleşmesi) anlamına gelir; alan negatif olamaz. 10 uzunluk oranını alana uygulamaktır.",
+     "l": 1
+    },
+    {
+     "q": "(3, 1) noktası (1, 1) noktası etrafında pozitif yönde 90° döndürülürse elde edilen nokta aşağıdakilerden hangisidir?",
+     "o": [
+      "(−1, 3)",
+      "(1, −1)",
+      "(−1, 1)",
+      "(1, 3)",
+      "(3, 3)"
+     ],
+     "a": 3,
+     "e": "Merkezi orijine taşıyalım: (3, 1) − (1, 1) = (2, 0). 90° dönme: (2, 0) → (0, 2). Geri taşıma: (0, 2) + (1, 1) = (1, 3). (−1, 3), noktayı orijin etrafında döndürmekten ((3, 1) → (−1, 3)) doğan hatadır; dönme merkezi farklıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öklid dışı geometrilerle ilgili verilen ifadelerden hangileri doğrudur?\nI. Hiperbolik geometride bir doğrunun dışındaki bir noktadan bu doğruya sonsuz sayıda paralel çizilebilir.\nII. Küresel geometride bir üçgenin iç açıları toplamı 180°'den büyüktür.\nIII. Hiperbolik geometride iç açıları eşit olan iki üçgen eş olmak zorunda değildir.",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "I doğrudur; hiperbolik geometrinin paralellik aksiyomudur. II doğrudur; küresel üçgende açı fazlası (A + B + C − π) pozitiftir ve alanla orantılıdır. III yanlıştır: Hiperbolik geometride (küresel geometride de) açı eksiği alanı belirlediğinden, açıları eşit üçgenler eştir; benzer ama eş olmayan üçgen yalnız Öklid geometrisinde vardır.",
+     "l": 2
+    },
+    {
+     "q": "Yarıçapı 1 birim olan bir küre üzerinde iç açılarının her biri 90° olan küresel üçgenin alanı kaç birim karedir?",
+     "o": [
+      "π",
+      "3π/2",
+      "π/4",
+      "2π",
+      "π/2"
+     ],
+     "a": 4,
+     "e": "Girard teoremine göre R yarıçaplı kürede küresel üçgenin alanı R²(A + B + C − π)'dir. 1²·(3π/2 − π) = π/2. Bu üçgen küre yüzeyinin (4π) sekizde biridir; örneğin ekvator ile iki dik meridyenin oluşturduğu üçgen. 3π/2 açıların toplamını alan sanmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Öklid'in beşinci (paralellik) postulatına denk bir önerme değildir?",
+     "o": [
+      "Bir doğrunun dışındaki bir noktadan bu doğruya bir ve yalnız bir paralel çizilebilir.",
+      "Her üçgenin iç açılarının toplamı 180°'dir.",
+      "Bütün dik açılar birbirine eşittir.",
+      "Benzer olup eş olmayan iki üçgen vardır.",
+      "Bir doğruya eşit uzaklıktaki noktaların kümesi bir doğrudur."
+     ],
+     "a": 2,
+     "e": "'Bütün dik açılar eşittir' Öklid'in dördüncü postulatıdır ve paralellikten bağımsızdır; hiperbolik ve küresel geometride de geçerlidir. Playfair aksiyomu, üçgen açılarının 180° olması, benzer-eş olmayan üçgenlerin varlığı (Wallis) ve eş uzaklık eğrisinin doğru olması, mutlak geometri içinde beşinci postulata denktir.",
+     "l": 3
+    },
+    {
+     "q": "(1, 2) noktasının x + y = 5 doğrusuna göre yansıması aşağıdakilerden hangisidir?",
+     "o": [
+      "(3, 4)",
+      "(4, 3)",
+      "(2, 1)",
+      "(−1, −2)",
+      "(4, 4)"
+     ],
+     "a": 0,
+     "e": "Yansıma noktası P' = (a, b) olsun. PP' doğruya dik olmalı: (a − 1, b − 2) ∥ (1, 1) ⇒ a − 1 = b − 2. Orta nokta doğru üzerinde: (1 + a)/2 + (2 + b)/2 = 5 ⇒ a + b = 7. Çözüm a = 3, b = 4. Pratik kural: x + y = c doğrusuna göre (x, y) → (c − y, c − x) = (5 − 2, 5 − 1) = (3, 4). (2, 1), y = x'e göre yansımadır.",
+     "l": 3
+    },
+    {
+     "q": "x²/25 + y²/16 = 1 elipsi üzerindeki herhangi bir P noktasının iki odağa uzaklıkları toplamı kaç birimdir?",
+     "o": [
+      "8",
+      "10",
+      "6",
+      "5",
+      "20"
+     ],
+     "a": 1,
+     "e": "Elipsin tanımı gereği odaklara uzaklıklar toplamı sabittir ve büyük eksen uzunluğu 2a'ya eşittir: a = 5 ⇒ 10. 6 iki odak arası uzaklıktır (c = 3, 2c = 6); 8 küçük eksen uzunluğudur.",
+     "l": 1
+    },
+    {
+     "q": "Kutupsal koordinatlarda r = 4·cos θ denklemi Kartezyen koordinatlarda aşağıdakilerden hangisini belirtir?",
+     "o": [
+      "Merkezi (4, 0), yarıçapı 4 olan çember",
+      "Merkezi orijin, yarıçapı 4 olan çember",
+      "x = 4 doğrusu",
+      "Merkezi (0, 2), yarıçapı 2 olan çember",
+      "Merkezi (2, 0), yarıçapı 2 olan çember"
+     ],
+     "a": 4,
+     "e": "Her iki taraf r ile çarpılır: r² = 4r·cos θ ⇒ x² + y² = 4x ⇒ (x − 2)² + y² = 4. Merkez (2, 0), yarıçap 2; çember orijinden geçer. r·cos θ = 4 olsaydı x = 4 doğrusu elde edilirdi; sin θ ile yazılsaydı merkez (0, 2) olurdu.",
+     "l": 2
+    },
+    {
+     "q": "x = 3·cos t, y = 2·sin t (0 ≤ t < 2π) parametrik denklemleriyle verilen eğri aşağıdakilerden hangisidir?",
+     "o": [
+      "x² + y² = 13 çemberi",
+      "x²/9 − y²/4 = 1 hiperbolü",
+      "x²/9 + y²/4 = 1 elipsi",
+      "x²/4 + y²/9 = 1 elipsi",
+      "y² = 4x/3 parabolü"
+     ],
+     "a": 2,
+     "e": "cos t = x/3, sin t = y/2 ve cos²t + sin²t = 1 ⇒ x²/9 + y²/4 = 1. Büyük ekseni x ekseni üzerinde olan bir elipstir. x²/4 + y²/9 = 1 katsayıları yer değiştirmektir; hiperbol için cosh-sinh ya da sec-tan parametrizasyonu gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Köşeleri A(1, 1), B(4, 2) ve C(2, 5) olan üçgenin alanı kaç birim karedir?",
+     "o": [
+      "11",
+      "13/2",
+      "5",
+      "11/2",
+      "7"
+     ],
+     "a": 3,
+     "e": "Alan = (1/2)|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = (1/2)|1·(2 − 5) + 4·(5 − 1) + 2·(1 − 2)| = (1/2)|−3 + 16 − 2| = 11/2. 11, 1/2 katsayısını unutmaktır. Vektörel olarak AB = (3, 1), AC = (1, 4) ve (1/2)|3·4 − 1·1| = 11/2.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "imat_diferansiyel",
+   "title": "Diferansiyel Denklemler",
+   "minutes": 9,
+   "summary": [
+    [
+     "Temel kavramlar",
+     "Diferansiyel denklemin mertebesi içerdiği en yüksek türevin mertebesi, derecesi ise (polinom biçimindeyse) bu türevin kuvvetidir. y ve türevleri birinci dereceden ve birbiriyle çarpılmamış olarak yer alıyorsa denklem lineerdir. n. mertebe denklemin genel çözümü n keyfî sabit içerir; başlangıç koşulları bu sabitleri belirler."
+    ],
+    [
+     "Değişkenlerine ayrılabilen denklemler",
+     "y' = f(x)·g(y) biçimindeki denklemler dy/g(y) = f(x) dx yazılıp iki taraf integre edilerek çözülür. g(y₀) = 0 olan sabit çözümler ayrıca kontrol edilmelidir; bölme sırasında kaybolabilirler."
+    ],
+    [
+     "Birinci mertebe lineer denklem",
+     "y' + P(x)y = Q(x) denkleminde integrasyon çarpanı μ = e^(∫P dx)'tir. (μy)' = μQ ⇒ y = (1/μ)[∫μQ dx + C]. Örneğin y' + 2y = 4 için μ = e^(2x) ve genel çözüm y = 2 + Ce^(−2x)."
+    ],
+    [
+     "Tam diferansiyel, homojen ve Bernoulli",
+     "M dx + N dy = 0 denklemi ∂M/∂y = ∂N/∂x ise tamdır; çözüm F(x, y) = C, Fₓ = M, F_y = N. y' = f(y/x) biçimindeki homojen denklemde y = vx dönüşümü değişkenleri ayırır. Bernoulli denklemi y' + Py = Qyⁿ, v = y^(1 − n) dönüşümüyle lineer denkleme indirgenir."
+    ],
+    [
+     "Sabit katsayılı homojen ikinci mertebe",
+     "ay'' + by' + cy = 0 için karakteristik denklem ar² + br + c = 0. Farklı reel kökler: y = C₁e^(r₁x) + C₂e^(r₂x). Çakışık kök: y = (C₁ + C₂x)e^(rx). Karmaşık kökler α ± βi: y = e^(αx)(C₁cos βx + C₂sin βx)."
+    ],
+    [
+     "Homojen olmayan denklem",
+     "Genel çözüm y = y_h + y_p'dir. Belirsiz katsayılar yönteminde sağ taraf polinom, üstel, sinüs-kosinüs ise y_p aynı türde seçilir; seçilen terim homojen çözümde varsa x (çakışık kökte x²) ile çarpılır. Parametrelerin değişimi yöntemi her sağ taraf için geçerlidir; Wronskiyen W = y₁y₂' − y₂y₁' kullanılır."
+    ],
+    [
+     "Wronskiyen ve çözüm uzayı",
+     "n. mertebe lineer homojen denklemin çözümleri n boyutlu bir vektör uzayı oluşturur. İki çözüm ancak Wronskiyenleri sıfırdan farklıysa lineer bağımsızdır ve temel çözüm kümesi oluşturur. Euler-Cauchy denkleminde (x²y'' + axy' + by = 0) y = xʳ denenir."
+    ],
+    [
+     "Uygulamalar",
+     "Üstel büyüme-azalma y' = ky ⇒ y = y₀e^(kt); yarı ömür T için k = −ln 2/T. Newton soğuma yasası T' = −k(T − Tₒ). Karışım problemleri: (miktar)' = giriş hızı − çıkış hızı. Lojistik model P' = rP(1 − P/K): K taşıma kapasitesi, en hızlı büyüme P = K/2'de. Yay-kütle: my'' + cy' + ky = 0; c² < 4mk az sönümlü, = kritik, > aşırı sönümlü."
+    ],
+    [
+     "Varlık-teklik ve kararlılık",
+     "y' = f(x, y), y(x₀) = y₀ probleminde f ve ∂f/∂y başlangıç noktası civarında sürekli ise tek çözüm vardır (Picard). y' = f(y) otonom denkleminde f(yₑ) = 0 denge noktasıdır; f'(yₑ) < 0 ise kararlı, f'(yₑ) > 0 ise kararsızdır."
+    ]
+   ],
+   "mustKnow": [
+    "Mertebe: en yüksek türev; derece: o türevin kuvveti.",
+    "y' + Py = Q: integrasyon çarpanı e^(∫P dx).",
+    "Tam denklem testi: ∂M/∂y = ∂N/∂x.",
+    "Bernoulli y' + Py = Qyⁿ: v = y^(1 − n).",
+    "Karakteristik kökler: farklı reel → e^(r₁x), e^(r₂x); çift → (C₁ + C₂x)e^(rx); α ± βi → e^(αx)(C₁cos βx + C₂sin βx).",
+    "Sağ taraf homojen çözümle çakışırsa y_p, x (veya x²) ile çarpılır.",
+    "W(y₁, y₂) ≠ 0 ⇒ çözümler lineer bağımsız.",
+    "Yarı ömür: y = y₀(1/2)^(t/T).",
+    "Lojistik modelde en hızlı büyüme P = K/2'de.",
+    "Kritik sönüm: c² = 4mk."
+   ],
+   "haps": [
+    {
+     "f": "y'' − 5y' + 6y = 0 genel çözümü?",
+     "b": "y = C₁e^(2x) + C₂e^(3x)",
+     "hot": true
+    },
+    {
+     "f": "y'' + 2y' + 5y = 0 karakteristik kökleri?",
+     "b": "r = −1 ± 2i ⇒ y = e^(−x)(C₁cos 2x + C₂sin 2x)"
+    },
+    {
+     "f": "y' + P(x)y = Q(x) için integrasyon çarpanı?",
+     "b": "μ = e^(∫P dx)",
+     "hot": true
+    },
+    {
+     "f": "y'' − y = eˣ için y_p hangi biçimde seçilir?",
+     "b": "Axeˣ (eˣ homojen çözümde var); A = 1/2"
+    },
+    {
+     "f": "W(eˣ, e^(−x)) = ?",
+     "b": "−2 (sıfırdan farklı ⇒ bağımsız)"
+    },
+    {
+     "f": "Yarı ömrü 10 yıl olan 80 g madde 30 yılda kaç g kalır?",
+     "b": "80·(1/2)³ = 10 g"
+    }
+   ],
+   "questions": [
+    {
+     "q": "(y'')³ + (y')⁵ + y = x diferansiyel denkleminin mertebesi ve derecesi sırasıyla aşağıdakilerden hangisidir?",
+     "o": [
+      "2 ve 3",
+      "3 ve 2",
+      "2 ve 5",
+      "5 ve 2",
+      "1 ve 5"
+     ],
+     "a": 0,
+     "e": "Mertebe en yüksek türevin mertebesidir: y'' ⇒ 2. Derece, en yüksek mertebeli türevin kuvvetidir: (y'')³ ⇒ 3. (y')⁵'teki 5, daha düşük mertebeli türevin kuvveti olduğundan dereceyi belirlemez.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki diferansiyel denklemlerden hangisi lineerdir?",
+     "o": [
+      "y·y' = x",
+      "y'' + sin y = 0",
+      "y'' + x²y' + eˣy = sin x",
+      "(y')² + y = 0",
+      "y' = y² + x"
+     ],
+     "a": 2,
+     "e": "Lineer denklemde y ve türevleri yalnız birinci kuvvetten bulunur ve birbirleriyle çarpılmaz; katsayılar yalnız x'e bağlı olabilir. x², eˣ ve sin x katsayılar ya da sağ taraf olduğundan ilk denklem lineerdir. y·y', sin y, (y')² ve y² terimleri lineerliği bozar.",
+     "l": 1
+    },
+    {
+     "q": "y' = xy, y(0) = 2 başlangıç değer probleminin çözümü için y(2) kaçtır?",
+     "o": [
+      "e²",
+      "2e²",
+      "2e⁴",
+      "4",
+      "2e"
+     ],
+     "a": 1,
+     "e": "Değişkenlere ayırma: dy/y = x dx ⇒ ln|y| = x²/2 + C ⇒ y = Ae^(x²/2). y(0) = 2 ⇒ A = 2. y(2) = 2e^(4/2) = 2e². 2e⁴, x²/2 yerine x² almaktan doğar.",
+     "l": 1
+    },
+    {
+     "q": "y' = y²·cos x, y(0) = 1 başlangıç değer probleminin çözümü için y(π/6) kaçtır?",
+     "o": [
+      "1/2",
+      "3/2",
+      "2/3",
+      "√3",
+      "2"
+     ],
+     "a": 4,
+     "e": "dy/y² = cos x dx ⇒ −1/y = sin x + C. y(0) = 1 ⇒ C = −1. −1/y = sin x − 1 ⇒ y = 1/(1 − sin x). y(π/6) = 1/(1 − 1/2) = 2. 2/3 sonucu, işareti kaybedip y = 1/(1 + sin x) yazmaktan doğar.",
+     "l": 2
+    },
+    {
+     "q": "y' + 2y = 4, y(0) = 0 başlangıç değer probleminin çözümü için y(ln 2) kaçtır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "3/2",
+      "1/2"
+     ],
+     "a": 3,
+     "e": "İntegrasyon çarpanı e^(2x): (e^(2x)y)' = 4e^(2x) ⇒ e^(2x)y = 2e^(2x) + C ⇒ y = 2 + Ce^(−2x). y(0) = 0 ⇒ C = −2. y = 2(1 − e^(−2x)); x = ln 2 için e^(−2ln 2) = 1/4 ⇒ y = 2·(3/4) = 3/2. 2 değeri x → ∞ limitidir (denge çözümü).",
+     "l": 2
+    },
+    {
+     "q": "x > 0 olmak üzere y' + y/x = x², y(1) = 1 başlangıç değer probleminin çözümü için y(2) kaçtır?",
+     "o": [
+      "2",
+      "19/8",
+      "17/8",
+      "9/4",
+      "5/2"
+     ],
+     "a": 1,
+     "e": "P = 1/x ⇒ μ = e^(ln x) = x. (xy)' = x³ ⇒ xy = x⁴/4 + C ⇒ y = x³/4 + C/x. y(1) = 1 ⇒ 1/4 + C = 1 ⇒ C = 3/4. y(2) = 8/4 + 3/8 = 19/8. 2, C'yi sıfır alıp başlangıç koşulunu kullanmamaktır.",
+     "l": 2
+    },
+    {
+     "q": "(2xy + 3) dx + (x² + 4y) dy = 0 tam diferansiyel denkleminin genel çözümü aşağıdakilerden hangisidir?",
+     "o": [
+      "x²y + 3x + 4y² = C",
+      "2x²y + 3x + 2y² = C",
+      "x²y + 3y + 2x² = C",
+      "x²y + 3x + 2y² = C",
+      "xy² + 3x + 2y² = C"
+     ],
+     "a": 3,
+     "e": "M = 2xy + 3, N = x² + 4y; ∂M/∂y = 2x = ∂N/∂x, denklem tamdır. F = ∫M dx = x²y + 3x + h(y); F_y = x² + h'(y) = x² + 4y ⇒ h(y) = 2y². Çözüm x²y + 3x + 2y² = C. 4y², h'(y)'yi integre etmeyi unutmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki denklemlerden hangisi tam (eksiksiz) diferansiyel denklemdir?",
+     "o": [
+      "(y + 2x) dx + (x + 3y²) dy = 0",
+      "(y + 2x) dx + (2x + 3y²) dy = 0",
+      "(xy) dx + (x + y) dy = 0",
+      "(y²) dx + (x) dy = 0",
+      "(3y) dx + (x²) dy = 0"
+     ],
+     "a": 0,
+     "e": "M dx + N dy = 0 için ∂M/∂y = ∂N/∂x gerekir. İlk denklemde ∂M/∂y = 1 ve ∂N/∂x = 1; tamdır (çözüm xy + x² + y³ = C). Diğerlerinde sırasıyla 1 ≠ 2, x ≠ 1, 2y ≠ 1 ve 3 ≠ 2x'tir.",
+     "l": 2
+    },
+    {
+     "q": "x > 0 için y' = (x + y)/x homojen denkleminin genel çözümü aşağıdakilerden hangisidir?",
+     "o": [
+      "y = ln x + C",
+      "y = x² + Cx",
+      "y = Cx",
+      "y = x·eˣ + C",
+      "y = x·ln x + Cx"
+     ],
+     "a": 4,
+     "e": "y = vx ⇒ y' = v + xv'. Denklem v + xv' = 1 + v ⇒ xv' = 1 ⇒ v = ln x + C ⇒ y = x·ln x + Cx. Kontrol: y' = ln x + 1 + C ve (x + y)/x = 1 + ln x + C. Aynı sonuç denklemi y' − y/x = 1 lineer biçiminde yazarak da bulunur.",
+     "l": 3
+    },
+    {
+     "q": "y' − y = x·y³ Bernoulli denklemini lineer denkleme dönüştüren değişken değiştirme aşağıdakilerden hangisidir?",
+     "o": [
+      "v = y³",
+      "v = y⁻³",
+      "v = y⁻²",
+      "v = y²",
+      "v = y/x"
+     ],
+     "a": 2,
+     "e": "Bernoulli denklemi y' + P(x)y = Q(x)yⁿ için v = y^(1 − n) dönüşümü uygulanır. n = 3 ⇒ v = y⁻². Bu durumda v' = −2y⁻³y' ve denklem v' + 2v = −2x lineer denklemine dönüşür. v = y/x homojen denklemler için kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "y'' − 5y' + 6y = 0 diferansiyel denkleminin genel çözümü aşağıdakilerden hangisidir?",
+     "o": [
+      "y = C₁e^(−2x) + C₂e^(−3x)",
+      "y = (C₁ + C₂x)e^(5x)",
+      "y = C₁e^(x) + C₂e^(6x)",
+      "y = C₁cos 2x + C₂sin 3x",
+      "y = C₁e^(2x) + C₂e^(3x)"
+     ],
+     "a": 4,
+     "e": "Karakteristik denklem r² − 5r + 6 = 0 ⇒ (r − 2)(r − 3) = 0 ⇒ r = 2, 3. Farklı reel kökler için y = C₁e^(2x) + C₂e^(3x). Negatif üsler, köklerin işaretini ters almaktan; e^x ve e^(6x) ise r² − 7r + 6 ile karıştırmaktan doğar.",
+     "l": 1
+    },
+    {
+     "q": "y'' + 4y' + 4y = 0 diferansiyel denkleminin genel çözümü aşağıdakilerden hangisidir?",
+     "o": [
+      "y = C₁e^(−2x) + C₂e^(−2x)",
+      "y = C₁e^(2x) + C₂xe^(2x)",
+      "y = C₁cos 2x + C₂sin 2x",
+      "y = (C₁ + C₂x)e^(−2x)",
+      "y = C₁e^(−4x) + C₂"
+     ],
+     "a": 3,
+     "e": "r² + 4r + 4 = (r + 2)² = 0 ⇒ r = −2 çift kök. Çift kökte ikinci bağımsız çözüm xe^(rx)'tir: y = (C₁ + C₂x)e^(−2x). C₁e^(−2x) + C₂e^(−2x) aslında tek sabitli (C₁ + C₂)e^(−2x)'tir; iki bağımsız çözüm içermez.",
+     "l": 1
+    },
+    {
+     "q": "y'' + 2y' + 5y = 0 diferansiyel denkleminin genel çözümü aşağıdakilerden hangisidir?",
+     "o": [
+      "y = eˣ(C₁cos 2x + C₂sin 2x)",
+      "y = e^(−x)(C₁cos 2x + C₂sin 2x)",
+      "y = e^(−2x)(C₁cos x + C₂sin x)",
+      "y = C₁e^(−x) + C₂e^(2x)",
+      "y = e^(−x)(C₁cos 4x + C₂sin 4x)"
+     ],
+     "a": 1,
+     "e": "r² + 2r + 5 = 0 ⇒ r = (−2 ± √(4 − 20))/2 = −1 ± 2i. α = −1, β = 2 ⇒ y = e^(−x)(C₁cos 2x + C₂sin 2x). Reel ve sanal kısımları yer değiştirmek e^(−2x)(…cos x…) çeldiricisini, diskriminantın karekökünü almamak 4x çeldiricisini üretir.",
+     "l": 2
+    },
+    {
+     "q": "y'' + y = 0, y(0) = 1, y'(0) = 2 başlangıç değer probleminin çözümü için y(π/2) kaçtır?",
+     "o": [
+      "1",
+      "0",
+      "2",
+      "−1",
+      "3"
+     ],
+     "a": 2,
+     "e": "Genel çözüm y = C₁cos x + C₂sin x. y(0) = C₁ = 1; y'(x) = −C₁sin x + C₂cos x ⇒ y'(0) = C₂ = 2. y = cos x + 2sin x ⇒ y(π/2) = 0 + 2 = 2. 1 değeri sabitleri yer değiştirmekten (y = 2cos x + sin x) doğar.",
+     "l": 2
+    },
+    {
+     "q": "y'' + y = x² diferansiyel denkleminin bir özel çözümü aşağıdakilerden hangisidir?",
+     "o": [
+      "y_p = x² − 2",
+      "y_p = x²",
+      "y_p = x² + 2",
+      "y_p = x²/2",
+      "y_p = −x² + 2"
+     ],
+     "a": 0,
+     "e": "Sağ taraf ikinci derece polinom; y_p = Ax² + Bx + C seçilir. y_p'' = 2A ⇒ 2A + Ax² + Bx + C = x² ⇒ A = 1, B = 0, C = −2A = −2. y_p = x² − 2. Kontrol: y_p'' + y_p = 2 + x² − 2 = x². y_p = x² seçimi y''nin katkısını (2) unutmaktır.",
+     "l": 2
+    },
+    {
+     "q": "y'' − 4y' + 4y = e^(2x) diferansiyel denkleminin özel çözümü aşağıdakilerden hangisidir?",
+     "o": [
+      "y_p = xe^(2x)",
+      "y_p = (1/4)e^(2x)",
+      "y_p = x²e^(2x)",
+      "y_p = (1/2)x²e^(2x)",
+      "y_p = (1/2)xe^(2x)"
+     ],
+     "a": 3,
+     "e": "Karakteristik kök r = 2 çift kat olduğundan e^(2x) ve xe^(2x) homojen çözümdedir; y_p = Ax²e^(2x) seçilmelidir. Yerine yazınca 2A·e^(2x) = e^(2x) ⇒ A = 1/2. Ae^(2x) ve Axe^(2x) denemeleri sol tarafı sıfır yapar; bu yüzden (1/4)e^(2x) ve (1/2)xe^(2x) çözüm değildir.",
+     "l": 3
+    },
+    {
+     "q": "y₁ = eˣ ve y₂ = e^(−x) fonksiyonlarının Wronskiyeni W(y₁, y₂) aşağıdakilerden hangisidir?",
+     "o": [
+      "−2",
+      "0",
+      "2",
+      "1",
+      "−1"
+     ],
+     "a": 0,
+     "e": "W = y₁y₂' − y₂y₁' = eˣ·(−e^(−x)) − e^(−x)·eˣ = −1 − 1 = −2. W ≠ 0 olduğundan y'' − y = 0 denkleminin bu iki çözümü lineer bağımsızdır ve temel çözüm kümesi oluşturur.",
+     "l": 1
+    },
+    {
+     "q": "Bir lineer homojen ikinci mertebe denklemin çözümleriyle ilgili verilen ifadelerden hangileri doğrudur?\nI. İki çözümün Wronskiyeni bir noktada sıfırdan farklıysa bu çözümler lineer bağımsızdır.\nII. sin x ve cos x, y'' + y = 0 denkleminin bağımsız çözümleridir.\nIII. y = x ve y = 2x bir temel çözüm kümesi oluşturur.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "I doğrudur (Abel teoremine göre çözümlerin Wronskiyeni ya hiç sıfır olmaz ya da özdeş olarak sıfırdır). II doğrudur: W(sin x, cos x) = −sin²x − cos²x = −1 ≠ 0. III yanlıştır: 2x = 2·x olduğundan bu fonksiyonlar bağımlıdır, Wronskiyenleri x·2 − 2x·1 = 0'dır.",
+     "l": 2
+    },
+    {
+     "q": "Bir bakteri popülasyonu, büyüme hızı popülasyonla orantılı olacak biçimde her 3 saatte iki katına çıkmaktadır. Popülasyonun başlangıç değerinin 8 katına ulaşması kaç saat sürer?",
+     "o": [
+      "8",
+      "12",
+      "24",
+      "6",
+      "9"
+     ],
+     "a": 4,
+     "e": "y' = ky ⇒ y = y₀e^(kt) = y₀·2^(t/3). 2^(t/3) = 8 = 2³ ⇒ t/3 = 3 ⇒ t = 9 saat. 24 = 3·8, büyümeyi doğrusal sanmaktan doğar.",
+     "l": 1
+    },
+    {
+     "q": "Yarı ömrü 10 yıl olan radyoaktif bir maddeden başlangıçta 80 g vardır. 30 yıl sonra kaç gram madde kalır?",
+     "o": [
+      "20",
+      "10",
+      "40",
+      "26,7",
+      "5"
+     ],
+     "a": 1,
+     "e": "y' = −ky ⇒ y = y₀(1/2)^(t/T). 30 yıl üç yarı ömürdür: 80 → 40 → 20 → 10 g. 26,7 (= 80/3) azalmayı doğrusal düşünmekten doğar.",
+     "l": 1
+    },
+    {
+     "q": "100 °C'deki bir cisim 20 °C sabit sıcaklıktaki bir odaya bırakılıyor. Newton soğuma yasasına uyan cismin sıcaklığı 10 dakika sonra 60 °C olduğuna göre 20. dakikada kaç °C olur?",
+     "o": [
+      "20",
+      "40",
+      "30",
+      "45",
+      "50"
+     ],
+     "a": 1,
+     "e": "T' = −k(T − 20) ⇒ T − 20 = 80e^(−kt). 10 dakikada fark 80'den 40'a, yani yarıya iniyor ⇒ e^(−10k) = 1/2. 20. dakikada fark 80·(1/4) = 20 ⇒ T = 40 °C. 20 °C, sıcaklığın doğrusal azaldığını (her 10 dakikada 40 °C) düşünmekten doğar.",
+     "l": 2
+    },
+    {
+     "q": "100 L su içeren bir tankta 10 kg tuz çözünmüştür. Tanka dakikada 5 L saf su girmekte, iyice karışan çözelti dakikada 5 L hızla dışarı akmaktadır. Tanktaki tuz miktarının yarıya inmesi kaç dakika sürer?",
+     "o": [
+      "20·ln 2",
+      "10·ln 2",
+      "20",
+      "ln 2/20",
+      "100·ln 2"
+     ],
+     "a": 0,
+     "e": "Q(t) tuz miktarı olsun. Çıkış derişimi Q/100 kg/L, çıkış hızı 5·Q/100 = Q/20 kg/dk. Q' = −Q/20 ⇒ Q = 10e^(−t/20). Q = 5 ⇒ e^(−t/20) = 1/2 ⇒ t = 20·ln 2 ≈ 13,9 dakika. 20 dakika, tuzun doğrusal azaldığını sanmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Kütlesi 2 kg olan bir cisim, yay sabiti 8 N/m olan sönümsüz bir yaya bağlıdır (2y'' + 8y = 0). Hareketin periyodu kaç saniyedir?",
+     "o": [
+      "2π",
+      "π/2",
+      "4π",
+      "2",
+      "π"
+     ],
+     "a": 4,
+     "e": "my'' + ky = 0 ⇒ y'' + 4y = 0 ⇒ ω = √(k/m) = 2 rad/s. Çözüm y = C₁cos 2t + C₂sin 2t; periyot 2π/ω = π. 2 açısal frekanstır; periyotla karıştırılmamalıdır.",
+     "l": 2
+    },
+    {
+     "q": "y'' + c·y' + 9y = 0 denklemiyle modellenen sönümlü yay-kütle sisteminin kritik sönümlü olması için pozitif c sabiti kaç olmalıdır?",
+     "o": [
+      "3",
+      "9",
+      "18",
+      "6",
+      "81"
+     ],
+     "a": 3,
+     "e": "Kritik sönüm, karakteristik denklem r² + cr + 9 = 0'ın çift köke sahip olmasıdır: c² − 36 = 0 ⇒ c = 6. c < 6 ise az sönümlü (salınımlı), c > 6 ise aşırı sönümlüdür. 3 değeri √9'u almaktır; 18 ise 2·9'dur.",
+     "l": 3
+    },
+    {
+     "q": "Bir popülasyon P' = 0,2·P·(1 − P/1000) lojistik denklemine uymaktadır. Popülasyonun büyüme hızının en büyük olduğu popülasyon değeri kaçtır?",
+     "o": [
+      "1000",
+      "200",
+      "500",
+      "250",
+      "100"
+     ],
+     "a": 2,
+     "e": "Büyüme hızı f(P) = 0,2P − 0,0002P² bir parabol olup P = −0,2/(2·(−0,0002)) = 500'de en büyüktür; genel olarak K/2. 1000 taşıma kapasitesidir; bu değerde büyüme hızı sıfırdır.",
+     "l": 2
+    },
+    {
+     "q": "y' = 3y^(2/3), y(0) = 0 başlangıç değer problemi için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Birden fazla çözümü vardır; çünkü ∂f/∂y = 2y^(−1/3), y = 0'da sürekli değildir.",
+      "Tek çözümü vardır; çünkü f(x, y) = 3y^(2/3) süreklidir.",
+      "Hiç çözümü yoktur; çünkü y = 0'da türev tanımsızdır.",
+      "Tek çözümü y = x³'tür.",
+      "Tek çözümü y = 0'dır."
+     ],
+     "a": 0,
+     "e": "y = 0 ve y = x³ fonksiyonlarının ikisi de denklemi ve başlangıç koşulunu sağlar: (x³)' = 3x² = 3(x³)^(2/3). Varlık-teklik (Picard) teoreminin teklik koşulu olan ∂f/∂y'nin sürekliliği y = 0'da bozulduğundan teklik garanti edilemez. f'nin sürekliliği yalnız varlığı garanti eder.",
+     "l": 3
+    },
+    {
+     "q": "y' = y(y − 2) otonom diferansiyel denkleminin denge çözümleri için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "y = 0 kararsız, y = 2 kararlıdır.",
+      "Her ikisi de kararlıdır.",
+      "Her ikisi de kararsızdır.",
+      "Denge çözümü yalnız y = 2'dir.",
+      "y = 0 kararlı, y = 2 kararsızdır."
+     ],
+     "a": 4,
+     "e": "f(y) = y(y − 2) = 0 ⇒ y = 0, y = 2. f'(y) = 2y − 2: f'(0) = −2 < 0 kararlı, f'(2) = 2 > 0 kararsız. İşaret tablosuyla da: 0 < y < 2 aralığında y' < 0 (çözümler 0'a iner), y > 2'de y' > 0 (2'den uzaklaşır), y < 0'da y' > 0 (0'a yükselir).",
+     "l": 3
+    },
+    {
+     "q": "y = Cx² parabol ailesinin dik yörüngeleri aşağıdakilerden hangisidir?",
+     "o": [
+      "x² − 2y² = K hiperbolleri",
+      "x² + 2y² = K elipsleri",
+      "y = Kx doğruları",
+      "x² + y² = K çemberleri",
+      "y = K/x² eğrileri"
+     ],
+     "a": 1,
+     "e": "Aileyi türetip C'yi yok edelim: y' = 2Cx = 2y/x. Dik yörüngelerin eğimi −x/(2y)'dir: 2y dy = −x dx ⇒ y² = −x²/2 + K ⇒ x² + 2y² = K'. Bunlar merkezi orijin olan elipslerdir. x² + y² = K, y = Cx doğrularının dik yörüngesidir.",
+     "l": 3
+    },
+    {
+     "q": "x > 0 için x²y'' − 2xy' + 2y = 0 Euler-Cauchy denkleminin genel çözümü aşağıdakilerden hangisidir?",
+     "o": [
+      "y = C₁eˣ + C₂e^(2x)",
+      "y = C₁x + C₂x·ln x",
+      "y = C₁x + C₂x²",
+      "y = C₁x⁻¹ + C₂x⁻²",
+      "y = C₁ + C₂x²"
+     ],
+     "a": 2,
+     "e": "y = xʳ denenir: r(r − 1) − 2r + 2 = r² − 3r + 2 = 0 ⇒ r = 1, 2. y = C₁x + C₂x². Kontrol: y = x² için x²·2 − 2x·2x + 2x² = 0. Üstel çözümler sabit katsayılı denklemlere aittir; bu denklemde katsayılar x'e bağlıdır.",
+     "l": 3
+    },
+    {
+     "q": "Genel çözümü y = C₁eˣ + C₂e^(3x) olan sabit katsayılı lineer homojen diferansiyel denklem aşağıdakilerden hangisidir?",
+     "o": [
+      "y'' + 4y' + 3y = 0",
+      "y'' − 3y' + 4y = 0",
+      "y'' − 4y' − 3y = 0",
+      "y'' − 4y' + 3y = 0",
+      "y'' − 2y' + 3y = 0"
+     ],
+     "a": 3,
+     "e": "Karakteristik kökler 1 ve 3 olmalıdır: (r − 1)(r − 3) = r² − 4r + 3 = 0 ⇒ y'' − 4y' + 3y = 0. y'' + 4y' + 3y = 0'ın kökleri −1 ve −3'tür. Vieta bağıntıları: köklerin toplamı 4 (y' katsayısının ters işaretlisi), çarpımı 3.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "imat_olasilik_istatistik",
+   "title": "Olasılık, İstatistik ve Kombinatorik",
+   "minutes": 9,
+   "summary": [
+    [
+     "Sayma ilkeleri",
+     "Toplama ilkesi ayrık durumları, çarpma ilkesi ardışık seçimleri sayar. n farklı nesnenin sıralanışı n!, r'li permütasyon P(n, r) = n!/(n − r)!, kombinasyon C(n, r) = n!/(r!(n − r)!). Tekrarlı nesnelerin permütasyonu n!/(n₁!n₂!…); n kişinin dairesel sıralanışı (n − 1)!'dir."
+    ],
+    [
+     "Tekrarlı kombinasyon ve dağıtım",
+     "x₁ + … + xₖ = n denkleminin negatif olmayan tam sayı çözüm sayısı C(n + k − 1, k − 1), pozitif çözüm sayısı C(n − 1, k − 1)'dir (çubuk-yıldız yöntemi). n özdeş nesne k farklı kutuya bu sayılarla dağıtılır. Farklı nesneler farklı kutulara kᵐ biçiminde dağıtılır; boş kutu yasağı içerme-dışarma ilkesiyle sayılır."
+    ],
+    [
+     "Binom teoremi ve içerme-dışarma",
+     "(a + b)ⁿ = Σ C(n, k)aⁿ⁻ᵏbᵏ; genel terim T(k + 1) = C(n, k)aⁿ⁻ᵏbᵏ, katsayılar toplamı a = b = 1 alınarak bulunur. |A ∪ B| = |A| + |B| − |A ∩ B|; üç küme için üçlü kesişim geri eklenir. n nesnenin hiçbiri yerinde olmayan permütasyon sayısı (dağınık permütasyon) Dₙ = n!·Σ(−1)ᵏ/k!: D₃ = 2, D₄ = 9."
+    ],
+    [
+     "Olasılık aksiyomları ve koşullu olasılık",
+     "0 ≤ P(A) ≤ 1, P(Ω) = 1, ayrık olaylarda toplanabilirlik. P(A ∪ B) = P(A) + P(B) − P(A ∩ B), P(A') = 1 − P(A). Koşullu olasılık P(A|B) = P(A ∩ B)/P(B). A ve B bağımsız ⇔ P(A ∩ B) = P(A)·P(B). Ayrık (kesişimi boş) ve olasılığı sıfırdan farklı iki olay bağımsız olamaz."
+    ],
+    [
+     "Toplam olasılık ve Bayes",
+     "B₁, …, Bₙ örnek uzayın bir parçalanışı ise P(A) = Σ P(A|Bᵢ)P(Bᵢ). Bayes teoremi: P(Bᵢ|A) = P(A|Bᵢ)P(Bᵢ)/P(A). Tıbbi test sorularında düşük yaygınlık, yüksek duyarlılığa rağmen pozitif sonucun doğru olma olasılığını düşürür."
+    ],
+    [
+     "Rastgele değişkenler",
+     "Kesikli X için E(X) = Σ x·p(x), sürekli X için E(X) = ∫ x·f(x) dx. Var(X) = E(X²) − [E(X)]². E(aX + b) = aE(X) + b, Var(aX + b) = a²Var(X). Bağımsız X, Y için Var(X ± Y) = Var X + Var Y. Olasılık yoğunluk fonksiyonu negatif olmamalı ve integrali 1 olmalıdır."
+    ],
+    [
+     "Önemli dağılımlar",
+     "Binom B(n, p): P(X = k) = C(n, k)pᵏ(1 − p)ⁿ⁻ᵏ, E = np, Var = np(1 − p). Poisson(λ): P(X = k) = e^(−λ)λᵏ/k!, E = Var = λ. Geometrik: ilk başarıya kadarki deneme sayısında E = 1/p. Düzgün U(a, b): E = (a + b)/2, Var = (b − a)²/12. Normal N(μ, σ²): yaklaşık %68'i μ ± σ, %95'i μ ± 2σ, %99,7'si μ ± 3σ aralığındadır; z = (x − μ)/σ."
+    ],
+    [
+     "Betimsel istatistik",
+     "Merkezî eğilim: aritmetik ortalama, ortanca (medyan), tepe değer (mod). Yayılım: açıklık, çeyrekler açıklığı, varyans, standart sapma. Her veriye c eklenirse ortalama c artar, standart sapma değişmez; her veri a ile çarpılırsa ortalama ve standart sapma |a| katına, varyans a² katına çıkar. Sağa çarpık dağılımda genellikle ortalama > ortanca > tepe değer."
+    ],
+    [
+     "Korelasyon ve regresyon",
+     "Pearson korelasyon katsayısı r, −1 ile 1 arasındadır ve yalnız doğrusal ilişkinin gücünü ve yönünü ölçer; nedensellik göstermez. En küçük kareler regresyon doğrusunun eğimi b = r·(s_y/s_x)'tir ve doğru (x̄, ȳ) noktasından geçer."
+    ]
+   ],
+   "mustKnow": [
+    "Tekrarlı permütasyon: n!/(n₁!n₂!…); dairesel: (n − 1)!.",
+    "x₁ + … + xₖ = n (xᵢ ≥ 0): C(n + k − 1, k − 1).",
+    "En az bir: tümleyen kullan (toplam − hiç olmayan).",
+    "P(A|B) = P(A ∩ B)/P(B); bağımsızlık: P(A ∩ B) = P(A)P(B).",
+    "Bayes: P(B|A) = P(A|B)P(B)/P(A).",
+    "Var(X) = E(X²) − [E(X)]²; Var(aX + b) = a²Var(X).",
+    "Binom: E = np, Var = np(1 − p); Poisson: E = Var = λ.",
+    "Düzgün U(a, b): E = (a + b)/2, Var = (b − a)²/12.",
+    "Normal dağılım: %68 – %95 – %99,7 kuralı.",
+    "Sağa çarpık: ortalama > ortanca > tepe değer."
+   ],
+   "haps": [
+    {
+     "f": "ANKARA kelimesinin harfleriyle kaç farklı dizilim yapılır?",
+     "b": "6!/3! = 120 (üç A özdeş)",
+     "hot": true
+    },
+    {
+     "f": "x + y + z = 10 denkleminin negatif olmayan tam sayı çözüm sayısı?",
+     "b": "C(12, 2) = 66"
+    },
+    {
+     "f": "D₄ (4 nesnenin hiçbiri yerinde olmayan sıralanışı)?",
+     "b": "9"
+    },
+    {
+     "f": "E(X) = 3, Var(X) = 4 ise Y = 2X − 5 için E ve Var?",
+     "b": "E(Y) = 1, Var(Y) = 16",
+     "hot": true
+    },
+    {
+     "f": "Yaygınlık %1, duyarlılık %90, yanlış pozitif %5: P(hasta | +)?",
+     "b": "0,009/0,0585 = 2/13 ≈ 0,15"
+    },
+    {
+     "f": "Poisson(λ) dağılımının beklenen değeri ve varyansı?",
+     "b": "İkisi de λ"
+    }
+   ],
+   "questions": [
+    {
+     "q": "ANKARA kelimesinin harflerinin yerleri değiştirilerek anlamlı ya da anlamsız kaç farklı altı harfli dizilim yazılabilir?",
+     "o": [
+      "120",
+      "720",
+      "360",
+      "60",
+      "240"
+     ],
+     "a": 0,
+     "e": "6 harfin 3'ü A'dır; tekrarlı permütasyon 6!/3! = 720/6 = 120. 720 özdeş harfleri farklı saymaktır. N, K, R birer kez geçtiğinden paydada yalnız 3! vardır.",
+     "l": 1
+    },
+    {
+     "q": "6 kişi yuvarlak bir masa etrafında oturacaktır. Belirli iki kişinin yan yana oturduğu kaç farklı oturma düzeni vardır?",
+     "o": [
+      "120",
+      "240",
+      "24",
+      "48",
+      "96"
+     ],
+     "a": 3,
+     "e": "Yan yana olacak iki kişi tek birim sayılır: 5 birimin dairesel sıralanışı (5 − 1)! = 24. Bu iki kişi kendi aralarında 2! biçimde yer değiştirir: 24·2 = 48. 120, kısıtsız dairesel sıralanış 5!'tir; 240 ise doğrusal düşünüp 5!·2 almaktır.",
+     "l": 3
+    },
+    {
+     "q": "5 kadın ve 4 erkek arasından en az bir kadının bulunduğu 3 kişilik kaç farklı komisyon oluşturulabilir?",
+     "o": [
+      "84",
+      "60",
+      "80",
+      "40",
+      "76"
+     ],
+     "a": 2,
+     "e": "Tümleyen yöntemi: tüm seçimler C(9, 3) = 84; hiç kadın olmayan (yalnız erkek) seçimler C(4, 3) = 4. 84 − 4 = 80. 'Önce bir kadın seç, kalan ikiyi serbest seç' düşüncesi 5·C(8, 2) = 140 vererek aynı komisyonları birden çok sayar.",
+     "l": 2
+    },
+    {
+     "q": "x + y + z = 10 denkleminin negatif olmayan tam sayılardaki (x, y, z) çözümlerinin sayısı kaçtır?",
+     "o": [
+      "36",
+      "66",
+      "55",
+      "45",
+      "120"
+     ],
+     "a": 1,
+     "e": "Çubuk-yıldız yöntemi: 10 yıldız ve 2 çubuğun dizilişi C(10 + 2, 2) = C(12, 2) = 66. 36 = C(9, 2) pozitif tam sayı çözümlerinin sayısıdır; 120 ise C(10, 3) ile karıştırmaktır.",
+     "l": 2
+    },
+    {
+     "q": "(2x − 1)⁵ ifadesinin açılımında x³'lü terimin katsayısı kaçtır?",
+     "o": [
+      "−80",
+      "40",
+      "10",
+      "160",
+      "80"
+     ],
+     "a": 4,
+     "e": "Genel terim C(5, k)(2x)ᵏ(−1)⁵⁻ᵏ. k = 3 için C(5, 3)·2³·(−1)² = 10·8·1 = 80. −80 işareti yanlış belirlemekten, 10 ise 2³ çarpanını unutmaktan doğar.",
+     "l": 1
+    },
+    {
+     "q": "1'den 100'e kadar olan tam sayılardan kaç tanesi 2 ile ya da 3 ile tam bölünür?",
+     "o": [
+      "83",
+      "50",
+      "67",
+      "33",
+      "66"
+     ],
+     "a": 2,
+     "e": "İçerme-dışarma: 2'ye bölünenler 50, 3'e bölünenler 33, ikisine birden (6'ya) bölünenler 16. 50 + 33 − 16 = 67. 83, kesişimi çıkarmayı unutmaktır.",
+     "l": 1
+    },
+    {
+     "q": "Dört öğrenci, sınavdan sonra kâğıtlarını rastgele birbirine dağıtıyor. Hiçbir öğrencinin kendi kâğıdını almadığı kaç farklı dağılım vardır?",
+     "o": [
+      "8",
+      "11",
+      "12",
+      "9",
+      "6"
+     ],
+     "a": 3,
+     "e": "Dağınık permütasyon sayısı D₄ = 4!(1 − 1 + 1/2 − 1/6 + 1/24) = 24 − 24 + 12 − 4 + 1 = 9. Rekürans ile de Dₙ = (n − 1)(Dₙ₋₁ + Dₙ₋₂) ⇒ D₄ = 3(2 + 1) = 9. 11 seçeneği içerme-dışarma işaretlerini karıştırmaktan doğar.",
+     "l": 3
+    },
+    {
+     "q": "Bir grupta en az üç kişinin aynı ayda doğmuş olmasının kesin olarak garanti edilmesi için grupta en az kaç kişi bulunmalıdır?",
+     "o": [
+      "24",
+      "36",
+      "13",
+      "37",
+      "25"
+     ],
+     "a": 4,
+     "e": "Güvercin yuvası ilkesi: 12 ayın her birine en fazla 2 kişi yerleştirilirse 24 kişiye kadar üçlü oluşmayabilir. 25. kişi mutlaka bir ayda üçüncü kişi olur. 13, en az iki kişinin aynı ayda doğması için gereken sayıdır.",
+     "l": 2
+    },
+    {
+     "q": "İki hilesiz zar birlikte atıldığında üst yüzlere gelen sayıların toplamının 7 olma olasılığı kaçtır?",
+     "o": [
+      "1/6",
+      "1/12",
+      "7/36",
+      "5/36",
+      "1/9"
+     ],
+     "a": 0,
+     "e": "Örnek uzayda 36 eşit olasılıklı sonuç vardır. Toplamı 7 olanlar (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1): 6 sonuç. Olasılık 6/36 = 1/6. 1/12, sıralı ikilileri sırasız sayıp 3/36 almaktır.",
+     "l": 1
+    },
+    {
+     "q": "P(A) = 0,5, P(B) = 0,4 ve P(A ∪ B) = 0,7 olduğuna göre verilen ifadelerden hangileri doğrudur?\nI. P(A ∩ B) = 0,2'dir.\nII. A ve B bağımsız olaylardır.\nIII. A ve B ayrık olaylardır.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "P(A ∩ B) = P(A) + P(B) − P(A ∪ B) = 0,5 + 0,4 − 0,7 = 0,2; I doğru. P(A)·P(B) = 0,2 = P(A ∩ B) olduğundan bağımsızdırlar; II doğru (P(A|B) = 0,2/0,4 = 0,5 = P(A)). Kesişim boş değildir; III yanlış. Ayrıca olasılıkları sıfırdan farklı ayrık olaylar bağımsız olamaz.",
+     "l": 3
+    },
+    {
+     "q": "Toplumda yaygınlığı %1 olan bir hastalık için geliştirilen testin duyarlılığı %90'dır (hasta olanların %90'ında pozitif sonuç verir) ve hasta olmayanların %5'inde yanlış pozitif sonuç vermektedir. Testi pozitif çıkan bir kişinin gerçekten hasta olma olasılığı kaçtır?",
+     "o": [
+      "9/10",
+      "2/13",
+      "1/100",
+      "9/50",
+      "1/2"
+     ],
+     "a": 1,
+     "e": "Bayes: P(H|+) = P(+|H)P(H)/[P(+|H)P(H) + P(+|H')P(H')] = 0,9·0,01/(0,009 + 0,05·0,99) = 0,009/0,0585 = 2/13 ≈ 0,15. 9/10 duyarlılıktır, P(+|H) ile P(H|+) karıştırılmamalıdır. Düşük yaygınlık nedeniyle pozitif sonuçların çoğu yanlış pozitiftir.",
+     "l": 3
+    },
+    {
+     "q": "Birinci torbada 3 beyaz, 2 siyah; ikinci torbada 1 beyaz, 4 siyah top vardır. Hilesiz bir para atılıyor; yazı gelirse birinci, tura gelirse ikinci torbadan bir top çekiliyor. Çekilen topun beyaz olma olasılığı kaçtır?",
+     "o": [
+      "3/10",
+      "2/5",
+      "3/5",
+      "1/5",
+      "4/5"
+     ],
+     "a": 1,
+     "e": "Toplam olasılık: P(B) = P(B|T₁)P(T₁) + P(B|T₂)P(T₂) = (3/5)(1/2) + (1/5)(1/2) = 3/10 + 1/10 = 2/5. 3/10 yalnız birinci torba yolunun katkısıdır; 3/5 birinci torbadan beyaz çekme olasılığıdır (para atışı göz ardı edilmiş); 1/5 ise toplamı bir kez daha 1/2 ile çarpmaktır.",
+     "l": 2
+    },
+    {
+     "q": "Hilesiz bir zar 4 kez atıldığında en az bir kez 6 gelme olasılığı kaçtır?",
+     "o": [
+      "2/3",
+      "625/1296",
+      "1/1296",
+      "671/1296",
+      "1/6"
+     ],
+     "a": 3,
+     "e": "Tümleyen: hiç 6 gelmemesi (5/6)⁴ = 625/1296. En az bir 6: 1 − 625/1296 = 671/1296 ≈ 0,518. 2/3 = 4·(1/6) değeri olasılıkları toplamaktır (olaylar ayrık değildir); 625/1296 tümleyenin kendisidir.",
+     "l": 3
+    },
+    {
+     "q": "X rastgele değişkeni 0, 1 ve 2 değerlerini sırasıyla 0,2; 0,5 ve 0,3 olasılıklarıyla almaktadır. Var(X) kaçtır?",
+     "o": [
+      "0,49",
+      "1,1",
+      "1,7",
+      "0,7",
+      "1,21"
+     ],
+     "a": 0,
+     "e": "E(X) = 0·0,2 + 1·0,5 + 2·0,3 = 1,1. E(X²) = 0 + 1·0,5 + 4·0,3 = 1,7. Var(X) = 1,7 − 1,1² = 1,7 − 1,21 = 0,49. 1,7 ikinci momenttir; 1,21 ise [E(X)]²'dir.",
+     "l": 2
+    },
+    {
+     "q": "E(X) = 3 ve Var(X) = 4 olan bir X rastgele değişkeni için Y = 2X − 5 olmak üzere E(Y) ve Var(Y) sırasıyla aşağıdakilerden hangisidir?",
+     "o": [
+      "1 ve 8",
+      "1 ve 3",
+      "6 ve 16",
+      "−5 ve 8",
+      "1 ve 16"
+     ],
+     "a": 4,
+     "e": "E(aX + b) = aE(X) + b = 2·3 − 5 = 1. Var(aX + b) = a²Var(X) = 4·4 = 16; sabit eklemek varyansı değiştirmez. 8, a yerine a² kullanmamaktır; 3 ise sabiti varyanstan çıkarmaktır.",
+     "l": 1
+    },
+    {
+     "q": "X ~ B(10; 0,3) binom dağılımına uyan bir rastgele değişken olduğuna göre E(X) ve Var(X) sırasıyla aşağıdakilerden hangisidir?",
+     "o": [
+      "3 ve 0,21",
+      "3 ve 3",
+      "3 ve 2,1",
+      "0,3 ve 2,1",
+      "7 ve 2,1"
+     ],
+     "a": 2,
+     "e": "Binom dağılımında E(X) = np = 10·0,3 = 3; Var(X) = np(1 − p) = 10·0,3·0,7 = 2,1. Var = E yalnız Poisson dağılımına özgüdür; 7 başarısızlık sayısının beklenen değeridir.",
+     "l": 1
+    },
+    {
+     "q": "Hilesiz bir para 4 kez atıldığında tam olarak 2 kez yazı gelme olasılığı kaçtır?",
+     "o": [
+      "1/2",
+      "3/8",
+      "1/4",
+      "1/16",
+      "5/16"
+     ],
+     "a": 1,
+     "e": "Binom: P(X = 2) = C(4, 2)(1/2)²(1/2)² = 6/16 = 3/8. 1/2, 'yazı sayısı yarı yarıya olmalı' sezgisinden; 1/16 ise yalnız tek bir diziliş (YYTT) olasılığından doğar.",
+     "l": 1
+    },
+    {
+     "q": "Bir çağrı merkezine dakikada ortalama 2 çağrı gelmekte ve çağrı sayısı Poisson dağılımına uymaktadır. Rastgele seçilen bir dakikada en fazla 1 çağrı gelme olasılığı kaçtır?",
+     "o": [
+      "e⁻²",
+      "2e⁻²",
+      "1 − e⁻²",
+      "3e⁻²",
+      "e⁻¹"
+     ],
+     "a": 3,
+     "e": "P(X = k) = e^(−λ)λᵏ/k!, λ = 2. P(X = 0) = e⁻², P(X = 1) = 2e⁻². P(X ≤ 1) = e⁻² + 2e⁻² = 3e⁻² ≈ 0,406. e⁻² yalnız hiç çağrı gelmemesidir; 1 − e⁻² en az bir çağrı gelme olasılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "Hilesiz bir zar, ilk kez 6 gelene kadar atılmaktadır. Gereken atış sayısının beklenen değeri kaçtır?",
+     "o": [
+      "5",
+      "3,5",
+      "1/6",
+      "36",
+      "6"
+     ],
+     "a": 4,
+     "e": "Atış sayısı p = 1/6 parametreli geometrik dağılıma uyar; E(X) = 1/p = 6. 5 değeri, başarıdan önceki başarısızlık sayısının beklenen değeridir ((1 − p)/p); 3,5 ise bir zar atışının beklenen değeridir.",
+     "l": 2
+    },
+    {
+     "q": "X sürekli rastgele değişkeninin olasılık yoğunluk fonksiyonu 0 ≤ x ≤ 3 için f(x) = kx², diğer değerler için 0'dır. Buna göre E(X) kaçtır?",
+     "o": [
+      "9/4",
+      "3/2",
+      "2",
+      "9/2",
+      "27/4"
+     ],
+     "a": 0,
+     "e": "Önce k: ∫₀³ kx² dx = 9k = 1 ⇒ k = 1/9. E(X) = ∫₀³ x·(x²/9) dx = (1/9)·(81/4) = 9/4. 3/2, aralığın orta noktasıdır; yoğunluk düzgün olmadığından beklenen değer ağırlığın fazla olduğu sağ uca kayar.",
+     "l": 3
+    },
+    {
+     "q": "[2, 8] aralığında düzgün (uniform) dağılan X rastgele değişkeninin varyansı kaçtır?",
+     "o": [
+      "5",
+      "6",
+      "36",
+      "√3",
+      "3"
+     ],
+     "a": 4,
+     "e": "Düzgün dağılımda Var(X) = (b − a)²/12 = 36/12 = 3. 5 beklenen değerdir ((a + b)/2); 36 paydayı unutmaktır; √3 standart sapmadır.",
+     "l": 2
+    },
+    {
+     "q": "Bir sınavda puanlar ortalaması 50, standart sapması 10 olan normal dağılıma uymaktadır. Puanı 40 ile 60 arasında olan öğrencilerin oranı yaklaşık yüzde kaçtır?",
+     "o": [
+      "%68",
+      "%95",
+      "%50",
+      "%34",
+      "%99,7"
+     ],
+     "a": 0,
+     "e": "40 ve 60 değerleri μ − σ ve μ + σ'dır. Normal dağılımda verilerin yaklaşık %68'i μ ± σ aralığındadır. %95, μ ± 2σ (30–70) aralığına; %34 ise yalnız 50–60 yarısına karşılık gelir.",
+     "l": 1
+    },
+    {
+     "q": "2, 4, 4, 5, 7, 8 veri grubu için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ortalama 5, ortanca 4, tepe değer 4'tür.",
+      "Ortalama 4,5, ortanca 5, tepe değer 4'tür.",
+      "Ortalama 5, ortanca 4,5, tepe değer 4'tür.",
+      "Ortalama 5, ortanca 5, tepe değer 8'dir.",
+      "Ortalama 6, ortanca 4,5, tepe değer 4'tür."
+     ],
+     "a": 2,
+     "e": "Ortalama (2 + 4 + 4 + 5 + 7 + 8)/6 = 30/6 = 5. Veri sayısı çift olduğundan ortanca ortadaki iki değerin ortalamasıdır: (4 + 5)/2 = 4,5. En sık tekrarlanan değer (tepe değer) 4'tür.",
+     "l": 1
+    },
+    {
+     "q": "2, 4, 4, 4, 5, 5, 7, 9 veri grubunun standart sapması (kitle standart sapması) kaçtır?",
+     "o": [
+      "4",
+      "2",
+      "√2",
+      "5",
+      "32"
+     ],
+     "a": 1,
+     "e": "Ortalama 40/8 = 5. Ortalamadan farkların kareleri: 9, 1, 1, 1, 0, 0, 4, 16; toplam 32. Kitle varyansı 32/8 = 4, standart sapma √4 = 2. 4 varyanstır; 32 kareler toplamıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir sınıfın sınav puanlarının standart sapması 4'tür. Öğretmen her öğrencinin puanını 3 ile çarpıp 2 puan eklerse yeni puanların varyansı kaç olur?",
+     "o": [
+      "12",
+      "14",
+      "48",
+      "144",
+      "50"
+     ],
+     "a": 3,
+     "e": "y = 3x + 2 dönüşümünde standart sapma |3|·4 = 12, varyans 12² = 144 olur; eklenen 2 puan yayılımı değiştirmez. 12 standart sapmadır; 14 ise sabiti de standart sapmaya eklemektir.",
+     "l": 2
+    },
+    {
+     "q": "İki değişken arasındaki korelasyon katsayısı r = 0,8; x'in standart sapması 2, y'nin standart sapması 5'tir. y'nin x'e göre en küçük kareler regresyon doğrusunun eğimi kaçtır?",
+     "o": [
+      "2",
+      "0,32",
+      "3,125",
+      "0,8",
+      "4"
+     ],
+     "a": 0,
+     "e": "Regresyon eğimi b = r·(s_y/s_x) = 0,8·(5/2) = 2. 0,32 oranı ters almaktır (0,8·2/5); 0,8 korelasyon katsayısını eğim sanmaktır. Korelasyon birimsizdir, eğim ise y birimi/x birimidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir veri grubunda aritmetik ortalama 72, ortanca 65 ve tepe değer 60 olarak bulunmuştur. Bu dağılım için aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Sola (negatif) çarpıktır.",
+      "Sağa (pozitif) çarpıktır.",
+      "Simetriktir.",
+      "Standart sapması sıfırdır.",
+      "Normal dağılıma uyar."
+     ],
+     "a": 1,
+     "e": "Ortalama > ortanca > tepe değer sıralaması, dağılımın sağ kuyruğundaki büyük değerlerin ortalamayı yukarı çektiğini gösterir; dağılım sağa (pozitif) çarpıktır. Simetrik dağılımda üçü yaklaşık eşittir; sola çarpıkta sıralama terstir.",
+     "l": 2
+    },
+    {
+     "q": "X ve Y bağımsız rastgele değişkenlerdir. Var(X) = 4 ve Var(Y) = 9 olduğuna göre Var(X − Y) kaçtır?",
+     "o": [
+      "5",
+      "−5",
+      "√13",
+      "36",
+      "13"
+     ],
+     "a": 4,
+     "e": "Bağımsız değişkenler için Var(X − Y) = Var(X) + (−1)²Var(Y) = 4 + 9 = 13. Varyanslar çıkarılmaz; çünkü −Y'nin varyansı da Var(Y)'dir. −5 negatif olduğundan varyans olamaz.",
+     "l": 3
+    },
+    {
+     "q": "Bir oyunda oyuncu 5 TL ödeyerek hilesiz bir zar atmakta ve zarın üst yüzündeki sayının 2 katı kadar TL kazanmaktadır. Oyuncunun bir oyundaki net kazancının beklenen değeri kaç TL'dir?",
+     "o": [
+      "7",
+      "−2",
+      "2",
+      "3,5",
+      "0"
+     ],
+     "a": 2,
+     "e": "Zarın beklenen değeri 3,5; ödül 2·3,5 = 7 TL. Net kazanç 7 − 5 = 2 TL. 7 ödemeyi düşmemektir; 3,5 ödülün 2 katını almamaktır. Beklenen değer doğrusal olduğundan E(2X − 5) = 2E(X) − 5.",
+     "l": 2
+    },
+    {
+     "q": "Birbirinden farklı 5 top, birbirinden farklı 3 kutuya hiçbir kutu boş kalmayacak biçimde kaç farklı şekilde dağıtılabilir?",
+     "o": [
+      "243",
+      "60",
+      "125",
+      "150",
+      "90"
+     ],
+     "a": 3,
+     "e": "Kısıtsız dağıtım 3⁵ = 243. İçerme-dışarma ile belirli bir kutunun boş kaldığı durumlar 3·2⁵ = 96, belirli iki kutunun boş kaldığı durumlar 3·1⁵ = 3 geri eklenir: 243 − 96 + 3 = 150. 243 kısıtsız sayıdır; 60 ise C(5, 3)·3! gibi eksik bir sayımdır.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}
