@@ -252,6 +252,22 @@ class _LessonTable extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 9),
       child: Text.rich(TextSpan(style: st, children: inlineSpans(s, st))),
     );
+    // Geniş tablolar (4+ sütun) dar ekranda sıkışmasın: yatay kaydırılır.
+    return LayoutBuilder(builder: (context, box) {
+      final minW = cols * 130.0;
+      final table = _table(c, cols, head, cell, cellOf);
+      if (cols < 4 || box.maxWidth >= minW) return table;
+      return Scrollbar(
+        child: SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          padding: const EdgeInsets.only(bottom: 10),
+          child: SizedBox(width: minW, child: table),
+        ),
+      );
+    });
+  }
+
+  Widget _table(SinavColors c, int cols, TextStyle head, TextStyle cell, Widget Function(String, TextStyle) cellOf) {
     return ClipRRect(
       borderRadius: BorderRadius.circular(14),
       child: Container(
