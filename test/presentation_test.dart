@@ -195,6 +195,30 @@ void main() {
     await generateAiDeck(n, const DeckOptions(), usage: usage, tier: AiTier.ai, client: c, url: 'http://x', store: BankStore.forTest());
     expect(sent, matches(RegExp(r'^[a-z0-9]{24}$')));
   });
+  test('İnternetsiz sunum: yıllar bölünmez, "I. Murat" kesilmez, aynı bilgi iki kez çıkmaz, uyarı slayta girer', () {
+    L10n.use('tr');
+    const yazili = "Osmanlı Devleti 1299 yılında Söğüt ve Domaniç çevresinde kuruldu. Kurucusu Osman Bey'dir. "
+        "1326'da Bursa fethedildi ve başkent yapıldı. I. Murat döneminde Edirne alındı, 1363'te başkent oldu. "
+        "Yıldırım Bayezid 1402 Ankara Savaşı'nda Timur'a yenildi. Unutma: Fetret Devri 11 yıl sürmüştür.";
+    final s = slidesFromText(yazili, o: const DeckOptions(count: 12));
+    final stats = s.firstWhere((d) => d.kind == SlideKind.stats).stats;
+    expect([for (final x in stats) x.value], containsAll(['1299', '1326', '1363', '1402']));
+    expect(stats.every((x) => !x.label.startsWith("'")), isTrue);
+    final all = [for (final d in s) ...[d.text, ...d.points]].map(stripEmphasis).toList();
+    expect(all.any((t) => t.startsWith('I. Murat döneminde')), isTrue);
+    expect(all.any((t) => t.startsWith('Murat döneminde')), isFalse);
+    expect(s.where((d) => d.kind == SlideKind.remember), hasLength(1));
+
+    const pdf = 'HÜCRE ZARI\nHücre zarı hücreyi dış ortamdan ayıran, seçici geçirgen bir yapıdır.\n'
+        'Osmoz: Suyun seçici geçirgen zardan az yoğun ortamdan çok yoğun ortama geçmesidir.\n'
+        'MİTOKONDRİ\nMitokondri hücrenin enerji santralidir. Bir kas hücresinde 2000 kadar mitokondri bulunabilir.\n'
+        'Dikkat: Mitokondri kendi DNA\'sına sahiptir.\n';
+    final p = slidesFromText(pdf, o: const DeckOptions(count: 8));
+    // Tanım hem "Hap bilgi" hem "Tanım" slaytında tekrarlanmaz.
+    expect(p.where((d) => stripEmphasis(d.text).contains('Suyun seçici geçirgen')), hasLength(1));
+    // Yer azken de "Unutma!" uyarısı atlanmaz.
+    expect(p.any((d) => d.kind == SlideKind.remember), isTrue);
+  });
 }
 
 const _tarih = '''DİJİTAL KÜTÜPHANE / TÜRK TARİHİ

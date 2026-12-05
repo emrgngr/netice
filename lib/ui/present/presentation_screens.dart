@@ -18,6 +18,7 @@ import '../../l10n/l10n.dart';
 import '../../main.dart' show StoreScope;
 import '../../reports/presentation_export.dart';
 import '../bank/image_tools.dart' show pickBankImage;
+import '../bank/note_original.dart' show notePageImages;
 import '../common_exam_ui.dart' show saveOrShareBytes;
 import '../font_settings.dart' show FontPicker, prepareFont;
 import '../pro_screen.dart' show ProBadge, requirePro;
@@ -75,12 +76,15 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
   bool _busy = false;
   String? _error;
 
+  /// Yapay zekâ yolu hata verdiyse ve belgede yazı varsa internetsiz yol önerilir.
+  bool _offerOffline = false;
+
   BankNote get n => widget.note;
 
   /// Bu belgeye bağlı, çoktan seçmeli bankadaki sorular (internetsiz yolda kontrol sorusu olur).
   List<BankQuestion> get _noteQuestions => [
     for (final q in _bank.questions)
-      if (q.noteId == n.id && q.type == QuestionType.multiple && q.correct.length == 1 && q.choices.length >= 2) q,
+      if (q.noteId == n.id && q.type == QuestionType.multiple && q.correct.length == 1 && q.choices.length >= 2 && q.correct.first < 5) q,
   ];
 
   @override
@@ -119,6 +123,7 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
     setState(() {
       _busy = true;
       _error = null;
+      _offerOffline = false;
     });
     final o = DeckOptions(style: _style, count: _count.round(), questions: _questions.round(), notes: _notes, kids: _kids, audience: _audience.text.trim());
     try {
@@ -149,9 +154,12 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
           if (ok != true) return;
           usage.giveConsent();
         }
-        // Taranmış belgede notun sayfa görselleri de gider (generateAiDeck ekler).
+        // Yazısı az olan (taranmış PDF) belgede orijinalin ilk sayfaları da gönderilir;
+        // fotoğraf notlarının görselleri generateAiDeck içinde eklenir.
+        final pages = n.body.trim().length < 400 ? await notePageImages(n) : const <Uint8List>[];
+        if (!mounted) return;
         try {
-          final d = await generateAiDeck(n, o, usage: usage, tier: tier);
+          final d = await generateAiDeck(n, o, usage: usage, tier: tier, pageImages: pages);
           if (d.title.isNotEmpty) title = d.title;
           if (d.subtitle.isNotEmpty) subtitle = d.subtitle;
           content = d.slides;
@@ -194,7 +202,12 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
       }
       await Navigator.of(context).pushReplacement(MaterialPageRoute(builder: (_) => DeckEditorScreen(deckId: d.id)));
     } on AiException catch (e) {
-      if (mounted) setState(() => _error = e.message);
+      if (mounted) {
+        setState(() {
+          _error = e.message;
+          _offerOffline = _ai && n.body.trim().length >= 40;
+        });
+      }
     } finally {
       if (mounted) setState(() => _busy = false);
     }
@@ -445,14 +458,6 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
                       form,
                       themeBox,
                     ],
-                    if (_error != null)
-                      Padding(
-                        padding: const EdgeInsets.only(top: 16),
-                        child: Text(
-                          _error!,
-                          style: const TextStyle(color: NColors.coral, fontWeight: FontWeight.w600),
-                        ),
-                      ),
                   ],
                 ),
               ),
@@ -463,13 +468,47 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
       bottomNavigationBar: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
-          child: FilledButton.icon(
-            style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(54)),
-            onPressed: _busy ? null : _make,
-            icon: _busy
-                ? const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2.4, color: Colors.white))
-                : const Icon(Icons.slideshow_rounded),
-            label: Text(_busy ? tr('Sunum hazırlanıyor…') : tr('Sunumu hazırla')),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              // Hata, uzun sayfanın en altında gözden kaçmasın diye düğmenin hemen üstünde görünür.
+              if (_error != null)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: Text(
+                    _error!,
+                    style: TextStyle(
+                      color: NColors.readable(NColors.coral, dark: Theme.of(context).brightness == Brightness.dark),
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ),
+              // Hak dolduysa ya da hizmet yanıt vermediyse sunum yine de internetsiz hazırlanabilir.
+              if (_error != null && _offerOffline)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 8),
+                  child: OutlinedButton.icon(
+                    style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(46)),
+                    onPressed: _busy
+                        ? null
+                        : () {
+                            setState(() => _ai = false);
+                            _make();
+                          },
+                    icon: const Icon(Icons.format_list_bulleted_rounded),
+                    label: Text(tr('Başlıklardan (internetsiz)')),
+                  ),
+                ),
+              FilledButton.icon(
+                style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(54)),
+                onPressed: _busy ? null : _make,
+                icon: _busy
+                    ? const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2.4, color: Colors.white))
+                    : const Icon(Icons.slideshow_rounded),
+                label: Text(_busy ? tr('Sunum hazırlanıyor…') : tr('Sunumu hazırla')),
+              ),
+            ],
           ),
         ),
       ),
@@ -714,7 +753,7 @@ class _DeckEditorScreenState extends State<DeckEditorScreen> {
     final d = deck!;
     final qs = [
       for (final s in d.visible)
-        if (s.kind == SlideKind.question && s.answer >= 0 && s.choices.length >= 2) s,
+        if (s.kind == SlideKind.question && s.answer >= 0 && s.answer < s.choices.length && s.choices.length >= 2) s,
     ];
     if (qs.isEmpty) {
       toast(context, tr('Bu sunumda kontrol sorusu yok. Önce "Kontrol sorusu" slaytı ekleyin.'));
@@ -722,8 +761,23 @@ class _DeckEditorScreenState extends State<DeckEditorScreen> {
     }
     final note = _bank.noteById(d.noteId);
     final now = DateTime.now();
-    final list = [
-      for (final s in qs)
+    // Aynı soru bankada zaten varsa (sunumdan daha önce yarışma kurulduysa) yeniden eklenmez.
+    String key(String text, List<String> choices, int answer) => [text.trim(), ...choices.map((c) => c.trim()), '$answer'].join('\u0001');
+    final have = <String, BankQuestion>{
+      for (final q in _bank.questions)
+        if (q.type == QuestionType.multiple && q.correct.length == 1) key(q.text, q.choices, q.correct.first): q,
+    };
+    final reuse = <BankQuestion>[];
+    final fresh = <BankQuestion>[];
+    for (final s in qs) {
+      final text = stripEmphasis(s.text);
+      final choices = [for (final c in s.choices) stripEmphasis(c)];
+      final old = have[key(text, choices, s.answer)];
+      if (old != null) {
+        reuse.add(old);
+        continue;
+      }
+      fresh.add(
         BankQuestion(
           id: BankStore.newId('q'),
           subject: note?.subject ?? '',
@@ -741,9 +795,13 @@ class _DeckEditorScreenState extends State<DeckEditorScreen> {
           created: now,
           updated: now,
         ),
-    ];
-    _bank.addQuestions(list);
-    await RaceScreen.open(context, questionIds: [for (final q in list) q.id], title: d.name);
+      );
+    }
+    if (fresh.isNotEmpty) _bank.addQuestions(fresh);
+    final ids = {
+      for (final q in [...reuse, ...fresh]) q.id,
+    };
+    await RaceScreen.open(context, questionIds: [...ids], title: d.name);
   }
 
   @override

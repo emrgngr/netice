@@ -60,6 +60,20 @@ void main() {
     expect(b.options.answerKeyPage, isTrue);
     expect(b.options.solutionsBooklet, isTrue);
     expect(b.options.keySource, KeySource.quote);
+
+    // Aynı sorularla yeniden çalışınca Kitapçıklar'a ikinci kopya eklenmez.
+    await t.pumpWidget(const SizedBox());
+    await t.pump(const Duration(seconds: 2));
+    await t.pumpWidget(StoreScope(
+      store: store,
+      child: MaterialApp(home: RaceScreen(questionIds: const ['aq0', 'aq1', 'aq2', 'aq3'], title: 'Hücre')),
+    ));
+    await t.pumpAndSettle();
+    await t.scrollUntilVisible(find.text('Tek başıma çalış'), 300, scrollable: find.byType(Scrollable).first);
+    await t.pumpAndSettle();
+    await t.tap(find.text('Tek başıma çalış'));
+    await t.pumpAndSettle();
+    expect(bank.booklets.length, before + 1);
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(seconds: 2));
   });
