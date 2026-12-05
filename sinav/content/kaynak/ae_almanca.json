@@ -1,0 +1,1514 @@
+{
+ "id": "ae_almanca",
+ "name": "Almanca Öğretmenliği Alan Bilgisi",
+ "color": "0xFF3D5A80",
+ "topics": [
+  {
+   "id": "aeal_dilbilim",
+   "title": "Almanca Dil Bilimi: Ses, Biçim, Söz Dizimi, Anlam ve Tarih",
+   "minutes": 9,
+   "summary": [
+    [
+     "Ses bilgisi ve sesbilim",
+     "Phonetik seslerin fiziksel/eklemsel yönünü, Phonologie anlam ayırt eden birimleri (Phonem) inceler. Miete–Mitte gibi en küçük çiftler ünlü uzunluğunun sesbirimsel olduğunu gösterir. Ich-Laut [ç] ile Ach-Laut [x] tamamlayıcı dağılımdaki sesbirimciklerdir."
+    ],
+    [
+     "Almancaya özgü ses olayları",
+     "Son ses sertleşmesi (Tag [ta:k]), sözcük başı ünlülerden önce glottal patlayıcı [ʔ], vurgusuz -e'nin schwa [ə] olması, hece sonu r'nin ünlüleşmesi (der [de:ɐ]) sınavın en sık ses konularıdır. Vurgu yerli sözcüklerde ilk kök hecesindedir; ayrılabilen önekler vurgulu, ayrılamayanlar vurgusuzdur."
+    ],
+    [
+     "Biçim bilgisi",
+     "Morphem anlamlı en küçük birimdir: serbest/bağımlı, sözlüksel/dil bilgisel. Flexion sözcüğün biçimini değiştirir (Kind-Kinder), Wortbildung yeni sözcük yapar. Umlaut (Haus-Häuser) ve Ablaut (singen-sang-gesungen) iç değişimlerdir."
+    ],
+    [
+     "Sözcük yapımı",
+     "Komposition: Determinativ (Haustür), Kopulativ (taubstumm), Possessiv (Rotkehlchen). Cinsiyet ve çoğul son öğeden gelir. Fugenelement (Arbeitszimmer), Derivation (-ung, -heit, -keit, -lich, un-), Konversion (das Lesen), Kurzwort (LKW, Uni), Movierung (Lehrerin)."
+    ],
+    [
+     "Söz dizimi",
+     "Konumsal alan modeli: Vorfeld – linke Satzklammer – Mittelfeld – rechte Satzklammer – Nachfeld. Cümle tipleri V2 (bildirme), V1 (evet/hayır sorusu, emir), VL (yan cümle). Değerlik kuramı (Tesnière) fiilin zorunlu tamlayıcılarını belirler: geben üç değerlidir."
+    ],
+    [
+     "Anlam bilimi",
+     "Eş anlamlılık, karşıt anlamlılık (konträr heiß-kalt, kontradiktorisch tot-lebendig, konvers kaufen-verkaufen), alt anlamlılık (Rose ⊂ Blume), çok anlamlılık (Birne) ve eş seslilik (Bank: Bänke/Banken). Saussure: gösteren-gösterilen, nedensizlik, langue-parole."
+    ],
+    [
+     "Edim bilimi",
+     "Austin-Searle söz edimleri; dolaylı söz edimi (Es ist kalt hier. = pencereyi kapat). Deixis: ich-hier-jetzt (Bühler'in Origo'su). Grice'ın konuşma ilkeleri: nicelik, nitelik, ilişki, tarz."
+    ],
+    [
+     "Almancanın tarihî gelişimi",
+     "Hint-Avrupaca → Cermence (1. ses kayması: pater-Vater) → Batı Cermence → Ahd. (y. 750–1050, 2. ses kayması: pipe-Pfeife) → Mhd. (y. 1050–1350) → Frnhd. (y. 1350–1650; Diphthongierung, Luther) → Nhd. Benrather Linie maken/machen sınırıdır. Almanca çok merkezli bir dildir (D-A-CH)."
+    ]
+   ],
+   "mustKnow": [
+    "Auslautverhärtung: Tag [ta:k], Rad [ʁa:t], Dieb [di:p] — sonda b/d/g ötümsüzleşir.",
+    "Ich-Laut [ç] ön ünlü/ünsüzden sonra, Ach-Laut [x] a, o, u, au'dan sonra: tamamlayıcı dağılım (Allophone).",
+    "Ayrılabilen önek vurgulu ve ge- ortacı alır (úmgefahren); ayrılamayan önek vurgusuz ve ge- almaz (umfáhren).",
+    "Birleşik adın cinsiyeti ve çoğulu son öğeden (Grundwort) gelir: die Tür → die Haustür.",
+    "Konumsal alan modeli: Vorfeld | linke Klammer | Mittelfeld | rechte Klammer | Nachfeld; V2-V1-VL.",
+    "Karşıtlık türleri: konträr (heiß-kalt), kontradiktorisch (tot-lebendig), konvers (kaufen-verkaufen).",
+    "Homonymie (Bank: Bänke/Banken; der/die Kiefer) ≠ Polysemie (Birne: armut/ampul).",
+    "1. ses kayması p,t,k → f,þ,h (pater-Vater); 2. ses kayması p,t,k → pf/ff, tz/ss, ch (pipe-Pfeife, water-Wasser, make-machen).",
+    "Dönemler: Ahd. → Mhd. → Frnhd. → Nhd.; Mhd. î, û, iu → Nhd. ei, au, eu (mîn hûs → mein Haus).",
+    "Benrather Linie: maken/machen; Luther'in İncil çevirisi ortak yazı diline katkı; 1996 yazım reformu (dass)."
+   ],
+   "haps": [
+    {
+     "f": "Umlaut mı, Ablaut mı?",
+     "b": "Umlaut: a/o/u/au → ä/ö/ü/äu (Haus-Häuser, Vater-Väter). Ablaut: güçlü fiillerde kök ünlüsü dizisi (singen-sang-gesungen, schreiben-schrieb-geschrieben).",
+     "hot": true
+    },
+    {
+     "f": "Benrather Linie hangi iki biçimi ayırır?",
+     "b": "maken (Aşağı Almanca) / machen (Yüksek Almanca). İkinci ses kaymasının kuzey sınırı."
+    },
+    {
+     "f": "İkinci ses kaymasını 3 örnekle hatırla",
+     "b": "pipe → Pfeife, water → Wasser, make → machen (ayrıca ten → zehn, apple → Apfel).",
+     "hot": true
+    },
+    {
+     "f": "Konumsal alan modelinin beş alanı?",
+     "b": "Vorfeld – linke Satzklammer – Mittelfeld – rechte Satzklammer – Nachfeld. Gestern | hat | er das Auto | gekauft | ."
+    },
+    {
+     "f": "Kopulativkompositum örneği?",
+     "b": "taubstumm, schwarzweiß, Strichpunkt gibi eş değer öğeler. Determinativ: Haustür; Possessiv: Rotkehlchen, Dickkopf."
+    },
+    {
+     "f": "Saussure'ün üç temel ayrımı?",
+     "b": "langue/parole, synchron/diachron, Signifikant/Signifikat; gösterge nedensizdir (arbiträr)."
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_aeal_dilbilim_1",
+     "q": "Almancada *Tag* sözcüğü tekil yalın durumda [ta:k], çoğulda *Tage* [ˈta:gə] biçiminde söylenir. Bu ses olayı aşağıdakilerden hangisidir?",
+     "o": [
+      "r-Vokalisierung (r'nin ünlüleşmesi)",
+      "Auslautverhärtung (son ses sertleşmesi)",
+      "Umlaut (ünlü kayması)",
+      "Assimilation der Nasale (genizsil benzeşmesi)",
+      "Ablaut (ünlü değişimi)"
+     ],
+     "a": 1,
+     "e": "Almancada hece ve sözcük sonundaki ötümlü patlayıcı ve sürtünmeliler (b, d, g, v, z) ötümsüzleşir: Tag [ta:k], Rad [ʁa:t], Dieb [di:p]. Bu Auslautverhärtung'dur. Umlaut a→ä gibi ön ünlüleşme, Ablaut singen-sang-gesungen'deki kök ünlüsü değişimidir; r-Vokalisierung der [de:ɐ] gibi r'nin ünlüleşmesidir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_dilbilim_2",
+     "q": "*ich* [ɪç] ve *ach* [ax] sözcüklerindeki [ç] ve [x] sesleri için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Anlam ayırt eden iki ayrı sesbirimdir.",
+      "[x] yalnız sözcük başında, [ç] yalnız sözcük sonunda bulunur.",
+      "Serbest değişke olarak her bağlamda yer değiştirebilir.",
+      "İkisi de yalnız yabancı kökenli sözcüklerde görülür.",
+      "Tamamlayıcı dağılımdaki aynı sesbirimin sesbirimcikleridir (Allophone)."
+     ],
+     "a": 4,
+     "e": "Ich-Laut [ç] ön ünlülerden ve ünsüzlerden sonra (ich, Milch), Ach-Laut [x] art ünlülerden sonra (ach, Buch) gelir. Biri diğerinin geldiği yerde bulunmadığı için tamamlayıcı dağılım söz konusudur; bunlar /x/ ya da /ç/ olarak tek sesbirimin konumsal değişkeleridir. Anlam ayırt etmezler, serbestçe de değişmezler.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_3",
+     "q": "Aşağıdaki sözcük çiftlerinden hangisi Almancada ünlü uzunluğunun anlam ayırt ettiğini gösteren bir en küçük çifttir (Minimalpaar)?",
+     "o": [
+      "Miete – Mitte",
+      "Kind – Kinder",
+      "Tisch – Tische",
+      "laufen – läuft",
+      "Haus – Häuser"
+     ],
+     "a": 0,
+     "e": "Miete [ˈmi:tə] 'kira' ile Mitte [ˈmɪtə] 'orta' yalnız uzun-gergin /i:/ ile kısa-gevşek /ɪ/ karşıtlığıyla ayrılır; bu, ünlü niceliğinin ve niteliğinin sesbirimsel olduğunu kanıtlar. Diğer çiftler ses değil biçim bilgisi (çoğul, çekim, Umlaut) ilişkisidir ve tek ses farkı taşımaz.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_4",
+     "q": "Almancada sözcük başında ünlüyle başlayan hecelerin önünde, örneğin *be'enden* ya da *Theater* sözcüğünde duyulan ve yazıda gösterilmeyen ses aşağıdakilerden hangisidir?",
+     "o": [
+      "Uvular titrek ([ʀ])",
+      "Velar genizsil ([ŋ])",
+      "Schwa ([ə])",
+      "Glottal patlayıcı (Knacklaut, [ʔ])",
+      "Ich-Laut ([ç])"
+     ],
+     "a": 3,
+     "e": "Standart Almancada ünlüyle başlayan biçimbirim ve hecelerin önünde gırtlak kapanmasıyla oluşan [ʔ] (Knacklaut, Glottisschlag) söylenir: be[ʔ]enden, The[ʔ]ater. Türk öğrenciler bu sesi çoğunlukla düşürür ve sözcükleri birbirine bağlar. Schwa vurgusuz -e ünlüsüdür; [ŋ] ise singen'deki ng sesidir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_5",
+     "q": "*umfahren* fiili iki anlamda kullanılır: *Er fährt das Schild um.* (tabelayı devirdi) ve *Er umfährt das Schild.* (tabelanın etrafından dolaştı). Bu iki kullanım arasındaki ayrımla ilgili olarak aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Fark yalnız yazımdadır, söyleyişte ayrım yoktur.",
+      "Ayrılamayan kullanımda ortaç ge- ile kurulur: umgefahren.",
+      "Ayrılabilen kullanımda vurgu önek üzerindedir; ayrılamayan kullanımda vurgu fiil kökündedir.",
+      "İki kullanımda da vurgu kök üzerindedir.",
+      "Ayrılabilen kullanımda önek hiçbir zaman cümle sonuna gitmez."
+     ],
+     "a": 2,
+     "e": "Ayrılabilen öneklerde (trennbar) vurgu önektedir: ÚMfahren, ortaç úmgefahren, önek cümle sonuna gider (fährt ... um). Ayrılamayan kullanımda (untrennbar) vurgu köktedir: umFÁHren, ortaç ge- almaz: umfahren (er hat das Schild umfahren). Böylece vurgu hem anlamı hem sözdizimsel davranışı ayırır.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_dilbilim_6",
+     "q": "*Unfreundlichkeit* sözcüğünün biçimbirimlerine ayrılması aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Unfreundlich + -e + -it",
+      "Un- + fre + -und + -lichkeit",
+      "Un- + freundlich + -k + -eit",
+      "Unfreund + -lichkeit",
+      "Un- + freund + -lich + -keit"
+     ],
+     "a": 4,
+     "e": "Kök *Freund* (serbest, sözlüksel biçimbirim); -lich sıfat yapar (freundlich), Un- olumsuzluk öneki (unfreundlich), -keit ad yapar (Unfreundlichkeit). -lich, Un-, -keit bağımlı türetim biçimbirimleridir. -lichkeit tek bir ek değildir; -k-/-eit gibi bölmeler biçimbirim değildir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_dilbilim_7",
+     "q": "Aşağıdakilerden hangisi bir belirleyici birleşik sözcük (Determinativkompositum) DEĞİLDİR?",
+     "o": [
+      "Schreibtisch",
+      "Kindergarten",
+      "Apfelbaum",
+      "taubstumm",
+      "Haustür"
+     ],
+     "a": 3,
+     "e": "Determinativkompositum'da ilk öğe (Bestimmungswort) ikinci öğeyi (Grundwort) niteler: Haustür bir kapı türüdür, Schreibtisch bir masa türüdür. *taubstumm* ise 'hem sağır hem dilsiz' anlamında iki eş değer öğenin yan yana gelmesidir; bu bir Kopulativkompositum'dur.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_8",
+     "q": "*das Kinderzimmer, die Haustür, der Fahrradschlüssel* örneklerinden çıkarılabilecek en doğru genelleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Birleşik adlar her zaman dişildir.",
+      "Birleşik adların cinsiyeti tamamen keyfîdir.",
+      "Birleşik adın cinsiyeti ve çoğulu son öğe (Grundwort) tarafından belirlenir.",
+      "Cinsiyet en uzun öğeye göre belirlenir.",
+      "Birleşik adın cinsiyeti ilk öğeden alınır."
+     ],
+     "a": 2,
+     "e": "Almancada birleşik adın dil bilgisel özellikleri en sağdaki temel sözcükten gelir: das Zimmer → das Kinderzimmer, die Tür → die Haustür, der Schlüssel → der Fahrradschlüssel. Bu, Almancanın sağ başlı (rechtsköpfig) birleşik sözcük yapısının sonucudur.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_dilbilim_9",
+     "q": "*Arbeitszimmer, Sonnenschein, Hundehütte* sözcüklerindeki -s-, -n-, -e- öğeleri aşağıdakilerden hangisi olarak adlandırılır?",
+     "o": [
+      "Fugenelement (bağlantı öğesi)",
+      "Flexionsendung (çekim eki)",
+      "Pluralmorphem (çoğul biçimbirimi)",
+      "Präfix (önek)",
+      "Kasusendung (durum eki)"
+     ],
+     "a": 0,
+     "e": "Birleşik sözcüğün iki öğesi arasına giren -s-, -(e)n-, -e-, -er- gibi öğeler Fugenelement'tir. Biçim olarak çoğul ya da ilgi durumu ekine benzeseler de bu işlevi taşımazlar: Arbeitszimmer 'işin odası' değil, 'çalışma odası'dır.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_dilbilim_10",
+     "q": "I. *das Lesen* (lesen fiilinden)\nII. *der Lauf* (laufen fiilinden)\nIII. *das Grün* (grün sıfatından)\nYukarıdaki sözcüklerden hangileri ek almadan sözcük türü değiştirme (Konversion) yoluyla oluşmuştur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Konversion'da sözcük, türetim eki almadan başka bir sözcük türüne geçer. Mastar adlaşması (das Lesen), fiil kökünden ad (der Lauf) ve sıfattan ad (das Grün) bunun tipik örnekleridir. Üçü de ek almadan tür değiştirmiştir; bu nedenle doğru yanıt üç öncülü birlikte kapsayan seçenektir.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_dilbilim_11",
+     "q": "*Gestern hat mein Bruder in Berlin ein neues Auto gekauft.* cümlesinde konumsal alan modeline (topologisches Feldermodell) göre *gekauft* hangi alandadır?",
+     "o": [
+      "Sol cümle ayracı (linke Satzklammer)",
+      "Sağ cümle ayracı (rechte Satzklammer)",
+      "Orta alan (Mittelfeld)",
+      "Ön alan (Vorfeld)",
+      "Son alan (Nachfeld)"
+     ],
+     "a": 1,
+     "e": "Ana cümlede çekimli fiil (hat) sol ayraçtadır; ondan önceki tek öğe (Gestern) ön alandadır. Çekimsiz fiil parçası (gekauft) sağ ayracı oluşturur. İki ayraç arasındaki *mein Bruder in Berlin ein neues Auto* orta alandır; sağ ayraçtan sonra öğe olmadığı için son alan boştur.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_12",
+     "q": "Aşağıdaki cümlelerin hangisinde çekimli fiil sona gelmiştir (Verbletztsatz)?",
+     "o": [
+      "Hat er heute keine Zeit?",
+      "Er hat heute keine Zeit.",
+      "Hab heute keine Zeit!",
+      "..., weil er heute keine Zeit hat.",
+      "Heute hat er keine Zeit."
+     ],
+     "a": 3,
+     "e": "Almancada cümleler çekimli fiilin yerine göre üçe ayrılır: V2 (bildirme cümlesi: Er hat..., Heute hat er...), V1 (evet/hayır sorusu, emir: Hat er...?) ve VL (yan cümle: weil er ... hat). Yan cümle bağlacı sol ayracı doldurduğundan çekimli fiil sağ ayraca kayar.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_dilbilim_13",
+     "q": "*Der Lehrer gibt dem Schüler das Buch.* cümlesinde *geben* fiilinin değerliği (Valenz) bakımından doğru olan aşağıdakilerden hangisidir?",
+     "o": [
+      "Üç değerlidir; Nominativ, Dativ ve Akkusativ tamlayıcı ister.",
+      "Değerliği yoktur; tamlayıcıları serbest eklentidir.",
+      "Tek değerlidir; yalnız özne ister.",
+      "İki değerlidir; özne ve Akkusativ nesne ister.",
+      "Dört değerlidir; özne, iki nesne ve zarf tümleci ister."
+     ],
+     "a": 0,
+     "e": "Tesnière'den gelen ve Almanca dil biliminde yaygın biçimde uygulanan değerlik kuramına göre fiil, kaç ve hangi tür tamlayıcıyı (Ergänzung) zorunlu kıldığına göre sınıflanır. geben: jemand (Nom.) gibt jemandem (Dat.) etwas (Akk.) — üç değerli. Zarf tümleçleri (Angaben) genellikle serbesttir ve değerliğe sayılmaz.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_14",
+     "q": "Aşağıdaki karşıt anlamlı çiftlerden hangisi derecelendirilebilen (konträr) karşıtlığa örnektir?",
+     "o": [
+      "tot – lebendig",
+      "heiß – kalt",
+      "kaufen – verkaufen",
+      "anwesend – abwesend",
+      "verheiratet – ledig"
+     ],
+     "a": 1,
+     "e": "heiß-kalt arasında warm, lauwarm, kühl gibi ara dereceler vardır; biri olumsuzlandığında öteki zorunlu olarak doğmaz (nicht heiß ≠ kalt). tot-lebendig, verheiratet-ledig, anwesend-abwesend tamamlayıcı (kontradiktorisch) karşıtlıktır; kaufen-verkaufen ise aynı olayı iki taraftan anlatan karşılıklı (konvers) ilişkidir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_15",
+     "q": "*Rose, Tulpe, Nelke* sözcüklerinin *Blume* sözcüğüyle ilişkisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Eş seslilik (Homonymie)",
+      "Karşıt anlamlılık (Antonymie)",
+      "Alt anlamlılık (Hyponymie)",
+      "Çok anlamlılık (Polysemie)",
+      "Eş anlamlılık (Synonymie)"
+     ],
+     "a": 2,
+     "e": "Rose, Tulpe, Nelke, üst kavram (Hyperonym) Blume'nin alt kavramlarıdır (Hyponyme). Aynı üst kavrama bağlı olan Rose ve Tulpe birbirinin eş alt anlamlısıdır (Kohyponyme). Bu ilişki anlam alanı (Wortfeld) çalışmalarının temelidir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_dilbilim_16",
+     "q": "*die Bank* sözcüğü 'oturak' anlamında *Bänke*, 'banka' anlamında *Banken* çoğulunu alır. Bu durum en iyi hangi kavramla açıklanır?",
+     "o": [
+      "Eş seslilik (Homonymie): kökeni ve dil bilgisel davranışı farklı iki ayrı sözcük",
+      "Yan anlam (Konnotation)",
+      "Değerlik (Valenz)",
+      "Çok anlamlılık (Polysemie): tek sözcüğün birbiriyle ilişkili anlamları",
+      "Alt anlamlılık (Hyponymie)"
+     ],
+     "a": 0,
+     "e": "Farklı çoğul biçimleri, aynı yazılıp söylenen iki ayrı sözlük birimi bulunduğunu gösterir; dil bilgisel davranıştaki ayrım eş seslilik ölçütlerinden biridir. Benzer biçimde der Kiefer (çene) – die Kiefer (çam) cinsiyetle ayrılır. Çok anlamlılıkta ise *Birne* (armut / ampul) gibi tek sözcüğün benzetmeyle bağlı anlamları vardır.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_dilbilim_17",
+     "q": "Bir öğrenci sınıfta pencere açıkken *Es ist kalt hier.* dediğinde öğretmen pencereyi kapatıyor. Öğrencinin sözü aşağıdaki kavramlardan hangisine en iyi örnektir?",
+     "o": [
+      "Alt anlamlılık (Hyponymie)",
+      "Gösterim (Deixis)",
+      "Son ses sertleşmesi (Auslautverhärtung)",
+      "Değerlik (Valenz)",
+      "Dolaylı söz edimi (indirekter Sprechakt)"
+     ],
+     "a": 4,
+     "e": "Cümle biçim olarak bir bildirimdir (Assertiv) ama asıl amacı bir rica, yani pencerenin kapatılmasını istemektir (Direktiv). Austin ve Searle'ün söz edimi kuramında biçimle işlevin örtüşmediği bu durumlara dolaylı söz edimi denir. Deixis ise *ich, hier, jetzt* gibi bağlama göre anlam kazanan öğelerdir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_18",
+     "q": "*Ich komme morgen hierher.* cümlesinde *ich, morgen, hierher* sözcükleri hangi ortak özelliği paylaşır?",
+     "o": [
+      "Hepsi Fugenelement içerir.",
+      "Hepsi kalıplaşmış deyimdir (Phraseologismus).",
+      "Hepsi çekimli fiildir.",
+      "Gönderimleri konuşma durumuna (kim, ne zaman, nerede) bağlıdır; gösterim (deiktisch) öğeleridir.",
+      "Hepsi Akkusativ durumundadır."
+     ],
+     "a": 3,
+     "e": "Kişi gösterimi (ich), zaman gösterimi (morgen) ve yer gösterimi (hierher) ancak sözceyi kimin, ne zaman ve nerede söylediği bilindiğinde yorumlanabilir. Bu bağlama bağımlılığa Deixis denir; Bühler'in *ich-hier-jetzt* başlangıç noktası (Origo) kavramıyla anılır.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_19",
+     "q": "Saussure'ün dil göstergesi (sprachliches Zeichen) anlayışıyla ilgili olarak aşağıdakilerden hangisi YANLIŞTIR?",
+     "o": [
+      "Gösteren ile gösterilen arasındaki bağ nedensizdir (arbiträr).",
+      "Gösterge, gösteren (Signifikant) ve gösterilenden (Signifikat) oluşur.",
+      "Gösteren ile gösterilen arasındaki ilişki doğal ve zorunludur.",
+      "Dil (langue) ile söz (parole) birbirinden ayrılır.",
+      "Dil eş zamanlı (synchron) ve art zamanlı (diachron) olarak incelenebilir."
+     ],
+     "a": 2,
+     "e": "Saussure'e göre gösterge nedensizdir: *Baum* ses dizisi ile 'ağaç' kavramı arasında doğal bir bağ yoktur; bu yüzden Türkçe *ağaç*, İngilizce *tree* gibi farklı biçimler bulunur. Diğer seçenekler Saussure'ün temel ayrımlarıdır. Yansıma sözcükler (Onomatopoetika) kısmen istisna kabul edilir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_20",
+     "q": "İngilizce *pipe, water, make* sözcüklerinin Almanca karşılıklarının *Pfeife, Wasser, machen* olması aşağıdaki ses olaylarından hangisiyle açıklanır?",
+     "o": [
+      "Umlaut",
+      "İkinci (Yüksek Almanca) ses kayması",
+      "Son ses sertleşmesi",
+      "Birinci (Cermen) ses kayması",
+      "Yeni Yüksek Almanca ikizleşmesi (Diphthongierung)"
+     ],
+     "a": 1,
+     "e": "İkinci ses kaymasında Cermence p, t, k ünsüzleri konuma göre pf/ff, tz/ss, ch'ye dönüştü (pipe → Pfeife, water → Wasser, make → machen, ten → zehn). İngilizce ve Aşağı Almanca bu kaymaya katılmadığı için eski ünsüzleri korur. Birinci ses kayması ise Hint-Avrupacadan Cermenceye geçişte p→f, t→þ, k→h değişimidir (Latince pater – Almanca Vater).",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_21",
+     "q": "Aşağı Almanca *maken* ile Yüksek Almanca *machen* biçimlerini ayıran ve ikinci ses kaymasının kuzey sınırı kabul edilen eş ses çizgisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Elbe-Saale-Linie",
+      "Speyerer Linie",
+      "Mainlinie",
+      "Benrather Linie",
+      "Uerdinger Linie"
+     ],
+     "a": 3,
+     "e": "Benrather Linie (maken/machen çizgisi) Aşağı Almanca (Niederdeutsch) ile Orta ve Yukarı Almanca (Hochdeutsch) bölgelerini ayıran temel sınır olarak kabul edilir. Speyerer Linie (Appel/Apfel) Orta Almanca ile Yukarı Almancayı ayırır; Uerdinger Linie (ik/ich) Benrather Linie'nin kuzeyinde yer alan bir başka eş ses çizgisidir.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_dilbilim_22",
+     "q": "Almancanın tarihî dönemleri ile ilgili aşağıdaki sıralamalardan hangisi doğrudur?",
+     "o": [
+      "Frühneuhochdeutsch → Althochdeutsch → Mittelhochdeutsch → Neuhochdeutsch",
+      "Neuhochdeutsch → Mittelhochdeutsch → Althochdeutsch → Frühneuhochdeutsch",
+      "Althochdeutsch → Mittelhochdeutsch → Frühneuhochdeutsch → Neuhochdeutsch",
+      "Mittelhochdeutsch → Althochdeutsch → Neuhochdeutsch → Frühneuhochdeutsch",
+      "Althochdeutsch → Frühneuhochdeutsch → Mittelhochdeutsch → Neuhochdeutsch"
+     ],
+     "a": 2,
+     "e": "Yaygın dönemlendirme: Eski Yüksek Almanca (yaklaşık 750–1050), Orta Yüksek Almanca (yaklaşık 1050–1350), Erken Yeni Yüksek Almanca (yaklaşık 1350–1650) ve Yeni Yüksek Almanca (1650'den bugüne). Sınır yılları kaynaklara göre küçük farklılıklar gösterir ama sıra değişmez.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_dilbilim_23",
+     "q": "Orta Yüksek Almanca *mîn niuwez hûs* ifadesinin Yeni Yüksek Almancada *mein neues Haus* biçimine dönüşmesi hangi ses değişimini gösterir?",
+     "o": [
+      "Yeni Yüksek Almanca ikizünlüleşmesi (Diphthongierung)",
+      "Vurgusuz hece zayıflaması (Nebensilbenabschwächung)",
+      "Son ses sertleşmesi",
+      "Birinci ses kayması",
+      "Yeni Yüksek Almanca tekünlüleşmesi (Monophthongierung)"
+     ],
+     "a": 0,
+     "e": "Erken Yeni Yüksek Almanca döneminde uzun î, û, iu [y:] ünlüleri ei, au, eu/äu ikizünlülerine dönüştü: mîn → mein, hûs → Haus, niuwez → neues. Tersi olan tekünlüleşmede ie, uo, üe ikizünlüleri uzun tek ünlüye döndü: liebe guote brüeder → liebe gute Brüder.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_dilbilim_24",
+     "q": "Martin Luther'in Almanca tarihindeki önemi için aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "İlk Almanca dil bilgisi kitabını Latince yazmış ve Almancayı yasaklamıştır.",
+      "İkinci ses kaymasını başlatan kişidir.",
+      "Almanca yazım kurallarını 1901'de tek başına belirlemiştir.",
+      "Aşağı Almancayı resmî yazı dili ilan etmiştir.",
+      "İncil çevirisi, Doğu Orta Almanca temelli yazı dilinin yayılmasına ve ortak yazı dilinin oluşmasına büyük katkı sağlamıştır."
+     ],
+     "a": 4,
+     "e": "Luther, Saksonya kançılarya dilini temel alan ve halkın anlayabileceği bir dille yaptığı İncil çevirisiyle, matbaanın da etkisiyle, ortak Yeni Yüksek Almanca yazı dilinin yayılmasında belirleyici olmuştur. Ses kaymaları kişisel değil, yüzyıllar süren dil değişimleridir; 1901 yazım birliği ise Konrad Duden'in de katıldığı ikinci yazım konferansıyla ilişkilidir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_25",
+     "q": "Avusturya Almancasında *Jänner, Paradeiser*, İsviçre Almancasında *Velo* sözcüklerinin kullanılması Almancanın hangi özelliğini gösterir?",
+     "o": [
+      "Almancanın Roman dili olmasını",
+      "Çok merkezli (plurizentrisch) bir dil olmasını",
+      "Birinci ses kaymasının bu ülkelerde gerçekleşmemesini",
+      "Yalnız bir standart değişkesi bulunmasını",
+      "Lehçelerin yazıda hiç kullanılmamasını"
+     ],
+     "a": 1,
+     "e": "Almanca; Almanya, Avusturya ve İsviçre'de kendi standart değişkeleri bulunan çok merkezli bir dildir. Bu değişkelerin ayırt edici öğelerine Teutonismus, Austriazismus ve Helvetismus denir. Örneğin Almanya'da Januar, Tomate, Fahrrad; Avusturya'da Jänner, Paradeiser; İsviçre'de Velo kullanılır. DaF derslerindeki DACH ilkesi bu çeşitliliğe dayanır.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_26",
+     "q": "Chomsky'nin *Kompetenz* ve *Performanz* ayrımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kompetenz, konuşucunun dil sistemi hakkındaki örtük bilgisidir; Performanz bu bilginin somut kullanımıdır.",
+      "Kompetenz yalnız yazılı, Performanz yalnız sözlü dildir.",
+      "Performanz, Saussure'ün langue kavramıyla aynıdır.",
+      "İki kavram arasında fark yoktur.",
+      "Kompetenz, öğrencinin sınav puanıdır."
+     ],
+     "a": 0,
+     "e": "Chomsky, ideal konuşucu-dinleyicinin dil bilgisi bilgisini Kompetenz, bu bilginin dikkat, bellek gibi etkenlerle sınırlı gerçek kullanımını Performanz olarak adlandırır. Kompetenz bu yönüyle Saussure'ün langue kavramına, Performanz ise parole'a yakındır, ama birebir aynı değildir. Hymes bu modele toplumsal kullanım boyutunu ekleyerek iletişimsel yeterlik kavramını geliştirmiştir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_dilbilim_27",
+     "q": "Türk bir öğrenci *Strand* sözcüğünü [sıtrant] biçiminde söylüyor. Bu hatanın en olası kaynağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Glottal patlayıcının düşürülmesi",
+      "Son ses sertleşmesinin yanlış uygulanması",
+      "Türkçenin hece yapısının sözcük başı ünsüz kümesine izin vermemesi nedeniyle ünlü türemesi (Sprossvokal)",
+      "Almancadaki Umlaut kuralının aşırı genellenmesi",
+      "Vurgunun ayrılamayan öneke kaydırılması"
+     ],
+     "a": 2,
+     "e": "Türkçenin söz başında ünsüz kümesini sevmemesi (spor → ıspor, tren → tiren) Almancadaki Str-, Schr-, Spr- gibi kümelerin araya ünlü sokularak söylenmesine yol açar. Bu, ana dilden olumsuz aktarımdır (Interferenz). Kalıcı çözüm, hece yapısının bilinçlendirilmesi ve ünsüz kümesi alıştırmalarıdır. Not: *Strand* sonundaki d'nin [t] olması doğrudur, hata değildir.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_dilbilim_28",
+     "q": "I. *Haus – Häuser* çoğulundaki ünlü değişimi\nII. *singen – sang – gesungen* çekimindeki ünlü değişimi\nIII. *Tag – Tage* söyleyişindeki ünsüz değişimi\nYukarıdakilerden hangileri bir ünlü değişimiyle ilgilidir ve bu değişimin adı doğru eşleştirilmiştir?",
+     "o": [
+      "I: Ablaut, II: Umlaut",
+      "I: Umlaut, III: Ablaut",
+      "II: Umlaut, III: Auslautverhärtung",
+      "I: Umlaut, II: Ablaut",
+      "I: Auslautverhärtung, II: Ablaut"
+     ],
+     "a": 3,
+     "e": "Haus → Häuser'deki a/au → ä/äu ön ünlüleşmesi Umlaut'tur; tarihsel olarak sonraki hecedeki i/j sesinin etkisiyle ortaya çıkmıştır. singen-sang-gesungen'deki kök ünlüsü değişimi Hint-Avrupacadan miras kalan Ablaut'tur ve güçlü fiillerin temelidir. III'teki değişim ünlüyle değil, ünsüzle ilgilidir (Auslautverhärtung).",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_dilbilim_29",
+     "q": "*Lehrerin, Ärztin, Studentin* sözcüklerinin oluşumu aşağıdakilerden hangisiyle adlandırılır?",
+     "o": [
+      "Kısaltma (Kurzwortbildung)",
+      "Dişilleştirme (Movierung) — -in sonekiyle türetme",
+      "Birleştirme (Komposition)",
+      "Fugenelement kullanımı",
+      "Konversion"
+     ],
+     "a": 1,
+     "e": "Eril kişi adlarından -in sonekiyle dişil biçim türetilmesine Movierung denir (Lehrer → Lehrerin, Arzt → Ärztin). Bazen Umlaut da eşlik eder. Bu bir türetme (Derivation) türüdür. Günümüzde cinsiyetler arası dil kullanımı (gendergerechte Sprache) tartışmalarında da sıkça gündeme gelir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_dilbilim_30",
+     "q": "Yeni Yüksek Almanca yazım tarihinde 1996'da imzalanan ve 2006'da gözden geçirilen düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "İkinci ses kayması",
+      "Luther'in İncil çevirisi",
+      "Grimm Kardeşler'in Almanca sözlüğüne başlaması",
+      "Benrather çizgisinin belirlenmesi",
+      "Yazım reformu (Rechtschreibreform): örneğin daß → dass"
+     ],
+     "a": 4,
+     "e": "1996 yazım reformuyla, kısa ünlüden sonra ß yerine ss yazılması (daß → dass, muß → muss) gibi kurallar getirildi; uzun ünlü ve ikizünlüden sonra ß korunur (Straße, heißen). Reform tartışmalara yol açtı ve 2006'da Alman Yazım Konseyi'nin (Rat für deutsche Rechtschreibung) önerileriyle yeniden düzenlendi.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "aeal_edebiyat",
+   "title": "Alman Edebiyatı: Dönemler, Akımlar, Yazar-Eser ve Metin Çözümleme",
+   "minutes": 9,
+   "summary": [
+    [
+     "Orta Çağ",
+     "Eski Yüksek Almanca: Hildebrandslied, Merseburger Zaubersprüche. Orta Yüksek Almanca doruk dönemi (y. 1170–1250): anonim Nibelungenlied, Hartmann von Aue (Erec, Iwein, Der arme Heinrich), Wolfram von Eschenbach (Parzival), Gottfried von Straßburg (Tristan), Walther von der Vogelweide (Minnesang)."
+    ],
+    [
+     "Hümanizm, Reform ve Barok",
+     "Luther'in İncil çevirisi, Sebastian Brant (Das Narrenschiff), Hans Sachs (Meistersang). Barok (17. yy): Otuz Yıl Savaşları etkisi; vanitas, memento mori, carpe diem. Gryphius (soneler), Grimmelshausen (Simplicissimus), Opitz (Buch von der Deutschen Poeterey)."
+    ],
+    [
+     "Aydınlanma ve Sturm und Drang",
+     "Aydınlanma: akıl, hoşgörü, eğitim; Kant 'Sapere aude', Lessing (Nathan der Weise – Ringparabel, Emilia Galotti, Minna von Barnhelm). Sturm und Drang: duygu, deha, doğa, başkaldırı; Goethe (Werther, Götz), Schiller (Die Räuber, Kabale und Liebe), Herder."
+    ],
+    [
+     "Weimar Klasiği",
+     "Ölçü, uyum, Humanität, Antik örneklik. Goethe (Iphigenie auf Tauris, Torquato Tasso, Faust), Schiller (Wallenstein, Maria Stuart, Wilhelm Tell; ballad yılı ve estetik eğitim yazıları). Kapalı dram biçimi ve Blankvers."
+    ],
+    [
+     "Romantizm ve 19. yüzyıl",
+     "Romantizm: Sehnsucht, düş, masal, ironi; Novalis (blaue Blume), Grimm (Kinder- und Hausmärchen), E. T. A. Hoffmann (Der Sandmann), Eichendorff (Taugenichts). Vormärz: Heine, Büchner (Woyzeck). Gerçekçilik: Fontane (Effi Briest), Storm (Der Schimmelreiter), Keller."
+    ],
+    [
+     "Natüralizm ve yüzyıl dönümü",
+     "Natüralizm: kalıtım-çevre belirlenimi, lehçe, Sekundenstil; Holz 'Kunst = Natur − x', Hauptmann (Die Weber). Yüzyıl dönümü: Rilke (Der Panther), Hofmannsthal (Chandos-Brief), Schnitzler (Leutnant Gustl – iç monolog), Thomas Mann (Buddenbrooks)."
+    ],
+    [
+     "20. yüzyıl ve günümüz",
+     "Dışavurumculuk (van Hoddis Weltende, Trakl, Benn), Kafka, Brecht (epik tiyatro, V-Effekt), Neue Sachlichkeit (Kästner, Döblin, Remarque). Savaş sonrası: Borchert, Böll, Grass, Celan (Todesfuge), Gruppe 47; Frisch, Dürrenmatt; Christa Wolf. Göç edebiyatı: Özdamar, Zaimoğlu, Ören, Şenocak."
+    ],
+    [
+     "Türler ve metin çözümleme",
+     "Novelle: 'unerhörte Begebenheit' (Goethe), Falkentheorie (Heyse). Kurzgeschichte (Borchert). Ölçü: Jambus, Trochäus, Daktylus, Anapäst; uyak: Paarreim aabb, Kreuzreim abab, umarmender Reim abba. Anlatıcı: auktorial, personal, Ich; erlebte Rede, innerer Monolog. Freytag piramidi; açık-kapalı dram."
+    ]
+   ],
+   "mustKnow": [
+    "Hildebrandslied: en eski kahramanlık şiiri parçası (Ahd.); Nibelungenlied anonimdir.",
+    "Parzival – Wolfram; Tristan – Gottfried; Iwein, Der arme Heinrich – Hartmann; Minnesang – Walther.",
+    "Barok: Gryphius (Es ist alles eitel), Grimmelshausen (Simplicissimus); vanitas – memento mori – carpe diem.",
+    "Lessing: Nathan der Weise (Ringparabel = dinler arası hoşgörü); Kant: Sapere aude.",
+    "Sturm und Drang: Werther, Götz, Die Räuber, Kabale und Liebe; Klasik: Iphigenie, Faust, Wallenstein, Wilhelm Tell.",
+    "Romantizm: Novalis blaue Blume, Grimm masalları, Hoffmann Der Sandmann, Eichendorff Taugenichts.",
+    "Büchner: Woyzeck, Dantons Tod, 'Friede den Hütten! Krieg den Palästen!'.",
+    "Natüralizm: Holz 'Kunst = Natur − x', Sekundenstil, Hauptmann Die Weber.",
+    "Brecht: epik tiyatro, Verfremdungseffekt; Der Besuch der alten Dame ve Die Physiker – Dürrenmatt.",
+    "erlebte Rede: 3. kişi + geçmiş zaman; innerer Monolog: 1. kişi + şimdiki zaman (Leutnant Gustl)."
+   ],
+   "haps": [
+    {
+     "f": "Sturm und Drang mı, Klasik mi? Schiller'in oyunlarını ayır.",
+     "b": "Sturm und Drang: Die Räuber, Kabale und Liebe. Klasik: Wallenstein, Maria Stuart, Die Jungfrau von Orleans, Wilhelm Tell.",
+     "hot": true
+    },
+    {
+     "f": "Dürrenmatt mı, Frisch mi?",
+     "b": "Dürrenmatt: Der Besuch der alten Dame, Die Physiker. Frisch: Homo faber, Andorra, Biedermann und die Brandstifter.",
+     "hot": true
+    },
+    {
+     "f": "Uyak şemaları",
+     "b": "Paarreim aabb, Kreuzreim abab, umarmender Reim abba, Schweifreim aabccb."
+    },
+    {
+     "f": "Freytag piramidinin beş aşaması",
+     "b": "Exposition – steigende Handlung – Höhepunkt/Peripetie – fallende Handlung (retardierendes Moment) – Katastrophe."
+    },
+    {
+     "f": "Göç edebiyatında dört Türk kökenli ad",
+     "b": "Emine Sevgi Özdamar (Das Leben ist eine Karawanserei), Feridun Zaimoğlu (Kanak Sprak), Aras Ören, Zafer Şenocak."
+    },
+    {
+     "f": "Trümmerliteratur'un iki temsilcisi",
+     "b": "Wolfgang Borchert (Draußen vor der Tür, Das Brot) ve Heinrich Böll (Wanderer, kommst du nach Spa...)."
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_aeal_edebiyat_1",
+     "q": "Alman edebiyatının günümüze ulaşan en eski kahramanlık destanı parçası olarak kabul edilen ve bir baba ile oğulun savaş alanında karşılaşmasını anlatan Eski Yüksek Almanca metin aşağıdakilerden hangisidir?",
+     "o": [
+      "Parzival",
+      "Simplicissimus",
+      "Hildebrandslied",
+      "Der arme Heinrich",
+      "Nibelungenlied"
+     ],
+     "a": 2,
+     "e": "Hildebrandslied, Eski Yüksek Almanca döneminden kalan, Hildebrand'ın oğlu Hadubrand'la karşılaşmasını anlatan alliterasyonlu bir kahramanlık şiiri parçasıdır. Nibelungenlied, Parzival ve Der arme Heinrich Orta Yüksek Almanca dönemine; Simplicissimus ise Barok döneme aittir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_edebiyat_2",
+     "q": "Orta Yüksek Almanca döneminin saray edebiyatında yazar-eser eşleştirmelerinden hangisi YANLIŞTIR?",
+     "o": [
+      "Hartmann von Aue – Der arme Heinrich",
+      "Gottfried von Straßburg – Iwein",
+      "Wolfram von Eschenbach – Parzival",
+      "Walther von der Vogelweide – Minnesang",
+      "Gottfried von Straßburg – Tristan"
+     ],
+     "a": 1,
+     "e": "Iwein ve Erec, Hartmann von Aue'nin Arthur romanlarıdır. Gottfried von Straßburg'un eseri Tristan'dır; Wolfram'ın Parzival'i, Walther'in Minnesang ve Spruchdichtung alanındaki şiirleri dönemin doruk örnekleridir. Nibelungenlied'in yazarı ise bilinmez (anonim).",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_3",
+     "q": "*Es ist alles eitel* adlı sonesinde dünyanın geçiciliğini (vanitas) işleyen ve Otuz Yıl Savaşları'nın yıkımını şiirine yansıtan şair aşağıdakilerden hangisidir?",
+     "o": [
+      "Andreas Gryphius",
+      "Novalis",
+      "Friedrich Schiller",
+      "Heinrich Heine",
+      "Gotthold Ephraim Lessing"
+     ],
+     "a": 0,
+     "e": "Andreas Gryphius, Barok dönemin en önemli şairlerindendir; soneleri vanitas, memento mori ve savaşın acısı temalarıyla öne çıkar. Barok edebiyatı, Otuz Yıl Savaşları'nın etkisiyle dünyanın geçiciliği ile öte dünya arasında gerilim taşır. Diğer seçenekler Aydınlanma, Klasik ve Romantik dönem yazarlarıdır.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_edebiyat_4",
+     "q": "Lessing'in *Nathan der Weise* adlı oyunundaki yüzük meseli (Ringparabel) aşağıdaki düşüncelerden hangisini en açık biçimde dile getirir?",
+     "o": [
+      "Toplumsal çevrenin bireyi bütünüyle belirlemesi",
+      "Ortaçağ şövalye idealinin yüceltilmesi",
+      "Doğanın ve duygunun akla üstünlüğü",
+      "Dinlerin hoşgörüsü ve gerçek değerin davranışla kanıtlanması",
+      "Dünyanın geçiciliği ve ölümün kaçınılmazlığı"
+     ],
+     "a": 3,
+     "e": "Ringparabel'de üç özdeş yüzük Yahudilik, Hristiyanlık ve İslam'ı simgeler; hangisinin gerçek olduğu kanıtlanamaz, gerçeklik ancak iyi davranışla gösterilebilir. Bu, Aydınlanma'nın hoşgörü ve akıl idealinin özüdür. Duygu ve doğa Sturm und Drang'a, toplumsal belirlenim Naturalismus'a, vanitas Barok'a aittir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_5",
+     "q": "Kant'ın *Beantwortung der Frage: Was ist Aufklärung?* yazısında Aydınlanma'nın sloganı olarak öne çıkan ifade aşağıdakilerden hangisidir?",
+     "o": [
+      "Memento mori!",
+      "Carpe diem!",
+      "Kunst = Natur − x",
+      "Friede den Hütten! Krieg den Palästen!",
+      "Sapere aude! – Habe Mut, dich deines eigenen Verstandes zu bedienen!"
+     ],
+     "a": 4,
+     "e": "Kant, Aydınlanma'yı insanın kendi suçu olan ergin olmayışından (Unmündigkeit) kurtulması olarak tanımlar ve 'Aklını kullanma cesaretini göster' çağrısını yapar. Carpe diem ve memento mori Barok'un, 'Friede den Hütten...' Büchner'in Hessische Landbote'sinin, 'Kunst = Natur − x' Arno Holz'un Naturalismus formülüdür.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_edebiyat_6",
+     "q": "Mektup roman biçiminde yazılan, umutsuz bir aşk sonunda intiharla biten ve yayımlandığı dönemde büyük etki yaratan Sturm und Drang eseri aşağıdakilerden hangisidir?",
+     "o": [
+      "Der Schimmelreiter",
+      "Die Leiden des jungen Werthers",
+      "Wilhelm Tell",
+      "Effi Briest",
+      "Iphigenie auf Tauris"
+     ],
+     "a": 1,
+     "e": "Goethe'nin Die Leiden des jungen Werthers (1774) adlı mektup romanı duygu, doğa ve bireysel isyan temalarıyla Sturm und Drang'ın en ünlü eseridir. Iphigenie auf Tauris ve Wilhelm Tell Weimar Klasiği'ne; Effi Briest ve Der Schimmelreiter Gerçekçilik dönemine aittir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_edebiyat_7",
+     "q": "I. Duygu, deha (Genie) ve doğa kültü\nII. Ölçü, uyum ve insanlık (Humanität) ideali\nIII. Antik Yunan sanatının örnek alınması\nYukarıdaki özelliklerden hangileri Weimar Klasiği'ne aittir?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Weimar Klasiği (yaklaşık 1786–1805), Goethe'nin İtalya yolculuğuyla başlatılan ve Schiller'in ölümüyle sona erdiği kabul edilen dönemdir; ölçü, uyum, insanlık ideali ve Antik Yunan örnekliği öne çıkar. Duygu ve deha kültü ise Sturm und Drang'ın ayırt edici özelliğidir. Bu nedenle II ve III doğrudur.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_8",
+     "q": "Schiller'in eserlerinden hangisi onun Sturm und Drang dönemine aittir?",
+     "o": [
+      "Die Räuber",
+      "Wallenstein",
+      "Die Braut von Messina",
+      "Maria Stuart",
+      "Wilhelm Tell"
+     ],
+     "a": 0,
+     "e": "Die Räuber (1781) ve Kabale und Liebe, genç Schiller'in toplumsal düzene ve despotizme başkaldıran Sturm und Drang dramlarıdır. Wallenstein, Maria Stuart, Wilhelm Tell ve Die Braut von Messina ise Klasik dönemde yazılmıştır.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_9",
+     "q": "Romantik dönemin simgesi hâline gelen 'mavi çiçek' (blaue Blume) motifi hangi eserde ortaya çıkar?",
+     "o": [
+      "Hauptmann – Die Weber",
+      "Fontane – Effi Briest",
+      "Novalis – Heinrich von Ofterdingen",
+      "Goethe – Faust",
+      "Lessing – Emilia Galotti"
+     ],
+     "a": 2,
+     "e": "Novalis'in yarım kalan romanı Heinrich von Ofterdingen'de kahramanın düşünde gördüğü mavi çiçek, sonsuzluk özlemini (Sehnsucht) ve şiirselliği simgeler; Romantizm'in amblemi olmuştur. Diğer eserler Klasik, Aydınlanma, Gerçekçilik ve Natüralizm dönemlerine aittir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_edebiyat_10",
+     "q": "*Kinder- und Hausmärchen* derlemesiyle halk masallarını toplayan ve aynı zamanda Almanca dil biliminin kurucuları arasında sayılan yazarlar aşağıdakilerden hangisidir?",
+     "o": [
+      "Clemens Brentano ve Achim von Arnim",
+      "August Wilhelm ve Friedrich Schlegel",
+      "Ludwig Tieck ve Novalis",
+      "Arno Holz ve Johannes Schlaf",
+      "Jacob ve Wilhelm Grimm"
+     ],
+     "a": 4,
+     "e": "Grimm Kardeşler, Kinder- und Hausmärchen'i (ilk cilt 1812) yayımladılar; Jacob Grimm ayrıca Cermen ses kaymasını betimledi ve kardeşiyle Deutsches Wörterbuch'a başladı. Schlegel kardeşler Romantik kuramın, Brentano ile Arnim halk şarkısı derlemesi Des Knaben Wunderhorn'un, Holz ile Schlaf ise Natüralizm'in temsilcileridir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_edebiyat_11",
+     "q": "Aşağıdaki dizelerin yer aldığı şiir hangi şaire aittir?\n*Ich weiß nicht, was soll es bedeuten, / Dass ich so traurig bin; / Ein Märchen aus uralten Zeiten, / Das kommt mir nicht aus dem Sinn.*",
+     "o": [
+      "Joseph von Eichendorff",
+      "Paul Celan",
+      "Heinrich Heine",
+      "Bertolt Brecht",
+      "Rainer Maria Rilke"
+     ],
+     "a": 2,
+     "e": "Bu dizeler Heinrich Heine'nin Buch der Lieder'de yer alan ve Ren kıyısındaki kayalıkta saçlarını tarayan büyülü kızı anlatan Die Lorelei (Loreley) şiirinin açılışıdır. Heine, Romantik motifleri kullanmakla birlikte onları ironiyle kıran, Junges Deutschland/Vormärz ile anılan bir şairdir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_12",
+     "q": "*Friede den Hütten! Krieg den Palästen!* sözüyle tanınan bildiriyi kaleme alan ve *Woyzeck*, *Dantons Tod* gibi eserleriyle modern dramayı etkileyen yazar aşağıdakilerden hangisidir?",
+     "o": [
+      "Gerhart Hauptmann",
+      "Franz Grillparzer",
+      "Friedrich Hebbel",
+      "Georg Büchner",
+      "Heinrich von Kleist"
+     ],
+     "a": 3,
+     "e": "Georg Büchner, Der Hessische Landbote bildirisini bu sözle açar; yarım kalan Woyzeck ise sıradan, ezilen bir insanın trajedisini anlatan açık biçimli yapısıyla Natüralizm ve Dışavurumculuğa öncülük etmiştir. Kleist Michael Kohlhaas ve Der zerbrochne Krug'un, Hauptmann Die Weber'in yazarıdır.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_13",
+     "q": "Theodor Fontane'nin *Effi Briest* romanı hangi edebî döneme aittir ve en belirgin özelliği nedir?",
+     "o": [
+      "Şiirsel Gerçekçilik; toplumsal ahlak kurallarının bireysel mutluluğu ezmesinin ölçülü, ironik anlatımı",
+      "Barok; dünyanın geçiciliği ve ölüm teması",
+      "Kahlschlagliteratur; savaş sonrası yalın dil",
+      "Dışavurumculuk; çığlık estetiği ve kıyamet imgeleri",
+      "Romantizm; düş ve masal dünyasının yüceltilmesi"
+     ],
+     "a": 0,
+     "e": "Effi Briest (1890'lar), Poetischer/Bürgerlicher Realismus'un en önemli romanlarındandır; Prusya toplumunun onur ve ahlak anlayışının genç bir kadının hayatını yıkmasını, yargılamadan, ölçülü ve ironik bir dille anlatır. Gerçekçilik, gerçekliği olduğu gibi değil, 'şiirsel olarak dönüştürülmüş' biçimde aktarmayı amaçlar.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_14",
+     "q": "Arno Holz'un *Kunst = Natur − x* formülü ve olayları saniye saniye ayrıntıyla aktaran *Sekundenstil* hangi akıma aittir?",
+     "o": [
+      "Barock",
+      "Expressionismus",
+      "Weimarer Klassik",
+      "Romantik",
+      "Naturalismus"
+     ],
+     "a": 4,
+     "e": "Natüralizm (yaklaşık 1880–1900), sanatın doğayı olabildiğince eksiksiz yansıtmasını ister; x, sanatçının araçlarından doğan eksikliktir. Sekundenstil, Holz ve Schlaf'ın Papa Hamlet'inde uygulanan, zamanı neredeyse gerçek süresiyle aktaran tekniktir. Akımın en önemli dram yazarı Gerhart Hauptmann'dır (Die Weber, Vor Sonnenaufgang).",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_15",
+     "q": "Gerhart Hauptmann'ın *Die Weber* adlı oyunuyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Antik bir mitosu ölçülü dizelerle yeniden yazan klasik bir tragedyadır.",
+      "Silezyalı dokumacıların ayaklanmasını lehçe ağırlıklı bir dille, kitleyi kahraman yaparak işleyen natüralist bir dramdır.",
+      "Yabancılaştırma efektini kuramsal olarak tanımlayan epik tiyatro örneğidir.",
+      "Savaş sonrası dönüş temasını işleyen bir radyo oyunudur.",
+      "Mavi çiçek arayışını anlatan Romantik bir romandır."
+     ],
+     "a": 1,
+     "e": "Die Weber, 1844 Silezya dokumacı ayaklanmasını konu alır; tek bir kahraman yerine yoksul kitle öne çıkar, kişiler lehçe ve günlük dille konuşur, çevre ve yoksulluk bireyi belirler. Bu özellikler Natüralizm'in tipik göstergeleridir. Epik tiyatro Brecht'e, dönüş teması ise Borchert'in Draußen vor der Tür'üne aittir.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_edebiyat_16",
+     "q": "Aşağıdaki dizeler hangi akımın tipik özelliklerini taşır?\n*Dem Bürger fliegt vom spitzen Kopf der Hut, / In allen Lüften hallt es wie Geschrei. / Dachdecker stürzen ab und gehn entzwei / Und an den Küsten – liest man – steigt die Flut.*",
+     "o": [
+      "Biedermeier",
+      "Expressionismus",
+      "Aufklärung",
+      "Weimarer Klassik",
+      "Romantik"
+     ],
+     "a": 1,
+     "e": "Jakob van Hoddis'in Weltende şiiri, Dışavurumculuğun başlangıç metinlerinden sayılır: Birbirine bağlanmayan, eş zamanlı (Simultanstil) felaket imgeleri, burjuva dünyasının çöküşü ve grotesk-ironik ton bu akımın özellikleridir. Klasik ölçü ve uyum, Romantik sonsuzluk özlemi ya da Biedermeier'in sakin iç dünyası bu metinde yoktur.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_edebiyat_17",
+     "q": "Bertolt Brecht'in epik tiyatrosunda seyircinin sahnedeki olaylarla özdeşleşmesini engellemek ve eleştirel bakış kazandırmak için kullanılan tekniğin adı aşağıdakilerden hangisidir?",
+     "o": [
+      "Verfremdungseffekt (yabancılaştırma etkisi)",
+      "Retardierendes Moment (geciktirici an)",
+      "Erlebte Rede (serbest dolaylı anlatım)",
+      "Sekundenstil",
+      "Katharsis (arınma)"
+     ],
+     "a": 0,
+     "e": "V-Effekt; şarkılar, sahneye yazılan başlıklar, oyuncunun seyirciye doğrudan seslenmesi gibi araçlarla 'olağan olanı yabancı' gösterir. Aristotelesçi dramın amacı olan katharsis ve özdeşleşme Brecht'in karşı çıktığı şeylerdir. Retardierendes Moment ise klasik dram yapısında felaketi geciktiren andır.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_edebiyat_18",
+     "q": "Aşağıdaki yazar-eser eşleştirmelerinden hangisi YANLIŞTIR?",
+     "o": [
+      "Thomas Mann – Buddenbrooks",
+      "Alfred Döblin – Berlin Alexanderplatz",
+      "Bertolt Brecht – Der Besuch der alten Dame",
+      "Franz Kafka – Die Verwandlung",
+      "Erich Maria Remarque – Im Westen nichts Neues"
+     ],
+     "a": 2,
+     "e": "Der Besuch der alten Dame (Yaşlı Kadının Ziyareti) İsviçreli Friedrich Dürrenmatt'ın trajikomedisidir. Brecht'in başlıca oyunları Die Dreigroschenoper, Mutter Courage und ihre Kinder, Der gute Mensch von Sezuan ve Leben des Galilei'dir. Diğer eşleştirmeler doğrudur.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_19",
+     "q": "Savaş sonrası dönemin 'yıkıntı edebiyatı'nı (Trümmerliteratur) temsil eden ve Rusya'dan dönen bir askerin hiçbir yerde kabul görmemesini anlatan *Draußen vor der Tür* adlı eserin yazarı kimdir?",
+     "o": [
+      "Günter Grass",
+      "Max Frisch",
+      "Heinrich Böll",
+      "Christa Wolf",
+      "Wolfgang Borchert"
+     ],
+     "a": 4,
+     "e": "Wolfgang Borchert'in Draußen vor der Tür adlı oyunu, savaştan dönen Beckmann'ın yalnızlığını anlatır; Borchert ayrıca Das Brot gibi kısa öyküleriyle Alman Kurzgeschichte türünün örnek yazarıdır. Böll de Trümmerliteratur'un önemli adıdır ama bu eser ona ait değildir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_edebiyat_20",
+     "q": "Gruppe 47 ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+     "o": [
+      "Savaş sonrası Batı Alman edebiyatının yenilenmesinde etkili olmuştur.",
+      "Heinrich Böll ve Günter Grass gibi yazarlar topluluğun ödülünü almıştır.",
+      "Toplantılarında yazarlar yeni metinlerini okur, diğer üyeler eleştirirdi.",
+      "Nazi dönemi edebiyatını sürdürmek amacıyla kurulmuş bir yazar örgütüdür.",
+      "Hans Werner Richter'in çevresinde toplanmıştır."
+     ],
+     "a": 3,
+     "e": "Gruppe 47, savaştan sonra Nazi propagandasıyla kirlenmiş dili temizlemek ve demokratik bir edebiyat kurmak amacıyla Hans Werner Richter'in çevresinde oluşmuş gevşek bir yazar topluluğudur. Örgütlü bir dernek değildi; amacı Nazi edebiyatını sürdürmek değil, ondan kopmaktı.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_21",
+     "q": "Paul Celan'ın *Todesfuge* şiirinde tekrarlanan *Schwarze Milch der Frühe* ifadesinde öne çıkan söz sanatı aşağıdakilerden hangisidir?",
+     "o": [
+      "Oksimoron (çelişik anlatım)",
+      "Eksiltili anlatım",
+      "Kiazmus (çaprazlama)",
+      "Aliterasyon",
+      "Kişileştirme"
+     ],
+     "a": 0,
+     "e": "Süt beyazlık, yaşam ve beslenmeyle ilişkilidir; 'kara süt' birbirine karşıt kavramları bir araya getiren bir oksimorondur ve toplama kamplarındaki ölümün sürekliliğini simgeler. Şiir ayrıca müzikal füg yapısında, tekrar ve değişimlerle kurulmuştur.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_edebiyat_22",
+     "q": "Türk kökenli yazarların Almanca edebiyattaki yeri düşünüldüğünde aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "o": [
+      "Feridun Zaimoğlu – Die Blechtrommel",
+      "Emine Sevgi Özdamar – Homo faber",
+      "Zafer Şenocak – Das Parfum",
+      "Aras Ören – Der Vorleser",
+      "Emine Sevgi Özdamar – Das Leben ist eine Karawanserei"
+     ],
+     "a": 4,
+     "e": "Emine Sevgi Özdamar'ın Das Leben ist eine Karawanserei adlı romanı, göç ve iki dil arasındaki yaşamı özgün bir dille anlatır. Feridun Zaimoğlu Kanak Sprak ile tanınır. Die Blechtrommel Günter Grass'ın, Der Vorleser Bernhard Schlink'in, Das Parfum Patrick Süskind'in, Homo faber Max Frisch'in eseridir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_23",
+     "q": "Goethe'nin novelleyi tanımlarken kullandığı ve türün özü olarak kabul edilen kavram aşağıdakilerden hangisidir?",
+     "o": [
+      "Verfremdung",
+      "progressive Universalpoesie",
+      "eine sich ereignete unerhörte Begebenheit (gerçekleşmiş, duyulmamış bir olay)",
+      "Gesamtkunstwerk",
+      "Kunst = Natur − x"
+     ],
+     "a": 2,
+     "e": "Goethe novelleyi 'gerçekleşmiş duyulmamış bir olay' olarak tanımlar; tür, tek bir olağanüstü olay çevresinde yoğunlaşan, dönüm noktası (Wendepunkt) içeren orta uzunlukta anlatıdır. Paul Heyse ise 'şahin kuramı'yla (Falkentheorie) belirgin bir merkez simgeyi vurgular. Progressive Universalpoesie Friedrich Schlegel'in Romantik kavramıdır.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_edebiyat_24",
+     "q": "Aşağıdaki kıtanın uyak şeması nedir?\n*Über allen Gipfeln / Ist Ruh, / In allen Wipfeln / Spürest du*",
+     "o": [
+      "aaaa (tek uyak)",
+      "abab (Kreuzreim, çapraz uyak)",
+      "Uyaksız serbest dize",
+      "aabb (Paarreim, düz uyak)",
+      "abba (umarmender Reim, sarmal uyak)"
+     ],
+     "a": 1,
+     "e": "Gipfeln-Wipfeln (a) ve Ruh-du (b) birbirine çapraz olarak uyar; bu abab düzeni Kreuzreim'dir. Paarreim aabb, umarmender Reim abba biçimindedir. Örnek, Goethe'nin Wandrers Nachtlied (Ein Gleiches) şiirinin ilk dizeleridir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_edebiyat_25",
+     "q": "Vurgusuz-vurgulu hece dizisinden (x X) oluşan ölçü birimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Daktylus",
+      "Spondeus",
+      "Trochäus",
+      "Jambus",
+      "Anapäst"
+     ],
+     "a": 3,
+     "e": "Almanca vurgulu (akzentuierend) ölçüde Jambus vurgusuz + vurgulu (x X: Ge-dícht), Trochäus vurgulu + vurgusuz (X x: Lé-ben), Daktylus vurgulu + iki vurgusuz (X x x: Kö-ni-gin), Anapäst iki vurgusuz + vurgulu (x x X) birimdir. Alman klasik dramının dizesi beş jambuslu uyaksız Blankvers'tir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_edebiyat_26",
+     "q": "Bir romanda *Sie trat ans Fenster. Warum hatte er nicht geschrieben? Morgen würde sie ihn anrufen, ganz bestimmt.* bölümünde kullanılan anlatım tekniği aşağıdakilerden hangisidir?",
+     "o": [
+      "Dramatischer Monolog",
+      "Erlebte Rede (serbest dolaylı anlatım)",
+      "Auktoriales Erzählen (her şeyi bilen anlatıcı)",
+      "Direkte Rede (doğrudan anlatım)",
+      "Bericht (özet anlatım)"
+     ],
+     "a": 1,
+     "e": "Kahramanın düşünceleri tırnak ve 'dedi/düşündü' olmadan, üçüncü kişi ve geçmiş zamanla (würde, hatte) aktarılmıştır; anlatıcı ile kahramanın bilinci iç içe geçer. Bu, erlebte Rede'dir. İç monologda (innerer Monolog) birinci kişi ve şimdiki zaman kullanılır: 'Warum hat er nicht geschrieben? Morgen rufe ich ihn an.'",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_edebiyat_27",
+     "q": "Arthur Schnitzler'in *Leutnant Gustl* adlı novellesi Alman dilli edebiyatta hangi anlatım tekniğinin ilk tutarlı uygulamalarından sayılır?",
+     "o": [
+      "İç monolog (innerer Monolog)",
+      "Epik tiyatro",
+      "Sekundenstil",
+      "Mektup roman",
+      "Çerçeve anlatı"
+     ],
+     "a": 0,
+     "e": "Leutnant Gustl, baştan sona genç bir subayın bilincinden, birinci kişi ve şimdiki zamanla, anlatıcı müdahalesi olmadan aktarılır; bu, iç monoloğun Almanca edebiyattaki öncü örneklerindendir. Werther mektup roman, Storm'un Der Schimmelreiter'i çerçeve anlatı örneğidir.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_edebiyat_28",
+     "q": "Kapalı (geschlossene Form) ve açık (offene Form) dram ayrımıyla ilgili olarak aşağıdakilerden hangisi açık biçimli drama aittir?",
+     "o": [
+      "Zaman, yer ve olay birliği",
+      "Az sayıda, soylu kişi",
+      "Beş perde ve sıkı nedensellik",
+      "Yüksek, ölçülü dil (Blankvers)",
+      "Gevşek bağlı, sıralaması değiştirilebilen sahneler; çok sayıda yer ve geniş zaman; günlük dil"
+     ],
+     "a": 4,
+     "e": "Kapalı biçim (ör. Goethe'nin Iphigenie'si, Schiller'in Maria Stuart'ı) beş perdeli, sıkı nedenselli, birlikler kuralına yakın ve yüksek dilli dramdır. Açık biçim (ör. Büchner'in Woyzeck'i) bağımsız sahneler, değişken mekânlar, geniş zaman, alt tabakadan kişiler ve günlük dil kullanır. Gustav Freytag'ın piramidi kapalı biçimi betimler.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_edebiyat_29",
+     "q": "Gustav Freytag'ın dram piramidinde olayların doruk noktasından sonra kahramanın kurtulabileceği umudunu kısa süreliğine uyandırarak felaketi geciktiren an aşağıdakilerden hangisidir?",
+     "o": [
+      "Erregendes Moment (başlatıcı an)",
+      "Exposition (serim)",
+      "Retardierendes Moment (geciktirici an)",
+      "Katastrophe (felaket)",
+      "Peripetie (talih dönüşü)"
+     ],
+     "a": 2,
+     "e": "Freytag piramidi: Exposition → steigende Handlung (erregendes Moment ile başlar) → Höhepunkt/Peripetie → fallende Handlung (retardierendes Moment içerir) → Katastrophe. Geciktirici an, felaketten hemen önce gerilimi yeniden artırır.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_edebiyat_30",
+     "q": "Aşağıdaki yazarlardan hangisi Nobel Edebiyat Ödülü almamıştır?",
+     "o": [
+      "Heinrich Böll",
+      "Thomas Mann",
+      "Günter Grass",
+      "Bertolt Brecht",
+      "Herta Müller"
+     ],
+     "a": 3,
+     "e": "Bertolt Brecht, dünya tiyatrosunu derinden etkilemesine karşın Nobel Edebiyat Ödülü almamıştır. Thomas Mann (Buddenbrooks'la anılarak), Heinrich Böll, Günter Grass ve Romanya Almanlarından Herta Müller ödülü almış Almanca yazan yazarlardır; listeye Elfriede Jelinek ve Peter Handke de eklenebilir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "aeal_ogretim",
+   "title": "Yabancı Dil Olarak Almanca Öğretimi: Yöntemler, Beceriler, GER ve Ölçme",
+   "minutes": 9,
+   "summary": [
+    [
+     "Geleneksel yöntemler",
+     "Grammatik-Übersetzungs-Methode: çeviri, tümdengelimli kural, edebî metin, ana dil. Direkte Methode: çeviri yok, tümevarım, sözlü dil, gösterme. Audiolinguale/Audiovisuelle Methode: davranışçılık + yapısalcılık, Pattern Drill, diyalog ezberi, hata önleme; SGAV görsel destek ekler."
+    ],
+    [
+     "İletişimsel ve kültürlerarası yaklaşım",
+     "Kommunikativer Ansatz (Piepho): iletişimsel yeterlik, Sprechabsichten, özgün metin, eşli/grup çalışması, hata hoşgörüsü. Interkultureller Ansatz: algı, önyargı, karşılaştırma, empati. Landeskunde: kognitiv, kommunikativ, interkulturell; DACH(L) ilkesi."
+    ],
+    [
+     "Alternatif ve güncel yaklaşımlar",
+     "TPR (Asher), Suggestopädie (Lozanov), Silent Way (Gattegno), Community Language Learning (Curran). Aufgabenorientierung: görev ↔ alıştırma. Handlungsorientierung (GER). CLIL/bilingualer Unterricht. Tertiärsprachendidaktik (Hufeisen): İngilizceden sonra Almanca."
+    ],
+    [
+     "Alıcı beceriler",
+     "Lesestile: global, selektiv, detailliert, orientierend. Hören: global, selektiv, detailliert. Aşamalar: vor – während – nach dem Hören/Lesen. Ön bilgi ve beklenti oluşturma, W-Fragen, doğru-yanlış, eşleştirme."
+    ],
+    [
+     "Üretici beceriler, sözcük ve dil bilgisi",
+     "Sprechen: monologisch/dialogisch, Redemittel, Rollenspiel. Schreiben: süreç/ürün odaklı, kreatives Schreiben. Wortschatz: Semantisierung, Wortfeld, Wortigel, Mindmap. Grammatik: induktiv (SOS) / deduktiv; Neuner'in Übungstypologie: Anlama → Yapı → Benzetimli iletişim → Serbest anlatım."
+    ],
+    [
+     "GER ve Dil Gelişim Dosyası",
+     "A1-A2 temel, B1-B2 bağımsız, C1-C2 yetkin kullanıcı; Kann-Beschreibungen. Etkinlikler: Rezeption, Produktion, Interaktion, Mediation (Begleitband 2018/2020, Pre-A1). Sprachenportfolio: Sprachenpass, Sprachbiografie, Dossier."
+    ],
+    [
+     "Ölçme ve değerlendirme",
+     "Gütekriterien: Validität, Reliabilität, Objektivität, Praktikabilität. Formativ/summativ; Einstufungstest. Formatlar: Multiple Choice, Richtig/Falsch, Zuordnung, C-Test, Cloze, Bewertungsraster. Sınavlar: Goethe-Zertifikat, TestDaF, DSH, ÖSD, telc."
+    ],
+    [
+     "Hata ve düzeltme",
+     "Corder: error/mistake; Selinker: Interlanguage; Interferenz (dil arası) – Übergeneralisierung (dil içi). Düzeltme: Recast, Elicitation, metasprachlicher Hinweis, açık düzeltme. Akıcılık etkinliğinde ertelenmiş düzeltme."
+    ],
+    [
+     "Çocuklara Almanca öğretimi",
+     "Bütüncül, çok duyulu, oyunlu öğrenme; TPR, şarkı, tekerleme, Handpuppe, resimli kart, rutinler. Soyut kural ve terim yok; dinleme ve anlama önce gelir. Kaygıyı düşük tutmak (Affektiver Filter) temel ilkedir."
+    ]
+   ],
+   "mustKnow": [
+    "GÜM: çeviri + tümdengelim + edebî metin; Direkte Methode: çeviri yok + tümevarım + konuşma.",
+    "Audiolingual: davranışçılık + yapısalcılık, Pattern Drill, hata önleme; SGAV görsel destek ekler.",
+    "Piepho → kommunikative Kompetenz; Hufeisen → Tertiärsprachendidaktik (DaFnE).",
+    "Landeskunde: kognitiv – kommunikativ – interkulturell; DACH(L) ilkesi çok merkezliliği yansıtır.",
+    "GER: A temel, B bağımsız, C yetkin; Mediation ve Pre-A1 tamamlayıcı cilt ile ayrıntılandı.",
+    "Sprachenportfolio: Sprachenpass + Sprachbiografie + Dossier.",
+    "Lesestile: global, selektiv, detailliert; aşamalar: vor – während – nach.",
+    "İnduktiv dil bilgisi = SOS: Sammeln – Ordnen – Systematisieren.",
+    "Validität = amaçlananı ölçme; Reliabilität = tutarlılık; Objektivität = puanlayıcıdan bağımsızlık.",
+    "C-Test: sözcüklerin ikinci yarısı silinir; Cloze: her n. sözcük silinir."
+   ],
+   "haps": [
+    {
+     "f": "Yöntem – kuramcı eşleştir",
+     "b": "TPR – Asher; Suggestopädie – Lozanov; Silent Way – Gattegno; CLL – Curran; Natural Approach – Krashen/Terrell; Direkte Methode – Berlitz.",
+     "hot": true
+    },
+    {
+     "f": "Görev mi, alıştırma mı?",
+     "b": "Görev: anlam odaklı, gerçek yaşamla bağlantılı, sonucu olan iletişim (gezi planı). Alıştırma: biçim odaklı (Perfekt'e dönüştür).",
+     "hot": true
+    },
+    {
+     "f": "Recast ile Elicitation farkı",
+     "b": "Recast: öğretmen doğrusunu akış içinde söyler. Elicitation: öğrenciyi kendi düzeltmesine yönlendirir (Gestern ...?)."
+    },
+    {
+     "f": "Neuner'in dört alıştırma adımı",
+     "b": "A Anlama → B Yapı kurma → C Benzetimli iletişim → D Serbest anlatım."
+    },
+    {
+     "f": "Error mi, mistake mi? (Corder)",
+     "b": "Error: sistemli, bilgi eksikliğinden (Kompetenzfehler). Mistake: kural bilinir, dikkatsizlik (Performanzfehler)."
+    },
+    {
+     "f": "Bir ders saatinin tipik aşamaları",
+     "b": "Einstieg → Präsentation → Semantisierung → Übung (yönlendirilmiş) → Transfer (serbest kullanım)."
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_aeal_ogretim_1",
+     "q": "Bir Almanca dersinde öğretmen Goethe'den bir metni Türkçeye çevirtiyor, dil bilgisi kuralını önce Türkçe açıklayıp sonra örnek cümlelerle pekiştiriyor ve sözcükleri iki dilli listelerden ezberletiyor. Bu ders hangi yönteme uygundur?",
+     "o": [
+      "Grammatik-Übersetzungs-Methode",
+      "Direkte Methode",
+      "Kommunikativer Ansatz",
+      "Audiolinguale Methode",
+      "Total Physical Response"
+     ],
+     "a": 0,
+     "e": "Edebî metin çevirisi, tümdengelimli kural öğretimi, ana dilin öğretim dili olması ve iki dilli sözcük listeleri Dil Bilgisi-Çeviri Yöntemi'nin temel özellikleridir. Doğrudan Yöntem çeviriyi yasaklar; Kulak-Dil Alışkanlığı Yöntemi kalıp alıştırmalarına (Drill), İletişimsel Yaklaşım anlamlı iletişime, TPR ise komutlara bedensel tepkiye dayanır.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_ogretim_2",
+     "q": "Davranışçı öğrenme kuramı ile yapısalcı dil bilimine dayanan, diyalog ezberi ve kalıp alıştırmalarıyla (Pattern Drill) dil alışkanlığı kazandırmayı amaçlayan yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Aufgabenorientierter Ansatz",
+      "Interkultureller Ansatz",
+      "Audiolinguale Methode",
+      "Suggestopädie",
+      "Grammatik-Übersetzungs-Methode"
+     ],
+     "a": 2,
+     "e": "Kulak-Dil Alışkanlığı Yöntemi (Audiolinguale Methode), dili uyarıcı-tepki-pekiştirme yoluyla edinilen alışkanlıklar dizgesi olarak görür; sıralama dinleme-konuşma-okuma-yazmadır, hata önlenir, ana dil ile hedef dil karşılaştırılarak zor yapılar belirlenir. Audiovisuelle Methode (SGAV) bunu görsel destekle (slayt, resim dizisi) zenginleştirir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_ogretim_3",
+     "q": "Almanca yabancı dil öğretiminde iletişimsel yaklaşımın yerleşmesinde etkili olan ve öğretimin amacını 'iletişimsel yeterlik' olarak tanımlayan Alman didaktikçi aşağıdakilerden hangisidir?",
+     "o": [
+      "Charles Berlitz",
+      "James Asher",
+      "Caleb Gattegno",
+      "Hans-Eberhard Piepho",
+      "Georgi Lozanov"
+     ],
+     "a": 3,
+     "e": "Piepho, 1970'lerde Almanya'da İngilizce ve genel yabancı dil didaktiğinde 'kommunikative Kompetenz' kavramını öğretimin üst hedefi olarak işlemiş ve DaF'ta iletişimsel dönemi etkilemiştir. Berlitz doğrudan yöntemle, Lozanov Suggestopädie ile, Asher TPR ile, Gattegno Silent Way ile anılır.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_4",
+     "q": "Aşağıdakilerden hangisi iletişimsel yaklaşımın (Kommunikativer Ansatz) ilkelerinden biri DEĞİLDİR?",
+     "o": [
+      "Özgün (authentisch) metinler kullanılmalıdır.",
+      "Hatalar hiçbir zaman yapılmamalı; her hata anında düzeltilmeli ve tekrar ettirilmelidir.",
+      "Eşli ve grup çalışmaları öğrenci konuşma süresini artırmalıdır.",
+      "Dil bilgisi, iletişimsel işlevlerin (Sprechabsichten) hizmetinde öğretilmelidir.",
+      "Öğrenci gerçek ya da gerçeğe yakın iletişim durumlarında dili kullanmalıdır."
+     ],
+     "a": 1,
+     "e": "İletişimsel yaklaşımda hatalar öğrenmenin doğal parçasıdır; iletişimi engellemeyen hatalar akıcılığı bozmamak için çoğu zaman anında düzeltilmez. Her hatanın anında düzeltilmesi ve hatanın önlenmesi Kulak-Dil Alışkanlığı Yöntemi'nin ilkesidir. Diğer seçenekler iletişimsel yaklaşımın temel ilkeleridir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_5",
+     "q": "Kültürlerarası yaklaşımda (Interkultureller Ansatz) Landeskunde öğretiminin asıl amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnızca Almanya'daki resmî kurumları tanıması",
+      "Edebî metinleri Türkçeye çevirebilmesi",
+      "Alman tarihine ilişkin yıl ve olayları eksiksiz ezberlemesi",
+      "Hedef kültürü kendi kültürünün yerine benimsemesi",
+      "Öğrencinin kendi kültürü ile hedef kültürü karşılaştırarak algı ve önyargılarını fark etmesi, empati ve kültürlerarası iletişim becerisi kazanması"
+     ],
+     "a": 4,
+     "e": "Landeskunde üç yaklaşımla ele alınır: bilgi aktaran kognitive Landeskunde, gündelik iletişim durumlarına yönelik kommunikative Landeskunde ve algı, önyargı, karşılaştırma ve empatiyi öne çıkaran interkulturelle Landeskunde. Kültürlerarası yaklaşımın amacı kültür değiştirmek değil, kültürler arasında köprü kurabilmektir.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_ogretim_6",
+     "q": "Almanca öğretiminde DACH (D-A-CH) ilkesi neyi ifade eder?",
+     "o": [
+      "Dil bilgisinin Dativ-Akkusativ-Cümle-Hal sırasıyla öğretilmesini",
+      "Ders kitaplarının yalnızca Alman yayınevlerinden seçilmesini",
+      "Derslerin yalnızca Almanya'daki standart dile göre yapılmasını",
+      "Dört becerinin aynı ders saatinde öğretilmesini",
+      "Ülke bilgisi ve dil öğretiminde Almanya'nın yanı sıra Avusturya, İsviçre ve Lihtenştayn'ın dil ve kültür çeşitliliğinin de yansıtılmasını"
+     ],
+     "a": 4,
+     "e": "DACH(L) ilkesi Almancanın çok merkezli bir dil olduğunu kabul eder; Landeskunde ve sözcük öğretiminde Almanya (D), Avusturya (A), İsviçre (CH) ve Lihtenştayn'ın (L) standart değişkeleri ve kültürleri dengeli biçimde yer almalıdır. Örneğin Brötchen yanında Semmel ve Weggli, Januar yanında Jänner tanıtılabilir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_7",
+     "q": "Avrupa Ortak Başvuru Metni'ne (GER/CEFR) göre 'bağımsız dil kullanıcısı' (selbstständige Sprachverwendung) düzeyleri aşağıdakilerden hangisidir?",
+     "o": [
+      "A2 ve B1",
+      "B1 ve B2",
+      "A1 ve A2",
+      "B2 ve C1",
+      "C1 ve C2"
+     ],
+     "a": 1,
+     "e": "GER altı düzeyi üç ana grupta toplar: A1-A2 temel (elementare), B1-B2 bağımsız (selbstständige), C1-C2 yetkin (kompetente) dil kullanımı. Düzeyler 'yapabilirim' (Kann-Beschreibungen) betimleyicileriyle tanımlanır.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_ogretim_8",
+     "q": "GER'de 'Uzun ve karmaşık metinleri anlayabilir, örtük anlamları sezebilir; dili toplumsal, akademik ve mesleki amaçlarla esnek ve etkili kullanabilir.' betimlemesi hangi düzeye en uygundur?",
+     "o": [
+      "C1",
+      "A1",
+      "B1",
+      "A2",
+      "B2"
+     ],
+     "a": 0,
+     "e": "Örtük anlamları sezme, akademik ve mesleki amaçlarla esnek kullanım C1 düzeyinin küresel ölçeğindeki temel ifadelerdir. B2'de öğrenci karmaşık metinlerin ana fikirlerini anlar ve akıcı konuşur; C2'de ise hemen her şeyi zahmetsizce anlar ve ince anlam ayrımlarını ifade eder.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_ogretim_9",
+     "q": "Avrupa Dil Gelişim Dosyası'nın (Europäisches Sprachenportfolio) üç bölümü aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Einstieg – Präsentation – Transfer",
+      "Wortschatz – Grammatik – Aussprache",
+      "Sprachenpass – Sprachbiografie – Dossier",
+      "Test – Prüfung – Zertifikat",
+      "Hören – Lesen – Schreiben"
+     ],
+     "a": 2,
+     "e": "Dil Gelişim Dosyası; öğrencinin dil düzeylerini özetleyen Dil Pasaportu'ndan (Sprachenpass), öz değerlendirme ve öğrenme deneyimlerini içeren Dil Öz Geçmişi'nden (Sprachbiografie) ve ürün örneklerinden oluşan Dosya'dan (Dossier) oluşur. Amaç öğrenen özerkliğini ve çok dilliliği desteklemektir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_10",
+     "q": "GER'in 2018'de yayımlanan ve 2020'de güncellenen tamamlayıcı cildinde (Begleitband) daha ayrıntılı ölçeklerle öne çıkarılan dil etkinliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Dikte",
+      "Çeviri sınavı",
+      "Ezber",
+      "Dil aracılığı (Sprachmittlung / Mediation)",
+      "Sesli okuma"
+     ],
+     "a": 3,
+     "e": "Tamamlayıcı cilt; anlama (Rezeption), üretme (Produktion) ve etkileşimin (Interaktion) yanında dil aracılığına (Mediation) ayrıntılı ölçekler getirmiş, A1 öncesi bir düzey (Pre-A1) ve çok dilli/çok kültürlü yeterlik ölçeklerini de eklemiştir. Sprachmittlung örneği: Almanca bir broşürün içeriğini Türkçe bilen bir arkadaşa özetlemek.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_ogretim_11",
+     "q": "Öğrencilerden bir tren tarifesinde yalnızca Köln'e giden son trenin saatini bulmaları isteniyor. Bu etkinlik hangi okuma stilini (Lesestil) geliştirir?",
+     "o": [
+      "Lautes Lesen",
+      "Selektives (suchendes) Lesen",
+      "Kreatives Lesen",
+      "Detailliertes (totales) Lesen",
+      "Globales (kursorisches) Lesen"
+     ],
+     "a": 1,
+     "e": "Seçici/arayıcı okumada okur metnin bütününü değil, aradığı belirli bilgiyi (saat, ad, sayı) bulur. Bütüncül okuma ana fikri, ayrıntılı okuma her bilgiyi kavramayı amaçlar. Okuma stilinin okuma amacına göre seçilmesi, gerçek yaşamdaki okuma davranışını sınıfa taşır.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_ogretim_12",
+     "q": "Dinleme öğretimiyle ilgili aşağıdaki etkinliklerden hangisi 'dinleme öncesi' (vor dem Hören) aşamasına uygundur?",
+     "o": [
+      "Duyulan metindeki bilgilere göre doğru-yanlış tablosunu doldurmak",
+      "Metindeki kişilere mektup yazmak",
+      "Metni dinlerken ad ve sayıları not etmek",
+      "Dinlenen diyaloğu rol oyunuyla yeniden canlandırmak",
+      "Konuyla ilgili bir resim üzerine konuşarak beklenti oluşturmak ve anahtar sözcükleri ön anlamlandırmak"
+     ],
+     "a": 4,
+     "e": "Dinleme öncesi etkinlikler ön bilgiyi harekete geçirir, beklenti ve merak oluşturur ve anlamayı engelleyebilecek sözcükleri hazırlar. Dinleme sırasında not alma ve tablo doldurma, dinleme sonrasında ise yazma ve rol oyunu gibi aktarım (Transfer) etkinlikleri yapılır.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_ogretim_13",
+     "q": "Bir yazma dersinde öğrenciler önce fikir haritası çıkarıyor, taslak yazıyor, arkadaşlarından geri bildirim alıp metni gözden geçiriyor ve son hâlini sınıf panosuna asıyor. Bu yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Kopyalama alıştırması",
+      "Ürün odaklı yazma (produktorientiertes Schreiben)",
+      "Süreç odaklı yazma (prozessorientiertes Schreiben)",
+      "Dikte",
+      "Çeviri yoluyla yazma"
+     ],
+     "a": 2,
+     "e": "Süreç odaklı yazma; planlama, taslak, gözden geçirme ve düzeltme aşamalarını öğretim konusu yapar, akran geri bildirimini kullanır. Ürün odaklı yaklaşımda ise örnek metin taklit edilir ve yalnız son ürün değerlendirilir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_ogretim_14",
+     "q": "Öğretmen tahtaya birkaç Perfekt cümlesi yazıyor, öğrenciler cümlelerdeki fiil biçimlerini topluyor, haben/sein ile ortaç biçimlerine göre gruplara ayırıyor ve kuralı kendileri formüle ediyor. Bu dil bilgisi öğretim yaklaşımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tümevarımlı (induktiv) öğretim – SOS: Sammeln, Ordnen, Systematisieren",
+      "Sessiz Yol (Silent Way)",
+      "Drill yoluyla alışkanlık kazandırma",
+      "Tümdengelimli (deduktiv) öğretim",
+      "Çeviri yoluyla kural öğretimi"
+     ],
+     "a": 0,
+     "e": "Öğrencilerin örneklerden yola çıkarak kuralı keşfetmesi tümevarımlı öğretimdir; DaF didaktiğinde bu süreç 'SOS' (Sammeln – Ordnen – Systematisieren) adımlarıyla özetlenir. Tümdengelimli öğretimde kural önce verilir, sonra uygulanır.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_15",
+     "q": "Öğrenci *Gestern ich habe Fußball gespielt.* diyor; öğretmen akışı bozmadan *Ah, gestern hast du Fußball gespielt? Toll!* biçiminde karşılık veriyor. Öğretmenin kullandığı düzeltme tekniği aşağıdakilerden hangisidir?",
+     "o": [
+      "Üst dilsel ipucu (metasprachlicher Hinweis)",
+      "Açık düzeltme ve kural açıklaması",
+      "Hatayı tahtaya yazıp sınıfça çözümleme",
+      "Örtük düzeltme / yeniden biçimlendirme (Recast)",
+      "Öz düzeltmeye yönlendirme (Elicitation)"
+     ],
+     "a": 3,
+     "e": "Recast'ta öğretmen öğrencinin sözünü doğru biçimde, iletişimi kesmeden yeniden söyler; burada V2 kuralına uygun dizilim (gestern hast du) örtük olarak sunulmuştur. Elicitation öğrencinin kendisinin düzeltmesini sağlar ('Gestern ... ?'); üst dilsel ipucu kurala atıf yapar ('Verb an Position 2!').",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_16",
+     "q": "Türk bir öğrencinin *Ich habe gestern nach Berlin gefahren.* yerine bu cümleyi kurması ve aynı öğrencinin *Ich bin gestern gegangen* gibi doğru biçimleri de bilmesi göz önüne alındığında, bu hata türü için aşağıdakilerden hangisi en uygundur?",
+     "o": [
+      "Ana dilden fonetik aktarım",
+      "Yalnızca dikkatsizlikten doğan bir dil sürçmesi",
+      "Yazım hatası",
+      "Aşırı genelleme (Übergeneralisierung): Perfekt'in çoğunlukla haben ile kurulması kuralının hareket fiillerine de uygulanması",
+      "Sözcük dağarcığı eksikliği"
+     ],
+     "a": 3,
+     "e": "Öğrenci haben'li Perfekt kuralını sein almaya gereken yer değiştirme fiillerine de genellemektedir. Bu, ara dilin (Interlanguage, Selinker) gelişiminde görülen dil içi (intralingual) bir hatadır. Corder'a göre sistemli tekrarlanan sapmalar 'error', bilinen kuralın dikkatsizlikle bozulması 'mistake'tir.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_ogretim_17",
+     "q": "Öğrenmeyi zorlaştıran kaygı, güvensizlik ve düşük motivasyonun girdinin işlenmesini engellediğini savunan Krashen'in varsayımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Denetleyici varsayımı (Monitor)",
+      "Duyuşsal süzgeç varsayımı (Affektiver Filter)",
+      "Edinim-öğrenme varsayımı",
+      "Doğal sıra varsayımı",
+      "Girdi varsayımı (i+1)"
+     ],
+     "a": 1,
+     "e": "Krashen'in beş varsayımından duyuşsal süzgeç; yüksek kaygı ve düşük özgüvenin anlaşılır girdinin edinim mekanizmasına ulaşmasını engellediğini ileri sürer. Bu nedenle özellikle çocuklarla ve başlangıç düzeyinde rahat, oyunlu, kaygı düşürücü bir ortam önerilir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_18",
+     "q": "Türkiye'de Almanca çoğunlukla İngilizceden sonra öğrenilen ikinci yabancı dildir. Bu durumu öğretime yansıtarak öğrencinin İngilizce bilgisini bilinçli bir köprü olarak kullanmayı öneren yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Üçüncül dil didaktiği (Tertiärsprachendidaktik) / çok dillilik didaktiği",
+      "Suggestopädie",
+      "Kulak-Dil Alışkanlığı Yöntemi",
+      "Doğrudan Yöntem",
+      "Dil Bilgisi-Çeviri Yöntemi"
+     ],
+     "a": 0,
+     "e": "Britta Hufeisen ve arkadaşlarının geliştirdiği Tertiärsprachendidaktik, 'İngilizceden sonra Almanca' (DaFnE) bağlamında öğrencinin önceki dil öğrenme deneyimlerini ve İngilizce-Almanca arasındaki benzerlikleri (Haus-house, trinken-drink) bilinçli olarak kullanmayı önerir; yanlış eşleri (bekommen ≠ become) de dikkat konusu yapar.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_ogretim_19",
+     "q": "Bir testin ölçmeyi amaçladığı beceriyi gerçekten ölçme derecesine ne ad verilir?",
+     "o": [
+      "Güvenirlik (Reliabilität)",
+      "Nesnellik (Objektivität)",
+      "Geçerlik (Validität)",
+      "Kullanışlılık (Praktikabilität)",
+      "Ayırt edicilik (Trennschärfe)"
+     ],
+     "a": 2,
+     "e": "Geçerlik testin amaçladığını ölçmesidir: Konuşma becerisini yalnız yazılı çoktan seçmeli sorularla ölçen bir test geçerli değildir. Güvenirlik ölçmenin tutarlılığı, nesnellik puanın puanlayıcıdan bağımsızlığı, kullanışlılık ise zaman, maliyet ve uygulama kolaylığıdır.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_ogretim_20",
+     "q": "Aynı konuşma sınavını iki öğretmen bağımsız olarak puanladığında birbirinden çok farklı puanlar ortaya çıkıyor. Bu sorun en doğrudan hangi ölçme ölçütüyle ilgilidir ve nasıl giderilebilir?",
+     "o": [
+      "Kullanışlılık; sınav süresini kısaltmak",
+      "Görünüş geçerliği; sınav kâğıdını renkli basmak",
+      "Kapsam geçerliği; daha çok dil bilgisi sorusu eklemek",
+      "Ayırt edicilik; bütün öğrencilere aynı notu vermek",
+      "Puanlayıcı nesnelliği/güvenirliği; ölçütleri tanımlanmış dereceli puanlama anahtarı (Bewertungsraster) kullanmak"
+     ],
+     "a": 4,
+     "e": "Puanlar puanlayıcıya göre değişiyorsa nesnellik ve puanlayıcılar arası güvenirlik düşüktür. Görev yerine getirme, akıcılık, sözcük çeşitliliği, dil bilgisel doğruluk, sesletim gibi ölçütleri ve düzey betimlerini içeren dereceli puanlama anahtarı ve puanlayıcı eğitimi bu sorunu azaltır.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_ogretim_21",
+     "q": "*Ich wohne seit drei Jah___ in Istanbul. Meine Fami___ ist sehr gr___.* biçiminde, ikinci sözcükten başlayarak her ikinci sözcüğün ikinci yarısının silindiği test türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Eşleştirme testi",
+      "C-Test",
+      "Doğru-yanlış testi",
+      "Çoktan seçmeli test",
+      "Cloze-Test (her n. sözcüğü silme)"
+     ],
+     "a": 1,
+     "e": "C-Test'te ilk ve son cümle bozulmadan bırakılır, aradaki metinde düzenli aralıklarla sözcüklerin ikinci yarısı silinir; genel dil yeterliğini ölçen bütünleşik (integrativ) bir testtir. Cloze-Test'te ise her n. sözcüğün tamamı silinir. Örnekte silinen biçimler Jahren, Familie, groß'tur.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_22",
+     "q": "Aşağıdakilerden hangisi süreç içinde öğrenmeyi izlemek ve öğretimi düzenlemek amacıyla yapılan biçimlendirici (formativ) değerlendirmeye örnektir?",
+     "o": [
+      "Ünite ortasında yapılan kısa öz değerlendirme ve öğretmenin buna göre tekrar planlaması",
+      "Yıl sonu karne notu",
+      "Uluslararası bir dil sertifikası sınavı",
+      "Dönem sonunda not vermek amacıyla yapılan sınav",
+      "Bir dil kursuna girişte düzey belirleme sınavı"
+     ],
+     "a": 0,
+     "e": "Biçimlendirici değerlendirme öğrenme sürecinde eksikleri belirler ve öğretime geri bildirim sağlar; not vermek temel amacı değildir. Dönem sonu sınavı ve karne notu düzey belirleyici (summativ), giriş sınavı ise yerleştirme (Einstufung) amaçlıdır.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_ogretim_23",
+     "q": "Almanya'da üniversiteye başvuran yabancı öğrencilerin dil yeterliğini belgelemek için kullanılabilen sınavlardan biri aşağıdakilerden hangisidir?",
+     "o": [
+      "DELF",
+      "DELE",
+      "TOEFL",
+      "HSK",
+      "TestDaF"
+     ],
+     "a": 4,
+     "e": "TestDaF ve DSH, Almanya'da yükseköğretime girişte Almanca yeterliğini belgelemek için kullanılan başlıca sınavlardır; Goethe-Zertifikat C1/C2 ve telc Deutsch C1 Hochschule gibi belgeler de kabul edilebilir. TOEFL İngilizce, DELF Fransızca, DELE İspanyolca, HSK Çince sınavıdır.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_24",
+     "q": "Çocuklara (frühes Fremdsprachenlernen) Almanca öğretiminde aşağıdaki uygulamalardan hangisi EN AZ uygundur?",
+     "o": [
+      "El kuklası (Handpuppe) ile diyaloglar canlandırmak",
+      "Komutlara hareketle tepki verilen TPR etkinlikleri yapmak",
+      "Resimli kartlar ve gerçek nesnelerle sözcük öğretmek",
+      "Dil bilgisi kurallarını terimlerle açıklayıp yazılı çekim tabloları ezberletmek",
+      "Şarkı, tekerleme ve parmak oyunlarıyla ses ve ritim çalışmak"
+     ],
+     "a": 3,
+     "e": "Çocuklarda soyut düşünme ve üst dilsel farkındalık sınırlıdır; öğrenme oyun, hareket, müzik ve somut materyalle, bütüncül (ganzheitlich) ve çok duyulu olarak gerçekleşir. Dil bilgisi terimleri ve çekim tabloları bu yaş grubunun gelişim özelliklerine uygun değildir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_25",
+     "q": "Öğretmen *Steh auf! Geh zur Tür! Öffne die Tür!* komutlarını önce kendisi hareketle gösteriyor, sonra öğrenciler konuşmadan yalnız hareketle tepki veriyor. Bu etkinliğin dayandığı yöntem ve kuramcı aşağıdakilerden hangisidir?",
+     "o": [
+      "Silent Way – Caleb Gattegno",
+      "Natural Approach – Tracy Terrell",
+      "Total Physical Response – James Asher",
+      "Suggestopädie – Georgi Lozanov",
+      "Community Language Learning – Charles Curran"
+     ],
+     "a": 2,
+     "e": "TPR, dilin bedensel hareketle eşleştirildiğinde daha kalıcı öğrenildiği ve dinleyerek anlamanın konuşmadan önce gelmesi gerektiği düşüncesine dayanır; öğrenci hazır olana kadar konuşmaya zorlanmaz. Özellikle çocuklarla ve başlangıç düzeyinde etkilidir.",
+     "l": 1
+    },
+    {
+     "id": "q_aeal_ogretim_26",
+     "q": "Aşağıdakilerden hangisi görev odaklı yaklaşımda (Aufgabenorientierung) bir 'görev' (Aufgabe) olarak nitelendirilebilir?",
+     "o": [
+      "Boşluklara doğru artikeli yazma",
+      "Bir diyaloğu yüksek sesle tekrar etme",
+      "Sözcük listesini ezberleme",
+      "Fiilleri Perfekt biçimine dönüştürme alıştırması",
+      "Öğrencilerin eşli olarak bir hafta sonu gezisinin programını internetteki bilgilere göre planlayıp sınıfa sunması"
+     ],
+     "a": 4,
+     "e": "Görev; anlam odaklı, gerçek yaşamla bağlantılı, iletişimsel bir sonuç ürünü (plan, sunum, karar) olan ve dili araç olarak kullandıran etkinliktir. Biçim odaklı dönüştürme, tekrar ve boşluk doldurma ise alıştırmadır (Übung). Görevler hazırlayıcı alıştırmalarla desteklenebilir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_27",
+     "q": "Neuner ve arkadaşlarının alıştırma tipolojisinde (Übungstypologie) aşağıdaki sıralamalardan hangisi anlamadan serbest üretime giden aşamaları doğru verir?",
+     "o": [
+      "Yapı kurma → Serbest anlatım → Anlama → Benzetimli iletişim",
+      "Anlamayı hazırlama/geliştirme → Dil yapısını kurma → Benzetimli iletişim → Serbest anlatım",
+      "Benzetimli iletişim → Anlama → Serbest anlatım → Yapı kurma",
+      "Serbest anlatım → Benzetimli iletişim → Anlama → Yapı kurma",
+      "Anlama → Serbest anlatım → Yapı kurma → Benzetimli iletişim"
+     ],
+     "a": 1,
+     "e": "Neuner'in tipolojisi dört adımlıdır: A) anlama becerisinin geliştirilmesi, B) dil yapılarının kurulması/yeniden üretilmesi, C) yönlendirilmiş, benzetimli iletişim (ör. rol kartlarıyla diyalog), D) serbest anlatım. Sıra, reseptif ve yönlendirilmiş etkinliklerden üretken ve serbest etkinliklere doğru ilerler.",
+     "l": 3
+    },
+    {
+     "id": "q_aeal_ogretim_28",
+     "q": "Almanca bir derste öğretmen yeni sözcüğü (*die Brücke*) Türkçe karşılık vermeden resim, çizim, bağlam cümlesi ve eş/karşıt anlamlılarla açıklıyor. Bu ders aşamasına DaF didaktiğinde ne ad verilir?",
+     "o": [
+      "Ölçme (Evaluation)",
+      "Ev ödevi kontrolü",
+      "Anlamlandırma (Semantisierung)",
+      "Isınma (Warming-up)",
+      "Aktarım (Transfer)"
+     ],
+     "a": 2,
+     "e": "Semantisierung, yeni sözcük ve yapıların anlamının açıklanması aşamasıdır; görsel (resim, nesne, jest), dil içi (tanım, eş/karşıt anlamlı, bağlam) ya da gerektiğinde iki dilli (çeviri) yollarla yapılabilir. Aktarım ise öğrenilenin yeni ve serbest durumlarda kullanılmasıdır.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_29",
+     "q": "I. Wortigel (sözcük kirpisi) ile bir kavram çevresinde sözcük toplama\nII. Sözcükleri bağlamdan koparıp alfabetik liste hâlinde ezberletme\nIII. Sözcükleri anlam alanlarına (Wortfeld) göre gruplama\nYukarıdakilerden hangileri sözcük öğretiminde zihinsel sözlüğün (mentales Lexikon) ağ yapısına uygun tekniklerdir?",
+     "o": [
+      "I ve III",
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "Zihinsel sözlük sözcükleri anlam, ses ve kullanım ilişkileriyle ağ biçiminde depolar. Wortigel, Mindmap ve Wortfeld çalışmaları bu ağı destekler; bağlamsız alfabetik liste ise ilişkisiz ve kalıcılığı düşük bir yöntemdir.",
+     "l": 2
+    },
+    {
+     "id": "q_aeal_ogretim_30",
+     "q": "Sınıfta Almanca konuşmaktan çekinen, hata yapmaktan korkan ergen öğrencilerle çalışan bir öğretmen için aşağıdaki önerilerden hangisi en uygundur?",
+     "o": [
+      "Konuşmayı not tehdidiyle zorunlu kılmak",
+      "Yalnız ana dilde ders işlemek",
+      "Konuşma etkinliklerini tamamen kaldırıp yalnız yazılı çalışma yapmak",
+      "Önce eşli ve küçük grup çalışmalarıyla güvenli bir ortam yaratmak, Redemittel (kalıp ifadeler) sağlamak ve akıcılık etkinliklerinde hataları anında düzeltmemek",
+      "Her öğrenciyi sınıf önünde tek başına konuşturup tüm hatalarını yüksek sesle düzeltmek"
+     ],
+     "a": 3,
+     "e": "Kaygıyı azaltmak (Krashen'in duyuşsal süzgeci), konuşma için dilsel destek (Redemittel, Chunks) sağlamak ve akıcılık odaklı etkinliklerde hata düzeltmesini sonraya bırakmak hem iletişimsel yaklaşımın hem de ergen psikolojisinin gerekleridir. Topluluk önünde düzeltme ve not tehdidi kaygıyı artırır.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}
