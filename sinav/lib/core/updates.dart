@@ -18,7 +18,7 @@ import 'pro.dart';
 ///   ("Sınav sürümünü duyur" iş akışı yazar); internet yoksa sessizce atlanır.
 
 /// Uygulamanın sürümü: pubspec.yaml'daki `version` ile aynı tutulur.
-const appVersion = '1.0.2';
+const appVersion = '1.0.3';
 
 /// Mağaza ve indirme sayfaları.
 const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.netice.sinav';
@@ -54,6 +54,12 @@ String get currentPlatform => kIsWeb
 /// Yeni sürüm çıkarken buraya en üste bir giriş eklenir ve [appVersion] ile
 /// pubspec.yaml'daki sürüm birlikte artırılır. Metinler Türkçe yazılır, tr() ile çevrilir.
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.3', [
+        ReleaseItem(tr('Ayrıntılı konu anlatımları: KPSS Genel Yetenek ve Genel Kültür derslerinin tamamı, İnkılap Tarihi, Edebiyat, Fizik ve Din Kültürü.')),
+        ReleaseItem(tr('Hamburger menü: uygulamadaki her bölüm tek yerde, gruplu; menünün içinde arama.')),
+        ReleaseItem(tr('Hızlı arama: konu, hap bilgi, 10.000+ soru, not ve özellikler tek kutudan; bilgisayarda Ctrl+F.')),
+        ReleaseItem(tr('Sınav tarihleri ÖSYM\'nin resmî takviminden her gün güncellenir; geri sayım ve başvuru hatırlatıcısı bu tarihleri kullanır.')),
+      ]),
       ReleaseNote('1.0.2', [
         ReleaseItem(tr('Sınav seçimi: tek kalan sınavı kaldırmak isteyince ne yapman gerektiği açıkça söylenir; ana sınavın etiketle gösterilir.')),
         ReleaseItem(tr('Karma deneme gerçek sınav uzunluğunda: her seferinde tüm konulardan dengeli, karışık sorular.')),
