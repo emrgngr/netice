@@ -1,0 +1,1553 @@
+{
+ "id": "ermenice",
+ "name": "Ermenice",
+ "color": "0xFF92400E",
+ "topics": [
+  {
+   "id": "hy_gramer",
+   "title": "Temel dil bilgisi: alfabe, isim, zamir ve fiil (Doğu Ermenicesi)",
+   "minutes": 6,
+   "summary": [
+    [
+     "Hangi Ermenice?",
+     "Bu derste Ermenistan'ın resmî dili olan Doğu Ermenicesi ve Ermenistan'da kullanılan ıslah edilmiş yazım esas alınmıştır. Türkiye Ermenilerinin kullandığı Batı Ermenicesi telaffuz, yazım ve bazı fiil biçimlerinde farklılık gösterir."
+    ],
+    [
+     "Alfabe",
+     "Ermeni alfabesi 5. yüzyılın başında Mesrop Maştots tarafından oluşturulmuştur; bugün 38 harf ve և bağ harfiyle kullanılır. Ünsüzlerde ötümlü, ötümsüz ve soluklu (t', p', k') üçlüsü ayırt edicidir: դ/տ/թ, բ/պ/փ, գ/կ/ք."
+    ],
+    [
+     "İsim ve tanımlık",
+     "Dil bilgisi cinsiyeti yoktur. Belirlilik sonek tanımlıkla gösterilir: ünsüzden sonra -ը (գիրքը), ünlüden sonra -ն (տղան). Belirsizlik için isimden önce մի (bir) kullanılır."
+    ],
+    [
+     "Çoğul",
+     "Tek heceli isimler -եր (ծառ → ծառեր, գիրք → գրքեր), çok heceli isimler -ներ (աշակերտ → աշակերտներ) alır. մարդ → մարդիկ gibi düzensizler vardır."
+    ],
+    [
+     "Hâller",
+     "Yalın, tamlayan/yönelme (-ի), ayrılma (-ից), araç (-ով), bulunma (-ում) hâlleri ekle yapılır: Երևանում (Erivan'da), Թուրքիայից (Türkiye'den), ավտոբուսով (otobüsle). Belirli canlı nesne yönelme hâli biçimini alır (Արամին)."
+    ],
+    [
+     "Zamirler",
+     "ես, դու, նա, մենք, դուք, նրանք; nesne/yönelme biçimleri ինձ, քեզ, նրան, մեզ, ձեզ, նրանց; iyelik իմ, քո, նրա, մեր, ձեր, նրանց. Kısa iyelik ekleri: -ս (benim), -դ (senin): անունս (adım)."
+    ],
+    [
+     "Fiil ve yardımcı fiil",
+     "Mastar -ել ya da -ալ ile biter (գրել, կարդալ). Şimdiki zaman ortaç + yardımcı fiil: գրում եմ. Yardımcı fiil եմ, ես, է, ենք, եք, են; geçmişi էի, էիր, էր... Olumsuzda չ- yardımcı fiile eklenir ve öne geçer: չեմ գրում."
+    ],
+    [
+     "Zamanlar",
+     "Görülen geçmiş (aorist): գրեցի, կարդացի, եկա. Perfekt: գրել եմ. Gelecek: կգրեմ ya da գրելու եմ. Hikâye geçmişi: գրում էի. Olumsuz gelecek: չեմ գրի."
+    ],
+    [
+     "Kip ve söz dizimi",
+     "Dilek-istek kipi (գրեմ, գնամ) պետք է, ուզում եմ որ, եթե ile kullanılır. Söz dizimi genellikle özne-nesne-yüklemdir ama esnektir; yardımcı fiil vurgulanan öğenin hemen ardından gelir. Soru işareti ՞ vurgulu ünlünün üstüne konur: Որտե՞ղ ես ապրում։"
+    ]
+   ],
+   "mustKnow": [
+    "Bu ders Doğu Ermenicesini ve ıslah edilmiş yazımı esas alır.",
+    "Ermenicede dil bilgisi cinsiyeti yoktur.",
+    "Belirli tanımlık: ünsüzden sonra -ը, ünlüden sonra -ն (գիրքը, տղան).",
+    "Tek heceli isim -եր, çok heceli isim -ներ alır.",
+    "-ում bulunma (-de), -ից ayrılma (-den), -ով araç (-le), -ի tamlayan/yönelme.",
+    "Yardımcı fiil: եմ, ես, է, ենք, եք, են; olumsuzu չեմ, չես, չի, չենք, չեք, չեն.",
+    "Şimdiki zaman: գրում եմ; olumsuz: չեմ գրում.",
+    "Görülen geçmiş: գրեցի, կարդացի; olumsuz: չգրեցի.",
+    "Gelecek: կգրեմ; olumsuz gelecek: չեմ գրի.",
+    "Nokta ։ ile yazılır; soru işareti ՞ sorulan kelimenin vurgulu ünlüsüne konur."
+   ],
+   "haps": [
+    {
+     "f": "Doğu mu Batı Ermenicesi mi?",
+     "b": "Bu derste Doğu Ermenicesi (Ermenistan'ın resmî dili, ıslah edilmiş yazım). Batı Ermenicesi Türkiye Ermenilerince kullanılır.",
+     "hot": true
+    },
+    {
+     "f": "գիրք 'kitap': belirli tekil ve çoğul?",
+     "b": "գիրքը (kitap) – գրքեր (kitaplar)"
+    },
+    {
+     "f": "-ում / -ից / -ով?",
+     "b": "-de / -den / -le: Երևանում, Երևանից, ավտոբուսով",
+     "hot": true
+    },
+    {
+     "f": "'Yazıyorum' ve olumsuzu?",
+     "b": "գրում եմ [grum em] – չեմ գրում [çem grum]"
+    },
+    {
+     "f": "'Dün geldi' Ermenice?",
+     "b": "Նա երեկ եկավ։ [Na yerek yekav]"
+    },
+    {
+     "f": "Ermenice nokta ve soru işareti?",
+     "b": "Nokta ։ ; soru işareti ՞ sorulan kelimenin vurgulu ünlüsü üstünde: Ի՞նչ"
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"Ես ուսանող ___։\" (Ben öğrenciyim.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "եմ",
+      "ես",
+      "է",
+      "ենք",
+      "են"
+     ],
+     "a": 0,
+     "e": "Birinci tekil kişi öznesiyle (ես) yardımcı fiil 'եմ' kullanılır: Ես ուսանող եմ. 'ես' ikinci tekil kişi ekidir (aynı zamanda 'ben' zamiriyle aynı yazılır, karıştırılmamalı); 'է' üçüncü tekil, 'ենք' birinci çoğul, 'են' üçüncü çoğul kişidir.",
+     "l": 1
+    },
+    {
+     "q": "'գիրք' (kitap) isminin belirli tekil biçimi hangisidir?",
+     "o": [
+      "գրքեր",
+      "գիրքս",
+      "գրքի",
+      "գրքից",
+      "գիրքը"
+     ],
+     "a": 4,
+     "e": "Ünsüzle biten isimler belirli tanımlık olarak -ը alır: գիրքը (kitap, bilinen kitap). 'գրքեր' çoğul, 'գիրքս' 'kitabım', 'գրքի' tamlayan/yönelme, 'գրքից' ayrılma hâlidir.",
+     "l": 1
+    },
+    {
+     "q": "'գիրք' (kitap) isminin çoğul biçimi hangisidir?",
+     "o": [
+      "գիրքեր",
+      "գիրքներ",
+      "գրքեր",
+      "գրքներ",
+      "գիրքը"
+     ],
+     "a": 2,
+     "e": "Tek heceli isimler çoğulda -եր alır; գիրք kelimesinde ayrıca gövdedeki ի düşer: գրքեր. 'գիրքեր' ünlü düşmesini, 'գիրքներ' ve 'գրքներ' tek heceli isim kuralını bozar; 'գիրքը' belirli tekildir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Ermenice cümlelerden hangisinde özne ile yardımcı fiil arasında uyum hatası vardır?",
+     "o": [
+      "Նրանք բժիշկ եմ։",
+      "Ես գրքեր ունեմ։",
+      "Նա ուսանող է։",
+      "Մենք Երևանում ենք։",
+      "Դուք հայերեն խոսում եք։"
+     ],
+     "a": 0,
+     "e": "Yardımcı fiil özneyle kişi ve sayıca uyuşmalıdır. Özne 'նրանք' (onlar) olduğu için 'են' gerekir: Նրանք բժիշկ են. Diğer cümlelerde uyum doğrudur: ես–ունեմ, նա–է, մենք–ենք, դուք–եք.",
+     "l": 1
+    },
+    {
+     "q": "\"Ես ապրում եմ Երևան___։\" (Erivan'da yaşıyorum.) cümlesinde boşluğa hangi ek gelmelidir?",
+     "o": [
+      "ից",
+      "ով",
+      "ում",
+      "ի",
+      "ը"
+     ],
+     "a": 2,
+     "e": "Bulunulan yer bulunma hâli eki -ում ile verilir: Երևանում (Erivan'da). -ից ayrılma (-den), -ով araç (-le), -ի tamlayan/yönelme hâli; -ը ise belirli tanımlıktır.",
+     "l": 1
+    },
+    {
+     "q": "\"Ես ___ եմ։\" (Ben Türkiye'denim.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "Թուրքիայում",
+      "Թուրքիայով",
+      "Թուրքիայի",
+      "Թուրքիան",
+      "Թուրքիայից"
+     ],
+     "a": 4,
+     "e": "Nereli olunduğu ayrılma hâliyle (-ից) anlatılır. Ünlüyle biten isimlerde araya յ girer: Թուրքիա + յ + ից = Թուրքիայից. 'Թուրքիայում' Türkiye'de, 'Թուրքիայով' Türkiye ile/üzerinden, 'Թուրքիայի' Türkiye'nin, 'Թուրքիան' belirli yalın biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Մենք Գյումրի գնացինք ___։\" (Gümrü'ye trenle gittik.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "գնացքում",
+      "գնացքով",
+      "գնացքից",
+      "գնացքի",
+      "գնացքը"
+     ],
+     "a": 1,
+     "e": "Ulaşım aracı araç hâli eki -ով ile verilir: գնացքով (trenle). 'գնացքում' trende, 'գնացքից' trenden, 'գնացքի' trenin, 'գնացքը' tren (belirli) anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"___ մայրը բժիշկ է։\" (Aram'ın annesi doktordur.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "Արամից",
+      "Արամով",
+      "Արամում",
+      "Արամի",
+      "Արամը"
+     ],
+     "a": 3,
+     "e": "İyelik ilişkisi tamlayan hâli eki -ի ile kurulur: Արամի մայրը. Tamlanan (մայր) belirli tanımlık alır. 'Արամից' ayrılma, 'Արամով' araç, 'Արամում' bulunma hâlidir; 'Արամը' yalın belirli biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ես նամակ գրեցի ___։\" (Anna'ya bir mektup yazdım.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "Աննայից",
+      "Աննայով",
+      "Աննան",
+      "Աննայում",
+      "Աննային"
+     ],
+     "a": 4,
+     "e": "Belirli bir kişiye yönelme yönelme hâli + tanımlıkla verilir: Աննա + յ + ի + ն = Աննային (Anna'ya). 'Աննայից' Anna'dan, 'Աննայով' Anna ile (araç), 'Աննան' yalın, 'Աննայում' bulunma hâlidir ve kişilerle kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "\"Ես միս ___։\" (Et yemem.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "չուտում եմ",
+      "չեմ ուտում",
+      "ուտում եմ ոչ",
+      "ոչ եմ ուտում",
+      "չեմ ուտեց"
+     ],
+     "a": 1,
+     "e": "Şimdiki zamanın olumsuzunda olumsuzluk eki չ- yardımcı fiile eklenir ve yardımcı fiil ortaçtan önce gelir: չեմ ուտում. 'ոչ' cümle olumsuzlaması için kullanılmaz; 'չուտում եմ' ve 'ուտեց' ile kurulan biçimler hatalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Երեկ ես նամակ ___։\" (Dün bir mektup yazdım.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "գրում եմ",
+      "կգրեմ",
+      "գրիր",
+      "գրեցի",
+      "գրեց"
+     ],
+     "a": 3,
+     "e": "'Երեկ' (dün) tamamlanmış geçmiş olay ister; -ել fiillerinde görülen geçmiş birinci tekil kişi -եցի ile kurulur: գրեցի. 'գրում եմ' şimdiki, 'կգրեմ' gelecek zaman, 'գրիր' emir; 'գրեց' ise üçüncü tekil kişidir (yazdı).",
+     "l": 1
+    },
+    {
+     "q": "\"Նա երեկ ___։\" (O dün geldi.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "եկավ",
+      "եկա",
+      "գալիս է",
+      "կգա",
+      "գա"
+     ],
+     "a": 0,
+     "e": "գալ (gelmek) düzensiz bir fiildir; görülen geçmişi եկա, եկար, եկավ... biçimindedir. Üçüncü tekil kişi 'եկավ'dır. 'եկա' birinci tekil kişi (geldim), 'գալիս է' şimdiki zaman, 'կգա' gelecek, 'գա' dilek kipidir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ես այդ ֆիլմն արդեն ___ եմ։\" (O filmi zaten izledim/görmüşüm.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "տեսա",
+      "տեսնեմ",
+      "տեսել",
+      "տեսնի",
+      "տես"
+     ],
+     "a": 2,
+     "e": "'արդեն' (zaten) ile şimdiye bağlı tamamlanmış eylem perfekt ister: geçmiş ortaç + yardımcı fiil: տեսել եմ. 'տեսա' çekimli görülen geçmiştir ve yardımcı fiil almaz; 'տեսնեմ', 'տեսնի' dilek kipi, 'տես' emir biçimidir.",
+     "l": 3
+    },
+    {
+     "q": "\"Վաղը ես քեզ ___։\" (Yarın seni arayacağım.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "զանգեցի",
+      "զանգում էի",
+      "զանգել էի",
+      "կզանգեմ",
+      "զանգիր"
+     ],
+     "a": 3,
+     "e": "Gelecek zaman dilek kipinin önüne կ- getirilerek kurulur: կզանգեմ (arayacağım). 'զանգեցի' aradım, 'զանգում էի' arıyordum, 'զանգել էի' aramıştım, 'զանգիր' ara (emir) anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Yarın gelmeyeceğim.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Վաղը չեմ գա։",
+      "Երեկ չեկա։",
+      "Վաղը կգամ։",
+      "Վաղը եկա։",
+      "Ես գալիս եմ։"
+     ],
+     "a": 0,
+     "e": "կ- ile kurulan geleceğin olumsuzu չ- + yardımcı fiil + dilek kipi gövdesiyle yapılır: չեմ գա (gelmeyeceğim). 'Երեկ չեկա' dün gelmedim, 'Վաղը կգամ' yarın geleceğim (olumlu); 'Վաղը եկա' zaman uyumsuzdur; 'Ես գալիս եմ' geliyorum anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Երբ երեխա էի, շատ ___ կարդում։\" (Çocukken çok okurdum.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "եմ",
+      "էր",
+      "էի",
+      "կ",
+      "չեմ"
+     ],
+     "a": 2,
+     "e": "Geçmişte süren ya da alışkanlık hâlindeki eylem, şimdiki zaman ortacı + yardımcı fiilin geçmiş biçimiyle kurulur: կարդում էի (okurdum, okuyordum). Özne birinci tekil kişi olduğundan 'էի'. 'եմ' şimdiki zaman, 'էր' üçüncü kişi; 'կ' ön ektir; 'չեմ' olumsuz şimdiki zamandır.",
+     "l": 3
+    },
+    {
+     "q": "\"Lütfen oturun.\" (siz, resmî) cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Խնդրում եմ, նստի՛ր։",
+      "Խնդրում եմ, նստեց։",
+      "Խնդրում եմ, նստել։",
+      "Խնդրում եմ, նստում եք։",
+      "Խնդրում եմ, նստե՛ք։"
+     ],
+     "a": 4,
+     "e": "Emir kipinin çoğul/resmî biçimi -ե՛ք ile kurulur: նստե՛ք (oturun). 'նստի՛ր' tekil, samimi emirdir (otur). 'նստեց' oturdu, 'նստել' mastar, 'նստում եք' oturuyorsunuz anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Sigara içme!\" uyarısının Ermenice karşılığı hangisidir?",
+     "o": [
+      "Ծխի՛ր։",
+      "Մի՛ ծխիր։",
+      "Չեմ ծխում։",
+      "Չծխեց։",
+      "Ծխում ես։"
+     ],
+     "a": 1,
+     "e": "Olumsuz emir, emir biçiminin önüne մի՛ getirilerek kurulur: Մի՛ ծխիր (sigara içme). 'Ծխի՛ր' olumlu emir, 'Չեմ ծխում' sigara içmiyorum, 'Չծխեց' sigara içmedi, 'Ծխում ես' sigara içiyorsun anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"___ անունը Արամ է։\" (Benim adım Aram.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "Ես",
+      "Իմ",
+      "Ինձ",
+      "Ինձնից",
+      "Մեր"
+     ],
+     "a": 1,
+     "e": "İyelik zamiri 'benim' Ermenicede 'իմ'dir: Իմ անունը Արամ է. 'Ես' özne, 'Ինձ' nesne/yönelme (beni, bana), 'Ինձնից' ayrılma (benden), 'Մեր' 'bizim' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Արամը ___ մի գիրք տվեց։\" (Aram bana bir kitap verdi.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "ես",
+      "իմ",
+      "ինձնից",
+      "ինձ",
+      "քեզ"
+     ],
+     "a": 3,
+     "e": "'Bana' anlamındaki yönelme biçimi 'ինձ'dir. 'ես' özne (ben), 'իմ' iyelik (benim), 'ինձնից' benden, 'քեզ' sana anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Արամը ___ բարձր է։\" (Aram Anna'dan uzundur.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "Աննայից",
+      "Աննային",
+      "Աննայի",
+      "Աննայով",
+      "Աննան"
+     ],
+     "a": 0,
+     "e": "Karşılaştırmada '-den' anlamı ayrılma hâli eki -ից ile verilir: Աննայից բարձր (Anna'dan uzun). Ünlüyle biten isimde araya յ girer. Diğer seçenekler yönelme, tamlayan, araç ve yalın biçimlerdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Սա քաղաքի ___ շենքն է։\" (Bu, şehrin en yüksek binasıdır.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "ավելի բարձր",
+      "բարձր",
+      "շատ բարձր",
+      "բարձրից",
+      "ամենաբարձր"
+     ],
+     "a": 4,
+     "e": "Üstünlük derecesi sıfatın önüne ամենա- eklenerek yapılır: ամենաբարձր (en yüksek). 'ավելի բարձր' daha yüksek (karşılaştırma), 'բարձր' yüksek, 'շատ բարձր' çok yüksek anlamındadır; 'բարձրից' ayrılma hâli eki almış biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "\"Buzdolabında süt yok.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Սառնարանում կաթ կա։",
+      "Սառնարանում կաթ չունի։",
+      "Սառնարանում կաթ չկա։",
+      "Սառնարանից կաթ չկա։",
+      "Սառնարանում կաթ չէ։"
+     ],
+     "a": 2,
+     "e": "Yokluk 'չկա' (yok) ile anlatılır; 'buzdolabında' bulunma hâli: սառնարանում. 'կա' var anlamındadır; 'չունի' 'sahip değil', 'չէ' '... değil' anlamı verir ve varlık bildirmez; 'Սառնարանից' buzdolabından demektir.",
+     "l": 2
+    },
+    {
+     "q": "— Քանի՞ քույր ունես։\n— ___\nDiyaloğu en uygun biçimde tamamlayan cevap hangisidir?",
+     "o": [
+      "Երկու քույր ունեմ։",
+      "Երկու քույր ունի։",
+      "Ես քսան տարեկան եմ։",
+      "Քույրս բժիշկ է։",
+      "Այո, եղբայր ունեմ։"
+     ],
+     "a": 0,
+     "e": "Soru 'Kaç kız kardeşin var?' anlamındadır; cevap birinci tekil kişiyle verilmelidir: Երկու քույր ունեմ (İki kız kardeşim var). 'ունի' üçüncü kişidir; yaş, meslek ve erkek kardeş bildiren cevaplar soruya uymaz.",
+     "l": 1
+    },
+    {
+     "q": "\"Ես կարող եմ հայերեն ___։\" (Ermenice konuşabilirim.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "խոսում",
+      "խոսեցի",
+      "խոսել",
+      "խոսեմ",
+      "խոսիր"
+     ],
+     "a": 2,
+     "e": "'կարող եմ' (-ebilirim) yapısından sonra mastar gelir: կարող եմ խոսել. 'խոսում' şimdiki zaman ortacı, 'խոսեցի' konuştum, 'խոսեմ' dilek kipi, 'խոսիր' emirdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ես այսօր պետք է ___։\" (Bugün ders çalışmalıyım.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "սովորեցի",
+      "սովորում եմ",
+      "սովորել եմ",
+      "սովորեց",
+      "սովորեմ"
+     ],
+     "a": 4,
+     "e": "'պետք է' (-meli) kişiye göre çekimli dilek kipiyle kullanılır: պետք է սովորեմ (öğrenmeliyim, çalışmalıyım). 'սովորեցի' öğrendim, 'սովորում եմ' öğreniyorum, 'սովորել եմ' öğrendim (perfekt), 'սովորեց' öğrendi anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Ուզում եմ, որ դու ___։\" (Gelmeni istiyorum.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "եկար",
+      "գաս",
+      "գալիս ես",
+      "գա",
+      "գալ"
+     ],
+     "a": 1,
+     "e": "'ուզում եմ, որ' (-mesini istiyorum) ardından dilek kipi gelir; ikinci tekil kişide գալ fiilinin dilek kipi 'գաս'tır. 'եկար' geldin, 'գալիս ես' geliyorsun, 'գա' üçüncü kişi dilek kipidir; 'գալ' mastardır ve 'որ'lu yan cümlede kişi bildirmez.",
+     "l": 3
+    },
+    {
+     "q": "\"Եթե վաղը անձրև ___, տանը կմնամ։\" (Yarın yağmur yağarsa evde kalırım.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "եկավ",
+      "գալիս էր",
+      "եկել էր",
+      "գա",
+      "գալու"
+     ],
+     "a": 3,
+     "e": "Gelecekle ilgili gerçek şartta 'եթե' ile dilek kipi kullanılır: Եթե անձրև գա (yağmur yağarsa). 'եկավ' geldi, 'գալիս էր' geliyordu, 'եկել էր' gelmişti anlamındadır ve 'վաղը' ile uyuşmaz; 'գալու' gelecek ortacıdır ve yardımcı fiil olmadan cümle kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "\"Գիրքը, ___ կարդում եմ, շատ հետաքրքիր է։\" (Okuduğum kitap çok ilginç.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "ով",
+      "որտեղ",
+      "երբ",
+      "ինչու",
+      "որը"
+     ],
+     "a": 4,
+     "e": "Cansız bir varlığa bağlanan ilgi zamiri 'որը'dir (ki onu, hangi). 'ով' kişiler için 'kim', 'որտեղ' 'nerede', 'երբ' 'ne zaman', 'ինչու' 'neden' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Nerede yaşıyorsun?\" sorusunun yazımı ve söz dizimi doğru olan Ermenice karşılığı hangisidir?",
+     "o": [
+      "Որտեղ ես ապրում՞",
+      "Որտե՞ղ ես ապրում։",
+      "Որտե՞ղ ապրում ես։",
+      "Ես ապրում որտե՞ղ։",
+      "Որտե՞ղ եմ ապրում։"
+     ],
+     "a": 1,
+     "e": "Ermenicede soru işareti ՞ sorulan kelimenin vurgulu ünlüsünün üstüne konur (Որտե՞ղ). Soru sözcüğü vurgulandığı için yardımcı fiil hemen ondan sonra gelir: Որտե՞ղ ես ապրում. B'de işaret cümle sonundadır; C ve D'de yardımcı fiil yanlış yerdedir; E birinci tekil kişidir (nerede yaşıyorum).",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "hy_kelime",
+   "title": "Kelime bilgisi, deyimler ve kalıp ifadeler (Doğu Ermenicesi)",
+   "minutes": 6,
+   "summary": [
+    [
+     "Kelime sorusu nasıl çözülür?",
+     "Ermenice kelime sorularında kelimenin cümledeki görevi ve aldığı ek birlikte okunur. Pek çok anlam ilişkisi son edatlarla (հետ, մասին, համար, վրա) ve hâl ekleriyle kurulur; bu yüzden ek ve son edat kalıbın parçasıdır."
+    ],
+    [
+     "Selamlaşma ve nezaket",
+     "Բարև (merhaba), Բարի լույս (günaydın), Բարի երեկո (iyi akşamlar), Ցտեսություն (hoşça kal), Շնորհակալություն (teşekkürler), Խնդրեմ (lütfen / rica ederim), Ներողություն (özür dilerim), Ոչինչ (önemli değil) en sık kalıplardır."
+    ],
+    [
+     "Misafirperverlik kalıpları",
+     "Համեցե՛ք (buyurun), Բարի գալուստ (hoş geldiniz), Բարի ախորժակ (afiyet olsun), Բարի ճանապարհ (iyi yolculuklar), Շնորհավորում եմ (tebrik ederim), Հաջողություն (başarılar)."
+    ],
+    [
+     "Aile",
+     "Akrabalık adları mantıkla kurulur: հոր (babanın) + եղբայր = հորեղբայր (amca), մոր (annenin) + եղբայր = մորեղբայր (dayı); հորաքույր hala, մորաքույր teyze."
+    ],
+    [
+     "Çift anlamlı kelimeler",
+     "շաբաթ hem 'hafta' hem 'cumartesi'dir; ժամ hem 'saat (süre)' hem 'saat (zaman)' bildirir. Doğru anlam bağlamdan çıkarılır."
+    ],
+    [
+     "Karıştırılan fiiller",
+     "գիտենալ bilgi bilmek (գիտեմ), ճանաչել kişiyi tanımak (ճանաչում եմ); տեսնել görmek, նայել bakmak, լսել dinlemek/duymak; հիշել hatırlamak, մոռանալ unutmak."
+    ],
+    [
+     "Sıfat çiftleri",
+     "մեծ–փոքր, լավ–վատ, նոր–հին, թանկ–էժան, հեշտ–դժվար, արագ–դանդաղ, ուրախ–տխուր, տաք–սառը. Kişiler için 'yaşlı' ծեր, eşyalar için 'eski' հին kullanılır."
+    ],
+    [
+     "Zaman ve son edatlar",
+     "երկու տարի առաջ (iki yıl önce), մեկ ժամ հետո (bir saat sonra), դասից հետո (dersten sonra); Արամի հետ (Aram'la), ֆիլմի մասին (film hakkında), քեզ համար (senin için), սեղանի վրա (masanın üstünde)."
+    ]
+   ],
+   "mustKnow": [
+    "Շնորհակալություն = teşekkürler; cevabı Խնդրեմ (rica ederim).",
+    "Ներողություն = özür dilerim; cevabı Ոչինչ (önemli değil).",
+    "Բարի լույս günaydın, Բարի գիշեր iyi geceler.",
+    "շաբաթ: hafta ve cumartesi; կիրակի pazar, երկուշաբթի pazartesi.",
+    "հորեղբայր amca, մորեղբայր dayı, հորաքույր hala, մորաքույր teyze.",
+    "գիտեմ (bilgi) – ճանաչում եմ (kişi).",
+    "հին eski (eşya) – ծեր yaşlı (kişi).",
+    "... առաջ = ... önce; ... հետո = ... sonra.",
+    "Son edatlar tamlayan hâliyle: Արամի հետ, ֆիլմի մասին; zamirle: քեզ հետ, ինձ համար.",
+    "Ապրե՛ս 'aferin, sağ ol' anlamında samimi bir övgü kalıbıdır."
+   ],
+   "haps": [
+    {
+     "f": "Շնորհակալություն / Խնդրեմ",
+     "b": "Teşekkürler / Rica ederim (aynı zamanda 'lütfen')",
+     "hot": true
+    },
+    {
+     "f": "շաբաթ ne demek?",
+     "b": "Hem 'hafta' hem 'cumartesi'. Bağlama bakın.",
+     "hot": true
+    },
+    {
+     "f": "հորեղբայր / մորեղբայր",
+     "b": "amca (babanın erkek kardeşi) / dayı (annenin erkek kardeşi)"
+    },
+    {
+     "f": "գիտեմ mi ճանաչում եմ mı?",
+     "b": "Bilgi: Գիտեմ (biliyorum). Kişi: Նրան ճանաչում եմ (onu tanıyorum)."
+    },
+    {
+     "f": "'İki yıl önce' / 'bir saat sonra'",
+     "b": "երկու տարի առաջ / մեկ ժամ հետո"
+    },
+    {
+     "f": "Համեցե՛ք ne zaman söylenir?",
+     "b": "Misafiri içeri ya da sofraya buyur ederken: 'Buyurun!'"
+    }
+   ],
+   "questions": [
+    {
+     "q": "'Շնորհակալություն' [şnorhakalut'yun] kelimesinin anlamı nedir?",
+     "o": [
+      "teşekkürler",
+      "özür dilerim",
+      "hoşça kal",
+      "lütfen",
+      "tebrikler"
+     ],
+     "a": 0,
+     "e": "Շնորհակալություն teşekkür bildirir. 'Özür dilerim' Ներողություն, 'hoşça kal' Ցտեսություն, 'lütfen' Խնդրեմ, 'tebrikler' Շնորհավորում եմ ile verilir.",
+     "l": 1
+    },
+    {
+     "q": "Sabah karşılaşan iki kişi birbirini hangi ifadeyle selamlar?",
+     "o": [
+      "Բարի գիշեր։",
+      "Բարի երեկո։",
+      "Բարի լույս։",
+      "Ցտեսություն։",
+      "Բարի ախորժակ։"
+     ],
+     "a": 2,
+     "e": "Բարի լույս [bari luys] 'günaydın' demektir. Բարի գիշեր iyi geceler, Բարի երեկո iyi akşamlar, Ցտեսություն hoşça kal, Բարի ախորժակ afiyet olsun anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "— Ներողություն, ուշացա։\n— ___\nDiyaloğu en uygun biçimde tamamlayan karşılık hangisidir?",
+     "o": [
+      "Բարի ախորժակ։",
+      "Շնորհավորում եմ։",
+      "Բարի ճանապարհ։",
+      "Բարի գալուստ։",
+      "Ոչինչ, խնդիր չկա։"
+     ],
+     "a": 4,
+     "e": "İlk konuşmacı 'Özür dilerim, geç kaldım' diyor. Özre uygun karşılık 'Önemli değil, sorun yok'tur. Diğer seçenekler afiyet, tebrik, yolculuk ve karşılama kalıplarıdır.",
+     "l": 2
+    },
+    {
+     "q": "'հորեղբայր' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "dayı",
+      "amca",
+      "hala",
+      "teyze",
+      "kuzen"
+     ],
+     "a": 1,
+     "e": "հոր (babanın) + եղբայր (erkek kardeş) = babanın erkek kardeşi, yani amca. Dayı մորեղբայր, hala հորաքույր, teyze մորաքույր'dur.",
+     "l": 2
+    },
+    {
+     "q": "'մորաքույր' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hala",
+      "amca",
+      "yenge",
+      "teyze",
+      "anneanne"
+     ],
+     "a": 3,
+     "e": "մոր (annenin) + քույր (kız kardeş) = annenin kız kardeşi, yani teyze. Hala հորաքույր, amca հորեղբայր'dır.",
+     "l": 2
+    },
+    {
+     "q": "\"Հաջորդ շաբաթ Երևան եմ գնալու։\" cümlesinde 'շաբաթ' kelimesinin anlamı nedir?",
+     "o": [
+      "cumartesi",
+      "ay",
+      "gün",
+      "yıl",
+      "hafta"
+     ],
+     "a": 4,
+     "e": "շաբաթ hem 'hafta' hem 'cumartesi' anlamına gelir. 'Հաջորդ շաբաթ' (gelecek hafta) bağlamında 'hafta' anlamındadır; cümle 'Gelecek hafta Erivan'a gideceğim' demektir.",
+     "l": 3
+    },
+    {
+     "q": "'մեծ' (büyük) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "երկար",
+      "փոքր",
+      "բարձր",
+      "լավ",
+      "նոր"
+     ],
+     "a": 1,
+     "e": "մեծ büyük, zıddı փոքր (küçük). երկար uzun, բարձր yüksek, լավ iyi, նոր yeni anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "'թանկ' (pahalı) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "հեշտ",
+      "դանդաղ",
+      "տխուր",
+      "էժան",
+      "ծեր"
+     ],
+     "a": 3,
+     "e": "թանկ pahalı, zıddı էժան (ucuz). հեշտ kolay, դանդաղ yavaş, տխուր üzgün, ծեր yaşlı anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Իմ պապիկը շատ ___ է, նա իննսուն տարեկան է։\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "ծեր",
+      "հին",
+      "նոր",
+      "երիտասարդ",
+      "փոքր"
+     ],
+     "a": 0,
+     "e": "Kişiler için 'yaşlı' anlamında ծեր kullanılır; doksan yaşındaki dede için uygun olan budur. հին eşya ve yapılar için 'eski' demektir; նոր yeni, երիտասարդ genç, փոքր küçüktür.",
+     "l": 3
+    },
+    {
+     "q": "\"Ես նրան լավ ___, մենք միասին ենք սովորել։\" (Onu iyi tanırım, birlikte okuduk.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "գիտեմ",
+      "հիշեցի",
+      "ճանաչում եմ",
+      "մոռանում եմ",
+      "լսում եմ"
+     ],
+     "a": 2,
+     "e": "Bir kişiyi tanımak ճանաչել fiiliyle anlatılır: ճանաչում եմ. գիտեմ bilgi bilmek içindir; հիշեցի hatırladım, մոռանում եմ unutuyorum, լսում եմ dinliyorum/duyuyorum anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Ես չ___, թե նա որտեղ է ապրում։\" (Onun nerede yaşadığını bilmiyorum.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "ճանաչում եմ",
+      "տեսնում եմ",
+      "նայում եմ",
+      "գիտեմ",
+      "սիրում եմ"
+     ],
+     "a": 3,
+     "e": "Bir bilginin (nerede yaşadığı) bilinmesi գիտենալ ile anlatılır; olumsuzu չգիտեմ'dir. ճանաչել kişi tanımak, տեսնել görmek, նայել bakmak, սիրել sevmek anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Ermenice kelimelerden hangisi gün adı değildir?",
+     "o": [
+      "խնձոր",
+      "երկուշաբթի",
+      "ուրբաթ",
+      "կիրակի",
+      "չորեքշաբթի"
+     ],
+     "a": 0,
+     "e": "երկուշաբթի (pazartesi), ուրբաթ (cuma), կիրակի (pazar), չորեքշաբթի (çarşamba) gün adlarıdır; խնձոր elma demektir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Ermenice meslek adı – Türkçe karşılık eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "վարորդ – şoför",
+      "ոստիկան – polis",
+      "բժիշկ – öğretmen",
+      "խոհարար – aşçı",
+      "լրագրող – gazeteci"
+     ],
+     "a": 2,
+     "e": "բժիշկ 'doktor' demektir; öğretmen ուսուցիչ'tir. Diğer eşleştirmeler doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "\"Գիրքը սեղանի ___ է։\" (Kitap masanın üstünde.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "տակ",
+      "մասին",
+      "հետ",
+      "համար",
+      "վրա"
+     ],
+     "a": 4,
+     "e": "'Üstünde' son edatı վրա'dır ve tamlayan hâliyle kullanılır: սեղանի վրա. տակ altında, մասին hakkında, հետ ile, համար için anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Երեկ Արամի ___ կինո գնացինք։\" (Dün Aram'la sinemaya gittik.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "մասին",
+      "հետ",
+      "վրա",
+      "համար",
+      "տակ"
+     ],
+     "a": 1,
+     "e": "'ile, birlikte' anlamındaki son edat հետ'tir: Արամի հետ (Aram'la). մասին hakkında, վրա üstünde, համար için, տակ altında anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Այս նվերը ___ համար է։\" (Bu hediye senin için.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "դու",
+      "քեզ",
+      "քո",
+      "քեզնից",
+      "քեզնով"
+     ],
+     "a": 1,
+     "e": "համար (için) son edatı kişi zamirlerinde yönelme biçimiyle kullanılır: քեզ համար. դու özne, քո iyelik, քեզնից ayrılma biçimidir; 'քեզնով' standart bir biçim değildir.",
+     "l": 3
+    },
+    {
+     "q": "\"Ես Հայաստան եկա երեք տարի ___։\" (Ermenistan'a üç yıl önce geldim.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "հետո",
+      "մասին",
+      "վրա",
+      "առաջ",
+      "մոտ"
+     ],
+     "a": 3,
+     "e": "Zaman bildiren 'önce' առաջ ile verilir: երեք տարի առաջ. հետո 'sonra', մասին 'hakkında', վրա 'üstünde', մոտ 'yanında' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Դասից ___ գրադարան գնացի։\" (Dersten sonra kütüphaneye gittim.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "հետո",
+      "առաջ",
+      "համար",
+      "վրա",
+      "տակ"
+     ],
+     "a": 0,
+     "e": "'-den sonra' ayrılma hâli + հետո ile verilir: դասից հետո. առաջ 'önce', համար 'için', վրա 'üstünde', տակ 'altında' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Misafir eve geldiğinde ev sahibinin söylediği \"Buyurun, içeri girin!\" anlamındaki kalıp hangisidir?",
+     "o": [
+      "Ցտեսություն։",
+      "Ներողություն։",
+      "Բարի գիշեր։",
+      "Ոչինչ։",
+      "Համեցե՛ք։"
+     ],
+     "a": 4,
+     "e": "Համեցե՛ք misafiri içeri ya da sofraya buyur etme kalıbıdır. Ցտեսություն hoşça kal, Ներողություն özür dilerim, Բարի գիշեր iyi geceler, Ոչինչ önemli değil anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Ժամը քանի՞սն է։\" sorusunun anlamı nedir?",
+     "o": [
+      "Kaç saat sürer?",
+      "Kaç yaşındasın?",
+      "Saat kaç?",
+      "Ne zaman geleceksin?",
+      "Kaç kişisiniz?"
+     ],
+     "a": 2,
+     "e": "Ժամ 'saat', քանի՞ 'kaç' demektir; kalıp 'Saat kaç?' sorusudur. 'Kaç yaşındasın?' Քանի՞ տարեկան ես, 'Ne zaman geleceksin?' Ե՞րբ ես գալու ile sorulur.",
+     "l": 1
+    },
+    {
+     "q": "— Քանի՞ տարեկան ես։\n— ___\nDiyaloğu en uygun biçimde tamamlayan cevap hangisidir?",
+     "o": [
+      "Քսան տարեկան եմ։",
+      "Ժամը չորսն է։",
+      "Երեք եղբայր ունեմ։",
+      "Երևանից եմ։",
+      "Ուսանող եմ։"
+     ],
+     "a": 0,
+     "e": "Soru 'Kaç yaşındasın?' anlamındadır; cevap yaş bildirir: 'Yirmi yaşındayım.' Diğer seçenekler saat, kardeş sayısı, memleket ve meslek bildirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Ես շատ ___ եմ, ամբողջ օրը աշխատել եմ։\" (Çok yorgunum, bütün gün çalıştım.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "ուրախ",
+      "սոված",
+      "հոգնած",
+      "հիվանդ",
+      "հանգիստ"
+     ],
+     "a": 2,
+     "e": "Bütün gün çalışmanın sonucu yorgunluktur: հոգնած (yorgun). ուրախ mutlu, սոված aç, հիվանդ hasta, հանգիստ sakin/dinlenmiş anlamındadır; bağlama en uygun olan հոգնած'tır.",
+     "l": 2
+    },
+    {
+     "q": "\"Ես քեզ շատ եմ ___։\" (Seni çok özlüyorum.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "մոռանում",
+      "ճանաչում",
+      "օգնում",
+      "հարցնում",
+      "կարոտում"
+     ],
+     "a": 4,
+     "e": "'Özlemek' կարոտել fiiliyle anlatılır ve özlenen kişi yönelme biçimiyle verilir: Քեզ կարոտում եմ. մոռանալ unutmak, ճանաչել tanımak, օգնել yardım etmek, հարցնել sormak anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "'Ապրե՛ս' kalıbı hangi durumda kullanılır?",
+     "o": [
+      "Birinden özür dilemek için",
+      "Birini bir başarısı ya da iyiliği için övmek için",
+      "Biriyle vedalaşmak için",
+      "Yemeğe başlarken",
+      "Telefonu açarken"
+     ],
+     "a": 1,
+     "e": "Ապրե՛ս (kelime anlamı 'yaşa!') 'aferin, sağ ol' anlamında samimi bir övgü ve teşekkür kalıbıdır. Özür Ներողություն, veda Ցտեսություն, yemek Բարի ախորժակ ile ifade edilir.",
+     "l": 3
+    },
+    {
+     "q": "'հեշտ' kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "արագ",
+      "թանկ",
+      "կարճ",
+      "դժվար",
+      "տաք"
+     ],
+     "a": 3,
+     "e": "հեշտ kolay, zıddı դժվար (zor). արագ hızlı, թանկ pahalı, կարճ kısa, տաք sıcak anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Այսօր եղանակը ցուրտ է, ձյուն է գալիս։\" cümlesinin anlamı nedir?",
+     "o": [
+      "Bugün hava sıcak, güneş açık.",
+      "Bugün hava soğuk, yağmur yağıyor.",
+      "Dün hava soğuktu, kar yağdı.",
+      "Bugün hava serin, rüzgâr esiyor.",
+      "Bugün hava soğuk, kar yağıyor."
+     ],
+     "a": 4,
+     "e": "ցուրտ soğuk, ձյուն kar, 'ձյուն է գալիս' kar yağıyor demektir; այսօր bugün. Yağmur անձրև, rüzgâr քամի, dün երեկ olurdu.",
+     "l": 2
+    },
+    {
+     "q": "\"Ֆիլմի ___ ի՞նչ կարծիք ունես։\" (Film hakkında ne düşünüyorsun?) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "հետ",
+      "մասին",
+      "համար",
+      "վրա",
+      "մոտ"
+     ],
+     "a": 1,
+     "e": "'Hakkında' son edatı մասին'dir: ֆիլմի մասին. հետ ile, համար için, վրա üstünde, մոտ yanında anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 'hastane' anlamındadır?",
+     "o": [
+      "դեղատուն",
+      "գրադարան",
+      "համալսարան",
+      "հիվանդանոց",
+      "թանգարան"
+     ],
+     "a": 3,
+     "e": "հիվանդանոց hastanedir (հիվանդ 'hasta' + -անոց 'yer'). դեղատուն eczane, գրադարան kütüphane, համալսարան üniversite, թանգարան müzedir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ես միշտ առավոտյան սուրճ եմ խմում։\" cümlesindeki 'միշտ' kelimesinin anlamı nedir?",
+     "o": [
+      "her zaman",
+      "asla",
+      "bazen",
+      "nadiren",
+      "henüz"
+     ],
+     "a": 0,
+     "e": "միշտ 'her zaman' demektir. 'Asla' երբեք, 'bazen' երբեմն, 'henüz/hâlâ' դեռ ile verilir.",
+     "l": 1
+    },
+    {
+     "q": "\"Բարի ճանապարհ։\" dileği hangi durumda söylenir?",
+     "o": [
+      "Yemeğe oturan birine",
+      "Hasta olan birine",
+      "Yolculuğa çıkan birine",
+      "Doğum günü olan birine",
+      "Sınavı kaybeden birine"
+     ],
+     "a": 2,
+     "e": "Բարի ճանապարհ 'iyi yolculuklar' demektir (ճանապարհ 'yol'). Yemekte Բարի ախորժակ, doğum gününde Ծնունդդ շնորհավոր denir.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "hy_ceviri",
+   "title": "Çeviri: Türkçe ↔ Ermenice (Doğu Ermenicesi)",
+   "minutes": 6,
+   "summary": [
+    [
+     "Soru tipi",
+     "Çeviri sorularında bir cümlenin Türkçeden Ermeniceye ya da Ermeniceden Türkçeye en yakın anlamlı karşılığı istenir. Doğru seçenek anlamı eksiksiz ve fazlasız aktarır; çeldiriciler çoğunlukla zaman, olumsuzluk, kişi ya da yön gibi tek bir öğeyi bozar."
+    ],
+    [
+     "Kontrol listesi",
+     "Her seçenekte zaman (գրեցի / գրում եմ / կգրեմ), olumsuzluk (չ-), kişi eki (-ի, -իր, -ց; եմ, ես, է), hâl eki (-ում, -ից, -ով, -ի), son edat (հետ, համար, մասին) ve kiplik (պետք է, կարող եմ, չի կարելի) karşılaştırılır."
+    ],
+    [
+     "Zaman eşleştirmesi",
+     "-dı (belirli) → görülen geçmiş (գնացի); -dı/-mış (sonucu süren) → perfekt (գնացել եմ); -mıştı → գնացել էի; -ıyordu/-ırdı → գնում էի; -ecek → կգնամ / գնալու եմ; -ir (alışkanlık) → սովորաբար + şimdiki zaman."
+    ],
+    [
+     "Kiplik",
+     "կարող եմ + mastar = -ebilirim; պետք է + dilek kipi = -meliyim; չի կարելի = yasaktır; պետք չէ / պարտադիր չէ = gerekmez; ուզում եմ = istiyorum."
+    ],
+    [
+     "Bağlaçlar",
+     "որովհետև / քանի որ (çünkü), չնայած (-e rağmen), եթե (eğer), թե արդյոք (-ip -mediği), երբ (-dığında), մինչև ... չ- (-e kadar), առանց ... -ելու (-meden), որ (ki, -mek için)."
+    ],
+    [
+     "Karşılaştırma",
+     "-ից + sıfat (Արամից բարձր), ավելի ... քան (daha), ամենա- (en), Որքան ..., այնքան ... (ne kadar ..., o kadar ...). Karşılaştırmanın yönü korunmalıdır."
+    ],
+    [
+     "Edilgen",
+     "Edilgen -վ- ile kurulur: կառուցվել է (inşa edilmiştir), չեղարկվեց (iptal edildi). Türkçeye -ıldı / -ılmıştır ile aktarılır."
+    ],
+    [
+     "Strateji",
+     "Önce yüklemi ve zamanı karşılaştırın, sonra olumsuzluğu, en son ayrıntıları (yer, kişi, sayı). Doğal Türkçe karşılığı veren seçenek kelimesi kelimesine çeviriye tercih edilir."
+    ]
+   ],
+   "mustKnow": [
+    "Doğru çeviri anlamı eksiksiz ve fazlasız aktarır.",
+    "Zaman, olumsuzluk, kişi ve yön en sık bozulan öğelerdir.",
+    "սովորաբար + şimdiki zaman = genellikle ...ir.",
+    "չի կարելի = yasak; պետք չէ = gerekmez.",
+    "... առաջ = önce; ... հետո = sonra.",
+    "չնայած = -e rağmen; որովհետև = çünkü.",
+    "Որքան ..., այնքան ... = ne kadar ..., o kadar ...",
+    "-վ- edilgen: կառուցվել է = inşa edilmiştir.",
+    "մինչև + olumsuz fiil = -e kadar: մինչև չավարտես (bitirene kadar)."
+   ],
+   "haps": [
+    {
+     "f": "'Burada fotoğraf çekmek yasak.' Ermenice?",
+     "b": "Այստեղ չի կարելի լուսանկարել։",
+     "hot": true
+    },
+    {
+     "f": "'Ձեր տեղը լինեի, ...' ne anlama gelir?",
+     "b": "Sizin yerinizde olsam, ... (öğüt kalıbı)",
+     "hot": true
+    },
+    {
+     "f": "'Yorgun olmasına rağmen çalıştı.' Ermenice?",
+     "b": "Չնայած հոգնած էր, աշխատեց։"
+    },
+    {
+     "f": "Որքան շատ ես կարդում, այնքան լավ ես գրում։",
+     "b": "Ne kadar çok okursan o kadar iyi yazarsın."
+    },
+    {
+     "f": "'Hiçbir şey söylemeden çıktı.' Ermenice?",
+     "b": "Առանց որևէ բան ասելու դուրս եկավ։"
+    },
+    {
+     "f": "'Bu köprü yüz yıl önce inşa edildi.' Ermenice?",
+     "b": "Այս կամուրջը կառուցվել է հարյուր տարի առաջ։"
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"Dün akşam ailemle restorana gittik.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Վաղը երեկոյան ընտանիքիս հետ ռեստորան կգնանք։",
+      "Երեկ երեկոյան ընտանիքս ռեստորան գնաց։",
+      "Երեկ երեկոյան ընտանիքիս հետ ռեստորան չգնացինք։",
+      "Երեկ երեկոյան ընտանիքիս հետ ռեստորան գնացինք։",
+      "Ամեն երեկո ընտանիքիս հետ ռեստորան ենք գնում։"
+     ],
+     "a": 3,
+     "e": "Doğru çeviri geçmiş zamanı ve 'biz' kişisini (գնացինք), 'ailemle' anlamını (ընտանիքիս հետ) ve olumlu anlamı korur. B'de giden yalnız ailedir; diğerleri zamanı ya da olumluluğu bozar.",
+     "l": 1
+    },
+    {
+     "q": "\"Քույրս արդեն երեք տարի ապրում է Մոսկվայում։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kız kardeşim üç yıl önce Moskova'da yaşıyordu.",
+      "Kız kardeşim üç yıl sonra Moskova'ya taşınacak.",
+      "Kız kardeşim Moskova'da üç ay yaşadı.",
+      "Ağabeyim üç yıldır Moskova'da yaşıyor.",
+      "Kız kardeşim üç yıldır Moskova'da yaşıyor."
+     ],
+     "a": 4,
+     "e": "'արդեն երեք տարի' + şimdiki zaman, şimdiye kadar süren durumu anlatır: üç yıldır yaşıyor. Diğer seçenekler zamanı (önce, sonra), süreyi (ay) ya da kişiyi (եղբայր) değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu kitabı okudun mu?\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Այս գիրքը կարդո՞ւմ ես։",
+      "Այս գիրքը կարդացե՞լ ես։",
+      "Այս գիրքը կկարդա՞ս։",
+      "Այս գիրքը գնե՞լ ես։",
+      "Այս գրքերը կարդացե՞լ ես։"
+     ],
+     "a": 1,
+     "e": "Geçmiş deneyim perfektle sorulur: կարդացե՞լ ես. B şimdiki zaman (okuyor musun), C gelecek (okuyacak mısın), D farklı fiil (satın aldın mı), E çoğul nesne (bu kitapları) içerir.",
+     "l": 1
+    },
+    {
+     "q": "\"Նա ցավոք վաղը չի կարող գալ ժողովին։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Neyse ki yarın toplantıya gelebiliyor.",
+      "Maalesef dün toplantıya gelemedi.",
+      "Maalesef yarın toplantıya gelmek istemiyor.",
+      "Maalesef yarın toplantıya gelemiyor.",
+      "Maalesef yarın toplantıya gelmek zorunda değil."
+     ],
+     "a": 3,
+     "e": "'ցավոք' maalesef, 'չի կարող գալ' gelemez, 'վաղը' yarın demektir. B olumluluğu, C zamanı değiştirir; D 'istememek' (չի ուզում), E 'zorunlu olmamak' (պետք չէ) anlamı verir.",
+     "l": 1
+    },
+    {
+     "q": "\"Ağabeyim benden üç yaş büyük.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Եղբայրս ինձնից երեք տարով մեծ է։",
+      "Եղբայրս ինձնից երեք տարով փոքր է։",
+      "Եղբայրս երեք տարեկան է։",
+      "Ես իմ եղբորից երեք տարով մեծ եմ։",
+      "Եղբայրս ընտանիքի ամենամեծն է։"
+     ],
+     "a": 0,
+     "e": "Karşılaştırma ayrılma hâliyle (ինձնից: benden) kurulur; fark araç hâliyle verilir (երեք տարով). B 'küçük', C 'üç yaşında' der; D yönü ters çevirir; E üstünlük derecesi kullanır.",
+     "l": 1
+    },
+    {
+     "q": "\"Շաբաթ օրերին մենք սովորաբար այցելում ենք տատիկիս։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu cumartesi büyükannemi ziyaret edeceğiz.",
+      "Cumartesi günleri büyükannemi hiç ziyaret etmeyiz.",
+      "Cumartesi günleri genellikle büyükannemi ziyaret ederiz.",
+      "Pazar günleri genellikle büyükbabamı ziyaret ederiz.",
+      "Geçen hafta büyükannemi ziyaret ettik."
+     ],
+     "a": 2,
+     "e": "'Շաբաթ օրերին' cumartesi günleri (burada շաբաթ 'hafta' değil, 'cumartesi'dir), 'սովորաբար' genellikle, 'տատիկիս' büyükanneme/büyükannemi demektir. Diğer seçenekler zamanı, olumluluğu ya da kişiyi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Yarın hava güzel olursa Sevan'a gideceğiz.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Երեկ եղանակը լավ էր, և Սևան գնացինք։",
+      "Չնայած վաղը եղանակը լավ կլինի, Սևան չենք գնա։",
+      "Չգիտենք, վաղը եղանակը լավ կլինի, թե ոչ։",
+      "Եթե վաղը եղանակը լավ լինի, Սևան կգնանք։",
+      "Քանի որ այսօր եղանակը լավ է, Սևան ենք գնում։"
+     ],
+     "a": 3,
+     "e": "Gelecekle ilgili şart 'եթե' + dilek kipiyle (լինի), sonuç կ- gelecekle (կգնանք) verilir. B geçmiş, C karşıtlık, D belirsizlik, E sebep ve şimdiki zaman bildirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Չնայած շատ հոգնած էր, նա մինչև ուշ գիշեր աշխատեց։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çok yorgun olmasına rağmen gece geç saatlere kadar çalıştı.",
+      "Çok yorgun olduğu için erkenden yattı.",
+      "Çok yorgun olduğu için gece geç saatlere kadar uyudu.",
+      "Yorgun değildi, bu yüzden gece geç saatlere kadar çalıştı.",
+      "Çok yorgun olmasına rağmen sabah erkenden işe gitti."
+     ],
+     "a": 0,
+     "e": "'Չնայած' (-e rağmen) karşıtlık kurar; 'մինչև ուշ գիշեր աշխատեց' gece geç saatlere kadar çalıştı demektir. A ve B sebep ilişkisi kurar, C olumsuzluk ekler, E eylemi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu köprü yüz yıl önce inşa edildi.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Այս կամուրջը կկառուցվի հարյուր տարի հետո։",
+      "Այս կամուրջը հարյուր տարի շարունակ վերանորոգվում էր։",
+      "Այս կամուրջը կառուցվել է հարյուր տարի առաջ։",
+      "Այս կամուրջը քանդվել է հարյուր տարի առաջ։",
+      "Հարյուր տարի առաջ այստեղ կամուրջ չկար։"
+     ],
+     "a": 2,
+     "e": "Edilgen perfekt (կառուցվել է: inşa edilmiştir) ve 'առաջ' (önce) birlikte kaynak anlamı verir. A gelecek ve 'sonra', C 'yıkıldı', D 'köprü yoktu' anlamındadır; B 'yüz yıl boyunca onarılıyordu' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Բժիշկն ասաց, որ ես պետք է ավելի շատ ջուր խմեմ։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Doktor daha az su içmemi söyledi.",
+      "Doktor bana su içip içmediğimi sordu.",
+      "Doktor daha fazla su içtiğini söyledi.",
+      "Hemşire daha fazla su içmem gerektiğini söyledi.",
+      "Doktor daha fazla su içmem gerektiğini söyledi."
+     ],
+     "a": 4,
+     "e": "'ասաց, որ' -dığını söyledi; 'պետք է ... խմեմ' içmem gerekir; 'ավելի շատ' daha fazla demektir. B miktarı, C fiili, D kipliği ve kişiyi, E konuşanı (բուժքույր) değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ermeniceyi ne zaman öğrenmeye başladın?\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Ինչո՞ւ սկսեցիր հայերեն սովորել։",
+      "Ե՞րբ սկսեցիր հայերեն սովորել։",
+      "Որտե՞ղ սովորեցիր հայերեն։",
+      "Ե՞րբ ավարտեցիր հայերենի դասընթացը։",
+      "Ե՞րբ ես սկսելու հայերեն սովորել։"
+     ],
+     "a": 1,
+     "e": "'Ne zaman' Ե՞րբ, 'başladın' görülen geçmiş (սկսեցիր). A 'neden', B 'nerede öğrendin', C 'kursu ne zaman bitirdin' der; E gelecek zaman (başlayacaksın) kullanır.",
+     "l": 1
+    },
+    {
+     "q": "\"Պետք չէ նախապես սեղան պատվիրել։\" cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Պետք է նախապես սեղան պատվիրել։",
+      "Սեղան պատվիրելը պարտադիր չէ։",
+      "Չի կարելի սեղան պատվիրել։",
+      "Բոլոր սեղաններն արդեն պատվիրված են։",
+      "Սեղան պատվիրել հնարավոր չէ։"
+     ],
+     "a": 1,
+     "e": "'Պետք չէ' gerekmez demektir; 'պարտադիր չէ' (zorunlu değil) aynı anlamı verir. B zorunluluk, C yasak, E olanaksızlık bildirir; D 'bütün masalar ayrılmış' diyerek anlamı tamamen değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Erivan'a ilk geldiğimde hiç Ermenice bilmiyordum.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Երբ Երևան գամ, հայերեն կխոսեմ։",
+      "Երբ առաջին անգամ Երևան եկա, լավ հայերեն էի խոսում։",
+      "Երևան գալուց առաջ հայերեն սովորեցի։",
+      "Երբ առաջին անգամ Երևան եկա, ընդհանրապես հայերեն չգիտեի։",
+      "Երբ առաջին անգամ Երևան եկա, ոչ մեկին չէի ճանաչում։"
+     ],
+     "a": 3,
+     "e": "'ilk geldiğimde' Երբ առաջին անգամ ... եկա; 'hiç bilmiyordum' ընդհանրապես չգիտեի. A gelecek, B olumlu, C farklı olay sırası, E farklı nesne (kimseyi tanımıyordum) içerir.",
+     "l": 2
+    },
+    {
+     "q": "\"Որքան շատ ես կարդում, այնքան լավ ես գրում։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Ne kadar çok okursan o kadar iyi yazarsın.",
+      "Çok okuyan iyi yazamaz.",
+      "Çok okumak yazmayı zorlaştırır.",
+      "İyi yazmak için az okumak gerekir.",
+      "Okuduğun kadar yazamazsın."
+     ],
+     "a": 0,
+     "e": "'Որքան ..., այնքան ...' 'ne kadar ..., o kadar ...' yapısıdır ve iki durum arasında doğru orantı kurar. Diğer seçenekler ters orantı ya da kaynakta olmayan yargılar içerir.",
+     "l": 3
+    },
+    {
+     "q": "\"Toplantı iptal edildiği için evde kaldım.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Տանը մնացի, չնայած ժողովը չէր չեղարկվել։",
+      "Ժողովը չեղարկվեց, որովհետև ես տանը մնացի։",
+      "Ժողովին գնացի, չնայած ուզում էի տանը մնալ։",
+      "Եթե ժողովը չեղարկվի, տանը կմնամ։",
+      "Տանը մնացի, որովհետև ժողովը չեղարկվել էր։"
+     ],
+     "a": 4,
+     "e": "Sebep 'որովհետև' ile, daha önce gerçekleşmiş edilgen olay pluperfektle (չեղարկվել էր: iptal edilmişti) verilir. B karşıtlık kurar, C sebep-sonucu ters çevirir, D farklı bir olay anlatır, E şart bildirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Հենց նոր էի նստել, երբ հեռախոսը զանգեց։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Telefon çalınca hemen oturdum.",
+      "Oturmadan önce telefon çaldı.",
+      "Daha yeni oturmuştum ki telefon çaldı.",
+      "Oturduğumda telefonu aradım.",
+      "Telefon çaldığı için oturamadım."
+     ],
+     "a": 2,
+     "e": "'Հենց նոր էի նստել' daha yeni oturmuştum (pluperfekt), 'երբ հեռախոսը զանգեց' telefon çaldığında demektir. B ve C olay sırasını, D özneyi ve eylemi, E sebep ilişkisini değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu müzede fotoğraf çekmek yasaktır.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Այս թանգարանում չի կարելի լուսանկարել։",
+      "Այս թանգարանում կարելի է լուսանկարել։",
+      "Այս թանգարանում պետք է լուսանկարել։",
+      "Այս թանգարանում պարտադիր չէ լուսանկարել։",
+      "Այս թանգարանում լուսանկարեցի։"
+     ],
+     "a": 0,
+     "e": "Yasak 'չի կարելի' ile verilir. B izin, C zorunluluk, D gereksizlik bildirir; E 'fotoğraf çektim' anlamındaki geçmiş zamanlı bir cümledir.",
+     "l": 2
+    },
+    {
+     "q": "\"Նա ինձ հարցրեց, թե արդյոք ուզում եմ իր հետ կինո գնալ։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sinemaya gelirsem sevineceğini söyledi.",
+      "Benimle sinemaya gitmek istediğini söyledi.",
+      "Onunla sinemaya gitmek isteyip istemediğimi sordu.",
+      "Sinemaya gidip gitmediğimi sordu.",
+      "Sinemaya gitmememi istedi."
+     ],
+     "a": 2,
+     "e": "'հարցրեց, թե արդյոք' -ip -mediğini sordu; 'իր հետ' onunla (kendisiyle); 'ուզում եմ' istemek demektir. B ve C fiili 'söyledi'ye çevirir, D 'istemek' kipliğini düşürür, E farklı bir istek anlatır.",
+     "l": 2
+    },
+    {
+     "q": "\"Hızlı yürüdük ama yine de treni kaçırdık.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Արագ քայլեցինք, դրա համար գնացքին հասանք։",
+      "Դանդաղ քայլեցինք, դրա համար գնացքից ուշացանք։",
+      "Քանի որ արագ քայլեցինք, գնացքին հասանք։",
+      "Արագ քայլեցինք, որ գնացքին հասնենք, և հասանք։",
+      "Արագ քայլեցինք, բայց և այնպես գնացքից ուշացանք։"
+     ],
+     "a": 4,
+     "e": "'ama yine de' 'բայց և այնպես' ile; 'treni kaçırmak' 'գնացքից ուշանալ' ile verilir. B, D ve E treni yakaladıklarını söyler; C yavaş yürüdüklerini söyleyip karşıtlığı kaldırır.",
+     "l": 2
+    },
+    {
+     "q": "\"Առաջին անգամ էր, որ ձյուն էի տեսնում։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Karı ilk kez göreceğim.",
+      "İlk kez kar görüyordum.",
+      "Hiç kar görmedim.",
+      "Kar hiç yağmamıştı.",
+      "Karı her yıl görürdüm."
+     ],
+     "a": 1,
+     "e": "'Առաջին անգամ էր, որ ...' 'ilk kezdi ki ...', yani 'ilk kez ... görüyordum' anlamındadır. B gelecek, C olumsuz, D farklı özne ve olay, E alışkanlık bildirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Ödevini bitirmeden televizyon izleyemezsin.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Կարող ես հեռուստացույց դիտել, երբ տնային աշխատանք ես անում։",
+      "Պետք է հեռուստացույց դիտես տնային աշխատանքից առաջ։",
+      "Տնային աշխատանքդ ավարտելուց հետո չես կարող հեռուստացույց դիտել։",
+      "Չես կարող հեռուստացույց դիտել, մինչև տնային աշխատանքդ չավարտես։",
+      "Հեռուստացույց դիտեցիր՝ առանց տնային աշխատանքդ ավարտելու։"
+     ],
+     "a": 3,
+     "e": "'-meden (önce)' anlamı burada 'մինչև ... չավարտես' (bitirene kadar) ile verilir; Ermenicede 'մինչև' ile kurulan '-e kadar' yan cümlesinde fiil olumsuz biçim alır. B izin verir, C zorunlu kılar, D anlamı tersine çevirir, E geçmişte olmuş bir olayı anlatır.",
+     "l": 3
+    },
+    {
+     "q": "\"Ասելը հեշտ է, անելը՝ դժվար։\" sözünün Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yapması söylemesinden kolaydır.",
+      "Söylemek de yapmak da zordur.",
+      "Söylediğini hemen yaptı.",
+      "Söylenen her şey yapılmalıdır.",
+      "Söylemesi kolay, yapması zor."
+     ],
+     "a": 4,
+     "e": "'Ասելը' söylemek, 'անելը' yapmak (isim gibi kullanılan mastar), 'հեշտ' kolay, 'դժվար' zor demektir; ՝ işareti ikinci yargıdaki 'է' fiilinin düştüğünü gösterir. B karşılaştırmayı ters çevirir; C, D, E farklı anlamlar verir.",
+     "l": 3
+    },
+    {
+     "q": "\"İki saattir seni bekliyorum!\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Երկու ժամ առաջ քեզ սպասեցի։",
+      "Արդեն երկու ժամ քեզ եմ սպասում։",
+      "Երկու ժամ հետո քեզ կսպասեմ։",
+      "Արդեն երկու ժամ քեզ եմ փնտրում։",
+      "Արդեն երկու ժամ դու ինձ ես սպասում։"
+     ],
+     "a": 1,
+     "e": "Şimdiye kadar süren eylem 'արդեն' + süre + şimdiki zamanla verilir. B 'iki saat önce bekledim', C 'iki saat sonra bekleyeceğim' der; D 'arıyorum' fiilini, E kişileri değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ձեր տեղը լինեի, կընդունեի առաջարկը։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sizin yerinizde olsam teklifi reddederdim.",
+      "Teklifi kabul ettiğiniz için sizi anlıyorum.",
+      "Teklifi kabul ederseniz sizinle gelirim.",
+      "Sizin yerinizde olsam teklifi kabul ederdim.",
+      "Teklifi kabul etmenizi istemiyorum."
+     ],
+     "a": 3,
+     "e": "'Ձեր տեղը լինեի' gerçek dışı şart (yerinizde olsam), 'կընդունեի' kabul ederdim demektir. B anlamı ters çevirir; C, D ve E farklı yapılar ve anlamlar içerir.",
+     "l": 2
+    },
+    {
+     "q": "\"Annem her sabah işe yürüyerek gider.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Մայրս ամեն առավոտ ոտքով է գնում աշխատանքի։",
+      "Մայրս ամեն առավոտ մեքենայով է գնում աշխատանքի։",
+      "Մայրս այսօր առավոտյան ոտքով գնաց աշխատանքի։",
+      "Հայրս ամեն առավոտ ոտքով է գնում աշխատանքի։",
+      "Մայրս երբեք ոտքով չի գնում աշխատանքի։"
+     ],
+     "a": 0,
+     "e": "'ոտքով' yürüyerek, 'ամեն առավոտ' her sabah demektir; alışkanlık şimdiki zamanla verilir. B araç, C zaman, D kişi, E olumluluk bakımından farklıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Գրքերը պետք է վերադարձնել ամենաուշը ուրբաթ օրը։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kitaplar cuma gününden sonra iade edilebilir.",
+      "Kitapları cuma günü ödünç alabilirsiniz.",
+      "Kitapların en geç cuma günü iade edilmesi gerekiyor.",
+      "Kitaplar geçen cuma iade edildi.",
+      "Kitapların en erken cuma günü iade edilmesi gerekiyor."
+     ],
+     "a": 2,
+     "e": "'պետք է վերադարձնել' iade etmek gerekir, 'ամենաուշը' en geç, 'ուրբաթ օրը' cuma günü demektir. B ve E zaman sınırını, C fiili, D zamanı bozar.",
+     "l": 2
+    },
+    {
+     "q": "\"Gençken çok seyahat ederdim.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Երբ ծերանամ, շատ կճանապարհորդեմ։",
+      "Երբ երիտասարդ էի, քիչ էի ճանապարհորդում։",
+      "Շատ եմ ճանապարհորդում, որովհետև երիտասարդ եմ։",
+      "Երբ երիտասարդ էի, շատ էի ճանապարհորդում։",
+      "Երբ երիտասարդ էի, ուզում էի շատ ճանապարհորդել։"
+     ],
+     "a": 3,
+     "e": "Geçmişteki alışkanlık hikâye geçmişiyle (ճանապարհորդում էի) verilir; 'շատ' vurgulandığı için yardımcı fiil ondan sonra gelir. B gelecek, C 'az', D sebep ve şimdiki zaman, E 'isterdim' anlamı verir.",
+     "l": 3
+    },
+    {
+     "q": "\"Մոռացել եմ, թե ինչ է նրա անունը։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Onun adını unuttum.",
+      "Onun adını hatırlıyorum.",
+      "Onun adını bilmiyordum.",
+      "Ona adını sormayı unuttum.",
+      "Benim adımı unuttu."
+     ],
+     "a": 0,
+     "e": "'Մոռացել եմ' unuttum, 'թե ինչ է նրա անունը' adının ne olduğunu demektir. B ters anlam, C farklı zaman, D ek bir eylem, E özne ve nesne değişikliği içerir.",
+     "l": 1
+    },
+    {
+     "q": "— Ներեցեք, որտե՞ղ է կայարանը։\n— ___\nDiyaloğu en uygun biçimde tamamlayan cevap hangisidir?",
+     "o": [
+      "Գնացքը մեկնում է ժամը տասին։",
+      "Այո, ես սիրում եմ գնացքով ճանապարհորդել։",
+      "Ուղիղ գնացեք, հետո թեքվեք ձախ։",
+      "Ես երբեք չեմ եղել Հայաստանում։",
+      "Տոմսն արժե հազար դրամ։"
+     ],
+     "a": 2,
+     "e": "Soru istasyonun yerini (nerede?) soruyor; uygun cevap yol tarifidir: 'Dümdüz gidin, sonra sola dönün.' Diğer seçenekler saat, beğeni, deneyim ve fiyat bildirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Նա սովոր է գիշերը աշխատել։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Geceleri çalışmak zorunda kalıyor.",
+      "Geceleri çalışmaktan hoşlanmıyor.",
+      "Bu gece çalışmayı planlıyor.",
+      "Gece çalışmaya alışmaya çalışıyor.",
+      "Geceleri çalışmaya alışkındır."
+     ],
+     "a": 4,
+     "e": "'սովոր է' alışkın olmak demektir; 'գիշերը' burada genel olarak 'geceleri' anlamındadır. B zorunluluk, C hoşlanmama, D tek bir gece ve plan, E 'alışmaya çalışmak' anlamı verir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu konuyu öğretmenine sormalısın.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Չպետք է այդ մասին հարցնես ուսուցչիդ։",
+      "Պետք է այդ մասին հարցնես ուսուցչիդ։",
+      "Ուսուցիչդ պետք է այդ մասին հարցնի քեզ։",
+      "Այդ մասին հարցրիր ուսուցչիդ։",
+      "Պետք չէ այդ մասին հարցնել ուսուցչիդ։"
+     ],
+     "a": 1,
+     "e": "Gereklilik 'պետք է' + dilek kipiyle (հարցնես) verilir; 'ուսուցչիդ' öğretmenine (yönelme + -դ) demektir. B 'sormamalısın', C özne-nesne değişikliği, D geçmiş olay, E 'gerek yok' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Ամռանը Երևանում շատ շոգ է, իսկ ձմռանը՝ ցուրտ։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Erivan'da kışın hava sıcak, yazın ise soğuktur.",
+      "Erivan'da yazın hava çok sıcak, kışın ise soğuktur.",
+      "Erivan'da yaz da kış da ılıman geçer.",
+      "Bu yaz Erivan'da hava çok sıcaktı.",
+      "Erivan'da yazın çok yağmur yağar."
+     ],
+     "a": 1,
+     "e": "'Ամռանը' yazın, 'ձմռանը' kışın, 'շոգ' sıcak, 'ցուրտ' soğuk, 'իսկ' ise demektir. B mevsimleri ters çevirir, C ılıman der, D tek bir yaz ve geçmiş zaman, E yağmurdan söz eder.",
+     "l": 2
+    },
+    {
+     "q": "\"Ali Ermenice konuşuyor ama yazmakta zorlanıyor.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Ալին հայերեն չի խոսում, բայց կարողանում է գրել։",
+      "Ալին հայերեն խոսում է և հեշտությամբ գրում է։",
+      "Ալին հայերեն գրում է, բայց խոսելիս դժվարանում է։",
+      "Ալին հայերեն խոսում է, բայց գրելիս դժվարանում է։",
+      "Ալին հայերեն խոսում է, որովհետև ամեն օր գրում է։"
+     ],
+     "a": 3,
+     "e": "'բայց' karşıtlık, 'գրելիս դժվարանում է' yazarken zorlanıyor demektir. B olumsuzluk ekler, C karşıtlığı kaldırır, D becerilerin yerini değiştirir, E sebep ilişkisi kurar.",
+     "l": 2
+    },
+    {
+     "q": "\"Անհավատալի է։\" ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "İnanılmaz!",
+      "Buna inanıyorum.",
+      "İnanmak zorundasın.",
+      "Kimse inanmadı.",
+      "Buna inanmamalısın."
+     ],
+     "a": 0,
+     "e": "'Անհավատալի' (ան- olumsuzluk + հավատալ inanmak + sıfat eki) inanılmaz demektir; ifade şaşkınlık bildirir. Diğer seçenekler inanç, zorunluluk, geçmiş olay ve uyarı bildirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Erivan'da yaşayan teyzemi ziyaret ettim.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Այցելում եմ Երևանում ապրող մորաքրոջս։",
+      "Երևանում ապրող մորաքույրս ինձ այցելեց։",
+      "Այցելեցի Գյումրիում ապրող մորաքրոջս։",
+      "Այցելեցի Երևանում ապրող հորաքրոջս։",
+      "Այցելեցի Երևանում ապրող մորաքրոջս։"
+     ],
+     "a": 4,
+     "e": "'Erivan'da yaşayan' ortaçla (Երևանում ապրող), 'teyzemi' մորաքրոջս ile verilir; fiil görülen geçmiştir (այցելեցի). B zaman, C özne-nesne, D yer, E kişi (hala) bakımından farklıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Ներս եկեք, նստեք, ճաշը շուտով պատրաստ կլինի։\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Dışarı çıkın, yemek hazır değil.",
+      "İçeri girin, yemek soğudu.",
+      "İçeri girin, oturun, yemek birazdan hazır olacak.",
+      "Oturun da yemeği hazırlayın.",
+      "Gelmeden önce yemeği hazırlayın."
+     ],
+     "a": 2,
+     "e": "'Ներս եկեք' içeri gelin, 'նստեք' oturun, 'շուտով պատրաստ կլինի' birazdan hazır olacak demektir. B yönü ve durumu, C yemeğin durumunu, D ve E eylemi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Hiçbir şey söylemeden odadan çıktı.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Նա առանց որևէ բան ասելու դուրս եկավ սենյակից։",
+      "Նա սենյակ մտավ և ինչ-որ բան ասաց։",
+      "Նա ինչ-որ բան ասաց և դուրս եկավ սենյակից։",
+      "Նա առանց որևէ բան ասելու մնաց սենյակում։",
+      "Նա դուրս եկավ սենյակից, որովհետև չէր կարող որևէ բան ասել։"
+     ],
+     "a": 0,
+     "e": "'-meden' 'առանց ... -ելու' ile verilir; 'odadan çıkmak' 'սենյակից դուրս գալ'dır. B yön ve olumsuzluk, C söyleme eylemi, D 'kaldı', E sebep ilişkisi bakımından farklıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Հայաստանում շատ մարդիկ ամեն օր սուրճ են խմում՝ թե՛ առավոտյան, թե՛ երեկոյան։\" cümlesine anlamca en yakın Türkçe ifade hangisidir?",
+     "o": [
+      "Ermenistan'da insanlar yalnız sabahları kahve içer.",
+      "Ermenistan'da akşamları kimse kahve içmez.",
+      "Ermenistan'da pek çok insan her gün hem sabah hem akşam kahve içer.",
+      "Ermenistan'da çok az kişi kahve içer.",
+      "Ermenistan'da kahve akşamları daha az içilir."
+     ],
+     "a": 2,
+     "e": "'թե՛ ..., թե՛ ...' 'hem ... hem ...' anlamındadır. B ve C akşamı dışarıda bırakır, D 'շատ մարդիկ'i tersine çevirir, E metinde olmayan bir karşılaştırma ekler.",
+     "l": 1
+    },
+    {
+     "q": "\"Saat kaçta başlayacağını bilmiyorum.\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Գիտեմ, թե ժամը քանիսին է սկսվելու։",
+      "Չգիտեմ, թե ինչու է սկսվելու։",
+      "Չեմ ճանաչում, թե ժամը քանիսին է սկսվելու։",
+      "Ժամը քանիսի՞ն չի սկսվելու։",
+      "Չգիտեմ, թե ժամը քանիսին է սկսվելու։"
+     ],
+     "a": 4,
+     "e": "Bilgi bilmek գիտենալ ile, olumsuzu չգիտեմ; 'saat kaçta' ժամը քանիսին. B olumsuzluğu kaldırır, C soru sözcüğünü (neden) değiştirir; D'de ճանաչել bilgi için kullanılamaz; E doğrudan ve olumsuz bir sorudur.",
+     "l": 2
+    },
+    {
+     "q": "\"Kahve mi istersin, çay mı?\" cümlesinin Ermenice karşılığı hangisidir?",
+     "o": [
+      "Սուրճ և թեյ ես ուզում։",
+      "Սուրճ ես ուզում, թե՞ թեյ։",
+      "Սուրճ կամ թեյ չե՞ս խմում։",
+      "Սուրճ ես պատրաստո՞ւմ, թե՞ թեյ։",
+      "Երեկ սուրճ էիր ուզում։"
+     ],
+     "a": 1,
+     "e": "Seçenek sunan soru 'թե՞' (yoksa, mı) ile kurulur; 'ուզում ես' istiyorsun demektir. B 've' ile ikisini birden sunar ve soru değildir; C olumsuz ve alışkanlık sorusudur; D 'hazırlıyor musun' fiilini kullanır; E geçmiş zamanlıdır.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}

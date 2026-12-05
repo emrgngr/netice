@@ -1,0 +1,1553 @@
+{
+ "id": "danimarkaca",
+ "name": "Danimarkaca",
+ "color": "0xFF881337",
+ "topics": [
+  {
+   "id": "da_gramer",
+   "title": "Temel dil bilgisi: isim, sıfat, fiil ve söz dizimi",
+   "minutes": 6,
+   "summary": [
+    [
+     "Danca nedir?",
+     "Danca, Kuzey Germen (İskandinav) dillerindendir ve Danimarka'nın resmî dilidir. Latin alfabesinin 26 harfine eklenen æ, ø, å ile 29 harflik bir alfabe kullanır. Yazımı ile söylenişi arasında belirgin fark vardır."
+    ],
+    [
+     "İsimde cins",
+     "İsimler iki cinse ayrılır: ortak cins (en) ve nötr cins (et). Çoğu isim en'lidir; cins kelimeyle birlikte ezberlenir: en bil (araba), et hus (ev)."
+    ],
+    [
+     "Sonek tanımlık",
+     "Belirli tekil biçim isme -en / -et eklenerek kurulur: bilen, huset. Belirli çoğulda -ne / -ene gelir: bilerne, husene. İsmin önünde sıfat varsa tanımlık öne geçer: den store bil."
+    ],
+    [
+     "Sıfat çekimi",
+     "Sıfat belirsiz nötr tekilde -t, çoğulda ve belirli kullanımda -e alır: en stor bil, et stort hus, store biler, den store bil. lille'nin çoğulu små'dır."
+    ],
+    [
+     "Zamirler",
+     "Özne/nesne: jeg–mig, du–dig, han–ham, hun–hende, vi–os, I–jer, de–dem. Üçüncü kişide özneye dönen iyelik sin/sit/sine'dir: Peter ringer til sin mor (kendi annesini)."
+    ],
+    [
+     "Fiil",
+     "Fiil kişiye göre çekilmez: jeg/du/han taler. Şimdiki zaman -r ile (taler), zayıf fiillerde geçmiş -ede ya da -te ile (arbejdede, spiste) kurulur; güçlü fiiller düzensizdir (gå–gik, se–så, komme–kom)."
+    ],
+    [
+     "Birleşik zamanlar",
+     "Perfekt have/være + ortaç: har spist, er kommet. Hareket ve durum değişikliği bildiren fiiller çoğunlukla være alır. Gelecek vil, skal veya kommer til at ile; edilgen -s ekiyle (læses) ya da blive + ortaçla (blev bygget) yapılır."
+    ],
+    [
+     "Söz dizimi",
+     "Ana cümlede çekimli fiil ikinci sıradadır (V2): I dag regner det. Olumsuzluk ikke ana cümlede çekimli fiilden sonra, yan cümlede çekimli fiilden önce gelir: ..., fordi han ikke kommer."
+    ],
+    [
+     "Bağlaç tuzakları",
+     "da tek seferlik geçmiş olay için, når tekrarlanan ya da gelecekteki olay için 'olunca/-dığında' anlamı verir. 'Eğer' hvis, dolaylı soruda '-ip -mediği' om ile karşılanır."
+    ]
+   ],
+   "mustKnow": [
+    "Danca alfabe 29 harftir; son üç harf æ, ø, å.",
+    "en bil → bilen → biler → bilerne; et hus → huset → huse → husene.",
+    "Sıfatlı belirli isimde tanımlık öne geçer: den store bil, det store hus, de store biler.",
+    "Sıfat: stor (en) / stort (et) / store (çoğul ve belirli).",
+    "Fiil kişiye göre çekilmez: jeg taler, vi taler, de taler.",
+    "Modal fiillerden (kan, vil, skal, må, bør) sonra at'sız mastar gelir: Jeg kan tale dansk.",
+    "Hareket fiilleri perfektte være alır: Hun er gået; Han er kommet.",
+    "Ana cümlede V2: I går gik jeg i biografen.",
+    "Yan cümlede ikke fiilden önce: ..., at han ikke kan komme.",
+    "sin/sit/sine özneye döner; hans/hendes başkasını gösterir."
+   ],
+   "haps": [
+    {
+     "f": "et hus: belirli tekil ve belirli çoğul?",
+     "b": "huset (ev) – husene (evler)",
+     "hot": true
+    },
+    {
+     "f": "'den store bil' neden 'bilen' değil?",
+     "b": "Sıfatlı belirli isimde tanımlık öne geçer (den/det/de); sonek düşer."
+    },
+    {
+     "f": "gå / se / komme fiillerinin geçmişi?",
+     "b": "gik / så / kom (güçlü, düzensiz fiiller)"
+    },
+    {
+     "f": "Ana cümle mi yan cümle mi: ikke nerede?",
+     "b": "Ana: fiil + ikke (Han kommer ikke). Yan: ikke + fiil (..., fordi han ikke kommer).",
+     "hot": true
+    },
+    {
+     "f": "da mı når mı?",
+     "b": "Geçmişte tek olay: da. Tekrarlanan ya da gelecekteki olay: når."
+    },
+    {
+     "f": "sin mor / hans mor farkı?",
+     "b": "Peter ringer til sin mor = kendi annesini arar; hans mor = başka bir erkeğin annesi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"Vi bor i et ___ hus ved havet.\" cümlesindeki boşluğa hangisi gelmelidir?",
+     "o": [
+      "stor",
+      "stort",
+      "store",
+      "større",
+      "størst"
+     ],
+     "a": 1,
+     "e": "'hus' nötr cinstir (et hus). Belirsiz nötr tekilde sıfat -t alır: et stort hus. 'stor' ortak cins (en), 'store' çoğul/belirli, 'større' ve 'størst' karşılaştırma biçimleridir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisinde bir dil bilgisi hatası vardır?",
+     "o": [
+      "Vi har et stort køkken.",
+      "De gamle huse er smukke.",
+      "Hun har en sort kat.",
+      "Jeg har købt en nyt cykel.",
+      "Den røde bil er min."
+     ],
+     "a": 3,
+     "e": "cykel ortak cinstir (en cykel); belirsiz ortak cins tekilde sıfat yalın kalır: en ny cykel. 'en nyt' cins uyumunu bozar. Diğer cümlelerde uyum doğrudur: et stort køkken, de gamle huse, en sort kat, den røde bil.",
+     "l": 1
+    },
+    {
+     "q": "'en bil' (bir araba) isminin belirli çoğul biçimi hangisidir?",
+     "o": [
+      "bilerne",
+      "bilene",
+      "bilen",
+      "biler",
+      "bilers"
+     ],
+     "a": 0,
+     "e": "bil → biler (çoğul) → bilerne (belirli çoğul). -er ile biten çoğullar belirli biçimde -ne alır. 'bilen' belirli tekil, 'biler' belirsiz çoğuldur; 'bilers' ve 'bilene' doğru biçim değildir.",
+     "l": 1
+    },
+    {
+     "q": "\"___ store hus på hjørnet er til salg.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "Den",
+      "De",
+      "Et",
+      "En",
+      "Det"
+     ],
+     "a": 4,
+     "e": "Sıfatla nitelenen belirli isimde tanımlık öne geçer ve ismin cinsine uyar. hus nötr olduğundan 'det store hus' olur. 'Den' ortak cins, 'De' çoğul içindir; 'Et/En' belirsiz tanımlıktır ve 'store' ile kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "\"I går ___ jeg i biografen med min søster.\" cümlesindeki boşluğa hangisi gelmelidir?",
+     "o": [
+      "går",
+      "gået",
+      "gik",
+      "gå",
+      "gåede"
+     ],
+     "a": 2,
+     "e": "'I går' (dün) geçmiş zaman ister. gå güçlü bir fiildir; geçmişi 'gik'tir. 'går' şimdiki zaman, 'gået' ortaç, 'gå' mastardır; 'gåede' diye bir biçim yoktur.",
+     "l": 1
+    },
+    {
+     "q": "\"Hun ___ allerede kommet hjem fra arbejde.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "er",
+      "har",
+      "var",
+      "bliver",
+      "have"
+     ],
+     "a": 0,
+     "e": "komme (gelmek) bir hareket fiilidir ve perfektte yardımcı fiil olarak 'være' alır: Hun er kommet. 'har' bu fiille standart değildir; 'var' pluperfekt kurar ama cümlede 'allerede' ile şimdiye bağlı bir durum anlatılır; 'bliver' ve 'have' çekim açısından uygun değildir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisinin söz dizimi doğrudur?",
+     "o": [
+      "I morgen vi rejser til Aarhus.",
+      "I morgen rejser til Aarhus vi.",
+      "I morgen rejser vi til Aarhus.",
+      "Vi i morgen rejser til Aarhus.",
+      "Rejser i morgen vi til Aarhus."
+     ],
+     "a": 2,
+     "e": "Danca ana cümlede çekimli fiil ikinci sıradadır (V2). Cümle zaman zarfıyla başlarsa fiil hemen ardından, özne fiilden sonra gelir: I morgen rejser vi. Diğer seçeneklerde fiil ikinci sırada değildir.",
+     "l": 3
+    },
+    {
+     "q": "\"Han siger, at han ___ i aften.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "kan ikke komme",
+      "kan komme ikke",
+      "komme ikke kan",
+      "ikke komme kan",
+      "ikke kan komme"
+     ],
+     "a": 4,
+     "e": "at ile başlayan yan cümlede olumsuzluk ikke çekimli fiilden (kan) önce gelir: ..., at han ikke kan komme. 'kan ikke komme' ana cümle dizilişidir; diğerleri hiçbir cümle türünde doğru değildir.",
+     "l": 3
+    },
+    {
+     "q": "\"Peter ringer til ___ mor hver søndag.\" cümlesinde Peter kendi annesini arıyorsa boşluğa hangisi gelmelidir?",
+     "o": [
+      "hans",
+      "sin",
+      "sit",
+      "sine",
+      "hendes"
+     ],
+     "a": 1,
+     "e": "Üçüncü kişide iyelik öznenin kendisine dönüyorsa sin/sit/sine kullanılır. mor ortak cins tekil olduğundan 'sin' gelir. 'hans' başka bir erkeğin annesi anlamı verir; 'sit' nötr, 'sine' çoğul içindir; 'hendes' bir kadına aittir.",
+     "l": 3
+    },
+    {
+     "q": "\"Kender du ___? Han er min nye nabo.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "han",
+      "hans",
+      "hun",
+      "ham",
+      "sig"
+     ],
+     "a": 3,
+     "e": "Boşluk fiilin nesnesidir; 'han' (o, erkek) zamirinin nesne biçimi 'ham'dır. 'han' özne, 'hans' iyelik biçimidir; 'hun' kadın için özne biçimidir; 'sig' dönüşlü zamirdir.",
+     "l": 1
+    },
+    {
+     "q": "\"Min bror er to år ___ end mig.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "gamlere",
+      "ældst",
+      "gamle",
+      "mere gammel",
+      "ældre"
+     ],
+     "a": 4,
+     "e": "gammel (yaşlı) düzensiz karşılaştırılır: gammel – ældre – ældst. 'end' (-den) karşılaştırma derecesini gerektirir. 'ældst' üstünlük derecesidir; 'gamlere' ve 'mere gammel' kurala aykırıdır; 'gamle' çoğul/belirli biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Det var den ___ dag i mit liv.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "bedre",
+      "bedste",
+      "bedst",
+      "gode",
+      "godt"
+     ],
+     "a": 1,
+     "e": "god – bedre – bedst. Belirli kullanımda (den ... dag) üstünlük biçimi -e alır: den bedste dag. 'bedst' yüklem konumunda kullanılır (Den er bedst); 'bedre' karşılaştırmadır; 'gode/godt' olumlu derecedir.",
+     "l": 3
+    },
+    {
+     "q": "\"Jeg kan ___ lidt dansk.\" cümlesindeki boşluğa hangisi gelmelidir?",
+     "o": [
+      "at tale",
+      "taler",
+      "talte",
+      "tale",
+      "talt"
+     ],
+     "a": 3,
+     "e": "kunne, ville, skulle, måtte gibi modal fiillerden sonra at'sız mastar gelir: Jeg kan tale. 'at tale' bu yapıda kullanılmaz; 'taler', 'talte' çekimli, 'talt' ortaç biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "\"Avisen ___ af mange mennesker hver morgen.\" cümlesine edilgen anlam veren biçim hangisidir?",
+     "o": [
+      "læses",
+      "læser",
+      "læste",
+      "læst",
+      "læse"
+     ],
+     "a": 0,
+     "e": "Dancada şimdiki zaman edilgeni fiile -s eklenerek yapılabilir: læses (okunur). 'læser' etken şimdiki zaman, 'læste' etken geçmiş, 'læst' ortaç, 'læse' mastardır.",
+     "l": 2
+    },
+    {
+     "q": "\"Kvinden, ___ bor ved siden af, er læge.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "hvem",
+      "hvad",
+      "der",
+      "hvis",
+      "hvor"
+     ],
+     "a": 2,
+     "e": "Yan cümlenin öznesi olan ilgi zamiri 'der' (veya 'som') olur: Kvinden, der bor ved siden af... 'hvem' ve 'hvad' soru zamiridir; 'hvis' 'eğer' ya da 'kimin', 'hvor' 'nerede' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "— Hvad lavede du i weekenden?\n— ___\nDiyaloğu en uygun biçimde tamamlayan cevap hangisidir?",
+     "o": [
+      "Jeg besøger mine bedsteforældre næste weekend.",
+      "Jeg har lyst til at besøge dem.",
+      "Jeg skal besøge mine bedsteforældre.",
+      "Jeg besøgte mine bedsteforældre på Fyn.",
+      "Jeg besøge mine bedsteforældre."
+     ],
+     "a": 3,
+     "e": "Soru geçmiş zamanla (lavede: yaptın) geçen hafta sonunu soruyor; cevap da geçmiş zamanlı olmalıdır: besøgte. 'besøger ... næste weekend' ve 'skal besøge' geleceğe, 'har lyst til' isteğe işaret eder; 'Jeg besøge' çekimsiz mastarla kurulduğu için hatalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Vi ___ fisk til aftensmad i går.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "spiste",
+      "spisede",
+      "spist",
+      "spiser",
+      "spise"
+     ],
+     "a": 0,
+     "e": "spise ikinci grup zayıf fiildir; geçmişi -te ile kurulur: spiste. 'spisede' birinci grubun ekiyle yapılmış hatalı biçimdir; 'spist' ortaç, 'spiser' şimdiki zaman, 'spise' mastardır.",
+     "l": 2
+    },
+    {
+     "q": "'lukke' (kapatmak) fiiliyle \"Kapıyı kapat!\" emri Dancada nasıl söylenir?",
+     "o": [
+      "Lukke døren!",
+      "Lukker døren!",
+      "Luk døren!",
+      "Lukket døren!",
+      "At lukke døren!"
+     ],
+     "a": 2,
+     "e": "Emir kipi mastarın sonundaki -e düşürülerek elde edilir: lukke → luk. Diğer seçenekler mastar, şimdiki zaman ve ortaç biçimleridir.",
+     "l": 1
+    },
+    {
+     "q": "\"Jeg bliver ___ i dag, fordi jeg er syg.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "hjem",
+      "hjems",
+      "hjemad",
+      "hjemmet",
+      "hjemme"
+     ],
+     "a": 4,
+     "e": "Bulunulan yer (evde) 'hjemme' ile, yönelme (eve) 'hjem' ile anlatılır. 'blive' burada 'kalmak' anlamındadır, yani yer bildirir: bliver hjemme. 'hjemmet' 'yuva, ev (kurum)' anlamında belirli isimdir; diğerleri bağlama uymaz.",
+     "l": 2
+    },
+    {
+     "q": "\"___ jeg var barn, boede vi på landet.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "Når",
+      "Da",
+      "Hvis",
+      "Om",
+      "Mens"
+     ],
+     "a": 1,
+     "e": "Geçmişte bir kez yaşanmış ya da süreklilik gösteren tek bir dönem için 'da' kullanılır: Da jeg var barn (çocukken). 'Når' tekrarlanan ya da gelecekteki olaylar içindir; 'Hvis' şart, 'Om' dolaylı soru bildirir; 'Mens' (iken) iki eş zamanlı eylemi bağlar ve burada 'çocukluk dönemi' anlamını vermez.",
+     "l": 3
+    },
+    {
+     "q": "\"Jeg ved ikke, ___ hun kommer til festen i aften.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "hvis",
+      "om",
+      "at",
+      "som",
+      "der"
+     ],
+     "a": 1,
+     "e": "Dolaylı evet-hayır sorusu (gelip gelmeyeceğini) 'om' ile kurulur. 'hvis' yalnızca şart (eğer) bildirir; 'at' bilinen bir bilgiyi aktarır ve 'bilmiyorum' ile anlamca çelişir; 'som' ve 'der' ilgi zamiridir.",
+     "l": 3
+    },
+    {
+     "q": "\"To ___ børn leger i haven.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "lille",
+      "lilla",
+      "mindre",
+      "små",
+      "lilles"
+     ],
+     "a": 3,
+     "e": "lille (küçük) sıfatının çoğul biçimi düzensizdir: små. 'lille' tekilde kullanılır; 'lilla' mor renk demektir; 'mindre' karşılaştırma (daha küçük) biçimidir; 'lilles' yoktur.",
+     "l": 3
+    },
+    {
+     "q": "'et barn' (bir çocuk) isminin belirsiz çoğulu hangisidir?",
+     "o": [
+      "børn",
+      "barner",
+      "barne",
+      "børner",
+      "barnene"
+     ],
+     "a": 0,
+     "e": "barn düzensiz çoğul yapar: et barn – barnet – børn – børnene. 'børner', 'barner', 'barne' yanlıştır; 'barnene' diye bir biçim yoktur, belirli çoğul 'børnene'dir.",
+     "l": 1
+    },
+    {
+     "q": "\"Det ___ til at regne i morgen eftermiddag.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "bliver",
+      "går",
+      "vil",
+      "skal",
+      "kommer"
+     ],
+     "a": 4,
+     "e": "'komme til at + mastar' gelecekte olacağı tahmin edilen olayı anlatır: Det kommer til at regne. 'vil' ve 'skal' de gelecek bildirebilir ama 'til at' ile değil, doğrudan mastarla kullanılır; 'bliver' ve 'går' bu kalıbı kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi \"İngilizce konuşuyor musun?\" sorusunun doğru Danca karşılığıdır?",
+     "o": [
+      "Du taler engelsk?",
+      "Taler engelsk du?",
+      "Taler du engelsk?",
+      "Gør du taler engelsk?",
+      "Du engelsk taler?"
+     ],
+     "a": 2,
+     "e": "Evet-hayır sorularında çekimli fiil başa geçer, ardından özne gelir: Taler du engelsk? İngilizcedeki 'do' yardımcısının Dancada karşılığı yoktur; düz cümle dizilişi soru bildirmez.",
+     "l": 1
+    },
+    {
+     "q": "\"Han barberer ___ hver morgen før arbejde.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "sig",
+      "ham",
+      "sin",
+      "selv",
+      "hans"
+     ],
+     "a": 0,
+     "e": "Eylem öznenin kendisine yöneliyorsa üçüncü kişide dönüşlü zamir 'sig' kullanılır: Han barberer sig (tıraş olur). 'ham' başka bir erkeği gösterir; 'sin' ve 'hans' iyelik, 'selv' pekiştirme sözcüğüdür.",
+     "l": 3
+    },
+    {
+     "q": "\"Hvad ___ du om den nye film?\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "syner",
+      "synest",
+      "synes",
+      "synede",
+      "synet"
+     ],
+     "a": 2,
+     "e": "synes (düşünmek, kanaatinde olmak) -s ile biten ve etken anlam taşıyan bir fiildir; şimdiki zamanda her kişi için 'synes' kullanılır. Geçmişi 'syntes'tir. Diğer seçenekler yanlış çekimdir.",
+     "l": 3
+    },
+    {
+     "q": "\"Huset blev ___ sidste år.\" (Ev geçen yıl inşa edildi.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "bygge",
+      "byggede",
+      "bygges",
+      "bygger",
+      "bygget"
+     ],
+     "a": 4,
+     "e": "blive + geçmiş ortaç edilgen yapı kurar: blev bygget (inşa edildi). 'byggede' etken geçmiş, 'bygges' -s edilgeni (şimdiki), 'bygge' mastar, 'bygger' etken şimdiki zamandır.",
+     "l": 2
+    },
+    {
+     "q": "\"___ er mange turister i København om sommeren.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "Det",
+      "Der",
+      "Den",
+      "De",
+      "Her"
+     ],
+     "a": 1,
+     "e": "'Var olmak' anlamındaki yapı 'der er' (vardır) ile kurulur: Der er mange turister. 'Det er' 'o ...dır' anlamına gelir ve varlık bildirmez; 'Den', 'De' zamirdir; 'Her er' 'işte burada' anlamı verir.",
+     "l": 3
+    },
+    {
+     "q": "\"Er det ___ hus, eller er det din brors?\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "din",
+      "dine",
+      "dig",
+      "dit",
+      "du"
+     ],
+     "a": 3,
+     "e": "İyelik zamiri ismin cinsine uyar: nötr hus için 'dit hus'. 'din' ortak cins, 'dine' çoğul içindir; 'dig' nesne, 'du' özne zamiridir.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "da_kelime",
+   "title": "Kelime bilgisi, deyimler ve kalıp ifadeler",
+   "minutes": 6,
+   "summary": [
+    [
+     "Kelime sorusu nasıl çözülür?",
+     "Kelime sorularında boşluğun öncesi ve sonrasındaki edat, nesne ve bağlam birlikte okunur. Dancada pek çok fiil sabit bir edatla anlam kazanır: vente på (beklemek), lede efter (aramak), tænke på (düşünmek)."
+    ],
+    [
+     "Selamlaşma ve nezaket",
+     "Hej / Goddag (merhaba), Farvel (hoşça kal), Tak / Mange tak (teşekkürler), Selv tak (rica ederim, karşılık), Undskyld (özür dilerim, affedersiniz), Velbekomme (afiyet olsun) ve Tak for mad (yemek için teşekkür) sık geçer."
+    ],
+    [
+     "Kendine özgü kavramlar",
+     "hygge (sıcak, rahat bir birliktelik duygusu), frokost (öğle yemeği), smørrebrød (açık sandviç) gibi kelimeler kültürle ilişkilidir ve okuma parçalarında karşınıza çıkar."
+    ],
+    [
+     "Yalancı eşler",
+     "en time 'bir saat (süre)' demektir; 'zaman' tid, 'kez' gang'dır. glad 'mutlu', rolig 'sakin', frisk 'taze, sağlıklı' anlamındadır. Benzer görünen kelimeye güvenmeyin."
+    ],
+    [
+     "Karıştırılan fiiller",
+     "kende (kişi/yer tanımak), vide (bilgiyi bilmek), kunne (dil/beceri bilmek); synes (kişisel kanaat), tro (sanmak), tænke (düşünme eylemi); ligge/lægge, sidde/sætte, stå/stille."
+    ],
+    [
+     "Yer ve yön",
+     "Yönelme: hjem, ud, ind, op, ned. Bulunma: hjemme, ude, inde, oppe, nede. Jeg går hjem (eve gidiyorum) / Jeg er hjemme (evdeyim)."
+    ],
+    [
+     "Zaman ifadeleri",
+     "i dag, i går, i morgen, i forgårs (önceki gün), i overmorgen (öbür gün); for to år siden (iki yıl önce), om to dage (iki gün sonra), i to år (iki yıldır/iki yıl boyunca). halv tre = 2.30."
+    ],
+    [
+     "Deyim ve kalıplar",
+     "have travlt (meşgul olmak), glæde sig til (dört gözle beklemek), være ked af det (üzgün olmak), have lyst til (canı istemek), holde op med (bırakmak), finde ud af (öğrenmek, çözmek), Det kommer an på (duruma bağlı)."
+    ]
+   ],
+   "mustKnow": [
+    "en time = bir saat (süre); tid = zaman; gang = kez.",
+    "halv tre = saat iki buçuk (üçe yarım var); kvart over tre = 3.15; kvart i tre = 2.45.",
+    "kende bir kişiyi/yeri, vide bir bilgiyi, kunne bir dili/beceriyi bilmektir.",
+    "synes kişisel izlenim, tro tahmin/inanç bildirir.",
+    "hjem/hjemme: yönelme/bulunma (eve / evde).",
+    "vente på, lede efter, tænke på, passe på, være bange for, være god til.",
+    "for ... siden = ... önce; om ... = ... sonra; i ... = ... boyunca.",
+    "farmor = babaanne, mormor = anneanne; søskende = kardeşler.",
+    "Gün ve ay adları küçük harfle yazılır: mandag, januar.",
+    "Tak for mad, Velbekomme, Selv tak, Undskyld kalıplarını yerinde kullanın."
+   ],
+   "haps": [
+    {
+     "f": "en time ne demek?",
+     "b": "Bir saat (süre). 'Zaman' = tid; 'kez' = gang.",
+     "hot": true
+    },
+    {
+     "f": "Klokken er halv fem — saat kaç?",
+     "b": "4.30 (beşe yarım). kvart over fem = 5.15, kvart i fem = 4.45.",
+     "hot": true
+    },
+    {
+     "f": "kende / vide / kunne?",
+     "b": "kende: kişi/yer tanımak; vide: bilgi bilmek; kunne: dil/beceri bilmek (Jeg kan dansk)."
+    },
+    {
+     "f": "Jeg glæder mig til ...",
+     "b": "... için sabırsızlanıyorum, dört gözle bekliyorum."
+    },
+    {
+     "f": "for to år siden / om to år / i to år",
+     "b": "iki yıl önce / iki yıl sonra / iki yıl boyunca"
+    },
+    {
+     "f": "farmor / mormor / morfar",
+     "b": "babaanne / anneanne / anne tarafından dede"
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"Filmen varer to timer.\" cümlesindeki 'timer' kelimesinin anlamı nedir?",
+     "o": [
+      "zaman",
+      "kez",
+      "dakika",
+      "gün",
+      "saat (süre)"
+     ],
+     "a": 4,
+     "e": "Dancada 'en time' bir saatlik süredir; çoğulu 'timer'. 'Zaman' tid, 'kez' gang, 'dakika' minut, 'gün' dag'dır. İngilizcedeki 'time' ile karıştırılmamalıdır.",
+     "l": 1
+    },
+    {
+     "q": "'Klokken er halv ni.' cümlesinde belirtilen saat hangisidir?",
+     "o": [
+      "9.30",
+      "9.15",
+      "8.30",
+      "8.45",
+      "9.00"
+     ],
+     "a": 2,
+     "e": "halv ni 'dokuza yarım (saat) var' demektir, yani 8.30. Bu yapı Almancadaki 'halb neun' ile aynıdır; Türkçedeki 'dokuz buçuk' sanılmamalıdır. 9.15 kvart over ni, 8.45 kvart i ni olurdu.",
+     "l": 2
+    },
+    {
+     "q": "\"Jeg ___ ikke, hvor han bor.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "ved",
+      "kender",
+      "kan",
+      "synes",
+      "tror"
+     ],
+     "a": 0,
+     "e": "Bir bilginin (nerede oturduğu) bilinmesi 'vide' ile anlatılır; şimdiki zamanı 'ved'dir. 'kender' kişi ya da yer tanımak, 'kan' dil ya da beceri bilmek içindir; 'synes' ve 'tror' kanaat bildirir ve 'hvor' ile kurulan bilgi yan cümlesine uymaz.",
+     "l": 2
+    },
+    {
+     "q": "\"___ du min bror? Han arbejder også på hospitalet.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "Ved",
+      "Kan",
+      "Kender",
+      "Tror",
+      "Lærer"
+     ],
+     "a": 2,
+     "e": "Bir kişiyi tanımak 'kende' fiiliyle anlatılır: Kender du min bror? 'Ved' bilgi, 'Kan' beceri içindir; 'Tror' (sanmak) ve 'Lærer' (öğrenmek) anlamca uymaz.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 'babaanne' anlamına gelir?",
+     "o": [
+      "mormor",
+      "morfar",
+      "farfar",
+      "oldemor",
+      "farmor"
+     ],
+     "a": 4,
+     "e": "Danca akrabalık adları kelimenin yapısından çıkarılır: far + mor = babanın annesi (babaanne). mormor anneanne, morfar anne tarafından dede, farfar baba tarafından dede, oldemor büyük nine demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Vi ___ på bussen i over tyve minutter.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "ledte",
+      "ventede",
+      "tænkte",
+      "passede",
+      "lyttede"
+     ],
+     "a": 1,
+     "e": "'på' ile kullanılıp 'beklemek' anlamı veren fiil 'vente på'dır: Vi ventede på bussen. 'lede' 'efter' ile (aramak), 'lytte' 'til' ile (dinlemek) kullanılır; 'tænke på' (düşünmek) ve 'passe på' (dikkat etmek, bakmak) otobüsü yirmi dakika beklemek bağlamına uymaz.",
+     "l": 2
+    },
+    {
+     "q": "\"Jeg har ledt ___ mine nøgler hele morgenen.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "på",
+      "til",
+      "om",
+      "efter",
+      "for"
+     ],
+     "a": 3,
+     "e": "'lede efter' kalıbı 'aramak' anlamındadır. 'på', 'til', 'om', 'for' bu fiille 'aramak' anlamını vermez.",
+     "l": 2
+    },
+    {
+     "q": "'glad' kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "træt",
+      "sulten",
+      "rolig",
+      "heldig",
+      "ked af det"
+     ],
+     "a": 4,
+     "e": "glad 'mutlu, sevinçli' demektir; zıddı 'ked af det' (üzgün) olur. træt yorgun, sulten aç, rolig sakin, heldig şanslı anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "'billig' kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "ny",
+      "dyr",
+      "let",
+      "lav",
+      "god"
+     ],
+     "a": 1,
+     "e": "billig 'ucuz' demektir; zıddı 'dyr' (pahalı). ny yeni, let kolay/hafif, lav alçak, god iyi anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Jeg ___ meget til sommerferien.\" (Yaz tatilini dört gözle bekliyorum.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "glad er",
+      "holder mig",
+      "venter mig",
+      "glæder mig",
+      "håber mig"
+     ],
+     "a": 3,
+     "e": "'glæde sig til noget' kalıbı 'bir şeyi sabırsızlıkla beklemek' anlamındadır: Jeg glæder mig til ferien. Diğer seçenekler dönüşlü zamirle ya da bu edatla kurulmaz.",
+     "l": 2
+    },
+    {
+     "q": "— Tak for mad!\n— ___\nDiyalogda boşluğa en uygun karşılık hangisidir?",
+     "o": [
+      "Velbekomme.",
+      "Undskyld.",
+      "Godnat.",
+      "Skål.",
+      "Farvel."
+     ],
+     "a": 0,
+     "e": "Yemekten sonra ev sahibine 'Tak for mad' denir; ev sahibi 'Velbekomme' (afiyet olsun) diye karşılık verir. 'Undskyld' özür, 'Godnat' iyi geceler, 'Skål' şerefe, 'Farvel' hoşça kal demektir.",
+     "l": 2
+    },
+    {
+     "q": "— Mange tak for hjælpen!\n— ___\nDiyalogda boşluğa en uygun karşılık hangisidir?",
+     "o": [
+      "Tillykke.",
+      "Det er synd.",
+      "Selv tak.",
+      "God bedring.",
+      "Velkommen."
+     ],
+     "a": 2,
+     "e": "Teşekküre karşılık 'Selv tak' (asıl ben teşekkür ederim, rica ederim) ya da 'Det var så lidt' denir. 'Tillykke' tebrik, 'Det er synd' 'yazık', 'God bedring' 'geçmiş olsun', 'Velkommen' 'hoş geldiniz' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Jeg flyttede til Danmark for tre år siden.\" cümlesindeki 'for tre år siden' ifadesinin anlamı nedir?",
+     "o": [
+      "üç yıl sonra",
+      "üç yıldır",
+      "üç yıl boyunca",
+      "üç yıl önce",
+      "üç yılda bir"
+     ],
+     "a": 3,
+     "e": "'for ... siden' kalıbı geçmişte bir noktayı gösterir: üç yıl önce. 'om tre år' üç yıl sonra, 'i tre år' üç yıl boyunca/üç yıldır, 'hvert tredje år' üç yılda bir anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Jeg er ___ i dag, så jeg kan desværre ikke komme.\" (Bugün meşgulüm...) cümlesine anlamca en uygun ifade hangisidir?",
+     "o": [
+      "optaget",
+      "ledig",
+      "fri",
+      "glad",
+      "rolig"
+     ],
+     "a": 0,
+     "e": "'optaget' meşgul, dolu demektir; aynı anlam 'have travlt' ile de verilir. 'ledig' boş/serbest, 'fri' izinli/serbest, 'glad' mutlu, 'rolig' sakin anlamındadır ve 'gelemiyorum' gerekçesine uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki kelimelerden hangisi anlam bakımından diğerlerinden farklıdır?",
+     "o": [
+      "mandag",
+      "fredag",
+      "sko",
+      "søndag",
+      "onsdag"
+     ],
+     "a": 2,
+     "e": "mandag (pazartesi), fredag (cuma), søndag (pazar), onsdag (çarşamba) haftanın günleridir; 'sko' ayakkabı demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Pas ___! Gulvet er glat.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "til",
+      "efter",
+      "med",
+      "af",
+      "på"
+     ],
+     "a": 4,
+     "e": "'passe på' 'dikkat etmek' anlamındadır; emir biçimi 'Pas på!' (Dikkat et!). Diğer edatlar bu anlamı vermez.",
+     "l": 1
+    },
+    {
+     "q": "\"Jeg er ikke enig med dig.\" cümlesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "Seninle yalnız değilim.",
+      "Sana katılmıyorum.",
+      "Seni anlamıyorum.",
+      "Seninle aynı fikirdeyim.",
+      "Sana kızgın değilim."
+     ],
+     "a": 1,
+     "e": "'være enig med nogen' birine katılmak, aynı fikirde olmaktır; olumsuzu 'katılmıyorum'. 'anlamıyorum' forstår ikke, 'kızgın değilim' er ikke vred ile verilir.",
+     "l": 2
+    },
+    {
+     "q": "\"Han er meget ___ til at spille fodbold.\" (Futbol oynamakta çok iyidir.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "godt",
+      "god",
+      "gode",
+      "bedre",
+      "stærk"
+     ],
+     "a": 1,
+     "e": "'være god til noget' 'bir şeyde iyi olmak' kalıbıdır; özne tekil ve ortak cins (han) olduğundan 'god' gelir. 'godt' nötr ya da zarf, 'gode' çoğul biçimdir; 'bedre' karşılaştırmadır; 'stærk' (güçlü) 'til at' ile bu anlamı vermez.",
+     "l": 3
+    },
+    {
+     "q": "\"Jeg har ___ til en kop te.\" (Canım bir fincan çay istiyor.) cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "brug",
+      "ret",
+      "travlt",
+      "lyst",
+      "tid"
+     ],
+     "a": 3,
+     "e": "'have lyst til' canı istemek demektir. 'have brug for' ihtiyacı olmak, 'have ret' haklı olmak, 'have travlt' meşgul olmak, 'have tid til' vakti olmak anlamındadır; 'canım istiyor' anlamını yalnız 'lyst' verir.",
+     "l": 2
+    },
+    {
+     "q": "\"Hun holdt op med at ryge sidste år.\" cümlesinin Türkçe anlamı hangisidir?",
+     "o": [
+      "Geçen yıl sigarayı bıraktı.",
+      "Geçen yıl sigaraya başladı.",
+      "Geçen yıl sigarayı azalttı.",
+      "Geçen yıl sigara içmeye devam etti.",
+      "Geçen yıl sigarayı bırakmaya çalıştı."
+     ],
+     "a": 0,
+     "e": "'holde op med' bir alışkanlığı bırakmak, bir şeyi kesmektir. 'başlamak' begynde at, 'azaltmak' skære ned på, 'devam etmek' fortsætte med, 'çalışmak' prøve at ile verilirdi.",
+     "l": 2
+    },
+    {
+     "q": "\"Vi skal finde ___ af, hvad vi skal lave i weekenden.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "op",
+      "ind",
+      "ned",
+      "over",
+      "ud"
+     ],
+     "a": 4,
+     "e": "'finde ud af' bir şeyi bulup çıkarmak, öğrenmek, karara bağlamak anlamındadır. 'finde op/ind/ned/over' bu anlamda kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "\"Jeg er træt, så jeg går ___ nu.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "hjemme",
+      "hjemmet",
+      "hjem",
+      "hjemad",
+      "hjemlig"
+     ],
+     "a": 2,
+     "e": "Hareket fiili (gå) ile yönelme bildirilir: gå hjem (eve gitmek). 'hjemme' bulunma (evde), 'hjemmet' belirli isim (yuva), 'hjemlig' ise 'ev gibi, evcimen' anlamında sıfattır; 'hjemad' 'eve doğru' anlamında ve bu kalıpta doğal değildir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+     "o": [
+      "en læge – hemşire",
+      "en lærer – öğretmen",
+      "en kok – aşçı",
+      "en tandlæge – diş hekimi",
+      "en advokat – avukat"
+     ],
+     "a": 0,
+     "e": "'en læge' doktor demektir; hemşire 'en sygeplejerske'dir. Diğer eşleştirmeler doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "\"Det kommer an på vejret.\" cümlesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hava güzelleşiyor.",
+      "Hava kötüleşecek.",
+      "Havaya bağlı.",
+      "Hava hakkında konuşuyor.",
+      "Havayı umursamıyorum."
+     ],
+     "a": 2,
+     "e": "'Det kommer an på ...' kalıbı '... bağlı, duruma göre değişir' anlamındadır. Diğer seçenekler kalıbın anlamını karşılamaz.",
+     "l": 3
+    },
+    {
+     "q": "\"Undskyld, jeg kommer for sent.\" cümlesinde 'for sent' ifadesinin anlamı nedir?",
+     "o": [
+      "erken",
+      "zamanında",
+      "sık sık",
+      "hemen",
+      "geç (gecikmiş olarak)"
+     ],
+     "a": 4,
+     "e": "'for sent' 'çok geç, geç kalmış olarak' demektir; 'erken' tidligt, 'zamanında' til tiden, 'sık sık' ofte, 'hemen' straks ile verilir.",
+     "l": 1
+    },
+    {
+     "q": "\"Jeg er ___ for hunde, fordi en hund bed mig, da jeg var lille.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "glad",
+      "bange",
+      "stolt",
+      "træt",
+      "interesseret"
+     ],
+     "a": 1,
+     "e": "'være bange for' -den korkmak anlamındadır; gerekçe (bir köpek beni ısırdı) korkuyu destekler. 'glad for' hoşlanmak, 'stolt af' gurur duymak, 'træt af' bıkmak; 'interesseret' 'i' edatıyla kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "\"Jeg ___, at det bliver regnvejr i morgen, men jeg er ikke sikker.\" cümlesinde boşluğa en uygun fiil hangisidir?",
+     "o": [
+      "synes",
+      "ved",
+      "kender",
+      "tror",
+      "husker"
+     ],
+     "a": 3,
+     "e": "Emin olunmayan bir tahmin 'tro' (sanmak) ile anlatılır; cümlenin devamı 'emin değilim' diyor. 'synes' kişisel deneyime dayalı kanaattir ve gelecekteki hava için kullanılmaz; 'ved' kesin bilgi bildirir ve 'emin değilim' ile çelişir; 'kender' ve 'husker' anlamca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "\"Min søster studerer medicin på universitetet.\" cümlesindeki 'studerer' fiiline anlamca en yakın Türkçe karşılık hangisidir?",
+     "o": [
+      "ders veriyor",
+      "çalışıyor (işte)",
+      "araştırıyor",
+      "mezun oldu",
+      "üniversitede okuyor"
+     ],
+     "a": 4,
+     "e": "'studere' üniversite düzeyinde öğrenim görmektir. 'ders vermek' undervise, 'işte çalışmak' arbejde, 'araştırmak' forske, 'mezun olmak' blive færdig / tage eksamen ile verilir.",
+     "l": 1
+    },
+    {
+     "q": "\"Hvordan har du det?\" sorusuna verilecek en uygun cevap hangisidir?",
+     "o": [
+      "Jeg hedder Ali.",
+      "Jeg har det fint, tak.",
+      "Jeg kommer fra Tyrkiet.",
+      "Det har jeg ikke.",
+      "Jeg er 25 år."
+     ],
+     "a": 1,
+     "e": "'Hvordan har du det?' 'Nasılsın?' demektir; cevap 'Jeg har det fint/godt, tak.' olur. Diğer seçenekler isim, memleket ve yaş sorularının cevabıdır; 'Det har jeg ikke' 'Ondan bende yok' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Om vinteren bliver det mørkt tidligt.\" cümlesinin Türkçe anlamı hangisidir?",
+     "o": [
+      "Kışın hava geç kararır.",
+      "Bu kış hava erken karardı.",
+      "Kış erken başlar.",
+      "Kışın hava erken kararır.",
+      "Kışın hava erkenden ağarır."
+     ],
+     "a": 3,
+     "e": "'om vinteren' 'kışları, kışın' (genel olarak) demektir; 'mørkt' karanlık, 'tidligt' erken. 'Bu kış' i vinter / denne vinter olurdu; 'ağarmak' blive lyst ile verilir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "da_ceviri",
+   "title": "Çeviri: Türkçe ↔ Danca",
+   "minutes": 6,
+   "summary": [
+    [
+     "Soru tipi",
+     "Çeviri sorularında bir cümlenin en yakın anlamlı karşılığı istenir: Türkçeden Dancaya ya da Dancadan Türkçeye. Doğru seçenek anlamı eksiksiz ve fazlasız aktarır; çeldiriciler çoğunlukla tek bir öğeyi bozar."
+    ],
+    [
+     "Kontrol listesi",
+     "Her seçenekte sırayla zaman, olumluluk/olumsuzluk, özne (kim), nesne (ne/kimi), yer-yön, sayı (tekil/çoğul), derece (daha/en) ve kiplik (-ebilmek, -meli) karşılaştırılır."
+    ],
+    [
+     "Zaman eşleştirmesi",
+     "-dı → geçmiş (gik, spiste); -mış/-dı (zamansız) → perfekt (har spist); -mıştı → pluperfekt (havde spist); -ecek → vil/skal/kommer til at ya da şimdiki zaman + zarf; -ıyordu → geçmiş zaman (sad og læste)."
+    ],
+    [
+     "Kiplik",
+     "kan = -ebilir; skal = -ecek/-meli; må = -ebilir (izin) / må ikke = yasak; bør = -meli (tavsiye); behøver ikke = gerekmez; plejer at = -ir (alışkanlık)."
+    ],
+    [
+     "Bağlaç ve mantık",
+     "fordi (çünkü), selvom (-e rağmen), hvis (eğer), om (-ip -mediğini), mens (iken), før (önce), efter at (sonra), så (bu yüzden). Mantık yönü ters çevrilen seçenek elenir."
+    ],
+    [
+     "Edilgen ve dolaylı anlatım",
+     "-s edilgeni ve blive + ortaç Türkçede -ılır/-ıldı ile karşılanır. Han sagde, at... → '... dedi' ya da '...-dığını söyledi'."
+    ],
+    [
+     "Danca söz dizimi",
+     "Türkçe cümleyi Dancaya çevirirken V2 kuralını kontrol edin: başta zarf ya da yan cümle varsa fiil hemen ardından gelir. Yan cümlede ikke fiilden önce yer alır."
+    ],
+    [
+     "Strateji",
+     "Önce uzun seçenekleri değil ana yüklemi karşılaştırın; yüklemi doğru olan iki üç seçenek kalınca ayrıntıya (nesne, zarf, sayı) inin."
+    ]
+   ],
+   "mustKnow": [
+    "Doğru çeviri anlamı eksiksiz ve fazlasız aktarır.",
+    "Zaman, olumsuzluk, kişi ve sayı en sık bozulan dört öğedir.",
+    "plejer at + mastar = alışkanlık (genellikle ...ir).",
+    "må ikke = yasak; behøver ikke = gerekmez.",
+    "for ... siden = önce; om = sonra; i = boyunca.",
+    "selvom = -e rağmen; fordi = çünkü; derfor/så = bu yüzden.",
+    "Jo mere ..., desto ... = ne kadar ... o kadar ...",
+    "blive + ortaç / -s = edilgen (-ıldı / -ılır).",
+    "Danca cümlede V2 ve yan cümlede ikke+fiil kontrol edilir."
+   ],
+   "haps": [
+    {
+     "f": "'Genellikle yedide kalkarım.' Danca?",
+     "b": "Jeg plejer at stå op klokken syv.",
+     "hot": true
+    },
+    {
+     "f": "'Burada sigara içmek yasaktır.' Danca?",
+     "b": "Man må ikke ryge her.",
+     "hot": true
+    },
+    {
+     "f": "'Yağmur yağmasına rağmen yürüyüşe çıktık.' Danca?",
+     "b": "Selvom det regnede, gik vi en tur."
+    },
+    {
+     "f": "'Hvis jeg havde tid, ville jeg hjælpe dig.' Türkçe?",
+     "b": "Vaktim olsaydı sana yardım ederdim."
+    },
+    {
+     "f": "'Jo mere jeg læser, desto bedre forstår jeg.' Türkçe?",
+     "b": "Ne kadar çok okursam o kadar iyi anlarım."
+    },
+    {
+     "f": "'Ev geçen yıl satıldı.' Danca?",
+     "b": "Huset blev solgt sidste år."
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"Dün akşam arkadaşlarımla bir restorana gittik.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "I aften går vi på restaurant med mine venner.",
+      "I går aftes gik mine venner på restaurant.",
+      "I går aftes gik vi ikke på restaurant med mine venner.",
+      "Hver aften går vi på restaurant med mine venner.",
+      "I går aftes gik vi på restaurant med mine venner."
+     ],
+     "a": 4,
+     "e": "Doğru çeviri geçmiş zamanı (gik), özneyi (vi), birlikte olunan kişileri (med mine venner) ve olumlu anlamı korur. Diğer seçenekler zamanı (i aften, hver aften), özneyi (mine venner) ya da olumluluğu bozar.",
+     "l": 1
+    },
+    {
+     "q": "\"Min datter har boet i Tyskland i tre år.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kızım üç yıl önce Almanya'da yaşıyordu.",
+      "Kızım üç yıldır Almanya'da yaşıyor.",
+      "Kızım üç yıl sonra Almanya'ya taşınacak.",
+      "Kızım Almanya'da üç ay yaşadı.",
+      "Oğlum üç yıldır Almanya'da yaşıyor."
+     ],
+     "a": 1,
+     "e": "'har boet ... i tre år' şimdiye kadar süren durumu anlatır: üç yıldır yaşıyor. 'for tre år siden' üç yıl önce, 'om tre år' üç yıl sonra olurdu; 'måneder' ay, 'søn' oğul demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu kitabı okudun mu?\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Læser du denne bog?",
+      "Skal du læse denne bog?",
+      "Har du købt denne bog?",
+      "Har du læst denne bog?",
+      "Har du læst disse bøger?"
+     ],
+     "a": 3,
+     "e": "Zamanı belirtilmemiş geçmiş deneyim perfektle sorulur: Har du læst...? 'Læser du' şimdiki zaman, 'Skal du læse' gelecek, 'købt' satın almak, 'disse bøger' çoğuldur.",
+     "l": 1
+    },
+    {
+     "q": "\"Hun kan desværre ikke komme til mødet i morgen.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Neyse ki yarınki toplantıya gelebiliyor.",
+      "Maalesef dünkü toplantıya gelemedi.",
+      "Maalesef yarınki toplantıya gelmek istemiyor.",
+      "Maalesef yarınki toplantıya gelmek zorunda değil.",
+      "Maalesef yarınki toplantıya gelemiyor."
+     ],
+     "a": 4,
+     "e": "'kan ikke' gelememe (olanaksızlık), 'desværre' maalesef, 'i morgen' yarın demektir. 'vil ikke' istememe, 'behøver ikke' zorunlu olmama bildirir; 'heldigvis' neyse ki, 'i går' dün olurdu.",
+     "l": 1
+    },
+    {
+     "q": "\"Kardeşim benden üç yaş büyük.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Min bror er tre år yngre end mig.",
+      "Min bror er tre år ældre end mig.",
+      "Min bror er tre år gammel.",
+      "Jeg er tre år ældre end min bror.",
+      "Min bror er den ældste i familien."
+     ],
+     "a": 1,
+     "e": "Karşılaştırmanın yönü (kardeşim > ben) ve derece (ældre end) korunmalıdır. 'yngre' küçük, 'tre år gammel' üç yaşında demektir; C yönü tersine çevirir; E üstünlük derecesi kullanır.",
+     "l": 1
+    },
+    {
+     "q": "\"Vi plejer at spise morgenmad sammen om søndagen.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu pazar birlikte kahvaltı edeceğiz.",
+      "Pazar günleri hiç birlikte kahvaltı etmeyiz.",
+      "Pazar günleri genellikle birlikte akşam yemeği yeriz.",
+      "Pazar günleri genellikle birlikte kahvaltı ederiz.",
+      "Geçen pazar birlikte kahvaltı ettik."
+     ],
+     "a": 3,
+     "e": "'plejer at' alışkanlık (genellikle ...riz), 'om søndagen' pazar günleri, 'morgenmad' kahvaltı demektir. Diğer seçenekler zamanı, öğünü ya da olumluluğu değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Eğer yarın hava güzel olursa sahile gideceğiz.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Hvis vejret er godt i morgen, tager vi til stranden.",
+      "Hvis vejret var godt i går, tog vi til stranden.",
+      "Selvom vejret er godt i morgen, tager vi ikke til stranden.",
+      "Om vejret er godt i morgen, ved vi ikke.",
+      "Fordi vejret er godt i dag, tager vi til stranden."
+     ],
+     "a": 0,
+     "e": "Gelecekle ilgili şart 'hvis' + şimdiki zaman ile kurulur; ana cümlede V2 gereği fiil (tager) özneden önce gelir. B geçmiş, C karşıtlık, D dolaylı soru, E sebep bildirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Selvom han var meget træt, blev han på arbejdet til klokken ti.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çok yorgun olduğu için saat onda işten çıktı.",
+      "Çok yorgun olduğu için saat ona kadar evde kaldı.",
+      "Çok yorgun olmasına rağmen saat ona kadar işte kaldı.",
+      "Çok yorgun değildi, bu yüzden saat ona kadar işte kaldı.",
+      "Çok yorgun olmasına rağmen saat onda işe gitti."
+     ],
+     "a": 2,
+     "e": "'Selvom' (-e rağmen) karşıtlık kurar; 'blev på arbejdet til klokken ti' 'saat ona kadar işte kaldı' demektir. A ve B sebep ilişkisi kurar; C olumsuzluk ekler; E 'kalmak' yerine 'gitmek' der.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu bina yüz yıl önce inşa edildi.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Denne bygning bliver bygget om hundrede år.",
+      "Denne bygning har stået her i hundrede år.",
+      "De byggede denne bygning i hundrede år.",
+      "Denne bygning blev bygget for hundrede år siden.",
+      "Denne bygning blev revet ned for hundrede år siden."
+     ],
+     "a": 3,
+     "e": "Geçmişte edilgen: blev bygget (inşa edildi); 'for ... siden' önce. A gelecek, B 'yüz yıldır burada duruyor', C 'yüz yıl boyunca inşa ettiler', E 'yıkıldı' anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "\"Lægen sagde, at jeg skulle drikke mere vand.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Doktor daha fazla su içmem gerektiğini söyledi.",
+      "Doktor daha az su içmemi söyledi.",
+      "Doktor bana su içip içmediğimi sordu.",
+      "Doktor daha fazla su içtiğini söyledi.",
+      "Hemşire daha fazla su içmem gerektiğini söyledi."
+     ],
+     "a": 0,
+     "e": "Dolaylı anlatımda 'skulle' gereklilik bildirir: içmem gerektiğini söyledi. 'mere' daha fazla, 'lægen' doktor demektir. B miktarı, C fiili (sormak), D özneyi ve kipliği, E kişiyi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ne zaman Danca öğrenmeye başladın?\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Hvorfor begyndte du at lære dansk?",
+      "Hvornår holdt du op med at lære dansk?",
+      "Hvornår begyndte du at lære dansk?",
+      "Hvor længe har du lært dansk?",
+      "Hvornår begynder du at lære dansk?"
+     ],
+     "a": 2,
+     "e": "'Ne zaman' hvornår; 'başladın' geçmiş zaman (begyndte). A 'neden', B 'bıraktın', C 'ne kadar süredir', E şimdiki/gelecek zaman bildirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Det er ikke nødvendigt at bestille bord på forhånd.\" cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Man må ikke bestille bord på forhånd.",
+      "Man skal bestille bord på forhånd.",
+      "Man kan ikke bestille bord.",
+      "Det er umuligt at få et bord.",
+      "Man behøver ikke at bestille bord på forhånd."
+     ],
+     "a": 4,
+     "e": "'Det er ikke nødvendigt' 'gerekli değil' demektir; 'behøver ikke' aynı anlamı verir. 'må ikke' yasak, 'skal' zorunluluk, 'kan ikke' olanaksızlık bildirir; E anlamı tamamen değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Kopenhag'a ilk kez geldiğimde hiç Danca bilmiyordum.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Når jeg kommer til København, kan jeg tale dansk.",
+      "Da jeg kom til København første gang, kunne jeg slet ikke dansk.",
+      "Da jeg kom til København første gang, talte jeg flydende dansk.",
+      "Før jeg kom til København, lærte jeg dansk.",
+      "Da jeg kom til København første gang, kendte jeg ingen danskere."
+     ],
+     "a": 1,
+     "e": "Geçmişteki tek olay 'da' ile; dil bilmek 'kunne' ile; 'hiç' 'slet ikke' ile verilir. A zamanı, B olumsuzluğu, C olay sırasını, E nesneyi (Danimarkalı tanımamak) değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Jo ældre man bliver, desto mere værdsætter man sin familie.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "İnsan yaşlandıkça ailesinden uzaklaşır.",
+      "İnsan yaşlandıkça ailesinin değerini daha çok bilir.",
+      "Gençken insan ailesinin değerini bilmez.",
+      "İnsan ailesi sayesinde daha uzun yaşar.",
+      "Yaşlılar ailelerine daha çok değer verilmesini ister."
+     ],
+     "a": 1,
+     "e": "'Jo ... desto ...' 'ne kadar ..., o kadar ...' (-dıkça) yapısıdır; 'værdsætte' değer vermek demektir. B ters anlam verir; C cümlede olmayan bir yargı ekler; D sebep-sonuç kurar; E edilgen ve farklı bir istek anlatır.",
+     "l": 3
+    },
+    {
+     "q": "\"Toplantı iptal edildiği için evde kaldım.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Jeg blev hjemme, selvom mødet ikke var aflyst.",
+      "Mødet blev aflyst, fordi jeg blev hjemme.",
+      "Jeg tog til mødet, selvom jeg ville blive hjemme.",
+      "Jeg blev hjemme, fordi mødet var blevet aflyst.",
+      "Jeg blev hjemme, hvis mødet blev aflyst."
+     ],
+     "a": 3,
+     "e": "Sebep 'fordi' ile, toplantının daha önce iptal edilmiş olması pluperfekt edilgenle (var blevet aflyst) verilir. B karşıtlık, C sebep-sonucu ters çevirir, D farklı bir olay anlatır, E şart bildirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Jeg havde lige sat mig, da telefonen ringede.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Daha yeni oturmuştum ki telefon çaldı.",
+      "Telefon çalınca hemen oturdum.",
+      "Oturmadan önce telefon çaldı.",
+      "Oturduğumda telefonu aradım.",
+      "Telefon çaldığı için oturamadım."
+     ],
+     "a": 0,
+     "e": "'havde lige sat mig' 'daha yeni oturmuştum' (pluperfekt + lige), 'da telefonen ringede' 'telefon çaldığında' demektir. B ve C olay sırasını, D özneyi ve fiili, E sebep ilişkisini değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu müzede fotoğraf çekmek yasaktır.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Man behøver ikke tage billeder på dette museum.",
+      "Man kan tage billeder på dette museum.",
+      "Man skal tage billeder på dette museum.",
+      "Man må gerne tage billeder på dette museum.",
+      "Man må ikke tage billeder på dette museum."
+     ],
+     "a": 4,
+     "e": "Yasak 'må ikke' ile verilir. 'behøver ikke' gerekmez, 'kan' -ebilir, 'skal' zorunlu, 'må gerne' serbesttir anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "\"Han spurgte mig, om jeg ville med i biografen.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sinemaya gelirsem sevineceğini söyledi.",
+      "Benimle sinemaya gitmek istediğini söyledi.",
+      "Sinemaya onunla gelmek isteyip istemediğimi sordu.",
+      "Sinemaya gidip gitmediğimi sordu.",
+      "Sinemaya gitmememi istedi."
+     ],
+     "a": 2,
+     "e": "'spurgte, om' 'olup olmadığını sordu' anlamındadır; 'ville med' 'birlikte gelmek istemek'. B ve C fiili 'söyledi'ye çevirir; D 'istemek' kipliğini düşürür; E farklı bir istek anlatır.",
+     "l": 2
+    },
+    {
+     "q": "\"Hızlı yürüdük ama yine de treni kaçırdık.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Vi gik hurtigt, men alligevel nåede vi ikke toget.",
+      "Vi gik hurtigt, så vi nåede toget.",
+      "Vi gik langsomt, og derfor nåede vi ikke toget.",
+      "Fordi vi gik hurtigt, nåede vi toget.",
+      "Vi gik hurtigt for at nå toget, og det lykkedes."
+     ],
+     "a": 0,
+     "e": "'ama yine de' 'men alligevel' ile verilir; 'treni kaçırmak' 'ikke nå toget'tır. Alligevel başa geldiği için V2 gereği fiil (nåede) özneden önce gelir. B ve D treni yakaladıklarını, C yavaş yürüdüklerini, E başardıklarını söyler.",
+     "l": 2
+    },
+    {
+     "q": "\"Det var første gang, jeg havde set sne.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Karı ilk kez göreceğim.",
+      "İlk karı hiç görmedim.",
+      "Kar gördüğüm ilk seferdi.",
+      "Kar hiç yağmamıştı.",
+      "Karı her yıl görürdüm."
+     ],
+     "a": 2,
+     "e": "'første gang' ilk kez, 'havde set' görmüştüm; cümle 'ilk kez kar görmüştüm / kar gördüğüm ilk seferdi' anlamını verir. B gelecek, C olumsuz, D farklı özne, E alışkanlık bildirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Ödevini bitirmeden televizyon izleyemezsin.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Du må gerne se fjernsyn, mens du laver lektier.",
+      "Du skal se fjernsyn, før du laver dine lektier.",
+      "Du kan se fjernsyn, efter at du har set dine lektier.",
+      "Du så fjernsyn, før du var færdig med dine lektier.",
+      "Du må ikke se fjernsyn, før du er færdig med dine lektier."
+     ],
+     "a": 4,
+     "e": "'-meden' 'før' (önce) ile; 'izleyemezsin' (izin yok) 'må ikke' ile verilir; 'være færdig med' bitirmektir. B izin verir, C zorunlu kılar, D fiili ve anlamı bozar, E geçmişte olmuş bir olayı anlatır.",
+     "l": 3
+    },
+    {
+     "q": "\"Det er lettere sagt end gjort.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yapılması söylenmesinden kolaydır.",
+      "Söylemesi yapmasından kolay.",
+      "Bunu söylemek de yapmak da zordur.",
+      "Söylediğini hemen yaptı.",
+      "Söylenen her şey yapılmalıdır."
+     ],
+     "a": 1,
+     "e": "Kalıp 'söylemek yapmaktan kolaydır' anlamına gelir; Türkçedeki 'söylemesi kolay' deyimine yakındır. B karşılaştırmanın yönünü tersine çevirir; C, D, E farklı anlamlar verir.",
+     "l": 3
+    },
+    {
+     "q": "\"İki saattir seni bekliyorum!\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Jeg ventede på dig for to timer siden!",
+      "Jeg venter på dig om to timer!",
+      "Jeg har ledt efter dig i to timer!",
+      "Jeg har ventet på dig i to timer!",
+      "Du har ventet på mig i to timer!"
+     ],
+     "a": 3,
+     "e": "Şimdiye kadar süren eylem perfekt + 'i' ile verilir: har ventet ... i to timer. B 'iki saat önce', C 'iki saat sonra' der; D 'aramak' fiilini, E kişileri değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Hvis jeg var dig, ville jeg tage imod tilbuddet.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Senin yerinde olsam teklifi reddederdim.",
+      "Teklifi kabul ettiğin için seni anlıyorum.",
+      "Eğer teklifi kabul edersen seninle gelirim.",
+      "Teklifi kabul etmeni istemiyorum.",
+      "Senin yerinde olsam teklifi kabul ederdim."
+     ],
+     "a": 4,
+     "e": "'Hvis jeg var dig, ville jeg ...' gerçek dışı şart ve öğüt kalıbıdır: 'Senin yerinde olsam ...rdım.' 'tage imod' kabul etmektir. B anlamı tersine çevirir; C, D, E farklı yapılar ve anlamlar içerir.",
+     "l": 2
+    },
+    {
+     "q": "\"Annem her sabah işe bisikletle gider.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Min mor kører bil på arbejde hver morgen.",
+      "Min mor cykler på arbejde hver morgen.",
+      "Min mor cyklede på arbejde i morges.",
+      "Min far cykler på arbejde hver morgen.",
+      "Min mor cykler aldrig på arbejde."
+     ],
+     "a": 1,
+     "e": "'cykle' bisiklete binmek; 'hver morgen' her sabah; şimdiki/geniş zaman 'cykler'. B araçla, C 'bu sabah' ve geçmiş, D kişi, E olumsuzluk bakımından farklıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Bøgerne skal afleveres senest på fredag.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kitaplar cuma gününden sonra teslim edilebilir.",
+      "Kitapları cuma günü ödünç alabilirsiniz.",
+      "Kitaplar geçen cuma teslim edildi.",
+      "Kitapların en geç cuma günü teslim edilmesi gerekiyor.",
+      "Kitapların en erken cuma günü teslim edilmesi gerekiyor."
+     ],
+     "a": 3,
+     "e": "'skal afleveres' teslim edilmeli (edilgen + zorunluluk), 'senest' en geç, 'på fredag' (bu/gelecek) cuma demektir. B ve E zaman sınırını, C fiili, D zamanı bozar.",
+     "l": 2
+    },
+    {
+     "q": "\"Gençken çok seyahat ederdim.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Da jeg var ung, rejste jeg meget.",
+      "Når jeg bliver gammel, vil jeg rejse meget.",
+      "Da jeg var ung, rejste jeg ikke meget.",
+      "Jeg rejser meget, fordi jeg er ung.",
+      "Da jeg var ung, ville jeg gerne rejse meget."
+     ],
+     "a": 0,
+     "e": "Geçmişteki dönem 'da' ile, geçmiş alışkanlık Dancada düz geçmiş zamanla (rejste) verilir. B gelecek, C olumsuz, D sebep ve şimdiki zaman, E 'isterdim' anlamı verir.",
+     "l": 3
+    },
+    {
+     "q": "\"Jeg har glemt, hvad hun hedder.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Onun adını hatırlıyorum.",
+      "Onun adını bilmiyordum.",
+      "Onun adını unuttum.",
+      "Ona adını sormayı unuttum.",
+      "Benim adımı unuttu."
+     ],
+     "a": 2,
+     "e": "'har glemt' unuttum, 'hvad hun hedder' adının ne olduğu demektir. B ters anlam, C farklı zaman, D ek bir eylem (sormak), E özne ve nesne değişikliği içerir.",
+     "l": 1
+    },
+    {
+     "q": "— Undskyld, hvor ligger banegården?\n— ___\nDiyaloğu en uygun biçimde tamamlayan cevap hangisidir?",
+     "o": [
+      "Toget kører klokken ti.",
+      "Ja, jeg kan godt lide tog.",
+      "Jeg har aldrig været i Danmark.",
+      "Gå ligeud, og drej til venstre ved kirken.",
+      "Den koster hundrede kroner."
+     ],
+     "a": 3,
+     "e": "Soru garın yerini (nerede?) soruyor; uygun cevap yol tarifidir: 'Dümdüz gidin ve kilisenin yanından sola dönün.' Diğer seçenekler saat, beğeni, deneyim ve fiyat bildirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Hun er vant til at arbejde om natten.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Geceleri çalışmaya alışkındır.",
+      "Geceleri çalışmak zorunda kalıyor.",
+      "Geceleri çalışmaktan hoşlanmıyor.",
+      "Bu gece çalışmayı planlıyor.",
+      "Gece çalışmaya alışmaya çalışıyor."
+     ],
+     "a": 0,
+     "e": "'være vant til' bir şeye alışkın olmaktır; 'om natten' geceleri. B zorunluluk, C hoşlanmama, D tek bir gece ve plan, E 'alışmaya çalışmak' anlamı verir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu konuyu öğretmenine sormalısın.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Du må ikke spørge din lærer om det.",
+      "Din lærer bør spørge dig om det.",
+      "Du bør spørge din lærer om det.",
+      "Du spurgte din lærer om det.",
+      "Du behøver ikke spørge din lærer om det."
+     ],
+     "a": 2,
+     "e": "Tavsiye 'bør' (-meli) ile verilir; 'spørge nogen om noget' birine bir şeyi sormaktır. B yasak, C özne-nesne yer değiştirmesi, D geçmiş olay, E gereksizlik bildirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Om sommeren er der lyst til langt ud på aftenen i Danmark.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Danimarka'da yazın hava erken kararır.",
+      "Danimarka'da kışın akşamlar uzundur.",
+      "Danimarka'da yaz akşamları serin geçer.",
+      "Danimarka'da yazın akşam yürüyüşleri yapılır.",
+      "Danimarka'da yazın akşamın geç saatlerine kadar hava aydınlıktır."
+     ],
+     "a": 4,
+     "e": "'Om sommeren' yazın, 'lyst' aydınlık, 'til langt ud på aftenen' akşamın geç saatlerine kadar demektir. B ters anlam, C mevsim, D sıcaklık, E farklı bir yargı bildirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Ali Danca konuşuyor, ama yazmakta zorlanıyor.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Ali taler ikke dansk, men han kan skrive det.",
+      "Ali taler dansk, men han har svært ved at skrive det.",
+      "Ali taler dansk, og han skriver det også let.",
+      "Ali skriver dansk, men han har svært ved at tale det.",
+      "Ali taler dansk, fordi han skriver det hver dag."
+     ],
+     "a": 1,
+     "e": "'have svært ved' -mekte zorlanmaktır; 'men' karşıtlık. B olumsuzluk ekler, C karşıtlığı kaldırır, D becerileri yer değiştirir, E sebep ilişkisi kurar.",
+     "l": 2
+    },
+    {
+     "q": "\"Det er ikke til at tro!\" ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Buna inanıyorum!",
+      "İnanılır gibi değil!",
+      "İnanmak zorundasın!",
+      "Kimse inanmadı!",
+      "Buna inanmamalısın!"
+     ],
+     "a": 1,
+     "e": "'Det er ikke til at tro' şaşkınlık bildiren kalıptır: 'inanılacak gibi değil'. Diğer seçenekler inanç, zorunluluk, geçmiş olay ve uyarı bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Danca cümlelerden hangisi \"Kopenhag'da yaşayan teyzemi ziyaret ettim.\" cümlesinin doğru karşılığıdır?",
+     "o": [
+      "Jeg besøger min moster, som bor i København.",
+      "Min moster, som bor i København, besøgte mig.",
+      "Jeg besøgte min moster, som boede i Aarhus.",
+      "Jeg besøgte min moster, som bor i København.",
+      "Jeg besøgte min farmor, som bor i København."
+     ],
+     "a": 3,
+     "e": "Geçmiş (besøgte), nesne (min moster: teyzem, annenin kız kardeşi) ve ilgi cümlesi (som bor i København) korunmalıdır. B zaman, C özne-nesne, D yer, E kişi bakımından farklıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Kom ind og sæt dig, maden er snart klar!\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Gir de otur, yemek birazdan hazır!",
+      "Dışarı çık, yemek hazır değil!",
+      "İçeri gel, yemek soğudu!",
+      "Otur da yemeği hazırla!",
+      "Gelmeden önce yemeği hazırla!"
+     ],
+     "a": 0,
+     "e": "'Kom ind' içeri gel, 'sæt dig' otur, 'snart klar' birazdan hazır demektir. B yönü ve durumu, C yemeğin durumunu, D ve E eylemi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Hiçbir şey söylemeden odadan çıktı.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Han gik ind i værelset og sagde noget.",
+      "Han sagde noget, før han gik ud af værelset.",
+      "Han blev i værelset uden at sige noget.",
+      "Han gik ud af værelset, fordi han ikke måtte sige noget.",
+      "Han gik ud af værelset uden at sige noget."
+     ],
+     "a": 4,
+     "e": "'-meden' 'uden at' + mastar ile verilir; 'gå ud af' -den çıkmak. B yön ve olumsuzluk, C söyleme eylemi, D 'kaldı', E sebep ilişkisi bakımından farklıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"I Danmark bruger mange mennesker cyklen hver dag, både når det regner, og når solen skinner.\" Bu cümleye anlamca en yakın Türkçe ifade hangisidir?",
+     "o": [
+      "Danimarka'da insanlar yalnız güneşli günlerde bisiklete biner.",
+      "Danimarka'da yağmur yağdığında kimse bisiklet kullanmaz.",
+      "Danimarka'da pek çok insan yağmurda da güneşte de her gün bisiklet kullanır.",
+      "Danimarka'da çok az kişi bisiklet kullanır.",
+      "Danimarka'da bisiklet yağmurlu günlerde daha az kullanılır."
+     ],
+     "a": 2,
+     "e": "'både ... og ...' 'hem ... hem ...' anlamındadır: hem yağmurda hem güneşte. B ve C yağmurlu günleri dışarıda bırakır, D 'mange'yi tersine çevirir, E metinde olmayan bir karşılaştırma ekler.",
+     "l": 1
+    },
+    {
+     "q": "\"Saat kaçta başlayacağını bilmiyorum.\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Jeg ved ikke, hvornår det begynder.",
+      "Jeg ved, hvornår det begynder.",
+      "Jeg ved ikke, hvorfor det begynder.",
+      "Jeg kender ikke, hvornår det begynder.",
+      "Hvornår begynder det ikke?"
+     ],
+     "a": 0,
+     "e": "Bilgi bilmek 'vide' ile; dolaylı soruda soru sözcüğü (hvornår) + özne + fiil dizilişi kullanılır. B olumsuzluğu, C soru sözcüğünü değiştirir; D'de 'kende' bilgi için kullanılamaz; E doğrudan ve olumsuz soru kurar.",
+     "l": 2
+    },
+    {
+     "q": "\"Kahve mi istersin, çay mı?\" cümlesinin Danca karşılığı hangisidir?",
+     "o": [
+      "Vil du have kaffe og te?",
+      "Drikker du ikke kaffe eller te?",
+      "Vil du have kaffe eller te?",
+      "Vil du lave kaffe eller te?",
+      "Ville du have kaffe i går?"
+     ],
+     "a": 2,
+     "e": "Seçenek sunan soru 'eller' (veya) ile kurulur; 'ville have' istemektir. A 've' ile ikisini birden sunar; B olumsuz ve alışkanlık sorusudur; D 'yapmak' fiilini kullanır; E geçmiş zamanlıdır ve çayı içermez.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1556 @@
+{
+ "id": "arnavutca",
+ "name": "Arnavutça",
+ "color": "0xFF9F1239",
+ "topics": [
+  {
+   "id": "sq_gramer",
+   "title": "Temel dil bilgisi: tanımlık, hâller, fiil",
+   "minutes": 6,
+   "summary": [
+    [
+     "Alfabe ve okunuş",
+     "Arnavutça 36 harfli Latin alfabesiyle yazılır. Dikkat: ë (ı'ya yakın), c (ts), ç (ç), q (ky), gj (gy), x (dz), xh (c), y (ü), zh (j), j (y). Dh ve th İngilizcedeki 'this' ve 'think' seslerine benzer."
+    ],
+    [
+     "Sonek tanımlık",
+     "Belirlilik isme eklenen tanımlıkla gösterilir: mal → mali, qytet → qyteti, shok → shoku, vajzë → vajza, shtëpi → shtëpia. Belirsizlik një ile verilir: një libër."
+    ],
+    [
+     "Hâller",
+     "Beş hâl vardır: yalın, ilgi, yönelme, belirtme, çıkma. Eril belirli: djali, i djalit, djalit, djalin, djalit; dişil belirli: vajza, i vajzës, vajzës, vajzën, vajzës."
+    ],
+    [
+     "Ön tanımlık (nyja)",
+     "İlgi hâlinde ve pek çok sıfatta bağlayıcı i, e, të, së kullanılır: libri i Benit, shtëpia e mikut, djalë i mirë, vajzë e mirë, djem të mirë."
+    ],
+    [
+     "Şimdiki ve geçmiş",
+     "punoj, punon, punon, punojmë, punoni, punojnë. Aorist: punova, punove, punoi, punuam, punuat, punuan. İmperfekt (alışkanlık): punoja, punonte. Süreklilik: po + şimdiki zaman."
+    ],
+    [
+     "Perfekt, gelecek, dilek",
+     "Perfekt kam + ortaç (kam parë), pluperfekt kisha + ortaç. Gelecek do të + dilek kipi: do të shkoj. Mastar yoktur: dua të mësoj, duhet të shkosh."
+    ],
+    [
+     "Olumsuzluk ve emir",
+     "Bildirme kipinde nuk/s', dilek ve emirde mos: nuk e di, Mos fol! Emir: puno!, punoni!; düzensizler: eja (gel), jep (ver), thuaj (söyle)."
+    ],
+    [
+     "Kısa zamirler",
+     "Belirtme: më, të, e, na, ju, i; yönelme: më, të, i, na, ju, u. Birleşik: ma, ta, ia, ua. Belirli nesne genellikle kısa zamirle tekrarlanır: E pashë filmin."
+    ],
+    [
+     "Edilgen ve şart",
+     "Edilgen şimdiki -het (hapet), geçmiş u + aorist (u shkrua, u linda). Gerçek dışı şart: Po të kisha kohë, do të vija."
+    ]
+   ],
+   "mustKnow": [
+    "Tanımlık sonektir: libër → libri, vajzë → vajza.",
+    "Belirli eril nesne -n alır: librin; dişil: vajzën.",
+    "İlgi tamlaması ön tanımlıkla: libri i Benit, shtëpia e mikut.",
+    "Mastar yoktur: dua të + dilek kipi.",
+    "Gelecek: do të + dilek kipi; olumsuzu nuk do të.",
+    "Bildirme olumsuzu nuk, emir ve dilek olumsuzu mos.",
+    "Alışkanlık bildiren geçmiş imperfekt: shkoja.",
+    "Karşılaştırma më ... se/nga; üstünlük belirli isim + më: qyteti më i madh.",
+    "Nga edatı yalın hâl alır: nga Turqia.",
+    "Üç: tre (eril), tri (dişil)."
+   ],
+   "haps": [
+    {
+     "f": "Arnavutçada 'kitap' belirli biçimi?",
+     "b": "libri (libër → libri)",
+     "hot": true
+    },
+    {
+     "f": "'Gideceğim' Arnavutça?",
+     "b": "do të shkoj",
+     "hot": true
+    },
+    {
+     "f": "'Kitabı ona verdim' (kısa zamirle)?",
+     "b": "Ia dhashë librin."
+    },
+    {
+     "f": "'Doğdum' Arnavutça?",
+     "b": "u linda (edilgen geçmiş)"
+    },
+    {
+     "f": "'Konuşma!' (olumsuz emir)?",
+     "b": "Mos fol!"
+    },
+    {
+     "f": "'Müziği seviyorum' Arnavutça?",
+     "b": "Më pëlqen muzika."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Diyaloğu tamamlayınız: – ----? – Jam mirë, faleminderit. Po ti?",
+     "o": [
+      "Si je",
+      "Ku je",
+      "Kush je",
+      "Sa vjeç je",
+      "Nga je"
+     ],
+     "a": 0,
+     "e": "Cevap 'İyiyim, teşekkürler. Ya sen?' olduğuna göre hâl hatır sorulmuştur: Si je? 'Nasılsın?' Ku je 'neredesin', kush je 'kimsin', sa vjeç je 'kaç yaşındasın', nga je 'nerelisin' anlamındadır ve cevapla uyuşmaz.",
+     "l": 1
+    },
+    {
+     "q": "Megjithëse ishte shumë i lodhur, ----. Cümlesini anlamca en uygun biçimde tamamlayan seçenek hangisidir?",
+     "o": [
+      "u shtri dhe fjeti menjëherë",
+      "vazhdoi të punonte deri vonë",
+      "sepse kishte punuar shumë",
+      "nuk mundi të punonte më",
+      "ishte i lodhur gjithë ditën"
+     ],
+     "a": 1,
+     "e": "Megjithëse 'rağmen' karşıtlık bildirir: 'Çok yorgun olmasına rağmen geç saate kadar çalışmaya devam etti.' Uzanıp hemen uyumak ve artık çalışamamak yorgunluğun beklenen sonucudur, karşıtlık kurmaz; sepse ile başlayan seçenek ikinci bir yan cümle oluşturur; son seçenek yalnızca ilk bilgiyi tekrarlar.",
+     "l": 3
+    },
+    {
+     "q": "Nesër unë ---- në plazh.",
+     "o": [
+      "shkova",
+      "shkoja",
+      "kam shkuar",
+      "do të shkoj",
+      "do të shkojnë"
+     ],
+     "a": 3,
+     "e": "Nesër (yarın) gelecek zaman ister: do të + dilek kipi. Özne unë → do të shkoj 'gideceğim'. Shkova ve shkoja geçmiş, kam shkuar perfekttir; do të shkojnë üçüncü çoğul kişidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi dil bilgisi bakımından yanlıştır?",
+     "o": [
+      "Libri i Benit është i ri.",
+      "Dje unë shkoj në shkollë.",
+      "Shtëpia e mikut është e madhe.",
+      "Vajzat e mira lexojnë shumë.",
+      "Nesër do të shkojmë në det."
+     ],
+     "a": 1,
+     "e": "Dje 'dün' geçmiş zaman ister; doğrusu Dje unë shkova në shkollë olmalıdır. Diğer cümlelerde ön tanımlık (i, e), sıfat uyumu (vajzat e mira) ve gelecek zaman (do të shkojmë) doğru kullanılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Vajza lexon ----.",
+     "o": [
+      "libri",
+      "librin",
+      "librit",
+      "librave",
+      "librash"
+     ],
+     "a": 1,
+     "e": "Okunan şey belirli düz nesnedir ve belirtme hâli (akuzatif) alır: eril belirli tekilde -n eki → librin. Libri yalın, librit eğik hâl; librave ve librash çoğul eğik hâl biçimleridir.",
+     "l": 2
+    },
+    {
+     "q": "Shtëpia ---- është e madhe.",
+     "o": [
+      "im",
+      "e mi",
+      "e mia",
+      "ime",
+      "yt"
+     ],
+     "a": 3,
+     "e": "Shtëpi dişil tekil bir isimdir; 'benim' iyelik sıfatı dişil tekilde ime olur: shtëpia ime 'evim'. Im eril tekil, e mi eril çoğul, e mia dişil çoğuldur; yt 'senin' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Libri ---- Benit është në tavolinë.",
+     "o": [
+      "e",
+      "i",
+      "të",
+      "së",
+      "në"
+     ],
+     "a": 1,
+     "e": "Tamlanan libri eril, tekil, belirli ve yalın hâldedir; bu durumda tamlayanı bağlayan ön tanımlık (nyja) i olur: libri i Benit 'Ben'in kitabı'. E dişil ya da çoğul tamlananlarda, të ve së eğik hâldeki tamlananlardan sonra kullanılır; në bir edattır.",
+     "l": 3
+    },
+    {
+     "q": "Jam i sëmurë, prandaj sot shkoj ---- mjeku.",
+     "o": [
+      "me",
+      "pa",
+      "te",
+      "mbi",
+      "nën"
+     ],
+     "a": 2,
+     "e": "'Doktora (doktorun yanına) gitmek' Arnavutçada te/tek edatıyla anlatılır; te yalın hâl alır: shkoj te mjeku. Me 'ile', pa 'olmadan', mbi 'üzerinde', nën 'altında' anlamındadır ve cümlenin anlamını bozar.",
+     "l": 2
+    },
+    {
+     "q": "Ai është ---- se vëllai i tij.",
+     "o": [
+      "shumë i gjatë",
+      "më i gjati",
+      "aq i gjatë",
+      "i gjatë",
+      "më i gjatë"
+     ],
+     "a": 4,
+     "e": "Karşılaştırma më + sıfat ile yapılır, karşılaştırılan öğe se ya da nga ile verilir: më i gjatë se 'daha uzun boylu'. Shumë 'çok' anlamındadır, se ile kullanılmaz; aq ... sa eşitlik bildirir; i gjati belirli biçimdir ve karşılaştırma kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "Tirana është qyteti ---- i Shqipërisë.",
+     "o": [
+      "më i madh",
+      "më e madhe",
+      "shumë i madhi",
+      "më madh",
+      "i madhi"
+     ],
+     "a": 0,
+     "e": "Üstünlük, belirli isimden sonra gelen më + sıfat ile kurulur: qyteti më i madh 'en büyük şehir'. Sıfat, nitelediği qyteti (eril) ile uyar; bu yüzden dişil më e madhe yanlıştır. Më madh ön tanımlıksız olduğu için eksiktir; shumë i madhi ve i madhi üstünlük anlamı vermez.",
+     "l": 3
+    },
+    {
+     "q": "Dua ---- shqip.",
+     "o": [
+      "mësova",
+      "të mësosh",
+      "mësuar",
+      "kam mësuar",
+      "të mësoj"
+     ],
+     "a": 4,
+     "e": "Arnavutçada mastar yoktur; 'istemek' fiilinden sonra të + dilek kipi gelir ve kişi özneyle uyar: dua të mësoj 'öğrenmek istiyorum'. Të mësosh ikinci tekil kişidir; mësova geçmiş zaman, mësuar ortaç, kam mësuar perfekttir.",
+     "l": 2
+    },
+    {
+     "q": "'Kitabı (şu anda) okuyorum.' cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "E lexova librin.",
+      "E kam lexuar librin.",
+      "Po e lexoj librin.",
+      "Do ta lexoj librin.",
+      "E lexoja librin."
+     ],
+     "a": 2,
+     "e": "Şu anda süren eylem po + şimdiki zaman ile verilir; belirli nesne librin kısa zamir e ile tekrarlanır: Po e lexoj librin. E lexova 'okudum', e kam lexuar 'okudum/okumuşum', do ta lexoj (do të + e) 'okuyacağım', e lexoja 'okuyordum/okurdum' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "---- flet ti shqip? – Po, pak.",
+     "o": [
+      "Kush",
+      "Që",
+      "Nëse",
+      "Sepse",
+      "A"
+     ],
+     "a": 4,
+     "e": "Evet/hayır sorusu cümle başındaki a soru edatıyla kurulur: A flet ti shqip? 'Arnavutça konuşuyor musun?' Cevabın Po 'evet' ile başlaması da bunu doğrular. Kush 'kim', që 'ki/ilgi', nëse 'eğer', sepse 'çünkü' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Unë ---- e kuptoj këtë fjalë.",
+     "o": [
+      "nuk",
+      "mos",
+      "as",
+      "jo",
+      "pa"
+     ],
+     "a": 0,
+     "e": "Bildirme kipindeki fiil nuk (ya da s') ile olumsuz yapılır: nuk e kuptoj 'anlamıyorum'. Mos dilek ve emir kipinde kullanılır; jo tek başına 'hayır' demektir; as 'ne ... ne', pa 'olmadan' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "---- fol me zë të lartë!",
+     "o": [
+      "Nuk",
+      "S'",
+      "Jo",
+      "As",
+      "Mos"
+     ],
+     "a": 4,
+     "e": "Olumsuz emir mos ile kurulur: Mos fol! 'Konuşma!' Nuk ve s' yalnızca bildirme kipinde fiili olumsuz yapar; jo 'hayır' anlamında bağımsız bir sözcüktür; as 'ne ... ne' bağlacıdır.",
+     "l": 1
+    },
+    {
+     "q": "Kur isha i vogël, ---- çdo verë te gjyshja.",
+     "o": [
+      "shkova",
+      "do të shkoj",
+      "shkoja",
+      "kam shkuar",
+      "shkoj"
+     ],
+     "a": 2,
+     "e": "Geçmişte tekrarlanan alışkanlık (çdo verë 'her yaz') imperfektle (e pakryera) anlatılır: shkoja 'giderdim'. Shkova tek seferlik geçmiş olaydır; kam shkuar perfekt, shkoj şimdiki, do të shkoj gelecek zamandır.",
+     "l": 3
+    },
+    {
+     "q": "Kur arritëm në stacion, treni ---- tashmë.",
+     "o": [
+      "u nis",
+      "nisej",
+      "ishte nisur",
+      "do të niset",
+      "është nisur"
+     ],
+     "a": 2,
+     "e": "Geçmişteki bir olaydan (arritëm) daha önce tamamlanan eylem önceki geçmişle (pluperfekt) verilir. Nisem 'yola çıkmak' edilgen-dönüşlü bir fiil olduğu için yardımcı fiil jam kullanılır: ishte nisur 'kalkmıştı'. U nis düz geçmiş, është nisur perfekt, nisej imperfekt, do të niset gelecektir.",
+     "l": 3
+    },
+    {
+     "q": "Ky libër ---- vitin e kaluar.",
+     "o": [
+      "shkroi",
+      "shkruhet",
+      "do të shkruajë",
+      "u shkrua",
+      "shkruante"
+     ],
+     "a": 3,
+     "e": "Kitap eylemi yapan değil, eylemden etkilenendir; geçmiş zaman edilgen yapı u + aorist ile kurulur: u shkrua 'yazıldı'. Shkroi etken 'yazdı', shkruhet şimdiki zaman edilgen, shkruante imperfekt, do të shkruajë gelecektir.",
+     "l": 3
+    },
+    {
+     "q": "Si ----? – Quhem Arta.",
+     "o": [
+      "quhem",
+      "quhet",
+      "quhesh",
+      "quhemi",
+      "quhen"
+     ],
+     "a": 2,
+     "e": "Cevap Quhem Arta 'Adım Arta' olduğuna göre soru ikinci tekil kişiye sorulmuştur: Si quhesh? 'Adın ne?' Quhem birinci tekil, quhet üçüncü tekil, quhemi birinci çoğul, quhen üçüncü çoğul kişidir.",
+     "l": 1
+    },
+    {
+     "q": "Unë ---- në Shkodër.",
+     "o": [
+      "u linda",
+      "linda",
+      "lind",
+      "lindem",
+      "do të lind"
+     ],
+     "a": 0,
+     "e": "'Doğmak' Arnavutçada lind fiilinin edilgen geçmişiyle anlatılır: u linda 'doğdum'. Linda etken biçimdir ve 'doğurdum' anlamına gelir; lind ve lindem şimdiki, do të lind gelecek zamandır.",
+     "l": 2
+    },
+    {
+     "q": "---- dhashë librin Benit.",
+     "o": [
+      "Ia",
+      "Ma",
+      "Ua",
+      "Ta",
+      "Jua"
+     ],
+     "a": 0,
+     "e": "Dolaylı nesne Benit (ona, eril tekil) kısa zamir i ile, belirli düz nesne librin kısa zamir e ile karşılanır; ikisi birleşerek ia olur: Ia dhashë librin Benit 'Kitabı Ben'e verdim'. Ma 'bana onu', ta 'sana onu', ua 'onlara onu', jua 'size onu' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "Më ---- muzika shqiptare.",
+     "o": [
+      "pëlqej",
+      "pëlqejnë",
+      "pëlqejmë",
+      "pëlqen",
+      "pëlqeni"
+     ],
+     "a": 3,
+     "e": "Pëlqej 'hoşa gitmek' yapısında beğenilen şey öznedir, beğenen kişi kısa yönelme zamiriyle (më) verilir. Özne muzika tekil olduğu için fiil üçüncü tekil olur: Më pëlqen muzika 'Müziği seviyorum'. Pëlqejnë çoğul özne ister; diğerleri farklı kişi çekimleridir.",
+     "l": 2
+    },
+    {
+     "q": "Unë jam nga ----.",
+     "o": [
+      "Turqinë",
+      "Turqia",
+      "Turqisë",
+      "Turqive",
+      "Turqish"
+     ],
+     "a": 1,
+     "e": "Nga 'den, -li' edatı Arnavutçada yalın hâl alır: Jam nga Turqia 'Türkiyeliyim'. Turqinë belirtme hâlidir (në ile kullanılır), Turqisë eğik hâldir; Turqive ve Turqish çoğul eğik hâl biçimleridir, ülke adı için uygun değildir.",
+     "l": 3
+    },
+    {
+     "q": "Kam ---- këtë film tri herë.",
+     "o": [
+      "pashë",
+      "shoh",
+      "pa",
+      "shikoj",
+      "parë"
+     ],
+     "a": 4,
+     "e": "Perfekt kam + ortaç ile kurulur; shoh 'görmek' fiilinin ortacı parë'dir: kam parë 'gördüm, izledim'. Pashë ve pa aorist çekimleri, shoh ve shikoj şimdiki zaman çekimleridir; hiçbiri kam'dan sonra gelemez.",
+     "l": 1
+    },
+    {
+     "q": "Ata ---- nga Kosova dje.",
+     "o": [
+      "vijnë",
+      "erdhi",
+      "erdhëm",
+      "erdhën",
+      "do të vijnë"
+     ],
+     "a": 3,
+     "e": "Dje (dün) geçmiş zaman, ata (onlar) üçüncü çoğul kişi ister; vij 'gelmek' fiilinin düzensiz aoristi erdha'dan erdhën 'geldiler' olur. Erdhi 'geldi (o)', erdhëm 'geldik' biçimidir; vijnë şimdiki, do të vijnë gelecek zamandır.",
+     "l": 2
+    },
+    {
+     "q": "Ajo ka ---- motra dhe tre vëllezër.",
+     "o": [
+      "tre",
+      "e treta",
+      "i treti",
+      "tri",
+      "tretën"
+     ],
+     "a": 3,
+     "e": "Üç sayısı eril isimlerle tre, dişil isimlerle tri biçimini alır: tri motra 'üç kız kardeş', tre vëllezër 'üç erkek kardeş'. E treta, i treti ve tretën sıra sayısı biçimleridir ('üçüncü').",
+     "l": 3
+    },
+    {
+     "q": "Nëse bie shi nesër, ne ---- në shtëpi.",
+     "o": [
+      "do të rrimë",
+      "rrinim",
+      "kemi ndenjur",
+      "do të rrinit",
+      "ndenjëm"
+     ],
+     "a": 0,
+     "e": "Gerçek (olası) koşul cümlesinde sonuç kısmı gelecek zamanla verilir; özne ne olduğu için do të rrimë 'kalacağız' doğrudur. Do të rrinit 'siz' kişisine aittir; rrinim imperfekt, ndenjëm aorist, kemi ndenjur perfekttir ve nesër ile uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Po të kisha kohë, ---- me ju.",
+     "o": [
+      "do të vij",
+      "erdha",
+      "vij",
+      "kam ardhur",
+      "do të vija"
+     ],
+     "a": 4,
+     "e": "Gerçek dışı koşul (po të kisha kohë 'vaktim olsaydı / olsa') sonucunda şart kipi kullanılır: do të + imperfekt dilek kipi → do të vija 'gelirdim'. Do të vij yalın gelecek zamandır; erdha, vij ve kam ardhur kip bakımından uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Djali ---- po flet me mësuesin është vëllai im.",
+     "o": [
+      "ku",
+      "kur",
+      "që",
+      "pse",
+      "sa"
+     ],
+     "a": 2,
+     "e": "İsmi niteleyen ilgi cümlesi çekimsiz që (ya da i cili) ile bağlanır: Djali që po flet me mësuesin 'öğretmenle konuşan çocuk'. Ku 'nerede', kur 'ne zaman', pse 'neden', sa 'ne kadar' anlamındadır ve bu cümlede ismi nitelemez.",
+     "l": 2
+    },
+    {
+     "q": "Ai nuk erdhi në punë ---- ishte i sëmurë.",
+     "o": [
+      "megjithëse",
+      "sepse",
+      "nëse",
+      "ndërsa",
+      "derisa"
+     ],
+     "a": 1,
+     "e": "İki cümle arasında sebep ilişkisi vardır: 'hasta olduğu için işe gelmedi'. Sebep bağlacı sepse 'çünkü'dür. Megjithëse 'rağmen', nëse 'eğer', ndërsa 'iken, oysa', derisa '-e kadar' anlamındadır.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "sq_kelime",
+   "title": "Kelime bilgisi ve kalıp ifadeler",
+   "minutes": 6,
+   "summary": [
+    [
+     "Sınavda kelime",
+     "Arnavutça bölümde kelime bilgisi hem doğrudan anlam sorularında hem çeviri ve cümle tamamlamada ölçülür. Devlet, hukuk, ekonomi, çevre, sağlık ve günlük yaşam kelimeleri öne çıkar."
+    ],
+    [
+     "Devlet ve hukuk",
+     "qeveri hükümet, shtet devlet, kuvend/parlament meclis, ligj kanun, zgjedhje seçim, kufi sınır, ushtri ordu, gjykatë mahkeme, gjyqtar hâkim, dëshmitar tanık, krim suç."
+    ],
+    [
+     "Ekonomi",
+     "ekonomi, tregti ticaret, treg pazar/piyasa, çmim fiyat, para (çoğul) para, pagë maaş, taksë vergi, papunësi işsizlik, rritje büyüme, zhvillim kalkınma, investim yatırım."
+    ],
+    [
+     "Çevre ve sağlık",
+     "mjedis çevre, ndotje kirlilik, ajër hava, ujë su, pyll orman, shëndet sağlık, sëmundje hastalık, ilaç ilaç, barnatore eczane, spital hastane, mjek hekim."
+    ],
+    [
+     "Zaman zarfları",
+     "sot, nesër, dje, pardje, pasnesër; tani şimdi, gjithmonë her zaman, kurrë asla, shpesh sık, ndonjëherë bazen, herët/vonë, ende/akoma henüz, tashmë çoktan, sapo az önce."
+    ],
+    [
+     "Kalıp fiiller",
+     "marr vendim karar almak, marr pjesë katılmak, jap dorëheqjen istifa etmek, kushtoj vëmendje dikkat etmek, kam nevojë për ihtiyacı olmak, kam të drejtë haklı olmak, bie shi yağmur yağmak."
+    ],
+    [
+     "Duygu ve kişi kalıpları",
+     "Më pëlqen hoşuma gidiyor, Më duhet bana gerekiyor, Më vjen keq üzgünüm, Më vjen mirë sevindim; kam uri açım, kam etje susadım, kam frikë korkuyorum."
+    ],
+    [
+     "Türkçe kökenliler",
+     "dyqan, pazar, xhami, sheqer, kafe, qilim, dollap, jastëk, xhep, çantë, byrek, qofte, dajë, teze, hallë. Mik hem 'dost' hem 'misafir'dir; düşman armik."
+    ],
+    [
+     "Bağlaçlar",
+     "sepse/pasi çünkü, prandaj bu yüzden, megjithatë yine de, gjithashtu ayrıca, ndërsa oysa, për shembull örneğin, më në fund sonunda, sipas -e göre, për shkak të yüzünden."
+    ]
+   ],
+   "mustKnow": [
+    "Marr vendim = karar almak; marr pjesë = katılmak.",
+    "Jap dorëheqjen = istifa etmek.",
+    "Kam të drejtë = haklıyım; kam nevojë për = ihtiyacım var.",
+    "Më pëlqen (tekil) / Më pëlqejnë (çoğul) = hoşuma gidiyor.",
+    "Më vjen keq = üzgünüm; Më vjen mirë = sevindim.",
+    "I lirë hem 'ucuz' hem 'özgür, boş' demektir.",
+    "Mik = dost, misafir; düşman = armik.",
+    "Ende/akoma = henüz, hâlâ; tashmë = çoktan.",
+    "Sipas = -e göre; për shkak të = yüzünden; falë = sayesinde."
+   ],
+   "haps": [
+    {
+     "f": "'Karar almak' Arnavutça?",
+     "b": "marr vendim",
+     "hot": true
+    },
+    {
+     "f": "'Üzgünüm' Arnavutça?",
+     "b": "Më vjen keq.",
+     "hot": true
+    },
+    {
+     "f": "'Rica ederim' Arnavutça?",
+     "b": "S'ka përse. / Ju lutem."
+    },
+    {
+     "f": "'İşsizlik' Arnavutça?",
+     "b": "papunësi"
+    },
+    {
+     "f": "'Eczane' Arnavutça?",
+     "b": "barnatore"
+    },
+    {
+     "f": "'Tebrikler!' Arnavutça?",
+     "b": "Urime!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Arnavutça 'spital' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "istasyon",
+      "okul",
+      "hastane",
+      "kütüphane",
+      "mahkeme"
+     ],
+     "a": 2,
+     "e": "Spital 'hastane' demektir; Avrupa dillerindeki 'hospital' kelimesiyle aynı kökten gelir. İstasyon stacion, okul shkollë, kütüphane bibliotekë, mahkeme gjykatë kelimesiyle karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "'Hükümet' kelimesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "qeveri",
+      "kufi",
+      "ushtri",
+      "gjykatë",
+      "zgjedhje"
+     ],
+     "a": 0,
+     "e": "Hükümet Arnavutçada qeveri'dir (belirli: qeveria). Kufi 'sınır', ushtri 'ordu', gjykatë 'mahkeme', zgjedhje 'seçim(ler)' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Arnavutça 'harroj' fiilinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hatırlamak",
+      "beklemek",
+      "satın almak",
+      "kazanmak",
+      "unutmak"
+     ],
+     "a": 4,
+     "e": "Harroj 'unutmak' demektir: Mos harro! 'Unutma!' Hatırlamak kujtoj, beklemek pres, satın almak blej, kazanmak fitoj fiiliyle karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "Arnavutça 'i shtrenjtë' sıfatının Türkçe karşılığı hangisidir?",
+     "o": [
+      "pahalı",
+      "ucuz",
+      "yorgun",
+      "hasta",
+      "meşgul"
+     ],
+     "a": 0,
+     "e": "I shtrenjtë 'pahalı' anlamındadır; zıt anlamlısı i lirë 'ucuz'dur (i lirë aynı zamanda 'özgür, boş' demektir). Yorgun i lodhur, hasta i sëmurë, meşgul i zënë ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "'Seçimler' kelimesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "ligj",
+      "zgjedhje",
+      "kuvend",
+      "buxhet",
+      "taksë"
+     ],
+     "a": 1,
+     "e": "Zgjedhje 'seçim, seçimler' demektir; zgjedh 'seçmek' fiilinden türemiştir. Ligj 'kanun', kuvend 'meclis', buxhet 'bütçe', taksë 'vergi, harç' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Arnavutça 'papunësi' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "maaş",
+      "işsizlik",
+      "vergi",
+      "büyüme",
+      "yatırım"
+     ],
+     "a": 1,
+     "e": "Papunësi, punë 'iş' kelimesine olumsuzluk bildiren pa- ön eki ve -ësi soyut isim ekinin getirilmesiyle oluşur: 'işsizlik'. Maaş pagë, vergi taksë, büyüme rritje, yatırım investim ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Arnavutça 'ndotje' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "çevre",
+      "iklim",
+      "kirlilik",
+      "sağlık",
+      "ilaç"
+     ],
+     "a": 2,
+     "e": "Ndotje 'kirlilik' demektir: ndotja e ajrit 'hava kirliliği'. Çevre mjedis, iklim klimë, sağlık shëndet, ilaç ilaç ya da bar kelimesiyle karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "'Tanık' kelimesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "avokat",
+      "gjyqtar",
+      "gazetar",
+      "dëshmitar",
+      "punëtor"
+     ],
+     "a": 3,
+     "e": "Tanık dëshmitar'dır (dëshmi 'tanıklık, belge'). Avokat 'avukat', gjyqtar 'hâkim', gazetar 'gazeteci', punëtor 'işçi' anlamındadır; hepsi -tar/-tor meslek ekiyle kurulduğu için dikkat ister.",
+     "l": 3
+    },
+    {
+     "q": "Arnavutça 'i pasur' sıfatının zıt anlamlısı hangisidir?",
+     "o": [
+      "i lirë",
+      "i lodhur",
+      "i shpejtë",
+      "i lumtur",
+      "i varfër"
+     ],
+     "a": 4,
+     "e": "I pasur 'zengin' demektir, zıt anlamlısı i varfër 'yoksul'dur. I lirë 'ucuz, özgür', i lodhur 'yorgun', i shpejtë 'hızlı', i lumtur 'mutlu' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Arnavutça 'herët' zarfının zıt anlamlısı hangisidir?",
+     "o": [
+      "shpejt",
+      "sot",
+      "shpesh",
+      "vonë",
+      "tani"
+     ],
+     "a": 3,
+     "e": "Herët 'erken', vonë 'geç' demektir: Erdhi vonë 'geç geldi'. Shpejt 'çabuk, yakında', sot 'bugün', shpesh 'sık sık', tani 'şimdi' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Arnavutça 'mjek' kelimesiyle anlamca en yakın kelime hangisidir?",
+     "o": [
+      "mësues",
+      "shitës",
+      "inxhinier",
+      "shofer",
+      "doktor"
+     ],
+     "a": 4,
+     "e": "Mjek 'hekim' demektir ve günlük dilde doktor ile eş anlamlı kullanılır: Shkoj te mjeku / te doktori. Mësues 'öğretmen', shitës 'satıcı', inxhinier 'mühendis', shofer 'şoför' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "'Çünkü' anlamında kullanılan sepse bağlacıyla anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "megjithëse",
+      "pasi",
+      "ndërsa",
+      "nëse",
+      "prandaj"
+     ],
+     "a": 1,
+     "e": "Pasi '-den sonra' anlamının yanında 'çünkü, -dığı için' anlamında da kullanılır: Nuk erdhi, pasi ishte i sëmurë. Megjithëse 'rağmen', ndërsa 'iken, oysa', nëse 'eğer' anlamındadır; prandaj 'bu yüzden' sonucu bildirir, sebebi değil.",
+     "l": 2
+    },
+    {
+     "q": "Arnavutça 'jetoj' fiiliyle 'bir yerde oturmak, ikamet etmek' anlamında en yakın fiil hangisidir?",
+     "o": [
+      "punoj",
+      "udhëtoj",
+      "banoj",
+      "pushoj",
+      "mësoj"
+     ],
+     "a": 2,
+     "e": "Jetoj 'yaşamak', banoj 'oturmak, ikamet etmek' demektir; Ku banon? 'Nerede oturuyorsun?' sorusu Ku jeton? ile aynı anlamı verir. Punoj 'çalışmak', udhëtoj 'seyahat etmek', pushoj 'dinlenmek', mësoj 'öğrenmek, öğretmek' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Pas skandalit, ministri ---- dorëheqjen. Cümlesindeki boşluğa uygun fiil hangisidir?",
+     "o": [
+      "mori",
+      "bëri",
+      "dha",
+      "hapi",
+      "pa"
+     ],
+     "a": 2,
+     "e": "'İstifa etmek' Arnavutçada jap dorëheqjen (istifayı vermek) kalıbıyla anlatılır; geçmiş zamanda dha dorëheqjen 'istifa etti'. Mori 'aldı', bëri 'yaptı', hapi 'açtı', pa 'gördü' anlamındadır ve kalıba uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Qeveria ---- një vendim të rëndësishëm për ekonominë.",
+     "o": [
+      "hëngri",
+      "erdhi",
+      "shkoi",
+      "mori",
+      "u lind"
+     ],
+     "a": 3,
+     "e": "'Karar almak' Arnavutçada da Türkçedeki gibi marr vendim kalıbıyla söylenir: mori një vendim 'bir karar aldı'. Hëngri 'yedi', erdhi 'geldi', shkoi 'gitti', u lind 'doğdu' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Shumë studentë ---- pjesë në konferencën e djeshme.",
+     "o": [
+      "morën",
+      "dhanë",
+      "bënë",
+      "panë",
+      "folën"
+     ],
+     "a": 0,
+     "e": "'Katılmak' marr pjesë (parça/pay almak) kalıbıyla anlatılır; özne çoğul ve geçmiş zaman olduğu için morën pjesë 'katıldılar'. Dhanë 'verdiler', bënë 'yaptılar', panë 'gördüler', folën 'konuştular' kalıba uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Ju lutem, ---- vëmendje këtij rregulli të ri.",
+     "o": [
+      "merrni",
+      "hani",
+      "kushtoni",
+      "flini",
+      "shisni"
+     ],
+     "a": 2,
+     "e": "'Dikkat etmek, dikkat göstermek' kushtoj vëmendje kalıbıyla söylenir ve dikkat edilen şey yönelme hâlinde gelir (këtij rregulli). Kushtoni nezaket/çoğul biçimidir. Merrni 'alın', hani 'yiyin', flini 'uyuyun', shisni 'satın (satmak)' kalıba uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Diyaloğu tamamlayınız: – Faleminderit shumë për ndihmën! – ----",
+     "o": [
+      "Mirupafshim nesër.",
+      "Më vjen keq.",
+      "Gëzuar!",
+      "S'ka përse.",
+      "Natën e mirë."
+     ],
+     "a": 3,
+     "e": "Teşekküre verilen kalıp cevap S'ka përse 'Rica ederim, bir şey değil'dir (Ju lutem da aynı anlamda kullanılabilir). Mirupafshim 'görüşmek üzere', Më vjen keq 'üzgünüm', Gëzuar 'şerefe', Natën e mirë 'iyi geceler' demektir.",
+     "l": 1
+    },
+    {
+     "q": "Diyaloğu tamamlayınız: – E kalova provimin me notë të lartë! – ----",
+     "o": [
+      "Më falni!",
+      "Ju lutem!",
+      "S'ka gjë!",
+      "Mirupafshim!",
+      "Urime!"
+     ],
+     "a": 4,
+     "e": "Karşıdaki 'Sınavı yüksek notla geçtim!' diyor; uygun tepki Urime! 'Tebrikler!'dir. Më falni 'affedersiniz', Ju lutem 'lütfen', S'ka gjë 'önemli değil', Mirupafshim 'hoşça kalın' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Arnavutça kelimelerden hangisi Türkçeden geçmiş değildir?",
+     "o": [
+      "shtëpi",
+      "dyqan",
+      "sheqer",
+      "xhami",
+      "qilim"
+     ],
+     "a": 0,
+     "e": "Dyqan (dükkân), sheqer (şeker), xhami (cami) ve qilim (kilim) Osmanlı döneminde Türkçeden geçmiş kelimelerdir. Shtëpi 'ev' ise Arnavutçanın kendi söz varlığına aittir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Arnavutça–Türkçe kelime eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "javë – hafta",
+      "mik – düşman",
+      "muaj – ay",
+      "vit – yıl",
+      "natë – gece"
+     ],
+     "a": 1,
+     "e": "Mik 'dost, arkadaş' ve ayrıca 'misafir' demektir; düşman Arnavutçada armik'tir. Diğer eşleştirmeler doğrudur: javë hafta, muaj ay, vit yıl, natë gece.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Arnavutça kelimelerden hangisi anlam bakımından diğerlerinden farklıdır?",
+     "o": [
+      "e hënë",
+      "e martë",
+      "e enjte",
+      "qershor",
+      "e premte"
+     ],
+     "a": 3,
+     "e": "E hënë (pazartesi), e martë (salı), e enjte (perşembe) ve e premte (cuma) haftanın günleridir. Qershor ise bir ay adıdır: 'haziran'.",
+     "l": 3
+    },
+    {
+     "q": "Kam shumë uri, prandaj dua të ----.",
+     "o": [
+      "fle pak",
+      "ha diçka",
+      "pi ilaç",
+      "shkoj në punë",
+      "lexoj një libër"
+     ],
+     "a": 1,
+     "e": "Kam uri 'açım' demektir; prandaj 'bu yüzden' bağlacı mantıklı bir sonuç ister: dua të ha diçka 'bir şey yemek istiyorum'. Uyumak (fle), ilaç içmek (pi ilaç), işe gitmek ve kitap okumak açlığın doğal sonucu değildir.",
+     "l": 2
+    },
+    {
+     "q": "Këto ilaçe shiten vetëm në ----.",
+     "o": [
+      "librari",
+      "furrë",
+      "stacion",
+      "gjykatë",
+      "barnatore"
+     ],
+     "a": 4,
+     "e": "İlaç eczanede satılır: barnatore 'eczane' (bar 'ilaç' kökünden). Librari 'kitapçı', furrë 'fırın', stacion 'istasyon', gjykatë 'mahkeme' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Arnavutça 'Kam të drejtë.' cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Acıktım.",
+      "Haklıyım.",
+      "Korkuyorum.",
+      "Hastayım.",
+      "Yanılıyorum."
+     ],
+     "a": 1,
+     "e": "Kam të drejtë kelimesi kelimesine 'doğruya sahibim' demektir ve 'haklıyım' anlamına gelir. Acıktım kam uri, korkuyorum kam frikë, hastayım jam i sëmurë, yanılıyorum gabohem ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Arnavutça 'Më vjen keq.' ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hoşuma gidiyor.",
+      "Sevindim.",
+      "Geliyorum.",
+      "Üzgünüm.",
+      "Bana iyi geldi."
+     ],
+     "a": 3,
+     "e": "Më vjen keq kelimesi kelimesine 'bana kötü geliyor' demektir; anlamı 'üzgünüm, üzüldüm'dür. Karşıtı Më vjen mirë 'sevindim'dir. Hoşuma gidiyor më pëlqen, geliyorum po vij ile karşılanır; fiilin vij 'gelmek' olması çeldirici olarak kullanılmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Arnavutça 'sipas' edatının Türkçe karşılığı hangisidir?",
+     "o": [
+      "-e göre",
+      "-e rağmen",
+      "-in yerine",
+      "sayesinde",
+      "sırasında"
+     ],
+     "a": 0,
+     "e": "Sipas '-e göre' demektir ve çıkma hâli alır: sipas ligjit 'kanuna göre', sipas mendimit tim 'bence'. Rağmen pavarësisht nga, yerine në vend të, sayesinde falë, sırasında gjatë ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Arnavutça 'megjithatë' bağlacının Türkçe karşılığı hangisidir?",
+     "o": [
+      "bununla birlikte, yine de",
+      "bu yüzden",
+      "ayrıca",
+      "örneğin",
+      "sonunda"
+     ],
+     "a": 0,
+     "e": "Megjithatë 'bununla birlikte, yine de' anlamında karşıtlık bildiren bir bağlaçtır: Ishte vonë; megjithatë, vazhduam. 'Bu yüzden' prandaj, 'ayrıca' gjithashtu, 'örneğin' për shembull, 'sonunda' më në fund ile karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "Sot moti është i keq: ---- shi dhe fryn erë e fortë.",
+     "o": [
+      "ndez",
+      "hap",
+      "bie",
+      "lë",
+      "ha"
+     ],
+     "a": 2,
+     "e": "'Yağmur yağmak' Arnavutçada bie shi (yağmur düşer) kalıbıyla söylenir; rüzgâr için fryn erë 'rüzgâr eser' kullanılır. Ndez 'yakmak', hap 'açmak', lë 'bırakmak', ha 'yemek' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "Arnavutça 'tashmë' zarfının Türkçe karşılığı hangisidir?",
+     "o": [
+      "henüz",
+      "asla",
+      "bazen",
+      "yakında",
+      "çoktan, zaten"
+     ],
+     "a": 4,
+     "e": "Tashmë 'çoktan, zaten' demektir: Treni është nisur tashmë 'Tren çoktan kalktı'. Henüz ende/akoma, asla kurrë, bazen ndonjëherë, yakında së shpejti ile karşılanır.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "sq_ceviri",
+   "title": "Çeviri: Türkçe ↔ Arnavutça",
+   "minutes": 6,
+   "summary": [
+    [
+     "Soru tipi",
+     "Çeviri sorularında Türkçe cümlenin Arnavutça ya da Arnavutça cümlenin Türkçe en yakın karşılığı istenir. Doğru seçenek anlamı eksiksiz ve fazlasız aktarır; çeldiriciler genellikle tek bir öğeyi değiştirir."
+    ],
+    [
+     "Önce yükleme bak",
+     "Zaman ve kişi fiilin sonundadır: shkova (gittim), shkuam (gittik), shkuan (gittiler); do të (gelecek), kam + ortaç (perfekt), kisha + ortaç (-mıştı), po (şu anda)."
+    ],
+    [
+     "Zaman eşleştirme",
+     "-dı: aorist; -ardı / -yordu: imperfekt (shkoja); -mıştı: pluperfekt (kisha shkuar); -acak: do të shkoj; -ardı (şart): do të shkoja; -mış (deneyim): kam qenë."
+    ],
+    [
+     "Fiilimsiler",
+     "Türkçe sıfat-fiil ilgi cümlesine döner: okuduğum kitap → libri që lexova. Zarf-fiiller bağlaçla: -ken duke, -meden pa + ortaç, -mek için për të, -meden önce para se të."
+    ],
+    [
+     "Olumsuzluk ve kip",
+     "nuk (bildirme), mos (emir, dilek), askush ... nuk (kimse), kurrë ... nuk (asla). Koşul: nëse (gerçek), po të + imperfekt (gerçek dışı)."
+    ],
+    [
+     "Kim kime?",
+     "Kısa zamirler kişiyi gösterir: më shkroi (bana yazdı), i shkrova (ona yazdım). Çeldiriciler sık sık veren ile alanı yer değiştirir."
+    ],
+    [
+     "Küçük kelimeler",
+     "ende/tashmë, shumë/pak, më shumë se/më pak se, falë/për shkak të, megjithëse/sepse gibi çiftler anlamı tersine çevirir."
+    ],
+    [
+     "Eş anlamlı cümle",
+     "Aynı anlam farklı yapıyla verilebilir: en yüksek = başka hiçbiri daha yüksek değil; biletsiz giremezsiniz = girmek için bilet gerekir."
+    ]
+   ],
+   "mustKnow": [
+    "Çeviride zaman, kişi, olumsuzluk, sayı ve yön birlikte korunur.",
+    "-ardı (alışkanlık) = imperfekt: rrija, shkoja.",
+    "-mıştı = kisha/isha + ortaç: ishte nisur.",
+    "'Hiç ... -dın mı?' = A ke qenë ndonjëherë ...?",
+    "Gerçek dışı şart: po të + imperfekt, do të + imperfekt.",
+    "Sıfat-fiil = që ile ilgi cümlesi.",
+    "pa + ortaç = -meden; për të + ortaç = -mek için.",
+    "Askush/kurrë olumsuz fiille: askush nuk e pa.",
+    "Falë = sayesinde, për shkak të = yüzünden."
+   ],
+   "haps": [
+    {
+     "f": "'Hiç Arnavutluk'a gittin mi?' Arnavutça?",
+     "b": "A ke qenë ndonjëherë në Shqipëri?",
+     "hot": true
+    },
+    {
+     "f": "'Henüz bitirmedim' Arnavutça?",
+     "b": "Ende nuk e kam mbaruar.",
+     "hot": true
+    },
+    {
+     "f": "'Bana iki bilet lazım' Arnavutça?",
+     "b": "Më duhen dy bileta."
+    },
+    {
+     "f": "'Okuduğum kitap' Arnavutça?",
+     "b": "libri që lexova"
+    },
+    {
+     "f": "'Tek kelime etmeden' Arnavutça?",
+     "b": "pa thënë asnjë fjalë"
+    },
+    {
+     "f": "'Kapatabilir misiniz, lütfen?' Arnavutça?",
+     "b": "A mund ta mbyllni, ju lutem?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"Dün akşam arkadaşlarımla sinemaya gittim.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Nesër në mbrëmje do të shkoj në kinema me shokët e mi.",
+      "Mbrëmë shkova në kinema me shokët e mi.",
+      "Mbrëmë shokët e mi shkuan në kinema.",
+      "Mbrëmë nuk shkova në kinema me shokët e mi.",
+      "Çdo mbrëmje shkoj në kinema me shokët e mi."
+     ],
+     "a": 1,
+     "e": "Mbrëmë 'dün akşam' ile aorist shkova 'gittim' ve me shokët e mi 'arkadaşlarımla' kaynak cümlenin bütün öğelerini verir. Diğer seçenekler sırasıyla zamanı geleceğe çevirir, özneyi 'arkadaşlarım' yapar, olumsuzluk ekler ya da alışkanlık bildirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Annem bir hastanede hemşire olarak çalışıyor.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Nëna ime punon si mjeke në një spital.",
+      "Nëna ime punonte si infermiere në një spital.",
+      "Nëna ime punon si infermiere në një spital.",
+      "Motra ime punon si infermiere në një spital.",
+      "Nëna ime punon si infermiere në një shkollë."
+     ],
+     "a": 2,
+     "e": "Si infermiere 'hemşire olarak', në një spital 'bir hastanede', punon 'çalışıyor'. Çeldiriciler mesleği (mjeke 'doktor'), zamanı (punonte 'çalışıyordu'), kişiyi (motra 'kız kardeş') ya da yeri (shkollë 'okul') değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu kitap o kitaptan daha ilginç.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Ky libër është aq interesant sa ai libër.",
+      "Ai libër është më interesant se ky libër.",
+      "Ky libër është libri më interesant.",
+      "Ky libër nuk është interesant.",
+      "Ky libër është më interesant se ai libër."
+     ],
+     "a": 4,
+     "e": "Üstünlük karşılaştırması më ... se ile kurulur ve yön 'bu > o'dur. Aq ... sa eşitlik bildirir; ikinci seçenek karşılaştırmanın yönünü tersine çevirir; libri më interesant 'en ilginç kitap' anlamındadır; son seçenek olumsuzdur.",
+     "l": 1
+    },
+    {
+     "q": "\"Yarın yağmur yağarsa evde kalacağız.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Nëse nesër nuk bie shi, do të rrimë në shtëpi.",
+      "Meqë dje ra shi, ndenjëm në shtëpi.",
+      "Edhe nëse nesër bie shi, do të dalim.",
+      "Nëse nesër bie shi, do të rrimë në shtëpi.",
+      "Nëse nesër bie shi, do të shkojmë në park."
+     ],
+     "a": 3,
+     "e": "Olumlu koşul (nëse ... bie shi 'yağmur yağarsa') ve gelecek zamanlı sonuç (do të rrimë 'kalacağız') birlikte korunmalıdır. Çeldiriciler koşulu olumsuz yapar, zamanı geçmişe çevirir (ra, ndenjëm), 'yağsa bile dışarı çıkacağız' der ya da sonucu 'parka gideceğiz' yapar.",
+     "l": 2
+    },
+    {
+     "q": "\"Henüz ödevimi bitirmedim.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "E kam mbaruar tashmë detyrën time.",
+      "Ende nuk e kam mbaruar detyrën time.",
+      "Nuk do ta mbaroj kurrë detyrën time.",
+      "Dje e mbarova detyrën time.",
+      "Nuk dua ta mbaroj detyrën time."
+     ],
+     "a": 1,
+     "e": "'Henüz ... -medim' ende + nuk + perfekt ile verilir: ende nuk e kam mbaruar. Tashmë 'çoktan bitirdim' zıt anlamdadır; nuk do ta mbaroj kurrë 'asla bitirmeyeceğim', dje e mbarova 'dün bitirdim', nuk dua ta mbaroj 'bitirmek istemiyorum' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Hiç Arnavutluk'a gittin mi?\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "A do të shkosh ndonjëherë në Shqipëri?",
+      "A je nga Shqipëria?",
+      "A ke qenë ndonjëherë në Shqipëri?",
+      "Kur shkove në Shqipëri?",
+      "A ke qenë ndonjëherë në Kosovë?"
+     ],
+     "a": 2,
+     "e": "Deneyim sorusu (hiç ... -dın mı) Arnavutçada perfekt ve ndonjëherë 'hiç, bir gün' ile kurulur: A ke qenë ndonjëherë ...? Çeldiriciler geleceği sorar, memleketi sorar (a je nga), zamanı sorar (kur) ya da ülkeyi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Pencereyi kapatabilir misiniz, lütfen?\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "A mund ta hapni dritaren, ju lutem?",
+      "Pse e mbyllët dritaren?",
+      "A mund ta mbyllni dritaren, ju lutem?",
+      "Mos e mbyllni dritaren, ju lutem!",
+      "Kush e mbylli dritaren?"
+     ],
+     "a": 2,
+     "e": "Kibar rica a mund të + dilek kipi ile yapılır; të + e birleşerek ta olur: a mund ta mbyllni 'kapatabilir misiniz'. Hapni 'açın' fiili değiştirir; diğer seçenekler 'neden kapattınız', 'kapatmayın' ve 'kim kapattı' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Toplantı, bakanın hastalığı nedeniyle ertelendi.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Takimi u shty për shkak të sëmundjes së ministrit.",
+      "Takimi u anulua për shkak të sëmundjes së ministrit.",
+      "Takimi u shty falë ministrit.",
+      "Takimi u zhvillua pavarësisht sëmundjes së ministrit.",
+      "Ministri e shtyu takimin për shkak të motit."
+     ],
+     "a": 0,
+     "e": "U shty 'ertelendi', për shkak të 'nedeniyle', sëmundjes së ministrit 'bakanın hastalığı'. U anulua 'iptal edildi' fiili değiştirir; falë 'sayesinde' olumlu sebep bildirir; u zhvillua pavarësisht 'rağmen yapıldı' anlamı tersine çevirir; son seçenek sebebi hava durumu yapar.",
+     "l": 3
+    },
+    {
+     "q": "\"Tiran'a vardığımızda otobüs çoktan kalkmıştı.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Kur arritëm në Tiranë, autobusi u nis.",
+      "Kur të arrijmë në Tiranë, autobusi do të jetë nisur.",
+      "Kur arritëm në Tiranë, autobusi ende nuk ishte nisur.",
+      "Kur arritëm në Tiranë, autobusi ishte nisur tashmë.",
+      "Kur arritën në Tiranë, autobusi ishte nisur tashmë."
+     ],
+     "a": 3,
+     "e": "Vardığımızdan önce tamamlanan eylem pluperfekt ishte nisur 'kalkmıştı' ile, 'çoktan' tashmë ile verilir. U nis 'o sırada kalktı' anlamı verir; ikinci seçenek geleceğe aittir; ende nuk ishte nisur 'henüz kalkmamıştı' anlamı tersine çevirir; arritën 'vardılar' kişiyi değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Kendimi iyi hissetmiyorum, doktora gitmem gerekiyor.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Ndihem mirë, nuk duhet të shkoj te mjeku.",
+      "Nuk ndihej mirë, duhej të shkonte te mjeku.",
+      "Nuk ndihem mirë, duhet të shkosh te mjeku.",
+      "Nuk ndihem mirë, duhet të shkoj te mjeku.",
+      "Nuk ndihem mirë, prandaj shkova te mjeku."
+     ],
+     "a": 3,
+     "e": "Nuk ndihem mirë 'kendimi iyi hissetmiyorum', duhet të shkoj 'gitmem gerekiyor'. Çeldiriciler olumsuzluğu kaldırır, zamanı ve kişiyi geçmiş üçüncü kişiye çevirir, gereklilik öznesini 'sen' yapar ya da 'gittim' diyerek gerekliliği gerçekleşmiş olaya dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "\"Çocukken her yaz köyde dedemle kalırdım.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Kur isha fëmijë, një verë ndenja në fshat me gjyshin.",
+      "Kur isha fëmijë, çdo verë rrija në fshat me gjyshin.",
+      "Kur isha fëmijë, çdo dimër rrija në fshat me gjyshin.",
+      "Kur isha fëmijë, çdo verë rrija në qytet me gjyshen.",
+      "Tani çdo verë rri në fshat me gjyshin."
+     ],
+     "a": 1,
+     "e": "Geçmişteki alışkanlık imperfekt rrija 'kalırdım' ile verilir. Një verë ndenja 'bir yaz kaldım' tek seferlik olaydır; dimër 'kış' mevsimi değiştirir; qytet 'şehir' ve gjyshe 'nine' iki öğeyi değiştirir; son seçenek şimdiki zamandır.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu yasa geçen ay meclis tarafından kabul edildi.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Ky ligj do të miratohet muajin e ardhshëm nga parlamenti.",
+      "Ky ligj u refuzua muajin e kaluar nga parlamenti.",
+      "Ky ligj u miratua muajin e kaluar nga parlamenti.",
+      "Parlamenti nuk e miratoi këtë ligj muajin e kaluar.",
+      "Ky ligj u miratua javën e kaluar nga qeveria."
+     ],
+     "a": 2,
+     "e": "Edilgen geçmiş u miratua 'kabul edildi', muajin e kaluar 'geçen ay', nga parlamenti 'meclis tarafından'. Çeldiriciler zamanı geleceğe çevirir, fiili 'reddedildi' yapar, cümleyi olumsuzlaştırır ya da zamanı ve kurumu (javën 'hafta', qeveria 'hükümet') değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Para kazanmak için değil, insanlara yardım etmek için çalışıyorum.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Punoj për të fituar para, jo për t'i ndihmuar njerëzit.",
+      "Nuk punoj, sepse kam shumë para.",
+      "Punoj për të fituar para dhe për t'i ndihmuar njerëzit.",
+      "Nuk punoja për të fituar para, por për t'i ndihmuar njerëzit.",
+      "Nuk punoj për të fituar para, por për t'i ndihmuar njerëzit."
+     ],
+     "a": 4,
+     "e": "Amaç për të + ortaç ile verilir; 'X için değil, Y için' karşıtlığı nuk ... por ile kurulur. Birinci çeldirici amaçların yerini değiştirir; ikincisi 'çok param olduğu için çalışmıyorum' der; üçüncüsü iki amacı birleştirir; sonuncusu zamanı geçmişe (punoja) çevirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Ödülü kazanan öğrenci Kosovalı.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Studenti që fitoi çmimin është nga Kosova.",
+      "Studenti që humbi çmimin është nga Kosova.",
+      "Studentja që fitoi çmimin është nga Shqipëria.",
+      "Studenti nga Kosova do të fitojë çmimin.",
+      "Studenti që fitoi çmimin jeton në Kosovë."
+     ],
+     "a": 0,
+     "e": "Türkçedeki sıfat-fiil (kazanan) Arnavutçada që ile kurulan ilgi cümlesine dönüşür: studenti që fitoi çmimin. 'Kosovalı' nga Kosova ile verilir. Humbi 'kaybetti', Shqipëria 'Arnavutluk', do të fitojë 'kazanacak', jeton në Kosovë 'Kosova'da yaşıyor' anlamı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bana iki bilet lazım.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Më duhet një biletë.",
+      "Kam dy bileta.",
+      "Na duhen dy bileta.",
+      "Më duheshin dy bileta.",
+      "Më duhen dy bileta."
+     ],
+     "a": 4,
+     "e": "'Gerekmek' yapısında ihtiyaç duyan kişi yönelme kısa zamiriyle (më) verilir; gereken şey çoğul olduğu için fiil de çoğuldur: më duhen. Një biletë 'bir bilet', kam 'var', na 'bize', duheshin 'gerekiyordu' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Kardeşim bana bir mektup yazdı.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Unë i shkrova një letër vëllait tim.",
+      "Vëllai im do të më shkruajë një letër.",
+      "Vëllai im i shkroi një letër motrës.",
+      "Vëllai im nuk më shkroi asnjë letër.",
+      "Vëllai im më shkroi një letër."
+     ],
+     "a": 4,
+     "e": "Özne vëllai im 'kardeşim', alıcı më 'bana', fiil aorist shkroi 'yazdı'. Çeldiriciler yazan ile alanı değiştirir, zamanı geleceğe çevirir, alıcıyı 'kız kardeşe' yapar ya da cümleyi olumsuzlaştırır.",
+     "l": 1
+    },
+    {
+     "q": "\"Ajo flet tri gjuhë të huaja.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "O, üç yabancı dil konuşuyor.",
+      "O, iki yabancı dil konuşuyor.",
+      "O, üç yabancı dil öğrenmek istiyor.",
+      "O, üç yabancı dil konuşurdu.",
+      "Onlar üç yabancı dil konuşuyor."
+     ],
+     "a": 0,
+     "e": "Ajo 'o (kadın)', flet 'konuşuyor', tri gjuhë të huaja 'üç yabancı dil' (gjuhë dişil olduğu için tri). Çeldiriciler sayıyı, fiili (öğrenmek istemek), zamanı ve kişiyi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Nuk e di nëse do të vijë nesër.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yarın geleceğini biliyorum.",
+      "Dün gelip gelmediğini bilmiyorum.",
+      "Yarın gelmeyeceğini biliyorum.",
+      "Yarın gelirse haber veririm.",
+      "Yarın gelip gelmeyeceğini bilmiyorum."
+     ],
+     "a": 4,
+     "e": "Nuk e di 'bilmiyorum'; nëse burada 'eğer' değil '-ip -mediğini' anlamında dolaylı soru bağlacıdır; do të vijë nesër 'yarın gelecek'. Çeldiriciler bilmeyi bilmeye çevirir, zamanı geçmiş yapar ya da cümleyi koşul cümlesine dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "\"Sapo mbërriti treni, pasagjerët zbritën.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Tren varmadan yolcular indi.",
+      "Tren varınca yolcular bindi.",
+      "Tren varır varmaz yolcular indi.",
+      "Tren varır varmaz yolcular inecek.",
+      "Tren gecikince yolcular indi."
+     ],
+     "a": 2,
+     "e": "Sapo geçmiş zamanlı cümlede '-ır -maz' anlamı verir; zbritën 'indiler'. Çeldiriciler zaman ilişkisini (varmadan), fiili (bindi), zamanı (inecek) ya da olayı (gecikince) değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Do të doja të udhëtoja nëpër Ballkan.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Balkanlarda gezdim.",
+      "Balkanlarda gezmek istemiyorum.",
+      "Balkanlarda gezeceğim.",
+      "Balkanlarda gezmek isterdim.",
+      "Balkanlarda gezmek isterdi."
+     ],
+     "a": 3,
+     "e": "Do të doja şart kipindedir ve kibar ya da gerçekleşmemiş bir isteği bildirir: 'isterdim'; të udhëtoja 'gezmek, seyahat etmek'. Çeldiriciler gerçekleşmiş olay, olumsuz istek, gelecek zaman ve üçüncü kişi (isterdi) bildirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Fëmijët po luajnë në oborr.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çocuk avluda oynuyor.",
+      "Çocuklar avluda oynuyordu.",
+      "Çocuklar parkta oynayacak.",
+      "Çocuklar avluda oynamıyor.",
+      "Çocuklar avluda oynuyor."
+     ],
+     "a": 4,
+     "e": "Fëmijët belirli çoğuldur 'çocuklar'; po luajnë 'şu anda oynuyorlar'; oborr 'avlu, bahçe'. Çeldiriciler sayıyı tekil yapar, zamanı geçmişe ya da geleceğe çevirir, yeri değiştirir veya olumsuzluk ekler.",
+     "l": 1
+    },
+    {
+     "q": "\"Megjithëse ishte i lodhur, ai vazhdoi të punonte.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yorgun olduğu için çalışmayı bıraktı.",
+      "Yorgun olmasına rağmen çalışmaya devam etti.",
+      "Yorgun değildi ama çalışmayı bıraktı.",
+      "Yorgun olmasına rağmen çalışmaya devam edecek.",
+      "Yorgun olduğu için çalışmaya devam etti."
+     ],
+     "a": 1,
+     "e": "Megjithëse karşıtlık bildirir: 'rağmen'; vazhdoi të punonte 'çalışmaya devam etti'. Çeldiriciler karşıtlığı sebebe çevirir, olumsuzluk ekler, eylemi tersine çevirir ya da zamanı geleceğe taşır.",
+     "l": 2
+    },
+    {
+     "q": "\"Kjo shtëpi u ndërtua para njëqind vjetësh.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu ev yüz yıl sonra inşa edilecek.",
+      "Bu ev yüz yıl önce inşa edildi.",
+      "Bu evi yüz yıl önce dedem yaptı.",
+      "Bu ev on yıl önce inşa edildi.",
+      "Bu ev yüz yıldır yıkık duruyor."
+     ],
+     "a": 1,
+     "e": "U ndërtua edilgen geçmiştir: 'inşa edildi'; para njëqind vjetësh 'yüz yıl önce'. Çeldiriciler zamanı geleceğe çevirir, cümleye özne (dedem) ekler, sayıyı değiştirir ya da bambaşka bir durum anlatır.",
+     "l": 1
+    },
+    {
+     "q": "\"Më vjen keq që nuk munda të vija në dasmën tënde.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Düğününe geldiğim için mutluyum.",
+      "Düğününe gelemeyeceğim için üzgünüm.",
+      "Düğününe gelemediğim için üzgünüm.",
+      "Düğününe gelmeni istiyorum.",
+      "Düğününe gelemediğin için üzgünüm."
+     ],
+     "a": 2,
+     "e": "Më vjen keq që 'üzgünüm ki', nuk munda të vija 'gelemedim' (geçmiş), dasmën tënde 'senin düğününe'. Çeldiriciler duyguyu ve olumsuzluğu tersine çevirir, zamanı geleceğe taşır, fiili değiştirir ya da gelemeyen kişiyi 'sen' yapar.",
+     "l": 3
+    },
+    {
+     "q": "\"Qyteti ynë ka më shumë se dyqind mijë banorë.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Şehrimizin iki yüz binden fazla nüfusu var.",
+      "Şehrimizin iki yüz binden az nüfusu var.",
+      "Şehrimizin nüfusu yaklaşık iki milyondur.",
+      "Şehirlerinin iki yüz binden fazla nüfusu var.",
+      "Şehrimizde iki yüz binden fazla turist var."
+     ],
+     "a": 0,
+     "e": "Qyteti ynë 'şehrimiz', më shumë se 'den fazla', dyqind mijë 'iki yüz bin', banorë 'sakin, nüfus'. Çeldiriciler karşılaştırmayı (az), sayıyı (iki milyon), iyeliği (onların) ya da kelimeyi (turist) değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Duhet të kujdesemi më shumë për mjedisin.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çevre için daha fazla para harcadık.",
+      "Çevreye yeterince özen gösteriyoruz.",
+      "Çevreye daha fazla özen göstermelisiniz.",
+      "Çevreye daha fazla özen göstermeliyiz.",
+      "Çevreye özen göstermek zorunda değiliz."
+     ],
+     "a": 3,
+     "e": "Duhet të + dilek kipi gereklilik bildirir; kujdesemi 'özen gösterelim, ilgilenelim' birinci çoğul kişidir; më shumë 'daha fazla'. Çeldiriciler fiili, gerekliliği, kişiyi (siz) ya da olumluluğu değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Po ta dija adresën, do të të kisha vizituar.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Adresi bildiğim için seni ziyaret ettim.",
+      "Adresi öğrenirsem seni ziyaret edeceğim.",
+      "Adresi bilmeme rağmen seni ziyaret ettim.",
+      "Adresi bilseydin beni ziyaret ederdin.",
+      "Adresi bilseydim seni ziyaret ederdim."
+     ],
+     "a": 4,
+     "e": "Po ta dija 'bilseydim' gerçekleşmemiş koşuldur (konuşan adresi bilmiyordu); do të të kisha vizituar 'seni ziyaret etmiş olurdum'. Çeldiriciler koşulu sebebe, gerçek gelecek koşula ya da karşıtlığa çevirir; sonuncusu kişileri yer değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Askush nuk e pa aksidentin.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kazayı herkes gördü.",
+      "Kazayı kimse görmedi.",
+      "Kazayı birisi gördü.",
+      "Kimse kazadan söz etmedi.",
+      "Kazayı kimse görmeyecek."
+     ],
+     "a": 1,
+     "e": "Askush 'hiç kimse' olumsuz fiille (nuk e pa) kullanılır: 'kimse görmedi'. Herkes (të gjithë), birisi (dikush) anlamı tersine çevirir; söz etmek fiili değiştirir; görmeyecek zamanı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Ai u largua pa thënë asnjë fjalë.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Birkaç söz söyleyip ayrıldı.",
+      "Tek kelime etmeden geldi.",
+      "Ayrılırken bir şey söyledi.",
+      "Tek kelime etmeden ayrıldı.",
+      "Tek kelime etmeden ayrılacak."
+     ],
+     "a": 3,
+     "e": "Pa + ortaç '-meden' anlamı verir: pa thënë asnjë fjalë 'tek kelime söylemeden'; u largua 'ayrıldı, uzaklaştı'. Çeldiriciler olumsuzluğu kaldırır, fiili 'geldi' yapar ya da zamanı geleceğe çevirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Libri që më dhurove është shumë interesant.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sana hediye ettiğim kitap çok ilginç.",
+      "Bana hediye ettiğin kitap hiç ilginç değil.",
+      "Bana hediye edeceğin kitap çok ilginç.",
+      "Bana ödünç verdiğin kitap çok ilginç.",
+      "Bana hediye ettiğin kitap çok ilginç."
+     ],
+     "a": 4,
+     "e": "Që më dhurove 'bana hediye ettiğin': më 'bana', dhurove ikinci tekil geçmiş 'hediye ettin'. Çeldiriciler veren ile alanı değiştirir, anlamı olumsuza çevirir, zamanı geleceğe taşır ya da fiili 'ödünç vermek' yapar.",
+     "l": 3
+    },
+    {
+     "q": "\"Çdo mëngjes pi një filxhan kafe para se të dal nga shtëpia.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Her sabah evden çıktıktan sonra bir fincan kahve içerim.",
+      "Bu sabah evden çıkmadan önce bir fincan kahve içtim.",
+      "Her sabah evden çıkmadan önce bir fincan çay içerim.",
+      "Her sabah evden çıkmadan önce bir fincan kahve içerim.",
+      "Her akşam eve dönmeden önce bir fincan kahve içerim."
+     ],
+     "a": 3,
+     "e": "Çdo mëngjes 'her sabah' alışkanlık, para se të dal 'çıkmadan önce', filxhan kafe 'fincan kahve' (filxhan Türkçe fincan'dan gelir). Çeldiriciler zaman sırasını, zamanı, içeceği ve günün vaktini değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Nuk kam pasur kurrë rast ta takoj.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Onunla sık sık tanışma fırsatım oldu.",
+      "Onunla tanışma fırsatım hiç olmadı.",
+      "Onunla tanışmak istemiyorum.",
+      "Onunla yarın tanışma fırsatım olacak.",
+      "Onunla tanışma fırsatın hiç olmadı."
+     ],
+     "a": 1,
+     "e": "Nuk kam pasur kurrë 'hiç olmadı', rast 'fırsat', ta takoj (të + e) 'onunla tanışmak/karşılaşmak'. Çeldiriciler olumsuzluğu ve sıklığı değiştirir, isteğe ya da geleceğe çevirir veya kişiyi 'sen' yapar.",
+     "l": 3
+    },
+    {
+     "q": "\"Ai nuk erdhi sepse ishte i sëmurë.\" cümlesine anlamca en yakın Arnavutça cümle hangisidir?",
+     "o": [
+      "Meqë ishte i sëmurë, ai nuk erdhi.",
+      "Megjithëse ishte i sëmurë, ai erdhi.",
+      "Ai erdhi, por ishte i sëmurë.",
+      "Nëse është i sëmurë, ai nuk do të vijë.",
+      "Ai u sëmur, sepse erdhi."
+     ],
+     "a": 0,
+     "e": "Kaynak cümle 'Hasta olduğu için gelmedi' der. Meqë 'madem, -dığı için' aynı sebep ilişkisini cümlenin başına alarak korur. Megjithëse 'rağmen' ve por 'ama' karşıtlık kurar ve gelmediği bilgisini bozar; nëse koşula ve geleceğe çevirir; son seçenek sebep-sonucu tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ky është mali më i lartë në vend.\" cümlesine anlamca en yakın Arnavutça cümle hangisidir?",
+     "o": [
+      "Asnjë mal tjetër në vend nuk është më i lartë se ky.",
+      "Ky mal është po aq i lartë sa malet e tjera.",
+      "Ka shumë male më të larta se ky në vend.",
+      "Ky mal është më i ulët se malet e tjera.",
+      "Ky mal nuk është shumë i lartë."
+     ],
+     "a": 0,
+     "e": "'Bu, ülkedeki en yüksek dağdır' cümlesi, 'Ülkede başka hiçbir dağ bundan yüksek değildir' biçiminde yeniden ifade edilebilir. Po aq ... sa eşitlik bildirir; ikinci seçenek daha yüksek dağlar olduğunu söyler; më i ulët 'daha alçak' anlamı tersine çevirir; son seçenek üstünlük bildirmez.",
+     "l": 3
+    },
+    {
+     "q": "\"Nuk mund të hyni pa biletë.\" cümlesine anlamca en yakın Arnavutça cümle hangisidir?",
+     "o": [
+      "Mund të hyni edhe pa biletë.",
+      "Bileta nuk nevojitet për të hyrë.",
+      "Mund të hyni vetëm nëse nuk keni biletë.",
+      "Për të hyrë, duhet të keni biletë.",
+      "Pas hyrjes duhet të blini biletë."
+     ],
+     "a": 3,
+     "e": "'Biletsiz giremezsiniz' cümlesinin eş anlamlısı 'Girmek için biletiniz olmalı'dır. Birinci ve ikinci çeldirici biletin gerekmediğini söyler; üçüncüsü mantığı tersine çevirir; sonuncusu bileti girişten sonraya taşır.",
+     "l": 2
+    },
+    {
+     "q": "Diyaloğu tamamlayınız: – A mund të më thoni sa është ora? – ----",
+     "o": [
+      "Jam nga Durrësi.",
+      "Patjetër, është ora tre e gjysmë.",
+      "Nuk kam uri, faleminderit.",
+      "Treni niset nesër.",
+      "Po, kam dy vëllezër."
+     ],
+     "a": 1,
+     "e": "Soru 'Saatin kaç olduğunu söyleyebilir misiniz?' anlamındadır; cevap saati vermelidir: 'Elbette, saat üç buçuk.' Diğer seçenekler memleket, açlık, trenin kalkış günü ve kardeş sayısı hakkındadır.",
+     "l": 1
+    },
+    {
+     "q": "Arta mëson anglisht prej tre vjetësh. ---- Prandaj tani mund të lexojë libra në anglisht pa fjalor. Paragraftaki boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Ajo studion çdo ditë dhe shikon filma pa titra.",
+      "Ajo nuk e pëlqen fare anglishten.",
+      "Vëllai i saj punon në Londër.",
+      "Dje ajo humbi fjalorin e saj.",
+      "Ajo do të fillojë të mësojë anglisht vitin e ardhshëm."
+     ],
+     "a": 0,
+     "e": "Paragraf, Arta'nın artık sözlüksüz kitap okuyabilmesini (prandaj 'bu yüzden') bir sebebe bağlar. Uygun sebep 'Her gün çalışıyor ve altyazısız film izliyor' cümlesidir. İngilizceyi sevmemesi ve öğrenmeye gelecek yıl başlayacak olması paragrafla çelişir; ağabeyinin Londra'da çalışması ve sözlüğünü kaybetmesi sonucu açıklamaz.",
+     "l": 2
+    },
+    {
+     "q": "(I) Leximi i librave e pasuron fjalorin. (II) Ai gjithashtu e zhvillon imagjinatën. (III) Fëmijët që lexojnë shpesh shkruajnë më mirë. (IV) Treni për në Durrës niset në orën tetë. (V) Prandaj prindërit duhet t'i inkurajojnë fëmijët të lexojnë. Numaralanmış cümlelerden hangisi anlam bütünlüğünü bozar?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf kitap okumanın yararlarını (kelime dağarcığını zenginleştirme, hayal gücünü geliştirme, daha iyi yazma) ve anne babalara düşen görevi anlatır. IV. cümle 'Draç treni saat sekizde kalkıyor' anlamındadır ve konu dışıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Türkiye ile Arnavutluk arasındaki ticaret son yıllarda arttı.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Tregtia midis Turqisë dhe Shqipërisë është rritur vitet e fundit.",
+      "Tregtia midis Turqisë dhe Shqipërisë është ulur vitet e fundit.",
+      "Turizmi midis Turqisë dhe Shqipërisë është rritur vitet e fundit.",
+      "Tregtia midis Turqisë dhe Shqipërisë do të rritet vitet e ardhshme.",
+      "Tregtia midis Turqisë dhe Greqisë është rritur vitet e fundit."
+     ],
+     "a": 0,
+     "e": "Tregtia 'ticaret', midis ... dhe ... 'arasında' (çıkma hâli: Turqisë, Shqipërisë), është rritur 'arttı', vitet e fundit 'son yıllarda'. Çeldiriciler artışı azalışa (ulur) çevirir, ticareti turizm yapar, zamanı geleceğe taşır ya da ülkeyi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Bence bu proje şehir için çok yararlı olacak.\" cümlesinin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Mendoj se ky projekt nuk do të jetë i dobishëm për qytetin.",
+      "Mendoj se ky projekt ishte shumë i dobishëm për qytetin.",
+      "Mendoj se ky projekt do të jetë shumë i dobishëm për qytetin.",
+      "Ata mendojnë se ky projekt do të jetë shumë i dobishëm për qytetin.",
+      "Mendoj se ky projekt do të jetë shumë i dëmshëm për qytetin."
+     ],
+     "a": 2,
+     "e": "Mendoj se 'bence, düşünüyorum ki', do të jetë 'olacak', i dobishëm 'yararlı'. Çeldiriciler olumsuzluk ekler, zamanı geçmişe çevirir, görüş sahibini 'onlar' yapar ya da sıfatı zıt anlamlısıyla (i dëmshëm 'zararlı') değiştirir.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}

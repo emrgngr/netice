@@ -1,0 +1,1543 @@
+{
+ "id": "ukraynaca",
+ "name": "Ukraynaca",
+ "color": "0xFF1E40AF",
+ "topics": [
+  {
+   "id": "uk_gramer",
+   "title": "Temel dil bilgisi: hâl, fiil, zamir",
+   "minutes": 6,
+   "summary": [
+    [
+     "Alfabe",
+     "Ukraynaca 33 harfli Kiril alfabesiyle yazılır. Rusçadan farklı harfler: і, ї, є, ґ; Rusçadaki ы, э, ё, ъ Ukraynacada yoktur. г 'h' gibi, ґ 'g' gibi okunur; kesme işareti (’) ayırma görevi görür: п’ять."
+    ],
+    [
+     "Yedi hâl",
+     "İsimler yalın, genitif, datif, akuzatif, instrumental, lokatif ve seslenme hâllerinde çekilir. Seslenme hâli canlıdır: Олено!, пане Петре!, друже!"
+    ],
+    [
+     "Edatlar",
+     "без, до, від, для, біля, після + genitif; з + instrumental (ile) / genitif (-den); про + akuzatif (hakkında); у/в, на + lokatif (yer). Gitmek çoğunlukla до + genitif ile anlatılır."
+    ],
+    [
+     "Sayılar",
+     "2, 3, 4 + yalın çoğul (два брати, три книжки); 5 ve üzeri + çoğul genitif (п’ять студентів). Yaş: мені двадцять років."
+    ],
+    [
+     "Fiil",
+     "Geçmiş zaman yardımcısızdır ve cinsiyete uyar (читав, читала, читали). Gelecek: буду + mastar ya da sentetik читатиму; tamamlanmış fiillerde прочитаю."
+    ],
+    [
+     "Görünüş ve kip",
+     "Fiiller tamamlanmamış/tamamlanmış çiftlerle öğrenilir (читати/прочитати). Şart kipi geçmiş biçim + би (я б читав); yan cümlede якби."
+    ],
+    [
+     "Varlık ve sahiplik",
+     "У мене є … 'benim … var'; У мене немає + genitif 'yok'. бути fiilinin şimdiki zamanı çoğunlukla kullanılmaz ya da her kişi için є'dir."
+    ],
+    [
+     "Ses uyumu",
+     "у/в, і/й gibi biçimler sese göre seçilir: в Києві ama у Львові; ти й я. Bu ses uyumu (милозвучність) Ukraynacanın tipik özelliğidir."
+    ]
+   ],
+   "mustKnow": [
+    "Ukraynaca harfler: і (i), ї (yi), є (ye), ґ (g), г (h), и (ı'ya yakın i).",
+    "Seslenme hâli kullanılır: Олено!, Тарасе!, мамо!",
+    "два/три/чотири + yalın çoğul: два брати.",
+    "п’ять + çoğul genitif: п’ять студентів.",
+    "Yaş: мені 20 років (Rusçadaki 'лет' değil).",
+    "про + akuzatif: говорити про фільм.",
+    "Geçmiş: читав/читала/читали (yardımcı fiil yok).",
+    "Gelecek: буду читати = читатиму.",
+    "немає + genitif: немає часу."
+   ],
+   "haps": [
+    {
+     "f": "Ukraynaca 'iki erkek kardeş'?",
+     "b": "два брати (yalın çoğul; Rusçadaki 'два брата' değil)",
+     "hot": true
+    },
+    {
+     "f": "Ukraynaca sentetik gelecek zaman?",
+     "b": "mastar + -му/-меш/-ме…: читатиму, житимемо",
+     "hot": true
+    },
+    {
+     "f": "'Adım Olena' Ukraynaca?",
+     "b": "Мене звати Олена."
+    },
+    {
+     "f": "'Film hakkında' Ukraynaca?",
+     "b": "про фільм (про + akuzatif)"
+    },
+    {
+     "f": "'Vaktim yok' Ukraynaca?",
+     "b": "У мене немає часу."
+    },
+    {
+     "f": "'Olena!' seslenme?",
+     "b": "Олено!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Я ---- в Києві. (Kyiv’de yaşıyorum.)",
+     "o": [
+      "живеш",
+      "живе",
+      "живемо",
+      "живу",
+      "живуть"
+     ],
+     "a": 3,
+     "e": "Özne я (ben) birinci tekil kişidir; жити fiili живу, живеш, живе, живемо, живете, живуть biçiminde çekilir. Diğer seçenekler 2. tekil, 3. tekil, 1. çoğul ve 3. çoğul kişiye aittir.",
+     "l": 1
+    },
+    {
+     "q": "Вчора ми ---- в кіно. (Dün sinemaya gittik.)",
+     "o": [
+      "ходимо",
+      "ходив",
+      "ходитимемо",
+      "ходять",
+      "ходили"
+     ],
+     "a": 4,
+     "e": "Ukraynacada geçmiş zaman yardımcı fiil olmadan -в/-ла/-ло/-ли ekli biçimle kurulur ve cinsiyet/sayıya göre değişir. ми çoğul olduğu için ходили gelir. ходимо ve ходять şimdiki zaman, ходитимемо gelecek zaman, ходив eril tekil geçmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Олена вчора ---- нову книжку. (Olena dün yeni bir kitap okudu.)",
+     "o": [
+      "прочитав",
+      "прочитала",
+      "прочитало",
+      "прочитали",
+      "прочитає"
+     ],
+     "a": 1,
+     "e": "Geçmiş zaman biçimi öznenin cinsiyetine uyar: Олена dişil olduğu için прочитала. прочитав eril, прочитало nötr, прочитали çoğul; прочитає ise gelecek zaman ('okuyacak') biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Завтра я ---- працювати вдома. (Yarın evde çalışacağım.)",
+     "o": [
+      "будеш",
+      "був",
+      "буду",
+      "є",
+      "буде"
+     ],
+     "a": 2,
+     "e": "Tamamlanmamış fiillerin birleşik gelecek zamanı бути'nin gelecek biçimi + mastarla kurulur: я буду працювати (ya da sentetik biçim працюватиму). будеш 2. tekil, буде 3. tekil kişidir; був geçmiş, є şimdiki zaman biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Ukraynaca cümlelerden hangisi dil bilgisi bakımından yanlıştır?",
+     "o": [
+      "Вона читала цікаву книжку.",
+      "Мій сестра працює в лікарні.",
+      "Діти граються в парку.",
+      "Ми з братом були у Львові.",
+      "Я буду вчитися в університеті."
+     ],
+     "a": 1,
+     "e": "сестра dişildir; iyelik sözcüğü de dişil olmalıdır: Моя сестра працює в лікарні. Diğer cümlelerde uyum doğrudur: читала dişil özneye, граються çoğul діти'ye, були 'ağabeyim ve ben' (biz) öznesine uyar; буду вчитися doğru gelecek zaman yapısıdır.",
+     "l": 2
+    },
+    {
+     "q": "Я п’ю каву без ----. (Kahveyi şekersiz içerim.)",
+     "o": [
+      "цукру",
+      "цукор",
+      "цукром",
+      "цукрові",
+      "цукри"
+     ],
+     "a": 0,
+     "e": "без 'olmadan, -sız' genitif ister: цукор → цукру (cansız eril isimlerin çoğu genitifte -у alır). цукром instrumental, цукрові datif, цукри yalın çoğuldur.",
+     "l": 1
+    },
+    {
+     "q": "Щоранку я йду до ----. (Her sabah okula gidiyorum.)",
+     "o": [
+      "школи",
+      "школа",
+      "школою",
+      "школі",
+      "школу"
+     ],
+     "a": 0,
+     "e": "Ukraynacada bir yere gitmek çoğunlukla до + genitif ile anlatılır: до школи 'okula'. до edatından sonra школу (akuzatif) gelmez; школу ancak в/у ile kullanılabilir (в школу). школою instrumental, школі datif/lokatif, школа yalındır.",
+     "l": 2
+    },
+    {
+     "q": "Ключі лежать у ----. (Anahtarlar çantada.)",
+     "o": [
+      "сумку",
+      "сумці",
+      "сумка",
+      "сумкою",
+      "сумки"
+     ],
+     "a": 1,
+     "e": "'Nerede?' sorusu у/в + lokatif ister. -ка ile biten dişil isimlerde lokatif ve datif -і ekinden önce к → ц değişir: сумка → у сумці (рука → руці, книга → книзі). сумку akuzatif (yön), сумкою instrumental, сумки genitif/çoğuldur.",
+     "l": 3
+    },
+    {
+     "q": "Я їду до Львова з ----. (Lviv’e bir arkadaşımla gidiyorum.)",
+     "o": [
+      "друга",
+      "другові",
+      "друг",
+      "другом",
+      "друзі"
+     ],
+     "a": 3,
+     "e": "з/із 'ile (birlikte)' anlamında instrumental ister: з другом. друга genitif/akuzatif, другові datif, друг yalın, друзі yalın çoğuldur. з + genitif ise 'den' anlamı verir (з Києва 'Kyiv’den').",
+     "l": 2
+    },
+    {
+     "q": "Мама ---- подарувала книжку. (Annem bana bir kitap hediye etti.)",
+     "o": [
+      "мене",
+      "мною",
+      "мій",
+      "мені",
+      "я"
+     ],
+     "a": 3,
+     "e": "'Bana' dolaylı nesne olduğu için datif gerekir: мені. мене genitif/akuzatif ('beni'), мною instrumental ('benimle'), мій iyelik, я yalın hâldir.",
+     "l": 3
+    },
+    {
+     "q": "У мене два ----. (İki erkek kardeşim var.)",
+     "o": [
+      "брата",
+      "братів",
+      "братам",
+      "братом",
+      "брати"
+     ],
+     "a": 4,
+     "e": "Ukraynacada два, три, чотири sayılarından sonra isim yalın çoğul biçimindedir: два брати, три книжки. Rusçadaki 'два брата' kalıbı Ukraynacada standart değildir. братів (çoğul genitif) beş ve üzerinden sonra gelir; братам datif, братом instrumentaldir.",
+     "l": 3
+    },
+    {
+     "q": "У групі п’ять ----. (Grupta beş öğrenci var.)",
+     "o": [
+      "студенти",
+      "студента",
+      "студентам",
+      "студентами",
+      "студентів"
+     ],
+     "a": 4,
+     "e": "5 ve üzeri sayılardan sonra isim çoğul genitif olur: п’ять студентів. студенти yalın çoğul (2–4'ten sonra), студента tekil genitif, студентам datif, студентами instrumental çoğuldur.",
+     "l": 2
+    },
+    {
+     "q": "Моїй бабусі вісімдесят ----. (Babaannem seksen yaşında.)",
+     "o": [
+      "роки",
+      "років",
+      "рік",
+      "року",
+      "літ"
+     ],
+     "a": 1,
+     "e": "Yaş datif + sayı + рік/роки/років kalıbıyla söylenir: бабусі вісімдесят років. 5 ve üzeri sayılardan sonra років (çoğul genitif) gelir; 1'den sonra рік, 2–4'ten sonra роки kullanılır. літ biçimi Rusçadaki 'лет' kalıbının etkisidir ve standart Ukraynacada yaş için kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Мій брат ---- за мене. (Ağabeyim benden büyük.)",
+     "o": [
+      "старий",
+      "найстарший",
+      "старший",
+      "старша",
+      "старше"
+     ],
+     "a": 2,
+     "e": "Karşılaştırma derecesi -ший/-іший ekiyle kurulur: старий → старший. 'den' anlamı за + akuzatif ya da ніж ile verilir: старший за мене / старший, ніж я. старий yalın derece, найстарший üstünlük, старша dişil, старше nötr biçimdir.",
+     "l": 1
+    },
+    {
+     "q": "Це ---- фільм, який я бачив. (Bu, gördüğüm en iyi film.)",
+     "o": [
+      "кращий",
+      "добрий",
+      "найкраще",
+      "найкращий",
+      "добре"
+     ],
+     "a": 3,
+     "e": "Üstünlük derecesi най- + karşılaştırma biçimiyle kurulur. добрий/гарний 'iyi' sözcüğünün karşılaştırma biçimi кращий, üstünlüğü найкращий'dir. кращий 'daha iyi', добрий 'iyi'; найкраще ve добре nötr/zarf biçimleridir; фільм eril olduğu için найкращий gelir.",
+     "l": 2
+    },
+    {
+     "q": "У мене немає ----. (Vaktim yok.)",
+     "o": [
+      "часу",
+      "час",
+      "часом",
+      "часі",
+      "часи"
+     ],
+     "a": 0,
+     "e": "Yokluk немає + genitif ile bildirilir: немає часу. час 'zaman' cansız eril bir isimdir ve genitifte -у alır. час yalın/akuzatif, часом instrumental, часі lokatif, часи çoğuldur. Ukraynacada час 'zaman', година 'saat' demektir.",
+     "l": 3
+    },
+    {
+     "q": "Мене ---- Олена. (Benim adım Olena.)",
+     "o": [
+      "звати",
+      "звук",
+      "звання",
+      "звичка",
+      "звикла"
+     ],
+     "a": 0,
+     "e": "Ad söylemenin kalıbı akuzatif zamir + звати'dır: Мене звати Олена. / Як тебе звати? звук 'ses', звання 'unvan', звичка 'alışkanlık', звикла 'alıştı' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Якби я мав більше часу, я ---- більше читав. (Daha çok vaktim olsaydı daha çok okurdum.)",
+     "o": [
+      "буду",
+      "був",
+      "би",
+      "є",
+      "будь"
+     ],
+     "a": 2,
+     "e": "Şart kipi geçmiş zaman biçimi + би/б ile kurulur ve kişiye göre değişmez: я би читав, ми б читали. Yan cümlede якби 'eğer …saydı' kullanılır. буду gelecek, був geçmiş, є şimdiki zaman, будь emir biçimidir.",
+     "l": 3
+    },
+    {
+     "q": "Учора я ---- усю книжку і сьогодні можу її повернути. (Dün kitabın tamamını okudum, bugün geri verebilirim.)",
+     "o": [
+      "читав",
+      "читаю",
+      "прочитав",
+      "прочитаю",
+      "прочитати"
+     ],
+     "a": 2,
+     "e": "Eylem tamamlanmış ve sonucu bugüne bağlanmıştır; bu yüzden tamamlanmış görünüşlü прочитати fiilinin geçmiş biçimi прочитав gelir. читав süreç bildirir ('okuyordum'), читаю şimdiki, прочитаю gelecek zaman, прочитати mastardır.",
+     "l": 3
+    },
+    {
+     "q": "Наступного року ми ---- в Канаді. (Gelecek yıl Kanada’da yaşayacağız.)",
+     "o": [
+      "живемо",
+      "жили",
+      "житиму",
+      "житимемо",
+      "житимуть"
+     ],
+     "a": 3,
+     "e": "Ukraynacaya özgü sentetik gelecek zaman mastar + -му, -меш, -ме, -мемо, -мете, -муть ekleriyle kurulur: жити → житимемо 'yaşayacağız' (= будемо жити). житиму 1. tekil, житимуть 3. çoğuldur; живемо şimdiki, жили geçmiş zamandır.",
+     "l": 3
+    },
+    {
+     "q": "----, іди сюди! (Olena, buraya gel!)",
+     "o": [
+      "Олена",
+      "Олену",
+      "Олени",
+      "Оленою",
+      "Олено"
+     ],
+     "a": 4,
+     "e": "Ukraynacada seslenme hâli (кличний відмінок) canlı olarak kullanılır; -а ile biten dişil isimlerde eki -о'dur: Олена → Олено, мама → мамо. Олена yalın, Олену akuzatif, Олени genitif, Оленою instrumentaldir.",
+     "l": 2
+    },
+    {
+     "q": "Ми довго говорили про ----. (Film hakkında uzun uzun konuştuk.)",
+     "o": [
+      "фільм",
+      "фільмі",
+      "фільму",
+      "фільмом",
+      "фільми"
+     ],
+     "a": 0,
+     "e": "Ukraynacada 'hakkında' anlamı про + akuzatif ile verilir: говорити про фільм. Rusçadaki 'о фильме' (lokatif) kalıbı buraya taşınmamalıdır; фільмі lokatif biçimdir. фільму genitif/datif, фільмом instrumental, фільми çoğuldur.",
+     "l": 3
+    },
+    {
+     "q": "Діти, ---- тихіше, малюк спить! (Çocuklar, daha sessiz konuşun, bebek uyuyor!)",
+     "o": [
+      "говори",
+      "говоримо",
+      "говорять",
+      "говоріть",
+      "говорити"
+     ],
+     "a": 3,
+     "e": "Birden fazla kişiye seslenildiği için emir kipinin çoğul biçimi gerekir: говоріть. говори tekil emirdir; говоримо ve говорять şimdiki zaman, говорити mastardır.",
+     "l": 2
+    },
+    {
+     "q": "Це жінка, ---- працює в лікарні. (Bu, hastanede çalışan kadın.)",
+     "o": [
+      "який",
+      "яке",
+      "які",
+      "якої",
+      "яка"
+     ],
+     "a": 4,
+     "e": "İlgi zamiri який, яка, яке, які bağlandığı ismin cinsiyet ve sayısına uyar; yan cümledeki görevi hâlini belirler. жінка dişil tekildir ve yan cümlede özne olduğu için яка gelir. якої dişil genitif biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Я не прийшов на заняття, ---- був хворий. (Hasta olduğum için derse gelmedim.)",
+     "o": [
+      "але",
+      "бо",
+      "хоча",
+      "якщо",
+      "коли"
+     ],
+     "a": 1,
+     "e": "İkinci cümle sebep bildirir; 'çünkü' бо (ya da тому що) ile verilir. але 'ama', хоча 'rağmen', якщо 'eğer', коли 'ne zaman, -dığında' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "— Звідки ти?\n— ----\nDiyaloğu en uygun biçimde tamamlayan seçenek hangisidir?",
+     "o": [
+      "Я їду до Туреччини.",
+      "Мені двадцять років.",
+      "Мене звати Емре.",
+      "Дякую, добре.",
+      "Я з Туреччини, з Анкари."
+     ],
+     "a": 4,
+     "e": "Звідки 'nereden' sorusu kişinin nereli olduğunu sorar; cevap з + genitif ile verilir: з Туреччини 'Türkiye’den'. Я їду до Туреччини 'Türkiye’ye gidiyorum' yön bildirir; diğerleri yaş, ad ve hâl hatır cevabıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Erkek kardeşim bana yeni bir telefon aldı.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Брат купив мене новий телефон.",
+      "Брат купив мені новий телефон.",
+      "Брат купить мені новий телефон.",
+      "Я купив братові новий телефон.",
+      "Брат купив мені старий телефон."
+     ],
+     "a": 1,
+     "e": "'Bana' datif мені ile verilir; geçmiş zaman eril tekil купив. мене akuzatif ('beni'), купить gelecek zaman, üçüncü seçenekte alan ve veren yer değiştirmiştir; старий 'eski' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Ми не змогли прийти, бо не було автобуса.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Otobüs olmadığı için gelemedik.",
+      "Otobüs varken gelmeyi istemedik.",
+      "Otobüs olmasaydı gelemezdik.",
+      "Otobüs olmadığı için gelemeyeceğiz.",
+      "Otobüsü kaçırdığımız için geç kaldık."
+     ],
+     "a": 0,
+     "e": "немає 'yok' sözcüğünün geçmişi не було + genitif'tir: не було автобуса 'otobüs yoktu'. не змогли прийти 'gelemedik', бо 'çünkü'. Diğer seçenekler ilişkiyi, kipi, zamanı ya da olayı değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Якщо завтра буде гарна погода, ----\" cümlesini anlamca en uygun biçimde tamamlayan seçenek hangisidir?",
+     "o": [
+      "ми їздили на природу.",
+      "ми б поїхали вчора.",
+      "ми поїдемо на природу.",
+      "вчора йшов дощ.",
+      "ми не їздили на природу."
+     ],
+     "a": 2,
+     "e": "Якщо + gelecek zaman gerçek bir şart bildirir; ana cümle de gelecek zamanda olmalıdır: поїдемо 'gideceğiz' (tamamlanmış fiilin çekimli biçimi gelecek anlamı taşır). Diğer seçenekler geçmiş zaman ya da geçmişe ait şart içerdiği için 'yarın' ile çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Біля ---- є гарний парк. (Evin yanında güzel bir park var.)",
+     "o": [
+      "будинок",
+      "будинком",
+      "будинку",
+      "будинки",
+      "будинкові"
+     ],
+     "a": 2,
+     "e": "біля 'yanında, yakınında' genitif ister: будинок → будинку. будинок yalın/akuzatif, будинком instrumental, будинки çoğul, будинкові datif biçimdir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "uk_kelime",
+   "title": "Kelime bilgisi ve kalıp ifadeler",
+   "minutes": 6,
+   "summary": [
+    [
+     "YDS'de kelime",
+     "Ukraynaca bölümde kelime bilgisi doğrudan anlam, boşluk doldurma, eş/zıt anlam, diyalog ve çeviri sorularıyla ölçülür. Kurum, toplum, ekonomi ve günlük yaşam kelimeleri önceliklidir."
+    ],
+    [
+     "Kurum ve yerler",
+     "лікарня hastane, аеропорт havalimanı, вокзал gar, бібліотека kütüphane, суд mahkeme, театр tiyatro, аптека eczane, зупинка durak."
+    ],
+    [
+     "Devlet ve toplum",
+     "держава devlet, уряд hükümet, закон kanun, вибори seçimler, суспільство toplum, населення nüfus, безробіття işsizlik, довкілля çevre."
+    ],
+    [
+     "Akademik fiiller",
+     "збільшувати artırmak, зменшувати azaltmak, покращувати iyileştirmek, запобігати önlemek, впливати на etkilemek, залежати від bağlı olmak, вимагати gerektirmek, забезпечувати sağlamak."
+    ],
+    [
+     "Günlük kalıplar",
+     "Добрий день, Дякую, Будь ласка, Вибачте, Нема за що (bir şey değil), Смачного (afiyet olsun), На добраніч, Як справи?, Скільки коштує?"
+    ],
+    [
+     "Ay adları",
+     "січень, лютий, березень, квітень, травень, червень, липень, серпень, вересень, жовтень, листопад, грудень: Slav kökenli adlardır."
+    ],
+    [
+     "Aldatıcı benzerler",
+     "час zaman (saat: година), неділя pazar (hafta: тиждень), чоловік erkek/koca (insan: людина), дружина eş (kadın), питання soru (пиття içecek)."
+    ],
+    [
+     "Bağlayıcılar",
+     "але ama, проте/однак ancak, бо/тому що çünkü, тому bu yüzden, хоча -e rağmen, через + akuzatif yüzünden, завдяки + datif sayesinde, замість + genitif yerine."
+    ]
+   ],
+   "mustKnow": [
+    "година = saat; рік = yıl; час = zaman.",
+    "неділя = pazar; тиждень = hafta.",
+    "чоловік = erkek, koca; людина = insan; дружина = eş (kadın).",
+    "уряд hükümet, держава devlet.",
+    "Дякую teşekkürler; Будь ласка lütfen/rica ederim; Нема за що bir şey değil.",
+    "листопад kasım, жовтень ekim, травень mayıs.",
+    "двері 'kapı' çoğul isimdir.",
+    "збільшувати ↔ зменшувати; відчиняти ↔ зачиняти; дорогий ↔ дешевий.",
+    "Так = evet, ні = hayır."
+   ],
+   "haps": [
+    {
+     "f": "Ukraynaca 'година' ne demek?",
+     "b": "Saat (yıl: рік; zaman: час).",
+     "hot": true
+    },
+    {
+     "f": "Ukraynaca 'неділя' ne demek?",
+     "b": "Pazar günü (hafta: тиждень).",
+     "hot": true
+    },
+    {
+     "f": "Ukraynaca 'hükümet' ve 'devlet'?",
+     "b": "уряд / держава"
+    },
+    {
+     "f": "Ukraynaca 'işsizlik'?",
+     "b": "безробіття"
+    },
+    {
+     "f": "Ukraynaca 'kasım' ayı?",
+     "b": "листопад"
+    },
+    {
+     "f": "Teşekküre cevap 'bir şey değil'?",
+     "b": "Нема за що."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ukraynaca 'аеропорт' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hastane",
+      "kütüphane",
+      "tren garı",
+      "havalimanı",
+      "mahkeme"
+     ],
+     "a": 3,
+     "e": "аеропорт 'havalimanı'dır. Hastane лікарня, kütüphane бібліотека, tren garı вокзал, mahkeme суд'dur.",
+     "l": 1
+    },
+    {
+     "q": "'hükümet' anlamındaki Ukraynaca kelime hangisidir?",
+     "o": [
+      "держава",
+      "закон",
+      "суд",
+      "вибори",
+      "уряд"
+     ],
+     "a": 4,
+     "e": "Hükümet уряд'dır. держава 'devlet', закон 'kanun', суд 'mahkeme', вибори 'seçimler' anlamındadır; devlet ile hükümet karıştırılmamalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Ukraynaca 'година' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "yıl",
+      "saat (60 dakika; saat kaç sorusunda)",
+      "gün",
+      "hafta",
+      "ay"
+     ],
+     "a": 1,
+     "e": "Ukraynacada година 'saat' anlamındadır: Котра година? 'Saat kaç?', дві години 'iki saat'. Sırpçada aynı yazılışlı kelime 'yıl' demektir; Ukraynacada yıl рік'tir. Gün день, hafta тиждень, ay місяць'tır.",
+     "l": 3
+    },
+    {
+     "q": "Ukraynaca 'неділя' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hafta",
+      "pazartesi",
+      "pazar günü",
+      "cumartesi",
+      "ay"
+     ],
+     "a": 2,
+     "e": "Ukraynacada неділя yalnızca 'pazar' günüdür. Hafta тиждень'dir; Rusçadaki 'неделя' (hafta) ile karıştırılmamalıdır. Pazartesi понеділок, cumartesi субота, ay місяць'tır.",
+     "l": 3
+    },
+    {
+     "q": "Ukraynaca 'час' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "saat",
+      "gün",
+      "dakika",
+      "yıl",
+      "zaman, vakit"
+     ],
+     "a": 4,
+     "e": "Ukraynacada час 'zaman, vakit' demektir: У мене немає часу 'Vaktim yok'. Rusçadaki 'час' (saat) anlamı Ukraynacada година ile verilir. Gün день, dakika хвилина, yıl рік'tir.",
+     "l": 3
+    },
+    {
+     "q": "'işsizlik' anlamındaki Ukraynaca kelime hangisidir?",
+     "o": [
+      "безробіття",
+      "населення",
+      "розвиток",
+      "освіта",
+      "дослідження"
+     ],
+     "a": 0,
+     "e": "İşsizlik безробіття'dir (без- '-sız' + робота 'iş'). населення 'nüfus', розвиток 'gelişme', освіта 'eğitim', дослідження 'araştırma' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Ця сумка дуже ----, вона коштує десять тисяч гривень.\" cümlesinde boşluğa hangisi gelmelidir? (Bu çanta çok …, on bin grivna tutuyor.)",
+     "o": [
+      "дешева",
+      "легка",
+      "порожня",
+      "дорога",
+      "мала"
+     ],
+     "a": 3,
+     "e": "Fiyatın yüksek olduğu söylendiği için 'pahalı' anlamındaki дорогий (dişil: дорога) gelir; сумка dişildir. дешева 'ucuz' anlamca çelişir; легка 'hafif', порожня 'boş', мала 'küçük' fiyatla ilgili değildir.",
+     "l": 1
+    },
+    {
+     "q": "Ukraynaca 'відчиняти' (açmak) fiilinin zıt anlamlısı hangisidir?",
+     "o": [
+      "починати",
+      "продовжувати",
+      "зачиняти",
+      "виходити",
+      "заходити"
+     ],
+     "a": 2,
+     "e": "відчиняти 'açmak (kapı, pencere)' fiilinin zıddı зачиняти 'kapatmak'tır. починати 'başlamak', продовжувати 'devam etmek', виходити 'çıkmak', заходити 'girmek, uğramak' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Ukraynaca 'гарний' (güzel) kelimesine anlamca en yakın kelime hangisidir?",
+     "o": [
+      "поганий",
+      "красивий",
+      "старий",
+      "сумний",
+      "важкий"
+     ],
+     "a": 1,
+     "e": "гарний ve красивий 'güzel' anlamında eş anlamlılardır. поганий 'kötü' zıt anlamlıdır; старий 'yaşlı, eski', сумний 'üzgün', важкий 'ağır, zor' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Ukraynacada 'Teşekkür ederim' anlamında hangisi söylenir?",
+     "o": [
+      "Дякую",
+      "Будь ласка",
+      "Вибачте",
+      "Привіт",
+      "До побачення"
+     ],
+     "a": 0,
+     "e": "Дякую 'teşekkür ederim'dir. Будь ласка 'lütfen / rica ederim', Вибачте 'affedersiniz', Привіт 'merhaba', До побачення 'hoşça kalın' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Ukraynacada hem 'lütfen' hem de teşekküre karşılık 'rica ederim' anlamında kullanılan ifade hangisidir?",
+     "o": [
+      "Дякую",
+      "Вибачте",
+      "Добраніч",
+      "Привіт",
+      "Будь ласка"
+     ],
+     "a": 4,
+     "e": "Будь ласка hem rica ederken 'lütfen' hem de teşekküre cevap olarak 'rica ederim' anlamında kullanılır. Дякую 'teşekkürler', Вибачте 'özür dilerim', Добраніч 'iyi geceler', Привіт 'merhaba'dır.",
+     "l": 2
+    },
+    {
+     "q": "Ukraynaca 'дружина' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "kız kardeş",
+      "arkadaşlık",
+      "komşu",
+      "eş (kadın), karı",
+      "teyze"
+     ],
+     "a": 3,
+     "e": "Ukraynacada дружина 'eş (kadın)' anlamındadır: моя дружина 'eşim'. Rusçadaki benzer kelimenin anlamı farklıdır. Kız kardeş сестра, arkadaşlık дружба, komşu сусід, teyze тітка'dır.",
+     "l": 3
+    },
+    {
+     "q": "Ukraynaca 'чоловік' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "insan (genel)",
+      "çocuk",
+      "baba",
+      "erkek kardeş",
+      "erkek; koca"
+     ],
+     "a": 4,
+     "e": "Ukraynacada чоловік hem 'erkek' hem 'koca' anlamındadır: мій чоловік 'kocam'. Genel olarak 'insan' людина'dır; Rusçadaki 'человек' (insan) ile karıştırılmamalıdır. Çocuk дитина, baba батько, erkek kardeş брат'tır.",
+     "l": 3
+    },
+    {
+     "q": "Ukraynaca 'листопад' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "kasım",
+      "ekim",
+      "eylül",
+      "aralık",
+      "ocak"
+     ],
+     "a": 0,
+     "e": "Ukraynaca ay adları Slav kökenlidir: листопад (kelimesi kelimesine 'yaprak dökümü') 'kasım'dır. Ekim жовтень, eylül вересень, aralık грудень, ocak січень'dir. Bazı Slav dillerinde benzer kelime farklı aya karşılık gelebilir.",
+     "l": 3
+    },
+    {
+     "q": "Ukraynaca 'травень' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "mart",
+      "mayıs",
+      "nisan",
+      "haziran",
+      "temmuz"
+     ],
+     "a": 1,
+     "e": "травень 'mayıs'tır (трава 'ot, çimen' kökünden). Mart березень, nisan квітень, haziran червень, temmuz липень'dir.",
+     "l": 1
+    },
+    {
+     "q": "'cevap vermek' anlamındaki Ukraynaca kelime hangisidir?",
+     "o": [
+      "відпочивати",
+      "відкривати",
+      "відповідати",
+      "пояснювати",
+      "вирішувати"
+     ],
+     "a": 2,
+     "e": "Cevap vermek відповідати (tamamlanmış: відповісти)'dır. відпочивати 'dinlenmek', відкривати 'açmak', пояснювати 'açıklamak', вирішувати 'karar vermek, çözmek' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Він не був багатим, ---- завжди допомагав іншим.\" cümlesinde boşluğa hangisi gelmelidir? (Zengin değildi, yine de hep başkalarına yardım ederdi.)",
+     "o": [
+      "тому",
+      "бо",
+      "якщо",
+      "проте",
+      "поки"
+     ],
+     "a": 3,
+     "e": "İkinci cümle beklentiye aykırı bir durum anlatır; 'ancak, yine de' anlamındaki проте gelir. тому 'bu yüzden' sonuç, бо 'çünkü' sebep, якщо 'eğer' şart, поки '-iken' zaman bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Ukraynaca 'вимагати' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "önlemek",
+      "talep etmek, gerektirmek",
+      "iyileştirmek",
+      "azaltmak",
+      "tahmin etmek"
+     ],
+     "a": 1,
+     "e": "вимагати 'talep etmek, istemek, gerektirmek' anlamındadır: Ця робота вимагає терпіння 'Bu iş sabır gerektirir'. Önlemek запобігати, iyileştirmek покращувати, azaltmak зменшувати, tahmin etmek передбачати'dır.",
+     "l": 3
+    },
+    {
+     "q": "'önlemek' anlamındaki Ukraynaca kelime hangisidir?",
+     "o": [
+      "покращувати",
+      "запобігати",
+      "збільшувати",
+      "зменшувати",
+      "забезпечувати"
+     ],
+     "a": 1,
+     "e": "Önlemek запобігати (+ datif: запобігати хворобам 'hastalıkları önlemek')'dır. покращувати 'iyileştirmek', збільшувати 'artırmak', зменшувати 'azaltmak', забезпечувати 'sağlamak' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Через високі ціни кількість туристів у місті цього року ----.\" cümlesinde boşluğa hangisi gelmelidir? (Yüksek fiyatlar yüzünden bu yıl şehirdeki turist sayısı …)",
+     "o": [
+      "зменшилася",
+      "збільшилася",
+      "покращилася",
+      "народилася",
+      "одяглася"
+     ],
+     "a": 0,
+     "e": "Yüksek fiyatlar turist sayısını azaltır: зменшилася 'azaldı'. збільшилася 'arttı' mantıkça çelişir; покращилася 'iyileşti', народилася 'doğdu', одяглася 'giyindi' sayıyla kullanılmaz. через + akuzatif 'yüzünden' kalıbına dikkat edin.",
+     "l": 3
+    },
+    {
+     "q": "Ukraynaca 'довкілля' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "nüfus",
+      "iklim",
+      "çevre (doğal çevre)",
+      "orman",
+      "hava durumu"
+     ],
+     "a": 2,
+     "e": "довкілля 'çevre, doğal çevre' anlamındadır (навколишнє середовище ile eş anlamlı): захист довкілля 'çevrenin korunması'. Nüfus населення, iklim клімат, orman ліс, hava durumu погода'dır.",
+     "l": 1
+    },
+    {
+     "q": "Ukraynaca 'дослідження' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "gelişme",
+      "araştırma",
+      "eğitim",
+      "nüfus",
+      "seçim"
+     ],
+     "a": 1,
+     "e": "дослідження 'araştırma'dır (досліджувати 'araştırmak'). Gelişme розвиток, eğitim освіта, nüfus населення, seçim вибір/вибори'dir.",
+     "l": 1
+    },
+    {
+     "q": "— Скільки коштує цей квиток?\n— ----\nDiyaloğu en uygun biçimde tamamlayan seçenek hangisidir?",
+     "o": [
+      "Двісті гривень.",
+      "О сьомій годині.",
+      "На другому поверсі.",
+      "Щодня.",
+      "Два роки."
+     ],
+     "a": 0,
+     "e": "Скільки коштує? 'Ne kadar?' sorusu fiyat sorar; cevap 'İki yüz grivna' olur (гривня'nın çoğul genitifi гривень). Diğer seçenekler saati, yeri, sıklığı ve süreyi bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Ukraynaca 'питання' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "içecek",
+      "cevap",
+      "soru",
+      "yemek",
+      "şarkı"
+     ],
+     "a": 2,
+     "e": "питання 'soru'dur (питати 'sormak'). Benzer görünen пиття 'içecek, içme' anlamındadır. Cevap відповідь, yemek їжа, şarkı пісня'dır.",
+     "l": 2
+    },
+    {
+     "q": "Ukraynaca 'потяг' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "tren",
+      "otobüs",
+      "uçak",
+      "gemi",
+      "otomobil"
+     ],
+     "a": 0,
+     "e": "потяг (ya da поїзд) 'tren'dir. Otobüs автобус, uçak літак, gemi корабель, otomobil автомобіль/машина'dır.",
+     "l": 1
+    },
+    {
+     "q": "Ukraynaca 'лікарня' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "eczane",
+      "doktor",
+      "ilaç",
+      "hastane",
+      "okul"
+     ],
+     "a": 3,
+     "e": "лікарня 'hastane'dir; aynı kökten лікар 'doktor', ліки 'ilaç' gelir. Eczane аптека, okul школа'dır. Ek farkına dikkat: -ар kişi, -ня yer bildirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Нема за що.\" ifadesinin Türkçe anlamı hangisidir?",
+     "o": [
+      "Hiçbir şeyim yok.",
+      "Neden olmasın?",
+      "Hiçbir yerde yok.",
+      "Hiç fark etmez.",
+      "Bir şey değil (teşekküre cevap olarak)."
+     ],
+     "a": 4,
+     "e": "Нема за що kelimesi kelimesine 'teşekkür edilecek bir şey yok' demektir ve Дякую'ya cevap olarak 'bir şey değil, rica ederim' anlamında kullanılır. Diğer seçenekler kelime kelime çeviriden doğan yanlış yorumlardır.",
+     "l": 3
+    },
+    {
+     "q": "\"Україна має вихід до моря, а також багато великих ----, наприклад Дніпро, Дністер і Десна.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "гір",
+      "озер",
+      "річок",
+      "міст",
+      "лісів"
+     ],
+     "a": 2,
+     "e": "Дніпро (Dinyeper), Дністер (Dinyester) ve Десна nehir adlarıdır; 'birçok büyük nehir' багато великих річок olur (багато + çoğul genitif; річка → річок). гір 'dağların', озер 'göllerin', міст 'şehirlerin', лісів 'ormanların' çoğul genitifidir.",
+     "l": 2
+    },
+    {
+     "q": "Ukraynaca 'двері' kelimesi için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "'Pencere' anlamındadır.",
+      "'Kapı' anlamındadır ve dişil tekildir.",
+      "'Avlu' anlamındadır.",
+      "'Kapı' anlamındadır ve yalnızca çoğul biçimde kullanılır.",
+      "'Duvar' anlamındadır."
+     ],
+     "a": 3,
+     "e": "двері 'kapı' anlamındadır ve yalnızca çoğul biçimi olan bir isimdir: Двері відчинені 'Kapı açık'. Pencere вікно, avlu подвір’я, duvar стіна'dır.",
+     "l": 3
+    },
+    {
+     "q": "'karar vermek' anlamındaki Ukraynaca kelime hangisidir?",
+     "o": [
+      "відповісти",
+      "відкрити",
+      "відпочити",
+      "пояснити",
+      "вирішити"
+     ],
+     "a": 4,
+     "e": "Karar vermek вирішити (tamamlanmamış: вирішувати)'dir; aynı fiil 'çözmek' anlamına da gelir: вирішити проблему 'sorunu çözmek'. відповісти 'cevap vermek', відкрити 'açmak', відпочити 'dinlenmek', пояснити 'açıklamak' anlamındadır.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "uk_ceviri",
+   "title": "Çeviri: Türkçe ↔ Ukraynaca",
+   "minutes": 6,
+   "summary": [
+    [
+     "Soru tipi",
+     "Ukraynaca sınavda Türkçeden Ukraynacaya ve Ukraynacadan Türkçeye 'en uygun çeviri' soruları önemli yer tutar. Doğru seçenek anlamı eksiksiz ve fazlasız aktarır; çeldiriciler genellikle tek bir öğeyi değiştirir."
+    ],
+    [
+     "Kontrol listesi",
+     "Her seçenekte beş öğeyi kontrol edin: zaman, kişi, olumluluk/olumsuzluk, bağlaç (ilişki) ve anahtar kelime. Biri farklıysa seçenek elenir."
+    ],
+    [
+     "Zaman işaretleri",
+     "Geçmiş: -в/-ла/-ли (читав); gelecek: буду + mastar, читатиму ya da прочитаю; şart: geçmiş biçim + б/би. вчора, минулого року geçmiş; завтра, наступного тижня gelecek ister."
+    ],
+    [
+     "Şart yapıları",
+     "якщо + gelecek/şimdiki zaman gerçek şart ('…rsa'); якби + geçmiş biçim, ana cümlede б/би gerçekleşmemiş şart ('…saydı …rdı')."
+    ],
+    [
+     "İlişki bildiren kelimeler",
+     "бо/тому що çünkü, тому bu yüzden, хоча -e rağmen, щоб …mek için, щойно …ır …maz, незважаючи на ne olursa olsun, чим …, тим … ne kadar … o kadar."
+    ],
+    [
+     "Kalıplar",
+     "як на мене bana kalırsa, малоймовірно pek olası değil, нам варто …meliyiz, мені шкода üzgünüm, мені треба … gerekiyor, пів на п’яту dört buçuk."
+    ],
+    [
+     "Olumsuzluk",
+     "Olumsuz zamirle fiil de olumsuz olur: Я нікому не скажу 'kimseye söylemeyeceğim', Я ніколи не курю 'asla sigara içmem'."
+    ]
+   ],
+   "mustKnow": [
+    "Doğru çeviri anlamı eksiksiz ve fazlasız aktarır.",
+    "Zaman, kişi, olumsuzluk, bağlaç ve anahtar kelime tek tek kontrol edilir.",
+    "за два тижні 'iki haftada'; два тижні тому 'iki hafta önce'.",
+    "по понеділках 'pazartesi günleri'.",
+    "щоб + mastar = …mek için.",
+    "щойно = …ır …maz.",
+    "малоймовірно = pek olası değil.",
+    "вільне місце = boş yer; безкоштовний = ücretsiz.",
+    "Meslek instrumental ile: працює вчителькою."
+   ],
+   "haps": [
+    {
+     "f": "'Kimseye söylemeyeceğim' Ukraynaca?",
+     "b": "Я нікому не скажу / не розповім.",
+     "hot": true
+    },
+    {
+     "f": "'Yardımın olmasaydı başaramazdım' Ukraynaca?",
+     "b": "Якби не твоя допомога, я б не впорався.",
+     "hot": true
+    },
+    {
+     "f": "'Varır varmaz haber vereceğim' Ukraynaca?",
+     "b": "Щойно приїду, повідомлю."
+    },
+    {
+     "f": "'Bana kalırsa' Ukraynaca?",
+     "b": "Як на мене"
+    },
+    {
+     "f": "'Pek olası değil' Ukraynaca?",
+     "b": "Малоймовірно"
+    },
+    {
+     "f": "'Saat dört buçuk' Ukraynaca?",
+     "b": "Пів на п’яту."
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"Her sabah yedide kalkarım.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Щовечора я встаю о сьомій.",
+      "Щоранку я встаю о сьомій.",
+      "Сьогодні вранці я встав о сьомій.",
+      "Щоранку я лягаю спати о сьомій.",
+      "Щоранку я встаю о восьмій."
+     ],
+     "a": 1,
+     "e": "Щоранку 'her sabah' alışkanlık bildirir ve şimdiki zamanla kullanılır; встаю 'kalkarım', о сьомій 'yedide'. Diğer seçeneklerde zaman ifadesi (щовечора 'her akşam', сьогодні вранці 'bu sabah'), fiil (лягаю спати 'yatarım') ya da saat (о восьмій 'sekizde') değiştirilmiştir.",
+     "l": 1
+    },
+    {
+     "q": "\"Моя мама працює вчителькою в початковій школі.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Annem bir lisede müdür olarak çalışıyor.",
+      "Annem ilkokulda öğretmen olarak çalışıyordu.",
+      "Annem bir ilkokulda öğretmen olarak çalışıyor.",
+      "Kız kardeşim bir ilkokulda öğretmen olarak çalışıyor.",
+      "Annem ilkokula gidiyor."
+     ],
+     "a": 2,
+     "e": "Meslek працювати + instrumental ile söylenir: працює вчителькою 'öğretmen olarak çalışıyor'; початкова школа 'ilkokul'. Diğer seçenekler kurumu, zamanı (çalışıyordu), kişiyi ya da eylemi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Müze pazartesi günleri kapalıdır.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Музей відчинений по понеділках.",
+      "Музей зачинений по суботах.",
+      "Магазин зачинений по понеділках.",
+      "Музей буде зачинений у понеділок.",
+      "Музей зачинений по понеділках."
+     ],
+     "a": 4,
+     "e": "Tekrar eden günler по + çoğul lokatif ile verilir: по понеділках 'pazartesi günleri'; зачинений 'kapalı'. відчинений 'açık', по суботах 'cumartesileri', магазин 'mağaza' anlamındadır; буде зачинений у понеділок yalnızca 'pazartesi kapalı olacak' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Я не знав, що ти так добре розмовляєш українською.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Ukraynacayı bu kadar iyi konuşabileceğini biliyordum.",
+      "Ukraynacayı bu kadar iyi konuştuğunu bilmiyordum.",
+      "Ukraynacayı iyi konuşmadığını bilmiyordum.",
+      "Ukraynacayı bu kadar iyi konuştuğumu bilmiyordun.",
+      "Ukraynacayı daha iyi konuşmanı isterdim."
+     ],
+     "a": 1,
+     "e": "не знав 'bilmiyordum' (1. tekil, olumsuz), що ти … розмовляєш 'konuştuğunu', так добре 'bu kadar iyi'. розмовляти українською 'Ukraynaca konuşmak' instrumental ile kurulur. Diğer seçenekler olumsuzluğu, kişiyi ya da kipi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Geçen yaz ailemle birlikte Karpatlar’da tatil yaptık.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Наступного літа ми з родиною відпочиватимемо в Карпатах.",
+      "Минулої зими ми з родиною відпочивали в Карпатах.",
+      "Минулого літа я сам відпочивав у Карпатах.",
+      "Минулого літа ми з родиною відпочивали в Карпатах.",
+      "Минулого літа ми з родиною відпочивали в Одесі."
+     ],
+     "a": 3,
+     "e": "Минулого літа 'geçen yaz', ми з родиною 'ailemle (biz)', відпочивали 'tatil yaptık, dinlendik', в Карпатах 'Karpatlar’da'. Diğer seçenekler zamanı, mevsimi, kişiyi (я сам 'tek başıma') ya da yeri değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Якщо в тебе будуть питання, телефонуй мені без вагань.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sorun olduğu için beni aradın.",
+      "Sorun olsaydı beni arardın.",
+      "Sorun olursa seni ararım.",
+      "Hiç sorun yoksa beni arama.",
+      "Sorun olursa beni çekinmeden ara."
+     ],
+     "a": 4,
+     "e": "якщо + gelecek zaman gerçek şart bildirir ('olursa'); телефонуй мені 'beni ara' (emir; телефонувати datif ister), без вагань 'çekinmeden'. питання burada 'soru' anlamındadır. Diğer seçenekler zamanı, kipi, kişiyi ya da şartın yönünü değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu kitabı iki haftada okudum.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Я прочитаю цю книжку за два тижні.",
+      "Я прочитав цю книжку за два тижні.",
+      "Я читав цю книжку два тижні тому.",
+      "Я прочитав цю книжку за два дні.",
+      "Я не прочитав цю книжку навіть за два тижні."
+     ],
+     "a": 1,
+     "e": "Bir eylemin ne kadar sürede tamamlandığı за + akuzatif ile verilir: за два тижні 'iki haftada' (два + yalın çoğul тижні). два тижні тому 'iki hafta önce' anlamındadır; diğer seçenekler zamanı, süreyi ya da olumluluğu değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Де можна купити квиток на автобус?\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Otobüs bileti ne kadar?",
+      "Otobüs bileti nereden alınabilir?",
+      "Otobüs nereden kalkıyor?",
+      "Otobüs biletini nereden aldın?",
+      "Tren bileti nereden alınabilir?"
+     ],
+     "a": 1,
+     "e": "Де можна 'nerede … mümkün, nereden … alınabilir', квиток на автобус 'otobüs bileti'. Diğer seçenekler fiyatı, kalkış yerini, geçmiş zamanı ya da aracı (tren) sorar.",
+     "l": 1
+    },
+    {
+     "q": "\"Hava çok soğuk olmasına rağmen çocuklar dışarıda oynuyor.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Оскільки дуже холодно, діти граються вдома.",
+      "Хоча дуже холодно, діти граються надворі.",
+      "Хоча дуже тепло, діти граються надворі.",
+      "Тому що дуже холодно, діти граються надворі.",
+      "Хоча було дуже холодно, діти не гралися надворі."
+     ],
+     "a": 1,
+     "e": "'-e rağmen' хоча ile verilir; діти граються 'çocuklar oynuyor', надворі 'dışarıda'. Оскільки ve тому що sebep bildirir; тепло 'sıcak' anlamındadır; son seçenek olumsuz geçmiş zamandır.",
+     "l": 3
+    },
+    {
+     "q": "\"Чим більше ти читаєш, тим краще пишеш.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çok okuyan herkes iyi yazar.",
+      "Daha az okursan daha iyi yazarsın.",
+      "Okumak yazmaktan daha iyidir.",
+      "Ne kadar çok yazarsan o kadar iyi okursun.",
+      "Ne kadar çok okursan o kadar iyi yazarsın."
+     ],
+     "a": 4,
+     "e": "чим + karşılaştırma …, тим + karşılaştırma kalıbı 'ne kadar …sa o kadar …' anlamındadır. Diğer seçenekler kalıbı genellemeye çevirir, karşılaştırma yönünü bozar ya da okuma ile yazmayı yer değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Erkek kardeşim benden iki yaş küçük.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Мій брат на два роки старший за мене.",
+      "Моєму братові два роки.",
+      "Мій брат на два роки молодший за мене.",
+      "Мій брат на п’ять років молодший за мене.",
+      "Я на два роки молодший за брата."
+     ],
+     "a": 2,
+     "e": "Fark на + akuzatif ile verilir: на два роки 'iki yaş'; молодший за мене 'benden küçük'. старший 'büyük', Моєму братові два роки 'kardeşim iki yaşında'; diğerleri farkı ya da karşılaştırmanın yönünü değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Уряд оголосив нові заходи для зменшення безробіття.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hükümet işsizliği azaltmak için yeni önlemler açıkladı.",
+      "Hükümet işsizliği artıran önlemleri kaldırdı.",
+      "Hükümet işsizliği azaltmak için yeni önlemler alacak.",
+      "Devlet yeni bir anayasa açıkladı.",
+      "Hükümet işsizliğin azaldığını açıkladı."
+     ],
+     "a": 0,
+     "e": "уряд 'hükümet', оголосив 'açıkladı, duyurdu', заходи 'önlemler', для зменшення безробіття 'işsizliğin azaltılması için'. Diğer seçenekler eylemi, zamanı, özneyi ya da içeriği değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Doktor bana daha az kahve içmemi tavsiye etti.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Лікар порадив мені пити більше кави.",
+      "Лікар заборонив мені пити каву.",
+      "Я порадив лікареві пити менше кави.",
+      "Лікар порадить мені пити менше кави.",
+      "Лікар порадив мені пити менше кави."
+     ],
+     "a": 4,
+     "e": "порадити комусь + mastar 'birine …mesini tavsiye etmek'; менше кави 'daha az kahve' (менше + genitif). більше 'daha çok', заборонив 'yasakladı'; diğerleri kişileri ya da zamanı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Сьогодні дуже гарна погода, ходімо в парк.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bugün hava çok güzel, haydi parka gidelim.",
+      "Bugün hava çok kötü, evde kalalım.",
+      "Dün hava çok güzeldi, parka gittik.",
+      "Bugün hava çok güzel, ama parka gidemeyiz.",
+      "Yarın hava güzel olursa parka gideriz."
+     ],
+     "a": 0,
+     "e": "погода 'hava (durumu)', ходімо 'haydi gidelim' (emir kipinin 1. çoğul biçimi). Diğer seçenekler havayı, zamanı ya da öneriyi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu proje tamamlanırsa şehirdeki trafik sıkışıklığı önemli ölçüde azalacak.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Якщо цей проєкт буде завершено, затори в місті значно збільшаться.",
+      "Оскільки цей проєкт завершено, затори в місті значно зменшилися.",
+      "Якщо цей проєкт буде завершено, затори в місті значно зменшаться.",
+      "Якщо цей проєкт не буде завершено, затори в місті значно зменшаться.",
+      "Якщо цей проєкт буде завершено, затори в місті трохи зменшаться."
+     ],
+     "a": 2,
+     "e": "якщо 'eğer', буде завершено 'tamamlanırsa' (kişisiz edilgen), затори 'trafik sıkışıklıkları', значно 'önemli ölçüde', зменшаться 'azalacak'. збільшаться 'artacak', оскільки … завершено 'tamamlandığı için', не буде завершено olumsuz şart, трохи 'biraz' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Дослідження показало, що діти, які більше сплять, мають кращі результати в школі.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Araştırma, daha çok uyuyan çocukların okulda daha iyi sonuçlar aldığını gösterdi.",
+      "Araştırma, okulda başarılı çocukların daha az uyuduğunu gösterdi.",
+      "Araştırma, daha çok uyuyan çocukların okulda daha kötü sonuçlar aldığını gösterdi.",
+      "Araştırmaya göre çocukların daha çok uyuması gerekir.",
+      "Araştırma, daha çok uyuyan çocukların okulda daha iyi sonuç alıp almadığını inceleyecek."
+     ],
+     "a": 0,
+     "e": "показало 'gösterdi', діти, які більше сплять 'daha çok uyuyan çocuklar', мають кращі результати 'daha iyi sonuçlara sahipler'. Diğer seçenekler ilişkinin yönünü, sonucu, tespiti ya da zamanı değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Toplantı saat üçte başlayacak.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Нарада почалася о третій годині.",
+      "Нарада почнеться о п’ятій годині.",
+      "Нарада триватиме три години.",
+      "Нарада почнеться о третій годині.",
+      "Нарада не почнеться о третій годині."
+     ],
+     "a": 3,
+     "e": "почнеться 'başlayacak' tamamlanmış fiilin gelecek anlamıdır; saat о + sıra sayısı (lokatif) + годині ile verilir: о третій годині 'saat üçte'. почалася geçmiş, триватиме три години 'üç saat sürecek', не почнеться olumsuzdur.",
+     "l": 1
+    },
+    {
+     "q": "\"Незважаючи на погодні умови, матч відбудеться.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hava koşulları nedeniyle maç ertelendi.",
+      "Hava koşulları ne olursa olsun maç yapılacak.",
+      "Hava koşulları kötü olursa maç yapılmayacak.",
+      "Hava koşulları iyi olduğu için maç yapıldı.",
+      "Maç, hava koşullarına göre planlanacak."
+     ],
+     "a": 1,
+     "e": "незважаючи на + akuzatif 'ne olursa olsun, -e rağmen' anlamındadır; відбудеться 'gerçekleşecek, yapılacak'. Diğer seçenekler kalıbın anlamını tersine çevirir ya da zamanı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Annem beni her gün arıyor.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Мама телефонувала мені вчора.",
+      "Я телефоную мамі щодня.",
+      "Мама телефонує мені щодня.",
+      "Мама телефонує мені щотижня.",
+      "Мама ніколи мені не телефонує."
+     ],
+     "a": 2,
+     "e": "телефонувати комусь 'birini (telefonla) aramak' datif ister: телефонує мені; щодня 'her gün'. Diğer seçenekler zamanı, kişileri, sıklığı (щотижня 'her hafta') ya da olumluluğu değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Нам варто більше дбати про своє здоров’я.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sağlığımıza dikkat ettiğimiz için hastalanmadık.",
+      "Sağlığımıza daha az dikkat etmeliyiz.",
+      "Sağlığımıza daha çok dikkat etmeliyiz.",
+      "Sağlığına daha çok dikkat etmelisin.",
+      "Sağlığımız her şeyden önemlidir."
+     ],
+     "a": 2,
+     "e": "нам варто 'yapmalıyız, yapmamız iyi olur' tavsiye bildirir; дбати про 'özen göstermek, ilgilenmek' (про + akuzatif), більше 'daha çok'. Diğer seçenekler kipi, miktarı, kişiyi ya da anlamı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Türkiye ile Ukrayna arasındaki ticaret son yıllarda artmıştır.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Торгівля між Туреччиною та Україною останніми роками скоротилася.",
+      "Торгівля між Туреччиною та Україною зросте найближчими роками.",
+      "Торгівля між Туреччиною та Польщею останніми роками зросла.",
+      "Туризм в Україні останніми роками зріс.",
+      "Торгівля між Туреччиною та Україною останніми роками зросла."
+     ],
+     "a": 4,
+     "e": "торгівля 'ticaret', між + instrumental 'arasında', останніми роками 'son yıllarda', зросла 'arttı'. скоротилася 'azaldı'; diğerleri zamanı, ülkeyi ya da konuyu (туризм) değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Вибачте, це місце вільне?\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Affedersiniz, burası neresi?",
+      "Affedersiniz, bu yer dolu.",
+      "Affedersiniz, bu yer ücretsiz mi?",
+      "Affedersiniz, bu yer boş mu?",
+      "Affedersiniz, burada sigara içilir mi?"
+     ],
+     "a": 3,
+     "e": "вільне місце 'boş yer' demektir; вільний 'serbest, boş'. 'Ücretsiz' безкоштовний'dır, bu yüzden bu seçenek tuzaktır. Diğer seçenekler farklı sorulardır.",
+     "l": 1
+    },
+    {
+     "q": "\"Sınavı geçmek için çok çalışmalısın.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Тобі треба багато вчитися, хоча ти складеш іспит.",
+      "Мені не треба було багато вчитися, щоб скласти іспит.",
+      "Тобі треба мало вчитися, щоб скласти іспит.",
+      "Тобі треба багато вчитися, щоб скласти іспит.",
+      "Ти склав іспит, бо багато вчився."
+     ],
+     "a": 3,
+     "e": "треба + datif + mastar gereklilik bildirir: тобі треба 'yapman gerek'; щоб 'için' amaç, скласти іспит 'sınavı geçmek'. Diğer seçenekler ilişkiyi (хоча), kişiyi ve zamanı, miktarı (мало 'az') ya da kipi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Якби не твоя допомога, я б не впорався.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Senin yardımın olmadan da başardım.",
+      "Senin yardımın olmasaydı başaramazdım.",
+      "Senin yardımın olursa başaracağım.",
+      "Senin yardımın olmadığı için başaramadım.",
+      "Benim yardımım olmasaydı başaramazdın."
+     ],
+     "a": 1,
+     "e": "якби не … 'eğer … olmasaydı' gerçekleşmemiş şart, я б не впорався 'başaramazdım, üstesinden gelemezdim'. Diğer seçenekler gerçek bir olayı, gelecek şartı ya da kişileri değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu elbise bana çok büyük.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Ця сукня мені замала.",
+      "Ця сукня мені подобається.",
+      "Ця сорочка мені завелика.",
+      "Ця сукня їй завелика.",
+      "Ця сукня мені завелика."
+     ],
+     "a": 4,
+     "e": "за- ön eki sıfata 'fazla, aşırı' anlamı katar: завелика 'fazla büyük'. мені 'bana' datiftir. замала 'çok küçük', подобається 'hoşuma gidiyor', сорочка 'gömlek', їй 'ona (kadına)' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Потяги до Харкова відправляються щогодини.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Harkiv’e trenler her saat başı kalkıyor.",
+      "Harkiv’e otobüsler her saat başı kalkıyor.",
+      "Harkiv’den trenler her saat başı geliyor.",
+      "Harkiv’e trenler günde bir kez kalkıyor.",
+      "Harkiv’e giden tren bir saat sürüyor."
+     ],
+     "a": 0,
+     "e": "потяги 'trenler', до Харкова 'Harkiv’e', відправляються 'kalkıyor', щогодини 'her saat'. Diğer seçenekler aracı, yönü, sıklığı ya da anlamı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bana söylediklerini kimseye anlatmayacağım.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Я всім розповім про те, що ти мені сказав.",
+      "Я нікому не розповів про те, що ти мені сказав.",
+      "Ти нікому не розповіси про те, що я тобі сказав.",
+      "Я нікому не розповім про те, що ти мені скажеш.",
+      "Я нікому не розповім про те, що ти мені сказав."
+     ],
+     "a": 4,
+     "e": "Ukraynacada olumsuz zamirler (нікому 'kimseye') fiilde de не ile kullanılır: нікому не розповім. про те, що ти мені сказав 'bana söylediğin şey hakkında'. Diğer seçenekler olumluluğu, zamanı ya da kişileri değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Щойно я приїду до готелю, я тобі повідомлю.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Otele varır varmaz sana haber vereceğim.",
+      "Otele vardığımda sana haber verdim.",
+      "Otele varmadan önce sana haber vereceğim.",
+      "Otele varınca bana haber ver.",
+      "Otele vardığını bana bildir."
+     ],
+     "a": 0,
+     "e": "щойно '-ır -maz', приїду 'varacağım', повідомлю 'haber vereceğim'. Diğer seçenekler zamanı, sırayı (önce) ya da kişileri değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Петро не прийшов на роботу, бо був хворий.\" cümlesine anlamca en yakın Ukraynaca cümle hangisidir?",
+     "o": [
+      "Петро був хворий, тому не прийшов на роботу.",
+      "Петро був хворий, але прийшов на роботу.",
+      "Хоча Петро був хворий, він не прийшов на роботу.",
+      "Петро захворів на роботі.",
+      "Петро не прийде на роботу, якщо захворіє."
+     ],
+     "a": 0,
+     "e": "Asıl cümlede sebep бо ile verilmiştir. Aynı ilişki, sebep önce ve sonuç sonra gelecek biçimde тому 'bu yüzden' ile kurulabilir. але ve хоча karşıtlık bildirir; diğerleri olayı ya da zamanı değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Цей ресторан недорогий.\" cümlesine anlamca en yakın Ukraynaca cümle hangisidir?",
+     "o": [
+      "Цей ресторан дуже дорогий.",
+      "Цей ресторан зачинений.",
+      "Цей ресторан досить дешевий.",
+      "Цей ресторан поганий.",
+      "Цей ресторан завжди повний."
+     ],
+     "a": 2,
+     "e": "недорогий 'pahalı değil' anlamı zıt anlamlıyla досить дешевий 'oldukça ucuz' biçiminde ifade edilebilir. Diğer seçenekler zıt anlamlıdır ya da kapalı olma, kalite, kalabalık gibi farklı özellikleri anlatır.",
+     "l": 2
+    },
+    {
+     "q": "\"Yarın yağmur yağarsa pikniğe gitmeyeceğiz.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Якщо завтра буде дощ, ми поїдемо на пікнік.",
+      "Якщо завтра буде дощ, ми не поїдемо на пікнік.",
+      "Оскільки вчора був дощ, ми не поїхали на пікнік.",
+      "Якщо завтра не буде дощу, ми не поїдемо на пікнік.",
+      "Якщо завтра буде дощ, я не поїду на пікнік."
+     ],
+     "a": 1,
+     "e": "Gelecekteki gerçek şart якщо + gelecek zamanla kurulur: буде дощ 'yağmur olursa'; не поїдемо 'gitmeyeceğiz'. Diğer seçenekler olumluluğu, zamanı, şartı ya da kişiyi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Діти раділи подарункам, які отримали на Новий рік.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çocuklar yılbaşında aldıkları hediyelere sevindiler.",
+      "Çocuklar yılbaşında hediye alamadıkları için üzüldüler.",
+      "Çocuklar yılbaşı için ailelerine hediye aldılar.",
+      "Çocuklar doğum günlerinde aldıkları hediyelere sevindiler.",
+      "Çocuklar yılbaşında alacakları hediyeleri merak ediyor."
+     ],
+     "a": 0,
+     "e": "радіти + datif 'bir şeye sevinmek', подарунки 'hediyeler', отримати 'almak (kendisine verilmek)', Новий рік 'yılbaşı'. Diğer seçenekler duyguyu, eylemin yönünü, zamanı ya da olayı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Kitabını masanın üstünde unuttun.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Я забув свою книжку на столі.",
+      "Ти залишив свою книжку під столом.",
+      "Ти забув свій зошит на столі.",
+      "Ти забув свою книжку на столі.",
+      "Ти знайшов свою книжку на столі."
+     ],
+     "a": 3,
+     "e": "забути 'unutmak', на столі 'masanın üstünde' (lokatif), ти забув 2. tekil kişi. Diğer seçenekler kişiyi, yeri (під столом 'masanın altında'), nesneyi (зошит 'defter') ya da fiili (знайшов 'buldun') değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Як на мене, ми можемо вирушати негайно.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bana kalırsa hemen yola çıkabiliriz.",
+      "Benim yüzümden hemen yola çıkamıyoruz.",
+      "Benim gibi siz de hemen yola çıkabilirsiniz.",
+      "Benimle ilgili bir sorun yoksa yarın çıkarız.",
+      "Bana sorarsan biraz beklemeliyiz."
+     ],
+     "a": 0,
+     "e": "як на мене 'bana kalırsa, bence' anlamında bir kalıptır; вирушати 'yola çıkmak', негайно 'hemen'. 'Benim gibi' anlamı kelime kelime çeviri hatasıdır; diğer seçenekler zamanı ya da öneriyi değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu sorunu çözmenin tek yolu birbirimizle konuşmaktır.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Єдиний спосіб розв’язати цю проблему — це не розмовляти.",
+      "Існує багато способів розв’язати цю проблему.",
+      "Цю проблему неможливо розв’язати розмовою.",
+      "Єдиний спосіб уникнути цієї проблеми — це поговорити одне з одним.",
+      "Єдиний спосіб розв’язати цю проблему — це поговорити одне з одним."
+     ],
+     "a": 4,
+     "e": "єдиний спосіб 'tek yol', розв’язати проблему 'sorunu çözmek', одне з одним 'birbirimizle'. Diğer seçenekler olumsuzluk, 'birçok yol', 'imkânsız' ya da уникнути 'kaçınmak' fiiliyle anlamı değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Як довго ти вивчаєш українську?\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Ukraynacayı neden öğreniyorsun?",
+      "Ukraynacayı nerede öğrendin?",
+      "Ukraynaca öğrenmek ne kadar sürer?",
+      "Ne zamandır Ukraynaca öğreniyorsun?",
+      "Günde kaç saat Ukraynaca çalışıyorsun?"
+     ],
+     "a": 3,
+     "e": "як довго 'ne kadar süredir', şimdiki zamanla birlikte devam eden eylemin süresini sorar: 'Ne zamandır öğreniyorsun?' Diğer seçenekler sebebi, yeri, genel süreyi ya da günlük miktarı sorar.",
+     "l": 2
+    },
+    {
+     "q": "\"Öğretmen öğrencilerden ödevlerini cuma gününe kadar teslim etmelerini istedi.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Учитель попросив учнів здати домашні завдання до понеділка.",
+      "Учні попросили вчителя здати домашні завдання до п’ятниці.",
+      "Учитель попросив учнів здати домашні завдання до п’ятниці.",
+      "Учитель попросив учнів здати домашні завдання після п’ятниці.",
+      "Учитель попросить учнів здати домашні завдання до п’ятниці."
+     ],
+     "a": 2,
+     "e": "попросити когось + mastar 'birinden …mesini istemek', здати 'teslim etmek', до п’ятниці 'cumaya kadar' (до + genitif). Diğer seçenekler günü, kişileri, zamanlamayı (після 'sonra') ya da zamanı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Малоймовірно, що ціни найближчим часом знизяться.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Fiyatların yakın zamanda düşmesi kesin.",
+      "Fiyatların yakın zamanda biraz düşmesi bekleniyor.",
+      "Fiyatların yakın zamanda düşmesi pek olası değil.",
+      "Fiyatlar son zamanlarda biraz düştü.",
+      "Fiyatların yakın zamanda yükselmesi pek olası değil."
+     ],
+     "a": 2,
+     "e": "малоймовірно 'pek olası değil', найближчим часом 'yakın zamanda', знизяться 'düşecek'. Diğer seçenekler kesinlik derecesini, zamanı ya da yönü değiştirir; 'мало' kökünü 'biraz' diye çevirmek hatadır.",
+     "l": 3
+    },
+    {
+     "q": "— Підкажіть, будь ласка, котра година?\n— ----\nDiyaloğu en uygun biçimde tamamlayan seçenek hangisidir?",
+     "o": [
+      "Ні, я там не був.",
+      "Мені тридцять років.",
+      "Годинник коштує дві тисячі гривень.",
+      "Звичайно, зараз пів на п’яту.",
+      "Нарада була вчора."
+     ],
+     "a": 3,
+     "e": "Котра година? 'Saat kaç?' sorusunun cevabı saat bildirmelidir: пів на п’яту 'dört buçuk' (kelimesi kelimesine 'beşe yarım'). Diğer seçenekler yeri, yaşı, saatin fiyatını ve geçmiş bir toplantıyı anlatır.",
+     "l": 2
+    },
+    {
+     "q": "\"Burası çok güzel bir şehir.\" cümlesinin Ukraynaca karşılığı hangisidir?",
+     "o": [
+      "Це не дуже гарне місто.",
+      "Це дуже велике місто.",
+      "Це було дуже гарне місто.",
+      "Це дуже гарне місто.",
+      "Це найгарніше місто."
+     ],
+     "a": 3,
+     "e": "місто nötr olduğu için sıfat da nötrdür: гарне; дуже 'çok'. Diğer seçenekler olumsuzluk, anlam (велике 'büyük'), zaman (було 'idi') ya da derece (найгарніше 'en güzel') bakımından farklıdır.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}
