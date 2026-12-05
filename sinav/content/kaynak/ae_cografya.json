@@ -1,0 +1,949 @@
+{
+ "id": "ae_cografya",
+ "name": "Coğrafya Alan Eğitimi",
+ "color": "0xFF1F6F8B",
+ "topics": [
+  {
+   "id": "aeco_yaklasim",
+   "title": "Coğrafya Öğretim Programı, Coğrafi Beceriler ve Sürdürülebilirlik",
+   "minutes": 7,
+   "summary": [
+    [
+     "Coğrafya öğretiminin amacı",
+     "Coğrafya dersi öğrencinin doğal ve beşerî ortamı mekânsal bir bakışla anlamasını, insan-çevre etkileşimini yorumlamasını ve çevresine duyarlı, karar verebilen bir yurttaş olmasını hedefler. Bilgi ezberi değil; neden orada, nasıl oluştu, ne etkisi var sorularıyla düşünme esastır."
+    ],
+    [
+     "Programın yapısı",
+     "Ortaöğretim coğrafya programı içeriği genellikle doğal sistemler, beşerî sistemler, küresel ortam (bölgeler ve ülkeler) ile çevre ve toplum gibi öğrenme alanlarında düzenler ve sınıftan sınıfa sarmal biçimde genişletir. Program bilgiyle birlikte coğrafi beceri ve değerleri de hedefler."
+    ],
+    [
+     "Coğrafi beceriler",
+     "Coğrafi gözlem, arazide çalışma, harita okuma ve yapma, tablo-grafik-diyagram hazırlama ve yorumlama, coğrafi sorgulama, zamanı algılama ve değişim-sürekliliği algılama temel becerilerdir. Beceriler içerikten ayrı değil, konu içinde kazandırılır."
+    ],
+    [
+     "Coğrafi sorgulama",
+     "Sorgulama süreci coğrafi soru sorma, bilgi toplama, bilgiyi düzenleme, çözümleme ve sonuca ulaşıp paylaşma basamaklarından oluşur. Coğrafi sorular 'nerede, neden orada, nasıl oluştu, ne etkisi var, ne yapılmalı' biçimindedir."
+    ],
+    [
+     "Coğrafyanın temel temaları",
+     "Konum (mutlak ve göreceli), yer/mekânın özellikleri, insan-çevre etkileşimi, hareket (insan, mal, fikir akışı) ve bölge, coğrafi düşünmenin temel çerçevesini oluşturur ve konu sorgulamasında rehber olarak kullanılır."
+    ],
+    [
+     "Mekânsal düşünme",
+     "Mekân kavramlarını (konum, uzaklık, yön, ölçek, dağılım, örüntü, ilişki), temsil araçlarını (harita, grafik, CBS) ve akıl yürütme süreçlerini bir araya getiren düşünme biçimidir. Dağılım haritası yorumlama, örüntü bulma ve 'burada olsaydı ne olurdu' soruları mekânsal düşünmeyi geliştirir."
+    ],
+    [
+     "Sürdürülebilir kalkınma",
+     "Bugünün ihtiyaçlarını gelecek kuşakların kendi ihtiyaçlarını karşılama olanağını tehlikeye atmadan karşılayan kalkınmadır. Çevresel, ekonomik ve toplumsal boyutları dengelenmelidir. Birleşmiş Milletlerin Sürdürülebilir Kalkınma Amaçları bu anlayışın küresel çerçevesidir."
+    ],
+    [
+     "Çevre eğitimi",
+     "Çevre eğitimi çevre hakkında (bilgi), çevrede (doğrudan deneyim) ve çevre için (tutum ve eyleme dönüşen sorumluluk) eğitim boyutlarını içerir. Hedefler farkındalık, bilgi, tutum, beceri ve katılımdır; yalnız bilgi aktarımı davranış değişikliği için yeterli değildir."
+    ]
+   ],
+   "mustKnow": [
+    "Coğrafi sorgulama: soru sorma → bilgi toplama → düzenleme → çözümleme → sonuç ve paylaşma.",
+    "Beş tema: konum, yer (mekânın özellikleri), insan-çevre etkileşimi, hareket, bölge.",
+    "Mutlak konum koordinatla; göreceli konum başka yerlere göre (komşuluk, ulaşım, uzaklık) ifade edilir.",
+    "Mekânsal düşünme: mekân kavramları + temsil araçları + akıl yürütme süreçleri.",
+    "Coğrafi beceriler içerik içinde kazandırılır; harita, gözlem, arazi çalışması, grafik yorumlama, sorgulama.",
+    "Sürdürülebilir kalkınmanın üç boyutu: çevresel, ekonomik, toplumsal.",
+    "Çevre eğitimi: çevre hakkında, çevrede, çevre için eğitim.",
+    "Çevre eğitiminin hedefleri: farkındalık, bilgi, tutum, beceri, katılım.",
+    "Ekolojik ayak izi: bir kişinin ya da toplumun tükettiği kaynakları üretmek ve atıklarını yok etmek için gereken biyolojik verimli alan.",
+    "Coğrafya öğretiminde yakından uzağa ve bilinenden bilinmeyene ilkeleri yerel örnekle başlamayı gerektirir."
+   ],
+   "haps": [
+    {
+     "f": "Coğrafyanın beş teması?",
+     "b": "Konum, yer (mekânın doğal ve beşerî özellikleri), insan-çevre etkileşimi, hareket, bölge.",
+     "hot": true
+    },
+    {
+     "f": "Coğrafi sorgulamanın basamakları?",
+     "b": "Coğrafi soru sorma, bilgi toplama, bilgiyi düzenleme, çözümleme, sonuca ulaşma ve paylaşma.",
+     "hot": true
+    },
+    {
+     "f": "Mutlak ve göreceli konum?",
+     "b": "Mutlak: enlem-boylamla kesin yer. Göreceli: başka yerlere göre konum (boğazlara yakınlık, ticaret yolu üzerinde olma)."
+    },
+    {
+     "f": "Sürdürülebilir kalkınmanın üç boyutu?",
+     "b": "Çevresel (ekosistemin korunması), ekonomik (kalıcı refah), toplumsal (eşitlik, adalet, katılım)."
+    },
+    {
+     "f": "Çevre hakkında / çevrede / çevre için eğitim?",
+     "b": "Hakkında: bilgi. Çevrede: doğrudan deneyim, arazi. Çevre için: tutum ve eylem, sorumluluk alma."
+    },
+    {
+     "f": "Mekânsal düşünmenin üç bileşeni?",
+     "b": "Mekân kavramları (konum, ölçek, dağılım, örüntü), temsil araçları (harita, grafik, CBS), akıl yürütme süreçleri."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdaki sorulardan hangisi coğrafi sorgulamayı başlatmaya en uygun 'coğrafi soru' niteliğindedir?",
+     "o": [
+      "'Türkiye'nin başkenti neresidir?'",
+      "'Ağrı Dağı kaç metredir?'",
+      "'Organize sanayi bölgeleri neden kentlerin bu kenarlarında toplanmış?'",
+      "'Ülkemizde kaç il vardır?'",
+      "'Fırat Nehri'nin adı nereden gelir?'"
+     ],
+     "a": 2,
+     "e": "Coğrafi soru bir dağılımın nedenini, mekânsal örüntüyü ve ilişkiyi sorgular ('neden orada?'). Başkent, yükselti ve il sayısı olgusal bilgi sorularıdır; adın kökeni ise coğrafi değil etimolojik bir sorudur.",
+     "l": 1
+    },
+    {
+     "q": "Bir coğrafya öğretmeni 'Kentimizde trafik sıkışıklığı neden belirli saatlerde ve belirli caddelerde yaşanıyor?' sorusuyla bir çalışma başlatıyor. Öğrenciler trafik yoğunluk verilerini ve okul-iş yerlerinin konumlarını topluyor, bunları harita ve grafiklerle düzenliyor, ilişkileri inceliyor ve belediyeye öneriler sunuyor. Bu süreçte öğrencilerin izlediği yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Coğrafi sorgulama",
+      "Düz anlatım",
+      "Gösterip yaptırma",
+      "Programlı öğretim",
+      "Tam öğrenme"
+     ],
+     "a": 0,
+     "e": "Soru sorma, bilgi toplama, düzenleme, çözümleme ve sonucu paylaşma basamakları coğrafi sorgulama sürecidir. Düz anlatım ve gösterip yaptırma öğretmen merkezlidir; programlı öğretim küçük adımlı bireysel ilerleme, tam öğrenme ise ön koşul-ipucu-düzeltme döngüsüne dayanır.",
+     "l": 1
+    },
+    {
+     "q": "İstanbul'un 'Avrupa ile Asya arasında, Karadeniz ile Akdeniz'i bağlayan boğazlar üzerinde' bulunması, coğrafyanın temel temalarından hangisiyle ilgilidir?",
+     "o": [
+      "Mutlak konum",
+      "Bölge",
+      "Hareket",
+      "Göreceli konum",
+      "Ölçek"
+     ],
+     "a": 3,
+     "e": "Bir yerin başka yerlere göre durumu (kıtalar ve denizler arasında olma) göreceli konumdur. Mutlak konum enlem-boylamla ifade edilir; bölge benzer özellikteki alanları, hareket insan-mal-fikir akışını anlatır; ölçek ise bir tema değil temsil kavramıdır.",
+     "l": 1
+    },
+    {
+     "q": "I. Rize'de çay tarımının yaygın olması\nII. Kırsaldan kente göç\nIII. Akdeniz ikliminin görüldüğü alanların bir bütün olarak incelenmesi\nYukarıdaki örnekler coğrafyanın temalarıyla eşleştirildiğinde aşağıdakilerden hangisi doğru olur?",
+     "o": [
+      "I. Hareket – II. Bölge – III. İnsan-çevre etkileşimi",
+      "I. İnsan-çevre etkileşimi – II. Hareket – III. Bölge",
+      "I. Bölge – II. İnsan-çevre etkileşimi – III. Hareket",
+      "I. Mutlak konum – II. Hareket – III. Bölge",
+      "I. İnsan-çevre etkileşimi – II. Bölge – III. Mutlak konum"
+     ],
+     "a": 1,
+     "e": "Çay tarımının iklim koşullarına bağlı yayılışı insanın doğal ortamı kullanmasıdır (insan-çevre etkileşimi). Göç insanların mekânda yer değiştirmesidir (hareket). Ortak özellik taşıyan alanların bütün olarak incelenmesi bölge temasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Mekânsal düşünmeyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Mekânsal düşünme konum, uzaklık, ölçek, dağılım ve örüntü gibi kavramları kullanır.",
+      "Harita, grafik ve CBS mekânsal düşünmenin temsil araçlarıdır.",
+      "Mekânsal düşünme bir olgunun dağılımını başka olgularla ilişkilendirmeyi içerir.",
+      "Mekânsal düşünme coğrafya dışındaki disiplinlerde de kullanılır.",
+      "Mekânsal düşünme yalnızca harita üzerinde yer adlarını bulabilme becerisidir."
+     ],
+     "a": 4,
+     "e": "Yer adlarını bulmak mekânsal düşünmenin yalnızca en alt düzeyidir; mekânsal düşünme kavramları, temsil araçlarını ve akıl yürütmeyi birleştirerek dağılım, örüntü ve ilişkileri yorumlamayı içerir. Diğer ifadeler doğrudur; mekânsal düşünme jeoloji, kent planlama, mimarlık gibi alanlarda da kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen öğrencilerine Türkiye'nin nüfus yoğunluğu haritası ile yükselti haritasını yan yana veriyor ve 'İki harita arasında nasıl bir ilişki görüyorsunuz? Bu ilişkinin istisnaları nerede?' diye soruyor. Etkinliğin öncelikli hedefi aşağıdakilerden hangisidir?",
+     "o": [
+      "Harita çizim tekniklerini öğretme",
+      "Dağılımlar arasındaki ilişkiyi ve örüntüyü yorumlama (mekânsal düşünme)",
+      "Yer adlarını ezberletme",
+      "Ölçek hesabı yaptırma",
+      "Kronolojik sıralama yaptırma"
+     ],
+     "a": 1,
+     "e": "İki dağılım haritasını karşılaştırıp ilişki ve istisna aramak mekânsal düşünmenin çekirdeğidir: örüntü bulma ve ilişkilendirme. Etkinlikte harita çizimi, yer adı ezberi ya da ölçek hesabı istenmemektedir.",
+     "l": 2
+    },
+    {
+     "q": "Sürdürülebilir kalkınma kavramına ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Ekonomik büyümenin tamamen durdurulmasını öngörür.",
+      "Yalnızca çevre koruma ile ilgili bir kavramdır.",
+      "Yalnızca gelişmiş ülkelerin sorumluluğundadır.",
+      "Bugünün ihtiyaçlarını gelecek kuşakların kendi ihtiyaçlarını karşılama olanağını tehlikeye atmadan karşılamayı amaçlar.",
+      "Doğal kaynakların hiç kullanılmamasını savunur."
+     ],
+     "a": 3,
+     "e": "Sürdürülebilir kalkınma kuşaklar arası adaleti esas alır ve çevresel, ekonomik, toplumsal boyutları dengelemeyi amaçlar. Büyümeyi durdurmak, kaynakları hiç kullanmamak ya da sorumluluğu yalnız gelişmiş ülkelere yüklemek kavramın içeriğiyle uyuşmaz; kavram yalnız çevre korumayla da sınırlı değildir.",
+     "l": 1
+    },
+    {
+     "q": "I. Çevresel\nII. Ekonomik\nIII. Toplumsal\nIV. Askerî\nYukarıdakilerden hangileri sürdürülebilir kalkınmanın temel boyutları arasında yer alır?",
+     "o": [
+      "I ve II",
+      "I ve III",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Sürdürülebilir kalkınma çevresel, ekonomik ve toplumsal olmak üzere üç temel boyutla tanımlanır ve bunların dengelenmesini amaçlar. Askerî boyut bu çerçevede yer almaz.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen çevre eğitimi kapsamında öğrencilerini okul yakınındaki dereye götürüyor; öğrenciler suyun rengini, kokusunu ve derede yaşayan canlıları gözlemleyip kayıt tutuyor. Bu etkinlik çevre eğitiminin hangi boyutuna en uygun örnektir?",
+     "o": [
+      "Çevre hakkında eğitim",
+      "Çevre için eğitim",
+      "Çevreye rağmen eğitim",
+      "Çevreden bağımsız eğitim",
+      "Çevrede eğitim"
+     ],
+     "a": 4,
+     "e": "Doğal ortamda doğrudan gözlem ve deneyime dayanan etkinlik 'çevrede eğitim'dir. Çevre hakkında eğitim bilgi aktarımına, çevre için eğitim tutum ve eyleme (ör. dereyi temizleme kampanyası, yetkililere öneri sunma) odaklanır. Diğer iki seçenek alan yazınında yer almaz.",
+     "l": 1
+    },
+    {
+     "q": "Aynı derede gözlem yapan öğrenciler, buldukları kirlilik verilerini bir rapora dönüştürüp belediyeye sunuyor ve okulda atık suyu azaltma kampanyası başlatıyor. Bu ikinci aşama çevre eğitiminin hangi hedefine en çok karşılık gelir?",
+     "o": [
+      "Farkındalık",
+      "Bilgi",
+      "Katılım (eyleme geçme)",
+      "Ölçme",
+      "Kronoloji"
+     ],
+     "a": 2,
+     "e": "Öğrencilerin sorunun çözümü için yetkililerle iletişim kurması ve kampanya başlatması çevre eğitiminin en üst hedefi olan katılım ve eylemdir; 'çevre için eğitim' boyutuna da uyar. Farkındalık ve bilgi önceki aşamalardır; ölçme ve kronoloji çevre eğitimi hedefi değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci 'Çevre sorunları yalnızca fabrikaların sorunudur, bireylerin yapabileceği bir şey yoktur' diyor. Öğretmenin bu düşünceyi sorgulatmak için kullanabileceği en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencilerin kendi ekolojik ayak izlerini hesaplayıp tüketim alışkanlıklarını tartışması",
+      "Sanayi devrimini anlatan bir okuma parçası okutmak",
+      "Fabrikaların konumlarını haritada işaretletmek",
+      "Çevre kanunlarının adlarını ezberletmek",
+      "Ünlü bilim insanlarının biyografilerini araştırtmak"
+     ],
+     "a": 0,
+     "e": "Ekolojik ayak izi hesabı öğrencinin kendi tüketiminin çevresel yükünü somut olarak görmesini sağlar ve bireysel sorumluluk yanılgısını doğrudan sorgulatır. Diğer etkinlikler ya yanılgıyı pekiştirir (fabrika vurgusu) ya da bireysel davranışla ilişki kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Ekolojik ayak izi kavramıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Bir bölgedeki toplam orman alanını ifade eder.",
+      "Bir ülkenin yüzölçümüne eşittir.",
+      "Yalnızca karbondioksit salımını ölçer.",
+      "Bir kişinin yürüyerek kat ettiği mesafeyi gösterir.",
+      "Bir kişinin ya da toplumun tüketimini karşılamak ve atıklarını özümsemek için gereken biyolojik verimli alanı ifade eder."
+     ],
+     "a": 4,
+     "e": "Ekolojik ayak izi tüketim ve atık yükünü 'gereken verimli alan' cinsinden ifade eder; karbon ayak izi bunun yalnızca bir bileşenidir. Orman alanı, yüzölçümü ve yürüme mesafesi kavramla ilgisizdir.",
+     "l": 1
+    },
+    {
+     "q": "Coğrafya dersinde 'yakından uzağa' ilkesine en uygun uygulama aşağıdakilerden hangisidir?",
+     "o": [
+      "Konuya dünyanın en uzun nehirlerini ezberleterek başlamak",
+      "Akarsu konusuna öğrencilerin yaşadığı ildeki dere ya da ırmaktan başlayıp Türkiye ve dünya akarsularına geçmek",
+      "Akarsuları yalnızca alfabetik sırayla incelemek",
+      "Akarsu konusunu tamamen ders kitabındaki tanımlarla işlemek",
+      "Önce okyanus akıntılarını, sonra yerel dereleri anlatmak"
+     ],
+     "a": 1,
+     "e": "Yakından uzağa ilkesi öğrencinin yakın çevresinden ve yaşantısından başlamayı gerektirir; yerel dereyle başlayıp ulusal ve küresel ölçeğe geçmek bu ilkeye uygundur. Dünya nehirleriyle ya da okyanuslarla başlamak ilkenin tersidir; alfabetik sıra ve yalnız tanım anlamsal düzenleme sağlamaz.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen 'Ülkemizde nüfusun dağılışı' konusunu işledikten sonra öğrencilerin büyük bölümünün 'Doğu Anadolu'da nüfus az çünkü insanlar orayı sevmiyor' açıklamasını yaptığını görüyor. Bu durum aşağıdakilerden hangisinin eksik kazandırıldığını gösterir?",
+     "o": [
+      "Harita üzerinde Doğu Anadolu'yu bulma becerisinin",
+      "Nüfus sayımlarının yıllarını hatırlama becerisinin",
+      "Dağılımı doğal ve beşerî etkenlerle ilişkilendirerek açıklama becerisinin",
+      "Ölçek hesaplama becerisinin",
+      "Yön bulma becerisinin"
+     ],
+     "a": 2,
+     "e": "Öğrenciler dağılımı yükselti, iklim, ulaşım, ekonomik etkinlik gibi etkenlerle değil, öznel bir gerekçeyle açıklıyor. Eksik olan neden-sonuç ilişkisine dayalı mekânsal açıklama becerisidir. Bölgeyi bulma, sayım yılı, ölçek ve yön sorunla ilgili değildir.",
+     "l": 2
+    },
+    {
+     "q": "I. Coğrafi beceriler içerikten bağımsız ayrı bir ünitede bir kez öğretilip bırakılmalıdır.\nII. Harita becerisi programda sınıflar boyunca artan karmaşıklıkla tekrar ele alınır.\nIII. Coğrafi gözlem ve arazi çalışması becerileri sınıf dışı etkinliklerle desteklenmelidir.\nCoğrafya programındaki beceri yaklaşımına ilişkin yukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Beceriler içerikle birlikte ve sarmal biçimde, sınıflar boyunca derinleşerek kazandırılır (II); gözlem ve arazi çalışması doğası gereği sınıf dışı etkinlik gerektirir (III). Becerilerin içerikten kopuk bir ünitede bir kez öğretilip bırakılması (I) programın yaklaşımına aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 'Afetler ve Türkiye' konusunu işlerken öğrencilerden okullarının bulunduğu mahallenin deprem toplanma alanlarını, fay hatlarına uzaklığını ve okuldan güvenli tahliye yollarını gösteren bir harita hazırlamalarını istiyor. Bu etkinliğin en belirgin özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnızca harita çizim becerisini ölçmesi",
+      "Ezber düzeyinde bilgi kazandırması",
+      "Öğrencinin yaşamıyla ilişkisiz olması",
+      "Coğrafi sorgulamanın soru sorma basamağını atlaması",
+      "Coğrafi bilgiyi öğrencinin gerçek yaşamındaki bir soruna uygulatarak harita becerisi ve afet bilinci kazandırması"
+     ],
+     "a": 4,
+     "e": "Etkinlik coğrafi bilgiyi (fay, toplanma alanı) gerçek bir yaşam sorunu olan afet hazırlığına uygular; harita becerisini ve afet bilincini birlikte geliştirir. Yaşamla doğrudan ilişkilidir, üst düzey düşünme gerektirir ve sorumluluk değerini de destekler.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi coğrafya öğretiminde ezbere dayalı geleneksel yaklaşımın bir göstergesidir?",
+     "o": [
+      "Öğrencilerin bir dağılım haritasından örüntü çıkarması",
+      "Öğrencilerin yerel bir sorunu araştırıp çözüm önermesi",
+      "Öğrencilerden ülkelerin başkentlerini ve en yüksek dağlarının adlarını sırayla ezberlemelerinin istenmesi",
+      "Öğrencilerin uydu görüntüsünde kentin büyümesini izlemesi",
+      "Öğrencilerin hava durumu verilerini grafiğe dönüştürüp yorumlaması"
+     ],
+     "a": 2,
+     "e": "Bağlamsız ad ve sayı ezberi geleneksel 'yer adları coğrafyası'nın tipik göstergesidir. Örüntü çıkarma, yerel sorun araştırma, uydu görüntüsüyle değişim izleme ve veriyi grafikle yorumlama beceri ve sorgulama temelli uygulamalardır.",
+     "l": 1
+    },
+    {
+     "q": "Bir coğrafya öğretmeni küresel iklim değişikliği konusunu işlerken öğrencileri dört gruba ayırıyor: çiftçiler, sanayiciler, çevre örgütü temsilcileri ve belediye yöneticileri. Her grup kendi bakış açısından bir su kaynağının kullanımı hakkında öneri hazırlayıp ortak bir karar oturumunda tartışıyor. Bu etkinlik sürdürülebilirlik eğitiminin hangi özelliğini en iyi yansıtır?",
+     "o": [
+      "Farklı paydaşların çevresel, ekonomik ve toplumsal çıkarlarını dengeleyerek karar verme",
+      "Yalnızca bilimsel bilgiyi ezberleme",
+      "Çevre sorunlarını tek bir nedene bağlama",
+      "Öğretmenin doğru kararı açıklaması",
+      "Bireysel çalışmayı öne çıkarma"
+     ],
+     "a": 0,
+     "e": "Farklı paydaşların bakış açılarıyla tartışıp ortak karar arayan rol oyunu, sürdürülebilir kalkınmanın üç boyutunun dengelenmesini ve demokratik katılımı yaşantıya dönüştürür. Ezber, tek nedenli açıklama, öğretmenin karar dayatması ve bireysel çalışma bu etkinliğin özüne aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 'Coğrafi bölge' kavramını öğretirken öğrencilerin 'bölgelerin sınırları doğada keskin çizgilerle vardır' düşüncesine sahip olduğunu fark ediyor. Bu kavram yanılgısını gidermeye en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Bölge sınırlarını haritada kalın çizgilerle çizdirip ezberletmek",
+      "İki komşu bölgenin sınır kesimindeki iklim, bitki örtüsü ve tarım ürünlerinin kademeli değişimini gösteren verileri inceletmek",
+      "Bölgelerin yüzölçümlerini sıralatmak",
+      "Bölge adlarını ve merkez illerini eşleştirtmek",
+      "Her bölgenin en yüksek dağını not ettirmek"
+     ],
+     "a": 1,
+     "e": "Bölge sınırları çoğunlukla geçiş kuşaklarıdır ve bölgeler belirli ölçütlere göre insanlar tarafından belirlenir. Sınır kesiminde kademeli değişimi gösteren veriler yanılgıyı yaşantıyla çürütür. Kalın çizgilerle sınır çizdirmek yanılgıyı pekiştirir; diğer etkinlikler yanılgıyla ilgisizdir.",
+     "l": 3
+    },
+    {
+     "q": "I. Öğrencinin yaşadığı yerin enlem ve boylamını bularak mutlak konumunu belirlemesi\nII. Öğrencinin kentinin ticaret yolları ve komşu illerle ilişkisini tartışması\nIII. Öğrencinin konum özelliklerinin kentin ekonomik gelişimine etkisini değerlendirmesi\nYukarıdaki etkinlikler bilişsel düzeyleri açısından basitten karmaşığa doğru sıralandığında aşağıdakilerden hangisi elde edilir?",
+     "o": [
+      "I – II – III",
+      "II – I – III",
+      "III – II – I",
+      "I – III – II",
+      "II – III – I"
+     ],
+     "a": 0,
+     "e": "Koordinatla mutlak konum bulmak bilgi-uygulama düzeyinde bir işlemdir (I). Göreceli konumu ilişkileriyle tartışmak çözümleme gerektirir (II). Konumun ekonomik gelişime etkisini değerlendirmek en üst düzeyde yargı ister (III). Bu nedenle sıra I – II – III'tür.",
+     "l": 3
+    },
+    {
+     "q": "Sürdürülebilir kalkınma için eğitimin özellikleriyle ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Disiplinlerarası bir yaklaşım gerektirir.",
+      "Eleştirel düşünme ve problem çözme becerilerini öne çıkarır.",
+      "Yerel sorunları küresel sorunlarla ilişkilendirir.",
+      "Yalnızca coğrafya ve fen derslerinin sorumluluğundadır, diğer derslerle ilişkilendirilmez.",
+      "Öğrencinin bugünkü kararlarının geleceğe etkisini düşünmesini sağlar."
+     ],
+     "a": 3,
+     "e": "Sürdürülebilir kalkınma için eğitim disiplinlerarasıdır; ekonomi, sosyal bilgiler, matematik, dil, sanat dersleriyle de ilişkilendirilir. Eleştirel düşünme, yerel-küresel bağlantı ve gelecek kuşak bilinci bu eğitimin temel özellikleridir.",
+     "l": 2
+    },
+    {
+     "q": "Bir coğrafya öğretmeni 'Göç' ünitesini işlerken yalnızca göçle ilgili tanımları ve göç türlerini tahtaya yazıp öğrencilerden deftere geçirmelerini istiyor. Ünite sonunda öğrenciler tanımları bilmekte ancak kendi ailelerinin göç öyküsünü coğrafi etkenlerle açıklayamamaktadır. Öğretmenin uygulamasına yönelik en uygun öneri aşağıdakilerden hangisidir?",
+     "o": [
+      "Tanımları daha sık tekrar ettirmek",
+      "Öğrencilerin aile göç öykülerini araştırıp itici-çekici etkenlerle çözümleyeceği ve göç yollarını haritaya işleyeceği bir sorgulama etkinliği düzenlemek",
+      "Göç türlerinin tanımlarını sınavda sormak",
+      "Konuyu bir sonraki yıl tekrar etmek",
+      "Daha çok tanım yazdırmak için süreyi uzatmak"
+     ],
+     "a": 1,
+     "e": "Sorun bilginin öğrencinin yaşamına ve coğrafi açıklamaya aktarılamamasıdır. Aile göç öyküsünü itici-çekici etkenlerle çözümleyip haritaya işlemek yakından uzağa, yaşamla ilişkilendirme ve mekânsal düşünme ilkelerine uyar. Tekrar ve tanım yazdırma aynı sorunu sürdürür.",
+     "l": 2
+    },
+    {
+     "q": "Çevre eğitiminde 'farkındalık, bilgi, tutum, beceri, katılım' hedefleri birlikte düşünüldüğünde aşağıdakilerden hangisi bir öğrencinin yalnızca 'bilgi' düzeyinde kaldığını gösterir?",
+     "o": [
+      "Okulunda geri dönüşüm kulübü kurması",
+      "Çevre sorununa ilişkin kendi çözüm önerisini yerel yönetime iletmesi",
+      "Ailesiyle birlikte su tasarrufu planı hazırlayıp uygulaması",
+      "Doğa yürüyüşünde atıkları toplamaya gönüllü olması",
+      "Sera etkisini doğru tanımlayabilmesi ancak günlük enerji tüketimiyle ilgili hiçbir alışkanlığını sorgulamaması"
+     ],
+     "a": 4,
+     "e": "Kavramı doğru tanımlamak bilgi hedefidir; bunun tutum ve davranışa yansımaması öğrencinin bilgi düzeyinde kaldığını gösterir. Kulüp kurma, öneri iletme, tasarruf planı ve gönüllü atık toplama tutum, beceri ve katılım düzeyindeki davranışlardır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen öğrencilerinden aynı kentin 1990, 2005 ve 2020 yıllarına ait uydu görüntülerini karşılaştırıp kentin hangi yönlere büyüdüğünü, tarım alanlarının nasıl değiştiğini ve bu değişimin nedenlerini açıklamalarını istiyor. Bu etkinlik coğrafi becerilerden öncelikle hangilerini geliştirir?",
+     "o": [
+      "Değişim ve sürekliliği algılama ile mekânsal çözümleme",
+      "Yalnızca yön bulma",
+      "Yalnızca ölçek hesaplama",
+      "Kronolojik olay sıralama ve tarihsel empati",
+      "Kroki çizme ve pusula kullanma"
+     ],
+     "a": 0,
+     "e": "Farklı yıllara ait görüntülerin karşılaştırılması zaman içindeki mekânsal değişimi ve nedenlerini çözümlemeyi gerektirir; bu değişim-süreklilik algısı ve mekânsal çözümleme becerisidir. Yalnızca yön ya da ölçek, kroki-pusula kullanımı etkinliğin kapsamını karşılamaz; tarihsel empati bir coğrafya becerisi değildir.",
+     "l": 2
+    },
+    {
+     "q": "I. 'Bu fabrika neden nehrin kenarında kurulmuş?'\nII. 'Fabrikanın nehre etkileri neler olabilir?'\nIII. 'Nehrin korunması için ne yapılmalı?'\nBir öğretmenin arazi gezisinde sorduğu yukarıdaki sorular coğrafi sorgulama açısından değerlendirildiğinde aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Üç soru da yalnızca konum temasına yöneliktir.",
+      "I. soru konum-etken ilişkisini, II. soru insan-çevre etkileşimini, III. soru karar ve eylem boyutunu sorgular.",
+      "Sorular yalnızca bilgi düzeyindedir.",
+      "Sorular coğrafi değil tarihsel sorulardır.",
+      "II. ve III. sorular coğrafi sorgulama kapsamına girmez."
+     ],
+     "a": 1,
+     "e": "'Neden burada?' konum ve etken ilişkisini; 'etkileri neler?' insan-çevre etkileşimini; 'ne yapılmalı?' sorgulamanın karar ve eylem (sürdürülebilirlik) boyutunu yoklar. Sorular giderek üst düzeye çıkar ve hepsi coğrafi sorgulama kapsamındadır.",
+     "l": 3
+    },
+    {
+     "q": "Bir coğrafya öğretmeni küresel bir sorun olan su kıtlığını işlerken önce okulun aylık su faturasını inceletiyor, sonra ilin baraj doluluk oranlarını, ardından dünyada su stresi yaşayan bölgeleri gösteren haritayı tartıştırıyor. Öğretmenin bu sıralamayla uyguladığı yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Küreselden yerele tümdengelim",
+      "Yerelden küresele ölçek değiştirerek konuyu öğrencinin yaşantısıyla ilişkilendirme",
+      "Tarihsel kronolojik sıralama",
+      "Yalnızca ezbere dayalı bilgi aktarımı",
+      "Rastgele örnek seçimi"
+     ],
+     "a": 1,
+     "e": "Okul (yerel), il (bölgesel) ve dünya (küresel) sıralaması ölçek değiştirerek yakından uzağa ilerlemedir; konu öğrencinin yaşantısına bağlanır ve 'yerel düşün, küresel düşün' bağlantısı kurulur. Sıralama küreselden yerele değil, tersidir.",
+     "l": 3
+    },
+    {
+     "q": "Coğrafya öğretiminde değerler eğitimiyle ilgili aşağıdaki uygulamalardan hangisi en uygundur?",
+     "o": [
+      "Orman yangınlarını işlerken sorumluluk ve duyarlılık değerlerini gerçek bir olay ve öğrencinin yapabilecekleri üzerinden tartışmak",
+      "Değerleri dersin sonunda ayrı bir liste hâlinde okumak",
+      "Değer kavramlarının tanımlarını ezberletmek",
+      "Değerleri yalnızca rehberlik saatine bırakmak",
+      "Değerleri sınavda doğru-yanlış maddesiyle ölçmek"
+     ],
+     "a": 0,
+     "e": "Değerler konuların doğal akışı içinde, gerçek örnekler ve öğrencinin eylem olanakları üzerinden kazandırılır. Ayrı liste okumak, tanım ezberi, başka derse bırakmak ve doğru-yanlış maddesiyle ölçmek değerlerin içselleştirilmesini sağlamaz.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi coğrafyada 'hareket' temasına ilişkin bir öğrenme etkinliğidir?",
+     "o": [
+      "Bir dağın yükseltisini topografya haritasından okumak",
+      "Akdeniz ikliminin özelliklerini tabloyla karşılaştırmak",
+      "Türkiye'nin dış ticaretinde ihraç ürünlerinin hangi ülkelere hangi yollarla gittiğini akış haritasında göstermek",
+      "Bir ilin enlem ve boylamını belirlemek",
+      "Bir tarım ürününün yetişme koşullarını listelemek"
+     ],
+     "a": 2,
+     "e": "Hareket teması insan, mal, bilgi ve fikirlerin mekânda yer değiştirmesini inceler; ticaret akışları bu temanın tipik örneğidir. Yükselti okuma ve iklim özellikleri yer temasına, enlem-boylam mutlak konuma, yetişme koşulları insan-çevre etkileşimine yöneliktir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 'Doğal kaynakların sürdürülebilir kullanımı' kazanımı için bir proje hazırlıyor. Aşağıdaki proje önerilerinden hangisi bu kazanımla en az uyumludur?",
+     "o": [
+      "Okulda enerji tüketimini bir ay izleyip tasarruf önerileri geliştirmek",
+      "Yöredeki bir su kaynağının kullanımını araştırıp koruma önerisi hazırlamak",
+      "Bir ormanın ekonomik ve ekolojik değerini karşılaştıran bir poster hazırlamak",
+      "Ailelerin geri dönüşüm alışkanlıklarını anketle araştırıp sonuçları paylaşmak",
+      "Dünyanın en büyük maden ihracatçısı ülkelerin listesini hazırlayıp ezberlemek"
+     ],
+     "a": 4,
+     "e": "Kazanım kaynakların sürdürülebilir kullanımını öğrencinin değerlendirmesini ve çözüm üretmesini ister. Liste hazırlayıp ezberlemek ne sürdürülebilirlik boyutunu ne de karar verme becerisini içerir. Diğer projeler izleme, araştırma, karşılaştırma ve öneri geliştirme yoluyla kazanımla uyumludur.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen kıyıda kurulmak istenen bir termik santral haberini sınıfa getiriyor. Öğrenciler santralin istihdam ve enerji arzına katkısını, deniz ekosistemi ve hava kalitesine etkisini, yöredeki balıkçı ve turizm işletmelerinin görüşlerini tablolaştırıp gerekçeli bir karar yazıyor. Bu etkinliğe ilişkin aşağıdaki değerlendirmelerden hangisi en doğrudur?",
+     "o": [
+      "Tartışmalı bir konu olduğu için coğrafya dersinde ele alınmamalıdır.",
+      "Yalnızca ekonomik boyutu ele aldığı için eksiktir.",
+      "Öğrencilere tek doğru kararı öğretmek amacıyla öğretmenin görüşü baştan açıklanmalıdır.",
+      "Sürdürülebilir kalkınmanın üç boyutunu birlikte tartıştırdığı ve karar verme becerisini geliştirdiği için güncel çevre eğitimi anlayışına uygundur.",
+      "Yalnızca bilgi düzeyinde kalan bir etkinliktir."
+     ],
+     "a": 3,
+     "e": "Etkinlik ekonomik (istihdam, enerji), çevresel (ekosistem, hava) ve toplumsal (balıkçı, turizm paydaşları) boyutları birlikte ele alıp gerekçeli karar istemektedir; bu sürdürülebilirlik eğitiminin çekirdeğidir. Tartışmalı güncel konular uygun yönetildiğinde öğreticidir; öğretmenin görüşünü dayatması eleştirel düşünmeyi engeller; etkinlik değerlendirme düzeyindedir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "aeco_uygulama",
+   "title": "Coğrafya Öğretiminde Araçlar, Kavram Yanılgıları ve Ölçme",
+   "minutes": 7,
+   "summary": [
+    [
+     "Harita öğretimi",
+     "Harita becerisi kroki ve yön bulmadan başlayıp ölçek, lejant, koordinat, izohips ve tematik harita yorumuna doğru sarmal gelişir. Öğrenciye önce haritanın unsurları (başlık, lejant, ölçek, yön oku) okutulur, sonra harita bilgisi sorulara yanıt vermek için kullanılır."
+    ],
+    [
+     "Ölçek ve projeksiyon",
+     "Ölçek haritadaki uzunluğun gerçek uzunluğa oranıdır; büyük ölçekli harita (ör. 1/25.000) dar alanı ayrıntılı, küçük ölçekli harita (ör. 1/10.000.000) geniş alanı genel gösterir. Küreyi düzleme aktarırken her projeksiyon alan, şekil, uzaklık ya da yönde bir bozulma yaratır."
+    ],
+    [
+     "CBS ve uzaktan algılama",
+     "Coğrafi bilgi sistemleri konumlu verileri katmanlar hâlinde depolar, sorgular, çözümler ve haritalar; öğrenci katmanları üst üste koyarak ilişki kurar. Uzaktan algılama uydu ve hava görüntüleriyle yeryüzünü temastan uzak inceler; zaman içindeki değişimi (orman kaybı, kentsel büyüme) izlemede güçlüdür."
+    ],
+    [
+     "Arazi çalışması",
+     "Öncesinde amaç, soru, güzergâh, güvenlik ve veri toplama araçları hazırlanır; arazide gözlem, ölçüm, kroki, fotoğraf, anket yapılır; sonrasında veriler düzenlenir, çözümlenir ve rapor ya da sunumla paylaşılır. Arazi çalışması yaşantı yoluyla öğrenme ve çevre için eğitim sağlar."
+    ],
+    [
+     "Grafik ve tablo okuma",
+     "Önce grafiğin başlığı, eksenleri, birimleri ve lejantı okunur; sonra veriler arasındaki eğilim, en yüksek-en düşük değer ve ilişkiler belirlenir; en son çıkarım ve genelleme yapılır. Çizgi grafik değişimi, sütun grafik karşılaştırmayı, daire grafik bütün içindeki payı göstermeye uygundur."
+    ],
+    [
+     "Kavram yanılgıları",
+     "Mevsimlerin Güneş'e uzaklıkla açıklanması, hava durumu ile iklimin karıştırılması, 'kuzey yukarıdır' düşüncesi, büyük-küçük ölçek karışıklığı, ekvatora yakın her yerin sıcak sanılması ve ozon tabakası incelmesi ile sera etkisinin karıştırılması tipik yanılgılardır."
+    ],
+    [
+     "Yanılgıların giderilmesi",
+     "Kavram değişimi için öğrenci mevcut düşüncesinden memnuniyetsiz olmalı; yeni kavram anlaşılır, akla yatkın ve verimli bulunmalıdır. Modelle gösteri (küre ve ışık kaynağı), çelişen veri (günberi tarihi), kavram karikatürü ve tahmin-gözlem-açıklama etkinlikleri kullanılır."
+    ],
+    [
+     "Ölçme ve değerlendirme",
+     "Harita ve grafik tabanlı sorular, iki aşamalı tanı testleri, kavram haritası, arazi raporu, performans görevi, dereceli puanlama anahtarı, öz ve akran değerlendirme kullanılır. Maddenin istediği beceri kazanımla örtüşmelidir."
+    ]
+   ],
+   "mustKnow": [
+    "Büyük ölçek: payda küçük (1/25.000), dar alan, çok ayrıntı. Küçük ölçek: payda büyük, geniş alan, az ayrıntı.",
+    "Gerçek uzunluk = harita uzunluğu × ölçek paydası (ör. 1/500.000'de 4 cm = 20 km).",
+    "Mevsimlerin nedeni eksen eğikliği ve Dünya'nın yıllık hareketidir; Güneş'e uzaklık değil (Dünya ocak başında Güneş'e en yakındır).",
+    "Hava durumu kısa süreli ve dar alan; iklim uzun yılların ortalaması ve geniş alan.",
+    "CBS: konumlu veri + katman + sorgulama + çözümleme + haritalama.",
+    "Uzaktan algılama: uydu/hava görüntüsü; zaman içinde değişimi izlemeye uygun.",
+    "Arazi çalışması: öncesi (amaç, güvenlik, araç), arazide (gözlem, ölçüm, kroki), sonrası (çözümleme, rapor).",
+    "Grafik okuma sırası: başlık-eksen-birim → veri ve eğilim → çıkarım.",
+    "İki aşamalı tanı testi: birinci aşama yanıt, ikinci aşama gerekçe; yanılgıyı ortaya çıkarır.",
+    "Kavram değişimi koşulları: doyumsuzluk, anlaşılırlık, akla yatkınlık, verimlilik."
+   ],
+   "haps": [
+    {
+     "f": "Büyük ölçek – küçük ölçek farkı?",
+     "b": "Büyük ölçek (1/25.000): payda küçük, dar alan, ayrıntı çok. Küçük ölçek (1/10.000.000): payda büyük, geniş alan, ayrıntı az.",
+     "hot": true
+    },
+    {
+     "f": "Mevsimler yanılgısı ve doğru açıklama?",
+     "b": "Yanılgı: Yazın Dünya Güneş'e yakındır. Doğru: Eksen eğikliği + yıllık hareket → ışınların geliş açısı ve gün uzunluğu değişir. Dünya ocak başında Güneş'e en yakındır.",
+     "hot": true
+    },
+    {
+     "f": "Hava durumu – iklim?",
+     "b": "Hava durumu: kısa süre, dar alan, anlık koşullar. İklim: geniş alanda uzun yılların ortalaması."
+    },
+    {
+     "f": "CBS'nin öğretimdeki temel katkısı?",
+     "b": "Katmanları üst üste koyarak dağılımlar arası ilişki kurma, sorgulama ve 'ne olurdu' çözümlemesi; mekânsal düşünme."
+    },
+    {
+     "f": "İklim grafiğinde hangi veri nasıl gösterilir?",
+     "b": "Genellikle sıcaklık çizgiyle, yağış sütunla gösterilir; aylık değerler okunarak rejim ve iklim tipi çıkarılır."
+    },
+    {
+     "f": "İki aşamalı tanı testi?",
+     "b": "1. aşama: çoktan seçmeli yanıt. 2. aşama: yanıtın gerekçesi. Gerekçe doğru-yanlış eşleşmesi kavram yanılgısını gösterir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "1/500.000 ölçekli bir haritada iki kent arasındaki uzaklık 6 cm olarak ölçülmüştür. Bu iki kent arasındaki gerçek kuş uçuşu uzaklık kaç kilometredir?",
+     "o": [
+      "3 km",
+      "60 km",
+      "30 km",
+      "300 km",
+      "12 km"
+     ],
+     "a": 2,
+     "e": "Gerçek uzunluk = harita uzunluğu × ölçek paydası = 6 × 500.000 = 3.000.000 cm. 1 km = 100.000 cm olduğundan 3.000.000 / 100.000 = 30 km'dir. Öğrencilerin sık hatası birim dönüşümünde bir basamak kaydırmaktır (3 ya da 300).",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci '1/1.000.000 ölçekli harita, 1/50.000 ölçekli haritadan daha büyük ölçeklidir, çünkü sayısı daha büyük' diyor. Öğretmenin bu yanılgıyı gidermek için kullanacağı en etkili yol aşağıdakilerden hangisidir?",
+     "o": [
+      "Aynı alanı iki farklı ölçekte gösteren haritaları yan yana koyup hangisinde daha çok ayrıntı ve daha dar alan görüldüğünü öğrencilere buldurmak",
+      "Ölçek tanımını beş kez yazdırmak",
+      "Doğru cevabı söyleyip konuyu kapatmak",
+      "Yalnızca ölçek formülünü ezberletmek",
+      "Konuyu ileriki sınıfa bırakmak"
+     ],
+     "a": 0,
+     "e": "Yanılgı ölçeğin bir oran (kesir) olduğunun kavranmamasından doğar. Aynı alanın iki ölçekte gösterimi, büyük ölçekli haritanın dar alanı çok ayrıntılı gösterdiğini somut olarak gösterir; öğrenci farkı kendisi keşfeder. Tanım yazdırma, formül ezberi ve doğru cevabı söylemek yanılgının kaynağına inmez.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki etkinliklerden hangisi coğrafya öğretiminde harita becerisinin en alt basamağına aittir?",
+     "o": [
+      "İki tematik haritayı karşılaştırarak ilişki kurma",
+      "İzohips haritasından eğim farklarını yorumlama",
+      "Haritadaki dağılıma bakarak yeni bir tesis için yer önerme",
+      "Haritanın başlığını, lejantını ve yön okunu bulup okuma",
+      "Haritadan elde edilen bilgilerle bir genelleme yapma"
+     ],
+     "a": 3,
+     "e": "Harita becerisi haritanın unsurlarını tanıma ve okumayla başlar; başlık, lejant, ölçek ve yön okunu bulmak en temel basamaktır. Karşılaştırma, eğim yorumu, genelleme ve yer önerisi daha üst düzey okuma, çözümleme ve değerlendirme gerektirir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen öğrencilerden okul bahçesinin krokisini çizmelerini, ardından bu krokiye ölçek ve yön oku eklemelerini istiyor. Bu etkinlik daha çok hangi sınıf düzeyindeki ve hangi amaçla yapılan harita öğretimine uygundur?",
+     "o": [
+      "Lisede CBS katmanlarıyla çözümleme yapmak için",
+      "İlk yıllarda somut yakın çevreden harita kavramına geçişi sağlamak için",
+      "Üniversitede projeksiyon hesapları yapmak için",
+      "Yalnızca uzaktan algılama görüntülerini yorumlamak için",
+      "Dünya haritasında kıta adlarını ezberletmek için"
+     ],
+     "a": 1,
+     "e": "Yakın çevrenin krokisini çizip ölçek ve yön eklemek somuttan soyuta, yakından uzağa ilkesine uygun olarak harita kavramının temelini kurar; ilkokul ve ortaokulun ilk yıllarına uygundur. CBS, projeksiyon ve uydu görüntüsü yorumu daha ileri düzey etkinliklerdir.",
+     "l": 1
+    },
+    {
+     "q": "I. Haritalarda kuzey her zaman sayfanın üst kısmında olmak zorundadır.\nII. Dünya'nın küre biçimi düzleme aktarılırken bazı bozulmalar kaçınılmazdır.\nIII. Büyük ölçekli haritalar daha az ayrıntı gösterir.\nYukarıdaki ifadelerden hangileri öğrencilerde sık görülen kavram yanılgılarıdır?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Kuzeyin her zaman yukarıda olması bir gelenektir, zorunluluk değildir; yön oku esas alınır (I yanılgı). Büyük ölçekli haritalar daha çok ayrıntı gösterir (III yanılgı). Küreyi düzleme aktarırken bozulma olması (II) doğru bir bilgidir, yanılgı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci 'Yazın sıcak olmasının nedeni Dünya'nın Güneş'e daha yakın olmasıdır' diyor. Aşağıdakilerden hangisi bu kavram yanılgısını gidermek için öğrencide doyumsuzluk (bilişsel çatışma) yaratmaya en uygun bilgidir?",
+     "o": [
+      "Güneş'in Dünya'dan çok büyük olduğu",
+      "Dünya'nın Güneş'e en yakın olduğu dönemin ocak başı olduğu ve o sırada Kuzey Yarım Küre'de kış yaşandığı",
+      "Dünya'nın 24 saatte kendi ekseni etrafında döndüğü",
+      "Ay'ın Dünya'nın uydusu olduğu",
+      "Güneş'in bir yıldız olduğu"
+     ],
+     "a": 1,
+     "e": "Yanılgıya doğrudan aykırı olan veri öğrencinin mevcut açıklamasından memnuniyetsiz olmasını sağlar: Dünya Güneş'e en yakınken Kuzey Yarım Küre'de kış yaşanması, uzaklık açıklamasının yetersiz olduğunu gösterir. Ardından eksen eğikliği ve ışınların geliş açısı açıklaması getirilir. Diğer bilgiler yanılgıyla çelişki yaratmaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen mevsimleri öğretirken karanlık sınıfta bir masa lambası etrafında eğik eksenli bir küreyi döndürüyor ve öğrencilerden Türkiye üzerine düşen ışığın açısını ve aydınlanma süresini farklı konumlarda gözlemlemelerini istiyor. Bu uygulamanın temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Güneş'in Dünya etrafında döndüğünü göstermek",
+      "Ay evrelerini öğretmek",
+      "Gece-gündüz oluşumunu tek başına açıklamak",
+      "Eksen eğikliği ve yıllık hareketin ışınların geliş açısını ve gün uzunluğunu nasıl değiştirdiğini modelle somutlaştırmak",
+      "Güneş'e uzaklığın mevsimleri belirlediğini kanıtlamak"
+     ],
+     "a": 3,
+     "e": "Eğik eksenli küre ve ışık kaynağı modeli, mevsimlerin nedenini (geliş açısı ve gün uzunluğundaki değişim) somut olarak gösterir. Model Güneş'in Dünya etrafında döndüğünü göstermez; Ay evreleri ve yalnız gece-gündüz konunun dışında kalır; uzaklık açıklaması zaten giderilmek istenen yanılgıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci 'Dün İzmir'de kar yağdı, demek ki İzmir'in iklimi soğuk' diyor. Öğrencinin düşüncesindeki temel sorun aşağıdakilerden hangisidir?",
+     "o": [
+      "Kısa süreli hava durumunu uzun yılların ortalamasına dayanan iklimle karıştırması",
+      "Yağış türlerini bilmemesi",
+      "İzmir'in konumunu yanlış bilmesi",
+      "Sıcaklığın yükseltiyle ilişkisini kurması",
+      "Mevsimleri eksen eğikliğiyle açıklaması"
+     ],
+     "a": 0,
+     "e": "Tek bir günün koşulu hava durumudur; iklim uzun yılların ortalamasıdır. Öğrenci istisnai bir hava olayından iklim yargısı çıkararak iki kavramı karıştırmaktadır. Diğer seçenekler öğrencinin ifadesiyle ilgili değildir.",
+     "l": 1
+    },
+    {
+     "q": "Hava durumu ile iklim kavramlarını ayırt ettirmeye yönelik en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "İklim tanımını deftere yazdırmak",
+      "Hava durumu sunucusunun izlenmesi ve taklit edilmesi",
+      "Dünya iklim tiplerinin adlarını ezberletmek",
+      "Yalnızca bir günlük hava durumunu tartışmak",
+      "Öğrencilerin bir ay boyunca günlük sıcaklık kaydı tutması, ardından bu kaydı kentin uzun yıllar aylık ortalamalarıyla karşılaştırması"
+     ],
+     "a": 4,
+     "e": "Günlük kayıtlar (hava durumu) ile uzun yıllar ortalamasının (iklim) karşılaştırılması, iki kavramın zaman ölçeği farkını öğrencinin kendi verisiyle görünür kılar. Tanım yazdırma ve ad ezberi kavram ayrımını yaşantıya dönüştürmez; tek günlük tartışma yalnız hava durumunda kalır.",
+     "l": 2
+    },
+    {
+     "q": "Coğrafi bilgi sistemlerinin (CBS) coğrafya öğretimine katkılarıyla ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Farklı veri katmanlarını üst üste koyarak ilişki kurmayı sağlar.",
+      "Mekânsal sorgulama ve çözümleme yapma imkânı verir.",
+      "Öğrencinin arazi çalışması yapmasına gerek bırakmaz.",
+      "Gerçek verilerle çalışarak problem çözme becerisini geliştirir.",
+      "Mekânsal düşünmeyi destekler."
+     ],
+     "a": 2,
+     "e": "CBS arazi çalışmasının yerini almaz; arazide toplanan veriler CBS'ye aktarılarak birlikte kullanılabilir. Katman çakıştırma, sorgulama, gerçek veriyle problem çözme ve mekânsal düşünme CBS'nin öğretime bilinen katkılarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen öğrencilere bir ilçeye ait yerleşme, fay hatları, akarsu yatakları ve eğim katmanlarını içeren bir CBS uygulaması veriyor ve 'Yeni bir okul için en güvenli alan neresidir?' sorusunu soruyor. Bu etkinlik coğrafya öğretiminde hangi yaklaşımı en iyi yansıtır?",
+     "o": [
+      "Katmanları birlikte çözümleyerek gerçek bir probleme mekânsal karar verme",
+      "Harita ezberi",
+      "Düz anlatım",
+      "Yalnızca bilgi düzeyinde ölçme",
+      "Kronolojik inceleme"
+     ],
+     "a": 0,
+     "e": "Farklı katmanları üst üste koyup ölçütlere göre (faya uzaklık, sel riski, eğim) en uygun yeri seçmek CBS ile mekânsal karar verme ve problem çözmedir. Etkinlik ezber, anlatım ya da bilgi düzeyinin çok ötesinde değerlendirme gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen öğrencilerine Amazon havzasının farklı yıllara ait uydu görüntülerini göstererek orman alanlarındaki değişimi tartıştırıyor. Öğretmenin kullandığı teknolojinin en belirgin üstünlüğü aşağıdakilerden hangisidir?",
+     "o": [
+      "Arazi gözlemine göre her zaman daha ayrıntılı bilgi vermesi",
+      "Yorum gerektirmemesi",
+      "Yalnızca hava durumu tahmini için kullanılabilmesi",
+      "Yalnızca öğretmenin kullanabileceği bir araç olması",
+      "Geniş ve ulaşılması güç alanlardaki değişimi zaman içinde izleme imkânı vermesi"
+     ],
+     "a": 4,
+     "e": "Uzaktan algılama geniş ve ulaşılması güç alanları temastan uzak inceler; farklı tarihli görüntülerle orman kaybı, kentsel büyüme gibi değişimlerin izlenmesini sağlar. Görüntüler yorum gerektirir; her zaman arazi gözleminden ayrıntılı değildir; kullanımı hava tahminiyle sınırlı değildir.",
+     "l": 1
+    },
+    {
+     "q": "Arazi çalışmasının aşamaları için aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Öncesi: Amaç ve araştırma sorusunu belirleme",
+      "Arazide: Verileri grafiğe dönüştürüp sınıfa rapor sunma",
+      "Öncesi: Güzergâhı ve güvenlik önlemlerini planlama",
+      "Arazide: Gözlem yapma, ölçüm alma, kroki çizme",
+      "Sonrası: Verileri düzenleyip çözümleme"
+     ],
+     "a": 1,
+     "e": "Verileri grafiğe dönüştürüp rapor sunmak arazi çalışması sonrası aşamaya aittir. Amaç belirleme ve güvenlik planı öncesinde; gözlem, ölçüm ve kroki arazide; verilerin düzenlenip çözümlenmesi sonrasında yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen öğrencilerini akarsu kenarına arazi çalışmasına götürüyor; ancak öğrencilere herhangi bir görev, soru ya da veri toplama formu vermiyor. Öğrenciler zamanlarını sohbet ederek geçiriyor. Bu uygulamadaki temel eksiklik aşağıdakilerden hangisidir?",
+     "o": [
+      "Arazi çalışmasının coğrafya dersinde yeri olmaması",
+      "Akarsu kenarının arazi çalışmasına uygun olmaması",
+      "Çalışmanın amaç, araştırma sorusu ve veri toplama araçlarıyla önceden planlanmaması",
+      "Öğrencilerin sınıf dışına çıkarılması",
+      "Öğrencilerin grup hâlinde olması"
+     ],
+     "a": 2,
+     "e": "Arazi çalışması ancak amaç, soru ve veri toplama araçlarıyla yapılandırıldığında öğretici olur; plansız gezi gözlemi rastgele bırakır. Arazi çalışması coğrafyanın temel becerilerindendir; akarsu kenarı uygun bir alandır; sınıf dışı ve grup çalışması sorun değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir iklim grafiğinde aylık ortalama sıcaklıklar çizgiyle, aylık yağış miktarları sütunla gösterilmiştir. Öğretmen öğrencilerden grafiği yorumlamalarını istiyor. Aşağıdaki yönergelerden hangisi grafik okuma öğretiminin ilk basamağına uygundur?",
+     "o": [
+      "'Bu iklim tipinin görüldüğü başka yerler hangileri olabilir?'",
+      "'Bu iklimde hangi tarım ürünleri yetiştirilebilir?'",
+      "'Yağışın en fazla olduğu mevsimi ve nedenini açıklayınız.'",
+      "'Grafiğin başlığını, eksenlerdeki birimleri ve hangi verinin çizgiyle, hangisinin sütunla gösterildiğini belirleyiniz.'",
+      "'Bu iklimin insan yaşamına etkilerini değerlendiriniz.'"
+     ],
+     "a": 3,
+     "e": "Grafik okuma başlık, eksen, birim ve gösterim biçimini tanımakla başlar; ardından veri okuma ve eğilim belirleme, en son çıkarım ve genelleme gelir. Diğer yönergeler çıkarım, uygulama ve değerlendirme düzeyindedir ve ilk basamakta sorulmaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 'Türkiye'nin enerji tüketiminde kaynakların payını' göstermek için öğrencilerden bir grafik çizmelerini istiyor. Aşağıdaki grafik türlerinden hangisi bu veri için en uygundur?",
+     "o": [
+      "Çizgi grafik",
+      "Serpme (dağılım) grafik",
+      "Histogram",
+      "Kutu grafik",
+      "Daire grafik"
+     ],
+     "a": 4,
+     "e": "Bir bütün içindeki payları göstermek için daire grafik uygundur. Çizgi grafik zaman içindeki değişimi, serpme grafik iki değişken arasındaki ilişkiyi, histogram sürekli verinin sıklık dağılımını, kutu grafik ise dağılımın özet istatistiklerini gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci bir kentin 50 yıllık nüfus verisini gösteren çizgi grafiğini incelerken yalnızca 'Grafikte en yüksek değer 2020'dedir' tespitini yapabiliyor; nüfus artış hızının hangi dönemlerde arttığını ya da azaldığını yorumlayamıyor. Öğrencinin grafik okuma düzeyine ilişkin en doğru değerlendirme aşağıdakilerden hangisidir?",
+     "o": [
+      "Grafik okuma becerisinin en üst düzeyindedir.",
+      "Grafiğin başlığını okuyamamaktadır.",
+      "Veri okuma düzeyinde olup eğilim ve ilişki yorumlama düzeyine ulaşamamıştır.",
+      "Grafik yerine tablo kullanması gerekir.",
+      "Çıkarım ve genelleme yapabilmektedir."
+     ],
+     "a": 2,
+     "e": "Tek bir değeri okumak veri okuma (alt) düzeyidir; artış hızındaki değişimi yorumlamak eğilim ve ilişki (orta) düzeyi, nedenlerine dair genelleme ise üst düzeydir. Öğrenci en yüksek değeri bulabildiğine göre başlık ve eksenleri okuyabilmektedir ancak eğilim yorumuna geçememektedir.",
+     "l": 2
+    },
+    {
+     "q": "I. Ekvatora yakın olan her yer sıcaktır.\nII. Ozon tabakasının incelmesi sera etkisinin asıl nedenidir.\nIII. Yükselti arttıkça sıcaklık genel olarak azalır.\nYukarıdaki ifadelerden hangileri coğrafya öğretiminde sık rastlanan kavram yanılgılarıdır?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Ekvatora yakın olup yüksek olan yerler (ör. And Dağları'ndaki yüksek kentler, Kilimanjaro'nun zirvesi) serin ya da soğuk olabilir; I yanılgıdır. Ozon tabakası incelmesi morötesi ışınlarla ilgili ayrı bir sorundur; sera etkisi sera gazlarıyla açıklanır, II yanılgıdır. Yükseltiyle sıcaklığın azalması (III) doğru bir bilgidir.",
+     "l": 2
+    },
+    {
+     "q": "Kavram yanılgılarını belirlemek için hazırlanan bir testte birinci aşamada öğrenciden bir yanıt seçmesi, ikinci aşamada bu yanıtın gerekçesini seçenekler arasından işaretlemesi isteniyor. Bu ölçme aracı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kavram haritası",
+      "İki aşamalı tanı testi",
+      "Kontrol listesi",
+      "Dereceli puanlama anahtarı",
+      "Kelime ilişkilendirme testi"
+     ],
+     "a": 1,
+     "e": "Yanıt ile gerekçeyi ayrı aşamalarda soran araç iki aşamalı tanı testidir; doğru yanıt-yanlış gerekçe gibi eşleşmeler kavram yanılgısını ortaya çıkarır. Kavram haritası ilişkileri, kontrol listesi var-yok durumunu, rubrik performans düzeyini, kelime ilişkilendirme ise bilişsel yapıyı yoklar.",
+     "l": 1
+    },
+    {
+     "q": "İki aşamalı bir tanı testinde bir öğrenci 'Türkiye'de yaz mevsimi yaşanırken Avustralya'da hangi mevsim yaşanır?' sorusuna 'kış' yanıtını veriyor; gerekçe olarak ise 'O sırada Avustralya Güneş'e daha uzaktır' seçeneğini işaretliyor. Bu sonuç için en doğru yorum aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrenci konuyu tam olarak öğrenmiştir.",
+      "Öğrenci hem yanıtta hem gerekçede yanılmıştır.",
+      "Öğrencinin yanıtı şans eseri doğru olamaz.",
+      "Öğrenci doğru yanıta ulaşmış ancak mevsimlerin nedenine ilişkin kavram yanılgısı taşımaktadır.",
+      "Öğrenci yalnızca coğrafi konum bilgisinde eksiktir."
+     ],
+     "a": 3,
+     "e": "Birinci aşamadaki yanıt doğrudur ancak gerekçe (uzaklık) yanılgıdır; iki aşamalı testin değeri tam da bu ayrımı göstermesidir. Doğru açıklama, Güney Yarım Küre'nin o sırada güneş ışınlarını daha eğik alması ve günlerin kısa olmasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir coğrafya öğretmeni 'Yerel ölçekte bir çevre sorununu arazi verilerine dayanarak çözümler' kazanımı için performans görevi veriyor. Öğrencilerin hazırladığı raporları değerlendirmek için en uygun ve en ayrıntılı geri bildirim sağlayacak araç aşağıdakilerden hangisidir?",
+     "o": [
+      "Tek bir genel izlenim puanı veren bütüncül dereceli puanlama anahtarı",
+      "Yalnızca raporun teslim edilip edilmediğini işaretleyen kontrol listesi",
+      "Çoktan seçmeli bir test",
+      "Veri toplama, veri düzenleme, çözümleme ve çözüm önerisi ölçütlerini ayrı ayrı puanlayan analitik dereceli puanlama anahtarı",
+      "Doğru-yanlış maddelerinden oluşan bir test"
+     ],
+     "a": 3,
+     "e": "Çok boyutlu bir ürün olan arazi raporunda ölçüt bazında ayrıntılı geri bildirim için analitik rubrik en uygundur. Bütüncül rubrik tek puan verir, geri bildirimi sınırlıdır; kontrol listesi niteliği derecelendirmez; testler raporu değerlendirmeye uygun değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen dünya haritasında Grönland'ın Afrika kadar büyük göründüğünü fark eden öğrencisine 'Grönland gerçekten bu kadar büyük mü?' diye soruyor ve iki alanın gerçek yüzölçümlerini karşılaştırtıyor. Öğretmenin bu uygulamayla kazandırmak istediği temel anlayış aşağıdakilerden hangisidir?",
+     "o": [
+      "Grönland'ın bir kıta olduğu",
+      "Kürenin düzleme aktarılmasında kullanılan projeksiyonun alanlarda bozulma yaratabileceği",
+      "Haritaların her zaman gerçek alanları doğru gösterdiği",
+      "Afrika'nın nüfusunun Grönland'dan fazla olduğu",
+      "Kutuplara yaklaştıkça kara alanlarının gerçekten büyüdüğü"
+     ],
+     "a": 1,
+     "e": "Bazı projeksiyonlar (ör. yön ve şekli koruyan silindirik projeksiyonlar) yüksek enlemlerdeki alanları büyük gösterir. Grönland-Afrika karşılaştırması projeksiyon bozulmasını fark ettirmek için klasik bir örnektir. Diğer seçenekler ya yanlıştır ya da etkinliğin amacıyla ilgisizdir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci izohipslerin sık olduğu yerde eğimin az, seyrek olduğu yerde eğimin fazla olduğunu düşünüyor. Öğretmenin bu yanılgıyı gidermek için kullanacağı en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "İzohips tanımını sınavda sormak",
+      "Haritadaki izohips değerlerini ezberletmek",
+      "Konuyu yalnızca anlatımla tekrar etmek",
+      "Öğrenciye başka bir harita türü göstermek",
+      "Kil ya da kartondan katmanlı bir tepe modeli yapıp katmanların kenarlarını kâğıda çizdirerek dik yamaçta çizgilerin sıklaştığını göstermek"
+     ],
+     "a": 4,
+     "e": "Katmanlı model, üç boyutlu yeryüzü ile iki boyutlu izohips gösterimi arasındaki ilişkiyi somutlaştırır; öğrenci dik yamaçta çizgilerin birbirine yaklaştığını kendi yaptığı modelde görür. Tanım sormak, değer ezberi ve anlatım tekrarı yanılgının kaynağına inmez.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen deprem konusunu işlerken öğrencilerin 'Depremler yalnızca yaz aylarında ve sıcak havalarda olur' düşüncesine sahip olduğunu belirliyor. Bu yanılgıyı ortaya çıkarmak ve gidermek için öğretmenin aşağıdaki sıralamalardan hangisini izlemesi kavram değişimi yaklaşımına en uygundur?",
+     "o": [
+      "Öğrencinin düşüncesini açığa çıkarma → çelişen veriyi (farklı mevsimlerde olmuş depremlerin listesi) sunma → fay ve levha hareketleriyle doğru açıklamayı yapılandırma → yeni açıklamayı başka örneklere uygulatma",
+      "Doğru bilgiyi anlatma → sınav yapma → not verme → konuyu kapatma",
+      "Çelişen veriyi sunma → konuyu kapatma → öğrenci düşüncesini sorma → tanım yazdırma",
+      "Tanım yazdırma → ezberletme → tekrar ettirme → test uygulama",
+      "Öğrencinin düşüncesini onaylama → yeni konuya geçme → ödev verme → kontrol etme"
+     ],
+     "a": 0,
+     "e": "Kavram değişimi; mevcut düşünceyi açığa çıkarma, bilişsel çatışma yaratma (doyumsuzluk), anlaşılır ve akla yatkın yeni açıklama sunma ve yeni açıklamanın verimliliğini başka durumlarda gösterme sırasını izler. Diğer sıralamalar ya öğrencinin düşüncesini yok sayar ya da ezbere dayanır.",
+     "l": 3
+    },
+    {
+     "q": "I. Öğrencilerden mahallelerinin krokisini çizmeleri\nII. Kentin farklı yıllara ait uydu görüntülerinde yeşil alan değişimini hesaplamaları\nIII. CBS'de nüfus, gelir ve ulaşım katmanlarını çakıştırıp yeni bir otobüs hattı önermeleri\nYukarıdaki etkinlikler harita ve coğrafi teknoloji becerileri açısından basitten karmaşığa sıralandığında hangisi doğru olur?",
+     "o": [
+      "II – I – III",
+      "I – II – III",
+      "III – I – II",
+      "I – III – II",
+      "II – III – I"
+     ],
+     "a": 1,
+     "e": "Kroki çizimi yakın çevreyi temsil etmeye dayanan temel bir harita becerisidir (I). Farklı tarihli görüntülerde değişim hesaplamak çözümleme gerektirir (II). Birden çok katmanı çakıştırıp çözüm önermek değerlendirme ve yaratma düzeyindedir (III).",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen öğrencilere bir kentin aylık sıcaklık ve yağış değerlerini tablo olarak veriyor; öğrencilerden bu tabloyu iklim grafiğine dönüştürmelerini, sonra grafiğe bakarak kentin hangi iklim tipine sahip olabileceğini gerekçeleriyle yazmalarını istiyor. Bu ölçme görevi için aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Yalnızca ezber bilgisini ölçer.",
+      "Veriyi düzenleme ve yorumlayarak çıkarım yapma becerilerini birlikte ölçer.",
+      "Yalnızca harita okuma becerisini ölçer.",
+      "Puanlanması için ölçüt belirlemeye gerek yoktur.",
+      "Arazi çalışması becerisini doğrudan ölçer."
+     ],
+     "a": 1,
+     "e": "Tabloyu grafiğe dönüştürmek veri düzenleme, grafikten iklim tipine gerekçeli ulaşmak yorum ve çıkarım becerisidir. Görev ezber ya da harita okumayla sınırlı değildir; açık uçlu olduğu için ölçütlü puanlama gerekir; arazide veri toplama içermez.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen Türkiye'nin sıcaklık dağılışı haritasını incelerken öğrencilerine 'Aynı enlemde bulunan İzmir ile Malatya'nın ocak ayı sıcaklıkları neden farklı olabilir?' sorusunu yöneltiyor. Bu soru öğrencilerin hangi yanılgısını sorgulatmaya en uygundur?",
+     "o": [
+      "Sıcaklığın yalnızca enleme bağlı olduğu düşüncesini",
+      "Haritalarda kuzeyin her zaman yukarıda olduğu düşüncesini",
+      "Ölçek paydası büyüdükçe ayrıntının arttığı düşüncesini",
+      "Uydu görüntülerinin yorum gerektirmediği düşüncesini",
+      "Daire grafiğin değişimi göstermeye uygun olduğu düşüncesini"
+     ],
+     "a": 0,
+     "e": "Aynı enlemdeki iki yerin farklı sıcaklıkları, yükselti, denize uzaklık (karasallık) ve yer şekillerinin de sıcaklığı etkilediğini gösterir; böylece 'sıcaklık yalnız enleme bağlıdır' yanılgısı sorgulanır. Diğer seçenekler bu soruyla ilişkili değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen öğrencilerinden ünite boyunca hazırladıkları krokileri, arazi gözlem formlarını, grafik çalışmalarını ve her çalışma sonunda yazdıkları kısa öz değerlendirme notlarını bir dosyada biriktirmelerini istiyor. Bu değerlendirme uygulamasının en önemli katkısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencileri tek bir puanla hızlıca sıralamayı sağlaması",
+      "Öğretmenin puanlama yükünü tamamen ortadan kaldırması",
+      "Öğrencinin coğrafi becerilerdeki gelişimini süreç içinde izlemeye ve öğrencinin kendi öğrenmesini fark etmesine olanak vermesi",
+      "Yalnızca dönem sonu başarısını belirlemesi",
+      "Öz değerlendirmeyi gereksiz kılması"
+     ],
+     "a": 2,
+     "e": "Ürün dosyası (portfolyo) süreç boyunca biriken çalışmalarla gelişimi gösterir; öz değerlendirme notları üst bilişsel farkındalığı destekler. Hızlı sıralama, puanlama yükünü kaldırma ya da yalnız dönem sonu başarısı ürün dosyasının amacı değildir; öz değerlendirme ise dosyanın parçasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen mevsimler konusunda 'uzaklık' yanılgısı taşıyan öğrencilerine önce günberi tarihini gösteriyor; öğrenciler şaşırıp eski açıklamalarının işe yaramadığını kabul ediyor. Ardından öğretmen eğik eksen modelini sunuyor, öğrenciler modeli kolayca anlıyor ve mantıklı buluyor; son olarak bu modelle iki yarım küredeki mevsimlerin neden zıt olduğunu da açıklayabiliyorlar. Bu süreçte kavram değişiminin hangi koşullarının sağlandığı söylenebilir?",
+     "o": [
+      "Yalnızca doyumsuzluk koşulu",
+      "Yalnızca anlaşılırlık ve akla yatkınlık koşulları",
+      "Yalnızca verimlilik koşulu",
+      "Hiçbiri; çünkü öğretmen yeni bilgiyi kendisi sunmuştur",
+      "Doyumsuzluk, anlaşılırlık, akla yatkınlık ve verimlilik koşullarının dördü de"
+     ],
+     "a": 4,
+     "e": "Eski açıklamanın işe yaramadığını kabul etmek doyumsuzluk, modeli kolayca anlamak anlaşılırlık, mantıklı bulmak akla yatkınlık, yeni modelle başka bir olguyu (zıt mevsimler) açıklayabilmek verimliliktir. Yeni kavramın öğretmence sunulması koşulları ortadan kaldırmaz; önemli olan öğrencinin bu dört koşulu yaşamasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen ünitenin kazanımlarının yarısını harita ve grafik yorumlama becerilerine ayırmış olmasına karşın ünite sonu sınavında yalnızca tanım ve ad soran maddeler kullanıyor. Bu sınavla ilgili en doğru değerlendirme aşağıdakilerden hangisidir?",
+     "o": [
+      "Güvenirliği düşüktür; çünkü maddeler çoktan seçmelidir.",
+      "Kullanışlılığı düşüktür; çünkü puanlaması kolaydır.",
+      "Sınav geçerlidir; çünkü tanımlar her becerinin temelidir.",
+      "Kapsam geçerliği düşüktür; çünkü sınav kazanımlardaki beceri boyutunu temsil etmemektedir.",
+      "Sınav yalnızca biçimlendirici değerlendirme için hazırlanmıştır."
+     ],
+     "a": 3,
+     "e": "Kapsam geçerliği, sınavın kazanımları ve onların ağırlıklarını temsil etme derecesidir. Kazanımların yarısı beceri iken sınavın yalnız tanım ve ad sorması kapsamı daraltır; belirtke tablosu bu sorunu önler. Madde türü tek başına güvenirliği düşürmez; puanlama kolaylığı kullanışlılığı artırır; tanım bilgisi beceri ölçümünün yerini tutmaz.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}
