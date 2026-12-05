@@ -468,17 +468,17 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     ];
 
     // Tanımlar.
-    final defs = <(String, String)>[];
+    final defs = <(String, String, String)>[];
     for (final l in lines) {
       final m = RegExp(r'^([^:：]{2,40})[:：]\s*(.{12,260})$').firstMatch(l);
-      if (m != null && !RegExp(r'\d{1,2}[:.]\d{2}').hasMatch(l) && !_isWarn(m[1]!)) defs.add((m[1]!.replaceAll(RegExp(r'^[•\-–*]\s*'), '').trim(), m[2]!.trim()));
+      if (m != null && !RegExp(r'\d{1,2}[:.]\d{2}').hasMatch(l) && !_isWarn(m[1]!)) defs.add((m[1]!.replaceAll(RegExp(r'^(?:[•\-–*▪●○■□►✓]|\d{1,2}[.)])\s*'), '').trim(), m[2]!.trim(), l));
     }
     for (final s in sentences) {
       if (defs.length >= 3) break;
       final m = RegExp(r'^(.{2,60}?)(?:,| ise| ;)?\s+(.{8,220})\s+(denir|adı verilir|olarak tanımlanır|olarak adlandırılır)[.!]?$', caseSensitive: false)
               .firstMatch(s) ??
           RegExp(r'^([A-Z][\w\s-]{1,40}?) (?:is|are|refers to|means) (.{10,220})$').firstMatch(s);
-      if (m != null) defs.add((m[1]!.trim(), s));
+      if (m != null) defs.add((m[1]!.trim(), s, s));
     }
 
     // Uyarılar.
@@ -488,10 +488,12 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     final stats = <SlideStat>[];
     for (final s in sentences) {
       if (stats.length >= 4) break;
-      final m = RegExp(r'(\d{1,3}(?:[.,]\d{3})*(?:[.,]\d+)?\s?(?:%|‰|°C|°|km|kg|m|cm|mm|g|L|ml|yıl|yüzyıl|milyon|milyar)?)', unicode: true).firstMatch(s);
+      final m = _statNum.firstMatch(s);
       if (m == null || m[1]!.trim().length < 2) continue;
-      if (s.length > 180) continue;
-      stats.add(SlideStat(m[1]!.trim(), _short(s.replaceFirst(m[1]!, '').replaceAll(RegExp(r'\s{2,}'), ' '), 90)));
+      if (s.length > 180 || _isWarn(s)) continue;
+      // Sayıya bitişik ek ("1326'da") de etiketten atılır.
+      final label = s.replaceFirst(RegExp('${RegExp.escape(m[1]!)}(?:[\'’]\\p{L}+)?', unicode: true), '').replaceAll(RegExp(r'\s{2,}'), ' ').trim();
+      stats.add(SlideStat(m[1]!.trim(), _short(label, 90)));
     }
 
     // En önemli cümleler.
@@ -501,13 +503,19 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     if (sections.length > 1 && title.isNotEmpty) {
       slides.add(DeckSlide(kind: SlideKind.section, title: title, source: title));
     }
-    if (top.isNotEmpty && o.style != DeckStyle.ozet) {
-      final fact = top.first;
+    final defLines = {for (final d in defs) ...[d.$2, d.$3]};
+    // Hap bilgi: tanım ve uyarı olmayan, tek başına anlaşılan ("Bu", "It" gibi zamirle başlamayan) cümle.
+    final factPool = top.where((s) => !defLines.any((d) => d.contains(s) || s.contains(d)) && !_isWarn(s) && !_pronounLead.hasMatch(s)).toList();
+    String? fact;
+    if (top.isNotEmpty && o.style != DeckStyle.ozet && (factPool.isNotEmpty || defs.isEmpty)) {
+      fact = factPool.isNotEmpty ? factPool.first : top.firstWhere((s) => !_isWarn(s), orElse: () => top.first);
       usedSentences.add(fact);
       slides.add(DeckSlide(kind: SlideKind.keyFact, title: tr('Hap bilgi'), text: _highlight(_short(fact, 200), freq), source: title));
     }
-    for (final (term, def) in defs.take(o.style == DeckStyle.hap ? 2 : 1)) {
-      usedSentences.add(def);
+    // Özet slaytı: bölümün ana fikri (hap bilgi, yoksa en önemli cümle, yoksa ilk madde).
+    final gist = fact ?? factPool.firstOrNull ?? top.firstOrNull;
+    for (final (term, def, line) in defs.take(o.style == DeckStyle.hap ? 2 : 1)) {
+      usedSentences..add(def)..add(line);
       slides.add(DeckSlide(kind: SlideKind.definition, term: term, text: _short(def, 260), source: title));
     }
     if (steps.length >= 3) {
@@ -515,19 +523,23 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     }
     final pts = <String>[
       ...bullets.take(6),
-      if (bullets.length < 3) ...top.where((s) => !usedSentences.contains(s)).take(5 - bullets.length),
+      if (bullets.length < 3)
+        ...top
+            .where((s) => !usedSentences.contains(s) && !defLines.contains(s) && (o.style == DeckStyle.ozet || !_isWarn(s)))
+            .take(5 - bullets.length),
     ];
-    if (pts.isNotEmpty) {
+    // Tek maddelik slayt zayıf kalır: bölümde başka içerik slaytı varsa madde ek slayta bırakılır.
+    final lonely = pts.length == 1 && bullets.isEmpty && slides.any((d) => d.kind != SlideKind.section);
+    if (pts.isNotEmpty && !lonely) {
       slides.add(DeckSlide(
         kind: SlideKind.bullets,
         title: title.isEmpty ? (o.style == DeckStyle.ozet ? tr('Özet') : tr('Ana fikirler')) : title,
         points: [for (final p in pts.take(6)) _highlight(_short(p, 120), freq)],
         source: title,
       ));
-      summary.add(_short(stripEmphasis(pts.first), 90));
-    } else if (top.isNotEmpty) {
-      summary.add(_short(top.first, 90));
     }
+    final sum = gist ?? (pts.isEmpty ? null : stripEmphasis(pts.first));
+    if (sum != null) summary.add(_short(sum.replaceFirst(_warnLead, ''), 110));
     if (stats.length >= 2 && o.style != DeckStyle.ozet) {
       slides.add(DeckSlide(kind: SlideKind.stats, title: title.isEmpty ? tr('Önemli sayılar') : title, stats: stats, source: title));
     }
@@ -539,11 +551,14 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     final keepSection = slides.isNotEmpty && slides.first.kind == SlideKind.section;
     final body0 = keepSection ? slides.sublist(1) : slides;
     final room = math.max(1, perSection - (keepSection ? 1 : 0));
-    out.addAll([if (keepSection) slides.first, ...body0.take(room)]);
+    // Yer azsa önce hap bilgi, uyarı ve tanım kalır; slaytlar belgedeki sırasını korur.
+    const prio = [SlideKind.keyFact, SlideKind.remember, SlideKind.definition, SlideKind.bullets, SlideKind.steps, SlideKind.stats];
+    final keep = ([...body0]..sort((x, y) => prio.indexOf(x.kind).compareTo(prio.indexOf(y.kind)))).take(room).toSet();
+    out.addAll([if (keepSection) slides.first, for (final x in body0) if (keep.contains(x)) x]);
     final shown = {for (final d in out) ...[d.text, ...d.points].map(stripEmphasis)};
     final left = <String>[
       for (final f in [...bullets, ...steps, ...sentences])
-        if (f.length >= 15 && !usedSentences.contains(f) && !shown.any((x) => x.startsWith(_short(f, 60).replaceAll('…', ''))))
+        if (f.length >= 15 && !usedSentences.any((u) => u.contains(f) || f.contains(u)) && (o.style == DeckStyle.ozet || !_isWarn(f)) && !shown.any((x) => x.startsWith(_short(f, 60).replaceAll('…', ''))))
           _short(f, 120),
     ];
     if (left.isNotEmpty) spare.add((title, left));
@@ -559,7 +574,8 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
       for (final (title, facts) in spare) {
         if (room <= 0) break;
         final chunk = facts.skip(round * 5).take(5).toList();
-        if (chunk.isEmpty) continue;
+        // Tek maddelik ek slayt zayıf kalır (o bilgi zaten özette ya da yakın slaytlarda).
+        if (chunk.length < 2) continue;
         extra.add((
           title,
           DeckSlide(
@@ -603,6 +619,16 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
   }
   return limited;
 }
+
+/// "Dikkat:", "Unutma!" gibi baştaki uyarı sözcüğü (özet satırında gereksiz).
+final _warnLead = RegExp(r'^(?:dikkat|unutma|unutmayın|önemli|not|note|remember|important|warning)\s*[:!]\s*', caseSensitive: false);
+
+final _pronounLead = RegExp(r'^(?:bu|bunlar|o|onlar|şu|böylece|ayrıca|it|this|these|they|those|he|she|es|sie|il|elle|ils|ello|esto|это|он|она)\b', caseSensitive: false, unicode: true);
+
+/// Cümledeki sayı (yıl, yüzde, ölçü): "1299", "37 trilyon", "%70", "2.500 km".
+final _statNum = RegExp(
+    r'(?<![\p{L}\p{N}])(%\s?\d+(?:[.,]\d+)?|\d+(?:[.,]\d{3})*(?:[.,]\d+)?(?:\s?(?:%|‰|°C|°|km²|km|kg|cm|mm|ml|m|g|L|yüzyıl|yıl|bin|milyon|milyar|trilyon|thousand|million|billion|trillion))?)(?![\p{L}\p{N}])',
+    unicode: true);
 
 final _warnWord = RegExp(
     r'\b(dikkat|unutma|unutmayın|önemli|sık yapılan|karıştırılmamalı|asla|mutlaka|note|remember|important|never|always|warning|achtung|wichtig|attention|importante|важно|注意|중요|महत्वपूर्ण)',
@@ -716,10 +742,23 @@ String _titleCase(String s) {
       .join(' ');
 }
 
-List<String> _sentences(String s) => [
-      for (final m in RegExp(r'[^.!?。！？]+[.!?。！？]+|[^.!?。！？]+$').allMatches(s))
-        if (m[0]!.trim().length > 3) m[0]!.trim(),
-    ];
+List<String> _sentences(String s) {
+  final raw = [
+    for (final m in RegExp(r'[^.!?。！？]+[.!?。！？]+|[^.!?。！？]+$').allMatches(s))
+      if (m[0]!.trim().isNotEmpty) m[0]!.trim(),
+  ];
+  // Kısaltma ya da sıra sayısıyla biten parça ("I.", "II.", "vb.", "Dr.", "1.") sonrakine eklenir.
+  final abbr = RegExp(r'(?:^|\s)(?:[IVXLC]{1,4}|\p{Lu}|\d{1,3}|vb|vs|bkz|örn|yy|Dr|Prof|Doç|Av|Sn|St|Mr|Mrs|Ms|Dr|etc|e\.g|i\.e|ca|no|Nr|S)\.$', unicode: true);
+  final out = <String>[];
+  for (final p in raw) {
+    if (out.isNotEmpty && abbr.hasMatch(out.last)) {
+      out[out.length - 1] = '${out.last} $p';
+    } else {
+      out.add(p);
+    }
+  }
+  return [for (final x in out) if (x.length > 3) x];
+}
 
 final _stop = {
   've', 'ile', 'bir', 'bu', 'şu', 'da', 'de', 'için', 'gibi', 'olan', 'olarak', 'daha', 'çok', 'en', 'her', 'ise', 'ya', 'veya', 'ama', 'fakat',

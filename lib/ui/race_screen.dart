@@ -180,6 +180,13 @@ class _RaceScreenState extends State<RaceScreen> {
   String _saveBooklet(String name) {
     final have = _bookletId == null ? null : _bank.bookletById(_bookletId!);
     if (have != null) return have.id;
+    // Aynı sorularla daha önce kurulan yarışmanın kitapçığı varsa yenisi eklenmez
+    // (aynı notla tekrar tekrar çalışınca Kitapçıklar aynı kopyalarla dolmasın).
+    final ids = _usedIds.toSet();
+    final same = _bank.booklets
+        .where((b) => b.id.startsWith('yarisma_') && b.options.title == name && b.questionIds.length == ids.length && ids.containsAll(b.questionIds))
+        .firstOrNull;
+    if (same != null) return _bookletId = same.id;
     final now = DateTime.now();
     final b = Booklet(
       id: 'yarisma_${now.microsecondsSinceEpoch}',

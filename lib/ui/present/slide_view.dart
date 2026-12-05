@@ -324,21 +324,24 @@ class _Canvas extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         _heading(s.title),
+        // Uzun maddeler slaydı taşırmasın: sığmazsa yazı orantılı küçülür.
         Expanded(
-          child: twoCols
-              ? Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Expanded(
-                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: list.sublist(0, (list.length / 2).ceil())),
-                    ),
-                    const SizedBox(width: 60),
-                    Expanded(
-                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: list.sublist((list.length / 2).ceil())),
-                    ),
-                  ],
-                )
-              : Column(crossAxisAlignment: CrossAxisAlignment.start, children: list),
+          child: _shrinkToFit(
+            twoCols
+                ? Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Expanded(
+                        child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: list.sublist(0, (list.length / 2).ceil())),
+                      ),
+                      const SizedBox(width: 60),
+                      Expanded(
+                        child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: list.sublist((list.length / 2).ceil())),
+                      ),
+                    ],
+                  )
+                : Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: list),
+          ),
         ),
       ],
     );
@@ -801,16 +804,18 @@ class _Canvas extends StatelessWidget {
       children: [
         _heading(s.title.isEmpty ? tr('Özet') : s.title),
         Expanded(
-          child: twoCols
-              ? Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Expanded(child: Column(children: [for (final p in pts.take(half)) item(p)])),
-                    const SizedBox(width: 50),
-                    Expanded(child: Column(children: [for (final p in pts.skip(half)) item(p)])),
-                  ],
-                )
-              : Column(children: [for (final p in pts) item(p)]),
+          child: _shrinkToFit(
+            twoCols
+                ? Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Expanded(child: Column(mainAxisSize: MainAxisSize.min, children: [for (final p in pts.take(half)) item(p)])),
+                      const SizedBox(width: 50),
+                      Expanded(child: Column(mainAxisSize: MainAxisSize.min, children: [for (final p in pts.skip(half)) item(p)])),
+                    ],
+                  )
+                : Column(mainAxisSize: MainAxisSize.min, children: [for (final p in pts) item(p)]),
+          ),
         ),
       ],
     );
