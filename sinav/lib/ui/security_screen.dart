@@ -17,6 +17,7 @@ import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'mevzuat_screen.dart';
 import 'word_games_screen.dart' show Speaker;
 
 /// Güvenlik ve askerî bölüm: polis, jandarma, sahil güvenlik, TSK personeli ve
@@ -37,6 +38,7 @@ class SecurityScreen extends StatelessWidget {
       (Icons.record_voice_over_outlined, tr('Mülakat provası'), tr('Sesli soru, düşünme ve cevap süresi, öz puan'), const InterviewScreen()),
       (Icons.schedule_rounded, tr('Nöbet modu'), tr('Vardiyana göre çalışma saati, 5 dk mini test'), const ShiftScreen()),
       (Icons.military_tech_outlined, tr('Terfi ve sınav takvimi'), tr('Terfi, kurs, başvuru tarihlerin ve hatırlatıcılar'), const PersonalDatesScreen()),
+      (Icons.gavel_rounded, tr('Güncel mevzuat'), tr('PVSK, Jandarma, TSK Personel ve diğer kanunların resmî metni'), const MevzuatScreen()),
     ];
     final secExams = Content.exams.where((e) => e.group == 'Güvenlik').toList();
     return Scaffold(

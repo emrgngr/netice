@@ -43,6 +43,11 @@ import 'package:netice_sinav/ui/community_screens.dart';
 import 'package:netice_sinav/ui/guide_screens.dart';
 import 'package:netice_sinav/core/community.dart';
 import 'package:netice_sinav/core/ai.dart';
+import 'package:netice_sinav/core/mevzuat.dart';
+import 'package:netice_sinav/core/security.dart';
+import 'package:netice_sinav/core/updates.dart';
+import 'package:netice_sinav/ui/security_screen.dart';
+import 'package:netice_sinav/ui/update_ui.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
@@ -327,6 +332,99 @@ void main() {
         await shot(tester, app(p, night, SplashScreen(style: style, night: night, freezeAt: 0.40)), pc, 'acilis/${style}_pc_${m}_40');
       }
     }
+  });
+
+  // 1.0.1: Güvenlik ve Askerî bölümü, mevzuat kartı, yeni sürüm kartı, LGS dersleri (tanıtım videoları).
+  testWidgets('güvenlik', (tester) async {
+    debugDisableShadows = false;
+    await tester.runAsync(loadFonts);
+    const tel = Size(390, 844);
+    const pc = Size(1366, 820);
+    Progress guvenlik() {
+      final p = demoProgress();
+      p.finishOnboarding(selected: ['guv_polis_akademisi', 'guv_jsga', 'guv_msu', 'kpss_lisans'], active: 'guv_polis_akademisi', target: 80, goal: 40, name: 'Deniz');
+      final now = DateTime.now();
+      p.updateSecurity((s) {
+        s.targets['parkur'] = 85;
+        for (final (i, ms) in [99800, 96400, 93100, 91200, 88700, 86900].indexed) {
+          s.logs.add(FitnessLog(date: now.subtract(Duration(days: 30 - i * 5)), kind: 'parkur', ms: ms));
+        }
+        for (final (i, v) in [3, 4, 4, 5].indexed) {
+          s.ratings.add(InterviewRating(date: now.subtract(Duration(days: 8 - i * 2)), questionId: 'k${i + 1}', score: v, seconds: 70 + i * 10));
+        }
+        s.shift = '12/36';
+        final d = now.subtract(const Duration(days: 1));
+        s.shiftStart = DateTime(d.year, d.month, d.day, 8).toIso8601String();
+      });
+      return p;
+    }
+
+    Future<void> run() async {
+      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 1400)));
+      await tester.pump(const Duration(milliseconds: 200));
+    }
+
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      for (final (size, d) in [(tel, 'tel'), (pc, 'pc')]) {
+        final p = guvenlik();
+        await shot(tester, app(p, night, const SecurityScreen()), size, '${d}_70_guvenlik_merkezi_$m');
+        await shot(tester, app(p, night, const SecurityScreen()), size, '${d}_71_guvenlik_sinavlari_$m', then: () async {
+          await tester.drag(find.byType(Scrollable).first, Offset(0, d == 'tel' ? -520 : -300));
+          await tester.pump(const Duration(milliseconds: 600));
+        });
+        await shot(tester, app(p, night, const FitnessScreen()), size, '${d}_72_kronometre_$m', then: () async {
+          await tester.tap(find.text(tr('Başlat')));
+          await run();
+          await tester.tap(find.text(tr('Tur')));
+          await run();
+          await tester.tap(find.text(tr('Durdur')));
+          await tester.pump(const Duration(milliseconds: 200));
+        });
+        await shot(tester, app(p, night, const InterviewScreen(seed: 7)), size, '${d}_73_mulakat_provasi_$m', then: () async {
+          await tester.tap(find.text(tr('Provaya başla')));
+          await tester.pump(const Duration(seconds: 6));
+        });
+        await shot(tester, app(p, night, const ShiftScreen()), size, '${d}_74_nobet_modu_$m');
+        // Mevzuat güncelleme kartı ve yeni sürüm kartı ana sayfada.
+        final h = demoProgress();
+        MevzuatService.instance.debugSet({
+          'guncellemeler': [
+            {
+              'id': 'demo_anayasa',
+              'tarih': '2026-11-20',
+              'baslik': 'Anayasa değişikliği yürürlüğe girdi',
+              'metin': 'Yasama ve yürütme ile ilgili maddeler değişti. İlgili konu özetleri güncellendi; artık geçerli olmayan sorular testlerden kaldırıldı.',
+              'konular': ['yasama', 'yurutme'],
+              'gecersizSorular': ['demo_1', 'demo_2', 'demo_3', 'demo_4'],
+            },
+          ],
+        });
+        await shot(tester, app(h, night, const Shell()), size, '${d}_75_mevzuat_karti_$m');
+        MevzuatService.instance.debugSet(null);
+        UpdateService.instance.debugSetLatest('1.0.2');
+        await shot(tester, app(h, night, const Shell()), size, '${d}_76_yeni_surum_karti_$m');
+        UpdateService.instance.debugSetLatest(null);
+        await shot(tester, app(h, night, const Shell()), size, '${d}_77_yenilikler_$m', then: () async {
+          showDialog<void>(context: tester.element(find.byType(Shell)), builder: (_) => WhatsNewDialog(version: '1.0.1', items: releaseNotes().first.items));
+          await tester.pump(const Duration(milliseconds: 600));
+        });
+        // LGS: Fen Bilimleri, T.C. İnkılap Tarihi, Din Kültürü.
+        final l = demoProgress()..setActiveExam('lgs');
+        await shot(tester, app(l, night, const Shell()), size, '${d}_78_lgs_dersler_$m', then: () async {
+          await tester.tap(find.text(tr('Çalış')).last);
+          await tester.pump(const Duration(milliseconds: 600));
+          final fen = find.text('Fen Bilimleri');
+          if (fen.evaluate().isEmpty) {
+            await tester.scrollUntilVisible(fen, 300, scrollable: find.byType(Scrollable).first);
+          }
+          await tester.ensureVisible(fen.first);
+          await tester.drag(find.byType(Scrollable).first, const Offset(0, 120));
+          await tester.pump(const Duration(milliseconds: 600));
+        });
+      }
+    }
+    debugDisableShadows = true;
   });
 
   testWidgets('topluluk', (tester) async {

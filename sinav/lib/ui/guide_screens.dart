@@ -453,3 +453,113 @@ class _LessonCard extends StatelessWidget {
     );
   }
 }
+
+// =============================================================================
+// Sorularımız nasıl hazırlanır + resmî çıkmış sorular (bağlantı)
+
+/// "Sorularımız nasıl hazırlanır": içerik ilkeleri ve denetimler (dürüst özet).
+class QuestionMethodScreen extends StatelessWidget {
+  const QuestionMethodScreen({super.key});
+
+  static List<(IconData, String, String)> get items => [
+        (Icons.edit_note_rounded, tr('Özgün sorular'),
+            tr('Uygulamadaki sorular bizim yazdığımız özgün sorulardır. ÖSYM ya da MEB sorularını kopyalamayız; resmî çıkmış sorulara bağlantı veririz.')),
+        (Icons.account_balance_outlined, tr('Güncel program ve resmî mevzuat'),
+            tr('Sorular güncel öğretim programları ve sınav içerikleri esas alınarak yazılır; hukuk ve vatandaşlık sorularında resmî mevzuat (mevzuat.gov.tr) temel alınır.')),
+        (Icons.menu_book_outlined, tr('Her soruda dayanak'),
+            tr('Açıklamanın altında sorunun dayanağı yazar: kanun maddesi (ör. Anayasa m. 104), yönetmelik, kılavuz ya da öğretim programı. Kanun dayanaklarına dokununca resmî metin açılır.')),
+        (Icons.calculate_outlined, tr('Hesaplanarak doğrulanan sayısal sorular'),
+            tr('Sayısal soruların bir kısmı program tarafından üretilir; doğru cevap ve şıklar hesaplanarak doğrulanır.')),
+        (Icons.fact_check_outlined, tr('Otomatik denetimler'),
+            tr('Her soru yayımlanmadan önce program tarafından denetlenir: tam 5 şık, tek doğru cevap, açıklamanın doğru şıkla uyumu ve tekrar eden soru olmaması.')),
+        (Icons.update_rounded, tr('Mevzuat takibi'),
+            tr('Dayandığımız kanunlar haftalık olarak izlenir. Mevzuat değişince etkilenen sorular uygulamadan kaldırılır ve güncellenir.')),
+        (Icons.flag_outlined, tr('Senin katkın'),
+            tr('Bir hata görürsen sorunun altındaki "Hata bildir" düğmesine dokun. Bildirimin e-postayla bize ulaşır; inceleyip soruyu düzeltir ya da kaldırırız.')),
+      ];
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return Scaffold(
+      appBar: AppBar(title: Text(tr('Sorularımız nasıl hazırlanır'))),
+      body: PageBody(children: [
+        for (final (icon, title, text) in items)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: SCard(
+              padding: const EdgeInsets.all(14),
+              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                CircleAvatar(radius: 18, backgroundColor: c.btn, child: Icon(icon, color: Colors.white, size: 20)),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                    const SizedBox(height: 4),
+                    Text(text, style: TextStyle(color: c.sub, height: 1.45)),
+                  ]),
+                ),
+              ]),
+            ),
+          ),
+        const SizedBox(height: 6),
+        const OfficialPapersCard(),
+        const SizedBox(height: 10),
+        Text(tr('Soru ve önerilerin için: info@neticeoptik.com'), textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
+        const SizedBox(height: 40),
+      ]),
+    );
+  }
+}
+
+/// "Resmî çıkmış sorular": resmî yayıncıların sayfalarına bağlantılar.
+/// Çıkmış sorular ÖSYM ve MEB tarafından yayımlanır; uygulamaya kopyalanmaz.
+class OfficialPapersCard extends StatelessWidget {
+  const OfficialPapersCard({super.key});
+
+  static List<(String, String, String)> get links => [
+        (tr('ÖSYM · Çıkmış sorular'), tr('KPSS, ALES, YDS, YKS ve diğer ÖSYM sınavları'), 'https://www.osym.gov.tr/'),
+        (tr('MEB · LGS örnek sorular'), tr('LGS örnek soruları ve çıkmış sorular'), 'https://www.meb.gov.tr/'),
+        (tr('MEBİ platformu'), tr('MEB\'in ücretsiz bireysel öğrenme platformu'), 'https://mebi.eba.gov.tr/'),
+      ];
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return SCard(
+      padding: const EdgeInsets.all(14),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          Icon(Icons.history_edu_rounded, color: c.accInk),
+          const SizedBox(width: 10),
+          Expanded(child: Text(tr('Resmî çıkmış sorular'), style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: c.ink))),
+        ]),
+        const SizedBox(height: 6),
+        Text(
+          tr('Resmî çıkmış sorular ÖSYM ve MEB tarafından yayımlanır. Biz onları kopyalamayız; aşağıdaki bağlantılar resmî sitede açılır.'),
+          style: TextStyle(color: c.sub, height: 1.45),
+        ),
+        const SizedBox(height: 8),
+        for (final (title, sub, url) in links)
+          ListTile(
+            contentPadding: EdgeInsets.zero,
+            leading: Icon(Icons.open_in_new_rounded, color: c.accInk),
+            title: Text(title, style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
+            subtitle: Text(sub, style: TextStyle(color: c.sub, fontSize: 12.5)),
+            onTap: () => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication),
+          ),
+      ]),
+    );
+  }
+}
+
+/// Profilden açılan "Resmî çıkmış sorular" sayfası.
+class OfficialPapersScreen extends StatelessWidget {
+  const OfficialPapersScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        appBar: AppBar(title: Text(tr('Resmî çıkmış sorular'))),
+        body: const PageBody(children: [OfficialPapersCard()]),
+      );
+}

@@ -8,6 +8,10 @@ import '../core/badges.dart';
 import '../core/content.dart';
 import 'day_night.dart';
 import 'exam_picker.dart';
+import 'guide_screens.dart';
+import 'pro_screen.dart';
+import '../core/pro.dart';
+import 'report.dart';
 import 'scope.dart';
 import 'share_card.dart';
 import 'tools_screen.dart';
@@ -235,6 +239,33 @@ class ProfileScreen extends StatelessWidget {
           ]),
         ),
         SectionTitle(tr('Netice Sınav')),
+        ListenableBuilder(
+          listenable: SinavPro.instance,
+          builder: (context, _) => _Setting(
+            icon: Icons.workspace_premium_rounded,
+            title: tr('Netice Sınav Pro'),
+            value: SinavPro.instance.plan?.title ?? tr('Reklamsız kullanım, daha çok yapay zekâ'),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
+          ),
+        ),
+        _Setting(
+          icon: Icons.fact_check_outlined,
+          title: tr('Sorularımız nasıl hazırlanır'),
+          value: tr('Özgün sorular, dayanaklar ve denetimler'),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const QuestionMethodScreen())),
+        ),
+        _Setting(
+          icon: Icons.history_edu_rounded,
+          title: tr('Resmî çıkmış sorular'),
+          value: tr('ÖSYM ve MEB sitelerinde açılır'),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const OfficialPapersScreen())),
+        ),
+        _Setting(
+          icon: Icons.flag_outlined,
+          title: tr('Bildirdiklerim'),
+          value: p.reports.isEmpty ? tr('Henüz bildirim yok') : tr('{0} bildirim', [p.reports.length]),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const MyReportsScreen())),
+        ),
         _Setting(
           icon: Icons.mail_outline_rounded,
           title: tr('Bize yaz'),

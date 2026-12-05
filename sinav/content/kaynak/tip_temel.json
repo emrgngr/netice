@@ -1,0 +1,3773 @@
+{
+ "id": "tip_temel",
+ "name": "Temel Tıp Bilimleri",
+ "color": "0xFFBE123C",
+ "topics": [
+  {
+   "id": "tip_anatomi",
+   "title": "Anatomi: Kemik, Kas, Sinir ve Damarlar",
+   "minutes": 8,
+   "summary": [
+    [
+     "Anatomik pozisyon ve düzlemler",
+     "Anatomik pozisyonda kişi ayakta, yüz ileriye bakar, kollar yanda ve avuç içleri öne dönüktür. Sagittal düzlem vücudu sağ-sol, frontal (koronal) düzlem ön-arka, transvers (horizontal) düzlem üst-alt parçalara ayırır. Medial orta hatta yakın, lateral uzak; proksimal gövdeye yakın, distal uzak demektir."
+    ],
+    [
+     "İskelet sistemi",
+     "Erişkin iskeletinde yaklaşık 206 kemik bulunur. Kemikler uzun (femur, humerus), kısa (karpal kemikler), yassı (kafatası kemikleri, sternum), düzensiz (omurlar) ve sesamoid (patella) olarak sınıflanır. Vücudun en uzun kemiği femur, en büyük sesamoid kemiği patelladır. Omurga 7 servikal, 12 torakal, 5 lumbal omur ile sakrum ve koksikstan oluşur."
+    ],
+    [
+     "Önemli kemik detayları",
+     "Atlas (C1) gövdesi olmayan omurdur; aksisin (C2) dens'i atlasın ön kemeriyle eklem yapar. Humerus cerrahi boyun kırığında aksiller sinir, şaft (spiral oluk) kırığında radial sinir, medial epikondil arkasında ise ulnar sinir risk altındadır. Skafoid el bileğinde en sık kırılan kemiktir ve kanlanması distalden geldiği için proksimal parçada avasküler nekroz gelişebilir."
+    ],
+    [
+     "Kaslar ve sinirleri",
+     "Diyafram n. phrenicus (C3-C5) ile innerve olur. Rotator manşet kasları supraspinatus, infraspinatus, teres minor ve subscapularis'tir; en sık yırtılan supraspinatustur. Deltoid ve teres minor aksiller sinirden, serratus anterior n. thoracicus longus'tan alır; bu sinirin hasarında kanat skapula görülür. Yüz mimik kasları n. facialis (VII), çiğneme kasları n. trigeminus'un mandibular dalı (V3) ile innerve olur."
+    ],
+    [
+     "Plexus brachialis ve üst ekstremite sinirleri",
+     "Plexus brachialis C5-T1 köklerinden oluşur. Radial sinir hasarında el bileği düşüklüğü (drop hand), ulnar sinir hasarında pençe el, median sinir hasarında (özellikle karpal tünelde) tenar atrofi ve başparmak oppozisyon kaybı görülür. N. musculocutaneus kolun ön kompartman fleksörlerini (biseps, brakialis, korakobrakialis) innerve eder."
+    ],
+    [
+     "Alt ekstremite sinirleri",
+     "N. femoralis uyluk ön kompartmanını (kuadriseps) innerve eder; hasarında diz ekstansiyonu bozulur. N. obturatorius uyluk addüktörlerini innerve eder. N. fibularis (peroneus) communis fibula başı çevresinde yüzeyel seyreder; hasarında ayak düşüklüğü (drop foot) görülür. N. tibialis bacak arka kompartmanını ve ayak tabanı kaslarını innerve eder."
+    ],
+    [
+     "Kalp ve büyük damarlar",
+     "Arkus aorta sırasıyla truncus brachiocephalicus, sol a. carotis communis ve sol a. subclavia dallarını verir. Sağ koroner arter çoğu kişide SA ve AV düğümü besler; sol ön inen arter (LAD) interventriküler septumun ön 2/3'ünü besler. Vena cava superior ve inferior sağ atriyuma, dört pulmoner ven sol atriyuma açılır."
+    ],
+    [
+     "Kraniyal sinirler",
+     "On iki çift kraniyal sinir vardır. Göz kaslarından lateral rektus n. abducens (VI), superior oblik n. trochlearis (IV), diğerleri n. oculomotorius (III) ile innerve olur. Dilin ön 2/3 tat duyusu n. facialis (chorda tympani), genel duyusu n. lingualis (V3) ile taşınır; dil kaslarının motor siniri n. hypoglossus (XII)'tur. N. vagus (X) parasempatik liflerin büyük kısmını taşır."
+    ]
+   ],
+   "mustKnow": [
+    "Omurga: 7 servikal, 12 torakal, 5 lumbal omur + sakrum + koksiks.",
+    "Diyafram: n. phrenicus (C3-C5).",
+    "Humerus cerrahi boyun: aksiller sinir; şaft: radial sinir; medial epikondil: ulnar sinir.",
+    "Radial hasar: el bileği düşüklüğü; ulnar: pençe el; median: tenar atrofi (karpal tünel).",
+    "Fibula başı yaralanması: n. fibularis communis → ayak düşüklüğü.",
+    "Kanat skapula: n. thoracicus longus (serratus anterior).",
+    "LR6 SO4, diğer göz kasları III.",
+    "Arkus aorta dalları: truncus brachiocephalicus, sol a. carotis communis, sol a. subclavia."
+   ],
+   "haps": [
+    {
+     "f": "Rotator manşette en sık yırtılan kas hangisidir?",
+     "b": "Supraspinatus.",
+     "hot": true
+    },
+    {
+     "f": "Gövdesi olmayan omur hangisidir?",
+     "b": "Atlas (C1).",
+     "hot": true
+    },
+    {
+     "f": "El bileğinde en sık kırılan kemik hangisidir?",
+     "b": "Skafoid; proksimal parçada avasküler nekroz riski vardır.",
+     "hot": true
+    },
+    {
+     "f": "Dil kaslarının motor siniri hangisidir?",
+     "b": "N. hypoglossus (XII)."
+    },
+    {
+     "f": "Çiğneme kaslarını hangi sinir innerve eder?",
+     "b": "N. trigeminus'un mandibular dalı (V3)."
+    },
+    {
+     "f": "Plexus brachialis hangi köklerden oluşur?",
+     "b": "C5-T1."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Anatomik pozisyonda vücudu sağ ve sol olmak üzere iki parçaya ayıran düzlem hangisidir?",
+     "o": [
+      "Frontal düzlem",
+      "Transvers düzlem",
+      "Horizontal düzlem",
+      "Koronal düzlem",
+      "Sagittal düzlem"
+     ],
+     "a": 4,
+     "e": "Sagittal düzlem vücudu sağ ve sol parçalara ayırır; frontal (koronal) düzlem ön-arka, transvers düzlem üst-alt ayırır.",
+     "l": 1
+    },
+    {
+     "q": "Erişkin insan iskeletindeki en uzun kemik hangisidir?",
+     "o": [
+      "Tibia",
+      "Humerus",
+      "Fibula",
+      "Ulna",
+      "Femur"
+     ],
+     "a": 4,
+     "e": "Uyluk kemiği olan femur vücudun en uzun ve en güçlü kemiğidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki kemiklerden hangisi sesamoid kemik grubundadır?",
+     "o": [
+      "Patella",
+      "Skapula",
+      "Kalkaneus",
+      "Sternum",
+      "Klavikula"
+     ],
+     "a": 0,
+     "e": "Patella kuadriseps tendonu içinde gelişen, vücudun en büyük sesamoid kemiğidir.",
+     "l": 1
+    },
+    {
+     "q": "Normal bir erişkin omurgasında kaç adet lumbal omur bulunur?",
+     "o": [
+      "7",
+      "5",
+      "12",
+      "4",
+      "6"
+     ],
+     "a": 1,
+     "e": "Omurgada 7 servikal, 12 torakal ve 5 lumbal omur bulunur.",
+     "l": 1
+    },
+    {
+     "q": "Gövdesi (korpus) bulunmayan, kafatasını taşıyan ilk boyun omuru hangisidir?",
+     "o": [
+      "Aksis",
+      "Vertebra prominens",
+      "Atlas",
+      "Sakrum",
+      "C3 omuru"
+     ],
+     "a": 2,
+     "e": "Atlas (C1) gövdesi olmayan, halka şeklindeki omurdur; aksisin dens'i ile eklem yapar.",
+     "l": 1
+    },
+    {
+     "q": "Diyafram kasının motor innervasyonunu sağlayan sinir hangisidir?",
+     "o": [
+      "N. vagus",
+      "N. phrenicus",
+      "N. intercostalis",
+      "N. accessorius",
+      "N. thoracicus longus"
+     ],
+     "a": 1,
+     "e": "Diyafram C3-C5 köklerinden gelen n. phrenicus tarafından innerve edilir.",
+     "l": 1
+    },
+    {
+     "q": "Yüzdeki mimik kaslarını innerve eden kraniyal sinir hangisidir?",
+     "o": [
+      "N. facialis (VII)",
+      "N. trigeminus (V)",
+      "N. glossopharyngeus (IX)",
+      "N. hypoglossus (XII)",
+      "N. oculomotorius (III)"
+     ],
+     "a": 0,
+     "e": "Mimik kaslarının tamamı n. facialis ile innerve olur; trigeminus çiğneme kaslarını innerve eder.",
+     "l": 1
+    },
+    {
+     "q": "Gözün lateral rektus kasını innerve eden sinir hangisidir?",
+     "o": [
+      "N. trochlearis (IV)",
+      "N. oculomotorius (III)",
+      "N. abducens (VI)",
+      "N. opticus (II)",
+      "N. ophthalmicus (V1)"
+     ],
+     "a": 2,
+     "e": "Lateral rektus n. abducens, superior oblik n. trochlearis, diğer dış göz kasları n. oculomotorius ile innerve olur.",
+     "l": 1
+    },
+    {
+     "q": "Rotator manşeti oluşturan kaslar arasında en sık yırtılan kas hangisidir?",
+     "o": [
+      "Infraspinatus",
+      "Supraspinatus",
+      "Teres minor",
+      "Subscapularis",
+      "Teres major"
+     ],
+     "a": 1,
+     "e": "Rotator manşet yırtıklarında en sık etkilenen kas supraspinatustur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi rotator manşeti oluşturan kaslardan biri değildir?",
+     "o": [
+      "Teres major",
+      "Supraspinatus",
+      "Infraspinatus",
+      "Teres minor",
+      "Subscapularis"
+     ],
+     "a": 0,
+     "e": "Rotator manşet supraspinatus, infraspinatus, teres minor ve subscapularis kaslarından oluşur; teres major bu yapıya katılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Humerus cerrahi boyun kırığında en çok risk altında olan sinir hangisidir?",
+     "o": [
+      "N. radialis",
+      "N. ulnaris",
+      "N. medianus",
+      "N. musculocutaneus",
+      "N. axillaris"
+     ],
+     "a": 4,
+     "e": "Aksiller sinir humerusun cerrahi boynunu sararak ilerler; bu bölgedeki kırıklarda deltoid felci gelişebilir.",
+     "l": 2
+    },
+    {
+     "q": "Humerus şaftının orta kısmındaki kırıktan sonra hastada el bileği düşüklüğü (drop hand) gelişmiştir. Hasar gören sinir büyük olasılıkla hangisidir?",
+     "o": [
+      "N. radialis",
+      "N. ulnaris",
+      "N. medianus",
+      "N. axillaris",
+      "N. musculocutaneus"
+     ],
+     "a": 0,
+     "e": "Radial sinir humerus arkasındaki spiral olukta seyreder; hasarında el bileği ekstansörleri felç olur.",
+     "l": 2
+    },
+    {
+     "q": "Karpal tünel sendromunda sıkışan ve tenar kaslarda atrofiye yol açan sinir hangisidir?",
+     "o": [
+      "N. ulnaris",
+      "N. radialis",
+      "N. axillaris",
+      "N. cutaneus antebrachii lateralis",
+      "N. medianus"
+     ],
+     "a": 4,
+     "e": "Median sinir karpal tünelden geçer; sıkışmasında başparmak oppozisyonu bozulur ve tenar atrofi görülür.",
+     "l": 2
+    },
+    {
+     "q": "Hastada 'pençe el' görünümü saptanmıştır. Bu tablodan en olası sorumlu sinir hangisidir?",
+     "o": [
+      "N. radialis",
+      "N. ulnaris",
+      "N. axillaris",
+      "N. phrenicus",
+      "N. musculocutaneus"
+     ],
+     "a": 1,
+     "e": "Ulnar sinir el intrinsik kaslarının çoğunu innerve eder; hasarında pençe el görünümü oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Serratus anterior kasının felci sonucunda kanat skapula görülür. Bu kası innerve eden sinir hangisidir?",
+     "o": [
+      "N. dorsalis scapulae",
+      "N. thoracicus longus",
+      "N. suprascapularis",
+      "N. axillaris",
+      "N. accessorius"
+     ],
+     "a": 1,
+     "e": "Serratus anterior n. thoracicus longus ile innerve olur; hasarında skapula göğüs duvarından ayrılır.",
+     "l": 2
+    },
+    {
+     "q": "Kolun ön kompartmanındaki biseps brakii, brakialis ve korakobrakialis kaslarını innerve eden sinir hangisidir?",
+     "o": [
+      "N. medianus",
+      "N. radialis",
+      "N. musculocutaneus",
+      "N. axillaris",
+      "N. ulnaris"
+     ],
+     "a": 2,
+     "e": "Kolun ön kompartman fleksörleri n. musculocutaneus tarafından innerve edilir.",
+     "l": 2
+    },
+    {
+     "q": "Fibula başı hizasındaki bir yaralanma sonrası hastada ayak düşüklüğü (drop foot) gelişmiştir. Hasar gören sinir hangisidir?",
+     "o": [
+      "N. tibialis",
+      "N. fibularis (peroneus) communis",
+      "N. femoralis",
+      "N. obturatorius",
+      "N. ischiadicus'un tibial bölümü"
+     ],
+     "a": 1,
+     "e": "N. fibularis communis fibula başı çevresinde yüzeyel seyreder; hasarında ayak dorsifleksiyonu kaybolur.",
+     "l": 2
+    },
+    {
+     "q": "Uyluk addüktör kaslarının başlıca motor siniri hangisidir?",
+     "o": [
+      "N. femoralis",
+      "N. fibularis communis",
+      "N. gluteus superior",
+      "N. obturatorius",
+      "N. tibialis"
+     ],
+     "a": 3,
+     "e": "Uyluğun medial (addüktör) kompartmanı n. obturatorius ile innerve olur.",
+     "l": 2
+    },
+    {
+     "q": "Kuadriseps femoris kasını innerve eden ve hasarında diz ekstansiyonunu bozan sinir hangisidir?",
+     "o": [
+      "N. obturatorius",
+      "N. ischiadicus",
+      "N. tibialis",
+      "N. femoralis",
+      "N. fibularis profundus"
+     ],
+     "a": 3,
+     "e": "Uyluk ön kompartmanı ve kuadriseps n. femoralis ile innerve olur.",
+     "l": 2
+    },
+    {
+     "q": "Arkus aortadan çıkan dalların sırası (sağdan sola) aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Sağ a. subclavia – sağ a. carotis communis – sol a. carotis communis",
+      "Sol a. subclavia – sol a. carotis communis – truncus brachiocephalicus",
+      "Truncus brachiocephalicus – sol a. carotis communis – sol a. subclavia",
+      "Truncus brachiocephalicus – sol a. subclavia – sol a. carotis communis",
+      "Sağ a. carotis communis – truncus brachiocephalicus – sol a. subclavia"
+     ],
+     "a": 2,
+     "e": "Arkus aortanın üç dalı sırasıyla truncus brachiocephalicus, sol a. carotis communis ve sol a. subclavia'dır.",
+     "l": 2
+    },
+    {
+     "q": "İnterventriküler septumun ön üçte ikisini besleyen arter genellikle hangisidir?",
+     "o": [
+      "Sağ koroner arter",
+      "Sirkumfleks arter",
+      "Sol ön inen arter (LAD)",
+      "Arka inen arter",
+      "Marjinal arter"
+     ],
+     "a": 2,
+     "e": "LAD (r. interventricularis anterior) septumun ön 2/3'ünü besler.",
+     "l": 2
+    },
+    {
+     "q": "Pulmoner venler kalbin hangi boşluğuna açılır?",
+     "o": [
+      "Sağ atriyum",
+      "Sağ ventrikül",
+      "Sol ventrikül",
+      "Sol atriyum",
+      "Koroner sinüs"
+     ],
+     "a": 3,
+     "e": "Dört pulmoner ven oksijenli kanı sol atriyuma getirir.",
+     "l": 1
+    },
+    {
+     "q": "Dilin ön üçte ikisindeki tat duyusunu taşıyan sinir lifleri hangi kraniyal sinire aittir?",
+     "o": [
+      "N. glossopharyngeus",
+      "N. hypoglossus",
+      "N. vagus",
+      "N. lingualis'in kendi lifleri (V3)",
+      "N. facialis (chorda tympani)"
+     ],
+     "a": 4,
+     "e": "Dilin ön 2/3 tat duyusu chorda tympani aracılığıyla n. facialis ile taşınır; genel duyu ise n. lingualis ile gelir.",
+     "l": 3
+    },
+    {
+     "q": "Dili dışarı çıkaran bir hastada dilin sağa saptığı görülüyor. Hangi sinirin hasarı en olasıdır?",
+     "o": [
+      "Sol n. hypoglossus",
+      "Sağ n. facialis",
+      "Sol n. glossopharyngeus",
+      "Sağ n. lingualis",
+      "Sağ n. hypoglossus"
+     ],
+     "a": 4,
+     "e": "Hipoglossal sinir hasarında dil, karşı taraftaki sağlam genioglossus kasının itmesiyle hasarlı tarafa sapar.",
+     "l": 3
+    },
+    {
+     "q": "Superior oblik kası innerve eden kraniyal sinir hangisidir?",
+     "o": [
+      "N. abducens (VI)",
+      "N. oculomotorius (III)",
+      "N. trochlearis (IV)",
+      "N. facialis (VII)",
+      "N. maxillaris (V2)"
+     ],
+     "a": 2,
+     "e": "Superior oblik kas n. trochlearis ile innerve olan tek dış göz kasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Plexus brachialis'i oluşturan spinal sinir kökleri aşağıdakilerden hangisidir?",
+     "o": [
+      "C1 – C4",
+      "C3 – C7",
+      "C6 – T2",
+      "C5 – T1",
+      "T1 – T5"
+     ],
+     "a": 3,
+     "e": "Plexus brachialis C5, C6, C7, C8 ve T1 köklerinin ön dallarından oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Düşme sonrası anatomik enfiye çukurunda hassasiyeti olan bir hastada kırık şüphesi en çok hangi kemik için düşünülür? Bu kemikte proksimal parçada avasküler nekroz riski vardır.",
+     "o": [
+      "Lunatum",
+      "Pisiforme",
+      "Hamatum",
+      "Skafoid",
+      "Trapezium"
+     ],
+     "a": 3,
+     "e": "Skafoid kırığı anatomik enfiye çukurunda hassasiyet yapar; kanlanması distalden geldiği için proksimal parçada avasküler nekroz gelişebilir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki kas – sinir eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Deltoid kası – N. radialis",
+      "Diyafram – N. phrenicus",
+      "Serratus anterior – N. thoracicus longus",
+      "Çiğneme kasları – N. mandibularis (V3)",
+      "Lateral rektus – N. abducens"
+     ],
+     "a": 0,
+     "e": "Deltoid kası n. axillaris ile innerve olur; radial sinir kolun ve önkolun arka kompartmanını innerve eder.",
+     "l": 3
+    },
+    {
+     "q": "Medial epikondilin arka yüzü ('funny bone') bölgesine alınan darbe sonrası elin 4. ve 5. parmaklarında uyuşma oluşmuştur. Etkilenen sinir hangisidir?",
+     "o": [
+      "N. medianus",
+      "N. radialis",
+      "N. axillaris",
+      "N. ulnaris",
+      "N. musculocutaneus"
+     ],
+     "a": 3,
+     "e": "Ulnar sinir medial epikondilin arkasından geçer; bu bölgede hasar 4. ve 5. parmaklarda duyu kaybı yapar.",
+     "l": 3
+    },
+    {
+     "q": "Vena cava superior ve vena cava inferior kalbin hangi boşluğuna açılır?",
+     "o": [
+      "Sağ atriyum",
+      "Sol atriyum",
+      "Sağ ventrikül",
+      "Sol ventrikül",
+      "Pulmoner gövde"
+     ],
+     "a": 0,
+     "e": "Sistemik venöz dönüş, iki ana ven olan vena cava superior ve inferior ile sağ atriyuma olur.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "tip_fizyoloji",
+   "title": "Fizyoloji: Hücreden Sistemlere",
+   "minutes": 8,
+   "summary": [
+    [
+     "Membran ve taşıma",
+     "Hücre zarı fosfolipit çift katmanıdır. Basit ve kolaylaştırılmış difüzyon pasif, Na+/K+-ATPaz gibi pompalar aktif taşımadır. Na+/K+-ATPaz her döngüde 3 Na+ iyonunu hücre dışına, 2 K+ iyonunu hücre içine taşır. Glukozun bağırsakta Na+ ile birlikte emilimi sekonder aktif taşımadır (SGLT1)."
+    ],
+    [
+     "Aksiyon potansiyeli",
+     "İstirahat membran potansiyeli esas olarak K+ geçirgenliği ile belirlenir. Depolarizasyon voltaj kapılı Na+ kanallarının açılmasıyla, repolarizasyon K+ çıkışıyla olur. Miyelinli liflerde ileti Ranvier boğumları arasında sıçrayarak (saltatuar) ve daha hızlı gerçekleşir. Mutlak refrakter dönemde ikinci bir aksiyon potansiyeli oluşturulamaz."
+    ],
+    [
+     "Kas fizyolojisi",
+     "İskelet kasında kasılma, sarkoplazmik retikulumdan salınan Ca2+'un troponin C'ye bağlanmasıyla başlar; tropomiyozin kayar ve aktin-miyozin çapraz köprüleri kurulur. Düz kasta Ca2+ kalmoduline bağlanır ve miyozin hafif zincir kinazını aktive eder. Nöromüsküler kavşakta nörotransmitter asetilkolin, reseptör ise nikotinik reseptördür."
+    ],
+    [
+     "Kalp fizyolojisi",
+     "Normal kalp ritmini SA düğüm başlatır (doğal pacemaker). İleti en yavaş AV düğümde, en hızlı Purkinje liflerinde ilerler. Kalp debisi = atım hacmi × kalp hızıdır. Frank-Starling yasasına göre diyastol sonu hacim (ön yük) arttıkça atım hacmi de artar. EKG'de P dalgası atriyal depolarizasyonu, QRS ventriküler depolarizasyonu, T dalgası ventriküler repolarizasyonu gösterir."
+    ],
+    [
+     "Solunum fizyolojisi",
+     "Gaz değişimi alveollerde difüzyonla olur. Surfaktan tip II pnömositlerden salgılanır, yüzey gerilimini azaltarak alveollerin kollabe olmasını önler. Oksijen kanda büyük ölçüde hemoglobine bağlı taşınır; CO2 ise en çok bikarbonat olarak taşınır. Oksijen-hemoglobin disosiyasyon eğrisini sağa kaydıran durumlar: artmış CO2, H+ (düşük pH), sıcaklık ve 2,3-BPG (Bohr etkisi dahil)."
+    ],
+    [
+     "Böbrek fizyolojisi",
+     "Böbreğin fonksiyonel birimi nefrondur. Glomerüler filtrasyon hızını ölçmede altın standart inülin klirensidir; klinikte kreatinin klirensi kullanılır. Filtre edilen Na+ ve suyun en büyük kısmı proksimal tübülde geri emilir. ADH toplayıcı kanallarda akuaporin-2 kanallarını artırarak su geri emilimini artırır; aldosteron Na+ geri emilimini ve K+ atılımını artırır."
+    ],
+    [
+     "Endokrin fizyoloji",
+     "Hipotalamus ön hipofizi salgılatıcı/baskılayıcı hormonlarla kontrol eder; arka hipofiz ise hipotalamusta yapılan ADH ve oksitosini depolar ve salgılar. İnsülin pankreasın beta hücrelerinden, glukagon alfa hücrelerinden salgılanır. Kortizol, aldosteron ve androjenler böbrek üstü bezi korteksinde; adrenalin medullada üretilir. Steroid ve tiroid hormonları hücre içi reseptörlere, peptit hormonlar hücre zarı reseptörlerine bağlanır."
+    ],
+    [
+     "Asit-baz dengesi",
+     "Kanın normal pH'ı yaklaşık 7,35-7,45'tir. En önemli hücre dışı tampon sistemi bikarbonat-karbonik asit sistemidir. Solunum CO2'yi, böbrek ise H+ atılımı ve bikarbonat geri emilimini düzenleyerek dengeyi korur. Hipoventilasyon respiratuvar asidoza, hiperventilasyon respiratuvar alkaloza yol açar."
+    ]
+   ],
+   "mustKnow": [
+    "Na+/K+-ATPaz: 3 Na+ dışarı, 2 K+ içeri.",
+    "İskelet kası: Ca2+ troponin C'ye; düz kas: Ca2+ kalmoduline bağlanır.",
+    "Pacemaker: SA düğüm; en yavaş ileti AV düğüm, en hızlı Purkinje lifleri.",
+    "Kalp debisi = atım hacmi × kalp hızı.",
+    "Surfaktan: tip II pnömositler.",
+    "CO2 kanda en çok bikarbonat olarak taşınır.",
+    "GFR altın standardı: inülin klirensi.",
+    "ADH: akuaporin-2, su geri emilimi; aldosteron: Na+ geri emilimi, K+ atılımı."
+   ],
+   "haps": [
+    {
+     "f": "Kalbin doğal pacemaker'ı hangisidir?",
+     "b": "SA (sinoatriyal) düğüm.",
+     "hot": true
+    },
+    {
+     "f": "Surfaktanı hangi hücreler salgılar?",
+     "b": "Tip II pnömositler.",
+     "hot": true
+    },
+    {
+     "f": "GFR ölçümünde altın standart madde hangisidir?",
+     "b": "İnülin.",
+     "hot": true
+    },
+    {
+     "f": "EKG'de T dalgası neyi gösterir?",
+     "b": "Ventriküler repolarizasyonu."
+    },
+    {
+     "f": "Arka hipofizden salınan iki hormon hangileridir?",
+     "b": "ADH (vazopressin) ve oksitosin."
+    },
+    {
+     "f": "Filtre edilen Na+ en çok nefronun hangi bölümünde geri emilir?",
+     "b": "Proksimal tübül."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Na+/K+-ATPaz pompası her döngüde iyonları nasıl taşır?",
+     "o": [
+      "2 Na+ hücre dışına, 3 K+ hücre içine",
+      "3 Na+ hücre içine, 2 K+ hücre dışına",
+      "1 Na+ hücre dışına, 1 K+ hücre içine",
+      "2 Na+ hücre içine, 2 K+ hücre dışına",
+      "3 Na+ hücre dışına, 2 K+ hücre içine"
+     ],
+     "a": 4,
+     "e": "Na+/K+-ATPaz bir ATP harcayarak 3 Na+ iyonunu dışarı, 2 K+ iyonunu içeri pompalar.",
+     "l": 1
+    },
+    {
+     "q": "Kalbin normal ritmini başlatan doğal pacemaker yapı hangisidir?",
+     "o": [
+      "Atriyoventriküler (AV) düğüm",
+      "His demeti",
+      "Purkinje lifleri",
+      "Sinoatriyal (SA) düğüm",
+      "Sol dal"
+     ],
+     "a": 3,
+     "e": "SA düğüm en yüksek spontan deşarj hızına sahiptir ve ritmi başlatır.",
+     "l": 1
+    },
+    {
+     "q": "EKG'de QRS kompleksi neyi temsil eder?",
+     "o": [
+      "Ventriküler depolarizasyonu",
+      "Atriyal depolarizasyonu",
+      "Ventriküler repolarizasyonu",
+      "AV düğümde iletim gecikmesini",
+      "Atriyal repolarizasyonu"
+     ],
+     "a": 0,
+     "e": "QRS ventriküllerin depolarizasyonunu gösterir; P atriyal depolarizasyon, T ventriküler repolarizasyondur.",
+     "l": 1
+    },
+    {
+     "q": "Alveollerde yüzey gerilimini azaltan surfaktanı salgılayan hücreler hangileridir?",
+     "o": [
+      "Tip I pnömositler",
+      "Tip II pnömositler",
+      "Alveoler makrofajlar",
+      "Goblet hücreleri",
+      "Silyalı kolumnar hücreler"
+     ],
+     "a": 1,
+     "e": "Surfaktan tip II pnömositler tarafından üretilir ve alveollerin kollabe olmasını önler.",
+     "l": 1
+    },
+    {
+     "q": "Kalp debisi aşağıdakilerden hangisi ile hesaplanır?",
+     "o": [
+      "Atım hacmi + kalp hızı",
+      "Atım hacmi × kalp hızı",
+      "Ortalama arter basıncı × kalp hızı",
+      "Diyastol sonu hacim − atım hacmi",
+      "Sistolik basınç × atım hacmi"
+     ],
+     "a": 1,
+     "e": "Kalp debisi, bir atımda pompalanan kan hacmi ile dakikadaki atım sayısının çarpımıdır.",
+     "l": 1
+    },
+    {
+     "q": "Arka hipofizden salgılanan hormonlar hangi seçenekte birlikte verilmiştir?",
+     "o": [
+      "ADH ve oksitosin",
+      "TSH ve ACTH",
+      "Prolaktin ve büyüme hormonu",
+      "FSH ve LH",
+      "ADH ve prolaktin"
+     ],
+     "a": 0,
+     "e": "ADH ve oksitosin hipotalamusta yapılır, arka hipofizde depolanır ve buradan salgılanır.",
+     "l": 1
+    },
+    {
+     "q": "Pankreasta insülin salgılayan hücreler hangileridir?",
+     "o": [
+      "Alfa hücreleri",
+      "Delta hücreleri",
+      "Beta hücreleri",
+      "Asiner hücreler",
+      "PP hücreleri"
+     ],
+     "a": 2,
+     "e": "İnsülin Langerhans adacıklarının beta hücrelerinden, glukagon alfa hücrelerinden salgılanır.",
+     "l": 1
+    },
+    {
+     "q": "Karbondioksit kanda en çok hangi biçimde taşınır?",
+     "o": [
+      "Plazmada çözünmüş olarak",
+      "Karbaminohemoglobin olarak",
+      "Bikarbonat iyonu olarak",
+      "Karboksihemoglobin olarak",
+      "Karbonik asit olarak"
+     ],
+     "a": 2,
+     "e": "CO2'nin büyük kısmı eritrositlerde karbonik anhidraz ile bikarbonata dönüştürülerek taşınır.",
+     "l": 2
+    },
+    {
+     "q": "İskelet kasında kasılmayı başlatmak için Ca2+ iyonu hangi proteine bağlanır?",
+     "o": [
+      "Kalmodulin",
+      "Troponin C",
+      "Tropomiyozin",
+      "Miyozin hafif zinciri",
+      "Aktin"
+     ],
+     "a": 1,
+     "e": "İskelet kasında Ca2+ troponin C'ye bağlanır, tropomiyozin kayar ve aktin üzerindeki bağlanma bölgeleri açılır.",
+     "l": 2
+    },
+    {
+     "q": "Düz kas hücresinde kasılma sürecinde Ca2+ iyonunun bağlandığı protein hangisidir?",
+     "o": [
+      "Troponin C",
+      "Titin",
+      "Distrofin",
+      "Troponin I",
+      "Kalmodulin"
+     ],
+     "a": 4,
+     "e": "Düz kasta troponin yoktur; Ca2+ kalmoduline bağlanır ve miyozin hafif zincir kinazını aktive eder.",
+     "l": 2
+    },
+    {
+     "q": "Kalp ileti sisteminde iletimin en yavaş olduğu bölge hangisidir?",
+     "o": [
+      "Purkinje lifleri",
+      "His demeti",
+      "Atriyal kas",
+      "Ventrikül kası",
+      "AV düğüm"
+     ],
+     "a": 4,
+     "e": "AV düğümdeki iletim gecikmesi ventriküllerin atriyumlardan sonra dolup kasılmasını sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Frank-Starling yasasına göre aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kalp hızı arttıkça atım hacmi her zaman artar.",
+      "Ard yük arttıkça atım hacmi artar.",
+      "Diyastol sonu hacim arttıkça atım hacmi artar.",
+      "Diyastol sonu hacim azaldıkça kasılma gücü artar.",
+      "Sempatik uyarı kasılma gücünü azaltır."
+     ],
+     "a": 2,
+     "e": "Ventrikül kas lifleri daha çok gerildikçe (ön yük arttıkça) daha güçlü kasılır ve atım hacmi artar.",
+     "l": 2
+    },
+    {
+     "q": "Miyelinli sinir liflerinde iletimin daha hızlı olmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Miyelinin Na+ kanallarını artırması",
+      "Aksonun çapının küçülmesi",
+      "Aksiyon potansiyelinin Ranvier boğumları arasında sıçrayarak ilerlemesi",
+      "Refrakter dönemin ortadan kalkması",
+      "Sinapslardaki nörotransmitter miktarının artması"
+     ],
+     "a": 2,
+     "e": "Miyelinli liflerde aksiyon potansiyeli boğumdan boğuma atlar (saltatuar ileti), bu da iletiyi hızlandırır.",
+     "l": 2
+    },
+    {
+     "q": "İstirahat membran potansiyelinin oluşumunda en belirleyici iyon hangisidir?",
+     "o": [
+      "Na+",
+      "K+",
+      "Ca2+",
+      "Cl-",
+      "Mg2+"
+     ],
+     "a": 1,
+     "e": "İstirahatte zar en çok K+ iyonuna geçirgendir; bu nedenle istirahat potansiyeli K+ denge potansiyeline yakındır.",
+     "l": 2
+    },
+    {
+     "q": "Nöronda aksiyon potansiyelinin depolarizasyon fazından sorumlu temel olay nedir?",
+     "o": [
+      "K+ kanallarının açılarak K+ çıkışının olması",
+      "Cl- girişinin artması",
+      "Na+/K+-ATPaz'ın durması",
+      "Ca2+ pompasının aktive olması",
+      "Voltaj kapılı Na+ kanallarının açılarak Na+ girişinin olması"
+     ],
+     "a": 4,
+     "e": "Eşik aşıldığında voltaj kapılı Na+ kanalları açılır ve hızlı Na+ girişi depolarizasyon yapar.",
+     "l": 2
+    },
+    {
+     "q": "Toplayıcı kanallarda akuaporin-2 kanallarının sayısını artırarak su geri emilimini artıran hormon hangisidir?",
+     "o": [
+      "Aldosteron",
+      "Atriyal natriüretik peptit",
+      "ADH (vazopressin)",
+      "Paratiroid hormon",
+      "Kortizol"
+     ],
+     "a": 2,
+     "e": "ADH V2 reseptörleri aracılığıyla akuaporin-2'nin zara yerleşmesini sağlar ve su geri emilimini artırır.",
+     "l": 2
+    },
+    {
+     "q": "Böbrekte filtre edilen sodyum ve suyun en büyük bölümü nefronun hangi kısmında geri emilir?",
+     "o": [
+      "Henle kulpunun inen ince kolu",
+      "Distal kıvrımlı tübül",
+      "Toplayıcı kanal",
+      "Proksimal tübül",
+      "Bowman kapsülü"
+     ],
+     "a": 3,
+     "e": "Filtre edilen Na+ ve suyun yaklaşık üçte ikisi proksimal tübülde geri emilir.",
+     "l": 2
+    },
+    {
+     "q": "Glomerüler filtrasyon hızının ölçümünde altın standart kabul edilen madde hangisidir?",
+     "o": [
+      "Kreatinin",
+      "İnülin",
+      "Üre",
+      "Para-aminohippürik asit (PAH)",
+      "Glukoz"
+     ],
+     "a": 1,
+     "e": "İnülin serbestçe filtre edilir, tübüllerde geri emilmez ve salgılanmaz; bu yüzden klirensi GFR'ye eşittir.",
+     "l": 2
+    },
+    {
+     "q": "Aldosteronun böbrek üzerindeki temel etkisi hangisidir?",
+     "o": [
+      "Na+ atılımını ve K+ geri emilimini artırmak",
+      "Na+ geri emilimini ve K+ atılımını artırmak",
+      "Yalnızca su geri emilimini artırmak",
+      "Glukoz geri emilimini azaltmak",
+      "Kalsiyum atılımını artırmak"
+     ],
+     "a": 1,
+     "e": "Aldosteron distal nefronda Na+ geri emilimini ve K+ ile H+ atılımını artırır.",
+     "l": 2
+    },
+    {
+     "q": "İnce bağırsakta glukozun Na+ ile birlikte hücre içine alınması hangi taşıma türüdür?",
+     "o": [
+      "Basit difüzyon",
+      "Primer aktif taşıma",
+      "Pinositoz",
+      "Osmoz",
+      "Sekonder aktif taşıma"
+     ],
+     "a": 4,
+     "e": "SGLT1, Na+ gradiyentinin enerjisini kullanarak glukozu taşır; bu sekonder aktif taşımadır.",
+     "l": 2
+    },
+    {
+     "q": "Steroid hormonlar hedef hücrede genellikle nerede bulunan reseptörlere bağlanır?",
+     "o": [
+      "Hücre zarındaki G proteinine bağlı reseptörler",
+      "Hücre zarındaki tirozin kinaz reseptörleri",
+      "İyon kanalı reseptörleri",
+      "Hücre içi (sitoplazmik/nükleer) reseptörler",
+      "Hücre dışı matriks reseptörleri"
+     ],
+     "a": 3,
+     "e": "Steroidler lipofilik olduğu için zardan geçer ve hücre içi reseptörlerine bağlanarak gen ekspresyonunu değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "Nöromüsküler kavşakta motor sinir ucundan salınan nörotransmitter ve kastaki reseptörü hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Asetilkolin – nikotinik reseptör",
+      "Asetilkolin – muskarinik reseptör",
+      "Noradrenalin – alfa-1 reseptör",
+      "Glutamat – NMDA reseptörü",
+      "GABA – GABA-A reseptörü"
+     ],
+     "a": 0,
+     "e": "Motor sinir uçlarından asetilkolin salınır ve kas zarındaki nikotinik reseptörlere bağlanır.",
+     "l": 2
+    },
+    {
+     "q": "Kanın normal pH aralığı yaklaşık olarak hangisidir?",
+     "o": [
+      "6,80 – 7,00",
+      "7,00 – 7,20",
+      "7,50 – 7,70",
+      "7,35 – 7,45",
+      "7,20 – 7,30"
+     ],
+     "a": 3,
+     "e": "Arteriyel kanın normal pH'ı yaklaşık 7,35-7,45 arasındadır.",
+     "l": 1
+    },
+    {
+     "q": "Hiperventilasyon yapan bir kişide hangi asit-baz bozukluğu gelişmesi beklenir?",
+     "o": [
+      "Respiratuvar asidoz",
+      "Metabolik asidoz",
+      "Respiratuvar alkaloz",
+      "Metabolik alkaloz",
+      "Karışık metabolik asidoz"
+     ],
+     "a": 2,
+     "e": "Hiperventilasyonda CO2 aşırı atılır, PaCO2 düşer ve pH yükselir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi oksijen-hemoglobin disosiyasyon eğrisini sağa kaydırmaz?",
+     "o": [
+      "Vücut sıcaklığının düşmesi",
+      "PaCO2'nin artması",
+      "pH'ın düşmesi",
+      "2,3-BPG'nin artması",
+      "Vücut sıcaklığının artması"
+     ],
+     "a": 0,
+     "e": "Sıcaklık artışı, asidoz, CO2 ve 2,3-BPG artışı eğriyi sağa kaydırır; sıcaklığın düşmesi ise sola kaydırır.",
+     "l": 3
+    },
+    {
+     "q": "Mutlak refrakter dönemle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Eşik üstü güçlü bir uyarı ile yeni aksiyon potansiyeli oluşturulabilir.",
+      "Membran potansiyeli istirahat değerinde sabittir.",
+      "Na+ kanalları tamamen kapalı ve aktive edilebilir durumdadır.",
+      "Yalnızca miyelinsiz liflerde görülür.",
+      "Uyarının şiddeti ne olursa olsun yeni bir aksiyon potansiyeli oluşturulamaz."
+     ],
+     "a": 4,
+     "e": "Mutlak refrakter dönemde Na+ kanalları inaktive olduğundan hiçbir uyarı yeni aksiyon potansiyeli başlatamaz.",
+     "l": 3
+    },
+    {
+     "q": "Kortizol, aldosteron ve adrenal androjenler böbrek üstü bezinin hangi bölümünde üretilir?",
+     "o": [
+      "Korteks",
+      "Medulla",
+      "Kapsül",
+      "Hilus",
+      "Kromaffin hücreler"
+     ],
+     "a": 0,
+     "e": "Steroid hormonlar adrenal kortekste, katekolaminler (adrenalin) medullada üretilir.",
+     "l": 1
+    },
+    {
+     "q": "Kalp ileti sisteminde iletimin en hızlı olduğu yapı hangisidir?",
+     "o": [
+      "Purkinje lifleri",
+      "AV düğüm",
+      "SA düğüm",
+      "Atriyal kas lifleri",
+      "Ventrikül kas lifleri"
+     ],
+     "a": 0,
+     "e": "Purkinje lifleri ventriküllerin eş zamanlı kasılması için uyarıyı en hızlı ileten yapılardır.",
+     "l": 3
+    },
+    {
+     "q": "Kanda en önemli hücre dışı tampon sistemi hangisidir?",
+     "o": [
+      "Fosfat tampon sistemi",
+      "Hemoglobin tamponu",
+      "Amonyak tamponu",
+      "Bikarbonat – karbonik asit sistemi",
+      "Protein tamponu"
+     ],
+     "a": 3,
+     "e": "Hücre dışı sıvıda asit-baz dengesinin korunmasında en önemli sistem bikarbonat-karbonik asit sistemidir.",
+     "l": 3
+    },
+    {
+     "q": "Hipotalamusta sentezlenip arka hipofizde depolanan ve süt ejeksiyonu ile uterus kasılmasında rol oynayan hormon hangisidir?",
+     "o": [
+      "Prolaktin",
+      "ADH",
+      "Büyüme hormonu",
+      "Oksitosin",
+      "Progesteron"
+     ],
+     "a": 3,
+     "e": "Oksitosin süt ejeksiyon refleksi ve doğumda uterus kasılmalarında etkilidir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "tip_biyokimya",
+   "title": "Biyokimya: Enzimler, Metabolizma ve Vitaminler",
+   "minutes": 8,
+   "summary": [
+    [
+     "Enzimler",
+     "Enzimler aktivasyon enerjisini düşürerek tepkimeyi hızlandırır, dengeyi değiştirmez. Km, maksimum hızın yarısına ulaşıldığı substrat konsantrasyonudur; Km düştükçe enzimin substrata ilgisi artar. Yarışmalı inhibisyonda Km artar, Vmax değişmez; yarışmasız inhibisyonda Vmax azalır, Km değişmez."
+    ],
+    [
+     "Glikoliz ve glukoneogenez",
+     "Glikoliz sitoplazmada gerçekleşir ve glukozu piruvata çevirir. Hız kısıtlayıcı enzim fosfofruktokinaz-1'dir. Anaerobik koşulda piruvat laktata dönüşür; eritrositler mitokondrisi olmadığı için enerjiyi yalnızca glikolizden sağlar. Glukoneogenez başlıca karaciğerde (ve böbrekte) olur; kas glikojeni glukoz-6-fosfataz eksikliği nedeniyle kana glukoz veremez."
+    ],
+    [
+     "Krebs döngüsü ve oksidatif fosforilasyon",
+     "Piruvat dehidrogenaz kompleksi piruvatı asetil-KoA'ya çevirir ve tiamin (B1) gerektirir. Krebs (TCA) döngüsü mitokondri matriksinde, elektron transport zinciri iç zarda yer alır. Siyanür ve karbon monoksit sitokrom oksidazı (kompleks IV) inhibe eder. Son elektron alıcısı oksijendir."
+    ],
+    [
+     "Lipit metabolizması",
+     "Yağ asidi sentezi sitoplazmada olur; hız kısıtlayıcı enzim asetil-KoA karboksilazdır. Yağ asidi beta oksidasyonu mitokondride gerçekleşir; uzun zincirli yağ asitleri mitokondriye karnitin taşıyıcısıyla girer. Kolesterol sentezinde hız kısıtlayıcı enzim HMG-KoA redüktazdır ve statinlerin hedefidir. Keton cisimleri karaciğerde yapılır ama karaciğer bunları kullanamaz."
+    ],
+    [
+     "Protein ve aminoasit metabolizması",
+     "Amonyak karaciğerde üre döngüsüyle üreye çevrilir; döngü kısmen mitokondride, kısmen sitoplazmada gerçekleşir. Fenilketonüride fenilalanin hidroksilaz eksiktir. Esansiyel aminoasitler vücutta sentezlenemez ve besinle alınmalıdır. Transaminasyon tepkimeleri B6 vitamini (piridoksal fosfat) gerektirir."
+    ],
+    [
+     "Suda çözünen vitaminler",
+     "B1 (tiamin) eksikliği beriberi ve Wernicke-Korsakoff sendromuna; B3 (niasin) eksikliği pellagraya (dermatit, diyare, demans) yol açar. B12 ve folat eksikliği megaloblastik anemi yapar; nörolojik bulgular B12 eksikliğine özgüdür. C vitamini kollajen sentezinde prolin ve lizinin hidroksilasyonu için gereklidir, eksikliği skorbüt yapar."
+    ],
+    [
+     "Yağda çözünen vitaminler",
+     "A, D, E ve K vitaminleri yağda çözünür. A vitamini eksikliği gece körlüğü, D vitamini eksikliği çocukta raşitizm, erişkinde osteomalazi yapar. K vitamini faktör II, VII, IX ve X ile protein C ve S'nin gama-karboksilasyonu için gereklidir. E vitamini antioksidandır."
+    ],
+    [
+     "Hemoglobin ve hem",
+     "Hem sentezinin ilk ve hız kısıtlayıcı basamağı ALA sentaz ile mitokondride gerçekleşir. Kurşun zehirlenmesi ALA dehidrataz ve ferroşelatazı inhibe eder. Hem yıkımında biliverdin, ardından bilirubin oluşur; bilirubin karaciğerde glukuronik asitle konjuge edilir."
+    ]
+   ],
+   "mustKnow": [
+    "Yarışmalı inhibisyon: Km ↑, Vmax değişmez; yarışmasız: Vmax ↓, Km değişmez.",
+    "Glikoliz hız kısıtlayıcı: PFK-1; kolesterol: HMG-KoA redüktaz; yağ asidi sentezi: asetil-KoA karboksilaz.",
+    "Piruvat dehidrogenaz tiamin (B1) ister.",
+    "Siyanür ve CO: kompleks IV (sitokrom oksidaz) inhibisyonu.",
+    "Karaciğer keton cisimlerini kullanamaz.",
+    "B1: beriberi/Wernicke; B3: pellagra; C: skorbüt; A: gece körlüğü; D: raşitizm/osteomalazi.",
+    "K vitamini bağımlı faktörler: II, VII, IX, X, protein C ve S.",
+    "Fenilketonüri: fenilalanin hidroksilaz eksikliği."
+   ],
+   "haps": [
+    {
+     "f": "Kolesterol sentezinin hız kısıtlayıcı enzimi nedir?",
+     "b": "HMG-KoA redüktaz (statinlerin hedefi).",
+     "hot": true
+    },
+    {
+     "f": "Pellagra hangi vitaminin eksikliğidir?",
+     "b": "Niasin (B3); dermatit, diyare, demans.",
+     "hot": true
+    },
+    {
+     "f": "K vitaminine bağımlı pıhtılaşma faktörleri hangileridir?",
+     "b": "II, VII, IX, X (ve protein C, S).",
+     "hot": true
+    },
+    {
+     "f": "Eritrositler enerjiyi hangi yoldan sağlar?",
+     "b": "Yalnızca glikolizden (mitokondrileri yoktur)."
+    },
+    {
+     "f": "Uzun zincirli yağ asitlerini mitokondriye taşıyan molekül hangisidir?",
+     "b": "Karnitin."
+    },
+    {
+     "f": "Hem sentezinin hız kısıtlayıcı enzimi nedir?",
+     "b": "ALA sentaz."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Enzimlerin kimyasal tepkimeler üzerindeki temel etkisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Tepkimenin denge sabitini değiştirmek",
+      "Tepkimenin serbest enerji değişimini artırmak",
+      "Tepkimede kalıcı olarak tüketilmek",
+      "Aktivasyon enerjisini düşürerek tepkimeyi hızlandırmak",
+      "Ürün miktarını dengenin ötesine taşımak"
+     ],
+     "a": 3,
+     "e": "Enzimler aktivasyon enerjisini düşürür; denge noktasını ve ΔG'yi değiştirmezler.",
+     "l": 1
+    },
+    {
+     "q": "Glikoliz hücrenin hangi bölümünde gerçekleşir?",
+     "o": [
+      "Mitokondri matriksi",
+      "Mitokondri iç zarı",
+      "Çekirdek",
+      "Lizozom",
+      "Sitoplazma"
+     ],
+     "a": 4,
+     "e": "Glikoliz basamaklarının tamamı sitoplazmada (sitozol) gerçekleşir.",
+     "l": 1
+    },
+    {
+     "q": "Krebs (TCA) döngüsü hücrenin hangi bölümünde gerçekleşir?",
+     "o": [
+      "Sitoplazma",
+      "Mitokondri dış zarı",
+      "Endoplazmik retikulum",
+      "Golgi aygıtı",
+      "Mitokondri matriksi"
+     ],
+     "a": 4,
+     "e": "TCA döngüsü enzimleri mitokondri matriksinde bulunur (süksinat dehidrogenaz iç zara bağlıdır).",
+     "l": 1
+    },
+    {
+     "q": "Skorbüt hangi vitaminin eksikliğinde görülür?",
+     "o": [
+      "D vitamini",
+      "C vitamini",
+      "B1 vitamini",
+      "K vitamini",
+      "A vitamini"
+     ],
+     "a": 1,
+     "e": "C vitamini kollajen sentezi için gereklidir; eksikliğinde dişeti kanaması ve yara iyileşmesinde bozulma ile seyreden skorbüt görülür.",
+     "l": 1
+    },
+    {
+     "q": "Gece körlüğü en çok hangi vitaminin eksikliğiyle ilişkilidir?",
+     "o": [
+      "A vitamini",
+      "E vitamini",
+      "B12 vitamini",
+      "C vitamini",
+      "D vitamini"
+     ],
+     "a": 0,
+     "e": "A vitamini retinadaki rodopsinin yapısına katılır; eksikliği gece körlüğü yapar.",
+     "l": 1
+    },
+    {
+     "q": "Elektron transport zincirinde son elektron alıcısı hangisidir?",
+     "o": [
+      "Oksijen",
+      "NAD+",
+      "FAD",
+      "Koenzim Q",
+      "Sitokrom c"
+     ],
+     "a": 0,
+     "e": "Elektronlar kompleks IV'te oksijene aktarılır ve su oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki vitaminlerden hangisi yağda çözünen vitaminlerden biri değildir?",
+     "o": [
+      "A vitamini",
+      "D vitamini",
+      "E vitamini",
+      "B12 vitamini",
+      "K vitamini"
+     ],
+     "a": 3,
+     "e": "Yağda çözünen vitaminler A, D, E ve K'dir; B12 suda çözünür.",
+     "l": 1
+    },
+    {
+     "q": "Çocuklarda raşitizm, erişkinlerde osteomalaziye yol açan vitamin eksikliği hangisidir?",
+     "o": [
+      "C vitamini",
+      "D vitamini",
+      "K vitamini",
+      "A vitamini",
+      "B6 vitamini"
+     ],
+     "a": 1,
+     "e": "D vitamini kalsiyum ve fosfat emilimi için gereklidir; eksikliğinde kemik mineralizasyonu bozulur.",
+     "l": 1
+    },
+    {
+     "q": "Glikolizin hız kısıtlayıcı enzimi hangisidir?",
+     "o": [
+      "Heksokinaz",
+      "Piruvat kinaz",
+      "Fosfofruktokinaz-1",
+      "Gliseraldehit-3-fosfat dehidrogenaz",
+      "Enolaz"
+     ],
+     "a": 2,
+     "e": "Glikolizin ana düzenleyici ve hız kısıtlayıcı enzimi fosfofruktokinaz-1'dir.",
+     "l": 2
+    },
+    {
+     "q": "Kolesterol sentezinin hız kısıtlayıcı enzimi ve bu enzimi inhibe eden ilaç grubu hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Asetil-KoA karboksilaz – fibratlar",
+      "Lipoprotein lipaz – statinler",
+      "HMG-KoA sentaz – safra asidi bağlayıcılar",
+      "Karnitin açiltransferaz – niasin",
+      "HMG-KoA redüktaz – statinler"
+     ],
+     "a": 4,
+     "e": "Statinler kolesterol sentezinin hız kısıtlayıcı enzimi HMG-KoA redüktazı inhibe eder.",
+     "l": 2
+    },
+    {
+     "q": "Yağ asidi sentezinin hız kısıtlayıcı enzimi hangisidir?",
+     "o": [
+      "Asetil-KoA karboksilaz",
+      "HMG-KoA redüktaz",
+      "Karnitin palmitoil transferaz-1",
+      "Hormona duyarlı lipaz",
+      "Tiyolaz"
+     ],
+     "a": 0,
+     "e": "Asetil-KoA karboksilaz asetil-KoA'yı malonil-KoA'ya çevirir ve yağ asidi sentezini sınırlar.",
+     "l": 2
+    },
+    {
+     "q": "Uzun zincirli yağ asitlerinin beta oksidasyon için mitokondriye taşınmasını sağlayan molekül hangisidir?",
+     "o": [
+      "Karnitin",
+      "Albümin",
+      "Koenzim A tek başına",
+      "Biyotin",
+      "Kolin"
+     ],
+     "a": 0,
+     "e": "Uzun zincirli açil grupları karnitin mekiği ile mitokondri iç zarından geçirilir.",
+     "l": 2
+    },
+    {
+     "q": "Piruvat dehidrogenaz kompleksinin çalışması için gerekli olan ve eksikliğinde beriberi görülen vitamin hangisidir?",
+     "o": [
+      "Tiamin (B1)",
+      "Riboflavin (B2)",
+      "Piridoksin (B6)",
+      "Kobalamin (B12)",
+      "Folik asit"
+     ],
+     "a": 0,
+     "e": "Tiamin pirofosfat, piruvat dehidrogenaz ve alfa-ketoglutarat dehidrogenaz için koenzimdir.",
+     "l": 2
+    },
+    {
+     "q": "Dermatit, diyare ve demans triadı ile karakterize pellagra hangi vitaminin eksikliğinde görülür?",
+     "o": [
+      "Tiamin (B1)",
+      "Biyotin (B7)",
+      "Niasin (B3)",
+      "Pantotenik asit (B5)",
+      "Riboflavin (B2)"
+     ],
+     "a": 2,
+     "e": "Niasin eksikliği pellagraya yol açar; klasik bulgular dermatit, diyare ve demanstır.",
+     "l": 2
+    },
+    {
+     "q": "Transaminasyon tepkimelerinde koenzim olarak görev yapan vitamin türevi hangisidir?",
+     "o": [
+      "Tiamin pirofosfat (B1)",
+      "Biyotin",
+      "Tetrahidrofolat",
+      "Metilkobalamin",
+      "Piridoksal fosfat (B6)"
+     ],
+     "a": 4,
+     "e": "Aminotransferazlar koenzim olarak B6 vitamininin aktif şekli piridoksal fosfatı kullanır.",
+     "l": 2
+    },
+    {
+     "q": "Fenilketonüri hangi enzimin eksikliğinden kaynaklanır?",
+     "o": [
+      "Tirozinaz",
+      "Homogentisat oksidaz",
+      "Fenilalanin hidroksilaz",
+      "Dallı zincirli alfa-ketoasit dehidrogenaz",
+      "Sistatiyonin sentaz"
+     ],
+     "a": 2,
+     "e": "Fenilalanin hidroksilaz eksikliğinde fenilalanin tirozine dönüştürülemez ve birikir.",
+     "l": 2
+    },
+    {
+     "q": "Keton cisimleri hakkında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yalnızca kas dokusunda sentezlenir.",
+      "Beyin hiçbir koşulda keton cisimlerini kullanamaz.",
+      "Eritrositler keton cisimlerini başlıca yakıt olarak kullanır.",
+      "Karaciğerde sentezlenir ancak karaciğer tarafından enerji kaynağı olarak kullanılamaz.",
+      "Tokluk durumunda sentezleri en yüksek düzeydedir."
+     ],
+     "a": 3,
+     "e": "Karaciğerde keton cisimlerini kullanmak için gerekli enzim (tioforaz) bulunmaz; açlıkta beyin ve kas onları kullanır.",
+     "l": 2
+    },
+    {
+     "q": "Kas glikojeninin kana glukoz olarak verilememesinin nedeni hangi enzimin kas dokusunda bulunmamasıdır?",
+     "o": [
+      "Glikojen fosforilaz",
+      "Fosfoglukomutaz",
+      "Dallanmayı açan enzim",
+      "Glukoz-6-fosfataz",
+      "Heksokinaz"
+     ],
+     "a": 3,
+     "e": "Kasta glukoz-6-fosfataz olmadığı için glukoz-6-fosfat serbest glukoza çevrilip kana verilemez.",
+     "l": 2
+    },
+    {
+     "q": "Eritrositlerin enerji ihtiyaçlarını yalnızca glikolizle karşılamasının nedeni hangisidir?",
+     "o": [
+      "Glukoz taşıyıcılarının olmaması",
+      "Hemoglobinin ATP üretmesi",
+      "Ribozomlarının bulunmaması",
+      "Mitokondrilerinin bulunmaması",
+      "Hücre zarlarının oksijene geçirgen olmaması"
+     ],
+     "a": 3,
+     "e": "Olgun eritrositte mitokondri yoktur; bu nedenle oksidatif fosforilasyon yapamaz ve anaerobik glikolize bağımlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Siyanür zehirlenmesinde elektron transport zincirinin hangi bileşeni inhibe olur?",
+     "o": [
+      "NADH dehidrogenaz (kompleks I)",
+      "Süksinat dehidrogenaz (kompleks II)",
+      "ATP sentaz",
+      "Koenzim Q",
+      "Sitokrom oksidaz (kompleks IV)"
+     ],
+     "a": 4,
+     "e": "Siyanür ve karbon monoksit kompleks IV'ü (sitokrom c oksidaz) inhibe ederek hücresel solunumu durdurur.",
+     "l": 2
+    },
+    {
+     "q": "K vitamini aşağıdaki pıhtılaşma faktörlerinden hangisinin sentezinde (gama-karboksilasyonunda) rol oynamaz?",
+     "o": [
+      "Faktör II",
+      "Faktör VII",
+      "Faktör VIII",
+      "Faktör IX",
+      "Faktör X"
+     ],
+     "a": 2,
+     "e": "K vitaminine bağımlı faktörler II, VII, IX ve X ile protein C ve S'dir; faktör VIII bu gruba girmez.",
+     "l": 2
+    },
+    {
+     "q": "Kurşun zehirlenmesinde hem sentezinde inhibe olan enzimler aşağıdakilerden hangisinde birlikte verilmiştir?",
+     "o": [
+      "ALA sentaz ve hem oksijenaz",
+      "ALA dehidrataz ve ferroşelataz",
+      "Biliverdin redüktaz ve UDP-glukuronil transferaz",
+      "Porfobilinojen deaminaz ve ALA sentaz",
+      "Hem oksijenaz ve ferroşelataz"
+     ],
+     "a": 1,
+     "e": "Kurşun ALA dehidratazı ve demiri protoporfirine ekleyen ferroşelatazı inhibe eder.",
+     "l": 3
+    },
+    {
+     "q": "Hem sentezinin ilk ve hız kısıtlayıcı basamağını katalizleyen enzim hangisidir?",
+     "o": [
+      "ALA dehidrataz",
+      "Ferroşelataz",
+      "ALA sentaz",
+      "Hem oksijenaz",
+      "Üroporfirinojen dekarboksilaz"
+     ],
+     "a": 2,
+     "e": "Hem sentezi mitokondride ALA sentaz ile başlar; bu basamak hız kısıtlayıcıdır.",
+     "l": 2
+    },
+    {
+     "q": "Yarışmalı (kompetitif) inhibisyonda kinetik parametreler nasıl değişir?",
+     "o": [
+      "Km değişmez, Vmax azalır.",
+      "Km ve Vmax birlikte azalır.",
+      "Km artar, Vmax değişmez.",
+      "Km azalır, Vmax artar.",
+      "Km ve Vmax birlikte artar."
+     ],
+     "a": 2,
+     "e": "Yarışmalı inhibitör aktif bölge için substratla yarışır; yüksek substrat inhibisyonu yener, bu yüzden Vmax değişmez ama Km artar.",
+     "l": 3
+    },
+    {
+     "q": "Yarışmasız (nonkompetitif) inhibisyonda aşağıdakilerden hangisi beklenir?",
+     "o": [
+      "Km artar, Vmax değişmez.",
+      "Vmax azalır, Km değişmez.",
+      "Km azalır, Vmax değişmez.",
+      "Km ve Vmax değişmez.",
+      "Vmax artar, Km azalır."
+     ],
+     "a": 1,
+     "e": "Yarışmasız inhibitör aktif bölge dışına bağlanır; enzimin etkin miktarı azalır, Vmax düşer ve Km değişmez.",
+     "l": 3
+    },
+    {
+     "q": "Bir enzimin Km değeri düşük ise bu durum neyi gösterir?",
+     "o": [
+      "Enzimin maksimum hızının düşük olduğunu",
+      "Enzimin substratına ilgisinin düşük olduğunu",
+      "Enzimin inhibe olduğunu",
+      "Enzimin substratına ilgisinin (afinitesinin) yüksek olduğunu",
+      "Tepkimenin geri dönüşümsüz olduğunu"
+     ],
+     "a": 3,
+     "e": "Km, Vmax'ın yarısına ulaşmak için gereken substrat konsantrasyonudur; düşük Km yüksek afinite anlamına gelir.",
+     "l": 3
+    },
+    {
+     "q": "Wernicke-Korsakoff sendromu özellikle alkol kullanım bozukluğu olan kişilerde hangi vitaminin eksikliği ile ilişkilidir?",
+     "o": [
+      "Folik asit",
+      "Tiamin (B1)",
+      "Niasin (B3)",
+      "Kobalamin (B12)",
+      "Askorbik asit (C)"
+     ],
+     "a": 1,
+     "e": "Tiamin eksikliği Wernicke ensefalopatisi ve Korsakoff sendromuna yol açar; alkol kullananlarda sıktır.",
+     "l": 3
+    },
+    {
+     "q": "Megaloblastik anemisi olan bir hastada nörolojik bulguların da bulunması öncelikle hangi vitaminin eksikliğini düşündürür?",
+     "o": [
+      "Folik asit",
+      "C vitamini",
+      "B6 vitamini",
+      "E vitamini",
+      "B12 vitamini"
+     ],
+     "a": 4,
+     "e": "Hem B12 hem folat eksikliği megaloblastik anemi yapar; nörolojik bulgular ise B12 eksikliğine özgüdür.",
+     "l": 3
+    },
+    {
+     "q": "Üre döngüsü ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Başlıca karaciğerde gerçekleşir ve kısmen mitokondride, kısmen sitoplazmada yürür.",
+      "Tamamen sitoplazmada gerçekleşir.",
+      "Başlıca böbrekte gerçekleşir.",
+      "Amonyağı ürik aside çevirir.",
+      "Yalnızca kas dokusunda bulunur."
+     ],
+     "a": 0,
+     "e": "Üre döngüsü karaciğerde yürür; ilk basamakları mitokondride, sonraki basamakları sitoplazmada gerçekleşir.",
+     "l": 3
+    },
+    {
+     "q": "Hem yıkımında oluşan bilirubin karaciğerde hangi molekülle konjuge edilerek suda çözünür hâle getirilir?",
+     "o": [
+      "Glisin",
+      "Glukuronik asit",
+      "Sülfat",
+      "Albümin",
+      "Taurin"
+     ],
+     "a": 1,
+     "e": "Bilirubin hepatositlerde UDP-glukuronil transferaz ile glukuronik aside bağlanır.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "tip_mikrobiyoloji",
+   "title": "Mikrobiyoloji ve Temel İmmünoloji",
+   "minutes": 8,
+   "summary": [
+    [
+     "Bakteri yapısı",
+     "Bakteriler prokaryottur; çekirdek zarı ve mitokondrileri yoktur, ribozomları 70S'dir. Gram pozitif bakterilerin peptidoglikan tabakası kalındır ve teikoik asit içerir; gram negatiflerde ince peptidoglikan ve lipopolisakkarit (endotoksin) içeren dış zar bulunur. Mikoplazmaların hücre duvarı yoktur, bu nedenle beta-laktamlara dirençlidir."
+    ],
+    [
+     "Spor ve toksinler",
+     "Spor oluşturan önemli bakteriler Bacillus ve Clostridium cinsleridir. Endotoksin (lipit A) gram negatiflerin dış zarındadır ve ısıya dayanıklıdır. Ekzotoksinler protein yapısındadır; botulinum toksini asetilkolin salınımını engeller, tetanoz toksini inhibitör nörotransmitter (glisin, GABA) salınımını engeller. Kolera toksini cAMP'yi artırarak sulu ishale neden olur."
+    ],
+    [
+     "Önemli gram pozitif patojenler",
+     "Staphylococcus aureus katalaz ve koagülaz pozitiftir. Streptococcus pyogenes (A grubu beta hemolitik) farenjit yapar; sonrasında akut romatizmal ateş ve akut glomerülonefrit gelişebilir. Streptococcus pneumoniae toplum kökenli pnömoninin en sık etkenidir. Listeria monocytogenes hücre içi yaşar ve yenidoğan menenjitine neden olabilir."
+    ],
+    [
+     "Önemli gram negatif ve diğer patojenler",
+     "Escherichia coli idrar yolu enfeksiyonlarının en sık etkenidir. Helicobacter pylori üreaz pozitiftir; gastrit, peptik ülser ve mide MALT lenfomasıyla ilişkilidir. Mycobacterium tuberculosis aside dirençli boyanır (Ziehl-Neelsen) ve Löwenstein-Jensen besiyerinde yavaş ürer. Treponema pallidum sifiliz etkenidir; Neisseria gonorrhoeae gonore yapar."
+    ],
+    [
+     "Virüsler",
+     "Virüsler zorunlu hücre içi parazitlerdir ve yalnızca DNA ya da RNA içerirler. HIV bir retrovirüstür; ters transkriptaz enzimi taşır ve CD4+ T hücrelerini hedefler. Hepatit B bir DNA virüsüdür; diğer hepatit virüslerinin (A, C, D, E) genomu RNA'dır. Herpes virüsleri duyusal gangliyonlarda latent kalabilir."
+    ],
+    [
+     "Doğal ve kazanılmış bağışıklık",
+     "Doğal bağışıklık hızlıdır, özgül değildir ve bellek oluşturmaz; deri, fagositler, NK hücreleri ve kompleman sistemini içerir. Kazanılmış bağışıklık özgüldür ve bellek oluşturur; B lenfositler humoral (antikor), T lenfositler hücresel bağışıklığı sağlar. CD4+ T hücreleri MHC sınıf II ile, CD8+ sitotoksik T hücreleri MHC sınıf I ile sunulan antijenleri tanır."
+    ],
+    [
+     "İmmünoglobulinler",
+     "IgG plasentayı geçen tek antikordur ve serumda en fazla bulunan immünoglobulindir. IgM primer yanıtta ilk oluşan antikordur ve pentamer yapıdadır. IgA mukozal yüzeylerde ve anne sütünde bulunur (sekretuvar IgA). IgE mast hücrelerine bağlanır; tip I aşırı duyarlılık ve parazit enfeksiyonlarında rol oynar."
+    ],
+    [
+     "Aşırı duyarlılık reaksiyonları",
+     "Tip I (anafilaktik) IgE aracılı ve hızlıdır. Tip II antikorların hücre yüzey antijenlerine bağlanmasıyla (ör. uyumsuz kan transfüzyonu) oluşur. Tip III immün kompleks aracılıdır (ör. serum hastalığı). Tip IV gecikmiş tip, T hücre aracılıdır (ör. tüberkülin deri testi, kontakt dermatit)."
+    ]
+   ],
+   "mustKnow": [
+    "Bakteri ribozomu 70S; mikoplazmada hücre duvarı yok.",
+    "Endotoksin = lipit A (gram negatif dış zar).",
+    "Botulinum: ACh salınımını engeller; tetanoz: glisin/GABA salınımını engeller.",
+    "S. aureus: katalaz +, koagülaz +.",
+    "H. pylori: üreaz +; ülser, MALT lenfoma.",
+    "M. tuberculosis: aside dirençli, Ziehl-Neelsen, Löwenstein-Jensen.",
+    "Plasentayı geçen tek Ig: IgG; ilk yanıt: IgM; mukoza: IgA; alerji: IgE.",
+    "Tip IV aşırı duyarlılık: T hücre aracılı (PPD, kontakt dermatit)."
+   ],
+   "haps": [
+    {
+     "f": "Plasentayı geçebilen tek immünoglobulin hangisidir?",
+     "b": "IgG.",
+     "hot": true
+    },
+    {
+     "f": "Toplum kökenli pnömoninin en sık bakteriyel etkeni nedir?",
+     "b": "Streptococcus pneumoniae.",
+     "hot": true
+    },
+    {
+     "f": "İdrar yolu enfeksiyonlarının en sık etkeni nedir?",
+     "b": "Escherichia coli.",
+     "hot": true
+    },
+    {
+     "f": "HIV hangi hücreleri hedefler?",
+     "b": "CD4+ T lenfositleri."
+    },
+    {
+     "f": "Hepatit virüslerinden hangisi DNA virüsüdür?",
+     "b": "Hepatit B virüsü."
+    },
+    {
+     "f": "Tüberkülin deri testi hangi tip aşırı duyarlılıktır?",
+     "b": "Tip IV (gecikmiş tip)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bakterilerde bulunan ribozomların sedimantasyon katsayısı hangisidir?",
+     "o": [
+      "80S",
+      "60S",
+      "40S",
+      "70S",
+      "90S"
+     ],
+     "a": 3,
+     "e": "Prokaryot ribozomları 70S (50S + 30S), ökaryot ribozomları 80S'dir.",
+     "l": 1
+    },
+    {
+     "q": "Plasentayı geçebilen tek immünoglobulin sınıfı hangisidir?",
+     "o": [
+      "IgM",
+      "IgG",
+      "IgA",
+      "IgE",
+      "IgD"
+     ],
+     "a": 1,
+     "e": "IgG plasentadan geçerek yenidoğanı ilk aylarda pasif olarak korur.",
+     "l": 1
+    },
+    {
+     "q": "Primer bağışıklık yanıtında ilk oluşan ve pentamer yapıda olan antikor hangisidir?",
+     "o": [
+      "IgM",
+      "IgG",
+      "IgA",
+      "IgE",
+      "IgD"
+     ],
+     "a": 0,
+     "e": "Antijenle ilk karşılaşmada önce IgM oluşur; serumda pentamer yapıdadır.",
+     "l": 1
+    },
+    {
+     "q": "İdrar yolu enfeksiyonlarının en sık etkeni olan bakteri hangisidir?",
+     "o": [
+      "Staphylococcus aureus",
+      "Pseudomonas aeruginosa",
+      "Escherichia coli",
+      "Streptococcus pyogenes",
+      "Neisseria gonorrhoeae"
+     ],
+     "a": 2,
+     "e": "Toplum kökenli idrar yolu enfeksiyonlarının en sık etkeni E. coli'dir.",
+     "l": 1
+    },
+    {
+     "q": "Sifiliz hastalığının etkeni hangisidir?",
+     "o": [
+      "Neisseria gonorrhoeae",
+      "Chlamydia trachomatis",
+      "Borrelia burgdorferi",
+      "Treponema pallidum",
+      "Haemophilus ducreyi"
+     ],
+     "a": 3,
+     "e": "Sifiliz bir spiroket olan Treponema pallidum tarafından oluşturulur.",
+     "l": 1
+    },
+    {
+     "q": "Mast hücrelerine bağlanarak alerjik (tip I) reaksiyonlarda rol oynayan antikor hangisidir?",
+     "o": [
+      "IgG",
+      "IgE",
+      "IgM",
+      "IgA",
+      "IgD"
+     ],
+     "a": 1,
+     "e": "IgE mast hücreleri ve bazofillere bağlanır; antijenle çapraz bağlanınca histamin salınır.",
+     "l": 1
+    },
+    {
+     "q": "Mukozal yüzeylerde ve anne sütünde bulunan sekretuvar antikor hangisidir?",
+     "o": [
+      "IgG",
+      "IgA",
+      "IgM",
+      "IgE",
+      "IgD"
+     ],
+     "a": 1,
+     "e": "Sekretuvar IgA mukozal bağışıklığın temel antikorudur ve anne sütüyle bebeğe geçer.",
+     "l": 1
+    },
+    {
+     "q": "Hücre duvarı bulunmadığı için beta-laktam antibiyotiklere doğal olarak dirençli olan mikroorganizma hangisidir?",
+     "o": [
+      "Streptococcus pneumoniae",
+      "Mycoplasma pneumoniae",
+      "Staphylococcus aureus",
+      "Escherichia coli",
+      "Haemophilus influenzae"
+     ],
+     "a": 1,
+     "e": "Mikoplazmaların peptidoglikan hücre duvarı yoktur; bu yüzden hücre duvarını hedefleyen ilaçlar etkisizdir.",
+     "l": 2
+    },
+    {
+     "q": "Gram negatif bakterilerin endotoksininin toksik bileşeni hangisidir?",
+     "o": [
+      "Teikoik asit",
+      "O antijeni",
+      "Peptidoglikan",
+      "Lipit A",
+      "Kapsül polisakkariti"
+     ],
+     "a": 3,
+     "e": "Endotoksin (LPS) dış zarda bulunur; toksik etkiden lipit A bölümü sorumludur.",
+     "l": 2
+    },
+    {
+     "q": "Botulinum toksininin etki mekanizması aşağıdakilerden hangisidir?",
+     "o": [
+      "Sinir uçlarından asetilkolin salınımını engellemek",
+      "Glisin ve GABA salınımını engellemek",
+      "cAMP düzeyini artırmak",
+      "Protein sentezini durdurmak (EF-2 inaktivasyonu)",
+      "Asetilkolinesterazı inhibe etmek"
+     ],
+     "a": 0,
+     "e": "Botulinum toksini asetilkolin salınımını engelleyerek gevşek (flask) paraliziye neden olur.",
+     "l": 2
+    },
+    {
+     "q": "Tetanoz toksininin spastik paraliziye yol açmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Asetilkolin salınımını engellemesi",
+      "Nikotinik reseptörleri bloke etmesi",
+      "Kas hücrelerini doğrudan parçalaması",
+      "cAMP düzeyini artırması",
+      "İnhibitör nörotransmitterlerin (glisin, GABA) salınımını engellemesi"
+     ],
+     "a": 4,
+     "e": "Tetanospazmin inhibitör internöronlardan glisin ve GABA salınımını engeller; kaslarda sürekli kasılma olur.",
+     "l": 2
+    },
+    {
+     "q": "Kolera toksini ince bağırsak epitel hücrelerinde hangi değişikliğe yol açarak sulu ishale neden olur?",
+     "o": [
+      "Epitel hücrelerini yıkarak kanlı ishal yapar.",
+      "Protein sentezini durdurarak hücre ölümüne yol açar.",
+      "Asetilkolin salınımını engeller.",
+      "Na+/K+-ATPaz'ı doğrudan inhibe eder.",
+      "cAMP düzeyini artırarak klor ve su sekresyonunu artırır."
+     ],
+     "a": 4,
+     "e": "Kolera toksini adenilat siklazı sürekli aktive eder; artan cAMP aşırı Cl- ve su sekresyonuna neden olur.",
+     "l": 2
+    },
+    {
+     "q": "Katalaz ve koagülaz testlerinin her ikisi de pozitif olan gram pozitif kok hangisidir?",
+     "o": [
+      "Staphylococcus epidermidis",
+      "Streptococcus pyogenes",
+      "Enterococcus faecalis",
+      "Staphylococcus aureus",
+      "Streptococcus pneumoniae"
+     ],
+     "a": 3,
+     "e": "S. aureus katalaz ve koagülaz pozitiftir; koagülaz negatif stafilokoklardan bu yolla ayrılır.",
+     "l": 2
+    },
+    {
+     "q": "A grubu beta hemolitik streptokok (S. pyogenes) farenjitinden sonra gelişebilen süpüratif olmayan komplikasyonlar hangi seçenekte birlikte verilmiştir?",
+     "o": [
+      "Menenjit ve sepsis",
+      "Endokardit ve osteomiyelit",
+      "Pnömoni ve ampiyem",
+      "Akut romatizmal ateş ve akut glomerülonefrit",
+      "Peptik ülser ve gastrit"
+     ],
+     "a": 3,
+     "e": "S. pyogenes enfeksiyonu sonrası immün aracılı olarak akut romatizmal ateş ve post-streptokokal glomerülonefrit gelişebilir.",
+     "l": 2
+    },
+    {
+     "q": "Toplum kökenli pnömoninin en sık bakteriyel etkeni hangisidir?",
+     "o": [
+      "Klebsiella pneumoniae",
+      "Pseudomonas aeruginosa",
+      "Legionella pneumophila",
+      "Staphylococcus aureus",
+      "Streptococcus pneumoniae"
+     ],
+     "a": 4,
+     "e": "Pnömokok toplum kökenli bakteriyel pnömonilerin en sık etkenidir.",
+     "l": 2
+    },
+    {
+     "q": "Üreaz pozitif olan, gastrit ve peptik ülserin yanı sıra mide MALT lenfoması ile de ilişkilendirilen bakteri hangisidir?",
+     "o": [
+      "Campylobacter jejuni",
+      "Salmonella Typhi",
+      "Helicobacter pylori",
+      "Shigella dysenteriae",
+      "Vibrio cholerae"
+     ],
+     "a": 2,
+     "e": "H. pylori ürettiği üreaz ile mide asidinden korunur; ülser, gastrit ve MALT lenfoma ile ilişkilidir.",
+     "l": 2
+    },
+    {
+     "q": "Mycobacterium tuberculosis'in boyanmasında kullanılan yöntem hangisidir?",
+     "o": [
+      "Ziehl-Neelsen (aside dirençli boyama)",
+      "Gram boyama",
+      "Giemsa boyama",
+      "Çini mürekkebi",
+      "Gümüşleme"
+     ],
+     "a": 0,
+     "e": "Mikobakterilerin duvarındaki mikolik asit nedeniyle aside dirençli boyama (Ziehl-Neelsen) kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "HIV ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Çift zincirli DNA virüsüdür.",
+      "Başlıca B lenfositlerini enfekte eder.",
+      "Ters transkriptaz enzimi taşımaz.",
+      "Yalnızca solunum yoluyla bulaşır.",
+      "Ters transkriptaz enzimi taşıyan bir retrovirüstür ve CD4+ T hücrelerini hedefler."
+     ],
+     "a": 4,
+     "e": "HIV RNA genomunu ters transkriptaz ile DNA'ya çeviren bir retrovirüstür; CD4 molekülüne bağlanır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki hepatit virüslerinden hangisinin genomu DNA'dır?",
+     "o": [
+      "Hepatit A virüsü",
+      "Hepatit C virüsü",
+      "Hepatit D virüsü",
+      "Hepatit E virüsü",
+      "Hepatit B virüsü"
+     ],
+     "a": 4,
+     "e": "Hepatit B bir DNA virüsüdür (hepadnavirüs); diğer hepatit virüsleri RNA virüsüdür.",
+     "l": 2
+    },
+    {
+     "q": "Sitotoksik CD8+ T lenfositleri antijeni hangi molekülle sunulduğunda tanır?",
+     "o": [
+      "MHC sınıf II",
+      "MHC sınıf I",
+      "MHC sınıf III",
+      "CD4 molekülü",
+      "Toll benzeri reseptör"
+     ],
+     "a": 1,
+     "e": "CD8+ T hücreleri MHC sınıf I, CD4+ T hücreleri MHC sınıf II ile sunulan antijenleri tanır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi doğal (doğuştan) bağışıklığın özelliklerinden biri değildir?",
+     "o": [
+      "İmmünolojik bellek oluşturması",
+      "Hızlı yanıt vermesi",
+      "Özgül olmaması",
+      "Fagositleri ve NK hücrelerini içermesi",
+      "Kompleman sistemini içermesi"
+     ],
+     "a": 0,
+     "e": "Bellek oluşturmak kazanılmış bağışıklığın özelliğidir; doğal bağışıklık her karşılaşmada benzer yanıt verir.",
+     "l": 2
+    },
+    {
+     "q": "Uyumsuz kan transfüzyonu sonrası gelişen hemolitik reaksiyon hangi tip aşırı duyarlılık reaksiyonudur?",
+     "o": [
+      "Tip I (anafilaktik)",
+      "Tip II (antikor aracılı sitotoksik)",
+      "Tip III (immün kompleks)",
+      "Tip IV (gecikmiş tip)",
+      "Tip V (granülomatöz)"
+     ],
+     "a": 1,
+     "e": "Antikorların eritrosit yüzey antijenlerine bağlanmasıyla hücre yıkımı tip II reaksiyondur.",
+     "l": 2
+    },
+    {
+     "q": "Tüberkülin (PPD) deri testi ve kontakt dermatit hangi tip aşırı duyarlılık reaksiyonuna örnektir?",
+     "o": [
+      "Tip I (IgE aracılı)",
+      "Tip II (sitotoksik)",
+      "Tip IV (T hücre aracılı, gecikmiş tip)",
+      "Tip III (immün kompleks)",
+      "Anafilaktoid reaksiyon"
+     ],
+     "a": 2,
+     "e": "Tip IV reaksiyonlar duyarlı T hücrelerince yürütülür ve 48-72 saatte belirginleşir.",
+     "l": 2
+    },
+    {
+     "q": "Spor oluşturabilen bakteri cinsleri aşağıdakilerden hangisinde birlikte verilmiştir?",
+     "o": [
+      "Staphylococcus ve Streptococcus",
+      "Escherichia ve Klebsiella",
+      "Bacillus ve Clostridium",
+      "Neisseria ve Moraxella",
+      "Treponema ve Leptospira"
+     ],
+     "a": 2,
+     "e": "Bacillus (aerop) ve Clostridium (anaerop) cinsleri endospor oluşturabilir.",
+     "l": 3
+    },
+    {
+     "q": "Gram pozitif ve gram negatif bakteri hücre duvarlarının karşılaştırılmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Gram negatiflerin peptidoglikan tabakası gram pozitiflerden daha kalındır.",
+      "Lipopolisakkarit gram pozitiflerin hücre duvarında bulunur.",
+      "Teikoik asit gram pozitiflerde, lipopolisakkarit içeren dış zar gram negatiflerde bulunur.",
+      "Gram pozitiflerde dış zar bulunur, gram negatiflerde bulunmaz.",
+      "Teikoik asit yalnızca gram negatiflerde bulunur."
+     ],
+     "a": 2,
+     "e": "Gram pozitifler kalın peptidoglikan ve teikoik asit; gram negatifler ince peptidoglikan ve LPS'li dış zar içerir.",
+     "l": 3
+    },
+    {
+     "q": "Yenidoğanda menenjite yol açabilen, hücre içinde yaşayabilen gram pozitif basil hangisidir?",
+     "o": [
+      "Listeria monocytogenes",
+      "Neisseria meningitidis",
+      "Haemophilus influenzae",
+      "Clostridium perfringens",
+      "Bacillus anthracis"
+     ],
+     "a": 0,
+     "e": "Listeria gram pozitif, hücre içi bir basildir; yenidoğan ve gebelerde ciddi enfeksiyon yapar.",
+     "l": 3
+    },
+    {
+     "q": "Serum hastalığı gibi dolaşımdaki antijen-antikor komplekslerinin damar duvarlarında birikmesiyle oluşan tablo hangi aşırı duyarlılık tipidir?",
+     "o": [
+      "Tip I",
+      "Tip II",
+      "Tip IV",
+      "Tip III",
+      "Tip I ve tip IV birlikte"
+     ],
+     "a": 3,
+     "e": "İmmün komplekslerin dokularda birikip kompleman aktive etmesi tip III aşırı duyarlılıktır.",
+     "l": 3
+    },
+    {
+     "q": "Herpes virüslerinin enfeksiyon sonrası yaşam boyu vücutta kalabilmesini sağlayan özellik hangisidir?",
+     "o": [
+      "Hücre duvarı oluşturmaları",
+      "Spor oluşturmaları",
+      "Duyusal gangliyonlarda latent kalabilmeleri",
+      "Ters transkriptaz taşımaları",
+      "Yalnızca hücre dışında çoğalmaları"
+     ],
+     "a": 2,
+     "e": "Herpes virüsleri (ör. HSV, VZV) sinir gangliyonlarında latent kalır ve yeniden aktive olabilir.",
+     "l": 3
+    },
+    {
+     "q": "Mycobacterium tuberculosis'in kültürü için kullanılan klasik besiyeri hangisidir?",
+     "o": [
+      "MacConkey agar",
+      "Çikolatalı agar",
+      "Thayer-Martin besiyeri",
+      "Sabouraud dekstroz agar",
+      "Löwenstein-Jensen besiyeri"
+     ],
+     "a": 4,
+     "e": "M. tuberculosis yavaş ürer; klasik katı besiyeri Löwenstein-Jensen'dir.",
+     "l": 3
+    },
+    {
+     "q": "Humoral bağışıklıktan sorumlu olan ve plazma hücresine dönüşerek antikor üreten hücre hangisidir?",
+     "o": [
+      "B lenfosit",
+      "CD8+ T lenfosit",
+      "NK hücresi",
+      "Nötrofil",
+      "Mast hücresi"
+     ],
+     "a": 0,
+     "e": "B lenfositleri aktive olunca plazma hücresine farklanır ve antikor salgılar.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "tip_patoloji",
+   "title": "Patoloji: Hücre Hasarı, İnflamasyon ve Neoplazi",
+   "minutes": 8,
+   "summary": [
+    [
+     "Hücresel adaptasyonlar",
+     "Hipertrofi hücre boyutunun, hiperplazi hücre sayısının artmasıdır. Atrofi hücre boyutunun ve fonksiyonunun azalmasıdır. Metaplazi bir erişkin hücre tipinin başka bir erişkin hücre tipiyle yer değiştirmesidir; sigara içenlerde bronşta silyalı kolumnar epitelin çok katlı yassı epitele dönüşmesi ve Barrett özofagusu tipik örneklerdir."
+    ],
+    [
+     "Hücre hasarı ve nekroz",
+     "Geri dönüşümlü hasarda hücre şişmesi ve yağlanma görülür. Koagülasyon nekrozu kalp ve böbrek gibi organlarda iskemiyle oluşan en sık nekroz tipidir. Likefaksiyon nekrozu beyin infarktlarında ve apselerde görülür. Kazeöz nekroz tüberkülozun, yağ nekrozu akut pankreatitin tipik bulgusudur."
+    ],
+    [
+     "Apoptoz",
+     "Apoptoz programlı hücre ölümüdür; inflamasyon oluşturmaz. Kaspaz enzimleri tarafından yürütülür. Mitokondriyal (intrinsik) yolda sitokrom c salınır; BCL-2 apoptozu baskılayan bir proteindir. Hücre büzülür, kromatin yoğunlaşır ve apoptotik cisimcikler fagosite edilir."
+    ],
+    [
+     "Akut inflamasyon",
+     "İnflamasyonun klasik bulguları kızarıklık (rubor), ısı artışı (calor), şişlik (tumor), ağrı (dolor) ve fonksiyon kaybıdır. Akut inflamasyonda ilk ve baskın hücre nötrofildir. Lökosit göçü sırasıyla marjinasyon-yuvarlanma (selektinler), sıkı yapışma (integrinler) ve transmigrasyon basamaklarından oluşur. Histamin erken damar geçirgenliği artışının başlıca aracısıdır."
+    ],
+    [
+     "Kronik inflamasyon ve granülom",
+     "Kronik inflamasyonda makrofaj, lenfosit ve plazma hücreleri baskındır. Granülom, epiteloid makrofajlar etrafında lenfositlerden oluşan özel bir kronik inflamasyon tipidir ve dev hücreler içerebilir. Kazeifiye granülom tüberkülozda, kazeifiye olmayan granülom sarkoidozda tipiktir."
+    ],
+    [
+     "Doku onarımı",
+     "Yara iyileşmesinde granülasyon dokusu yeni damarlar (anjiyogenez) ve fibroblastlardan oluşur. Kalıcı (permanent) hücreler (nöronlar, kalp kası hücreleri) bölünemez; hasarları skar ile onarılır. Labil hücreler (deri ve bağırsak epiteli, kemik iliği) sürekli bölünür; stabil hücreler (hepatosit) uyarıldığında bölünebilir."
+    ],
+    [
+     "Hemodinamik bozukluklar",
+     "Virchow triadı tromboz için endotel hasarı, kan akımında değişiklik (staz/türbülans) ve hiperkoagülabiliteyi içerir. Pulmoner emboli çoğunlukla bacak derin venlerindeki trombüslerden kaynaklanır. İnfarkt, arteriyel kan akımının kesilmesiyle oluşan iskemik nekroz alanıdır."
+    ],
+    [
+     "Neoplazi",
+     "Benign tümörler genellikle kapsüllü, yavaş büyüyen ve metastaz yapmayan tümörlerdir; malign tümörler invazyon ve metastaz yapar. Epitel kaynaklı malign tümöre karsinom, mezenkimal kaynaklı malign tümöre sarkom denir. Karsinomlar sıklıkla lenfatik, sarkomlar hematojen yolla yayılır. p53 ve RB tümör baskılayıcı genlerdir; RAS ve MYC proto-onkogenlerdir. Evreleme (TNM) prognozu derecelendirmeden daha iyi belirler."
+    ]
+   ],
+   "mustKnow": [
+    "Metaplazi örnekleri: sigarada bronş yassı metaplazisi, Barrett özofagusu.",
+    "Koagülasyon nekrozu: kalp/böbrek iskemisi; likefaksiyon: beyin, apse; kazeöz: tüberküloz; yağ nekrozu: pankreatit.",
+    "Apoptoz: kaspazlar, inflamasyon yok; BCL-2 anti-apoptotik.",
+    "Akut inflamasyonun ana hücresi: nötrofil; kronik: makrofaj, lenfosit, plazma hücresi.",
+    "Kazeifiye granülom: tüberküloz; kazeifiye olmayan: sarkoidoz.",
+    "Virchow triadı: endotel hasarı, staz/türbülans, hiperkoagülabilite.",
+    "Karsinom lenfatik, sarkom hematojen yayılım eğilimindedir.",
+    "p53, RB: tümör baskılayıcı; RAS, MYC: onkogen."
+   ],
+   "haps": [
+    {
+     "f": "Beyin infarktında görülen nekroz tipi hangisidir?",
+     "b": "Likefaksiyon nekrozu.",
+     "hot": true
+    },
+    {
+     "f": "Akut inflamasyonun ilk ve baskın hücresi nedir?",
+     "b": "Nötrofil.",
+     "hot": true
+    },
+    {
+     "f": "Virchow triadının bileşenleri nelerdir?",
+     "b": "Endotel hasarı, kan akımında değişiklik (staz/türbülans), hiperkoagülabilite.",
+     "hot": true
+    },
+    {
+     "f": "Apoptozu yürüten enzim ailesi hangisidir?",
+     "b": "Kaspazlar."
+    },
+    {
+     "f": "Mezenkimal kaynaklı malign tümöre ne ad verilir?",
+     "b": "Sarkom."
+    },
+    {
+     "f": "Prognozu belirlemede derecelendirme mi evreleme mi daha önemlidir?",
+     "b": "Evreleme (TNM)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Hücre sayısının artmasıyla organ büyümesine ne ad verilir?",
+     "o": [
+      "Hiperplazi",
+      "Hipertrofi",
+      "Atrofi",
+      "Metaplazi",
+      "Displazi"
+     ],
+     "a": 0,
+     "e": "Hiperplazi hücre sayısının, hipertrofi ise hücre boyutunun artmasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Programlı hücre ölümüne ne ad verilir?",
+     "o": [
+      "Koagülasyon nekrozu",
+      "Likefaksiyon nekrozu",
+      "Otoliz",
+      "Kazeöz nekroz",
+      "Apoptoz"
+     ],
+     "a": 4,
+     "e": "Apoptoz enerji gerektiren, düzenli ve inflamasyon oluşturmayan programlı hücre ölümüdür.",
+     "l": 1
+    },
+    {
+     "q": "Akut inflamasyonda bölgeye ilk gelen ve baskın olan hücre hangisidir?",
+     "o": [
+      "Lenfosit",
+      "Plazma hücresi",
+      "Eozinofil",
+      "Makrofaj",
+      "Nötrofil"
+     ],
+     "a": 4,
+     "e": "Akut inflamasyonun ilk saatlerinde baskın hücre nötrofildir; daha sonra monosit-makrofajlar gelir.",
+     "l": 1
+    },
+    {
+     "q": "Epitel kökenli malign tümörlere genel olarak ne ad verilir?",
+     "o": [
+      "Karsinom",
+      "Sarkom",
+      "Lenfoma",
+      "Adenom",
+      "Papillom"
+     ],
+     "a": 0,
+     "e": "Epitelden gelişen malign tümörler karsinom, mezenkimal kökenliler sarkom olarak adlandırılır.",
+     "l": 1
+    },
+    {
+     "q": "Beyin infarktında tipik olarak görülen nekroz tipi hangisidir?",
+     "o": [
+      "Koagülasyon nekrozu",
+      "Kazeöz nekroz",
+      "Likefaksiyon nekrozu",
+      "Yağ nekrozu",
+      "Fibrinoid nekroz"
+     ],
+     "a": 2,
+     "e": "Beyin dokusunda iskemi sonrası doku sıvılaşır; bu likefaksiyon nekrozudur.",
+     "l": 1
+    },
+    {
+     "q": "Tüberkülozda tipik olarak görülen nekroz tipi hangisidir?",
+     "o": [
+      "Likefaksiyon nekrozu",
+      "Kazeöz nekroz",
+      "Yağ nekrozu",
+      "Fibrinoid nekroz",
+      "Gangrenöz nekroz"
+     ],
+     "a": 1,
+     "e": "Tüberkülozda peynirimsi görünümlü kazeöz nekroz tipiktir.",
+     "l": 1
+    },
+    {
+     "q": "Bir erişkin hücre tipinin yerini başka bir erişkin hücre tipinin almasına ne ad verilir?",
+     "o": [
+      "Displazi",
+      "Anaplazi",
+      "Hiperplazi",
+      "Metaplazi",
+      "Neoplazi"
+     ],
+     "a": 3,
+     "e": "Metaplazi uyumsal ve genellikle geri dönüşümlü bir hücre tipi değişimidir.",
+     "l": 1
+    },
+    {
+     "q": "Akut pankreatitte peripankreatik dokuda görülen tipik nekroz hangisidir?",
+     "o": [
+      "Kazeöz nekroz",
+      "Koagülasyon nekrozu",
+      "Likefaksiyon nekrozu",
+      "Fibrinoid nekroz",
+      "Yağ nekrozu"
+     ],
+     "a": 4,
+     "e": "Pankreas lipazları yağ dokusunu parçalar; açığa çıkan yağ asitleri kalsiyumla sabunlaşır.",
+     "l": 2
+    },
+    {
+     "q": "Uzun süre sigara içen bir kişide bronş epitelinde silyalı kolumnar epitelin çok katlı yassı epitelle yer değiştirmesi aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Displazi",
+      "Skuamöz metaplazi",
+      "Hipertrofi",
+      "Atrofi",
+      "Anaplazi"
+     ],
+     "a": 1,
+     "e": "Kronik irritasyona uyum olarak solunum epitelinin yassı epitele dönüşmesi skuamöz metaplazidir.",
+     "l": 2
+    },
+    {
+     "q": "Barrett özofagusunda özofagusun çok katlı yassı epiteli hangi epitelle yer değiştirir?",
+     "o": [
+      "Goblet hücreleri içeren bağırsak tipi kolumnar epitel",
+      "Transizyonel epitel",
+      "Yalancı çok katlı silyalı epitel",
+      "Keratinize çok katlı yassı epitel",
+      "Tek katlı yassı epitel"
+     ],
+     "a": 0,
+     "e": "Kronik reflüye bağlı olarak distal özofagusta intestinal tip kolumnar metaplazi gelişir.",
+     "l": 2
+    },
+    {
+     "q": "Kalp ve böbrek gibi solid organlarda iskemi sonucu en sık görülen nekroz tipi hangisidir?",
+     "o": [
+      "Koagülasyon nekrozu",
+      "Likefaksiyon nekrozu",
+      "Kazeöz nekroz",
+      "Yağ nekrozu",
+      "Fibrinoid nekroz"
+     ],
+     "a": 0,
+     "e": "Koagülasyon nekrozunda doku mimarisi bir süre korunur; beyin dışındaki solid organ infarktlarında tipiktir.",
+     "l": 2
+    },
+    {
+     "q": "Apoptoz için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Hücre şişer ve zarı yırtılır.",
+      "Çevre dokuda yoğun inflamasyon oluşturur.",
+      "Kaspaz enzimleri tarafından yürütülür ve inflamasyona yol açmaz.",
+      "Yalnızca patolojik durumlarda görülür.",
+      "Enerji (ATP) gerektirmez."
+     ],
+     "a": 2,
+     "e": "Apoptozda hücre büzülür, apoptotik cisimcikler fagosite edilir ve inflamasyon gelişmez.",
+     "l": 2
+    },
+    {
+     "q": "BCL-2 proteininin apoptoz üzerindeki etkisi hangisidir?",
+     "o": [
+      "Apoptozu başlatır.",
+      "Apoptozu baskılar (anti-apoptotik).",
+      "Kaspazları doğrudan aktive eder.",
+      "Sitokrom c salınımını artırır.",
+      "Nekrozu apoptoza dönüştürür."
+     ],
+     "a": 1,
+     "e": "BCL-2 mitokondri zarını stabilize eder, sitokrom c salınımını engelleyerek apoptozu baskılar.",
+     "l": 2
+    },
+    {
+     "q": "Lökositlerin damar endoteli boyunca yuvarlanmasından (rolling) başlıca sorumlu olan adezyon molekülleri hangileridir?",
+     "o": [
+      "Selektinler",
+      "İntegrinler",
+      "İmmünoglobulin süper ailesi (PECAM-1)",
+      "Kaderinler",
+      "Kollajen"
+     ],
+     "a": 0,
+     "e": "Yuvarlanma selektinler, sıkı yapışma integrinler, transmigrasyon ise PECAM-1 aracılığıyla olur.",
+     "l": 2
+    },
+    {
+     "q": "İnflamasyonda erken dönemde damar geçirgenliği artışının başlıca aracısı olan ve mast hücrelerinden salınan madde hangisidir?",
+     "o": [
+      "İnterlökin-10",
+      "Histamin",
+      "İnterlökin-2",
+      "Heparin",
+      "Kollajenaz"
+     ],
+     "a": 1,
+     "e": "Mast hücrelerinden salınan histamin vazodilatasyon ve erken damar geçirgenliği artışı yapar.",
+     "l": 2
+    },
+    {
+     "q": "Kronik inflamasyonda baskın olan hücre grubu aşağıdakilerden hangisidir?",
+     "o": [
+      "Nötrofiller ve eozinofiller",
+      "Yalnızca nötrofiller",
+      "Makrofaj, lenfosit ve plazma hücreleri",
+      "Eritrositler ve trombositler",
+      "Bazofiller ve mast hücreleri"
+     ],
+     "a": 2,
+     "e": "Kronik inflamasyonda mononükleer hücreler (makrofaj, lenfosit, plazma hücresi) baskındır.",
+     "l": 2
+    },
+    {
+     "q": "Kazeifiye olmayan granülomlarla karakterize, akciğer ve lenf düğümlerini sıklıkla tutan hastalık hangisidir?",
+     "o": [
+      "Sarkoidoz",
+      "Tüberküloz",
+      "Akut apendisit",
+      "Lober pnömoni",
+      "Akut pankreatit"
+     ],
+     "a": 0,
+     "e": "Sarkoidozda kazeifikasyon göstermeyen granülomlar tipiktir; tüberkülozda ise kazeifiye granülomlar görülür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki hücre tiplerinden hangisi kalıcı (permanent) hücre grubundadır ve hasarı genellikle skar dokusu ile onarılır?",
+     "o": [
+      "Hepatosit",
+      "Kalp kası hücresi",
+      "Deri epiteli",
+      "Bağırsak epiteli",
+      "Kemik iliği hücreleri"
+     ],
+     "a": 1,
+     "e": "Nöronlar ve kalp kası hücreleri bölünme yeteneklerini kaybetmiştir; hasarları skarla onarılır.",
+     "l": 2
+    },
+    {
+     "q": "Granülasyon dokusunun temel bileşenleri hangi seçenekte birlikte verilmiştir?",
+     "o": [
+      "Olgun kollajen ve yağ hücreleri",
+      "Kıkırdak hücreleri ve kalsiyum",
+      "Nötrofiller ve fibrin",
+      "Dev hücreler ve kazeöz nekroz",
+      "Yeni oluşan kılcal damarlar ve fibroblastlar"
+     ],
+     "a": 4,
+     "e": "Granülasyon dokusu anjiyogenezle oluşan damarlar, fibroblastlar ve gevşek matriksten oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Pulmoner embolinin en sık kaynağı hangisidir?",
+     "o": [
+      "Sol ventrikül trombüsü",
+      "Karotis arter plakları",
+      "Bacak derin venlerindeki trombüsler",
+      "Yüzeyel venlerdeki trombüsler",
+      "Aort anevrizması"
+     ],
+     "a": 2,
+     "e": "Pulmoner embolilerin çoğu alt ekstremite derin venlerinden kopan trombüslerden kaynaklanır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi tümör baskılayıcı genlerden biridir?",
+     "o": [
+      "RAS",
+      "p53",
+      "MYC",
+      "HER2/neu",
+      "BCR-ABL"
+     ],
+     "a": 1,
+     "e": "p53 ve RB tümör baskılayıcı genlerdir; RAS, MYC ve HER2 onkogenlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Benign ve malign tümörlerin ayırımında en güvenilir kriter aşağıdakilerden hangisidir?",
+     "o": [
+      "Tümörün büyüklüğü",
+      "Hastanın yaşı",
+      "Metastaz yapabilme",
+      "Tümörün rengi",
+      "Tümörün yerleştiği organ"
+     ],
+     "a": 2,
+     "e": "Metastaz yalnızca malign tümörlerin özelliğidir ve maligniteyi kesin gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Karsinomlar ve sarkomların yayılım yollarına ilişkin aşağıdakilerden hangisi genel olarak doğrudur?",
+     "o": [
+      "Karsinomlar yalnızca hematojen yolla yayılır.",
+      "Sarkomlar sıklıkla lenfatik yolla yayılır.",
+      "Her ikisi de yalnızca komşuluk yoluyla yayılır.",
+      "Karsinomlar metastaz yapmaz.",
+      "Karsinomlar sıklıkla lenfatik, sarkomlar hematojen yolla yayılır."
+     ],
+     "a": 4,
+     "e": "Karsinomlar tipik olarak bölgesel lenf düğümlerine, sarkomlar kan yoluyla uzak organlara yayılır.",
+     "l": 3
+    },
+    {
+     "q": "Bir kanser hastasında prognozu belirlemede genellikle daha değerli olan parametre hangisidir?",
+     "o": [
+      "Histolojik derecelendirme",
+      "Tümörün rengi",
+      "Hastanın kan grubu",
+      "Evreleme (TNM)",
+      "Tümörün kıvamı"
+     ],
+     "a": 3,
+     "e": "Evreleme tümörün büyüklüğü, lenf düğümü tutulumu ve uzak metastazı değerlendirir; prognozu derecelendirmeden daha iyi öngörür.",
+     "l": 3
+    },
+    {
+     "q": "Virchow triadı ile ilgili olarak aşağıdakilerden hangisi tromboz oluşumuna katkıda bulunan bileşenlerden biri değildir?",
+     "o": [
+      "Endotel hasarı",
+      "Kan akımında staz",
+      "Kan akımında türbülans",
+      "Trombosit sayısının azalması",
+      "Hiperkoagülabilite"
+     ],
+     "a": 3,
+     "e": "Virchow triadı endotel hasarı, kan akımı değişikliği (staz/türbülans) ve hiperkoagülabiliteden oluşur; trombositopeni tromboza eğilim yaratmaz.",
+     "l": 3
+    },
+    {
+     "q": "Lökosit göçünün basamakları doğru sırayla hangi seçenekte verilmiştir?",
+     "o": [
+      "Transmigrasyon – yuvarlanma – sıkı yapışma – kemotaksis",
+      "Kemotaksis – transmigrasyon – yuvarlanma – sıkı yapışma",
+      "Sıkı yapışma – marjinasyon – kemotaksis – transmigrasyon",
+      "Yuvarlanma – kemotaksis – marjinasyon – sıkı yapışma",
+      "Marjinasyon ve yuvarlanma – sıkı yapışma – transmigrasyon – kemotaksis"
+     ],
+     "a": 4,
+     "e": "Lökositler önce kenara itilip yuvarlanır, sonra integrinlerle sıkı yapışır, endotelden geçer ve kemotaktik uyaranlara doğru göç eder.",
+     "l": 3
+    },
+    {
+     "q": "Granülom ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Kronik inflamasyonun özel bir tipidir.\nII. Temel hücresi epiteloid makrofajlardır.\nIII. Akut inflamasyonun ilk saatlerinde oluşur.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Granülom epiteloid makrofajların kümelendiği özel bir kronik inflamasyon tipidir; akut inflamasyonun ilk saatlerinde oluşmaz.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdakilerden hangileri hücresel adaptasyon örneğidir?\nI. Gebelikte uterus düz kasının hem hipertrofisi hem hiperplazisi\nII. Sigara içenlerde bronşta skuamöz metaplazi\nIII. Hipertansiyonda sol ventrikül hipertrofisi",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Üç durum da hücrelerin değişen koşullara uyum sağladığı adaptasyon örnekleridir.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Damarlarda kan akımının kesilmesine bağlı gelişen iskemik nekroz alanına ne ad verilir?",
+     "o": [
+      "Emboli",
+      "Hiperemi",
+      "İnfarkt",
+      "Ödem",
+      "Hematom"
+     ],
+     "a": 2,
+     "e": "Arteriyel beslenmenin kesilmesiyle oluşan lokal iskemik nekroz alanı infarkttır.",
+     "l": 1
+    },
+    {
+     "q": "Anaplazi kavramı aşağıdakilerden hangisini ifade eder?",
+     "o": [
+      "Hücre sayısının artmasını",
+      "Bir epitel tipinin başka bir epitel tipine dönüşmesini",
+      "Hücre boyutunun küçülmesini",
+      "Tümör hücrelerinde farklılaşmanın kaybını",
+      "Tümörün kapsül oluşturmasını"
+     ],
+     "a": 3,
+     "e": "Anaplazi, hücrelerin farklılaşma özelliklerini kaybetmesidir ve maligniteyle ilişkilidir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "tip_farmakoloji",
+   "title": "Farmakoloji: Kinetik, Dinamik ve İlaç Grupları",
+   "minutes": 8,
+   "summary": [
+    [
+     "Farmakokinetik",
+     "Farmakokinetik vücudun ilaca yaptıklarını inceler: emilim, dağılım, metabolizma ve atılım. Biyoyararlanım, ilacın sistemik dolaşıma değişmeden ulaşan oranıdır; intravenöz yolda biyoyararlanım tamdır. Ağızdan alınan ilaçların bir kısmı karaciğerde ilk geçiş etkisiyle yıkılır. Birinci derece kinetikte birim zamanda ilacın sabit bir oranı, sıfırıncı derece kinetikte sabit bir miktarı elimine edilir."
+    ],
+    [
+     "Metabolizma ve yarı ömür",
+     "Faz I tepkimeleri (oksidasyon, redüksiyon, hidroliz) çoğunlukla sitokrom P450 enzimleriyle, faz II tepkimeleri (glukuronidasyon, asetilasyon, sülfatlama) konjugasyonla gerçekleşir. Yarı ömür, plazma konsantrasyonunun yarıya inmesi için geçen süredir; sabit aralıkla verilen ilaç yaklaşık 4-5 yarı ömürde kararlı duruma ulaşır. Enzim indükleyicileri (ör. rifampisin) diğer ilaçların etkisini azaltabilir."
+    ],
+    [
+     "Farmakodinamik",
+     "Farmakodinamik ilacın vücuda yaptıklarını inceler. Agonist reseptörü aktive eder; antagonist reseptöre bağlanır ama aktive etmez. Etkinlik (efikasi) ilacın oluşturabileceği maksimum etki, potens ise belirli etkiyi oluşturmak için gereken ilaç miktarıyla ilgilidir. Terapötik indeks, toksik doz ile etkili doz arasındaki ilişkiyi gösterir; dar olan ilaçlarda (ör. digoksin, lityum, varfarin) düzey izlemi önemlidir."
+    ],
+    [
+     "Otonom sinir sistemi ilaçları",
+     "Parasempatik sistemin nörotransmitteri asetilkolindir. Atropin muskarinik antagonisttir; taşikardi, ağız kuruluğu ve midriyazis yapar. Organofosfat zehirlenmesi asetilkolinesterazı inhibe eder; tedavide atropin ve pralidoksim kullanılır. Adrenalin anafilaksinin ilk basamak tedavisidir. Beta blokerler astımlı hastalarda bronkospazm riski nedeniyle dikkatli kullanılmalıdır."
+    ],
+    [
+     "Kardiyovasküler ilaçlar",
+     "ACE inhibitörleri anjiyotensin II oluşumunu azaltır; bradikinin birikmesine bağlı kuru öksürük yapabilir, gebelikte kontrendikedir. Furosemid Henle kulpunun çıkan kalın kolunda Na-K-2Cl taşıyıcısını inhibe eder (kıvrım diüretiği). Spironolakton aldosteron antagonistidir ve potasyum tutucudur. Statinler HMG-KoA redüktazı inhibe eder; kas hasarı (miyopati) önemli yan etkidir."
+    ],
+    [
+     "Antikoagülan ve antiagregan ilaçlar",
+     "Heparin antitrombin III'ü aktive eder; aPTT ile izlenir, panzehiri protamin sülfattır. Varfarin K vitamini epoksit redüktazı inhibe eder; PT/INR ile izlenir, etkisi K vitaminiyle geri çevrilir. Aspirin siklooksijenazı geri dönüşümsüz inhibe ederek tromboksan A2 sentezini azaltır."
+    ],
+    [
+     "Antimikrobiyal ilaçlar",
+     "Beta-laktamlar (penisilinler, sefalosporinler, karbapenemler) ve vankomisin hücre duvarı sentezini engeller. Aminoglikozitler, makrolidler ve tetrasiklinler protein sentezini (ribozom) hedefler. Florokinolonlar DNA giraz (topoizomeraz) inhibitörüdür. Aminoglikozitlerin önemli yan etkileri nefrotoksisite ve ototoksisitedir; tetrasiklinler çocuklarda dişte renk değişikliği yapar."
+    ],
+    [
+     "Analjezikler ve diğer gruplar",
+     "NSAİİ'ler siklooksijenazı inhibe ederek prostaglandin sentezini azaltır; mide mukozası hasarı önemli yan etkidir. Opioidlerin en tehlikeli yan etkisi solunum depresyonudur; antidotu naloksondur. Parasetamol zehirlenmesinde antidot N-asetilsisteindir. Benzodiazepinler GABA-A reseptörünün etkisini artırır; antidotu flumazenildir."
+    ]
+   ],
+   "mustKnow": [
+    "IV yolda biyoyararlanım tamdır; oral ilaçlarda ilk geçiş etkisi vardır.",
+    "Kararlı duruma yaklaşık 4-5 yarı ömürde ulaşılır.",
+    "Heparin: aPTT, antidot protamin; varfarin: PT/INR, antidot K vitamini.",
+    "ACE inhibitörü: kuru öksürük (bradikinin), gebelikte kontrendike.",
+    "Furosemid: Na-K-2Cl (Henle çıkan kalın kol); spironolakton: aldosteron antagonisti.",
+    "Organofosfat zehirlenmesi: atropin + pralidoksim.",
+    "Antidotlar: opioid → nalokson; benzodiazepin → flumazenil; parasetamol → N-asetilsistein.",
+    "Florokinolon: DNA giraz; aminoglikozit: nefro-ototoksisite; tetrasiklin: dişte renklenme."
+   ],
+   "haps": [
+    {
+     "f": "Heparinin antidotu nedir?",
+     "b": "Protamin sülfat.",
+     "hot": true
+    },
+    {
+     "f": "Opioid zehirlenmesinin antidotu nedir?",
+     "b": "Nalokson.",
+     "hot": true
+    },
+    {
+     "f": "ACE inhibitörlerinin kuru öksürük yan etkisi neden olur?",
+     "b": "Bradikinin birikmesi.",
+     "hot": true
+    },
+    {
+     "f": "Parasetamol zehirlenmesinde antidot nedir?",
+     "b": "N-asetilsistein."
+    },
+    {
+     "f": "Varfarin tedavisi hangi testle izlenir?",
+     "b": "PT/INR."
+    },
+    {
+     "f": "Florokinolonların etki mekanizması nedir?",
+     "b": "DNA giraz (topoizomeraz) inhibisyonu."
+    }
+   ],
+   "questions": [
+    {
+     "q": "İntravenöz yolla uygulanan bir ilacın biyoyararlanımı ne kadardır?",
+     "o": [
+      "%50",
+      "%75",
+      "%25",
+      "İlaçtan ilaca değişir ama hiçbir zaman %100 olmaz",
+      "%100"
+     ],
+     "a": 4,
+     "e": "İV yolda ilacın tamamı doğrudan sistemik dolaşıma ulaştığı için biyoyararlanım tamdır.",
+     "l": 1
+    },
+    {
+     "q": "Opioid zehirlenmesinde kullanılan antidot hangisidir?",
+     "o": [
+      "Flumazenil",
+      "Atropin",
+      "N-asetilsistein",
+      "Nalokson",
+      "Protamin sülfat"
+     ],
+     "a": 3,
+     "e": "Nalokson opioid reseptör antagonistidir ve solunum depresyonunu geri çevirir.",
+     "l": 1
+    },
+    {
+     "q": "Heparin etkisinin geri çevrilmesinde kullanılan antidot hangisidir?",
+     "o": [
+      "K vitamini",
+      "Protamin sülfat",
+      "Nalokson",
+      "Flumazenil",
+      "Desferoksamin"
+     ],
+     "a": 1,
+     "e": "Protamin pozitif yüklüdür, negatif yüklü heparine bağlanarak onu nötralize eder.",
+     "l": 1
+    },
+    {
+     "q": "Benzodiazepin zehirlenmesinin antidotu hangisidir?",
+     "o": [
+      "Nalokson",
+      "Fizostigmin",
+      "Glukagon",
+      "Pralidoksim",
+      "Flumazenil"
+     ],
+     "a": 4,
+     "e": "Flumazenil benzodiazepin bağlanma bölgesinde antagonist olarak etki eder.",
+     "l": 1
+    },
+    {
+     "q": "Parasetamol (asetaminofen) zehirlenmesinde kullanılan antidot hangisidir?",
+     "o": [
+      "Nalokson",
+      "Atropin",
+      "N-asetilsistein",
+      "Etanol",
+      "Metilen mavisi"
+     ],
+     "a": 2,
+     "e": "N-asetilsistein glutatyon depolarını yenileyerek toksik metabolitin karaciğere zararını önler.",
+     "l": 1
+    },
+    {
+     "q": "Anafilaksinin ilk basamak tedavisinde kullanılan ilaç hangisidir?",
+     "o": [
+      "Adrenalin (epinefrin)",
+      "Antihistaminik",
+      "Kortikosteroid",
+      "Atropin",
+      "Furosemid"
+     ],
+     "a": 0,
+     "e": "Anafilakside ilk ve en önemli ilaç adrenalindir; antihistaminik ve steroidler destekleyicidir.",
+     "l": 1
+    },
+    {
+     "q": "Farmakokinetiğin inceleme alanı aşağıdakilerden hangisidir?",
+     "o": [
+      "İlacın vücuda yaptıkları (reseptör etkileri)",
+      "Vücudun ilaca yaptıkları (emilim, dağılım, metabolizma, atılım)",
+      "İlacın üretim süreci",
+      "İlacın fiyatlandırılması",
+      "Yalnızca ilaç yan etkileri"
+     ],
+     "a": 1,
+     "e": "Farmakokinetik emilim, dağılım, metabolizma ve atılımı; farmakodinamik ise ilacın etki mekanizmasını inceler.",
+     "l": 1
+    },
+    {
+     "q": "Oral yolla alınan bir ilacın sistemik dolaşıma ulaşmadan önce karaciğerde önemli ölçüde yıkılmasına ne ad verilir?",
+     "o": [
+      "Enzim indüksiyonu",
+      "İlk geçiş etkisi",
+      "Enterohepatik dolaşım",
+      "Taşiflaksi",
+      "Kararlı durum"
+     ],
+     "a": 1,
+     "e": "Portal dolaşımla karaciğere gelen ilacın bir kısmı burada metabolize edilir; buna ilk geçiş etkisi denir.",
+     "l": 2
+    },
+    {
+     "q": "Birinci derece (first-order) eliminasyon kinetiğine sahip bir ilaçla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Birim zamanda sabit bir miktar ilaç elimine edilir.",
+      "Yarı ömür plazma konsantrasyonuna göre sürekli değişir.",
+      "Birim zamanda vücuttaki ilacın sabit bir oranı elimine edilir.",
+      "Eliminasyon enzimler doyduğu için sınırlıdır.",
+      "İlacın yarı ömrü yoktur."
+     ],
+     "a": 2,
+     "e": "Birinci derece kinetikte eliminasyon hızı konsantrasyonla orantılıdır; sabit oran atılır ve yarı ömür sabittir.",
+     "l": 2
+    },
+    {
+     "q": "Sabit aralıklarla tekrarlanan dozlarla verilen bir ilaç kararlı durum (steady-state) plazma düzeyine yaklaşık kaç yarı ömürde ulaşır?",
+     "o": [
+      "4-5 yarı ömür",
+      "1 yarı ömür",
+      "2 yarı ömür",
+      "10-12 yarı ömür",
+      "20 yarı ömür"
+     ],
+     "a": 0,
+     "e": "Kararlı duruma ilaç verilme sıklığından bağımsız olarak yaklaşık 4-5 yarı ömür sonra ulaşılır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi faz II (konjugasyon) metabolizma tepkimelerinden biridir?",
+     "o": [
+      "Oksidasyon",
+      "Redüksiyon",
+      "Hidroliz",
+      "Hidroksilasyon",
+      "Glukuronidasyon"
+     ],
+     "a": 4,
+     "e": "Faz II tepkimeleri glukuronidasyon, asetilasyon, sülfatlama gibi konjugasyonlardır; oksidasyon, redüksiyon ve hidroliz faz I'dir.",
+     "l": 2
+    },
+    {
+     "q": "Güçlü bir karaciğer enzim indükleyicisi olarak bilinen ve birlikte kullanılan ilaçların etkisini azaltabilen antitüberküloz ilaç hangisidir?",
+     "o": [
+      "İzoniazit",
+      "Etambutol",
+      "Rifampisin",
+      "Pirazinamid",
+      "Streptomisin"
+     ],
+     "a": 2,
+     "e": "Rifampisin sitokrom P450 enzimlerini indükler; oral kontraseptif ve varfarin gibi ilaçların etkisini azaltabilir.",
+     "l": 2
+    },
+    {
+     "q": "Bir ilacın oluşturabileceği maksimum etkiye ne ad verilir?",
+     "o": [
+      "Potens",
+      "Etkinlik (efikasi)",
+      "Afinite",
+      "Terapötik indeks",
+      "Biyoyararlanım"
+     ],
+     "a": 1,
+     "e": "Etkinlik ulaşılabilen en yüksek etkiyi, potens ise belirli bir etki için gereken dozu ifade eder.",
+     "l": 2
+    },
+    {
+     "q": "Atropinin etkileri arasında aşağıdakilerden hangisi beklenmez?",
+     "o": [
+      "Taşikardi",
+      "Ağız kuruluğu",
+      "Midriyazis",
+      "Miyozis",
+      "İdrar retansiyonu"
+     ],
+     "a": 3,
+     "e": "Atropin muskarinik antagonisttir; pupilde midriyazis yapar, miyozis (pupil daralması) yapmaz.",
+     "l": 2
+    },
+    {
+     "q": "Organofosfat (insektisit) zehirlenmesinde hangi enzim inhibe olur?",
+     "o": [
+      "Monoamin oksidaz",
+      "Katekol-O-metiltransferaz",
+      "Asetilkolinesteraz",
+      "Kolin asetiltransferaz",
+      "Siklooksijenaz"
+     ],
+     "a": 2,
+     "e": "Organofosfatlar asetilkolinesterazı inhibe eder; asetilkolin birikir ve kolinerjik kriz gelişir.",
+     "l": 2
+    },
+    {
+     "q": "Organofosfat zehirlenmesinin tedavisinde atropinle birlikte kullanılan ve enzimi yeniden aktive eden ilaç hangisidir?",
+     "o": [
+      "Pralidoksim",
+      "Nalokson",
+      "Flumazenil",
+      "Neostigmin",
+      "Fizostigmin"
+     ],
+     "a": 0,
+     "e": "Pralidoksim, fosforlanmış asetilkolinesterazı yaşlanma gerçekleşmeden önce yeniden aktive eder.",
+     "l": 2
+    },
+    {
+     "q": "ACE inhibitörlerinin kuru öksürük yan etkisinden sorumlu olan madde hangisidir?",
+     "o": [
+      "Anjiyotensin II",
+      "Aldosteron",
+      "Histamin",
+      "Bradikinin",
+      "Renin"
+     ],
+     "a": 3,
+     "e": "ACE bradikinini de yıkar; ACE inhibisyonu bradikinin birikimine ve öksürüğe yol açar.",
+     "l": 2
+    },
+    {
+     "q": "Furosemidin etki ettiği nefron bölümü ve taşıyıcı hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Proksimal tübül – karbonik anhidraz",
+      "Distal tübül – Na-Cl taşıyıcısı",
+      "Toplayıcı kanal – ENaC",
+      "Toplayıcı kanal – aldosteron reseptörü",
+      "Henle kulpu çıkan kalın kol – Na-K-2Cl taşıyıcısı"
+     ],
+     "a": 4,
+     "e": "Furosemid kıvrım diüretiğidir; Henle çıkan kalın koldaki Na-K-2Cl kotransporterını inhibe eder.",
+     "l": 2
+    },
+    {
+     "q": "Spironolaktonun etki mekanizması hangisidir?",
+     "o": [
+      "Na-K-2Cl taşıyıcı inhibisyonu",
+      "Karbonik anhidraz inhibisyonu",
+      "ACE inhibisyonu",
+      "Beta-1 reseptör blokajı",
+      "Aldosteron reseptör antagonizması"
+     ],
+     "a": 4,
+     "e": "Spironolakton aldosteron antagonistidir; potasyum tutucu diüretiktir.",
+     "l": 2
+    },
+    {
+     "q": "Varfarin tedavisinin izlenmesinde kullanılan laboratuvar testi hangisidir?",
+     "o": [
+      "PT / INR",
+      "aPTT",
+      "Kanama zamanı",
+      "Trombosit sayısı",
+      "Fibrinojen düzeyi"
+     ],
+     "a": 0,
+     "e": "Varfarin K vitaminine bağımlı faktörleri etkiler; izlem PT/INR ile yapılır.",
+     "l": 2
+    },
+    {
+     "q": "Aspirinin antitrombositer etkisi hangi mekanizmayla oluşur?",
+     "o": [
+      "Siklooksijenazı geri dönüşümsüz inhibe ederek tromboksan A2 sentezini azaltır.",
+      "ADP reseptörünü bloke eder.",
+      "Antitrombin III'ü aktive eder.",
+      "K vitamini epoksit redüktazı inhibe eder.",
+      "Glikoprotein IIb/IIIa reseptörünü bloke eder."
+     ],
+     "a": 0,
+     "e": "Aspirin COX enzimini asetilleyerek kalıcı inhibe eder; trombositlerde tromboksan A2 yapımı azalır.",
+     "l": 2
+    },
+    {
+     "q": "Hücre duvarı sentezini engelleyen antibiyotikler aşağıdakilerden hangisinde birlikte verilmiştir?",
+     "o": [
+      "Aminoglikozitler ve tetrasiklinler",
+      "Makrolidler ve klindamisin",
+      "Florokinolonlar ve rifampisin",
+      "Penisilinler ve vankomisin",
+      "Tetrasiklinler ve kloramfenikol"
+     ],
+     "a": 3,
+     "e": "Beta-laktamlar ve vankomisin peptidoglikan sentezini farklı basamaklarda engeller.",
+     "l": 2
+    },
+    {
+     "q": "Florokinolonların etki mekanizması aşağıdakilerden hangisidir?",
+     "o": [
+      "Hücre duvarı sentezinin engellenmesi",
+      "30S ribozom alt biriminin inhibisyonu",
+      "Folat sentezinin engellenmesi",
+      "Hücre zarının bozulması",
+      "DNA giraz (topoizomeraz) inhibisyonu"
+     ],
+     "a": 4,
+     "e": "Florokinolonlar bakteriyel DNA giraz ve topoizomeraz IV'ü inhibe eder.",
+     "l": 2
+    },
+    {
+     "q": "Çocuklarda dişlerde kalıcı renk değişikliğine yol açabildiği için dikkatle kullanılan antibiyotik grubu hangisidir?",
+     "o": [
+      "Penisilinler",
+      "Tetrasiklinler",
+      "Makrolidler",
+      "Sefalosporinler",
+      "Aminoglikozitler"
+     ],
+     "a": 1,
+     "e": "Tetrasiklinler gelişmekte olan diş ve kemikte kalsiyuma bağlanır; dişlerde renk değişikliği yapar.",
+     "l": 2
+    },
+    {
+     "q": "Terapötik indeksi dar olduğu için kan düzeyi izlemi önemli olan ilaçlar aşağıdakilerin hangisinde birlikte verilmiştir?",
+     "o": [
+      "Parasetamol ve amoksisilin",
+      "Omeprazol ve setirizin",
+      "Amoksisilin ve omeprazol",
+      "Digoksin ve lityum",
+      "Setirizin ve parasetamol"
+     ],
+     "a": 3,
+     "e": "Digoksin ve lityum gibi ilaçlarda etkili ve toksik düzeyler birbirine yakındır; düzey izlemi gerekir.",
+     "l": 3
+    },
+    {
+     "q": "Aminoglikozit antibiyotiklerin en önemli yan etkileri hangi seçenekte birlikte verilmiştir?",
+     "o": [
+      "Hepatotoksisite ve pankreatit",
+      "Kemik iliği baskılanması ve gri bebek sendromu",
+      "Dişte renk değişikliği ve fotosensitivite",
+      "Nefrotoksisite ve ototoksisite",
+      "QT uzaması ve tendon rüptürü"
+     ],
+     "a": 3,
+     "e": "Aminoglikozitler böbrek ve iç kulak toksisitesi ile bilinir.",
+     "l": 3
+    },
+    {
+     "q": "Beta blokerlerin astımlı hastalarda dikkatli kullanılmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Kan şekerini yükseltmeleri",
+      "Bronş düz kasındaki beta-2 reseptörlerinin blokajıyla bronkospazm riski",
+      "Taşikardi yapmaları",
+      "Hipokalemi yapmaları",
+      "Bronkodilatasyon yapmaları"
+     ],
+     "a": 1,
+     "e": "Beta-2 reseptörleri bronş gevşemesini sağlar; özellikle seçici olmayan beta blokerler bronkospazmı tetikleyebilir.",
+     "l": 3
+    },
+    {
+     "q": "ACE inhibitörleri ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Anjiyotensin II oluşumunu azaltır.\nII. Kuru öksürük yapabilir.\nIII. Gebelikte güvenle kullanılır.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "ACE inhibitörleri anjiyotensin II oluşumunu azaltır ve bradikinine bağlı öksürük yapabilir; fetotoksik oldukları için gebelikte kontrendikedir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Heparin ve varfarin karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Varfarin antitrombin III'ü aktive eder.",
+      "Heparin K vitamini epoksit redüktazı inhibe eder.",
+      "Heparin antitrombin III aracılığıyla etki eder ve aPTT ile izlenir; varfarin PT/INR ile izlenir.",
+      "Varfarinin antidotu protamin sülfattır.",
+      "Heparinin etkisi K vitamini ile geri çevrilir."
+     ],
+     "a": 2,
+     "e": "Heparin AT III'ü aktive eder (aPTT, protamin); varfarin K vitamini döngüsünü engeller (PT/INR, K vitamini).",
+     "l": 3
+    },
+    {
+     "q": "Statinlerin iyi bilinen ve hasta takibinde dikkat edilmesi gereken önemli yan etkisi hangisidir?",
+     "o": [
+      "Kuru öksürük",
+      "Dişeti hiperplazisi",
+      "Kas hasarı (miyopati)",
+      "Ototoksisite",
+      "Dişte renk değişikliği"
+     ],
+     "a": 2,
+     "e": "Statinler miyalji ve miyopatiye, nadiren rabdomiyolize yol açabilir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "tip_histoloji_embriyoloji",
+   "title": "Histoloji ve Embriyoloji",
+   "minutes": 7,
+   "summary": [
+    [
+     "Temel doku tipleri",
+     "Vücutta dört temel doku vardır: epitel, bağ, kas ve sinir dokusu. Epitel dokuda hücreler sıkı dizilir, damar içermez ve bazal membran üzerine oturur. Bağ dokusunda hücreler arası madde (lif ve ara madde) boldur; fibroblast en yaygın hücresidir."
+    ],
+    [
+     "Epitel tipleri",
+     "Tek katlı yassı epitel damar endotelinde ve alveollerde; tek katlı kübik epitel böbrek tübüllerinde ve tiroid foliküllerinde; tek katlı prizmatik epitel mide ve bağırsakta bulunur. Çok katlı yassı keratinize epitel deride, keratinize olmayan ise ağız, özofagus ve vajinada görülür. Değişici (transizyonel) epitel (ürotelyum) idrar kesesinde, yalancı çok katlı silyalı epitel solunum yollarında bulunur."
+    ],
+    [
+     "Bağ dokusu ve kollajen",
+     "Tip I kollajen kemik, tendon ve deride en bol bulunan kollajendir. Tip II kollajen hiyalin kıkırdakta, tip III retiküler liflerde ve granülasyon dokusunda, tip IV bazal membranda bulunur. Kıkırdak dokusu damarsızdır; beslenmesini perikondriyumdan difüzyonla sağlar."
+    ],
+    [
+     "Kemik ve kas dokusu",
+     "Osteoblastlar kemik matriksi yapar, osteoklastlar kemiği yıkar (monosit-makrofaj kökenli), osteositler ise matriks içine gömülmüş olgun kemik hücreleridir. İskelet kası çok çekirdekli ve çizgili, kalp kası çizgili ve interkalar disklerle bağlı, düz kas ise çizgisiz ve tek çekirdeklidir."
+    ],
+    [
+     "Sinir dokusu",
+     "Nöronlar uyarı iletir; glia hücreleri destek sağlar. Merkezi sinir sisteminde miyelini oligodendrositler, periferik sinir sisteminde Schwann hücreleri yapar. Mikroglialar MSS'nin makrofajlarıdır. Astrositler kan-beyin bariyerinin oluşumuna katkıda bulunur."
+    ],
+    [
+     "İlk haftalar ve germ yaprakları",
+     "Fertilizasyon genellikle uterus tüpünün ampulla bölümünde gerçekleşir. Birinci haftanın sonunda implantasyon başlar. İkinci haftada iki tabakalı (bilaminer) germ diski oluşur. Üçüncü haftada gastrulasyonla üç germ yaprağı (ektoderm, mezoderm, endoderm) oluşur ve nörülasyon başlar."
+    ],
+    [
+     "Germ yapraklarının türevleri",
+     "Ektoderm: epidermis, sinir sistemi, göz lensi, diş minesi. Nöral krest: periferik sinir sistemi gangliyonları, melanositler, adrenal medulla, dentin ve diş pulpasının bir bölümü (odontoblastlar). Mezoderm: kas, kemik, kalp-damar sistemi, böbrek, gonadlar. Endoderm: sindirim ve solunum yolu epiteli, karaciğer, pankreas, tiroid."
+    ],
+    [
+     "Organogenez ve teratojenler",
+     "Kalp yaklaşık dördüncü haftada atmaya başlar ve ilk çalışan organdır. Embriyonik dönem (3-8. haftalar) organogenez dönemidir ve teratojenlere en duyarlı dönemdir; 9. haftadan sonrası fetal dönemdir. Nöral tüp defektlerinin önlenmesinde gebelik öncesinden başlanan folik asit desteği önemlidir. Talidomid ekstremite (fokomeli), alkol fetal alkol sendromu, izotretinoin çok sayıda malformasyon yapan bilinen teratojenlerdir."
+    ]
+   ],
+   "mustKnow": [
+    "Dört temel doku: epitel, bağ, kas, sinir.",
+    "Transizyonel epitel: idrar kesesi; yalancı çok katlı silyalı: solunum yolu.",
+    "Kollajen: tip I kemik/tendon, II hiyalin kıkırdak, III retiküler, IV bazal membran.",
+    "MSS miyelini: oligodendrosit; PSS: Schwann hücresi; MSS makrofajı: mikroglia.",
+    "Fertilizasyon: ampulla; 2. hafta bilaminer disk; 3. hafta gastrulasyon (trilaminer disk).",
+    "Organogenez (3-8. hafta) teratojenlere en duyarlı dönemdir.",
+    "Mine: ektoderm; dentin/odontoblast: nöral krest.",
+    "İlk çalışan organ: kalp (4. hafta)."
+   ],
+   "haps": [
+    {
+     "f": "Bazal membranda bulunan kollajen tipi hangisidir?",
+     "b": "Tip IV kollajen.",
+     "hot": true
+    },
+    {
+     "f": "Gastrulasyon hangi haftada gerçekleşir?",
+     "b": "Üçüncü hafta.",
+     "hot": true
+    },
+    {
+     "f": "MSS'de miyelini hangi hücre yapar?",
+     "b": "Oligodendrosit.",
+     "hot": true
+    },
+    {
+     "f": "Fertilizasyon en sık nerede olur?",
+     "b": "Uterus tüpünün ampulla bölümünde."
+    },
+    {
+     "f": "Melanositler hangi embriyolojik yapıdan köken alır?",
+     "b": "Nöral krest."
+    },
+    {
+     "f": "Osteoklastlar hangi hücre soyundan köken alır?",
+     "b": "Monosit-makrofaj soyu."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Vücuttaki dört temel doku tipi aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Epitel, bağ, kas ve sinir dokusu",
+      "Epitel, kemik, kan ve kas dokusu",
+      "Bağ, yağ, kıkırdak ve sinir dokusu",
+      "Kas, kemik, kıkırdak ve kan dokusu",
+      "Epitel, yağ, kan ve sinir dokusu"
+     ],
+     "a": 0,
+     "e": "Temel dokular epitel, bağ, kas ve sinir dokusudur; kemik, kıkırdak, kan ve yağ özelleşmiş bağ dokularıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bazal membranın yapısında bulunan kollajen tipi hangisidir?",
+     "o": [
+      "Tip I kollajen",
+      "Tip II kollajen",
+      "Tip IV kollajen",
+      "Tip III kollajen",
+      "Tip V kollajen"
+     ],
+     "a": 2,
+     "e": "Tip IV kollajen fibril oluşturmaz, ağ yapısıyla bazal laminanın temelini oluşturur.",
+     "l": 1
+    },
+    {
+     "q": "İdrar kesesinin iç yüzünü örten epitel tipi hangisidir?",
+     "o": [
+      "Tek katlı yassı epitel",
+      "Çok katlı yassı keratinize epitel",
+      "Yalancı çok katlı silyalı epitel",
+      "Tek katlı prizmatik epitel",
+      "Değişici (transizyonel) epitel"
+     ],
+     "a": 4,
+     "e": "Ürotelyum olarak da bilinen değişici epitel, kesenin dolup boşalmasına uyum sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Merkezi sinir sisteminde miyelin kılıfı oluşturan hücre hangisidir?",
+     "o": [
+      "Schwann hücresi",
+      "Oligodendrosit",
+      "Astrosit",
+      "Mikroglia",
+      "Ependim hücresi"
+     ],
+     "a": 1,
+     "e": "MSS'de miyelini oligodendrositler, periferik sinir sisteminde Schwann hücreleri yapar.",
+     "l": 1
+    },
+    {
+     "q": "Fertilizasyon (döllenme) en sık olarak nerede gerçekleşir?",
+     "o": [
+      "Uterus kavitesinde",
+      "Overde",
+      "Serviks kanalında",
+      "Uterus tüpünün intramural bölümünde",
+      "Uterus tüpünün ampulla bölümünde"
+     ],
+     "a": 4,
+     "e": "Döllenme genellikle tüpün en geniş bölümü olan ampullada gerçekleşir.",
+     "l": 1
+    },
+    {
+     "q": "Kemik dokusunu yıkan (rezorbe eden) hücre hangisidir?",
+     "o": [
+      "Osteoblast",
+      "Osteosit",
+      "Kondrosit",
+      "Osteoklast",
+      "Fibroblast"
+     ],
+     "a": 3,
+     "e": "Osteoklastlar çok çekirdekli, monosit-makrofaj kökenli kemik yıkıcı hücrelerdir.",
+     "l": 1
+    },
+    {
+     "q": "Gelişim sırasında atmaya başlayan ilk organ hangisidir?",
+     "o": [
+      "Beyin",
+      "Karaciğer",
+      "Böbrek",
+      "Kalp",
+      "Akciğer"
+     ],
+     "a": 3,
+     "e": "Kalp yaklaşık dördüncü haftada kasılmaya başlar ve embriyonun ilk çalışan organıdır.",
+     "l": 1
+    },
+    {
+     "q": "Gastrulasyon ve üç germ yaprağının oluşumu gelişimin hangi haftasında gerçekleşir?",
+     "o": [
+      "Birinci hafta",
+      "İkinci hafta",
+      "Üçüncü hafta",
+      "Beşinci hafta",
+      "Sekizinci hafta"
+     ],
+     "a": 2,
+     "e": "Üçüncü haftada primitif çizgi oluşur ve gastrulasyonla ektoderm, mezoderm ve endoderm ortaya çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Embriyonik gelişimin ikinci haftasında oluşan germ diski hangi yapıdadır?",
+     "o": [
+      "Üç tabakalı (trilaminer)",
+      "Tek tabakalı (morula)",
+      "Nöral tüp",
+      "İki tabakalı (bilaminer): epiblast ve hipoblast",
+      "Somitler"
+     ],
+     "a": 3,
+     "e": "İkinci hafta 'ikiler haftası' olarak da bilinir; epiblast ve hipoblasttan oluşan bilaminer disk oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Teratojenlere en duyarlı gelişim dönemi hangisidir?",
+     "o": [
+      "Fertilizasyondan sonraki ilk iki hafta",
+      "Fetal dönemin son trimesteri",
+      "Doğum sonrası ilk ay",
+      "Embriyonik dönem (3-8. haftalar)",
+      "Gebeliğin 30-36. haftaları"
+     ],
+     "a": 3,
+     "e": "Organogenezin gerçekleştiği 3-8. haftalar yapısal malformasyonlar açısından en kritik dönemdir.",
+     "l": 2
+    },
+    {
+     "q": "Hiyalin kıkırdağın matriksinde baskın olan kollajen tipi hangisidir?",
+     "o": [
+      "Tip II kollajen",
+      "Tip I kollajen",
+      "Tip III kollajen",
+      "Tip IV kollajen",
+      "Tip VII kollajen"
+     ],
+     "a": 0,
+     "e": "Hiyalin ve elastik kıkırdakta tip II kollajen baskındır.",
+     "l": 2
+    },
+    {
+     "q": "Kemik, tendon ve deride en bol bulunan kollajen tipi hangisidir?",
+     "o": [
+      "Tip II kollajen",
+      "Tip III kollajen",
+      "Tip I kollajen",
+      "Tip IV kollajen",
+      "Tip X kollajen"
+     ],
+     "a": 2,
+     "e": "Tip I kollajen vücutta en bol bulunan kollajen tipidir; kemik, tendon ve dermiste yoğundur.",
+     "l": 2
+    },
+    {
+     "q": "Kulak kepçesi ve epiglotun iskeletini oluşturan kıkırdak tipi hangisidir?",
+     "o": [
+      "Hiyalin kıkırdak",
+      "Elastik kıkırdak",
+      "Fibröz kıkırdak",
+      "Kalsifiye kıkırdak",
+      "Kemikleşmiş kıkırdak"
+     ],
+     "a": 1,
+     "e": "Elastik lifler içeren elastik kıkırdak kulak kepçesi ve epiglotta bulunur.",
+     "l": 2
+    },
+    {
+     "q": "İntervertebral disklerin anulus fibrozusunda ve simfizis pubiste bulunan kıkırdak tipi hangisidir?",
+     "o": [
+      "Hiyalin kıkırdak",
+      "Elastik kıkırdak",
+      "Fibröz kıkırdak",
+      "Retiküler kıkırdak",
+      "Eklem kıkırdağı"
+     ],
+     "a": 2,
+     "e": "Fibröz kıkırdak yoğun tip I kollajen içerir ve gerilmeye dayanıklıdır.",
+     "l": 2
+    },
+    {
+     "q": "Trakea ve bronşları döşeyen epitel tipi hangisidir?",
+     "o": [
+      "Tek katlı yassı epitel",
+      "Değişici epitel",
+      "Çok katlı yassı keratinize epitel",
+      "Yalancı çok katlı silyalı prizmatik epitel",
+      "Tek katlı kübik epitel"
+     ],
+     "a": 3,
+     "e": "Solunum yolu epiteli goblet hücreleri içeren yalancı çok katlı silyalı epiteldir.",
+     "l": 2
+    },
+    {
+     "q": "Özofagusun iç yüzünü döşeyen epitel tipi hangisidir?",
+     "o": [
+      "Tek katlı prizmatik epitel",
+      "Çok katlı yassı keratinize olmayan epitel",
+      "Değişici epitel",
+      "Yalancı çok katlı silyalı epitel",
+      "Çok katlı yassı keratinize epitel"
+     ],
+     "a": 1,
+     "e": "Ağız, özofagus ve vajina sürtünmeye dayanıklı keratinize olmayan çok katlı yassı epitelle döşelidir.",
+     "l": 2
+    },
+    {
+     "q": "Kalp kası hücrelerini birbirine bağlayan ve uyarının hızla yayılmasını sağlayan yapı hangisidir?",
+     "o": [
+      "Z çizgisi",
+      "Ranvier boğumu",
+      "İnterkalar disk",
+      "T tübülü",
+      "Bazal membran"
+     ],
+     "a": 2,
+     "e": "Kalp kası hücreleri gap junction ve desmozom içeren interkalar disklerle birbirine bağlanır.",
+     "l": 2
+    },
+    {
+     "q": "Merkezi sinir sisteminin makrofajları olarak kabul edilen glia hücresi hangisidir?",
+     "o": [
+      "Astrosit",
+      "Oligodendrosit",
+      "Ependim hücresi",
+      "Schwann hücresi",
+      "Mikroglia"
+     ],
+     "a": 4,
+     "e": "Mikroglialar MSS'de fagositoz yapan, bağışıklık görevli glia hücreleridir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi nöral krest kökenli değildir?",
+     "o": [
+      "Melanositler",
+      "Adrenal korteks",
+      "Adrenal medulla",
+      "Schwann hücreleri",
+      "Odontoblastlar"
+     ],
+     "a": 1,
+     "e": "Adrenal korteks mezoderm kökenlidir; adrenal medulla, melanositler, Schwann hücreleri ve odontoblastlar nöral krestten gelişir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi endoderm kökenli bir yapıdır?",
+     "o": [
+      "Epidermis",
+      "İskelet kası",
+      "Göz lensi",
+      "Karaciğer hepatositleri",
+      "Böbrek nefronları"
+     ],
+     "a": 3,
+     "e": "Endoderm sindirim kanalı epiteli ile karaciğer, pankreas ve solunum yolu epitelini oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Diş minesi hangi germ yaprağından köken alır?",
+     "o": [
+      "Mezoderm",
+      "Ektoderm",
+      "Endoderm",
+      "Nöral krest",
+      "Ekstraembriyonik mezoderm"
+     ],
+     "a": 1,
+     "e": "Mineyi yapan ameloblastlar oral ektodermden köken alır.",
+     "l": 2
+    },
+    {
+     "q": "Tiroid bezinin parafoliküler (C) hücreleri hangi embriyolojik yapıdan köken alır?",
+     "o": [
+      "Nöral krest",
+      "Endoderm (tiroid divertikülü)",
+      "Paraksiyal mezoderm",
+      "Yüzey ektodermi",
+      "Notokord"
+     ],
+     "a": 0,
+     "e": "Kalsitonin salgılayan C hücreleri nöral krestten köken alır; folikül hücreleri ise endodermaldir.",
+     "l": 3
+    },
+    {
+     "q": "Erişkinde intervertebral diskin nucleus pulposus'u hangi embriyonik yapının kalıntısıdır?",
+     "o": [
+      "Notokord",
+      "Nöral tüp",
+      "Primitif çizgi",
+      "Somit",
+      "Allantois"
+     ],
+     "a": 0,
+     "e": "Notokord omurga gövdeleri arasında kalan bölümlerde nucleus pulposus olarak devam eder.",
+     "l": 3
+    },
+    {
+     "q": "Gebeliğin erken döneminde hCG hormonunu salgılayan yapı hangisidir?",
+     "o": [
+      "Sitotrofoblast",
+      "Epiblast",
+      "Hipoblast",
+      "Amniyon",
+      "Sinsityotrofoblast"
+     ],
+     "a": 4,
+     "e": "hCG sinsityotrofoblast tarafından salgılanır ve korpus luteumun devamlılığını sağlar.",
+     "l": 3
+    },
+    {
+     "q": "Talidomid kullanımına bağlı olarak tarihsel olarak görülen tipik malformasyon hangisidir?",
+     "o": [
+      "Fokomeli (ekstremite gelişim kusuru)",
+      "Yarık damak",
+      "Nöral tüp defekti",
+      "Fetal alkol sendromu",
+      "Konjenital katarakt"
+     ],
+     "a": 0,
+     "e": "Talidomid organogenez döneminde alındığında ekstremitelerin gelişmemesi (fokomeli) gibi ağır kusurlara yol açmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Germ yaprakları ve türevleri ile ilgili aşağıdaki eşleştirmelerden hangileri doğrudur?\nI. Ektoderm – epidermis\nII. Mezoderm – iskelet kası\nIII. Endoderm – pankreas epiteli",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Epidermis ektodermden, iskelet kası mezodermden, pankreas epiteli endodermden gelişir; üçü de doğrudur.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Kıkırdak dokusuyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Kan damarı içermez.\nII. Beslenmesini çoğunlukla perikondriyumdan difüzyonla sağlar.\nIII. Matriksinde mineralize hidroksiapatit kristalleri baskındır.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Kıkırdak damarsızdır ve perikondriyumdan difüzyonla beslenir; mineralize matriks kemiğin özelliğidir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Nöral tüp defektlerinin önlenmesinde gebelik öncesi dönemden itibaren önerilen vitamin desteği hangisidir?",
+     "o": [
+      "A vitamini",
+      "K vitamini",
+      "Folik asit",
+      "C vitamini",
+      "E vitamini"
+     ],
+     "a": 2,
+     "e": "Gebelik öncesinden başlanan folik asit desteği nöral tüp defekti riskini belirgin şekilde azaltır.",
+     "l": 1
+    },
+    {
+     "q": "Plasentanın maternal (anne) bölümünü oluşturan yapı hangisidir?",
+     "o": [
+      "Desidua bazalis",
+      "Koryon frondozum",
+      "Amniyon",
+      "Desidua kapsülaris",
+      "Koryon leve"
+     ],
+     "a": 0,
+     "e": "Plasentanın fetal kısmı koryon frondozum, maternal kısmı desidua bazalistir.",
+     "l": 3
+    },
+    {
+     "q": "Bağ dokusunun en yaygın hücresi olan ve kollajen lifleri üreten hücre hangisidir?",
+     "o": [
+      "Makrofaj",
+      "Mast hücresi",
+      "Plazma hücresi",
+      "Adiposit",
+      "Fibroblast"
+     ],
+     "a": 4,
+     "e": "Fibroblastlar bağ dokusunun lif ve ara maddesini sentezleyen temel hücrelerdir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "tip_dis",
+   "title": "Diş Hekimliği Temel Bilimleri (DUS)",
+   "minutes": 7,
+   "summary": [
+    [
+     "Diş sayısı ve numaralama",
+     "Süt dişleri toplam 20, daimi dişler toplam 32 adettir. Süt dişlenmesinde premolar ve üçüncü molar bulunmaz. FDI (iki rakamlı) sistemde ilk rakam bölgeyi, ikinci rakam dişi belirtir: daimi dişlerde 1-4, süt dişlerinde 5-8 bölge numaraları kullanılır. Örneğin 11 üst sağ daimi santral kesici, 36 alt sol daimi birinci büyük azıdır."
+    ],
+    [
+     "Sürme zamanları",
+     "İlk süren süt dişi genellikle alt santral kesicidir (yaklaşık 6. ay). İlk süren daimi diş genellikle birinci büyük azıdır (yaklaşık 6 yaş, 'altı yaş dişi'). Üçüncü molarlar (yirmi yaş dişleri) en geç süren ve en sık gömülü kalan dişlerdir."
+    ],
+    [
+     "Diş dokuları",
+     "Mine vücudun en sert dokusudur; ameloblastlarca yapılır ve sürmeden sonra yenilenmez. Dentin odontoblastlarca yapılır ve dişin ana kütlesini oluşturur; odontoblastlar yaşam boyu sekonder dentin yapabilir. Pulpa damar ve sinir içeren yumuşak dokudur. Sement kök yüzeyini örter ve periodontal ligamanın tutunmasını sağlar."
+    ],
+    [
+     "Diş morfolojisi",
+     "Daimi dişlenmede her yarım çenede 2 kesici, 1 kanin, 2 premolar ve 3 molar bulunur. Kaninler en uzun köklü dişlerdir; üst kanin ağızdaki en uzun dişlerden biridir. Üst birinci molar genellikle üç köklü (iki bukkal, bir palatinal), alt birinci molar genellikle iki köklüdür (mezial ve distal). Üst birinci molarda bulunabilen ek tüberkül Carabelli tüberkülüdür."
+    ],
+    [
+     "Ağız mikrobiyolojisi ve çürük",
+     "Diş çürüğünün başlıca etkeni Streptococcus mutans'tır; sukrozdan ekstrasellüler polisakkarit üretir ve asit oluşturur. Laktobasiller çürüğün ilerlemesinde rol oynar. Çürük oluşumu için duyarlı diş, mikroorganizma, fermente olabilen karbonhidrat ve zaman gereklidir. Florür mineyi asit çözünürlüğüne karşı daha dirençli hâle getirir (florapatit oluşumu) ve remineralizasyonu destekler."
+    ],
+    [
+     "Periodontal hastalıklar",
+     "Gingivitis yalnızca dişetini etkileyen, geri dönüşümlü inflamasyondur. Periodontitis ataşman ve alveol kemiği kaybıyla seyreder. Porphyromonas gingivalis kronik periodontitisle, Aggregatibacter actinomycetemcomitans agresif (lokalize) periodontitisle ilişkilendirilen başlıca bakterilerdir. Dental plak bir biyofilm yapısıdır."
+    ],
+    [
+     "Dental materyaller",
+     "Amalgam gümüş, kalay, bakır gibi alaşımların civa ile karıştırılmasıyla elde edilir. Kompozit rezinler ışıkla polimerize olur ve polimerizasyon büzülmesi gösterir. Cam iyonomer simanlar dişe kimyasal olarak bağlanır ve florür salar. Kalsiyum hidroksit pulpa kuafajında kullanılan klasik materyaldir; MTA (mineral trioksit agregat) kuafaj, perforasyon onarımı ve apeksifikasyonda kullanılır."
+    ],
+    [
+     "Ağız anatomisi ve anestezi",
+     "Alt çene dişlerinin duyusu n. alveolaris inferior (V3), üst çene dişlerinin duyusu superior alveoler sinirler (V2) ile sağlanır. Alt molarların anestezisinde inferior alveoler sinir bloğu uygulanır. Tükürük bezlerinden parotis bezi saf seröz salgı yapar; kanalı (Stenon) üst ikinci molar hizasında yanak mukozasına açılır. Submandibular bezin kanalı Wharton kanalıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Süt dişi 20, daimi diş 32; süt dişlenmesinde premolar yok.",
+    "FDI: daimi bölgeler 1-4, süt 5-8; 11 = üst sağ daimi santral kesici.",
+    "İlk süren süt dişi: alt santral kesici; ilk süren daimi diş: birinci molar (6 yaş).",
+    "Mine: ameloblast (yenilenmez); dentin: odontoblast.",
+    "Çürüğün başlıca etkeni: Streptococcus mutans.",
+    "Cam iyonomer: kimyasal bağlanma + florür salınımı.",
+    "Alt dişlerin duyusu: n. alveolaris inferior (V3).",
+    "Stenon kanalı: parotis; Wharton kanalı: submandibular bez."
+   ],
+   "haps": [
+    {
+     "f": "Daimi dişlenmede toplam diş sayısı kaçtır?",
+     "b": "32.",
+     "hot": true
+    },
+    {
+     "f": "Diş çürüğünün başlıca etkeni hangi bakteridir?",
+     "b": "Streptococcus mutans.",
+     "hot": true
+    },
+    {
+     "f": "Mineyi hangi hücreler yapar?",
+     "b": "Ameloblastlar.",
+     "hot": true
+    },
+    {
+     "f": "FDI sisteminde 36 numaralı diş hangisidir?",
+     "b": "Alt sol daimi birinci büyük azı (molar)."
+    },
+    {
+     "f": "Dişe kimyasal bağlanan ve florür salan siman hangisidir?",
+     "b": "Cam iyonomer siman."
+    },
+    {
+     "f": "Parotis bezinin kanalı nedir?",
+     "b": "Stenon kanalı."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Süt dişlenmesinde toplam kaç diş bulunur?",
+     "o": [
+      "24",
+      "28",
+      "32",
+      "16",
+      "20"
+     ],
+     "a": 4,
+     "e": "Süt dişlenmesi her çenede 10 olmak üzere toplam 20 dişten oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Daimi dişlenmede toplam diş sayısı kaçtır?",
+     "o": [
+      "28",
+      "30",
+      "32",
+      "36",
+      "24"
+     ],
+     "a": 2,
+     "e": "Daimi dişlenmede her yarım çenede 8, toplamda 32 diş bulunur.",
+     "l": 1
+    },
+    {
+     "q": "Diş çürüğünün oluşumunda başlıca rol oynayan bakteri hangisidir?",
+     "o": [
+      "Porphyromonas gingivalis",
+      "Staphylococcus aureus",
+      "Streptococcus mutans",
+      "Escherichia coli",
+      "Treponema denticola"
+     ],
+     "a": 2,
+     "e": "S. mutans sukrozdan yapışkan polisakkarit ve asit üreterek çürüğü başlatır.",
+     "l": 1
+    },
+    {
+     "q": "Vücudun en sert dokusu hangisidir?",
+     "o": [
+      "Dentin",
+      "Sement",
+      "Diş minesi",
+      "Kortikal kemik",
+      "Hiyalin kıkırdak"
+     ],
+     "a": 2,
+     "e": "Mine en yüksek mineral oranına sahip olduğu için vücudun en sert dokusudur.",
+     "l": 1
+    },
+    {
+     "q": "Mineyi oluşturan hücreler hangileridir?",
+     "o": [
+      "Ameloblastlar",
+      "Odontoblastlar",
+      "Sementoblastlar",
+      "Osteoblastlar",
+      "Fibroblastlar"
+     ],
+     "a": 0,
+     "e": "Mine ameloblastlarca yapılır; diş sürdükten sonra ameloblastlar kaybolduğu için mine yenilenmez.",
+     "l": 1
+    },
+    {
+     "q": "Süt dişlenmesinde bulunmayan diş grubu hangisidir?",
+     "o": [
+      "Santral kesiciler",
+      "Premolarlar (küçük azılar)",
+      "Lateral kesiciler",
+      "Kaninler",
+      "Molarlar"
+     ],
+     "a": 1,
+     "e": "Süt dişlenmesinde kesici, kanin ve molar bulunur; premolarlar yalnızca daimi dişlenmede vardır.",
+     "l": 1
+    },
+    {
+     "q": "Genellikle ilk süren daimi diş hangisidir?",
+     "o": [
+      "Santral kesici",
+      "Kanin",
+      "Birinci premolar",
+      "İkinci molar",
+      "Birinci büyük azı (birinci molar)"
+     ],
+     "a": 4,
+     "e": "Birinci molarlar yaklaşık 6 yaşında sürer ve 'altı yaş dişi' olarak bilinir.",
+     "l": 1
+    },
+    {
+     "q": "En sık gömülü kalan diş hangisidir?",
+     "o": [
+      "Üst santral kesici",
+      "Alt kanin",
+      "Birinci premolar",
+      "Üçüncü molar (yirmi yaş dişi)",
+      "Birinci molar"
+     ],
+     "a": 3,
+     "e": "Üçüncü molarlar en geç süren dişlerdir ve en sık gömülü kalan dişlerdir.",
+     "l": 1
+    },
+    {
+     "q": "FDI diş numaralama sisteminde 11 numaralı diş hangisidir?",
+     "o": [
+      "Üst sol daimi santral kesici",
+      "Alt sağ daimi santral kesici",
+      "Üst sağ süt santral kesici",
+      "Üst sağ daimi santral kesici",
+      "Alt sol daimi santral kesici"
+     ],
+     "a": 3,
+     "e": "FDI sisteminde 1. bölge üst sağ daimi dişleri gösterir; ikinci rakam 1 santral kesicidir.",
+     "l": 2
+    },
+    {
+     "q": "FDI sisteminde 36 numaralı diş hangisidir?",
+     "o": [
+      "Üst sol daimi birinci molar",
+      "Alt sol daimi birinci molar",
+      "Alt sağ daimi birinci molar",
+      "Alt sol süt birinci molar",
+      "Alt sol daimi ikinci premolar"
+     ],
+     "a": 1,
+     "e": "3. bölge alt sol daimi dişleri, 6 ise birinci moları gösterir.",
+     "l": 2
+    },
+    {
+     "q": "FDI sisteminde süt dişleri için kullanılan bölge (kadran) numaraları hangileridir?",
+     "o": [
+      "5, 6, 7, 8",
+      "1, 2, 3, 4",
+      "9, 10, 11, 12",
+      "0, 1, 2, 3",
+      "A, B, C, D"
+     ],
+     "a": 0,
+     "e": "FDI'da daimi dişler 1-4, süt dişleri 5-8 bölge numaralarıyla gösterilir.",
+     "l": 2
+    },
+    {
+     "q": "FDI sisteminde 48 numaralı diş hangisidir?",
+     "o": [
+      "Alt sağ daimi üçüncü molar",
+      "Üst sağ daimi üçüncü molar",
+      "Alt sol daimi üçüncü molar",
+      "Alt sağ süt ikinci molar",
+      "Üst sol daimi üçüncü molar"
+     ],
+     "a": 0,
+     "e": "4. bölge alt sağ daimi dişleri, 8 ise üçüncü moları gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Dentini oluşturan ve yaşam boyu sekonder dentin yapabilen hücreler hangileridir?",
+     "o": [
+      "Ameloblastlar",
+      "Odontoblastlar",
+      "Sementoblastlar",
+      "Osteoklastlar",
+      "Fibroblastlar"
+     ],
+     "a": 1,
+     "e": "Odontoblastlar pulpanın çevresinde bulunur ve yaşam boyu dentin üretebilir.",
+     "l": 2
+    },
+    {
+     "q": "Üst birinci molar dişte bulunabilen ek tüberkülün adı nedir?",
+     "o": [
+      "Paramolar tüberkül",
+      "Talon tüberkülü",
+      "Cingulum",
+      "Carabelli tüberkülü",
+      "Mamelon"
+     ],
+     "a": 3,
+     "e": "Carabelli tüberkülü üst birinci molarların meziopalatinal tüberkülünde görülebilen ek tüberküldür.",
+     "l": 2
+    },
+    {
+     "q": "Üst birinci molar dişin tipik kök sayısı ve yerleşimi hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Üç kök: iki bukkal, bir palatinal",
+      "İki kök: mezial ve distal",
+      "Tek kök",
+      "Dört kök: iki bukkal, iki palatinal",
+      "Üç kök: iki lingual, bir bukkal"
+     ],
+     "a": 0,
+     "e": "Üst birinci molar genellikle mezio-bukkal, disto-bukkal ve palatinal olmak üzere üç köklüdür.",
+     "l": 2
+    },
+    {
+     "q": "Alt birinci molar dişin tipik kök yapısı hangisidir?",
+     "o": [
+      "Üç kök: iki bukkal, bir lingual",
+      "Tek kök",
+      "İki kök: bukkal ve lingual",
+      "İki kök: mezial ve distal",
+      "Dört kök"
+     ],
+     "a": 3,
+     "e": "Alt molarlar tipik olarak mezial ve distal olmak üzere iki köklüdür.",
+     "l": 2
+    },
+    {
+     "q": "Dişe kimyasal olarak bağlanan ve florür salımı yapan restoratif materyal hangisidir?",
+     "o": [
+      "Amalgam",
+      "Kompozit rezin",
+      "Çinko fosfat siman",
+      "Cam iyonomer siman",
+      "Altın inley"
+     ],
+     "a": 3,
+     "e": "Cam iyonomer simanlar mine ve dentine kimyasal bağlanır ve florür salar.",
+     "l": 2
+    },
+    {
+     "q": "Işıkla polimerize olan ve polimerizasyon büzülmesi gösteren restoratif materyal hangisidir?",
+     "o": [
+      "Amalgam",
+      "Kompozit rezin",
+      "Cam iyonomer siman (geleneksel)",
+      "Çinko oksit öjenol",
+      "Kalsiyum hidroksit"
+     ],
+     "a": 1,
+     "e": "Işıkla sertleşen kompozit rezinlerde polimerizasyon sırasında hacimsel büzülme görülür.",
+     "l": 2
+    },
+    {
+     "q": "Alt çene dişlerinin duyusunu sağlayan sinir hangisidir?",
+     "o": [
+      "N. alveolaris superior posterior",
+      "N. facialis",
+      "N. infraorbitalis",
+      "N. palatinus major",
+      "N. alveolaris inferior"
+     ],
+     "a": 4,
+     "e": "Alt dişlerin duyusu n. mandibularis'in (V3) dalı olan n. alveolaris inferior ile sağlanır.",
+     "l": 2
+    },
+    {
+     "q": "Parotis bezinin boşaltım kanalı olan Stenon kanalı ağız içinde nereye açılır?",
+     "o": [
+      "Ağız tabanında dil frenulumunun yanına",
+      "Üst ikinci molar hizasında yanak mukozasına",
+      "Sert damağa",
+      "Alt kesicilerin lingualine",
+      "Yumuşak damağa"
+     ],
+     "a": 1,
+     "e": "Stenon kanalı üst ikinci molar karşısındaki yanak mukozasında açılır.",
+     "l": 2
+    },
+    {
+     "q": "Kronik periodontitisle en çok ilişkilendirilen anaerob bakteri hangisidir?",
+     "o": [
+      "Porphyromonas gingivalis",
+      "Streptococcus mutans",
+      "Lactobacillus acidophilus",
+      "Streptococcus salivarius",
+      "Candida albicans"
+     ],
+     "a": 0,
+     "e": "P. gingivalis kronik periodontitiste dokulara zarar veren başlıca periodontal patojenlerdendir.",
+     "l": 2
+    },
+    {
+     "q": "Gingivitis ile periodontitis arasındaki temel fark aşağıdakilerden hangisidir?",
+     "o": [
+      "Gingivitiste alveol kemiği kaybı vardır.",
+      "Periodontitis her zaman geri dönüşümlüdür.",
+      "Periodontitiste ataşman ve alveol kemiği kaybı vardır.",
+      "Gingivitis yalnızca çocuklarda görülür.",
+      "Periodontitiste dişeti inflamasyonu bulunmaz."
+     ],
+     "a": 2,
+     "e": "Gingivitis yalnızca dişetini etkileyen geri dönüşümlü inflamasyondur; periodontitiste destek doku ve kemik kaybı olur.",
+     "l": 2
+    },
+    {
+     "q": "Florürün çürüğe karşı koruyucu etkisinin temel mekanizması hangisidir?",
+     "o": [
+      "Tükürük salgısını tamamen durdurması",
+      "Dişeti kan akımını artırması",
+      "Dentin tübüllerini genişletmesi",
+      "Pulpada yeni sinir lifi oluşturması",
+      "Mineyi asitlere karşı daha dirençli hâle getirmesi ve remineralizasyonu desteklemesi"
+     ],
+     "a": 4,
+     "e": "Florür florapatit oluşumunu ve remineralizasyonu destekler, mineyi asit çözünürlüğüne karşı dirençli kılar.",
+     "l": 2
+    },
+    {
+     "q": "Lokalize agresif periodontitis ile en çok ilişkilendirilen bakteri hangisidir?",
+     "o": [
+      "Aggregatibacter actinomycetemcomitans",
+      "Streptococcus mutans",
+      "Lactobacillus casei",
+      "Actinomyces naeslundii",
+      "Veillonella parvula"
+     ],
+     "a": 0,
+     "e": "A. actinomycetemcomitans özellikle genç bireylerdeki lokalize agresif periodontitiste öne çıkan patojendir.",
+     "l": 3
+    },
+    {
+     "q": "Süt dişlerinin genel sürme sırası aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Santral kesici – lateral kesici – kanin – birinci molar – ikinci molar",
+      "Birinci molar – santral kesici – lateral kesici – kanin – ikinci molar",
+      "Kanin – santral kesici – lateral kesici – birinci molar – ikinci molar",
+      "Santral kesici – kanin – lateral kesici – birinci molar – ikinci molar",
+      "Santral kesici – lateral kesici – birinci molar – kanin – ikinci molar"
+     ],
+     "a": 4,
+     "e": "Süt dişlenmesinde birinci süt molar, süt kaninden önce sürer.",
+     "l": 3
+    },
+    {
+     "q": "Kök gelişiminde kökün şeklini ve sayısını belirleyen yapı hangisidir?",
+     "o": [
+      "Dental papilla",
+      "Mine organının yıldızsı retikulumu",
+      "Hertwig epitelyal kök kını",
+      "Dental lamina",
+      "Gubernakular kanal"
+     ],
+     "a": 2,
+     "e": "Hertwig epitelyal kök kını kök şeklini belirler ve kök dentininin oluşumunu yönlendirir.",
+     "l": 3
+    },
+    {
+     "q": "Kompozit restorasyonun altına kaide olarak çinko oksit öjenol kullanılması neden önerilmez?",
+     "o": [
+      "Çinko oksit öjenol florür salgılar.",
+      "Öjenol kompozitin rengini kalıcı olarak beyazlatır.",
+      "Çinko oksit öjenol ışıkla sertleşir.",
+      "Öjenol kompozit rezinin polimerizasyonunu engeller.",
+      "Öjenol dentine kimyasal bağlanmayı artırır."
+     ],
+     "a": 3,
+     "e": "Öjenol serbest radikal polimerizasyonunu inhibe eder; bu yüzden rezin materyallerle birlikte kullanımı sakıncalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Dentin ve pulpa dokusunun gelişiminde rol oynayan odontoblastlar hangi embriyolojik kaynaktan gelişir?",
+     "o": [
+      "Oral ektoderm",
+      "Endoderm",
+      "Paraksiyal mezoderm",
+      "Notokord",
+      "Nöral krest kökenli ektomezenkim"
+     ],
+     "a": 4,
+     "e": "Dental papilla ve odontoblastlar nöral krest kökenli ektomezenkimden gelişir; mine ise ektodermaldir.",
+     "l": 3
+    },
+    {
+     "q": "Pulpa kuafajında kullanılan materyallerle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Kalsiyum hidroksit yüksek pH'ı sayesinde antibakteriyeldir.\nII. MTA perforasyon onarımında kullanılabilir.\nIII. Amalgam doğrudan pulpa kuafaj materyali olarak tercih edilir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Kalsiyum hidroksit ve MTA kuafajda kullanılan biyouyumlu materyallerdir; amalgam kuafaj materyali değildir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Submandibular bezin boşaltım kanalının adı nedir?",
+     "o": [
+      "Stenon kanalı",
+      "Wharton kanalı",
+      "Bartholin kanalı",
+      "Rivinus kanalları",
+      "Ductus thoracicus"
+     ],
+     "a": 1,
+     "e": "Submandibular bezin kanalı Wharton kanalıdır ve ağız tabanında dil altı karunkulasına açılır.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}

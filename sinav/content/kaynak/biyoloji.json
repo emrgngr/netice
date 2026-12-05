@@ -1,0 +1,3971 @@
+{
+ "id": "biyoloji",
+ "name": "Biyoloji",
+ "color": "0xFF65A30D",
+ "topics": [
+  {
+   "id": "biy_canlilarin_ortak",
+   "title": "Canlıların Ortak Özellikleri ve Temel Bileşenler",
+   "minutes": 7,
+   "summary": [
+    [
+     "Canlıların ortak özellikleri",
+     "Tüm canlılar hücreden oluşur; beslenir, solunum yaparak enerji üretir (ATP), metabolizmaya sahiptir, uyarılara tepki verir, homeostazi (iç dengeyi) sağlar, boşaltım yapar, büyür-gelişir, çoğalır ve kalıtsal bilgi olarak DNA taşır. Hareket bütün canlılar için ortak bir özellik değildir. Metabolizma yapım (anabolizma) ve yıkım (katabolizma) tepkimelerinin toplamıdır."
+    ],
+    [
+     "Hücreler ve organizasyon",
+     "Canlılık özelliği gösteren en küçük birim hücredir. Çok hücreli canlılarda organizasyon hücre → doku → organ → sistem → organizma şeklindedir. Virüsler hücresel yapıda değildir; ancak canlı bir hücre içinde çoğalabilir, kendi başlarına metabolizmaları yoktur."
+    ],
+    [
+     "Su",
+     "Su hücrenin en bol bulunan inorganik bileşenidir. Polar yapısı ve hidrojen bağları sayesinde iyi bir çözücüdür, öz ısısı yüksektir ve vücut sıcaklığının dengelenmesine yardım eder. Hidroliz tepkimelerinde harcanır, dehidrasyon sentezinde açığa çıkar. Yaş ilerledikçe ve metabolizma yavaşladıkça vücuttaki su oranı genellikle azalır."
+    ],
+    [
+     "Mineraller",
+     "Mineraller inorganik maddelerdir; sindirilmeden emilir, enerji vermez. Kalsiyum kemik-diş yapısı ve kanın pıhtılaşmasında, demir hemoglobin yapısında, iyot tiroksin hormonunun yapısında, sodyum ve potasyum sinir iletiminde, magnezyum klorofil yapısında görev alır. Asitlik-bazlık (pH) dengesinde tampon sistemleri rol oynar."
+    ],
+    [
+     "Karbonhidratlar",
+     "C, H ve O'dan oluşur; hücrenin öncelikli enerji kaynağıdır. Monosakkaritler: glikoz, fruktoz, galaktoz (altı karbonlu); riboz ve deoksiriboz (beş karbonlu). Disakkaritler: maltoz (glikoz+glikoz), sükroz (glikoz+fruktoz), laktoz (glikoz+galaktoz). Polisakkaritler: nişasta (bitkilerde depo), glikojen (hayvan ve mantarlarda depo), selüloz (bitki hücre çeperi), kitin (mantar çeperi, eklem bacaklı dış iskeleti). İki monomer glikozit bağıyla bağlanırken bir molekül su açığa çıkar."
+    ],
+    [
+     "Lipitler",
+     "Suda çözünmeyen, organik çözücülerde çözünen moleküllerdir. Nötr yağlar 1 gliserol ve 3 yağ asidinden ester bağlarıyla oluşur. Doymuş yağ asitleri oda sıcaklığında genellikle katıdır (hayvansal), doymamış yağ asitleri sıvıdır (bitkisel). Fosfolipitler hücre zarının temel yapısını oluşturur. Steroitler (kolesterol, eşey hormonları, D vitamini öncüsü) da lipittir. Lipitler birim kütle başına karbonhidrat ve proteinlerden daha fazla enerji verir."
+    ],
+    [
+     "Proteinler ve enzimler",
+     "Proteinlerin yapı birimi amino asitlerdir (20 çeşit); amino asitler peptit bağıyla bağlanır. Proteinler yapısal, taşıyıcı (hemoglobin), savunma (antikor), hormon (insülin) ve enzim görevleri üstlenir. Enzimler biyolojik katalizörlerdir; aktivasyon enerjisini düşürür, tepkimeden değişmeden çıkar ve tekrar kullanılır, substrata özgüdür. Sıcaklık, pH, substrat ve enzim yoğunluğu, inhibitörler ve aktivatörler enzim hızını etkiler. Yüksek sıcaklık ve aşırı pH proteinlerin yapısını bozar (denatürasyon)."
+    ],
+    [
+     "Vitaminler",
+     "Vitaminler düzenleyicidir, enerji vermez ve sindirilmeden emilir. Yağda çözünenler: A, D, E, K (fazlası depolanabilir). Suda çözünenler: B grubu ve C (fazlası genellikle atılır). Eksiklik örnekleri: A – gece körlüğü, D – raşitizm, C – skorbüt, K – kanın pıhtılaşmasında gecikme, B1 – beriberi."
+    ],
+    [
+     "Nükleik asitler ve ATP",
+     "Nükleik asitlerin yapı birimi nükleotittir: fosfat + beş karbonlu şeker + organik baz. DNA çift zincirlidir, deoksiriboz şekeri ve A, T, G, C bazlarını içerir; kalıtsal bilgiyi taşır. RNA tek zincirlidir, riboz şekeri ve A, U, G, C bazlarını içerir. DNA'da A–T arasında 2, G–C arasında 3 hidrojen bağı bulunur. ATP (adenozin trifosfat) hücrenin doğrudan kullandığı enerji molekülüdür."
+    ]
+   ],
+   "mustKnow": [
+    "Canlılığın en küçük birimi hücredir; virüsler hücresel değildir.",
+    "Hidrolizde su harcanır, dehidrasyon sentezinde su açığa çıkar.",
+    "Sükroz = glikoz + fruktoz; laktoz = glikoz + galaktoz; maltoz = glikoz + glikoz.",
+    "Glikojen hayvan ve mantarlarda, nişasta bitkilerde depo polisakkarittir.",
+    "Nötr yağ = 1 gliserol + 3 yağ asidi (ester bağı).",
+    "Amino asitler peptit bağıyla bağlanır; enzimlerin çoğu proteindir.",
+    "Enzimler aktivasyon enerjisini düşürür, tekrar kullanılabilir ve substrata özgüdür.",
+    "Yağda çözünen vitaminler: A, D, E, K.",
+    "DNA: deoksiriboz + A,T,G,C; RNA: riboz + A,U,G,C."
+   ],
+   "haps": [
+    {
+     "f": "Yaşlılıkta vücuttaki su oranı nasıl değişir?",
+     "b": "Genellikle azalır."
+    },
+    {
+     "f": "Kitin hangi canlılarda bulunur?",
+     "b": "Mantarların hücre çeperinde ve eklem bacaklıların dış iskeletinde."
+    },
+    {
+     "f": "Laktoz hangi monosakkaritlerden oluşur?",
+     "b": "Glikoz + galaktoz."
+    },
+    {
+     "f": "Enzimlerin yapısını bozan iki etken nedir?",
+     "b": "Yüksek sıcaklık ve aşırı pH (denatürasyon)."
+    },
+    {
+     "f": "C vitamini eksikliğinde hangi hastalık görülür?",
+     "b": "Skorbüt (diş eti kanaması)."
+    },
+    {
+     "f": "DNA'da G–C arasında kaç hidrojen bağı vardır?",
+     "b": "Üç hidrojen bağı (A–T arasında iki)."
+    },
+    {
+     "f": "Metabolizmanın yıkım tepkimelerine ne denir?",
+     "b": "Katabolizma (yapım tepkimelerine anabolizma)."
+    },
+    {
+     "f": "Hemoglobinin yapısında hangi mineral vardır?",
+     "b": "Demir."
+    },
+    {
+     "f": "Maltoz hangi monosakkaritlerden oluşur?",
+     "b": "İki glikoz molekülünden."
+    },
+    {
+     "f": "Proteinlerde kaç çeşit amino asit bulunur?",
+     "b": "Yaygın olarak 20 çeşit."
+    },
+    {
+     "f": "K vitamini eksikliğinde ne görülür?",
+     "b": "Kanın pıhtılaşmasında gecikme."
+    },
+    {
+     "f": "DNA ve RNA'da ortak olan bazlar hangileridir?",
+     "b": "Adenin, guanin ve sitozin."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdakilerden hangisi bütün canlılar için ortak bir özellik değildir?",
+     "o": [
+      "Hücreden oluşma",
+      "Yer değiştirme hareketi yapma",
+      "Solunum yaparak enerji üretme",
+      "Uyarılara tepki verme",
+      "Kalıtsal madde olarak DNA taşıma"
+     ],
+     "a": 1,
+     "e": "Bitkiler gibi birçok canlı yer değiştirme hareketi yapmaz; diğer seçenekler tüm canlılarda görülür.",
+     "l": 1
+    },
+    {
+     "q": "Canlılık özelliklerinin tamamını gösterebilen en küçük yapı birimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Organel",
+      "Molekül",
+      "Doku",
+      "Hücre",
+      "Atom"
+     ],
+     "a": 3,
+     "e": "Canlılığın temel yapısal ve işlevsel birimi hücredir; organeller tek başına yaşayamaz.",
+     "l": 1
+    },
+    {
+     "q": "Canlılarda yapım ve yıkım tepkimelerinin tamamına ne ad verilir?",
+     "o": [
+      "Metabolizma",
+      "Homeostazi",
+      "Adaptasyon",
+      "Katabolizma",
+      "Organizasyon"
+     ],
+     "a": 0,
+     "e": "Metabolizma, anabolizma (yapım) ve katabolizma (yıkım) tepkimelerinin toplamıdır.",
+     "l": 2
+    },
+    {
+     "q": "Terleme yoluyla vücut sıcaklığının dengede tutulması canlıların hangi ortak özelliğine örnektir?",
+     "o": [
+      "Büyüme",
+      "Üreme",
+      "Adaptasyon",
+      "Hücresel organizasyon",
+      "Homeostazi"
+     ],
+     "a": 4,
+     "e": "İç ortamın sıcaklık, su ve pH gibi değerlerinin sabit tutulması homeostazidir.",
+     "l": 2
+    },
+    {
+     "q": "Su ile ilgili,\nI. Öz ısısı yüksektir.\nII. Hidroliz tepkimelerinde harcanır.\nIII. Enerji verici bir besindir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Suyun öz ısısı yüksektir ve hidrolizde harcanır; ancak su enerji vermez, düzenleyici bir maddedir.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Monomerlerin birleşerek polimer oluşturduğu dehidrasyon sentezinde aşağıdakilerden hangisi açığa çıkar?",
+     "o": [
+      "Oksijen",
+      "Karbondioksit",
+      "Su",
+      "Glikoz",
+      "Amonyak"
+     ],
+     "a": 2,
+     "e": "Dehidrasyon sentezinde her bağ oluşumunda bir molekül su açığa çıkar; hidrolizde ise su harcanır.",
+     "l": 2
+    },
+    {
+     "q": "Tiroksin hormonunun yapısına katılan mineral aşağıdakilerden hangisidir?",
+     "o": [
+      "Demir",
+      "Kalsiyum",
+      "Magnezyum",
+      "İyot",
+      "Potasyum"
+     ],
+     "a": 3,
+     "e": "Tiroit bezi tiroksin hormonunu iyot kullanarak üretir; iyot eksikliğinde guatr görülebilir.",
+     "l": 1
+    },
+    {
+     "q": "Klorofil molekülünün yapısında bulunan mineral aşağıdakilerden hangisidir?",
+     "o": [
+      "Magnezyum",
+      "Demir",
+      "Sodyum",
+      "İyot",
+      "Kalsiyum"
+     ],
+     "a": 0,
+     "e": "Klorofil molekülünün merkezinde magnezyum bulunur; hemoglobinde ise demir vardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir disakkarittir?",
+     "o": [
+      "Glikoz",
+      "Nişasta",
+      "Sükroz",
+      "Fruktoz",
+      "Glikojen"
+     ],
+     "a": 2,
+     "e": "Sükroz glikoz ve fruktozdan oluşan bir disakkarittir; glikoz ve fruktoz monosakkarit, nişasta ve glikojen polisakkarittir.",
+     "l": 2
+    },
+    {
+     "q": "Laktoz molekülü hidroliz edildiğinde aşağıdaki monosakkarit çiftlerinden hangisi oluşur?",
+     "o": [
+      "Glikoz ve fruktoz",
+      "Glikoz ve glikoz",
+      "Fruktoz ve galaktoz",
+      "Riboz ve deoksiriboz",
+      "Glikoz ve galaktoz"
+     ],
+     "a": 4,
+     "e": "Süt şekeri olan laktoz glikoz ve galaktozdan oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Hayvan ve mantar hücrelerinde depo polisakkarit olarak bulunan molekül aşağıdakilerden hangisidir?",
+     "o": [
+      "Nişasta",
+      "Glikojen",
+      "Selüloz",
+      "Sükroz",
+      "Kitin"
+     ],
+     "a": 1,
+     "e": "Glikojen hayvanlarda karaciğer ve kaslarda, mantarlarda da depo karbonhidrat olarak bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki polisakkaritlerden hangisi insan sindirim sisteminde enzimlerle sindirilemez ancak bağırsak hareketlerine katkı sağlar?",
+     "o": [
+      "Nişasta",
+      "Selüloz",
+      "Glikojen",
+      "Maltoz",
+      "Sükroz"
+     ],
+     "a": 1,
+     "e": "İnsanda selülozu parçalayan enzim yoktur; selüloz lif olarak bağırsak hareketlerini kolaylaştırır.",
+     "l": 3
+    },
+    {
+     "q": "Kitin aşağıdakilerden hangisinde bulunmaz?",
+     "o": [
+      "Mantar hücre çeperi",
+      "Böceklerin dış iskeleti",
+      "Yengeçlerin dış iskeleti",
+      "Bitki hücre çeperi",
+      "Örümceklerin dış iskeleti"
+     ],
+     "a": 3,
+     "e": "Bitki hücre çeperi selülozdan yapılır; kitin mantar çeperinde ve eklem bacaklıların dış iskeletinde bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Bir nötr yağ (trigliserit) molekülünün yapısında aşağıdakilerden hangisi bulunur?",
+     "o": [
+      "Bir gliserol ve üç yağ asidi",
+      "Üç gliserol ve bir yağ asidi",
+      "İki amino asit ve bir gliserol",
+      "Bir glikoz ve üç yağ asidi",
+      "Bir fosfat ve bir şeker"
+     ],
+     "a": 0,
+     "e": "Nötr yağlar bir gliserol ile üç yağ asidinin ester bağlarıyla birleşmesinden oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Doymamış yağ asitleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Oda sıcaklığında genellikle katıdır.",
+      "Çoğunlukla hayvansal kaynaklıdır.",
+      "Yapısında hiç hidrojen bulunmaz.",
+      "Gliserol içermeyen tek lipit türüdür.",
+      "Karbon atomları arasında en az bir çift bağ bulunur."
+     ],
+     "a": 4,
+     "e": "Doymamış yağ asitlerinde karbonlar arasında çift bağ bulunur; bu yağlar oda sıcaklığında genellikle sıvıdır ve bitkisel kaynaklıdır.",
+     "l": 3
+    },
+    {
+     "q": "Hücre zarının temel yapısını oluşturan lipit çeşidi aşağıdakilerden hangisidir?",
+     "o": [
+      "Nötr yağ",
+      "Kolesterol",
+      "Fosfolipit",
+      "Mum",
+      "Karotenoit"
+     ],
+     "a": 2,
+     "e": "Hücre zarı çift katlı fosfolipit tabakasından oluşur; kolesterol hayvan hücre zarında yardımcı bileşendir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi steroit yapıda bir moleküldür?",
+     "o": [
+      "İnsülin",
+      "Hemoglobin",
+      "Glikojen",
+      "Testosteron",
+      "Amilaz"
+     ],
+     "a": 3,
+     "e": "Testosteron kolesterolden türeyen steroit yapıda bir eşey hormonudur; insülin, hemoglobin ve amilaz proteindir.",
+     "l": 3
+    },
+    {
+     "q": "Proteinlerin yapı birimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Amino asit",
+      "Nükleotit",
+      "Glikoz",
+      "Yağ asidi",
+      "Gliserol"
+     ],
+     "a": 0,
+     "e": "Proteinler amino asitlerin peptit bağlarıyla bağlanmasından oluşur.",
+     "l": 1
+    },
+    {
+     "q": "İki amino asit arasında kurulan bağın adı aşağıdakilerden hangisidir?",
+     "o": [
+      "Glikozit bağı",
+      "Ester bağı",
+      "Peptit bağı",
+      "Fosfodiester bağı",
+      "İyonik bağ"
+     ],
+     "a": 2,
+     "e": "Amino asitler arasındaki bağ peptit bağıdır; glikozit bağı karbonhidratlarda, ester bağı yağlarda kurulur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi proteinlerin görevlerinden biri değildir?",
+     "o": [
+      "Kanda oksijen taşımak",
+      "Antikor olarak savunmaya katılmak",
+      "Biyolojik tepkimeleri hızlandırmak",
+      "Hormon olarak düzenleme yapmak",
+      "Kalıtsal bilgiyi kuşaktan kuşağa aktarmak"
+     ],
+     "a": 4,
+     "e": "Kalıtsal bilgiyi nükleik asitler (DNA) taşır; diğerleri proteinlerin görevleridir.",
+     "l": 2
+    },
+    {
+     "q": "Enzimlerle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Aktivasyon enerjisini düşürürler.",
+      "Tepkimeye girdikten sonra yapıları kalıcı olarak değişir ve tekrar kullanılamaz.",
+      "Genellikle substrata özgü çalışırlar.",
+      "Yüksek sıcaklıkta yapıları bozulabilir.",
+      "Tepkimeyi hızlandırırlar."
+     ],
+     "a": 1,
+     "e": "Enzimler tepkimeden değişmeden çıkar ve tekrar tekrar kullanılabilir.",
+     "l": 2
+    },
+    {
+     "q": "Bir enzimin etki ettiği tepkimenin hızı ile ilgili,\nI. Ortam sıcaklığı optimum değerin çok üzerine çıkarılırsa hız azalır.\nII. Enzim miktarı sabitken substrat artırılırsa hız sınırsız olarak artar.\nIII. Ortam pH'ı enzimin optimum pH'ından uzaklaştıkça hız azalır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Yüksek sıcaklık ve uygun olmayan pH enzimi yavaşlatır; substrat artışında ise tüm enzimler dolunca hız sabitlenir, sınırsız artmaz.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Pepsin enziminin en iyi çalıştığı ortam aşağıdakilerden hangisidir?",
+     "o": [
+      "Bazik ortam",
+      "Asidik ortam",
+      "Nötr ortam",
+      "Oksijensiz ortam",
+      "Yüksek sıcaklıklı ortam"
+     ],
+     "a": 1,
+     "e": "Pepsin midede, HCl'nin oluşturduğu asidik ortamda en iyi çalışır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki vitaminlerden hangisi suda çözünen vitaminler grubundadır?",
+     "o": [
+      "A vitamini",
+      "D vitamini",
+      "E vitamini",
+      "C vitamini",
+      "K vitamini"
+     ],
+     "a": 3,
+     "e": "B grubu ve C vitamini suda; A, D, E ve K vitaminleri yağda çözünür.",
+     "l": 1
+    },
+    {
+     "q": "Raşitizm (kemik yumuşaması) hastalığı en çok hangi vitaminin eksikliğiyle ilişkilidir?",
+     "o": [
+      "D vitamini",
+      "C vitamini",
+      "K vitamini",
+      "B1 vitamini",
+      "A vitamini"
+     ],
+     "a": 0,
+     "e": "D vitamini kalsiyum ve fosfor emilimine yardım eder; eksikliğinde çocuklarda raşitizm görülür.",
+     "l": 2
+    },
+    {
+     "q": "Gece körlüğü hangi vitaminin eksikliğinde ortaya çıkar?",
+     "o": [
+      "C vitamini",
+      "D vitamini",
+      "K vitamini",
+      "B12 vitamini",
+      "A vitamini"
+     ],
+     "a": 4,
+     "e": "A vitamini retinadaki görme pigmentinin yapısına katılır; eksikliğinde gece körlüğü görülür.",
+     "l": 2
+    },
+    {
+     "q": "Vitaminler ve minerallerle ilgili aşağıdakilerden hangisi ortak bir özelliktir?",
+     "o": [
+      "Organik yapılıdırlar.",
+      "Enerji verici olarak kullanılırlar.",
+      "Sindirime uğramadan emilirler.",
+      "Vücutta sentezlenemezler ve hepsi yağda çözünür.",
+      "Hücre zarının temel yapısını oluştururlar."
+     ],
+     "a": 2,
+     "e": "Vitaminler ve mineraller küçük moleküllü olduğundan sindirilmeden emilir; ikisi de enerji vermez.",
+     "l": 3
+    },
+    {
+     "q": "RNA'nın yapısında bulunup DNA'nın yapısında bulunmayan baz aşağıdakilerden hangisidir?",
+     "o": [
+      "Adenin",
+      "Guanin",
+      "Sitozin",
+      "Urasil",
+      "Timin"
+     ],
+     "a": 3,
+     "e": "Urasil yalnızca RNA'da, timin yalnızca DNA'da bulunur; A, G ve C ikisinde de vardır.",
+     "l": 2
+    },
+    {
+     "q": "Bir nükleotit molekülünün yapısına aşağıdakilerden hangisi katılmaz?",
+     "o": [
+      "Amino asit",
+      "Fosfat grubu",
+      "Beş karbonlu şeker",
+      "Organik baz",
+      "Azot atomu"
+     ],
+     "a": 0,
+     "e": "Nükleotit fosfat, beş karbonlu şeker ve azotlu organik bazdan oluşur; amino asit proteinlerin birimidir.",
+     "l": 3
+    },
+    {
+     "q": "Hücrede doğrudan kullanılan enerji molekülü aşağıdakilerden hangisidir?",
+     "o": [
+      "Glikoz",
+      "Nişasta",
+      "ATP",
+      "DNA",
+      "Selüloz"
+     ],
+     "a": 2,
+     "e": "Hücre enerji gerektiren işlerde doğrudan ATP'yi kullanır; glikoz önce solunumla ATP'ye dönüştürülür.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "biy_hucre",
+   "title": "Hücre ve Madde Geçişleri",
+   "minutes": 7,
+   "summary": [
+    [
+     "Hücre teorisi",
+     "Tüm canlılar bir veya daha fazla hücreden oluşur; hücre canlının yapısal ve işlevsel birimidir; hücreler önceden var olan hücrelerin bölünmesiyle oluşur. Robert Hooke mantar dokusunda ilk kez hücre (cell) kavramını kullandı; Schleiden bitkilerin, Schwann hayvanların hücrelerden oluştuğunu ileri sürdü."
+    ],
+    [
+     "Prokaryot ve ökaryot",
+     "Prokaryot hücrelerde (bakteri ve arkeler) çekirdek zarı ve zarlı organel yoktur; DNA sitoplazmada halkasal olarak bulunur, ribozom bulunur. Ökaryot hücrelerde (protist, mantar, bitki, hayvan) çekirdek zarı ve zarlı organeller vardır."
+    ],
+    [
+     "Hücre zarı",
+     "Hücre zarı akıcı mozaik modele göre çift katlı fosfolipit tabakası ile içine gömülü proteinlerden oluşur; kolesterol (hayvan hücrelerinde) ve karbonhidratlar (glikoprotein, glikolipit) da bulunur. Zar seçici geçirgendir. Bitki, mantar ve bakterilerde zarın dışında hücre çeperi bulunur; bitkilerde çeper selülozdan yapılmıştır."
+    ],
+    [
+     "Organeller",
+     "Ribozom: protein sentezi (zarsız, tüm hücrelerde). Mitokondri: oksijenli solunumla ATP üretimi; kendi DNA'sı ve ribozomu vardır. Kloroplast: fotosentez (bitki ve bazı protistler); kendi DNA'sı vardır. Endoplazmik retikulum: granüllü ER protein, granülsüz ER lipit sentezi ve taşıma. Golgi: salgı paketleme. Lizozom: hücre içi sindirim (hayvan hücrelerinde yaygın). Koful: bitkilerde büyük merkezi koful. Sentrozom: hayvan hücrelerinde bölünmede iğ ipliklerinin oluşumu (çiçekli bitkilerde yok)."
+    ],
+    [
+     "Çekirdek",
+     "Çekirdek hücrenin yönetim merkezidir; çift katlı çekirdek zarı, çekirdek porları, kromatin (DNA + protein) ve çekirdekçik içerir. Çekirdekçik ribozom alt birimlerinin yapımında görevlidir. Olgun memeli alyuvarında çekirdek yoktur."
+    ],
+    [
+     "Pasif taşıma",
+     "Enerji (ATP) harcanmadan çok yoğundan az yoğuna doğru gerçekleşir. Basit difüzyon: O2, CO2 gibi küçük moleküller zardan doğrudan geçer. Kolaylaştırılmış difüzyon: glikoz gibi moleküller taşıyıcı ya da kanal proteinleriyle geçer. Osmoz: suyun seçici geçirgen zardan az yoğun (hipotonik) ortamdan çok yoğun (hipertonik) ortama geçişidir."
+    ],
+    [
+     "Osmoz sonuçları",
+     "Hipotonik ortamdaki hayvan hücresi su alıp şişer ve patlayabilir (alyuvarda hemoliz); bitki hücresi çeperi sayesinde patlamaz, turgor basıncı artar. Hipertonik ortamda hücre su kaybeder; bitki hücresinde sitoplazmanın çeperden ayrılmasına plazmoliz, tekrar su alıp eski hâline dönmesine deplazmoliz denir. İzotonik ortamda net su geçişi olmaz."
+    ],
+    [
+     "Aktif taşıma ve kütle geçişleri",
+     "Aktif taşıma az yoğundan çok yoğuna, taşıyıcı protein ve ATP ile olur (örnek: sodyum-potasyum pompası). Büyük moleküller zardan endositoz (fagositoz: katı, pinositoz: sıvı) ile alınır, ekzositoz ile dışarı atılır; bu olaylarda ATP harcanır ve zar yüzeyi değişir."
+    ]
+   ],
+   "mustKnow": [
+    "Prokaryotlarda çekirdek zarı ve zarlı organel yoktur; ribozom vardır.",
+    "Ribozom tüm hücrelerde bulunan zarsız organeldir.",
+    "Mitokondri ve kloroplastın kendi DNA'sı ve ribozomu vardır.",
+    "Sentrozom hayvan hücrelerinde bulunur, çiçekli bitkilerde yoktur.",
+    "Osmozda su, az yoğun ortamdan çok yoğun ortama geçer.",
+    "Hipertonik ortamda bitki hücresi plazmoliz olur.",
+    "Aktif taşıma ve endositoz/ekzositozda ATP harcanır.",
+    "Hücre zarı akıcı mozaik modele uyar ve seçici geçirgendir."
+   ],
+   "haps": [
+    {
+     "f": "Ribozom alt birimleri nerede yapılır?",
+     "b": "Çekirdekçikte."
+    },
+    {
+     "f": "Alyuvarların saf suya konulunca patlamasına ne denir?",
+     "b": "Hemoliz."
+    },
+    {
+     "f": "Sodyum-potasyum pompası hangi taşıma çeşididir?",
+     "b": "Aktif taşıma (ATP harcar)."
+    },
+    {
+     "f": "Bitki hücre çeperi hangi maddeden yapılmıştır?",
+     "b": "Selüloz."
+    },
+    {
+     "f": "Kolaylaştırılmış difüzyonda neye ihtiyaç vardır?",
+     "b": "Taşıyıcı veya kanal proteinine (ATP gerekmez)."
+    },
+    {
+     "f": "Hücre kavramını ilk kullanan bilim insanı kimdir?",
+     "b": "Robert Hooke."
+    },
+    {
+     "f": "Akıcı mozaik modelde zarın temel iki bileşeni nedir?",
+     "b": "Çift katlı fosfolipit tabaka ve proteinler."
+    },
+    {
+     "f": "Hipertonik ortam ne demektir?",
+     "b": "Çözünen madde yoğunluğu hücreden fazla olan ortam."
+    },
+    {
+     "f": "Pinositoz nedir?",
+     "b": "Sıvı damlacıklarının zar kesecikleriyle hücreye alınması."
+    },
+    {
+     "f": "Granüllü ER'nin görevi nedir?",
+     "b": "Ribozomlarında protein sentezi ve taşınması."
+    },
+    {
+     "f": "Prokaryot hücreli canlılara örnek?",
+     "b": "Bakteriler ve arkeler."
+    },
+    {
+     "f": "Turgor basıncı nedir?",
+     "b": "Su alan bitki hücresinde sitoplazmanın çepere yaptığı basınç."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Mantar dokusunu mikroskopla inceleyerek ilk kez \"hücre\" kavramını kullanan bilim insanı aşağıdakilerden hangisidir?",
+     "o": [
+      "Louis Pasteur",
+      "Robert Hooke",
+      "Gregor Mendel",
+      "Charles Darwin",
+      "Carl Linnaeus"
+     ],
+     "a": 1,
+     "e": "Robert Hooke şişe mantarındaki küçük odacıklara hücre (cell) adını vermiştir.",
+     "l": 1
+    },
+    {
+     "q": "Hücre teorisine göre aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Hücreler cansız maddelerden kendiliğinden oluşur.",
+      "Yalnızca hayvanlar hücrelerden oluşur.",
+      "Virüsler hücrenin en küçük birimidir.",
+      "Hücreler önceden var olan hücrelerin bölünmesiyle oluşur.",
+      "Tüm canlılar tek bir hücreden oluşur."
+     ],
+     "a": 3,
+     "e": "Hücre teorisine göre her hücre önceden var olan bir hücreden bölünmeyle meydana gelir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki canlılardan hangisi prokaryot hücre yapısına sahiptir?",
+     "o": [
+      "Bakteri",
+      "Amip",
+      "Maya mantarı",
+      "Öglena",
+      "Paramesyum"
+     ],
+     "a": 0,
+     "e": "Bakteriler çekirdek zarı ve zarlı organeli olmayan prokaryot canlılardır; diğerleri ökaryottur.",
+     "l": 1
+    },
+    {
+     "q": "Prokaryot ve ökaryot hücrelerin tamamında bulunan yapı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mitokondri",
+      "Çekirdek zarı",
+      "Golgi cisimciği",
+      "Endoplazmik retikulum",
+      "Ribozom"
+     ],
+     "a": 4,
+     "e": "Ribozom zarsız bir organeldir ve protein sentezi için tüm hücrelerde bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Hücre zarının yapısını açıklayan ve fosfolipitler arasında proteinlerin hareket edebildiğini belirten model aşağıdakilerden hangisidir?",
+     "o": [
+      "Çift sarmal model",
+      "Anahtar-kilit modeli",
+      "Akıcı mozaik model",
+      "Atom modeli",
+      "Yarı korunumlu model"
+     ],
+     "a": 2,
+     "e": "Akıcı mozaik modele göre zar, hareketli fosfolipit tabaka ve içine yerleşmiş proteinlerden oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Oksijenli solunumla hücrenin ATP ihtiyacının büyük kısmını karşılayan organel aşağıdakilerden hangisidir?",
+     "o": [
+      "Kloroplast",
+      "Lizozom",
+      "Golgi cisimciği",
+      "Mitokondri",
+      "Koful"
+     ],
+     "a": 3,
+     "e": "Mitokondri oksijenli solunumun Krebs ve ETS evrelerinin gerçekleştiği organeldir.",
+     "l": 2
+    },
+    {
+     "q": "Mitokondri ve kloroplast için,\nI. Kendilerine ait DNA taşırlar.\nII. Ribozom içerirler.\nIII. Çift katlı zarla çevrilidirler.\nifadelerinden hangileri ortaktır?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Her iki organel de çift zarlıdır ve kendi DNA'sı ile ribozomlarına sahiptir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Hücrede lipit sentezi ve bazı zehirli maddelerin etkisizleştirilmesinde görev alan yapı aşağıdakilerden hangisidir?",
+     "o": [
+      "Granülsüz endoplazmik retikulum",
+      "Granüllü endoplazmik retikulum",
+      "Ribozom",
+      "Sentrozom",
+      "Çekirdekçik"
+     ],
+     "a": 0,
+     "e": "Granülsüz ER lipit sentezi ve detoksifikasyonda görevlidir; granüllü ER üzerindeki ribozomlarda protein sentezlenir.",
+     "l": 2
+    },
+    {
+     "q": "Hücrede sentezlenen salgı maddelerini paketleyerek hücre dışına gönderilmeye hazırlayan organel aşağıdakilerden hangisidir?",
+     "o": [
+      "Lizozom",
+      "Mitokondri",
+      "Golgi cisimciği",
+      "Ribozom",
+      "Sentrozom"
+     ],
+     "a": 2,
+     "e": "Golgi cisimciği salgıları paketler ve salgı kesecikleri hâlinde gönderir; salgı yapan hücrelerde gelişmiştir.",
+     "l": 2
+    },
+    {
+     "q": "İçinde sindirim enzimleri bulunduran ve hücre içi sindirimi gerçekleştiren organel aşağıdakilerden hangisidir?",
+     "o": [
+      "Ribozom",
+      "Kloroplast",
+      "Sentrozom",
+      "Çekirdekçik",
+      "Lizozom"
+     ],
+     "a": 4,
+     "e": "Lizozomlar hidrolitik enzimler içerir ve hücre içi sindirimde görev alır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki organellerden hangisi çiçekli bitki hücrelerinde bulunmaz?",
+     "o": [
+      "Mitokondri",
+      "Sentrozom",
+      "Kloroplast",
+      "Golgi cisimciği",
+      "Ribozom"
+     ],
+     "a": 1,
+     "e": "Sentrozom hayvan hücrelerinde iğ ipliklerinin oluşumunda görev alır; çiçekli bitkilerde bulunmaz.",
+     "l": 3
+    },
+    {
+     "q": "Bitki hücrelerinde zarın dışında bulunan ve selülozdan yapılmış koruyucu yapı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hücre zarı",
+      "Hücre çeperi",
+      "Çekirdek zarı",
+      "Koful zarı",
+      "Tilakoit"
+     ],
+     "a": 1,
+     "e": "Bitki hücre çeperi selülozdan oluşur; hücreye destek ve koruma sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Ribozom alt birimlerinin yapımında görev alan çekirdek bölümü aşağıdakilerden hangisidir?",
+     "o": [
+      "Çekirdek zarı",
+      "Çekirdek porları",
+      "Kromatin iplik",
+      "Çekirdekçik",
+      "Sentriyol"
+     ],
+     "a": 3,
+     "e": "Çekirdekçik rRNA sentezi ve ribozom alt birimlerinin oluşumunda görevlidir.",
+     "l": 2
+    },
+    {
+     "q": "Olgun memeli alyuvarı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Çekirdek bulundurmaz.",
+      "Kendisi bölünerek çoğalır.",
+      "Çok sayıda kloroplast içerir.",
+      "Hücre çeperine sahiptir.",
+      "Mitokondrisi en gelişmiş hücredir."
+     ],
+     "a": 0,
+     "e": "Olgun memeli alyuvarı çekirdeğini kaybeder; bu nedenle bölünemez ve kırmızı kemik iliğinde üretilir.",
+     "l": 3
+    },
+    {
+     "q": "Maddelerin enerji harcanmadan çok yoğun ortamdan az yoğun ortama hareketine ne ad verilir?",
+     "o": [
+      "Aktif taşıma",
+      "Endositoz",
+      "Ekzositoz",
+      "Fagositoz",
+      "Difüzyon"
+     ],
+     "a": 4,
+     "e": "Difüzyon pasif bir taşımadır; maddeler yoğunluk farkı yönünde, ATP harcanmadan hareket eder.",
+     "l": 1
+    },
+    {
+     "q": "Oksijen ve karbondioksit gibi küçük moleküllerin hücre zarından geçişi genellikle hangi yolla olur?",
+     "o": [
+      "Aktif taşıma",
+      "Pinositoz",
+      "Basit difüzyon",
+      "Kolaylaştırılmış difüzyon",
+      "Ekzositoz"
+     ],
+     "a": 2,
+     "e": "O2 ve CO2 küçük ve apolar moleküller olduğundan fosfolipit tabakadan doğrudan difüzyonla geçer.",
+     "l": 2
+    },
+    {
+     "q": "Kolaylaştırılmış difüzyonla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "ATP harcanır.",
+      "Maddeler az yoğundan çok yoğuna taşınır.",
+      "Büyük moleküller zar kesecikleriyle alınır.",
+      "Taşıyıcı ya da kanal proteinleri kullanılır.",
+      "Yalnızca bitki hücrelerinde görülür."
+     ],
+     "a": 3,
+     "e": "Kolaylaştırılmış difüzyon pasif taşımadır; ATP harcanmaz ama zar proteinlerine ihtiyaç vardır.",
+     "l": 2
+    },
+    {
+     "q": "Suyun seçici geçirgen bir zardan geçişine ne ad verilir?",
+     "o": [
+      "Osmoz",
+      "Plazmoliz",
+      "Fagositoz",
+      "Aktif taşıma",
+      "Hemoliz"
+     ],
+     "a": 0,
+     "e": "Osmoz, suyun seçici geçirgen zardan az yoğun ortamdan çok yoğun ortama geçişidir.",
+     "l": 1
+    },
+    {
+     "q": "Saf suya konulan bir alyuvarda aşağıdakilerden hangisi gözlenir?",
+     "o": [
+      "Su kaybederek büzülür.",
+      "Plazmoliz olur.",
+      "Su alarak şişer ve patlar.",
+      "Hiçbir değişiklik olmaz.",
+      "Turgor basıncı nedeniyle çeperi kalınlaşır."
+     ],
+     "a": 2,
+     "e": "Saf su hipotonik olduğundan alyuvar osmozla su alır, çeperi olmadığı için patlar (hemoliz).",
+     "l": 2
+    },
+    {
+     "q": "Derişik tuzlu suya konulan bir bitki hücresinde sitoplazmanın çeperden ayrılmasına ne denir?",
+     "o": [
+      "Deplazmoliz",
+      "Hemoliz",
+      "Turgor",
+      "Pinositoz",
+      "Plazmoliz"
+     ],
+     "a": 4,
+     "e": "Hipertonik ortamda bitki hücresi su kaybeder ve sitoplazma çeperden ayrılır; buna plazmoliz denir.",
+     "l": 2
+    },
+    {
+     "q": "Hipotonik ortamdaki bir bitki hücresi için aşağıdakilerden hangisi beklenir?",
+     "o": [
+      "Su kaybeder ve plazmoliz olur.",
+      "Su alır, turgor basıncı artar ancak çeper nedeniyle patlamaz.",
+      "Su alır ve hemoliz olur.",
+      "Hücre çeperi çözünür.",
+      "Osmotik basıncı sürekli artar."
+     ],
+     "a": 1,
+     "e": "Hipotonik ortamda bitki hücresi su alır; çeper basınca karşı koyduğu için hücre patlamaz, turgor basıncı artar.",
+     "l": 3
+    },
+    {
+     "q": "Plazmoliz olmuş bir bitki hücresi saf suya konulduğunda eski hâline dönmesine ne ad verilir?",
+     "o": [
+      "Hemoliz",
+      "Deplazmoliz",
+      "Fagositoz",
+      "Ekzositoz",
+      "Denatürasyon"
+     ],
+     "a": 1,
+     "e": "Su kaybetmiş bitki hücresinin hipotonik ortamda su alarak eski hâline dönmesi deplazmolizdir.",
+     "l": 3
+    },
+    {
+     "q": "Aktif taşıma ile ilgili,\nI. ATP harcanır.\nII. Taşıyıcı proteinler kullanılır.\nIII. Madde, az yoğun ortamdan çok yoğun ortama taşınabilir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Aktif taşımada taşıyıcı proteinler ATP harcayarak maddeleri yoğunluk farkına karşı taşır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Sodyum-potasyum pompası aşağıdaki madde geçiş türlerinden hangisine örnektir?",
+     "o": [
+      "Basit difüzyon",
+      "Osmoz",
+      "Kolaylaştırılmış difüzyon",
+      "Aktif taşıma",
+      "Pinositoz"
+     ],
+     "a": 3,
+     "e": "Sodyum-potasyum pompası ATP harcayarak Na+ iyonlarını dışarı, K+ iyonlarını içeri taşır.",
+     "l": 2
+    },
+    {
+     "q": "Akyuvarların bakterileri yalancı ayaklarla sarıp hücre içine almasına ne ad verilir?",
+     "o": [
+      "Fagositoz",
+      "Pinositoz",
+      "Ekzositoz",
+      "Osmoz",
+      "Difüzyon"
+     ],
+     "a": 0,
+     "e": "Katı parçacıkların zar kıvrımlarıyla hücreye alınması fagositozdur.",
+     "l": 2
+    },
+    {
+     "q": "Endositoz ve ekzositozla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Büyük moleküllerin taşınmasını sağlar.",
+      "Zar yüzeyinde değişikliğe yol açar.",
+      "Kesecik oluşumu görülür.",
+      "Salgı maddelerinin dışarı atılmasında ekzositoz kullanılır.",
+      "ATP harcanmadan gerçekleşir."
+     ],
+     "a": 4,
+     "e": "Endositoz ve ekzositoz enerji gerektiren kütle taşımalarıdır; ATP harcanır.",
+     "l": 3
+    },
+    {
+     "q": "Bitki hücrelerinde su ve çeşitli maddeleri depolayan, olgun hücrede büyük ve merkezi bir yer kaplayan yapı aşağıdakilerden hangisidir?",
+     "o": [
+      "Lizozom",
+      "Sentrozom",
+      "Koful",
+      "Ribozom",
+      "Mitokondri"
+     ],
+     "a": 2,
+     "e": "Olgun bitki hücresinde büyük merkezi koful su depolar ve turgor basıncının oluşmasına katkı sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Hücrenin yönetim merkezi olarak kabul edilen ve kalıtsal bilginin büyük bölümünü taşıyan yapı aşağıdakilerden hangisidir?",
+     "o": [
+      "Koful",
+      "Lizozom",
+      "Golgi cisimciği",
+      "Çekirdek",
+      "Hücre zarı"
+     ],
+     "a": 3,
+     "e": "Ökaryot hücrede DNA'nın büyük kısmı çekirdekte bulunur; çekirdek hücre etkinliklerini yönetir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi prokaryot hücrelerde bulunmaz?",
+     "o": [
+      "Zarla çevrili çekirdek",
+      "Hücre zarı",
+      "Ribozom",
+      "DNA",
+      "Sitoplazma"
+     ],
+     "a": 0,
+     "e": "Prokaryotlarda DNA sitoplazmada serbesttir; çekirdek zarı ve zarlı organeller yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Granüllü endoplazmik retikulumu belirgin olarak gelişmiş bir hücrede aşağıdakilerden hangisinin yoğun olarak yapıldığı söylenebilir?",
+     "o": [
+      "Fotosentez",
+      "Lipit depolama",
+      "Protein sentezi",
+      "Hücre içi sindirim",
+      "Fermantasyon"
+     ],
+     "a": 2,
+     "e": "Granüllü ER yüzeyindeki ribozomlarda protein sentezlenir; salgı proteini üreten hücrelerde gelişmiştir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "biy_siniflandirma",
+   "title": "Canlıların Sınıflandırılması",
+   "minutes": 7,
+   "summary": [
+    [
+     "Sınıflandırmanın amacı",
+     "Canlıların ortak özelliklerine göre gruplandırılması incelemeyi kolaylaştırır. Yapay sınıflandırmada dış görünüş ve yaşanılan ortam gibi özellikler; doğal (filogenetik) sınıflandırmada akrabalık, homolog organlar, embriyonik gelişim ve DNA benzerliği esas alınır."
+    ],
+    [
+     "Kategoriler",
+     "Büyükten küçüğe: âlem, şube, sınıf, takım, aile, cins, tür. Kategori küçüldükçe birey sayısı ve çeşitlilik azalır, ortak özellik ve akrabalık artar. Tür, ortak atadan gelen, yapı ve görev bakımından benzer, kendi aralarında çiftleşerek verimli döller verebilen bireylerdir. Sınıflandırmada temel birim türdür."
+    ],
+    [
+     "İkili adlandırma",
+     "Carl Linnaeus'un geliştirdiği ikili adlandırmada türün bilimsel adı iki kelimedir: birincisi cins adı (büyük harfle başlar), ikincisi tür adıdır (küçük harfle). Bilimsel adlar Latincedir ve italik yazılır. Örnek: Homo sapiens."
+    ],
+    [
+     "Homolog ve analog",
+     "Homolog organların kökeni aynı, görevi farklı olabilir (insan kolu ile yarasa kanadı); akrabalığın göstergesidir. Analog organların görevi aynı, kökeni farklıdır (kuş kanadı ile kelebek kanadı); sınıflandırmada akrabalık göstergesi olarak kullanılmaz."
+    ],
+    [
+     "Bakteriler ve arkeler",
+     "Bakteriler prokaryottur; ototrof (fotosentetik ya da kemosentetik) veya heterotrof olabilirler; çoğunlukla bölünerek çoğalırlar. Ayrıştırıcı bakteriler madde döngüsünde, azot bağlayıcı bakteriler azot döngüsünde önemlidir. Arkeler de prokaryottur; aşırı tuzlu, sıcak veya oksijensiz ortamlarda yaşayabilirler."
+    ],
+    [
+     "Protistler ve mantarlar",
+     "Protistler ökaryottur; tek veya çok hücreli olabilirler (amip, öglena, paramesyum, algler). Öglena hem fotosentez yapabilir hem de heterotrof beslenebilir. Mantarlar ökaryot ve heterotroftur; çeperleri kitin içerir, besinlerini glikojen olarak depolar; maya, küf ve şapkalı mantarlar örnektir. Mayalar fermantasyonla ekmek ve hamur yapımında kullanılır; penisilin bir küf mantarından elde edilmiştir."
+    ],
+    [
+     "Bitkiler",
+     "Bitkiler ökaryot, çok hücreli ve ototroftur. Tohumsuz bitkiler (karayosunları, eğrelti otları) sporla çoğalır. Tohumlu bitkiler açık tohumlu (çam, köknar – tohum kozalak pulları üzerinde açıkta) ve kapalı tohumlu (tohum meyve içinde) olarak ayrılır; kapalı tohumlular tek çenekli (buğday, mısır) ve çift çenekli (fasulye, elma) olarak gruplanır."
+    ],
+    [
+     "Hayvanlar",
+     "Omurgasızlar: süngerler, sölenterler (deniz anası, hidra), solucanlar, yumuşakçalar, eklem bacaklılar (böcekler, örümcekler, kabuklular), derisi dikenliler (deniz yıldızı). Omurgalılar: balıklar, iki yaşamlılar (kurbağa), sürüngenler, kuşlar, memeliler. Kuşlar ve memeliler sabit sıcaklıklıdır (endoterm); balık, iki yaşamlı ve sürüngenler değişken sıcaklıklıdır. Memeliler yavrularını sütle besler ve vücutları kılla örtülüdür."
+    ],
+    [
+     "Virüsler",
+     "Virüsler hücresel yapıda değildir ve hiçbir âleme dahil edilmez. Protein kılıf ve içinde DNA ya da RNA'dan (yalnızca biri) oluşur. Yalnızca canlı hücre içinde çoğalabilirler; antibiyotikler virüslere etkili değildir. Grip, kızamık, kuduz, AIDS (HIV) ve COVID-19 virüs kaynaklı hastalıklardır."
+    ]
+   ],
+   "mustKnow": [
+    "Kategoriler: âlem > şube > sınıf > takım > aile > cins > tür.",
+    "Kategori küçüldükçe ortak özellik artar, birey sayısı azalır.",
+    "Bilimsel ad: cins adı + tür adı (Linnaeus, ikili adlandırma).",
+    "Homolog organlar akrabalık gösterir; analog organlar göstermez.",
+    "Mantar çeperinde kitin; depo maddesi glikojen.",
+    "Açık tohumlularda tohum açıkta (kozalak), kapalı tohumlularda meyve içindedir.",
+    "Kuşlar ve memeliler sabit sıcaklıklıdır.",
+    "Virüsler hiçbir âleme dahil değildir; antibiyotik virüslere etki etmez."
+   ],
+   "haps": [
+    {
+     "f": "Sınıflandırmanın en küçük birimi nedir?",
+     "b": "Tür."
+    },
+    {
+     "f": "İkili adlandırmayı kim geliştirdi?",
+     "b": "Carl Linnaeus."
+    },
+    {
+     "f": "İnsan kolu ile yarasa kanadı ne tür organlardır?",
+     "b": "Homolog organlar."
+    },
+    {
+     "f": "Penisilin hangi canlı grubundan elde edildi?",
+     "b": "Bir küf mantarından (Penicillium)."
+    },
+    {
+     "f": "Hem ototrof hem heterotrof beslenebilen protiste örnek?",
+     "b": "Öglena."
+    },
+    {
+     "f": "Çam ve köknar hangi bitki grubundadır?",
+     "b": "Açık tohumlu bitkiler."
+    },
+    {
+     "f": "Bilimsel adlar hangi dilde ve nasıl yazılır?",
+     "b": "Latince, italik; cins adı büyük harfle başlar."
+    },
+    {
+     "f": "Analog organlara örnek?",
+     "b": "Kuş kanadı ile kelebek kanadı."
+    },
+    {
+     "f": "Mantarların depo maddesi nedir?",
+     "b": "Glikojen."
+    },
+    {
+     "f": "Tek ve çift çenekli bitki örneği?",
+     "b": "Tek çenekli: buğday, mısır; çift çenekli: fasulye, elma."
+    },
+    {
+     "f": "Kızamık, kuduz, grip etkeni nedir?",
+     "b": "Virüs."
+    },
+    {
+     "f": "Sabit sıcaklıklı omurgalılar hangileridir?",
+     "b": "Kuşlar ve memeliler."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Sınıflandırmada kullanılan en küçük ve temel birim aşağıdakilerden hangisidir?",
+     "o": [
+      "Cins",
+      "Tür",
+      "Aile",
+      "Takım",
+      "Âlem"
+     ],
+     "a": 1,
+     "e": "Sınıflandırmanın temel birimi türdür; kendi aralarında verimli döl verebilen bireyleri kapsar.",
+     "l": 1
+    },
+    {
+     "q": "Sınıflandırma kategorilerinin büyükten küçüğe doğru doğru sıralanışı aşağıdakilerden hangisidir?",
+     "o": [
+      "Âlem – şube – sınıf – takım – aile – cins – tür",
+      "Âlem – sınıf – şube – takım – aile – tür – cins",
+      "Şube – âlem – sınıf – aile – takım – cins – tür",
+      "Âlem – şube – takım – sınıf – cins – aile – tür",
+      "Tür – cins – aile – takım – sınıf – şube – âlem"
+     ],
+     "a": 0,
+     "e": "Kategoriler büyükten küçüğe âlem, şube, sınıf, takım, aile, cins ve türdür.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Sınıflandırma kategorilerinde âlemden türe doğru gidildikçe aşağıdakilerden hangisi artar?",
+     "o": [
+      "Tür çeşitliliği",
+      "Birey sayısı",
+      "Genetik farklılık",
+      "Bireyler arasındaki ortak özellik sayısı",
+      "Kategorideki toplam canlı sayısı"
+     ],
+     "a": 3,
+     "e": "Türe doğru inildikçe bireyler birbirine daha çok benzer, akrabalık ve ortak özellikler artar.",
+     "l": 2
+    },
+    {
+     "q": "Bilimsel adlandırmada \"Felis catus\" ifadesindeki \"Felis\" kelimesi neyi belirtir?",
+     "o": [
+      "Cins adını",
+      "Tür adını",
+      "Aile adını",
+      "Takım adını",
+      "Âlem adını"
+     ],
+     "a": 0,
+     "e": "İkili adlandırmada ilk kelime cins adıdır ve büyük harfle başlar; ikinci kelime tür adıdır.",
+     "l": 2
+    },
+    {
+     "q": "Canlıların iki kelimeyle adlandırıldığı ikili adlandırma sistemini geliştiren bilim insanı aşağıdakilerden hangisidir?",
+     "o": [
+      "Robert Hooke",
+      "Gregor Mendel",
+      "Louis Pasteur",
+      "Antoni van Leeuwenhoek",
+      "Carl Linnaeus"
+     ],
+     "a": 4,
+     "e": "İkili adlandırma sistemi Carl Linnaeus tarafından geliştirilmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Tür kavramının tanımında aşağıdakilerden hangisi temel ölçüttür?",
+     "o": [
+      "Aynı bölgede yaşamaları",
+      "Aynı renkte olmaları",
+      "Kendi aralarında çiftleşerek verimli döller verebilmeleri",
+      "Aynı besinle beslenmeleri",
+      "Benzer büyüklükte olmaları"
+     ],
+     "a": 2,
+     "e": "Aynı türün bireyleri doğal koşullarda çiftleşip verimli (kısır olmayan) yavrular oluşturabilir.",
+     "l": 2
+    },
+    {
+     "q": "At ile eşeğin çiftleşmesinden doğan katırın kısır olması aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "At ile eşeğin aynı tür olduğunu",
+      "Katırın yeni bir tür olduğunu",
+      "At ile eşeğin farklı âlemlerde yer aldığını",
+      "At ile eşeğin farklı türler olduğunu",
+      "Kısırlığın çevresel bir değişiklik olduğunu"
+     ],
+     "a": 3,
+     "e": "Farklı türlerin çiftleşmesinden doğan melezler genellikle kısırdır; bu nedenle at ve eşek ayrı türlerdir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki organ çiftlerinden hangisi homolog organlara örnektir?",
+     "o": [
+      "İnsan kolu – yarasa kanadı",
+      "Kuş kanadı – kelebek kanadı",
+      "Balık yüzgeci – ahtapot kolu",
+      "Böcek kanadı – yarasa kanadı",
+      "Kuş kanadı – sinek kanadı"
+     ],
+     "a": 0,
+     "e": "İnsan kolu ve yarasa kanadının kökeni aynıdır, görevleri farklıdır; bu tür organlar homologdur.",
+     "l": 2
+    },
+    {
+     "q": "Doğal (filogenetik) sınıflandırmada aşağıdakilerden hangisi ölçüt olarak kullanılmaz?",
+     "o": [
+      "Homolog organlar",
+      "DNA benzerliği",
+      "Analog organlar",
+      "Embriyonik gelişim benzerliği",
+      "Protein yapısındaki benzerlik"
+     ],
+     "a": 2,
+     "e": "Analog organlar görevce benzer, kökence farklıdır; akrabalığı göstermediği için doğal sınıflandırmada kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Bakterilerle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Ribozomları vardır.",
+      "Bazıları fotosentez yapabilir.",
+      "Bazıları hastalık yapar.",
+      "Ayrıştırıcı olarak madde döngüsüne katılırlar.",
+      "Hücrelerinde zarla çevrili çekirdek bulunur."
+     ],
+     "a": 4,
+     "e": "Bakteriler prokaryottur; çekirdek zarları yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Aşırı tuzlu, çok sıcak veya oksijensiz ortamlarda yaşayabilen prokaryot canlı grubu aşağıdakilerden hangisidir?",
+     "o": [
+      "Mantarlar",
+      "Arkeler",
+      "Protistler",
+      "Algler",
+      "Süngerler"
+     ],
+     "a": 1,
+     "e": "Arkeler prokaryottur ve uç koşullardaki ortamlarda yaşayabilir.",
+     "l": 2
+    },
+    {
+     "q": "Klorofil taşıyıp fotosentez yapabilen, ışıksız ortamda ise heterotrof beslenebilen tek hücreli canlı aşağıdakilerden hangisidir?",
+     "o": [
+      "Amip",
+      "Öglena",
+      "Paramesyum",
+      "Maya",
+      "Sıtma etkeni plazmodyum"
+     ],
+     "a": 1,
+     "e": "Öglena kloroplast taşır; ışık olmadığında dışarıdan besin alabilir.",
+     "l": 2
+    },
+    {
+     "q": "Mantarların hücre çeperinin yapısında bulunan madde aşağıdakilerden hangisidir?",
+     "o": [
+      "Selüloz",
+      "Nişasta",
+      "Peptidoglikan",
+      "Kitin",
+      "Lignin"
+     ],
+     "a": 3,
+     "e": "Mantar hücre çeperinde kitin bulunur; bitkilerde selüloz vardır.",
+     "l": 1
+    },
+    {
+     "q": "Mantarlarla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Heterotrof beslenirler ve besinlerini glikojen olarak depolarlar.",
+      "Fotosentez yaparak besin üretirler.",
+      "Prokaryot hücre yapısına sahiptirler.",
+      "Hücre çeperleri selülozdan oluşur.",
+      "Tamamı çok hücrelidir."
+     ],
+     "a": 0,
+     "e": "Mantarlar ökaryot ve heterotroftur; depo maddeleri glikojendir. Maya gibi tek hücreli mantarlar da vardır.",
+     "l": 3
+    },
+    {
+     "q": "Ekmek hamurunun mayalanmasında kullanılan canlı hangi gruba aittir?",
+     "o": [
+      "Bakteriler",
+      "Bitkiler",
+      "Virüsler",
+      "Hayvanlar",
+      "Mantarlar"
+     ],
+     "a": 4,
+     "e": "Ekmek mayası tek hücreli bir mantardır; fermantasyonla CO2 üreterek hamuru kabartır.",
+     "l": 1
+    },
+    {
+     "q": "Antibiyotik olarak kullanılan penisilin ilk kez hangi canlıdan elde edilmiştir?",
+     "o": [
+      "Bir virüsten",
+      "Bir algden",
+      "Bir küf mantarından",
+      "Bir yosundan",
+      "Bir solucandan"
+     ],
+     "a": 2,
+     "e": "Alexander Fleming penisilini Penicillium adlı küf mantarından keşfetmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Liken aşağıdaki canlı çiftlerinden hangisinin oluşturduğu ortak yaşamdır?",
+     "o": [
+      "Bakteri ve virüs",
+      "Mantar ve böcek",
+      "Alg ve sünger",
+      "Alg ve mantar",
+      "Bitki kökü ve solucan"
+     ],
+     "a": 3,
+     "e": "Likenler alg (veya siyanobakteri) ile mantarın birlikte yaşamasıyla oluşur; her ikisi de yarar görür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki bitkilerden hangisi sporla çoğalan tohumsuz bir bitkidir?",
+     "o": [
+      "Eğrelti otu",
+      "Çam",
+      "Buğday",
+      "Fasulye",
+      "Elma"
+     ],
+     "a": 0,
+     "e": "Eğrelti otları ve karayosunları tohum oluşturmaz, sporla çoğalır.",
+     "l": 1
+    },
+    {
+     "q": "Tohumların kozalak pulları üzerinde açıkta bulunduğu bitki grubu aşağıdakilerden hangisidir?",
+     "o": [
+      "Kapalı tohumlular",
+      "Karayosunları",
+      "Açık tohumlular",
+      "Eğrelti otları",
+      "Tek çenekliler"
+     ],
+     "a": 2,
+     "e": "Çam, köknar ve ardıç gibi açık tohumlularda tohum meyve içinde değil kozalak pulları üzerindedir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi tek çenekli bitkilerin özelliklerinden biridir?",
+     "o": [
+      "Tohumlarında iki çenek bulunur.",
+      "Kozalak oluştururlar.",
+      "Sporla çoğalırlar.",
+      "Yaprak damarları her zaman ağsıdır.",
+      "Yapraklarında damarlar genellikle paralel uzanır."
+     ],
+     "a": 4,
+     "e": "Buğday ve mısır gibi tek çeneklilerde yaprak damarları genellikle paraleldir; çift çeneklilerde ağsıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi omurgasız bir hayvandır?",
+     "o": [
+      "Kurbağa",
+      "Deniz yıldızı",
+      "Yarasa",
+      "Penguen",
+      "Köpek balığı"
+     ],
+     "a": 1,
+     "e": "Deniz yıldızı derisi dikenliler şubesindedir ve omurgasızdır; diğerleri omurgalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki hayvan gruplarından hangisi sabit vücut sıcaklığına sahiptir?",
+     "o": [
+      "Sürüngenler",
+      "Kuşlar",
+      "Balıklar",
+      "İki yaşamlılar",
+      "Eklem bacaklılar"
+     ],
+     "a": 1,
+     "e": "Kuşlar ve memeliler vücut sıcaklıklarını sabit tutabilir; diğer gruplar değişken sıcaklıklıdır.",
+     "l": 2
+    },
+    {
+     "q": "Yavrularını sütle besleyen ve vücutları kıllarla örtülü olan omurgalı sınıfı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kuşlar",
+      "Sürüngenler",
+      "İki yaşamlılar",
+      "Memeliler",
+      "Balıklar"
+     ],
+     "a": 3,
+     "e": "Süt bezleri ve kıl memelilerin ayırt edici özellikleridir.",
+     "l": 2
+    },
+    {
+     "q": "Larva döneminde solungaçla, ergin dönemde çoğunlukla akciğer ve deriyle solunum yapan omurgalı grubu aşağıdakilerden hangisidir?",
+     "o": [
+      "İki yaşamlılar",
+      "Sürüngenler",
+      "Kuşlar",
+      "Kemikli balıklar",
+      "Memeliler"
+     ],
+     "a": 0,
+     "e": "Kurbağa gibi iki yaşamlılar suda larva (iribaş) olarak solungaçla, ergin olarak akciğer ve deriyle solur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi eklem bacaklılar şubesinde yer alır?",
+     "o": [
+      "Solucan",
+      "Salyangoz",
+      "Deniz anası",
+      "Sünger",
+      "Örümcek"
+     ],
+     "a": 4,
+     "e": "Örümcekler, böcekler ve kabuklular eklemli bacaklara ve kitin dış iskelete sahip eklem bacaklılardır.",
+     "l": 1
+    },
+    {
+     "q": "Virüslerle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ribozom ve mitokondri taşırlar.",
+      "Antibiyotiklerle tedavi edilirler.",
+      "Yalnızca canlı hücre içinde çoğalabilirler.",
+      "Hem DNA hem RNA taşırlar.",
+      "Bakteriler âleminde yer alırlar."
+     ],
+     "a": 2,
+     "e": "Virüsler hücresel değildir, metabolizmaları yoktur; ancak konak hücre içinde çoğalabilirler.",
+     "l": 2
+    },
+    {
+     "q": "Virüslerin hiçbir canlı âleminde yer almamasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Hastalık yapmaları",
+      "Çok küçük olmaları",
+      "Çekirdek taşımaları",
+      "Hücresel yapıda olmamaları",
+      "Hızlı çoğalmaları"
+     ],
+     "a": 3,
+     "e": "Virüsler hücre yapısına sahip değildir ve bağımsız metabolizmaları yoktur; bu nedenle âlemlere dâhil edilmez.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki hastalıklardan hangisinin etkeni bir virüstür?",
+     "o": [
+      "Kızamık",
+      "Verem",
+      "Sıtma",
+      "Kolera",
+      "Tetanos"
+     ],
+     "a": 0,
+     "e": "Kızamık virüs kaynaklıdır; verem, kolera ve tetanos bakteri, sıtma ise protist kaynaklıdır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki hastalıklardan hangisinin etkeni bir protisttir?",
+     "o": [
+      "Grip",
+      "Kuduz",
+      "Sıtma",
+      "Verem",
+      "Şarbon"
+     ],
+     "a": 2,
+     "e": "Sıtmaya Plasmodium adlı protist neden olur ve sivrisineklerle bulaşır.",
+     "l": 3
+    },
+    {
+     "q": "Deniz anası ve hidranın yer aldığı hayvan şubesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Süngerler",
+      "Yumuşakçalar",
+      "Derisi dikenliler",
+      "Halkalı solucanlar",
+      "Sölenterler (knidliler)"
+     ],
+     "a": 4,
+     "e": "Deniz anası, mercan ve hidra yakıcı hücreleri olan sölenterler grubundadır.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "biy_bolunme_kalitim",
+   "title": "Hücre Bölünmeleri ve Kalıtım",
+   "minutes": 7,
+   "summary": [
+    [
+     "Mitoz",
+     "Mitoz vücut (somatik) hücrelerinde görülür; bir hücreden kromozom sayısı ve genetik yapısı ana hücreyle aynı iki hücre oluşur (2n → 2n). Evreleri: interfaz (DNA eşlenmesi), profaz, metafaz (kromozomlar ekvatorda dizilir), anafaz (kardeş kromatitler ayrılır), telofaz. Sitoplazma bölünmesi hayvan hücrelerinde boğumlanma, bitki hücrelerinde ara lamel (hücre plağı) ile olur. Büyüme, onarım ve tek hücrelilerde eşeysiz üremeyi sağlar."
+    ],
+    [
+     "Mayoz",
+     "Mayoz üreme ana hücrelerinde görülür; bir hücreden kromozom sayısı yarıya inmiş dört hücre oluşur (2n → n). Mayoz I'de homolog kromozomlar ayrılır; profaz I'de sinaps, tetrat oluşumu ve krossing-over görülür. Mayoz II mitoza benzer, kardeş kromatitler ayrılır. Krossing-over ve homologların bağımsız dağılımı kalıtsal çeşitliliği artırır."
+    ],
+    [
+     "Eşeysiz ve eşeyli üreme",
+     "Eşeysiz üreme tek ataya dayanır, bölünme, tomurcuklanma, rejenerasyon, sporla ve vejetatif üreme biçimlerinde görülür; oluşan bireyler genetik olarak ataya benzer. Eşeyli üremede mayozla oluşan gametler döllenmeyle birleşir (n + n → 2n); kalıtsal çeşitlilik sağlanır. İnsanda vücut hücrelerinde 46, gametlerde 23 kromozom bulunur."
+    ],
+    [
+     "Temel kavramlar",
+     "Gen: kalıtsal özelliği belirleyen DNA bölümü. Alel: aynı özelliğin farklı karakterlerini belirleyen ve homolog kromozomların aynı lokusunda bulunan gen çeşitleri. Homozigot (AA, aa) ve heterozigot (Aa). Fenotip: dışa yansıyan özellik; genotip: kalıtsal yapı. Baskın (dominant) alel çekiniği (resesif) bastırır."
+    ],
+    [
+     "Mendel",
+     "Mendel bezelyelerle çalıştı. Ayrılma ilkesi: bir özelliği belirleyen alel çifti gamet oluşumunda birbirinden ayrılır. Bağımsız dağılım ilkesi: farklı kromozomlardaki genler gametlere bağımsız dağılır. Aa × Aa çaprazında genotip oranı 1 AA : 2 Aa : 1 aa, fenotip oranı 3 : 1'dir. Bir bireyin gamet çeşidi 2^n formülüyle (n = heterozigot gen çifti sayısı) bulunur. Kontrol (geri) çaprazlamada fenotipi baskın birey homozigot çekinik bireyle çaprazlanır."
+    ],
+    [
+     "Eş baskınlık ve eksik baskınlık",
+     "Eş baskınlıkta iki alel de fenotipte birlikte görülür (AB kan grubu). Eksik baskınlıkta heterozigot birey ara fenotip gösterir (kırmızı ve beyaz çiçekli bitkiden pembe çiçek); bu durumda F2'de genotip ve fenotip oranı aynıdır (1:2:1)."
+    ],
+    [
+     "Kan grupları",
+     "ABO sistemi çok alellidir: A ve B alelleri eş baskın, ikisi de 0 aleline baskındır. Kan grupları: A (AA, A0), B (BB, B0), AB, 0 (00). Rh sisteminde Rh+ (D) alleli Rh− alleline baskındır. 0 Rh− genel verici, AB Rh+ genel alıcı olarak bilinir; ancak uygulamada aynı gruptan kan verilmesi tercih edilir. Rh− anne ile Rh+ bebek arasında ikinci gebelikte uyuşmazlık sorunu görülebilir."
+    ],
+    [
+     "Eşeye bağlı kalıtım",
+     "İnsanda kadın XX, erkek XY'dir; çocuğun cinsiyetini babadan gelen gamet belirler. Renk körlüğü ve hemofili X kromozomunda taşınan çekinik özelliklerdir; erkekte tek X olduğundan daha sık görülür. Erkek X kromozomunu annesinden alır, kızlarına aktarır. Yalnızca Y kromozomunda bulunan genler babadan oğula geçer."
+    ],
+    [
+     "Mutasyon ve modifikasyon",
+     "Mutasyon DNA'daki kalıtsal değişikliktir; üreme hücrelerinde olursa yavruya aktarılır. Down sendromu 21. kromozomun üç tane olmasıyla (trizomi) ortaya çıkar. Modifikasyon çevrenin etkisiyle oluşan, kalıtsal olmayan değişikliktir (örn. güneşte bronzlaşma). Akraba evlilikleri çekinik kalıtsal hastalıkların görülme olasılığını artırır."
+    ]
+   ],
+   "mustKnow": [
+    "Mitoz: 2n → 2n (iki hücre); mayoz: 2n → n (dört hücre).",
+    "Krossing-over mayoz I profazında homolog kromozomlar arasında olur.",
+    "Aa × Aa: fenotip 3:1, genotip 1:2:1.",
+    "Gamet çeşidi = 2^n (n: heterozigot gen çifti sayısı).",
+    "AB kan grubu eş baskınlıktır; pembe çiçek eksik baskınlıktır.",
+    "0 aleli A ve B'ye karşı çekiniktir; Rh+ baskındır.",
+    "Renk körlüğü ve hemofili X'e bağlı çekiniktir, erkeklerde daha sık görülür.",
+    "Çocuğun cinsiyetini babanın spermi belirler.",
+    "Modifikasyon kalıtsal değildir."
+   ],
+   "haps": [
+    {
+     "f": "Kardeş kromatitler hangi evrede ayrılır?",
+     "b": "Mitozda anafazda (mayozda anafaz II'de)."
+    },
+    {
+     "f": "AaBb bireyi kaç çeşit gamet oluşturur?",
+     "b": "2² = 4 çeşit."
+    },
+    {
+     "f": "Kontrol çaprazlamasında hangi birey kullanılır?",
+     "b": "Homozigot çekinik birey."
+    },
+    {
+     "f": "Renk körü erkek bu geni kimden almıştır?",
+     "b": "Annesinden (X kromozomu)."
+    },
+    {
+     "f": "Down sendromu neden oluşur?",
+     "b": "21. kromozomun üç tane olmasından (trizomi 21)."
+    },
+    {
+     "f": "Bitki hücrelerinde sitoplazma bölünmesi nasıl olur?",
+     "b": "Ara lamel (hücre plağı) oluşumuyla."
+    },
+    {
+     "f": "Mayozda homolog kromozomlar hangi evrede ayrılır?",
+     "b": "Anafaz I."
+    },
+    {
+     "f": "Eksik baskınlıkta F2 fenotip oranı nedir?",
+     "b": "1 : 2 : 1."
+    },
+    {
+     "f": "0 Rh− kan grubunun genotipi nedir?",
+     "b": "00 dd (homozigot çekinik)."
+    },
+    {
+     "f": "Mendel hangi bitkiyle çalıştı?",
+     "b": "Bezelye."
+    },
+    {
+     "f": "Hemofili nasıl kalıtılır?",
+     "b": "X'e bağlı çekinik."
+    },
+    {
+     "f": "Mutasyon yavruya ne zaman aktarılır?",
+     "b": "Üreme hücrelerinde (gametlerde) oluşursa."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Mitoz bölünme sonucunda oluşan hücrelerle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kromozom sayısı yarıya inmiş dört hücre oluşur.",
+      "Kromozom sayısı ana hücreyle aynı olan iki hücre oluşur.",
+      "Genetik yapısı birbirinden tamamen farklı hücreler oluşur.",
+      "Yalnızca üreme hücreleri oluşur.",
+      "Kromozom sayısı iki katına çıkmış hücreler oluşur."
+     ],
+     "a": 1,
+     "e": "Mitozda 2n kromozomlu bir hücreden yine 2n kromozomlu, genetik olarak aynı iki hücre oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Mitozun hangi evresinde kromozomlar hücrenin ekvator düzleminde dizilir?",
+     "o": [
+      "Profaz",
+      "Anafaz",
+      "Telofaz",
+      "Metafaz",
+      "İnterfaz"
+     ],
+     "a": 3,
+     "e": "Metafazda kromozomlar iğ ipliklerine bağlanarak ekvator düzlemine dizilir; kromozomlar en iyi bu evrede incelenir.",
+     "l": 2
+    },
+    {
+     "q": "DNA eşlenmesi hücre döngüsünün hangi döneminde gerçekleşir?",
+     "o": [
+      "İnterfaz",
+      "Metafaz",
+      "Anafaz",
+      "Telofaz",
+      "Sitokinez"
+     ],
+     "a": 0,
+     "e": "DNA, bölünme öncesindeki interfaz döneminde (S evresinde) eşlenir.",
+     "l": 2
+    },
+    {
+     "q": "Mitozun anafaz evresinde aşağıdakilerden hangisi gerçekleşir?",
+     "o": [
+      "Çekirdek zarı yeniden oluşur.",
+      "Homolog kromozomlar arasında parça değişimi olur.",
+      "DNA eşlenir.",
+      "Kromozomlar ekvatorda dizilir.",
+      "Kardeş kromatitler birbirinden ayrılarak zıt kutuplara çekilir."
+     ],
+     "a": 4,
+     "e": "Anafazda sentromerler ayrılır ve kardeş kromatitler iğ iplikleriyle zıt kutuplara çekilir.",
+     "l": 2
+    },
+    {
+     "q": "Bitki ve hayvan hücrelerinin mitoz bölünmesi karşılaştırıldığında aşağıdakilerden hangisi farklılık gösterir?",
+     "o": [
+      "DNA'nın eşlenmesi",
+      "Kromozomların ekvatorda dizilmesi",
+      "Sitoplazma bölünmesinin gerçekleşme şekli",
+      "Kardeş kromatitlerin ayrılması",
+      "Oluşan hücrelerin kromozom sayısı"
+     ],
+     "a": 2,
+     "e": "Hayvan hücreleri boğumlanarak, bitki hücreleri ara lamel (hücre plağı) oluşturarak sitoplazmasını böler.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi mitozun sağladıklarından biri değildir?",
+     "o": [
+      "Çok hücrelilerde büyüme",
+      "Yaraların onarılması",
+      "Tek hücrelilerde eşeysiz üreme",
+      "Kromozom sayısını yarıya indirerek gamet oluşturma",
+      "Yıpranan hücrelerin yenilenmesi"
+     ],
+     "a": 3,
+     "e": "Gamet oluşumu ve kromozom sayısının yarıya inmesi mayozla gerçekleşir.",
+     "l": 2
+    },
+    {
+     "q": "İnsanda vücut hücrelerinde 46 kromozom bulunduğuna göre sperm hücresinde kaç kromozom bulunur?",
+     "o": [
+      "23",
+      "46",
+      "92",
+      "22",
+      "44"
+     ],
+     "a": 0,
+     "e": "Sperm mayozla oluşur; kromozom sayısı yarıya inerek 23 olur.",
+     "l": 1
+    },
+    {
+     "q": "Krossing-over (parça değişimi) mayozun hangi evresinde gerçekleşir?",
+     "o": [
+      "Metafaz II",
+      "Anafaz I",
+      "Profaz I",
+      "Telofaz II",
+      "İnterfaz"
+     ],
+     "a": 2,
+     "e": "Profaz I'de homolog kromozomlar eşleşerek tetrat oluşturur ve kardeş olmayan kromatitler arasında parça değişimi olur.",
+     "l": 2
+    },
+    {
+     "q": "Mayoz bölünmede,\nI. Homolog kromozomların ayrılması\nII. Tetrat oluşumu\nIII. Kardeş kromatitlerin ayrılması\nolaylarının gerçekleşme sırası aşağıdakilerden hangisidir?",
+     "o": [
+      "I – II – III",
+      "II – I – III",
+      "II – III – I",
+      "III – I – II",
+      "I – III – II"
+     ],
+     "a": 1,
+     "e": "Önce profaz I'de tetrat oluşur, anafaz I'de homologlar ayrılır, anafaz II'de kardeş kromatitler ayrılır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Mayozda kalıtsal çeşitliliği sağlayan olaylar aşağıdakilerden hangisinde birlikte verilmiştir?",
+     "o": [
+      "DNA eşlenmesi ve sitokinez",
+      "Çekirdek zarının erimesi ve iğ ipliği oluşumu",
+      "Kromozomların kısalıp kalınlaşması ve telofaz",
+      "Mitoz ve tomurcuklanma",
+      "Krossing-over ve homolog kromozomların bağımsız dağılımı"
+     ],
+     "a": 4,
+     "e": "Parça değişimi ve homologların kutuplara rastgele dağılması farklı gen kombinasyonlu gametler oluşturur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi eşeysiz üremeye örnek değildir?",
+     "o": [
+      "Tomurcuklanma",
+      "Döllenme",
+      "Bölünme",
+      "Rejenerasyon",
+      "Vejetatif üreme"
+     ],
+     "a": 1,
+     "e": "Döllenme iki gametin birleşmesidir ve eşeyli üremenin temelidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir özelliğin dışa yansıyan görünüşüne ne ad verilir?",
+     "o": [
+      "Genotip",
+      "Fenotip",
+      "Alel",
+      "Lokus",
+      "Mutasyon"
+     ],
+     "a": 1,
+     "e": "Fenotip, genotip ve çevrenin etkisiyle ortaya çıkan gözlenebilir özelliktir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki genotiplerden hangisi heterozigottur?",
+     "o": [
+      "AA",
+      "aa",
+      "BB",
+      "Aa",
+      "bb"
+     ],
+     "a": 3,
+     "e": "Bir gen için farklı iki alel taşıyan birey heterozigottur.",
+     "l": 1
+    },
+    {
+     "q": "Heterozigot iki bireyin (Aa × Aa) çaprazlanmasından oluşan yavrularda fenotip oranı aşağıdakilerden hangisidir? (A, a'ya tam baskındır.)",
+     "o": [
+      "3 : 1",
+      "1 : 1",
+      "1 : 2 : 1",
+      "9 : 3 : 3 : 1",
+      "Hepsi aynı fenotipte"
+     ],
+     "a": 0,
+     "e": "Yavruların 3/4'ü baskın, 1/4'ü çekinik fenotiplidir; oran 3 : 1'dir.",
+     "l": 2
+    },
+    {
+     "q": "AaBbCc genotipli bir birey en fazla kaç çeşit gamet oluşturabilir? (Genler farklı kromozomlardadır.)",
+     "o": [
+      "2",
+      "4",
+      "6",
+      "16",
+      "8"
+     ],
+     "a": 4,
+     "e": "Heterozigot gen çifti sayısı 3 olduğundan gamet çeşidi 2³ = 8'dir.",
+     "l": 2
+    },
+    {
+     "q": "Aa genotipli bir birey ile aa genotipli bir bireyin çaprazlanmasında çekinik fenotipli yavru oluşma olasılığı nedir?",
+     "o": [
+      "1/4",
+      "3/4",
+      "1/2",
+      "1/8",
+      "1"
+     ],
+     "a": 2,
+     "e": "Aa × aa çaprazında yavruların yarısı Aa, yarısı aa olur; çekinik fenotip olasılığı 1/2'dir.",
+     "l": 2
+    },
+    {
+     "q": "AaBb × AaBb çaprazlamasında aabb genotipli birey oluşma olasılığı nedir? (Genler bağımsız dağılır.)",
+     "o": [
+      "1/4",
+      "1/8",
+      "3/16",
+      "1/16",
+      "9/16"
+     ],
+     "a": 3,
+     "e": "aa olasılığı 1/4, bb olasılığı 1/4'tür; birlikte 1/4 × 1/4 = 1/16 bulunur.",
+     "l": 3
+    },
+    {
+     "q": "Fenotipi baskın olan bir bireyin homozigot mu heterozigot mu olduğunu anlamak için yapılan çaprazlamada bu birey hangi genotipteki bireyle çaprazlanır?",
+     "o": [
+      "Homozigot çekinik",
+      "Homozigot baskın",
+      "Heterozigot",
+      "Kendisiyle aynı genotipte",
+      "Herhangi bir genotipte"
+     ],
+     "a": 0,
+     "e": "Kontrol (geri) çaprazlamasında baskın fenotipli birey homozigot çekinik bireyle çaprazlanır; çekinik yavru çıkarsa birey heterozigottur.",
+     "l": 2
+    },
+    {
+     "q": "Kırmızı çiçekli (KK) ve beyaz çiçekli (BB) bitkilerin çaprazlanmasıyla pembe çiçekli bitkiler oluşuyorsa bu durum aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Tam baskınlık",
+      "Eş baskınlık",
+      "Eksik baskınlık",
+      "Eşeye bağlı kalıtım",
+      "Mutasyon"
+     ],
+     "a": 2,
+     "e": "Heterozigot bireyin iki ebeveyn arasında ara fenotip göstermesi eksik baskınlıktır.",
+     "l": 3
+    },
+    {
+     "q": "AB kan grubunda A ve B alellerinin ikisinin de fenotipte etkisini göstermesi aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Eksik baskınlık",
+      "Tam baskınlık",
+      "Modifikasyon",
+      "Çekiniklik",
+      "Eş baskınlık"
+     ],
+     "a": 4,
+     "e": "A ve B alelleri birbirine baskın olmadığından ikisi birlikte fenotipe yansır; buna eş baskınlık denir.",
+     "l": 2
+    },
+    {
+     "q": "Kan grubu A0 olan bir anne ile B0 olan bir babanın çocuklarında ABO sistemine göre kaç farklı kan grubu görülebilir?",
+     "o": [
+      "1",
+      "4",
+      "2",
+      "3",
+      "5"
+     ],
+     "a": 1,
+     "e": "A0 × B0 çaprazından AB, A0, B0 ve 00 genotipleri çıkar; yani 4 farklı kan grubu (AB, A, B ve 0) görülebilir.",
+     "l": 2
+    },
+    {
+     "q": "Kan grubu AB olan bir anne ile 0 olan bir babanın çocuğu aşağıdaki kan gruplarından hangisine sahip olamaz?",
+     "o": [
+      "A",
+      "0",
+      "B",
+      "A veya B",
+      "Heterozigot A"
+     ],
+     "a": 1,
+     "e": "Anne çocuğa mutlaka A ya da B aleli verir; bu nedenle çocuk 0 kan gruplu olamaz, yalnızca A0 veya B0 olabilir.",
+     "l": 3
+    },
+    {
+     "q": "Rh sistemi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Rh− aleli Rh+ aleline baskındır.",
+      "Rh+ ve Rh− alelleri eş baskındır.",
+      "Rh sistemi eşeye bağlı kalıtılır.",
+      "Rh+ aleli Rh− aleline baskındır.",
+      "Rh− bireylerin genotipi heterozigottur."
+     ],
+     "a": 3,
+     "e": "Rh+ baskın, Rh− çekiniktir; Rh− bireyler homozigot çekiniktir.",
+     "l": 2
+    },
+    {
+     "q": "İnsanda çocuğun cinsiyetini aşağıdakilerden hangisi belirler?",
+     "o": [
+      "Babadan gelen spermdeki eşey kromozomu",
+      "Annenin yumurtasındaki X kromozomu",
+      "Annenin yaşı",
+      "Vücut kromozomlarının sayısı",
+      "Babanın kan grubu"
+     ],
+     "a": 0,
+     "e": "Yumurta her zaman X taşır; sperm X ya da Y taşıyabildiği için cinsiyeti spermdeki eşey kromozomu belirler.",
+     "l": 1
+    },
+    {
+     "q": "Renk körlüğünün erkeklerde kadınlardan daha sık görülmesinin nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Erkeklerin iki X kromozomu taşıması",
+      "Genin Y kromozomunda bulunması",
+      "Genin vücut kromozomunda baskın olması",
+      "Hastalığın çevresel etkiyle oluşması",
+      "Erkeklerin tek X kromozomu taşıması"
+     ],
+     "a": 4,
+     "e": "Renk körlüğü X'e bağlı çekiniktir; erkekte tek X olduğundan tek çekinik alel hastalığın görülmesi için yeterlidir.",
+     "l": 2
+    },
+    {
+     "q": "Renk körü bir baba ile renk körlüğü geni taşımayan sağlıklı bir annenin çocukları için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Oğulların tamamı renk körü olur.",
+      "Kızların tamamı renk körü olur.",
+      "Kızların tamamı taşıyıcı olur.",
+      "Oğulların yarısı taşıyıcı olur.",
+      "Çocukların hepsi renk körü olur."
+     ],
+     "a": 2,
+     "e": "Baba X kromozomunu yalnızca kızlarına verir; kızlar annenin sağlam X'ini de aldığından taşıyıcı olur, oğullar sağlıklı olur.",
+     "l": 3
+    },
+    {
+     "q": "Hemofili geni bakımından taşıyıcı bir anne ile sağlıklı bir babanın oğullarının hemofili olma olasılığı nedir?",
+     "o": [
+      "1/4",
+      "0",
+      "3/4",
+      "1/2",
+      "1"
+     ],
+     "a": 3,
+     "e": "Oğul X kromozomunu anneden alır; taşıyıcı anne yarı olasılıkla hasta X'i verir, bu nedenle oğullarda olasılık 1/2'dir.",
+     "l": 3
+    },
+    {
+     "q": "Down sendromu aşağıdakilerden hangisinin sonucunda ortaya çıkar?",
+     "o": [
+      "21. kromozomdan üç tane bulunması",
+      "X kromozomunun eksik olması",
+      "Kan grubu uyuşmazlığı",
+      "Hemoglobin geninde baz değişimi",
+      "Y kromozomunun fazla olması"
+     ],
+     "a": 0,
+     "e": "Down sendromu 21. kromozomun üç kopya olmasıyla (trizomi 21) oluşan bir kromozom anomalisidir.",
+     "l": 2
+    },
+    {
+     "q": "Yaz aylarında güneşte kalan birinin derisinin bronzlaşması aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Mutasyon",
+      "Krossing-over",
+      "Modifikasyon",
+      "Eşeye bağlı kalıtım",
+      "Eş baskınlık"
+     ],
+     "a": 2,
+     "e": "Çevre etkisiyle oluşan ve kalıtsal olmayan bu değişiklik modifikasyondur; yavruya aktarılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Akraba evliliklerinin kalıtsal hastalık riskini artırmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Baskın alellerin yok olması",
+      "Kromozom sayısının artması",
+      "Mutasyonların durması",
+      "Eşeye bağlı genlerin ortadan kalkması",
+      "Aynı çekinik aleli taşıma olasılığının yüksek olması"
+     ],
+     "a": 4,
+     "e": "Akrabalar ortak atalardan aynı çekinik alelleri alma olasılığı yüksek olduğundan çocuklarda çekinik hastalıklar daha sık görülür.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "biy_ekoloji",
+   "title": "Ekoloji ve Çevre Sorunları",
+   "minutes": 7,
+   "summary": [
+    [
+     "Temel kavramlar",
+     "Ekoloji canlıların birbirleriyle ve çevreleriyle ilişkisini inceler. Populasyon: belirli bir alanda yaşayan aynı türden bireyler. Komünite: aynı alandaki farklı türlerin populasyonları. Ekosistem: komünite ile cansız çevrenin oluşturduğu bütün. Habitat: canlının yaşadığı yer. Biyosfer: canlıların yaşadığı tüm ekosistemler."
+    ],
+    [
+     "Ekosistemin bileşenleri",
+     "Cansız (abiyotik) faktörler: ışık, sıcaklık, su, toprak, mineraller, pH. Canlı (biyotik) faktörler: üreticiler (ototroflar), tüketiciler (otçul, etçil, hepçil) ve ayrıştırıcılar (bakteri ve mantarlar). Ayrıştırıcılar ölü organik maddeleri inorganik maddelere dönüştürerek madde döngüsünü tamamlar."
+    ],
+    [
+     "Besin zinciri ve enerji akışı",
+     "Enerji ekosisteme üreticiler aracılığıyla (çoğunlukla güneşten) girer. Bir beslenme basamağından diğerine enerjinin yaklaşık %10'u aktarılır, kalanı solunumla ısı olarak kaybedilir ve kullanılamayan kısımlarda kalır. Bu nedenle besin zincirinin üst basamaklarında birey sayısı ve toplam biyokütle genellikle azalır. Enerji akışı tek yönlüdür; madde ise döngü hâlinde dolaşır. Yıkılması zor zararlı maddeler (örneğin bazı tarım ilaçları, cıva) besin zincirinin üst basamaklarında daha çok birikir (biyolojik birikim)."
+    ],
+    [
+     "Simbiyotik ilişkiler",
+     "Mutualizm: iki taraf da yarar görür (liken: alg + mantar; baklagil kökü ile azot bağlayıcı bakteri). Kommensalizm: biri yararlanır, diğeri etkilenmez. Parazitlik: biri yararlanır, diğeri zarar görür (bit, tenya, küsküt bitkisi)."
+    ],
+    [
+     "Karbon ve oksijen döngüsü",
+     "Üreticiler fotosentezde atmosferdeki CO2'yi kullanıp organik madde üretir ve O2 açığa çıkarır. Solunum, ayrışma ve fosil yakıtların yanması ile CO2 atmosfere geri döner. Fosil yakıt kullanımı ve ormansızlaşma atmosferdeki CO2 miktarını artırır."
+    ],
+    [
+     "Azot döngüsü",
+     "Atmosferdeki N2'yi canlıların çoğu doğrudan kullanamaz. Azot bağlayıcı bakteriler (örneğin baklagillerin köklerindeki Rhizobium) ve şimşekler N2'yi bitkilerin kullanabileceği biçimlere dönüştürür. Ayrıştırıcılar organik azotlu atıklardan amonyak oluşturur; nitrifikasyon bakterileri amonyağı nitrit ve nitrata çevirir; denitrifikasyon bakterileri nitratı N2'ye dönüştürüp atmosfere geri verir."
+    ],
+    [
+     "Su döngüsü",
+     "Su; buharlaşma, terleme (bitkilerden), yoğuşma ve yağış yoluyla döngüye girer. Yağışla yeryüzüne düşen su yüzey akışı ve yer altı suları ile denizlere ulaşır."
+    ],
+    [
+     "Güncel çevre sorunları",
+     "Sera gazlarının (CO2, metan vb.) artışı küresel ısınma ve iklim değişikliğine yol açar. Kükürt ve azot oksitleri asit yağmurlarına neden olur. Kloroflorokarbonlar (CFC) ozon tabakasını inceltir; ozon tabakası zararlı UV ışınlarını süzer. Tarım ilaçları ve gübrelerin aşırı kullanımı su kirliliğine, göllerde alg patlamasına (ötrofikasyon) yol açar. Habitat kaybı, aşırı avlanma ve istilacı türler biyoçeşitliliği azaltır. Erozyon toprak kaybına neden olur."
+    ],
+    [
+     "Çözümler ve sürdürülebilirlik",
+     "Yenilenebilir enerji kaynaklarının (güneş, rüzgâr, jeotermal) kullanımı, ağaçlandırma, geri dönüşüm, su tasarrufu, korunan alanların (millî park, tabiat parkı) oluşturulması, organik ve iyi tarım uygulamaları sürdürülebilir kalkınmanın parçasıdır. Karbon ayak izi bir kişinin, kurumun ya da ürünün yol açtığı sera gazı salımının ölçüsüdür."
+    ]
+   ],
+   "mustKnow": [
+    "Ekosistem = komünite + cansız çevre.",
+    "Ayrıştırıcılar (bakteri, mantar) madde döngüsünü tamamlar.",
+    "Enerji tek yönlü akar; basamaklar arasında yaklaşık %10 aktarılır.",
+    "Zararlı maddeler besin zincirinin üst basamaklarında birikir.",
+    "Liken: alg ile mantarın mutualist birlikteliği.",
+    "Rhizobium baklagil köklerinde azot bağlar.",
+    "CFC'ler ozon tabakasını inceltir; CO2 ve metan sera gazıdır.",
+    "Asit yağmurlarının nedeni kükürt ve azot oksitleridir.",
+    "Ötrofikasyon: aşırı gübre ve atıkların sularda alg patlamasına yol açması."
+   ],
+   "haps": [
+    {
+     "f": "Ekosisteme enerjiyi kim sokar?",
+     "b": "Üreticiler (ototroflar)."
+    },
+    {
+     "f": "Nitratı atmosfere N2 olarak geri veren bakteriler hangileridir?",
+     "b": "Denitrifikasyon bakterileri."
+    },
+    {
+     "f": "Ozon tabakasını incelten başlıca madde nedir?",
+     "b": "Kloroflorokarbonlar (CFC)."
+    },
+    {
+     "f": "Küsküt bitkisi hangi ilişkiye örnektir?",
+     "b": "Parazitlik."
+    },
+    {
+     "f": "Besin zincirinde basamaklar arası enerji aktarımı yaklaşık ne kadardır?",
+     "b": "Yaklaşık %10."
+    },
+    {
+     "f": "Biyolojik birikim nerede en fazladır?",
+     "b": "Besin zincirinin en üst basamağındaki tüketicilerde."
+    },
+    {
+     "f": "Komünite nedir?",
+     "b": "Aynı alandaki farklı tür populasyonlarının tamamı."
+    },
+    {
+     "f": "Ötrofikasyonun temel nedeni nedir?",
+     "b": "Sulara aşırı azot ve fosfor (gübre, atık) karışması."
+    },
+    {
+     "f": "Asit yağmurunun nedenleri?",
+     "b": "Kükürt dioksit ve azot oksitleri."
+    },
+    {
+     "f": "Enerji ekosistemde nasıl akar?",
+     "b": "Tek yönlü; madde ise döngüseldir."
+    },
+    {
+     "f": "Nitrifikasyon nedir?",
+     "b": "Amonyağın nitrit ve nitrata dönüştürülmesi."
+    },
+    {
+     "f": "Ozon tabakasının görevi nedir?",
+     "b": "Güneşten gelen zararlı UV ışınlarını süzmek."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Belirli bir alanda yaşayan aynı türe ait bireylerin oluşturduğu topluluğa ne ad verilir?",
+     "o": [
+      "Komünite",
+      "Populasyon",
+      "Ekosistem",
+      "Biyosfer",
+      "Habitat"
+     ],
+     "a": 1,
+     "e": "Aynı türün belirli bir bölgede yaşayan bireyleri populasyonu oluşturur.",
+     "l": 1
+    },
+    {
+     "q": "Bir gölde yaşayan balık, alg, kurbağa ve bakteri populasyonlarının tamamı aşağıdakilerden hangisini oluşturur?",
+     "o": [
+      "Populasyon",
+      "Habitat",
+      "Biyom",
+      "Komünite",
+      "Tür"
+     ],
+     "a": 3,
+     "e": "Aynı alanda yaşayan farklı türlerin populasyonlarının toplamı komünitedir.",
+     "l": 2
+    },
+    {
+     "q": "Komünite ile bu komünitenin yaşadığı cansız çevrenin oluşturduğu bütüne ne ad verilir?",
+     "o": [
+      "Ekosistem",
+      "Populasyon",
+      "Habitat",
+      "Niş",
+      "Besin zinciri"
+     ],
+     "a": 0,
+     "e": "Ekosistem canlı (biyotik) ve cansız (abiyotik) faktörlerin etkileşimiyle oluşan sistemdir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi ekosistemin cansız (abiyotik) faktörlerinden biridir?",
+     "o": [
+      "Ayrıştırıcı bakteriler",
+      "Otçul hayvanlar",
+      "Yeşil bitkiler",
+      "Parazit mantarlar",
+      "Sıcaklık"
+     ],
+     "a": 4,
+     "e": "Işık, sıcaklık, su, toprak ve mineraller cansız faktörlerdir.",
+     "l": 1
+    },
+    {
+     "q": "Ekosistemde ölü bitki ve hayvan kalıntılarını parçalayarak inorganik maddelerin doğaya dönmesini sağlayan canlılar aşağıdakilerden hangisidir?",
+     "o": [
+      "Üreticiler",
+      "Otçullar",
+      "Ayrıştırıcılar",
+      "Etçiller",
+      "Hepçiller"
+     ],
+     "a": 2,
+     "e": "Bakteri ve mantarlardan oluşan ayrıştırıcılar organik maddeleri inorganik maddelere dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "Bir ekosisteme enerjinin girişini sağlayan canlılar aşağıdakilerden hangisidir?",
+     "o": [
+      "Birincil tüketiciler",
+      "Ayrıştırıcılar",
+      "Etçiller",
+      "Üreticiler",
+      "Parazitler"
+     ],
+     "a": 3,
+     "e": "Üreticiler güneş enerjisini (veya kimyasal enerjiyi) organik maddelerin bağlarına aktarır; enerji ekosisteme böyle girer.",
+     "l": 2
+    },
+    {
+     "q": "\"Çimen → çekirge → kurbağa → yılan → kartal\" besin zincirinde birincil tüketici hangisidir?",
+     "o": [
+      "Çimen",
+      "Çekirge",
+      "Kurbağa",
+      "Yılan",
+      "Kartal"
+     ],
+     "a": 1,
+     "e": "Üreticiyle (çimen) beslenen ilk canlı olan çekirge birincil tüketicidir.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Bir besin zincirinde basamaklar arasında aktarılan enerji yaklaşık ne kadardır?",
+     "o": [
+      "%10",
+      "%50",
+      "%90",
+      "%100",
+      "%1"
+     ],
+     "a": 0,
+     "e": "Bir basamaktaki enerjinin yalnızca yaklaşık %10'u bir sonraki basamağa aktarılır; kalanı ısı olarak kaybolur ve kullanılmayan kısımlarda kalır.",
+     "l": 3
+    },
+    {
+     "q": "Besin zincirinin üst basamaklarına doğru gidildikçe aşağıdakilerden hangisi genellikle artar?",
+     "o": [
+      "Toplam biyokütle",
+      "Aktarılan toplam enerji",
+      "Vücutta biriken kalıcı zehirli madde miktarı",
+      "Birey sayısı",
+      "Üretici sayısı"
+     ],
+     "a": 2,
+     "e": "Yıkılması zor zararlı maddeler her basamakta yoğunlaşarak en üstteki tüketicilerde en çok birikir (biyolojik birikim).",
+     "l": 3
+    },
+    {
+     "q": "Ekosistemde madde ve enerji ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Enerji ve madde döngü hâlinde dolaşır.",
+      "Madde tek yönlü akar, enerji döngü hâlindedir.",
+      "Enerji basamaklar arasında hiç kaybolmaz.",
+      "Ayrıştırıcılar enerjiyi üreticilere geri verir.",
+      "Enerji tek yönlü akar, madde ise döngü hâlinde dolaşır."
+     ],
+     "a": 4,
+     "e": "Enerji sonunda ısı olarak ekosistemden çıkar; maddeler ise ayrıştırıcılar sayesinde tekrar kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "İki türün birlikte yaşadığı ve her ikisinin de yarar gördüğü ilişkiye ne ad verilir?",
+     "o": [
+      "Parazitlik",
+      "Mutualizm",
+      "Kommensalizm",
+      "Avcılık",
+      "Rekabet"
+     ],
+     "a": 1,
+     "e": "Mutualizmde iki tür de birlikte yaşamaktan fayda sağlar; liken buna örnektir.",
+     "l": 2
+    },
+    {
+     "q": "Bir türün yarar sağladığı, diğer türün ise ne yarar ne zarar gördüğü ilişki aşağıdakilerden hangisidir?",
+     "o": [
+      "Mutualizm",
+      "Kommensalizm",
+      "Parazitlik",
+      "Rekabet",
+      "Avcılık"
+     ],
+     "a": 1,
+     "e": "Kommensalizmde ortaklardan biri yararlanır, diğeri etkilenmez.",
+     "l": 2
+    },
+    {
+     "q": "Bit ve tenyanın insanla olan ilişkisi aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Mutualizm",
+      "Kommensalizm",
+      "Ayrıştırıcılık",
+      "Parazitlik",
+      "Üreticilik"
+     ],
+     "a": 3,
+     "e": "Parazitler konağından yararlanır ve konağa zarar verir.",
+     "l": 1
+    },
+    {
+     "q": "Baklagillerin köklerinde yaşayan Rhizobium bakterileri ile bitki arasındaki ilişkide bakteri bitkiye aşağıdakilerden hangisini sağlar?",
+     "o": [
+      "Kullanılabilir azotlu bileşikler",
+      "Oksijen",
+      "Glikoz",
+      "Selüloz",
+      "Klorofil"
+     ],
+     "a": 0,
+     "e": "Rhizobium havadaki azotu bağlayıp bitkinin kullanabileceği hâle getirir; bitki de bakteriye organik besin sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Fotosentez karbon döngüsünde aşağıdakilerden hangisini sağlar?",
+     "o": [
+      "Organik maddelerin karbondioksite dönüşmesini",
+      "Fosil yakıtların oluşmasını engellemeyi",
+      "Atmosfere karbondioksit verilmesini",
+      "Azotun atmosfere dönmesini",
+      "Atmosferdeki karbondioksitin organik maddeye bağlanmasını"
+     ],
+     "a": 4,
+     "e": "Üreticiler fotosentezle CO2'yi kullanarak organik madde üretir; solunum ve yanma ise CO2'yi atmosfere geri verir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangileri atmosferdeki karbondioksit miktarını artırır?\nI. Fosil yakıtların yakılması\nII. Ormanların yok edilmesi\nIII. Ağaçlandırma çalışmaları",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Fosil yakıt kullanımı CO2 salar, ormansızlaşma ise CO2'yi tutan bitki örtüsünü azaltır; ağaçlandırma CO2'yi azaltır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Amonyağı önce nitrite, sonra nitrata dönüştüren bakterilere ne ad verilir?",
+     "o": [
+      "Denitrifikasyon bakterileri",
+      "Azot bağlayıcı bakteriler",
+      "Nitrifikasyon bakterileri",
+      "Fotosentetik bakteriler",
+      "Laktik asit bakterileri"
+     ],
+     "a": 2,
+     "e": "Nitrifikasyon bakterileri amonyağı nitrit ve nitrata çevirir; nitrat bitkilerce kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Azot döngüsünde topraktaki nitratı serbest azot (N2) hâline getirerek atmosfere geri veren canlılar aşağıdakilerden hangisidir?",
+     "o": [
+      "Nitrifikasyon bakterileri",
+      "Azot bağlayıcı bakteriler",
+      "Yeşil bitkiler",
+      "Denitrifikasyon bakterileri",
+      "Otçul hayvanlar"
+     ],
+     "a": 3,
+     "e": "Denitrifikasyon bakterileri nitratı N2'ye dönüştürerek azotun atmosfere dönmesini sağlar.",
+     "l": 3
+    },
+    {
+     "q": "Atmosferdeki serbest azotu (N2) doğrudan kullanabilen canlılar aşağıdakilerden hangisidir?",
+     "o": [
+      "Azot bağlayıcı bakteriler",
+      "Yeşil bitkiler",
+      "İnsanlar",
+      "Mantarlar",
+      "Otçul memeliler"
+     ],
+     "a": 0,
+     "e": "Canlıların çoğu N2'yi doğrudan kullanamaz; yalnızca azot bağlayıcı bazı bakteriler bunu yapabilir.",
+     "l": 3
+    },
+    {
+     "q": "Bitkilerin yapraklarından su buharı vermesi su döngüsünde hangi olay olarak adlandırılır?",
+     "o": [
+      "Yoğuşma",
+      "Yağış",
+      "Terleme",
+      "Sızma",
+      "Erime"
+     ],
+     "a": 2,
+     "e": "Bitkiler terleme ile atmosfere su buharı vererek su döngüsüne katılır.",
+     "l": 1
+    },
+    {
+     "q": "Küresel ısınmaya neden olan sera gazlarına örnek olarak aşağıdakilerden hangisi verilebilir?",
+     "o": [
+      "Oksijen",
+      "Azot",
+      "Argon",
+      "Helyum",
+      "Karbondioksit"
+     ],
+     "a": 4,
+     "e": "Karbondioksit, metan ve su buharı gibi gazlar ısıyı tutarak sera etkisini artırır.",
+     "l": 1
+    },
+    {
+     "q": "Asit yağmurlarının oluşmasına neden olan başlıca gazlar aşağıdakilerden hangisidir?",
+     "o": [
+      "Oksijen ve azot",
+      "Kükürt ve azot oksitleri",
+      "Helyum ve neon",
+      "Hidrojen ve oksijen",
+      "Argon ve karbon monoksit"
+     ],
+     "a": 1,
+     "e": "Fabrika ve araçlardan çıkan kükürt ve azot oksitleri su buharıyla birleşerek asit yağmurlarına yol açar.",
+     "l": 2
+    },
+    {
+     "q": "Ozon tabakasının incelmesine yol açan ve eskiden spreylerde, soğutucularda kullanılan maddeler aşağıdakilerden hangisidir?",
+     "o": [
+      "Karbondioksit",
+      "Kloroflorokarbonlar (CFC)",
+      "Su buharı",
+      "Azot gazı",
+      "Oksijen"
+     ],
+     "a": 1,
+     "e": "CFC gazları stratosferdeki ozon moleküllerini parçalar; ozon tabakası zararlı UV ışınlarını süzer.",
+     "l": 2
+    },
+    {
+     "q": "Tarımda aşırı gübre kullanımı sonucu göllere taşınan besin tuzlarının alglerin aşırı çoğalmasına, sudaki oksijenin azalmasına yol açması olayına ne ad verilir?",
+     "o": [
+      "Erozyon",
+      "Biyolojik birikim",
+      "Çölleşme",
+      "Ötrofikasyon",
+      "Fotoliz"
+     ],
+     "a": 3,
+     "e": "Azot ve fosfor fazlası alg patlamasına yol açar; ölen alglerin ayrışması sudaki oksijeni tüketir.",
+     "l": 3
+    },
+    {
+     "q": "Toprağın rüzgâr ve sularla taşınarak kaybedilmesine ne ad verilir?",
+     "o": [
+      "Erozyon",
+      "Ötrofikasyon",
+      "Asit yağmuru",
+      "Sera etkisi",
+      "Biyolojik birikim"
+     ],
+     "a": 0,
+     "e": "Erozyon verimli toprağın taşınmasıdır; bitki örtüsünün yok edilmesi erozyonu hızlandırır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi biyoçeşitliliğin azalmasına doğrudan neden olan etkenlerden biri değildir?",
+     "o": [
+      "Habitatların tahrip edilmesi",
+      "Aşırı ve kaçak avlanma",
+      "İstilacı türlerin yayılması",
+      "Çevre kirliliği",
+      "Korunan alanların sayısının artırılması"
+     ],
+     "a": 4,
+     "e": "Millî park gibi korunan alanlar biyoçeşitliliği korur; diğer etkenler türlerin azalmasına yol açar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki enerji kaynaklarından hangisi yenilenebilir niteliktedir?",
+     "o": [
+      "Kömür",
+      "Petrol",
+      "Rüzgâr enerjisi",
+      "Doğal gaz",
+      "Linyit"
+     ],
+     "a": 2,
+     "e": "Rüzgâr, güneş ve jeotermal yenilenebilir; kömür, petrol ve doğal gaz fosil yakıttır.",
+     "l": 1
+    },
+    {
+     "q": "Bir kişinin, kurumun veya ürünün etkinlikleri sonucunda atmosfere salınan sera gazı miktarının ölçüsüne ne ad verilir?",
+     "o": [
+      "Ekolojik niş",
+      "Biyokütle",
+      "Taşıma kapasitesi",
+      "Karbon ayak izi",
+      "Besin piramidi"
+     ],
+     "a": 3,
+     "e": "Karbon ayak izi sera gazı salımını karbondioksit eşdeğeri olarak ifade eder.",
+     "l": 2
+    },
+    {
+     "q": "Bir ekosistemde üreticilerin tamamen ortadan kalkması durumunda ilk olarak aşağıdakilerden hangisi gerçekleşir?",
+     "o": [
+      "Ekosisteme yeni enerji girişi durur.",
+      "Ayrıştırıcıların sayısı sürekli artar.",
+      "Etçillerin sayısı hemen artar.",
+      "Madde döngüsü hızlanır.",
+      "Ortamdaki oksijen miktarı artar."
+     ],
+     "a": 0,
+     "e": "Enerji ekosisteme üreticiler yoluyla girdiği için üreticilerin yok olması enerji girişini durdurur ve tüm tüketicileri etkiler.",
+     "l": 3
+    },
+    {
+     "q": "Bir canlının doğada yaşadığı yere ne ad verilir?",
+     "o": [
+      "Niş",
+      "Komünite",
+      "Habitat",
+      "Populasyon",
+      "Biyosfer"
+     ],
+     "a": 2,
+     "e": "Habitat canlının yaşam alanıdır; niş ise canlının ekosistemdeki rolü ve yaşam biçimidir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "biy_sistemler",
+   "title": "İnsan Fizyolojisi: Sistemler",
+   "minutes": 9,
+   "summary": [
+    [
+     "Sindirim sistemi",
+     "Ağızda mekanik sindirim ve tükürük amilazıyla nişastanın kimyasal sindirimi başlar. Midede pepsin protein sindirimini başlatır; HCl ortamı asitleştirir. İnce bağırsakta (onikiparmak) pankreas özsuyu (amilaz, tripsin, lipaz) ve bağırsak enzimleriyle sindirim tamamlanır. Karaciğerin ürettiği safra enzim içermez, yağları küçük damlacıklara ayırır (emülsiyon); safra kesesinde depolanır. Besinlerin emilimi büyük ölçüde ince bağırsaktaki villuslardan olur; kalın bağırsakta su ve bazı mineraller emilir, bazı vitaminler bakterilerce üretilir."
+    ],
+    [
+     "Dolaşım sistemi",
+     "İnsan kalbi dört odacıklıdır (2 kulakçık, 2 karıncık); kirli ve temiz kan karışmaz. Küçük dolaşım: sağ karıncık → akciğer atardamarı → akciğer → akciğer toplardamarı → sol kulakçık. Büyük dolaşım: sol karıncık → aort → vücut → üst ve alt ana toplardamar → sağ kulakçık. Atardamarlar kanı kalpten götürür, toplardamarlar kalbe getirir; kılcal damarlarda madde alışverişi olur. Duvarı en kalın odacık, kanı tüm vücuda pompalayan sol karıncıktır."
+    ],
+    [
+     "Kan ve bağışıklık",
+     "Alyuvarlar hemoglobinle oksijen taşır; olgun memeli alyuvarında çekirdek yoktur ve kırmızı kemik iliğinde üretilir. Akyuvarlar vücut savunmasında görev alır. Kan pulcukları (trombositler) pıhtılaşmayı sağlar. Lenf sistemi doku sıvısını kana geri döndürür ve bağışıklığa katkı sağlar. Aşı, zayıflatılmış ya da etkisizleştirilmiş antijen vererek aktif bağışıklık kazandırır; serum ise hazır antikor içerir (pasif bağışıklık)."
+    ],
+    [
+     "Solunum sistemi",
+     "Hava yolu: burun → yutak → gırtlak → soluk borusu → bronş → bronşçuk → alveol. Gaz değişimi alveollerde difüzyonla olur. Soluk alırken diyafram kasılıp düzleşir, göğüs boşluğu genişler, akciğer basıncı düşer ve hava içeri girer. Kanda CO2 büyük ölçüde bikarbonat iyonu hâlinde taşınır. Soluk alıp vermeyi omurilik soğanı kontrol eder."
+    ],
+    [
+     "Boşaltım sistemi",
+     "Böbreklerin yapı ve görev birimi nefrondur. Süzülme (glomerulus/Bowman kapsülü), geri emilim ve salgılama ile idrar oluşur. Glikoz ve amino asitler sağlıklı bireyde tümüyle geri emilir. Üre karaciğerde amonyaktan üretilir, böbreklerle atılır. İdrar yolu: böbrek → üreter → idrar kesesi → üretra. Böbrekler ayrıca su-tuz dengesi ve kan pH'ının düzenlenmesine katkı sağlar; ADH hormonu sudan geri emilimi artırır."
+    ],
+    [
+     "Sinir sistemi",
+     "Merkezi sinir sistemi beyin ve omurilikten oluşur; çevresel sinir sistemi duyu ve motor sinirlerdir. Beyinde öğrenme, hafıza ve istemli hareketler beyin kabuğunda (serebrum); denge ve hareket koordinasyonu beyincikte (serebellum); solunum, kalp atışı ve sindirim gibi otomatik işler omurilik soğanında düzenlenir. Hipotalamus vücut sıcaklığı, açlık-susuzluk ve hipofizi kontrol eder. Refleksler omurilik tarafından yönetilir. Nöronlar arası iletim sinapslarda nörotransmitter maddelerle sağlanır; otonom sinir sistemi sempatik ve parasempatik olarak çalışır."
+    ],
+    [
+     "Endokrin sistem",
+     "Hormonlar iç salgı bezlerinden doğrudan kana verilir ve hedef hücrelerde etki eder. Hipofiz büyüme hormonu ve birçok bezi uyaran hormonlar salgılar (ana bez). Tiroit tiroksin ile metabolizma hızını düzenler (iyot gerekir). Pankreasta insülin kan şekerini düşürür, glukagon yükseltir. Böbrek üstü bezi adrenalin (stres) ve kortizol salgılar. Paratiroit parathormon ile kan kalsiyumunu artırır. Eşey bezleri testosteron, östrojen ve progesteron salgılar."
+    ],
+    [
+     "Duyu organları",
+     "Göz: ışığı kornea ve göz merceği kırar; görüntü retina (ağ tabaka) üzerine düşer. Retinadaki çubuk hücreler az ışıkta siyah-beyaz görüş, koni hücreler renkli görüş sağlar. Kör noktada reseptör yoktur. Miyopi (uzağı görememe) ince kenarlı (ıraksak), hipermetropi (yakını görememe) kalın kenarlı (yakınsak) mercekle düzeltilir. Kulak: dış kulak sesi toplar, orta kulaktaki çekiç-örs-üzengi kemikçikleri titreşimi iletir, iç kulaktaki salyangoz işitme, yarım daire kanalları denge ile ilgilidir. Östaki borusu orta kulağı yutağa bağlar ve basıncı dengeler."
+    ]
+   ],
+   "mustKnow": [
+    "Protein sindirimi midede pepsinle başlar; nişasta sindirimi ağızda başlar.",
+    "Safra enzim içermez; yağları emülsiyon hâline getirir.",
+    "Sol karıncık büyük dolaşımı başlatır, duvarı en kalındır.",
+    "Akciğer atardamarı kirli kan, akciğer toplardamarı temiz kan taşır.",
+    "Nefron böbreğin yapı ve görev birimidir; üre karaciğerde üretilir.",
+    "Beyincik denge ve koordinasyon, omurilik soğanı otomatik işler.",
+    "İnsülin kan şekerini düşürür, glukagon yükseltir.",
+    "Miyopi ince kenarlı, hipermetropi kalın kenarlı mercekle düzeltilir.",
+    "Aşı aktif, serum pasif bağışıklık sağlar."
+   ],
+   "haps": [
+    {
+     "f": "Yağları emülsiyon hâline getiren salgı hangisidir?",
+     "b": "Safra (karaciğerde üretilir, enzim içermez)."
+    },
+    {
+     "f": "Akciğerlere kirli kanı taşıyan damar hangisidir?",
+     "b": "Akciğer atardamarı."
+    },
+    {
+     "f": "Böbreğin yapı ve görev birimi nedir?",
+     "b": "Nefron."
+    },
+    {
+     "f": "Dengeyi sağlayan beyin bölümü hangisidir?",
+     "b": "Beyincik (ve iç kulaktaki yarım daire kanalları)."
+    },
+    {
+     "f": "Kan kalsiyumunu artıran hormon hangisidir?",
+     "b": "Parathormon (paratiroit bezi)."
+    },
+    {
+     "f": "Az ışıkta görmeyi sağlayan retina hücreleri hangileridir?",
+     "b": "Çubuk hücreler."
+    },
+    {
+     "f": "Pepsin hangi ortamda çalışır?",
+     "b": "Midede, HCl'nin oluşturduğu asidik ortamda."
+    },
+    {
+     "f": "Aort hangi odacıktan çıkar?",
+     "b": "Sol karıncıktan."
+    },
+    {
+     "f": "Alveollerde gaz değişimi nasıl olur?",
+     "b": "Difüzyonla."
+    },
+    {
+     "f": "Glukagonun etkisi nedir?",
+     "b": "Kan şekerini yükseltir."
+    },
+    {
+     "f": "Hipotalamusun görevlerinden ikisi?",
+     "b": "Vücut sıcaklığı ve açlık-susuzluk düzenlenmesi; hipofizin kontrolü."
+    },
+    {
+     "f": "Hipermetropi hangi mercekle düzeltilir?",
+     "b": "Kalın kenarlı (yakınsak) mercekle."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Nişastanın kimyasal sindirimi sindirim kanalının hangi bölümünde başlar?",
+     "o": [
+      "Mide",
+      "Ağız",
+      "İnce bağırsak",
+      "Kalın bağırsak",
+      "Yemek borusu"
+     ],
+     "a": 1,
+     "e": "Tükürükteki amilaz enzimi nişastanın kimyasal sindirimini ağızda başlatır.",
+     "l": 1
+    },
+    {
+     "q": "Proteinlerin kimyasal sindirimi hangi organda ve hangi enzimle başlar?",
+     "o": [
+      "Ağızda amilazla",
+      "İnce bağırsakta lipazla",
+      "Kalın bağırsakta tripsinle",
+      "Midede pepsinle",
+      "Karaciğerde safrayla"
+     ],
+     "a": 3,
+     "e": "Protein sindirimi midede, asidik ortamda çalışan pepsin enzimiyle başlar.",
+     "l": 2
+    },
+    {
+     "q": "Safra ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Enzim içermez, yağları küçük damlacıklara ayırır.",
+      "Pankreasta üretilir.",
+      "Proteinleri amino asitlere parçalar.",
+      "Midede üretilip midede kullanılır.",
+      "Nişastayı glikoza dönüştürür."
+     ],
+     "a": 0,
+     "e": "Karaciğerde üretilen safra enzim içermez; yağları emülsiyon hâline getirerek lipazın etkisini kolaylaştırır.",
+     "l": 2
+    },
+    {
+     "q": "Karbonhidrat, protein ve yağların üçünün de sindiriminde görev alan enzimleri içeren salgı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tükürük",
+      "Mide özsuyu",
+      "Safra",
+      "Gözyaşı",
+      "Pankreas özsuyu"
+     ],
+     "a": 4,
+     "e": "Pankreas özsuyunda amilaz, tripsin ve lipaz bulunur; üç besin grubunun sindirimine de katılır.",
+     "l": 3
+    },
+    {
+     "q": "Sindirilmiş besinlerin büyük kısmının kana emildiği yer aşağıdakilerden hangisidir?",
+     "o": [
+      "Mide",
+      "Kalın bağırsak",
+      "İnce bağırsak",
+      "Yemek borusu",
+      "Yutak"
+     ],
+     "a": 2,
+     "e": "İnce bağırsak yüzeyindeki villuslar emilim yüzeyini artırır; besinlerin büyük kısmı burada emilir.",
+     "l": 2
+    },
+    {
+     "q": "Kalın bağırsağın temel görevlerinden biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Proteinlerin sindirimini başlatmak",
+      "Safra üretmek",
+      "İnsülin salgılamak",
+      "Suyun ve bazı minerallerin geri emilmesi",
+      "Nişastayı sindirmek"
+     ],
+     "a": 3,
+     "e": "Kalın bağırsakta su ve mineraller emilir; burada yaşayan bakteriler bazı vitaminleri üretir.",
+     "l": 2
+    },
+    {
+     "q": "İnsan kalbi kaç odacıktan oluşur?",
+     "o": [
+      "4",
+      "2",
+      "3",
+      "5",
+      "6"
+     ],
+     "a": 0,
+     "e": "İnsan kalbinde 2 kulakçık ve 2 karıncık olmak üzere 4 odacık bulunur.",
+     "l": 1
+    },
+    {
+     "q": "Büyük kan dolaşımı kalbin hangi odacığından başlar?",
+     "o": [
+      "Sağ karıncık",
+      "Sol kulakçık",
+      "Sol karıncık",
+      "Sağ kulakçık",
+      "Akciğer toplardamarı"
+     ],
+     "a": 2,
+     "e": "Büyük dolaşım sol karıncıktan aort ile başlar ve sağ kulakçıkta biter.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki damarlardan hangisi atardamar olduğu hâlde kirli (CO2'ce zengin) kan taşır?",
+     "o": [
+      "Aort",
+      "Akciğer toplardamarı",
+      "Böbrek atardamarı",
+      "Koroner atardamar",
+      "Akciğer atardamarı"
+     ],
+     "a": 4,
+     "e": "Akciğer atardamarı sağ karıncıktan akciğere kirli kan götürür; atardamarlar kanı kalpten götüren damarlardır.",
+     "l": 3
+    },
+    {
+     "q": "Küçük kan dolaşımında kanın izlediği yol aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Sağ karıncık → akciğer atardamarı → akciğer → akciğer toplardamarı → sol kulakçık",
+      "Sol karıncık → aort → akciğer → üst ana toplardamar → sağ kulakçık",
+      "Sağ kulakçık → akciğer toplardamarı → akciğer → aort → sol karıncık",
+      "Sol kulakçık → akciğer atardamarı → akciğer → akciğer toplardamarı → sağ karıncık",
+      "Sağ karıncık → aort → akciğer → akciğer toplardamarı → sol karıncık"
+     ],
+     "a": 0,
+     "e": "Küçük dolaşım sağ karıncıkta başlar, akciğerde kan temizlenir ve sol kulakçıkta biter.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Kan ile doku hücreleri arasında madde alışverişinin gerçekleştiği damarlar aşağıdakilerden hangisidir?",
+     "o": [
+      "Atardamarlar",
+      "Kılcal damarlar",
+      "Toplardamarlar",
+      "Aort",
+      "Lenf kanalları"
+     ],
+     "a": 1,
+     "e": "Kılcal damarların duvarı tek kat hücreden oluştuğu için madde alışverişi burada olur.",
+     "l": 2
+    },
+    {
+     "q": "Kanda oksijen taşınmasında görev alan hücreler aşağıdakilerden hangisidir?",
+     "o": [
+      "Akyuvarlar",
+      "Alyuvarlar",
+      "Kan pulcukları",
+      "Nöronlar",
+      "Kas hücreleri"
+     ],
+     "a": 1,
+     "e": "Alyuvarlar içerdikleri hemoglobin ile oksijen taşır.",
+     "l": 1
+    },
+    {
+     "q": "Kanın pıhtılaşmasında görev alan kan hücreleri aşağıdakilerden hangisidir?",
+     "o": [
+      "Alyuvarlar",
+      "Akyuvarlar",
+      "Lenfositler",
+      "Kan pulcukları (trombositler)",
+      "Nöronlar"
+     ],
+     "a": 3,
+     "e": "Trombositler yaralanma bölgesinde pıhtılaşma olaylarını başlatır.",
+     "l": 2
+    },
+    {
+     "q": "Aşı ve serum ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Aşı aktif, serum pasif bağışıklık sağlar.",
+      "Aşı hazır antikor içerir.",
+      "Serum vücudun kendi antikorunu üretmesini sağlar.",
+      "Aşının etkisi serumdan daha kısa sürelidir.",
+      "Serum zayıflatılmış mikrop içerir."
+     ],
+     "a": 0,
+     "e": "Aşı zayıflatılmış ya da etkisiz antijenle vücudu antikor üretmeye uyarır; serum hazır antikor verir ve kısa sürelidir.",
+     "l": 3
+    },
+    {
+     "q": "Solunum sisteminde gaz değişiminin gerçekleştiği yapılar aşağıdakilerden hangisidir?",
+     "o": [
+      "Bronşlar",
+      "Soluk borusu",
+      "Gırtlak",
+      "Burun boşluğu",
+      "Alveoller"
+     ],
+     "a": 4,
+     "e": "Alveoller ile kılcal damarlar arasında O2 ve CO2 değişimi difüzyonla gerçekleşir.",
+     "l": 1
+    },
+    {
+     "q": "Soluk alma (inspirasyon) sırasında aşağıdakilerden hangisi gerçekleşir?",
+     "o": [
+      "Diyafram gevşeyerek kubbeleşir.",
+      "Akciğer içi basınç dış basınçtan yüksek olur.",
+      "Diyafram kasılarak düzleşir ve göğüs boşluğu genişler.",
+      "Göğüs boşluğunun hacmi küçülür.",
+      "Kaburgalar arası kaslar gevşer ve göğüs kafesi iner."
+     ],
+     "a": 2,
+     "e": "Diyaframın kasılmasıyla göğüs boşluğu genişler, akciğer içi basınç düşer ve hava akciğerlere dolar.",
+     "l": 3
+    },
+    {
+     "q": "Böbreğin yapı ve görev birimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Nöron",
+      "Alveol",
+      "Villus",
+      "Nefron",
+      "Sarkomer"
+     ],
+     "a": 3,
+     "e": "Nefronlar kanı süzerek idrar oluşturan yapılardır.",
+     "l": 1
+    },
+    {
+     "q": "Üre hangi organda üretilir?",
+     "o": [
+      "Karaciğer",
+      "Böbrek",
+      "Pankreas",
+      "Dalak",
+      "İdrar kesesi"
+     ],
+     "a": 0,
+     "e": "Amino asitlerin yıkımıyla oluşan zehirli amonyak karaciğerde üreye dönüştürülür; üre böbreklerle atılır.",
+     "l": 2
+    },
+    {
+     "q": "İdrarın vücuttan atılırken izlediği yol aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Böbrek → üreter → idrar kesesi → üretra",
+      "Böbrek → üretra → idrar kesesi → üreter",
+      "İdrar kesesi → böbrek → üreter → üretra",
+      "Böbrek → idrar kesesi → üreter → üretra",
+      "Üreter → böbrek → üretra → idrar kesesi"
+     ],
+     "a": 0,
+     "e": "İdrar böbreklerde oluşur, üreterlerle idrar kesesine taşınır ve üretra yoluyla dışarı atılır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Sağlıklı bir insanın idrarında normalde bulunmaması gereken madde aşağıdakilerden hangisidir?",
+     "o": [
+      "Su",
+      "Üre",
+      "Glikoz",
+      "Sodyum iyonları",
+      "Ürik asit"
+     ],
+     "a": 2,
+     "e": "Süzülen glikoz sağlıklı bireyde tamamen geri emilir; idrarda glikoz görülmesi şeker hastalığı belirtisi olabilir.",
+     "l": 3
+    },
+    {
+     "q": "Vücuttaki su miktarı azaldığında salgısı artan ve böbreklerde suyun geri emilimini artıran hormon aşağıdakilerden hangisidir?",
+     "o": [
+      "İnsülin",
+      "Tiroksin",
+      "Adrenalin",
+      "Glukagon",
+      "ADH (antidiüretik hormon)"
+     ],
+     "a": 4,
+     "e": "ADH böbreklerde suyun geri emilimini artırır, böylece idrar miktarı azalır.",
+     "l": 2
+    },
+    {
+     "q": "Vücut dengesinin sağlanmasında ve hareketlerin uyumlu (koordineli) yapılmasında görev alan beyin bölümü aşağıdakilerden hangisidir?",
+     "o": [
+      "Omurilik soğanı",
+      "Beyincik",
+      "Hipotalamus",
+      "Beyin kabuğu",
+      "Hipofiz"
+     ],
+     "a": 1,
+     "e": "Beyincik kasların uyumlu çalışmasını ve vücut dengesini sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Solunum, kalp atışı ve yutkunma gibi hayati otomatik olayları kontrol eden merkez aşağıdakilerden hangisidir?",
+     "o": [
+      "Beyincik",
+      "Omurilik soğanı",
+      "Beyin kabuğu",
+      "Talamus",
+      "Hipofiz"
+     ],
+     "a": 1,
+     "e": "Omurilik soğanı solunum, kalp atışı, öksürme, hapşırma gibi istemsiz hayati olayları düzenler.",
+     "l": 2
+    },
+    {
+     "q": "Elimizi sıcak bir cisme dokunduğumuzda düşünmeden hemen çekmemiz aşağıdakilerden hangisi tarafından yönetilir?",
+     "o": [
+      "Beyincik",
+      "Beyin kabuğu",
+      "Hipofiz",
+      "Omurilik",
+      "Tiroit"
+     ],
+     "a": 3,
+     "e": "Bu bir reflekstir; refleksler omurilik tarafından beyne ulaşmadan hızlıca yönetilir.",
+     "l": 3
+    },
+    {
+     "q": "Kandaki glikoz miktarını düşüren hormon aşağıdakilerden hangisidir?",
+     "o": [
+      "İnsülin",
+      "Glukagon",
+      "Adrenalin",
+      "Tiroksin",
+      "Büyüme hormonu"
+     ],
+     "a": 0,
+     "e": "Pankreasın salgıladığı insülin glikozun hücrelere alınmasını ve glikojen olarak depolanmasını sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Diğer iç salgı bezlerinin çalışmasını düzenleyen hormonlar salgıladığı için \"ana bez\" olarak bilinen bez aşağıdakilerden hangisidir?",
+     "o": [
+      "Tiroit",
+      "Pankreas",
+      "Böbrek üstü bezi",
+      "Paratiroit",
+      "Hipofiz"
+     ],
+     "a": 4,
+     "e": "Hipofiz büyüme hormonu ve birçok bezi uyaran hormonlar salgılar.",
+     "l": 2
+    },
+    {
+     "q": "Heyecan ve tehlike anında kalp atışını hızlandıran, kan şekerini yükselten hormon aşağıdakilerden hangisidir?",
+     "o": [
+      "İnsülin",
+      "ADH",
+      "Adrenalin",
+      "Parathormon",
+      "Kalsitonin"
+     ],
+     "a": 2,
+     "e": "Böbrek üstü bezinden salgılanan adrenalin vücudu stres ve tehlike durumlarına hazırlar.",
+     "l": 2
+    },
+    {
+     "q": "Gözde renkli görmeyi sağlayan retina hücreleri aşağıdakilerden hangisidir?",
+     "o": [
+      "Çubuk hücreleri",
+      "Kornea hücreleri",
+      "İris hücreleri",
+      "Koni hücreleri",
+      "Göz merceği hücreleri"
+     ],
+     "a": 3,
+     "e": "Koni hücreleri renkli görmeyi; çubuk hücreler az ışıkta siyah-beyaz görmeyi sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Uzağı net göremeyen (miyop) bir kişinin görme kusuru hangi tür mercekle düzeltilir?",
+     "o": [
+      "İnce kenarlı (ıraksak) mercek",
+      "Kalın kenarlı (yakınsak) mercek",
+      "Düz ayna",
+      "Silindirik ayna",
+      "Prizma"
+     ],
+     "a": 0,
+     "e": "Miyopide görüntü retinanın önüne düşer; ince kenarlı mercek ışığı dağıtarak görüntüyü retinaya taşır.",
+     "l": 3
+    },
+    {
+     "q": "İç kulakta denge ile ilgili reseptörleri bulunduran yapı aşağıdakilerden hangisidir?",
+     "o": [
+      "Salyangoz",
+      "Kulak zarı",
+      "Yarım daire kanalları",
+      "Örs kemiği",
+      "Kulak kepçesi"
+     ],
+     "a": 2,
+     "e": "Yarım daire kanalları ve dehliz dengeden, salyangoz işitmeden sorumludur.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "biy_genden_proteine",
+   "title": "Genden Proteine ve Genetik Mühendisliği",
+   "minutes": 7,
+   "summary": [
+    [
+     "DNA'nın yapısı",
+     "DNA, Watson ve Crick'in 1953'te ortaya koyduğu modele göre çift sarmal yapıdadır. Zincirler birbirine zıt yönlü (antiparalel) ve tamamlayıcıdır; A–T (2 hidrojen bağı), G–C (3 hidrojen bağı) eşleşir. Bu nedenle çift zincirli DNA'da A = T, G = C ve purin sayısı = pirimidin sayısıdır (Chargaff kuralı). Nükleotitler zincirde fosfodiester bağlarıyla bağlanır."
+    ],
+    [
+     "DNA replikasyonu",
+     "DNA kendini yarı korunumlu (semikonservatif) olarak eşler: her yeni DNA molekülünde bir eski, bir yeni zincir bulunur. Helikaz enzimi hidrojen bağlarını kopararak zincirleri açar; DNA polimeraz kalıp zincire tamamlayıcı nükleotitleri ekler; ligaz parçaları birleştirir. Ökaryotlarda eşlenme interfazın S evresinde, çekirdekte (ayrıca mitokondri ve kloroplastta) gerçekleşir."
+    ],
+    [
+     "Gen ve genetik kod",
+     "Gen, bir protein ya da RNA'yı şifreleyen DNA bölümüdür. Genetik şifrede mRNA üzerindeki ardışık üç nükleotit bir kodonu oluşturur ve bir amino asidi belirler. 64 kodon vardır; bunlardan üçü durdurma (stop) kodonudur, AUG başlatma kodonudur ve metiyonini şifreler. Genetik kod hemen hemen tüm canlılarda ortaktır."
+    ],
+    [
+     "Transkripsiyon (yazılım)",
+     "DNA'nın bir zincirindeki bilgi RNA polimeraz enzimiyle mRNA'ya aktarılır. Ökaryotlarda çekirdekte gerçekleşir. RNA'da timin yerine urasil bulunur; DNA'daki A'nın karşısına mRNA'da U gelir. Üç tip RNA protein sentezinde görevlidir: mRNA (şifreyi taşır), tRNA (amino asit taşır, antikodon içerir), rRNA (ribozomun yapısına katılır)."
+    ],
+    [
+     "Translasyon (çeviri)",
+     "Ribozomda gerçekleşir. tRNA'lar antikodonlarıyla mRNA kodonlarına tamamlayıcı olarak bağlanır ve getirdikleri amino asitler peptit bağıyla birleştirilir. Her peptit bağı oluşumunda bir molekül su açığa çıkar (n amino asitten oluşan tek zincirli bir polipeptitte n−1 peptit bağı). Durdurma kodonuna gelince sentez biter. Protein sentezinde enerji harcanır."
+    ],
+    [
+     "Mutasyon",
+     "DNA'nın nükleotit dizisindeki değişiklik mutasyondur; X ışını, UV ışını, bazı kimyasallar mutasyona yol açabilir. Tek bir nükleotit değişmesi bir kodonu değiştirebilir; orak hücre anemisi hemoglobin genindeki nokta mutasyonuna örnektir. Her mutasyon zararlı değildir; varyasyonun kaynağıdır."
+    ],
+    [
+     "Biyoteknoloji ve genetik mühendisliği",
+     "Genetik mühendisliğinde restriksiyon (kesici) enzimler DNA'yı belirli dizilerden keser, ligaz parçaları birleştirir. Bakteri plazmitleri vektör (taşıyıcı) olarak kullanılır; örneğin insan insülin geni bakteriye aktarılarak insülin ürettirilir (rekombinant DNA). Gen aktarılan canlılara GDO (genetiği değiştirilmiş organizma) denir. PCR (polimeraz zincir tepkimesi) belirli bir DNA bölgesini kısa sürede çok sayıda çoğaltır. DNA parmak izi adli tıpta kimlik tespiti ve babalık testlerinde kullanılır. Klonlama genetik olarak özdeş bireyler elde etmektir (Dolly koyunu, 1996)."
+    ],
+    [
+     "Biyoetik",
+     "Gen tedavisi, kök hücre çalışmaları, klonlama ve GDO'lar etik, hukuki ve güvenlik tartışmalarına konu olur. Genetik bilgilerin gizliliği ve kişisel verilerin korunması biyoetiğin önemli konularıdır."
+    ]
+   ],
+   "mustKnow": [
+    "DNA replikasyonu yarı korunumludur.",
+    "Helikaz zincirleri açar, DNA polimeraz nükleotit ekler, ligaz birleştirir.",
+    "Çift zincirli DNA'da A = T, G = C; purin = pirimidin.",
+    "Kodon üç nükleotittir; 64 kodon, 3'ü stop; AUG başlatma kodonu.",
+    "Transkripsiyon çekirdekte (RNA polimeraz), translasyon ribozomda olur.",
+    "tRNA antikodon taşır ve amino asidi ribozoma getirir.",
+    "n amino asitli tek zincirde n−1 peptit bağı ve n−1 su oluşur.",
+    "Restriksiyon enzimi keser, ligaz yapıştırır; plazmit vektördür.",
+    "PCR DNA'yı çoğaltır; DNA parmak izi kimlik tespitinde kullanılır."
+   ],
+   "haps": [
+    {
+     "f": "DNA'nın çift sarmal modelini kimler ortaya koydu?",
+     "b": "Watson ve Crick (1953)."
+    },
+    {
+     "f": "Başlatma kodonu hangisidir?",
+     "b": "AUG (metiyonin)."
+    },
+    {
+     "f": "RNA'da timin yerine hangi baz bulunur?",
+     "b": "Urasil."
+    },
+    {
+     "f": "Gen aktarımında sık kullanılan bakteri DNA'sı nedir?",
+     "b": "Plazmit."
+    },
+    {
+     "f": "Belirli bir DNA bölgesini çoğaltan yöntem nedir?",
+     "b": "PCR (polimeraz zincir tepkimesi)."
+    },
+    {
+     "f": "Klonlanan ilk memeli hangisidir?",
+     "b": "Dolly koyunu (1996)."
+    },
+    {
+     "f": "Ligaz enziminin görevi nedir?",
+     "b": "DNA parçalarını birleştirmek."
+    },
+    {
+     "f": "Durdurma kodonları hangileridir?",
+     "b": "UAA, UAG, UGA."
+    },
+    {
+     "f": "Antikodon hangi molekülde bulunur?",
+     "b": "tRNA'da."
+    },
+    {
+     "f": "Chargaff kuralı nedir?",
+     "b": "Çift zincirli DNA'da A = T ve G = C."
+    },
+    {
+     "f": "RNA polimeraz hangi olayda görev alır?",
+     "b": "Transkripsiyonda (mRNA sentezi)."
+    },
+    {
+     "f": "Orak hücre anemisi ne tür bir değişikliktir?",
+     "b": "Hemoglobin geninde nokta mutasyonu."
+    }
+   ],
+   "questions": [
+    {
+     "q": "DNA'nın çift sarmal modelini 1953 yılında ortaya koyan bilim insanları aşağıdakilerden hangisidir?",
+     "o": [
+      "Mendel ve Morgan",
+      "Watson ve Crick",
+      "Schleiden ve Schwann",
+      "Pasteur ve Koch",
+      "Darwin ve Wallace"
+     ],
+     "a": 1,
+     "e": "James Watson ve Francis Crick DNA'nın çift sarmal yapısını 1953'te açıklamıştır.",
+     "l": 1
+    },
+    {
+     "q": "Çift zincirli bir DNA molekülünde adenin bazının karşısına hangi baz gelir?",
+     "o": [
+      "Guanin",
+      "Sitozin",
+      "Urasil",
+      "Timin",
+      "Adenin"
+     ],
+     "a": 3,
+     "e": "DNA'da adenin timinle (2 hidrojen bağı), guanin sitozinle (3 hidrojen bağı) eşleşir.",
+     "l": 2
+    },
+    {
+     "q": "Çift zincirli bir DNA molekülünde 30 adenin ve 20 guanin bulunduğuna göre toplam nükleotit sayısı kaçtır?",
+     "o": [
+      "100",
+      "50",
+      "60",
+      "80",
+      "120"
+     ],
+     "a": 0,
+     "e": "A = T = 30 ve G = C = 20 olduğundan toplam nükleotit 30 + 30 + 20 + 20 = 100'dür.",
+     "l": 3
+    },
+    {
+     "q": "Çift zincirli bir DNA'da 30 A–T ve 20 G–C baz çifti varsa zincirler arasında toplam kaç hidrojen bağı bulunur?",
+     "o": [
+      "50",
+      "100",
+      "110",
+      "150",
+      "120"
+     ],
+     "a": 4,
+     "e": "A–T çiftlerinde 2, G–C çiftlerinde 3 bağ vardır: 30 × 2 + 20 × 3 = 120.",
+     "l": 3
+    },
+    {
+     "q": "Çift zincirli DNA için aşağıdaki eşitliklerden hangisi her zaman doğrudur?",
+     "o": [
+      "Adenin sayısı = Guanin sayısı",
+      "Timin sayısı = Sitozin sayısı",
+      "Purin bazı sayısı = Pirimidin bazı sayısı",
+      "Adenin sayısı = Sitozin sayısı",
+      "Şeker sayısı = Baz sayısının yarısı"
+     ],
+     "a": 2,
+     "e": "Her purin (A, G) bir pirimidinle (T, C) eşleştiğinden purin sayısı pirimidin sayısına eşittir.",
+     "l": 2
+    },
+    {
+     "q": "DNA'nın eşlenmesinde her yeni molekülün bir eski bir yeni zincir taşımasına ne ad verilir?",
+     "o": [
+      "Korunumlu eşlenme",
+      "Dağınık eşlenme",
+      "Transkripsiyon",
+      "Yarı korunumlu eşlenme",
+      "Translasyon"
+     ],
+     "a": 3,
+     "e": "DNA replikasyonu yarı korunumludur; her yeni DNA'da kalıp zincirlerden biri korunur.",
+     "l": 2
+    },
+    {
+     "q": "DNA eşlenmesi sırasında iki zincir arasındaki hidrojen bağlarını kopararak zincirleri ayıran enzim aşağıdakilerden hangisidir?",
+     "o": [
+      "Helikaz",
+      "Ligaz",
+      "DNA polimeraz",
+      "RNA polimeraz",
+      "Restriksiyon enzimi"
+     ],
+     "a": 0,
+     "e": "Helikaz DNA'nın çift zincirini açar; DNA polimeraz yeni nükleotitleri ekler, ligaz parçaları birleştirir.",
+     "l": 2
+    },
+    {
+     "q": "Bir DNA molekülü art arda 3 kez eşlendiğinde toplam kaç DNA molekülü oluşur?",
+     "o": [
+      "3",
+      "4",
+      "8",
+      "6",
+      "9"
+     ],
+     "a": 2,
+     "e": "Her eşlenmede sayı iki katına çıkar: 2³ = 8 DNA molekülü oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Ökaryot hücrelerde DNA eşlenmesi hücre döngüsünün hangi döneminde gerçekleşir?",
+     "o": [
+      "Metafaz",
+      "Anafaz",
+      "Telofaz",
+      "Profaz",
+      "İnterfaz"
+     ],
+     "a": 4,
+     "e": "DNA, bölünmeye hazırlık olan interfazın S evresinde eşlenir.",
+     "l": 1
+    },
+    {
+     "q": "Genetik şifrede bir amino asidi belirleyen ardışık üç nükleotitlik mRNA dizisine ne ad verilir?",
+     "o": [
+      "Antikodon",
+      "Kodon",
+      "Gen",
+      "Alel",
+      "Kromozom"
+     ],
+     "a": 1,
+     "e": "mRNA üzerindeki her üçlü nükleotit bir kodondur ve bir amino asidi ya da durdurma sinyalini belirler.",
+     "l": 1
+    },
+    {
+     "q": "Protein sentezini başlatan ve metiyonin amino asidini şifreleyen kodon aşağıdakilerden hangisidir?",
+     "o": [
+      "UAA",
+      "AUG",
+      "UGA",
+      "UAG",
+      "GGG"
+     ],
+     "a": 1,
+     "e": "AUG başlatma kodonudur; UAA, UAG ve UGA durdurma kodonlarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Genetik kodla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Toplam 64 kodon vardır.",
+      "Üç kodon durdurma görevi yapar.",
+      "Bir amino asit birden fazla kodonla şifrelenebilir.",
+      "Her canlı türü tamamen farklı bir genetik kod kullanır.",
+      "Kodonlar üç nükleotitten oluşur."
+     ],
+     "a": 3,
+     "e": "Genetik kod hemen hemen tüm canlılarda ortaktır; bu nedenle insan geni bakteride çalışabilir.",
+     "l": 3
+    },
+    {
+     "q": "DNA'daki bilginin mRNA'ya aktarılmasına ne ad verilir?",
+     "o": [
+      "Transkripsiyon",
+      "Translasyon",
+      "Replikasyon",
+      "Mutasyon",
+      "Rekombinasyon"
+     ],
+     "a": 0,
+     "e": "Transkripsiyon (yazılım), RNA polimerazın DNA kalıbından mRNA sentezlemesidir.",
+     "l": 2
+    },
+    {
+     "q": "Ökaryot hücrelerde transkripsiyon genellikle hücrenin neresinde gerçekleşir?",
+     "o": [
+      "Ribozomda",
+      "Golgi cisimciğinde",
+      "Lizozomda",
+      "Hücre zarında",
+      "Çekirdekte"
+     ],
+     "a": 4,
+     "e": "DNA'nın büyük bölümü çekirdekte olduğundan mRNA sentezi çekirdekte olur; translasyon ise ribozomda gerçekleşir.",
+     "l": 2
+    },
+    {
+     "q": "DNA'nın kalıp zincirindeki \"TAC GGA\" dizisinden sentezlenecek mRNA dizisi aşağıdakilerden hangisidir?",
+     "o": [
+      "AUG CCU",
+      "ATG CCT",
+      "UAC GGA",
+      "AUG GGU",
+      "TUG CCU"
+     ],
+     "a": 0,
+     "e": "Kalıp zincirde T karşısına A, A karşısına U, C karşısına G, G karşısına C gelir; böylece AUG CCU oluşur.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Protein sentezinde amino asitleri ribozoma taşıyan RNA çeşidi aşağıdakilerden hangisidir?",
+     "o": [
+      "mRNA",
+      "rRNA",
+      "tRNA",
+      "DNA",
+      "Plazmit"
+     ],
+     "a": 2,
+     "e": "Taşıyıcı RNA (tRNA) antikodonuyla mRNA kodonuna bağlanır ve amino asidi ribozoma getirir.",
+     "l": 2
+    },
+    {
+     "q": "Translasyon (çeviri) hücrede hangi yapıda gerçekleşir?",
+     "o": [
+      "Çekirdekçik",
+      "Lizozom",
+      "Sentrozom",
+      "Ribozom",
+      "Koful"
+     ],
+     "a": 3,
+     "e": "mRNA'daki şifre ribozomda okunarak amino asit dizisine çevrilir.",
+     "l": 2
+    },
+    {
+     "q": "100 amino asitten oluşan tek zincirli bir polipeptit sentezlenirken kaç peptit bağı kurulur?",
+     "o": [
+      "99",
+      "100",
+      "101",
+      "50",
+      "200"
+     ],
+     "a": 0,
+     "e": "n amino asitli tek zincirde n − 1 peptit bağı kurulur; 100 − 1 = 99 bağ oluşur ve 99 su açığa çıkar.",
+     "l": 3
+    },
+    {
+     "q": "mRNA üzerindeki bir kodon \"GCA\" ise bu kodona bağlanacak tRNA'nın antikodonu aşağıdakilerden hangisidir?",
+     "o": [
+      "GCA",
+      "CGT",
+      "CGU",
+      "UGC",
+      "GCU"
+     ],
+     "a": 2,
+     "e": "Antikodon kodona tamamlayıcıdır: G–C, C–G, A–U eşleşmesiyle CGU olur.",
+     "l": 3
+    },
+    {
+     "q": "Protein sentezi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Enerji harcanmadan gerçekleşir.",
+      "Sentez başlatma kodonunda sona erer.",
+      "Yalnızca hayvan hücrelerinde olur.",
+      "Amino asitleri mRNA taşır.",
+      "Amino asitler arasında peptit bağı kurulurken su açığa çıkar."
+     ],
+     "a": 4,
+     "e": "Peptit bağı dehidrasyon sentezidir; her bağda bir su molekülü oluşur. Protein sentezi enerji gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "DNA'nın nükleotit dizisinde meydana gelen kalıcı değişikliğe ne ad verilir?",
+     "o": [
+      "Modifikasyon",
+      "Mutasyon",
+      "Adaptasyon",
+      "Transkripsiyon",
+      "Replikasyon"
+     ],
+     "a": 1,
+     "e": "Mutasyon DNA dizisindeki kalıtsal değişikliktir; UV, X ışınları ve bazı kimyasallar mutasyona yol açabilir.",
+     "l": 2
+    },
+    {
+     "q": "Hemoglobin genindeki tek bir baz değişikliği sonucu ortaya çıkan kalıtsal hastalık aşağıdakilerden hangisidir?",
+     "o": [
+      "Down sendromu",
+      "Orak hücre anemisi",
+      "Grip",
+      "Raşitizm",
+      "Renk körlüğü"
+     ],
+     "a": 1,
+     "e": "Orak hücre anemisinde hemoglobin genindeki nokta mutasyonu tek bir amino asidi değiştirir ve alyuvar şeklini bozar.",
+     "l": 3
+    },
+    {
+     "q": "Genetik mühendisliğinde DNA'yı belirli nükleotit dizilerinden kesen enzimlere ne ad verilir?",
+     "o": [
+      "Ligazlar",
+      "Helikazlar",
+      "Amilazlar",
+      "Restriksiyon enzimleri",
+      "Lipazlar"
+     ],
+     "a": 3,
+     "e": "Restriksiyon (kesim) enzimleri DNA'yı tanıdıkları özel dizilerden keser; ligaz ise parçaları birleştirir.",
+     "l": 2
+    },
+    {
+     "q": "Gen aktarımında yabancı geni bakteriye taşımak için sıkça kullanılan halkasal DNA aşağıdakilerden hangisidir?",
+     "o": [
+      "Plazmit",
+      "Kromozom",
+      "Ribozom",
+      "Mitokondri",
+      "Sentriyol"
+     ],
+     "a": 0,
+     "e": "Plazmitler bakterilerde ana kromozom dışında bulunan halkasal DNA'lardır ve vektör olarak kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "İnsan insülin geninin bakteriye aktarılarak insülin üretilmesi aşağıdaki uygulamalardan hangisine örnektir?",
+     "o": [
+      "Klonlama",
+      "Aşılama",
+      "Fermantasyon",
+      "Doğal seçilim",
+      "Rekombinant DNA teknolojisi"
+     ],
+     "a": 4,
+     "e": "Farklı kaynaklardan DNA'ların birleştirilmesiyle oluşturulan rekombinant DNA, bakteride insülin ürettirmek için kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Gen aktarımı yapılarak kalıtsal yapısı değiştirilmiş canlılara ne ad verilir?",
+     "o": [
+      "Klon",
+      "Mutant virüs",
+      "GDO",
+      "Hibrit",
+      "Fosil"
+     ],
+     "a": 2,
+     "e": "Genetiği değiştirilmiş organizma (GDO), başka bir canlıdan gen aktarılmış canlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Belirli bir DNA bölgesini laboratuvarda kısa sürede milyonlarca kez çoğaltmaya yarayan yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Elektroforez",
+      "Kromatografi",
+      "Mikroskopi",
+      "PCR (polimeraz zincir tepkimesi)",
+      "Santrifüj"
+     ],
+     "a": 3,
+     "e": "PCR ile çok az miktardaki DNA örneği bile çoğaltılarak incelenebilir.",
+     "l": 2
+    },
+    {
+     "q": "Adli olaylarda suçlunun belirlenmesi ve babalık testlerinde kullanılan genetik yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "DNA parmak izi analizi",
+      "Kan basıncı ölçümü",
+      "Röntgen çekimi",
+      "Kan şekeri ölçümü",
+      "Ultrason"
+     ],
+     "a": 0,
+     "e": "Her bireyin DNA dizisi (tek yumurta ikizleri hariç) farklı olduğundan DNA parmak izi kimlik tespitinde kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Vücut hücresinden alınan çekirdeğin, çekirdeği çıkarılmış yumurta hücresine aktarılmasıyla doğan Dolly koyunu aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Mutasyon",
+      "Doğal seçilim",
+      "Klonlama",
+      "Eşeyli üreme",
+      "Krossing-over"
+     ],
+     "a": 2,
+     "e": "Dolly, 1996'da vücut hücresi çekirdeği aktarımıyla elde edilen ilk klon memelidir ve çekirdeği aldığı koyunla genetik olarak aynıdır.",
+     "l": 3
+    },
+    {
+     "q": "Ribozomun yapısına katılan RNA çeşidi aşağıdakilerden hangisidir?",
+     "o": [
+      "mRNA",
+      "tRNA",
+      "DNA",
+      "ATP",
+      "rRNA"
+     ],
+     "a": 4,
+     "e": "Ribozomal RNA (rRNA) proteinlerle birlikte ribozomun yapısını oluşturur.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "biy_enerji",
+   "title": "Canlılarda Enerji Dönüşümleri",
+   "minutes": 7,
+   "summary": [
+    [
+     "ATP",
+     "ATP (adenozin trifosfat) adenin bazı, riboz şekeri ve üç fosfattan oluşur. Fosfatlar arasındaki bağlar koptuğunda enerji açığa çıkar (ATP → ADP + P). ATP üretimi fotosentezde (fotofosforilasyon), solunumda (substrat düzeyinde ve oksidatif fosforilasyon) ve kemosentezde gerçekleşir. ATP hücreler arasında taşınmaz, her hücre kendi ATP'sini üretir."
+    ],
+    [
+     "Fotosentez",
+     "Fotosentez ışık enerjisinin kimyasal bağ enerjisine dönüştürülmesidir: 6CO2 + 6H2O → (ışık, klorofil) → C6H12O6 + 6O2. Bitkiler, algler ve siyanobakteriler fotosentez yapar. Ökaryotlarda kloroplastta gerçekleşir. Açığa çıkan oksijen sudan gelir."
+    ],
+    [
+     "Fotosentez evreleri",
+     "Işığa bağımlı tepkimeler kloroplastın tilakoit zarlarında olur: ışık enerjisi klorofil tarafından soğurulur, su parçalanır (fotoliz), O2 açığa çıkar, ATP ve NADPH üretilir. Işıktan bağımsız tepkimeler (Calvin döngüsü) stromada gerçekleşir: ATP ve NADPH kullanılarak CO2 organik bileşiklere (glikoz) dönüştürülür."
+    ],
+    [
+     "Fotosentez hızını etkileyen faktörler",
+     "Işık şiddeti, CO2 miktarı, sıcaklık, su, mineraller (Mg, N), klorofil miktarı ve ışığın dalga boyu fotosentez hızını etkiler. Klorofil en çok mor-mavi ve kırmızı ışığı soğurur, yeşil ışığı büyük ölçüde yansıtır; bu nedenle yapraklar yeşil görünür. En az verimli ışık yeşildir. Bir faktör artırıldığında hız belli bir noktaya kadar artar, sonra diğer faktörler sınırlayıcı olur."
+    ],
+    [
+     "Kemosentez",
+     "Bazı bakteriler (nitrifikasyon bakterileri, kükürt bakterileri gibi) ışık yerine inorganik maddelerin oksidasyonundan elde ettikleri kimyasal enerjiyle CO2'den organik madde üretir. Kemosentez yapanlar ototrof üreticilerdir; ışık gerekmez, klorofil kullanılmaz. Okyanus tabanındaki sıcak su kaynaklarının çevresindeki ekosistemler kemosentezle beslenir."
+    ],
+    [
+     "Oksijenli solunum",
+     "C6H12O6 + 6O2 → 6CO2 + 6H2O + enerji (ATP). Glikoliz sitoplazmada olur: glikoz iki pirüvata yıkılır, net 2 ATP kazanılır. Ökaryotlarda pirüvat mitokondriye girer; Krebs döngüsü mitokondri matriksinde, elektron taşıma sistemi (ETS) iç zarda gerçekleşir. ETS'de son elektron alıcısı oksijendir ve su oluşur. En çok ATP ETS'de (oksidatif fosforilasyon) üretilir."
+    ],
+    [
+     "Oksijensiz solunum ve fermantasyon",
+     "Oksijen yokluğunda glikoz tam yıkılamaz, yalnız glikoliz ile net 2 ATP kazanılır. Etil alkol fermantasyonunda (maya mantarları) etil alkol ve CO2 oluşur; ekmek hamurunun kabarması bu olayla ilişkilidir. Laktik asit fermantasyonunda (bazı bakteriler ve oksijen yetersizliğinde çizgili kas hücreleri) laktik asit oluşur; yoğurt, peynir ve turşu yapımında kullanılır. Fermantasyon sitoplazmada gerçekleşir."
+    ],
+    [
+     "Fotosentez ve solunumun karşılaştırılması",
+     "Fotosentez yalnızca klorofilli hücrelerde ve ışıkta olur, enerji depolar, CO2 harcar ve O2 üretir. Solunum tüm canlı hücrelerde gece-gündüz sürer, depolanmış enerjiyi ATP'ye çevirir, O2 harcar (oksijenli solunumda) ve CO2 üretir. Bitkiler gündüz hem fotosentez hem solunum yapar."
+    ]
+   ],
+   "mustKnow": [
+    "Fotosentezde açığa çıkan O2 sudan gelir.",
+    "Işığa bağımlı tepkimeler tilakoitte, Calvin döngüsü stromada.",
+    "Klorofil en az yeşil ışığı soğurur.",
+    "Kemosentezde ışık değil, inorganik maddelerin oksidasyon enerjisi kullanılır.",
+    "Glikoliz sitoplazmada; Krebs matrikste; ETS mitokondri iç zarında.",
+    "ETS'de son elektron alıcısı oksijendir.",
+    "Fermantasyonda net 2 ATP; etil alkol fermantasyonunda CO2 de çıkar.",
+    "Yorgun kasta laktik asit birikir.",
+    "Solunum tüm canlı hücrelerde sürekli gerçekleşir."
+   ],
+   "haps": [
+    {
+     "f": "Fotosentezde suyun ışıkla parçalanmasına ne denir?",
+     "b": "Fotoliz."
+    },
+    {
+     "f": "Calvin döngüsü kloroplastın neresinde gerçekleşir?",
+     "b": "Stromada."
+    },
+    {
+     "f": "Glikolizde net kaç ATP kazanılır?",
+     "b": "Net 2 ATP."
+    },
+    {
+     "f": "Oksijenli solunumda son elektron alıcısı nedir?",
+     "b": "Oksijen (su oluşur)."
+    },
+    {
+     "f": "Hamurun kabarmasını sağlayan gaz hangisidir?",
+     "b": "Etil alkol fermantasyonunda açığa çıkan CO2."
+    },
+    {
+     "f": "Kemosentez yapan canlılara örnek?",
+     "b": "Nitrifikasyon ve kükürt bakterileri."
+    },
+    {
+     "f": "Fotofosforilasyon nedir?",
+     "b": "Fotosentezde ışık enerjisiyle ATP üretimi."
+    },
+    {
+     "f": "ETS nerededir?",
+     "b": "Mitokondri iç zarında (kristalarda)."
+    },
+    {
+     "f": "Yoğurt hangi fermantasyonla yapılır?",
+     "b": "Laktik asit fermantasyonu."
+    },
+    {
+     "f": "Kemosentezin enerji kaynağı nedir?",
+     "b": "İnorganik maddelerin oksidasyonu."
+    },
+    {
+     "f": "Fotosentezin ışığa bağımlı evresi nerededir?",
+     "b": "Tilakoit zarlarında."
+    },
+    {
+     "f": "Fermantasyonda net ATP kazancı nedir?",
+     "b": "2 ATP (yalnız glikolizden)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "ATP molekülünün yapısında aşağıdakilerden hangisi bulunmaz?",
+     "o": [
+      "Adenin bazı",
+      "Deoksiriboz şekeri",
+      "Riboz şekeri",
+      "Üç fosfat grubu",
+      "Fosfat bağları"
+     ],
+     "a": 1,
+     "e": "ATP adenin, riboz ve üç fosfattan oluşur; deoksiriboz DNA'da bulunur.",
+     "l": 1
+    },
+    {
+     "q": "ATP ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Enerji gerektiren olaylarda doğrudan kullanılır.",
+      "Yıkılınca ADP ve fosfat oluşur.",
+      "Solunumla üretilebilir.",
+      "Hücreler arasında kan yoluyla taşınarak kullanılır.",
+      "Fotosentezde üretilebilir."
+     ],
+     "a": 3,
+     "e": "ATP depolanmaz ve hücreler arasında taşınmaz; her hücre kendi ATP'sini üretir.",
+     "l": 2
+    },
+    {
+     "q": "Fotosentezde kullanılan enerji kaynağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Işık enerjisi",
+      "Isı enerjisi",
+      "Ses enerjisi",
+      "Kimyasal tepkimelerden elde edilen enerji",
+      "Elektrik enerjisi"
+     ],
+     "a": 0,
+     "e": "Fotosentezde ışık enerjisi klorofil tarafından soğurularak kimyasal bağ enerjisine dönüştürülür.",
+     "l": 1
+    },
+    {
+     "q": "Fotosentez denkleminde girenler ve ürünler aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "CO2 + H2O → glikoz + O2",
+      "Glikoz + O2 → CO2 + H2O",
+      "O2 + H2O → glikoz + CO2",
+      "Glikoz + CO2 → O2 + H2O",
+      "CO2 + O2 → glikoz + H2O"
+     ],
+     "a": 0,
+     "e": "Fotosentezde karbondioksit ve su kullanılarak glikoz ve oksijen üretilir.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Fotosentezde atmosfere verilen oksijen gazının kaynağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Karbondioksit",
+      "Glikoz",
+      "Klorofil",
+      "Mineraller",
+      "Su"
+     ],
+     "a": 4,
+     "e": "Işığa bağımlı tepkimelerde su parçalanır (fotoliz) ve açığa çıkan oksijen sudan gelir.",
+     "l": 2
+    },
+    {
+     "q": "Ökaryot bir bitki hücresinde fotosentez hangi organelde gerçekleşir?",
+     "o": [
+      "Mitokondri",
+      "Ribozom",
+      "Kloroplast",
+      "Golgi cisimciği",
+      "Lizozom"
+     ],
+     "a": 2,
+     "e": "Fotosentez kloroplastta; ışığa bağımlı tepkimeler tilakoitte, Calvin döngüsü stromada olur.",
+     "l": 2
+    },
+    {
+     "q": "Fotosentezin ışığa bağımlı tepkimelerinde aşağıdakilerden hangisi gerçekleşmez?",
+     "o": [
+      "Suyun parçalanması",
+      "Oksijen açığa çıkması",
+      "ATP üretilmesi",
+      "Karbondioksitin glikoza dönüştürülmesi",
+      "NADPH üretilmesi"
+     ],
+     "a": 3,
+     "e": "CO2'nin organik maddeye bağlanması stromadaki ışıktan bağımsız tepkimelerde (Calvin döngüsü) gerçekleşir.",
+     "l": 3
+    },
+    {
+     "q": "Calvin döngüsü kloroplastın hangi bölümünde gerçekleşir?",
+     "o": [
+      "Stroma",
+      "Tilakoit zarı",
+      "Dış zar",
+      "İç zar",
+      "Granum lümeni"
+     ],
+     "a": 0,
+     "e": "Işıktan bağımsız tepkimeler kloroplastın sıvı kısmı olan stromada gerçekleşir.",
+     "l": 2
+    },
+    {
+     "q": "Klorofil molekülünün en az soğurduğu ve büyük ölçüde yansıttığı ışık rengi aşağıdakilerden hangisidir?",
+     "o": [
+      "Kırmızı",
+      "Mavi",
+      "Yeşil",
+      "Mor",
+      "Turuncu"
+     ],
+     "a": 2,
+     "e": "Klorofil mavi-mor ve kırmızı ışığı iyi soğurur; yeşil ışığı yansıttığı için yapraklar yeşil görünür.",
+     "l": 3
+    },
+    {
+     "q": "Fotosentez hızını,\nI. Işık şiddeti\nII. Ortamdaki karbondioksit miktarı\nIII. Sıcaklık\nfaktörlerinden hangileri etkiler?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Işık şiddeti, CO2 miktarı ve enzimleri etkileyen sıcaklık fotosentez hızını etkiler.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Işık şiddeti sürekli artırıldığında fotosentez hızının bir noktadan sonra artmayıp sabit kalmasının nedeni aşağıdakilerden hangisi olabilir?",
+     "o": [
+      "Klorofilin tamamen yok olması",
+      "Oksijen üretiminin durması",
+      "Bitkinin solunumu bırakması",
+      "Işığın enerjisinin sıfırlanması",
+      "Karbondioksit miktarı gibi başka bir faktörün sınırlayıcı olması"
+     ],
+     "a": 4,
+     "e": "Bir faktör artırıldığında hız belli bir noktaya kadar artar; sonra CO2, sıcaklık gibi diğer faktörler sınırlayıcı olur.",
+     "l": 3
+    },
+    {
+     "q": "Kemosentez ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Işık enerjisi kullanılır.",
+      "İnorganik maddelerin oksidasyonundan elde edilen enerji kullanılır.",
+      "Klorofil gereklidir.",
+      "Yalnızca yeşil bitkiler yapar.",
+      "Organik maddeler parçalanarak enerji elde edilir."
+     ],
+     "a": 1,
+     "e": "Kemosentetik bakteriler amonyak, kükürt gibi inorganik maddeleri oksitleyerek kazandıkları enerjiyle organik madde üretir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki canlılardan hangisi kemosentez yaparak besin üretir?",
+     "o": [
+      "Maya mantarı",
+      "Nitrifikasyon bakterileri",
+      "Amip",
+      "Eğrelti otu",
+      "Mantar"
+     ],
+     "a": 1,
+     "e": "Nitrifikasyon bakterileri amonyağı oksitleyerek elde ettikleri enerjiyle kemosentez yapar.",
+     "l": 2
+    },
+    {
+     "q": "Fotosentez ve kemosentezin ortak özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Işık enerjisinin kullanılması",
+      "Klorofil gerektirmesi",
+      "Yalnızca ökaryotlarda görülmesi",
+      "İnorganik maddelerden organik madde üretilmesi",
+      "Oksijen tüketilmesi"
+     ],
+     "a": 3,
+     "e": "Her iki olayda da CO2 kullanılarak organik besin sentezlenir; enerji kaynakları farklıdır.",
+     "l": 3
+    },
+    {
+     "q": "Oksijenli solunumda glikoz yıkıldığında son ürün olarak aşağıdakilerden hangileri oluşur?",
+     "o": [
+      "Karbondioksit ve su",
+      "Etil alkol ve karbondioksit",
+      "Laktik asit",
+      "Oksijen ve glikoz",
+      "Amonyak ve su"
+     ],
+     "a": 0,
+     "e": "Oksijenli solunumda glikoz tamamen yıkılarak CO2 ve H2O oluşur, çok miktarda ATP üretilir.",
+     "l": 1
+    },
+    {
+     "q": "Glikoliz evresi hücrenin neresinde gerçekleşir?",
+     "o": [
+      "Mitokondri matriksinde",
+      "Mitokondri iç zarında",
+      "Kloroplastta",
+      "Çekirdekte",
+      "Sitoplazmada"
+     ],
+     "a": 4,
+     "e": "Glikoliz, oksijenli ve oksijensiz solunumun ortak ilk evresidir ve sitoplazmada gerçekleşir.",
+     "l": 2
+    },
+    {
+     "q": "Glikoliz sonucunda bir glikozdan net kaç ATP kazanılır?",
+     "o": [
+      "4",
+      "6",
+      "2",
+      "36",
+      "0"
+     ],
+     "a": 2,
+     "e": "Glikolizde 4 ATP üretilir, 2 ATP harcanır; net kazanç 2 ATP'dir.",
+     "l": 2
+    },
+    {
+     "q": "Ökaryot hücrelerde Krebs döngüsü nerede gerçekleşir?",
+     "o": [
+      "Sitoplazmada",
+      "Mitokondri dış zarında",
+      "Kloroplast stromasında",
+      "Mitokondri matriksinde",
+      "Ribozomda"
+     ],
+     "a": 3,
+     "e": "Krebs döngüsü mitokondrinin iç sıvısı olan matrikste gerçekleşir.",
+     "l": 2
+    },
+    {
+     "q": "Oksijenli solunumun elektron taşıma sisteminde son elektron alıcısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Oksijen",
+      "Karbondioksit",
+      "Glikoz",
+      "Pirüvat",
+      "Su"
+     ],
+     "a": 0,
+     "e": "ETS'de elektronlar en son oksijene aktarılır ve oksijen hidrojenle birleşerek su oluşturur.",
+     "l": 3
+    },
+    {
+     "q": "Oksijenli solunumda ATP'nin en fazla üretildiği evre aşağıdakilerden hangisidir?",
+     "o": [
+      "Glikoliz",
+      "Krebs döngüsü",
+      "Elektron taşıma sistemi (oksidatif fosforilasyon)",
+      "Pirüvatın oluşumu",
+      "Fermantasyon"
+     ],
+     "a": 2,
+     "e": "ATP'lerin büyük kısmı mitokondri iç zarındaki ETS'de oksidatif fosforilasyonla üretilir.",
+     "l": 3
+    },
+    {
+     "q": "Etil alkol fermantasyonunda aşağıdakilerden hangisi oluşmaz?",
+     "o": [
+      "Etil alkol",
+      "Karbondioksit",
+      "ATP",
+      "Pirüvat (ara ürün olarak)",
+      "Oksijen"
+     ],
+     "a": 4,
+     "e": "Etil alkol fermantasyonunda glikozdan pirüvat üzerinden etil alkol ve CO2 oluşur; oksijen açığa çıkmaz.",
+     "l": 2
+    },
+    {
+     "q": "Ekmek hamurunun kabarmasını sağlayan gaz aşağıdakilerden hangisidir?",
+     "o": [
+      "Oksijen",
+      "Karbondioksit",
+      "Azot",
+      "Hidrojen",
+      "Metan"
+     ],
+     "a": 1,
+     "e": "Maya mantarlarının etil alkol fermantasyonunda açığa çıkardığı CO2 hamuru kabartır.",
+     "l": 1
+    },
+    {
+     "q": "Yoğurt yapımında sütün mayalanmasını sağlayan olay aşağıdakilerden hangisidir?",
+     "o": [
+      "Etil alkol fermantasyonu",
+      "Laktik asit fermantasyonu",
+      "Fotosentez",
+      "Kemosentez",
+      "Oksijenli solunum"
+     ],
+     "a": 1,
+     "e": "Yoğurt bakterileri laktik asit fermantasyonu yapar; oluşan laktik asit sütü pıhtılaştırır.",
+     "l": 2
+    },
+    {
+     "q": "Ağır egzersiz sırasında oksijen yetersizliğinde çizgili kas hücrelerinde biriken ve yorgunluğa katkıda bulunan madde aşağıdakilerden hangisidir?",
+     "o": [
+      "Etil alkol",
+      "Üre",
+      "Glikojen",
+      "Laktik asit",
+      "Karbondioksit"
+     ],
+     "a": 3,
+     "e": "Oksijen yetersiz kaldığında kas hücreleri laktik asit fermantasyonu yaparak ATP üretir; laktik asit birikir.",
+     "l": 3
+    },
+    {
+     "q": "Oksijenli solunum ve fermantasyon için,\nI. Glikoliz evresi\nII. ATP üretimi\nIII. Oksijen kullanımı\nözelliklerinden hangileri ortaktır?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Her ikisinde de glikoliz görülür ve ATP üretilir; oksijen yalnızca oksijenli solunumda kullanılır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Fermantasyonda bir glikozdan net kaç ATP elde edilir?",
+     "o": [
+      "2",
+      "0",
+      "4",
+      "10",
+      "38"
+     ],
+     "a": 0,
+     "e": "Fermantasyonda ATP yalnızca glikolizde üretilir; net kazanç 2 ATP'dir.",
+     "l": 2
+    },
+    {
+     "q": "Fotosentez ile oksijenli solunum karşılaştırıldığında aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Fotosentez CO2 kullanır, solunum CO2 üretir.",
+      "Fotosentez ışık gerektirir.",
+      "Solunum tüm canlı hücrelerde gerçekleşir.",
+      "Fotosentezde enerji depolanır, solunumda açığa çıkar.",
+      "İkisi de yalnızca gündüz gerçekleşir."
+     ],
+     "a": 4,
+     "e": "Solunum gece-gündüz sürekli devam eder; yalnızca fotosentez ışığa bağlıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki canlılardan hangisi fotosentez yapamaz?",
+     "o": [
+      "Buğday",
+      "Siyanobakteri",
+      "Şapkalı mantar",
+      "Su yosunu (alg)",
+      "Öglena"
+     ],
+     "a": 2,
+     "e": "Mantarlar klorofil taşımaz ve heterotrof beslenir; diğerleri fotosentez yapabilir.",
+     "l": 1
+    },
+    {
+     "q": "Mitokondri iç zarının kıvrımlı yapıda olmasının sağladığı avantaj aşağıdakilerden hangisidir?",
+     "o": [
+      "Glikoliz hızının artması",
+      "Fotosentezin hızlanması",
+      "DNA miktarının artması",
+      "ETS elemanlarının bulunduğu yüzeyin artması",
+      "Lipit sentezinin artması"
+     ],
+     "a": 3,
+     "e": "İç zar kıvrımları (kristalar) ETS proteinlerinin yerleştiği yüzeyi artırarak daha çok ATP üretimini sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Oksijenli solunumun genel denklemiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Glikoz ve oksijen kullanılır, karbondioksit ve su oluşur.",
+      "Karbondioksit ve su kullanılır, glikoz oluşur.",
+      "Glikoz kullanılır, etil alkol oluşur.",
+      "Oksijen üretilir, karbondioksit kullanılır.",
+      "Işık enerjisi depolanır."
+     ],
+     "a": 0,
+     "e": "C6H12O6 + 6O2 → 6CO2 + 6H2O + ATP denklemi oksijenli solunumu gösterir.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}

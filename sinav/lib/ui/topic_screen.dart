@@ -4,9 +4,11 @@ import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/mevzuat.dart';
+import '../core/mevzuat_kaynak.dart';
 import '../core/models.dart';
 import 'hap_screen.dart';
 import 'library_screen.dart';
+import 'mevzuat_screen.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
@@ -39,6 +41,10 @@ class TopicScreen extends StatelessWidget {
           Pill(tr('{0} hap bilgi', [topic.haps.length]), icon: Icons.medication_outlined, bg: c.emSoft, fg: c.em),
           if (read) Pill(tr('Okundu'), icon: Icons.check_rounded, bg: c.emSoft, fg: c.em),
         ]),
+        if (kanunlarOf(topic.id).isNotEmpty) ...[
+          const SizedBox(height: 10),
+          Align(alignment: Alignment.centerLeft, child: MevzuatLinkChip(topicId: topic.id)),
+        ],
         const SizedBox(height: 18),
         for (final part in topic.summary) ...[
           Text(part.heading, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: c.ink)),

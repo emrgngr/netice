@@ -6,6 +6,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../core/pro.dart';
 import '../core/progress.dart';
 import '../ui/scope.dart';
 import 'compat.dart';
@@ -107,12 +108,14 @@ class _AdSlotState extends State<AdSlot> {
   void initState() {
     super.initState();
     _ads.addListener(_changed);
+    SinavPro.instance.addListener(_changed);
     _ads.refresh();
   }
 
   @override
   void dispose() {
     _ads.removeListener(_changed);
+    SinavPro.instance.removeListener(_changed);
     _timer?.cancel();
     super.dispose();
   }
@@ -157,7 +160,7 @@ class _AdSlotState extends State<AdSlot> {
   Widget build(BuildContext context) {
     // Uygulama verisi olmayan yerde (ör. tek başına açılan önizleme) reklam yok.
     final store = context.dependOnInheritedWidgetOfExactType<ProgressScope>()?.notifier;
-    if (store == null) return const SizedBox.shrink();
+    if (store == null || SinavPro.instance.adFree) return const SizedBox.shrink();
     final hl = _ads.isHighlighted(widget.page, widget.format);
     if (!hl && (_ads.isDismissed(widget.page, widget.format))) return const SizedBox.shrink();
     final list = _eligible(store);

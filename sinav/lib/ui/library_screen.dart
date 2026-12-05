@@ -10,6 +10,7 @@ import '../core/doc_text.dart';
 import '../core/library.dart';
 import '../core/models.dart';
 import '../core/podcast.dart';
+import 'note_summary_screen.dart';
 import 'podcast_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
@@ -374,7 +375,7 @@ Future<PodcastEpisode?> _aiPodcast(BuildContext context, {LibraryNote? note, Top
     ),
   );
   try {
-    final a = await SinavAi.podcast(p, title: title, text: text, minutes: length.minutes, quiz: quizCount);
+    final a = await SinavAi.podcast(p, title: title, text: text, minutes: length.minutes, quiz: quizCount, shared: topic != null);
     if (cancelled || !context.mounted) return null;
     Navigator.of(context, rootNavigator: true).pop();
     final e = PodcastBuilder.fromAi(
@@ -488,16 +489,24 @@ class _NoteCard extends StatelessWidget {
           style: TextStyle(color: c.sub, fontSize: 13, height: 1.35),
         ),
         const SizedBox(height: 10),
+        Text(tr('{0} kelime{1}', [n.words, n.file.isEmpty ? '' : ' · ${n.file}']),
+            maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.mute, fontSize: 12)),
+        const SizedBox(height: 8),
         Row(children: [
           Expanded(
-            child: Text(tr('{0} kelime{1}', [n.words, n.file.isEmpty ? '' : ' · ${n.file}']),
-                maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.mute, fontSize: 12)),
+            child: OutlinedButton.icon(
+              onPressed: () => makeNoteSummary(context, n),
+              icon: const Icon(Icons.auto_awesome_rounded, size: 18),
+              label: Text(Library.instance.summaries.containsKey(n.id) ? tr('Özeti aç') : tr('Özet çıkar'), maxLines: 1, overflow: TextOverflow.ellipsis),
+            ),
           ),
           const SizedBox(width: 8),
-          FilledButton.icon(
-            onPressed: () => makePodcast(context, note: n),
-            icon: const Icon(Icons.headphones_rounded, size: 18),
-            label: Text(tr('Podcast yap')),
+          Expanded(
+            child: FilledButton.icon(
+              onPressed: () => makePodcast(context, note: n),
+              icon: const Icon(Icons.headphones_rounded, size: 18),
+              label: Text(tr('Podcast yap'), maxLines: 1, overflow: TextOverflow.ellipsis),
+            ),
           ),
         ]),
       ]),

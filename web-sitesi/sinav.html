@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Netice Sınav · KPSS, YDS, ALES, YKS, LGS hazırlık uygulaması</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Netice Sınav: konu özetleri, hap bilgi kartları, soru ve denemeler, yanlış defteri, günlük 5 dakikalık paket ve arkadaşınla düello. Kayıt gerekmez, verilerin cihazında.">
+<meta name="description" content="Netice Sınav: 10.000'i aşkın özgün soru, konu özetleri, hap bilgi kartları, denemeler, yanlış defteri ve yeni Güvenlik ve Askerî bölümü. Android, iPhone, Windows ve Mac. Kayıt gerekmez, verilerin cihazında.">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="Netice Sınav · KPSS, YDS, ALES, YKS, LGS hazırlık uygulaması">
-<meta property="og:description" content="Netice Sınav: konu özetleri, hap bilgi kartları, soru ve denemeler, yanlış defteri, günlük 5 dakikalık paket ve arkadaşınla düello. Kayıt gerekmez, verilerin cihazında.">
+<meta property="og:description" content="Netice Sınav: 10.000'i aşkın özgün soru, konu özetleri, hap bilgi kartları, denemeler, yanlış defteri ve yeni Güvenlik ve Askerî bölümü. Android, iPhone, Windows ve Mac. Kayıt gerekmez, verilerin cihazında.">
 <meta property="og:image" content="https://www.neticeoptik.com/img/sinav/simge.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Netice Sınav","applicationCategory":"EducationalApplication","operatingSystem":"Android, iOS, Windows, macOS","url":"https://www.neticeoptik.com/sinav","inLanguage":"tr","publisher":{"@type":"Organization","name":"Netice","url":"https://www.neticeoptik.com/"}}</script>
 <style>
@@ -33,6 +33,17 @@
 .sinav-sayfa .sv-cerceve video { display: block; width: 100%; height: 100%; object-fit: contain; background: #08102A; }
 .sinav-sayfa .sv-not { text-align: center; margin-top: 12px; }
 .sinav-sayfa .sv-yon { background: none; border: 0; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; }
+.sinav-sayfa .surum-rozet { display: inline-flex; align-items: center; gap: 8px; width: fit-content; background: var(--mint-fill); color: #fff; border-radius: 999px; padding: 6px 14px; font-weight: 800; font-size: .9rem; text-decoration: none; }
+.sinav-sayfa .yeni-liste { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+.sinav-sayfa .yeni-liste .card b.sayi { font-family: var(--display); font-size: 2rem; font-weight: 800; letter-spacing: -.03em; color: var(--mint); font-variant-numeric: tabular-nums; }
+.sinav-sayfa .yeni-not { margin-top: 22px; }
+.sinav-sayfa .guv-kitle { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 8px; }
+.sinav-sayfa .band.dark .card { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.12); color: var(--band-fg); }
+.sinav-sayfa .band.dark .card p { color: var(--band-muted); }
+.sinav-sayfa .guv-kurum { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; justify-content: space-between; padding: 22px 24px; border-radius: var(--radius); background: var(--mint-fill); color: #fff; }
+.sinav-sayfa .guv-kurum h3, .sinav-sayfa .guv-kurum p { color: #fff; margin: 0; }
+.sinav-sayfa .guv-kurum .btn { background: #fff; color: #05603F; }
+.sinav-sayfa .guv-not { font-size: .9rem; margin-top: 18px; }
 .duello-kod { font-family: var(--mono); font-size: clamp(28px, 7vw, 44px); font-weight: 600; letter-spacing: .08em; padding: 18px 22px; border-radius: var(--radius); background: var(--surface); border: 2px dashed var(--mint); text-align: center; word-break: break-all; }
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,20 +74,40 @@
     <div class="wrap">
       <div class="hero-copy">
         <img class="sinav-logo" src="img/sinav/logo_beyaz.png" alt="Netice Sınav" width="295" height="120">
-        <span class="eyebrow">KPSS · YDS · ALES · YKS · LGS · DGS · ehliyet ve daha fazlası</span>
+        <a class="surum-rozet" href="#yenilikler">Yeni sürüm 1.0.1 · neler yeni?</a>
+        <span class="eyebrow">KPSS · YDS · ALES · YKS · LGS · DGS · polis, jandarma, askerî sınavlar ve daha fazlası</span>
         <h1>Oku. Çöz. <span class="pembe">Neticeyi gör.</span></h1>
-        <p class="lead">Netice Sınav; konu özetleri, hap bilgi kartları, sorular ve denemelerle sınava hazırlandığın uygulama. Yanlışların kendiliğinden tekrar listene düşer; sınav geri sayımı ve günlük 5 dakikalık paket seni her gün çalıştırır.</p>
+        <p class="lead">Netice Sınav; konu özetleri, hap bilgi kartları, 10.000'i aşkın özgün soru ve denemelerle sınava hazırlandığın uygulama. Yanlışların kendiliğinden tekrar listene düşer; sınav geri sayımı ve günlük 5 dakikalık paket seni her gün çalıştırır.</p>
         <div class="row">
           <a class="btn primary" href="#indir">Çıkınca haber ver</a>
           <a class="btn ghost" href="#videolar">Videoları izle</a>
           <a class="btn ghost" href="#ozellikler">Neler var?</a>
         </div>
-        <div class="trust"><span>Kayıt gerekmez</span><span>İnternetsiz çalışır</span><span>Verilerin cihazında</span><span>Gündüz ve gece görünümü</span></div>
+        <div class="trust"><span>Kayıt gerekmez</span><span>İnternetsiz çalışır</span><span>Verilerin cihazında</span><span>Android, iPhone, Windows ve Mac</span><span>15 dilde arayüz</span></div>
       </div>
       <div class="devices">
         <div class="laptop"><img src="img/sinav/pc_ana.jpg" alt="Netice Sınav bilgisayar sürümü: sınav geri sayımı, hedef halkası ve günlük paket" width="1600" height="960"></div>
         <div class="phone-float"><img src="img/sinav/tel_ana_gece.jpg" alt="Telefonda Netice Sınav ana sayfası, gece görünümü" width="560" height="1212"></div>
       </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="yenilikler">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Yenilikler 1.0.1</span>
+        <h2>Daha çok soru, yeni dersler ve Güvenlik ve Askerî bölümü</h2>
+        <p class="lead">Son sürümle soru bankası 10.000'i aştı, LGS dersleri geldi; polis, jandarma, sahil güvenlik ve askerî personel için ayrı bir bölüm açıldı.</p>
+      </div>
+      <div class="yeni-liste">
+        <div class="card"><b class="sayi">10.000+</b><h3>Özgün soru</h3><p>KPSS Tarih, Türkçe, Coğrafya ve Vatandaşlık derslerinde yaklaşık 1.000'er, matematikte 1.680 soru. Hepsi özgün hazırlanır ve editör kontrolünden geçer.</p></div>
+        <div class="card"><b class="sayi">LGS</b><h3>Yeni dersler</h3><p>Fen Bilimleri, T.C. İnkılap Tarihi ve Atatürkçülük, Din Kültürü ve Ahlak Bilgisi dersleri konu özetleri, hap bilgileri ve sorularıyla eklendi.</p></div>
+        <div class="card"><b class="sayi">17</b><h3>Güvenlik ve Askerî sınav</h3><p>Polis, jandarma, sahil güvenlik, TSK ve diğer güvenlik kadroları için yeni bölüm: dersler, kronometre, mülakat provası ve nöbet modu. <a href="#guvenlik">Ayrıntılar</a></p></div>
+        <div class="card"><h3>⚖️ Mevzuat güncelleme kartı</h3><p>Anayasa, kanun ya da yönetmelik değişince ana sayfanda bir kart çıkar; hangi konuların etkilendiğini gösterir. Artık geçerli olmayan sorular testlerden kendiliğinden kaldırılır.</p></div>
+        <div class="card"><h3>🔔 "Yeni sürüm hazır" kartı</h3><p>Yeni sürüm çıktığında ana sayfada haber verir; tek dokunuşla güncellersin, verilerin olduğu gibi kalır. Güncelledikten sonra "Bu sürümde yenilikler" penceresi neler değiştiğini anlatır.</p></div>
+        <div class="card"><h3>💻 Dört platform, 15 dil</h3><p>Android, iPhone, Windows ve Mac'te çalışır. Arayüz Türkçe ile birlikte 15 dilde kullanılabilir.</p></div>
+      </div>
+      <p class="muted yeni-not">Ayrıca: YKS için Fizik, Kimya, Biyoloji ve Edebiyat; HMGS ve KPSS A için Hukuk; TUS ve DUS için Temel Tıp Bilimleri; YDS'de Japonca, Portekizce, Farsça, Yunanca, Bulgarca, Çince, Korece ve Hollandaca.</p>
     </div>
   </section>
 
@@ -87,7 +118,7 @@
         <h2>Netice Sınav'ı bölüm bölüm izle</h2>
         <p class="lead">Telefonda dikey, bilgisayarda yatay sürüm açılır: telefon videolarında uygulamanın telefon ekranlarını, bilgisayar videolarında bilgisayar ekranlarını görürsün.</p>
       </div>
-      <div class="chips sv-sekmeler" role="group" aria-label="Video bölümleri"><button type="button" class="chip sv-sekme secili" data-video="tanitim" aria-pressed="true">30 sn tanıtım</button><button type="button" class="chip sv-sekme" data-video="00_giris" aria-pressed="false"><span class="sv-no">1</span>Netice Sınav nedir?</button><button type="button" class="chip sv-sekme" data-video="01_baslarken" aria-pressed="false"><span class="sv-no">2</span>Başlarken ve ana sayfa</button><button type="button" class="chip sv-sekme" data-video="02_calis" aria-pressed="false"><span class="sv-no">3</span>Konu özetleri ve hap bilgiler</button><button type="button" class="chip sv-sekme" data-video="03_soru" aria-pressed="false"><span class="sv-no">4</span>Soru çözme ve denemeler</button><button type="button" class="chip sv-sekme" data-video="04_defter" aria-pressed="false"><span class="sv-no">5</span>Yanlış defteri ve tekrar</button><button type="button" class="chip sv-sekme" data-video="05_podcast" aria-pressed="false"><span class="sv-no">6</span>Kütüphane ve podcast</button><button type="button" class="chip sv-sekme" data-video="06_motivasyon" aria-pressed="false"><span class="sv-no">7</span>Rozetler ve odak modu</button><button type="button" class="chip sv-sekme" data-video="07_duello" aria-pressed="false"><span class="sv-no">8</span>Arkadaşınla düello</button><button type="button" class="chip sv-sekme" data-video="08_sinav_gunu" aria-pressed="false"><span class="sv-no">9</span>Sınav günü</button></div>
+      <div class="chips sv-sekmeler" role="group" aria-label="Video bölümleri"><button type="button" class="chip sv-sekme secili" data-video="tanitim" aria-pressed="true">30 sn tanıtım</button><button type="button" class="chip sv-sekme" data-video="00_giris" aria-pressed="false"><span class="sv-no">1</span>Netice Sınav nedir?</button><button type="button" class="chip sv-sekme" data-video="01_baslarken" aria-pressed="false"><span class="sv-no">2</span>Başlarken ve ana sayfa</button><button type="button" class="chip sv-sekme" data-video="02_calis" aria-pressed="false"><span class="sv-no">3</span>Konu özetleri ve hap bilgiler</button><button type="button" class="chip sv-sekme" data-video="03_soru" aria-pressed="false"><span class="sv-no">4</span>Soru çözme ve denemeler</button><button type="button" class="chip sv-sekme" data-video="04_defter" aria-pressed="false"><span class="sv-no">5</span>Yanlış defteri ve tekrar</button><button type="button" class="chip sv-sekme" data-video="05_podcast" aria-pressed="false"><span class="sv-no">6</span>Kütüphane ve podcast</button><button type="button" class="chip sv-sekme" data-video="06_motivasyon" aria-pressed="false"><span class="sv-no">7</span>Rozetler ve odak modu</button><button type="button" class="chip sv-sekme" data-video="07_duello" aria-pressed="false"><span class="sv-no">8</span>Arkadaşınla düello</button><button type="button" class="chip sv-sekme" data-video="08_sinav_gunu" aria-pressed="false"><span class="sv-no">9</span>Sınav günü</button><button type="button" class="chip sv-sekme" data-video="09_guvenlik" aria-pressed="false"><span class="sv-no">10</span>Güvenlik ve Askerî</button><button type="button" class="chip sv-sekme" data-video="10_mevzuat" aria-pressed="false"><span class="sv-no">11</span>Mevzuat kartı ve yeni sürüm</button></div>
       <div class="sv-cerceve" id="sv-cerceve"><video id="sv-video" controls playsinline preload="none"></video></div>
       <p class="muted sv-not"><button type="button" class="sv-yon" id="sv-yon">Yatay (bilgisayar) sürümü aç</button><span id="sv-yon-diger" hidden>Dikey (telefon) sürümü aç</span></p>
     </div>
@@ -102,9 +133,55 @@
       </div>
       <div class="chips">
         <span class="chip">KPSS Lisans</span><span class="chip">KPSS Ön Lisans</span><span class="chip">KPSS Ortaöğretim</span><span class="chip">ÖABT</span><span class="chip">YDS</span><span class="chip">YÖKDİL</span><span class="chip">e-YDS</span>
-        <span class="chip">ALES</span><span class="chip">DGS</span><span class="chip">YKS: TYT, AYT, YDT</span><span class="chip">LGS</span><span class="chip">MSÜ</span><span class="chip">TUS</span><span class="chip">DUS</span><span class="chip">EKPSS</span><span class="chip">Ehliyet sınavı</span>
+        <span class="chip">ALES</span><span class="chip">DGS</span><span class="chip">YKS: TYT, AYT, YDT</span><span class="chip">LGS</span><span class="chip">MSÜ</span><span class="chip">TUS</span><span class="chip">DUS</span><span class="chip">EKPSS</span><span class="chip">Ehliyet sınavı</span><span class="chip">Polis Akademisi ve polis okulları</span><span class="chip">Jandarma ve Sahil Güvenlik</span><span class="chip">Astsubay ve uzman erbaş</span>
       </div>
-      <p class="muted" style="margin:0">İlk sürüm KPSS Genel Yetenek–Genel Kültür ve YDS İngilizce içerikleriyle başlıyor; diğer sınavların içerikleri peş peşe ekleniyor.</p>
+      <p class="muted" style="margin:0">Bugün 10.000'i aşkın özgün soru var: KPSS Tarih, Türkçe, Coğrafya ve Vatandaşlık'ta yaklaşık 1.000'er, matematikte 1.680 soru; LGS için Fen Bilimleri, T.C. İnkılap Tarihi ve Din Kültürü dersleri. YKS için Fizik, Kimya, Biyoloji ve Edebiyat; HMGS ve KPSS A için Hukuk; TUS ve DUS için Temel Tıp Bilimleri ve YDS'de 13 dil de geldi.</p>
+    </div>
+  </section>
+
+  <section class="band dark" id="guvenlik">
+    <div class="wrap">
+      <div class="feature">
+        <div class="stack">
+          <span class="eyebrow">Yeni bölüm · Güvenlik ve Askerî</span>
+          <h2>Polis, jandarma, sahil güvenlik ve askerî personel için ayrı bir merkez</h2>
+          <p class="lead">Adaylar, görevdeki personel ve emekliler için: sınavını seç, kolluk ve askerî derslerle çalış; fiziki yeterlilik, mülakat ve nöbet düzenin için araçlar tek ekranda.</p>
+          <ul class="ticks">
+            <li>Yeni dersler: Kolluk Meslek Bilgisi, Askerî Genel Bilgiler, Misyon Koruma ve Yurt Dışı Görev, Mülakat ve Fiziki Yeterlilik.</li>
+            <li>Soru sayısı ve süreler deneme boyutudur; resmî şartlar ve tarihler için kurumun güncel kılavuzuna bakmanı öneririz.</li>
+          </ul>
+        </div>
+        <div class="teller">
+          <div class="tel"><img src="img/sinav/tel_guvenlik.jpg" alt="Güvenlik ve Askerî merkezi: fiziki yeterlilik, mülakat provası, nöbet modu, terfi takvimi ve güvenlik sınavları" width="560" height="1212" loading="lazy"></div>
+          <div class="tel"><img src="img/sinav/tel_kronometre.jpg" alt="Fiziki yeterlilik kronometresi: tur, hedef süre ve gelişim grafiği" width="560" height="1212" loading="lazy"></div>
+        </div>
+      </div>
+
+      <h3 style="margin:48px 0 14px">Kimler için?</h3>
+      <div class="guv-kitle">
+        <div class="card"><h3>👮 Emniyet</h3><p>Polis Akademisi, polis okulları (polis memurluğu), komiser yardımcılığı ve rütbe terfi, özel harekât, çarşı ve mahalle bekçisi.</p></div>
+        <div class="card"><h3>🛡️ Jandarma ve Sahil Güvenlik</h3><p>Jandarma ve Sahil Güvenlik Akademisi, astsubay ve uzman erbaş alımları.</p></div>
+        <div class="card"><h3>🎖️ Türk Silahlı Kuvvetleri</h3><p>MSÜ askerî öğrenci, astsubay meslek yüksekokulları, uzman çavuş ve sözleşmeli er, TSK terfi ve kurs sınavları.</p></div>
+        <div class="card"><h3>🏛️ Diğer güvenlik kadroları</h3><p>Güvenlik korucusu, gümrük muhafaza, infaz ve koruma memurluğu, özel güvenlik, itfaiye eri; misyon koruma ve yurt dışı görev (BM, NATO).</p></div>
+      </div>
+
+      <h3 style="margin:40px 0 14px">Araçlar</h3>
+      <div class="grid c3">
+        <div class="card"><h3>⏱️ Fiziki yeterlilik</h3><p>Parkur ve koşu kronometresi, tur kaydı, kişisel hedef süre, gelişim grafiği ve haftalık antrenman planı.</p></div>
+        <div class="card"><h3>🎙️ Sesli mülakat provası</h3><p>Soru sesli okunur; 30 saniye düşün, 2 dakikada cevapla, kendini 1–5 arası puanla. STAR yöntemiyle ipuçları. Ses kaydı alınmaz.</p></div>
+        <div class="card"><h3>🌙 Nöbet ve vardiya modu</h3><p>12/24, 12/36, 24/48 gibi düzenini seç; izinli günlerine göre çalışma saati önerilir. Nöbet arasında 5 dakikalık mini test.</p></div>
+        <div class="card"><h3>📅 Terfi ve sınav takvimi</h3><p>Terfi, kurs, başvuru ve sınav tarihlerini ekle; hatırlatıcıları telefonunun ya da bilgisayarının takvimine aktar.</p></div>
+        <div class="card"><h3>🧓 Emekliler için ikinci kariyer</h3><p>Emeklilik sonrası özel güvenlik, kamu kadroları ve yabancı dil sınavlarına aynı yerden hazırlan.</p></div>
+        <div class="card"><h3>🔒 Hesap yok</h3><p>Kişisel bilgi ya da hesap istenmez; çalışma verilerin, sürelerin ve puanların cihazında kalır.</p></div>
+      </div>
+
+      <div class="guv-kurum">
+        <div class="stack" style="gap:6px">
+          <h3>Kurum paketi: birlik ve müdürlükler için toplu kullanım</h3>
+          <p>Eğitim şubesi bir grup kurar, personel kodla katılır; eğitim panosundan ödev verilir, ilerleme izlenir, kurum ligiyle birlikler arası deneme yarışı yapılır.</p>
+        </div>
+        <a class="btn" href="mailto:info@neticeoptik.com?subject=Netice%20S%C4%B1nav%20kurum%20paketi">info@neticeoptik.com</a>
+      </div>
     </div>
   </section>
 
@@ -121,6 +198,9 @@
         <div class="card"><h3>📕 Yanlış defteri</h3><p>Yanlış yaptığın her soru deftere düşer. İki kez doğru yaptığında defterden kendiliğinden çıkar.</p></div>
         <div class="card"><h3>⏱️ 5 dakikalık paket</h3><p>Her gün 1 hap bilgi, 3 soru ve 1 tekrar. Vakit yokken bile serin bozulmaz.</p></div>
         <div class="card"><h3>🎧 Odak modu</h3><p>Pomodoro sayacıyla dikkatin dağılmadan çalış; çalışma saatin profilinde birikir.</p></div>
+        <div class="card"><h3>⚖️ Mevzuat kartı</h3><p>Mevzuat değişince ana sayfada bilgi kartı çıkar; eskiyen sorular testlerden, denemelerden ve günlük paketten kendiliğinden kalkar.</p></div>
+        <div class="card"><h3>🧪 LGS dersleri</h3><p>Fen Bilimleri, T.C. İnkılap Tarihi ve Din Kültürü: konu özeti, hap bilgi ve soruyla 8. sınıfa tam destek.</p></div>
+        <div class="card"><h3>🔔 Yeni sürüm kartı</h3><p>Güncelleme geldiğinde ana sayfada haber verir; "Bu sürümde yenilikler" penceresi değişiklikleri anlatır.</p></div>
       </div>
     </div>
   </section>
@@ -171,7 +251,8 @@
         <p class="lead">Netice, öğretmenlerin sınav kâğıtlarını okuyan uygulamadır. Netice Sınav aynı özenle öğrencinin yanında: hesap istemez, seni izleyen bir reklam ağı yoktur, çalışma verilerin cihazında kalır.</p>
       </div>
       <div class="facts">
-        <div class="fact"><b>16+</b><span class="muted">sınav, tek uygulamada</span></div>
+        <div class="fact"><b>60+</b><span class="muted">sınav, tek uygulamada</span></div>
+        <div class="fact"><b>10.000+</b><span class="muted">özgün soru</span></div>
         <div class="fact"><b>55</b><span class="muted">rozet ve günlük seri</span></div>
         <div class="fact"><b>5 dk</b><span class="muted">günlük paket</span></div>
         <div class="fact"><b>0</b><span class="muted">hesap ya da kayıt</span></div>
@@ -190,7 +271,10 @@
         <details><summary>Hesap açmam gerekiyor mu?</summary><p>Hayır. E-posta ya da telefon numarası istemez; uygulamayı açtığın an çalışmaya başlarsın. İlerlemen cihazında saklanır.</p></details>
         <details><summary>Sorular ÖSYM'nin çıkmış soruları mı?</summary><p>Hayır. Sorular ve özetler, sınavların konu ve soru tarzına uygun olarak özgün hazırlanır ve editör kontrolünden geçer. Resmî sınav kuralları için her zaman sınavı yapan kurumun (ÖSYM, MEB) sitesine bakmanı öneririz.</p></details>
         <details><summary>Netice optik okuyucuyla aynı uygulama mı?</summary><p>Hayır, ayrı bir uygulamadır. Netice öğretmenler için optik okuma ve sınav analizi yapar; Netice Sınav öğrencinin sınava hazırlanması içindir. İkisi aynı aileden gelir.</p></details>
-        <details><summary>Ne zaman çıkıyor?</summary><p>Android ve iPhone sürümleri hazırlanıyor. Çıktığında haber almak için aşağıdaki düğmeyle bize yazabilirsin.</p></details>
+        <details><summary>Hangi cihazlarda çalışır?</summary><p>Android telefon ve tabletlerde, iPhone ve iPad'de, Windows ve Mac bilgisayarlarda çalışır. Arayüz 15 dilde kullanılabilir. Mağaza bağlantıları için aşağıdaki düğmeyle bize yazabilirsin.</p></details>
+        <details><summary>Güvenlik ve Askerî bölümündeki sorular resmî mi?</summary><p>Hayır. Sorular ve mülakat soruları özgün çalışma sorularıdır. Soru sayısı ve süreler uygulamanın deneme boyutudur; resmî şartlar, tarihler ve puanlar için ilgili kurumun güncel kılavuzunu kontrol etmeni öneririz.</p></details>
+        <details><summary>Mevzuat değişince eski sorular ne olur?</summary><p>Anayasa, kanun ya da yönetmelik değişince ana sayfanda bir mevzuat kartı çıkar. Değişiklik yüzünden artık yanlış olan sorular testlerden, denemelerden ve günlük paketten kendiliğinden kaldırılır.</p></details>
+        <details><summary>Birliğimiz ya da müdürlüğümüz toplu kullanabilir mi?</summary><p>Evet. Kurum paketiyle eğitim şubesi bir grup kurar, personel kodla katılır; hesap ya da kişisel bilgi istenmez. Ayrıntılar için <a href="mailto:info@neticeoptik.com">info@neticeoptik.com</a> adresine yazabilirsin.</p></details>
       </div>
     </div>
   </section>
@@ -247,7 +331,13 @@
     });
   });
   yonBtn.addEventListener('click', function () { yon = yon === 'dikey' ? 'yatay' : 'dikey'; yukle(true); });
-  v.addEventListener('error', function () { if (ad === 'tanitim') document.getElementById('videolar').hidden = true; });
+  // Video yoksa: tanıtım yoksa bölüm gizlenir; yeni bir bölümün videosu henüz yoksa yalnız o sekme gizlenir.
+  v.addEventListener('error', function () {
+    if (ad === 'tanitim') { document.getElementById('videolar').hidden = true; return; }
+    var b = document.querySelector('.sv-sekme[data-video="' + ad + '"]');
+    if (b) b.hidden = true;
+    sekmeler[0].click();
+  });
   yukle(false);
 })();
 </script>

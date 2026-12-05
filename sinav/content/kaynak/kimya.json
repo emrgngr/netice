@@ -1,0 +1,3813 @@
+{
+ "id": "kimya",
+ "name": "Kimya",
+ "color": "0xFFDB2777",
+ "topics": [
+  {
+   "id": "kim_atom_periyodik",
+   "title": "Atom ve Periyodik Sistem",
+   "minutes": 8,
+   "summary": [
+    [
+     "Atom modellerinin gelişimi",
+     "Dalton atomu bölünemeyen, içi dolu küre olarak düşündü; aynı elementin atomlarını özdeş kabul etti. Thomson katot ışınlarıyla elektronu keşfetti ve 'üzümlü kek' modelini önerdi: pozitif yüklü küre içinde gömülü elektronlar. Rutherford alfa saçılması deneyinde taneciklerin çoğunun sapmadan geçtiğini görerek atomun büyük kısmının boşluk olduğunu, pozitif yükün ve kütlenin çok küçük bir çekirdekte toplandığını gösterdi."
+    ],
+    [
+     "Bohr ve modern atom modeli",
+     "Bohr, elektronların çekirdek çevresinde belirli enerji düzeylerinde (katmanlarda) bulunduğunu, elektron düzey değiştirirken enerji soğurduğunu ya da ışıma yaptığını söyledi; modeli yalnız tek elektronlu taneciklerde (H, He⁺, Li²⁺) başarılıdır. Modern atom modelinde elektronun yeri kesin bilinemez (Heisenberg belirsizlik ilkesi); elektronların bulunma olasılığının yüksek olduğu bölgelere orbital denir. de Broglie elektronun dalga özelliğini, Schrödinger dalga denklemini ortaya koydu."
+    ],
+    [
+     "Atom altı tanecikler",
+     "Proton (+1 yük) çekirdekte bulunur ve atom numarasını (Z) belirler. Nötron (yüksüz) Chadwick tarafından 1932'de bulundu. Elektronun (−1 yük) kütlesi protonun yaklaşık 1/1836'sı kadardır. Kütle numarası A = proton + nötron; iyon yükü = proton − elektron sayısıdır. Elementin kimliğini proton sayısı belirler."
+    ],
+    [
+     "İzotop, izoton, izobar, izoelektronik",
+     "Proton sayısı aynı, nötron sayısı farklı atomlar izotoptur (¹H, ²H, ³H); kimyasal özellikleri aynı, fiziksel özellikleri farklıdır. Nötron sayısı aynı olanlar izoton, kütle numarası aynı olanlar izobar, elektron sayısı ve dizilimi aynı olan taneciklere izoelektronik denir (örneğin ₁₁Na⁺, ₁₀Ne, ₉F⁻)."
+    ],
+    [
+     "Elektron dizilimi",
+     "Orbitaller enerji sırasıyla dolar: 1s 2s 2p 3s 3p 4s 3d 4p 5s… (Aufbau). Bir orbitalde en fazla zıt spinli iki elektron bulunur (Pauli); eş enerjili orbitallere elektronlar önce tek tek, aynı spinle yerleşir (Hund). Alt kabuk kapasiteleri: s 2, p 6, d 10, f 14. s¹, s², p³, p⁶, d⁵, d¹⁰ ile biten dizilimler küresel simetriktir; bu yüzden Cr ve Cu 4s¹ ile biter."
+    ],
+    [
+     "Periyodik sistemin yapısı",
+     "Mendeleyev elementleri artan atom kütlesine, Moseley ise artan atom numarasına göre sıraladı; bugünkü tablo atom numarasına dayanır. 7 periyot ve 18 grup vardır. s ve p bloku A gruplarını, d bloku B gruplarını (geçiş metalleri), f bloku lantanit ve aktinitleri oluşturur. A grubu elementlerinde grup numarası değerlik elektron sayısını, periyot numarası en yüksek katman numarasını verir."
+    ],
+    [
+     "Grupların adları",
+     "1A alkali metaller (H hariç), 2A toprak alkali metaller, 3A toprak metalleri, 7A halojenler, 8A soygazlar olarak bilinir. Soygazların değerlik katmanı doludur (He 1s²), bu yüzden kararlıdır. Metaller elektron vererek katyon, ametaller elektron alarak anyon oluşturur; B, Si, Ge, As, Sb, Te yarımetaldir."
+    ],
+    [
+     "Periyodik özellikler",
+     "Atom yarıçapı periyotta soldan sağa azalır, grupta yukarıdan aşağı artar. İyonlaşma enerjisi periyotta genel olarak artar (2A > 3A ve 5A > 6A istisnaları vardır), grupta aşağı inildikçe azalır. Elektronegatiflik sağa ve yukarı doğru artar; en elektronegatif element F'dir. Metalik özellik sola ve aşağı doğru artar. Katyonun yarıçapı nötr atomundan küçük, anyonun yarıçapı nötr atomundan büyüktür."
+    ],
+    [
+     "Ardışık iyonlaşma enerjileri",
+     "Bir atomdan elektron koparıldıkça kalan elektronlar çekirdekçe daha güçlü çekildiği için İE₁ < İE₂ < İE₃ … olur. Ardışık değerlerde ani büyük sıçrama, soygaz düzenine ulaşıldığını gösterir; sıçramadan önceki elektron sayısı A grubu elementinin değerlik elektron sayısıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Rutherford: çekirdek ve atomun büyük kısmının boşluk olduğu; Thomson: elektron; Chadwick: nötron.",
+    "A = p + n; iyon yükü = p − e; elementin kimliği proton sayısıyla belirlenir.",
+    "İzotopların kimyasal özellikleri aynı, fiziksel özellikleri (kütle, yoğunluk) farklıdır.",
+    "Orbital kapasiteleri s 2, p 6, d 10, f 14; dolma sırası 1s 2s 2p 3s 3p 4s 3d 4p.",
+    "₂₄Cr: [Ar] 4s¹ 3d⁵ ve ₂₉Cu: [Ar] 4s¹ 3d¹⁰ (küresel simetri istisnası).",
+    "Yarıçap: sola ve aşağı artar; iyonlaşma enerjisi ve elektronegatiflik: sağa ve yukarı artar.",
+    "İyonlaşma enerjisi istisnaları: 2A > 3A ve 5A > 6A (aynı periyotta).",
+    "En elektronegatif element F; aynı periyotta en büyük iyonlaşma enerjisi soygazdadır."
+   ],
+   "haps": [
+    {
+     "f": "Atomun büyük kısmının boşluk olduğunu hangi deney gösterdi?",
+     "b": "Rutherford'un alfa saçılması (altın levha) deneyi.",
+     "hot": true
+    },
+    {
+     "f": "Bohr atom modeli hangi taneciklerde başarılıdır?",
+     "b": "Tek elektronlu taneciklerde: H, He⁺, Li²⁺ gibi."
+    },
+    {
+     "f": "Bir orbitalde en fazla kaç elektron bulunur ve bu hangi ilkedir?",
+     "b": "Zıt spinli 2 elektron; Pauli dışarlama ilkesi.",
+     "hot": true
+    },
+    {
+     "f": "Modern periyodik tabloda elementler neye göre sıralanır?",
+     "b": "Artan atom numarasına (proton sayısına) göre; Moseley.",
+     "hot": true
+    },
+    {
+     "f": "İyonlaşma enerjisinde periyot içindeki iki istisna nedir?",
+     "b": "2A grubu 3A'dan, 5A grubu 6A'dan büyüktür."
+    },
+    {
+     "f": "Ardışık iyonlaşma enerjilerinde büyük sıçrama neyi gösterir?",
+     "b": "Değerlik elektronlarının bittiğini; sıçramadan önceki elektron sayısı A grubu numarasıdır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Rutherford'un alfa saçılması deneyinden çıkarılan sonuç aşağıdakilerden hangisidir?",
+     "o": [
+      "Atomun pozitif yükü ve kütlesinin büyük kısmı çok küçük bir çekirdekte toplanmıştır.",
+      "Elektronlar belirli enerji düzeylerinde bulunur.",
+      "Atom içi dolu, bölünemeyen bir küredir.",
+      "Elektronun yeri kesin olarak belirlenemez.",
+      "Pozitif yük atomun her yerine eşit dağılmıştır."
+     ],
+     "a": 0,
+     "e": "Alfa taneciklerinin çoğu sapmadan geçti, çok azı geri döndü; bu, atomun büyük kısmının boşluk olduğunu ve pozitif yükün küçük bir çekirdekte toplandığını gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Nötronu 1932 yılında keşfeden bilim insanı aşağıdakilerden hangisidir?",
+     "o": [
+      "J. J. Thomson",
+      "Ernest Rutherford",
+      "Niels Bohr",
+      "John Dalton",
+      "James Chadwick"
+     ],
+     "a": 4,
+     "e": "Yüksüz tanecik olan nötron 1932'de Chadwick tarafından bulunmuştur.",
+     "l": 1
+    },
+    {
+     "q": "₁₇Cl⁻ iyonunun elektron sayısı kaçtır?",
+     "o": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "35"
+     ],
+     "a": 2,
+     "e": "Cl atomunda 17 elektron vardır; 1 elektron alarak Cl⁻ olunca elektron sayısı 18 olur.",
+     "l": 1
+    },
+    {
+     "q": "⁵⁶₂₆Fe³⁺ iyonu için proton (p), nötron (n) ve elektron (e) sayıları hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "p = 26, n = 30, e = 29",
+      "p = 26, n = 56, e = 23",
+      "p = 23, n = 30, e = 26",
+      "p = 30, n = 26, e = 23",
+      "p = 26, n = 30, e = 23"
+     ],
+     "a": 4,
+     "e": "Proton sayısı atom numarasına (26) eşittir; n = 56 − 26 = 30; 3+ yük için 3 elektron verildiğinden e = 26 − 3 = 23.",
+     "l": 2
+    },
+    {
+     "q": "Aynı elementin izotopları için aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Proton sayıları aynıdır.",
+      "Kimyasal özellikleri farklıdır.",
+      "Nötron sayıları farklıdır.",
+      "Kütle numaraları farklıdır.",
+      "Periyodik tabloda aynı yerde bulunurlar."
+     ],
+     "a": 1,
+     "e": "İzotopların proton ve elektron sayıları aynı olduğundan kimyasal özellikleri aynıdır; yalnız kütleye bağlı fiziksel özellikleri farklıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki gruplardan hangisindeki taneciklerin tümü birbiriyle izoelektroniktir?",
+     "o": [
+      "₈O²⁻, ₉F⁻, ₁₁Na⁺",
+      "₁₁Na, ₁₀Ne, ₉F",
+      "₁₇Cl⁻, ₁₁Na⁺, ₁₀Ne",
+      "₁₂Mg²⁺, ₂₀Ca²⁺, ₁₈Ar",
+      "₁₆S²⁻, ₈O²⁻, ₁₀Ne"
+     ],
+     "a": 0,
+     "e": "O²⁻ (8+2), F⁻ (9+1) ve Na⁺ (11−1) taneciklerinin her birinde 10 elektron bulunur; bu yüzden izoelektroniktirler.",
+     "l": 2
+    },
+    {
+     "q": "₁₉K atomunun temel hâl elektron dizilimi aşağıdakilerden hangisidir?",
+     "o": [
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+      "1s² 2s² 2p⁶ 3s² 3p⁵ 4s²",
+      "1s² 2s² 2p⁶ 3s² 3p⁷",
+      "1s² 2s² 2p⁶ 3s¹ 3p⁶ 4s²"
+     ],
+     "a": 1,
+     "e": "4s orbitali 3d'den daha düşük enerjilidir ve önce dolar; 19 elektron 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ şeklinde yerleşir.",
+     "l": 2
+    },
+    {
+     "q": "₂₄Cr atomunun temel hâl elektron dizilimi aşağıdakilerden hangisidir?",
+     "o": [
+      "[₁₈Ar] 4s² 3d⁴",
+      "[₁₈Ar] 3d⁶",
+      "[₁₈Ar] 4s² 4p⁴",
+      "[₁₈Ar] 4s² 3d³ 4p¹",
+      "[₁₈Ar] 4s¹ 3d⁵"
+     ],
+     "a": 4,
+     "e": "Yarı dolu d orbitalleri (d⁵) ve s¹ küresel simetri sağladığından daha kararlıdır; Cr'nin dizilimi [Ar] 4s¹ 3d⁵ olur.",
+     "l": 3
+    },
+    {
+     "q": "₁₅P elementinin periyodik tablodaki yeri aşağıdakilerden hangisidir?",
+     "o": [
+      "3. periyot, 5A grubu",
+      "3. periyot, 3A grubu",
+      "2. periyot, 5A grubu",
+      "3. periyot, 5B grubu",
+      "5. periyot, 3A grubu"
+     ],
+     "a": 0,
+     "e": "Dizilimi 1s² 2s² 2p⁶ 3s² 3p³'tür; en yüksek katman 3 (3. periyot), değerlik elektron sayısı 5 ve p blokunda olduğu için 5A grubundadır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki atomlardan hangisinin temel hâl elektron dizilimi küresel simetri özelliği göstermez?",
+     "o": [
+      "₁₁Na",
+      "₇N",
+      "₁₀Ne",
+      "₂₉Cu",
+      "₈O"
+     ],
+     "a": 4,
+     "e": "O atomu 2p⁴ ile biter; p⁴ yarı dolu ya da tam dolu olmadığından küresel simetrik değildir. Na (s¹), N (p³), Ne (p⁶) ve Cu (s¹ d¹⁰) küresel simetriktir.",
+     "l": 2
+    },
+    {
+     "q": "Elementleri artan atom numarasına göre sıralayarak bugünkü periyodik tablonun temelini atan bilim insanı kimdir?",
+     "o": [
+      "Henry Moseley",
+      "Dmitri Mendeleyev",
+      "John Newlands",
+      "Johann Döbereiner",
+      "Lothar Meyer"
+     ],
+     "a": 0,
+     "e": "Mendeleyev atom kütlesini esas almıştı; Moseley X ışınlarıyla atom numaralarını belirleyip sıralamayı atom numarasına dayandırdı.",
+     "l": 1
+    },
+    {
+     "q": "Halojenler periyodik tablonun hangi grubunda yer alır?",
+     "o": [
+      "1A (1. grup)",
+      "2A (2. grup)",
+      "6A (16. grup)",
+      "8A (18. grup)",
+      "7A (17. grup)"
+     ],
+     "a": 4,
+     "e": "F, Cl, Br, I ve At'den oluşan halojenler 7A (17.) grubundadır.",
+     "l": 1
+    },
+    {
+     "q": "Periyodik tabloda aynı periyotta soldan sağa doğru gidildikçe aşağıdakilerden hangisi genel olarak azalır?",
+     "o": [
+      "Birinci iyonlaşma enerjisi",
+      "Elektronegatiflik",
+      "Proton sayısı",
+      "Ametalik özellik",
+      "Atom yarıçapı"
+     ],
+     "a": 4,
+     "e": "Aynı periyotta katman sayısı değişmez, çekirdek yükü artar; elektronlar daha çok çekildiği için atom yarıçapı küçülür.",
+     "l": 2
+    },
+    {
+     "q": "₁₁Na, ₁₂Mg ve ₁₃Al atomlarının birinci iyonlaşma enerjilerinin büyükten küçüğe sıralanışı hangisidir?",
+     "o": [
+      "Mg > Al > Na",
+      "Al > Mg > Na",
+      "Na > Mg > Al",
+      "Na > Al > Mg",
+      "Mg > Na > Al"
+     ],
+     "a": 0,
+     "e": "Periyotta genel olarak artış vardır ancak 2A grubu (Mg, 3s² dolu) 3A grubundan (Al) büyüktür; en küçük değer 1A grubundaki Na'dadır.",
+     "l": 3
+    },
+    {
+     "q": "Bir A grubu elementinin ardışık iyonlaşma enerjileri (kJ/mol) İE₁ = 738, İE₂ = 1451, İE₃ = 7733, İE₄ = 10543'tür. Bu element hangi gruptadır?",
+     "o": [
+      "1A",
+      "2A",
+      "3A",
+      "4A",
+      "6A"
+     ],
+     "a": 1,
+     "e": "En büyük sıçrama İE₂'den İE₃'e geçerken görülüyor; yani 2 elektron kolay koparılıyor, değerlik elektron sayısı 2'dir ve element 2A grubundadır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki elementlerden hangisinin elektronegatifliği en büyüktür?",
+     "o": [
+      "₉F",
+      "₈O",
+      "₁₇Cl",
+      "₇N",
+      "₅₅Cs"
+     ],
+     "a": 0,
+     "e": "Elektronegatiflik periyotta sağa, grupta yukarı doğru artar; en elektronegatif element flor (F) dur.",
+     "l": 2
+    },
+    {
+     "q": "₁₁Na atomu ile ₁₁Na⁺ iyonu karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Proton sayıları farklıdır.",
+      "Na⁺ iyonunun yarıçapı Na atomununkinden küçüktür.",
+      "Na⁺ iyonunun elektron sayısı 12'dir.",
+      "Kimyasal özellikleri aynıdır.",
+      "Na⁺ iyonunun çekirdek yükü daha büyüktür."
+     ],
+     "a": 1,
+     "e": "Na elektron verince bir katman kaybeder ve kalan elektronlar aynı çekirdek yüküyle daha çok çekilir; bu yüzden Na⁺ daha küçüktür. Proton sayısı ve çekirdek yükü değişmez.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki elementlerden hangisi yarımetaldir?",
+     "o": [
+      "Sodyum (Na)",
+      "Kükürt (S)",
+      "Argon (Ar)",
+      "Demir (Fe)",
+      "Silisyum (Si)"
+     ],
+     "a": 4,
+     "e": "B, Si, Ge, As, Sb ve Te yarımetaldir; Si yarı iletken olarak elektronikte kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Bohr atom modeli aşağıdaki taneciklerden hangisinin spektrumunu açıklayabilir?",
+     "o": [
+      "He⁺",
+      "He",
+      "Li",
+      "Li⁺",
+      "H⁻"
+     ],
+     "a": 0,
+     "e": "Bohr modeli yalnız tek elektronlu taneciklerde başarılıdır; He⁺ iyonunda tek elektron vardır.",
+     "l": 1
+    },
+    {
+     "q": "Atomu, pozitif yüklü bir kürenin içine gömülmüş elektronlar biçiminde (üzümlü kek modeli) tasarlayan bilim insanı kimdir?",
+     "o": [
+      "John Dalton",
+      "Ernest Rutherford",
+      "Niels Bohr",
+      "Erwin Schrödinger",
+      "J. J. Thomson"
+     ],
+     "a": 4,
+     "e": "Elektronu katot ışınlarıyla keşfeden Thomson, atomu pozitif yüklü küre içinde dağılmış elektronlarla açıkladı.",
+     "l": 1
+    },
+    {
+     "q": "X²⁻ iyonunda 18 elektron ve 16 nötron bulunmaktadır. Buna göre X elementi için\nI. Atom numarası 16'dır.\nII. Kütle numarası 32'dir.\nIII. Periyodik tablonun 3. periyot 6A grubundadır.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "X²⁻ 2 elektron fazla aldığından proton sayısı 18 − 2 = 16'dır; A = 16 + 16 = 32. Dizilimi 1s² 2s² 2p⁶ 3s² 3p⁴ olduğundan 3. periyot 6A grubundadır. Üç yargı da doğrudur.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Modern atom modeliyle ilgili\nI. Elektronun yeri ve hızı aynı anda kesin olarak belirlenebilir.\nII. Orbital, elektronun bulunma olasılığının yüksek olduğu bölgedir.\nIII. Elektron hem tanecik hem dalga özelliği gösterir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Heisenberg belirsizlik ilkesine göre konum ve hız aynı anda kesin bilinemez (I yanlış). Orbital tanımı (II) ve de Broglie'nin dalga-tanecik ikiliği (III) doğrudur.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Bir atomun 3p alt kabuğunda en fazla kaç elektron bulunabilir?",
+     "o": [
+      "2",
+      "3",
+      "6",
+      "10",
+      "14"
+     ],
+     "a": 2,
+     "e": "p alt kabuğunda 3 orbital vardır ve her orbital en fazla 2 elektron alır; toplam 6 elektron.",
+     "l": 2
+    },
+    {
+     "q": "Baş kuantum sayısı n = 3 olan enerji düzeyinde en fazla kaç elektron bulunabilir?",
+     "o": [
+      "6",
+      "8",
+      "9",
+      "18",
+      "32"
+     ],
+     "a": 3,
+     "e": "Bir enerji düzeyindeki en fazla elektron sayısı 2n² ile bulunur: 2·3² = 18 (3s, 3p ve 3d toplamı).",
+     "l": 3
+    },
+    {
+     "q": "₇N atomunun 2p orbitallerindeki elektronların yerleşimi için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Üç 2p orbitalinin her birinde aynı spinli birer elektron bulunur.",
+      "Bir orbitalde 2, diğerinde 1 elektron bulunur.",
+      "Bir orbitalde 3 elektron bulunur.",
+      "2p orbitallerinde hiç elektron yoktur.",
+      "Elektronların tümü aynı orbitalde zıt spinlidir."
+     ],
+     "a": 0,
+     "e": "Hund kuralına göre eş enerjili orbitallere elektronlar önce aynı spinle tek tek yerleşir; N'nin 3 tane 2p elektronu üç orbitale dağılır.",
+     "l": 2
+    },
+    {
+     "q": "Soygazlar için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kolayca elektron vererek katyon oluştururlar.",
+      "Oda koşullarında katıdırlar.",
+      "İki atomlu moleküller hâlinde bulunurlar.",
+      "Periyodik tablonun 1A grubundadırlar.",
+      "Değerlik katmanları dolu olduğundan kararlıdırlar."
+     ],
+     "a": 4,
+     "e": "Soygazlar 8A grubundadır, değerlik katmanları doludur (He'de 1s²); bu yüzden tek atomlu gaz hâlinde bulunur ve zor tepkime verirler.",
+     "l": 1
+    },
+    {
+     "q": "Atom numarası 20 olan X elementi için aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "4. periyot 2A grubundadır.",
+      "Bileşiklerinde genellikle X²⁻ iyonu oluşturur.",
+      "Toprak alkali metaldir.",
+      "Değerlik elektron sayısı 2'dir.",
+      "X²⁺ iyonu ₁₈Ar ile izoelektroniktir."
+     ],
+     "a": 1,
+     "e": "X (Ca) metaldir; 2 değerlik elektronunu vererek X²⁺ katyonu oluşturur, anyon oluşturmaz. X²⁺ iyonunda 18 elektron vardır ve Ar ile izoelektroniktir.",
+     "l": 3
+    },
+    {
+     "q": "⁴⁰₂₀Ca ve ⁴⁰₁₈Ar atomları arasındaki ilişki aşağıdakilerden hangisidir?",
+     "o": [
+      "İzotop",
+      "İzobar",
+      "İzoton",
+      "İzoelektronik",
+      "Allotrop"
+     ],
+     "a": 1,
+     "e": "Kütle numaraları (40) aynı, proton sayıları farklı olan atomlar izobardır. Nötron sayıları 20 ve 22 olduğundan izoton değildirler.",
+     "l": 2
+    },
+    {
+     "q": "1A grubunda Li'den Cs'ye doğru inildikçe aşağıdakilerden hangisi artar?",
+     "o": [
+      "Metalik aktiflik",
+      "Birinci iyonlaşma enerjisi",
+      "Elektronegatiflik",
+      "Değerlik elektron sayısı",
+      "Ametalik özellik"
+     ],
+     "a": 0,
+     "e": "Grupta aşağı inildikçe yarıçap büyür, değerlik elektronu kolay verilir; metalik aktiflik artar, iyonlaşma enerjisi ve elektronegatiflik azalır.",
+     "l": 2
+    },
+    {
+     "q": "₈O²⁻, ₉F⁻, ₁₁Na⁺, ₁₂Mg²⁺ ve ₁₃Al³⁺ taneciklerinden hangisinin yarıçapı en büyüktür?",
+     "o": [
+      "₈O²⁻",
+      "₉F⁻",
+      "₁₁Na⁺",
+      "₁₂Mg²⁺",
+      "₁₃Al³⁺"
+     ],
+     "a": 0,
+     "e": "Taneciklerin hepsi 10 elektronludur; izoelektronik taneciklerde proton sayısı en az olan elektronları en zayıf çeker ve en büyüktür. Bu O²⁻ iyonudur.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "kim_baglar",
+   "title": "Kimyasal Türler Arası Etkileşimler",
+   "minutes": 8,
+   "summary": [
+    [
+     "Güçlü ve zayıf etkileşimler",
+     "Atomları ya da iyonları bir arada tutan iyonik, kovalent ve metalik bağlar güçlü etkileşimlerdir; kopmaları kimyasal değişimdir. Moleküller arasındaki van der Waals kuvvetleri (dipol-dipol, iyon-dipol, London) ve hidrojen bağı zayıf etkileşimlerdir; erime, kaynama, çözünme gibi fiziksel olaylarda bunlar kopar ya da oluşur."
+    ],
+    [
+     "İyonik bağ",
+     "Genellikle metal ile ametal arasında elektron alışverişiyle oluşan katyon ve anyonun elektrostatik çekimidir. İyonik bileşikler oda koşulunda kristal katıdır, erime noktaları yüksektir, kırılgandır. Katı hâlde elektriği iletmez; erimiş hâlde ya da suda çözündüğünde iyonlar serbest kaldığı için iletir. Formül yazılırken toplam yük sıfır olur: Al³⁺ ve O²⁻ → Al₂O₃."
+    ],
+    [
+     "Kök (çok atomlu) iyonlar",
+     "Sık kullanılanlar: NH₄⁺ amonyum, OH⁻ hidroksit, NO₃⁻ nitrat, SO₄²⁻ sülfat, CO₃²⁻ karbonat, PO₄³⁻ fosfat, HCO₃⁻ bikarbonat, CN⁻ siyanür. Adlandırmada önce katyon, sonra anyon söylenir: CaCO₃ kalsiyum karbonat, NH₄Cl amonyum klorür."
+    ],
+    [
+     "Kovalent bağ",
+     "Ametal atomlarının elektronlarını ortaklaşa kullanmasıyla oluşur. Aynı atomlar arasındaki bağ apolar (H₂, Cl₂), farklı atomlar arasındaki bağ polardır (HCl). Tekli bağ 1 sigma (σ), ikili bağ 1σ + 1π, üçlü bağ 1σ + 2π bağı içerir; N₂ molekülünde üçlü bağ vardır. Kovalent bileşikler molekül yapılıdır; elmas, grafit ve SiO₂ ise kovalent ağ örgülü katılardır."
+    ],
+    [
+     "Molekül polarlığı",
+     "Molekülün polar olup olmadığı bağların polarlığına ve geometriye bağlıdır. Merkez atomda ortaklanmamış elektron çifti yoksa ve çevre atomlar aynıysa molekül simetrik ve apolardır: CO₂, CH₄, BF₃, CCl₄. H₂O (kırık doğru) ve NH₃ (üçgen piramit) polar moleküllerdir. Polar bağ içeren bir molekül apolar olabilir."
+    ],
+    [
+     "Metalik bağ",
+     "Metal katyonlarının serbest (delokalize) değerlik elektronları denizi tarafından bir arada tutulmasıdır. Serbest elektronlar sayesinde metaller katı ve sıvı hâlde elektriği ve ısıyı iletir, tel ve levha hâline getirilebilir, parlaktır. Değerlik elektron sayısı arttıkça ve yarıçap küçüldükçe metalik bağ genelde güçlenir."
+    ],
+    [
+     "Van der Waals kuvvetleri",
+     "London kuvvetleri anlık dipollerden doğar ve bütün moleküller arasında vardır; apolar moleküller arasındaki tek etkileşimdir. Molekül büyüdükçe (elektron sayısı, kütle arttıkça) güçlenir: F₂ ve Cl₂ gaz, Br₂ sıvı, I₂ katıdır. Dipol-dipol etkileşimi polar moleküller arasında, iyon-dipol etkileşimi iyonlar ile polar moleküller arasında (NaCl'nin suda çözünmesi) görülür."
+    ],
+    [
+     "Hidrojen bağı",
+     "F, O ya da N atomuna bağlı H atomu ile başka bir molekülün F, O ya da N atomundaki ortaklanmamış elektron çifti arasında oluşur. H₂O, NH₃, HF, alkoller ve karboksilik asitlerde görülür. Suyun beklenenden yüksek kaynama noktası ve buzun sudan daha az yoğun olması hidrojen bağıyla açıklanır."
+    ],
+    [
+     "Çözünme ve fiziksel-kimyasal değişim",
+     "'Benzer benzeri çözer': polar ve iyonik maddeler polar çözücülerde (su), apolar maddeler apolar çözücülerde (CCl₄, benzin) iyi çözünür. Su ve etil alkol hidrojen bağıyla her oranda karışır; I₂ suda az, CCl₄'te iyi çözünür. Zayıf etkileşimlerin değiştiği olaylar fiziksel, güçlü bağların koptuğu-oluştuğu olaylar kimyasal değişimdir."
+    ]
+   ],
+   "mustKnow": [
+    "İyonik bileşikler katıyken iletmez; sıvı hâlde ya da sulu çözeltide iletir.",
+    "Tekli bağ: 1σ; ikili bağ: 1σ + 1π; üçlü bağ: 1σ + 2π.",
+    "CO₂, CH₄, BF₃, CCl₄ apolar; H₂O, NH₃, HCl polar moleküldür.",
+    "London kuvvetleri tüm moleküllerde vardır; apolar moleküllerdeki tek etkileşimdir.",
+    "Hidrojen bağı: H'nin F, O, N'ye doğrudan bağlı olduğu moleküllerde (H₂O, NH₃, HF).",
+    "Halojenlerde molekül büyüdükçe London kuvveti artar: F₂, Cl₂ gaz; Br₂ sıvı; I₂ katı.",
+    "Benzer benzeri çözer: polar-polar, apolar-apolar.",
+    "Kök iyonlar: NH₄⁺, OH⁻, NO₃⁻, SO₄²⁻, CO₃²⁻, PO₄³⁻."
+   ],
+   "haps": [
+    {
+     "f": "İyonik bileşikler hangi hâllerde elektriği iletir?",
+     "b": "Erimiş (sıvı) hâlde ve sulu çözeltide; katı hâlde iletmez.",
+     "hot": true
+    },
+    {
+     "f": "CO₂'deki bağlar polar iken molekül neden apolardır?",
+     "b": "Doğrusal ve simetrik olduğu için dipoller birbirini yok eder.",
+     "hot": true
+    },
+    {
+     "f": "Üçlü bağda kaç sigma, kaç pi bağı vardır?",
+     "b": "1 sigma, 2 pi."
+    },
+    {
+     "f": "Apolar moleküller arasında hangi etkileşim bulunur?",
+     "b": "Yalnız London (dağılma) kuvvetleri.",
+     "hot": true
+    },
+    {
+     "f": "Hidrojen bağı oluşması için H hangi atomlara bağlı olmalıdır?",
+     "b": "F, O ya da N atomlarına.",
+     "hot": true
+    },
+    {
+     "f": "Fosfat iyonunun formülü nedir?",
+     "b": "PO₄³⁻."
+    }
+   ],
+   "questions": [
+    {
+     "q": "İyonik bağ genellikle hangi tür atomlar arasında oluşur?",
+     "o": [
+      "Metal ve ametal atomları arasında",
+      "İki ametal atomu arasında",
+      "Yalnız soygaz atomları arasında",
+      "Aynı cins ametal atomları arasında",
+      "Yalnız metal atomları arasında"
+     ],
+     "a": 0,
+     "e": "Metal atomu elektron verip katyon, ametal atomu elektron alıp anyon olur; zıt yüklü iyonların çekimi iyonik bağdır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki moleküllerden hangisinde apolar kovalent bağ bulunur?",
+     "o": [
+      "HCl",
+      "H₂O",
+      "NaCl",
+      "NH₃",
+      "Cl₂"
+     ],
+     "a": 4,
+     "e": "Apolar kovalent bağ, elektronegatiflikleri aynı olan özdeş atomlar arasında oluşur; Cl₂'deki Cl−Cl bağı apolardır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi polar kovalent bağlar içerdiği hâlde apolar bir moleküldür?",
+     "o": [
+      "H₂O",
+      "NH₃",
+      "HCl",
+      "H₂",
+      "CO₂"
+     ],
+     "a": 4,
+     "e": "CO₂'deki C=O bağları polardır, fakat molekül doğrusal ve simetrik olduğu için bağ dipolleri birbirini yok eder; molekül apolardır.",
+     "l": 2
+    },
+    {
+     "q": "₁₃Al ve ₈O elementleri arasında oluşan bileşiğin formülü aşağıdakilerden hangisidir?",
+     "o": [
+      "AlO",
+      "Al₂O₃",
+      "Al₃O₂",
+      "AlO₃",
+      "Al₂O"
+     ],
+     "a": 1,
+     "e": "Al 3 elektron vererek Al³⁺, O 2 elektron alarak O²⁻ olur; yüklerin toplamının sıfır olması için 2 Al³⁺ ve 3 O²⁻ gerekir: Al₂O₃.",
+     "l": 2
+    },
+    {
+     "q": "Kalsiyum (Ca²⁺) ve fosfat (PO₄³⁻) iyonlarından oluşan bileşiğin formülü aşağıdakilerden hangisidir?",
+     "o": [
+      "CaPO₄",
+      "Ca₂(PO₄)₃",
+      "Ca(PO₄)₂",
+      "Ca₃(PO₄)₂",
+      "Ca₃PO₄"
+     ],
+     "a": 3,
+     "e": "3 Ca²⁺ (+6) ile 2 PO₄³⁻ (−6) yükleri dengeler; formül Ca₃(PO₄)₂ olur.",
+     "l": 3
+    },
+    {
+     "q": "(NH₄)₂SO₄ bileşiğinin adı aşağıdakilerden hangisidir?",
+     "o": [
+      "Amonyak sülfür",
+      "Amonyum sülfat",
+      "Amonyum sülfür",
+      "Diamonyum sülfit",
+      "Amonyum sülfit"
+     ],
+     "a": 1,
+     "e": "NH₄⁺ amonyum, SO₄²⁻ sülfat iyonudur; iyonik bileşiklerde katyon adı önce okunur: amonyum sülfat.",
+     "l": 2
+    },
+    {
+     "q": "Metallerin katı hâlde elektriği iletmesinin nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Moleküller arasında hidrojen bağı bulunması",
+      "Kristal örgüde anyonların hareket etmesi",
+      "Atomlarının elektron alarak anyon oluşturması",
+      "Kovalent ağ örgüsüne sahip olmaları",
+      "Serbestçe hareket edebilen değerlik elektronlarının bulunması"
+     ],
+     "a": 4,
+     "e": "Metalik bağda metal katyonları, serbest (delokalize) elektron denizi içinde bulunur; bu elektronlar yükü taşıyarak iletkenliği sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Katı NaCl elektriği iletmezken sulu çözeltisinin iletmesinin nedeni nedir?",
+     "o": [
+      "Çözeltide Na⁺ ve Cl⁻ iyonlarının serbestçe hareket edebilmesi",
+      "Suyun kendisinin iyi bir iletken olması",
+      "NaCl'nin suda moleküller hâlinde dağılması",
+      "Çözünme sırasında serbest elektronların oluşması",
+      "Katı NaCl'de iyon bulunmaması"
+     ],
+     "a": 0,
+     "e": "Katıda iyonlar kristal örgüde sabittir; suda çözününce iyonlar serbest kalır ve yük taşıyarak elektriği iletir.",
+     "l": 2
+    },
+    {
+     "q": "N₂ molekülündeki sigma (σ) ve pi (π) bağı sayıları aşağıdakilerden hangisidir?",
+     "o": [
+      "1 σ, 2 π",
+      "2 σ, 1 π",
+      "3 σ, 0 π",
+      "1 σ, 1 π",
+      "0 σ, 3 π"
+     ],
+     "a": 0,
+     "e": "N≡N üçlü bağdır; her üçlü bağda 1 sigma ve 2 pi bağı bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Eten (C₂H₄, H₂C=CH₂) molekülünde toplam kaç sigma (σ) ve pi (π) bağı vardır?",
+     "o": [
+      "4 σ, 2 π",
+      "6 σ, 0 π",
+      "5 σ, 2 π",
+      "5 σ, 1 π",
+      "4 σ, 1 π"
+     ],
+     "a": 3,
+     "e": "4 tane C−H tekli bağı 4 σ; C=C ikili bağı 1 σ + 1 π içerir. Toplam 5 σ ve 1 π bağı vardır.",
+     "l": 3
+    },
+    {
+     "q": "HCN (H−C≡N) molekülündeki sigma (σ) ve pi (π) bağı sayıları aşağıdakilerden hangisidir?",
+     "o": [
+      "3 σ, 1 π",
+      "1 σ, 3 π",
+      "2 σ, 1 π",
+      "3 σ, 2 π",
+      "2 σ, 2 π"
+     ],
+     "a": 4,
+     "e": "H−C tekli bağı 1 σ, C≡N üçlü bağı 1 σ + 2 π içerir; toplam 2 σ ve 2 π.",
+     "l": 3
+    },
+    {
+     "q": "Apolar moleküller arasında bulunan tek etkileşim türü aşağıdakilerden hangisidir?",
+     "o": [
+      "London (dağılma) kuvvetleri",
+      "Hidrojen bağı",
+      "Dipol-dipol etkileşimi",
+      "İyon-dipol etkileşimi",
+      "İyonik bağ"
+     ],
+     "a": 0,
+     "e": "Apolar moleküllerde kalıcı dipol yoktur; yalnız anlık dipollerden kaynaklanan London kuvvetleri etkilidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki maddelerden hangisinin molekülleri arasında hidrojen bağı oluşur?",
+     "o": [
+      "CH₄",
+      "H₂S",
+      "HCl",
+      "PH₃",
+      "NH₃"
+     ],
+     "a": 4,
+     "e": "Hidrojen bağı için H atomunun F, O ya da N'ye bağlı olması gerekir; NH₃'te H azota bağlıdır. S, Cl, P ve C bu koşulu sağlamaz.",
+     "l": 2
+    },
+    {
+     "q": "Oda koşullarında F₂ gaz, I₂ ise katı hâldedir. Bu farkın temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "I₂ molekülleri arasında hidrojen bağı bulunması",
+      "I₂ molekülleri arasındaki London kuvvetlerinin daha güçlü olması",
+      "I₂'de iyonik bağ bulunması",
+      "F₂ molekülünün polar olması",
+      "I₂ molekülünün metalik bağ içermesi"
+     ],
+     "a": 1,
+     "e": "Her iki molekül de apolardır; molekül büyüdükçe ve elektron sayısı arttıkça London kuvvetleri güçlenir. I₂ en büyük molekül olduğu için katıdır.",
+     "l": 2
+    },
+    {
+     "q": "1 atm basınçta H₂O, HF ve NH₃ sıvılarının kaynama noktalarının büyükten küçüğe sıralanışı hangisidir?",
+     "o": [
+      "HF > H₂O > NH₃",
+      "NH₃ > HF > H₂O",
+      "H₂O > NH₃ > HF",
+      "H₂O > HF > NH₃",
+      "HF > NH₃ > H₂O"
+     ],
+     "a": 3,
+     "e": "Üçünde de hidrojen bağı vardır; su molekülü iki H ve iki ortaklanmamış çiftle en çok hidrojen bağı yapar (100 °C). HF yaklaşık 20 °C'de, NH₃ yaklaşık −33 °C'de kaynar.",
+     "l": 3
+    },
+    {
+     "q": "NaCl'nin suda çözünmesi sırasında iyonlar ile su molekülleri arasında oluşan etkileşim hangisidir?",
+     "o": [
+      "İyon-dipol etkileşimi",
+      "London kuvvetleri",
+      "Kovalent bağ",
+      "Metalik bağ",
+      "Dipol-indüklenmiş dipol etkileşimi"
+     ],
+     "a": 0,
+     "e": "Na⁺ ve Cl⁻ iyonları polar su moleküllerinin zıt yüklü uçlarıyla çevrilir; iyon ile polar molekül arasındaki bu çekim iyon-dipol etkileşimidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki olaylardan hangisinde yalnız zayıf etkileşimler değişir (fiziksel değişim)?",
+     "o": [
+      "Suyun elektrolizi",
+      "Kâğıdın yanması",
+      "Demirin paslanması",
+      "Sodyumun suyla tepkimesi",
+      "Buzun erimesi"
+     ],
+     "a": 4,
+     "e": "Buz eriyince su molekülleri değişmez, yalnız moleküller arası hidrojen bağlarının bir kısmı kopar; bu fiziksel bir değişimdir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki maddelerden hangisi apolar bir çözücü olan CCl₄'te en iyi çözünür?",
+     "o": [
+      "NaCl",
+      "KNO₃",
+      "CaCl₂",
+      "I₂",
+      "C₁₂H₂₂O₁₁ (şeker)"
+     ],
+     "a": 3,
+     "e": "\"Benzer benzeri çözer\": apolar I₂ apolar CCl₄'te iyi çözünür. İyonik tuzlar ve polar şeker suda çözünür.",
+     "l": 2
+    },
+    {
+     "q": "Su (H₂O) ile ilgili\nI. Molekül içindeki O−H bağları polar kovalenttir.\nII. Molekül apolardır.\nIII. Molekülleri arasında hidrojen bağı bulunur.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "O−H bağları polardır (I); molekül kırık doğru yapıda olduğundan polardır (II yanlış); H, O'ya bağlı olduğu için moleküller arasında hidrojen bağı vardır (III).",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "İyonik bileşiklerle ilgili\nI. Oda koşullarında genellikle kristal katıdır.\nII. Katı hâlde elektriği iyi iletir.\nIII. Erime noktaları genellikle yüksektir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "İyonik bileşikler yüksek erime noktalı kristal katılardır (I, III). Katıda iyonlar hareket edemediğinden elektriği iletmezler (II yanlış).",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kovalent ağ (örgü) yapılı bir katıdır?",
+     "o": [
+      "Elmas",
+      "Buz",
+      "Sodyum klorür",
+      "İyot",
+      "Bakır"
+     ],
+     "a": 0,
+     "e": "Elmasta her C atomu dört C atomuna kovalent bağla bağlanarak dev bir ağ oluşturur. Buz ve iyot moleküler, NaCl iyonik, bakır metalik katıdır.",
+     "l": 2
+    },
+    {
+     "q": "HCl molekülleri arasında bulunan etkileşimler aşağıdakilerin hangisinde doğru verilmiştir?",
+     "o": [
+      "Yalnız London kuvvetleri",
+      "Dipol-dipol etkileşimi ve London kuvvetleri",
+      "Hidrojen bağı ve London kuvvetleri",
+      "İyon-dipol etkileşimi",
+      "Yalnız hidrojen bağı"
+     ],
+     "a": 1,
+     "e": "HCl polar bir moleküldür; dipol-dipol etkileşimi yapar, London kuvvetleri de her molekülde vardır. H, Cl'ye bağlı olduğundan hidrojen bağı oluşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Buzun sıvı sudan daha az yoğun olup suda yüzmesi hangi etkileşimle açıklanır?",
+     "o": [
+      "İyonik bağ",
+      "Hidrojen bağı",
+      "Metalik bağ",
+      "İyon-dipol etkileşimi",
+      "Yalnız London kuvvetleri"
+     ],
+     "a": 1,
+     "e": "Buzda su molekülleri hidrojen bağlarıyla boşluklu, düzenli bir yapı kurar; bu yüzden buzun yoğunluğu sudan küçüktür.",
+     "l": 1
+    },
+    {
+     "q": "NH₃ molekülünün geometrisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Üçgen piramit",
+      "Düzlem üçgen",
+      "Doğrusal",
+      "Kırık doğru",
+      "Kare düzlem"
+     ],
+     "a": 0,
+     "e": "Merkezdeki N atomunda üç bağ ve bir ortaklanmamış elektron çifti bulunur; bu çift molekülü üçgen piramit yapar ve molekül polardır.",
+     "l": 2
+    },
+    {
+     "q": "Nitrat iyonunun formülü aşağıdakilerden hangisidir?",
+     "o": [
+      "NO₂⁻",
+      "NH₄⁺",
+      "N³⁻",
+      "NO₃²⁻",
+      "NO₃⁻"
+     ],
+     "a": 4,
+     "e": "Nitrat iyonu bir N ve üç O atomu içeren, −1 yüklü kök iyondur: NO₃⁻. NO₂⁻ nitrit, N³⁻ nitrür iyonudur.",
+     "l": 1
+    },
+    {
+     "q": "Bakırın tel ve levha hâline getirilebilmesini sağlayan bağ türü aşağıdakilerden hangisidir?",
+     "o": [
+      "İyonik bağ",
+      "Polar kovalent bağ",
+      "Hidrojen bağı",
+      "Metalik bağ",
+      "Dipol-dipol etkileşimi"
+     ],
+     "a": 3,
+     "e": "Metalik bağda katyon katmanları elektron denizi içinde kayabildiği için metaller kırılmadan dövülebilir ve çekilebilir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki moleküllerden hangisi polardır?",
+     "o": [
+      "CCl₄",
+      "BF₃",
+      "CO₂",
+      "CH₄",
+      "CHCl₃"
+     ],
+     "a": 4,
+     "e": "CHCl₃'te merkez C atomuna farklı atomlar (H ve Cl) bağlı olduğu için bağ dipolleri birbirini yok etmez; molekül polardır. Diğerleri simetrik ve apolardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki olaylardan hangisinde güçlü etkileşimler (kimyasal bağlar) kopar?",
+     "o": [
+      "İyotun süblimleşmesi",
+      "Şekerin suda çözünmesi",
+      "Suyun buharlaşması",
+      "Kuru buzun süblimleşmesi",
+      "Suyun H₂ ve O₂ gazlarına ayrıştırılması"
+     ],
+     "a": 4,
+     "e": "Suyun elektrolizinde O−H kovalent bağları kopar, yeni maddeler (H₂, O₂) oluşur; bu kimyasal değişimdir. Diğerlerinde yalnız moleküller arası etkileşimler değişir.",
+     "l": 2
+    },
+    {
+     "q": "Aynı koşullarda CH₄, C₂H₆, C₃H₈, C₄H₁₀ ve C₅H₁₂ alkanlarından hangisinin kaynama noktası en yüksektir?",
+     "o": [
+      "CH₄",
+      "C₂H₆",
+      "C₃H₈",
+      "C₅H₁₂",
+      "C₄H₁₀"
+     ],
+     "a": 3,
+     "e": "Alkanlar apolardır; molekül büyüdükçe London kuvvetleri güçlenir. En büyük molekül olan C₅H₁₂'nin kaynama noktası en yüksektir.",
+     "l": 2
+    },
+    {
+     "q": "CO₂ (O=C=O) molekülü ile ilgili\nI. İki tane ikili bağ içerir.\nII. Merkez atom C'de ortaklanmamış elektron çifti yoktur.\nIII. Toplam 2 sigma ve 2 pi bağı vardır.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "C atomu iki O ile ikişer bağ yapar (I); C'nin 4 değerlik elektronunun tümü bağdadır (II); her ikili bağ 1 σ + 1 π olduğundan toplam 2 σ ve 2 π vardır (III).",
+     "l": 3,
+     "sabit": true
+    }
+   ]
+  },
+  {
+   "id": "kim_madde_halleri",
+   "title": "Maddenin Halleri ve Gazlar",
+   "minutes": 8,
+   "summary": [
+    [
+     "Hâller ve hâl değişimleri",
+     "Madde katı, sıvı, gaz ve plazma hâllerinde bulunur. Erime, buharlaşma ve süblimleşme ısı alarak (endotermik); donma, yoğuşma ve kırağılaşma ısı vererek (ekzotermik) gerçekleşir. Saf bir madde hâl değiştirirken sıcaklığı sabit kalır. Sıcaklık değişiminde Q = m·c·ΔT, hâl değişiminde Q = m·L bağıntısı kullanılır."
+    ],
+    [
+     "Katılar",
+     "Kristal katılarda tanecikler düzenli dizilmiştir ve belirli bir erime noktası vardır. Türleri: iyonik (NaCl), kovalent ağ (elmas, grafit, SiO₂), moleküler (buz, I₂, şeker) ve metalik (Fe, Cu). Amorf katılarda (cam, plastik, tereyağı) düzen yoktur; belirli bir erime noktaları yoktur, ısıtıldıkça yumuşarlar."
+    ],
+    [
+     "Sıvılar ve buhar basıncı",
+     "Kapalı kapta sıvı ile buharı dengedeyken buharın yaptığı basınç denge buhar basıncıdır. Buhar basıncı sıvının türüne ve sıcaklığa bağlıdır; sıvı miktarına ve kap hacmine bağlı değildir. Moleküller arası etkileşim güçlendikçe buhar basıncı düşer, kaynama noktası yükselir. Uçucu sıvıların buhar basıncı yüksektir."
+    ],
+    [
+     "Kaynama, buharlaşma, viskozite",
+     "Buharlaşma her sıcaklıkta ve yalnız yüzeyde olur; kaynama, buhar basıncı dış basınca eşitlendiğinde sıvının her yerinde olur. Dış basınç azaldıkça (yükseklere çıkıldıkça) kaynama noktası düşer; düdüklü tencerede basınç arttığı için su 100 °C'nin üstünde kaynar. Viskozite (akmaya direnç) sıcaklık artınca azalır, etkileşim güçlendikçe artar; bal ve gliserin viskozdur."
+    ],
+    [
+     "Kinetik teori ve gaz basıncı",
+     "Gaz tanecikleri sürekli, gelişigüzel hareket eder; çarpışmaları esnektir ve tanecik hacmi kap hacmi yanında ihmal edilir. Ortalama kinetik enerji yalnız mutlak sıcaklığa bağlıdır. 1 atm = 76 cmHg = 760 mmHg ≈ 101 325 Pa. Sıcaklık Kelvin cinsinden T = t(°C) + 273 ile bulunur."
+    ],
+    [
+     "Gaz yasaları",
+     "Boyle: n ve T sabitken P·V sabittir. Charles: n ve P sabitken V/T sabittir. Gay-Lussac: n ve V sabitken P/T sabittir. Avogadro: P ve T sabitken V/n sabittir; aynı koşulda eşit hacimdeki gazlar eşit sayıda tanecik içerir. Birleşik: P₁V₁/T₁ = P₂V₂/T₂."
+    ],
+    [
+     "İdeal gaz denklemi",
+     "P·V = n·R·T; R = 0,082 L·atm/(mol·K). Normal koşullarda (0 °C, 1 atm) 1 mol ideal gaz 22,4 L hacim kaplar. Gazın yoğunluğu d = P·M/(R·T) ile bulunur. Gerçek gazlar yüksek sıcaklık ve düşük basınçta ideal davranışa yaklaşır; tanecikler arası etkileşimi zayıf olan küçük gazlar (He, H₂) daha idealdir."
+    ],
+    [
+     "Gaz karışımları ve difüzyon",
+     "Dalton'a göre karışımın toplam basıncı kısmi basınçların toplamıdır; kısmi basınç P_i = X_i·P_toplam (X: mol kesri). Graham yasasına göre aynı sıcaklıkta gazların yayılma hızları mol kütlelerinin kareköküyle ters orantılıdır: r₁/r₂ = √(M₂/M₁). Hafif gaz daha hızlı yayılır."
+    ],
+    [
+     "Plazma",
+     "Yüksek sıcaklıkta ya da güçlü elektrik alanında gaz atomlarının iyonlaşmasıyla oluşan; iyon, elektron ve nötr tanecikler içeren hâldir. Elektriği iletir, manyetik alandan etkilenir. Güneş ve yıldızlar, şimşek, kutup ışıkları, neon ve floresan lambalar örnektir. Evrendeki görünür maddenin büyük kısmı plazma hâlindedir."
+    ]
+   ],
+   "mustKnow": [
+    "Erime, buharlaşma, süblimleşme endotermik; donma, yoğuşma, kırağılaşma ekzotermiktir.",
+    "Buhar basıncı sıcaklığa ve sıvının türüne bağlıdır; miktara ve kap hacmine bağlı değildir.",
+    "Kaynama: buhar basıncı = dış basınç; yükseklerde dış basınç azalır, kaynama noktası düşer.",
+    "PV = nRT; R = 0,082 L·atm/(mol·K); NK'de 1 mol gaz 22,4 L.",
+    "T(K) = t(°C) + 273; gaz hesaplarında sıcaklık daima Kelvin.",
+    "Ortalama kinetik enerji yalnız mutlak sıcaklığa bağlıdır.",
+    "Graham: r₁/r₂ = √(M₂/M₁); Dalton: P_i = X_i·P_toplam.",
+    "Gerçek gaz, yüksek sıcaklık ve düşük basınçta ideale yaklaşır."
+   ],
+   "haps": [
+    {
+     "f": "Normal koşullarda 1 mol ideal gazın hacmi nedir?",
+     "b": "22,4 litre (0 °C, 1 atm).",
+     "hot": true
+    },
+    {
+     "f": "Buhar basıncı neye bağlı değildir?",
+     "b": "Sıvının miktarına ve kabın hacmine.",
+     "hot": true
+    },
+    {
+     "f": "Yükseklere çıkıldıkça suyun kaynama noktası neden düşer?",
+     "b": "Dış (atmosfer) basınç azaldığı için."
+    },
+    {
+     "f": "Gazların yayılma hızı ile mol kütlesi ilişkisi nedir?",
+     "b": "Graham: hız, mol kütlesinin kareköküyle ters orantılıdır.",
+     "hot": true
+    },
+    {
+     "f": "Amorf katılara iki örnek verin.",
+     "b": "Cam ve plastik (belirli erime noktaları yoktur)."
+    },
+    {
+     "f": "Gerçek gazlar hangi koşulda ideale yaklaşır?",
+     "b": "Yüksek sıcaklık ve düşük basınçta.",
+     "hot": true
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdaki hâl değişimlerinden hangisi ısı alarak (endotermik) gerçekleşir?",
+     "o": [
+      "Süblimleşme",
+      "Donma",
+      "Yoğuşma",
+      "Kırağılaşma",
+      "Çiy oluşumu"
+     ],
+     "a": 0,
+     "e": "Süblimleşmede katı doğrudan gaza geçer; tanecikler arası etkileşimleri yenmek için ısı alınır. Donma, yoğuşma ve kırağılaşma ısı verir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi amorf bir katıdır?",
+     "o": [
+      "Sodyum klorür",
+      "Buz",
+      "Elmas",
+      "Demir",
+      "Cam"
+     ],
+     "a": 4,
+     "e": "Camda tanecikler düzensiz dizilmiştir; belirli bir erime noktası yoktur, ısıtıldıkça yumuşar. Diğerleri kristal katıdır.",
+     "l": 1
+    },
+    {
+     "q": "Kapalı bir kaptaki saf sıvının denge buhar basıncını aşağıdakilerden hangisi değiştirir?",
+     "o": [
+      "Sıcaklık",
+      "Sıvı miktarı",
+      "Kabın hacmi",
+      "Sıvının yüzey alanı",
+      "Sıvının içinde bulunduğu kabın şekli"
+     ],
+     "a": 0,
+     "e": "Denge buhar basıncı yalnız sıvının türüne ve sıcaklığa bağlıdır; sıcaklık artınca buhar basıncı artar.",
+     "l": 2
+    },
+    {
+     "q": "Deniz seviyesinden yüksek bir yerleşim yerinde suyun 100 °C'nin altında kaynamasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Suyun buhar basıncının daha yüksek olması",
+      "Açık hava basıncının daha düşük olması",
+      "Havanın daha soğuk olması",
+      "Suyun yoğunluğunun artması",
+      "Suyun içindeki çözünmüş tuzların azalması"
+     ],
+     "a": 1,
+     "e": "Sıvı, buhar basıncı dış basınca eşitlendiğinde kaynar. Yükseklerde atmosfer basıncı düştüğünden bu eşitlik daha düşük sıcaklıkta sağlanır.",
+     "l": 2
+    },
+    {
+     "q": "Kapağı sıkıca kapanan düdüklü tencerede yemeklerin normal tencereye göre daha kısa sürede pişmesi nasıl açıklanır?",
+     "o": [
+      "Suyun kaynama noktasının düşmesi",
+      "Suyun buhar basıncının azalması",
+      "Isının yemeğe daha yavaş geçmesi",
+      "Kap içindeki basınç arttığı için suyun kaynama noktasının yükselmesi",
+      "Tencerede suyun hiç buharlaşmaması"
+     ],
+     "a": 3,
+     "e": "Kapalı tencerede buhar birikerek basıncı artırır; artan dış basınç kaynama noktasını 100 °C'nin üzerine çıkarır ve yemek daha yüksek sıcaklıkta pişer.",
+     "l": 2
+    },
+    {
+     "q": "27 °C kaç Kelvin'dir?",
+     "o": [
+      "246",
+      "273",
+      "300",
+      "327",
+      "350"
+     ],
+     "a": 2,
+     "e": "T(K) = t(°C) + 273 bağıntısıyla 27 + 273 = 300 K bulunur.",
+     "l": 1
+    },
+    {
+     "q": "Normal koşullarda 11,2 L hacim kaplayan CH₄ gazı kaç gramdır? (C: 12, H: 1)",
+     "o": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "32"
+     ],
+     "a": 1,
+     "e": "n = 11,2 / 22,4 = 0,5 mol; CH₄'ün mol kütlesi 12 + 4 = 16 g/mol olduğundan kütle 0,5 · 16 = 8 g'dır.",
+     "l": 2
+    },
+    {
+     "q": "Sabit sıcaklıkta 2 L hacimde 3 atm basınç yapan bir gaz 1 L hacme sıkıştırılırsa basıncı kaç atm olur?",
+     "o": [
+      "1,5",
+      "3",
+      "4,5",
+      "6",
+      "9"
+     ],
+     "a": 3,
+     "e": "Boyle yasasına göre P₁V₁ = P₂V₂: 3 · 2 = P₂ · 1, P₂ = 6 atm.",
+     "l": 2
+    },
+    {
+     "q": "Sabit basınçta 27 °C'de 6 L hacim kaplayan bir gaz 127 °C'ye ısıtılırsa hacmi kaç litre olur?",
+     "o": [
+      "4,5",
+      "6",
+      "8",
+      "12",
+      "28,2"
+     ],
+     "a": 2,
+     "e": "Charles yasası Kelvin sıcaklıkla uygulanır: V₂ = 6 · 400 / 300 = 8 L. (300 K ve 400 K kullanılır.)",
+     "l": 3
+    },
+    {
+     "q": "2 mol ideal gaz 127 °C'de 16,4 L'lik kapta bulunmaktadır. Gazın basıncı kaç atm'dir? (R = 0,082 L·atm/(mol·K))",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "8",
+      "16"
+     ],
+     "a": 2,
+     "e": "T = 127 + 273 = 400 K; P = nRT / V = 2 · 0,082 · 400 / 16,4 = 65,6 / 16,4 = 4 atm.",
+     "l": 3
+    },
+    {
+     "q": "Normal koşullarda CO₂ gazının yoğunluğu yaklaşık kaç g/L'dir? (C: 12, O: 16)",
+     "o": [
+      "0,89",
+      "1,25",
+      "1,43",
+      "1,96",
+      "2,86"
+     ],
+     "a": 3,
+     "e": "CO₂'nin mol kütlesi 44 g/mol, NK'de 1 mol gaz 22,4 L'dir; d = 44 / 22,4 ≈ 1,96 g/L.",
+     "l": 3
+    },
+    {
+     "q": "Aynı sıcaklıkta H₂ gazının yayılma hızı O₂ gazının yayılma hızının kaç katıdır? (H: 1, O: 16)",
+     "o": [
+      "1/4",
+      "2",
+      "4",
+      "8",
+      "16"
+     ],
+     "a": 2,
+     "e": "Graham yasası: r(H₂)/r(O₂) = √(M(O₂)/M(H₂)) = √(32/2) = √16 = 4.",
+     "l": 2
+    },
+    {
+     "q": "1 mol He ve 3 mol Ar gazlarından oluşan karışımın toplam basıncı 2 atm'dir. Ar gazının kısmi basıncı kaç atm'dir?",
+     "o": [
+      "0,5",
+      "0,75",
+      "1",
+      "1,5",
+      "3"
+     ],
+     "a": 3,
+     "e": "Ar'nin mol kesri X = 3/4; kısmi basınç P(Ar) = 3/4 · 2 = 1,5 atm.",
+     "l": 3
+    },
+    {
+     "q": "Gaz taneciklerinin ortalama kinetik enerjisi yalnız aşağıdakilerden hangisine bağlıdır?",
+     "o": [
+      "Gazın türüne",
+      "Mutlak sıcaklığa",
+      "Kabın hacmine",
+      "Gazın mol sayısına",
+      "Gazın mol kütlesine"
+     ],
+     "a": 1,
+     "e": "Kinetik teoriye göre ortalama kinetik enerji mutlak sıcaklıkla doğru orantılıdır; aynı sıcaklıktaki bütün gazların ortalama kinetik enerjisi eşittir.",
+     "l": 1
+    },
+    {
+     "q": "Gerçek bir gaz aşağıdaki koşulların hangisinde ideal gaz davranışına en çok yaklaşır?",
+     "o": [
+      "Düşük sıcaklık, yüksek basınç",
+      "Düşük sıcaklık, düşük basınç",
+      "Yüksek sıcaklık, yüksek basınç",
+      "Yoğuşma noktasına yakın sıcaklık",
+      "Yüksek sıcaklık, düşük basınç"
+     ],
+     "a": 4,
+     "e": "Yüksek sıcaklıkta tanecikler arası çekim etkisizleşir, düşük basınçta tanecik hacmi kap hacmine göre ihmal edilebilir; gaz ideale yaklaşır.",
+     "l": 2
+    },
+    {
+     "q": "Buharlaşma ve kaynama ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Kaynama her sıcaklıkta gerçekleşebilir.",
+      "Buharlaşma her sıcaklıkta gerçekleşebilir.",
+      "Kaynama sırasında saf sıvının sıcaklığı sabit kalır.",
+      "Buharlaşma sıvının yüzeyinde gerçekleşir.",
+      "Kaynama noktası dış basınca bağlıdır."
+     ],
+     "a": 0,
+     "e": "Kaynama, buhar basıncının dış basınca eşit olduğu belirli bir sıcaklıkta olur; her sıcaklıkta gerçekleşen olay buharlaşmadır.",
+     "l": 2
+    },
+    {
+     "q": "Balın ısıtıldığında daha kolay akmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Sıcaklık artınca viskozitenin artması",
+      "Isıtılınca buhar basıncının azalması",
+      "Isıtılınca yüzey geriliminin artması",
+      "Balın kimyasal yapısının değişmesi",
+      "Sıcaklık artınca viskozitenin azalması"
+     ],
+     "a": 4,
+     "e": "Sıcaklık artınca tanecikler arası etkileşimlerin etkisi azalır; akmaya karşı direnç (viskozite) düşer.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisinde madde plazma hâlinde bulunur?",
+     "o": [
+      "Buz",
+      "Su buharı",
+      "Kuru buz",
+      "Güneş",
+      "Sis"
+     ],
+     "a": 3,
+     "e": "Güneş ve yıldızlarda çok yüksek sıcaklık nedeniyle atomlar iyonlaşmıştır; madde iyon ve elektronlardan oluşan plazma hâlindedir.",
+     "l": 1
+    },
+    {
+     "q": "Sabit hacimli kapalı bir kaptaki ideal gaz ısıtılırsa\nI. Gazın basıncı artar.\nII. Taneciklerin ortalama kinetik enerjisi artar.\nIII. Gazın yoğunluğu artar.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Sıcaklık artınca kinetik enerji (II) ve çarpışma sayısıyla basınç (I) artar. Kütle ve hacim değişmediğinden yoğunluk sabit kalır (III yanlış).",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Kinetik gaz teorisiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Tanecikler sürekli ve gelişigüzel hareket eder.",
+      "Tanecikler arası çarpışmalar esnektir.",
+      "İdeal gazda tanecikler arası çekim kuvvetleri ihmal edilir.",
+      "Ortalama kinetik enerji mutlak sıcaklıkla orantılıdır.",
+      "Gaz taneciklerinin öz hacmi kabın hacmine göre büyüktür."
+     ],
+     "a": 4,
+     "e": "İdeal gazda taneciklerin kendi hacimleri, kabın hacmi yanında ihmal edilecek kadar küçük kabul edilir.",
+     "l": 2
+    },
+    {
+     "q": "76 cmHg basınç kaç mmHg'dir?",
+     "o": [
+      "7,6",
+      "76",
+      "380",
+      "760",
+      "1520"
+     ],
+     "a": 3,
+     "e": "1 cm = 10 mm olduğundan 76 cmHg = 760 mmHg = 1 atm'dir.",
+     "l": 2
+    },
+    {
+     "q": "Aynı sıcaklık ve basınçta 4,4 g CO₂ gazı ile aynı hacmi kaplayan O₂ gazı kaç gramdır? (C: 12, O: 16)",
+     "o": [
+      "1,6",
+      "3,2",
+      "4,4",
+      "6,4",
+      "8,8"
+     ],
+     "a": 1,
+     "e": "Avogadro'ya göre aynı koşulda eşit hacimli gazların mol sayıları eşittir. 4,4 / 44 = 0,1 mol CO₂; 0,1 mol O₂ = 0,1 · 32 = 3,2 g.",
+     "l": 2
+    },
+    {
+     "q": "Katılar ve kristal türleri eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Buz – Kovalent ağ (örgü) kristal",
+      "NaCl – İyonik kristal",
+      "Elmas – Kovalent ağ (örgü) kristal",
+      "Bakır – Metalik kristal",
+      "İyot (I₂) – Moleküler kristal"
+     ],
+     "a": 0,
+     "e": "Buz, su moleküllerinin hidrojen bağlarıyla bir arada durduğu moleküler kristaldir; kovalent ağ kristal değildir.",
+     "l": 2
+    },
+    {
+     "q": "200 g suyun sıcaklığını 20 °C'den 70 °C'ye çıkarmak için kaç kkal ısı gerekir? (c(su) = 1 cal/g·°C)",
+     "o": [
+      "1",
+      "4",
+      "10",
+      "14",
+      "20"
+     ],
+     "a": 2,
+     "e": "Q = m · c · ΔT = 200 · 1 · 50 = 10 000 cal = 10 kkal.",
+     "l": 2
+    },
+    {
+     "q": "Kırağılaşma aşağıdakilerden hangisidir?",
+     "o": [
+      "Gaz hâlindeki maddenin doğrudan katı hâle geçmesi",
+      "Katının doğrudan gaz hâline geçmesi",
+      "Sıvının katı hâle geçmesi",
+      "Gazın sıvı hâle geçmesi",
+      "Sıvının yüzeyden gaz hâline geçmesi"
+     ],
+     "a": 0,
+     "e": "Kırağılaşma, süblimleşmenin tersidir: su buharının soğuk yüzeylerde doğrudan buz kristali oluşturması gibi.",
+     "l": 2
+    },
+    {
+     "q": "27 °C'de 4,1 L'lik bir kapta 3 atm basınç yapan He gazı kaç gramdır? (He: 4, R = 0,082 L·atm/(mol·K))",
+     "o": [
+      "0,5",
+      "1",
+      "2",
+      "4",
+      "8"
+     ],
+     "a": 2,
+     "e": "n = PV / RT = 3 · 4,1 / (0,082 · 300) = 12,3 / 24,6 = 0,5 mol; kütle 0,5 · 4 = 2 g.",
+     "l": 3
+    },
+    {
+     "q": "Aynı sıcaklıkta aşağıdaki sıvılardan hangisinin buhar basıncı en yüksektir?",
+     "o": [
+      "Su",
+      "Dietil eter",
+      "Gliserin",
+      "Etilen glikol",
+      "Etil alkol"
+     ],
+     "a": 1,
+     "e": "Dietil eter molekülleri arasında hidrojen bağı yoktur, etkileşimleri zayıftır; en uçucu sıvıdır ve buhar basıncı en yüksektir.",
+     "l": 2
+    },
+    {
+     "q": "Sabit sıcaklıkta belirli miktar gazın hacmi yarıya indirilirse basıncı nasıl değişir?",
+     "o": [
+      "Yarıya iner",
+      "Değişmez",
+      "Dört katına çıkar",
+      "İki katına çıkar",
+      "Dörtte birine iner"
+     ],
+     "a": 3,
+     "e": "Boyle yasasına göre P·V sabittir; hacim yarıya inince basınç iki katına çıkar.",
+     "l": 1
+    },
+    {
+     "q": "Aynı sıcaklıkta aşağıdaki gazlardan hangisi en hızlı yayılır? (H: 1, He: 4, C: 12, N: 14, O: 16, Ne: 20)",
+     "o": [
+      "He",
+      "Ne",
+      "CH₄",
+      "N₂",
+      "CO₂"
+     ],
+     "a": 0,
+     "e": "Graham yasasına göre yayılma hızı mol kütlesinin kareköküyle ters orantılıdır; seçeneklerdeki en hafif gaz He'dir (4 g/mol).",
+     "l": 1
+    },
+    {
+     "q": "Sabit hacimli bir kapta 0 °C'de 2 atm basınç yapan gaz 273 °C'ye ısıtılırsa basıncı kaç atm olur?",
+     "o": [
+      "1",
+      "2,5",
+      "3",
+      "4",
+      "8"
+     ],
+     "a": 3,
+     "e": "Gay-Lussac yasası Kelvin ile uygulanır: sıcaklık 273 K'den 546 K'ye iki katına çıkar, basınç da iki katına çıkarak 4 atm olur.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "kim_karisimlar",
+   "title": "Karışımlar ve Çözeltiler",
+   "minutes": 8,
+   "summary": [
+    [
+     "Saf madde ve karışım",
+     "Element ve bileşikler saf maddedir; belirli erime-kaynama noktaları ve sabit bileşimleri vardır. Karışımlar, birden fazla maddenin kimyasal özelliklerini kaybetmeden ve belirli bir oranı olmadan bir araya gelmesiyle oluşur. Her yerinde aynı özelliği gösteren karışımlar homojen (çözelti), göstermeyenler heterojendir."
+    ],
+    [
+     "Heterojen karışım türleri",
+     "Süspansiyon: sıvıda çözünmeyen katı (çamurlu su, ayran). Emülsiyon: birbiri içinde çözünmeyen iki sıvı (zeytinyağı-su, süt). Aerosol: gazda dağılmış katı ya da sıvı (sis, duman, deodorant). Koloitler, tanecik boyutu çözelti ile süspansiyon arasında olan karışımlardır (jöle, mayonez, sis); ışığı saçarak yolunu görünür kılar (Tyndall etkisi)."
+    ],
+    [
+     "Çözünme ve çözünürlük",
+     "Çözünürlük, belirli sıcaklık ve basınçta 100 g çözücüde çözünebilen en fazla madde miktarıdır. Katıların çoğunun sudaki çözünürlüğü sıcaklıkla artar, gazların çözünürlüğü sıcaklık artınca azalır, basınç artınca artar (gazoz kapağı açılınca gaz çıkması). Çözebileceği kadar madde çözmüş çözelti doymuş, daha az çözmüş olan doymamış çözeltidir."
+    ],
+    [
+     "Derişim birimleri",
+     "Kütlece yüzde = (çözünen kütlesi / çözelti kütlesi) × 100. Hacimce yüzde sıvı-sıvı karışımlarda kullanılır. ppm, çok seyreltik çözeltilerde milyonda bir kısımdır (1 ppm ≈ 1 mg/kg). Molarite M = n (mol) / V (L); molalite m = n (mol) / çözücü kütlesi (kg); mol kesri X = n_i / n_toplam."
+    ],
+    [
+     "Seyreltme ve karıştırma",
+     "Çözeltiye su eklenince çözünen mol sayısı değişmez: M₁·V₁ = M₂·V₂. Aynı maddenin iki çözeltisi karıştırılınca son derişim M_son = (M₁V₁ + M₂V₂) / (V₁ + V₂). Kütlece yüzdede de çözünen kütleleri toplanıp toplam çözelti kütlesine bölünür. Çözücü buharlaştırılırsa derişim artar."
+    ],
+    [
+     "Koligatif özellikler",
+     "Çözünen taneciklerin türüne değil sayısına bağlı özelliklerdir: buhar basıncı düşmesi, kaynama noktası yükselmesi (ΔT_k = K_k·m·i), donma noktası alçalması (ΔT_d = K_d·m·i) ve ozmotik basınç. i, bir formül biriminden oluşan tanecik sayısıdır: şeker 1, NaCl 2, CaCl₂ 3. Su için K_d = 1,86 °C/m, K_k = 0,52 °C/m. Kışın yollara tuz serpilmesi ve antifriz kullanımı bu özelliğe dayanır."
+    ],
+    [
+     "Tanecik boyutu ve yoğunluk ile ayırma",
+     "Eleme ve süzme tanecik boyutu farkına dayanır; diyalizde yarı geçirgen zardan küçük tanecikler geçer (böbrek diyalizi). Ayırma hunisi birbirine karışmayan sıvıları, yüzdürme ve santrifüj yoğunluk farkını kullanır. Sudaki kumu süzerek, zeytinyağı-su karışımını ayırma hunisiyle ayırırız."
+    ],
+    [
+     "Erime-kaynama noktası ve çözünürlük ile ayırma",
+     "Basit damıtmada uçucu bileşen buharlaştırılıp yoğunlaştırılır (tuzlu sudan saf su). Ayrımsal damıtma kaynama noktaları yakın sıvıları ayırır; ham petrolün rafinasyonu ve sıvı havadan N₂ ile O₂ eldesi örnektir. Kristallendirme, çözünürlüğün sıcaklıkla değişmesinden yararlanır. Özütleme (ekstraksiyon) bir bileşeni uygun bir çözücüyle karışımdan çekip almaktır (çay demleme). Mıknatıs demir tozunu kükürtten ayırır."
+    ]
+   ],
+   "mustKnow": [
+    "Çözelti = homojen karışım; süspansiyon katı-sıvı, emülsiyon sıvı-sıvı heterojen karışımdır.",
+    "Gazların çözünürlüğü sıcaklık artınca azalır, basınç artınca artar.",
+    "Kütlece % = m_çözünen / m_çözelti × 100 (çözelti = çözünen + çözücü).",
+    "M = n / V(L); seyreltmede M₁V₁ = M₂V₂.",
+    "Koligatif özellikler tanecik sayısına bağlıdır; i: NaCl 2, CaCl₂ 3, glikoz 1.",
+    "Tuzlu sudan saf su: basit damıtma; ham petrol: ayrımsal damıtma.",
+    "Karışmayan iki sıvı: ayırma hunisi; demir-kükürt: mıknatıs.",
+    "Tyndall etkisi koloitlerde görülür, gerçek çözeltilerde görülmez."
+   ],
+   "haps": [
+    {
+     "f": "Gazların sudaki çözünürlüğü sıcaklıkla nasıl değişir?",
+     "b": "Sıcaklık arttıkça azalır (sıcak gazoz çabuk gazını kaybeder).",
+     "hot": true
+    },
+    {
+     "f": "Molarite nasıl hesaplanır?",
+     "b": "M = çözünen mol sayısı / çözelti hacmi (L).",
+     "hot": true
+    },
+    {
+     "f": "Seyreltmede hangi nicelik değişmez?",
+     "b": "Çözünenin mol sayısı: M₁V₁ = M₂V₂."
+    },
+    {
+     "f": "1 mol CaCl₂ suda kaç mol iyon oluşturur?",
+     "b": "3 mol (1 Ca²⁺ + 2 Cl⁻).",
+     "hot": true
+    },
+    {
+     "f": "Ham petrol bileşenlerine hangi yöntemle ayrılır?",
+     "b": "Ayrımsal (fraksiyonlu) damıtma.",
+     "hot": true
+    },
+    {
+     "f": "Tyndall etkisi nedir?",
+     "b": "Koloit taneciklerinin ışığı saçarak ışık yolunu görünür kılması."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdakilerden hangisi homojen bir karışımdır?",
+     "o": [
+      "Tuzlu su",
+      "Çamurlu su",
+      "Zeytinyağı-su karışımı",
+      "Ayran",
+      "Sis"
+     ],
+     "a": 0,
+     "e": "Tuz suda iyonlarına ayrışarak her yere eşit dağılır; tuzlu su bir çözeltidir, yani homojen karışımdır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi emülsiyona örnektir?",
+     "o": [
+      "Tebeşir tozu ile suyun karışımı",
+      "Şekerli su",
+      "Hava",
+      "Duman",
+      "Zeytinyağı ile suyun çalkalanmış karışımı"
+     ],
+     "a": 4,
+     "e": "Emülsiyon, birbiri içinde çözünmeyen iki sıvının oluşturduğu heterojen karışımdır; zeytinyağı ve su buna örnektir.",
+     "l": 1
+    },
+    {
+     "q": "Bir gazın sudaki çözünürlüğünü artırmak için aşağıdakilerden hangisi uygulanmalıdır?",
+     "o": [
+      "Sıcaklığı artırıp basıncı düşürmek",
+      "Sıcaklığı düşürüp basıncı artırmak",
+      "Sıcaklığı ve basıncı artırmak",
+      "Sıcaklığı ve basıncı düşürmek",
+      "Yalnız çözücü miktarını azaltmak"
+     ],
+     "a": 1,
+     "e": "Gazların çözünürlüğü sıcaklık düştükçe ve gazın basıncı arttıkça artar; gazlı içecekler bu yüzden basınç altında ve soğuk saklanır.",
+     "l": 2
+    },
+    {
+     "q": "30 g tuzun 120 g suda çözünmesiyle hazırlanan çözelti kütlece yüzde kaçlıktır?",
+     "o": [
+      "15",
+      "20",
+      "25",
+      "30",
+      "33"
+     ],
+     "a": 1,
+     "e": "Çözelti kütlesi 30 + 120 = 150 g; kütlece yüzde = 30 / 150 · 100 = %20.",
+     "l": 2
+    },
+    {
+     "q": "8 g NaOH suda çözülerek 500 mL çözelti hazırlanıyor. Çözeltinin molar derişimi kaçtır? (Na: 23, O: 16, H: 1)",
+     "o": [
+      "0,1",
+      "0,2",
+      "0,4",
+      "0,8",
+      "1,6"
+     ],
+     "a": 2,
+     "e": "NaOH'ın mol kütlesi 40 g/mol; n = 8 / 40 = 0,2 mol. M = 0,2 / 0,5 L = 0,4 M.",
+     "l": 2
+    },
+    {
+     "q": "0,6 M 200 mL HCl çözeltisine su eklenerek hacmi 600 mL'ye tamamlanıyor. Son çözeltinin derişimi kaç M olur?",
+     "o": [
+      "0,1",
+      "0,2",
+      "0,3",
+      "0,4",
+      "1,8"
+     ],
+     "a": 1,
+     "e": "Seyreltmede mol sayısı değişmez: M₁V₁ = M₂V₂ → 0,6 · 200 = M₂ · 600, M₂ = 0,2 M.",
+     "l": 3
+    },
+    {
+     "q": "0,2 M 100 mL NaCl çözeltisi ile 0,6 M 300 mL NaCl çözeltisi karıştırılıyor. Karışımdaki NaCl derişimi kaç M olur?",
+     "o": [
+      "0,2",
+      "0,4",
+      "0,5",
+      "0,6",
+      "0,8"
+     ],
+     "a": 2,
+     "e": "Toplam NaCl = 0,02 + 0,18 = 0,20 mol; toplam hacim 0,4 L; M = 0,20 / 0,4 = 0,5 M.",
+     "l": 3
+    },
+    {
+     "q": "Aynı molal derişimdeki aşağıdaki sulu çözeltilerden hangisinin donmaya başlama sıcaklığı en düşüktür?",
+     "o": [
+      "NaCl",
+      "CaCl₂",
+      "KNO₃",
+      "C₆H₁₂O₆ (glikoz)",
+      "CO(NH₂)₂ (üre)"
+     ],
+     "a": 1,
+     "e": "Donma noktası alçalması çözünen tanecik sayısıyla orantılıdır. CaCl₂ 3 iyon, NaCl ve KNO₃ 2 iyon verir; glikoz ve üre iyonlaşmaz. En çok taneciği CaCl₂ oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "1 kg suda 0,5 mol NaCl çözülerek hazırlanan çözeltinin donmaya başlama sıcaklığı kaç °C'dir? (Su için K_d = 1,86 °C/m)",
+     "o": [
+      "-0,52",
+      "-0,93",
+      "-1,86",
+      "-2,79",
+      "-3,72"
+     ],
+     "a": 2,
+     "e": "NaCl 2 iyon verir (i = 2); ΔT = 1,86 · 0,5 · 2 = 1,86 °C. Saf su 0 °C'de donduğundan çözelti −1,86 °C'de donmaya başlar.",
+     "l": 3
+    },
+    {
+     "q": "Tuzlu sudan saf su elde etmek için kullanılan yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Süzme",
+      "Ayırma hunisi",
+      "Mıknatısla ayırma",
+      "Basit damıtma",
+      "Eleme"
+     ],
+     "a": 3,
+     "e": "Basit damıtmada su buharlaştırılıp yoğunlaştırılarak toplanır, tuz kapta kalır.",
+     "l": 1
+    },
+    {
+     "q": "Ham petrolün benzin, mazot, gaz yağı gibi bileşenlerine ayrılmasında kullanılan yöntem hangisidir?",
+     "o": [
+      "Süzme",
+      "Ayrımsal damıtma",
+      "Kristallendirme",
+      "Diyaliz",
+      "Santrifüj"
+     ],
+     "a": 1,
+     "e": "Ham petrol bileşenleri farklı kaynama noktalarına sahiptir; damıtma kulelerinde ayrımsal (fraksiyonlu) damıtmayla ayrılır.",
+     "l": 1
+    },
+    {
+     "q": "Demir tozu ile kükürt tozu karışımını ayırmak için en uygun yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Basit damıtma",
+      "Ayırma hunisi",
+      "Diyaliz",
+      "Ayrımsal damıtma",
+      "Mıknatısla ayırma"
+     ],
+     "a": 4,
+     "e": "Demir mıknatıs tarafından çekilir, kükürt çekilmez; manyetik özellik farkıyla kolayca ayrılır.",
+     "l": 2
+    },
+    {
+     "q": "Kum ve tuz karışımından tuzu ayırmak için uygulanacak işlemlerin doğru sırası aşağıdakilerden hangisidir?",
+     "o": [
+      "Suda çözme – süzme – buharlaştırma",
+      "Süzme – suda çözme – buharlaştırma",
+      "Buharlaştırma – suda çözme – süzme",
+      "Mıknatısla ayırma – süzme",
+      "Suda çözme – buharlaştırma – süzme"
+     ],
+     "a": 0,
+     "e": "Tuz suda çözünür, kum çözünmez. Önce suda çözülür, süzülerek kum ayrılır, süzüntüdeki su buharlaştırılarak tuz elde edilir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki karışımlardan hangisi ayırma hunisi ile bileşenlerine ayrılır?",
+     "o": [
+      "Su ve etil alkol",
+      "Tuz ve su",
+      "Demir ve kükürt",
+      "Şeker ve su",
+      "Su ve zeytinyağı"
+     ],
+     "a": 4,
+     "e": "Ayırma hunisi, birbiri içinde çözünmeyen ve yoğunlukları farklı sıvıları ayırır; su ile zeytinyağı iki ayrı faz oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Böbrek yetmezliğinde kanın temizlenmesi için kullanılan diyaliz yöntemi hangi özellik farkına dayanır?",
+     "o": [
+      "Kaynama noktası",
+      "Yoğunluk",
+      "Manyetik özellik",
+      "Tanecik boyutu",
+      "Erime noktası"
+     ],
+     "a": 3,
+     "e": "Diyalizde yarı geçirgen zardan küçük tanecikler (üre, tuzlar) geçer, büyük tanecikler (proteinler, kan hücreleri) geçemez.",
+     "l": 2
+    },
+    {
+     "q": "Bir ışık demeti gönderildiğinde ışığın yolunun görünür hâle geldiği (Tyndall etkisi) karışım aşağıdakilerden hangisidir?",
+     "o": [
+      "Tuzlu su",
+      "Şekerli su",
+      "Kolonya",
+      "Sirke",
+      "Sis"
+     ],
+     "a": 4,
+     "e": "Sis koloit bir karışımdır; damlacıklar ışığı saçarak ışık yolunu görünür kılar. Gerçek çözeltilerde tanecikler çok küçük olduğundan bu görülmez.",
+     "l": 1
+    },
+    {
+     "q": "Doymuş bir şeker çözeltisine aynı sıcaklıkta bir miktar daha şeker eklenip karıştırılırsa ne gözlenir?",
+     "o": [
+      "Eklenen şeker çözünmeden dibe çöker.",
+      "Eklenen şekerin tamamı çözünür.",
+      "Çözeltinin derişimi artar.",
+      "Çözelti doymamış hâle geçer.",
+      "Çözeltinin donma noktası düşer."
+     ],
+     "a": 0,
+     "e": "Doymuş çözelti o sıcaklıkta çözebileceği en fazla maddeyi çözmüştür; eklenen şeker çözünmez, derişim değişmez.",
+     "l": 2
+    },
+    {
+     "q": "X tuzunun 20 °C'deki çözünürlüğü 40 g X / 100 g sudur. 20 °C'de 280 g doymuş X çözeltisinde kaç gram X çözünmüştür?",
+     "o": [
+      "40",
+      "70",
+      "80",
+      "112",
+      "120"
+     ],
+     "a": 2,
+     "e": "Doymuş çözeltinin 140 gramında 40 g X bulunur. 280 g çözeltide 280 · 40 / 140 = 80 g X vardır.",
+     "l": 3
+    },
+    {
+     "q": "2 kg suda 0,01 g kurşun iyonu bulunmaktadır. Kurşun iyonu derişimi kaç ppm'dir?",
+     "o": [
+      "0,5",
+      "2",
+      "5",
+      "10",
+      "20"
+     ],
+     "a": 2,
+     "e": "0,01 g = 10 mg; ppm = mg çözünen / kg çözelti = 10 / 2 = 5 ppm (seyreltik çözeltide çözelti kütlesi yaklaşık su kütlesidir).",
+     "l": 3
+    },
+    {
+     "q": "9 g glikoz (C₆H₁₂O₆) 500 g suda çözülüyor. Çözeltinin molal derişimi kaçtır? (C: 12, H: 1, O: 16)",
+     "o": [
+      "0,01",
+      "0,05",
+      "0,1",
+      "0,18",
+      "0,5"
+     ],
+     "a": 2,
+     "e": "Glikozun mol kütlesi 180 g/mol; n = 9 / 180 = 0,05 mol. Molalite = 0,05 / 0,5 kg = 0,1 m.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangileri koligatif özelliktir?\nI. Buhar basıncı düşmesi\nII. Kaynama noktası yükselmesi\nIII. Çözeltinin renginin değişmesi",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Koligatif özellikler çözünen tanecik sayısına bağlıdır: buhar basıncı düşmesi, kaynama noktası yükselmesi, donma noktası alçalması ve ozmotik basınç. Renk, çözünenin türüne bağlıdır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Kışın buzlanmaya karşı yollara tuz serpilmesinin amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Suyun donma noktasını düşürmek",
+      "Suyun kaynama noktasını düşürmek",
+      "Buzun yoğunluğunu artırmak",
+      "Suyun buhar basıncını artırmak",
+      "Havanın sıcaklığını artırmak"
+     ],
+     "a": 0,
+     "e": "Tuz suda iyonlarına ayrışır; çözünen tanecikler suyun donma noktasını düşürür, böylece su 0 °C'nin altında da sıvı kalabilir.",
+     "l": 2
+    },
+    {
+     "q": "Kütlece %10'luk 200 g şeker çözeltisi ile kütlece %30'luk 300 g şeker çözeltisi karıştırılıyor. Son çözelti kütlece yüzde kaçlıktır?",
+     "o": [
+      "15",
+      "20",
+      "22",
+      "25",
+      "40"
+     ],
+     "a": 2,
+     "e": "Şeker kütleleri 20 g ve 90 g, toplam 110 g; çözelti 500 g. Kütlece yüzde = 110 / 500 · 100 = %22.",
+     "l": 3
+    },
+    {
+     "q": "KNO₃ ve NaCl karışımının ayrımsal kristallendirmeyle ayrılması hangi özellik farkına dayanır?",
+     "o": [
+      "Yoğunluklarının farklı olması",
+      "Çözünürlüklerinin sıcaklıkla farklı değişmesi",
+      "Manyetik özelliklerinin farklı olması",
+      "Tanecik boyutlarının farklı olması",
+      "Elektrik iletkenliklerinin farklı olması"
+     ],
+     "a": 1,
+     "e": "KNO₃'ün çözünürlüğü sıcaklıkla çok artarken NaCl'ninki az değişir; sıcak çözelti soğutulunca KNO₃ kristallenip ayrılır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi süspansiyondur?",
+     "o": [
+      "Kolonya",
+      "Sirke",
+      "Süt",
+      "Çamurlu su",
+      "Sis"
+     ],
+     "a": 3,
+     "e": "Süspansiyon, sıvı içinde çözünmeden dağılmış katı taneciklerden oluşur; çamurlu suda toprak tanecikleri zamanla dibe çöker.",
+     "l": 1
+    },
+    {
+     "q": "Çay demlenirken çayın renk ve tat veren maddelerinin sıcak suya geçmesi hangi ayırma yöntemine örnektir?",
+     "o": [
+      "Özütleme (ekstraksiyon)",
+      "Süzme",
+      "Damıtma",
+      "Santrifüj",
+      "Diyaliz"
+     ],
+     "a": 0,
+     "e": "Özütlemede bir karışımdaki bileşen, onu iyi çözen bir çözücü yardımıyla karışımdan çekilip alınır.",
+     "l": 2
+    },
+    {
+     "q": "0,2 M 500 mL Al₂(SO₄)₃ çözeltisinde toplam kaç mol iyon bulunur?",
+     "o": [
+      "0,1",
+      "0,2",
+      "0,3",
+      "0,5",
+      "1"
+     ],
+     "a": 3,
+     "e": "n = 0,2 · 0,5 = 0,1 mol Al₂(SO₄)₃; her formül birimi 2 Al³⁺ + 3 SO₄²⁻ = 5 iyon verir: 0,1 · 5 = 0,5 mol iyon.",
+     "l": 2
+    },
+    {
+     "q": "Katısının çözünürlüğü sıcaklıkla artan bir maddenin doymamış sulu çözeltisini doymuş hâle getirmek için aşağıdakilerden hangisi yapılabilir?",
+     "o": [
+      "Çözeltiye su eklemek",
+      "Çözeltiyi ısıtmak",
+      "Çözeltiyi karıştırmak",
+      "Çözeltiyi daha büyük bir kaba aktarmak",
+      "Aynı sıcaklıkta çözünen madde eklemek"
+     ],
+     "a": 4,
+     "e": "Çözünen eklemek çözeltiyi doygunluğa yaklaştırır. Su eklemek ve ısıtmak (çözünürlük arttığı için) çözeltiyi daha da doymamış yapar; karıştırmak ve kap değiştirmek bir şey değiştirmez.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi saf maddedir?",
+     "o": [
+      "Hava",
+      "Tuzlu su",
+      "Bronz",
+      "Damıtık su",
+      "Ham petrol"
+     ],
+     "a": 3,
+     "e": "Damıtık su yalnız H₂O moleküllerinden oluşan bir bileşiktir. Hava, tuzlu su, bronz (alaşım) ve petrol karışımdır.",
+     "l": 1
+    },
+    {
+     "q": "0,5 M 100 mL KOH çözeltisinin derişimini 0,1 M'ye düşürmek için çözeltiye kaç mL su eklenmelidir?",
+     "o": [
+      "100",
+      "200",
+      "400",
+      "500",
+      "600"
+     ],
+     "a": 2,
+     "e": "M₁V₁ = M₂V₂: 0,5 · 100 = 0,1 · V₂, V₂ = 500 mL. Eklenecek su 500 − 100 = 400 mL'dir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "kim_tepkimeler_mol",
+   "title": "Mol Kavramı ve Kimyasal Tepkimeler",
+   "minutes": 8,
+   "summary": [
+    [
+     "Mol ve Avogadro sayısı",
+     "1 mol, 6,02·10²³ tane tanecik içerir (Avogadro sayısı, N_A). Bir maddenin 1 molünün gram cinsinden kütlesine mol kütlesi denir (g/mol). Atomik kütle birimi (akb), ¹²C atomu kütlesinin 1/12'sidir; 1 akb = 1/N_A g ≈ 1,66·10⁻²⁴ g. Bir molekülün mol kütlesi, içindeki atomların atom kütleleri toplamıdır: H₂O = 2·1 + 16 = 18 g/mol."
+    ],
+    [
+     "Mol hesaplamaları",
+     "n = m / M_A (kütleden), n = N / N_A (tanecik sayısından), n = V / 22,4 (normal koşullarda gaz hacminden). Bir moleküldeki atom mol sayısı, molekül mol sayısı ile formüldeki atom sayısının çarpımıdır: 1 mol CH₄'te 4 mol H atomu vardır. Kullanılan yaklaşık atom kütleleri: H 1, C 12, N 14, O 16, Na 23, Mg 24, Al 27, S 32, Cl 35,5, K 39, Ca 40, Fe 56, Cu 64."
+    ],
+    [
+     "Kimyanın temel kanunları",
+     "Kütlenin korunumu (Lavoisier): tepkimeye girenlerin toplam kütlesi ürünlerinkine eşittir. Sabit oranlar (Proust): bir bileşikteki elementlerin kütlece oranı sabittir; suda m_H/m_O = 1/8. Katlı oranlar (Dalton): iki element birden çok bileşik oluşturuyorsa, birinin sabit miktarıyla birleşen diğerinin kütleleri arasında basit tam sayılı oran vardır (CO ve CO₂'de O oranı 1/2). Birleşen hacim oranları (Gay-Lussac) aynı koşuldaki gazlar içindir."
+    ],
+    [
+     "Tepkime denklemleri ve denkleştirme",
+     "Kimyasal tepkimede atom türü ve sayısı, toplam kütle ve toplam yük korunur; molekül sayısı ve mol sayısı korunmayabilir. Denkleştirme en küçük tam sayılı katsayılarla yapılır: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. Fiziksel hâller (k), (s), (g), (suda) ile gösterilir."
+    ],
+    [
+     "Tepkime türleri",
+     "Yanma tepkimeleri O₂ ile gerçekleşir; C, H ve O içeren organik bileşikler tam yanınca CO₂ ve H₂O oluşur. Sentez (oluşum): A + B → AB; analiz (ayrışma): AB → A + B (CaCO₃ → CaO + CO₂). Çözünme-çökelme tepkimesinde suda az çözünen bir katı (çökelek) oluşur: Ag⁺ + Cl⁻ → AgCl(k). Asit-baz tepkimelerinde tuz ve su oluşur. Elektron alışverişi olanlar redoks tepkimeleridir."
+    ],
+    [
+     "Redoks temel kavramlar",
+     "Elektron veren tür yükseltgenir, yükseltgenme basamağı artar; elektron alan tür indirgenir, yükseltgenme basamağı azalır. Yükseltgenen tür indirgendir, indirgenen tür yükseltgendir. Elementlerin yükseltgenme basamağı 0'dır; bileşiklerde O genellikle −2, H genellikle +1'dir; bir bileşikte basamakların toplamı 0'dır."
+    ],
+    [
+     "Tepkimelerde miktar hesapları",
+     "Denkleştirilmiş denklemdeki katsayılar mol oranını verir. Önce verilen miktar mole çevrilir, katsayı oranıyla istenen maddenin molü bulunur, sonra kütleye, tanecik sayısına ya da hacme çevrilir. Örnek: 2H₂ + O₂ → 2H₂O tepkimesinde 4 g H₂ (2 mol) tamamen tepkimeye girerse 36 g su oluşur."
+    ],
+    [
+     "Sınırlayıcı bileşen ve verim",
+     "Tepkimede tamamen tükenen ve ürün miktarını belirleyen madde sınırlayıcı bileşendir; diğeri artar. Her girenin mol sayısı katsayısına bölünür, en küçük oranı veren sınırlayıcıdır. Yüzde verim = (gerçek ürün / teorik ürün) × 100."
+    ],
+    [
+     "Formül bulma",
+     "Basit (kaba) formül, bileşikteki atomların en küçük tam sayılı oranıdır; molekül formülü bunun tam katıdır. Kütlece yüzdelerden her element atom kütlesine bölünür, en küçük değere oranlanır. Örneğin C₆H₁₂O₆'nın basit formülü CH₂O'dur; C₂H₂ ve C₆H₆'nın basit formülleri aynıdır (CH)."
+    ]
+   ],
+   "mustKnow": [
+    "N_A = 6,02·10²³; NK'de 1 mol gaz 22,4 L.",
+    "n = m/M = N/N_A = V/22,4.",
+    "Tepkimede atom sayısı, kütle ve yük korunur; molekül sayısı korunmayabilir.",
+    "Proust: sabit oranlar (suda H:O = 1:8 kütlece); Dalton: katlı oranlar.",
+    "Organik maddenin tam yanması: CO₂ + H₂O.",
+    "Yükseltgenen = elektron veren = indirgen; indirgenen = elektron alan = yükseltgen.",
+    "Sınırlayıcı bileşen: mol/katsayı oranı en küçük olan.",
+    "% verim = gerçek / teorik × 100."
+   ],
+   "haps": [
+    {
+     "f": "Avogadro sayısı kaçtır?",
+     "b": "6,02·10²³ (1 mol tanecik sayısı).",
+     "hot": true
+    },
+    {
+     "f": "Kimyasal tepkimede hangi nicelikler daima korunur?",
+     "b": "Atom türü ve sayısı, toplam kütle, toplam yük.",
+     "hot": true
+    },
+    {
+     "f": "Suyun kütlece birleşme oranı (H:O) nedir?",
+     "b": "1:8 (Proust, sabit oranlar kanunu)."
+    },
+    {
+     "f": "Yükseltgenen tür ne yapar?",
+     "b": "Elektron verir, yükseltgenme basamağı artar; indirgen olarak davranır.",
+     "hot": true
+    },
+    {
+     "f": "Sınırlayıcı bileşen nasıl bulunur?",
+     "b": "Her girenin mol sayısı katsayısına bölünür; en küçük olan sınırlayıcıdır.",
+     "hot": true
+    },
+    {
+     "f": "Glikozun (C₆H₁₂O₆) basit formülü nedir?",
+     "b": "CH₂O."
+    }
+   ],
+   "questions": [
+    {
+     "q": "1 mol maddedeki tanecik sayısı (Avogadro sayısı) aşağıdakilerden hangisidir?",
+     "o": [
+      "6,02·10²³",
+      "3,01·10²³",
+      "6,02·10²²",
+      "1,66·10⁻²⁴",
+      "22,4"
+     ],
+     "a": 0,
+     "e": "1 mol, 6,02·10²³ tane tanecik (atom, molekül ya da iyon) içerir; bu sayıya Avogadro sayısı denir.",
+     "l": 1
+    },
+    {
+     "q": "H₂SO₄'ün mol kütlesi kaç g/mol'dür? (H: 1, O: 16, S: 32)",
+     "o": [
+      "49",
+      "96",
+      "98",
+      "100",
+      "194"
+     ],
+     "a": 2,
+     "e": "Mol kütlesi = 2·1 + 32 + 4·16 = 98 g/mol.",
+     "l": 1
+    },
+    {
+     "q": "88 g CO₂ kaç moldür? (C: 12, O: 16)",
+     "o": [
+      "0,5",
+      "1",
+      "2",
+      "4",
+      "44"
+     ],
+     "a": 2,
+     "e": "CO₂'nin mol kütlesi 12 + 32 = 44 g/mol; n = 88 / 44 = 2 mol.",
+     "l": 1
+    },
+    {
+     "q": "0,5 mol NH₃ molekülü toplam kaç mol atom içerir?",
+     "o": [
+      "0,5",
+      "1,5",
+      "2",
+      "4",
+      "8"
+     ],
+     "a": 2,
+     "e": "Her NH₃ molekülünde 1 N + 3 H = 4 atom vardır; 0,5 · 4 = 2 mol atom.",
+     "l": 2
+    },
+    {
+     "q": "Normal koşullarda 4,48 L hacim kaplayan O₂ gazı kaç gramdır? (O: 16)",
+     "o": [
+      "3,2",
+      "6,4",
+      "9,6",
+      "12,8",
+      "32"
+     ],
+     "a": 1,
+     "e": "n = 4,48 / 22,4 = 0,2 mol; O₂'nin mol kütlesi 32 g/mol; kütle 0,2 · 32 = 6,4 g.",
+     "l": 2
+    },
+    {
+     "q": "3,01·10²³ tane SO₂ molekülü kaç gramdır? (O: 16, S: 32; Avogadro sayısı: 6,02·10²³)",
+     "o": [
+      "16",
+      "32",
+      "48",
+      "64",
+      "128"
+     ],
+     "a": 1,
+     "e": "3,01·10²³ / 6,02·10²³ = 0,5 mol; SO₂'nin mol kütlesi 64 g/mol olduğundan kütle 0,5 · 64 = 32 g'dır.",
+     "l": 3
+    },
+    {
+     "q": "C₃H₈ + a O₂ → 3 CO₂ + 4 H₂O tepkimesi denkleştirildiğinde a kaç olur?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "7",
+      "10"
+     ],
+     "a": 2,
+     "e": "Ürünlerde 3·2 + 4·1 = 10 O atomu vardır; 10 / 2 = 5 O₂ gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Etanın (C₂H₆) tam yanma tepkimesi en küçük tam sayılarla denkleştirildiğinde katsayılar toplamı kaç olur?",
+     "o": [
+      "9",
+      "13",
+      "15",
+      "17",
+      "19"
+     ],
+     "a": 4,
+     "e": "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O; katsayılar toplamı 2 + 7 + 4 + 6 = 19.",
+     "l": 3
+    },
+    {
+     "q": "a Fe + b O₂ → c Fe₂O₃ tepkimesi en küçük tam sayılarla denkleştirildiğinde b kaç olur?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "a": 2,
+     "e": "Denkleştirilmiş tepkime 4Fe + 3O₂ → 2Fe₂O₃ şeklindedir; O₂'nin katsayısı b = 3 olur.",
+     "l": 2
+    },
+    {
+     "q": "Bir kimyasal tepkimede aşağıdakilerden hangisi korunmayabilir?",
+     "o": [
+      "Atom sayısı",
+      "Toplam kütle",
+      "Toplam yük",
+      "Atom türü",
+      "Molekül sayısı"
+     ],
+     "a": 4,
+     "e": "Tepkimede atomlar yeniden düzenlenir; atom sayısı, türü, kütle ve yük korunur ama molekül sayısı değişebilir (örneğin 2H₂ + O₂ → 2H₂O).",
+     "l": 1
+    },
+    {
+     "q": "Suda hidrojenin oksijene kütlece birleşme oranı 1/8'dir. 9 g su elde edildiğinde bu suda kaç gram oksijen bulunur?",
+     "o": [
+      "1",
+      "2",
+      "4,5",
+      "8",
+      "9"
+     ],
+     "a": 3,
+     "e": "Sabit oranlar kanununa göre 9 g suyun 1 gramı hidrojen, 8 gramı oksijendir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki bileşik çiftlerinden hangisi katlı oranlar kanununa örnek olarak gösterilebilir?",
+     "o": [
+      "H₂O ve H₂S",
+      "CO ve CO₂",
+      "NaCl ve KCl",
+      "O₂ ve O₃",
+      "CH₄ ve CCl₄"
+     ],
+     "a": 1,
+     "e": "Katlı oranlar için aynı iki elementten oluşan farklı bileşikler gerekir. CO ve CO₂'de sabit C ile birleşen O kütleleri 1:2 oranındadır.",
+     "l": 2
+    },
+    {
+     "q": "CaCO₃(k) → CaO(k) + CO₂(g) tepkimesi hangi tepkime türüne örnektir?",
+     "o": [
+      "Sentez (oluşum)",
+      "Analiz (ayrışma)",
+      "Yanma",
+      "Nötrleşme",
+      "Çözünme-çökelme"
+     ],
+     "a": 1,
+     "e": "Tek bir bileşik ısı etkisiyle daha basit iki maddeye ayrışmaktadır; bu bir analiz (ayrışma) tepkimesidir.",
+     "l": 1
+    },
+    {
+     "q": "AgNO₃ ve NaCl çözeltileri karıştırıldığında oluşan çökelek aşağıdakilerden hangisidir?",
+     "o": [
+      "NaNO₃",
+      "Na₂O",
+      "AgNO₂",
+      "AgCl",
+      "NaAg"
+     ],
+     "a": 3,
+     "e": "Ag⁺ ve Cl⁻ iyonları suda çok az çözünen beyaz AgCl katısını oluşturur; NaNO₃ çözeltide iyonlar hâlinde kalır.",
+     "l": 2
+    },
+    {
+     "q": "2H₂ + O₂ → 2H₂O tepkimesine göre 6 g H₂ ile 32 g O₂ tepkimeye sokuluyor. En fazla kaç gram su oluşur? (H: 1, O: 16)",
+     "o": [
+      "18",
+      "27",
+      "36",
+      "38",
+      "54"
+     ],
+     "a": 2,
+     "e": "6 g H₂ = 3 mol, 32 g O₂ = 1 mol. 1 mol O₂ 2 mol H₂ ile tepkimeye girer; O₂ sınırlayıcıdır ve 2 mol su oluşur: 2 · 18 = 36 g.",
+     "l": 3
+    },
+    {
+     "q": "N₂ + 3H₂ → 2NH₃ tepkimesine göre 2 mol N₂ ile 3 mol H₂ tam verimle tepkimeye giriyor. Hangi maddeden kaç gram artar? (H: 1, N: 14)",
+     "o": [
+      "14 g N₂",
+      "28 g N₂",
+      "2 g H₂",
+      "3 g H₂",
+      "Artan madde olmaz"
+     ],
+     "a": 1,
+     "e": "3 mol H₂ yalnız 1 mol N₂ ile tepkimeye girer; H₂ sınırlayıcıdır. 2 − 1 = 1 mol N₂ artar, bu da 28 g'dır.",
+     "l": 3
+    },
+    {
+     "q": "Bir tepkimede teorik olarak 40 g ürün oluşması gerekirken 30 g ürün elde ediliyor. Tepkimenin yüzde verimi kaçtır?",
+     "o": [
+      "25",
+      "30",
+      "70",
+      "75",
+      "80"
+     ],
+     "a": 3,
+     "e": "Yüzde verim = gerçek / teorik · 100 = 30 / 40 · 100 = %75.",
+     "l": 2
+    },
+    {
+     "q": "Kütlece %40 C, %6,7 H ve %53,3 O içeren bir bileşiğin basit formülü aşağıdakilerden hangisidir? (H: 1, C: 12, O: 16)",
+     "o": [
+      "CHO",
+      "CH₂O₂",
+      "C₂H₄O",
+      "CH₃O",
+      "CH₂O"
+     ],
+     "a": 4,
+     "e": "100 g'da C: 40/12 ≈ 3,33 mol, H: 6,7/1 = 6,7 mol, O: 53,3/16 ≈ 3,33 mol. En küçüğe bölünce oran 1 : 2 : 1 olur; basit formül CH₂O'dur.",
+     "l": 3
+    },
+    {
+     "q": "Basit formülü CH olan bir hidrokarbonun mol kütlesi 78 g/mol'dür. Molekül formülü aşağıdakilerden hangisidir? (H: 1, C: 12)",
+     "o": [
+      "C₆H₆",
+      "C₂H₂",
+      "C₄H₄",
+      "C₈H₈",
+      "C₆H₁₂"
+     ],
+     "a": 0,
+     "e": "CH biriminin kütlesi 13 g/mol; 78 / 13 = 6 olduğundan molekül formülü (CH)₆ = C₆H₆'dır.",
+     "l": 2
+    },
+    {
+     "q": "H₂SO₄ bileşiğinde kükürdün (S) yükseltgenme basamağı kaçtır?",
+     "o": [
+      "+2",
+      "+4",
+      "−2",
+      "0",
+      "+6"
+     ],
+     "a": 4,
+     "e": "H +1, O −2 alınır: 2(+1) + x + 4(−2) = 0 → x = +6.",
+     "l": 2
+    },
+    {
+     "q": "KMnO₄ bileşiğinde manganın (Mn) yükseltgenme basamağı kaçtır?",
+     "o": [
+      "+2",
+      "+4",
+      "+5",
+      "+7",
+      "+6"
+     ],
+     "a": 3,
+     "e": "K +1, O −2'dir: +1 + x + 4(−2) = 0 → x = +7.",
+     "l": 2
+    },
+    {
+     "q": "Zn(k) + Cu²⁺(suda) → Zn²⁺(suda) + Cu(k) tepkimesi için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Cu²⁺ indirgen olarak davranmıştır.",
+      "Zn'nin yükseltgenme basamağı azalmıştır.",
+      "Cu²⁺ iyonu elektron vermiştir.",
+      "Tepkimede elektron alışverişi olmamıştır.",
+      "Zn elektron vererek yükseltgenmiştir."
+     ],
+     "a": 4,
+     "e": "Zn'nin basamağı 0'dan +2'ye çıkar, yani elektron verip yükseltgenir (indirgendir). Cu²⁺ elektron alıp indirgenir, yükseltgen olarak davranır.",
+     "l": 2
+    },
+    {
+     "q": "Metanın (CH₄) tam yanması sonucunda oluşan ürünler aşağıdakilerden hangisidir?",
+     "o": [
+      "CO₂ ve H₂O",
+      "CO ve H₂",
+      "C ve H₂O",
+      "CO₂ ve H₂",
+      "CH₃OH"
+     ],
+     "a": 0,
+     "e": "C ve H içeren organik maddeler yeterli O₂ ile tam yanınca CO₂ ve H₂O oluşur: CH₄ + 2O₂ → CO₂ + 2H₂O.",
+     "l": 1
+    },
+    {
+     "q": "Kütlenin korunumu kanununu ortaya koyan bilim insanı aşağıdakilerden hangisidir?",
+     "o": [
+      "Joseph Proust",
+      "John Dalton",
+      "Antoine Lavoisier",
+      "Amedeo Avogadro",
+      "Joseph Gay-Lussac"
+     ],
+     "a": 2,
+     "e": "Lavoisier kapalı kapta yaptığı deneylerle tepkimeye girenlerin toplam kütlesinin ürünlerinkine eşit olduğunu gösterdi.",
+     "l": 1
+    },
+    {
+     "q": "1 atomik kütle birimi (akb) yaklaşık kaç gramdır?",
+     "o": [
+      "6,02·10²³",
+      "1,66·10⁻²⁴",
+      "1,66·10²⁴",
+      "1",
+      "12"
+     ],
+     "a": 1,
+     "e": "1 akb, ¹²C atomu kütlesinin 1/12'sidir ve 1/N_A gram, yani yaklaşık 1,66·10⁻²⁴ g'dır.",
+     "l": 2
+    },
+    {
+     "q": "Mg + 2HCl → MgCl₂ + H₂ tepkimesine göre 4,8 g Mg yeterince HCl ile tepkimeye girdiğinde normal koşullarda kaç litre H₂ gazı oluşur? (Mg: 24)",
+     "o": [
+      "2,24",
+      "4,48",
+      "6,72",
+      "8,96",
+      "11,2"
+     ],
+     "a": 1,
+     "e": "4,8 / 24 = 0,2 mol Mg; denkleme göre 0,2 mol H₂ oluşur. NK'de hacim 0,2 · 22,4 = 4,48 L.",
+     "l": 3
+    },
+    {
+     "q": "Eşit kütlelerde alınan aşağıdaki gazlardan hangisi en fazla sayıda molekül içerir? (H: 1, C: 12, N: 14, O: 16)",
+     "o": [
+      "CH₄",
+      "N₂",
+      "O₂",
+      "H₂",
+      "CO₂"
+     ],
+     "a": 3,
+     "e": "Eşit kütlede mol sayısı mol kütlesiyle ters orantılıdır; mol kütlesi en küçük olan H₂ (2 g/mol) en çok molekül içerir.",
+     "l": 2
+    },
+    {
+     "q": "Ca(OH)₂'nin mol kütlesi kaç g/mol'dür? (H: 1, O: 16, Ca: 40)",
+     "o": [
+      "57",
+      "58",
+      "74",
+      "76",
+      "114"
+     ],
+     "a": 2,
+     "e": "Mol kütlesi = 40 + 2·(16 + 1) = 74 g/mol.",
+     "l": 2
+    },
+    {
+     "q": "0,25 molü 16 g gelen gaz aşağıdakilerden hangisi olabilir? (H: 1, C: 12, O: 16, S: 32)",
+     "o": [
+      "SO₂",
+      "O₂",
+      "CO₂",
+      "SO₃",
+      "CH₄"
+     ],
+     "a": 0,
+     "e": "Mol kütlesi = 16 / 0,25 = 64 g/mol. SO₂'nin mol kütlesi 32 + 2·16 = 64 g/mol'dür.",
+     "l": 3
+    },
+    {
+     "q": "1,204·10²⁴ tane H atomu içeren su (H₂O) kaç moldür? (Avogadro sayısı: 6,02·10²³)",
+     "o": [
+      "0,5",
+      "1",
+      "2",
+      "4",
+      "6"
+     ],
+     "a": 1,
+     "e": "1,204·10²⁴ / 6,02·10²³ = 2 mol H atomu eder; her H₂O molekülünde 2 H olduğundan su 1 mol'dür.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "kim_asit_baz",
+   "title": "Asitler, Bazlar ve Tuzlar",
+   "minutes": 8,
+   "summary": [
+    [
+     "Asit ve baz tanımları",
+     "Arrhenius'a göre asit suda H⁺ (H₃O⁺), baz suda OH⁻ iyonu oluşturan maddedir. Brønsted-Lowry'ye göre asit proton (H⁺) veren, baz proton alan türdür; proton alışverişinde konjuge (eşlenik) asit-baz çiftleri oluşur (NH₃ / NH₄⁺, H₂O / OH⁻). Lewis'e göre asit elektron çifti alan, baz elektron çifti veren türdür. NH₃ Arrhenius tanımına göre de bazdır çünkü suyla tepkimesinde OH⁻ oluşur."
+    ],
+    [
+     "Asit ve bazların özellikleri",
+     "Asitlerin tadı ekşidir, mavi turnusol kâğıdını kırmızıya çevirir. Bazların tadı acıdır, ele kayganlık hissi verir, kırmızı turnusolü maviye çevirir; fenolftalein bazik ortamda pembe, asidik ve nötr ortamda renksizdir. Sulu çözeltileri iyon içerdiğinden elektriği iletir."
+    ],
+    [
+     "Kuvvetli ve zayıf asit-bazlar",
+     "Kuvvetli asitler suda tamamen iyonlaşır: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄. Zayıf asitler kısmen iyonlaşır: CH₃COOH, HF, H₂CO₃, HCN. Kuvvetli bazlar: 1A hidroksitleri (NaOH, KOH) ve Ca(OH)₂, Ba(OH)₂. NH₃ zayıf bazdır. Kuvvetlilik derişimle değil iyonlaşma oranıyla ilgilidir."
+    ],
+    [
+     "pH ve pOH",
+     "Suyun iyonlaşma dengesinde 25 °C'de [H⁺]·[OH⁻] = K_su = 1·10⁻¹⁴'tür. pH = −log[H⁺], pOH = −log[OH⁻] ve 25 °C'de pH + pOH = 14. pH < 7 asidik, pH = 7 nötr, pH > 7 bazik çözeltidir. pH 1 birim azalınca [H⁺] 10 kat artar. 0,01 M HCl için pH = 2, 0,01 M NaOH için pOH = 2, pH = 12'dir."
+    ],
+    [
+     "Nötrleşme ve titrasyon",
+     "Asit ve baz tepkimeye girerek tuz ve su oluşturur: HCl + NaOH → NaCl + H₂O. Net iyon denklemi H⁺ + OH⁻ → H₂O'dur ve tepkime ekzotermiktir. Tam nötrleşmede asidin verdiği H⁺ molü bazın verdiği OH⁻ molüne eşittir: M_a·V_a·(tesir değerliği) = M_b·V_b·(tesir değerliği). Titrasyonda derişimi bilinen çözeltiyle derişimi bilinmeyen çözeltinin derişimi bulunur; dönüm noktası indikatörle anlaşılır."
+    ],
+    [
+     "Tuzlar",
+     "Kuvvetli asit ile kuvvetli bazdan oluşan tuzlar (NaCl, KNO₃) nötrdür. Zayıf asit ile kuvvetli bazdan oluşan tuzlar (CH₃COONa, Na₂CO₃, NaHCO₃) bazik, kuvvetli asit ile zayıf bazdan oluşan tuzlar (NH₄Cl) asidik özellik gösterir. Yemek sodası NaHCO₃, çamaşır sodası Na₂CO₃, kireç taşı CaCO₃, sönmüş kireç Ca(OH)₂, sönmemiş kireç CaO'dur."
+    ],
+    [
+     "Asit ve bazların metallerle tepkimesi",
+     "Aktif metaller (Na, K, Mg, Zn, Fe, Al) asitlerle tuz ve H₂ gazı oluşturur. Soy (yarı soy) metaller Cu, Hg, Ag HCl ile tepkime vermez; HNO₃ ve derişik H₂SO₄ gibi oksijenli kuvvetli asitlerle tepkimede H₂ yerine NO, NO₂ veya SO₂ çıkar. Au ve Pt yalnız kral suyunda (3 HCl : 1 HNO₃) çözünür. Amfoter metaller (Al, Zn, Cr, Sn, Pb) hem asitlerle hem kuvvetli bazlarla tepkime verip H₂ açığa çıkarır."
+    ],
+    [
+     "Oksitler",
+     "Metal oksitleri (Na₂O, CaO) suyla baz oluşturur, bazik oksittir. Ametal oksitlerinin çoğu (CO₂, SO₂, SO₃, N₂O₅) suyla asit oluşturur, asidik oksittir. CO, NO ve N₂O nötr oksittir. Al₂O₃ ve ZnO amfoter oksittir. SO₂ ve azot oksitleri asit yağmurlarına neden olur."
+    ],
+    [
+     "Günlük hayatta asit ve bazlar",
+     "Mide öz suyunda HCl, sirkede asetik asit, limonda sitrik asit, karınca ve ısırgan otunda formik (metanoik) asit, gazlı içeceklerde karbonik asit bulunur. Sabun, çamaşır suyu ve lavabo açıcılar baziktir. Mide ekşimesinde kullanılan antiasitler (Mg(OH)₂, NaHCO₃) mide asidini nötrleştirir. Asit ve bazlar ayrı saklanmalı, karıştırılmamalıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Arrhenius: suda H⁺ / OH⁻; Brønsted-Lowry: proton veren / alan; Lewis: elektron çifti alan / veren.",
+    "Kuvvetli asitler: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄; zayıf: CH₃COOH, HF, H₂CO₃.",
+    "25 °C'de pH + pOH = 14; pH 1 azalırsa [H⁺] 10 kat artar.",
+    "Nötrleşme: n(H⁺) = n(OH⁻); H⁺ + OH⁻ → H₂O ekzotermik.",
+    "NH₄Cl asidik, CH₃COONa ve NaHCO₃ bazik, NaCl nötr tuzdur.",
+    "Cu, Hg, Ag HCl ile tepkime vermez; Au ve Pt yalnız kral suyunda çözünür.",
+    "Amfoter metaller (Al, Zn, Cr, Sn, Pb) hem asit hem kuvvetli bazla H₂ verir.",
+    "CO, NO, N₂O nötr oksit; Al₂O₃ ve ZnO amfoter oksittir."
+   ],
+   "haps": [
+    {
+     "f": "25 °C'de pH ile pOH toplamı kaçtır?",
+     "b": "14.",
+     "hot": true
+    },
+    {
+     "f": "Fenolftalein bazik ortamda hangi rengi alır?",
+     "b": "Pembe (asidik ve nötr ortamda renksiz).",
+     "hot": true
+    },
+    {
+     "f": "NH₄Cl tuzunun sulu çözeltisi asidik mi bazik mi?",
+     "b": "Asidik (kuvvetli asit HCl + zayıf baz NH₃).",
+     "hot": true
+    },
+    {
+     "f": "Altını çözen karışım nedir?",
+     "b": "Kral suyu: 3 hacim derişik HCl + 1 hacim derişik HNO₃."
+    },
+    {
+     "f": "Amfoter metallere örnek verin.",
+     "b": "Al, Zn, Cr, Sn, Pb.",
+     "hot": true
+    },
+    {
+     "f": "Nötr oksitler hangileridir?",
+     "b": "CO, NO ve N₂O."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Arrhenius tanımına göre asit aşağıdakilerden hangisidir?",
+     "o": [
+      "Suda çözündüğünde H⁺ (H₃O⁺) iyonu oluşturan madde",
+      "Suda çözündüğünde OH⁻ iyonu oluşturan madde",
+      "Elektron çifti veren madde",
+      "Proton alan madde",
+      "Suda çözünmeyen her madde"
+     ],
+     "a": 0,
+     "e": "Arrhenius'a göre asitler suya H⁺ iyonu verir; H⁺ su ile H₃O⁺ (hidronyum) iyonu oluşturur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi mavi turnusol kâğıdını kırmızıya çevirir?",
+     "o": [
+      "Sabunlu su",
+      "Çamaşır suyu",
+      "Kireç suyu",
+      "Amonyak çözeltisi",
+      "Sirke"
+     ],
+     "a": 4,
+     "e": "Sirke asetik asit içerdiğinden asidiktir ve mavi turnusolü kırmızıya çevirir. Diğerleri bazik özellik gösterir.",
+     "l": 1
+    },
+    {
+     "q": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ tepkimesinde Brønsted-Lowry asidi olarak davranan türler aşağıdakilerin hangisinde birlikte verilmiştir?",
+     "o": [
+      "NH₃ ve OH⁻",
+      "NH₃ ve H₂O",
+      "H₂O ve NH₄⁺",
+      "NH₄⁺ ve OH⁻",
+      "Yalnız NH₃"
+     ],
+     "a": 2,
+     "e": "İleri tepkimede H₂O, NH₃'e proton verir (asit); geri tepkimede NH₄⁺, OH⁻'ye proton verir (asit). NH₃ ve OH⁻ proton alan bazlardır.",
+     "l": 3
+    },
+    {
+     "q": "H₂SO₄'ün konjuge (eşlenik) bazı aşağıdakilerden hangisidir?",
+     "o": [
+      "SO₄²⁻",
+      "HSO₄⁻",
+      "H₃SO₄⁺",
+      "SO₃",
+      "HSO₃⁻"
+     ],
+     "a": 1,
+     "e": "Bir asit bir proton (H⁺) verdiğinde konjuge bazı oluşur: H₂SO₄ → H⁺ + HSO₄⁻.",
+     "l": 2
+    },
+    {
+     "q": "25 °C'de 0,001 M HCl çözeltisinin pH değeri kaçtır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "11",
+      "14"
+     ],
+     "a": 2,
+     "e": "HCl kuvvetli asittir ve tamamen iyonlaşır; [H⁺] = 10⁻³ M, pH = −log(10⁻³) = 3.",
+     "l": 1
+    },
+    {
+     "q": "25 °C'de 0,01 M NaOH çözeltisinin pH değeri kaçtır?",
+     "o": [
+      "2",
+      "7",
+      "10",
+      "12",
+      "13"
+     ],
+     "a": 3,
+     "e": "NaOH tamamen iyonlaşır; [OH⁻] = 10⁻² M, pOH = 2, pH = 14 − 2 = 12.",
+     "l": 2
+    },
+    {
+     "q": "pH'si 3 olan bir çözeltideki H⁺ derişimi, pH'si 5 olan çözeltidekinin kaç katıdır?",
+     "o": [
+      "2",
+      "10",
+      "15",
+      "100",
+      "1000"
+     ],
+     "a": 3,
+     "e": "pH'deki her 1 birimlik azalma [H⁺]'yı 10 kat artırır; 2 birim fark 10 · 10 = 100 kat demektir (10⁻³ / 10⁻⁵).",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kuvvetli bir asittir?",
+     "o": [
+      "CH₃COOH",
+      "HF",
+      "H₂CO₃",
+      "HNO₃",
+      "HCN"
+     ],
+     "a": 3,
+     "e": "HNO₃ suda tamamen iyonlaşan kuvvetli bir asittir. CH₃COOH, HF, H₂CO₃ ve HCN kısmen iyonlaşan zayıf asitlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi zayıf bir bazdır?",
+     "o": [
+      "NaOH",
+      "NH₃",
+      "KOH",
+      "Ba(OH)₂",
+      "LiOH"
+     ],
+     "a": 1,
+     "e": "NH₃ su ile kısmen tepkimeye girip az miktarda OH⁻ oluşturur; zayıf bazdır. Diğerleri tamamen iyonlaşan kuvvetli bazlardır.",
+     "l": 2
+    },
+    {
+     "q": "0,1 M 200 mL HCl çözeltisini tam nötrleştirmek için 0,05 M NaOH çözeltisinden kaç mL gerekir?",
+     "o": [
+      "40",
+      "100",
+      "200",
+      "400",
+      "800"
+     ],
+     "a": 3,
+     "e": "n(H⁺) = 0,1 · 0,2 = 0,02 mol; gereken NaOH da 0,02 mol olmalıdır. V = 0,02 / 0,05 = 0,4 L = 400 mL.",
+     "l": 3
+    },
+    {
+     "q": "0,1 mol H₂SO₄'ü tam olarak nötrleştirmek için kaç gram NaOH gerekir? (H: 1, O: 16, Na: 23)",
+     "o": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20"
+     ],
+     "a": 1,
+     "e": "H₂SO₄ 2 H⁺ verir: 0,1 · 2 = 0,2 mol H⁺; 0,2 mol NaOH gerekir. NaOH'ın mol kütlesi 40 g/mol olduğundan 0,2 · 40 = 8 g.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki tuzlardan hangisinin sulu çözeltisi asidik özellik gösterir?",
+     "o": [
+      "NaCl",
+      "KNO₃",
+      "CH₃COONa",
+      "Na₂CO₃",
+      "NH₄Cl"
+     ],
+     "a": 4,
+     "e": "NH₄Cl kuvvetli asit (HCl) ile zayıf bazdan (NH₃) oluşur; NH₄⁺ iyonu suya proton vererek çözeltiyi asidik yapar.",
+     "l": 2
+    },
+    {
+     "q": "Yemek sodasının (NaHCO₃) sulu çözeltisi için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Bazik özellik gösterir.",
+      "Asidik özellik gösterir.",
+      "Tam nötrdür.",
+      "Mavi turnusolü kırmızıya çevirir.",
+      "25 °C'de pH'si 7'den küçüktür."
+     ],
+     "a": 0,
+     "e": "NaHCO₃ zayıf asit (H₂CO₃) ve kuvvetli baz (NaOH) kökenli bir tuzdur; çözeltisi hafif baziktir. Bu yüzden mide asidini nötrleştirmede kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki metallerden hangisi seyreltik HCl çözeltisiyle tepkimeye girerek H₂ gazı oluşturmaz?",
+     "o": [
+      "Zn",
+      "Mg",
+      "Cu",
+      "Fe",
+      "Al"
+     ],
+     "a": 2,
+     "e": "Bakır yarı soy bir metaldir ve HCl ile tepkime vermez. Zn, Mg, Fe ve Al aktif metallerdir; HCl ile tuz ve H₂ oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Hem HCl hem de NaOH çözeltisiyle tepkimeye girerek H₂ gazı açığa çıkaran metal aşağıdakilerden hangisidir?",
+     "o": [
+      "Cu",
+      "Fe",
+      "Mg",
+      "Al",
+      "Ag"
+     ],
+     "a": 3,
+     "e": "Alüminyum amfoter bir metaldir; hem asitlerle hem de kuvvetli bazlarla tepkimeye girip H₂ gazı oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki metallerden hangisi yalnız kral suyunda çözünebilir?",
+     "o": [
+      "Zn",
+      "Cu",
+      "Ag",
+      "Fe",
+      "Au"
+     ],
+     "a": 4,
+     "e": "Altın tam soy metaldir; tek başına HCl ya da HNO₃'te çözünmez, 3 hacim HCl ile 1 hacim HNO₃ karışımı olan kral suyunda çözünür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi asidik oksittir?",
+     "o": [
+      "SO₃",
+      "CaO",
+      "Na₂O",
+      "CO",
+      "MgO"
+     ],
+     "a": 0,
+     "e": "SO₃ ametal oksididir; suyla tepkimeye girerek H₂SO₄ oluşturur. CaO, Na₂O, MgO bazik oksit; CO nötr oksittir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi nötr bir oksittir?",
+     "o": [
+      "CO₂",
+      "SO₂",
+      "CO",
+      "Na₂O",
+      "Al₂O₃"
+     ],
+     "a": 2,
+     "e": "CO, NO ve N₂O ne asitlerle ne de bazlarla tepkime verir; nötr oksittir. CO₂ ve SO₂ asidik, Na₂O bazik, Al₂O₃ amfoter oksittir.",
+     "l": 3
+    },
+    {
+     "q": "Mide öz suyunda bulunan ve sindirime yardım eden asit aşağıdakilerden hangisidir?",
+     "o": [
+      "Asetik asit (CH₃COOH)",
+      "Hidroklorik asit (HCl)",
+      "Sülfürik asit (H₂SO₄)",
+      "Nitrik asit (HNO₃)",
+      "Karbonik asit (H₂CO₃)"
+     ],
+     "a": 1,
+     "e": "Mide öz suyu HCl içerir; ortamı asidik yaparak sindirim enzimlerinin çalışmasına ve mikropların öldürülmesine yardım eder.",
+     "l": 1
+    },
+    {
+     "q": "Karıncaların ve ısırgan otunun yakıcı etkisine neden olan asit hangisidir?",
+     "o": [
+      "Sitrik asit",
+      "Asetik asit",
+      "Laktik asit",
+      "Formik (metanoik) asit",
+      "Hidroklorik asit"
+     ],
+     "a": 3,
+     "e": "Karınca ve ısırgan otu formik asit (HCOOH) içerir; adı Latince karınca anlamına gelen 'formica' kelimesinden gelir.",
+     "l": 1
+    },
+    {
+     "q": "Kuvvetli bir asit ile kuvvetli bir bazın nötrleşme tepkimesiyle ilgili\nI. Ekzotermiktir.\nII. Tuz ve su oluşur.\nIII. Net iyon denklemi H⁺ + OH⁻ → H₂O şeklindedir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Nötrleşme ısı veren bir tepkimedir (I), asit ve bazdan tuz ve su oluşur (II); tamamen iyonlaşmış türlerde seyirci iyonlar atılınca net denklem H⁺ + OH⁻ → H₂O olur (III).",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "25 °C'de 0,3 M 100 mL HCl çözeltisi ile 0,1 M 100 mL NaOH çözeltisi karıştırılıyor. Son çözeltinin pH değeri kaçtır?",
+     "o": [
+      "1",
+      "2",
+      "7",
+      "12",
+      "13"
+     ],
+     "a": 0,
+     "e": "H⁺ = 0,03 mol, OH⁻ = 0,01 mol; nötrleşmeden sonra 0,02 mol H⁺ artar. Toplam hacim 0,2 L; [H⁺] = 0,02 / 0,2 = 10⁻¹ M ve pH = 1 olur.",
+     "l": 3
+    },
+    {
+     "q": "25 °C'de pH'si 9 olan bir çözelti için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "pOH değeri 5'tir ve çözelti bazik özellik gösterir.",
+      "pOH değeri 9'dur ve çözelti asidiktir.",
+      "pOH değeri 5'tir ve çözelti asidiktir.",
+      "[H⁺] derişimi 10⁻⁵ M'dir.",
+      "[OH⁻] derişimi 10⁻⁹ M'dir."
+     ],
+     "a": 0,
+     "e": "pH + pOH = 14 olduğundan pOH = 5'tir; pH 7'den büyük olduğundan bazik çözeltidir. [H⁺] = 10⁻⁹ M, [OH⁻] = 10⁻⁵ M'dir.",
+     "l": 2
+    },
+    {
+     "q": "Fenolftalein damlatılan aşağıdaki çözeltilerden hangisi pembe renk alır?",
+     "o": [
+      "HCl çözeltisi",
+      "NaCl çözeltisi",
+      "Saf su",
+      "Sirke",
+      "KOH çözeltisi"
+     ],
+     "a": 4,
+     "e": "Fenolftalein bazik ortamda pembe, asidik ve nötr ortamda renksizdir; KOH kuvvetli bir bazdır.",
+     "l": 2
+    },
+    {
+     "q": "Lewis tanımına göre elektron çifti alan tür (Lewis asidi) olarak davranabilen aşağıdakilerden hangisidir?",
+     "o": [
+      "NH₃",
+      "H₂O",
+      "OH⁻",
+      "BF₃",
+      "Cl⁻"
+     ],
+     "a": 3,
+     "e": "BF₃'te bor atomunun değerlik katmanında 6 elektron vardır ve boş orbitaline bir elektron çifti alabilir; Lewis asididir. Diğerleri ortaklanmamış elektron çifti veren Lewis bazlarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Asit yağmurlarının oluşmasında başlıca etkili olan gazlar aşağıdakilerden hangisidir?",
+     "o": [
+      "He ve Ne",
+      "O₂ ve N₂",
+      "SO₂ ve azot oksitleri (NO, NO₂)",
+      "CH₄ ve H₂",
+      "Ar ve O₃"
+     ],
+     "a": 2,
+     "e": "Fosil yakıtların yanmasıyla oluşan SO₂ ve azot oksitleri atmosferde su ile sülfürik ve nitrik aside dönüşerek asit yağmuruna neden olur.",
+     "l": 2
+    },
+    {
+     "q": "Mide ekşimesini gidermek için kullanılan ilaçlarda bulunabilecek etkin madde aşağıdakilerden hangisidir?",
+     "o": [
+      "HCl",
+      "Mg(OH)₂",
+      "H₂SO₄",
+      "CH₃COOH",
+      "HNO₃"
+     ],
+     "a": 1,
+     "e": "Mide ekşimesi fazla mide asidinden kaynaklanır; Mg(OH)₂ gibi zayıf bazik antiasitler bu asidi nötrleştirir.",
+     "l": 1
+    },
+    {
+     "q": "25 °C'de 0,005 M Ca(OH)₂ çözeltisinin pH değeri kaçtır? (Ca(OH)₂ tamamen iyonlaşmış kabul edilecek.)",
+     "o": [
+      "2",
+      "11,7",
+      "12",
+      "12,3",
+      "13"
+     ],
+     "a": 2,
+     "e": "Her Ca(OH)₂ 2 OH⁻ verir: [OH⁻] = 2 · 0,005 = 0,01 M; pOH = 2 ve pH = 14 − 2 = 12.",
+     "l": 3
+    },
+    {
+     "q": "Sönmemiş kirecin formülü aşağıdakilerden hangisidir?",
+     "o": [
+      "CaCO₃",
+      "CaO",
+      "Ca(OH)₂",
+      "CaCl₂",
+      "CaSO₄"
+     ],
+     "a": 1,
+     "e": "Sönmemiş kireç CaO'dur; su ile tepkimeye girince sönmüş kireç Ca(OH)₂ oluşur. CaCO₃ kireç taşıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bakır metalinin derişik HNO₃ çözeltisiyle tepkimesiyle ilgili\nI. H₂ gazı açığa çıkar.\nII. Bakır yükseltgenir.\nIII. Azot oksit gazı açığa çıkar.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Cu, oksijenli kuvvetli asitlerle tepkimede H₂ değil, azot oksit (derişik HNO₃'te NO₂) gazı oluşturur; Cu, Cu²⁺'ya yükseltgenir. I yanlış, II ve III doğrudur.",
+     "l": 3,
+     "sabit": true
+    }
+   ]
+  },
+  {
+   "id": "kim_enerji_hiz_denge",
+   "title": "Tepkimelerde Enerji, Hız ve Denge",
+   "minutes": 9,
+   "summary": [
+    [
+     "Ekzotermik ve endotermik olaylar",
+     "Ortama ısı veren olaylar ekzotermiktir (ΔH < 0): yanma, nötrleşme, donma, yoğuşma, atomlardan bağ oluşumu. Isı alan olaylar endotermiktir (ΔH > 0): erime, buharlaşma, süblimleşme, elektroliz, bağ kırılması, iyonlaşma. N₂'nin yanması (NO oluşumu) endotermik bir yanmadır. Ekzotermik tepkimede ürünlerin potansiyel enerjisi girenlerinkinden düşüktür."
+    ],
+    [
+     "Standart oluşum entalpisi",
+     "1 mol bileşiğin standart koşullarda (25 °C, 1 atm) elementlerinden oluşumundaki entalpi değişimidir. Elementlerin en kararlı hâllerinin (O₂(g), C(grafit), H₂(g)) standart oluşum entalpisi sıfır kabul edilir. Tepkime entalpisi: ΔH = ΣΔH°f(ürünler) − ΣΔH°f(girenler)."
+    ],
+    [
+     "Hess yasası ve bağ enerjileri",
+     "Tepkime entalpisi izlenen yola bağlı değildir; denklemler toplanırsa ΔH'ler de toplanır. Tepkime ters çevrilince ΔH'nin işareti değişir, katsayılar n ile çarpılınca ΔH de n ile çarpılır. Bağ enerjileriyle: ΔH = Σ(kırılan bağ enerjileri) − Σ(oluşan bağ enerjileri). Entalpi kapasite özelliğidir; madde miktarı iki katına çıkınca ısı da iki katına çıkar."
+    ],
+    [
+     "Tepkime hızı ve çarpışma teorisi",
+     "Tepkime için tanecikler uygun yönde ve yeterli enerjiyle (eşik enerjisi) çarpışmalıdır; bu çarpışmalara etkin çarpışma denir. Tepkimenin gerçekleşmesi için gereken en düşük enerji aktifleşme enerjisidir (Ea). Çarpışma anında oluşan kararsız, yüksek enerjili yapı aktifleşmiş komplekstir. Ea'sı küçük olan tepkime aynı koşulda daha hızlıdır."
+    ],
+    [
+     "Hıza etki eden faktörler",
+     "Madde türü, derişim (gazlarda basınç), sıcaklık, temas yüzeyi ve katalizör hızı etkiler. Sıcaklık artınca hem ekzotermik hem endotermik tepkimelerin hızı artar, çünkü eşik enerjisini aşan tanecik oranı artar. Katalizör farklı bir mekanizma sağlayarak Ea'yı düşürür; ΔH'yi değiştirmez, tepkimeden değişmeden çıkar, ileri ve geri tepkimeyi aynı oranda hızlandırır."
+    ],
+    [
+     "Hız ifadesi ve mekanizma",
+     "aA + bB → ürün tek basamaklıysa hız = k·[A]^a·[B]^b. Çok basamaklı tepkimede hızı en yavaş basamak belirler ve hız ifadesi bu basamağa göre yazılır. Katı ve saf sıvıların derişimi hız ifadesine yazılmaz. Hız sabiti k, sıcaklık ve katalizörle değişir; derişimle değişmez. Tepkime derecesi, hız ifadesindeki üslerin toplamıdır."
+    ],
+    [
+     "Kimyasal denge",
+     "Kapalı sistemde ileri ve geri tepkime hızları eşitlendiğinde denge kurulur; makroskobik özellikler sabittir ama tepkimeler durmaz (dinamik denge). aA + bB ⇌ cC + dD için K_c = [C]^c[D]^d / ([A]^a[B]^b); katı ve saf sıvılar ifadeye yazılmaz. K_p = K_c·(RT)^Δn. K büyükse denge ürünler yönündedir. Tepkime ters çevrilirse K'nin tersi alınır."
+    ],
+    [
+     "Le Chatelier ilkesi",
+     "Dengedeki sisteme dışarıdan bir etki yapılırsa sistem bu etkiyi azaltacak yönde kayar. Derişimi artırılan madde harcanacak yöne kayma olur. Hacim azaltılır (basınç artırılır) ise gaz mol sayısının az olduğu yöne kayar; Δn = 0 ise etkilenmez. Sıcaklık artışı endotermik yöne kaydırır. K yalnız sıcaklıkla değişir: ekzotermik tepkimede sıcaklık artınca K küçülür. Katalizör dengeyi kaydırmaz, yalnız dengeye daha çabuk ulaşılmasını sağlar."
+    ],
+    [
+     "Tepkime oranı Q",
+     "Herhangi bir anda K_c ifadesindeki gibi hesaplanan değere tepkime oranı (Q) denir. Q < K ise tepkime ileri (ürünler) yönde, Q > K ise geri yönde ilerler, Q = K ise sistem dengededir. Endüstride (Haber yöntemiyle NH₃ üretimi) verim; basınç, sıcaklık ve katalizör dengelenerek artırılır."
+    ]
+   ],
+   "mustKnow": [
+    "Ekzotermik: ΔH < 0 (yanma, nötrleşme, donma, yoğuşma); endotermik: ΔH > 0 (erime, buharlaşma, elektroliz).",
+    "Elementlerin en kararlı hâllerinin ΔH°f değeri 0'dır.",
+    "Ters çevirince ΔH işaret değiştirir; n ile çarpınca ΔH de n katına çıkar.",
+    "Katalizör Ea'yı düşürür; ΔH'yi ve K'yi değiştirmez.",
+    "Sıcaklık artışı tüm tepkimeleri hızlandırır.",
+    "Katı ve saf sıvılar hız ve denge ifadelerine yazılmaz.",
+    "K yalnız sıcaklıkla değişir; ekzotermikte sıcaklık artarsa K azalır.",
+    "Q < K: ileri; Q > K: geri; Q = K: denge."
+   ],
+   "haps": [
+    {
+     "f": "Katalizör neleri değiştirmez?",
+     "b": "ΔH'yi, denge sabitini ve denge konumunu; yalnız Ea'yı düşürüp hızı artırır.",
+     "hot": true
+    },
+    {
+     "f": "Tepkime ters çevrilince ΔH ne olur?",
+     "b": "Büyüklüğü aynı kalır, işareti değişir.",
+     "hot": true
+    },
+    {
+     "f": "Denge sabitini değiştiren tek etken nedir?",
+     "b": "Sıcaklık.",
+     "hot": true
+    },
+    {
+     "f": "Çok basamaklı tepkimede hızı hangi basamak belirler?",
+     "b": "En yavaş basamak.",
+     "hot": true
+    },
+    {
+     "f": "Q > K ise tepkime hangi yönde ilerler?",
+     "b": "Geri yönde (girenler yönüne)."
+    },
+    {
+     "f": "Standart oluşum entalpisi sıfır olan maddelere örnek verin.",
+     "b": "O₂(g), H₂(g), C(grafit) gibi elementlerin en kararlı hâlleri."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdaki olaylardan hangisi ekzotermiktir?",
+     "o": [
+      "Doğal gazın yanması",
+      "Buzun erimesi",
+      "Suyun buharlaşması",
+      "Suyun elektrolizi",
+      "Kuru buzun süblimleşmesi"
+     ],
+     "a": 0,
+     "e": "Yanma tepkimeleri ortama ısı verir (ΔH < 0). Erime, buharlaşma, süblimleşme ve elektroliz ısı alır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki olaylardan hangisi ısı alarak (endotermik) gerçekleşir?",
+     "o": [
+      "Su buharının yoğuşması",
+      "HCl ile NaOH'ın nötrleşmesi",
+      "Kömürün yanması",
+      "Suyun donması",
+      "Cl₂ molekülünün Cl atomlarına ayrışması"
+     ],
+     "a": 4,
+     "e": "Bağ kırmak için her zaman enerji gerekir; Cl−Cl bağının kopması endotermiktir. Diğer olaylar ısı verir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisinin standart oluşum entalpisi sıfır kabul edilir?",
+     "o": [
+      "O₃(g)",
+      "H₂O(s)",
+      "O₂(g)",
+      "C(elmas)",
+      "CO₂(g)"
+     ],
+     "a": 2,
+     "e": "Elementlerin standart koşullardaki en kararlı hâllerinin oluşum entalpisi sıfırdır. Oksijenin en kararlı hâli O₂(g), karbonunki grafittir.",
+     "l": 1
+    },
+    {
+     "q": "A → B tepkimesinin ΔH değeri +40 kJ'dir. Buna göre 2B → 2A tepkimesinin ΔH değeri kaç kJ'dir?",
+     "o": [
+      "+80 kJ",
+      "−80 kJ",
+      "−40 kJ",
+      "+40 kJ",
+      "−20 kJ"
+     ],
+     "a": 1,
+     "e": "Tepkime ters çevrilince işaret değişir (−40 kJ), katsayılar 2 ile çarpılınca ΔH de 2 ile çarpılır: −80 kJ.",
+     "l": 2
+    },
+    {
+     "q": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(s) tepkimesinin ΔH değeri kaç kJ'dir? (ΔH°f: CH₄(g) = −75 kJ/mol, CO₂(g) = −394 kJ/mol, H₂O(s) = −286 kJ/mol)",
+     "o": [
+      "−605 kJ",
+      "−755 kJ",
+      "−966 kJ",
+      "−891 kJ",
+      "+891 kJ"
+     ],
+     "a": 3,
+     "e": "ΔH = [−394 + 2·(−286)] − (−75) = −966 + 75 = −891 kJ. O₂ element olduğundan oluşum entalpisi sıfırdır.",
+     "l": 3
+    },
+    {
+     "q": "H₂(g) + Cl₂(g) → 2HCl(g) tepkimesinin ΔH değeri kaç kJ'dir? (Bağ enerjileri: H−H 436, Cl−Cl 243, H−Cl 432 kJ/mol)",
+     "o": [
+      "+185 kJ",
+      "−185 kJ",
+      "+247 kJ",
+      "−679 kJ",
+      "−864 kJ"
+     ],
+     "a": 1,
+     "e": "ΔH = kırılan bağlar − oluşan bağlar = (436 + 243) − 2·432 = 679 − 864 = −185 kJ.",
+     "l": 3
+    },
+    {
+     "q": "Katalizörle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Aktifleşme enerjisini düşürür.",
+      "İleri ve geri tepkimelerin hızını artırır.",
+      "Tepkimeden değişmeden çıkar.",
+      "Denge sabitini değiştirmez.",
+      "Tepkimenin ΔH değerini küçültür."
+     ],
+     "a": 4,
+     "e": "Katalizör yalnız tepkimenin yolunu (mekanizmasını) değiştirip Ea'yı düşürür; girenlerin ve ürünlerin enerjisi değişmediği için ΔH aynı kalır.",
+     "l": 2
+    },
+    {
+     "q": "Sıcaklık artırıldığında tepkime hızının artmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Eşik enerjisini aşan tanecik sayısının artması",
+      "Aktifleşme enerjisinin azalması",
+      "Tepkime entalpisinin değişmesi",
+      "Toplam tanecik sayısının artması",
+      "Ortamda katalizör oluşması"
+     ],
+     "a": 0,
+     "e": "Sıcaklık artınca taneciklerin ortalama kinetik enerjisi artar ve aktifleşme enerjisini aşan, etkin çarpışma yapabilen tanecik oranı yükselir. Ea değişmez.",
+     "l": 2
+    },
+    {
+     "q": "Toz hâlindeki demirin, demir çiviye göre daha hızlı paslanmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Sıcaklığının daha yüksek olması",
+      "Aktifleşme enerjisinin daha büyük olması",
+      "Temas yüzeyinin daha büyük olması",
+      "Farklı bir madde olması",
+      "Katalizör içermesi"
+     ],
+     "a": 2,
+     "e": "Toz hâlindeki maddenin yüzey alanı büyüktür; oksijen ve nemle daha çok çarpışma olduğundan tepkime hızlanır.",
+     "l": 1
+    },
+    {
+     "q": "Tek basamakta gerçekleşen 2NO(g) + O₂(g) → 2NO₂(g) tepkimesinde sabit sıcaklıkta yalnız NO derişimi 2 katına çıkarılırsa tepkime hızı kaç katına çıkar?",
+     "o": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "16"
+     ],
+     "a": 1,
+     "e": "Hız = k[NO]²[O₂]'dir. [NO] 2 katına çıkınca hız 2² = 4 katına çıkar.",
+     "l": 3
+    },
+    {
+     "q": "Mekanizması\n1. NO₂ + NO₂ → NO₃ + NO (yavaş)\n2. NO₃ + CO → NO₂ + CO₂ (hızlı)\nolan NO₂ + CO → NO + CO₂ tepkimesinin hız ifadesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Hız = k[NO₂][CO]",
+      "Hız = k[NO₃][CO]",
+      "Hız = k[NO₂]²[CO]",
+      "Hız = k[NO₂]²",
+      "Hız = k[NO₂]"
+     ],
+     "a": 3,
+     "e": "Çok basamaklı tepkimelerde hızı en yavaş basamak belirler; yavaş basamakta iki NO₂ çarpıştığı için hız = k[NO₂]² olur.",
+     "l": 3
+    },
+    {
+     "q": "Hız ifadesi Hız = k[A]²[B] olan bir tepkimenin toplam derecesi kaçtır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "a": 2,
+     "e": "Tepkime derecesi hız ifadesindeki derişim üslerinin toplamıdır: 2 + 1 = 3.",
+     "l": 2
+    },
+    {
+     "q": "Kimyasal dengedeki bir sistem için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Tepkimeler tamamen durmuştur.",
+      "Girenlerin derişimi ürünlerinkine eşittir.",
+      "Denge yalnız açık kaplarda kurulur.",
+      "Katalizör eklenince denge ürünler yönüne kayar.",
+      "İleri ve geri tepkimelerin hızları eşittir."
+     ],
+     "a": 4,
+     "e": "Denge dinamiktir: ileri ve geri tepkimeler aynı hızla sürer, bu yüzden derişimler sabit kalır; derişimlerin eşit olması gerekmez.",
+     "l": 1
+    },
+    {
+     "q": "CaCO₃(k) ⇌ CaO(k) + CO₂(g) tepkimesinin derişimler cinsinden denge sabiti (Kc) ifadesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Kc = [CO₂]",
+      "Kc = [CaO][CO₂] / [CaCO₃]",
+      "Kc = [CaCO₃] / ([CaO][CO₂])",
+      "Kc = 1 / [CO₂]",
+      "Kc = [CaO][CO₂]"
+     ],
+     "a": 0,
+     "e": "Katı maddelerin derişimi sabit kabul edildiğinden denge ifadesine yazılmaz; yalnız gaz olan CO₂ kalır: Kc = [CO₂].",
+     "l": 2
+    },
+    {
+     "q": "H₂(g) + I₂(g) ⇌ 2HI(g) tepkimesi 1 L'lik kapta dengedeyken 0,2 mol H₂, 0,2 mol I₂ ve 0,8 mol HI bulunmaktadır. Bu sıcaklıkta Kc kaçtır?",
+     "o": [
+      "4",
+      "8",
+      "16",
+      "20",
+      "32"
+     ],
+     "a": 2,
+     "e": "Kc = [HI]² / ([H₂][I₂]) = 0,8² / (0,2 · 0,2) = 0,64 / 0,04 = 16.",
+     "l": 3
+    },
+    {
+     "q": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) dengesinde sabit sıcaklıkta kabın hacmi küçültülürse aşağıdakilerden hangisi gerçekleşir?",
+     "o": [
+      "Denge girenler yönüne kayar.",
+      "Denge sabiti büyür.",
+      "Denge NH₃ oluşumu yönüne kayar.",
+      "Denge etkilenmez.",
+      "NH₃'ün mol sayısı azalır."
+     ],
+     "a": 2,
+     "e": "Hacim küçülünce basınç artar; sistem gaz mol sayısının az olduğu yöne (4 molden 2 mole, ürünler yönüne) kayar. Sıcaklık sabit olduğundan K değişmez.",
+     "l": 2
+    },
+    {
+     "q": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH < 0 dengesinde sıcaklık artırılırsa aşağıdakilerden hangisi doğru olur?",
+     "o": [
+      "Denge sabiti (Kc) büyür.",
+      "Denge sabiti (Kc) küçülür.",
+      "Denge ürünler yönüne kayar.",
+      "İleri ve geri tepkime hızları azalır.",
+      "NH₃'ün mol sayısı artar."
+     ],
+     "a": 1,
+     "e": "Tepkime ileri yönde ekzotermiktir; sıcaklık artınca denge ısı alan yöne, yani girenlere kayar ve Kc küçülür. Hızlar ise artar.",
+     "l": 2
+    },
+    {
+     "q": "Bir tepkimenin denge sabitinin değerini değiştiren tek etken aşağıdakilerden hangisidir?",
+     "o": [
+      "Basınç",
+      "Derişim",
+      "Katalizör",
+      "Sıcaklık",
+      "Kabın hacmi"
+     ],
+     "a": 3,
+     "e": "Basınç, derişim ve hacim değişimleri dengeyi kaydırabilir ama K'yi değiştirmez; katalizör dengeyi etkilemez. K yalnız sıcaklıkla değişir.",
+     "l": 1
+    },
+    {
+     "q": "Bir tepkimede herhangi bir anda hesaplanan tepkime oranı (Q) denge sabitinden (K) küçükse aşağıdakilerden hangisi gerçekleşir?",
+     "o": [
+      "Tepkime ürünler yönünde ilerler.",
+      "Tepkime girenler yönünde ilerler.",
+      "Sistem dengededir.",
+      "Denge sabiti küçülür.",
+      "Tepkime durur."
+     ],
+     "a": 0,
+     "e": "Q < K ise ürünler henüz yeterli değildir; Q, K'ye eşitlenene kadar tepkime ileri (ürünler) yönde ilerler.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki tepkimelerin hangisinde aynı sıcaklıkta Kp = Kc'dir?",
+     "o": [
+      "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)",
+      "2SO₂(g) + O₂(g) ⇌ 2SO₃(g)",
+      "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)",
+      "N₂O₄(g) ⇌ 2NO₂(g)",
+      "H₂(g) + Cl₂(g) ⇌ 2HCl(g)"
+     ],
+     "a": 4,
+     "e": "Kp = Kc·(RT)^Δn bağıntısında gaz mol sayısı değişimi Δn = 0 ise Kp = Kc olur. H₂ + Cl₂ → 2HCl tepkimesinde 2 mol gazdan 2 mol gaz oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Bir tepkimenin belirli sıcaklıktaki denge sabiti 4'tür. Aynı sıcaklıkta tepkime ters çevrilirse denge sabiti kaç olur?",
+     "o": [
+      "0,25",
+      "0,5",
+      "2",
+      "4",
+      "16"
+     ],
+     "a": 0,
+     "e": "Tepkime ters çevrilince denge sabitinin tersi alınır: 1/4 = 0,25.",
+     "l": 2
+    },
+    {
+     "q": "Bir tepkimenin denge sabiti 3'tür. Tepkimenin tüm katsayıları 2 ile çarpılırsa aynı sıcaklıkta yeni denge sabiti kaç olur?",
+     "o": [
+      "1,5",
+      "3",
+      "6",
+      "9",
+      "27"
+     ],
+     "a": 3,
+     "e": "Katsayılar n ile çarpılınca denge sabitinin n. kuvveti alınır: K' = 3² = 9.",
+     "l": 2
+    },
+    {
+     "q": "Aktifleşmiş kompleks aşağıdakilerden hangisidir?",
+     "o": [
+      "Tepkimede oluşan en kararlı ürün",
+      "Tepkimeyi hızlandıran madde",
+      "Tepkimeye girmeyen seyirci iyon",
+      "Etkin çarpışma anında oluşan, yüksek enerjili ve kararsız yapı",
+      "Tepkimenin en düşük enerjili ara ürünü"
+     ],
+     "a": 3,
+     "e": "Aktifleşmiş kompleks, potansiyel enerji diyagramının tepe noktasında bulunan, çok kısa ömürlü, kararsız yapıdır; ürünlere ya da girenlere dönüşür.",
+     "l": 2
+    },
+    {
+     "q": "Bir tepkimenin ileri aktifleşme enerjisi 50 kJ, tepkime entalpisi ΔH = −30 kJ'dir. Geri tepkimenin aktifleşme enerjisi kaç kJ'dir?",
+     "o": [
+      "20",
+      "30",
+      "50",
+      "80",
+      "110"
+     ],
+     "a": 3,
+     "e": "Ea(geri) = Ea(ileri) − ΔH = 50 − (−30) = 80 kJ. Ekzotermik tepkimede geri aktifleşme enerjisi ileriden büyüktür.",
+     "l": 3
+    },
+    {
+     "q": "H₂O(g) → H₂O(s) olayı için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Endotermiktir, ΔH > 0'dır.",
+      "Kimyasal bir değişimdir.",
+      "Ekzotermiktir, ΔH < 0'dır.",
+      "Bağ kırılması gerçekleşir.",
+      "Isı alışverişi olmaz."
+     ],
+     "a": 2,
+     "e": "Yoğuşmada su molekülleri arasında yeni etkileşimler oluşur ve ortama ısı verilir; fiziksel ve ekzotermik bir olaydır.",
+     "l": 2
+    },
+    {
+     "q": "C(k) + O₂(g) → CO₂(g) ΔH = −394 kJ'dir. 24 g karbon tamamen yandığında kaç kJ ısı açığa çıkar? (C: 12)",
+     "o": [
+      "197",
+      "394",
+      "591",
+      "788",
+      "9456"
+     ],
+     "a": 3,
+     "e": "24 g C = 24 / 12 = 2 mol; açığa çıkan ısı 2 · 394 = 788 kJ'dir.",
+     "l": 2
+    },
+    {
+     "q": "Çinkonun HCl çözeltisiyle tepkimesinde HCl derişimi artırılırsa tepkimenin hızlanmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Aktifleşme enerjisinin azalması",
+      "Birim hacimdeki tanecik sayısının ve çarpışma sayısının artması",
+      "Sıcaklığın kendiliğinden yükselmesi",
+      "Tepkime entalpisinin büyümesi",
+      "Hız sabitinin artması"
+     ],
+     "a": 1,
+     "e": "Derişim artınca birim hacimde daha çok tanecik bulunur ve birim zamandaki çarpışma sayısı artar; hız sabiti k ise yalnız sıcaklık ve katalizörle değişir.",
+     "l": 2
+    },
+    {
+     "q": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g) ΔH < 0 dengesinde SO₃ miktarını artırmak için\nI. Sıcaklığı düşürmek\nII. Kabın hacmini küçültmek\nIII. Katalizör eklemek\nişlemlerinden hangileri uygulanabilir?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Tepkime ekzotermik olduğundan sıcaklığı düşürmek (I) ve gaz mol sayısı ürünlerde az olduğundan hacmi küçültmek (II) dengeyi ürünlere kaydırır. Katalizör dengeyi kaydırmaz (III).",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "CaCO₃(k) ⇌ CaO(k) + CO₂(g) dengesine sabit sıcaklıkta bir miktar CaO(k) eklenirse ne olur?",
+     "o": [
+      "Denge girenler yönüne kayar.",
+      "Denge etkilenmez.",
+      "Denge ürünler yönüne kayar.",
+      "CO₂ derişimi artar.",
+      "Denge sabiti küçülür."
+     ],
+     "a": 1,
+     "e": "Katıların derişimi sabit kabul edilir ve denge ifadesinde yer almaz (Kc = [CO₂]); katı eklemek dengeyi değiştirmez.",
+     "l": 2
+    },
+    {
+     "q": "Ekzotermik bir tepkime için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ürünlerin potansiyel enerjisi girenlerinkinden düşüktür.",
+      "Ürünlerin potansiyel enerjisi girenlerinkinden yüksektir.",
+      "ΔH değeri pozitiftir.",
+      "Tepkime ortamdan ısı alır.",
+      "Aktifleşme enerjisi sıfırdır."
+     ],
+     "a": 0,
+     "e": "Ekzotermik tepkimede enerji ortama verilir; ürünler daha düşük enerjilidir ve ΔH < 0'dır.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "kim_organik",
+   "title": "Karbon Kimyası ve Organik Bileşikler",
+   "minutes": 9,
+   "summary": [
+    [
+     "Organik kimyaya giriş",
+     "Organik kimya karbon bileşiklerini inceler (CO, CO₂, karbonatlar ve siyanürler genellikle inorganik sayılır). Wöhler 1828'de inorganik bir maddeden (amonyum siyanat) üreyi sentezleyerek organik maddelerin yalnız canlılarca üretilebileceği düşüncesini (vitalizm) çürüttü. Karbon 4 değerlik elektronuyla 4 kovalent bağ yapar; uzun zincirler ve halkalar oluşturabilir."
+    ],
+    [
+     "Hibritleşme ve geometri",
+     "Yalnız tekli bağ yapan karbon sp³ hibritleşmiştir (dörtyüzlü, 109,5°). İkili bağdaki karbon sp² (düzlem üçgen, 120°), üçlü bağdaki karbon sp (doğrusal, 180°) hibritleşmiştir. Elmasta karbon atomları sp³, grafitte sp² hibritleşmiştir; grafit katmanlı yapısı ve serbest elektronlarıyla elektriği iletir."
+    ],
+    [
+     "Alkanlar",
+     "Genel formülleri CₙH₂ₙ₊₂ olan, yalnız tekli bağ içeren doymuş hidrokarbonlardır. Adları -an ekiyle biter: metan (CH₄), etan, propan, bütan, pentan, hekzan. Yer değiştirme (sübstitüsyon) tepkimesi verir: CH₄ + Cl₂ → CH₃Cl + HCl (ışıkta). Metan doğal gazın, propan-bütan karışımı LPG'nin ana bileşenidir."
+    ],
+    [
+     "Alkenler, alkinler ve aromatikler",
+     "Alkenler CₙH₂ₙ formüllü, en az bir C=C ikili bağı içerir (eten = etilen); katılma tepkimesi verir ve polimerleşerek polietilen oluşturur. Alkinler CₙH₂ₙ₋₂ formüllü, C≡C üçlü bağı içerir; etin (asetilen) kaynak işlerinde kullanılır. Halkalı alkanlar (sikloalkanlar) da CₙH₂ₙ formüllüdür. Benzen (C₆H₆) aromatik hidrokarbonların temelidir."
+    ],
+    [
+     "Adlandırma (IUPAC) temelleri",
+     "Karbon sayısı kökleri: 1 met, 2 et, 3 prop, 4 büt, 5 pent, 6 heks, 7 hept, 8 okt. En uzun karbon zinciri ana zincir seçilir, dallanmaların (sübstitüentlerin) en küçük numarayı alacağı uçtan numaralanır. Dallar (metil −CH₃, etil −C₂H₅) numaralarıyla ana zincir adının önüne yazılır: 2-metilbütan, 2,2-dimetilpropan. İkili/üçlü bağın yeri de en küçük numarayla belirtilir: 1-büten, 2-büten."
+    ],
+    [
+     "İzomeri",
+     "Molekül formülleri aynı, yapıları farklı bileşiklere izomer denir. Bütan (C₄H₁₀) ve 2-metilpropan zincir izomeridir; C₅H₁₂'nin 3 yapı izomeri vardır. Etanol ile dimetil eter (C₂H₆O), propanal ile propanon (C₃H₆O) fonksiyonel grup izomeridir. 2-büten gibi alkenlerde cis-trans (geometrik) izomeri görülür."
+    ],
+    [
+     "Fonksiyonel gruplar",
+     "Alkol: −OH (etanol); eter: R−O−R' (dietil eter); aldehit: −CHO (metanal = formaldehit); keton: R−CO−R' (propanon = aseton); karboksilik asit: −COOH (etanoik asit = asetik asit); ester: −COO− (meyve kokuları); amin: −NH₂. Karboksilik asit ile alkol tepkimesinden ester ve su oluşur (esterleşme)."
+    ],
+    [
+     "Alkoller",
+     "Hidroksil grubunun bağlı olduğu karbonun bağlı olduğu karbon sayısına göre primer (1°), sekonder (2°), tersiyer (3°) alkoller vardır. Primer alkoller yükseltgenince önce aldehit, sonra karboksilik asit; sekonder alkoller keton verir; tersiyer alkoller kolay yükseltgenmez. Etanol şekerlerin fermantasyonuyla elde edilir; metanol zehirlidir. Etilen glikol (1,2-etandiol) antifriz, gliserin (1,2,3-propantriol) kozmetikte kullanılır. Alkollerde hidrojen bağı olduğu için kaynama noktaları benzer kütleli alkanlardan yüksektir."
+    ],
+    [
+     "Günlük hayatta organik bileşikler",
+     "Aseton oje çıkarıcı, formaldehitin sulu çözeltisi (formalin) dezenfektan ve koruyucudur. Sirke %4-5 civarında asetik asit içerir. Polietilen, PVC ve teflon katılma polimerleridir. Esterler yağların, mumların ve meyve aromalarının yapısında bulunur; yağların bazla tepkimesinden sabun elde edilir (sabunlaşma)."
+    ]
+   ],
+   "mustKnow": [
+    "Alkan CₙH₂ₙ₊₂ (tekli bağ, sp³), alken CₙH₂ₙ (ikili bağ, sp²), alkin CₙH₂ₙ₋₂ (üçlü bağ, sp).",
+    "Alkanlar yer değiştirme, alkenler ve alkinler katılma tepkimesi verir.",
+    "Kökler: met 1, et 2, prop 3, büt 4, pent 5, heks 6, hept 7, okt 8.",
+    "C₄H₁₀'un 2, C₅H₁₂'nin 3 yapı izomeri vardır.",
+    "Etanol ve dimetil eter; propanal ve propanon fonksiyonel grup izomeridir.",
+    "Primer alkol → aldehit → karboksilik asit; sekonder alkol → keton; tersiyer alkol yükseltgenmez.",
+    "Asit + alkol → ester + su (esterleşme).",
+    "Wöhler 1828: üre sentezi, vitalizmin sonu."
+   ],
+   "haps": [
+    {
+     "f": "Alkenlerin genel formülü nedir?",
+     "b": "CₙH₂ₙ (en az bir C=C ikili bağ).",
+     "hot": true
+    },
+    {
+     "f": "Etin (asetilen) karbonları hangi hibritleşmededir?",
+     "b": "sp; molekül doğrusaldır (180°).",
+     "hot": true
+    },
+    {
+     "f": "Sekonder alkol yükseltgenince ne oluşur?",
+     "b": "Keton.",
+     "hot": true
+    },
+    {
+     "f": "Aseton'un IUPAC adı nedir?",
+     "b": "Propanon."
+    },
+    {
+     "f": "C₂H₆O formülüne uyan iki izomer hangileridir?",
+     "b": "Etanol (CH₃CH₂OH) ve dimetil eter (CH₃OCH₃).",
+     "hot": true
+    },
+    {
+     "f": "Esterleşme tepkimesinde neler tepkimeye girer?",
+     "b": "Karboksilik asit ve alkol; ester ve su oluşur."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Organik bileşiklerin yalnız canlılar tarafından üretilebileceği görüşünü (vitalizm) sarsan gelişme aşağıdakilerden hangisidir?",
+     "o": [
+      "Wöhler'in laboratuvarda üre sentezlemesi",
+      "Lavoisier'in kütlenin korunumunu bulması",
+      "Dalton'un atom teorisini ortaya koyması",
+      "Mendeleyev'in periyodik tabloyu hazırlaması",
+      "Rutherford'un çekirdeği keşfetmesi"
+     ],
+     "a": 0,
+     "e": "Wöhler 1828'de inorganik bir maddeden (amonyum siyanat) organik bir bileşik olan üreyi elde ederek vitalizm görüşünü çürüttü.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir alkandır?",
+     "o": [
+      "C₂H₄",
+      "C₃H₄",
+      "C₆H₆",
+      "C₄H₈",
+      "C₅H₁₂"
+     ],
+     "a": 4,
+     "e": "Alkanların genel formülü CₙH₂ₙ₊₂'dir; n = 5 için C₅H₁₂ (pentan) bu formüle uyar.",
+     "l": 1
+    },
+    {
+     "q": "Genel formülü CₙH₂ₙ₋₂ olan ve karbon-karbon üçlü bağı içeren hidrokarbonlara ne ad verilir?",
+     "o": [
+      "Alkan",
+      "Alken",
+      "Alkin",
+      "Sikloalkan",
+      "Aromatik hidrokarbon"
+     ],
+     "a": 2,
+     "e": "C≡C üçlü bağı içeren hidrokarbonlar alkinlerdir; en basiti etin (C₂H₂, asetilen)'dir.",
+     "l": 2
+    },
+    {
+     "q": "Eten (C₂H₄) molekülündeki karbon atomlarının hibritleşme türü aşağıdakilerden hangisidir?",
+     "o": [
+      "sp³",
+      "sp²",
+      "sp",
+      "sp³d",
+      "dsp²"
+     ],
+     "a": 1,
+     "e": "İkili bağ yapan karbon atomları sp² hibritleşmesi yapar; bağ açıları yaklaşık 120°'dir ve molekül düzlemseldir.",
+     "l": 2
+    },
+    {
+     "q": "Metan (CH₄) molekülündeki H−C−H bağ açısı yaklaşık kaç derecedir?",
+     "o": [
+      "90°",
+      "104,5°",
+      "109,5°",
+      "120°",
+      "180°"
+     ],
+     "a": 2,
+     "e": "Metanda karbon sp³ hibritleşmiştir; dört bağ düzgün dörtyüzlünün köşelerine yönelir ve bağ açısı 109,5° olur.",
+     "l": 2
+    },
+    {
+     "q": "IUPAC adlandırmasında 6 karbonlu ana zinciri belirten kök aşağıdakilerden hangisidir?",
+     "o": [
+      "Pent",
+      "Hept",
+      "Büt",
+      "Heks",
+      "Okt"
+     ],
+     "a": 3,
+     "e": "Kökler: met 1, et 2, prop 3, büt 4, pent 5, heks 6, hept 7, okt 8 karbonu belirtir.",
+     "l": 1
+    },
+    {
+     "q": "CH₃−CH(CH₃)−CH₂−CH₃ bileşiğinin IUPAC adı aşağıdakilerden hangisidir?",
+     "o": [
+      "3-metilbütan",
+      "2-metilbütan",
+      "Pentan",
+      "2-etilpropan",
+      "1,1-dimetilpropan"
+     ],
+     "a": 1,
+     "e": "En uzun zincir 4 karbonludur (bütan); metil dalı en küçük numarayı alacak şekilde 2. karbondadır: 2-metilbütan.",
+     "l": 2
+    },
+    {
+     "q": "C(CH₃)₄ yapısındaki bileşiğin IUPAC adı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tetrametilmetan",
+      "2-metilbütan",
+      "1,1-dimetilpropan",
+      "2,2-dimetilbütan",
+      "2,2-dimetilpropan"
+     ],
+     "a": 4,
+     "e": "En uzun zincir 3 karbonludur (propan); ortadaki 2. karbona iki metil grubu bağlıdır: 2,2-dimetilpropan.",
+     "l": 3
+    },
+    {
+     "q": "CH₃−CH₂−CH(CH₃)−CH₂−CH₂−CH₃ bileşiğinin IUPAC adı aşağıdakilerden hangisidir?",
+     "o": [
+      "3-metilheksan",
+      "4-metilheksan",
+      "3-metilpentan",
+      "2-etilpentan",
+      "Heptan"
+     ],
+     "a": 0,
+     "e": "Ana zincir 6 karbonludur (heksan). Metil dalı soldan 3., sağdan 4. karbondadır; küçük numara seçildiğinden ad 3-metilheksan olur.",
+     "l": 2
+    },
+    {
+     "q": "C₅H₁₂ molekül formülüne sahip kaç farklı yapı izomeri vardır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "Pentan, 2-metilbütan ve 2,2-dimetilpropan olmak üzere toplam 3 yapı izomeri vardır.",
+     "l": 2
+    },
+    {
+     "q": "Etanol (CH₃CH₂OH) ile aşağıdakilerden hangisi fonksiyonel grup izomeridir?",
+     "o": [
+      "Metanol (CH₃OH)",
+      "Etanal (CH₃CHO)",
+      "Dimetil eter (CH₃OCH₃)",
+      "Etan (C₂H₆)",
+      "Etanoik asit (CH₃COOH)"
+     ],
+     "a": 2,
+     "e": "Her ikisinin molekül formülü C₂H₆O'dur; biri alkol, diğeri eter grubu taşıdığı için fonksiyonel grup izomeridir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki bileşiklerden hangisi aldehittir?",
+     "o": [
+      "CH₃OH",
+      "CH₃COCH₃",
+      "CH₃COOH",
+      "CH₃CHO",
+      "CH₃OCH₃"
+     ],
+     "a": 3,
+     "e": "Aldehitlerde −CHO grubu bulunur; CH₃CHO etanaldir. CH₃OH alkol, CH₃COCH₃ keton, CH₃COOH karboksilik asit, CH₃OCH₃ eterdir.",
+     "l": 2
+    },
+    {
+     "q": "CH₃−CO−CH₃ bileşiği hangi organik bileşik sınıfındandır?",
+     "o": [
+      "Aldehit",
+      "Alkol",
+      "Eter",
+      "Ester",
+      "Keton"
+     ],
+     "a": 4,
+     "e": "Karbonil grubu (C=O) iki karbon arasında bulunduğundan bu bileşik bir ketondur; adı propanon (aseton)'dur.",
+     "l": 2
+    },
+    {
+     "q": "Asetik asit (CH₃COOH) ile etil alkolün (C₂H₅OH) tepkimesinden su ile birlikte oluşan organik bileşik hangi sınıftandır?",
+     "o": [
+      "Ester",
+      "Eter",
+      "Aldehit",
+      "Keton",
+      "Alken"
+     ],
+     "a": 0,
+     "e": "Karboksilik asit ile alkol arasındaki esterleşme tepkimesinde ester (etil asetat) ve su oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Etanol yeterli yükseltgen ile tepkimeye girdiğinde sırasıyla oluşan ürünler aşağıdakilerden hangisidir?",
+     "o": [
+      "Propanon, etanoik asit",
+      "Dimetil eter, etanal",
+      "Etanal, etanoik asit",
+      "Etanoik asit, etanal",
+      "Eten, etan"
+     ],
+     "a": 2,
+     "e": "Etanol primer alkoldür; yükseltgenince önce aldehit (etanal), sonra karboksilik asit (etanoik asit) oluşur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki alkollerden hangisi kolay yükseltgenmez?",
+     "o": [
+      "Metanol",
+      "2-metil-2-propanol",
+      "Etanol",
+      "2-propanol",
+      "1-propanol"
+     ],
+     "a": 1,
+     "e": "2-metil-2-propanol tersiyer alkoldür; −OH grubunun bağlı olduğu karbonda H atomu bulunmadığından kolay yükseltgenmez.",
+     "l": 3
+    },
+    {
+     "q": "2-propanol yükseltgendiğinde oluşan bileşik aşağıdakilerden hangisidir?",
+     "o": [
+      "Propanal",
+      "Propanoik asit",
+      "Propen",
+      "Propanon",
+      "Dipropil eter"
+     ],
+     "a": 3,
+     "e": "2-propanol sekonder alkoldür; sekonder alkoller yükseltgenince keton oluşur. Oluşan keton propanon (aseton)'dur.",
+     "l": 2
+    },
+    {
+     "q": "Kaynak işlerinde kullanılan asetilenin IUPAC adı aşağıdakilerden hangisidir?",
+     "o": [
+      "Etin",
+      "Eten",
+      "Etan",
+      "Propin",
+      "Benzen"
+     ],
+     "a": 0,
+     "e": "Asetilen, C₂H₂ formüllü ve üçlü bağ içeren en basit alkindir; IUPAC adı etindir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki bileşiklerden hangisi katılma tepkimesi verir?",
+     "o": [
+      "CH₄",
+      "C₂H₆",
+      "C₃H₈",
+      "CCl₄",
+      "C₂H₄"
+     ],
+     "a": 4,
+     "e": "C₂H₄ (eten) ikili bağ içerir; pi bağı açılarak H₂, Br₂, HCl gibi moleküller katılır. Doymuş bileşikler katılma tepkimesi vermez.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki bileşiklerden hangisi cis-trans (geometrik) izomerisi gösterir?",
+     "o": [
+      "1-büten",
+      "Propen",
+      "Eten",
+      "2-büten",
+      "2-metilpropen"
+     ],
+     "a": 3,
+     "e": "Cis-trans izomeri için ikili bağın her iki karbonuna farklı gruplar bağlı olmalıdır; 2-bütende her karbona bir H ve bir CH₃ bağlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Polietilen hangi monomerin polimerleşmesiyle elde edilir?",
+     "o": [
+      "Metan",
+      "Etanol",
+      "Eten",
+      "Etin",
+      "Benzen"
+     ],
+     "a": 2,
+     "e": "Polietilen, eten (etilen) moleküllerinin ikili bağlarının açılarak birbirine katılmasıyla oluşan bir katılma polimeridir.",
+     "l": 1
+    },
+    {
+     "q": "2,8 g eten (C₂H₄) ile tamamen katılma tepkimesi verebilecek Br₂ kaç gramdır? (H: 1, C: 12, Br: 80)",
+     "o": [
+      "8",
+      "16",
+      "24",
+      "32",
+      "160"
+     ],
+     "a": 1,
+     "e": "C₂H₄'ün mol kütlesi 28 g/mol; 2,8 / 28 = 0,1 mol. Bir ikili bağa 1 Br₂ katılır: 0,1 mol Br₂ = 0,1 · 160 = 16 g.",
+     "l": 3
+    },
+    {
+     "q": "0,2 mol propan (C₃H₈) tamamen yakıldığında kaç gram CO₂ oluşur? (C: 12, O: 16)",
+     "o": [
+      "8,8",
+      "13,2",
+      "17,6",
+      "26,4",
+      "44"
+     ],
+     "a": 3,
+     "e": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O; 0,2 mol propandan 0,6 mol CO₂ oluşur. Kütle 0,6 · 44 = 26,4 g.",
+     "l": 3
+    },
+    {
+     "q": "Yalnız karbon-karbon tekli bağları içeren hidrokarbonlara ne ad verilir?",
+     "o": [
+      "Doymamış hidrokarbon",
+      "Doymuş hidrokarbon",
+      "Aromatik hidrokarbon",
+      "Alkin",
+      "Alken"
+     ],
+     "a": 1,
+     "e": "Alkanlar gibi yalnız tekli bağ içeren hidrokarbonlar, başka atom katamayacakları için doymuş hidrokarbonlardır.",
+     "l": 1
+    },
+    {
+     "q": "Benzenin molekül formülü aşağıdakilerden hangisidir?",
+     "o": [
+      "C₆H₁₂",
+      "C₆H₆",
+      "C₆H₁₄",
+      "C₆H₁₀",
+      "C₅H₅"
+     ],
+     "a": 1,
+     "e": "Benzen, altı karbonlu halkasal yapıda aromatik bir hidrokarbondur ve formülü C₆H₆'dır.",
+     "l": 1
+    },
+    {
+     "q": "C₃H₆O molekül formülüne sahip olan bileşikler aşağıdakilerden hangileridir?\nI. Propanal\nII. Propanon\nIII. 1-propanol",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Propanal (CH₃CH₂CHO) ve propanon (CH₃COCH₃) C₃H₆O formüllüdür ve fonksiyonel grup izomeridir. 1-propanolün formülü C₃H₈O'dur.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Etanolün (46 g/mol) kaynama noktasının, mol kütlesi yakın olan propandan (44 g/mol) çok daha yüksek olmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Etanol molekülleri arasında hidrojen bağı bulunması",
+      "Propanın polar olması",
+      "Etanolün iyonik bileşik olması",
+      "Propanın molekül kütlesinin daha büyük olması",
+      "Etanolde metalik bağ bulunması"
+     ],
+     "a": 0,
+     "e": "Etanoldeki −OH grubu moleküller arasında hidrojen bağı oluşturur; apolar propanda yalnız London kuvvetleri vardır.",
+     "l": 2
+    },
+    {
+     "q": "Sulu çözeltisi formalin olarak bilinen ve koruyucu olarak kullanılan bileşik aşağıdakilerden hangisidir?",
+     "o": [
+      "Metanol",
+      "Etanol",
+      "Metanal (formaldehit)",
+      "Propanon",
+      "Etanoik asit"
+     ],
+     "a": 2,
+     "e": "Formalin, metanalin (HCHO, formaldehit) yaklaşık %37'lik sulu çözeltisidir; dezenfektan ve doku koruyucu olarak kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Yağların NaOH ile tepkimesinden (sabunlaşma) sabunla birlikte oluşan alkol aşağıdakilerden hangisidir?",
+     "o": [
+      "Etanol",
+      "Metanol",
+      "Etilen glikol",
+      "Gliserin (1,2,3-propantriol)",
+      "2-propanol"
+     ],
+     "a": 3,
+     "e": "Yağlar gliserin ile yağ asitlerinin esterleridir; bazla parçalanınca yağ asidi tuzu (sabun) ve gliserin oluşur.",
+     "l": 2
+    },
+    {
+     "q": "0,1 mol bir hidrokarbon tamamen yandığında 0,4 mol CO₂ ve 0,5 mol H₂O oluşuyor. Hidrokarbonun molekül formülü aşağıdakilerden hangisidir?",
+     "o": [
+      "C₄H₈",
+      "C₂H₅",
+      "C₅H₁₀",
+      "C₄H₅",
+      "C₄H₁₀"
+     ],
+     "a": 4,
+     "e": "1 mol hidrokarbondan 4 mol CO₂ (4 C) ve 5 mol H₂O (10 H) oluşur; formül C₄H₁₀ (bütan)'dur.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

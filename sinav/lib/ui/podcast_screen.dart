@@ -1,9 +1,15 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../core/library.dart';
 import '../core/podcast.dart';
 import '../core/podcast_player.dart';
+import '../core/pro.dart';
+import '../core/studio_voice.dart';
+import 'pro_screen.dart';
+import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
@@ -29,6 +35,7 @@ class _PodcastScreenState extends State<PodcastScreen> {
     PodcastPlayer.get().then((p) async {
       if (!mounted) return;
       setState(() => player = p);
+      unawaited(StudioVoice.instance.attach(widget.episode));
       await p.open(widget.episode, restart: widget.restart, autoplay: widget.autoplay);
     });
   }
@@ -205,6 +212,8 @@ class _PodcastScreenState extends State<PodcastScreen> {
                     child: ListView(padding: const EdgeInsets.all(24), children: [
                       if (p.problem != null) _Problem(p.problem!),
                       playerCard,
+                      const SizedBox(height: 12),
+                      _StudioCard(episode: e),
                       const SizedBox(height: 16),
                       options,
                       const SizedBox(height: 16),
@@ -218,6 +227,8 @@ class _PodcastScreenState extends State<PodcastScreen> {
           : PageBody(max: 620, children: [
               if (p.problem != null) _Problem(p.problem!),
               playerCard,
+              const SizedBox(height: 12),
+              _StudioCard(episode: e),
               const SizedBox(height: 14),
               options,
               chapters,
@@ -386,6 +397,76 @@ class _Chip extends StatelessWidget {
       side: BorderSide(color: c.line),
       shape: const StadiumBorder(),
       onPressed: onTap,
+    );
+  }
+}
+
+/// Stüdyo ses kartı: ElevenLabs ile hazırlama, ilerleme, hak ve kapatma.
+class _StudioCard extends StatelessWidget {
+  final PodcastEpisode episode;
+  const _StudioCard({required this.episode});
+
+  @override
+  Widget build(BuildContext context) {
+    final sv = StudioVoice.instance;
+    final lib = Library.instance;
+    return ListenableBuilder(
+      listenable: Listenable.merge([sv, lib]),
+      builder: (context, _) {
+        final c = context.c;
+        final st = sv.stateOf(episode.id);
+        final total = sv.totalOf(episode.id);
+        final done = sv.doneOf(episode.id);
+        String status;
+        if (!lib.studio) {
+          status = tr('Kapalı: telefonunun sesi kullanılıyor.');
+        } else {
+          status = switch (st) {
+            StudioState.ready => tr('Stüdyo ses hazır. İnternetsiz de dinleyebilirsin.'),
+            StudioState.loading => tr('Hazırlanıyor: {0}/{1} cümle. Hazır olan kısımlar stüdyo sesle çalar.', [done, total]),
+            StudioState.failed => sv.message ?? tr('Stüdyo ses hazırlanamadı.'),
+            StudioState.idle => done > 0 ? tr('{0}/{1} cümle hazır.', [done, total]) : StudioVoice.rule(episode),
+          };
+        }
+        return SCard(
+          padding: const EdgeInsets.fromLTRB(14, 12, 8, 12),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Row(children: [
+              Icon(Icons.mic_external_on_rounded, color: c.accInk),
+              const SizedBox(width: 10),
+              Expanded(child: Text(tr('Stüdyo ses'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
+              Switch(value: lib.studio, activeThumbColor: c.btn, onChanged: lib.setStudio),
+            ]),
+            Padding(
+              padding: const EdgeInsets.only(right: 6),
+              child: Text(status, style: TextStyle(color: c.sub, height: 1.4)),
+            ),
+            if (lib.studio && st == StudioState.loading && total > 0)
+              Padding(
+                padding: const EdgeInsets.only(top: 8, right: 6),
+                child: LinearProgressIndicator(value: total == 0 ? null : (done / total).clamp(0, 1), color: c.btn, backgroundColor: c.line),
+              ),
+            if (lib.studio && (st == StudioState.idle || st == StudioState.failed) && !(st == StudioState.failed && sv.quotaReached))
+              Padding(
+                padding: const EdgeInsets.only(top: 8, right: 6),
+                child: FilledButton.icon(
+                  style: FilledButton.styleFrom(backgroundColor: c.btn, foregroundColor: Colors.white),
+                  onPressed: () => sv.prepare(episode, ProgressScope.read(context)),
+                  icon: const Icon(Icons.graphic_eq_rounded),
+                  label: Text(st == StudioState.failed ? tr('Tekrar dene') : tr('Stüdyo sesle hazırla')),
+                ),
+              ),
+            if (lib.studio && st == StudioState.failed && sv.quotaReached && !SinavPro.instance.isPro)
+              Align(
+                alignment: Alignment.centerLeft,
+                child: TextButton(
+                  onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
+                  child: Text(tr('Pro ile daha çok stüdyo ses')),
+                ),
+              ),
+          ]),
+        );
+      },
     );
   }
 }

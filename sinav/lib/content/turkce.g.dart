@@ -3,7 +3,7 @@
 import '../core/models.dart';
 
 const subject_turkce = Subject(id: 'turkce', name: 'Türkçe', color: 0xFFF59E0B, topics: [
-  Topic(id: 'sozcukte_anlam', title: 'Sözcükte Anlam', minutes: 4, summary: [
+  Topic(id: 'sozcukte_anlam', title: 'Sözcükte Anlam', minutes: 4, source: 'Türkçe dil bilgisi', summary: [
     SummaryPart('Gerçek anlam', 'Sözcüğün akla gelen ilk ve temel anlamıdır. "Ağacın dalı kırıldı." cümlesinde "dal" gerçek anlamdadır.'),
     SummaryPart('Yan anlam', 'Gerçek anlamla ilgisi koparılmadan kazanılan yeni anlamdır. "Masanın ayağı", "kapının kolu" yan anlama örnektir.'),
     SummaryPart('Mecaz anlam', 'Gerçek anlamından tamamen uzaklaşan kullanımdır. "Bu konuda çok kırıldım." cümlesinde "kırılmak" üzülmek anlamında mecazdır.'),
@@ -152,7 +152,7 @@ const subject_turkce = Subject(id: 'turkce', name: 'Türkçe', color: 0xFFF59E0B
     Question('q_sozcukte_anlam_124', '"Kar, kasabanın üstüne bir yorgan gibi serildi." cümlesinde aşağıdakilerden hangisi yapılmıştır?', ['Ad aktarması', 'Dolaylama', 'Kişileştirme', 'Güzel adlandırma', 'Benzetme'], 4, 'Kar, örtme özelliği bakımından "gibi" edatıyla yorgana benzetilmiştir.', level: 3),
     Question('q_sozcukte_anlam_125', 'Aşağıdaki cümlelerin hangisindeki deyim, ötekilerden farklı bir anlam taşır?', ['Bu evi alabilmek için akla karayı seçti.', 'Okulu bitirmek için ter döktü.', 'Bu işi yapmak için dişini tırnağına taktı.', 'Ona yardım için seferber olduk.', 'Bu seviyeye gelmek için göbeği çatladı.'], 3, 'Diğer seçeneklerdeki deyimler "büyük güçlük çekerek çalışmak" anlamındadır; "seferber olmak" ise bir iş için topluca harekete geçmektir.', level: 3),
   ]),
-  Topic(id: 'cumlede_anlam', title: 'Cümlede anlam', minutes: 5, summary: [
+  Topic(id: 'cumlede_anlam', title: 'Cümlede anlam', minutes: 5, source: 'Türkçe dil bilgisi', summary: [
     SummaryPart('Neden-sonuç ve amaç-sonuç', 'Neden-sonuç: eylemin gerçek nedeni verilir (-dığı için, -den). Amaç-sonuç: eylem bir amaca ulaşmak için yapılır (için, amacıyla, -mek üzere). Ayırt etmek için \'Niçin?\' sorusuna gelen cevabın gerçekleşmiş bir neden mi, ulaşılmak istenen bir hedef mi olduğuna bak.'),
     SummaryPart('Koşul ve varsayım', 'Koşul: bir yargının gerçekleşmesi başka bir şarta bağlanır (-se, -dikçe). Varsayım: bir durum gerçekmiş gibi kabul edilir (diyelim ki, farz edelim ki, tut ki).'),
     SummaryPart('Öznel ve nesnel yargı', 'Nesnel: kanıtlanabilir, kişiden kişiye değişmez. Öznel: kişisel görüş, beğeni ya da duygu içerir.'),
@@ -305,7 +305,7 @@ const subject_turkce = Subject(id: 'turkce', name: 'Türkçe', color: 0xFFF59E0B
     Question('q_cumlede_anlam_124', '"Kalabalık bir şehirde yaşamak, insanı hem özgür kılar hem yalnızlaştırır." cümlesinde aşağıdakilerden hangisi vardır?', ['Bir koşul öne sürülmüştür.', 'Bir durumun nedeni açıklanmıştır.', 'Bir tanım yapılmıştır.', 'Bir durumun birbirine karşıt iki sonucu dile getirilmiştir.', 'Bir öneride bulunulmuştur.'], 3, 'Şehirde yaşamanın hem olumlu (özgürlük) hem olumsuz (yalnızlık) iki sonucu bir arada belirtilmiştir.', level: 3),
     Question('q_cumlede_anlam_125', 'Aşağıdaki cümlelerin hangisinde konuşan kişi, kendi söylediğini kesin bilgi olarak değil, kişisel bir sezgi olarak sunmaktadır?', ['Toplantıda bütçe konuşuldu.', 'Toplantının tutanağı yarın dağıtılacak.', 'Toplantıya on iki kişi katıldı.', 'Toplantı saat dörtte sona erdi.', 'Bana kalırsa bu toplantıdan bir sonuç çıkmayacak.'], 4, '"Bana kalırsa" ifadesi, yargının kesin bir bilgiye değil, konuşanın kişisel kanısına dayandığını gösterir.', level: 3),
   ]),
-  Topic(id: 'paragraf', title: 'Paragraf', minutes: 7, summary: [
+  Topic(id: 'paragraf', title: 'Paragraf', minutes: 7, source: 'Türkçe dil bilgisi', summary: [
     SummaryPart('Konu ve ana düşünce', 'Konu: parçada neyden söz edildiği. Ana düşünce: yazarın okura vermek istediği temel mesaj; çoğunlukla ilk ya da son cümlededir. \'Bu yüzden, demek ki, kısacası\' gibi sözlerle başlayan cümleler ipucudur.'),
     SummaryPart('Yapı', 'Akışı bozan cümle konudan sapar. İkiye bölme sorusunda konunun ya da bakış açısının değiştiği cümle bulunur. Paragraf tamamlamada boşluktan önceki ve sonraki cümleye bak.'),
     SummaryPart('Anlatım biçimleri', 'Betimleme (duyularla tasvir), öyküleme (olay, zaman, kişi), açıklama (bilgi verme), tartışma (karşı görüşü çürütme).'),
@@ -457,7 +457,7 @@ const subject_turkce = Subject(id: 'turkce', name: 'Türkçe', color: 0xFFF59E0B
     Question('q_paragraf_124', '"Bir dönem herkes, bilgisayarların insanları kâğıttan tamamen kurtaracağını düşünüyordu. Ne var ki ofislerde yazıcıların sesi hiç dinmedi; insanlar ekranda okudukları metinleri çoğu zaman yine kâğıda dökmeyi sürdürdü. Görünen o ki yeni bir araç, eski alışkanlıkları bir anda silmiyor; onlarla bir süre yan yana yaşıyor."\nBu parçadan çıkarılabilecek en kapsamlı yargı aşağıdakilerden hangisidir?', ['Yazıcılar, bilgisayarlardan daha kullanışlıdır.', 'Bilgisayarlar kâğıt tüketimini tamamen bitirmiştir.', 'Yeni teknolojiler, yerleşik alışkanlıkların yerini hemen almaz; bir süre onlarla birlikte var olur.', 'Ofislerde kâğıt kullanımı yasaklanmalıdır.', 'İnsanlar ekranda okumayı hiç sevmez.'], 2, 'Parçanın son cümlesi, örnekten genel bir sonuca varır: yeni araçlar eski alışkanlıkları hemen silmez, bir süre onlarla yan yana yaşar.', level: 3),
     Question('q_paragraf_125', '"Kimi eleştirmenler, yazarın son romanını \'fazla sade\' bularak küçümsedi. Oysa bu sadelik bir eksiklik değil, bilinçli bir tercih. Yazar, süsten arındırdığı cümlelerle okurun dikkatini dile değil, karakterlerin iç dünyasına yöneltiyor. Romanı bitirdiğinizde aklınızda tek bir parlak cümle kalmıyor belki ama karakterler uzun süre sizinle yaşıyor."\nBu parçada yazarın amacı aşağıdakilerden hangisidir?', ['Romanın dilinin çok süslü olduğunu eleştirmek', 'Romanın sade dilinin bir kusur değil, bilinçli bir anlatım tercihi olduğunu savunmak', 'Okurlara parlak cümleler içeren romanları önermek', 'Romanın konusunu ayrıntılı biçimde özetlemek', 'Eleştirmenlerin her zaman haklı olduğunu göstermek'], 1, 'Yazar, romanı "fazla sade" bulan eleştirmenlere karşı çıkarak sadeliğin karakterleri öne çıkaran bilinçli bir tercih olduğunu savunur.', level: 3),
   ]),
-  Topic(id: 'ses_bilgisi', title: 'Ses bilgisi', minutes: 5, summary: [
+  Topic(id: 'ses_bilgisi', title: 'Ses bilgisi', minutes: 5, source: 'Türkçe dil bilgisi', summary: [
     SummaryPart('Ünlü uyumları', 'Büyük ünlü uyumu: kalın ünlüden sonra kalın, inceden sonra ince ünlü gelir (kardeş uymaz). Küçük ünlü uyumu: düz ünlüden sonra düz; yuvarlaktan sonra ya düz-geniş (a, e) ya dar-yuvarlak (u, ü) gelir (avuç uymaz).'),
     SummaryPart('Ünsüz olayları', 'Ünsüz yumuşaması: p, ç, t, k ünlüyle başlayan ek alınca b, c, d, ğ/g olur (kitap → kitabı); tek heceli çoğu sözcükte olmaz (top → topu). Ünsüz benzeşmesi: sert ünsüzden (f, s, t, k, ç, ş, h, p) sonra c, d, g → ç, t, k (sınıfta).'),
     SummaryPart('Ünlü olayları', 'Ünlü düşmesi: ağız → ağzı, kayıp → kaybı. Ünlü daralması: -yor ekinden önce a/e → ı/i/u/ü (başlıyor). Ünsüz türemesi: his → hissetmek.'),
@@ -609,7 +609,7 @@ const subject_turkce = Subject(id: 'turkce', name: 'Türkçe', color: 0xFFF59E0B
     Question('q_ses_bilgisi_124', 'Aşağıdaki sözcüklerden hangisine "-ı/-i" eki getirildiğinde hiçbir ses olayı olmaz?', ['kayıt', 'kitap', 'his', 'kalem', 'ağız'], 3, '"Kalemi" sözcüğünde ses olayı yoktur; "ağzı" ünlü düşmesi, "hissi" türeme, "kaydı" düşme ve yumuşama, "kitabı" yumuşama içerir.', level: 3),
     Question('q_ses_bilgisi_125', 'Aşağıdaki cümlelerin hangisinde ünsüz türemesine uğramış bir sözcük vardır?', ['Ağzını açıp tek söz etmedi.', 'Annesine sıkıca sarıldı.', 'Toplantıda hakkını sonuna kadar savundu.', 'Sokakta saatlerce top oynadı.', 'Kitabını masaya bırakıp çıktı.'], 2, '"Hak" sözcüğü "hakkı" biçiminde ek alırken "k" ünsüzü ikileşmiştir.', level: 3),
   ]),
-  Topic(id: 'sozcuk_turleri', title: 'Sözcük türleri ve yapı', minutes: 6, summary: [
+  Topic(id: 'sozcuk_turleri', title: 'Sözcük türleri ve yapı', minutes: 6, source: 'Türkçe dil bilgisi', summary: [
     SummaryPart('İsim, sıfat, zarf', 'İsim varlıkları karşılar. Sıfat ismi niteler ya da belirtir (güzel gün). Zarf fiili, sıfatı ya da başka bir zarfı niteler (hızlı koştu).'),
     SummaryPart('Zamir, edat, bağlaç, ünlem', 'Zamir ismin yerini tutar (onu, bu, kim). Edat tek başına anlamı olmayan, ilgi kuran sözcüktür (için, gibi, kadar, ile). Bağlaç sözcükleri ya da cümleleri bağlar (ve, ama, hem...hem, de). Ünlem duygu bildirir (eyvah, ah).'),
     SummaryPart('Fiilimsiler', 'İsim-fiil: -ma, -ış, -mak. Sıfat-fiil: -an, -ası, -mez, -ar, -dik, -ecek, -miş (gelecek hafta). Zarf-fiil: -ip, -arak, -ınca, -madan (koşarak).'),
@@ -761,7 +761,7 @@ const subject_turkce = Subject(id: 'turkce', name: 'Türkçe', color: 0xFFF59E0B
     Question('q_sozcuk_turleri_124', 'Aşağıdaki cümlelerin hangisinde ünlem, şaşırma bildirmektedir?', ['Of, bu sıcak bunalttı!', 'Vay, ne kadar da büyümüşsün!', 'Hey, buraya bak!', 'Oh, sonunda eve vardık!', 'Ah, başım çok ağrıyor!'], 1, '"Vay" ünlemi burada beklenmedik bir durum karşısındaki şaşkınlığı bildirir.', level: 1),
     Question('q_sozcuk_turleri_125', 'Aşağıdaki cümlelerin hangisinde ad, ek eylem almadan yüklem olmuştur?', ['En sevdiğim renk maviydi.', 'Mavi gökyüzünü izledik.', 'Mavi renk sakinleştirir.', 'En sevdiğim renk mavi.', 'Maviyi çok severim.'], 3, '"Mavi" sözcüğü ek eylem almadan cümlenin yüklemi olmuştur; bu bir ad cümlesidir.'),
   ]),
-  Topic(id: 'cumle_ogeleri', title: 'Cümlenin ögeleri', minutes: 5, summary: [
+  Topic(id: 'cumle_ogeleri', title: 'Cümlenin ögeleri', minutes: 5, source: 'Türkçe dil bilgisi', summary: [
     SummaryPart('Yüklem ve özne', 'Yüklem işi, oluşu ya da durumu bildirir; temel ögedir. Özne yükleme \'kim/ne?\' sorusuyla bulunur.'),
     SummaryPart('Nesne', 'Yükleme \'neyi, kimi?\' (belirtili) ya da \'ne?\' (belirtisiz) sorusuyla bulunur: kitabı (belirtili), yeni bir kazak (belirtisiz).'),
     SummaryPart('Tümleçler', 'Dolaylı tümleç (yer tamlayıcısı): -e, -de, -den hal eki alır, \'nereye, nerede, nereden, kime\' sorusuna cevap verir. Zarf tümleci: \'nasıl, ne zaman, niçin, ne kadar\' sorusuna cevap verir.'),
@@ -913,7 +913,7 @@ const subject_turkce = Subject(id: 'turkce', name: 'Türkçe', color: 0xFFF59E0B
     Question('q_cumle_ogeleri_124', '"Pazar günleri bütün aile kahvaltıda bir araya gelir." cümlesinin öznesi hangisidir?', ['Pazar günleri', 'bütün aile', 'aile', 'kahvaltıda', 'bir araya'], 1, '"Kim bir araya gelir?" sorusunun cevabı sıfatıyla birlikte "bütün aile"dir.', level: 1),
     Question('q_cumle_ogeleri_125', 'Aşağıdaki cümlelerin hangisinde dolaylı tümleç yüklemden sonra gelmiştir?', ['Geldi nihayet beklenen gün.', 'Döndü sonunda memleketine.', 'Okudu bütün kitapları.', 'Konuştu saatlerce.', 'Sonunda memleketine döndü.'], 1, 'Yüklemden sonra gelen "memleketine" sözü "nereye?" sorusunun cevabıdır; dolaylı tümleçtir.', level: 3),
   ]),
-  Topic(id: 'yazim_noktalama', title: 'Yazım ve noktalama', minutes: 5, summary: [
+  Topic(id: 'yazim_noktalama', title: 'Yazım ve noktalama', minutes: 5, source: 'TDK Yazım Kılavuzu', summary: [
     SummaryPart('de / ki / mi', 'Bağlaç olan \'de\' ve \'ki\' ile soru eki \'mi\' ayrı yazılır (ben de, duydum ki, gelecek misin). Hal eki -de ve sıfat yapan -ki bitişik yazılır (evde, evdeki). Kalıplaşmış \'sanki, oysaki, mademki, belki\' bitişiktir.'),
     SummaryPart('Büyük harf', 'Özel adlar büyük harfle başlar. Gün ve ay adları belirli bir tarih bildirmiyorsa küçük yazılır (salı günü gideceğiz; 29 Ekim 1923).'),
     SummaryPart('Sayılar ve kısaltmalar', 'Sayılar ayrı yazılır: on beş, yüz yirmi. Kısaltmaya gelen ek, kısaltmanın okunuşuna uyar: TBMM\'ye, TDK\'nin, NATO\'ya.'),
@@ -1066,7 +1066,7 @@ const subject_turkce = Subject(id: 'turkce', name: 'Türkçe', color: 0xFFF59E0B
     Question('q_yazim_noktalama_124', 'Aşağıdaki cümlelerin hangisinde virgül, ara sözü ayırmak için kullanılmıştır?', ['Evet, kardeşim okula başladı.', 'Kalem, defter, çanta aldık.', 'Kardeşim okula başladı, çok mutlu.', 'Kardeşim, bu yıl okula başladı.', 'Kardeşim, en küçüğümüz, bu yıl okula başladı.'], 4, '"En küçüğümüz" sözü "kardeşim" sözünü açıklayan ara sözdür ve iki virgülle ayrılmıştır.'),
     Question('q_yazim_noktalama_125', 'Spor giyiminde kullanılan aşağıdaki sözcüklerden hangisinin yazımı doğrudur?', ['eşovman', 'eşofman', 'eşofmen', 'eşortmen', 'eşortman'], 1, 'Doğru yazım "eşofman"dır.', level: 1),
   ]),
-  Topic(id: 'anlatim_bozuklugu', title: 'Anlatım bozuklukları', minutes: 5, summary: [
+  Topic(id: 'anlatim_bozuklugu', title: 'Anlatım bozuklukları', minutes: 5, source: 'Türkçe dil bilgisi', summary: [
     SummaryPart('Anlamsal bozukluklar', 'Gereksiz sözcük (yaklaşık ... civarında, geri iade), anlamca çelişen sözcükler (kesinlikle ... -ebilir), yanlış anlamda sözcük (etken / etkin), mantık hatası (iki kişiden \'en\' çalışkanı).'),
     SummaryPart('Yapısal bozukluklar', 'Özne-yüklem uyumsuzluğu (Ben ve kardeşim gittiler), ek eylem eksikliği (başarılı ve ödül kazanmış), nesne eksikliği (çocuklarına bakıyor ve seviyor), tamlama yanlışı (okulun bahçe ve sınıfları), ek yanlışlığı (sakıncalarından değinmedi).'),
     SummaryPart('Yöntem', 'Cümleyi iki parçaya ayırıp ortak kullanılan ögeyi her yükleme ayrı ayrı bağla; ek uyuşmuyorsa bozukluk vardır.'),

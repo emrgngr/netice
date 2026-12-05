@@ -1,0 +1,165 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+import '../core/content.dart';
+import '../core/mevzuat_kaynak.dart';
+import '../l10n/l10n.dart';
+import 'theme.dart';
+import 'widgets.dart';
+
+String _tarih(DateTime d) => '${d.day.toString().padLeft(2, '0')}.${d.month.toString().padLeft(2, '0')}.${d.year}';
+
+Future<void> openKanun(Kanun k) => launchUrl(k.url, mode: LaunchMode.externalApplication);
+
+/// Güncel mevzuat: uygulamanın dayandığı kanunlar, mevzuat.gov.tr'deki resmî
+/// metne bağlantı, son denetim tarihi ve yakında değişenler için rozet.
+class MevzuatScreen extends StatefulWidget {
+  /// Verilirse yalnız bu konuyla ilgili kanunlar üstte gösterilir.
+  final String? topicId;
+  const MevzuatScreen({super.key, this.topicId});
+
+  static void open(BuildContext context, {String? topicId}) =>
+      Navigator.of(context).push(MaterialPageRoute(builder: (_) => MevzuatScreen(topicId: topicId)));
+
+  @override
+  State<MevzuatScreen> createState() => _MevzuatScreenState();
+}
+
+class _MevzuatScreenState extends State<MevzuatScreen> {
+  @override
+  void initState() {
+    super.initState();
+    MevzuatIzleme.instance.load();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final ilgili = widget.topicId == null ? const <Kanun>[] : kanunlarOf(widget.topicId!);
+    final digerleri = [for (final k in kanunlar) if (!ilgili.contains(k)) k];
+    return Scaffold(
+      appBar: AppBar(title: Text(tr('Güncel mevzuat'))),
+      body: ListenableBuilder(
+        listenable: MevzuatIzleme.instance,
+        builder: (context, _) {
+          final iz = MevzuatIzleme.instance;
+          final son = iz.sonKontrol;
+          return PageBody(children: [
+            SCard(
+              color: c.btn,
+              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                const Icon(Icons.gavel_rounded, color: Colors.white, size: 32),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(tr('Resmî metin: mevzuat.gov.tr'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 17)),
+                    const SizedBox(height: 4),
+                    Text(
+                      tr('Kanunların her zaman güncel hâli Cumhurbaşkanlığı Mevzuat Bilgi Sistemi\'ndedir. Değişiklikleri her hafta denetliyoruz; değişen kanunlarla ilgili soruları gözden geçiriyoruz.'),
+                      style: TextStyle(color: Colors.white.withValues(alpha: .92), height: 1.35, fontSize: 13.5),
+                    ),
+                    if (son != null) ...[
+                      const SizedBox(height: 8),
+                      Text(tr('Son kontrol: {0}', [_tarih(son)]), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 13)),
+                    ],
+                  ]),
+                ),
+              ]),
+            ),
+            if (ilgili.isNotEmpty) ...[
+              SectionTitle(tr('Bu konuyla ilgili')),
+              for (final k in ilgili) _KanunCard(k: k),
+              SectionTitle(tr('Diğer kanunlar')),
+            ] else
+              const SizedBox(height: 14),
+            for (final k in digerleri) _KanunCard(k: k),
+          ]);
+        },
+      ),
+    );
+  }
+}
+
+class _KanunCard extends StatelessWidget {
+  final Kanun k;
+  const _KanunCard({required this.k});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final d = MevzuatIzleme.instance.of(k.id);
+    final degisti = d != null && d.yeniDegisti(DateTime.now());
+    final konular = [for (final id in k.konular) if (Content.topic(id) case final t?) t.title];
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: SCard(
+        padding: const EdgeInsets.all(14),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(k.ad, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5, color: c.ink)),
+                const SizedBox(height: 2),
+                Text(tr('Kanun no: {0}', [k.no]), style: TextStyle(color: c.sub, fontSize: 12.5)),
+              ]),
+            ),
+            if (degisti) ...[
+              const SizedBox(width: 8),
+              Pill(tr('Değişti'), icon: Icons.update_rounded, bg: c.btn, fg: Colors.white),
+            ],
+          ]),
+          if (konular.isNotEmpty) ...[
+            const SizedBox(height: 6),
+            Text(konular.join(' · '), maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3)),
+          ],
+          if (d != null) ...[
+            const SizedBox(height: 6),
+            Text(
+              [
+                if (d.sonKontrol case final t?) tr('Son kontrol: {0}', [_tarih(t)]),
+                if (degisti && d.sonDegisim != null) tr('Değişiklik: {0}', [_tarih(d.sonDegisim!)]),
+                if (!d.urlOk) tr('Son denetimde sayfa açılamadı'),
+              ].join(' · '),
+              style: TextStyle(color: d.urlOk ? c.mute : c.warn, fontSize: 12),
+            ),
+          ],
+          const SizedBox(height: 10),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: FilledButton.icon(
+              style: FilledButton.styleFrom(minimumSize: const Size(48, 40)),
+              onPressed: () => openKanun(k),
+              icon: const Icon(Icons.open_in_new_rounded, size: 18),
+              label: Text(tr('mevzuat.gov.tr\'de aç')),
+            ),
+          ),
+        ]),
+      ),
+    );
+  }
+}
+
+/// Konu ekranında küçük "Resmî metin: mevzuat.gov.tr" bağlantısı. Konuyla
+/// ilgili kanun yoksa yer kaplamaz. Tek kanun varsa doğrudan açar.
+class MevzuatLinkChip extends StatelessWidget {
+  final String topicId;
+  const MevzuatLinkChip({super.key, required this.topicId});
+
+  @override
+  Widget build(BuildContext context) {
+    final ks = kanunlarOf(topicId);
+    if (ks.isEmpty) return const SizedBox.shrink();
+    final c = context.c;
+    return ActionChip(
+      avatar: Icon(Icons.gavel_rounded, size: 16, color: c.em),
+      label: Text(
+        ks.length == 1 ? '${tr('Resmî metin: mevzuat.gov.tr')} · ${ks.first.kisa}' : tr('Resmî metin: mevzuat.gov.tr'),
+        style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: c.dark ? Colors.white : c.em),
+      ),
+      backgroundColor: c.emSoft,
+      side: BorderSide.none,
+      shape: const StadiumBorder(),
+      onPressed: () => ks.length == 1 ? openKanun(ks.first) : MevzuatScreen.open(context, topicId: topicId),
+    );
+  }
+}

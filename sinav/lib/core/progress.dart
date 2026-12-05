@@ -177,6 +177,10 @@ class Progress extends ChangeNotifier {
   final Map<String, String> badges = {}; // rozet → kazanıldığı gün
   final Map<String, Set<String>> checklist = {}; // sınav → işaretli maddeler
   final Set<String> reported = {};
+
+  /// "Bildirdiklerim": hata bildirilen sorular (en yeni sonda). Yalnız cihazda
+  /// tutulur; bildirilen soru gizlenmez.
+  final List<QuestionReport> reports = [];
   final Set<String> dailyPacks = {}; // günlük paket tamamlanan günler
   final Map<String, int> studyHours = {}; // saat (0–23) → çalışma olayı sayısı (akıllı hatırlatma saati)
   final Set<String> wordsKnown = {}; // kelime oyunlarında bilinen kelimeler
@@ -540,8 +544,16 @@ class Progress extends ChangeNotifier {
     _changed();
   }
 
-  void report(String qid) {
+  void report(String qid, {String reason = '', String note = '', DateTime? at}) {
     reported.add(qid);
+    if (reason.isNotEmpty || note.isNotEmpty) {
+      reports.add(QuestionReport(qid: qid, reason: reason, note: note, date: at ?? DateTime.now()));
+    }
+    _changed();
+  }
+
+  void removeReport(QuestionReport r) {
+    reports.remove(r);
     _changed();
   }
 
@@ -773,6 +785,7 @@ class Progress extends ChangeNotifier {
         'badges': badges,
         'checklist': {for (final e in checklist.entries) e.key: e.value.toList()},
         'reported': reported.toList(),
+        'reports': [for (final r in reports) r.toJson()],
         'packs': dailyPacks.toList(),
         'duels': duelsPlayed,
         'duelsWon': duelsWon,
@@ -877,6 +890,12 @@ class Progress extends ChangeNotifier {
     reported
       ..clear()
       ..addAll(strs(m['reported']));
+    reports
+      ..clear()
+      ..addAll([
+        for (final r in (m['reports'] as List?) ?? const [])
+          if (r is Map) QuestionReport.fromJson(r),
+      ]);
     dailyPacks
       ..clear()
       ..addAll(strs(m['packs']));
@@ -895,3 +914,21 @@ class Progress extends ChangeNotifier {
 const splashTunes = ['enerjik', 'sinematik', 'piyano', 'kristal', 'klasik'];
 
 String splashTuneAsset(String tune) => 'sounds/acilis_${tune == 'klasik' ? 'sinav' : tune}.mp3';
+
+/// Kullanıcının hata bildirdiği bir soru (cihazda saklanır).
+class QuestionReport {
+  final String qid;
+  final String reason;
+  final String note;
+  final DateTime date;
+  const QuestionReport({required this.qid, required this.reason, this.note = '', required this.date});
+
+  Map<String, Object> toJson() => {'q': qid, 'r': reason, 'n': note, 'd': date.toIso8601String()};
+
+  factory QuestionReport.fromJson(Map m) => QuestionReport(
+        qid: '${m['q'] ?? ''}',
+        reason: '${m['r'] ?? ''}',
+        note: '${m['n'] ?? ''}',
+        date: DateTime.tryParse('${m['d']}') ?? DateTime.fromMillisecondsSinceEpoch(0),
+      );
+}

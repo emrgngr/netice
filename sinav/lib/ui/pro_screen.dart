@@ -1,0 +1,169 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+import '../core/pro.dart';
+import '../l10n/l10n.dart';
+import 'theme.dart';
+import 'widgets.dart';
+
+/// Netice Sınav Pro ekranı: özellikler, planlar ve satın alma.
+/// Satış kapalıyken planlar fiyatsız tanıtılır ve "Yakında" notu çıkar.
+class ProScreen extends StatelessWidget {
+  const ProScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final pro = SinavPro.instance;
+    return ListenableBuilder(
+      listenable: pro,
+      builder: (context, _) {
+        final c = context.c;
+        final active = pro.plan;
+        return Scaffold(
+          appBar: AppBar(title: Text(tr('Netice Sınav Pro'))),
+          body: PageBody(children: [
+            Container(
+              padding: const EdgeInsets.all(18),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(22),
+                gradient: LinearGradient(colors: [c.btn, c.em], begin: Alignment.topLeft, end: Alignment.bottomRight),
+              ),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                const Icon(Icons.workspace_premium_rounded, color: Colors.white, size: 34),
+                const SizedBox(height: 8),
+                Text(active != null ? tr('Pro açık: {0}', [active.title]) : tr('Reklamsız çalış, yapay zekâdan daha çok yararlan'),
+                    style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w900, height: 1.25)),
+                const SizedBox(height: 6),
+                Text(tr('Sorular, özetler, denemeler ve tüm bölümler herkese ücretsiz. Pro reklamları kaldırır ve yapay zekâ hakkını artırır.'),
+                    style: const TextStyle(color: Colors.white, height: 1.45)),
+              ]),
+            ),
+            const SizedBox(height: 14),
+            for (final f in ProFeature.all)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: SCard(
+                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+                  child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Icon(Icons.check_circle_rounded, color: c.good),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        Text(f.title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                        Text(f.detail, style: TextStyle(color: c.sub, height: 1.4)),
+                      ]),
+                    ),
+                  ]),
+                ),
+              ),
+            const SizedBox(height: 6),
+            SectionTitle(tr('Planlar')),
+            for (final p in ProPlan.values) _PlanCard(plan: p, active: active == p),
+            if (!pro.salesOpen)
+              Padding(
+                padding: const EdgeInsets.only(top: 4, bottom: 8),
+                child: SCard(
+                  padding: const EdgeInsets.all(14),
+                  child: Row(children: [
+                    Icon(Icons.schedule_rounded, color: c.accInk),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Text(
+                        SinavPro.platformSupported
+                            ? tr('Pro satışı çok yakında açılacak. Açıldığında bu ekrandan tek dokunuşla alabileceksin.')
+                            : tr('Bu cihazda Pro satışı çok yakında. Şimdilik telefonundan alabilirsin.'),
+                        style: TextStyle(color: c.ink, height: 1.4),
+                      ),
+                    ),
+                  ]),
+                ),
+              ),
+            if (pro.message != null)
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 6),
+                child: Text(pro.message!, textAlign: TextAlign.center, style: TextStyle(color: c.ink, fontWeight: FontWeight.w700)),
+              ),
+            if (SinavPro.platformSupported) ...[
+              const SizedBox(height: 6),
+              Wrap(alignment: WrapAlignment.center, spacing: 8, children: [
+                TextButton(onPressed: pro.restore, child: Text(tr('Satın alımları geri yükle'))),
+                if (active != null)
+                  TextButton(
+                    onPressed: () => launchUrl(Uri.parse(pro.manageUrl), mode: LaunchMode.externalApplication),
+                    child: Text(tr('Aboneliği yönet')),
+                  ),
+              ]),
+            ],
+            const SizedBox(height: 6),
+            Text(
+              tr('Abonelik, dönem bitmeden en az 24 saat önce iptal edilmezse kendiliğinden yenilenir. İptal ve plan değişikliği mağazadaki hesap ayarlarından yapılır. Hesap gerekmez; verilerin cihazında kalır.'),
+              textAlign: TextAlign.center,
+              style: TextStyle(color: c.mute, fontSize: 12, height: 1.4),
+            ),
+            const SizedBox(height: 8),
+            Wrap(alignment: WrapAlignment.center, spacing: 8, children: [
+              TextButton(
+                onPressed: () => launchUrl(Uri.parse('https://www.neticeoptik.com/sinav-gizlilik'), mode: LaunchMode.externalApplication),
+                child: Text(tr('Gizlilik')),
+              ),
+              TextButton(
+                onPressed: () => launchUrl(Uri.parse('https://www.apple.com/legal/internet-services/itunes/dev/stdeula/'), mode: LaunchMode.externalApplication),
+                child: Text(tr('Kullanım koşulları')),
+              ),
+            ]),
+          ]),
+        );
+      },
+    );
+  }
+}
+
+class _PlanCard extends StatelessWidget {
+  final ProPlan plan;
+  final bool active;
+  const _PlanCard({required this.plan, required this.active});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final pro = SinavPro.instance;
+    final best = plan == ProPlan.yearly;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: SCard(
+        padding: const EdgeInsets.all(14),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            Expanded(child: Text(plan.title, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: c.ink))),
+            if (best && !active)
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                decoration: BoxDecoration(color: c.btn, borderRadius: BorderRadius.circular(20)),
+                child: Text(tr('En avantajlı'), style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w800)),
+              ),
+            if (active)
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                decoration: BoxDecoration(color: c.btn, borderRadius: BorderRadius.circular(20)),
+                child: Text(tr('Etkin'), style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w800)),
+              ),
+          ]),
+          const SizedBox(height: 4),
+          if (pro.salesOpen) Text(pro.priceOf(plan), style: TextStyle(fontWeight: FontWeight.w900, fontSize: 20, color: c.accInk)),
+          Text(plan.note, style: TextStyle(color: c.sub, height: 1.4)),
+          if (pro.salesOpen && !active) ...[
+            const SizedBox(height: 10),
+            SizedBox(
+              width: double.infinity,
+              child: FilledButton(
+                style: FilledButton.styleFrom(backgroundColor: c.btn, foregroundColor: Colors.white),
+                onPressed: pro.busy ? null : () => pro.buy(plan),
+                child: Text(tr('Pro\'ya geç')),
+              ),
+            ),
+          ],
+        ]),
+      ),
+    );
+  }
+}
