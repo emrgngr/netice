@@ -311,6 +311,14 @@ def ring(frame, box, t, label=None):
         pill(frame, lx, ly, label, fnt, BTN, a=la, pad=(26, 4), scale=0.8 + 0.2 * ease_back(la))
 
 
+def rozet(frame, x, y, s, t, anchor='mm'):
+    """Yenilik rozeti (ör. 'YENİ SÜRÜM 1.0.1'): zümrüt zemin, beyaz yazı."""
+    a = ease_back((t - 0.25) / 0.45)
+    if a > 0:
+        pill(frame, x, y, s, F('bebas', 46 if VERT else 38), BTN, fg=INK, a=clamp(a), pad=(26, 8), anchor=anchor,
+             scale=0.7 + 0.3 * a)
+
+
 def check(frame, x, y, r, a):
     lay = Image.new('RGBA', frame.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
@@ -466,6 +474,8 @@ def scene_vertical_screen(frame, seg, t):
     sc = seg.sc
     if sc.get('manset'):
         # Manşet: iki satır, ikincisi turkuaz.
+        if sc.get('rozet'):
+            rozet(frame, W / 2, 192, sc['rozet'], t)
         lines = sc['manset'].split('\n')
         fnt = F('anton', 120)
         for i, ln in enumerate(lines):
@@ -501,6 +511,8 @@ def scene_pc(frame, seg, t):
         pill(frame, W / 2, 70, f'BÖLÜM {seg.chapter_no} · {ch["baslik"].upper()}', F('bebas', 36), (45, 212, 191, 40),
              fg=TEAL2, a=k, pad=(22, 6))
     if sc.get('manset'):
+        if sc.get('rozet'):
+            rozet(frame, 60, 152, sc['rozet'], t, anchor='lm')
         parts = sc['manset'].split('\n')
         fnt = F('anton', 72)
         d = ImageDraw.Draw(frame)
@@ -515,7 +527,8 @@ def scene_pc(frame, seg, t):
     draw_phone(frame, seg, t, W / 2, 150, 1120)
 
 
-EXAMS = ['KPSS', 'YKS', 'YDS', 'YÖKDİL', 'ALES', 'DGS', 'LGS', 'Ehliyet', 'TUS', 'DUS', 'ÖABT', 'HMGS', 'EKPSS']
+EXAMS = ['KPSS', 'YKS', 'YDS', 'YÖKDİL', 'ALES', 'DGS', 'LGS', 'Ehliyet', 'TUS', 'DUS', 'ÖABT', 'HMGS', 'EKPSS',
+         'Polis Akademisi', 'Jandarma', 'MSÜ']
 
 
 def scene_cover(frame, seg, t):
@@ -529,6 +542,8 @@ def scene_cover(frame, seg, t):
         frame.alpha_composite(im, (round(W / 2 - im.width / 2), round(H * (0.30 if VERT else 0.28) - im.height / 2)))
     k2 = ease_out((t - 0.6) / 0.6)
     text(frame, (W / 2, H * (0.30 if VERT else 0.28) + 190), 'Tanıtım ve kullanım rehberi', F('serif', 64), TEAL2, a=k2, anchor='mm')
+    # Sürüm rozeti: 10.000+ özgün soru.
+    rozet(frame, W / 2, H * (0.30 if VERT else 0.28) - (230 if VERT else 190), 'SÜRÜM 1.0.1 · 10.000+ ÖZGÜN SORU', t - 0.4)
     # Sınav etiketleri sırayla belirir.
     fnt = F('bold', 36)
     d = ImageDraw.Draw(frame)

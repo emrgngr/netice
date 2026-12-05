@@ -345,12 +345,12 @@ void main() {
       p.finishOnboarding(selected: ['guv_polis_akademisi', 'guv_jsga', 'guv_msu', 'kpss_lisans'], active: 'guv_polis_akademisi', target: 80, goal: 40, name: 'Deniz');
       final now = DateTime.now();
       p.updateSecurity((s) {
-        s.targets['parkur'] = 85000;
+        s.targets['parkur'] = 85;
         for (final (i, ms) in [99800, 96400, 93100, 91200, 88700, 86900].indexed) {
           s.logs.add(FitnessLog(date: now.subtract(Duration(days: 30 - i * 5)), kind: 'parkur', ms: ms));
         }
         for (final (i, v) in [3, 4, 4, 5].indexed) {
-          s.ratings.add(InterviewRating(date: now.subtract(Duration(days: 8 - i * 2)), questionId: 'q$i', score: v, seconds: 70 + i * 10));
+          s.ratings.add(InterviewRating(date: now.subtract(Duration(days: 8 - i * 2)), questionId: 'k${i + 1}', score: v, seconds: 70 + i * 10));
         }
         s.shift = '12/36';
         final d = now.subtract(const Duration(days: 1));
@@ -413,6 +413,14 @@ void main() {
         final l = demoProgress()..setActiveExam('lgs');
         await shot(tester, app(l, night, const Shell()), size, '${d}_78_lgs_dersler_$m', then: () async {
           await tester.tap(find.text(tr('Çalış')).last);
+          await tester.pump(const Duration(milliseconds: 600));
+          final fen = find.text('Fen Bilimleri');
+          if (fen.evaluate().isEmpty) {
+            await tester.scrollUntilVisible(fen, 300, scrollable: find.byType(Scrollable).first);
+          }
+          await tester.ensureVisible(fen.first);
+          await tester.drag(find.byType(Scrollable).first, const Offset(0, 120));
+          await tester.pump(const Duration(milliseconds: 600));
         });
       }
     }
