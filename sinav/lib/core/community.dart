@@ -12,6 +12,7 @@ import 'package:http/http.dart' as http;
 
 import '../l10n/l10n.dart';
 import 'content.dart';
+import 'mevzuat.dart';
 import 'models.dart';
 import 'progress.dart';
 
@@ -92,7 +93,7 @@ class Community {
   // --------------------------------------------------------------- Deneme
   /// Bu haftanın Türkiye geneli denemesi: herkes aynı soruları alır (hafta + sınav tohumlu).
   static List<Question> weeklyMock(String examId, {DateTime? now}) {
-    final all = Content.questionsOf(examId);
+    final all = validQuestions(Content.questionsOf(examId));
     if (all.isEmpty) return const [];
     final w = isoWeek(now ?? DateTime.now());
     // Sabit tohum (String.hashCode sürümden sürüme değişebilir): sınav + hafta harfleri.

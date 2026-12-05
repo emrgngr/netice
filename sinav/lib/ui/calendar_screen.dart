@@ -25,6 +25,9 @@ class CalendarScreen extends StatelessWidget {
     ));
   }
 
+  /// Etkinlikleri .ics olarak paylaşır (takvim uygulaması hatırlatıcıyla ekler).
+  static Future<void> share(BuildContext context, String name, List<CalEvent> events) => _share(context, name, events);
+
   static Future<DateTime?> _pick(BuildContext context, DateTime? init) => showDatePicker(
         context: context,
         initialDate: init ?? DateTime.now(),

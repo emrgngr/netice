@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
-import '../core/models.dart';
+import '../core/mevzuat.dart';
 import 'ai_screens.dart';
 import 'hap_screen.dart';
 import 'quiz_screen.dart';
@@ -22,10 +22,10 @@ class NotebookScreen extends StatelessWidget {
     final p = ProgressScope.of(context);
     final c = context.c;
     final topicIds = Content.topicsOf(p.activeExam).map((t) => t.id).toSet();
-    final wrong = <Question>[
+    final wrong = validQuestions([
       for (final id in p.wrongBook.keys)
         if (Content.question(id) case final q? when topicIds.contains(Content.topicOfQuestion(id)?.id)) q,
-    ];
+    ]);
     final haps = Content.hapsOf(p.activeExam).where((h) => p.seenHaps.contains(h.id) && !p.knownHaps.contains(h.id)).toList();
 
     return Scaffold(

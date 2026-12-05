@@ -6,7 +6,7 @@ library;
 class Exam {
   final String id;
   final String name;
-  final String group; // Kamu, Dil, Lisansüstü, Üniversite, Lise, Sürücü, Sağlık
+  final String group; // Kamu, Dil, Lisansüstü, Üniversite, Lise, Sürücü, Sağlık, Güvenlik
   final String detail;
   final int questionCount;
   final int minutes;
@@ -28,6 +28,9 @@ class Exam {
   });
 
   bool get hasContent => subjectIds.isNotEmpty;
+
+  /// Hazırlık girişi (güvenlik/askerî): soru sayısı ve süre resmî değil, uygulamanın deneme boyutu.
+  bool get prep => group == 'Güvenlik';
 }
 
 /// Ders (Tarih, Coğrafya, Grammar...).

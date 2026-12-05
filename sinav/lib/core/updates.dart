@@ -1,0 +1,208 @@
+import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart' show WidgetsBinding, WidgetsBindingObserver, AppLifecycleState;
+import 'package:http/http.dart' as http;
+import 'package:url_launcher/url_launcher.dart';
+
+import '../l10n/l10n.dart';
+
+/// Güncellemeleri kullanıcıya duyurma (Netice'deki sistemin aynısı):
+/// * "Bu sürümde yenilikler" penceresi: yeni sürüm ilk açıldığında [releaseNotes]
+///   listesindeki maddeler bir kez gösterilir.
+/// * "Yeni sürüm hazır" kartı: mağazada daha yeni sürüm varsa ana sayfada çıkar.
+///   Son sürüm `reklamlar` dalındaki surum/sinav.json dosyasından okunur
+///   ("Sınav sürümünü duyur" iş akışı yazar); internet yoksa sessizce atlanır.
+
+/// Uygulamanın sürümü: pubspec.yaml'daki `version` ile aynı tutulur.
+const appVersion = '1.0.1';
+
+/// Mağaza ve indirme sayfaları.
+const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.netice.sinav';
+const websiteUrl = 'https://www.neticeoptik.com/sinav';
+
+/// Bir sürümün yenilik maddesi. [platforms] boşsa her yerde gösterilir;
+/// doluysa yalnız o platformlarda (android, ios, windows, macos).
+class ReleaseItem {
+  final String text;
+  final Set<String> platforms;
+  const ReleaseItem(this.text, [this.platforms = const {}]);
+  bool get forThisPlatform => platforms.isEmpty || platforms.contains(currentPlatform);
+}
+
+class ReleaseNote {
+  final String version;
+  final List<ReleaseItem> items;
+  const ReleaseNote(this.version, this.items);
+}
+
+String get currentPlatform => kIsWeb
+    ? 'web'
+    : Platform.isAndroid
+        ? 'android'
+        : Platform.isIOS
+            ? 'ios'
+            : Platform.isMacOS
+                ? 'macos'
+                : Platform.isWindows
+                    ? 'windows'
+                    : 'linux';
+
+/// Yeni sürüm çıkarken buraya en üste bir giriş eklenir ve [appVersion] ile
+/// pubspec.yaml'daki sürüm birlikte artırılır. Metinler Türkçe yazılır, tr() ile çevrilir.
+List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.1', [
+        ReleaseItem(tr('Soru sayısı 8.000\'i aştı: KPSS Tarih, Türkçe, Coğrafya ve Vatandaşlık\'ta yaklaşık 1.000\'er soru.')),
+        ReleaseItem(tr('LGS için Fen Bilimleri, İnkılap Tarihi ve Din Kültürü dersleri.')),
+        ReleaseItem(tr('Güvenlik ve Askerî bölümü: polis, jandarma, sahil güvenlik, TSK ve diğer güvenlik kadroları için 17 sınav; Kolluk Meslek Bilgisi, Askerî Genel Bilgiler, Misyon Koruma, Mülakat ve Fiziki Yeterlilik dersleri.')),
+        ReleaseItem(tr('Fiziki yeterlilik kronometresi, mülakat provası, nöbet modu ve terfi takvimi.')),
+        ReleaseItem(tr('Düello kodları tüm sınavlarda çalışır.')),
+      ]),
+      ReleaseNote('1.0.0', [
+        ReleaseItem(tr('KPSS, YDS, YÖKDİL, ALES, DGS, YKS, ehliyet ve diğer sınavlar için konu özeti, hap bilgi ve soru.')),
+        ReleaseItem(tr('Süreli denemeler, zayıf konu radarı, yanlış defteri ve günlük 5 dakikalık paket.')),
+        ReleaseItem(tr('Konuları podcast olarak dinle, arkadaşınla düello yap, Türkiye geneli denemeye katıl.')),
+        ReleaseItem(tr('Mevzuat değişince ana sayfada bilgi kartı çıkar; geçerliliğini yitiren sorular kaldırılır.')),
+      ]),
+    ];
+
+/// "1.2.10" > "1.2.9" karşılaştırması (sayı sayı).
+int compareVersions(String a, String b) {
+  List<int> parts(String v) => [for (final p in v.split('+').first.split('.')) int.tryParse(p.trim()) ?? 0];
+  final x = parts(a), y = parts(b);
+  for (var i = 0; i < 3; i++) {
+    final d = (i < x.length ? x[i] : 0) - (i < y.length ? y[i] : 0);
+    if (d != 0) return d.sign;
+  }
+  return 0;
+}
+
+/// [from] sürümünden sonra gelen ve [to] dahil sürümlerin bu platforma ait maddeleri.
+List<ReleaseItem> notesBetween(String from, String to, [List<ReleaseNote>? notes]) => [
+      for (final n in notes ?? releaseNotes())
+        if (compareVersions(n.version, from) > 0 && compareVersions(n.version, to) <= 0)
+          for (final i in n.items)
+            if (i.forThisPlatform) i,
+    ];
+
+class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
+  UpdateService._();
+  static final instance = UpdateService._();
+
+  static const feedUrl = 'https://raw.githubusercontent.com/emrgngr/netice/reklamlar/surum/sinav.json';
+
+  /// Mağazadaki en yeni sürüm (bu platform için); bilinmiyorsa null.
+  String? latest;
+
+  /// Sürüm dosyasında verilen mağaza bağlantıları ("linkler": {"ios": "https://…"}).
+  Map<String, String> links = const {};
+
+  Object? _rawNotes;
+  Map<String, List<ReleaseItem>>? _debugNotes;
+
+  /// Sürüm dosyasındaki yenilik maddeleri: sürüm → maddeler (etkin dilde).
+  Map<String, List<ReleaseItem>> get remoteNotes => _debugNotes ?? parseRemoteNotes(_rawNotes, L10n.code);
+
+  /// Testler ve önizleme için.
+  void debugSetLatest(String? v, {Map<String, List<ReleaseItem>>? notes}) {
+    latest = v;
+    _debugNotes = notes;
+    notifyListeners();
+  }
+
+  bool get updateAvailable => latest != null && compareVersions(latest!, appVersion) > 0;
+
+  /// Bu cihazdaki sürümden sonra gelen yenilikler (en yeni önce, bu platform için).
+  List<ReleaseItem> get pendingNotes {
+    final out = <ReleaseItem>[];
+    final versions = remoteNotes.keys.toList()..sort((a, b) => compareVersions(b, a));
+    for (final v in versions) {
+      if (compareVersions(v, appVersion) <= 0) continue;
+      if (latest != null && compareVersions(v, latest!) > 0) continue;
+      out.addAll(remoteNotes[v]!.where((i) => i.forThisPlatform));
+    }
+    return out;
+  }
+
+  /// Güncellemenin yapılacağı yer: mağaza sayfası; bilinmiyorsa uygulamanın sayfası.
+  String get updateUrl {
+    final own = links[currentPlatform];
+    if (own != null && own.startsWith('https://')) return own;
+    return currentPlatform == 'android' ? playStoreUrl : websiteUrl;
+  }
+
+  Future<void> startUpdate() async {
+    try {
+      await launchUrl(Uri.parse(updateUrl), mode: LaunchMode.externalApplication);
+    } catch (_) {}
+  }
+
+  DateTime? _lastCheck;
+  Timer? _timer;
+  bool _observing = false;
+
+  /// Açılışta, uygulamaya her dönüşte ve açık kaldıkça 6 saatte bir denetler.
+  Future<void> check() async {
+    if (!_observing) {
+      _observing = true;
+      WidgetsBinding.instance.addObserver(this);
+      _timer = Timer.periodic(const Duration(hours: 6), (_) => check());
+    }
+    if (_lastCheck != null && DateTime.now().difference(_lastCheck!) < const Duration(hours: 1)) return;
+    _lastCheck = DateTime.now();
+    await _checkFeed();
+    notifyListeners();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed) check();
+  }
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    if (_observing) WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  Future<void> _checkFeed() async {
+    try {
+      final r = await http
+          .get(Uri.parse('$feedUrl?t=${DateTime.now().millisecondsSinceEpoch ~/ 3600000}'))
+          .timeout(const Duration(seconds: 8));
+      if (r.statusCode != 200) return;
+      final j = jsonDecode(utf8.decode(r.bodyBytes));
+      if (j is! Map) return;
+      final v = j[currentPlatform] ?? j['hepsi'];
+      latest = v is String && v.isNotEmpty ? v : null;
+      final l = j['linkler'];
+      links = {if (l is Map) for (final e in l.entries) if (e.value is String) '${e.key}': e.value as String};
+      _rawNotes = j['notlar'];
+    } catch (_) {
+      // İnternet yok: kart gösterilmez.
+    }
+  }
+}
+
+/// sinav.json içindeki "notlar": {"1.0.1": [{"p": ["ios"], "tr": "…", "en": "…"}]}
+/// Bu dilde çeviri yoksa İngilizce, o da yoksa Türkçe metin alınır.
+Map<String, List<ReleaseItem>> parseRemoteNotes(Object? raw, String lang) {
+  if (raw is! Map) return const {};
+  final out = <String, List<ReleaseItem>>{};
+  raw.forEach((version, list) {
+    if (version is! String || list is! List) return;
+    final items = <ReleaseItem>[];
+    for (final e in list) {
+      if (e is! Map) continue;
+      final text = e[lang] ?? e['en'] ?? e['tr'];
+      if (text is! String || text.isEmpty) continue;
+      final p = e['p'];
+      items.add(ReleaseItem(text, {if (p is List) ...p.whereType<String>()}));
+    }
+    if (items.isNotEmpty) out[version] = items;
+  });
+  return out;
+}

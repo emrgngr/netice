@@ -5,6 +5,13 @@ import 'cografya.g.dart';
 import 'vatandaslik.g.dart';
 import 'turkce.g.dart';
 import 'matematik.g.dart';
+import 'fen.g.dart';
+import 'inkilap.g.dart';
+import 'din.g.dart';
+import 'kolluk.g.dart';
+import 'askeri.g.dart';
+import 'misyon.g.dart';
+import 'mulakat.g.dart';
 import 'grammar.g.dart';
 import 'vocabulary.g.dart';
 import 'reading.g.dart';
@@ -24,6 +31,13 @@ const allSubjects = <Subject>[
   subject_vatandaslik,
   subject_turkce,
   subject_matematik,
+  subject_fen,
+  subject_inkilap,
+  subject_din,
+  subject_kolluk,
+  subject_askeri,
+  subject_misyon,
+  subject_mulakat,
   subject_grammar,
   subject_vocabulary,
   subject_reading,

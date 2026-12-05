@@ -10,6 +10,7 @@ import 'social_links.dart';
 import 'study_screen.dart';
 import 'tests_screen.dart';
 import 'theme.dart';
+import 'update_ui.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 
@@ -30,6 +31,15 @@ class _ShellState extends State<Shell> {
   late int tab = widget.initialTab;
 
   void go(int t) => setState(() => tab = t);
+
+  @override
+  void initState() {
+    super.initState();
+    // Yeni sürüm ilk açıldığında "Bu sürümde yenilikler" (bir kez).
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) maybeShowWhatsNew(context, ProgressScope.read(context));
+    });
+  }
 
   static List<(IconData, IconData, String)> get _items => [
     (Icons.home_outlined, Icons.home_rounded, tr('Ana sayfa')),

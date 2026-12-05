@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
+import '../core/mevzuat.dart';
 import 'exam_picker.dart';
 import 'library_screen.dart';
 import 'scope.dart';
@@ -84,7 +85,7 @@ class _TopicCard extends StatelessWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(t.title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15.5)),
             const SizedBox(height: 4),
-            Text(tr('{0} dk okuma · {1} hap bilgi · {2} soru', [t.minutes, t.haps.length, t.questions.length]), style: TextStyle(fontSize: 12.5, color: c.sub)),
+            Text(tr('{0} dk okuma · {1} hap bilgi · {2} soru', [t.minutes, t.haps.length, validQuestions(t.questions).length]), style: TextStyle(fontSize: 12.5, color: c.sub)),
           ]),
         ),
         if (rate != null)

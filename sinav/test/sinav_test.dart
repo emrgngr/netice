@@ -28,7 +28,30 @@ void main() {
       }
       for (final e in Content.exams) {
         for (final s in e.subjectIds) {
-          expect(Content.subjects.any((x) => x.id == s), isTrue);
+          // Yazımı süren dersler (kolluk, askeri...) içerik gelene kadar atlanır.
+          expect(Content.subjects.any((x) => x.id == s) || Content.pendingSubjectIds.contains(s), isTrue, reason: '${e.id}: $s');
+        }
+        expect(() => Content.subjectsOf(e.id), returnsNormally);
+      }
+    });
+
+    test('sınav kataloğu: kimlikler benzersiz, gruplar tanımlı', () {
+      final ids = Content.exams.map((e) => e.id).toList();
+      expect(ids.toSet().length, ids.length);
+      for (final e in Content.exams) {
+        expect(Content.groups, contains(e.group), reason: e.id);
+      }
+      final sec = Content.exams.where((e) => e.group == 'Güvenlik').toList();
+      expect(sec.length, greaterThanOrEqualTo(15));
+      for (final e in sec) {
+        expect(e.prep, isTrue);
+        expect(e.hasContent, isTrue);
+        expect(Content.subjectsOf(e.id), isNotEmpty, reason: e.id);
+      }
+      // İçeriği henüz gelmemiş ders kimliği çökmez, atlanır.
+      for (final e in sec) {
+        for (final s in Content.subjectsOf(e.id)) {
+          expect(e.subjectIds, contains(s.id));
         }
       }
     });
@@ -65,6 +88,43 @@ void main() {
       final broken = code.substring(0, 2) + (code[2] == 'A' ? 'B' : 'A') + code.substring(3);
       expect(Duel.parse(broken), isNull);
       expect(Duel.parse('XYZ'), isNull);
+    });
+
+    test('eski (v1) kod önceki gibi çözülür ve ilk 32 sınav için aynı üretilir', () {
+      // Eski algoritmayla (5 bit sınav) üretilmiş, daha önce paylaşılmış bir kod.
+      final old = Duel.parse('55SL-2J9P-2A')!;
+      expect(old.examId, Content.exams[3].id);
+      expect(old.seed, 123456);
+      expect(old.correct, 7);
+      expect(old.seconds, 245);
+      expect(Duel.parse('https://www.neticeoptik.com/duello?k=55SL-2J9P-2A')!.seed, 123456);
+      // İlk 32 sınavda yeni sürüm de bit bit aynı v1 kodunu üretir.
+      expect(Duel(examId: Content.exams[3].id, seed: 123456, correct: 7, seconds: 245).code, '55SL-2J9P-2A');
+    });
+
+    test('yeni (v2) kod katalogdaki son sınav için gidip gelir', () {
+      expect(Content.exams.length, greaterThan(32));
+      final last = Content.exams.last;
+      expect(last.hasContent, isTrue);
+      final d = Duel(examId: last.id, seed: 0xABCDE, correct: 9, seconds: 2047);
+      final code = d.code;
+      expect(code, matches(RegExp(r'^[0-9A-Z]{5}-[0-9A-Z]{5}-[0-9A-Z]{2}$')));
+      final back = Duel.parse(code)!;
+      expect(back.examId, last.id);
+      expect(back.seed, 0xABCDE);
+      expect(back.correct, 9);
+      expect(back.seconds, 2047);
+      expect(Duel.parse(d.link)!.examId, last.id);
+      expect(back.questions().map((q) => q.id), d.questions().map((q) => q.id));
+      // Her içerikli sınav kendi kimliğine geri döner (32. sınavdan sonrası dahil).
+      for (final e in Content.exams.where((e) => e.hasContent)) {
+        expect(Duel.parse(Duel.create(e.id).withResult(-1, 0).code)?.examId, e.id, reason: e.id);
+      }
+      // v2 alanı 4096 sınava kadar yer açar; 255. sıradaki sınav da kodlanabilir.
+      expect(d.encodeV2(255), isNot(d.encodeV2(64)));
+      // Bozuk v2 kodu reddedilir.
+      final broken = code.substring(0, 2) + (code[2] == 'A' ? 'B' : 'A') + code.substring(3);
+      expect(Duel.parse(broken), isNull);
     });
   });
 

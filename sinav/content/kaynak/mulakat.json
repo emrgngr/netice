@@ -1,0 +1,3027 @@
+{
+ "id": "mulakat",
+ "name": "Mülakat ve Fiziki Yeterlilik",
+ "color": "0xFFC2410C",
+ "topics": [
+  {
+   "id": "mul_hazirlik",
+   "title": "Mülakat türleri ve hazırlık",
+   "minutes": 7,
+   "summary": [
+    [
+     "Mülakat neden yapılır?",
+     "Polis Akademisi, polis okulları, Jandarma ve Sahil Güvenlik Akademisi, Millî Savunma Üniversitesi, astsubay, uzman çavuş/erbaş, bekçi, gümrük muhafaza ve infaz koruma alımlarında yazılı sınav ve fiziki testlerin yanında genellikle bir komisyon mülakatı yapılır. Mülakat; adayın kişiliğini, iletişim becerisini, muhakemesini ve mesleğe uygunluğunu ölçer. Görevdeki personel de terfi, kurs, görevde yükselme ve yurt dışı/misyon görevlendirmelerinde benzer mülakatlarla karşılaşır."
+    ],
+    [
+     "Mülakat türleri",
+     "Yapılandırılmış mülakatta tüm adaylara önceden belirlenmiş sorular sorulur ve cevaplar ortak ölçütlerle puanlanır; en adil ve tutarlı türdür. Yarı yapılandırılmış mülakatta temel sorular sabittir ama ek sorular sorulabilir. Yapılandırılmamış mülakat serbest sohbete dayanır. Kurul (panel) mülakatında adayı birden çok üyeden oluşan komisyon birlikte değerlendirir. Sözlü sınav ise daha çok bilgi düzeyini ölçer."
+    ],
+    [
+     "Davranışsal, durumsal ve stres mülakatı",
+     "Davranışsal sorular 'Ne yaptınız?' diye sorar ve yaşanmış bir olayı ister; geçmiş davranışın geleceği iyi yansıttığı varsayımına dayanır. Durumsal sorular 'Ne yapardınız?' diye varsayımsal bir senaryo sunar. Stres mülakatında komisyon bilerek baskı kurar; amaç adayın sakin kalıp duygularını yönetip yönetemediğini görmektir."
+    ],
+    [
+     "Değerlendirilen nitelikler",
+     "Kamu mülakatlarında sık kullanılan ölçütler şunlardır: bir konuyu kavrayıp özetleme, ifade yeteneği ve muhakeme gücü; liyakat, temsil kabiliyeti, tavır ve davranışlarının göreve uygunluğu; özgüven, ikna kabiliyeti ve inandırıcılık; genel yetenek ve genel kültür; bilimsel ve teknolojik gelişmelere açıklık. Her kurumun puanlama ağırlıkları ve ek ölçütleri kendi kılavuzunda yer alır."
+    ],
+    [
+     "Temel kavramlar",
+     "Temsil kabiliyeti, kurumu ve üniformayı toplum önünde tavır, söz ve görünüşle layıkıyla yansıtabilmektir. Liyakat, göreve gereken bilgi, beceri ve ahlaki niteliklere en uygun kişinin seçilmesidir. Özgüven, bilmediğini dürüstçe kabul edebilmeyi de içerir; başkalarını küçümsemek ve uydurmak ise kibrin işaretidir."
+    ],
+    [
+     "Hazırlık adımları",
+     "1) Güncel ilan ve kılavuzu okuyun: tarih, belge, kıyafet ve değerlendirme esasları her yıl değişebilir. 2) Kurumu tanıyın: görevleri, bağlı olduğu bakanlık, teşkilat yapısı ve değerleri. 3) Temel bilgileri tazeleyin: Anayasa'nın temel ilkeleri, Atatürk ilke ve inkılapları, güncel gelişmeler. 4) Kendinizi tanıyın: güçlü yönler, gelişim alanları, somut deneyim örnekleri. 5) Olası soruları listeleyip prova yapın; kayıt alıp izleyin ve geri bildirime göre düzeltin."
+    ],
+    [
+     "Kurumları tanıyın",
+     "Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı İçişleri Bakanlığına bağlıdır. Millî Savunma Üniversitesi Millî Savunma Bakanlığına bağlıdır. Gümrük muhafaza Ticaret Bakanlığı, infaz ve koruma memurları Adalet Bakanlığı teşkilatındadır. Misyon koruma görevi yurt dışındaki büyükelçilik ve konsoloslukların, personelinin güvenliğine yöneliktir."
+    ],
+    [
+     "Sık sorulan sorular",
+     "Kendinizi tanıtır mısınız? Neden bu meslek, neden bu kurum? Güçlü ve zayıf yönleriniz neler? Bir ekip/liderlik deneyiminizi anlatır mısınız? Baskı altında karar verdiğiniz bir an oldu mu? Mesleğin zorlukları nelerdir? Görevdeki personele ayrıca görev deneyimi, liderlik örnekleri ve (misyon görevlerinde) yabancı dil ve kültürlerarası iletişimle ilgili sorular yöneltilir."
+    ],
+    [
+     "Sınav günü ve sık hatalar",
+     "Belgeleri bir gün önceden hazırlayın, erken gidin, telefonu kapatın; bekleme alanında da gözlenebileceğinizi unutmayın. Kaçınılacaklar: ezber kalıp cevaplar, bilmediği soruda uydurmak, abartılı ya da gerçek dışı beyan, eski kurumu veya amiri kötülemek, söz kesmek, tutarsız cevaplar. Liyakate aykırı 'torpil' teklifleri hem etik dışıdır hem de çoğu zaman dolandırıcılıktır."
+    ]
+   ],
+   "mustKnow": [
+    "Yapılandırılmış mülakat: aynı sorular + ortak puanlama = en adil tür.",
+    "Davranışsal soru 'Ne yaptınız?', durumsal soru 'Ne yapardınız?'.",
+    "Kurul (panel) mülakatı: birden çok üyeden oluşan komisyon birlikte puanlar.",
+    "Temsil kabiliyeti: kurumu ve üniformayı layıkıyla temsil edebilme.",
+    "Liyakat: göreve en ehil kişinin seçilmesi.",
+    "Hazırlık kılavuzla başlar; şartlar her yıl değişebilir.",
+    "Jandarma, Sahil Güvenlik ve Emniyet İçişleri; MSÜ Millî Savunma; gümrük muhafaza Ticaret; infaz koruma Adalet Bakanlığı.",
+    "Bilmediğini dürüstçe söyle, uydurma; tutarlı ol."
+   ],
+   "haps": [
+    {
+     "f": "Yapılandırılmış mülakatın en önemli özelliği nedir?",
+     "b": "Tüm adaylara aynı, önceden belirlenmiş sorular sorulur ve aynı ölçütlerle puanlanır.",
+     "hot": true
+    },
+    {
+     "f": "Davranışsal ve durumsal soru farkı nedir?",
+     "b": "Davranışsal: 'Ne yaptınız?' (yaşanmış olay). Durumsal: 'Ne yapardınız?' (varsayımsal senaryo).",
+     "hot": true
+    },
+    {
+     "f": "Temsil kabiliyeti ne demektir?",
+     "b": "Kurumu ve üniformayı toplum önünde tavır, söz ve görünüşle layıkıyla temsil edebilme."
+    },
+    {
+     "f": "Stres mülakatının amacı nedir?",
+     "b": "Adayın baskı altında sakin kalıp duygularını yönetebildiğini görmek."
+    },
+    {
+     "f": "Mülakat hazırlığı nereden başlar?",
+     "b": "Kurumun güncel ilan ve kılavuzundan; tarih, belge, kıyafet ve ölçütler her yıl değişebilir.",
+     "hot": true
+    },
+    {
+     "f": "Misyon koruma görevinde öne çıkan nitelikler?",
+     "b": "Yabancı dil, kültürlerarası iletişim, temsil ve disiplin; kesin şartlar ilgili ilanda yer alır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Yapılandırılmış mülakatın temel özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Tüm adaylara önceden belirlenmiş sorular sorulur ve cevaplar ortak ölçütlerle puanlanır.",
+      "Her adayla serbest bir sohbet yapılır, soru listesi kullanılmaz.",
+      "Adaylar yalnızca yazılı olarak değerlendirilir.",
+      "Sorular adayın görünüşüne göre o anda belirlenir.",
+      "Adaylar birbirleriyle tartıştırılarak puanlanır."
+     ],
+     "a": 0,
+     "e": "Yapılandırılmış mülakatta sorular ve puanlama ölçütleri önceden belirlenir; bu da adaylar arasında adil karşılaştırma sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Adayın, birden fazla üyeden oluşan bir komisyon tarafından aynı anda değerlendirildiği mülakat türü hangisidir?",
+     "o": [
+      "Kurul (panel) mülakatı",
+      "Telefon ön görüşmesi",
+      "Bire bir serbest görüşme",
+      "Grup tartışması",
+      "Yazılı kompozisyon sınavı"
+     ],
+     "a": 0,
+     "e": "Kurul ya da panel mülakatında adayı birden çok komisyon üyesi birlikte dinler ve puanlar.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sorulardan hangisi davranışsal (geçmiş deneyime dayalı) mülakat sorusudur?",
+     "o": [
+      "Görevde rüşvet teklif edilse ne yapardınız?",
+      "Kurumumuzun kuruluş tarihi nedir?",
+      "Bir ekip arkadaşınızla anlaşmazlık yaşadığınız bir durumu ve bunu nasıl çözdüğünüzü anlatır mısınız?",
+      "Beş yıl sonra kendinizi nerede görüyorsunuz?",
+      "Anayasa'nın değiştirilemez maddeleri hangileridir?"
+     ],
+     "a": 2,
+     "e": "Davranışsal sorular adaydan yaşadığı gerçek bir olayı ve o olaydaki davranışını anlatmasını ister.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sorulardan hangisi durumsal (varsayımsal senaryoya dayalı) mülakat sorusudur?",
+     "o": [
+      "Lisede en çok hangi derse ilgi duydunuz?",
+      "Devriye sırasında yakın bir akrabanızın kural ihlali yaptığını görseniz ne yapardınız?",
+      "Daha önce bir ekipte liderlik yaptığınız bir örneği anlatır mısınız?",
+      "Geçen yıl yaşadığınız en zor durum neydi?",
+      "Hangi spor dallarıyla ilgilendiniz?"
+     ],
+     "a": 1,
+     "e": "Durumsal sorular 'Ne yapardınız?' biçiminde, henüz yaşanmamış bir olay karşısındaki muhakemeyi ölçer.",
+     "l": 2
+    },
+    {
+     "q": "Mülakatlarda sıkça değerlendirilen 'temsil kabiliyeti' kavramını en iyi açıklayan ifade hangisidir?",
+     "o": [
+      "Bir yabancı dili akıcı konuşabilme",
+      "Kurumu ve üniformayı toplum önünde tavır, söz ve görünüşüyle layıkıyla temsil edebilme",
+      "Fiziki parkuru en kısa sürede tamamlayabilme",
+      "Kurumun bütçesini hazırlayabilme",
+      "Toplantılarda en uzun konuşmayı yapabilme"
+     ],
+     "a": 1,
+     "e": "Temsil kabiliyeti, adayın kurumu dış dünyada saygın biçimde yansıtıp yansıtamayacağıyla ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Kamu personel seçiminde 'liyakat' ilkesi neyi ifade eder?",
+     "o": [
+      "Göreve en uzun süre başvuran kişinin alınmasını",
+      "Göreve, o görevin gerektirdiği bilgi, beceri ve ahlaki niteliklere en uygun kişinin getirilmesini",
+      "Adayların tanıdıklarına göre sıralanmasını",
+      "Tüm adayların kura ile seçilmesini",
+      "Yalnızca en yaşlı adayın tercih edilmesini"
+     ],
+     "a": 1,
+     "e": "Liyakat, ehliyet ve yeterliliğe dayalı seçim demektir; kayırma ve keyfîliğin karşıtıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir mülakat komisyonunun değerlendirmesi gereken nitelikler arasında yer almaz?",
+     "o": [
+      "Adayın ailesinin ekonomik durumu",
+      "İfade yeteneği ve muhakeme gücü",
+      "Temsil kabiliyeti",
+      "Özgüven ve inandırıcılık",
+      "Genel kültür"
+     ],
+     "a": 0,
+     "e": "Ailenin ekonomik durumu göreve yeterlilikle ilgili bir ölçüt değildir; diğerleri mülakatlarda sık kullanılan ölçütlerdir.",
+     "l": 1
+    },
+    {
+     "q": "'Bir konuyu kavrayıp özetleme' ölçütünde yüksek puan almayı en çok sağlayan davranış hangisidir?",
+     "o": [
+      "Soruyla ilgisi olmasa da bildiği her şeyi anlatmak",
+      "Cevaba başlamadan önce uzun süre susmak",
+      "Soruyu başka bir konuya bağlayıp oradan devam etmek",
+      "Yalnızca 'evet' ya da 'hayır' diyerek geçmek",
+      "Soruyu dikkatle dinleyip özünü yakalamak ve cevabı kısa, düzenli bir sırayla aktarmak"
+     ],
+     "a": 4,
+     "e": "Kavrama ve özetleme, sorunun özünü anlayıp gereksiz ayrıntıya boğmadan düzenli cevap vermekle gösterilir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki davranışlardan hangisi 'kibir' değil, sağlıklı bir özgüvenin göstergesidir?",
+     "o": [
+      "Bilmediği bir soruda 'Bu konuda kesin bilgim yok, araştırıp öğrenirim' diyebilmek",
+      "Komisyonun sorusunu gereksiz bulduğunu söylemek",
+      "Diğer adaylardan daha iyi olduğunu sürekli vurgulamak",
+      "Her soruya, bilmese bile kesin bir dille cevap uydurmak",
+      "Komisyon üyelerinin sözünü keserek düzeltmek"
+     ],
+     "a": 0,
+     "e": "Özgüvenli aday eksiğini dürüstçe kabul edip gelişmeye açık olduğunu gösterir; kibir ise başkalarını küçümsemek ve uydurmakla kendini belli eder.",
+     "l": 3
+    },
+    {
+     "q": "Mülakata hazırlanan bir adayın atması gereken ilk adım aşağıdakilerden hangisidir?",
+     "o": [
+      "Mülakat günü kılavuza bakmak",
+      "Sadece sosyal medyadaki yorumlara güvenmek",
+      "Geçen yılın şartlarının aynen geçerli olduğunu varsaymak",
+      "Hazırlığı mülakattan bir gün önceye bırakmak",
+      "Kurumun yayımladığı güncel ilan ve kılavuzu dikkatle okumak"
+     ],
+     "a": 4,
+     "e": "Tarih, belge, kıyafet ve değerlendirme esasları kılavuzda yer alır ve her yıl değişebilir; hazırlık oradan başlar.",
+     "l": 1
+    },
+    {
+     "q": "'Neden bu kurumu seçtiniz?' sorusuna hazırlanmanın en etkili yolu hangisidir?",
+     "o": [
+      "'İş garantisi olduğu için' demeyi planlamak",
+      "İnternetteki hazır bir cevabı ezberlemek",
+      "Başka kurumları kötüleyerek cevap vermek",
+      "Kurumun görevlerini ve değerlerini öğrenip kendi motivasyonunu bunlarla somut biçimde ilişkilendirmek",
+      "Soruya hazırlanmaya gerek olmadığını düşünmek"
+     ],
+     "a": 3,
+     "e": "Komisyon, adayın kurumu tanıyıp tanımadığını ve bu mesleği bilinçli seçip seçmediğini görmek ister.",
+     "l": 2
+    },
+    {
+     "q": "'Kısaca kendinizi tanıtır mısınız?' sorusuna verilecek cevap için en uygun yaklaşım hangisidir?",
+     "o": [
+      "Eğitim, göreve uygun deneyim ve mesleğe yönelme nedenini bir-iki dakikada düzenli olarak anlatmak",
+      "Doğumdan itibaren tüm hayat hikâyesini ayrıntılı anlatmak",
+      "Yalnızca adını ve memleketini söyleyip susmak",
+      "Özgeçmişte yazanları kelimesi kelimesine okumak",
+      "Aile bireylerinin meslekleri üzerine uzun konuşmak"
+     ],
+     "a": 0,
+     "e": "Bu soru kısa, düzenli ve mesleğe bağlanan bir tanıtım bekler; uzun ya da çok kısa cevaplar olumsuz izlenim bırakır.",
+     "l": 2
+    },
+    {
+     "q": "'Zayıf yönünüz nedir?' sorusuna hazırlanırken izlenecek en doğru yol hangisidir?",
+     "o": [
+      "Gerçek ama göreve engel olmayan bir yönü seçip onu geliştirmek için attığı somut adımları anlatmak",
+      "Hiçbir zayıf yönü olmadığını söylemek",
+      "Göreve doğrudan engel olacak ciddi bir kusurunu itiraf etmek",
+      "Soruyu cevapsız bırakmak",
+      "'Fazla mükemmeliyetçiyim' gibi kalıp bir cevabı ezberlemek"
+     ],
+     "a": 0,
+     "e": "Komisyon öz farkındalık ve gelişme isteğini görmek ister; dürüst, sınırlı ve gelişim odaklı cevap en iyisidir.",
+     "l": 2
+    },
+    {
+     "q": "Mülakat provasını kayda alıp izlemenin adaya en önemli katkısı hangisidir?",
+     "o": [
+      "Fark etmediği beden dili alışkanlıklarını ve dolgu sözcüklerini görüp düzeltebilmesi",
+      "Komisyonun soracağı soruları kesin olarak öğrenmesi",
+      "Mülakatta kayıt cihazı kullanma izni alması",
+      "Cevapları ezberleyip aynen tekrar edebilmesi",
+      "Fiziki yeterlilik süresini kısaltması"
+     ],
+     "a": 0,
+     "e": "Kayıt, kişinin kendini dışarıdan görmesini sağlar; 'ııı', 'yani' gibi sözcükler ve gergin hareketler bu sayede fark edilir.",
+     "l": 2
+    },
+    {
+     "q": "Mülakat günü bekleme salonunda adayın tutumuyla ilgili en doğru ifade hangisidir?",
+     "o": [
+      "Bekleme salonu değerlendirme dışı olduğundan yüksek sesle telefonla konuşulabilir.",
+      "Bekleme alanında da gözlenebileceği düşünülerek saygılı ve ölçülü davranılmalıdır.",
+      "Görevlilerle tartışmak adayın kararlılığını gösterir.",
+      "Diğer adaylara komisyon hakkında söylenti yaymak serbesttir.",
+      "Sıra beklerken görevlilerin uyarılarını dikkate almak gerekmez."
+     ],
+     "a": 1,
+     "e": "Mülakat sürecinin tamamı kurumu temsil eden bir ortamdır; görevlilere ve adaylara saygı her an önemlidir.",
+     "l": 1
+    },
+    {
+     "q": "Ezberlenmiş kalıp cevapların mülakattaki en önemli sakıncası nedir?",
+     "o": [
+      "Komisyonun adayı daha hızlı işe alması",
+      "Cevapların çok kısa kalması",
+      "Adayın ifade gücünü artırması",
+      "Mülakat süresinin uzaması",
+      "Soruya tam uymaması ve samimiyetsiz bir izlenim bırakması"
+     ],
+     "a": 4,
+     "e": "Komisyon üyeleri kalıp cevapları kolayca tanır; doğal ve soruya özgü cevaplar daha inandırıcıdır.",
+     "l": 2
+    },
+    {
+     "q": "Cevabını bilmediği bir bilgi sorusuyla karşılaşan aday için en doğru davranış hangisidir?",
+     "o": [
+      "Tahmine dayalı bir cevabı kesin bilgi gibi sunmak",
+      "Soruyu duymamış gibi davranmak",
+      "Sorunun mülakatla ilgisiz olduğunu söylemek",
+      "Komisyondan cevabı söylemesini istemek",
+      "Uydurmadan bilmediğini dürüstçe belirtmek, varsa konuyla ilgili bildiği kısmı kısaca söylemek"
+     ],
+     "a": 4,
+     "e": "Dürüstlük kolluk ve askeri personelde temel bir değerdir; uydurulan cevap güven kaybına yol açar.",
+     "l": 2
+    },
+    {
+     "q": "Görevdeki bir personelin terfi ya da kurs mülakatında en çok öne çıkarması gereken unsur hangisidir?",
+     "o": [
+      "Görevde yaşadığı somut olaylar, üstlendiği sorumluluklar ve bunlardan çıkardığı dersler",
+      "Lise yıllarındaki başarıları",
+      "Birim arkadaşlarının eksiklikleri",
+      "Görev yerinden duyduğu memnuniyetsizlikler",
+      "Daha önce girdiği sınavların puanları"
+     ],
+     "a": 0,
+     "e": "Görevdeki personelden beklenen, mesleki deneyimini ve liderlik potansiyelini somut örneklerle göstermesidir.",
+     "l": 2
+    },
+    {
+     "q": "Yurt dışındaki diplomatik temsilciliklerde misyon koruma görevine seçilecek personelin mülakatında, diğer görevlere göre daha belirgin biçimde öne çıkması beklenen nitelik hangisidir?",
+     "o": [
+      "Tarım makinesi kullanabilme",
+      "Yerel seçim mevzuatını bilme",
+      "Muhasebe programı kullanabilme",
+      "Uzun mesafe yüzme rekoru",
+      "Yabancı dil becerisi ve farklı kültürlerden insanlarla iletişim kurabilme"
+     ],
+     "a": 4,
+     "e": "Misyon koruma görevi yabancı bir ülkede yürütüldüğünden yabancı dil ve kültürlerarası iletişim öne çıkar; kesin şartlar ilgili ilanda belirtilir.",
+     "l": 2
+    },
+    {
+     "q": "Mülakata hazırlanan bir aday için aşağıdakilerden hangileri doğru bir hazırlık adımıdır?\nI. Güncel kılavuzu okumak\nII. Kurumun görev ve teşkilatını öğrenmek\nIII. Diğer adaylar hakkında söylenti toplamak",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Kılavuzu okumak ve kurumu tanımak hazırlığın temelidir; diğer adaylar hakkında söylenti toplamak hem yararsız hem etik dışıdır.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Stres mülakatı uygulamasında komisyonun asıl amacı genellikle nedir?",
+     "o": [
+      "Adayı mülakattan vazgeçirmek",
+      "Adayın bilgi düzeyini yazılı olarak ölçmek",
+      "Adayın fiziki dayanıklılığını test etmek",
+      "Adayla kişisel bir tartışma başlatmak",
+      "Adayın baskı altında sakin kalıp kalamadığını ve duygularını yönetip yönetemediğini görmek"
+     ],
+     "a": 4,
+     "e": "Kolluk ve askeri görevler baskı altında karar vermeyi gerektirir; stres mülakatı bu kapasiteyi gözlemler.",
+     "l": 2
+    },
+    {
+     "q": "Komisyon üyesi, adaya daha önce sorulan bir soruyu biraz farklı sözcüklerle yeniden soruyor. Bu durumda en doğru yaklaşım hangisidir?",
+     "o": [
+      "İlk cevabını tamamen değiştirerek komisyonu memnun etmeye çalışmak",
+      "Sorunun tekrar sorulmasına itiraz etmek",
+      "Bu kez cevap vermeyi reddetmek",
+      "Önceki cevabıyla tutarlı, dürüst ve sakin bir cevap vermek",
+      "İlk cevabının yanlış anlaşıldığını iddia edip konuyu kapatmak"
+     ],
+     "a": 3,
+     "e": "Tekrar sorular çoğu zaman cevapların tutarlılığını ölçer; dürüst aday her seferinde özünde aynı cevabı verir.",
+     "l": 3
+    },
+    {
+     "q": "Mülakata hazırlık sürecindeki aşağıdaki adımların en mantıklı sıralaması hangisidir?\nI. Olası soruları listeleyip cevap notları çıkarmak\nII. Kılavuzu ve kurumla ilgili bilgileri incelemek\nIII. Geri bildirime göre cevapları düzeltmek\nIV. Bir arkadaş ya da aynayla prova yapmak",
+     "o": [
+      "I - II - III - IV",
+      "II - I - IV - III",
+      "II - IV - I - III",
+      "IV - II - I - III",
+      "I - IV - II - III"
+     ],
+     "a": 1,
+     "e": "Önce kılavuz ve kurum incelenir, sonra olası sorular hazırlanır, prova yapılır ve alınan geri bildirime göre düzeltme yapılır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Yapılandırılmış mülakatın yapılandırılmamış mülakata göre en önemli üstünlüğü hangisidir?",
+     "o": [
+      "Komisyonun istediği soruyu istediği adaya sorabilmesi",
+      "Adayların aynı ölçütlerle karşılaştırılmasını sağlayarak daha adil ve tutarlı sonuç vermesi",
+      "Hiç hazırlık gerektirmemesi",
+      "Puanlama yapılmasını gereksiz kılması",
+      "Her adaya farklı süre tanınması"
+     ],
+     "a": 1,
+     "e": "Standart soru ve puanlama, değerlendiriciden kaynaklanan keyfîliği azaltır; bu yüzden güvenirliği daha yüksektir.",
+     "l": 2
+    },
+    {
+     "q": "'Tavır ve davranışlarının göreve uygunluğu' ölçütü en çok aşağıdakilerden hangisiyle ilgilidir?",
+     "o": [
+      "Adayın lise diploma notu",
+      "Adayın memleketi",
+      "Adayın kullandığı telefon markası",
+      "Adayın kurallara saygısı, nezaketi ve disiplinli tutumu",
+      "Adayın boş zamanında izlediği diziler"
+     ],
+     "a": 3,
+     "e": "Bu ölçüt adayın meslek ortamına uygun bir duruş sergileyip sergilemediğini değerlendirir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi ifade yeteneğinin zayıf olduğunu gösterir?",
+     "o": [
+      "Cevaba ana fikirle başlamak",
+      "Anlaşılır ve orta hızda konuşmak",
+      "Cümleleri tamamlayarak konuşmak",
+      "Gerektiğinde kısa bir örnek vermek",
+      "Düşünceleri dağınık, gereğinden uzun ve konu dışına taşan biçimde anlatmak"
+     ],
+     "a": 4,
+     "e": "İyi ifade, düzenli, açık ve soruya odaklı anlatımdır; dağınık ve uzun anlatım bunun tersidir.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye Cumhuriyeti Anayasası'nın 2. maddesinde sayılan Cumhuriyetin nitelikleri arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Demokratik devlet",
+      "Laik devlet",
+      "Federal devlet olma",
+      "Sosyal hukuk devleti",
+      "Atatürk milliyetçiliğine bağlılık"
+     ],
+     "a": 2,
+     "e": "Anayasa'nın 2. maddesine göre Türkiye Cumhuriyeti demokratik, laik ve sosyal bir hukuk devletidir ve Atatürk milliyetçiliğine bağlıdır; federal yapı söz konusu değildir.",
+     "l": 2
+    },
+    {
+     "q": "Jandarma ve Sahil Güvenlik Akademisine başvuran bir aday, mülakat öncesi kurumu tanırken Jandarma Genel Komutanlığının bağlı olduğu bakanlığı hangisi olarak öğrenmelidir?",
+     "o": [
+      "İçişleri Bakanlığı",
+      "Millî Savunma Bakanlığı",
+      "Adalet Bakanlığı",
+      "Dışişleri Bakanlığı",
+      "Ticaret Bakanlığı"
+     ],
+     "a": 0,
+     "e": "Jandarma Genel Komutanlığı İçişleri Bakanlığına bağlı bir genel kolluk kuvvetidir.",
+     "l": 1
+    },
+    {
+     "q": "Gümrük muhafaza memurları hangi bakanlığın teşkilatında görev yapar?",
+     "o": [
+      "İçişleri Bakanlığı",
+      "Ticaret Bakanlığı",
+      "Hazine ve Maliye Bakanlığı",
+      "Adalet Bakanlığı",
+      "Ulaştırma ve Altyapı Bakanlığı"
+     ],
+     "a": 1,
+     "e": "Gümrük işleri ve gümrük muhafaza hizmetleri Ticaret Bakanlığı bünyesinde yürütülür.",
+     "l": 2
+    },
+    {
+     "q": "Ceza infaz kurumlarında görev yapan infaz ve koruma memurları hangi bakanlığa bağlıdır?",
+     "o": [
+      "İçişleri Bakanlığı",
+      "Sağlık Bakanlığı",
+      "Aile ve Sosyal Hizmetler Bakanlığı",
+      "Adalet Bakanlığı",
+      "Millî Eğitim Bakanlığı"
+     ],
+     "a": 3,
+     "e": "Ceza infaz kurumları Adalet Bakanlığı Ceza ve Tevkifevleri Genel Müdürlüğü teşkilatı içindedir.",
+     "l": 1
+    },
+    {
+     "q": "Sahil Güvenlik Komutanlığı hangi bakanlığa bağlıdır?",
+     "o": [
+      "Millî Savunma Bakanlığı",
+      "Ulaştırma ve Altyapı Bakanlığı",
+      "İçişleri Bakanlığı",
+      "Ticaret Bakanlığı",
+      "Dışişleri Bakanlığı"
+     ],
+     "a": 2,
+     "e": "Sahil Güvenlik Komutanlığı, Jandarma Genel Komutanlığı gibi İçişleri Bakanlığına bağlı silahlı genel kolluk kuvvetidir.",
+     "l": 2
+    },
+    {
+     "q": "Millî Savunma Üniversitesi hangi bakanlığa bağlıdır?",
+     "o": [
+      "İçişleri Bakanlığı",
+      "Millî Eğitim Bakanlığı",
+      "Millî Savunma Bakanlığı",
+      "Gençlik ve Spor Bakanlığı",
+      "Adalet Bakanlığı"
+     ],
+     "a": 2,
+     "e": "Harp okullarını ve astsubay meslek yüksekokullarını bünyesinde toplayan Millî Savunma Üniversitesi, Millî Savunma Bakanlığına bağlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir adayın özgeçmişinde veya beyanında gerçeğe aykırı, abartılı bilgi vermesinin en olası sonucu hangisidir?",
+     "o": [
+      "Adaya ek puan verilmesi",
+      "Bilginin araştırma ya da sorgulama ile ortaya çıkması ve adaya duyulan güvenin ortadan kalkması",
+      "Komisyonun bunu fark etmemesinin kesin olması",
+      "Adayın daha üst bir göreve atanması",
+      "Mülakat süresinin kısalması"
+     ],
+     "a": 1,
+     "e": "Kurumlar beyanları belgeler ve araştırmalarla doğrulayabilir; gerçek dışı beyan dürüstlük ölçütünde ağır sonuç doğurur.",
+     "l": 2
+    },
+    {
+     "q": "Mülakatın sonunda 'Eklemek istediğiniz bir şey var mı?' sorusuna en uygun cevap hangisidir?",
+     "o": [
+      "Mülakatın çok zor olduğundan yakınmak",
+      "Komisyondan sonucun hemen açıklanmasını istemek",
+      "Kısa bir teşekkürle birlikte mesleğe olan isteğini bir iki cümleyle vurgulamak",
+      "Daha önce sorulan tüm soruları yeniden cevaplamak",
+      "Kendisinin kesinlikle kazanması gerektiğini ısrarla söylemek"
+     ],
+     "a": 2,
+     "e": "Kapanış kısa, olumlu ve saygılı olmalıdır; son izlenim de değerlendirmeyi etkiler.",
+     "l": 2
+    },
+    {
+     "q": "Davranışsal mülakat tekniğinin dayandığı temel varsayım aşağıdakilerden hangisidir?",
+     "o": [
+      "Kişinin geçmişte benzer durumlarda gösterdiği davranış, gelecekteki davranışı hakkında en iyi ipucudur.",
+      "Adayın geçmişi gelecekteki performansıyla hiçbir şekilde ilişkili değildir.",
+      "Yalnızca adayın bilgi düzeyi başarıyı belirler.",
+      "En uzun cevabı veren aday en başarılı adaydır.",
+      "Adayın varsayımsal cevapları gerçek deneyimlerinden daha değerlidir."
+     ],
+     "a": 0,
+     "e": "Davranışsal mülakat 'Ne yaptınız?' sorusuyla gerçek deneyimi inceler; çünkü geçmiş davranış geleceği öngörmede güçlü bir göstergedir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "o": [
+      "'Ne yaptınız?' sorusu davranışsal, 'Ne yapardınız?' sorusu durumsal mülakata aittir.",
+      "'Ne yaptınız?' sorusu durumsal, 'Ne yapardınız?' sorusu davranışsal mülakata aittir.",
+      "Her iki soru da yalnızca bilgi ölçen sözlü sınava aittir.",
+      "Her iki soru da yalnızca stres mülakatında kullanılır.",
+      "'Ne yapardınız?' sorusu yalnızca yazılı sınavda sorulur."
+     ],
+     "a": 0,
+     "e": "Davranışsal sorular yaşanmış olayı, durumsal sorular varsayımsal bir olayı konu alır.",
+     "l": 3
+    },
+    {
+     "q": "Yapılandırılmış mülakatla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Sorular önceden belirlenir.\nII. Puanlama ölçütleri tüm adaylar için aynıdır.\nIII. Her adaya tamamen farklı konular sorulması esastır.",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Yapılandırılmış mülakatta sorular ve ölçütler standarttır; her adaya farklı konu sorulması bu yapıya aykırıdır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Komisyonun 'Kolluk hizmetlerinde teknolojinin kullanımı hakkında ne düşünüyorsunuz?' sorusu en çok hangi ölçütü değerlendirmeye yöneliktir?",
+     "o": [
+      "Fiziki dayanıklılık",
+      "Aile durumu",
+      "El yazısı düzgünlüğü",
+      "Bilimsel ve teknolojik gelişmelere açıklık",
+      "Askerlik durumu"
+     ],
+     "a": 3,
+     "e": "Teknoloji ve yenilikler hakkındaki sorular adayın gelişmelere açık olup olmadığını ölçer.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir adayın mülakattaki inandırıcılığını en çok artırır?",
+     "o": [
+      "Görüşlerini gerekçelendirip yaşanmış somut örneklerle desteklemesi ve cevaplarında tutarlı olması",
+      "Her soruya aynı kalıp cümleyle başlaması",
+      "Sesini yükselterek kararlı görünmeye çalışması",
+      "Komisyonun her söylediğini hemen onaylaması",
+      "Cevaplarında sürekli kesin ve abartılı ifadeler kullanması"
+     ],
+     "a": 0,
+     "e": "İnandırıcılık gerekçe, somut örnek ve tutarlılıkla oluşur; yüksek ses ya da abartı bunu sağlamaz.",
+     "l": 3
+    },
+    {
+     "q": "Diplomatik temsilciliklerde yürütülen misyon koruma görevinin temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yurt içinde trafik denetimi yapmak",
+      "Sınır kapılarında gümrük vergisi tahsil etmek",
+      "Yurt dışındaki büyükelçilik, konsolosluk gibi temsilciliklerin ve personelinin güvenliğini sağlamak",
+      "Ceza infaz kurumlarında koruma yapmak",
+      "Kıyılarda balıkçılık denetimi yapmak"
+     ],
+     "a": 2,
+     "e": "Misyon koruma, dış temsilcilikler ve oradaki görevlilerin güvenliğine yöneliktir.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "mul_iletisim",
+   "title": "İletişim, beden dili ve cevap teknikleri",
+   "minutes": 7,
+   "summary": [
+    [
+     "İletişimin katmanları",
+     "Mülakatta komisyon yalnızca ne söylediğinizi değil, nasıl söylediğinizi de değerlendirir. Sözlü iletişim (kelimeler, cümle düzeni) ile sözsüz iletişim (mimik, jest, duruş, göz teması, ses tonu, mesafe) birbirini desteklemelidir. Söz ile beden dili çeliştiğinde inandırıcılık azalır."
+    ],
+    [
+     "Giriş ve ilk izlenim",
+     "Kapıyı çalıp izinle girin, selam verin, oturmanız söylenince oturun. Çantayı yere, yanınıza koyun; komisyon masasına eşya yaymayın. Oturuş dik ama gergin olmamalı, konuşana hafifçe dönük olun. Çıkışta teşekkür edip izin alarak sakin çıkın."
+    ],
+    [
+     "Beden dili",
+     "Kollar kavuşturulmamalı, eller görünür ve rahat olmalıdır. Ölçülü el hareketleri anlatımı destekler; parmakla göstermek, eller cepte durmak, ayak sallamak ya da kalem çevirmek olumsuz izlenim bırakır. Gülümseme yerinde ve ölçülü olmalı; ciddi konularda sürekli gülmek uygun değildir."
+    ],
+    [
+     "Göz teması",
+     "Doğal ve aralıklı göz teması güven verir. Göz kaçırmak çekingenlik, sabit ve uzun bakış saldırganlık gibi algılanabilir. Panelde ağırlıklı olarak soruyu sorana bakın, cevap boyunca diğer üyelere de dönün; çünkü hepsi puan verir."
+    ],
+    [
+     "Kıyafet ve görünüm",
+     "Kılavuzda kıyafet kuralı varsa ona aynen uyun. Yoksa sade, temiz, ütülü resmî kıyafet; bakımlı saç/sakal; temiz ayakkabı tercih edin. Yoğun parfüm, göze batan aksesuar ve sloganlı giysilerden kaçının. Görevdeki personel üniformayla katılıyorsa kıyafet mevzuatına eksiksiz uyulmalıdır."
+    ],
+    [
+     "Ses, üslup ve dinleme",
+     "Anlaşılır, orta hızda ve herkesin duyacağı düzeyde konuşun. 'Iıı, şey, yani' gibi dolgu sözcükler yerine kısa bir sessizlik bırakın. Argo ve laubali hitaptan kaçının; kurumun hitap geleneğine uygun, saygılı dil kullanın. Aktif dinlemede soru sonuna kadar dinlenir, anlaşılmayan nokta nazikçe netleştirilir; yansıtma (özetleyip doğrulama) anlaşıldığını hissettirir."
+    ],
+    [
+     "STAR yöntemi",
+     "Davranışsal sorulara cevap vermek için kullanılır: Durum (Situation) – olayın kısa çerçevesi; Görev (Task) – sizin sorumluluğunuz; Eylem (Action) – bizzat ne yaptığınız, cevabın en ayrıntılı kısmı; Sonuç (Result) – ne oldu, ne öğrendiniz. 'Biz' yerine kendi katkınızı gösteren 'ben' vurgusu kullanın; sonucu söylemeyi unutmayın."
+    ],
+    [
+     "Zor sorulara yaklaşım",
+     "Zayıf yön: gerçek ama göreve engel olmayan bir yön + nasıl geliştirdiğiniz. Başarısızlık: sorumluluk alın ve çıkardığınız dersi anlatın. Baskı/provokasyon: sakin kalın, kaygıyı kabul edip somut karşılık verin, tartışmaya girmeyin. Bilmediğiniz bilgi: dürüstçe söyleyin. Siyasi görüş: kamu görevlisinin tarafsızlık ilkesini vurgulayın. Gerekirse 'Kısa bir süre düşünebilir miyim?' demek doğaldır."
+    ],
+    [
+     "Cevap uzunluğu ve yapı",
+     "Cevap sorunun gerektirdiği kadar olmalıdır: ana fikir, kısa bir örnek, sonuç. 'Kendinizden bahseder misiniz?' sorusunda şimdi – geçmiş – gelecek yapısı (bugünkü durum, mesleğe ilişkin deneyim, neden bu meslek) etkilidir. Çatışma anlatırken suçlayıcı 'sen dili' yerine 'ben dili' kullanın."
+    ]
+   ],
+   "mustKnow": [
+    "STAR: Durum – Görev – Eylem – Sonuç; en ayrıntılı kısım Eylem.",
+    "Göz teması doğal ve aralıklı; panelde soruyu sorana ağırlık, diğerlerine de dönüş.",
+    "Kollar kavuşturulmaz, eller görünür; ayak sallama ve kalem çevirme gerginlik belirtisi.",
+    "Kılavuzda kıyafet kuralı yoksa sade, temiz, resmî kıyafet.",
+    "Dolgu sözcük yerine kısa sessizlik.",
+    "Anlamadığın soruyu nazikçe tekrar iste.",
+    "Zayıf yön: gerçek + göreve engel değil + gelişim adımı.",
+    "Siyasi sorularda tarafsızlık ilkesi."
+   ],
+   "haps": [
+    {
+     "f": "STAR yönteminin açılımı?",
+     "b": "Durum (Situation) – Görev (Task) – Eylem (Action) – Sonuç (Result).",
+     "hot": true
+    },
+    {
+     "f": "STAR'da en ayrıntılı anlatılacak bölüm?",
+     "b": "Eylem: adayın bizzat ne yaptığı.",
+     "hot": true
+    },
+    {
+     "f": "Panel mülakatında göz teması nasıl olmalı?",
+     "b": "Ağırlıkla soruyu sorana, cevap sırasında diğer üyelere de dönerek."
+    },
+    {
+     "f": "Dolgu sözcüklerin ('ııı', 'yani') yerine ne yapılmalı?",
+     "b": "Kısa bir sessizlik bırakıp düşünceyi toparlamak."
+    },
+    {
+     "f": "'Zayıf yönünüz nedir?' sorusuna ideal cevap formülü?",
+     "b": "Gerçek ama göreve engel olmayan bir yön + onu geliştirmek için yapılan somut adımlar.",
+     "hot": true
+    },
+    {
+     "f": "Ben dili örneği?",
+     "b": "'Liste son anda değişince planlamakta zorlanıyorum.' – Suçlamadan kendi duygu ve ihtiyacını anlatmak."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Mülakat sırasında kolların sürekli göğüste kavuşturulması karşı tarafta çoğunlukla nasıl bir izlenim bırakır?",
+     "o": [
+      "Yüksek özgüven ve açıklık",
+      "Güçlü bir liderlik duygusu",
+      "Kapalı, savunmacı ya da iletişime isteksiz bir izlenim",
+      "Sıcak ve samimi bir yaklaşım",
+      "Aktif dinleme"
+     ],
+     "a": 2,
+     "e": "Kavuşturulmuş kollar genellikle savunma ve kapanma olarak algılanır; eller rahat ve görünür olmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Mülakatta göz temasıyla ilgili en doğru ifade hangisidir?",
+     "o": [
+      "Göz teması saygısızlık sayıldığından hiç kurulmamalıdır.",
+      "Komisyon üyesinin gözüne hiç ayırmadan bakmak en iyisidir.",
+      "Cevap verirken yere bakmak düşünceli görünmeyi sağlar.",
+      "Yalnızca en kıdemli üyeye bakılmalı, diğerleri görmezden gelinmelidir.",
+      "Doğal ve aralıklı göz teması kurulmalı; ne kaçırılmalı ne de dik dik bakılmalıdır."
+     ],
+     "a": 4,
+     "e": "Dengeli göz teması güven ve ilgi gösterir; kaçırmak çekingenlik, sabit bakış ise saldırganlık gibi algılanabilir.",
+     "l": 1
+    },
+    {
+     "q": "Kurul mülakatında bir üye soru sorduğunda göz teması nasıl kurulmalıdır?",
+     "o": [
+      "Yalnızca soruyu sorana bakılmalı, diğer üyeler hiç dikkate alınmamalıdır.",
+      "Sadece masanın ortasındaki üyeye bakılmalıdır.",
+      "Ağırlıklı olarak soruyu sorana bakılmalı, cevap sırasında diğer üyelere de zaman zaman dönülmelidir.",
+      "Pencereye bakarak düşünceler toparlanmalıdır.",
+      "Göz teması yerine sürekli not kâğıdına bakılmalıdır."
+     ],
+     "a": 2,
+     "e": "Panelde tüm üyeler puan verir; soruyu sorana odaklanırken diğerlerini de iletişime katmak gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Mülakat odasına girişte izlenecek en uygun sıra hangisidir?",
+     "o": [
+      "Kapıyı çalıp izinle girmek, selam vermek, oturması söylendiğinde oturmak",
+      "Kapıyı çalmadan girip hemen oturmak",
+      "İçeri girip komisyona sırtını dönerek eşyalarını yerleştirmek",
+      "Selam vermeden doğrudan kendini anlatmaya başlamak",
+      "Odaya girer girmez telefonla son bir görüşme yapmak"
+     ],
+     "a": 0,
+     "e": "İlk izlenim kapıdan girerken oluşur; nezaket ve düzen beklenir.",
+     "l": 1
+    },
+    {
+     "q": "Kılavuzda özel bir kıyafet belirtilmemişse mülakata nasıl bir kıyafetle gidilmesi uygundur?",
+     "o": [
+      "Spor eşofman ve terlikle",
+      "Dikkat çekmek için çok renkli ve iddialı kıyafetle",
+      "Üzerinde slogan bulunan tişörtle",
+      "Sade, temiz, ütülü ve resmî bir kıyafetle",
+      "Bir gün önceki antrenman kıyafetiyle"
+     ],
+     "a": 3,
+     "e": "Kıyafet ciddiyet ve saygıyı yansıtır; sade ve düzgün resmî kıyafet en güvenli seçimdir. Kılavuzda kıyafet kuralı varsa ona uyulur.",
+     "l": 1
+    },
+    {
+     "q": "Mülakattaki görünümle ilgili aşağıdakilerden hangisinden kaçınılmalıdır?",
+     "o": [
+      "Temiz ve bakımlı saç düzeninden",
+      "Boyanmış, temiz ayakkabıdan",
+      "Ütülü kıyafetten",
+      "Kılavuzdaki kıyafet kurallarına uymaktan",
+      "Yoğun parfüm ve göze batan aksesuarlardan"
+     ],
+     "a": 4,
+     "e": "Abartılı koku ve aksesuarlar dikkati adayın söylediklerinden uzaklaştırır; sadelik esastır.",
+     "l": 1
+    },
+    {
+     "q": "Konuşurken sık sık 'ııı', 'şey', 'yani' gibi dolgu sözcükleri kullanan bir aday için en etkili öneri hangisidir?",
+     "o": [
+      "Dolgu sözcüğü yerine kısa bir sessizlik bırakıp düşünceyi toparlamak",
+      "Daha hızlı konuşarak boşlukları kapatmak",
+      "Sesi yükseltip sözcükleri bastırmak",
+      "Her cümleye 'aslında' diye başlamak",
+      "Hiç düşünmeden aklına geleni söylemek"
+     ],
+     "a": 0,
+     "e": "Kısa bir duraklama doğal görünür ve düşünceli bir izlenim verir; dolgu sözcükleri ise akıcılığı bozar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi etkin (aktif) dinlemenin göstergesidir?",
+     "o": [
+      "Soru bitmeden cevaba başlamak",
+      "Dinlerken saatine bakmak",
+      "Komisyon üyesi konuşurken notlarını karıştırmak",
+      "Soruyu sonuna kadar dinleyip gerektiğinde netleştirici bir soru sormak",
+      "Sorunun yarısını duyup tahminle cevap vermek"
+     ],
+     "a": 3,
+     "e": "Etkin dinlemede kişi söze girmez, dikkatini verir ve anlamadığını netleştirir.",
+     "l": 1
+    },
+    {
+     "q": "Soruyu tam anlayamayan bir adayın en doğru tepkisi hangisidir?",
+     "o": [
+      "'Soruyu bir kez daha tekrar edebilir misiniz?' diye nazikçe rica etmek",
+      "Anlamış gibi yapıp genel bir cevap vermek",
+      "Soruyu anlamsız bulduğunu söylemek",
+      "Sessiz kalıp bir sonraki soruyu beklemek",
+      "Başka bir adaya sorulduğunu düşünüp cevap vermemek"
+     ],
+     "a": 0,
+     "e": "Nazikçe tekrar istemek normaldir; yanlış anlaşılan soruya verilen cevap çok daha fazla puan kaybettirir.",
+     "l": 1
+    },
+    {
+     "q": "Mülakatta cevap verme tekniği olarak kullanılan STAR yönteminin aşamaları doğru sırayla hangisidir?",
+     "o": [
+      "Sonuç - Eylem - Görev - Durum",
+      "Görev - Durum - Sonuç - Eylem",
+      "Eylem - Durum - Görev - Sonuç",
+      "Durum - Sonuç - Görev - Eylem",
+      "Durum - Görev - Eylem - Sonuç"
+     ],
+     "a": 4,
+     "e": "STAR; Situation (durum), Task (görev), Action (eylem) ve Result (sonuç) sözcüklerinin baş harflerinden oluşur.",
+     "l": 1
+    },
+    {
+     "q": "STAR yöntemine göre verilen bir cevapta en ayrıntılı anlatılması gereken bölüm hangisidir?",
+     "o": [
+      "Durum: olayın geçtiği yerin tarifi",
+      "Sonuç: olayın tarihi",
+      "Eylem: adayın bizzat ne yaptığı",
+      "Görev: kurumun adı",
+      "Giriş: adayın kendini tanıtması"
+     ],
+     "a": 2,
+     "e": "Komisyon en çok adayın o durumda somut olarak ne yaptığını merak eder; bu yüzden eylem bölümü cevabın merkezidir.",
+     "l": 2
+    },
+    {
+     "q": "STAR yöntemiyle cevap verirken 'biz yaptık' yerine 'ben yaptım' vurgusunun tercih edilmesinin asıl nedeni nedir?",
+     "o": [
+      "Ekip çalışmasının önemsiz olduğunu göstermek",
+      "Başarıyı tamamen kendine mal etmek",
+      "Cevabı kısaltmak",
+      "Diğer ekip üyelerini eleştirmek",
+      "Komisyonun ekip içindeki adayın kendi katkısını ve sorumluluğunu görebilmesi"
+     ],
+     "a": 4,
+     "e": "Ekibin başarısını kabul etmekle birlikte adayın kişisel rolünü açıkça belirtmesi gerekir; değerlendirilen kişi adaydır.",
+     "l": 3
+    },
+    {
+     "q": "Bir aday şu cevabı veriyor: 'Okulun spor kulübünde turnuva düzenleme görevi bana verildi. Gönüllüleri görevlere ayırdım, takvimi hazırladım ve sponsorlarla görüştüm.' Bu cevap STAR yöntemine göre hangi bölüm eksik olduğu için tamamlanmamış sayılır?",
+     "o": [
+      "Durum",
+      "Görev",
+      "Sonuç",
+      "Eylem",
+      "Hiçbir bölüm eksik değildir"
+     ],
+     "a": 2,
+     "e": "Cevapta durum, görev ve eylem var; ancak turnuvanın nasıl sonuçlandığı ve çıkarılan ders anlatılmamıştır.",
+     "l": 2
+    },
+    {
+     "q": "Bir adayın cevabındaki aşağıdaki cümleler STAR yöntemine göre hangi sırayla dizilmelidir?\nI. Sonuçta ekip aynı gün içinde vardiyayı aksatmadan tamamladı.\nII. Görev yaptığım birimde iki arkadaşımız aynı anda rahatsızlandı.\nIII. Vardiya amirliğine vekâlet eden kişi olarak boşluğu kapatmak bana düşüyordu.\nIV. Görevleri yeniden dağıttım ve izinli bir arkadaşla iletişime geçtim.",
+     "o": [
+      "II - III - IV - I",
+      "III - II - I - IV",
+      "II - IV - III - I",
+      "I - II - III - IV",
+      "IV - III - II - I"
+     ],
+     "a": 0,
+     "e": "Önce durum (II), sonra görev (III), ardından eylem (IV) ve en sonda sonuç (I) gelir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "'En büyük zayıf yönünüz nedir?' sorusuna aşağıdaki cevaplardan hangisi en uygundur?",
+     "o": [
+      "'Hiç zayıf yönüm yok.'",
+      "'Sabahları uyanamıyorum, sık sık geç kalıyorum.'",
+      "'Bilmiyorum, bunu hiç düşünmedim.'",
+      "'Sinirlenince kendimi kontrol edemiyorum.'",
+      "'Topluluk önünde konuşurken heyecanlanıyordum; bu yüzden kulüp sunumlarında gönüllü oldum, artık çok daha rahatım.'"
+     ],
+     "a": 4,
+     "e": "En iyi cevap gerçek ama göreve engel olmayan bir yönü ve onu geliştirmek için yapılanları içerir.",
+     "l": 2
+    },
+    {
+     "q": "'Neden sizi seçmeliyiz?' sorusuna aşağıdaki cevaplardan hangisi en uygundur?",
+     "o": [
+      "'Çünkü diğer adaylardan kesinlikle daha iyiyim.'",
+      "'Düzenli spor alışkanlığım, takım içinde sorumluluk aldığım deneyimlerim ve bu mesleği bilinçli seçmem göreve hazır olduğumu gösteriyor.'",
+      "'Başka bir iş bulamadım.'",
+      "'Bunu siz karar vereceksiniz, ben bilemem.'",
+      "'Ailem çok istediği için.'"
+     ],
+     "a": 1,
+     "e": "İyi cevap, adayın göreve uygun niteliklerini somut ve ölçülü biçimde ortaya koyar; başkalarını küçümsemez.",
+     "l": 2
+    },
+    {
+     "q": "'Hiç başarısız olduğunuz bir durum oldu mu?' sorusuna aşağıdaki cevaplardan hangisi en uygundur?",
+     "o": [
+      "'İlk denememde fiziki testte zorlandım; antrenman planımı düzenledim, düzenli çalıştım ve bir sonraki denemede belirgin şekilde geliştim.'",
+      "'Hayır, hiç başarısız olmadım.'",
+      "'Oldu ama hepsi başkalarının yüzündendi.'",
+      "'Bundan bahsetmek istemiyorum.'",
+      "'Başarısızlık beni hiç etkilemez, üzerinde düşünmem.'"
+     ],
+     "a": 0,
+     "e": "Komisyon, başarısızlığı kabul edip ondan ders çıkarabilme ve sorumluluk alma becerisine bakar.",
+     "l": 2
+    },
+    {
+     "q": "Bir komisyon üyesi 'Bu görev için fazla gençsiniz, zorlanacağınızı düşünüyorum.' diyor. Aşağıdaki cevaplardan hangisi en uygundur?",
+     "o": [
+      "'Haklı bir kaygı; eğitimlere açık olduğumu, disiplinli çalıştığımı ve deneyimli personelden öğrenmeye hazır olduğumu gösterebilirim.'",
+      "'Yaşımın bu işle hiçbir ilgisi yok, yanılıyorsunuz.'",
+      "'O hâlde beni neden mülakata çağırdınız?'",
+      "'Belki haklısınız, başvurumu geri çekebilirim.'",
+      "'Sizin de bir zamanlar genç olduğunuzu unutmayın.'"
+     ],
+     "a": 0,
+     "e": "Baskı içeren sorularda sakin kalıp kaygıyı kabul etmek ve olumlu, somut bir karşılık vermek en olgun yaklaşımdır.",
+     "l": 3
+    },
+    {
+     "q": "Mülakatta adaya siyasi bir tartışma konusunda kişisel görüşü sorulduğunda, kamu görevlisi adayı için en uygun yaklaşım hangisidir?",
+     "o": [
+      "Bir siyasi görüşü hararetle savunmak",
+      "Görevde tarafsızlık ilkesine bağlı kalacağını ve hizmeti herkese eşit sunacağını vurgulamak",
+      "Komisyon üyelerinin siyasi görüşlerini sormak",
+      "Tartışmalı konuda karşıt görüştekileri eleştirmek",
+      "Soruya sinirlenip cevap vermeyi reddetmek"
+     ],
+     "a": 1,
+     "e": "Kamu görevlileri görevlerini tarafsız yürütmekle yükümlüdür; aday bu ilkeyi öne çıkarmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bilgi sorusuna kesin cevap veremeyen bir aday için aşağıdaki cevaplardan hangisi en uygundur?",
+     "o": [
+      "'Bunu kimse bilmez zaten.'",
+      "'Bu soru mülakatta sorulmamalı.'",
+      "'Bu konuda kesin bilgim yok; bildiğim kadarıyla şu ilkeye dayanıyor, ayrıntısını araştırıp öğreneceğim.'",
+      "Rastgele bir rakam söyleyip kesin bilgi gibi sunmak",
+      "Sessizce bir sonraki soruya geçilmesini beklemek"
+     ],
+     "a": 2,
+     "e": "Dürüstçe bilmediğini söylemek ve bildiği kadarını aktarmak hem dürüstlüğü hem öğrenme isteğini gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Komisyon üyesi adayın bir cevabına katılmadığını söylüyor. En doğru davranış hangisidir?",
+     "o": [
+      "Sakin kalıp gerekçesini kısaca açıklamak, karşı görüşte haklı bir nokta varsa bunu kabul etmek",
+      "Sesini yükselterek görüşünde ısrar etmek",
+      "Hemen tamamen fikir değiştirip özür dilemek",
+      "Üyeyle tartışmaya girmek",
+      "Küserek kalan sorulara kısa cevaplar vermek"
+     ],
+     "a": 0,
+     "e": "Bu durum genellikle adayın baskı altında soğukkanlılığını ve ikna yeteneğini ölçer; saygılı ve gerekçeli tutum en iyisidir.",
+     "l": 3
+    },
+    {
+     "q": "Mülakatta konuşma hızı ve ses düzeyi için en uygun olan hangisidir?",
+     "o": [
+      "Heyecanı gizlemek için çok hızlı konuşmak",
+      "Anlaşılır, orta hızda ve odadaki herkesin rahatça duyabileceği düzeyde konuşmak",
+      "Fısıltıya yakın, çok alçak sesle konuşmak",
+      "Bağırarak konuşmak",
+      "Her kelimeyi uzatarak çok yavaş konuşmak"
+     ],
+     "a": 1,
+     "e": "Açık ve orta hızda konuşma anlaşılırlığı artırır, özgüven izlenimi verir.",
+     "l": 1
+    },
+    {
+     "q": "Konuşurken el hareketlerinin kullanımıyla ilgili en doğru ifade hangisidir?",
+     "o": [
+      "Doğal ve ölçülü el hareketleri anlatımı destekler; aşırı ve hızlı hareketler dikkat dağıtır.",
+      "Eller her zaman cepte tutulmalıdır.",
+      "Eller masanın altında saklanmalıdır.",
+      "Her cümlede iki elle geniş hareketler yapılmalıdır.",
+      "Konuşurken parmakla komisyon üyelerini göstermek etkilidir."
+     ],
+     "a": 0,
+     "e": "Ölçülü jestler anlatımı canlandırır; abartılı hareketler, eller cepte durmak veya parmakla göstermek olumsuz algılanır.",
+     "l": 2
+    },
+    {
+     "q": "Mülakatta oturma biçimiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Sandalyeye yayılarak oturmak rahatlığı ve özgüveni gösterir.",
+      "Bacak bacak üstüne atıp geriye yaslanmak en saygılı duruştur.",
+      "Sandalyenin ucunda sürekli kıpırdamak heyecanı azaltır.",
+      "Dik ama gergin olmayan bir duruşla oturmak ve konuşana hafifçe dönük olmak ilgiyi gösterir.",
+      "Masaya dirsekleri dayayıp çeneyi elle desteklemek önerilir."
+     ],
+     "a": 3,
+     "e": "Dik ve rahat duruş hem saygıyı hem dikkati yansıtır; yayılmak veya sürekli kıpırdamak olumsuz izlenim bırakır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi mülakatta genellikle gerginlik belirtisi olarak algılanır?",
+     "o": [
+      "Konuşana dönük oturmak",
+      "Ölçülü gülümsemek",
+      "Sürekli ayak sallamak ya da elindeki kalemi çevirmek",
+      "Soruyu dinlerken başını hafifçe sallamak",
+      "Doğal göz teması kurmak"
+     ],
+     "a": 2,
+     "e": "Tekrarlayan küçük hareketler gerginliği dışa vurur; farkında olunup kontrol edilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "Mülakatta gülümseme ile ilgili en doğru ifade hangisidir?",
+     "o": [
+      "Mülakat boyunca hiç gülümsememek gerekir.",
+      "Her soruya gülerek başlamak samimiyeti artırır.",
+      "Zor bir soruda gülmek gerginliği gizlemenin en iyi yoludur.",
+      "Selamlaşma ve uygun anlarda ölçülü gülümseme sıcaklık katar; ciddi konularda sürekli gülmek uygun değildir.",
+      "Gülümseme komisyon tarafından her zaman ciddiyetsizlik sayılır."
+     ],
+     "a": 3,
+     "e": "Gülümseme yerinde ve ölçülü olduğunda olumlu etki yapar; konunun ciddiyetine uygun olmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki ifadelerden hangisi mülakat ortamındaki üsluba en uygun değildir?",
+     "o": [
+      "'Sorunuz için teşekkür ederim.'",
+      "'Bu konudaki görüşümü kısaca açıklayayım.'",
+      "'Valla abi, çok güzel soru, bayıldım.'",
+      "'İzninizle bir örnek vermek istiyorum.'",
+      "'Bu konuda kesin bilgim bulunmuyor.'"
+     ],
+     "a": 2,
+     "e": "Argo ve laubali hitaplar resmî ortama uymaz; kurumun hitap geleneğine uygun, saygılı bir dil kullanılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Mülakatta cevapların uzunluğuyla ilgili en doğru yaklaşım hangisidir?",
+     "o": [
+      "Her cevap mümkün olduğunca uzun tutulmalıdır.",
+      "Cevap sorunun gerektirdiği kadar olmalı; genellikle ana fikir, kısa bir örnek ve sonuç yeterlidir.",
+      "Her soruya tek kelimeyle cevap verilmelidir.",
+      "Uzun konuşmak bilgili görünmeyi garanti eder.",
+      "Komisyon susturana kadar konuşmaya devam edilmelidir."
+     ],
+     "a": 1,
+     "e": "Öz ve odaklı cevap dinleyicinin dikkatini korur; gereksiz uzatma da aşırı kısalık da puan kaybettirir.",
+     "l": 2
+    },
+    {
+     "q": "'Kendinizden bahseder misiniz?' sorusuna verilecek cevap için en etkili yapı hangisidir?",
+     "o": [
+      "Doğum yeri, çocukluk anıları ve en sevdiği yemekler",
+      "Ailenin tüm bireylerinin meslekleri",
+      "Bugünkü durum, mesleğe ilişkin geçmiş deneyimler ve bu mesleği seçme nedeniyle geleceğe yönelik hedef",
+      "Okuduğu okulların tam adresleri",
+      "Sosyal medya hesapları ve takipçi sayısı"
+     ],
+     "a": 2,
+     "e": "Şimdi-geçmiş-gelecek yapısı, tanıtımı kısa tutarken adayı mesleğe bağlar.",
+     "l": 3
+    },
+    {
+     "q": "Görevdeki bir personel, terfi mülakatına üniformayla katılacaksa görünümüyle ilgili en önemli husus hangisidir?",
+     "o": [
+      "Üniformaya kişisel süs eşyaları eklemek",
+      "Rahat olsun diye üniformanın bazı parçalarını çıkarmak",
+      "Üniformanın kıyafet mevzuatına eksiksiz uygun, temiz ve bakımlı olması",
+      "Üniforma yerine spor kıyafetle gitmek",
+      "Kıyafet kurallarını mülakatta önemsiz saymak"
+     ],
+     "a": 2,
+     "e": "Üniforma kurumu temsil eder; mevzuata uygun ve bakımlı olması disiplinin görünen yüzüdür.",
+     "l": 2
+    },
+    {
+     "q": "Çevrim içi (görüntülü) bir ön görüşmeye katılan aday için aşağıdakilerden hangisi en doğru hazırlıktır?",
+     "o": [
+      "Görüşmeye yolda yürürken telefondan bağlanmak",
+      "Sessiz bir ortam, sade bir arka plan ve göz hizasında sabit bir kamera ayarlamak",
+      "Kamerayı kapatıp yalnızca sesle katılmak",
+      "Arka planda televizyonu açık bırakmak",
+      "Bağlantıyı görüşme saatinde ilk kez denemek"
+     ],
+     "a": 1,
+     "e": "Görüntülü görüşmede de yüz yüze mülakattaki ciddiyet beklenir; teknik hazırlık önceden yapılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Dinleme becerilerinden 'yansıtma' (özetleyerek geri bildirme) en iyi hangi örnekte görülür?",
+     "o": [
+      "'Bu konuyu geçelim.'",
+      "'Ben de aynı şeyi yaşadım, şimdi size onu anlatayım.'",
+      "'Yani, ekipte görevlerin net dağıtılmamasının sorun yarattığını söylüyorsunuz, doğru mu anlamışım?'",
+      "'Bence yanılıyorsunuz.'",
+      "'Hıhı.' deyip başka bir şey düşünmek"
+     ],
+     "a": 2,
+     "e": "Yansıtma, karşı tarafın söylediğini kendi sözcükleriyle özetleyip doğrulamaktır; anlaşıldığını hissettirir.",
+     "l": 3
+    },
+    {
+     "q": "Çatışma anında 'ben dili' kullanımına örnek olan cümle hangisidir?",
+     "o": [
+      "'Nöbet listesi son anda değişince planlarımı ayarlamakta zorlanıyorum.'",
+      "'Sen hep listeyi son anda değiştiriyorsun.'",
+      "'Senin yüzünden her şey karıştı.'",
+      "'Hiçbir zaman düzgün plan yapmıyorsun.'",
+      "'Sizin biriminiz zaten hiç çalışmaz.'"
+     ],
+     "a": 0,
+     "e": "Ben dili, karşı tarafı suçlamadan kişinin kendi duygu ve ihtiyacını anlatmasıdır; gerginliği azaltır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi sözsüz (sözel olmayan) iletişim öğesi değildir?",
+     "o": [
+      "Yüz ifadesi (mimik)",
+      "El ve kol hareketleri (jest)",
+      "Ses tonu",
+      "Kişiler arası mesafe",
+      "Kullanılan kelimelerin sözlük anlamı"
+     ],
+     "a": 4,
+     "e": "Sözcüklerin anlamı sözlü iletişime aittir; mimik, jest, ses tonu ve mesafe sözsüz iletişim öğeleridir.",
+     "l": 2
+    },
+    {
+     "q": "Mülakatta kişisel alan ve masa kullanımıyla ilgili hangisi uygun değildir?",
+     "o": [
+      "Kendisine gösterilen sandalyeye oturmak",
+      "Komisyon masasına yaslanıp kişisel eşyalarını masanın üzerine yaymak",
+      "Çantasını yere, yanına koymak",
+      "Belgeleri istendiğinde düzenli biçimde uzatmak",
+      "Komisyonla uygun mesafeyi korumak"
+     ],
+     "a": 1,
+     "e": "Komisyonun alanına girmek saygısızlık olarak algılanabilir; kişisel alana özen gösterilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Zor bir soru karşısında heyecanlanan aday için en uygun davranış hangisidir?",
+     "o": [
+      "Hemen aklına gelen ilk şeyi söylemek",
+      "Soruyu pas geçmek istediğini söyleyerek susmak",
+      "Heyecanını gizlemek için çok hızlı konuşmak",
+      "Komisyona soruyu neden sorduğunu sormak",
+      "Derin bir nefes alıp gerekirse 'Kısa bir süre düşünebilir miyim?' diyerek düşüncelerini toparlamak"
+     ],
+     "a": 4,
+     "e": "Kısa düşünme izni istemek doğaldır ve düzenli bir cevabın önünü açar.",
+     "l": 2
+    },
+    {
+     "q": "Mülakatın bitişinde en uygun davranış hangisidir?",
+     "o": [
+      "Sonucu hemen sormak",
+      "Komisyona teşekkür edip izin alarak sakin biçimde odadan çıkmak",
+      "Selam vermeden aceleyle çıkmak",
+      "Kapıyı sertçe kapatmak",
+      "Çıkarken mülakatın zorluğundan yakınmak"
+     ],
+     "a": 1,
+     "e": "Son izlenim de önemlidir; görüşme saygılı bir kapanışla bitirilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "'Bize bir liderlik örneği verir misiniz?' sorusuna en etkili cevap biçimi hangisidir?",
+     "o": [
+      "'Ben doğuştan liderim.' demek",
+      "Somut bir olayı durum, görev, eylem ve sonuç sırasıyla anlatmak",
+      "Liderliğin sözlük tanımını okumak",
+      "Ünlü liderlerin hayatını anlatmak",
+      "Liderlik yapmayı sevmediğini söylemek"
+     ],
+     "a": 1,
+     "e": "Davranışsal sorulara en etkili cevap, STAR yapısıyla anlatılan gerçek bir örnektir.",
+     "l": 2
+    },
+    {
+     "q": "'Sizce bu mesleğin en zor yanı nedir?' sorusuna aşağıdaki cevaplardan hangisi en uygundur?",
+     "o": [
+      "'Hiçbir zorluğu yok, çok kolay bir meslek.'",
+      "'Zorlukları atanınca düşünürüm.'",
+      "'Amirlerin sürekli emir vermesi beni rahatsız ediyor.'",
+      "'Düzensiz çalışma saatleri ve ailemden uzakta görev yapma ihtimali; bunu bilerek başvurdum ve ailemle de konuşarak hazırlandım.'",
+      "'Zor olduğunu duydum, o yüzden emin değilim.'"
+     ],
+     "a": 3,
+     "e": "Komisyon, adayın mesleğin gerçeklerini bilerek ve bunlara hazırlanarak başvurup başvurmadığını görmek ister.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangileri mülakatta olumlu beden dili örneğidir?\nI. Dik oturmak\nII. Konuşana dönük olmak\nIII. Sık sık saate bakmak",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Dik oturmak ve konuşana dönmek ilgiyi gösterir; sık sık saate bakmak sabırsızlık izlenimi verir.",
+     "l": 1,
+     "sabit": true
+    }
+   ]
+  },
+  {
+   "id": "mul_senaryo",
+   "title": "Meslek ahlakı ve durum muhakemesi senaryoları",
+   "minutes": 8,
+   "summary": [
+    [
+     "Senaryo sorularının mantığı",
+     "Mülakatta ve bazı yazılı sınavlarda 'Böyle bir durumda ne yapardınız?' soruları sorulur. En iyi cevap; hukuka uygun, dürüst, tarafsız, insan onuruna saygılı, görevi aksatmayan ve hiyerarşiye uygun kanalı kullanan cevaptır. Görmezden gelmek, kendi başına cezalandırmak ya da sosyal medyaya taşımak doğru cevap değildir."
+    ],
+    [
+     "Etik davranış ilkeleri",
+     "Kamu görevlileri için temel etik ilkeler arasında hizmette halkın üstünlüğü, dürüstlük ve tarafsızlık, saygınlık ve güven, nezaket ve saygı, çıkar çatışmasından kaçınma, görev ve yetkiyi menfaat için kullanmama, hediye alma ve menfaat sağlama yasağı, kamu mallarını amacı dışında kullanmama ve yetkili makamlara bildirim yer alır."
+    ],
+    [
+     "Rüşvet ve hediye teklifleri",
+     "Rüşvet almak da teklif etmek de suçtur. Görevli teklifi kesinlikle reddeder, olayı tutanakla kayıt altına alır ve yetkili amire/adli mercie bildirir. Görevle bağlantılı 'teşekkür hediyesi' de kabul edilmez. Görevi gereği öğrendiği suçu bildirmeyen kamu görevlisi de sorumlu olur."
+    ],
+    [
+     "Hukuka aykırı emir (Anayasa md. 137)",
+     "Kamu görevlisi, üstünden aldığı emri mevzuata aykırı görürse yerine getirmez ve aykırılığı emri verene bildirir. Üst emrinde ısrar eder ve yazıyla yenilerse emir yerine getirilir; bu durumda uygulayan sorumlu olmaz. Konusu suç teşkil eden emir ise hiçbir şekilde yerine getirilmez; yerine getiren sorumluluktan kurtulamaz."
+    ],
+    [
+     "Ekip içi çatışma ve amirlerle ilişkiler",
+     "Önce ilgili kişiyle uygun zamanda, saygılı ve doğrudan konuşulur; çözülemezse amire hiyerarşik yoldan iletilir. Görev hiçbir durumda aksatılmaz. Fark edilen ciddi riskler (örneğin operasyon planındaki bir güvenlik açığı) zamanında ve uygun dille bildirilir; son karar yetkili amirindir. Onur kırıcı davranışlara karşı kurum içi şikâyet ve hukuki yollar kullanılır."
+    ],
+    [
+     "Vatandaşla gerginlik ve zor kullanma",
+     "Sakin kalmak, kendini tanıtmak, işlemin nedenini açıklamak gerginliği azaltır. Zor kullanma gerekli, orantılı ve kademeli olmalıdır; direnç sona erdiğinde güç kullanımı da biter. Kötü muamele hiçbir koşulda kabul edilemez; tanık olan personel engel olmalı ve bildirmelidir. Engelli, yaşlı, çocuk ve yabancı uyruklu kişilere (tercüman desteği gibi) gereken kolaylık sağlanır."
+    ],
+    [
+     "Gizlilik ve sosyal medya",
+     "Görev nedeniyle öğrenilen bilgiler, operasyon ayrıntıları, görev yerleri ve kişisel veriler yetkisiz kişilerle – aile ve arkadaşlar dahil – paylaşılmaz. Basına açıklamayı yalnızca yetkili kişiler yapar. Sosyal medyada kurum kurallarına uyulur; gözaltındaki kişilerin görüntüleri ve konum bilgisi paylaşılmaz. Misyon koruma gibi görevlerde güvenlik bilgileri 'bilmesi gereken' ilkesiyle sınırlıdır."
+    ],
+    [
+     "Çıkar çatışması ve eşitlik",
+     "Yakını ile ilgili bir işlemde görevli durumu amirine bildirir ve işlemden çekilir. Kurallar tanıdık-tanımadık ayrımı yapılmadan uygulanır; hizmet din, dil, ırk ve görüş ayrımı yapılmadan sunulur. Kolluk yetkisi kişisel husumetler için kullanılamaz."
+    ],
+    [
+     "Dürüstlük ve hata yönetimi",
+     "Yapılan hata gizlenmez; amire bildirilip usulüne uygun düzeltilir. Resmî belgeyi yok etmek veya değiştirmek suç oluşturabilir. Geç kalma, sağlık sorunu, yorgunluk gibi durumlar zamanında bildirilir; nöbet yeri izinsiz terk edilmez. Sınav güvenliğini ihlal eden belgeler kullanılmaz ve bildirilir."
+    ]
+   ],
+   "mustKnow": [
+    "Rüşvet/hediye: reddet – kayda al – bildir.",
+    "Anayasa 137: aykırı emri yerine getirme ve bildir; yazılı ısrar varsa uygula (sorumlu olmazsın); suç olan emir asla.",
+    "Görevi gereği öğrenilen suç bildirilmelidir.",
+    "Zor kullanma: gerekli, orantılı, kademeli; direnç bitince güç biter.",
+    "Göreve ilişkin bilgi ve görüntüler yetkisiz kişilerle ve sosyal medyada paylaşılmaz.",
+    "Çıkar çatışmasında bildir ve işlemden çekil.",
+    "Ekip içi sorun: önce doğrudan konuş, sonra hiyerarşik yol; görev aksamaz.",
+    "Can güvenliği her zaman önce gelir; hukuki işlem sonra."
+   ],
+   "haps": [
+    {
+     "f": "Rüşvet teklif edildiğinde doğru sıra nedir?",
+     "b": "Reddet, olayı tutanakla kayda al, yetkili amire/adli mercie bildir.",
+     "hot": true
+    },
+    {
+     "f": "Anayasa md. 137'ye göre aykırı emirde ilk adım?",
+     "b": "Emri yerine getirmemek ve aykırılığı emri verene bildirmek.",
+     "hot": true
+    },
+    {
+     "f": "Amir aykırı emri yazılı olarak yinelerse?",
+     "b": "Emir yerine getirilir; uygulayan sorumlu olmaz. Ancak konusu suç olan emir hiçbir şekilde yerine getirilmez.",
+     "hot": true
+    },
+    {
+     "f": "Şüpheli direnmeyi bırakıp teslim olursa?",
+     "b": "Güç kullanımı derhal sona erer; yasal işlemlere geçilir."
+    },
+    {
+     "f": "Yakınınızla ilgili bir işlem önünüze gelirse?",
+     "b": "Durumu amire bildirip o işlemden çekilmek."
+    },
+    {
+     "f": "Kayıp başvurusu için 24 saat beklemek gerekir mi?",
+     "b": "Hayır; başvuru bekletilmeden alınır ve işlem hemen başlatılır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Trafik denetiminde kural ihlali yapan bir sürücü, ceza yazılmaması için görevliye para uzatıyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Parayı alıp ceza yazmamak",
+      "Teklifi reddedip olayı kimseye anlatmamak",
+      "Parayı alıp ceza da yazmak",
+      "Teklifi kesinlikle reddetmek, durumu tutanakla kayıt altına almak ve yetkili amire/adli mercie bildirmek",
+      "Sürücüyü uyarıp yoluna devam etmesine izin vermek"
+     ],
+     "a": 3,
+     "e": "Rüşvet teklifi de suçtur; görevli teklifi reddetmeli ve olayı kayıt altına alarak bildirmelidir. Bildirmemek de sorumluluk doğurur.",
+     "l": 1
+    },
+    {
+     "q": "Bir infaz ve koruma memuruna, hükümlü yakını 'Teşekkür için küçük bir hediye' diyerek pahalı bir saat vermek istiyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Hediyeyi kabul edip hükümlüye ayrıcalık tanımamak",
+      "Hediyeyi alıp başka bir personele vermek",
+      "Hediyeyi kabul etmemek, nazikçe açıklama yapmak ve durumu amirine bildirmek",
+      "Hediyeyi geri vermeden önce birkaç gün kullanmak",
+      "Hediyeyi kabul etmeyip hükümlüye kötü davranmak"
+     ],
+     "a": 2,
+     "e": "Kamu görevlilerinin görevleriyle ilgili hediye ve menfaat kabul etmesi yasaktır; ayrıca yakınının hükümlüye bu nedenle farklı davranılması da yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Amiriniz, sözlü olarak, açıkça yönetmeliğe aykırı (suç teşkil etmeyen) bir işlem yapmanızı emrediyor. Anayasa'nın 137. maddesine göre ilk yapmanız gereken hangisidir?",
+     "o": [
+      "Emri hiç sorgulamadan yerine getirmek",
+      "Emri yerine getirip daha sonra şikâyet etmek",
+      "Emri sosyal medyada paylaşmak",
+      "Görev yerini izinsiz terk etmek",
+      "Emri yerine getirmeyip aykırılığı emri verene bildirmek"
+     ],
+     "a": 4,
+     "e": "Anayasa md. 137'ye göre kamu görevlisi mevzuata aykırı gördüğü emri yerine getirmez ve aykırılığı emri verene bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Mevzuata aykırı olduğunu bildirdiğiniz (suç teşkil etmeyen) bir emirde amiriniz ısrar eder ve emri yazılı olarak yeniler. Anayasa'nın 137. maddesine göre sonuç hangisidir?",
+     "o": [
+      "Emir hiçbir şekilde yerine getirilmez.",
+      "Emir yerine getirilir ve emri yerine getiren sorumlu olmaz.",
+      "Emir yerine getirilir ve sorumluluk tamamen uygulayana aittir.",
+      "Personel emri yerine getirmeden önce bir yıl bekler.",
+      "Emir ancak vatandaşın onayıyla yerine getirilir."
+     ],
+     "a": 1,
+     "e": "Anayasa md. 137'ye göre üst emrinde ısrar edip yazıyla yenilerse emir yerine getirilir; bu durumda uygulayan sorumlu olmaz. Konusu suç olan emir ise hiçbir şekilde yerine getirilmez.",
+     "l": 3
+    },
+    {
+     "q": "Konusu açıkça suç teşkil eden bir emirle ilgili Anayasa'nın 137. maddesine göre hangisi doğrudur?",
+     "o": [
+      "Yazılı verilirse yerine getirilir ve uygulayan sorumlu olmaz.",
+      "Yalnızca gece verilirse yerine getirilmez.",
+      "Hiçbir şekilde yerine getirilmez; yerine getiren sorumluluktan kurtulamaz.",
+      "Üç kez tekrarlanırsa yerine getirilir.",
+      "Emri verenin rütbesine göre yerine getirilip getirilmeyeceği değişir."
+     ],
+     "a": 2,
+     "e": "Konusu suç teşkil eden emir hiçbir şekilde yerine getirilmez; yerine getiren de emri veren de sorumlu olur.",
+     "l": 2
+    },
+    {
+     "q": "Devriye ekibindeki arkadaşınızla görev dağılımı konusunda sürekli anlaşmazlık yaşıyorsunuz. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Görevi aksatmadan, uygun bir zamanda arkadaşınızla saygılı biçimde konuşmak; çözülmezse amire uygun yoldan iletmek",
+      "Görev sırasında herkesin önünde tartışmak",
+      "Arkadaşınızla konuşmayı tamamen kesmek",
+      "Diğer personele arkadaşınız hakkında olumsuz söylentiler yaymak",
+      "Görevi yarım bırakarak tepki göstermek"
+     ],
+     "a": 0,
+     "e": "Ekip içi sorunlarda önce doğrudan ve saygılı iletişim denenir; görev her durumda aksatılmaz, gerekirse hiyerarşik yol kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Bir vatandaş kimlik kontrolü sırasında sinirlenip sesini yükseltiyor ve görevliye hakaret etmeden tepki gösteriyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Vatandaşa aynı sertlikte karşılık vermek",
+      "Sakin ve saygılı kalarak kendini tanıtmak, işlemin nedenini açıklamak ve işlemi yasal çerçevede sürdürmek",
+      "Vatandaşı hemen gözaltına almak",
+      "Kontrolü bırakıp ortamdan uzaklaşmak",
+      "Vatandaşla alay etmek"
+     ],
+     "a": 1,
+     "e": "Gerginliği azaltmanın ilk yolu sakin tutum ve açıklamadır; işlem hukuka uygun biçimde tamamlanmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Görev sırasında ünlü bir kişinin karıştığı bir olayın ayrıntılarını öğrendiniz. Arkadaşlarınız bilgi istiyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Göreve ilişkin bilgileri yetkisiz kişilerle paylaşmamak",
+      "Ayrıntıları sadece yakın arkadaşlarla paylaşmak",
+      "İsim vermeden sosyal medyada anlatmak",
+      "Olayın fotoğrafını özel mesajla göndermek",
+      "Basına bilgi sızdırmak"
+     ],
+     "a": 0,
+     "e": "Görev nedeniyle öğrenilen bilgiler gizlidir; yetkisiz kişilere aktarmak hem disiplin hem ceza sorumluluğu doğurabilir.",
+     "l": 2
+    },
+    {
+     "q": "Göreviniz sırasında üniformalı bir fotoğrafınızı ve görev yerinizi gösteren bir videoyu sosyal medyada paylaşmak istiyorsunuz. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Daha çok beğeni almak için operasyon görüntülerini paylaşmak",
+      "Görev yerinin konumunu etiketlemek",
+      "Kurumun sosyal medya kurallarına uymak; görev yerini, operasyonel bilgileri ve kişisel verileri paylaşmamak",
+      "Gözaltındaki kişilerin yüzünü gösteren video paylaşmak",
+      "Amirlerin talimatlarını ekran görüntüsüyle paylaşmak"
+     ],
+     "a": 2,
+     "e": "Sosyal medya paylaşımları kurum güvenliğini ve kişilerin haklarını tehlikeye atabilir; kurum kurallarına uyulmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Görevli olduğunuz birimde yürütülen bir işlem, yakın akrabanızla ilgili. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "İşlemi kimseye söylemeden yürütüp akrabayı kayırmak",
+      "Akrabaya daha sert davranarak tarafsız görünmek",
+      "İşlemle ilgili bilgileri akrabaya önceden vermek",
+      "Durumu amirine bildirip o işlemden çekilmek",
+      "İşlemi bilerek geciktirmek"
+     ],
+     "a": 3,
+     "e": "Çıkar çatışması durumunda tarafsızlık için kişi durumu bildirmeli ve işlemden çekilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Nöbet sırasında çok yorgun olduğunuzu ve uykunuzun geldiğini fark ediyorsunuz. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Kısa bir süre uyuyup kimseye söylememek",
+      "Nöbet yerinden ayrılıp dinlenmek",
+      "Nöbet yerini terk etmeden dikkatini canlı tutacak önlemler almak ve gerekirse durumu amirine bildirmek",
+      "Nöbeti bir arkadaşına izinsiz devretmek",
+      "Silahını bırakıp yürüyüşe çıkmak"
+     ],
+     "a": 2,
+     "e": "Nöbet kesintisiz dikkat gerektirir; nöbet yeri terk edilmez, sorun yetkili kişiye bildirilir.",
+     "l": 1
+    },
+    {
+     "q": "Bir arkadaşınızın görevde zimmetindeki malzemeyi kişisel işi için kullandığını fark ettiniz. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Arkadaşını uyarmak ve davranış sürerse durumu amire bildirmek",
+      "Görmezden gelmek",
+      "Kendisi de aynı malzemeyi kişisel işi için kullanmak",
+      "Durumu diğer personele anlatıp dedikodu yapmak",
+      "Malzemeyi izinsiz alıp saklamak"
+     ],
+     "a": 0,
+     "e": "Kamu malları yalnızca kamu hizmeti için kullanılabilir; usulsüzlük görmezden gelinmemelidir.",
+     "l": 2
+    },
+    {
+     "q": "Sahil Güvenlik ekibi, denizde batmak üzere olan ve içinde düzensiz göçmenler bulunan bir botla karşılaşıyor. Önceliği hangisi olmalıdır?",
+     "o": [
+      "Botu görmezden gelip devriyeye devam etmek",
+      "Hayatları kurtarmak; ardından yasal işlemleri mevzuata uygun şekilde yürütmek",
+      "Önce kimlik tespiti yapıp sonra kurtarmaya karar vermek",
+      "Kurtarma yapmadan botu kıyıdan uzaklaştırmak",
+      "Yalnızca olayın fotoğrafını çekip rapor yazmak"
+     ],
+     "a": 1,
+     "e": "Denizde can kurtarma hem insani hem hukuki bir yükümlülüktür; hukuki işlemler kurtarmadan sonra yürütülür.",
+     "l": 2
+    },
+    {
+     "q": "Gümrük kapısında bir yolcu, eşyasının kontrol edilmemesi için muhafaza memuruna 'hediye' olarak değerli bir eşya bırakmak istiyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Hediyeyi alıp kontrolü atlamak",
+      "Hediyeyi alıp kontrolü yine de yapmak",
+      "Teklifi duymamış gibi yapıp yolcuyu geçirmek",
+      "Yolcuya daha fazlasını istediğini ima etmek",
+      "Teklifi reddetmek, kontrolü usulüne göre yapmak ve olayı kayıt altına alıp bildirmek"
+     ],
+     "a": 4,
+     "e": "Görevle ilgili menfaat teklifi kabul edilemez; kontrol usulüne uygun yapılmalı ve teklif bildirilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "Mahallede görev yapan bir bekçi, tanıdığı bir esnafın kaldırımı izinsiz işgal ettiğini görüyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Tanıdığı için görmezden gelmek",
+      "Esnaftan karşılığında indirim istemek",
+      "Tanıdık olmasını gözetmeden herkese uyguladığı gibi mevzuata uygun işlem yapmak",
+      "Yalnızca tanımadığı esnaflara işlem yapmak",
+      "Olayı başka bir bekçiye bırakıp uzaklaşmak"
+     ],
+     "a": 2,
+     "e": "Eşitlik ve tarafsızlık ilkesi, kuralların tanıdık-tanımadık ayrımı olmadan uygulanmasını gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "Yurt dışında misyon koruma görevi yapan bir personele, temsilcilikte çalışan yerel bir personel 'merak ettiğim için' güvenlik kamerası yerlerini ve nöbet değişim saatlerini soruyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Temsilcilik çalışanı olduğu için tüm bilgileri vermek",
+      "Bilgi vermemek ve durumu güvenlik sorumlusuna/amirine bildirmek",
+      "Yalnızca nöbet saatlerini söylemek",
+      "Bilgileri yazılı olarak teslim etmek",
+      "Soruyu şaka olarak geçiştirip kimseye bildirmemek"
+     ],
+     "a": 1,
+     "e": "Güvenlik düzenine ilişkin bilgiler gizlidir ve 'bilmesi gereken' ilkesiyle paylaşılır; şüpheli bilgi talepleri bildirilmelidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir şüpheliyi yakalama sırasında şüpheli direnmeyi bırakıp teslim oluyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Direndiği için cezalandırmak amacıyla güç kullanmaya devam etmek",
+      "Şüpheliye hakaret etmek",
+      "Şüpheliyi kelepçesiz bırakıp uzaklaşmak",
+      "Güç kullanımını hemen sona erdirip yasal işlemlere geçmek",
+      "Olayın görüntüsünü sosyal medyada paylaşmak"
+     ],
+     "a": 3,
+     "e": "Zor kullanma; gerekli, orantılı ve direnci kırmakla sınırlı olmalıdır. Direnç sona erince güç kullanımı da sona erer.",
+     "l": 2
+    },
+    {
+     "q": "Askerî bir birlikte, tatbikat sırasında ast personelden biri sağlık sorunu yaşadığını söylüyor. Tim komutanının en doğru davranışı hangisidir?",
+     "o": [
+      "Personeli 'bahane uyduruyor' diyerek zorlamaya devam etmek",
+      "Personeli diğerlerinin önünde azarlamak",
+      "Durumu kayda geçirmeden tatbikatı sürdürmek",
+      "Personelin durumunu ciddiye alıp sağlık değerlendirmesini sağlamak ve üst makama bilgi vermek",
+      "Personeli tatbikat alanında yalnız bırakmak"
+     ],
+     "a": 3,
+     "e": "Personelin sağlığı ve güvenliği komutanın sorumluluğundadır; şikâyet ciddiye alınıp gereken yapılır.",
+     "l": 2
+    },
+    {
+     "q": "Bir sınavda arkadaşınızın size cevapları göstermeyi teklif ettiğini düşünün. Kolluk mesleğine aday biri olarak en doğru davranış hangisidir?",
+     "o": [
+      "Teklifi kabul edip kimseye söylememek",
+      "Sadece zor sorularda bakmak",
+      "Cevapları başka adaylarla da paylaşmak",
+      "Teklifi reddetmek ve sınav kurallarına uymak",
+      "Gözetmenin dikkati dağılınca bakmak"
+     ],
+     "a": 3,
+     "e": "Dürüstlük ve kurallara bağlılık mesleğe girmeden önce de gösterilmesi gereken temel değerlerdir.",
+     "l": 1
+    },
+    {
+     "q": "Bir olay yerinde, mağdur yabancı uyruklu ve Türkçe bilmiyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Mağdurun ifadesini almadan olayı kapatmak",
+      "Tercüman ya da güvenilir bir dil desteği sağlayarak mağdurun ifadesini anlaşılır biçimde almak",
+      "Mağdurun Türkçe öğrenmesini beklemek",
+      "Mağdurun yerine olayı tahminle tutanağa geçirmek",
+      "Mağdura yalnızca el işaretleriyle imza attırmak"
+     ],
+     "a": 1,
+     "e": "Kişinin derdini anlatabilmesi hakkın korunması için gereklidir; dil engeli tercümanla aşılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir ekip arkadaşınızın gözaltındaki bir kişiye gereksiz yere kötü muamele ettiğine tanık oldunuz. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Ekip dayanışması için görmezden gelmek",
+      "Olayı yalnızca diğer arkadaşlarla konuşmak",
+      "Müdahale ederek kötü muameleyi durdurmak ve olayı yetkili amire/mercie bildirmek",
+      "Kötü muameleye katılmak",
+      "Olaydan sonra arkadaşına teşekkür etmek"
+     ],
+     "a": 2,
+     "e": "Kötü muamele yasaktır; kamu görevlisi buna engel olmalı ve görevi gereği öğrendiği suçu bildirmelidir.",
+     "l": 3
+    },
+    {
+     "q": "Görevli olduğunuz yerde, gözaltındaki kişinin avukatıyla görüşme talebi var. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Talebi işlem bitene kadar keyfî olarak reddetmek",
+      "Kişinin avukatla görüşme hakkını mevzuata uygun şekilde kullandırmak",
+      "Görüşmeye izin vermek için kişiden ifade şartı istemek",
+      "Avukatı bekletip görüşmeyi engellemek",
+      "Görüşmeyi kayda alıp içeriğini paylaşmak"
+     ],
+     "a": 1,
+     "e": "Gözaltındaki kişinin müdafi ile görüşme hakkı yasal bir güvencedir ve keyfî olarak engellenemez.",
+     "l": 2
+    },
+    {
+     "q": "Hafta sonu izindeyken bir trafik kazasına tanık oldunuz ve yaralılar var. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "İzinde olduğunuz için olay yerinden uzaklaşmak",
+      "Olay yerini güvenli hâle getirip 112'yi aramak ve bildiğiniz ölçüde ilk yardım yapmak",
+      "Önce olayın videosunu çekmek",
+      "Yaralıları hemen ve gelişigüzel araçtan çıkarmak",
+      "Kazaya karışan sürücülerle tartışmak"
+     ],
+     "a": 1,
+     "e": "Görev dışında da kolluk personeli toplum için örnek olmalıdır; güvenlik, 112 ihbarı ve ilk yardım öncelik taşır.",
+     "l": 1
+    },
+    {
+     "q": "Bir vatandaş size bir yakınının kaybolduğunu, ancak 'üzerinden 24 saat geçmediği için' başvuru yapamayacağını düşündüğünü söylüyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "24 saat geçmesini beklemesini söylemek",
+      "Vatandaşı başka bir birime göndermek",
+      "Yakınının mutlaka kendi isteğiyle gittiğini söylemek",
+      "Başvuruyu sözlü dinleyip kayda almamak",
+      "Başvuruyu bekletmeden almak ve gerekli işlemleri hemen başlatmak"
+     ],
+     "a": 4,
+     "e": "Kayıp başvurularında bekleme şartı yoktur; özellikle çocuk, yaşlı ya da hasta kişilerde zaman çok kritiktir.",
+     "l": 2
+    },
+    {
+     "q": "Bir amirin, bir personeli diğerlerinin önünde sürekli aşağıladığını gözlemliyorsunuz. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Amire herkesin önünde bağırarak karşı çıkmak",
+      "Sosyal medyada amiri teşhir etmek",
+      "Görmezden gelip benzer davranışları normal saymak",
+      "Personele görevi bırakmasını tavsiye etmek",
+      "Durumu kayıt altına almak ve kurumun öngördüğü şikâyet ve başvuru yollarını kullanmak"
+     ],
+     "a": 4,
+     "e": "Mobbing ve onur kırıcı davranışlara karşı kurum içi şikâyet ve hukuki başvuru yolları vardır; disipline uygun yol izlenmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir operasyon öncesinde ekipten biri, planın bir aşamasında ciddi bir güvenlik açığı fark ediyor. Ekip lideri planı onaylamış. Bu personelin en doğru davranışı hangisidir?",
+     "o": [
+      "Lider onayladığı için hiçbir şey söylememek",
+      "Planı kendi başına değiştirmek",
+      "Fark ettiği riski gecikmeden, uygun dille ve somut gerekçesiyle ekip liderine bildirmek",
+      "Operasyona katılmayacağını söyleyip ayrılmak",
+      "Riski yalnızca operasyon bittikten sonra dile getirmek"
+     ],
+     "a": 2,
+     "e": "Disiplin, riskleri bildirmeye engel değildir; zamanında ve uygun kanaldan yapılan uyarı ekibin güvenliğini korur. Son karar yetkili amirindir.",
+     "l": 3
+    },
+    {
+     "q": "Görevde engelli bir vatandaş işlem yaptırmak için sırada bekliyor ve zorlanıyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Sırasını beklemesi gerektiğini sert bir dille söylemek",
+      "İşlemini başka bir güne ertelemek",
+      "Yakınları gelmeden işlem yapmayacağını söylemek",
+      "Durumunu görmezden gelmek",
+      "Mevzuat ve hizmet standartları çerçevesinde öncelik ve gerekli kolaylığı sağlamak"
+     ],
+     "a": 4,
+     "e": "Engelli, yaşlı ve hamile vatandaşlara kamu hizmetlerinde öncelik ve kolaylık sağlanması hizmet anlayışının gereğidir.",
+     "l": 2
+    },
+    {
+     "q": "Kayıp eşya bürosuna teslim edilmek üzere size içinde para bulunan bir cüzdan verildi. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Parayı alıp cüzdanı teslim etmek",
+      "Cüzdanı sahibi bulunana kadar evinde saklamak",
+      "Cüzdanı kayıt yapmadan bir masaya bırakmak",
+      "Cüzdanı içeriğiyle birlikte tutanakla kayda geçirip usulüne uygun teslim etmek",
+      "Paranın bir kısmını ödül olarak ayırmak"
+     ],
+     "a": 3,
+     "e": "Bulunmuş eşya kayıt altına alınarak teslim edilir; her işlemin belgelenmesi hem şeffaflık hem güven sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Bir olay yerinde basın mensupları, soruşturmaya ilişkin ayrıntıları sizden öğrenmek istiyor. Kurumun basına açıklama yetkisi verdiği kişi siz değilsiniz. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Soruşturma ayrıntılarını anlatmak",
+      "Kamera karşısında kendi yorumunu yapmak",
+      "Basın mensuplarını sert biçimde olay yerinden kovmak",
+      "Şüphelilerin isimlerini vermek",
+      "Nazikçe bilgi veremeyeceğini söyleyip basını yetkili birim veya sözcüye yönlendirmek"
+     ],
+     "a": 4,
+     "e": "Soruşturma bilgileri gizlidir ve açıklamalar yalnızca yetkili kişilerce yapılır; basına karşı da nezaket korunur.",
+     "l": 3
+    },
+    {
+     "q": "Mesai bitimine yakın bir vatandaş başvuruda bulunmak için geliyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "'Mesai bitti' deyip vatandaşı geri çevirmek",
+      "Başvuruyu alıp kayda geçirmemek",
+      "Vatandaşa ertesi gün gelmesini söyleyip bilgi vermemek",
+      "Başvuruyu nezaketle almak ya da mesai içinde tamamlanamıyorsa nöbetçi birimi ve işleyişi açıkça bildirmek",
+      "Vatandaşla tartışmak"
+     ],
+     "a": 3,
+     "e": "Hizmette halkın üstünlüğü ilkesi, vatandaşın mağdur edilmeden doğru yere yönlendirilmesini gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "Sınavı kazanan bir aday, mülakattan önce bir tanıdığından 'komisyonda tanıdığım var, halledebilirim' teklifi alıyor. Adayın en doğru davranışı hangisidir?",
+     "o": [
+      "Teklifi kabul edip para ödemek",
+      "Teklifi değerlendirmek için mülakat sonucunu beklemek",
+      "Teklifi kesinlikle reddedip yalnızca kendi hazırlığına güvenmek; teklif ısrarla sürerse yetkililere bildirmek",
+      "Diğer adaylara da bu yolu önermek",
+      "Teklifi kabul edip kimseye söylememek"
+     ],
+     "a": 2,
+     "e": "Liyakate aykırı her girişim hem etik dışıdır hem de çoğu zaman dolandırıcılık ve suç niteliği taşır; aday dürüst yoldan ayrılmamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Görev sırasında yanlışlıkla bir tutanağa hatalı bilgi yazdığınızı fark ettiniz. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Hatayı kimse fark etmesin diye sessiz kalmak",
+      "Hatayı amirine bildirip mevzuatın öngördüğü usulle düzeltmek",
+      "Tutanağı yırtıp yeniden yazmak",
+      "Hatayı başka bir personelin üzerine atmak",
+      "Tutanaktaki imzaları silmek"
+     ],
+     "a": 1,
+     "e": "Hata yapmak mümkündür; önemli olan dürüstçe bildirmek ve usulüne uygun düzeltmektir. Resmî belgeyi yok etmek suç oluşturabilir.",
+     "l": 2
+    },
+    {
+     "q": "Kalabalık bir etkinlikte görevlisiniz ve bir çocuğun ailesinden ayrıldığını fark ediyorsunuz. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Çocuğu kendi başına aramaya göndermek",
+      "Çocuğu güvenli bir noktada yanında tutup anonsla veya telsizle ailesine ulaşılmasını sağlamak",
+      "Çocuğu tanımadığı bir vatandaşa teslim etmek",
+      "Etkinlik bitene kadar beklemek",
+      "Çocuğa sert davranarak ağlamasını engellemek"
+     ],
+     "a": 1,
+     "e": "Kayıp çocuk korunmalı, güvenli bir yerde tutulmalı ve ailesine resmî iletişim yoluyla ulaşılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Göreve geç kalacağınızı anladınız. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Hiç haber vermeden geç gelmek",
+      "O gün göreve hiç gitmemek",
+      "Gecikme nedenini sonradan uydurmak",
+      "Arkadaşından sizi 'gelmiş' gibi göstermesini istemek",
+      "Durumu gecikmeden amirine bildirmek ve mümkün olan en kısa sürede görev yerine ulaşmak"
+     ],
+     "a": 4,
+     "e": "Disiplinli personel aksaklıkları zamanında ve dürüstçe bildirir; böylece görev planı aksamaz.",
+     "l": 1
+    },
+    {
+     "q": "Bir mahalle sakini, komşusu hakkında yalnızca kişisel husumete dayanan asılsız şikâyetlerde bulunduğunu ima ediyor ve sizden 'biraz sıkıştırmanızı' istiyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Komşuyu sebepsiz yere sık sık kontrol etmek",
+      "Şikâyetçiyle birlikte komşuyu uyarmaya gitmek",
+      "Komşunun kişisel bilgilerini şikâyetçiyle paylaşmak",
+      "Somut bir suç veya ihlal yoksa kişisel husumete araç olmamak; varsa ihbarı usulüne göre kayda alıp değerlendirmek",
+      "Şikâyetçiyi hiç dinlemeden azarlamak"
+     ],
+     "a": 3,
+     "e": "Kolluk yetkisi kişisel husumetler için kullanılamaz; işlemler yalnızca hukuki dayanakla yapılır.",
+     "l": 2
+    },
+    {
+     "q": "Bir ekip arkadaşınız alkollü olarak göreve geldi ve silah taşıyacağı bir göreve çıkmak üzere. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Görevin ve herkesin güvenliği için durumu derhal amire bildirmek",
+      "Arkadaşınızı korumak için kimseye söylememek",
+      "Göreve birlikte çıkıp onu idare etmeye çalışmak",
+      "Silahını alıp kendi dolabınıza saklamak",
+      "Durumu yalnızca vardiya bitince konuşmak"
+     ],
+     "a": 0,
+     "e": "Alkollü personelin silahlı görevi hem kendisi hem çevresi için ciddi tehlikedir; derhal yetkiliye bildirilmelidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir vatandaş, işlemi sırasında size dinî inancı nedeniyle farklı davranılıp davranılmayacağını soruyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Herkese din, dil, ırk ve görüş ayrımı yapılmadan eşit hizmet verildiğini belirtip işlemi tarafsızca yürütmek",
+      "Vatandaşın inancını sorgulamak",
+      "İşlemi inancına göre hızlandırıp yavaşlatmak",
+      "Soruya sinirlenip işlemi durdurmak",
+      "Kendi inancını vatandaşa anlatmak"
+     ],
+     "a": 0,
+     "e": "Anayasa'nın eşitlik ilkesi gereği kamu hizmeti ayrım yapılmadan sunulur.",
+     "l": 2
+    },
+    {
+     "q": "Bir operasyon hakkında bilgi sahibi olduğunuzu bilen bir yakınınız, operasyonun saatini soruyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Bilgi vermemek; görev bilgilerinin gizli olduğunu nazikçe belirtmek",
+      "Sadece saatini söylemek",
+      "Konumunu söyleyip saatini saklamak",
+      "Ailesinden biri olduğu için her şeyi anlatmak",
+      "İpuçları vererek tahmin etmesini sağlamak"
+     ],
+     "a": 0,
+     "e": "Operasyon bilgisi, yakınlar dahil yetkisiz hiç kimseyle paylaşılmaz; aksi hâlde görev ve personel tehlikeye girer.",
+     "l": 1
+    },
+    {
+     "q": "Kurs mülakatına girecek görevdeki bir astsubaya, bir arkadaşı geçen yılın sorularını içeren yetkisiz bir belge veriyor. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Belgeyi ezberleyip mülakata girmek",
+      "Belgeyi kullanmamak, sınav güvenliğini ihlal eden bu durumu yetkililere bildirmek",
+      "Belgeyi diğer adaylara satmak",
+      "Belgeyi yalnızca kendi birimiyle paylaşmak",
+      "Belgeyi kullanıp mülakattan sonra imha etmek"
+     ],
+     "a": 1,
+     "e": "Sınav güvenliğini ihlal eden belgeleri kullanmak liyakat ve dürüstlük ilkelerine aykırıdır; bu durum bildirilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir vatandaş, görevlinin kendisine kaba davrandığını öne sürerek şikâyet etmek istiyor; o görevli sizin yakın arkadaşınız. Aşağıdakilerden hangisi en doğru davranıştır?",
+     "o": [
+      "Vatandaşı şikâyetten vazgeçirmeye çalışmak",
+      "Şikâyeti tarafsızca kayda alıp yetkili makama iletmek",
+      "Şikâyeti kayda almamak",
+      "Arkadaşınızı uyarıp şikâyeti ortadan kaldırmak",
+      "Vatandaşı yalan söylemekle suçlamak"
+     ],
+     "a": 1,
+     "e": "Kişisel yakınlık şikâyet hakkının engellenmesine gerekçe olamaz; başvurunun değerlendirilmesi yetkili makama aittir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "mul_fiziki",
+   "title": "Fiziki yeterlilik ve antrenman bilgisi",
+   "minutes": 7,
+   "summary": [
+    [
+     "Fiziki yeterlilik testleri",
+     "Kolluk ve askeri okul alımlarında genellikle parkur, koşu, şınav, mekik, barfiks gibi testler uygulanır. Test türleri, parkur süreleri, puan tabloları ve boy-kilo gibi şartlar kurumdan kuruma ve yıldan yıla değişir; bu değerler için her zaman kurumun güncel kılavuzunu kontrol edin. Bu bölüm, hangi test olursa olsun işe yarayan antrenman bilgisini verir."
+    ],
+    [
+     "Motorik özellikler",
+     "Dayanıklılık: uzun süreli yüklenmede yorgunluğa direnme. Aerobik (oksijenli, uzun-orta şiddet) ve anaerobik (kısa-çok yüksek şiddet) olarak ikiye ayrılır. Kuvvet: maksimal kuvvet, çabuk (patlayıcı) kuvvet ve kuvvette devamlılık. Sürat: reaksiyon süratı, hareket süratı, maksimal koşu süratı. Esneklik: eklem hareket genişliği. Çeviklik: yön değiştirme hızı; parkur ve mekik koşusunda belirleyicidir."
+    ],
+    [
+     "Isınma ve soğuma",
+     "Isınma vücut ısısını ve kas kan akışını artırarak performansı yükseltir, sakatlık riskini azaltır. Sıra: hafif tempolu koşu → dinamik germe (bacak savurma, kol çevirme) → branşa özgü hareketler. Soğumada nabız ve solunum kademeli düşürülür, statik germeler (yaklaşık 15–30 saniye, ağrısız) yapılır."
+    ],
+    [
+     "Antrenman prensipleri",
+     "Aşamalılık: yüklenme vücut uyum sağladıkça adım adım artırılır. Süreklilik: düzenli çalışma; ara verilirse kazanımlar kaybolur. Dinlenme/toparlanma: yeterli dinlenmeyle vücut başlangıç düzeyinin üzerine çıkar (süperkompanzasyon). Özellik: hedef teste benzer hareketler çalışılır. Bireysellik: program kişinin düzeyine göre hazırlanır. FITT: sıklık, şiddet, süre, tür."
+    ],
+    [
+     "Nabız ve şiddet",
+     "Maksimum nabız kabaca '220 − yaş' ile tahmin edilir; bu yaklaşık bir değerdir ve kişiden kişiye belirgin farklar olabilir. Örneğin 20 yaş için yaklaşık 200 atım/dk; bunun %60–70'i (120–140) hafif-orta aerobik bölgedir. Karvonen yöntemi dinlenik nabzı da hesaba katar: hedef = dinlenik + %şiddet × (maksimum − dinlenik). Nabız bilekten 15 sn sayılıp 4 ile çarpılabilir. Konuşma testi: orta şiddette konuşulur ama şarkı söylenemez."
+    ],
+    [
+     "Kas çalışması türleri",
+     "İzometrik kasılmada kas boyu değişmez (plank). Konsantrik kasılmada kas kısalır (şınavda yukarı itme), eksantrik kasılmada gerilim altında uzar (şınavda iniş). Şınav göğüs, triseps ve ön omuzu; barfiks geniş sırt kası ve pazuyu çalıştırır. Pliometrik çalışmalar (sıçramalar) patlayıcı kuvveti geliştirir; temel kuvvetten sonra eklenmelidir."
+    ],
+    [
+     "Antrenman yöntemleri",
+     "Sürekli koşu aerobik temeli oluşturur. Interval antrenmanda yüksek şiddetli bölümler dinlenme aralıklarıyla tekrarlanır. Hacim set × tekrar ile hesaplanır (3 × 12 = 36 tekrar). Sınavdan önceki son günlerde yük bilinçli olarak azaltılır (tapering) ki teste dinç girilsin. Antrenman günlüğü gelişimi izlemeyi sağlar."
+    ],
+    [
+     "Sakatlıktan korunma",
+     "Uygun ayakkabı, ısınma, kademeli artış ve yeterli dinlenme temel önlemlerdir. Haftalık koşu mesafesini bir önceki haftaya göre yaklaşık %10'dan fazla artırmamak pratik bir kuraldır. Gecikmiş kas ağrısı (24–72 saat) normaldir; keskin ve ani ağrı sakatlık işaretidir. Burkulmada dinlenme, bez içinde soğuk uygulama, bandaj ve yükseltme yapılır. Sürekli yorgunluk, uyku bozukluğu ve performans düşüşü aşırı antrenman belirtisidir."
+    ]
+   ],
+   "mustKnow": [
+    "Parkur süresi, puan tablosu, boy-kilo şartı: her yıl güncel kılavuzdan kontrol edilir.",
+    "Aerobik: uzun, orta şiddet; anaerobik: kısa, çok yüksek şiddet.",
+    "Isınma: hafif koşu → dinamik germe → branşa özgü hareket.",
+    "Statik germe yaklaşık 15–30 sn, soğumada.",
+    "Aşamalılık, süreklilik, dinlenme (süperkompanzasyon), özellik, bireysellik.",
+    "Maksimum nabız ≈ 220 − yaş (yaklaşık tahmin).",
+    "Karvonen: dinlenik + % × (maks − dinlenik).",
+    "Burkulma: dinlenme, soğuk, bandaj, yükseltme."
+   ],
+   "haps": [
+    {
+     "f": "Maksimum nabız kabaca nasıl tahmin edilir?",
+     "b": "220 − yaş (yaklaşık bir tahmindir, kişiden kişiye değişir).",
+     "hot": true
+    },
+    {
+     "f": "Isınmanın doğru sırası?",
+     "b": "Hafif tempolu koşu → dinamik germe → branşa özgü hareketler.",
+     "hot": true
+    },
+    {
+     "f": "Süperkompanzasyon nedir?",
+     "b": "Yeterli dinlenmeyle vücudun yüklenme öncesi düzeyin üzerine toparlanması."
+    },
+    {
+     "f": "Parkur süresi ve puan baremini nereden öğrenmeliyim?",
+     "b": "Her yıl yayımlanan güncel kurum kılavuzundan; değerler değişebilir.",
+     "hot": true
+    },
+    {
+     "f": "Karvonen formülü?",
+     "b": "Hedef nabız = dinlenik nabız + şiddet % × (maksimum nabız − dinlenik nabız)."
+    },
+    {
+     "f": "Şınavda inerken göğüs kası hangi kasılmayı yapar?",
+     "b": "Eksantrik kasılma (gerilim altında uzama)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Dayanıklılık (dayanıklılık kapasitesi) en doğru şekilde nasıl tanımlanır?",
+     "o": [
+      "Bir ağırlığı tek seferde en yüksek düzeyde kaldırabilme",
+      "Bir uyarana en kısa sürede tepki verme",
+      "Eklemlerin hareket genişliği",
+      "Uzun süreli yüklenmelerde yorgunluğa karşı koyabilme ve çabuk toparlanabilme yeteneği",
+      "Vücudun dengesini tek ayak üzerinde koruma"
+     ],
+     "a": 3,
+     "e": "Dayanıklılık, organizmanın uzun süren çalışmalarda yorgunluğa direnmesi ve kısa sürede toparlanmasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Oksijenin yeterli olduğu, düşük ve orta şiddette uzun süre yapılan çalışmalar hangi tür dayanıklılığı geliştirir?",
+     "o": [
+      "Anaerobik dayanıklılık",
+      "Maksimal kuvvet",
+      "Reaksiyon süratı",
+      "Statik esneklik",
+      "Aerobik dayanıklılık"
+     ],
+     "a": 4,
+     "e": "Tempolu koşu, bisiklet, yüzme gibi uzun süreli orta şiddetli çalışmalar enerjiyi oksijenli yoldan üretir ve aerobik kapasiteyi geliştirir.",
+     "l": 1
+    },
+    {
+     "q": "Kısa süreli, çok yüksek şiddetli ve oksijen borcuna girilen yüklenmelerde öne çıkan dayanıklılık türü hangisidir?",
+     "o": [
+      "Anaerobik dayanıklılık",
+      "Aerobik dayanıklılık",
+      "Genel esneklik",
+      "Denge",
+      "Ritim yeteneği"
+     ],
+     "a": 0,
+     "e": "Kısa ve çok şiddetli yüklenmelerde enerji büyük ölçüde oksijensiz yollarla sağlanır; bu anaerobik dayanıklılıktır.",
+     "l": 2
+    },
+    {
+     "q": "Durarak uzun atlama hareketinde en çok hangi motorik özellik belirleyicidir?",
+     "o": [
+      "Aerobik dayanıklılık",
+      "Statik esneklik",
+      "Kuvvette devamlılık",
+      "Çabuk (patlayıcı) kuvvet",
+      "Denge"
+     ],
+     "a": 3,
+     "e": "Durarak uzun atlama, kasların kısa sürede en yüksek gücü üretmesine dayanır; bu çabuk kuvvettir.",
+     "l": 2
+    },
+    {
+     "q": "Belirli bir sürede yapılabilecek en fazla sayıda şınav ya da mekik testi öncelikle hangi özelliği ölçer?",
+     "o": [
+      "Maksimal kuvveti",
+      "Reaksiyon süratını",
+      "Esnekliği",
+      "Kuvvette devamlılığı (kassal dayanıklılık)",
+      "Aerobik kapasiteyi"
+     ],
+     "a": 3,
+     "e": "Bir hareketi çok tekrarla sürdürebilme, kasın kuvvette devamlılığına bağlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Koşuya başlama işaretine (düdük, ses) mümkün olan en kısa sürede tepki verebilme hangi özelliktir?",
+     "o": [
+      "Maksimal koşu süratı",
+      "Kuvvette devamlılık",
+      "Aerobik dayanıklılık",
+      "Pasif esneklik",
+      "Reaksiyon süratı"
+     ],
+     "a": 4,
+     "e": "Bir uyarana tepki verme süresi reaksiyon süratıdır; startlarda belirleyicidir.",
+     "l": 2
+    },
+    {
+     "q": "Esneklik kavramını en iyi açıklayan ifade hangisidir?",
+     "o": [
+      "Kalbin dakikadaki atım sayısı",
+      "Bir ağırlığı kaldırma gücü",
+      "Uzun mesafeyi koşabilme",
+      "Eklemlerin ve kasların hareket genişliğini (açıklığını) kullanabilme yeteneği",
+      "Yön değiştirme hızı"
+     ],
+     "a": 3,
+     "e": "Esneklik, eklemlerin geniş bir açıda hareket edebilmesidir; sakatlıktan korunmada da önemlidir.",
+     "l": 1
+    },
+    {
+     "q": "Antrenman öncesi ısınmanın temel amacı hangisidir?",
+     "o": [
+      "Kasları yorup antrenmanı kolaylaştırmak",
+      "Kalp atımını dinlenik düzeye indirmek",
+      "Antrenmanın süresini kısaltmak",
+      "Vücuttaki su miktarını azaltmak",
+      "Vücut ısısını ve kaslara giden kan akışını artırarak vücudu yüklenmeye hazırlamak ve sakatlık riskini azaltmak"
+     ],
+     "a": 4,
+     "e": "Isınma, kas ve eklemleri yüklenmeye hazırlar; performansı artırır ve sakatlanma olasılığını düşürür.",
+     "l": 1
+    },
+    {
+     "q": "Bir ısınma bölümünde aşağıdaki çalışmaların en uygun sıralaması hangisidir?\nI. Yapılacak branşa özgü hareketler (kısa hızlanmalar gibi)\nII. Hafif tempolu koşu\nIII. Dinamik germe hareketleri (bacak savurma, kol çevirme)",
+     "o": [
+      "I - II - III",
+      "II - III - I",
+      "III - I - II",
+      "II - I - III",
+      "III - II - I"
+     ],
+     "a": 1,
+     "e": "Isınma genel ve hafiften başlar (hafif koşu), dinamik germelerle sürer ve branşa özgü hareketlerle tamamlanır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Antrenman sonundaki soğuma bölümünün amacı hangisidir?",
+     "o": [
+      "Antrenmanın en yoğun kısmını yapmak",
+      "Maksimal kuvvet denemesi yapmak",
+      "Kalp atımını ve solunumu kademeli olarak normale döndürmek, hafif germelerle kasları rahatlatmak",
+      "Kasları yeniden yüklenmeye hazırlamak",
+      "Nabzı birden yükseltmek"
+     ],
+     "a": 2,
+     "e": "Soğuma, yoğun çalışmadan dinlenik duruma kademeli geçişi sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Statik germe çalışmalarında bir germe pozisyonunda genellikle ne kadar süre kalınması önerilir?",
+     "o": [
+      "1–2 saniye",
+      "5–10 dakika",
+      "Ağrı hissedilene kadar sınırsız",
+      "Yarım saat",
+      "Yaklaşık 15–30 saniye"
+     ],
+     "a": 4,
+     "e": "Statik germede genellikle 15–30 saniye beklenir; germe ağrı oluşturmayacak bir gerginlikte yapılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Antrenmanda yüklenmenin, vücut uyum sağladıkça zaman içinde adım adım artırılması hangi antrenman prensibidir?",
+     "o": [
+      "Aşamalılık (aşamalı yüklenme) prensibi",
+      "Tersinirlik prensibi",
+      "Rastlantısallık prensibi",
+      "Sabit yüklenme prensibi",
+      "Tek yönlülük prensibi"
+     ],
+     "a": 0,
+     "e": "Aşamalılık, vücudun gelişmeyi sürdürebilmesi için yüklenmenin kontrollü biçimde artırılmasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Düzenli antrenman uzun süre bırakıldığında kazanılan kondisyonun azalması, hangi prensibin önemini gösterir?",
+     "o": [
+      "Süreklilik prensibi",
+      "Bireysellik prensibi",
+      "Özellik prensibi",
+      "Çok yönlülük prensibi",
+      "Aşırı yüklenme yasağı"
+     ],
+     "a": 0,
+     "e": "Antrenman kazanımları kalıcı değildir; ara verildiğinde zamanla geri kaybedilir. Bu yüzden düzenlilik esastır.",
+     "l": 2
+    },
+    {
+     "q": "Yüklenmeden sonra yeterli dinlenme verildiğinde vücudun, başlangıç düzeyinin üzerine çıkacak şekilde toparlanmasına ne ad verilir?",
+     "o": [
+      "Hipertansiyon",
+      "Dehidrasyon",
+      "Hiperventilasyon",
+      "Atrofi",
+      "Süperkompanzasyon (aşırı toparlanma)"
+     ],
+     "a": 4,
+     "e": "Yüklenme-dinlenme dengesinde vücut kendini önceki düzeyinin üzerine onarır; bu süperkompanzasyondur ve gelişmenin temelidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir aday, fiziki yeterlilik parkuruna hazırlanmak için antrenmanına yön değiştirme, engel aşma ve sürünme gibi parkurdakine benzer hareketler ekliyor. Bu uygulama hangi prensibe dayanır?",
+     "o": [
+      "Tersinirlik prensibi",
+      "Pasif dinlenme prensibi",
+      "Özellik (spesifiklik) prensibi",
+      "Sabit tempo prensibi",
+      "Rastlantısallık prensibi"
+     ],
+     "a": 2,
+     "e": "Özellik prensibine göre vücut, yapılan çalışmanın türüne özgü uyum sağlar; hedef teste benzer çalışmalar yapılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aynı antrenman programının iki farklı kişide farklı sonuç vermesi göz önüne alınarak programın kişinin yaşı, düzeyi ve sağlık durumuna göre hazırlanması hangi prensiptir?",
+     "o": [
+      "Süreklilik prensibi",
+      "Aşamalılık prensibi",
+      "Bireysellik prensibi",
+      "Özellik prensibi",
+      "Toplu yüklenme prensibi"
+     ],
+     "a": 2,
+     "e": "Bireysellik, her kişinin farklı başlangıç düzeyi ve uyum hızına göre program hazırlanmasını gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "Antrenman planlamasında kullanılan FITT kısaltmasındaki öğeler hangileridir?",
+     "o": [
+      "Sıklık, şiddet, süre ve tür",
+      "Kuvvet, sürat, esneklik ve denge",
+      "Isınma, ana bölüm, soğuma ve dinlenme",
+      "Beslenme, uyku, su ve stres",
+      "Nabız, solunum, tansiyon ve ateş"
+     ],
+     "a": 0,
+     "e": "FITT; Frequency (sıklık), Intensity (şiddet), Time (süre) ve Type (tür) sözcüklerinden oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Yaklaşık maksimum kalp atım sayısını tahmin etmek için kullanılan '220 − yaş' formülüne göre 25 yaşındaki bir adayın tahmini maksimum nabzı kaçtır?",
+     "o": [
+      "185",
+      "190",
+      "195",
+      "200",
+      "205"
+     ],
+     "a": 2,
+     "e": "220 − 25 = 195 atım/dk. Bu formül kabaca bir tahmindir; kişiden kişiye farklılık gösterebilir.",
+     "l": 1
+    },
+    {
+     "q": "'220 − yaş' formülüyle hesaplanan maksimum nabza göre 20 yaşındaki bir adayın, maksimum nabzının yaklaşık %60–70'i aralığında çalışabilmesi için hedef nabız aralığı hangisidir?",
+     "o": [
+      "100–110 atım/dk",
+      "150–160 atım/dk",
+      "170–190 atım/dk",
+      "120–140 atım/dk",
+      "190–200 atım/dk"
+     ],
+     "a": 3,
+     "e": "Tahmini maksimum nabız 220 − 20 = 200'dür; bunun %60'ı 120, %70'i 140 atım/dk olur. Değerler yaklaşık hesaptır.",
+     "l": 2
+    },
+    {
+     "q": "20 yaşında, dinlenik nabzı 60 atım/dk olan bir aday, Karvonen (yedek nabız) yöntemiyle %70 şiddette çalışmak istiyor. Maksimum nabız '220 − yaş' ile yaklaşık hesaplanırsa hedef nabız kaç atım/dk olur?",
+     "o": [
+      "146",
+      "158",
+      "152",
+      "164",
+      "170"
+     ],
+     "a": 1,
+     "e": "Tahmini maksimum nabız 220 − 20 = 200; yedek nabız 200 − 60 = 140; 140 × 0,70 = 98; hedef nabız 98 + 60 = 158 atım/dk.",
+     "l": 3
+    },
+    {
+     "q": "'220 − yaş' formülüyle ilgili en doğru ifade hangisidir?",
+     "o": [
+      "Her bireyin maksimum nabzını kesin olarak verir.",
+      "Yalnızca çocuklar için geçerlidir.",
+      "Dinlenik nabzı hesaplamak için kullanılır.",
+      "Maksimum nabız için genel ve yaklaşık bir tahmindir; kişiden kişiye belirgin farklar olabilir.",
+      "Kan basıncını tahmin etmeye yarar."
+     ],
+     "a": 3,
+     "e": "Formül pratik bir kabadır; gerçek maksimum nabız kişiden kişiye farklılık gösterebilir.",
+     "l": 2
+    },
+    {
+     "q": "Düzenli aerobik dayanıklılık antrenmanı yapan bir kişinin dinlenik nabzında zamanla genellikle ne gözlenir?",
+     "o": [
+      "Dinlenik nabız düşer.",
+      "Dinlenik nabız sürekli yükselir.",
+      "Dinlenik nabız hiç değişmez.",
+      "Nabız düzensizleşir.",
+      "Kalp atımı durur."
+     ],
+     "a": 0,
+     "e": "Antrenmanla kalbin bir atımda pompaladığı kan miktarı artar; bu yüzden dinlenik nabız genellikle düşer.",
+     "l": 2
+    },
+    {
+     "q": "Bilekten 15 saniye boyunca sayılan nabız 18 atım ise dakikadaki nabız kaçtır?",
+     "o": [
+      "60",
+      "66",
+      "72",
+      "78",
+      "84"
+     ],
+     "a": 2,
+     "e": "15 saniyelik sayım 4 ile çarpılır: 18 × 4 = 72 atım/dk.",
+     "l": 1
+    },
+    {
+     "q": "Yüksek şiddetli yüklenmelerle dinlenme ya da düşük şiddetli bölümlerin planlı olarak art arda yapıldığı antrenman yöntemi hangisidir?",
+     "o": [
+      "Sürekli (devamlı) koşu",
+      "Statik germe",
+      "Pasif dinlenme",
+      "İzometrik tutuş",
+      "Interval (aralıklı) antrenman"
+     ],
+     "a": 4,
+     "e": "Interval antrenmanda yüklenme ve dinlenme aralıkları planlı biçimde tekrarlanır; hem aerobik hem anaerobik kapasiteyi geliştirir.",
+     "l": 2
+    },
+    {
+     "q": "Alışılmadık ya da yoğun bir antrenmandan sonra genellikle bir iki gün içinde ortaya çıkan kas ağrısına ne ad verilir?",
+     "o": [
+      "Kas kopması",
+      "Gecikmiş kas ağrısı (DOMS)",
+      "Kemik kırığı",
+      "Sıcak çarpması",
+      "Eklem çıkığı"
+     ],
+     "a": 1,
+     "e": "Gecikmiş kas ağrısı genellikle 24–72 saat içinde görülür ve kendiliğinden geçer; keskin, ani ağrı ise sakatlık belirtisi olabilir.",
+     "l": 2
+    },
+    {
+     "q": "Antrenmanda ayak bileği burkulan bir kişiye ilk müdahalede hangisi doğrudur?",
+     "o": [
+      "Ağrıyı geçirmek için koşmaya devam etmek",
+      "Bileğe hemen sıcak su torbası koymak",
+      "Buzu doğrudan çıplak cilde uzun süre bastırmak",
+      "Bileği zorla ovarak yerine oturtmaya çalışmak",
+      "Hareketi bırakmak, bez içinde soğuk uygulamak, bandajla sarıp bileği kalp seviyesinin üstüne kaldırmak"
+     ],
+     "a": 4,
+     "e": "Akut burkulmalarda dinlenme, soğuk uygulama, sıkıştırma (bandaj) ve yükseltme uygulanır; ciddi ağrı ve şişlikte sağlık kuruluşuna başvurulur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi sakatlıktan korunmaya yönelik doğru bir uygulama değildir?",
+     "o": [
+      "Ağrı hissedilmesine rağmen yüklenmeyi artırmaya devam etmek",
+      "Antrenman öncesi ısınma yapmak",
+      "Uygun ve ayağa oturan spor ayakkabısı kullanmak",
+      "Yüklenmeyi kademeli artırmak",
+      "Yeterli dinlenme günü planlamak"
+     ],
+     "a": 0,
+     "e": "Ağrı vücudun uyarı sinyalidir; ağrıya rağmen yüklenmeyi artırmak sakatlığı ağırlaştırabilir.",
+     "l": 1
+    },
+    {
+     "q": "Koşu antrenmanında sakatlık riskini azaltmak için haftalık toplam mesafenin artırılmasıyla ilgili sık kullanılan pratik kural hangisidir?",
+     "o": [
+      "Her hafta mesafeyi iki katına çıkarmak",
+      "Mesafeyi hiç değiştirmemek",
+      "Haftalık mesafeyi bir önceki haftaya göre yaklaşık %10'dan fazla artırmamak",
+      "İlk hafta en uzun mesafeyi koşup sonra azaltmak",
+      "Her gün maksimum mesafeyi koşmak"
+     ],
+     "a": 2,
+     "e": "Yaklaşık %10 kuralı kesin bir bilimsel sınır değil, aşırı yüklenmeyi önlemek için kullanılan pratik bir ölçüdür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi aşırı antrenman (yetersiz toparlanma) belirtisi olarak kabul edilir?",
+     "o": [
+      "Performansın düzenli olarak artması",
+      "Dinlenik nabzın düzenli antrenmanla azalması",
+      "Antrenman sonrası hafif terleme",
+      "Antrenmandan sonra iyi uyuma",
+      "Sürekli yorgunluk, uyku bozukluğu ve dinlenmeye rağmen performansın düşmesi"
+     ],
+     "a": 4,
+     "e": "Yetersiz dinlenme ile yüklenme sürdüğünde vücut toparlanamaz; yorgunluk, uyku sorunları ve performans düşüşü görülür.",
+     "l": 2
+    },
+    {
+     "q": "Kasın boyu değişmeden gerilim ürettiği kasılma türü hangisidir? (Örneğin plank pozisyonunda beklemek)",
+     "o": [
+      "Konsantrik kasılma",
+      "Eksantrik kasılma",
+      "Pliometrik kasılma",
+      "Balistik kasılma",
+      "İzometrik kasılma"
+     ],
+     "a": 4,
+     "e": "İzometrik kasılmada kas uzunluğu değişmez ve eklemde hareket olmaz; plank ve duvarda oturma buna örnektir.",
+     "l": 3
+    },
+    {
+     "q": "Şınav hareketinde vücudun kontrollü olarak yere doğru indirildiği evrede göğüs kasları hangi tür kasılma yapar?",
+     "o": [
+      "Konsantrik kasılma",
+      "Eksantrik kasılma",
+      "İzometrik kasılma",
+      "Kasılma olmaz",
+      "Tetanik kasılma"
+     ],
+     "a": 1,
+     "e": "Kas gerilim altında uzarken eksantrik, kısalırken (yukarı itme) konsantrik kasılma yapar.",
+     "l": 3
+    },
+    {
+     "q": "Mekik koşusu (gidiş-dönüş koşusu) ve slalom gibi testlerde yön değiştirme hızını ifade eden motorik özellik hangisidir?",
+     "o": [
+      "Statik esneklik",
+      "Çeviklik",
+      "Aerobik dayanıklılık",
+      "Maksimal kuvvet",
+      "Pasif hareketlilik"
+     ],
+     "a": 1,
+     "e": "Çeviklik, vücudun yönünü ve pozisyonunu hızlı ve kontrollü değiştirebilmesidir.",
+     "l": 2
+    },
+    {
+     "q": "Barfiks (asılarak çekme) hareketinde ağırlıklı olarak çalışan kas grupları hangileridir?",
+     "o": [
+      "Baldır ve kalça kasları",
+      "Ön bacak (quadriceps) kasları",
+      "Sırt kasları (özellikle geniş sırt kası) ve ön kol-pazu kasları",
+      "Boyun ve çene kasları",
+      "Yalnızca karın kasları"
+     ],
+     "a": 2,
+     "e": "Barfikste vücudu yukarı çekmek için geniş sırt kası ve pazu (biseps) başta olmak üzere üst vücut çekme kasları çalışır.",
+     "l": 2
+    },
+    {
+     "q": "Şınav hareketinde ağırlıklı olarak çalışan kas grupları hangileridir?",
+     "o": [
+      "Baldır ve ön bacak kasları",
+      "Göğüs, arka kol (triseps) ve ön omuz kasları",
+      "Sırt ve pazu kasları",
+      "Yalnızca boyun kasları",
+      "Ayak bileği kasları"
+     ],
+     "a": 1,
+     "e": "Şınav bir itme hareketidir; göğüs, triseps ve ön omuz kasları ana çalışan kaslardır, gövde de sabitleyici olarak çalışır.",
+     "l": 1
+    },
+    {
+     "q": "Kurumların fiziki yeterlilik parkur süreleri ve puanlama esaslarıyla ilgili en doğru yaklaşım hangisidir?",
+     "o": [
+      "Birkaç yıl önceki bir forumdaki değerlere güvenmek",
+      "Tüm kurumların aynı süreleri uyguladığını varsaymak",
+      "Değerleri sınav günü öğrenmek",
+      "Arkadaşların tahminlerine göre hazırlanmak",
+      "Değerler yıldan yıla değişebileceği için her başvuruda kurumun güncel kılavuzundan kontrol etmek"
+     ],
+     "a": 4,
+     "e": "Parkur süreleri, puan tabloları ve diğer şartlar kurumdan kuruma ve yıldan yıla değişebilir; doğru bilgi güncel kılavuzdadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangileri ısınma bölümüne uygun çalışmalardır?\nI. Hafif tempolu koşu\nII. Bacak savurma gibi dinamik germeler\nIII. Maksimal ağırlık denemesi",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Isınma hafif ve kademeli olmalıdır; maksimal yüklenme ısınmanın değil ana bölümün, o da ancak iyi ısındıktan sonraki işidir.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Bir sınav ya da test öncesindeki son günlerde antrenman yükünün bilinçli olarak azaltılıp vücudun dinç hâle getirilmesine ne ad verilir?",
+     "o": [
+      "Aşırı yükleme dönemi",
+      "Isınma dönemi",
+      "Kesintisiz yüklenme",
+      "Pasif germe",
+      "Yükü azaltma (tapering) dönemi"
+     ],
+     "a": 4,
+     "e": "Sınav öncesinde hacmin azaltılması yorgunluğu giderir; böylece aday teste dinç ve en iyi performansla girer.",
+     "l": 3
+    },
+    {
+     "q": "Sıçrama, sekme ve hızlı atlama gibi kasın önce gerilip hemen ardından hızla kasıldığı, patlayıcı kuvveti geliştirmeye yönelik antrenman yöntemi hangisidir?",
+     "o": [
+      "Pliometrik antrenman",
+      "Statik germe",
+      "İzometrik antrenman",
+      "Uzun süreli yürüyüş",
+      "Pasif dinlenme"
+     ],
+     "a": 0,
+     "e": "Pliometrik çalışmalar kasın gerilme-kısalma döngüsünü kullanarak çabuk kuvveti geliştirir; sağlam bir temel kuvvetten sonra yapılmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir antrenmanda 3 set × 12 tekrar şınav yapılırsa toplam kaç tekrar yapılmış olur?",
+     "o": [
+      "24",
+      "30",
+      "42",
+      "48",
+      "36"
+     ],
+     "a": 4,
+     "e": "Toplam tekrar sayısı set sayısı ile tekrar sayısının çarpımıdır: 3 × 12 = 36.",
+     "l": 1
+    },
+    {
+     "q": "Antrenman şiddetini kabaca anlamak için kullanılan 'konuşma testi'ne göre orta şiddetli aerobik çalışma nasıl tanımlanır?",
+     "o": [
+      "Hiç nefes nefese kalınmaz, şarkı rahatça söylenebilir.",
+      "Tek kelime bile söylenemez.",
+      "Kısa cümlelerle konuşulabilir ama şarkı söylenemez.",
+      "Nefes tutularak yapılır.",
+      "Konuşma ile şiddet arasında hiçbir ilişki yoktur."
+     ],
+     "a": 2,
+     "e": "Konuşma testi pratik bir göstergedir: orta şiddette konuşulabilir ama şarkı söylenemez; çok yüksek şiddette ise birkaç kelimeden fazlası söylenemez.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "mul_saglik",
+   "title": "Sağlık, beslenme ve sınav günü hazırlığı",
+   "minutes": 6,
+   "summary": [
+    [
+     "Beden kitle indeksi (BKİ)",
+     "BKİ = ağırlık (kg) ÷ boy (m)². Örnek: 70 kg, 1,75 m → 1,75² = 3,0625; 70 ÷ 3,0625 ≈ 22,9. Dünya Sağlık Örgütü sınıflaması: 18,5'in altı zayıf, 18,5–24,9 normal, 25,0–29,9 fazla kilolu, 30 ve üzeri obez. BKİ kas ile yağı ayırt etmez. Kurumların boy, kilo veya BKİ şartları farklı olabilir ve değişebilir; güncel kılavuzdan kontrol edin."
+    ],
+    [
+     "Enerji ve besin öğeleri",
+     "Karbonhidrat ve protein gram başına yaklaşık 4 kcal, yağ yaklaşık 9 kcal enerji verir. Karbonhidrat yüksek şiddetli egzersizin ana yakıtıdır; protein kas onarımı ve dokuların yapımı için gereklidir. Lif (tam tahıl, baklagil, sebze-meyve) sindirimi düzenler ve tokluk sağlar. Antrenman sonrası karbonhidrat + protein içeren dengeli bir öğün ve sıvı takviyesi toparlanmayı destekler."
+    ],
+    [
+     "Sağlıklı kilo yönetimi",
+     "Kilo kaybının temeli enerji açığıdır. Sürdürülebilir hız haftada yaklaşık 0,5–1 kg'dır. 1 kg yağ kabaca 7700 kcal kabul edilir; günde 500 kcal açık 14 günde yaklaşık 0,9 kg eder (yaklaşık hesap). Aç kalarak veya aşırı terleyerek hızlı kilo vermek sıvı ve kas kaybına, halsizliğe ve performans düşüşüne yol açar."
+    ],
+    [
+     "Su tüketimi",
+     "Sıcak hava ve egzersiz sıvı ihtiyacını artırır. Açık saman sarısı idrar genellikle yeterli sıvının göstergesidir. Susama hissi geç bir işarettir; egzersizde düzenli aralıklarla içilmelidir. Saatlerce süren yoğun terlemede tuz da kaybedilir; yalnızca çok miktarda düz su içmek kan sodyumunu tehlikeli biçimde düşürebilir (hiponatremi)."
+    ],
+    [
+     "Uyku",
+     "Yetişkinler için önerilen gece uykusu 7–9 saattir. Büyüme hormonunun önemli kısmı derin uykuda salgılanır; uyku toparlanmanın parçasıdır. Uykusuzluk dikkati ve tepki süresini olumsuz etkiler. Düzenli yatış-kalkış saati, karanlık ve sessiz oda, yatmadan önce ekran ve akşam kafeininden kaçınma uyku kalitesini artırır. Vardiyalı personel vardiya sonrası uykusunu karanlık ortamda almalı, vardiyanın son saatlerinde kafeinden kaçınmalıdır."
+    ],
+    [
+     "Stres yönetimi",
+     "Orta düzey heyecan performansı destekleyebilir; aşırı kaygı ise bozar (ters U ilişkisi). Diyafram nefesi ve kutu nefes (eşit sürelerle al-tut-ver-bekle) bedeni sakinleştirir. Olumsuz düşünceleri gerçekçi ve olumlu ifadelerle yeniden çerçevelemek kaygıyı azaltır. Günlük işlevleri bozan kaygı ya da kronik iş stresine bağlı tükenmişlikte uzman desteği alınmalıdır."
+    ],
+    [
+     "Sınav günü hazırlığı",
+     "Önceki gece ağır antrenman yapmayın, hafif yemek yiyip erken yatın. Sabah alışık olduğunuz, hafif ve sindirimi kolay bir kahvaltı yapın. Yeni ayakkabı, yeni takviye ya da denenmemiş yiyecek kullanmayın. Belgeleri ve spor malzemelerini önceden hazırlayın, erken gidin, teste ısınarak başlayın. Takviye ve enerji içeceklerini hekime danışmadan kullanmayın."
+    ],
+    [
+     "Sıcak hava riskleri",
+     "Sıcakta uzun süreli eğitimde vücut ısısının çok yükselmesi, bilinç bulanıklığı ve konfüzyon sıcak çarpmasını düşündürür. Kişi serin bir yere alınır, soğutulmaya başlanır ve 112 aranır. Sigara, kanın oksijen taşıma kapasitesini ve akciğer fonksiyonlarını bozarak dayanıklılığı düşürür."
+    ]
+   ],
+   "mustKnow": [
+    "BKİ = kg ÷ m²; normal 18,5–24,9.",
+    "Karbonhidrat ve protein ≈ 4 kcal/g, yağ ≈ 9 kcal/g.",
+    "Sağlıklı kilo kaybı: haftada yaklaşık 0,5–1 kg.",
+    "Açık saman sarısı idrar = yeterli sıvı; susama geç işarettir.",
+    "Yetişkin uyku ihtiyacı: 7–9 saat.",
+    "Sınav günü yenilik yok: yeni ayakkabı, yeni takviye, denenmemiş yemek denenmez.",
+    "Boy-kilo/BKİ şartları için güncel kılavuz kontrol edilir.",
+    "Sıcak çarpması: serin yere al, soğut, 112."
+   ],
+   "haps": [
+    {
+     "f": "BKİ formülü?",
+     "b": "Ağırlık (kg) ÷ boy (m)². Örnek: 70 kg, 1,75 m → ≈ 22,9.",
+     "hot": true
+    },
+    {
+     "f": "DSÖ'ye göre normal BKİ aralığı?",
+     "b": "18,5–24,9; 25,0–29,9 fazla kilolu, 30 ve üzeri obez.",
+     "hot": true
+    },
+    {
+     "f": "1 g yağ, karbonhidrat ve protein kaç kcal?",
+     "b": "Yağ ≈ 9; karbonhidrat ve protein ≈ 4 kcal."
+    },
+    {
+     "f": "Yeterli sıvı alımının pratik göstergesi?",
+     "b": "Açık saman sarısı idrar rengi."
+    },
+    {
+     "f": "Sınav sabahı ne yenmeli?",
+     "b": "Daha önce denenmiş, hafif ve sindirimi kolay bir kahvaltı.",
+     "hot": true
+    },
+    {
+     "f": "Kutu nefes nasıl yapılır?",
+     "b": "Eşit sürelerle (ör. 4 sn) nefes al – tut – ver – bekle."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Beden kitle indeksi (BKİ) nasıl hesaplanır?",
+     "o": [
+      "Vücut ağırlığı (kg) ÷ boy (m)²",
+      "Boy (cm) ÷ vücut ağırlığı (kg)",
+      "Vücut ağırlığı (kg) × boy (m)",
+      "Boy (m)² ÷ vücut ağırlığı (kg)",
+      "Vücut ağırlığı (kg) − boy (cm)"
+     ],
+     "a": 0,
+     "e": "BKİ, kilogram cinsinden ağırlığın metre cinsinden boyun karesine bölünmesiyle bulunur.",
+     "l": 1
+    },
+    {
+     "q": "Boyu 1,75 m, ağırlığı 70 kg olan bir adayın BKİ değeri yaklaşık kaçtır?",
+     "o": [
+      "22,9",
+      "20,4",
+      "21,6",
+      "24,1",
+      "25,3"
+     ],
+     "a": 0,
+     "e": "1,75² = 3,0625; 70 ÷ 3,0625 ≈ 22,9 kg/m².",
+     "l": 2
+    },
+    {
+     "q": "Boyu 1,80 m, ağırlığı 90 kg olan bir kişinin BKİ'si Dünya Sağlık Örgütü sınıflamasına göre hangi gruptadır?",
+     "o": [
+      "Zayıf (18,5'in altı)",
+      "Normal (18,5–24,9)",
+      "Fazla kilolu (25,0–29,9)",
+      "Obez (30 ve üzeri)",
+      "Ağır zayıf (16'nın altı)"
+     ],
+     "a": 2,
+     "e": "1,80² = 3,24; 90 ÷ 3,24 ≈ 27,8. Bu değer 25,0–29,9 aralığında olduğundan fazla kilolu grubundadır.",
+     "l": 2
+    },
+    {
+     "q": "Boyu 1,60 m olan bir kişinin BKİ değerinin 25'i aşmaması için ağırlığı en fazla kaç kg olabilir?",
+     "o": [
+      "58",
+      "61",
+      "64",
+      "67",
+      "70"
+     ],
+     "a": 2,
+     "e": "BKİ = ağırlık ÷ boy² olduğundan ağırlık = BKİ × boy². 1,60² = 2,56; 25 × 2,56 = 64 kg.",
+     "l": 3
+    },
+    {
+     "q": "Dünya Sağlık Örgütü sınıflamasına göre yetişkinlerde normal kabul edilen BKİ aralığı hangisidir?",
+     "o": [
+      "16,0–18,4",
+      "18,5–24,9",
+      "25,0–29,9",
+      "30,0–34,9",
+      "35,0–39,9"
+     ],
+     "a": 1,
+     "e": "Yetişkinlerde 18,5–24,9 normal, 25,0–29,9 fazla kilolu, 30 ve üzeri obez kabul edilir.",
+     "l": 1
+    },
+    {
+     "q": "BKİ'nin bir değerlendirme ölçütü olarak en önemli sınırlılığı hangisidir?",
+     "o": [
+      "Kas kütlesi ile yağ kütlesini birbirinden ayırt edememesi",
+      "Hesaplanmasının çok karmaşık olması",
+      "Yalnızca çocuklarda kullanılabilmesi",
+      "Boy ölçüsü gerektirmemesi",
+      "Sadece kadınlar için geçerli olması"
+     ],
+     "a": 0,
+     "e": "Kas kütlesi yüksek bir sporcunun BKİ'si yüksek çıkabilir; bu yüzden BKİ tek başına vücut yağını göstermez.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki besin öğelerinden hangisi gram başına en fazla enerji sağlar?",
+     "o": [
+      "Karbonhidrat (yaklaşık 4 kcal/g)",
+      "Yağ (yaklaşık 9 kcal/g)",
+      "Protein (yaklaşık 4 kcal/g)",
+      "Su",
+      "Lif"
+     ],
+     "a": 1,
+     "e": "Yağlar gram başına yaklaşık 9 kcal, karbonhidrat ve protein ise yaklaşık 4 kcal enerji verir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğünde 50 g karbonhidrat, 20 g protein ve 10 g yağ bulunuyor. Karbonhidrat ve protein için 4 kcal/g, yağ için 9 kcal/g alınırsa öğünün enerjisi yaklaşık kaç kcal'dir?",
+     "o": [
+      "330",
+      "350",
+      "390",
+      "410",
+      "370"
+     ],
+     "a": 4,
+     "e": "50 × 4 = 200, 20 × 4 = 80, 10 × 9 = 90; toplam 200 + 80 + 90 = 370 kcal.",
+     "l": 2
+    },
+    {
+     "q": "Yoğun bir antrenmandan sonra toparlanmayı desteklemek için en uygun beslenme yaklaşımı hangisidir?",
+     "o": [
+      "Karbonhidrat ve protein içeren dengeli bir öğün ile kaybedilen sıvıyı yerine koymak",
+      "Saatlerce hiçbir şey yememek",
+      "Yalnızca şekerli içecek tüketmek",
+      "Sadece kahve içmek",
+      "Yalnızca yağlı yiyecekler tüketmek"
+     ],
+     "a": 0,
+     "e": "Karbonhidrat kas glikojen depolarını yeniler, protein kas onarımına katkı sağlar; sıvı kaybı da telafi edilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Proteinin vücuttaki en temel görevi aşağıdakilerden hangisidir?",
+     "o": [
+      "Dokuların, özellikle kasların yapımı ve onarımı",
+      "Vücudun tek enerji kaynağı olmak",
+      "Kemiklere renk vermek",
+      "Görmeyi sağlamak",
+      "Suyu depolamak"
+     ],
+     "a": 0,
+     "e": "Protein, kas ve diğer dokuların yapı taşıdır; antrenman sonrası onarımda önemlidir.",
+     "l": 1
+    },
+    {
+     "q": "Yüksek şiddetli egzersizlerde (örneğin sürat koşusu) kasların öncelikli yakıt kaynağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Vitaminler",
+      "Lifler",
+      "Mineraller",
+      "Karbonhidratlar (glikoz ve glikojen)",
+      "Su"
+     ],
+     "a": 3,
+     "e": "Yüksek şiddette enerji hızlı üretilmek zorundadır; bunun ana kaynağı karbonhidratlardır.",
+     "l": 2
+    },
+    {
+     "q": "Vücudun yeterli sıvı aldığını gösteren pratik işaretlerden biri aşağıdakilerden hangisidir?",
+     "o": [
+      "İdrar renginin açık saman sarısı olması",
+      "İdrar renginin koyu kahverengi olması",
+      "Gün boyu çok az idrara çıkmak",
+      "Sürekli ağız kuruluğu",
+      "Baş ağrısı ve halsizlik"
+     ],
+     "a": 0,
+     "e": "Açık renkli idrar genellikle yeterli sıvı alındığını gösterir; koyu idrar ve ağız kuruluğu sıvı eksikliğine işaret eder.",
+     "l": 1
+    },
+    {
+     "q": "Egzersiz sırasında sıvı tüketimiyle ilgili en doğru ifade hangisidir?",
+     "o": [
+      "Yalnızca çok susayınca su içilmelidir.",
+      "Egzersiz sırasında su içmek her zaman zararlıdır.",
+      "Sıvı ihtiyacı hava sıcaklığından etkilenmez.",
+      "Su yerine yalnızca enerji içeceği tüketilmelidir.",
+      "Susama hissi gelişmeden önce düzenli aralıklarla sıvı almak gerekir."
+     ],
+     "a": 4,
+     "e": "Susama hissi sıvı kaybının geç bir işaretidir; özellikle sıcak havada düzenli sıvı alımı performansı korur.",
+     "l": 2
+    },
+    {
+     "q": "Sıcak havada saatlerce süren ve yoğun terlemeye yol açan bir eğitimde yalnızca bol miktarda düz su içilmesinin olası riski hangisidir?",
+     "o": [
+      "Kan şekerinin kalıcı olarak yükselmesi",
+      "Terle kaybedilen sodyum yerine konmadığından kandaki sodyumun aşırı düşmesi (hiponatremi)",
+      "Kemik yoğunluğunun aniden artması",
+      "Görme keskinliğinin artması",
+      "Kasların hiç yorulmaması"
+     ],
+     "a": 1,
+     "e": "Uzun süreli yoğun terlemede tuz da kaybedilir; aşırı miktarda yalnızca düz su içmek kan sodyumunu tehlikeli biçimde düşürebilir. Bu nedenle elektrolitler de dikkate alınır.",
+     "l": 3
+    },
+    {
+     "q": "Yetişkinler için genellikle önerilen gece uyku süresi hangisidir?",
+     "o": [
+      "3–4 saat",
+      "7–9 saat",
+      "4–5 saat",
+      "11–12 saat",
+      "13–14 saat"
+     ],
+     "a": 1,
+     "e": "Sağlık kuruluşları yetişkinler için gecelik 7–9 saat uyku önermektedir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi uyku kalitesini artırmaya yönelik doğru bir uygulamadır?",
+     "o": [
+      "Akşam geç saatte kafeinli içecek tüketmek",
+      "Yatakta uzun süre telefonla vakit geçirmek",
+      "Yatmadan hemen önce ağır yemek yemek",
+      "Her gün benzer saatlerde yatıp kalkmak ve yatmadan önce ekran kullanımını azaltmak",
+      "Her gece farklı saatte uyumak"
+     ],
+     "a": 3,
+     "e": "Düzenli uyku saatleri, karanlık ve sessiz ortam ile yatmadan önce ekran ve kafeinden kaçınmak uyku kalitesini artırır.",
+     "l": 2
+    },
+    {
+     "q": "Yetersiz uykunun mülakat ve fiziki test performansına olası etkisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Tepki süresinin kısalması",
+      "Dikkat süresinin uzaması",
+      "Kas toparlanmasının hızlanması",
+      "Hiçbir etkisinin olmaması",
+      "Dikkat ve tepki süresinin olumsuz etkilenmesi, yorgunluğun artması"
+     ],
+     "a": 4,
+     "e": "Uykusuzluk dikkat, karar verme ve reaksiyon süresini olumsuz etkiler; toparlanmayı da yavaşlatır.",
+     "l": 2
+    },
+    {
+     "q": "Sınav öncesi gece kahve ve enerji içeceği gibi kafeinli içeceklerin akşam saatlerinde tüketilmemesi neden önerilir?",
+     "o": [
+      "Kafeinin kasları hemen güçlendirmesi",
+      "Kafeinin etkisi saatlerce sürdüğünden uykuya dalmayı ve uyku kalitesini bozabilmesi",
+      "Kafeinin uykuyu derinleştirmesi",
+      "Kafeinin vücuttan dakikalar içinde atılması",
+      "Kafeinin hiçbir etkisinin olmaması"
+     ],
+     "a": 1,
+     "e": "Kafeinin uyarıcı etkisi saatlerce sürebilir; akşam tüketimi uykuyu geciktirir ve kalitesini düşürür.",
+     "l": 2
+    },
+    {
+     "q": "Sınav öncesi stresi azaltmak için kullanılabilecek basit bir yöntem hangisidir?",
+     "o": [
+      "Hızlı ve yüzeysel nefes almak",
+      "Nefesi uzun süre tutmak",
+      "Diyaframdan yavaş ve derin nefes almak",
+      "Birkaç fincan kahve içmek",
+      "Uyumadan sabaha kadar ders çalışmak"
+     ],
+     "a": 2,
+     "e": "Yavaş ve derin diyafram nefesi vücudun gevşeme tepkisini destekler, kalp atımını ve gerginliği azaltır.",
+     "l": 1
+    },
+    {
+     "q": "'Kutu nefes' tekniğinde uygulanan sıra hangisidir?",
+     "o": [
+      "Hızlıca 20 kez nefes alıp ver",
+      "Nefesi bir dakika tut",
+      "Yalnızca ağızdan sürekli hızlı nefes al",
+      "Nefes vermeden art arda nefes al",
+      "Belirli bir süre (örneğin 4 saniye) nefes al, aynı süre tut, aynı süre ver, aynı süre bekle"
+     ],
+     "a": 4,
+     "e": "Kutu nefes; eşit sürelerle nefes alma, tutma, verme ve bekleme adımlarından oluşan, dikkati toplamaya yardımcı bir yöntemdir.",
+     "l": 2
+    },
+    {
+     "q": "Mülakattan önce 'Kesin başarısız olacağım' diye düşünen bir aday, bu düşünceyi 'İyi hazırlandım, elimden gelenin en iyisini yapacağım' şeklinde değiştiriyor. Bu yöntem hangisidir?",
+     "o": [
+      "Kaçınma davranışı",
+      "İnkâr",
+      "Erteleme",
+      "Aşırı genelleme",
+      "Olumsuz düşünceyi gerçekçi ve olumlu biçimde yeniden çerçeveleme (olumlu iç konuşma)"
+     ],
+     "a": 4,
+     "e": "Olumsuz otomatik düşünceleri fark edip daha gerçekçi ve destekleyici ifadelerle değiştirmek kaygıyı yönetmede etkilidir.",
+     "l": 3
+    },
+    {
+     "q": "Kaygı ve performans ilişkisiyle ilgili en doğru ifade hangisidir?",
+     "o": [
+      "Kaygı ne kadar yüksekse performans o kadar artar.",
+      "Hiç kaygı duymamak her zaman en iyi performansı sağlar.",
+      "Kaygının performansla hiçbir ilişkisi yoktur.",
+      "Orta düzeyde bir uyarılma performansı destekleyebilir; çok düşük ya da çok yüksek kaygı performansı düşürür.",
+      "Kaygı yalnızca fiziki testleri etkiler."
+     ],
+     "a": 3,
+     "e": "Ters U ilişkisi olarak bilinen bu yaklaşıma göre orta düzey uyarılma dikkati artırır, aşırı kaygı ise performansı bozar.",
+     "l": 3
+    },
+    {
+     "q": "Sınav sabahı kahvaltısı için en uygun seçim hangisidir?",
+     "o": [
+      "Hiç denenmemiş, çok baharatlı bir yemek",
+      "Daha önce denenmiş, hafif ve sindirimi kolay bir kahvaltı",
+      "Çok ağır ve yağlı bir kahvaltı",
+      "Yalnızca enerji içeceği",
+      "Hiçbir şey yememek ve içmemek"
+     ],
+     "a": 1,
+     "e": "Sınav günü sürpriz yaşamamak için alışık olunan, hafif ve dengeli bir kahvaltı tercih edilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "Fiziki yeterlilik testi günü için aşağıdakilerden hangisi doğru bir öneridir?",
+     "o": [
+      "İlk kez o gün yeni ayakkabı giymek",
+      "Test sabahı yeni bir takviye ürünü denemek",
+      "Teste ısınmadan başlamak",
+      "Test öncesi gece sabaha kadar antrenman yapmak",
+      "Daha önce antrenmanlarda kullanılmış, ayağa oturmuş spor ayakkabıyla teste girmek"
+     ],
+     "a": 4,
+     "e": "Sınav günü yenilik denenmez; alışılmış ekipman ve rutin sakatlık ve sürpriz riskini azaltır.",
+     "l": 1
+    },
+    {
+     "q": "Fiziki yeterlilik testinden önceki gece için en uygun davranış hangisidir?",
+     "o": [
+      "Gece geç saate kadar yoğun antrenman yapmak",
+      "Ağır antrenman yapmamak, hafif bir akşam yemeği yemek ve erken yatmak",
+      "Hiç uyumadan teste gitmek",
+      "Çok ağır ve yağlı bir akşam yemeği yemek",
+      "Gece boyunca enerji içeceği tüketmek"
+     ],
+     "a": 1,
+     "e": "Test öncesi dinç olmak için yorucu antrenmandan kaçınılmalı ve yeterli uyku alınmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Performans artırıcı takviye veya enerji içecekleri kullanımıyla ilgili en doğru yaklaşım hangisidir?",
+     "o": [
+      "Ne kadar çok kullanılırsa o kadar yararlı olduğunu düşünmek",
+      "Arkadaşların önerisiyle doz ayarlamak",
+      "Hekime danışmadan kullanmamak; içeriği bilinmeyen ürünlerin sağlık riski taşıyabileceğini bilmek",
+      "Sınav günü ilk kez yüksek dozda denemek",
+      "İçeriğini okumadan internetten satın almak"
+     ],
+     "a": 2,
+     "e": "Bazı takviyeler sağlık sorunlarına yol açabilir veya yasaklı maddeler içerebilir; bilinçli ve hekim önerisiyle hareket edilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Mülakat ya da test öncesinde kısa sürede aç kalarak ve aşırı terleyerek kilo vermeye çalışmanın en önemli sakıncası hangisidir?",
+     "o": [
+      "Kas kütlesinin hızla artması",
+      "Dayanıklılığın kalıcı olarak yükselmesi",
+      "Uykunun derinleşmesi",
+      "Sıvı ve kas kaybına bağlı halsizlik ve performans düşüşü",
+      "Sağlığa hiçbir etkisinin olmaması"
+     ],
+     "a": 3,
+     "e": "Hızlı kilo kaybı çoğunlukla sıvı ve kas kaybıdır; baş dönmesi, halsizlik ve performans düşüşüne yol açabilir.",
+     "l": 2
+    },
+    {
+     "q": "Sağlıklı ve sürdürülebilir kilo kaybı için genellikle önerilen hız hangisidir?",
+     "o": [
+      "Haftada 5–6 kg",
+      "Günde 2 kg",
+      "Haftada yaklaşık 0,5–1 kg",
+      "Haftada 10 kg",
+      "Ayda 20 kg"
+     ],
+     "a": 2,
+     "e": "Haftada yaklaşık 0,5–1 kg kayıp, kas kaybını sınırlar ve sürdürülebilir kabul edilir.",
+     "l": 2
+    },
+    {
+     "q": "Kilo kaybının temel ilkesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Alınan enerjinin harcanandan fazla olması",
+      "Yalnızca su içilmesi",
+      "Hiç hareket edilmemesi",
+      "Alınan enerjinin harcanan enerjiden az olması (enerji açığı)",
+      "Öğünlerin tamamen atlanması"
+     ],
+     "a": 3,
+     "e": "Vücut ağırlığı enerji dengesine bağlıdır; düzenli enerji açığı kilo kaybını sağlar.",
+     "l": 1
+    },
+    {
+     "q": "1 kg vücut yağının yaklaşık 7700 kcal enerjiye karşılık geldiği kabul edilirse, her gün 500 kcal enerji açığı oluşturan bir kişi 14 günde yaklaşık kaç kg yağ kaybeder?",
+     "o": [
+      "0,5",
+      "0,7",
+      "1,2",
+      "1,5",
+      "0,9"
+     ],
+     "a": 4,
+     "e": "14 gün × 500 kcal = 7000 kcal; 7000 ÷ 7700 ≈ 0,9 kg. Bu değer kaba bir tahmindir, gerçek kayıp kişiden kişiye değişir.",
+     "l": 3
+    },
+    {
+     "q": "Sindirime yardımcı olan ve uzun süre tokluk sağlayan lif bakımından zengin besinler hangileridir?",
+     "o": [
+      "Şekerli içecekler",
+      "Beyaz ekmek ve şekerlemeler",
+      "Kızartılmış atıştırmalıklar",
+      "Tam tahıllar, kuru baklagiller, sebze ve meyveler",
+      "Margarin ve tereyağı"
+     ],
+     "a": 3,
+     "e": "Lif; tam tahıllar, baklagiller, sebze ve meyvelerde bulunur, sindirimi düzenler ve tokluk hissi verir.",
+     "l": 1
+    },
+    {
+     "q": "Sigara kullanımının dayanıklılık performansı üzerindeki etkisi hangisidir?",
+     "o": [
+      "Akciğer fonksiyonlarını ve kanın oksijen taşıma kapasitesini olumsuz etkileyerek performansı düşürür.",
+      "Akciğer kapasitesini artırır.",
+      "Dayanıklılığı geliştirir.",
+      "Kalp sağlığını korur.",
+      "Hiçbir etkisi yoktur."
+     ],
+     "a": 0,
+     "e": "Sigaradaki karbonmonoksit kanın oksijen taşımasını azaltır; akciğer fonksiyonları da zarar görür.",
+     "l": 1
+    },
+    {
+     "q": "Sınav kaygısıyla ilgili en doğru ifade hangisidir?",
+     "o": [
+      "Her türlü heyecan hastalık belirtisidir.",
+      "Bir miktar heyecan normaldir; günlük işlevleri bozan yoğun kaygıda uzman desteği alınabilir.",
+      "Kaygı yalnızca hazırlıksız adaylarda görülür.",
+      "Kaygıyı azaltmanın tek yolu sınavdan vazgeçmektir.",
+      "Kaygı hiçbir zaman fiziksel belirti vermez."
+     ],
+     "a": 1,
+     "e": "Sınav öncesi heyecan doğaldır; ancak uykuyu, iştahı ve işlevselliği ciddi bozuyorsa psikolojik destek yararlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Antrenmandan sonra kas onarımında önemli rol oynayan büyüme hormonu salgısının büyük kısmı ne zaman gerçekleşir?",
+     "o": [
+      "Yalnızca yemek yerken",
+      "Gece uykusunun derin uyku evrelerinde",
+      "Sadece antrenmanın ilk dakikasında",
+      "Uyanıkken hiç hareket edilmediğinde",
+      "Yalnızca su içildiğinde"
+     ],
+     "a": 1,
+     "e": "Büyüme hormonunun önemli bir kısmı derin uykuda salgılanır; bu nedenle yeterli uyku toparlanma için gereklidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki durumlardan hangisi günlük su ihtiyacını artırır?",
+     "o": [
+      "Sıcak havada yoğun egzersiz yapmak",
+      "Serin ortamda dinlenmek",
+      "Uyumak",
+      "Kitap okumak",
+      "Kısa süre oturmak"
+     ],
+     "a": 0,
+     "e": "Terleme ile kaybedilen sıvı arttıkça su ihtiyacı da artar; sıcak hava ve egzersiz bunun başlıca nedenleridir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangileri sağlıklı beslenme alışkanlığıdır?\nI. Öğün atlamamak\nII. Farklı besin gruplarından çeşitli tüketmek\nIII. Gün içindeki sıvı ihtiyacını büyük ölçüde şekerli içeceklerle karşılamak",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Düzenli öğün ve çeşitlilik sağlıklı beslenmenin temelidir; şekerli içecekler ana sıvı kaynağı olmamalıdır.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Vardiyalı ve gece nöbetli çalışan görevdeki personel için uyku düzeniyle ilgili en doğru öneri hangisidir?",
+     "o": [
+      "Nöbet sonrası hiç uyumadan günlük işlere devam etmek",
+      "Vardiya bitiminde yoğun kafein almak",
+      "Vardiya sonrası karanlık ve sessiz bir ortamda uyumak, vardiyanın son saatlerinde kafeinden kaçınmak",
+      "Uykuyu tamamen hafta sonuna bırakmak",
+      "Gündüz uykusunu aydınlık ve gürültülü bir ortamda almak"
+     ],
+     "a": 2,
+     "e": "Vardiyalı çalışmada uyku ortamını karartmak ve kafeini uykudan saatler önce kesmek uyku kalitesini korur.",
+     "l": 2
+    },
+    {
+     "q": "Uzun süreli yoğun iş stresine bağlı duygusal tükenme, işe yabancılaşma ve başarı hissinde azalma ile kendini gösteren duruma ne ad verilir?",
+     "o": [
+      "Tükenmişlik (burnout) sendromu",
+      "Sıcak çarpması",
+      "Hipotermi",
+      "Gecikmiş kas ağrısı",
+      "Hiponatremi"
+     ],
+     "a": 0,
+     "e": "Tükenmişlik kronik iş stresinin sonucudur; destek almak, dinlenme ve iş-yaşam dengesi önemlidir.",
+     "l": 2
+    },
+    {
+     "q": "Sıcak havada uzun süreli eğitim yapan bir personelde vücut ısısı çok yükselmiş, bilinç bulanıklığı ve konfüzyon gelişmişse bu durum hangisine işaret edebilir ve ilk yapılması gereken nedir?",
+     "o": [
+      "Gecikmiş kas ağrısı; antrenmana devam ettirmek",
+      "Hipotermi; kişiyi battaniyeyle sıkıca sarmak",
+      "Normal yorgunluk; güneşte dinlendirmek",
+      "Kas krampı; hemen koşturmak",
+      "Sıcak çarpması; kişiyi serin bir yere alıp soğutmaya başlamak ve 112'yi aramak"
+     ],
+     "a": 4,
+     "e": "Sıcak çarpması acil bir durumdur; vücut hızla soğutulmalı ve acil yardım çağrılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Boyu 1,70 m, ağırlığı 60 kg olan bir kişinin BKİ değeri yaklaşık kaçtır?",
+     "o": [
+      "18,2",
+      "19,5",
+      "22,1",
+      "23,4",
+      "20,8"
+     ],
+     "a": 4,
+     "e": "1,70² = 2,89; 60 ÷ 2,89 ≈ 20,8 kg/m².",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}

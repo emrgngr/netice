@@ -3,7 +3,9 @@ import 'package:material_ui/material_ui.dart';
 import 'ads/ad_admin.dart';
 import 'ads/ads.dart';
 import 'core/library.dart';
+import 'core/mevzuat.dart';
 import 'core/progress.dart';
+import 'core/updates.dart';
 import 'l10n/l10n.dart';
 import 'ui/day_night.dart';
 import 'ui/onboarding_screen.dart';
@@ -23,6 +25,9 @@ Future<void> main() async {
   // Reklamlar (Netice'deki sistemin aynısı, ayrı liste): yönetici ayarları ve yayın listesi.
   AdAdmin.instance.load();
   AdService.instance.refresh();
+  // Yeni sürüm ve mevzuat güncellemeleri: beklenmez, internet yoksa sessizce atlanır.
+  MevzuatService.instance.load();
+  UpdateService.instance.check();
   runApp(SinavApp(progress: p));
 }
 
