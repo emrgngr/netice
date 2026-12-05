@@ -676,6 +676,100 @@
     "zh": "全新 Netice 标志：应用图标、启动画面和应用内标志已全部更新。"
    }
   ],
+  "1.0.18": [
+   {
+    "ar": "أصبح المظهر «تلقائي» يتبع الوقت: فاتح نهارًا وداكن ليلًا. أُضيف خيار «النظام» لاتباع إعداد الهاتف.",
+    "az": "\"Avtomatik\" görünüş artıq saata görə dəyişir: gündüz açıq, gecə tünd. Telefonun ayarına uyğunlaşmaq üçün \"Sistem\" seçimi əlavə edildi.",
+    "de": "Das Erscheinungsbild „Automatisch“ richtet sich jetzt nach der Uhrzeit: tagsüber hell, nachts dunkel. Mit der neuen Option „System“ folgt es der Einstellung Ihres Telefons.",
+    "en": "\"Automatic\" appearance now follows the time of day: light by day, dark at night. A \"System\" option was added to follow your phone's setting.",
+    "es": "La apariencia «Automática» ahora sigue la hora del día: clara de día, oscura de noche. Se añadió la opción «Sistema» para seguir el ajuste del teléfono.",
+    "fr": "L'apparence « Automatique » suit désormais l'heure : claire le jour, sombre la nuit. Une option « Système » a été ajoutée pour suivre le réglage du téléphone.",
+    "hi": "\"स्वचालित\" रूप अब समय के अनुसार बदलता है: दिन में हल्का, रात में गहरा। फ़ोन की सेटिंग का पालन करने के लिए \"सिस्टम\" विकल्प जोड़ा गया।",
+    "id": "Tampilan \"Otomatis\" kini mengikuti waktu: terang di siang hari, gelap di malam hari. Opsi \"Sistem\" ditambahkan untuk mengikuti pengaturan ponsel.",
+    "it": "L'aspetto «Automatico» ora segue l'ora del giorno: chiaro di giorno, scuro di notte. È stata aggiunta l'opzione «Sistema» per seguire l'impostazione del telefono.",
+    "ja": "「自動」の外観は時刻に合わせて切り替わります：昼はライト、夜はダーク。端末の設定に合わせる「システム」オプションを追加しました。",
+    "ko": "'자동' 화면 모드가 이제 시간에 따라 바뀝니다: 낮에는 밝게, 밤에는 어둡게. 휴대폰 설정을 따르는 '시스템' 옵션이 추가되었습니다.",
+    "p": [],
+    "pt": "A aparência «Automática» agora segue a hora do dia: clara de dia, escura à noite. Foi adicionada a opção «Sistema» para seguir a configuração do telefone.",
+    "ru": "Режим оформления «Автоматически» теперь зависит от времени суток: днём светлый, ночью тёмный. Добавлен вариант «Системный», чтобы следовать настройке телефона.",
+    "tr": "\"Otomatik\" görünüm artık saate göre değişir: gündüz açık, gece koyu. Telefonun ayarına uymak için \"Sistem\" seçeneği eklendi.",
+    "zh": "“自动”外观现在按时间切换：白天浅色，夜间深色。新增“系统”选项，可跟随手机设置。"
+   },
+   {
+    "ar": "يظهر السعر في شاشة «لماذا Netice» الآن مطابقًا لسعر المتجر في شاشة Pro.",
+    "az": "\"Niyə Netice\" ekranındakı qiymət Pro ekranındakı mağaza qiyməti ilə eyni göstərilir.",
+    "de": "Der Preis im Bildschirm „Warum Netice“ entspricht jetzt dem Store-Preis im Pro-Bildschirm.",
+    "en": "The price on the Why Netice screen now matches the store price on the Pro screen.",
+    "es": "El precio de la pantalla ¿Por qué Netice? ahora coincide con el precio de la tienda en la pantalla Pro.",
+    "fr": "Le prix de l'écran Pourquoi Netice correspond désormais au prix de la boutique sur l'écran Pro.",
+    "hi": "\"Netice क्यों\" स्क्रीन पर कीमत अब Pro स्क्रीन पर स्टोर की कीमत के समान दिखती है।",
+    "id": "Harga di layar Mengapa Netice kini sama dengan harga toko di layar Pro.",
+    "it": "Il prezzo nella schermata Perché Netice ora corrisponde al prezzo dello store nella schermata Pro.",
+    "ja": "「Netice を選ぶ理由」画面の価格が Pro 画面のストア価格と同じになりました。",
+    "ko": "'왜 Netice인가' 화면의 가격이 Pro 화면의 스토어 가격과 같게 표시됩니다.",
+    "p": [],
+    "pt": "O preço na tela Por que Netice agora coincide com o preço da loja na tela Pro.",
+    "ru": "Цена на экране «Почему Netice» теперь совпадает с ценой магазина на экране Pro.",
+    "tr": "Neden Netice ekranındaki fiyat, Pro ekranındaki mağaza fiyatıyla aynı gösterilir.",
+    "zh": "“为什么选择 Netice”页面上的价格现在与 Pro 页面上的商店价格一致。"
+   }
+  ],
+  "1.0.19": [
+   {
+    "ar": "في المكتبة، يؤدي الضغط على قسم من ملاحظة درس مقسّمة من مستند إلى فتح صفحات ذلك القسم بدلًا من بداية المستند.",
+    "az": "Kitabxanada sənəddən bölünmüş dərs qeydinin bölməsinə toxunduqda sənədin əvvəli deyil, həmin bölmənin səhifələri açılır.",
+    "de": "In der Bibliothek öffnet ein Tipp auf einen Abschnitt einer aufgeteilten Unterrichtsnotiz jetzt die Seiten dieses Abschnitts statt des Dokumentanfangs.",
+    "en": "In the Library, tapping a section of a lecture note split from a document now opens that section's pages, not the start of the document.",
+    "es": "En la Biblioteca, al tocar una sección de un apunte dividido de un documento se abren las páginas de esa sección, no el inicio del documento.",
+    "fr": "Dans la Bibliothèque, toucher une section d'une note de cours découpée d'un document ouvre les pages de cette section, et non le début du document.",
+    "hi": "लाइब्रेरी में, दस्तावेज़ से विभाजित पाठ नोट के किसी खंड पर टैप करने से दस्तावेज़ की शुरुआत नहीं, बल्कि उसी खंड के पृष्ठ खुलते हैं।",
+    "id": "Di Pustaka, mengetuk bagian catatan pelajaran yang dipecah dari dokumen kini membuka halaman bagian itu, bukan awal dokumen.",
+    "it": "Nella Libreria, toccando una sezione di un appunto diviso da un documento si aprono le pagine di quella sezione, non l'inizio del documento.",
+    "ja": "ライブラリで、文書から分割された授業ノートのセクションをタップすると、文書の先頭ではなくそのセクションのページが開きます。",
+    "ko": "라이브러리에서 문서에서 나뉜 수업 노트의 섹션을 누르면 문서 처음이 아니라 해당 섹션의 페이지가 열립니다.",
+    "p": [],
+    "pt": "Na Biblioteca, tocar em uma seção de uma nota de aula dividida de um documento abre as páginas dessa seção, não o início do documento.",
+    "ru": "В библиотеке нажатие на раздел конспекта, разделённого из документа, открывает страницы этого раздела, а не начало документа.",
+    "tr": "Kütüphanede belgeden bölünen ders notunun bölümüne dokununca belgenin başı değil, o bölümün sayfaları açılır.",
+    "zh": "在资料库中，点按从文档拆分出的课堂笔记的某一节，将打开该节所在的页面，而不是文档开头。"
+   },
+   {
+    "ar": "قائمة \"الأقسام\" في كل ملاحظة ومستند: اضغط على عنوان للانتقال إلى صفحته في المستند الأصلي أو إلى العنوان في النص.",
+    "az": "Hər qeyd və sənəddə \"Bölmələr\" siyahısı: başlığa toxunduqda orijinal sənəddə həmin səhifəyə, mətndə həmin başlığa keçilir.",
+    "de": "Liste \"Abschnitte\" in jeder Notiz und jedem Dokument: Ein Tipp auf eine Überschrift springt zur Seite im Originaldokument oder zur Überschrift im Text.",
+    "en": "\"Sections\" list in every note and document: tap a heading to jump to its page in the original document or to the heading in the text.",
+    "es": "Lista de \"Secciones\" en cada nota y documento: toca un título para ir a su página en el documento original o al título en el texto.",
+    "fr": "Liste « Sections » dans chaque note et document : touchez un titre pour aller à sa page dans le document original ou au titre dans le texte.",
+    "hi": "हर नोट और दस्तावेज़ में \"खंड\" सूची: किसी शीर्षक पर टैप करें और मूल दस्तावेज़ में उसके पृष्ठ या पाठ में उस शीर्षक पर जाएँ।",
+    "id": "Daftar \"Bagian\" di setiap catatan dan dokumen: ketuk judul untuk menuju halamannya di dokumen asli atau ke judul di teks.",
+    "it": "Elenco \"Sezioni\" in ogni nota e documento: tocca un titolo per andare alla sua pagina nel documento originale o al titolo nel testo.",
+    "ja": "すべてのノートと文書に「セクション」一覧：見出しをタップすると、元の文書のそのページ、またはテキストのその見出しに移動します。",
+    "ko": "모든 노트와 문서에 '섹션' 목록: 제목을 누르면 원본 문서의 해당 페이지나 텍스트의 해당 제목으로 이동합니다.",
+    "p": [],
+    "pt": "Lista de \"Seções\" em cada nota e documento: toque em um título para ir à sua página no documento original ou ao título no texto.",
+    "ru": "Список «Разделы» в каждой заметке и документе: нажмите на заголовок, чтобы перейти к его странице в исходном документе или к заголовку в тексте.",
+    "tr": "Her not ve belgede \"Bölümler\" listesi: başlığa dokununca orijinal belgede o sayfaya, metinde o başlığa gidilir.",
+    "zh": "每个笔记和文档都有“章节”列表：点按标题即可跳到原始文档中的对应页面或文本中的该标题。"
+   },
+   {
+    "ar": "تعرض بطاقات الأقسام اسم القسم أولًا؛ وفي الملاحظة أزرار للانتقال إلى القسم السابق والتالي.",
+    "az": "Bölmə kartlarında bölmənin adı əvvəldə görünür; qeyddə əvvəlki və növbəti bölməyə keçid düymələri var.",
+    "de": "Abschnittskarten zeigen den Abschnittsnamen zuerst; in der Notiz gibt es Schaltflächen zum vorherigen und nächsten Abschnitt.",
+    "en": "Section cards show the section name first; notes have buttons to go to the previous and next section.",
+    "es": "Las tarjetas de sección muestran primero el nombre de la sección; la nota tiene botones para ir a la sección anterior y siguiente.",
+    "fr": "Les cartes de section affichent d'abord le nom de la section ; la note a des boutons vers la section précédente et suivante.",
+    "hi": "खंड कार्ड पर खंड का नाम पहले दिखता है; नोट में पिछले और अगले खंड पर जाने के बटन हैं।",
+    "id": "Kartu bagian menampilkan nama bagian lebih dulu; catatan memiliki tombol ke bagian sebelumnya dan berikutnya.",
+    "it": "Le schede delle sezioni mostrano prima il nome della sezione; nella nota ci sono pulsanti per la sezione precedente e successiva.",
+    "ja": "セクションカードにはセクション名が先に表示され、ノートには前後のセクションへ移動するボタンがあります。",
+    "ko": "섹션 카드에 섹션 이름이 먼저 표시되며, 노트에 이전·다음 섹션으로 이동하는 버튼이 있습니다.",
+    "p": [],
+    "pt": "Os cartões de seção mostram primeiro o nome da seção; a nota tem botões para ir à seção anterior e à próxima.",
+    "ru": "На карточках разделов название раздела стоит первым; в заметке есть кнопки перехода к предыдущему и следующему разделу.",
+    "tr": "Bölüm kartlarında bölüm adı başta görünür; notta önceki ve sonraki bölüme geçiş düğmeleri var.",
+    "zh": "章节卡片优先显示章节名称；笔记中有前往上一节和下一节的按钮。"
+   }
+  ],
   "1.0.2": [
    {
     "ar": "زر الرجوع يعود الآن إلى الصفحة السابقة في كل مكان.",
@@ -1198,5 +1292,6 @@
     "zh": "修复了部分 Windows 电脑上音乐搜索和下载的连接错误。"
    }
   ]
- }
+ },
+ "windows": "1.0.17"
 }
