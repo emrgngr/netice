@@ -74,6 +74,12 @@ flutter:
     - family: Anton
       fonts:
         - asset: assets/fonts/Anton-Regular.ttf
+    # Konu anlatımlarındaki matematik/küme sembolleri (∩ ∪ ℤ ⁿ ✓ …) için yedek yazı tipi.
+    - family: DejaVuSans
+      fonts:
+        - asset: assets/fonts/DejaVuSans.ttf
+        - asset: assets/fonts/DejaVuSans-Bold.ttf
+          weight: 700
 
 # Microsoft Store paketi. identity_name, Partner Center'da "Netice Sınav" adı
 # ayrıldıktan sonra Product identity sayfasındaki değerle değiştirilmelidir.

@@ -64,6 +64,7 @@ Future<void> loadFonts() async {
     ('Lexend', ['Lexend-Regular', 'Lexend-Bold']),
     ('Andika', ['Andika-Regular', 'Andika-Bold']),
     ('Anton', ['Anton-Regular']),
+    ('DejaVuSans', ['DejaVuSans', 'DejaVuSans-Bold']),
   ]) {
     final l = FontLoader(fam);
     for (final f in files) {
