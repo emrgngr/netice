@@ -10,7 +10,7 @@
  "askeri_ceza": {
   "ad": "Askeri Ceza Kanunu",
   "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-05",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1632&MevzuatTur=1&MevzuatTertip=3",
@@ -28,7 +28,7 @@
  "dmk": {
   "ad": "Devlet Memurları Kanunu",
   "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-05",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=657&MevzuatTur=1&MevzuatTertip=5",
@@ -37,17 +37,16 @@
  "emniyet": {
   "ad": "Emniyet Teşkilatı Kanunu",
   "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-05",
-  "tertip_onerisi": 5,
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3201&MevzuatTur=1&MevzuatTertip=3",
   "url_ok": false
  },
  "hmk": {
   "ad": "Hukuk Muhakemeleri Kanunu",
   "hash": "768509d74469599f574fbeb2763d5410527ee2023eef401010a655f437e6f3e8",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-05",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5",
@@ -65,7 +64,7 @@
  "iyuk": {
   "ad": "İdari Yargılama Usulü Kanunu",
   "hash": "8dd3a0720a426ab21c75bb444bc4b509927647202a77c538d79b62144942bffb",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-05",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2577&MevzuatTur=1&MevzuatTertip=5",
@@ -92,10 +91,11 @@
  "ktk": {
   "ad": "Karayolları Trafik Kanunu",
   "hash": "b7e3ff44899b5a31246e2d343e96adc739034f6b1123bf0c66e0e2ae9d69c8bb",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-05",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2918&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": true
+  "url_ok": false
  },
  "ozel_guvenlik": {
   "ad": "Özel Güvenlik Hizmetlerine Dair Kanun",
@@ -118,7 +118,7 @@
  "sahil_guvenlik": {
   "ad": "Sahil Güvenlik Komutanlığı Kanunu",
   "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-05",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2692&MevzuatTur=1&MevzuatTertip=5",
@@ -127,7 +127,7 @@
  "tbk": {
   "ad": "Türk Borçlar Kanunu",
   "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-05",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5",
@@ -145,7 +145,7 @@
  "tmk": {
   "ad": "Türk Medeni Kanunu",
   "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-05",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5",
@@ -163,7 +163,7 @@
  "ttk": {
   "ad": "Türk Ticaret Kanunu",
   "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-05",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5",
