@@ -16,6 +16,8 @@ Su ve toprak, yenilenebilir görünen ama **hızla tükenebilen** iki temel doğ
 
 Bu anlatım, "Türkiye'nin Yer Şekilleri" konusunda verilen akarsu listesini, baraj gölü örneklerini ve göllerin oluşum tablosunu; "Türkiye'nin İklimi ve Bitki Örtüsü" konusunda verilen temel toprak sınıflandırmasını **tekrar etmeden** derinleştirir. Göl türlerini ve hangi akarsuyun hangi denize döküldüğünü o konulardan tekrar etmeniz önerilir; burada bu bilgilerin **nedenleri**, **sonuçları** ve sınavda sorulan **yorum** boyutu üzerinde duracağız.
 
+**Sınav ipucu:** Su ve toprak sorularında "yenilenebilir ama sınırlı" vurgusunu yakalayın; toprağın oluşumunun yüzyıllar, kaybının tek bir sağanak kadar kısa sürebileceği bilgisi yorum sorularının temelidir.
+
 ## 2. Su Döngüsü ve Türkiye'nin Su Varlığı
 
 ### Su döngüsü
@@ -39,6 +41,25 @@ Su varlığının dağılışı da dengesizdir: Yağışın bol olduğu **Doğu 
 :::dikkat Sık yapılan hata: "Türkiye'nin akarsu ve gölü çok, o hâlde su zengini bir ülkedir"
 Akarsu sayısının fazla olması su zenginliği anlamına gelmez. Belirleyici ölçüt **kişi başına düşen kullanılabilir su miktarı**dır ve Türkiye bu ölçütte su stresi sınırının altındadır. Ayrıca yağışın mevsimlere dengesiz dağılması (yaz kuraklığı), buharlaşmanın fazla olması ve kapalı havzaların genişliği, kâğıt üzerindeki potansiyelin tamamının kullanılmasını engeller.
 :::
+
+:::ornek Örnek 1 — İşlem ve yorum
+Bir yılda teknik ve ekonomik olarak kullanılabilir su miktarı 110 milyar m³ olan bir ülkenin nüfusu 88 milyondur.
+
+Bu ülkede kişi başına düşen yıllık kullanılabilir su miktarı ve anlatımda verilen sınıflandırmaya göre ülkenin durumu aşağıdakilerin hangisinde doğru verilmiştir?
+
+A) 12.500 m³ – Su zengini
+B) 1.250 m³ – Su stresi
+C) 1.250 m³ – Su kıtlığı
+D) 125 m³ – Mutlak su kıtlığı
+E) 1.250 m³ – Su zengini
+---
+1. adım — Kişi başına su: 110.000.000.000 m³ ÷ 88.000.000 kişi = **1.250 m³**.
+2. adım — Sınıflandırma: 1.700 m³'ün altı su stresi, 1.000 m³'ün altı su kıtlığı, 500 m³'ün altı mutlak su kıtlığıdır. 1.250 m³, 1.000 ile 1.700 arasında kaldığı için **su stresi** sınıfındadır.
+
+A ve D sıfır sayısının yanlış hesaplanmasından, C sınır değerlerin karıştırılmasından, E ise kişi başına değer yerine toplam miktara bakılmasından kaynaklanan çeldiricilerdir. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Su varlığı sorularında ölçüt kişi başına kullanılabilir sudur; 1.700 – 1.000 – 500 m³ eşiklerini sırasıyla su stresi, su kıtlığı ve mutlak su kıtlığıyla eşleştirin. Türkiye su zengini değildir.
 
 ## 3. Akarsular: Beslenme, Rejim ve Akım
 
@@ -73,7 +94,7 @@ Bir akarsuyun rejiminin düzenli ya da düzensiz olması şu etmenlere bağlıd�
 
 Türkiye'de akarsu rejimlerinin genel tablosu "Türkiye'nin Yer Şekilleri" konusunda verilmiştir: Rejim genellikle düzensizdir; en düzenli rejim Karadeniz'dedir; akım ilkbaharda en yüksektir, Doğu Anadolu'da kar erimesinin gecikmesiyle bu tepe yaz başına kayar.
 
-:::ornek Örnek 1 — Rejim yorumu
+:::ornek Örnek 2 — Rejim yorumu
 Aşağıdaki akarsulardan hangisinin akımının yıl içinde **en az değişmesi** beklenir?
 
 A) Yalnız yağmur sularıyla beslenen ve Ege kıyısına dökülen kısa bir dere
@@ -84,6 +105,8 @@ E) Akdeniz kıyısında yaz kuraklığının etkili olduğu bir dere
 ---
 Akımın dengeli olması için **yağışın yıla dengeli dağılması** ve **bitki örtüsünün** suyu tutup yavaş bırakması gerekir. Karadeniz ikliminde her mevsim yağış görülür, ormanlar da akımı düzenler. Ege ve Akdeniz'deki yağmur beslemeli dereler yazın çekilir; kar beslemeli akarsular erime döneminde taşar; sel yatakları yalnızca sağanak sonrası akar. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Rejim sorularında yağışın yıl içindeki dağılışına ve beslenme kaynağına bakın: her mevsim yağış alan ve ormanlarla çevrili havzalar düzenli, kar beslemeli olanlar erime döneminde taşkınlı akar.
 
 ## 4. Akarsu Havzaları
 
@@ -123,7 +146,7 @@ Türkiye, güncel resmî su yönetimi çalışmalarında **25 akarsu havzasına*
 
 **Sınır oluşturan akarsular** iki ülke arasında doğal sınır çizer: **Meriç** (Yunanistan ve kısa bir kesimde Bulgaristan), **Arpaçay** (Ermenistan) ve **Aras** (Ermenistan ve Nahçıvan), kısa bir kesimde **Dicle** (Suriye).
 
-:::ornek Örnek 2 — Sınır aşan sular
+:::ornek Örnek 3 — Sınır aşan sular
 Aşağıdaki akarsulardan hangisi Türkiye topraklarından doğmasına rağmen **Türkiye kıyılarına dökülmez**?
 
 A) Kızılırmak
@@ -134,6 +157,8 @@ E) Seyhan
 ---
 Çoruh, Doğu Karadeniz Dağları'nın iç kesiminden doğar ve **Gürcistan topraklarında**, Batum yakınında Karadeniz'e dökülür. Kızılırmak ve Sakarya Karadeniz'e, Gediz Ege'ye, Seyhan Akdeniz'e Türkiye kıyılarında ulaşır. Asi ise bunun tersidir: Türkiye dışında doğar ama Türkiye'de denize dökülür. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Havza sorularında açık havza denize ulaşan, kapalı havza denize ulaşamayan sulardan oluşur; sınır aşan sularda Çoruh, Fırat ve Dicle'nin Türkiye dışında denize döküldüğünü, Asi'nin ise Türkiye'de döküldüğünü unutmayın.
 
 ## 5. Barajlar: İşlevler ve Etkiler
 
@@ -149,6 +174,20 @@ Türkiye akarsularının **eğiminin fazla, vadilerinin dar ve derin, rejimlerin
 | Yerel iklimin yumuşaması | Hatalı sulamaya bağlı taban suyu yükselmesi ve tuzlanma |
 
 Erozyonla gelen sedimentin baraj göllerini doldurması, barajların **ekonomik ömrünü kısaltır**. Bu nedenle baraj yapımıyla birlikte yukarı havzada **ağaçlandırma ve erozyon kontrolü** yapılması zorunludur; bu ilişki erozyon bölümünde yeniden ele alınacaktır.
+
+:::ornek Örnek 4 — Olumsuz kök
+Aşağıdakilerden hangisi barajların **olumlu** etkileri arasında **gösterilemez**?
+
+A) Akarsuyun taşıdığı alüvyonun barajda tutulmasıyla deltaların beslenememesi
+B) Taşkınların denetim altına alınması
+C) Sulama ile nadas alanlarının azalması ve tarımsal üretimin artması
+D) Yerli ve yenilenebilir bir kaynaktan elektrik üretilmesi
+E) İçme ve kullanma suyu sağlanması
+---
+B, C, D ve E barajların bilinen yararlarıdır. Alüvyonun baraj gölünde tutulması ise akarsuyun aşağı çığırındaki **deltaların beslenememesine** ve kıyıların gerilemesine yol açar; bu, barajların **olumsuz** çevresel etkilerindendir. Aynı süreç baraj gölünün sedimentle dolmasına ve ekonomik ömrünün kısalmasına da neden olur. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Baraj sorularında etkiyi "olumlu – olumsuz" diye ayırırken delta beslenmesi, tarihî alanların sular altında kalması ve sedimentle dolma gibi dolaylı sonuçları da hesaba katın.
 
 ## 6. Göller: Su Özellikleri ve Önemi
 
@@ -180,7 +219,7 @@ Göllerin oluşum türleri "Türkiye'nin Yer Şekilleri" konusunda tablo hâlind
 
 Kapalı havzalardaki sığ göller, **yer altı suyunun aşırı çekilmesi**, gölü besleyen akarsuların sulamaya yönlendirilmesi ve kuraklık nedeniyle küçülmekte, bazıları neredeyse tamamen kurumaktadır. **Akşehir Gölü**'nün büyük ölçüde kuruması, **Meke Gölü**'nün (Konya–Karapınar'da bir maar gölü) suyunun çekilmesi ve **Tuz Gölü** ile **Burdur Gölü**'nün alanlarının daralması bu sürecin örnekleridir. Bu sorun, aynı zamanda tarım alanlarında **çölleşme** ve **obruk** oluşumu ile bağlantılıdır.
 
-:::ornek Örnek 3 — Göl suyunun özelliği
+:::ornek Örnek 5 — Göl suyunun özelliği
 Aşağıdakilerden hangisi Van Gölü'nün suyunun **sodalı** olmasının temel nedenleri arasında **gösterilemez**?
 
 A) Bir kapalı havzada yer alması
@@ -191,6 +230,8 @@ E) Gölün çok sayıda akarsuyla beslenmesi ve suyunun sürekli yenilenmesi
 ---
 Göl suyunun tatlılaşması için suyun **dışarı akarak yenilenmesi** gerekir. Van Gölü'ne akarsular girse de gölün **gideğeni yoktur**; su yalnızca buharlaşmayla kaybolur ve çözünmüş maddeler gölde birikir. Volkanik arazinin getirdiği mineraller de suya sodalı özelliğini kazandırır. Akarsularla beslenmenin suyu yenileyerek tatlılaştırdığını söyleyen ifade, Van Gölü'nün sodalı olmasını açıklamaz. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Göl suyunun tatlı mı tuzlu mu olduğu gideğenin varlığına bağlıdır: gideğeni olan göl tatlı, gideğeni olmayan ve buharlaşmayla su kaybeden göl tuzlu ya da sodalı olur.
 
 ## 7. Yer Altı Suları ve Kaynaklar
 
@@ -218,7 +259,7 @@ Yağış ve yüzey sularının bir bölümü, **geçirimli** katmanlardan (kum, 
 - **Kıyılarda tuzlu su girişimi:** Kıyı ovalarında aşırı çekilen tatlı yer altı suyunun yerini deniz suyu alır; kuyular tuzlanır.
 - **Kirlenme:** Gübre, tarım ilacı, sanayi atıkları ve kanalizasyon sızıntıları akiferleri kirletir; yer altı suyunun temizlenmesi yüzey sularına göre çok daha zordur.
 
-:::ornek Örnek 4 — Neden-sonuç
+:::ornek Örnek 6 — Neden-sonuç
 Konya Ovası'nda son yıllarda obruk sayısının artmasının **en önemli beşerî nedeni** aşağıdakilerden hangisidir?
 
 A) Ovanın deniz seviyesine göre yüksekte olması
@@ -229,6 +270,8 @@ E) Ovanın kapalı bir havzada yer alması
 ---
 Soruda **beşerî**, yani insan kaynaklı neden istenmektedir. Kalkerli arazi (B) ve kapalı havza (E) obruk oluşumunun **doğal** zeminini hazırlar; yükselti (A) ve kış koşulları (D) ise doğrudan neden değildir. Sulama için aşırı su çekilmesi taban suyunu düşürür, yer altı boşluklarındaki suyun taşıyıcı desteği kalkar ve tavanlar çöker. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Yer altı suyu sorularında doğal zemini (kalkerli arazi, kapalı havza) ile beşerî nedeni (aşırı su çekimi) ayırt edin; soru kökünün hangisini istediğine dikkat edin.
 
 ## 8. Türkiye'yi Çevreleyen Denizler ve Sulak Alanlar
 
@@ -245,6 +288,28 @@ Soruda **beşerî**, yani insan kaynaklı neden istenmektedir. Kalkerli arazi (B
 ### Sulak alanlar
 
 **Sulak alanlar**; göller, bataklıklar, sazlıklar, deltalar, lagünler ve turbalıklar gibi doğal ya da yapay, sürekli ya da geçici su ile kaplı alanlardır. Su kuşlarının üreme ve konaklama alanı olmaları, taşkınları dengelemeleri, yer altı suyunu beslemeleri ve suyu doğal olarak arıtmaları nedeniyle büyük ekolojik değer taşırlar. Türkiye, sulak alanların korunmasına ilişkin **Ramsar Sözleşmesi**'ne taraftır. Ramsar listesine alınmış alanlardan bazıları: **Manyas (Kuş) Gölü, Seyfe Gölü, Sultan Sazlığı, Göksu Deltası, Gediz Deltası, Kızılırmak Deltası, Uluabat Gölü, Burdur Gölü, Akyatan ve Yumurtalık lagünleri, Meke Gölü, Kızören Obruğu, Kuyucuk Gölü ve Nemrut Kalderası.**
+
+:::ornek Örnek 7 — Öncüllü
+Türkiye'yi çevreleyen denizlerle ilgili aşağıdaki ifadeler veriliyor:
+
+I. Karadeniz'in yüzey suyunun tuzluluğu Akdeniz'inkinden düşüktür.
+
+II. Boğazlarda üst akıntı Ege'den Karadeniz'e doğrudur.
+
+III. Marmara Denizi'nde üstte az tuzlu, altta çok tuzlu su bulunan iki katmanlı bir yapı vardır.
+
+Bu ifadelerden hangileri **doğrudur**?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+---
+I doğrudur: büyük akarsuların tatlı su getirmesi ve buharlaşmanın az olması Karadeniz'in tuzluluğunu düşürür. III de doğrudur: Marmara'da üstte Karadeniz kökenli az tuzlu, altta Akdeniz kökenli çok tuzlu su bulunur. II yanlıştır: daha hafif olan az tuzlu Karadeniz suyu **üstten Karadeniz'den Ege'ye**, daha ağır olan tuzlu Akdeniz suyu ise **alttan Ege'den Karadeniz'e** akar. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Deniz sorularında tuzluluğun nedenini (tatlı su girişi ve buharlaşma) belirleyin; boğaz akıntılarında hafif ve az tuzlu suyun üstten, ağır ve tuzlu suyun alttan aktığını hatırlayın.
 
 ## 9. Toprak: Oluşum, Profil ve Özellikler
 
@@ -275,6 +340,28 @@ Erozyon öncelikle en değerli katman olan **A katmanını** taşır; bu yüzden
 - **Doku:** Kum, silt ve kil oranları. Kumlu topraklar suyu hızla geçirir ama tutamaz; killi topraklar suyu tutar ama havalanmaları zordur. En verimli doku, karışık yapıdaki **tınlı** topraklardır.
 - **Tepkime (pH):** Bol yağış alan alanlarda yıkanma nedeniyle topraklar **asidik** olur (Doğu Karadeniz); kurak alanlarda kireç ve tuz birikimiyle **bazik (alkali)** olur (İç Anadolu). Çay bitkisinin Doğu Karadeniz'de yetişmesinde **asidik toprak** gerekli koşullardan biridir.
 
+:::ornek Örnek 8 — Kavram eşleştirme
+Bir toprak profilinde şu katmanlar tanımlanmıştır:
+
+I. Humusça zengin, koyu renkli; yağış sularının mineralleri aşağı taşıdığı katman
+
+II. Üstten taşınan kil, demir ve kirecin biriktiği katman
+
+III. Ayrışmış, parçalanmış ana kaya
+
+Bu katmanlar sırasıyla aşağıdakilerin hangisinde doğru adlandırılmıştır?
+
+A) O – A – B
+B) B – A – C
+C) A – C – B
+D) A – B – R
+E) A – B – C
+---
+Humusça zengin, tarımsal açıdan en değerli ve **yıkanma** katmanı olan üst toprak **A katmanıdır** (I). A'dan taşınan maddelerin biriktiği **birikme** katmanı **B katmanıdır** (II). Ayrışmış, parçalanmış ana kaya **C katmanıdır** (III); **R** ise ayrışmamış ana kayadır. O katmanı yüzeydeki çürümekte olan bitki artıklarını ifade eder. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Toprak oluşum sorularında en belirleyici etmenin iklim olduğunu, A katmanının yıkanma, B katmanının birikme katmanı olduğunu; asidik toprağın bol yağışlı, bazik toprağın kurak alanlarda oluştuğunu unutmayın.
+
 ## 10. Türkiye'nin Toprak Tipleri ve Dağılışı
 
 Toprakların zonal, intrazonal ve azonal diye sınıflandırılması "Türkiye'nin İklimi ve Bitki Örtüsü" konusunda verilmiştir. Burada her önemli toprak tipini **nerede, neden** oluştuğu ve **hangi tarım faaliyetine** elverişli olduğu ile birlikte ele alıyoruz.
@@ -302,7 +389,7 @@ Toprakların zonal, intrazonal ve azonal diye sınıflandırılması "Türkiye'n
 - **Laterit** (sıcak–nemli tropikal kuşağa özgü, aşırı yıkanmış kırmızı toprak) Türkiye'de görülmez.
 - Tuzlanma, kapalı havzalarda doğal olarak, sulamanın yoğunlaştığı ovalarda ise **beşerî** nedenlerle ortaya çıkar. Harran Ovası'ndaki tuzlanma, salma sulamanın ve yetersiz drenajın sonucudur.
 
-:::ornek Örnek 5 — Toprak–yer eşleştirme
+:::ornek Örnek 9 — Toprak–yer eşleştirme
 Aşağıdaki toprak tipi – Türkiye'de görüldüğü yer eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Terra rossa – Antalya çevresinin kalkerli arazileri
@@ -317,6 +404,8 @@ E) Alüvyal toprak – Çarşamba Ovası
 :::dikkat Sık yapılan hata: Toprak kalınlığı ile verimlilik aynı şey değildir
 Kimyasal ayrışmanın yoğun olduğu Doğu Karadeniz'de toprak oluşumu hızlıdır, ancak **eğim fazla** olduğundan toprak yamaçlarda incedir ve **yıkanma** nedeniyle asidiktir; her ürün için verimli değildir. Buna karşılık kurak İç Anadolu'da ayrışma yavaştır ama **düz alanlarda** toprak birikir. Verimlilik; humus, doku, pH ve su durumu ile birlikte değerlendirilir. Ayrıca "alüvyal toprak = azonal (taşınmış)" ilişkisini, "zonal = iklime bağlı" ilişkisiyle karıştırmayın.
 :::
+
+**Sınav ipucu:** Toprak tipi sorularında önce iklimi ve ana kayayı belirleyin, sonra toprak adını eşleştirin; laterit Türkiye'de görülmeyen toprak olarak çeldirici seçeneklerde sık kullanılır.
 
 ## 11. Erozyon ve Toprak Koruma
 
@@ -360,7 +449,7 @@ Erozyonun nedenleri "Türkiye'nin İklimi ve Bitki Örtüsü" konusunda özetlen
 
 Erozyonla mücadelede devlet kurumlarının yanı sıra sivil toplum kuruluşları da etkili olmuştur; bu alanda en bilinen kuruluş **1992'de kurulan TEMA Vakfı**dır. Türkiye ayrıca **Birleşmiş Milletler Çölleşmeyle Mücadele Sözleşmesi**'ne taraftır; **17 Haziran**, Dünya Çölleşme ve Kuraklıkla Mücadele Günü olarak anılır.
 
-:::ornek Örnek 6 — Erozyonla mücadele
+:::ornek Örnek 10 — Erozyonla mücadele
 Aşağıdakilerden hangisi **rüzgâr erozyonunu** azaltmaya yönelik bir uygulamadır?
 
 A) Eğimli yamaçlarda teraslama yapılması
@@ -388,6 +477,8 @@ Türkiye'de I. ve II. sınıf topraklar, yani en nitelikli tarım arazileri, top
 Kısa vadede tarım alanı genişlese de V–VII. sınıf eğimli arazilerin sürülmesi, birkaç yıl içinde toprağı yok eder ve aşağıdaki baraj ve ovaları da sel ve sedimentle tehdit eder. Sınavda "sürdürülebilir arazi kullanımı" soruluyorsa doğru yanıt, araziyi **kabiliyet sınıfına uygun** kullanmaktır: Eğimli alanlar mera ve ormana, düz ve derin topraklı alanlar tarıma ayrılmalıdır.
 :::
 
+**Sınav ipucu:** Erozyonla mücadele yönteminin, erozyonu oluşturan etmene uygun olması gerekir: rüzgâr erozyonuna rüzgâr perdesi, eğimli arazideki su erozyonuna teraslama ve eğime dik sürüm uygulanır.
+
 ## 12. Doğal Bitki Örtüsü Dışındaki Diğer Doğal Varlıklar
 
 Su ve toprak dışında Türkiye'nin doğal varlıkları arasında, dış kuvvetlerin oluşturduğu ve turizm değeri taşıyan **mağaralar, şelaleler ve kanyonlar** önemli yer tutar. Bu şekillerin oluşumu "Türkiye'nin Yer Şekilleri" konusunda dış kuvvetler başlığında anlatılmıştır; burada başlıca örneklere yer veriyoruz.
@@ -402,7 +493,7 @@ Su ve toprak dışında Türkiye'nin doğal varlıkları arasında, dış kuvvet
 
 Bu doğal varlıkların büyük bölümü milli park, tabiat parkı, tabiat anıtı ya da sit alanı statüsüyle korunur; koruma statüleri "Türkiye'nin Coğrafi Bölgeleri, Ulaşım–Turizm ve Bölgesel Kalkınma Projeleri" konusunda ayrıntılı ele alınmıştır.
 
-:::ornek Örnek 7 — Doğal varlık ve oluşum
+:::ornek Örnek 11 — Doğal varlık ve oluşum
 Aşağıdaki doğal varlıklardan hangisinin oluşumunda **akarsuyun derine doğru aşındırması** belirleyici olmuştur?
 
 A) Pamukkale travertenleri
@@ -413,6 +504,8 @@ E) Van Gölü
 ---
 **Kanyon**, akarsuyun yatağını derinlemesine aşındırmasıyla oluşan dik yamaçlı, dar ve derin vadidir; Köprülü Kanyon bunun örneğidir. Pamukkale, kalsiyum karbonatlı suların **çökelmesiyle**; Damlataş, kalkerin **erimesiyle** (karstik süreç); Meke Gölü, volkanik **patlama çukurunda** (maar); Van Gölü ise lavların vadinin önünü **kapatmasıyla** (volkanik set) oluşmuştur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Doğal varlık sorularında oluşum sürecini (aşınma, çökelme, erime, volkanizma) belirleyin; kanyon aşınmayla, traverten çökelmeyle, mağara erimeyle oluşur.
 
 ## 13. Özet Tablo
 
@@ -443,6 +536,8 @@ E) Van Gölü
 - Erozyonun ilk kurbanı **A katmanıdır**; ikinci kurbanı aşağıdaki **barajdır**.
 :::
 
+**Sınav ipucu:** Özet tablodaki neden–sonuç ve yer–özellik eşleştirmelerini bir sütunu kapatarak tekrar edin; bu konudaki bilgi soruları büyük ölçüde bu tablodan gelir.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -456,6 +551,8 @@ E) Van Gölü
 
 - Bu konuyu "Türkiye'nin Yer Şekilleri" anlatımındaki göl tablosu ve "Türkiye'nin İklimi ve Bitki Örtüsü" anlatımındaki toprak sınıflandırmasıyla birlikte, **aynı haritanın üzerinde** tekrar edin: Kapalı havzalar, kalkerli alanlar, fay hatları ve deltalar işaretlendiğinde göller, kaynaklar ve topraklar kendiliğinden yerine oturur.
 - Her toprak tipini "iklim + ana kaya + bitki + ürün" dörtlüsüyle bir karta yazın.
+
+**Sınav ipucu:** Yorum sorularında önce "doğal mı beşerî mi", "neden mi sonuç mu" sorusunu yanıtlayın; seçeneklerin çoğu doğru bilgi içerir ama soru kökünün istediği ilişkiyi kurmaz.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Coğrafya Dersi Öğretim Programı'nın su kaynakları, topraklar ve doğal kaynaklarla ilgili kazanımları ile KPSS Genel Kültür–Coğrafya kapsamı esas alınarak; Devlet Su İşleri ve ilgili bakanlıkların yayımladığı genel bilgiler ile hidrografya ve toprak coğrafyasının genel kabul görmüş bilgileri doğrultusunda özgün olarak hazırlanmıştır. Kullanılabilir su miktarı, kişi başına düşen su, havza sayısı, deniz tuzluluğu ve korunan alan listeleri yaklaşık ya da güncellenebilir bilgiler olup kaynaklara ve yıllara göre farklılık gösterebilir.

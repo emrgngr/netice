@@ -15,6 +15,8 @@ Silahlı kuvvetler, devletin meşru güç kullanma yetkisini taşıyan kurumdur.
 
 Askerî okul ve astsubay sınavlarında, özellikle de mülakatlarda adaylardan bu kavramları yalnızca tanımlamaları değil, **somut bir durum karşısında doğru davranışı seçebilmeleri** beklenir. Bu nedenle bu anlatımda her kavramı bir örnek durumla birlikte ele alacağız.
 
+**Sınav ipucu:** Değer ve disiplin sorularında doğru seçenek genellikle hem kurala hem de insana saygıyı birlikte gözeten, ölçülü davranıştır; uç seçenekleri (körü körüne itaat ya da keyfî ret) önce eleyin.
+
 ## 2. Askerî Disiplin
 
 ### Tanım
@@ -54,6 +56,30 @@ E) Yönetmeliklere uygun biçimde nöbet tutmak
 A, B, D ve E disiplinin gereği olan davranışlardır. Disiplin yalnızca astın itaatini değil, amirin astlarına karşı adil ve saygılı davranmasını da kapsar; astına hakaret eden amir de disipline aykırı davranmış olur. **Doğru cevap: C.**
 :::
 
+:::ornek Örnek 2 — Kavram eşleştirme
+Aşağıda bazı kanun numaraları ile düzenledikleri alanlar eşleştirilmiştir:
+
+I. 211 – Hizmet düzeni ve amir-ast ilişkileri
+
+II. 1632 – Disiplin cezaları ve disiplin mahkemeleri
+
+III. 6413 – Askerî suçlar ve cezalar
+
+IV. 926 – Subay ve astsubayların statüsü, rütbe ve terfi
+
+Bu eşleştirmelerden hangileri **doğrudur**?
+
+A) I ve II
+B) II ve III
+C) III ve IV
+D) I ve IV
+E) I, II ve IV
+---
+211 sayılı İç Hizmet Kanunu hizmet düzenini ve amir-ast ilişkilerini (I), 926 sayılı Personel Kanunu ise subay ve astsubayların statüsünü, rütbe ve terfiyi (IV) düzenler; bu iki eşleştirme doğrudur. II ve III yer değiştirmiştir: disiplin cezaları ve disiplin mahkemeleri **6413** sayılı Disiplin Kanunu'nun, askerî suçlar ve cezalar ise **1632** sayılı Askerî Ceza Kanunu'nun konusudur. Bu nedenle II'yi içeren A, B ve E ile III'ü içeren C yanlıştır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Disiplinin "karşılıklı" olduğunu unutmayın: amirin hakaret, keyfîlik veya kişisel iş gördürme davranışları da disipline aykırı seçenek olarak sorulur.
+
 ## 3. Emir ve Emir-Komuta Zinciri
 
 ### Emir nedir?
@@ -81,7 +107,7 @@ Zincirin atlanmaması önemlidir; çünkü atlanan kademe, kendi sorumluluğunda
 - **Tekmil vermek:** Görevin durumunu ve sonucunu amire **kısa, açık ve düzenli** biçimde bildirmektir. Örneğin nöbet teslimi veya bir görevin tamamlanması tekmil verilerek bildirilir. Tekmil, amirin birliğin durumu hakkında doğru bilgiye sahip olmasını sağlar.
 - **Silsile (hiyerarşik) yol:** Askerî personelin **şikâyet ve dilekleri** kural olarak emir-komuta zinciri içinde, kademe kademe iletilir. Bu yol, sorunun en uygun kademede çözülmesine imkân verir. Kanunlarda belirtilen istisnai durumlarda (örneğin şikâyet doğrudan bir amirle ilgiliyse) farklı usuller öngörülebilir.
 
-:::ornek Örnek 2 — Durum değerlendirme
+:::ornek Örnek 3 — Durum değerlendirme
 Er Mert, takım komutanından "depodaki malzemeleri saat 15.00'e kadar say" emrini almıştır. Kısa süre sonra aynı birlikte görev yapan, ancak Mert'in komuta zincirinde yer almayan başka bir takım komutanı, aynı depodaki malzemelerin sayımını bırakıp başka bir işe geçmesini istemiştir.
 
 Er Mert'in bu durumda dayanması gereken temel ilke aşağıdakilerden hangisidir?
@@ -94,6 +120,8 @@ E) Saydamlık ilkesi
 ---
 Mert'in aynı konuda iki farklı kişiden çelişkili talimat alması, **komuta birliği** ilkesini ilgilendirir. Bu ilkeye göre personel aynı konuda yalnız bir amirden emir alır; Mert, durumu kendi amirine (takım komutanına) bildirmeli ve onun emri doğrultusunda hareket etmelidir. Kıdem aynı rütbedekiler arasındaki önceliktir; "bilmesi gereken" gizlilik, orantılılık savaş hukuku, saydamlık ise etik ilkeleriyle ilgilidir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Soruda "aynı konuda iki farklı amir" ifadesi geçiyorsa komuta birliği; "görev sonucunu bildirme" geçiyorsa tekmil; "dilek ve şikâyet" geçiyorsa silsile yolu aranıyordur.
 
 ## 4. Hukuka Aykırı Emir
 
@@ -125,11 +153,13 @@ Bu maddeyi bir karar şeması gibi düşünün:
 Adayların en sık yaptığı hata, yazılı ısrar kuralını suç teşkil eden emirlere de uygulamaktır. Yazılı yenileme kuralı yalnızca **mevzuata aykırı ama suç oluşturmayan** emirler içindir. Konusu **suç** olan emir, kim verirse versin ve nasıl verilirse verilsin (sözlü, yazılı, ısrarlı) **yerine getirilmez**; getiren de sorumlu olur. "Emir aldım" savunması suç teşkil eden emirde geçerli değildir.
 :::
 
-:::ornek Örnek 3 — Öncüllü soru
+:::ornek Örnek 4 — Öncüllü soru
 Bir kamu görevlisinin üstünden aldığı emirlerle ilgili aşağıdaki davranışlardan hangileri Anayasa'ya **uygundur**?
 
 I. Mevzuata aykırı bulduğu emri yerine getirmeyip aykırılığı emri verene bildirmek
+
 II. Üstün mevzuata aykırı emrini yazılı olarak yenilemesi üzerine emri yerine getirmek
+
 III. Konusu suç teşkil eden bir emri, üstü yazılı olarak yenilediği için yerine getirmek
 
 A) Yalnız I
@@ -140,6 +170,8 @@ E) I, II ve III
 ---
 I, Anayasa m. 137'nin birinci aşamasıdır: aykırı emir yerine getirilmez ve aykırılık bildirilir. II de doğrudur: üst ısrar eder ve emri yazıyla yenilerse emir yerine getirilir, yapan sorumlu olmaz. III ise yanlıştır; konusu suç olan emir yazılı olarak yenilense bile hiçbir surette yerine getirilmez. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Öncüllerde "suç" sözcüğünü gördüğünüz anda o öncülü "yerine getirilmez" diye işaretleyin; yazılı ısrar yalnızca suç oluşturmayan aykırı emirlerde sonucu değiştirir.
 
 ## 5. Askerî And ve Temel Askerî Değerler
 
@@ -178,7 +210,7 @@ Askerî liderliğin en etkili aracı **örnek olmaktır.** Astlar, liderin sözl
 - Adil davranır, başarıyı takdir eder, hatayı düzeltir,
 - Zor anlarda sorumluluğu üstlenir ve kararlılık gösterir.
 
-:::ornek Örnek 4 — Değer belirleme
+:::ornek Örnek 5 — Değer belirleme
 Bir mangada görevini erken bitiren askerler, arkadaşlarının görevi tamamlanmadan dinlenmeye çekilmemiş; onlara yardım ederek manganın işini birlikte bitirmiş ve elde edilen başarıyı tüm manganın başarısı saymışlardır.
 
 Bu davranış en çok hangi değeri yansıtır?
@@ -192,6 +224,8 @@ E) Saydamlık
 Metinde askerlerin ortak amaç için dayanışma göstermesi ve başarıyı ortak sayması anlatılmaktadır; bu **birlik ruhudur.** Cesaret tehlike karşısında gösterilen erdemdir; metinde bir tehlike yoktur. Tarafsızlık, gizlilik ve saydamlık ise bu durumla ilgili değildir. **Doğru cevap: A.**
 :::
 
+**Sınav ipucu:** Bir davranış birden fazla değeri çağrıştırıyorsa metindeki baskın vurguya bakın: tehlike varsa cesaret, kişisel çıkardan vazgeçme varsa fedakârlık, dayanışma varsa birlik ruhu.
+
 ## 6. Silahlı Kuvvetlerin Siyasi Tarafsızlığı
 
 Silahlı kuvvetler, milletin tamamına ait bir kurumdur. Bu nedenle mensuplarının siyasi rekabetin dışında kalması, kurumun bütün milletin güvenini koruması için zorunludur. Anayasa bu ilkeyi iki maddede somutlaştırır:
@@ -201,7 +235,7 @@ Silahlı kuvvetler, milletin tamamına ait bir kurumdur. Bu nedenle mensupların
 
 Burada dikkat edilmesi gereken ayrıntı şudur: Anayasa m. 67'deki oy kullanma yasağı **silah altındaki er ve erbaşlar ile askerî öğrenciler** içindir. Subay ve astsubaylar oy kullanabilir; ancak m. 68 gereğince hiçbir silahlı kuvvetler mensubu siyasi partiye üye olamaz.
 
-:::ornek Örnek 5 — Anayasa
+:::ornek Örnek 6 — Anayasa
 Anayasa'ya göre aşağıdakilerden hangisi seçimlerde **oy kullanamaz**?
 
 A) Görevdeki bir yüzbaşı
@@ -212,6 +246,8 @@ E) Görevdeki bir astsubay başçavuş
 ---
 Anayasa'nın 67. maddesine göre oy kullanma yasağı **silah altındaki er ve erbaşlar ile askerî öğrencilere** yöneliktir. Subay ve astsubaylar (A, E), emekliler (B) ve askerliğini tamamlamış vatandaşlar (D) oy kullanabilir. Siyasi partiye üye olamama yasağı (m. 68) ise ayrı bir kuraldır ve oy kullanmayı engellemez. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Oy yasağı (m. 67) ile parti üyeliği yasağını (m. 68) ayrı tutun: subay ve astsubay oy kullanır ama partiye üye olamaz.
 
 ## 7. Gizlilik ve Bilgi Güvenliği
 
@@ -238,6 +274,22 @@ Görevle ilgili bilgi, belge, fotoğraf ve görüntülerin **sosyal medyada payl
 "Üst rütbeli olduğu için gizli bilgiyi görebilir" yargısı yanlıştır. Gizli bilgiye erişim, **rütbeye değil görevin gerektirdiği ihtiyaca** bağlıdır ("bilmesi gereken" ilkesi). Bir diğer hata da gizlilik derecelerinin sırasını karıştırmaktır: **Özel**, **Hizmete Özel**'den yüksektir; en yüksek derece **Çok Gizli**'dir.
 :::
 
+:::ornek Örnek 7 — Vaka / senaryo
+Bir astsubay, tatbikat sırasında birliğin araçlarının bulunduğu alanda çektiği bir fotoğrafı "Güzel bir gün" notuyla ve konum bilgisi açık hâlde sosyal medyada paylaşmıştır. Fotoğrafta araçların türü ve sayısı seçilebilmektedir.
+
+Bu davranışla ilgili aşağıdaki değerlendirmelerden hangisi **yanlıştır**?
+
+A) Birliğin yeri ve faaliyet zamanı yetkisiz kişilerce öğrenilebilir.
+B) Fotoğraftaki araç türü ve sayısı, birliğin yeteneği hakkında bilgi verir.
+C) Davranış, görevle ilgili görüntülerin paylaşılmaması kuralına aykırıdır.
+D) Konum bilgisinin açık olması, riskin artmasına yol açmıştır.
+E) Fotoğraf gizlilik derecesi taşıyan bir belge olmadığı için ihlal söz konusu değildir.
+---
+Görevle ilgili fotoğraf ve görüntülerin sosyal medyada paylaşılması, belgeye resmî bir gizlilik derecesi verilmemiş olsa bile **gizlilik ihlalidir**; masum görünen bir görüntü birliğin yerini, araç-gereç türünü ve faaliyet zamanını ele verebilir. A, B, C ve D bu riskleri doğru biçimde tespit eder. E ise ihlali yalnızca "derece taşıyan belge" ile sınırlayarak yanlış bir sonuca varır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Gizlilik sorularında "rütbesi yüksek olduğu için" gerekçesini içeren seçenek neredeyse her zaman yanlıştır; ölçüt görevin gerektirdiği ihtiyaçtır.
+
 ## 8. Kamu Görevlisi Etiği
 
 Askerî personel aynı zamanda bir kamu görevlisidir. Kamu görevlilerinin uyması gereken etik ilkeler **5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması Hakkında Kanun (2004)** ve buna dayanılarak çıkarılan yönetmelikle belirlenmiştir. Kanun, Kamu Görevlileri Etik Kurulunu kurmuştur. Kurulun denetim yetkisinin kapsamı kanunda belirlenmiş olup bazı kamu görevlisi grupları bu denetimin dışında tutulmuştur; ancak aşağıdaki ilkeler bütün kamu görevlileri için genel kabul görmüş davranış ölçüleridir:
@@ -255,7 +307,7 @@ Askerî personel aynı zamanda bir kamu görevlisidir. Kamu görevlilerinin uyma
 | Eski kamu görevlilerine ayrıcalık tanımama | Görevden ayrılmış kişilere özel muamele yapılmaz |
 | Mal bildirimi | Mal varlığı belirli aralıklarla bildirilir |
 
-:::ornek Örnek 6 — Etik durum
+:::ornek Örnek 8 — Etik durum
 Bir ihale komisyonunda görev yapan kamu görevlisi, ihaleye yakın akrabasının şirketinin de katıldığını öğrenmiştir.
 
 Etik ilkelere göre bu görevlinin yapması gereken en uygun davranış hangisidir?
@@ -268,6 +320,8 @@ E) İhaleyi kendi kararıyla iptal etmek
 ---
 Bu durum tipik bir **çıkar çatışmasıdır.** Görevli, tarafsızlığını etkileyebilecek bu ilişkiyi yetkili makama bildirmeli ve karar sürecinden çekilmelidir. A ve D açıkça tarafsızlığı ihlal eder; B, çıkar çatışmasını gizlediği için yanlıştır; E ise görevlinin yetkisini aşan, keyfî bir tutumdur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Etik vakalarda doğru davranış çoğunlukla "bildirmek", "çekilmek", "reddetmek" fiilleriyle kurulur; görevlinin kendi başına iptal veya karar gibi yetki aşan seçenekleri çeldiricidir.
 
 ## 9. Silahlı Çatışma Hukuku (Savaş Hukuku)
 
@@ -295,7 +349,7 @@ Türkiye dört Cenevre Sözleşmesine taraftır.
 
 **Kızılay, Kızılhaç ve Kızılkristal** amblemleri; sağlık personelini, sağlık birimlerini ve araçlarını koruyan işaretlerdir. Bu amblemlerin **kötüye kullanılması** (örneğin muharip bir aracı ambulans gibi göstermek) savaş hukukunun ağır bir ihlalidir; çünkü amblemlere olan güveni ortadan kaldırarak gerçek yaralıların korunmasını da tehlikeye atar.
 
-:::ornek Örnek 7 — Savaş hukuku
+:::ornek Örnek 9 — Savaş hukuku
 Silahlı bir çatışma sırasında, ele geçirilecek askerî avantaja kıyasla yakındaki yerleşim yerinde aşırı ölçüde sivil kayba neden olacağı öngörülen bir saldırıdan vazgeçilmiştir.
 
 Bu karar, savaş hukukunun hangi ilkesine uygundur?
@@ -308,6 +362,28 @@ E) Kıdem
 ---
 Beklenen askerî avantaja göre aşırı sivil zarara yol açacak saldırıların yasaklanması **orantılılık** ilkesidir. Komuta birliği emir düzeniyle, "bilmesi gereken" gizlilikle, hesap verebilirlik kamu etiğiyle, kıdem ise hiyerarşiyle ilgilidir. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 10 — Öncüllü
+Silahlı bir çatışmada aşağıdaki davranışlar gözlenmiştir:
+
+I. Teslim olan düşman askerlerine su ve tıbbi yardım sağlanması
+
+II. Mühimmat taşıyan bir aracın üzerine Kızılay amblemi çizilmesi
+
+III. Saldırıların yalnızca askerî tesislere yöneltilmesi
+
+Bu davranışlardan hangileri silahlı çatışma hukukuna **uygundur**?
+
+A) I ve III
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+I, teslim olanlara **insani muamele** ilkesine; III ise saldırıların yalnız askerî hedeflere yöneltilmesini öngören **ayrım ilkesine** uygundur. II ise koruyucu amblemin **kötüye kullanılmasıdır**; muharip amaçla kullanılan bir aracı sağlık aracı gibi göstermek savaş hukukunun ağır bir ihlalidir ve gerçek sağlık birimlerinin korunmasını da tehlikeye atar. II'yi içeren B, C, D ve E bu nedenle yanlıştır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Ayrım (kime saldırılır), orantılılık (ne kadar zarar kabul edilir) ve insani muamele (esir ve yaralıya nasıl davranılır) ilkelerini soru kökündeki anahtar kelimeyle eşleştirin.
 
 ## 10. Özet Tablo
 
@@ -334,6 +410,8 @@ Beklenen askerî avantaja göre aşırı sivil zarara yol açacak saldırıları
 - **Cenevre üçlüsü:** Ayır (sivili), ölç (zararı), koru (esiri).
 :::
 
+**Sınav ipucu:** Tablodaki kanun numaraları ve anayasa maddeleri doğrudan bilgi sorusu olarak gelir; sınavdan önce bu satırları kendi kendinize sözlü olarak tekrarlayın.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -353,6 +431,8 @@ Mülakatlarda "Amiriniz size hukuka aykırı bir emir verirse ne yaparsınız?" 
 - Son olarak **somut ve ölçülü bir davranış** önerin (bildirmek, amire danışmak, kayda geçirmek).
 
 Aşırı uç cevaplardan (her emri sorgusuz uygulamak ya da her emri reddetmek) kaçının; doğru cevap genellikle **kurala dayalı, ölçülü ve sorumlu** olandır.
+
+**Sınav ipucu:** Mülakatta cevabınızı "kural – değer – somut davranış" sırasıyla kurmak, hem bilgiyi hem de muhakemeyi gösterir.
 
 :::dayanak Kaynak ve dayanak
 2709 sayılı Türkiye Cumhuriyeti Anayasası m. 67, 68 ve 137; 5237 sayılı Türk Ceza Kanunu m. 24; 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu ve İç Hizmet Yönetmeliği (emir, amir-ast ilişkileri, askerî and); 1632 sayılı Askerî Ceza Kanunu; 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu; 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması Hakkında Kanun ve Kamu Görevlilerinin Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik; 1949 Cenevre Sözleşmeleri. Askerî and metni anlamı korunarak özetlenmiştir; resmî metin İç Hizmet Yönetmeliği'nde yer alır. Anlatım özgün olarak hazırlanmıştır.

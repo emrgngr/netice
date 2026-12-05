@@ -49,6 +49,20 @@ Bugün en güvenilir ölçütlerden biri **DNA benzerliğidir;** iki türün DNA
 Kuş kanadı **karşılaştırıldığı organa göre** homolog ya da analog olabilir. Kuş kanadı ile yarasa kanadı veya insan kolu (omurgalıların ön üyeleri) **homologdur.** Kuş kanadı ile kelebek ya da sinek kanadı ise **analogdur.** Soruda iki organın kökeninin aynı olup olmadığına bakın; görev benzerliği tek başına homoloji göstermez.
 :::
 
+:::ornek Örnek 1 — Homolog – analog ayrımı
+Aşağıdaki organ çiftlerinden hangisi **homolog** organlara örnektir?
+
+A) Kuş kanadı – kelebek kanadı
+B) İnsan kolu – balina ön yüzgeci
+C) Yarasa kanadı – sinek kanadı
+D) Kuş kanadı – arı kanadı
+E) Yarasa kanadı – kelebek kanadı
+---
+Homolog organların kökeni (temel yapısı ve embriyonik gelişimi) aynıdır; görevleri farklı olabilir. İnsan kolu ile balina ön yüzgeci aynı kemik planına (üst kol, ön kol, el bileği ve parmak kemikleri) sahiptir; biri tutmaya, diğeri yüzmeye yarasa da kökenleri ortaktır. Diğer seçeneklerin hepsinde bir omurgalının kemikli ön üyesi ile bir böceğin kitinli kanadı eşleştirilmiştir; bunlar aynı görevi (uçma) yapan ama kökeni farklı **analog** organlardır. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Homolog–analog sorularında görev benzerliğine değil kökene bakın; omurgalıların ön üyeleri (kol, kanat, yüzgeç) kendi aralarında homolog, böcek kanatlarıyla analogdur.
+
 ## 2. Tür Kavramı ve Sınıflandırma Kategorileri
 
 ### Tür
@@ -88,7 +102,7 @@ Canlıların her ülkede farklı yerel adları vardır; bu da bilimsel iletişim
 
 Örnekler: *Homo sapiens* (insan), *Felis catus* (ev kedisi), *Panthera leo* (aslan), *Panthera tigris* (kaplan). Aslan ile kaplan aynı cinstedir (*Panthera*), dolayısıyla aynı ailede (kedigiller), aynı takımda (etçiller) ve aynı sınıftadır (memeliler). Aslan ile ev kedisi farklı cinslerde olmakla birlikte aynı ailededir.
 
-:::ornek Örnek 1 — Kategori ilişkisi
+:::ornek Örnek 2 — Kategori ilişkisi
 *Panthera leo*, *Panthera pardus* ve *Felis catus* türleriyle ilgili aşağıdakilerden hangisi **kesinlikle doğrudur**?
 
 A) Üç tür aynı cinstedir.
@@ -111,6 +125,8 @@ Bir canlının hangi gruba ait olduğunu bulmak için **tanımlama anahtarları*
 
 Anahtarda kullanılan özelliklerin gözlenebilir, kesin ve birbirini dışlayan özellikler olması gerekir.
 
+**Sınav ipucu:** Kategori sorularında "küçük kategoride ortaksa büyükte de ortaktır" kuralını uygulayın; tersi her zaman geçerli değildir. İkili adlandırmada cins büyük, tür küçük harfle ve italik yazılır.
+
 ## 3. Üst Âlemler ve Âlemler
 
 Güncel sınıflandırma sisteminde canlılar, hücre yapısı ve moleküler özelliklere göre **üç üst âleme (domain)** ayrılır. Bunlar **Bakteriler**, **Arkeler** ve **Ökaryotlar**dır. Ökaryotlar üst âlemi kendi içinde protistler, mantarlar, bitkiler ve hayvanlar âlemlerine ayrılır. Böylece MEB programındaki **altı âlemli** sistem elde edilir:
@@ -123,6 +139,8 @@ Güncel sınıflandırma sisteminde canlılar, hücre yapısı ve moleküler öz
 | Mantarlar | Ökaryot | Tek ya da çok hücreli | Heterotrof | Var (kitin) |
 | Bitkiler | Ökaryot | Çok hücreli | Ototrof (fotosentez) | Var (selüloz) |
 | Hayvanlar | Ökaryot | Çok hücreli | Heterotrof | Yok |
+
+**Sınav ipucu:** Âlem tablosunu "hücre tipi – hücre sayısı – beslenme – çeper" sütunlarıyla ezbere çizebilirseniz âlem belirleme sorularının neredeyse tamamı eleme yoluyla çözülür.
 
 ## 4. Bakteriler
 
@@ -143,6 +161,28 @@ Bakteriler, Dünya'da hemen her ortamda (toprak, su, hava, canlıların vücudu)
 
 Bakteriyel hastalıkların tedavisinde **antibiyotikler** kullanılır. Bilinçsiz ve gereksiz antibiyotik kullanımı, dirençli bakterilerin seçilerek çoğalmasına yol açar; bu, günümüzün önemli halk sağlığı sorunlarından biridir.
 
+:::ornek Örnek 3 — Öncüllü
+Bakterilerle ilgili aşağıdaki ifadeler veriliyor:
+
+I. Konjugasyon sonucunda yeni bir bakteri bireyi oluşur.
+
+II. Kalın bağırsakta yaşayan bazı bakteriler K vitamini üretir.
+
+III. Siyanobakteriler fotosentez sırasında oksijen açığa çıkarır.
+
+Bu ifadelerden hangileri **doğrudur**?
+
+A) Yalnız I
+B) Yalnız III
+C) I ve II
+D) I ve III
+E) II ve III
+---
+I yanlıştır: konjugasyonda iki bakteri arasında pilus aracılığıyla DNA aktarılır; bu olay **yeni birey oluşturmaz**, yalnızca genetik çeşitliliği artırır. Bakteriler ikiye bölünerek çoğalır. II doğrudur: kalın bağırsaktaki bakteriler K vitamini ve bazı B vitaminlerini üretir. III doğrudur: klorofil taşıyan siyanobakteriler fotosentezde oksijen açığa çıkarır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Bakteri sorularında konjugasyon ve endosporun "üreme" olmadığını, üremenin ikiye bölünmeyle olduğunu unutmayın; antibiyotikler bakterilere etki eder, virüslere etmez.
+
 ## 5. Arkeler
 
 Arkeler de prokaryottur; ancak hücre çeperlerinde peptidoglikan bulunmaz, zar lipitleri ve bazı genetik özellikleri bakterilerden farklıdır. Moleküler çalışmalar arkelerin bazı yönleriyle ökaryotlara bakterilerden daha yakın olduğunu göstermiştir. Bu farklılıklar nedeniyle ayrı bir üst âlem olarak kabul edilirler.
@@ -153,6 +193,8 @@ Arkeler özellikle **uç (ekstrem) koşullara** uyumlarıyla bilinir:
 - **Metan üreten arkeler:** Bataklıklar, pirinç tarlaları, geviş getiren hayvanların sindirim kanalı gibi oksijensiz ortamlar
 
 Bununla birlikte arkeler yalnızca uç ortamlarda değil, toprak ve okyanus gibi sıradan ortamlarda da yaygındır. Bilinen bir arke türünün insanda hastalık yaptığı yaygın olarak kabul edilmez.
+
+**Sınav ipucu:** Arkeleri bakterilerden ayıran ipuçları: çeperde peptidoglikan yoktur ve uç ortamlara (tuzlu, sıcak, oksijensiz) uyum gösterirler; yine de prokaryotturlar.
 
 ## 6. Protistler
 
@@ -167,6 +209,27 @@ Protistler; bakteri, mantar, bitki ya da hayvan âlemine girmeyen **ökaryot** c
 **Öglena**, kloroplast taşıdığı için ışıkta fotosentez yapar; ışıksız ortamda ise dışarıdan hazır organik madde alarak heterotrof beslenir. Bu nedenle hem ototrof hem heterotrof beslenebilen (miksotrof) canlılara klasik bir örnektir. Kamçısıyla hareket eder ve tatlı su ortamında fazla suyu kontraktil kofulla dışarı atar.
 
 **Önemi:** Algler, fotosentezle atmosfere önemli miktarda oksijen verir ve sucul besin zincirlerinin temelini oluşturur. Bazı alglerden gıda katkı maddesi (jelatin benzeri kıvam vericiler) elde edilir. Öte yandan sıtma (Plasmodium; *Anopheles* sivrisineğiyle bulaşır), uyku hastalığı (Trypanosoma; çeçe sineğiyle bulaşır) ve amipli dizanteri gibi hastalıkların etkeni protistlerdir.
+
+:::ornek Örnek 4 — Canlıyı tanıma (vaka)
+Bir göletten alınan su örneğinde incelenen tek hücreli bir canlının şu özellikleri gösterdiği belirlenmiştir:
+
+- Kamçısıyla hareket etmektedir.
+- Işıklı ortamda kloroplastları sayesinde fotosentez yapmaktadır.
+- Uzun süre karanlıkta bırakıldığında ortamdaki hazır organik maddeleri alarak yaşamını sürdürmektedir.
+- Hücreye osmozla giren fazla suyu kontraktil kofulla dışarı atmaktadır.
+
+Bu canlı aşağıdakilerden hangisi olabilir?
+
+A) Öglena
+B) Amip
+C) Siyanobakteri
+D) Maya mantarı
+E) Paramesyum
+---
+Kamçılı hareket, ışıkta fotosentez, karanlıkta heterotrof beslenme (miksotrofluk) ve tatlı suda kontraktil koful birlikte **öglenayı** tanımlar. Amip (B) yalancı ayakla, paramesyum (E) sillerle hareket eder ve ikisi de fotosentez yapmaz. Siyanobakteri (C) prokaryottur; kloroplastı ve kontraktil kofulu yoktur. Maya (D) heterotrof bir mantardır, klorofil taşımaz. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Protist sorularında "ökaryot ama mantar, bitki ya da hayvan değil" tanımı belirleyicidir; sıtma (Plasmodium) ve uyku hastalığı (Trypanosoma) etkenleri protisttir.
 
 ## 7. Mantarlar
 
@@ -188,7 +251,7 @@ Mantarlar, ökaryot ve **heterotrof** canlılardır. Klorofil taşımadıkları 
 - **Küfler:** Ekmek ve meyve küfleri besinleri bozar. *Penicillium* cinsinden bir küf mantarından **penisilin** antibiyotiği elde edilmiştir (Alexander Fleming). Bazı küfler (ör. *Aspergillus* türlerinin bir kısmı) **aflatoksin** gibi kansere yol açabilen zehirli maddeler üretir; küflenen besinler bu nedenle tüketilmemelidir.
 - **Şapkalı mantarlar:** Bir kısmı yenebilir; bazıları ise ölümcül derecede zehirlidir. Doğadan toplanan mantarların bilinçsizce tüketilmesi her yıl zehirlenmelere yol açmaktadır.
 
-:::ornek Örnek 2 — Âlem belirleme
+:::ornek Örnek 5 — Âlem belirleme
 Bir canlıyla ilgili şu bilgiler veriliyor:
 - Hücrelerinde çekirdek zarı vardır.
 - Hücre çeperi bulunur, ancak çeperinde selüloz yoktur.
@@ -205,6 +268,8 @@ E) Hayvanlar
 ---
 Çekirdek zarı olması canlının **ökaryot** olduğunu gösterir; A ve B elenir. Hücre çeperi bulunması hayvan olmadığını gösterir; E elenir. Selüloz içermeyen çeper, klorofil bulunmaması ve glikojen depolanması bitki olmadığını gösterir; C elenir. Kitin çeper, heterotrofluk, glikojen depolama ve sporla üreme **mantarların** özellikleridir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Mantarları bitkilerden ayıran üçlü: kitin çeper, glikojen depolama ve heterotrof beslenme. Liken (mantar + alg) ile mikoriza (mantar + bitki kökü) ayrımı da sık sorulur.
 
 ## 8. Bitkiler
 
@@ -235,7 +300,7 @@ Tohum ve çiçek oluşturur; iletim demetleri ve gerçek kök, gövde, yapraklar
 | Çiçek parçaları | 3 ve katları | Genellikle 4, 5 ve katları |
 | Örnekler | Buğday, arpa, mısır, pirinç, soğan, lale, zambak, palmiye | Fasulye, nohut, elma, gül, ayçiçeği, domates, meşe |
 
-:::ornek Örnek 3 — Bitki gruplarını ayırt etme
+:::ornek Örnek 6 — Bitki gruplarını ayırt etme
 Bir bitkinin yapraklarında paralel damarlanma olduğu, tohumlarının meyve içinde oluştuğu ve saçak köklü olduğu gözlenmiştir. Bu bitki aşağıdakilerden hangisi olabilir?
 
 A) Çam
@@ -246,6 +311,8 @@ E) Karayosunu
 ---
 Tohumun meyve içinde olması bitkinin **kapalı tohumlu** olduğunu gösterir; çam (açık tohumlu), eğrelti otu ve karayosunu (tohumsuz) elenir. Paralel damarlanma ve saçak kök **tek çenekli** özellikleridir; fasulye çift çeneklidir. Mısır tek çenekli kapalı tohumlu bir bitkidir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Bitki gruplarında önce tohum (var/yok), sonra tohumun meyve içinde olup olmadığı (açık/kapalı), en son çenek sayısı, damarlanma ve kök tipi sorulur; bu sırayla eleme yapın.
 
 ## 9. Hayvanlar
 
@@ -290,7 +357,7 @@ Sınıflara ait ek bilgiler şunlardır:
 Penguen yüzüp uçamadığı hâlde **kuştur** (tüy, gaga, kabuklu yumurta). Yunus ve balina yüzgeçli olduğu hâlde **memelidir** (akciğer, süt bezleri, sabit vücut sıcaklığı). Yarasa uçtuğu hâlde **memelidir.** Deniz yıldızı, denizanası ve mürekkep balığı adlarında "yıldız" ya da "balık" geçse de balık değildir; omurgasızdır. Sınıflandırmada adı ya da yaşadığı ortamı değil, **yapısal özellikleri** esas alın.
 :::
 
-:::ornek Örnek 4 — Omurgalı sınıfları
+:::ornek Örnek 7 — Omurgalı sınıfları
 Bir omurgalı hayvanın; vücut sıcaklığının ortam sıcaklığına göre değiştiği, iç döllenme yaptığı, karaya kabuklu yumurta bıraktığı ve derisinin kuru ve pullu olduğu bilinmektedir. Bu hayvan aşağıdakilerden hangisi olabilir?
 
 A) Kurbağa
@@ -301,6 +368,8 @@ E) Alabalık
 ---
 Değişken vücut sıcaklığı kuş (C) ve memeliyi (D) eler. Kurbağa dış döllenme yapar, yumurtasını suya bırakır ve derisi nemlidir (A elenir). Alabalık da dış döllenme yapar ve suda yaşar (E elenir). İç döllenme, karaya bırakılan kabuklu yumurta ve kuru, pullu deri **sürüngenlerin** özellikleridir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Omurgalı sınıflarında vücut sıcaklığı, döllenme biçimi, yumurta ve deri yapısı birlikte değerlendirilir; tek bir özellikten sonuca gitmek çeldiriciye düşürür.
 
 ## 10. Virüsler
 
@@ -323,12 +392,17 @@ Bu nedenle virüsler **hiçbir âleme dâhil edilmez.**
 
 **Virüs hastalıkları ve korunma:** Grip, nezle, kızamık, kızamıkçık, kabakulak, suçiçeği, kuduz, çocuk felci, hepatit B, AIDS (HIV) ve COVID-19 virüs kaynaklıdır. **Antibiyotikler virüslere etki etmez,** çünkü antibiyotikler bakterilerin çeper sentezi, ribozomları gibi hücresel yapılarını hedef alır; virüslerde bu yapılar yoktur. Viral hastalıklardan korunmanın en etkili yolu **aşılamadır;** bazı viral hastalıklarda virüsün çoğalmasını yavaşlatan antiviral ilaçlar kullanılır.
 
-:::ornek Örnek 5 — Virüslerin özellikleri
+:::ornek Örnek 8 — Virüslerin özellikleri
 Virüslerle ilgili,
+
 I. Kalıtsal madde olarak hem DNA hem RNA taşırlar.
+
 II. Kendi ribozomlarıyla protein sentezlerler.
+
 III. Yalnızca canlı hücre içinde çoğalabilirler.
+
 IV. Antibiyotiklerle tedavi edilebilirler.
+
 ifadelerinden hangileri doğrudur?
 
 A) Yalnız III
@@ -340,7 +414,7 @@ E) I, III ve IV
 I yanlıştır: Bir virüs DNA **ya da** RNA'dan yalnızca birini taşır. II yanlıştır: Virüslerde ribozom yoktur; konak hücrenin ribozomlarını kullanırlar. III doğrudur: Virüsler zorunlu hücre içi parazitlerdir. IV yanlıştır: Antibiyotikler hücresel yapıları hedef aldığı için virüslere etki etmez. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 6 — Hastalık etkenleri
+:::ornek Örnek 9 — Hastalık etkenleri
 Aşağıdaki hastalık–etken eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Sıtma — Protist
@@ -352,7 +426,7 @@ E) Kuduz — Bakteri
 Kuduz, sinir sistemine yerleşen bir **virüsün** neden olduğu hastalıktır; hayvan ısırıklarıyla bulaşır ve aşıyla korunulur. Sıtma *Plasmodium* adlı protistle, verem bakteriyle, kızamık virüsle, pamukçuk ise bir maya mantarıyla oluşur. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 7 — Sınıflandırma ölçütleri
+:::ornek Örnek 10 — Sınıflandırma ölçütleri
 Aşağıdakilerden hangisi iki canlı arasındaki akrabalık derecesini belirlemede **en az** güvenilir ölçüttür?
 
 A) DNA dizilerindeki benzerlik
@@ -364,7 +438,7 @@ E) Homolog organlara sahip olmaları
 Doğal sınıflandırmada DNA benzerliği (A), protein benzerliği (B), embriyonik gelişim (C) ve homolog organlar (E) akrabalığı gösterir. **Aynı ortamda yaşamak** ise yapay sınıflandırma ölçütüdür; köpek balığı ile yunus aynı ortamda yaşadığı hâlde birbirinden çok uzak gruplardadır. Ortak ortam çoğu zaman yalnızca benzer uyumlar (analog yapılar) üretir. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 8 — Kategori kavramları
+:::ornek Örnek 11 — Kategori kavramları
 Aynı takımda bulunan ancak farklı ailelerde yer alan iki tür için aşağıdakilerden hangisi kesinlikle **söylenemez**?
 
 A) Aynı sınıftadırlar.
@@ -375,6 +449,8 @@ E) Farklı türlerdir.
 ---
 Takım; sınıf, şube ve âlemin içinde yer aldığı için aynı takımdaki iki tür bu kategorilerde de ortaktır (A, B, D doğru). Aile, cinsi kapsayan kategoridir; farklı ailelerdeki iki tür **aynı cinste olamaz.** Soruda "farklı türler" zaten verildiği için E de doğrudur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Virüs sorularında "hücresel yapı yok, yalnız DNA ya da RNA, ribozom yok, zorunlu hücre içi parazit" dörtlüsünü kullanın; virüsler hiçbir âleme dâhil edilmez.
 
 ## 11. Özet Tablo
 
@@ -400,6 +476,8 @@ Takım; sınıf, şube ve âlemin içinde yer aldığı için aynı takımdaki i
 - **Antibiyotik bakteriye, aşı virüse:** virüs hastalıklarında antibiyotik işe yaramaz.
 :::
 
+**Sınav ipucu:** Özet tablodaki ayırt edici özellikleri "yalnız bu grupta bulunur" ve "birden fazla grupta bulunur" diye ikiye ayırarak çalışmak, kesinlikle doğrudur türü sorularda işe yarar.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -416,6 +494,8 @@ Takım; sınıf, şube ve âlemin içinde yer aldığı için aynı takımdaki i
 - Altı âlemi "hücre tipi – hücre sayısı – beslenme – çeper – örnek" başlıklarıyla bir tabloya kendiniz yazın.
 - Omurgalı sınıfları tablosunu satır satır kapatıp hatırlama alıştırması yapın.
 - Bu konu, "Hücre" konusundaki prokaryot–ökaryot ayrımına ve "Ekoloji" konusundaki üretici, tüketici ve ayrıştırıcı kavramlarına doğrudan bağlıdır.
+
+**Sınav ipucu:** Tanımlama anahtarı ve canlıyı tanıma sorularında her basamakta seçenekleri eleyerek ilerleyin; bir yapının varlığı kesin bilgi verirken yokluğu her zaman kesin bilgi vermez.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Biyoloji Dersi Öğretim Programı'nın 9. sınıf "Canlıların Çeşitliliği ve Sınıflandırılması" ünitesi kazanımları ile ÖSYM TYT Fen Bilimleri–Biyoloji kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Canlıların üst düzey sınıflandırması (âlem ve üst âlem sayısı) bilimsel kaynaklara ve ders programlarına göre farklılık gösterebilir; burada MEB programındaki altı âlemli sistem esas alınmıştır. Tanımlanmış tür sayısına ilişkin tahminler kaynaklara göre değiştiği için kesin rakam verilmemiştir.

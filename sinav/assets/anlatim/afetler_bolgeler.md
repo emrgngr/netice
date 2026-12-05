@@ -28,6 +28,8 @@ Afetler gelişme hızına göre de ikiye ayrılır:
 
 Türkiye'de can ve mal kaybı bakımından en yıkıcı afet **depremdir**; onu heyelan, sel-taşkın ve çığ izler. Bu afetlerin hepsinin Türkiye'de sık görülmesinin ortak arka planı; **genç ve aktif tektonik yapı**, **engebeli ve eğimli arazi** ve **iklim çeşitliliğidir.**
 
+**Sınav ipucu:** Afet sınıflandırma sorularında "ani" (deprem, sel, çığ, tsunami) ve "yavaş gelişen" (kuraklık, erozyon, çölleşme) ayrımını; ayrıca doğal olay ile afet arasındaki farkı (can ve mal kaybı) aklınızda tutun.
+
 ## 2. Deprem
 
 ### Depremin oluşumu
@@ -134,6 +136,8 @@ E) Bolu
 Kuzey Anadolu Fay Hattı Karlıova'dan başlayarak Erzincan, Tokat, Amasya, Bolu, Düzce, Sakarya ve Kocaeli üzerinden Marmara'ya uzanır. **Konya** ise aktif fay hatlarından uzak, Türkiye'de deprem riskinin en düşük olduğu yerlerden biridir. 1939 Erzincan ve 1999 Düzce depremlerinin KAF üzerinde gerçekleştiğini hatırlamak bu soruyu kolaylaştırır. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Büyüklük her deprem için tek değerdir, şiddet ise yerden yere değişir; fay hattı sorularında Konya ve çevresi gibi riski düşük alanlar sık çeldirici olarak kullanılır.
+
 ## 3. Diğer Doğal Afetler
 
 ### Heyelan (toprak kayması)
@@ -222,6 +226,8 @@ E) Tsunami
 Deprem, çığ, sel ve tsunami saniyeler ya da saatler içinde gelişen **ani afetlerdir.** **Kuraklık** ise yağışın aylar veya yıllar boyunca normalin altında kalmasıyla yavaş yavaş gelişir; etkileri tarım, su kaynakları ve ekonomi üzerinde zamanla ortaya çıkar. Erozyon ve çölleşme de bu gruptadır. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Her afet için gerekli koşulları ayrı yazın: heyelan için eğim + suya doymuş toprak, obruk için karstik arazi + yer altı suyu düşüşü, çığ için dik yamaç + kalın kar örtüsü.
+
 ## 4. Afet Yönetimi
 
 ### Kurumlar ve yasal çerçeve
@@ -257,6 +263,8 @@ E) İyileştirme – Afetzedeler için kalıcı konut yapılması
 **Zemin etüdü**, yapılaşma öncesinde yapılan ve afet zararlarını önceden azaltmayı amaçlayan bir çalışmadır; bu nedenle **zarar azaltma** aşamasına aittir. Müdahale aşaması afet anında ve hemen sonrasındaki arama-kurtarma, ilk yardım ve barınma faaliyetlerini kapsar. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Afet yönetimi aşamalarında bir faaliyetin afetten önce mi, sırasında mı, sonra mı yapıldığına bakın; zemin etüdü ve yapı denetimi zarar azaltma, arama-kurtarma müdahale aşamasıdır.
+
 ## 5. Çevre Sorunları ve Koruma
 
 ### Başlıca çevre sorunları
@@ -284,6 +292,20 @@ E) İyileştirme – Afetzedeler için kalıcı konut yapılması
 | **Paris Anlaşması** | Küresel ısınmanın sınırlandırılması; Türkiye onaylarken **2053 net sıfır emisyon** hedefini açıkladı |
 | **Sıfır Atık** | Atıkların kaynağında ayrıştırılması, geri kazanım, israfın önlenmesi |
 | Montrö Boğazlar Sözleşmesi | Çevre değil, **Boğazlardan geçiş** rejimiyle ilgilidir (çeldiricidir) |
+
+:::ornek Örnek 6 — Kavram eşleştirme
+Aşağıdaki uluslararası sözleşme veya uygulama – konu eşleştirmelerinden hangisi **yanlıştır**?
+
+A) Ramsar Sözleşmesi – Sulak alanların ve su kuşlarının korunması
+B) Montreal Protokolü – Ozon tabakasını incelten maddelerin sınırlandırılması
+C) Paris Anlaşması – Küresel ısınmanın sınırlandırılması
+D) Sıfır Atık – Atıkların kaynağında ayrıştırılması ve geri kazanım
+E) Montrö Boğazlar Sözleşmesi – Sera gazı salımının azaltılması
+---
+A, B, C ve D doğru eşleştirmelerdir. **Montrö Boğazlar Sözleşmesi** (1936) bir çevre sözleşmesi değildir; Türk Boğazlarından gemi geçiş rejimini düzenler. Sera gazı salımının azaltılması Kyoto Protokolü ve Paris Anlaşması'nın konusudur. Çevre sözleşmeleri listesine Montrö'nün eklenmesi bu konudaki klasik bir çeldiricidir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Çevre sorusu çözerken önce sorunun nedenini (kükürt dioksit, CFC, arıtılmamış atık su) belirleyin; sözleşme listelerinde çevreyle ilgisi olmayan Montrö'ye dikkat edin.
 
 ## 6. Türkiye'nin Coğrafi Bölgeleri
 
@@ -336,7 +358,7 @@ Komşuluk ilişkilerini doğru kurmak için şu listeyi kullanın: **İç Anadol
 
 **Güneydoğu Anadolu:** **En küçük** bölgedir; yazları **çok sıcak ve kurak** geçer, güneş enerjisi potansiyeli en yüksektir. **GAP** ile sulanan Harran Ovası'nda pamuk; Antep fıstığı, kırmızı mercimek ve **petrol** (Batman, Adıyaman, Şırnak) bölgenin öne çıkan değerleridir. **Göbeklitepe** dünyanın bilinen en eski tapınak alanlarındandır.
 
-:::ornek Örnek 6 — Bölge tanıma
+:::ornek Örnek 7 — Bölge tanıma
 Bir bölgeyle ilgili şu bilgiler veriliyor:
 - Dağlar kıyıya dik uzanır, kıyı girintili-çıkıntılıdır.
 - Grabenlerde kurulmuş geniş ovalarda zeytin, incir ve pamuk yetiştirilir.
@@ -353,7 +375,7 @@ E) İç Anadolu
 **Kıyıya dik dağlar**, **horst-graben yapısı**, **zeytin-incir** ve **jeotermal zenginlik** Ege Bölgesi'nin ayırt edici özellikleridir. Akdeniz ve Karadeniz'de dağlar kıyıya **paraleldir**; İç Anadolu'nun ise denize kıyısı yoktur. Marmara'da graben ovaları bulunsa da kıyıya dik dağ sıraları ve zeytin-incir birlikteliği Ege'yi işaret eder. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Bölüm–bölge
+:::ornek Örnek 8 — Bölüm–bölge
 Aşağıdaki bölüm – bölge eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Hakkari Bölümü – Doğu Anadolu
@@ -364,6 +386,8 @@ E) Antalya Bölümü – Akdeniz
 ---
 **Yukarı Sakarya Bölümü İç Anadolu Bölgesi**'ndedir (Eskişehir, Ankara'nın batısı, Afyonkarahisar'ın bir kısmı). Marmara'nın dört bölümü Çatalca-Kocaeli, Ergene, Yıldız Dağları ve Güney Marmara'dır. Bölüm adlarında geçen akarsu ya da yer adlarının hangi bölgede olduğunu düşünmek (Sakarya'nın yukarı çığırı İç Anadolu'dadır) çözüme yardımcı olur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bölge tanıma sorularında dağların kıyıya dik mi paralel mi olduğu, ürün deseni ve bölge karşılaştırma tablosundaki "en"ler ayırt edicidir; bölüm adlarındaki akarsuyun yukarı çığırının nerede olduğunu düşünün.
 
 ## 7. Bölgesel Kalkınma Projeleri
 
@@ -386,6 +410,26 @@ GAP; **Fırat ve Dicle** havzalarında baraj, hidroelektrik santral ve sulama ya
 | **DOKAP (Doğu Karadeniz Projesi)** | Trabzon, Rize, Artvin, Giresun, Ordu, Gümüşhane, Bayburt gibi Doğu Karadeniz illeri | Ulaşım, turizm (yayla turizmi), tarım ve hayvancılık |
 
 GAP ile ilgili sorularda proje alanının Karadeniz'i kapsadığını ya da bölgede **çay tarımını başlattığını** ileri süren seçenekler yanlıştır. Doğu Karadeniz için **DOKAP**, Konya için **KOP** vardır.
+
+:::ornek Örnek 9 — Vaka / proje tanıma
+Bir bölgesel kalkınma projesiyle ilgili şu bilgiler veriliyor:
+
+- Kuruluşunda Konya, Karaman, Aksaray ve Niğde illerini kapsamıştır.
+- Göksu havzasındaki su, Toros Dağları'nın altından açılan bir tünelle ovaya aktarılmaktadır.
+- Amaç, kurak bir iç ovada sulu tarımı yaygınlaştırmak ve yer altı suyu üzerindeki baskıyı azaltmaktır.
+
+Bu bilgiler aşağıdaki projelerden hangisine aittir?
+
+A) KOP
+B) GAP
+C) DAP
+D) DOKAP
+E) Harran Ovası sulaması
+---
+Konya, Karaman, Aksaray ve Niğde illeri ile **Mavi Tünel** aracılığıyla Göksu suyunun Konya Ovası'na aktarılması **KOP (Konya Ovası Projesi)**'nin ayırt edici özellikleridir. GAP (B) Fırat-Dicle havzasındaki dokuz ili, DAP (C) Doğu Anadolu illerini, DOKAP (D) Doğu Karadeniz illerini kapsar. Harran Ovası sulaması (E) ise GAP kapsamındadır ve suyunu Atatürk Barajı'ndan Şanlıurfa Tünelleri ile alır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Proje sorularında il listesi ve simge yapı (Atatürk Barajı ve Şanlıurfa Tünelleri → GAP, Mavi Tünel → KOP) en hızlı ipucudur; Malatya ve Elazığ'ın GAP illeri arasında olmadığını unutmayın.
 
 ## 8. Bölgeleri Birbirine Bağlayan Ulaşım: Geçitler, Tüneller ve Sınır Kapıları
 
@@ -428,6 +472,20 @@ Türkiye'nin dağlık yapısı, özellikle kıyıya paralel dağların bulunduğ
 
 Doğu Anadolu'da kara ulaşımının zor ve pahalı olmasının temel nedeni **arazinin yüksek ve engebeli, kışların uzun ve karlı** olmasıdır. Türkiye'de akarsuların ulaşımda kullanılamamasının nedeni ise **eğim, düzensiz rejim ve dar vadilerdir**; akarsuların denize dökülmesi bir engel değildir.
 
+:::ornek Örnek 10 — Olumsuz kök
+Aşağıdaki sınır kapısı – komşu ülke eşleştirmelerinden hangisi **yanlıştır**?
+
+A) Kapıkule – Bulgaristan
+B) Habur – Irak
+C) Gürbulak – İran
+D) Dilucu – Azerbaycan (Nahçıvan)
+E) Sarp – İran
+---
+Kapıkule (Edirne) Bulgaristan'a, Habur (Şırnak) Irak'a, Gürbulak (Ağrı) İran'a, Dilucu (Iğdır) Nahçıvan'a açılır; bu eşleştirmeler doğrudur. **Sarp** sınır kapısı ise Artvin'de, Karadeniz kıyısındadır ve **Gürcistan**'a açılır. İran'a açılan kapılar Gürbulak, Kapıköy ve Esendere'dir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Geçit ve sınır kapısı sorularını harita üzerinde çalışın; geçidin bulunduğu dağ sırasını ve bağladığı iki yeri, sınır kapısının ilini ve açıldığı ülkeyi birlikte ezberleyin.
+
 ## 9. Bölgelerin Turizm Değerleri
 
 | Bölge | Öne çıkan değerler |
@@ -440,7 +498,7 @@ Doğu Anadolu'da kara ulaşımının zor ve pahalı olmasının temel nedeni **a
 | Doğu Anadolu | Ani Ören Yeri (Kars), Divriği Ulu Camii ve Darüşşifası (Sivas), Palandöken, Sarıkamış, Nemrut Krater Gölü, Arslantepe (Malatya) |
 | Güneydoğu Anadolu | **Göbeklitepe** (Şanlıurfa), **Nemrut Dağı** (Adıyaman; Kommagene heykelleri), Diyarbakır Surları ve Hevsel Bahçeleri, Mardin, Zeugma (Gaziantep) |
 
-:::ornek Örnek 8 — Eşleştirme
+:::ornek Örnek 11 — Eşleştirme
 Aşağıdaki doğal veya kültürel değer – bulunduğu il eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Göbeklitepe – Şanlıurfa
@@ -451,6 +509,8 @@ E) Meryem Ana Evi – İzmir
 ---
 Kommagene Krallığı'nın dev heykelleriyle tanınan **Nemrut Dağı Adıyaman**'dadır. Burada sık yapılan bir karışıklığa dikkat edin: Bitlis'te bulunan ve krater gölüyle bilinen **Nemrut Dağı** farklı bir dağdır; ancak her iki Nemrut da Erzurum'da değildir. Diğer eşleştirmelerin tamamı doğrudur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Turizm sorularında aynı adı taşıyan farklı yerlere (Adıyaman ve Bitlis'teki iki Nemrut Dağı gibi) ve eserin hangi ilde olduğuna dikkat edin.
 
 ## 10. Özet Tablo
 
@@ -475,6 +535,8 @@ Kommagene Krallığı'nın dev heykelleriyle tanınan **Nemrut Dağı Adıyaman*
 **Hiposantr = yer altı, episantr = yüzey** • **Büyüklük = enerji (Richter/Mw), şiddet = hasar (Mercalli)** • **Heyelan Karadeniz, çığ Doğu, erozyon İç ve Güneydoğu, yangın Akdeniz-Ege** • **1941 → 7 bölge, 21 bölüm** • **Doğu büyük-yüksek-seyrek; Güneydoğu küçük-az komşulu; İç Anadolu çok komşulu-kıyısız; Marmara yoğun-üç denizli; Ege uzun kıyılı** • **GAP 9 il, Malatya yok**.
 :::
 
+**Sınav ipucu:** Özet tablodaki eşleştirmeler (fay – deprem, proje – il, geçit – dağ) doğrudan eşleştirme sorusu olarak gelir; bir sütunu kapatarak kendinizi sınayın.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -493,6 +555,8 @@ Kommagene Krallığı'nın dev heykelleriyle tanınan **Nemrut Dağı Adıyaman*
 - Yedi bölgeyi bölümleriyle birlikte bir tabloya yazın; her bölge için "iklim, yer şekli, ekonomi, afet, proje" beşlisini tek satırda özetleyin.
 - Afetleri "neden – en çok görüldüğü yer – mevsim – önlem" sırasıyla kartlara yazın.
 - Güncel afetleri (2021 sel ve yangınları, 2023 depremleri, müsilaj) ve yeni ulaşım yapılarını kronolojik bir listede tutun; bu konular sınavlarda güncel bilgi sorusu olarak gelebilir.
+
+**Sınav ipucu:** Bu konunun soruları büyük ölçüde harita bilgisine dayanır; boş bir Türkiye haritası üzerinde fay hatlarını, bölge sınırlarını, geçitleri ve sınır kapılarını işaretleyerek tekrar yapın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Coğrafya Dersi Öğretim Programı'nın doğal afetler, çevre ve Türkiye'nin bölgeleri ile ilgili kazanımları ve KPSS Genel Kültür–Coğrafya kapsamı esas alınarak, AFAD'ın afet yönetimi kavramları ve alandaki genel kabul görmüş bilgiler doğrultusunda özgün olarak hazırlanmıştır. Afet istatistikleri, proje kapsamları (ör. bölge kalkınma idarelerinin il listeleri) ve ulaşım yatırımları zamanla değişebilir; güncel bilgi için AFAD, ilgili bakanlıklar ve kalkınma idarelerinin resmî yayınlarına başvurulmalıdır.

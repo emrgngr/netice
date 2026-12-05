@@ -30,6 +30,22 @@ Günümüzde bu ilkelere, kalıtsal bilginin hücre bölünmesiyle yeni hücrele
 
 Işık mikroskobu ile hücre, çekirdek, kloroplast gibi büyük yapılar görülebilir. **Elektron mikroskobu** ise ribozom, zar katmanları ve organellerin iç yapısı gibi ayrıntıların incelenmesini sağlamıştır. Organellere ilişkin bugünkü bilgilerimizin önemli bir bölümü elektron mikroskobu sayesindedir.
 
+:::ornek Örnek 1 — Kişi – katkı eşleştirme
+"Hücreler kendiliğinden oluşmaz; her hücre, önceden var olan bir hücrenin bölünmesiyle meydana gelir."
+
+Hücre teorisinin üçüncü ilkesini oluşturan bu görüşü savunan bilim insanı aşağıdakilerden hangisidir?
+
+A) Rudolf Virchow
+B) Robert Hooke
+C) Matthias Schleiden
+D) Robert Brown
+E) Antonie van Leeuwenhoek
+---
+"Her hücre önceden var olan bir hücreden oluşur" görüşü **Rudolf Virchow**'a aittir ve canlılığın cansız maddeden kendiliğinden oluşmadığı düşüncesini destekler. Hooke (B) mantar kesitinde gördüğü odacıklara "hücre" adını vermiş; Schleiden (C) bitkilerin hücrelerden oluştuğunu ileri sürmüş; Brown (D) çekirdeği tanımlamış; Leeuwenhoek (E) canlı hücreleri ilk gözlemleyenlerden olmuştur. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Hücre teorisi sorularında bilim insanı–katkı eşleştirmesi sorulur: Hooke "hücre" adı, Leeuwenhoek canlı hücre gözlemi, Brown çekirdek, Schleiden bitki, Schwann hayvan, Virchow "hücre hücreden oluşur".
+
 ## 2. Prokaryot ve Ökaryot Hücreler
 
 Bütün hücrelerde **hücre zarı, sitoplazma, ribozom ve DNA** bulunur. Hücreleri iki büyük gruba ayıran temel ölçüt, kalıtsal maddenin bir **çekirdek zarı** ile çevrili olup olmamasıdır.
@@ -59,7 +75,7 @@ Protistler, mantarlar, bitkiler ve hayvanlar ökaryot hücrelidir. Bu hücrelerd
 | Hücre iskeleti | Gelişmemiş | Gelişmiş |
 | Örnek | Bakteriler, arkeler | Protist, mantar, bitki, hayvan |
 
-:::ornek Örnek 1 — Prokaryot ve ökaryot
+:::ornek Örnek 2 — Prokaryot ve ökaryot
 Aşağıdaki yapılardan hangisi bir bakteri hücresinde bulunabilir, ancak bir hayvan hücresinde **bulunmaz**?
 
 A) Ribozom
@@ -70,6 +86,8 @@ E) Sitoplazma
 ---
 Ribozom, hücre zarı, DNA ve sitoplazma **bütün hücrelerde** ortaktır; bu nedenle A, B, D ve E her iki hücrede de vardır. Hayvan hücrelerinde hücre çeperi hiç bulunmaz; bakterilerde ise peptidoglikan yapılı çeper vardır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Prokaryot sorularında "bütün hücrelerde ortak dört yapı" (zar, sitoplazma, ribozom, DNA) seçeneklerde çeldirici olarak kullanılır; ayırt edici olan çekirdek zarı ve zarlı organeldir.
 
 ## 3. Hücre Zarı
 
@@ -104,6 +122,20 @@ Bitki, mantar, bakteri ve bazı protistlerde zarın dışında **hücre çeperi*
 :::dikkat Sık yapılan hata: Çeper seçici geçirgen değildir
 Bitki hücresinde maddelerin hücreye girişini **çeper değil, hücre zarı** denetler. Çeper tam geçirgendir; su ve çözünmüş maddeler çeperden serbestçe geçer. Bu yüzden plazmolizde sitoplazma çeperden ayrılırken çeper ile zar arasındaki boşluğu **dış ortamın çözeltisi** doldurur. Ayrıca hücre çeperi bulunması bir hücrenin bitki hücresi olduğunu kanıtlamaz; mantar, bakteri ve bazı protistlerde de çeper vardır.
 :::
+
+:::ornek Örnek 3 — Karşılaştırma
+Aşağıdaki maddelerden hangisi, herhangi bir taşıyıcı ya da kanal proteinine gerek duymadan hücre zarının fosfolipit tabakasından **en kolay** geçer?
+
+A) Oksijen (O₂)
+B) Sodyum iyonu (Na⁺)
+C) Glikoz
+D) Bir sindirim enzimi (protein)
+E) Nişasta
+---
+Fosfolipit tabakadan doğrudan geçişi kolaylaştıran özellikler **küçük olmak** ve **yağda çözünmek**tir; O₂ hem çok küçük hem de apolar bir moleküldür ve basit difüzyonla geçer. Na⁺ yüklü olduğu için kanal proteinlerine (B), glikoz büyük ve polar olduğu için taşıyıcı proteinlere (C) gerek duyar. Protein (D) ve nişasta (E) gibi büyük moleküller ancak endositoz/ekzositoz gibi kütle geçişleriyle taşınabilir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Zar geçişi sorularında maddenin büyüklüğüne, yağda çözünürlüğüne ve yüküne bakın; çeperin tam geçirgen ve cansız, zarın seçici geçirgen ve canlı olduğunu unutmayın.
 
 ## 4. Sitoplazma ve Organeller
 
@@ -184,6 +216,8 @@ Mitokondri ve kloroplastın kendi DNA'sına ve ribozomuna sahip olması, çift z
 
 Hücre yüzeyindeki hareket yapılarıdır. Sil kısa ve çok sayıdadır (paramesyum, soluk borusundaki hücreler); kamçı uzun ve az sayıdadır (sperm, öglena). Soluk borusundaki siller, mukusa yapışan toz ve mikropları yukarı doğru iterek solunum yolunu temizler.
 
+**Sınav ipucu:** Organel sorularında hücrenin işlevinden organele gidin: salgı → granüllü ER ve Golgi; lipit ve steroit → düz ER; hücre içi sindirim → lizozom; enerji → mitokondri.
+
 ## 5. Çekirdek
 
 Çekirdek, ökaryot hücrelerde kalıtsal bilginin büyük bölümünü taşıyan ve hücrenin yaşamsal etkinliklerini (büyüme, metabolizma, bölünme, protein sentezi) yöneten yapıdır. Dört bölümden oluşur:
@@ -200,7 +234,7 @@ Hücre yüzeyindeki hareket yapılarıdır. Sil kısa ve çok sayıdadır (param
 
 Çekirdeğin hücrenin yönetim merkezi olduğu, tek hücreli canlılarla yapılan deneylerle de gösterilmiştir: Çekirdeği çıkarılan bir amip bir süre yaşar ama bölünemez ve sonunda ölür; çekirdek geri yerleştirildiğinde ise yaşamsal etkinlikleri düzelir.
 
-:::ornek Örnek 2 — Organel ve hücre etkinliği
+:::ornek Örnek 4 — Organel ve hücre etkinliği
 Bir hücre türünde granüllü endoplazmik retikulum ve Golgi cisimciğinin çok gelişmiş olduğu, çekirdekçiğin büyük ve belirgin olduğu gözlenmiştir. Bu hücre aşağıdakilerden hangisi olabilir?
 
 A) Olgun memeli alyuvarı
@@ -211,6 +245,8 @@ E) Bitkide nişasta depolayan patates yumrusu hücresi
 ---
 Granüllü ER, Golgi ve büyük çekirdekçiğin üçü birlikte **yoğun protein sentezini ve salgılamayı** gösterir. Pankreas hücreleri protein yapılı sindirim enzimleri üretip salgılar. A'da çekirdek ve organeller yoktur. C'de lipit depolama ön plandadır (düz ER ile ilişkilidir). D prokaryottur; ER ve Golgi bulundurmaz. E'de depolama baskındır, salgı üretimi değil. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Çekirdekçik ile ribozom ilişkisi sık sorulur: protein sentezinin yoğun olduğu hücrede çekirdekçik büyüktür; çekirdeksiz hücreler bölünemez.
 
 ## 6. Bitki ve Hayvan Hücresinin Karşılaştırılması
 
@@ -227,6 +263,29 @@ Granüllü ER, Golgi ve büyük çekirdekçiğin üçü birlikte **yoğun protei
 | Şekil | Çeper nedeniyle genellikle köşeli, sabit | Genellikle yuvarlak ya da değişken |
 
 **Her iki hücrede de ortak olanlar:** hücre zarı, sitoplazma, çekirdek, ribozom, mitokondri, ER, Golgi, peroksizom, hücre iskeleti. Dikkat: bitki hücreleri de **mitokondri taşır** ve sürekli oksijenli solunum yapar; kloroplast olması mitokondri olmadığı anlamına gelmez.
+
+:::ornek Örnek 5 — Tablo yorumu
+Bir öğrenci iki hücreyle ilgili gözlemlerini şöyle not etmiştir:
+
+| Yapı | K hücresi | L hücresi |
+|---|---|---|
+| Hücre çeperi | Var | Yok |
+| Kloroplast | Var | Yok |
+| Sentrozom | Yok | Var |
+| Zarında kolesterol | Yok | Var |
+
+Bu tabloya göre aşağıdakilerden hangisi **söylenemez**?
+
+A) K hücresi bir çiçekli bitkiye ait olabilir.
+B) L hücresi bir hayvan hücresi olabilir.
+C) K hücresinde sitoplazma bölünmesi ara lamel (hücre plağı) oluşumuyla gerçekleşir.
+D) Her iki hücrede de mitokondri bulunması beklenir.
+E) L hücresinin depo karbonhidratı nişastadır.
+---
+Çeper ve kloroplastı olan, sentrozomu olmayan K hücresi çiçekli bitki hücresidir (A); bitki hücrelerinde sitoplazma bölünmesi ara lamelle olur (C). Çeper ve kloroplastı olmayan, sentrozomu ve zarında kolesterolü bulunan L hücresi hayvan hücresidir (B). Bitki ve hayvan hücrelerinin ikisi de mitokondri taşır (D). Ancak hayvan hücresinin depo karbonhidratı **glikojendir**; nişasta bitkilere özgüdür. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Bitki–hayvan karşılaştırmasında bir yapının varlığı kesin bilgi verir, yokluğu her zaman vermez; "mitokondri yalnız hayvan hücresinde bulunur" ifadesi klasik bir yanlıştır.
 
 ## 7. Hücre Zarından Madde Geçişleri
 
@@ -275,7 +334,7 @@ Bu bilgilerin günlük hayattaki karşılıkları şunlardır:
 Osmozda su **çözeltinin az yoğun olduğu taraftan çok yoğun olduğu tarafa** gider. "Su çok yoğundan az yoğuna gider" ifadesi **çözünen madde** için değil, **suyun kendi yoğunluğu** için doğrudur. Sorularda "yoğunluk" kelimesi genellikle çözünen maddenin (tuz, şeker) yoğunluğunu anlatır. Ayrıca osmozla hücreye giren ya da çıkan **sudur;** osmoz ile tuz ya da şeker taşınmaz.
 :::
 
-:::ornek Örnek 3 — Ortam yorumlama
+:::ornek Örnek 6 — Ortam yorumlama
 Bir bitki hücresi X çözeltisine konulduğunda hücrenin hacminin azaldığı ve sitoplazmanın çeperden ayrıldığı gözlenmiştir. Daha sonra hücre Y çözeltisine aktarıldığında eski hâline döndüğü görülmüştür.
 
 Buna göre aşağıdakilerden hangisi **kesinlikle doğrudur**?
@@ -317,7 +376,7 @@ Protein, polisakkarit ve hücre parçaları gibi zardan geçemeyecek kadar büy�
 | Aktif taşıma | Harcanır | Gerekir | Genellikle azdan çoka | Na⁺–K⁺ pompası |
 | Endositoz / ekzositoz | Harcanır | Zar kesecikleri | — | Fagositoz, salgılama |
 
-:::ornek Örnek 4 — Taşıma türü belirleme
+:::ornek Örnek 7 — Taşıma türü belirleme
 Bir hücrede X maddesinin geçişiyle ilgili şu gözlemler yapılmıştır:
 - X, hücre içinde dış ortama göre 20 kat daha yoğun olduğu hâlde hücreye girmeye devam etmektedir.
 - Hücreye solunumu durduran bir zehir verildiğinde X'in girişi durmaktadır.
@@ -334,11 +393,15 @@ E) Pinositoz
 Maddenin **yoğunluk farkına karşı** (azdan çoka) taşınması pasif taşımalarla açıklanamaz; A, B ve C elenir. Solunum durunca ATP üretimi duracağından taşımanın durması **ATP gerektirdiğini** gösterir. Hızın sabitlenmesi ise taşıyıcı protein sayısının sınırlı olmasıyla açıklanır. Pinositoz ATP harcasa da sıvı damlacıkların kesecikle alınmasıdır; yoğunluk farkına karşı belirli bir maddenin seçici olarak birikmesi taşıyıcı proteinlerle yapılan aktif taşımayı gösterir. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 5 — Zar yüzeyi
+:::ornek Örnek 8 — Zar yüzeyi
 Bir hücrede kısa bir süre içinde yoğun **ekzositoz** gerçekleşmektedir. Bu süreçle ilgili,
+
 I. Hücre zarının yüzey alanı artar.
+
 II. ATP harcanır.
+
 III. Golgi cisimciğinde oluşan kesecikler kullanılır.
+
 ifadelerinden hangileri doğrudur?
 
 A) Yalnız I
@@ -350,7 +413,7 @@ E) I, II ve III
 Ekzositozda salgı kesecikleri hücre zarıyla kaynaşır; keseciğin zarı hücre zarına eklendiği için zar yüzeyi **artar** (I doğru). Keseciklerin taşınması ve zarla kaynaşması enerji gerektirir (II doğru). Salgı keseciklerinin kaynağı Golgi cisimciğidir (III doğru). Endositozda ise tersine zar yüzeyi azalır. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 6 — Deney yorumlama
+:::ornek Örnek 9 — Deney yorumlama
 Eşit büyüklükteki üç patates parçası tartılarak; saf su, yüzde 0,9'luk tuzlu su ve yüzde 10'luk tuzlu su bulunan üç kaba konuluyor. Bir saat sonra parçalar yeniden tartılıyor. Patates hücrelerinin yüzde 0,9'luk tuz çözeltisine yakın bir iç yoğunlukta olduğu varsayılıyor.
 
 Buna göre beklenen sonuçlarla ilgili aşağıdakilerden hangisi doğrudur?
@@ -364,7 +427,7 @@ E) Üç parçanın kütlesi de eşit miktarda artar.
 Yüzde 0,9'luk çözelti patates hücrelerine göre **izotoniktir**; net su geçişi olmadığından kütle belirgin biçimde değişmez (C doğru). Saf su hipotoniktir; hücreler su alır, kütle **artar** (A yanlış). Hücreler bitki hücresi olduğu için çeper sayesinde patlamaz; hemoliz alyuvarlara özgü bir terimdir (D yanlış). Yüzde 10'luk çözelti hipertoniktir; hücreler su kaybeder ve kütle **azalır** (B ve E yanlış). Bu deneyde saf su ve tuzlu su arasındaki farkın tek değişken olduğuna, patates parçalarının eşit büyüklükte seçilmesinin ise deneyin güvenilirliği için gerektiğine dikkat edin. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Organel karşılaştırması
+:::ornek Örnek 10 — Organel karşılaştırması
 Mitokondri ve kloroplastın ortak özellikleri ile ilgili aşağıdakilerden hangisi **yanlıştır**?
 
 A) İkisi de çift zarla çevrilidir.
@@ -376,7 +439,7 @@ E) İkisi de hücreden bağımsız olarak bölünerek çoğalabilir.
 A, B, C ve E iki organel için ortaktır: ikisi de çift zarlıdır, kendi DNA ve ribozomlarını taşır, ATP üretir (mitokondri solunumla, kloroplast fotosentezin ışığa bağlı evresinde) ve bölünerek çoğalabilir. Ancak kloroplast yalnızca bitki hücrelerinde ve bazı protistlerde bulunur; hayvan ve mantar hücrelerinde yoktur. Mitokondri de olgun alyuvar gibi bazı ökaryot hücrelerde bulunmaz. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 8 — Hücre tanıma
+:::ornek Örnek 11 — Hücre tanıma
 Mikroskopta incelenen bir hücrede hücre çeperi, mitokondri ve büyük bir merkezi koful gözlenmiş; ancak kloroplast gözlenmemiştir. Bu hücre ile ilgili aşağıdaki yargılardan hangisi **kesinlikle doğrudur**?
 
 A) Hayvan hücresidir.
@@ -387,6 +450,8 @@ E) Sentrozom içerir.
 ---
 Mitokondri zarlı bir organel olduğu için hücre **ökaryottur** (B yanlış, C doğru). Hücre çeperi ve büyük merkezi koful bulunduğu için hayvan hücresi olması beklenmez (A yanlış). Kloroplast gözlenmediği için fotosentez yaptığı söylenemez (D yanlış); bu hücre örneğin kök hücresi ya da mantar hücresi olabilir. Sentrozomun varlığı verilen bilgilerden kesin olarak çıkarılamaz; çiçekli bitki hücresi ise sentrozom yoktur (E kesin değil). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Taşıma türü sorularında üç soruyu sırayla sorun: ATP gerekiyor mu, taşıyıcı protein gerekiyor mu, yön yoğunluk farkı yönünde mi? Hızın belirli bir değerde sabitlenmesi taşıyıcı protein kullanıldığını gösterir.
 
 ## 8. Özet Tablo
 
@@ -414,6 +479,8 @@ Mitokondri zarlı bir organel olduğu için hücre **ökaryottur** (B yanlış, 
 - **Pasif = yokuş aşağı, aktif = yokuş yukarı:** Aktif taşımada madde yoğunluk farkına karşı itildiği için enerji gerekir.
 :::
 
+**Sınav ipucu:** Özet tablodaki ortam satırlarını hayvan ve bitki hücresi için ayrı ayrı yazın; "hemoliz" yalnız hayvan hücresinde, "plazmoliz" ve "turgor" bitki hücresinde kullanılır.
+
 ## 9. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -429,6 +496,8 @@ Mitokondri zarlı bir organel olduğu için hücre **ökaryottur** (B yanlış, 
 - Bitki ve hayvan hücresini kendiniz çizin ve organelleri zar sayılarına göre renklendirin.
 - Madde geçişlerini "ATP var mı – protein var mı – yön ne" üç sorusuyla sınıflandıran bir tabloyu ezbere çıkarabilecek düzeye getirin.
 - Bu konu, "Canlıların Ortak Özellikleri ve Temel Bileşenler" konusundaki lipit ve protein bilgilerine dayanır ve "Hücre Bölünmeleri" ile "Canlılarda Enerji Dönüşümleri" konularına zemin hazırlar.
+
+**Sınav ipucu:** Ortam sorularında önce suyun hangi yöne gittiğini bulun; hacim, kütle, turgor basıncı ve emme kuvvetindeki değişimler bu tek bilgiden çıkar.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Biyoloji Dersi Öğretim Programı'nın 9. sınıf "Hücre" ünitesi kazanımları ile ÖSYM TYT Fen Bilimleri–Biyoloji kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Hücre teorisinin gelişimindeki katkıların tarihlendirilmesi kaynaklara göre küçük farklılıklar gösterdiği için tarih verilmemiştir.

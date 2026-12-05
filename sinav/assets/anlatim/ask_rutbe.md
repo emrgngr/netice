@@ -19,6 +19,8 @@ Hiyerarşinin iki temel aracı vardır:
 
 Rütbe ve birlik yapısının temel çerçevesi **926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu** ile çizilmiştir; ast-üst ilişkileri ve hizmet düzeni ise **211 sayılı İç Hizmet Kanunu** ve ilgili yönetmeliklerde düzenlenir.
 
+**Sınav ipucu:** Rütbe ile kıdemi karıştırmayın: rütbe kademeyi, kıdem ise aynı rütbedekiler arasındaki önceliği gösterir. Hangi kanunun rütbeyi (926), hangisinin hizmet düzenini (211) düzenlediği de sorulabilir.
+
 ## 2. Personel Sınıfları
 
 Askerî hiyerarşide büyükten küçüğe genel sıralama şöyledir:
@@ -38,6 +40,28 @@ Bu sıralama her personel sınıfının en küçük rütbesi için de geçerlidi
 | Yükümlü er ve erbaş | Askerlik hizmetini 7179 sayılı Askeralma Kanunu'na göre yapan vatandaşlar |
 
 Bu tabloda iki ayrımı birbirinden ayırın: **Muvazzaf/sözleşmeli/yedek** ayrımı kişinin hangi statüde görev yaptığını, **subay/astsubay/erbaş/er** ayrımı ise hiyerarşideki yerini gösterir. Örneğin yedek subay, statüsü yükümlülük olsa da hiyerarşide subaydır.
+
+:::ornek Örnek 1 — Öncüllü
+Askerî personel sınıflarıyla ilgili aşağıdaki ifadeler veriliyor:
+
+I. Asteğmen, astsubay kıdemli başçavuştan rütbece büyüktür.
+
+II. Yedek subay, statüsü yükümlülük olduğu için hiyerarşide erbaş sayılır.
+
+III. Uzman çavuş, astsubay çavuştan rütbece büyüktür.
+
+Bu ifadelerden hangileri **doğrudur**?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+---
+I doğrudur: Genel sıralama subay → astsubay → erbaş → er olduğundan en küçük subay rütbesi (asteğmen) bile en kıdemli astsubaydan büyüktür. II yanlıştır: muvazzaf/sözleşmeli/yedek ayrımı **statüyü**, subay/astsubay/erbaş ayrımı ise **hiyerarşideki yeri** gösterir; yedek subay hiyerarşide subaydır. III de yanlıştır: astsubay çavuş, astsubaylığın ilk rütbesidir ve uzman çavuştan büyüktür. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Statü (muvazzaf, sözleşmeli, yedek, yükümlü) ile hiyerarşik sınıf (subay, astsubay, erbaş, er) iki ayrı eksendir; seçenekler bu iki ekseni karıştırarak çeldirici üretir.
 
 ## 3. Er ve Erbaş Rütbeleri
 
@@ -60,6 +84,8 @@ Yükümlü erbaşlar, temel eğitim sonrasında liderlik ve sorumluluk gerektire
 Soru kökünde "astsubay" kelimesi var mı, yok mu, mutlaka kontrol edin.
 :::
 
+**Sınav ipucu:** Yükümlü erbaş sıralaması kısadır (er → onbaşı → çavuş); "uzman" ve "astsubay" ön eklerinin rütbeyi tamamen değiştirdiğini unutmayın.
+
 ## 4. Astsubay Rütbeleri
 
 Astsubaylar, subay ile erbaş arasındaki köprüdür. Birliklerde teknik bakım, haberleşme, lojistik, eğitim, idari işler ve küçük birlik komutanlığı gibi görevlerde uzmanlaşırlar. Astsubay rütbeleri küçükten büyüğe şöyledir:
@@ -71,6 +97,20 @@ Astsubaylar, subay ile erbaş arasındaki köprüdür. Birliklerde teknik bakım
 5. **Astsubay kıdemli başçavuş** — En yüksek astsubay rütbesi
 
 Sınavlarda en çok sorulan iki bilgi, **ilk rütbenin astsubay çavuş**, **son rütbenin astsubay kıdemli başçavuş** olduğudur. Ara rütbelerde "üstçavuş" ve "başçavuş" sözcüklerinin sırasını karıştırmamak için şöyle düşünün: **"üst"** bir basamak, **"baş"** ise en tepeye yakın basamaktır; her ikisinin de "kıdemli" hâli bir sonraki basamağı oluşturur.
+
+:::ornek Örnek 2 — Sıralama
+Aşağıdakilerden hangisinde astsubay rütbeleri **küçükten büyüğe** doğru doğru sıralanmıştır?
+
+A) Astsubay çavuş – astsubay başçavuş – astsubay üstçavuş – astsubay kıdemli üstçavuş – astsubay kıdemli başçavuş
+B) Astsubay üstçavuş – astsubay çavuş – astsubay kıdemli üstçavuş – astsubay başçavuş – astsubay kıdemli başçavuş
+C) Astsubay çavuş – astsubay üstçavuş – astsubay başçavuş – astsubay kıdemli üstçavuş – astsubay kıdemli başçavuş
+D) Astsubay kıdemli başçavuş – astsubay başçavuş – astsubay kıdemli üstçavuş – astsubay üstçavuş – astsubay çavuş
+E) Astsubay çavuş – astsubay üstçavuş – astsubay kıdemli üstçavuş – astsubay başçavuş – astsubay kıdemli başçavuş
+---
+Doğru sıra: **çavuş → üstçavuş → kıdemli üstçavuş → başçavuş → kıdemli başçavuş.** Her "kıdemli" hâl, kendi adının hemen üstündeki basamaktır. A'da başçavuş üstçavuştan önce yazılmış; B'de üstçavuş çavuştan önce gelmiş; C'de kıdemli üstçavuş başçavuşun üstüne taşınmıştır. D ise doğru rütbeleri **büyükten küçüğe** sıralar; soru küçükten büyüğe sıralamayı istemektedir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Astsubay rütbelerinde "kıdemli" sözcüğü her zaman bir üst basamağı gösterir; sıralama sorusunda önce ilk (astsubay çavuş) ve son (astsubay kıdemli başçavuş) rütbeyi yerleştirip ortayı doldurun.
 
 ## 5. Subay Rütbeleri
 
@@ -110,7 +150,7 @@ Kara ve Hava Kuvvetlerinde general, Deniz Kuvvetlerinde amiral rütbeleri kullan
 
 General ve amirallerin terfileri ve kadro durumları, her yıl toplanan **Yüksek Askerî Şûra**'da görüşülür ve kararlar Cumhurbaşkanının onayıyla yürürlüğe girer.
 
-:::ornek Örnek 1 — Rütbe karşılıkları
+:::ornek Örnek 3 — Rütbe karşılıkları
 Kara Kuvvetlerindeki korgeneral rütbesinin Deniz Kuvvetleri ve Hava Kuvvetlerindeki karşılıkları sırasıyla hangi seçenekte doğru verilmiştir?
 
 A) Tümamiral — Korgeneral
@@ -121,6 +161,8 @@ E) Tuğamiral — Tuğgeneral
 ---
 "Kor-" ön eki üçüncü general/amiral basamağıdır. Deniz Kuvvetlerinde "kor-" ön ekine "-amiral" eklenir: **koramiral**. Hava Kuvvetleri ise Kara Kuvvetleriyle aynı adları kullanır: **korgeneral**. B'deki "Hava Korgenerali" diye bir rütbe yoktur. A'daki tümamiral bir alt rütbedir; C bir üst, E ise en küçük general/amiral rütbesidir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Teğmenden albaya kadar adlar üç kuvvette aynıdır; farklılık yalnızca general/amiral basamağında başlar. "Hava" ön ekli rütbe adları çeldiricidir.
 
 ## 6. Mareşal ve Büyükamiral
 
@@ -136,6 +178,20 @@ Büyükamiral rütbesi Cumhuriyet döneminde kimseye verilmemiştir.
 :::dikkat Sık yapılan hata: Oramiral ile büyükamiral
 Oramiral, **orgeneralin** denizdeki karşılığıdır ve barış zamanının en yüksek amiral rütbesidir. Büyükamiral ise **mareşalin** karşılığıdır. "En yüksek denizci rütbesi" sorulduğunda dikkat: Genel olarak büyükamiral; "barış zamanında fiilen bulunan en yüksek amiral rütbesi" kastediliyorsa oramiral. Bir diğer tuzak, mareşal rütbesini İsmet İnönü'ye veya Kâzım Karabekir'e vermektir; Cumhuriyet'in iki mareşali **Mustafa Kemal ve Fevzi Çakmak**'tır.
 :::
+
+:::ornek Örnek 4 — Bilgi – tarih eşleştirme
+TBMM'nin 19 Eylül 1921'de Mustafa Kemal'e Mareşal rütbesini ve Gazi unvanını vermesine yol açan gelişme aşağıdakilerden hangisidir?
+
+A) Büyük Taarruz'un kazanılması
+B) Birinci İnönü Muharebesi'nin kazanılması
+C) Sakarya Meydan Muharebesi'nin kazanılması
+D) Mudanya Ateşkes Antlaşması'nın imzalanması
+E) Cumhuriyet'in ilan edilmesi
+---
+Mustafa Kemal'e Mareşal rütbesi ve Gazi unvanı **Sakarya Meydan Muharebesi**'nin kazanılması üzerine verilmiştir. Büyük Taarruz (A) ve Mudanya (D) 1922'deki gelişmelerdir; Büyük Taarruz sonrasında mareşal rütbesine yükseltilen komutan **Fevzi Çakmak**'tır. Birinci İnönü (B) bu tarihten önceki bir muharebedir ve böyle bir sonuç doğurmamıştır; Cumhuriyet'in ilanı (E) ise 1923'tedir. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Mareşal = büyükamiral; Cumhuriyet döneminin iki mareşali Mustafa Kemal (Sakarya, 1921) ve Fevzi Çakmak (Büyük Taarruz sonrası, 1922). Olay–kişi eşleşmesini karıştırmayın.
 
 ## 7. Kara Kuvvetlerinde Birlik Sıralaması
 
@@ -161,7 +217,7 @@ Bu tabloda güzel bir eşleşme dikkat çeker: General rütbelerinin ön ekleri 
 
 Manga, Kara Kuvvetlerinin **en küçük birliğidir.** Birkaç manga bir takımı, birkaç takım bir bölüğü, birkaç bölük bir taburu oluşturur. Günümüzde modern ordularda tugay, kendi başına harekât yapabilen temel birlik olarak öne çıkmaktadır; birliklerin yapısı ihtiyaca göre yeniden düzenlenebilir.
 
-:::ornek Örnek 2 — Birlik sıralaması
+:::ornek Örnek 5 — Birlik sıralaması
 Kara Kuvvetlerinde büyükten küçüğe doğru sıralanan birliklerle ilgili aşağıdakilerden hangisi doğrudur?
 
 A) Tugay, tümenden büyüktür.
@@ -173,7 +229,7 @@ E) Kolordu, ordudan büyüktür.
 Doğru sıra: ordu > kolordu > tümen > tugay > alay > tabur > bölük > takım > manga. Buna göre A (tugay tümenden küçüktür), B (bölük taburdan küçüktür), D (takım mangadan büyüktür) ve E (kolordu ordudan küçüktür) yanlıştır. Alay, tugay ile tabur arasındadır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 3 — Rütbe ve birlik eşleştirmesi
+:::ornek Örnek 6 — Rütbe ve birlik eşleştirmesi
 Aşağıdaki birlik–komutan rütbesi eşleştirmelerinden hangisi genel uygulamaya **uygun değildir**?
 
 A) Bölük — Yüzbaşı
@@ -184,6 +240,8 @@ E) Alay — Albay
 ---
 A, B, C ve E genel uygulamaya uygundur. Takım, bölüğün altında yer alan küçük bir birliktir ve genellikle teğmen veya üsteğmen tarafından komuta edilir. Orgeneral ise en büyük kara birliği olan orduya komuta eder. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Birlik sıralamasında ön ek benzerliğini kullanın (tuğ–tugay, tüm–tümen, kor–kolordu, or–ordu); "en küçük birlik" sorusunun cevabı mangadır.
 
 ## 8. Göreve Başlama Rütbeleri
 
@@ -198,7 +256,7 @@ Hangi kaynaktan gelen personelin hangi rütbeyle göreve başladığı sınavlar
 
 Bu tabloyu bir mantığa bağlayın: Harp okulu dört yıllık lisans düzeyinde ve tam meslek eğitimi verdiği için mezunu doğrudan **teğmen** olur. Yedek subay ise askerlik hizmeti süresince subay olarak görev yapan kişidir; temel eğitimi daha kısa olduğu için teğmenin bir altı olan **asteğmen** rütbesiyle başlar.
 
-:::ornek Örnek 4 — Göreve başlama
+:::ornek Örnek 7 — Göreve başlama
 Aşağıdaki kişilerden hangisinin göreve başlama rütbesi **yanlış** verilmiştir?
 
 A) Kara Harp Okulu'ndan mezun olan Ali — Teğmen
@@ -209,6 +267,8 @@ E) Yükümlü askerliğe başlayan Can — Er
 ---
 Harp okulu mezunları, hangi kuvvetin harp okulundan mezun olurlarsa olsunlar **teğmen** rütbesiyle göreve başlar. Deniz Harp Okulu mezunu Zeynep de teğmen olur; asteğmen yedek subayların başlangıç rütbesidir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Başlangıç rütbesi sorularında kuvvet adı (Kara, Deniz, Hava) cevabı değiştirmez; belirleyici olan kaynaktır (harp okulu, yedek subay, astsubay MYO).
 
 ## 9. Üst, Ast, Amir, Maiyet ve Kıdem
 
@@ -230,7 +290,7 @@ En önemli ayrım şudur: **Her amir genellikle üsttür, ama her üst amir değ
 
 Askerî selam, askerler arasında karşılıklı saygının ve disiplinin dış ifadesidir. Esas kural: **Selamı önce ast verir, üst selamı alır.** Selam vermek bir küçüklük değil, askerî terbiyenin ve birlik ruhunun göstergesidir. Selamı alan üst de selamı karşılıksız bırakmaz. Ayrıca Türk Sancağına, İstiklal Marşı'nın çalınması sırasında ve resmî törenlerde belirli selam kuralları uygulanır.
 
-:::ornek Örnek 5 — Kavram
+:::ornek Örnek 8 — Kavram
 Aynı birlikte görev yapan, ikisi de üsteğmen rütbesindeki iki subaydan hangisinin "üst" sayılacağını belirleyen ölçüt hangisidir?
 
 A) Yaş
@@ -242,7 +302,7 @@ E) Medeni durum
 Rütbeleri eşit olan iki personel arasında üstlük **kıdeme** göre belirlenir; genel olarak rütbeye daha önce terfi eden kıdemlidir. Yaş, fiziksel özellikler, okulun yeri veya medeni durum hiyerarşide belirleyici değildir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Üst ile amir
+:::ornek Örnek 9 — Üst ile amir
 "Yüzbaşı Ahmet, başka bir tugayda görev yapan Binbaşı Selim ile bir eğitim tatbikatında karşılaşmıştır. Binbaşı Selim, Yüzbaşı Ahmet'in komuta zincirinde yer almamaktadır."
 
 Bu duruma göre aşağıdakilerden hangisi doğrudur?
@@ -255,6 +315,8 @@ E) Yüzbaşı Ahmet selam vermek zorunda değildir.
 ---
 Binbaşı, yüzbaşıdan rütbece büyük olduğu için **üsttür.** Ancak Yüzbaşı Ahmet'in bağlı olduğu komuta zincirinde bulunmadığından, görevi gereği ona emir verme yetkisi yoktur; dolayısıyla **amiri değildir.** C ve D rütbe sıralamasına aykırıdır. E yanlıştır, çünkü selamı önce ast verir; amirlik ilişkisi bulunmasa da üste selam verilir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Vaka sorularında önce rütbeyi karşılaştırıp "üst/ast" ilişkisini, sonra komuta zincirine bakıp "amir/maiyet" ilişkisini ayrı ayrı belirleyin.
 
 ## 10. Rütbe Terfisi ve Kuvvetler Arası Ortak Dil
 
@@ -286,6 +348,20 @@ Rütbe, kişinin kademesini; **görev** ise o anda üstlendiği sorumluluğu gö
 - **En yüksek general rütbesi:** Orgeneral; **en yüksek askerî rütbe:** Mareşal.
 :::
 
+:::ornek Örnek 10 — Olumsuz kök
+926 sayılı Kanun çerçevesinde subay ve astsubayların bir üst rütbeye terfisinde dikkate alınan ölçütler arasında aşağıdakilerden hangisi **yer almaz**?
+
+A) Rütbede kanunla belirlenen asgari süre kadar bekleme
+B) Sicil ve performans değerlendirmelerinde yeterli not alma
+C) Bir üst rütbede kadro ihtiyacının bulunması
+D) Gerekli meslekî kursların başarıyla tamamlanması
+E) Personelin doğduğu ilin veya mezun olduğu okulun bulunduğu bölge
+---
+Terfide başlıca ölçütler; **rütbede bekleme süresi** (A), **sicil ve performans** (B), **kadro ihtiyacı** (C) ve **eğitim/kurs şartlarıdır** (D). Kişinin doğum yeri veya okulunun bulunduğu bölge, hiyerarşide ve terfide hiçbir şekilde belirleyici değildir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Jandarma Kara Kuvvetleri, Sahil Güvenlik Deniz Kuvvetleri rütbe adlarını kullanır; terfide "seçme" esasının üst rütbelerde ağırlık kazandığını hatırlayın.
+
 ## 11. Özet Tablo: Erden Mareşale Rütbe Merdiveni
 
 | Grup | Rütbeler (küçükten büyüğe) |
@@ -307,6 +383,8 @@ Rütbe, kişinin kademesini; **görev** ise o anda üstlendiği sorumluluğu gö
 - **Her amir üsttür; her üst amir değildir.** Selamı önce ast verir.
 :::
 
+**Sınav ipucu:** Özet tabloyu tek satırlık bir merdiven olarak yazabiliyorsanız sıralama ve karşılık sorularının neredeyse tamamını çözebilirsiniz.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -327,6 +405,8 @@ Rütbe, kişinin kademesini; **görev** ise o anda üstlendiği sorumluluğu gö
 ### Çalışma önerisi
 
 Rütbe merdivenini bir kartın bir yüzüne, birlik sıralamasını diğer yüzüne yazın. Bir arkadaşınızla karşılıklı "bir üstü ne, bir altı ne, denizdeki karşılığı ne?" soruları sorun. Mülakatlarda adayların rütbeleri doğru ve akıcı biçimde sayabilmesi, kuruma ilgisinin bir göstergesi olarak değerlendirilebilir.
+
+**Sınav ipucu:** Soru kökündeki yön ("büyükten küçüğe" / "küçükten büyüğe") ve olumsuz ifadeler ("yanlış", "uygun değildir") en sık puan kaybettiren ayrıntılardır; okurken altını çizin.
 
 :::dayanak Kaynak ve dayanak
 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu (rütbeler, personel sınıfları, terfi esasları); 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu (üst, ast, amir kavramları ve hizmet düzeni); 3269 sayılı Uzman Erbaş Kanunu; 7179 sayılı Askeralma Kanunu. Mareşallik bilgileri genel kabul görmüş Türk tarihi kaynaklarına dayanır. Birliklere komuta eden rütbeler genel eğilimi yansıtır; kadro yapısı birliğin türüne ve güncel teşkilat düzenlemelerine göre farklılık gösterebilir. Anlatım özgün olarak hazırlanmıştır.

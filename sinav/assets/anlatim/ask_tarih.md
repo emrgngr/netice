@@ -15,6 +15,8 @@ Askerî tarih yalnızca savaşların listesi değildir. Bir muharebenin sonucu �
 
 Bu konuyu çalışırken her savaş için dört soruyu sorun: **Ne zaman? Kimler arasında? Kim kazandı? Sonucu ne oldu?** Sınav soruları büyük ölçüde bu dörtlünün bir parçasını sorar. Bunun ötesinde, savaşları birbirine bağlayan **neden-sonuç zinciri** kurabilmek yüksek puanın anahtarıdır.
 
+**Sınav ipucu:** Her savaş için "ne zaman, kimler arasında, kim kazandı, sonucu ne oldu" dörtlüsünü bir satırda yazabiliyorsanız sorunun çoğu çözülür; neden-sonuç zinciri ise ayırt edici sorularda belirleyicidir.
+
 ## 2. İslamiyet Öncesi Dönem: Onlu Sistem ve Bozkır Savaş Geleneği
 
 ### Mete Han ve onlu sistem
@@ -26,6 +28,22 @@ Mete Han'ın tahta çıkışı ve orduyu düzenlemesi kabul edilen **MÖ 209** y
 ### Bozkır savaş taktikleri
 
 İslamiyet öncesi Türk ordularının temel unsuru **atlı okçulardır.** Bu ordular hız, hareket kabiliyeti ve uzaktan ok atışıyla üstünlük sağlamıştır. En bilinen taktik **"Turan taktiği"** (sahte ricat / hilal taktiği) olarak anılır: Ordunun bir kısmı geri çekiliyormuş gibi yaparak düşmanı peşinden sürükler, ardından yanlardan gelen birlikler düşmanı çember içine alır. Bu taktik yüzyıllar sonra Malazgirt'te de başarıyla uygulanmıştır.
+
+:::ornek Örnek 1 — Metinden çıkarım
+"Ordunun merkezindeki birlikler düşman karşısında bozulmuş gibi geri çekilir. Düşman bu birlikleri takip ederek düzenini kaybettiğinde, önceden yanlarda gizlenmiş atlı okçular düşmanı iki taraftan sararak çember içine alır."
+
+Bu metinde anlatılan taktik ve bu taktiğin başarıyla uygulandığı muharebe aşağıdakilerin hangisinde birlikte doğru verilmiştir?
+
+A) Turan (hilal) taktiği — Malazgirt
+B) Turan (hilal) taktiği — İnebahtı
+C) Gemilerin karadan yürütülmesi — Malazgirt
+D) Sathı müdafaa — Sakarya
+E) Kuşatma kuleleri — Mohaç
+---
+Sahte geri çekilmeyle düşmanı peşinden sürükleyip yanlardan kuşatmak, bozkır geleneğindeki **Turan (hilal) taktiğidir**; bu taktik 1071'de **Malazgirt**'te Selçuklular tarafından başarıyla uygulanmıştır. İnebahtı (B) bir deniz savaşıdır ve Osmanlı yenilgisidir. Gemilerin karadan yürütülmesi (C) İstanbul'un fethine, sathı müdafaa (D) Sakarya'daki savunma anlayışına aittir ve metindeki taktiği anlatmaz. Kuşatma kuleleri (E) kale kuşatma tekniğidir, bir meydan muharebesi taktiği değildir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kuruluş yılı sorularında Kara Kuvvetleri için MÖ 209 (Mete Han) bilgisini, sahte geri çekilme anlatılan metinlerde ise Turan taktiğini arayın.
 
 ## 3. Türk-İslam Devletleri Dönemi
 
@@ -65,7 +83,7 @@ Türkiye Selçukluları, **Moğollara** yenilmiş ve Moğol hâkimiyetine girmi�
 
 XI. yüzyılın sonlarında İzmir'de beylik kuran **Çaka Bey**, kurduğu donanmayla Ege adalarına seferler düzenlemiştir. Türk denizciliğinin ilk temsilcilerinden biri kabul edilir. **Türk Deniz Kuvvetleri, kuruluşunu Çaka Bey'in 1081'de kurduğu donanmaya** dayandırır.
 
-:::ornek Örnek 1 — Neden-sonuç
+:::ornek Örnek 2 — Neden-sonuç
 Anadolu'da siyasi birliğin bozulmasına ve beylikler döneminin başlamasına zemin hazırlayan savaş aşağıdakilerden hangisidir?
 
 A) Dandanakan Savaşı
@@ -76,6 +94,8 @@ E) Pasinler Savaşı
 ---
 Dandanakan Büyük Selçuklu Devleti'ni kurmuş, Malazgirt ve Miryokefalon Türklerin Anadolu'ya yerleşmesini sağlamıştır; Pasinler de Bizans'a karşı kazanılmış bir zaferdir. Bu savaşlar Türk varlığını güçlendiren sonuçlar doğurmuştur. Kösedağ'da (1243) ise Türkiye Selçukluları Moğollara yenilmiş, merkezî otorite zayıflamış ve beylikler dönemi başlamıştır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Selçuklu dönemi savaşlarını "kuruluş (Dandanakan) – kapı (Malazgirt) – yurt (Miryokefalon) – çöküş (Kösedağ)" sırasıyla ezberlemek, sonuç sorularında hızlı eleme sağlar.
 
 ## 4. Osmanlı Devleti: Kuruluş ve Yükselme Dönemleri
 
@@ -129,7 +149,7 @@ Fethin sonucunda Bizans İmparatorluğu sona ermiş, Osmanlı Devleti imparatorl
 | Piri Reis | **Kitab-ı Bahriye** ve Amerika kıyılarını da gösteren dünya haritası |
 | Seydi Ali Reis | Mir'atü'l-Memâlik adlı seyahatnamesiyle tanınır |
 
-:::ornek Örnek 2 — Eşleştirme
+:::ornek Örnek 3 — Eşleştirme
 Aşağıdaki savaş–sonuç eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Preveze (1538) — Akdeniz'de Osmanlı deniz üstünlüğü sağlandı.
@@ -140,6 +160,20 @@ E) İnebahtı (1571) — Haçlı donanması yakıldı.
 ---
 A, B, C ve D doğru eşleştirmelerdir. İnebahtı'da yakılan donanma Haçlı donanması değil, **Osmanlı donanmasıdır.** E seçeneği, iki deniz savaşının (Preveze zafer, İnebahtı yenilgi) karıştırılmasına dayanan bir çeldiricidir. **Doğru cevap: E.**
 :::
+
+:::ornek Örnek 4 — Kişi – eser eşleştirme
+Denizcilik bilgilerini derlediği *Kitab-ı Bahriye* adlı eseri ve Amerika kıyılarını da gösteren dünya haritasıyla tanınan Türk denizcisi aşağıdakilerden hangisidir?
+
+A) Piri Reis
+B) Barbaros Hayreddin Paşa
+C) Turgut Reis
+D) Çaka Bey
+E) Seydi Ali Reis
+---
+*Kitab-ı Bahriye* ve ünlü dünya haritası **Piri Reis**'e aittir. Barbaros (B) Preveze zaferiyle, Turgut Reis (C) Trablusgarp'ın alınması ve Akdeniz seferleriyle, Çaka Bey (D) ilk Türk donanmasını kurmasıyla, Seydi Ali Reis (E) ise *Mir'atü'l-Memâlik* adlı seyahatnamesiyle tanınır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Osmanlı savaşlarında padişah–savaş–sonuç üçlüsünü birlikte çalışın; Preveze zafer, İnebahtı yenilgi; Ridaniye halifelik, Ankara Fetret Devri anahtar eşleşmeleridir.
 
 ## 5. Askerî Yenileşme Hareketleri
 
@@ -168,11 +202,13 @@ Denizcilik ve topçuluk için teknik eğitim veren okullar açılmıştır. 1773
 
 Tanzimat döneminde askerlik süreleri düzenlenmiş, kura usulü getirilmiş ve 1839 tarihli düzenlemelerle kolluk teşkilatı modernleştirilmiştir (Jandarma'nın kuruluş yılı olarak 1839 kabul edilir). **1911**'de askerî havacılık çalışmaları başlamış ve bu yıl Türk Hava Kuvvetlerinin kuruluş yılı sayılmıştır.
 
-:::ornek Örnek 3 — Kronoloji
+:::ornek Örnek 5 — Kronoloji
 Aşağıdaki olayları kronolojik sıraya koyunuz:
 
 I. Mekteb-i Harbiye'nin açılması
+
 II. Nizam-ı Cedit ordusunun kurulması
+
 III. Yeniçeri Ocağı'nın kaldırılması
 
 A) I – II – III
@@ -184,11 +220,35 @@ E) III – I – II
 Nizam-ı Cedit III. Selim döneminde (XVIII. yüzyılın sonları) kurulmuştur. Yeniçeri Ocağı 1826'da II. Mahmut tarafından kaldırılmış, Mekteb-i Harbiye yine II. Mahmut döneminde 1834'te açılmıştır. Doğru sıra: II (Nizam-ı Cedit) → III (1826) → I (1834). Mantığa da uygundur: Önce yeni ordu kurulmaya çalışılmış, sonra eski ocak kaldırılmış, ardından yeni orduya subay yetiştirecek okul açılmıştır. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Yenileşme hareketlerinde sıra "Nizam-ı Cedit (III. Selim) → Vaka-i Hayriye 1826 → Mekteb-i Harbiye 1834 (II. Mahmut)" şeklindedir; kronoloji sorusu bu zincirden gelir.
+
 ## 6. Trablusgarp ve Balkan Savaşları
 
 **Trablusgarp Savaşı (1911–1912):** İtalya'nın Trablusgarp'a saldırması üzerine Osmanlı Devleti, karadan ve denizden ulaşım güçlüğü nedeniyle bölgeye düzenli ordu gönderememiş; gönüllü subaylar yerel halkı örgütleyerek direniş göstermiştir. **Mustafa Kemal**, Tobruk ve Derne'de görev almıştır. Savaş, Balkan Savaşları'nın başlaması üzerine Uşi Antlaşması'yla sona ermiştir.
 
 **Balkan Savaşları (1912–1913):** Birinci Balkan Savaşı'nda Osmanlı Devleti ağır kayıplar vermiş, Rumeli'deki topraklarının büyük bölümünü kaybetmiştir. İkinci Balkan Savaşı'nda ise Balkan devletlerinin kendi aralarındaki anlaşmazlıktan yararlanılarak **Edirne geri alınmıştır.**
+
+:::ornek Örnek 6 — Öncüllü
+Trablusgarp ve Balkan Savaşları ile ilgili aşağıdaki ifadeler veriliyor:
+
+I. Osmanlı Devleti ulaşım güçlükleri nedeniyle Trablusgarp'a düzenli ordu gönderememiş, direnişi gönüllü subaylar örgütlemiştir.
+
+II. İkinci Balkan Savaşı'nda Balkan devletleri arasındaki anlaşmazlıktan yararlanılarak Edirne geri alınmıştır.
+
+III. Trablusgarp Savaşı, Mondros Ateşkes Antlaşması ile sona ermiştir.
+
+Bu ifadelerden hangileri **doğrudur**?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve III
+D) II ve III
+E) I ve II
+---
+I doğrudur: Karadan İngiliz denetimindeki Mısır, denizden ise İtalyan donanması nedeniyle ulaşım güçtü; Mustafa Kemal gibi gönüllü subaylar yerel halkı örgütlemiştir. II de doğrudur: Edirne, İkinci Balkan Savaşı'nda geri alınmıştır. III yanlıştır: Trablusgarp Savaşı, Balkan Savaşları'nın başlaması üzerine **Uşi Antlaşması** ile (1912) sona ermiştir; Mondros (1918) Birinci Dünya Savaşı'nı Osmanlı açısından bitiren ateşkestir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Trablusgarp Savaşı Uşi, Birinci Dünya Savaşı Mondros ile biter; antlaşma adlarını savaşla eşleştirirken bu ikisini karıştırmayın.
 
 ## 7. Birinci Dünya Savaşı (1914–1918)
 
@@ -224,7 +284,7 @@ Osmanlı Devleti, Birinci Dünya Savaşı'na İttifak Devletleri safında girmi�
 
 Savaş, Osmanlı Devleti açısından **30 Ekim 1918 Mondros Ateşkes Antlaşması** ile sona ermiştir.
 
-:::ornek Örnek 4 — Cephe bilgisi
+:::ornek Örnek 7 — Cephe bilgisi
 Birinci Dünya Savaşı'nda Osmanlı askerlerinin büyük bölümünün çatışmadan çok soğuk ve salgın hastalıklar nedeniyle şehit olduğu harekât hangisidir?
 
 A) Kut'ül Amare Kuşatması
@@ -235,6 +295,8 @@ E) Medine Müdafaası
 ---
 Ağır kış koşulları ve salgınlarla anılan harekât, **Kafkas Cephesi**'nde Aralık 1914 – Ocak 1915 arasında yapılan Sarıkamış Harekâtı'dır. Kut'ül Amare Irak Cephesi'ndeki zaferdir; Anafartalar Çanakkale'dedir; Kanal Harekâtı çöl koşullarında Süveyş'e yönelik yapılmıştır; Medine Müdafaası Hicaz'dadır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Cephe sorularında önce cephenin türünü (taarruz, savunma, yardım) belirleyin; Kafkas ve Kanal taarruz, Çanakkale savunma cephesidir.
 
 ## 8. Kurtuluş Savaşı (1919–1922)
 
@@ -278,9 +340,12 @@ Bu tablodaki bazı ayrıntılar ayrıca vurgulanmalıdır:
 - **Savaşılmadan kazanılan toprak:** Doğu Trakya (Mudanya Ateşkesi).
 :::
 
-:::ornek Örnek 5 — Kronolojik aralık
+:::ornek Örnek 8 — Kronolojik aralık
+
 I. Kars Antlaşması
+
 II. Ankara Antlaşması
+
 III. Mudanya Ateşkes Antlaşması
 
 Yukarıdakilerden hangileri Sakarya Meydan Muharebesi'nden sonra, Büyük Taarruz'dan önce imzalanmıştır?
@@ -294,7 +359,7 @@ E) I, II ve III
 Sakarya Muharebesi Eylül 1921'de sona ermiştir; Büyük Taarruz Ağustos 1922'de başlamıştır. Kars Antlaşması (13 Ekim 1921) ve Ankara Antlaşması (20 Ekim 1921) bu aralığa girer. Mudanya Ateşkesi ise Büyük Taarruz'dan sonra, 11 Ekim 1922'de imzalanmıştır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Kavram yorumlama
+:::ornek Örnek 9 — Kavram yorumlama
 "Hattı müdafaa yoktur, sathı müdafaa vardır. O satıh bütün vatandır."
 
 Mustafa Kemal'in Sakarya Meydan Muharebesi sırasında dile getirdiği bu anlayışla aşağıdakilerden hangisi **vurgulanmaktadır**?
@@ -307,6 +372,8 @@ E) Ordunun hemen taarruza geçmesi gerektiği
 ---
 "Hat" bir çizgiyi, "satıh" ise yüzeyi ifade eder. Mustafa Kemal bu sözle savunmanın tek bir çizgiye bağlı kalmayacağını, bir birlik çekilmek zorunda kalsa bile en yakın uygun yerde yeniden cephe kurarak her karış toprağın savunulacağını belirtmiştir. A bu anlayışın tam tersidir; C, D ve E sözle ilgisizdir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Kurtuluş Savaşı'nda ay düzeyinde kronoloji gerekir: Sakarya (Eylül 1921) ile Büyük Taarruz (Ağustos 1922) arasına Kars ve Ankara antlaşmaları girer; Mudanya sonradır.
 
 ## 9. Cumhuriyet Dönemi
 
@@ -326,7 +393,7 @@ Harekâttan sonra 1975'te **Kıbrıs Türk Federe Devleti** kurulmuş, **15 Kas�
 
 Cumhuriyet döneminde TSK, BM ve NATO çerçevesinde pek çok barışı koruma ve barışı destekleme harekâtına katılmıştır. Bu tür görevler, Anayasa'nın 92. maddesine göre TBMM'nin izniyle yürütülür.
 
-:::ornek Örnek 7 — Neden-sonuç
+:::ornek Örnek 10 — Neden-sonuç
 Türkiye'nin Kore Savaşı'na asker göndermesinin dış politikadaki en önemli sonucu aşağıdakilerden hangisidir?
 
 A) Lozan Antlaşması'nın imzalanması
@@ -337,6 +404,8 @@ E) Kıbrıs Barış Harekâtı'nın başlatılması
 ---
 Lozan (1923) ve Montrö (1936) Kore Savaşı'ndan önceye aittir; BM 1945'te kurulmuştur. Kıbrıs Barış Harekâtı (1974) ise Kıbrıs'taki gelişmelerin sonucudur. Kore'deki katkı, Türkiye'nin Batı savunma sistemine güvenilir bir müttefik olarak kabul edilmesini sağlamış ve **1952**'de NATO üyeliğinin önünü açmıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Kore–NATO ve Kıbrıs–Garanti Antlaşması ilişkileri neden-sonuç sorusu olarak gelir; KKTC'nin ilanı (1983) ile harekât (1974) tarihlerini ayrı tutun.
 
 ## 10. Özet Tablo: Askerî Tarihin Kilometre Taşları
 
@@ -371,6 +440,8 @@ Lozan (1923) ve Montrö (1936) Kore Savaşı'ndan önceye aittir; BM 1945'te kur
 - **Bayram ve anma günleri:** 18 Mart Çanakkale Zaferi ve Şehitleri Anma Günü; 30 Ağustos Zafer Bayramı; 20 Temmuz Barış ve Özgürlük Bayramı (KKTC).
 :::
 
+**Sınav ipucu:** Tablodaki tarihleri yüzyıl ve dönem düzeyinde bir zaman şeridine yerleştirin; "arasında gerçekleşen" sorularında bu şerit doğrudan cevap verir.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -387,6 +458,8 @@ Lozan (1923) ve Montrö (1936) Kore Savaşı'ndan önceye aittir; BM 1945'te kur
 - Seçeneklerde tarih karıştırma tuzaklarına dikkat edin: 1071 ile 1176, 1514 ile 1517, 1921 ile 1922 sık karıştırılır.
 - "Düzenli ordunun" ifadesini gördüğünüzde Kuva-yi Milliye'nin yürüttüğü Güney Cephesi'ni ve Doğu'daki Gümrü'yü eleyin.
 - Mülakatlarda Çanakkale, Sakarya ve Büyük Taarruz hakkında birkaç cümle kurabilecek düzeye gelin; askerî tarihin "ruh" boyutu, yani fedakârlık ve önderlik örnekleri, mülakatın sevilen konularıdır.
+
+**Sınav ipucu:** Kişi–savaş, söz–olay ve savaş–sonuç eşleştirmelerini ayrı listeler hâlinde çalışmak, karışık seçenekli sorularda hızınızı artırır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; MEB Ortaöğretim Tarih ve T.C. İnkılap Tarihi ve Atatürkçülük dersi öğretim programlarının ilgili kazanımları, KPSS ve askerî okul sınavlarının genel kültür kapsamı ile genel kabul görmüş akademik tarih bilgisi esas alınarak özgün olarak hazırlanmıştır. Kuvvetlerin kuruluş yılları, ilgili komutanlıkların resmî kabulüne dayanır. Bazı tarihler (ör. kuruluş dönemi savaşlarının yılları) kaynaklara göre küçük farklılıklar gösterebilir.

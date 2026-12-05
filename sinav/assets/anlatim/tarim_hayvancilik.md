@@ -40,6 +40,30 @@ Türkiye, farklı iklim tiplerine, yer şekillerine ve toprak türlerine sahip o
 - Erozyon, tuzlanma ve tarım arazilerinin amaç dışı kullanımı (yapılaşma) önemli sorunlardır.
 - Makineleşme, kentleşme ve sanayi ile hizmet sektörlerinin büyümesiyle **tarımda çalışan nüfusun payı uzun dönemde azalmaktadır.** Ancak tarım, kırsal nüfus için hâlâ önemli bir geçim kaynağıdır.
 
+:::ornek Örnek 1 — Öncüllü
+Tarımsal üretimi etkileyen aşağıdaki faktörler veriliyor:
+
+I. Yağışın mevsimlere dağılışı (yağış rejimi)
+
+II. Islah edilmiş ve sertifikalı tohum kullanımı
+
+III. Sulama
+
+IV. Arazinin eğimi
+
+Bunlardan hangileri **beşerî** faktörlerdir?
+
+A) I ve II
+B) I ve IV
+C) II ve IV
+D) II ve III
+E) III ve IV
+---
+İnsanın kontrol edebildiği ve teknolojiyle değiştirebildiği etkenler **beşerî** faktörlerdir: sertifikalı tohum kullanımı (II) ve sulama (III) bu gruptadır. Yağış rejimi (I) iklimle, eğim (IV) yer şekilleriyle ilgili **doğal** faktörlerdir. I veya IV'ü içeren A, B, C ve E seçenekleri yanlıştır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Tarım sorularında bir ürünün yerini ezberlemek yerine o ürünün iklim ve toprak isteğinden yola çıkın; "beşerî faktör" istenen sorularda yağış, sıcaklık ve eğim gibi doğal etkenleri önce eleyin.
+
 ## 2. Tarımla İlgili Temel Kavramlar
 
 Ürünlere geçmeden önce soruların "ne ad verilir?" kökünde sık kullanılan kavramları öğrenelim.
@@ -80,7 +104,7 @@ GAP ile sulamaya açılan **Harran Ovası**, hem başarının hem de bu sorunun 
 **Nadas** ile **nöbetleşe ekim** sıkça karıştırılır. Nadasta tarla **boş bırakılır**; nöbetleşe ekimde ise tarla boş kalmaz, **farklı ürünler sırayla** ekilir. Nadas alanlarının genişlemesi üretimi **artırmaz, azaltır**; sulama ve gübre kullanımı arttıkça nadas alanları daralır. "Verimi artırmaya yönelik uygulama hangisi değildir?" sorusunda "nadas alanlarının genişletilmesi" seçeneği çoğu zaman doğru cevaptır.
 :::
 
-:::ornek Örnek 1 — Kavram bilgisi
+:::ornek Örnek 2 — Kavram bilgisi
 Bir çiftçi, Konya'daki tarlasını bir yıl buğday ekip ertesi yıl boş bırakmaktadır. Komşusu ise tarlasında bir yıl buğday, ertesi yıl nohut, sonraki yıl şeker pancarı yetiştirmektedir.
 
 Bu iki çiftçinin uyguladığı yöntemler sırasıyla aşağıdakilerden hangisidir?
@@ -93,6 +117,8 @@ E) Taraçalama – Monokültür
 ---
 Birinci çiftçi tarlasını bir yıl **boş bırakarak** nem ve verim biriktirmektedir; bu **nadastır**. İkinci çiftçi tarlayı boş bırakmadan **farklı ürünleri sırayla** ekmektedir; bu **nöbetleşe ekimdir** (münavebe). C seçeneği sıralamayı ters vermiştir. Monokültür sürekli aynı ürünün ekilmesidir; seracılık ve taraçalama ise metinde anlatılan durumlarla ilgisizdir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Nadas (tarlayı boş bırakma), nöbetleşe ekim (farklı ürünleri sırayla ekme), monokültür (aynı ürünü sürekli ekme) ve ikinci ürün kavramlarını metinden tanıyabilecek düzeyde ayırt edin.
 
 ## 3. Tahıllar
 
@@ -124,7 +150,7 @@ Mısır sıcaklık ve nem isteyen bir tahıldır; yaz yağışı ya da sulama ge
 
 Çeltik tarlaları su biriktirdiği için sivrisinek üremesine elverişli ortam oluşturur; bu nedenle çeltik ekimi tarihsel olarak denetim altında tutulmuştur.
 
-:::ornek Örnek 2 — Ürün tanıma
+:::ornek Örnek 3 — Ürün tanıma
 Bir tahılla ilgili şu bilgiler veriliyor:
 - Kısa sürede olgunlaşır.
 - Buğdaya göre daha yüksek ve daha kurak alanlarda da yetiştirilebilir.
@@ -141,6 +167,8 @@ E) Yulaf
 Bilgilerdeki anahtar ifade **"kısa sürede olgunlaşır"** ve **"malt"**tır. Vejetasyon süresi kısa olduğu için yaz mevsimi kısa geçen yüksek alanlarda ve kurak yerlerde yetişebilen, maltın hammaddesi olan tahıl **arpadır**. Çeltik bol su ister; mısır sıcak ve nemli koşul ister; çavdar soğuğa dayanıklıdır ama malt ile ilişkilendirilmez; yulaf serin-nemli koşulları sever. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Tahıllarda ayırt edici ipuçlarını yakalayın: kısa vejetasyon süresi ve malt arpa, bol su çeltik, sıcak ve nemli koşullar mısır, soğuğa dayanıklılık çavdardır.
+
 ## 4. Baklagiller ve Yumrulu Bitkiler
 
 Baklagiller (mercimek, nohut, fasulye) protein bakımından zengindir ve köklerindeki bakteriler sayesinde **toprağa azot kazandırır**. Bu yüzden nöbetleşe ekimde tahıllarla dönüşümlü olarak ekilmeleri toprak verimini korur.
@@ -154,6 +182,22 @@ Baklagiller (mercimek, nohut, fasulye) protein bakımından zengindir ve kökler
 | Patates | İç Anadolu (Niğde, Nevşehir), Afyonkarahisar, İzmir-Ödemiş, Bolu | Serin yaz ve sulama ister |
 
 Patates sorularında **Niğde ve Nevşehir**'in İç Anadolu'da olduğu sık sorulur. Bu illerin volkanik kökenli, iyi drene olan toprakları ve serin yazları patates için uygundur.
+
+:::ornek Örnek 4 — Yorum / çıkarım
+İç Anadolu'da bir çiftçi, buğday hasadından sonraki yıl aynı tarlaya nohut ekmekte ve bu dönüşümü düzenli olarak sürdürmektedir.
+
+Bu uygulamanın toprak verimliliği açısından **en önemli** yararı aşağıdakilerden hangisidir?
+
+A) Toprağın tuzluluğunun artması
+B) Tarlanın her yıl boş bırakılarak nem biriktirmesi
+C) Baklagillerin köklerindeki bakteriler aracılığıyla toprağa azot kazandırılması
+D) Sulama ihtiyacının tamamen ortadan kalkması
+E) Ürünün vejetasyon süresinin uzaması
+---
+Nohut bir **baklagildir**; köklerinde yaşayan bakteriler havadaki azotu bağlayarak toprağa **azot kazandırır**. Tahıllarla dönüşümlü ekim (nöbetleşe ekim) bu sayede toprak verimini korur. A olumsuz bir sonuçtur ve bu uygulamayla ilgisi yoktur. B nadası tanımlar; oysa çiftçi tarlayı boş bırakmamaktadır. D ve E ise bu uygulamanın sonucu değildir. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Baklagil sorularında "toprağa azot kazandırma" ve "nöbetleşe ekimde tahıllarla dönüşüm" bilgisi anahtardır; kırmızı mercimeğin Güneydoğu, yeşil mercimeğin İç Anadolu ürünü olduğunu karıştırmayın.
 
 ## 5. Sanayi Bitkileri
 
@@ -211,7 +255,7 @@ Haşhaş, uyuşturucu yapımında kötüye kullanılabileceği için **devlet iz
 **Çay** ile **fındık** aynı bölgede yetiştiği için karıştırılır. Fındık **bütün Karadeniz kıyı kuşağında** (en çok Ordu, Giresun, Samsun, Düzce, Sakarya) yetişir; çay ise yalnızca **Doğu Karadeniz'de**, özellikle Rize ve çevresinde yetişir. Çayın daha dar alanda kalmasının nedeni, **her mevsim yağış** ve **asitli toprak** isteğinin yalnız orada karşılanmasıdır. Ayrıca çay sorularında "kireçli toprak" çeldiricisine dikkat edin: Çay kireçli değil **asitli** toprak ister.
 :::
 
-:::ornek Örnek 3 — Neden-sonuç
+:::ornek Örnek 5 — Neden-sonuç
 Şeker fabrikalarının, şeker pancarının yoğun olarak üretildiği alanlara yakın kurulmasının temel nedeni aşağıdakilerden hangisidir?
 
 A) Pancarın dona karşı hassas olması
@@ -223,7 +267,7 @@ E) Pancarın asitli toprak istemesi
 Şeker pancarı **hacimli ve ağır** bir üründür; uzağa taşımak maliyetlidir. Daha önemlisi, hasattan sonra **bekletildikçe şeker oranı düşer.** Bu iki neden fabrikaların hammaddeye yakın kurulmasını zorunlu kılar. Pancar dona çok hassas değildir (A yanlış); İç Anadolu gibi iç kesimlerde yetişir (C yanlış); asitli toprak isteği çayın özelliğidir (E yanlış). D ise kuruluş yeri seçimini açıklamaz. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 4 — İklim–ürün ilişkisi
+:::ornek Örnek 6 — İklim–ürün ilişkisi
 Karadeniz kıyılarında pamuk tarımı yapılamamasının temel nedeni aşağıdakilerden hangisidir?
 
 A) Toprakların verimsiz olması
@@ -234,6 +278,8 @@ E) Kış mevsiminin çok soğuk geçmesi
 ---
 Pamuk **yüksek yaz sıcaklığı** ve **hasat döneminde kuru hava** ister. Karadeniz kıyılarında yazlar serin ve yağışlıdır; bu iki koşul birden sağlanamaz. Karadeniz'de su bol olduğu için B yanlıştır; arazi düz değil engebelidir (C yanlış). Pamuk tek yıllık bir yaz bitkisi olduğundan kış soğuğu belirleyici değildir; üstelik Karadeniz kıyılarında kışlar görece ılıktır (E yanlış). **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Sanayi bitkilerinde fabrikanın yerini ürünün özelliği belirler: çabuk bozulan veya hacimli ürünler (şeker pancarı, yaş çay) hammadde alanına yakın işlenir. Pamuk için yüksek yaz sıcaklığı ve kuru hasat dönemi şarttır.
 
 ## 6. Meyveler, Sebzeler ve Seracılık
 
@@ -276,7 +322,7 @@ Seracılık, ürünlerin **mevsimi dışında** yetiştirilebilmesini sağlar. T
 
 Seracılığı geliştiren nedenler arasında "yaz yağışlarının fazla olması" **yoktur**; Akdeniz kıyılarında yazlar kuraktır. Ayrıca **jeotermal kaynakların** bulunduğu yerlerde (Afyonkarahisar, Kütahya-Simav, İzmir-Dikili, Denizli) seralar sıcak suyla ısıtılır; böylece iç kesimlerde de kışın sebze ve çiçek üretilebilir.
 
-:::ornek Örnek 5 — Eşleştirme
+:::ornek Örnek 7 — Eşleştirme
 Aşağıdaki ürün – öne çıkan il eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Kayısı – Malatya
@@ -287,6 +333,8 @@ E) Muz – Edirne
 ---
 Muz, dona hassas ve çok sıcak kış isteyen bir üründür; Türkiye'de yalnızca **Anamur ve Alanya** kıyılarında yetişir. Edirne, kışları soğuk geçen Trakya'dadır ve **çeltik ile ayçiçeği** üretimiyle tanınır. Diğer eşleştirmelerin tamamı doğrudur. Bu tür sorularda her ürünü önce iklim isteğiyle düşünün: Muz–Trakya ilişkisi iklim bakımından mümkün değildir. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Meyve ve sebze sorularında dona hassasiyet belirleyicidir: muz ve turunçgiller yalnızca kışı ılık kıyılarda yetişir; seracılık en çok Akdeniz kıyılarında, özellikle Antalya'da yapılır.
 
 ## 7. Hayvancılık
 
@@ -347,9 +395,12 @@ Türkiye, bitki çeşitliliği sayesinde bal üretiminde dünyanın önde gelen 
 **Kıl keçisi** ile **tiftik (Ankara) keçisi** karıştırılmamalıdır. Kıl keçisi **dağlık ve makilik Toroslar'ın** hayvanıdır ve ormana zarar verdiği için sınırlandırılır. Tiftik keçisi ise **İç Anadolu bozkırlarının (Ankara çevresi)** hayvanıdır ve değerli bir lif verir. Benzer biçimde **merinos** bir yerli ırk değil, Karacabey'de yetiştirilen **kültür ırkı** koyundur; Akkaraman İç Anadolu'nun, Morkaraman Doğu Anadolu'nun yerli ırkıdır.
 :::
 
-:::ornek Örnek 6 — Bölgesel karşılaştırma
+:::ornek Örnek 8 — Bölgesel karşılaştırma
+
 I. Gür yayla çayırlarının bulunması
+
 II. Bozkırın kısa ve seyrek otlarla kaplı olması
+
 III. Büyük kentlere ve pazara yakınlık
 
 Yukarıdaki etkenler aşağıdaki hayvancılık türlerinden hangisiyle sırasıyla doğru eşleştirilmiştir?
@@ -362,6 +413,20 @@ E) Doğu Anadolu'da küçükbaş – Ege'de büyükbaş – İç Anadolu'da küm
 ---
 **Gür yayla çayırları** büyükbaş (sığır) hayvancılığın temelidir ve en tipik örnek Doğu Anadolu'dur. **Kısa ve seyrek bozkır otları** koyun gibi küçükbaş hayvanların beslenmesine uygundur; İç Anadolu bunun örneğidir. **Pazara yakınlık** ise çabuk bozulan sütün üretildiği süt sığırcılığını büyük kentlerin çevresine (Marmara) çeker. Bu sıralamayı yalnızca A seçeneği doğru verir. **Doğru cevap: A.**
 :::
+
+:::ornek Örnek 9 — Olumsuz kök
+Aşağıdaki hayvancılık faaliyeti – öne çıkan yer eşleştirmelerinden hangisi **yanlıştır**?
+
+A) Gezginci arıcılık ve bal üretimi – Ordu
+B) Çam balı – Muğla
+C) Anzer balı – Rize (İkizdere)
+D) Kümes hayvancılığı – Bolu
+E) İpekböcekçiliği – Muğla'nın kızılçam ormanları
+---
+A, B, C ve D doğru eşleştirmelerdir. İpekböcekleri **dut yaprağıyla** beslendiği için ipekböcekçiliği dut ağaçlarının yetiştiği yerlerde yapılır; tarih boyunca bu faaliyetin merkezi **Bursa** olmuştur. Muğla'nın kızılçam ormanları ise çam balı üretimiyle ilişkilidir. E seçeneğinde iki farklı faaliyetin yer bilgisi karıştırılmıştır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Hayvancılık sorularında otlak türünü hayvanla eşleştirin: gür yayla çayırları büyükbaş, kısa bozkır otları küçükbaş, dağlık makilik alanlar kıl keçisi; arıcılık ve ipekböcekçiliğinde ise yer–faaliyet eşleştirmesi sorulur.
 
 ## 8. Su Ürünleri ve Balıkçılık
 
@@ -387,7 +452,7 @@ Türkiye üç tarafı denizlerle çevrili olmasına karşın balıkçılıkta de
 
 Balıkçılıkta belirli dönemlerde **av yasağı** uygulanmasının temel amacı **balıkların üreme dönemini korumak** ve stokların yenilenmesini sağlamaktır. Aşırı avlanma, trol gibi tabanı tahrip eden yöntemler ve kirlilik, balık stoklarını tehdit eden başlıca etkenlerdir.
 
-:::ornek Örnek 7 — Karşılaştırma
+:::ornek Örnek 10 — Karşılaştırma
 Akdeniz'de balık türü çeşitliliği fazla olmasına karşın avlanan balık miktarının az olmasının temel nedeni aşağıdakilerden hangisidir?
 
 A) Kıyı uzunluğunun kısa olması
@@ -398,6 +463,20 @@ E) Kışların çok soğuk geçmesi
 ---
 Balık miktarını balıkların besini olan **plankton** belirler. Akdeniz'in suyu **tuzlu ve sıcaktır**; büyük akarsularla gelen besin maddesi azdır. Bu nedenle plankton az, balık miktarı da düşüktür. D seçeneği tam tersine **Karadeniz'in** zenginliğinin nedenidir. A ve C beşerî ya da ilgisiz etkenlerdir; E ise Akdeniz'in iklimiyle çelişir. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 11 — Amaç belirleme
+Denizlerde ve iç sularda belirli dönemlerde av yasağı uygulanmasının **temel amacı** aşağıdakilerden hangisidir?
+
+A) Balıkların üreme dönemini koruyarak stokların yenilenmesini sağlamak
+B) Balık fiyatlarının yükselmesini sağlamak
+C) Kültür balıkçılığını tek üretim yöntemi hâline getirmek
+D) Göçmen balıkların İstanbul Boğazı'ndan geçişini engellemek
+E) Deniz suyunun tuzluluğunu düşürmek
+---
+Av yasaklarının temel amacı, **üreme dönemindeki balıkları korumak** ve stokların kendini yenileyebilmesini sağlamaktır; Van Gölü'nde inci kefalinin üreme göçü sırasında avlanmasının yasaklanması bunun bilinen örneğidir. Fiyat artışı (B) amaç değildir. Kültür balıkçılığı avcılığın yerini tamamen almaz (C). Göç yollarının kapatılması (D) ve tuzluluğun değiştirilmesi (E) av yasağının konusu değildir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Balıkçılıkta balık miktarını plankton belirler; düşük tuzluluk ve akarsuların getirdiği besinler Karadeniz'i zengin, yüksek tuzluluk ve sıcaklık Akdeniz'i balık miktarı bakımından fakir kılar.
 
 ## 9. Tarım Politikaları, Kurumlar ve Bölgesel Projeler
 
@@ -420,12 +499,15 @@ Balık miktarını balıkların besini olan **plankton** belirler. Akdeniz'in su
 
 Tarımda makine kullanımı, iş gücü ihtiyacını azaltmış ve **kırsaldan kente göçü hızlandırmıştır.** Makineleşme en çok geniş ve düz ovalarda (Konya, Çukurova, Trakya, Harran) gelişmiştir. Doğu Karadeniz'de ise **dik yamaçlar ve küçük parçalı tarlalar** nedeniyle makine kullanımı sınırlıdır.
 
-:::ornek Örnek 8 — Öncüllü soru
+:::ornek Örnek 12 — Öncüllü soru
 Aşağıdakilerden hangileri GAP'ın bölge tarımına etkilerindendir?
 
 I. Sulanan alanların genişlemesi
+
 II. Pamuk üretiminin artması
+
 III. Bölgede çay tarımının başlaması
+
 IV. Nadas alanlarının daralması
 
 A) I ve II
@@ -436,6 +518,8 @@ E) I, II, III ve IV
 ---
 GAP ile barajlardan sağlanan su **sulanan alanları genişletmiş (I)**, sıcak ve kurak bölgede **pamuk üretimini artırmıştır (II)**. Sulama sayesinde toprağın her yıl ekilebilmesi **nadası azaltmıştır (IV)**. Çay ise her mevsim yağış ve asitli toprak isteyen bir bitkidir; Güneydoğu'nun sıcak ve kurak iklimi buna uygun değildir. Sulama, iklimin nemini ve yağış rejimini değiştirmediği için **III yanlıştır**. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Tarım politikası sorularında sulamanın nadası azalttığını ve ürün desenini değiştirdiğini, ancak iklimin yağış rejimini değiştirmediğini unutmayın; GAP ile çay tarımını ilişkilendiren seçenekler yanlıştır.
 
 ## 10. Özet Tablo: Ürün – Koşul – Yer
 
@@ -463,6 +547,8 @@ GAP ile barajlardan sağlanan su **sulanan alanları genişletmiş (I)**, sıcak
 **Dona hassas** = turunçgil, muz, zeytin → kıyılar • **Her mevsim yağış + asitli toprak** = çay → yalnız Rize çevresi • **Bol su** = çeltik → akarsu boyları • **Hasatta kuru hava** = pamuk, buğday → Karadeniz'de yok • **Bozulan ürün** = pancar, yaş çay, süt → üretime ya da pazara yakın işleme • **Gür çayır** = büyükbaş; **seyrek ot** = küçükbaş • **Plankton** = Karadeniz bol, Akdeniz az.
 :::
 
+**Sınav ipucu:** Özet tablodaki "ürün – koşul – yer" üçlüsünü bir sütunu kapatarak tekrar edin; eşleştirme sorularının neredeyse tamamı bu tablodan gelir.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -480,6 +566,8 @@ GAP ile barajlardan sağlanan su **sulanan alanları genişletmiş (I)**, sıcak
 - Türkiye haritası üzerinde ürünleri işaretleyin; Karadeniz kıyı kuşağı, Ege grabenleri, Çukurova, Konya Ovası ve Harran Ovası gibi ana tarım alanlarını görsel olarak öğrenin.
 - İklim konusunu tekrar ederek tarıma bağlayın: Akdeniz iklimi = zeytin, turunçgil; karasal iklim = tahıl, küçükbaş; Karadeniz iklimi = çay, fındık, mısır, büyükbaş.
 - Uygulamadaki hap bilgi kartlarıyla özellikle "tek yer" bilgilerini (çay–Rize, muz–Anamur/Alanya, haşhaş–Afyon, inci kefali–Van Gölü) düzenli tekrar edin.
+
+**Sınav ipucu:** Eşleştirme sorularında önce iklim bakımından imkânsız eşleşmeleri (muz – Trakya, çay – Güneydoğu gibi) bulun; bu yaklaşım çoğu zaman tek adımda doğru cevaba götürür.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Coğrafya Dersi Öğretim Programı'nın ekonomik faaliyetler ve Türkiye'de tarım ile ilgili kazanımları ile KPSS Genel Kültür–Coğrafya kapsamı esas alınarak, alandaki genel kabul görmüş bilgiler doğrultusunda özgün olarak hazırlanmıştır. Üretim sıralamaları ve il bazındaki öncelikler yıllara göre değişebilir; güncel veriler için TÜİK bitkisel ve hayvansal üretim istatistiklerine başvurulmalıdır.

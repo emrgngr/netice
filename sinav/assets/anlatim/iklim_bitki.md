@@ -16,6 +16,20 @@
 
 İklimi etkileyen **etmenler** ise matematik konum (enlem), yükselti, denize uzaklık (denizellik–karasallık), dağların uzanışı, bakı, basınç merkezleri ve hava kütleleri, bitki örtüsü ve su kütleleridir. Türkiye'nin iklim çeşitliliğinin sırrı bu etmenlerin kısa mesafelerde hızla değişmesidir: Yükselti farkları fazladır, üç tarafı denizlerle çevrilidir, dağların uzanışı kıyıdan kıyıya farklıdır ve ülke farklı hava kütlelerinin etki alanındadır.
 
+:::ornek Örnek 1 — Hava durumu – iklim ayrımı
+Aşağıdaki ifadelerden hangisi **iklim** ile ilgili bir bilgidir?
+
+A) Doğu Karadeniz kıyılarında her mevsim yağış görülür ve yıllık sıcaklık farkı azdır.
+B) Bu akşam Ankara'da sıcaklığın sıfırın altına düşmesi bekleniyor.
+C) Yarın sabah İstanbul'da lodos nedeniyle vapur seferleri iptal edilebilir.
+D) Hafta sonu Antalya'da sağanak yağış etkili olacak.
+E) Bugün öğleden sonra Konya'da kırkikindi yağışı görüldü.
+---
+İklim, geniş bir alanda **uzun yıllar boyunca** gözlenen ortalama atmosfer koşullarıdır; A, Doğu Karadeniz kıyılarının genel ve süreklilik gösteren özelliğini anlatır. B, C, D ve E belirli bir gün ya da kısa bir süreyle sınırlı (bu akşam, yarın sabah, hafta sonu, bugün) atmosfer koşullarını anlatır; bunlar **hava durumu** bilgisidir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Bir ifadenin hava durumu mu iklim mi olduğunu zaman ölçeğinden anlayın: "bugün, yarın, bu hafta" hava durumu; "genellikle, her yıl, uzun yılların ortalaması" iklimdir. İklim elemanı ile iklim etmenini de karıştırmayın.
+
 ## 2. Sıcaklık
 
 ### Sıcaklığı etkileyen etmenler
@@ -55,6 +69,25 @@
 - **Aynı dağın iki yamacı** arasındaki fark → bakı (güney yamaç sıcak) ya da nemli rüzgârlara açıklık (yağış farkı).
 :::
 
+:::ornek Örnek 2 — İşlem
+Deniz seviyesinde sıcaklığın 24 °C ölçüldüğü bir anda, aynı yerin hemen yakınındaki 2400 metre yükseklikteki bir dağ zirvesinde sıcaklık yaklaşık kaç °C olur? (Sıcaklığın her 100 metrede yaklaşık 0,5 °C azaldığını kabul ediniz.)
+
+A) 0
+B) 6
+C) 10
+D) 12
+E) 18
+---
+1. adım — Yükselti farkı: 2400 − 0 = 2400 m.
+2. adım — Kaç tane 100 metre: 2400 / 100 = 24.
+3. adım — Sıcaklık azalışı: 24 × 0,5 = 12 °C.
+4. adım — Zirvedeki sıcaklık: 24 − 12 = **12 °C.**
+
+A, azalma oranı 100 metrede 1 °C alınarak (bu oran yalnızca fön gibi kuru inen hava için geçerlidir) bulunan çeldiricidir. E, yalnızca 6 °C'lik azalma hesaplanarak (her 200 metrede 0,5 °C gibi yanlış bir oranla) elde edilir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Sıcaklık farkı sorularında farkın yönüne bakın: kuzey–güney farkı enlem, batı–doğu farkı yükselti, kıyı–iç farkı denizellik ve dağların uzanışı, aynı dağın iki yamacı arasındaki fark bakıdır.
+
 ## 3. Basınç ve Rüzgârlar
 
 ### Basınç kavramı
@@ -93,6 +126,20 @@ Bunların dışında şu rüzgârlar sınavlarda sık sorulur:
 - **Fön (föhn) rüzgârı:** Dağı aşan havanın inişe geçtiği yamaçta ısınarak (her 100 m'de yaklaşık 1 °C) sıcak ve kuru hâle gelmesi. Doğu Karadeniz'de kış aylarında güneyden esen rüzgârların dağları aşıp kıyıya inmesi ani sıcaklık artışlarına ve karların hızla erimesine yol açar.
 - **Meltemler:** Günlük basınç farklarından oluşur. Gündüz denizden karaya **deniz meltemi**, gece karadan denize **kara meltemi** eser. **İmbat**, İzmir'de yazın öğleden sonra denizden esen serinletici deniz meltemidir. Dağlık alanlarda gündüz vadiden yamaca **vadi meltemi**, gece yamaçtan vadiye **dağ meltemi** eser.
 
+:::ornek Örnek 3 — Kavram eşleştirme
+Aşağıdaki yerel rüzgâr – özellik eşleştirmelerinden hangisi **yanlıştır**?
+
+A) Poyraz – Kuzeydoğudan eser; kışın Marmara ve Karadeniz'e soğuk hava getirir.
+B) Samyeli – Çöllerden Güneydoğu Anadolu'ya esen sıcak ve kuru rüzgârdır.
+C) İmbat – İzmir'de yazın öğleden sonra denizden esen serinletici meltemdir.
+D) Fön – Dağı aşıp inişe geçen havanın ısınarak kuruması sonucu oluşur.
+E) Lodos – Kuzeyden eser; Marmara'da kışın sert soğuklara yol açar.
+---
+Poyraz (A), samyeli (B), imbat (C) ve fön (D) doğru tanımlanmıştır. **Lodos güneybatıdan** eser; Marmara'da kışın sıcaklığı **artırır** ve denizde fırtınaya yol açar. Kuzeyden esen soğuk rüzgârın adı **yıldız**dır. E seçeneği hem yönü hem de etkiyi yanlış vermektedir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Basınç merkezi sorularında köken (termik/dinamik), mevsim ve getirdiği hava tipini birlikte düşünün; yerel rüzgârlarda ise yönü ve hangi kıyıda etkili olduğunu eşleştirin.
+
 ## 4. Nem ve Yağış
 
 ### Nem
@@ -120,7 +167,7 @@ Türkiye'de yağışın dağılışında **en etkili etmen yer şekilleri**dir (
 - **En az yağış:** **Tuz Gölü çevresi** (Konya–Aksaray arası). Çevresi dağlarla çevrili, denizden uzak ve alçakta kalan bu alanda yıllık yağış yaklaşık 300 mm civarındadır. Doğu Anadolu'daki **Iğdır Ovası** da çevresine göre alçakta kaldığı için çok az yağış alan yerlerdendir.
 - Kuzey Anadolu Dağları'nın **kuzey yamaçları** nemli hava kütlelerine açık olduğundan güney yamaçlardan çok daha fazla yağış alır. Toroslar'ın da Akdeniz'e bakan yamaçları iç kesime bakan yamaçlarından fazla yağış alır.
 
-:::ornek Örnek 1 — Yağış türü
+:::ornek Örnek 4 — Yağış türü
 Konya'da mayıs ayında sabah açık olan havanın öğleden sonra bulutlanarak kısa süreli sağanak ve zaman zaman dolu bıraktığı gözlenmektedir.
 
 Bu yağışların oluşumunda aşağıdakilerden hangisi **en etkilidir**?
@@ -133,6 +180,8 @@ E) Fön rüzgârlarının etkisi
 ---
 Sabah açık olan havanın öğleden sonra sağanağa dönüşmesi, yerin gündüz ısınması ve ısınan havanın yükselerek soğumasıyla açıklanır. Bu, İç Anadolu'da ilkbahar ve yaz başında görülen **konveksiyonel (kırkikindi)** yağışlarıdır. A orografik, B cephesel yağışı tanımlar. D sıcak ve kuru hava getirir; E ise havayı kurutur, yağış oluşturmaz. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Yağış türü sorularında anahtar ifadeleri yakalayın: "nemli havanın dağ yamacına çarpması" orografik, "sıcak ve soğuk hava kütlelerinin karşılaşması" cephesel, "öğleden sonra sağanak" konveksiyonel yağıştır.
 
 ## 5. Türkiye'de Görülen İklim Tipleri
 
@@ -167,7 +216,7 @@ Ortak özellikleri: **yazlar sıcak ve kurak, kışlar soğuk ve karlı**; günl
 
 Marmara Bölgesi; **Karadeniz, Akdeniz ve karasal** iklimler arasında geçiş özelliği gösterir. Yaz kuraklığı Akdeniz iklimindeki kadar şiddetli değildir; kışlar Karadeniz'den soğuk, iç kesimlerden ılıktır. Bu geçiş özelliği nedeniyle bölgede **orman, maki ve bozkır** bir arada görülür: Kuzeyde (Istranca, Kocaeli ve Samanlı dağları) orman, güney kıyılarında maki, Ergene Havzası'nda bozkır.
 
-:::ornek Örnek 2 — İstasyon yorumlama
+:::ornek Örnek 5 — İstasyon yorumlama
 Bir meteoroloji istasyonuyla ilgili şu bilgiler veriliyor:
 - Yılın her ayı yağış alınmaktadır.
 - En çok yağış sonbaharda düşmektedir.
@@ -193,6 +242,8 @@ Bir bölgenin genel iklim özelliklerinden farklı, küçük alanlarda görülen
 - **Rize ve Doğu Karadeniz kıyıları:** Bol yağış ve ılık kışlar **çay** tarımına olanak verir.
 - Doğu Anadolu'daki **Malatya** ve **Elazığ** gibi çukur alanlarda **kayısı** ve bağcılık gelişmiştir.
 - Büyük **baraj gölleri** çevresinde kışların ılımanlaşması yeni mikroklima alanları oluşturur.
+
+**Sınav ipucu:** İklim tipi sorularında yağışın en çok düştüğü mevsim ve yaz kuraklığının olup olmadığı belirleyicidir: sonbahar Karadeniz, kış Akdeniz, ilkbahar İç Anadolu (karasal) iklimini işaret eder.
 
 ## 6. Bitki Örtüsü
 
@@ -249,6 +300,20 @@ Türkiye üç flora (bitki coğrafyası) bölgesinin kesişim alanındadır:
 
 Türkiye; bu üç flora bölgesinin kesişiminde bulunması, iklim ve yükselti çeşitliliği, dağların çok sayıda yalıtılmış yaşam alanı oluşturması ve IV. Zaman buzullaşmalarında bitkiler için sığınak olması nedeniyle **endemik (yalnızca belirli bir yerde yetişen) bitki türleri** bakımından çok zengindir. Bilinen örnekler: Muğla Köyceğiz çevresinde **sığla (günlük ağacı)**, Datça Yarımadası'nda **Datça hurması**, **Kazdağı göknarı**, Isparta'da koruma altındaki **kasnak meşesi**. İzmir Bergama'daki Kozak Yaylası ise **fıstık çamı** ormanlarıyla tanınır.
 
+:::ornek Örnek 6 — Olumsuz kök
+Makiyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
+
+A) Yaz kuraklığına uyum sağlamak için kışın yapraklarını döker.
+B) Akdeniz ikliminin doğal bitki örtüsüdür.
+C) Sert ve küçük yapraklı, derin köklü çalılardan oluşur.
+D) Tahrip edildiği alanlarda yerini daha bodur ve seyrek garig alır.
+E) Mersin, defne, zakkum ve kocayemiş başlıca türleri arasındadır.
+---
+Maki bitkileri **her mevsim yeşil** kalır; kışın yaprak dökmezler. Yaz kuraklığına uyumları sert ve küçük yaprak, derin kök gibi özelliklerle sağlanır (C). B, D ve E de doğrudur. "Kışın yaprak dökme" ifadesi geniş yapraklı ormanların özelliğidir ve makiye yakıştırılan klasik bir çeldiricidir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Bitki örtüsü sorularında dikey sıralanışı (yükselti basamaklanması) bölgeye göre ayrı ezberleyin; bozkır kuraklıkla, alpin çayır soğukla ilişkilidir. Türkiye'de savan, tundra ve muson görülmez.
+
 ## 7. Türkiye'nin Toprakları ve Erozyon
 
 Topraklar oluşumlarına göre üç grupta incelenir:
@@ -263,7 +328,7 @@ Topraklar oluşumlarına göre üç grupta incelenir:
 
 **Erozyon**, toprağın su ve rüzgâr gibi dış kuvvetlerle aşınıp taşınmasıdır. Türkiye'de erozyonun şiddetli olmasının nedenleri: **eğimin fazla** olması (arazinin engebeli olması), yağışların **sağanak** biçiminde düşmesi, **bitki örtüsünün tahribi** (orman kesimi, aşırı otlatma), **yanlış tarım uygulamaları** (eğime paralel sürüm, anız yakma) ve kurak alanlarda **rüzgâr** etkisidir. Arazinin düz olması erozyonu artırmaz, azaltır. Erozyonla mücadelede ağaçlandırma, **taraçalama (setleme)**, eğime dik sürüm, mera ıslahı ve rüzgâr perdeleri kullanılır; Konya Karapınar'daki rüzgâr erozyonuyla mücadele çalışmaları bu alanın bilinen örneğidir.
 
-:::ornek Örnek 3 — Bitki örtüsü dizilişi
+:::ornek Örnek 7 — Bitki örtüsü dizilişi
 Toroslar'ın Akdeniz'e bakan yamaçlarında kıyıdan zirveye doğru bitki kuşaklarının sıralanışı aşağıdakilerden hangisinde doğru verilmiştir?
 
 A) Kızılçam – maki – sedir – alpin çayır
@@ -275,7 +340,7 @@ E) Maki – bozkır – kızılçam – kayın
 Akdeniz kıyılarında en altta yaz kuraklığına dayanıklı **maki** bulunur. Makinin üst sınırında **kızılçam** başlar; daha yükseklerde soğuğa dayanıklı **karaçam, sedir ve Toros göknarı** yer alır; en üstte **dağ çayırları** vardır. D seçeneği Doğu Karadeniz'in dizilişine, C ve E ise iç kesim bitkilerini kıyı dizilişine karıştıran hatalı sıralamalara örnektir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 4 — Mikroklima
+:::ornek Örnek 8 — Mikroklima
 Doğu Anadolu Bölgesi'nde yer almasına rağmen Iğdır Ovası'nda pamuk gibi sıcak iklim ürünlerinin yetiştirilebilmesinin **temel nedeni** aşağıdakilerden hangisidir?
 
 A) Bölgede yağışların fazla olması
@@ -287,7 +352,7 @@ E) Toprakların volkanik ve verimli olması
 Iğdır Ovası Aras Nehri vadisinde, çevresindeki yüksek platolara göre çok alçakta yer alır. Alçak konum ve dağlarla korunma ovada ılık bir **mikroklima** oluşturur. Iğdır az yağışlıdır (A), denizden uzaktır (B), Türkiye'nin en güneyinde değildir (D). Toprak verimliliği ürünün yetişebilmesi için yeterli değildir; belirleyici olan sıcaklıktır (E). **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 5 — Basınç merkezleri
+:::ornek Örnek 9 — Basınç merkezleri
 Türkiye'yi etkileyen basınç merkezlerinden hangisi **dinamik kökenli** olup kış aylarında **ılık ve yağışlı** havaya neden olur?
 
 A) Sibirya Yüksek Basıncı
@@ -299,10 +364,13 @@ E) Kutup Yüksek Basıncı
 İzlanda Alçak Basıncı dinamik kökenlidir ve kışın Türkiye'ye ılık, yağışlı hava ve cephe sistemleri getirir. Sibirya (A) termik ve soğuk–kuru, Basra (B) termik ve yazın sıcak–kuru, Azor (C) dinamik ama yüksek basınç olup kuru hava ile ilişkilidir. Kutup Yüksek Basıncı (E) Türkiye'nin iklimini doğrudan belirleyen merkezler arasında sayılmaz. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Öncüllü yorum
+:::ornek Örnek 10 — Öncüllü yorum
 Aşağıdakilerden hangileri Türkiye'de **kısa mesafelerde iklim farklılıkları** görülmesinin nedenlerindendir?
+
 I. Yükselti farklarının fazla olması
+
 II. Dağların uzanış doğrultusunun kıyılara göre değişmesi
+
 III. Üç tarafının farklı özellikteki denizlerle çevrili olması
 
 A) Yalnız I
@@ -313,6 +381,8 @@ E) I, II ve III
 ---
 Yükselti farkları sıcaklığı kısa mesafede değiştirir (I). Kıyıya paralel ya da dik uzanan dağlar deniz etkisinin dağılışını ve yağışı belirler (II). Farklı denizlere kıyısı olmak ve bunların etki alanları iklim çeşitliliğini artırır (III). Üçü de doğrudur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Toprak sorularında oluşum etmenine bakın: iklim ve bitki örtüsü belirleyiciyse zonal, ana kaya veya taban suyu baskınsa intrazonal, taşınmışsa azonal; laterit Türkiye'de görülmez.
 
 ## 8. Özet Tablo
 
@@ -328,6 +398,8 @@ Yükselti farkları sıcaklığı kısa mesafede değiştirir (I). Kıyıya para
 :::akilda Akılda kalsın
 **Rize en çok, Tuz Gölü en az yağış.** **Karadeniz sonbahar, Akdeniz kış, İç Anadolu ilkbahar.** Yazın **Basra** (sıcak–kuru), kışın **Sibirya** (soğuk–kuru) ve **İzlanda** (ılık–yağışlı). Maki bozulursa garig; Karadeniz'deki karışık topluluk psödomaki. Batıdan doğuya sıcaklık düşüşünün nedeni **yükselti**, kuzeye doğru düşüşün nedeni **enlem**.
 :::
+
+**Sınav ipucu:** Özet tablodaki "en" ifadeleri (en sıcak yaz, en ılık kış, en az sıcaklık farkı) doğrudan bilgi sorusu olarak gelir; her birini bir haritada yerine yerleştirerek tekrar edin.
 
 ## 9. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
@@ -345,6 +417,8 @@ Yükselti farkları sıcaklığı kısa mesafede değiştirir (I). Kıyıya para
 - Her iklim tipi için "yaz–kış–en çok yağış–bitki örtüsü" dörtlüsünü bir kart hâlinde tekrar edin.
 - Rüzgâr gülünü sekiz yönüyle çizip rüzgâr adlarını yerleştirin; Yıldız–Poyraz–Gündoğusu–Keşişleme–Kıble–Lodos–Günbatısı–Karayel sırasını saat yönünde ezberleyin.
 - Uygulamadaki hap bilgi kartlarıyla basınç merkezleri ve yerel rüzgârları düzenli tekrar edin.
+
+**Sınav ipucu:** İstasyon ve grafik sorularında önce yıllık sıcaklık farkını ve yağış rejimini okuyun, sonra seçeneklerdeki illeri eleyin; işlem sorularında oranın (0,5 °C / 100 m) soruda verilip verilmediğine dikkat edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Coğrafya Dersi Öğretim Programı'nın iklim, bitki örtüsü ve topraklarla ilgili kazanımları ve KPSS Genel Kültür–Coğrafya kapsamı esas alınarak, genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Yağış ve sıcaklık değerleri ölçüm dönemine ve istasyona göre değişebildiğinden ihtiyatlı ve yuvarlatılmış biçimde verilmiştir; güncel iklim verileri için Meteoroloji Genel Müdürlüğü istatistiklerine başvurulabilir. Bazı bitki ve toprak sınıflandırmaları kaynaklara göre küçük farklılıklar gösterebilir.

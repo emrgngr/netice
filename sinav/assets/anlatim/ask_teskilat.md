@@ -20,6 +20,8 @@ Türkiye'de güvenlik teşkilatını kavramanın en kolay yolu, kurumları iki b
 
 Bu ayrım, 2016 yılında yapılan kapsamlı düzenlemelerle bugünkü biçimini almıştır. Sınavlarda sorulan soruların önemli bir kısmı doğrudan bu ayrıma, yani **"hangi kurum hangi makama bağlıdır?"** sorusuna dayanır.
 
+**Sınav ipucu:** Teşkilat sorularının büyük kısmı tek bir soruya indirgenebilir: "Bu kurum hangi makama bağlıdır?" TSK ile askerî statüdeki kolluğu ayırarak başlamak, seçeneklerin yarısını tek hamlede eler.
+
 ## 2. Anayasal Çerçeve
 
 ### Başkomutanlık ve Genelkurmay Başkanı (Anayasa m. 117)
@@ -66,6 +68,8 @@ E) Kanun koymak, değiştirmek ve kaldırmak
 A, B ve C seçeneklerindeki yetkiler Anayasa'nın 87 ve 92. maddelerinde TBMM'ye verilmiştir; kanun koymak ise TBMM'nin asli görevidir. Genelkurmay Başkanının atanması ise Anayasa'nın 104 ve 117. maddelerine göre **Cumhurbaşkanının** yetkisindedir. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Başkomutanlık TBMM'nindir, temsilcisi Cumhurbaşkanıdır, TSK'nın komutanı Genelkurmay Başkanıdır; savaş hâli ve asker gönderme izni kural olarak TBMM'ye aittir, Cumhurbaşkanının yetkisi istisnadır.
+
 ## 3. Türk Silahlı Kuvvetlerinin Yapısı
 
 ### Genel yapı ve bağlılık ilişkileri
@@ -102,8 +106,11 @@ Millî Savunma Bakanlığı; personel, lojistik, tedarik, askeralma, askerî eğ
 Kuvvet komutanları **orgeneral** (Deniz Kuvvetleri Komutanı için **oramiral**) rütbesindedir.
 
 :::ornek Örnek 2 — Bağlılık ilişkileri
+
 I. Hava Kuvvetleri Komutanlığı Millî Savunma Bakanlığına bağlıdır.
+
 II. Genelkurmay Başkanlığı Millî Savunma Bakanlığına bağlıdır.
+
 III. Sahil Güvenlik Komutanlığı İçişleri Bakanlığına bağlıdır.
 
 Yukarıdaki ifadelerden hangileri doğrudur?
@@ -127,6 +134,20 @@ I doğrudur: kuvvet komutanlıklarının üçü de 2016'dan beri MSB'ye bağlıd
 4. Uluslararası barışın sağlanmasına yardımcı olmak.
 
 Bu tanımda dikkat edilecek nokta, görevin **dış tehditlere** odaklanmasıdır. İç güvenlik, emniyet ve asayiş ise kural olarak genel kolluk kuvvetlerinin (Emniyet, Jandarma, Sahil Güvenlik) görev alanındadır. Bu nedenle "şehir içi trafik denetimi" ya da "il merkezlerinde asayiş" gibi görevler TSK'nın görevleri arasında sayılmaz.
+
+:::ornek Örnek 3 — Görev belirleme
+211 sayılı İç Hizmet Kanunu'nun 35. maddesinde sayılan Türk Silahlı Kuvvetlerinin görevleri dikkate alındığında, aşağıdakilerden hangisi TSK'nın kanuni görevleri arasında **sayılır**?
+
+A) TBMM kararı ile yurt dışında verilen görevleri yapmak
+B) İl merkezlerinde şehir içi trafik denetimi yapmak
+C) Belediye sınırları içindeki asayiş olaylarına ilk müdahaleyi yapmak
+D) Karasularında akaryakıt kaçakçılığını takip etmek
+E) Cezaevlerinin dış güvenliğini sağlamak
+---
+m. 35, TSK'nın görevini dış tehditlere karşı savunma, caydırıcı askerî gücün korunması, **TBMM kararıyla yurt dışında verilen görevler** ve uluslararası barışa yardım olarak sayar; A bu görevlerden biridir. B ve C iç güvenlik ve asayiş kapsamında olup Emniyetin görev alanındadır. D, kıyı ve karasularında görev yapan **Sahil Güvenlik Komutanlığının**; E ise **Jandarmanın** görevleri arasındadır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Genelkurmay Başkanlığını MSB'ye bağlı gösteren seçenek bu konunun en klasik çeldiricisidir; kuvvet komutanlıkları MSB'ye, Genelkurmay ise Cumhurbaşkanlığına bağlıdır.
 
 ## 4. Askerî Statüdeki Genel Kolluk Kuvvetleri
 
@@ -161,7 +182,7 @@ Görev alanı Türkiye'nin **kıyıları, karasuları, iç suları ve deniz yetk
 Jandarma ve Sahil Güvenlik personeli üniforma giyer, askerî rütbe taşır ve silahlıdır; bu nedenle pek çok aday onları TSK'nın parçası ve MSB'ye bağlı sanır. Oysa her iki kurum da **genel kolluk kuvvetidir** ve **İçişleri Bakanlığına** bağlıdır. Ayrıt etmenin ölçütü şudur: Görev **dış tehdide karşı savunma** ise TSK; **iç güvenlik, emniyet ve asayiş** ise kolluk. Savaş hâlinde ise kanunlarda belirtilen usullerle Jandarma ve Sahil Güvenlik birliklerinin bir kısmı kuvvet komutanlıklarının emrine verilebilir.
 :::
 
-:::ornek Örnek 3 — Kavram
+:::ornek Örnek 4 — Kavram
 Jandarma Genel Komutanlığının hukuki niteliğini en doğru biçimde ifade eden seçenek hangisidir?
 
 A) Millî Savunma Bakanlığına bağlı bir kara birliği
@@ -176,6 +197,22 @@ Jandarma; askerî statüde, silahlı, genel kolluk kuvvetidir. A yanlıştır, �
 ### Emniyet Genel Müdürlüğü ile karşılaştırma
 
 Emniyet Genel Müdürlüğü (polis) de İçişleri Bakanlığına bağlı bir genel kolluk kuvvetidir; ancak **sivil statüdedir.** Polis genel olarak il ve ilçe merkezlerinde, belediye sınırları içinde görev yapar. Böylece İçişleri Bakanlığına bağlı üç genel kolluk kuvveti ortaya çıkar: **Emniyet (sivil statü), Jandarma (askerî statü), Sahil Güvenlik (askerî statü).** Gümrük Muhafaza ise Ticaret Bakanlığına bağlı özel kolluk niteliğinde bir birimdir; genel kolluk değildir.
+
+:::ornek Örnek 5 — Vaka / senaryo
+Ege kıyılarında, karasuları içinde seyreden ve düzensiz göçmen taşıdığı değerlendirilen bir tekne tespit edilmiştir. Teknenin durdurulması ve göçmen kaçakçılığıyla ilgili işlemlerin yapılması gerekmektedir.
+
+Bu olaya müdahale etmekle **öncelikle** görevli kurum ve bağlı olduğu bakanlık aşağıdakilerin hangisinde birlikte doğru verilmiştir?
+
+A) Deniz Kuvvetleri Komutanlığı — Millî Savunma Bakanlığı
+B) Sahil Güvenlik Komutanlığı — İçişleri Bakanlığı
+C) Jandarma Genel Komutanlığı — Millî Savunma Bakanlığı
+D) Sahil Güvenlik Komutanlığı — Millî Savunma Bakanlığı
+E) Gümrük Muhafaza — İçişleri Bakanlığı
+---
+Kıyılarda, karasularında ve deniz yetki alanlarında düzensiz göç ve göçmen kaçakçılığıyla mücadele **Sahil Güvenlik Komutanlığının** görevidir; kurum **İçişleri Bakanlığına** bağlıdır. A'daki Deniz Kuvvetleri dış tehditlere karşı deniz harekâtından sorumludur, kolluk görevi kural olarak ona ait değildir. C'de Jandarma ve bakanlık eşleşmesi yanlıştır; D'de doğru kurum yanlış bakanlıkla eşleşmiştir. E'deki Gümrük Muhafaza Ticaret Bakanlığına bağlı özel kolluk birimidir. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Görev alanını belirlerken "nerede ve neye karşı?" diye sorun: kentte asayiş Emniyet, kırsalda asayiş Jandarma, kıyı ve karasularında kolluk Sahil Güvenlik, dış tehdide karşı savunma TSK.
 
 ## 5. Askerî Eğitim Kurumları
 
@@ -202,7 +239,7 @@ JSGA, 2016'da kurulmuş ve **İçişleri Bakanlığına** bağlı bir yüksekö�
 
 Polis Akademisi ise Emniyet teşkilatının eğitim kurumudur; MSÜ ya da JSGA bünyesinde değildir.
 
-:::ornek Örnek 4 — Eğitim kurumları
+:::ornek Örnek 6 — Eğitim kurumları
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Kara Harp Okulu — Ankara
@@ -213,6 +250,8 @@ E) Millî Savunma Üniversitesi — Millî Savunma Bakanlığı
 ---
 A, B ve C'deki yer eşleştirmeleri doğrudur. E de doğrudur: MSÜ, adından da anlaşılacağı gibi MSB'ye bağlıdır. D ise yanlıştır; JSGA, yetiştirdiği personelin bağlı olduğu teşkilatlar gibi **İçişleri Bakanlığına** bağlıdır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Eğitim kurumunun bağlılığı ana teşkilatın bağlılığını izler: MSÜ → MSB, JSGA → İçişleri. Okul–il eşleştirmelerini (Ankara, İstanbul, Balıkesir, İzmir, Yalova) ayrıca tekrar edin.
 
 ## 6. Kurullar: Millî Güvenlik Kurulu ve Yüksek Askerî Şûra
 
@@ -232,7 +271,7 @@ Yüksek Askerî Şûra; general ve amirallerin terfileri, kadrosuzluk nedeniyle 
 
 YAŞ olağan toplantısını her yıl yapar; kararları kamuoyunda en çok general/amiral terfileri nedeniyle bilinir.
 
-:::ornek Örnek 5 — Kurullar
+:::ornek Örnek 7 — Kurullar
 Millî Güvenlik Kurulu ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
 A) Cumhurbaşkanının başkanlığında toplanır.
@@ -243,6 +282,8 @@ E) Sağlık Bakanı Kurulun doğal üyesidir.
 ---
 A, B, C ve D doğrudur. Kurulun bakan üyeleri yalnızca Adalet, Millî Savunma, İçişleri ve Dışişleri Bakanlarıdır. Sağlık Bakanı gibi diğer bakanlar gündemin gerektirmesi hâlinde görüşü alınmak üzere çağrılabilir ama Kurulun doğal üyesi değildir. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** MGK üyeliği sorularında listeyi tam bilin: dört bakan (Adalet, Millî Savunma, İçişleri, Dışişleri), Cumhurbaşkanı Yardımcıları, Genelkurmay Başkanı ve üç kuvvet komutanı; Jandarma Genel Komutanı 2017'den beri üye değildir.
 
 ## 7. Askerlik Yükümlülüğü
 
@@ -261,13 +302,35 @@ Anayasa'nın 72. maddesine göre **vatan hizmeti, her Türkün hakkı ve ödevid
 
 Askerlik yükümlülüğü ile **sözleşmeli personel** (subay, astsubay, uzman erbaş, sözleşmeli er) arasındaki farkı iyi kavrayın: Yükümlü askerlik vatandaşlık ödevidir ve süresi kanunla belirlidir; sözleşmeli personel ise gönüllü olarak, imzaladığı sözleşmeye göre meslek olarak görev yapar.
 
+:::ornek Örnek 8 — Öncüllü
+7179 sayılı Askeralma Kanunu ile ilgili aşağıdaki ifadeler veriliyor:
+
+I. Er ve erbaşlar için askerlik hizmet süresi 6 aydır.
+
+II. Bu kanun, uzun yıllar uygulanan 1111 sayılı Askerlik Kanunu'nun yerini almıştır.
+
+III. Yedek subay ve yedek astsubaylar için hizmet süresi 6 aydır.
+
+Bu ifadelerden hangileri **doğrudur**?
+
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+---
+I doğrudur: er ve erbaşlar için hizmet süresi 6 aydır. II de doğrudur: 2019'da yürürlüğe giren 7179 sayılı Kanun, 1111 sayılı Askerlik Kanunu'nun yerini almıştır. III yanlıştır: yedek subay ve yedek astsubaylar için hizmet süresi **12 aydır.** III'ü içeren C, D ve E ile II'yi dışarıda bırakan A yanlıştır. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Askerlik sürelerinde 6 ay (er/erbaş) ile 12 ayı (yedek subay/astsubay) karıştırmayın; vatan hizmetinin "hak ve ödev" olduğu Anayasa m. 72'de düzenlenir.
+
 ## 8. Askerî Yargının Bugünkü Durumu
 
 2017 Anayasa değişikliğinden önce Türkiye'de askerî yargı ayrı bir kol olarak örgütlenmişti; **Askerî Yargıtay** ve **Askerî Yüksek İdare Mahkemesi (AYİM)** yüksek mahkemeler arasında sayılıyordu. 2017 değişikliğiyle bu iki yüksek mahkeme **kaldırılmıştır.**
 
 Anayasa'nın güncel 145. maddesine göre **askerî yargı, disiplin mahkemeleri dışında kurulamaz.** Ancak **savaş hâlinde**, asker kişilerin görevleriyle ilgili işledikleri suçlara ilişkin davalara bakmak üzere **askerî mahkemeler kurulabilir.** Barış zamanında asker kişilerin işledikleri suçlar genel adli mahkemelerde, idari uyuşmazlıklar ise idari yargıda görülür.
 
-:::ornek Örnek 6 — Güncel mevzuat
+:::ornek Örnek 9 — Güncel mevzuat
 Anayasa'nın güncel hâline göre aşağıdakilerden hangisi doğrudur?
 
 A) Askerî Yargıtay, asker kişilerin davalarında son inceleme merciidir.
@@ -278,6 +341,8 @@ E) Askerî mahkemeler sivilleri yargılamak üzere sürekli görev yapar.
 ---
 A ve B, 2017'de kaldırılan yüksek mahkemelerden söz ettiği için güncel durumu yansıtmaz. D ve E de yanlıştır: barışta asker kişiler genel mahkemelerde yargılanır, siviller ise hiçbir şekilde sürekli askerî mahkemelere tabi değildir. C, Anayasa m. 145'in güncel metnini yansıtır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Askerî yargı sorularında "Askerî Yargıtay" veya "AYİM" geçen seçenekler güncel durumu yansıtmaz; bugün yalnız disiplin mahkemeleri vardır, savaş hâlinde askerî mahkeme kurulabilir.
 
 ## 9. Özet Tablo
 
@@ -302,6 +367,8 @@ A ve B, 2017'de kaldırılan yüksek mahkemelerden söz ettiği için güncel du
 Kuruluş yılları için kısa bir sıra: **Mete (MÖ 209) → Çaka (1081) → Jandarma (1839) → Hava (1911) → Sahil Güvenlik (1982) → MSÜ ve JSGA (2016).**
 :::
 
+**Sınav ipucu:** Özet tablodaki kuruluş yıllarını bir zaman şeridine dizin (MÖ 209 – 1081 – 1839 – 1911 – 1982 – 2016); "en eski / en yeni" soruları bu şeritten doğrudan çözülür.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -312,7 +379,7 @@ Kuruluş yılları için kısa bir sıra: **Mete (MÖ 209) → Çaka (1081) → 
 4. **"Hangisi değildir?" soruları:** MGK üyeleri, MSÜ'ye bağlı okullar, TSK'nın görevleri. Bu sorularda listeyi tam bilmek gerekir.
 5. **Öncüllü (I-II-III) sorular:** Her öncülü ayrı ayrı doğru/yanlış diye işaretleyin; sonra seçeneklere bakın.
 
-:::ornek Örnek 7 — Kuruluş tarihleri
+:::ornek Örnek 10 — Kuruluş tarihleri
 Aşağıdaki kurumlardan hangisinin kuruluş yılı olarak kabul edilen tarih **en eskidir**?
 
 A) Hava Kuvvetleri Komutanlığı
@@ -330,6 +397,8 @@ Kabul edilen yıllar: Hava Kuvvetleri 1911, Jandarma 1839, Deniz Kuvvetleri 1081
 - 2016, 2017 ve 2018 tarihlerini bir zaman şeridine yerleştirin: **2016** kuvvetler MSB'ye, kolluk İçişleri'ne, MSÜ ve JSGA kuruldu; **2017** Anayasa değişikliği (askerî yüksek mahkemeler kaldırıldı, MGK yapısı değişti); **2018** Cumhurbaşkanlığı Hükûmet Sistemi, Genelkurmay Cumhurbaşkanlığına bağlandı.
 - Mülakatlarda "katılmak istediğiniz kurumu tanıyor musunuz?" sorusu sık sorulur. Kurumun kuruluş yılını, bağlılığını ve temel görevini kendi cümlelerinizle anlatabilecek düzeye gelin.
 - Güncel değişiklikleri takip edin: Kurumların yapısı mevzuat değişiklikleriyle yeniden düzenlenebilir. Sınava hazırlanırken resmî kurum sitelerindeki "tarihçe" ve "teşkilat" sayfalarıyla bilgilerinizi teyit edin.
+
+**Sınav ipucu:** Seçenekleri değerlendirmeden önce soru kökündeki zaman ifadesine ("güncel", "2016 öncesi") bakın; bu konudaki birçok bilgi mevzuat değişiklikleriyle farklılaşmıştır.
 
 :::dayanak Kaynak ve dayanak
 2709 sayılı Türkiye Cumhuriyeti Anayasası (2017 değişiklikleri sonrası güncel metin) m. 72, 87, 92, 104, 106, 117, 118 ve 145; 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 35; 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu; 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu; 2692 sayılı Sahil Güvenlik Komutanlığı Kanunu; 2945 sayılı Millî Güvenlik Kurulu ve Millî Güvenlik Kurulu Genel Sekreterliği Kanunu; 7179 sayılı Askeralma Kanunu. Kurumların yapısı ve bağlılıkları 2016–2018 düzenlemelerine göre verilmiştir; bu yapılar mevzuat değişiklikleriyle yeniden düzenlenebileceğinden güncel resmî kaynaklardan teyit edilmelidir. Anlatım özgün olarak hazırlanmıştır.
