@@ -1,0 +1,1539 @@
+{
+ "id": "bulgarca",
+ "name": "Bulgarca",
+ "color": "0xFF15803D",
+ "topics": [
+  {
+   "id": "bg_gramer",
+   "title": "Temel dil bilgisi: tanımlık, fiil, zamir",
+   "minutes": 6,
+   "summary": [
+    [
+     "Alfabe",
+     "Bulgarca 30 harfli Kiril alfabesiyle yazılır. Özel harfler: щ (şt), ъ (ı), ю (yu), я (ya). Türkçeye benzeyen pek çok kelime vardır, ama dil bilgisi Slav dillerinin yapısını taşır."
+    ],
+    [
+     "Hâl yok, tanımlık sonek",
+     "Bulgarca isimlerde hâl ekleri büyük ölçüde kaybolmuştur; ilişkiler edatlarla verilir (на, от, с, в, за). Belirlilik sonek tanımlıkla gösterilir: книгата, детето, децата."
+    ],
+    [
+     "Eril tanımlık",
+     "Eril tekilde özne tam tanımlık (-ът/-ят) alır: студентът чете; diğer görevlerde kısa tanımlık (-а/-я): видях студента. Dişil -та, nötr -то, çoğul -те/-та."
+    ],
+    [
+     "Şimdiki zaman ve съм",
+     "чета, четеш, чете, четем, четете, четат. съм: съм, си, е, сме, сте, са. Olumsuzluk не, soru edatı ли: Говориш ли български?"
+    ],
+    [
+     "Geçmiş zamanlar",
+     "Aorist (tamamlanmış, görülen): отидох, видях. İmperfekt (süren, alışkanlık): играех, четях. Perfekt съм + -л ortacı: бил съм, не съм бил. Pluperfekt бях + -л ortacı: беше заминал."
+    ],
+    [
+     "Gelecek ve да yapısı",
+     "Gelecek ще + şimdiki çekim: ще отида; olumsuzu няма да: няма да отида. Mastar yoktur; да + çekimli fiil kullanılır: искам да науча, трябва да стана."
+    ],
+    [
+     "Sıfat ve karşılaştırma",
+     "Sıfat cinse ve sayıya uyar: красив, красива, красиво, красиви. Karşılaştırma по-, üstünlük най- önekiyle: по-висок от, най-високият."
+    ],
+    [
+     "Kısa zamirler",
+     "Düz nesne: ме, те, го, я, го, ни, ви, ги. Dolaylı nesne: ми, ти, му, ѝ, му, ни, ви, им. Akrabalıkta iyelik kısa zamirle: майка ми, брат ми."
+    ],
+    [
+     "Sayılar ve bağlaçlar",
+     "Kişi bildirmeyen eril isimler sayıdan sonra -а/-я alır: два молива. Bağlaçlar: и (ve), но (ama), защото (çünkü), ако (eğer), че (ki), когато (-dığında), докато (iken), който/която/което/които (ilgi)."
+    ]
+   ],
+   "mustKnow": [
+    "Tanımlık isme sonek olarak eklenir: книгата.",
+    "Eril özne tam tanımlık (-ът) alır.",
+    "Mastar yoktur: искам да + çekimli fiil.",
+    "Gelecek ще, olumsuz gelecek няма да.",
+    "Alışkanlık bildiren geçmiş imperfekt ile (играех).",
+    "Karşılaştırma по-, üstünlük най-; 'den' = от.",
+    "Sayıdan sonra eril isim sayı biçimi alır: два молива.",
+    "Soru edatı ли fiilden sonra gelir."
+   ],
+   "haps": [
+    {
+     "f": "Bulgarcada belirlilik nasıl gösterilir?",
+     "b": "Sonek tanımlıkla: книга → книгата.",
+     "hot": true
+    },
+    {
+     "f": "Bulgarca olumsuz gelecek?",
+     "b": "няма да + fiil: няма да отида.",
+     "hot": true
+    },
+    {
+     "f": "Eril tam tanımlık ne zaman kullanılır?",
+     "b": "İsim özne olduğunda: студентът чете."
+    },
+    {
+     "f": "'İki kalem' Bulgarca?",
+     "b": "два молива (sayı biçimi)."
+    },
+    {
+     "f": "'Annem' Bulgarca?",
+     "b": "майка ми"
+    },
+    {
+     "f": "'Gitmişti' Bulgarca?",
+     "b": "беше заминал (pluperfekt)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Аз ---- в София.",
+     "o": [
+      "живея",
+      "живееш",
+      "живее",
+      "живеем",
+      "живеят"
+     ],
+     "a": 0,
+     "e": "Özne аз (ben) birinci tekil kişidir: живея (jiveya) 'yaşıyorum'.",
+     "l": 1
+    },
+    {
+     "q": "Вчера ние ---- на кино.",
+     "o": [
+      "отиваме",
+      "ще отидем",
+      "отидоха",
+      "отиде",
+      "отидохме"
+     ],
+     "a": 4,
+     "e": "Вчера (dün) görülen geçmiş zaman (aorist) ister; özne ние (biz) olduğu için отидохме doğrudur.",
+     "l": 1
+    },
+    {
+     "q": "Утре аз ще ---- на море.",
+     "o": [
+      "отидох",
+      "отидоха",
+      "отида",
+      "отиде",
+      "отиваше"
+     ],
+     "a": 2,
+     "e": "Gelecek zaman ще + şimdiki zaman çekimiyle kurulur; аз ile ще отида 'gideceğim' olur.",
+     "l": 2
+    },
+    {
+     "q": "---- е на масата.",
+     "o": [
+      "Книгът",
+      "Книгото",
+      "Книгите",
+      "Книгия",
+      "Книгата"
+     ],
+     "a": 4,
+     "e": "Bulgarcada belirlilik tanımlığı isme sonek olarak eklenir; dişil книга → книгата. Книгите çoğuldur ve tekil е ile uyuşmaz.",
+     "l": 1
+    },
+    {
+     "q": "---- чете книга.",
+     "o": [
+      "Студента",
+      "Студентът",
+      "Студенто",
+      "Студентата",
+      "Студентите"
+     ],
+     "a": 1,
+     "e": "Eril tekil isim özne olduğunda tam tanımlık (-ът) alır: студентът. Kısa tanımlık (-а) özne dışındaki görevlerde kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "---- е още малко.",
+     "o": [
+      "Детата",
+      "Детето",
+      "Детът",
+      "Децата",
+      "Детя"
+     ],
+     "a": 1,
+     "e": "Nötr isimler -то tanımlığını alır: дете → детето. Децата çoğuldur.",
+     "l": 1
+    },
+    {
+     "q": "Искам да ---- български.",
+     "o": [
+      "научих",
+      "науча",
+      "учеше",
+      "научил",
+      "научихме"
+     ],
+     "a": 1,
+     "e": "Bulgarcada mastar yoktur; yerine да + şimdiki zaman çekimi kullanılır: искам да науча = öğrenmek istiyorum.",
+     "l": 2
+    },
+    {
+     "q": "Утре аз трябва да ---- рано.",
+     "o": [
+      "стана",
+      "станах",
+      "ставах",
+      "ставаше",
+      "станал"
+     ],
+     "a": 0,
+     "e": "трябва да yapısından sonra şimdiki zaman çekimi gelir; аз ile да стана 'kalkmam' olur.",
+     "l": 2
+    },
+    {
+     "q": "Иван е по-висок ---- Петър.",
+     "o": [
+      "с",
+      "на",
+      "за",
+      "от",
+      "в"
+     ],
+     "a": 3,
+     "e": "Karşılaştırma по- önekiyle yapılır, karşılaştırılan öğe от (-den) ile verilir.",
+     "l": 1
+    },
+    {
+     "q": "Мусала е ---- връх на Балканския полуостров.",
+     "o": [
+      "по-високият",
+      "най-високият",
+      "високата",
+      "най-висока",
+      "висок"
+     ],
+     "a": 1,
+     "e": "Üstünlük най- önekiyle yapılır; eril връх ile uyumlu, belirli biçim най-високият olur. Musala Balkan Yarımadası'nın en yüksek zirvesidir.",
+     "l": 3
+    },
+    {
+     "q": "Майка ---- е учителка.",
+     "o": [
+      "ме",
+      "мен",
+      "ми",
+      "мой",
+      "аз"
+     ],
+     "a": 2,
+     "e": "Akrabalık isimlerinde iyelik çoğunlukla kısa yönelme zamiriyle verilir: майка ми = annem.",
+     "l": 2
+    },
+    {
+     "q": "Книгата, ---- чета, е интересна.",
+     "o": [
+      "който",
+      "което",
+      "които",
+      "какво",
+      "която"
+     ],
+     "a": 4,
+     "e": "İlgi zamiri bağlandığı ismin cinsine uyar; книга dişil olduğundan която gelir.",
+     "l": 2
+    },
+    {
+     "q": "Не дойдох на урок, ---- бях болен.",
+     "o": [
+      "но",
+      "ако",
+      "обаче",
+      "защото",
+      "дали"
+     ],
+     "a": 3,
+     "e": "Sebep защото (zaştoto, çünkü) ile bildirilir.",
+     "l": 1
+    },
+    {
+     "q": "---- вали утре, ще останем вкъщи.",
+     "o": [
+      "Защото",
+      "Но",
+      "Че",
+      "Ако",
+      "Дали"
+     ],
+     "a": 3,
+     "e": "Koşul ако (ako, eğer) ile kurulur.",
+     "l": 1
+    },
+    {
+     "q": "Мисля, ---- утре ще вали.",
+     "o": [
+      "че",
+      "защото",
+      "ако",
+      "но",
+      "дали"
+     ],
+     "a": 0,
+     "e": "Düşünce fiillerinden sonra tümleç cümlesi че (çe, ki) ile bağlanır.",
+     "l": 2
+    },
+    {
+     "q": "---- отваряй прозореца, студено е!",
+     "o": [
+      "Не",
+      "Без",
+      "Нито",
+      "Нищо",
+      "Никой"
+     ],
+     "a": 0,
+     "e": "Olumsuz emir не + emir kipiyle kurulur: не отваряй = açma.",
+     "l": 2
+    },
+    {
+     "q": "Ние ---- студенти.",
+     "o": [
+      "сме",
+      "съм",
+      "са",
+      "си",
+      "сте"
+     ],
+     "a": 0,
+     "e": "съм (olmak) fiilinin birinci çoğul biçimi сме'dir.",
+     "l": 1
+    },
+    {
+     "q": "Когато бях дете, всеки ден ---- футбол.",
+     "o": [
+      "изиграх",
+      "играех",
+      "ще играя",
+      "играя",
+      "играй"
+     ],
+     "a": 1,
+     "e": "Geçmişte tekrarlanan alışkanlık (всеки ден) hikâye geçmişi (imperfekt) ile anlatılır: играех = oynardım.",
+     "l": 3
+    },
+    {
+     "q": "Никога не съм ---- в Япония.",
+     "o": [
+      "бях",
+      "съм",
+      "бъда",
+      "бил",
+      "беше"
+     ],
+     "a": 3,
+     "e": "Bulgarca perfekt съм + geçmiş zaman ortacıyla (-л) kurulur: не съм бил = bulunmadım, hiç gitmedim.",
+     "l": 3
+    },
+    {
+     "q": "Когато стигнах на гарата, влакът вече беше ----.",
+     "o": [
+      "замина",
+      "заминава",
+      "заминал",
+      "замине",
+      "заминаваше"
+     ],
+     "a": 2,
+     "e": "Pluperfekt (mişli geçmişin hikâyesi) бях/беше + -л ortacıyla kurulur: беше заминал = gitmişti.",
+     "l": 3
+    },
+    {
+     "q": "Видях Мария и ---- поздравих.",
+     "o": [
+      "го",
+      "ги",
+      "ѝ",
+      "му",
+      "я"
+     ],
+     "a": 4,
+     "e": "Dişil tekil düz nesneyi karşılayan kısa zamir я'dır; ѝ yönelme (dolaylı nesne) biçimidir.",
+     "l": 3
+    },
+    {
+     "q": "Иван дойде и аз ---- дадох книгата.",
+     "o": [
+      "го",
+      "я",
+      "ги",
+      "му",
+      "ѝ"
+     ],
+     "a": 3,
+     "e": "Dolaylı nesne (kime?) eril tekil kısa zamiri му'dur: дадох му книгата = ona kitabı verdim.",
+     "l": 3
+    },
+    {
+     "q": "Пътувам до работа ---- автобус.",
+     "o": [
+      "с",
+      "от",
+      "на",
+      "за",
+      "през"
+     ],
+     "a": 0,
+     "e": "Ulaşım aracı с (s, ile) edatıyla verilir: с автобус = otobüsle.",
+     "l": 1
+    },
+    {
+     "q": "Имам два ---- .",
+     "o": [
+      "моливи",
+      "молив",
+      "моливът",
+      "моливите",
+      "молива"
+     ],
+     "a": 4,
+     "e": "Kişi bildirmeyen eril isimler sayılardan sonra sayı biçimini (бройна форма, -а) alır: два молива.",
+     "l": 3
+    },
+    {
+     "q": "Утре аз няма да ---- на работа.",
+     "o": [
+      "отидох",
+      "отида",
+      "отиваше",
+      "отидоха",
+      "отидеш"
+     ],
+     "a": 1,
+     "e": "Olumsuz gelecek zaman няма да + şimdiki zaman çekimiyle kurulur; аз ile няма да отида.",
+     "l": 2
+    },
+    {
+     "q": "Морето днес е много ----.",
+     "o": [
+      "красив",
+      "красива",
+      "красиви",
+      "красиво",
+      "красивата"
+     ],
+     "a": 3,
+     "e": "Sıfat ismin cinsine uyar; море nötr olduğundan красиво gelir.",
+     "l": 1
+    },
+    {
+     "q": "Миналата година ние ---- в Гърция.",
+     "o": [
+      "сме",
+      "ще бъдем",
+      "са",
+      "бяхме",
+      "бяха"
+     ],
+     "a": 3,
+     "e": "Миналата година (geçen yıl) geçmiş zaman ister; ние ile бяхме 'idik, bulunduk' olur.",
+     "l": 2
+    },
+    {
+     "q": "---- играят в парка.",
+     "o": [
+      "Детето",
+      "Дете",
+      "Детенце",
+      "Децата",
+      "Детски"
+     ],
+     "a": 3,
+     "e": "Fiil играят üçüncü çoğul kişidir; özne de çoğul olmalıdır: децата = çocuklar.",
+     "l": 1
+    },
+    {
+     "q": "Говориш ---- български?",
+     "o": [
+      "не",
+      "да",
+      "че",
+      "що",
+      "ли"
+     ],
+     "a": 4,
+     "e": "Evet-hayır soruları ли soru edatıyla kurulur: Говориш ли български? = Bulgarca konuşuyor musun?",
+     "l": 1
+    },
+    {
+     "q": "Те ---- в библиотеката.",
+     "o": [
+      "е",
+      "са",
+      "съм",
+      "сме",
+      "си"
+     ],
+     "a": 1,
+     "e": "те (onlar) ile съм fiilinin üçüncü çoğul biçimi са kullanılır.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "bg_kelime",
+   "title": "Kelime bilgisi ve kalıp ifadeler",
+   "minutes": 6,
+   "summary": [
+    [
+     "YDS'de kelime",
+     "Bulgarca YDS/e-YDS çeviri ağırlıklıdır; kurum, devlet, toplum ve günlük yaşam kelimeleri ile Türkçeyle ortak ya da yanıltıcı kelimeler önemlidir."
+    ],
+    [
+     "Kurum ve yerler",
+     "болница hastane, летище havalimanı, университет üniversite, библиотека kütüphane, съд mahkeme, гара tren istasyonu, спирка durak, музей müze."
+    ],
+    [
+     "Devlet ve güvenlik",
+     "правителство hükümet, държава devlet, парламент meclis, закон kanun, избори seçimler, граница sınır, армия ordu, войник asker, полиция polis, сигурност güvenlik, престъпление suç, свидетел tanık."
+    ],
+    [
+     "Toplum ve ekonomi",
+     "мир barış (ayrıca dünya), война savaş, свобода özgürlük, икономика ekonomi, криза kriz, население nüfus, околна среда çevre, изследване araştırma, здраве sağlık."
+    ],
+    [
+     "Fiiller",
+     "решавам karar vermek, участвам katılmak, помагам yardım etmek, забравям unutmak, уча öğrenmek/ders çalışmak, започвам başlamak, свършвам bitirmek."
+    ],
+    [
+     "Sıfat ve zarflar",
+     "евтин ucuz, скъп pahalı, рано erken, късно geç, винаги her zaman, никога asla, още henüz/daha, веднага hemen, щастлив mutlu, тъжен üzgün."
+    ],
+    [
+     "Günlük kalıplar",
+     "Здравей(те) merhaba, Добро утро günaydın, Добър ден iyi günler, Благодаря teşekkürler, Моля lütfen/rica ederim, Извинете affedersiniz, Довиждане hoşça kalın. да evet, не hayır."
+    ],
+    [
+     "Günler",
+     "понеделник pazartesi, вторник salı, сряда çarşamba, четвъртък perşembe, петък cuma, събота cumartesi, неделя pazar (hafta: седмица)."
+    ]
+   ],
+   "mustKnow": [
+    "да = evet, не = hayır.",
+    "неделя 'pazar' demektir; hafta седмица'dır.",
+    "мир hem 'barış' hem 'dünya' anlamındadır.",
+    "правителство hükümet, държава devlet.",
+    "Моля hem 'lütfen' hem 'rica ederim'.",
+    "гара tren istasyonu, спирка duraktır."
+   ],
+   "haps": [
+    {
+     "f": "Bulgarca 'неделя' ne demek?",
+     "b": "Pazar (hafta: седмица).",
+     "hot": true
+    },
+    {
+     "f": "Bulgarca 'teşekkür ederim'?",
+     "b": "Благодаря",
+     "hot": true
+    },
+    {
+     "f": "Bulgarca 'havalimanı'?",
+     "b": "летище"
+    },
+    {
+     "f": "Bulgarca 'hükümet'?",
+     "b": "правителство"
+    },
+    {
+     "f": "Bulgarca 'sınır'?",
+     "b": "граница"
+    },
+    {
+     "f": "Bulgarca 'çevre (doğal çevre)'?",
+     "b": "околна среда"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bulgarca 'рано' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "erken",
+      "ucuz",
+      "nüfus",
+      "unutmak",
+      "çevre (doğal çevre)"
+     ],
+     "a": 0,
+     "e": "'рано' kelimesi Türkçede 'erken' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "'yardım etmek' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "свобода",
+      "рано",
+      "прозорец",
+      "летище",
+      "помагам"
+     ],
+     "a": 4,
+     "e": "'yardım etmek' kelimesinin Bulgarca karşılığı помагам olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'икономика' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ekonomi",
+      "mutlu",
+      "ordu",
+      "üzgün",
+      "hükümet"
+     ],
+     "a": 0,
+     "e": "'икономика' kelimesi Türkçede 'ekonomi' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "'ordu' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "армия",
+      "скъп",
+      "закон",
+      "война",
+      "помагам"
+     ],
+     "a": 0,
+     "e": "'ordu' kelimesinin Bulgarca karşılığı армия olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'винаги' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "her zaman",
+      "komşu",
+      "kanun, yasa",
+      "unutmak",
+      "mutlu"
+     ],
+     "a": 0,
+     "e": "'винаги' kelimesi Türkçede 'her zaman' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 1
+    },
+    {
+     "q": "'pencere' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "забравям",
+      "съд",
+      "престъпление",
+      "прозорец",
+      "винаги"
+     ],
+     "a": 3,
+     "e": "'pencere' kelimesinin Bulgarca karşılığı прозорец olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 1
+    },
+    {
+     "q": "Bulgarca 'околна среда' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "pahalı",
+      "üzgün",
+      "çevre (doğal çevre)",
+      "barış",
+      "havalimanı"
+     ],
+     "a": 2,
+     "e": "'околна среда' kelimesi Türkçede 'çevre (doğal çevre)' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 3
+    },
+    {
+     "q": "'komşu' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "късно",
+      "съсед",
+      "университет",
+      "съд",
+      "население"
+     ],
+     "a": 1,
+     "e": "'komşu' kelimesinin Bulgarca karşılığı съсед olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 1
+    },
+    {
+     "q": "Bulgarca 'свобода' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "havalimanı",
+      "geç",
+      "özgürlük",
+      "savaş",
+      "çevre (doğal çevre)"
+     ],
+     "a": 2,
+     "e": "'свобода' kelimesi Türkçede 'özgürlük' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "'hükümet' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "винаги",
+      "мир",
+      "помагам",
+      "съд",
+      "правителство"
+     ],
+     "a": 4,
+     "e": "'hükümet' kelimesinin Bulgarca karşılığı правителство olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'летище' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "üniversite",
+      "sağlık",
+      "havalimanı",
+      "güvenlik",
+      "pahalı"
+     ],
+     "a": 2,
+     "e": "'летище' kelimesi Türkçede 'havalimanı' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 1
+    },
+    {
+     "q": "'pahalı' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "университет",
+      "закон",
+      "скъп",
+      "болница",
+      "население"
+     ],
+     "a": 2,
+     "e": "'pahalı' kelimesinin Bulgarca karşılığı скъп olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'библиотека' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "savaş",
+      "kütüphane",
+      "mutlu",
+      "kanun, yasa",
+      "özgürlük"
+     ],
+     "a": 1,
+     "e": "'библиотека' kelimesi Türkçede 'kütüphane' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 1
+    },
+    {
+     "q": "'asla, hiçbir zaman' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "късно",
+      "съд",
+      "никога",
+      "война",
+      "свобода"
+     ],
+     "a": 2,
+     "e": "'asla, hiçbir zaman' kelimesinin Bulgarca karşılığı никога olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'болница' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "karar vermek",
+      "suç",
+      "güvenlik",
+      "sağlık",
+      "hastane"
+     ],
+     "a": 4,
+     "e": "'болница' kelimesi Türkçede 'hastane' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 1
+    },
+    {
+     "q": "'sağlık' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "свобода",
+      "помагам",
+      "тъжен",
+      "изследване",
+      "здраве"
+     ],
+     "a": 4,
+     "e": "'sağlık' kelimesinin Bulgarca karşılığı здраве olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'война' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "pencere",
+      "ucuz",
+      "unutmak",
+      "çevre (doğal çevre)",
+      "savaş"
+     ],
+     "a": 4,
+     "e": "'война' kelimesi Türkçede 'savaş' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 1
+    },
+    {
+     "q": "'ucuz' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "правителство",
+      "участвам",
+      "война",
+      "евтин",
+      "околна среда"
+     ],
+     "a": 3,
+     "e": "'ucuz' kelimesinin Bulgarca karşılığı евтин olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'решавам' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "hükümet",
+      "karar vermek",
+      "çevre (doğal çevre)",
+      "pahalı",
+      "kütüphane"
+     ],
+     "a": 1,
+     "e": "'решавам' kelimesi Türkçede 'karar vermek' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 3
+    },
+    {
+     "q": "'seçimler' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "летище",
+      "съд",
+      "избори",
+      "библиотека",
+      "изследване"
+     ],
+     "a": 2,
+     "e": "'seçimler' kelimesinin Bulgarca karşılığı избори olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'щастлив' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "mutlu",
+      "güvenlik",
+      "kütüphane",
+      "sağlık",
+      "her zaman"
+     ],
+     "a": 0,
+     "e": "'щастлив' kelimesi Türkçede 'mutlu' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 1
+    },
+    {
+     "q": "'araştırma' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "къща",
+      "правителство",
+      "свобода",
+      "изследване",
+      "околна среда"
+     ],
+     "a": 3,
+     "e": "'araştırma' kelimesinin Bulgarca karşılığı изследване olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 3
+    },
+    {
+     "q": "Bulgarca 'граница' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "barış",
+      "mahkeme",
+      "sınır",
+      "nüfus",
+      "mutlu"
+     ],
+     "a": 2,
+     "e": "'граница' kelimesi Türkçede 'sınır' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "'mahkeme' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "съд",
+      "свидетел",
+      "икономика",
+      "закон",
+      "рано"
+     ],
+     "a": 0,
+     "e": "'mahkeme' kelimesinin Bulgarca karşılığı съд olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 3
+    },
+    {
+     "q": "Bulgarca 'да' kelimesinin Türkçe anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "evet",
+      "hayır",
+      "belki",
+      "tamam",
+      "lütfen"
+     ],
+     "a": 0,
+     "e": "да (da) 'evet', не (ne) 'hayır' demektir.",
+     "l": 1
+    },
+    {
+     "q": "'Teşekkür ederim' ifadesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Моля",
+      "Извинете",
+      "Довиждане",
+      "Добро утро",
+      "Благодаря"
+     ],
+     "a": 4,
+     "e": "Благодаря (blagodarya) 'teşekkür ederim' demektir; Моля lütfen/rica ederim, Извинете affedersiniz anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Bulgarca 'Добър ден' ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "İyi geceler",
+      "Günaydın",
+      "İyi günler",
+      "Güle güle",
+      "Afiyet olsun"
+     ],
+     "a": 2,
+     "e": "Добър ден (dobır den) 'iyi günler' demektir; günaydın Добро утро'dur.",
+     "l": 1
+    },
+    {
+     "q": "'Pazartesi' gününün Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "понеделник",
+      "неделя",
+      "вторник",
+      "петък",
+      "събота"
+     ],
+     "a": 0,
+     "e": "понеделник pazartesidir; неделя 'pazar' demektir (hafta седмица'dır).",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'голям' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "малък",
+      "висок",
+      "нов",
+      "красив",
+      "евтин"
+     ],
+     "a": 0,
+     "e": "голям 'büyük', малък 'küçük' demektir.",
+     "l": 1
+    },
+    {
+     "q": "Bulgarca 'Довиждане' ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Merhaba",
+      "Teşekkürler",
+      "Lütfen",
+      "Hoşça kalın",
+      "Özür dilerim"
+     ],
+     "a": 3,
+     "e": "Довиждане (dovijdane) ayrılırken söylenir: 'hoşça kalın, görüşmek üzere'.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "bg_ceviri",
+   "title": "Çeviri: Türkçe ↔ Bulgarca",
+   "minutes": 6,
+   "summary": [
+    [
+     "Soru tipi",
+     "YDS'de Bulgarca bölümün önemli kısmı Türkçeden Bulgarcaya ve Bulgarcadan Türkçeye 'en uygun çeviri' sorularıdır. Doğru seçenek anlamı eksiksiz ve fazlasız aktarır."
+    ],
+    [
+     "Fiile bak",
+     "Kişi eki fiil sonundadır (отидох/отидохме/отидоха). Zaman göstergeleri: ще (gelecek), няма да (olumsuz gelecek), съм + -л (perfekt), бях + -л (pluperfekt), не (olumsuzluk)."
+    ],
+    [
+     "Görünüş (aspect)",
+     "Bulgarca fiillerin tamamlanmış (науча, стана) ve tamamlanmamış (уча, ставам) çiftleri vardır. Alışkanlık ve süreklilik tamamlanmamış biçimle, geçmişte imperfektle verilir: пишеше (yazardı)."
+    ],
+    [
+     "Kişi ve yön",
+     "Kısa zamirler kimin kime ne yaptığını gösterir: ми помага (bana yardım ediyor), помагам му (ona yardım ediyorum). Dönüşlü iyelik си: с приятелите си = (kendi) arkadaşlarımla."
+    ],
+    [
+     "Zaman ifadeleri",
+     "вчера dün, снощи dün gece/akşam, утре yarın, миналата година geçen yıl, догодина seneye, още не henüz değil, никога asla, всеки ден her gün, преди да -meden önce, след като -dikten sonra."
+    ],
+    [
+     "Kip ve gereklilik",
+     "трябва да -meli, не трябва да -memeli, мога да -ebilmek, Бихте ли...? kibar rica. Emir: затворете; olumsuz emir: не пушете."
+    ],
+    [
+     "Strateji",
+     "Seçenekleri karşılaştır, değişen tek öğeyi (zaman, kişi, olumsuzluk, sayı, nesne) bul ve kaynak cümleyle eşleştir."
+    ]
+   ],
+   "mustKnow": [
+    "Fiil sonu kişiyi gösterir; önce zaman ve kişiyi kontrol et.",
+    "Alışkanlık bildiren geçmiş imperfektle verilir: пишеше.",
+    "още не съм + -л = henüz ...medim.",
+    "преди да = -meden önce; след като = -dikten sonra.",
+    "Dönüşlü iyelik си öznenin kendisine aittir.",
+    "Çeldiriciler genellikle tek bir öğeyi değiştirir."
+   ],
+   "haps": [
+    {
+     "f": "'Hiç yurt dışına gittin mi?' Bulgarca?",
+     "b": "Бил ли си някога в чужбина?",
+     "hot": true
+    },
+    {
+     "f": "'Burada sigara içmeyin' Bulgarca?",
+     "b": "Не пушете тук."
+    },
+    {
+     "f": "'Seneye' Bulgarca?",
+     "b": "догодина"
+    },
+    {
+     "f": "'Kibarca: Pencereyi kapatır mısınız?' Bulgarca?",
+     "b": "Бихте ли затворили прозореца?"
+    },
+    {
+     "f": "'Henüz göndermedim' Bulgarca?",
+     "b": "Още не съм изпратил."
+    },
+    {
+     "f": "'Kaza nedeniyle' Bulgarca?",
+     "b": "заради катастрофата"
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"Dün akşam arkadaşlarımla sinemaya gittim.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Утре вечер ще отида на кино с приятелите си.",
+      "Снощи отидох на кино с приятелите си.",
+      "Снощи приятелите ми отидоха на кино.",
+      "Снощи не отидох на кино с приятелите си.",
+      "Всяка вечер ходя на кино с приятелите си."
+     ],
+     "a": 1,
+     "e": "Doğru çeviri: Снощи отидох на кино с приятелите си. Zaman (dün akşam, geçmiş), kişi (ben) ve olumluluk birlikte korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Тази книга е по-интересна от онази книга.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu kitap o kitap kadar ilginç değil.",
+      "Bu kitap en ilginç kitap.",
+      "Bu kitap o kitaptan daha ilginç.",
+      "O kitap bu kitaptan daha ilginç.",
+      "Bu kitap ilginç değil."
+     ],
+     "a": 2,
+     "e": "Cümlenin anlamı: 'Bu kitap o kitaptan daha ilginç.' Karşılaştırma yönü (bu > o) ve üstünlük derecesi (daha, en değil) doğru aktarılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Kardeşim bir hastanede doktor olarak çalışıyor.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Брат ми работи като медицински брат в една болница.",
+      "Брат ми работи като лекар в една болница.",
+      "Брат ми работи като учител в едно училище.",
+      "Брат ми работеше като лекар в една болница.",
+      "Баща ми работи като лекар в една болница."
+     ],
+     "a": 1,
+     "e": "Doğru çeviri: Брат ми работи като лекар в една болница. Meslek (doktor), yer (hastane), kişi (kardeşim) ve şimdiki zaman birlikte korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Ако утре вали, ще останем вкъщи.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yarın yağmur yağarsa evde kalacağız.",
+      "Yarın yağmur yağmazsa evde kalacağız.",
+      "Dün yağmur yağdığı için evde kaldık.",
+      "Yarın yağmur yağsa bile dışarı çıkacağız.",
+      "Yarın yağmur yağarsa parka gideceğiz."
+     ],
+     "a": 0,
+     "e": "Cümlenin anlamı: 'Yarın yağmur yağarsa evde kalacağız.' Olumlu koşul (yağarsa) ve sonuç (evde kalmak) birlikte verilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "\"Türkçe öğrenmek istiyorum çünkü Türkiye'de çalışmak istiyorum.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Уча турски, защото работя в Турция.",
+      "Искам да науча турски, защото искам да работя в Турция.",
+      "Не искам да уча турски, защото няма да работя в Турция.",
+      "Научих турски, за да работя в Турция.",
+      "Трябва да науча турски, защото живея в Турция."
+     ],
+     "a": 1,
+     "e": "Doğru çeviri: Искам да науча турски, защото искам да работя в Турция. Her iki yan cümlede de 'istemek' kipi ve 'çünkü' ile kurulan sebep ilişkisi korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Бихте ли затворили прозореца? Много е студено.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Pencereyi açar mısınız? Çok sıcak.",
+      "Pencereyi kapattınız mı? Çok soğuktu.",
+      "Pencereyi kapatmayın, çok sıcak.",
+      "Pencereyi kapatır mısınız? Çok soğuk.",
+      "Kapıyı kapatır mısınız? Çok gürültülü."
+     ],
+     "a": 3,
+     "e": "Cümlenin anlamı: 'Pencereyi kapatır mısınız? Çok soğuk.' Kibar rica (kapatır mısınız), nesne (pencere) ve gerekçe (soğuk) birlikte verilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "\"Polis olay yerine hemen ulaştı.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Полицията пристигна късно на местопроизшествието.",
+      "Линейката веднага пристигна на местопроизшествието.",
+      "Полицията веднага ще пристигне на местопроизшествието.",
+      "Полицията веднага пристигна на местопроизшествието.",
+      "Полицията не успя да пристигне на местопроизшествието."
+     ],
+     "a": 3,
+     "e": "Doğru çeviri: Полицията веднага пристигна на местопроизшествието. Özne (polis), zarf (hemen) ve geçmiş zaman birlikte korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"В този град живеят около два милиона души.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu şehirde yaklaşık iki bin kişi yaşıyor.",
+      "Bu ülkede yaklaşık iki milyon kişi yaşıyor.",
+      "Bu şehirde iki milyondan fazla kişi yaşıyordu.",
+      "Bu şehirde yaklaşık yirmi milyon kişi yaşıyor.",
+      "Bu şehirde yaklaşık iki milyon kişi yaşıyor."
+     ],
+     "a": 4,
+     "e": "Cümlenin anlamı: 'Bu şehirde yaklaşık iki milyon kişi yaşıyor.' Sayı (iki milyon), yer (şehir), 'yaklaşık' ve şimdiki zaman korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Hiç yurt dışına gittin mi?\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Искал ли си някога да отидеш в чужбина?",
+      "Утре ще отидеш ли в чужбина?",
+      "Бил ли си някога в чужбина?",
+      "Никога не съм бил в чужбина.",
+      "Защо отиде в чужбина?"
+     ],
+     "a": 2,
+     "e": "Doğru çeviri: Бил ли си някога в чужбина? 'Hiç ... mi?' deneyim sorusudur; soru yapısı ve kişi (sen) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Срещата ще започне в три часа.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Toplantı saat üçte bitti.",
+      "Toplantı saat üçte başladı.",
+      "Toplantı saat dörtte başlayacak.",
+      "Toplantı saat üçte başlayacak.",
+      "Ders saat üçte başlayacak."
+     ],
+     "a": 3,
+     "e": "Cümlenin anlamı: 'Toplantı saat üçte başlayacak.' Fiil (başlamak), gelecek zaman ve saat (üç) birlikte korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Askerler sınırı gece gündüz koruyor.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Войниците пазят границата само нощем.",
+      "Полицаите пазят града денем и нощем.",
+      "Войниците пазят границата денем и нощем.",
+      "Войниците не искат да пазят границата.",
+      "Войниците преминаха границата."
+     ],
+     "a": 2,
+     "e": "Doğru çeviri: Войниците пазят границата денем и нощем. Özne (askerler), nesne (sınır), fiil (korumak) ve 'gece gündüz' ifadesi korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Майка ми ми пишеше писмо всеки ден.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Annem bana dün bir mektup yazdı.",
+      "Ben anneme her gün mektup yazarım.",
+      "Annem bana hiç mektup yazmadı.",
+      "Annem bana her gün mektup yazardı.",
+      "Annem bana her gün telefon ederdi."
+     ],
+     "a": 3,
+     "e": "Cümlenin anlamı: 'Annem bana her gün mektup yazardı.' Geçmişte alışkanlık bildiren '-ardı' yapısı ve özne-alıcı ilişkisi (annem → bana) korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu ilacı günde iki kez içmelisiniz.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Трябва да пиете това лекарство два пъти на ден.",
+      "Трябва да пиете това лекарство веднъж на ден.",
+      "Не трябва да пиете това лекарство.",
+      "Пихте това лекарство два пъти на ден.",
+      "Трябва да пиете това лекарство два пъти седмично."
+     ],
+     "a": 0,
+     "e": "Doğru çeviri: Трябва да пиете това лекарство два пъти на ден. Gereklilik kipi (-meli) ve sıklık (günde iki kez) birlikte korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Автобусната спирка не е далеч оттук.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Otobüs durağı buradan çok uzak.",
+      "Otobüs durağı buradan uzak değil.",
+      "Tren istasyonu buradan uzak değil.",
+      "Otobüs durağı nerede?",
+      "Otobüs durağı buraya yakın mı?"
+     ],
+     "a": 1,
+     "e": "Cümlenin anlamı: 'Otobüs durağı buradan uzak değil.' Olumsuz yüklem (uzak değil) ve yer (otobüs durağı) doğru aktarılmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Kardeşim benden üç yaş büyük.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Брат ми е с три години по-малък от мен.",
+      "Аз съм с три години по-голям от брат си.",
+      "Брат ми е много по-висок от мен.",
+      "Брат ми е на тридесет години.",
+      "Брат ми е с три години по-голям от мен."
+     ],
+     "a": 4,
+     "e": "Doğru çeviri: Брат ми е с три години по-голям от мен. Karşılaştırmanın yönü (kardeşim > ben) ve fark (üç yaş) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Правителството подготви нов закон.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hükümet yeni bir yasa hazırlayacak.",
+      "Meclis yeni yasayı kabul etmedi.",
+      "Hükümet eski yasayı değiştirdi.",
+      "Halk yeni yasayı protesto etti.",
+      "Hükümet yeni bir yasa hazırladı."
+     ],
+     "a": 4,
+     "e": "Cümlenin anlamı: 'Hükümet yeni bir yasa hazırladı.' Özne (hükümet), nesne (yeni yasa) ve geçmiş zaman korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Çocuklar bahçede oynarken biz kahve içtik.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Докато децата играеха в градината, ние пихме чай.",
+      "Докато ние играехме в градината, децата пиха кафе.",
+      "Децата играят в градината, а ние пием кафе.",
+      "Децата не играха в градината.",
+      "Докато децата играеха в градината, ние пихме кафе."
+     ],
+     "a": 4,
+     "e": "Doğru çeviri: Докато децата играеха в градината, ние пихме кафе. Eş zamanlılık (-ken), kim ne yaptı (çocuklar oynuyor, biz içiyoruz) ve geçmiş zaman korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Моля, не пушете тук.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Lütfen burada sigara için.",
+      "Burada sigara içebilirsiniz.",
+      "Lütfen burada sigara içmeyin.",
+      "Lütfen burada yemek yemeyin.",
+      "Burada sigara içtiniz mi?"
+     ],
+     "a": 2,
+     "e": "Cümlenin anlamı: 'Lütfen burada sigara içmeyin.' Olumsuz emir (içmeyin) ve eylem (sigara içmek) korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Doğru cevabı bilmiyorum.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Знам верния отговор.",
+      "Той не знаеше верния отговор.",
+      "Не знам верния отговор.",
+      "Знам грешния отговор.",
+      "Не разбрах въпроса."
+     ],
+     "a": 2,
+     "e": "Doğru çeviri: Не знам верния отговор. Olumsuzluk, kişi (ben), şimdiki zaman ve 'doğru' sıfatı korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Как мога да стигна до гарата?\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tren istasyonu nerede?",
+      "Tren istasyonuna nasıl gidebilirim?",
+      "Tren istasyonuna ne zaman gideceksin?",
+      "Havalimanına nasıl gidebilirim?",
+      "Tren istasyonuna neden gittin?"
+     ],
+     "a": 1,
+     "e": "Cümlenin anlamı: 'Tren istasyonuna nasıl gidebilirim?' Soru sözcüğü (nasıl), yeterlilik (-ebilir) ve hedef (tren istasyonu) korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Geçen yıl üniversiteden mezun oldum.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Догодина ще завърша университет.",
+      "Миналата година започнах университет.",
+      "Сестра ми завърши университет миналата година.",
+      "Миналата година завърших университет.",
+      "Миналата година завърших гимназия."
+     ],
+     "a": 3,
+     "e": "Doğru çeviri: Миналата година завърших университет. Zaman (geçen yıl), kişi (ben), eylem (mezun olmak) ve okul (üniversite) korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Не е много трудно да се реши тази задача.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu soruyu çözmek çok zor.",
+      "Bu soruyu çözemedim.",
+      "Bu soruyu kim çözdü?",
+      "Bu soru kolay değil.",
+      "Bu soruyu çözmek çok zor değil."
+     ],
+     "a": 4,
+     "e": "Cümlenin anlamı: 'Bu soruyu çözmek çok zor değil.' Olumsuz yargı (zor değil) ve konu (soruyu çözmek) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Kış aylarında burada çok kar yağar.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "През летните месеци тук вали много дъжд.",
+      "През зимните месеци тук никога не вали сняг.",
+      "Миналата зима тук валя много сняг.",
+      "През зимните месеци тук е много горещо.",
+      "През зимните месеци тук вали много сняг."
+     ],
+     "a": 4,
+     "e": "Doğru çeviri: През зимните месеци тук вали много сняг. Geniş zaman (genel durum), mevsim (kış) ve olay (çok kar) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"След вечеря гледахме телевизия.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Akşam yemeğinden önce televizyon izledik.",
+      "Akşam yemeğinden sonra kitap okuduk.",
+      "Akşam yemeğinden sonra televizyon izleyeceğiz.",
+      "Akşam yemeğinden sonra televizyon izledik.",
+      "Akşam yemeği yerken televizyon izledik."
+     ],
+     "a": 3,
+     "e": "Cümlenin anlamı: 'Akşam yemeğinden sonra televizyon izledik.' Zaman ilişkisi (sonra), eylem (televizyon izlemek) ve geçmiş zaman korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Bana yardım edebilir misin?\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Мога ли да ти помогна?",
+      "Можеш ли да ми помогнеш?",
+      "Той помогна ли ми?",
+      "Не искаш ли да ми помогнеш?",
+      "Можеш ли да му помогнеш?"
+     ],
+     "a": 1,
+     "e": "Doğru çeviri: Можеш ли да ми помогнеш? Yardım eden (sen) ve yardım alan (ben) doğru verilmeli, yeterlilik sorusu korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Още не съм изпратил писмото.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mektubu dün gönderdim.",
+      "Mektubu henüz göndermedim.",
+      "Mektubu yarın göndereceğim.",
+      "Mektubu kim gönderdi?",
+      "Mektubu henüz almadım."
+     ],
+     "a": 1,
+     "e": "Cümlenin anlamı: 'Mektubu henüz göndermedim.' 'Henüz ... -medim' anlamı (eylem şimdiye dek gerçekleşmedi) ve fiil (göndermek) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Sağlık her şeyden önemlidir.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Парите са по-важни от всичко.",
+      "Здравето не е важно.",
+      "За здравето е нужно да се спортува.",
+      "Здравето е по-важно от всичко.",
+      "Образованието е по-важно от всичко."
+     ],
+     "a": 3,
+     "e": "Doğru çeviri: Здравето е по-важно от всичко. Özne (sağlık) ve 'her şeyden önemli' karşılaştırması korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"След като свършиш домашното си, можеш да излезеш.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ödevini bitirdin mi?",
+      "Dışarı çıktıktan sonra ödevini bitirebilirsin.",
+      "Ödevini bitirmeden önce dışarı çıktın.",
+      "Ödevini bitirdikten sonra dışarı çıkabilirsin.",
+      "Ödevini bitirdikten sonra uyuyabilirsin."
+     ],
+     "a": 3,
+     "e": "Cümlenin anlamı: 'Ödevini bitirdikten sonra dışarı çıkabilirsin.' Olayların sırası (önce ödev, sonra dışarı) ve izin anlamı (-ebilirsin) korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu ülkede seçimler beş yılda bir yapılır.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "В тази страна изборите се провеждат на всеки четири години.",
+      "В тази страна изборите се проведоха миналата година.",
+      "В тази страна изборите се провеждат на всеки пет години.",
+      "В тази страна не се провеждат избори.",
+      "В тази страна изборите ще се проведат след пет години."
+     ],
+     "a": 2,
+     "e": "Doğru çeviri: В тази страна изборите се провеждат на всеки пет години. Sıklık (beş yılda bir), edilgen yapı ve geniş zaman korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Брат ми много обича да играе футбол.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kardeşim futbol oynamayı hiç sevmez.",
+      "Kardeşim futbol oynamayı çok sever.",
+      "Kardeşim futbol izlemeyi çok sever.",
+      "Ben futbol oynamayı çok severim.",
+      "Kardeşim basketbol oynamayı çok sever."
+     ],
+     "a": 1,
+     "e": "Cümlenin anlamı: 'Kardeşim futbol oynamayı çok sever.' Özne (kardeşim), eylem (oynamak), spor (futbol) ve olumlu yargı korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Sabahları erken kalkarım.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Сутрин ставам късно.",
+      "Утре сутрин ще стана рано.",
+      "Сутрин ставам рано.",
+      "Тази сутрин станах рано.",
+      "Вечер си лягам рано."
+     ],
+     "a": 2,
+     "e": "Doğru çeviri: Сутрин ставам рано. Alışkanlık (geniş zaman), 'sabahları' ve 'erken' korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Икономическата криза засегна много хора.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ekonomik kriz birçok insanı etkiledi.",
+      "Ekonomik kriz az sayıda insanı etkiledi.",
+      "Ekonomik kriz hiç kimseyi etkilemedi.",
+      "Ekonomik kriz birçok insanı etkileyecek.",
+      "Savaş birçok insanı etkiledi."
+     ],
+     "a": 0,
+     "e": "Cümlenin anlamı: 'Ekonomik kriz birçok insanı etkiledi.' Özne (ekonomik kriz), nicelik (birçok) ve geçmiş zaman korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Benimle gelmek ister misin?\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Искам да дойда с теб.",
+      "Дойде ли с мен?",
+      "Искаш ли да дойдеш с него?",
+      "Не искаш ли да дойдеш с мен?",
+      "Искаш ли да дойдеш с мен?"
+     ],
+     "a": 4,
+     "e": "Doğru çeviri: Искаш ли да дойдеш с мен? Olumlu soru, kişi (sen) ve 'benimle' korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Препоръчвам ви да прочетете тази книга.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu kitabı okumanızı tavsiye ederim.",
+      "Bu kitabı okumanızı tavsiye etmem.",
+      "Bu kitabı okudunuz mu?",
+      "Bu filmi izlemenizi tavsiye ederim.",
+      "Bu kitabı okumak istiyorum."
+     ],
+     "a": 0,
+     "e": "Cümlenin anlamı: 'Bu kitabı okumanızı tavsiye ederim.' Tavsiye eylemi, olumluluk ve nesne (bu kitap) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Hava kararmadan eve dönmeliyiz.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Прибрахме се вкъщи, след като се стъмни.",
+      "Трябва да се приберем вкъщи, преди да се стъмни.",
+      "Прибрахме се вкъщи, преди да се стъмни.",
+      "Когато се стъмни, няма да се приберем вкъщи.",
+      "Трябва да отидем на училище, преди да се стъмни."
+     ],
+     "a": 1,
+     "e": "Doğru çeviri: Трябва да се приберем вкъщи, преди да се стъмни. Gereklilik (-meli), zaman ilişkisi (kararmadan = karanlık olmadan önce) ve hedef (ev) korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Пътят беше затворен заради катастрофата.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kaza nedeniyle yol kapatıldı.",
+      "Kaza nedeniyle yol açıldı.",
+      "Kar nedeniyle yol kapatıldı.",
+      "Kazaya rağmen yol açık kaldı.",
+      "Kaza nedeniyle yol kapatılacak."
+     ],
+     "a": 0,
+     "e": "Cümlenin anlamı: 'Kaza nedeniyle yol kapatıldı.' Sebep (kaza), sonuç (yolun kapanması) ve geçmiş zaman korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Çevreyi korumak hepimizin görevidir.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Опазването на околната среда е задължение само на държавата.",
+      "Опазването на околната среда не е задължение на никого.",
+      "Опазването на историята е задължение на всички нас.",
+      "Замърсяването на околната среда е престъпление.",
+      "Опазването на околната среда е задължение на всички нас."
+     ],
+     "a": 4,
+     "e": "Doğru çeviri: Опазването на околната среда е задължение на всички нас. Konu (çevreyi korumak) ve sorumlu (hepimiz) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Спях, когато телефонът ми звънна.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Telefonum çaldığında uyandım.",
+      "Telefonum çaldığında uyuyordum.",
+      "Telefonum çalınca uyumaya devam ettim.",
+      "Telefonum çaldığında yemek yiyordum.",
+      "Telefonun çaldığında uyuyordun."
+     ],
+     "a": 1,
+     "e": "Cümlenin anlamı: 'Telefonum çaldığında uyuyordum.' Süren geçmiş eylem (uyuyordum) ile anlık olay (telefon çaldı) ilişkisi ve kişi korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Komşumuz bize her zaman yardım eder.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Съседът ни никога не ни помага.",
+      "Ние винаги помагаме на съседа си.",
+      "Съседът ни винаги ни помага.",
+      "Съседът ни ни помогна вчера.",
+      "Съседът ни понякога ни помага."
+     ],
+     "a": 2,
+     "e": "Doğru çeviri: Съседът ни винаги ни помага. Yardım eden (komşumuz), yardım alan (biz) ve sıklık (her zaman) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Влизането в този музей е безплатно.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu müzeyi ziyaret etmek çok pahalıdır.",
+      "Bu müze pazartesileri kapalıdır.",
+      "Bu müzeyi ziyaret etmek ücretsizdir.",
+      "Bu müzeyi ziyaret etmek yasaktır.",
+      "Bu müzeyi geçen yıl ziyaret ettik."
+     ],
+     "a": 2,
+     "e": "Cümlenin anlamı: 'Bu müzeyi ziyaret etmek ücretsizdir.' Temel bilgi (ziyaretin ücretsiz olması) doğru aktarılmalıdır.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}

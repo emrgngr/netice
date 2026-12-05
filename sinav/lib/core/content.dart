@@ -87,7 +87,7 @@ class Content {
   static const groups = ['Kamu', 'Dil', 'Lisansüstü', 'Üniversite', 'Lise', 'Sürücü', 'Sağlık', 'Güvenlik'];
 
   /// Yazımı süren dersler: katalogda geçebilir, içerik gelene kadar atlanır.
-  static const pendingSubjectIds = {'farsca', 'yunanca', 'bulgarca', 'cince', 'korece', 'hollandaca'};
+  static const pendingSubjectIds = <String>{};
 
   static const _kpss = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik'];
   static const _yds = ['grammar', 'vocabulary', 'reading'];

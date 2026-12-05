@@ -1,0 +1,1526 @@
+{
+ "id": "hollandaca",
+ "name": "Hollandaca",
+ "color": "0xFFF97316",
+ "topics": [
+  {
+   "id": "nl_gramer",
+   "title": "Temel dil bilgisi",
+   "summary": [
+    [
+     "Artikeller",
+     "Hollandacada iki belirli artikel vardır: de (eril-dişil ortak cins ve bütün çoğullar) ve het (nötr). Belirsiz artikel een'dir. -je ile biten küçültme isimleri her zaman het alır: het meisje, het huisje."
+    ],
+    [
+     "Sıfat çekimi",
+     "İsimden önceki sıfat genellikle -e alır: de grote man, het grote huis, een grote man. Tek istisna: een/geen/geen artikel + tekil het-sözcüğü → ek yok: een groot huis. Yüklem sıfatı ek almaz: het huis is groot."
+    ],
+    [
+     "Fiil çekimi",
+     "Şimdiki zaman: ik werk, jij/u/hij werkt, wij/jullie/zij werken. jij özneden sonra gelirse -t düşer: werk jij? Geçmiş: zayıf fiiller -te/-de alır ('t kofschip kuralı: kök t,k,f,s,ch,p ile bitiyorsa -te): werkte, speelde."
+    ],
+    [
+     "Perfectum",
+     "hebben/zijn + geçmiş ortacı (ge-…-t/-d): ik heb gewerkt, ik heb gespeeld. Yer ya da durum değişikliği bildiren fiiller (gaan, komen, worden, blijven) zijn alır: ik ben gegaan. Düzensizler: gelezen, gegeten, gekomen."
+    ],
+    [
+     "Sözcük dizimi",
+     "Ana cümlede çekimli fiil ikinci sıradadır (V2): Gisteren heb ik gewerkt. Yan cümlede (omdat, dat, als, terwijl) çekimli fiil sona gider: …omdat ik ziek ben. Modal fiil + mastar: Ik moet om zeven uur opstaan."
+    ],
+    [
+     "Ayrılabilen fiiller",
+     "opbellen, opstaan, meenemen gibi fiillerde ön ek ana cümlede sona gider: Ik bel je op. Ortaçta ge araya girer: opgebeld, opgestaan."
+    ],
+    [
+     "Olumsuzluk",
+     "geen: belirsiz artikelli ya da artikelsiz isim (Ik heb geen auto). niet: fiil, sıfat ve belirli nesne (Ik begrijp het niet)."
+    ],
+    [
+     "Zamirler ve ilgi",
+     "Nesne: mij/me, jou/je, hem, haar, ons, jullie, hen/ze. İyelik ons (het-sözcüğü) / onze (de-sözcüğü ve çoğul). İlgi zamiri: de-sözcüğü → die, het-sözcüğü → dat."
+    ],
+    [
+     "Edilgen ve edatlar",
+     "Edilgen worden + ortaç: Het huis wordt gebouwd. Edatlar: om negen uur, op maandag, in 1995, van maandag tot vrijdag."
+    ]
+   ],
+   "mustKnow": [
+    "-je ile biten küçültmeler het alır.",
+    "een + het-sözcüğü önünde sıfat eksiz: een groot huis.",
+    "jij devrik olunca -t düşer: Ga jij?",
+    "gaan, komen, blijven perfectum'da zijn alır.",
+    "Yan cümlede çekimli fiil sona gider.",
+    "geen isim, niet fiil/sıfat olumsuzlar.",
+    "die de-sözcükleri, dat het-sözcükleri için ilgi zamiridir.",
+    "Edilgen: worden + ortaç."
+   ],
+   "haps": [
+    {
+     "f": "Küçültme isimleri hangi artikeli alır?",
+     "b": "Her zaman het: het meisje."
+    },
+    {
+     "f": "'t kofschip kuralı ne işe yarar?",
+     "b": "Kökü t,k,f,s,ch,p ile biten zayıf fiiller -te/-t alır: werkte, gewerkt."
+    },
+    {
+     "f": "gaan perfectum'da hangi yardımcı fiili alır?",
+     "b": "zijn: ik ben gegaan."
+    },
+    {
+     "f": "'Bizim ev' / 'bizim araba'?",
+     "b": "ons huis / onze auto."
+    },
+    {
+     "f": "omdat'tan sonra fiil nereye gider?",
+     "b": "Cümle sonuna."
+    },
+    {
+     "f": "Edilgen yardımcı fiil?",
+     "b": "worden: wordt gebouwd."
+    }
+   ],
+   "minutes": 6,
+   "questions": [
+    {
+     "q": "___ huis is groot.",
+     "o": [
+      "Het",
+      "De",
+      "Den",
+      "Der",
+      "Des"
+     ],
+     "a": 0,
+     "e": "huis bir het-sözcüğüdür: het huis.",
+     "l": 1
+    },
+    {
+     "q": "___ man leest een krant.",
+     "o": [
+      "Het",
+      "Den",
+      "Des",
+      "Dat",
+      "De"
+     ],
+     "a": 4,
+     "e": "man bir de-sözcüğüdür: de man.",
+     "l": 1
+    },
+    {
+     "q": "___ meisje speelt in de tuin.",
+     "o": [
+      "De",
+      "Het",
+      "Die",
+      "Den",
+      "Der"
+     ],
+     "a": 1,
+     "e": "-je ile biten küçültme isimleri her zaman het alır: het meisje.",
+     "l": 2
+    },
+    {
+     "q": "Ik heb een ___ auto gekocht.",
+     "o": [
+      "nieuwe",
+      "nieuw",
+      "nieuwen",
+      "nieuwst",
+      "nieuws"
+     ],
+     "a": 0,
+     "e": "de-sözcüğü önündeki sıfat belirsiz artikelle de -e alır: een nieuwe auto.",
+     "l": 2
+    },
+    {
+     "q": "Wij wonen in een ___ huis.",
+     "o": [
+      "grote",
+      "groten",
+      "grootte",
+      "groot",
+      "grootst"
+     ],
+     "a": 3,
+     "e": "Belirsiz artikelli (een) tekil het-sözcüğü önündeki sıfat ek almaz: een groot huis.",
+     "l": 2
+    },
+    {
+     "q": "Hij ___ elke dag naar zijn werk.",
+     "o": [
+      "fiets",
+      "fietst",
+      "fietsen",
+      "gefietst",
+      "fietsend"
+     ],
+     "a": 1,
+     "e": "hij/zij/het ile şimdiki zamanda fiil kökü + t: hij fietst.",
+     "l": 1
+    },
+    {
+     "q": "___ jij morgen naar Amsterdam?",
+     "o": [
+      "Gaat",
+      "Gaan",
+      "Gegaan",
+      "Ga",
+      "Gaande"
+     ],
+     "a": 3,
+     "e": "jij özneden sonra gelince (soru/devrik) fiil -t almaz: Ga jij?",
+     "l": 2
+    },
+    {
+     "q": "Gisteren ___ ik twee uur gewerkt.",
+     "o": [
+      "ben",
+      "heb",
+      "word",
+      "hebt",
+      "is"
+     ],
+     "a": 1,
+     "e": "werken fiili perfectum'da hebben alır; ik ile heb.",
+     "l": 1
+    },
+    {
+     "q": "Vorig jaar ___ wij naar Turkije gegaan.",
+     "o": [
+      "hebben",
+      "worden",
+      "heeft",
+      "is",
+      "zijn"
+     ],
+     "a": 4,
+     "e": "Yer değiştirme bildiren gaan perfectum'da zijn alır: wij zijn gegaan.",
+     "l": 2
+    },
+    {
+     "q": "Ik heb het boek gisteren ___.",
+     "o": [
+      "gelees",
+      "lees",
+      "leest",
+      "gelezen",
+      "lezen"
+     ],
+     "a": 3,
+     "e": "lezen düzensizdir; geçmiş ortacı gelezen.",
+     "l": 2
+    },
+    {
+     "q": "Gisteren ___ ik naar de bioscoop.",
+     "o": [
+      "gaat",
+      "gingen",
+      "gegaan",
+      "ging",
+      "gaan"
+     ],
+     "a": 3,
+     "e": "gaan fiilinin tekil geçmiş zamanı ging, çoğulu gingen'dir.",
+     "l": 2
+    },
+    {
+     "q": "Ik blijf thuis, omdat ik ziek ___.",
+     "o": [
+      "ben",
+      "bent",
+      "is",
+      "zijn",
+      "heb"
+     ],
+     "a": 0,
+     "e": "omdat yan cümle kurar; fiil sona gider ve ik ile ben olur.",
+     "l": 2
+    },
+    {
+     "q": "Hij zegt dat hij geen tijd ___.",
+     "o": [
+      "hebt",
+      "heb",
+      "heeft",
+      "hebben",
+      "is"
+     ],
+     "a": 2,
+     "e": "dat yan cümlesinde fiil sondadır; hij ile hebben → heeft.",
+     "l": 2
+    },
+    {
+     "q": "Ik bel je morgen ___. (opbellen)",
+     "o": [
+      "uit",
+      "in",
+      "mee",
+      "om",
+      "op"
+     ],
+     "a": 4,
+     "e": "Ayrılabilen fiillerde ön ek cümle sonuna gider: opbellen → ik bel je op.",
+     "l": 2
+    },
+    {
+     "q": "Ik heb ___ auto. (Arabam yok.)",
+     "o": [
+      "geen",
+      "niet",
+      "nee",
+      "niets",
+      "nooit"
+     ],
+     "a": 0,
+     "e": "Belirsiz artikelli ya da artikelsiz ismi olumsuzlamak için geen kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Ik begrijp het ___. (Anlamıyorum.)",
+     "o": [
+      "geen",
+      "nee",
+      "niet",
+      "niets",
+      "noch"
+     ],
+     "a": 2,
+     "e": "Fiili ve belirli nesneyi olumsuzlamak için niet kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Mijn broer is ___ dan ik.",
+     "o": [
+      "oud",
+      "oudst",
+      "oudere",
+      "oude",
+      "ouder"
+     ],
+     "a": 4,
+     "e": "Karşılaştırma -er + dan ile yapılır: ouder dan.",
+     "l": 1
+    },
+    {
+     "q": "Dit is het ___ gebouw van de stad.",
+     "o": [
+      "hoog",
+      "hoger",
+      "hoogst",
+      "hoogste",
+      "hogere"
+     ],
+     "a": 3,
+     "e": "İsimden önceki en üstünlük sıfatı -e alır: het hoogste gebouw.",
+     "l": 2
+    },
+    {
+     "q": "De man ___ daar staat, is mijn vader.",
+     "o": [
+      "dat",
+      "wat",
+      "die",
+      "wie",
+      "welk"
+     ],
+     "a": 2,
+     "e": "de-sözcüklerinin ilgi zamiri die'dir.",
+     "l": 2
+    },
+    {
+     "q": "Het boek ___ ik lees, is spannend.",
+     "o": [
+      "die",
+      "wat",
+      "dat",
+      "wie",
+      "welke"
+     ],
+     "a": 2,
+     "e": "het-sözcüklerinin ilgi zamiri dat'tır.",
+     "l": 2
+    },
+    {
+     "q": "Dit is ___ huis. (bizim)",
+     "o": [
+      "onze",
+      "onzes",
+      "ons",
+      "onzer",
+      "wij"
+     ],
+     "a": 2,
+     "e": "het-sözcüğü tekilken 'bizim' ons olur: ons huis.",
+     "l": 2
+    },
+    {
+     "q": "Dit is ___ auto. (bizim)",
+     "o": [
+      "ons",
+      "onze",
+      "onzer",
+      "wij",
+      "onzen"
+     ],
+     "a": 1,
+     "e": "de-sözcüğü önünde 'bizim' onze olur: onze auto.",
+     "l": 2
+    },
+    {
+     "q": "Ik zie ___ morgen. (onu – erkek)",
+     "o": [
+      "hij",
+      "hem",
+      "zijn",
+      "zijne",
+      "wij"
+     ],
+     "a": 1,
+     "e": "Erkek için nesne zamiri hem'dir; hij özne, zijn iyeliktir.",
+     "l": 1
+    },
+    {
+     "q": "Het huis ___ volgend jaar gebouwd. (Ev gelecek yıl inşa edilecek.)",
+     "o": [
+      "heeft",
+      "wordt",
+      "word",
+      "worden",
+      "hebt"
+     ],
+     "a": 1,
+     "e": "Edilgen çatı worden + geçmiş ortacı ile kurulur: het huis wordt gebouwd.",
+     "l": 2
+    },
+    {
+     "q": "Ik werk ___ maandag tot vrijdag.",
+     "o": [
+      "uit",
+      "op",
+      "naar",
+      "met",
+      "van"
+     ],
+     "a": 4,
+     "e": "'…den …e kadar' van … tot ile söylenir.",
+     "l": 2
+    },
+    {
+     "q": "De les begint ___ negen uur.",
+     "o": [
+      "op",
+      "in",
+      "om",
+      "aan",
+      "met"
+     ],
+     "a": 2,
+     "e": "Saat om ile: om negen uur.",
+     "l": 2
+    },
+    {
+     "q": "Ik ben ___ 1995 geboren.",
+     "o": [
+      "op",
+      "om",
+      "aan",
+      "bij",
+      "in"
+     ],
+     "a": 4,
+     "e": "Yıllar in ile: in 1995.",
+     "l": 1
+    },
+    {
+     "q": "Als het morgen regent, ___ we thuis.",
+     "o": [
+      "blijft",
+      "blijf",
+      "gebleven",
+      "blijven",
+      "bleef"
+     ],
+     "a": 3,
+     "e": "als yan cümlesinden sonra ana cümlede fiil başa gelir; we ile çoğul blijven.",
+     "l": 2
+    },
+    {
+     "q": "Ik moet om zeven uur ___.",
+     "o": [
+      "opstaan",
+      "sta op",
+      "opgestaan",
+      "opstaat",
+      "opstond"
+     ],
+     "a": 0,
+     "e": "Modal fiilden (moeten) sonra mastar bitişik ve sonda kalır: moet … opstaan.",
+     "l": 3
+    },
+    {
+     "q": "Hij heeft gisteren hard ___.",
+     "o": [
+      "gewerkt",
+      "gewerkd",
+      "werkte",
+      "werken",
+      "gewerken"
+     ],
+     "a": 0,
+     "e": "Kökü 't kofschip ünsüzlerinden biriyle (k) biten zayıf fiil -t alır: gewerkt.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "nl_kelime",
+   "title": "Kelime ve kalıp ifadeler",
+   "summary": [
+    [
+     "YDS'de kelime bilgisi",
+     "Hollandaca YDS çeviri ağırlıklıdır. Almancaya ve İngilizceye benzeyen pek çok sözcük vardır ama yalancı eşdeğerlere dikkat etmek gerekir."
+    ],
+    [
+     "Kurum ve meslekler",
+     "regering hükümet, overheid devlet/kamu yönetimi, leger ordu, soldaat asker, politie polis, agent polis memuru, wet kanun, rechtbank mahkeme, ziekenhuis hastane, arts doktor, leraar öğretmen, leerling öğrenci."
+    ],
+    [
+     "Toplum ve gündem",
+     "economie ekonomi, milieu çevre, milieuvervuiling çevre kirliliği, gezondheid sağlık, veiligheid güvenlik, gevaar tehlike, geschiedenis tarih, inwoners sakinler/nüfus, grens sınır, wereld dünya."
+    ],
+    [
+     "Fiiller",
+     "kopen satın almak - verkopen satmak, beginnen başlamak - eindigen bitmek, begrijpen anlamak, gebruiken kullanmak, beschermen korumak, onderzoeken soruşturmak, besluiten karar vermek, verhogen artırmak."
+    ],
+    [
+     "Zarflar",
+     "misschien belki, eigenlijk aslında, altijd her zaman, nooit asla, vaak sık sık, soms bazen, al zaten/çoktan, nog niet henüz değil, ooit hiç (soruda)."
+    ],
+    [
+     "Zıt anlamlılar",
+     "groot-klein, warm-koud, duur-goedkoop, moeilijk-makkelijk, dichtbij-ver, open-dicht, oud-jong (insan), oud-nieuw (eşya)."
+    ],
+    [
+     "Kalıp ifadeler",
+     "Dank u wel teşekkür ederim, Graag gedaan rica ederim, Sorry/Pardon özür dilerim, Eet smakelijk afiyet olsun, Gefeliciteerd tebrikler, Tot ziens görüşmek üzere, Hoe gaat het? nasılsın?"
+    ]
+   ],
+   "mustKnow": [
+    "kopen satın almak, verkopen satmak.",
+    "milieu = çevre.",
+    "regering = hükümet.",
+    "eigenlijk = aslında; misschien = belki.",
+    "Graag gedaan = rica ederim.",
+    "Eet smakelijk = afiyet olsun."
+   ],
+   "haps": [
+    {
+     "f": "'Çevre kirliliği' Hollandaca?",
+     "b": "milieuvervuiling."
+    },
+    {
+     "f": "eigenlijk ne demek?",
+     "b": "Aslında."
+    },
+    {
+     "f": "'Rica ederim' Hollandaca?",
+     "b": "Graag gedaan."
+    },
+    {
+     "f": "Gefeliciteerd ne demek?",
+     "b": "Tebrikler."
+    },
+    {
+     "f": "verkopen ne demek?",
+     "b": "Satmak."
+    },
+    {
+     "f": "'Havaalanı' Hollandaca?",
+     "b": "luchthaven / vliegveld."
+    }
+   ],
+   "minutes": 6,
+   "questions": [
+    {
+     "q": "“ziekenhuis” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "okul",
+      "banka",
+      "hastane",
+      "kütüphane",
+      "havaalanı"
+     ],
+     "a": 2,
+     "e": "ziekenhuis = hastane (ziek = hasta).",
+     "l": 1
+    },
+    {
+     "q": "“bibliotheek” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "müze",
+      "hastane",
+      "kitapçı",
+      "kütüphane",
+      "sinema"
+     ],
+     "a": 3,
+     "e": "bibliotheek = kütüphane; kitapçı boekhandel olur.",
+     "l": 1
+    },
+    {
+     "q": "“politie” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "polis",
+      "ordu",
+      "doktor",
+      "avukat",
+      "öğretmen"
+     ],
+     "a": 0,
+     "e": "politie = polis (teşkilatı); polis memuru agent.",
+     "l": 1
+    },
+    {
+     "q": "“leger” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hükümet",
+      "mahkeme",
+      "okul",
+      "ordu",
+      "şirket"
+     ],
+     "a": 3,
+     "e": "het leger = ordu.",
+     "l": 2
+    },
+    {
+     "q": "“regering” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "halk",
+      "ordu",
+      "hükümet",
+      "şirket",
+      "okul"
+     ],
+     "a": 2,
+     "e": "regering = hükümet.",
+     "l": 2
+    },
+    {
+     "q": "“gezondheid” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "mutluluk",
+      "güvenlik",
+      "zenginlik",
+      "sağlık",
+      "başarı"
+     ],
+     "a": 3,
+     "e": "gezondheid = sağlık (gezond = sağlıklı).",
+     "l": 2
+    },
+    {
+     "q": "“veiligheid” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "tehlike",
+      "barış",
+      "sağlık",
+      "özgürlük",
+      "güvenlik"
+     ],
+     "a": 4,
+     "e": "veiligheid = güvenlik; tehlike gevaar olur.",
+     "l": 2
+    },
+    {
+     "q": "“milieu” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "ekonomi",
+      "sağlık",
+      "güvenlik",
+      "kültür",
+      "çevre"
+     ],
+     "a": 4,
+     "e": "milieu = çevre; milieuvervuiling = çevre kirliliği.",
+     "l": 2
+    },
+    {
+     "q": "“geschiedenis” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "coğrafya",
+      "edebiyat",
+      "tarih",
+      "matematik",
+      "felsefe"
+     ],
+     "a": 2,
+     "e": "geschiedenis = tarih (bilim dalı).",
+     "l": 1
+    },
+    {
+     "q": "“belangrijk” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "zor",
+      "önemli",
+      "kolay",
+      "gereksiz",
+      "ilginç"
+     ],
+     "a": 1,
+     "e": "belangrijk = önemli.",
+     "l": 2
+    },
+    {
+     "q": "“moeilijk” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "kolay",
+      "önemli",
+      "pahalı",
+      "mutlu",
+      "zor"
+     ],
+     "a": 4,
+     "e": "moeilijk = zor; kolay makkelijk olur.",
+     "l": 2
+    },
+    {
+     "q": "“goedkoop” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "pahalı",
+      "yeni",
+      "eski",
+      "ucuz",
+      "güzel"
+     ],
+     "a": 3,
+     "e": "goedkoop = ucuz; pahalı duur olur.",
+     "l": 1
+    },
+    {
+     "q": "“kopen” fiilinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "satın almak",
+      "satmak",
+      "ödemek",
+      "kiralamak",
+      "saklamak"
+     ],
+     "a": 0,
+     "e": "kopen = satın almak; satmak verkopen olur.",
+     "l": 1
+    },
+    {
+     "q": "“begrijpen” fiilinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "unutmak",
+      "anlamak",
+      "sormak",
+      "cevaplamak",
+      "beklemek"
+     ],
+     "a": 1,
+     "e": "begrijpen = anlamak.",
+     "l": 2
+    },
+    {
+     "q": "“gebruiken” fiilinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "kullanmak",
+      "üretmek",
+      "satmak",
+      "onarmak",
+      "atmak"
+     ],
+     "a": 0,
+     "e": "gebruiken = kullanmak.",
+     "l": 2
+    },
+    {
+     "q": "“misschien” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "kesinlikle",
+      "asla",
+      "her zaman",
+      "belki",
+      "sık sık"
+     ],
+     "a": 3,
+     "e": "misschien = belki; asla nooit, her zaman altijd.",
+     "l": 2
+    },
+    {
+     "q": "“eigenlijk” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "özellikle",
+      "aslında",
+      "maalesef",
+      "nihayet",
+      "hemen"
+     ],
+     "a": 1,
+     "e": "eigenlijk = aslında; maalesef helaas, nihayet eindelijk.",
+     "l": 3
+    },
+    {
+     "q": "“groot” (büyük) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "lang",
+      "hoog",
+      "oud",
+      "mooi",
+      "klein"
+     ],
+     "a": 4,
+     "e": "groot (büyük) ↔ klein (küçük).",
+     "l": 1
+    },
+    {
+     "q": "“warm” (sıcak) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "heet",
+      "koud",
+      "nat",
+      "zoet",
+      "zout"
+     ],
+     "a": 1,
+     "e": "warm ↔ koud (soğuk); heet 'çok sıcak' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“beginnen” (başlamak) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "eindigen",
+      "blijven",
+      "openen",
+      "proberen",
+      "vragen"
+     ],
+     "a": 0,
+     "e": "beginnen (başlamak) ↔ eindigen (bitmek).",
+     "l": 2
+    },
+    {
+     "q": "‘havaalanı’ kelimesinin Hollandaca karşılığı hangisidir?",
+     "o": [
+      "station",
+      "haven",
+      "ziekenhuis",
+      "luchthaven",
+      "markt"
+     ],
+     "a": 3,
+     "e": "luchthaven (ya da vliegveld) = havaalanı; haven = liman.",
+     "l": 2
+    },
+    {
+     "q": "‘bilgisayar’ kelimesinin Hollandaca karşılığı hangisidir?",
+     "o": [
+      "telefoon",
+      "computer",
+      "televisie",
+      "radio",
+      "film"
+     ],
+     "a": 1,
+     "e": "Bilgisayar Hollandacada computer'dır.",
+     "l": 1
+    },
+    {
+     "q": "‘öğretmen’ kelimesinin Hollandaca karşılığı hangisidir?",
+     "o": [
+      "leraar",
+      "leerling",
+      "arts",
+      "agent",
+      "chauffeur"
+     ],
+     "a": 0,
+     "e": "leraar = öğretmen; leerling = öğrenci, arts = doktor.",
+     "l": 1
+    },
+    {
+     "q": "‘dünya’ kelimesinin Hollandaca karşılığı hangisidir?",
+     "o": [
+      "wereld",
+      "land",
+      "stad",
+      "samenleving",
+      "gebied"
+     ],
+     "a": 0,
+     "e": "wereld = dünya; land ülke, stad şehir.",
+     "l": 2
+    },
+    {
+     "q": "‘arkadaş’ kelimesinin Hollandaca karşılığı hangisidir?",
+     "o": [
+      "familie",
+      "buurman",
+      "vriend",
+      "baas",
+      "gast"
+     ],
+     "a": 2,
+     "e": "vriend = arkadaş; buurman komşu, gast misafir.",
+     "l": 1
+    },
+    {
+     "q": "“Eet smakelijk!” ifadesi ne zaman söylenir?",
+     "o": [
+      "Yatmadan önce",
+      "Vedalaşırken",
+      "Yemeğe başlarken",
+      "Özür dilerken",
+      "Birinin doğum gününde"
+     ],
+     "a": 2,
+     "e": "Eet smakelijk = afiyet olsun.",
+     "l": 2
+    },
+    {
+     "q": "“Graag gedaan.” ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Teşekkür ederim.",
+      "Özür dilerim.",
+      "Görüşürüz.",
+      "Hoş geldiniz.",
+      "Rica ederim."
+     ],
+     "a": 4,
+     "e": "Graag gedaan teşekküre verilen cevaptır: rica ederim.",
+     "l": 2
+    },
+    {
+     "q": "“Gefeliciteerd!” ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Geçmiş olsun!",
+      "Afiyet olsun!",
+      "Dikkat et!",
+      "İyi yolculuklar!",
+      "Tebrikler!"
+     ],
+     "a": 4,
+     "e": "Gefeliciteerd = tebrikler, kutlarım.",
+     "l": 2
+    },
+    {
+     "q": "“Tot ziens!” ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Günaydın!",
+      "Görüşmek üzere!",
+      "Hoş geldiniz!",
+      "Teşekkürler!",
+      "Lütfen!"
+     ],
+     "a": 1,
+     "e": "Tot ziens vedalaşma ifadesidir: görüşmek üzere.",
+     "l": 1
+    },
+    {
+     "q": "“Hoe gaat het?” sorusunun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Nereye gidiyorsun?",
+      "Kaç yaşındasın?",
+      "Nasılsın?",
+      "Ne zaman geliyorsun?",
+      "Adın ne?"
+     ],
+     "a": 2,
+     "e": "Hoe gaat het? = Nasılsın?, Nasıl gidiyor?",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "nl_ceviri",
+   "title": "Cümle çevirisi (Hollandaca ⇄ Türkçe)",
+   "summary": [
+    [
+     "Soru tipi",
+     "Hollandaca YDS'de sorular çeviri ağırlıklıdır: Hollandaca cümlenin en uygun Türkçe karşılığı ya da Türkçe cümlenin en uygun Hollandaca karşılığı sorulur. Yanlış şıklar genellikle tek ayrıntıyı bozar."
+    ],
+    [
+     "Zaman",
+     "Şimdiki zaman + zaman zarfı (morgen) gelecek anlamı verir; gaan + mastar da gelecek bildirir. Perfectum (heb gewerkt) geçmiş, al + süre + şimdiki zaman 'den beri …yor' anlamındadır: Ik woon al twee jaar hier."
+    ],
+    [
+     "Olumsuzluk",
+     "niet, geen, nooit (asla), nog niet (henüz değil), nog nooit (hiç), niemand (kimse), niets (hiçbir şey). Şıklarda olumsuzluğun kaybolmasına ya da eklenmesine dikkat edin."
+    ],
+    [
+     "Bağlaçlar",
+     "omdat (çünkü/…dığı için), hoewel (…e rağmen), als (eğer), terwijl (…iken), zodra (…ar …maz), nadat (…dıktan sonra), voordat (…madan önce), zo … dat (o kadar … ki), hoe … hoe (ne kadar … o kadar)."
+    ],
+    [
+     "Çift bağlaçlar",
+     "zowel … als (hem … hem), noch … noch (ne … ne), niet alleen … maar ook (yalnızca … değil, … da), óf … óf (ya … ya)."
+    ],
+    [
+     "Yöntem",
+     "1) Çekimli fiili ve zamanı bulun. 2) Olumsuzluğu kontrol edin. 3) Özne ve nesneyi (kim kime) eşleyin. 4) Bağlacın mantığını koruyun. 5) Sayı, saat ve zaman ifadelerini doğrulayın."
+    ]
+   ],
+   "mustKnow": [
+    "Yanlış şıklar çoğu kez tek ayrıntıyı bozar.",
+    "al + süre + şimdiki zaman = …dır …yor.",
+    "terwijl = …iken; zodra = …ar …maz.",
+    "zo … dat = o kadar … ki.",
+    "hoe meer … hoe beter = ne kadar çok … o kadar iyi.",
+    "alleen hij ≠ alleen deze vraag."
+   ],
+   "haps": [
+    {
+     "f": "terwijl ne demek?",
+     "b": "…iken."
+    },
+    {
+     "f": "zodra ne demek?",
+     "b": "…ar …maz."
+    },
+    {
+     "f": "zowel … als?",
+     "b": "hem … hem."
+    },
+    {
+     "f": "noch … noch?",
+     "b": "ne … ne."
+    },
+    {
+     "f": "'İki yıldır burada yaşıyorum'?",
+     "b": "Ik woon al twee jaar hier."
+    },
+    {
+     "f": "hoewel ne demek?",
+     "b": "…e rağmen."
+    }
+   ],
+   "minutes": 6,
+   "questions": [
+    {
+     "q": "“Ik heb gisteren met mijn vriend een film gekeken.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yarın arkadaşımla film izleyeceğim.",
+      "Dün arkadaşım tek başına film izledi.",
+      "Dün arkadaşımla film izlemedim.",
+      "Dün arkadaşımla kitap okudum.",
+      "Dün arkadaşımla film izledim."
+     ],
+     "a": 4,
+     "e": "gisteren = dün; heb … gekeken = izledim.",
+     "l": 1
+    },
+    {
+     "q": "“Omdat het regende, werd de wedstrijd uitgesteld.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yağmur yağmasına rağmen maç yapıldı.",
+      "Maç ertelendiği için yağmur yağdı.",
+      "Yağmur yağdığı için maç ertelendi.",
+      "Yağmur yağarsa maç ertelenecek.",
+      "Yağmur yağdığı için maç erken başladı."
+     ],
+     "a": 2,
+     "e": "omdat = …dığı için; uitstellen = ertelemek.",
+     "l": 2
+    },
+    {
+     "q": "“Hoewel hij jong is, heeft hij veel ervaring.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Genç olduğu için deneyimi azdır.",
+      "Yaşlı olmasına rağmen deneyimsizdir.",
+      "Genç olmasına rağmen çok deneyimlidir.",
+      "Çok deneyimli olduğu için genç görünür.",
+      "Hem genç hem de deneyimsizdir."
+     ],
+     "a": 2,
+     "e": "hoewel = …e rağmen; ervaring = deneyim.",
+     "l": 2
+    },
+    {
+     "q": "“Als je vragen hebt, kun je me altijd bellen.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sorun olmadığı için beni aramana gerek yok.",
+      "Soruların olursa seni ben ararım.",
+      "Soruların olursa beni her zaman arayabilirsin.",
+      "Soruların olsaydı beni arardın.",
+      "Beni aradığında sorularını yanıtlayamadım."
+     ],
+     "a": 2,
+     "e": "als = eğer; kun je me bellen = beni arayabilirsin.",
+     "l": 2
+    },
+    {
+     "q": "“Ik ben nog nooit in China geweest.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çin'e sık sık giderim.",
+      "Gelecek yıl Çin'e gideceğim.",
+      "Çin'de bir kez bulundum.",
+      "Çin'e hiç gitmedim.",
+      "Çin'den yeni döndüm."
+     ],
+     "a": 3,
+     "e": "nog nooit = henüz hiç; geweest = bulundum.",
+     "l": 2
+    },
+    {
+     "q": "“De politie onderzoekt het ongeluk.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Polis kazayı soruşturmayı bitirdi.",
+      "Polis kazayı soruşturuyor.",
+      "Polis kazayı soruşturmayacak.",
+      "Polis kazada yaralandı.",
+      "Kazayı polis değil savcı soruşturuyor."
+     ],
+     "a": 1,
+     "e": "onderzoeken = soruşturmak; ongeluk = kaza.",
+     "l": 2
+    },
+    {
+     "q": "“Deze vraag is veel moeilijker dan die vraag.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "O soru bu sorudan çok daha zordur.",
+      "Bu soru o soru kadar zor değildir.",
+      "Bu soru o sorudan çok daha zordur.",
+      "İki soru da kolaydır.",
+      "Bu soru o sorudan biraz daha kolaydır."
+     ],
+     "a": 2,
+     "e": "veel moeilijker dan = …den çok daha zor.",
+     "l": 2
+    },
+    {
+     "q": "“Ik heb nog niet ontbeten.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Henüz kahvaltı yapmadım.",
+      "Kahvaltıyı çoktan yaptım.",
+      "Kahvaltı yapmayı sevmem.",
+      "Yarın kahvaltı yapmayacağım.",
+      "Her sabah kahvaltı yaparım."
+     ],
+     "a": 0,
+     "e": "nog niet = henüz değil; ontbijten = kahvaltı yapmak.",
+     "l": 2
+    },
+    {
+     "q": "“Wilt u het raam dichtdoen?” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Pencereyi açar mısınız?",
+      "Kapıyı kapatır mısınız?",
+      "Pencere kapalı mı?",
+      "Pencereyi kapatır mısınız?",
+      "Pencereyi kim kapattı?"
+     ],
+     "a": 3,
+     "e": "raam = pencere, dichtdoen = kapatmak; deur kapı olurdu.",
+     "l": 1
+    },
+    {
+     "q": "“Hij spreekt niet alleen Engels, maar ook Frans.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "İngilizce konuşur ama Fransızca konuşmaz.",
+      "Ne İngilizce ne de Fransızca konuşur.",
+      "Fransızcayı İngilizceden daha iyi konuşur.",
+      "O yalnızca İngilizce değil, Fransızca da konuşur.",
+      "Yalnızca Fransızca konuşur."
+     ],
+     "a": 3,
+     "e": "niet alleen … maar ook = yalnızca … değil, … da.",
+     "l": 3
+    },
+    {
+     "q": "“De regering heeft besloten het minimumloon te verhogen.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hükümet asgari ücreti düşürmeye karar verdi.",
+      "Hükümet asgari ücreti artırmayı reddetti.",
+      "Hükümet vergileri artırmaya karar verdi.",
+      "Hükümet asgari ücreti artırmaya karar verdi.",
+      "İşçiler asgari ücretin artırılmasını istedi."
+     ],
+     "a": 3,
+     "e": "besluiten = karar vermek; verhogen = artırmak.",
+     "l": 3
+    },
+    {
+     "q": "“We moeten het milieu beschermen.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çevreyi korumalıyız.",
+      "Çevreyi korumak zorunda değiliz.",
+      "Çevreyi koruduk.",
+      "Çevre bizi korumalıdır.",
+      "Çevreyi korumayı unuttuk."
+     ],
+     "a": 0,
+     "e": "moeten = -meli; beschermen = korumak.",
+     "l": 2
+    },
+    {
+     "q": "“Zodra hij thuiskwam, ging hij slapen.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Eve geldikten çok sonra uyudu.",
+      "Uyanır uyanmaz eve gitti.",
+      "Eve gelmeden önce uyudu.",
+      "Eve gelince uyuyamadı.",
+      "Eve gelir gelmez uyumaya gitti."
+     ],
+     "a": 4,
+     "e": "zodra = …ar …maz.",
+     "l": 3
+    },
+    {
+     "q": "“Omdat ze hard had gestudeerd, slaagde ze voor het examen.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çok çalışmasına rağmen sınavı geçemedi.",
+      "Çok çalıştığı için sınavı geçti.",
+      "Sınavı geçmek için çok çalışması gerekiyor.",
+      "Çok çalışmadığı için sınavı geçemedi.",
+      "Sınavı geçtiği için çok çalıştı."
+     ],
+     "a": 1,
+     "e": "omdat sebep; slagen voor = sınavı geçmek.",
+     "l": 3
+    },
+    {
+     "q": "“Wanneer bent u naar Turkije gekomen?” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Türkiye'ye neden geldiniz?",
+      "Türkiye'ye nasıl geldiniz?",
+      "Türkiye'ye ne zaman gideceksiniz?",
+      "Türkiye'ye kiminle geldiniz?",
+      "Türkiye'ye ne zaman geldiniz?"
+     ],
+     "a": 4,
+     "e": "wanneer = ne zaman; bent … gekomen = geldiniz.",
+     "l": 1
+    },
+    {
+     "q": "“De stad heeft meer dan een miljoen inwoners.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Şehrin bin kişilik nüfusu var.",
+      "Şehrin on milyondan fazla nüfusu var.",
+      "Şehrin nüfusu bir milyondan azdır.",
+      "Şehrin bir milyondan fazla nüfusu var.",
+      "Şehrin yüz bin kişilik nüfusu var."
+     ],
+     "a": 3,
+     "e": "meer dan = …den fazla; een miljoen = bir milyon; inwoners = sakinler.",
+     "l": 2
+    },
+    {
+     "q": "“Als het morgen mooi weer is, gaan we naar het strand.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hava güzel olmasa da yarın plaja gideceğiz.",
+      "Yarın hava güzel olursa plaja gideceğiz.",
+      "Dün hava güzel olduğu için plaja gittik.",
+      "Yarın hava kötü olursa plaja gideceğiz.",
+      "Hava kötü olacağı için yarın plaja gitmeyeceğiz."
+     ],
+     "a": 1,
+     "e": "als = eğer; şimdiki zaman + morgen gelecek anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "“De soldaten bewaken de grens.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Askerler sınırı terk etti.",
+      "Polisler sınırı koruyor.",
+      "Askerler sınırı koruyor.",
+      "Askerler başkenti koruyor.",
+      "Askerler sınırı geçti."
+     ],
+     "a": 2,
+     "e": "soldaat = asker, bewaken = korumak, grens = sınır.",
+     "l": 2
+    },
+    {
+     "q": "“Het museum wordt volgend jaar gerenoveerd.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Müze geçen yıl yenilendi.",
+      "Müze gelecek yıl kapanacak.",
+      "Müze gelecek yıl yenilenmeyecek.",
+      "Müze gelecek yıl yenilenecek.",
+      "Müze gelecek yıl açılacak."
+     ],
+     "a": 3,
+     "e": "wordt + ortaç edilgendir; volgend jaar = gelecek yıl.",
+     "l": 3
+    },
+    {
+     "q": "“Mijn broer is drie jaar ouder dan ik.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Ben ağabeyimden üç yaş büyüğüm.",
+      "Erkek kardeşim benden üç yaş küçük.",
+      "Ağabeyim üç yaşında.",
+      "Üç erkek kardeşim var.",
+      "Ağabeyim benden üç yaş büyük."
+     ],
+     "a": 4,
+     "e": "ouder dan = …den büyük; drie jaar = üç yaş.",
+     "l": 1
+    },
+    {
+     "q": "“Yarın yağmur yağarsa evde kalacağız.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Omdat het morgen regent, gaan we naar buiten.",
+      "Hoewel het morgen regent, gaan we naar buiten.",
+      "Als het morgen niet regent, blijven we thuis.",
+      "Als het morgen regent, blijven we thuis.",
+      "Gisteren regende het, dus bleven we thuis."
+     ],
+     "a": 3,
+     "e": "Koşul als ile verilir; thuis blijven = evde kalmak.",
+     "l": 2
+    },
+    {
+     "q": "“Bu kitabı daha önce okudum.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Ik heb dit boek al eerder gelezen.",
+      "Ik heb dit boek nog niet gelezen.",
+      "Ik ga dit boek morgen lezen.",
+      "Ik wil dit boek niet lezen.",
+      "Ik heb dit boek zelf geschreven."
+     ],
+     "a": 0,
+     "e": "al eerder = daha önce; heb … gelezen = okudum.",
+     "l": 2
+    },
+    {
+     "q": "“Ofis istasyona çok yakın.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Het kantoor ligt heel ver van het station.",
+      "Het station ligt in het kantoor.",
+      "Het kantoor ligt heel dicht bij het station.",
+      "Ik loop van het kantoor naar het station.",
+      "Er is geen station bij het kantoor."
+     ],
+     "a": 2,
+     "e": "dicht bij = yakın, ver van = uzak.",
+     "l": 2
+    },
+    {
+     "q": "“Hiç Türk yemeği yedin mi?” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Vind je Turks eten lekker?",
+      "Heb je ooit Turks eten gegeten?",
+      "Kun je Turks eten koken?",
+      "Wil je Turks eten?",
+      "Eet je nu Turks eten?"
+     ],
+     "a": 1,
+     "e": "ooit = hiç (soruda); heb je … gegeten = yedin mi.",
+     "l": 2
+    },
+    {
+     "q": "“Polis şüpheliyi yakaladı.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "De verdachte is ontsnapt.",
+      "De politie heeft de verdachte niet gevonden.",
+      "De verdachte heeft de politie gearresteerd.",
+      "De politie zoekt de verdachte.",
+      "De politie heeft de verdachte gearresteerd."
+     ],
+     "a": 4,
+     "e": "verdachte = şüpheli; arresteren = tutuklamak, yakalamak.",
+     "l": 2
+    },
+    {
+     "q": "“Toplantı saat dokuzda başlayacak.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "De vergadering eindigt om negen uur.",
+      "De vergadering duurde negen uur.",
+      "De vergadering begint op negen mei.",
+      "De vergadering is negen minuten geleden begonnen.",
+      "De vergadering begint om negen uur."
+     ],
+     "a": 4,
+     "e": "om negen uur = saat dokuzda; şimdiki zaman gelecek anlamı da verir.",
+     "l": 2
+    },
+    {
+     "q": "“Bana yardım edebilir misiniz?” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Kan ik u helpen?",
+      "Waarom helpt u mij niet?",
+      "Kunt u mij helpen?",
+      "Ik heb uw hulp niet nodig.",
+      "U hebt mij vaak geholpen."
+     ],
+     "a": 2,
+     "e": "Kunt u … = …ebilir misiniz; mij helpen = bana yardım etmek.",
+     "l": 1
+    },
+    {
+     "q": "“İstasyona nasıl gidebilirim?” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Hoe kom ik bij het station?",
+      "Waarom ga je naar het station?",
+      "Hoe laat gaat het station open?",
+      "Ben je ooit op het station geweest?",
+      "Is het station ver hier vandaan?"
+     ],
+     "a": 0,
+     "e": "Hoe kom ik bij …? yol sormanın kalıbıdır.",
+     "l": 1
+    },
+    {
+     "q": "“Sınavdan önce iyice dinlenmelisin.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Je moet goed uitrusten na het examen.",
+      "Je moet goed uitrusten voor het examen.",
+      "Je hoeft niet uit te rusten voor het examen.",
+      "Je hebt te veel gerust, daarom ben je gezakt.",
+      "Je moet tijdens het examen uitrusten."
+     ],
+     "a": 1,
+     "e": "voor = önce, na = sonra, tijdens = sırasında; moeten = -meli.",
+     "l": 2
+    },
+    {
+     "q": "“Bu mektup İngilizce yazılmış.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Deze brief is in het Nederlands geschreven.",
+      "Deze brief is in het Engels geschreven.",
+      "Ik ga deze brief in het Engels schrijven.",
+      "Deze brief is niet in het Engels geschreven.",
+      "Deze brief is naar een Engelsman gestuurd."
+     ],
+     "a": 1,
+     "e": "in het Engels = İngilizce olarak; is geschreven = yazılmış.",
+     "l": 2
+    },
+    {
+     "q": "“Hava o kadar sıcaktı ki kimse dışarı çıkmadı.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Het was zo warm dat niemand naar buiten ging.",
+      "Het was zo koud dat niemand naar buiten ging.",
+      "Hoewel het warm was, ging iedereen naar buiten.",
+      "Het was zo warm dat iedereen naar buiten ging.",
+      "Als het niet warm is, gaan we naar buiten."
+     ],
+     "a": 0,
+     "e": "zo … dat = o kadar … ki; niemand = kimse.",
+     "l": 3
+    },
+    {
+     "q": "“Kardeşim televizyon izlerken ben ödevimi yaptım.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Terwijl mijn broer televisie keek, maakte ik mijn huiswerk.",
+      "Terwijl ik televisie keek, maakte mijn broer zijn huiswerk.",
+      "Terwijl mijn broer zijn huiswerk maakte, keek ik televisie.",
+      "Mijn broer en ik keken samen televisie.",
+      "Nadat ik mijn huiswerk had gemaakt, keek ik televisie."
+     ],
+     "a": 0,
+     "e": "terwijl = …iken; televizyonu kardeş izliyor, ödevi ben yapıyorum.",
+     "l": 3
+    },
+    {
+     "q": "“Ne kadar çok pratik yaparsan o kadar iyi konuşursun.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Hoe minder je oefent, hoe beter je spreekt.",
+      "Hoe meer je oefent, hoe beter je spreekt.",
+      "Je spreekt goed, dus je hoeft niet te oefenen.",
+      "Je oefent veel, maar je spreekt niet goed.",
+      "Als je oefent, moet je niet spreken."
+     ],
+     "a": 1,
+     "e": "hoe … hoe … = ne kadar … o kadar …",
+     "l": 3
+    },
+    {
+     "q": "“O hem çalışkan hem de dürüst.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Hij is noch ijverig noch eerlijk.",
+      "Hij is ijverig, maar niet eerlijk.",
+      "Hij is eerlijk, maar lui.",
+      "Hij is zowel ijverig als eerlijk.",
+      "Hij is ijveriger dan ik."
+     ],
+     "a": 3,
+     "e": "zowel … als = hem … hem; noch … noch = ne … ne.",
+     "l": 2
+    },
+    {
+     "q": "“Çevre kirliliği ciddi bir sorun hâline geldi.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Milieuvervuiling is geen ernstig probleem.",
+      "Het probleem van milieuvervuiling is al opgelost.",
+      "Een ernstig probleem heeft milieuvervuiling veroorzaakt.",
+      "We moeten milieuvervuiling verminderen.",
+      "Milieuvervuiling is een ernstig probleem geworden."
+     ],
+     "a": 4,
+     "e": "worden = olmak, hâline gelmek; ernstig = ciddi.",
+     "l": 3
+    },
+    {
+     "q": "“İki yıldır Hollanda'da yaşıyorum.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Ik woon al twee jaar in Nederland.",
+      "Ik ga over twee jaar in Nederland wonen.",
+      "Ik heb twee maanden in Nederland gewoond.",
+      "Twee jaar geleden ben ik uit Nederland vertrokken.",
+      "Ik ben twee keer in Nederland geweest."
+     ],
+     "a": 0,
+     "e": "al + süre + şimdiki zaman = …dır …yorum; over twee jaar = iki yıl sonra.",
+     "l": 3
+    },
+    {
+     "q": "“Kapıyı açar mısınız?” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Kunt u de deur dichtdoen?",
+      "Is de deur open?",
+      "Kunt u de deur opendoen?",
+      "Doe de deur niet open.",
+      "Hebt u de deur geopend?"
+     ],
+     "a": 2,
+     "e": "opendoen = açmak, dichtdoen = kapatmak.",
+     "l": 1
+    },
+    {
+     "q": "“Ben öğrenciyim, kız kardeşim öğretmen.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Ik ben leraar en mijn zus is studente.",
+      "Mijn zus en ik zijn allebei student.",
+      "Ik ben geen student, maar mijn zus is lerares.",
+      "Mijn zus is studente en ik ook.",
+      "Ik ben student en mijn zus is lerares."
+     ],
+     "a": 4,
+     "e": "zus = kız kardeş; lerares = kadın öğretmen.",
+     "l": 1
+    },
+    {
+     "q": "“Saat kaçta kalkıyorsunuz?” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Hoe laat staat u op?",
+      "Hoe laat gaat u slapen?",
+      "Hoeveel uur slaapt u?",
+      "Wanneer bent u opgestaan?",
+      "Waarom staat u vroeg op?"
+     ],
+     "a": 0,
+     "e": "Hoe laat = saat kaçta; opstaan = kalkmak (ayrılabilen fiil).",
+     "l": 1
+    },
+    {
+     "q": "“Bu soruyu yalnızca o cevaplayabilir.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Hij kan deze vraag niet beantwoorden.",
+      "Alleen hij kan deze vraag beantwoorden.",
+      "Iedereen kan deze vraag beantwoorden.",
+      "Hij heeft alleen deze vraag beantwoord.",
+      "Hij heeft mij deze vraag gesteld."
+     ],
+     "a": 1,
+     "e": "alleen hij = yalnızca o; alleen deze vraag ise 'yalnızca bu soru' demektir.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1521 @@
+{
+ "id": "korece",
+ "name": "Korece",
+ "color": "0xFF7C3AED",
+ "topics": [
+  {
+   "id": "ko_gramer",
+   "title": "Temel dil bilgisi",
+   "summary": [
+    [
+     "Cümle düzeni",
+     "Korece Türkçe gibi özne + nesne + yüklem dizilişlidir ve eklemelidir: 저는 사과를 먹어요 (Ben elma yerim). Yüklem her zaman sondadır."
+    ],
+    [
+     "Hal ekleri",
+     "Konu 은/는, özne 이/가, nesne 을/를: ünsüzle biten sözcükten sonra ilk biçim (은, 이, 을), ünlüyle bitenden sonra ikinci biçim (는, 가, 를) gelir."
+    ],
+    [
+     "Yer, yön ve zaman",
+     "에: gidilen yer, bulunulan yer ve zaman (학교에 가요, 9시에). 에서: eylemin yapıldığı yer ve 'den' (도서관에서 공부해요). 부터…까지: -den -e kadar (zaman). 에게: kişiye."
+    ],
+    [
+     "Araç ve birliktelik",
+     "(으)로 araç ve yön: 버스로, 지하철로 (ㄹ ile bitenler 로 alır). 와/과 ve 하고 'ile, ve' anlamındadır; 의 iyelik ekidir (선생님의 책)."
+    ],
+    [
+     "Zamanlar",
+     "-아요/어요 şimdiki-geniş, -았/었어요 geçmiş, -(으)ㄹ 거예요 gelecek, -고 있어요 süren eylem bildirir. Resmî üslupta -습니다/ㅂ니다 kullanılır."
+    ],
+    [
+     "Bağlama ekleri",
+     "-고 (ve), -지만 (ama), -아서/어서 (…dığı için, …ip), -(으)면 (…sa), -(으)니까 (…dığı için), -(으)려고 (…mek için), -자마자 (…ar …maz), -(으)ㄹ수록 (…dıkça)."
+    ],
+    [
+     "Kip yapıları",
+     "-(으)ㄹ 수 있다 yeterlilik, -아야/어야 하다 zorunluluk, -고 싶다 istek, -아/어 본 적이 있다 deneyim, -기 때문에 sebep, -(으)ㄹ 때 zaman."
+    ],
+    [
+     "Saygı dili",
+     "Saygı eki -(으)시- fiile eklenir (가세요, 오셨어요); özne eki 께서 olur. Bazı fiillerin özel biçimi vardır: 자다 → 주무시다, 먹다 → 드시다, 있다 → 계시다."
+    ]
+   ],
+   "mustKnow": [
+    "Ünsüzden sonra 은/이/을, ünlüden sonra 는/가/를.",
+    "에 hedef ve zaman, 에서 eylem yeri.",
+    "ㄹ ile biten sözcük 로 alır: 지하철로.",
+    "-았/었- geçmiş, -(으)ㄹ 거예요 gelecek.",
+    "-아서/어서 sebep, -지만 karşıtlık, -(으)면 koşul.",
+    "-아/어 본 적이 있다 deneyim.",
+    "Saygı: -(으)시-, 께서, 주무시다."
+   ],
+   "haps": [
+    {
+     "f": "Nesne eki hangileridir?",
+     "b": "을 (ünsüzden sonra), 를 (ünlüden sonra)."
+    },
+    {
+     "f": "에 ile 에서 farkı?",
+     "b": "에 gidilen yer/zaman; 에서 eylemin yapıldığı yer ve 'den'."
+    },
+    {
+     "f": "Deneyim yapısı?",
+     "b": "-아/어 본 적이 있다."
+    },
+    {
+     "f": "'…mek için' eki?",
+     "b": "-(으)려고."
+    },
+    {
+     "f": "자다 fiilinin saygı biçimi?",
+     "b": "주무시다."
+    },
+    {
+     "f": "'…ar …maz' eki?",
+     "b": "-자마자."
+    }
+   ],
+   "minutes": 6,
+   "questions": [
+    {
+     "q": "저___ 학생입니다.",
+     "o": [
+      "은",
+      "는",
+      "를",
+      "을",
+      "에"
+     ],
+     "a": 1,
+     "e": "Konu eki ünlüyle biten sözcükten sonra 는, ünsüzle bitenden sonra 은 olur: 저는.",
+     "l": 1
+    },
+    {
+     "q": "이것___ 책입니다.",
+     "o": [
+      "은",
+      "는",
+      "를",
+      "을",
+      "에서"
+     ],
+     "a": 0,
+     "e": "이것 ünsüzle (ㅅ) bittiği için konu eki 은 alır.",
+     "l": 1
+    },
+    {
+     "q": "친구___ 왔어요.",
+     "o": [
+      "이",
+      "를",
+      "가",
+      "을",
+      "에"
+     ],
+     "a": 2,
+     "e": "Özne eki ünlüden sonra 가, ünsüzden sonra 이 olur: 친구가.",
+     "l": 1
+    },
+    {
+     "q": "동생___ 학교에 가요.",
+     "o": [
+      "가",
+      "을",
+      "를",
+      "에서",
+      "이"
+     ],
+     "a": 4,
+     "e": "동생 ünsüzle (ㅇ) bittiği için özne eki 이 alır.",
+     "l": 1
+    },
+    {
+     "q": "저는 사과___ 먹어요.",
+     "o": [
+      "을",
+      "가",
+      "를",
+      "에",
+      "에서"
+     ],
+     "a": 2,
+     "e": "Nesne eki ünlüden sonra 를: 사과를 먹어요 = elma yerim.",
+     "l": 1
+    },
+    {
+     "q": "저는 빵___ 먹었어요.",
+     "o": [
+      "를",
+      "이",
+      "에",
+      "로",
+      "을"
+     ],
+     "a": 4,
+     "e": "빵 ünsüzle bittiği için nesne eki 을 alır.",
+     "l": 1
+    },
+    {
+     "q": "저는 매일 도서관___ 공부해요.",
+     "o": [
+      "에",
+      "에서",
+      "을",
+      "로",
+      "가"
+     ],
+     "a": 1,
+     "e": "Eylemin yapıldığı yer 에서 ile gösterilir: 도서관에서 공부해요.",
+     "l": 2
+    },
+    {
+     "q": "내일 부산___ 가요.",
+     "o": [
+      "에서",
+      "이",
+      "의",
+      "에",
+      "와"
+     ],
+     "a": 3,
+     "e": "Gidilen yön/hedef 에 ile gösterilir: 부산에 가요.",
+     "l": 2
+    },
+    {
+     "q": "버스___ 가요.",
+     "o": [
+      "으로",
+      "에",
+      "을",
+      "로",
+      "와"
+     ],
+     "a": 3,
+     "e": "Araç 로/으로 ile; ünlüyle biten 버스 → 버스로.",
+     "l": 2
+    },
+    {
+     "q": "지하철___ 왔어요.",
+     "o": [
+      "으로",
+      "에",
+      "로",
+      "를",
+      "과"
+     ],
+     "a": 2,
+     "e": "ㄹ ile biten sözcükler de 으로 değil 로 alır: 지하철로.",
+     "l": 3
+    },
+    {
+     "q": "빵___ 우유를 샀어요.",
+     "o": [
+      "와",
+      "과",
+      "을",
+      "이",
+      "로"
+     ],
+     "a": 1,
+     "e": "'ve' anlamındaki ek ünsüzden sonra 과, ünlüden sonra 와 olur: 빵과 우유.",
+     "l": 2
+    },
+    {
+     "q": "이것은 선생님___ 책이에요.",
+     "o": [
+      "을",
+      "에",
+      "의",
+      "가",
+      "와"
+     ],
+     "a": 2,
+     "e": "İyelik eki 의: 선생님의 책 = öğretmenin kitabı.",
+     "l": 1
+    },
+    {
+     "q": "수업은 9시___ 시작해요.",
+     "o": [
+      "에서",
+      "을",
+      "의",
+      "와",
+      "에"
+     ],
+     "a": 4,
+     "e": "Saat ve zaman 에 ile gösterilir: 9시에.",
+     "l": 1
+    },
+    {
+     "q": "9시___ 12시까지 수업이 있어요.",
+     "o": [
+      "까지",
+      "의",
+      "와",
+      "을",
+      "부터"
+     ],
+     "a": 4,
+     "e": "Zaman başlangıcı 부터, bitişi 까지: 9시부터 12시까지.",
+     "l": 2
+    },
+    {
+     "q": "저는 동생___ 선물을 줬어요.",
+     "o": [
+      "에서",
+      "에게",
+      "을",
+      "의",
+      "로"
+     ],
+     "a": 1,
+     "e": "Bir şey verilen kişi 에게 ile gösterilir: 동생에게 = kardeşime.",
+     "l": 2
+    },
+    {
+     "q": "비가 ___ 우산을 샀어요. (Yağmur yağdığı için şemsiye aldım.)",
+     "o": [
+      "와서",
+      "오고",
+      "오면",
+      "오지만",
+      "오려고"
+     ],
+     "a": 0,
+     "e": "-아서/어서 sebep bildirir: 비가 와서 = yağmur yağdığı için.",
+     "l": 2
+    },
+    {
+     "q": "한국어는 ___ 재미있어요. (Korece zor ama eğlenceli.)",
+     "o": [
+      "어려워서",
+      "어려우면",
+      "어렵지만",
+      "어려우려고",
+      "어려운"
+     ],
+     "a": 2,
+     "e": "-지만 'ama, -e rağmen' anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "시간이 ___ 같이 영화를 봐요. (Vaktin olursa birlikte film izleyelim.)",
+     "o": [
+      "있지만",
+      "있으려고",
+      "있고",
+      "있으면",
+      "있는"
+     ],
+     "a": 3,
+     "e": "-(으)면 koşul bildirir: 있으면 = olursa.",
+     "l": 2
+    },
+    {
+     "q": "한국어를 ___ 한국에 왔어요. (Korece öğrenmek için Kore'ye geldim.)",
+     "o": [
+      "배우려고",
+      "배우면",
+      "배우지만",
+      "배우는",
+      "배운"
+     ],
+     "a": 0,
+     "e": "-(으)려고 amaç bildirir: 배우려고 = öğrenmek için.",
+     "l": 2
+    },
+    {
+     "q": "어제 친구를 ___.",
+     "o": [
+      "만나요",
+      "만날 거예요",
+      "만나세요",
+      "만나고",
+      "만났어요"
+     ],
+     "a": 4,
+     "e": "어제 (dün) geçmiş zaman ister: -았/었어요 → 만났어요.",
+     "l": 1
+    },
+    {
+     "q": "내일 영화를 ___.",
+     "o": [
+      "봤어요",
+      "볼 거예요",
+      "봤습니다",
+      "보았어요",
+      "봤죠"
+     ],
+     "a": 1,
+     "e": "내일 (yarın) gelecek zaman ister: -(으)ㄹ 거예요 → 볼 거예요.",
+     "l": 1
+    },
+    {
+     "q": "지금 책을 읽고 ___. (Şu anda kitap okuyorum.)",
+     "o": [
+      "없어요",
+      "이에요",
+      "예요",
+      "있어요",
+      "주세요"
+     ],
+     "a": 3,
+     "e": "-고 있다 süren eylem bildirir: 읽고 있어요 = okuyorum.",
+     "l": 2
+    },
+    {
+     "q": "저는 수영을 ___ 수 있어요.",
+     "o": [
+      "하는",
+      "할",
+      "한",
+      "하고",
+      "해서"
+     ],
+     "a": 1,
+     "e": "Yeterlilik -(으)ㄹ 수 있다 ile: 할 수 있어요 = yapabilirim.",
+     "l": 2
+    },
+    {
+     "q": "내일 일찍 ___ 해요. (Yarın erken kalkmam gerekiyor.)",
+     "o": [
+      "일어나야",
+      "일어나고",
+      "일어나면",
+      "일어나서",
+      "일어나지"
+     ],
+     "a": 0,
+     "e": "Zorunluluk -아야/어야 하다 ile: 일어나야 해요 = kalkmalıyım.",
+     "l": 2
+    },
+    {
+     "q": "저는 한국에 가 본 ___ 있어요.",
+     "o": [
+      "것을",
+      "때가",
+      "수가",
+      "데를",
+      "적이"
+     ],
+     "a": 4,
+     "e": "Deneyim -아/어 본 적이 있다 ile: 가 본 적이 있어요 = gittim (deneyim).",
+     "l": 3
+    },
+    {
+     "q": "선생님___ 오셨어요.",
+     "o": [
+      "께서",
+      "를",
+      "에서",
+      "로",
+      "의"
+     ],
+     "a": 0,
+     "e": "Saygı gösterilen öznede 이/가 yerine 께서 kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "저는 고기를 ___ 먹어요. (Ben et yemem.)",
+     "o": [
+      "잘",
+      "다",
+      "더",
+      "안",
+      "또"
+     ],
+     "a": 3,
+     "e": "Basit olumsuzluk fiilden önce 안 ile yapılır: 안 먹어요.",
+     "l": 1
+    },
+    {
+     "q": "감기에 걸렸___ 때문에 학교에 못 갔어요.",
+     "o": [
+      "는",
+      "고",
+      "기",
+      "지",
+      "게"
+     ],
+     "a": 2,
+     "e": "Fiilden sonra sebep -기 때문에 ile: 걸렸기 때문에 = yakalandığım için.",
+     "l": 3
+    },
+    {
+     "q": "어렸을 ___ 부산에 살았어요.",
+     "o": [
+      "것",
+      "수",
+      "데",
+      "때",
+      "뿐"
+     ],
+     "a": 3,
+     "e": "-(으)ㄹ 때 '…iken, …dığında': 어렸을 때 = küçükken.",
+     "l": 2
+    },
+    {
+     "q": "저는 물을 마시고 ___. (Su içmek istiyorum.)",
+     "o": [
+      "싶어요",
+      "있어요",
+      "해요",
+      "돼요",
+      "주세요"
+     ],
+     "a": 0,
+     "e": "İstek -고 싶다 ile: 마시고 싶어요 = içmek istiyorum.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "ko_kelime",
+   "title": "Kelime ve kalıp ifadeler",
+   "summary": [
+    [
+     "YDS'de kelime bilgisi",
+     "Korece YDS çeviri ağırlıklıdır. Korece sözcüklerin büyük kısmı Çince kökenli (Sino-Korean) olup resmî ve toplumsal alanda yoğundur: 정부, 경제, 환경, 안전."
+    ],
+    [
+     "Kurum ve meslekler",
+     "정부 hükümet, 나라 ülke, 군대 ordu, 군인 asker, 경찰 polis, 법 hukuk, 법원 mahkeme, 병원 hastane, 의사 doktor, 선생님 öğretmen, 학생 öğrenci."
+    ],
+    [
+     "Toplum ve gündem",
+     "경제 ekonomi, 환경 çevre, 오염 kirlilik, 건강 sağlık, 안전 güvenlik, 위험 tehlike, 역사 tarih, 문화 kültür, 인구 nüfus, 세계 dünya, 국경 sınır."
+    ],
+    [
+     "Fiiller",
+     "배우다 öğrenmek - 가르치다 öğretmek, 사다 satın almak - 팔다 satmak, 열다 açmak - 닫다 kapatmak, 시작하다 başlamak - 끝나다 bitmek, 잡다 yakalamak, 지키다 korumak."
+    ],
+    [
+     "Zıt sıfatlar",
+     "크다-작다 (büyük-küçük), 많다-적다 (çok-az), 비싸다-싸다 (pahalı-ucuz), 덥다-춥다 (sıcak-soğuk hava), 가깝다-멀다 (yakın-uzak), 어렵다-쉽다 (zor-kolay)."
+    ],
+    [
+     "Sayılar",
+     "Korece sayılarda 만 on bindir: 만 = 10.000, 십만 = 100.000, 백만 = 1.000.000, 천만 = 10.000.000. Saat yerli sayılarla (아홉 시), dakika Çince kökenli sayılarla (구 분) okunur."
+    ],
+    [
+     "Kalıp ifadeler",
+     "감사합니다 teşekkür ederim, 죄송합니다 özür dilerim, 괜찮아요 sorun değil, 처음 뵙겠습니다 tanıştığımıza memnun oldum, 잘 먹겠습니다 (yemekten önce), 수고하셨습니다 emeğinize sağlık, 안녕히 가세요 (gidene) / 안녕히 계세요 (kalana)."
+    ]
+   ],
+   "mustKnow": [
+    "만 = on bin; 천만 = on milyon.",
+    "배우다 öğrenmek, 가르치다 öğretmek.",
+    "사다 almak, 팔다 satmak.",
+    "덥다 ↔ 춥다, 비싸다 ↔ 싸다.",
+    "안녕히 가세요 gidene, 안녕히 계세요 kalana.",
+    "잘 먹겠습니다 yemekten önce, 잘 먹었습니다 sonra."
+   ],
+   "haps": [
+    {
+     "f": "천만 kaç eder?",
+     "b": "On milyon."
+    },
+    {
+     "f": "'Hükümet' Korece?",
+     "b": "정부."
+    },
+    {
+     "f": "안녕히 가세요 kime söylenir?",
+     "b": "Ayrılıp giden kişiye."
+    },
+    {
+     "f": "수고하셨습니다 ne demek?",
+     "b": "Emeğinize sağlık."
+    },
+    {
+     "f": "'Havaalanı' Korece?",
+     "b": "공항."
+    },
+    {
+     "f": "팔다 ne demek?",
+     "b": "Satmak (satın almak 사다)."
+    }
+   ],
+   "minutes": 6,
+   "questions": [
+    {
+     "q": "“병원” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hastane",
+      "okul",
+      "banka",
+      "kütüphane",
+      "havaalanı"
+     ],
+     "a": 0,
+     "e": "병원 = hastane; 의사 doktor demektir.",
+     "l": 1
+    },
+    {
+     "q": "“도서관” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "müze",
+      "hastane",
+      "kitapçı",
+      "kütüphane",
+      "sinema"
+     ],
+     "a": 3,
+     "e": "도서관 = kütüphane; kitapçı 서점 olur.",
+     "l": 1
+    },
+    {
+     "q": "“경찰” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "asker",
+      "doktor",
+      "polis",
+      "avukat",
+      "öğretmen"
+     ],
+     "a": 2,
+     "e": "경찰 = polis; asker 군인 olur.",
+     "l": 1
+    },
+    {
+     "q": "“군대” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hükümet",
+      "ordu",
+      "mahkeme",
+      "okul",
+      "şirket"
+     ],
+     "a": 1,
+     "e": "군대 = ordu, askerlik.",
+     "l": 2
+    },
+    {
+     "q": "“정부” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "halk",
+      "ordu",
+      "şirket",
+      "okul",
+      "hükümet"
+     ],
+     "a": 4,
+     "e": "정부 = hükümet.",
+     "l": 2
+    },
+    {
+     "q": "“경제” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "eğitim",
+      "hukuk",
+      "ekonomi",
+      "sağlık",
+      "çevre"
+     ],
+     "a": 2,
+     "e": "경제 = ekonomi.",
+     "l": 2
+    },
+    {
+     "q": "“환경” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "ekonomi",
+      "sağlık",
+      "güvenlik",
+      "çevre",
+      "kültür"
+     ],
+     "a": 3,
+     "e": "환경 = çevre; 환경 오염 = çevre kirliliği.",
+     "l": 2
+    },
+    {
+     "q": "“건강” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "sağlık",
+      "mutluluk",
+      "güvenlik",
+      "zenginlik",
+      "başarı"
+     ],
+     "a": 0,
+     "e": "건강 = sağlık.",
+     "l": 2
+    },
+    {
+     "q": "“안전” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "tehlike",
+      "güvenlik",
+      "barış",
+      "sağlık",
+      "özgürlük"
+     ],
+     "a": 1,
+     "e": "안전 = güvenlik; tehlike 위험 olur.",
+     "l": 2
+    },
+    {
+     "q": "“역사” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "coğrafya",
+      "tarih",
+      "edebiyat",
+      "matematik",
+      "felsefe"
+     ],
+     "a": 1,
+     "e": "역사 = tarih (bilim dalı).",
+     "l": 1
+    },
+    {
+     "q": "“가족” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "aile",
+      "arkadaş",
+      "komşu",
+      "öğrenci",
+      "misafir"
+     ],
+     "a": 0,
+     "e": "가족 = aile.",
+     "l": 1
+    },
+    {
+     "q": "“날씨” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "mevsim",
+      "hava (durumu)",
+      "gökyüzü",
+      "takvim",
+      "zaman"
+     ],
+     "a": 1,
+     "e": "날씨 = hava durumu.",
+     "l": 1
+    },
+    {
+     "q": "“배우다” fiilinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "öğretmek",
+      "unutmak",
+      "okumak",
+      "öğrenmek",
+      "yazmak"
+     ],
+     "a": 3,
+     "e": "배우다 = öğrenmek; öğretmek 가르치다 olur.",
+     "l": 2
+    },
+    {
+     "q": "“가르치다” fiilinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "öğrenmek",
+      "sormak",
+      "cevaplamak",
+      "anlamak",
+      "öğretmek"
+     ],
+     "a": 4,
+     "e": "가르치다 = öğretmek.",
+     "l": 2
+    },
+    {
+     "q": "“팔다” fiilinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "satın almak",
+      "ödemek",
+      "kiralamak",
+      "satmak",
+      "saklamak"
+     ],
+     "a": 3,
+     "e": "팔다 = satmak; satın almak 사다 olur.",
+     "l": 2
+    },
+    {
+     "q": "“크다” (büyük olmak) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "많다",
+      "작다",
+      "높다",
+      "길다",
+      "좋다"
+     ],
+     "a": 1,
+     "e": "크다 (büyük) ↔ 작다 (küçük).",
+     "l": 1
+    },
+    {
+     "q": "“덥다” (sıcak olmak) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "맵다",
+      "짜다",
+      "달다",
+      "춥다",
+      "쓰다"
+     ],
+     "a": 3,
+     "e": "덥다 (hava sıcak) ↔ 춥다 (hava soğuk).",
+     "l": 2
+    },
+    {
+     "q": "“비싸다” (pahalı olmak) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "크다",
+      "많다",
+      "싸다",
+      "좋다",
+      "빠르다"
+     ],
+     "a": 2,
+     "e": "비싸다 (pahalı) ↔ 싸다 (ucuz).",
+     "l": 1
+    },
+    {
+     "q": "‘havaalanı’ kelimesinin Korece karşılığı hangisidir?",
+     "o": [
+      "역",
+      "항구",
+      "공항",
+      "병원",
+      "시장"
+     ],
+     "a": 2,
+     "e": "공항 = havaalanı; 역 istasyon, 항구 liman, 시장 pazar.",
+     "l": 2
+    },
+    {
+     "q": "‘bilgisayar’ kelimesinin Korece karşılığı hangisidir?",
+     "o": [
+      "휴대폰",
+      "컴퓨터",
+      "텔레비전",
+      "전화",
+      "영화"
+     ],
+     "a": 1,
+     "e": "컴퓨터 = bilgisayar; 휴대폰 cep telefonu.",
+     "l": 1
+    },
+    {
+     "q": "‘öğretmen’ kelimesinin Korece karşılığı hangisidir?",
+     "o": [
+      "선생님",
+      "학생",
+      "의사",
+      "경찰관",
+      "운전기사"
+     ],
+     "a": 0,
+     "e": "선생님 = öğretmen; 학생 öğrenci.",
+     "l": 1
+    },
+    {
+     "q": "‘dünya’ kelimesinin Korece karşılığı hangisidir?",
+     "o": [
+      "나라",
+      "도시",
+      "사회",
+      "세계",
+      "지역"
+     ],
+     "a": 3,
+     "e": "세계 = dünya; 나라 ülke, 도시 şehir.",
+     "l": 2
+    },
+    {
+     "q": "‘arkadaş’ kelimesinin Korece karşılığı hangisidir?",
+     "o": [
+      "가족",
+      "이웃",
+      "친구",
+      "사장",
+      "손님"
+     ],
+     "a": 2,
+     "e": "친구 = arkadaş; 이웃 komşu, 손님 misafir.",
+     "l": 1
+    },
+    {
+     "q": "‘para’ kelimesinin Korece karşılığı hangisidir?",
+     "o": [
+      "돈",
+      "시간",
+      "일",
+      "집",
+      "옷"
+     ],
+     "a": 0,
+     "e": "돈 = para; 시간 zaman, 집 ev, 옷 giysi.",
+     "l": 1
+    },
+    {
+     "q": "Birine teşekkür ederken söylenen ifade hangisidir?",
+     "o": [
+      "죄송합니다",
+      "안녕히 가세요",
+      "처음 뵙겠습니다",
+      "괜찮아요",
+      "감사합니다"
+     ],
+     "a": 4,
+     "e": "감사합니다 = teşekkür ederim; 죄송합니다 özür dilerim.",
+     "l": 1
+    },
+    {
+     "q": "“처음 뵙겠습니다” ifadesi hangi durumda söylenir?",
+     "o": [
+      "Vedalaşırken",
+      "Yemeğe başlarken",
+      "Özür dilerken",
+      "Birinin doğum gününde",
+      "Biriyle ilk kez tanışırken"
+     ],
+     "a": 4,
+     "e": "처음 뵙겠습니다 = ilk kez tanışıyoruz, memnun oldum.",
+     "l": 2
+    },
+    {
+     "q": "“잘 먹겠습니다” ifadesi ne zaman söylenir?",
+     "o": [
+      "Yemeğe başlarken",
+      "Yemek bittikten sonra",
+      "Yatmadan önce",
+      "Evden çıkarken",
+      "Telefonu açarken"
+     ],
+     "a": 0,
+     "e": "잘 먹겠습니다 yemekten önce, 잘 먹었습니다 yemekten sonra söylenir.",
+     "l": 2
+    },
+    {
+     "q": "“수고하셨습니다” ifadesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Afiyet olsun.",
+      "Geçmiş olsun.",
+      "Emeğinize sağlık.",
+      "Hoş geldiniz.",
+      "İyi yolculuklar."
+     ],
+     "a": 2,
+     "e": "수고하셨습니다 bir iş bittiğinde karşıdakinin emeğini takdir etmek için söylenir.",
+     "l": 3
+    },
+    {
+     "q": "“안녕히 가세요” ifadesi kime söylenir?",
+     "o": [
+      "Kalan kişiye, giden tarafından (hoşça kal)",
+      "Sabah ilk karşılaşılan kişiye",
+      "Telefonu açan kişiye",
+      "Yemek ikram eden kişiye",
+      "Ayrılıp giden kişiye (güle güle)"
+     ],
+     "a": 4,
+     "e": "안녕히 가세요 gidene; 안녕히 계세요 ise giden kişi tarafından kalana söylenir.",
+     "l": 3
+    },
+    {
+     "q": "“괜찮아요” ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Özür dilerim.",
+      "Çok teşekkürler.",
+      "Bilmiyorum.",
+      "Lütfen.",
+      "Sorun değil, iyiyim."
+     ],
+     "a": 4,
+     "e": "괜찮아요 = sorun değil, iyiyim, olur.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "ko_ceviri",
+   "title": "Cümle çevirisi (Korece ⇄ Türkçe)",
+   "summary": [
+    [
+     "Soru tipi",
+     "Korece YDS'de sorular çeviri ağırlıklıdır: Korece cümlenin en uygun Türkçe karşılığı ya da Türkçe cümlenin en uygun Korece karşılığı sorulur. Yanlış şıklar genellikle tek ayrıntıyı (zaman, olumsuzluk, özne) bozar."
+    ],
+    [
+     "Türkçeye yakınlık",
+     "Korece de yüklemi sona koyar ve ek alır; bu yüzden çoğu cümle Türkçeye sırası bozulmadan aktarılabilir. Özne sık sık düşer; bağlamdan çıkarılır."
+    ],
+    [
+     "Zaman ve olumsuzluk",
+     "-았/었- geçmiş, -(으)ㄹ 거예요 gelecek, -고 있다 şimdiki zaman. 안 basit olumsuzluk, 못 yapamama bildirir; 아직 안 + geçmiş = henüz …madı; 아무도 + olumsuz = kimse."
+    ],
+    [
+     "Bağlaçların anlamı",
+     "-아서/어서, -기 때문에 sebep; -지만 karşıtlık; -(으)면 koşul; -아도/어도 '…se bile'; -는 동안 '…iken'; -자마자 '…ar …maz'; -뿐만 아니라 '…yalnızca değil'; -(으)ㄹ수록 '…dıkça'."
+    ],
+    [
+     "Eklerin yeri",
+     "만 (yalnızca) ve 도 (da) hangi sözcüğe eklenirse anlamı ona yükler: 그 사람만 대답할 수 있다 (yalnızca o) ≠ 이 질문에만 대답했다 (yalnızca bu soruya)."
+    ],
+    [
+     "Yöntem",
+     "1) Yüklemi ve zamanı bulun. 2) Olumsuzluğa bakın. 3) Özne-nesne eklerini (이/가, 을/를) eşleyin. 4) Bağlama ekinin mantığını koruyun. 5) Sayı ve zamanları kontrol edin."
+    ]
+   ],
+   "mustKnow": [
+    "Yanlış şıklar çoğu kez tek ayrıntıyı bozar.",
+    "-자마자 = …ar …maz.",
+    "-는 동안 = …iken.",
+    "-(으)ㄹ수록 = …dıkça.",
+    "-아도/어도 = …se bile.",
+    "만 hangi sözcüğe eklenirse 'yalnızca' onu sınırlar."
+   ],
+   "haps": [
+    {
+     "f": "-는 동안 Türkçesi?",
+     "b": "…iken, …dığı sürece."
+    },
+    {
+     "f": "-(으)ㄴ 지 + süre + 되다?",
+     "b": "…eli … oldu: 온 지 2년 = geleli iki yıl."
+    },
+    {
+     "f": "아직 안 먹었어요?",
+     "b": "Henüz yemedim."
+    },
+    {
+     "f": "-기로 결정하다?",
+     "b": "…meye karar vermek."
+    },
+    {
+     "f": "-뿐만 아니라?",
+     "b": "…yalnızca değil, … da."
+    },
+    {
+     "f": "안 ile 못 farkı?",
+     "b": "안 yapmamak, 못 yapamamak."
+    }
+   ],
+   "minutes": 6,
+   "questions": [
+    {
+     "q": "“저는 어제 친구와 같이 영화를 봤어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Dün arkadaşımla birlikte film izledim.",
+      "Yarın arkadaşımla film izleyeceğim.",
+      "Dün arkadaşım tek başına film izledi.",
+      "Dün arkadaşımla film izlemedim.",
+      "Dün arkadaşımla kitap okudum."
+     ],
+     "a": 0,
+     "e": "어제 = dün, 친구와 같이 = arkadaşla birlikte, 봤어요 = izledim.",
+     "l": 1
+    },
+    {
+     "q": "“비가 와서 경기가 연기되었어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yağmur yağmasına rağmen maç yapıldı.",
+      "Maç ertelendiği için yağmur yağdı.",
+      "Yağmur yağarsa maç ertelenecek.",
+      "Yağmur yağdığı için maç ertelendi.",
+      "Yağmur yağdığı için maç erken başladı."
+     ],
+     "a": 3,
+     "e": "-아서/어서 sebep bildirir; 연기되다 = ertelenmek.",
+     "l": 2
+    },
+    {
+     "q": "“한국어는 어렵지만 재미있어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Korece kolay ama sıkıcı.",
+      "Korece zor ama eğlenceli.",
+      "Korece zor olduğu için sıkıcı.",
+      "Korece hem zor hem sıkıcı.",
+      "Korece eğlenceli olduğu için kolay."
+     ],
+     "a": 1,
+     "e": "-지만 = ama; 어렵다 zor, 재미있다 eğlenceli.",
+     "l": 1
+    },
+    {
+     "q": "“시간이 있으면 저에게 전화하세요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Vaktiniz olmadığı için beni aramayın.",
+      "Vaktim olursa sizi ararım.",
+      "Vaktiniz olsaydı beni arardınız.",
+      "Beni aradığınızda vaktim yoktu.",
+      "Vaktiniz olursa beni arayın."
+     ],
+     "a": 4,
+     "e": "-(으)면 koşul; 저에게 전화하세요 = beni arayın.",
+     "l": 2
+    },
+    {
+     "q": "“저는 한국에 가 본 적이 없어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kore'ye hiç gitmedim.",
+      "Kore'ye birkaç kez gittim.",
+      "Kore'ye gelecek yıl gideceğim.",
+      "Kore'ye gitmek istemiyorum.",
+      "Kore'den yeni döndüm."
+     ],
+     "a": 0,
+     "e": "-아/어 본 적이 없다 = hiç …madım.",
+     "l": 2
+    },
+    {
+     "q": "“경찰이 그 사고를 조사하고 있어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Polis o kazayı soruşturmayı bitirdi.",
+      "Polis o kazayı soruşturmayacak.",
+      "Polis o kazayı soruşturuyor.",
+      "Polis o kazada yaralandı.",
+      "O kazayı polis değil savcı soruşturuyor."
+     ],
+     "a": 2,
+     "e": "-고 있다 süren eylem; 조사하다 = soruşturmak; 사고 = kaza.",
+     "l": 2
+    },
+    {
+     "q": "“이 문제는 그 문제보다 훨씬 어려워요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "O soru bu sorudan çok daha zor.",
+      "Bu soru o soru kadar zor değil.",
+      "İki soru da kolay.",
+      "Bu soru o sorudan biraz daha kolay.",
+      "Bu soru o sorudan çok daha zor."
+     ],
+     "a": 4,
+     "e": "A는 B보다 훨씬 = A, B'den çok daha …",
+     "l": 2
+    },
+    {
+     "q": "“저는 아침을 아직 안 먹었어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Henüz kahvaltı yapmadım.",
+      "Kahvaltıyı çoktan yaptım.",
+      "Kahvaltı yapmayı sevmem.",
+      "Yarın kahvaltı yapmayacağım.",
+      "Her sabah kahvaltı yaparım."
+     ],
+     "a": 0,
+     "e": "아직 안 + geçmiş zaman = henüz …madım.",
+     "l": 2
+    },
+    {
+     "q": "“창문을 닫아 주세요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Lütfen pencereyi kapatın.",
+      "Lütfen pencereyi açın.",
+      "Lütfen kapıyı kapatın.",
+      "Pencereyi kapatmayın.",
+      "Pencere kapalı mı?"
+     ],
+     "a": 0,
+     "e": "창문 = pencere, 닫다 = kapatmak, -아/어 주세요 = lütfen yapın.",
+     "l": 1
+    },
+    {
+     "q": "“그는 영어뿐만 아니라 프랑스어도 할 수 있어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "İngilizce konuşabiliyor ama Fransızca konuşamıyor.",
+      "Ne İngilizce ne de Fransızca konuşabiliyor.",
+      "Fransızcayı İngilizceden daha iyi konuşuyor.",
+      "Yalnızca Fransızca konuşabiliyor.",
+      "O, yalnızca İngilizce değil, Fransızca da konuşabiliyor."
+     ],
+     "a": 4,
+     "e": "-뿐만 아니라 …도 = yalnızca … değil … da.",
+     "l": 3
+    },
+    {
+     "q": "“정부는 최저임금을 올리기로 결정했어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hükümet asgari ücreti düşürmeye karar verdi.",
+      "Hükümet asgari ücreti artırmayı reddetti.",
+      "Hükümet vergileri artırmaya karar verdi.",
+      "İşçiler asgari ücretin artırılmasını istedi.",
+      "Hükümet asgari ücreti artırmaya karar verdi."
+     ],
+     "a": 4,
+     "e": "-기로 결정하다 = …meye karar vermek; 올리다 = artırmak.",
+     "l": 3
+    },
+    {
+     "q": "“우리는 환경을 보호해야 해요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çevreyi korumak zorunda değiliz.",
+      "Çevreyi korumalıyız.",
+      "Çevreyi koruduk.",
+      "Çevre bizi korumalıdır.",
+      "Çevreyi korumayı unuttuk."
+     ],
+     "a": 1,
+     "e": "-아야/어야 하다 = -meli; 보호하다 = korumak.",
+     "l": 2
+    },
+    {
+     "q": "“집에 도착하자마자 잠을 잤어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Eve vardıktan çok sonra uyudum.",
+      "Uyur uyumaz eve gittim.",
+      "Eve varır varmaz uyudum.",
+      "Eve varmadan önce uyudum.",
+      "Eve varınca uyuyamadım."
+     ],
+     "a": 2,
+     "e": "-자마자 = …ar …maz.",
+     "l": 3
+    },
+    {
+     "q": "“열심히 공부했기 때문에 시험에 합격했어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çok çalışmama rağmen sınavı geçemedim.",
+      "Sınavı geçmek için çok çalışmalıyım.",
+      "Çok çalıştığım için sınavı geçtim.",
+      "Çok çalışmadığım için sınavı geçemedim.",
+      "Sınavı geçtiğim için çok çalıştım."
+     ],
+     "a": 2,
+     "e": "-기 때문에 sebep; 합격하다 = sınavı geçmek.",
+     "l": 2
+    },
+    {
+     "q": "“언제 튀르키예에 오셨어요?” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Türkiye'ye neden geldiniz?",
+      "Türkiye'ye nasıl geldiniz?",
+      "Türkiye'ye ne zaman gideceksiniz?",
+      "Türkiye'ye ne zaman geldiniz?",
+      "Türkiye'ye kiminle geldiniz?"
+     ],
+     "a": 3,
+     "e": "언제 = ne zaman; 오셨어요 saygılı geçmiş zamandır.",
+     "l": 1
+    },
+    {
+     "q": "“이 도시의 인구는 천만 명이 넘어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu şehrin nüfusu bir milyonu aşıyor.",
+      "Bu şehrin nüfusu yüz milyonu aşıyor.",
+      "Bu şehrin nüfusu on milyonun altında.",
+      "Bu şehrin nüfusu on bin kişidir.",
+      "Bu şehrin nüfusu on milyonu aşıyor."
+     ],
+     "a": 4,
+     "e": "만 = on bin; 천만 = bin × on bin = on milyon. 넘다 = aşmak.",
+     "l": 3
+    },
+    {
+     "q": "“내일 날씨가 좋으면 산에 갈 거예요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hava güzel olmasa da yarın dağa gideceğim.",
+      "Yarın hava güzel olursa dağa gideceğim.",
+      "Dün hava güzel olduğu için dağa gittim.",
+      "Yarın hava kötü olursa dağa gideceğim.",
+      "Hava güzel olmayacağı için yarın dağa gitmeyeceğim."
+     ],
+     "a": 1,
+     "e": "-(으)면 koşul, -(으)ㄹ 거예요 gelecek zaman.",
+     "l": 2
+    },
+    {
+     "q": "“군인들이 국경을 지키고 있어요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Askerler sınırı terk etti.",
+      "Polisler sınırı koruyor.",
+      "Askerler sınırı koruyor.",
+      "Askerler başkenti koruyor.",
+      "Askerler sınırı geçti."
+     ],
+     "a": 2,
+     "e": "군인 = asker, 국경 = sınır, 지키다 = korumak.",
+     "l": 2
+    },
+    {
+     "q": "“할머니께서 지금 주무세요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Büyükannem şu anda yemek yiyor.",
+      "Büyükannem az önce uyandı.",
+      "Büyükannem şu anda uyumuyor.",
+      "Büyükannem şu anda uyuyor.",
+      "Büyükannem yarın gelecek."
+     ],
+     "a": 3,
+     "e": "주무시다, 자다 (uyumak) fiilinin saygı biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "“형은 저보다 세 살 많아요.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Ağabeyim benden üç yaş büyük.",
+      "Ben ağabeyimden üç yaş büyüğüm.",
+      "Ağabeyim benden üç yaş küçük.",
+      "Ağabeyim üç yaşında.",
+      "Üç ağabeyim var."
+     ],
+     "a": 0,
+     "e": "A는 B보다 세 살 많다 = A, B'den üç yaş büyük.",
+     "l": 2
+    },
+    {
+     "q": "“Yarın yağmur yağarsa evde kalacağız.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "내일 비가 와서 밖에 나갔어요.",
+      "내일 비가 와도 밖에 나갈 거예요.",
+      "내일 비가 오면 집에 있을 거예요.",
+      "내일 비가 안 오면 집에 있을 거예요.",
+      "어제 비가 와서 집에 있었어요."
+     ],
+     "a": 2,
+     "e": "Koşul -(으)면, gelecek -(으)ㄹ 거예요 ile verilir; -아도 '…se bile' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Bu kitabı daha önce okudum.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "이 책을 아직 안 읽었어요.",
+      "내일 이 책을 읽을 거예요.",
+      "이 책을 읽고 싶지 않아요.",
+      "이 책을 전에 읽은 적이 있어요.",
+      "이 책은 제가 썼어요."
+     ],
+     "a": 3,
+     "e": "전에 = önceden; -(으)ㄴ 적이 있다 deneyim bildirir.",
+     "l": 2
+    },
+    {
+     "q": "“Ofis istasyona çok yakın.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "사무실은 역에서 아주 멀어요.",
+      "사무실은 역에서 아주 가까워요.",
+      "역은 사무실 안에 있어요.",
+      "사무실에서 역까지 걸어갔어요.",
+      "사무실 근처에 역이 없어요."
+     ],
+     "a": 1,
+     "e": "가깝다 = yakın, 멀다 = uzak.",
+     "l": 2
+    },
+    {
+     "q": "“Hiç Kore yemeği yedin mi?” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "한국 음식을 먹어 본 적이 있어요?",
+      "한국 음식을 좋아해요?",
+      "한국 음식을 만들 수 있어요?",
+      "한국 음식을 먹고 싶어요?",
+      "지금 한국 음식을 먹고 있어요?"
+     ],
+     "a": 0,
+     "e": "Deneyim sorusu -아/어 본 적이 있어요? ile sorulur.",
+     "l": 2
+    },
+    {
+     "q": "“Polis şüpheliyi yakaladı.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "용의자가 도망갔어요.",
+      "경찰이 용의자를 잡았어요.",
+      "경찰이 용의자를 못 잡았어요.",
+      "용의자가 경찰을 잡았어요.",
+      "경찰이 용의자를 찾고 있어요."
+     ],
+     "a": 1,
+     "e": "잡다 = yakalamak; özne eki 이 polise, nesne eki 를 şüpheliye gelir.",
+     "l": 2
+    },
+    {
+     "q": "“Toplantı saat dokuzda başlayacak.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "회의는 아홉 시에 끝날 거예요.",
+      "회의는 아홉 시간 동안 했어요.",
+      "회의는 아홉 시에 시작할 거예요.",
+      "회의는 9일에 시작해요.",
+      "회의가 시작한 지 9분 됐어요."
+     ],
+     "a": 2,
+     "e": "아홉 시 = saat dokuz; 아홉 시간 dokuz saat süre, 9일 ayın dokuzudur.",
+     "l": 2
+    },
+    {
+     "q": "“Bana yardım eder misiniz?” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "저 좀 도와주시겠어요?",
+      "제가 도와드릴까요?",
+      "왜 저를 안 도와주세요?",
+      "저는 도움이 필요 없어요.",
+      "저를 많이 도와주셨어요."
+     ],
+     "a": 0,
+     "e": "도와주시겠어요? kibar rica kalıbıdır; 도와드릴까요? ise 'yardım edeyim mi?' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Hastaneye nasıl gidebilirim?” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "병원에 왜 가요?",
+      "병원은 몇 시에 문을 열어요?",
+      "병원에 가 본 적이 있어요?",
+      "병원이 여기에서 멀어요?",
+      "병원에 어떻게 가요?"
+     ],
+     "a": 4,
+     "e": "어떻게 = nasıl; yol sorarken kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "“Sınavdan önce iyice dinlenmelisin.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "시험 후에 푹 쉬어야 해요.",
+      "시험 전에 푹 쉬어야 해요.",
+      "시험 전에 쉬지 않아도 돼요.",
+      "너무 많이 쉬어서 시험을 못 봤어요.",
+      "시험 중에 쉬어야 해요."
+     ],
+     "a": 1,
+     "e": "전에 = önce, 후에 = sonra; -아야/어야 하다 = -meli.",
+     "l": 2
+    },
+    {
+     "q": "“Bu mektup İngilizce yazılmış.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "이 편지는 한국어로 쓰였어요.",
+      "이 편지는 영어로 쓰였어요.",
+      "이 편지를 영어로 쓸 거예요.",
+      "이 편지는 영어로 쓰이지 않았어요.",
+      "이 편지는 영국 사람에게 보낸 거예요."
+     ],
+     "a": 1,
+     "e": "영어로 = İngilizce olarak; 쓰이다 = yazılmak (edilgen).",
+     "l": 3
+    },
+    {
+     "q": "“Hava o kadar sıcaktı ki kimse dışarı çıkmadı.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "날씨가 너무 추워서 아무도 밖에 나가지 않았어요.",
+      "날씨가 더웠지만 모두 밖에 나갔어요.",
+      "날씨가 너무 더워서 모두 밖에 나갔어요.",
+      "날씨가 너무 더워서 아무도 밖에 나가지 않았어요.",
+      "날씨가 덥지 않으면 밖에 나갈 거예요."
+     ],
+     "a": 3,
+     "e": "아무도 + olumsuz = kimse; 덥다 sıcak, 춥다 soğuk.",
+     "l": 3
+    },
+    {
+     "q": "“Kardeşim televizyon izlerken ben ödevimi yaptım.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "제가 텔레비전을 보는 동안 동생은 숙제를 했어요.",
+      "동생이 숙제를 하는 동안 저는 텔레비전을 봤어요.",
+      "동생과 저는 같이 텔레비전을 봤어요.",
+      "동생이 텔레비전을 보는 동안 저는 숙제를 했어요.",
+      "숙제를 다 하고 나서 텔레비전을 봤어요."
+     ],
+     "a": 3,
+     "e": "-는 동안 = …iken; televizyonu kardeş izliyor, ödevi ben yapıyorum.",
+     "l": 3
+    },
+    {
+     "q": "“Ne kadar çok pratik yaparsan o kadar iyi konuşursun.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "연습을 적게 할수록 더 잘 말할 수 있어요.",
+      "말을 잘하니까 연습할 필요가 없어요.",
+      "연습을 많이 할수록 더 잘 말할 수 있어요.",
+      "연습을 많이 했지만 말을 잘 못해요.",
+      "연습을 하면 말을 하지 마세요."
+     ],
+     "a": 2,
+     "e": "-(으)ㄹ수록 = …dıkça; ne kadar … o kadar …",
+     "l": 3
+    },
+    {
+     "q": "“O hem çalışkan hem de dürüst.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "그는 부지런하지도 정직하지도 않아요.",
+      "그는 부지런하지만 정직하지 않아요.",
+      "그는 정직하지만 게을러요.",
+      "그는 부지런하고 정직해요.",
+      "그는 저보다 부지런해요."
+     ],
+     "a": 3,
+     "e": "-고 iki sıfatı 've' ile bağlar; 부지런하다 çalışkan, 정직하다 dürüst.",
+     "l": 2
+    },
+    {
+     "q": "“Çevre kirliliği ciddi bir sorun hâline geldi.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "환경 오염은 심각한 문제가 아니에요.",
+      "환경 오염 문제는 이미 해결되었어요.",
+      "심각한 문제가 환경 오염을 일으켰어요.",
+      "환경 오염을 줄여야 해요.",
+      "환경 오염이 심각한 문제가 되었어요."
+     ],
+     "a": 4,
+     "e": "…이/가 되다 = … hâline gelmek; 심각하다 = ciddi.",
+     "l": 3
+    },
+    {
+     "q": "“Türkiye'ye geleli iki yıl oldu.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "2년 후에 튀르키예에 올 거예요.",
+      "튀르키예에서 두 달 동안 살았어요.",
+      "튀르키예에 온 지 2년이 되었어요.",
+      "2년 전에 튀르키예를 떠났어요.",
+      "튀르키예에 두 번 왔어요."
+     ],
+     "a": 2,
+     "e": "-(으)ㄴ 지 + süre + 되다 = …eli … oldu.",
+     "l": 3
+    },
+    {
+     "q": "“Kapıyı açar mısınız?” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "문을 닫아 주시겠어요?",
+      "문이 열려 있어요?",
+      "문을 열지 마세요.",
+      "문을 열었어요?",
+      "문을 열어 주시겠어요?"
+     ],
+     "a": 4,
+     "e": "열다 = açmak, 닫다 = kapatmak; -아/어 주시겠어요? kibar rica.",
+     "l": 1
+    },
+    {
+     "q": "“Ben öğrenciyim, kız kardeşim öğretmen.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "저는 선생님이고 여동생은 학생이에요.",
+      "저는 학생이고 여동생은 선생님이에요.",
+      "저와 여동생은 모두 학생이에요.",
+      "저는 학생이 아니고 여동생은 선생님이에요.",
+      "여동생은 학생이고 저도 학생이에요."
+     ],
+     "a": 1,
+     "e": "-이고 iki isim cümlesini bağlar; 여동생 = kız kardeş.",
+     "l": 1
+    },
+    {
+     "q": "“Saat kaçta kalkıyorsunuz?” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "몇 시에 일어나요?",
+      "몇 시에 자요?",
+      "몇 시간 동안 자요?",
+      "언제 일어났어요?",
+      "왜 일찍 일어나요?"
+     ],
+     "a": 0,
+     "e": "몇 시에 = saat kaçta; 일어나다 = kalkmak, 자다 = uyumak.",
+     "l": 1
+    },
+    {
+     "q": "“Bu soruyu yalnızca o cevaplayabilir.” cümlesinin en uygun Korece karşılığı hangisidir?",
+     "o": [
+      "그 사람은 이 질문에 대답할 수 없어요.",
+      "모두 이 질문에 대답할 수 있어요.",
+      "그 사람은 이 질문에만 대답했어요.",
+      "이 질문에는 그 사람만 대답할 수 있어요.",
+      "그 사람이 저에게 이 질문을 했어요."
+     ],
+     "a": 3,
+     "e": "만 = yalnızca; hangi sözcüğe eklendiğine dikkat: 그 사람만 = yalnızca o.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

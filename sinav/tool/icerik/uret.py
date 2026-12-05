@@ -5,13 +5,17 @@ Kaynak biçimi (bir ders):
   "id": "tarih", "name": "Tarih", "color": "0xFFE8467C",
   "topics": [{
     "id": "osmanli_kurulus", "title": "...", "minutes": 5,
+    "kaynak"?: "konu dayanağı (ör. 5237 sayılı Türk Ceza Kanunu)",
     "summary": [["Başlık", "Metin"], ...],
     "mustKnow": ["..."],
     "haps": [{"id"?: "...", "f": "ön", "b": "arka", "hot"?: true}],
-    "questions": [{"id"?: "...", "q": "soru", "o": ["A", "B", ...], "a": 0, "e": "açıklama", "l"?: 1|2|3}]
+    "questions": [{"id"?: "...", "q": "soru", "o": ["A", "B", ...], "a": 0, "e": "açıklama", "l"?: 1|2|3, "k"?: "dayanak"}]
   }]
 }
 id verilmezse h_<konu>_<n> / q_<konu>_<n> üretilir (sıra değişmemeli: ilerleme kayıtları bu kimliklere bağlı).
+
+Dayanak: sorunun "k" alanı yoksa metindeki madde atfından türetilir (tool/icerik/dayanak.py,
+ör. "Anayasa m. 104"); o da yoksa uygulama konunun "kaynak" alanını gösterir.
 
 Denetimler: benzersiz kimlikler, tam 5 şık, cevap aralıkta, boş metin yok, tekrar eden soru yok.
 Program üretimli sorular (content/uretilen/<ders>.json, konu → soru listesi) konunun sonuna eklenir.
@@ -25,13 +29,16 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from dayanak import question_source  # noqa: E402
+
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 SRC = os.path.join(ROOT, 'content', 'kaynak')
 OUT = os.path.join(ROOT, 'lib', 'content')
 GEN = os.path.join(ROOT, 'content', 'uretilen')  # tool/icerik/sayisal.py çıktıları
 
 # Derslerin uygulamadaki sırası (listede olmayanlar sona, ada göre).
-ORDER = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'edebiyat', 'fizik', 'kimya', 'biyoloji', 'fen', 'inkilap', 'din', 'kolluk', 'askeri', 'misyon', 'mulakat', 'hukuk', 'tip_temel', 'grammar', 'vocabulary', 'reading', 'almanca', 'fransizca', 'arapca', 'rusca', 'ispanyolca', 'italyanca', 'trafik', 'ilkyardim', 'motor', 'trafik_adabi']
+ORDER = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'edebiyat', 'fizik', 'kimya', 'biyoloji', 'fen', 'inkilap', 'din', 'kolluk', 'askeri', 'misyon', 'mulakat', 'hukuk', 'tip_temel', 'grammar', 'vocabulary', 'reading', 'almanca', 'fransizca', 'arapca', 'rusca', 'japonca', 'portekizce', 'farsca', 'yunanca', 'bulgarca', 'cince', 'korece', 'hollandaca', 'ispanyolca', 'italyanca', 'trafik', 'ilkyardim', 'motor', 'trafik_adabi']
 
 
 def s(x):
@@ -91,6 +98,7 @@ def main():
     qtexts = {}
     subjects = []
     stats = []
+    src_count = {'elle': 0, 'madde': 0, 'hesap': 0, 'konu': 0, None: 0}
     for path in sorted(glob.glob(os.path.join(SRC, '*.json'))):
         d = json.load(open(path, encoding='utf-8'))
         sid = d['id']
@@ -112,7 +120,9 @@ def main():
             ids.add(tid)
             if not t.get('summary') or not t.get('title'):
                 fail('özet/başlık yok: ' + tid)
-            lines.append('  Topic(id: %s, title: %s, minutes: %d, summary: [' % (s(tid), s(t['title']), int(t.get('minutes', 5))))
+            tsrc = (t.get('kaynak') or '').strip()
+            lines.append('  Topic(id: %s, title: %s, minutes: %d%s, summary: [' % (
+                s(tid), s(t['title']), int(t.get('minutes', 5)), ', source: %s' % s(tsrc) if tsrc else ''))
             for h, b in t['summary']:
                 lines.append('    SummaryPart(%s, %s),' % (s(h), s(b)))
             lines.append('  ], mustKnow: [')
@@ -149,8 +159,11 @@ def main():
                 if not q.get('e', '').strip():
                     fail('%s: açıklama yok' % qid)
                 lvl = int(q.get('l', 2))
-                lines.append('    Question(%s, %s, [%s], %d, %s%s),' % (
-                    s(qid), s(q['q']), ', '.join(s(x) for x in o), ans, s(q['e']), '' if lvl == 2 else ', level: %d' % lvl))
+                qsrc, kind = question_source(q, qid, sid, tid)
+                src_count[kind if kind else ('konu' if tsrc else None)] += 1
+                lines.append('    Question(%s, %s, [%s], %d, %s%s%s),' % (
+                    s(qid), s(q['q']), ', '.join(s(x) for x in o), ans, s(q['e']), '' if lvl == 2 else ', level: %d' % lvl,
+                    ', source: %s' % s(qsrc) if qsrc else ''))
                 nq += 1
             lines.append('  ]),')
         if gen:
@@ -170,6 +183,8 @@ def main():
     for sid, nt, nh, nq in stats:
         print('%-14s %3d konu %4d hap %4d soru' % (sid, nt, nh, nq))
     print('TOPLAM %d konu, %d soru' % (sum(x[1] for x in stats), sum(x[3] for x in stats)))
+    print('DAYANAK madde %d, elle %d, hesap %d, konu %d, yok %d' % (
+        src_count['madde'], src_count['elle'], src_count['hesap'], src_count['konu'], src_count[None]))
 
 
 if __name__ == '__main__':

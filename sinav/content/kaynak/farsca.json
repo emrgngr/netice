@@ -1,0 +1,1539 @@
+{
+ "id": "farsca",
+ "name": "Farsça",
+ "color": "0xFF0F766E",
+ "topics": [
+  {
+   "id": "fa_gramer",
+   "title": "Temel dil bilgisi: fiil, edat, kip",
+   "minutes": 6,
+   "summary": [
+    [
+     "Yazı ve ses",
+     "Farsça sağdan sola, Arap harflerine پ چ ژ گ eklenmiş 32 harfle yazılır. Kısa ünlüler çoğunlukla yazılmaz; ön ekler arasında yarım boşluk (ZWNJ) kullanılır: می‌روم."
+    ],
+    [
+     "Şahıs zamirleri ve 'olmak'",
+     "من، تو، او، ما، شما، آن‌ها. 'Olmak': هستم، هستی، است، هستیم، هستید، هستند; geçmişte بودم، بودی، بود... Kısa ekler: -am, -i, -ast, -im, -id, -and."
+    ],
+    [
+     "Fiil kökleri",
+     "Her fiilin iki kökü vardır: geçmiş kök (mastar -ن düşer: رفتن → رفت) ve şimdiki kök (رو). Geçmiş zaman geçmiş kök + şahıs eki: رفتم، رفتی، رفت، رفتیم، رفتید، رفتند."
+    ],
+    [
+     "Şimdiki zaman ve süreklilik",
+     "می + şimdiki kök + şahıs eki: می‌روم (gidiyorum/giderim). Şu an süren eylem: دارم می‌روم. Geçmişte süren/alışkanlık: می‌رفتم; geçmişte süren an: داشتم می‌رفتم."
+    ],
+    [
+     "Diğer zamanlar",
+     "Gelecek: خواهم + geçmiş kök (خواهم رفت). Naklî geçmiş (deneyim, sonucu süren): رفته‌ام. Uzak geçmiş: رفته بودم (gitmiştim). Olumsuzluk ن-/نمی- önekiyle: نرفتم، نمی‌روم."
+    ],
+    [
+     "Subjonktif ve emir",
+     "ب + şimdiki kök + şahıs eki: بروم. باید، می‌خواهم، می‌توانم، تا (amaç) ve gerçek şart اگر'den sonra gelir. Emir: برو، بروید; olumsuz emir: نرو، نروید."
+    ],
+    [
+     "Edatlar ve را",
+     "در (-de), به (-e), از (-den), با (ile), برای (için), تا (-e kadar). Belirli düz nesne را alır: کتاب را خواندم. Edilgen: geçmiş ortaç + شدن: ساخته شد."
+    ],
+    [
+     "İzafet, sıfat, karşılaştırma",
+     "Tamlanan ile tamlayan arasında -e (izafet) bulunur: کتابِ من، خانهٔ بزرگ. Karşılaştırma -تر + از: بزرگ‌تر از; üstünlük -ترین ve isimden önce: بزرگ‌ترین شهر. Sayıdan sonra isim tekil kalır: دو کتاب."
+    ],
+    [
+     "Bağlaçlar ve ilgi cümlesi",
+     "چون/زیرا (çünkü), اما/ولی (ama), اگر (eğer), اگرچه (-e rağmen), تا (-mek için), پس (öyleyse). İlgi cümlesi که ile kurulur, öncül isim -ی alır: مردی که دیدم."
+    ]
+   ],
+   "mustKnow": [
+    "Belirli düz nesne را ile işaretlenir.",
+    "باید، خواستن، توانستن ve amaç bildiren تا'dan sonra subjonktif (ب-) gelir.",
+    "Gelecek zaman: خواستن'in çekimi + geçmiş kök (خواهم رفت).",
+    "Karşılaştırma -تر + از; üstünlük -ترین ve isimden önce.",
+    "Sayıdan sonra isim tekil kalır.",
+    "Edilgen yapı: geçmiş ortaç + شدن.",
+    "Şu an süren eylem: دارم می‌...; geçmişte süren: داشتم می‌...",
+    "Olumsuz emir ن- ile: نکنید، نروید."
+   ],
+   "haps": [
+    {
+     "f": "Farsçada belirli nesne hangi edatla işaretlenir?",
+     "b": "را (râ): این کتاب را خواندم.",
+     "hot": true
+    },
+    {
+     "f": "Farsça gelecek zaman nasıl kurulur?",
+     "b": "خواهم/خواهی/خواهد... + geçmiş kök: خواهم رفت = gideceğim.",
+     "hot": true
+    },
+    {
+     "f": "باید'den sonra fiil hangi kipte olur?",
+     "b": "Subjonktif: باید بروم (gitmeliyim)."
+    },
+    {
+     "f": "'En büyük şehir' Farsça nasıl söylenir?",
+     "b": "بزرگ‌ترین شهر (-ترین isimden önce gelir)."
+    },
+    {
+     "f": "'Yapıldı' anlamındaki edilgen yapı?",
+     "b": "ساخته شد (geçmiş ortaç + شدن)."
+    },
+    {
+     "f": "'Gitmiştim' Farsçada hangi zamandır?",
+     "b": "Uzak geçmiş (mâzî-i baîd): رفته بودم."
+    }
+   ],
+   "questions": [
+    {
+     "q": "من هر روز به مدرسه ---- .",
+     "o": [
+      "می‌رود",
+      "رفتند",
+      "می‌روم",
+      "می‌رویم",
+      "رفتی"
+     ],
+     "a": 2,
+     "e": "Özne من (ben) birinci tekil kişidir; 'her gün' alışkanlık bildirdiği için şimdiki-geniş zaman می‌روم (mî-ravam) gelir.",
+     "l": 1
+    },
+    {
+     "q": "ما دیروز به سینما ---- .",
+     "o": [
+      "می‌رویم",
+      "رفتند",
+      "رفتیم",
+      "رفتم",
+      "بروید"
+     ],
+     "a": 2,
+     "e": "دیروز (dün) geçmiş zaman ister; özne ما (biz) olduğu için رفتیم (raftîm) doğrudur.",
+     "l": 1
+    },
+    {
+     "q": "من ---- تهران زندگی می‌کنم.",
+     "o": [
+      "به",
+      "در",
+      "از",
+      "با",
+      "را"
+     ],
+     "a": 1,
+     "e": "Bulunma (-de) anlamı در (dar) edatıyla verilir: در تهران = Tahran'da.",
+     "l": 1
+    },
+    {
+     "q": "این کتاب ---- آن کتاب بزرگ‌تر است.",
+     "o": [
+      "به",
+      "با",
+      "در",
+      "از",
+      "تا"
+     ],
+     "a": 3,
+     "e": "Farsçada karşılaştırma -تر ekiyle yapılır ve karşılaştırılan öğe از (az, -den) ile verilir.",
+     "l": 2
+    },
+    {
+     "q": "این ---- کتابی است که تا حالا خوانده‌ام.",
+     "o": [
+      "بهتر",
+      "خوب",
+      "خوب‌تر",
+      "خوبی",
+      "بهترین"
+     ],
+     "a": 4,
+     "e": "Üstünlük derecesi -ترین ekiyle yapılır ve isimden önce gelir; خوب sıfatının üstünlük biçimi بهترین (behterîn) 'en iyi'dir.",
+     "l": 3
+    },
+    {
+     "q": "من آن کتاب ---- دیروز خواندم.",
+     "o": [
+      "از",
+      "به",
+      "را",
+      "که",
+      "با"
+     ],
+     "a": 2,
+     "e": "Belirli düz nesne را (râ) edatıyla işaretlenir: آن کتاب را = o kitabı.",
+     "l": 1
+    },
+    {
+     "q": "مردی ---- دیروز دیدم، معلم است.",
+     "o": [
+      "را",
+      "چه",
+      "کی",
+      "از",
+      "که"
+     ],
+     "a": 4,
+     "e": "İlgi cümlesi که (ke) ile kurulur; ilgi cümlesi alan isim -ی ekini alır: مردی که ... = ... adam.",
+     "l": 2
+    },
+    {
+     "q": "من باید فردا زود ---- .",
+     "o": [
+      "بیدار شدم",
+      "بیدار می‌شدم",
+      "بیدار شوم",
+      "بیدار شده‌ام",
+      "بیدار شده بودم"
+     ],
+     "a": 2,
+     "e": "باید (bâyad) kendisinden sonra dilek-şart (subjonktif) kipini ister: بیدار شوم.",
+     "l": 2
+    },
+    {
+     "q": "می‌خواهم فارسی ---- .",
+     "o": [
+      "یاد گرفتم",
+      "یاد می‌گیرم",
+      "یاد گرفته‌ام",
+      "یاد گرفته بودم",
+      "یاد بگیرم"
+     ],
+     "a": 4,
+     "e": "خواستن (istemek) fiilinden sonra gelen fiil subjonktif olur: می‌خواهم یاد بگیرم = öğrenmek istiyorum.",
+     "l": 2
+    },
+    {
+     "q": "من تا حالا به ایران ---- .",
+     "o": [
+      "نمی‌روم",
+      "نروم",
+      "نخواهم رفت",
+      "نرفته‌ام",
+      "نرفته بودند"
+     ],
+     "a": 3,
+     "e": "تا حالا (şimdiye kadar) deneyim bildirir ve yakın geçmiş/şimdiki bitmiş zaman (mâzî-i naklî) ister: نرفته‌ام = hiç gitmedim.",
+     "l": 3
+    },
+    {
+     "q": "وقتی تو زنگ زدی، من داشتم غذا ---- .",
+     "o": [
+      "می‌خوردم",
+      "خوردم",
+      "بخورم",
+      "می‌خورم",
+      "خورده‌ام"
+     ],
+     "a": 0,
+     "e": "Geçmişte süren eylem داشتن yardımcısı + hikâye-i hâl (mî- + geçmiş kök) ile anlatılır: داشتم می‌خوردم = yiyordum.",
+     "l": 3
+    },
+    {
+     "q": "من ---- اتوبوس به دانشگاه می‌روم.",
+     "o": [
+      "از",
+      "به",
+      "با",
+      "را",
+      "تا"
+     ],
+     "a": 2,
+     "e": "Araç ve birliktelik با (bâ, ile) edatıyla verilir: با اتوبوس = otobüsle.",
+     "l": 1
+    },
+    {
+     "q": "اگر فردا باران ---- ، به پارک نمی‌رویم.",
+     "o": [
+      "می‌بارید",
+      "باریده بود",
+      "ببارد",
+      "بباریم",
+      "باریدند"
+     ],
+     "a": 2,
+     "e": "Gerçekleşmesi mümkün gelecek şartında اگر'den sonra subjonktif gelir: اگر باران ببارد = yağmur yağarsa.",
+     "l": 2
+    },
+    {
+     "q": "من و برادرم هر روز با هم فوتبال ---- .",
+     "o": [
+      "بازی می‌کنند",
+      "بازی می‌کنم",
+      "بازی می‌کنیم",
+      "بازی می‌کنی",
+      "بازی می‌کند"
+     ],
+     "a": 2,
+     "e": "Özne 'ben ve kardeşim' = biz olduğundan fiil birinci çoğul kişi olur: بازی می‌کنیم.",
+     "l": 1
+    },
+    {
+     "q": "لطفاً در را ---- .",
+     "o": [
+      "بستید",
+      "بسته‌اید",
+      "بستن",
+      "ببندید",
+      "بسته بودید"
+     ],
+     "a": 3,
+     "e": "Rica bildiren emir kipi be- öneki ve şimdiki zaman köküyle yapılır: ببندید = kapatın.",
+     "l": 1
+    },
+    {
+     "q": "اینجا سیگار ---- !",
+     "o": [
+      "نکشیدید",
+      "نکشیده‌اید",
+      "نکشیده",
+      "نکشیده بودید",
+      "نکشید"
+     ],
+     "a": 4,
+     "e": "Olumsuz emir na- önekiyle yapılır: نکشید = içmeyin.",
+     "l": 2
+    },
+    {
+     "q": "تهران ---- شهر ایران است.",
+     "o": [
+      "بزرگ‌تر",
+      "بزرگی",
+      "بزرگان",
+      "بزرگ‌ترها",
+      "بزرگ‌ترین"
+     ],
+     "a": 4,
+     "e": "'En büyük şehir' anlamı için -ترین ekli sıfat ismin önüne gelir: بزرگ‌ترین شهر.",
+     "l": 2
+    },
+    {
+     "q": "وقتی به ایستگاه رسیدم، قطار ---- بود.",
+     "o": [
+      "می‌رفت",
+      "برود",
+      "رفت",
+      "رود",
+      "رفته"
+     ],
+     "a": 4,
+     "e": "Bir geçmiş olaydan önce tamamlanmış eylem mişli geçmişin hikâyesi (mâzî-i baîd) ile anlatılır: رفته بود = gitmişti.",
+     "l": 3
+    },
+    {
+     "q": "این خانه سال گذشته ساخته ---- .",
+     "o": [
+      "کرد",
+      "داد",
+      "شد",
+      "گرفت",
+      "زد"
+     ],
+     "a": 2,
+     "e": "Farsçada edilgen yapı geçmiş zaman sıfat-fiili + شدن ile kurulur: ساخته شد = yapıldı.",
+     "l": 2
+    },
+    {
+     "q": "امروز به کلاس نیامدم ---- بیمار بودم.",
+     "o": [
+      "چون",
+      "اما",
+      "تا",
+      "اگر",
+      "پس"
+     ],
+     "a": 0,
+     "e": "Sebep bildiren bağlaç چون (çun, çünkü) kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "---- خسته بود، تا شب کار کرد.",
+     "o": [
+      "چون",
+      "زیرا",
+      "پس",
+      "اگرچه",
+      "تا"
+     ],
+     "a": 3,
+     "e": "Yorgun olmasına rağmen çalıştığı için zıtlık/tavız bağlacı اگرچه (agarçe, -e rağmen) gerekir.",
+     "l": 2
+    },
+    {
+     "q": "به کتابخانه رفتم ---- کتاب بخوانم.",
+     "o": [
+      "اما",
+      "تا",
+      "چون",
+      "اگر",
+      "ولی"
+     ],
+     "a": 1,
+     "e": "Amaç bildiren تا (tâ, -mek için) bağlacından sonra subjonktif gelir: تا کتاب بخوانم.",
+     "l": 2
+    },
+    {
+     "q": "شما معلم ---- ؟",
+     "o": [
+      "هستم",
+      "هستند",
+      "است",
+      "هستیم",
+      "هستید"
+     ],
+     "a": 4,
+     "e": "شما (siz) ile 'olmak' fiilinin ikinci çoğul biçimi هستید kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "دیروز هوا خیلی سرد ---- .",
+     "o": [
+      "است",
+      "هست",
+      "باشد",
+      "بود",
+      "خواهد بود"
+     ],
+     "a": 3,
+     "e": "دیروز (dün) geçmiş zaman gerektirir: بود = idi.",
+     "l": 1
+    },
+    {
+     "q": "سال آینده به دانشگاه ---- رفت.",
+     "o": [
+      "خواستم",
+      "می‌خواهم",
+      "بخواهم",
+      "خواسته‌ام",
+      "خواهم"
+     ],
+     "a": 4,
+     "e": "Farsça gelecek zaman خواستن'in şimdiki çekimi (önek almadan) + geçmiş kök ile kurulur: خواهم رفت = gideceğim.",
+     "l": 2
+    },
+    {
+     "q": "نامه را ---- دوستم فرستادم.",
+     "o": [
+      "از",
+      "را",
+      "به",
+      "که",
+      "تا"
+     ],
+     "a": 2,
+     "e": "Yönelme (-e) anlamı به (be) ile verilir: به دوستم = arkadaşıma.",
+     "l": 1
+    },
+    {
+     "q": "او نمی‌تواند فارسی ---- .",
+     "o": [
+      "صحبت کرد",
+      "صحبت کند",
+      "صحبت می‌کند",
+      "صحبت کرده",
+      "صحبت کردند"
+     ],
+     "a": 1,
+     "e": "توانستن (-ebilmek) fiilinden sonra subjonktif gelir: نمی‌تواند صحبت کند = konuşamaz.",
+     "l": 2
+    },
+    {
+     "q": "من دو ---- دارم.",
+     "o": [
+      "برادران",
+      "برادر",
+      "برادرها",
+      "برادری",
+      "برادرهایی"
+     ],
+     "a": 1,
+     "e": "Farsçada sayıdan sonra isim tekil kalır: دو برادر = iki erkek kardeş.",
+     "l": 3
+    },
+    {
+     "q": "او ---- چیزی نگفت.",
+     "o": [
+      "همه",
+      "هر",
+      "هیچ",
+      "چند",
+      "بعضی"
+     ],
+     "a": 2,
+     "e": "Olumsuz fiille 'hiçbir şey' anlamı هیچ چیز ile verilir: هیچ چیزی نگفت = hiçbir şey söylemedi.",
+     "l": 2
+    },
+    {
+     "q": "الان دارم نامه ---- .",
+     "o": [
+      "نوشتم",
+      "می‌نویسم",
+      "بنویسم",
+      "نوشته‌ام",
+      "نوشته بودم"
+     ],
+     "a": 1,
+     "e": "Şu anda süren eylem داشتن yardımcısı + mî- önekli şimdiki zamanla anlatılır: دارم می‌نویسم = yazıyorum.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "fa_kelime",
+   "title": "Kelime bilgisi ve kalıp ifadeler",
+   "minutes": 6,
+   "summary": [
+    [
+     "YDS'de kelime",
+     "Farsça YDS/e-YDS çeviri ağırlıklıdır; doğru seçeneği bulmak için sık kullanılan isim, fiil ve kalıp ifadeleri tanımak gerekir. Türkçedeki pek çok Farsça kökenli kelime işini kolaylaştırır, ama anlam kaymalarına dikkat edilmelidir."
+    ],
+    [
+     "Kurum ve yerler",
+     "بیمارستان hastane, فرودگاه havalimanı, دانشگاه üniversite, کتابخانه kütüphane, دادگاه mahkeme, ایستگاه durak/istasyon, موزه müze."
+    ],
+    [
+     "Devlet ve güvenlik",
+     "دولت hükümet, مجلس meclis, قانون kanun, انتخابات seçimler, مرز sınır, ارتش ordu, سرباز asker, پلیس polis, امنیت güvenlik, جرم suç, شاهد tanık."
+    ],
+    [
+     "Toplum ve ekonomi",
+     "صلح barış, جنگ savaş, آزادی özgürlük, اقتصاد ekonomi, بحران kriz, جمعیت nüfus, محیط زیست çevre, پژوهش/تحقیق araştırma, سلامت sağlık."
+    ],
+    [
+     "Birleşik fiiller",
+     "Farsça fiillerin çoğu isim + yardımcı fiildir: تصمیم گرفتن karar vermek, شرکت کردن katılmak, کمک کردن yardım etmek, یاد گرفتن öğrenmek, فراموش کردن unutmak, زنگ زدن telefon etmek."
+    ],
+    [
+     "Sıfat ve zarflar",
+     "ارزان ucuz, گران pahalı, زود erken, دیر geç, همیشه her zaman, هرگز asla, هنوز henüz/hâlâ, فوراً hemen, خوشحال mutlu, غمگین üzgün."
+    ],
+    [
+     "Günlük kalıplar",
+     "سلام merhaba, خداحافظ hoşça kal, متشکرم/ممنون teşekkürler, ببخشید affedersiniz, بفرمایید buyurun, خسته نباشید kolay gelsin, نوش جان afiyet olsun."
+    ],
+    [
+     "Günler",
+     "Hafta شنبه (cumartesi) ile başlar: یکشنبه pazar, دوشنبه pazartesi, سه‌شنبه salı, چهارشنبه çarşamba, پنجشنبه perşembe, جمعه cuma."
+    ]
+   ],
+   "mustKnow": [
+    "دولت günümüz Farsçasında çoğunlukla 'hükümet' anlamındadır.",
+    "Birleşik fiiller: تصمیم گرفتن karar vermek, شرکت کردن katılmak.",
+    "دیر geç, زود erken demektir.",
+    "خسته نباشید = kolay gelsin; نوش جان = afiyet olsun.",
+    "Fars haftası cumartesi (شنبه) ile başlar; دوشنبه pazartesidir.",
+    "هرگز olumsuz fiille 'asla' anlamı verir."
+   ],
+   "haps": [
+    {
+     "f": "Farsça 'karar vermek'?",
+     "b": "تصمیم گرفتن",
+     "hot": true
+    },
+    {
+     "f": "Farsça 'havalimanı'?",
+     "b": "فرودگاه"
+    },
+    {
+     "f": "خسته نباشید ne zaman söylenir?",
+     "b": "Çalışan ya da işten dönen birine: 'kolay gelsin'.",
+     "hot": true
+    },
+    {
+     "f": "Farsça 'pazartesi'?",
+     "b": "دوشنبه"
+    },
+    {
+     "f": "Farsça 'çevre (doğal çevre)'?",
+     "b": "محیط زیست"
+    },
+    {
+     "f": "Farsça 'nüfus'?",
+     "b": "جمعیت"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Farsça 'خانه' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ev",
+      "suç",
+      "hükümet",
+      "sınır",
+      "havalimanı"
+     ],
+     "a": 0,
+     "e": "'خانه' kelimesi Türkçede 'ev' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 1
+    },
+    {
+     "q": "'kütüphane' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "گران",
+      "کتابخانه",
+      "ارزان",
+      "انتخابات",
+      "جرم"
+     ],
+     "a": 1,
+     "e": "'kütüphane' kelimesinin Farsça karşılığı کتابخانه olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 1
+    },
+    {
+     "q": "Farsça 'زود' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "katılmak",
+      "üniversite",
+      "hastane",
+      "erken",
+      "komşu"
+     ],
+     "a": 3,
+     "e": "'زود' kelimesi Türkçede 'erken' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "'hastane' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "صلح",
+      "ارزان",
+      "محیط زیست",
+      "بیمارستان",
+      "امنیت"
+     ],
+     "a": 3,
+     "e": "'hastane' kelimesinin Farsça karşılığı بیمارستان olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 1
+    },
+    {
+     "q": "Farsça 'تصمیم گرفتن' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "komşu",
+      "ordu",
+      "unutmak",
+      "ucuz",
+      "karar vermek"
+     ],
+     "a": 4,
+     "e": "'تصمیم گرفتن' kelimesi Türkçede 'karar vermek' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 3
+    },
+    {
+     "q": "'nüfus' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "کمک کردن",
+      "شرکت کردن",
+      "خوشحال",
+      "جرم",
+      "جمعیت"
+     ],
+     "a": 4,
+     "e": "'nüfus' kelimesinin Farsça karşılığı جمعیت olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 3
+    },
+    {
+     "q": "Farsça 'سلامت' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "savaş",
+      "havalimanı",
+      "pencere",
+      "sağlık",
+      "çevre (doğal çevre)"
+     ],
+     "a": 3,
+     "e": "'سلامت' kelimesi Türkçede 'sağlık' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "'seçimler' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "انتخابات",
+      "هرگز",
+      "جنگ",
+      "قانون",
+      "محیط زیست"
+     ],
+     "a": 0,
+     "e": "'seçimler' kelimesinin Farsça karşılığı انتخابات olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Farsça 'شاهد' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "nüfus",
+      "barış",
+      "güvenlik",
+      "tanık",
+      "mahkeme"
+     ],
+     "a": 3,
+     "e": "'شاهد' kelimesi Türkçede 'tanık' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 3
+    },
+    {
+     "q": "'geç' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "دیر",
+      "کمک کردن",
+      "شاهد",
+      "خوشحال",
+      "خانه"
+     ],
+     "a": 0,
+     "e": "'geç' kelimesinin Farsça karşılığı دیر olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Farsça 'محیط زیست' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "üzgün",
+      "hastane",
+      "sınır",
+      "havalimanı",
+      "çevre (doğal çevre)"
+     ],
+     "a": 4,
+     "e": "'محیط زیست' kelimesi Türkçede 'çevre (doğal çevre)' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 3
+    },
+    {
+     "q": "'mahkeme' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "خانه",
+      "دادگاه",
+      "بیمارستان",
+      "دانشگاه",
+      "خوشحال"
+     ],
+     "a": 1,
+     "e": "'mahkeme' kelimesinin Farsça karşılığı دادگاه olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 3
+    },
+    {
+     "q": "Farsça 'اقتصاد' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "komşu",
+      "ekonomi",
+      "sağlık",
+      "geç",
+      "asla, hiçbir zaman"
+     ],
+     "a": 1,
+     "e": "'اقتصاد' kelimesi Türkçede 'ekonomi' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "'ucuz' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "کمک کردن",
+      "همیشه",
+      "دیر",
+      "ارزان",
+      "امنیت"
+     ],
+     "a": 3,
+     "e": "'ucuz' kelimesinin Farsça karşılığı ارزان olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Farsça 'فرودگاه' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "seçimler",
+      "kütüphane",
+      "suç",
+      "sınır",
+      "havalimanı"
+     ],
+     "a": 4,
+     "e": "'فرودگاه' kelimesi Türkçede 'havalimanı' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 1
+    },
+    {
+     "q": "'suç' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "قانون",
+      "جرم",
+      "محیط زیست",
+      "سلامت",
+      "دانشگاه"
+     ],
+     "a": 1,
+     "e": "'suç' kelimesinin Farsça karşılığı جرم olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 3
+    },
+    {
+     "q": "Farsça 'شرکت کردن' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ev",
+      "tanık",
+      "katılmak",
+      "savaş",
+      "seçimler"
+     ],
+     "a": 2,
+     "e": "'شرکت کردن' kelimesi Türkçede 'katılmak' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 3
+    },
+    {
+     "q": "'araştırma' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "همیشه",
+      "محیط زیست",
+      "فرودگاه",
+      "گران",
+      "پژوهش"
+     ],
+     "a": 4,
+     "e": "'araştırma' kelimesinin Farsça karşılığı پژوهش olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 3
+    },
+    {
+     "q": "Farsça 'جنگ' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "suç",
+      "mutlu",
+      "hükümet",
+      "yardım etmek",
+      "savaş"
+     ],
+     "a": 4,
+     "e": "'جنگ' kelimesi Türkçede 'savaş' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 1
+    },
+    {
+     "q": "'üniversite' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "تصمیم گرفتن",
+      "دانشگاه",
+      "جرم",
+      "کتابخانه",
+      "خانه"
+     ],
+     "a": 1,
+     "e": "'üniversite' kelimesinin Farsça karşılığı دانشگاه olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 1
+    },
+    {
+     "q": "Farsça 'هرگز' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "asla, hiçbir zaman",
+      "barış",
+      "ekonomi",
+      "unutmak",
+      "hükümet"
+     ],
+     "a": 0,
+     "e": "'هرگز' kelimesi Türkçede 'asla, hiçbir zaman' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "'üzgün' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "مرز",
+      "فراموش کردن",
+      "غمگین",
+      "قانون",
+      "کتابخانه"
+     ],
+     "a": 2,
+     "e": "'üzgün' kelimesinin Farsça karşılığı غمگین olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Farsça 'آزادی' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "özgürlük",
+      "ekonomi",
+      "hastane",
+      "barış",
+      "güvenlik"
+     ],
+     "a": 0,
+     "e": "'آزادی' kelimesi Türkçede 'özgürlük' anlamına gelir; diğer seçenekler başka kelimelerin karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "'hükümet' kelimesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "شرکت کردن",
+      "دولت",
+      "همیشه",
+      "سلامت",
+      "تصمیم گرفتن"
+     ],
+     "a": 1,
+     "e": "'hükümet' kelimesinin Farsça karşılığı دولت olur; diğer seçenekler başka kavramları karşılar.",
+     "l": 2
+    },
+    {
+     "q": "Farsça 'خوشحال' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "شاد",
+      "خسته",
+      "غمگین",
+      "گرسنه",
+      "بزرگ"
+     ],
+     "a": 2,
+     "e": "خوشحال (hoşhâl) 'mutlu', غمگین (gamgîn) 'üzgün' demektir; شاد ise eş anlamlısıdır.",
+     "l": 2
+    },
+    {
+     "q": "Farsça 'آغاز کردن' fiiliyle eş anlamlı olan aşağıdakilerden hangisidir?",
+     "o": [
+      "تمام کردن",
+      "شروع کردن",
+      "پایان دادن",
+      "فراموش کردن",
+      "خریدن"
+     ],
+     "a": 1,
+     "e": "آغاز کردن ve شروع کردن ikisi de 'başlamak' demektir; تمام کردن ve پایان دادن 'bitirmek' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Farsçada çalışan birine söylenen 'خسته نباشید' ifadesinin Türkçedeki en uygun karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Afiyet olsun",
+      "Geçmiş olsun",
+      "Hoş geldiniz",
+      "Kolay gelsin",
+      "İyi yolculuklar"
+     ],
+     "a": 3,
+     "e": "خسته نباشید (haste nebâşîd) kelimesi kelimesine 'yorgun olmayasınız' demektir; çalışan birine 'kolay gelsin' anlamında söylenir.",
+     "l": 3
+    },
+    {
+     "q": "Farsçada yemek yiyen birine söylenen 'نوش جان' ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kolay gelsin",
+      "Geçmiş olsun",
+      "Güle güle",
+      "Hoş geldiniz",
+      "Afiyet olsun"
+     ],
+     "a": 4,
+     "e": "نوش جان (nûş-e cân) yemek yiyen ya da yemeğini bitiren kişiye söylenir ve 'afiyet olsun' anlamına gelir.",
+     "l": 2
+    },
+    {
+     "q": "'Teşekkür ederim' ifadesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "خداحافظ",
+      "ببخشید",
+      "متشکرم",
+      "سلام",
+      "بفرمایید"
+     ],
+     "a": 2,
+     "e": "متشکرم (moteşekkeram) 'teşekkür ederim' demektir; خداحافظ hoşça kal, ببخشید özür dilerim/affedersiniz anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "'Pazartesi' gününün Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "دوشنبه",
+      "شنبه",
+      "یکشنبه",
+      "سه‌شنبه",
+      "جمعه"
+     ],
+     "a": 0,
+     "e": "Fars haftası شنبه (cumartesi) ile başlar: یکشنبه pazar, دوشنبه pazartesi, سه‌شنبه salıdır.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "fa_ceviri",
+   "title": "Çeviri: Türkçe ↔ Farsça",
+   "minutes": 6,
+   "summary": [
+    [
+     "Soru tipi",
+     "YDS'de Farsça bölümün önemli kısmı Türkçeden Farsçaya ve Farsçadan Türkçeye 'en uygun çeviri' sorularıdır. Doğru seçenek anlamı eksiksiz ve fazlasız aktaran seçenektir."
+    ],
+    [
+     "Önce yükleme bak",
+     "Farsçada fiil cümle sonundadır. Zaman (رفتم/می‌روم/خواهم رفت), olumsuzluk (ن-) ve kişi ekini ilk kontrol et; çeldiricilerin çoğu bunlardan birini değiştirir."
+    ],
+    [
+     "Kişi ve yön",
+     "Kim kime ne yaptı? 'Bana yardım et' (به من کمک کن) ile 'ona yardım et' (به او کمک کن) farklıdır. Karşılaştırmada از'den önce ve sonra gelen öğeleri ters çeviren seçeneklere dikkat."
+    ],
+    [
+     "Zaman ifadeleri",
+     "دیروز dün, دیشب dün gece/akşam, فردا yarın, سال گذشته geçen yıl, سال آینده gelecek yıl, تا حالا şimdiye dek, هنوز henüz. Zaman zarfı fiil zamanıyla uyumlu olmalıdır."
+    ],
+    [
+     "Kip ve gereklilik",
+     "باید ... -meli, نباید ... -memeli, می‌توان/می‌توانم -ebilmek, ممکن است ... rica ve olasılık. 'İçmelisiniz' باید بخورید olur (ilaç için خوردن kullanılır)."
+    ],
+    [
+     "Bağlaçlar",
+     "چون/زیرا sebep, اگر şart, حتی اگر -se bile, وقتی -dığında, تا -mek için, بعد از اینکه -dikten sonra, قبل از اینکه -meden önce."
+    ],
+    [
+     "Strateji",
+     "Seçenekleri karşılaştır, farklı olan öğeyi bul (zaman, kişi, olumsuzluk, sayı, nesne); bu farkı kaynak cümleyle eşleştir. Kelime kelime değil anlam bütünlüğüyle değerlendir."
+    ]
+   ],
+   "mustKnow": [
+    "Fiil sonda: zaman, kişi ve olumsuzluğu ilk kontrol et.",
+    "Çeldiriciler genellikle tek bir öğeyi (zaman, kişi, sayı, nesne) değiştirir.",
+    "باید + subjonktif = -meli; نباید = -memeli.",
+    "تا حالا + naklî geçmiş = 'hiç ... mi?' deneyim anlamı.",
+    "Karşılaştırmada از'den önceki öğe üstün olandır.",
+    "Farsçada 'ilaç içmek' دارو خوردن ile söylenir."
+   ],
+   "haps": [
+    {
+     "f": "'Hiç yurt dışına gittin mi?' Farsça?",
+     "b": "تا حالا به خارج از کشور رفته‌ای؟",
+     "hot": true
+    },
+    {
+     "f": "'Burada sigara içmeyin' Farsça?",
+     "b": "اینجا سیگار نکشید."
+    },
+    {
+     "f": "'Gelecek yıl' Farsça?",
+     "b": "سال آینده"
+    },
+    {
+     "f": "'-dikten sonra' bağlacı Farsça?",
+     "b": "بعد از اینکه"
+    },
+    {
+     "f": "'Kolay değil' ile 'zor değil' farkı nasıl yakalanır?",
+     "b": "Sıfatı (آسان/سخت) ve olumsuzluğu (نیست) birlikte kontrol et."
+    },
+    {
+     "f": "'Yol kapatıldı' Farsça?",
+     "b": "جاده بسته شد."
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"Dün akşam arkadaşlarımla sinemaya gittim.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "فردا شب با دوستانم به سینما خواهم رفت.",
+      "دیشب با دوستانم به سینما رفتم.",
+      "دیشب دوستانم به سینما رفتند.",
+      "دیشب با دوستانم به سینما نرفتم.",
+      "هر شب با دوستانم به سینما می‌روم."
+     ],
+     "a": 1,
+     "e": "Doğru çeviri: دیشب با دوستانم به سینما رفتم. Zaman (dün akşam, geçmiş), kişi (ben) ve olumluluk birlikte korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu kitap o kitaptan daha ilginç.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "این کتاب به اندازهٔ آن کتاب جالب نیست.",
+      "این کتاب جالب‌ترین کتاب است.",
+      "آن کتاب از این کتاب جالب‌تر است.",
+      "این کتاب از آن کتاب جالب‌تر است.",
+      "این کتاب جالب نیست."
+     ],
+     "a": 3,
+     "e": "Doğru çeviri: این کتاب از آن کتاب جالب‌تر است. Karşılaştırma yönü (bu > o) ve üstünlük derecesi (daha, en değil) doğru aktarılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Kardeşim bir hastanede doktor olarak çalışıyor.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "برادرم در یک بیمارستان به عنوان پزشک کار می‌کند.",
+      "برادرم در یک بیمارستان به عنوان پرستار کار می‌کند.",
+      "برادرم در یک مدرسه معلم است.",
+      "برادرم در یک بیمارستان به عنوان پزشک کار می‌کرد.",
+      "پدرم در یک بیمارستان به عنوان پزشک کار می‌کند."
+     ],
+     "a": 0,
+     "e": "Doğru çeviri: برادرم در یک بیمارستان به عنوان پزشک کار می‌کند. Meslek (doktor), yer (hastane), kişi (kardeşim) ve şimdiki zaman birlikte korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Yarın yağmur yağarsa evde kalacağız.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "اگر فردا باران نبارد، در خانه می‌مانیم.",
+      "چون دیروز باران بارید، در خانه ماندیم.",
+      "حتی اگر فردا باران ببارد، بیرون می‌رویم.",
+      "اگر فردا باران ببارد، به پارک می‌رویم.",
+      "اگر فردا باران ببارد، در خانه می‌مانیم."
+     ],
+     "a": 4,
+     "e": "Doğru çeviri: اگر فردا باران ببارد، در خانه می‌مانیم. Olumlu koşul (yağarsa) ve sonuç (evde kalmak) birlikte verilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "\"Türkçe öğrenmek istiyorum çünkü Türkiye'de çalışmak istiyorum.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "می‌خواهم ترکی یاد بگیرم چون می‌خواهم در ترکیه کار کنم.",
+      "ترکی یاد می‌گیرم چون در ترکیه کار می‌کنم.",
+      "نمی‌خواهم ترکی یاد بگیرم چون در ترکیه کار نخواهم کرد.",
+      "برای کار در ترکیه، ترکی یاد گرفتم.",
+      "باید ترکی یاد بگیرم چون در ترکیه زندگی می‌کنم."
+     ],
+     "a": 0,
+     "e": "Doğru çeviri: می‌خواهم ترکی یاد بگیرم چون می‌خواهم در ترکیه کار کنم. Her iki yan cümlede de 'istemek' kipi ve 'çünkü' ile kurulan sebep ilişkisi korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Pencereyi kapatır mısınız? Çok soğuk.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ممکن است پنجره را باز کنید؟ هوا خیلی گرم است.",
+      "ممکن است پنجره را ببندید؟ هوا خیلی سرد است.",
+      "پنجره را بستید؟ هوا خیلی سرد بود.",
+      "پنجره را نبندید، هوا خیلی گرم است.",
+      "ممکن است در را ببندید؟ سر و صدا خیلی زیاد است."
+     ],
+     "a": 1,
+     "e": "Doğru çeviri: ممکن است پنجره را ببندید؟ هوا خیلی سرد است. Kibar rica (kapatır mısınız), nesne (pencere) ve gerekçe (soğuk) birlikte verilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "\"Polis olay yerine hemen ulaştı.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "پلیس دیر به محل حادثه رسید.",
+      "پلیس فوراً به محل حادثه رسید.",
+      "آمبولانس فوراً به محل حادثه رسید.",
+      "پلیس فوراً به محل حادثه خواهد رسید.",
+      "پلیس نتوانست به محل حادثه برسد."
+     ],
+     "a": 1,
+     "e": "Doğru çeviri: پلیس فوراً به محل حادثه رسید. Özne (polis), zarf (hemen) ve geçmiş zaman birlikte korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu şehirde yaklaşık iki milyon kişi yaşıyor.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "در این شهر حدود دو هزار نفر زندگی می‌کنند.",
+      "در این کشور حدود دو میلیون نفر زندگی می‌کنند.",
+      "در این شهر حدود دو میلیون نفر زندگی می‌کنند.",
+      "در این شهر بیش از دو میلیون نفر زندگی می‌کردند.",
+      "در این شهر حدود بیست میلیون نفر زندگی می‌کنند."
+     ],
+     "a": 2,
+     "e": "Doğru çeviri: در این شهر حدود دو میلیون نفر زندگی می‌کنند. Sayı (iki milyon), yer (şehir), 'yaklaşık' ve şimdiki zaman korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Hiç yurt dışına gittin mi?\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "تا حالا خواسته‌ای به خارج از کشور بروی؟",
+      "فردا به خارج از کشور می‌روی؟",
+      "من هرگز به خارج از کشور نرفته‌ام.",
+      "تا حالا به خارج از کشور رفته‌ای؟",
+      "چرا به خارج از کشور رفتی؟"
+     ],
+     "a": 3,
+     "e": "Doğru çeviri: تا حالا به خارج از کشور رفته‌ای؟ 'Hiç ... mi?' deneyim sorusudur; soru yapısı ve kişi (sen) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Toplantı saat üçte başlayacak.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "جلسه ساعت سه شروع خواهد شد.",
+      "جلسه ساعت سه تمام شد.",
+      "جلسه ساعت سه شروع شد.",
+      "جلسه ساعت چهار شروع خواهد شد.",
+      "کلاس ساعت سه شروع خواهد شد."
+     ],
+     "a": 0,
+     "e": "Doğru çeviri: جلسه ساعت سه شروع خواهد شد. Fiil (başlamak), gelecek zaman ve saat (üç) birlikte korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Askerler sınırı gece gündüz koruyor.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "سربازان فقط شب‌ها از مرز محافظت می‌کنند.",
+      "پلیس‌ها شب و روز از شهر محافظت می‌کنند.",
+      "سربازان نمی‌خواهند از مرز محافظت کنند.",
+      "سربازان شب و روز از مرز محافظت می‌کنند.",
+      "سربازان از مرز عبور کردند."
+     ],
+     "a": 3,
+     "e": "Doğru çeviri: سربازان شب و روز از مرز محافظت می‌کنند. Özne (askerler), nesne (sınır), fiil (korumak) ve 'gece gündüz' ifadesi korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Annem bana her gün mektup yazardı.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "مادرم دیروز برایم یک نامه نوشت.",
+      "من هر روز برای مادرم نامه می‌نویسم.",
+      "مادرم هرگز برایم نامه ننوشت.",
+      "مادرم هر روز به من تلفن می‌کرد.",
+      "مادرم هر روز برایم نامه می‌نوشت."
+     ],
+     "a": 4,
+     "e": "Doğru çeviri: مادرم هر روز برایم نامه می‌نوشت. Geçmişte alışkanlık bildiren '-ardı' yapısı ve özne-alıcı ilişkisi (annem → bana) korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu ilacı günde iki kez içmelisiniz.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "باید این دارو را روزی یک بار بخورید.",
+      "نباید این دارو را بخورید.",
+      "باید این دارو را روزی دو بار بخورید.",
+      "این دارو را روزی دو بار خوردید.",
+      "باید این دارو را هفته‌ای دو بار بخورید."
+     ],
+     "a": 2,
+     "e": "Doğru çeviri: باید این دارو را روزی دو بار بخورید. Gereklilik kipi (-meli) ve sıklık (günde iki kez) birlikte korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Otobüs durağı buradan uzak değil.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ایستگاه اتوبوس از اینجا خیلی دور است.",
+      "ایستگاه قطار از اینجا دور نیست.",
+      "ایستگاه اتوبوس کجاست؟",
+      "ایستگاه اتوبوس از اینجا دور نیست.",
+      "آیا ایستگاه اتوبوس به اینجا نزدیک است؟"
+     ],
+     "a": 3,
+     "e": "Doğru çeviri: ایستگاه اتوبوس از اینجا دور نیست. Olumsuz yüklem (uzak değil) ve yer (otobüs durağı) doğru aktarılmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Kardeşim benden üç yaş büyük.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "برادرم سه سال از من کوچک‌تر است.",
+      "من سه سال از برادرم بزرگ‌ترم.",
+      "برادرم سه سال از من بزرگ‌تر است.",
+      "برادرم از من خیلی بلندتر است.",
+      "برادرم سی سال دارد."
+     ],
+     "a": 2,
+     "e": "Doğru çeviri: برادرم سه سال از من بزرگ‌تر است. Karşılaştırmanın yönü (kardeşim > ben) ve fark (üç yaş) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Hükümet yeni bir yasa hazırladı.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "دولت یک قانون جدید تهیه خواهد کرد.",
+      "دولت یک قانون جدید تهیه کرد.",
+      "مجلس قانون جدید را تصویب نکرد.",
+      "دولت قانون قدیمی را تغییر داد.",
+      "مردم به قانون جدید اعتراض کردند."
+     ],
+     "a": 1,
+     "e": "Doğru çeviri: دولت یک قانون جدید تهیه کرد. Özne (hükümet), nesne (yeni yasa) ve geçmiş zaman korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Çocuklar bahçede oynarken biz kahve içtik.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "وقتی بچه‌ها در باغ بازی می‌کردند، ما قهوه خوردیم.",
+      "وقتی بچه‌ها در باغ بازی می‌کردند، ما چای خوردیم.",
+      "وقتی ما در باغ بازی می‌کردیم، بچه‌ها قهوه خوردند.",
+      "بچه‌ها در باغ بازی می‌کنند و ما قهوه می‌خوریم.",
+      "بچه‌ها در باغ بازی نکردند."
+     ],
+     "a": 0,
+     "e": "Doğru çeviri: وقتی بچه‌ها در باغ بازی می‌کردند، ما قهوه خوردیم. Eş zamanlılık (-ken), kim ne yaptı (çocuklar oynuyor, biz içiyoruz) ve geçmiş zaman korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Lütfen burada sigara içmeyin.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "لطفاً اینجا سیگار نکشید.",
+      "لطفاً اینجا سیگار بکشید.",
+      "می‌توانید اینجا سیگار بکشید.",
+      "لطفاً اینجا غذا نخورید.",
+      "اینجا سیگار کشیدید؟"
+     ],
+     "a": 0,
+     "e": "Doğru çeviri: لطفاً اینجا سیگار نکشید. Olumsuz emir (içmeyin) ve eylem (sigara içmek) korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Doğru cevabı bilmiyorum.\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "جواب درست را نمی‌دانم.",
+      "جواب درست را می‌دانم.",
+      "او جواب درست را نمی‌دانست.",
+      "جواب غلط را می‌دانم.",
+      "سؤال را نفهمیدم."
+     ],
+     "a": 0,
+     "e": "Doğru çeviri: جواب درست را نمی‌دانم. Olumsuzluk, kişi (ben), şimdiki zaman ve 'doğru' sıfatı korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"Tren istasyonuna nasıl gidebilirim?\" cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ایستگاه قطار کجاست؟",
+      "چطور می‌توانم به ایستگاه قطار بروم؟",
+      "کی به ایستگاه قطار می‌روی؟",
+      "چطور می‌توانم به فرودگاه بروم؟",
+      "چرا به ایستگاه قطار رفتی؟"
+     ],
+     "a": 1,
+     "e": "Doğru çeviri: چطور می‌توانم به ایستگاه قطار بروم؟ Soru sözcüğü (nasıl), yeterlilik (-ebilir) ve hedef (tren istasyonu) korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"سال گذشته از دانشگاه فارغ‌التحصیل شدم.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Geçen yıl üniversiteden mezun oldum.",
+      "Gelecek yıl üniversiteden mezun olacağım.",
+      "Geçen yıl üniversiteye başladım.",
+      "Kız kardeşim geçen yıl üniversiteden mezun oldu.",
+      "Geçen yıl liseden mezun oldum."
+     ],
+     "a": 0,
+     "e": "Cümlenin anlamı: 'Geçen yıl üniversiteden mezun oldum.' Zaman (geçen yıl), kişi (ben), eylem (mezun olmak) ve okul (üniversite) korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"حل کردن این سؤال خیلی سخت نیست.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu soruyu çözmek çok zor.",
+      "Bu soruyu çözemedim.",
+      "Bu soruyu kim çözdü?",
+      "Bu soruyu çözmek çok zor değil.",
+      "Bu soru kolay değil."
+     ],
+     "a": 3,
+     "e": "Cümlenin anlamı: 'Bu soruyu çözmek çok zor değil.' Olumsuz yargı (zor değil) ve konu (soruyu çözmek) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"در ماه‌های زمستان اینجا برف زیادی می‌بارد.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yaz aylarında burada çok yağmur yağar.",
+      "Kış aylarında burada çok kar yağar.",
+      "Kış aylarında burada hiç kar yağmaz.",
+      "Geçen kış burada çok kar yağdı.",
+      "Kış aylarında burada hava çok sıcaktır."
+     ],
+     "a": 1,
+     "e": "Cümlenin anlamı: 'Kış aylarında burada çok kar yağar.' Geniş zaman (genel durum), mevsim (kış) ve olay (çok kar) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"بعد از شام تلویزیون تماشا کردیم.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Akşam yemeğinden önce televizyon izledik.",
+      "Akşam yemeğinden sonra kitap okuduk.",
+      "Akşam yemeğinden sonra televizyon izleyeceğiz.",
+      "Akşam yemeğinden sonra televizyon izledik.",
+      "Akşam yemeği yerken televizyon izledik."
+     ],
+     "a": 3,
+     "e": "Cümlenin anlamı: 'Akşam yemeğinden sonra televizyon izledik.' Zaman ilişkisi (sonra), eylem (televizyon izlemek) ve geçmiş zaman korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"می‌توانی به من کمک کنی؟\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Sana yardım edebilir miyim?",
+      "Bana yardım etti mi?",
+      "Bana yardım etmek istemiyor musun?",
+      "Bana yardım edebilir misin?",
+      "Ona yardım edebilir misin?"
+     ],
+     "a": 3,
+     "e": "Cümlenin anlamı: 'Bana yardım edebilir misin?' Yardım eden (sen) ve yardım alan (ben) doğru verilmeli, yeterlilik sorusu korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"هنوز نامه را نفرستاده‌ام.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mektubu dün gönderdim.",
+      "Mektubu henüz göndermedim.",
+      "Mektubu yarın göndereceğim.",
+      "Mektubu kim gönderdi?",
+      "Mektubu henüz almadım."
+     ],
+     "a": 1,
+     "e": "Cümlenin anlamı: 'Mektubu henüz göndermedim.' 'Henüz ... -medim' anlamı (eylem şimdiye dek gerçekleşmedi) ve fiil (göndermek) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"سلامتی از همه چیز مهم‌تر است.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Para her şeyden önemlidir.",
+      "Sağlık önemli değildir.",
+      "Sağlık her şeyden önemlidir.",
+      "Sağlık için spor yapmak gerekir.",
+      "Eğitim her şeyden önemlidir."
+     ],
+     "a": 2,
+     "e": "Cümlenin anlamı: 'Sağlık her şeyden önemlidir.' Özne (sağlık) ve 'her şeyden önemli' karşılaştırması korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"بعد از اینکه تکالیفت را تمام کردی، می‌توانی بیرون بروی.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ödevini bitirdin mi?",
+      "Dışarı çıktıktan sonra ödevini bitirebilirsin.",
+      "Ödevini bitirdikten sonra dışarı çıkabilirsin.",
+      "Ödevini bitirmeden önce dışarı çıktın.",
+      "Ödevini bitirdikten sonra uyuyabilirsin."
+     ],
+     "a": 2,
+     "e": "Cümlenin anlamı: 'Ödevini bitirdikten sonra dışarı çıkabilirsin.' Olayların sırası (önce ödev, sonra dışarı) ve izin anlamı (-ebilirsin) korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"در این کشور انتخابات هر پنج سال یک بار برگزار می‌شود.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu ülkede seçimler dört yılda bir yapılır.",
+      "Bu ülkede seçimler geçen yıl yapıldı.",
+      "Bu ülkede seçim yapılmaz.",
+      "Bu ülkede seçimler beş yılda bir yapılır.",
+      "Bu ülkede seçimler beş yıl sonra yapılacak."
+     ],
+     "a": 3,
+     "e": "Cümlenin anlamı: 'Bu ülkede seçimler beş yılda bir yapılır.' Sıklık (beş yılda bir), edilgen yapı ve geniş zaman korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"برادرم فوتبال بازی کردن را خیلی دوست دارد.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kardeşim futbol oynamayı çok sever.",
+      "Kardeşim futbol oynamayı hiç sevmez.",
+      "Kardeşim futbol izlemeyi çok sever.",
+      "Ben futbol oynamayı çok severim.",
+      "Kardeşim basketbol oynamayı çok sever."
+     ],
+     "a": 0,
+     "e": "Cümlenin anlamı: 'Kardeşim futbol oynamayı çok sever.' Özne (kardeşim), eylem (oynamak), spor (futbol) ve olumlu yargı korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"صبح‌ها زود بیدار می‌شوم.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Sabahları erken kalkarım.",
+      "Sabahları geç kalkarım.",
+      "Yarın sabah erken kalkacağım.",
+      "Bu sabah erken kalktım.",
+      "Akşamları erken yatarım."
+     ],
+     "a": 0,
+     "e": "Cümlenin anlamı: 'Sabahları erken kalkarım.' Alışkanlık (geniş zaman), 'sabahları' ve 'erken' korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"بحران اقتصادی بر بسیاری از مردم تأثیر گذاشت.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ekonomik kriz birçok insanı etkiledi.",
+      "Ekonomik kriz az sayıda insanı etkiledi.",
+      "Ekonomik kriz hiç kimseyi etkilemedi.",
+      "Ekonomik kriz birçok insanı etkileyecek.",
+      "Savaş birçok insanı etkiledi."
+     ],
+     "a": 0,
+     "e": "Cümlenin anlamı: 'Ekonomik kriz birçok insanı etkiledi.' Özne (ekonomik kriz), nicelik (birçok) ve geçmiş zaman korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"می‌خواهی با من بیایی؟\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Seninle gelmek isterim.",
+      "Benimle geldin mi?",
+      "Onunla gelmek ister misin?",
+      "Benimle gelmek ister misin?",
+      "Benimle gelmek istemiyor musun?"
+     ],
+     "a": 3,
+     "e": "Cümlenin anlamı: 'Benimle gelmek ister misin?' Olumlu soru, kişi (sen) ve 'benimle' korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"به شما توصیه می‌کنم این کتاب را بخوانید.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu kitabı okumanızı tavsiye etmem.",
+      "Bu kitabı okudunuz mu?",
+      "Bu filmi izlemenizi tavsiye ederim.",
+      "Bu kitabı okumak istiyorum.",
+      "Bu kitabı okumanızı tavsiye ederim."
+     ],
+     "a": 4,
+     "e": "Cümlenin anlamı: 'Bu kitabı okumanızı tavsiye ederim.' Tavsiye eylemi, olumluluk ve nesne (bu kitap) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"باید قبل از تاریک شدن هوا به خانه برگردیم.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hava kararmadan eve dönmeliyiz.",
+      "Hava karardıktan sonra eve döndük.",
+      "Hava kararmadan eve döndük.",
+      "Hava kararınca eve dönmeyeceğiz.",
+      "Hava kararmadan okula gitmeliyiz."
+     ],
+     "a": 0,
+     "e": "Cümlenin anlamı: 'Hava kararmadan eve dönmeliyiz.' Gereklilik (-meli), zaman ilişkisi (kararmadan = karanlık olmadan önce) ve hedef (ev) korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"به دلیل تصادف، جاده بسته شد.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kaza nedeniyle yol kapatıldı.",
+      "Kaza nedeniyle yol açıldı.",
+      "Kar nedeniyle yol kapatıldı.",
+      "Kazaya rağmen yol açık kaldı.",
+      "Kaza nedeniyle yol kapatılacak."
+     ],
+     "a": 0,
+     "e": "Cümlenin anlamı: 'Kaza nedeniyle yol kapatıldı.' Sebep (kaza), sonuç (yolun kapanması) ve geçmiş zaman korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"حفاظت از محیط زیست وظیفهٔ همهٔ ماست.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Çevreyi korumak yalnızca devletin görevidir.",
+      "Çevreyi korumak kimsenin görevi değildir.",
+      "Tarihi korumak hepimizin görevidir.",
+      "Çevreyi kirletmek suçtur.",
+      "Çevreyi korumak hepimizin görevidir."
+     ],
+     "a": 4,
+     "e": "Cümlenin anlamı: 'Çevreyi korumak hepimizin görevidir.' Konu (çevreyi korumak) ve sorumlu (hepimiz) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"وقتی تلفنم زنگ زد، خواب بودم.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Telefonum çaldığında uyandım.",
+      "Telefonum çalınca uyumaya devam ettim.",
+      "Telefonum çaldığında yemek yiyordum.",
+      "Telefonun çaldığında uyuyordun.",
+      "Telefonum çaldığında uyuyordum."
+     ],
+     "a": 4,
+     "e": "Cümlenin anlamı: 'Telefonum çaldığında uyuyordum.' Süren geçmiş eylem (uyuyordum) ile anlık olay (telefon çaldı) ilişkisi ve kişi korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"همسایه‌مان همیشه به ما کمک می‌کند.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Komşumuz bize hiç yardım etmez.",
+      "Komşumuz bize her zaman yardım eder.",
+      "Biz komşumuza her zaman yardım ederiz.",
+      "Komşumuz bize dün yardım etti.",
+      "Komşumuz bize bazen yardım eder."
+     ],
+     "a": 1,
+     "e": "Cümlenin anlamı: 'Komşumuz bize her zaman yardım eder.' Yardım eden (komşumuz), yardım alan (biz) ve sıklık (her zaman) korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"بازدید از این موزه رایگان است.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu müzeyi ziyaret etmek çok pahalıdır.",
+      "Bu müze pazartesileri kapalıdır.",
+      "Bu müzeyi ziyaret etmek ücretsizdir.",
+      "Bu müzeyi ziyaret etmek yasaktır.",
+      "Bu müzeyi geçen yıl ziyaret ettik."
+     ],
+     "a": 2,
+     "e": "Cümlenin anlamı: 'Bu müzeyi ziyaret etmek ücretsizdir.' Temel bilgi (ziyaretin ücretsiz olması) doğru aktarılmalıdır.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}

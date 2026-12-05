@@ -6,7 +6,9 @@ import '../core/content.dart';
 import '../core/mevzuat.dart';
 import 'ai_screens.dart';
 import 'hap_screen.dart';
+import 'dayanak_ui.dart';
 import 'quiz_screen.dart';
+import 'report.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -86,12 +88,19 @@ class NotebookScreen extends StatelessWidget {
                       Text(q.text, maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, height: 1.35)),
                       const SizedBox(height: 6),
                       Text(tr('Doğru: {0}) {1}', [String.fromCharCode(65 + q.answer), q.options[q.answer]]), style: TextStyle(color: c.em, fontWeight: FontWeight.w700, fontSize: 13)),
+                      const SizedBox(height: 4),
+                      SourceLine(q: q),
                     ]),
                   ),
                   IconButton(
                     tooltip: tr('Yanlışımı açıkla'),
                     onPressed: () => ExplainScreen.open(context, q, null, knownChoice: false),
                     icon: Icon(Icons.auto_awesome_rounded, color: c.accInk),
+                  ),
+                  IconButton(
+                    tooltip: tr('Hata bildir'),
+                    onPressed: () => ReportSheet.open(context, q),
+                    icon: Icon(Icons.flag_outlined, color: c.sub),
                   ),
                   IconButton(
                     tooltip: tr('Öğrendim, defterden çıkar'),

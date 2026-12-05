@@ -25,12 +25,18 @@ import 'almanca.g.dart';
 import 'fransizca.g.dart';
 import 'arapca.g.dart';
 import 'rusca.g.dart';
+import 'japonca.g.dart';
+import 'portekizce.g.dart';
+import 'farsca.g.dart';
+import 'yunanca.g.dart';
+import 'bulgarca.g.dart';
+import 'cince.g.dart';
+import 'korece.g.dart';
+import 'hollandaca.g.dart';
 import 'trafik.g.dart';
 import 'ilkyardim.g.dart';
 import 'motor.g.dart';
 import 'trafik_adabi.g.dart';
-import 'japonca.g.dart';
-import 'portekizce.g.dart';
 
 /// Uygulamadaki tüm dersler.
 const allSubjects = <Subject>[
@@ -59,10 +65,16 @@ const allSubjects = <Subject>[
   subject_fransizca,
   subject_arapca,
   subject_rusca,
+  subject_japonca,
+  subject_portekizce,
+  subject_farsca,
+  subject_yunanca,
+  subject_bulgarca,
+  subject_cince,
+  subject_korece,
+  subject_hollandaca,
   subject_trafik,
   subject_ilkyardim,
   subject_motor,
   subject_trafik_adabi,
-  subject_japonca,
-  subject_portekizce,
 ];

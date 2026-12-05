@@ -51,6 +51,10 @@ class Topic {
   final List<String> mustKnow; // "Sınavda çıkar"
   final List<Hap> haps;
   final List<Question> questions;
+
+  /// Konunun dayanağı (ör. "5237 sayılı Türk Ceza Kanunu", "TDK Yazım Kılavuzu").
+  /// Kendi dayanağı olmayan sorularda bu gösterilir.
+  final String? source;
   const Topic({
     required this.id,
     required this.title,
@@ -59,6 +63,7 @@ class Topic {
     required this.mustKnow,
     required this.haps,
     required this.questions,
+    this.source,
   });
 }
 
@@ -84,5 +89,9 @@ class Question {
   final int answer;
   final String explanation;
   final int level; // 1 kolay, 2 orta, 3 zor
-  const Question(this.id, this.text, this.options, this.answer, this.explanation, {this.level = 2});
+
+  /// Sorunun kendi dayanağı (ör. "Anayasa m. 104", "Hesaplanarak doğrulandı").
+  /// Yoksa konunun dayanağı gösterilir (bkz. Content.sourceOf).
+  final String? source;
+  const Question(this.id, this.text, this.options, this.answer, this.explanation, {this.level = 2, this.source});
 }

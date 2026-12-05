@@ -10,6 +10,7 @@ import '../core/models.dart';
 import '../core/progress.dart';
 import 'ai_screens.dart';
 import 'community_screens.dart';
+import 'dayanak_ui.dart';
 import 'report.dart';
 import 'scope.dart';
 import 'scratch.dart';
@@ -205,7 +206,7 @@ class _QuizScreenState extends State<QuizScreen> {
             selectedIcon: Icon(Icons.draw_rounded, color: c.accInk),
           ),
           IconButton(
-            tooltip: tr('Hatalı soru bildir'),
+            tooltip: tr('Hata bildir'),
             onPressed: () => ReportSheet.open(context, q),
             icon: const Icon(Icons.flag_outlined),
           ),
@@ -405,6 +406,8 @@ class _Explanation extends StatelessWidget {
         ]),
         const SizedBox(height: 6),
         Text(q.explanation, style: TextStyle(height: 1.45, color: c.ink)),
+        const SizedBox(height: 6),
+        SourceLine(q: q),
         if (!ok) ...[
           const SizedBox(height: 6),
           Text(tr('Bu soru yanlış defterine eklendi.'), style: TextStyle(fontSize: 12.5, color: c.sub, fontWeight: FontWeight.w600)),
@@ -412,6 +415,7 @@ class _Explanation extends StatelessWidget {
         Wrap(alignment: WrapAlignment.end, children: [
           DiscussButton(qid: q.id, text: q.text),
           ExplainButton(q: q, chosen: chosen),
+          ReportButton(q: q),
         ]),
       ]),
     );
@@ -574,10 +578,12 @@ class _ReviewTile extends StatelessWidget {
             Text('${String.fromCharCode(65 + q.answer)}) ${q.options[q.answer]}', style: TextStyle(color: c.em, fontWeight: FontWeight.w700)),
             const SizedBox(height: 8),
             Text(q.explanation, style: TextStyle(color: c.sub, height: 1.45)),
+            const SizedBox(height: 6),
+            SourceLine(q: q),
             Wrap(alignment: WrapAlignment.end, children: [
               DiscussButton(qid: q.id, text: q.text),
               ExplainButton(q: q, chosen: answer),
-              TextButton.icon(onPressed: () => ReportSheet.open(context, q), icon: const Icon(Icons.flag_outlined, size: 18), label: Text(tr('Hatalı soru bildir'))),
+              ReportButton(q: q),
             ]),
           ],
         ),
