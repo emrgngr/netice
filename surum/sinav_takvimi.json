@@ -1,51 +1,16 @@
 {
  "kaynak": "https://www.osym.gov.tr/Sayfa/SinavTakvimi",
- "son_kontrol": "2026-12-05T09:29:03+00:00",
- "son_degisim": "2026-12-05T09:29:03+00:00",
- "surum": 2,
+ "son_kontrol": "2026-12-05T09:29:55+00:00",
+ "son_degisim": "2026-12-05T09:29:55+00:00",
+ "surum": 3,
  "degisenler": [
-  "ales",
-  "dgs",
-  "dus",
-  "guv_msu",
-  "hmgs",
-  "kpss_a",
-  "tus",
-  "yds",
-  "yds_almanca",
-  "yds_arapca",
-  "yds_arnavutca",
-  "yds_bosnakca",
-  "yds_bulgarca",
-  "yds_cince",
-  "yds_danimarkaca",
-  "yds_ermenice",
-  "yds_farsca",
-  "yds_fransizca",
-  "yds_gurcuce",
-  "yds_hollandaca",
-  "yds_japonca",
-  "yds_korece",
-  "yds_lehce",
-  "yds_macarca",
-  "yds_portekizce",
-  "yds_rumence",
-  "yds_rusca",
-  "yds_sirpca",
-  "yds_ukraynaca",
-  "yds_yunanca",
+  "kpss_oabt",
   "ydt_almanca",
   "ydt_arapca",
   "ydt_fransizca",
   "ydt_rusca",
   "yks_ayt",
-  "yks_tyt",
-  "yks_ydt",
-  "yokdil",
-  "yokdil_almanca",
-  "yokdil_arapca",
-  "yokdil_fransizca",
-  "yokdil_rusca"
+  "yks_ydt"
  ],
  "sinavlar": {
   "ales": {
@@ -107,6 +72,16 @@
    ],
    "gec": "2027-07-28",
    "sonuc": "2027-10-13"
+  },
+  "kpss_oabt": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
   },
   "tus": {
    "ad": "TUS Tıpta Uzmanlık Eğitimi Giriş Sınavı 2027-TUS 1. Dönem",
@@ -349,8 +324,8 @@
    "sonuc": "2027-04-21"
   },
   "ydt_almanca": {
-   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 1. Oturum (TYT)",
-   "tarih": "2027-06-19",
+   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 3. Oturum (YDT)",
+   "tarih": "2027-06-20",
    "basvuru": [
     "2027-02-04",
     "2027-03-02"
@@ -359,8 +334,8 @@
    "sonuc": "2027-07-21"
   },
   "ydt_arapca": {
-   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 1. Oturum (TYT)",
-   "tarih": "2027-06-19",
+   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 3. Oturum (YDT)",
+   "tarih": "2027-06-20",
    "basvuru": [
     "2027-02-04",
     "2027-03-02"
@@ -369,8 +344,8 @@
    "sonuc": "2027-07-21"
   },
   "ydt_fransizca": {
-   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 1. Oturum (TYT)",
-   "tarih": "2027-06-19",
+   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 3. Oturum (YDT)",
+   "tarih": "2027-06-20",
    "basvuru": [
     "2027-02-04",
     "2027-03-02"
@@ -379,8 +354,8 @@
    "sonuc": "2027-07-21"
   },
   "ydt_rusca": {
-   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 1. Oturum (TYT)",
-   "tarih": "2027-06-19",
+   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 3. Oturum (YDT)",
+   "tarih": "2027-06-20",
    "basvuru": [
     "2027-02-04",
     "2027-03-02"
@@ -389,8 +364,8 @@
    "sonuc": "2027-07-21"
   },
   "yks_ayt": {
-   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 1. Oturum (TYT)",
-   "tarih": "2027-06-19",
+   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 2. Oturum (AYT)",
+   "tarih": "2027-06-20",
    "basvuru": [
     "2027-02-04",
     "2027-03-02"
@@ -409,8 +384,8 @@
    "sonuc": "2027-07-21"
   },
   "yks_ydt": {
-   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 1. Oturum (TYT)",
-   "tarih": "2027-06-19",
+   "ad": "YKS Yükseköğretim Kurumları Sınavı 2027-YKS 3. Oturum (YDT)",
+   "tarih": "2027-06-20",
    "basvuru": [
     "2027-02-04",
     "2027-03-02"
