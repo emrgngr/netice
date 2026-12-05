@@ -78,7 +78,12 @@ class StudioVoice extends ChangeNotifier {
 
   /// Cihazda daha önce hazırlanmış bölümü tanır (açılışta çağrılır).
   Future<void> attach(PodcastEpisode e) async {
-    final d = await _dir(e);
+    final Directory d;
+    try {
+      d = await _dir(e);
+    } catch (_) {
+      return; // Dosya sistemi yok (ör. ekran görüntüsü testi): stüdyo ses kullanılmaz.
+    }
     _dirs[e.id] = d;
     final total = e.chapters.fold<int>(0, (n, c) => n + c.lines.where((l) => l.text.trim().isNotEmpty).length);
     _total[e.id] = total;
@@ -94,7 +99,8 @@ class StudioVoice extends ChangeNotifier {
   Future<void> prepare(PodcastEpisode e, Progress p) async {
     if (stateOf(e.id) == StudioState.loading || stateOf(e.id) == StudioState.ready) return;
     await attach(e);
-    final d = _dirs[e.id]!;
+    final d = _dirs[e.id];
+    if (d == null) return;
     await d.create(recursive: true);
     _state[e.id] = StudioState.loading;
     message = null;

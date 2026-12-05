@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../ads/ad_admin_screen.dart';
+import 'app_menu.dart';
 import 'badge_toast.dart';
 import 'home_screen.dart';
 import 'notebook_screen.dart';
@@ -21,7 +22,11 @@ class Shell extends StatefulWidget {
   /// Reklam yönetimindeki "Sayfada göster" için açılış sekmesi.
   final int initialTab;
 
-  static void go(BuildContext context, int tab) => context.findAncestorStateOfType<_ShellState>()?.go(tab);
+  static void go(BuildContext context, int tab) {
+    // Yan menü kendi bağlamından da çağırır (menü ve arama sonucu).
+    final own = context is StatefulElement && context.state is _ShellState ? context.state as _ShellState : null;
+    (own ?? context.findAncestorStateOfType<_ShellState>())?.go(tab);
+  }
 
   @override
   State<Shell> createState() => _ShellState();
@@ -62,7 +67,7 @@ class _ShellState extends State<Shell> {
     final c = context.c;
     final p = ProgressScope.of(context);
     final wide = MediaQuery.sizeOf(context).width >= 900;
-    final body = BadgeToastHost(child: KeyedSubtree(key: ValueKey(tab), child: _page()));
+    final body = SearchShortcuts(child: BadgeToastHost(child: KeyedSubtree(key: ValueKey(tab), child: _page())));
     final wrong = p.wrongBook.length;
 
     if (wide) {
@@ -86,6 +91,9 @@ class _ShellState extends State<Shell> {
                     badge: i == 3 && wrong > 0 ? '$wrong' : null,
                     onTap: () => go(i),
                   ),
+                const SizedBox(height: 8),
+                _SideItem(icon: Icons.search_rounded, label: tr('Ara'), selected: false, badge: 'Ctrl F', onTap: () => SearchScreen.open(context)),
+                _SideItem(icon: Icons.menu_rounded, label: tr('Tüm menü'), selected: false, onTap: () => AppMenuDrawer.open(context)),
                 const Spacer(),
                 const SocialLinks(showTitle: false, size: 32),
                 Padding(

@@ -1,0 +1,620 @@
+/// Hamburger menü ve hızlı arama.
+///
+/// [appMenu] uygulamadaki her bölümün tek listesidir: menü (çekmece) bunu
+/// gruplar hâlinde gösterir, arama da aynı listeyi konular, hap bilgiler,
+/// sorular, sınavlar ve notlarla birlikte tarar. Yeni bir ekran eklenince
+/// buraya da eklenir; menü ve arama kendiliğinden günceller.
+library;
+
+import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+import '../core/content.dart';
+import '../core/library.dart';
+import '../core/mevzuat.dart';
+import '../core/models.dart';
+import '../core/search.dart';
+import '../core/vocab.dart';
+import '../l10n/l10n.dart';
+import 'ai_screens.dart';
+import 'calendar_screen.dart';
+import 'collection_screen.dart';
+import 'community_screens.dart';
+import 'daily_pack_screen.dart';
+import 'duel_screen.dart';
+import 'exam_day_screen.dart';
+import 'exam_picker.dart';
+import 'focus_screen.dart';
+import 'guide_screens.dart';
+import 'hap_screen.dart';
+import 'library_screen.dart';
+import 'mevzuat_screen.dart';
+import 'pro_screen.dart';
+import 'quiz_screen.dart';
+import 'report.dart';
+import 'scope.dart';
+import 'score_screen.dart';
+import 'security_screen.dart';
+import 'share_card.dart';
+import 'shell.dart';
+import 'social_links.dart';
+import 'theme.dart';
+import 'tools_screen.dart';
+import 'topic_screen.dart';
+import 'widgets.dart';
+import 'word_games_screen.dart';
+
+/// Menüdeki tek satır.
+class MenuEntry {
+  final IconData icon;
+  final String title;
+  final String subtitle;
+
+  /// Başlıkta yazmayan ama aranan sözcükler.
+  final String keywords;
+  final void Function(BuildContext context) open;
+  const MenuEntry(this.icon, this.title, this.subtitle, this.open, {this.keywords = ''});
+}
+
+class MenuGroup {
+  final IconData icon;
+  final String title;
+  final List<MenuEntry> items;
+  const MenuGroup(this.icon, this.title, this.items);
+}
+
+void _push(BuildContext context, Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
+void Function(BuildContext) _to(Widget w) => (c) => _push(c, w);
+void Function(BuildContext) _tab(int i) => (c) => Shell.go(c, i);
+
+/// Uygulamadaki her şey, gruplu.
+List<MenuGroup> appMenu(BuildContext context) {
+  final p = ProgressScope.read(context);
+  final examId = p.activeExam;
+  final security = Content.exam(examId).group == 'Güvenlik';
+  final groups = <MenuGroup>[
+    MenuGroup(Icons.home_rounded, tr('Ana bölümler'), [
+      MenuEntry(Icons.home_outlined, tr('Ana sayfa'), tr('Geri sayım, günlük hedef, kısayollar'), _tab(0), keywords: 'anasayfa giriş'),
+      MenuEntry(Icons.layers_outlined, tr('Çalış'), tr('Dersler, konu özetleri ve hap bilgiler'), _tab(1), keywords: 'ders konu özet'),
+      MenuEntry(Icons.timer_outlined, tr('Deneme'), tr('Süreli denemeler ve konu testleri'), _tab(2), keywords: 'test sınav'),
+      MenuEntry(Icons.sticky_note_2_outlined, tr('Defter'), tr('Yanlış defteri, işaretlediklerin, notların'), _tab(3), keywords: 'yanlış hata işaret'),
+      MenuEntry(Icons.person_outline_rounded, tr('Profil ve ayarlar'), tr('Sınavlarım, hedef, dil, görünüm, yazı boyutu'), _tab(4),
+          keywords: 'ayar dil tema gece gündüz yazı boyutu takma ad hedef'),
+    ]),
+    MenuGroup(Icons.menu_book_rounded, tr('Çalış'), [
+      MenuEntry(Icons.bolt_rounded, tr('Günlük 5 dakika'), tr('3 soru, 3 hap bilgi, 1 tekrar'), _to(const DailyPackScreen()), keywords: 'günlük paket seri'),
+      MenuEntry(Icons.medication_outlined, tr('Hap bilgi'), tr('Dokun, çevir: "Biliyorum" ya da "Tekrar et"'),
+          (c) => _push(c, HapScreen(title: tr('Hap bilgi'), haps: Content.hapsOf(examId))), keywords: 'kart flashcard'),
+      MenuEntry(Icons.headphones_rounded, tr('Kütüphane ve podcast'), tr('Notların, özetlerin ve dinlediğin konular'), _to(const LibraryScreen()),
+          keywords: 'podcast dinle ses not özet çıkar dosya pdf'),
+      MenuEntry(Icons.slow_motion_video_rounded, tr('Kısa anlatımlar'), tr('60 saniyede "Sınavda çıkar" kartları'), _to(const ShortLessonsScreen())),
+      MenuEntry(Icons.hexagon_outlined, tr('Konu haritası'), tr('Konuları tek tek fethet'), _to(const ConquerScreen())),
+      MenuEntry(Icons.collections_bookmark_outlined, tr('Hap koleksiyonu'), tr('Kartları topla, parlakları bul'), _to(const CollectionScreen())),
+      MenuEntry(Icons.spellcheck_rounded, tr('Kelime oyunları'),
+          Vocab.forExam(examId) ? tr('Eşleştir, hızlı seçim, okunuş') : tr('Dil sınavları için akademik kelimeler'), _to(const WordGamesScreen()),
+          keywords: 'kelime ingilizce yds'),
+      MenuEntry(Icons.center_focus_strong_outlined, tr('Odak modu'), tr('Odak modunu aç, kimlerin çalıştığını gör'), _to(const FocusScreen()),
+          keywords: 'pomodoro birlikte çalış'),
+      MenuEntry(Icons.auto_awesome_rounded, tr('Haftalık plan'), tr('Zayıf konularına göre 7 günlük plan'), _to(const WeeklyPlanScreen()),
+          keywords: 'yapay zeka program'),
+    ]),
+    MenuGroup(Icons.quiz_rounded, tr('Soru ve deneme'), [
+      MenuEntry(Icons.timer_outlined, tr('Denemeler'), tr('Süreli deneme, net ve puan'), _tab(2), keywords: 'deneme sınavı'),
+      MenuEntry(Icons.person_search_outlined, tr('Benim sınavım'), tr('Yalnız yanlış yaptığın konulardan 20 soru'), openMyExam),
+      MenuEntry(Icons.error_outline_rounded, tr('Yanlış defteri'), tr('Yanlışlarını tekrar çöz'), _tab(3), keywords: 'yanlış hata'),
+      MenuEntry(Icons.document_scanner_outlined, tr('Fotoğraftan soru'), tr('Çözemediğin soruyu çek, adım adım öğren'), _to(const PhotoSolveScreen()),
+          keywords: 'kamera foto yapay zeka'),
+      MenuEntry(Icons.history_edu_outlined, tr('Resmî çıkmış sorular'), tr('ÖSYM ve MEB\'in yayımladığı kitapçıklar'), _to(const OfficialPapersScreen()),
+          keywords: 'çıkmış soru ösym meb'),
+      MenuEntry(Icons.verified_outlined, tr('Sorularımız nasıl hazırlanır'), tr('Özgün soru, dayanak ve denetim'), _to(const QuestionMethodScreen()),
+          keywords: 'dayanak kaynak'),
+      MenuEntry(Icons.flag_outlined, tr('Bildirdiklerim'), tr('Hata bildirdiğin sorular'), _to(const MyReportsScreen()), keywords: 'hata bildir'),
+    ]),
+    MenuGroup(Icons.event_note_rounded, tr('Sınav ve puan'), [
+      MenuEntry(Icons.event_note_outlined, tr('Sınav takvimi'), tr('ÖSYM resmî tarihleri, başvuru ve hatırlatıcılar'), _to(const CalendarScreen()),
+          keywords: 'tarih başvuru geri sayım ösym hatırlatıcı'),
+      MenuEntry(Icons.school_outlined, tr('Sınavlarım'), tr('Sınav ekle, çıkar ya da değiştir'), ExamPicker.open, keywords: 'sınav seç değiştir'),
+      MenuEntry(Icons.backpack_outlined, tr('Sınav günü kontrol listesi'), tr('Kimlik, giriş belgesi, bina, kalkış saati'), _to(const ExamDayScreen())),
+      MenuEntry(Icons.calculate_outlined, tr('Puan hesaplama'), tr('Netlerini yaz, tahmini puanını gör'), _to(const ScoreScreen()), keywords: 'net puan hesap'),
+      MenuEntry(Icons.fact_check_outlined, tr('Cevap kontrolü'), tr('Sınav sonrası anahtarla karşılaştır'), _to(const ScoreScreen(tab: 1)),
+          keywords: 'cevap anahtarı'),
+      MenuEntry(Icons.map_outlined, tr('Kadro ve tercih rehberi'), tr('Tercih adımları, il il tercih listem'), _to(const PreferenceGuideScreen()),
+          keywords: 'tercih kadro atama'),
+    ]),
+    MenuGroup(Icons.groups_rounded, tr('Yarış ve topluluk'), [
+      MenuEntry(Icons.sports_kabaddi_outlined, tr('Düello'), tr('Arkadaşınla aynı soruları çöz'), _to(const DuelScreen()), keywords: 'kod arkadaş'),
+      MenuEntry(Icons.emoji_events_outlined, tr('Haftalık lig'), tr('30 kişilik ligde yarış, üst lige çık'), _to(const LeagueScreen())),
+      MenuEntry(Icons.public_rounded, tr('Türkiye geneli deneme'), tr('Herkes aynı soruları çözer, gerçek sıralama'), _to(const NationalMockScreen())),
+      MenuEntry(Icons.diversity_3_rounded, tr('Topluluk'), tr('Lig, Türkiye geneli deneme, gruplar'), _to(const CommunityScreen())),
+      MenuEntry(Icons.school_outlined, tr('Sınıf ve kurs grupları'), tr('Kodla katıl; öğretmen panosu ve ödev'), _to(const GroupsScreen()),
+          keywords: 'öğretmen ödev sınıf'),
+      MenuEntry(Icons.apartment_rounded, tr('Kurum ligi'), tr('Dershaneler ve sınıflar arası deneme ligi'), _to(const InstitutionsScreen())),
+      MenuEntry(Icons.auto_stories_outlined, tr('Başarı hikâyeleri'), tr('Kazananlar nasıl çalıştı?'), _to(const StoriesScreen())),
+    ]),
+    MenuGroup(Icons.shield_rounded, tr('Güvenlik ve Askerî'), [
+      MenuEntry(Icons.shield_outlined, tr('Güvenlik merkezi'), tr('Polis, jandarma, sahil güvenlik ve TSK sınavları'), _to(const SecurityScreen()),
+          keywords: 'polis jandarma asker bekçi'),
+      MenuEntry(Icons.directions_run_rounded, tr('Fiziki yeterlilik'), tr('Parkur kronometresi, haftalık plan, gelişim'), _to(const FitnessScreen()),
+          keywords: 'kronometre spor parkur'),
+      MenuEntry(Icons.record_voice_over_outlined, tr('Mülakat provası'), tr('Sesli soru, düşünme ve cevap süresi, öz puan'), _to(const InterviewScreen()),
+          keywords: 'mülakat sözlü'),
+      MenuEntry(Icons.schedule_rounded, tr('Nöbet modu'), tr('Vardiyana göre çalışma saati, 5 dk mini test'), _to(const ShiftScreen()), keywords: 'vardiya'),
+      MenuEntry(Icons.military_tech_outlined, tr('Terfi ve sınav takvimi'), tr('Terfi, kurs, başvuru tarihlerin ve hatırlatıcılar'),
+          _to(const PersonalDatesScreen()), keywords: 'terfi rütbe'),
+      MenuEntry(Icons.gavel_rounded, tr('Güncel mevzuat'), tr('Kanunların resmî metni: mevzuat.gov.tr'), _to(const MevzuatScreen()),
+          keywords: 'kanun yönetmelik mevzuat'),
+    ]),
+    MenuGroup(Icons.ios_share_rounded, tr('Paylaş'), [
+      MenuEntry(Icons.family_restroom_outlined, tr('Haftalık özet'), tr('Veline ya da öğretmenine gönder'), (c) => ShareCardScreen.open(c, ShareKind.weekly),
+          keywords: 'veli rapor'),
+      MenuEntry(Icons.local_fire_department_outlined, tr('Seri kartı'), tr('Serini hikâyende paylaş'), (c) => ShareCardScreen.open(c, ShareKind.streak)),
+    ]),
+    MenuGroup(Icons.tune_rounded, tr('Ayarlar ve yardım'), [
+      MenuEntry(Icons.workspace_premium_outlined, tr('Netice Sınav Pro'), tr('Reklamsız, daha çok yapay zekâ, stüdyo sesli podcast'), _to(const ProScreen()),
+          keywords: 'pro abonelik reklamsız satın'),
+      MenuEntry(Icons.text_fields_rounded, tr('Okuma ve ses'), tr('Yazı tipi, satır aralığı, okuma hızı'), _to(const ReadingSettingsScreen()),
+          keywords: 'yazı tipi font ses hız'),
+      MenuEntry(Icons.apps_rounded, tr('Tüm araçlar'), tr('Araçların hepsi tek sayfada'), _to(const ToolsScreen())),
+      MenuEntry(Icons.mail_outline_rounded, tr('Bize yaz'), 'info@neticeoptik.com',
+          (_) => launchUrl(Uri.parse('mailto:info@neticeoptik.com?subject=Netice%20S%C4%B1nav')), keywords: 'destek iletişim e-posta'),
+      MenuEntry(Icons.language_rounded, tr('Web sitesi'), 'www.neticeoptik.com/sinav',
+          (_) => launchUrl(Uri.parse('https://www.neticeoptik.com/sinav'), mode: LaunchMode.externalApplication)),
+    ]),
+  ];
+  // Güvenlik sınavına hazırlananlar için o bölüm üstte.
+  if (security) groups.insert(1, groups.removeAt(groups.indexWhere((g) => g.icon == Icons.shield_rounded)));
+  return groups;
+}
+
+// ---------------------------------------------------------------------------
+// Arama dizini
+// ---------------------------------------------------------------------------
+
+/// İçerik dizini bir kez kurulur (10.000+ soru); notlar her aramada eklenir.
+List<SearchEntry>? _contentIndex;
+
+List<SearchEntry> _content() => _contentIndex ??= [
+      for (final e in Content.exams) SearchEntry(SearchKind.exam, e.name, subtitle: e.detail, keywords: '${e.group} ${e.id}', ref: e, boost: 2),
+      for (final s in Content.subjects)
+        for (final t in s.topics) ...[
+          SearchEntry(SearchKind.topic, t.title, subtitle: s.name, keywords: t.mustKnow.join(' '), ref: t, boost: 1),
+          for (final h in t.haps) SearchEntry(SearchKind.hap, h.front, subtitle: '${s.name} · ${t.title}', keywords: h.back, ref: (t, h)),
+          for (final q in t.questions) SearchEntry(SearchKind.question, q.text, subtitle: '${s.name} · ${t.title}', keywords: q.options.join(' '), ref: q, boost: -1),
+        ],
+    ];
+
+List<SearchEntry> searchIndex(BuildContext context) => [
+      for (final g in appMenu(context))
+        for (final m in g.items) SearchEntry(SearchKind.feature, m.title, subtitle: m.subtitle, keywords: '${g.title} ${m.keywords}', ref: m, boost: 3),
+      for (final n in Library.instance.notes) SearchEntry(SearchKind.note, n.title, subtitle: n.file, keywords: n.body.length > 4000 ? n.body.substring(0, 4000) : n.body, ref: n),
+      ..._content(),
+    ];
+
+void openSearchResult(BuildContext context, SearchEntry e) {
+  final p = ProgressScope.read(context);
+  switch (e.ref) {
+    case MenuEntry m:
+      m.open(context);
+    case Exam x:
+      p.setActiveExam(x.id);
+      Shell.go(context, 0);
+    case Topic t:
+      _push(context, TopicScreen(topic: t));
+    case (Topic t, Hap h):
+      _push(context, HapScreen(title: t.title, haps: [h, ...t.haps.where((o) => o != h)]));
+    case Question q:
+      final ok = validQuestions([q]);
+      if (ok.isEmpty) return;
+      _push(context, QuizScreen(title: tr('Arama'), examId: p.activeExam, questions: ok, mode: QuizMode.practice));
+    case LibraryNote _:
+      _push(context, const LibraryScreen());
+  }
+}
+
+/// Ctrl+F (Mac'te Cmd+F) ya da / ile aramayı açar.
+class SearchShortcuts extends StatelessWidget {
+  final Widget child;
+  const SearchShortcuts({super.key, required this.child});
+
+  @override
+  Widget build(BuildContext context) => CallbackShortcuts(
+        bindings: {
+          const SingleActivator(LogicalKeyboardKey.keyF, control: true): () => SearchScreen.open(context),
+          const SingleActivator(LogicalKeyboardKey.keyF, meta: true): () => SearchScreen.open(context),
+          const SingleActivator(LogicalKeyboardKey.keyK, control: true): () => SearchScreen.open(context),
+        },
+        child: Focus(autofocus: true, child: child),
+      );
+}
+
+/// Ana sayfada her zaman görünen arama kutusu (dokununca arama açılır).
+class SearchBox extends StatelessWidget {
+  const SearchBox({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final desktop = MediaQuery.sizeOf(context).width >= 900;
+    return Material(
+      color: c.card,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18), side: BorderSide(color: c.line)),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(18),
+        onTap: () => SearchScreen.open(context),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+          child: Row(children: [
+            Icon(Icons.search_rounded, color: c.sub),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Text(tr('Konu, soru, hap bilgi ya da özellik ara'),
+                  maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.mute, fontSize: 15)),
+            ),
+            if (desktop) _Key('Ctrl F'),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+class _Key extends StatelessWidget {
+  final String text;
+  const _Key(this.text);
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      decoration: BoxDecoration(color: c.bg2, borderRadius: BorderRadius.circular(8), border: Border.all(color: c.line)),
+      child: Text(text, style: TextStyle(color: c.sub, fontSize: 12, fontWeight: FontWeight.w700)),
+    );
+  }
+}
+
+/// Hamburger düğmesi: menüyü açar.
+class MenuButton extends StatelessWidget {
+  const MenuButton({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return Tooltip(
+      message: tr('Menü'),
+      child: Material(
+        color: c.card,
+        shape: CircleBorder(side: BorderSide(color: c.line)),
+        child: InkWell(
+          customBorder: const CircleBorder(),
+          onTap: () => AppMenuDrawer.open(context),
+          child: SizedBox.square(dimension: 46, child: Icon(Icons.menu_rounded, color: c.ink)),
+        ),
+      ),
+    );
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Menü (çekmece)
+// ---------------------------------------------------------------------------
+
+class AppMenuDrawer extends StatefulWidget {
+  /// Menüyü açan sayfanın bağlamı: seçilen bölüm buradan açılır (sekme geçişi için).
+  final BuildContext origin;
+  const AppMenuDrawer({super.key, required this.origin});
+
+  /// Telefonda soldan açılan çekmece; geniş ekranda da aynı (yan menünün üstüne).
+  static Future<void> open(BuildContext context) => showGeneralDialog(
+        context: context,
+        barrierDismissible: true,
+        barrierLabel: tr('Kapat'),
+        barrierColor: Colors.black54,
+        transitionDuration: const Duration(milliseconds: 220),
+        pageBuilder: (_, _, _) => Align(alignment: Alignment.centerLeft, child: AppMenuDrawer(origin: context)),
+        transitionBuilder: (_, a, _, child) => SlideTransition(
+          position: Tween(begin: const Offset(-1, 0), end: Offset.zero).animate(CurvedAnimation(parent: a, curve: Curves.easeOutCubic)),
+          child: child,
+        ),
+      );
+
+  @override
+  State<AppMenuDrawer> createState() => _AppMenuDrawerState();
+}
+
+class _AppMenuDrawerState extends State<AppMenuDrawer> {
+  final _q = TextEditingController();
+
+  @override
+  void dispose() {
+    _q.dispose();
+    super.dispose();
+  }
+
+  void _go(MenuEntry m) {
+    Navigator.pop(context);
+    if (widget.origin.mounted) m.open(widget.origin);
+  }
+
+  void _search(String t) {
+    Navigator.pop(context);
+    if (widget.origin.mounted) SearchScreen.open(widget.origin, query: t);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final w = MediaQuery.sizeOf(context).width;
+    final groups = appMenu(context);
+    final words = searchWords(_q.text);
+    bool match(MenuGroup g, MenuEntry m) =>
+        words.isEmpty || SearchEntry(SearchKind.feature, m.title, subtitle: m.subtitle, keywords: '${g.title} ${m.keywords}').score(words) != null;
+    final shown = [
+      for (final g in groups)
+        if (g.items.any((m) => match(g, m))) (g, [for (final m in g.items) if (match(g, m)) m]),
+    ];
+    return Material(
+      color: c.bg,
+      elevation: 8,
+      child: SizedBox(
+        width: w < 420 ? w * .88 : 380,
+        height: double.infinity,
+        child: SafeArea(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(20, 16, 8, 8),
+              child: Row(children: [
+                const BrandLockup(height: 34),
+                const Spacer(),
+                IconButton(tooltip: tr('Kapat'), onPressed: () => Navigator.pop(context), icon: Icon(Icons.close_rounded, color: c.ink)),
+              ]),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
+              child: TextField(
+                controller: _q,
+                onChanged: (_) => setState(() {}),
+                textInputAction: TextInputAction.search,
+                onSubmitted: _search,
+                style: TextStyle(color: c.ink),
+                decoration: InputDecoration(
+                  hintText: tr('Menüde ara'),
+                  prefixIcon: Icon(Icons.search_rounded, color: c.sub),
+                  filled: true,
+                  fillColor: c.card,
+                  isDense: true,
+                  border: OutlineInputBorder(borderRadius: BorderRadius.circular(14), borderSide: BorderSide(color: c.line)),
+                  enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(14), borderSide: BorderSide(color: c.line)),
+                ),
+              ),
+            ),
+            Expanded(
+              child: ListView(padding: const EdgeInsets.fromLTRB(8, 0, 8, 16), children: [
+                if (_q.text.trim().isNotEmpty)
+                  ListTile(
+                    leading: Icon(Icons.manage_search_rounded, color: c.accInk),
+                    title: Text(tr('"{0}" için konu, soru ve notlarda ara', [_q.text.trim()]), style: TextStyle(color: c.accInk, fontWeight: FontWeight.w700)),
+                    onTap: () => _search(_q.text),
+                  ),
+                for (final (g, items) in shown) ...[
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 14, 12, 4),
+                    child: Row(children: [
+                      Icon(g.icon, size: 16, color: c.mute),
+                      const SizedBox(width: 8),
+                      Text(g.title.toUpperCase(), style: TextStyle(color: c.mute, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: .8)),
+                    ]),
+                  ),
+                  for (final m in items)
+                    ListTile(
+                      dense: true,
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                      leading: Icon(m.icon, color: c.accInk),
+                      title: Text(m.title, style: TextStyle(color: c.ink, fontWeight: FontWeight.w700, fontSize: 14.5)),
+                      subtitle: Text(m.subtitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5)),
+                      onTap: () => _go(m),
+                    ),
+                ],
+                if (shown.isEmpty && _q.text.trim().isNotEmpty)
+                  Padding(
+                    padding: const EdgeInsets.all(20),
+                    child: Text(tr('Menüde bulunamadı. Yukarıdan konu ve sorularda ara.'), style: TextStyle(color: c.sub)),
+                  ),
+                const SizedBox(height: 12),
+                const SocialLinks(showTitle: false, size: 30),
+              ]),
+            ),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Arama ekranı
+// ---------------------------------------------------------------------------
+
+class SearchScreen extends StatefulWidget {
+  final String query;
+
+  /// Aramayı açan sayfa: sonuç buradan açılır (sekme geçişi için).
+  final BuildContext? origin;
+  const SearchScreen({super.key, this.query = '', this.origin});
+
+  static bool _open = false;
+
+  static Future<void> open(BuildContext context, {String query = ''}) async {
+    if (_open) return;
+    _open = true;
+    try {
+      await Navigator.of(context).push(MaterialPageRoute(builder: (_) => SearchScreen(query: query, origin: context)));
+    } finally {
+      _open = false;
+    }
+  }
+
+  @override
+  State<SearchScreen> createState() => _SearchScreenState();
+}
+
+class _SearchScreenState extends State<SearchScreen> {
+  late final _q = TextEditingController(text: widget.query);
+  List<SearchEntry>? _index;
+  List<SearchEntry> _results = const [];
+  int _sel = 0;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (_index == null) {
+      _index = searchIndex(context);
+      _run();
+    }
+  }
+
+  @override
+  void dispose() {
+    _q.dispose();
+    super.dispose();
+  }
+
+  void _run() {
+    final r = runSearch(_index!, _q.text, perKind: 8, limit: 48);
+    setState(() {
+      _results = r;
+      _sel = 0;
+    });
+  }
+
+  void _pick(SearchEntry e) {
+    final o = widget.origin;
+    Navigator.pop(context);
+    if (o != null && o.mounted) openSearchResult(o, e);
+  }
+
+  KeyEventResult _key(FocusNode _, KeyEvent ev) {
+    if (ev is! KeyDownEvent && ev is! KeyRepeatEvent) return KeyEventResult.ignored;
+    final k = ev.logicalKey;
+    if (_results.isNotEmpty && (k == LogicalKeyboardKey.arrowDown || k == LogicalKeyboardKey.arrowUp)) {
+      setState(() => _sel = (_sel + (k == LogicalKeyboardKey.arrowDown ? 1 : -1)) % _results.length);
+      return KeyEventResult.handled;
+    }
+    if (k == LogicalKeyboardKey.escape) {
+      Navigator.pop(context);
+      return KeyEventResult.handled;
+    }
+    return KeyEventResult.ignored;
+  }
+
+  static String _kindName(SearchKind k) => switch (k) {
+        SearchKind.feature => tr('Özellikler'),
+        SearchKind.exam => tr('Sınavlar'),
+        SearchKind.topic => tr('Konular'),
+        SearchKind.hap => tr('Hap bilgiler'),
+        SearchKind.question => tr('Sorular'),
+        SearchKind.note => tr('Notlarım'),
+      };
+
+  static IconData _kindIcon(SearchKind k) => switch (k) {
+        SearchKind.feature => Icons.apps_rounded,
+        SearchKind.exam => Icons.school_outlined,
+        SearchKind.topic => Icons.menu_book_outlined,
+        SearchKind.hap => Icons.medication_outlined,
+        SearchKind.question => Icons.quiz_outlined,
+        SearchKind.note => Icons.sticky_note_2_outlined,
+      };
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final empty = _q.text.trim().isEmpty;
+    final rows = <Widget>[];
+    SearchKind? last;
+    for (var i = 0; i < _results.length; i++) {
+      final e = _results[i];
+      if (e.kind != last) {
+        last = e.kind;
+        rows.add(Padding(
+          padding: const EdgeInsets.fromLTRB(16, 14, 16, 4),
+          child: Text(_kindName(e.kind).toUpperCase(), style: TextStyle(color: c.mute, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: .8)),
+        ));
+      }
+      final icon = e.ref is MenuEntry ? (e.ref as MenuEntry).icon : _kindIcon(e.kind);
+      rows.add(ListTile(
+        selected: i == _sel,
+        selectedTileColor: c.accSoft,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+        leading: Icon(icon, color: c.accInk),
+        title: Text(e.title, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, fontWeight: FontWeight.w700)),
+        subtitle: e.subtitle.isEmpty
+            ? null
+            : Text(e.subtitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5)),
+        onTap: () => _pick(e),
+      ));
+    }
+    return Scaffold(
+      backgroundColor: c.bg,
+      appBar: AppBar(
+        titleSpacing: 0,
+        title: Focus(
+          onKeyEvent: _key,
+          child: TextField(
+            controller: _q,
+            autofocus: true,
+            onChanged: (_) => _run(),
+            textInputAction: TextInputAction.search,
+            onSubmitted: (_) {
+              if (_results.isNotEmpty) _pick(_results[_sel]);
+            },
+            style: TextStyle(color: c.ink, fontSize: 17),
+            decoration: InputDecoration(
+              hintText: tr('Konu, soru, hap bilgi ya da özellik ara'),
+              border: InputBorder.none,
+              hintStyle: TextStyle(color: c.mute),
+            ),
+          ),
+        ),
+        actions: [
+          if (!empty)
+            IconButton(
+              tooltip: tr('Temizle'),
+              onPressed: () {
+                _q.clear();
+                _run();
+              },
+              icon: const Icon(Icons.close_rounded),
+            ),
+        ],
+      ),
+      body: empty
+          ? ListView(padding: const EdgeInsets.all(20), children: [
+              Text(tr('Ne arıyorsun?'), style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c.ink)),
+              const SizedBox(height: 6),
+              Text(tr('Konular, hap bilgiler, 10.000+ soru, sınavlar, notların ve uygulamadaki her özellik. İnternet gerekmez.'),
+                  style: TextStyle(color: c.sub)),
+              const SizedBox(height: 16),
+              Wrap(spacing: 8, runSpacing: 8, children: [
+                for (final s in [tr('Anayasa'), tr('Paragraf'), tr('Podcast'), tr('Puan hesaplama'), tr('Sınav takvimi'), tr('Düello'), tr('Mülakat')])
+                  ActionChip(
+                    label: Text(s),
+                    onPressed: () {
+                      _q.text = s;
+                      _run();
+                    },
+                  ),
+              ]),
+            ])
+          : _results.isEmpty
+              ? Center(
+                  child: Padding(
+                    padding: const EdgeInsets.all(24),
+                    child: Text(tr('"{0}" için sonuç yok. Başka bir sözcük dene.', [_q.text.trim()]),
+                        textAlign: TextAlign.center, style: TextStyle(color: c.sub)),
+                  ),
+                )
+              : ListView(padding: const EdgeInsets.fromLTRB(8, 0, 8, 24), children: rows),
+    );
+  }
+}
