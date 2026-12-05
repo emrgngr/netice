@@ -5,6 +5,7 @@ import 'ads/ads.dart';
 import 'core/library.dart';
 import 'core/progress.dart';
 import 'l10n/l10n.dart';
+import 'ui/day_night.dart';
 import 'ui/onboarding_screen.dart';
 import 'ui/scope.dart';
 import 'ui/shell.dart';
@@ -35,7 +36,12 @@ class SinavApp extends StatelessWidget {
       progress: progress,
       child: ListenableBuilder(
         listenable: progress,
-        builder: (context, _) => MaterialApp(
+        // Otomatik görünüm saate bağlı: gündüz/gece geçişinde yeniden çizilir.
+        builder: (context, _) => DayNightTicker(
+          enabled: progress.themeMode == 'auto',
+          dayStart: progress.dayStartHour,
+          nightStart: progress.nightStartHour,
+          builder: (context) => MaterialApp(
           // Dil değişince tüm ekranlar yeni dille yeniden kurulur.
           key: ValueKey(L10n.code),
           title: 'Netice Sınav',
@@ -45,11 +51,7 @@ class SinavApp extends StatelessWidget {
           debugShowCheckedModeBanner: false,
           theme: buildTheme(SinavColors.day, font: progress.font),
           darkTheme: buildTheme(SinavColors.night, font: progress.font),
-          themeMode: switch (progress.themeMode) {
-            'light' => ThemeMode.light,
-            'dark' => ThemeMode.dark,
-            _ => ThemeMode.system,
-          },
+          themeMode: DayNight.resolve(progress.themeMode, dayStart: progress.dayStartHour, nightStart: progress.nightStartHour),
           builder: (context, child) => MediaQuery(
             data: MediaQuery.of(context).copyWith(textScaler: TextScaler.linear(progress.textScale)),
             child: child!,
@@ -57,6 +59,7 @@ class SinavApp extends StatelessWidget {
           home: !progress.loaded
               ? const _Loading()
               : SplashScreen(next: progress.onboarded ? const Shell() : const OnboardingScreen()),
+          ),
         ),
       ),
     );
