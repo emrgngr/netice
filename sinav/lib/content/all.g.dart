@@ -37,6 +37,44 @@ import 'trafik.g.dart';
 import 'ilkyardim.g.dart';
 import 'motor.g.dart';
 import 'trafik_adabi.g.dart';
+import 'ae_almanca.g.dart';
+import 'ae_arapca.g.dart';
+import 'ae_biyoloji.g.dart';
+import 'ae_cografya.g.dart';
+import 'ae_din.g.dart';
+import 'ae_edebiyat.g.dart';
+import 'ae_fen.g.dart';
+import 'ae_fizik.g.dart';
+import 'ae_ilk_matematik.g.dart';
+import 'ae_kimya.g.dart';
+import 'ae_lise_matematik.g.dart';
+import 'ae_sosyal.g.dart';
+import 'ae_tarih.g.dart';
+import 'ae_turkce.g.dart';
+import 'arnavutca.g.dart';
+import 'beden_egitimi.g.dart';
+import 'bilisim.g.dart';
+import 'bosnakca.g.dart';
+import 'danimarkaca.g.dart';
+import 'egitim_bilimleri.g.dart';
+import 'ermenice.g.dart';
+import 'felsefe.g.dart';
+import 'gorsel_sanatlar.g.dart';
+import 'gurcuce.g.dart';
+import 'ihl_meslek.g.dart';
+import 'ileri_matematik.g.dart';
+import 'ingilizce_alan.g.dart';
+import 'lehce.g.dart';
+import 'macarca.g.dart';
+import 'meb_mevzuat.g.dart';
+import 'muzik.g.dart';
+import 'okul_oncesi.g.dart';
+import 'ozel_egitim.g.dart';
+import 'rehberlik.g.dart';
+import 'rumence.g.dart';
+import 'sinif_ogretmenligi.g.dart';
+import 'sirpca.g.dart';
+import 'ukraynaca.g.dart';
 
 /// Uygulamadaki tüm dersler.
 const allSubjects = <Subject>[
@@ -77,4 +115,42 @@ const allSubjects = <Subject>[
   subject_ilkyardim,
   subject_motor,
   subject_trafik_adabi,
+  subject_ae_almanca,
+  subject_ae_arapca,
+  subject_ae_biyoloji,
+  subject_ae_cografya,
+  subject_ae_din,
+  subject_ae_edebiyat,
+  subject_ae_fen,
+  subject_ae_fizik,
+  subject_ae_ilk_matematik,
+  subject_ae_kimya,
+  subject_ae_lise_matematik,
+  subject_ae_sosyal,
+  subject_ae_tarih,
+  subject_ae_turkce,
+  subject_arnavutca,
+  subject_beden_egitimi,
+  subject_bilisim,
+  subject_bosnakca,
+  subject_danimarkaca,
+  subject_egitim_bilimleri,
+  subject_ermenice,
+  subject_felsefe,
+  subject_gorsel_sanatlar,
+  subject_gurcuce,
+  subject_ihl_meslek,
+  subject_ileri_matematik,
+  subject_ingilizce_alan,
+  subject_lehce,
+  subject_macarca,
+  subject_meb_mevzuat,
+  subject_muzik,
+  subject_okul_oncesi,
+  subject_ozel_egitim,
+  subject_rehberlik,
+  subject_rumence,
+  subject_sinif_ogretmenligi,
+  subject_sirpca,
+  subject_ukraynaca,
 ];
