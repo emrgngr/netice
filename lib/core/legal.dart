@@ -38,7 +38,7 @@ const macAppStore = bool.fromEnvironment('MAC_APP_STORE');
 
 /// Microsoft Store sayfası (ör. https://apps.microsoft.com/detail/9N…).
 /// Boşken rozet sitenin indirme sayfasına gider ve "Yakında" görünür.
-const msStoreUrl = '';
+const msStoreUrl = 'https://apps.microsoft.com/detail/9NWZCSG73NHL';
 
 /// Karekodun ve "indir" bağlantılarının gittiği sayfa: her cihaz kendi
 /// mağazasını orada bulur.
