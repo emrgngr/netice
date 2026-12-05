@@ -51,6 +51,7 @@ import '../core/ads.dart';
 import 'ad_slot.dart';
 import 'sample_reports_screen.dart';
 import 'music_screen.dart';
+import 'app_menu.dart';
 import 'search_ui.dart';
 
 /// Ana sayfa / pano. Geniş ekranda (masaüstü) yan menülü pano,
@@ -221,6 +222,8 @@ class _HomeScreenState extends State<HomeScreen> {
             DesktopNavItem(section: Section.music, onTap: () => push(const MusicScreen())),
           ]),
         ],
+        // Her şey tek yerde: aramadaki özelliklerin gruplu listesi.
+        footer: [DesktopNavItem(section: Section.menu, onTap: () => AppMenuDrawer.open(context, onTab: go))],
       );
       // Masaüstü kısayolları: Ctrl+F arama, Ctrl+N yeni sınav, Ctrl+K şube karşılaştırması.
       return _backScope(CallbackShortcuts(
@@ -1024,10 +1027,16 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
               ),
             ),
           ] else ...[
-            // Arama kutusu her zaman ana sayfanın en üstünde.
+            // Sol üstte tüm menü, yanında her zaman açık arama kutusu.
             SliverPadding(
               padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
-              sliver: SliverToBoxAdapter(child: SearchBox(onTab: (i) => homeGoTab(context, i))),
+              sliver: SliverToBoxAdapter(
+                child: Row(children: [
+                  MenuButton(onTab: (i) => homeGoTab(context, i)),
+                  const SizedBox(width: 10),
+                  Expanded(child: SearchBox(onTab: (i) => homeGoTab(context, i))),
+                ]),
+              ),
             ),
             SliverPadding(
               padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),

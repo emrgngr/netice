@@ -18,5 +18,10 @@ for lang in sys.argv[1:]:
     ek = f'l10n/work/ek_{lang}.json'  # sonradan eklenen metinler (Türkçe anahtarla)
     if os.path.exists(ek):
         out.update(json.load(open(ek, encoding='utf-8')))
+    # Doğrudan l10n/<dil>.json'a eklenmiş (parça dosyalarında olmayan) çeviriler silinmesin.
+    path = f'l10n/{lang}.json'
+    if os.path.exists(path):
+        for k, v in json.load(open(path, encoding='utf-8')).items():
+            out.setdefault(k, v)
     json.dump(out, open(f'l10n/{lang}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=False)
     print(lang, len(out))

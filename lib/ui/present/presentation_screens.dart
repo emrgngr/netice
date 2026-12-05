@@ -686,6 +686,7 @@ class _DeckEditorScreenState extends State<DeckEditorScreen> {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             content: Text(tr('Slayt silindi.')),
+            persist: false, // "Geri al" düğmesi olsa da birkaç saniye sonra kaybolsun.
             action: SnackBarAction(label: tr('Geri al'), onPressed: () => _setSlides([...deck!.slides]..insert(i.clamp(0, deck!.slides.length), removed))),
           ),
         );
@@ -1865,6 +1866,7 @@ class DecksTab extends StatelessWidget {
                               ScaffoldMessenger.of(context).showSnackBar(
                                 SnackBar(
                                   content: Text(tr('Sunum silindi.')),
+                                  persist: false, // "Geri al" düğmesi olsa da birkaç saniye sonra kaybolsun.
                                   action: SnackBarAction(label: tr('Geri al'), onPressed: () => _bank.restoreDecks(removed)),
                                 ),
                               );

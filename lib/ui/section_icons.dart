@@ -27,6 +27,7 @@ enum Section {
   why,
   samples,
   music,
+  menu,
 }
 
 class SectionStyle {
@@ -61,6 +62,7 @@ extension SectionInfo on Section {
     Section.why => const SectionStyle(Icons.emoji_events_rounded, Color(0xFF10B981), Color(0xFF0F1B3D)),
     Section.samples => const SectionStyle(Icons.auto_stories_rounded, Color(0xFF818CF8), Color(0xFF4338CA)),
     Section.music => const SectionStyle(Icons.library_music_rounded, Color(0xFFE879F9), Color(0xFFA21CAF)),
+    Section.menu => const SectionStyle(Icons.apps_rounded, Color(0xFF8B9CFF), Color(0xFF3B4BC8)),
   };
 
   /// Bölümün kullanıcıya görünen adı.
@@ -85,6 +87,7 @@ extension SectionInfo on Section {
     Section.why => tr('Neden Netice?'),
     Section.samples => tr('Örnek raporlar'),
     Section.music => tr('Müzik'),
+    Section.menu => tr('Tüm menü'),
   };
 }
 
