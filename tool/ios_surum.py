@@ -4,6 +4,7 @@ python3 tool/ios_surum.py <sürüm> <derleme_no>
 
 * Düzenlenebilir bir iOS sürümü varsa onu, yoksa yeni sürüm açar ve numarasını verir,
 * "Bu sürümdeki yenilikler" metnini tool/surum_notlari.txt'den girer (Türkçe; diğer diller İngilizce),
+* Türkçe açıklama ve anahtar kelimeleri tool/magaza/app-store/ dosyalarından girer,
 * işlenmiş derlemeyi sürüme bağlar.
 
 İncelemeye gönderme düğmesine kullanıcı basar. Tekrar çalıştırmak güvenlidir.
@@ -25,6 +26,12 @@ def notes():
     s = open(p, encoding='utf-8').read() if os.path.exists(p) else ''
     get = lambda t: (re.search(f'<{t}>\n(.*?)</{t}>', s, re.S) or [None, ''])[1].strip()
     return get('tr-TR'), get('en-US')
+
+
+def store_text(name):
+    """tool/magaza/app-store/<name> içeriği (yoksa boş)."""
+    p = os.path.join(os.path.dirname(__file__), 'magaza', 'app-store', name)
+    return open(p, encoding='utf-8').read().strip() if os.path.exists(p) else ''
 
 
 def main(want, build_no):
@@ -63,11 +70,19 @@ def main(want, build_no):
     for l in call('GET', f'/appStoreVersions/{vid}/appStoreVersionLocalizations?limit=50')['data']:
         loc = l['attributes']['locale']
         text = tr if loc.startswith('tr') else en
-        if not text:
+        attrs = {'whatsNew': text} if text else {}
+        if loc.startswith('tr'):
+            # Mağaza açıklaması ve anahtar kelimeler (taslak başlıklar olmadan).
+            desc, kw = store_text('aciklama_tr.txt'), store_text('anahtar_kelimeler_tr.txt')
+            if desc:
+                attrs['description'] = desc
+            if kw:
+                attrs['keywords'] = kw
+        if not attrs:
             continue
         r = call('PATCH', f'/appStoreVersionLocalizations/{l["id"]}', {'data': {'type': 'appStoreVersionLocalizations',
-                 'id': l['id'], 'attributes': {'whatsNew': text}}}, fatal=False)
-        summary(f'  - {loc}: yenilikler {"girildi" if r is not None else "girilemedi"}')
+                 'id': l['id'], 'attributes': attrs}}, fatal=False)
+        summary(f'  - {loc}: {", ".join(attrs)} {"girildi" if r is not None else "girilemedi"}')
     for _ in range(40):
         b = call('GET', f'/builds?filter[app]={aid}&filter[version]={build_no}'
                         f'&filter[preReleaseVersion.platform]=IOS&limit=5')['data']
