@@ -232,7 +232,7 @@ class _LeagueScreenState extends State<LeagueScreen> with _Loads {
                   Text(tr('{0} ligi', [tr(leagueTiers[tier])]), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 22)),
                   const SizedBox(height: 2),
                   Text(p.exam.name, style: TextStyle(color: Colors.white.withValues(alpha: .85), fontWeight: FontWeight.w600)),
-                  if (d != null) Text(_endsIn(d['ends'] as num), style: TextStyle(color: Colors.white.withValues(alpha: .85))),
+                  if (d?['ends'] != null) Text(_endsIn(d!['ends'] as num), style: TextStyle(color: Colors.white.withValues(alpha: .85))),
                 ]),
               ),
               Column(children: [
@@ -402,7 +402,7 @@ class _NationalMockScreenState extends State<NationalMockScreen> with _Loads {
             ]),
           const SizedBox(height: 10),
           Row(children: [
-            Expanded(child: _Big(tr('Katılan'), '${s['count']}', c.ink)),
+            Expanded(child: _Big(tr('Katılan'), '${s['count'] ?? 0}', c.ink)),
             const SizedBox(width: 10),
             Expanded(child: _Big(tr('Ortalama net'), fmtNet((s['avg'] as num? ?? 0).toDouble()), c.ink)),
             const SizedBox(width: 10),

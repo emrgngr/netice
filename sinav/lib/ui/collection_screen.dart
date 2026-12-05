@@ -119,8 +119,16 @@ class _HapCard extends StatelessWidget {
           if (known) Icon(Icons.check_circle_rounded, color: c.em, size: 16),
         ]),
         const SizedBox(height: 6),
+        // Uzun soru kartın ortasında kesilmesin: sığan satır kadar gösterilir, sonu "…".
         Expanded(
-          child: Text(hap.front, overflow: TextOverflow.fade, style: TextStyle(color: c.ink, fontWeight: FontWeight.w700, fontSize: 12.5, height: 1.3)),
+          child: LayoutBuilder(
+            builder: (context, box) {
+              final lineH = 12.5 * 1.3 * MediaQuery.textScalerOf(context).scale(1);
+              final lines = (box.maxHeight / lineH).floor().clamp(1, 12);
+              return Text(hap.front, maxLines: lines, overflow: TextOverflow.ellipsis,
+                  style: TextStyle(color: c.ink, fontWeight: FontWeight.w700, fontSize: 12.5, height: 1.3));
+            },
+          ),
         ),
       ]),
     );
