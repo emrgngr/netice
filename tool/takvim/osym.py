@@ -65,9 +65,14 @@ def eslestir(ad):
             return ['kpss_ortaogretim']
         if 'ön lisans' in a or 'önlisans' in a:
             return ['kpss_onlisans']
+        if 'din hizmetleri' in a or 'dhbt' in a:
+            return []
+        # 2027'den beri GY-GK oturumu "KPSS A Grubu (Genel Yetenek-Genel Kültür)" adıyla.
+        if 'genel yetenek' in a or 'genel kültür' in a:
+            return ['kpss_lisans']
         if 'a grubu' in a or 'alan bilgisi' in a:
             return ['kpss_a']
-        if 'lisans' in a or 'genel yetenek' in a:
+        if 'lisans' in a:
             return ['kpss_lisans']
         return []
     if re.search(r'\byks\b', a) or 'yükseköğretim kurumları sınavı' in a:

@@ -36,7 +36,7 @@ jobs:
           git clone --depth 1 --branch reklamlar "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d \
             || { git init -q -b reklamlar d; cd d; git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"; }
       - name: ÖSYM takvimini oku
-        run: python3 tool/takvim/osym.py --dok --cikti d/surum/sinav_takvimi.json --ozet "$GITHUB_STEP_SUMMARY"
+        run: python3 tool/takvim/osym.py --cikti d/surum/sinav_takvimi.json --ozet "$GITHUB_STEP_SUMMARY"
       - name: Gönder
         working-directory: d
         run: |
