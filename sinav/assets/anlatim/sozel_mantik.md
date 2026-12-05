@@ -15,6 +15,8 @@ Sözel mantık soruları KPSS Genel Yetenek oturumunun Türkçe testinde, genell
 
 Bu soruların iyi haberi şudur: **Doğru yöntem öğrenildiğinde** sözel mantık, Türkçe testinin en kesin sonuç veren bölümüdür. Paragraf sorularındaki yorum farkları burada yoktur; doğru kurulan bir tablo tek bir doğru cevaba götürür. Kötü haberi ise yöntemsiz çözüldüğünde çok zaman almasıdır. Bu anlatımın amacı, size her soru tipinde uygulanabilecek sistematik bir yöntem kazandırmaktır.
 
+**Sınav ipucu:** Sözel mantık sorularında ön bilgi gerekmez; bütün bilgi senaryodadır. Kendi genel kültürünüzden ya da "normalde böyle olur" düşüncesinden çıkarım yapmayın.
+
 ## 2. Bir Sözel Mantık Sorusunun Yapısı
 
 Bir sözel mantık sorusu dört bölümden oluşur:
@@ -41,6 +43,8 @@ Bir sorudaki **ek bilgiyi** sonraki sorulara taşımak, sözel mantıkta en sık
 
 Bu tablonun kilit fikri şudur: **Önce bütün olası durumları bulun, sonra seçenekleri bu durumlarla sınayın.** "Kesinlikle doğru" bir seçenek bütün durumlarda doğru olmalıdır; tek bir karşı örnek o seçeneği eler. "Olabilir" sorusunda ise tek bir uygun durum bulmak yeterlidir.
 
+**Sınav ipucu:** Soru kökünü okuduğunuzda ne aradığınızı tek sözcükle not edin: "her durumda" (kesinlikle doğru), "hiçbir durumda" (olamaz), "en az bir durumda" (olabilir). Ek bilgiyi yalnız o sorunun kenar tablosunda kullanın.
+
 ## 3. Mantık Dili: İfadelerin Doğru Yorumu
 
 Sözel mantıkta her sözcük bir koşuldur. Günlük dilde gevşek kullandığımız ifadeler burada **kesin** anlamlar taşır.
@@ -62,6 +66,22 @@ Sözel mantıkta her sözcük bir koşuldur. Günlük dilde gevşek kullandığ�
 | Eğer A ise B | A gerçekleşirse B kesin gerçekleşir; A yoksa B hakkında bilgi yoktur | Aşağıda ayrıntılı |
 
 "Önce" ile "hemen önce" ayrımı, sıralama sorularında puan kaybettiren en yaygın yanlış okumadır. Koşulları not alırken bu farkı simgeyle gösterin: ardışık ilişkiler için **blok** ([C D]), ardışık olmayan ilişkiler için **küçüktür işareti** (B < E).
+
+:::ornek Örnek 1 — "Veya" bağlacının yorumu
+"Törende Ayşe **veya** Burak konuşma yapacaktır." bilgisi kesin olarak doğrudur.
+
+Buna göre aşağıdakilerden hangisi **kesinlikle yanlıştır**?
+
+A) Törende yalnızca Ayşe konuşma yapmıştır.
+B) Törende yalnızca Burak konuşma yapmıştır.
+C) Törende Ayşe de Burak da konuşma yapmıştır.
+D) Törende ne Ayşe ne de Burak konuşma yapmıştır.
+E) Ayşe konuşma yaptıysa Burak da konuşma yapmıştır.
+---
+Mantık dilinde "A veya B" ifadesi **en az birinin** gerçekleşeceğini bildirir; ikisinin birlikte gerçekleşmesi de mümkündür. Bu yüzden A, B ve C'deki durumların her biri ifadeyle uyumludur. E bir koşul bildirir; Ayşe ile Burak'ın birlikte konuştuğu durumda doğru olduğundan kesinlikle yanlış değildir. İfadenin dışladığı tek durum **ikisinin de konuşmamasıdır**. "Ya ... ya da" kalıbı kullanılmış olsaydı C de kesinlikle yanlış olurdu. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** "Veya" en az biri, "ya ... ya da" yalnız biri, "önce" ardışık olmayabilir, "hemen önce" ardışıktır. Koşulları not alırken bu ayrımları simgeye dökmek, yanlış okumadan doğan hataları büyük ölçüde önler.
 
 ## 4. Koşullu Önermeler: "Eğer ... ise"
 
@@ -98,7 +118,7 @@ Kural: **Koşullu bir önermeden yalnızca kendisi ve ters-karşıtı kesin olar
 
 P → Q ve Q → R ise **P → R** sonucu çıkar. *"Sınavı kazanan bursa hak kazanır. Bursa hak kazanan yurda yerleşir."* önermelerinden "Sınavı kazanan yurda yerleşir." sonucu çıkar; ters-karşıtı da geçerlidir: "Yurda yerleşmeyen sınavı kazanmamıştır."
 
-:::ornek Örnek 1 — Koşullu önerme
+:::ornek Örnek 2 — Koşullu önerme
 Bir spor kulübünde şu kural geçerlidir: "Turnuvaya katılan her sporcu, sağlık raporu vermiştir."
 
 Buna göre aşağıdakilerden hangisi **kesinlikle doğrudur**?
@@ -111,6 +131,28 @@ E) Sağlık raporu veren sporcuların bir kısmı turnuvaya katılmamıştır.
 ---
 Önermeyi simgeleştirelim: **Turnuvaya katıldı (P) → Rapor verdi (Q).** Ters-karşıtı: **Rapor vermedi → Turnuvaya katılmadı.** Bu, B seçeneğinin ta kendisidir ve kesinlikle doğrudur. A seçeneği önermeyi tersine çevirir (Q → P); geçersizdir. C seçeneği iki tarafı da olumsuzlar (P değil → Q değil); geçersizdir. D seçeneği turnuvaya katılmayanlar hakkında bilgi vermediği için çıkarılamaz. E seçeneği "olabilir" türünde bir yargıdır; rapor veren herkes turnuvaya katılmış da olabilir, bu yüzden kesin değildir. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 3 — Koşullu önerme (öncüllü)
+"Hava yağmurlu olursa maç ertelenir." önermesi doğrudur.
+
+Buna göre aşağıdakilerden hangileri **kesinlikle doğrudur**?
+
+I. Maç ertelenmediyse hava yağmurlu değildir.
+
+II. Maç ertelendiyse hava yağmurludur.
+
+III. Hava yağmurlu değilse maç ertelenmez.
+
+A) Yalnız II
+B) Yalnız III
+C) II ve III
+D) Yalnız I
+E) I, II ve III
+---
+Önerme P → Q biçimindedir (P: hava yağmurlu, Q: maç ertelenir). I, önermenin **ters-karşıtıdır** (Q değil → P değil) ve her zaman önermeyle eş değerdir; bu yüzden kesinlikle doğrudur. II, önermenin **tersidir** (Q → P): Maç başka bir nedenle (ör. saha bakımı) ertelenmiş olabilir; kesin değildir. III, önermenin **karşıtıdır** (P değil → Q değil): Hava güzel olsa da maç başka nedenle ertelenebilir; o da kesin değildir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Koşullu önermede yalnızca ters-karşıtı (Q değil → P değil) her zaman doğrudur; önermenin tersi (Q → P) ve karşıtı (P değil → Q değil) sınavlarda en sık kullanılan çeldiricilerdir.
 
 ## 5. Genel Çözüm Yöntemi: Altı Adım
 
@@ -127,11 +169,13 @@ Hangi tipte olursa olsun bütün sözel mantık sorularında aşağıdaki adıml
 **Önce kesin, sonra blok, sonra dallanma.** Koşulları senaryodaki sırayla değil, **kısıtlayıcılık** sırasıyla kullanın. Bir koşulu kullandığınızda yanına küçük bir işaret koyun; sonunda hiç kullanılmamış koşul kalmadığından emin olun. Kullanılmamış koşul varsa ya bir durum yanlış elenmiştir ya da o koşul yalnızca doğrulama amaçlıdır.
 :::
 
+**Sınav ipucu:** Altı adımı her soruda aynı sırayla uygulayın: kesin bilgiyi yerleştirin, blokları kurun, zincirleri çıkarın, dallanın, seçenekleri sınayın, sonucu doğrulayın. Kesin bilgiyle başlamak dallanma sayısını azaltır.
+
 ## 6. Sıralama Soruları
 
 Sıralama sorularında değişkenler bir doğru üzerinde dizilir: bekleme sırası, yarış sonucu, raf düzeni, konuşma sırası. Tablo olarak **numaralı kutular** kullanılır.
 
-:::ornek Örnek 2 — Doğrusal sıralama
+:::ornek Örnek 4 — Doğrusal sıralama
 Ahmet, Berk, Can, Derya, Esra ve Fatma bir gişe önünde tek sıra hâlinde beklemektedir. 1. sıra gişeye en yakın, 6. sıra en uzak konumdur.
 
 - Fatma 3. sıradadır.
@@ -171,11 +215,38 @@ Bu örnek, sözel mantığın önemli bir ilkesini gösterir: **Zincirleme iliş
 
 Aynı senaryoya **ek bilgili** bir soru eklenseydi, örneğin "Can 1. sıradaysa Esra kaçıncı sıradadır?", yalnızca birinci durum kalacağı için cevap **5** olurdu. "Kaç farklı sıralama yapılabilir?" sorusunun cevabı ise **3** olurdu.
 
+:::ornek Örnek 5 — Sıralamada "olamaz" sorusu
+Deniz, Ece, Fırat, Gül ve Hakan bir koşu yarışını farklı sıralarda bitirmiştir.
+
+- Ece, Fırat'tan hemen önce bitirmiştir.
+- Gül, Deniz'den sonra bitirmiştir.
+- Hakan ikinci olmuştur.
+
+Buna göre aşağıdakilerden hangisi **olamaz**?
+
+A) Deniz birinci olmuştur.
+B) Gül üçüncü olmuştur.
+C) Fırat beşinci olmuştur.
+D) Ece üçüncü olmuştur.
+E) Fırat üçüncü olmuştur.
+---
+Hakan 2. sırada olduğundan [E F] bloğu (1-2) konumuna giremez; yalnızca (3-4) ya da (4-5) konumuna yerleşir.
+
+| Durum | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Blok (3-4) | D | H | E | F | G |
+| Blok (4-5) | D | H | G | E | F |
+
+Her iki durumda boş kalan iki sıraya Deniz ve Gül, "Deniz önce" koşuluyla yerleşir. A her iki durumda, B ve C ikinci durumda, D birinci durumda gerçekleşir. Fırat ise Ece'nin hemen arkasında olduğu ve Ece en erken 3. sırada bulunabildiği için en erken 4. olabilir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Sıralama sorularında önce yerleşimi en kısıtlı olan bloğu yerleştirin; bloğun konabileceği bütün konumları ayrı satırlarda yazmak, "olamaz" ve "kesinlikle doğru" sorularını tek bakışta çözdürür.
+
 ## 7. Eşleştirme Soruları
 
 Eşleştirme sorularında her değişkene bir ya da daha çok özellik atanır: kişi–şehir, kişi–meslek, kişi–renk. En verimli araç **çapraz tablodur** (ızgara): Satırlara kişileri, sütunlara özellikleri yazın; kesin eşleşmeye ✓, imkânsız eşleşmeye ✗ koyun. Bir satırda ya da sütunda tek boş kutu kalırsa o kutu ✓ olur.
 
-:::ornek Örnek 3 — Çapraz tablo ile eşleştirme
+:::ornek Örnek 6 — Çapraz tablo ile eşleştirme
 Murat, Nilay, Oğuz ve Pelin tatil için Ankara, Bursa, İzmir ve Konya'dan farklı birer şehre; otobüs, tren, uçak ve arabadan farklı birer ulaşım aracıyla gidecektir.
 
 - İzmir'e giden kişi uçakla gidecektir.
@@ -211,11 +282,13 @@ Oğuz trenle gidiyor; İzmir'e giden uçakla gittiğine göre Oğuz İzmir'e gid
 Eşleştirme sorularında "İzmir'e giden kişi uçakla gidecektir" gibi **iki özelliği birbirine bağlayan** koşullar kişi adı içermediği için gözden kaçar. Bu koşulları ayrı bir satıra "İzmir = uçak" biçiminde yazın ve bir kişinin şehri ya da aracı belli olduğu anda hemen uygulayın. Ayrıca "E) Belirlenemez" seçeneği gördüğünüzde acele etmeyin; bütün koşulları kullanmadan belirlenemez demek, çoğu zaman eksik çözümdür.
 :::
 
+**Sınav ipucu:** Eşleştirme sorularında çapraz tabloyu kurun ve her satır ile her sütunda tek bir ✓ bulunacağını unutmayın; bir satırda yalnız bir boş hücre kaldığında o hücre kendiliğinden ✓ olur.
+
 ## 8. Gruplama ve Dağıtım Soruları
 
 Gruplama sorularında değişkenler belirli büyüklükteki gruplara (takım, komisyon, araç, oda) dağıtılır. Tablo olarak her grup için bir **sütun** açılır ve sütunun kapasitesi başlığa yazılır. Bu sorularda en etkili silah **kapasite sınırıdır**: Birlikte olması gereken bir ikili, yalnızca en az iki boş yeri olan bir gruba girebilir.
 
-:::ornek Örnek 4 — Kapasite ile gruplama
+:::ornek Örnek 7 — Kapasite ile gruplama
 Kaan, Leyla, Mert, Nur, Rıza ve Selin; üçer kişilik Kırmızı ve Mavi takımlara ayrılacaktır.
 
 - Kaan ile Leyla farklı takımlardadır.
@@ -246,11 +319,13 @@ Kaan'ın takımına göre iki durum vardır.
 D seçeneği Mavi takımı verir; soru Kırmızı takımı sormaktadır. **Doğru cevap: A.**
 :::
 
+**Sınav ipucu:** Gruplama sorularında grup kapasitelerini ve "birlikte olmalı / ayrı olmalı" koşullarını önce yazın; birlikte olması gereken kişileri tek bir birim gibi düşünmek olası dağılım sayısını belirgin biçimde azaltır.
+
 ## 9. Takvim ve Gün Soruları
 
 Takvim sorularında etkinlikler haftanın günlerine, saatlere ya da aylara yerleştirilir. Mantık olarak bir **sıralama** sorusudur; fark yalnızca kutuların gün adlarıyla gösterilmesidir. "Çarşamba'dan sonra" ifadesinin Perşembe ve sonrasını kapsadığını, Çarşamba'yı kapsamadığını unutmayın.
 
-:::ornek Örnek 5 — Dallanma ile takvim
+:::ornek Örnek 8 — Dallanma ile takvim
 Bir kültür merkezinde Pazartesi'den Cuma'ya kadar her gün yalnızca bir kurs yapılmaktadır. Resim, Müzik, Satranç, Yüzme ve Dans kursları bu beş güne birer kez yerleştirilmiştir.
 
 - Yüzme kursu Çarşamba'dan sonraki bir gündedir.
@@ -283,11 +358,13 @@ Kalan günler Çarşamba, Perşembe ve Cuma; kalan kurslar Resim, Satranç ve Y�
 A, B ve E seçenekleri yalnızca bir durumda doğrudur, yani "olabilir" niteliğindedir. D seçeneği hiçbir durumda doğru değildir. Her iki durumda da doğru olan tek yargı Satranç kursunun Çarşamba günü olmasıdır. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Takvim sorularında günleri numaralandırın (Pazartesi = 1 gibi) ve "art arda", "en az bir gün arayla" gibi koşulları sayısal farka çevirin; böylece günlerle yapılan işlemler sıralama sorusuna dönüşür.
+
 ## 10. Kat ve Konum Soruları
 
 Apartman katları, otopark sıraları ya da raf katları gibi **dikey** sıralamalar da doğrusal sıralamanın bir türüdür. Tabloyu yukarıdan aşağıya (en üst kat en üstte) çizmek, "üst kat–alt kat" ifadelerini görselleştirmeyi kolaylaştırır. Bu sorularda en sık karşılaşılan soru kökü "**Hangisi bilinirse yerleşim kesin olarak belirlenir?**" köküdür.
 
-:::ornek Örnek 6 — "Hangisi bilinirse"
+:::ornek Örnek 9 — "Hangisi bilinirse"
 Beş katlı bir apartmanın her katında bir aile oturmaktadır: Aydın, Bulut, Coşkun, Duman ve Erol aileleri. Katlar aşağıdan yukarıya 1'den 5'e numaralandırılmıştır.
 
 - Bulut ailesi, Duman ailesinin hemen üst katında oturmaktadır.
@@ -318,11 +395,13 @@ E) Hangi ailenin 5. katta oturduğu
 Erol, Bulut ve Duman'ın katları zaten kesindir; bunları bilmek yeni bir şey söylemez. 5. katta Bulut'un oturduğu da bellidir. Belirsizlik yalnızca Aydın ile Coşkun arasındadır; **Aydın ailesinin katı** bilinirse Coşkun'un katı da kesinleşir. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Kat ve konum sorularında en üst ve en alt katı kimin olamayacağını önce belirleyin; "üst katta" ile "hemen üst katta" ayrımı, sıralamadaki "önce" ile "hemen önce" ayrımının aynısıdır.
+
 ## 11. Sayısal Dağılım Soruları
 
 Bu tipte kişilere farklı sayıda nesne (kitap, puan, soru, para) dağıtılır ve toplam, en az, en fazla, farklılık gibi koşullar verilir. Çözümün anahtarı **uç değer** düşüncesidir: Mümkün olan en küçük ya da en büyük toplamı hesaplayarak olasılıkları daraltın.
 
-:::ornek Örnek 7 — En küçük toplam
+:::ornek Örnek 10 — En küçük toplam
 Ali, Banu, Cenk ve Dilan'ın toplam 14 kitabı vardır. Her birinin kitap sayısı birbirinden farklıdır ve her birinin en az 2 kitabı vardır.
 
 - En çok kitap Banu'dadır.
@@ -341,6 +420,8 @@ Dört farklı sayı, her biri en az 2 olacaksa **en küçük toplam** 2 + 3 + 4 
 En büyük sayı Banu'da olduğu için **Banu = 5**. Kalan 2, 3 ve 4 sayılarında Ali = Cenk + 1 koşulu iki biçimde sağlanır: (Ali 3, Cenk 2, Dilan 4) ya da (Ali 4, Cenk 3, Dilan 2). Bu sorunun cevabı her iki durumda da aynıdır. **Doğru cevap: A.**
 :::
 
+**Sınav ipucu:** Sayısal dağılımda en küçük ve en büyük toplamı hesaplayarak sınır değerleri belirleyin; toplam bu sınıra yakınsa olası dağılım sayısı çok azdır ve soru hızla çözülür.
+
 ## 12. Özet Tablo
 
 | Soru tipi | Kurulacak tablo | Anahtar teknik |
@@ -356,6 +437,8 @@ En büyük sayı Banu'da olduğu için **Banu = 5**. Kalan 2, 3 ve 4 sayıların
 :::akilda Akılda kalsın
 **Kesin = her durumda; olabilir = en az bir durumda; olamaz = hiçbir durumda.** **Ek bilgi yalnızca kendi sorusunda geçerlidir.** **"Önce" ardışık değildir, "hemen önce" ardışıktır.** **Koşullu önermede tersine çevirme yasak, ters-karşıt serbest.** **Dallanmada her durumu sonuna kadar götür; çelişen durumu ele.**
 :::
+
+**Sınav ipucu:** Özet tabloyu soru tipine göre "hangi tabloyu kurmalıyım?" sorusunun cevabı olarak kullanın; doğru tabloyu seçmek sorunun yarısını çözmek demektir.
 
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
@@ -384,6 +467,8 @@ Sözel mantık soruları bir senaryoya bağlı olarak geldiği için senaryoyu *
 - Her soru tipinden düzenli olarak senaryo çözün ve tablonuzu her seferinde **aynı biçimde** kurun; tutarlı bir notasyon hızınızı artırır.
 - Çözdüğünüz bir senaryonun koşullarından birini kendiniz değiştirerek sonucun nasıl değiştiğini inceleyin. Bu alıştırma, koşulların etkisini sezme becerinizi geliştirir.
 - Bu uygulamadaki soru bankasında her sorunun açıklamasını, cevabınız doğru olsa bile okuyun; açıklamalardaki çözüm sırası size daha kısa bir yol gösterebilir.
+
+**Sınav ipucu:** Bir sözel mantık setinde ilk soruya ana tabloyu kurmak için fazladan zaman ayırın; sonraki sorular çoğunlukla aynı tablodan birkaç saniyede cevaplanır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin KPSS Genel Yetenek–Genel Kültür testlerine ilişkin genel kapsamı, YKS-TYT Türkçe testindeki akıl yürütme soruları ve klasik önermeler mantığının temel çıkarım kuralları (koşullu önerme, ters-karşıt, zincirleme çıkarım) esas alınarak özgün olarak hazırlanmıştır. Örneklerdeki bütün senaryolar bu anlatım için özgün olarak kurgulanmış, cevapları olası bütün durumlar tek tek denenerek doğrulanmıştır. Sınavdaki soru sayısı ve dağılımı yıllara göre değişebileceğinden güncel bilgi için ilgili sınav kılavuzuna bakılmalıdır.

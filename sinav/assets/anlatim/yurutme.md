@@ -36,6 +36,8 @@ Yeni sistemde yürütmenin meşruiyeti doğrudan **halk oyuna** dayanır; Cumhur
 "2017'den sonra TBMM'nin yürütmeyi denetleme yollarının tamamı kaldırıldı" ifadesi **yanlıştır.** Kaldırılanlar **gensoru** ve **sözlü soru**dur. **Meclis araştırması, genel görüşme, meclis soruşturması ve yazılı soru** devam etmektedir. Aynı şekilde "yönetmelik kaldırıldı" da yanlıştır: Kaldırılan düzenleyici işlemler **tüzük** ve **KHK**'dır; yönetmelik varlığını sürdürür.
 :::
 
+**Sınav ipucu:** Yürütme sorularında 2017 öncesi ve sonrası karşılaştırması merkezdedir: çift başlı yürütme, Bakanlar Kurulu, Başbakan, güvenoyu, gensoru ve KHK kaldırılmış; tek başlı yürütme, Cumhurbaşkanı yardımcıları ve CBK gelmiştir. "Hangisi kaldırılmıştır" sorularına bu listeyle hazırlanın.
+
 ## 2. Cumhurbaşkanlığı Makamının Tarihsel Gelişimi
 
 Sınavlar, Cumhurbaşkanı seçim usulünün hangi değişiklikle nasıl değiştiğini sık sorar. Aşağıdaki dönemlemeyi bir zaman şeridi gibi okuyun:
@@ -47,6 +49,20 @@ Sınavlar, Cumhurbaşkanı seçim usulünün hangi değişiklikle nasıl değiş
 | 2017 değişikliği | Halk; TBMM seçimiyle aynı gün | 5 yıl, en fazla iki defa (bir istisnası var) |
 
 1982 Anayasası halkoylamasıyla kabul edildiğinde **geçici 1. madde** gereğince Millî Güvenlik Konseyi Başkanı **Kenan Evren** yedi yıllık süre için Cumhurbaşkanı sıfatını kazanmıştır. Bu tarihten sonra Turgut Özal, Süleyman Demirel, Ahmet Necdet Sezer ve **Abdullah Gül** TBMM tarafından seçilmiştir; Abdullah Gül **TBMM'nin seçtiği son Cumhurbaşkanıdır.** 2007 değişikliğinin öngördüğü halk tarafından seçim ilk kez **2014** Cumhurbaşkanlığı seçiminde uygulanmıştır.
+
+:::ornek Örnek 1 — Tarihsel gelişim (olumsuz kök)
+1982 Anayasası döneminde Cumhurbaşkanı olan aşağıdaki kişilerden hangisi bu makama **TBMM tarafından seçilmemiştir**?
+
+A) Kenan Evren
+B) Turgut Özal
+C) Süleyman Demirel
+D) Ahmet Necdet Sezer
+E) Abdullah Gül
+---
+Kenan Evren, 1982 Anayasası halkoylamasıyla kabul edildiğinde **geçici 1. madde** gereğince, Millî Güvenlik Konseyi Başkanı sıfatıyla yedi yıllık süre için Cumhurbaşkanı sıfatını kazanmıştır; TBMM tarafından seçilmemiştir. Turgut Özal, Süleyman Demirel, Ahmet Necdet Sezer ve Abdullah Gül ise TBMM tarafından seçilmiştir; Abdullah Gül, TBMM'nin seçtiği **son** Cumhurbaşkanıdır. Sonraki seçimler 2007 değişikliği uyarınca halk tarafından yapılmıştır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Cumhurbaşkanı seçiminde üç dönemi ayırt edin: 1982 ilk hâli (TBMM, 7 yıl, tek dönem), 2007 (halk, 5 yıl, en fazla iki dönem) ve 2017 (halk, TBMM seçimiyle aynı gün). Kenan Evren'in geçici 1. maddeyle, Abdullah Gül'ün TBMM'nin seçtiği son Cumhurbaşkanı olarak makama geldiği sık sorulur.
 
 ## 3. Cumhurbaşkanının Seçimi (m. 101–102)
 
@@ -85,7 +101,7 @@ Görev süresi **beş yıldır.** Bir kişi en fazla **iki defa** Cumhurbaşkan�
 - İkinci oylamaya **tek aday kalırsa** oylama **referandum şeklinde** yapılır. Aday geçerli oyların çoğunluğunu alırsa seçilir; alamazsa **yalnızca Cumhurbaşkanı seçimi yenilenir** (TBMM seçimi yenilenmez).
 - Görev süresi dolan Cumhurbaşkanının görevi, **yeni Cumhurbaşkanı göreve başlayıncaya kadar** devam eder. Böylece makam hiçbir zaman boş kalmaz.
 
-:::ornek Örnek 1 — Seçilme yeterliliği
+:::ornek Örnek 2 — Seçilme yeterliliği
 Aşağıdaki kişilerden hangisi **diğer şartları taşıdığı varsayıldığında** Cumhurbaşkanı adayı olamaz?
 
 A) 42 yaşında, ön lisans mezunu bir serbest muhasebeci
@@ -96,6 +112,8 @@ E) 47 yaşında, iktisat mezunu ve 100.000 seçmenin imzasıyla aday gösterilen
 ---
 m. 101 üç şart arar: 40 yaşını doldurmak, yükseköğrenim yapmış olmak ve milletvekili seçilme yeterliliği. C seçeneğindeki kişi öğrenim bakımından fazlasıyla yeterlidir, ancak **40 yaşını doldurmadığı** için aday olamaz. A'da ön lisans da yükseköğrenimdir. B'de milletvekili ve parti genel başkanı olmak engel değildir; seçilirse milletvekilliği sona erer, parti üyeliği ise devam edebilir. D'de parti üyeliği şart değildir. E'de yüz bin seçmen aday gösterme yollarından biridir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Cumhurbaşkanı adaylığında 40 yaş, yükseköğrenim ve milletvekili seçilme yeterliliği aranır; "milletvekili olmak" şart değildir. İlk turda geçerli oyların salt çoğunluğu, ikinci turda en çok oy alan iki aday arasında yapılan oylamada en çok oyu alan seçilir.
 
 ## 4. And İçme, Makamın Boşalması ve Vekâlet (m. 103, 106)
 
@@ -117,6 +135,22 @@ Cumhurbaşkanlığı makamı ölüm, çekilme veya başka bir sebeple **boşalı
 | Bir yıldan fazla | Seçilen Cumhurbaşkanı **TBMM seçim tarihine kadar** görev yapar; kalan bu süre iki dönem sınırında **dönemden sayılmaz.** Süre bitince TBMM ve Cumhurbaşkanı seçimleri birlikte yapılır |
 
 Bu düzenlemenin amacı, yasama ve yürütme seçimlerinin **aynı takvimde** kalmasını sağlamaktır.
+
+:::ornek Örnek 3 — Makamın boşalması (vaka)
+TBMM genel seçimine **iki yıl** kala Cumhurbaşkanlığı makamı Cumhurbaşkanının ölümü nedeniyle boşalmıştır.
+
+Bu durumla ilgili olarak aşağıdakilerden hangisi doğrudur?
+
+A) Yeni Cumhurbaşkanı seçilinceye kadar TBMM Başkanı Cumhurbaşkanlığına vekâlet eder.
+B) Cumhurbaşkanı seçimi 90 gün içinde yapılır.
+C) TBMM genel seçimi de Cumhurbaşkanı seçimiyle birlikte yapılır.
+D) Yeni seçilen Cumhurbaşkanı beş yıllık tam bir dönem görev yapar.
+E) Yeni seçilen Cumhurbaşkanı TBMM seçim tarihine kadar görev yapar ve bu süre iki dönem sınırında dönemden sayılmaz.
+---
+m. 106'ya göre makam boşalırsa **45 gün içinde** seçim yapılır ve bu süre içinde **Cumhurbaşkanı yardımcısı** vekâlet eder (A ve B yanlış). TBMM genel seçimine **bir yıldan fazla** süre kaldığı için TBMM seçimi birlikte yapılmaz (C yanlış); bu birliktelik ancak bir yıl veya daha az süre kalmışsa söz konusudur. Seçilen Cumhurbaşkanı tam dönem değil, **TBMM seçim tarihine kadar** görev yapar (D yanlış) ve kalan bu süre dönem sınırında hesaba katılmaz. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** 2017'den sonra vekâlet görevi TBMM Başkanından Cumhurbaşkanı yardımcısına geçmiştir; makam boşalırsa 45 gün içinde seçim yapılır. TBMM seçimine bir yıl veya daha az kalmışsa iki seçimin birlikte yapıldığını unutmayın.
 
 ## 5. Cumhurbaşkanının Görev ve Yetkileri (m. 104 ve diğerleri)
 
@@ -170,7 +204,7 @@ Cumhurbaşkanının **seçemediği** ya da atamadığı makamlar da en az bunlar
 "Genel af ilan etmek" Cumhurbaşkanının yetkisi değildir; **genel ve özel af TBMM'nin** yetkisidir ve kanunla yapılır. Cumhurbaşkanının yetkisi yalnızca **sürekli hastalık, sakatlık ve kocama (yaşlılık)** sebebiyle ve **belirli kişiler** hakkında cezayı hafifletme ya da kaldırmadır. Sorularda "sürekli hastalık" ifadesini gördüğünüz anda cevap Cumhurbaşkanıdır.
 :::
 
-:::ornek Örnek 2 — Yetki ayırt etme
+:::ornek Örnek 4 — Yetki ayırt etme
 Aşağıdakilerden hangisi 1982 Anayasası'na göre **Cumhurbaşkanının** yetkileri arasında yer **almaz**?
 
 A) Yasama yılının ilk günü TBMM'de açılış konuşması yapmak
@@ -181,6 +215,8 @@ E) Türk Silahlı Kuvvetlerinin kullanılmasına karar vermek
 ---
 2017 değişikliğiyle "kanun tasarısı" kurumu kaldırılmış ve **kanun teklif etme yetkisi yalnızca milletvekillerine** bırakılmıştır (m. 88). A, C, D ve E seçeneklerinin tamamı m. 104'te Cumhurbaşkanına tanınmış yetkilerdir. Bütçe kanun teklifinin Cumhurbaşkanınca sunulması (m. 161) özel bir düzenlemedir ve genel bir kanun teklifi yetkisi anlamına gelmez. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Cumhurbaşkanının yetkilerinde kanun teklif etme yetkisinin bulunmadığını, ancak kanunları 15 gün içinde yayımlama ya da geri gönderme, AYM'de iptal davası açma ve anayasa değişikliklerini halkoylamasına sunma yetkilerinin bulunduğunu birlikte hatırlayın.
 
 ## 6. Cumhurbaşkanlığı Kararnamesi ve Diğer Düzenleyici İşlemler
 
@@ -212,7 +248,7 @@ CBK'ların Anayasaya şekil ve esas bakımından uygunluğunu **Anayasa Mahkemes
 
 Olağan dönemde sıralama genel kabul olarak şöyledir: **Anayasa → kanun (usulüne göre yürürlüğe konulmuş milletlerarası antlaşmalar kanun hükmündedir, m. 90) → CBK → yönetmelik → diğer düzenleyici işlemler (genelge, yönerge vb.).** Olağanüstü hâl CBK'ları ise **kanun hükmündedir.** Temel hak ve özgürlüklere ilişkin milletlerarası antlaşmalarla kanunların çatışmasında **milletlerarası antlaşma hükümleri esas alınır** (m. 90).
 
-:::ornek Örnek 3 — CBK sınırları
+:::ornek Örnek 5 — CBK sınırları
 Olağan dönemde çıkarılan Cumhurbaşkanlığı kararnameleriyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
 A) Siyasi haklar ve ödevler CBK ile düzenlenemez.
@@ -223,6 +259,8 @@ E) Anayasa Mahkemesi CBK'ları şekil ve esas bakımından denetler.
 ---
 Sosyal ve ekonomik haklar m. 104'teki "düzenlenemez" listesinde sayılmamıştır; ancak bu, sınırsız bir alan anlamına gelmez. **Kanunda açıkça düzenlenen konularda** hiçbir CBK çıkarılamaz. Bu nedenle D yanlıştır. A, B, C ve E m. 104, 106 ve 148'e uygundur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** CBK sorularında beş sınırı sırayla denetleyin: temel haklar, kişi hakları ve siyasi haklar düzenlenemez; münhasıran kanun konusu ve kanunda açıkça düzenlenen konularda CBK çıkarılamaz; çatışmada kanun uygulanır; TBMM aynı konuda kanun çıkarırsa CBK hükümsüz kalır.
 
 ## 7. Cumhurbaşkanı, Yardımcıları ve Bakanların Sorumluluğu (m. 105, 106)
 
@@ -261,6 +299,20 @@ Sosyal ve ekonomik haklar m. 104'teki "düzenlenemez" listesinde sayılmamışt�
 Ceza yolu bir merdivendir: **imza 301 → soruşturma 360 → Yüce Divan 400.** Her basamakta çoğunluk büyür, çünkü verilen kararın ağırlığı artar. Soruşturma ve sevk oylamaları **gizlidir**. Komisyon **15**, rapor süresi **2+1 ay**, Yüce Divan süresi **3+3 ay**dır.
 :::
 
+:::ornek Örnek 6 — Cezai sorumluluk süreci (işlem)
+Bir bakan hakkında görevleriyle ilgili bir suç iddiasıyla süreç başlatılacaktır. TBMM'de sırasıyla **soruşturma önergesinin verilmesi**, **soruşturma açılmasına karar verilmesi** ve **Yüce Divana sevk kararı** için gereken asgari milletvekili sayıları aşağıdakilerin hangisinde doğru verilmiştir?
+
+A) 200 – 301 – 360
+B) 301 – 360 – 400
+C) 360 – 400 – 301
+D) 120 – 301 – 400
+E) 301 – 400 – 360
+---
+m. 106, bakanlar ve Cumhurbaşkanı yardımcıları için Cumhurbaşkanındakine benzer bir merdiven öngörür: önerge için üye tamsayısının **salt çoğunluğu (600 ÷ 2 + 1 = 301)**, soruşturma açılması için **beşte üçü (600 × 3/5 = 360)** ve Yüce Divana sevk için **üçte ikisi (600 × 2/3 = 400)**. Son iki oylama gizlidir. Basamaklar ilerledikçe çoğunluk büyür; bu nedenle sayıların küçükten büyüğe dizilmediği C ve E kolayca elenir. A'daki 200 toplantı yeter sayısı ve anayasa değişikliği teklif sayısıdır; D'deki 120 ise iptal davası açma sayısıdır. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Cezai sorumluluk sürecini "301 imza → 360 gizli oyla soruşturma → 400 gizli oyla Yüce Divan" merdiveniyle ezberleyin; komisyon 15 kişi, rapor süresi 2+1 ay, Yüce Divan yargılaması 3+3 aydır. Soruşturma açılan Cumhurbaşkanı seçim kararı alamaz.
+
 ## 8. Devlet Denetleme Kurulu (m. 108)
 
 Devlet Denetleme Kurulu (DDK), idarenin hukuka uygun, düzenli ve verimli şekilde yürütülmesini ve geliştirilmesini sağlamak amacıyla **Cumhurbaşkanlığına bağlı** olarak kurulmuştur. Temel özellikleri şunlardır:
@@ -271,6 +323,8 @@ Devlet Denetleme Kurulu (DDK), idarenin hukuka uygun, düzenli ve verimli şekil
 - Başkan ve üyeleri **Cumhurbaşkanınca atanır.** Kurulun işleyişi, üyelerin görev süresi ve diğer özlük işleri **CBK ile** düzenlenir.
 
 DDK'nın faaliyeti **inceleme, araştırma ve denetleme**dir; yargı yetkisi yoktur ve ceza veremez. Raporları sonucunda ilgili mercilere başvurulabilir.
+
+**Sınav ipucu:** Devlet Denetleme Kurulu Cumhurbaşkanlığına bağlıdır ve yalnızca Cumhurbaşkanının isteği üzerine denetim yapar; Silahlı Kuvvetler ve yargı organlarının onun görev alanı dışında kaldığını ve kurulun yargı yetkisinin bulunmadığını unutmayın.
 
 ## 9. Millî Güvenlik Kurulu, Başkomutanlık ve Genelkurmay (m. 117–118)
 
@@ -294,7 +348,7 @@ Millî Güvenlik Kurulu (MGK), **Cumhurbaşkanının başkanlığında**; **Cumh
 
 MGK, Devletin **millî güvenlik siyasetinin** tayini, tespiti ve uygulanmasıyla ilgili **tavsiye kararları** alır ve bunları **Cumhurbaşkanına** bildirir. Kararlar **bağlayıcı değildir**; millî güvenlik politikalarını **belirleyen** makam Cumhurbaşkanıdır. MGK'nın gündemi, Cumhurbaşkanı yardımcıları ve Genelkurmay Başkanının önerileri dikkate alınarak **Cumhurbaşkanınca** düzenlenir. Cumhurbaşkanının katılamadığı toplantılara **Cumhurbaşkanı yardımcısı** başkanlık eder. **MGK Genel Sekreterliğinin** teşkilatı ve görevleri CBK ile düzenlenir.
 
-:::ornek Örnek 4 — Kurum tanıma
+:::ornek Örnek 7 — Kurum tanıma
 I. Cumhurbaşkanlığına bağlıdır; Cumhurbaşkanının isteği üzerine çalışır.
 II. Silahlı Kuvvetler ve yargı organları görev alanı dışındadır.
 III. Kamu yararına çalışan dernek ve vakıfları da denetleyebilir.
@@ -309,6 +363,8 @@ E) Danıştay
 ---
 Üç özellik de m. 108'deki **Devlet Denetleme Kurulu**na aittir. Sayıştay TBMM adına mali denetim yapar ve Cumhurbaşkanlığına bağlı değildir; Kamu Denetçiliği Kurumu **TBMM Başkanlığına** bağlıdır; MGK bir danışma (tavsiye) kuruludur, denetim yapmaz; Danıştay ise yüksek idari yargı merciidir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Başkomutanlığın TBMM'nin manevi varlığından ayrılamayacağını ve Cumhurbaşkanınca temsil edildiğini, Genelkurmay Başkanının ise savaşta Başkomutanlık görevlerini Cumhurbaşkanı adına yerine getirdiğini ayırt edin. MGK kararlarının bağlayıcı değil, tavsiye niteliğinde olduğu sık sorulur.
 
 ## 10. Olağanüstü Yönetim Usulleri (m. 119)
 
@@ -345,7 +401,7 @@ OHAL CBK'ları **Resmî Gazete'de yayımlanır** ve **aynı gün TBMM onayına s
 | OHAL CBK'sının Mecliste görüşülme süresi | 3 ay; görüşülmezse kendiliğinden yürürlükten kalkar |
 | AYM denetimi | Dava açılamaz |
 
-:::ornek Örnek 5 — Olağanüstü hâl
+:::ornek Örnek 8 — Olağanüstü hâl
 Olağanüstü hâlle ilgili aşağıdaki bilgilerden hangisi 1982 Anayasası'nın güncel metnine göre **yanlıştır**?
 
 A) Cumhurbaşkanı tarafından yurdun tamamında veya bir bölgesinde ilan edilebilir.
@@ -357,6 +413,8 @@ E) Tehlikeli salgın hastalık bir OHAL sebebidir.
 m. 119'a göre OHAL kararı Resmî Gazete'de yayımlandığı **gün TBMM'nin onayına sunulur**; Meclis süreyi kısaltabilir, uzatabilir ya da OHAL'i kaldırabilir. Bu nedenle D yanlıştır. Diğer seçenekler maddenin doğrudan içeriğidir. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Olağanüstü hâl sebeplerini sayabilmeniz ve süre kurallarını (ilan en fazla altı ay, uzatma her defasında en fazla dört ay, OHAL CBK'larının üç ay içinde TBMM'de görüşülmesi) bilmeniz bu bölümdeki soruların büyük kısmını çözer.
+
 ## 11. Bütçe Sürecinde Yürütmenin Rolü (m. 161–164)
 
 Bütçe, yürütmenin bir yıllık gelir ve gider programıdır ve yasama ile yürütme arasındaki en önemli etkileşim alanıdır:
@@ -366,6 +424,8 @@ Bütçe, yürütmenin bir yıllık gelir ve gider programıdır ve yasama ile y�
 - **Milletvekilleri**, bütçe görüşmelerinde **gider artırıcı veya gelir azaltıcı** önerilerde bulunamaz (m. 162).
 - Bütçe kanunu süresinde yürürlüğe konulamazsa **geçici bütçe kanunu** çıkarılır. Geçici bütçe kanunu da çıkarılamazsa yeni bütçe kabul edilinceye kadar **bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak** uygulanır. Bu kural 2017'de getirilmiştir ve yürütmenin bütçesiz kalmasını engeller.
 - **Kesin hesap kanun teklifi**, ilgili mali yılın bitiminden başlayarak **en geç altı ay** içinde Cumhurbaşkanınca TBMM'ye sunulur (m. 164). Sayıştay, **genel uygunluk bildirimini** kesin hesap teklifinin sunulduğu tarihten itibaren **75 gün** içinde TBMM'ye verir.
+
+**Sınav ipucu:** Bütçe sürecinde yürütmenin rolü sunuş (mali yılbaşından en az 75 gün önce) ve kesin hesap teklifi (mali yıl bitiminden itibaren en geç altı ay) aşamalarındadır; Cumhurbaşkanının bütçe kanununu geri gönderemeyeceğini unutmayın.
 
 ## 12. Seçimlerin Yenilenmesi (m. 116)
 
@@ -378,7 +438,7 @@ Seçimlerin yenilenmesi, parlamenter sistemdeki "fesih" kurumunun Cumhurbaşkanl
 - Seçim kararı alınan TBMM ve Cumhurbaşkanının görev ve yetkileri, **yeni seçilenler göreve başlayıncaya kadar** devam eder.
 - Hakkında soruşturma açılmasına karar verilen Cumhurbaşkanı seçim kararı **alamaz** (m. 105).
 
-:::ornek Örnek 6 — Sistem bilgisi
+:::ornek Örnek 9 — Sistem bilgisi
 Cumhurbaşkanlığı Hükümet Sisteminde aşağıdakilerden hangisi **bulunmaz**?
 
 A) TBMM'nin seçimlerin yenilenmesine karar verebilmesi
@@ -389,6 +449,8 @@ E) Cumhurbaşkanı yardımcılarına yazılı soru yöneltilmesi
 ---
 Güvenoyu, hükümetin varlığını Meclisin desteğine bağlayan parlamenter sisteme özgü bir kurumdur. Bakanlar Kurulu kaldırıldığı ve bakanlar doğrudan Cumhurbaşkanınca atandığı için **güvenoyu Anayasadan çıkarılmıştır.** A (m. 116), B ve C (m. 106) ile E (m. 98) yürürlüktedir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Seçimlerin yenilenmesinde kim karar verirse versin iki seçim birlikte yapılır; TBMM 360 oyla karar verir, Cumhurbaşkanı için çoğunluk şartı yoktur. Cumhurbaşkanının ikinci döneminde TBMM seçimleri yenilerse Cumhurbaşkanının bir defa daha aday olabildiği istisnası sık sorulur.
 
 ## 13. Özet Tablo: Yürütmede Sayılar ve Makamlar
 
@@ -417,6 +479,8 @@ Güvenoyu, hükümetin varlığını Meclisin desteğine bağlayan parlamenter s
 **CBK kanunun gölgesinde yaşar:** Kanunla çelişirse **kanun**, aynı konuda kanun çıkarsa CBK **hükümsüz**, kanunda açık düzenleme varsa CBK **çıkarılamaz**; temel haklar, kişi hakları ve siyasi haklar **yasak bölge.** OHAL CBK'sı ise **kanun hükmündedir**, bu sınırlara takılmaz ama **3 ay** içinde Meclisten geçmezse düşer.
 :::
 
+**Sınav ipucu:** Özet tablodaki sayıları (40, 5, 2, 45 gün, 15 gün, 301, 360, 400) makamlarla birlikte bir kartta toplayın; yürütme sorularındaki çeldiriciler çoğunlukla bu sayıların başka bir işlemin sayısıyla yer değiştirmesiyle kurulur.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -427,7 +491,7 @@ Güvenoyu, hükümetin varlığını Meclisin desteğine bağlayan parlamenter s
 4. **Kurum tanıma:** DDK, MGK, Kamu Denetçiliği Kurumu ve Sayıştay'ın bağlı olduğu makamlar ve denetim kapsamları.
 5. **Öncüllü sorular (I, II, III):** CBK ile düzenlenemeyecek konular, OHAL sebepleri, MGK üyeleri.
 
-:::ornek Örnek 7 — Öncüllü soru
+:::ornek Örnek 10 — Öncüllü soru
 Aşağıdakilerden hangileri Millî Güvenlik Kurulunun **üyesidir**?
 
 I. Cumhurbaşkanı yardımcıları
@@ -449,6 +513,8 @@ m. 118'e göre MGK; Cumhurbaşkanının başkanlığında Cumhurbaşkanı yardı
 - m. 101, 102, 104, 105, 106, 116, 118 ve 119'u bir kez **Anayasa metninden** okuyun; bu anlatımdaki tabloları o maddelerle karşılaştırın.
 - Bir sayfaya "2017 ile kalkanlar" ve "2017 ile gelenler" diye iki sütun açın; her soruda önce hangi sütuna ait olduğunu sorgulayın.
 - Uygulamadaki **hap bilgi kartlarını** özellikle sayı içeren kartlar için tekrar edin; yasama konusundaki 301–360–400 sayılarıyla birlikte çalışmak kalıcılığı artırır.
+
+**Sınav ipucu:** Yürütme sorularında "eski sistem–yeni sistem" tuzağına dikkat edin: Seçeneklerde 2017 öncesine ait doğru bir bilgi (TBMM Başkanının vekâleti, güvenoyu, Bakanlar Kurulu) bugünkü düzen için yanlış olabilir; her seçeneği güncel metne göre değerlendirin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, 2709 sayılı 1982 Türkiye Cumhuriyeti Anayasası'nın 6771 sayılı Kanunla (2017) yapılan değişiklikler sonrasındaki güncel metni esas alınarak hazırlanmıştır. Başlıca maddeler: m. 8, 15, 87–92, 98, 101–106, 108, 116–119, 123–124, 146, 148, 150–151, 154–155, 159, 161–164. Tarihsel bilgiler için 2007 tarihli 5678 sayılı Kanun ve Anayasanın geçici 1. maddesinden yararlanılmıştır. Cumhurbaşkanlığı teşkilatının ayrıntıları (ofisler, kurullar, başkanlıklar) Cumhurbaşkanlığı kararnameleriyle düzenlendiği ve değişebildiği için güncel mevzuattan kontrol edilmelidir. Anlatım ve örnek sorular özgün olarak hazırlanmıştır.

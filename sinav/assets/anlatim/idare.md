@@ -24,6 +24,8 @@ Anayasanın 123. maddesi idarenin dört temel esasını koyar:
 
 Hukuk düzeninde hak ve borç sahibi olabilen, ayrı bütçesi, malvarlığı ve personeli bulunan idari birimlerdir. **Devlet** en büyük kamu tüzel kişisidir; bakanlıklar, valilikler ve kaymakamlıklar Devlet tüzel kişiliğinin içinde yer alır ve **ayrı tüzel kişiliğe sahip değildir.** İl özel idaresi, belediye, köy, üniversiteler, TRT, meslek kuruluşları ise **ayrı kamu tüzel kişileridir.** Bu ayrım hiyerarşi–vesayet farkını anlamanın anahtarıdır.
 
+**Sınav ipucu:** İdare sorularında ilk adım, işlemi yapan birimin Devlet tüzel kişiliği içinde mi yoksa ayrı bir kamu tüzel kişisi mi olduğunu belirlemektir; bakanlık, valilik ve kaymakamlığın ayrı tüzel kişiliği yoktur. Kamu tüzel kişiliğinin ancak kanunla veya CBK ile kurulabildiğini unutmayın.
+
 ## 2. Merkezden Yönetim (Merkezî İdare)
 
 Merkezden yönetim, kamu hizmetlerinin **Devlet tüzel kişiliği** tarafından, başkentteki merkezden ve onun taşradaki uzantıları aracılığıyla yürütülmesidir. Karar alma yetkisi merkezde toplanır; taşradaki görevliler merkezin hiyerarşik denetimi altındadır.
@@ -59,6 +61,22 @@ Kamu hizmetlerinin görülmesinde **verim ve uyum** sağlamak amacıyla, **birde
 
 **Hiyerarşi**, aynı tüzel kişilik içinde üstün astı üzerindeki **genel ve sürekli** denetim yetkisidir. Kanunda ayrıca yazmasa da hiyerarşik ilişkinin doğal sonucu olarak vardır. Üst; astın **kişisi** üzerinde (atama, yer değiştirme, disiplin) ve **işlemleri** üzerinde (onaylama, kaldırma, **değiştirme**, geri alma, önceden emir ve talimat verme) yetki sahibidir. Örneğin valinin il müdürünün bir işlemini kaldırması hiyerarşik denetimdir, çünkü ikisi de Devlet tüzel kişiliği içindedir.
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Bir kanunla valilere, belirli konularda Ankara'daki bakanlığa danışmadan ve onay beklemeden karar alma yetkisi tanınmıştır. Valilik bu kararları Devlet tüzel kişiliği adına almaktadır.
+
+Bu düzenleme aşağıdaki kavramlardan hangisiyle açıklanır?
+
+A) Yetki genişliği
+B) Yer yönünden yerinden yönetim
+C) İdari vesayet
+D) Hizmet yönünden yerinden yönetim
+E) Bölge kuruluşu
+---
+Merkezî idarenin taşradaki temsilcisine bazı konularda merkeze danışmadan karar alma yetkisinin **kanunla** tanınması, yetki genişliğidir (m. 126). Bu, merkezden yönetimin yumuşatılmış bir biçimidir; valilik ayrı bir tüzel kişilik kazanmaz. B ve D yanlıştır; yerinden yönetimde hizmet, Devlet dışında **ayrı kamu tüzel kişiliği** olan bir kuruluşça görülür. C, merkezin ayrı tüzel kişiler üzerindeki denetim yetkisidir. E ise birden çok ili kapsayan merkezî idare teşkilatıdır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Yetki genişliği ile yerinden yönetimi karıştırmayın: Yetki genişliğinde taşra birimi Devlet tüzel kişiliği içinde kalır, yerinden yönetimde ise ayrı bir tüzel kişilik vardır. Valinin "iki şapkası" (Devletin temsilcisi ve il özel idaresinin başı) sıkça sorulur.
+
 ## 3. Yerinden Yönetim
 
 Yerinden yönetim, bazı kamu hizmetlerinin **Devlet tüzel kişiliği dışında**, ayrı **kamu tüzel kişiliğine**, bütçeye ve karar organlarına sahip kuruluşlar eliyle yürütülmesidir. Merkez bu kuruluşlar üzerinde **hiyerarşi** değil, sınırlı bir **idari vesayet** yetkisine sahiptir.
@@ -73,6 +91,8 @@ Yerinden yönetim, bazı kamu hizmetlerinin **Devlet tüzel kişiliği dışınd
 :::dikkat Sık yapılan hata
 **Valilik ve kaymakamlık mahalli idare değildir**; merkezî idarenin taşra teşkilatıdır. Mahalli idareler yalnızca **il özel idaresi, belediye ve köydür.** Vali il özel idaresinin başı olsa da bu, valiliği mahalli idare yapmaz. Ayrıca **il ve ilçenin tüzel kişiliği yoktur**; tüzel kişiliği olan **il özel idaresidir.** "İl" (merkezî idare birimi) ile "il özel idaresi" (mahalli idare) farklı kavramlardır.
 :::
+
+**Sınav ipucu:** Yer yönünden yerinden yönetim yalnızca il özel idaresi, belediye ve köydür; üniversiteler, TRT ve meslek kuruluşları hizmet yönünden yerinden yönetim kuruluşlarıdır. Valilik ve kaymakamlık hiçbir zaman mahalli idare değildir.
 
 ## 4. Mahalli İdareler (m. 127)
 
@@ -132,7 +152,7 @@ Büyükşehir belediyesinin organları da **büyükşehir belediye meclisi, büy
 
 Mahalle, **belediye sınırları içinde** bir yönetim birimidir; **tüzel kişiliği yoktur**, bu nedenle mahalli idare değildir. **Mahalle muhtarı ve ihtiyar heyeti** seçimle belirlenir.
 
-:::ornek Örnek 1 — Organ ayırt etme
+:::ornek Örnek 2 — Organ ayırt etme
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Belediye — Belediye encümeni
@@ -143,6 +163,8 @@ E) Köy — Muhtar
 ---
 **Köy derneği**, köyde oturan seçmenlerden oluşan köyün karar organıdır; belediyenin organı değildir. Belediyenin organları **belediye meclisi, belediye encümeni ve belediye başkanıdır.** Diğer eşleştirmeler doğrudur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Mahalli idarelerde organ tablosunu (karar organı, yürütme organı) ezberleyin: köyün karar organı köy derneği, belediyenin karar organı belediye meclisidir. Seçimlerin beş yılda bir yapıldığı ve organlık sıfatının kaybının yargı kararıyla olduğu sık sorulur.
 
 ## 5. Hiyerarşi ve İdari Vesayet
 
@@ -158,7 +180,7 @@ E) Köy — Muhtar
 
 Vesayet makamı, denetlediği kuruluşun işlemini **kendi istediği biçimde değiştirerek** kendi iradesini koyamaz; aksi hâlde yerinden yönetimin özerkliği ortadan kalkardı. Vesayet makamının bir işlemi onaylaması da işlemi onun işlemi hâline getirmez; işlem, onu yapan yerinden yönetim kuruluşunun işlemi olarak kalır. Organlık sıfatının kaybı ise **yargı kararıyla** olur; örneğin belediye meclisinin görevini ihmal etmesi gibi kanunda sayılan hâllerde, İçişleri Bakanlığının başvurusu üzerine **Danıştay** kararıyla meclis feshedilebilir.
 
-:::ornek Örnek 2 — Denetim türü
+:::ornek Örnek 3 — Denetim türü
 Aşağıdakilerden hangisi **idari vesayet** yetkisinin kullanılmasına örnektir?
 
 A) Bir bakanın, bakanlığın genel müdürüne talimat vermesi
@@ -169,6 +191,8 @@ E) Bir genel müdürün, daire başkanının hazırladığı yazıyı değiştir
 ---
 Köy, Devletten **ayrı bir kamu tüzel kişisidir**; merkezî idarenin (İçişleri Bakanı) onun organı üzerindeki bu yetkisi m. 127'ye dayanan **idari vesayettir.** A, B, D ve E'deki ilişkilerin tamamı Devlet tüzel kişiliği içindeki üst–ast ilişkileridir, yani **hiyerarşidir.** **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Hiyerarşi ile vesayeti ayırmanın kısa yolu şudur: Aynı tüzel kişilik içindeyse hiyerarşi, farklı tüzel kişiler arasındaysa vesayet. Vesayette değiştirme ve emir verme yetkisi yoktur ve vesayet ancak kanunun verdiği ölçüde kullanılır.
 
 ## 6. Anayasal Kuruluşlar ve Özerk Yapılar
 
@@ -223,6 +247,8 @@ Belirli bir sektörü uzmanlık ve siyasi etkilerden bağımsızlık içinde dü
 | KİK (Kamu İhale Kurumu) | Kamu ihaleleri |
 | KVKK (Kişisel Verileri Koruma Kurumu) | Kişisel verilerin korunması |
 
+**Sınav ipucu:** Anayasal kuruluşlarda madde numarası ile kurum eşleştirmesi yaygındır: üniversiteler ve YÖK (m. 130–132), TRT ve RTÜK (m. 133), Atatürk Kültür, Dil ve Tarih Yüksek Kurumu (m. 134), meslek kuruluşları (m. 135), Diyanet (m. 136), Kamu Denetçiliği Kurumu (m. 74).
+
 ## 7. Kamu Görevlileri (m. 128, 129, 137)
 
 ### Genel ilkeler (m. 128)
@@ -252,7 +278,7 @@ Kamu hizmetlerinde herhangi bir sıfat ve suretle çalışan kimse, üstünden a
 
 Askerî hizmetlerin ifası ve acele hâllerde kamu düzeni veya kamu güvenliğinin korunması için **kanunla gösterilen istisnalar** saklıdır.
 
-:::ornek Örnek 3 — Kanunsuz emir
+:::ornek Örnek 4 — Kanunsuz emir
 Bir il müdürü, yönetmeliğe aykırı olduğunu düşündüğü bir ihale işleminin yapılması yönündeki sözlü emri, aykırılığı belirterek yerine getirmemiştir. Amiri bunun üzerine emrini yazılı olarak yenilemiştir. Emirde suç teşkil eden bir unsur yoktur.
 
 Bu durumda il müdürü için aşağıdakilerden hangisi **doğrudur**?
@@ -265,6 +291,20 @@ E) Emri ancak Kamu Denetçiliği Kurumunun onayıyla yerine getirebilir.
 ---
 m. 137'ye göre üst, emrinde ısrar eder ve **yazıyla yenilerse** emir yerine getirilir; bu durumda emri yerine getiren **sorumlu olmaz.** A seçeneği yalnızca **konusu suç teşkil eden** emir için geçerlidir. C, D ve E'deki usuller Anayasada öngörülmemiştir. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 5 — Disiplin cezalarının sıralanışı
+657 sayılı Devlet Memurları Kanunu'nda düzenlenen disiplin cezalarının **hafiften ağıra doğru** sıralanışı aşağıdakilerin hangisinde doğru verilmiştir?
+
+A) Kınama – uyarma – aylıktan kesme – kademe ilerlemesinin durdurulması – Devlet memurluğundan çıkarma
+B) Uyarma – aylıktan kesme – kınama – kademe ilerlemesinin durdurulması – Devlet memurluğundan çıkarma
+C) Uyarma – kınama – kademe ilerlemesinin durdurulması – aylıktan kesme – Devlet memurluğundan çıkarma
+D) Aylıktan kesme – uyarma – kınama – kademe ilerlemesinin durdurulması – Devlet memurluğundan çıkarma
+E) Uyarma – kınama – aylıktan kesme – kademe ilerlemesinin durdurulması – Devlet memurluğundan çıkarma
+---
+657 sayılı Kanun'un 125. maddesine göre sıralama **uyarma → kınama → aylıktan kesme → kademe ilerlemesinin durdurulması → Devlet memurluğundan çıkarma** biçimindedir. A'da ilk iki ceza, C'de üçüncü ve dördüncü ceza yer değiştirmiştir. B'de aylıktan kesme kınamadan önce, D'de en başa yazılmıştır. Ezber için yalnızca sözlü ve yazılı uyarı niteliğindeki iki cezanın başta, maddi sonuç doğuranların ortada ve memuriyeti sona erdirenin en sonda olduğunu hatırlamak yeterlidir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Kanunsuz emir sorularında iki istisnayı unutmayın: Konusu suç teşkil eden emir hiçbir şekilde yerine getirilmez; diğer hâllerde üst emrini yazıyla yenilerse emir yerine getirilir ve sorumluluk emri verene aittir. Disiplin cezalarını hafiften ağıra sırayla bilin.
 
 ## 8. İdari Faaliyetler: İdari İşlem, Kamu Hizmeti, Kolluk ve Kamu Malları
 
@@ -314,6 +354,22 @@ Kolluk, **kamu düzenini** (güvenlik, esenlik, sağlık) korumaya yönelik idar
 
 Kamu malları; herkesin kullanımına açık **orta malları** (yollar, meydanlar, parklar), idarenin hizmetine özgülenmiş **hizmet malları** (okul, hastane binaları) ve **sahipsiz mallar** (kıyılar, dağlar, tabii servetler) olarak ayrılabilir. Kıyılar Devletin hüküm ve tasarrufu altındadır (m. 43); tabii servet ve kaynaklar da Devletin hüküm ve tasarrufu altındadır (m. 168). Kamu malları **devredilemez, haczedilemez** ve **kazandırıcı zamanaşımıyla edinilemez.**
 
+:::ornek Örnek 6 — İdari işlemin unsurları (vaka)
+Bir belediye başkanı, kendisini yerel bir toplantıda eleştiren esnafın işyeri açma ruhsatını "kamu yararı" gerekçesiyle geri almıştır. Yapılan incelemede ruhsatın geri alınmasını gerektiren hiçbir kamu yararı bulunmadığı, işlemin yalnızca kişisel husumetle yapıldığı anlaşılmıştır. İşlem yetkili makamca ve öngörülen biçimde yapılmıştır.
+
+Bu işlem, idari işlemin hangi unsuru yönünden hukuka aykırıdır?
+
+A) Yetki
+B) Şekil
+C) Sebep
+D) Maksat
+E) Konu
+---
+İdari işlemler her zaman **kamu yararı** amacıyla yapılmalıdır. Kamu yararı yerine kişisel husumet, siyasi çıkar ya da bir yakınını kayırma amacıyla yapılan işlem **maksat** unsuru yönünden sakattır; buna "yetki saptırması" da denir. Soruda işlemin yetkili makamca yapıldığı (A) ve öngörülen biçimde tesis edildiği (B) belirtilmiştir. Sebep (C), işlemin dayandığı olgudur; konu (E) ise işlemin doğurduğu hukuki sonuçtur ve ruhsatın geri alınması kanunda öngörülen bir sonuç olabilir. Belirleyici olan, işlemin **hangi amaçla** yapıldığıdır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** İdari işlemin beş unsurunu (yetki, şekil, sebep, konu, maksat) birer soruyla eşleştirin: kim, nasıl, neden, ne sonuç, hangi amaçla? "Yerindelik" bir unsur değildir ve yargı yerindelik denetimi yapamaz. Kamu hizmeti usullerinde imtiyaz ile ruhsatı karıştırmayın.
+
 ## 9. İdarenin Yargısal Denetimi (m. 125)
 
 ### Temel ilkeler
@@ -343,7 +399,7 @@ Kamu malları; herkesin kullanımına açık **orta malları** (yollar, meydanla
 
 İdare, kural olarak **hizmet kusuru** (hizmetin kötü işlemesi, geç işlemesi ya da hiç işlememesi) nedeniyle sorumludur. Bazı hâllerde ise **kusur aranmaksızın** sorumludur: Tehlikeli faaliyetlerden doğan zararlarda **risk ilkesi**, toplumun tamamını ilgilendiren ve önlenemeyen olaylardan (ör. terör eylemleri) doğan zararlarda **fedakârlığın denkleştirilmesi / sosyal risk** ilkesi uygulanır.
 
-:::ornek Örnek 4 — İdari yargı
+:::ornek Örnek 7 — İdari yargı
 Aşağıdakilerden hangisi m. 125'e göre **yanlıştır**?
 
 A) İdarenin her türlü eylem ve işlemlerine karşı yargı yolu açıktır.
@@ -358,6 +414,8 @@ Anayasa, yargı yetkisinin **hukuka uygunluk denetimiyle sınırlı** olduğunu 
 :::dikkat Sık yapılan hata
 Yürütmenin durdurulması için iki şart **birlikte** aranır: **telafisi güç veya imkânsız zarar** VE **açık hukuka aykırılık.** Şıklarda bu şartlardan yalnızca biri verilirse ya da "veya" bağlacıyla bağlanırsa seçenek yanlıştır. Ayrıca **iptal davası menfaat**, **tam yargı davası hak** ihlaline dayanır; birini diğerinin yerine koyan seçeneklere dikkat edin.
 :::
+
+**Sınav ipucu:** İdari dava sürelerini (genel olarak 60 gün, vergi mahkemelerinde 30 gün) ve iptal davasında "menfaat", tam yargı davasında "hak" ihlalinin arandığını bilin; idarenin kusursuz sorumluluğunda risk ve sosyal risk ilkeleri sorulur.
 
 ## 10. Ek Bölüm: Türkiye'nin Üyesi Olduğu Başlıca Uluslararası Kuruluşlar
 
@@ -374,6 +432,8 @@ Vatandaşlık ve güncel bilgiler sorularında Türkiye'nin uluslararası teşki
 | İslam İşbirliği Teşkilatı | 1969, Rabat / Cidde | 2011'de İslam Konferansı Örgütü adı değişti |
 | Türk Devletleri Teşkilatı (TDT) | 2009 Nahçıvan Anlaşması (Türk Konseyi) / İstanbul | 2021 İstanbul Zirvesi'nde bugünkü adını aldı; tam üyeler Türkiye, Azerbaycan, Kazakistan, Kırgızistan, Özbekistan; Macaristan gözlemci |
 | Karadeniz Ekonomik İşbirliği Örgütü (KEİ) | 1992 / İstanbul | Türkiye'nin öncülüğünde kuruldu |
+
+**Sınav ipucu:** Uluslararası kuruluşlarda kuruluş yılı, merkez ve Türkiye'nin üyelik tarihi üçlüsünü birlikte öğrenin; NATO'ya 1952'de katılım ve Avrupa Konseyi ile Avrupa Birliği'nin farklı örgütler olduğu en sık sorulan noktalardır.
 
 ## 11. Özet Tablo
 
@@ -403,6 +463,8 @@ Vatandaşlık ve güncel bilgiler sorularında Türkiye'nin uluslararası teşki
 İki idari birim arasındaki ilişkiyi sorarken önce **tüzel kişiliğe** bakın. **Aynı çatı** (Devlet: bakanlık, valilik, kaymakamlık, il müdürlüğü) ise ilişki **hiyerarşidir**; üst emir verir, işlemi değiştirir. **Ayrı çatı** (belediye, il özel idaresi, köy, üniversite) ise ilişki **vesayettir**; merkez ancak kanunun izin verdiği kadar karışır ve işlemi değiştiremez. **Valinin iki şapkası** vardır: Valilik olarak merkezî idare, il özel idaresinin başı olarak mahalli idare.
 :::
 
+**Sınav ipucu:** Özet tablodaki "aynı çatı mı, ayrı çatı mı?" sorusunu her kurum için kendinize sorun; idare konusundaki soruların büyük çoğunluğu bu tek ayrıma dayanır.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -414,7 +476,7 @@ Vatandaşlık ve güncel bilgiler sorularında Türkiye'nin uluslararası teşki
 5. **m. 125 ve m. 137 ayrıntıları:** "ve" ile "veya" farkı, yazılı yenileme, suç teşkil eden emir, yerindelik yasağı.
 6. **Sayılar:** 5.000, 750.000, 2.000, 9 (RTÜK), 60/30 gün, 5 yıl.
 
-:::ornek Örnek 5 — Yerinden yönetim
+:::ornek Örnek 8 — Yerinden yönetim
 Aşağıdakilerden hangisi **hizmet yönünden** yerinden yönetim kuruluşu **değildir**?
 
 A) Türkiye Radyo-Televizyon Kurumu
@@ -426,7 +488,7 @@ E) Sosyal Güvenlik Kurumu
 **İl özel idaresi**, belirli bir coğrafi alandaki (ilin) halkın yerel ihtiyaçlarını karşılayan **yer yönünden** yerinden yönetim kuruluşudur, yani bir mahalli idaredir. TRT, üniversite, baro (kamu kurumu niteliğindeki meslek kuruluşu) ve SGK ise belirli bir **hizmeti** özerk biçimde yürüten kuruluşlardır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Anayasal kuruluşlar
+:::ornek Örnek 9 — Anayasal kuruluşlar
 I. Cumhurbaşkanının gözetim ve desteği altındadır.
 II. Bünyesinde Türk Dil Kurumu ve Türk Tarih Kurumu bulunur.
 III. Kamu tüzel kişiliğine sahiptir.
@@ -447,6 +509,8 @@ m. 134'e göre **Atatürk Kültür, Dil ve Tarih Yüksek Kurumu**, Cumhurbaşkan
 - m. 123–137'yi Anayasa metninden bir kez okuyun ve her maddeye tek kelimelik bir etiket verin (123 esaslar, 125 yargı yolu, 126 merkezî idare, 127 mahalli idare, 128–129 kamu görevlileri, 130–132 üniversite, 133 TRT–RTÜK, 134 Atatürk Kurumu, 135 meslek kuruluşları, 136 Diyanet, 137 kanunsuz emir).
 - Bir A4 kâğıdına merkezî idareyi solda, yerinden yönetimi sağda gösteren bir şema çizin; vali ve muhtarın "iki şapkasını" şemanın iki tarafına bağlayın.
 - Yürütme konusundaki CBK ve bakanlık bilgileriyle birlikte tekrar edin; sorular sık sık "kanunla mı, CBK ile mi?" ayrımına dayanır.
+
+**Sınav ipucu:** İdare sorularında vaka verildiğinde önce tarafları (kim, kimi denetliyor ya da kime karşı işlem yapıyor) belirleyin, sonra ilgili kavramı seçin; seçeneklerde birbirine yakın kavramlar (hiyerarşi–vesayet, iptal–tam yargı) yan yana verilir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, 2709 sayılı 1982 Türkiye Cumhuriyeti Anayasası'nın 2017 değişiklikleri sonrasındaki güncel metni esas alınarak hazırlanmıştır. Başlıca maddeler: m. 43, 47, 74, 106, 123–137, 155, 168. Mahalli idareler için 5302 sayılı İl Özel İdaresi Kanunu, 5393 sayılı Belediye Kanunu, 5216 sayılı Büyükşehir Belediyesi Kanunu, 6360 sayılı Kanun ve 442 sayılı Köy Kanunu; kamu görevlileri için 657 sayılı Devlet Memurları Kanunu; idari yargı için 2577 sayılı İdari Yargılama Usulü Kanunu; Kamu Denetçiliği Kurumu için 6328 sayılı Kanun esas alınmıştır. Büyükşehir sayısı, bağımsız idari otoritelerin yapısı ve uluslararası kuruluşların üyelik durumları zamanla değişebileceğinden güncel kaynaklardan kontrol edilmelidir. Anlatım ve örnek sorular özgün olarak hazırlanmıştır.

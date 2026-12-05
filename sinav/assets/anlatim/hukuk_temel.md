@@ -41,6 +41,8 @@ Hukuk kurallarını diğer sosyal düzen kurallarından ayıran **en temel özel
 
 Emredici kurallara aykırı sözleşmeler **kesin hükümsüzdür**. Tamamlayıcı ve yorumlayıcı kurallara birlikte **düzenleyici kurallar** da denir.
 
+**Sınav ipucu:** Sosyal düzen kurallarını ayırt eden soru neredeyse her zaman yaptırıma dayanır: Devlet gücüyle uygulatılabilen tek kural türü hukuk kuralıdır. Emredici kurala aykırılığın sonucunun kesin hükümsüzlük olduğunu da ayrıca bilin.
+
 ## 2. Hukukun Kaynakları ve Normlar Hiyerarşisi
 
 Hukukun kaynakları, hâkimin bir uyuşmazlığı çözerken başvurduğu kurallardır. Bu kaynaklar **asli (bağlayıcı)** ve **yardımcı (tali)** olmak üzere ikiye ayrılır.
@@ -103,6 +105,8 @@ E) Her ikisi de kendiliğinden yürürlükten kalkar.
 104. madde açıkça "Cumhurbaşkanlığı kararnamesi ile kanunlarda farklı hükümler bulunması hâlinde kanun hükümleri uygulanır" der. Bu durum, kanunun normlar hiyerarşisinde CBK'nin üstünde olduğunu gösterir. "Sonraki kural önceki kuralı ilga eder" ilkesi yalnızca **aynı basamaktaki** normlar arasında geçerlidir; bu nedenle A yanlıştır. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Normlar hiyerarşisinde güncel sıralamayı (Anayasa → kanun ve kanun hükmündeki antlaşmalar → CBK → yönetmelik) ve KHK ile tüzüğün 2017'de kaldırıldığını unutmayın; TMK m. 1'deki sıra (kanun → örf ve âdet → hâkimin hukuk yaratması) da sık sorulur.
+
 ## 3. Hukuk Kurallarının Yürürlüğü, Uygulanması ve Yorumu
 
 ### Yürürlük
@@ -126,6 +130,22 @@ Kural olarak kanunlar **geriye yürümez**; yürürlüğe girdikleri andan sonra
 
 **Kıyas (analoji):** Kanunda düzenlenmemiş bir olaya, benzer bir olay için konulmuş hükmün uygulanmasıdır. Özel hukukta kullanılabilir; ancak **ceza hukukunda suç ve ceza içeren hükümlerde kıyas yasaktır** (TCK m. 2). "Kanunsuz suç ve ceza olmaz" ilkesinin (suç ve cezaların kanuniliği) doğal sonucudur.
 
+:::ornek Örnek 2 — Yorum yöntemi (vaka)
+Bir hâkim, uygulayacağı kanun hükmünün anlamı konusunda tereddüt yaşamış; bunun üzerine kanunun **gerekçesini** ve **TBMM Genel Kurulu görüşme tutanaklarını** inceleyerek kanun koyucunun kanunu çıkardığı andaki iradesini belirlemeye çalışmıştır.
+
+Hâkimin başvurduğu yorum yöntemi aşağıdakilerden hangisidir?
+
+A) Tarihî yorum
+B) Lafzi (sözel) yorum
+C) Sistematik yorum
+D) Amaçsal (teleolojik) yorum
+E) Kıyas
+---
+Gerekçe ve meclis tutanaklarından yararlanarak kanun koyucunun **kanunu yaptığı andaki** iradesini araştırmak, tarihî yorumdur. Lafzi yorum yalnızca sözcüklerin dil bilgisine göre anlamına (B), sistematik yorum hükmün kanunun bütünüyle ilişkisine (C), amaçsal yorum ise kuralın **bugünkü** koşullarda hizmet ettiği amaca (D) bakar. Kıyas (E) bir yorum yöntemi değil, kanunda düzenlenmemiş bir olaya benzer olay için konmuş hükmün uygulanmasıdır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Yürürlük sorularında "yürürlük tarihi belirtilmemişse yayımdan 45 gün sonra" kuralını, zaman bakımından uygulamada ise ceza hukukundaki "lehe kanun geriye yürür" istisnasını ve ceza hukukunda kıyas yasağını birlikte düşünün.
+
 ## 4. Yaptırım Türleri
 
 | Yaptırım | Tanım | Örnek |
@@ -146,6 +166,8 @@ Kural olarak kanunlar **geriye yürümez**; yürürlüğe girdikleri andan sonra
 **İptal edilebilirlik** (özel hukuk, irade sakatlığı) ile **iptal** (idare hukuku, idari işlemin yargı kararıyla kaldırılması) farklı kavramlardır. Ayrıca **yokluk** ile **kesin hükümsüzlük** karıştırılır: Yoklukta kurucu unsur hiç yoktur (memur önünde yapılmamış evlilik); kesin hükümsüzlükte işlem kurulmuştur ama emredici kurala aykırıdır (kanunun yasakladığı bir şeyin satışı).
 :::
 
+**Sınav ipucu:** Yaptırım sorularında üç ayrımı netleştirin: yokluk (kurucu unsur yok), kesin hükümsüzlük (emredici kurala aykırı), iptal edilebilirlik (irade sakatlığı, 1 yıllık süre). İdare hukukundaki "iptal" ise ayrı bir yaptırımdır.
+
 ## 5. Hukukun Dalları
 
 Hukuk, düzenlediği ilişkinin niteliğine göre **kamu hukuku** ve **özel hukuk** olarak ikiye ayrılır. Ayrımın temel ölçütü şudur: İlişkinin taraflarından biri devlet veya bir kamu tüzel kişisi olup **egemenlik gücüyle üstün konumda** bulunuyorsa kamu hukuku; taraflar **eşit konumdaysa** özel hukuk söz konusudur.
@@ -161,7 +183,7 @@ Hukuk, düzenlediği ilişkinin niteliğine göre **kamu hukuku** ve **özel huk
 
 **Devletler özel hukuku**, yabancılık unsuru taşıyan özel hukuk ilişkilerinde (ör. farklı ülke vatandaşları arasındaki evlilik veya miras) hangi ülke hukukunun uygulanacağını belirler. **Karma nitelikli dallar** ise hem kamu hem özel hukuk özellikleri taşır: **iş hukuku** ve **sosyal güvenlik hukuku** bunun tipik örnekleridir; işçi-işveren arasındaki sözleşme özel hukuka ait olsa da devletin koruyucu ve emredici müdahalesi yoğundur.
 
-:::ornek Örnek 2 — Hukuk dalları
+:::ornek Örnek 3 — Hukuk dalları
 Aşağıdakilerden hangisi kamu hukukunun dallarından **biri değildir**?
 
 A) Ceza hukuku
@@ -172,6 +194,8 @@ E) Anayasa hukuku
 ---
 Ticaret hukuku, tacirler arasındaki ve ticari işletmeyle ilgili ilişkileri düzenler; bu ilişkilerde taraflar eşit konumdadır. Bu nedenle ticaret hukuku **özel hukuk** dalıdır. Diğer seçeneklerdeki dallarda devlet egemenlik gücüyle üstün konumdadır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Kamu hukuku–özel hukuk ayrımında ölçüt tarafların konumudur: Devlet egemenlik gücüyle üstünse kamu hukuku, taraflar eşitse özel hukuk söz konusudur. İş hukuku ve sosyal güvenlik hukuku karma nitelikli dallar olarak sorulur.
 
 ## 6. Hak Kavramı, Hak Türleri ve Hakların Korunması
 
@@ -204,6 +228,8 @@ Ticaret hukuku, tacirler arasındaki ve ticari işletmeyle ilgili ilişkileri d�
 
 Kural olarak haklar **devlet eliyle** (dava ve icra yoluyla) korunur. Kişinin kendi gücüyle hakkını korumasına ancak istisnai hâllerde izin verilir: **meşru savunma** (kendisine veya başkasına yönelik haksız ve o anda var olan bir saldırıyı orantılı biçimde defetmek), **zorunluluk (zaruret) hâli** ve kamu gücünün zamanında yardımı sağlanamadığı durumlarda hakkın kaybını önlemek için kuvvet kullanma. Alacağını tahsil edemeyen alacaklının borçlunun evine girip eşyasını alması ise hukuka aykırıdır.
 
+**Sınav ipucu:** Mutlak hak herkese, nisbi hak yalnız belirli kişiye karşı ileri sürülür; yenilik doğuran hakları (önalım, seçim, fesih) ayrı bir grup olarak öğrenin. Dürüstlük (m. 2), iyiniyet (m. 3) ve ispat yükü (m. 6) madde numaralarıyla sorulabilir.
+
 ## 7. Kişiler Hukuku
 
 ### Kişi kavramı ve hak ehliyeti
@@ -235,7 +261,7 @@ Fiil ehliyeti için Türk vatandaşı olmak gerekmez.
 
 TMK'ye göre ergin bir kişi şu sebeplerle kısıtlanır: **akıl hastalığı veya akıl zayıflığı**; **savurganlık, alkol veya uyuşturucu bağımlılığı, kötü yaşama tarzı veya malvarlığını kötü yönetme**; **bir yıl veya daha uzun süreli özgürlüğü bağlayıcı cezaya mahkûmiyet**; ve yaşlılık, engellilik, deneyimsizlik veya ağır hastalık sebebiyle işlerini gerektiği gibi yönetemediğini ispat eden kişinin **kendi isteği**. Belirli bir yaşı doldurmak tek başına kısıtlama sebebi değildir.
 
-:::ornek Örnek 3 — Ehliyet
+:::ornek Örnek 4 — Ehliyet
 Ayırt etme gücüne sahip 16 yaşındaki Deniz, yasal temsilcisinin rızası olmadan aşağıdaki işlemlerden hangisini **geçerli olarak** yapabilir?
 
 A) Kendisine ait bir arsayı satmak
@@ -285,6 +311,8 @@ Tüzel kişiler, belirli bir amaca ulaşmak için bir araya gelen **kişi toplul
 Tüzel kişiliğin kazanılma anları karıştırılır: **Dernek** → mülki idare amirliğine bildirim; **vakıf** → mahkeme siciline tescil; **ticaret şirketi** → ticaret siciline tescil. Ayrıca "dernek en az 7, vakıf en az 7 kişiyle kurulur" ifadesi yanlıştır: Vakıf bir **mal topluluğudur** ve tek bir kişi tarafından da kurulabilir.
 :::
 
+**Sınav ipucu:** Ehliyet sorularında önce hak ehliyeti mi fiil ehliyeti mi sorulduğunu belirleyin; sınırlı ehliyetsizlerin karşılıksız kazanmaları tek başına yapabildiğini ve haksız fiillerinden sorumlu olduğunu, erginliğin evlenmeyle ve 15 yaşından sonra mahkeme kararıyla da kazanılabildiğini unutmayın.
+
 ## 8. Aile Hukuku
 
 **Nişanlanma**, evlenme vaadiyle kurulur; ancak **evlenmeye zorlamak için dava hakkı vermez**. Nişanın bozulması hâlinde maddi-manevi tazminat ve hediyelerin geri verilmesi istenebilir.
@@ -313,6 +341,8 @@ Tüzel kişiliğin kazanılma anları karıştırılır: **Dernek** → mülki i
 
 **Evlat edinme:** Evlat edinen, evlatlıktan **en az 18 yaş büyük** olmalıdır.
 
+**Sınav ipucu:** Aile hukukunda sayıları ezberleyin: evlenme yaşı 17 (olağanüstü durumda hâkim izniyle 16), kadın için bekleme süresi 300 gün, evlat edinende en az 18 yaş fark; yasal mal rejiminin edinilmiş mallara katılma olduğunu da ayrıca bilin.
+
 ## 9. Miras Hukuku
 
 Miras, ölenin (mirasbırakanın) bütün hak ve borçlarının **külli halefiyet** yoluyla, kendiliğinden mirasçılara geçmesidir.
@@ -328,6 +358,22 @@ Miras, ölenin (mirasbırakanın) bütün hak ve borçlarının **külli halefiy
 **Ölüme bağlı tasarruflar:** Vasiyetname ve miras sözleşmesi. Vasiyetname **resmî**, **el yazılı** veya olağanüstü durumlarda **sözlü** olarak yapılabilir; görüntülü kayıt gibi kanunda sayılmayan şekiller geçerli vasiyetname türü değildir.
 
 **Mirasın reddi:** Yasal ve atanmış mirasçılar mirası kural olarak **3 ay** içinde reddedebilir.
+
+:::ornek Örnek 5 — Miras payı hesabı (işlem)
+Vasiyetname bırakmadan ölen Kemal'in yasal mirasçıları, eşi ile iki çocuğudur. Mal rejiminin tasfiyesinden sonra kalan terekenin değeri 800.000 TL'dir.
+
+Buna göre sağ kalan eşin ve her bir çocuğun yasal miras payı aşağıdakilerin hangisinde doğru verilmiştir?
+
+A) Eş 400.000 TL – her çocuk 200.000 TL
+B) Eş pay alamaz – her çocuk 400.000 TL
+C) Eş 600.000 TL – her çocuk 100.000 TL
+D) Eş 100.000 TL – her çocuk 350.000 TL
+E) Eş 200.000 TL – her çocuk 300.000 TL
+---
+Sağ kalan eş, **altsoyla** birlikte mirasçı olduğunda mirasın **dörtte birini** alır: 800.000 × 1/4 = **200.000 TL**. Kalan 600.000 TL birinci zümredeki iki çocuk arasında eşit paylaşılır: 600.000 ÷ 2 = **300.000 TL**. A'da eşe ana-baba zümresiyle birlikte mirasçı olduğu durumdaki pay (yarı) uygulanmıştır. B'de eşin yasal mirasçı olduğu göz ardı edilmiştir. C'de büyük ana-baba zümresiyle birlikte geçerli olan dörtte üçlük pay kullanılmıştır. D'de eşin payı sekizde bir alınmıştır; böyle bir oran kanunda yoktur. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Miras paylarında sağ kalan eşin payı birlikte mirasçı olduğu zümreye göre değişir: altsoyla dörtte bir, ana-baba zümresiyle yarı, büyük ana-baba zümresiyle dörtte üç. Kardeşlerin 2007'den beri saklı paylı mirasçı olmadığı sık sorulan bir tuzaktır.
 
 ## 10. Eşya Hukuku
 
@@ -350,6 +396,28 @@ Miras, ölenin (mirasbırakanın) bütün hak ve borçlarının **külli halefiy
 
 **Kira hakkı** bir sözleşmeden doğan **nisbi (kişisel) haktır**, sınırlı ayni hak değildir.
 
+:::ornek Örnek 6 — Zilyetlik ve hak türleri (öncüllü)
+Ayşe, maliki olduğu daireyi Mehmet'e kiraya vermiştir; Mehmet dairede oturmaktadır.
+
+Bu durumla ilgili olarak aşağıdakilerden hangileri doğrudur?
+
+I. Mehmet, daire üzerinde fer'i ve dolaysız zilyettir.
+
+II. Ayşe, daire üzerinde asli ve dolaylı zilyettir.
+
+III. Mehmet'in kira sözleşmesinden doğan hakkı, sınırlı ayni haktır.
+
+A) Yalnız I
+B) I ve II
+C) II ve III
+D) I ve III
+E) I, II ve III
+---
+Mehmet daireyi malik sıfatıyla değil kiracı sıfatıyla elinde bulundurduğu için **fer'i**, şeyi doğrudan elinde tuttuğu için **dolaysız** zilyettir (I doğru). Ayşe malik sıfatıyla zilyet olduğundan **asli**, daireyi kiracısı aracılığıyla bulundurduğundan **dolaylı** zilyettir (II doğru). Kira hakkı ise bir sözleşmeden doğan ve yalnızca kiraya verene karşı ileri sürülebilen **nisbi (kişisel)** bir haktır; sınırlı ayni hak değildir (III yanlış). **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Taşınmaz mülkiyeti kural olarak tescille, taşınır mülkiyeti teslimle geçer; miras, mahkeme kararı, cebri icra, işgal ve kamulaştırmada tescilden önce kazanma olduğunu unutmayın. Kira hakkı sınırlı ayni hak değil, nisbi haktır.
+
 ## 11. Borçlar Hukuku
 
 **Borç ilişkisi**, alacaklının borçludan bir edimi (verme, yapma, yapmama) isteyebildiği hukuki bağdır. Türk Borçlar Kanunu'nda düzenlenen **borç kaynakları** üçtür: **sözleşme**, **haksız fiil** ve **sebepsiz zenginleşme**.
@@ -366,7 +434,7 @@ Miras, ölenin (mirasbırakanın) bütün hak ve borçlarının **külli halefiy
 
 **Başlıca sözleşme türleri:** satış, bağışlama, kira, **kullanım ödüncü** (bir şeyin karşılıksız kullanılmasını bırakma ve aynı şeyin geri verilmesi), tüketim ödüncü (para gibi tüketilen şeylerde aynı tür ve miktarın geri verilmesi), hizmet sözleşmesi, **eser sözleşmesi** (yüklenicinin bir eser meydana getirmesi, iş sahibinin bedel ödemesi), vekâlet ve kefalet.
 
-:::ornek Örnek 4 — Borçlar hukuku
+:::ornek Örnek 7 — Borçlar hukuku
 Aşağıdakilerden hangisi borcu sona erdiren sebeplerden **biri değildir**?
 
 A) İfa
@@ -377,6 +445,8 @@ E) Yenileme
 ---
 İfa (borcun yerine getirilmesi), ibra (alacaklının alacağından vazgeçtiğini borçluyla anlaşarak kabul etmesi), takas ve yenileme (eski borcun yerine yenisinin konması) borcu sona erdirir. **Temerrüt**, muaccel borcun zamanında ifa edilmemesidir; borcu ortadan kaldırmaz, tersine borçluyu gecikme faizi ve tazminat gibi ek yükümlülüklerle karşı karşıya bırakır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Borcun sona erme sebeplerinde ifa, ibra, takas, yenileme ve imkânsızlık gibi kavramları tanımlarıyla eşleştirin; sınavlarda genellikle bir vaka verilip hangi sona erme sebebinin gerçekleştiği sorulur.
 
 ## 12. Ceza, Yargılama, İdare ve Ticaret Hukukuna Giriş
 
@@ -403,11 +473,13 @@ Hukuk davasında davayı açan **davacı**, aleyhine dava açılan **davalıdır
 
 Bir **ticari işletmeyi** kısmen de olsa kendi adına işleten kişiye **tacir** denir. Ticaret şirketleri şahıs şirketleri (kollektif, komandit) ve sermaye şirketleri (**anonim, limited**, sermayesi paylara bölünmüş komandit) ile kooperatiflerden oluşur. **Anonim ve limited şirketler tek ortakla kurulabilir.** Türk Ticaret Kanunu'nda düzenlenen **kambiyo senetleri poliçe, bono ve çektir.**
 
+**Sınav ipucu:** Ceza hukukunda kast–bilinçli taksir ayrımı sık sorulur: Fail neticeyi bilerek ve isteyerek gerçekleştirmişse doğrudan kast, öngörüp "olursa olsun" diyerek kabullenmişse olası kast, öngörmüş ama istememişse bilinçli taksir, hiç öngörmemişse basit taksir söz konusudur.
+
 ## 13. Medeni Kanun'un Yapısı ve Tarihçesi
 
 Türkiye'de ilk Medeni Kanun, **İsviçre Medeni Kanunu** örnek alınarak hazırlanan ve 1926'da kabul edilen **Türk Kanunu Medenisi**dir. Bugün yürürlükte olan **4721 sayılı Türk Medeni Kanunu**, **1 Ocak 2002**'de yürürlüğe girmiştir. TMK; **giriş hükümleri** ile **kişiler, aile, miras ve eşya hukuku** kitaplarından oluşur. **Borçlar hukuku TMK'de değil**, ayrı bir kanun olan 6098 sayılı Türk Borçlar Kanunu'nda düzenlenmiştir; sistematik olarak ise TBK, TMK'nin beşinci kitabı sayılır.
 
-:::ornek Örnek 5 — Yaptırım türü belirleme
+:::ornek Örnek 8 — Yaptırım türü belirleme
 Aşağıdaki durumların hangisinde uygulanan yaptırım **yanlış** adlandırılmıştır?
 
 A) Borcunu ödemeyen kişinin aracının haczedilip satılması — Cebri icra
@@ -419,7 +491,7 @@ E) Evlendirme memuru önünde yapılmamış evlilik — Yokluk
 Hukuka aykırı bir idari işlemin idare mahkemesi kararıyla ortadan kaldırılması **iptal** yaptırımıdır; tazminat ise verilen zararın parayla giderilmesidir. Diğer eşleştirmeler doğrudur: Haciz ve satış cebri icra, aldatma iptal edilebilirlik, emredici kurala aykırılık kesin hükümsüzlük, kurucu unsurun yokluğu ise yokluktur. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Hısımlık
+:::ornek Örnek 9 — Hısımlık
 Bir kişi ile amcasının kızı arasındaki hısımlığın türü ve derecesi aşağıdakilerden hangisidir?
 
 A) İkinci derece üstsoy kan hısımlığı
@@ -430,6 +502,8 @@ E) Dördüncü derece kayın hısımlığı
 ---
 Hısımlık derecesi, ortak üstsoya kadar çıkılıp karşı tarafa inilerek aradaki doğum sayısıyla bulunur. Kişi → babası (1) → dedesi (2), dedesi → amcası (3) → amcasının kızı (4). Ortak üstsoy dede olduğundan bu bir **yansoy kan hısımlığı**dır ve derecesi **dörttür**. Kan bağı bulunduğu için kayın hısımlığı söz konusu değildir. Kuzenler arasında evlenme yasağı yoktur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Türk Medeni Kanunu'nun tarihçesinde 1926 tarihli 743 sayılı Kanun ile bugün yürürlükte olan 4721 sayılı Kanun'u ayırt edin; dört kitaplık yapı (kişiler, aile, miras, eşya) ve borçlar hukukunun ayrı kanunda düzenlendiği de sorulabilir.
 
 ## 14. Özet Tablo
 
@@ -457,6 +531,8 @@ Hısımlık derecesi, ortak üstsoya kadar çıkılıp karşı tarafa inilerek a
 **Hak ehliyeti herkeste, fiil ehliyeti şartlı.** Fiil ehliyeti için "**A-E-K**": **A**yırt etme gücü, **E**rginlik, **K**ısıtlı olmamak. Tüzel kişilik: **dernek → bildirim, vakıf → mahkeme sicili, şirket → ticaret sicili.** Hükümsüzlük merdiveni: **yokluk** (hiç doğmamış) → **kesin hükümsüzlük** (doğmuş ama baştan geçersiz) → **iptal edilebilirlik** (geçerli doğmuş, bildirimle düşer).
 :::
 
+**Sınav ipucu:** Özet tablodaki süre ve sayıları (45 gün, 1 yıl, 3 ay, 300 gün, 17 yaş) ayrı bir kartta toplayın; hukuk sorularındaki çeldiricilerin önemli bir kısmı bu sayıların değiştirilmesiyle kurulur.
+
 ## 15. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **Kavram-örnek eşleştirme:** "Kiracının hakkı hangi tür haktır?", "Önalım hakkı hangi yenilik doğuran haktır?" gibi sorular. Önce ölçütü belirleyin (kime karşı? ilişkiyi kuruyor mu, değiştiriyor mu, bozuyor mu?), sonra örneğe uygulayın.
@@ -465,7 +541,7 @@ Hısımlık derecesi, ortak üstsoya kadar çıkılıp karşı tarafa inilerek a
 4. **Normlar hiyerarşisi ve CBK:** 104. maddenin altı kuralını ezberleyin; özellikle "CBK ile düzenlenemeyen haklar" sorusunda sosyal ve ekonomik hakların yasak kapsamında olmadığını unutmayın.
 5. **"Değildir" soruları:** Öncüllerin her birini doğru-yanlış diye işaretleyin; tuzak çoğunlukla bir kavramın komşu kavramla yer değiştirmesidir (iptal–iptal edilebilirlik, kast–olası kast, zamanaşımı–hak düşürücü süre).
 
-:::ornek Örnek 7 — Ceza hukuku kavramları
+:::ornek Örnek 10 — Ceza hukuku kavramları
 Gece yarısı yerleşim yeri içinde çok hızlı araç kullanan bir sürücü, birine çarpabileceğini öngörmesine rağmen "bana bir şey olmaz, kimseye çarpmam" düşüncesiyle hızını düşürmemiş ve bir yayaya çarpmıştır.
 
 Sürücünün manevi unsur bakımından durumu aşağıdakilerden hangisiyle ifade edilir?
@@ -478,6 +554,8 @@ E) Meşru savunma
 ---
 Sürücü neticeyi **öngörmüş** ama gerçekleşmesini **istememiş**, kendi yeteneğine güvenerek neticenin olmayacağına inanmıştır. Bu durum **bilinçli taksirdir**. Olası kastta ise fail neticeyi öngörür ve "olursa olsun" diyerek **kabullenir**. Basit taksirde netice hiç öngörülmez. Doğrudan kast bilerek ve isteyerek işlemeyi, meşru savunma ise bir hukuka uygunluk nedenini ifade eder. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Hukuk sorularında vaka ile karşılaştığınızda önce olayı hangi hukuk dalına ve kavrama oturtacağınızı belirleyin; ardından şıklardaki terimleri tanımlarıyla karşılaştırın. Kavramı doğru adlandırmak sorunun büyük bölümünü çözer.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 2709 sayılı Türkiye Cumhuriyeti Anayasası (özellikle m. 11, 90, 104, 124, 153), 4721 sayılı Türk Medeni Kanunu, 6098 sayılı Türk Borçlar Kanunu, 5237 sayılı Türk Ceza Kanunu, 2577 sayılı İdari Yargılama Usulü Kanunu ve 6102 sayılı Türk Ticaret Kanunu'nun güncel hükümleri ile hukukun temel kavramlarına ilişkin genel kabul görmüş öğreti esas alınarak, KPSS Genel Kültür–Vatandaşlık kapsamında özgün olarak hazırlanmıştır. Hukuk dallarının sınıflandırılması (ör. devletler özel hukuku, usul hukuku) ve bazı kavramların adlandırılması kaynaklara göre farklılık gösterebilir. Kanunlarda sonradan değişiklik yapılabileceğinden süre ve sayılar güncel mevzuattan kontrol edilmelidir.

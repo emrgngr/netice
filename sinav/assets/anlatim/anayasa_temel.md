@@ -36,6 +36,22 @@ Anayasa iki farklı açıdan tanımlanır. Sınavlarda bu ayrım çok sık sorul
 "Sert anayasa" ile "kazuistik anayasa" farklı ölçütlere dayanır. Sertlik **değiştirme usulünün zorluğuyla**, kazuistiklik ise **metnin ayrıntı düzeyiyle** ilgilidir. Bir anayasa hem sert hem kazuistik olabilir; 1982 Anayasası tam olarak böyledir. Ayrıca "yazılı anayasa sert olmak zorundadır" yargısı da yanlıştır: Yazılı olup yumuşak olan anayasalar da teorik olarak mümkündür.
 :::
 
+:::ornek Örnek 1 — Maddi ve şekli anayasa (vaka)
+Bir ülkede milletvekillerinin hangi seçim sistemiyle seçileceğini belirleyen kurallar Anayasada değil, olağan bir kanunda yer almaktadır ve bu kanun, öteki kanunlarla aynı usulle değiştirilebilmektedir.
+
+Bu kurallar için aşağıdakilerden hangisi söylenebilir?
+
+A) İçerik bakımından anayasal nitelik taşır, ancak şekli anlamda anayasa kuralı değildir.
+B) Şekli anlamda anayasa kuralıdır, ancak maddi anlamda anayasal nitelik taşımaz.
+C) Hem maddi hem şekli anlamda anayasa kuralıdır.
+D) Ne maddi ne şekli anlamda anayasal nitelik taşır.
+E) Ülkenin anayasasının sert anayasa olduğunu gösterir.
+---
+Seçim sistemi, devletin temel organlarından birinin nasıl oluşacağını belirlediği için **içeriği bakımından** anayasaldır; bu, maddi anlamda anayasadır. Ancak kural anayasa metninde değil, olağan bir kanunda yer aldığı ve olağan usulle değiştirilebildiği için **şekli anlamda** anayasa kuralı değildir. B ölçütleri ters çevirmiştir. C ve D, iki ölçütten birini yanlış uygular. E yanlıştır; sertlik anayasa metninin değiştirilme usulüyle ilgilidir ve bir kanunun olağan usulle değişmesi bu konuda bilgi vermez. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Maddi–şekli anayasa ayrımında "içeriğe mi, biçime mi bakıyorum?" sorusunu sorun; sert–yumuşak ayrımı değiştirme usulüyle, çerçeve–kazuistik ayrımı ise metnin ayrıntı düzeyiyle ilgilidir. Bu üç ölçütü birbirine karıştıran seçenekler en sık çeldiricidir.
+
 ## 2. Anayasacılık Hareketleri ve Anayasa Yapım Yöntemleri
 
 ### Anayasacılık (meşrutiyetçilik)
@@ -69,7 +85,7 @@ Anayasalar, hazırlanma ve kabul edilme biçimlerine göre farklı yöntemlerle 
 | Hukuken önceden konmuş kurallarla bağlı değildir (sınırsızdır) | Anayasanın koyduğu usule ve değiştirilemez hükümlere bağlıdır (sınırlıdır) |
 | Örnek: 1961 ve 1982 anayasalarını yapan kurucu meclisler | Örnek: TBMM'nin 175. maddeye göre yaptığı değişiklikler |
 
-:::ornek Örnek 1 — Kavram ayırt etme
+:::ornek Örnek 2 — Kavram ayırt etme
 Bir ülkede askerî müdahalenin ardından yürürlükteki anayasa askıya alınmış, oluşturulan bir meclis yeni bir anayasa hazırlamış ve metin halkoylamasıyla kabul edilmiştir.
 
 Bu süreçte anayasayı yapan iktidarın niteliği ile ilgili aşağıdakilerden hangisi doğrudur?
@@ -82,6 +98,8 @@ E) Yargı iktidarıdır; çünkü anayasa üstün bir normdur.
 ---
 Önceki anayasa askıya alınmış ve yeni bir metin yapılmıştır; yani yeni anayasa yürürlükteki bir anayasadan yetki alınarak yapılmamıştır. Bu, **asli kurucu iktidarın** tipik görünümüdür. Halkoylamasına başvurulması iktidarın türünü değiştirmez; yalnızca yöntemin demokratik meşruiyetini artırır (A yanlış). D'deki gibi eski anayasanın değişiklik usulü işletilmemiştir. C ve E kurucu iktidarla ilgisizdir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Asli kurucu iktidar hukuki boşlukta (devrim, darbe, yeni devlet) ve sınırsız olarak ortaya çıkar; tali kurucu iktidar ise yürürlükteki anayasanın koyduğu usul ve sınırlarla anayasayı değiştirir. Senaryo sorularında "önceki anayasa yürürlükte mi?" sorusu ayrımı belirler.
 
 ## 3. Devlet, Devlet Şekilleri ve Hükümet Sistemleri
 
@@ -111,6 +129,22 @@ Hükümet sistemi, yasama ile yürütme arasındaki ilişkinin nasıl kurulduğu
 - **Doğrudan demokrasi:** Halk, devlet işlerine temsilci olmadan doğrudan katılır. Günümüzde yalnızca İsviçre'nin bazı küçük kantonlarında sınırlı biçimde uygulanır.
 - **Temsilî demokrasi:** Halk, egemenliğini seçtiği temsilciler aracılığıyla kullanır. Türkiye'de temel model budur.
 - **Yarı doğrudan demokrasi:** Temsilî demokrasiye halkoylaması (referandum), halk girişimi, halk vetosu, geri çağırma (recall) gibi araçlarla halkın doğrudan katılımının eklenmesidir. **Türk anayasal düzeninde yarı doğrudan demokrasi aracı olarak yalnızca anayasa değişikliklerinde halkoylaması** bulunur.
+
+:::ornek Örnek 3 — Hükümet sistemi (senaryo)
+X ülkesinde yürütme tek başlıdır ve devlet başkanı doğrudan halk tarafından seçilmektedir. Meclis, devlet başkanını siyasi sorumluluk yoluyla görevden uzaklaştıramamakta; devlet başkanı da meclisi feshedememekte ya da meclis seçimlerini yenileyememektedir.
+
+Bu özellikler aşağıdaki hükümet sistemlerinden hangisine aittir?
+
+A) Meclis hükümeti sistemi
+B) Parlamenter sistem
+C) Yarı başkanlık sistemi
+D) Cumhurbaşkanlığı hükümet sistemi
+E) Başkanlık sistemi
+---
+Tek başlı yürütme, halkça seçilen başkan ve iki organın birbirini siyasi yolla sona erdirememesi **sert kuvvetler ayrılığının**, yani başkanlık sisteminin (klasik örnek: ABD) özellikleridir. A'da yürütme mecliste toplanır. B'de yürütme çift başlıdır ve hükümet meclise karşı sorumludur. C'de halkça seçilen cumhurbaşkanının yanında meclise karşı sorumlu bir hükümet bulunur. D'de, Türkiye'deki uygulamada TBMM ve Cumhurbaşkanı birbirinin seçimini yenileyebildiği için senaryodaki "seçimleri yenileyememe" özelliği karşılanmaz. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Hükümet sistemi sorularında üç ölçütü kontrol edin: Yürütme tek başlı mı çift başlı mı? Hükümet meclise karşı siyasi olarak sorumlu mu? Organlar birbirini sona erdirebiliyor mu (fesih, güvensizlik, seçimlerin yenilenmesi)?
 
 ## 4. Türk Anayasa Tarihi
 
@@ -184,7 +218,7 @@ Anayasanın ilk hâlinde: 177 ana madde ve 16 geçici madde vardı; TBMM tek mec
 
 Milletvekili sayısının seyri sınavlarda sıkça sorulur: **400 (1982) → 450 (1987) → 550 (1995) → 600 (2017)**. 1982 Anayasası döneminde halkoylamasıyla kabul edilen değişiklikler 1987, 2007, 2010 ve 2017 değişiklikleridir; 2001 ve 2004 değişiklikleri TBMM'de üçte iki çoğunluğu aşan oyla kabul edildiğinden halkoylamasına gerek kalmamıştır. 2017 değişiklikleriyle öngörülen sistem, **24 Haziran 2018** Cumhurbaşkanı ve milletvekili genel seçimlerinden sonra Cumhurbaşkanının göreve başlamasıyla fiilen uygulanmaya başlamıştır.
 
-:::ornek Örnek 2 — Kronoloji ve "ilk"ler
+:::ornek Örnek 4 — Kronoloji ve "ilk"ler
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Millî egemenliğe ilk kez açıkça yer veren anayasa — 1921 Teşkilat-ı Esasiye Kanunu
@@ -199,6 +233,8 @@ E) Kadınlara milletvekili seçme ve seçilme hakkı — 1934 değişikliği
 :::dikkat Sık yapılan hata
 İki meclisli yasama yapısına sahip Türk anayasaları **Kanun-i Esasi** (Âyan + Mebusan) ve **1961 Anayasası** (Millet Meclisi + Cumhuriyet Senatosu) dır. 1921, 1924 ve 1982 anayasaları tek meclislidir. Halkoylamasıyla kabul edilenler ise yalnızca **1961 ve 1982** anayasalarıdır; 1921 ve 1924 anayasaları TBMM'de kabul edilmiştir. Bu iki listeyi birbirine karıştırmayın.
 :::
+
+**Sınav ipucu:** Türk anayasa tarihinde yöntem eşleştirmesi sıkça sorulur: Misak (Sened-i İttifak), ferman (Kanun-i Esasi), kurucu meclis (1921, 1924), kurucu meclis ve halkoylaması (1961, 1982). Halkoylamasıyla kabul edilen anayasaların yalnızca 1961 ve 1982 olduğunu unutmayın.
 
 ## 5. 1982 Anayasası'nın Yapısı ve Başlangıç Kısmı
 
@@ -228,6 +264,20 @@ Başlangıç kısmında yer alan ve sınavlarda sorulan düşünceler şunlardı
 - **Laiklik ilkesinin gereği olarak kutsal din duygularının Devlet işlerine ve politikaya kesinlikle karıştırılamayacağı**,
 - Her Türk vatandaşının bu Anayasadaki temel hak ve hürriyetlerden eşitlik ve sosyal adalet gereklerince yararlanarak millî kültür, medeniyet ve hukuk düzeni içinde onurlu bir hayat sürdürme hakkına sahip olduğu.
 
+:::ornek Örnek 5 — Başlangıç ve madde başlıkları
+1982 Anayasası'nın 176. maddesine göre Başlangıç kısmı ve madde kenar başlıklarının hukuki değeri ile ilgili aşağıdakilerden hangisi doğrudur?
+
+A) Başlangıç kısmı yalnızca yol gösterici niteliktedir ve Anayasa metnine dahil değildir.
+B) Başlangıç kısmı Anayasa metnine dahildir; madde kenar başlıkları ise Anayasa metninden sayılmaz.
+C) Başlangıç kısmı da madde kenar başlıkları da Anayasa metnine dahildir.
+D) Madde kenar başlıkları Anayasa metnine dahildir; Başlangıç kısmı dahil değildir.
+E) Başlangıç kısmı ve madde kenar başlıkları yalnızca Anayasa Mahkemesi kararlarıyla bağlayıcılık kazanır.
+---
+Anayasanın 176. maddesi, Başlangıç kısmının Anayasa metnine **dahil** olduğunu, madde kenar başlıklarının ise yalnızca maddelerin konusunu ve sıralanışını gösterdiğini ve **metinden sayılmadığını** düzenler. A ve D Başlangıç kısmının bağlayıcılığını yok sayar. C kenar başlıklarına metin değeri tanır. E'de Anayasada yer almayan bir koşul uydurulmuştur. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Başlangıç kısmının Anayasa metnine dahil olduğunu, madde kenar başlıklarının ise dahil olmadığını (m. 176) ayrı bir bilgi olarak öğrenin; Başlangıç kısmındaki "kuvvetler ayrımı medeni bir işbölümüdür" ifadesi de sık sorulur.
+
 ## 6. Genel Esaslar (m. 1–11)
 
 ### Değiştirilemez hükümler: m. 1, 2, 3 ve 4
@@ -250,7 +300,7 @@ Bu düzenlemenin iki önemli sonucu vardır. Birincisi, yasak yalnız değiştir
 - **Hukuk devleti:** Devletin bütün eylem ve işlemlerinde hukuk kurallarına bağlı olması ve bunların **yargı denetimine** açık bulunması. Gerekleri: kanunların anayasaya uygunluğunun denetimi, idarenin yargısal denetimi, yargı bağımsızlığı, hukuki güvenlik ve belirlilik, idarenin yargı kararlarına uyması, kanunsuz suç ve ceza olmaması, devletin hukuka aykırı işlemlerinden doğan zararı tazmin etmesi.
 - **İnsan haklarına saygılı, Atatürk milliyetçiliğine bağlı:** 2. maddede sayılan diğer nitelikler. Dikkat: 1924 Anayasası'ndaki "altı ok" ilkelerinden **halkçılık, devletçilik, inkılapçılık** 2. maddede ayrıca sayılmaz.
 
-:::ornek Örnek 3 — Madde içeriği
+:::ornek Örnek 6 — Madde içeriği
 1982 Anayasası'na göre aşağıdakilerden hangisi değiştirilmesi **teklif dahi edilemeyecek** hükümler arasında yer **almaz**?
 
 A) Devletin şeklinin Cumhuriyet olması
@@ -290,7 +340,7 @@ Burada eşitlik **hukuki eşitliktir**, mutlak (eylemli) eşitlik değildir: Ayn
 
 Anayasa hükümleri, **yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır.** Kanunlar Anayasaya aykırı olamaz. Anayasanın üstünlüğünü fiilen güvenceye alan en etkili araç, **kanunların anayasaya uygunluğunun yargısal denetimidir**: Anayasa Mahkemesi, Anayasaya aykırı bulduğu kanunu iptal eder. Kanunlara karşı iptal davası, kanunun Resmî Gazete'de yayımlanmasından itibaren **60 gün** içinde açılabilir (m. 151).
 
-:::ornek Örnek 4 — Madde eşleştirme
+:::ornek Örnek 7 — Madde eşleştirme
 Aşağıdaki hükümlerden hangisi doğru madde ile eşleştirilmiştir?
 
 A) "Hiçbir kimse veya organ kaynağını Anayasadan almayan bir Devlet yetkisi kullanamaz." — m. 11
@@ -301,6 +351,8 @@ E) "Türkiye Devleti bir Cumhuriyettir." — m. 4
 ---
 A'daki hüküm egemenliği düzenleyen **6. maddededir**; B'deki imtiyaz yasağı **10. maddededir**; başkent **3. maddededir**; "Türkiye Devleti bir Cumhuriyettir" **1. maddededir**, 4. madde ise bunun değiştirilemezliğini düzenler. Yargı yetkisi 9. maddede doğru eşleştirilmiştir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** İlk dört madde ile ilgili sorularda m. 4'ün yalnızca m. 1, 2 ve 3'ü değiştirilemez kıldığını, kendisinin de değiştirilmesinin teklif edilemeyeceğini bilin; m. 5 (devletin amaçları), m. 6 (egemenlik) ve m. 10 (eşitlik) madde eşleştirmede en çok kullanılan maddelerdir.
 
 ## 7. Anayasanın Değiştirilmesi (m. 175) ve Denetimi (m. 148)
 
@@ -330,7 +382,7 @@ Anayasa Mahkemesi anayasa değişikliklerini **yalnız şekil bakımından** den
 
 Şekil denetimini **Cumhurbaşkanı** veya **TBMM üyelerinin beşte biri** (120 milletvekili) isteyebilir. İptal davası, değişikliğin yayımlandığı tarihten itibaren **10 gün** içinde açılır. Anayasa değişikliklerine karşı şekil bozukluğu **def'i (itiraz) yoluyla ileri sürülemez.** Bunu olağan kanunlarla karşılaştırın: Kanunlar hem şekil hem esas bakımından denetlenir, iptal davası süresi 60 gündür ve itiraz (somut norm denetimi) yolu açıktır.
 
-:::ornek Örnek 5 — Sayısal akıl yürütme
+:::ornek Örnek 8 — Sayısal akıl yürütme
 TBMM'de gizli oylamada 384 oyla kabul edilen bir Anayasa değişikliği için aşağıdakilerden hangisi doğrudur?
 
 A) Kabul için gereken oy sağlanamadığından değişiklik reddedilmiş olur.
@@ -345,6 +397,8 @@ E) Değişikliğin yürürlüğe girmesi için TBMM'de üçüncü bir görüşme
 :::dikkat Sık yapılan hata
 "400 ve üzeri oyla kabul edilen değişiklik doğrudan yürürlüğe girer" ifadesi yanlıştır. Bu durumda **Cumhurbaşkanının üç seçeneği** vardır: yayımlamak, halkoylamasına sunmak veya 15 gün içinde geri göndermek. Ayrıca Anayasa değişikliklerinin AYM'deki denetimi **yalnız şekil** yönündendir; esas (içerik) denetimi yapılmaz. Kanunlarda ise iptal davası süresi 60 gün, anayasa değişikliklerinde 10 gündür.
 :::
+
+**Sınav ipucu:** Anayasa değişikliğinde sayıları ezberleyin: teklif için en az 200 (üçte bir), kabul için en az 360 (beşte üç); 360–399 arası halkoylamasına götürür, 400 (üçte iki) ve üzeri Cumhurbaşkanına doğrudan halkoylamasına sunma seçeneği verir. AYM değişiklikleri yalnızca şekil bakımından denetler.
 
 ## 8. İnkılap Kanunlarının Korunması (m. 174)
 
@@ -361,7 +415,7 @@ E) Değişikliğin yürürlüğe girmesi için TBMM'de üçüncü bir görüşme
 
 **Soyadı Kanunu, saltanatın kaldırılması, halifeliğin kaldırılması** gibi önemli inkılaplar bu listede **yer almaz**; sınavlarda en çok sorulan tuzak budur.
 
-:::ornek Örnek 6 — Liste bilgisi
+:::ornek Örnek 9 — Liste bilgisi
 Aşağıdakilerden hangisi 1982 Anayasası'nın 174. maddesiyle korunan inkılap kanunları arasında **yer almaz**?
 
 A) Tevhid-i Tedrisat Kanunu
@@ -372,6 +426,8 @@ E) Bazı Kisvelerin Giyilemeyeceğine Dair Kanun
 ---
 174. maddede sayılan sekiz kanun arasında Soyadı Kanunu bulunmaz. Bu kanun 1934'te kabul edilmiş önemli bir inkılap kanunu olmakla birlikte madde metninde sayılmamıştır. 1934 tarihli olup listede yer alanlar, lakap ve unvanların kaldırılmasına ilişkin kanun ile kisve kanunudur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** İnkılap kanunları listesinde yer almayan bir kanunu bulma soruları sıkça sorulur; Soyadı Kanunu gibi önemli ama listede bulunmayan düzenlemelere dikkat edin ve m. 174'teki sekiz kanunu tek tek tanıyın.
 
 ## 9. Özet Tablo
 
@@ -396,6 +452,8 @@ E) Bazı Kisvelerin Giyilemeyeceğine Dair Kanun
 **200 – 360 – 400** üçlüsü: 200 teklif eder, 360 kabul eder (halkoylaması kapısı açılır), 400 halkoylamasını zorunlu olmaktan çıkarır. Değişikliği AYM **10 günde**, yalnız **şekilden** denetler. "**1-2-3 değişmez, 4 korur**." Laiklik **1937**, din ibaresinin çıkarılması **1928**, kadınlara milletvekili seçme-seçilme hakkı **1934**.
 :::
 
+**Sınav ipucu:** Özet tablodaki madde numaralarını konu adlarıyla birlikte tekrar edin; sınavlarda madde numarası doğrudan sorulmasa bile madde içeriği eşleştirmesi çok yaygındır.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -406,7 +464,7 @@ E) Bazı Kisvelerin Giyilemeyeceğine Dair Kanun
 4. **Değişiklik yılı soruları:** "Hangisi 2017 değişikliğiyle gelmemiştir?" tipinde sorularda 2007 (Cumhurbaşkanının halkça seçimi) ve 2010 (bireysel başvuru, ombudsman) değişiklikleri en sık kullanılan çeldiricidir.
 5. **Kavram soruları:** Maddi-şekli anayasa, sert-yumuşak, çerçeve-kazuistik, asli-tali kurucu iktidar, hükümet sistemleri.
 
-:::ornek Örnek 7 — Öncüllü soru
+:::ornek Örnek 10 — Öncüllü soru
 Aşağıdakilerden hangileri 1982 Anayasası'na göre anayasa değişikliği sürecinde yer alabilir?
 
 I. Milletvekillerinin değişiklik teklif etmesi
@@ -429,6 +487,8 @@ Değişikliği **yalnızca milletvekilleri** (en az 200) teklif edebilir; Cumhur
 - Anayasa tarihini "kim yaptı – nasıl kabul edildi – hangi sistem – ilk neyi getirdi" dörtlüsüyle bir tabloya dökün.
 - Değişiklik yıllarını (1987, 1995, 2001, 2004, 2007, 2010, 2017) birer cümlelik "imza değişiklik"le eşleştirin.
 - Bu konu, **Yasama**, **Yürütme**, **Yargı** ve **Temel hak ve ödevler** konularının temelidir; o konulara geçmeden burada sayıları ve madde numaralarını oturtun.
+
+**Sınav ipucu:** Anayasa sorularında "yalnızca, ancak, en az, en fazla" gibi sınırlayıcı sözcüklerin altını çizin; çeldiricilerin büyük bölümü doğru bir bilgiye bu sözcüklerden birinin eklenmesi ya da çıkarılmasıyla kurulur.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, 2709 sayılı Türkiye Cumhuriyeti Anayasası'nın 2017 ve sonrası değişikliklerle güncel metni (özellikle Başlangıç, m. 1–11, 148, 151, 174–177) ile KPSS Genel Kültür–Vatandaşlık ve MEB Demokrasi ve İnsan Hakları öğretim programı kapsamı esas alınarak özgün olarak hazırlanmıştır. Anayasa tarihine ilişkin bazı nitelendirmeler (örneğin 1924 Anayasası'nın hükümet sistemi, 1961 ve 1982 anayasalarının yapım yönteminin demokratikliği) kaynaklara göre farklılık gösterebilir. Anayasa metninde sonradan değişiklik yapılabileceğinden, güncel metin Resmî Gazete ve TBMM kaynaklarından kontrol edilmelidir.

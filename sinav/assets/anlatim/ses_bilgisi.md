@@ -17,6 +17,8 @@ Türk alfabesinde **29 harf** vardır. Bunlardan **8'i ünlü** (*a, e, ı, i, o
 
 Bununla birlikte alfabede ayrı bir harfle gösterilmeyen bazı sesler de vardır. Örneğin alıntı sözcüklerdeki **uzun ünlüler** ya da ünsüzlerin **ince** okunuşu, gerektiğinde **düzeltme işaretiyle** (ˆ) gösterilir: *kâğıt, rüzgâr, hâlâ, dükkân.* Düzeltme işareti ayrı bir harf değildir; yalnızca okunuşu belirtir ve bazı sözcüklerde anlam ayrımı sağlar: *hala* (babanın kız kardeşi) – *hâlâ* (henüz), *kar* (yağış) – *kâr* (kazanç).
 
+**Sınav ipucu:** Ses bilgisi sorularında harf ile ses ayrımını unutmayın; hece ve ses sayımı sorularında sözcüğü önce yazıldığı gibi harflerine ayırın, sonra her hecede yalnız bir ünlü bulunduğunu denetleyin.
+
 ## 2. Ünlüler (Sesliler)
 
 **Ünlüler**, ses yolunda herhangi bir engele uğramadan çıkan seslerdir. Tek başlarına söylenebilir ve **hece oluşturabilirler**. Türkçede her hecede **bir ve yalnız bir ünlü** bulunur; bu nedenle bir sözcükteki **hece sayısı, ünlü sayısına eşittir**.
@@ -44,6 +46,8 @@ Bu üç ölçüt birlikte düşünüldüğünde her ünlünün kendine özgü bi
 
 Bu tabloyu iyi öğrenmek, ünlü uyumlarını ve ünlü daralmasını kavramanın ön koşuludur.
 
+**Sınav ipucu:** Ünlü tablosundaki üç ölçütü (kalın/ince, düz/yuvarlak, geniş/dar) ezberlemek, ünlü uyumu ve daralma sorularının hepsini çözmenin anahtarıdır; özellikle "o, ö" ünlülerinin Türkçe sözcüklerde genellikle yalnız ilk hecede bulunduğunu aklınızda tutun.
+
 ## 3. Ünsüzler (Sessizler)
 
 **Ünsüzler**, ses yolunda bir engele uğrayarak çıkan seslerdir. Tek başlarına hece oluşturamazlar; ancak bir ünlüyle birlikte söylenebilirler. Ünsüzler iki temel ölçüte göre sınıflandırılır.
@@ -66,6 +70,20 @@ Bu tabloyu iyi öğrenmek, ünlü uyumlarını ve ünlü daralmasını kavraman�
 | Sürekli | f, h, s, ş | ğ, j, l, m, n, r, v, y, z |
 
 Bu tablonun en önemli satırı, **süreksiz** ünsüzlerdir. Çünkü ünsüz yumuşaması ve ünsüz benzeşmesi bu iki grup arasında gerçekleşir: **ç ↔ c, k ↔ g/ğ, p ↔ b, t ↔ d.**
+
+:::ornek Örnek 1 — Ünsüz sınıflandırması (olumsuz kök)
+Aşağıdaki sözcüklerin hangisinde **süreksiz sert** ünsüz **yoktur**?
+
+A) kitap
+B) çanta
+C) tepe
+D) okul
+E) sevgi
+---
+Süreksiz sert ünsüzler yalnızca *ç, k, p, t*'dir. *Kitap* (k, t, p), *çanta* (ç, t), *tepe* (t, p) ve *okul* (k) bu ünsüzlerden en az birini taşır. *Sevgi* sözcüğündeki "s" serttir ama **sürekli**dir; "g" süreksizdir ama **yumuşak**tır; "v" ise hem sürekli hem yumuşaktır. Böylece iki ölçütü birlikte karşılayan bir ünsüz kalmaz. Bu soru, iki sınıflandırmanın ayrı ayrı değil birlikte uygulanması gerektiğini gösterir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Süreksiz sert ünsüzleri (ç, k, p, t) ayrıca bilin; yumuşama ve benzeşme soruları yalnız bu dört ünsüz ve karşılıkları (c, g/ğ, b, d) üzerinden kurulur.
 
 ## 4. Hece
 
@@ -95,6 +113,20 @@ TDK Yazım Kılavuzu'na göre satır sonuna sığmayan sözcükler **hecelerine 
 3. Yan yana gelen **üç ünsüzden** ilk ikisi önceki heceye, üçüncüsü sonraki heceye geçer: *Türk-çe, sırt-lan, kork-mak, ilk-ba-har.*
 
 Satır sonunda ya da başında tek harften oluşan bir hece bırakmaktan kaçınılır; örneğin "okul" sözcüğü satır sonunda "o-" ve "kul" biçiminde bölünmez, sözcük bütün olarak yazılır.
+
+:::ornek Örnek 2 — Satır sonunda bölme (hatalı olanı bulma)
+Aşağıdaki sözcüklerden hangisi satır sonunda **yanlış** bölünmüştür?
+
+A) Tür-kçe
+B) kar-deş
+C) sırt-lan
+D) öğret-men
+E) ilk-bahar
+---
+Yan yana gelen üç ünsüzden ilk ikisi önceki heceye, üçüncüsü sonraki heceye geçer: doğru bölme **Türk-çe** olmalıdır; A'da "k" yanlış olarak ikinci heceye aktarılmıştır. B'de iki ünsüz (r-d) kurala uygun ayrılmıştır. C'de üç ünsüzden ikisi (r, t) ilk hecede kalmıştır. D ve E'de sözcük hece sınırından bölünmüştür (öğ-ret-**men**, ilk-ba-har); satır sonunda bölme herhangi bir hece sınırında yapılabileceği için bu bölmeler de doğrudur. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Hece sayısı ünlü sayısına eşittir; satır sonunda bölme sorularında önce ünlüleri işaretleyin, sonra aralarındaki ünsüz sayısına göre (bir, iki, üç) kuralı uygulayın.
 
 ## 5. Ünlü Uyumları
 
@@ -141,7 +173,7 @@ Bu uymayan sözcüklerin önemli bir kısmında "a" ile "u" arasında **dudak ü
 "Hangi sözcük büyük ünlü uyumuna uymaz?" sorusunda, sözcüğün **ek almış hâli** sorulabilir. "Gidiyor, okurken, sabahleyin, meslektaş" gibi sözcüklerin kökleri uyuma uyar; ama aldıkları **tek biçimli ek** nedeniyle sözcüğün tamamı uyuma aykırı hâle gelmiştir. Soru "ekten dolayı" diyorsa bu tek biçimli ekleri (-ken, -leyin, -yor, -ki, -daş, -gil, -mtırak) arayın. Soru "kökü uymayan" diyorsa *anne, kardeş, elma* gibi sözcükleri ya da alıntıları arayın.
 :::
 
-:::ornek Örnek 1 — Ünlü uyumları
+:::ornek Örnek 3 — Ünlü uyumları
 Aşağıdaki sözcüklerden hangisi **büyük ünlü uyumuna uyduğu hâlde küçük ünlü uyumuna uymaz**?
 
 A) kardeş
@@ -153,7 +185,7 @@ E) okul
 "Çabuk" sözcüğünde yalnızca kalın ünlüler (a, u) vardır; bu yüzden **büyük ünlü uyumuna uyar**. Ancak düz "a"dan sonra yuvarlak "u" geldiği için **küçük ünlü uyumuna aykırıdır**. A ("kardeş") ve D ("elma") kalın ve ince ünlüleri bir arada bulundurduğu için büyük ünlü uyumunu bozar. C ("gözlük") ve E ("okul") ise iki uyuma da uyar. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 2 — Uyuma girmeyen ekler
+:::ornek Örnek 4 — Uyuma girmeyen ekler
 Aşağıdaki sözcüklerin hangisinde büyük ünlü uyumu, sözcüğün aldığı **ekten** dolayı bozulmuştur?
 
 A) okurken
@@ -164,6 +196,8 @@ E) arkadaşça
 ---
 "Oku-r" kökü ve gövdesi yalnızca kalın ünlü taşır; ama tek biçimli "**-ken**" eki ince "e" ünlüsüyle eklenince sözcüğün tamamı büyük ünlü uyumuna aykırı hâle gelmiştir. B, C ve E'deki ekler (-dan, -lar, -ça) kalın ünlülü sözcüğe kalın ünlüyle eklenmiştir. D'deki "kitaplık" uyuma aykırıdır; ama bu aykırılık **ekten değil**, alıntı olan "kitap" kökünden kaynaklanır (ki-tap: ince "i", kalın "a"). **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Ünlü uyumu sorularında sözcüğün yabancı kökenli mi, birleşik mi olduğuna bakın; "-ken, -leyin, -ki, -yor, -mtırak" gibi tek biçimli ekler uyumu bozar ama bu, kökün uyuma aykırı olduğu anlamına gelmez.
 
 ## 6. Ünlü Olayları
 
@@ -216,6 +250,28 @@ Daralma **olmayan** durumlar:
 ### 6.3. Ünlü değişimi
 
 "**Ben**" ve "**sen**" zamirleri yönelme hâli eki aldığında ünlüleri değişir: ben + e → **bana**, sen + e → **sana**. Bu değişim yalnızca bu iki zamire özgüdür.
+
+:::ornek Örnek 5 — Ünlü daralması (öncüllü)
+Aşağıdaki sözcüklerin hangilerinde **ünlü daralması** vardır?
+
+I. bekliyor
+
+II. okuyor
+
+III. diyecek
+
+IV. söylüyor
+
+A) I ve II
+B) II ve III
+C) I ve IV
+D) II, III ve IV
+E) I, III ve IV
+---
+I'de *bekle- → bekliyor* (e → i), IV'te *söyle- → söylüyor* (e → ü) dönüşümü vardır; ikisinde de geniş ünlü "-yor" eki önünde daralmıştır. III'te *de-* fiili "y" ile başlayan bir ek alınca *diyecek* biçimine girmiştir; bu da yazıya yansıyan bir daralmadır. II'de *oku-* fiili zaten dar ünlüyle (u) bittiği için daralacak geniş ünlü yoktur. Bu nedenle II'yi içeren A, B ve D elenir; C ise III'ü eksik bırakır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Ünlü düşmesinde iki koşulu birlikte arayın: ikinci hecede dar ünlü ve ünlüyle başlayan ek; ünlü daralmasında ise yalnızca "-yor" eki ile "de-, ye-" fiillerinin "y" ile başlayan ekleri yazıya yansır.
 
 ## 7. Ünsüz Olayları
 
@@ -298,7 +354,7 @@ Göçüşme günlük konuşmada da görülür (ör. *kibrit* yerine *kirbit* den
 
 Konuşma dilinde "n" ünsüzü, kendisinden sonra gelen "b" dudak ünsüzünün etkisiyle "m" gibi söylenebilir: *İstanbul* sözcüğü [istambul] diye okunur. Bu değişimin bir kısmı yazıya da geçmiştir: *penbe → pembe, sünbül → sümbül.* Yazıya geçmemiş olanlar ise yalnızca okunuşta yaşar.
 
-:::ornek Örnek 3 — Ses olaylarını tanıma
+:::ornek Örnek 6 — Ses olaylarını tanıma
 Aşağıdaki sözcüklerin hangisinde **ünlü düşmesi ile ünsüz yumuşaması** birlikte görülür?
 
 A) oğlu
@@ -310,7 +366,7 @@ E) kapıya
 "Kaybetti" sözcüğü "kayıp + etmek" birleşmesinden oluşur: İkinci hecedeki dar "ı" düşmüş (**ünlü düşmesi**), sondaki "p" de ünlüyle karşılaşınca "b"ye dönüşmüştür (**ünsüz yumuşaması**). A'da yalnızca ünlü düşmesi (oğul → oğlu), B'de yalnızca yumuşama (ağaç → ağacı), D'de ünsüz türemesi (hak → hakkı), E'de kaynaştırma (kapı-y-a) vardır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 4 — Tek heceli sözcüklerde yumuşama
+:::ornek Örnek 7 — Tek heceli sözcüklerde yumuşama
 Aşağıdaki tek heceli sözcüklerden hangisi ünlüyle başlayan bir ek aldığında **ünsüz yumuşamasına uğrar**?
 
 A) süt
@@ -321,6 +377,8 @@ E) ip
 ---
 Tek heceli sözcüklerin çoğu yumuşamaz: *sütü, saçı, topu, ipi.* "Çok" ise bu genel eğilimin istisnalarındandır: *çok + u → çoğu* (*çoğu insan, çoğumuz*). Kap, dip, tat, uç, yurt, kurt, dert, renk gibi sözcükler de aynı istisna grubundadır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Ünsüz benzeşmesinde ekin ilk sesi değişir (kitap-**ç**ı), yumuşamada ise sözcüğün son sesi değişir (kita**b**ı); soruda değişen sesin kökte mi ekte mi olduğuna bakmak iki olayı ayırmanın en hızlı yoludur.
 
 ## 8. Kaynaştırma ve Ulama
 
@@ -349,7 +407,7 @@ Dikkat: "su" ve "ne" sözcükleri 3. tekil kişi iyelik ekini "s" ile değil, "*
 
 Ulama yapılabilmesi için iki koşul gerekir: İlk sözcük **ünsüzle** bitmeli, ikinci sözcük **ünlüyle** başlamalıdır. Ayrıca iki sözcük arasında **noktalama işareti** (virgül, nokta) varsa ulama yapılmaz; çünkü bu işaretler okunuşta duraklamayı gerektirir. Şiirde ulama, ölçünün sağlanmasında da önemli bir araçtır.
 
-:::ornek Örnek 5 — Kaynaştırma
+:::ornek Örnek 8 — Kaynaştırma
 Aşağıdaki sözcüklerin hangisinde **iki farklı kaynaştırma ünsüzü** kullanılmıştır?
 
 A) kapıya
@@ -360,6 +418,8 @@ E) evine
 ---
 "Arabasından" sözcüğü *araba-**s**-ı-**n**-dan* biçiminde çözümlenir: 3. tekil iyelik eki "s" kaynaştırma ünsüzüyle, ardından gelen "-dan" hâl eki ise "n" kaynaştırma ünsüzüyle bağlanmıştır. A'da yalnızca "y", B'de yalnızca "ş", D'de yalnızca "y", E'de (*ev-i-n-e*) yalnızca "n" vardır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Kaynaştırma ünsüzünü (y, ş, s, n) türemeyle karıştırmayın: kaynaştırma iki ünlü arasında gelir ve ek ile kök arasında köprü kurar; türeme ise bir ünsüzün ikizleşmesi ya da yeni bir ses eklenmesidir.
 
 ## 9. Türkçe Sözcüklerin Genel Ses Özellikleri
 
@@ -379,6 +439,8 @@ Aşağıdaki özellikler Türkçe kökenli sözcüklerin **genel eğilimlerini**
 **Sert ünsüzler: FıSTıKÇı ŞaHaP** • **Yumuşama:** sözcük sonu p, ç, t, k → b, c, d, ğ/g (ek **ünlüyle** başlar) • **Benzeşme:** ek başı c, d, g → ç, t, k (sözcük **sert** ünsüzle biter) • **Türeme:** Arapça tek heceli + ünlü/etmek → hakkı, affetmek • **Düşme:** ağız → ağzı (ünlü); küçük → küçücük (ünsüz) • **Daralma:** a/e + -yor → ı/i/u/ü; de-/ye- + y'li ek → diyecek, yiyen • **Kaynaştırma:** y (genel), ş (-er), s (iyelik), n (iyelikten sonra hâl) • **Hece sayısı = ünlü sayısı**
 :::
 
+**Sınav ipucu:** Bir sözcüğün Türkçe olup olmadığını soran sorularda tek bir ölçüt yetmez: sözcük başında "c, f, h, j, l, m, n, r, v, z" bulunması, "o, ö"nün ilk hece dışında olması ya da uzun ünlü gibi özellikler yabancı kökene işaret eder.
+
 ## 10. Birden Çok Ses Olayını Birlikte Çözümlemek
 
 Sınavlarda sık sık bir sözcükte ya da cümlede **birden fazla** ses olayının bulunması istenir. Bunun için sözcüğü **kök + ekler** biçiminde parçalayıp her ek sınırında ne olduğunu kontrol edin:
@@ -397,7 +459,7 @@ Sınavlarda sık sık bir sözcükte ya da cümlede **birden fazla** ses olayın
 | küçücük | küçük + cük | ünsüz düşmesi |
 | sokakta | sokak + da | benzeşme |
 
-:::ornek Örnek 6 — Cümlede ses olayları
+:::ornek Örnek 9 — Cümlede ses olayları
 "Kardeşim ağzında sakızla derse başlıyor, kitabını da çantasına koymuş."
 
 Bu cümlede aşağıdaki ses olaylarından hangisi **yoktur**?
@@ -411,7 +473,7 @@ E) Kaynaştırma
 Cümledeki sözcükleri tek tek inceleyelim: "**ağzında**" (ağız → ağz-: ünlü düşmesi), "**başlıyor**" (başla- + -yor: ünlü daralması), "**kitabını**" (kitap → kitab-: ünsüz yumuşaması), "**çantasına**" (çanta-s-ı-n-a: kaynaştırma). Sert ünsüzle biten bir sözcüğe c, d, g ile başlayan bir ek gelmediği için **ünsüz benzeşmesi** yoktur. "Sakızla" sözcüğünde "z" yumuşak ünsüzdür; "-la" eki zaten "l" ile başlar. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 7 — Hece bilgisi
+:::ornek Örnek 10 — Hece bilgisi
 Aşağıdaki sözcüklerden hangisi satır sonunda **yanlış** bölünmüştür?
 
 A) Türk-çe
@@ -423,7 +485,7 @@ E) ka-lem-lik
 TDK'nin heceleme kurallarına göre yan yana gelen iki ünsüzden ilki önceki, ikincisi sonraki heceye geçer. "Öğretmen" sözcüğünde "t" ve "m" yan yana olduğu için doğru bölünme *öğ-ret-men* olmalıdır; D seçeneğindeki "re-tmen" bölünmesi bu kurala aykırıdır. A ve C'de üç ünsüz yan yana geldiği için ilk ikisi önceki hecede kalmıştır (*Türk-çe, sırt-lan*); bu doğrudur. B ve E de kurala uygundur. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 8 — Türeme ve düşme ayrımı
+:::ornek Örnek 11 — Türeme ve düşme ayrımı
 I. hissetmek
 II. kaybetmek
 III. affetmek
@@ -439,6 +501,8 @@ E) I, II ve III
 ---
 I'de *his + etmek → hissetmek*: "s" ikileşmiştir (türeme). III'te *af + etmek → affetmek*: "f" ikileşmiştir (türeme). II'de *kayıp + etmek → kaybetmek*: "ı" düşmüş, "p" de "b" olmuştur (ünlü düşmesi + yumuşama). IV'te *sabır + etmek → sabretmek*: yalnızca "ı" düşmüştür (ünlü düşmesi). Bu sözcüklerin hepsi "etmek" ile kurulduğu için ilk bakışta aynı olay sanılabilir; ama her birinin kökünü ayrı ayrı yazmak, farkı hemen ortaya çıkarır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Cümlede ses olayları sorulduğunda sözcükleri tek tek kök ve eklerine ayırın ve her birinin yanına bulduğunuz olayı yazın; seçenekleri ancak bu döküm bittikten sonra okuyun.
 
 ## 11. Özet Tablo
 
@@ -457,6 +521,8 @@ I'de *his + etmek → hissetmek*: "s" ikileşmiştir (türeme). III'te *af + etm
 | Kaynaştırma | İki ünlü arasına y, ş, s, n girer | *kapıya, ikişer, kapısı, kapısına* |
 | Ulama | Ünsüzle biten sözcük, ünlüyle başlayana bağlanarak okunur | *akşa-mol-du* |
 
+**Sınav ipucu:** Özet tabloyu her ses olayı için kendi bulduğunuz iki örnekle tamamlayın; sınavda örnek sözcük hafızada kalıcı olduğu için tanımdan daha hızlı geri çağrılır.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -474,6 +540,8 @@ I'de *his + etmek → hissetmek*: "s" ikileşmiştir (türeme). III'te *af + etm
 - Her ses olayı için kendi listenizi oluşturun ve günlük okumalarınızda karşılaştığınız örnekleri bu listeye ekleyin.
 - Yanlış yaptığınız sorularda sözcüğün **kökünü** yazıp yazmadığınızı kontrol edin; ses bilgisi hatalarının çoğu, kökün doğru belirlenmemesinden kaynaklanır.
 - Ses bilgisi, **yazım kuralları** konusunun temelidir: "Diyecek mi, deyecek mi?", "Ahmet'e mi, Ahmed'e mi?", "hissetmek mi, hisetmek mi?" gibi yazım soruları doğrudan bu konudaki kurallara dayanır. İki konuyu birlikte tekrar edin.
+
+**Sınav ipucu:** Ses bilgisi soruları genellikle kısa sürede çözülür; bu soruları hızla bitirip kazandığınız süreyi paragraf sorularına aktarın, ama "hangisinde yoktur" biçimindeki olumsuz kökleri mutlaka işaretleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; MEB Türkçe ve Türk Dili ve Edebiyatı öğretim programlarının ses bilgisi kazanımları, ÖSYM sınavlarının (KPSS, YKS, ALES, DGS) Türkçe kapsamı ve Türk Dil Kurumu'nun Yazım Kılavuzu ile Güncel Türkçe Sözlük'ü esas alınarak özgün olarak hazırlanmıştır. Bazı ses olaylarının adlandırılmasında (ör. "ünsüz değişimi – ünsüz yumuşaması", "ünsüz benzeşmesi – ünsüz sertleşmesi") ve kimi sözcüklerin kökeni ile istisna listelerinde kaynaklar arasında küçük farklılıklar bulunabilir.
