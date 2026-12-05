@@ -7002,7 +7002,7 @@
       "Okulda çok mutluydu."
      ],
      "a": 2,
-     "e": "\"Okumayı\" sözcüğünde \"-ma\" isim-fiil eki vardır. B'de sıfat-fiil, C'de zarf-fiil kullanılmıştır.",
+     "e": "\"Okumayı\" sözcüğünde \"-ma\" isim-fiil eki vardır. \"Okuyan\" sözcüğünde sıfat-fiil, \"okuyarak\" sözcüğünde zarf-fiil vardır.",
      "l": 1
     },
     {
@@ -7164,7 +7164,7 @@
       "Çok uzun bir yol yürüdük."
      ],
      "a": 4,
-     "e": "\"Çok\" zarfı, \"uzun\" sıfatının derecesini belirtmiştir. D'de zarf başka bir zarfı, diğerlerinde fiili belirtir.",
+     "e": "\"Çok\" zarfı, \"uzun\" sıfatının derecesini belirtmiştir. \"Oldukça erken\" öbeğinde zarf başka bir zarfı, diğerlerinde fiili belirtir.",
      "l": 3
     },
     {
@@ -13465,6 +13465,2554 @@
      ],
      "a": 4,
      "e": "Bağlanan yargıların hepsi ad soyludur ve aynı zamanı bildirir; her birinin öznesi vardır. Cümle kusursuzdur.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "cumle_turleri",
+   "title": "Cümle Türleri",
+   "minutes": 10,
+   "kaynak": "MEB Türkçe ve Türk Dili ve Edebiyatı öğretim programları (cümle bilgisi kazanımları); TDK dil bilgisi yayınları",
+   "summary": [
+    [
+     "Yükleminin türüne göre",
+     "Yüklemi çekimli fiil olan cümle fiil cümlesidir; \"olmak\" da bir fiildir (Doktor oldu). Yüklemi ad soylu olan ve ek fiil alan cümle ad cümlesidir (Doktordu). \"Var, yok, değil\" ile kurulan yüklemler ad soyludur. Çekimli fiile gelen \"-dır\" eki kesinlik ya da tahmin bildirir ve cümleyi ad cümlesi yapmaz."
+    ],
+    [
+     "Yükleminin yerine göre",
+     "Yüklemi sonda olan cümle kurallı, sonda olmayan cümle devrik, yüklemi hiç bulunmayan cümle eksiltili cümledir. Üç nokta ile biten her cümle eksiltili değildir; ölçüt yüklemin bulunup bulunmamasıdır."
+    ],
+    [
+     "Anlamına göre",
+     "Olumlu, olumsuz, soru, ünlem, emir, istek, şart ve gereklilik cümleleri vardır. Biçimce olumsuz olup anlamca olumlu cümlelerde iki olumsuzluk birbirini götürür (Gitmediğim yer kalmadı). Biçimce olumlu, anlamca olumsuz cümleler \"ne...ne\" bağlacı ya da cevap beklemeyen sorularla kurulur (Ben nereden bileyim?)."
+    ],
+    [
+     "Yapısına göre: basit ve birleşik",
+     "Basit cümle tek yargılıdır ve yan cümle içermez. Birleşik cümle bir temel ve en az bir yan cümleden oluşur: girişik (fiilimsi öbeği), şartlı (-sa ile koşul), ki'li (\"ki\" bağlacı), iç içe (aktarılan cümle başka cümlenin ögesi)."
+    ],
+    [
+     "Sıralı ve bağlı cümleler",
+     "Virgül ya da noktalı virgülle bağlanmış bağımsız yargılar sıralı cümledir; ortak öge varsa bağımlı, yoksa bağımsız sıralıdır. Yargıları bağlaçla bağlanmış cümle bağlı cümledir. Bağlaç yalnızca iki sözcüğü bağlıyorsa cümle basittir."
+    ]
+   ],
+   "mustKnow": [
+    "Cümle türlerinin hepsi yükleme göre belirlenir; önce yüklemi bulun.",
+    "Birleşik cümlede cümlenin türü temel cümlenin yüklemine göre belirlenir.",
+    "Sıralı ve bağlı cümlelerde her yargı ayrı ayrı değerlendirilir.",
+    "Soru eki ya da soru sözcüğü içeren her cümle soru cümlesi değildir (Nereye gittiğini bilmiyorum).",
+    "Doğrudan aktarma iç içe, dolaylı aktarma (fiilimsiye dönüşen söz) girişik birleşik cümle oluşturur.",
+    "\"-sa\" dilek anlamında tek başına yüklem olursa (Keşke gelsen) cümle şartlı birleşik değildir.",
+    "\"-ınca, -dıkça\" ile kurulan cümlelerin şartlı mı girişik mi sayılacağı kaynaklara göre değişir."
+   ],
+   "haps": [
+    {
+     "f": "\"Kardeşim doktor oldu.\" ad cümlesi midir?",
+     "b": "Hayır, fiil cümlesidir; \"olmak\" çekimli bir fiildir.",
+     "hot": true
+    },
+    {
+     "f": "\"Evde kimse yok.\" cümlesinin yüklem türü nedir?",
+     "b": "Ad cümlesidir; \"yok\" ad soyludur.",
+     "hot": true
+    },
+    {
+     "f": "\"Uçak havalanmıştır.\" neden fiil cümlesidir?",
+     "b": "\"-tır\" çekimli fiile gelmiş, kesinlik bildirmiştir; yüklem yine çekimli fiildir."
+    },
+    {
+     "f": "Eksiltili cümle nedir?",
+     "b": "Yüklemi söylenmemiş, okura bırakılmış cümledir: \"Bir yudum su, bir lokma ekmek...\""
+    },
+    {
+     "f": "Devrik cümlede vurgu nerededir?",
+     "b": "Çoğunlukla öne alınan yüklemin kendisindedir."
+    },
+    {
+     "f": "Biçimce olumsuz, anlamca olumlu cümleye örnek veriniz.",
+     "b": "\"Bu filmi izleyip de etkilenmeyen yoktur.\" \"Gitmediğim şehir kalmadı.\"",
+     "hot": true
+    },
+    {
+     "f": "Biçimce olumlu, anlamca olumsuz cümleye örnek veriniz.",
+     "b": "\"Ne aradı ne de yazdı.\" \"Ben nereden bileyim?\""
+    },
+    {
+     "f": "Sözde (retorik) soru nedir?",
+     "b": "Cevap beklenmeden bir yargıyı güçlü anlatmak için sorulan sorudur: \"Kim istemez ki?\""
+    },
+    {
+     "f": "Girişik birleşik cümle nedir?",
+     "b": "Yan cümlesi fiilimsi öbeği olan cümledir: \"Okuldan dönünce odasına çıktı.\"",
+     "hot": true
+    },
+    {
+     "f": "Şartlı birleşik cümle nasıl kurulur?",
+     "b": "Koşul bildiren yan cümle + temel cümle: \"Erken gelirsen gideriz.\" Ayrıca \"-dı mı, -madıkça\" ile."
+    },
+    {
+     "f": "Ki'li birleşik cümlede temel cümle nerededir?",
+     "b": "Genellikle \"ki\"den önceki bölümdür: \"Duydum ki taşınmışsınız.\""
+    },
+    {
+     "f": "İç içe birleşik cümle nedir?",
+     "b": "Aktarılan bir cümlenin başka bir cümlenin ögesi olmasıdır: Öğretmen \"Yarın sınav var.\" dedi.",
+     "hot": true
+    },
+    {
+     "f": "Bağımlı ile bağımsız sıralı cümle farkı nedir?",
+     "b": "Bağımlıda yargılar en az bir ortak öge paylaşır; bağımsızda ortak öge yoktur."
+    },
+    {
+     "f": "\"Ali ve Ayşe geldi.\" bağlı cümle midir?",
+     "b": "Hayır; \"ve\" iki sözcüğü bağlar, tek yargı vardır; basit cümledir."
+    },
+    {
+     "f": "Soru eki \"mi\" soru dışında hangi anlamları katar?",
+     "b": "Koşul-zaman (\"Akşam oldu mu sokaklar boşalır\") ve pekiştirme (\"Güzel mi güzel\")."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdaki cümlelerden hangisi ad cümlesidir?",
+     "o": [
+      "Kardeşim bu yıl üniversiteyi kazandı.",
+      "Bu kasabanın en eski yapısı bu camidir.",
+      "Akşam hep birlikte sinemaya gittik.",
+      "Yağmur sabahtan beri yağıyor.",
+      "Annem bize börek yapacak."
+     ],
+     "a": 1,
+     "e": "\"Camidir\" yüklemi ad soylu bir sözcüğün ek fiil almasıyla oluşmuştur; cümle ad cümlesidir. Diğer cümlelerin yüklemleri çekimli fiildir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"-dır\" eki cümleyi ad cümlesi yapmamıştır?",
+     "o": [
+      "Bu ilçenin en önemli geçim kaynağı tarımdır.",
+      "Başarının sırrı düzenli çalışmaktır.",
+      "Konuklar şimdiye kadar otele yerleşmişlerdir.",
+      "Onun en sevdiği mevsim sonbahardır.",
+      "Bu soru gerçekten zordur."
+     ],
+     "a": 2,
+     "e": "\"Yerleşmişlerdir\" sözcüğünde \"-dir\" eki çekimli bir fiile gelerek tahmin anlamı katmıştır; yüklem yine çekimli fiildir ve cümle fiil cümlesidir. Diğer cümlelerde \"-dır\" ad soylu sözcükleri (tarım, çalışmak, sonbahar, zor) yüklem yapmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi devrik cümledir?",
+     "o": [
+      "Unutamadım o güzel yaz günlerini.",
+      "O güzel yaz günlerini hiç unutamadım.",
+      "Yarın sabah erkenden yola çıkacağız.",
+      "Bu kitabı geçen ay bitirdim.",
+      "Annem bize her akşam masal okurdu."
+     ],
+     "a": 0,
+     "e": "\"Unutamadım\" yüklemi cümlenin başındadır; bu nedenle cümle devriktir. Diğer cümlelerde yüklem sondadır, cümleler kurallıdır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi eksiltili cümledir?",
+     "o": [
+      "Bekledik, bekledik, sonunda geldi...",
+      "Uzun yıllar bu evde yaşadık...",
+      "Ne güzel günlerdi onlar...",
+      "Bir dost sesi, bir sıcak bakış...",
+      "Her şey bir anda değişti..."
+     ],
+     "a": 3,
+     "e": "\"Bir dost sesi, bir sıcak bakış...\" söz dizisinde yüklem yoktur; anlam okura bırakılmıştır. Diğer seçeneklerde üç nokta bulunsa da yüklem vardır (geldi, yaşadık, günlerdi, değişti).",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde soru eki bulunduğu hâlde cümle soru cümlesi değildir?",
+     "o": [
+      "Bu akşam bize gelecek misin?",
+      "Ödevini bitirdin mi?",
+      "İnsan bir kere söz verdi mi sözünü tutmalı.",
+      "Bu kitabı sen de okudun mu?",
+      "Yarın hava güzel olacak mı?"
+     ],
+     "a": 2,
+     "e": "\"Söz verdi mi\" kalıbında soru eki koşul-zaman anlamı katmıştır (\"söz verince\"); cümle bir yargı bildirir. Diğer cümlelerde soru eki gerçek bir soru sormaktadır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde cevap beklenmeyen bir soru vardır?",
+     "o": [
+      "Böyle güzel bir günü evde geçirmek kimin aklına gelir?",
+      "Toplantı kaçta bitecek?",
+      "Bu çantayı nereden aldın?",
+      "Yarın bize uğrayabilir misin?",
+      "Hangi kitabı okuyorsun?"
+     ],
+     "a": 0,
+     "e": "İlk cümlede konuşan bilgi istemez; \"Kimse böyle bir günü evde geçirmez.\" yargısını soru biçiminde dile getirir. Bu, sözde (retorik) sorudur. Diğer sorularda bir bilgi ya da cevap beklenmektedir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi basit cümledir?",
+     "o": [
+      "Eve gelince beni ara.",
+      "Çok çalıştı ama sınavı geçemedi.",
+      "Kar yağdı, yollar kapandı.",
+      "Annem ve babam bu akşam tiyatroya gidecek.",
+      "Erken kalkarsan yetişirsin."
+     ],
+     "a": 3,
+     "e": "Cümlede tek yargı (gidecek) vardır; \"ve\" bağlacı iki sözcüğü bağlamaktadır. Diğer cümleler girişik, bağlı, sıralı ve şartlı birleşik cümledir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi şartlı birleşik cümledir?",
+     "o": [
+      "Keşke bu akşam biraz daha kalsan.",
+      "Düzenli spor yaparsan daha sağlıklı olursun.",
+      "Kitabı okuyunca bana da ver.",
+      "Ders çalışırken müzik dinler.",
+      "Ödevini bitirip dışarı çıktı."
+     ],
+     "a": 1,
+     "e": "İlk cümlede \"-sa\" eki bir koşul bildiren yan cümle kurmuş, temel cümledeki yargı bu koşula bağlanmıştır. \"Keşke ... kalsan\" cümlesinde \"-sa\" dilek bildiren tek yüklemdir ve koşul-sonuç ilişkisi yoktur; diğer seçenekler zarf-fiil öbekleriyle kurulmuş girişik birleşik cümlelerdir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi ki'li birleşik cümledir?",
+     "o": [
+      "Senin de bize katılmanı istiyoruz.",
+      "Evdeki eşyaları yeni eve taşıdık.",
+      "Seninki benimkinden daha güzel.",
+      "Sen de gelirsen çok sevinirim.",
+      "Gördüm ki herkes onu bekliyordu."
+     ],
+     "a": 4,
+     "e": "\"Ki\" bağlacı \"Gördüm\" temel cümlesi ile \"herkes onu bekliyordu\" yan cümlesini bağlamıştır. \"Evdeki\" ve \"seninki, benimkinden\" sözcüklerindeki \"-ki\" ektir, birleşik cümle kurmaz. Diğer seçenekler girişik ve şartlı birleşik cümledir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi iç içe birleşik cümledir?",
+     "o": [
+      "Babam bu yaz köye gideceğimizi söyledi.",
+      "Köye gidince dedemi ziyaret ettik.",
+      "Babam \"Bu yaz köye gideceğiz.\" dedi.",
+      "Bu yaz köye gidersek dedemi görürüz.",
+      "Köye gittik, dedemi ziyaret ettik."
+     ],
+     "a": 2,
+     "e": "Tırnak içindeki söz kendi çekimli yüklemi olan tam bir cümledir ve \"dedi\" yükleminin nesnesi olmuştur; cümle iç içe birleşik cümledir. \"Gideceğimizi söyledi\" dolaylı aktarmadır ve girişik birleşik cümle oluşturur. Diğerleri girişik, şartlı ve sıralı cümledir.",
+     "l": 2
+    },
+    {
+     "q": "\"Babam, yarın erken kalkmamız gerektiğini söyledi.\" cümlesi yapısına göre hangi türdendir?",
+     "o": [
+      "Girişik birleşik cümle",
+      "İç içe birleşik cümle",
+      "Basit cümle",
+      "Bağımlı sıralı cümle",
+      "Bağlı cümle"
+     ],
+     "a": 0,
+     "e": "Aktarılan söz \"kalkmamız gerektiğini\" biçiminde fiilimsi öbeğine dönüşmüştür; bu, dolaylı aktarmadır ve fiilimsi öbeği yan cümle olduğu için cümle girişik birleşik cümledir. Doğrudan aktarma (tırnak içinde tam cümle) olsaydı iç içe birleşik cümle olurdu.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi bağımlı sıralı cümledir?",
+     "o": [
+      "Güneş doğdu, kuşlar ötmeye başladı.",
+      "Rüzgâr dindi, deniz sakinleşti.",
+      "Kapı çaldı, köpekler havladı.",
+      "Sabah erken kalktı, kahvaltısını yaptı, okula gitti.",
+      "Yağmur durdu, çocuklar sokağa çıktı."
+     ],
+     "a": 3,
+     "e": "İlk cümledeki üç yargının öznesi ortaktır (o); bu nedenle bağımlı sıralı cümledir. Diğer cümlelerde her yargının öznesi farklıdır ve ortak öge yoktur; bunlar bağımsız sıralı cümlelerdir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi bağımsız sıralı cümledir?",
+     "o": [
+      "Kitabını aldı, çantasına koydu.",
+      "Ders zili çaldı, öğrenciler sınıflarına girdi.",
+      "Sabah uyandı, pencereyi açtı.",
+      "Eve geldi, yemeğini yedi, uyudu.",
+      "Mektubu okudu, cevabını yazdı."
+     ],
+     "a": 1,
+     "e": "İlk cümlede birinci yargının öznesi \"zil\", ikincisinin öznesi \"öğrenciler\"dir; yargılar ortak öge paylaşmaz. Diğer cümlelerde yargılar ortak bir özne (ve bazılarında ortak nesne) paylaşır; bunlar bağımlı sıralıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi bağlı cümledir?",
+     "o": [
+      "Ali ile Veli okula birlikte gitti.",
+      "Hem kitap hem defter aldı.",
+      "Annem çay ve pasta hazırladı.",
+      "Ama bu sefer sen haklısın.",
+      "Yorgundu ama yine de işini bitirdi."
+     ],
+     "a": 4,
+     "e": "\"Ama\" bağlacı iki ayrı yargıyı (yorgundu, bitirdi) bağlamıştır; cümle bağlı cümledir. Diğer cümlelerde bağlaçlar sözcükleri bağlar ya da cümle başında önceki cümleyle ilgi kurar; bu cümleler tek yargılıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Okuldan dönerken uğradığı kitapçıdan aldığı romanı bir gecede bitirdi.\" cümlesi için aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Kurallı cümledir.",
+      "Olumlu cümledir.",
+      "Ad cümlesidir.",
+      "Girişik birleşik cümledir.",
+      "Fiil cümlesidir."
+     ],
+     "a": 2,
+     "e": "Yüklem \"bitirdi\" çekimli bir fiildir; cümle fiil cümlesidir, ad cümlesi değildir. Yüklem sonda olduğu için kurallı, olumsuzluk bulunmadığı için olumludur. \"Dönerken, uğradığı, aldığı\" fiilimsileri yan cümle oluşturduğundan cümle girişik birleşik cümledir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu güzel manzarayı görüp de hayran kalmayan yoktur.\" cümlesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Biçimce olumsuz, anlamca olumlu bir ad cümlesidir.",
+      "Biçimce olumlu, anlamca olumsuz bir fiil cümlesidir.",
+      "Hem biçimce hem anlamca olumsuz bir fiil cümlesidir.",
+      "Devrik bir ad cümlesidir.",
+      "Eksiltili bir cümledir."
+     ],
+     "a": 0,
+     "e": "Yüklem \"yoktur\"dur ve ad soyludur; cümle ad cümlesidir. \"Kalmayan\" ve \"yok\" sözcüklerindeki iki olumsuzluk birbirini götürür; cümle \"Herkes hayran kalır.\" anlamındadır. Yüklem sonda olduğu için kurallıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde soru sözcüğü bulunduğu hâlde cümle bildirme cümlesidir?",
+     "o": [
+      "Bu kitabı kime verdin?",
+      "Ne zaman taşınıyorsunuz?",
+      "Neden bu kadar geç kaldın?",
+      "Nereye gittiğini kimseye söylemedi.",
+      "Hangi okulda okuyorsun?"
+     ],
+     "a": 3,
+     "e": "\"Nereye\" sözcüğü \"nereye gittiğini\" yan cümlesinin içindedir; temel cümle \"kimseye söylemedi\" bir bildirme yapar. Diğer cümleler gerçek soru cümleleridir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi istek cümlesidir?",
+     "o": [
+      "Bu ilacı günde üç kez almalısın.",
+      "Bu akşam erken yatalım.",
+      "Kapıyı arkandan kapat.",
+      "Keşke biraz daha kalsaydın.",
+      "Ne güzel bir gün!"
+     ],
+     "a": 1,
+     "e": "\"Yatalım\" yüklemi istek kipiyle çekimlenmiş ve bir öneri bildirmiştir. \"Almalısın\" gereklilik, \"kapat\" emir, \"kalsaydın\" şart (dilek) bildirir; son cümle ise ünlem cümlesidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yüklem şimdiki zamanla çekimlendiği hâlde cümle anlamca emir bildirir?",
+     "o": [
+      "Şu an kütüphanede ders çalışıyorum.",
+      "Gelecek ay yeni evimize taşınıyoruz.",
+      "Kardeşim her sabah koşuya çıkıyor.",
+      "Annem mutfakta yemek hazırlıyor.",
+      "Hemen odana gidiyor ve ödevini yapıyorsun!"
+     ],
+     "a": 4,
+     "e": "Konuşan, karşısındakine kesin bir buyruk vermektedir; \"gidiyor ve yapıyorsun\" sözü \"git ve yap\" anlamı taşır. Diğer cümlelerde şimdiki zaman eki gerçek şimdiki zaman, gelecek zaman ya da geniş zaman anlamında kullanılmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi yükleminin türü bakımından diğerlerinden farklıdır?",
+     "o": [
+      "Bu evin en güzel yeri balkonu.",
+      "Benim tek isteğim biraz dinlenmek.",
+      "Kardeşim bu yıl lise öğrencisi oldu.",
+      "Bu soruların cevabı kitapta yok.",
+      "Annemin en sevdiği çiçek menekşeydi."
+     ],
+     "a": 2,
+     "e": "İlk cümlenin yüklemi \"öğrencisi oldu\" öbeğidir; \"olmak\" çekimli fiildir ve cümle fiil cümlesidir. Diğer cümlelerin yüklemleri ad soyludur (balkonu, dinlenmek, yok, menekşeydi).",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde temel cümlenin yüklemi devrik konumdadır?",
+     "o": [
+      "Gitmek istiyorum bu şehirden uzaklara.",
+      "Bu şehirden uzaklara gitmek istiyorum.",
+      "Uzaklara gidince her şeyi unuttum.",
+      "Bu şehirden gitmeyi hiç düşünmedim.",
+      "Uzaklara gitmek onun en büyük hayaliydi."
+     ],
+     "a": 0,
+     "e": "İlk cümlede temel yüklem \"istiyorum\" cümlenin başına yakındır; ardından tümleçler gelmiştir. Bu nedenle cümle devriktir. Diğer cümlelerde temel yüklem sondadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Çok yorulmuştu ki eve gelir gelmez uyudu.\" cümlesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Basit bir ad cümlesidir.",
+      "Bağımsız sıralı cümledir.",
+      "İç içe birleşik cümledir.",
+      "Ki'li birleşik cümledir ve içinde fiilimsi vardır.",
+      "Eksiltili cümledir."
+     ],
+     "a": 3,
+     "e": "\"Ki\" bağlacı iki yargıyı (yorulmuştu, uyudu) bağlamıştır; cümle ki'li birleşik cümledir. \"Gelir gelmez\" kalıbı ise bir zarf-fiildir. Yüklemler çekimli fiil olduğu için ad cümlesi, aktarma bulunmadığı için iç içe cümle değildir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi ünlem cümlesidir?",
+     "o": [
+      "Lütfen sessiz olur musunuz?",
+      "Eyvah, son otobüsü de kaçırdık!",
+      "Bu akşam sinemaya gidelim.",
+      "Yarın erken kalkmalıyız.",
+      "Kitabı masanın üstüne bırak."
+     ],
+     "a": 1,
+     "e": "İlk cümle ani bir üzüntü ve şaşkınlığı coşkulu biçimde anlatmaktadır; \"eyvah\" ünlemi ve ünlem işareti bu anlamı destekler. Diğerleri soru (rica), istek, gereklilik ve emir cümleleridir.",
+     "l": 2
+    },
+    {
+     "q": "\"Sen bize gelirsen biz de sana geliriz.\" cümlesi yapısına göre hangi türdendir?",
+     "o": [
+      "Bağlı cümle",
+      "Girişik birleşik cümle",
+      "Bağımlı sıralı cümle",
+      "Basit cümle",
+      "Şartlı birleşik cümle"
+     ],
+     "a": 4,
+     "e": "\"Gelirsen\" sözcüğündeki \"-se\" eki koşul bildiren bir yan cümle kurmuştur; temel cümle \"biz de sana geliriz\"dir. Cümle şartlı birleşik cümledir. Buradaki \"de\" bağlacı iki yargıyı bağlamaz, \"biz\" sözcüğüne katılma anlamı katar.",
+     "l": 2
+    },
+    {
+     "q": "Kurallı cümle için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yüklemi cümlenin başındadır.",
+      "Yüklemi yoktur.",
+      "Yüklemi cümlenin sonundadır.",
+      "Her zaman ad cümlesidir.",
+      "Her zaman olumludur."
+     ],
+     "a": 2,
+     "e": "Kurallı (düz) cümlede yüklem sondadır. Kurallı cümle ad ya da fiil cümlesi, olumlu ya da olumsuz olabilir; bu ölçütler birbirinden bağımsızdır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi anlamına göre diğerlerinden farklıdır?",
+     "o": [
+      "Bu davete gelmez olur muyum hiç?",
+      "Ne yazdı ne de aradı.",
+      "Sanki bütün işi o yapmış!",
+      "Ben onun ne düşündüğünü nereden bileyim?",
+      "Sen mi bu ağır kutuyu taşıyacaksın?"
+     ],
+     "a": 0,
+     "e": "İlk cümle biçimce olumsuzdur (\"gelmez\") ama anlamca olumludur: \"Elbette gelirim.\" Diğer cümleler biçimce olumludur ama anlamca olumsuzdur: aramadı, yapmadı, bilmiyorum, taşıyamazsın.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"mi\" eki pekiştirme göreviyle kullanılmıştır?",
+     "o": [
+      "Toplantıya sen de katılacak mısın?",
+      "Akşam oldu mu sokaklar sessizleşir.",
+      "Bu filmi daha önce izledin mi?",
+      "Bahçelerinde güzel mi güzel bir gül ağacı vardı.",
+      "Kitabını getirdin mi?"
+     ],
+     "a": 3,
+     "e": "\"Güzel mi güzel\" kalıbında \"mi\" eki nitelemeyi güçlendirmiştir. \"Oldu mu\" kalıbında koşul-zaman anlamı, diğer cümlelerde ise gerçek soru anlamı vardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde ortak öge yüklemdir?",
+     "o": [
+      "Ali kitabı aldı, okumaya başladı.",
+      "Ben çay, kardeşim meyve suyu içti.",
+      "Kar yağdı, yollar kapandı.",
+      "Annem yemeği pişirdi, sofrayı kurdu.",
+      "Kapıyı açtı, içeri girdi."
+     ],
+     "a": 1,
+     "e": "İlk cümlede \"içti\" yüklemi iki yargı için ortaktır: \"Ben çay (içtim), kardeşim meyve suyu içti.\" Diğer bağımlı sıralı cümlelerde ortak öge öznedir; \"Kar yağdı, yollar kapandı.\" cümlesinde ise ortak öge yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi yapısına göre girişik birleşik cümledir?",
+     "o": [
+      "Annesi bu habere çok sevindi.",
+      "Sınavı kazandı, annesi çok sevindi.",
+      "Sınavı kazandı ama sevinemedi.",
+      "Sınavı kazanırsa annesi çok sevinecek.",
+      "Sınavı kazandığını öğrenen annesi çok sevindi."
+     ],
+     "a": 4,
+     "e": "\"Sınavı kazandığını öğrenen\" fiilimsi öbeği, temel cümlenin öznesi içinde yan cümle olarak yer almıştır; cümle girişik birleşik cümledir. Diğerleri basit, sıralı, bağlı ve şartlı birleşik cümledir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde iki ayrı yargı bulunduğu hâlde cümle bağlı cümle değildir?",
+     "o": [
+      "Eve geldi ve hemen yattı.",
+      "Eve geldi ama yatmadı.",
+      "Eve geldi, hemen yattı.",
+      "Eve geldi fakat kimseyi bulamadı.",
+      "Hem yorgundu hem de açtı."
+     ],
+     "a": 2,
+     "e": "İlk cümlede iki yargı virgülle bağlanmıştır; bağlaç yoktur. Bu nedenle sıralı cümledir. Diğer cümlelerde yargılar \"ve, ama, fakat, hem...hem\" bağlaçlarıyla bağlanmıştır; bunlar bağlı cümledir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi gereklilik cümlesidir?",
+     "o": [
+      "Sağlığımız için daha çok yürümeliyiz.",
+      "Bu akşam dışarıda yemek yiyelim.",
+      "Pencereyi biraz aç.",
+      "Keşke denize gidebilsek.",
+      "Yarın erken kalkacağım."
+     ],
+     "a": 0,
+     "e": "\"Yürümeliyiz\" yüklemi gereklilik kipiyle çekimlenmiş ve bir zorunluluk bildirmiştir. Diğerleri istek, emir, şart (dilek) ve bildirme cümlesidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi yükleminin yeri bakımından diğerlerinden farklıdır?",
+     "o": [
+      "Anlatamam sana bu duyguyu.",
+      "Gel, otur yanıma.",
+      "Bekledim seni yıllarca.",
+      "Ah, o eski bayramlar...",
+      "Düşünme artık bunları."
+     ],
+     "a": 3,
+     "e": "İlk söz dizisinde yüklem yoktur; eksiltili cümledir. Diğer cümlelerde yüklem vardır ancak sonda değildir; bunlar devrik cümlelerdir.",
+     "l": 3
+    },
+    {
+     "q": "\"Kardeşim hem çok çalışkan hem de çok yardımseverdir.\" cümlesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Fiil cümlesidir.",
+      "Ad cümlesidir.",
+      "Devrik cümledir.",
+      "Olumsuz cümledir.",
+      "Şartlı birleşik cümledir."
+     ],
+     "a": 1,
+     "e": "Yüklem \"yardımseverdir\" ve (ortak) \"çalışkan\" ad soylu sözcüklerdir; cümle ad cümlesidir. Yüklem sonda olduğundan kurallı, olumsuzluk bulunmadığından olumludur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi olumsuz bir ad cümlesidir?",
+     "o": [
+      "Kardeşim bugün okula gitmedi.",
+      "Toplantıya kimse gelmedi.",
+      "Bu kitabı hiç okumadım.",
+      "Annem bu haberi duymamış.",
+      "Bu yolun sonu henüz belli değil."
+     ],
+     "a": 4,
+     "e": "Yüklem \"belli değil\" öbeğidir; \"değil\" ad soylu yüklemin olumsuzunu yapar. Cümle hem ad cümlesi hem de olumsuzdur. Diğer cümleler olumsuz fiil cümleleridir; yüklemleri \"-ma\" ekli çekimli fiillerdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Öğretmenimiz, sınavın ertelendiğini duyunca 'Bu haber hepinizi sevindirecek.' dedi.\" cümlesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Basit bir cümledir.",
+      "Bağımsız sıralı bir cümledir.",
+      "İç içe birleşik cümle özelliği taşır ve içinde fiilimsi öbeği de vardır.",
+      "Yalnızca şartlı birleşik cümledir.",
+      "Eksiltili bir cümledir."
+     ],
+     "a": 2,
+     "e": "Tırnak içindeki cümle kendi yüklemiyle (\"sevindirecek\") \"dedi\" yükleminin nesnesi olmuştur; bu, iç içe birleşik cümle özelliğidir. Ayrıca \"sınavın ertelendiğini duyunca\" fiilimsi öbeği zarf tümleci görevinde bir yan cümledir. Cümlede yüklem bulunduğu için eksiltili değildir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"ve\" bağlacı iki yargıyı birbirine bağlamıştır?",
+     "o": [
+      "Kapıyı açtı ve içeri girdi.",
+      "Elma ve armut aldık.",
+      "Annem ve babam yarın geliyor.",
+      "Kalem ve defterini unutmuş.",
+      "Ankara ve İstanbul'u gezdik."
+     ],
+     "a": 0,
+     "e": "İlk cümlede \"ve\" bağlacının iki yanında birer çekimli yüklem (açtı, girdi) vardır; cümle bağlı cümledir. Diğer cümlelerde \"ve\" iki sözcüğü bağlamaktadır; cümleler tek yargılı basit cümlelerdir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi hem devrik hem de soru cümlesidir?",
+     "o": [
+      "Yarın bizimle sinemaya gelecek misin?",
+      "Gel yarın bizimle sinemaya.",
+      "Yarın sinemaya gidiyoruz biz.",
+      "Gelecek misin yarın bizimle sinemaya?",
+      "Sinemaya kim gelecek yarın, bilmiyorum."
+     ],
+     "a": 3,
+     "e": "İlk cümlede yüklem \"gelecek misin\" başta yer almıştır ve cümle bir soru sormaktadır. İkinci cümle kurallı bir soru cümlesidir; üçüncüsü devrik emir, dördüncüsü devrik bildirme cümlesidir. Son cümle ise soru sözcüğü taşıyan sıralı bir bildirme cümlesidir.",
+     "l": 3
+    },
+    {
+     "q": "Yapısına göre cümle türlerinde \"temel cümle\" için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Her zaman cümlenin başında yer alır.",
+      "Cümlenin asıl yargısını taşır.",
+      "Yüklemi her zaman fiilimsidir.",
+      "Tek başına anlam bütünlüğü taşımaz.",
+      "Yalnızca sıralı cümlelerde bulunur."
+     ],
+     "a": 1,
+     "e": "Temel cümle, birleşik cümlede asıl yargıyı taşıyan ve tek başına anlamı tamamlayan bölümdür. Yan cümle ise temel cümleyi tamamlar ve tek başına anlam bütünlüğü taşımaz. Temel cümlenin yüklemi çekimli fiil ya da ek fiilli ad soylu sözcüktür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi şart (dilek) cümlesidir?",
+     "o": [
+      "Erken çıkarsak trafiğe takılmayız.",
+      "Çok çalışırsan başarırsın.",
+      "Hava güzel olursa pikniğe gideriz.",
+      "Sen gelmezsen ben de gitmem.",
+      "Keşke o gün sen de yanımızda olsaydın."
+     ],
+     "a": 4,
+     "e": "İlk cümlede \"-sa\" eki bir koşul değil, gerçekleşmemiş bir dileği anlatır; cümle anlamca dilek bildiren tek yargılı bir şart cümlesidir. Diğer cümlelerde \"-sa\" bir koşul kurar ve cümleler şartlı birleşik cümledir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "fiiller",
+   "title": "Fiiller: Kip, Kişi, Ek Fiil, Çatı ve Fiilimsiler",
+   "minutes": 12,
+   "kaynak": "MEB Türkçe ve Türk Dili ve Edebiyatı öğretim programları (fiil, ek fiil ve fiilimsi kazanımları); TDK dil bilgisi yayınları",
+   "summary": [
+    [
+     "Anlamına göre fiiller",
+     "İş fiilleri nesne alabilir ve bir nesneyi etkiler (kırmak, boyamak). Durum fiilleri nesne almaz, öznenin hâlini bildirir (uyumak, gülmek). Oluş fiilleri zamanla, kendiliğinden gerçekleşen değişimi anlatır; başlangıç ve bitişi belirsizdir (sararmak, büyümek, yaşlanmak)."
+    ],
+    [
+     "Kip ve kişi",
+     "Haber kipleri (görülen geçmiş, öğrenilen geçmiş, şimdiki, gelecek, geniş zaman) zaman bildirir; dilek kipleri (gereklilik, istek, şart, emir) tasarı bildirir. Kişi ekleri dört tiptir: zamir kökenli (geliyorum), iyelik kökenli (geldim, gelsem), istek (geleyim), emir (gel, gelsin). \"-dı\" ve \"-sa\" ile soru eki kişi ekinden sonra gelir (geldin mi); diğerlerinde önce gelir (geliyor musun)."
+    ],
+    [
+     "Ek fiil",
+     "\"i-\" fiilinin ek durumudur. Ad soylu sözcükleri yüklem yapar (öğrenciydim, hastaysan) ve basit zamanlı fiili birleşik zamanlı yapar (geliyordu, gelecekmiş, gelirse). Olumsuzu \"değil\" ile yapılır. \"-ken\" biçimiyle ad soylu sözcükten zarf-fiil kurar (çocukken). Emir kipinin birleşik zamanı yoktur."
+    ],
+    [
+     "Çatı",
+     "Nesne-yüklem ilişkisine göre geçişli, geçişsiz, oldurgan (geçişsizden geçişli: uyut-) ve ettirgen (geçişliden: yazdır-) çatılar vardır. Özne-yüklem ilişkisine göre etken, edilgen (işi yapan belli değil: kapı açıldı), dönüşlü (iş özneye döner: giyindi) ve işteş (karşılıklı ya da birlikte: bakıştılar) çatılar vardır. Çatıda son ek belirleyicidir."
+    ],
+    [
+     "Fiilimsiler",
+     "İsim-fiiller (-ma, -ış, -mak) ad, sıfat-fiiller (-an, -ası, -maz, -ar, -dık, -acak, -mış) sıfat, zarf-fiiller (-ıp, -arak, -madan, -ınca, -dıkça, -alı, -ken, -casına...) zarf görevi üstlenir. Fiilimsiler olumsuzluk ve çatı eki alabilir, kendi ögeleriyle öbek kurar; yargı bildirmez, ek fiil almadan yüklem olamaz."
+    ]
+   ],
+   "mustKnow": [
+    "Kip önce, kişi sonra gelir; 3. tekil kişide kişi eki genellikle yoktur.",
+    "Ek fiil fiil köküne doğrudan gelmez; ad soylu sözcüğe ya da kip eki almış fiile gelir.",
+    "Birleşik zamanın adı: ilk kip + ek fiilin biçimi (gelecekti: gelecek zamanın hikâyesi).",
+    "\"Olmak\" bir fiildir; \"değil, var, yok\" ise ad soyludur.",
+    "Dönüşlü-edilgen ayrımında \"kendini\" sınaması yapılır: Çocuk yıkandı (dönüşlü), çamaşırlar yıkandı (edilgen).",
+    "Edilgen eki almış fiil geçişsizdir; geçişsiz fiil edilgen yapılırsa öznesiz cümle oluşur (Buradan geçilmez).",
+    "\"-mış, -ar, -maz, -acak\" hem kip hem sıfat-fiil eki olabilir; yüklemse kip, adı niteliyorsa sıfat-fiildir.",
+    "Çalışmak, ulaşmak, yetişmek gibi fiiller \"-ış\" ekini taşısa da işteş değildir."
+   ],
+   "haps": [
+    {
+     "f": "Haber kipleri hangileridir?",
+     "b": "Görülen geçmiş (-dı), öğrenilen geçmiş (-mış), şimdiki (-yor), gelecek (-acak), geniş zaman (-r).",
+     "hot": true
+    },
+    {
+     "f": "Dilek kipleri hangileridir?",
+     "b": "Gereklilik (-malı), istek (-a), şart (-sa), emir.",
+     "hot": true
+    },
+    {
+     "f": "Soru eki \"-dı\" ve \"-sa\" kiplerinde nereye gelir?",
+     "b": "Kişi ekinden sonra: Geldin mi? Gelsen mi?"
+    },
+    {
+     "f": "Geniş zamanın 1. tekil olumsuzu nasıldır?",
+     "b": "gelmem (gelmezim değil); 1. çoğulda gelmeyiz."
+    },
+    {
+     "f": "Zaman kaymasına örnek veriniz.",
+     "b": "\"Yarın yola çıkıyoruz.\" (şimdiki zaman gelecek anlamında); \"Fatih şehri kuşatır.\" (geniş zaman geçmiş anlamında).",
+     "hot": true
+    },
+    {
+     "f": "Ek fiilin dört biçimi nedir?",
+     "b": "Geniş zaman (-dır), hikâye (-dı), rivayet (-mış), şart (-sa). Ayrıca -ken."
+    },
+    {
+     "f": "\"Gelseydi\" hangi birleşik zamandır?",
+     "b": "Şart kipinin hikâyesi."
+    },
+    {
+     "f": "Emir kipinin hangi kişisi yoktur?",
+     "b": "1. kişileri yoktur; bu boşluğu istek kipi doldurur (gideyim, gidelim)."
+    },
+    {
+     "f": "Oldurgan ile ettirgen farkı nedir?",
+     "b": "Oldurgan, geçişsiz fiili geçişli yapar (uyu- → uyut-); ettirgen, geçişli fiile yaptırma anlamı katar (yaz- → yazdır-).",
+     "hot": true
+    },
+    {
+     "f": "Edilgen ekin seçimi nasıl yapılır?",
+     "b": "Ünsüzle bitenlerde -ıl (yazıl-), ünlüyle bitenlerde -n (okun-), \"l\" ile bitenlerde -ın (bilin-)."
+    },
+    {
+     "f": "İşteşliğin iki anlamı nedir?",
+     "b": "Karşılıklılık (bakıştılar) ve birliktelik (kuşlar ötüştü)."
+    },
+    {
+     "f": "Kurallı birleşik fiiller hangileridir?",
+     "b": "Yeterlik -abil (olumsuzu -ama), tezlik -ıver, sürerlik -adur/-agel/-akal, yaklaşma -ayaz.",
+     "hot": true
+    },
+    {
+     "f": "İsim-fiil ekleri nelerdir?",
+     "b": "-ma, -me / -ış, -iş / -mak, -mek."
+    },
+    {
+     "f": "Sıfat-fiil ekleri nelerdir?",
+     "b": "-an, -ası, -maz, -ar, -dık, -acak, -mış."
+    },
+    {
+     "f": "\"-ma\" isim-fiil eki ile olumsuzluk eki nasıl ayrılır?",
+     "b": "Arkasından hâl, iyelik ya da çokluk eki geliyorsa isim-fiil (gelmeyi); kip, kişi ya da fiilimsi eki geliyorsa olumsuzluktur (gelmeyecek).",
+     "hot": true
+    },
+    {
+     "f": "\"-abil\" eki hangi anlamı da taşıyabilir?",
+     "b": "Olasılık: \"Akşam yağmur yağabilir.\""
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdaki cümlelerin hangisinin yüklemi oluş fiilidir?",
+     "o": [
+      "Çocuk annesini görünce güldü.",
+      "Bahçedeki yapraklar sonbaharda sarardı.",
+      "Usta, duvarı kireçle boyadı.",
+      "Yorgun adam koltukta uyudu.",
+      "Öğrenciler kitaplarını okudu."
+     ],
+     "a": 1,
+     "e": "\"Sararmak\" kendiliğinden, zamanla gerçekleşen ve başlangıcı ile bitişi belirsiz bir değişimi anlatır; oluş fiilidir. Gülmek ve uyumak durum, boyamak ve okumak iş fiilidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yüklem bir iş fiilidir?",
+     "o": [
+      "Bebek beşikte mışıl mışıl uyudu.",
+      "Kış gelince havalar soğudu.",
+      "Yaşlı adam bankta oturdu.",
+      "Çocuk yıllar içinde çok büyüdü.",
+      "Kardeşim eski mektupları yaktı."
+     ],
+     "a": 4,
+     "e": "\"Yakmak\" fiili nesne alabilir ve bir nesneyi etkiler (\"Onu yaktı\" denebilir); iş fiilidir. Uyumak ve oturmak durum; soğumak ve büyümek oluş fiilidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yüklem dilek kipiyle çekimlenmiştir?",
+     "o": [
+      "Annem her akşam kitap okur.",
+      "Kardeşim yeni bir bisiklet almış.",
+      "Bu raporu yarına kadar bitirmeliyiz.",
+      "Toplantı birazdan başlayacak.",
+      "Öğrenciler bahçede top oynuyor."
+     ],
+     "a": 2,
+     "e": "\"Bitirmeliyiz\" sözcüğünde gereklilik kipi eki \"-meli\" vardır; gereklilik bir dilek kipidir. Okur (geniş zaman), almış (öğrenilen geçmiş), başlayacak (gelecek zaman) ve oynuyor (şimdiki zaman) haber kipleridir.",
+     "l": 2
+    },
+    {
+     "q": "\"Annem her sabah erkenden kalkıp kahvaltı hazırlıyor.\" cümlesindeki yüklemle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Geniş zaman, şimdiki zaman anlamında kullanılmıştır.",
+      "Gelecek zaman, emir anlamında kullanılmıştır.",
+      "Birleşik zamanlı bir fiildir.",
+      "Şimdiki zaman, geniş zaman anlamında kullanılmıştır.",
+      "Dilek kipiyle çekimlenmiştir."
+     ],
+     "a": 3,
+     "e": "\"Hazırlıyor\" şimdiki zaman ekini taşır; ancak \"her sabah\" sözü bunun bir alışkanlık olduğunu gösterir. Alışkanlık bildirmek geniş zamanın görevidir; bu nedenle şimdiki zaman geniş zaman anlamında kullanılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde gelecek zaman eki emir anlamında kullanılmıştır?",
+     "o": [
+      "Haftaya Ankara'ya gideceğiz.",
+      "Bu kitabı hafta sonuna kadar okuyup bitireceksin.",
+      "Yarın hava güneşli olacakmış.",
+      "Kardeşim bu yıl okula başlayacak.",
+      "Bu yaz denize gireceğimizi sanıyordum."
+     ],
+     "a": 1,
+     "e": "Konuşan, karşısındakine bir görevi buyruk biçiminde vermektedir; \"bitireceksin\" sözü \"bitir\" anlamı taşır. Diğer cümlelerde gelecek zaman eki gerçekten gelecekte olacak bir eylemi bildirir ya da fiilimsi oluşturur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi rivayet birleşik zamanlıdır?",
+     "o": [
+      "Gelmişti",
+      "Gelirse",
+      "Gelmiş",
+      "Geliyordu",
+      "Gelecekmiş"
+     ],
+     "a": 4,
+     "e": "\"Gelecekmiş\" sözcüğünde gelecek zaman ekinden sonra ek fiilin rivayet biçimi \"-miş\" gelmiştir. Gelmişti (öğrenilen geçmişin hikâyesi), gelirse (geniş zamanın şartı), geliyordu (şimdiki zamanın hikâyesi) birleşik; \"gelmiş\" ise basit zamanlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde ek fiil, ad soylu bir sözcüğü yüklem yapmıştır?",
+     "o": [
+      "Kardeşim o gün çok erken kalkmıştı.",
+      "Bu haberi duysaydı çok sevinirdi.",
+      "Dedem gençliğinde iyi bir marangozmuş.",
+      "Sınav kolay olursa herkes geçer.",
+      "Biz geldiğimizde onlar yemek yiyordu."
+     ],
+     "a": 2,
+     "e": "\"Marangozmuş\" sözcüğünde \"marangoz\" adı ek fiilin rivayet biçimini alarak yüklem olmuştur. Kalkmıştı, duysaydı, sevinirdi, olursa ve yiyordu sözcüklerinde ek fiil, çekimli fiilleri birleşik zamanlı yapmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde ek fiil \"-ken\" biçimiyle kullanılmıştır?",
+     "o": [
+      "Öğrenciyken bu kütüphanede saatlerce çalışırdım.",
+      "Yolda yürürken eski bir arkadaşıma rastladım.",
+      "Ders çalışırken müzik dinlemeyi sever.",
+      "Kitap okurken uyuyakalmış.",
+      "Biz konuşurken o hiç ses çıkarmadı."
+     ],
+     "a": 0,
+     "e": "\"Öğrenciyken\" sözcüğünde \"-ken\", ad soylu \"öğrenci\" sözcüğüne ek fiil olarak gelmiş ve zarf-fiil oluşturmuştur (\"öğrenci iken\"). Diğer seçeneklerde \"-ken\", geniş zaman eki almış fiillere (yürür-ken, çalışır-ken) gelmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde soru ekinin yeri kişi ekine göre diğerlerinden farklıdır?",
+     "o": [
+      "Yarın bize gelecek misin?",
+      "Bu filmi izler misiniz?",
+      "Bu yemeği beğenir misin?",
+      "Ödevini dün bitirdin mi?",
+      "Bu konuyu anlatmalı mıyım?"
+     ],
+     "a": 3,
+     "e": "Görülen geçmiş zamanda iyelik kökenli kişi ekleri kullanılır ve soru eki kişi ekinden sonra gelir: bitirdin mi. Gelecek misin, izler misiniz, beğenir misin, anlatmalı mıyım sözcüklerinde kişi eki soru ekine eklenmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki fiillerden hangisi istek kipiyle çekimlenmiştir?",
+     "o": [
+      "Gidiyor",
+      "Gidelim",
+      "Gitmeli",
+      "Gitsin",
+      "Gitse"
+     ],
+     "a": 1,
+     "e": "\"Gidelim\" sözcüğünde istek kipi eki \"-e\" ve 1. çoğul kişi eki vardır. \"Gidiyor\" şimdiki zaman, \"gitmeli\" gereklilik, \"gitsin\" emir, \"gitse\" şart kipidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde şart kipi dilek anlamında kullanılmıştır?",
+     "o": [
+      "Erken gelirsen sinemaya gideriz.",
+      "Çok çalışırsan bu sınavı kazanırsın.",
+      "Hava güzel olursa pikniğe gideriz.",
+      "Bu ilacı içersen iyileşirsin.",
+      "Keşke bu yaz biraz daha uzun sürse."
+     ],
+     "a": 4,
+     "e": "\"Sürse\" sözcüğündeki \"-se\" fiil köküne doğrudan gelmiş ve \"keşke\" ile birlikte gerçekleşmesi istenen bir durumu anlatmıştır; dilek-şart kipidir. Diğer cümlelerde \"-sa\" geniş zaman ekinden sonra gelerek koşul bildirmiştir.",
+     "l": 3
+    },
+    {
+     "q": "\"Gelmem\" sözcüğü aşağıdaki cümlelerin hangisinde geniş zamanın olumsuzu olarak kullanılmıştır?",
+     "o": [
+      "Toplantıya gelmem gerekiyordu.",
+      "Gelmemi istediğini biliyorum.",
+      "Bu davete kesinlikle gelmem.",
+      "Benim buraya gelmem kolay olmadı.",
+      "Gelmemin nedenini sordu."
+     ],
+     "a": 2,
+     "e": "\"Bu davete kesinlikle gelmem.\" cümlesinde \"gelmem\" yüklemdir ve geniş zamanın 1. tekil olumsuz çekimidir (\"gelmezim\" yerine). Diğer cümlelerde \"-me\" isim-fiil eki, \"-m\" ise iyelik ekidir; sözcük özne ya da nesne görevindedir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yeterlik bildiren kurallı birleşik fiil olumsuz kullanılmıştır?",
+     "o": [
+      "Bu ağır kutuyu tek başına kaldıramadı.",
+      "Kardeşim bu soruyu kolayca çözebildi.",
+      "Kapıyı açıverdi.",
+      "Haberi duyunca bakakaldı.",
+      "Az kalsın merdivenden düşeyazdı."
+     ],
+     "a": 0,
+     "e": "\"Kaldıramadı\" sözcüğünde yeterliğin olumsuzu \"-ama\" vardır (\"kaldıramamak\"). \"Çözebildi\" yeterliğin olumlusu, \"açıverdi\" tezlik, \"bakakaldı\" sürerlik, \"düşeyazdı\" yaklaşma fiilidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"-abil\" eki olasılık anlamı katmıştır?",
+     "o": [
+      "Bu ağır yükü tek başına taşıyabilir.",
+      "Artık kendi yemeğini yapabiliyor.",
+      "Kardeşim iki dil konuşabilir.",
+      "Bu akşam kar yağabilir.",
+      "Bu soruyu herkes çözebilir."
+     ],
+     "a": 3,
+     "e": "Kar yağması bir yeteneğe bağlı değildir; \"yağabilir\" sözcüğü olasılık bildirir. Diğer cümlelerde \"-abil\" bir kişinin bir işi yapma gücünü, yani yeterliği anlatır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yüklem edilgen çatılıdır?",
+     "o": [
+      "Çocuk aynanın karşısında taranıyor.",
+      "Yeni köprü geçen ay hizmete açıldı.",
+      "Arkadaşlar uzun süre kucaklaştı.",
+      "Annesi bebeği uyuttu.",
+      "Kız hızla giyindi."
+     ],
+     "a": 1,
+     "e": "\"Açıldı\" fiilinde işi yapan belli değildir; köprü kendi kendini açmamıştır, sözde öznedir. \"Taranıyor\" ve \"giyindi\" dönüşlü, \"kucaklaştı\" işteş, \"uyuttu\" etken ve oldurgandır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yüklem dönüşlü çatılıdır?",
+     "o": [
+      "Bütün kapılar dün boyandı.",
+      "Mektuplar postaya verildi.",
+      "Bu kitap çok okundu.",
+      "Sorunlar zamanla çözüldü.",
+      "Kardeşim düğün için özenle süslendi."
+     ],
+     "a": 4,
+     "e": "\"Süslendi\" fiilinde özne işi kendi üzerine yapmıştır (\"kendini süsledi\"). Boyandı, verildi, okundu ve çözüldü fiillerinde işi yapan belli değildir; bunlar edilgendir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yüklem \"-ış\" ekini taşıdığı hâlde işteş değildir?",
+     "o": [
+      "İki eski dost yıllar sonra kucaklaştı.",
+      "Çocuklar bahçede koşuştu.",
+      "Bütün gece sınava çalıştı.",
+      "Kuşlar sabah erkenden ötüştü.",
+      "Gözleri karşılaşınca gülüştüler."
+     ],
+     "a": 2,
+     "e": "\"Çalışmak\" fiilinde \"-ış\" eki işlevini yitirmiştir; fiil tek bir özneyle kullanılır ve karşılıklılık ya da birliktelik anlatmaz. Diğer fiiller karşılıklı ya da birlikte yapılan eylemleri anlatır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki fiillerden hangisi oldurgandır?",
+     "o": [
+      "Güldürmek",
+      "Yazdırmak",
+      "Okutmak",
+      "Kestirmek",
+      "Boyatmak"
+     ],
+     "a": 0,
+     "e": "\"Gülmek\" geçişsizdir; \"-dür\" eki onu geçişli yapmıştır, bu yüzden \"güldürmek\" oldurgandır. Yazmak, okumak, kesmek ve boyamak zaten geçişlidir; bunlara gelen ekler ettirgenlik bildirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Eski fabrika binası belediye tarafından yıktırıldı.\" cümlesindeki yüklemin çatısıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Etken ve geçişlidir.",
+      "Dönüşlü ve geçişsizdir.",
+      "İşteş ve geçişsizdir.",
+      "Edilgen ve geçişsizdir.",
+      "Edilgen ve ettirgendir."
+     ],
+     "a": 3,
+     "e": "\"Yıktırıldı\" sözcüğü yık- + -tır (ettirgen) + -ıl (edilgen) biçimindedir. Çatıda son ek belirleyicidir; edilgen ekini almış fiil artık nesne alamaz. Bu nedenle fiil edilgen ve geçişsizdir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisi öznesiz cümledir?",
+     "o": [
+      "Kapı sessizce açıldı.",
+      "Bu yoldan geceleri geçilmez.",
+      "Mektuplar dün gönderildi.",
+      "Bütün sorular cevaplandı.",
+      "Yeni kurallar açıklandı."
+     ],
+     "a": 1,
+     "e": "\"Geçmek\" geçişsiz bir fiildir; edilgen yapıldığında sözde özne de bulunamaz ve cümle öznesiz olur. Diğer cümlelerde edilgen yüklemin sözde öznesi vardır (kapı, mektuplar, sorular, kurallar).",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi isim-fiildir?",
+     "o": [
+      "Koşan",
+      "Gelince",
+      "Bakarak",
+      "Okunası",
+      "Yüzmek"
+     ],
+     "a": 4,
+     "e": "\"Yüzmek\" sözcüğü \"-mek\" isim-fiil ekini almıştır. Koşan ve okunası sıfat-fiil, gelince ve bakarak zarf-fiildir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde sıfat-fiil vardır?",
+     "o": [
+      "Sabah erken kalkmayı sever.",
+      "Eve gelince hemen uyudu.",
+      "Kırılan bardağın parçalarını topladı.",
+      "Koşarak otobüse yetişti.",
+      "Onun gülüşü çok içtendi."
+     ],
+     "a": 2,
+     "e": "\"Kırılan\" sözcüğü \"-an\" sıfat-fiil ekiyle \"bardak\" adını nitelemektedir. \"Kalkmayı\" ve \"gülüşü\" isim-fiil, \"gelince\" ve \"koşarak\" zarf-fiildir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde zarf-fiil yoktur?",
+     "o": [
+      "Yazdığı mektubu postaya verdi.",
+      "Kapıyı kapatıp çıktı.",
+      "Durmadan konuşuyordu.",
+      "Okudukça yeni şeyler öğreniyordu.",
+      "Buraya taşınalı iki yıl oldu."
+     ],
+     "a": 0,
+     "e": "\"Yazdığı\" sözcüğü \"-dığı\" ekiyle \"mektubu\" sözcüğünü nitelediği için sıfat-fiildir; cümlede zarf-fiil yoktur. Kapatıp (-ıp), durmadan (-madan), okudukça (-dıkça) ve taşınalı (-alı) zarf-fiildir.",
+     "l": 2
+    },
+    {
+     "q": "\"Yıllardır beklediği haberi alınca sevinçten ağlamaya başladı.\" cümlesinde hangi fiilimsi türleri vardır?",
+     "o": [
+      "Yalnızca zarf-fiil",
+      "Sıfat-fiil ve zarf-fiil",
+      "İsim-fiil ve zarf-fiil",
+      "Sıfat-fiil, zarf-fiil ve isim-fiil",
+      "Yalnızca sıfat-fiil"
+     ],
+     "a": 3,
+     "e": "\"Beklediği\" (-dik + iyelik; \"haberi\" niteler) sıfat-fiil, \"alınca\" (-ınca) zarf-fiil, \"ağlamaya\" (-ma + yönelme) isim-fiildir. \"Başladı\" çekimli fiildir. Üç fiilimsi türü de vardır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük fiilimsi değildir? (altı çizili sözcükler tırnak içindedir)",
+     "o": [
+      "Suyu \"dondurmak\" için buzluğa koydu.",
+      "Tatlı olarak \"dondurma\" yedik.",
+      "\"Yazdığı\" şiiri herkese okudu.",
+      "\"Gülerek\" içeri girdi.",
+      "\"Koşan\" çocuklar düştü."
+     ],
+     "a": 1,
+     "e": "\"Dondurma\" burada bir yiyeceğin adıdır; eylem anlamı kalmamış, kalıcı ad olmuştur. Bu yüzden fiilimsi sayılmaz. Diğer seçeneklerdeki sözcükler eylem anlamını korumaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"-mış\" eki sıfat-fiil eki olarak kullanılmıştır?",
+     "o": [
+      "Kardeşim bu yıl çok büyümüş.",
+      "Komşular tatile gitmiş.",
+      "Toplantı ertelenmiş.",
+      "Çiçekler açmış.",
+      "Kurumuş yapraklar rüzgârla savruldu."
+     ],
+     "a": 4,
+     "e": "\"Kurumuş\" sözcüğü \"yapraklar\" adını nitelemektedir; sıfat-fiildir. Diğer seçeneklerde \"-mış\" ekli sözcükler yüklemdir ve ek öğrenilen geçmiş zaman kip ekidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"-ma\" eki olumsuzluk eki olarak kullanılmıştır?",
+     "o": [
+      "Kitap okumayı çok severim.",
+      "Erken yatmanın faydaları vardır.",
+      "Bu konuyu kimseye anlatmayacağım.",
+      "Bu yemeğin pişirilmesi uzun sürdü.",
+      "Onun gelmesini bekliyoruz."
+     ],
+     "a": 2,
+     "e": "\"Anlatmayacağım\" sözcüğünde \"-ma\" ekinden sonra gelecek zaman kip eki gelmiştir; ek olumsuzluk bildirir. Diğer sözcüklerde \"-ma\" ekinden sonra hâl ya da iyelik eki gelmiştir; ek isim-fiil ekidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinin yüklemi bir fiilimsiye ek fiil getirilerek oluşturulmuştur?",
+     "o": [
+      "Tek isteği bu yaz denizi görmekti.",
+      "Kitap okumayı alışkanlık edindi.",
+      "Yürümekten çok hoşlanırdı.",
+      "Koşarak eve geldi.",
+      "Gelmesini sabırsızlıkla bekliyordu."
+     ],
+     "a": 0,
+     "e": "\"Görmekti\" sözcüğünde \"-mek\" isim-fiil ekinden sonra ek fiilin hikâye biçimi gelmiştir; fiilimsi yüklem olmuştur. Diğer cümlelerde yüklem çekimli fiildir (edindi, hoşlanırdı, geldi, bekliyordu).",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki birleşik zamanlı fiillerden hangisi şart kipinin hikâyesidir?",
+     "o": [
+      "Biliyordum",
+      "Bilirdim",
+      "Bilmeliydim",
+      "Bilseydim",
+      "Bilecektim"
+     ],
+     "a": 3,
+     "e": "\"Bilseydim\" sözcüğünde şart kipi eki \"-se\"den sonra ek fiilin hikâye biçimi gelmiştir. Biliyordum şimdiki zamanın, bilirdim geniş zamanın, bilmeliydim gerekliliğin, bilecektim gelecek zamanın hikâyesidir.",
+     "l": 2
+    },
+    {
+     "q": "Ek fiilin olumsuzu hangi sözcükle yapılır?",
+     "o": [
+      "Yok",
+      "Değil",
+      "Hayır",
+      "Ne",
+      "Asla"
+     ],
+     "a": 1,
+     "e": "Ad soylu yüklemler ek fiille kurulur ve bu yüklemlerin olumsuzu \"değil\" sözcüğüyle yapılır: \"Bu iş kolay değil.\" \"Yok\" ise \"var\" sözcüğünün karşıtıdır ve ek fiilin olumsuzu değildir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"-dır\" eki kesinlik ya da tahmin anlamı katmıştır?",
+     "o": [
+      "Bu şehrin en güzel yeri sahildir.",
+      "Onun en büyük özelliği dürüstlüktür.",
+      "Kardeşimin en sevdiği renk mavidir.",
+      "Bu soru çok kolaydır.",
+      "Şimdiye kadar eve varmışlardır."
+     ],
+     "a": 4,
+     "e": "\"Varmışlardır\" sözcüğünde \"-dır\" eki çekimli bir fiile gelmiş ve tahmin anlamı katmıştır; cümle yine fiil cümlesidir. Diğer seçeneklerde \"-dır\" ad soylu sözcükleri yüklem yapan ek fiildir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki fiillerden hangisinde ettirgen çatı eki üst üste kullanılmıştır?",
+     "o": [
+      "Yazıldı",
+      "Yazıştılar",
+      "Yazdırttı",
+      "Yazdı",
+      "Yazdırdı"
+     ],
+     "a": 2,
+     "e": "\"Yazdırttı\" sözcüğünde \"-dır\" ve \"-t\" ettirgen ekleri üst üste gelmiştir; iş bir başkasına, onun aracılığıyla da bir diğerine yaptırılmıştır. Yazdırdı tek ettirgen ek, yazıldı edilgen, yazıştılar işteş eki taşır; yazdı ise çatı eki almamıştır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde fiil geçişli olduğu hâlde cümlede nesne bulunmamaktadır?",
+     "o": [
+      "Bütün gün odasında okudu.",
+      "Akşam erkenden uyudu.",
+      "Yorgunluktan koltukta oturdu.",
+      "Çocuk annesini görünce güldü.",
+      "Sabah çok erken kalktı."
+     ],
+     "a": 0,
+     "e": "\"Okumak\" geçişli bir fiildir; ancak bu cümlede nesne kullanılmamıştır. Geçişlilik, cümlede nesne bulunmasına değil, fiilin nesne alabilmesine bağlıdır. Uyumak, oturmak, gülmek ve kalkmak geçişsizdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Okutulacakmış\" sözcüğüyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Ettirgen çatı eki almıştır.",
+      "Edilgen çatı eki almıştır.",
+      "Rivayet birleşik zamanlıdır.",
+      "Dilek kipiyle çekimlenmiştir.",
+      "Gelecek zaman eki almıştır."
+     ],
+     "a": 3,
+     "e": "Sözcük oku- + -t (ettirgen) + -ul (edilgen) + -acak (gelecek zaman) + -mış (ek fiil, rivayet) biçimindedir. Gelecek zaman bir haber kipidir; sözcük dilek kipiyle çekimlenmemiştir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde iyelik eki almış bir sıfat-fiil vardır?",
+     "o": [
+      "Koşan atlar ahırdan çıktı.",
+      "Gideceğimiz yer çok uzaktı.",
+      "Görülesi bir manzaraydı.",
+      "Akar su gibi akıp gidiyordu.",
+      "Kırık camı değiştirdik."
+     ],
+     "a": 1,
+     "e": "\"Gideceğimiz\" sözcüğünde \"-ecek\" sıfat-fiil ekinden sonra 1. çoğul iyelik eki gelmiştir; bu ek eylemi kimin yaptığını gösterir. Koşan, görülesi ve akar iyelik eki almamış sıfat-fiillerdir; \"kırık\" ise kalıcı bir sıfattır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde zarf-fiil \"hemen ardından\" anlamı katmıştır?",
+     "o": [
+      "Ders çalışırken müzik dinler.",
+      "Yürüyerek okula gitti.",
+      "Kimseye sormadan karar verdi.",
+      "Buraya geleli üç gün oldu.",
+      "Eve girer girmez annesine sarıldı."
+     ],
+     "a": 4,
+     "e": "\"Girer girmez\" kalıbı, bir eylemin öteki eylemin hemen ardından gerçekleştiğini anlatır. \"-ken\" eş zamanlılık, \"-erek\" durum, \"-madan\" olumsuz durum, \"-eli\" başlangıç bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde yüklem emir kipiyle çekimlenmiştir?",
+     "o": [
+      "Biraz dinlenelim.",
+      "Keşke biz de gitsek.",
+      "Öğrenciler sıraya girsin.",
+      "Herkes kurallara uymalı.",
+      "Yarın erken kalkarız."
+     ],
+     "a": 2,
+     "e": "\"Girsin\" sözcüğü emir kipinin 3. tekil kişisidir. \"Dinlenelim\" istek, \"gitsek\" şart, \"uymalı\" gereklilik kipidir; \"kalkarız\" ise geniş zaman, yani haber kipidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde görülen geçmiş zaman eki gelecek zaman anlamında kullanılmıştır?",
+     "o": [
+      "Bu tembellikle sen bu yıl sınıfta kaldın!",
+      "Dün akşam erken yattım.",
+      "Geçen yıl Kapadokya'ya gittik.",
+      "Sabah kahvaltıda yumurta yedim.",
+      "Bu kitabı geçen ay okudum."
+     ],
+     "a": 0,
+     "e": "Konuşan, henüz olmamış bir olayı kesinleşmiş gibi anlatmak için görülen geçmiş zaman ekini kullanmıştır; \"sınıfta kaldın\" sözü \"sınıfta kalacaksın\" anlamındadır. Diğer cümlelerde geçmiş zaman eki gerçek geçmişi bildirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Toplantıya katılan herkes, alınan kararları onaylayarak salondan ayrıldı.\" cümlesinde kaç sıfat-fiil vardır?",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 2,
+     "e": "\"Katılan\" (herkes) ve \"alınan\" (kararları) sözcükleri adları nitelediği için sıfat-fiildir. \"Onaylayarak\" sözcüğü \"-arak\" ekiyle eylemin nasıl yapıldığını bildiren zarf-fiildir; \"ayrıldı\" ise çekimli fiildir. Cümlede iki sıfat-fiil vardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"-r, -ar\" eki sıfat-fiil eki olarak kullanılmıştır?",
+     "o": [
+      "Kardeşim her gün kitap okur.",
+      "Çalar saatin sesiyle uyandı.",
+      "Bu saatte otobüs gelmez.",
+      "Akşamları parkta yürürüz.",
+      "Bu çiçek bol su ister."
+     ],
+     "a": 1,
+     "e": "\"Çalar saat\" öbeğinde \"çalar\" sözcüğü \"saat\" adını nitelemektedir; ek sıfat-fiil ekidir. Diğer cümlelerde \"-r, -ar, -maz\" ekleri yüklemde kullanılmış geniş zaman kip ekleridir.",
+     "l": 2
+    },
+    {
+     "q": "\"Kardeşim, ödevini bitirdikten sonra arkadaşlarıyla buluşmak için evden çıkmıştı.\" cümlesindeki yüklemle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Görülen geçmiş zamanla çekimlenmiştir.",
+      "Rivayet birleşik zamanlıdır.",
+      "Dilek kipiyle çekimlenmiştir.",
+      "Edilgen çatılıdır.",
+      "Öğrenilen geçmiş zamanın hikâyesiyle çekimlenmiştir."
+     ],
+     "a": 4,
+     "e": "\"Çıkmıştı\" sözcüğünde öğrenilen geçmiş zaman eki \"-mış\"tan sonra ek fiilin hikâye biçimi \"-tı\" gelmiştir; bu, öğrenilen geçmiş zamanın hikâyesidir. Fiil etken çatılıdır ve haber kipiyle çekimlenmiştir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "sozel_mantik",
+   "title": "Sözel Mantık",
+   "minutes": 14,
+   "kaynak": "ÖSYM KPSS Genel Yetenek Türkçe testi kapsamı; önermeler mantığının temel çıkarım kuralları (özgün senaryolar)",
+   "summary": [
+    [
+     "Soru yapısı ve soru kökleri",
+     "Sözel mantık sorusu senaryo, koşullar, soru kökü ve gerektiğinde yalnızca o soruya ait ek bilgiden oluşur. \"Kesinlikle doğrudur\" her olası durumda doğru olanı, \"olabilir\" en az bir durumda doğru olanı, \"olamaz\" hiçbir durumda gerçekleşmeyeni ister. \"Hangisi bilinirse\" sorusunda durumdan duruma değişen bilgi aranır."
+    ],
+    [
+     "Mantık dili",
+     "\"Veya\" en az birinin, \"ya ... ya da\" yalnızca birinin gerçekleşmesini bildirir. \"A, B'den önce\" ardışıklık bildirmez; \"hemen önce\" ve \"yan yana\" ardışıklık bildirir. \"En az\" alt sınır, \"en fazla\" üst sınır koyar; \"yalnızca\" bütün diğer seçenekleri dışarıda bırakır."
+    ],
+    [
+     "Koşullu önermeler",
+     "\"P ise Q\" önermesinden yalnızca kendisi ve ters-karşıtı (Q değilse P değil) kesin olarak çıkar. Tersine çevirmek (Q ise P) ve iki tarafı olumsuzlamak (P değilse Q değil) geçersizdir. \"Yalnızca Q ise P\" ve \"Q olmadan P olmaz\" kalıpları P → Q anlamındadır. P → Q ve Q → R ise P → R sonucu çıkar."
+    ],
+    [
+     "Tablo kurma ve dallandırma",
+     "Sıralamada numaralı kutular, eşleştirmede çapraz tablo (✓/✗), gruplamada kapasiteli sütunlar, takvimde gün çizelgesi kullanılır. Önce kesin bilgiler yerleştirilir, sonra ardışık bloklar ve sınırlar işlenir; belirsizlik kalırsa Durum 1, Durum 2 biçiminde dallanılır ve çelişen durum elenir."
+    ],
+    [
+     "Sayısal dağılım",
+     "Farklı ve en az belirli değerde sayılar verildiğinde en küçük ya da en büyük toplamı hesaplamak olasılıkları hızla daraltır. Örneğin dört farklı sayının her biri en az 2 ise toplam en az 14'tür; toplam 14 verilmişse sayılar 2, 3, 4 ve 5 olmak zorundadır."
+    ]
+   ],
+   "mustKnow": [
+    "Önce bütün olası durumları bulun, sonra seçenekleri bu durumlarla sınayın.",
+    "Ek bilgi yalnızca kendi sorusunda geçerlidir; sonraki soruda ana tabloya dönün.",
+    "\"Önce\" ile \"hemen önce\" farklıdır; ardışık ilişkileri blok olarak gösterin.",
+    "Koşullu önermede yalnızca ters-karşıt geçerlidir: P → Q ise Q değil → P değil.",
+    "Koşulları kısıtlayıcılık sırasıyla kullanın: kesin yer → blok → zincir → dallanma.",
+    "\"Olabilir\" sorusunda tek bir uygun durum bulmak yeterlidir; \"olamaz\" sorusunda seçeneği yerleştirip çelişki arayın.",
+    "Her koşulu kullandığınızı kontrol edin; kullanılmamış koşul, eksik ya da hatalı çözümün işaretidir."
+   ],
+   "haps": [
+    {
+     "f": "\"Kesinlikle doğrudur\" ne demektir?",
+     "b": "Bütün olası durumlarda doğru olan; tek karşı örnek seçeneği eler.",
+     "hot": true
+    },
+    {
+     "f": "\"Olabilir\" ne demektir?",
+     "b": "En az bir olası durumda gerçekleşen.",
+     "hot": true
+    },
+    {
+     "f": "\"Hangisi bilinirse kesin belirlenir\" sorusu nasıl çözülür?",
+     "b": "Durumdan duruma değişen değişken bulunur; her durumda aynı olan bilgi belirsizliği gidermez."
+    },
+    {
+     "f": "\"P ise Q\" önermesinin geçerli dönüşümü nedir?",
+     "b": "Ters-karşıt: Q değilse P değil.",
+     "hot": true
+    },
+    {
+     "f": "\"Yağmur yağarsa maç ertelenir.\" Maç ertelendi; yağmur yağmış mıdır?",
+     "b": "Kesin değildir; önermeyi tersine çevirmek geçersizdir."
+    },
+    {
+     "f": "\"Yalnızca üyeler girebilir.\" ne anlama gelir?",
+     "b": "Giren herkes üyedir (Girdi → Üye). Her üyenin girdiği anlamına gelmez."
+    },
+    {
+     "f": "\"Veya\" ile \"ya ... ya da\" farkı nedir?",
+     "b": "\"Veya\" en az birini (ikisi de olabilir), \"ya ... ya da\" yalnızca birini bildirir."
+    },
+    {
+     "f": "\"A, B'den önce\" ile \"A, B'nin hemen önünde\" farkı nedir?",
+     "b": "İlki arada başkaları olabileceğini, ikincisi ardışıklığı bildirir."
+    },
+    {
+     "f": "\"Bütün öğrenciler geldi.\" önermesinin değili nedir?",
+     "b": "En az bir öğrenci gelmedi."
+    },
+    {
+     "f": "Ek bilgili sorularda en sık hata nedir?",
+     "b": "Ek bilgiyi sonraki sorulara taşımak.",
+     "hot": true
+    },
+    {
+     "f": "Gruplama sorularındaki en etkili araç nedir?",
+     "b": "Kapasite sınırı: birlikte olması gereken ikili yalnızca en az iki boş yeri olan gruba girebilir."
+    },
+    {
+     "f": "\"En az iki\" ve \"en fazla iki\" nasıl yorumlanır?",
+     "b": "En az iki: 2 ya da daha fazla. En fazla iki: 0, 1 ya da 2."
+    },
+    {
+     "f": "Zincirleme çıkarım nedir?",
+     "b": "P → Q ve Q → R ise P → R; ters-karşıtı R değil → P değil."
+    },
+    {
+     "f": "Dallanma ne zaman yapılır?",
+     "b": "Kesin yerleşim yapılamadığında en kısıtlayıcı değişkenin olası konumları Durum 1, Durum 2 olarak ayrılır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Arda, Bora, Cansu, Duru, Efe ve Gizem'in katıldığı bir koşu yarışında herkes farklı bir sırada bitirmiştir. Yarışla ilgili şunlar bilinmektedir:\n- Cansu yarışı Arda'nın hemen arkasından bitirmiştir.\n- Bora ilk üç sırada yer almamıştır.\n- Gizem, Duru'dan önce bitirmiştir.\n- Efe ikinci olmuştur.\n- Duru sonuncu olmamıştır.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Bora sonuncu olmuştur.",
+      "Gizem yarışı birinci bitirmiştir.",
+      "Duru üçüncü olmuştur.",
+      "Arda üçüncü olmuştur.",
+      "Cansu dördüncü olmuştur."
+     ],
+     "a": 1,
+     "e": "Olası sıralamalar üçtür: (1) Gizem, Efe, Arda, Cansu, Duru, Bora; (2) Gizem, Efe, Duru, Arda, Cansu, Bora; (3) Gizem, Efe, Duru, Bora, Arda, Cansu. Efe ikinci olduğundan ve Gizem Duru'dan önce bitirdiğinden birinci sıraya ne Duru ne de Arda-Cansu ikilisi girebilir; Bora da ilk üçte olamaz. Üç sıralamanın hepsinde Gizem birincidir. Bora üçüncü sıralamada dördüncü, Duru birinci sıralamada beşinci olduğundan bu yargılar kesin değildir; Arda üçüncülüğü ve Cansu dördüncülüğü yalnızca birinci sıralamada gerçekleşir.",
+     "l": 2
+    },
+    {
+     "q": "Arda, Bora, Cansu, Duru, Efe ve Gizem'in katıldığı bir koşu yarışında herkes farklı bir sırada bitirmiştir. Yarışla ilgili şunlar bilinmektedir:\n- Cansu yarışı Arda'nın hemen arkasından bitirmiştir.\n- Bora ilk üç sırada yer almamıştır.\n- Gizem, Duru'dan önce bitirmiştir.\n- Efe ikinci olmuştur.\n- Duru sonuncu olmamıştır.\nBuna göre aşağıdakilerden hangisi kesinlikle yanlıştır?",
+     "o": [
+      "Arda dördüncü olmuştur.",
+      "Duru beşinci olmuştur.",
+      "Cansu altıncı olmuştur.",
+      "Bora dördüncü olmuştur.",
+      "Bora beşinci olmuştur."
+     ],
+     "a": 4,
+     "e": "Olası sıralamalar üçtür: (1) Gizem, Efe, Arda, Cansu, Duru, Bora; (2) Gizem, Efe, Duru, Arda, Cansu, Bora; (3) Gizem, Efe, Duru, Bora, Arda, Cansu. Efe ikinci olduğundan ve Gizem Duru'dan önce bitirdiğinden birinci sıraya ne Duru ne de Arda-Cansu ikilisi girebilir; Bora da ilk üçte olamaz. Bora bu sıralamalarda yalnızca altıncı ya da dördüncü olabilir; hiçbir durumda beşinci değildir. Arda dördüncülüğü ikinci, Duru beşinciliği birinci, Cansu altıncılığı ve Bora dördüncülüğü üçüncü sıralamada gerçekleşir.",
+     "l": 2
+    },
+    {
+     "q": "Arda, Bora, Cansu, Duru, Efe ve Gizem'in katıldığı bir koşu yarışında herkes farklı bir sırada bitirmiştir. Yarışla ilgili şunlar bilinmektedir:\n- Cansu yarışı Arda'nın hemen arkasından bitirmiştir.\n- Bora ilk üç sırada yer almamıştır.\n- Gizem, Duru'dan önce bitirmiştir.\n- Efe ikinci olmuştur.\n- Duru sonuncu olmamıştır.\nBora'nın dördüncü olduğu biliniyorsa Cansu kaçıncı olmuştur?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 4,
+     "e": "Bora dördüncü ise kalan 3, 5 ve 6. sıralara Arda, Cansu ve Duru yerleşir. Arda-Cansu ikilisi art arda olmalıdır; 3. sıra ile 5. sıra art arda olmadığından ikili 5 ve 6. sıralara girer. Duru üçüncü, Arda beşinci, Cansu altıncıdır.",
+     "l": 3
+    },
+    {
+     "q": "Arda, Bora, Cansu, Duru, Efe ve Gizem'in katıldığı bir koşu yarışında herkes farklı bir sırada bitirmiştir. Yarışla ilgili şunlar bilinmektedir:\n- Cansu yarışı Arda'nın hemen arkasından bitirmiştir.\n- Bora ilk üç sırada yer almamıştır.\n- Gizem, Duru'dan önce bitirmiştir.\n- Efe ikinci olmuştur.\n- Duru sonuncu olmamıştır.\nBu bilgilere uyan kaç farklı bitiriş sıralaması vardır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "Olası sıralamalar üçtür: (1) Gizem, Efe, Arda, Cansu, Duru, Bora; (2) Gizem, Efe, Duru, Arda, Cansu, Bora; (3) Gizem, Efe, Duru, Bora, Arda, Cansu. Efe ikinci olduğundan ve Gizem Duru'dan önce bitirdiğinden birinci sıraya ne Duru ne de Arda-Cansu ikilisi girebilir; Bora da ilk üçte olamaz. Bu üç sıralamanın her biri bütün koşulları sağlar; başka bir sıralama mümkün değildir.",
+     "l": 2
+    },
+    {
+     "q": "Hakan, İrem, Kemal ve Lale adlı dört öğretmen; Matematik, Fizik, Kimya ve Biyoloji derslerinden farklı birini, Pazartesi, Salı, Çarşamba ve Perşembe günlerinden farklı birinde vermektedir.\n- Fizik dersi Pazartesi günü verilmektedir.\n- İrem, Fizik ve Kimya derslerini vermemektedir.\n- Kemal'in dersi Pazartesi ve Perşembe günleri değildir.\n- Lale Biyoloji dersini vermektedir.\n- Matematik dersi, Lale'nin dersinden sonraki bir gündedir.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Kemal dersini Salı günü vermektedir.",
+      "Lale dersini Çarşamba günü vermektedir.",
+      "Hakan Kimya dersini vermektedir.",
+      "İrem dersini Perşembe günü vermektedir.",
+      "Kemal Matematik dersini vermektedir."
+     ],
+     "a": 3,
+     "e": "Lale Biyoloji'yi verdiği ve İrem Fizik ile Kimya'yı vermediği için İrem Matematik öğretmenidir. Fizik Pazartesi verildiğine ve Kemal Pazartesi ders vermediğine göre Fizik'i Hakan verir; Kemal'e Kimya kalır. Kalan Salı, Çarşamba ve Perşembe günlerinde Kemal Perşembe'ye giremez; Matematik (İrem) Lale'den sonra olmalıdır. İrem Çarşamba olsaydı Lale Salı, Kemal Perşembe olurdu; bu yasaktır. Öyleyse İrem Perşembe, Kemal ile Lale ise Salı ve Çarşamba'dadır (iki durum). Her iki durumda da İrem Perşembe günü ders verir. Kemal ve Lale'nin günleri iki durumda yer değiştirdiği için kesin değildir; Hakan Fizik, Kemal Kimya öğretmeni olduğundan son iki yargı yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Hakan, İrem, Kemal ve Lale adlı dört öğretmen; Matematik, Fizik, Kimya ve Biyoloji derslerinden farklı birini, Pazartesi, Salı, Çarşamba ve Perşembe günlerinden farklı birinde vermektedir.\n- Fizik dersi Pazartesi günü verilmektedir.\n- İrem, Fizik ve Kimya derslerini vermemektedir.\n- Kemal'in dersi Pazartesi ve Perşembe günleri değildir.\n- Lale Biyoloji dersini vermektedir.\n- Matematik dersi, Lale'nin dersinden sonraki bir gündedir.\nAşağıdakilerden hangisi bilinirse bütün öğretmenlerin dersleri ve günleri kesin olarak belirlenir?",
+     "o": [
+      "Hakan'ın hangi dersi verdiği",
+      "Kemal'in dersini hangi gün verdiği",
+      "İrem'in dersini hangi gün verdiği",
+      "Matematik dersini kimin verdiği",
+      "Fizik dersinin hangi gün verildiği"
+     ],
+     "a": 1,
+     "e": "Lale Biyoloji'yi verdiği ve İrem Fizik ile Kimya'yı vermediği için İrem Matematik öğretmenidir. Fizik Pazartesi verildiğine ve Kemal Pazartesi ders vermediğine göre Fizik'i Hakan verir; Kemal'e Kimya kalır. Kalan Salı, Çarşamba ve Perşembe günlerinde Kemal Perşembe'ye giremez; Matematik (İrem) Lale'den sonra olmalıdır. İrem Çarşamba olsaydı Lale Salı, Kemal Perşembe olurdu; bu yasaktır. Öyleyse İrem Perşembe, Kemal ile Lale ise Salı ve Çarşamba'dadır (iki durum). Belirsizlik yalnızca Kemal ile Lale'nin Salı ve Çarşamba günleri arasındaki dağılımındadır. Kemal'in günü bilinirse Lale'nin günü de kesinleşir. Hakan'ın dersi, İrem'in günü, Matematik öğretmeni ve Fizik'in günü zaten her iki durumda aynıdır; bunları bilmek belirsizliği gidermez.",
+     "l": 3
+    },
+    {
+     "q": "Hakan, İrem, Kemal ve Lale adlı dört öğretmen; Matematik, Fizik, Kimya ve Biyoloji derslerinden farklı birini, Pazartesi, Salı, Çarşamba ve Perşembe günlerinden farklı birinde vermektedir.\n- Fizik dersi Pazartesi günü verilmektedir.\n- İrem, Fizik ve Kimya derslerini vermemektedir.\n- Kemal'in dersi Pazartesi ve Perşembe günleri değildir.\n- Lale Biyoloji dersini vermektedir.\n- Matematik dersi, Lale'nin dersinden sonraki bir gündedir.\nLale'nin dersini Salı günü verdiği biliniyorsa Kimya dersi hangi gün verilmektedir?",
+     "o": [
+      "Pazartesi",
+      "Salı",
+      "Perşembe",
+      "Belirlenemez",
+      "Çarşamba"
+     ],
+     "a": 4,
+     "e": "Lale Biyoloji'yi verdiği ve İrem Fizik ile Kimya'yı vermediği için İrem Matematik öğretmenidir. Fizik Pazartesi verildiğine ve Kemal Pazartesi ders vermediğine göre Fizik'i Hakan verir; Kemal'e Kimya kalır. Kalan Salı, Çarşamba ve Perşembe günlerinde Kemal Perşembe'ye giremez; Matematik (İrem) Lale'den sonra olmalıdır. İrem Çarşamba olsaydı Lale Salı, Kemal Perşembe olurdu; bu yasaktır. Öyleyse İrem Perşembe, Kemal ile Lale ise Salı ve Çarşamba'dadır (iki durum). Lale Salı günü ders veriyorsa Kemal Çarşamba günü ders verir. Kimya dersini Kemal verdiği için Kimya Çarşamba günüdür.",
+     "l": 2
+    },
+    {
+     "q": "Ayşe, Banu, Ceren, Dilek, Ebru, Fulya ve Gül adlı yedi arkadaş bir kampta Mavi (3 kişilik), Yeşil (2 kişilik) ve Sarı (2 kişilik) odalara yerleşecektir. Odaların hepsi tam kapasiteyle dolacaktır.\n- Ayşe ile Banu aynı odada kalacaktır.\n- Ceren Mavi odada kalmayacaktır.\n- Dilek ile Ebru farklı odalarda kalacaktır.\n- Fulya Sarı odada kalacaktır.\n- Gül, Ayşe ile aynı odada kalmayacaktır.\n- Ebru Yeşil odada kalmayacaktır.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Ebru Mavi odada kalacaktır.",
+      "Gül Yeşil odada kalacaktır.",
+      "Ayşe Mavi odada kalacaktır.",
+      "Ceren Yeşil odada kalacaktır.",
+      "Dilek Sarı odada kalacaktır."
+     ],
+     "a": 2,
+     "e": "Fulya Sarı odada olduğundan Sarı odada yalnızca bir boş yer kalır; Ayşe-Banu ikilisi oraya sığmaz. İkili Yeşil odaya girseydi Ceren Mavi'ye giremeyeceği için Mavi odayı Dilek, Ebru ve Gül doldurmak zorunda kalırdı; bu da Dilek ile Ebru'yu aynı odaya koyardı. Bu nedenle Ayşe ile Banu Mavi odadadır; Mavi odanın üçüncü kişisi Dilek ya da Ebru'dur. Dört yerleşim mümkündür: Mavi'de Dilek varsa Yeşil: Ceren-Gül, Sarı: Ebru-Fulya; Mavi'de Ebru varsa Yeşil odaya Ceren, Dilek ve Gül'den ikisi girer, kalan Fulya ile Sarı odaya geçer. Dört yerleşimin hepsinde Ayşe Mavi odadadır. Ebru'nun Mavi odada olmadığı bir yerleşim (Mavi'de Dilek) bulunduğundan Ebru yargısı kesin değildir; Gül, Ceren ve Dilek için de karşı örnek vardır.",
+     "l": 2
+    },
+    {
+     "q": "Ayşe, Banu, Ceren, Dilek, Ebru, Fulya ve Gül adlı yedi arkadaş bir kampta Mavi (3 kişilik), Yeşil (2 kişilik) ve Sarı (2 kişilik) odalara yerleşecektir. Odaların hepsi tam kapasiteyle dolacaktır.\n- Ayşe ile Banu aynı odada kalacaktır.\n- Ceren Mavi odada kalmayacaktır.\n- Dilek ile Ebru farklı odalarda kalacaktır.\n- Fulya Sarı odada kalacaktır.\n- Gül, Ayşe ile aynı odada kalmayacaktır.\n- Ebru Yeşil odada kalmayacaktır.\nBuna göre aşağıdakilerden hangisi kesinlikle yanlıştır?",
+     "o": [
+      "Gül Mavi odada kalacaktır.",
+      "Ceren Sarı odada kalacaktır.",
+      "Dilek Mavi odada kalacaktır.",
+      "Ebru Sarı odada kalacaktır.",
+      "Gül Sarı odada kalacaktır."
+     ],
+     "a": 0,
+     "e": "Fulya Sarı odada olduğundan Sarı odada yalnızca bir boş yer kalır; Ayşe-Banu ikilisi oraya sığmaz. İkili Yeşil odaya girseydi Ceren Mavi'ye giremeyeceği için Mavi odayı Dilek, Ebru ve Gül doldurmak zorunda kalırdı; bu da Dilek ile Ebru'yu aynı odaya koyardı. Bu nedenle Ayşe ile Banu Mavi odadadır; Mavi odanın üçüncü kişisi Dilek ya da Ebru'dur. Dört yerleşim mümkündür: Mavi'de Dilek varsa Yeşil: Ceren-Gül, Sarı: Ebru-Fulya; Mavi'de Ebru varsa Yeşil odaya Ceren, Dilek ve Gül'den ikisi girer, kalan Fulya ile Sarı odaya geçer. Ayşe her durumda Mavi odada olduğu ve Gül Ayşe ile aynı odada kalamayacağı için Gül hiçbir durumda Mavi odada olamaz. Diğer yargıların her biri en az bir yerleşimde gerçekleşir.",
+     "l": 2
+    },
+    {
+     "q": "Ayşe, Banu, Ceren, Dilek, Ebru, Fulya ve Gül adlı yedi arkadaş bir kampta Mavi (3 kişilik), Yeşil (2 kişilik) ve Sarı (2 kişilik) odalara yerleşecektir. Odaların hepsi tam kapasiteyle dolacaktır.\n- Ayşe ile Banu aynı odada kalacaktır.\n- Ceren Mavi odada kalmayacaktır.\n- Dilek ile Ebru farklı odalarda kalacaktır.\n- Fulya Sarı odada kalacaktır.\n- Gül, Ayşe ile aynı odada kalmayacaktır.\n- Ebru Yeşil odada kalmayacaktır.\nDilek'in Mavi odada kalacağı biliniyorsa Yeşil odada kimler kalacaktır?",
+     "o": [
+      "Ceren ve Ebru",
+      "Ebru ve Gül",
+      "Fulya ve Gül",
+      "Ceren ve Gül",
+      "Ceren ve Fulya"
+     ],
+     "a": 3,
+     "e": "Dilek Mavi odadaysa Mavi oda Ayşe, Banu ve Dilek ile dolar. Ebru Yeşil odada kalamayacağı için Fulya ile Sarı odaya geçer. Geriye kalan Ceren ve Gül Yeşil odaya yerleşir.",
+     "l": 3
+    },
+    {
+     "q": "Ayşe, Banu, Ceren, Dilek, Ebru, Fulya ve Gül adlı yedi arkadaş bir kampta Mavi (3 kişilik), Yeşil (2 kişilik) ve Sarı (2 kişilik) odalara yerleşecektir. Odaların hepsi tam kapasiteyle dolacaktır.\n- Ayşe ile Banu aynı odada kalacaktır.\n- Ceren Mavi odada kalmayacaktır.\n- Dilek ile Ebru farklı odalarda kalacaktır.\n- Fulya Sarı odada kalacaktır.\n- Gül, Ayşe ile aynı odada kalmayacaktır.\n- Ebru Yeşil odada kalmayacaktır.\nBu koşullara uygun kaç farklı oda yerleşimi yapılabilir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "a": 3,
+     "e": "Fulya Sarı odada olduğundan Sarı odada yalnızca bir boş yer kalır; Ayşe-Banu ikilisi oraya sığmaz. İkili Yeşil odaya girseydi Ceren Mavi'ye giremeyeceği için Mavi odayı Dilek, Ebru ve Gül doldurmak zorunda kalırdı; bu da Dilek ile Ebru'yu aynı odaya koyardı. Bu nedenle Ayşe ile Banu Mavi odadadır; Mavi odanın üçüncü kişisi Dilek ya da Ebru'dur. Dört yerleşim mümkündür: Mavi'de Dilek varsa Yeşil: Ceren-Gül, Sarı: Ebru-Fulya; Mavi'de Ebru varsa Yeşil odaya Ceren, Dilek ve Gül'den ikisi girer, kalan Fulya ile Sarı odaya geçer. Mavi'de Dilek olan bir yerleşim ve Mavi'de Ebru olan üç yerleşim vardır; toplam dörttür.",
+     "l": 3
+    },
+    {
+     "q": "Nazlı, Onur, Pınar, Selim ve Tuna adlı beş doktor, Pazartesi'den Cuma'ya kadar her gün bir doktor olmak üzere birer gün nöbet tutacaktır.\n- Nazlı ile Onur art arda iki günde nöbet tutmayacaktır.\n- Pınar Çarşamba ya da Cuma günü nöbet tutacaktır.\n- Selim, Nazlı'dan önceki bir günde nöbet tutacaktır.\n- Tuna, Pınar'dan sonraki bir günde nöbet tutacaktır.\n- Onur Cuma günü nöbet tutmayacaktır.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Tuna Cuma günü nöbet tutar.",
+      "Selim Pazartesi günü nöbet tutar.",
+      "Nazlı Perşembe günü nöbet tutar.",
+      "Onur Salı günü nöbet tutar.",
+      "Pınar Çarşamba günü nöbet tutar."
+     ],
+     "a": 4,
+     "e": "Tuna, Pınar'dan sonra nöbet tutacağı için Pınar Cuma olamaz; Pınar Çarşamba'dır ve Tuna Perşembe ya da Cuma'dadır. Pazartesi, Salı ve kalan günde Nazlı, Onur ve Selim yer alır. Pınar'ın Çarşamba günü olması her durumda geçerlidir. Tuna Perşembe de olabilir; Selim Salı günü de nöbet tutabilir; Nazlı ve Onur için de farklı günler mümkündür.",
+     "l": 2
+    },
+    {
+     "q": "Nazlı, Onur, Pınar, Selim ve Tuna adlı beş doktor, Pazartesi'den Cuma'ya kadar her gün bir doktor olmak üzere birer gün nöbet tutacaktır.\n- Nazlı ile Onur art arda iki günde nöbet tutmayacaktır.\n- Pınar Çarşamba ya da Cuma günü nöbet tutacaktır.\n- Selim, Nazlı'dan önceki bir günde nöbet tutacaktır.\n- Tuna, Pınar'dan sonraki bir günde nöbet tutacaktır.\n- Onur Cuma günü nöbet tutmayacaktır.\nBuna göre aşağıdakilerden hangisi kesinlikle yanlıştır?",
+     "o": [
+      "Onur Perşembe günü nöbet tutar.",
+      "Nazlı Salı günü nöbet tutar.",
+      "Selim Perşembe günü nöbet tutar.",
+      "Tuna Perşembe günü nöbet tutar.",
+      "Onur Pazartesi günü nöbet tutar."
+     ],
+     "a": 2,
+     "e": "Tuna, Pınar'dan sonra nöbet tutacağı için Pınar Cuma olamaz; Pınar Çarşamba'dır ve Tuna Perşembe ya da Cuma'dadır. Pazartesi, Salı ve kalan günde Nazlı, Onur ve Selim yer alır. Selim Perşembe günü nöbet tutsaydı Nazlı'nın ondan sonra, yani Cuma günü nöbet tutması gerekirdi; bu durumda Tuna Pınar'dan sonra yer bulamazdı. Selim Perşembe'ye yerleşemez. Diğer yerleşimler mümkündür; örneğin Selim, Nazlı, Pınar, Onur, Tuna sırası Onur'un Perşembe ve Nazlı'nın Salı nöbetini gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Nazlı, Onur, Pınar, Selim ve Tuna adlı beş doktor, Pazartesi'den Cuma'ya kadar her gün bir doktor olmak üzere birer gün nöbet tutacaktır.\n- Nazlı ile Onur art arda iki günde nöbet tutmayacaktır.\n- Pınar Çarşamba ya da Cuma günü nöbet tutacaktır.\n- Selim, Nazlı'dan önceki bir günde nöbet tutacaktır.\n- Tuna, Pınar'dan sonraki bir günde nöbet tutacaktır.\n- Onur Cuma günü nöbet tutmayacaktır.\nOnur'un Salı günü nöbet tuttuğu biliniyorsa aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Selim Pazartesi günü nöbet tutar.",
+      "Nazlı Cuma günü nöbet tutar.",
+      "Tuna Perşembe günü nöbet tutar.",
+      "Nazlı Perşembe günü nöbet tutar.",
+      "Tuna Cuma günü nöbet tutar."
+     ],
+     "a": 0,
+     "e": "Onur Salı, Pınar Çarşamba ise Pazartesi'ye Nazlı, Selim ya da Tuna girebilir. Nazlı Onur'un yanında olamaz ve Selim'den sonra gelmelidir; Tuna Pınar'dan sonra olmalıdır. Bu nedenle Pazartesi Selim'indir. Nazlı ve Tuna, Perşembe ve Cuma günlerine iki biçimde yerleşebilir; yalnızca Selim'in Pazartesi nöbeti kesindir.",
+     "l": 3
+    },
+    {
+     "q": "Nazlı, Onur, Pınar, Selim ve Tuna adlı beş doktor, Pazartesi'den Cuma'ya kadar her gün bir doktor olmak üzere birer gün nöbet tutacaktır.\n- Nazlı ile Onur art arda iki günde nöbet tutmayacaktır.\n- Pınar Çarşamba ya da Cuma günü nöbet tutacaktır.\n- Selim, Nazlı'dan önceki bir günde nöbet tutacaktır.\n- Tuna, Pınar'dan sonraki bir günde nöbet tutacaktır.\n- Onur Cuma günü nöbet tutmayacaktır.\nNazlı'nın Salı günü nöbet tuttuğu biliniyorsa Onur hangi gün nöbet tutar?",
+     "o": [
+      "Pazartesi",
+      "Salı",
+      "Çarşamba",
+      "Perşembe",
+      "Cuma"
+     ],
+     "a": 3,
+     "e": "Nazlı Salı ise Selim ondan önce, yani Pazartesi nöbet tutar. Pınar Çarşamba'dadır. Onur, Nazlı'nın yanındaki günlerde (Pazartesi, Çarşamba) olamaz ve Cuma da tutamaz; geriye Perşembe kalır. Tuna Cuma günü nöbet tutar.",
+     "l": 2
+    },
+    {
+     "q": "Beş raflı bir kitaplığın her rafına bir kitap konulmuştur: Tarih, Coğrafya, Edebiyat, Felsefe ve Matematik. Raflar aşağıdan yukarıya 1'den 5'e numaralanmıştır.\n- Tarih ile Coğrafya kitapları bitişik raflardadır.\n- Edebiyat kitabı, Felsefe kitabından daha üst bir raftadır.\n- Matematik kitabı en üst raftadır.\n- Felsefe kitabı en alt rafta değildir.\nBuna göre Felsefe kitabı kaçıncı raftadır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "Matematik 5. raftadır. Tarih-Coğrafya ikilisi 3-4. ya da 2-3. raflara konsaydı Felsefe ile Edebiyat'a 1. ve kalan raf düşerdi; Felsefe Edebiyat'ın altında olacağı için 1. rafa girmek zorunda kalırdı, bu da yasaktır. İkili 1-2. raflardadır; Felsefe 3., Edebiyat 4. raftadır. Tarih ile Coğrafya 1. ve 2. raflarda iki farklı sırayla bulunabilir. ",
+     "l": 1
+    },
+    {
+     "q": "Beş raflı bir kitaplığın her rafına bir kitap konulmuştur: Tarih, Coğrafya, Edebiyat, Felsefe ve Matematik. Raflar aşağıdan yukarıya 1'den 5'e numaralanmıştır.\n- Tarih ile Coğrafya kitapları bitişik raflardadır.\n- Edebiyat kitabı, Felsefe kitabından daha üst bir raftadır.\n- Matematik kitabı en üst raftadır.\n- Felsefe kitabı en alt rafta değildir.\nAşağıdakilerden hangisi bilinirse bütün kitapların yeri kesin olarak belirlenir?",
+     "o": [
+      "Edebiyat kitabının kaçıncı rafta olduğu",
+      "Matematik kitabının kaçıncı rafta olduğu",
+      "Felsefe kitabının kaçıncı rafta olduğu",
+      "4. rafta hangi kitabın bulunduğu",
+      "Tarih kitabının kaçıncı rafta olduğu"
+     ],
+     "a": 4,
+     "e": "Matematik 5. raftadır. Tarih-Coğrafya ikilisi 3-4. ya da 2-3. raflara konsaydı Felsefe ile Edebiyat'a 1. ve kalan raf düşerdi; Felsefe Edebiyat'ın altında olacağı için 1. rafa girmek zorunda kalırdı, bu da yasaktır. İkili 1-2. raflardadır; Felsefe 3., Edebiyat 4. raftadır. Tarih ile Coğrafya 1. ve 2. raflarda iki farklı sırayla bulunabilir. Tek belirsizlik Tarih ile Coğrafya'nın 1. ve 2. raflardaki sırasıdır; Tarih'in rafı bilinirse Coğrafya'nınki de kesinleşir. Diğer bilgiler her iki durumda aynıdır.",
+     "l": 2
+    },
+    {
+     "q": "Umut, Veli, Yasin, Zeynep ve Ömer bir yarışmada birbirinden farklı tam sayı puanlar almıştır. Puanların toplamı 20'dir.\n- En yüksek puanı Zeynep almıştır ve Zeynep'in puanı 8'den azdır.\n- Veli'nin puanı, Umut'un puanının iki katıdır.\n- Ömer'in puanı, Yasin'in puanından azdır.\n- En düşük puanı Umut almıştır.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Umut 1 puan almıştır.",
+      "Zeynep 7 puan almıştır.",
+      "Zeynep'in puanı Yasin'in puanından 1 fazladır.",
+      "Veli 4 puan almıştır.",
+      "Ömer'in puanı Veli'nin puanından fazladır."
+     ],
+     "a": 2,
+     "e": "Zeynep en fazla 7 alabilir. Umut 1 alırsa Veli 2 alır ve kalan üç puanın toplamı 17 olur; Zeynep 7'yi aşamayacağından Yasin 6, Ömer 4 olmak zorundadır (Yasin ile Ömer Zeynep'ten az, birbirinden farklı ve toplamları 10). Umut 2 alırsa Veli 4 alır; kalan toplam 14'tür ve Umut en düşük olduğundan diğerleri 2'den büyük olmalıdır: Zeynep 6, Yasin 5, Ömer 3. Umut 3 ya da daha fazla alırsa toplam 20'yi aşar ya da koşullar sağlanmaz. Böylece iki durum vardır: (Umut 1, Veli 2, Yasin 6, Zeynep 7, Ömer 4) ve (Umut 2, Veli 4, Yasin 5, Zeynep 6, Ömer 3). Her iki durumda da Zeynep'in puanı Yasin'inkinden 1 fazladır (7-6 ve 6-5). Diğer yargılar durumlardan yalnızca birinde doğrudur.",
+     "l": 3
+    },
+    {
+     "q": "Umut, Veli, Yasin, Zeynep ve Ömer bir yarışmada birbirinden farklı tam sayı puanlar almıştır. Puanların toplamı 20'dir.\n- En yüksek puanı Zeynep almıştır ve Zeynep'in puanı 8'den azdır.\n- Veli'nin puanı, Umut'un puanının iki katıdır.\n- Ömer'in puanı, Yasin'in puanından azdır.\n- En düşük puanı Umut almıştır.\nVeli'nin 4 puan aldığı biliniyorsa Ömer kaç puan almıştır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "Veli 4 ise Umut 2'dir. Kalan Yasin, Zeynep ve Ömer'in toplamı 14 olmalıdır. Hepsi 2'den büyük, 4'ten farklı ve Zeynep 8'den küçük en büyük puan olmalıdır. Uygun tek dağılım Zeynep 6, Yasin 5, Ömer 3'tür.",
+     "l": 3
+    },
+    {
+     "q": "Ali, Bahar, Cemil, Defne, Emre ve Feyza bir sinemada aynı sıradaki yan yana altı koltuğa oturmuştur. Koltuklar soldan sağa 1'den 6'ya numaralıdır.\n- Bahar, Ali'nin hemen sağındaki koltuktadır.\n- Emre sıranın uçlarından birinde oturmaktadır.\n- Cemil ile Feyza arasında tam bir kişi oturmaktadır.\n- Defne 2 numaralı koltuktadır.\n- Cemil, Ali'nin solundaki koltuklardan birindedir.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Cemil 1 numaralı koltuktadır.",
+      "Feyza 3 numaralı koltuktadır.",
+      "Emre 1 numaralı koltuktadır.",
+      "Ali 4 numaralı koltuktadır.",
+      "Bahar 3 numaralı koltuktadır."
+     ],
+     "a": 3,
+     "e": "Defne 2'de olduğundan Cemil-Feyza ikilisi (aralarında bir kişi) 1-3 ya da 3-5, 4-6 koltuklarına yerleşebilir. Ali-Bahar ikilisi art arda iki koltuk ister ve Cemil Ali'nin solunda olmalıdır. Emre 1'de olsaydı Cemil-Feyza 3-5 ya da 4-6'ya gider, Ali-Bahar'a art arda boş koltuk kalmaz. Bu nedenle Emre 6'dadır; Ali 4, Bahar 5 numaradadır ve Cemil ile Feyza 1 ve 3 numaralı koltuklarda iki farklı sırayla oturur. Ali her iki durumda da 4 numaralı koltuktadır. Cemil ve Feyza'nın yerleri iki durumda yer değiştirir; Emre 6, Bahar 5 numaradadır.",
+     "l": 2
+    },
+    {
+     "q": "Ali, Bahar, Cemil, Defne, Emre ve Feyza bir sinemada aynı sıradaki yan yana altı koltuğa oturmuştur. Koltuklar soldan sağa 1'den 6'ya numaralıdır.\n- Bahar, Ali'nin hemen sağındaki koltuktadır.\n- Emre sıranın uçlarından birinde oturmaktadır.\n- Cemil ile Feyza arasında tam bir kişi oturmaktadır.\n- Defne 2 numaralı koltuktadır.\n- Cemil, Ali'nin solundaki koltuklardan birindedir.\nBuna göre aşağıdakilerden hangisi kesin değildir?",
+     "o": [
+      "Emre 6 numaralı koltuktadır.",
+      "Feyza 1 numaralı koltuktadır.",
+      "Bahar 5 numaralı koltuktadır.",
+      "Defne, Cemil ile yan yanadır.",
+      "Ali ile Defne arasında bir kişi vardır."
+     ],
+     "a": 1,
+     "e": "Defne 2'de olduğundan Cemil-Feyza ikilisi (aralarında bir kişi) 1-3 ya da 3-5, 4-6 koltuklarına yerleşebilir. Ali-Bahar ikilisi art arda iki koltuk ister ve Cemil Ali'nin solunda olmalıdır. Emre 1'de olsaydı Cemil-Feyza 3-5 ya da 4-6'ya gider, Ali-Bahar'a art arda boş koltuk kalmaz. Bu nedenle Emre 6'dadır; Ali 4, Bahar 5 numaradadır ve Cemil ile Feyza 1 ve 3 numaralı koltuklarda iki farklı sırayla oturur. Feyza 1 numarada da 3 numarada da oturabilir; bu yargı yalnızca bir durumda doğrudur. Emre'nin 6, Bahar'ın 5 numarada olması kesindir. Cemil 1 ya da 3'te olduğundan her iki durumda da Defne'nin (2) yanındadır. Ali 4, Defne 2 numarada olduğundan aralarında her durumda tek kişi (3 numaradaki) vardır.",
+     "l": 2
+    },
+    {
+     "q": "Sena, Tolga, Uğur ve Yeliz'in meslekleri avukat, doktor, mimar ve öğretmendir; arabalarının renkleri beyaz, gri, kırmızı ve siyahtır. Herkesin mesleği ve arabasının rengi farklıdır.\n- Doktorun arabası beyazdır.\n- Sena doktor ya da avukat değildir.\n- Tolga'nın arabası siyahtır.\n- Uğur mimardır.\n- Öğretmenin arabası kırmızı değildir.\n- Yeliz'in arabası gri değildir.\nBuna göre Uğur'un arabası hangi renktir?",
+     "o": [
+      "Beyaz",
+      "Gri",
+      "Siyah",
+      "Belirlenemez",
+      "Kırmızı"
+     ],
+     "a": 4,
+     "e": "Uğur mimar, Sena doktor ve avukat olmadığı için öğretmendir. Doktorun arabası beyaz; Tolga'nınki siyah olduğundan Tolga doktor olamaz, avukattır; Yeliz doktordur ve arabası beyazdır. Öğretmen Sena'nın arabası kırmızı olamaz; beyaz ve siyah da alındığından gridir. Uğur'a kırmızı kalır. Uğur'un arabası kırmızıdır.",
+     "l": 2
+    },
+    {
+     "q": "Sena, Tolga, Uğur ve Yeliz'in meslekleri avukat, doktor, mimar ve öğretmendir; arabalarının renkleri beyaz, gri, kırmızı ve siyahtır. Herkesin mesleği ve arabasının rengi farklıdır.\n- Doktorun arabası beyazdır.\n- Sena doktor ya da avukat değildir.\n- Tolga'nın arabası siyahtır.\n- Uğur mimardır.\n- Öğretmenin arabası kırmızı değildir.\n- Yeliz'in arabası gri değildir.\nBuna göre aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Sena'nın arabası kırmızıdır.",
+      "Yeliz avukattır.",
+      "Avukatın arabası siyahtır.",
+      "Tolga doktordur.",
+      "Mimarın arabası gridir."
+     ],
+     "a": 2,
+     "e": "Uğur mimar, Sena doktor ve avukat olmadığı için öğretmendir. Doktorun arabası beyaz; Tolga'nınki siyah olduğundan Tolga doktor olamaz, avukattır; Yeliz doktordur ve arabası beyazdır. Öğretmen Sena'nın arabası kırmızı olamaz; beyaz ve siyah da alındığından gridir. Uğur'a kırmızı kalır. Avukat Tolga'nın arabası siyahtır. Sena'nın arabası gri, Yeliz doktor, Tolga avukat, mimar Uğur'un arabası kırmızıdır.",
+     "l": 2
+    },
+    {
+     "q": "Altı katlı bir binanın her katında bir aile oturmaktadır: Akın, Baysal, Cengiz, Doğan, Eren ve Fidan aileleri. Katlar aşağıdan yukarıya 1'den 6'ya numaralıdır.\n- Akın ailesi, Baysal ailesinin iki üst katında oturmaktadır.\n- Cengiz ailesi en alt ya da en üst katta oturmaktadır.\n- Doğan ailesi, Eren ailesinden daha üst bir katta oturmaktadır.\n- Fidan ailesi 3. katta oturmaktadır.\n- Doğan ailesi en üst katta oturmamaktadır.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Doğan ailesi 5. katta oturmaktadır.",
+      "Cengiz ailesi 1. katta oturmaktadır.",
+      "Akın ailesi 4. katta oturmaktadır.",
+      "Eren ailesi 1. katta oturmaktadır.",
+      "Baysal ailesi 2. katta oturmaktadır."
+     ],
+     "a": 0,
+     "e": "Fidan 3. kattadır. Baysal-Akın çifti (aralarında bir kat) 3. katı kullanamaz; uygun konumlar 2-4 ve 4-6'dır. Baysal 2, Akın 4 ise Cengiz en alt ya da en üstte olmalıdır; Doğan en üstte olamayacağından ve Eren'in üstünde olmak zorunda olduğundan Cengiz 6. kata, Doğan 5., Eren 1. kata yerleşir. Baysal 4, Akın 6 ise Cengiz 1. kattadır; kalan 2 ve 5. katlara Eren (2) ve Doğan (5) girer. İki durumda da Doğan ailesi 5. kattadır. Diğer yargılar durumlardan yalnızca birinde doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Altı katlı bir binanın her katında bir aile oturmaktadır: Akın, Baysal, Cengiz, Doğan, Eren ve Fidan aileleri. Katlar aşağıdan yukarıya 1'den 6'ya numaralıdır.\n- Akın ailesi, Baysal ailesinin iki üst katında oturmaktadır.\n- Cengiz ailesi en alt ya da en üst katta oturmaktadır.\n- Doğan ailesi, Eren ailesinden daha üst bir katta oturmaktadır.\n- Fidan ailesi 3. katta oturmaktadır.\n- Doğan ailesi en üst katta oturmamaktadır.\nEren ailesinin 2. katta oturduğu biliniyorsa Akın ailesi kaçıncı katta oturmaktadır?",
+     "o": [
+      "1",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 4,
+     "e": "Eren 2. kattaysa Baysal-Akın çifti 2-4 konumuna giremez; 4-6 konumundadır. Baysal 4., Akın 6. kattadır. Cengiz en alt kata (1.), Doğan ise 5. kata yerleşir.",
+     "l": 2
+    },
+    {
+     "q": "Beş raflı bir kitaplığın her rafına bir kitap konulmuştur: Tarih, Coğrafya, Edebiyat, Felsefe ve Matematik. Raflar aşağıdan yukarıya 1'den 5'e numaralanmıştır.\n- Tarih ile Coğrafya kitapları bitişik raflardadır.\n- Edebiyat kitabı, Felsefe kitabından daha üst bir raftadır.\n- Matematik kitabı en üst raftadır.\n- Felsefe kitabı en alt rafta değildir.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Tarih kitabı 1. raftadır.",
+      "Edebiyat kitabı 4. raftadır.",
+      "Coğrafya kitabı 1. raftadır.",
+      "Felsefe kitabı 4. raftadır.",
+      "Edebiyat kitabı 5. raftadır."
+     ],
+     "a": 1,
+     "e": "Matematik 5. raftadır. Tarih-Coğrafya ikilisi 3-4. ya da 2-3. raflara konsaydı Felsefe ile Edebiyat'a 1. ve kalan raf düşerdi; Felsefe Edebiyat'ın altında olacağı için 1. rafa girmek zorunda kalırdı, bu da yasaktır. İkili 1-2. raflardadır; Felsefe 3., Edebiyat 4. raftadır. Tarih ile Coğrafya 1. ve 2. raflarda iki farklı sırayla bulunabilir. Edebiyat'ın 4. rafta olması her iki durumda da geçerlidir. Tarih ve Coğrafya'nın yerleri durumdan duruma değişir; Felsefe 3., Matematik 5. raftadır.",
+     "l": 1
+    },
+    {
+     "q": "Ali, Bahar, Cemil, Defne, Emre ve Feyza bir sinemada aynı sıradaki yan yana altı koltuğa oturmuştur. Koltuklar soldan sağa 1'den 6'ya numaralıdır.\n- Bahar, Ali'nin hemen sağındaki koltuktadır.\n- Emre sıranın uçlarından birinde oturmaktadır.\n- Cemil ile Feyza arasında tam bir kişi oturmaktadır.\n- Defne 2 numaralı koltuktadır.\n- Cemil, Ali'nin solundaki koltuklardan birindedir.\nCemil'in 3 numaralı koltukta oturduğu biliniyorsa Feyza kaç numaralı koltuktadır?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 0,
+     "e": "Defne 2'de olduğundan Cemil-Feyza ikilisi (aralarında bir kişi) 1-3 ya da 3-5, 4-6 koltuklarına yerleşebilir. Ali-Bahar ikilisi art arda iki koltuk ister ve Cemil Ali'nin solunda olmalıdır. Emre 1'de olsaydı Cemil-Feyza 3-5 ya da 4-6'ya gider, Ali-Bahar'a art arda boş koltuk kalmaz. Bu nedenle Emre 6'dadır; Ali 4, Bahar 5 numaradadır ve Cemil ile Feyza 1 ve 3 numaralı koltuklarda iki farklı sırayla oturur. Cemil 3 numaradaysa Feyza 1 numaralı koltuktadır.",
+     "l": 1
+    },
+    {
+     "q": "Sena, Tolga, Uğur ve Yeliz'in meslekleri avukat, doktor, mimar ve öğretmendir; arabalarının renkleri beyaz, gri, kırmızı ve siyahtır. Herkesin mesleği ve arabasının rengi farklıdır.\n- Doktorun arabası beyazdır.\n- Sena doktor ya da avukat değildir.\n- Tolga'nın arabası siyahtır.\n- Uğur mimardır.\n- Öğretmenin arabası kırmızı değildir.\n- Yeliz'in arabası gri değildir.\nBuna göre arabası gri olan kişinin mesleği nedir?",
+     "o": [
+      "Avukat",
+      "Doktor",
+      "Öğretmen",
+      "Mimar",
+      "Belirlenemez"
+     ],
+     "a": 2,
+     "e": "Uğur mimar, Sena doktor ve avukat olmadığı için öğretmendir. Doktorun arabası beyaz; Tolga'nınki siyah olduğundan Tolga doktor olamaz, avukattır; Yeliz doktordur ve arabası beyazdır. Öğretmen Sena'nın arabası kırmızı olamaz; beyaz ve siyah da alındığından gridir. Uğur'a kırmızı kalır. Arabası gri olan Sena'dır ve Sena öğretmendir.",
+     "l": 2
+    },
+    {
+     "q": "Ayşe, Banu, Ceren, Dilek, Ebru, Fulya ve Gül adlı yedi arkadaş bir kampta Mavi (3 kişilik), Yeşil (2 kişilik) ve Sarı (2 kişilik) odalara yerleşecektir. Odaların hepsi tam kapasiteyle dolacaktır.\n- Ayşe ile Banu aynı odada kalacaktır.\n- Ceren Mavi odada kalmayacaktır.\n- Dilek ile Ebru farklı odalarda kalacaktır.\n- Fulya Sarı odada kalacaktır.\n- Gül, Ayşe ile aynı odada kalmayacaktır.\n- Ebru Yeşil odada kalmayacaktır.\nBuna göre aşağıdakilerden hangisi doğru olabilir?",
+     "o": [
+      "Ceren ile Dilek aynı odada kalır.",
+      "Ayşe Sarı odada kalır.",
+      "Gül ile Banu aynı odada kalır.",
+      "Ceren Mavi odada kalır.",
+      "Fulya Yeşil odada kalır."
+     ],
+     "a": 0,
+     "e": "Fulya Sarı odada olduğundan Sarı odada yalnızca bir boş yer kalır; Ayşe-Banu ikilisi oraya sığmaz. İkili Yeşil odaya girseydi Ceren Mavi'ye giremeyeceği için Mavi odayı Dilek, Ebru ve Gül doldurmak zorunda kalırdı; bu da Dilek ile Ebru'yu aynı odaya koyardı. Bu nedenle Ayşe ile Banu Mavi odadadır; Mavi odanın üçüncü kişisi Dilek ya da Ebru'dur. Dört yerleşim mümkündür: Mavi'de Dilek varsa Yeşil: Ceren-Gül, Sarı: Ebru-Fulya; Mavi'de Ebru varsa Yeşil odaya Ceren, Dilek ve Gül'den ikisi girer, kalan Fulya ile Sarı odaya geçer. Mavi odada Ebru bulunduğunda Ceren ile Dilek birlikte Yeşil odaya yerleşebilir; bu yargı doğru olabilir. Ayşe her durumda Mavi odadadır; Gül Ayşe ile, dolayısıyla Banu ile aynı odada kalamaz; Ceren'in Mavi'de, Fulya'nın Yeşil odada kalması koşullara aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Arda, Bora, Cansu, Duru, Efe ve Gizem'in katıldığı bir koşu yarışında herkes farklı bir sırada bitirmiştir. Yarışla ilgili şunlar bilinmektedir:\n- Cansu yarışı Arda'nın hemen arkasından bitirmiştir.\n- Bora ilk üç sırada yer almamıştır.\n- Gizem, Duru'dan önce bitirmiştir.\n- Efe ikinci olmuştur.\n- Duru sonuncu olmamıştır.\nBuna göre aşağıdakilerden hangisi doğru olabilir?",
+     "o": [
+      "Duru dördüncü olmuştur.",
+      "Cansu üçüncü olmuştur.",
+      "Gizem ikinci olmuştur.",
+      "Arda beşinci olmuştur.",
+      "Efe birinci olmuştur."
+     ],
+     "a": 3,
+     "e": "Olası sıralamalar üçtür: (1) Gizem, Efe, Arda, Cansu, Duru, Bora; (2) Gizem, Efe, Duru, Arda, Cansu, Bora; (3) Gizem, Efe, Duru, Bora, Arda, Cansu. Efe ikinci olduğundan ve Gizem Duru'dan önce bitirdiğinden birinci sıraya ne Duru ne de Arda-Cansu ikilisi girebilir; Bora da ilk üçte olamaz. Üçüncü sıralamada Arda beşincidir; bu yargı doğru olabilir. Duru yalnızca üçüncü ya da beşinci, Cansu dördüncü, beşinci ya da altıncı olabilir; Gizem her durumda birinci, Efe her durumda ikincidir.",
+     "l": 2
+    },
+    {
+     "q": "Hakan, İrem, Kemal ve Lale adlı dört öğretmen; Matematik, Fizik, Kimya ve Biyoloji derslerinden farklı birini, Pazartesi, Salı, Çarşamba ve Perşembe günlerinden farklı birinde vermektedir.\n- Fizik dersi Pazartesi günü verilmektedir.\n- İrem, Fizik ve Kimya derslerini vermemektedir.\n- Kemal'in dersi Pazartesi ve Perşembe günleri değildir.\n- Lale Biyoloji dersini vermektedir.\n- Matematik dersi, Lale'nin dersinden sonraki bir gündedir.\nBuna göre aşağıdakilerden hangisi doğru olabilir?",
+     "o": [
+      "Hakan dersini Salı günü verir.",
+      "Kemal dersini Salı günü verir.",
+      "İrem dersini Çarşamba günü verir.",
+      "Lale dersini Perşembe günü verir.",
+      "Kemal dersini Pazartesi günü verir."
+     ],
+     "a": 1,
+     "e": "Lale Biyoloji'yi verdiği ve İrem Fizik ile Kimya'yı vermediği için İrem Matematik öğretmenidir. Fizik Pazartesi verildiğine ve Kemal Pazartesi ders vermediğine göre Fizik'i Hakan verir; Kemal'e Kimya kalır. Kalan Salı, Çarşamba ve Perşembe günlerinde Kemal Perşembe'ye giremez; Matematik (İrem) Lale'den sonra olmalıdır. İrem Çarşamba olsaydı Lale Salı, Kemal Perşembe olurdu; bu yasaktır. Öyleyse İrem Perşembe, Kemal ile Lale ise Salı ve Çarşamba'dadır (iki durum). Kemal Salı ya da Çarşamba günü ders verebilir; Salı seçeneği mümkündür. Hakan her durumda Pazartesi, İrem her durumda Perşembe ders verir; Lale Perşembe'ye, Kemal Pazartesi'ye yerleşemez.",
+     "l": 2
+    },
+    {
+     "q": "Umut, Veli, Yasin, Zeynep ve Ömer bir yarışmada birbirinden farklı tam sayı puanlar almıştır. Puanların toplamı 20'dir.\n- En yüksek puanı Zeynep almıştır ve Zeynep'in puanı 8'den azdır.\n- Veli'nin puanı, Umut'un puanının iki katıdır.\n- Ömer'in puanı, Yasin'in puanından azdır.\n- En düşük puanı Umut almıştır.\nUmut'un 1 puan aldığı biliniyorsa Yasin kaç puan almıştır?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "a": 3,
+     "e": "Umut 1 ise Veli 2'dir; Yasin, Zeynep ve Ömer'in toplamı 17 olmalıdır. Zeynep en fazla 7 alabildiği için Yasin ile Ömer'in toplamı en az 10'dur; Yasin Zeynep'ten, Ömer de Yasin'den az olacağından tek uygun dağılım Zeynep 7, Yasin 6, Ömer 4'tür. Buna göre Yasin 6 puan almıştır.",
+     "l": 2
+    },
+    {
+     "q": "\"Kursa katılan her öğrenci sertifika alır.\" önermesi doğrudur. Mert sertifika almamıştır.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Mert kursa katılmıştır.",
+      "Sertifika alan herkes kursa katılmıştır.",
+      "Mert kursa katılmamıştır.",
+      "Kursa katılmayanlar sertifika alamaz.",
+      "Mert'in arkadaşları sertifika almıştır."
+     ],
+     "a": 2,
+     "e": "Önerme \"Kursa katıldı → Sertifika aldı\" biçimindedir. Ters-karşıtı \"Sertifika almadı → Kursa katılmadı\" da kesin olarak doğrudur. Mert sertifika almadığına göre kursa katılmamıştır. Sertifika alan herkesin kursa katıldığı ve kursa katılmayanların sertifika alamayacağı yargıları önermeyi tersine çevirir ya da iki tarafını olumsuzlar; geçersizdir.",
+     "l": 1
+    },
+    {
+     "q": "\"Yalnızca davetiyesi olanlar salona girebilir.\" önermesi doğrudur.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Salona giren herkesin davetiyesi vardır.",
+      "Davetiyesi olan herkes salona girmiştir.",
+      "Salona girmeyenlerin davetiyesi yoktur.",
+      "Davetiyesi olanların bir kısmı salona girmemiştir.",
+      "Salona yalnızca bir kişi girmiştir."
+     ],
+     "a": 0,
+     "e": "\"Yalnızca Q ise P\" kalıbı \"P → Q\" anlamına gelir: Salona girdi → Davetiyesi var. Davetiyesi olanların hepsinin salona girdiği ya da bir kısmının girmediği hakkında bilgi verilmemiştir; salona girmeyenlerin durumu da bilinemez.",
+     "l": 2
+    },
+    {
+     "q": "\"Bütün şairler kitap okur.\" ve \"Kitap okuyanların bazıları ressamdır.\" önermeleri doğrudur.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Bazı şairler ressamdır.",
+      "Kitap okuyan herkes şairdir.",
+      "Hiçbir şair ressam değildir.",
+      "Kitap okumayan biri şair değildir.",
+      "Bütün ressamlar kitap okur."
+     ],
+     "a": 3,
+     "e": "Birinci önerme \"Şair → Kitap okur\" biçimindedir; ters-karşıtı \"Kitap okumaz → Şair değildir\" kesin olarak doğrudur. Ressam olan kitap okuyucuların şair olup olmadığı bilinmediği için şair-ressam ilişkisi hakkında kesin bir yargıya varılamaz; önermeyi tersine çeviren \"Kitap okuyan herkes şairdir\" yargısı da geçersizdir.",
+     "l": 2
+    },
+    {
+     "q": "Şu önermeler doğrudur: \"Toplantı ertelenirse rapor gecikir.\" \"Rapor gecikirse projenin teslim tarihi değişir.\" Projenin teslim tarihi değişmemiştir.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Rapor gecikmiştir.",
+      "Toplantı ertelenmemiştir.",
+      "Toplantı ertelenmiştir.",
+      "Rapor gecikmediği hâlde teslim tarihi değişmiştir.",
+      "Toplantı ertelenmiş ama rapor gecikmemiştir."
+     ],
+     "a": 1,
+     "e": "Zincirleme çıkarımla \"Toplantı ertelendi → Teslim tarihi değişti\" sonucu çıkar. Teslim tarihi değişmediğine göre ters-karşıt kuralıyla önce raporun gecikmediği, ardından toplantının ertelenmediği sonucuna ulaşılır.",
+     "l": 3
+    },
+    {
+     "q": "\"Ece hafta sonu sinemaya veya tiyatroya gidecektir.\" önermesi doğrudur ve Ece hafta sonu tiyatroya gitmemiştir.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Ece hiçbir yere gitmemiştir.",
+      "Ece hem sinemaya hem tiyatroya gitmiştir.",
+      "Ece sinemaya gitmemiştir.",
+      "Ece evde kalmıştır.",
+      "Ece sinemaya gitmiştir."
+     ],
+     "a": 4,
+     "e": "\"Veya\" bağlacı iki seçenekten en az birinin gerçekleşeceğini bildirir. Tiyatro gerçekleşmediğine göre sinemaya gitmiş olması zorunludur.",
+     "l": 1
+    },
+    {
+     "q": "\"Kerem okula ya otobüsle ya da trenle gidecektir; ikisini birden kullanmayacaktır.\" bilgisi doğrudur ve Kerem okula trenle gitmiştir.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Kerem okula otobüsle de gitmiştir.",
+      "Kerem okula gitmemiştir.",
+      "Kerem okula otobüsle gitmemiştir.",
+      "Kerem okula yürüyerek gitmiştir.",
+      "Kerem okula arabayla gitmiştir."
+     ],
+     "a": 2,
+     "e": "Bilgi iki seçenekten yalnızca birinin gerçekleşeceğini belirtmektedir. Tren seçeneği gerçekleştiğine göre otobüs seçeneği gerçekleşmemiştir. Başka bir ulaşım aracı kullanıldığına dair bilgi yoktur.",
+     "l": 2
+    },
+    {
+     "q": "\"Havuz, ancak ve ancak hava sıcaklığı 25 dereceyi geçtiğinde açılır.\" önermesi doğrudur ve havuz bugün açılmıştır.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Hava sıcaklığı bugün 25 dereceyi geçmiştir.",
+      "Hava sıcaklığı bugün 25 derecenin altındadır.",
+      "Havuz her gün açılır.",
+      "Hava sıcaklığı 25 dereceyi geçse bile havuz açılmayabilir.",
+      "Hava sıcaklığı tam 25 derecedir."
+     ],
+     "a": 0,
+     "e": "\"Ancak ve ancak\" iki yönlü bir koşul kurar: Sıcaklık 25 dereceyi geçerse havuz açılır, havuz açıldıysa sıcaklık 25 dereceyi geçmiştir. Havuz açıldığına göre sıcaklık 25 dereceyi geçmiştir; açılmama ihtimali de bu iki yönlülük nedeniyle ortadan kalkar.",
+     "l": 3
+    },
+    {
+     "q": "Beş kişilik bir çalışma grubundaki öğrencilerin en az üçü projeye katılmıştır. Gruptaki Aylin ve Burak projeye katılmamıştır.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Gruptaki öğrencilerin dördü projeye katılmıştır.",
+      "Projeye yalnızca bir öğrenci katılmıştır.",
+      "Gruptaki diğer öğrencilerden ikisi projeye katılmıştır.",
+      "Gruptaki diğer üç öğrencinin hepsi projeye katılmıştır.",
+      "Projeye katılan öğrenci yoktur."
+     ],
+     "a": 3,
+     "e": "En az üç öğrencinin katılması gerekir; Aylin ve Burak katılmadığına göre geriye kalan üç öğrenci de katılmak zorundadır. Bu durumda katılan sayısı tam olarak üçtür.",
+     "l": 2
+    },
+    {
+     "q": "\"Sınıftaki bütün öğrenciler ödevini yapmıştır.\" önermesinin değili (olumsuzu) aşağıdakilerden hangisidir?",
+     "o": [
+      "Sınıftaki hiçbir öğrenci ödevini yapmamıştır.",
+      "Sınıfta ödevini yapmayan en az bir öğrenci vardır.",
+      "Sınıftaki bazı öğrenciler ödevini yapmıştır.",
+      "Sınıftaki öğrencilerin yarısı ödevini yapmamıştır.",
+      "Sınıftaki bütün öğrenciler ödevini yapmamıştır."
+     ],
+     "a": 1,
+     "e": "\"Hepsi yaptı\" önermesini çürütmek için tek bir yapmayan öğrenci yeterlidir. Bu nedenle değili \"en az bir öğrenci yapmadı\" biçimindedir. \"Hiçbiri yapmadı\" yargısı değilden çok daha güçlü bir iddiadır ve değil ile aynı anlama gelmez.",
+     "l": 2
+    },
+    {
+     "q": "\"Selin kütüphaneye gitmezse evde ders çalışır.\" önermesi doğrudur ve Selin bugün evde ders çalışmamıştır.\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "Selin bugün kütüphaneye gitmemiştir.",
+      "Selin bugün hiç ders çalışmamıştır.",
+      "Selin her gün kütüphaneye gider.",
+      "Selin kütüphaneye giderse evde de ders çalışır.",
+      "Selin bugün kütüphaneye gitmiştir."
+     ],
+     "a": 4,
+     "e": "Önerme \"Kütüphaneye gitmedi → Evde çalıştı\" biçimindedir. Ters-karşıtı \"Evde çalışmadı → Kütüphaneye gitti\" de doğrudur. Selin evde çalışmadığına göre kütüphaneye gitmiştir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "yapi_bilgisi",
+   "title": "Yapı Bilgisi: Kök, Gövde ve Ekler",
+   "minutes": 10,
+   "kaynak": "MEB Türkçe ve Türk Dili ve Edebiyatı öğretim programları (yapı bilgisi kazanımları); TDK Yazım Kılavuzu ve Güncel Türkçe Sözlük",
+   "summary": [
+    [
+     "Kök ve gövde",
+     "Kök, sözcüğün anlamlı ve daha küçük parçalara ayrılamayan en yalın biçimidir. Sonuna \"-mak, -mek\" alabilen kökler fiil köküdür (gel-, yaz-), alamayanlar ad köküdür (ev, göz). Köke yapım eki getirilmesiyle oluşan yeni tabana gövde denir (göz → gözlük); çekim eki almış sözcük gövde sayılmaz."
+    ],
+    [
+     "Sesteş ve ortak kökler",
+     "Yaz (mevsim) / yaz- (yazmak), yüz (surat) / yüz- (yüzmek) gibi kökler sesteştir; anlamları ilgisizdir. Göç, boya, ağrı, acı, kuru, eski, tat gibi kökler ise hem ad hem fiil olarak kullanılır ve anlam ilgisi korunur; bu fiiller (göçmek, boyamak) türemiş değil, basittir."
+    ],
+    [
+     "Yapım ekleri",
+     "Yeni bir sözcük ve kavram türeten eklerdir. Addan ad (-lık, -cı, -lı, -sız, -daş), addan fiil (-la, -lan, -laş, -al, -ar, -sa), fiilden ad (-ı, -gı, -ım, -ıntı, -ak, -gan, -ıcı, -gın, -ık) ve fiilden fiil (çatı ekleri -ıl, -ın, -ış, -dır, -t, -ır; ayrıca -ala, -ıştır) olmak üzere dört gruptur."
+    ],
+    [
+     "Çekim ekleri",
+     "Sözcüğün anlamını değiştirmez; görevini ve cümleyle ilişkisini belirler. Ad çekim ekleri çokluk, iyelik, hâl ve ilgi ekleridir; fiil çekim ekleri kip ve kişi ekleridir. Ek fiil ve soru eki de çekim niteliği taşır. Genel sıra önce yapım, sonra çekimdir; ancak \"-ki\" (evdeki), \"-gil\" (annemgil), \"-ca\" (yıllarca) çekim ekinden sonra gelebilir."
+    ],
+    [
+     "Yapıca sözcük türleri",
+     "Basit sözcük yapım eki almamıştır (çekim eki alabilir: kitaplarımızdan). Türemiş sözcük en az bir yapım eki almıştır (yolcu, sevgi, yıkandı). Birleşik sözcük iki ya da daha çok sözcüğün yeni bir kavramı karşılayacak biçimde kaynaşmasıyla oluşur (kahvaltı, hanımeli, bilgisayar)."
+    ],
+    [
+     "Birleşik fiillerin yazımı",
+     "Ad ile \"etmek, olmak\" birleşirken ses düşmesi ya da türemesi olursa bitişik (kaybolmak, affetmek, sabretmek), olmazsa ayrı yazılır (yardım etmek, kabul etmek). Kurallı birleşik fiiller (yeterlik, tezlik, sürerlik, yaklaşma) her zaman bitişik yazılır."
+    ]
+   ],
+   "mustKnow": [
+    "Kökü bulmak için sözcüğü sondan başlayarak eklerinden arındırın; kalan parça anlamlı, bölünemez ve türeyen sözcükle anlam ilgili olmalıdır.",
+    "Yapım eki yeni bir kavram türetir; çekim eki yalnızca görev ve ilişki bildirir. Uzun sözcük türemiş demek değildir.",
+    "Çatı ekleri fiilden fiil yapım ekidir; kip ve kişi ekleri çekim ekidir.",
+    "Fiilimsi ekleri, sözcük eylem anlamını koruduğu sürece yapım eki sayılmaz; kalıcı ad oluşturduğunda (dondurma, çakmak, yazar) yapım eki olur.",
+    "Gövdenin türü en son gelen yapım ekine göre belirlenir: yaşlan- fiil gövdesi, yaşlılık ad gövdesidir.",
+    "Kurallı birleşik fiillerdeki -abil, -ıver, -akal, -ayaz yapım eki değildir; bu fiiller birleşiktir.",
+    "Kökte ünlü düşmesi ya da ünsüz yumuşaması olabilir; kök sözlükteki biçimiyle yazılır (ağzı → ağız, kıvrık → kıvır-)."
+   ],
+   "haps": [
+    {
+     "f": "Kök ile gövdenin farkı nedir?",
+     "b": "Kök yapım eki almamış en yalın biçimdir; gövde kökün yapım eki almış biçimidir (göz → gözlük).",
+     "hot": true
+    },
+    {
+     "f": "\"Gözler\" sözcüğü gövde midir?",
+     "b": "Hayır. \"-ler\" çekim eki olduğu için gövde oluşmaz; \"göz\" kökünün çekimli biçimidir."
+    },
+    {
+     "f": "Ortak kök nedir, örnek veriniz.",
+     "b": "Hem ad hem fiil olarak kullanılan, anlam ilgisi korunan köklerdir: göç / göç-, boya / boya-, ağrı / ağrı-, kuru / kuru-.",
+     "hot": true
+    },
+    {
+     "f": "Sesteş köke örnek veriniz.",
+     "b": "Yaz (mevsim) / yaz- (yazmak); yüz (surat) / yüz- (yüzmek); at (hayvan) / at- (atmak)."
+    },
+    {
+     "f": "Çekim ekinden sonra gelebilen yapım ekleri hangileridir?",
+     "b": "-ki (evdeki), -gil (annemgil), -ca (yıllarca).",
+     "hot": true
+    },
+    {
+     "f": "Addan fiil yapım eklerinden beşini sayınız.",
+     "b": "-la (temizle-), -lan (yaşlan-), -laş (iyileş-), -al (azal-), -ar (morar-), -sa (susa-)."
+    },
+    {
+     "f": "Fiilden ad yapım eklerine örnek veriniz.",
+     "b": "-gı (sevgi), -ım (seçim), -ıntı (kırıntı), -ak (durak), -gan (çalışkan), -gın (yorgun), -ık (kırık), -ç (sevinç)."
+    },
+    {
+     "f": "\"Başarısızlık\" sözcüğünde kaç yapım eki vardır?",
+     "b": "Dört: baş + -ar + -ı + -sız + -lık.",
+     "hot": true
+    },
+    {
+     "f": "\"-lık\" ekinin katabileceği anlamlar nelerdir?",
+     "b": "Yer (kitaplık), araç (gözlük), soyut kavram (dostluk), kap (tuzluk), zaman (kışlık)."
+    },
+    {
+     "f": "\"Dondurma\" ne zaman türemiş sayılır?",
+     "b": "Yiyecek adı olarak kullanıldığında (kalıcı ad). \"Suyu dondurmayı unuttuk\" cümlesinde ise eylem bildiren fiilimsidir."
+    },
+    {
+     "f": "Birleşik fiil ne zaman bitişik yazılır?",
+     "b": "Ad ile yardımcı fiil birleşirken ses düşmesi ya da türemesi olursa: kaybolmak, affetmek, hissetmek, sabretmek.",
+     "hot": true
+    },
+    {
+     "f": "Kurallı birleşik fiil türleri nelerdir?",
+     "b": "Yeterlik (-abil), tezlik (-ıver), sürerlik (-adur, -agel, -akal), yaklaşma (-ayaz). Hepsi bitişik yazılır."
+    },
+    {
+     "f": "Birleşik sözcüklerin oluşum yollarına örnek veriniz.",
+     "b": "Ses düşmesi (kahvaltı, pazartesi), anlam kayması (hanımeli, aslanağzı), çekimli fiilden (gecekondu, vurdumduymaz), ad + fiil (bilgisayar)."
+    },
+    {
+     "f": "\"Evdeki\" ile \"seninki\" sözcüklerindeki -ki aynı mıdır?",
+     "b": "Hayır. \"Evdeki\"de sıfat yapan ek; \"seninki\"de bir adın yerini tutan ilgi zamiridir."
+    },
+    {
+     "f": "Türkçede ön ek var mıdır?",
+     "b": "Türkçenin kendi ekleri sondan eklenir; \"anormal, bihaber\" gibi alıntılardaki ön ekler Türkçede işlek değildir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdaki sözcüklerden hangisinin kökü bir fiil köküdür?",
+     "o": [
+      "Gözlük",
+      "Kırıntı",
+      "Yolcu",
+      "Tuzluk",
+      "Evcil"
+     ],
+     "a": 1,
+     "e": "\"Kırıntı\" sözcüğü \"kır-\" fiil köküne \"-ıntı\" eki getirilerek türemiştir; \"kırmak\" denebildiği için kök fiildir. Gözlük (göz), yolcu (yol), tuzluk (tuz) ve evcil (ev) sözcüklerinin kökleri ad köküdür; bu köklere \"-mak, -mek\" getirilemez.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi ad kökünden türemiştir?",
+     "o": [
+      "Sevgi",
+      "Yazıcı",
+      "Kırık",
+      "Seçim",
+      "Denizci"
+     ],
+     "a": 4,
+     "e": "\"Denizci\" sözcüğü \"deniz\" ad köküne \"-ci\" addan ad yapım eki getirilerek türemiştir. Sevgi (sev-), yazıcı (yaz-), kırık (kır-) ve seçim (seç-) sözcüklerinin kökleri fiildir; \"-mak, -mek\" eki alabilirler.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde ayraç içindeki sözcük yapıca basittir?",
+     "o": [
+      "Bu sorunun (çözümü) oldukça kolaydı.",
+      "Akşam (yorgunluğunu) atmak için yürüdü.",
+      "Bütün (kitaplarımızı) yeni raflara dizdik.",
+      "Bahçedeki (çiçeklik) yeniden boyandı.",
+      "Odadaki (aydınlık) gözlerimi kamaştırdı."
+     ],
+     "a": 2,
+     "e": "\"Kitaplarımızı\" sözcüğü \"kitap\" köküne yalnızca çekim ekleri (çokluk, iyelik, belirtme) almıştır; uzun olsa da basittir. Çözüm (çöz- + -üm), yorgunluk (yor- + -gun + -luk), çiçeklik (çiçek + -lik) ve aydınlık (aydın + -lık) yapım eki almış türemiş sözcüklerdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Temizlikçilerimizden\" sözcüğüyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "İki yapım eki ve üç çekim eki almıştır.",
+      "Üç yapım eki ve iki çekim eki almıştır.",
+      "Yalnızca çekim eki almıştır.",
+      "Bir yapım eki ve dört çekim eki almıştır.",
+      "Kökü bir fiil köküdür."
+     ],
+     "a": 0,
+     "e": "Sözcük şöyle ayrılır: temiz (ad kökü) + -lik (addan ad) + -çi (addan ad) + -ler (çokluk) + -imiz (iyelik) + -den (ayrılma hâl eki). İki yapım eki, üç çekim eki vardır. Kök \"temiz\" bir ad köküdür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde addan fiil yapım eki vardır?",
+     "o": [
+      "Sevindik",
+      "Kırıldı",
+      "Görüştük",
+      "Susadık",
+      "Yazdırdı"
+     ],
+     "a": 3,
+     "e": "\"Susadık\" sözcüğünde \"su\" adına \"-sa\" eki gelerek \"susa-\" fiili türemiştir; bu addan fiil yapım ekidir. Sevin- (sev- + -in), kırıl- (kır- + -ıl), görüş- (gör- + -üş), yazdır- (yaz- + -dır) sözcüklerinde ise fiilden fiil yapım ekleri (çatı ekleri) vardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisinde fiilden fiil yapım eki yoktur?",
+     "o": [
+      "Yıkandı",
+      "Azaldı",
+      "Uyuttu",
+      "Bakıştılar",
+      "Kestirdi"
+     ],
+     "a": 1,
+     "e": "\"Azaldı\" sözcüğünde \"az\" sözcüğünden \"-al\" ekiyle fiil türetilmiştir; bu addan fiil yapım ekidir. Yıkan- (dönüşlü), uyut- (oldurgan), bakış- (işteş) ve kestir- (ettirgen) sözcüklerinde çatı ekleri, yani fiilden fiil yapım ekleri bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki birleşik sözcüklerden hangisi ses düşmesi yoluyla oluşmuştur?",
+     "o": [
+      "Hanımeli",
+      "Gecekondu",
+      "Cumartesi",
+      "Bilgisayar",
+      "Akciğer"
+     ],
+     "a": 2,
+     "e": "\"Cumartesi\" sözcüğü \"cuma\" ve \"ertesi\" sözcüklerinin birleşmesi sırasında bir ünlünün düşmesiyle oluşmuştur. Hanımeli anlam kaymasıyla, gecekondu çekimli fiilden, bilgisayar ad ile fiilden, akciğer sıfat ile addan ses düşmesi olmadan oluşmuştur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde bitişik yazılması gereken bir birleşik fiil ayrı yazılmıştır?",
+     "o": [
+      "Çocuk kalabalıkta bir an kayıp oldu.",
+      "Arkadaşının bu davranışını hemen affetti.",
+      "Konuşmasının sonunda herkese teşekkür etti.",
+      "Bu teklifi hiç düşünmeden kabul etti.",
+      "Bir anda içinde bir korku hissetti."
+     ],
+     "a": 0,
+     "e": "\"Kayıp\" sözcüğü \"olmak\" yardımcı fiiliyle birleşirken ikinci hecedeki ünlüyü yitirir; bu ünlü düşmesi nedeniyle birleşik fiil \"kayboldu\" biçiminde bitişik yazılmalıdır. \"Affetmek\" ve \"hissetmek\" ünsüz türemesiyle bitişik; \"teşekkür etmek\" ve \"kabul etmek\" ses olayı olmadığı için ayrı yazılmıştır ve doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde birleşik fiil yanlış yazılmıştır?",
+     "o": [
+      "Kardeşinin başarısına çok memnun oldu.",
+      "Eski dostunu yıllar sonra ziyaret etti.",
+      "Sınav sonucunu öğrenince şükretti.",
+      "Bu hataya bir kez daha sabır etti.",
+      "Bu iddiayı kesin bir dille reddetti."
+     ],
+     "a": 3,
+     "e": "\"Sabır\" sözcüğü \"etmek\" yardımcı fiiliyle birleşirken ikinci hecedeki ünlüsünü yitirir ve \"sabretmek\" biçiminde bitişik yazılır. Memnun olmak ve ziyaret etmek yapılarında ses olayı olmadığından ayrı, şükretmek (ünlü düşmesi) ve reddetmek (ünsüz türemesi) ise bitişik yazılır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde çekim ekinden sonra yapım eki getirilmiş bir sözcük vardır?",
+     "o": [
+      "Bütün sorunları tek tek çözdü.",
+      "Masadaki kitapları kütüphaneye götürdü.",
+      "Sabahları erkenden yürüyüşe çıkar.",
+      "Yolculuk boyunca hiç konuşmadı.",
+      "Bahçeyi her akşam sular."
+     ],
+     "a": 1,
+     "e": "\"Masadaki\" sözcüğünde bulunma hâl eki \"-da\"dan sonra sıfat yapan \"-ki\" eki gelmiştir; çekim ekinden sonra yapım eki getirilmiştir. Sorunları, sabahları, yolculuk ve sular sözcüklerinde bu sıralama yoktur; \"yolculuk\" yalnızca yapım eki, \"sular\" ise yapım ve çekim ekini olağan sırayla almıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"-ı\" eki aşağıdaki cümlelerin hangisinde fiilden ad yapım eki olarak kullanılmıştır?",
+     "o": [
+      "Kardeşi okulda birinci oldu.",
+      "Arabanın kapısı açık kalmış.",
+      "Kitabı masanın üstüne bıraktı.",
+      "Odanın ışığı sabaha kadar yandı.",
+      "Bu kentin doğusu dağlarla çevrilidir."
+     ],
+     "a": 4,
+     "e": "\"Doğu\" sözcüğü \"doğ-\" fiiline \"-u\" eki getirilerek türemiş bir yön adıdır; sonundaki \"-su\" iyelik ekidir. Kardeşi, kapısı ve ışığı sözcüklerinde ek iyelik eki; kitabı sözcüğünde belirtme hâl ekidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"-ar, -er\" eki yapım eki olarak kullanılmıştır?",
+     "o": [
+      "Annem her sabah çay demler.",
+      "Akar suyun sesi uzaktan duyuluyordu.",
+      "Soğuktan dudakları morarmıştı.",
+      "Bu çocuk büyüyünce iyi bir ressam olur.",
+      "Kuşlar her bahar bu bahçeye gelir."
+     ],
+     "a": 2,
+     "e": "\"Morarmak\" sözcüğünde \"mor\" sıfatına \"-ar\" eki getirilerek yeni bir fiil türetilmiştir; bu addan fiil yapım ekidir. \"Demler\", \"olur\" ve \"gelir\" sözcüklerinde ek geniş zaman kip ekidir; \"akar su\" öbeğinde ise sıfat-fiil ekidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi yapıca diğerlerinden farklıdır?",
+     "o": [
+      "Ayakkabı",
+      "Gözlük",
+      "Yazıcı",
+      "Kırgın",
+      "Sevinç"
+     ],
+     "a": 0,
+     "e": "\"Ayakkabı\" sözcüğü \"ayak\" ve \"kap\" sözcüklerinden oluşmuş birleşik bir sözcüktür. Gözlük, yazıcı, kırgın ve sevinç sözcükleri tek bir köke yapım eki getirilerek oluşmuş türemiş sözcüklerdir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi türemiştir?",
+     "o": [
+      "Çiçek",
+      "Kalem",
+      "Masa",
+      "Yatak",
+      "Pencere"
+     ],
+     "a": 3,
+     "e": "\"Yatak\" sözcüğü \"yat-\" fiil köküne \"-ak\" fiilden ad yapım eki getirilerek türemiştir. Çiçek, kalem, masa ve pencere sözcükleri yapım eki almamış basit sözcüklerdir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki fiillerden hangisi yapıca basittir?",
+     "o": [
+      "Temizlemek",
+      "Göçmek",
+      "İyileşmek",
+      "Yaşlanmak",
+      "Azalmak"
+     ],
+     "a": 1,
+     "e": "\"Göç\" kökü hem ad hem fiil olarak kullanılan ortak bir köktür; \"göçmek\" fiilinde yapım eki yoktur, sözcük basittir. Temizle- (-le), iyileş- (-leş), yaşlan- (-lan) ve azal- (-al) addan fiil yapım eki almış türemiş fiillerdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Gözlemcilerimiz\" sözcüğünün çözümlemesiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Üç yapım eki almıştır.",
+      "Sözcükte addan fiil yapım eki vardır.",
+      "İki çekim eki almıştır.",
+      "Gövde, sözcükte birden çok kez oluşmuştur.",
+      "Kökü bir fiil köküdür."
+     ],
+     "a": 4,
+     "e": "Sözcük göz (ad kökü) + -le (addan fiil) + -m (fiilden ad) + -ci (addan ad) + -ler (çokluk) + -imiz (iyelik) biçiminde ayrılır. Üç yapım eki, iki çekim eki vardır ve gözle-, gözlem, gözlemci olmak üzere üç gövde oluşmuştur. Kök \"göz\" ise ad köküdür; bu nedenle kökün fiil olduğu yargısı yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisi yapım eki almış bir fiil gövdesidir?",
+     "o": [
+      "Okumak",
+      "Yazmak",
+      "Sulamak",
+      "Gelmek",
+      "Koşmak"
+     ],
+     "a": 2,
+     "e": "\"Sulamak\" sözcüğünde \"su\" adına \"-la\" addan fiil yapım eki gelmiştir; \"sula-\" bir fiil gövdesidir. Oku-, yaz-, gel-, koş- ise yapım eki almamış fiil kökleridir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"-lık\" eki, bir şeyin konulduğu yer ya da eşya anlamı katmıştır?",
+     "o": [
+      "Ayakkabılarını kapının yanındaki ayakkabılığa koydu.",
+      "Bu dostluk yıllarca sürdü.",
+      "Kışlık yakacağımızı erkenden aldık.",
+      "Gözlüğünü takınca her şeyi net gördü.",
+      "Herkese iyilik yapmayı severdi."
+     ],
+     "a": 0,
+     "e": "\"Ayakkabılık\" sözcüğünde ek, ayakkabıların konulduğu yeri ya da eşyayı bildirmektedir. Dostluk ve iyilik soyut kavram, kışlık bir zaman için olan, gözlük ise bir organ için kullanılan araç anlamı taşır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir çekim ekidir?",
+     "o": [
+      "Addan ad yapan \"-lık\"",
+      "Fiilden ad yapan \"-gı\"",
+      "Addan fiil yapan \"-la\"",
+      "Bulunma hâl eki \"-da\"",
+      "Edilgen çatı eki \"-ıl\""
+     ],
+     "a": 3,
+     "e": "Hâl ekleri sözcüğe yeni anlam katmaz, onun cümle içindeki görevini belirler; bu nedenle çekim ekidir. \"-lık\", \"-gı\", \"-la\" ve \"-ıl\" yeni sözcük türeten yapım ekleridir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde ses düşmesi nedeniyle kök, ekli biçimde farklı görünmektedir?",
+     "o": [
+      "Kitaplar",
+      "Burnu",
+      "Evimiz",
+      "Okulda",
+      "Gözlük"
+     ],
+     "a": 1,
+     "e": "\"Burnu\" sözcüğünde \"burun\" köküne iyelik eki gelince ikinci hecedeki dar ünlü düşmüştür; kök \"burun\"dur. Kitaplar, evimiz, okulda ve gözlük sözcüklerinde kökte ses düşmesi yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisinin kökü yanlış verilmiştir?",
+     "o": [
+      "Sevgi: sev-",
+      "Yolcu: yol",
+      "Ağzı: ağız",
+      "Durak: dur-",
+      "Kıvrık: kıvr-"
+     ],
+     "a": 4,
+     "e": "\"Kıvrık\" sözcüğünde \"kıvır-\" kökü ek alırken ünlü düşmesine uğramıştır; kök sözlükteki biçimiyle \"kıvır-\" olarak yazılmalıdır. Öteki köklerin hepsi doğru verilmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük bağlam gereği basit sayılır? (altı çizili sözcükler tırnak içindedir)",
+     "o": [
+      "Bardak ağzına kadar \"dolu\" idi.",
+      "Bu \"yazı\" çok özenle hazırlanmış.",
+      "Gece \"dolu\" yağınca seralar zarar gördü.",
+      "Arabayı \"yıkatmak\" için yıkamacıya götürdü.",
+      "\"Kazancının\" yarısını biriktirdi."
+     ],
+     "a": 2,
+     "e": "Yağış adı olan \"dolu\" günümüzde basit kabul edilir. \"Dolu bardak\" anlamındaki \"dolu\" ise \"dol-\" fiilinden türemiştir. Yazı (yaz- + -ı), yıkatmak (yıka- + -t) ve kazanç (kazan- + -ç) türemiş sözcüklerdir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisinde fiilden ad yapım eki yoktur?",
+     "o": [
+      "Yoldaş",
+      "Başlangıç",
+      "Yorgun",
+      "Süpürge",
+      "Gelenek"
+     ],
+     "a": 0,
+     "e": "\"Yoldaş\" sözcüğü \"yol\" ad köküne \"-daş\" addan ad yapım eki getirilerek oluşmuştur. Başlangıç (başla- + -ngıç), yorgun (yor- + -gun), süpürge (süpür- + -ge) ve gelenek (gel- + -enek) fiil köklerinden ad türetilmiş sözcüklerdir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde iki yapım eki vardır?",
+     "o": [
+      "Bilgisizlik",
+      "Kitaplık",
+      "Seçim",
+      "İzleyici",
+      "Evler"
+     ],
+     "a": 3,
+     "e": "\"İzleyici\" sözcüğü iz + -le + -yici biçiminde iki yapım eki almıştır. Bilgisizlik (bil- + -gi + -siz + -lik) üç yapım eki; kitaplık ve seçim birer yapım eki almıştır; \"evler\" ise yalnızca çekim eki almıştır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisindeki fiil, kurallı birleşik fiildir?",
+     "o": [
+      "Toplantıda bütün sorulara yanıt verdi.",
+      "Merdivenden inerken az kalsın düşeyazdı.",
+      "Kapıyı sertçe kapatıp çıktı.",
+      "Arkadaşına bu konuda yardım etti.",
+      "Yıllar sonra köyüne geri döndü."
+     ],
+     "a": 1,
+     "e": "\"Düşeyazmak\" yaklaşma bildiren kurallı birleşik fiildir ve bitişik yazılır. \"Yanıt vermek\" ve \"yardım etmek\" ad ile fiilin oluşturduğu birleşik yapılar; \"kapatıp çıktı\" iki ayrı eylem; \"döndü\" ise basit bir fiildir.",
+     "l": 3
+    },
+    {
+     "q": "\"Kardeşimgil bu yaz köyde kalacak.\" cümlesindeki \"kardeşimgil\" sözcüğüyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yalnızca çekim eki almıştır.",
+      "Birleşik bir sözcüktür.",
+      "Kökü fiil köküdür.",
+      "İki yapım eki almıştır.",
+      "Çekim ekinden sonra yapım eki almıştır."
+     ],
+     "a": 4,
+     "e": "Sözcükte \"kardeş\" köküne önce 1. tekil iyelik eki \"-im\" (çekim), ardından aile anlamı katan \"-gil\" (yapım) eki gelmiştir. Bu, çekim ekinden sonra yapım eki gelebilen istisnalardan biridir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi anlam kayması yoluyla oluşmuş birleşik bir bitki adıdır?",
+     "o": [
+      "Pazartesi",
+      "Kaynana",
+      "Aslanağzı",
+      "Gökyüzü",
+      "Bilgisayar"
+     ],
+     "a": 2,
+     "e": "\"Aslanağzı\" bir çiçek adıdır; \"aslan\" ve \"ağız\" sözcükleri gerçek anlamlarından uzaklaşarak yeni bir varlığı karşılamıştır. Pazartesi ve kaynana ses düşmesiyle, gökyüzü ad tamlaması kalıbından, bilgisayar ad ile fiilden oluşmuştur; bunlar bitki adı değildir.",
+     "l": 2
+    },
+    {
+     "q": "\"Yaşlandırılmış\" sözcüğüyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kökü bir ad köküdür ve üç yapım eki almıştır.",
+      "Kökü bir fiil köküdür ve iki yapım eki almıştır.",
+      "Birleşik bir sözcüktür.",
+      "Yalnızca çekim eki almıştır.",
+      "Dört yapım eki almıştır."
+     ],
+     "a": 0,
+     "e": "Sözcük yaş (ad kökü) + -lan (addan fiil) + -dır (ettirgen) + -ıl (edilgen) + -mış biçiminde ayrılır. \"-mış\" kip ya da sıfat-fiil ekidir ve yapım eki sayılmaz. Bu nedenle sözcükte üç yapım eki vardır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki eklerden hangisi addan ad yapım ekidir?",
+     "o": [
+      "-gan",
+      "-ıntı",
+      "-la",
+      "-sız",
+      "-ıl"
+     ],
+     "a": 3,
+     "e": "\"-sız\" eki ad soylu sözcüklerden yoksunluk bildiren yeni adlar türetir (susuz, evsiz). \"-gan\" ve \"-ıntı\" fiilden ad, \"-la\" addan fiil, \"-ıl\" fiilden fiil yapım ekidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"-ın\" eki fiilden fiil yapım eki olarak kullanılmıştır?",
+     "o": [
+      "Kitabın kapağı yırtılmış.",
+      "Aynanın karşısında özenle giyindi.",
+      "Bu çantanın rengi çok güzel.",
+      "Lütfen yerlerinize oturun.",
+      "Annenin sözünü dinle."
+     ],
+     "a": 1,
+     "e": "\"Giyinmek\" sözcüğünde \"giy-\" fiiline dönüşlülük bildiren \"-in\" eki gelmiştir; bu fiilden fiil yapım ekidir. \"Kitabın, çantanın, annenin\" sözcüklerinde ilgi eki, \"oturun\" sözcüğünde emir kipinin 2. çoğul kişi eki vardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi gövde değildir?",
+     "o": [
+      "Kitaplık",
+      "Yolcu",
+      "Sevgi",
+      "Temizle-",
+      "Kitaplar"
+     ],
+     "a": 4,
+     "e": "Gövde, kökün yapım eki almış biçimidir. \"Kitaplar\" sözcüğünde yalnızca çokluk eki vardır; bu çekim eki gövde oluşturmaz. Öteki sözcüklerin hepsi yapım eki almıştır.",
+     "l": 2
+    },
+    {
+     "q": "\"Okuldaki öğrenciler, öğretmenlerinin anlattıklarını dikkatle dinlediler.\" cümlesindeki sözcüklerle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "\"Okuldaki\" sözcüğünde çekim ekinden sonra yapım eki gelmiştir.",
+      "\"Dikkatle\" sözcüğünde yapım eki yoktur.",
+      "\"Öğrenciler\" sözcüğü yalnızca çekim eki almıştır.",
+      "\"Dinlediler\" sözcüğünde kip ve kişi ekleri vardır.",
+      "\"Okuldaki\" sözcüğünün kökü bir ad köküdür."
+     ],
+     "a": 2,
+     "e": "\"Öğrenci\" sözcüğü \"öğren-\" fiiline \"-ci\" eki getirilerek türemiştir; sözcük yalnızca çekim eki almış değildir. \"Okuldaki\" sözcüğünde bulunma eki \"-da\"dan sonra \"-ki\" gelmiştir. \"Dikkatle\" sözcüğündeki \"-le\", \"ile\" edatının ek biçimidir; yeni sözcük türetmez.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi ünsüz türemesiyle oluşmuş birleşik fiildir?",
+     "o": [
+      "Hissetmek",
+      "Kaybolmak",
+      "Sabretmek",
+      "Yardım etmek",
+      "Gelebilmek"
+     ],
+     "a": 0,
+     "e": "\"His + etmek\" birleşirken \"s\" ünsüzü ikizleşmiş ve \"hissetmek\" oluşmuştur; bu ünsüz türemesidir. Kaybolmak ve sabretmek ünlü düşmesiyle oluşmuştur; yardım etmek ayrı yazılan, ses olayı bulunmayan bir yapıdır; gelebilmek kurallı birleşik fiildir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinin yapısı \"ad kökü + addan fiil yapım eki + fiilden ad yapım eki\" biçimindedir?",
+     "o": [
+      "Seçmen",
+      "Tuzluk",
+      "Kırıntı",
+      "Gözlem",
+      "Yolcu"
+     ],
+     "a": 3,
+     "e": "\"Gözlem\" sözcüğü göz (ad) + -le (addan fiil) + -m (fiilden ad) biçimindedir. Seçmen (seç- + -men) fiil kökünden; tuzluk ve yolcu ad kökünden birer ekle; kırıntı fiil kökünden tek ekle türemiştir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde \"-ma, -me\" eki kalıcı bir ad oluşturmuştur?",
+     "o": [
+      "Bu konuda kimseyle konuşma.",
+      "Akşam yemeğinde patlıcan kızartması vardı.",
+      "Kitap okumayı çok severdi.",
+      "Erken kalkmanın faydalarını anlattı.",
+      "Sınav sonucunu beklemeden çıktı."
+     ],
+     "a": 1,
+     "e": "\"Kızartma\" bir yemek adı olarak kalıplaşmıştır; ek yapım eki niteliği kazanmıştır. \"Konuşma\" sözcüğünde olumsuzluk eki, \"okumayı\" ve \"kalkmanın\" sözcüklerinde isim-fiil eki vardır; \"beklemeden\" ise zarf-fiildir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisi hem birleşik hem de türemiştir?",
+     "o": [
+      "Hanımeli",
+      "Gözlükçü",
+      "Kahvaltı",
+      "Ayakkabı",
+      "Bilgisayarcı"
+     ],
+     "a": 4,
+     "e": "\"Bilgisayarcı\" sözcüğünde önce \"bilgisayar\" birleşik sözcüğü oluşmuş, ardından ona \"-cı\" yapım eki getirilmiştir. Hanımeli, kahvaltı ve ayakkabı yalnızca birleşik; gözlükçü ise yalnızca türemiştir.",
+     "l": 2
+    },
+    {
+     "q": "Kök için aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Anlamlıdır.",
+      "Daha küçük anlamlı parçalara ayrılamaz.",
+      "Yapım eki almış biçimidir.",
+      "Ad ya da fiil kökü olabilir.",
+      "Ekler aldığında ses değişikliğine uğrayabilir."
+     ],
+     "a": 2,
+     "e": "Yapım eki almış biçim gövdedir, kök değildir. Kök anlamlı, bölünemez, ad ya da fiil kökü olabilen ve ek alırken ses değişikliğine uğrayabilen en yalın biçimdir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcük çiftlerinden hangisinde ikinci sözcük, birincisinden yapım eki yoluyla türemiştir?",
+     "o": [
+      "Yaz- / yazar",
+      "Kitap / kitaplar",
+      "Gel- / geldi",
+      "Ev / evde",
+      "Göz / gözler"
+     ],
+     "a": 0,
+     "e": "\"Yazar\" sözcüğü bir meslek adı olarak \"yaz-\" fiilinden kalıcı ad yapan \"-ar\" ekiyle türemiştir. Diğer çiftlerde ikinci sözcük yalnızca çekim eki (çokluk, kip-kişi, hâl) almıştır ve yeni bir kavram oluşmamıştır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde ekler \"yapım + yapım + çekim\" sırasıyla dizilmiştir?",
+     "o": [
+      "Evlerimiz",
+      "Gözlükçü",
+      "Kitaplarda",
+      "Yolculuğa",
+      "Sevgiler"
+     ],
+     "a": 3,
+     "e": "\"Yolculuğa\" sözcüğü yol + -cu (yapım) + -luk (yapım) + -a (çekim) biçimindedir. Evlerimiz ve kitaplarda yalnızca çekim eki almıştır; gözlükçü iki yapım eki alıp çekim eki almamıştır; sevgiler ise sev- + -gi + -ler biçiminde yalnızca bir yapım ve bir çekim eki almıştır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sözcüklerden hangisinin kökü, diğerlerinin kökünden farklı türdedir?",
+     "o": [
+      "Taşlık",
+      "Kazı",
+      "Yolcu",
+      "Evcil",
+      "Tuzlu"
+     ],
+     "a": 1,
+     "e": "\"Kazı\" sözcüğü \"kaz-\" (kazmak) fiil köküne \"-ı\" eki getirilerek türemiştir. Taşlık (taş), yolcu (yol), evcil (ev) ve tuzlu (tuz) sözcüklerinin kökleri ad köküdür.",
+     "l": 2
+    },
+    {
+     "q": "\"Arkadaşlarımızla eski gazeteleri dikkatle inceledik.\" cümlesinde yapım eki almış kaç sözcük vardır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 1,
+     "e": "\"Arkadaşlarımızla\" sözcüğünde \"arka\" adına \"-daş\" yapım eki gelmiştir; \"inceledik\" sözcüğünde \"ince\" sıfatına \"-le\" addan fiil yapım eki gelmiştir. \"Eski\" ve \"gazeteleri\" basittir; \"dikkatle\" sözcüğündeki \"-le\" ise \"ile\" edatının ek biçimidir ve yeni sözcük türetmez. Yapım eki almış iki sözcük vardır.",
      "l": 3
     }
    ]
