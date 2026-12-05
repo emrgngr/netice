@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -33,6 +34,12 @@ import 'exam_screen.dart' show ExamScreen, openCardsPreview;
 import 'general_stats_screen.dart';
 import 'grade_scale_screen.dart';
 import 'help_screen.dart';
+import 'class_results_xlsx_screen.dart';
+import 'license_screen.dart';
+import 'online_exam_screen.dart' show OnlineExamScreen;
+import 'phone_link_screen.dart';
+import 'race_screen.dart';
+import 'student_bundle_screen.dart';
 import 'home_screen.dart' show startScanFlow;
 import 'invite_screen.dart';
 import 'lan_sync_screen.dart';
@@ -73,7 +80,10 @@ class _Target {
   final Future<void> Function(BuildContext, String)? cls;
   final IconData icon;
   final Section? section;
-  const _Target({this.page, this.tab, this.action, this.exam, this.cls, this.icon = Icons.search_rounded, this.section});
+
+  /// Menüde hangi grupta durduğu (featureEntries verir).
+  MenuGroupId group = MenuGroupId.help;
+  _Target({this.page, this.tab, this.action, this.exam, this.cls, this.icon = Icons.search_rounded, this.section});
 }
 
 Future<void> _push(BuildContext c, Widget w) => Navigator.of(c).push(MaterialPageRoute(builder: (_) => w));
@@ -135,137 +145,199 @@ Future<String?> _pickClass(BuildContext context) async {
   );
 }
 
-SearchEntry _feature(String title, String subtitle, String keywords, _Target t, {double boost = 0}) =>
-    SearchEntry(SearchKind.feature, title, subtitle: subtitle, keywords: keywords, ref: t, boost: boost);
+SearchEntry _feature(MenuGroupId g, String title, String subtitle, String keywords, _Target t, {double boost = 0}) =>
+    SearchEntry(SearchKind.feature, title, subtitle: subtitle, keywords: keywords, ref: t..group = g, boost: boost);
+
+/// Hamburger menünün grupları; sıra menüdeki sıradır (en çok kullanılan üstte).
+enum MenuGroupId {
+  exam(Icons.document_scanner_rounded),
+  results(Icons.query_stats_rounded),
+  institution(Icons.groups_rounded),
+  share(Icons.send_rounded),
+  library(Icons.local_library_rounded),
+  lesson(Icons.co_present_rounded),
+  account(Icons.diamond_rounded),
+  settings(Icons.settings_rounded),
+  help(Icons.help_rounded);
+
+  final IconData icon;
+  const MenuGroupId(this.icon);
+
+  String get title => switch (this) {
+    MenuGroupId.exam => tr('Sınav ve okuma'),
+    MenuGroupId.results => tr('Sonuçlar ve analiz'),
+    MenuGroupId.institution => tr('Sınıflar ve kurum'),
+    MenuGroupId.share => tr('Sonuç paylaşımı'),
+    MenuGroupId.library => tr('Kütüphane ve soru bankası'),
+    MenuGroupId.lesson => tr('Derste'),
+    MenuGroupId.account => tr('Pro ve hesap'),
+    MenuGroupId.settings => tr('Ayarlar'),
+    MenuGroupId.help => tr('Yardım ve tanıtım'),
+  };
+}
+
+/// Menü: aramadaki özelliklerin aynısı, gruplar hâlinde. Aramaya eklenen her
+/// özellik menüde de kendiliğinden görünür.
+List<(MenuGroupId, List<SearchEntry>)> menuGroups() {
+  final all = featureEntries();
+  return [
+    for (final g in MenuGroupId.values)
+      if (all.any((e) => (e.ref as _Target).group == g)) (g, [for (final e in all) if ((e.ref as _Target).group == g) e]),
+  ];
+}
+
+/// Menü ve arama satırlarındaki renkli simge.
+Widget featureIcon(SearchEntry e, {double size = 36}) => _kindIcon(e, size: size);
+
+bool get _mobile => defaultTargetPlatform == TargetPlatform.android || defaultTargetPlatform == TargetPlatform.iOS;
 
 /// Uygulamanın özellikleri: başlık, açıklama ve (Türkçe + İngilizce) ek sözcükler.
 List<SearchEntry> featureEntries() => [
-  _feature(tr('Yeni sınav'), tr('Cevap anahtarıyla başlayın'), 'sinav olustur ekle cevap anahtari quiz test exam new',
+  _feature(MenuGroupId.exam, tr('Yeni sınav'), tr('Cevap anahtarıyla başlayın'), 'sinav olustur ekle cevap anahtari quiz test exam new',
       _Target(page: () => const NewExamScreen(), section: Section.newExam), boost: 2),
-  _feature(tr('Kâğıt okut'), tr('Fotoğraf, taranmış PDF ya da telefondan'), 'okut oku tara kamera optik form kagit scan read',
+  _feature(MenuGroupId.exam, tr('Kâğıt okut'), tr('Fotoğraf, taranmış PDF ya da telefondan'), 'okut oku tara kamera optik form kagit scan read',
       _Target(action: startScanFlow, section: Section.scan), boost: 2),
-  _feature(tr('Tüm sınıfları toplu okut'), tr('Birden çok sınıfa verilen sınavın kâğıtları karışık okutulur, her kâğıt doğru sınıfa yerleşir'),
+  _feature(MenuGroupId.exam, tr('Tüm sınıfları toplu okut'), tr('Birden çok sınıfa verilen sınavın kâğıtları karışık okutulur, her kâğıt doğru sınıfa yerleşir'),
       'toplu okut tum siniflar subeler karisik ortak sinav hepsi bulk all classes scan mixed',
       _Target(action: startScanFlow, section: Section.scan), boost: 1),
-  _feature(tr('Sınıflar ve öğrenciler'), tr('Öğrenci ekleyin, listeyi Excel ya da e-Okul\'dan aktarın'),
+  if (_mobile)
+    _feature(MenuGroupId.exam, tr('Bilgisayara okut'), tr('Bilgisayardaki sınavın kâğıtlarını bu telefonla okutun (aynı Wi-Fi)'),
+        'bilgisayara okut telefon bilgisayar wifi aktar pc computer scan phone',
+        _Target(action: PhoneLinkScreen.open, icon: Icons.computer_rounded)),
+  _feature(MenuGroupId.institution, tr('Sınıflar ve öğrenciler'), tr('Öğrenci ekleyin, listeyi Excel ya da e-Okul\'dan aktarın'),
       'ogrenci sinif sube liste ekle excel e-okul eokul aktar pdf word students class import',
       _Target(tab: 1, section: Section.classes)),
-  _feature(tr('Genel analiz'), tr('Tüm sınıflar ve sınava giren tüm öğrenciler bir arada'),
+  _feature(MenuGroupId.results, tr('Genel analiz'), tr('Tüm sınıflar ve sınava giren tüm öğrenciler bir arada'),
       'istatistik analiz ortalama basari grafik statistics', _Target(page: () => const GeneralStatsScreen(), section: Section.stats)),
-  _feature(tr('Toplu optik form'), tr('Birden çok ders ve sınıf için isimli formlar tek PDF\'te'),
+  _feature(MenuGroupId.exam, tr('Toplu optik form'), tr('Birden çok ders ve sınıf için isimli formlar tek PDF\'te'),
       'toplu optik form yazdir cikti tum siniflar dersler isimli bulk batch print answer sheets',
       _Target(page: () => const BatchFormsScreen(), section: Section.exams)),
-  _feature(tr('Okunan formlar toplu çıktı'), tr('Sınavdan sonra okutulan işaretli kâğıtlar, bütün dersler ve sınıflar için tek PDF\'te'),
+  _feature(MenuGroupId.exam, tr('Okunan formlar toplu çıktı'), tr('Sınavdan sonra okutulan işaretli kâğıtlar, bütün dersler ve sınıflar için tek PDF\'te'),
       'okunan isaretli kagit form toplu cikti yazdir pdf tum siniflar dersler marked scanned sheets print bulk',
       _Target(page: () => const MarkedBatchScreen(), section: Section.exams)),
-  _feature(tr('Okunamayan kâğıtlar'), tr('Okunamayan cevap kâğıtları ve kâğıdı okutulmayan öğrenciler, sınıf ve derse göre'),
+  _feature(MenuGroupId.exam, tr('Okunamayan kâğıtlar'), tr('Okunamayan cevap kâğıtları ve kâğıdı okutulmayan öğrenciler, sınıf ve derse göre'),
       'okunamayan okunmayan kagit form hata okutulmadi girmeyen eksik elle gir yeniden oku unread failed missing sheets manual',
       _Target(page: () => const UnreadScansScreen(), section: Section.unread)),
-  _feature(tr('Şube karşılaştırması'), tr('Şubeleri yan yana karşılaştırın'), 'sube sinif karsilastir compare',
+  _feature(MenuGroupId.results, tr('Şube karşılaştırması'), tr('Şubeleri yan yana karşılaştırın'), 'sube sinif karsilastir compare',
       _Target(page: () => const CompareScreen(), section: Section.compare)),
-  _feature(tr('Örnek raporlar'), tr('Uygulamanın hazırladığı raporların örnekleri'),
+  _feature(MenuGroupId.results, tr('Örnek raporlar'), tr('Uygulamanın hazırladığı raporların örnekleri'),
       'rapor ornek pdf karne word excel report sample', _Target(page: () => const SampleReportsScreen(), section: Section.samples)),
-  _feature(tr('Kütüphane'), tr('Soru bankası, notlar ve kitapçıklar'), 'soru bankasi kutuphane library question bank',
+  _feature(MenuGroupId.library, tr('Kütüphane'), tr('Soru bankası, notlar ve kitapçıklar'), 'soru bankasi kutuphane library question bank',
       _Target(tab: 2, section: Section.library)),
-  _feature(tr('Yeni soru ekle'), tr('Soru bankasına soru yazın'), 'soru ekle yaz bankasi question add',
+  _feature(MenuGroupId.library, tr('Yeni soru ekle'), tr('Soru bankasına soru yazın'), 'soru ekle yaz bankasi question add',
       _Target(action: (c) => QuestionEditorScreen.open(c), icon: Icons.add_comment_rounded)),
-  _feature(tr('Kitapçık hazırla'), tr('Soru bankasından sınav kâğıdı'),
+  _feature(MenuGroupId.library, tr('Kitapçık hazırla'), tr('Soru bankasından sınav kâğıdı'),
       'kitapcik sinav kagidi a b c d karisik word pdf booklet', _Target(action: (c) => BookletWizardScreen.open(c), section: Section.booklet)),
-  _feature(tr('Belgeden soruları ayıkla'), tr('PDF, Word ya da fotoğraftaki soruları bankaya alın'),
+  _feature(MenuGroupId.library, tr('Belgeden soruları ayıkla'), tr('PDF, Word ya da fotoğraftaki soruları bankaya alın'),
       'ayikla belge pdf word fotograf yapay zeka soru extract', _Target(page: () => const ExtractQuestionsScreen(), icon: Icons.document_scanner_outlined)),
-  _feature(tr('Notlar'), tr('Konu notları ve hap bilgiler'), 'not hap bilgi konu ozet notes',
+  _feature(MenuGroupId.library, tr('Notlar'), tr('Konu notları ve hap bilgiler'), 'not hap bilgi konu ozet notes',
       _Target(page: () => const LibraryScreen(initialTab: 1), icon: Icons.sticky_note_2_outlined)),
-  _feature(tr('Soru bankası analizi'), tr('Güçlük, ayırt edicilik ve belirtke tablosu'),
+  _feature(MenuGroupId.library, tr('Soru bankası analizi'), tr('Güçlük, ayırt edicilik ve belirtke tablosu'),
       'analiz guclik ayirt edicilik belirtke bloom', _Target(page: () => const LibraryScreen(initialTab: 4), icon: Icons.insights_rounded)),
-  _feature(tr('Ders sunumu'), tr('Belgeden hap bilgi, özet ya da anlatım sunumu; 20 şablon'),
+  _feature(MenuGroupId.lesson, tr('Ders sunumu'), tr('Belgeden hap bilgi, özet ya da anlatım sunumu; 20 şablon'),
       'sunum slayt powerpoint pptx ders anlatim hap bilgi ozet sablon presentation slides',
       _Target(page: () => const LibraryScreen(initialTab: 3), icon: Icons.slideshow_outlined)),
-  _feature(tr('Kurum logosu'), tr('Kitapçık kapağı ve optik form için logo yükleyin'), 'logo amblem okul kurs kurum png kapak logo',
+  _feature(MenuGroupId.lesson, tr('Ekrandan sınav (kâğıtsız)'), tr('Öğrenciler sınavı telefon ya da bilgisayardan çözer'),
+      'ekrandan online kagitsiz dijital sinav wifi tarayici online exam paperless',
+      _Target(exam: (c, e) => OnlineExamScreen.open(c, e), icon: Icons.devices_rounded)),
+  _feature(MenuGroupId.lesson, tr('Yarışma başlat'), tr('Soru bankasından sınıf içi bilgi yarışması'),
+      'yarisma bilgi yarismasi oyun quiz sinif ici avatar race competition game',
+      _Target(action: (c) => RaceScreen.open(c), icon: Icons.emoji_events_rounded)),
+  _feature(MenuGroupId.institution, tr('Kurum logosu'), tr('Kitapçık kapağı ve optik form için logo yükleyin'), 'logo amblem okul kurs kurum png kapak logo',
       _Target(page: () => const LibraryScreen(initialTab: 5), icon: Icons.shield_outlined)),
-  _feature(tr('Kazanım listeleri'), tr('Müfredat kazanımlarını içe aktarın'), 'kazanim mufredat liste outcome curriculum',
+  _feature(MenuGroupId.library, tr('Kazanım listeleri'), tr('Müfredat kazanımlarını içe aktarın'), 'kazanim mufredat liste outcome curriculum',
       _Target(page: () => const OutcomeListsScreen(), icon: Icons.checklist_rounded)),
-  _feature(tr('Dönem sonu raporu'), tr('Dönem notu, kazanım karnesi, e-Okul ve Excel'),
+  _feature(MenuGroupId.results, tr('Dönem sonu raporu'), tr('Dönem notu, kazanım karnesi, e-Okul ve Excel'),
       'donem sonu not karne e-okul eokul excel word term report', _Target(page: () => const TermScreen(), section: Section.term)),
-  _feature(tr('Kurum bilgileri'), tr('Resmî yazı başlığı ve imza alanı'),
+  _feature(MenuGroupId.institution, tr('Kurum bilgileri'), tr('Resmî yazı başlığı ve imza alanı'),
       'kurum okul resmi yazi baslik imza mudur ogretmen school', _Target(page: () => const SchoolScreen(), section: Section.school)),
-  _feature(tr('Not sistemi'), tr('Puanların nota çevrilmesi'), 'not sistemi harf not olcek grade scale',
+  _feature(MenuGroupId.institution, tr('Not sistemi'), tr('Puanların nota çevrilmesi'), 'not sistemi harf not olcek grade scale',
       _Target(page: () => const GradeScaleScreen(), icon: Icons.grade_rounded)),
-  _feature(tr('Optik form şablonları'), tr('Kendi formunuz ya da yayınevi formu'),
+  _feature(MenuGroupId.exam, tr('Optik form şablonları'), tr('Kendi formunuz ya da yayınevi formu'),
       'optik form sablon yayinevi template', _Target(page: () => const TemplatesScreen(), icon: Icons.grid_on_rounded)),
-  _feature(tr('Wi-Fi ile aktarma'), tr('Telefondan bilgisayara sınav ve sonuç aktarın'),
+  _feature(MenuGroupId.exam, tr('Wi-Fi ile aktarma'), tr('Telefondan bilgisayara sınav ve sonuç aktarın'),
       'wifi aktar telefon bilgisayar esitle senkron transfer sync', _Target(page: () => const LanSyncScreen(), icon: Icons.wifi_rounded)),
-  _feature(tr('Netice Pro'), tr('Tüm özellikler, reklamsız'), 'pro abonelik satin al fiyat premium subscription',
+  _feature(MenuGroupId.account, tr('Netice Pro'), tr('Tüm özellikler, reklamsız'), 'pro abonelik satin al fiyat premium subscription',
       _Target(page: () => const ProScreen(), section: Section.pro)),
-  _feature(tr('Arkadaşını davet et'), tr('Davet edin, ikiniz de kazanın'), 'davet arkadas indirim kod invite',
+  _feature(MenuGroupId.account, tr('Arkadaşını davet et'), tr('Davet edin, ikiniz de kazanın'), 'davet arkadas indirim kod invite',
       _Target(page: () => const InviteScreen(), icon: Icons.card_giftcard_rounded)),
-  _feature(tr('Okul paketi teklifi'), tr('Tüm öğretmenler için toplu lisans'), 'okul paketi teklif kurum lisans school',
+  _feature(MenuGroupId.account, tr('Okul paketi teklifi'), tr('Tüm öğretmenler için toplu lisans'), 'okul paketi teklif kurum lisans school',
       _Target(page: () => const SchoolOfferScreen(), icon: Icons.apartment_rounded)),
-  _feature(tr('Profil'), tr('Pro, hesap ve kurum bilgileri'), 'profil hesap google drive yedek account',
+  _feature(MenuGroupId.account, tr('Kurum lisansı'), tr('Kurum kodunuz varsa buradan girin'),
+      'kurum lisansi kod okul lisans yonetici license institution',
+      _Target(page: () => const LicenseScreen(), icon: Icons.apartment_rounded)),
+  _feature(MenuGroupId.account, tr('Profil'), tr('Pro, hesap ve kurum bilgileri'), 'profil hesap google drive yedek account',
       _Target(tab: 3, section: Section.profile)),
-  _feature(tr('Ayarlar'), tr('Yedekleme, tema, dil ve ses'), 'ayar yedek geri yukle tema gece modu dil ses titresim settings backup',
+  _feature(MenuGroupId.settings, tr('Ayarlar'), tr('Yedekleme, tema, dil ve ses'), 'ayar yedek geri yukle tema gece modu dil ses titresim settings backup',
       _Target(tab: 4, section: Section.settings)),
-  _feature(tr('Dil'), tr('Uygulamanın dilini değiştirin'), 'dil language english turkce',
+  _feature(MenuGroupId.settings, tr('Dil'), tr('Uygulamanın dilini değiştirin'), 'dil language english turkce',
       _Target(action: pickLanguage, icon: Icons.translate_rounded)),
-  _feature(tr('Kullanma kılavuzu'), tr('Adım adım anlatım'), 'yardim kilavuz nasil help guide pdf indir',
+  _feature(MenuGroupId.help, tr('Kullanma kılavuzu'), tr('Adım adım anlatım'), 'yardim kilavuz nasil help guide pdf indir',
       _Target(page: () => const HelpScreen(), section: Section.help)),
-  _feature(tr('Sık sorulan sorular'), tr('Aranabilir cevaplar'), 'sss soru cevap faq',
+  _feature(MenuGroupId.help, tr('Sık sorulan sorular'), tr('Aranabilir cevaplar'), 'sss soru cevap faq',
       _Target(page: () => const HelpScreen(initialTab: 1), icon: Icons.quiz_outlined)),
-  _feature(tr('Video rehber'), tr('Açılıştan raporlara kadar, sesli anlatımla adım adım.'), 'video rehber izle egitim',
+  _feature(MenuGroupId.help, tr('Video rehber'), tr('Açılıştan raporlara kadar, sesli anlatımla adım adım.'), 'video rehber izle egitim',
       _Target(action: (c) => VideoLibraryScreen.open(c), icon: Icons.play_circle_outline_rounded)),
-  _feature(tr('Tanıtım videosu'), tr('Netice\'yi 3 dakikada tanıyın. İndirip Instagram, YouTube ya da WhatsApp\'ta paylaşabilirsiniz.'),
+  _feature(MenuGroupId.help, tr('Tanıtım videosu'), tr('Netice\'yi 3 dakikada tanıyın. İndirip Instagram, YouTube ya da WhatsApp\'ta paylaşabilirsiniz.'),
       'tanitim video reels shorts paylas',
       _Target(action: (c) => VideoGuideScreen.open(c, section: VideoGuide.promo, title: tr('Tanıtım videosu')), icon: Icons.movie_rounded)),
-  _feature(tr('Müzik'), tr('Ünlü bestecilerin telifsiz eserleri: çalışırken arka planda dinleyin'),
+  _feature(MenuGroupId.lesson, tr('Müzik'), tr('Ünlü bestecilerin telifsiz eserleri: çalışırken arka planda dinleyin'),
       'muzik sarki klasik beethoven mozart bach chopin dede efendi itri turk sanat fon arka plan music song classical',
       _Target(page: () => const MusicScreen(), section: Section.music)),
-  _feature(tr('Neden Netice?'), tr('Ne kadar zaman kazandırır?'), 'neden zaman kazanc why',
+  _feature(MenuGroupId.help, tr('Neden Netice?'), tr('Ne kadar zaman kazandırır?'), 'neden zaman kazanc why',
       _Target(page: () => const WhyNeticeScreen(), section: Section.why)),
-  _feature(tr('Uygulamayı indir'), tr('Telefon, tablet ve bilgisayar için'), 'indir android iphone windows mac download',
+  _feature(MenuGroupId.help, tr('Uygulamayı indir'), tr('Telefon, tablet ve bilgisayar için'), 'indir android iphone windows mac download',
       _Target(page: () => const DownloadScreen(), icon: Icons.download_rounded)),
   // Bir sınav üzerinde çalışanlar.
-  _feature(tr('Sınav sonuçları ve raporu'), tr('Puanlar, madde analizi ve PDF rapor'),
+  _feature(MenuGroupId.results, tr('Sınav sonuçları ve raporu'), tr('Puanlar, madde analizi ve PDF rapor'),
       'sonuc rapor puan madde analizi pdf karne result', _Target(exam: (c, e) => _push(c, ExamScreen(examId: e.id)), section: Section.exams)),
-  _feature(tr('Sınav ayarları'), tr('Cevap anahtarı, puanlama ve kitapçıklar'), 'ayar cevap anahtari puanlama kitapcik degistir duzenle',
+  _feature(MenuGroupId.exam, tr('Sınav ayarları'), tr('Cevap anahtarı, puanlama ve kitapçıklar'), 'ayar cevap anahtari puanlama kitapcik degistir duzenle',
       _Target(exam: (c, e) => _push(c, ExamSettingsScreen(examId: e.id)), icon: Icons.tune_rounded)),
-  _feature(tr('Klasik puan gir'), tr('Açık uçlu soruların puanları'), 'klasik acik uclu yazili puan rubrik',
+  _feature(MenuGroupId.exam, tr('Klasik puan gir'), tr('Açık uçlu soruların puanları'), 'klasik acik uclu yazili puan rubrik',
       _Target(exam: (c, e) => _push(c, OpenScoresScreen(examId: e.id)), icon: Icons.edit_note_rounded)),
-  _feature(tr('Öğrenci karneleri'), tr('Her öğrenciye ayrı karne'), 'karne ogrenci pdf paylas veli',
+  _feature(MenuGroupId.results, tr('Öğrenci karneleri'), tr('Her öğrenciye ayrı karne'), 'karne ogrenci pdf paylas veli',
       _Target(exam: (c, e) => openCardsPreview(c, e), icon: Icons.badge_rounded)),
-  _feature(tr('Velilere gönder'), tr('Sonuçları WhatsApp ya da e-postayla iletin'), 'veli whatsapp e-posta gonder sms parent',
+  _feature(MenuGroupId.results, tr('Excel sonuç belgesi'), tr('Kurum başlıklı, sınıf ortalamalı ve imza alanlı Excel dosyası'),
+      'excel xlsx sonuc belgesi tablo sinif listesi imza results spreadsheet',
+      _Target(exam: ClassResultsXlsxScreen.open, icon: Icons.table_view_rounded)),
+  _feature(MenuGroupId.results, tr('Toplu belge çıktısı'), tr('Öğrenci belgelerini tek PDF ya da ZIP olarak alın'),
+      'toplu belge cikti karne pdf zip yazdir ogrenci bulk print documents',
+      _Target(exam: (c, e) => StudentBundleScreen.open(c, e), icon: Icons.print_rounded)),
+  _feature(MenuGroupId.share, tr('Velilere gönder'), tr('Sonuçları WhatsApp ya da e-postayla iletin'), 'veli whatsapp e-posta gonder sms parent',
       _Target(exam: openBulkParentSend, icon: Icons.send_rounded)),
-  _feature(tr('Sonuçlarım'), tr('Öğrenci ve veli: karekodlu sonuç kartını okutun, sonuç bu cihazda açılır'),
+  _feature(MenuGroupId.share, tr('Sonuçlarım'), tr('Öğrenci ve veli: karekodlu sonuç kartını okutun, sonuç bu cihazda açılır'),
       'sonuclarim ogrenci veli sonuc karekod okut kart sifre results',
       _Target(page: () => const ResultsInboxScreen(), icon: Icons.qr_code_scanner_rounded)),
-  _feature(tr('Telefonsuz sonuç dağıtımı'), tr('Sonuç köşesi, akıllı tahta, kapalı fiş ve kodlu ilan listesi'),
+  _feature(MenuGroupId.share, tr('Telefonsuz sonuç dağıtımı'), tr('Sonuç köşesi, akıllı tahta, kapalı fiş ve kodlu ilan listesi'),
       'telefonsuz askeri polis jandarma sonuc kosesi kiosk akilli tahta kapali fis kodlu liste pano kod karti',
       _Target(exam: (c, e) => OfflineResultsScreen.open(c, e), icon: Icons.desktop_windows_rounded)),
-  _feature(tr('Sonuçlarım karekodu'), tr('Her öğrenciye sonucunu taşıyan şifreli karekod; sunucu yok'),
+  _feature(MenuGroupId.share, tr('Sonuçlarım karekodu'), tr('Her öğrenciye sonucunu taşıyan şifreli karekod; sunucu yok'),
       'sonuclarim karekod qr ogrenci sonuc sayfasi sifre kart telefon site results',
       _Target(exam: (c, e) => ResultsPublishScreen.open(c, e), icon: Icons.qr_code_2_rounded)),
-  _feature(tr('Notları aktar'), tr('Google Classroom ya da Moodle'), 'classroom moodle not aktar gonder export',
+  _feature(MenuGroupId.share, tr('Notları aktar'), tr('Google Classroom ya da Moodle'), 'classroom moodle not aktar gonder export',
       _Target(exam: openGradeExport, icon: Icons.upload_rounded)),
-  _feature(tr('Kişisel tekrar testi'), tr('Her öğrenciye yanlışlarından test'), 'tekrar test yanlis kisisel telafi review',
+  _feature(MenuGroupId.results, tr('Kişisel tekrar testi'), tr('Her öğrenciye yanlışlarından test'), 'tekrar test yanlis kisisel telafi review',
       _Target(exam: (c, e) => openPersonalReview(c, e), icon: Icons.replay_rounded)),
-  _feature(tr('Kavram yanılgıları'), tr('Çalışma grupları ve benzer yanlışlar'), 'kavram yanilgisi calisma grubu yanlis ogretim',
+  _feature(MenuGroupId.results, tr('Kavram yanılgıları'), tr('Çalışma grupları ve benzer yanlışlar'), 'kavram yanilgisi calisma grubu yanlis ogretim',
       _Target(exam: (c, e) => TeachingScreen.open(c, e), icon: Icons.psychology_rounded)),
-  _feature(tr('Çok dersli deneme'), tr('TYT ve LGS düzeni, ders ders net ve puan'), 'deneme tyt lgs ders net puan katsayi',
+  _feature(MenuGroupId.exam, tr('Çok dersli deneme'), tr('TYT ve LGS düzeni, ders ders net ve puan'), 'deneme tyt lgs ders net puan katsayi',
       _Target(exam: (c, e) => SectionsScreen.open(c, e.id), icon: Icons.view_week_rounded)),
-  _feature(tr('Ortak sınav'), tr('Birden çok şubenin aynı sınavı'), 'ortak sinav sube birlestir',
+  _feature(MenuGroupId.exam, tr('Ortak sınav'), tr('Birden çok şubenin aynı sınavı'), 'ortak sinav sube birlestir',
       _Target(exam: openCommonExamMenu, icon: Icons.merge_rounded)),
-  _feature(tr('Kazanım takibi'), tr('Sınıfın kazanım başarısı'), 'kazanim takip basari sinif mastery',
+  _feature(MenuGroupId.results, tr('Kazanım takibi'), tr('Sınıfın kazanım başarısı'), 'kazanim takip basari sinif mastery',
       _Target(cls: MasteryScreen.open, icon: Icons.track_changes_rounded)),
   // Ayarlar sayfasındaki işler.
-  _feature(tr('Yedekle ve geri yükle'), tr('Verilerinizi dosyaya kaydedin'), 'yedek geri yukle yedekleme backup restore',
+  _feature(MenuGroupId.settings, tr('Yedekle ve geri yükle'), tr('Verilerinizi dosyaya kaydedin'), 'yedek geri yukle yedekleme backup restore',
       _Target(tab: 4, icon: Icons.backup_rounded)),
-  _feature(tr('Gece modu'), tr('Açık ya da koyu görünüm'), 'gece modu karanlik koyu tema dark',
+  _feature(MenuGroupId.settings, tr('Gece modu'), tr('Açık ya da koyu görünüm'), 'gece modu karanlik koyu tema dark',
       _Target(tab: 4, icon: Icons.dark_mode_rounded)),
-  _feature(tr('Okuma sesi ve titreşim'), tr('Kâğıt okununca ses ve titreşim'), 'ses titresim melodi okuma sesi',
+  _feature(MenuGroupId.settings, tr('Okuma sesi ve titreşim'), tr('Kâğıt okununca ses ve titreşim'), 'ses titresim melodi okuma sesi',
       _Target(tab: 4, icon: Icons.volume_up_rounded)),
-  _feature(tr('Gizlilik politikası'), tr('Veriler yalnızca bu cihazda'), 'gizlilik kvkk veri privacy',
+  _feature(MenuGroupId.settings, tr('Gizlilik politikası'), tr('Veriler yalnızca bu cihazda'), 'gizlilik kvkk veri privacy',
       _Target(tab: 4, icon: Icons.lock_outline_rounded)),
-  _feature(tr('Geri bildirim'), tr('Görüşlerinizi dosya olarak kaydedip iletin'), 'geri bildirim oneri hata sikayet feedback',
+  _feature(MenuGroupId.help, tr('Geri bildirim'), tr('Görüşlerinizi dosya olarak kaydedip iletin'), 'geri bildirim oneri hata sikayet feedback',
       _Target(tab: 4, icon: Icons.chat_bubble_outline_rounded)),
-  _feature(tr('Tanıtımı yeniden izle'), tr('Netice\'yi 4 adımda tanıyın'), 'tanitim baslangic onboarding',
+  _feature(MenuGroupId.help, tr('Tanıtımı yeniden izle'), tr('Netice\'yi 4 adımda tanıyın'), 'tanitim baslangic onboarding',
       _Target(page: () => const OnboardingScreen(), icon: Icons.play_circle_outline)),
 ];
 
@@ -435,7 +507,7 @@ class _Key extends StatelessWidget {
 }
 
 /// Aramayı açar: telefonda tam ekran, geniş ekranda üstte açılan pencere.
-Future<void> openSearch(BuildContext context, {SearchTab? onTab}) async {
+Future<void> openSearch(BuildContext context, {SearchTab? onTab, String query = ''}) async {
   final wide = MediaQuery.sizeOf(context).width >= 900;
   final picked = wide
       ? await showGeneralDialog<SearchEntry>(
@@ -457,12 +529,12 @@ Future<void> openSearch(BuildContext context, {SearchTab? onTab}) async {
               child: Padding(
                 padding: const EdgeInsets.all(24),
                 child: ConstrainedBox(
-                    constraints: const BoxConstraints(maxWidth: 780, maxHeight: 640), child: const SearchPanel()),
+                    constraints: const BoxConstraints(maxWidth: 780, maxHeight: 640), child: SearchPanel(query: query)),
               ),
             ),
           ),
         )
-      : await Navigator.of(context).push<SearchEntry>(MaterialPageRoute(builder: (_) => const SearchScreen()));
+      : await Navigator.of(context).push<SearchEntry>(MaterialPageRoute(builder: (_) => SearchScreen(query: query)));
   if (picked == null || !context.mounted) return;
   await openSearchEntry(context, picked, onTab: onTab);
 }
@@ -535,17 +607,21 @@ Future<void> openSearchEntry(BuildContext context, SearchEntry e, {SearchTab? on
 
 /// Telefonda tam ekran arama.
 class SearchScreen extends StatelessWidget {
-  const SearchScreen({super.key});
+  final String query;
+  const SearchScreen({super.key, this.query = ''});
 
   @override
-  Widget build(BuildContext context) => const Scaffold(body: SafeArea(child: SearchPanel(fullScreen: true)));
+  Widget build(BuildContext context) => Scaffold(body: SafeArea(child: SearchPanel(fullScreen: true, query: query)));
 }
 
 /// Arama alanı ve sonuçlar. Sonuç seçilince Navigator.pop(entry).
 /// Klavyeyle: ↑↓ sonuçlar arasında gezinir, Enter açar, Esc kapatır.
 class SearchPanel extends StatefulWidget {
   final bool fullScreen;
-  const SearchPanel({super.key, this.fullScreen = false});
+
+  /// Başlangıç sorgusu (ör. menüdeki aramadan gelen).
+  final String query;
+  const SearchPanel({super.key, this.fullScreen = false, this.query = ''});
 
   /// Testler ve önizleme için başlangıç sorgusu.
   static String? debugQuery;
@@ -555,7 +631,7 @@ class SearchPanel extends StatefulWidget {
 }
 
 class _SearchPanelState extends State<SearchPanel> {
-  late final _ctl = TextEditingController(text: SearchPanel.debugQuery ?? '');
+  late final _ctl = TextEditingController(text: SearchPanel.debugQuery ?? widget.query);
   late final _focus = FocusNode(onKeyEvent: _onKey);
   List<SearchEntry>? _all;
   late final List<SearchEntry> _features = featureEntries();
