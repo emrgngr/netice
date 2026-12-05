@@ -24,9 +24,22 @@
 
 İlk yardımın amaçları arasında **ilaç vererek tedavi etmek, teşhis koymak, dikiş atmak** gibi tıbbi işlemler yoktur. Bu durum, Sağlık Bakanlığı İlk Yardım Yönetmeliği'nin çizdiği çerçeveyle de uyumludur: İlk yardım, eğitimli kişilerin belirli sınırlar içinde yaptığı bir müdahaledir.
 
+:::ornek Örnek 1 — Olumsuz kök
+Aşağıdakilerden hangisi ilk yardımın amaçları arasında **yer almaz**?
+A) Hayati tehlikeyi ortadan kaldırmak
+B) Yaşamsal fonksiyonların sürdürülmesini sağlamak
+C) Hasta veya yaralıya uygun ilacı vererek tedaviye başlamak
+D) Hasta veya yaralının durumunun kötüleşmesini önlemek
+E) İyileşmeyi kolaylaştırmak
+---
+Çözüm: Doğru cevap **C**. İlk yardım; teşhis koyma, ilaç verme ve tedavi etme gibi tıbbi işlemleri kapsamaz. İlk yardımcı yalnız eğitimini aldığı sınırlar içinde, sağlık ekibi gelene kadar durumu korumaya ve yaşamı sürdürmeye yönelik müdahalede bulunur. A, B, D ve E, ilk yardımın dört temel amacıdır. Benzer çeldiriciler "dikiş atmak", "teşhis koymak" veya "kırığı yerine oturtmak" biçiminde de karşınıza çıkabilir.
+:::
+
 ### İlk yardımcının özellikleri
 
 İyi bir ilk yardımcı **sakin ve kendine güvenen** olmalı, olay yerini hızla değerlendirip **önce kendi güvenliğini** sağlamalı, çevredekileri organize edebilmeli, hasta/yaralıya moral vermeli ve kendi yetki ve bilgisinin sınırını bilmelidir. "Bildiğinden fazlasını yapmamak" ilk yardımın altın kuralıdır; yanlış ve gereksiz müdahale (ör. kırık şüphesi olan kişiyi gereksiz yere hareket ettirmek) yaralıya ek zarar verebilir.
+
+**Sınav ipucu:** İlk yardım sorularında "teşhis koymak, ilaç vermek, tedavi etmek" ifadeleri ilk yardımın kapsamı dışındadır; ilk yardımcının altın kuralı bildiğinden fazlasını yapmamaktır.
 
 ## 2. İlk Yardımın Temel Uygulamaları: KBK
 
@@ -65,6 +78,8 @@ Yaralıların kimlik numaraları, kan grupları, sigorta bilgileri gibi bilgiler
 
 Kurtarma, olay yerinde hasta/yaralıya yapılan değerlendirme ve müdahaledir. Burada en kritik ilke, hasta/yaralının **gereksiz yere hareket ettirilmemesidir**; özellikle omurga yaralanması şüphesinde yanlış bir hareket kalıcı felce yol açabilir. Kişinin hemen yerinden alınmasını zorunlu kılan durumlar yalnızca **yangın, patlama tehlikesi, zehirli gaz, sel, çökme riski** gibi yaşamı doğrudan tehdit eden çevresel tehlikelerdir.
 
+**Sınav ipucu:** KBK sıralaması (Koruma → Bildirme → Kurtarma) bozulmaz; olay yeri güvenliği sağlanmadan yaralıya yaklaşmayı öneren seçenekler yanlıştır.
+
 ## 3. Hayat Kurtarma Zinciri
 
 Ani gelişen hayati tehlikelerde kişinin yaşama şansı, birbirine bağlı halkalardan oluşan bir zincirin eksiksiz işlemesine bağlıdır. İlk yardım eğitimlerinde zincir şu halkalarla anlatılır:
@@ -75,6 +90,29 @@ Ani gelişen hayati tehlikelerde kişinin yaşama şansı, birbirine bağlı hal
 4. **Hastanede tedavi** (acil servis ve ileri tedavi)
 
 Zincirin ilk iki halkası **ilk yardımcının** sorumluluğundadır. Kalbi durmuş birinde her dakika gecikme yaşama şansını belirgin biçimde azalttığından, ambulans gelene kadar geçen sürede yapılan temel yaşam desteği belirleyicidir.
+
+:::ornek Örnek 2 — Sıralama
+Ani kalp durması geçiren bir kişide hayat kurtarma zincirinin halkaları aşağıda karışık olarak verilmiştir:
+
+I. Ambulans ekibinin ileri yaşam desteği uygulaması
+
+II. Durumun erken tanınması ve 112'nin aranması
+
+III. Hastanede ileri tedavi
+
+IV. Olay yerinde temel yaşam desteği uygulanması
+
+Buna göre halkaların doğru sıralaması hangisidir?
+A) IV – II – I – III
+B) II – I – IV – III
+C) I – II – IV – III
+D) IV – I – II – III
+E) II – IV – I – III
+---
+Çözüm: Doğru cevap **E**. Zincir, durumun erken tanınması ve 112'nin aranmasıyla başlar (II); ardından olay yerinde ilk yardım ve temel yaşam desteği gelir (IV); ambulans ekibi ulaşınca ileri yaşam desteği uygular (I); son halka hastanedeki tedavidir (III). İlk iki halka ilk yardımcının sorumluluğundadır. A, yetişkinde önce yardım çağrılması ilkesini bozar; B ve D ambulans müdahalesini olay yerindeki temel yaşam desteğinin önüne koyar; C ise zinciri ambulansla başlatır.
+:::
+
+**Sınav ipucu:** Hayat kurtarma zincirinde ilk iki halkanın ilk yardımcıya ait olduğunu ve sıranın tanıma/112 ile başladığını hatırlayın.
 
 ## 4. Hasta/Yaralının Değerlendirilmesi
 
@@ -109,9 +147,30 @@ Hayati tehlike yoksa ya da giderildiyse, hasta/yaralı **baştan aşağı** sist
 
 Çocuk ve bebeklerde nabız ve solunum sayıları yetişkinlerden **daha yüksektir**. Kılcal dolumun 2 saniyeyi aşması dolaşımın bozulduğunu (ör. şok) düşündürür.
 
+:::ornek Örnek 3 — Tablo yorumu
+Bir ilk yardım eğitiminde üç yetişkinin ikincil değerlendirmede ölçülen yaşam bulguları aşağıdaki gibidir:
+
+| Kişi | Nabız (dk) | Solunum (dk) | Kılcal dolum |
+|---|---|---|---|
+| K | 72 | 16 | 1,5 saniye |
+| L | 88 | 18 | 4 saniye |
+| M | 64 | 14 | 2 saniye |
+
+Bu bulgulara göre hangisinde ya da hangilerinde **dolaşımın bozulduğunu düşündüren** bir bulgu vardır?
+A) Yalnız K
+B) Yalnız L
+C) K ve M
+D) L ve M
+E) K, L ve M
+---
+Çözüm: Doğru cevap **B**. Üç kişinin nabız (60–100) ve solunum (12–20) sayıları yetişkin için normal aralıktadır. Ayırt edici bulgu kılcal dolum zamanıdır: Rengin yaklaşık 2 saniye içinde geri gelmesi normaldir; L'de 4 saniye sürmesi dolaşımın bozulduğunu (ör. şok) düşündürür. M'deki 2 saniye normal sınırdadır, K'deki 1,5 saniye ise normaldir. Bu nedenle K veya M'yi içeren seçenekler yanlıştır.
+:::
+
 :::dikkat Sık yapılan hata
 Temel yaşam desteğine başlama kararı **nabız aranarak verilmez.** Eğitimli olmayan ya da sınırlı eğitimli kişilerin nabzı yanlış değerlendirme olasılığı yüksektir. Karar ölçütü: **Bilinç yok + normal solunum yok → temel yaşam desteğine başla.** Nabız alma yerleri ise ikincil değerlendirme ve yaşam bulguları için bilinmesi gereken bilgilerdir.
 :::
+
+**Sınav ipucu:** TYD'ye başlama kararı nabızla değil, bilinç ve normal solunumun yokluğuyla verilir; nabız ve kılcal dolum ikincil değerlendirmenin konusudur.
 
 ## 5. Yetişkinde Temel Yaşam Desteği (TYD)
 
@@ -139,6 +198,17 @@ Temel yaşam desteğine başlama kararı **nabız aranarak verilmez.** Eğitimli
 - **Gevşeme:** Her basıdan sonra göğsün **tamamen eski hâline gelmesine** izin verilir; ancak eller göğüsten kaldırılmaz. Kalbin yeniden kanla dolması bu gevşeme sırasında olur.
 - Basılara verilen aralar **en aza** indirilir.
 
+:::ornek Örnek 4 — İşlem
+Yetişkine temel yaşam desteği uygulayan bir ilk yardımcı, önerilen hız aralığına uyarak bir döngüdeki 30 göğüs basısını yapmaktadır. Bu 30 bası yaklaşık kaç saniye sürer?
+A) 5–6 saniye
+B) 10–12 saniye
+C) 25–30 saniye
+D) 15–18 saniye
+E) 30–36 saniye
+---
+Çözüm: Doğru cevap **D**. Dakikada 120 bası hızında bir bası 60 ÷ 120 = 0,5 saniye, 30 bası 15 saniye sürer; dakikada 100 bası hızında bir bası 0,6 saniye, 30 bası 18 saniye sürer. Bu nedenle 30 bası yaklaşık 15–18 saniyede tamamlanır. B daha yüksek bir hızı (dakikada 150–180), C ve E ise çok yavaş bir hızı (dakikada yaklaşık 50–72 bası) gösterir; bu hızlarda yeterli dolaşım sağlanamaz. Bu hesap, 30 : 2 döngülerinin ritmini oturtmaya da yardım eder.
+:::
+
 ### Kurtarıcı nefes tekniği
 
 Hava yolu baş geri – çene yukarı pozisyonuyla açık tutulur, alındaki elin baş ve işaret parmaklarıyla **burun kapatılır**, ilk yardımcı normal bir nefes alıp dudaklarını kişinin ağzının çevresine sızdırmaz biçimde yerleştirir ve yaklaşık **1 saniye** süreyle, göğsün kalktığını görecek kadar üfler. İki nefes arasında göğsün inmesi beklenir. Aşırı güçlü ve hızlı üflemek havanın mideye kaçmasına ve kusmaya yol açar. Ağızdan ağıza solunum yapmak istemeyen ya da yapamayan ilk yardımcı, **yalnızca göğüs basısı** uygulamasına kesintisiz devam etmelidir; bu, hiçbir şey yapmamaktan çok daha iyidir.
@@ -151,7 +221,7 @@ Hava yolu baş geri – çene yukarı pozisyonuyla açık tutulur, alındaki eli
 
 Olay yerinde ikinci bir eğitimli kişi varsa yorgunluğu önlemek için yaklaşık her 2 dakikada (5 döngüde) bir görev değişimi yapılması önerilir.
 
-:::ornek Örnek 1 — Uygulama sırası
+:::ornek Örnek 5 — Uygulama sırası
 Sokakta yere yığılan bir yetişkinin yanına gelen ilk yardımcı olay yerinin güvenli olduğunu görmüştür. Kişi seslenmeye ve omzuna dokunmaya yanıt vermemektedir. İlk yardımcı çevredeki birinden 112'yi aramasını istemiştir.
 
 İlk yardımcının bundan sonra yapması gereken ilk uygulama aşağıdakilerden hangisidir?
@@ -164,6 +234,8 @@ E) Kişiyi oturtarak su içirmek
 ---
 Bilinç kapalı ve yardım çağrılmış; sıradaki adım **hava yolunu açmak ve solunumu değerlendirmektir.** Solunum değerlendirilmeden göğüs basısına (A) ya da koma pozisyonuna (C) karar verilemez: Solunum yoksa TYD, varsa koma pozisyonu uygulanır. Bilinçsiz kişide bilekten nabız aramak (D) güvenilir değildir ve zaman kaybettirir. Bilinçsiz kişiye ağızdan hiçbir şey verilmez (E). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Yetişkin TYD sayılarını birlikte ezberleyin: 30 : 2, dakikada 100–120 bası, 5–6 cm derinlik, göğüs kemiğinin alt yarısı, yaklaşık 2 dakikada bir görev değişimi.
 
 ## 6. Çocuk ve Bebekte Temel Yaşam Desteği
 
@@ -182,6 +254,26 @@ Bilinç kapalı ve yardım çağrılmış; sıradaki adım **hava yolunu açmak 
 
 Tek başına olan ilk yardımcı, çocuk ve bebekte **önce yaklaşık 1 dakika TYD** uygular, ardından 112'yi arar (telefon hoparlörde ise uygulamayı bırakmadan arar). Yetişkinde ise önce yardım çağrılır; çünkü yetişkinlerde ani kalp durmasının sık nedeni kalp ritim bozukluğudur ve OED'nin bir an önce ulaşması kritiktir.
 
+:::ornek Örnek 6 — Öncüllü
+Bilinci kapalı ve normal solunumu olmayan 6 aylık bir bebeğe temel yaşam desteği uygulanmaktadır. Bu uygulamayla ilgili aşağıdaki ifadelerden hangileri doğrudur?
+
+I. Göğüs basısı, göğüs kemiğinin alt yarısına iki parmakla uygulanır.
+
+II. Göğüs basısına başlamadan önce 5 kurtarıcı nefes verilir.
+
+III. Hava yolunu açmak için bebeğin başı mümkün olduğunca geriye itilir.
+
+A) I ve II
+B) Yalnız I
+C) Yalnız III
+D) I ve III
+E) II ve III
+---
+Çözüm: Doğru cevap **A**. Bebekte bası iki parmakla ve göğüs kemiğinin alt yarısına yapılır (I). Bebek ve çocuklarda kalp durması çoğunlukla solunum sorununa bağlı olduğundan uygulama 5 kurtarıcı nefesle başlar (II). III yanlıştır: Bebekte hava yolu **baş nötr (hafif geride)** pozisyonda açılır; başın aşırı geriye itilmesi yumuşak hava yolunu kapatabilir. III'ü içeren C, D ve E yanlış; B ise II'yi dışarıda bırakır.
+:::
+
+**Sınav ipucu:** Çocuk ve bebek sorularında farkları tek tabloda düşünün: 5 kurtarıcı nefesle başlama, bebekte iki parmak ve nötr baş pozisyonu, tek ilk yardımcıda önce 1 dakika TYD.
+
 ## 7. Otomatik Eksternal Defibrilatör (OED)
 
 **OED**, kalbin düzensiz ve etkisiz çalıştığı bazı ritim bozukluklarını kendisi analiz eden ve gerekiyorsa **elektrik şoku** vererek kalbin normal ritmine dönmesine yardım eden taşınabilir cihazdır. Havalimanı, alışveriş merkezi, spor salonu gibi kalabalık alanlarda bulunabilir. Kullanımı:
@@ -193,6 +285,8 @@ Tek başına olan ilk yardımcı, çocuk ve bebekte **önce yaklaşık 1 dakika 
 5. Şoktan hemen sonra, cihaz aksini söylemedikçe **göğüs basısına kaldığı yerden devam edilir.**
 
 OED, temel yaşam desteğinin yerini almaz; onu tamamlar. Cihaz getirilene kadar göğüs basısı kesintisiz sürdürülür.
+
+**Sınav ipucu:** OED sorularında analiz ve şok sırasında kimsenin dokunmaması, şoktan hemen sonra göğüs basısına devam edilmesi en sık sorulan iki ayrıntıdır.
 
 ## 8. İlk Yardım Pozisyonları
 
@@ -219,7 +313,7 @@ OED, temel yaşam desteğinin yerini almaz; onu tamamlar. Cihaz getirilene kadar
 | Bilinç kapalı, solunum var | Koma pozisyonu (omurga şüphesi yoksa) |
 | Bilinç kapalı, solunum yok | Sert zeminde sırtüstü, TYD |
 
-:::ornek Örnek 2 — Pozisyon
+:::ornek Örnek 7 — Pozisyon
 Bilinci kapalı olduğu belirlenen bir kişide bak-dinle-hisset yöntemiyle normal solunum olduğu tespit edilmiştir. Kişide omurga yaralanması şüphesi yoktur.
 
 Bu kişiye yapılacak en doğru uygulama aşağıdakilerden hangisidir?
@@ -232,6 +326,8 @@ E) Bacaklarını kaldırıp başını öne eğmek
 ---
 Bilinci kapalı **ama solunumu olan** kişiye TYD (A) uygulanmaz; risk, dilin geriye kayması ve kusmuğun hava yoluna kaçmasıdır. Bu nedenle omurga şüphesi yoksa **koma pozisyonu** verilir ve solunum düzenli izlenir. Bilinçsiz kişiye ağızdan bir şey verilmez (B), ayağa kaldırılmaz (D). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Pozisyon sorularında önce bilinç ve solunum durumuna, ardından yaralanma türüne bakın; omurga şüphesinde koma pozisyonu ilk tercih değildir.
 
 ## 9. Hava Yolu Tıkanıklığı (Yabancı Cisimle Boğulma)
 
@@ -264,7 +360,7 @@ Bebeklerde **karına bası (Heimlich) uygulanmaz**; iç organlar zarar görebili
 Öksürebilen kişinin sırtına vurmak, onu "kurtarmaya" çalışırken cismi daha derine itebilir. **Öksürebiliyorsa öksürsün.** Müdahale, öksürük etkisiz kaldığında (tam tıkanma) başlar. Ayrıca Heimlich manevrası **bebeklerde, şişman kişilerde ve ileri dönem hamilelerde** uygulanmaz.
 :::
 
-:::ornek Örnek 3 — Hava yolu tıkanması
+:::ornek Örnek 8 — Hava yolu tıkanması
 Yemek yerken aniden elleriyle boğazını tutan bir yetişkin konuşamamakta ve öksürememektedir; bilinci yerindedir.
 
 İlk yardımcının uygulaması gereken yöntem aşağıdakilerden hangisidir?
@@ -277,6 +373,8 @@ E) Hemen 30 : 2 temel yaşam desteğine başlamak
 ---
 Konuşamayan ve öksüremeyen bilinçli kişide **tam tıkanma** vardır; uygulanacak yöntem sırta vurma ve karına basıdır. Körlemesine parmakla arama (B) cismi daha derine itebilir; su (C) tıkanmayı ağırlaştırır. TYD (E) ancak kişi bilincini kaybederse başlatılır. Koma pozisyonu (A) bilinçsiz ve solunumu olan kişiye verilir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Kısmi tıkanmada öksürmeye teşvik edilir, müdahale edilmez; tam tıkanmada sırta vurma ve karına bası uygulanır, bilinç kaybolursa TYD'ye geçilir.
 
 ## 10. Yaralıyı Araçtan Çıkarma ve Taşıma
 
@@ -299,13 +397,15 @@ Yeterli yardımcı varsa çıkarma işlemi birden çok kişiyle ve boyun destekl
 
 Yaralının durumu, ilk yardımcı sayısı ve mesafeye göre farklı teknikler kullanılır: Tek ilk yardımcının kısa mesafede kullandığı **sürükleme** (koltuk altlarından ya da battaniye ile, baş-boyun ekseni korunarak), **destek vererek yürütme** (bilinci açık ve yürüyebilen hafif yaralılar), **kucakta taşıma** (hafif kişi ve çocuklar), **sırtta taşıma**; iki ya da daha çok kişinin yaptığı **iki elle oturtma (sandalye) yöntemi** ve **sedye ile taşıma** başlıcalarıdır. Omurga yaralanması şüphesinde taşıma mümkünse sert sedye ile ve en az üç-dört kişiyle, ekseni koruyarak yapılır.
 
+**Sınav ipucu:** Rentek manevrasının tek ilk yardımcı tarafından, omurga şüphesi olan ve araçtan çıkarılması zorunlu yaralıda kullanıldığını unutmayın.
+
 ## 11. Çoklu Yaralıda Önceliklendirme (Triyaj)
 
 Bir olay yerinde birden çok yaralı varsa, ilk yardımcı kısıtlı zamanı ve kaynağı en çok hayat kurtaracak biçimde kullanmak zorundadır. Bu sıralamaya **triyaj** denir. Temel ilke: **Hava yolu, solunum veya dolaşımı tehlikede olan** (ör. ciddi kanaması olan, bilinci kapalı) yaralılar önceliklidir. En çok bağıran yaralı her zaman en ağır olan değildir; sessiz, bilinci kapalı bir yaralı daha acil olabilir.
 
 Afet ve çok yaralılı olaylarda kullanılan renk kodlu sistemlerde genel olarak **kırmızı** hemen müdahale gerektiren, **sarı** müdahalesi kısa süre ertelenebilen, **yeşil** yürüyebilen hafif yaralı, **siyah** ise yaşam belirtisi olmayan kişiyi gösterir.
 
-:::ornek Örnek 4 — Öncelik
+:::ornek Örnek 9 — Öncelik
 Bir trafik kazasında ilk yardımcı dört yaralıyla karşılaşıyor: (1) Kolunda sıyrık olan ve yüksek sesle ağlayan genç, (2) Bilinci kapalı, solunumu düzensiz sürücü, (3) Bileğinde şişlik olan ve yürüyebilen yolcu, (4) Kalabalığı organize etmeye çalışan hafif yaralı.
 
 İlk yardımcı öncelikle hangi yaralıya müdahale etmelidir?
@@ -319,11 +419,13 @@ E) Önce en yakındakine
 Öncelik, **hava yolu, solunum ve dolaşımı** tehlikede olan yaralıdadır. Bilinci kapalı ve solunumu düzensiz sürücü hayati risk altındadır. Ağlayan ve bağıran yaralı (1) bilinçli ve soluyor demektir; şişlik (3) ve hafif yaralanma (4) beklenebilir. Yakınlık (E) öncelik ölçütü değildir. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Triyaj sorularında en çok bağıran değil, hava yolu, solunum veya dolaşımı tehlikede olan yaralı önceliklidir.
+
 ## 12. İlk Yardım Çantası ve Kişisel Korunma
 
 İlk yardım çantasında genel olarak **tek kullanımlık eldiven, steril gazlı bez, sargı bezi, üçgen sargı (askı), flaster, yara bandı, makas, çengelli iğne, el feneri, battaniye (özellikle termal battaniye), kişisel koruyucu maske** ve **ilk yardım el kitabı** bulunur. Antibiyotik, ağrı kesici gibi **ilaçlar** ilk yardım çantasının ilk yardımcı tarafından kullanılacak malzemeleri arasında yer almaz; çünkü ilk yardımcı ilaç vermez. Araçlarda bulundurulması gereken ilk yardım çantasının içeriği ayrıca mevzuatla belirlenmiştir.
 
-:::ornek Örnek 5 — Öncüller
+:::ornek Örnek 10 — Öncüller
 Yetişkinde temel yaşam desteğiyle ilgili aşağıdaki ifadelerden hangileri doğrudur?
 
 I. Kişi sert ve düz bir zemine sırtüstü yatırılır.
@@ -340,7 +442,7 @@ E) I, II, III ve IV
 I doğrudur: Yumuşak zeminde (yatak) bası etkisiz kalır. II doğrudur: Yetişkinde oran 30 : 2'dir. III yanlıştır: Bası yeri göğüs kemiğinin **alt yarısıdır**, derinlik **5–6 cm**'dir; 1–2 cm'lik bası kalpten kan pompalanmasını sağlamaz. IV doğrudur: Gevşeme, kalbin yeniden kanla dolması için gereklidir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — 112 görüşmesi
+:::ornek Örnek 11 — 112 görüşmesi
 112 acil çağrı merkezini arayan bir ilk yardımcının aşağıdaki davranışlarından hangisi **yanlıştır**?
 
 A) Olay yerinin adresini açık ve belirgin noktalarla tarif etmesi
@@ -351,6 +453,8 @@ E) Olay yerinde yapılan ilk yardım uygulamalarını anlatması
 ---
 112 görüşmesinde telefon **görevli kapatmadan kapatılmaz**; görevli ek bilgi isteyebilir veya ambulans gelene kadar yapılacakları telefonda tarif edebilir. Diğer seçeneklerin tamamı doğru bildirim örnekleridir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Kişisel korunmada eldiven ve gerekirse maske kullanımı ilk yardımcının kendi güvenliğinin parçasıdır; çanta içeriği sorularında ilaç bulunmadığına dikkat edin.
 
 ## 13. Özet Tablo
 
@@ -377,6 +481,8 @@ E) Olay yerinde yapılan ilk yardım uygulamalarını anlatması
 **K-B-K** ile başla: Kendini koru, 112'yi bildir, sonra kurtar. Bilinç yok ve normal solunum yoksa düşünme, **30 bas – 2 nefes ver**; göğsün ortası, 5–6 cm, dakikada 100–120, her basıdan sonra göğüs geri gelsin. Bilinç yok ama solunum varsa **yan yatır**. Çocuk ve bebekte önce **5 nefes**. Öksürebilene **dokunma**, öksüremeyene **5 sırt + 5 karın**.
 :::
 
+**Sınav ipucu:** Özet tablodaki sayısal değerleri (oranlar, derinlikler, süreler) bir kâğıda ezberden yazarak kontrol edin.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **Sıralama soruları:** KBK sırası, TYD adımları, hayat kurtarma zinciri. Sıralamanın mantığını kurun: güvenlik → yardım çağırma → değerlendirme → müdahale.
@@ -384,6 +490,8 @@ E) Olay yerinde yapılan ilk yardım uygulamalarını anlatması
 3. **"İlk yardımcı ne yapmamalıdır?"** soruları: İlaç vermek, bilinçsiz kişiye su içirmek, gereksiz yere yaralıyı hareket ettirmek, kişiyi sarsmak doğru cevaplardır.
 4. **Pozisyon eşleştirme:** Bilinç ve solunum durumunu ayırarak karar verin.
 5. **Yaş grubuna göre fark:** Yetişkin-çocuk-bebek tablosunu karşılaştırmalı çalışın; soruda "bebek" kelimesini gözden kaçırmayın.
+
+**Sınav ipucu:** Sıralama sorularında her seçeneğin ilk adımına bakmak çoğu zaman yeterlidir: güvenlik, bilinç kontrolü ve yardım çağırma her zaman en önde gelir.
 
 :::dayanak Kaynak ve dayanak
 Sağlık Bakanlığı İlk Yardım Yönetmeliği ve bu yönetmelik kapsamındaki ilk yardım eğitim içeriği ile MEB sürücü kursu "İlk Yardım" ders içeriği esas alınarak, uluslararası resüsitasyon kılavuzlarının genel ilkeleri doğrultusunda özgün olarak hazırlanmıştır. Temel yaşam desteği algoritmaları ve sayısal değerler, kılavuzların periyodik güncellemeleriyle değişebilir; uygulamada en güncel resmi eğitim içeriği esas alınmalıdır. Bu metin bir eğitim materyalidir; uygulamalı ilk yardım eğitiminin yerini tutmaz.

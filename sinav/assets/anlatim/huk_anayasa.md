@@ -26,9 +26,36 @@ Anayasa kelimesi iki farklı anlamda kullanılır. **Maddi anlamda anayasa**, de
 
 1982 Anayasası **yazılı, sert** ve **kazuistik** (ayrıntılı) bir anayasadır. Seçim tarihleri, sayılar, kurulların yapısı gibi kanunla düzenlenebilecek pek çok konuyu ayrıntılı biçimde hükme bağlamıştır. Bu ayrıntıcılık, 1982 Anayasası'nın çok sayıda değişikliğe uğramasının nedenlerinden biridir.
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıdaki anayasa türleri ile açıklamalar eşleştirilmiştir.
+
+I. Yumuşak anayasa
+
+II. Sert anayasa
+
+III. Çerçeve anayasa
+
+a) Olağan kanunlarla aynı usulle değiştirilebilen anayasa
+
+b) Temel ilkeleri koyup ayrıntıyı kanun koyucuya bırakan anayasa
+
+c) Değiştirilmesi olağan kanunlardan daha ağır bir usule bağlanmış anayasa
+
+Buna göre doğru eşleştirme hangisidir?
+A) I-a, II-b, III-c
+B) I-c, II-a, III-b
+C) I-a, II-c, III-b
+D) I-b, II-c, III-a
+E) I-c, II-b, III-a
+---
+Çözüm: Doğru cevap **C**. Yumuşak anayasa kanun gibi değişir (I-a); sert anayasa özel ve ağır bir değişiklik usulüne bağlıdır (II-c); çerçeve anayasa ilkeleri koyar, ayrıntıyı kanuna bırakır (III-b). A ve D seçenekleri sertlik ölçütünü ayrıntı düzeyi ölçütüyle karıştırır; B ve E ise yumuşak ile sert anayasayı yer değiştirir. Sertlik "değiştirilme usulü", çerçeve/kazuistik ayrımı ise "ayrıntı düzeyi" ölçütüdür; iki ölçüt birbirinden bağımsızdır.
+:::
+
 ### Anayasacılık
 
 **Anayasacılık (meşrutiyetçilik)**, siyasal iktidarın keyfî kullanımını önlemek için iktidarın hukuk kurallarıyla sınırlandırılması ve bireyin temel hak ve özgürlüklerinin güvence altına alınması düşüncesidir. Bir devletin anayasasının bulunması, o devletin anayasacılık ilkelerine uygun olduğunu göstermez; önemli olan, anayasanın iktidarı gerçekten sınırlayıp sınırlamadığıdır. Anayasacılığın temel araçları şunlardır: kuvvetler ayrılığı, temel hakların güvencesi, bağımsız yargı, anayasa yargısı ve hukuk devleti.
+
+**Sınav ipucu:** Anayasa türü sorularında önce soruda hangi ölçütün (biçim, değiştirilme usulü, ayrıntı düzeyi, içerik) kastedildiğini belirleyin; 1982 Anayasası için "yazılı, sert, kazuistik" üçlüsü sık sorulur.
 
 ## 2. Kurucu İktidar
 
@@ -55,7 +82,25 @@ Tali kurucu iktidar, **mevcut anayasanın öngördüğü usule uyarak** anayasay
 | 360–399 oy | Cumhurbaşkanı geri göndermezse halkoylamasına sunulması zorunlu |
 | 400 ve üzeri oy | Cumhurbaşkanı doğrudan yayımlayabilir veya halkoylamasına sunabilir |
 
-:::ornek Örnek 1 — Kurucu iktidar
+:::ornek Örnek 2 — Öncüllü
+1982 Anayasası m. 175'teki değişiklik usulüne ilişkin aşağıdaki ifadelerden hangileri doğrudur?
+
+I. Anayasa değişikliği teklifi TBMM üye tamsayısının en az üçte biri tarafından yazıyla yapılır.
+
+II. Değişiklik teklifinin kabulü, gizli oyla üye tamsayısının beşte üç çoğunluğunu gerektirir.
+
+III. Beşte üç ile üçte iki arasında oyla kabul edilen bir değişiklik, Cumhurbaşkanınca Meclise geri gönderilmezse halkoylamasına sunulur.
+
+A) Yalnız I
+B) Yalnız III
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Çözüm: Doğru cevap **E**. Teklif için en az 200 milletvekilinin yazılı teklifi (I), kabul için gizli oyla en az 360 oy (II) gerekir. 360–399 arası oyla kabul edilen değişiklik ya Cumhurbaşkanınca yeniden görüşülmek üzere geri gönderilir ya da halkoylamasına sunulur (III). Üç öncül de m. 175'in içeriğidir; yalnız bir veya iki öncül içeren seçenekler eksik kalır. Sık yapılan hata, "halkoylaması yalnız 400'ün altındaki oylamalarda mümkündür" diye düşünmektir: 400 ve üzeri oyla kabul edilen değişikliği de Cumhurbaşkanı halkoylamasına sunabilir.
+:::
+
+:::ornek Örnek 3 — Kurucu iktidar
 TBMM'de, Cumhuriyetin niteliklerini düzenleyen Anayasa m. 2'den "sosyal" ibaresinin çıkarılmasını öngören bir değişiklik teklifi verilmiştir.
 
 Bu teklifle ilgili aşağıdakilerden hangisi doğrudur?
@@ -68,6 +113,8 @@ E) Anayasa Mahkemesi bu değişikliği ancak esas bakımından denetleyebilir.
 ---
 TBMM, anayasayı değiştirirken **tali kurucu iktidar** olarak hareket eder ve Anayasanın koyduğu sınırlarla bağlıdır. m. 4, m. 2'nin **değiştirilemeyeceğini ve değiştirilmesinin teklif edilemeyeceğini** öngörür; bu nedenle teklifin yapılması bile Anayasaya aykırıdır. A ve D, değişiklik usulünü uygulanabilir sanarak yanılır. B, asli ve tali kurucu iktidarı karıştırır. E yanlıştır; Anayasa Mahkemesi anayasa değişikliklerini **yalnızca şekil** bakımından denetler. Ancak m. 148, şekil denetiminin kapsamına "teklif çoğunluğunu" da dahil ettiğinden, değiştirilmesi teklif edilemeyen bir hükmün değiştirilmesi, öğretide ve AYM içtihadında şekil denetimi içinde değerlendirilmiştir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Asli kurucu iktidar "hukuken sınırsız", tali kurucu iktidar "anayasayla bağlı"dır; m. 175 sayılarını (200 teklif, 360 kabul, 400 doğrudan yayım) tablo olarak ezberleyin.
 
 ## 3. Hukuk Devleti ve Normlar Hiyerarşisi
 
@@ -112,6 +159,8 @@ Anayasa m. 11'e göre Anayasa hükümleri **yasama, yürütme ve yargı organlar
 "Milletlerarası antlaşmalar Anayasanın üstündedir" ifadesi **yanlıştır.** m. 90/5'e göre antlaşmalar **kanun hükmündedir**; yalnızca Anayasa Mahkemesinde denetlenemezler. Temel haklara ilişkin antlaşmanın "esas alınması" ise antlaşma ile **kanun** arasındaki çatışmaya ilişkin bir kuraldır; antlaşmayı Anayasanın üstüne çıkarmaz. Aynı biçimde, CBK kanunla **aynı düzeyde değildir**; çatışmada kanun uygulanır.
 :::
 
+**Sınav ipucu:** Normlar hiyerarşisi sorularında CBK'nın kanunla açıkça düzenlenen konuda çıkarılamayacağını ve çatışmada kanunun uygulanacağını (m. 104/17) mutlaka hatırlayın.
+
 ## 4. Anayasa Yargısı
 
 ### Anayasa yargısının modelleri
@@ -149,6 +198,17 @@ Bir başka ayrım **ön denetim** (norm yürürlüğe girmeden önce, ör. Frans
 
 İptal davası açma hakkı, normun **Resmî Gazete'de yayımlanmasından başlayarak altmış gün** sonra düşer. Vatandaşların ve mahkemelerin iptal davası açma yetkisi yoktur.
 
+:::ornek Örnek 4 — İşlem
+Üye tamsayısı 600 olan TBMM'de, ana muhalefet partisi grubunun desteklemediği bir kanunun iptali için milletvekilleri kendi imzalarıyla Anayasa Mahkemesinde iptal davası açmak istemektedir. Bu yolla davanın açılabilmesi için en az kaç milletvekilinin birlikte hareket etmesi gerekir?
+A) 100
+B) 120
+C) 150
+D) 200
+E) 301
+---
+Çözüm: Doğru cevap **B**. m. 150'ye göre iptal davasını, parti grupları dışında, TBMM üye tamsayısının **en az beşte biri** tutarındaki üyeler açabilir: 600 ÷ 5 = 120. A (altıda bir) Anayasada öngörülmüş bir oran değildir; D (üçte bir, 200) anayasa değişikliği teklifinin sayısıdır; E (salt çoğunluk, 301) ise örneğin geri gönderilen kanunun aynen kabulü için aranır; C (dörtte bir) hiçbir usulle eşleşmez. Ayrıca dava hakkının kanunun Resmî Gazete'de yayımından itibaren altmış gün içinde kullanılması gerektiği unutulmamalıdır.
+:::
+
 ### Somut norm denetimi: itiraz yolu (m. 152)
 
 Bir davaya bakmakta olan **mahkeme**, uygulanacak bir kanun veya CBK hükmünü Anayasaya aykırı görürse ya da taraflardan birinin ileri sürdüğü aykırılık iddiasının **ciddi** olduğu kanısına varırsa, Anayasa Mahkemesinin bu konuda vereceği karara kadar davayı geri bırakır ve konuyu Anayasa Mahkemesine götürür.
@@ -182,7 +242,7 @@ m. 153'e göre Anayasa Mahkemesinin kararları:
 4. İptal kararları **geriye yürümez.**
 5. Kararlar Resmî Gazete'de hemen yayımlanır ve **yasama, yürütme ve yargı organlarını, idare makamlarını, gerçek ve tüzel kişileri bağlar.**
 
-:::ornek Örnek 2 — Soyut ve somut denetim
+:::ornek Örnek 5 — Soyut ve somut denetim
 Bir asliye hukuk mahkemesinde görülen tazminat davasında davalı, uygulanacak kanun hükmünün Anayasaya aykırı olduğunu ileri sürmüştür. Söz konusu kanun yedi yıl önce Resmî Gazete'de yayımlanmıştır ve hakkında daha önce hiç iptal davası açılmamıştır.
 
 Bu durumla ilgili aşağıdakilerden hangisi doğrudur?
@@ -195,6 +255,8 @@ E) Mahkeme, iddiayı ciddi bulmasa bile dosyayı Anayasa Mahkemesine göndermek 
 ---
 Altmış günlük süre **iptal davasına** (soyut denetim) ilişkindir; **itiraz yolu** süreye bağlı değildir, bu yüzden A yanlıştır. Türkiye merkezî modeli benimsediğinden mahkeme kanunu kendiliğinden "uygulamamazlık" yapamaz; B Amerikan modelini anlatır. Bireylerin iptal davası açma yetkisi yoktur; D yanlıştır. Mahkeme iddiayı ciddi bulmazsa dosyayı göndermez, iddia temyiz merciince esas hükümle birlikte incelenir; E yanlıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** "Süre" sözcüğünü gördüğünüzde ayırt edin: iptal davası 60 gün, AYM'nin itiraz yolunda karar süresi 5 ay, ret kararından sonra yeniden itiraz yasağı 10 yıl, bireysel başvuru 30 gün.
 
 ## 5. Temel Hakların Sınırlanması ve Korunması
 
@@ -252,7 +314,7 @@ Ancak bu dönemlerde bile dokunulamayan **çekirdek alan** şunlardır:
 - **Suç ve cezalar geçmişe yürütülemez.**
 - **Suçluluğu mahkeme kararıyla saptanıncaya kadar kimse suçlu sayılamaz.**
 
-:::ornek Örnek 3 — Ölçülülük
+:::ornek Örnek 6 — Ölçülülük
 Bir kanun, salgın dönemlerinde bulaşıcı hastalığın yayılmasını önlemek amacıyla toplu etkinliklere sınırlama getirmiş; ancak tüm dernek ve vakıfların süresiz olarak kapatılmasını öngörmüştür. Oysa kapalı alan toplantılarının yasaklanması ve kapasite sınırlaması gibi önlemlerle aynı amaca ulaşılabilmektedir.
 
 Bu düzenleme ölçülülük ilkesinin öncelikle hangi alt ilkesine aykırıdır?
@@ -265,6 +327,8 @@ E) Eşitlik
 ---
 Sınırlamanın amacı (halk sağlığı) meşrudur ve dernek faaliyetlerinin durdurulması bulaşmayı azaltmaya **elverişlidir**; A doğru cevap olamaz. Sorun, aynı amaca daha hafif araçlarla (kapasite sınırlaması, kapalı alan yasağı) ulaşılabilecekken en ağır aracın (süresiz kapatma) seçilmesidir; bu **gereklilik** ilkesine aykırılıktır. Belirlilik ve kanunilik (C, D), sınırlamanın kanunla ve açık yapılmasıyla ilgilidir; soruda kanun mevcuttur. Eşitlik (E) ölçülülüğün alt ilkesi değildir. Düzenleme ayrıca süresiz kapatma nedeniyle orantılılık bakımından da tartışılabilir; ancak sorunun vurguladığı unsur "daha hafif araç"tır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Olaylı ölçülülük sorularında sırayla elverişlilik, gereklilik ve orantılılığı test edin; en sık ihlal edilen alt ilke "daha hafif araç varken en ağırını seçme" yani gerekliliktir.
 
 ## 6. Hükümet Sistemleri
 
@@ -310,6 +374,8 @@ Sistemleri ayırt ederken "cumhurbaşkanının halk tarafından seçilmesi" tek 
 | 2007 değişikliği | Cumhurbaşkanının halk tarafından seçilmesi |
 | 2017 değişikliği | Cumhurbaşkanlığı Hükümet Sistemi |
 
+**Sınav ipucu:** Hükümet sistemi sorularında yürütmenin meclise karşı siyasi sorumluluğunun (güven ilişkisi) bulunup bulunmadığına bakın; bu tek ölçüt çoğu seçeneği eler.
+
 ## 7. Cumhurbaşkanlığı Hükümet Sistemi (2017 Değişikliği)
 
 2017 değişikliği (halkoylamasıyla kabul edilmiş, büyük bölümü 2018 seçimleriyle yürürlüğe girmiştir) Türk anayasal sisteminde köklü bir dönüşüm yaratmıştır. Bu sistem, başkanlık sistemine benzeyen yönleri olmakla birlikte kendine özgü (sui generis) unsurlar içerir.
@@ -335,11 +401,22 @@ Sistemleri ayırt ederken "cumhurbaşkanının halk tarafından seçilmesi" tek 
 
 **Seçimlerin yenilenmesi** mekanizması, sistemin "karşılıklı fesih" benzeri ama kendini de feshetmeyi gerektiren bir fren unsurudur: Hangi organ karar verirse versin **her iki seçim birlikte** yenilenir. TBMM'nin, Cumhurbaşkanının ikinci döneminde seçimlerin yenilenmesine karar vermesi hâlinde Cumhurbaşkanı bir defa daha aday olabilir.
 
+:::ornek Örnek 7 — Vaka
+TBMM'nin kabul ettiği bir kanun, Cumhurbaşkanınca on beş günlük süre içinde bir daha görüşülmek üzere TBMM'ye geri gönderilmiştir. TBMM'nin kanunu **hiç değiştirmeden aynen** kabul edebilmesi için en az kaç milletvekilinin olumlu oyu gerekir? (Üye tamsayısı 600'dür.)
+A) 151
+B) 200
+C) 360
+D) 301
+E) 400
+---
+Çözüm: Doğru cevap **D**. 2017 değişikliğinden sonra m. 89'a göre geri gönderilen kanunun aynen kabulü için **üye tamsayısının salt çoğunluğu** (301) gerekir. A (151), TBMM'nin olağan karar yeter sayısının alt sınırıdır (üye tamsayısının dörtte birinin bir fazlası) ve bu durumda yetmez; B anayasa değişikliği teklif sayısı, C anayasa değişikliğinin kabul sayısı ve seçimlerin yenilenmesi sayısı, E ise üçte iki çoğunluktur. Kanunda değişiklik yapılarak kabul edilirse Cumhurbaşkanı değiştirilen kanunu yeniden geri gönderebilir.
+:::
+
 ### Olağanüstü hâl (m. 119)
 
 Cumhurbaşkanı, Anayasada sayılan sebeplerle (savaş, ağır ekonomik bunalım, tabii afet, şiddet olaylarının yaygınlaşması gibi) yurt genelinde veya bir bölgede olağanüstü hâl ilan edebilir. Karar Resmî Gazete'de yayımlandığı gün TBMM'nin onayına sunulur; TBMM süreyi kısaltabilir, uzatabilir veya OHAL'i kaldırabilir. OHAL süresince Cumhurbaşkanı, olağanüstü hâlin gerekli kıldığı konularda CBK çıkarabilir; bu kararnameler Resmî Gazete'de yayımlanır ve aynı gün TBMM onayına sunulur. Bu CBK'lar hakkında Anayasaya aykırılık iddiasıyla Anayasa Mahkemesinde dava açılamaz (m. 148/1).
 
-:::ornek Örnek 4 — Hükümet sistemleri
+:::ornek Örnek 8 — Hükümet sistemleri
 Aşağıdakilerden hangisi 2017 değişikliği sonrası Cumhurbaşkanlığı Hükümet Sistemi bakımından **yanlıştır**?
 
 A) Yürütme yetkisi Cumhurbaşkanına aittir.
@@ -350,6 +427,8 @@ E) Yazılı soru, TBMM'nin bilgi edinme yollarından biri olarak korunmuştur.
 ---
 2017 değişikliğiyle **gensoru kaldırılmıştır**; yürütme meclisin güvenine dayanmadığından TBMM siyasi gerekçeyle bakanları düşüremez. B yanlıştır. A m. 8'e; C m. 116'ya; D m. 106'ya; E m. 98'e uygundur. Bakanlar hakkındaki meclis soruşturması siyasi değil **cezai** sorumluluğa ilişkindir; bu farkı gözden kaçırmayın. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** 2017 değişikliğiyle kaldırılan kurumları (gensoru, sözlü soru, KHK, Bakanlar Kurulu) ve yeni sayıları (301, 360, 400) ayrı bir listede tekrar edin.
 
 ## 8. Devletin Temel Nitelikleri: Kısa Bir Hukuki Değerlendirme
 
@@ -363,7 +442,7 @@ Cumhuriyetin nitelikleri (m. 2) yalnızca ezberlenecek kavramlar değildir; Anay
 
 Ayrıca Türkiye **üniter** bir devlettir (m. 3: Türkiye Devleti ülkesi ve milletiyle bölünmez bir bütündür). Federal devletlerden farklı olarak tek bir anayasa, tek bir yasama organı ve tek bir yargı düzeni vardır; yerinden yönetim kuruluşları yasama yetkisine sahip değildir.
 
-:::ornek Örnek 5 — Anayasa Mahkemesi kararlarının etkisi
+:::ornek Örnek 9 — Anayasa Mahkemesi kararlarının etkisi
 Anayasa Mahkemesi, bir kanun hükmünü iptal etmiş ve iptal kararının, kararın Resmî Gazete'de yayımlanmasından dokuz ay sonra yürürlüğe girmesine karar vermiştir.
 
 Bu kararla ilgili aşağıdakilerden hangisi doğrudur?
@@ -376,6 +455,8 @@ E) İptal kararı yalnızca davayı açan tarafları bağlar.
 ---
 m. 153'e göre AYM iptal kararının yürürlük tarihini ayrıca kararlaştırabilir; bu tarih kararın yayımından başlayarak **bir yılı geçemez.** Dokuz aylık erteleme bu sınır içindedir. İptal kararları **geriye yürümez**; B yanlıştır. Mahkeme **kanun koyucu gibi hareket edemez**; C yanlıştır. Kararlar herkesi bağlar; E yanlıştır. A'daki altı aylık sınır Anayasada yoktur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Devletin nitelikleri sorularında m. 2'deki niteliklerin m. 4 ile güvenceye alındığını ve teklif edilmesinin dahi yasak olduğunu unutmayın.
 
 ## 9. Özet Tablo
 
@@ -404,6 +485,8 @@ m. 153'e göre AYM iptal kararının yürürlük tarihini ayrıca kararlaştıra
 **Soyut = iptal davası = 60 gün = siyasiler.** **Somut = itiraz = süresiz = mahkemeler.** **Bireysel başvuru = herkes = 30 gün = kanun yolları tüketilmeli.** Anayasa değişikliği **yalnızca şekil**, **10 gün**, karar için **üçte iki.** Ölçülülük: "**E-G-O**" (Elverişlilik, Gereklilik, Orantılılık).
 :::
 
+**Sınav ipucu:** Özet tabloyu sınavdan önce kendi cümlelerinizle sözlü olarak anlatabiliyorsanız konuyu oturtmuşsunuz demektir.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -414,7 +497,7 @@ m. 153'e göre AYM iptal kararının yürürlük tarihini ayrıca kararlaştıra
 4. **Hükümet sistemi eşleştirmeleri:** Ülke–sistem (ABD–başkanlık, Fransa–yarı başkanlık, İsviçre–meclis hükümeti, Birleşik Krallık ve Almanya–parlamenter) ve araç–sistem (gensoru–parlamenter, impeachment–başkanlık).
 5. **2017 sonrası değişiklikler:** Kaldırılanlar (Bakanlar Kurulu, başbakanlık, KHK, gensoru, sözlü soru) ve eklenenler (CBK, Cumhurbaşkanı yardımcıları, seçimlerin birlikte yenilenmesi).
 
-:::ornek Örnek 6 — Normlar hiyerarşisi
+:::ornek Örnek 10 — Normlar hiyerarşisi
 Aşağıdakilerden hangisi Anayasa m. 104/17'ye göre **doğru değildir**?
 
 A) CBK ile kanunda farklı hükümler bulunursa kanun hükümleri uygulanır.
@@ -431,6 +514,8 @@ m. 104/17, **kanunda açıkça düzenlenen konularda CBK çıkarılamayacağın�
 - Önce "Anayasa: temel ilkeler", "Yasama", "Yürütme" ve "Yargı" (KPSS) anlatımlarını tekrar edin; bu anlatım onların üzerine HMGS düzeyinde teori ve anayasa yargısı derinliği ekler.
 - m. 2, 4, 11, 13, 14, 15, 90, 104, 125, 148–153 ve 175'i Anayasa metninden doğrudan okuyun. HMGS sorularında madde metninin ifadesi (ör. "kanun koyucu gibi hareketle") seçeneklere aynen yansıtılabilmektedir.
 - Ölçülülük alt ilkeleri için kendi örnek olaylarınızı yazın; olaylı sorularda hızlı karar vermenizi sağlar.
+
+**Sınav ipucu:** Olumsuz köklü sorularda her seçeneğin yanına D/Y yazarak ilerleyin; mevzuat sorularında ifadedeki tek bir sözcük ("kanunla", "üye tamsayısı", "toplantıya katılanlar") doğruyu yanlıştan ayırır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 1982 Türkiye Cumhuriyeti Anayasası'nın (2709 sayılı) 2001, 2004, 2010 ve 2017 değişiklikleri sonrası güncel metni (özellikle m. 2, 4, 6, 8, 11–15, 65, 89, 90, 98, 104–106, 116, 119, 125, 148–153, 161, 174–176), 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun ve anayasa hukuku öğretisinde genel kabul gören kavramlar esas alınarak HMGS ve KPSS A grubu kapsamına göre özgün olarak hazırlanmıştır. Anayasa değişikliklerinin şekil denetimi kapsamına değiştirilemez hükümlere aykırılığın girip girmediği öğretide tartışmalıdır.

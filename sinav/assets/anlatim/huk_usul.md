@@ -20,6 +20,8 @@ Usul hukuku **kamu hukuku** niteliğindedir; çünkü devletin yargı yetkisinin
 - **Çekişmeli yargı:** Taraflar arasında bir uyuşmazlığın bulunduğu ve mahkemenin bu uyuşmazlığı karara bağladığı yargıdır (alacak davası, tazminat davası, boşanma davası).
 - **Çekişmesiz yargı:** Hâkimin, ortada bir uyuşmazlık bulunmaksızın, kanunun öngördüğü hâllerde bir hukuki durumu düzenlediği işlerdir (mirasçılık belgesi verilmesi, vasi atanması, kayıp belgelerin iptali). Çekişmesiz yargı işlerinde kanunda aksi öngörülmedikçe **sulh hukuk mahkemesi** görevlidir ve kararlar kural olarak **maddi anlamda kesin hüküm** oluşturmaz.
 
+**Sınav ipucu:** Çekişmesiz yargı işlerinde ortada iki taraf arasında bir uyuşmazlık bulunmadığını; mirasçılık belgesi, vasi atanması gibi işlerin bu kapsamda olduğunu hatırlayın.
+
 ## 2. Yargılamaya Hâkim İlkeler
 
 HMK'nın ikinci bölümü, bütün yargılama boyunca yol gösterici olan ilkeleri düzenler. Sınavlarda bu ilkeler hem tanım hem olay sorusu olarak çıkar.
@@ -45,6 +47,33 @@ Bu ilkenin istisnası **resen araştırma ilkesidir.** Kamu düzenini ilgilendir
 ### Taleple bağlılık: somut örnek
 
 Davacı 50.000 TL tazminat istemiş, yapılan bilirkişi incelemesinde zararın 70.000 TL olduğu anlaşılmıştır. Hâkim **50.000 TL**'ye hükmeder; fazlasına karar veremez. Davacı fazlasını almak istiyorsa ıslah yoluyla talebini artırmalı veya belirsiz alacak davası açmışsa talebini artırmalıdır. Zarar 30.000 TL çıkarsa hâkim 30.000 TL'ye hükmeder ve fazlayı reddeder; çünkü **daha azına karar verebilir.**
+
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıdaki durumlar ile HMK'daki yargılama ilkeleri eşleştirilmiştir.
+
+I. Hâkim, uyuşmazlığı öğrenmiş olsa bile ortada bir dava yoksa kendiliğinden yargılama başlatamaz.
+
+II. Davacı dilekçesinde "sözleşmeye aykırılık" nitelendirmesi yapmış olsa da hâkim olaya haksız fiil hükümlerini uygular.
+
+III. Davacı 40.000 TL istemiş, zarar 60.000 TL çıkmış; hâkim 40.000 TL'ye hükmeder.
+
+a) Taleple bağlılık
+
+b) Tasarruf ilkesi
+
+c) Hukukun resen uygulanması
+
+Buna göre doğru eşleştirme hangisidir?
+A) I-a, II-b, III-c
+B) I-c, II-a, III-b
+C) I-b, II-c, III-a
+D) I-b, II-a, III-c
+E) I-a, II-c, III-b
+---
+Çözüm: Doğru cevap **C**. Davanın açılması ve dava konusu üzerinde tasarruf taraflara aittir; hâkim kendiliğinden dava başlatamaz (I-b, m. 24). Hâkim Türk hukukunu kendiliğinden uygular ve tarafların hukuki nitelendirmesiyle bağlı değildir (II-c, m. 33). Hâkim talep sonucundan fazlasına karar veremez (III-a, m. 26). Diğer seçenekler bu ilkelerin konusunu karıştırır; özellikle II'de taraflarca getirilme ilkesinin **vakıa ve deliller** için geçerli olduğu, **hukuk kuralları** için geçerli olmadığı unutulmamalıdır.
+:::
+
+**Sınav ipucu:** İlke sorularında anahtar ayrım: taraflarca getirilme vakıa ve delil içindir, hukuk kuralları ise hâkimce resen uygulanır.
 
 ## 3. Görev
 
@@ -87,7 +116,7 @@ Asliye ticaret mahkemesi ile asliye hukuk mahkemesi arasındaki ilişki, TTK m. 
 
 Görevsizlik veya yetkisizlik kararı verildiğinde, taraflardan biri kararın **kesinleşmesinden itibaren iki hafta** içinde kararı veren mahkemeye başvurarak dosyanın görevli veya yetkili mahkemeye gönderilmesini talep etmezse dava **açılmamış sayılır.** Süresinde başvurulursa dava, görevli mahkemede **ilk dava tarihinden** itibaren devam etmiş sayılır; böylece zamanaşımı ve hak düşürücü süreler bakımından kayıp yaşanmaz.
 
-:::ornek Örnek 1 — Görev
+:::ornek Örnek 2 — Görev
 Aşağıdaki davalardan hangisi **sulh hukuk mahkemesinin** görev alanında **değildir**?
 
 A) Ev sahibinin kiracıya karşı açtığı kira alacağı davası
@@ -98,6 +127,8 @@ E) Mirasçılık belgesi verilmesi istemi
 ---
 Ticari satımdan doğan ve iki tacir arasındaki alacak davası **ticari davadır**; görevli mahkeme **asliye ticaret mahkemesidir** (TTK m. 4–5). A, kira ilişkisinden doğan dava; B, ortaklığın giderilmesi; C, yalnızca zilyetliğe dayanan dava; E ise çekişmesiz yargı işidir ve tamamı HMK m. 4 ve m. 383 gereği sulh hukuk mahkemesinin görevindedir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Görev sorularında önce özel mahkemeye (iş, aile, tüketici, ticaret, kadastro, fikrî ve sınai haklar) giden bir unsur olup olmadığını, ardından sulh hukuka bırakılan işleri kontrol edin; geriye kalan asliye hukukundur.
 
 ## 4. Yetki
 
@@ -140,7 +171,7 @@ Yetki sözleşmesinin geçerlilik koşulları (m. 18):
 - **Kesin yetki** hâllerinde mahkeme yetkisizliği kendiliğinden gözetir; taraflar da yargılamanın her aşamasında ileri sürebilir.
 - **Kesin olmayan** yetki hâllerinde davalı, yetki itirazını **cevap dilekçesinde ilk itiraz** olarak ileri sürmelidir. Davalı, yetkili mahkemeyi de göstermek zorundadır. Süresinde itiraz edilmezse davanın açıldığı mahkeme **yetkili hâle gelir.**
 
-:::ornek Örnek 2 — Yetki
+:::ornek Örnek 3 — Yetki
 İzmir'de yaşayan tacir (A) ile Ankara'da yaşayan tacir (B), aralarındaki satış sözleşmesine "uyuşmazlıklarda yalnızca İstanbul mahkemeleri yetkilidir" hükmü koymuşlardır. Sözleşme Bursa'da ifa edilecektir. B, sözleşmeden doğan alacağı için A'ya karşı İzmir'de dava açmıştır.
 
 Bu durumla ilgili aşağıdakilerden hangisi doğrudur?
@@ -153,6 +184,8 @@ E) Yetki sözleşmesi yalnızca miras davalarında yapılabilir.
 ---
 Taraflar **tacir** olduğundan yetki sözleşmesi geçerlidir (m. 17); A yanlıştır. Sözleşme aksini öngörmediği için İstanbul **münhasır** yetkilidir. Ancak bu bir **kesin yetki** hâli değildir; kesin olmayan yetkide mahkeme yetkisizliği kendiliğinden gözetmez, davalının **ilk itiraz** olarak ileri sürmesi gerekir (m. 19). İtiraz edilmezse İzmir mahkemesi yetkili hâle gelir. C kesin yetkiye özgü kuralı uygular. D yanlıştır; ifa yeri özel yetkidir ve yetki sözleşmesi karşısında tek seçenek değildir. E'nin dayanağı yoktur; miras davaları ise kesin yetki hâli olduğundan yetki sözleşmesine kapalıdır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Yetki sözleşmesinin yalnız tacirler veya kamu tüzel kişileri arasında yapılabildiğini ve kesin yetki hâllerinde yetki sözleşmesi yapılamayacağını unutmayın.
 
 ## 5. Taraflar
 
@@ -180,6 +213,8 @@ Bir davada davacı veya davalı tarafta birden fazla kişinin bulunmasına **dav
 - **Asli müdahale (m. 65):** Görülmekte olan bir davada dava konusu üzerinde **tamamen veya kısmen kendisi hak iddia eden** üçüncü kişi, ilk derece mahkemesinde yargılama sona erinceye kadar davanın **her iki tarafına karşı** dava açarak yargılamaya katılabilir. Asli müdahil, bağımsız bir taraftır.
 - **Fer'i müdahale (m. 66):** Üçüncü kişi, görülmekte olan davada taraflardan birinin **kazanmasında hukuki yararı** varsa, o tarafın yanında davaya katılabilir. Fer'i müdahil taraf değildir; yardımcı ettiği tarafın işlemlerine aykırı işlem yapamaz.
 - **Davanın üçüncü kişiye ihbarı (m. 61):** Davayı kaybetmesi hâlinde üçüncü kişiye rücu edebileceğini düşünen veya üçüncü kişinin rücuuna maruz kalacağından endişe eden taraf, davayı o kişiye ihbar edebilir. Örneğin araç satan kişi, alıcının üçüncü kişiye karşı açtığı davada, kaybetmesi hâlinde satıcıya başvuracak olan alıcı tarafından davadan haberdar edilir.
+
+**Sınav ipucu:** Taraf ehliyeti hak ehliyetine, dava ehliyeti fiil ehliyetine karşılık gelir; asli müdahil davaya kendi hakkını iddia ederek, fer'i müdahil ise taraflardan birinin yanında katılır.
 
 ## 6. Dava Şartları ve İlk İtirazlar
 
@@ -212,9 +247,30 @@ Davanın **esastan haklı olup olmaması** bir dava şartı değildir; bu, ancak
 
 Bu itirazlar süresinde ileri sürülmezse **bir daha ileri sürülemez.** Dava şartı ile ilk itirazın farkı budur: Dava şartı her zaman, ilk itiraz yalnızca cevap dilekçesinde ileri sürülebilir.
 
+:::ornek Örnek 4 — Öncüllü
+Bir alacak davasında davalı, cevap dilekçesinde aşağıdaki itirazları ileri sürmüştür:
+
+I. Davanın açıldığı mahkemenin, kesin yetki kuralı bulunmayan bu davada yetkili olmadığı
+
+II. Taraflar arasında geçerli bir tahkim sözleşmesi bulunduğu
+
+III. Aynı taraflar arasında aynı konuda başka bir mahkemede görülmekte olan bir dava bulunduğu
+
+Bunlardan hangileri HMK m. 116 anlamında **ilk itiraz** niteliğindedir?
+A) Yalnız I
+B) Yalnız III
+C) I ve III
+D) I ve II
+E) II ve III
+---
+Çözüm: Doğru cevap **D**. Kesin olmayan yetki itirazı (I) ve tahkim itirazı (II), iş bölümü itirazıyla birlikte m. 116'da sayılan ilk itirazlardır; cevap dilekçesinde ileri sürülmezse bir daha ileri sürülemez. III ise **derdestlik** itirazıdır; derdestliğin yokluğu bir **dava şartıdır** (m. 114) ve mahkemece her aşamada kendiliğinden gözetilir. III'ü ilk itiraz sayan B, C ve E yanlış; A ise tahkim itirazını dışarıda bırakır.
+:::
+
 :::dikkat Sık yapılan hata
 **Görev** her zaman dava şartıdır; **yetki** ise yalnızca **kesin yetki** hâllerinde dava şartıdır. Kesin olmayan yetki bir **ilk itirazdır** ve süresinde ileri sürülmezse mahkeme yetkili hâle gelir. "Yetkisizlik her durumda mahkemece kendiliğinden gözetilir" ifadesi yanlıştır. Ayrıca **tahkim itirazı** da ilk itirazdır; mahkeme tahkim sözleşmesini kendiliğinden dikkate almaz.
 :::
+
+**Sınav ipucu:** "Mahkeme kendiliğinden gözetir mi?" sorusunu sorun: Evet ise dava şartı, hayır ve cevap dilekçesinde ileri sürülmesi gerekiyorsa ilk itirazdır.
 
 ## 7. Dava Türleri
 
@@ -223,6 +279,17 @@ Bu itirazlar süresinde ileri sürülmezse **bir daha ileri sürülemez.** Dava 
 - **Eda davası:** Davalının bir şeyi **vermeye, yapmaya veya yapmamaya** mahkûm edilmesinin istendiği davadır. Alacak davası, tazminat davası, tahliye davası örnektir. Eda hükmü **cebri icraya** konu olabilir.
 - **Tespit davası:** Bir hakkın veya hukuki ilişkinin **varlığının ya da yokluğunun** belirlenmesi istenir. Tespit davası açabilmek için **güncel bir hukuki yarar** bulunmalıdır; eda davası açılabilecekken tespit davası açmakta kural olarak hukuki yarar yoktur. Örneğin bir senetteki imzanın davacıya ait olmadığının tespiti (menfi tespit) bu türdendir.
 - **İnşai (yenilik doğuran) dava:** Mahkeme kararıyla **yeni bir hukuki durum yaratılması**, mevcut hukuki durumun değiştirilmesi veya ortadan kaldırılması istenir. Boşanma davası, ortaklığın giderilmesi, babalık davası, şirketin feshi davası örnektir. İnşai hüküm, kural olarak kesinleşmesiyle hüküm doğurur.
+
+:::ornek Örnek 5 — Olumsuz kök
+Aşağıdaki davalardan hangisi **inşai (yenilik doğuran) dava değildir**?
+A) Kiracıdan birikmiş kira bedellerinin ödenmesinin istendiği dava
+B) Boşanma davası
+C) Paylı mülkiyette ortaklığın giderilmesi davası
+D) Babalık davası
+E) Şirketin feshi davası
+---
+Çözüm: Doğru cevap **A**. Birikmiş kira bedellerinin ödenmesinin istenmesi, davalının bir şeyi **vermeye** mahkûm edilmesine yöneliktir; bu bir **eda davasıdır** ve hükmü cebri icraya konu olabilir. B, C, D ve E'de mahkeme kararıyla yeni bir hukuki durum yaratılmakta (evliliğin sona ermesi, paylı mülkiyetin bitmesi, soybağının kurulması, şirketin sona ermesi) veya mevcut durum değiştirilmektedir; bunlar inşai davalardır. Ayırt edici soru: "Karar, kesinleşmesiyle kendiliğinden yeni bir hukuki durum mu yaratıyor, yoksa davalıyı bir edime mi mahkûm ediyor?"
+:::
 
 ### Belirsiz alacak davası (m. 107)
 
@@ -238,6 +305,8 @@ Talep konusunun niteliği itibarıyla **bölünebilir** olduğu durumlarda, alac
 
 - **Terditli dava (m. 111):** Davacı, birbiriyle bağlantılı birden fazla talebini **öncelik sırası** belirterek ileri sürer: "Asıl talebim kabul edilmezse terditli talebimi kabul edin."
 - **Davaların yığılması (m. 110):** Davacı, aynı davalıya karşı birbirinden bağımsız birden fazla talebini aynı dava dilekçesinde ileri sürebilir.
+
+**Sınav ipucu:** Dava türlerinde eda–tespit–inşai üçlüsünü örneklerle eşleştirin; belirsiz alacak davasında talep ıslaha gerek olmadan artırılabilir.
 
 ## 8. Yargılama Aşamaları
 
@@ -280,7 +349,7 @@ Somut örnek: Davacı, 50.000 TL'lik tazminat davası açmış; bilirkişi rapor
 
 Usulüne uygun olarak davet edildikleri hâlde **taraflardan hiçbiri** duruşmaya gelmezse ya da gelip de davayı takip etmezse dosya **işlemden kaldırılır.** Dosya **üç ay** içinde yenilenmezse dava **açılmamış sayılır.**
 
-:::ornek Örnek 3 — Islah ve genişletme yasağı
+:::ornek Örnek 6 — Islah ve genişletme yasağı
 Bir alacak davasında ön inceleme tamamlanmış, tahkikat aşamasında tanıklar dinlenmektedir. Davacı, dava dilekçesinde ileri sürmediği yeni bir vakıaya dayanarak talebini genişletmek istemektedir. Davalı ise buna açıkça karşı çıkmaktadır. Davacı bu davada daha önce hiç ıslah yapmamıştır.
 
 Davacı bu amacına nasıl ulaşabilir?
@@ -293,6 +362,8 @@ E) Karar verildikten sonra istinaf aşamasında ıslah yapabilir.
 ---
 Dilekçeler aşamasından sonra (ön inceleme ve devamında) iddia, ancak karşı tarafın **açık muvafakati** veya **ıslah** ile genişletilebilir (m. 141). Davalı muvafakat etmediğine göre geriye ıslah kalır. Davacı henüz ıslah yapmamıştır ve tahkikat sürmektedir; bu nedenle ıslah mümkündür (m. 177). A, ıslah imkânını göz ardı eder. B yanlıştır; dilekçeler aşaması sona ermiştir. D, **taraflarca getirilme** ilkesine aykırıdır. E yanlıştır; ıslah tahkikatın sonuna kadar yapılabilir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Islahın yalnız bir kez ve tahkikat sona erinceye kadar yapılabileceğini, genişletme yasağının ise dilekçeler aşamasından sonra devreye girdiğini ayırt edin.
 
 ## 9. İspat ve Deliller
 
@@ -322,6 +393,17 @@ Senetle ispat zorunluluğunun istisnaları (m. 202–203) arasında **delil baş
 
 **Hukuki fiiller** (haksız fiil, kaza, zilyetlik gibi) ise senetle ispat zorunluluğuna tabi değildir; tanık dahil her türlü delille ispat edilebilir. Bir trafik kazasında kusurun tanıkla ispatı mümkündür.
 
+:::ornek Örnek 7 — Vaka
+Aşağıdaki vakıaların her birinin, senetle ispat sınırını aşan bir değere ilişkin olduğu ve karşı tarafın tanık dinlenmesine muvafakat etmediği varsayılmaktadır. Bunlardan hangisi **tanıkla ispat edilebilir**?
+A) Davacının davalıya ödünç para verdiği
+B) Bir trafik kazasında davalının kırmızı ışıkta geçtiği
+C) Davalının kira borcunu ödediği
+D) Taraflar arasında bir satış sözleşmesi kurulduğu
+E) Davalının imzaladığı senette yazılı borcun aslında daha az olduğu
+---
+Çözüm: Doğru cevap **B**. Trafik kazası bir **hukuki fiil** (maddi olay) olduğundan senetle ispat zorunluluğuna tabi değildir; tanık dahil her türlü delille ispat edilebilir. A, C ve D **hukuki işlemlerin** yapılması veya ifasıdır ve sınırı aşan değerde senetle ispat edilmelidir (m. 200); soruda delil başlangıcı veya manevi imkânsızlık gibi bir istisna da verilmemiştir. E ise **senede karşı tanıkla ispat** yasağına takılır (m. 201); bu yasak miktara bakılmaksızın uygulanır.
+:::
+
 ### Hukuka aykırı deliller (m. 189/2)
 
 Hukuka aykırı olarak elde edilmiş deliller, mahkemece bir vakıanın ispatında **dikkate alınamaz.** Bu kural Anayasa m. 38/6 ile de uyumludur. Örneğin karşı tarafın konutuna izinsiz girerek alınan belge veya yasa dışı dinleme yoluyla elde edilen kayıt delil olarak kullanılamaz. Bununla birlikte Yargıtay içtihatlarında, kişinin kendisine yönelik bir saldırıyı ispatlamak için başka yolu bulunmadığı anda yaptığı kayıtların hukuka aykırı sayılmadığı durumlar bulunmaktadır; bu nedenle somut olayın koşulları önemlidir.
@@ -330,7 +412,7 @@ Hukuka aykırı olarak elde edilmiş deliller, mahkemece bir vakıanın ispatın
 
 Yemin, ispat yükü kendisinde olan tarafın, iddiasını başka delille ispat edemediği durumda karşı tarafa yemin teklif etmesiyle kullanılan **kesin bir delildir.** Yemin, tarafların üzerinde **serbestçe tasarruf edemeyeceği** konularda (ör. boşanma sebepleri, soybağı) ve kanunun senetle ispatı zorunlu kıldığı hâllerde belirli sınırlamalara tabidir. Yemin teklif edilen taraf yeminden kaçınırsa, teklife konu vakıayı **ikrar etmiş** sayılır.
 
-:::ornek Örnek 4 — İspat
+:::ornek Örnek 8 — İspat
 Aşağıdakilerden hangisi **yanlıştır**?
 
 A) Kesin deliller senet, yemin ve kesin hükümdür.
@@ -341,6 +423,8 @@ E) Hukuka aykırı olarak elde edilen deliller vakıanın ispatında dikkate al�
 ---
 Bilirkişi raporu **takdiri bir delildir**; hâkim raporu gerekçe göstererek değerlendirir, gerekirse yeni bilirkişi incelemesi yaptırabilir veya rapordan farklı bir sonuca ulaşabilir. Bilirkişi hâkime **hukuki konularda** görüş bildiremez; yalnızca **özel veya teknik bilgi** gerektiren konularda oy ve görüş bildirir. D yanlıştır. A, kesin delilleri doğru sayar. B, hukuki fiillerin her türlü delille ispat edilebileceği kuralına uygundur. C, m. 188'e; E ise m. 189/2'ye uygundur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** İspat sorularında önce vakıanın hukuki işlem mi hukuki fiil mi olduğunu belirleyin; senetle ispat zorunluluğu yalnız hukuki işlemler içindir.
 
 ## 10. Davaya Son Veren Taraf İşlemleri ve Geçici Hukuki Korumalar
 
@@ -366,11 +450,24 @@ Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesi
 - Tedbir kararının, kararın verildiği tarihten itibaren **bir hafta** içinde uygulanması talep edilmezse tedbir **kendiliğinden kalkar** (m. 393).
 - Dava açılmadan önce tedbir kararı alınmışsa, tedbir talep eden, kararın uygulanmasını talep ettiği tarihten itibaren **iki hafta** içinde esas hakkında dava açmak zorundadır; aksi hâlde tedbir kendiliğinden kalkar (m. 397).
 
+:::ornek Örnek 9 — İşlem
+Henüz dava açmamış olan Selim, 1 Mart'ta ihtiyati tedbir kararı almış ve kararın uygulanmasını 5 Mart'ta talep etmiştir. HMK'ya göre tedbirin kendiliğinden kalkmaması için Selim'in esas hakkındaki davayı en geç hangi tarihte açması gerekir?
+A) 8 Mart
+B) 12 Mart
+C) 15 Mart
+D) 1 Nisan
+E) 19 Mart
+---
+Çözüm: Doğru cevap **E**. Önce uygulamanın süresinde istenip istenmediğine bakılır: Karar 1 Mart'ta verilmiş, uygulama 5 Mart'ta, yani **bir haftalık** süre içinde istenmiştir (m. 393). Dava açılmadan alınan tedbirde esas hakkındaki dava, **uygulamanın talep edildiği tarihten** itibaren **iki hafta** içinde açılmalıdır (m. 397): 5 Mart + 14 gün = 19 Mart. C, iki haftayı karar tarihinden saymıştır. A ve B bir haftalık uygulama süresini esas davaya uygular. D ise kanunda öngörülmeyen bir aylık süredir.
+:::
+
 Para alacaklarının teminat altına alınması için ise ihtiyati tedbir değil **ihtiyati haciz** yoluna başvurulur; bu kurum İcra ve İflas Kanunu'nda düzenlenmiştir.
 
 ### Delil tespiti (m. 400)
 
 Henüz dava açılmamış veya görülmekte olan bir davada, bir delilin ileride kaybolması veya ikamesinin zorlaşması ihtimali varsa ya da hukuki yarar bulunuyorsa, **keşif, bilirkişi incelemesi veya tanık dinlenmesi** yoluyla delil tespiti istenebilir. Örneğin su sızıntısı nedeniyle hasar gören dairenin durumunun, onarım yapılmadan önce tespit ettirilmesi.
+
+**Sınav ipucu:** Feragat davacının, kabul davalının işlemidir; ikisi de karşı tarafın rızasına bağlı değildir. İhtiyati tedbirde bir hafta (uygulama) ve iki hafta (dava açma) sürelerini karıştırmayın.
 
 ## 11. Hüküm, Kanun Yolları ve Kesin Hüküm
 
@@ -399,7 +496,7 @@ Hüküm; mahkemenin adı, tarafların kimlikleri, iddia ve savunmanın özeti, *
 
 Kesin hüküm bir **dava şartıdır** (olumsuz dava şartı); mahkeme kendiliğinden gözetir. Kesin hüküm aynı zamanda **kesin delildir.**
 
-:::ornek Örnek 5 — Kesin hüküm
+:::ornek Örnek 10 — Kesin hüküm
 Ayşe, Mehmet'e karşı bir satış sözleşmesinden doğan 100.000 TL alacağı için dava açmış; dava esastan reddedilmiş ve karar kesinleşmiştir. Aşağıdaki davalardan hangisi önceki kesin hükmün varlığı nedeniyle **usulden reddedilir**?
 
 A) Ayşe'nin Mehmet'e karşı, aralarındaki ayrı bir kira sözleşmesinden doğan alacak davası
@@ -410,6 +507,8 @@ E) Ayşe'nin üçüncü bir kişiye karşı aynı satış nedeniyle açtığı d
 ---
 Kesin hükmün engelleyici etkisi için **taraflar, dava sebebi ve dava konusu** aynı olmalıdır. C'de üç unsurun tamamı aynıdır; bu nedenle dava kesin hüküm dava şartı yokluğundan usulden reddedilir. A'da dava sebebi (kira) farklıdır. B ve E'de taraflar farklıdır. D'de hem dava sebebi hem dava konusu farklıdır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Kesin hüküm sorularında taraf, dava sebebi ve dava konusu üçlüsünün tamamının aynı olup olmadığını kontrol edin; biri farklıysa kesin hüküm engeli yoktur.
 
 ## 12. Alternatif Uyuşmazlık Çözüm Yolları: Arabuluculuk ve Tahkim
 
@@ -439,7 +538,7 @@ Tahkim, tarafların uyuşmazlıklarını devlet mahkemesi yerine kendi seçtikle
 **Arabuluculuk ile tahkim** sıkça karıştırılır. Arabulucu **karar vermez**; tarafların kendi çözümlerini bulmasına yardımcı olur. Hakem ise mahkeme gibi **bağlayıcı bir karar** verir. Ayrıca dava şartı arabuluculukta arabulucuya hiç başvurulmamışsa dava **usulden reddedilir**; tahkim sözleşmesi ise mahkemece kendiliğinden gözetilmez, **ilk itiraz** olarak ileri sürülmelidir.
 :::
 
-:::ornek Örnek 6 — Müdahale
+:::ornek Örnek 11 — Müdahale
 Ali ile Veli arasında bir tablonun mülkiyetine ilişkin dava görülmektedir. Bu sırada Zeynep, tablonun aslında kendisine ait olduğunu ve hem Ali'nin hem Veli'nin iddialarının yanlış olduğunu ileri sürmektedir.
 
 Zeynep'in bu davaya hangi yolla katılması uygundur?
@@ -452,6 +551,8 @@ E) Hiçbir şekilde katılamaz; ayrı dava açmak tek yoldur
 ---
 Zeynep, dava konusu tablo üzerinde **kendisi hak iddia etmektedir** ve iki tarafın da iddiasına karşı çıkmaktadır. Bu durum **asli müdahalenin** tipik örneğidir (m. 65): Zeynep, ilk derece mahkemesinde yargılama sona erinceye kadar her iki tarafa karşı dava açarak yargılamaya katılabilir. Fer'i müdahale (A), taraflardan birinin kazanmasında hukuki yararı olan kişiye özgüdür. Davanın ihbarı (C) taraflardan birinin üçüncü kişiyi davadan haberdar etmesidir. D, mecburi dava arkadaşlığının koşullarını taşımaz. Zeynep ayrı dava da açabilir; ancak E'deki "tek yol" ifadesi yanlıştır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Dava şartı arabuluculuk gerektiren uyuşmazlık türlerini (iş, ticari, tüketici gibi) liste hâlinde bilin ve kanun değişikliklerini güncel metinden takip edin.
 
 ## 13. Özet Tablo
 
@@ -482,6 +583,8 @@ Zeynep, dava konusu tablo üzerinde **kendisi hak iddia etmektedir** ve iki tara
 **Görev = mahkemenin türü, yetki = mahkemenin yeri.** Görev her zaman, yetki yalnız **kesin** olduğunda dava şartıdır. **Taraf ehliyeti = hak ehliyeti; dava ehliyeti = fiil ehliyeti.** Hâkim **fazlasına değil, azına** karar verebilir. **"Senet–Yemin–Kesin hüküm"** kesin delil; gerisi takdiri. **İki hafta kuralı:** cevap, cevaba cevap, ikinci cevap, istinaf ve görevsizlik sonrası gönderme.
 :::
 
+**Sınav ipucu:** Özet tablodaki süreleri bir kez de boş tabloya ezberden yazarak tekrar edin.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -498,6 +601,8 @@ Zeynep, dava konusu tablo üzerinde **kendisi hak iddia etmektedir** ve iki tara
 - HMK m. 1–20 (görev ve yetki), 24–33 (ilkeler), 50–66 (taraflar), 105–116 (dava türleri ve dava şartları), 118–150 (yargılama aşamaları), 176–203 (ıslah ve ispat), 303–313 (kesin hüküm ve taraf işlemleri), 341–381 (kanun yolları) ve 389–400 (geçici hukuki korumalar) maddelerini kanun metninden okuyun.
 - Her mahkeme türü için bir somut olay yazın; görevli mahkemeyi olaydan çıkarmak, HMGS'de en çok puan getiren beceridir.
 - Ceza muhakemesi hukukuyla karşılaştırmalı çalışın: CMK'da resen araştırma, HMK'da taraflarca getirilme esastır; bu fark birçok sorunun anahtarıdır.
+
+**Sınav ipucu:** Olaylı usul sorularında olayın yargılamanın hangi aşamasında geçtiğini belirlemek, doğru kurumu (genişletme yasağı, ıslah, ilk itiraz) seçmenin anahtarıdır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun güncel hükümleri, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu (m. 18/A, 18/B), 6102 sayılı Türk Ticaret Kanunu (m. 4, 5, 5/A), 7036 sayılı İş Mahkemeleri Kanunu, 6502 sayılı Tüketicinin Korunması Hakkında Kanun, 4686 sayılı Milletlerarası Tahkim Kanunu ve medeni usul hukuku öğretisinde genel kabul gören bilgiler esas alınarak HMGS ve KPSS A grubu kapsamına göre özgün olarak hazırlanmıştır. Senetle ispat sınırı ile istinaf ve temyiz parasal sınırları her yıl yeniden değerleme oranında güncellendiğinden burada rakam verilmemiştir. Temyiz başvuru süresi ve bazı usul ayrıntıları kanun değişiklikleriyle değişebildiğinden sınav öncesinde güncel metni kontrol ediniz.

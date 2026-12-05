@@ -36,6 +36,33 @@ Ceza muhakemesi, bir suç şüphesinin öğrenilmesinden başlayarak bu şüphen
 
 Ayrıca **katılan**, kamu davasına katılan suçtan zarar görendir. Suçtan zarar gören, **ilk derece mahkemesinde hüküm verilinceye kadar** kovuşturmaya katılabilir (CMK m. 237). Katılan, kanun yollarına başvurma ve delil isteme gibi önemli yetkiler kazanır.
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıdaki tanımlar ile CMK m. 2'deki kavramlar eşleştirilmiştir.
+
+I. İddianamenin kabulünden önce, soruşturma evresinde suç şüphesi altında bulunan kişi
+
+II. İddianamenin kabulünden hükmün kesinleşmesine kadar suç şüphesi altında bulunan kişi
+
+III. Kamu davasına katılan suçtan zarar göreni ceza muhakemesinde temsil eden avukat
+
+a) Sanık
+
+b) Vekil
+
+c) Şüpheli
+
+Buna göre doğru eşleştirme hangisidir?
+A) I-a, II-c, III-b
+B) I-c, II-a, III-b
+C) I-c, II-b, III-a
+D) I-a, II-b, III-c
+E) I-b, II-a, III-c
+---
+Çözüm: Doğru cevap **B**. Ayrımın ölçütü **iddianamenin kabulüdür**: Öncesinde kişi şüpheli (I-c), sonrasında sanıktır (II-a). Katılanı, suçtan zarar göreni veya malen sorumlu olanı temsil eden avukat **vekil** (III-b), şüpheli veya sanığın savunmasını yapan avukat ise **müdafidir**. A şüpheli ile sanığı ters çevirir; C, D ve E vekil ile şüpheli/sanık kavramlarını karıştırır. Seçeneklerde "müdafi" kavramının yer almaması, adayın vekil–müdafi ayrımını bilip bilmediğini ölçmeye yöneliktir.
+:::
+
+**Sınav ipucu:** Şüpheli–sanık, soruşturma–kovuşturma ve müdafi–vekil ayrımlarının tamamı tek bir eşiğe ya da role dayanır; bu eşiği (iddianamenin kabulü) ve rolleri (savunma–temsil) netleştirin.
+
 ## 2. Görev ve Yetki
 
 ### Görevli yargı mercileri
@@ -52,9 +79,29 @@ Bunların yanında **çocuk mahkemeleri** ve **çocuk ağır ceza mahkemeleri** 
 
 Davaya bakmak yetkisi **suçun işlendiği yer mahkemesine** aittir. Teşebbüste son icra hareketinin yapıldığı yer, kesintisiz (mütemadi) suçta kesintinin gerçekleştiği yer, zincirleme suçta son suçun işlendiği yer mahkemesi yetkilidir. Suçun işlendiği yer belli değilse şüpheli veya sanığın yakalandığı, o da yoksa yerleşim yeri mahkemesi yetkili olur.
 
+:::ornek Örnek 2 — Öncüllü
+CMK'ya göre yetkili mahkemenin belirlenmesine ilişkin aşağıdaki ifadelerden hangileri doğrudur?
+
+I. Teşebbüs hâlinde kalan suçlarda son icra hareketinin yapıldığı yer mahkemesi yetkilidir.
+
+II. Kesintisiz (mütemadi) suçlarda kesintinin gerçekleştiği yer mahkemesi yetkilidir.
+
+III. Zincirleme suçlarda ilk suçun işlendiği yer mahkemesi yetkilidir.
+
+A) Yalnız I
+B) Yalnız III
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Çözüm: Doğru cevap **C**. I ve II, CMK m. 12'deki özel yetki kurallarıdır. III yanlıştır: Zincirleme suçta yetkili mahkeme **son suçun** işlendiği yer mahkemesidir. Üç kuralın ortak mantığı, suçun "son" hâlinin gerçekleştiği yerin esas alınmasıdır; bu mantığı hatırlamak III'teki "ilk" sözcüğünü hemen yakalamayı sağlar. III'ü içeren B, D ve E bu nedenle yanlıştır.
+:::
+
 ### Hâkimin davaya bakamaması ve reddi
 
 Hâkim, kanunda sayılan hâllerde (suçtan kendisinin zarar görmesi, şüpheli veya sanıkla evlilik ya da yakın hısımlık bağı bulunması, aynı davada daha önce savcı, kolluk, müdafi veya tanık olarak görev yapmış olması gibi) **davaya bakamaz** (CMK m. 22). Bu hâller ile **tarafsızlığını şüpheye düşürecek** diğer sebeplerden dolayı hâkim **reddedilebilir** (CMK m. 24).
+
+**Sınav ipucu:** Görev sorularında ceza miktarını kontrol edin: on yıldan fazla hapis gerektiren suçlar ağır ceza mahkemesinin görevindedir; sulh ceza hâkimliği hüküm kurmaz.
 
 ## 3. Soruşturma Evresi
 
@@ -80,7 +127,7 @@ Mahkeme, iddianamenin ve soruşturma evrakının verildiği tarihten itibaren **
 
 Soruşturması ve kovuşturması **şikâyete bağlı suçlar** ile kanunda ayrıca sayılan bazı suçlarda, şüpheli ile mağdur veya suçtan zarar gören arasında bir **uzlaştırmacı** aracılığıyla uzlaşma sağlanmaya çalışılır. Uzlaşma gerçekleşir ve şüpheli edimini (özür dileme, zararı giderme gibi) yerine getirirse soruşturma evresinde **kovuşturmaya yer olmadığına**, kovuşturma evresinde **düşme** kararı verilir. Uzlaşma kapsamındaki suçlarda uzlaştırma yoluna başvurulmadan iddianame düzenlenmesi, iade sebebidir.
 
-:::ornek Örnek 1 — Evreler ve kararlar
+:::ornek Örnek 3 — Evreler ve kararlar
 Cumhuriyet savcısı, Ali hakkında yürüttüğü soruşturmada toplanan delillerin suçun işlendiği hususunda **yeterli şüphe** oluşturmadığı kanaatine varmıştır. Bu durumda aşağıdakilerden hangisi **doğrudur**?
 
 A) Savcı beraat kararı verir; Ali bu karara istinaf yoluyla itiraz edebilir.
@@ -91,6 +138,8 @@ E) Ali bu aşamada sanık sıfatını taşır.
 ---
 Yeterli şüphe yoksa savcı **kovuşturmaya yer olmadığına dair karar** verir (CMK m. 172) ve suçtan zarar gören bu karara **on beş gün** içinde **sulh ceza hâkimliğine** itiraz edebilir (CMK m. 173). Beraat ve düşme **mahkeme** hükümleridir; savcı bu kararları veremez (A ve C). İddianame ancak yeterli şüphe varsa düzenlenir (D). İddianame kabul edilmediği için Ali henüz **şüphelidir** (E). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Savcının soruşturma sonunda verebileceği kararları (iddianame, KYOK, kamu davasının açılmasının ertelenmesi) ve her birine karşı başvuru yolunu ayrı ayrı bilin.
 
 ## 4. Koruma Tedbirleri
 
@@ -105,6 +154,17 @@ Koruma tedbirleri, ceza muhakemesinin amacına ulaşabilmesi için, **hüküm ve
 Yakalanan kişiye kanuni hakları derhal bildirilir ve yakalanan kişinin bir yakınına veya belirlediği kişiye **gecikmeksizin haber verilir** (m. 95).
 
 **Gözaltı (m. 91):** Yakalanan kişi Cumhuriyet savcılığınca bırakılmazsa soruşturmanın tamamlanması için gözaltına alınmasına karar verilebilir. Gözaltı süresi, yakalama yerine en yakın hâkim veya mahkemeye gönderilmesi için zorunlu süre hariç, yakalama anından itibaren **yirmi dört saati** geçemez; bu zorunlu süre de **on iki saatten** fazla olamaz. **Toplu olarak işlenen suçlarda** Cumhuriyet savcısı, her defasında bir günü geçmemek üzere gözaltı süresinin **üç gün** süreyle uzatılmasına yazılı olarak emir verebilir. Gözaltı işlemine karşı yakalanan kişi veya yakınları **sulh ceza hâkimliğine** başvurarak serbest bırakılmayı isteyebilir. Terör suçları gibi bazı alanlarda özel kanunlar farklı süreler öngörebilir.
+
+:::ornek Örnek 4 — İşlem
+Toplu olarak işlenen bir suç nedeniyle yakalanan şüpheli hakkında, Cumhuriyet savcısı kanunun izin verdiği en uzun süreye kadar gözaltı süresini uzatmıştır. Yakalama yerine en yakın hâkime gönderilmesi için gereken zorunlu süre hariç ve özel kanunlardaki farklı düzenlemeler dikkate alınmadan, bu şüpheli en fazla ne kadar süre gözaltında tutulabilir?
+A) 1 gün
+B) 2 gün
+C) 3 gün
+D) 4 gün
+E) 7 gün
+---
+Çözüm: Doğru cevap **D**. CMK m. 91'e göre olağan gözaltı süresi **yirmi dört saattir** (1 gün). Toplu olarak işlenen suçlarda savcı, her defasında bir günü geçmemek üzere süreyi **üç gün** uzatabilir: 1 + 3 = 4 gün. A uzatma yapılmamış olağan süredir. C, olağan süre eklenmeden yalnız uzatma süresini verir. B ve E kanunda dayanağı olmayan toplamlardır. Ayrıca yol için gereken zorunlu sürenin on iki saati geçemeyeceği unutulmamalıdır.
+:::
 
 ### Tutuklama (CMK m. 100–108)
 
@@ -128,7 +188,7 @@ Tutuklama, kişi özgürlüğüne yönelik en ağır koruma tedbiridir. Koşulla
 
 Tutuklama nedenlerinin varlığı hâlinde, tutuklama yerine şüphelinin **adli kontrol** altına alınmasına karar verilebilir. Adli kontrol yükümlülüklerine örnekler: yurt dışına çıkamamak, hâkim tarafından belirlenen yerlere belirtilen süreler içinde düzenli olarak başvurmak (karakola imza vermek), belirli araçları kullanamamak, silah bulunduramamak, güvence (teminat) yatırmak, konutunu terk etmemek ve belirlenen bir yerleşim bölgesinden ayrılmamak, elektronik kelepçe ile izlenmeyi kabul etmek. Adli kontrol yükümlülüklerine **kasten uymayan** şüpheli hakkında, verilecek ceza miktarı bakımından tutuklama yasağına bakılmaksızın derhal tutuklama kararı verilebilir (m. 112).
 
-:::ornek Örnek 2 — Tutuklama
+:::ornek Örnek 5 — Tutuklama
 Soruşturması yürütülen Bülent hakkında Cumhuriyet savcısı tutuklama talep etmiştir. Aşağıdakilerden hangisi tutuklama kararı verilebilmesi için **tek başına yeterli değildir**?
 
 A) Bülent'in suçu işlediğine dair kuvvetli şüpheyi gösteren somut delillerin bulunması ile birlikte, yurt dışına kaçmak için uçak bileti aldığının tespit edilmesi
@@ -151,6 +211,17 @@ Arama, bir kişinin üstünde, eşyasında, konutunda, işyerinde veya ona ait d
 
 **Gece araması (m. 118):** Konut, işyeri ve kamuya açık olmayan kapalı alanlarda kural olarak **gece arama yapılamaz**; suçüstü hâlinde, gecikmesinde sakınca bulunan hâllerde veya yakalama emri ya da tutuklama kararı ile aranan veya kaçan bir hükümlü ya da tutuklunun yeniden yakalanması amacıyla gece de arama yapılabilir.
 
+:::ornek Örnek 6 — Olumsuz kök
+Aşağıdaki arama işlemlerinden hangisi CMK'ya **aykırıdır**?
+A) Hâkim kararıyla şüphelinin konutunda gündüz arama yapılması
+B) Gecikmesinde sakınca bulunan bir durumda Cumhuriyet savcısının yazılı emriyle işyerinde arama yapılması
+C) Suçüstü hâlinde, gece vakti bir konutta arama yapılması
+D) Savcı hazır bulunmaksızın konutta yapılan aramada komşulardan iki kişinin bulundurulması
+E) Savcıya ulaşılamadığı gerekçesiyle kolluk amirinin yazılı emriyle şüphelinin konutunda arama yapılması
+---
+Çözüm: Doğru cevap **E**. Kolluk amirinin yazılı emri, ancak savcıya ulaşılamayan gecikmesinde sakınca bulunan hâllerde ve **konut, işyeri ve kamuya açık olmayan kapalı alanlar dışındaki** yerlerde aramaya dayanak olabilir (m. 119). Konutta bu emirle arama yapılamaz. A hâkim kararına dayanan olağan aramadır; B savcının gecikmesinde sakınca bulunan hâllerdeki yetkisidir; C suçüstü, gece aramasının istisnalarındandır (m. 118); D ise m. 119'da öngörülen güvencenin kendisidir.
+:::
+
 ### Elkoyma ve diğer tedbirler
 
 **Elkoyma (m. 123 vd.):** İspat aracı olarak yararlı görülen veya eşya ya da kazanç müsaderesine konu olabilecek eşya muhafaza altına alınır; bunu kendi rızasıyla teslim etmeyenlerin eşyasına elkonulabilir. Elkoyma kural olarak hâkim kararıyla, gecikmesinde sakınca bulunan hâllerde savcının, ona ulaşılamıyorsa kolluk amirinin yazılı emriyle yapılır. Hâkim kararı olmaksızın yapılan elkoyma **yirmi dört saat** içinde görevli hâkimin onayına sunulur; hâkim **kırk sekiz saat** içinde kararını açıklamazsa elkoyma kendiliğinden kalkar (m. 127).
@@ -160,6 +231,8 @@ Arama, bir kişinin üstünde, eşyasında, konutunda, işyerinde veya ona ait d
 :::dikkat Sık yapılan hata
 "Gecikmesinde sakınca bulunan hâllerde kolluk amiri her yerde arama emri verebilir" ifadesi **yanlıştır**. Kolluk amirinin yazılı emri yalnız savcıya ulaşılamayan hâllerde ve **konut, işyeri ile kamuya açık olmayan kapalı alanlar dışındaki** yerler için (ör. kamuya açık alandaki araç, kişinin üstü) yeterlidir. Ayrıca "tutuklama kararını Cumhuriyet savcısı verir" seçeneği klasik bir tuzaktır: Savcı yalnız **talep eder**; kararı sulh ceza hâkimi veya mahkeme verir.
 :::
+
+**Sınav ipucu:** Koruma tedbirlerinde "kim karar verir?" sorusu belirleyicidir: tutuklama yalnız hâkim/mahkeme, arama hâkim/savcı/kolluk amiri (yere göre), gözaltı savcı tarafından verilir.
 
 ## 5. İfade, Sorgu ve Şüpheli–Sanığın Hakları
 
@@ -190,7 +263,7 @@ Arama, bir kişinin üstünde, eşyasında, konutunda, işyerinde veya ona ait d
 
 **Dosyayı inceleme (m. 153):** Müdafi, soruşturma evresinde dosyanın içeriğini inceleyebilir ve istediği belgelerin bir örneğini harçsız olarak alabilir. Müdafiin dosya üzerindeki inceleme yetkisi, soruşturmanın amacını tehlikeye düşürebilecek ise Cumhuriyet savcısının istemi üzerine **hâkim kararıyla** kısıtlanabilir; ancak yakalanan kişinin veya şüphelinin ifadesini içeren tutanak, bilirkişi raporları ve şüphelinin hazır bulunmaya yetkili olduğu adli işlemlere ilişkin tutanaklar bu kısıtlamanın kapsamı dışındadır.
 
-:::ornek Örnek 3 — Yasak yöntem ve müdafi
+:::ornek Örnek 7 — Yasak yöntem ve müdafi
 Kolluk görevlisi, müdafi bulunmayan şüpheli Emre'ye "Suçu kabul edersen savcıyla konuşup seni hemen serbest bıraktırırım" demiş, Emre de suçu ikrar etmiştir. Emre daha sonra savcılıkta ve mahkemede ikrarını kabul etmemiştir. Bu ifadenin değeri için aşağıdakilerden hangisi **doğrudur**?
 
 A) Emre ifadeyi kendi rızasıyla verdiği için hükme esas alınabilir.
@@ -202,6 +275,8 @@ E) İfadenin değerlendirilmesi yalnızca Cumhuriyet savcısının takdirindedir
 Kanuna aykırı yarar vaadi CMK m. 148/1'de sayılan **yasak yöntemlerdendir** ve bu yöntemle alınan ifade rıza olsa dahi delil olarak değerlendirilemez. Üstelik ifade müdafi bulunmaksızın kollukta alınmış ve hâkim önünde doğrulanmamıştır; bu nedenle de hükme esas alınamaz (m. 148/4). A ve C bu iki kuralı gözden kaçırır; D ve E ise delillerin takdirinin mahkemeye ait olduğunu göz ardı eder. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Yasak yöntemlerle alınan ifade rıza olsa bile delil olarak kullanılamaz; müdafi yokken kollukta alınan ifade hâkim veya mahkeme önünde doğrulanmadıkça hükme esas alınamaz.
+
 ## 6. Deliller ve İspat
 
 Ceza muhakemesinde **delil serbestisi** geçerlidir: Yüklenen suç, **hukuka uygun** bir şekilde elde edilmiş her türlü delille ispat edilebilir (CMK m. 217/2). Hâkim kararını yalnız **duruşmaya getirilen ve huzurunda tartışılan** delillere dayandırabilir; bu deliller hâkimin **vicdani kanaatiyle serbestçe** takdir edilir (m. 217/1). Delil ikamesine ilişkin istem, delilin **kanuna aykırı olarak elde edilmiş** olması hâlinde reddedilir (m. 206/2-a). Hükmün gerekçesinde de hukuka aykırı olarak elde edilen delillerin ayrıca gösterilmesi gerekir.
@@ -210,7 +285,20 @@ Ceza muhakemesinde **delil serbestisi** geçerlidir: Yüklenen suç, **hukuka uy
 
 **Bilirkişi:** Çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde başvurulur. Hukuki bilgiyle çözülebilecek konularda bilirkişiye başvurulamaz; hâkim, bilirkişi raporuyla bağlı değildir.
 
+:::ornek Örnek 8 — Olumsuz kök
+Bir yağma davasında sanığın aşağıdaki yakınlarından hangisi, CMK m. 45'e göre **tanıklıktan çekinme hakkına sahip değildir**?
+A) Amcasının oğlu
+B) Boşanmış olduğu eski eşi
+C) Amcası
+D) Eşinin kız kardeşi
+E) Nişanlısı
+---
+Çözüm: Doğru cevap **A**. Kan hısımlarından **üçüncü derece dahil** olanlar tanıklıktan çekinebilir. Amcanın oğlu (kuzen) **dördüncü derece** kan hısımı olduğundan çekinme hakkı yoktur. Amca (C) üçüncü derece kan hısımıdır. Eşin kız kardeşi (D) ikinci derece kayın hısımıdır ve kayın hısımlığında ikinci derece dahil çekinme hakkı vardır. Evlilik bağı kalmasa bile eş (B) ve nişanlı (E) kanunda açıkça sayılmıştır. Derece hesabında ortak üstsoya çıkıp inerken her doğum bir derecedir: sanık → baba (1) → dede (2) → amca (3) → kuzen (4).
+:::
+
 **Keşif ve belgeler:** Hâkim, olay yerinde gözlem yaparak (keşif) veya belge, ses ve görüntü kayıtları gibi delilleri inceleyerek kanaat oluşturabilir.
+
+**Sınav ipucu:** Tanıklıktan çekinme sorularında derece hesabını kâğıda çizin: kan hısımlığında üçüncü, kayın hısımlığında ikinci derece dahil çekinme hakkı vardır.
 
 ## 7. Kovuşturma Evresi ve Duruşma
 
@@ -257,7 +345,7 @@ HAGB kararı verilmesi hâlinde sanık **beş yıllık denetim süresine** tabi 
 
 2019'da kanuna eklenen **seri muhakeme usulü** (CMK m. 250) ile kanunda sınırlı olarak sayılan suçlarda soruşturma evresinde Cumhuriyet savcısının teklifi ve şüphelinin müdafi huzurunda kabulüyle, belirlenen ceza **yarı oranında** indirilerek hâkim onayına sunulur. **Basit yargılama usulünde** (CMK m. 251) ise asliye ceza mahkemesince, kanunda belirtilen hafif suçlarda duruşma yapılmaksızın dosya üzerinden karar verilebilir ve mahkûmiyet hâlinde sonuç ceza **dörtte bir** oranında indirilir. Bu usullerin kapsamı yasal değişikliklere ve Anayasa Mahkemesi denetimine konu olduğundan güncel metin ayrıca izlenmelidir.
 
-:::ornek Örnek 4 — Hüküm türleri
+:::ornek Örnek 9 — Hüküm türleri
 Aşağıdaki durumların hangisinde mahkemenin **beraat** kararı vermesi gerekir?
 
 A) Fiili işlediği sırada 11 yaşında olan sanık hakkında
@@ -268,6 +356,8 @@ E) Şikâyete bağlı suçta mağdurun şikâyetinden vazgeçmesi hâlinde
 ---
 Meşru savunma bir **hukuka uygunluk nedenidir**; fiil baştan hukuka uygun olduğundan **beraat** kararı verilir (CMK m. 223/2). Yaş küçüklüğü kusur yeteneğini ortadan kaldırır; bu durumda **ceza verilmesine yer olmadığı** kararı verilir (A). Sanığın ölümü ve şikâyetten vazgeçme **düşme** nedenidir (B, E). Aynı fiilden önceden verilmiş hüküm varsa **davanın reddi** kararı verilir (D). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** HAGB ile erteleme arasındaki farkı (HAGB'de açıklanmış hüküm yoktur, sanığın kabulü gerekir, denetim süresi beş yıldır) sınavdan önce mutlaka tekrar edin.
 
 ## 8. Kanun Yolları
 
@@ -293,7 +383,7 @@ Hükümden önce verilen ve hükme esas teşkil eden ya da hüküm verilmesini e
 
 Ayrıca kanun yolları tüketildikten sonra temel hak ve özgürlüklerin ihlal edildiği iddiasıyla **Anayasa Mahkemesine bireysel başvuru** yapılabilir; ancak bu bir kanun yolu değil, anayasal bir hak arama yoludur.
 
-:::ornek Örnek 5 — Kanun yolları
+:::ornek Örnek 10 — Kanun yolları
 Asliye ceza mahkemesince bir yıl hapis cezasına mahkûm edilen sanık Hülya, yalnızca kendisi istinaf yoluna başvurmuştur. Savcı ve katılan başvuruda bulunmamıştır. Bölge adliye mahkemesi suçun nitelikli hâlinin gerçekleştiği kanaatine varmıştır. Bu durumla ilgili aşağıdakilerden hangisi **doğrudur**?
 
 A) Bölge adliye mahkemesi Hülya'ya bir yıldan fazla hapis cezası verebilir.
@@ -305,7 +395,7 @@ E) Hülya'nın başvurusu olağanüstü kanun yolu sayılır.
 Hüküm yalnız sanık lehine kanun yoluna götürüldüğünden **aleyhe değiştirme yasağı** uygulanır (CMK m. 283): Yeni hükümde verilen ceza öncekinden ağır olamaz (A yanlış). Mahkeme nitelendirmede serbesttir, ancak sonuç ceza bir yılı aşamaz. İlk derece hükümlerine karşı başvuru yolu **istinaftır** (C yanlış). İstinaf mercii hem maddi hem hukuki inceleme yapar (D yanlış). İstinaf **olağan** kanun yoludur (E yanlış). **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Olağanüstü kanun yolu
+:::ornek Örnek 11 — Olağanüstü kanun yolu
 Kesinleşmiş bir mahkûmiyet hükmünün temel dayanağı olan tanık beyanının, tanığın sonradan yalan tanıklıktan mahkûm olmasıyla gerçeğe aykırı olduğu anlaşılmıştır. Hükümlü lehine başvurulabilecek yol hangisidir?
 
 A) İstinaf
@@ -320,6 +410,8 @@ Kesinleşmiş hükme karşı olağan kanun yollarına (istinaf, temyiz, itiraz) 
 :::dikkat Sık yapılan hata
 **Kovuşturmaya yer olmadığına dair karar** savcının, **beraat ve düşme** ise mahkemenin kararıdır; seçeneklerde bu kararlar sık sık yer değiştirir. Bir diğer karıştırma: **istinaf** bölge adliye mahkemesine ilk derece hükümlerine karşı, **temyiz** Yargıtay'a bölge adliye mahkemesi hükümlerine karşı yapılır. **Kanun yararına bozmayı** Adalet Bakanlığı, **Yargıtay Cumhuriyet Başsavcısının itirazını** ise Başsavcı kullanır.
 :::
+
+**Sınav ipucu:** Kanun yolu sorularında önce kararın türünü belirleyin: hâkim kararına itiraz, ilk derece hükmüne istinaf, bölge adliye mahkemesi hükmüne temyiz yoluna gidilir.
 
 ## 9. Özet Tablo
 
@@ -349,6 +441,8 @@ Kesinleşmiş hükme karşı olağan kanun yollarına (istinaf, temyiz, itiraz) 
 - İfade alan **kolluk ve savcı**, sorgu yapan **hâkimdir**.
 :::
 
+**Sınav ipucu:** Özet tablodaki süre ve mercileri bir kez de boş tablo üzerinde ezbere doldurmayı deneyin.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **Evre ve sıfat soruları:** Olayda iddianamenin kabul edilip edilmediğine bakın. Kabul edilmemişse şüpheli, soruşturma ve sulh ceza hâkimliği; kabul edilmişse sanık, kovuşturma ve mahkeme söz konusudur.
@@ -359,6 +453,8 @@ Kesinleşmiş hükme karşı olağan kanun yollarına (istinaf, temyiz, itiraz) 
 6. **Ceza hukuku ile bağlantı:** HAGB (CMK m. 231) ile cezanın ertelenmesi (TCK m. 51), şikâyet süresi (TCK m. 73) ile uzlaşma (CMK m. 253) arasındaki farklar karşılaştırmalı olarak sorulabilir.
 
 Ceza muhakemesi soruları usul ayrıntılarına dayandığı için **süreler, merciler ve sıfatlar** üçlüsünü tablo hâlinde tekrar edin. Her koruma tedbiri için "kim karar verir – hangi koşulla – hangi süre içinde – nereye itiraz edilir" dörtlüsünü bir karta yazmak, hem HMGS hem KPSS A sorularında hızlı ve doğru eleme yapmanızı sağlar.
+
+**Sınav ipucu:** Olaylı sorularda olayın hangi evrede (soruşturma/kovuşturma) geçtiğini belirlemek, yanlış merci ve yanlış karar türü içeren çeldiricileri hemen eler.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, 5271 sayılı Ceza Muhakemesi Kanunu'nun yürürlükteki metni, 2709 sayılı Anayasa'nın 36–38. maddeleri ve 5235 sayılı Kanun'un görevle ilgili hükümleri esas alınarak, HMGS ve KPSS A grubu hukuk kapsamı göz önünde tutularak özgün biçimde hazırlanmıştır. Kanun yollarına başvuru süreleri, seri muhakeme ve basit yargılama gibi sık değişikliğe uğrayan düzenlemeler güncel resmî metinden ayrıca kontrol edilmelidir. Örnekler kurgusaldır.

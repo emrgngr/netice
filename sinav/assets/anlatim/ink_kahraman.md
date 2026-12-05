@@ -18,6 +18,8 @@ Mustafa Kemal'in doğup büyüdüğü yıllarda dünya hızla değişiyor, Osman
 
 LGS'de bu konudan gelen sorular çoğunlukla **neden-sonuç ilişkisi** ve olay ile **kişilik özelliği** arasında bağ kurmayı ölçer.
 
+**Sınav ipucu:** Bu ünitede sorular genellikle Mustafa Kemal'in yetiştiği ortam ile sonraki fikir ve uygulamaları arasında bağ kurmayı ister; her dönemi "ona ne kazandırdı?" sorusuyla çalışın.
+
 ## 2. XX. Yüzyılın Başında Avrupa
 
 ### Düşünce hayatını değiştiren gelişmeler
@@ -41,6 +43,27 @@ XVIII. yüzyılın ikinci yarısında İngiltere'de başlayan **Sanayi İnkılab
 
 Sanayi İnkılabı Osmanlı'yı da etkiledi: Ucuz Avrupa malları karşısında el tezgâhlarına dayalı yerli üretim geriledi; Osmanlı toprakları Avrupa sanayisi için hammadde kaynağı ve açık pazar hâline geldi. Boğazlar ve Orta Doğu gibi stratejik topraklar da büyük devletlerin ilgisini çekiyordu.
 
+:::ornek Örnek 1 — Neden-sonuç sıralaması
+Sanayi İnkılabı'nın yol açtığı zincirleme gelişmeler aşağıda karışık olarak verilmiştir:
+
+I. Fabrikaların hammadde ihtiyacı arttı.
+
+II. Makineleşme ile seri üretime geçildi.
+
+III. Avrupa devletleri arasında sömürge yarışı hızlandı.
+
+IV. Sömürge paylaşımında geç kalan devletlerle diğerleri arasında rekabet ve düşmanlık arttı.
+
+Bu gelişmelerin neden-sonuç ilişkisine göre doğru sıralaması hangisidir?
+A) I – II – III – IV
+B) II – I – III – IV
+C) II – III – I – IV
+D) III – II – I – IV
+E) IV – III – II – I
+---
+Çözüm: Doğru cevap **B**. Zincir seri üretimle başlar (II); üretim artınca fabrikaların hammadde ihtiyacı büyür (I); hammadde ve pazar arayışı sömürgecilik yarışını hızlandırır (III); sömürge paylaşımında geç kalan Almanya ve İtalya gibi devletlerin diğerleriyle çatışması rekabet ve düşmanlığı artırır (IV). A, sonucu (hammadde ihtiyacı) nedenden (seri üretim) önce verir. C ve D zincirin halkalarının yerini değiştirir. E ise sıralamayı tamamen tersine çevirir.
+:::
+
 ### Bloklaşma
 
 Sömürge rekabeti ve karşılıklı güvensizlik, Avrupa devletlerini ittifaklar kurmaya yöneltti. XX. yüzyılın başında Avrupa iki silahlı bloğa ayrılmıştı:
@@ -52,9 +75,33 @@ Sömürge rekabeti ve karşılıklı güvensizlik, Avrupa devletlerini ittifakla
 
 Devletler bir yandan da hızla **silahlandı**. Bu ortamda küçük bir kıvılcım büyük bir savaşı başlatabilirdi. Nitekim 1914'te I. Dünya Savaşı bu birikimin sonucunda patlak verdi (ayrıntılar bir sonraki konuda).
 
+:::ornek Örnek 2 — Kavram eşleştirme
+I. Dünya Savaşı **başlamadan önceki** bloklaşma dikkate alındığında aşağıdaki devletler hangi bloklarla eşleşir?
+
+I. Almanya
+
+II. İngiltere
+
+III. İtalya
+
+a) Üçlü İttifak
+
+b) Üçlü İtilaf
+
+A) I-a, II-b, III-b
+B) I-b, II-a, III-a
+C) I-a, II-b, III-a
+D) I-b, II-b, III-a
+E) I-a, II-a, III-b
+---
+Çözüm: Doğru cevap **C**. Savaş öncesinde Almanya (I) ve İtalya (III) **Üçlü İttifak**, İngiltere (II) ise Fransa ve Rusya ile birlikte **Üçlü İtilaf** içinde yer alıyordu. A, İtalya'nın 1915'te İtilaf Devletleri'nin yanında savaşa katılmasını savaş öncesine taşır; soru kökündeki "başlamadan önce" ifadesi bu çeldiriciyi eler. B, D ve E ise Almanya veya İngiltere'nin bloğunu yanlış gösterir.
+:::
+
 :::dikkat Sık yapılan hata
 İtalya, savaştan önce **Üçlü İttifak** üyesiydi; ancak I. Dünya Savaşı başlayınca hemen savaşa girmedi ve 1915'te **İtilaf Devletleri'nin yanında** savaşa katıldı. Bu nedenle "savaş öncesi bloklar" sorulduğunda İtalya Üçlü İttifak'ta, "savaştaki taraflar" sorulduğunda İtilaf tarafında yer alır. Soru kökündeki zamana dikkat edin. Ayrıca "ittifak" ile "itilaf" kelimelerini karıştırmayın: **Almanya'nın bloğu İttifak**, **İngiltere'nin bloğu İtilaf**tır.
 :::
+
+**Sınav ipucu:** Avrupa'daki gelişmeleri neden-sonuç zinciri olarak düşünün: Fransız İhtilali milliyetçiliği, Sanayi İnkılabı sömürgeciliği ve rekabeti, ikisi birlikte bloklaşmayı doğurdu. Soru kökündeki zamana (savaş öncesi/savaş sırası) dikkat edin.
 
 ## 3. Osmanlı Devleti'nin Durumu ve Fikir Akımları
 
@@ -92,7 +139,20 @@ Osmanlı aydınları "Devlet nasıl kurtulur?" sorusuna farklı cevaplar verdi. 
 
 Osmanlıcılık, Balkan milletlerinin bağımsızlık hareketleri sonucunda; İslamcılık ise I. Dünya Savaşı'nda bazı Arap topluluklarının İngilizlerle birlikte Osmanlı'ya karşı savaşması sonucunda etkisini yitirdi. Türkçülük ve Batıcılık akımlarının bazı unsurları ise Cumhuriyet döneminde Atatürk'ün milliyetçilik ve çağdaşlaşma anlayışına kaynaklık etti.
 
-:::ornek Örnek 1 — Metinden fikir akımı belirleme
+:::ornek Örnek 3 — Neden-sonuç
+"I. Dünya Savaşı sırasında bazı Arap toplulukları, Osmanlı Devleti'ne karşı İngilizlerle birlikte hareket etti."
+
+Bu gelişme, aşağıdaki fikir akımlarından hangisinin etkisini yitirmesinde en belirleyici olmuştur?
+A) Türkçülük
+B) Batıcılık
+C) Osmanlıcılık
+D) İslamcılık
+E) Milliyetçilik
+---
+Çözüm: Doğru cevap **D**. İslamcılık, Müslüman toplulukları halife etrafında birleştirerek devleti kurtarmayı amaçlıyordu. Müslüman Arap topluluklarının Osmanlı'ya karşı İngilizlerle birlikte savaşması, din birliğinin devleti bir arada tutmaya yetmediğini gösterdi. C, Osmanlıcılık ise asıl olarak Balkan milletlerinin bağımsızlık hareketleriyle etkisini yitirmiştir. A ve B'nin unsurları Cumhuriyet döneminde Atatürk'ün düşüncesine kaynaklık etmiştir. E ise Fransız İhtilali ile yayılan genel bir akımdır ve bu gelişmeyle etkisini yitirmemiş, aksine güçlenmiştir.
+:::
+
+:::ornek Örnek 4 — Metinden fikir akımı belirleme
 Bir Osmanlı aydını gazetesinde şöyle yazmıştır: "Rum'u, Ermeni'si, Türk'ü, Arap'ı aynı vatanın evlatlarıdır. Kanun önünde hepsi eşit olmalı, hepsi aynı mecliste temsil edilmelidir. Ancak böylece devletin her köşesi birbirine sımsıkı bağlanır."
 
 Bu aydının savunduğu fikir akımı ve bu akımın başarısız olmasının nedeni aşağıdakilerin hangisinde birlikte doğru verilmiştir?
@@ -105,6 +165,8 @@ E) Osmanlıcılık – Sanayi İnkılabı'nın Osmanlı'ya ulaşmaması
 ---
 Metinde din ve milliyet farkı gözetmeden herkesin "aynı vatanın evlatları" sayılması ve eşit haklara sahip olması savunuluyor. Bu, **Osmanlıcılık** düşüncesidir. Osmanlıcılık, milliyetçilik akımının etkisindeki azınlıklar bağımsızlık peşinde olduğu için başarılı olamamıştır. A ve B'deki akımlar metinle uyuşmaz. D'de Batıcılık metinle ilgisizdir. E'de akım doğru olsa da gösterilen neden yanlıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Fikir akımı sorularında metindeki anahtar kelimeye bakın: "bütün tebaa eşit" Osmanlıcılık, "halife etrafında birlik" İslamcılık, "dil, tarih, kültür birliği" Türkçülük, "Batı'yı örnek alma" Batıcılık.
 
 ## 4. Selanik'te Bir Çocuk: Ailesi ve Şehri
 
@@ -126,6 +188,8 @@ Selanik, Mustafa Kemal'in dünya görüşünü besleyen önemli bir ortamdı. Ş
 | Gazete, dergi ve okulların çokluğu | Okuma alışkanlığı ve fikir tartışmalarına katılma |
 
 Selanik, II. Meşrutiyet'in ilan edilmesinde etkili olan **İttihat ve Terakki Cemiyeti**'nin de önemli merkezlerinden biriydi. Yani Mustafa Kemal, siyasi tartışmaların yoğun olduğu bir şehirde yetişti.
+
+**Sınav ipucu:** Selanik'in çok kültürlü, ticaret ve fikir hareketlerine açık bir liman şehri olmasının Mustafa Kemal'in dünya görüşüne etkisi yorum sorularında sık kullanılır.
 
 ## 5. Eğitim Hayatı
 
@@ -177,7 +241,7 @@ Mustafa Kemal 1899'da İstanbul'da **Harp Okulu**'na (Mekteb-i Harbiye) girdi ve
 "Kemal" adını **babası** ya da **Ömer Naci** vermemiştir; bu adı Selanik Askerî Rüştiyesi'ndeki **matematik öğretmeni Mustafa Sabri Bey** vermiştir. Ömer Naci, **Manastır**'daki arkadaşıdır ve edebiyat-hitabet ilgisiyle ilişkilidir. Ayrıca **kurmay yüzbaşı** rütbesi Manastır'da değil, **İstanbul'daki Harp Akademisi**'nden mezuniyetle (1905) alınmıştır. Okul sırasını şu kısaltmayla hatırlayabilirsiniz: **Se-Ma-Ha-Ha** (Selanik Askerî Rüştiyesi → Manastır İdadisi → Harp Okulu → Harp Akademisi).
 :::
 
-:::ornek Örnek 2 — Kronolojik sıralama
+:::ornek Örnek 5 — Kronolojik sıralama
 Mustafa Kemal'in hayatına ait aşağıdaki gelişmeler yaşanış sırasına göre dizilmek isteniyor:
 
 I. Namık Kemal'in eserlerini okuyarak vatan ve hürriyet kavramlarıyla tanışması
@@ -195,6 +259,8 @@ E) IV – II – III – I
 ---
 Olayları okullarla eşleştirelim: Şemsi Efendi Okulu ilkokul dönemidir (IV). "Kemal" adı Selanik Askerî Rüştiyesi'nde verilmiştir (II). Namık Kemal'i Manastır Askerî İdadisi'nde okumuştur (I). Kurmay yüzbaşılık Harp Akademisi'nden mezuniyettir (III). Sıra: **IV – II – I – III.** C seçeneği Manastır'ı rüştiyeden önceye, D seçeneği Manastır'ı en başa koyduğu için yanlıştır. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Okulları sırasıyla ezberleyin (Mahalle Mektebi, Şemsi Efendi, Mülkiye Rüştiyesi, Askerî Rüştiye, Manastır Askerî İdadisi, Harp Okulu, Harp Akademisi) ve her okulla bir bilgiyi eşleştirin (ör. "Kemal" adı rüştiyede, Ömer Naci ve Fransızca Manastır'da).
 
 ## 6. İlk Görevler, Cemiyetler ve 31 Mart Olayı
 
@@ -221,7 +287,7 @@ II. Meşrutiyet'in ilanından kısa süre sonra İstanbul'da Meşrutiyet yöneti
 | İttihat ve Terakki'ye katılma | Selanik | Siyasi tartışmalara katılma; ordunun siyasetten uzak durması görüşü |
 | Hareket Ordusu kurmay başkanlığı (1909) | Selanik → İstanbul | Meşrutiyet'in korunması |
 
-:::ornek Örnek 3 — Kişilik özelliği çıkarımı
+:::ornek Örnek 6 — Kişilik özelliği çıkarımı
 Mustafa Kemal, Harp Akademisi'nden sonra gönderildiği Şam'da bir yandan askerî görevlerini yürütmüş, bir yandan da arkadaşlarını ülkenin kurtuluşu için gizli bir cemiyet çatısı altında toplamıştır. Kısa süre sonra izinsiz olarak Selanik'e giderek cemiyetin bu şehirde de şubesini açmıştır.
 
 Bu bilgiler Mustafa Kemal'in hangi özelliğini **en açık** biçimde gösterir?
@@ -234,6 +300,8 @@ E) Askerî disipline sıkı bağlılığı
 ---
 İnsanları ortak bir amaç etrafında örgütleyip farklı şehirlerde şube açmak, **teşkilatçı** (örgütleyici) bir kişiliğin göstergesidir. Metinde sanat, yabancı dil ya da konuşma yeteneğiyle ilgili bir bilgi yoktur. E seçeneği tuzaktır: Görev yerinden izinsiz ayrılması, aksine askerî kuralların ötesine geçerek hareket ettiğini gösterir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Vatan Cemiyeti'ni teşkilatçılık, ordunun siyasetten uzak tutulması görüşünü ileri görüşlülük, 31 Mart Olayı'ndaki Hareket Ordusu'nu ise rejimin korunması ile ilişkilendirin.
 
 ## 7. Trablusgarp ve Balkan Savaşları
 
@@ -269,7 +337,7 @@ Balkan Savaşları'ndan sonra Mustafa Kemal 1913'te **Sofya**'ya **askerî ataş
 
 Bu gözlemler, Mustafa Kemal'in ileride **toplumsal hayatı çağdaşlaştırmaya yönelik inkılapları** (kılık kıyafet, kadın hakları, güzel sanatlara verilen önem) şekillendirmesinde etkili olmuştur.
 
-:::ornek Örnek 4 — Neden-sonuç
+:::ornek Örnek 7 — Neden-sonuç
 "1911'de İtalya Trablusgarp'a saldırdığında Osmanlı Devleti bölgeye düzenli ordu gönderemedi. Mustafa Kemal ve bazı subaylar Mısır üzerinden gizlice bölgeye ulaşarak yerli halkı örgütledi ve İtalyanlara karşı direniş başlattı."
 
 Bu metinden hareketle aşağıdaki yargılardan hangisine **ulaşılamaz**?
@@ -282,6 +350,8 @@ E) Mustafa Kemal'in bu deneyimi ileride yürüteceği mücadelelere katkı sağl
 ---
 A, "düzenli ordu gönderilemedi" bilgisinden çıkarılabilir; B ve C metinde açıkça anlatılmaktadır; E ise mantıklı bir yorumdur. D seçeneği hem metinde yer almaz hem de tarihsel olarak yanlıştır: Uşi Antlaşması (1912) ile Trablusgarp İtalya'ya bırakılmıştır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Trablusgarp'ta yerel halkın örgütlenmesi ile Millî Mücadele'deki halkın örgütlenmesi arasındaki benzerlik, deneyimin aktarıldığını gösteren tipik bir yorum sorusudur.
 
 ## 8. I. Dünya Savaşı'nda Mustafa Kemal
 
@@ -311,6 +381,24 @@ Bu arada veliaht **Vahdettin**'in Almanya gezisine eşlik etti; Almanya'da cephe
 
 **Halep'in kuzeyindeki bu hat çok önemlidir:** Mondros imzalandığında Türk askerinin elinde bulunan bu hat, ileride **Misak-ı Millî**'de güney sınırının belirlenmesinde esas alınmıştır.
 
+:::ornek Örnek 8 — Öncüllü
+Mustafa Kemal'in I. Dünya Savaşı'ndaki görevleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?
+
+I. Kafkas Cephesi'nde Rusların işgal ettiği Muş ve Bitlis'i geri almıştır.
+
+II. "Paşa" unvanını Çanakkale Cephesi'ndeki Arıburnu başarısından hemen sonra almıştır.
+
+III. Suriye-Filistin Cephesi'nde Halep'in kuzeyinde kurduğu savunma hattı, Misak-ı Millî'de güney sınırının belirlenmesinde esas alınmıştır.
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I ve III
+---
+Çözüm: Doğru cevap **E**. I, 1916'da Kafkas Cephesi'nde elde edilen başarıdır. III, Mondros imzalandığında Türk askerinin elinde bulunan hattın Misak-ı Millî'ye yansımasıdır. II yanlıştır: Arıburnu başarısından sonra **albaylığa** yükselmiş; **tuğgeneralliğe (mirliva)** yükselerek "paşa" unvanını ise 1916'da **Kafkas Cephesi**'nde almıştır. II'yi içeren B, C ve D yanlış; A ise III'ü dışarıda bırakır.
+:::
+
 ### İstanbul'a dönüş: "Geldikleri gibi giderler"
 
 Mustafa Kemal **13 Kasım 1918**'de İstanbul'a döndü. Aynı gün İtilaf Devletleri'nin donanması İstanbul Boğazı'na demirlemişti. İşgal donanmasını gören Mustafa Kemal yaverine **"Geldikleri gibi giderler."** dedi. Bu söz, onun işgallere boyun eğmeyeceğinin ve vatanın kurtuluşuna inancının ilk işaretlerinden biridir. Bundan sonraki gelişmeler (Samsun'a çıkış, kongreler) "Millî Uyanış" konusunda ele alınacaktır.
@@ -325,7 +413,7 @@ Mustafa Kemal **13 Kasım 1918**'de İstanbul'a döndü. Aynı gün İtilaf Devl
 Mustafa Kemal'in savaşlarını ve yer adlarını karıştırmamak için her cepheyi bir "anahtar kelime çifti" ile eşleştirin: **Trablusgarp → Tobruk-Derne**, **Balkan → Gelibolu-Bolayır**, **Çanakkale → Arıburnu-Anafartalar-Conkbayırı**, **Kafkas → Muş-Bitlis**, **Suriye-Filistin → Halep hattı**. Ayrıca **Sarıkamış** harekâtını Mustafa Kemal yönetmemiştir; bu harekâtı **Enver Paşa** yönetmiştir. **Hareket Ordusu** (1909) ile **Yıldırım Orduları** (1918) da farklı dönemlere aittir.
 :::
 
-:::ornek Örnek 5 — Haritasız konum-olay ilişkisi
+:::ornek Örnek 9 — Haritasız konum-olay ilişkisi
 Bir öğrenci, Mustafa Kemal'in görev yaptığı yerleri gösteren bir haritada şu notları almıştır:
 
 - 1. nokta: Burada yerel halkı örgütleyerek denizaşırı bir düşmana karşı savaştı.
@@ -342,6 +430,8 @@ E) Şam – Halep'in kuzeyi – Paris
 ---
 1. not İtalya'ya karşı Trablusgarp'ta yerel halkın örgütlenmesini anlatır: Tobruk ya da Derne. 2. not Misak-ı Millî'nin güney sınırına esas olan **Halep'in kuzeyindeki** hattı anlatır. 3. not askerî ataşelik görevini anlatır: **Sofya.** Bu üçünü birlikte veren tek seçenek B'dir. D'de Arıburnu ve Selanik, C'de Bitlis ve Şam, E'de Şam ve Paris uyuşmaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Cephe–rütbe–başarı eşleştirmesini tablo hâlinde çalışın: Çanakkale albaylık, Kafkas paşalık ve Muş-Bitlis, Suriye 7. Ordu ve Halep hattı.
 
 ## 9. Mustafa Kemal'in Kişilik Özellikleri
 
@@ -362,7 +452,7 @@ Mustafa Kemal'in kişilik özellikleri LGS'de çoğunlukla **bir olay ya da söz
 
 Mustafa Kemal'in fikir dünyasında **Namık Kemal**, **Tevfik Fikret** ve **Ziya Gökalp**'in eserlerinin izleri bulunduğu kabul edilir; ancak o, okuduklarını Türk milletinin ihtiyaçlarına göre yorumladı. Askerlik deneyimleri de Millî Mücadele'deki önderliğini hazırladı: Halkı örgütlemeyi Trablusgarp'ta, büyük birlik yönetmeyi Çanakkale ve Suriye'de öğrendi; Çanakkale'de kazandığı ün sayesinde halk ve ordu onun önderliğine güven duydu.
 
-:::ornek Örnek 6 — Söz ve kişilik özelliği
+:::ornek Örnek 10 — Söz ve kişilik özelliği
 Mustafa Kemal, Suriye Cephesi'nde Alman komutanların Osmanlı askerlerini kendi planları doğrultusunda kullanmasına karşı çıkmış ve hükûmete yazdığı raporda bu durumun ülkenin zararına olduğunu açıkça belirtmiştir. Görüşleri kabul edilmeyince görevinden ayrılmıştır.
 
 Bu tutum Mustafa Kemal'in hangi iki özelliğini birlikte yansıtır?
@@ -376,7 +466,7 @@ E) Mütevazılık – sanatseverlik
 Rütbece üstündeki kişilerin planlarını eleştirmekten çekinmeyip görüşlerini açıkça yazması **açık sözlülüğünü**, Türk askerinin yabancı çıkarlar için harcanmasına karşı çıkması ise **vatanseverliğini** gösterir. Diğer seçeneklerdeki özellikler bu olayla doğrudan ilişkili değildir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — İki kaynağı birlikte yorumlama
+:::ornek Örnek 11 — İki kaynağı birlikte yorumlama
 Kaynak 1: Mustafa Kemal Sofya'da askerî ataşeyken meclis görüşmelerini izlemiş, opera ve tiyatro gösterilerine katılmış, kadınların toplumsal hayattaki yerini gözlemlemiştir.
 Kaynak 2: Cumhuriyet'in ilk yıllarında kılık kıyafet alanında düzenlemeler yapılmış, kadınlara siyasi haklar tanınmış, sanat eğitimi veren kurumlar açılmıştır.
 
@@ -390,6 +480,8 @@ E) Kadınlara siyasi haklar Osmanlı döneminde verilmiştir.
 ---
 Kaynak 1'de gözlemlenen alanlar (meclis, sanat, kadının toplumsal yeri) ile Kaynak 2'deki Cumhuriyet uygulamaları arasında açık bir paralellik vardır; bu, gözlemlerin inkılaplara ilham verdiği yargısını destekler. B seçeneği "bütün" ve "alınmıştır" ifadeleriyle aşırı genellemedir; inkılaplar Türk milletinin ihtiyaçlarından doğmuştur. C ve D'nin dayanağı yoktur. E tarihsel olarak yanlıştır; kadınlara siyasi haklar Cumhuriyet döneminde verilmiştir. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Kişilik özelliği sorularında olayın kendisinden değil, Mustafa Kemal'in davranış biçiminden yola çıkın: emir beklemeden harekete geçmek inisiyatif, örgüt kurmak teşkilatçılık, düşünceyi açıkça yazmak açık sözlülüktür.
 
 ## 10. Özet Tablo: Mustafa Kemal'in Hayatından Kesitler (1881–1918)
 
@@ -417,6 +509,8 @@ Kaynak 1'de gözlemlenen alanlar (meclis, sanat, kadının toplumsal yeri) ile K
 **Mustafa Kemal:** Sabri Bey → "Kemal"; Ömer Naci + Namık Kemal → edebiyat, vatan, hürriyet; Şam → Vatan Cemiyeti; Tobruk-Derne → halkı örgütleme; Sofya → toplumsal gözlem; Çanakkale → ün ve albaylık; Muş-Bitlis → paşalık; Halep hattı → Misak-ı Millî sınırı.
 :::
 
+**Sınav ipucu:** Özet tablodaki yılları bir zaman şeridine dökün; 1881–1918 arasındaki olayların sırası kronoloji sorularının temelidir.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -432,6 +526,8 @@ Kaynak 1'de gözlemlenen alanlar (meclis, sanat, kadının toplumsal yeri) ile K
 - Mustafa Kemal'in hayatını bir **zaman şeridine** yazın; her durağın altına bir kişilik özelliği ekleyin.
 - Fikir akımlarını her biri için bir "aydın sözü" yazarak çalışın; LGS bu akımları görüş metniyle sorar.
 - Uygulamadaki **hap bilgi kartları** ile "Kemal adını kim verdi?", "Muş-Bitlis hangi cephe?" gibi kısa bilgileri tekrar edin.
+
+**Sınav ipucu:** İki kaynaklı sorularda önce her kaynağın ana fikrini tek cümleyle yazın, sonra ikisinin ortak noktasını arayın; seçeneklerden yalnız birine dayanan yargılar genellikle çeldiricidir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük Dersi Öğretim Programı'nın "Bir Kahraman Doğuyor" ünitesi kazanımları esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Bazı ayrıntılar (ör. okullara giriş yılları, rütbe terfi tarihleri, anekdotların ayrıntıları) kaynaklara göre küçük farklılıklar gösterebilir. Örnek sorular özgündür; LGS'de sorular dört seçenekli olup bu uygulamada beş seçenekli biçimde verilmiştir.

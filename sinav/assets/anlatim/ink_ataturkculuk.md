@@ -25,6 +25,8 @@ Kurtuluş Savaşı'nın kazanılması, işin yalnızca ilk yarısıydı. Mustafa
 
 Altı temel ilke 1931'de Cumhuriyet Halk Fırkası programına "Altı Ok" olarak girmiş, **1937**'de yapılan değişiklikle de **anayasaya** eklenmiştir.
 
+**Sınav ipucu:** Atatürk ilkelerinin ortak özelliklerini (akla ve bilime dayanma, millî ve çağdaş olma, birbirini tamamlama) bilmek, "hangisi ilkelerin özelliği değildir" sorularını hızla çözmeyi sağlar.
+
 ## 2. Temel İlkeler
 
 ### Cumhuriyetçilik
@@ -57,6 +59,17 @@ Laiklik; **din ve devlet işlerinin birbirinden ayrılması**, devletin bütün 
 
 **İlgili inkılap ve gelişmeler:** Halifeliğin kaldırılması, Tevhid-i Tedrisat Kanunu, şer'iye mahkemelerinin kaldırılması, Türk Medeni Kanunu, tekke ve zaviyelerin kapatılması, "Devletin dini İslam'dır" ifadesinin anayasadan çıkarılması (1928), laikliğin anayasaya girmesi (1937), uluslararası takvimin kabulü.
 
+:::ornek Örnek 1 — Olumsuz kök
+Aşağıdaki gelişmelerden hangisi **laiklik** ilkesiyle doğrudan ilişkilendirilemez?
+A) Halifeliğin kaldırılması
+B) Tevhid-i Tedrisat Kanunu'nun kabul edilmesi
+C) Tekke, zaviye ve türbelerin kapatılması
+D) "Devletin dini İslam'dır" ifadesinin anayasadan çıkarılması
+E) Soyadı Kanunu'nun ardından ağa, paşa, efendi gibi unvanların kaldırılması
+---
+Çözüm: Doğru cevap **E**. Lakap ve unvanların kaldırılması, kişiler arasındaki ayrıcalık ve üstünlük belirtilerini ortadan kaldırarak **eşitliği** sağlamaya yöneliktir; bu nedenle öncelikle **halkçılık** ilkesiyle ilgilidir. A dinin devlet yönetiminden ayrılmasını, B eğitimin dinî kurumların denetiminden çıkarılmasını, C dinin siyasete alet edilmesinin önlenmesini, D ise devletin resmî bir dine bağlı olmaktan çıkarılmasını sağlamıştır; dördü de laiklikle doğrudan ilişkilidir.
+:::
+
 ### İnkılapçılık
 
 İnkılapçılık; yapılan inkılapların **korunmasını**, **benimsenmesini** ve toplumun ihtiyaçlarına, çağın gereklerine göre **yeni inkılapların** yapılabilmesini ifade eder. Bu ilke, diğer ilkelerin ve inkılapların **güvencesi** sayılır; geçmişe dönüşü (gericiliği) reddeder, sürekli gelişmeyi öngörür.
@@ -66,6 +79,8 @@ Laiklik; **din ve devlet işlerinin birbirinden ayrılması**, devletin bütün 
 :::dikkat Sık yapılan hata
 Bir inkılap **birden fazla ilkeyle** ilişkili olabilir. Örneğin Tevhid-i Tedrisat hem **laiklik** (din ve eğitim işlerinin ayrılması) hem de **milliyetçilik** (millî ve birleşik eğitim) ile ilgilidir. LGS'de bu nedenle soru kökündeki ipucuna bakın: Metinde "medreseler kapatıldı, din ve devlet" vurgusu varsa laiklik; "eşitlik, ayrıcalık kaldırma" vurgusu varsa halkçılık; "yerli, millî, bağımsız" vurgusu varsa milliyetçilik; "devlet yatırımı, plan" vurgusu varsa devletçilik cevaptır. Ayrıca **halkçılık** ile **cumhuriyetçilik** sık karıştırılır: "Yönetime katılma, seçme-seçilme, egemenlik" cumhuriyetçiliği; "ayrıcalıkların kaldırılması, eşitlik, halkın yararı" halkçılığı gösterir.
 :::
+
+**Sınav ipucu:** Bir inkılabın ilkesini bulurken amacına bakın: egemenliği millete veren cumhuriyetçilik, eşitlik sağlayan halkçılık, din-devlet ayrımı laiklik, ekonomide devletin rolü devletçiliktir.
 
 ## 3. Bütünleyici İlkeler
 
@@ -83,7 +98,7 @@ Temel ilkeleri tamamlayan ve onların uygulanmasına yön veren ilkelerdir:
 
 Bu ilkeler bir ayrı liste olarak sorulabileceği gibi, bir inkılapla ilişkilendirilerek de sorulur. Örneğin **1933 üniversite reformu** "bilimsellik ve akılcılık", **Ölçüler Kanunu** ve **uluslararası takvim** "çağdaşlaşma" ilkesiyle ilişkilendirilir. **Saltanat**, **ümmetçilik** gibi kavramlar bir ilke değildir; bunlar Atatürk ilkelerinin karşısında yer alan eski yapılardır.
 
-:::ornek Örnek 1 — Tanımdan ilke bulma
+:::ornek Örnek 2 — Tanımdan ilke bulma
 Bir öğretmen tahtaya şu açıklamayı yazmıştır: "Bu ilkeye göre toplumda hiçbir aile ya da zümre ayrıcalıklı değildir. Ağa, paşa, efendi gibi unvanlar kişiler arasında üstünlük sağlamaz. Devlet, toplumun bütün kesimlerinin yararını gözetir."
 
 Öğretmenin açıkladığı ilke aşağıdakilerden hangisidir?
@@ -96,6 +111,8 @@ E) Laiklik
 ---
 Açıklamada ayrıcalıkların reddi, unvanların üstünlük sağlamaması ve devletin bütün kesimlerin yararını gözetmesi vurgulanıyor; bunlar **halkçılığın** temel unsurlarıdır. Cumhuriyetçilik yönetim biçimi ve seçimle; devletçilik ekonomiyle; laiklik din ve devlet ayrılığıyla; inkılapçılık yeniliklerin korunmasıyla ilgilidir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bütünleyici ilkeleri (millî egemenlik, millî bağımsızlık, millî birlik ve beraberlik, akılcılık-bilimsellik, çağdaşlaşma vb.) temel ilkelerle karıştıran seçeneklere dikkat edin.
 
 ## 4. Siyasi Alanda Yapılan İnkılaplar
 
@@ -123,7 +140,7 @@ Cumhuriyetin ilanından sonra halifelik makamı, cumhuriyete karşı olanların 
 
 Aynı gün çıkarılan bu düzenlemelerin ortak amacı **laik bir devlet ve toplum yapısı** oluşturmaktır.
 
-:::ornek Örnek 2 — Kronoloji ve ortak amaç
+:::ornek Örnek 3 — Kronoloji ve ortak amaç
 Aşağıdaki gelişmelerin üçü de aynı gün gerçekleşmiştir:
 
 - Halifeliğin kaldırılması
@@ -140,6 +157,8 @@ E) Ölçü ve takvim birliğini sağlamak
 ---
 Halifeliğin kaldırılması dinin devlet yönetiminden ayrılmasını; Tevhid-i Tedrisat eğitimin dinî kurumların denetiminden çıkarılmasını; Diyanet İşleri Başkanlığı ise din hizmetlerinin siyasetten bağımsız bir kurumla yürütülmesini sağlamıştır. Üçünün ortak noktası **laikliktir.** Diğer seçenekler bu gelişmelerle ilgili değildir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Siyasi inkılapların tarihlerini sırayla bilin: saltanatın kaldırılması (1922), Ankara'nın başkent oluşu ve cumhuriyetin ilanı (1923), halifeliğin kaldırılması (1924).
 
 ## 5. Hukuk Alanında Yapılan İnkılaplar
 
@@ -165,6 +184,31 @@ Osmanlı'da hukuk birliği yoktu. Müslümanlar ile gayrimüslimlerin aile işle
 | Ceza Kanunu (1926) | İtalya |
 | Ticaret Kanunu (1926) | Almanya |
 
+:::ornek Örnek 4 — Kavram eşleştirme
+Aşağıda 1926 yılında kabul edilen bazı kanunlar ile örnek alındıkları ülkeler eşleştirilmek istenmektedir.
+
+I. Türk Medeni Kanunu
+
+II. Türk Ceza Kanunu
+
+III. Ticaret Kanunu
+
+a) Almanya
+
+b) İsviçre
+
+c) İtalya
+
+Buna göre doğru eşleştirme hangisidir?
+A) I-a, II-b, III-c
+B) I-c, II-a, III-b
+C) I-b, II-c, III-a
+D) I-b, II-a, III-c
+E) I-a, II-c, III-b
+---
+Çözüm: Doğru cevap **C**. Türk Medeni Kanunu (Borçlar Kanunu ile birlikte) İsviçre'den (I-b), Ceza Kanunu İtalya'dan (II-c), Ticaret Kanunu ise Almanya'dan (III-a) örnek alınarak hazırlanmıştır. Bu kanunların ortak amacı, Osmanlı'dan kalan hukuk ikiliğini sona erdirerek **hukuk birliğini** sağlamak ve çağdaş, laik bir hukuk düzeni kurmaktır. Diğer seçenekler ülkeleri yer değiştirir; özellikle D'deki "Ceza Kanunu–Almanya" eşleştirmesi sık yapılan bir karıştırmadır.
+:::
+
 ### Türk Medeni Kanunu (1926)
 
 Medeni Kanun aile, miras ve kişi haklarını düzenleyen temel kanundur. Türk Medeni Kanunu ile:
@@ -176,6 +220,8 @@ Medeni Kanun aile, miras ve kişi haklarını düzenleyen temel kanundur. Türk 
 - Din ve mezhep farkı gözetmeksizin bütün vatandaşlar aynı hukuk kurallarına tabi oldu.
 
 Medeni Kanun; **laiklik** (hukukun dinî kurallardan ayrılması), **halkçılık** (eşitlik) ve **çağdaşlaşma** ilkeleriyle ilişkilidir. Ancak dikkat: Medeni Kanun kadınlara **siyasi haklar** vermemiştir; siyasi haklar 1930–1934 arasında ayrı düzenlemelerle verilmiştir.
+
+**Sınav ipucu:** Hukuk alanında kanun–ülke eşleştirmesi (Medeni ve Borçlar İsviçre, Ceza İtalya, Ticaret Almanya) ile anayasa değişikliklerinin yılları sık sorulur.
 
 ## 6. Eğitim ve Kültür Alanında Yapılan İnkılaplar
 
@@ -210,7 +256,7 @@ Bu iki kurum, **milliyetçilik** ilkesinin kültür alanındaki uygulamalarıdı
 - **Halkevleri (1932):** Halkı kültür, sanat, spor, kütüphane ve kurs faaliyetleriyle eğitmek, inkılapları halka benimsetmek amacıyla kuruldu. Halkevleri, eğitimin okulla sınırlı kalmayıp **halka yayılmasını** sağladı (halkçılık).
 - **Güzel sanatlar:** Müzik öğretmeni yetiştirmek için Musiki Muallim Mektebi açıldı; daha sonra Ankara Devlet Konservatuvarı kuruldu. Resim, heykel, tiyatro ve müzik desteklendi. Atatürk, "Sanatsız kalan bir milletin hayat damarlarından biri kopmuş olur." diyerek sanatın millî kültür için önemini vurgulamıştır.
 
-:::ornek Örnek 3 — Grafik/veri yorumlama
+:::ornek Örnek 5 — Grafik/veri yorumlama
 Bir öğrenci, Harf İnkılabı'ndan sonraki yıllara ait bir tablo hazırlamıştır:
 
 | Dönem | Millet Mekteplerine katılım | Yeni harflerle basılan kitap sayısı |
@@ -229,6 +275,8 @@ E) Harf İnkılabı ile Türkçe yabancı dillerin etkisine açılmıştır.
 Tabloda Millet Mekteplerine katılımın çok yüksek olduğu ve yeni harflerle basılan kitap sayısının hızla arttığı görülüyor. Bu, Harf İnkılabı'nın **okuryazarlığa ve yayıncılığa** olumlu katkısını gösterir. A ve D yanlıştır; Millet Mektepleri yetişkinler için açılmıştır. C, yüksek katılımla çelişir. E ise inkılabın amacına terstir. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Eğitim inkılaplarında Tevhid-i Tedrisat'ın eğitim birliğini, Harf İnkılabı ve Millet Mekteplerinin okuryazarlığı artırmayı amaçladığını ilişkilendirin.
+
 ## 7. Toplumsal Hayatta Yapılan İnkılaplar
 
 ### Kılık kıyafet ve tekke-zaviyeler
@@ -246,6 +294,26 @@ Tabloda Millet Mekteplerine katılımın çok yüksek olduğu ve yeni harflerle 
 | Hafta tatilinin pazar günü yapılması | 1935 | Avrupa ile çalışma günlerinin uyumu; ekonomik ilişkilerin kolaylaşması |
 
 Bu düzenlemelerin ortak amacı, Türkiye'nin dünya ile **ticari, kültürel ve bilimsel** ilişkilerini kolaylaştırmak ve **çağdaşlaşma**yı sağlamaktır. Osmanlı'da farklı takvimlerin (hicri, rumi) ve yöreden yöreye değişen ölçü birimlerinin (arşın, okka, endaze) kullanılması büyük karışıklığa yol açıyordu.
+
+:::ornek Örnek 6 — Kronoloji
+Aşağıdaki toplumsal düzenlemeler gerçekleşme tarihlerine göre eskiden yeniye doğru sıralanırsa doğru sıralama hangisi olur?
+
+I. Ölçüler Kanunu'nun kabulü
+
+II. Şapka Kanunu'nun kabulü
+
+III. Hafta tatilinin pazar gününe alınması
+
+IV. Soyadı Kanunu'nun kabulü
+
+A) I – II – IV – III
+B) II – I – III – IV
+C) II – IV – I – III
+D) II – I – IV – III
+E) I – II – III – IV
+---
+Çözüm: Doğru cevap **D**. Şapka Kanunu 1925, Ölçüler Kanunu 1931, Soyadı Kanunu 1934, hafta tatilinin pazar gününe alınması ise 1935 yılındadır. A ve E, Ölçüler Kanunu'nu Şapka Kanunu'nun önüne koyar. B, Soyadı Kanunu ile hafta tatilini ters sıralar. C ise Soyadı Kanunu'nu Ölçüler Kanunu'ndan önceye yerleştirir. Kronoloji sorularında önce en eski ve en yeni düzenlemeyi belirlemek, seçeneklerin çoğunu hızla eler.
+:::
 
 ### Soyadı Kanunu ve lakap-unvanların kaldırılması (1934)
 
@@ -268,6 +336,8 @@ Türk kadını, Millî Mücadele'deki fedakârlıklarının ardından Cumhuriyet
 :::dikkat Sık yapılan hata
 Kadın haklarında **sıra** ve **kapsam** sık karıştırılır: **Medeni Kanun (1926)** kadınlara **medeni/sosyal haklar** (eşitlik, miras, resmî nikâh, tek eşlilik) verdi; **siyasi haklar** ise sırasıyla **belediye (1930) → muhtarlık (1933) → milletvekilliği (1934)** olarak verildi. Kısaltma: **"Be-Mu-Mi"** (Belediye-Muhtarlık-Milletvekili). Ayrıca **Ölçüler Kanunu** (1931) ile **hafta tatili** (1935) ve **uluslararası saat-takvim** (1925–1926) farklı yıllara aittir; hepsini 1926'ya yerleştirmeyin.
 :::
+
+**Sınav ipucu:** Toplumsal düzenlemelerin yıllarını karıştırmamak için kronolojik bir şerit çizin: 1925 şapka ve takvim, 1931 ölçüler, 1934 soyadı ve milletvekilliği hakkı, 1935 hafta tatili.
 
 ## 8. Ekonomi Alanında Yapılan Düzenlemeler
 
@@ -305,7 +375,7 @@ Bu dönemde ekonomi politikası **özel girişime dayalıydı.** Ancak sermaye b
 
 Ayrıca yabancı şirketlere ait demir yolları satın alınarak devletleştirildi ve yeni demir yolu hatları yapıldı. Bu dönemde kurulan fabrikalar sayesinde Türkiye'nin dışa bağımlılığı azaldı.
 
-:::ornek Örnek 4 — Ekonomik gelişmeyi ilkeyle ilişkilendirme
+:::ornek Örnek 7 — Ekonomik gelişmeyi ilkeyle ilişkilendirme
 "1929'dan sonra özel sektörün yetersiz kaldığı alanlarda devlet, planlı bir şekilde fabrikalar kurmaya başladı. Bu amaçla 1933'te Sümerbank, 1935'te Etibank kuruldu ve 1934'te I. Beş Yıllık Sanayi Planı uygulamaya konuldu."
 
 Bu metinde anlatılan uygulamalar aşağıdaki ilkelerden hangisinin göstergesidir?
@@ -319,7 +389,7 @@ E) Yurtta sulh, cihanda sulh
 Devletin ekonomide **planlı** biçimde yatırımcı rolü üstlenmesi ve özel sektörün yetersiz kaldığı alanlarda fabrika kurması **devletçilik** ilkesinin tanımıdır. Metinde din-devlet ilişkisi (laiklik), yönetim biçimi (cumhuriyetçilik) ya da dış politika (yurtta sulh) ile ilgili bir ipucu yoktur. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 5 — Neden-sonuç
+:::ornek Örnek 8 — Neden-sonuç
 "Lozan görüşmeleri kesintiye uğradığında Türkiye, çiftçi, tüccar, sanayici ve işçi temsilcilerini İzmir'de bir araya getirdi. Kongrede yerli malı kullanılması ve yabancılara ekonomik ayrıcalık tanınmaması gibi kararlar alındı."
 
 Kongrenin bu dönemde toplanmasının İtilaf Devletleri'ne verdiği mesaj aşağıdakilerden hangisidir?
@@ -333,6 +403,8 @@ E) Türkiye'nin kapitülasyonları yeniden kabul edeceği
 Lozan'ın kesilmesine neden olan konulardan biri kapitülasyonlar ve ekonomik meselelerdi. Bu sırada toplanan kongrenin yabancı ayrıcalıklarını reddeden kararlar alması, Türkiye'nin **ekonomik bağımsızlık** konusundaki kararlılığını gösterir. E bunun tam tersidir; A, C ve D'nin metinde dayanağı yoktur. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Ekonomide 1923–1929 özel girişimin desteklendiği, 1929 sonrası devletçiliğin ağırlık kazandığı dönemdir; bunalımın etkisini bu geçişle ilişkilendirin.
+
 ## 9. Sağlık Alanında Yapılan Çalışmalar
 
 Uzun savaş yılları, salgın hastalıklar ve yetersiz sağlık hizmetleri nedeniyle Anadolu'nun nüfusu azalmış, halkın sağlığı bozulmuştu. Atatürk, sağlıklı ve nüfusu artan bir toplumun güçlü bir devletin temeli olduğuna inanıyordu.
@@ -344,6 +416,21 @@ Uzun savaş yılları, salgın hastalıklar ve yetersiz sağlık hizmetleri nede
 - Hastaneler, doğum evleri ve dispanserler açıldı; doktor ve sağlık personeli yetiştirilmesine önem verildi. Nüfus artışını teşvik eden uygulamalar yapıldı.
 
 Sağlık alanındaki bu çalışmalar **halkçılık** (devletin halkın yararına çalışması) ve **bilimsellik** ilkeleriyle ilişkilidir.
+
+:::ornek Örnek 9 — Yorum/çıkarım
+"Millî Mücadele'nin en zor günlerinde, 1920'de kurulan TBMM Hükûmeti içinde Sağlık ve Sosyal Yardım Bakanlığı da yer aldı. Cumhuriyet'in ilk yıllarında sıtma ve verem gibi hastalıklarla mücadele örgütlendi, 1928'de Hıfzıssıhha Enstitüsü açıldı."
+
+Bu bilgilere dayanarak aşağıdakilerden hangisine **ulaşılabilir**?
+A) Sağlık hizmetleri tamamen özel girişime bırakılmıştır.
+B) Halk sağlığına Millî Mücadele döneminden itibaren önem verilmiştir.
+C) Cumhuriyet döneminde bulaşıcı hastalıklar tamamen ortadan kaldırılmıştır.
+D) Sağlık alanındaki düzenlemeler yalnız büyük şehirlerde uygulanmıştır.
+E) Aşı ve serum üretimi Cumhuriyet'ten önce başlamıştır.
+---
+Çözüm: Doğru cevap **B**. Savaş sürerken bir sağlık bakanlığının kurulması ve Cumhuriyet'in ilk yıllarında salgınlarla mücadelenin örgütlenmesi, halk sağlığına baştan itibaren önem verildiğini gösterir; bu, **halkçılık** ilkesinin bir yansımasıdır. A, devletin bakanlık ve enstitü kurmasıyla çelişir. C ve D metinde yer almayan, aşırı genelleme içeren yargılardır. E'ye metinden ulaşılamaz; metin yalnızca 1928'de enstitünün açıldığını söyler. Çıkarım sorularında metnin söylemediği "tamamen", "yalnız" gibi kesin ifadeler genellikle çeldiricidir.
+:::
+
+**Sınav ipucu:** Sağlık çalışmalarını halkçılık ve bilimsellik ilkeleriyle eşleştirin; 1920'de Sağlık Bakanlığının kurulması "Millî Mücadele sırasında bile" vurgusuyla sorulur.
 
 ## 10. Özet Tablo: İnkılaplar ve İlkeler
 
@@ -371,7 +458,7 @@ Sağlık alanındaki bu çalışmalar **halkçılık** (devletin halkın yararı
 | Kadınlara milletvekili seçim hakkı | 1934 | Cumhuriyetçilik, halkçılık |
 | Altı ilkenin anayasaya girmesi | 1937 | Bütün ilkeler (inkılapçılık) |
 
-:::ornek Örnek 6 — İkili eşleştirme
+:::ornek Örnek 10 — İkili eşleştirme
 Aşağıdaki inkılap–ilke eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Kabotaj Kanunu – Milliyetçilik
@@ -383,7 +470,7 @@ E) Aşar vergisinin kaldırılması – Laiklik
 Aşar, köylünün ürününün onda birini vergi olarak almayı öngörüyordu; kaldırılması köylünün yükünü hafifleterek **halkın yararını** gözettiği için **halkçılık** ilkesiyle ilgilidir. Din ve devlet işlerinin ayrılmasıyla doğrudan ilgisi yoktur. Diğer eşleştirmeler doğrudur. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 7 — Söz ve uygulama
+:::ornek Örnek 11 — Söz ve uygulama
 Atatürk, "Hayatta en hakiki mürşit ilimdir." demiştir.
 
 Aşağıdaki uygulamalardan hangisi bu sözle **en doğrudan** ilişkilendirilebilir?
@@ -405,6 +492,8 @@ E) Hafta tatilinin pazar gününe alınması
 **Kültür:** 1928 Harf → 1929 Millet Mektepleri → 1931 TTK → 1932 TDK ve Halkevleri → 1933 Üniversite.
 :::
 
+**Sınav ipucu:** Özet tabloyu çalışırken her inkılabın yanına birden fazla ilke yazabildiğinizi fark edin; sorular genellikle "en çok" veya "doğrudan" ilişkili ilkeyi sorar.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -422,6 +511,8 @@ E) Hafta tatilinin pazar gününe alınması
 - İnkılapları alanlara göre (siyasi, hukuk, eğitim, toplum, ekonomi, sağlık) gruplayarak bir kavram haritası çizin.
 - Yılları ezberlerken zincir yöntemini kullanın; her inkılabın bir öncekiyle bağını kurun (Harf İnkılabı → Millet Mektepleri → Başöğretmen).
 - Uygulamadaki **hap bilgi kartları** ile 1937, Kabotaj, 1934 gibi sık sorulan bilgileri tekrar edin.
+
+**Sınav ipucu:** Paragraf ve çıkarım sorularında metinde açıkça bulunmayan, kesin ve genelleyici ifadeler taşıyan seçenekleri ilk turda eleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük Dersi Öğretim Programı'nın "Atatürkçülük ve Çağdaşlaşan Türkiye" ünitesi kazanımları esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Kanunların kabul ve yürürlük tarihleri arasında farklar bulunabilir (ör. uluslararası saat ve takvim 1925'te kabul edilip 1926'da uygulanmıştır); kaynaklarda bu nedenle farklı yıllar görülebilir. Atatürk'ün sözleri yaygın kabul gören biçimleriyle verilmiştir. Örnek sorular özgündür; LGS'de sorular dört seçenekli olup bu uygulamada beş seçenekli biçimde verilmiştir.
