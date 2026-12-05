@@ -15,6 +15,7 @@ import 'hap_screen.dart';
 import 'library_screen.dart';
 import 'promo_card.dart';
 import 'quiz_screen.dart';
+import 'app_menu.dart';
 import 'calendar_screen.dart';
 import 'community_screens.dart';
 import 'collection_screen.dart';
@@ -137,6 +138,8 @@ class HomeScreen extends StatelessWidget {
         child: wide
             ? ListView(padding: const EdgeInsets.fromLTRB(28, 18, 28, 32), children: [
                 _Header(p: p, wide: true),
+                const SizedBox(height: 16),
+                const SearchBox(),
                 const SizedBox(height: 18),
                 Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Expanded(flex: 6, child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: left)),
@@ -144,7 +147,7 @@ class HomeScreen extends StatelessWidget {
                   Expanded(flex: 5, child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: right)),
                 ]),
               ])
-            : PageBody(children: [_Header(p: p, wide: false), const SizedBox(height: 14), ...left, ...right]),
+            : PageBody(children: [_Header(p: p, wide: false), const SizedBox(height: 14), const SearchBox(), const SizedBox(height: 14), ...left, ...right]),
       ),
     );
   }
@@ -168,6 +171,9 @@ class _Header extends StatelessWidget {
     final hour = DateTime.now().hour;
     final greet = hour < 6 ? tr('İyi geceler') : hour < 12 ? tr('Günaydın') : hour < 18 ? tr('İyi günler') : tr('İyi akşamlar');
     return Row(children: [
+      // Hamburger menü: uygulamadaki her şey, gruplu.
+      const MenuButton(),
+      const SizedBox(width: 12),
       if (!wide) const BrandLockup(height: 38),
       if (wide)
         Expanded(
