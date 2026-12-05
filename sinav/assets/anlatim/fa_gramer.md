@@ -44,6 +44,8 @@ Farsçada bazı ekler ve önekler kelimeye bitişik yazılmaz, ama tam boşlukla
 
 İzafet (tamlama) ünlüsü olan **-e** de normalde yazılmaz: کتابِ من (ketâb-e man, benim kitabım). Ancak ه ile biten kelimelerde ـهٔ (hemze işareti) veya ‌ی ile, ا ve و ile biten kelimelerde ی ile gösterilir: خانهٔ بزرگ (hâne-ye bozorg, büyük ev), هوای سرد (havâ-ye sard, soğuk hava).
 
+**Sınav ipucu:** Kısa ünlüler yazılmadığı için kelimeyi bağlamdan tanımayı alışkanlık hâline getirin; yarım boşluk (می‌روم, کتاب‌ها) ek ile kökü ayırmanıza yardım eder.
+
 ## 2. İsim: Çoğul, Belirsizlik ve Sayı
 
 ### Çoğul ekleri
@@ -67,6 +69,18 @@ Türkçede olduğu gibi Farsçada da sayıdan sonra isim **tekil** kalır. Bu ku
 
 "دو کتاب‌ها" biçimi yanlıştır. Konuşma ve yazıda sayı ile isim arasına çoğu zaman bir **sayma sözcüğü** girer: تا (tâ, adet; genel), نفر (nafar, kişi), عدد (adad, adet; resmî), دستگاه (dastgâh, aygıt), جلد (celd, cilt; kitap için). Örnek: سه نفر دانشجو (se nafar dâneşcû, üç öğrenci), دو تا سیب (do tâ sîb, iki elma).
 
+:::ornek Örnek 1 — Hatalı cümleyi bulma (sayı ve çoğul)
+Aşağıdaki cümlelerin hangisinde bir dil bilgisi **yanlışlığı** vardır?
+
+A) من دو کتاب‌ها خریدم.
+B) این کتاب‌ها را دیروز خریدم.
+C) سه نفر دانشجو به کتابخانه رفتند.
+D) دو تا سیب خوردم.
+E) پنج سال در تهران زندگی کردم.
+---
+Farsçada sayıdan sonra isim **tekil** kalır; A'da دو (iki) sayısından sonra çoğul کتاب‌ها kullanılmıştır. Doğrusu من دو کتاب خریدم (İki kitap aldım). B'de işaret sıfatı این çoğul isimle tekil kalmıştır ve belirli nesne را almıştır (Bu kitapları dün aldım). C ve D'de sayı ile isim arasına sayma sözcükleri (نفر, تا) girmiştir. E'de پنج سال (beş yıl) doğru biçimdedir. **Doğru cevap: A.**
+:::
+
 ### Belirsizlik ve belirlilik
 
 Farsçada belirli tanımlık (Arapçadaki el- gibi) yoktur; yalın isim bağlama göre belirli anlaşılır. **Belirsizlik** iki yolla gösterilir:
@@ -75,6 +89,8 @@ Farsçada belirli tanımlık (Arapçadaki el- gibi) yoktur; yalın isim bağlama
 2. İsmin önüne یک (yek, bir) getirilir: یک کتاب. Konuşmada ikisi birlikte de kullanılır: یک کتابی.
 
 Belirsizlik eki -î, ilgi cümlesi alan ismin sonuna gelen -î ile karıştırılmamalıdır; bu ikinci kullanım bölüm 11'de ele alınmıştır (مردی که دیدم, "gördüğüm adam").
+
+**Sınav ipucu:** Sayıdan sonra isim tekil kalır (دو کتاب); şıklarda sayı ile çoğul ekli ismi yan yana gösteren biçimler doğrudan elenir. Belirsizlik -î'si ile ilgi cümlesi öncesindeki -î'yi karıştırmayın.
 
 ## 3. Zamirler
 
@@ -115,6 +131,23 @@ Aynı anlam izafetle de verilebilir: کتابِ من (ketâb-e man) = کتابم
 ### İşaret zamirleri
 
 این (în, bu) ve آن (ân, o/şu) hem sıfat hem zamir olarak kullanılır. **Sıfat olarak kullanıldıklarında çoğul isimle bile tekil kalırlar:** این کتاب‌ها (în ketâb-hâ, bu kitaplar). Zamir olarak çoğul biçimleri این‌ها (în-hâ, bunlar) ve آن‌ها (ân-hâ, onlar)dır. Yer bildirenler: اینجا (încâ, burası/burada), آنجا (âncâ, orası/orada).
+
+:::ornek Örnek 2 — Diyalog tamamlama (bitişik zamir ve خود)
+— این کتاب مالِ کیست؟
+— ----
+
+(— Bu kitap kimin? — …)
+
+A) کتابت روی میز است.
+B) دیروز دیدمش.
+C) برایم بخر.
+D) کتابی خریدم.
+E) مالِ خودم است.
+---
+Soru مالِ کیست؟ (kimin?) ile sahibi sormaktadır; cevap da sahibi bildirmelidir: مالِ خودم است (Benim, kendime ait). خود iyelik ekiyle çekimlenerek "kendi" anlamını verir. A "Kitabın masanın üstünde" diyerek yer bildirir. B (*dîdamaş*, onu gördüm) ve C (*barâyam bexar*, benim için al) bitişik zamirleri doğru kullanır ama soruya cevap vermez. D "Bir kitap aldım" demektir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Bitişik zamirin isimde iyelik, fiilde nesne, edatta tümleç olduğunu hatırlayın; öznenin kendisine ait olan şey için خود tercih edilir.
 
 ## 4. İzafet, Sıfat ve Karşılaştırma
 
@@ -159,9 +192,23 @@ Sıfata **-tarîn (ترین)** eklenir ve sıfat bu durumda isimden **önce** ge
 
 Düzensiz biçimler: خوب (hûb, iyi) → بهتر (behtar, daha iyi) → بهترین (behtarîn, en iyi). بیش/زیاد (çok) → بیشتر (bîştar, daha çok) → بیشترین. کم (az) → کمتر (kamtar) → کمترین. Eşitlik için به اندازهٔ (be andâze-ye, … kadar) ve مثلِ (mesl-e, … gibi) kullanılır: او به اندازهٔ برادرش قد بلند است (O, kardeşi kadar uzun boyludur).
 
+:::ornek Örnek 3 — Türkçeden Farsçaya çeviri (üstünlük)
+"Bu, kütüphanenin en eski kitabıdır." cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?
+
+A) این کتابِ قدیمی‌ترینِ کتابخانه است.
+B) این قدیمی‌ترین کتابِ کتابخانه است.
+C) این کتاب از کتابخانه قدیمی‌تر است.
+D) این کتابِ قدیمیِ کتابخانه است.
+E) این قدیمی‌تر کتابِ کتابخانه است.
+---
+Üstünlük sıfatı (-tarîn) isimden **önce** ve izafetsiz gelir; isim ise tamlayanına izafetle bağlanır: قدیمی‌ترین کتابِ کتابخانه (kütüphanenin en eski kitabı). A'da üstünlük sıfatı normal sıfat gibi isimden sonraya konmuştur. C "Bu kitap kütüphaneden daha eskidir" diyerek anlamsız bir karşılaştırma kurar. D "kütüphanenin eski kitabı" demektir, "en" anlamı yoktur. E'de -tar (daha) kullanılmıştır ve از ögesi de yoktur. **Doğru cevap: B.**
+:::
+
 :::dikkat Sık yapılan hata: -tarîn'li sıfatı isimden sonra yazmak
 Normal sıfatlar isimden sonra gelir (شهرِ بزرگ, büyük şehir), bu yüzden öğrenciler "شهرِ بزرگ‌ترین" biçimini doğru sanır. Oysa üstünlük sıfatı **isimden önce** ve izafetsiz gelir: بزرگ‌ترین شهر. İkinci tuzak, -tar ile -tarîn'in karıştırılmasıdır: "Tahran İran'ın en büyük şehridir" cümlesinde بزرگ‌تر seçilirse anlam "daha büyük" olur ve از ögesi eksik kalır. Cümlede از varsa genellikle -tar, cümlede bir grup içinde birinciliği bildiren bağlam (… شهرِ ایران) varsa -tarîn gerekir.
 :::
+
+**Sınav ipucu:** İzafet zincirini Türkçeye sondan başa doğru çevirin; -tar varsa از ögesini, -tarîn varsa isimden önce gelen ve izafet almayan sıfatı arayın.
 
 ## 5. Fiil: Mastar, İki Kök ve Şahıs Ekleri
 
@@ -222,6 +269,8 @@ Nezaket ifadesinde tekil bir kişiye شما ile hitap edilir ve fiil çoğul çe
 
 Olumsuzluk fiilin başına **na- (ن)** getirilerek yapılır: رفتم → نرفتم (naraftam, gitmedim). می‌ önekiyle birlikte **ne-** okunur: می‌روم → نمی‌روم (nemî-ravam, gitmiyorum). Birleşik fiilde olumsuzluk eki yardımcı fiile gelir: کار نکردم (kâr nakardam, çalışmadım). هیچ (hîç, hiç) ve هرگز (hargez, asla) ile kurulan cümlelerde fiil **mutlaka olumsuz** olmalıdır: هیچ چیزی نگفت (Hiçbir şey söylemedi). Türkçede de aynı kural geçerli olduğu için bu ayrıntı kolay akılda kalır.
 
+**Sınav ipucu:** Her fiilin iki kökünü (geçmiş ve şimdiki) mastarla birlikte ezberleyin; zaman sorularının çoğu, hangi kökün kullanılacağını bilmeye dayanır.
+
 ## 6. "Olmak" ve "Var" Yapıları
 
 ### Ek fiil (است) ve هستم
@@ -255,6 +304,8 @@ Ayrıca "olmak, haline gelmek" anlamı **شدن** (şodan) ile verilir; بودن
 "Var" anlamında هست (hast), "yok" anlamında نیست (nîst) kullanılır: در یخچال شیر هست (Buzdolabında süt var), وقت نیست (Vakit yok). Sahiplik ise داشتن fiiliyle anlatılır: من دو برادر دارم (İki erkek kardeşim var), وقت ندارم (Vaktim yok).
 
 داشتن fiilinin önemli bir özelliği vardır: sahiplik anlamında **می‌ önekini almaz**: دارم (dâram, sahibim), "می‌دارم" denmez. Geçmişte داشتم (dâştam, vardı/sahiptim) olur.
+
+**Sınav ipucu:** "Var / yok" sorulduğunda önce varlık mı sahiplik mi anlatıldığına bakın: varlık هست / نیست, sahiplik دارم / ندارم ile verilir. Sahiplik anlamındaki داشتن می‌ almaz; şıklarda "می‌دارم" görürseniz eleyin.
 
 ## 7. Zamanlar
 
@@ -312,7 +363,7 @@ Eylemin **tam o anda** sürdüğünü vurgulamak için داشتن fiilinin uygun
 خواهم'dan sonra **geçmiş kök** gelir: خواهم رفت doğru, "خواهم روم" yanlıştır. İkinci hata, خواهم'a می‌ eklemektir: می‌خواهم (istiyorum) ayrı bir fiildir ve kendisinden sonra subjonktif ister: می‌خواهم بروم (gitmek istiyorum). Kısaca: **خواهم + geçmiş kök = gelecek; می‌خواهم + subjonktif = istemek.** Sınavda bu iki yapı aynı soruda çeldirici olarak verilir.
 :::
 
-:::ornek Örnek 1 — Gelecek zaman
+:::ornek Örnek 4 — Gelecek zaman
 سال آینده به دانشگاه ---- رفت.
 
 (Gelecek yıl üniversiteye gideceğim.)
@@ -325,6 +376,8 @@ E) خواهم
 ---
 سال آینده (sâl-e âyande, gelecek yıl) gelecek zaman ister. Gelecek zaman, خواستن'in **öneksiz** şimdiki çekimi + geçmiş kök ile kurulur: خواهم رفت (hâham raft). B'deki می‌خواهم "istiyorum" anlamındadır ve ardından subjonktif (بروم) gerektirir; رفت ile birleşemez. A geçmiş zaman (istedim), C subjonktif, D naklî geçmiştir; hiçbiri geçmiş kökle gelecek zaman kuramaz. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Zaman sorusunda önce zaman zarfını bulun: فردا ve سال آینده gelecek (خواهم + geçmiş kök), تا حالا naklî geçmiş, وقتی … داشتم süreklilik ister.
 
 ## 8. Subjonktif (İltizâmî) ve Emir Kipi
 
@@ -377,7 +430,7 @@ Emir, subjonktifin 2. şahıs biçimlerinden türer. Tekilde şahıs eki yoktur:
 
 **Olumsuz emir** na- ile yapılır ve be- düşer: نرو (narô, gitme), نروید (naravîd, gitmeyin), اینجا سیگار نکشید (Burada sigara içmeyin). Nezaket için لطفاً (lotfan, lütfen) eklenir veya ممکن است ... ؟ / می‌شود ... ؟ kalıbıyla rica edilir: ممکن است پنجره را ببندید؟ (Pencereyi kapatır mısınız?). بفرمایید (befarmâyîd, buyurun) da kibar bir emir biçimidir.
 
-:::ornek Örnek 2 — Subjonktif
+:::ornek Örnek 5 — Subjonktif
 او نمی‌تواند فارسی ---- .
 
 (O, Farsça konuşamaz.)
@@ -390,6 +443,8 @@ E) صحبت کردند
 ---
 توانستن (-ebilmek) fiilinden sonra gelen fiil **subjonktif** olur. صحبت کردن birleşik fiil olduğu için be- öneki düşer ve yardımcı fiil şimdiki kökle çekimlenir: صحبت کند (sohbat konad). Öznesi او (o) olduğundan 3. tekil şahıs eki -ad gerekir. A geçmiş zaman, C şimdiki-geniş zaman, D ortaçtır; E ise hem geçmiş zaman hem çoğul olduğu için öznesiyle de uyuşmaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** خواستن, توانستن, باید ve که ile kurulan amaç ve dilek cümlelerinden sonra subjonktif (بـ + şimdiki kök) gelir; şıklarda geniş zaman (می‌) biçimi tipik çeldiricidir.
 
 ## 9. Şart Cümleleri
 
@@ -415,6 +470,22 @@ Gerçekleşmemiş veya gerçekleşmesi olanaksız durumlarda her iki cümlede de
 | اگر زودتر آمده بودی، او را می‌دیدی. | agar zûd-tar âmade bûdî, û râ mî-dîdî | Daha erken gelseydin onu görürdün. |
 
 **حتی اگر** (hattâ agar) "-se bile", **وگرنه** (vagarna) "yoksa" anlamındadır: عجله کن، وگرنه دیر می‌رسیم (Acele et, yoksa geç kalırız).
+
+:::ornek Örnek 6 — Farsçadan Türkçeye çeviri (gerçek dışı şart)
+اگر دیروز به من زنگ زده بودی، با تو به سینما می‌آمدم.
+
+Cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
+
+A) Dün beni ararsan seninle sinemaya gelirim.
+B) Dün beni aradın ve seninle sinemaya geldim.
+C) Dün beni arasaydın seninle sinemaya gelirdim.
+D) Yarın beni ararsan seninle sinemaya geleceğim.
+E) Dün beni aramadığın için sinemaya gitmedim.
+---
+Koşul cümlesinde **uzak geçmiş** (زنگ زده بودی), sonuç cümlesinde **hikâye geçmişi** (می‌آمدم) vardır; bu, gerçekleşmemiş bir koşulu anlatan gerçek dışı şarttır: "-saydın … -irdim". A ve D olası (gerçek) şart gibi çevrilmiştir; D ayrıca zamanı yarına kaydırır. B koşulu ortadan kaldırıp iki olayı gerçekleşmiş gösterir. E cümleden çıkarılabilecek bir **yorumdur**, çeviri değildir; çeviri sorusunda kaynak cümlenin yapısını koruyan şık seçilir. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Koşul cümlesinde subjonktif varsa olası şart, hikâye geçmişi veya uzak geçmiş varsa gerçek dışı şart söz konusudur; çeviride "-se" ile "-seydi" ayrımı buna göre yapılır.
 
 ## 10. Edilgen Yapı ve Birleşik Fiiller
 
@@ -442,6 +513,8 @@ Farsça fiillerin büyük bölümü bir isim, sıfat veya edat + **yardımcı fi
 3. Birleşik fiilin tümleci, fiilin istediği edatla bağlanır: به او کمک کردم (Ona yardım ettim); "او را کمک کردم" yanlıştır. Belirli düz nesne varsa را alır ve isim ögesinden önce gelir: کار را تمام کردم (İşi bitirdim).
 
 Birleşik fiillerin anlamları ve kelime bilgisi ayrıntıları "Kelime bilgisi ve kalıp ifadeler" konusunda verilmiştir.
+
+**Sınav ipucu:** Edilgen yapı geçmiş ortaç + شدن ile kurulur (ساخته شد); birleşik fiillerde olumsuzluk ve می‌ ekinin fiil kısmına geldiğini unutmayın (کار نمی‌کنم).
 
 ## 11. Edatlar ve را
 
@@ -482,7 +555,7 @@ Bazı edatlar (رویِ، زیرِ، کنارِ، دربارهٔ) aslında isim 
 را yalnızca **belirli ve edatsız (düz)** nesneye gelir. "Ona yardım ettim" cümlesinde "ona" Farsçada به او şeklinde edatlıdır; dolayısıyla "او را کمک کردم" yanlıştır. Öte yandan "Kitap okudum" (genel eylem) cümlesinde nesne belirsiz olduğu için را gelmez. Sınav boşluğunda را ile از، به، که gibi edatlar birlikte verilir; önce boşluktan önceki ismin nesne mi, yön mü, kaynak mı olduğunu belirleyin.
 :::
 
-:::ornek Örnek 3 — را ve edatlar
+:::ornek Örnek 7 — را ve edatlar
 من آن کتاب ---- دیروز خواندم.
 
 (O kitabı dün okudum.)
@@ -495,6 +568,8 @@ E) با
 ---
 "Okumak" fiilinin nesnesi آن کتاب (ân ketâb, o kitap) işaret sıfatı aldığı için **belirlidir**; belirli düz nesneden sonra را gelir: آن کتاب را (ân ketâb râ). A "-den", B "-e", E "ile" anlamındadır ve cümleye yer, yön veya araç anlamı katarak anlamı bozar. D'deki که ilgi cümlesi veya yan cümle başlatır; burada ardından bir yan cümle gelmemektedir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** را yalnız belirli doğrudan nesneye gelir; edatlı tümleçle (به, با, از) veya belirsiz nesneyle birlikte kullanılmaz.
 
 ## 12. Bağlaçlar, Yan Cümleler ve İlgi Cümlesi
 
@@ -535,7 +610,7 @@ E) با
 
 Türkçede ilgi cümlesi (ortaçlı yapı) ismin önüne gelirken Farsçada sonuna gelir; çeviride bu sıra tersine çevrilir. İlgi cümlesindeki öge nesne ise bazen geri dönüşlü zamir (او را, -aş) da kullanılır: مردی که او را دیدم (gördüğüm adam). Öge edatlıysa geri dönüşlü zamir zorunludur: دوستی که با او رفتم (birlikte gittiğim arkadaş).
 
-:::ornek Örnek 4 — İlgi cümlesi
+:::ornek Örnek 8 — İlgi cümlesi
 مردی ---- دیروز دیدم، معلم است.
 
 (Dün gördüğüm adam öğretmendir.)
@@ -553,9 +628,11 @@ Boşluktan önceki مردی (mardî) kelimesindeki -î, bu ismin bir ilgi cümle
 
 Farsçada evet/hayır soruları ya yalnızca tonlamayla ya da cümle başına **آیا** (âyâ) getirilerek kurulur; آیا yazı dilinde daha yaygındır. Soru sözcükleri şunlardır: چه / چی (çe / çî, ne), چه کسی / کی (çe kasî / kî, kim), کجا (kocâ, nerede), کی (key, ne zaman), چرا (çerâ, neden), چطور / چگونه (çetôr / çegûne, nasıl), کدام (kodâm, hangi), چند / چقدر (çand / çeqadr, kaç / ne kadar). Soru sözcüğü genellikle sorulan ögenin bulunduğu yerde kalır: کجا زندگی می‌کنی؟ (Nerede yaşıyorsun?).
 
+**Sınav ipucu:** که hem bağlaç hem ilgi zamiri olabilir; ilgi cümlesi alan belirli isim -î alır (مردی که …). Bağlaç sorularında iki cümlenin mantık ilişkisini Türkçe adlandırıp seçim yapın.
+
 ## 13. Çözümlü Örnekler
 
-:::ornek Örnek 5 — Süreklilik bildiren geçmiş
+:::ornek Örnek 9 — Süreklilik bildiren geçmiş
 وقتی تو زنگ زدی، من داشتم غذا ---- .
 
 (Sen aradığında ben yemek yiyordum.)
@@ -569,7 +646,7 @@ E) خورده‌ام
 داشتم (dâştam) yardımcı fiili, geçmişte **o sırada süren** bir eylemi bildirir ve kendisinden sonra aynı şahısta **hikâye geçmişi** (می‌ + geçmiş kök) ister: داشتم می‌خوردم (dâştam mî-hordam, yiyordum). B düz geçmiş zamandır ve eylemin tamamlandığını bildirir. C subjonktif, D şimdiki zamandır; ikisi de داشتم ile zaman uyumunu bozar. E naklî geçmiştir. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 6 — Naklî geçmiş ve deneyim
+:::ornek Örnek 10 — Naklî geçmiş ve deneyim
 من تا حالا به ایران ---- .
 
 (Şimdiye kadar İran'a hiç gitmedim.)
@@ -583,7 +660,7 @@ E) نرفته بودند
 تا حالا (tâ hâlâ, şimdiye kadar) konuşma anına kadar uzanan bir deneyimi sorgular; bu anlam **naklî geçmiş** ile verilir: نرفته‌ام (narafte-am). A genel bir alışkanlığı (gitmem/gitmiyorum), B subjonktifi, C gelecek zamanı bildirir. E uzak geçmiştir ve üstelik öznesi "onlar"dır; من ile şahıs uyumu bozulur. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 7 — Edilgen yapı
+:::ornek Örnek 11 — Edilgen yapı
 این خانه سال گذشته ساخته ---- .
 
 (Bu ev geçen yıl yapıldı.)
@@ -597,7 +674,7 @@ E) زد
 Boşluktan önce ساخته (sâhte) **geçmiş ortacı** bulunmaktadır. Farsçada edilgen, geçmiş ortaç + شدن ile kurulur; سال گذشته (geçen yıl) geçmiş zaman gerektirdiğinden شد uygun biçimdir: ساخته شد (yapıldı). کرد، داد، گرفت، زد birleşik fiillerin yardımcı fiilleridir ama ortaçla birleşip edilgen yapı kurmazlar. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 8 — Bağlaç ve anlam ilişkisi
+:::ornek Örnek 12 — Bağlaç ve anlam ilişkisi
 ---- خسته بود، تا شب کار کرد.
 
 (Yorgun olmasına rağmen akşama kadar çalıştı.)
@@ -611,7 +688,7 @@ E) تا
 İki cümle arasında **karşıtlık** vardır: yorgunluk, çalışmaya devam etmeyi beklenmedik kılar. Bu ilişki اگرچه (agarçe, -e rağmen) ile kurulur. A ve B sebep bildirir ("yorgun olduğu için çalıştı" mantıksızdır). C sonuç bağlacıdır ve cümle başında yan cümle kuramaz. E amaç veya süre bildirir; cümle başında "yorgun olsun diye" gibi anlamsız bir yorum doğurur. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 9 — Subjonktif ve amaç
+:::ornek Örnek 13 — Subjonktif ve amaç
 به کتابخانه رفتم ---- کتاب بخوانم.
 
 (Kitap okumak için kütüphaneye gittim.)
@@ -624,6 +701,8 @@ E) ولی
 ---
 Boşluktan sonraki fiil بخوانم (behânam) subjonktiftir; amaç ilişkisini kuran ve subjonktif isteyen bağlaç تا'dır (tâ, -mek için). A ve E karşıtlık bildirir; C sebep bildirir ve ardından bildirme kipi gelir (چون کتاب می‌خواندم gibi). D şart bağlacıdır; "kitap okursam kütüphaneye gittim" anlamsızdır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Çözümlü örneklerdeki her çeldiricinin neden yanlış olduğunu kendi cümlenizle yazın; doğru cevabı bilmek kadar yanlışları neden elediğinizi bilmek de önemlidir.
 
 ## 14. Özet Tablo
 
@@ -660,6 +739,8 @@ Boşluktan sonraki fiil بخوانم (behânam) subjonktiftir; amaç ilişkisini
 - **Sayıdan sonra tekil isim; هیچ ve هرگز ile olumsuz fiil.**
 :::
 
+**Sınav ipucu:** Tabloyu fiil kökleriyle birlikte tekrar edin: her zaman için bir örnek cümleyi hem Farsça hem Türkçe olarak söyleyebilmelisiniz.
+
 ## 15. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 e-YDS Farsça sınavının soru sayısı, süresi, bölümleri ve soru türlerinin dağılımı için **güncel ÖSYM kılavuzunu** esas alın; biçim dönemden döneme değişebilir. Yabancı dil sınavlarında dil bilgisi genellikle aşağıdaki soru tipleriyle yoklanır ve bu konu hepsinin altyapısını oluşturur.
@@ -678,6 +759,8 @@ e-YDS Farsça sınavının soru sayısı, süresi, bölümleri ve soru türlerin
 - Bölüm 7'deki zaman tablosunu kendi yazınızla yeniden oluşturun ve Türkçe karşılıklarıyla eşleştirin.
 - Subjonktif tetikleyicilerini (bölüm 8 tablosu) kartlara yazıp aralıklı tekrar yapın; bu tablo boşluk doldurma sorularının önemli bölümünü tek başına çözer.
 - Kısa Farsça haber metinlerinde her cümlenin yüklemini bulup zamanını ve kipini adlandırma alışkanlığı kazanın.
+
+**Sınav ipucu:** Boşluk doldurmada önce boşluğun sağındaki ve solundaki kelimeye (را, که, از, اگر, باید) bakın; bu "işaret kelimeleri" çoğu soruda doğru biçimi doğrudan belirler.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, standart çağdaş Farsçanın (İran yazı dili) genel kabul gören dil bilgisi kuralları (iki kök sistemi, zaman ve kip çekimleri, izafet, را kullanımı, birleşik fiiller, edilgen yapı) ve ÖSYM'nin yabancı dil sınavlarındaki dil bilgisi, kelime ve çeviri odaklı soru yapısı esas alınarak özgün olarak hazırlanmıştır. Örnek sorular özgündür; bir kısmı uygulamanın kendi soru bankasındaki cümlelerden uyarlanmıştır, ÖSYM veya yayınevi sorularından alıntı yoktur. Sınavın güncel biçimi için ÖSYM'nin ilgili dönem kılavuzu esas alınmalıdır. Okunuşlar Türk okur için sadeleştirilmiş bir çeviriyazıyla verilmiştir; zaman adlandırmalarında (ör. mâzî-i istimrârî / hikâye geçmişi) Farsça dil bilgisi kitapları arasında terim farkları bulunabilir.

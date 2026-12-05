@@ -32,6 +32,8 @@ Türkiye, yüzölçümüne göre **maden çeşitliliği yüksek** bir ülkedir. 
 
 Madencilik bir yöreyi ekonomik, nüfus ve çevre açısından derinden etkiler: İstihdam ve göç sağlar, ulaşım ve sanayi yatırımlarını çeker; buna karşılık arazi bozulması, su ve hava kirliliği, maden kazaları gibi riskler doğurur. Ancak madencilik bir yörenin **iklimini veya yağış rejimini değiştirmez**; bu tür seçenekler sorularda çeldiricidir.
 
+**Sınav ipucu:** Maden çeşitliliğinin nedeni olarak "karmaşık jeolojik yapı" ve "volkanizma" seçeneklerini arayın; madenciliğin bir yörenin iklimini değiştirdiğini söyleyen seçenekler çeldiricidir.
+
 ## 2. Metalik Madenler
 
 | Maden | Başlıca yataklar | Kullanım ve not |
@@ -52,6 +54,22 @@ Madencilik bir yöreyi ekonomik, nüfus ve çevre açısından derinden etkiler:
 - **Bakır:** Doğu Karadeniz bakır bakımından zengindir (Murgul, Çayeli). Karadeniz Bakır İşletmeleri'nin **izabe (eritme) tesisi Samsun'dadır**; Murgul ve Küre cevherleri burada işlenir.
 - **Boksit:** Alüminyumun hammaddesidir. Seydişehir'de **boksit yataklarına yakınlık** nedeniyle alüminyum tesisi kurulmuştur.
 - **Altın:** Son dönemde Türkiye'nin altın üretimi artmıştır. **Çöpler** (Erzincan-İliç) altın madeninde **Şubat 2024'te yığın liç sahasında meydana gelen büyük toprak kayması** can kaybına yol açmış ve madencilikte çevre ve iş güvenliği tartışmalarını gündeme getirmiştir.
+
+:::ornek Örnek 1 — Vaka / yer seçimi
+Bir ilde, yakınındaki krom yataklarından çıkarılan cevherin işlenerek çeliğe paslanmazlık ve sertlik kazandıran bir alaşıma dönüştürüldüğü tesis bulunmaktadır.
+
+Bu tesis ve bulunduğu il aşağıdakilerin hangisinde birlikte doğru verilmiştir?
+
+A) Ferrokrom tesisi – Elazığ
+B) Alüminyum tesisi – Konya
+C) Bakır izabe tesisi – Samsun
+D) Ferrokrom tesisi – Artvin
+E) Demir-çelik fabrikası – Sivas
+---
+Krom cevherinden elde edilen alaşım **ferrokromdur**; Guleman krom yataklarına yakınlık nedeniyle bu tesis **Elazığ**'da kurulmuştur. Seydişehir'deki alüminyum tesisi (B) boksite, Samsun'daki izabe tesisi (C) bakıra dayanır. Artvin (D) Murgul'daki bakırla tanınır; krom alaşımı tesisi orada değildir. Sivas-Divriği (E) demir yatağıyla tanınır; ancak demir-çelik fabrikalarının hiçbiri demir yatağının yanında kurulmamıştır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Metalik madenlerde her yöreyi tek bir madenle eşleştiren kısa bir liste ezberleyin (Divriği demir, Guleman krom, Murgul bakır, Seydişehir boksit, Gümüşköy gümüş) ve tesisin hangi madene dayandığını sorgulayın.
 
 ## 3. Bor: Türkiye'nin Stratejik Madeni
 
@@ -75,6 +93,20 @@ Cam ve cam elyafı, seramik, deterjan ve temizlik ürünleri, tarım (gübre), m
 **Bor bir enerji kaynağı değildir**; termik santralde yakıt olarak kullanılmaz. "Bor madeninin kullanım alanları arasında hangisi yoktur?" sorusunda "yakıt olarak yakılması" doğru cevaptır. Ayrıca bor yataklarını bakır yataklarıyla karıştırmayın: **Kırka, Emet, Bigadiç, Kestelek** bor; **Murgul, Küre, Çayeli** bakırdır. Bor–Zonguldak gibi bir eşleştirme yanlıştır; Zonguldak **taşkömürü** ile bilinir.
 :::
 
+:::ornek Örnek 2 — Olumsuz kök
+Bor ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
+
+A) Dünya bor rezervlerinin büyük bölümü Türkiye'dedir.
+B) Bor madenleri devlet tekelindedir ve Eti Maden tarafından işletilir.
+C) Eskişehir-Kırka tinkal, Kütahya-Emet kolemanit yataklarıyla tanınır.
+D) Cam, seramik, deterjan ve nükleer teknoloji başlıca kullanım alanları arasındadır.
+E) Termik santrallerde yakılarak elektrik üretiminde kullanılır.
+---
+A, B, C ve D bor hakkında doğru bilgilerdir. Bor bir **enerji kaynağı değildir**; yakıt olarak yakılmaz ve termik santrallerde kullanılmaz. Stratejik önemi, cam elyafı, seramik, deterjan, tarım, nükleer teknoloji ve savunma sanayisi gibi alanlarda hammadde olmasından gelir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Bor sorularında "enerji kaynağı" ve "yakıt" ifadeleri neredeyse her zaman yanlış seçeneği gösterir; Kırka, Emet, Bigadiç ve Kestelek bor yatakları, Bandırma ise işleme ve ihraç merkezidir.
+
 ## 4. Endüstriyel (Metal Dışı) Mineraller
 
 | Mineral | Başlıca yer | Not |
@@ -95,7 +127,7 @@ Cam ve cam elyafı, seramik, deterjan ve temizlik ürünleri, tarım (gübre), m
 
 Tuz sorularında üretim yöntemlerini ayırt etmek önemlidir: **Çamaltı** deniz suyunun buharlaştırılmasıyla üretim yapılan en büyük **deniz tuzlasıdır**; **Tuz Gölü** çevresindeki Kaldırım ve Kayacık **göl tuzlalarıdır**; **Çankırı**'da ise yer altındaki **kaya tuzu** katmanlarından çıkarım yapılır.
 
-:::ornek Örnek 1 — Maden–yer eşleştirme
+:::ornek Örnek 3 — Maden–yer eşleştirme
 Aşağıdaki maden – yöre eşleştirmelerinden hangisi **doğrudur**?
 
 A) Bor – Murgul
@@ -106,6 +138,8 @@ E) Demir – Guleman
 ---
 Seydişehir (Konya), **boksit** yataklarıyla ve bu yataklara dayanan alüminyum tesisiyle tanınır. Diğer seçeneklerde madenler yer değiştirmiştir: Murgul **bakır**, Divriği **demir**, Kırka **bor**, Guleman **krom** yatağıdır. Bu tür sorularda her yöreyi tek bir madenle eşleştiren bir liste ezberlemek en güvenli yoldur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Endüstriyel minerallerde tuzun üç üretim biçimini (Çamaltı deniz, Tuz Gölü göl, Çankırı kaya tuzu) ve takı taşlarını (Oltu taşı, lületaşı) ayırt edin.
 
 ## 5. Fosil Enerji Kaynakları
 
@@ -172,7 +206,7 @@ Aynı güzergâhtaki iki hat sık karıştırılır: **Bakü–Tiflis–Ceyhan p
 
 Türkiye'nin enerjide dışa bağımlı olmasının temel nedeni, **petrol ve doğal gaz üretiminin tüketimi karşılayamamasıdır.** Enerji ithalatı, dış ticaret açığını büyüten en önemli kalemdir. Doğal gazın elektrik üretiminde payının artması, büyük ölçüde ithal edildiği için **dışa bağımlılığı artırır.** Dışa bağımlılığı azaltmaya yönelik uygulamalar: yerli kömür ve yenilenebilir kaynakların kullanımı, nükleer santral yatırımı, petrol-gaz aramalarının artırılması, enerji verimliliği. "İthalatın artırılması" bu uygulamalardan biri olamaz.
 
-:::ornek Örnek 2 — Enerji ve yer seçimi
+:::ornek Örnek 4 — Enerji ve yer seçimi
 Linyitle çalışan termik santrallerin genellikle linyit yataklarının yakınına kurulmasının temel nedeni aşağıdakilerden hangisidir?
 
 A) Linyitin yalnızca Zonguldak'ta çıkarılması
@@ -183,6 +217,28 @@ E) Linyit santrallerinin soğutma suyuna ihtiyaç duymaması
 ---
 Linyitin **ısı değeri düşüktür**; aynı enerjiyi elde etmek için çok fazla linyit taşımak gerekir. Bu da taşımayı pahalı hâle getirir. Bu yüzden santraller Afşin-Elbistan, Soma, Tunçbilek gibi yatakların hemen yanına kurulur. A seçeneği **taşkömürüne** aittir; linyit yatakları çoğunlukla iç kesimlerdedir (C yanlış); Türkiye linyit bakımından kendi kaynaklarını kullanır (D yanlış); termik santraller soğutma suyuna ihtiyaç duyar (E yanlış). **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 5 — Tablo yorumu
+Aşağıdaki tabloda bazı boru hatlarının taşıdığı kaynak ve Türkiye'deki önemli noktaları verilmiştir:
+
+| Boru hattı | Taşıdığı kaynak | Önemli nokta |
+|---|---|---|
+| Bakü–Tiflis–Ceyhan | Ham petrol | Adana-Ceyhan |
+| Mavi Akım | Doğal gaz | Samsun |
+| TANAP | Doğal gaz | Ardahan-Posof ve Edirne-İpsala |
+
+Bu tabloya ve anlatılan bilgilere göre aşağıdakilerden hangisi **söylenebilir**?
+
+A) Azerbaycan'dan gelen ham petrol Erzurum'da sona eren bir hatla taşınır.
+B) Rusya'dan gelen doğal gaz Kırklareli-Kıyıköy'den Mavi Akım ile karaya çıkar.
+C) Türkiye, üretici ülkeler ile Avrupa arasında bir enerji koridoru işlevi görür.
+D) TANAP ham petrol taşıyan bir hattır.
+E) Ceyhan, doğal gazın Avrupa'ya çıkış noktasıdır.
+---
+TANAP'ın doğuda Posof'tan girip batıda İpsala'dan Avrupa'ya çıkması ve BTC hattının Akdeniz kıyısında Ceyhan'da son bulması, Türkiye'nin **enerji koridoru** konumunu gösterir (C). A yanlıştır: Erzurum'da sona eren BTE hattı **doğal gaz** taşır; ham petrol Ceyhan'a gider. B'de Mavi Akım ile TürkAkım karıştırılmıştır; Mavi Akım Samsun'da, TürkAkım Kıyıköy'de karaya çıkar. D'de TANAP'ın doğal gaz taşıdığı gözden kaçırılmıştır. E yanlıştır; Ceyhan ham petrolün ihraç noktasıdır, tablodaki Avrupa çıkışı İpsala'dır. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Fosil yakıt sorularında linyitin düşük ısı değeri nedeniyle santrallerin yatak yanına, ithal kömür santrallerinin kıyıya kurulduğunu unutmayın; boru hatlarında aynı güzergâhı paylaşan BTC (petrol) ile BTE'yi (gaz) karıştırmayın.
 
 ## 6. Yenilenebilir Enerji ve Nükleer Enerji
 
@@ -236,11 +292,13 @@ Güneş enerjisi potansiyeli enlem, bulutluluk ve güneşlenme süresine bağlı
 
 Nükleer santrallerde **uranyum** atomlarının parçalanmasıyla açığa çıkan ısıdan elektrik üretilir. Türkiye'nin ilk nükleer güç santrali **Mersin'in Gülnar ilçesindeki Akkuyu**'da, **Rusya** ile yapılan anlaşma çerçevesinde Rus devlet şirketi tarafından inşa edilmektedir. İkinci nükleer santral için **Sinop** uzun süredir gündemde olan yerlerden biridir. Nükleer enerji, sera gazı salımı düşük ve kesintisiz üretim sağlaması bakımından avantajlıdır; atık yönetimi, maliyet ve kaza riski ise tartışılan yönleridir. Türkiye'nin toryum (Sivrihisar) ve uranyum (Köprübaşı, Sorgun) yatakları bu açıdan stratejik önem taşır.
 
-:::ornek Örnek 3 — Öncüllü yorum
+:::ornek Örnek 6 — Öncüllü yorum
 Hidroelektrik santrallerle ilgili;
 
 I. Yenilenebilir bir kaynak kullanırlar.
+
 II. Akarsu rejimindeki düzensizlik üretimi etkiler.
+
 III. Kurak yıllarda elektrik üretimleri artar.
 
 ifadelerinden hangileri doğrudur?
@@ -253,6 +311,8 @@ E) I, II ve III
 ---
 HES'ler akarsuyun gücünü kullanır; su döngüsü sürekli yenilendiği için kaynak **yenilenebilirdir (I doğru)**. Türkiye akarsularının rejimi düzensizdir; debi yıldan yıla ve mevsimden mevsime değişir, bu da üretimi etkiler **(II doğru)**. Kurak yıllarda baraj göllerine gelen su azalır ve üretim **düşer**; bu yüzden **III yanlıştır**. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Yenilenebilir enerji sorularında potansiyeli belirleyen etmeni eşleştirin: HES için debi ve eğim, jeotermal için fay hattı ve volkanizma, güneş için enlem ve bulutluluk, rüzgâr için sürekli ve güçlü esinti.
 
 ## 7. Sanayi
 
@@ -321,7 +381,7 @@ Ege (İzmir, Manisa, Denizli), İç Anadolu (Ankara, Konya, Kayseri, Eskişehir)
 Rafinerilerin kuruluş nedenleri birbirine karıştırılır: **Batman → hammaddeye yakınlık**, **Kırıkkale → pazara yakınlık** (orada petrol çıkmaz), **Aliağa ve İzmit → deniz ulaşımı ve pazar**. Demir-çelikte de benzer bir tuzak vardır: **Karabük → savunma ve kömür**, **Ereğli ve İskenderun → deniz ulaşımı**; üçünün de yanında **demir madeni yoktur**. Seydişehir'de ise demir-çelik değil **alüminyum** tesisi vardır.
 :::
 
-:::ornek Örnek 4 — Kuruluş yeri faktörü
+:::ornek Örnek 7 — Kuruluş yeri faktörü
 Aşağıdaki sanayi tesisi – kuruluş yerinin seçiminde etkili olan başlıca faktör eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Seydişehir alüminyum tesisi – Hammaddeye yakınlık
@@ -333,7 +393,7 @@ E) Karabük demir-çelik fabrikası – Savunma kaygısı ve kömüre yakınlık
 Batman'ın denize kıyısı yoktur; rafineri, bölgede çıkarılan **ham petrole yakınlık** nedeniyle kurulmuştur. Diğer eşleştirmeler doğrudur: Seydişehir boksite, Rize çay fabrikaları çabuk bozulan yaş çaya yakındır; Kırıkkale İç Anadolu pazarına hizmet eder; Karabük savunma kaygısıyla iç kesimde ve Zonguldak kömürüne yakın kurulmuştur. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 5 — Çıkarım
+:::ornek Örnek 8 — Çıkarım
 "Çimento fabrikaları Türkiye'nin hemen her yöresinde bulunur."
 
 Bu durumun temel nedeni aşağıdakilerden hangisidir?
@@ -346,6 +406,8 @@ E) Çimentonun tamamının ihraç edilmesi
 ---
 Çimentonun hammaddeleri olan **kireç taşı ve kil** Türkiye'de hemen her yerde bulunur. Çimento **ağır ve birim değeri düşük** bir üründür; uzağa taşınması maliyetini çok artırır. Bu nedenle fabrikalar hem hammaddeye hem de tüketim alanına yakın, yani ülkenin hemen her yerine kurulmuştur. Çimento bozulan bir ürün değildir (A), üretimi çok enerji ister (C); D ve E ise gerçeği yansıtmaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Sanayi kuruluş yeri sorularında ürünün özelliğine bakın: çabuk bozulan ürün (yaş çay, süt) hammaddeye, ağır ve ucuz ürün (çimento) hem hammaddeye hem pazara, ithal hammadde kullanan tesis kıyıya yakın kurulur.
 
 ## 8. Ticaret ve Ulaşım
 
@@ -374,6 +436,8 @@ E) Çimentonun tamamının ihraç edilmesi
 
 Türkiye'de akarsuların ulaşımda kullanılamamasının nedenleri: **yatak eğiminin fazla olması**, **rejimin düzensiz** olması, derin ve dar vadilerde akmaları ve şelale-çağlayanların bulunması.
 
+**Sınav ipucu:** Ulaşımda "yurt içi taşımacılık" (karayolu) ile "dış ticarette yük miktarı" (denizyolu) ölçütlerini ayırın; dış ticaret açığının en önemli nedeninin enerji ithalatı olduğunu hatırlayın.
+
 ## 9. Turizm
 
 Turizm, döviz girdisi ve istihdam sağlaması bakımından Türkiye ekonomisinin temel sektörlerinden biridir. Turist sayısı ve geliri bakımından **Antalya, İstanbul ve Muğla** öne çıkar.
@@ -390,7 +454,7 @@ Turizm, döviz girdisi ve istihdam sağlaması bakımından Türkiye ekonomisini
 
 Akdeniz kıyılarında turizm sezonunun uzun sürmesinin nedeni **güneşlenme süresinin uzun, kışların ılık ve deniz suyunun uzun süre sıcak** olmasıdır. Turizmin olumsuz etkileri arasında **kıyılarda aşırı yapılaşma, çevre kirliliği** ve doğal alanların bozulması sayılabilir. Bölgelere göre turizm değerlerinin ayrıntısı "Doğal Afetler ve Bölgesel Özellikler" konusunda da ele alınmıştır.
 
-:::ornek Örnek 6 — Ulaşım türü
+:::ornek Örnek 9 — Ulaşım türü
 Türkiye'de yük ve yolcu taşımacılığında en çok kullanılan ulaşım türü ile dış ticarette yük miktarı bakımından en çok kullanılan ulaşım türü sırasıyla aşağıdakilerden hangisidir?
 
 A) Demiryolu – Havayolu
@@ -401,6 +465,22 @@ E) Karayolu – Demiryolu
 ---
 Yurt içinde yük ve yolcunun büyük bölümü esnekliği ve yaygın ağı sayesinde **karayoluyla** taşınır. Dış ticarette ise gemiler tek seferde çok büyük miktarda yükü ucuza taşıdığı için yük miktarı bakımından **denizyolu** ilk sıradadır. İki bilgiyi karıştırmamak gerekir: Biri **iç taşımacılık**, diğeri **dış ticaret** ölçütüdür. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 10 — Vaka / turizm türü
+Bir turizm danışmanı, kış aylarında sıcak su kaynaklarından yararlanarak tedavi ve dinlenme amaçlı tatil yapmak isteyen bir aileye seçenekler sunacaktır.
+
+Danışmanın önereceği yerlerin **tamamı** aşağıdaki seçeneklerin hangisinde doğru verilmiştir?
+
+A) Palandöken, Uludağ, Erciyes
+B) Bodrum, Çeşme, Kuşadası
+C) Ayder, Uzungöl, Pokut
+D) Köprülü Kanyon, Babadağ, Kapadokya
+E) Afyonkarahisar, Pamukkale, Yalova
+---
+Sıcak su kaynaklarına dayanan tedavi ve dinlenme amaçlı turizm **termal turizmdir**; Afyonkarahisar, Denizli-Pamukkale ve Yalova bu türün öne çıkan merkezleridir. A kış (kayak), B deniz–kum–güneş, C yayla, D doğa ve macera turizmine örnek yerlerdir. Bu soru tipinde seçeneklerin her birinin **tek bir turizm türünde** toplandığını fark etmek çözümü hızlandırır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Turizm sorularında seçeneklerdeki yerlerin ortak türünü bulun; Akdeniz kıyılarında sezonun uzunluğu iklimle (uzun güneşlenme, ılık kış, sıcak deniz suyu) açıklanır.
 
 ## 10. Özet Tablo
 
@@ -428,6 +508,8 @@ Yurt içinde yük ve yolcunun büyük bölümü esnekliği ve yaygın ağı saye
 **Hacimli ve bozulan hammadde → yanına kur** (pancar, çay, linyit, boksit) • **Ağır ve ucuz ürün → her yere kur** (çimento) • **Petrol çıkmayan yerde rafineri → pazar veya liman** (Kırıkkale, İzmit, Aliağa) • **Mavi Akım = Samsun, TürkAkım = Kıyıköy, TANAP = Posof → İpsala** • **BTC petrol, BTE gaz** • **Güneş: Güneydoğu en çok, Karadeniz en az** • **Jeotermal = fay hattı = Ege grabenleri**.
 :::
 
+**Sınav ipucu:** Özet tablodaki maden–yer, santral–yakıt ve boru hattı–kaynak eşleştirmeleri doğrudan soru olarak gelir; tabloyu bir sütunu kapatarak tekrar edin.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -444,6 +526,8 @@ Yurt içinde yük ve yolcunun büyük bölümü esnekliği ve yaygın ağı saye
 - Türkiye haritası üzerinde madenleri renk kodlarıyla işaretleyin; Doğu Karadeniz (bakır), Ege (bor, feldispat, mermer, jeotermal), Güneydoğu (petrol) gibi bölgesel kümeleri görün.
 - "Hammadde – işlendiği tesis – kuruluş nedeni" üçlüsünü tablo hâlinde tekrar edin.
 - Enerji konusunu iklim ve yer şekilleri konularıyla ilişkilendirin: Güneşlenme süresi (güneş), fay hatları (jeotermal), eğim ve yağış (HES), rüzgâr koridorları (RES).
+
+**Sınav ipucu:** Eşleştirme sorularında önce emin olduğunuz eşleşmeleri işaretleyip eleyin; kalan bir iki seçenekte yer değiştirmiş madenleri (ör. bakır yerine bor) aramak hız kazandırır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Coğrafya Dersi Öğretim Programı'nın doğal kaynaklar, enerji, sanayi, ticaret ve ulaşım ile ilgili kazanımları ve KPSS Genel Kültür–Coğrafya kapsamı esas alınarak, alandaki genel kabul görmüş bilgiler doğrultusunda özgün olarak hazırlanmıştır. Üretim miktarları, sıralamalar, kurulu güç ve dış ticaret verileri yıllara göre değişir; güncel bilgi için MTA, Enerji ve Tabii Kaynaklar Bakanlığı, TÜİK ve Ticaret Bakanlığı verilerine başvurulmalıdır.

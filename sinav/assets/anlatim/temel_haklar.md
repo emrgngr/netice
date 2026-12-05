@@ -32,6 +32,20 @@ Alman hukukçu **Georg Jellinek**, temel hakları bireyin devlet karşısındaki
 
 Bu ayrım ile Anayasanın kendi sistematiği birebir örtüşmez. Örneğin **mülkiyet hakkı** negatif statü hakkıdır ve Anayasada "Kişinin hakları ve ödevleri" bölümündedir; **sendika hakkı** ise koruyucu özellik taşısa da Anayasada **sosyal ve ekonomik haklar** arasında düzenlenmiştir.
 
+:::ornek Örnek 1 — Hak kuşakları (kavram eşleştirme)
+Aşağıdaki hak–kuşak eşleştirmelerinden hangisi doğrudur?
+
+A) Sağlıklı çevrede yaşama hakkı – üçüncü kuşak
+B) Sosyal güvenlik hakkı – birinci kuşak
+C) Düşünce özgürlüğü – ikinci kuşak
+D) Barış hakkı – ikinci kuşak
+E) Seçme ve seçilme hakkı – üçüncü kuşak
+---
+Sağlıklı çevrede yaşama hakkı, barış hakkı ve gelişme hakkı gibi toplumsal ve uluslararası iş birliği gerektiren **dayanışma hakları** üçüncü kuşaktır; A doğrudur. Sosyal güvenlik devletten edim isteyen bir sosyal haktır ve ikinci kuşaktadır (B yanlış). Düşünce özgürlüğü ile seçme ve seçilme hakkı, klasik kişisel ve siyasi haklar olarak birinci kuşaktadır (C ve E yanlış). Barış hakkı ikinci değil üçüncü kuşak hakkıdır (D yanlış). Kuşak sınıflandırmasının, Anayasanın kendi bölümlemesinden farklı bir ölçüte (tarihsel gelişime) dayandığını unutmayın. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kuşak sınıflandırması tarihsel gelişime, Jellinek'in statü teorisi ise hakkın devletten ne beklediğine dayanır: karışmama (negatif statü), edim (pozitif statü), katılma (aktif statü). Soruda hangi sınıflandırmanın istendiğini önce belirleyin.
+
 ## 2. 1982 Anayasası'nda Hakların Sistematiği
 
 Anayasanın ikinci kısmı "**Temel Haklar ve Ödevler**" başlığını taşır ve dört bölümden oluşur:
@@ -44,6 +58,20 @@ Anayasanın ikinci kısmı "**Temel Haklar ve Ödevler**" başlığını taşır
 | Dördüncü | Siyasi Haklar ve Ödevler | m. 66–74 |
 
 Bu bölümleme önemlidir; çünkü Anayasanın 104. maddesine göre **birinci ve ikinci bölümdeki temel haklar, kişi hakları ve ödevleri ile dördüncü bölümdeki siyasi haklar ve ödevler Cumhurbaşkanlığı kararnamesiyle düzenlenemez**. Üçüncü bölümdeki **sosyal ve ekonomik haklar** bu yasağın dışında kalır (ancak Anayasada münhasıran kanunla düzenlenmesi öngörülen konular ve kanunda açıkça düzenlenen konular yine CBK ile düzenlenemez).
+
+:::ornek Örnek 2 — Bölümleme ve CBK yasağı
+Anayasanın 104. maddesindeki Cumhurbaşkanlığı kararnamesi yasağının kapsamı bakımından aşağıdaki haklardan hangisi, **yasak kapsamındaki bölümlerin dışında** yer alır?
+
+A) Kişi hürriyeti ve güvenliği
+B) Seçme ve seçilme hakkı
+C) Konut dokunulmazlığı
+D) Dilekçe hakkı
+E) Eğitim ve öğrenim hakkı
+---
+m. 104'e göre ikinci kısmın birinci ve ikinci bölümündeki temel haklar ile kişi hakları ve ödevleri, dördüncü bölümdeki siyasi haklar ve ödevler CBK ile düzenlenemez. Kişi hürriyeti (m. 19) ve konut dokunulmazlığı (m. 21) ikinci bölümde, seçme ve seçilme (m. 67) ile dilekçe hakkı (m. 74) dördüncü bölümdedir. Eğitim ve öğrenim hakkı (m. 42) ise üçüncü bölümdeki **sosyal ve ekonomik haklar** arasında yer alır ve bu bölüm yasağın dışında kalır. Yine de münhasıran kanunla düzenlenmesi öngörülen ve kanunda açıkça düzenlenmiş konularda CBK çıkarılamayacağını unutmayın. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Madde aralıklarını ezberleyin: genel hükümler 12–16, kişi hakları 17–40, sosyal ve ekonomik haklar 41–65, siyasi haklar 66–74. Bu aralıklar hem bölüm sorularını hem de CBK yasağı sorularını doğrudan çözer.
 
 ## 3. Genel Hükümler (m. 12–16)
 
@@ -64,7 +92,7 @@ Herkes, **kişiliğine bağlı, dokunulmaz, devredilmez, vazgeçilmez** temel ha
 
 **2001 değişikliğinin önemi:** 13. maddenin ilk hâlinde, bütün temel hakları kapsayan **genel sınırlama sebepleri** (devletin ülkesi ve milletiyle bölünmez bütünlüğü, millî egemenlik, Cumhuriyet, millî güvenlik, kamu düzeni, genel asayiş, kamu yararı, genel ahlak ve genel sağlığın korunması gibi) sayılmıştı. 2001'de bu genel sebepler kaldırılmış ve her hakkın ancak **kendi maddesinde gösterilen özel sebeplerle** sınırlanabileceği sistemine geçilmiştir. Böylece sınırlama alanı daralmış, özgürlük güvencesi güçlenmiştir. Bazı haklar için (örneğin düşünce ve kanaat özgürlüğü) Anayasada hiçbir sınırlama sebebi öngörülmemiştir.
 
-:::ornek Örnek 1 — Sınırlama rejimi
+:::ornek Örnek 3 — Sınırlama rejimi
 1982 Anayasası'nın 13. maddesine göre temel hak ve hürriyetler sınırlanırken aşağıdakilerden hangisine uyulması **gerekmez**?
 
 A) Sınırlamanın kanunla yapılması
@@ -101,6 +129,8 @@ Toplantı ve gösteri yürüyüşü hakkı, haberleşme özgürlüğü, seyahat 
 ### Yabancıların durumu (m. 16)
 
 Temel hak ve hürriyetler, yabancılar için **milletlerarası hukuka uygun olarak kanunla** sınırlanabilir. Bazı haklar ise niteliği gereği yalnızca vatandaşlara tanınmıştır: seçme-seçilme, kamu hizmetine girme, vatan hizmeti gibi. Dilekçe hakkı da vatandaşlara ve **karşılıklılık esası gözetilerek Türkiye'de ikamet eden yabancılara** tanınmıştır.
+
+**Sınav ipucu:** Sınırlama sorularında m. 13'teki güvenceleri (kanunla sınırlama, öze dokunmama, ölçülülük, demokratik toplum düzeni, laik Cumhuriyet) ve 2001'de genel sınırlama sebeplerinin kaldırıldığını hatırlayın; m. 15'teki dokunulamaz çekirdek alan ayrıca sorulur.
 
 ## 4. Kişinin Hakları ve Ödevleri (m. 17–40)
 
@@ -197,7 +227,7 @@ Hakların korunmasına ilişkin diğer hükümler şunlardır:
 - **İspat hakkı (m. 39):** Kamu görevlilerine görev ve hizmetleriyle ilgili isnatlardan dolayı açılan hakaret davalarında sanık, isnadın doğruluğunu ispat hakkına sahiptir.
 - **Temel hak ve hürriyetlerin korunması (m. 40):** Anayasayla tanınmış hak ve hürriyetleri ihlal edilen herkes, yetkili makama geciktirilmeden başvurma imkânının sağlanmasını isteme hakkına sahiptir. **Devlet, işlemlerinde, ilgili kişilerin hangi kanun yolları ve mercilere başvuracağını ve sürelerini belirtmek zorundadır.** Kişinin, resmî görevliler tarafından vaki haksız işlemler sonucu uğradığı zarar da kanuna göre **Devletçe tazmin edilir; Devletin sorumlu olan görevliye rücu hakkı saklıdır.**
 
-:::ornek Örnek 2 — Süre bilgisi
+:::ornek Örnek 4 — Süre bilgisi
 Gecikmesinde sakınca bulunan bir hâlde, kanunun yetkili kıldığı merci bir gazetenin belirli bir sayısının toplatılmasına karar vermiştir.
 
 Anayasaya göre bu süreçle ilgili aşağıdakilerden hangisi doğrudur?
@@ -210,6 +240,20 @@ E) Karar yalnızca Anayasa Mahkemesince onaylanabilir.
 ---
 28. maddeye göre yetkili merci kararını **en geç 24 saat** içinde görevli hâkime bildirir; hâkim **en geç 48 saat** içinde onaylamazsa toplatma kararı hükümsüz sayılır. A'da süreler yer değiştirmiştir. 7 günlük süre **düzeltme ve cevap hakkına** ilişkindir (D). **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 5 — Hâkim önüne çıkarılma süresi (işlem)
+Toplu olarak işlenmeyen bir suç şüphesiyle Salı günü saat 10.00'da yakalanan Ahmet, en yakın mahkemeye gönderilmesi için gerekli süre hariç, Anayasaya göre **en geç** ne zaman hâkim önüne çıkarılmalıdır?
+
+A) Salı günü saat 22.00
+B) Çarşamba günü saat 10.00
+C) Perşembe günü saat 10.00
+D) Cuma günü saat 10.00
+E) Cumartesi günü saat 10.00
+---
+m. 19'a göre yakalanan kişi, gönderilme için gerekli süre hariç **en geç 48 saat** içinde hâkim önüne çıkarılır. Salı 10.00'a 48 saat eklendiğinde Perşembe 10.00 bulunur. B'de 24 saat, A'da 12 saat esas alınmıştır; bunlar Anayasada gözaltı için öngörülen süreler değildir. E'deki Cumartesi 10.00, **toplu suçlar** için öngörülen en çok **4 günlük** süreye karşılık gelir; soruda suç toplu olarak işlenmediğinden bu süre uygulanmaz. D'deki 72 saatlik süre Anayasada yer almaz. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Kişi hakları bölümünde süre soruları yoğundur: gözaltında 48 saat (toplu suçlarda 4 gün), arama ve el koymada yetkili merci kararının 24 saat içinde hâkime sunulması ve hâkimin 48 saat içinde karar vermesi. Mülkiyet hakkının bu bölümde yer aldığını unutmayın.
 
 ## 5. Sosyal ve Ekonomik Haklar ve Ödevler (m. 41–65)
 
@@ -232,7 +276,7 @@ E) Karar yalnızca Anayasa Mahkemesince onaylanabilir.
 - **Kamulaştırma (m. 46):** Devlet ve kamu tüzel kişileri, **kamu yararının gerektirdiği hâllerde, gerçek karşılıklarını peşin ödemek** şartıyla özel mülkiyette bulunan taşınmaz malların tamamını veya bir kısmını kamulaştırmaya ve idari irtifak kurmaya yetkilidir. Bedel **kural olarak peşin ve nakden** ödenir. **Toprak reformunun uygulanması, büyük enerji ve sulama projeleri ile iskân projelerinin gerçekleştirilmesi, yeni ormanların yetiştirilmesi, kıyıların korunması ve turizm amacıyla** kamulaştırılan toprakların bedeli **taksitle** ödenebilir; taksitlendirme süresi **beş yılı aşamaz**, taksitler eşit olarak ödenir ve kanuni faiz uygulanır.
 - **Devletleştirme ve özelleştirme (m. 47):** Kamu hizmeti niteliği taşıyan özel teşebbüsler, **kamu yararının zorunlu kıldığı hâllerde** devletleştirilebilir; devletleştirme **gerçek karşılık** esas alınarak yapılır. Özelleştirmeye ilişkin esas ve usuller **kanunla** gösterilir.
 
-:::ornek Örnek 3 — Kamulaştırma
+:::ornek Örnek 6 — Kamulaştırma
 Aşağıdaki amaçlarla yapılan kamulaştırmalardan hangilerinde, Anayasaya göre bedelin taksitle ödenmesi mümkündür?
 
 I. Toprak reformu
@@ -273,6 +317,8 @@ E) I, II, III ve IV
 :::dikkat Sık yapılan hata
 "Konut dokunulmazlığı" ile "konut hakkı" farklı bölümlerdedir: **Konut dokunulmazlığı (m. 21)** kişinin hakları arasındadır ve devletin konuta girmemesini ifade eder (negatif statü); **konut hakkı (m. 57)** sosyal ve ekonomik haklar arasındadır ve devletin konut ihtiyacını karşılayacak tedbirler almasını ifade eder (pozitif statü). Benzer şekilde **mülkiyet hakkı** kişi hakları, **kamulaştırma** ise sosyal ve ekonomik haklar bölümündedir.
 :::
+
+**Sınav ipucu:** Sosyal ve ekonomik haklarda "şaşırtan" üyeler sendika hakkı ve çalışma hakkıdır; kamulaştırma bedelinin taksitle ödenebileceği sınırlı hâller (m. 46) ve ilköğretimin zorunlu ve Devlet okullarında parasız olduğu (m. 42) sık sorulur.
 
 ## 6. Siyasi Haklar ve Ödevler (m. 66–74)
 
@@ -316,7 +362,7 @@ E) I, II, III ve IV
 
 2010 değişikliğiyle 74. maddeye eklenen **Kamu Denetçiliği Kurumu**, **TBMM Başkanlığına bağlı** olarak kurulmuştur ve idarenin işleyişiyle ilgili şikâyetleri inceler. **Kamu Başdenetçisi, TBMM tarafından gizli oyla dört yıl için** seçilir. Kurumun kararları idareyi bağlamaz; tavsiye niteliğindedir.
 
-:::ornek Örnek 4 — Hak gruplarını ayırt etme
+:::ornek Örnek 7 — Hak gruplarını ayırt etme
 Aşağıdaki haklardan hangisi 1982 Anayasası'nda "Siyasi Haklar ve Ödevler" bölümünde **yer almaz**?
 
 A) Kamu hizmetlerine girme hakkı
@@ -327,6 +373,8 @@ E) Vatan hizmeti
 ---
 Kamu hizmetine girme (m. 70), vatan hizmeti (m. 72), vergi ödevi (m. 73) ve dilekçe hakkı (m. 74) dördüncü bölümdedir. **Mülkiyet hakkı (m. 35)** ise "Kişinin Hakları ve Ödevleri" bölümündedir. Bu soru, vergi ödevi ve dilekçe hakkının siyasi haklar bölümünde olmasının şaşırtıcı görünmesinden yararlanan tipik bir sorudur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Siyasi haklar bölümünde vergi ödevi, vatan hizmeti, kamu hizmetine girme ve dilekçe hakkı gibi "siyasi" görünmeyen maddeler de yer alır; oy kullanamayanlar listesini (silah altındaki er ve erbaşlar, askerî öğrenciler, taksirli suçlardan hükümlü olanlar hariç ceza infaz kurumlarındaki hükümlüler) ayrıca bilin.
 
 ## 7. Anayasa Mahkemesine Bireysel Başvuru
 
@@ -339,7 +387,7 @@ Kamu hizmetine girme (m. 70), vatan hizmeti (m. 72), vergi ödevi (m. 73) ve dil
 - **Neye karşı yapılamaz?** **Yasama işlemleri (kanunlar)** ve **düzenleyici idari işlemler** aleyhine doğrudan bireysel başvuru yapılamaz; Anayasa Mahkemesi kararları ile Anayasanın yargı denetimi dışında bıraktığı işlemler de bireysel başvurunun konusu olamaz.
 - **İnceleme:** Bireysel başvuruda **yerindelik denetimi yapılamaz**, idari eylem ve işlem niteliğinde karar verilemez.
 
-:::ornek Örnek 5 — Bireysel başvuru
+:::ornek Örnek 8 — Bireysel başvuru
 Aşağıdakilerden hangisi Anayasa Mahkemesine bireysel başvuru ile ilgili **yanlış** bir ifadedir?
 
 A) Başvurudan önce olağan kanun yollarının tüketilmesi gerekir.
@@ -350,6 +398,8 @@ E) Başvuru süresi kural olarak 30 gündür.
 ---
 Bireysel başvuru, **somut bir kamu gücü işlem, eylem veya ihmalinin** temel hakkı ihlal ettiği iddiasına dayanır. Kanunlar gibi yasama işlemleri ve düzenleyici idari işlemler aleyhine **doğrudan** bireysel başvuru yapılamaz; kanunların iptali soyut veya somut norm denetimiyle istenir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bireysel başvuruda dört anahtar kavram vardır: herkes (kamu tüzel kişileri hariç), olağan kanun yollarının tüketilmesi, 30 günlük süre ve hem Anayasada hem AİHS'te güvence altına alınmış haklar. Kanunlara ve düzenleyici işlemlere karşı doğrudan bireysel başvuru yapılamaz.
 
 ## 8. Özet Tablo
 
@@ -376,6 +426,8 @@ Bireysel başvuru, **somut bir kamu gücü işlem, eylem veya ihmalinin** temel 
 Bölüm sırası: **Kişi (17–40) → Sosyal-Ekonomik (41–65) → Siyasi (66–74).** Siyasi bölümün "şaşırtan" üyeleri: **vergi, dilekçe, kamu hizmetine girme, vatan hizmeti, mal bildirimi.** Kişi bölümünün "şaşırtan" üyesi: **mülkiyet.** Sosyal bölümün "şaşırtan" üyeleri: **sendika, kamulaştırma, kıyılar.** Süreler: **24 → 48** (önce merci, sonra hâkim), **48 saat / 4 gün** (gözaltı), **7 gün** (cevap hakkı), **30 gün** (bireysel başvuru).
 :::
 
+**Sınav ipucu:** Özet tabloyu bölümlere göre renklendirerek çalışın ve her bölümün "şaşırtan" üyelerini ayrıca işaretleyin; sınavdaki bölüm sorularının çeldiricileri hep bu üyelerden seçilir.
+
 ## 9. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **Bölüm sorusu:** "Hangisi sosyal ve ekonomik haklardandır?" Bu tür sorularda madde numarası aralıklarını (17–40, 41–65, 66–74) bilmek işinizi kolaylaştırır. Sınavlarda en çok kullanılan çeldiriciler: mülkiyet (kişi), sendika (sosyal), vergi ve dilekçe (siyasi).
@@ -384,7 +436,7 @@ Bölüm sırası: **Kişi (17–40) → Sosyal-Ekonomik (41–65) → Siyasi (66
 4. **Çekirdek alan sorusu:** 15. maddedeki beş unsuru ezberleyin; diğer bütün hakların olağanüstü dönemde durdurulabileceğini unutmayın.
 5. **"Kimler" sorusu:** Oy kullanamayanlar, partiye üye olamayanlar, dernek kurma hakkı sınırlanabilenler; her birini ayrı listeleyin.
 
-:::ornek Örnek 6 — Öncüllü soru
+:::ornek Örnek 9 — Öncüllü soru
 Anayasaya göre savaş, seferberlik veya olağanüstü hâllerde bile dokunulamayacak hak ve ilkeler arasında aşağıdakilerden hangileri vardır?
 
 I. Yaşama hakkı
@@ -401,7 +453,7 @@ E) I, III ve IV
 15. maddedeki dokunulamaz çekirdek: yaşama hakkı (savaş hukukuna uygun ölümler hariç), maddi ve manevi bütünlük, din-vicdan-düşünce-kanaatleri açıklamaya zorlanmama ve suçlanmama, suç ve cezaların geriye yürümezliği ve masumiyet karinesidir. Haberleşme özgürlüğü ile toplantı ve gösteri yürüyüşü hakkı bu alanda yer almaz. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Statü teorisi
+:::ornek Örnek 10 — Statü teorisi
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Konut dokunulmazlığı — Negatif statü
@@ -412,6 +464,8 @@ E) Seçilme hakkı — Aktif statü
 ---
 Eğitim hakkı, devletin okul açması, öğretmen istihdam etmesi ve ilköğretimi parasız sunması gibi **edimlerde bulunmasını** gerektirdiği için pozitif statü (isteme) hakkıdır. Konut dokunulmazlığı devletin karışmamasını gerektirir (negatif); sağlık hakkı hizmet ister (pozitif); halkoylaması ve seçilme ise yönetime katılmadır (aktif). **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Temel haklar sorularında önce sorunun türünü (bölüm, statü, süre, çekirdek alan, "kimler") belirleyin; her tür için ayrı bir kontrol listesi kullanmak hem hızı hem doğruluğu artırır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, 2709 sayılı Türkiye Cumhuriyeti Anayasası'nın 2017 ve sonrası değişikliklerle güncel metni (m. 10, 12–74, 104, 148) ile 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun esas alınarak, KPSS Genel Kültür–Vatandaşlık ve MEB Demokrasi ve İnsan Hakları dersi kapsamında özgün olarak hazırlanmıştır. Hakların kuşaklara ve statülere göre sınıflandırılması öğretide farklı biçimlerde yapılabilmektedir. Anayasa ve ilgili kanunlarda sonradan değişiklik yapılabileceğinden güncel metin Resmî Gazete ve TBMM kaynaklarından kontrol edilmelidir.

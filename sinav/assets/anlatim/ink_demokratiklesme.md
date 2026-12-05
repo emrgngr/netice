@@ -27,9 +27,36 @@ Bu ünitedeki olayları doğru yorumlayabilmek için önce bazı kavramları net
 
 Bu kavramlar arasındaki ilişki şöyle kurulabilir: **Millî egemenlik**, yönetme yetkisinin millette olduğunu söyler. Bu yetkinin gerçekten kullanılabilmesi için milletin farklı görüşlerinin mecliste temsil edilmesi gerekir. Farklı görüşlerin temsil edilmesi ise **çok partili hayatla** mümkündür. Çok partili hayatta **muhalefet**, iktidarı denetler; iktidarın hatalarını gün yüzüne çıkarır ve halka başka bir seçenek sunar. Kısacası demokrasi, yalnızca seçim yapmak değil, **seçme özgürlüğünün ve denetimin** bulunmasıdır.
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıda bazı açıklamalar ve kavramlar verilmiştir.
+
+I. İktidarı eleştiren, denetleyen ve halka başka bir seçenek sunan siyasi güç
+
+II. Yapılan yenilikleri ortadan kaldırıp eski düzene dönmeyi amaçlayan düşünce ve hareketler
+
+III. Yönetme yetkisinin bir kişiye ya da zümreye değil, milletin tamamına ait olması
+
+a) İrtica
+
+b) Millî egemenlik
+
+c) Muhalefet
+
+Buna göre doğru eşleştirme hangisidir?
+A) I-a, II-c, III-b
+B) I-c, II-a, III-b
+C) I-b, II-a, III-c
+D) I-c, II-b, III-a
+E) I-a, II-b, III-c
+---
+Çözüm: Doğru cevap **B**. İktidarı denetleyen ve ona seçenek oluşturan güç **muhalefettir** (I-c). Yenilikleri ortadan kaldırıp eski düzene dönmeyi amaçlayan hareketler **irtica** (gericilik) olarak adlandırılır (II-a); Şeyh Said İsyanı ve Menemen Olayı bu kavramla ilişkilendirilir. Yönetme yetkisinin milletin tamamına ait olması **millî egemenliktir** (III-b). Diğer seçenekler bu kavramları yer değiştirir; özellikle muhalefet ile irticanın karıştırılması, meşru siyasi muhalefet ile rejim karşıtı hareketler arasındaki farkın gözden kaçırılması anlamına gelir.
+:::
+
 :::dikkat Sık yapılan hata
 "Seçim yapılıyorsa demokrasi vardır" düşüncesi eksiktir. Tek partili bir sistemde de seçim yapılabilir; ancak seçmenin farklı partiler arasında tercih yapma imkânı yoktur. Sorularda "iktidarın denetlenmesi", "farklı görüşlerin temsili", "seçenek sunulması" gibi ifadeler gördüğünüzde aklınıza **çok partili hayat** ve **muhalefet** gelmelidir.
 :::
+
+**Sınav ipucu:** Metin verilip kavram sorulan sorularda "denetim", "seçenek", "farklı görüşlerin temsili" ifadeleri çok partili hayatı ve muhalefeti; "eski düzene dönüş" ifadesi irticayı işaret eder.
 
 ## 2. Demokrasiye Giden Yolun Temelleri
 
@@ -49,6 +76,8 @@ Birinci TBMM, aslında çok sesli bir meclisti. Mecliste farklı düşüncelerde
 
 Atatürk'e göre cumhuriyet ile demokrasi birbirinden ayrılamazdı. O, cumhuriyeti demokrasinin en çağdaş ve en mantıklı uygulanış biçimi olarak görüyordu. Bu nedenle Cumhuriyetin ilanından sonra bir sonraki adım, farklı görüşlerin örgütlü biçimde temsil edileceği **çok partili hayatı** denemek olacaktı. Atatürk'ün isteğiyle hazırlanan ve vatandaşlık bilgilerini anlatan *Medeni Bilgiler* kitabında da demokrasi, millî egemenlik ve vatandaşlık hakları üzerinde durulmuştur.
 
+**Sınav ipucu:** TBMM'nin açılması, saltanatın kaldırılması ve cumhuriyetin ilanını millî egemenliğe giden aşamalar olarak sıralayabilmek, kronoloji ve neden-sonuç sorularını kolaylaştırır.
+
 ## 3. Halk Fırkası ve Cumhuriyet Halk Partisi
 
 Mustafa Kemal, Millî Mücadele'nin kazanılmasından sonra yapılacak yenilikleri gerçekleştirecek bir siyasi örgüte ihtiyaç duydu. 1923 seçimlerinden önce hazırlıkları başlayan **Halk Fırkası**, **9 Eylül 1923**'te resmen kuruldu. Partinin dayandığı örgüt, Millî Mücadele döneminde yurdun dört bir yanında kurulmuş olan **Müdafaa-i Hukuk cemiyetleri** idi. Bu nedenle Halk Fırkası, Millî Mücadele'nin siyasi mirasını devralan parti olarak görülür.
@@ -63,9 +92,29 @@ Partinin adı zaman içinde şu şekilde değişti:
 
 **1931**'de toplanan parti kurultayında **cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik ve inkılapçılık** ilkeleri parti programına alındı. Partinin amblemindeki **altı ok** bu altı ilkeyi simgeler. Bu ilkeler **1937**'de **anayasaya** girerek devletin temel nitelikleri hâline geldi.
 
+:::ornek Örnek 2 — Öncüllü
+Halk Fırkası ve Cumhuriyet Halk Partisi ile ilgili aşağıdaki ifadelerden hangileri doğrudur?
+
+I. Partinin dayandığı örgüt, Millî Mücadele döneminde kurulan Müdafaa-i Hukuk cemiyetleridir.
+
+II. Altı ilke, 1931 kurultayında doğrudan anayasaya alınmıştır.
+
+III. 1935'te dildeki sadeleşme çalışmaları doğrultusunda adında "fırka" yerine "parti" kelimesi kullanılmaya başlanmıştır.
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I ve III
+---
+Çözüm: Doğru cevap **E**. I doğrudur; Halk Fırkası Millî Mücadele'nin örgütlenmesini devralmıştır. III doğrudur; parti 1935'te "Cumhuriyet Halk Partisi" adını almıştır. II yanlıştır: Altı ilke 1931'de **parti programına**, 1937'de ise **anayasaya** girmiştir. II'yi içeren B, C ve D yanlış; A ise III'ü dışarıda bırakır.
+:::
+
 :::dikkat Sık yapılan hata
 Altı ilkenin önce **parti programına (1931)**, sonra **anayasaya (1937)** girdiğini karıştırmayın. Ayrıca "Halk Fırkası" bir muhalefet partisi değildir; Mustafa Kemal'in kurduğu ve iktidarda olan partidir. Cumhuriyet döneminin ilk muhalefet partisi **Terakkiperver Cumhuriyet Fırkası**dır.
 :::
+
+**Sınav ipucu:** Altı ilkenin 1931'de parti programına, 1937'de anayasaya girdiğini; Halk Fırkası'nın iktidar partisi olduğunu unutmayın.
 
 ## 4. Birinci Deneme: Terakkiperver Cumhuriyet Fırkası (1924–1925)
 
@@ -102,7 +151,7 @@ Son madde, kurucuların niyeti ne olursa olsun, inkılaplardan hoşnut olmayan �
 
 TCF'nin kuruluşundan yalnızca birkaç ay sonra Doğu Anadolu'da **Şeyh Said İsyanı** çıktı (bir sonraki bölüm). Hükûmet, isyan çıkaranların TCF'nin programındaki dinî ifadeleri kullandığını ve partinin bazı yerel örgütlerinin isyancılarla ilişkili olduğunu öne sürdü. Bunun üzerine **Takrir-i Sükûn Kanunu**'na dayanılarak TCF **Haziran 1925**'te **kapatıldı**. Böylece çok partili hayata geçiş denemelerinin ilki yaklaşık yedi ay sürebildi.
 
-:::ornek Örnek 1 — Metin yorumlama
+:::ornek Örnek 3 — Metin yorumlama
 "Fırka, efkâr ve itikadat-ı diniyyeye hürmetkârdır."
 (Terakkiperver Cumhuriyet Fırkası programından; sadeleştirilmiş anlamı: "Parti, dinî düşünce ve inançlara saygılıdır.")
 
@@ -116,6 +165,8 @@ E) Partinin dış politikada etkili olmasını sağlamıştır.
 ---
 Madde kendi başına bir suç ya da isyan çağrısı değildir; ancak inkılaplardan hoşnut olmayan çevreler bu ifadeyi kendi amaçlarına uygun gördü ve partiye yakınlaştı. Şeyh Said İsyanı'ndan sonra parti, bu bağlantılar gerekçesiyle kapatıldı. TCF hiç seçime girmediği için iktidara gelmemiştir (A); başka bir partiyle birleşmemiştir (C); halifelik yeniden kurulmamıştır (D); E'nin metinle ilgisi yoktur. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** TCF sorularında kurucuların Millî Mücadele komutanları olduğu, programın liberal ekonomi ve dinî inançlara saygı maddesi içerdiği ve Şeyh Said İsyanı sonrası kapatıldığı birlikte sorulur.
 
 ## 5. Cumhuriyete Yönelik İlk Büyük Tehdit: Şeyh Said İsyanı (1925)
 
@@ -143,7 +194,7 @@ Madde kendi başına bir suç ya da isyan çağrısı değildir; ancak inkılapl
 
 İsyanın Musul sorununun Milletler Cemiyeti'nde görüşüldüğü bir döneme denk gelmesi dikkat çekicidir. Bu durum, isyanın **İngiltere'nin çıkarlarına hizmet ettiği** ve dış bağlantılarının bulunabileceği yorumlarına yol açmıştır. Türkiye, iç güvenliğini sağlamakla uğraşırken Musul konusunda güçlü bir pazarlık gücü gösteremedi; Musul 1926'da Irak'a bırakıldı.
 
-:::ornek Örnek 2 — Neden-sonuç
+:::ornek Örnek 4 — Neden-sonuç
 Aşağıdaki tabloda 1925 yılında yaşanan bir olayın sonuçları verilmiştir:
 
 | Sonuç |
@@ -164,6 +215,8 @@ E) Halifeliğin kaldırılması
 Takrir-i Sükûn Kanunu, isyan sırasında **4 Mart 1925**'te çıkarılmıştır; TCF'nin kapatılması ve Musul üzerindeki olumsuz etki de doğrudan bu isyanın sonuçlarıdır. Menemen Olayı (A) 1930'da, İzmir Suikast Girişimi (B) 1926'da yaşanmıştır. SCF'nin kurulması (D) 1930'dadır. Halifeliğin kaldırılması (E) isyanın gerekçelerinden biri olarak kullanılmıştır, ancak bu sonuçların doğrudan nedeni değildir. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Şeyh Said İsyanı'nın sonuçlarını (Takrir-i Sükûn Kanunu, TCF'nin kapatılması, Musul meselesine etkisi) tek bir neden-sonuç zinciri olarak ezberleyin.
+
 ## 6. İzmir Suikast Girişimi (1926)
 
 **Haziran 1926**'da, Atatürk'ün İzmir'e yapacağı ziyaret sırasında ona suikast düzenlenmesi planlandı. Plan, suikastçılardan birinin durumu yetkililere bildirmesiyle **önceden ortaya çıkarıldı** ve suikastçılar yakalandı. Atatürk'ün İzmir'e gelişi, programdaki bir gecikme nedeniyle de planlanan zamandan farklı olmuştu.
@@ -172,6 +225,17 @@ Olayla ilgili yargılamalar **İstiklal Mahkemesi**nde yapıldı. Suikast planı
 
 İzmir Suikast Girişimi şunları göstermiştir:
 
+:::ornek Örnek 5 — Olumsuz kök
+1926 İzmir Suikast Girişimi ile ilgili aşağıdaki yargılardan hangisine **ulaşılamaz**?
+A) Cumhuriyete ve inkılaplara karşı direnç Şeyh Said İsyanı'ndan sonra da sürmüştür.
+B) Rejim karşıtları inkılapların önderini ortadan kaldırmayı amaçlamıştır.
+C) Atatürk saldırıda yaralanmış ve bir süre görevinden uzak kalmıştır.
+D) Olayla ilgili yargılamalar İstiklal Mahkemesinde yapılmıştır.
+E) Olay, muhalefetin bir süre daha örgütlenememesine yol açmıştır.
+---
+Çözüm: Doğru cevap **C**. Suikast planı, suikastçılardan birinin yetkililere bilgi vermesiyle **önceden ortaya çıkarılmış**; Atatürk'e herhangi bir saldırı gerçekleşmemiştir. A, B ve E olayın gösterdiği sonuçlardır; D ise yargılamaların yapıldığı mahkemeyi doğru belirtir. Olumsuz köklü sorularda metinde hiç geçmeyen ya da olaya aykırı bir olgu içeren seçenek aranır.
+:::
+
 - Cumhuriyete ve inkılaplara karşı direnç, Şeyh Said İsyanı'nın bastırılmasıyla **bitmemişti**.
 - Rejim karşıtları, inkılapların önderini ortadan kaldırarak yeniliklerin önünü kesmeyi amaçlıyordu.
 - Devlet, rejimi korumak için kararlı bir tutum aldı; bu süreç, muhalefetin bir süre daha örgütlenememesine yol açtı.
@@ -179,6 +243,8 @@ Olayla ilgili yargılamalar **İstiklal Mahkemesi**nde yapıldı. Suikast planı
 :::dikkat Sık yapılan hata
 İzmir Suikast Girişimi'nde Atatürk'e **saldırı gerçekleşmemiştir**; plan önceden ortaya çıkarılmıştır. Bu nedenle sorularda "Atatürk İzmir'de yaralandı" gibi ifadeler yanlıştır. Ayrıca olay **1926**'dadır; 1925 (Şeyh Said) ile 1930 (Menemen) arasında yer alır.
 :::
+
+**Sınav ipucu:** İzmir Suikast Girişimi'nde saldırının gerçekleşmediğini ve olayın 1925 ile 1930 arasında yer aldığını hatırlayın.
 
 ## 7. İkinci Deneme: Serbest Cumhuriyet Fırkası (1930)
 
@@ -208,7 +274,7 @@ Ali Fethi Bey, Atatürk'ün parti genel başkanı olduğu Cumhuriyet Halk Fırka
 
 Aynı dönemde bazı küçük partiler de kurulmaya çalışıldı; ancak bunlar etkili olamadan kısa sürede kapandı.
 
-:::ornek Örnek 3 — Bilgi kartı eşleştirme
+:::ornek Örnek 6 — Bilgi kartı eşleştirme
 Bir öğrencinin hazırladığı bilgi kartında şu notlar yer almaktadır:
 
 - Kurucusu, Atatürk'ün yakın arkadaşı ve Paris Büyükelçisi olarak görev yapmış bir devlet adamıdır.
@@ -227,6 +293,8 @@ E) Millî Kalkınma Partisi
 Paris Büyükelçisi Ali Fethi (Okyar), 1929 bunalımının ardından **1930**'da SCF'yi kurmuş, İzmir gezisinde coşkuyla karşılanmış ve partiyi **kendisi feshetmiştir**. TCF (B), hükûmet kararıyla kapatılmıştır ve bunalımdan önce kurulmuştur. Halk Fırkası (A) Mustafa Kemal'in kurduğu iktidar partisidir. DP (D) ve MKP (E) Atatürk'ten sonraki döneme aittir. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** SCF'nin 1929 bunalımı ortamında, Mustafa Kemal'in isteğiyle Ali Fethi (Okyar) tarafından kurulduğunu ve kısa sürede kendini feshettiğini bilin.
+
 ## 8. Menemen Olayı (23 Aralık 1930)
 
 SCF'nin kapanmasından yaklaşık bir ay sonra, **23 Aralık 1930**'da İzmir'in **Menemen** ilçesinde Derviş Mehmet adlı birinin önderliğindeki küçük bir grup, şeriat düzeninin geri getirilmesini isteyerek halkı ayaklanmaya çağırdı. Olayı yatıştırmak için gelen yedek subay öğretmen **Mustafa Fehmi Kubilay**, isyancılar tarafından **şehit edildi**. Olaylar sırasında bekçi Hasan ve bekçi Şevki de hayatını kaybetti.
@@ -241,7 +309,7 @@ Olayın en düşündürücü yanı, çevrede toplanan halkın bir bölümünün 
 - **Halkevleri (1932)** açıldı. Halkevleri; kütüphaneleri, kursları, tiyatro ve konferans faaliyetleriyle inkılapları ve çağdaş kültürü halka ulaştırmayı amaçladı. Daha sonra küçük yerleşim yerlerinde **Halkodaları** da açıldı.
 - Kubilay, Cumhuriyete ve inkılaplara bağlılığın simgesi hâline geldi. Her yıl **23 Aralık**'ta Menemen'deki Kubilay Anıtı'nda anma törenleri yapılır.
 
-:::ornek Örnek 4 — Görsel yorumlama
+:::ornek Örnek 7 — Görsel yorumlama
 Bir tarih dergisinde, 1930'ların başında bir Halkevinde çekilmiş bir fotoğrafın açıklaması şöyledir: "Okuma yazma kursuna katılan köylüler, kütüphanede gazete okuyan gençler ve sahnede bir tiyatro oyununu prova eden öğrenciler."
 
 Bu fotoğraftaki faaliyetler, Halkevlerinin kuruluşunun aşağıdaki amaçlarından hangisini doğrudan yansıtır?
@@ -254,6 +322,8 @@ E) Ordunun ihtiyaçlarını karşılamak
 ---
 Kurslar, kütüphane ve tiyatro gibi faaliyetler, halkın eğitim ve kültür düzeyini yükseltmeye ve inkılapları benimsetmeye yöneliktir. Halkevleri, Menemen Olayı'nın gösterdiği "inkılapların halka yeterince ulaşmadığı" sorununa bir cevap olarak açılmıştır. Fotoğrafta ekonomi, dış politika ya da ordu ile ilgili bir unsur yoktur (A, D, E); Halkevleri bir siyasi parti değildir (B). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Menemen Olayı'nı irtica kavramıyla ve sonrasında inkılapları halka benimsetmek için açılan Halkevleri ile ilişkilendirin.
 
 ## 9. Çok Partili Hayat Denemeleri Neden Başarısız Oldu?
 
@@ -278,7 +348,7 @@ Bu denemelerin başarısız olması, Atatürk'ün demokrasiden vazgeçtiği anla
 | Sona eriş | Hükûmet kararıyla kapatıldı (Haziran 1925) | Kurucusu kapattı (17 Kasım 1930) |
 | Ortak nokta | Rejim karşıtlarının etrafında toplanması, kısa ömürlü olması | Aynı |
 
-:::ornek Örnek 5 — Karşılaştırma
+:::ornek Örnek 8 — Karşılaştırma
 Terakkiperver Cumhuriyet Fırkası ve Serbest Cumhuriyet Fırkası ile ilgili,
 
 I. Her ikisi de liberal ekonomiyi savunmuştur.
@@ -297,6 +367,8 @@ E) II, III ve IV
 I doğrudur: İki parti de ekonomide liberal görüşü savunmuştur. III doğrudur: İki partinin de kısa ömürlü olmasının ortak nedeni, rejim karşıtlarının bu partileri kullanmak istemesidir. II yanlıştır: TCF hükûmet kararıyla kapatılmış, SCF ise kurucusu tarafından feshedilmiştir; ikisi de mahkeme kararıyla kapatılmamıştır. IV yanlıştır: Yalnızca SCF Atatürk'ün isteğiyle kurulmuştur. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** İki muhalefet partisini karşılaştıran sorularda ortak yönleri (liberal ekonomi, kısa ömür, rejim karşıtlarının partiye sığınması) ve farkları (kuruluş nedeni, kapanış biçimi) ayrı ayrı listeleyin.
+
 ## 10. Kadınlara Siyasi Hakların Verilmesi
 
 Demokratikleşme yalnızca parti sayısıyla ölçülmez; seçme ve seçilme hakkının toplumun tamamına tanınması da demokrasinin vazgeçilmez şartıdır. Atatürk, kadınların toplumsal hayatın her alanında erkeklerle eşit haklara sahip olması gerektiğini savunuyordu. 1926'da kabul edilen **Türk Medeni Kanunu** kadınlara sosyal ve hukuki alanda eşitlik getirmişti; siyasi haklar ise aşamalı olarak tanındı:
@@ -310,7 +382,7 @@ Demokratikleşme yalnızca parti sayısıyla ölçülmez; seçme ve seçilme hak
 
 Türkiye, kadınlara milletvekili seçme ve seçilme hakkını birçok Avrupa ülkesinden **daha önce** tanımıştır. Bu durum, Cumhuriyetin eşitlik ve millî egemenlik anlayışının somut bir sonucudur: Egemenlik milletin tamamına aitse, milletin yarısını oluşturan kadınların bu egemenliğin kullanılmasına katılması gerekir.
 
-:::ornek Örnek 6 — Kavram ilişkilendirme
+:::ornek Örnek 9 — Kavram ilişkilendirme
 "Milletvekili seçimlerinde yalnızca erkeklerin oy kullanabildiği bir ülkede, egemenliğin gerçek sahibi milletin ancak bir bölümüdür."
 
 Bu düşünceden hareketle, 1934'te kadınlara milletvekili seçme ve seçilme hakkının verilmesi en çok hangi kavramın güçlenmesine katkı sağlamıştır?
@@ -323,6 +395,8 @@ E) Ümmetçilik
 ---
 Metne göre oy hakkının yalnızca erkeklere ait olması, egemenliğin milletin tamamına ait olmasını engellemektedir. Kadınlara siyasi hakların verilmesiyle egemenliği kullanan kitle milletin tamamını kapsayacak şekilde genişlemiş, **millî egemenlik** güçlenmiştir. Devletçilik (B) ekonomik bir ilkedir; saltanat (C) ve ümmetçilik (E) millî egemenliğe aykırı kavramlardır; kapitülasyon (D) ekonomik ayrıcalıktır. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Kadınların siyasi haklarını "Be-Mu-Mi" sırasıyla (1930 belediye, 1933 muhtarlık, 1934 milletvekilliği) ve millî egemenlik kavramıyla birlikte düşünün.
 
 ## 11. Atatürk'ten Sonra Çok Partili Hayata Kesin Geçiş (1945–1950)
 
@@ -343,11 +417,29 @@ Atatürk döneminde başarıya ulaşamayan çok partili hayat, II. Dünya Savaş
 6. **1950 Seçim Kanunu:** Seçimlerin **gizli oy, açık sayım** ilkesiyle ve **yargı denetiminde** yapılması kabul edildi.
 7. **14 Mayıs 1950 seçimleri:** Demokrat Parti büyük çoğunlukla kazandı. Türkiye'de **iktidar ilk kez seçim yoluyla, barışçı biçimde el değiştirdi**. **Celal Bayar** cumhurbaşkanı, **Adnan Menderes** başbakan oldu.
 
+:::ornek Örnek 10 — Tablo yorumu
+Bir öğrencinin hazırladığı karşılaştırma tablosu aşağıdadır:
+
+| Seçim | Oy verme | Oyların sayımı | Denetim |
+|---|---|---|---|
+| 1946 | Açık | Gizli | Sonuçlar denetlenemedi |
+| 1950 | Gizli | Açık | Yargı denetiminde |
+
+Bu tabloya dayanarak aşağıdaki yargılardan hangisine ulaşılabilir?
+A) 1946 seçimlerinde seçmen, milletvekilini ikinci seçmenler aracılığıyla seçmiştir.
+B) 1950 seçimlerine yalnızca tek bir parti katılmıştır.
+C) İki seçimde de seçmenin baskı altında kalma ihtimali aynı düzeydedir.
+D) 1950'de seçmenin oyunu çekinmeden kullanabilmesi ve sonuçların denetlenebilmesi güvence altına alınmıştır.
+E) 1946 seçimlerinin sonuçları yargı kararıyla iptal edilmiştir.
+---
+Çözüm: Doğru cevap **D**. Gizli oy, seçmenin kimseden çekinmeden tercihini yapmasını; açık sayım ve yargı denetimi ise sonucun herkesçe denetlenebilmesini sağlar. Bu yüzden 1950 yöntemi demokratik ilkelere uygundur. A yanlıştır; 1946 seçimleri ilk kez tek dereceli yapılmıştır ve tabloda bu konuda bilgi yoktur. B ve E tabloda dayanağı olmayan, gerçeğe de aykırı yargılardır. C, açık oy ile gizli oy arasındaki farkı yok sayar.
+:::
+
 :::dikkat Sık yapılan hata
 1946 ve 1950 seçimlerinin yöntemlerini karıştırmayın. **1946: açık oy – gizli sayım** (eleştirilen yöntem). **1950: gizli oy – açık sayım** (demokratik yöntem). Akılda tutmak için şunu düşünün: Demokratik seçimde **oy gizli** olmalıdır ki seçmen kimseden çekinmesin; **sayım açık** olmalıdır ki herkes sonucu denetleyebilsin.
 :::
 
-:::ornek Örnek 7 — Kronoloji
+:::ornek Örnek 11 — Kronoloji
 Aşağıdaki gelişmeler oluş sırasına göre dizildiğinde hangisi **üçüncü** sırada yer alır?
 
 A) Menemen Olayı
@@ -358,6 +450,8 @@ E) Şeyh Said İsyanı
 ---
 Doğru sıralama: TCF'nin kurulması (**Kasım 1924**) → Şeyh Said İsyanı (**1925**) → İzmir Suikast Girişimi (**1926**) → Menemen Olayı (**Aralık 1930**) → Demokrat Parti (**1946**). Üçüncü sırada İzmir Suikast Girişimi vardır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** 1946 ve 1950 seçimlerinin yöntemlerini (açık oy-gizli sayım / gizli oy-açık sayım) ve iktidarın ilk kez seçimle el değiştirdiği tarihi (14 Mayıs 1950) karıştırmayın.
 
 ## 12. Özet Tablo
 
@@ -381,6 +475,8 @@ Doğru sıralama: TCF'nin kurulması (**Kasım 1924**) → Şeyh Said İsyanı (
 **İki deneme, iki son:** TCF (1924) → Şeyh Said → **kapatıldı**; SCF (1930) → rejim karşıtları → **kendini kapattı**. İkisinin de ortak sorunu: **inkılaplar yeniydi, rejim karşıtları partileri kullandı.** Menemen'in dersi: inkılapları halka anlatmak gerek → **Halkevleri (1932)**. Seçimlerde formül: **oy gizli, sayım açık = demokrasi (1950).**
 :::
 
+**Sınav ipucu:** Özet tabloyu bir zaman şeridine dönüştürerek tekrar edin; olaylar arasındaki neden-sonuç bağlantıları kronolojiyi akılda tutmayı kolaylaştırır.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -400,6 +496,8 @@ Doğru sıralama: TCF'nin kurulması (**Kasım 1924**) → Şeyh Said İsyanı (
 ### Çalışma önerisi
 
 Bu üniteyi bir **zaman şeridi** üzerinde çalışın: Şeridin üstüne partileri (TCF, SCF, MKP, DP), altına Cumhuriyete yönelik tehditleri (Şeyh Said, İzmir, Menemen) yazın. Böylece her muhalefet denemesinin hangi tehditle sonuçlandığını bir bakışta görürsünüz. Ardından uygulamadaki hap bilgi kartlarıyla tekrar yapın ve her sorunun çözümünde "bu bilgi metnin neresinde yazıyor?" diye kendinize sorun.
+
+**Sınav ipucu:** LGS tarzı sorularda bilgiyi doğrudan değil metin, görsel veya tablo üzerinden sorulduğunu unutmayın; önce verilen kaynağı okuyup sonra seçenekleri değerlendirin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB 8. sınıf T.C. İnkılap Tarihi ve Atatürkçülük dersi öğretim programının "Demokratikleşme Çabaları" ünitesi kazanımları ve alandaki genel kabul görmüş akademik bilgiler esas alınarak özgün olarak hazırlanmıştır. Bazı ayrıntılar (ör. TCF'nin kapatıldığı gün, seçim sonuçlarına ilişkin sayılar) kaynaklara göre küçük farklılıklar gösterebileceğinden ay ve yıl düzeyinde verilmiştir. LGS'de hangi ünitelerden soru sorulacağı her yıl MEB'in açıkladığı kapsamla belirlenir.

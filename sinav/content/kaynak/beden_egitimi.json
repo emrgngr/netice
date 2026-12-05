@@ -1,0 +1,2382 @@
+{
+ "id": "beden_egitimi",
+ "name": "Beden Eğitimi ve Spor",
+ "color": "0xFF0369A1",
+ "topics": [
+  {
+   "id": "bes_anatomi_fizyoloji",
+   "title": "Hareket Anatomisi ve Egzersiz Fizyolojisi",
+   "minutes": 9,
+   "summary": [
+    [
+     "İskelet sistemi",
+     "Yetişkin iskeleti genel kabulle 206 kemikten oluşur ve eksen (aksiyal) ile üye (apendiküler) iskelet olarak ikiye ayrılır. Kemikler biçimlerine göre uzun, kısa, yassı, düzensiz ve sesamoid (patella gibi) olarak sınıflandırılır. Kemik; destek, koruma, hareket için kaldıraç, kan yapımı ve mineral (kalsiyum, fosfor) deposu işlevlerini üstlenir; düzenli yük bindiren egzersiz kemik mineral yoğunluğunu artırır."
+    ],
+    [
+     "Eklemler ve hareket düzlemleri",
+     "Eklemler hareket miktarına göre oynamaz (sinartroz, kafatası dikişleri), yarı oynar (amfiartroz, omurlar arası ve simfizis pubis) ve oynar (diartroz, sinovyal) eklemlerdir. Sinovyal eklemler; küresel (omuz, kalça), menteşe (dirsek, parmak arası), silindirik/pivot (atlas-aksis, proksimal radioulnar), elipsoid (bilek), eyer (başparmak karpometakarpal) ve düz (karpal kemikler arası) tiplerdir. Sagital düzlemde fleksiyon-ekstansiyon, frontal düzlemde abdüksiyon-addüksiyon, transvers düzlemde rotasyon yapılır."
+    ],
+    [
+     "Kas dokusu ve kasılma",
+     "Kas dokusu iskelet (çizgili, istemli), düz (istemsiz) ve kalp kası olarak üçe ayrılır. İskelet kasında kasılma kayan filamentler kuramıyla açıklanır: sinir uyarısı asetilkolin salınımıyla kas zarına geçer, sarkoplazmik retikulumdan salınan Ca²⁺ troponine bağlanır, tropomiyozin yer değiştirir ve miyozin başları aktine bağlanarak çapraz köprü kurar. Çapraz köprünün ayrılması için ATP gerekir."
+    ],
+    [
+     "Kas lifi tipleri ve motor ünite",
+     "Tip I (yavaş kasılan, oksidatif) lifler mitokondri, miyoglobin ve kılcal damardan zengindir, yorgunluğa dirençlidir. Tip IIa hızlı oksidatif-glikolitik, Tip IIx hızlı glikolitik ve en çabuk yorulan liflerdir. Motor ünite bir motor nöron ve onun uyardığı liflerin bütünüdür; tek bir ünite ya hep ya hiç kuralıyla kasılır, kuvvet artırımı küçükten büyüğe sırayla ünite katılımı (büyüklük ilkesi) ve uyarı sıklığıyla sağlanır."
+    ],
+    [
+     "Kasılma tipleri ve kas görevleri",
+     "İzometrik kasılmada kas boyu değişmez; izotonik kasılma konsantrik (kısalarak) ve eksantrik (uzayarak) olabilir; izokinetik kasılma sabit açısal hızda özel aletle yapılır. Eksantrik kasılma en yüksek kuvveti üretir ve gecikmiş kas ağrısıyla en çok ilişkilendirilen tiptir. Hareketi asıl yapan agonist, karşıt yönde çalışan antagonist, yardım eden sinerjist, eklemi sabitleyen stabilizatör kastır."
+    ],
+    [
+     "Kaldıraç sistemleri",
+     "Birinci sınıf kaldıraçta destek noktası ortadadır (başın öne-arkaya dengelenmesi, dirseğin triseps ile ekstansiyonu). İkinci sınıfta yük ortadadır (parmak ucunda yükselme) ve kuvvet avantajı sağlar. Üçüncü sınıfta kuvvet ortadadır (biseps ile dirsek fleksiyonu); vücutta en yaygın kaldıraçtır, kuvvetten kaybettirir ama hız ve hareket genişliği kazandırır."
+    ],
+    [
+     "Enerji sistemleri",
+     "ATP-PC (fosfojen) sistemi en hızlı enerji kaynağıdır ve yaklaşık ilk 10 saniyelik maksimal eforda baskındır. Anaerobik glikoliz (laktik sistem) yaklaşık 10 saniye ile 2 dakika arası yüksek şiddetli eforları besler. Aerobik (oksidatif) sistem yaklaşık 2-3 dakikadan uzun süren eforlarda baskındır, karbonhidrat ve yağı (gerektiğinde proteini) mitokondride oksijenle yakar. Üç sistem her zaman birlikte çalışır; süre ve şiddet hangisinin baskın olduğunu belirler."
+    ],
+    [
+     "Kalp-dolaşım uyumları",
+     "Kalp debisi = kalp atım sayısı × atım hacmidir. Dayanıklılık antrenmanı istirahat nabzını düşürür (sporcu bradikardisi), atım hacmini, maksimal kalp debisini, kan/plazma hacmini, kılcallaşmayı ve maksimal oksijen tüketimini (VO₂maks) artırır; maksimal kalp atım sayısı belirgin değişmez. Dayanıklılık sporcusunda sol ventrikül boşluğu genişler, kuvvet sporcusunda duvar kalınlaşması öne çıkar."
+    ],
+    [
+     "Solunum ve egzersiz",
+     "Dakika ventilasyonu = solunum sayısı × soluk hacmidir. Egzersizde ventilasyon önce soluk hacmindeki, yüksek şiddette solunum sayısındaki artışla yükselir. Antrenmanlı kişide aynı submaksimal yükte ventilasyon ve nabız daha düşüktür. Egzersiz sonrası fazla oksijen tüketimi (EPOC, eski adıyla oksijen borcu) fosfojenlerin yenilenmesi, laktatın uzaklaştırılması ve vücut ısısının normale dönmesi için harcanır."
+    ]
+   ],
+   "mustKnow": [
+    "Sagital düzlem: fleksiyon-ekstansiyon; frontal düzlem: abdüksiyon-addüksiyon; transvers düzlem: rotasyon.",
+    "Omuz ve kalça küresel, dirsek menteşe, bilek elipsoid, başparmak tabanı eyer, atlas-aksis silindirik eklemdir.",
+    "Kasılmada Ca²⁺ troponine bağlanır; çapraz köprünün ayrılması ve iyon pompaları için ATP gerekir.",
+    "Tip I lif: yavaş, oksidatif, yorgunluğa dirençli; Tip IIx: hızlı, glikolitik, çabuk yorulan.",
+    "Eksantrik kasılma en yüksek kuvveti üretir ve gecikmiş kas ağrısına en çok yol açar.",
+    "Vücutta en yaygın kaldıraç üçüncü sınıftır; hız ve hareket genişliği kazandırır.",
+    "ATP-PC yaklaşık 0-10 sn, anaerobik glikoliz yaklaşık 10 sn-2 dk, aerobik sistem 2-3 dakikadan uzun eforlarda baskındır.",
+    "Kalp debisi = nabız × atım hacmi; tahmini maksimal nabız ≈ 220 − yaş.",
+    "Dayanıklılık antrenmanı istirahat nabzını düşürür, atım hacmini ve VO₂maks'ı artırır.",
+    "Kuvvet antrenmanının ilk haftalarındaki kazanımlar daha çok sinirsel uyumla, sonrakiler hipertrofiyle açıklanır."
+   ],
+   "haps": [
+    {
+     "f": "Sagital düzlemde hangi hareketler yapılır?",
+     "b": "Fleksiyon ve ekstansiyon (frontal eksen etrafında). Örnek: şınavda dirsek bükme, squatta diz bükme.",
+     "hot": true
+    },
+    {
+     "f": "Üç enerji sistemi ve baskın süreleri?",
+     "b": "ATP-PC ≈ ilk 10 sn; anaerobik glikoliz ≈ 10 sn-2 dk; aerobik sistem ≈ 2-3 dk sonrası. Hepsi birlikte çalışır, baskınlık değişir.",
+     "hot": true
+    },
+    {
+     "f": "Kalp debisi formülü?",
+     "b": "Q = Kalp atım sayısı × Atım hacmi. Örnek: 70 atım/dk × 70 mL = 4,9 L/dk."
+    },
+    {
+     "f": "Biseps ile dirsek fleksiyonu hangi sınıf kaldıraçtır?",
+     "b": "Üçüncü sınıf: kuvvet (biseps yapışma yeri) destek (dirsek) ile yük (el) arasındadır."
+    },
+    {
+     "f": "Kas iğciği ile Golgi tendon organı farkı?",
+     "b": "Kas iğciği boy değişimini algılar, germe refleksiyle kasılma doğurur. Golgi tendon organı gerimi algılar, aynı kasta gevşemeye (otojenik inhibisyon) yol açar."
+    },
+    {
+     "f": "Ya hep ya hiç kuralı neyi anlatır?",
+     "b": "Eşik üstü uyarılan motor ünitenin tüm lifleri tam kasılır; kuvvet, katılan ünite sayısı ve uyarı sıklığıyla ayarlanır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir öğrencinin ayakta dururken kolunu yana doğru omuz hizasına kaldırması hangi düzlemde ve hangi hareket türünde gerçekleşir?",
+     "o": [
+      "Frontal düzlemde abdüksiyon",
+      "Sagital düzlemde fleksiyon",
+      "Transvers düzlemde iç rotasyon",
+      "Frontal düzlemde addüksiyon",
+      "Sagital düzlemde hiperekstansiyon"
+     ],
+     "a": 0,
+     "e": "Kolun yana açılarak vücut orta hattından uzaklaşması abdüksiyondur ve bu hareket vücudu ön-arka olarak ikiye ayıran frontal düzlemde, sagital eksen etrafında yapılır. Fleksiyon ve hiperekstansiyon sagital düzlemde öne-arkaya hareketlerdir; addüksiyon orta hatta yaklaşmadır; rotasyon transvers düzlemde gerçekleşir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki eklem-tip eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Başparmak karpometakarpal eklemi – eyer eklem",
+      "Diz eklemi – küresel eklem",
+      "Radiokarpal (el bileği) eklemi – elipsoid eklem",
+      "Kalça eklemi – küresel eklem",
+      "Atlas-aksis eklemi – silindirik (pivot) eklem"
+     ],
+     "a": 1,
+     "e": "Diz eklemi küresel değildir; temelde menteşe (bazı kaynaklarda modifiye menteşe/bikondiler) tipte bir eklemdir ve hareketi büyük ölçüde fleksiyon-ekstansiyonla sınırlıdır. Kalça küresel, atlas-aksis silindirik, başparmak tabanı eyer, el bileği elipsoid eklem olarak doğru eşleştirilmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Kas kasılmasında sarkoplazmik retikulumdan salınan kalsiyum iyonlarının temel görevi aşağıdakilerden hangisidir?",
+     "o": [
+      "Miyozin başlarına bağlanarak ATP'yi doğrudan sentezlemesi",
+      "Asetilkolini sinaptik aralıkta parçalaması",
+      "Troponine bağlanarak tropomiyozinin aktin üzerindeki bağlanma bölgelerini açığa çıkarması",
+      "Aktin filamentlerini Z çizgisinden ayırması",
+      "Kas lifinin dinlenim zar potansiyelini oluşturması"
+     ],
+     "a": 2,
+     "e": "Ca²⁺ troponine bağlanır; troponin-tropomiyozin kompleksinin biçim değiştirmesiyle aktin üzerindeki miyozin bağlanma bölgeleri açılır ve çapraz köprü kurulur. ATP'yi kalsiyum sentezlemez; asetilkolini asetilkolinesteraz parçalar; Z çizgisi yapısı bozulmaz; dinlenim zar potansiyeli Na⁺/K⁺ dağılımıyla ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Maraton koşucularının bacak kaslarında oranı yüksek bulunması beklenen kas lifi tipinin özelliklerinden hangisi doğrudur?",
+     "o": [
+      "Büyük motor nöronlarca uyarılır ve ilk olarak en yüksek kuvvette devreye girer.",
+      "Kısa sürede çok yüksek güç üretip çabuk yorulur.",
+      "Glikolitik enzim etkinliği en yüksek lif tipidir.",
+      "Mitokondri ve miyoglobin içeriği yüksektir, yorgunluğa dayanıklıdır.",
+      "Kasılma hızı en yüksek, kılcal damar yoğunluğu en düşüktür."
+     ],
+     "a": 3,
+     "e": "Dayanıklılık sporcularında Tip I (yavaş kasılan, oksidatif) lif oranı yüksektir; bu lifler mitokondri, miyoglobin ve kılcal damardan zengindir ve yorgunluğa dirençlidir. Glikolitik etkinliği en yüksek, en hızlı, kılcalı az, büyük motor nöronlu ve çabuk yorulan lifler Tip IIx'tir.",
+     "l": 1
+    },
+    {
+     "q": "Merdivenden inerken quadriceps femoris kasının dizin bükülmesini frenleyerek uzaması sırasında yaptığı kasılma türü hangisidir?",
+     "o": [
+      "Konsantrik kasılma",
+      "İzometrik kasılma",
+      "İzokinetik kasılma",
+      "Tetanik olmayan refleks kasılma",
+      "Eksantrik kasılma"
+     ],
+     "a": 4,
+     "e": "Kasın kuvvet üretirken uzaması eksantrik kasılmadır; merdiven inerken quadriceps diz fleksiyonunu kontrol ederek uzar. Konsantrikte kas kısalır (merdiven çıkarken), izometrikte boy sabittir, izokinetik sabit hızda özel aletle yapılır; son seçenek tanımlı bir kasılma türü değildir.",
+     "l": 1
+    },
+    {
+     "q": "Parmak ucunda yükselme (topuk kaldırma) hareketinde ayak bileği-ayak sisteminin oluşturduğu kaldıraç sınıfı ve temel mekanik avantajı hangisidir?",
+     "o": [
+      "İkinci sınıf; kuvvet kazancı sağlar.",
+      "İkinci sınıf; hız kazancı sağlar, kuvvetten kaybettirir.",
+      "Üçüncü sınıf; kuvvet kazancı sağlar.",
+      "Birinci sınıf; yalnızca denge sağlar.",
+      "Üçüncü sınıf; hız ve hareket genişliği kazandırır."
+     ],
+     "a": 0,
+     "e": "Topuk kaldırmada destek noktası parmak uçları (metatarsofalangeal bölge), yük vücut ağırlığının iletildiği ayak bileği, kuvvet ise Aşil tendonunun topuğa yapışma yeridir; yük ortada olduğu için ikinci sınıf kaldıraçtır. İkinci sınıfta kuvvet kolu yük kolundan uzun olduğundan kuvvet avantajı vardır. Hız ve hareket genişliği kazandıran üçüncü sınıf kaldıraçtır.",
+     "l": 2
+    },
+    {
+     "q": "Bir sporcunun istirahat kalp atım sayısı 60 atım/dk, atım hacmi 80 mL'dir. Bu sporcunun istirahat kalp debisi kaç L/dk'dır?",
+     "o": [
+      "1,4",
+      "4,8",
+      "3,6",
+      "6,0",
+      "8,0"
+     ],
+     "a": 1,
+     "e": "Kalp debisi = kalp atım sayısı × atım hacmi = 60 × 80 mL = 4800 mL/dk = 4,8 L/dk. 1,4 değeri toplamın (140) yanlış yorumu, 6,0 ve 8,0 ise birim dönüştürme hatasıyla elde edilir; 3,6 hiçbir doğru işlemle bulunmaz.",
+     "l": 1
+    },
+    {
+     "q": "40 yaşındaki bir yetişkinin istirahat nabzı 70 atım/dk'dır. Karvonen yöntemiyle %60 şiddet için hedef nabız kaç atım/dk olur? (Maksimal nabız 220 − yaş formülüyle tahmin edilecektir.)",
+     "o": [
+      "142",
+      "150",
+      "136",
+      "108",
+      "120"
+     ],
+     "a": 2,
+     "e": "Maksimal nabız = 220 − 40 = 180. Nabız rezervi = 180 − 70 = 110. Hedef nabız = 110 × 0,60 + 70 = 66 + 70 = 136 atım/dk. 108, maksimal nabzın %60'ı (yüzde yöntemi) ile; diğer değerler hatalı işlemle bulunur. Karvonen, istirahat nabzını hesaba kattığı için yüzde yönteminden daha yüksek değer verir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki etkinliklerden hangisinde enerjinin en büyük bölümü ATP-PC (fosfojen) sisteminden sağlanır?",
+     "o": [
+      "800 m koşu",
+      "10 000 m koşu",
+      "400 m serbest yüzme",
+      "Gülle atma",
+      "30 dakikalık tempolu bisiklet"
+     ],
+     "a": 3,
+     "e": "Gülle atma birkaç saniyelik maksimal eforlu bir harekettir; enerji büyük ölçüde depodaki ATP ve fosfokreatinden karşılanır. 800 m koşu anaerobik glikoliz ve aerobik sistemin birlikte yoğun çalıştığı bir eforudur; 10 000 m, 400 m serbest yüzme (yaklaşık birkaç dakika) ve 30 dakikalık bisiklet aerobik sistem ağırlıklıdır.",
+     "l": 1
+    },
+    {
+     "q": "Dayanıklılık antrenmanına uzun süre katılan bir bireyde aşağıdaki değişikliklerden hangisinin görülmesi beklenmez?",
+     "o": [
+      "Kas kılcal damar yoğunluğunun artması",
+      "Mitokondri sayısı ve büyüklüğünün artması",
+      "İstirahat kalp atım sayısının azalması",
+      "Atım hacminin artması",
+      "Maksimal kalp atım sayısının belirgin biçimde artması"
+     ],
+     "a": 4,
+     "e": "Maksimal kalp atım sayısı büyük ölçüde yaşa bağlıdır; antrenmanla artmaz, değişmez ya da çok az azalabilir. Sporcu bradikardisi (istirahat nabzının düşmesi), atım hacminde artış, kılcallaşma ve mitokondri artışı dayanıklılık antrenmanının bilinen uyumlarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki ifadelerden hangisi motor ünite ile ilgili olarak doğrudur?",
+     "o": [
+      "Bir motor nöron ve onun uyardığı kas liflerinin tümü bir motor üniteyi oluşturur.",
+      "Bir kas lifi birden fazla motor nöron tarafından eşit olarak uyarılır.",
+      "İnce motor beceri gerektiren kaslarda bir motor nöron binlerce lif uyarır.",
+      "Ünite içinde bazı lifler kasılırken diğerleri dinlenir.",
+      "Kuvvet artışı yalnızca liflerin kalınlaşmasıyla sağlanır, ünite katılımı rol oynamaz."
+     ],
+     "a": 0,
+     "e": "Motor ünite, bir motor nöron ile uyardığı liflerin bütünüdür. Erişkin iskelet kasında her lif tek bir motor nöron tarafından uyarılır; göz kası gibi ince kontrol gerektiren kaslarda ünite başına lif sayısı azdır; ünite ya hep ya hiç kuralına uyar; kuvvet ayarında ünite katılımı ve uyarı sıklığı temel mekanizmalardır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci barfiks hareketinin yukarı çekiş evresinde dirseğini bükmektedir. Bu evrede dirsek fleksiyonunun agonisti ve antagonisti hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Agonist: latissimus dorsi – Antagonist: biseps brakii",
+      "Agonist: biseps brakii – Antagonist: triseps brakii",
+      "Agonist: brakioradialis – Antagonist: biseps brakii",
+      "Agonist: triseps brakii – Antagonist: biseps brakii",
+      "Agonist: deltoid – Antagonist: pektoralis majör"
+     ],
+     "a": 1,
+     "e": "Dirsek fleksiyonunun ana hareket ettiricisi (agonisti) biseps brakii (brakialis ile birlikte), karşı yönde çalışan kas triseps brakiidir. Latissimus dorsi barfikste omuz ekstansiyonu-addüksiyonunda çalışır, dirseği bükmez; brakioradialis dirsek fleksiyonunda sinerjisttir, biseps ise onun antagonisti değildir.",
+     "l": 1
+    },
+    {
+     "q": "I. Fosfokreatin depoları maksimal eforun ardından birkaç dakikalık dinlenmeyle büyük ölçüde yenilenir.\nII. Anaerobik glikolizde bir glikoz molekülünden net ATP verimi aerobik yola göre çok daha fazladır.\nIII. Aerobik sistem karbonhidratın yanı sıra yağları da enerji kaynağı olarak kullanabilir.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "I doğrudur: Fosfokreatin yaklaşık yarısı ilk 30 saniyede, büyük bölümü 3-5 dakikada yenilenir. II yanlıştır: Anaerobik glikolizde glikoz başına net 2 ATP elde edilirken aerobik yolda bu sayı otuzu aşar (kaynaklara göre yaklaşık 30-38). III doğrudur: Yağların beta-oksidasyonu yalnız aerobik yolla olur. Bu nedenle doğru cevap 'I ve III'tür.",
+     "l": 3
+    },
+    {
+     "q": "Kuvvet antrenmanına yeni başlayan bir öğrencinin ilk 4-6 haftada kas kesit alanında belirgin artış olmadan kuvvetinin artmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Kemik uzunluğunun artmasıyla kaldıraç kolunun uzaması",
+      "Kas glikojen depolarının tükenmesi",
+      "Kas liflerinin sayısının bölünme yoluyla hızla artması (hiperplazi)",
+      "Tip I liflerin tamamen Tip IIx liflere dönüşmesi",
+      "Sinirsel uyumlar (motor ünite katılımı, ateşleme sıklığı ve koordinasyonun gelişmesi)"
+     ],
+     "a": 4,
+     "e": "Kuvvet antrenmanının erken döneminde kazanımlar ağırlıklı olarak sinirsel uyumla açıklanır: daha çok motor ünitenin katılması, ateşleme sıklığının artması ve agonist-antagonist koordinasyonunun düzelmesi. İnsanda hiperplazinin katkısı tartışmalı ve sınırlıdır; tam lif dönüşümü olmaz; kemik uzunluğu kısa sürede değişmez; glikojen tükenmesi kuvveti artırmaz.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi uzun süreli dayanıklılık antrenmanının solunum sistemine etkilerinden biri değildir?",
+     "o": [
+      "Maksimal egzersizde dakika ventilasyonunun artması",
+      "Solunum kaslarının dayanıklılığının gelişmesi",
+      "Aynı submaksimal yükte dakika ventilasyonunun artması",
+      "Aynı submaksimal yükte solunumun daha ekonomik hâle gelmesi",
+      "Maksimal oksijen tüketiminin artması"
+     ],
+     "a": 2,
+     "e": "Antrenmanlı bireyde aynı submaksimal yükte ventilasyon azalır, artmaz; bu, solunum ekonomisinin bir göstergesidir. Maksimal ventilasyonun ve VO₂maks'ın artması, solunum kaslarının dayanıklılığının gelişmesi beklenen uyumlardır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen sınıfta \"Futbolda topa vuruş için bacağın geriye alınması kalça ekstansiyonu, öne savrulması kalça fleksiyonudur\" diye açıklama yapıyor. Bu hareketler hangi düzlem ve eksende gerçekleşir?",
+     "o": [
+      "Sagital düzlem – frontal (mediolateral) eksen",
+      "Sagital düzlem – longitudinal (dikey) eksen",
+      "Frontal düzlem – longitudinal (dikey) eksen",
+      "Frontal düzlem – sagital (anteroposterior) eksen",
+      "Transvers düzlem – longitudinal (dikey) eksen"
+     ],
+     "a": 0,
+     "e": "Fleksiyon-ekstansiyon hareketleri vücudu sağ-sol olarak ayıran sagital düzlemde, sağdan sola uzanan frontal (mediolateral) eksen etrafında yapılır. Frontal düzlem-sagital eksen abdüksiyon/addüksiyon için, transvers düzlem-longitudinal eksen rotasyon için geçerlidir. Düzlem ile eksen birbirine diktir; bu nedenle 'sagital düzlem-sagital eksen' gibi aynı adlı eşleşmeler olamaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir kişinin aniden gerilen kasında refleks bir kasılma oluşmasını sağlayan proprioseptör aşağıdakilerden hangisidir?",
+     "o": [
+      "Golgi tendon organı",
+      "Kas iğciği",
+      "Pacini cisimciği",
+      "Ruffini cisimciği",
+      "Serbest sinir uçları"
+     ],
+     "a": 1,
+     "e": "Kas iğcikleri kas boyundaki değişimi ve değişim hızını algılar; ani germede germe (miyotatik) refleksini başlatarak aynı kasın kasılmasını sağlar (diz kapağı refleksi). Golgi tendon organı gerimi algılar ve kasın gevşemesine yol açar. Pacini ve Ruffini cisimcikleri basınç/titreşim ve germe gibi duyuları algılayan deri ve eklem reseptörleridir; serbest sinir uçları ağrı ve ısı algısıyla ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "PNF germe tekniklerinde kasın kasılmasının ardından aynı kasın daha kolay gerilmesi büyük ölçüde hangi mekanizmayla açıklanır?",
+     "o": [
+      "Kas glikojeninin tükenmesi",
+      "Antagonist kasta oluşan hipertrofi",
+      "Golgi tendon organı aracılığıyla otojenik inhibisyon",
+      "Kas iğciğinin uyarılmasıyla oluşan germe refleksi",
+      "Sarkoplazmik retikulumdan kalsiyum salınımının artması"
+     ],
+     "a": 2,
+     "e": "Kasılma sırasında artan gerim Golgi tendon organlarını uyarır; bu, aynı kasta gevşemeye (otojenik inhibisyon) yol açar ve ardından yapılan germe daha kolay olur. Germe refleksi tersine kasılma doğurur; kalsiyum salınımı kasılmayı başlatır; glikojen tükenmesi ve hipertrofi germe kolaylığını açıklamaz. Karşıt kasın kasılmasıyla agonistin gevşemesi ise karşılıklı (resiprokal) inhibisyondur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki tabloda dört öğrencinin 1 dakikalık nabız ölçümleri verilmiştir:\nÖğrenci K: istirahat 58, aynı submaksimal koşuda 132\nÖğrenci L: istirahat 76, aynı submaksimal koşuda 168\nÖğrenci M: istirahat 66, aynı submaksimal koşuda 148\nÖğrenci N: istirahat 84, aynı submaksimal koşuda 176\nBu verilere göre aerobik kapasitesi en gelişmiş olduğu düşünülebilecek öğrenci ve gerekçesi hangisidir?",
+     "o": [
+      "N; nabzı en yüksek yükselebildiği için kalbi daha güçlüdür.",
+      "L; istirahat ile egzersiz nabzı arasındaki fark en büyüktür.",
+      "M; nabız değerleri ortalamaya en yakındır.",
+      "K; hem istirahatte hem aynı yükte nabzı en düşüktür.",
+      "N; istirahat nabzının yüksekliği atım hacminin büyük olduğunu gösterir."
+     ],
+     "a": 3,
+     "e": "Aerobik uyum düzeyi yüksek bireyde atım hacmi büyük olduğu için hem istirahatte hem aynı submaksimal yükte nabız daha düşüktür. K'nin değerleri her iki ölçümde de en düşüktür. Aynı yükte nabzın daha çok yükselmesi (N, L) kalbin daha fazla çalıştığını, yani uyumun daha düşük olduğunu gösterir; yüksek istirahat nabzı büyük atım hacminin değil, tersinin işaretidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kemiklerin işlevlerinden biri değildir?",
+     "o": [
+      "Kaslara yapışma yeri ve kaldıraç kolu oluşturmak",
+      "Beyin ve kalp gibi organları korumak",
+      "Kırmızı kemik iliğinde kan hücresi yapmak",
+      "Kalsiyum ve fosfor depolamak",
+      "Sindirim enzimlerini salgılamak"
+     ],
+     "a": 4,
+     "e": "Sindirim enzimleri tükürük bezleri, mide, pankreas ve ince bağırsak tarafından salgılanır; kemiğin böyle bir işlevi yoktur. Kan yapımı (hematopoez), mineral depolama, kaldıraç oluşturma ve koruma kemiğin temel işlevleridir.",
+     "l": 1
+    },
+    {
+     "q": "Bir egzersiz sonrası dinlenme döneminde oksijen tüketiminin bir süre istirahat düzeyinin üzerinde kalmasının nedenleri arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Kas lifi sayısının artırılması",
+      "Fosfokreatin depolarının yeniden doldurulması",
+      "Yükselen vücut ısısının ve hormon düzeylerinin normale dönmesi",
+      "Kas ve kandaki miyoglobin-hemoglobin oksijen depolarının yenilenmesi",
+      "Laktatın uzaklaştırılması ve yeniden enerji kaynağına dönüştürülmesi"
+     ],
+     "a": 0,
+     "e": "Egzersiz sonrası fazla oksijen tüketimi (EPOC) fosfojen yenilenmesi, oksijen depolarının doldurulması, artmış ısı, hormon ve solunum-dolaşım işinin karşılanması ve laktat metabolizması için gereklidir. Kas lifi sayısının artırılması dakikalar içinde gerçekleşen bir süreç değildir ve EPOC'u açıklamaz.",
+     "l": 2
+    },
+    {
+     "q": "I. Kalp kası istemsiz çalışır ve çizgili görünümdedir.\nII. Düz kas iç organların duvarında bulunur ve istemli kontrol edilir.\nIII. İskelet kası çizgili ve istemlidir.\nKas dokusu türleriyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Kalp kası çizgili görünümlü olmasına karşın istemsiz çalışır (I doğru). Düz kas iç organ duvarlarında bulunur ama istemsizdir; II bu yönüyle yanlıştır. İskelet kası çizgili ve istemlidir (III doğru). Doğru cevap 'I ve III'tür.",
+     "l": 1
+    },
+    {
+     "q": "Bir sporcunun 400 m koşunun son 100 metresinde belirgin şekilde yavaşlaması ve kaslarında yanma hissi duyması en çok hangi durumla ilişkilidir?",
+     "o": [
+      "Kas glikojen depolarının tamamen tükenmesi",
+      "Vücut yağ depolarının bitmesi",
+      "Kas iğciklerinin işlevini yitirmesi",
+      "Anaerobik glikolizin yoğun kullanımıyla hidrojen iyonu birikimi ve kas pH'sının düşmesi",
+      "Kalp debisinin istirahat düzeyine düşmesi"
+     ],
+     "a": 3,
+     "e": "Yaklaşık 45-60 saniyelik maksimal eforda anaerobik glikoliz çok yoğun çalışır; buna eşlik eden hidrojen iyonu birikimi kas pH'sını düşürerek kasılmayı ve enzim etkinliğini bozar, yanma hissi ortaya çıkar. Glikojen bu sürede tükenmez, yağ depoları bitmez, kalp debisi düşmez; kas iğciklerinin işlev kaybı söz konusu değildir.",
+     "l": 2
+    },
+    {
+     "q": "Kalp debisi istirahatte 5 L/dk olan bir sporcunun maksimal egzersizde nabzı 190 atım/dk'ya, atım hacmi 150 mL'ye çıkmaktadır. Maksimal kalp debisi istirahattekinin yaklaşık kaç katıdır?",
+     "o": [
+      "7,5",
+      "5,7",
+      "9,5",
+      "3,0",
+      "4,2"
+     ],
+     "a": 1,
+     "e": "Maksimal kalp debisi = 190 × 150 mL = 28 500 mL/dk = 28,5 L/dk. 28,5 / 5 = 5,7 kat. Bu, iyi antrenmanlı dayanıklılık sporcularında görülebilecek bir artıştır. Diğer değerler çarpım ya da bölme hatalarıyla elde edilir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi omurganın kısımlarının yukarıdan aşağıya doğru doğru sıralanışıdır?",
+     "o": [
+      "Sırt (torasik) – Boyun (servikal) – Bel (lomber) – Koksiks – Sakrum",
+      "Boyun (servikal) – Bel (lomber) – Sırt (torasik) – Sakrum – Koksiks",
+      "Bel (lomber) – Sırt (torasik) – Boyun (servikal) – Sakrum – Koksiks",
+      "Boyun (servikal) – Sırt (torasik) – Sakrum – Bel (lomber) – Koksiks",
+      "Boyun (servikal) – Sırt (torasik) – Bel (lomber) – Sakrum – Koksiks"
+     ],
+     "a": 4,
+     "e": "Omurga yukarıdan aşağıya 7 boyun, 12 sırt, 5 bel omuru ile kaynaşmış sakrum ve koksiksten oluşur. Sırt omurlarına kaburgalar eklemlenir; bel omurları en büyük gövdeli omurlardır ve yük taşıma nedeniyle bel ağrısıyla sık ilişkilendirilir.",
+     "l": 1
+    },
+    {
+     "q": "Bir egzersiz fizyoloğu solunum değişim oranının (RER/RQ) egzersiz sırasında 0,72'den 0,98'e çıktığını gözlüyor. Bu değişim en iyi nasıl yorumlanır?",
+     "o": [
+      "Enerji kaynağı olarak yağ kullanımı azalmış, karbonhidrat kullanımı artmıştır.",
+      "Egzersiz şiddeti düşmüştür.",
+      "Aerobik sistem devreden çıkmıştır.",
+      "Enerji kaynağı tamamen proteine dönmüştür.",
+      "Karbonhidrat kullanımı azalmış, yağ kullanımı artmıştır."
+     ],
+     "a": 0,
+     "e": "RQ yaklaşık 0,7 olduğunda yağ, 1,0'a yaklaştığında karbonhidrat baskın yakıttır; protein için değer yaklaşık 0,8'dir. Şiddet arttıkça karbonhidrat kullanımı artar ve oran 1'e yaklaşır. Değer artışı şiddetin düştüğünü değil yükseldiğini düşündürür; aerobik sistem devreden çıkmaz.",
+     "l": 3
+    },
+    {
+     "q": "Dirsek ekstansiyonunun triseps brakii ile yapılması (örneğin baş üstünden triseps ekstansiyonu) hangi kaldıraç sınıfına örnektir ve bu sınıfta destek noktasının yeri neresidir?",
+     "o": [
+      "İkinci sınıf; yük, destek ile kuvvet arasındadır.",
+      "Birinci sınıf; destek noktası kuvvet ile yük arasındadır.",
+      "Üçüncü sınıf; kuvvet, destek ile yük arasındadır.",
+      "Birinci sınıf; kuvvet, destek ile yük arasındadır.",
+      "İkinci sınıf; destek noktası kuvvet ile yük arasındadır."
+     ],
+     "a": 1,
+     "e": "Triseps olekranona yapışır; destek dirsek eklemi, yük önkol ve eldedir. Olekranon destek noktasının diğer tarafında kaldığı için destek, kuvvet ile yük arasındadır: birinci sınıf kaldıraç. İkinci sınıfta yük ortada, üçüncü sınıfta kuvvet ortadadır; dirsek fleksiyonu (biseps) üçüncü sınıf kaldıraca örnektir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen aynı yaştaki iki öğrenciyi karşılaştırıyor: A öğrencisi 30 m sürat koşusunda çok başarılı, ancak 1500 m'de çabuk yoruluyor; B öğrencisi ise 1500 m'de başarılı, 30 m'de ortalama. Bu farkın kas lifi bileşimiyle ilgili en olası açıklaması hangisidir?",
+     "o": [
+      "A'da kas iğciği sayısı, B'de Golgi tendon organı sayısı fazladır.",
+      "A'nın kemik yoğunluğu, B'nin kas glikojeni daha düşüktür.",
+      "A'da Tip II, B'de Tip I lif oranı daha yüksek olabilir.",
+      "A'da Tip I, B'de Tip II lif oranı daha yüksek olabilir.",
+      "Her ikisinde de lif bileşimi aynıdır; fark yalnızca motivasyondan kaynaklanır."
+     ],
+     "a": 2,
+     "e": "Hızlı kasılan Tip II lifler kısa süreli güç ve sürat gerektiren eforlarda avantaj sağlar ama çabuk yorulur; Tip I lifler dayanıklılık eforlarında avantajlıdır. Lif bileşimi büyük ölçüde kalıtsaldır ve bu tür performans farklarının olası açıklamasıdır. Motivasyon tek başına sistemli bir sürat-dayanıklılık ayrışmasını açıklamaz; proprioseptör sayısı ve kemik yoğunluğu ilgisiz çeldiricilerdir.",
+     "l": 3
+    },
+    {
+     "q": "Sporcu kalbiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Kuvvet sporcularında kalp boşlukları küçülür, duvar incelir.",
+      "Sporcu kalbi her zaman bir hastalık belirtisi olarak kabul edilir.",
+      "Sporcu kalbinde istirahat nabzı sedanter bireylere göre daha yüksektir.",
+      "Dayanıklılık sporcularında sol ventrikül boşluk hacminin artması öne çıkan bir uyumdur.",
+      "Sporcu kalbi uyumu antrenman bırakılsa bile kalıcıdır, gerilemez."
+     ],
+     "a": 3,
+     "e": "Dayanıklılık antrenmanı daha çok hacim yüklenmesi yaratır ve sol ventrikül boşluğunun büyümesine (eksantrik hipertrofi) yol açar; kuvvet antrenmanında ise basınç yüklenmesine bağlı olarak duvar kalınlaşması öne çıkar. Sporcu kalbi fizyolojik bir uyumdur, istirahat nabzı düşüktür ve antrenman bırakıldığında büyük ölçüde geriler (tersinirlik).",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki hareketlerden hangisi transvers (horizontal) düzlemde gerçekleşir?",
+     "o": [
+      "Squat sırasında dizlerin bükülmesi",
+      "Yan yatarak bacağın yukarı kaldırılması",
+      "Mekik çekerken gövdenin öne bükülmesi",
+      "Yıldız atlamada kolların yana açılması",
+      "Golf vuruşunda gövdenin kendi ekseni etrafında dönmesi"
+     ],
+     "a": 4,
+     "e": "Gövde ya da ekstremitenin uzun ekseni etrafında dönmesi (rotasyon) transvers düzlemde, longitudinal eksen etrafında yapılır. Mekikteki gövde fleksiyonu ve squattaki diz fleksiyonu sagital düzlemde; yıldız atlamada kol abdüksiyonu ve yan yatarak bacak kaldırma (kalça abdüksiyonu) frontal düzlemde gerçekleşir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "bes_antrenman",
+   "title": "Antrenman Bilgisi ve Motor Özellikler",
+   "minutes": 9,
+   "summary": [
+    [
+     "Antrenman ve uyum",
+     "Antrenman, performansı geliştirmek amacıyla planlı ve sistemli biçimde uygulanan yüklenmeler bütünüdür. Organizma yeterli şiddetteki yüklenmeye önce yorgunlukla yanıt verir; uygun dinlenmede başlangıç düzeyinin üzerine çıkar (süperkompanzasyon). Yeni yüklenme bu üst düzey döneme denk gelirse performans basamak basamak artar; çok erken yüklenme aşırı yorgunluğa, çok geç yüklenme kazanımın kaybına yol açar."
+    ],
+    [
+     "Antrenman ilkeleri",
+     "Temel ilkeler aşırı yüklenme, artan (progresif) yüklenme, özgüllük (yapılan işe özgü uyum), bireysellik, süreklilik, tersinirlik (antrenman bırakılınca kazanımın kaybı), çeşitlilik, yüklenme-dinlenme dengesi, periyodiklik ve bilinçliliktir. Çocuk ve gençlerde ayrıca çok yönlü temel eğitim ve yaşa uygunluk ilkesi öne çıkar."
+    ],
+    [
+     "Yüklenme bileşenleri",
+     "Yüklenmenin şiddeti (ne kadar zorlu), süresi (tek uyaranın uzunluğu), kapsamı/hacmi (toplam iş miktarı), yoğunluğu (yüklenme ile dinlenme arasındaki zaman ilişkisi) ve sıklığı (haftalık antrenman sayısı) birlikte planlanır. Sağlık odaklı programlarda FITT (sıklık, şiddet, süre, tür) kısaltması kullanılır."
+    ],
+    [
+     "Kuvvet",
+     "Kuvvet maksimal kuvvet, çabuk kuvvet (patlayıcı güç) ve kuvvette devamlılık olarak üç alt türde incelenir. Maksimal kuvvet genellikle tekrar maksimumunun (1TM) yüksek yüzdelerinde az tekrarla, kuvvette devamlılık düşük yüzdelerde çok tekrarla geliştirilir. Pliometrik antrenman, germe-kısalma döngüsünden yararlanarak çabuk kuvveti geliştirir."
+    ],
+    [
+     "Sürat",
+     "Sürat; reaksiyon sürati, hareket (aksiyon) sürati, sprint (koşu) sürati ve sürat devamlılığı gibi alt türlere ayrılır. Kalıtımın ve lif bileşiminin etkisi en yüksek motor özelliklerdendir. Sürat çalışmaları dinlenik organizmada, ısınmadan hemen sonra, maksimal şiddette, kısa süreli ve tam dinlenmeli (tekrar yöntemi) yapılır."
+    ],
+    [
+     "Dayanıklılık",
+     "Dayanıklılık, yorgunluğa karşı koyabilme ve yüklenme sonrası çabuk toparlanabilme yeteneğidir; aerobik ve anaerobik olarak ayrılır. Devamlı (sürekli) yöntem, interval yöntem (eksik dinlenmeli, ekstensif ve intensif), tekrar yöntemi (tam dinlenmeli), fartlek (doğal arazide değişken tempolu koşu) ve müsabaka yöntemi temel antrenman yöntemleridir."
+    ],
+    [
+     "Esneklik ve koordinasyon",
+     "Esneklik bir eklemin ya da eklemler dizisinin hareket genişliğidir; statik, dinamik, balistik ve PNF germe yöntemleriyle geliştirilir. Koordinasyon; denge, ritim, reaksiyon, oryantasyon (yön bulma), ayırt etme (kinestetik farklılaştırma), uyum-değişim ve birleştirme yetileriyle açıklanır. Çeviklik, yön ve hız değiştirebilme yeteneği olarak sürat, kuvvet ve koordinasyonun bileşkesidir."
+    ],
+    [
+     "Periyotlama",
+     "Klasik periyotlamada yıllık plan (makrosiklus) hazırlık, müsabaka ve geçiş dönemlerinden oluşur. Makrosiklus mezosikluslara (genellikle 2-6 hafta), mezosikluslar mikrosikluslara (genellikle bir hafta) bölünür. Hazırlık döneminin başında kapsam yüksek, şiddet görece düşüktür; müsabakaya yaklaştıkça kapsam azalır, şiddet ve özgüllük artar; yarışma öncesinde yüklenme azaltılır (tapering)."
+    ],
+    [
+     "Isınma ve soğuma",
+     "Isınma genel ve özel ısınmadan oluşur; vücut ve kas sıcaklığını yükseltir, sinir iletimini hızlandırır, kas-eklem viskozitesini azaltır ve sakatlık riskini düşürür. Güç ve sürat gerektiren etkinlikten hemen önce uzun süreli statik germe yerine dinamik germe tercih edilir. Soğuma (aktif toparlanma), laktatın uzaklaştırılmasını hızlandırır ve kanın bacaklarda göllenmesini önler."
+    ]
+   ],
+   "mustKnow": [
+    "Süperkompanzasyon: yüklenme → yorgunluk → toparlanma → başlangıcın üstüne çıkış; yeni yüklenme bu evreye denk gelmelidir.",
+    "Özgüllük ilkesi: organizma yalnızca maruz kaldığı yüklenmenin türüne özgü uyum gösterir.",
+    "Tersinirlik ilkesi: antrenman kesildiğinde kazanımlar zamanla kaybolur.",
+    "Yoğunluk, yüklenme ile dinlenme arasındaki zaman ilişkisidir; kapsam toplam iş miktarıdır.",
+    "Sürat çalışması dinlenikken, maksimal şiddette, kısa süreli ve tam dinlenmeli yapılır.",
+    "İnterval yöntemde eksik (verimli) dinlenme, tekrar yönteminde tam dinlenme verilir.",
+    "Fartlek, doğal arazide tempo değişikliklerine dayalı oyun benzeri bir dayanıklılık yöntemidir.",
+    "Makrosiklus → mezosiklus → mikrosiklus; dönemler: hazırlık, müsabaka, geçiş.",
+    "Güç etkinliklerinden hemen önce uzun statik germe yerine dinamik germe önerilir.",
+    "Soğuma laktatın uzaklaştırılmasını hızlandırır ve venöz göllenmeyi önler."
+   ],
+   "haps": [
+    {
+     "f": "Interval ile tekrar yönteminin farkı?",
+     "b": "İnterval: eksik (verimli) dinlenme, nabız ~120-130'a inince yeni tekrar. Tekrar yöntemi: tam dinlenme, yüksek şiddet (sürat, maksimal kuvvet).",
+     "hot": true
+    },
+    {
+     "f": "Yüklenmenin beş bileşeni?",
+     "b": "Şiddet, süre, kapsam (hacim), yoğunluk (yüklenme-dinlenme ilişkisi), sıklık.",
+     "hot": true
+    },
+    {
+     "f": "Süperkompanzasyon nedir?",
+     "b": "Yüklenme sonrası toparlanmada organizmanın başlangıç düzeyinin üzerine çıkması; antrenman uyumunun temelidir."
+    },
+    {
+     "f": "Pliometrinin temel mekanizması?",
+     "b": "Germe-kısalma döngüsü: eksantrik evrenin hemen ardından kısa geçişle konsantrik evre; derinlik sıçraması, sıçrama dizileri."
+    },
+    {
+     "f": "Periyotlamada kapsam ve şiddet nasıl değişir?",
+     "b": "Hazırlığın başında kapsam yüksek-şiddet düşük; müsabakaya yaklaştıkça kapsam azalır, şiddet ve özgüllük artar."
+    },
+    {
+     "f": "Koordinatif yetiler?",
+     "b": "Denge, ritim, reaksiyon, oryantasyon, ayırt etme (kinestetik farklılaştırma), uyum-değişim, birleştirme."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir sporcunun antrenmandan sonra yeterli dinlenmeyle başlangıç düzeyinin üzerine çıkması ve bir sonraki yüklenmenin bu döneme denk getirilmesi hangi kavramla açıklanır?",
+     "o": [
+      "Süperkompanzasyon",
+      "Tersinirlik",
+      "Aşırı antrenman",
+      "Tapering",
+      "Detraining"
+     ],
+     "a": 0,
+     "e": "Yüklenmenin ardından toparlanma sürecinde organizmanın başlangıç düzeyinin üzerine çıkmasına süperkompanzasyon denir. Tersinirlik ve detraining antrenmanın kesilmesiyle kazanımların kaybıdır; aşırı antrenman dinlenmenin yetersiz kaldığı kronik yorgunluk durumudur; tapering yarışma öncesi yüklenmenin azaltılmasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Haftada üç gün yalnızca bisiklet antrenmanı yapan bir öğrencinin koşu performansındaki gelişimin bisiklet performansındakinden daha az olması hangi antrenman ilkesiyle açıklanır?",
+     "o": [
+      "Süreklilik",
+      "Özgüllük",
+      "Bilinçlilik",
+      "Bireysellik",
+      "Çeşitlilik"
+     ],
+     "a": 1,
+     "e": "Özgüllük ilkesine göre organizma, maruz kaldığı yüklenmenin türüne, kullanılan kas gruplarına ve enerji sistemine özgü uyum gösterir. Bisiklet antrenmanı en çok bisiklet performansını geliştirir. Bireysellik kişiler arası farklarla, çeşitlilik monotonluğun önlenmesiyle, süreklilik düzenli katılımla, bilinçlilik sporcunun amaçları kavramasıyla ilgilidir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci yaz tatili boyunca hiç egzersiz yapmadığı için okul açıldığında aerobik dayanıklılık test sonucu belirgin biçimde gerilemiştir. Bu durum hangi ilkeyle açıklanır?",
+     "o": [
+      "Aşırı yüklenme",
+      "Özgüllük",
+      "Tersinirlik",
+      "Progresif yüklenme",
+      "Periyodiklik"
+     ],
+     "a": 2,
+     "e": "Tersinirlik (geri dönüşüm) ilkesi, antrenmanla elde edilen uyumların antrenman kesildiğinde zamanla kaybolacağını anlatır. Aşırı yüklenme ve progresif yüklenme uyumu başlatan ve sürdüren yüklenmelerle ilgilidir; özgüllük uyumun türünü; periyodiklik yüklenmelerin dönemlere ayrılmasını anlatır.",
+     "l": 1
+    },
+    {
+     "q": "Antrenmanda yüklenme ile dinlenme arasındaki zaman ilişkisini ifade eden yüklenme bileşeni hangisidir?",
+     "o": [
+      "Sıklık",
+      "Süre",
+      "Şiddet",
+      "Yoğunluk",
+      "Kapsam"
+     ],
+     "a": 3,
+     "e": "Yoğunluk (density), bir antrenman biriminde yüklenme ile dinlenme süreleri arasındaki ilişkiyi gösterir; dinlenme kısaldıkça yoğunluk artar. Şiddet yüklenmenin zorluk derecesi, kapsam toplam iş miktarı, sıklık haftalık antrenman sayısı, süre tek bir uyaranın uzunluğudur. Türkçe kaynaklarda yoğunluk zaman zaman şiddet anlamında da kullanıldığından soru kökü dikkatle okunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir sprinter için planlanan sürat antrenmanında aşağıdaki uygulamalardan hangisi yanlıştır?",
+     "o": [
+      "Tekrarlar arasında tam dinlenme verilmesi",
+      "Her tekrarın maksimal ya da maksimale yakın şiddette koşulması",
+      "Çalışmanın iyi bir ısınmanın hemen ardından yapılması",
+      "Tekrar mesafelerinin kısa tutulması",
+      "Sürat çalışmalarının uzun bir dayanıklılık koşusunun hemen ardından yapılması"
+     ],
+     "a": 4,
+     "e": "Sürat çalışması sinir-kas sisteminin dinlenik olmasını gerektirir; yorgunluk koşu tekniğini ve motor ünite katılımını bozar. Bu nedenle uzun dayanıklılık koşusunun ardından yapılmaz, antrenman biriminin başında, ısınmadan hemen sonra yer alır. Tam dinlenme, maksimal şiddet ve kısa mesafe sürat antrenmanının doğru özellikleridir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrencinin bench press hareketindeki bir tekrar maksimumu (1TM) 60 kg'dır. Öğretmen maksimal kuvvet gelişimi için 1TM'nin %85'iyle çalışılmasını istiyor. Kaç kilogramlık yükle çalışılmalıdır?",
+     "o": [
+      "51",
+      "54",
+      "57",
+      "45",
+      "48"
+     ],
+     "a": 0,
+     "e": "60 × 0,85 = 51 kg. Maksimal kuvvet gelişimi için yaygın öneri 1TM'nin yaklaşık %85 ve üzerindeki yüklerle az tekrar (genellikle 1-6) ve uzun dinlenmedir. 45 kg %75'e, 48 kg %80'e, 54 kg %90'a, 57 kg %95'e karşılık gelir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki dayanıklılık yöntemlerinden hangisi doğal arazide, sporcunun kendi isteğine göre tempoyu değiştirerek koştuğu, İskandinav kökenli ve oyun niteliği taşıyan yöntemdir?",
+     "o": [
+      "İntensif interval",
+      "Fartlek",
+      "Tekrar yöntemi",
+      "Müsabaka yöntemi",
+      "Devamlı (sürekli) yöntem"
+     ],
+     "a": 1,
+     "e": "Fartlek ('hız oyunu') İsveç kökenli bir yöntemdir; doğal arazide yavaş koşu, hızlanma ve sprintlerin değişken biçimde birleştirilmesine dayanır, aerobik ve anaerobik sistemleri birlikte geliştirir. İntensif interval eksik dinlenmeli kısa ve şiddetli tekrarlardan, tekrar yöntemi tam dinlenmeli tekrarlardan, devamlı yöntem sabit tempolu uzun süreli koşudan oluşur; müsabaka yöntemi yarışma koşullarını taklit eder.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen 400 m koşuyu 3 dakikalık aralarla 6 kez tekrarlatıyor ve öğrencilerin nabzı yaklaşık 120-130 atım/dk'ya düştüğünde yeni tekrara başlatıyor. Bu uygulama hangi yönteme örnektir?",
+     "o": [
+      "Fartlek",
+      "Müsabaka yöntemi",
+      "İnterval yöntem",
+      "Tekrar yöntemi",
+      "Devamlı yöntem"
+     ],
+     "a": 2,
+     "e": "Tam toparlanma beklenmeden, nabız yaklaşık 120-130 atım/dk'ya düştüğünde yeni yüklenmeye geçilmesi 'eksik (verimli) dinlenme' ilkesidir ve interval yöntemin temel özelliğidir. Tekrar yönteminde tam dinlenme verilir; devamlı yöntemde ara yoktur; fartlek araziye ve isteğe bağlı tempolar içerir; müsabaka yöntemi yarışma koşullarını taklit eder.",
+     "l": 2
+    },
+    {
+     "q": "Pliometrik antrenmanla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Pliometri yalnızca izometrik kasılmalardan oluşur.",
+      "Pliometrik çalışmalar maksimal yorgunluk anında yapılmalıdır.",
+      "Derinlik sıçramaları kuvvet temeli olmayan küçük çocuklar için ilk tercih olmalıdır.",
+      "Germe-kısalma döngüsünde eksantrik evreden konsantrik evreye geçişin kısa tutulması verimi artırır.",
+      "Pliometri aerobik dayanıklılığı geliştirmenin en etkili yöntemidir."
+     ],
+     "a": 3,
+     "e": "Pliometride kas önce eksantrik olarak gerilir, kısa bir geçiş (amortisman) evresinin ardından konsantrik olarak kasılır; geçiş kısaldıkça depolanan elastik enerji ve refleks katkı daha iyi kullanılır. Pliometri dinamik kasılmalara dayanır, dinlenikken yapılır, yüksek şiddetli derinlik sıçramaları için kuvvet temeli gerekir ve hedefi çabuk kuvvettir.",
+     "l": 2
+    },
+    {
+     "q": "Klasik periyotlamada yıllık planın dönemlerinin sırası aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Hazırlık – Geçiş – Müsabaka",
+      "Müsabaka – Geçiş – Hazırlık",
+      "Müsabaka – Hazırlık – Geçiş",
+      "Geçiş – Müsabaka – Hazırlık",
+      "Hazırlık – Müsabaka – Geçiş"
+     ],
+     "a": 4,
+     "e": "Klasik yıllık plan, genel ve özel hazırlık evrelerini içeren hazırlık dönemiyle başlar, müsabaka dönemiyle sürer ve aktif dinlenmeye dayalı geçiş dönemiyle tamamlanır. Geçiş dönemi bir sonraki yıllık plana köprü kurar.",
+     "l": 1
+    },
+    {
+     "q": "Yıllık plandaki yüklenme dinamiğiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Hazırlık döneminin başında kapsam yüksek, şiddet görece düşüktür; müsabakaya yaklaştıkça şiddet artar, kapsam azalır.",
+      "Kapsam ve şiddet yıl boyunca sabit tutulur.",
+      "Hazırlık döneminin başında şiddet en yüksek düzeydedir.",
+      "Müsabaka döneminde kapsam en yüksek düzeye çıkarılır.",
+      "Geçiş döneminde en yüksek şiddette özel antrenman yapılır."
+     ],
+     "a": 0,
+     "e": "Klasik modelde hazırlık döneminin başında geniş bir temel oluşturmak için kapsam yüksek, şiddet görece düşüktür. Müsabakaya yaklaştıkça yüklenmeler özelleşir; şiddet artar, kapsam azalır. Geçiş dönemi aktif dinlenme dönemidir; sabit yüklenme periyotlama mantığına aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir mezosiklus genellikle kaç mikrosiklustan oluşur?",
+     "o": [
+      "15-20",
+      "2-6",
+      "52",
+      "1",
+      "8-12"
+     ],
+     "a": 1,
+     "e": "Mikrosiklus genellikle bir haftalık plandır; mezosiklus (orta döngü) çoğunlukla 2-6 mikrosiklustan, yaygın uygulamada 3-4 haftalık bloklardan oluşur. 52 haftalık birim yıllık plan (makrosiklus) ile karıştırılmamalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi ısınmanın fizyolojik etkilerinden biri değildir?",
+     "o": [
+      "Kas sıcaklığının yükselmesi",
+      "Sinir iletim hızının artması",
+      "Kas glikojen depolarının artması",
+      "Kas ve eklemlerde viskozitenin azalması",
+      "Oksijenin hemoglobinden ayrışmasının kolaylaşması"
+     ],
+     "a": 2,
+     "e": "Isınma vücut ve kas sıcaklığını yükseltir; buna bağlı olarak sinir iletimi hızlanır, viskozite azalır ve sıcaklık artışıyla oksijen hemoglobinden daha kolay ayrışır. Kas glikojen depolarını artıran ısınma değil, beslenme (karbonhidrat yükleme) ve dinlenmedir; ısınma glikojeni artırmaz, az miktarda kullanır.",
+     "l": 2
+    },
+    {
+     "q": "Yüksek atlama yarışmasından hemen önce uzun süreli statik germe yapılmasına ilişkin en doğru yorum aşağıdakilerden hangisidir?",
+     "o": [
+      "Hiçbir etkisi olmadığından ısınmada yer almamalıdır.",
+      "Yalnızca soğuma bölümünde yapılması kesinlikle yasaktır.",
+      "Patlayıcı gücü en çok artıran ısınma türüdür.",
+      "Kısa süreli patlayıcı performansı geçici olarak olumsuz etkileyebileceği için yerini dinamik germeye bırakmalıdır.",
+      "Germe refleksini güçlendirerek sıçramayı belirgin şekilde artırır."
+     ],
+     "a": 3,
+     "e": "Araştırmalar, uzun süreli (özellikle kas başına 60 saniyeyi aşan) statik germenin hemen ardından kuvvet ve güç performansında geçici düşüş olabileceğini göstermektedir. Bu nedenle sürat ve güç etkinliklerinden önce dinamik germe ve özel ısınma önerilir. Statik germe esnekliği geliştirmek için soğuma bölümünde ve ayrı oturumlarda uygundur.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 10 istasyonlu bir çalışma kuruyor; öğrenciler her istasyonda 30 saniye çalışıp 15 saniyede bir sonraki istasyona geçiyor. Bu antrenman organizasyonunun adı ve geliştirdiği özellik için en uygun eşleştirme hangisidir?",
+     "o": [
+      "Tekrar yöntemi – maksimal sürat",
+      "Fartlek – doğal arazide aerobik kapasite",
+      "Piramit yöntemi – maksimal kuvvet",
+      "Statik germe – pasif esneklik",
+      "Dairesel (istasyon) antrenman – genel kuvvette devamlılık ve dayanıklılık"
+     ],
+     "a": 4,
+     "e": "Belirli süre ya da tekrarla farklı istasyonlarda dolaşılan bu organizasyon dairesel (circuit) antrenmandır; kısa dinlenmeler nedeniyle kuvvette devamlılık ve genel dayanıklılığı geliştirir, kalabalık sınıflarda verimlidir. Tekrar yöntemi tam dinlenme, piramit yöntemi yükün kademeli değiştirildiği kuvvet çalışması, fartlek doğal arazi koşusudur.",
+     "l": 2
+    },
+    {
+     "q": "I. Denge\nII. Ritim\nIII. Maksimal kuvvet\nIV. Oryantasyon (yön bulma)\nYukarıdakilerden hangileri koordinatif yetiler arasında yer alır?",
+     "o": [
+      "I ve II",
+      "I, II ve III",
+      "I, II ve IV",
+      "II, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Denge, ritim ve oryantasyon koordinatif yetilerdir; bunlara reaksiyon, ayırt etme (kinestetik farklılaştırma), uyum-değişim ve birleştirme de eklenir. Maksimal kuvvet koşullu (kondisyonel) bir özelliktir; enerji üretim kapasitesine ve kas kesitine bağlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir sporcunun sesli bir işarete karşı en kısa sürede harekete başlayabilme yeteneği hangi motor özellik alt türüdür?",
+     "o": [
+      "Sürat devamlılığı",
+      "Reaksiyon sürati",
+      "Çabuk kuvvet",
+      "Kuvvette devamlılık",
+      "Aerobik dayanıklılık"
+     ],
+     "a": 1,
+     "e": "Uyarının verilmesiyle hareketin başlaması arasındaki süre reaksiyon zamanıdır; bunu kısaltabilme yeteneği reaksiyon süratidir. Sürat devamlılığı yüksek hızı koruyabilme, çabuk kuvvet kısa sürede yüksek kuvvet üretme, kuvvette devamlılık uzun süre kuvvet ortaya koyabilmedir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen esneklik geliştirmek için şu uygulamayı yaptırıyor: Eş, öğrencinin bacağını hamstring kaslarında gerim hissedilene kadar kaldırıyor; öğrenci 6 saniye bacağını eşinin eline doğru iterek kası kasıyor, ardından gevşiyor ve eş bacağı biraz daha ileri götürüyor. Bu yöntem hangisidir?",
+     "o": [
+      "PNF (proprioseptif nöromüsküler kolaylaştırma) germe",
+      "Dinamik germe",
+      "Pasif sarkma",
+      "Balistik germe",
+      "Aktif statik germe"
+     ],
+     "a": 0,
+     "e": "Kasın gerilmiş konumda izometrik olarak kasılmasının ardından gevşetilip daha ileri gerilmesi PNF'nin 'kas-gevşe' (kontrakt-relaks) tekniğidir; Golgi tendon organı aracılığıyla otojenik inhibisyondan yararlanır. Balistik germe yaylanmalı, dinamik germe kontrollü hareketli, aktif statik germe eş yardımı olmadan kendi kas gücüyle yapılan sabit germedir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci 1TM'sinin yaklaşık %50'siyle 20-25 tekrarlı setler yapıyor ve setler arası 30-60 saniye dinleniyor. Bu programın ağırlıklı olarak geliştirdiği özellik hangisidir?",
+     "o": [
+      "Maksimal kuvvet",
+      "Maksimal sürat",
+      "Reaksiyon sürati",
+      "Kuvvette devamlılık",
+      "Pasif esneklik"
+     ],
+     "a": 3,
+     "e": "Düşük yüzdeli yük, çok sayıda tekrar ve kısa dinlenme kuvvette devamlılığı (kas dayanıklılığını) geliştirir. Maksimal kuvvet yüksek yüzde, az tekrar ve uzun dinlenme gerektirir; sürat özellikleri dinlenik organizmada maksimal hızla çalışılarak gelişir; esneklik germe yöntemleriyle gelişir.",
+     "l": 1
+    },
+    {
+     "q": "Yarışmadan önceki son 1-3 haftada antrenman kapsamının belirgin biçimde azaltılıp şiddetin büyük ölçüde korunduğu uygulamaya ne ad verilir?",
+     "o": [
+      "Süperkompanzasyon döngüsünün iptali",
+      "Geçiş dönemi",
+      "Detraining",
+      "Overreaching",
+      "Tapering (yüklenme azaltma, zirveleme)"
+     ],
+     "a": 4,
+     "e": "Tapering, yarışma öncesinde birikmiş yorgunluğu gidermek ve performansı zirveye taşımak için kapsamın azaltılıp şiddetin korunmasıdır. Detraining antrenmanın kesilmesiyle kazanım kaybıdır; overreaching kısa süreli aşırı yüklenme durumudur; geçiş dönemi sezon sonrası aktif dinlenme dönemidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki öğrenci profilleri ile önerilen çalışma eşleştirmelerinden hangisi antrenman ilkeleri açısından en uygundur?",
+     "o": [
+      "Sedanter, aşırı kilolu öğrenci – düşük-orta şiddette, süresi kademeli artan devamlı yürüme-koşu",
+      "Sedanter, aşırı kilolu öğrenci – ilk hafta derinlik sıçramaları",
+      "10 yaşında öğrenci – 1TM'nin %90'ıyla maksimal kuvvet çalışması",
+      "Sakatlıktan yeni dönen sporcu – ilk gün maksimal sprint testi",
+      "Astımlı öğrenci – ısınmasız, soğuk havada uzun süreli yüksek şiddetli koşu"
+     ],
+     "a": 0,
+     "e": "Bireysellik ve progresif yüklenme ilkeleri, sedanter ve aşırı kilolu bir öğrenciye düşük-orta şiddetle başlanmasını, sürenin ve şiddetin kademeli artırılmasını gerektirir. Derinlik sıçramaları eklemlere yüksek yük bindirir; çocuklarda maksimal yüklerle çalışma önerilmez; sakatlık dönüşünde yük kademeli artırılır; astımlı öğrencide uzun ısınma ve uygun ortam gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Bir antrenman biriminde koşu sayısı 8×200 m'den 12×200 m'ye çıkarılmış, koşu hızı ve dinlenme süresi değiştirilmemiştir. Bu düzenlemede değiştirilen yüklenme bileşeni hangisidir?",
+     "o": [
+      "Uyaran süresi",
+      "Kapsam",
+      "Sıklık",
+      "Şiddet",
+      "Yoğunluk"
+     ],
+     "a": 1,
+     "e": "Tekrar sayısının artırılması toplam iş miktarını, yani kapsamı (hacmi) 1600 m'den 2400 m'ye çıkarır. Hız aynı kaldığı için şiddet, dinlenme süresi aynı kaldığı için yoğunluk, tek koşunun mesafesi aynı kaldığı için uyaran süresi değişmemiştir; haftalık antrenman sayısı (sıklık) da söz konusu değildir.",
+     "l": 3
+    },
+    {
+     "q": "Bir sporcuda uyku bozukluğu, istirahat nabzında süregelen artış, performans düşüşü, iştahsızlık ve sık hastalanma gözlenmektedir. Bu belirtiler en çok hangi durumu düşündürür ve ilk yapılması gereken nedir?",
+     "o": [
+      "Süperkompanzasyon; yüklenmenin artırılması",
+      "Tapering; şiddetin artırılması",
+      "Aşırı antrenman (sürantrenman); yüklenmenin azaltılıp dinlenmenin artırılması",
+      "Tersinirlik; antrenmanın tümüyle bırakılması",
+      "Sporcu bradikardisi; antrenman sıklığının artırılması"
+     ],
+     "a": 2,
+     "e": "Uzun süre yüklenme-dinlenme dengesinin bozulmasıyla ortaya çıkan aşırı antrenman sendromunda performans düşer, istirahat nabzı artabilir, uyku ve iştah bozulur, bağışıklık zayıflar. Çözüm yüklenmeyi azaltmak ve dinlenmeyi artırmaktır. Süperkompanzasyonda performans artar; sporcu bradikardisi istirahat nabzının düşmesidir.",
+     "l": 3
+    },
+    {
+     "q": "Çocuk ve gençlerin antrenmanında aşağıdaki ilkelerden hangisi diğerlerine göre daha fazla öne çıkarılmalıdır?",
+     "o": [
+      "Yarışma sonuçlarının her şeyin önünde tutulması",
+      "Dinlenme sürelerinin en aza indirilmesi",
+      "Tek bir branşta erken yaşta yüksek kapsamlı özelleşme",
+      "Çok yönlü temel eğitim ve erken özelleşmeden kaçınma",
+      "Maksimal yüklerle kuvvet çalışması"
+     ],
+     "a": 3,
+     "e": "Çocuklarda motor temel geniş tutulmalı; farklı hareket deneyimleri ileride özelleşmeye sağlam zemin oluşturur, aşırı kullanım sakatlıklarını ve tükenmişliği azaltır. Erken özelleşme, maksimal yükler, sonuç odaklılık ve yetersiz dinlenme çocuk antrenmanında kaçınılması gereken uygulamalardır.",
+     "l": 1
+    },
+    {
+     "q": "Bir futbolcunun maç boyunca tekrarlı sprintlerden sonra hızla toparlanabilmesi için en çok geliştirilmesi gereken özellik aşağıdakilerden hangisidir?",
+     "o": [
+      "Maksimal kuvvet",
+      "Pasif esneklik",
+      "Statik denge",
+      "Reaksiyon sürati",
+      "Aerobik dayanıklılık"
+     ],
+     "a": 4,
+     "e": "Tekrarlı sprintler arasındaki toparlanma (fosfokreatin yenilenmesi, laktatın uzaklaştırılması) büyük ölçüde aerobik sisteme bağlıdır. Aerobik kapasitesi yüksek oyuncu sprintler arasında daha hızlı toparlanır. Maksimal kuvvet, esneklik, statik denge ve reaksiyon sürati önemli olmakla birlikte toparlanmayı doğrudan belirlemez.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen öğrencilerinin aerobik dayanıklılığını ölçmek için aşağıdaki testlerden hangisini seçmelidir?",
+     "o": [
+      "20 m mekik koşusu (çok aşamalı, sesli uyarılı)",
+      "Flamingo denge testi",
+      "El dinamometresi testi",
+      "Dikey sıçrama testi",
+      "Otur-uzan testi"
+     ],
+     "a": 0,
+     "e": "20 m mekik koşusu, sesli uyarılarla giderek hızlanan bir koşu testidir ve aerobik kapasite (tahmini VO₂maks) ölçümü için okul ortamında yaygın kullanılır. Dikey sıçrama çabuk kuvveti, otur-uzan bel-arka bacak esnekliğini, flamingo statik dengeyi, el dinamometresi kavrama kuvvetini ölçer.",
+     "l": 1
+    },
+    {
+     "q": "I. Statik germede pozisyon belirli bir süre sabit tutulur.\nII. Balistik germe, germe refleksini uyararak sakatlık riskini artırabilir.\nIII. Esneklik yalnızca kalıtımla belirlenir, antrenmanla gelişmez.\nEsneklikle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 2,
+     "e": "Statik germede kas son noktada belli bir süre (genellikle 15-30 saniye) tutulur (I doğru). Balistik germe yaylanma içerdiğinden kas iğciğini uyarır, refleks kasılma doğurur ve özellikle hazırlıksız bireylerde sakatlık riskini artırabilir (II doğru). Esneklik eklem yapısı, yaş ve cinsiyetle ilişkili olsa da antrenmanla belirgin şekilde gelişir (III yanlış).",
+     "l": 2
+    },
+    {
+     "q": "Bir ders planında ana bölümde maksimal sürat, teknik öğrenme ve aerobik dayanıklılık çalışmalarına yer verilecektir. Bu çalışmaların bir antrenman birimi içindeki en uygun sırası hangisidir?",
+     "o": [
+      "Maksimal sürat → aerobik dayanıklılık → teknik öğrenme",
+      "Sıralama önemli değildir; tüm çalışmalar yorgunken yapılabilir.",
+      "Aerobik dayanıklılık → maksimal sürat → teknik öğrenme",
+      "Teknik öğrenme / maksimal sürat → aerobik dayanıklılık",
+      "Aerobik dayanıklılık → teknik öğrenme → maksimal sürat"
+     ],
+     "a": 3,
+     "e": "Sinir-kas sisteminin tam dinlenik olmasını gerektiren teknik öğrenme, koordinasyon ve maksimal sürat çalışmaları birimin başında; yorgunluk yaratan dayanıklılık çalışmaları ise sonunda yer alır. Yorgunken teknik öğrenmeye çalışmak hatalı hareket kalıplarının yerleşmesine yol açabilir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki durumların hangisinde yüklenme 'aşırı yüklenme' ilkesine uygun değildir?",
+     "o": [
+      "Kuvvet programında yükün her 2 haftada bir kademeli artırılması",
+      "Öğrencinin 8 hafta boyunca hep aynı mesafeyi, aynı hızda koşması",
+      "Koşu süresinin haftalık olarak birkaç dakika uzatılması",
+      "İnterval dinlenmelerinin kademeli olarak kısaltılması",
+      "Tekrar sayısının uyum sağlandıkça artırılması"
+     ],
+     "a": 1,
+     "e": "Aşırı yüklenme ilkesi, uyum için yüklenmenin organizmanın alışık olduğu düzeyin üzerinde olmasını ve uyum geliştikçe kademeli olarak artırılmasını (progresif yüklenme) gerektirir. Aylarca aynı yüklenmeyle çalışmak, uyum sağlandıktan sonra yeni bir uyaran oluşturmaz; diğer seçeneklerin tümü yüklenmenin kademeli artırılmasına örnektir.",
+     "l": 2
+    },
+    {
+     "q": "Blok periyotlama modelinde yoğunlaştırılmış yüklenme bloklarının sırası genellikle nasıl tanımlanır?",
+     "o": [
+      "Geçiş → müsabaka → hazırlık",
+      "Gerçekleştirme → dönüştürme → biriktirme",
+      "Gerçekleştirme → biriktirme → dönüştürme",
+      "Dönüştürme → gerçekleştirme → biriktirme",
+      "Biriktirme → dönüştürme → gerçekleştirme"
+     ],
+     "a": 4,
+     "e": "Blok periyotlamada (Issurin'in modeli) önce temel motor özelliklerin geliştirildiği biriktirme (akümülasyon), ardından bunların spora özgü yeteneklere aktarıldığı dönüştürme (transmutasyon), son olarak yarışma öncesi toparlanma ve zirvelemeyi içeren gerçekleştirme (realizasyon) bloğu uygulanır. Bu model, birçok yeteneği aynı anda geliştirmeye çalışan klasik yaklaşıma alternatif olarak geliştirilmiştir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "bes_motor_ogrenme",
+   "title": "Motor Gelişim, Motor Öğrenme ve Hareket Eğitimi",
+   "minutes": 9,
+   "summary": [
+    [
+     "Motor gelişim ilkeleri",
+     "Motor gelişim baştan ayağa (sefalokaudal), merkezden çevreye (proksimodistal), genelden özele ve kaba motordan ince motora doğru ilerler. Gelişim sırası tüm çocuklarda benzer, hızı ise bireyseldir. Olgunlaşma ve öğrenme (çevre, deneyim, öğretim) birlikte etkilidir; temel hareketlerin olgun düzeye ulaşması kendiliğinden değil, fırsat ve öğretimle olur."
+    ],
+    [
+     "Gallahue'nün motor gelişim evreleri",
+     "Gallahue modelinde dört evre vardır: refleks hareketler evresi (doğum öncesi-yaklaşık 1 yaş), başlangıç (ilkel) hareketler evresi (doğum-yaklaşık 2 yaş), temel hareketler evresi (yaklaşık 2-7 yaş) ve sportif (özelleşmiş) hareketler evresi (yaklaşık 7 yaş ve sonrası). Temel hareketler evresi başlangıç, temel (elementer) ve olgun aşamalardan; sportif evre geçiş, uygulama ve yaşam boyu kullanım aşamalarından oluşur."
+    ],
+    [
+     "Temel hareket becerileri",
+     "Temel hareket becerileri üç kategoride toplanır: yer değiştirme (lokomotor: yürüme, koşma, sıçrama, sekme, kayma, galop, sekerek koşma), nesne kontrolü (manipülatif: atma, yakalama, ayakla vurma, top sürme, raketle vurma, yuvarlama) ve dengeleme (stabilite: dönme, eğilme, uzanma, tek ayak üstünde durma, takla). Bu beceriler ilkokulda 'hareket yetkinliği' öğrenme alanının temelini oluşturur."
+    ],
+    [
+     "Motor öğrenme aşamaları",
+     "Fitts ve Posner'ın üç aşamalı modelinde bilişsel aşamada öğrenen hareketi anlamaya çalışır, hata çoktur; ilişkisel (çağrışımsal) aşamada hareket inceltilir, tutarlılık artar; otonom (özerk) aşamada hareket dikkat gerektirmeden otomatik yapılır. Gentile modeli fikri kazanma ve sabitleme/çeşitlendirme aşamalarını, Bernstein yaklaşımı serbestlik derecelerinin dondurulması, serbest bırakılması ve kullanılması aşamalarını tanımlar."
+    ],
+    [
+     "Becerilerin sınıflandırılması",
+     "Kas kitlesine göre kaba ve ince beceriler; başlangıç-bitiş noktasına göre ayrık (tek atış), seri (jimnastik serisi) ve sürekli (yüzme, koşu) beceriler; çevrenin öngörülebilirliğine göre kapalı (bowling, serbest atış) ve açık (futbolda pas, tenis karşılama) beceriler ayrımı yapılır. Gentile ayrıca çevresel bağlam ve hareketin işlevini birleştiren iki boyutlu bir sınıflama önermiştir."
+    ],
+    [
+     "Geri bildirim",
+     "Geri bildirim içsel (görev içi duyusal bilgi) ve dışsal/ek (öğretmen, video) olarak ayrılır. Dışsal geri bildirim sonuç bilgisi (hareketin sonucu: 'top potaya girmedi') ve performans bilgisi (hareketin niteliği: 'dirseğin dışa açıldı') biçimindedir. Her denemeden sonra verilen sürekli geri bildirim bağımlılık yaratabilir (rehberlik hipotezi); azalan sıklıkta, bant genişlikli ve özet geri bildirim kalıcı öğrenmeyi destekler."
+    ],
+    [
+     "Alıştırma düzenleri",
+     "Bloklu alıştırmada bir beceri tamamlanmadan diğerine geçilmez, rastgele alıştırmada beceriler karışık sırayla çalışılır. Bağlamsal girişim etkisine göre bloklu alıştırma edinim evresinde, rastgele alıştırma kalıcılık ve transferde daha iyi sonuç verir. Değişken alıştırma şema kuramıyla desteklenir; dağıtılmış alıştırma çoğu durumda toplu alıştırmadan daha etkilidir; karmaşıklığı yüksek, organizasyonu düşük becerilerde parça yöntemi, organizasyonu yüksek becerilerde bütün yöntemi önerilir."
+    ],
+    [
+     "Motor öğrenme kuramları",
+     "Adams'ın kapalı devre kuramı geri bildirim ve algısal iz ile bellek izine dayanır. Schmidt'in şema kuramı genelleştirilmiş motor program ile hatırlama ve tanıma şemalarını açıklar; değişken alıştırmayı destekler. Bilgi işleme yaklaşımında uyaran tanıma, tepki seçme ve tepki programlama evreleri vardır; Hick yasasına göre seçenek sayısı arttıkça tepki zamanı logaritmik olarak artar. Dinamik sistemler yaklaşımı hareketin birey, görev ve çevre kısıtlarının etkileşiminden doğduğunu savunur."
+    ],
+    [
+     "Öğrenme ve performans",
+     "Performans anlık ve geçici koşullardan etkilenen gözlenebilir davranıştır; öğrenme ise alıştırmayla oluşan görece kalıcı değişimdir ve kalıcılık (retention) ile transfer testleriyle değerlendirilir. Transfer olumlu, olumsuz ya da sıfır olabilir; bir uzuvla öğrenilen becerinin diğerine aktarımı iki yanlı (bilateral) transferdir. Dış odaklı dikkat (hareketin etkisine odaklanma) iç odaklı dikkate göre öğrenmeyi genellikle daha çok destekler."
+    ]
+   ],
+   "mustKnow": [
+    "Gelişim yönleri: sefalokaudal (baştan ayağa), proksimodistal (merkezden çevreye), kabadan inceye.",
+    "Gallahue: refleks → başlangıç (ilkel) → temel (yaklaşık 2-7 yaş) → sportif (özelleşmiş) hareketler.",
+    "Temel hareket kategorileri: yer değiştirme, nesne kontrolü, dengeleme.",
+    "Fitts-Posner: bilişsel → ilişkisel → otonom aşama.",
+    "Kapalı beceri: çevre sabit, öngörülebilir; açık beceri: çevre değişken.",
+    "Ayrık (belirgin başlangıç-bitiş), seri (ayrık hareketler zinciri), sürekli (keyfî başlangıç-bitiş) beceri.",
+    "Sonuç bilgisi hareketin sonucunu, performans bilgisi hareketin niteliğini bildirir.",
+    "Bağlamsal girişim: bloklu alıştırma edinimde, rastgele alıştırma kalıcılık ve transferde üstündür.",
+    "Hick yasası: seçenek sayısı arttıkça tepki zamanı artar.",
+    "Öğrenme, kalıcılık ve transfer testleriyle ölçülür; performans geçicidir."
+   ],
+   "haps": [
+    {
+     "f": "Sonuç bilgisi (SB) ile performans bilgisi (PB) farkı?",
+     "b": "SB: hareketin sonucu ('top hedefe 30 cm sağdan geçti'). PB: hareketin niteliği ('dirseğin yeterince bükülmedi').",
+     "hot": true
+    },
+    {
+     "f": "Bloklu mu, rastgele mi?",
+     "b": "Bloklu: alıştırma sırasında daha iyi performans. Rastgele: kalıcılık ve transferde daha iyi öğrenme (bağlamsal girişim etkisi).",
+     "hot": true
+    },
+    {
+     "f": "Fitts-Posner aşamaları ve öğretmenin rolü?",
+     "b": "Bilişsel: kısa açıklama, model, basit ipucu. İlişkisel: alıştırma, ayrıntılı geri bildirim. Otonom: dikkati stratejiye ve değişken koşullara yönlendirme."
+    },
+    {
+     "f": "Kapalı ve açık beceri örnekleri?",
+     "b": "Kapalı: serbest atış, bowling, golf vuruşu. Açık: futbolda dripling, tenis karşılama, voleybolda manşet savunma."
+    },
+    {
+     "f": "Bütün mü, parça mı?",
+     "b": "Karmaşıklığı yüksek ve organizasyonu (parçalar arası bağımlılık) düşükse parça; organizasyonu yüksekse bütün yöntem."
+    },
+    {
+     "f": "Schmidt şema kuramında hatırlama ve tanıma şeması?",
+     "b": "Hatırlama şeması hareketi üretmek için parametreleri seçer; tanıma şeması hareketi değerlendirip hatayı saptar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir bebeğin önce başını kontrol edebilmesi, ardından oturabilmesi ve daha sonra ayakta durabilmesi hangi gelişim ilkesine örnektir?",
+     "o": [
+      "Sefalokaudal (baştan ayağa) gelişim",
+      "Proksimodistal (merkezden çevreye) gelişim",
+      "İnce motordan kaba motora gelişim",
+      "Özelden genele gelişim",
+      "Kritik dönem ilkesi"
+     ],
+     "a": 0,
+     "e": "Motor kontrolün baştan başlayıp ayaklara doğru ilerlemesi sefalokaudal gelişimdir. Proksimodistal gelişim gövdeye yakın kasların uç kısımlardan önce kontrol edilmesidir (önce kol, sonra parmaklar). Gelişim kabadan inceye ve genelden özele ilerler; seçeneklerdeki ters ifadeler yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "Gallahue'nün motor gelişim modeline göre yaklaşık 2-7 yaşları kapsayan ve koşma, sıçrama, atma, yakalama gibi becerilerin kazanıldığı evre hangisidir?",
+     "o": [
+      "Sportif (özelleşmiş) hareketler evresi",
+      "Temel hareketler evresi",
+      "Yaşam boyu kullanım evresi",
+      "Refleks hareketler evresi",
+      "Başlangıç (ilkel) hareketler evresi"
+     ],
+     "a": 1,
+     "e": "Gallahue modelinde temel hareketler evresi yaklaşık 2-7 yaşları kapsar ve başlangıç, temel (elementer) ve olgun aşamalarından oluşur. Refleks evresi doğum öncesinden yaklaşık 1 yaşa, başlangıç evresi yaklaşık 2 yaşa kadardır; sportif evre yaklaşık 7 yaştan sonra başlar. Yaşam boyu kullanım, sportif evrenin bir aşamasıdır, ayrı bir evre değildir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi yer değiştirme (lokomotor) becerisi değildir?",
+     "o": [
+      "Galop",
+      "Sekme",
+      "Top sürme",
+      "Kayma (yana kayarak adım)",
+      "Sıçrama"
+     ],
+     "a": 2,
+     "e": "Top sürme bir nesnenin kontrolünü gerektirdiği için nesne kontrolü (manipülatif) becerisidir. Galop, sekme, yana kayma ve sıçrama vücudun bir noktadan diğerine taşınmasını sağlayan yer değiştirme becerileridir.",
+     "l": 1
+    },
+    {
+     "q": "Basketbol serbest atışı ile futbolda rakip baskısı altında pas verme becerileri, Poulton'un çevresel öngörülebilirliğe dayalı sınıflamasına göre sırasıyla nasıl nitelendirilir?",
+     "o": [
+      "İnce – kaba",
+      "Seri – sürekli",
+      "Açık – kapalı",
+      "Kapalı – açık",
+      "Sürekli – ayrık"
+     ],
+     "a": 3,
+     "e": "Serbest atışta pota, mesafe ve zamanlama sabittir; çevre öngörülebilir olduğu için kapalı beceridir. Rakip baskısı altında pas vermede çevre sürekli değişir; bu açık beceridir. Sürekli-ayrık-seri ayrımı başlangıç-bitiş noktalarına, ince-kaba ayrımı kas kitlesine dayalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci voleybolda servis atışını yeni öğrenmektedir; hareketi yaparken sürekli yüksek sesle kendine yönergeler vermekte, sık hata yapmakta ve öğretmenin modeline sık sık bakmaktadır. Fitts ve Posner'a göre öğrenci hangi aşamadadır?",
+     "o": [
+      "İlişkisel (çağrışımsal) aşama",
+      "Otonom (özerk) aşama",
+      "Sabitleme aşaması",
+      "Serbestlik derecelerinin kullanılması aşaması",
+      "Bilişsel aşama"
+     ],
+     "a": 4,
+     "e": "Bilişsel aşamada öğrenen hareketin ne olduğunu anlamaya çalışır, kendine sözel yönergeler verir, hata çok ve performans tutarsızdır. İlişkisel aşamada hareket inceltilir, hatalar azalır; otonom aşamada dikkat gerektirmeden yapılır. Sabitleme Gentile'nin, serbestlik derecelerinin kullanılması Bernstein'ın modelinde ileri aşamalardır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen öğrencisine \"Atışında top hedefin 40 cm sağından geçti\" diyor. Bu geri bildirim türü hangisidir?",
+     "o": [
+      "Sonuç bilgisi",
+      "Kinestetik geri bildirim",
+      "Bant genişlikli geri bildirim",
+      "Performans bilgisi",
+      "İçsel geri bildirim"
+     ],
+     "a": 0,
+     "e": "Hareketin çevredeki sonucunu (hedefe göre konum) bildiren dışsal geri bildirim sonuç bilgisidir. Performans bilgisi hareketin niteliğine ('dirseğin açıldı') ilişkindir. İçsel ve kinestetik geri bildirim öğrenenin kendi duyularından gelir. Bant genişlikli geri bildirim, yalnızca hata belirli bir sınırı aştığında verilen geri bildirim biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen yeni öğrenilen bir beceride her denemeden sonra ayrıntılı geri bildirim vermiştir. Alıştırma sırasında performans çok iyi olmasına rağmen bir hafta sonraki kalıcılık testinde öğrencilerin başarısı belirgin düşmüştür. Bu durum en iyi hangi kavramla açıklanır?",
+     "o": [
+      "Bağlamsal girişim etkisi",
+      "Rehberlik hipotezi (geri bildirime bağımlılık)",
+      "Hick yasası",
+      "Psikolojik refrakter dönem",
+      "İki yanlı transfer"
+     ],
+     "a": 1,
+     "e": "Rehberlik hipotezine göre sık ve sürekli dışsal geri bildirim alıştırma sırasında performansı yükseltir, ancak öğrenenin içsel hata saptama becerisini geliştirmesini engelleyerek bağımlılık yaratır; geri bildirim çekilince performans düşer. Bağlamsal girişim alıştırma sırasıyla, Hick yasası seçenek sayısı ve tepki zamanıyla, refrakter dönem art arda gelen uyaranlarla ilgilidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen basketbolda turnike, set şut ve bounce pas becerilerini aynı derste karışık sırayla çalıştırıyor. Bu alıştırma düzeninin olası etkisiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Bağlamsal girişimi azaltarak öğrenmeyi kolaylaştırır.",
+      "Öğrenmeyi etkilemez; yalnızca motivasyonu artırır.",
+      "Alıştırma sırasında performans bloklu alıştırmaya göre daha düşük olabilir, ancak kalıcılık ve transfer daha iyi olur.",
+      "Hem alıştırma sırasında hem kalıcılık testinde bloklu alıştırmadan kesinlikle daha düşük sonuç verir.",
+      "Yalnızca otonom aşamadaki sporcularda kullanılabilir, başlangıç düzeyinde yasaktır."
+     ],
+     "a": 2,
+     "e": "Rastgele (karışık) alıştırma yüksek bağlamsal girişim yaratır: Her denemede farklı bir hareket planının yeniden oluşturulması alıştırma sırasında performansı düşürebilir, ancak daha derin işlemleme sağlayarak kalıcılığı ve transferi artırır. Başlangıç düzeyinde ilk aşamalarda bloklu alıştırma ile başlayıp rastgeleye geçmek önerilse de yasak değildir.",
+     "l": 2
+    },
+    {
+     "q": "Schmidt'in şema kuramına göre çocuklara topu farklı mesafelere ve farklı hedeflere atma fırsatı veren bir alıştırma düzeninin üstünlüğü nedir?",
+     "o": [
+      "Sabit alıştırma kadar etkili değildir, çünkü her atış farklıdır.",
+      "Yalnızca kapalı becerilerin öğrenilmesinde işe yarar.",
+      "Geri bildirim gereksinimini tümüyle ortadan kaldırır.",
+      "Değişken alıştırma, genelleştirilmiş motor programın parametrelerini seçmeye yarayan şemayı güçlendirerek yeni durumlara transferi artırır.",
+      "Genelleştirilmiş motor programın göreli zamanlamasını sürekli değiştirir."
+     ],
+     "a": 3,
+     "e": "Şema kuramında genelleştirilmiş motor programın değişmez özellikleri (sıra, göreli zamanlama, göreli kuvvet) korunur; toplam süre, toplam kuvvet ve kas seçimi gibi parametreler duruma göre ayarlanır. Değişken alıştırma, parametre seçimini sağlayan hatırlama şemasını güçlendirir ve yeni koşullara transferi artırır. Göreli zamanlama programın değişmez özelliğidir.",
+     "l": 2
+    },
+    {
+     "q": "Hick yasasına göre bir kalecinin olası şut yönü sayısı arttıkça tepki zamanı nasıl değişir?",
+     "o": [
+      "Doğrusal olarak iki katına çıkar.",
+      "Yalnızca sesli uyaranlarda değişir.",
+      "Seçenek sayısından bağımsız olarak sabit kalır.",
+      "Seçenek sayısı arttıkça kısalır.",
+      "Seçenek sayısının logaritmasıyla orantılı olarak artar."
+     ],
+     "a": 4,
+     "e": "Hick yasası, seçimli tepki zamanının uyaran-tepki seçeneklerinin sayısının logaritmasıyla doğrusal ilişkili olarak arttığını belirtir. Bu nedenle hücum oyuncuları rakibin seçenek sayısını artıran aldatıcı hareketler kullanır; savunmacılar ise ipuçlarını okuyarak (beklenti) seçenekleri azaltmaya çalışır.",
+     "l": 2
+    },
+    {
+     "q": "I. Yüzme\nII. Hentbolde kale atışı\nIII. Artistik jimnastikte yer hareketleri serisi\nYukarıdaki beceriler sürekli-ayrık-seri sınıflamasına göre sırasıyla nasıl sınıflandırılır?",
+     "o": [
+      "Sürekli – Ayrık – Seri",
+      "Ayrık – Sürekli – Seri",
+      "Seri – Ayrık – Sürekli",
+      "Sürekli – Seri – Ayrık",
+      "Ayrık – Seri – Sürekli"
+     ],
+     "a": 0,
+     "e": "Yüzmede başlangıç ve bitiş noktası kendiliğinden belirlenmez, döngüsel hareket tekrarlanır: sürekli. Kale atışının belirgin başlangıç ve bitişi vardır: ayrık. Jimnastik serisi birbirine bağlanan ayrık hareketlerden oluşur: seri.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci sağ eliyle top sürmeyi öğrendikten sonra hiç çalışmadığı sol eliyle de başlangıç düzeyinden belirgin biçimde daha iyi top sürebilmektedir. Bu durum hangi kavramla açıklanır?",
+     "o": [
+      "Bağlamsal girişim",
+      "İki yanlı (bilateral) transfer",
+      "Otonom aşama",
+      "Olumsuz transfer",
+      "Sıfır transfer"
+     ],
+     "a": 1,
+     "e": "Bir uzuvla öğrenilen becerinin karşı uzva aktarılması iki yanlı (bilateral) transferdir; genellikle olumlu yöndedir. Olumsuz transfer önceki öğrenmenin yeni öğrenmeyi zorlaştırmasıdır (tenis vuruşunun badmintonda bilek kullanımını bozması gibi); sıfır transferde etki yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen 'performans ile öğrenme' ayrımını açıklıyor. Aşağıdakilerden hangisi öğrenmenin gerçekleştiğine ilişkin en güçlü kanıttır?",
+     "o": [
+      "Alıştırmanın son denemesinde en yüksek puanın alınması",
+      "Öğretmenin her denemeden sonra övgüde bulunması",
+      "Alıştırmadan bir hafta sonra yapılan testte ve farklı koşullarda becerinin başarıyla sergilenmesi",
+      "Öğrencinin alıştırma sırasında hiç hata yapmaması",
+      "Öğrencinin hareketi çok hızlı tamamlaması"
+     ],
+     "a": 2,
+     "e": "Öğrenme, alıştırmayla ortaya çıkan görece kalıcı bir değişimdir; geçici etkiler ortadan kalktıktan sonra yapılan kalıcılık testleri ve farklı koşullardaki transfer testleriyle değerlendirilir. Alıştırma sırasındaki performans yorgunluk, motivasyon ve geri bildirim gibi geçici etmenlerden etkilenir; tek başına öğrenmenin kanıtı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Yüzmede kulaç hareketini öğreten bir öğretmen, önce kol hareketini, sonra bacak hareketini ayrı ayrı çalıştırıp ardından birleştiriyor. Bu yöntemin uygun olmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Parçalar arası zamanlama ilişkisinin çok sıkı olması",
+      "Becerinin kapalı beceri olması nedeniyle parça yöntemin zorunlu olması",
+      "Becerinin karmaşıklığının düşük, organizasyonunun yüksek olması",
+      "Becerinin karmaşıklığının yüksek, parçalar arasındaki organizasyonun görece düşük olması",
+      "Becerinin ayrık ve çok kısa süreli olması"
+     ],
+     "a": 3,
+     "e": "Naylor ve Briggs'in yaklaşımına göre karmaşıklığı yüksek (çok bileşenli) ve parçaları görece bağımsız (organizasyonu düşük) becerilerde parça yöntemi uygundur. Parçaların zamanlaması sıkı biçimde birbirine bağlıysa (organizasyon yüksekse; örneğin golf vuruşu, smaçta sıçrama-vuruş) bütün yöntem tercih edilir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen öğrencilere 'Topa vururken ayağının iç kısmına odaklan' yerine 'Topun hedefteki koniye doğru gitmesine odaklan' yönergesini veriyor. Bu tercihin motor öğrenme açısından gerekçesi hangisidir?",
+     "o": [
+      "İç odaklı dikkat her zaman daha etkili olduğu için bilinçli olarak güçlük yaratılmaktadır.",
+      "Dış odaklı dikkat yalnızca otonom aşamadaki sporcular için yararlıdır.",
+      "Dikkat odağının öğrenme üzerinde hiçbir etkisi yoktur.",
+      "Bu yönerge performans bilgisi türünde bir geri bildirimdir.",
+      "Dış odaklı dikkat, hareketin daha otomatik kontrolünü destekleyerek öğrenmeyi genellikle iç odaklı dikkatten daha çok kolaylaştırır."
+     ],
+     "a": 4,
+     "e": "Wulf ve arkadaşlarının çalışmalarına göre dikkatin hareketin çevredeki etkisine (dış odak) yöneltilmesi, vücut bölümlerine (iç odak) yöneltilmesine göre hem performansı hem öğrenmeyi genellikle daha çok destekler; bunun hareketin daha otomatik kontrolüne izin vermesiyle ilgili olduğu düşünülür. Söz konusu ifade bir yönergedir, hareket sonrası geri bildirim değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bernstein'ın motor öğrenme yaklaşımına göre yeni bir beceriyi öğrenen kişinin başlangıçta eklemlerini kilitler gibi katı hareket etmesi hangi aşamaya karşılık gelir?",
+     "o": [
+      "Serbestlik derecelerinin dondurulması",
+      "Çeşitlendirme",
+      "Otonom aşama",
+      "Serbestlik derecelerinin serbest bırakılması",
+      "Serbestlik derecelerinin kullanılması"
+     ],
+     "a": 0,
+     "e": "Bernstein'a göre öğrenen başlangıçta kontrol edilmesi gereken serbestlik derecelerinin sayısını azaltmak için eklemleri birbirine kilitler (dondurma). İlerledikçe eklemler serbest bırakılır ve daha akıcı koordinasyon kurulur; en ileri aşamada mekanik ve elastik güçlerden yararlanılır (kullanma). Çeşitlendirme Gentile'nin, otonom aşama Fitts-Posner'ın modelindedir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 3. sınıf öğrencilerinin atma becerisini değerlendirirken, bir öğrencinin atış sırasında aynı taraf ayağını öne attığını ve gövde rotasyonu kullanmadığını gözlemliyor. Bu öğrencinin atma becerisi hangi düzeydedir ve öğretmen ne yapmalıdır?",
+     "o": [
+      "Olgun düzeydedir; sportif becerilere geçmelidir.",
+      "Olgun düzeye ulaşmamıştır; karşı ayakla adım ve gövde rotasyonuna yönelik ipuçlarıyla alıştırma fırsatı vermelidir.",
+      "Refleks evresindedir; tıbbi değerlendirme istemelidir.",
+      "Bu özellikler olgun atışın göstergesidir; değişiklik gerekmez.",
+      "Yaşı gereği olgunlaşma kendiliğinden tamamlanacağından müdahale gerekmez."
+     ],
+     "a": 1,
+     "e": "Olgun atışta topu atan kolun karşısındaki ayakla adım alınır ve gövde rotasyonuyla kuvvet aktarılır. Aynı taraf ayak ve rotasyonsuz atış başlangıç-temel düzey özelliğidir. Temel hareketlerin olgun düzeye ulaşması yalnızca yaşla değil, alıştırma fırsatı, öğretim ve geri bildirimle olur.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen alıştırmalarda yalnızca öğrencinin hatası belirlenen bir tolerans aralığının dışına çıktığında geri bildirim vermektedir. Bu geri bildirim türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Ortalama geri bildirim",
+      "İçsel geri bildirim",
+      "Bant genişlikli geri bildirim",
+      "Özet geri bildirim",
+      "Anlık sürekli geri bildirim"
+     ],
+     "a": 2,
+     "e": "Bant genişlikli geri bildirimde önceden belirlenen bir doğruluk aralığı vardır; performans bu aralıktaysa geri bildirim verilmez (bu durum öğrenciye 'doğru' bilgisi de taşır), aralık dışına çıkınca verilir. Özet geri bildirim birkaç denemenin sonunda her birine ilişkin, ortalama geri bildirim ise birkaç denemenin ortalamasına ilişkin bilgi verir.",
+     "l": 3
+    },
+    {
+     "q": "Motor öğrenme ve gelişim alanındaki kuramcı-kavram eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Fitts ve Posner – Üç aşamalı motor öğrenme modeli",
+      "Gentile – Fikri kazanma ve sabitleme/çeşitlendirme aşamaları",
+      "Bernstein – Serbestlik dereceleri sorunu",
+      "Adams – Şema kuramı",
+      "Gallahue – Kum saati motor gelişim modeli"
+     ],
+     "a": 3,
+     "e": "Şema kuramı Richard Schmidt'e (1975) aittir. Jack Adams kapalı devre kuramını (1971) geliştirmiştir. Diğer eşleştirmeler doğrudur: Fitts-Posner üç aşamalı model, Gentile iki aşamalı model, Bernstein serbestlik dereceleri, Gallahue kum saati modeli.",
+     "l": 2
+    },
+    {
+     "q": "I. Moro refleksi\nII. Babinski refleksi\nIII. Palmar yakalama refleksi\nIV. Sekme becerisi\nYukarıdakilerden hangileri Gallahue modelinin refleks hareketler evresinde görülür?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Moro (irkilme), Babinski (ayak tabanı uyarılınca parmakların yelpaze gibi açılması) ve palmar yakalama refleksleri yaşamın ilk aylarında görülen ilkel reflekslerdir ve zamanla kaybolur. Sekme ise temel hareketler evresinde kazanılan bir yer değiştirme becerisidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki durumların hangisinde olumsuz transfer beklenir?",
+     "o": [
+      "Hentbolda atış öğrenen öğrencinin voleybol smaçını daha kolay öğrenmesi",
+      "Sağ elle top sürmeyi öğrenenin sol elle de gelişme göstermesi",
+      "Çim hokeyi deneyiminin satrança hiçbir etkisinin olmaması",
+      "Kısa mesafe yüzme çalışmasının uzun mesafe yüzmeye katkı sağlaması",
+      "Tenisçinin badmintona başladığında bilek yerine sabit bilekle vuruş yapma alışkanlığını sürdürmesi"
+     ],
+     "a": 4,
+     "e": "Olumsuz transfer, önceki öğrenmenin benzer uyaranlara farklı tepki gerektiren yeni bir beceriyi zorlaştırmasıdır. Tenis vuruşundaki sabit bilek kullanımı badmintondaki bilek kırma vuruşunu olumsuz etkileyebilir. Hentbol atışı-smaç ve iki elle top sürme olumlu transfere, çim hokeyi-satranç sıfır transfere örnektir.",
+     "l": 2
+    },
+    {
+     "q": "Uyaranın ortaya çıkışı ile hareketin başlaması arasındaki sürede bilgi işleme yaklaşımına göre gerçekleşen evrelerin doğru sırası aşağıdakilerden hangisidir?",
+     "o": [
+      "Uyaranı tanıma → Tepki programlama → Tepki seçme",
+      "Uyaranı tanıma → Tepki seçme → Tepki programlama",
+      "Tepki seçme → Tepki programlama → Uyaranı tanıma",
+      "Tepki seçme → Uyaranı tanıma → Tepki programlama",
+      "Tepki programlama → Tepki seçme → Uyaranı tanıma"
+     ],
+     "a": 1,
+     "e": "Bilgi işleme modelinde önce uyaran algılanır ve tanınır (ne oldu?), ardından uygun tepki seçilir (ne yapmalıyım?), son olarak seçilen tepki için motor program hazırlanır ve kaslara iletilir (nasıl yapacağım?). Tepki zamanı bu üç evrenin toplamını yansıtır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci kapalı bir becerinin (dart atışı) ilişkisel aşamasından otonom aşamasına geçmektedir. Bu geçişte aşağıdakilerden hangisinin görülmesi beklenmez?",
+     "o": [
+      "Hareketi yaparken dikkatin büyük bölümünün hareketin ayrıntılarına harcanması",
+      "Performans tutarlılığının artması",
+      "Hatalarını kendi kendine fark edip düzeltebilmesi",
+      "Hareket yaparken aynı anda başka bir işe dikkat verebilmesi",
+      "Gereksiz kas gerginliğinin azalması"
+     ],
+     "a": 0,
+     "e": "Otonom aşamada hareket büyük ölçüde otomatikleşir ve az dikkat gerektirir; bu nedenle öğrenen aynı anda ikinci bir göreve dikkat verebilir, tutarlılık artar, hatalarını kendisi saptar ve hareket ekonomik hâle gelir. Dikkatin büyük bölümünün hareketin ayrıntılarına harcanması bilişsel aşamanın özelliğidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen 50 dakikalık bir derste yeni bir beceriyi 40 dakika ara vermeden çalıştırmak yerine 10'ar dakikalık bölümlere ayırıp araya başka etkinlikler yerleştirmektedir. Bu düzenleme hangi alıştırma türüdür ve genel olarak hangi sonucu doğurur?",
+     "o": [
+      "Sabit alıştırma; şema oluşumunu güçlendirir.",
+      "Zihinsel alıştırma; fiziksel alıştırmanın yerini tamamen alır.",
+      "Toplu alıştırma; alıştırma süresini artırarak öğrenmeyi en üst düzeye çıkarır.",
+      "Dağıtılmış alıştırma; özellikle sürekli becerilerde yorgunluğu azaltarak öğrenmeyi destekler.",
+      "Bloklu alıştırma; bağlamsal girişimi en yükseğe çıkarır."
+     ],
+     "a": 3,
+     "e": "Alıştırma oturumlarının dinlenme ya da başka etkinliklerle bölünmesi dağıtılmış alıştırmadır. Araştırmalar özellikle sürekli becerilerde dağıtılmış alıştırmanın toplu alıştırmaya göre öğrenmeyi daha çok desteklediğini göstermektedir; toplu alıştırmada yorgunluk ve dikkat kaybı öğrenmeyi olumsuz etkileyebilir. Bloklu-rastgele ve sabit-değişken ayrımları başka boyutlara ilişkindir.",
+     "l": 3
+    },
+    {
+     "q": "Genelleştirilmiş motor program (GMP) kavramına göre aşağıdakilerden hangisi bir atış hareketinin değişmez (değişmeyen) özelliğidir?",
+     "o": [
+      "Hareketin toplam süresi",
+      "Kullanılan toplam kuvvet",
+      "Hareketi yapan kas grupları (uzuv seçimi)",
+      "Atışın hedef mesafesi",
+      "Hareket bölümlerinin göreli zamanlaması"
+     ],
+     "a": 4,
+     "e": "Schmidt'e göre bir GMP'nin değişmez özellikleri olayların sırası, göreli zamanlama ve göreli kuvvettir. Toplam süre, toplam kuvvet ve kas/uzuv seçimi parametrelerdir; duruma göre ayarlanır. Hedef mesafesi bir çevre koşuludur ve parametre seçimini etkiler.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen yeni bir jimnastik hareketini öğretmeden önce öğrencilerin hareketi gözlerini kapatıp zihinlerinde ayrıntılı olarak canlandırmalarını istiyor. Bu uygulamayla ilgili hangisi doğrudur?",
+     "o": [
+      "Zihinsel alıştırma, fiziksel alıştırmayla birleştirildiğinde öğrenmeye katkı sağlar.",
+      "Zihinsel alıştırma yalnızca otonom aşamada yapılabilir.",
+      "Zihinsel alıştırma yalnızca dayanıklılık performansını geliştirir.",
+      "Zihinsel alıştırmanın motor öğrenmeye hiçbir etkisi yoktur.",
+      "Zihinsel alıştırma fiziksel alıştırmanın yerine tamamen geçebilir."
+     ],
+     "a": 0,
+     "e": "Araştırmalar zihinsel alıştırmanın (imgeleme) hiç alıştırma yapmamaya göre öğrenmeyi desteklediğini, fiziksel alıştırmayla birleştirildiğinde en iyi sonucu verdiğini, ancak fiziksel alıştırmanın tamamen yerini tutmadığını göstermektedir. Her aşamada kullanılabilir; özellikle hareketin bilişsel bileşenleri ve sıralamasının öğrenilmesine katkı sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki tabloda bir beceri için iki grubun alıştırma ve kalıcılık testi ortalama puanları verilmiştir (yüksek puan daha iyi):\nGrup X (bloklu): alıştırma sonu 82, bir hafta sonra kalıcılık 61\nGrup Y (rastgele): alıştırma sonu 70, bir hafta sonra kalıcılık 74\nBu verilere göre aşağıdaki yorumlardan hangisi en doğrudur?",
+     "o": [
+      "X grubu daha iyi öğrenmiştir, çünkü alıştırma sonu puanı daha yüksektir.",
+      "Y grubu alıştırma sırasında daha düşük performans göstermesine karşın beceriyi daha kalıcı öğrenmiştir.",
+      "İki grup arasında öğrenme bakımından fark yoktur.",
+      "Rastgele alıştırma hem edinimde hem kalıcılıkta üstündür.",
+      "Kalıcılık testleri öğrenmeyi değerlendirmek için kullanılamaz."
+     ],
+     "a": 1,
+     "e": "Bu veriler bağlamsal girişim etkisinin tipik örüntüsüdür: Bloklu grup alıştırma sırasında daha iyi performans gösterir, ancak kalıcılık testinde rastgele grup üstündür. Öğrenme kalıcılık testiyle değerlendirildiği için Y grubu daha iyi öğrenmiştir. Edinim evresinde ise rastgele grup daha düşüktür.",
+     "l": 3
+    },
+    {
+     "q": "Dinamik sistemler yaklaşımına göre bir çocuğun koşarken yürümeye ya da yürürken koşmaya kendiliğinden geçmesi en iyi nasıl açıklanır?",
+     "o": [
+      "Yalnızca refleks mekanizmalarının devreye girmesi",
+      "Kalıcılık testinde ortaya çıkan transfer etkisi",
+      "Birey, görev ve çevre kısıtlarının etkileşimiyle hareket örüntüsünün kendiliğinden yeniden düzenlenmesi",
+      "Merkezî sinir sisteminde depolanmış ayrıntılı bir motor programın bilinçli seçimi",
+      "Sonuç bilgisine dayalı olarak öğretmenin müdahalesi"
+     ],
+     "a": 2,
+     "e": "Dinamik sistemler yaklaşımı hareketin önceden depolanmış programlardan değil, birey (bacak uzunluğu, kuvvet), görev (hız) ve çevre (zemin) kısıtlarının etkileşiminden kendiliğinden örgütlendiğini savunur; hız kritik bir değere ulaşınca örüntü yürümeden koşuya geçer. Motor program açıklaması bilgi işleme/şema yaklaşımına aittir.",
+     "l": 3
+    },
+    {
+     "q": "Bandura'nın gözlem yoluyla öğrenme kuramına göre bir öğrencinin öğretmeninin gösterdiği hentbol atışını izleyip daha sonra yapabilmesi için gereken süreçlerin doğru sırası hangisidir?",
+     "o": [
+      "Güdülenme → Dikkat → Motor üretim → Hatırda tutma",
+      "Hatırda tutma → Dikkat → Güdülenme → Motor üretim",
+      "Motor üretim → Dikkat → Hatırda tutma → Güdülenme",
+      "Dikkat → Hatırda tutma → Motor üretim (yeniden üretim) → Güdülenme",
+      "Dikkat → Motor üretim → Hatırda tutma → Güdülenme"
+     ],
+     "a": 3,
+     "e": "Bandura'ya göre gözlem yoluyla öğrenmede önce modele dikkat edilir, gözlenen davranış sembolik olarak bellekte tutulur, ardından motor olarak yeniden üretilir; davranışın sergilenmesi ise güdülenmeye bağlıdır. Bu nedenle beden eğitiminde modelin net, yavaş ve önemli noktaları vurgulayarak sunulması önerilir.",
+     "l": 2
+    },
+    {
+     "q": "Basketbolda bir hücum oyuncusu şut aldatmacası yapıp savunmacı sıçradıktan hemen sonra gerçek şutunu atıyor. Savunmacının ikinci harekete (gerçek şuta) geç tepki vermesi hangi kavramla açıklanır?",
+     "o": [
+      "Serbestlik derecelerinin dondurulması",
+      "Bağlamsal girişim etkisi",
+      "Bant genişlikli geri bildirim",
+      "İki yanlı transfer",
+      "Psikolojik refrakter dönem"
+     ],
+     "a": 4,
+     "e": "Birbirine çok yakın aralıkla gelen iki uyarandan ikincisine verilen tepki, birincisinin işlenmesi sürerken gecikir; buna psikolojik refrakter dönem denir. Aldatıcı hareketler (çalım, şut aldatmacası) bu gecikmeden yararlanır. Diğer kavramlar geri bildirim, transfer, öğrenme aşaması ve alıştırma düzeniyle ilgilidir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "bes_ogretim",
+   "title": "Beden Eğitimi Öğretim Yöntemleri ve Program",
+   "minutes": 9,
+   "summary": [
+    [
+     "Mosston öğretim stilleri yelpazesi",
+     "Mosston ve Ashworth'un yelpazesi, öğretme-öğrenme sürecindeki kararların öğretmen ile öğrenci arasında nasıl paylaşıldığına dayanır. Kararlar hazırlık (etkileşim öncesi), uygulama (etkileşim) ve değerlendirme (etkileşim sonrası) kümelerinde toplanır. Yelpaze komut stilinden (tüm kararlar öğretmende) kendi kendine öğretim stiline (tüm kararlar öğrencide) uzanan on bir stilden oluşur."
+    ],
+    [
+     "Yeniden üretim stilleri (A-E)",
+     "Komut (A), alıştırma (B), eşli/karşılıklı (C), kendini kontrol (D) ve katılım/çok düzeyli (E) stilleri bilinen bir bilgi ya da hareketin yeniden üretilmesine yöneliktir. Alıştırma stilinde uygulama kararları öğrenciye geçer; eşli stilde gözlemci öğrenci ölçüt kartıyla uygulayıcıya geri bildirim verir; kendini kontrol stilinde öğrenci kendi performansını ölçütlerle değerlendirir; katılım stilinde öğrenci başlangıç düzeyini kendisi seçer (eğimli ip örneği)."
+    ],
+    [
+     "Üretim stilleri (F-K)",
+     "Yönlendirilmiş buluş (F), yakınsak buluş/problem çözme (G), ıraksak buluş (H), öğrencinin tasarladığı bireysel program (I), öğrencinin başlattığı stil (J) ve kendi kendine öğretim (K) yeni bilgi ya da hareket üretmeyi amaçlar. E ile F arasındaki sınır 'buluş eşiği' olarak adlandırılır. Yönlendirilmiş buluşta öğretmen ardışık sorularla tek bir doğru yanıta götürür; ıraksak buluşta bir soruna birden çok doğru yanıt üretilir."
+    ],
+    [
+     "Öğretim yöntemleri ve modeller",
+     "Bütün, parça ve karma (bütün-parça-bütün) yöntemleri hareketin öğretiminde temel yöntemlerdir. Oyun merkezli yaklaşım (Anlamak İçin Oyun Öğretimi, TGfU) taktik farkındalığı teknikten önceye alır; Spor Eğitimi Modeli (Siedentop) sezon, takım üyeliği ve rollerle gerçek spor deneyimi yaşatır; Kişisel ve Sosyal Sorumluluk Modeli (Hellison) sorumluluk düzeyleriyle duyuşsal gelişimi hedefler."
+    ],
+    [
+     "Ders planı ve sınıf yönetimi",
+     "Ders planı kazanım, araç-gereç, öğretme-öğrenme etkinlikleri ve ölçme-değerlendirme öğelerini içerir; uygulama giriş/hazırlık (ısınma), gelişme (ana bölüm) ve sonuç (soğuma, değerlendirme) bölümlerinden oluşur. Etkin öğrenme zamanını artırmak için rutinler, açık sinyaller, hızlı grup oluşturma, yeterli araç ve öğrencilerin bekleme süresini en aza indiren organizasyon (istasyon, eşli çalışma) kullanılır."
+    ],
+    [
+     "Beden eğitimi programı",
+     "İlkokulda 'Oyun ve Fiziki Etkinlikler', ortaokulda 'Beden Eğitimi ve Spor', ortaöğretimde 'Beden Eğitimi ve Spor' dersleri yer alır. Programlar hareket yetkinliği ile aktif ve sağlıklı yaşam (sağlıklı hayat) eksenlerini temel alır; fiziksel etkinlik kartları ve oyun temelli etkinlikler yaygın kullanılır. Program adları ve yapısı güncellenebildiği için güncel MEB programı esas alınmalıdır."
+    ],
+    [
+     "Ölçme ve değerlendirme",
+     "Beden eğitiminde süreç ve ürün birlikte değerlendirilir. Kontrol listesi davranışın varlığını/yokluğunu, dereceleme ölçeği niteliğini derecelendirir, dereceli puanlama anahtarı (rubrik) ölçütleri ve performans düzeylerini tanımlar; bütüncül ve analitik türleri vardır. Akran ve öz değerlendirme, gözlem formu, portfolyo ve fiziksel uygunluk testleri (ör. ölçüt dayanaklı sağlıkla ilişkili uygunluk testleri) kullanılır."
+    ],
+    [
+     "Uyarlanmış beden eğitimi",
+     "Özel gereksinimli öğrencilerin derse etkin katılımı için araç-gereç, kurallar, alan, süre ve öğretim yöntemi uyarlanır; bireyselleştirilmiş eğitim programı (BEP) esas alınır. Görme yetersizliğinde sesli top, sözel ve dokunsal ipuçları; işitme yetersizliğinde görsel sinyaller; zihinsel yetersizlikte kısa yönerge, model ve tekrar; Down sendromunda atlantoaksiyel instabilite riski nedeniyle boyuna aşırı yük bindiren hareketlerde dikkat gerekir."
+    ],
+    [
+     "Güvenlik",
+     "Ders öncesi alan ve araç kontrolü, uygun giysi, ısınma, açık kurallar, yaşa ve düzeye uygun etkinlik, sürekli gözetim ve jimnastikte yardım-koruma (emniyet alma) temel güvenlik önlemleridir. Öğrencilerin sağlık durumu (astım, diyabet, epilepsi, kalp sorunları) önceden bilinmeli, sıcak havada sıvı alımı ve gölge sağlanmalı, ilk yardım çantası ve acil durum planı hazır bulunmalıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Mosston yelpazesi: 11 stil, A Komut → K Kendi kendine öğretim; ölçüt karar dağılımıdır.",
+    "Karar kümeleri: hazırlık (etkileşim öncesi), uygulama (etkileşim), değerlendirme (etkileşim sonrası).",
+    "Eşli stil: uygulayıcı-gözlemci-öğretmen; gözlemci ölçüt kartıyla geri bildirim verir.",
+    "Katılım stili: öğrenci başlangıç düzeyini seçer; eğimli ip örneği.",
+    "Buluş eşiği E ile F arasındadır; F yönlendirilmiş buluş tek doğru yanıta götürür.",
+    "Iraksak buluş: bir soruna birden çok geçerli çözüm üretilir.",
+    "TGfU (Bunker-Thorpe) taktik farkındalığı teknikten önce getirir; Spor Eğitimi Modeli Siedentop'a aittir.",
+    "Kontrol listesi var/yok; dereceleme ölçeği nitelik derecesi; rubrik ölçüt + düzey tanımı.",
+    "Ölçüt dayanaklı değerlendirmede birey önceden belirlenmiş bir standarda göre, norm dayanaklıda gruba göre değerlendirilir.",
+    "Uyarlanmış beden eğitiminde BEP esas alınır; araç, kural, alan ve yöntem uyarlanır."
+   ],
+   "haps": [
+    {
+     "f": "Mosston'ın 11 stili sırayla?",
+     "b": "A Komut, B Alıştırma, C Eşli, D Kendini kontrol, E Katılım, F Yönlendirilmiş buluş, G Yakınsak buluş, H Iraksak buluş, I Öğrencinin tasarladığı program, J Öğrencinin başlattığı, K Kendi kendine öğretim.",
+     "hot": true
+    },
+    {
+     "f": "Alıştırma stilinde öğrenciye geçen kararlar?",
+     "b": "Uygulama (etkileşim) kümesindeki kararlar: başlama zamanı, tempo, sıra, ara verme, duruş, yer vb. Değerlendirmeyi öğretmen yapar.",
+     "hot": true
+    },
+    {
+     "f": "Kontrol listesi ile rubrik farkı?",
+     "b": "Kontrol listesi yalnızca davranışın olup olmadığını (evet/hayır) gösterir; rubrik her ölçüt için performans düzeylerini tanımlar."
+    },
+    {
+     "f": "Etkin öğrenme zamanını artırma yolları?",
+     "b": "Rutinler, kısa açıklama, hazır araç, hızlı grup oluşturma, küçük gruplar, istasyon çalışması, bekleme sırasını kısaltma."
+    },
+    {
+     "f": "Down sendromlu öğrencide dikkat edilecek nokta?",
+     "b": "Atlantoaksiyel instabilite olasılığı: boyuna aşırı fleksiyon ve yük bindiren hareketlerde (takla, baş üstü duruş) hekim değerlendirmesi ve dikkat."
+    },
+    {
+     "f": "TGfU modelinin aşamaları?",
+     "b": "Oyun → oyunu anlama → taktik farkındalık → uygun karar verme → beceri uygulama → performans."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Mosston'ın öğretim stilleri yelpazesinde stilleri birbirinden ayıran temel ölçüt aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğretmen ile öğrenci arasındaki karar dağılımı",
+      "Dersin yapıldığı mekânın büyüklüğü",
+      "Kullanılan araç-gerecin sayısı",
+      "Öğrencilerin yaş ortalaması",
+      "Dersin haftalık saat sayısı"
+     ],
+     "a": 0,
+     "e": "Mosston yelpazesinin temel önermesi, öğretmenin davranışının bir karar verme zinciri olduğu ve stillerin hazırlık, uygulama ve değerlendirme kümelerindeki kararların kimin tarafından verildiğine göre ayrıldığıdır. Mekân, araç, yaş ve ders süresi stil seçimini etkileyebilir ama stilleri tanımlayan ölçüt değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmenin tüm kararları verdiği, öğrencilerin öğretmenin işaretiyle hareketleri eş zamanlı ve tek tip yaptığı öğretim stili hangisidir?",
+     "o": [
+      "Katılım stili",
+      "Komut stili",
+      "Iraksak buluş stili",
+      "Alıştırma stili",
+      "Eşli stil"
+     ],
+     "a": 1,
+     "e": "Komut stilinde (A) hazırlık, uygulama ve değerlendirme kararlarının tümü öğretmendedir; öğrenciler işaretle eş zamanlı hareket eder. Halk oyunları, aerobik ve senkronize ısınma hareketleri tipik uygulama alanlarıdır. Diğer stillerde kararların bir bölümü öğrenciye geçer.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen öğrencileri ikişerli gruplara ayırıyor; bir öğrenci hareketi yaparken diğeri öğretmenin hazırladığı ölçüt kartına bakarak arkadaşına geri bildirim veriyor, sonra roller değişiyor. Öğretmen yalnızca gözlemci öğrenciyle iletişim kuruyor. Bu uygulama hangi stile örnektir?",
+     "o": [
+      "Kendini kontrol stili",
+      "Alıştırma stili",
+      "Eşli (karşılıklı) stil",
+      "Yönlendirilmiş buluş stili",
+      "Komut stili"
+     ],
+     "a": 2,
+     "e": "Eşli stilde (C) uygulayıcı, gözlemci ve öğretmen rolleri vardır. Gözlemci ölçüt kartını kullanarak uygulayıcıya geri bildirim verir; öğretmen gözlemcinin geri bildirim sürecini izler ve onunla iletişim kurar. Kendini kontrol stilinde öğrenci kendi performansını değerlendirir; alıştırma stilinde geri bildirimi öğretmen verir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen yüksek atlamada ipi bir uçta alçak, diğer uçta yüksek olacak şekilde eğimli gergin tutuyor ve öğrencilerden kendilerine uygun yükseklikteki bölümden başlamalarını istiyor. Bu uygulama hangi öğretim stiline örnektir?",
+     "o": [
+      "Yakınsak buluş stili",
+      "Öğrencinin başlattığı stil",
+      "Komut stili",
+      "Katılım (çok düzeyli) stili",
+      "Eşli stil"
+     ],
+     "a": 3,
+     "e": "Eğimli ip, Mosston'ın katılım stilini (E) açıklamak için kullandığı klasik örnektir: Görev farklı zorluk düzeylerinde sunulur ve öğrenci giriş düzeyini kendisi seçer; böylece herkes etkinliğe katılabilir. Komut stilinde tek tip görev, eşli stilde gözlemci-uygulayıcı rolleri, buluş stillerinde yeni çözüm üretimi söz konusudur.",
+     "l": 1
+    },
+    {
+     "q": "Mosston yelpazesinde 'buluş eşiği' hangi iki stil arasında yer alır?",
+     "o": [
+      "Komut (A) ile alıştırma (B)",
+      "Eşli (C) ile kendini kontrol (D)",
+      "Yakınsak buluş (G) ile ıraksak buluş (H)",
+      "Öğrencinin başlattığı (J) ile kendi kendine öğretim (K)",
+      "Katılım (E) ile yönlendirilmiş buluş (F)"
+     ],
+     "a": 4,
+     "e": "A-E stilleri bilinen bilgi ve hareketlerin yeniden üretimine (yeniden üretim kümesi), F-K stilleri yeni bilgi üretimine (üretim kümesi) yöneliktir. İki küme arasındaki sınır, katılım stili ile yönlendirilmiş buluş arasında yer alan buluş eşiğidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 'Topu daha uzağa atmak için kolunu nasıl kullanmalısın? Ayağın nerede olursa gövdeni daha çok döndürebilirsin? Peki şimdi kuvvetini artırmak için ne yapabilirsin?' gibi ardışık sorularla öğrencileri olgun atma tekniğine ulaştırıyor. Bu stil hangisidir?",
+     "o": [
+      "Yönlendirilmiş buluş stili",
+      "Alıştırma stili",
+      "Öğrencinin tasarladığı bireysel program stili",
+      "Iraksak buluş stili",
+      "Komut stili"
+     ],
+     "a": 0,
+     "e": "Yönlendirilmiş buluşta (F) öğretmen, her biri küçük bir buluşa götüren mantıksal ardışık sorularla öğrenciyi önceden belirlenmiş tek bir doğru yanıta ulaştırır. Iraksak buluşta birden çok geçerli çözüm üretilir; komut ve alıştırma stillerinde öğrenci buluş yapmaz, gösterileni yeniden üretir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen öğrencilerden 'Üç farklı vücut bölümünü yere değdirerek üç farklı denge pozisyonu oluşturun' görevini istiyor ve tüm farklı çözümleri kabul ediyor. Bu uygulama hangi stile örnektir?",
+     "o": [
+      "Yönlendirilmiş buluş stili",
+      "Iraksak buluş stili",
+      "Komut stili",
+      "Kendini kontrol stili",
+      "Eşli stil"
+     ],
+     "a": 1,
+     "e": "Iraksak buluş stilinde (H) öğrenci bir soruna birden çok geçerli yanıt üretir; öğretmen önceden tek bir doğru yanıt beklemez. Yönlendirilmiş ve yakınsak buluşta hedef tek bir doğru yanıttır. Komut, kendini kontrol ve eşli stiller yeniden üretim kümesindedir.",
+     "l": 2
+    },
+    {
+     "q": "Alıştırma stilinde (B) komut stiline göre öğrenciye aktarılan kararlar hangi karar kümesindedir?",
+     "o": [
+      "Hazırlık ve değerlendirme kararlarının tümü",
+      "Hiçbir karar aktarılmaz",
+      "Uygulama (etkileşim) kararları",
+      "Hazırlık (etkileşim öncesi) kararları",
+      "Değerlendirme (etkileşim sonrası) kararları"
+     ],
+     "a": 2,
+     "e": "Alıştırma stilinde öğretmen görevi belirler (hazırlık) ve geri bildirimi verir (değerlendirme); öğrenci ise başlama zamanı, tempo, ritim, sıra, ara verme, yer ve duruş gibi uygulama kararlarını kendisi alır. Değerlendirme kararlarının bir kısmı eşli ve kendini kontrol stillerinde öğrenciye geçer.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen basketbol ünitesine teknik çalışmalarla değil, küçük alan ve az oyunculu bir oyunla başlıyor; ardından öğrencilere 'Topu kaptırmadan sayı bölgesine ulaşmak için ne yapmalıyız?' diye soruyor ve gerekli becerileri bu ihtiyaca göre çalıştırıyor. Bu yaklaşım hangisidir?",
+     "o": [
+      "Komut stili ile teknik öğretimi",
+      "Spor Eğitimi Modeli",
+      "Kişisel ve Sosyal Sorumluluk Modeli",
+      "Anlamak İçin Oyun Öğretimi (TGfU)",
+      "Kendi kendine öğretim stili"
+     ],
+     "a": 3,
+     "e": "Bunker ve Thorpe'un geliştirdiği TGfU modeli oyunla başlar, oyunun anlaşılmasını ve taktik farkındalığı öne çıkarır, teknik becerileri oyunda ortaya çıkan ihtiyaca göre çalıştırır. Spor Eğitimi Modeli sezon, takım ve rollere; Sorumluluk Modeli sosyal-duyuşsal gelişime odaklanır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen voleybol ünitesini bir 'sezon' olarak düzenliyor; öğrenciler sezon boyunca aynı takımda kalıyor, kaptan, hakem, istatistikçi gibi roller üstleniyor ve sezon bir şenlik turnuvasıyla bitiyor. Bu uygulama hangi modele aittir?",
+     "o": [
+      "Mosston'ın komut stili",
+      "Doğrudan öğretim modeli",
+      "Anlamak İçin Oyun Öğretimi (Bunker ve Thorpe)",
+      "Kişisel ve Sosyal Sorumluluk Modeli (Hellison)",
+      "Spor Eğitimi Modeli (Siedentop)"
+     ],
+     "a": 4,
+     "e": "Siedentop'un Spor Eğitimi Modeli'nin temel özellikleri sezon, takım üyeliği (bağlılık), resmî yarışma takvimi, roller, kayıt tutma ve şenlik (festival) ile sonuçlanan doruk etkinliktir. TGfU taktik anlayışa, Hellison'ın modeli sorumluluk düzeylerine dayanır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen hentbol atışını değerlendirmek için 'Karşı ayakla adım aldı', 'Kolu dirsekten bükülü olarak geriden getirdi', 'Gövde rotasyonu yaptı' maddelerinin karşısına yalnızca 'Evet' ve 'Hayır' seçeneklerini koymuştur. Bu ölçme aracı hangisidir?",
+     "o": [
+      "Kontrol listesi",
+      "Dereceleme ölçeği",
+      "Analitik dereceli puanlama anahtarı",
+      "Bütüncül dereceli puanlama anahtarı",
+      "Portfolyo"
+     ],
+     "a": 0,
+     "e": "Davranışın yalnızca var olup olmadığını (evet/hayır) belirleyen araç kontrol listesidir. Dereceleme ölçeği davranışın niteliğini derecelendirir (her zaman-bazen-hiçbir zaman ya da 1-5); analitik rubrik her ölçüt için düzey tanımları verir; bütüncül rubrik performansı tek bir genel düzeyle puanlar; portfolyo zaman içindeki çalışmaların toplandığı dosyadır.",
+     "l": 1
+    },
+    {
+     "q": "Dereceli puanlama anahtarlarıyla (rubrik) ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Rubrikte performans düzeyleri tanımlanmaz, yalnızca toplam puan verilir.",
+      "Analitik rubrik her ölçüt için ayrı puan vererek öğrencinin güçlü ve zayıf yönlerini ayrıntılı gösterir.",
+      "Rubrik öğrencilerle önceden paylaşılmamalıdır.",
+      "Bütüncül rubrik her ölçütü ayrı ayrı puanladığı için hazırlanması en uzun süren rubriktir.",
+      "Rubrik yalnızca yazılı sınavlarda kullanılabilir."
+     ],
+     "a": 1,
+     "e": "Analitik rubrik performansı ölçütlere ayırıp her birini ayrı düzeylerle puanlar; ayrıntılı geri bildirim sağlar. Bütüncül rubrik performansı bir bütün olarak tek düzeyle değerlendirir; daha hızlıdır ama daha az tanılayıcıdır. Rubrikler performans görevlerinde yaygındır, düzey tanımları içerir ve öğrencilerle önceden paylaşılması önerilir.",
+     "l": 2
+    },
+    {
+     "q": "Fiziksel uygunluk testlerinde öğrencinin sonucunun sınıf arkadaşlarının sonuçlarına göre değil, sağlık için gerekli kabul edilen önceden belirlenmiş bir standarda göre yorumlanması hangi değerlendirme yaklaşımıdır?",
+     "o": [
+      "Norm dayanaklı değerlendirme",
+      "Biçimlendirmeye yönelik olmayan değerlendirme",
+      "Ölçüt dayanaklı değerlendirme",
+      "Tanılayıcı olmayan değerlendirme",
+      "Sıralama temelli değerlendirme"
+     ],
+     "a": 2,
+     "e": "Bireyin performansının önceden belirlenmiş bir ölçüte (standart, eşik değer) göre yorumlanması ölçüt dayanaklı değerlendirmedir; sağlıkla ilişkili uygunluk bölgeleri bu yaklaşıma örnektir. Norm dayanaklı değerlendirmede birey bir referans grubuna göre sıralanır (yüzdelik dilim gibi).",
+     "l": 2
+    },
+    {
+     "q": "Bir beden eğitimi dersinde 40 dakikalık sürenin 12 dakikası yoklama ve açıklamaya, 10 dakikası sıra beklemeye, 6 dakikası araç dağıtımına gitmiştir. Bu derste öğrencilerin etkin hareket süresini artırmak için aşağıdaki önerilerden hangisi en az etkilidir?",
+     "o": [
+      "Açıklamaları kısa tutup gösterimle desteklemek",
+      "İstasyon çalışmasıyla öğrencileri aynı anda etkin kılmak",
+      "Grup sayısını artırıp her gruba araç vermek",
+      "Tüm sınıfı tek sırada, tek topla çalıştırmaya devam etmek",
+      "Araçları ders başlamadan önce alanlara yerleştirmek"
+     ],
+     "a": 3,
+     "e": "Tek sırada tek topla çalışma bekleme süresini daha da uzatır; etkin öğrenme zamanını en çok düşüren düzenlemelerden biridir. Küçük gruplar, araçların önceden hazırlanması, kısa açıklama ve istasyon çalışması etkin hareket süresini artıran yollardır.",
+     "l": 1
+    },
+    {
+     "q": "Kounin'in sınıf yönetimi kavramlarından 'her şeyden haberdar olma (withitness)' beden eğitimi dersinde en iyi hangi öğretmen davranışıyla örneklenir?",
+     "o": [
+      "Öğretmenin tek bir gruba ders boyunca birebir yardım etmesi",
+      "Öğretmenin açıklamaları uzun tutarak tüm ayrıntıları anlatması",
+      "Öğretmenin yalnızca ders sonunda geri bildirim vermesi",
+      "Öğretmenin sorunlu davranışları görmezden gelmesi",
+      "Öğretmenin alanın kenarında, sırtını duvara vererek tüm grupları görebileceği bir konumdan izleme yapması"
+     ],
+     "a": 4,
+     "e": "Withitness, öğretmenin sınıfın her yerinde ne olduğunun farkında olduğunu öğrencilere hissettirmesidir. Beden eğitiminde bu, 'sırtın duvarda' ilkesiyle alanın kenarından tüm grupları görebilecek konumda durmak, aktif gözetim yapmak ve sorunlara erken müdahale etmekle sağlanır. Tek bir gruba gömülmek diğer grupları gözetimsiz bırakır.",
+     "l": 3
+    },
+    {
+     "q": "Bir beden eğitimi ders planının uygulama bölümleri ile içerikleri arasındaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Sonuç bölümü – yeni ve yoğun bir beceri öğretimine başlama",
+      "Gelişme bölümü – kazanıma yönelik ana etkinlikler",
+      "Sonuç bölümü – soğuma ve dersin değerlendirilmesi",
+      "Giriş bölümü – genel ve özel ısınma",
+      "Giriş bölümü – dersin amacının öğrencilerle paylaşılması"
+     ],
+     "a": 0,
+     "e": "Sonuç bölümü soğuma, germe, kısa değerlendirme, bir sonraki derse hazırlık ve toparlanma için ayrılır; yeni ve yoğun bir beceri öğretimi bu bölüme konmaz. Isınma ve amacın paylaşılması giriş, ana etkinlikler gelişme bölümünde yer alır.",
+     "l": 1
+    },
+    {
+     "q": "Görme yetersizliği olan bir öğrencinin koşu etkinliklerine katılımı için aşağıdaki uyarlamalardan hangisi en uygundur?",
+     "o": [
+      "Öğrencinin etkinlikten tamamen muaf tutulması",
+      "Rehber koşucu ve bağlantı ipi kullanılması, sözel ve dokunsal ipuçlarının verilmesi",
+      "Yalnızca görsel işaretlerle yönlendirme yapılması",
+      "Öğrencinin tek başına engebeli arazide koşturulması",
+      "Koşunun karanlık bir ortamda yapılması"
+     ],
+     "a": 1,
+     "e": "Görme yetersizliğinde rehber koşucu (ip ya da bilekle bağlantı), sözel yönergeler, dokunsal ipuçları ve sesli işaretler katılımı güvenle sağlar. Muafiyet kaynaştırma ilkesine aykırıdır; görsel işaretler bu öğrenci için işlevsizdir; engebeli arazi güvenlik riski taşır.",
+     "l": 1
+    },
+    {
+     "q": "I. Kuralların basitleştirilmesi\nII. Daha büyük ve hafif top kullanılması\nIII. Oyun alanının küçültülmesi\nIV. Öğrencinin yalnızca seyirci olarak derse katılması\nYukarıdakilerden hangileri uyarlanmış beden eğitiminde katılımı artırmaya yönelik uygun uyarlamalardır?",
+     "o": [
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 1,
+     "e": "Kuralların basitleştirilmesi, araçların uyarlanması ve alanın küçültülmesi öğrencinin etkin katılımını artıran uyarlamalardır. Öğrencinin yalnızca seyirci olması etkin katılım sağlamaz; uyarlanmış beden eğitiminin amacı öğrenciyi etkinliğin içine almaktır.",
+     "l": 1
+    },
+    {
+     "q": "Down sendromlu bir öğrencinin jimnastik dersinde öne takla ve baş üstü duruş gibi hareketlere katılımında öğretmenin öncelikli olarak dikkate alması gereken durum hangisidir?",
+     "o": [
+      "Öğrencinin bu hareketleri herkesten önce ve hızlı yapması gerektiği",
+      "Down sendromunda eklem gevşekliği görülmediği için ek önlem gerekmediği",
+      "Öğrencinin hiçbir fiziksel etkinliğe katılamayacağı",
+      "Atlantoaksiyel instabilite olasılığı nedeniyle hekim değerlendirmesi ve boyna yük bindiren hareketlerden kaçınma",
+      "Yalnızca uzun süreli koşuya yönlendirilmesi gerektiği"
+     ],
+     "a": 3,
+     "e": "Down sendromlu bireylerin bir bölümünde birinci ve ikinci boyun omurları arasında aşırı hareketlilik (atlantoaksiyel instabilite) bulunabilir; bu nedenle takla, baş üstü duruş, dalış gibi boynu zorlayan hareketler öncesinde hekim değerlendirmesi önerilir ve risk varsa bu hareketler uyarlanır. Down sendromunda kas tonusu düşüklüğü ve eklem gevşekliği yaygındır; öğrenci diğer etkinliklere katılabilir.",
+     "l": 3
+    },
+    {
+     "q": "Egzersizle tetiklenen astımı olan bir öğrenci için beden eğitimi öğretmeninin yapması gerekenlerden hangisi yanlıştır?",
+     "o": [
+      "Belirtiler başladığında etkinliği durdurup öğrencinin dinlenmesine izin vermek",
+      "Aralıklı (interval) yapıdaki etkinlikleri tercih etmek",
+      "Uzun ve kademeli bir ısınma yaptırmak",
+      "Hekimin önerdiği ilacın ders sırasında erişilebilir olmasını sağlamak",
+      "Öğrenciyi soğuk ve kuru havada ısınma yaptırmadan uzun süreli yüksek şiddetli koşuya başlatmak"
+     ],
+     "a": 4,
+     "e": "Soğuk ve kuru hava ile ısınmasız ani yüksek şiddet egzersizle tetiklenen bronş daralmasını kolaylaştırır. Uzun ısınma, ilacın erişilebilirliği, belirtilerde etkinliğin durdurulması ve aralıklı etkinlik tercihi doğru uygulamalardır.",
+     "l": 1
+    },
+    {
+     "q": "Jimnastik dersinde öğretmenin uyguladığı 'yardım-koruma (emniyet alma)' ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yardım-koruma yalnızca ileri düzey sporculara uygulanır.",
+      "Yardımcı öğrencinin hareketini tamamen kendisi yapmalıdır.",
+      "Yardımcı, hareketin en riskli evresinde öğrenciyi destekleyebileceği konumda bulunmalı ve tekniği bilmelidir.",
+      "Minder kullanıldığında yardım-korumaya gerek yoktur.",
+      "Yardım-koruma öğrencinin öğrenmesini her zaman engellediği için kullanılmamalıdır."
+     ],
+     "a": 2,
+     "e": "Emniyet alma, öğrencinin hareketin kritik evresinde düşme ya da yanlış inişini önlemeye yönelik bilinçli bir destektir; yardımcı doğru konumda olmalı ve hareketin tekniğini bilmelidir. Özellikle yeni öğrenilen hareketlerde gereklidir; minder önemli bir önlemdir ama yardımın yerini tutmaz; yardım kademeli azaltılarak öğrenciye bağımsızlık kazandırılır.",
+     "l": 2
+    },
+    {
+     "q": "Kendini kontrol stilinin (D) temel amacı ve özelliği aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Öğrencinin öğretmenin komutlarıyla eş zamanlı hareket etmesi",
+      "Öğrencinin bir soruna birden fazla çözüm üretmesi",
+      "Öğrencinin bir eşin performansını gözlemleyip geri bildirim vermesi",
+      "Öğrencinin tüm kararları kendisi vererek kendi programını tasarlaması",
+      "Öğrencinin ölçütlere göre kendi performansını değerlendirmesi ve öz değerlendirme becerisi kazanması"
+     ],
+     "a": 4,
+     "e": "Kendini kontrol stilinde öğrenci görevi yapar ve öğretmenin hazırladığı ölçütlere göre kendi performansını değerlendirir; içsel geri bildirime dayalı öz değerlendirme becerisi gelişir. Bu stil, sonucu öğrencinin kendisinin görebildiği görevlerde (isabet atışı gibi) uygundur. Eş gözlemi eşli stilin, program tasarlama I stilinin, komutla hareket A stilinin, çok çözüm H stilinin özelliğidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen ölçme sonuçlarını öğretim sürecinde öğrencilerin eksiklerini belirleyip öğretimi düzenlemek amacıyla kullanıyor; not vermiyor. Bu değerlendirme türü hangisidir?",
+     "o": [
+      "Düzey belirleyici (özetleyici) değerlendirme",
+      "Norm dayanaklı sıralama",
+      "Biçimlendirici (izleme) değerlendirme",
+      "Yerleştirme sınavı",
+      "Standart sapma hesabı"
+     ],
+     "a": 2,
+     "e": "Öğretim süreci içinde öğrenme eksiklerini belirleyip öğretimi düzenlemek amacıyla yapılan değerlendirme biçimlendirici değerlendirmedir. Düzey belirleyici (özetleyici) değerlendirme ünite ya da dönem sonunda başarıyı belirleyip not vermeye yöneliktir. Yerleştirme ve sıralama ise farklı amaçlara hizmet eder.",
+     "l": 2
+    },
+    {
+     "q": "I. Öğrencinin kendi öğrenme programını tasarlaması\nII. Öğrencinin öğrenme deneyimini kendisinin başlatması\nIII. Öğretmenin öğrenciyi ardışık sorularla tek doğru yanıta yönlendirmesi\nYukarıdaki özellikler Mosston yelpazesindeki hangi stillerle sırasıyla eşleşir?",
+     "o": [
+      "I: Kendini kontrol – II: Alıştırma – III: Iraksak buluş",
+      "I: Öğrencinin başlattığı – II: Kendi kendine öğretim – III: Komut",
+      "I: Iraksak buluş – II: Kendi kendine öğretim – III: Yakınsak buluş",
+      "I: Öğrencinin tasarladığı bireysel program – II: Öğrencinin başlattığı – III: Yönlendirilmiş buluş",
+      "I: Katılım – II: Komut – III: Eşli"
+     ],
+     "a": 3,
+     "e": "I stili (öğrencinin tasarladığı bireysel program) öğrencinin, öğretmenin belirlediği konu çerçevesinde kendi programını tasarlamasını; J stili (öğrencinin başlattığı) öğrenme deneyiminin öğrenci tarafından başlatılmasını; F stili (yönlendirilmiş buluş) ardışık sorularla tek doğru yanıta ulaştırmayı tanımlar.",
+     "l": 3
+    },
+    {
+     "q": "Bir sınıfta ileri düzeyde ve başlangıç düzeyinde öğrencilerin birlikte bulunduğu bir derste öğretmen her istasyonda üç farklı zorlukta görev kartı hazırlamış ve öğrencilerin kendi düzeylerine uygun kartı seçmesine izin vermiştir. Bu uygulamanın yelpazede karşılık geldiği stil ve en önemli kazanımı hangisidir?",
+     "o": [
+      "Katılım stili; tüm öğrencilerin başarılı olabileceği düzeyde katılımının sağlanması",
+      "Komut stili; hareketlerin tek tip ve eş zamanlı yapılması",
+      "Eşli stil; sosyal etkileşim ve geri bildirim verme becerisi",
+      "Yönlendirilmiş buluş; tek doğru yanıta mantıksal yoldan ulaşma",
+      "Kendi kendine öğretim; öğretmen olmadan tüm kararların öğrenci tarafından verilmesi"
+     ],
+     "a": 0,
+     "e": "Farklı zorluk düzeylerinin sunulup öğrencinin giriş düzeyini seçmesi katılım stilinin (E) temel özelliğidir; amaç hiçbir öğrencinin dışlanmaması ve herkesin başarılı olabileceği bir düzeyde çalışmasıdır. Bu stil bireysel farklılıkların fazla olduğu kalabalık sınıflarda özellikle yararlıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen dönem sonunda öğrencilerin dans performansını değerlendirirken 'ritim', 'figürlerin doğruluğu', 'mekân kullanımı' ve 'ifade' ölçütlerinin her biri için 1-4 arası düzey tanımları içeren bir araç kullanmıştır. Bu aracın türü ve en önemli avantajı hangisidir?",
+     "o": [
+      "Analitik dereceli puanlama anahtarı; her ölçütte güçlü-zayıf yönleri ayrıntılı göstermesi",
+      "Çoktan seçmeli test; kapsam geçerliğinin yüksek olması",
+      "Norm dayanaklı ölçek; öğrencileri birbirine göre sıralaması",
+      "Bütüncül dereceli puanlama anahtarı; tek puanla hızlı değerlendirme sağlaması",
+      "Kontrol listesi; davranışın yalnızca varlığını göstermesi"
+     ],
+     "a": 0,
+     "e": "Ölçütlere ayrılmış ve her ölçüt için düzey tanımları bulunan araç analitik rubriktir; öğrenciye ve öğretmene hangi ölçütte ne düzeyde olunduğunu göstererek tanılayıcı ve ayrıntılı geri bildirim sağlar. Bütüncül rubrik tek genel puan, kontrol listesi var/yok bilgisi verir.",
+     "l": 3
+    },
+    {
+     "q": "Hellison'ın Kişisel ve Sosyal Sorumluluk Modeli'nde sorumluluk düzeylerinin doğru sıralanışı aşağıdakilerden hangisidir?",
+     "o": [
+      "Liderlik → Katılım → Saygı → Öz yönetim → Aktarma",
+      "Başkalarının haklarına saygı → Katılım ve çaba → Öz yönetim → Yardım ve liderlik → Sorumluluğu ders dışına aktarma",
+      "Öz yönetim → Saygı → Aktarma → Liderlik → Katılım",
+      "Katılım → Liderlik → Öz yönetim → Saygı → Aktarma",
+      "Aktarma → Yardım ve liderlik → Öz yönetim → Katılım → Saygı"
+     ],
+     "a": 1,
+     "e": "Hellison'ın modelinde düzeyler, başkalarının hak ve duygularına saygı, katılım ve çaba, öz yönetim, başkalarına yardım ve liderlik, ve bu davranışların spor alanı dışına (okul, aile, toplum) aktarılması olarak sıralanır. Kaynaklarda düzeylerin adlandırılmasında küçük farklılıklar olabilir; ancak saygıdan aktarmaya doğru ilerleme ortaktır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen basketbol turnikesini öğretirken önce tüm hareketi gösterip denetiyor, ardından zorlanılan top sürme-adım geçişini ayrıca çalıştırıyor, sonra yeniden bütün hareketi yaptırıyor. Bu öğretim yöntemi hangisidir?",
+     "o": [
+      "Iraksak buluş",
+      "Komut stili",
+      "Karma (bütün-parça-bütün) yöntem",
+      "Saf bütün yöntem",
+      "Saf parça yöntem"
+     ],
+     "a": 2,
+     "e": "Önce bütünün denendiği, güçlük çekilen bölümün ayrıca çalışılıp ardından yeniden bütüne dönüldüğü yöntem karma (bütün-parça-bütün) yöntemdir; hem hareketin bütünlüğünü hem zor bölümlerin öğrenilmesini sağlar. Saf bütün yöntemde parçaya ayrılmaz, saf parça yöntemde bütüne en sonda geçilir.",
+     "l": 1
+    },
+    {
+     "q": "Bir beden eğitimi öğretmeni okul bahçesinde ders yapmadan önce aşağıdaki kontrollerden hangisini yapmak zorunda değildir?",
+     "o": [
+      "Zeminde cam, taş ve çukur olup olmadığını kontrol etmek",
+      "Kale ve potaların sabitlenip sabitlenmediğini kontrol etmek",
+      "Hava sıcaklığına göre gölge ve su olanağını planlamak",
+      "Öğrencilerin dönem sonu karne notlarının ortalamasını hesaplamak",
+      "İlk yardım çantasının ve acil durum iletişim bilgilerinin hazır olmasını sağlamak"
+     ],
+     "a": 3,
+     "e": "Ders öncesi güvenlik kontrolleri alan, araç, hava koşulları ve acil durum hazırlığını kapsar; devrilebilen kale ve potalar ciddi yaralanma nedenidir. Karne notlarının ortalamasını hesaplamak güvenlikle ilgisi olmayan bir yönetsel iştir.",
+     "l": 1
+    },
+    {
+     "q": "İki beden eğitimi öğretmeni aynı 20 öğrencinin voleybol servisini aynı kontrol listesiyle bağımsız olarak puanlamış, ancak puanlar arasında büyük farklar çıkmıştır. Bu durum en çok hangi sorunu gösterir ve nasıl giderilebilir?",
+     "o": [
+      "Öğrencilerin performansı değişmiştir; ölçme yeniden yapılmamalıdır.",
+      "Sorun ölçmenin kullanışlılığıyla ilgilidir; daha kısa bir test seçilmelidir.",
+      "Kapsam geçerliği yüksektir; araçta değişiklik gerekmez.",
+      "Ölçme aracı norm dayanaklı olduğu için farklar doğaldır; sonuçlar ortalaması alınarak kullanılmalıdır.",
+      "Puanlayıcılar arası güvenirlik düşüktür; ölçütlerin gözlenebilir biçimde tanımlanması ve puanlayıcıların ortak eğitimden geçirilmesi gerekir."
+     ],
+     "a": 4,
+     "e": "Aynı performansı aynı araçla puanlayan iki kişinin farklı sonuçlar vermesi puanlayıcılar arası güvenirliğin düşük olduğunu gösterir. Ölçütleri net ve gözlenebilir davranışlarla tanımlamak, örnek performanslar üzerinde ortak puanlama çalışması yapmak güvenirliği artırır. Kapsam geçerliği, norm-ölçüt ayrımı ve kullanışlılık bu sorunu açıklamaz.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "bes_spor_bilimleri",
+   "title": "Spor Bilimleri: Psikoloji, Sosyoloji, Beslenme, Sağlık ve Olimpizm",
+   "minutes": 10,
+   "summary": [
+    [
+     "Spor sosyolojisi",
+     "Spor sosyolojisi sporu toplumsal bir kurum olarak inceler. Sporla sosyalleşme üç boyutta ele alınır: spora katılım (spora doğru sosyalleşme), spor aracılığıyla değer ve davranış kazanma ve spordan ayrılma. Aile, akranlar, okul ve medya temel sosyalleşme ajanlarıdır; fair play, seyirci şiddeti, cinsiyet eşitliği ve sporun ticarileşmesi sık incelenen konulardır."
+    ],
+    [
+     "Güdülenme ve hedef belirleme",
+     "İçsel güdülenme etkinliğin kendisinden alınan zevk, dışsal güdülenme ödül, not ya da övgü gibi dış kaynaklardan beslenir. Öz belirleme kuramına göre özerklik, yeterlik ve ilişkili olma gereksinimleri karşılandığında içsel güdülenme güçlenir. Başarı hedefi kuramında görev yönelimli birey kendi gelişimine, ego yönelimli birey başkalarını geçmeye odaklanır. Hedefler sonuç, performans ve süreç hedefleri olarak ayrılır ve SMART ilkesine göre yazılır."
+    ],
+    [
+     "Uyarılmışlık, kaygı ve performans",
+     "Ters U hipotezine (Yerkes-Dodson) göre performans orta uyarılmışlık düzeyinde en yüksektir; ince ve karmaşık beceriler daha düşük, kaba ve basit beceriler daha yüksek optimal düzey gerektirir. Durumluk kaygı anlık, sürekli kaygı kişilik özelliğidir; bilişsel kaygı endişe ve düşünceleri, bedensel kaygı fizyolojik belirtileri kapsar. Hanin'in IZOF modeli optimal düzeyin bireysel olduğunu vurgular."
+    ],
+    [
+     "Grup süreçleri ve öz yeterlik",
+     "Grup uyumu görev uyumu ve sosyal uyum olarak ikiye ayrılır (Carron). Sosyal kaytarma (Ringelmann etkisi), grupta bireysel katkı görünmez olduğunda çabanın azalmasıdır. Sosyal kolaylaştırma (Zajonc) seyirci varlığının iyi öğrenilmiş becerileri kolaylaştırıp yeni becerileri zorlaştırabileceğini anlatır. Bandura'ya göre öz yeterliğin en güçlü kaynağı kişinin kendi başarı deneyimleridir; bunu dolaylı yaşantılar, sözel ikna ve fizyolojik durum izler."
+    ],
+    [
+     "Sporda beslenme",
+     "Karbonhidrat ve protein gram başına yaklaşık 4 kcal, yağ yaklaşık 9 kcal enerji verir. Karbonhidrat yüksek şiddetli egzersizin temel yakıtıdır; 90 dakikayı aşan dayanıklılık yarışmaları öncesinde karbonhidrat yükleme uygulanabilir. Sporcular için protein önerisi genellikle 1,2-2,0 g/kg/gün aralığındadır. Yarışma öncesi ana öğün yaklaşık 3-4 saat önce, kolay sindirilir, karbonhidrattan zengin ve yağı az olmalıdır."
+    ],
+    [
+     "Sıvı dengesi ve sağlıklı yaşam",
+     "Egzersizde kaybedilen her 1 kg vücut ağırlığı yaklaşık 1 L sıvı kaybını gösterir; yerine konacak sıvı kaybın yaklaşık 1,25-1,5 katı olmalıdır. Susama hissi sıvı gereksiniminin geç bir göstergesidir. Dünya Sağlık Örgütü 5-17 yaş için günde ortalama en az 60 dakika orta-şiddetli fiziksel etkinlik önerir. Beden kütle indeksi kg/m² ile hesaplanır; yetişkinlerde 18,5-24,9 normal kabul edilir."
+    ],
+    [
+     "İlk yardım",
+     "İlk yardımın temel uygulamaları koruma, bildirme (112) ve kurtarma olarak özetlenir. Yetişkinde temel yaşam desteğinde 30 göğüs basısına 2 suni solunum oranı, dakikada 100-120 hız ve yaklaşık 5-6 cm derinlik uygulanır. Bilinci kapalı ama solunumu olan yaralı derlenme (koma) pozisyonuna alınır. Burun kanamasında baş hafif öne eğilip burnun yumuşak kısmına bası uygulanır; sıcak çarpması acil soğutma ve 112 gerektiren hayati bir durumdur."
+    ],
+    [
+     "Spor yaralanmaları",
+     "Akut yaralanmalar ani bir olayla (burkulma, kırık, çıkık), aşırı kullanım yaralanmaları tekrarlayan yüklenmeyle (tendinit, stres kırığı, Osgood-Schlatter) ortaya çıkar. Bağ yaralanmasına burkulma, kas-tendon yaralanmasına incinme/gerilme denir. Akut yumuşak doku yaralanmasında ilk müdahale koruma, dinlendirme, buz, kompresyon ve elevasyondur (PRICE); güncel yaklaşımlar (PEACE & LOVE) erken dönemde korumayı, sonra kademeli yüklenmeyi vurgular. Baş travması şüphesinde sporcu aynı gün oyuna döndürülmez."
+    ],
+    [
+     "Olimpiyat tarihi ve oyun kuralları",
+     "Antik Olimpiyat Oyunları Olympia'da Zeus onuruna dört yılda bir düzenlenmiş, kayıtlı ilk oyun MÖ 776'ya tarihlenir. Modern olimpiyatların öncüsü Pierre de Coubertin'dir; Uluslararası Olimpiyat Komitesi 1894'te kurulmuş, ilk modern oyunlar 1896'da Atina'da yapılmıştır. Beş halka beş kıtayı simgeler. Temel kurallar: futbol 11, basketbol 5, voleybol 6, hentbol 7 (kaleci dahil) oyuncuyla oynanır; voleybolda setler 25 sayıya (beşinci set 15), iki sayı farkla kazanılır."
+    ]
+   ],
+   "mustKnow": [
+    "Ters U: orta uyarılmışlıkta en iyi performans; ince beceri düşük, kaba beceri daha yüksek optimal düzey.",
+    "Öz yeterliğin en güçlü kaynağı kişinin kendi başarı deneyimleridir (Bandura).",
+    "Görev yönelimi kendi gelişimine, ego yönelimi başkalarına üstünlüğe odaklanır.",
+    "Karbonhidrat ve protein ~4 kcal/g, yağ ~9 kcal/g.",
+    "Kaybedilen her 1 kg ağırlık ≈ 1 L sıvı; yerine 1,25-1,5 katı konur.",
+    "Yetişkin TYD: 30:2, dakikada 100-120 bası, 5-6 cm derinlik; 112'yi arama.",
+    "Burkulma bağ, incinme/gerilme kas-tendon yaralanmasıdır; akut dönemde PRICE.",
+    "Burun kanamasında baş öne eğilir; geriye yatırılmaz.",
+    "İlk modern olimpiyat 1896 Atina; IOC 1894; öncü Pierre de Coubertin.",
+    "Oyuncu sayıları: futbol 11, basketbol 5, voleybol 6, hentbol 7."
+   ],
+   "haps": [
+    {
+     "f": "Ters U hipotezi nedir?",
+     "b": "Performans uyarılmışlık arttıkça yükselir, orta düzeyde zirveye ulaşır, sonra düşer. İnce beceride (okçuluk) optimal düzey düşük, kaba beceride (halter) yüksektir.",
+     "hot": true
+    },
+    {
+     "f": "PRICE neyin kısaltmasıdır?",
+     "b": "Protection (koruma), Rest (dinlendirme), Ice (buz), Compression (sıkıştırma/bandaj), Elevation (yükseltme). Buz doğrudan cilde değil, bezle 15-20 dk.",
+     "hot": true
+    },
+    {
+     "f": "Weiner'in yükleme kuramında dört neden?",
+     "b": "Yetenek (iç, kalıcı), çaba (iç, değişken, kontrol edilebilir), görev güçlüğü (dış, kalıcı), şans (dış, değişken)."
+    },
+    {
+     "f": "Sıcak bitkinliği ile sıcak çarpması farkı?",
+     "b": "Bitkinlik: terleme, halsizlik, bilinç genellikle açık. Çarpma: vücut ısısı çok yüksek, bilinç bulanıklığı/davranış değişikliği; hızlı soğutma + 112, hayati acil."
+    },
+    {
+     "f": "Modern olimpiyat dönüm noktaları?",
+     "b": "1894 IOC kuruldu; 1896 Atina ilk modern oyunlar; 1924 Chamonix ilk Kış Oyunları; 1960 Roma ilk Paralimpik Oyunlar."
+    },
+    {
+     "f": "Voleybol temel kuralları?",
+     "b": "6 oyuncu; rally point; set 25 sayı (2 fark), 5. set 15; 3 vuruş hakkı (blok sayılmaz); libero savunma uzmanı."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir okçunun yarışmada aşırı heyecanlanarak performansının düşmesi, uyarılmışlık ile performans ilişkisini açıklayan hangi yaklaşımla en iyi açıklanır?",
+     "o": [
+      "Ters U hipotezi",
+      "Sosyal kaytarma",
+      "Yükleme kuramı",
+      "Öz belirleme kuramı",
+      "Sosyal öğrenme kuramı"
+     ],
+     "a": 0,
+     "e": "Ters U hipotezine göre performans orta düzey uyarılmışlıkta en yüksektir; okçuluk gibi ince motor kontrol gerektiren becerilerde optimal uyarılmışlık düzeyi düşüktür, aşırı uyarılmışlık performansı bozar. Sosyal kaytarma grupta çabanın azalması, yükleme kuramı başarı-başarısızlığa atfedilen nedenler, öz belirleme kuramı güdülenme türleri ile ilgilidir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci 'Basketbol oynuyorum çünkü top sürmek ve yeni hareketler denemek bana çok keyif veriyor' demektedir. Bu öğrencinin güdülenme türü hangisidir?",
+     "o": [
+      "Ego yönelimli güdülenme",
+      "İçsel güdülenme",
+      "Ceza kaynaklı güdülenme",
+      "Dışsal güdülenme",
+      "Güdülenmeme (amotivasyon)"
+     ],
+     "a": 1,
+     "e": "Etkinliğin kendisinden alınan zevk ve ilgi nedeniyle katılım içsel güdülenmedir. Dışsal güdülenme ödül, not, madalya ya da övgü gibi dış kaynaklardan beslenir; ego yönelimi başkalarını geçmeye odaklanır; amotivasyon katılım nedeninin olmamasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bandura'ya göre bir öğrencinin öz yeterlik inancını en güçlü biçimde artıran kaynak aşağıdakilerden hangisidir?",
+     "o": [
+      "Bir arkadaşının başarılı olduğunu izlemesi",
+      "Öğretmenin 'Sen bunu yapabilirsin' demesi",
+      "Benzer bir görevde kendisinin başarılı olması",
+      "Görev öncesi kalp atışının yavaşlaması",
+      "Seyircilerin alkışlaması"
+     ],
+     "a": 2,
+     "e": "Bandura'ya göre öz yeterliğin dört kaynağı vardır: performans başarıları (kişisel deneyimler), dolaylı yaşantılar (model izleme), sözel ikna ve fizyolojik-duygusal durumlar. En güçlü kaynak kişinin kendi başarı deneyimleridir. Öğretmenin bunu bilmesi, görevleri başarı sağlanabilecek şekilde basamaklandırmasını gerektirir.",
+     "l": 1
+    },
+    {
+     "q": "Weiner'in yükleme kuramına göre bir öğrencinin yenilgisini 'Yeterince çalışmadım' biçiminde açıklaması hangi niteliklere sahip bir yüklemedir?",
+     "o": [
+      "Dışsal, değişken ve kontrol edilemez",
+      "Dışsal, kalıcı ve kontrol edilebilir",
+      "Dışsal, kalıcı ve kontrol edilemez",
+      "İçsel, değişken ve kontrol edilebilir",
+      "İçsel, kalıcı ve kontrol edilemez"
+     ],
+     "a": 3,
+     "e": "Çaba, kişinin kendisine ait (içsel), bir sonraki sefere değiştirilebilir (değişken) ve kişinin denetiminde (kontrol edilebilir) bir nedendir. Bu tür yükleme, gelecekte daha çok çalışma beklentisi yarattığı için güdülenme açısından en işlevsel yüklemelerden biridir. Yetenek içsel-kalıcı, görev güçlüğü dışsal-kalıcı, şans dışsal-değişkendir.",
+     "l": 3
+    },
+    {
+     "q": "Halat çekme etkinliğinde grup sayısı arttıkça kişi başına düşen ortalama çekme kuvvetinin azalması hangi kavramla açıklanır?",
+     "o": [
+      "Sosyal kolaylaştırma",
+      "Görev uyumu",
+      "Ters U hipotezi",
+      "Akış (flow) deneyimi",
+      "Ringelmann etkisi (sosyal kaytarma)"
+     ],
+     "a": 4,
+     "e": "Grup büyüdükçe bireysel katkının azalması Ringelmann etkisi olarak bilinir; nedenleri arasında koordinasyon kaybı ve bireysel katkının görünmez olmasından kaynaklanan çaba azalması (sosyal kaytarma) vardır. Önlemek için bireysel katkıların görünür kılınması ve rollerin belirginleştirilmesi önerilir.",
+     "l": 1
+    },
+    {
+     "q": "Bir futbol takımında oyuncuların saha dışında birbirleriyle pek görüşmedikleri halde ortak hedef olan şampiyonluk için uyum içinde çalışmaları, Carron'un grup uyumu ayrımına göre hangi uyumun yüksek olduğunu gösterir?",
+     "o": [
+      "Görev uyumu",
+      "Duygusal uyum",
+      "Dışsal uyum",
+      "Sosyal uyum",
+      "Bireysel uyum"
+     ],
+     "a": 0,
+     "e": "Carron grup uyumunu görev uyumu (ortak hedefe ulaşmak için birlikte çalışma) ve sosyal uyum (grup üyelerinin birbirinden hoşlanması, sosyal ilişkiler) olarak ayırır. Saha dışında ilişki zayıf, hedefe yönelik işbirliği güçlü ise görev uyumu yüksektir. Araştırmalar görev uyumunun performansla ilişkisinin daha güçlü olduğunu göstermektedir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi SMART ilkesine en uygun hedef ifadesidir?",
+     "o": [
+      "Daha iyi bir sporcu olmak",
+      "Önümüzdeki 6 hafta içinde 20 m mekik koşusundaki seviyemi 2 seviye artırmak",
+      "Bu yıl herkesten hızlı koşmak",
+      "Elimden gelenin en iyisini yapmak",
+      "Bir gün olimpiyat şampiyonu olmak"
+     ],
+     "a": 1,
+     "e": "SMART hedef belirli (specific), ölçülebilir (measurable), ulaşılabilir (achievable), gerçekçi/ilgili (realistic/relevant) ve zamanla sınırlı (time-bound) olmalıdır. '6 hafta içinde 2 seviye artırmak' tüm ölçütleri karşılar. 'Daha iyi sporcu olmak' ve 'elimden geleni yapmak' belirsiz ve ölçülemez; 'herkesten hızlı' kişinin denetimi dışındaki sonuca bağlı; 'bir gün olimpiyat şampiyonu' zamanla sınırlı ve somut değildir.",
+     "l": 2
+    },
+    {
+     "q": "1 gram yağın vücutta oksitlenmesiyle açığa çıkan enerji yaklaşık kaç kilokaloridir?",
+     "o": [
+      "2",
+      "12",
+      "9",
+      "4",
+      "7"
+     ],
+     "a": 2,
+     "e": "Yağ gram başına yaklaşık 9 kcal, karbonhidrat ve protein yaklaşık 4 kcal, alkol yaklaşık 7 kcal enerji verir. Yağın enerji yoğunluğu bu nedenle en yüksektir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci 60 dakikalık antrenman öncesi 52,0 kg, sonrası 51,2 kg gelmiştir; antrenman sırasında hiç sıvı almamıştır. Kaybının 1,5 katını yerine koyması önerilirse yaklaşık ne kadar sıvı içmelidir?",
+     "o": [
+      "0,8 L",
+      "0,5 L",
+      "1,6 L",
+      "1,2 L",
+      "2,4 L"
+     ],
+     "a": 3,
+     "e": "Ağırlık kaybı 52,0 − 51,2 = 0,8 kg'dır; bu yaklaşık 0,8 L sıvı kaybına karşılık gelir. Sürmekte olan idrar kaybını da karşılamak için kaybın 1,25-1,5 katı önerilir: 0,8 × 1,5 = 1,2 L. 0,8 L yalnızca kaybı karşılar; diğer değerler hatalı işlemlerle bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Yarışma öncesi ana öğünle ilgili aşağıdaki önerilerden hangisi yanlıştır?",
+     "o": [
+      "Sporcunun daha önce denediği ve tolere ettiği besinler tercih edilmelidir.",
+      "Yeterli sıvı alımı sağlanmalıdır.",
+      "Ana öğün yarışmadan yaklaşık 3-4 saat önce alınmalıdır.",
+      "Öğün karbonhidrattan zengin olmalıdır.",
+      "Yarışmadan hemen önce yağı ve lifi yüksek, ağır bir öğün tüketilmelidir."
+     ],
+     "a": 4,
+     "e": "Yağ ve lif sindirimi yavaşlatır, mide rahatsızlığına yol açabilir; yarışma öncesinde kaçınılmalıdır. Ana öğün yaklaşık 3-4 saat önce, karbonhidrattan zengin, kolay sindirilir, denenmiş besinlerden oluşmalı ve sıvı alımıyla desteklenmelidir.",
+     "l": 1
+    },
+    {
+     "q": "Boyu 1,60 m, vücut ağırlığı 64 kg olan bir yetişkinin beden kütle indeksi (BKİ) kaçtır ve hangi sınıftadır?",
+     "o": [
+      "25; fazla kilolu",
+      "40; normal",
+      "25; normal",
+      "20; normal",
+      "30; obez"
+     ],
+     "a": 0,
+     "e": "BKİ = kg / m² = 64 / (1,60 × 1,60) = 64 / 2,56 = 25. Dünya Sağlık Örgütü sınıflamasında yetişkinlerde 18,5-24,9 normal, 25-29,9 fazla kilolu (preobez), 30 ve üstü obez kabul edilir; dolayısıyla 25 fazla kilolu sınırının başlangıcıdır. Çocuk ve ergenlerde ise yaş ve cinsiyete göre persentil eğrileri kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Dünya Sağlık Örgütünün güncel önerilerine göre 5-17 yaş grubundaki çocuk ve gençlerin fiziksel etkinlik düzeyi için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Günde 10 dakika germe hareketi",
+      "Günde ortalama en az 60 dakika orta-şiddetli fiziksel etkinlik",
+      "Haftada bir gün kuvvet antrenmanı, başka etkinlik gerekmez",
+      "Haftada toplam 30 dakika hafif etkinlik",
+      "Yalnızca hafta sonları 3 saat yüksek şiddetli etkinlik"
+     ],
+     "a": 1,
+     "e": "Dünya Sağlık Örgütü 5-17 yaş için hafta boyunca günde ortalama en az 60 dakika, çoğunluğu aerobik nitelikte orta-şiddetli fiziksel etkinlik önerir; haftada en az 3 gün yüksek şiddetli aerobik ve kas-kemik güçlendirici etkinlikler de yer almalıdır. Diğer seçenekler önerilerin çok altındadır.",
+     "l": 1
+    },
+    {
+     "q": "Yetişkin bir yaralıda temel yaşam desteği uygulanırken göğüs basısı ile ilgili hangisi doğrudur?",
+     "o": [
+      "Bası dakikada 60 hızla ve 1-2 cm derinlikte yapılır.",
+      "Basılar karın bölgesine uygulanır.",
+      "Göğüs kemiğinin alt yarısına, dakikada 100-120 hızla, yaklaşık 5-6 cm derinlikte bası yapılır.",
+      "Her 5 basıdan sonra 5 suni solunum verilir.",
+      "Bası yalnızca yaralı yumuşak bir yatak üzerindeyken yapılır."
+     ],
+     "a": 2,
+     "e": "Güncel kılavuzlarda yetişkinde göğüs basısı göğüs kemiğinin alt yarısına, dakikada 100-120 hızla, yaklaşık 5-6 cm derinlikte ve her basıdan sonra göğsün tam geri gelmesine izin verilerek yapılır; oran 30 bası:2 solunumdur. Yaralı sert bir zemin üzerinde olmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Burun kanaması olan bir öğrenciye ilk yardımda aşağıdakilerden hangisi yapılmamalıdır?",
+     "o": [
+      "Ağzından nefes almasının söylenmesi",
+      "Kanama durmazsa sağlık kuruluşuna başvurulması",
+      "Oturtulup başının hafifçe öne eğilmesi",
+      "Başının geriye doğru yatırılması",
+      "Burnun yumuşak kısmına yaklaşık 10 dakika bası uygulanması"
+     ],
+     "a": 3,
+     "e": "Başın geriye yatırılması kanın boğaza akmasına, yutulmasına ve bulantı-kusmaya ya da solunum yoluna kaçmaya yol açabilir. Doğru uygulama, baş hafif öne eğik oturtmak, burnun yumuşak kısmını sıkıştırmak ve ağızdan nefes aldırmaktır; kanama durmazsa sağlık kuruluşuna başvurulur.",
+     "l": 1
+    },
+    {
+     "q": "Futbol maçında ayak bileğini içe doğru burkan bir öğrencide şişlik ve ağrı vardır, ancak kemik kırığı belirtisi yoktur. İlk 24-48 saatte yapılması uygun olan müdahale hangisidir?",
+     "o": [
+      "Bölgeye sıcak su torbası konması ve masaj yapılması",
+      "Ağrıya rağmen oyuna devam ettirilerek bileğin ısıtılması",
+      "Buzun doğrudan çıplak cilde 1 saat aralıksız uygulanması",
+      "Bileğin sıkıca sarılıp aşağıda sarkıtılması",
+      "Koruma, dinlendirme, bez arasında buz uygulaması, elastik bandajla bası ve bileğin yüksekte tutulması"
+     ],
+     "a": 4,
+     "e": "Akut yumuşak doku yaralanmasında ilk müdahale PRICE ilkesidir: koruma, dinlendirme, buz (bez arasında 15-20 dakika), kompresyon ve elevasyon. İlk günlerde sıcak uygulama ve masaj şişliği artırabilir; buzun doğrudan ve uzun süreli uygulanması soğuk yanığına yol açabilir; bileği aşağıda tutmak ödemi artırır. Bu tür burkulmalarda en sık dış yan bağlar etkilenir.",
+     "l": 1
+    },
+    {
+     "q": "Spor yaralanmaları ile tanımları arasındaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Burkulma – kas liflerinin yırtılması",
+      "Tenisçi dirseği – dirseğin dış yanındaki tendon yapışma yerinin aşırı kullanım yaralanması",
+      "Osgood-Schlatter – ergenlerde diz altındaki tibial çıkıntıda ağrılı aşırı kullanım sorunu",
+      "Çıkık – eklem yüzlerinin birbirinden ayrılması",
+      "Stres kırığı – tekrarlayan yüklenmeye bağlı kemikte küçük çatlak"
+     ],
+     "a": 0,
+     "e": "Burkulma eklemi destekleyen bağların (ligament) gerilmesi ya da yırtılmasıdır. Kas veya tendon liflerinin gerilmesi/yırtılmasına incinme (gerilme, strain) denir. Diğer eşleştirmeler doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Bir basketbol maçında başını rakibin dirseğine çarpan öğrencide baş dönmesi, baş ağrısı ve kısa süreli bulanık görme oluşmuştur. Öğretmenin en doğru kararı hangisidir?",
+     "o": [
+      "Belirtiler birkaç dakikada geçerse oyuna geri almak",
+      "Öğrenciyi oyundan çıkarmak, aynı gün oyuna döndürmemek ve sağlık değerlendirmesine yönlendirmek",
+      "Öğrenciye ağrı kesici verip oyuna devam ettirmek",
+      "Öğrenciyi yalnız başına eve göndermek",
+      "Başına sıcak uygulama yapıp dinlendirdikten sonra şut çalışması yaptırmak"
+     ],
+     "a": 1,
+     "e": "Baş dönmesi, baş ağrısı ve görme bozukluğu beyin sarsıntısını düşündüren belirtilerdir. Güncel öneriler, şüphe durumunda sporcunun oyundan çıkarılmasını, aynı gün oyuna döndürülmemesini, gözlem altında tutulmasını ve sağlık değerlendirmesine yönlendirilmesini, dönüşün kademeli ve sağlık profesyonelinin onayıyla yapılmasını öngörür. Yalnız bırakmak ve ilaç verip devam ettirmek tehlikelidir.",
+     "l": 2
+    },
+    {
+     "q": "Sıcak ve nemli bir günde koşu sırasında yere yığılan öğrencinin cildi sıcak, davranışları bilinç bulanıklığı nedeniyle anlamsızdır. Bu tabloda öncelikli müdahale hangisidir?",
+     "o": [
+      "Öğrencinin koşuyu yavaş tempoda tamamlamaya teşvik edilmesi",
+      "Durumun yorgunluk olduğu düşünülerek yarım saat beklenmesi",
+      "112'nin aranması ve öğrencinin serin bir yere alınarak hızla soğutulması",
+      "Öğrencinin kalın bir battaniyeyle örtülmesi",
+      "Bilinci bulanık olsa da ağzından bol miktarda sıvı içirilmesi"
+     ],
+     "a": 2,
+     "e": "Yüksek vücut ısısı ve bilinç değişikliği sıcak çarpmasını düşündürür; hayati bir acil durumdur. 112 aranır, kişi serin yere alınır, giysileri gevşetilir ve soğuk uygulamalarla hızla soğutulur. Bilinci bulanık kişiye ağızdan sıvı verilmesi boğulma riski taşır; beklemek ve örtmek durumu ağırlaştırır.",
+     "l": 2
+    },
+    {
+     "q": "Bilinci kapalı ancak normal solunumu olan, travma şüphesi bulunmayan bir yaralıya ambulans beklenirken hangi pozisyon verilmelidir?",
+     "o": [
+      "Sırtüstü yatırıp bacakları kaldırma (şok pozisyonu)",
+      "Yüzüstü, baş geride pozisyon",
+      "Oturur pozisyon",
+      "Derlenme (koma) pozisyonu",
+      "Baş aşağı, ayaklar yukarıda asılı pozisyon"
+     ],
+     "a": 3,
+     "e": "Bilinci kapalı ancak solunumu olan yaralıda dilin geriye kaçması ve kusmuğun solunum yoluna kaçması riskine karşı yan yatırılarak derlenme (koma/sağlık) pozisyonu verilir ve solunum düzenli kontrol edilir. Şok pozisyonu bilinci açık ve şok belirtileri olan yaralıda kullanılır; diğer pozisyonlar uygun değildir.",
+     "l": 1
+    },
+    {
+     "q": "Modern Olimpiyat Oyunları ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+     "o": [
+      "İlk Kış Olimpiyat Oyunları 1924'te Chamonix'de yapılmıştır.",
+      "Olimpiyat bayrağındaki beş halka beş kıtayı simgeler.",
+      "Modern olimpiyat hareketinin öncüsü Pierre de Coubertin'dir.",
+      "Uluslararası Olimpiyat Komitesi 1894'te kurulmuştur.",
+      "İlk modern olimpiyat oyunları 1900 yılında Londra'da düzenlenmiştir."
+     ],
+     "a": 4,
+     "e": "İlk modern olimpiyat oyunları 1896'da Atina'da düzenlenmiştir. 1900 oyunları Paris'te yapılmış ve kadın sporcuların ilk kez yarıştığı oyunlar olmuştur. Coubertin'in öncülüğü, IOC'nin 1894'te Paris'te kuruluşu, 1924 Chamonix Kış Oyunları ve beş halkanın beş kıtayı simgelemesi doğru bilgilerdir.",
+     "l": 2
+    },
+    {
+     "q": "Antik Olimpiyat Oyunları ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Olympia'da, Zeus onuruna dört yılda bir düzenlenmiştir.",
+      "Atina'da, Athena onuruna her yıl düzenlenmiştir.",
+      "Kadınlar ve erkekler aynı yarışmalarda birlikte yarışmıştır.",
+      "Takım sporları programın ana öğesidir.",
+      "Yalnızca kış sporlarından oluşmaktadır."
+     ],
+     "a": 0,
+     "e": "Antik oyunlar Mora Yarımadası'ndaki Olympia'da Zeus onuruna dört yılda bir düzenlenmiştir; kayıtlı ilk oyun genellikle MÖ 776'ya tarihlenir. Programda koşu, pentatlon, güreş, boks, pankration ve araba yarışları gibi bireysel yarışmalar yer alırdı; evli kadınların oyunları izlemesi bile yasaktı.",
+     "l": 1
+    },
+    {
+     "q": "Voleybol kurallarıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Libero servis atabilir ve hücum çizgisinin önünde file üstünden smaç vurabilir.",
+      "Takım topu karşı sahaya göndermeden önce en fazla üç vuruş yapabilir; blok bu üç vuruşa sayılmaz.",
+      "Yalnızca servis atan takım sayı kazanabilir.",
+      "Her set 15 sayıyla biter ve iki sayı farkı aranmaz.",
+      "Sahada her takımdan 7 oyuncu bulunur."
+     ],
+     "a": 1,
+     "e": "Voleybolda takım en fazla üç vuruş hakkına sahiptir ve blok temas bu sayıya eklenmez. Setler 25 sayıya (beşinci set 15), iki sayı farkla kazanılır; sahada her takımdan 6 oyuncu bulunur; libero savunma uzmanıdır, file üstünden hücum vuruşu yapamaz; günümüzde her rallide sayı verilen (rally point) sistem uygulanır.",
+     "l": 2
+    },
+    {
+     "q": "I. Basketbolda takım topa sahip olduktan sonra belirli bir süre içinde şut atmak zorundadır.\nII. Hentbolda bir oyuncu topla en fazla üç adım atabilir.\nIII. Futbolda kaleci ceza alanı dışında da topu eliyle tutabilir.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Basketbolda hücum süresi kuralı (FIBA'da 24 saniye) vardır (I doğru). Hentbolda oyuncu topla en fazla üç adım atabilir ve topu en fazla üç saniye tutabilir (II doğru). Futbolda kaleci topu eliyle yalnızca kendi ceza alanı içinde tutabilir (III yanlış).",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci 'Maçlarda rakibimi yenince kendimi başarılı hissediyorum; onlardan iyi olmadıkça çalışmamın bir anlamı yok' diyor. Bu öğrencinin başarı hedefi yönelimi ve öğretmenin geliştirmesi gereken iklim hangisidir?",
+     "o": [
+      "Görev yönelimi; cezalandırıcı iklim",
+      "Amotivasyon; ödülsüz iklim",
+      "Görev yönelimi; performans (ego) odaklı iklim",
+      "Ego yönelimi; ustalık (görev) odaklı motivasyonel iklim",
+      "Ego yönelimi; yalnızca sıralamaya dayalı iklim"
+     ],
+     "a": 3,
+     "e": "Başarıyı başkalarını geçmekle tanımlamak ego yönelimidir. Ego yönelimli öğrenciler yenilgide kolayca vazgeçebilir; bu nedenle öğretmenin kişisel gelişimi, çabayı ve öğrenmeyi ödüllendiren ustalık (görev) odaklı bir motivasyonel iklim oluşturması önerilir.",
+     "l": 2
+    },
+    {
+     "q": "Zajonc'un sosyal kolaylaştırma yaklaşımına göre seyirci varlığının performansa etkisiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Seyirci her durumda performansı artırır.",
+      "Seyirci her durumda performansı düşürür.",
+      "Seyirci yalnızca takım sporlarında etkilidir.",
+      "Seyircinin etkisi yalnızca hakem kararlarında görülür.",
+      "Seyirci, iyi öğrenilmiş becerilerde performansı kolaylaştırırken yeni öğrenilen becerilerde bozabilir."
+     ],
+     "a": 4,
+     "e": "Zajonc'a göre başkalarının varlığı uyarılmışlığı artırır ve baskın tepkiyi güçlendirir. İyi öğrenilmiş becerilerde baskın tepki doğru olduğundan performans iyileşir; yeni öğrenilen becerilerde baskın tepki hatalı olabileceğinden performans bozulabilir. Bu nedenle yeni beceri öğretiminde öğrencinin kalabalık önünde sergilemeye zorlanmaması önerilir.",
+     "l": 3
+    },
+    {
+     "q": "Kadın sporcu üçlüsü olarak bilinen ve güncel olarak sporda göreli enerji yetersizliği (RED-S) çerçevesinde ele alınan tablonun üç bileşeni hangisinde doğru verilmiştir?",
+     "o": [
+      "Düşük enerji kullanılabilirliği, adet düzensizliği, düşük kemik mineral yoğunluğu",
+      "Aşırı sıvı alımı, kas krampı, yüksek tansiyon",
+      "Yüksek kalorili beslenme, düzenli adet, artmış kemik yoğunluğu",
+      "Yüksek kas kütlesi, erken ergenlik, yüksek kemik yoğunluğu",
+      "Demir fazlalığı, hipertansiyon, obezite"
+     ],
+     "a": 0,
+     "e": "Kadın sporcu üçlüsü düşük enerji kullanılabilirliği (bilinçli ya da bilinçsiz yetersiz enerji alımı), adet düzensizliği ve düşük kemik mineral yoğunluğundan oluşur. RED-S kavramı bu tabloyu genişleterek erkekleri de kapsar ve metabolizma, bağışıklık, kalp-damar sağlığı gibi birçok sistemi etkileyebileceğini vurgular. Beden eğitimi öğretmeni özellikle estetik ve kilo sınıflı sporlarda bu belirtilere duyarlı olmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Sporla sosyalleşme yaklaşımında 'spor aracılığıyla sosyalleşme' boyutuna en iyi örnek hangisidir?",
+     "o": [
+      "Bir öğrencinin ağabeyini izleyerek basketbola başlaması",
+      "Bir öğrencinin takım sporunda işbirliği, kurallara saygı ve sorumluluk davranışları kazanması",
+      "Bir sporcunun sakatlık nedeniyle sporu bırakması",
+      "Bir öğrencinin televizyonda maç izleyerek futbol kulübüne yazılması",
+      "Bir antrenörün emekli olup başka bir mesleğe geçmesi"
+     ],
+     "a": 1,
+     "e": "Spor aracılığıyla sosyalleşme, sporun bireye değer, tutum ve sosyal beceriler kazandırmasıdır; işbirliği ve kurallara saygı bunun örneğidir. Ağabeyini izleyerek ya da medya etkisiyle spora başlamak 'spora doğru sosyalleşme'; sakatlık ya da emeklilikle sporu bırakmak 'spordan ayrılma (desosyalleşme)' boyutudur.",
+     "l": 3
+    },
+    {
+     "q": "Bir sporcunun maçtan önce 'Ya hata yaparsam, takımı hayal kırıklığına uğratırsam?' diye sürekli düşünmesi, Martens'in çok boyutlu kaygı kuramına göre hangi kaygı bileşenine örnektir?",
+     "o": [
+      "Optimal uyarılmışlık",
+      "Sosyal kolaylaştırma",
+      "Bilişsel durumluk kaygı",
+      "Bedensel (somatik) durumluk kaygı",
+      "Sürekli kaygının fizyolojik bileşeni"
+     ],
+     "a": 2,
+     "e": "Endişe, olumsuz beklenti ve başarısızlık düşünceleri bilişsel kaygıdır; maç öncesine özgü olduğu için durumluk niteliktedir. Bedensel kaygı terleme, kalp çarpıntısı, kas gerginliği gibi fizyolojik belirtilerle ilgilidir. Sürekli kaygı kişinin genel olarak durumları tehdit edici algılama eğilimidir.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'nin olimpiyatlarla ilişkisine dair aşağıdaki bilgilerden hangisi doğrudur?",
+     "o": [
+      "Türkiye ilk olimpiyat altın madalyasını atletizmde 1896'da kazanmıştır.",
+      "Türkiye Milli Olimpiyat Komitesi 1980'de kurulmuştur.",
+      "Türkiye hiçbir zaman Kış Olimpiyat Oyunlarına katılmamıştır.",
+      "Türkiye Cumhuriyeti olarak olimpiyatlara ilk katılım 1924 Paris Olimpiyat Oyunlarıdır.",
+      "Türkiye ilk olimpiyat madalyalarını yüzmede kazanmıştır."
+     ],
+     "a": 3,
+     "e": "Türkiye Cumhuriyeti olimpiyatlara ilk kez 1924 Paris Oyunlarında katılmıştır (Osmanlı Devleti döneminde 1912 Stockholm'de sınırlı bir katılım olduğu bilinmektedir). Türkiye'nin ilk altın madalyaları 1948 Londra Oyunlarında güreşte gelmiştir. Milli olimpiyat örgütlenmesinin kökeni 1908'e uzanır; Türkiye Kış Oyunlarına da katılmaktadır.",
+     "l": 3
+    },
+    {
+     "q": "Basketbolda (FIBA kuralları) bir oyuncunun oyundan çıkarılmasına (diskalifiye olmasına) yol açan kişisel faul sayısı kaçtır?",
+     "o": [
+      "6",
+      "7",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 4,
+     "e": "FIBA kurallarında 5. faulünü (beşinci faul) yapan oyuncu oyundan çıkar ve maça devam edemez. NBA'de bu sayı 6'dır; ÖABT'de genellikle FIBA kuralları esas alınır. Basketbol FIBA'da 4×10 dakika oynanır ve 24 saniyelik hücum süresi uygulanır.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}

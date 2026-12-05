@@ -24,6 +24,8 @@ Bu ana çizgi, 19. yüzyılın sonuna kadar Batı edebiyatının gelişimini öz
 
 Türk edebiyatı Batı akımlarıyla **Tanzimat'tan** itibaren tanışmıştır. Ancak Batı'da yüzyıllara yayılan akımlar Türk edebiyatına kısa bir zaman içinde, çoğu zaman iç içe girmiştir. Bu yüzden bir Türk sanatçısında birden fazla akımın etkisi görülebilir.
 
+**Sınav ipucu:** Akım sorularında "neye tepki olarak doğdu?" sorusu tepki zinciriyle çözülür: klasisizm → romantizm → realizm → natüralizm; şiirde parnasizm → sembolizm. Bir akımı tanımlayan şıkta, ona tepki duyduğu akımın özelliği varsa o şık çeldiricidir.
+
 ## 2. Rönesans ve Hümanizm
 
 ### Rönesans
@@ -39,6 +41,22 @@ Bu dönemin önemli adları: **Dante** (İlahi Komedya; Rönesans'ın habercisi)
 ### Türk edebiyatında hümanizm: Mavi Anadolu
 
 Türk edebiyatında hümanizm, Cumhuriyet döneminde iki biçimde kendini göstermiştir. Birincisi, devlet eliyle yürütülen **çeviri faaliyetleri**dir: Tercüme Bürosu aracılığıyla dünya klasikleri, özellikle Antik Yunan ve Latin eserleri Türkçeye kazandırılmıştır. İkincisi, **"Mavi Anadolu"** adı verilen yaklaşımdır. Bu yaklaşıma göre Anadolu'da yaşamış bütün eski uygarlıkların (İyon, Lidya, Hitit vb.) mirası Anadolu'nun ve dolayısıyla bugün orada yaşayanların ortak kültür mirasıdır. Bu anlayışın önde gelen temsilcileri **Sabahattin Eyüboğlu**, **Azra Erhat** ve **Halikarnas Balıkçısı** (Cevat Şakir Kabaağaçlı)'dır. Bu yazarlar, Anadolu'nun Ege kıyılarını ve antik mirasını denemeler, gezi yazıları ve çevirilerle işlemişlerdir.
+
+:::ornek Örnek 1 — Yorum/çıkarım
+"Bodrum'daki antik tiyatronun basamaklarına oturduğumda yüzyıllar önce burada oyun izleyenlerle aynı güneşin altında, aynı denize bakarak oturduğumu düşünürüm. Onların bıraktığı taşlar da destanlar da bu toprağın bir parçasıdır; bu toprakta yaşayan herkes bu mirası sahiplenmeli ve yaşatmalıdır."
+
+Bu metinde dile getirilen düşünce aşağıdakilerden hangisiyle en yakından ilgilidir?
+
+A) Türk edebiyatının yalnızca Orta Asya kaynaklarından beslenmesi gerektiği
+B) Batı klasiklerinin Türkçeye çevrilmesinin gereksiz olduğu
+C) Sanatın yalnızca sanatçının bireysel duygularını yansıtması gerektiği
+D) Antik uygarlıkların Anadolu'nun bugünkü kültürüyle ilgisi olmadığı
+E) Anadolu'daki eski uygarlıkların mirasının bugün orada yaşayanların ortak kültür mirası sayılması gerektiği
+---
+Metin, Anadolu'da yaşamış eski uygarlıkların bıraktığı eserlerin "bu toprağın bir parçası" olduğunu ve burada yaşayanlarca sahiplenilmesi gerektiğini söyler. Bu, Sabahattin Eyüboğlu, Azra Erhat ve Halikarnas Balıkçısı'nın temsil ettiği **Mavi Anadolu** hümanizminin temel düşüncesidir (E). A ve D bu düşüncenin tam tersini savunur; B, Mavi Anadolu'yu besleyen çeviri faaliyetleriyle çelişir; C ise metinde hiç geçmeyen bir sanat anlayışını getirir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Rönesans–hümanizm sorularında Dante, Petrarca, Boccaccio, Erasmus, Rabelais, Montaigne, Cervantes ve Shakespeare'in eserleri sorulur. Türk edebiyatındaki karşılığında "Tercüme Bürosu" ve "Mavi Anadolu" anahtar kavramlardır; Montaigne'in Denemeler'i deneme türünün başlangıcı olarak da sorulabilir.
 
 ## 3. Klasisizm
 
@@ -72,6 +90,20 @@ Türk edebiyatında hümanizm, Cumhuriyet döneminde iki biçimde kendini göste
 
 Klasisizm Türk edebiyatına **Tanzimat döneminde**, çeviri ve uyarlamalar yoluyla girmiştir. **Şinasi**, La Fontaine'den fabl çevirileri yapmış (Tercüme-i Manzume); **Ahmet Vefik Paşa**, Molière'in komedilerini Türk toplumuna uyarlamıştır. Ancak klasisizm, Türk edebiyatında bağımsız bir akım olarak gelişmemiştir. Kimi araştırmacılar Divan edebiyatını kurallara bağlılığı ve mükemmel örneği taklit etme anlayışı bakımından klasik bir edebiyat olarak nitelendirir; bu, kavramsal bir benzetmedir.
 
+:::ornek Örnek 2 — Olumsuz kök
+Aşağıdakilerden hangisi **klasisizmin** ilkeleri arasında yer almaz?
+
+A) Toplumun çirkin ve kaba yönlerinin, yerel özellikleriyle birlikte açıkça gösterilmesi
+B) Akıl ve sağduyunun duyguyu denetlemesi
+C) Eski Yunan ve Latin eserlerinin örnek alınması
+D) Tiyatroda zaman, yer ve olay birliğine uyulması
+E) İnsanın değişmeyen, evrensel yönlerinin işlenmesi
+---
+Klasisizm, Descartes'ın akılcılığına dayanır (B), Antik Yunan ve Latin eserlerini mükemmel örnek kabul eder (C), tiyatroda üç birlik kuralına uyar (D) ve kıskançlık, cimrilik gibi insanın evrensel yönlerini işler (E). Klasisizmde "çirkin ve kaba olan gösterilmez"; yerel özellikler de önemsenmez. Toplumun çirkin yönlerini bütün çıplaklığıyla anlatmak **natüralizmin**, yerel rengi öne çıkarmak ise **romantizmin** özelliğidir (A). **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Klasisizmi "akıl, kural, Antik örnek, üç birlik, evrensel insan" anahtar kelimeleriyle tanıyın. Temsilci–tür eşleştirmesinde Corneille ve Racine trajedi, Molière komedi, La Fontaine fabl, Boileau kuram adıdır; Türk edebiyatına Şinasi'nin fabl çevirileri ve Ahmet Vefik Paşa'nın Molière uyarlamalarıyla girmiştir.
+
 ## 4. Romantizm
 
 ### Doğuşu ve dayanağı
@@ -104,7 +136,7 @@ Klasisizm Türk edebiyatına **Tanzimat döneminde**, çeviri ve uyarlamalar yol
 
 Romantizm, Türk edebiyatında en çok **Tanzimat döneminde** etkili olmuştur. **Namık Kemal** (İntibah, Cezmi, Vatan yahut Silistre), **Abdülhak Hamit Tarhan** (tiyatroları ve lirik şiirleriyle), **Recaizade Mahmut Ekrem** (şiirlerinde), **Şemsettin Sami** ve **Ahmet Mithat Efendi** bu etkiyi taşıyan sanatçılardır. Tanzimat romanlarındaki tesadüfler, olay akışını keserek okura bilgi veren yazar ve "çok iyi-çok kötü" kişiler romantizmin izleridir. Namık Kemal, Victor Hugo'dan etkilenmiştir.
 
-:::ornek Örnek 1 — Akım özelliği
+:::ornek Örnek 3 — Akım özelliği
 Aşağıdakilerden hangisi romantizmin özelliklerinden biri **değildir**?
 
 A) Duygu ve hayalin akla üstün tutulması
@@ -115,6 +147,8 @@ E) Yazarın olayların akışına müdahale ederek okura seslenmesi
 ---
 A, B, C ve E seçenekleri romantizmi doğru tanımlar. Akıl ve sağduyunun esas alınması ile Eski Yunan ve Latin eserlerinin örnek gösterilmesi ise **klasisizmin** temel ilkeleridir; romantizm tam da bu anlayışa tepki olarak doğmuştur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Romantizmde "duygu, hayal, kural tanımama, yerel ve millî konular, Orta Çağ'a ilgi, Hristiyanlık kaynaklı konular, iyi–kötü karakterler" ipuçlarını arayın. Victor Hugo'nun Cromwell önsözü akımın bildirisi sayılır; Türk edebiyatında Namık Kemal ve Tanzimat'ın birinci kuşağı romantizmin etkisindedir.
 
 ## 5. Realizm (Gerçekçilik)
 
@@ -153,6 +187,32 @@ Rus realizmi, insanın iç dünyasını ve ahlaki çatışmalarını derinlemesi
 
 Realizm Türk edebiyatına **Tanzimat'ın ikinci kuşağında** girmiş, **Servetifünun** romanında olgunlaşmıştır. **Recaizade Mahmut Ekrem**'in **Araba Sevdası** ilk realist roman kabul edilir. **Halit Ziya Uşaklıgil** (Mai ve Siyah, Aşk-ı Memnu), **Mehmet Rauf** (Eylül) Servetifünun'un realist romancılarıdır. Sami Paşazade Sezai'nin **Sergüzeşt**'i romantizmden realizme geçişin örneği olarak gösterilir. Sonraki dönemlerde Refik Halit Karay, Reşat Nuri Güntekin ve Cumhuriyet'in toplumcu gerçekçi yazarları da bu geleneği farklı yönlerde sürdürmüştür.
 
+:::ornek Örnek 4 — Kavram eşleştirme
+Aşağıda realist dönemin bazı eserleri (I–IV) ve yazarları (a–d) verilmiştir.
+
+I. Goriot Baba
+
+II. Madam Bovary
+
+III. Kırmızı ve Siyah
+
+IV. Babalar ve Oğullar
+
+a) Turgenyev — b) Stendhal — c) Balzac — d) Flaubert
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-c, II-d, III-b, IV-a
+B) I-d, II-c, III-b, IV-a
+C) I-c, II-b, III-d, IV-a
+D) I-c, II-d, III-a, IV-b
+E) I-b, II-d, III-c, IV-a
+---
+**Goriot Baba**, İnsanlık Komedyası dizisinin parçası olarak **Balzac**'ındır (I-c). **Madam Bovary** **Flaubert**'in (II-d), **Kırmızı ve Siyah** **Stendhal**'in (III-b), **Babalar ve Oğullar** ise Rus realisti **Turgenyev**'in (IV-a) eseridir. B, Balzac ile Flaubert'i; C, Flaubert ile Stendhal'i; D, Stendhal ile Turgenyev'i; E ise Balzac ile Stendhal'i yer değiştirir. Fransız realistlerini (Balzac, Flaubert, Stendhal) Rus realistlerinden (Gogol, Turgenyev, Dostoyevski, Tolstoy) ayırmak da ayrı bir soru tipidir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Realizmde "gözlem, belge, nesnellik, yazarın kişiliğini gizlemesi, ayrıntılı tasvir" ipuçları belirleyicidir. Türk edebiyatında ilk realist roman Araba Sevdası, olgun örnekler ise Halit Ziya'nın Mai ve Siyah ile Aşk-ı Memnu'sudur; Sergüzeşt romantizmden realizme geçiş eseridir.
+
 ## 6. Natüralizm (Doğalcılık)
 
 ### Doğuşu ve dayanağı
@@ -182,6 +242,22 @@ Natüralizmin Türk edebiyatındaki ilk ve en belirgin temsilcisi **Nabizade Naz
 **Realizm ile natüralizm** sık karıştırılır. İkisi de gözlem ve nesnelliğe dayanır. Farkı şudur: Natüralizm, insanı **kalıtım ve çevrenin** belirlediği bir varlık olarak görür (determinizm), roman yazımını bir **bilimsel deney** gibi düşünür ve toplumun çirkin yönlerini sınırsızca anlatır. Soruda "kalıtım, çevre, deney, determinizm, Zola" kavramlarından biri geçiyorsa cevap natüralizmdir. Ayrıca **Emile Zola** Fransız natüralistidir; "Rus realistlerinden hangisi değildir?" sorusunda çeldirici olarak verilir.
 :::
 
+:::ornek Örnek 5 — Metinden akıma
+Bir romanla ilgili şu değerlendirme yapılıyor: "Yazar, alkolik bir babanın çocuklarının yoksul bir maden kasabasında nasıl sürüklendiğini anlatırken kahramanların davranışlarını büyük ölçüde soydan gelen eğilimlerle ve içinde yaşadıkları çevreyle açıklıyor. Sefalet, hastalık ve şiddet hiçbir şey gizlenmeden, bir laboratuvar raporunun soğukluğuyla aktarılıyor; kişiler kendi çevrelerinin kaba diliyle konuşuyor."
+
+Bu değerlendirmede sözü edilen roman hangi akımın özelliklerini taşır?
+
+A) Romantizm
+B) Klasisizm
+C) Parnasizm
+D) Natüralizm
+E) Sembolizm
+---
+Kişilerin davranışının **kalıtım ve çevre** ile açıklanması (determinizm), romanın bir **laboratuvar** gibi ele alınması, toplumun çirkin yönlerinin hiçbir şey gizlenmeden anlatılması ve kişilerin kendi çevrelerinin diliyle konuşturulması **natüralizmin** temel ilkeleridir (D). Romantizm duygu ve hayali öne çıkarır (A); klasisizm çirkin ve kaba olanı göstermez (B); parnasizm ve sembolizm ise şiirle ilgili akımlardır (C, E). **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Natüralizmi realizmden ayıran anahtar kavramlar "kalıtım, çevre, determinizm, deney, Zola, Deneysel Roman"dır. Türk edebiyatında natüralizm denince önce Nabizade Nazım'ın Karabibik ve Zehra'sı akla gelmelidir.
+
 ## 7. Parnasizm
 
 ### Doğuşu ve adı
@@ -204,6 +280,28 @@ Natüralizmin Türk edebiyatındaki ilk ve en belirgin temsilcisi **Nabizade Naz
 ### Türk edebiyatındaki etkisi
 
 Parnasizmin Türk edebiyatındaki en belirgin izleri **Tevfik Fikret**'te görülür; tasvirci, nesnel ve biçime özen gösteren şiirleri bu etkiyi yansıtır. Servetifünun şiirinde genel olarak tasvir ve biçim titizliği bu akımla ilişkilendirilir. **Yahya Kemal Beyatlı**'nın biçim mükemmeliyetçiliği, eski uygarlıklara (Antik Yunan) ilgisi ve dizeleri titizlikle işlemesi de parnasizmle bağlantılıdır.
+
+:::ornek Örnek 6 — Öncüllü
+Aşağıdaki özelliklerden;
+
+I. Şiirde nesnel tasvire ve biçim kusursuzluğuna önem verilmesi
+
+II. Şiirin musikiye yaklaştırılması ve anlamın telkin yoluyla, kapalı biçimde verilmesi
+
+III. Antik Yunan, Hint, Mısır gibi eski uygarlıklara ve mitolojilere ilgi duyulması
+
+hangileri **parnasizmin** özelliklerindendir?
+
+A) Yalnız I
+B) I ve III
+C) II ve III
+D) I ve II
+E) I, II ve III
+---
+Parnasizm "şiirde realizm" olarak tanımlanır: Şair kişisel duygularını geri plana iter, şiiri bir tablo gibi **tasvire** dayandırır ve ölçü–kafiyede kusursuzluk arar (I). Eski uygarlıklara ve egzotik konulara ilgi de akımın belirgin bir özelliğidir (III). Musikiye yaklaşma, telkin ve kapalılık ise parnasizmin açıklığına ve nesnelliğine tepki olarak doğan **sembolizme** aittir (II). Bu nedenle II'yi içeren C, D ve E elenir; A ise III'ü dışarıda bırakır. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Parnasizm ile sembolizm aynı soruda sık karşılaştırılır: parnasizm "açık, nesnel, tasvirci, sone, eski uygarlıklar"; sembolizm "kapalı, telkin, musiki, serbest müstezat". Türk edebiyatında parnasizm denince Tevfik Fikret ve Yahya Kemal, sembolizm denince Ahmet Haşim ve Cenap Şahabettin akla gelmelidir.
 
 ## 8. Sembolizm
 
@@ -237,7 +335,7 @@ Amerikalı yazar **Edgar Allan Poe**'nun şiir anlayışı da Baudelaire aracıl
 
 Türk edebiyatında sembolizmin en önemli temsilcisi **Ahmet Haşim**'dir. Haşim, "şiirin dili, nesir dili gibi anlaşılmak için değil, duyulmak için yaratılmış musikiyle söz arası bir dildir" görüşünü savunur ve bu görüşlerini Piyale'nin önsözü olan "Şiir Hakkında Bazı Mülahazalar"da açıklar. **Cenap Şahabettin**'in Servetifünun dönemindeki şiirlerinde de musiki ve sembolizm etkisi görülür. Fecriati şairleri ve Cumhuriyet döneminde **Ahmet Muhip Dıranas** gibi saf şiir temsilcileri de bu etkiyi taşır.
 
-:::ornek Örnek 2 — Akım tespiti
+:::ornek Örnek 7 — Akım tespiti
 "Bu akımın şairlerine göre şiir bir şeyi anlatmak için yazılmaz. Akşamın göle düşen kızıl ışığı, okurun içinde adını koyamadığı bir hüzün uyandırıyorsa şiir amacına ulaşmıştır. Kelimeler anlamlarından çok sesleriyle seçilir; bir dize, bir ezgi gibi akmalıdır."
 
 Bu parçada sözü edilen akım ve bu akımın Türk edebiyatındaki en önemli temsilcisi aşağıdakilerin hangisinde birlikte verilmiştir?
@@ -254,6 +352,8 @@ E) Klasisizm — Şinasi
 :::dikkat Sık yapılan hata
 **Parnasizm ile sembolizm** sık karıştırılır. Parnasizm **nesnel, açık, tasvirci** bir şiir ister ve kurucusu **Leconte de Lisle**'dir. Sembolizm ise **kapalı, telkinci, musikili** bir şiir ister ve öncüsü **Baudelaire**'dir. "Hangisi sembolist şairlerden değildir?" sorusunda Leconte de Lisle sık kullanılan bir çeldiricidir. Türk edebiyatında eşleştirme: **Parnasizm → Tevfik Fikret (ve Yahya Kemal); sembolizm → Ahmet Haşim (ve Cenap Şahabettin).**
 :::
+
+**Sınav ipucu:** Sembolizmde Baudelaire öncü (Kötülük Çiçekleri), Verlaine, Rimbaud ve Mallarmé başlıca temsilcilerdir. "Şiir anlaşılmak için değil, sezilmek için yazılır" ve "şiir musikiye yaklaşmalıdır" düşünceleri bu akımın en çok sorulan ilkeleridir.
 
 ## 9. 20. Yüzyıl Akımları
 
@@ -307,7 +407,7 @@ Türk edebiyatında **Oğuz Atay** (Tutunamayanlar), **Yusuf Atılgan**, **Bilge
 
 20. yüzyılın ikinci yarısında gelişen yaklaşımdır. **Üstkurmaca**, **metinlerarasılık**, parodi, türlerin ve üslupların karışması, tarihin yeniden kurgulanması, gerçeklik ile kurmaca arasındaki sınırın bulanıklaşması başlıca özellikleridir. **Umberto Eco** (Gülün Adı), **Italo Calvino** (Bir Kış Gecesi Eğer Bir Yolcu) önemli temsilcilerdir. Türk edebiyatında **Orhan Pamuk** (Kara Kitap, Benim Adım Kırmızı) bu yaklaşımla anılır; Oğuz Atay'ın Tutunamayanlar'ı da postmodern tekniklerin öncü kullanımı bakımından değerlendirilir.
 
-:::ornek Örnek 3 — 20. yüzyıl akımları
+:::ornek Örnek 8 — 20. yüzyıl akımları
 Aşağıdaki akım-temsilci eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Fütürizm — Marinetti
@@ -318,6 +418,8 @@ E) Absürt tiyatro — Bertolt Brecht
 ---
 Bertolt Brecht **epik tiyatronun** kuramcısıdır. Absürt tiyatronun temsilcileri **Samuel Beckett** ve **Eugène Ionesco**'dur. İki tiyatro anlayışı da geleneksel tiyatroya karşı çıktığı için karıştırılır; ancak epik tiyatro seyirciyi toplumsal eleştiriye yönlendirirken absürt tiyatro varoluşun anlamsızlığını gösterir. Diğer eşleştirmeler doğrudur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** 20. yüzyıl akımlarında anahtar kelime–akım eşleştirmesi yapın: makine–hız–savaş fütürizm; anlamsızlık–rastlantı dadaizm; bilinçaltı–otomatik yazı sürrealizm; varoluş–özgürlük–sorumluluk egzistansiyalizm; iletişimsizlik–anlamsız diyalog absürt tiyatro; yabancılaştırma–Brecht epik tiyatro; bilinç akışı modernizm; üstkurmaca–metinlerarasılık postmodernizm.
 
 ## 10. Akımların Türk Edebiyatına Etkileri: Genel Tablo
 
@@ -334,7 +436,7 @@ Bertolt Brecht **epik tiyatronun** kuramcısıdır. Absürt tiyatronun temsilcil
 | Varoluşçuluk ve modernizm | Cumhuriyet (1960'lar ve sonrası) | Yusuf Atılgan, Oğuz Atay |
 | Epik tiyatro | Cumhuriyet | Haldun Taner |
 
-:::ornek Örnek 4 — Eser-yazar-akım
+:::ornek Örnek 9 — Eser-yazar-akım
 "Taşra kasabasında evlenen genç bir kadın, okuduğu romanlardan beslenen hayalleriyle tekdüze hayatı arasında sıkışır; yazar, kahramanının iç dünyasını ve çevresini nesnel bir dille, kendi yorumunu katmadan, en küçük ayrıntısına kadar anlatır."
 
 Bu parçada sözü edilen eser, yazarı ve akımı aşağıdakilerin hangisinde doğru verilmiştir?
@@ -348,7 +450,7 @@ E) Genç Werther'in Acıları — Goethe — Romantizm
 Taşrada evli genç bir kadının romanlardan beslenen hayalleri ile gerçek hayatı arasındaki çatışma, Flaubert'in **Madam Bovary**'sinin konusudur. Nesnel anlatım, yazarın kendini gizlemesi ve ayrıntılı tasvir de **realizmin** özellikleridir. Goriot Baba da realist bir romandır; ancak konusu bir babanın kızlarına olan düşkünlüğüdür. Germinal maden işçilerini, Sefiller ve Genç Werther ise romantik konuları işler. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 5 — Kronoloji
+:::ornek Örnek 10 — Kronoloji
 Aşağıdakilerin hangisinde Batı edebiyatı akımları ortaya çıkış sırasına göre doğru dizilmiştir?
 
 A) Romantizm – Klasisizm – Sembolizm – Realizm
@@ -360,7 +462,7 @@ E) Sembolizm – Parnasizm – Realizm – Romantizm
 Klasisizm 17. yüzyılda, romantizm 18. yüzyılın sonu ile 19. yüzyılın başında, realizm 19. yüzyılın ortasında, sürrealizm ise 20. yüzyılda (1924 bildirisiyle) ortaya çıkmıştır. Diğer seçeneklerde tepki zinciri bozulmuştur: Örneğin romantizm klasisizme, sembolizm parnasizme tepki olarak doğduğu için onlardan önce gelemez. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Öncüllü eşleştirme
+:::ornek Örnek 11 — Öncüllü eşleştirme
 Aşağıdaki eser-yazar eşleştirmelerinden hangileri doğrudur?
 
 I. Cimri — Molière
@@ -376,6 +478,8 @@ E) I, II, III ve IV
 ---
 Cimri Molière'in (klasisizm), Bulantı Sartre'ın (varoluşçuluk), Godot'yu Beklerken Beckett'in (absürt tiyatro) eseridir. **Kötülük Çiçekleri ise Baudelaire'e** aittir ve sembolizmin öncü eseridir; Leconte de Lisle parnasizmin öncüsüdür. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Türk edebiyatına etki sorularında bir sanatçıda birden çok akımın izinin bulunabileceğini unutmayın; soru "en belirgin" etkiyi soruyorsa sanatçının en çok bilinen eserinin akımını seçin.
 
 ## 11. Özet Tablo: Batı Edebiyatı Akımları
 
@@ -405,6 +509,8 @@ Cimri Molière'in (klasisizm), Bulantı Sartre'ın (varoluşçuluk), Godot'yu Be
 - **Eser kartları:** Sefiller–Hugo; Genç Werther–Goethe; Madam Bovary–Flaubert; Goriot Baba–Balzac; Germinal–Zola; Cimri, Tartuffe–Molière; Bulantı–Sartre; Yabancı–Camus; Godot–Beckett.
 :::
 
+**Sınav ipucu:** Özet tabloyu "akım – dayanak/kurucu – temel ilke – Batı temsilcisi – Türk temsilcisi" beşlisiyle kendi el yazınızla çıkarın; sınavdaki soruların büyük bölümü bu beşlinin iki öğesini eşleştirmeye dayanır.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -422,6 +528,8 @@ Cimri Molière'in (klasisizm), Bulantı Sartre'ın (varoluşçuluk), Godot'yu Be
 - Akımlar **şiir** ve **düzyazı** olarak da ayrılabilir: Parnasizm ve sembolizm daha çok şiir akımıdır; realizm ve natüralizm daha çok roman akımıdır; klasisizm tiyatroda, romantizm her türde etkilidir.
 - Yazar adlarını **ülke** ile birlikte öğrenin: Rus realistleri (Gogol, Turgenyev, Dostoyevski, Tolstoy) ayrı bir grup olarak sorulur.
 - Türk edebiyatıyla bağlantı kurarken dönemleri hatırlayın: Tanzimat'ta romantizm, Servetifünun'da realizm-parnasizm-sembolizm, Cumhuriyet'te 20. yüzyıl akımları.
+
+**Sınav ipucu:** Metin verilen akım sorularında önce türe bakın: roman ya da hikâyeyse klasisizm, romantizm, realizm, natüralizm; şiirse parnasizm, sembolizm; oyunsa klasik, absürt ya da epik tiyatro arasından seçim yapın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Türk Dili ve Edebiyatı Dersi Öğretim Programı'nın Batı edebiyatı akımları ve bu akımların Türk edebiyatına etkileriyle ilgili kazanımları ve ÖSYM AYT Türk Dili ve Edebiyatı kapsamı esas alınarak, karşılaştırmalı edebiyat ve edebiyat tarihi alanındaki genel kabul görmüş bilgiler doğrultusunda özgün olarak hazırlanmıştır. Örnek parçalar ve sorular özgündür. Akımların başlangıç tarihleri ve bazı sanatçıların hangi akıma dahil edileceği kaynaklara göre farklılık gösterebilir.

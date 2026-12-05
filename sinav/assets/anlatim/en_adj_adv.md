@@ -25,6 +25,8 @@ Bu konuyu iyi bilen bir aday, kelimenin anlamını tam bilmese bile birçok soru
 | Sıfat (adjective) | İsmi niteler ya da *be, seem, become* gibi fiillerden sonra yüklem olur | The vaccine is **effective**. (Aşı etkilidir.) |
 | Zarf (adverb) | Fiili, sıfatı, başka bir zarfı ya da bütün cümleyi niteler | The vaccine works **effectively**. (Aşı etkili biçimde işe yarar.) |
 
+**Sınav ipucu:** Kelime türü soruları sınavın en hızlı çözülen sorularıdır: Anlam bilmeden yalnızca boşluğun cümledeki **görevine** bakarak cevap verilir. Bu soruları ilk turda bitirip zamanı anlam sorularına ayırın.
+
 ## 2. Boşluğun Türünü Belirleme: Konum İpuçları
 
 Bir kelimenin türünü belirleyen şey, cümlede yaptığı iştir. Aşağıdaki konum kuralları sınavda saniyeler içinde seçenek elemenizi sağlar.
@@ -56,6 +58,8 @@ Bir kelimenin türünü belirleyen şey, cümlede yaptığı iştir. Aşağıdak
 :::dikkat Sık yapılan hata: Bağlantı fiilinden sonra zarf seçmek
 *Look, feel, sound, smell, taste, seem, remain, become* gibi fiiller öznenin **durumunu** anlatır; eylemin nasıl yapıldığını değil. Bu yüzden ardından sıfat gelir: *The soup tastes delicious* (Çorba lezzetli), *The plan sounds reasonable* (Plan makul görünüyor). Ancak aynı fiil gerçek bir eylem bildiriyorsa zarf alır: *She looked carefully at the map* (Haritaya dikkatle baktı), *He felt the wall cautiously* (Duvarı ihtiyatla yokladı). Sınavda boşluk "nasıl görünüyor / nasıl kalıyor" sorusunun cevabıysa sıfatı, "nasıl yaptı" sorusunun cevabıysa zarfı seçin.
 :::
+
+**Sınav ipucu:** Boşluğun solundaki ve sağındaki kelimeye bakın: Artikel / iyelik + boşluk + *of* → isim; *be / become / seem* + boşluk → sıfat; boşluk + sıfat ya da fiil → zarf. Bu üç konum kuralı soruların büyük çoğunluğunu çözer.
 
 ## 3. Sonekler ve Kelime Aileleri
 
@@ -111,6 +115,8 @@ Zarfların çoğu sıfata **-ly** eklenerek yapılır: *rapid → rapidly, signi
 Bazı kelimeler isme *-ly* eklenerek yapılmıştır ve **sıfattır**: *friendly* (arkadaş canlısı), *costly* (pahalı, maliyetli), *lonely* (yalnız), *lively* (canlı), *likely* (muhtemel), *elderly* (yaşlı), *timely* (zamanında yapılan), *orderly* (düzenli), *cowardly* (korkakça), *daily / weekly / monthly* (hem sıfat hem zarf). Bunların zarf biçimi yoktur; kalıpla kurulur: *in a friendly way / manner*. Dolayısıyla *a costly mistake* (pahalıya mal olan bir hata) doğrudur ve "costly" burada isim niteleyen sıfattır. Benzer biçimde *likely* sıfattır: *It is likely to rain* (Yağmur yağması muhtemel).
 :::
 
+**Sınav ipucu:** Bilmediğiniz bir kelimenin türünü sonekinden tahmin edin: *-tion, -ment, -ness, -ity* isim; *-ous, -ive, -able, -al, -ful* sıfat; *-ly* çoğunlukla zarf. Ancak *friendly, costly, likely* gibi *-ly* ile biten sıfatlara dikkat edin.
+
 ## 4. Sıfatlar: Konum, Sıralama ve Özel Durumlar
 
 ### Niteleme ve yüklem konumu
@@ -146,6 +152,27 @@ Bu ayrım duygu dışındaki sıfatlarda da geçerlidir ve anlamı ciddi biçimd
 ### Bileşik sıfatlar
 
 Akademik metinlerde kısa çizgiyle yazılan bileşik sıfatlar yaygındır: *well-known* (tanınmış), *long-term* (uzun vadeli), *short-lived* (kısa ömürlü), *time-consuming* (zaman alan), *labour-intensive* (emek yoğun), *cost-effective* (maliyet açısından verimli), *evidence-based* (kanıta dayalı), *drought-resistant* (kuraklığa dayanıklı), *a five-year plan* (beş yıllık plan; sayı + isim tekildir, *five-years* yanlıştır).
+
+:::ornek Örnek 1 — Hatalı cümleyi bulma (-ed / -ing sıfatları)
+Aşağıdaki cümlelerden hangisi dil bilgisi ve anlam bakımından **hatalıdır**?
+
+A) The audience was fascinated by the speaker's account of her expedition.
+B) It was a tiring journey, so we went straight to bed when we arrived.
+C) The confusing instructions made it difficult to assemble the shelf.
+D) The students were very interesting in the guest lecturer's presentation.
+E) Many parents feel worried about how much time their children spend online.
+---
+*-ing* ile biten sıfatlar bir şeyin **etkisini yaratan** niteliği (ilginç, yorucu), *-ed* ile biten sıfatlar ise bu etkiyi **yaşayan** kişinin duygusunu (ilgili, yorgun) anlatır. Öğrenciler sunumdan etkilenen kişilerdir; bu nedenle doğrusu "The students were very **interested in** the guest lecturer's presentation." (Öğrenciler konuk öğretim üyesinin sunumuyla çok ilgilendi.)
+
+- A) İzleyiciler büyülenen taraftır; *fascinated* doğrudur.
+- B) Yolculuk yorgunluk yaratan şeydir; *tiring* doğrudur.
+- C) Talimatlar kafa karıştıran şeydir; *confusing* doğrudur.
+- E) Ebeveynler endişe duyan kişilerdir; *worried* doğrudur.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** -ed / -ing sorularında nitelenen ismin **duyguyu yaşayan** mı (genellikle insan → -ed) yoksa **duyguyu yaratan** mı (olay, nesne → -ing) olduğuna bakın. Sıfat sıralamasında ise "görüş → boyut → yaş → şekil → renk → köken → malzeme → amaç" düzenini hatırlayın.
 
 ## 5. Akademik Sıfatlar: Anlam Grupları
 
@@ -268,6 +295,8 @@ Aşağıdaki gruplar YDS ve YÖKDİL kelime sorularında en sık karşılaşıla
 | mutual | karşılıklı, ortak | The agreement is based on mutual trust. (Anlaşma karşılıklı güvene dayanıyor.) |
 | uniform | tek tip, değişmeyen | Temperatures were uniform across the region. (Sıcaklıklar bölge genelinde aynıydı.) |
 
+**Sınav ipucu:** Akademik sıfat sorularında cümledeki **yön ipucunu** arayın: *although, but, despite* zıtlık; *since, because, so … that* neden-sonuç; virgülden sonraki açıklama ise tanım verir. İpucu kelime, olumlu mu olumsuz mu bir sıfat gerektiğini gösterir.
+
 ## 6. Sık Karıştırılan Sıfatlar
 
 Aynı kökten gelen ama anlamı farklı sıfatlar, YDS'de seçenek olarak yan yana verilmeyi en çok sevilen kelimelerdir.
@@ -293,6 +322,8 @@ Aynı kökten gelen ama anlamı farklı sıfatlar, YDS'de seçenek olarak yan ya
 :::dikkat Sık yapılan hata: effective ile efficient'ı aynı sanmak
 *Effective* "işe yarayan, istenen sonucu veren" demektir: *an effective vaccine* (koruyan aşı). *Efficient* ise "az kaynakla çok iş çıkaran, verimli" demektir: *an energy-efficient building* (enerji verimli bina). Bir yöntem etkili olup verimsiz olabilir: Sorunu çözer ama çok pahalıya mal olur. Cümlede *time, energy, cost, resources, waste* gibi kaynak kelimeleri varsa *efficient*; *treatment, result, solution, cure* gibi sonuç kelimeleri varsa *effective* aranır.
 :::
+
+**Sınav ipucu:** *Economic / economical, historic / historical, sensible / sensitive, considerable / considerate* gibi çiftlerde şıklar aynı kökten gelir; doğru cevap anlamdan bulunur. Bu çiftleri Türkçe karşılıklarıyla birlikte, kısa örnek cümleler içinde ezberleyin.
 
 ## 7. Zarflar: Türleri, Yeri ve Akademik Kullanımları
 
@@ -388,6 +419,8 @@ Bazı kelimeler sıfat ile aynı biçimde zarf olarak kullanılır (*fast, hard,
 *Actually* "aktüel olarak, şu anda" değil, **"aslında, gerçekte"** demektir: *Actually, the results were negative* (Aslında sonuçlar olumsuzdu). "Şu anda" için *currently / at present* kullanılır. *Eventually* "muhtemelen, belki" değil, **"sonunda, uzun bir süreçten sonra"** demektir: *After years of research, they eventually found a cure* (Yıllarca süren araştırmadan sonra sonunda bir tedavi buldular). Benzer biçimde *sensible* "hassas" değil "makul"dür; *sympathetic* "sempatik" değil "anlayışlı, halden anlayan"dır.
 :::
 
+**Sınav ipucu:** Derece zarflarında eşdizim belirleyicidir (*highly likely, deeply concerned, heavily dependent, widely accepted*). *Hardly, barely, scarcely, rarely* olumsuz anlam taşır; cümlede ikinci bir olumsuzluk (*not, no*) bulunan şıkları eleyin.
+
 ## 8. Karşılaştırma ve En Üstünlük
 
 ### Biçim kuralları
@@ -422,6 +455,8 @@ Bazı iki heceli sıfatlar iki biçimi de alabilir: *simpler / more simple, quie
 | the same as / similar to / different from | aynı / benzer / farklı | Her answer was different from mine. (Cevabı benimkinden farklıydı.) |
 | superior / inferior + to | üstün / aşağı (than almaz) | This model is superior to the previous one. (Bu model öncekinden üstün.) |
 
+**Sınav ipucu:** Karşılaştırma sıfatını güçlendirmek için *much, far, a lot, considerably, significantly*; hafifletmek için *slightly, a little, a bit* kullanılır. *Very* karşılaştırma sıfatının önüne gelmez; *very more* içeren şıkları hemen eleyin.
+
 ## 9. so / such, too / enough ve Derece Sözcükleri
 
 | Kalıp | Yapı | Örnek |
@@ -436,6 +471,31 @@ Bazı iki heceli sıfatlar iki biçimi de alabilir: *simpler / more simple, quie
 **very / too farkı:** *very* yalnızca derece bildirir; *too* "gereğinden fazla, olumsuz sonuç doğuracak kadar" demektir. *The coffee is very hot* (Kahve çok sıcak) bir tespittir; *The coffee is too hot to drink* (Kahve içilemeyecek kadar sıcak) olumsuz sonucu da içerir.
 
 **fairly / rather / quite / pretty:** Hepsi "oldukça" anlamına gelir. *Fairly* daha ölçülüdür ve çoğunlukla olumlu sıfatlarla kullanılır; *rather* çoğu zaman olumsuz ya da beklenmedik bir durumu vurgular (*rather disappointing*); *pretty* gündelik dildir.
+
+:::ornek Örnek 2 — Diyalog tamamlama (too / enough)
+**Customer:** Excuse me, could you tell me if this tent is suitable for a family of five?
+
+**Shop assistant:** I'm afraid it isn't. It's ---- for more than three people to sleep in comfortably.
+
+**Customer:** I see. Do you have a bigger one?
+
+A) so small
+B) small enough
+C) such small
+D) enough small
+E) too small
+---
+Satıcı, çadırın beş kişilik bir aile için **uygun olmadığını** söylüyor. "Bir işin yapılamayacağı kadar …" anlamı **too + sıfat + for + kişi + to V1** yapısıyla verilir: "It's **too small** for more than three people to sleep in comfortably." (Üç kişiden fazlasının rahatça uyuması için fazla küçük.)
+
+- A) *So small* ardından *that* + cümle ister; *for … to* yapısıyla kullanılmaz.
+- B) *Small enough* "yeterince küçük" demektir; olumlu bir yeterlilik bildirir ve anlam terstir.
+- C) *Such* sıfat + **isim** ister (such a small tent); tek başına sıfatla kullanılmaz.
+- D) *Enough* sıfattan **sonra** gelir; *enough small* yanlıştır.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Boşluktan sonra **sıfat** varsa *so* ya da *too*, **(sıfat +) isim** varsa *such*; ardından *that* + cümle geliyorsa *so / such*, *for … to V1* geliyorsa *too / enough*. *Enough* sıfattan sonra, isimden önce gelir (*old enough, enough money*).
 
 ## 10. İsimler: Sayılabilirlik, Miktar Sözcükleri ve Akademik Soyut İsimler
 
@@ -477,9 +537,11 @@ Türkçede sayılabilen bazı kavramlar İngilizcede **sayılamaz** ve çoğul e
 
 **Latince / Yunanca çoğullar:** *phenomenon → phenomena* (olgu), *criterion → criteria* (ölçüt), *hypothesis → hypotheses* (hipotez), *analysis → analyses*, *thesis → theses*, *crisis → crises*, *datum → data*, *medium → media*, *bacterium → bacteria*, *stimulus → stimuli*, *nucleus → nuclei*. Akademik metinde *data* çoğul fiille de (*the data show*) tekil fiille de (*the data shows*) görülür; geleneksel kullanım çoğuldur.
 
+**Sınav ipucu:** Miktar sözcüklerinde ismin sayılabilir olup olmadığını kontrol edin: *many, few, a number of* sayılabilir; *much, little, an amount of* sayılamayan isimlerle kullanılır. *Information, evidence, research, advice, equipment* sayılamayan isimlerdir ve çoğul eki almaz.
+
 ## 11. Çözümlü Örnekler
 
-:::ornek Örnek 1 — Kelime türü
+:::ornek Örnek 3 — Kelime türü
 The ---- of the new treatment was compared with that of conventional drugs in a study involving 3,000 patients.
 
 A) effective
@@ -491,7 +553,7 @@ E) effectively done
 Boşluk *the* ile *of* arasındadır; bu konumda yalnızca **isim** kullanılabilir (*the ---- of*). *Effectiveness* (etkililik) hem isimdir hem de "yeni tedavinin etkililiğinin geleneksel ilaçlarınkiyle karşılaştırılması" anlamını tam karşılar. A (effective) sıfattır, isimden önce gelir ama tek başına *the effective of* olamaz. B ve E zarf yapılarıdır. D'deki *effect on* kalıbı "üzerindeki etki" demektir ve ardından *of* gelmesi dil bilgisi açısından mümkün değildir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 2 — Zarf seçimi (anlam)
+:::ornek Örnek 4 — Zarf seçimi (anlam)
 Although the region receives a great deal of rain in winter, rainfall in summer is so ---- unpredictable that farmers cannot plan their harvests.
 
 A) barely
@@ -503,7 +565,7 @@ E) hardly
 Boşluk *unpredictable* sıfatının önündedir; aranan bir **derece zarfıdır**. Cümlenin devamı (çiftçiler plan yapamıyor) öngörülemezliğin çok yüksek olduğunu gösterir. *Highly unpredictable* (son derece öngörülemez) aynı zamanda kalıplaşmış bir eşdizimdir. A, D ve E (*barely, scarcely, hardly*) olumsuz anlamlıdır ve "neredeyse hiç öngörülemez değil" gibi cümlenin mantığıyla çelişen bir anlam üretir. C (*merely*, yalnızca) derece bildirmez. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 3 — Bağlamdan sıfat
+:::ornek Örnek 5 — Bağlamdan sıfat
 Since the results of the first trial were not ----, the researchers decided to repeat the experiment with a much larger group of volunteers.
 
 A) conclusive
@@ -515,7 +577,7 @@ E) industrious
 Araştırmacılar deneyi daha geniş bir grupla **tekrarlamaya** karar vermiştir; demek ki ilk sonuçlar bir yargıya varmak için yeterince güçlü değildir. *Not conclusive* (kesin değil, ikna edici değil) bu mantığı karşılar. B (*abundant*, bol) sonuçlar için kullanılan bir nitelik değildir. C (*obsolete*, modası geçmiş) bağlamla ilgisizdir. D (*vulnerable*, savunmasız) canlılar ve sistemler için kullanılır. E (*industrious*, çalışkan) yalnızca insanları niteler. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 4 — Karıştırılan sıfatlar
+:::ornek Örnek 6 — Karıştırılan sıfatlar
 Replacing old light bulbs with LED lamps is one of the most ---- ways to reduce household electricity bills, as they use far less energy.
 
 A) economic
@@ -527,7 +589,7 @@ E) sensitive
 Cümlede bir yöntemin **tasarruf sağladığı**, faturaları düşürdüğü anlatılmaktadır. "Tasarruflu, ucuza gelen" anlamı *economical* ile karşılanır. A (*economic*) "ekonomiyle ilgili" demektir (*economic policy, economic growth*); bir yöntemin ucuz olduğunu anlatmaz. C (*historic*, tarihî önemi olan), D (*considerate*, düşünceli) ve E (*sensitive*, duyarlı) anlamca uymaz. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 5 — Karşılaştırma kalıbı
+:::ornek Örnek 7 — Karşılaştırma kalıbı
 Recent surveys suggest that young people today are ---- more likely to shop online than their parents were at the same age.
 
 A) very
@@ -539,7 +601,7 @@ E) so
 Boşluktan sonra bir karşılaştırma yapısı (*more likely ... than*) gelmektedir. Karşılaştırma sıfatını güçlendiren zarflar *much, far, a lot, considerably*'dir. *Very* (A) karşılaştırma sıfatıyla kullanılamaz. *Such* (C) isim öbeğinden önce gelir. *Too* (D) karşılaştırma biçimini değil sıfatın yalın hâlini niteler ve "gereğinden fazla" anlamı taşır. *So* (E) ardından *that* gerektirir ve karşılaştırma biçimiyle kullanılmaz. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — so / such ve sayılamayan isim
+:::ornek Örnek 8 — so / such ve sayılamayan isim
 There was ---- conflicting evidence about the effects of the drug that the authorities postponed their decision until further studies were completed.
 
 A) so
@@ -551,7 +613,7 @@ E) too much
 Boşluktan sonra bir isim öbeği gelir (*conflicting evidence*) ve cümlede *that* ile kurulan bir sonuç vardır. İsim öbeğinden önce *such* kullanılır. *Evidence* sayılamayan bir isim olduğu için *a* almaz; bu yüzden D (*such a*) yanlıştır. A (*so*) isimden önce yalnızca *so much / so many* biçiminde kullanılabilir; tek başına *so conflicting evidence* yanlıştır. C (*so many*) sayılabilen çoğul isimle kullanılır, *evidence* sayılamaz. E (*too much*) *that* ile değil *to* ile kurulur. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Olumsuz anlamlı zarf
+:::ornek Örnek 9 — Olumsuz anlamlı zarf
 The two leaders had ---- begun their talks when news of the explosion reached the conference hall, forcing them to suspend the meeting.
 
 A) greatly
@@ -563,7 +625,7 @@ E) mostly
 Cümlede *had + V3 ... when* yapısı vardır: "Görüşmelere başlar başlamaz haber geldi." Bu anlam *hardly / scarcely / barely ... when* kalıbıyla kurulur. *Scarcely had begun ... when* = "henüz başlamışlardı ki". A (*greatly*) ve C (*highly*) derece zarfıdır ve *begin* fiiliyle eşdizim oluşturmaz. D (*entirely*, tamamen) ve E (*mostly*, çoğunlukla) *when* ile kurulan bu zaman ilişkisine uymaz. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — -ed / -ing ve anlam
+:::ornek Örnek 10 — -ed / -ing ve anlam
 Conservationists warn that unless urgent measures are taken, many ---- species, including several types of sea turtle, could disappear within a few decades.
 
 A) endangering
@@ -575,7 +637,7 @@ E) dangerously
 Boşluk *many* ile *species* arasındadır; isim niteleyen bir **sıfat** gerekir. Kaplumbağa türleri tehdit eden değil **tehdit edilen** türlerdir; bu yüzden edilgen anlamlı *-ed* sıfatı seçilir: *endangered species* (nesli tehlike altındaki türler). A (*endangering*) "tehlikeye atan" demektir. C (*dangerous*) "tehlikeli, zarar verebilecek" anlamındadır; türlerin başkalarına tehlike oluşturduğu söylenmiyor. D isim, E zarftır ve bu konuma uymaz. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 9 — Çeviri mantığı
+:::ornek Örnek 11 — Çeviri mantığı
 "Yeni yasa, kamu binalarında sigara içmeyi neredeyse tamamen ortadan kaldırdı." cümlesinin en uygun İngilizce karşılığı hangisidir?
 
 A) The new law has barely eliminated smoking in public buildings.
@@ -586,6 +648,8 @@ E) The new law has merely limited smoking in public buildings.
 ---
 "Neredeyse tamamen" anlamı *virtually / almost / practically* ile verilir. B bu anlamı tam karşılar. A ve C'deki *barely / hardly* olumsuz anlam taşır ("pek ortadan kaldırmadı") ve Türkçe cümleyle çelişir. D'deki *eventually* "sonunda" demektir ve *reduced* "azalttı" anlamındadır; "ortadan kaldırma" bilgisi kaybolur. E "yalnızca sınırladı" anlamına gelir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Çözümlü örnekleri soru tiplerine göre gruplayarak tekrar edin; her türde ilk bakılacak yer (konum, sonek, ipucu kelime, eşdizim) farklıdır.
 
 ## 12. Özet Tablo
 
@@ -616,17 +680,19 @@ E) The new law has merely limited smoking in public buildings.
 - **Eşdizimler cevabı verir:** *highly likely, heavily dependent, widely accepted, closely linked, mutually exclusive, readily available.*
 :::
 
+**Sınav ipucu:** Özet tablodaki sonek listesini ve konum kurallarını kısa bir kart hâline getirin; sınavdan önceki son tekrarın en verimli malzemesi budur.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 Sıfat, zarf ve isim bilgisi YDS ve YÖKDİL'de birkaç farklı soru tipinde ölçülür. Hangi tipte olduğunuzu tanımak, çözüm stratejisini belirler.
 
 ### Soru tipleri
 
-1. **Kelime türü (word form) soruları:** Seçeneklerde aynı kökün türevleri verilir. Anlam bilgisine gerek kalmadan, yalnızca boşluğun cümledeki görevinden cevap bulunur (Örnek 1 ve 8). Bu tip sorular az zaman alır; hızlı çözüp zamanı anlam sorularına ayırın.
-2. **Anlam (vocabulary) soruları:** Seçeneklerin hepsi aynı türdendir (beş sıfat ya da beş zarf). Cümlede anlamı belirleyen **ipucu kelimeyi** bulun: *although, despite, but* gibi zıtlık bağlaçları; *so ... that, because, therefore* gibi neden-sonuç ifadeleri; tanım ya da açıklama veren ikinci yarım cümle (Örnek 3).
-3. **Eşdizim soruları:** Boşluk bir sıfatın ya da fiilin önündedir ve doğru cevap kalıplaşmış ikilidir (*highly likely, heavily dependent*). Bu soruların cevabı mantıkla değil, okuma deneyimiyle bulunur (Örnek 2).
-4. **Dil bilgisi – kelime karışık sorular:** *so / such, too / enough, very / far, few / little* gibi yapılar sorulur. Boşluktan sonra gelen kelimenin türüne ve sayılabilirliğine bakın (Örnek 5 ve 6).
-5. **Çeviri ve cümle tamamlama:** Zarfların anlam tonu (*virtually, barely, merely, eventually*) çeviri seçeneklerini birbirinden ayırır (Örnek 9). Seçenekleri Türkçe cümleyle kelime kelime karşılaştırın; "neredeyse, yalnızca, sonunda, büyük ölçüde" gibi derece bildiren kelimeleri kontrol edin.
+1. **Kelime türü (word form) soruları:** Seçeneklerde aynı kökün türevleri verilir. Anlam bilgisine gerek kalmadan, yalnızca boşluğun cümledeki görevinden cevap bulunur (Örnek 3 ve 10). Bu tip sorular az zaman alır; hızlı çözüp zamanı anlam sorularına ayırın.
+2. **Anlam (vocabulary) soruları:** Seçeneklerin hepsi aynı türdendir (beş sıfat ya da beş zarf). Cümlede anlamı belirleyen **ipucu kelimeyi** bulun: *although, despite, but* gibi zıtlık bağlaçları; *so ... that, because, therefore* gibi neden-sonuç ifadeleri; tanım ya da açıklama veren ikinci yarım cümle (Örnek 5).
+3. **Eşdizim soruları:** Boşluk bir sıfatın ya da fiilin önündedir ve doğru cevap kalıplaşmış ikilidir (*highly likely, heavily dependent*). Bu soruların cevabı mantıkla değil, okuma deneyimiyle bulunur (Örnek 4).
+4. **Dil bilgisi – kelime karışık sorular:** *so / such, too / enough, very / far, few / little* gibi yapılar sorulur. Boşluktan sonra gelen kelimenin türüne ve sayılabilirliğine bakın (Örnek 7, 8 ve 9).
+5. **Çeviri ve cümle tamamlama:** Zarfların anlam tonu (*virtually, barely, merely, eventually*) çeviri seçeneklerini birbirinden ayırır (Örnek 11). Seçenekleri Türkçe cümleyle kelime kelime karşılaştırın; "neredeyse, yalnızca, sonunda, büyük ölçüde" gibi derece bildiren kelimeleri kontrol edin.
 
 ### Hızlı eleme taktikleri
 
@@ -642,6 +708,8 @@ Sıfat, zarf ve isim bilgisi YDS ve YÖKDİL'de birkaç farklı soru tipinde öl
 - Her sıfatı ve zarfı bir eşdizimle öğrenin: *scarce resources, abundant evidence, highly controversial, steadily increasing*.
 - Akademik bir metin (bilimsel haber, makale özeti) okurken derece zarflarının altını çizin ve hangi sıfatla kullanıldıklarını not edin.
 - Bu uygulamadaki hap bilgi kartlarıyla *barely, essential, contradictory* gibi sık çıkan kelimeleri düzenli tekrar edin; yanlış yaptığınız soruların açıklamasındaki kalıbı defterinize ekleyin.
+
+**Sınav ipucu:** Emin olmadığınız kelime sorularında önce tür, sonra yön (olumlu / olumsuz), en son eşdizim bakımından eleyin; bu sıra rastgele tahmine göre başarı olasılığını belirgin biçimde artırır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, standart İngiliz ve Amerikan İngilizcesinin genel kabul görmüş dil bilgisi kuralları, akademik İngilizce öğretiminde kullanılan akademik kelime listeleri ve yaygın öğrenci sözlüklerindeki (Oxford, Cambridge, Longman) tanım ve kullanım bilgileri ile ÖSYM'nin YDS, e-YDS ve YÖKDİL sınavlarındaki kelime ve dil bilgisi soru biçimleri esas alınarak özgün olarak hazırlanmıştır. Örnek cümleler ve sorular bu anlatım için yazılmıştır. *Data* sözcüğünün tekil ya da çoğul fiille kullanımı gibi bazı konularda kaynaklar arasında görüş farkı bulunmaktadır; anlatımda sınav açısından en güvenli kullanım esas alınmıştır.

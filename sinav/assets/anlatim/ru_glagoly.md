@@ -23,6 +23,8 @@ Rus fiilini öğrenmek için dört temel bilgiye ihtiyaç vardır:
 
 YDS ve YÖKDİL Rusça sınavlarında fiil soruları özellikle **görünüş seçimi**, **hareket fiilleri**, **fiilin hâl yönetimi** ve **çeviri** sorularında yoğunlaşır. Boşluk doldurma sorularında şıkların çoğu kez **aynı fiilin farklı görünüş ve zaman biçimleri** olarak verilmesi bunun en açık göstergesidir.
 
+**Sınav ipucu:** Rusça fiil sorusunda dört bilgiyi sırayla belirleyin: zaman, görünüş (tamamlanmış/tamamlanmamış), kişi-sayı (geçmişte cinsiyet) ve kip. Şıklar çoğunlukla bu dört bilgiden yalnızca birini değiştirerek kurulur.
+
 ## 2. Şimdiki Zaman: İki Çekim Grubu
 
 Şimdiki zaman yalnızca **imperfektif** fiillerde vardır. Kişi ekleri iki gruba ayrılır.
@@ -89,6 +91,8 @@ E) путешествовают
 Özne *мои родители* (annem-babam) çoğuldur, yani *они* kişisine karşılık gelir. *Путешествовать* fiili **-овать** grubundandır; şimdiki zamanda -ова- eki **-у-**'ya dönüşür ve I. çekim ekleri gelir: *путешествую, путешествуешь … путешествуют*. Doğru biçim **путешествуют**'tur. A mastardır; çekimli fiil gereken yerde kullanılamaz. C ve E var olmayan biçimlerdir (E, -ова- ekini korumak gibi sık bir hatayı yansıtır). D tekil (*он/она*) biçimidir. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Mastar -ать/-ять ile bitse bile fiilin hangi çekim grubunda olduğunu 3. çoğul biçimden kontrol edin; -овать/-евать fiillerinde kökün -у-'ya dönüştüğünü (*путешествовать → путешествую*) ve *хотеть, есть, дать* düzensizliklerini unutmayın.
+
 ## 3. Geçmiş Zaman
 
 Geçmiş zaman Rusçada **kişiye göre değil, cinsiyet ve sayıya göre** çekilir. Mastar ekinin (-ть) yerine **-л** getirilir; ardından özneye göre cinsiyet/sayı eki eklenir.
@@ -118,6 +122,20 @@ Dönüşlü fiillerde -ся eki, ünsüzden sonra **-ся**, ünlüden sonra **-
 
 Geçmiş zamanda *Анна написала* (Anna yazdı), *Иван написал* (İvan yazdı), *письмо пришло* (mektup geldi), *дети пришли* (çocuklar geldi) gibi cinsiyet/sayı uyumu, sınavın en kolay ama en çok kaçırılan puanlarındandır.
 
+:::ornek Örnek 2 — Hatalı cümleyi bulma (geçmiş zaman uyumu)
+Aşağıdaki cümlelerden hangisinde fiil biçimi **yanlıştır**?
+
+A) Вчера она читала весь вечер.
+B) Мы долго ждали автобус на остановке.
+C) Он мог прийти раньше, но опоздал.
+D) Дети шли домой из школы.
+E) Анна вчера не пришёл на занятия.
+---
+Rusçada geçmiş zaman kişiye göre değil, öznenin **cinsiyet ve sayısına** göre çekilir: eril -л, dişil -ла, nötr -ло, çoğul -ли. E'de özne *Анна* dişildir; fiil *пришла* olmalıdır: *Анна вчера не **пришла** на занятия.* — "Anna dün derse gelmedi." A'da dişil özne *она* ile *читала* uyumludur. B'de çoğul özne *мы* ile *ждали* doğrudur. C'de *мочь* fiilinin düzensiz eril geçmişi *мог* doğru kullanılmıştır. D'de *идти* fiilinin düzensiz geçmişi (*шёл, шла, шли*) çoğul özneyle doğru çekilmiştir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Geçmiş zaman sorularında önce öznenin cinsiyetini ve sayısını bulun; *я* ve *ты* gibi zamirlerde cinsiyet konuşanın kim olduğuna göre değişir. *идти → шёл, мочь → мог, нести → нёс* gibi düzensiz geçmişleri ayrı ezberleyin.
+
 ## 4. Gelecek Zaman
 
 Gelecek zaman, fiilin görünüşüne göre iki farklı biçimde kurulur:
@@ -135,6 +153,8 @@ Tablodaki boş hücre sınav açısından çok önemlidir: **perfektif fiilin ş
 :::dikkat Sık yapılan hata: буду + perfektif mastar
 *Быть* ile kurulan birleşik gelecek **yalnızca imperfektif** mastarla yapılır. "Я буду написать" ya da "буду прочитать" biçimleri **daima yanlıştır**; doğrusu ya *буду писать* (yazıyor olacağım, yazacağım — süreç) ya da *напишу* (yazacağım, bitireceğim — sonuç). Benzer şekilde perfektif fiilin çekimli biçimini şimdiki zaman sanmak da sık bir hatadır: *Я сейчас позвоню* "Şimdi arıyorum" değil, "Hemen arayacağım" demektir.
 :::
+
+**Sınav ipucu:** Gelecek zamanda *буду* + mastar yalnızca **tamamlanmamış** fiillerle kurulur; tamamlanmış fiilin şimdiki zaman biçimi zaten gelecek anlamı verir (*прочитаю*). *буду прочитать* gibi karma biçimler her zaman yanlıştır.
 
 ## 5. Fiil Görünüşü (Вид): Temel Karşıtlıklar
 
@@ -173,7 +193,7 @@ Görünüş, Rusça fiil sisteminin kalbidir. İmperfektif görünüş işin **k
 
 Önekli fiillerde dikkat edilecek nokta şudur: önek bazen yalnızca görünüşü değiştirir (*писать → написать*), bazen ise **yeni bir anlam** da katar (*писать → переписать* "yeniden yazmak, kopyalamak"; *записать* "kaydetmek, not etmek"). Bu yeni anlamlı perfektiflerin imperfektifi sonek eklenerek yapılır: *переписать → переписывать*, *записать → записывать*.
 
-:::ornek Örnek 2 — Görünüş seçimi (eş zamanlılık ve ardışıklık)
+:::ornek Örnek 3 — Görünüş seçimi (eş zamanlılık ve ardışıklık)
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 Как только мы ---- билеты, мы сразу пошли в кинозал.
@@ -188,6 +208,8 @@ E) будем покупать
 ---
 *Как только* (-ir -mez) bağlacı, bir işin **tamamlanmasının hemen ardından** başka bir işin başladığını bildirir; bu ardışıklık **perfektif** görünüş ister. Cümlenin ikinci kısmı geçmiş zamandadır (*пошли*); dolayısıyla ilk fiil de perfektif geçmiş olmalıdır: **купили**. A imperfektif geçmiştir; süreç bildirir ve "alırken" anlamına kayar. B perfektif gelecektir; zaman uyumu bozulur. C ve E şimdiki ve gelecek zamandır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Görünüş sorularında işaret sözcüklerini arayın: *каждый день, часто, обычно, долго, всегда* tamamlanmamış; *вдруг, сразу, уже, наконец* ve tek seferlik sonuç bildiren ifadeler tamamlanmış görünüşe yönlendirir.
 
 ## 6. Görünüşün Mastarda, Olumsuzlukta ve Emirde Kullanımı
 
@@ -223,6 +245,8 @@ Geçmiş zamanda olumsuz cümlede **imperfektif**, işin **hiç yapılmadığın
 :::dikkat Sık yapılan hata: olumsuz emirde perfektif kullanmak
 "Pencereyi açmayın" anlamında *Не откройте окно* demek yanlıştır; bilinçli bir eylemin yasaklanmasında **imperfektif** kullanılır: *Не открывайте окно!* Ancak "unutma", "geç kalma", "düşme", "kaybetme" gibi kişinin istemeden yapabileceği işlere karşı **uyarıda** perfektif doğrudur: *Не забудь!* *Не потеряй ключи!* Sınavda bu iki tür bir arada sorulduğunda, fiilin "bilinçli eylem" mi yoksa "istenmeyen kaza" mı olduğunu düşünün.
 :::
+
+**Sınav ipucu:** *нельзя* + tamamlanmamış "yasak", *нельзя* + tamamlanmış "imkânsız" anlamı verir; olumsuz emirde ise genellikle tamamlanmamış görünüş kullanılır (*Не открывайте окно!*). Bu iki ayrım sınavda sık sorulur.
 
 ## 7. Hareket Fiilleri
 
@@ -271,7 +295,7 @@ Hareket fiillerine önek eklendiğinde hareketin **yönü** belirginleşir. Bu d
 
 Bu edat–önek eşleşmeleri **simetriktir**: giren *в*, çıkan *из*; yaklaşan *к*, uzaklaşan *от*; varan *в/на* ya da *к*, ayrılan *из/с/от* ile kullanılır. Boşluk doldurma sorularında edat çoğu zaman doğru öneki seçmek için yeterli ipucudur.
 
-:::ornek Örnek 3 — Çok yönlü hareket fiili (geçmişte gidip dönme)
+:::ornek Örnek 4 — Çok yönlü hareket fiili (geçmişte gidip dönme)
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 — Где ты был вчера? — Я ---- к бабушке в деревню.
@@ -287,7 +311,7 @@ E) поеду
 Soru *Где ты был?* (Neredeydin?) biçimindedir; cevap da gidilip **dönülmüş** bir yolculuğu anlatmalıdır. Geçmişte gidip dönme, **çok yönlü** fiilin geçmişiyle verilir ve *был* anlamına eşittir. Köye gitmek taşıtla olduğundan *ездить* seçilir: **ездил**. A tek yönlüdür; "giderken, yoldayken" anlamı verir ve bir arka plan olayı gerektirir. B ve D şimdiki zamandır; E perfektif gelecektir ("gideceğim"). **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 4 — Önekli hareket fiili
+:::ornek Örnek 5 — Önekli hareket fiili
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 Профессор ---- к доске и начал объяснять новую тему.
@@ -302,6 +326,8 @@ E) перешёл
 ---
 Edat **к** (-e doğru) ve anlam "yaklaştı"dır; bu, **под-** önekiyle verilir: **подошёл** (*подойти*'nin eril geçmişi). Ayrıca iki iş ardışıktır (yaklaştı, sonra anlatmaya başladı); bu nedenle perfektif geçmiş uygundur. B *от* ile "uzaklaştı", C *из* ile "çıktı", D *из/с/от* ile "ayrılıp gitti", E *через* ile "karşıya geçti" anlamındadır; hiçbiri *к доске* ile anlamca uyuşmaz. Cümlenin ikinci kısmında *начал* fiilinden sonra **imperfektif** mastar (*объяснять*) geldiğine de dikkat edin. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Tek yönlü (*идти, ехать*) fiil o anda belirli bir yöne yapılan hareketi, çok yönlü (*ходить, ездить*) fiil alışkanlık ya da gidip dönmeyi bildirir. Önekli fiillerde önekin anlamını (*при-* varış, *у-* ayrılış, *в-* giriş, *вы-* çıkış, *пере-* karşıya geçiş) belirleyin.
 
 ## 8. Dönüşlü Fiiller (-ся / -сь)
 
@@ -330,6 +356,8 @@ Dönüşlü fiiller **-ся** (ünsüzden sonra) ya da **-сь** (ünlüden sonr
 
 *Нравиться* fiilinin öznesi **beğenilen şeydir**; fiil bu nedenle ona uyar: *Мне нравится книга* (tekil), *Мне нравятся книги* (çoğul), *Мне понравился фильм* (eril geçmiş).
 
+**Sınav ipucu:** Dönüşlü fiillerin bir kısmı yalnız -ся ile kullanılır (*смеяться, бояться, нравиться*); hâl yöneten dönüşlü fiillerde (*бояться* + ilgi, *интересоваться* + araç, *заниматься* + araç) fiille birlikte doğru hâli de seçmeniz gerekir.
+
 ## 9. Emir Kipi
 
 Emir, imperfektif ya da perfektif fiilin **çoğul üçüncü kişi** (*они*) biçiminden türetilir. Kişi eki atılır ve kalan gövdeye göre ek seçilir:
@@ -349,6 +377,21 @@ Emir, imperfektif ya da perfektif fiilin **çoğul üçüncü kişi** (*они*)
 - **Давай(те) + perfektif gelecek (мы):** birlikte bir iş önermek: *Давайте поговорим.* (Konuşalım.) *Давай пойдём в кино.* (Sinemaya gidelim.) İmperfektifle mastar kullanılır: *Давайте читать.*
 - **Пусть + üçüncü kişi:** "…-sın": *Пусть он позвонит мне.* (Beni arasın.) *Пусть дети играют.* (Çocuklar oynasın.)
 
+:::ornek Örnek 6 — Diyalog tamamlama (emir kipi ve görünüş)
+— Извините, можно войти?
+— Да, конечно, ---- ! Садитесь, пожалуйста.
+
+A) войдёте
+B) вошли
+C) входить
+D) входите
+E) вошёл
+---
+Soru izin istemektedir ("Afedersiniz, girebilir miyim?"); cevap bir **davet** içerir. Rusçada davet ve izin bildiren kibar emir çoğunlukla **tamamlanmamış** görünüşle kurulur: ***Входите!*** "Buyurun, girin!" (Arkasından gelen *Садитесь* de aynı türden bir davettir.) A (*войдёте*) tamamlanmış görünüşün gelecek zaman biçimidir ("gireceksiniz"). B ve E geçmiş zaman biçimleridir. C mastardır; mastarla emir yalnızca resmî tabela ve talimatlarda kullanılır, karşılıklı konuşmada kullanılmaz. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Emir kipini 2. tekil şimdiki/gelecek zaman gövdesinden kurun (*читают → читай, пишут → пиши*); kibar ya da çoğul hitapta -те ekleyin. Davet ve teşvikte tamamlanmamış (*Входите, Берите*), tek seferlik rica ve talimatta tamamlanmış (*Закройте дверь*) görünüş tercih edilir.
+
 ## 10. Şart ve Dilek Kipi (Сослагательное наклонение)
 
 | Yapı | Anlam | Örnek ve çevirisi |
@@ -363,7 +406,7 @@ Gerçek şart cümlesinde Türkçeden farklı olarak gelecek anlamı **koşul k�
 
 **Чтобы** ile **ki** anlamı: Ana cümle ile yan cümlenin özneleri farklıysa yan cümlede **geçmiş zaman** kullanılır; bu geçmiş zaman Türkçeye "-mesini, -sın diye" biçiminde çevrilir ve geçmiş anlamı taşımaz: *Мама просит, чтобы я купил хлеб.* (Annem ekmek almamı rica ediyor.)
 
-:::ornek Örnek 5 — Чтобы ve özne farkı
+:::ornek Örnek 7 — Чтобы ve özne farkı
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 Преподаватель хочет, чтобы студенты ---- текст к пятнице.
@@ -378,6 +421,8 @@ E) переведите
 ---
 Ana cümlenin öznesi *преподаватель*, yan cümlenin öznesi *студенты*'dir; özneler farklı olduğu için **чтобы + geçmiş zaman** gerekir. Belirli bir süre sonunda tamamlanacak iş (*к пятнице* — cumaya kadar) perfektif ister: **перевели**. A mastardır; *чтобы* + mastar yalnızca özneler aynıysa kullanılır (*Я пришёл, чтобы перевести текст*). B perfektif gelecek, D şimdiki zamandır; *чтобы*'dan sonra kullanılmaz. E emir kipidir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** *бы* + geçmiş zaman gerçek dışı şart ve dilek bildirir; *чтобы* ile kurulan yan cümlede özneler aynıysa mastar, farklıysa geçmiş zaman biçimi kullanılır.
 
 ## 11. Kiplik Yapılar ve Sık Karıştırılan Fiiller
 
@@ -412,6 +457,20 @@ Koyma fiilleri ile durum fiilleri arasındaki ilişki şöyledir: *Я полож
 :::dikkat Sık yapılan hata: знать ile уметь'i karıştırmak
 Türkçedeki "bilmek" fiili Rusçada iki farklı fiille karşılanır. **Bir bilgiyi** biliyorsanız *знать* kullanılır ve ardından isim ya da yan cümle gelir: *Я знаю этого человека, Я знаю, где он живёт*. **Bir beceriyi** biliyorsanız *уметь + mastar* kullanılır: *Я умею водить машину* (Araba kullanmayı bilirim). "Я знаю плавать" yanlıştır. *Мочь* ise beceri değil, **koşul ve imkân** bildirir: *Я умею плавать, но сегодня не могу: вода холодная* (Yüzmeyi bilirim ama bugün yüzemem, su soğuk).
 :::
+
+:::ornek Örnek 8 — Boşluk doldurma (sık karıştırılan fiiller)
+Моя сестра ---- в университете на третьем курсе и хочет стать архитектором.
+
+A) учит
+B) изучает
+C) преподаёт
+D) занимает
+E) учится
+---
+"Bir okulda, üniversitede okumak, öğrenci olmak" anlamı **учиться** (+ *в* + bulunma hâli) ile verilir: *Моя сестра **учится** в университете на третьем курсе.* — "Kız kardeşim üniversitede üçüncü sınıfta okuyor ve mimar olmak istiyor." A (*учить*) "bir şeyi ezberlemek, öğrenmek" ya da "birine öğretmek" demektir ve nesne ister. B (*изучать*) "bir konuyu incelemek, okumak" anlamındadır ve nesne ister (*изучает архитектуру*). C (*преподавать*) "ders vermek, öğretmenlik yapmak"tır. D (*занимать*) "yer kaplamak, (borç) almak" anlamındadır; "ders çalışmak" anlamı dönüşlü *заниматься* ile verilir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** *учить / учиться / изучать / заниматься* dörtlüsünde nesne olup olmadığına bakın: nesne varsa *учить* ya da *изучать*, kurum adı (*в школе, в университете*) varsa *учиться*, "ders çalışmak, spor yapmak" anlamında araç hâli ya da edatsız kullanım varsa *заниматься* seçilir.
 
 ## 12. Sıfat-Fiil, Zarf-Fiil ve Edilgen Yapılar
 
@@ -449,7 +508,7 @@ Zarf-fiil, ana fiille **aynı özneye** ait ikinci bir işi bildirir ve çekilme
 
 *Возвращаясь домой, я встретил старого друга.* (Eve dönerken eski bir arkadaşımla karşılaştım.) *Прочитав письмо, она заплакала.* (Mektubu okuyunca ağladı.) Zarf-fiilin öznesi ana cümlenin öznesiyle **aynı olmalıdır**; özneler farklıysa *когда* ile yan cümle kurulur.
 
-:::ornek Örnek 6 — Sıfat-fiil uyumu
+:::ornek Örnek 9 — Sıfat-fiil uyumu
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 Мы поговорили со студенткой, ---- в Турцию из Казахстана.
@@ -465,7 +524,7 @@ E) приезжающих
 Sıfat-fiil nitelediği isimle **cinsiyet, sayı ve hâlde** uyar. Nitelenen isim *со студенткой*'dır: dişil, tekil ve **araç hâlinde** (*с* + творительный). Etken geçmiş sıfat-fiilin dişil araç hâli **-ей** ile biter: **приехавшей**. A eril yalın, B dişil yalın, D dişil belirtme hâlidir. E çoğul ve şimdiki zamanlıdır ("gelmekte olanların"). Anlam "gelmiş olan" (tamamlanmış iş) olduğu için perfektif *приехать*'tan türeyen etken geçmiş sıfat-fiil seçilmiştir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Görünüş ve olumsuzluk (çeviri)
+:::ornek Örnek 10 — Görünüş ve olumsuzluk (çeviri)
 "Bu filmi hiç izlemedim." cümlesinin Rusçası hangisidir?
 
 A) Я никогда не смотрел этот фильм.
@@ -477,7 +536,7 @@ E) Я никогда не буду смотреть этот фильм.
 "Hiç izlemedim", işin geçmişte **hiç gerçekleşmediğini** bildirir; bu anlam **imperfektif geçmiş + olumsuzluk** ile verilir: *Я никогда не смотрел этот фильм*. B perfektif gelecektir ("asla izlemeyeceğim"), E birleşik gelecektir ("asla izlemeyeceğim" — niyet). C şimdiki/geniş zamandır ("asla izlemem"). D'deki *досмотреть* "sonuna kadar izlemek" demektir; cümle "filmi bitiremedim" anlamına gelir ve izlemeye başlandığını varsayar. Rusçada *никогда* ile fiilin önündeki *не*'nin birlikte kullanıldığına (çifte olumsuzluk) dikkat edin. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 8 — Koyma ve durma fiilleri
+:::ornek Örnek 11 — Koyma ve durma fiilleri
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 Я ---- твой словарь на полку, он теперь стоит рядом с книгами.
@@ -492,6 +551,8 @@ E) лежал
 ---
 Cümlenin ikinci kısmı sonucu açıklar: sözlük artık rafta **dik** duruyor (*стоит*). Bir şeyi dik duracak biçimde koymak *ставить/поставить* ile anlatılır; tek seferlik ve sonucu olan iş olduğundan perfektif geçmiş seçilir: **поставил**. A yatay koymayı anlatır; sonucu *лежит* olurdu. C "astım" demektir. D ve E durum fiilleridir; nesne (*словарь*) ve yön (*на полку* — belirtme hâli) almazlar. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Sıfat-fiil, nitelediği isme cinsiyet, sayı ve hâlde uyar; önce ismin hâlini bulun, sonra sıfat-fiilin zamanını (*-вший* geçmiş, *-ющий/-ящий* şimdiki) kontrol edin. Zarf-fiilde *-я* eşzamanlılık, *-в* önce tamamlanan eylem bildirir.
 
 ## 13. Özet Tablo
 
@@ -529,6 +590,8 @@ Cümlenin ikinci kısmı sonucu açıklar: sözlük artık rafta **dik** duruyor
 - **Знать bilgi, уметь beceri, мочь imkân.**
 :::
 
+**Sınav ipucu:** Tablodaki görünüş çiftlerini her zaman birlikte öğrenin (*делать/сделать, говорить/сказать, брать/взять*); düzensiz çiftler sınavda doğru görünüşü tanımanızı zorlaştırmak için seçilir.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS ve YÖKDİL Rusça sınavlarında fiil bilgisi dil bilgisi, cümle tamamlama, çeviri ve okuma sorularının içinde ölçülür. Aşağıdaki soru tipleri en sık karşılaşılanlardır.
@@ -549,6 +612,8 @@ YDS ve YÖKDİL Rusça sınavlarında fiil bilgisi dil bilgisi, cümle tamamlama
 - Önek tablosunu edatlarıyla birlikte ezberleyin (*войти в – выйти из, подойти к – отойти от*); edat çoğu soruda doğru cevabın doğrudan anahtarıdır.
 - Okuduğunuz Rusça haber metinlerinde sıfat-fiil ve zarf-fiilleri işaretleyip Türkçeye çevirin; akademik metinlerde bu yapılar çok yoğundur.
 - Uygulamadaki hap bilgi kartlarıyla *писал–написал*, *идти–ходить*, *знать–уметь* ve *положить–поставить* ayrımlarını aralıklı tekrar edin.
+
+**Sınav ipucu:** Fiil sorularında süre kısıtlıysa önce cümlenin zaman zarfına ve işaret sözcüklerine bakın; görünüş ve zaman bu sözcüklerle belirlendiğinde şıkların büyük bölümü kendiliğinden elenir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Rus dili gramerinde genel kabul gören kurallar (fiil çekimi, görünüş kategorisi, hareket fiilleri, kipler, sıfat-fiil ve zarf-fiil) ile ÖSYM'nin YDS ve YÖKDİL Rusça sınavlarının dil bilgisi, kelime, cümle tamamlama, çeviri ve okuma odaklı soru yapısı esas alınarak özgün olarak hazırlanmıştır. Örnek sorular özgündür. Görünüş kullanımına ilişkin bazı ayrıntılarda (ör. olumlu emirde imperfektifin nezaket değeri, "genel bilgi" anlamındaki imperfektif, emir kipinin vurguya bağlı ekleri) farklı gramer kitaplarında terminoloji ve açıklama farkları bulunabilir; burada en yaygın öğretim yaklaşımı esas alınmıştır.

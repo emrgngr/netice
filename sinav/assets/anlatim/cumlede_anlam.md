@@ -23,6 +23,8 @@ Cümlede anlam konusu, bir cümlenin yalnızca ne söylediğini değil, **nasıl
 
 Bu konudaki soruların neredeyse tamamı, cümlenin **anlam ilişkisini** ya da yazarın **tutumunu** tanımaya dayanır. Aşağıda önce anlam ilişkilerini, sonra yargı türlerini, ardından duygu ve tutum bildiren cümleleri ve son olarak biçim-anlam ilişkisini ele alacağız.
 
+**Sınav ipucu:** Cümlede anlam sorularında önce yargının konusunu ve konuşanın tutumunu belirleyin; seçeneklerdeki ayrıntılar çoğunlukla bu iki bilgiyle elenir.
+
 ## 2. Cümleler Arası ve Cümle İçi Anlam İlişkileri
 
 ### 2.1. Neden-sonuç (sebep-sonuç)
@@ -144,6 +146,8 @@ E) Karşılaştırma
 I'de konsere gitmek biletlerin bulunması **şartına** bağlanmıştır (-se): koşul. II'de biletlerin bulunmuş olması gitmenin **gerçekleşmiş nedenidir**: neden-sonuç. III'te gişeye gitmenin **amacı** biletleri bulmaktır: amaç-sonuç. IV'te "diyelim ki" ile bir durum gerçekmiş gibi kabul edilmiştir: varsayım. Hiçbir cümlede iki şey bir ölçüte göre karşılaştırılmamıştır. **Doğru cevap: E.**
 :::
 
+**Sınav ipucu:** Neden-sonuç ile amaç-sonuç karıştığında "henüz gerçekleşmemiş, ulaşılmak istenen" bir durum varsa amaç, "gerçekleşmiş bir gerekçe" varsa neden ilişkisini seçin.
+
 ## 3. Yargı Türleri
 
 ### 3.1. Öznel ve nesnel yargı
@@ -219,6 +223,22 @@ Bir kavramın yalnızca **bir özelliğinden** söz eden cümle tanım sayılmaz
 
 Dolaylı anlatımda kişi zamirleri ve zaman ekleri, aktaran kişiye göre değişir: "Yarın geleceğim." diyen birinin sözü dolaylı anlatımda "*Ertesi gün geleceğini söyledi.*" biçimine girer.
 
+:::ornek Örnek 3 — Doğrudan anlatımdan dolaylı anlatıma çeviri
+Mehmet bana, "Kitabını yarın sana geri getireceğim." dedi.
+
+Bu cümlenin dolaylı anlatımla aktarılmış en uygun biçimi aşağıdakilerden hangisidir?
+
+A) Mehmet, kitabımı ertesi gün bana geri getireceğini söyledi.
+B) Mehmet, kitabını yarın sana geri getireceğim dedi.
+C) Mehmet, kitabımı ertesi gün bana geri getireceğimi söyledi.
+D) Mehmet, kitabını ertesi gün ona geri getireceğini söyledi.
+E) Mehmet, kitabımı dün bana geri getirdiğini söyledi.
+---
+Dolaylı anlatımda söz, **aktaran kişinin** bakış açısına göre yeniden kurulur. Kitap aktaran kişiye ait olduğu için "kitabını" → *kitabımı*, "sana" → *bana*; getirme işini Mehmet yapacağı için "getireceğim" → *getireceğini* olur; zaman da aktarma anına göre "yarın" → *ertesi gün* biçimine girer. B, sözü tırnaksız ama hiç değiştirmeden aktarır; dolaylı anlatım değildir. C, getirme işini aktaran kişiye yükler. D, kitabı ve alıcıyı üçüncü bir kişiye çevirerek anlamı değiştirir. E, gelecekteki bir işi geçmişte olmuş gibi aktarır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Öznel-nesnel sorularında kişisel değerlendirme bildiren sözcükleri (güzel, başarılı, etkileyici, canlı) arayın; doğrudan-dolaylı anlatım sorularında ise zamir ve zaman sözcüklerinin aktarana göre değişip değişmediğini denetleyin.
+
 ## 4. Duygu, Tutum ve Söz Edimi Bildiren Cümleler
 
 Sınavlarda sık sorulan bir başka grup, konuşanın **ruh hâlini** ya da cümleyle **ne yapmak istediğini** (uyarmak, rica etmek, eleştirmek vb.) gösteren cümlelerdir.
@@ -253,7 +273,7 @@ Sınavlarda sık sorulan bir başka grup, konuşanın **ruh hâlini** ya da cüm
 - **Eleştiri – öz eleştiri:** Eleştirinin nesnesi başkası ya da bir eserdir; öz eleştirinin nesnesi konuşanın **kendisidir**.
 - **İroni – küçümseme:** İronide söylenen sözün **tersi** kastedilir ("Ne kadar çalışkansın" derken tembellik vurgulanır). Küçümsemede ise doğrudan değersizleştirme vardır.
 
-:::ornek Örnek 3 — Tutum belirleme
+:::ornek Örnek 4 — Tutum belirleme
 Aşağıdaki cümlelerin hangisinde konuşan, **kendi davranışını** eleştirmektedir?
 
 A) Bu kadar önemli bir toplantıya hazırlıksız gelmen hiç doğru olmadı.
@@ -264,6 +284,8 @@ E) Bu romanın kurgusu, karakterlerin yüzeyselliği yüzünden zayıf kalıyor.
 ---
 C seçeneğinde konuşan, ekibin zor durumda kalmasının nedenini **kendi davranışında** (projeyi son güne bırakmasında) görüyor; bu **öz eleştiridir**. A ve B'de eleştiri karşıdaki kişiye yöneltilmiştir (B'de ayrıca sitem tonu vardır). D bir yakınma ve genellemedir ("hiçbir zaman"). E bir eserin eleştirisidir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Tutum sorularında konuşanın kimi ve neyi değerlendirdiğine bakın: kendi davranışını eleştirme özeleştiri, başkasının hatasını anlayışla karşılama hoşgörüdür.
 
 ## 5. Biçim ve Anlam İlişkisi
 
@@ -307,7 +329,7 @@ Olasılık ve yeterlilik en sık karıştırılan ikilidir. Cümleye "**belki**"
 - **"-ınca / -ince":** Zaman (*Eve gelince seni ararım.*), neden (*Faturayı görünce şaşırdı.*) ya da koşul (*Su kaynayınca makarnayı at.*) bildirebilir.
 - **"-mış":** Duyulan ya da sonradan fark edilen geçmiş (*Komşumuz yeni bir iş kurmuş.*); konuşanın olaya tanık olmadığını gösterir.
 
-:::ornek Örnek 4 — Ekin kattığı anlam
+:::ornek Örnek 5 — Ekin kattığı anlam
 Aşağıdaki cümlelerin hangisinde "-ebil" eki **izin** anlamı katmıştır?
 
 A) Bu dağa ancak deneyimli dağcılar tırmanabilir.
@@ -318,6 +340,8 @@ E) Bu belirtiler bir hastalığın habercisi olabilir.
 ---
 C seçeneğinde öğrencilere, ödevini bitirmeleri koşuluyla bahçeye çıkma **izni** verilmektedir. A ve D'de "-ebil" bir işi yapmaya **gücün yetmesi** (yeterlilik) anlamındadır. B ve E'de ise kesin olmayan bir durum, yani **olasılık** bildirir; bu cümlelere "belki" eklenebilir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Ek ve sözcüğün kattığı anlam sorularında "-ebil" ekinin yeterlilik, olasılık ve izin anlamlarını bağlama göre ayırın; izin anlamında genellikle bir koşul ya da yetki sahibi bulunur.
 
 ## 6. Üslup ve İçerik
 
@@ -332,6 +356,28 @@ Bir eser hakkında söylenen cümleler iki gruba ayrılır:
 "*Yazarın samimi bir dili var.*" cümlesi üslupla ilgilidir; ama "*Kitapta samimi bir dostluk anlatılıyor.*" cümlesi içerikle ilgilidir, çünkü "samimi" burada anlatılan ilişkiyi niteler. Bir sözcüğün üslup mu içerik mi bildirdiğine karar verirken, o sözcüğün **neyi nitelediğine** bakın: **dili/anlatımı** niteliyorsa üslup, **anlatılan şeyi** niteliyorsa içerik.
 :::
 
+:::ornek Örnek 6 — Üslup-içerik ayrımı (öncüllü)
+I. Yazar, kısa ve yalın cümlelerle okuru yormadan anlatıyor.
+
+II. Şair, gündelik konuşma dilinin ritmini dizelerine başarıyla taşımış.
+
+III. Roman, savaş yıllarında bir köyde yaşayan iki kardeşin hikâyesini anlatıyor.
+
+IV. Kitapta iki çocuk arasındaki samimi bir dostluğun doğuşu işleniyor.
+
+Numaralanmış cümlelerden hangileri **üslupla** ilgilidir?
+
+A) I ve II
+B) I ve III
+C) II ve IV
+D) III ve IV
+E) I, II ve IV
+---
+I'de cümle yapısı ve dilin yalınlığı, II'de dilin ritmi anlatılmaktadır; ikisi de eserin **nasıl** anlatıldığıyla, yani üslupla ilgilidir. III eserin konusunu, IV ise işlenen ilişkiyi bildirir; ikisi de **neyin** anlatıldığıyla, yani içerikle ilgilidir. IV'teki "samimi" sözcüğü dili değil anlatılan dostluğu nitelediği için üslup göstergesi değildir; bu nedenle E yanlıştır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Üslup-içerik sorularında sözcüğün neyi nitelediğine bakın: dili, anlatımı ya da cümleyi niteliyorsa üslup; konuyu, olayı ya da kişileri niteliyorsa içeriktir.
+
 ## 7. Vurgu
 
 Türkçede kurallı (yüklemi sonda olan) cümlelerde **vurgu, yüklemden hemen önceki ögededir**. Konuşan, önemsediği ögeyi yüklemin hemen önüne getirerek vurgulayabilir:
@@ -343,6 +389,8 @@ Türkçede kurallı (yüklemi sonda olan) cümlelerde **vurgu, yüklemden hemen 
 Devrik cümlelerde (yüklemi sonda olmayan cümlelerde) vurgu genellikle **yüklemin kendisi** üzerindedir: *Geldi sonunda beklediğimiz gün.*
 
 Vurgu soruları, ögeleri iyi bulmayı gerektirdiği için "Cümlenin Ögeleri" konusuyla birlikte çalışılmalıdır.
+
+**Sınav ipucu:** Vurgu sorularında yüklemden hemen önceki ögeyi bulun; devrik cümlede vurgunun genellikle yüklemin kendisine kaydığını unutmayın.
 
 ## 8. Cümle Yorumlama ve Tamamlama Soruları
 
@@ -367,7 +415,7 @@ Bu sorularda cümlenin bir bölümü boş bırakılır. Boşluktan önce ve sonr
 - "**çünkü**" → neden: Boşluk, önceki yargının gerekçesini içermelidir.
 - "**-se, -dıkça**" → koşul: Boşluk, koşula bağlı bir sonucu içermelidir.
 
-:::ornek Örnek 5 — Cümle tamamlama
+:::ornek Örnek 7 — Cümle tamamlama
 "Gerçek bir dost, yalnızca iyi gününüzde yanınızda olan değil; ---- ."
 
 Bu cümle aşağıdakilerden hangisiyle tamamlanırsa anlamca en uygun olur?
@@ -381,7 +429,7 @@ E) sizi herkesten çok öven kişidir
 Cümle "yalnızca ... değil" kalıbıyla kurulmuştur; bu kalıp, ikinci bölümde birinci bölümün **karşıtı ya da tamamlayıcısı** olan bir durumun gelmesini gerektirir. "İyi gün"ün karşıtı "kötü gün, zor an"dır. B seçeneği bu karşıtlığı tam olarak kurar. Diğer seçenekler dostluğa dair bir özellik söylese de "iyi gün" ile anlamlı bir karşıtlık oluşturmaz. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Anlamca en yakın cümle
+:::ornek Örnek 8 — Anlamca en yakın cümle
 "Bir yazarı büyük yapan, yazdıklarından çok yazmamayı seçtikleridir."
 
 Bu cümleyle anlamca en yakın cümle aşağıdakilerden hangisidir?
@@ -395,7 +443,7 @@ E) Yazarın büyüklüğü, okurların beğenisiyle ölçülür.
 Cümle, yazarın değerinin **neyi yazmayacağına karar verebilmesinde**, yani seçicilik ve ayıklama becerisinde olduğunu söylüyor. B bu düşünceyi açık bir dille karşılar. A cümlenin tersini söyler. C, cümlede olmayan bir okunma ilişkisi ekler. D "yazmamayı seçmek"i "bilgi sahibi olmak"la karıştırır. E ise ölçütü okura bağlayarak cümlenin dışına çıkar. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Örtülü anlam
+:::ornek Örnek 9 — Örtülü anlam
 "Bu yıl tatile **yine** aynı kasabaya gittik; **bu kez** yağmur da yağmadı."
 
 Bu cümleden aşağıdakilerin hangisi **kesin olarak** çıkarılabilir?
@@ -409,7 +457,7 @@ E) Bir dahaki tatilde başka bir yere gidilecektir.
 "Yine" sözcüğü kasabaya **daha önce de gidildiğini**; "bu kez yağmur da yağmadı" anlatımı ise **önceki gidişte yağmur yağdığını** örtülü olarak bildirir. B bu iki örtülü anlamı birlikte verir. A'daki "her yıl" bir genellemedir; "yine" en az bir önceki gidişi gösterir, her yılı değil. C, D ve E cümlede dayanağı olmayan yorumlardır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Öznel-nesnel
+:::ornek Örnek 10 — Öznel-nesnel
 I. Yazar bu kitabında Ege kıyılarındaki küçük adaları anlatıyor.
 II. Kitabın dili, okuru adalara taşıyacak kadar canlı.
 III. Kitapta yirmi iki deneme yer alıyor.
@@ -425,6 +473,8 @@ E) III ve IV
 ---
 II'de dilin "okuru adalara taşıyacak kadar canlı" bulunması, IV'te denemelerin "derinliğe ulaşamadığı" yorumu kişisel değerlendirmedir; kanıtlanamaz ve kişiden kişiye değişebilir. I (kitabın konusu) ve III (deneme sayısı) ise doğrulanabilir bilgilerdir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Cümle tamamlama sorularında boşluktan önceki bağlayıcı kalıba ("yalnızca ... değil", "ama", "çünkü") bakarak beklenen anlam yönünü belirleyin; ardından seçenekleri bu yöne göre eleyin.
 
 ## 9. Özet Tablo
 
@@ -450,6 +500,8 @@ II'de dilin "okuru adalara taşıyacak kadar canlı" bulunması, IV'te denemeler
 **Olmuş** → neden • **Olsun istenen** → amaç • **Şarta bağlı** → koşul • **Olmuş gibi kabul** → varsayım • **Ölçme** → karşılaştırma • **Kanıtlanır** → nesnel • **Kişiye göre değişir** → öznel • **"de, bile, yine, artık"** → örtülü anlam • **Tanımadan** → ön yargı • **"Ne?"** → içerik, **"Nasıl?"** → üslup
 :::
 
+**Sınav ipucu:** Özet tablodaki anlam ilişkisi – işaret sözcük eşleşmeleri (için, diye, -se, -dıkça, rağmen) cümle ilişkisi sorularının en hızlı çözüm anahtarıdır.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -468,6 +520,8 @@ II'de dilin "okuru adalara taşıyacak kadar canlı" bulunması, IV'te denemeler
 - Gazete köşe yazılarında öznel ve nesnel cümleleri iki renkle işaretleyin.
 - Çok anlamlı ekleri ("-dıkça, diye, -ebil, -ınca, mı") bir tablo hâlinde tekrar edin; sınavda bu ekler hemen her yıl karşınıza çıkar.
 - "Çıkarılamaz" sorularında yanlış yaptığınızda, seçeneğin hangi kelimesinin cümlenin ötesine geçtiğini (genelleme, ek neden, aşırı yorum) not edin.
+
+**Sınav ipucu:** "Kesin olarak çıkarılabilir" kökünde cümlede açıkça bulunmayan ya da yalnızca olası olan bilgileri eleyin; örtülü anlam sorularında "yine, bile, da/de, artık" gibi sözcüklere odaklanın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; MEB Türkçe ve Türk Dili ve Edebiyatı öğretim programlarının cümlede anlam kazanımları, ÖSYM sınavlarının (KPSS, YKS, ALES, DGS) Türkçe kapsamı ve Türk Dil Kurumu'nun Güncel Türkçe Sözlük ile Yazım Kılavuzu esas alınarak özgün olarak hazırlanmıştır. Bazı anlam türlerinin adlandırılmasında (ör. pişmanlık-hayıflanma, tasarı-beklenti) kaynaklar arasında küçük farklılıklar bulunabilir; sorularda bağlam esas alınmalıdır.

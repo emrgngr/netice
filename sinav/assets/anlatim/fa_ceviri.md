@@ -16,6 +16,8 @@ Yabancı dil sınavlarındaki çeviri soruları, bir cümlenin verilen seçenekl
 
 Çeviri soruları, dil bilgisi ve kelime bilgisinin birlikte sınandığı alandır. Bu konuda iki dil arasındaki **eşleştirme** kuralları üzerinde durulacak; dil bilgisinin ayrıntıları için "Temel dil bilgisi", kelimelerin ayrıntısı için "Kelime bilgisi ve kalıp ifadeler" konularına başvurun. Okunuşlar sadeleştirilmiş çeviriyazıyla verilmiştir: â, î, û uzun ünlüleri; ş = ش, ç = چ, c = ج, j = ژ, h = خ/ح/ه, ğ = غ/ق.
 
+**Sınav ipucu:** Doğru şık kaynak cümledeki her bilgiyi, fazlası ve eksiği olmadan verir; anlamca yakın ama bir ayrıntısı farklı olan şık çeviri sorusunda yanlıştır.
+
 ## 2. Türkçe ile Farsça Arasındaki Yapı Farkları
 
 İki dil de yüklemi cümle sonuna koyar; bu, Türk öğrenci için büyük bir kolaylıktır. Ancak birkaç noktada sıralama tamamen tersine döner ve çeviri sorularında bu farkları otomatik olarak düzeltebilmek gerekir.
@@ -40,6 +42,20 @@ Türkçe "Dün kütüphaneden aldığım kitabı arkadaşıma verdim." cümlesin
 | کتابی را که دیروز از کتابخانه گرفتم به دوستم دادم. | ketâbî râ ke dîrûz az ketâbhâne gereftam be dûstam dâdam | Dün kütüphaneden aldığım kitabı arkadaşıma verdim. |
 
 Farsçadan Türkçeye çevirirken ise tersini yapın: **که'den sonraki bölümü bulun, onu ortaçlı bir sıfata çevirip ismin önüne taşıyın.** Uzun bir izafet zincirini de **sondan başa** okuyun: کتابِ دوستِ برادرم = erkek kardeşimin arkadaşının kitabı.
+
+:::ornek Örnek 1 — Hatalı çeviriyi bulma (yapı farkları)
+Aşağıdaki Türkçe–Farsça eşleştirmelerinin hangisinde çeviri **hatalıdır**?
+
+A) büyük ev — خانهٔ بزرگ
+B) evin kapısı — درِ خانه
+C) Okula gidiyorum. — به مدرسه می‌روم.
+D) Geldiğini biliyorum. — می‌دانم که آمد.
+E) dün gördüğüm adam — مردی که دیروز مرا دید
+---
+E'deki Farsça öbek مردی که دیروز مرا دید "dün **beni gören** adam" demektir; ilgi cümlesinin öznesi adam, nesnesi ben olmuştur. "Dün gördüğüm adam" için doğru karşılık مردی که دیروز دیدم olmalıdır. A'da sıfat tamlaması, B'de isim tamlaması izafetle; C'de yönelme hâli به edatıyla; D'de tümleç cümlesi که ile doğru kurulmuştur. İlgi cümlesi çevirisinde kişi rollerini (kim kimi gördü) mutlaka kontrol edin. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Türkçeden Farsçaya çevirirken ilgi cümlesini ismin arkasına (که ile), edatları ismin önüne taşıyın; Farsçadan Türkçeye çevirirken bunun tersini yapın ve izafet zincirini sondan başa okuyun.
 
 ## 3. Zaman ve Kip Eşleştirmeleri
 
@@ -74,7 +90,7 @@ Farsçadan Türkçeye çevirirken ise tersini yapın: **که'den sonraki bölüm
 Türkçedeki "-miş" ile Farsçadaki naklî geçmiş (رفته‌ام) her zaman örtüşmez. Farsça naklî geçmiş Türkçeye çoğu zaman **"-di"** ile çevrilir: هنوز نامه را نفرستاده‌ام = Mektubu henüz göndermedim; او ازدواج کرده است = O evlendi / evli. Tersine, "Hiç yurt dışına gittin mi?" gibi "-di" ekli bir Türkçe deneyim sorusu Farsçada naklî geçmişle verilir: تا حالا به خارج از کشور رفته‌ای؟ Karar verirken ekin biçimine değil **anlama** (deneyim mi, aktarılan bilgi mi, tamamlanmış olay mı) bakın.
 :::
 
-:::ornek Örnek 1 — Türkçeden Farsçaya: zaman ve kişi
+:::ornek Örnek 2 — Türkçeden Farsçaya: zaman ve kişi
 "Dün akşam arkadaşlarımla sinemaya gittim." cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?
 
 A) فردا شب با دوستانم به سینما خواهم رفت.
@@ -85,6 +101,8 @@ E) هر شب با دوستانم به سینما می‌روم.
 ---
 Kaynak cümlenin dört ögesi vardır: zaman (dün akşam, geçmiş), kişi (ben), birliktelik (arkadaşlarımla) ve olumlu yargı. B şıkkı hepsini korur: دیشب با دوستانم به سینما رفتم (dîşab bâ dûstânam be sînamâ raftam). A zamanı geleceğe taşır; C'de با düştüğü için özne "arkadaşlarım" olur ve anlam "Arkadaşlarım sinemaya gitti"ye döner; D olumsuzdur; E geniş zamanla "her gece giderim" alışkanlığını bildirir. Seçeneklerin her biri tek bir ögeyi değiştirmiştir; bu, çeviri sorularındaki tipik çeldirici tasarımıdır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Önce yüklemin zamanını ve kişisini belirleyin; zaman zarfı (دیروز, فردا, تا حالا) ile fiil zamanı uyuşmayan şıkları doğrudan eleyin.
 
 ## 4. Türkçe Yan Cümle Yapılarının Farsça Karşılıkları
 
@@ -109,7 +127,7 @@ Türkçe yan cümleleri ekler ve zarf-fiillerle kurar; Farsça ise bağlaçlarla
 
 Dikkat edilmesi gereken iki nokta vardır. Birincisi, Türkçede "-mek için" ve "-masını istemek" yapılarında yan cümlenin öznesi gizlidir; Farsçada ise subjonktif fiil **şahıs eki taşır** ve öznenin kim olduğunu açıkça gösterir: می‌خواهم بروم (gitmek istiyorum: ben gideceğim) ile می‌خواهم بروی (gitmeni istiyorum: sen gideceksin) farklıdır. İkincisi, Farsçada isim-fiil olarak **mastar** kullanılır ve bu mastar izafetle nesne alabilir: حفاظت از محیط زیست (çevreyi korumak), بازدید از این موزه (bu müzeyi ziyaret etmek).
 
-:::ornek Örnek 2 — Farsçadan Türkçeye: zaman bağlacı ve olay sırası
+:::ornek Örnek 3 — Farsçadan Türkçeye: zaman bağlacı ve olay sırası
 "بعد از اینکه تکالیفت را تمام کردی، می‌توانی بیرون بروی." cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
 
 A) Ödevini bitirmeden önce dışarı çıkabilirsin.
@@ -120,6 +138,8 @@ E) Dışarı çıktıktan sonra ödevini bitirebilirsin.
 ---
 بعد از اینکه (ba'd az înke) "-dikten sonra" demektir; olay sırası önce ödev, sonra dışarı çıkmadır. می‌توانی بیرون بروی (mî-tavânî bîrûn beravî) yeterlilik/izin bildirir: "dışarı çıkabilirsin". A'da bağlaç tersine (قبل از اینکه) çevrilmiştir. C'de kip "-meli"ye (باید) dönüşmüştür. D sebep ve olumsuzluk ekler. E olay sırasını tersine çevirir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Türkçedeki ortaç ve zarf-fiillerin Farsçada bağlaçlı yan cümleye dönüştüğünü unutmayın: -dıktan sonra بعد از اینکه, -ken وقتی / در حالی که, -mek için تا / برای اینکه.
 
 ## 5. Kişi, Yön ve Karşılaştırma Kontrolü
 
@@ -154,7 +174,19 @@ Ayrıca karşılaştırma derecesinin de korunması gerekir: -tar "daha", -tarî
 
 همه (hame, hepsi), بیشترِ (bîştar-e, çoğu), بسیاری از (besyârî az, birçoğu), بعضی (ba'zî, bazısı), هیچ (hîç, hiç) gibi nicelik sözcükleri anlamı kökten değiştirir: بحران اقتصادی بر بسیاری از مردم تأثیر گذاشت (Ekonomik kriz **birçok** insanı etkiledi); "herkesi" veya "bazı insanları" diyen seçenek yanlıştır.
 
-:::ornek Örnek 3 — Türkçeden Farsçaya: karşılaştırmanın yönü
+:::ornek Örnek 4 — Farsçadan Türkçeye: nicelik ifadesi
+"بیشترِ دانشجویان در امتحان قبول شدند." cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
+
+A) Öğrencilerin çoğu sınavı geçti.
+B) Bütün öğrenciler sınavı geçti.
+C) Öğrencilerin bazıları sınavı geçti.
+D) Hiçbir öğrenci sınavı geçemedi.
+E) Öğrencilerin çoğu sınavı geçemedi.
+---
+بیشترِ (bîştar-e) "çoğu" anlamındadır; در امتحان قبول شدن "sınavı geçmek" demektir ve fiil olumludur. A her iki bilgiyi de korur. B (همه, hepsi), C (بعضی, bazısı) ve D (هیچ, hiçbiri) nicelik sözcüğünü değiştirir. E niceliği korur ama fiili olumsuza çevirir. Nicelik ve olumsuzluk, çeviri sorularında tek ayrıntıyı değiştirerek kurulan çeldiricilerin en yaygın iki türüdür. **Doğru cevap: A.**
+:::
+
+:::ornek Örnek 5 — Türkçeden Farsçaya: karşılaştırmanın yönü
 "Kardeşim benden üç yaş büyük." cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?
 
 A) من سه سال از برادرم بزرگ‌تر هستم.
@@ -165,6 +197,8 @@ E) برادرم سه سال پیش از من به دنیا نیامد.
 ---
 Kaynak cümlede üstün olan (daha büyük olan) **kardeşim**, kıyaslanan **ben**, fark ise **üç yaş**tır. C bu üç bilgiyi doğru aktarır: برادرم سه سال از من بزرگ‌تر است. A ögelerin yerini değiştirerek "Ben kardeşimden üç yaş büyüğüm" der. B sıfatı tersine çevirir (کوچک‌تر, daha küçük). D "Kardeşim ailenin en büyük çocuğudur" anlamındadır; hem fark bilgisi hem kıyas ögesi kaybolmuştur. E olumsuz bir doğum ifadesiyle anlamı tamamen değiştirir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** "Kim kime ne yaptı?", "Kim kimden daha …?" ve "Hepsi mi, bazısı mı?" sorularını her şıkta ayrı ayrı sorun; bu üç kontrol çeldiricilerin çoğunu eler.
 
 ## 6. Olumsuzluk ve Yargı Kontrolü
 
@@ -186,9 +220,23 @@ Olumsuzluk, çeviri sorularında en ince çeldiricilerin kurulduğu alandır. Fa
 
 Farsçada هیچ ve هرگز ile fiil olumsuz olur, ama Türkçeye tek olumsuzlukla çevrilir: هرگز دروغ نگفته است = Asla yalan söylememiştir. هنوز olumsuz fiille "henüz", دیگر olumsuz fiille "artık … değil" anlamı verir: دیگر اینجا کار نمی‌کند (Artık burada çalışmıyor).
 
+:::ornek Örnek 6 — Farsçadan Türkçeye: هنوز ve olumsuzluk
+"هنوز نامه‌ات را نخوانده‌ام." cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
+
+A) Mektubunu artık okumuyorum.
+B) Mektubunu hiç okumayacağım.
+C) Mektubunu okudum.
+D) Mektubunu henüz okumadım.
+E) Mektubunu okumamıştım.
+---
+هنوز olumsuz fiille "henüz" anlamı verir; fiil نخوانده‌ام olumsuz naklî geçmiştir ve sonucu şimdiye uzanan bir durumu anlatır: "Mektubunu henüz okumadım." A'daki "artık … değil" anlamı دیگر ile verilir. B geleceğe ilişkin kesin bir ret bildirir. C olumsuzluğu kaldırır. E uzak geçmiştir (نخوانده بودم) ve geçmişteki başka bir ana göre önceliği bildirir. **Doğru cevap: D.**
+:::
+
 :::dikkat Sık yapılan hata: yakın anlamlı ama denk olmayan seçeneği seçmek
 "Otobüs durağı buradan uzak değil." cümlesi için ایستگاه اتوبوس از اینجا دور نیست doğru karşılıktır; ایستگاه اتوبوس خیلی نزدیک است ("Otobüs durağı çok yakın") ise anlamca yakın görünse de kaynakta olmayan bir derece (çok) ekler ve olumsuz yargıyı olumluya çevirir. Çeviri sorusunda **yorum değil, denklik** aranır. İki seçenek arasında kaldığınızda, kaynakta bulunan sözcüklerin (değil, çok, hiç, henüz) her birinin karşılığını seçeneklerde tek tek işaretleyin.
 :::
+
+**Sınav ipucu:** Olumsuzluğu ve derece zarflarını (خیلی, اصلاً, هنوز, دیگر) kaynakla tek tek eşleyin; "zor değil" ile "kolay" çeviri sorusunda denk sayılmaz.
 
 ## 7. Deyimsel ve Kalıplaşmış Yapılar
 
@@ -224,7 +272,7 @@ Bazı duygu ve durumlar Farsçada iyelik ekiyle ve 3. tekil fiille anlatılır; 
 
 Bu yapılarda kişiyi **iyelik eki** (-am, -at, -aş…) gösterir: خوشش آمد = (O) beğendi, یادت رفت؟ = Unuttun mu?
 
-:::ornek Örnek 4 — Türkçeden Farsçaya: deyimsel fiil ve gereklilik
+:::ornek Örnek 7 — Türkçeden Farsçaya: deyimsel fiil ve gereklilik
 "Bu ilacı günde iki kez içmelisiniz." cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?
 
 A) این دارو را روزی دو بار خوردید.
@@ -235,6 +283,8 @@ E) می‌توانید این دارو را روزی دو بار بخورید.
 ---
 Kaynak cümlede üç öge vardır: gereklilik (-meli → باید + subjonktif), sıklık (günde iki kez → روزی دو بار) ve kişi (siz → -îd). Farsçada ilaç "içilmez", **yenir**: دارو خوردن. D bütün ögeleri korur: باید این دارو را روزی دو بار بخورید (bâyad în dârû râ rûzî do bâr bohorîd). A geçmiş zamandır ("içtiniz"). B olumsuz gerekliliktir ("içmemelisiniz"). C sıklığı üçe çıkarır. E gerekliliği yeterliliğe ("içebilirsiniz") çevirir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Deyimsel yapıları kelimesi kelimesine çevirmeyin; خوشم می‌آید "hoşuma gidiyor", حوصله‌ام سر رفت "canım sıkıldı" gibi kalıpları işlevsel karşılığıyla öğrenin.
 
 ## 8. Rica, Öneri ve Nezaket Cümleleri
 
@@ -251,7 +301,7 @@ Türkçedeki "-ır mısınız?", "-sanız iyi olur", "lütfen" gibi nezaket yap�
 
 ممکن است cümle içinde "olası" anlamında da kullanılır: ممکن است دیر بیاید (Geç gelebilir). Rica anlamı, cümlenin soru olmasından ve 2. şahıs subjonktiften anlaşılır.
 
-:::ornek Örnek 5 — Türkçeden Farsçaya: rica ve gerekçe
+:::ornek Örnek 8 — Türkçeden Farsçaya: rica ve gerekçe
 "Pencereyi kapatır mısınız? Çok soğuk." cümlesinin Farsça karşılığı aşağıdakilerden hangisidir?
 
 A) پنجره را بستید؟ هوا خیلی سرد بود.
@@ -262,6 +312,8 @@ E) چرا پنجره را بستید؟ هوا سرد نیست.
 ---
 Kaynak cümle kibar bir **rica** (kapatır mısınız) ve bir **gerekçe** (çok soğuk, şimdiki durum) içerir. C ikisini de korur: ممکن است ... ببندید؟ rica kalıbıdır; هوا خیلی سرد است "hava çok soğuk" demektir. A geçmiş zamanla "Pencereyi kapattınız mı? Hava çok soğuktu" der. B eylemi (açmak) ve gerekçeyi (sıcak) tersine çevirir. D olumsuz emir ve olumsuz gerekçe içerir. E "Neden pencereyi kapattınız?" diye sorar. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Rica cümlelerinde subjonktif ve لطفاً / ممکن است gibi nezaket araçlarını arayın; emir kipi kaba kaçabileceği için kibar rica sorusunda genellikle çeldiricidir.
 
 ## 9. Adım Adım Çözüm Yöntemi
 
@@ -287,7 +339,7 @@ Kaynak cümle kibar bir **rica** (kapatır mısınız) ve bir **gerekçe** (çok
 
 Tam çeviri: "Bu ülkede seçimler beş yılda bir yapılır." Bir seçenek "her yıl", "dört yılda bir", "yapıldı" ya da "yapacak" diyorsa tek bir öge ile ayrıldığı için elenir.
 
-:::ornek Örnek 6 — Farsçadan Türkçeye: süreklilik ve eş zamanlılık
+:::ornek Örnek 9 — Farsçadan Türkçeye: süreklilik ve eş zamanlılık
 "وقتی تلفنم زنگ زد، خواب بودم." cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
 
 A) Telefonum çaldığında uyuyordum.
@@ -299,7 +351,7 @@ E) Telefon ettiğimde uyuyordun.
 وقتی ... زنگ زد (vaqtî … zang zad) "… çaldığında" demektir; تلفنم'deki -am eki "benim telefonum" anlamı verir. خواب بودم (hâb bûdam) kelimesi kelimesine "uykuda idim", yani "uyuyordum" demektir. A bu ilişkiyi doğru kurar: süren geçmiş durum (uyuyordum) içinde anlık olay (telefon çaldı). B durumu değişime (uyandım = بیدار شدم) çevirir. C eylemi değiştirir. D olumsuzdur (خواب نبودم). E'de kişi değişmiştir: hem "telefon ettiğimde" (زنگ زدم) hem "uyuyordun" (خواب بودی) kaynakla uyuşmaz. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 7 — Farsçadan Türkçeye: mastar ve nicelik
+:::ornek Örnek 10 — Farsçadan Türkçeye: mastar ve nicelik
 "حفاظت از محیط زیست وظیفهٔ همهٔ ماست." cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
 
 A) Çevreyi korumak yalnızca devletin görevidir.
@@ -310,6 +362,22 @@ E) Hepimiz çevreyi korumaya çalışıyoruz.
 ---
 Cümlenin öznesi حفاظت از محیط زیست (hefâzat az mohît-e zîst), yani "çevreyi korumak"tır; yüklem وظیفهٔ همهٔ ماست (vazîfe-ye hame-ye mâst) "hepimizin görevidir" demektir (ماست = ما + است). B hem konuyu hem sorumluyu doğru verir. A ve C nicelik sözcüğünü (همه, hepsi) değiştirir. D konuyu (kirlilik) ve yüklemi (etkiler) değiştirir. E bir görev yargısını gözlem bildiren bir şimdiki zaman cümlesine çevirir. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 11 — Farsçadan Türkçeye: kısa paragraf
+"سال گذشته برای اولین بار به اصفهان سفر کردم. این شهر به خاطرِ بناهای تاریخی‌اش بسیار مشهور است."
+
+Parçanın Türkçe karşılığı aşağıdakilerden hangisidir?
+
+A) Geçen yıl ikinci kez İsfahan'a gittim. Bu şehir tarihî yapıları nedeniyle çok ünlüdür.
+B) Gelecek yıl ilk kez İsfahan'a gideceğim. Bu şehir tarihî yapılarıyla ünlüdür.
+C) Geçen yıl ilk kez İsfahan'a gittim. Bu şehir tarihî yapılarına rağmen pek tanınmaz.
+D) Geçen yıl ilk kez İsfahan'a gittim. Bu şehrin tarihî yapıları çok eskidir.
+E) Geçen yıl ilk kez İsfahan'a yolculuk ettim. Bu şehir tarihî yapıları nedeniyle çok ünlüdür.
+---
+Öğeleri eşleyelim: سال گذشته "geçen yıl", برای اولین بار "ilk kez", سفر کردم "yolculuk ettim, gittim", به خاطرِ "… nedeniyle", بناهای تاریخی‌اش "tarihî yapıları", بسیار مشهور است "çok ünlüdür". A sıra sayısını (ikinci), B zamanı (gelecek yıl) değiştirir. C sebep ilişkisini karşıtlığa ve yargıyı olumsuza çevirir. D ikinci cümlenin anlamını tamamen değiştirir. Paragraf sorularında her cümle ayrı ayrı denetlenmelidir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Uzun cümlede önce ana yüklemi bulun, sonra yan cümleleri bağlaçlarından ayırın; paragraf sorusunda her cümleyi ayrı ayrı denetleyin.
 
 ## 10. Özet Tablo
 
@@ -335,6 +403,8 @@ Cümlenin öznesi حفاظت از محیط زیست (hefâzat az mohît-e zîst)
 - **"Zor değil" ≠ "kolay":** yakın anlam denklik değildir.
 :::
 
+**Sınav ipucu:** Tablodaki her yapı için bir Türkçe ve bir Farsça örnek yazın; tablo yalnızca iki yönlü çalışıldığında sınavda işe yarar.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 Sınavın güncel biçimi, soru sayısı ve bölümleri için **güncel ÖSYM kılavuzunu** esas alın.
@@ -352,6 +422,8 @@ Sınavın güncel biçimi, soru sayısı ve bölümleri için **güncel ÖSYM k�
 - Her gün 5–10 kısa Farsça cümleyi Türkçeye, 5–10 Türkçe cümleyi Farsçaya çevirin; ardından kendi çevirinizi bölüm 3 ve 4'teki tablolarla karşılaştırın.
 - Yanlış yaptığınız soruları bir defterde "çeldirici türü" başlığıyla (zaman, kişi, yön, nicelik, deyim) sınıflandırın; hangi tür tuzağa daha sık düştüğünüzü görmek, hedefli çalışmayı sağlar.
 - Deyimsel yapılar tablosunu (bölüm 7) kartlara aktarıp aralıklı tekrar yapın.
+
+**Sınav ipucu:** Şıkları dikey karşılaştırın: önce bütün şıklarda yüklemi, sonra nicelik ve olumsuzluğu, en son bağlaçları kontrol edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, standart çağdaş Farsçanın (İran yazı dili) genel kabul gören dil bilgisi ve söz varlığı ile Türkçe–Farsça karşılaştırmalı dil bilgisinin temel eşleştirmeleri esas alınarak özgün olarak hazırlanmıştır. Örnek soruların bir kısmı, çözüm yöntemini göstermek amacıyla uygulamanın kendi soru bankasındaki cümlelerden uyarlanmıştır; ÖSYM veya yayınevi sorularından alıntı yoktur. Sınavın güncel biçimi için ÖSYM'nin ilgili dönem kılavuzu esas alınmalıdır. Okunuşlar sadeleştirilmiş çeviriyazıyla verilmiştir.

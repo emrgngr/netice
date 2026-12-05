@@ -1103,6 +1103,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
   // Netice Sınav'da hedef kitle sınav grubudur; ids 's' ile başlar (Netice'ninkiyle karışmasın) (Content.groups ile aynı adlar).
   static const _instNames = {
     'Kamu': 'Kamu sınavları (KPSS, HMGS...)',
+    'Öğretmenlik': 'Öğretmenlik (MEB-AGS, ÖABT)',
     'Dil': 'Dil sınavları (YDS, YÖKDİL)',
     'Lisansüstü': 'ALES / DGS',
     'Üniversite': 'YKS',

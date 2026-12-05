@@ -40,6 +40,8 @@ Bu nedenle çeviri sorusu, bir kelime sorusundan çok bir **dilbilgisi çözüml
 
 Şıkları okumadan önce bu beş adımla kendi taslak çevirinizi kurmak, çeldiricilerin yönlendirmesini önemli ölçüde azaltır.
 
+**Sınav ipucu:** Beş adımlı yöntemi her soruda aynı sırayla uygulayın; özellikle ana fiilin zamanını ve kipini belirlemeden şıklara bakmayın. Çeviri şıklarının çoğu, doğru kelimeleri yanlış zamanla birleştirerek kurulur.
+
 ## 2. Fiil Zamanları ve Kiplerin Türkçe Karşılıkları
 
 Portekizce fiil sistemi Türkçeden zengindir; aynı Türkçe ek birden fazla Portekizce biçimi karşılayabilir ya da tersi olabilir. Aşağıdaki tablo, çeviri sorularında en sık görülen eşleşmeleri verir.
@@ -81,6 +83,8 @@ E) Yangın ormanın büyük bölümünü yok ettikten sonra itfaiyeciler gelecek
 Yan cümle (*Quando os bombeiros chegaram* — itfaiyeciler geldiğinde) pretérito perfeito, ana cümle (*já tinha destruído* — çoktan yok etmişti) mais-que-perfeito'dur. Mais-que-perfeito, eylemin itfaiyecilerin gelişinden **önce** tamamlandığını gösterir; *já* da bunu pekiştirir. B doğrudur. A "başladı" diyerek eylemin bittiğini gizler. C sıralamayı tersine çevirir. D gerçek dışı şart kurar (*Se não tivessem chegado, teria destruído…*). E zamanı geleceğe taşır. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** *mais-que-perfeito* (*tinha feito*) "-mişti", *imperfeito* "-ıyordu / -ırdı", *perfeito* "-dı" ile karşılanır; iki geçmiş eylem bir arada geçiyorsa hangisinin önce olduğunu belirleyin, Türkçe şıkta "çoktan" ya da "-mişti" arayın.
+
 ## 3. Süre ve Zaman İfadeleri
 
 Süre ifadeleri Portekizce çeviri sorularının en verimli tuzak alanıdır; çünkü Türkçede "-dır", "önce", "-den beri", "boyunca" gibi farklı yapılarla karşılanan anlamlar Portekizcede birkaç kısa kelimeyle verilir.
@@ -114,6 +118,8 @@ E) Fabrika on yıldan fazla süredir yeni işçi alıyor.
 ---
 *Há + süre + que + presente* yapısı "… -dır" anlamı verir; fiil olumsuz (*não contrata*) olduğundan "… -dır yeni işçi almıyor" demektir. *quase* "neredeyse, yaklaşık" anlamındadır. C doğrudur. A *há*'yı "önce" diye okur ve metinde olmayan "yeniden başladı" bilgisini ekler. B olumsuzluğu atar ve *durante* ("boyunca") anlamı verir. D zamanı geleceğe taşır (*daqui a dez anos*). E hem olumsuzluğu atar hem de *quase* (neredeyse) yerine "-den fazla" (*mais de*) der. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** *há* + süre + presente "-dır, -den beri", *há* + süre + perfeito "… önce", *daqui a* "… sonra" anlamındadır; olumsuz yüklemle *há dez anos que não…* "on yıldır … -mıyor" demektir.
 
 ## 4. Şart, Dilek ve Varsayım
 
@@ -162,6 +168,8 @@ E) İnşaat çalışmaları, yeni teknik sorunlara rağmen haziranda bitti.
 *a não ser que + subjuntivo* "… olmadıkça, … olmazsa" anlamında **olumsuz şart** bildirir: "Yeni teknik sorunlar çıkmazsa inşaat çalışmaları haziranda bitecek." D doğrudur. A, şartı gerçekleşmiş bir nedene çevirir. B, *mesmo que* (-se bile) anlamı verir. C olumsuzluğu atarak anlamı tersine çevirir. E zamanı geçmişe taşır ve tavizi (*apesar de*) koyar. *surgir* "ortaya çıkmak", *trabalhos de construção* "inşaat çalışmaları" demektir. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** *a não ser que, a menos que* "-medikçe, -mezse"; *mesmo que, ainda que* "-se bile"; *caso, se* "-se" anlamındadır. Şart sorularında olumsuz şart bağlacını olumlu şartla karıştıran şık en sık görülen çeldiricidir.
+
 ## 5. Bağlaçlar ve Mantık İlişkileri
 
 Çeviri şıklarında en sık yapılan bozulma, iki cümle arasındaki mantığın değiştirilmesidir. Aşağıdaki tablo, ilişki türüne göre bağlaçları ve Türkçe karşılıklarını toplar.
@@ -198,6 +206,22 @@ E) Teklif o kadar avantajlı değildi, bu yüzden müdür onu reddetti.
 ---
 *tão + sıfat + que* "o kadar … ki" yapısıdır; *ninguém entendeu* "kimse anlamadı", *por que motivo* "neden, hangi sebeple", *a recusou* "onu reddetti" demektir (*a*, dişil *proposta*'yı gösteren nesne zamiridir). B doğrudur. A *recusar*'ı "kabul etmek" (*aceitar*) olarak çevirir. C neden-sonuç ilişkisini değiştirir ve özneyi kaydırır. D olumsuzluğu atar (*ninguém* → "herkes"). E olumsuzluk ekleyerek anlamı tersine çevirir. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 5 — Paragraf tamamlama
+O teletrabalho tornou-se comum em muitos países depois de 2020. Muitos trabalhadores poupam tempo e dinheiro porque não precisam de se deslocar todos os dias. ----. Por isso, várias empresas adotaram um modelo híbrido, com dois ou três dias por semana no escritório.
+
+Boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?
+
+A) No entanto, outros queixam-se de isolamento e da dificuldade em separar a vida pessoal do trabalho
+B) Os transportes públicos ficaram mais baratos em algumas cidades
+C) Além disso, poupam ainda mais dinheiro ao almoçar em casa
+D) O primeiro computador pessoal surgiu na década de 1970
+E) Por isso, nenhum trabalhador quer voltar ao escritório
+---
+Parça önce uzaktan çalışmanın **yararlarını** anlatır, boşluktan sonra ise *Por isso* "bu yüzden" ile şirketlerin **karma (hibrit) modele** geçtiği söylenir. Karma modelin gerekçesi, uzaktan çalışmanın yararlarının yanında **sakıncalarının** da bulunmasıdır; A bunu *No entanto* "ancak" ile verir: "Ancak diğerleri yalnızlıktan ve kişisel yaşamı işten ayırmanın zorluğundan yakınıyor." C yeni bir yarar ekler; yararların artması karma modeli açıklamaz. E, karma modelle çelişir ("hiçbir çalışan ofise dönmek istemiyor"). B ve D konu dışıdır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Paragraf tamamlama sorularında boşluktan önceki ve sonraki cümleyi birlikte okuyun; boşluğun ardından gelen *por isso, no entanto, além disso* gibi bağlaçlar, boşluğa gelecek cümlenin işlevini (neden, zıtlık, ekleme) doğrudan gösterir.
 
 ## 6. Özne, Nesne ve Ses: Edilgen, Kişisiz Yapılar ve Dolaylı Anlatım
 
@@ -240,7 +264,7 @@ Dolaylı soru, evet/hayır sorularında **se**, diğerlerinde soru sözcüğüyl
 
 *perguntar* (sormak) ile *pedir* (rica etmek, istemek) farkı çeviri sorularında önemlidir: *Perguntou se eu sabia* "bilip bilmediğimi **sordu**"; *Pediu que eu soubesse* bir istek bildirir. Ayrıca bu yapılarda soran ile cevap veren, isteyen ile yapan kişilerin kim olduğu şıklarda sık sık yer değiştirir. Zamirleri dikkatle okuyun: *Pedi-**lhe** que **me** ajudasse* = "(Ben) **ondan** **bana** yardım etmesini istedim."
 
-:::ornek Örnek 5 — Portekizce → Türkçe (dolaylı anlatım ve özne)
+:::ornek Örnek 6 — Portekizce → Türkçe (dolaylı anlatım ve özne)
 "O jornalista perguntou ao ministro se o governo tencionava aumentar os impostos."
 
 A) Bakan gazeteciye hükümetin vergileri artırıp artırmayacağını sordu.
@@ -251,6 +275,8 @@ E) Gazeteci, hükümetin vergileri artırmayı düşündüğünü bakana söyled
 ---
 Soran *o jornalista* (gazeteci), sorulan *ao ministro* (bakana) kişidir. *se* evet/hayır türünde dolaylı soru kurar ("-ıp -mediğini"); *tencionava aumentar* "artırmayı düşünüyor muydu / artırma niyetinde miydi" demektir (*tencionar* = niyet etmek). C doğrudur. A soran ile sorulanı yer değiştirir. B *se*'yi *quando* (ne zaman) gibi okur. D *perguntar*'ı *pedir* (istemek) ile karıştırır ve olumsuzluk ekler. E soruyu bildirime çevirir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Dolaylı anlatımda "kim kime sordu/söyledi?" sorusunu yanıtlamadan şıklara geçmeyin; *perguntar a alguém se…* "birine -ip -mediğini sormak", *pedir que* + subjuntivo "-mesini istemek" anlamındadır.
 
 ## 7. Olumsuzluk, Kapsam ve Miktar
 
@@ -279,6 +305,22 @@ Soran *o jornalista* (gazeteci), sorulan *ao ministro* (bakana) kişidir. *se* e
 *Nem todos os deputados votaram a favor* "Milletvekillerinin hepsi lehte oy vermedi" demektir; bir kısmı lehte oy vermiş olabilir. Bunu "Hiçbir milletvekili lehte oy vermedi" diye çevirmek yanlıştır. Aynı şekilde *quase* olayın **gerçekleşmediğini** gösterir: *O avião quase caiu* = "Uçak neredeyse düşüyordu" (düşmedi). Şıklarda "uçak düştü" ya da "uçak düşmek üzereydi ve düştü" gibi abartılı çeviriler çeldiricidir. *pelo menos* (en az) ile *no máximo* (en fazla) da birbirinin yerine konarak anlam tersine çevrilir.
 :::
 
+:::ornek Örnek 7 — Anlamca en yakın cümle (kısmi olumsuzluk)
+"Nem todos os candidatos passaram no exame."
+
+Bu cümleye anlamca en yakın cümle hangisidir?
+
+A) Alguns candidatos não passaram no exame.
+B) Nenhum candidato passou no exame.
+C) Todos os candidatos passaram no exame.
+D) Só um candidato não passou no exame.
+E) Nenhum candidato chumbou no exame.
+---
+*Nem todos* "hepsi değil" anlamında **kısmi olumsuzluk** bildirir: "Adayların hepsi sınavı geçmedi / Sınavı geçemeyen adaylar oldu." A aynı anlamı verir: "Bazı adaylar sınavı geçemedi." B (*nenhum* — hiçbiri) kısmi olumsuzluğu tam olumsuzluğa çevirir. C olumsuzluğu tamamen kaldırır. D "yalnızca bir aday" diyerek metinde olmayan bir sayı ekler. E'deki *chumbar* (PT) "sınavda kalmak" demektir; "hiçbir aday kalmadı" ise "herkes geçti" anlamına gelir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** *nem todos* "hepsi değil", *nenhum* "hiçbiri", *quase nenhum* "neredeyse hiç", *não … nada* "hiçbir şey" anlamındadır; kapsam bildiren bu sözcükler sınavda birbirinin yerine konarak çeldirici şık üretir.
+
 ## 8. Kip ve Tutum Bildiren Fiiller
 
 Konuşanın tutumunu (zorunluluk, olasılık, izin, tavsiye) bildiren fiiller, şıklarda en sık birbirinin yerine konan öğelerdir.
@@ -303,6 +345,21 @@ Konuşanın tutumunu (zorunluluk, olasılık, izin, tavsiye) bildiren fiiller, �
 
 *conseguir* (başarabilmek) ile *poder* (izni ya da imkânı olmak) da sık karışır: *Não consegui abrir a porta* "Kapıyı açamadım (çabaladım ama olmadı)" ↔ *Não pude abrir a porta* "Kapıyı açamadım (imkânım / iznim yoktu)". Türkçede ikisi de "açamadım" olduğu için çoğu soruda eşdeğer kabul edilir; ancak şıklarda "açmama izin verilmedi" gibi açık bir izin anlamı varsa *poder* tercih edilir.
 
+:::ornek Örnek 8 — Diyalog tamamlama (tutum bildiren ifade)
+— Achas que o Pedro vem à festa no sábado?
+— ----. Ele disse-me que esta semana está cheio de trabalho.
+
+A) Com certeza que vem
+B) Tem de vir
+C) Acho que sim
+D) Mal posso esperar
+E) Duvido que venha
+---
+İkinci konuşanın gerekçesi (*Ele disse-me que esta semana está cheio de trabalho* — "Bana bu hafta çok işi olduğunu söyledi") Pedro'nun **gelmeyeceğine dair bir şüpheyi** destekler. Şüphe *duvidar que* + subjuntivo ile bildirilir: ***Duvido que venha*** "Geleceğini sanmıyorum / Gelmesinden şüpheliyim." A ve C gelişini kesin ya da olası gösterir ve gerekçeyle çelişir. B (*Tem de vir*) zorunluluk bildirir ("gelmek zorunda"). D (*Mal posso esperar*) "sabırsızlanıyorum" anlamındadır ve soruya cevap olmaz. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** *dever* "-meli / herhalde", *ter de* "zorunda olmak", *poder* "-ebilir", *duvidar que* "-diğinden şüphe etmek", *parecer que* "gibi görünmek" tutum bildirir; Türkçe şıkta kesinlik derecesini ("kesinlikle", "galiba", "sanmıyorum") Portekizce fiille eşleştirin.
+
 ## 9. Haber ve Resmî Dil Kalıpları
 
 YDS çeviri cümleleri sık sık haber, hukuk ve kurumsal metinlerden alınır. Bu metinlerdeki kalıpları tanımak, uzun cümleleri hızla çözmeyi sağlar.
@@ -324,7 +381,7 @@ YDS çeviri cümleleri sık sık haber, hukuk ve kurumsal metinlerden alınır. 
 
 Son iki satırdaki kullanım özellikle önemlidir: Haber dilinde futuro composto (*terá ocorrido*) ve condicional (*estaria*), bilginin **doğrulanmadığını** gösterir. Türkçeye "olduğu bildiriliyor / iddia ediliyor / sanılıyor" ile aktarılır; "olacak" ya da "olurdu" diye çevrilirse anlam bozulur.
 
-:::ornek Örnek 6 — Portekizce → Türkçe (haber dili)
+:::ornek Örnek 9 — Portekizce → Türkçe (haber dili)
 "Segundo fontes policiais, o assalto terá sido planeado por um antigo funcionário do banco."
 
 A) Polis kaynaklarına göre soygun, bankanın eski bir çalışanı tarafından planlanacak.
@@ -335,6 +392,22 @@ E) Polis kaynakları, soygunu planlayanın bir banka çalışanı olmadığını
 ---
 *Segundo fontes policiais* "polis kaynaklarına göre"dir. *terá sido planeado* futuro composto'nun edilgen biçimidir ve haber dilinde **doğrulanmamış bilgi** bildirir: "planlandığı sanılıyor / bildiriliyor." *um antigo funcionário do banco* "bankanın eski bir çalışanı"dır (*antigo* burada "eski, önceki" anlamındadır). C doğrudur. A, futuro composto'yu gelecek zaman sanır. B "kesin olarak" diyerek temkinli dili yok eder. D *planear* (planlamak) fiilini değiştirir. E olumsuzluk ekler. (*planeado* PT, *planejado* BR yazımıdır.) **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 10 — Anlam akışını bozan cümle
+(I) O Governo anunciou ontem um novo plano para combater os incêndios florestais. (II) O plano prevê a contratação de mais quinhentos bombeiros até ao verão. (III) Além disso, serão comprados novos meios aéreos para as zonas de difícil acesso. (IV) O ministro sublinhou também a importância da limpeza dos terrenos pelos proprietários. (V) O turismo em Portugal bateu um novo recorde no ano passado.
+
+Numaralanmış cümlelerden hangisi parçanın anlam akışını bozmaktadır?
+
+A) I
+B) II
+C) III
+D) IV
+E) V
+---
+Parçanın konusu hükümetin **orman yangınlarıyla mücadele planı**dır: (I) planı duyurur, (II) itfaiyeci alımını, (III) *Além disso* "ayrıca" ile hava araçlarını, (IV) *também* "de" ile arazi sahiplerinin temizlik sorumluluğunu ekler. (V) ise turizmdeki rekordan söz eder ve konuyla hiçbir bağı yoktur. Haber metinlerinde ekleme bildiren bağlaçlar (*além disso, também*) cümlelerin aynı konuya bağlı olduğunu gösteren işaretlerdir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Haber dilinde *segundo, de acordo com* "-e göre" bilginin kaynağını, *alegadamente* ve condicional (*teria planeado*) ise doğrulanmamış bilgiyi bildirir; Türkçede bu ton "iddiaya göre, -dığı sanılıyor" ile korunmalıdır.
 
 ## 10. Türkçe → Portekizce Çeviri: Eklerden Yapılara
 
@@ -370,7 +443,7 @@ Türkçeden Portekizceye çeviri sorularında, Türkçe cümledeki **ekleri** Po
 
 Türkçe → Portekizce sorularda kontrol sırası şöyle olmalıdır: (1) fiilin zamanı ve kipi (özellikle subjuntivo gerektiren bir bağlaç ya da ana fiil var mı?), (2) özne (fiil eki ve zamirler), (3) olumluluk, (4) bağlaç, (5) edat ve artikel birleşmeleri.
 
-:::ornek Örnek 7 — Türkçe → Portekizce (subjuntivo ve amaç)
+:::ornek Örnek 11 — Türkçe → Portekizce (subjuntivo ve amaç)
 "Öğretmen, bütün öğrencilerin anlayabilmesi için konuyu yeniden açıkladı."
 
 A) O professor explicou de novo a matéria porque todos os alunos a entenderam.
@@ -382,7 +455,7 @@ E) O professor vai explicar de novo a matéria quando todos os alunos a entender
 Türkçe cümlede **amaç** ilişkisi vardır ve amaç cümlesinin öznesi (öğrenciler) ana cümlenin öznesinden (öğretmen) farklıdır. Bu durumda Portekizcede **para que + subjuntivo** kullanılır; ana fiil geçmişte olduğu için imperfeito do subjuntivo gelir: *para que todos os alunos a **pudessem** entender*. B doğrudur. A neden bildirir ("öğrenciler anladığı için"). C taviz bildirir ("anlamalarına rağmen"). D özneyi değiştirir (konuyu öğrenciler açıkladı). E zamanı geleceğe taşır ve amaç yerine zaman ilişkisi kurar. *de novo* "yeniden", *matéria* "konu, ders konusu" demektir; *a* nesne zamiri dişil *matéria*'yı gösterir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Türkçe → Portekizce (gerçek dışı geçmiş şart ve süre)
+:::ornek Örnek 12 — Türkçe → Portekizce (gerçek dışı geçmiş şart ve süre)
 "Sınavın ertelendiğini bilseydim, iki haftadır gece gündüz çalışmazdım."
 
 A) Se eu soubesse que o exame foi adiado, não estudaria dia e noite há duas semanas.
@@ -393,6 +466,8 @@ E) Se eu souber que o exame foi adiado, não vou estudar dia e noite nas próxim
 ---
 Türkçe cümle **geçmişe ait gerçekleşmemiş şart** bildirir: konuşan ertelemeyi bilmiyordu ve son iki haftadır gece gündüz çalıştı; şimdi pişmanlık duyuyor. Bu anlam *se + tivesse + particípio → teria + particípio* yapısıyla verilir; "iki haftadır" süresi de geçmişe bakan bu yapıda *durante as últimas duas semanas* (son iki hafta boyunca) ile karşılanır. C doğrudur. A şimdiki zamana dönük gerçek dışı şart (*soubesse … estudaria*) kurar ve *há duas semanas*'ı bu yapıda belirsiz bırakır. B şartı nedene çevirir ve olayı gerçekleşmiş gösterir. D tavizdir ("bildiğim hâlde çalıştım"). E geleceğe dönük gerçek şarttır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Türkçe → Portekizce sorularda Türkçe cümledeki "-sin diye, -se, -mesine rağmen" gibi ekleri önce Portekizce yapıya (*para que, se, embora*) eşleyin, ardından bu yapının istediği kipi (çoğu zaman subjuntivo) taşıyan şıkkı seçin.
 
 ## 11. Özet Tablo
 
@@ -426,6 +501,8 @@ Türkçe cümle **geçmişe ait gerçekleşmemiş şart** bildirir: konuşan ert
 - ***Terá ocorrido / estaria* = olduğu bildiriliyor / iddia ediliyor.**
 :::
 
+**Sınav ipucu:** Tablodaki yapıların her birini, karşılık geldiği Türkçe ekle birlikte bir kartta tekrar edin; çeviri sorularında doğru şıkkı belirleyen çoğu zaman tek bir ek ile tek bir Portekizce yapı arasındaki eşleşmedir.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS Portekizce oturumundaki soru türleri, sayısı ve dağılımı için güncel ÖSYM kılavuzu esas alınmalıdır. Aşağıdaki stratejiler çeviri ağırlıklı her soru biçiminde uygulanabilir.
@@ -451,6 +528,8 @@ YDS Portekizce oturumundaki soru türleri, sayısı ve dağılımı için günce
 - Yanlış yaptığınız her soruda hatanın türünü (zaman, kip, özne, olumsuzluk, bağlaç, süre, kelime) not edin; birkaç hafta sonra en zayıf alanınızı açıkça görürsünüz.
 - Bu anlatımdaki eşleme tablolarından kartlar hazırlayın: bir yüzüne Türkçe ek, öbür yüzüne Portekizce yapı ve örnek cümle.
 - Dilbilgisi ve kelime temeli için **pt_gramer** ve **pt_kelime** anlatımlarını bu anlatımla birlikte tekrar edin.
+
+**Sınav ipucu:** İki şık arasında kaldığınızda zaman, olumsuzluk ve özne bakımından kaynak cümleyle karşılaştırın; üçünde de uyumlu olan şık doğru cevaptır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Portekizcenin standart dilbilgisi ve söz varlığı ile Türkçenin dilbilgisi yapısı karşılaştırmalı olarak ele alınarak özgün olarak hazırlanmıştır; temel ve orta düzey (yaklaşık Avrupa Ortak Başvuru Metni A2–B2) kapsam esas alınmıştır. Avrupa ve Brezilya kullanımları arasındaki farklar (ör. *já não / não … mais*, *planeado / planejado*, haber dilinde *terá* + particípio kullanımının özellikle Avrupa Portekizcesinde yaygın olması) ayrıca belirtilmiştir. Sınav biçimine ilişkin bilgiler genel niteliktedir: YDS Portekizce oturumundaki soru sayısı, bölüm dağılımı ve soru türleri dönemden döneme değişebileceği için güncel ÖSYM kılavuzu esas alınmalıdır. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

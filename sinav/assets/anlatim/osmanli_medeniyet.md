@@ -32,6 +32,30 @@ Bu gelişime paralel olarak şehzadelerin yetiştirilme usulü de değişmiştir
 Ekber ve erşed sistemi, "en büyük oğlun tahta geçmesi" demek **değildir**. Kural, **hanedanın en yaşlı erkek üyesinin** tahta geçmesidir; bu kişi padişahın oğlu değil, kardeşi ya da amcazadesi olabilir. Ayrıca kardeş katlini **yasaklayan** ilk düzenleme olarak değil, kardeş katlinin **terk edilmesini sağlayan uygulama** olarak düşünülmelidir.
 :::
 
+:::ornek Örnek 1 — Kronolojik sıralama
+Osmanlı Devleti'nde tahta geçişle ilgili aşağıdaki uygulamalar ortaya çıkış sırasına göre dizilmek isteniyor.
+
+I. Ülkenin padişah ve oğullarının malı sayılması
+
+II. Ekber ve erşed sistemine geçilmesi
+
+III. Ülkenin hanedanın ortak malı sayılması
+
+IV. Kanunnamede kardeş katline cevaz verilmesi
+
+Doğru sıralama aşağıdakilerden hangisidir?
+
+A) I – III – IV – II
+B) III – IV – I – II
+C) IV – III – I – II
+D) III – I – IV – II
+E) I – IV – III – II
+---
+Kuruluş döneminde Türk geleneğine uygun olarak ülke hanedanın ortak malı sayılmıştır (III). I. Murat döneminde hak sahipleri padişah ve oğullarıyla sınırlandırılmıştır (I). Fatih'in Kanunnamesi kardeş katline cevaz vermiştir (IV). I. Ahmet döneminde ise ekber ve erşed sistemine geçilmiştir (II). Her aşama, bir öncekinin yol açtığı taht kavgası sorununu daraltmaya yöneliktir; bu mantık sırayı ezbere gerek kalmadan kurmanızı sağlar. A ve E'de ortak mülkiyet anlayışı sonraya atılmış, B ve C'de Fatih'in düzenlemesi I. Murat'tan önceye konmuştur. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** "Daire-i adliye" soruları genellikle adaletin ekonomik ve askerî sonuçlarını yorumlatır; tahta geçiş sorularında ise her aşamanın taht kavgalarını azaltmaya yönelik olduğunu hatırlayın.
+
 ## 2. Saray Teşkilatı
 
 Osmanlı sarayı (İstanbul'da Topkapı Sarayı) hem padişahın konutu hem devletin yönetim merkezi hem de bir eğitim kurumuydu. Saray üç bölümden oluşurdu:
@@ -41,6 +65,8 @@ Osmanlı sarayı (İstanbul'da Topkapı Sarayı) hem padişahın konutu hem devl
 - **Harem:** Padişahın ailesinin yaşadığı bölümdür. Haremin başında **valide sultan** bulunurdu. Harem de kendi içinde bir eğitim kurumu işlevi görürdü.
 
 Padişahın elçileri ve devlet adamlarını kabul ettiği yer **Arz Odası**dır. Divan toplantısının sonunda alınan kararlar sadrazam tarafından burada padişaha sunulurdu (arz edilirdi).
+
+**Sınav ipucu:** Enderun ile Birun ayrımı sıkça sorulur: eğitimin verildiği iç bölüm Enderun, devlet işlerinin yürütüldüğü dış bölüm Birundur.
 
 ## 3. Merkez Teşkilatı: Divan-ı Hümayun
 
@@ -69,7 +95,7 @@ Divan üyelerinin üç farklı meslek grubundan geldiğine dikkat edilmelidir. O
 - **İlmiye (ilim ehli):** Medrese kökenli din, eğitim ve yargı görevlileri (şeyhülislam, kazasker, kadı, müderris).
 - **Kalemiye (kalem ehli):** Bürokrasi ve yazı işleri görevlileri (nişancı, defterdar, reisülküttap, kâtipler).
 
-:::ornek Örnek 1 — Kavram eşleştirme
+:::ornek Örnek 2 — Kavram eşleştirme
 Divan-ı Hümayun'da görev yapan bir üye hakkında şu bilgiler verilmiştir:
 - Padişah adına yazılan fermanlara tuğra çeker.
 - Fethedilen toprakların kayıtlarını tutar.
@@ -84,6 +110,8 @@ E) Sadrazam
 ---
 Tuğra çekme ve toprak kayıtları (tapu-tahrir) **nişancının** görevleridir. Defterdar maliye işlerine, kazasker yargı ve eğitime bakar. Reisülküttap kâtiplerin başıdır ve zamanla dış yazışmalardan sorumlu olmuştur; tuğra çekmek onun görevi değildir. Sadrazam ise padişahın mutlak vekilidir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Divan üyesi sorularında görev tanımındaki anahtar kelimeyi yakalayın: tuğra ve tahrir = nişancı, maliye = defterdar, yargı ve eğitim = kazasker, fetva = şeyhülislam.
 
 ## 4. Taşra Teşkilatı
 
@@ -119,6 +147,8 @@ Kadıların tuttuğu kayıtlara **şer'iye sicilleri** (kadı sicilleri) denir; 
 
 Kadının askerî bir yetkisi yoktu; ordu komutanlığı yapmaz, sancakbeyinin emrinde de bulunmazdı. Kadı doğrudan merkeze bağlıydı. Bu düzen, taşrada **askerî-idari güç (sancakbeyi)** ile **yargı gücünü (kadı)** birbirinden ayırarak yetkilerin tek elde toplanmasını önlüyordu. Bu nokta yorum sorularında "güçler ayrılığının erken bir görünümü" olarak karşınıza çıkabilir.
 
+**Sınav ipucu:** Eyalet türü sorularında "vergi yıllık toplanıyor, tımar yok" bilgisi salyaneliyi, "yerel hanedan, asker desteği" bilgisi özel yönetimli eyaleti gösterir.
+
 ## 5. Hukuk Düzeni
 
 Osmanlı hukuku iki ana kaynağa dayanırdı:
@@ -129,6 +159,8 @@ Osmanlı hukuku iki ana kaynağa dayanırdı:
 Önemli kanunnameler arasında Fatih döneminde hazırlanan **Kanunname-i Âl-i Osman** (teşkilat kanunnamesi) ve Kanuni döneminde yapılan kapsamlı düzenlemeler sayılır. Kanuni'nin "Kanuni" lakabını almasının nedeni, şeyhülislam **Ebussuud Efendi** ile birlikte şer'i ve örfi hukuku uyumlu hâle getiren pek çok kanunname çıkarmasıdır. Her sancağın vergi ve toprak düzenini gösteren **sancak kanunnameleri** de vardı; bunlar fethedilen bölgelerin eski uygulamalarını dikkate alırdı.
 
 Hukukun bir başka önemli özelliği, gayrimüslimlerin kendi aralarındaki evlilik, boşanma, miras gibi kişisel hukuk işlerinde **kendi dinî hukuklarına** göre yargılanabilmesidir. Bu, aşağıda göreceğimiz millet sisteminin hukuki yönüdür.
+
+**Sınav ipucu:** Şer'i ve örfi hukuk ayrımında kaynağa bakın: dinî kaynaklara dayanan kurallar şer'i, padişah iradesi ve gelenekten doğanlar örfidir.
 
 ## 6. Ordu Teşkilatı
 
@@ -170,7 +202,7 @@ Kapıkulu askerleri, padişaha bağlı, sürekli ve **maaşlı** askerlerdi. Ü�
 
 Osmanlı'nın ilk tersanesi **Gelibolu**'da kurulmuştur. İstanbul'un fethinden sonra **Haliç**'teki **Tersane-i Amire** en büyük gemi yapım merkezi oldu; İzmit, Sinop ve Süveyş gibi başka tersaneler de vardı. Donanmada görev yapan askerlere **levent** denirdi. Kanuni döneminde Barbaros'un kaptan-ı derya olmasıyla Osmanlı donanması Akdeniz'in en güçlü donanmalarından biri hâline geldi.
 
-:::ornek Örnek 2 — Sınıflandırma
+:::ornek Örnek 3 — Sınıflandırma
 I. Yeniçeriler
 II. Tımarlı sipahiler
 III. Cebeciler
@@ -187,6 +219,8 @@ E) I, II, III ve V
 ---
 Yeniçeriler, cebeciler ve lağımcılar merkezde bulunan, maaşlı ve devşirme kökenli **Kapıkulu** askerleridir. Tımarlı sipahiler ve akıncılar ise **eyalet askerleridir**; maaş almazlar, tımarlı sipahi dirlik geliriyle, akıncı ise ganimet ve vergi muafiyetiyle geçinirdi. II ya da IV'ü içeren A, B, D ve E seçenekleri bu nedenle yanlıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Ordu sorularında "maaşlı, merkezde, devşirme kökenli" ifadeleri Kapıkulunu; "dirlik geliriyle beslenen, taşrada" ifadeleri eyalet askerini gösterir.
 
 ## 7. Toprak Düzeni ve Tımar Sistemi
 
@@ -237,6 +271,20 @@ Tımar sistemi, Selçuklulardaki **ikta** sisteminin Osmanlı'da geliştirilmiş
 :::dikkat Sık yapılan hata
 Tımar sistemiyle **devşirme sistemini** karıştırmayın. Devşirme, Kapıkulu ocaklarının ve Enderun'un kaynağıdır; tımar ise eyalet askerlerinin (tımarlı sipahilerin) dayanağıdır. "Tımar sisteminin yararları arasında hangisi yoktur?" sorusunda "merkez ordusunun güçlenmesi", "devşirme sisteminin işlemesi" gibi seçenekler çeldiricidir. Ayrıca tımarlı sipahi toprağın **sahibi** değildir; toprak satılamaz ve miras olarak bölünemez.
 :::
+
+:::ornek Örnek 4 — Tablo yorumu / işlem
+Dirlik türlerine ilişkin tablodaki gelir sınırları esas alındığında, yıllık vergi geliri **15.000 akçe** olan bir dirlik ile **150.000 akçe** olan bir dirlik sırasıyla hangi türe girer?
+
+A) Tımar – Has
+B) Zeamet – Has
+C) Tımar – Zeamet
+D) Has – Tımar
+E) Zeamet – Tımar
+---
+Tımar 3.000–20.000 akçe, zeamet 20.000–100.000 akçe, has ise 100.000 akçenin üzerindeki dirliklerdir. 15.000 akçe tımar aralığında, 150.000 akçe has aralığındadır. B'de 15.000 akçe zeamet sayılmış, C'de 150.000 akçe zeamet sınırında bırakılmıştır; D ve E sıralamayı tersine çevirir. Bu tür sorularda önce iki sınırı (20.000 ve 100.000) belirleyip verilen değerleri bu sınırlarla karşılaştırmak yeterlidir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Tımarın yararları sorularında "merkez ordusunun güçlenmesi" ya da "toprağın sipahiye mülk olarak verilmesi" seçenekleri çeldiricidir; sistemin özü, mülkiyetin devlette kalmasıdır.
 
 ## 8. Ekonomik Yapı
 
@@ -305,7 +353,7 @@ Devletin hazinesi ikiye ayrılırdı: Devletin genel gelir ve giderlerinin yöne
 
 Paranın içindeki değerli maden oranının düşürülmesine **tağşiş** denir. Tağşiş kısa vadede hazineye gelir sağlasa da paranın değerini düşürmüş, fiyatları artırmış ve maaşlı askerlerin isyanlarına neden olmuştur.
 
-:::ornek Örnek 3 — Neden-sonuç
+:::ornek Örnek 5 — Neden-sonuç
 Osmanlı Devleti'nde esnafın üretimi loncalar aracılığıyla düzenlenmiş, fiyatlar narh ile belirlenmiş, dükkân açma hakkı gedik ile sınırlandırılmıştır.
 
 Bu uygulamaların **temel amacı** aşağıdakilerden hangisidir?
@@ -318,6 +366,8 @@ E) Fabrika üretimine geçişi hızlandırmak
 ---
 Narh fiyatları denetler, lonca kaliteyi ve üretim miktarını düzenler, gedik ise aşırı rekabeti önler. Bu üç uygulama birlikte, Osmanlı iktisat zihniyetinin **iaşe ve gelenekçilik** ilkeleri doğrultusunda iç piyasada istikrarı ve tüketicinin korunmasını amaçlar. A yanlıştır; Osmanlı ihracattan çok iç piyasanın bolluğunu önemsemiştir. C ve E, bu uygulamaların sonuçlarına aykırıdır: Lonca sistemi sermaye birikimini ve fabrikalaşmayı sınırlamıştır. D de yanlıştır; yabancı tüccarlar kapitülasyonlarla ticaret yapabiliyordu. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Lonca, narh ve gedik birlikte sorulduğunda doğru cevap çoğunlukla iç piyasada istikrar, tüketicinin korunması ve aşırı rekabetin önlenmesi yönündedir.
 
 ## 9. Toplum Yapısı
 
@@ -347,7 +397,7 @@ Millet sistemi, farklı inançtaki toplulukların yüzyıllarca bir arada yaşam
 
 Osmanlı'da eğitim, sağlık, sosyal yardım ve bayındırlık hizmetlerinin büyük bölümü **vakıflar** aracılığıyla yürütülürdü. Cami merkezli olarak inşa edilen ve medrese, imaret (aşevi), darüşşifa (hastane), kütüphane, hamam, çarşı gibi yapılardan oluşan yapı topluluğuna **külliye** denir. Külliyeler çevresinde yeni mahalleler gelişmiş, şehirleşme bu yolla yönlendirilmiştir. Vakıf sistemi, devletin hazinesine yük olmadan pek çok kamu hizmetinin sürdürülmesini sağlamıştır.
 
-:::ornek Örnek 4 — Yorum
+:::ornek Örnek 6 — Yorum
 Osmanlı Devleti'nde devşirme yoluyla toplanan bir çocuğun Enderun'da yetişip sadrazamlığa kadar yükselebilmesi, ilmiye sınıfına ise farklı kesimlerden gelen kişilerin medrese eğitimiyle katılabilmesi mümkündü.
 
 Bu durum aşağıdakilerden hangisinin göstergesidir?
@@ -360,6 +410,22 @@ E) Millet sisteminin yönetimde belirleyici olduğunun
 ---
 Metinde yönetici sınıfa girişin **eğitim ve yetenekle** mümkün olduğu anlatılmaktadır; bu, liyakat ilkesini gösterir. A tam tersidir; Osmanlı'da doğuştan soyluluk yoktu. B yanlıştır; devşirmeler Hristiyan ailelerden alınmıştır. D yanlıştır; reaya vergi veren kesimdir. E ise metinle ilgisizdir; millet sistemi gayrimüslimlerin dinî örgütlenmesiyle ilgilidir. **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 7 — Vaka / senaryo
+XVI. yüzyılda İstanbul'da yaşayan Ermeni bir ailede, ölen babanın mirasının çocuklar arasında paylaştırılması, ailenin bağlı olduğu patrikhanenin dinî kurallarına göre yapılmış; aile, devlete karşı yükümlülüklerini de cemaatin dinî önderi aracılığıyla yerine getirmiştir.
+
+Bu durum, Osmanlı Devleti'ndeki hangi uygulamanın bir örneğidir?
+
+A) Tımar sistemi
+B) İltizam sistemi
+C) Devşirme sistemi
+D) Millet sistemi
+E) Müsadere uygulaması
+---
+Gayrimüslim toplulukların miras, evlilik gibi kişisel hukuk işlerinde kendi dinî hukuklarını uygulayabilmesi ve devletle dinî liderleri aracılığıyla ilişki kurması **millet sistemi**nin temel özelliğidir. Tımar (A) toprak ve askerlik düzenidir; iltizam (B) vergi toplama hakkının kiraya verilmesidir; devşirme (C) asker ve yönetici yetiştirme yöntemidir; müsadere (E) devlet görevlilerinin mallarına el konulmasıdır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Osmanlı toplum yapısı sorularında "doğuştan soyluluk" ya da "kast sistemi" ifadeleri yanlıştır; ayrım yöneten-yönetilen (askerî-reaya) ve din (millet) temelindedir.
 
 ## 10. Eğitim Kurumları
 
@@ -376,6 +442,8 @@ Metinde yönetici sınıfa girişin **eğitim ve yetenekle** mümkün olduğu an
 İlk Osmanlı medresesi **Orhan Bey** döneminde **İznik**'te açılmıştır. Fatih döneminde İstanbul'da kurulan **Sahn-ı Seman** medreseleri, Osmanlı'nın en yüksek düzeydeki eğitim kurumu oldu. Kanuni döneminde ise **Süleymaniye Külliyesi** bünyesindeki medreseler (tıp medresesi ve darülhadis dahil) eğitimin zirvesini temsil etti. Medreselerde öğretmene **müderris**, öğrenciye **talebe** (suhte, danişment) denirdi.
 
 Medreseler XVI. yüzyılın sonlarından itibaren bozulmaya başlamıştır. Bunun nedenleri arasında **akli bilimlerin** (matematik, astronomi, felsefe) programdan giderek dışlanması, müderrisliğe liyakat yerine kayırmayla atama yapılması ve medrese sayısının ihtiyacın üzerine çıkarak işsiz öğrenci kitlesinin oluşması sayılır. İşsiz kalan medrese öğrencilerinin (suhteler) XVI. ve XVII. yüzyıl Anadolu isyanlarına katıldığı bilinmektedir.
+
+**Sınav ipucu:** Enderun ile medrese karşılaştırılırsa Enderun'un devlet adamı, medresenin ise ilmiye mensubu (kadı, müderris, müftü) yetiştirdiğini hatırlayın.
 
 ## 11. Bilim ve Düşünce
 
@@ -399,6 +467,8 @@ Osmanlı bilim hayatı, Türk-İslam bilim geleneğinin devamı niteliğindedir.
 :::bilgi Biliyor muydunuz?
 Takiyüddin'in rasathanesinin yıktırılması, sınavlarda zaman zaman "Osmanlı'da bilimsel gelişmenin önündeki engeller" bağlamında yorumlanır. Kaynaklarda bu olayın gerekçeleri arasında dönemin bazı din adamlarının itirazları, salgın ve yenilgilerin rasathaneye bağlanması gibi farklı açıklamalar yer alır. Bu konuda tek bir nedeni kesin olarak öne sürmek yerine "farklı gerekçeler" ifadesini akılda tutmak daha doğrudur.
 :::
+
+**Sınav ipucu:** Bilim insanı – eser eşleştirmeleri bu bölümün en sık soru tipidir; Kâtip Çelebi'nin eserlerini (Cihannüma, Keşfü'z-Zünun) ayrıca not edin.
 
 ## 12. Sanat, Mimari ve Edebiyat
 
@@ -434,7 +504,7 @@ Osmanlı edebiyatı üç kol hâlinde gelişmiştir:
 
 Müzikte **Türk sanat (klasik) müziği**, halk müziği, tekke müziği ve askerî müzik olan **mehter** öne çıkar. Klasik Türk müziğinin en önemli bestecileri arasında XVII. yüzyılda **Itri**, XIX. yüzyılda **Dede Efendi** sayılır.
 
-:::ornek Örnek 5 — Eşleştirme
+:::ornek Örnek 8 — Eşleştirme
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Kâtip Çelebi — Cihannüma
@@ -446,7 +516,7 @@ E) Takiyüddin — Keşfü'z-Zünun
 *Keşfü'z-Zünun*, Kâtip Çelebi'nin İslam dünyasındaki kitapları ve yazarlarını tanıtan bibliyografya eseridir. Takiyüddin ise III. Murat döneminde **İstanbul Rasathanesi**'ni kuran astronomdur. Diğer eşleştirmeler doğrudur. Bu tür sorularda Kâtip Çelebi'nin birden fazla eseri olduğunu (Cihannüma, Keşfü'z-Zünun, Düsturü'l-Amel) hatırlamak çeldiricileri ayıklamayı kolaylaştırır. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 6 — Öncül değerlendirme
+:::ornek Örnek 9 — Öncül değerlendirme
 Osmanlı Devleti'ndeki eyalet yönetimiyle ilgili
 I. Mısır ve Bağdat gibi eyaletlerde tımar sistemi uygulanmamıştır.
 II. Kırım Hanlığı, kendi hanı tarafından yönetilmiş ve Osmanlı'ya bağlılığını askerî destekle göstermiştir.
@@ -461,6 +531,8 @@ E) I, II ve III
 ---
 I doğrudur: Mısır ve Bağdat **salyaneli** eyaletlerdir; vergiler yıllık toplanır. II doğrudur: Kırım Hanlığı **özel yönetimli** eyaletlere örnektir; han yerel hanedandan gelir, Osmanlı seferlerine asker gönderirdi. III yanlıştır, çünkü tımar sistemi yalnızca salyanesiz (tımarlı) eyaletlerde uygulanırdı. Osmanlı'nın farklı bölgelere farklı yönetim modelleri uygulaması, yerel koşullara göre esnek bir yönetim anlayışının göstergesidir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Mimari sorularında Mimar Sinan'ın eserlerini dönemlerine göre (çıraklık: Şehzade, kalfalık: Süleymaniye, ustalık: Selimiye) ayırmak sık sorulan bir ayrımdır.
 
 ## 13. Özet Tablo
 
@@ -490,6 +562,8 @@ I doğrudur: Mısır ve Bağdat **salyaneli** eyaletlerdir; vergiler yıllık to
 **Adalet dairesi:** adalet → refah → vergi → ordu → devlet. Osmanlı kurumlarının çoğu bu zincirin bir halkasını korumak için vardır: **kadı** adaleti, **tımar** ordu ve üretimi, **lonca ve narh** refahı ve istikrarı, **vakıf** sosyal hizmeti sağlar. Bir kurumun "amacı" sorulduğunda onu bu zincirde nereye koyduğunuzu düşünün.
 :::
 
+**Sınav ipucu:** Özet tablodaki kavram çiftleri (tımar-ikta, iltizam-malikâne, şer'i-örfi) "hangisi yanlış eşleştirilmiştir?" sorularının ana kaynağıdır.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -500,7 +574,7 @@ I doğrudur: Mısır ve Bağdat **salyaneli** eyaletlerdir; vergiler yıllık to
 4. **Yorum ve çıkarım:** Bir uygulama verilir, hangi ilkenin göstergesi olduğu sorulur: Devşirmenin sadrazam olması = liyakat; farklı eyalet modelleri = esnek ve gerçekçi yönetim; millet sistemi = hoşgörü ve dinî özerklik; kadı-sancakbeyi ayrımı = yetkilerin dağıtılması.
 5. **Bilim-sanat eşleştirme:** Kişi–eser, sanatçı–alan eşleştirmeleri. Özellikle Kâtip Çelebi'nin eserleri, minyatürcülerin farkları ve Sinan'ın üç eseri sık sorulur.
 
-:::ornek Örnek 7 — Kavram ayırt etme
+:::ornek Örnek 10 — Kavram ayırt etme
 Osmanlı Devleti'nde
 - vergi toplama hakkının açık artırmayla belirli süre için kiraya verilmesine **(I)**,
 - devlet görevlilerinin mallarına ölümlerinden ya da görevden alınmalarından sonra el konulmasına **(II)**,
@@ -523,6 +597,8 @@ Vergi toplama hakkının açık artırmayla **belirli bir süre** için verilmes
 - Konuyu **"devlet – ordu – toprak – ekonomi – toplum – kültür"** başlıklarıyla bir zihin haritasına dökün; her başlığın altına üç-dört anahtar kavram yazın.
 - Kavramları **çiftler** hâlinde çalışın: tımar–ikta, iltizam–malikâne, şer'i–örfi, Birun–Enderun, öşür–haraç, çift resmi–ispenç, salyaneli–salyanesiz. Sınavlar çoğunlukla bu çiftlerdeki farkları sorar.
 - Bu konunun kavramları, XVII–XIX. yüzyıl konularında "bozulma" ve "ıslahat" sorularının temelini oluşturur: Tımarın bozulması, iltizamın yaygınlaşması, yeniçerinin bozulması, medresenin gerilemesi. Burada kurumun **sağlıklı işleyişini** iyi öğrenirseniz, sonraki dönemlerdeki bozulmayı anlamak çok kolaylaşır.
+
+**Sınav ipucu:** Kavram tanımı verilen boşluk doldurma sorularında süre ölçütüne dikkat edin: belirli süre = iltizam, ömür boyu = malikâne.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Tarih Dersi Öğretim Programı'nın Osmanlı devlet teşkilatı, toplum, ekonomi ve kültür ile ilgili kazanımları ve KPSS Genel Kültür–Tarih kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler (Osmanlı kurumları ve iktisat tarihi çalışmaları) doğrultusunda özgün olarak hazırlanmıştır. Dirlik gelir sınırları, vergi oranları ve bazı kurumların kuruluş tarihleri dönemlere ve kaynaklara göre farklılık gösterebilir.

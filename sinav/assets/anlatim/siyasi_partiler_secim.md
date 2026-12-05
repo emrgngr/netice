@@ -58,6 +58,8 @@ E) Ara seçimi
 Seçilmiş bir kişinin görev süresi bitmeden seçmen oyuyla görevden alınabilmesi **geri çağırma (recall)** kurumudur. Halk girişimi bir metin önerme hakkıdır; halk vetosu kabul edilmiş bir kanunun halk oyuyla reddedilmesidir; zorunlu referandum bir metnin onaya sunulmasıdır. Ara seçimi ise boşalan üyelikleri doldurmak için yapılır ve bir görevliyi görevden almaz. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Yarı doğrudan demokrasi araçlarını (halkoylaması, halk girişimi, halk vetosu, geri çağırma) tanımlarıyla eşleştirin; Türk anayasal düzeninde bunlardan yalnızca anayasa değişikliklerinde halkoylaması bulunduğunu unutmayın.
+
 ## 2. Siyasi Haklar ve Seçme-Seçilme Hakkı (m. 67)
 
 1982 Anayasası, siyasi hakları ikinci kısmın dördüncü bölümünde "Siyasi Haklar ve Ödevler" başlığıyla düzenler. Bu bölümün başında yer alan 67. madde, demokratik katılımın anayasal temelidir.
@@ -113,6 +115,8 @@ Yurt dışında bulunan Türk vatandaşlarının oy kullanma usulü kanunla düz
 "Tutuklular oy kullanamaz" ifadesi **yanlıştır**. Anayasa yalnızca **hükümlüleri** (ve onların da taksirli suçtan hükümlü olmayanlarını) oy kullanamayanlar arasında sayar. Tutuklu, hakkında henüz kesin hüküm bulunmayan kişidir ve masumiyet karinesinden yararlanır. Benzer şekilde "askerler oy kullanamaz" genellemesi de hatalıdır: Yasak, **silah altındaki er ve erbaşlar** ile **askerî öğrenciler** içindir.
 :::
 
+**Sınav ipucu:** Seçim ilkelerini (serbest, eşit, gizli, tek dereceli, genel oy, açık sayım ve döküm) ve seçim kanunlarındaki değişikliklerin yürürlüğe girdiği tarihten itibaren bir yıl içinde yapılacak seçimlerde uygulanmayacağı kuralını madde 67 ile birlikte öğrenin.
+
 ## 3. Seçim Sistemleri
 
 Seçim sistemi, seçmenlerin oylarının meclisteki sandalyelere nasıl dönüştürüleceğini belirleyen kurallar bütünüdür. Anayasa seçim sistemini belirlemez; seçim sistemi **kanunla** düzenlenir. Bu nedenle sistemler, Anayasa değiştirilmeden de değiştirilebilir.
@@ -158,6 +162,8 @@ E) X: 1, Y: 2, Z: 1
 Her partinin oyu 1, 2, 3'e bölünür: X için 50.000 – 25.000 – 16.667; Y için 30.000 – 15.000 – 10.000; Z için 15.000 – 7.500. En büyük dört bölüm sırasıyla **50.000 (X), 30.000 (Y), 25.000 (X), 16.667 (X)** olur. Beşinci sıradaki 15.000 değerine Y ve Z eşit olarak sahiptir, ama dört sandalye zaten dağıtılmıştır. Sonuç: **X 3, Y 1, Z 0.** Bu örnek, D'Hondt yönteminin büyük partileri görece avantajlı kıldığını da gösterir: X oyların yaklaşık %53'ünü almış, sandalyelerin %75'ini kazanmıştır. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** D'Hondt sorularında her partinin oyunu 1, 2, 3 ... diye bölün, çıkan bütün sayıları büyükten küçüğe sıralayın ve sandalye sayısı kadar en büyük değeri seçin; barajı geçemeyen partileri hesaba katmamayı unutmayın.
+
 ## 4. Yüksek Seçim Kurulu ve Seçim Kurulları
 
 ### Seçimlerin yargı yönetim ve denetimi altında yapılması
@@ -199,6 +205,8 @@ E) Anayasa değişikliklerine ilişkin halkoylamasının genel yönetim ve denet
 Anayasanın 79. maddesine göre **YSK'nın kararları aleyhine hiçbir mercie başvurulamaz.** Bu nedenle Anayasa Mahkemesine itiraz yolu yoktur. Diğer ifadeler YSK'nın yapısını ve görevlerini doğru biçimde yansıtır. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** YSK kararları aleyhine hiçbir mercie başvurulamaz (m. 79); YSK'nın yedi asıl ve dört yedek üyesinin Yargıtay ve Danıştay genel kurullarınca seçildiğini ve seçim kurullarının il, ilçe ve sandık kurulu biçiminde kademelendiğini bilin.
+
 ## 5. Seçim Türleri ve Takvimi
 
 ### Milletvekili genel seçimleri ve Cumhurbaşkanlığı seçimi
@@ -218,6 +226,20 @@ Mahallî idarelerin (il özel idaresi, belediye ve köy) karar organlarının se
 ### Siyasi partilerin seçimlere katılma şartları
 
 Bir partinin milletvekili seçimlerine katılabilmesi için yalnızca kurulmuş olması yetmez; kanunda belirtilen teşkilatlanma şartlarını taşıması (illerin en az yarısında teşkilat kurmuş olması ve büyük kongresini seçimden belirli bir süre önce yapmış olması) ya da TBMM'de grubunun bulunması gerekir. Bu şartlar kanunla düzenlendiği için değişebilir.
+
+:::ornek Örnek 4 — Cumhurbaşkanı adaylığı (olumsuz kök)
+Anayasanın 101. maddesine göre aşağıdakilerden hangisi Cumhurbaşkanı adayı **gösteremez**?
+
+A) Son milletvekili genel seçimlerinde geçerli oyların yüzde üçünü almış ve TBMM'de grubu bulunmayan bir siyasi parti
+B) TBMM'de grubu bulunan bir siyasi parti
+C) Son milletvekili genel seçimlerinde birlikte geçerli oyların yüzde beşinden fazlasını almış iki siyasi parti
+D) En az yüz bin seçmen
+E) Son milletvekili genel seçimlerinde tek başına geçerli oyların yüzde yedisini almış bir siyasi parti
+---
+m. 101'e göre aday gösterebilecekler üç gruptur: **siyasi parti grupları** (B), son milletvekili genel seçimlerinde **tek başına veya birlikte** geçerli oyların **yüzde beşinden fazlasını** almış partiler (C ve E) ve **en az yüz bin seçmen** (D). A'daki parti ne grup sahibidir ne de yüzde beş eşiğini aşmıştır; tek başına aday gösteremez. Ancak başka partilerle birlikte yüzde beşi aşarsa ortak aday gösterebilir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Seçim takviminde "geriye bırakma yalnızca savaş sebebiyle ve bir yıl süreyle" ve "ara seçimi genel seçimden 30 ay geçmeden ve genel seçime bir yıl kala yapılamaz" kuralları sıkça sorulur; Cumhurbaşkanı adayı gösterebileceklerin üç grubunu ayrı ayrı ezberleyin.
 
 ## 6. Halkoylaması (Referandum)
 
@@ -250,6 +272,20 @@ Bu tablodan çıkan sınav bilgileri: Türkiye'de **yedi** halkoylaması yapılm
 :::dikkat Sık yapılan hata
 "Türkiye'de kanunlar da halkoyuna sunulabilir" ifadesi **yanlıştır**. 1982 Anayasası'na göre halkoylaması yalnızca **anayasa değişikliklerine** ilişkin kanunlar için söz konusudur. Ayrıca halkoylamasında kabul için **"kayıtlı seçmenlerin"** değil, **"kullanılan geçerli oyların"** yarısından fazlası gerekir. Halkoylamasını yöneten kurum Anayasa Mahkemesi değil **YSK**'dır.
 :::
+
+:::ornek Örnek 5 — Tablo yorumu
+Yukarıdaki "Türkiye'de yapılan halkoylamaları" tablosu dikkate alındığında aşağıdakilerden hangisi **söylenemez**?
+
+A) Yeni bir anayasanın kabulü için iki kez halkoylamasına gidilmiştir.
+B) Halkoylamasında reddedilen tek değişiklik 1988 yılındadır.
+C) 2000 yılından sonra yapılan halkoylamalarının tamamı kabulle sonuçlanmıştır.
+D) Cumhurbaşkanlığı Hükümet Sistemi'ne geçiş halkoylamasıyla kabul edilmiştir.
+E) Yapılan halkoylamalarının çoğunluğu yeni anayasa kabulüne ilişkindir.
+---
+Tabloda yedi halkoylaması vardır; bunlardan yalnızca ikisi (1961 ve 1982) **yeni anayasa** kabulüne, kalan beşi ise **anayasa değişikliğine** ilişkindir. Bu nedenle E'deki "çoğunluğu" yargısı tabloyla çelişir. A (1961 ve 1982), B (1988 ret), C (2007, 2010 ve 2017 kabul) ve D (2017) tablodan doğrudan çıkarılabilir. Tablo yorumu sorularında her seçeneği tablodaki satırlarla tek tek karşılaştırmak, bilgi hatırlamaya dayalı yanılgıları önler. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Halkoylamasında kabul için kullanılan geçerli oyların yarısından fazlası gerekir, katılım yeter sayısı aranmaz; yönetim ve denetim YSK'ya aittir. Kanunların halkoyuna sunulabileceğini söyleyen seçenekler yanlıştır.
 
 ## 7. Siyasi Partiler (m. 68–69)
 
@@ -307,7 +343,7 @@ Aşağıdaki kişiler siyasi partilere **üye olamaz**:
 - Siyasi partilerin **mal edinimleri ile gelir ve giderlerinin kanuna uygunluğunu** **Anayasa Mahkemesi** denetler; Mahkeme bu denetimde **Sayıştay**'dan yardım alır. AYM'nin bu denetim sonucunda verdiği kararlar **kesindir** (m. 69).
 - Siyasi partiler **yabancı devletlerden, uluslararası kuruluşlardan ve Türk uyruğunda olmayan gerçek ve tüzel kişilerden** maddi yardım alamaz; alırsa **temelli kapatılır.**
 
-:::ornek Örnek 4 — Üyelik yasakları
+:::ornek Örnek 6 — Üyelik yasakları
 Aşağıdakilerden hangisi 1982 Anayasası'na göre siyasi partilere **üye olabilir**?
 
 A) Danıştay üyesi
@@ -318,6 +354,8 @@ E) Astsubay
 ---
 Anayasa, kamu kurumlarında **işçi niteliğinde** çalışanlara üyelik yasağı getirmemiştir. Danıştay üyesi yüksek yargı mensubu, cumhuriyet savcısı yargı mensubu, astsubay Silahlı Kuvvetler mensubu, lise öğrencisi ise yükseköğretim öncesi öğrenci olduğu için üye olamaz. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Parti üyeliği yasaklarında hâkimler ve savcılar, yüksek yargı organları mensupları, kamu kurum ve kuruluşlarının memur statüsündeki görevlileri, Silahlı Kuvvetler mensupları ve yükseköğretim öncesi öğrenciler sorulur; kamuda işçi statüsünde çalışanlar için yasak yoktur.
 
 ## 8. Siyasi Partilerin Kapatılması
 
@@ -354,7 +392,7 @@ AYM, dava konusu eylemlerin ağırlığına göre, **kapatma yerine** partinin *
 
 Türkiye'de Anayasa Mahkemesi, 1961'den bu yana çok sayıda siyasi partiyi kapatmıştır; Refah Partisi (1998) ve Fazilet Partisi (2001) en çok bilinen örneklerdendir. Parti kapatma uygulamaları, Avrupa İnsan Hakları Mahkemesi önüne de taşınmış ve örgütlenme özgürlüğü bakımından tartışılmıştır.
 
-:::ornek Örnek 5 — Kapatma süreci
+:::ornek Örnek 7 — Kapatma süreci
 Siyasi partilerin kapatılmasıyla ilgili aşağıdaki ifadelerden hangisi **doğrudur**?
 
 A) Kapatma davası İçişleri Bakanlığı tarafından açılır.
@@ -369,6 +407,8 @@ E) Kapatılmaya sebep olan milletvekillerinin üyeliği kendiliğinden düşer.
 ### Parti içi demokrasi ve grup
 
 Siyasi partilerin faaliyetleri, parti içi düzenlemeleri ve çalışmaları **demokrasi ilkelerine uygun olur** (m. 69). Partilerin aday belirleme yöntemleri (önseçim, aday yoklaması, merkez yoklaması) kanunla ve parti tüzükleriyle düzenlenir. TBMM'de bir partinin **grup** kurabilmesi için en az **20 milletvekiline** sahip olması gerekir; grup, partinin Meclis çalışmalarında daha etkili olmasını sağlar (ör. AYM'de iptal davası açabilme yetkisi en fazla üyeye sahip iki parti grubuna tanınmıştır).
+
+**Sınav ipucu:** Parti kapatma davasını Yargıtay Cumhuriyet Başsavcısının açtığını, Anayasa Mahkemesinin üye tamsayısının üçte iki çoğunluğuyla karar verdiğini ve kapatma yerine Devlet yardımından yoksun bırakma kararı verilebildiğini bir arada hatırlayın.
 
 ## 9. Türkiye'de Çok Partili Hayatın Gelişimi
 
@@ -386,7 +426,7 @@ Siyasi partilerin faaliyetleri, parti içi düzenlemeleri ve çalışmaları **d
 
 Bu süreç, Türkiye'de demokrasinin **yukarıdan aşağıya** başlayan denemelerle şekillendiğini, 1946–1950 döneminin ise seçim güvencelerinin (gizli oy, açık sayım, yargı gözetimi) kurumsallaştığı dönüm noktası olduğunu gösterir.
 
-:::ornek Örnek 6 — Tarihsel gelişim
+:::ornek Örnek 8 — Tarihsel gelişim
 1946 ve 1950 genel seçimleri karşılaştırıldığında, 1950 seçimlerinde aşağıdaki ilkelerden hangisinin uygulamaya girmesi seçim güvenliği açısından en belirleyici değişiklik olmuştur?
 
 A) Genel oy
@@ -397,6 +437,8 @@ E) Seçmen yaşının 18'e indirilmesi
 ---
 1946 seçimleri **açık oy, gizli tasnif** esasıyla yapılmış ve seçmenin iradesinin güvencesi konusunda ağır eleştiriler almıştır. 1950'de yürürlüğe giren seçim kanunu **gizli oy, açık sayım ve döküm** ile **yargı gözetimini** getirmiştir. Kadınların milletvekili seçme hakkı 1934'te tanınmıştı; seçmen yaşının 18 olması ise çok daha sonra, 1995'te gerçekleşmiştir. Genel oy ve tek dereceli seçim 1950'nin ayırt edici yeniliği değildir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Çok partili hayatın gelişiminde tarih–olay eşleştirmesi sorulur: 1946 seçimleri (açık oy, gizli tasnif) ve 1950 seçimleri (gizli oy, açık tasnif) arasındaki farkı mutlaka bilin.
 
 ## 10. Demokrasiyi Güçlendiren Diğer Katılım Yolları
 
@@ -409,6 +451,8 @@ Seçimler, demokratik katılımın en önemli ama tek aracı değildir. Anayasa,
 - **Bireysel başvuru** (m. 148), hakları ihlal edilen kişilerin Anayasa Mahkemesine başvurmasını sağlar.
 
 Demokrasinin sağlıklı işlemesi için **siyasal kültür** de önemlidir: farklı görüşlere hoşgörü, uzlaşma kültürü, seçim sonuçlarına saygı ve aktif yurttaşlık bilinci, kurumların kâğıt üzerinde kalmamasının güvencesidir.
+
+**Sınav ipucu:** Dilekçe hakkının vatandaşlara ve karşılıklılık esasıyla yabancılara, bilgi edinme ve kamu denetçisine başvurma hakkının ise herkese tanındığını ayırt edin; bu ayrım "kime tanınmıştır" sorularında belirleyicidir.
 
 ## 11. Özet Tablo
 
@@ -431,6 +475,8 @@ Demokrasinin sağlıklı işlemesi için **siyasal kültür** de önemlidir: far
 "**Oy gizli, sayım açık; tutuklu oy verir, taksirli hükümlü oy verir.**" "**YSK: 6 Yargıtay + 5 Danıştay = 7 asıl + 4 yedek; kararına itiraz yok.**" "**Partiyi Başsavcı dava eder, AYM üçte ikiyle kapatır; kapatılan parti adını değiştirip geri dönemez, sebep olanlar beş yıl kurucu-yönetici olamaz.**" "**Yedi referandum, tek ret: 1988.**"
 :::
 
+**Sınav ipucu:** Özet tablodaki sayıları (yüzde beş, yüz bin seçmen, 360, 400, bir yıl, 30 ay) bir kartta toplayın; seçim ve parti sorularındaki çeldiriciler çoğunlukla bu sayıların değiştirilmesiyle kurulur.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -448,7 +494,7 @@ Demokrasinin sağlıklı işlemesi için **siyasal kültür** de önemlidir: far
 - "Anayasada mı, kanunda mı?" ayrımını yapın: Seçim ilkeleri, YSK'nın yapısı, parti kapatma esasları Anayasada; seçim barajı, ittifak, kurucu sayısı, Hazine yardımı oranı kanundadır. Kanundaki bilgilerin değişebileceğini unutmayın.
 - Bu konu, **Yasama** (seçimlerin yenilenmesi, ara seçim), **Yürütme** (Cumhurbaşkanlığı seçimi), **Yargı** (Anayasa Mahkemesi) ve **Temel hak ve ödevler** konularıyla iç içedir; birlikte tekrar edin.
 
-:::ornek Örnek 7 — Öncüllü soru
+:::ornek Örnek 9 — Öncüllü soru
 I. Seçim kanunlarında yapılan değişiklikler, yürürlüğe girdiği tarihten itibaren bir yıl içinde yapılacak seçimlerde uygulanmaz.
 II. Siyasi partiler, İçişleri Bakanlığının izniyle kurulur.
 III. Siyasi partilerin mali denetimini Anayasa Mahkemesi yapar.
@@ -465,7 +511,7 @@ E) II, III ve IV
 I. ifade m. 67'deki bir yıl kuralıdır ve doğrudur. III. ifade m. 69'a göre doğrudur; AYM bu denetimi Sayıştay'ın yardımıyla yapar. II. ifade yanlıştır; partiler **önceden izin almadan** kurulur, İçişleri Bakanlığına yalnızca **bildirim** yapılır. IV. ifade de yanlıştır; yasak **yükseköğretim öncesi** öğrenciler içindir, yükseköğretim öğrencilerinin üyeliği kanunla düzenlenir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Senaryo
+:::ornek Örnek 10 — Senaryo
 Bir ilde yapılan seçimde sandık kurulu, oyların sayımını seçmenlerin ve parti temsilcilerinin bulunmadığı kapalı bir odada yapmış ve sonuçları yalnızca üst kurula bildirmiştir.
 
 Bu uygulama doğrudan hangi seçim ilkesine aykırıdır?
@@ -478,6 +524,8 @@ E) Serbest seçim
 ---
 Oyların herkesin izleyebileceği biçimde sayılması ve sonuçların tutanağa geçirilmesi **açık sayım ve döküm** ilkesinin gereğidir. Senaryoda oy verme aşamasında bir sorun yoktur; seçmenlerin oy hakkı (genel oy), oyların değeri (eşit oy), temsilcinin doğrudan seçilmesi (tek derece) ve iradenin baskısız açıklanması (serbest seçim) etkilenmemiştir. Sorun sayım aşamasındadır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Senaryolu seçim sorularında olayı önce ilgili ilkeye (gizli oy, açık sayım, eşit oy vb.) çevirin; senaryodaki ayrıntılar çoğu zaman yalnızca dikkat dağıtmak için verilmiştir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 2709 sayılı Türkiye Cumhuriyeti Anayasası'nın güncel metni (özellikle m. 67–69, 74, 77–79, 101, 116, 127, 148–149, 175), 2820 sayılı Siyasi Partiler Kanunu, 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun, 2839 sayılı Milletvekili Seçimi Kanunu ve 3376 sayılı Anayasa Değişikliklerinin Halkoyuna Sunulması Hakkında Kanun ile KPSS Genel Kültür–Vatandaşlık ve MEB Demokrasi ve İnsan Hakları öğretim programı kapsamı esas alınarak özgün olarak hazırlanmıştır. Seçim barajı, ittifak kuralları, kurucu sayısı ve Hazine yardımı oranı gibi kanunla belirlenen bilgiler kanun değişiklikleriyle değişebilir. Güncel metinler Resmî Gazete ve YSK kaynaklarından kontrol edilmelidir.

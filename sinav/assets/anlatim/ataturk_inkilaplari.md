@@ -27,6 +27,22 @@ Atatürk inkılapları **millî**dir; başka bir devletin dayatmasıyla değil, 
 
 Bu bütünlük sınavlarda sık sorulur: Örneğin Harf İnkılabı yalnızca bir eğitim yeniliği değildir; okuma-yazma oranını artırarak **halkçılığa**, Batı dünyasıyla iletişimi kolaylaştırarak **çağdaşlaşmaya**, dini dilden bağımsız bir yazı düzeni kurarak dolaylı biçimde **laikliğe** de hizmet eder. Bir inkılabın birden fazla ilkeyle ilişkili olabileceğini unutmayın.
 
+:::ornek Örnek 1 — kavram ayırt etme
+Mevcut kurumları ortadan kaldırmadan onları düzeltmeyi ve iyileştirmeyi amaçlayan düzenlemelere **ıslahat** denir.
+
+Bu tanıma göre aşağıdakilerden hangisi **ıslahat** niteliğinde bir düzenlemeye örnektir?
+
+A) Osmanlı Devleti'nde Tanzimat Fermanı'nın ilan edilmesi
+B) Halifeliğin kaldırılması
+C) Mecelle'nin yerine Türk Medeni Kanunu'nun kabul edilmesi
+D) Arap harfleri yerine yeni Türk harflerinin kabul edilmesi
+E) Tekke, zaviye ve türbelerin kapatılması
+---
+Tanzimat Fermanı, Osmanlı Devleti'nin temel yapısını ve kurumlarını koruyarak onları düzeltmeye yönelik bir düzenlemedir; bu yönüyle ıslahattır. B, C, D ve E'de ise eski kurum tamamen kaldırılmış ya da yerine yeni bir kurum konmuştur; bunlar köklü değişim niteliğindeki **inkılaplardır**. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** İnkılap, ıslahat ve ihtilal kavramlarını ayırt edin: Eski kurum kaldırılıp yerine yenisi konuyorsa inkılap, korunarak düzeltiliyorsa ıslahat, yönetim zorla ele geçiriliyorsa ihtilaldir. Bir inkılabın birden fazla ilkeyle ilişkili olabileceğini de unutmayın.
+
 ## 2. Siyasi Alanda Yapılan İnkılaplar
 
 ### Saltanatın kaldırılması (1 Kasım 1922)
@@ -94,7 +110,7 @@ Atatürk döneminde iki anayasa yürürlüğe girdi. Her ikisini karşılaştır
 
 1924 Anayasası'nda **Anayasa Mahkemesi yoktur**; anayasa yargısı Türkiye'ye 1961 Anayasası ile girmiştir. Sınavlarda 1924 Anayasası hakkında "söylenemez" türü sorularda bu bilgi çeldirici olarak kullanılır.
 
-:::ornek Örnek 1 — Neden-sonuç
+:::ornek Örnek 2 — Neden-sonuç
 Ekim 1923'te bakanlıklara yapılan seçimlerde sonuç alınamaması ve hükümetin kurulamaması üzerine anayasada değişiklik yapılmış, aynı günlerde yeni devletin yönetim biçiminin adı da konmuştur.
 
 Bu gelişmenin doğrudan sonuçları arasında aşağıdakilerden hangisi gösterilebilir?
@@ -107,6 +123,8 @@ E) Çok partili hayata geçilmesi
 ---
 Metinde anlatılan hükümet bunalımı **meclis hükümeti sisteminden** kaynaklanıyordu; çözüm, 29 Ekim 1923'te Cumhuriyetin ilanı ve **kabine sistemine geçiş** oldu. Saltanat daha önce (1922), halifelik daha sonra (1924) kaldırılmıştır; laiklik 1937'de anayasaya girmiş, çok partili hayat denemeleri 1924'te başlamıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Siyasi inkılaplarda neden-sonuç çiftlerini ezberleyin: çift davet → saltanatın kaldırılması, hükümet bunalımı → Cumhuriyet ve kabine sistemi, halifenin odak hâline gelmesi → 3 Mart 1924 kararları.
 
 ## 3. Çok Partili Hayata Geçiş Denemeleri ve İç Tepkiler
 
@@ -142,6 +160,8 @@ Aynı yılın Aralık ayında İzmir'in Menemen ilçesinde irticai bir grubun ay
 :::dikkat Sık yapılan hata
 İki muhalefet partisinin sonu farklıdır: **Terakkiperver Cumhuriyet Fırkası kapatılmıştır**, **Serbest Cumhuriyet Fırkası ise kendini feshetmiştir**. Ayrıca Ali Fethi Okyar, Terakkiperver'in değil **Serbest Cumhuriyet Fırkası**'nın kurucusudur; Terakkiperver kurucuları arasında onu gösteren seçenekler yanlıştır.
 :::
+
+**Sınav ipucu:** Muhalefet sorularında TCF'nin kapatıldığını, SCF'nin kendini feshettiğini ve Menemen'in Halkevlerine zemin hazırladığını hatırlayın; ayrıntılar "Atatürk Dönemi İç Politika" konusundadır.
 
 ## 4. Hukuk Alanında Yapılan İnkılaplar
 
@@ -179,7 +199,7 @@ Medeni Kanun kadınlara **sosyal ve hukuki haklar** verdi; **siyasi haklar** ise
 
 1933'te Aydın'ın Demircidere köyünde seçilen **Gül Esin**, Türkiye'nin ilk kadın muhtarı kabul edilir. Kadınların ilk kez oy kullandığı 1935 genel seçimlerinde TBMM'ye **18 kadın milletvekili** girdi. Türk kadınının siyasi haklarını pek çok Avrupa ülkesinden önce kazandığı, sınavlarda sıkça vurgulanan bir yorumdur.
 
-:::ornek Örnek 2 — Bilgi
+:::ornek Örnek 3 — Bilgi
 Aşağıdakilerden hangisi Türk Medeni Kanunu'nun getirdiği yeniliklerden biri **değildir**?
 
 A) Resmî nikâh zorunluluğu
@@ -190,6 +210,34 @@ E) Kadınlara milletvekili seçme ve seçilme hakkı
 ---
 Medeni Kanun (1926) kadınlara **sosyal ve hukuki** haklar tanımıştır; A, B, C ve D bu kapsamdadır. Milletvekili seçme ve seçilme hakkı ise **siyasi** bir haktır ve 1934'te anayasa değişikliğiyle verilmiştir. "Kadın hakları" başlığı altında hukuki ve siyasi hakları ayırt etmek bu soru tipinin anahtarıdır. **Doğru cevap: E.**
 :::
+
+:::ornek Örnek 4 — kavram eşleştirme
+1926'da kabul edilen kanunlarla bu kanunların hazırlanmasında örnek alınan ya da yararlanılan ülkeler aşağıda verilmiştir.
+
+I. Türk Medeni Kanunu
+
+II. Türk Ceza Kanunu
+
+III. Türk Ticaret Kanunu
+
+a. İtalya
+
+b. İsviçre
+
+c. Almanya ve İtalya
+
+Kanunlarla ülkelerin doğru eşleştirilmesi hangisidir?
+
+A) I-b, II-a, III-c
+B) I-a, II-b, III-c
+C) I-b, II-c, III-a
+D) I-c, II-a, III-b
+E) I-a, II-c, III-b
+---
+Medeni Kanun (ve Borçlar Kanunu) İsviçre'den (I-b), Ceza Kanunu İtalya'dan (II-a) alınmış; Ticaret Kanunu ise Almanya ve İtalya kanunlarından yararlanılarak hazırlanmıştır (III-c). Sınavlarda en sık yapılan hata Medeni Kanun ile Ceza Kanunu'nun kaynak ülkelerini yer değiştirmektir; B seçeneği bu hatayı içerir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kadın hakları sorularında hukuki-sosyal haklar (Medeni Kanun, 1926) ile siyasi hakları (1930–1933–1934) ayırın; kanun-ülke eşleştirmesinde İsviçre ve İtalya'yı karıştırmayın.
 
 ## 5. Eğitim ve Kültür Alanında Yapılan İnkılaplar
 
@@ -232,6 +280,22 @@ Atatürk, millî kimliğin bilimsel temellere oturması için tarih ve dil çal�
 | Üniversite Reformu | 1933 | Darülfünun yerine İstanbul Üniversitesi |
 | DTCF | 1936 | Dil, tarih, coğrafya araştırmacısı yetiştirmek |
 
+:::ornek Örnek 5 — yorum/çıkarım
+Yeni Türk harflerinin kabulünden kısa süre sonra yetişkinlere okuma-yazma öğretmek amacıyla Millet Mektepleri açılmış, Atatürk bu okulların başöğretmeni kabul edilmiştir.
+
+Bu uygulamayla ilgili aşağıdaki yargılardan hangisine **ulaşılabilir**?
+
+A) Eğitim yalnızca çocuk ve gençlere yönelik olarak planlanmıştır.
+B) Harf İnkılabı yalnızca dış ticareti kolaylaştırmak amacıyla yapılmıştır.
+C) Millet Mektepleri medreselerin yerine kurulan yükseköğretim kurumlarıdır.
+D) Yeni harflerin öğretimi özel girişimcilere bırakılmıştır.
+E) İnkılabın halka yayılması ve benimsetilmesi için yaygın eğitim yolu kullanılmıştır.
+---
+Yetişkinlere yönelik okulların açılması, yeni harflerin yalnızca okul çağındakilere değil bütün halka öğretilmek istendiğini gösterir; bu, halkçılık anlayışıyla uyumlu bir yaygın eğitim seferberliğidir. A metinle çelişir; B Harf İnkılabının çok yönlü amaçlarını tek bir amaca indirger; C yanlıştır, çünkü medreseler Tevhid-i Tedrisat ile kapatılmıştır ve Millet Mektepleri yükseköğretim kurumu değildir; D de metinle çelişir, çünkü öğretim devlet eliyle yürütülmüştür. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Eğitim-kültür sorularında kurum-yıl sıralaması sorulur: Tevhid-i Tedrisat 1924, rakamlar ve harfler 1928, Millet Mektepleri 1929, TTK 1931, TDK ve Halkevleri 1932, Üniversite Reformu 1933, DTCF 1936.
+
 ## 6. Toplumsal Hayatta Yapılan İnkılaplar
 
 Toplumsal alandaki inkılapların ortak amacı, gündelik hayatı **çağdaş dünyanın ölçülerine** uyumlu hâle getirmek ve dinî-geleneksel ayrıcalık ya da ayrımları kaldırmaktır.
@@ -258,9 +322,11 @@ Bu düzenlemelerin ortak amacı, **Batı dünyasıyla ekonomik ve sosyal ilişki
 
 Cumhuriyet döneminin ilk genel nüfus sayımı **1927**'de yapıldı. **1930**'da çıkarılan **Umumi Hıfzıssıhha Kanunu**, halk sağlığını korumayı ve salgın hastalıklarla mücadeleyi düzenledi. Sağlık hizmetlerinin yaygınlaştırılması, devletin halka karşı sorumluluğunu esas alan **halkçılık** anlayışıyla ilişkilendirilir.
 
-:::ornek Örnek 3 — İlke-inkılap ilişkisi
+:::ornek Örnek 6 — İlke-inkılap ilişkisi
 I. Tekke ve zaviyelerin kapatılması
+
 II. Lakap ve unvanların kaldırılması
+
 III. Tevhid-i Tedrisat Kanunu'nun kabulü
 
 Yukarıdaki inkılaplardan hangileri **doğrudan laiklik** ilkesiyle ilgilidir?
@@ -273,6 +339,8 @@ E) II ve III
 ---
 Tekke ve zaviyelerin kapatılması, din adına oluşan siyasi-toplumsal etki alanlarını ortadan kaldırdığı için laikliğe dayanır. Tevhid-i Tedrisat da medreseleri kapatıp eğitimi devletin denetimine alarak din ve eğitim işlerini ayırmıştır. Lakap ve unvanların kaldırılması ise ayrıcalıkları ortadan kaldırmaya yönelik olup **halkçılık** ile ilgilidir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Toplumsal inkılaplarda amaca bakın: Ayrıcalık kaldırıyorsa (lakap-unvan, soyadı) halkçılık; dinî etkiyi sınırlıyorsa (tekke-zaviye) laiklik; Batı ile ilişkiyi kolaylaştırıyorsa (takvim, saat, ölçüler) çağdaşlaşma.
 
 ## 7. Ekonomi Alanında Yapılan Düzenlemeler
 
@@ -308,6 +376,26 @@ Bu dönemde devlet, ekonomiyi özel sektör eliyle kalkındırmayı hedefledi ve
 "Devletçilik" ile "1923–1929 dönemi" karıştırılmamalıdır. **İzmir İktisat Kongresi, Teşvik-i Sanayi Kanunu ve İş Bankası** özel girişimin desteklendiği dönemin ürünleridir; **Sümerbank, Etibank ve I. Beş Yıllık Sanayi Planı** ise devletçilik döneminin ürünleridir. Devletçiliğe geçişte etkili olan **dış** gelişme 1929 Dünya Ekonomik Bunalımı'dır.
 :::
 
+:::ornek Örnek 7 — öncüllü
+Aşağıdakilerden hangileri 1929 Dünya Ekonomik Bunalımı'ndan sonra benimsenen **devletçilik** politikasının ürünleridir?
+
+I. Sümerbank'ın kurulması
+
+II. Teşvik-i Sanayi Kanunu'nun çıkarılması
+
+III. Etibank'ın kurulması
+
+A) Yalnız I
+B) Yalnız II
+C) I ve III
+D) II ve III
+E) I, II ve III
+---
+Sümerbank (1933) ve Etibank (1935), özel sektörün yetersiz kaldığı alanlarda devletin bizzat yatırımcı olduğu devletçilik döneminin kurumlarıdır. Teşvik-i Sanayi Kanunu (1927) ise özel girişimcilere kolaylık tanıyan ve 1923–1929 döneminin özel sektörü destekleyen anlayışını yansıtır. Bu nedenle II'yi içeren B, D ve E yanlış; A ise III'ü dışarıda bıraktığı için eksiktir. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Ekonomi sorularında önce düzenlemenin yılına bakın: 1929'dan önceki düzenlemeler özel girişimi destekler, sonrakiler devletçiliğin ürünüdür. Devletçiliğe geçişin dış nedeni 1929 bunalımıdır.
+
 ## 8. Atatürk İlkeleri
 
 Atatürk ilkeleri, inkılapların dayandığı düşünce sistemidir. Altı temel ilke 1931'de Cumhuriyet Halk Fırkası programında yer aldı ve **1937**'de **anayasaya** girdi. Bu ilkeler birbirini tamamlayan bir bütün oluşturur.
@@ -339,7 +427,7 @@ Temel ilkeleri tamamlayan ve onların uygulanmasına yön veren ilkeler de vard�
 | Sümerbank, Etibank, Beş Yıllık Plan | Devletçilik |
 | İnkılapların korunması ve sürekliliği | İnkılapçılık |
 
-:::ornek Örnek 4 — Kavram
+:::ornek Örnek 8 — Kavram
 Aşağıdakilerden hangisi Atatürk'ün **temel ilkelerinden** biri olup bütünleyici ilkeler arasında yer **almaz**?
 
 A) Millî egemenlik
@@ -350,6 +438,8 @@ E) Çağdaşlaşma
 ---
 Devletçilik, 1937'de anayasaya giren **altı temel ilkeden** biridir. Millî egemenlik, bilimsellik ve akılcılık, yurtta sulh cihanda sulh ve çağdaşlaşma ise temel ilkeleri tamamlayan **bütünleyici** ilkelerdir. Bu ayrımı yapabilmek için altı temel ilkeyi (cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik, inkılapçılık) kesin olarak bilmek yeterlidir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Temel ilke-bütünleyici ilke ayrımında altı temel ilkeyi kesin bilin; listede bu altısından biri yoksa bütünleyici ilkedir. Söz-ilke eşleştirmesinde anahtar kelimeyi (ilim → bilimsellik, sulh → barış) arayın.
 
 ## 9. Özet Tablo: Kronolojik Akış
 
@@ -379,6 +469,8 @@ Devletçilik, 1937'de anayasaya giren **altı temel ilkeden** biridir. Millî eg
 **3 Mart** = Halifelik + Tevhid-i Tedrisat + Şer'iye-Evkaf + Erkân-ı Harbiye • Kadın siyasi hakları sırası **B-M-M**: **B**elediye (1930) → **M**uhtarlık (1933) → **M**illetvekilliği (1934) • 1926 kanunları: **Medeni ve Borçlar İsviçre, Ceza İtalya, Ticaret Almanya-İtalya** • **TTK 1931, TDK 1932** (alfabetik sıra ile yıl sırası aynı: Tarih önce, Dil sonra) • Anayasa değişiklikleri: **1928 laikleşme, 1934 kadın, 1937 altı ilke**
 :::
 
+**Sınav ipucu:** Kronoloji sorularında her seçeneğin yanına yılını yazın; aynı yıl içinde gerçekleşen olaylarda (ör. 1925 ve 1934) ayrıca ay bilgisine ihtiyaç duyulabilir.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -389,7 +481,7 @@ Devletçilik, 1937'de anayasaya giren **altı temel ilkeden** biridir. Millî eg
 4. **Karşılaştırma:** 1921 ve 1924 anayasaları; iki muhalefet partisi; iki ekonomik dönem.
 5. **Yorum soruları:** Bir inkılabın hangi alanda (siyasi, hukuki, toplumsal, ekonomik) olduğunu ve hangi soruna çözüm getirdiğini sorar.
 
-:::ornek Örnek 5 — Yorum
+:::ornek Örnek 9 — Yorum
 Atatürk döneminde Türk karasularında taşımacılık hakkının yalnızca Türk vatandaşlarına verilmesi ve Türk tarihinin bilimsel yöntemlerle araştırılması için bir kurum oluşturulması amaçlanmıştır.
 
 Bu iki gelişmenin ortak noktası aşağıdakilerden hangisidir?
@@ -403,7 +495,7 @@ E) Çok partili hayata geçişi kolaylaştırmaları
 İlk gelişme **Kabotaj Kanunu**dur ve kapitülasyon benzeri ayrıcalıkları kaldırarak ekonomik bağımsızlığı güçlendirir. İkincisi **Türk Tarih Kurumu**dur ve millî kimliğin bilimsel temellere dayandırılmasını amaçlar. Her ikisi de **milliyetçilik** ilkesinin uygulamasıdır. Kabotaj bir yatırım değil, hak düzenlemesi olduğundan C yanlıştır; A, D ve E ise iki gelişmeyle doğrudan ilişkili değildir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Kronoloji
+:::ornek Örnek 10 — Kronoloji
 Aşağıdaki gelişmelerden hangisi diğerlerinden **daha sonra** gerçekleşmiştir?
 
 A) Tevhid-i Tedrisat Kanunu
@@ -420,6 +512,8 @@ Sıralama şöyledir: Tevhid-i Tedrisat (1924) → Şapka Kanunu (1925) → Tür
 - İnkılapları önce **alanlarına** göre (siyasi, hukuk, eğitim-kültür, toplumsal, ekonomi), sonra **yıllara** göre iki ayrı tablo hâlinde çalışın; aynı bilgiyi iki farklı açıdan görmek kalıcılığı artırır.
 - Her inkılap için "neden yapıldı – neyi değiştirdi – hangi ilkeyle ilgili" üçlüsünü yazın.
 - Bu konu, "Atatürk Dönemi Dış Politika" ve "Çağdaş Türk ve Dünya Tarihi" konularıyla bağlantılıdır: Şeyh Sait İsyanı'nın Musul'a etkisi, 1929 bunalımının hem devletçiliğe hem de borç ödemelerine etkisi gibi bağlantıları kaçırmayın.
+
+**Sınav ipucu:** Soru kökündeki "en çok", "doğrudan" gibi ifadelere dikkat edin; bir inkılap birden fazla ilkeyle ilişkili olabilir, ancak doğru cevap inkılabın asıl amacına en yakın olan ilkedir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB T.C. İnkılap Tarihi ve Atatürkçülük Dersi Öğretim Programı ile KPSS Genel Kültür–Tarih kapsamı esas alınarak, 1921 ve 1924 Teşkilat-ı Esasiye Kanunları, 3 Mart 1924 tarihli kanunlar, 1926 tarihli temel kanunlar ve alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Bazı olayların gün ve ay bilgileri (kanunun kabul, yayım ve yürürlük tarihleri farklı olabildiğinden) kaynaklara göre küçük farklılıklar gösterebilir; sınavlarda genellikle kabul tarihi esas alınır.

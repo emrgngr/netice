@@ -31,6 +31,32 @@ Birinci ayet infakın samimiyetini ölçen bir ölçüt koyar: Kişi değersiz g
 | Sadaka | Karşılıksız yapılan her türlü maddi ve manevi iyilik |
 | Fitre | Ramazan ayına bağlı olarak verilen sadaka |
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıda paylaşmayla ilgili kavramlar (I–IV) ve açıklamaları (a–d) verilmiştir.
+
+I. İnfak
+
+II. Öşür
+
+III. Fitre
+
+IV. Sadaka-i cariye
+
+a) Allah rızası için yapılan her türlü harcamayı kapsayan en geniş kavram — b) Toprak ürünlerinden hasat zamanında verilen zekât — c) Ramazan ayına bağlı olarak bayram namazından önce verilmesi esas olan sadaka — d) Faydası ve sevabı kişinin ölümünden sonra da süren sadaka
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-a, II-b, III-c, IV-d
+B) I-a, II-c, III-b, IV-d
+C) I-d, II-b, III-c, IV-a
+D) I-a, II-b, III-d, IV-c
+E) I-b, II-a, III-c, IV-d
+---
+**İnfak**, zekât, sadaka, fitre ve kurbanı da içine alan en geniş kavramdır (I-a). **Öşür** "onda bir" anlamına gelir ve toprak ürünlerinin zekâtıdır (II-b). **Fitre** Ramazan'a bağlıdır ve bayram namazından önce verilmesi esastır (III-c). **Sadaka-i cariye** ise okul, çeşme, kütüphane gibi faydası süren hayırlardır (IV-d). B öşür ile fitreyi, C infak ile sadaka-i cariyeyi, D fitre ile sadaka-i cariyeyi, E ise infak ile öşrü yer değiştirir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Mal anlayışı sorularında "mal Allah'ın emanetidir" ve "yoksulun zenginin malında hakkı vardır" (Zâriyât 19) düşüncesi esastır. "Yardım bir lütuftur" ya da "mal yalnızca kişinin kendi emeğinin ürünüdür, paylaşmak isteğe bağlıdır" gibi şıklar bu anlayışa aykırıdır.
+
 ## 2. Zekât: Tanımı, Önemi ve Hükmü
 
 ### Sözlük ve terim anlamı
@@ -56,7 +82,7 @@ Zekât, **mal ile yapılan (mali) bir ibadettir.** İbadetler yapılış biçimi
 
 Zekât, Mekke döneminde genel bir yardımlaşma emri olarak teşvik edilmiş; oranları, verileceği yerler ve şartlarıyla birlikte ayrıntılı bir ibadet olarak **Medine döneminde** düzenlenmiştir. Zekâtın şartlarını taşıyan Müslümana **farz** olduğu konusunda âlimler arasında görüş birliği vardır. İlk halife Hz. Ebubekir döneminde zekât vermeyi reddeden gruplara karşı kararlı tutum alınması da zekâtın İslam toplumundaki önemini gösteren tarihî bir örnektir.
 
-:::ornek Örnek 1 — Kavram ve anlam ilişkisi
+:::ornek Örnek 2 — Kavram ve anlam ilişkisi
 Zekât kelimesinin sözlükte "temizlik, arınma" anlamına gelmesi aşağıdakilerden hangisiyle **en iyi** ilişkilendirilebilir?
 
 A) Zekâtın yalnızca nakit para ile verilebilmesi
@@ -67,6 +93,8 @@ E) Zekâtın Ramazan ayında verilme zorunluluğu
 ---
 Zekât, malın içinde bulunan yoksulun hakkını ayırarak malı temizler, kişiyi de cimrilik ve hırstan arındırır. "Temizlik" anlamıyla doğrudan ilişkili olan budur. A yanlıştır; zekât mal cinsinden de verilebilir. B ve D zekâtın uygulama kurallarıdır, sözlük anlamıyla ilgili değildir. E ise yanlış bir bilgidir; zekâtın Ramazan'da verilmesi zorunlu değildir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Zekât kelimesinin sözlükteki "temizlik, arınma, artma, bereket" anlamlarını terim anlamıyla ilişkilendirerek öğrenin; sınavlar çoğunlukla bu ilişkiyi sorar. Kur'an'da zekâtın çoğu zaman namazla birlikte anılması, ibadetler arasındaki yerini gösteren bir ipucudur.
 
 ## 3. Zekâtla Yükümlü Olmanın Şartları
 
@@ -96,7 +124,7 @@ Son iki şart konusunda mezhepler arasında farklılık vardır: Hanefî mezhebi
 Nisap ile zekât oranı karıştırılır. **Nisap** zekâtın gerekip gerekmediğini belirleyen **eşiktir** (altın için 80,18 gram). **Oran** ise ne kadar verileceğini gösterir (para ve altında kırkta bir). Ayrıca zekât yalnızca nisabı aşan kısımdan değil, nisaba ulaşmış **malın tamamından** hesaplanır. Örneğin 100 gram altını olan kişi, 100 gramın kırkta birini (2,5 gram) verir.
 :::
 
-:::ornek Örnek 2 — Şartları uygulama
+:::ornek Örnek 3 — Şartları uygulama
 Aşağıdaki kişilerden hangisinin zekât vermekle yükümlü olduğu **söylenebilir**?
 
 A) Temel ihtiyaçlarını zor karşılayan ve hiç birikimi olmayan bir işçi
@@ -107,6 +135,22 @@ E) Yalnızca oturduğu evi ve kullandığı arabası bulunan bir emekli
 ---
 B seçeneğindeki kişide zekâtın bütün şartları vardır: Müslümandır, malı nisaba ulaşmıştır, artıcı nitelikte (altın) ve borçtan arınmıştır, üzerinden bir yıl geçmiştir. A'da nisap yoktur. C'de borç düşüldüğünde mal nisabın altına iner. D'de bir yıl şartı henüz dolmamıştır. E'deki ev ve araba temel ihtiyaç sayıldığından zekâta tabi değildir. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 4 — İşlem
+Müslüman olan ve temel ihtiyaçları dışında elinde 150 gram altın bulunan Ahmet Bey'in, 30 gram altın değerinde borcu vardır. Bu altınlar bir kamerî yıldır Ahmet Bey'in mülkiyetindedir. (Nisabı 80,18 gram altın alınız.)
+
+Buna göre Ahmet Bey'in vermesi gereken zekât kaç gram altındır?
+
+A) 3,75
+B) Zekât gerekmez
+C) 0,75
+D) 1
+E) 3
+---
+**1. adım (borç düşülür):** 150 − 30 = 120 gram. **2. adım (nisap kontrolü):** 120 gram, 80,18 gramlık nisabın üzerindedir; bir yıl şartı da gerçekleşmiştir, o hâlde zekât gerekir (B elenir). **3. adım (oran):** Altında oran kırkta birdir: 120 ÷ 40 = **3 gram** (E). A, borcu düşmeden 150 ÷ 40 hesabı yapar. C, yalnızca nisabı aşan kısmın (yaklaşık 40 gram) kırkta birini almaya yakın bir hatayı; D ise yanlış oran kullanımını yansıtır. Zekât, nisabı aşan kısımdan değil, borçtan arınmış malın **tamamından** hesaplanır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Şart sorularında önce kişiyle ilgili (Müslüman, akıllı, ergen), sonra malla ilgili (nisap, temel ihtiyaç fazlası, borçtan arınmış, artıcı, bir yıl) şartları sırayla kontrol edin. Bir şart bile eksikse zekât gerekmez; işlem sorularında borcu düşmeyi unutmak en yaygın hatadır.
 
 ## 4. Zekâta Tabi Mallar ve Oranlar
 
@@ -127,6 +171,20 @@ Toprak ürünlerinden verilen zekâta **öşür** denir. Kelime "onda bir" anlam
 
 Oranın emekle sulanan üründe yarıya inmesi, İslam'ın yükümlülüğü **emek ve masrafla orantılı** tuttuğunu gösterir. Öşrün hangi ürünlerden verileceği ve nisabı konusunda mezhepler arasında görüş farklılıkları bulunur.
 
+:::ornek Örnek 5 — İşlem (öşür)
+Bir çiftçi, yalnızca yağmur sularıyla beslenen tarlasından 1.000 kg, motorla kuyudan su çekerek suladığı tarlasından ise 2.000 kg buğday hasat etmiştir.
+
+Bu çiftçinin vermesi gereken toplam öşür kaç kilogramdır?
+
+A) 200
+B) 300
+C) 150
+D) 75
+E) 100
+---
+Doğal yollarla (yağmurla) sulanan üründe oran **onda bir**dir: 1.000 ÷ 10 = 100 kg. Emek ve masrafla (motorla) sulanan üründe oran **yirmide bir**dir: 2.000 ÷ 20 = 100 kg. Toplam: 100 + 100 = **200 kg** (A). B, iki tarlaya da onda bir uygular. C, iki tarlaya da yirmide bir uygular. E, yalnızca tarlalardan birinin öşrünü hesaplar. D ise oranlar ters çevrildiğinde ortaya çıkan bir hatanın yakınındadır. Öşürde bir yıl şartının aranmadığı ve ürünün hasat zamanında verildiği de hatırlanmalıdır. **Doğru cevap: A.**
+:::
+
 ### Hayvanlar
 
 Yılın büyük bölümünde merada otlayan ve belirli sayıya ulaşan **koyun, keçi, sığır ve deve** gibi hayvanlar için de zekât verilir. Fıkıh kitaplarında her hayvan türü için ayrı nisap belirlenmiştir: Örneğin koyun ve keçide 40 başa ulaşıldığında bir koyun verilmesi esası benimsenmiştir. Hayvan zekâtının ayrıntıları ileri düzey fıkıh konusudur; sınavlarda genellikle yalnızca hayvanların da zekâta tabi olduğu bilgisi sorulur.
@@ -141,6 +199,8 @@ Zekât, nisaba ulaşan mal üzerinden bir yıl geçtiğinde verilir. Pek çok M�
 - **Öşür** hasat zamanında verilir; bir yıl şartı yoktur.
 Sorularda "Ramazan'da, bayramdan önce" ifadesi görürseniz cevap fitredir; "hasat", "tarla", "toprak ürünü" görürseniz öşürdür.
 :::
+
+**Sınav ipucu:** Oran sorularında üç sayıyı karıştırmayın: para, altın, gümüş ve ticaret malında kırkta bir (%2,5); doğal sulanan üründe onda bir; emekle sulanan üründe yirmide bir. Zekâtın Ramazan'da verilmesi bir tercihtir, zorunluluk değildir.
 
 ## 5. Zekât Kimlere Verilir?
 
@@ -182,7 +242,7 @@ Bunun dışında **zengin** kimselere (nisap miktarı malı olanlara) zekât ver
 "Akrabaya zekât verilemez" genellemesi **yanlıştır.** Yalnızca anne-baba, dede-nine, çocuk-torun ve eşe zekât verilemez. İhtiyaç sahibi olan **kardeş, amca, dayı, hala, teyze ve bunların çocuklarına** zekât verilebilir; hatta ihtiyaç sahibi akrabaya vermek hem zekât hem de akrabayı gözetme (sıla-i rahim) sevabı kazandırdığı için tavsiye edilir.
 :::
 
-:::ornek Örnek 3 — Zekâtın verileceği yerler
+:::ornek Örnek 6 — Zekâtın verileceği yerler
 Aşağıdakilerden hangisi zekâtın verilebileceği kişilere örnek **değildir**?
 
 A) Yolculuk sırasında parası çalınan ve memleketine dönemeyen bir kişi
@@ -193,6 +253,8 @@ E) Geçimini sağlayamayan yoksul bir komşu
 ---
 A seçeneği "yolda kalmış" (ibnü's-sebîl), B "borçlular", E "fakir/yoksul" grubuna girer. C'deki teyze oğlu, kişinin bakmakla yükümlü olduğu usul ve fürûdan olmadığı için ihtiyaç sahibiyse zekât alabilir. D'deki anne ise kişinin üst soyundandır ve bakımı zaten onun sorumluluğundadır; bu nedenle ona zekât verilemez, ancak her türlü maddi destek nafaka olarak verilir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Tevbe 60'taki sekiz grubu (fakirler, yoksullar, zekât toplayan görevliler, kalpleri İslam'a ısındırılacak olanlar, köleler, borçlular, Allah yolundakiler, yolda kalmışlar) ezberleyin. Zekâtın kişinin kendi usul ve füruuna (anne-baba, dede-nine, çocuk-torun) ve eşine verilemeyeceği bilgisi olumsuz kök sorularında sık kullanılır.
 
 ## 6. Sadaka
 
@@ -228,6 +290,28 @@ Kur'an ve hadislerde sadakanın nasıl verilmesi gerektiğine dair önemli ilkel
 | Yalnızca mal ile verilir | Mal ile de, güler yüz ve güzel söz gibi manevi yollarla da yapılabilir |
 | Verileceği gruplar bellidir (Tevbe 60) | Herkese yapılabilir |
 
+:::ornek Örnek 7 — Öncüllü
+Aşağıdaki özelliklerden;
+
+I. Miktarı ve oranı dinen belirlenmiştir.
+
+II. Güler yüz ve güzel söz gibi manevi yollarla da yerine getirilebilir.
+
+III. Verileceği gruplar Tevbe suresi 60. ayette belirtilmiştir.
+
+hangileri sadakadan farklı olarak **zekâta** aittir?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I ve III
+---
+Zekâtın oranı (kırkta bir, onda bir, yirmide bir gibi) bellidir (I) ve verileceği sekiz grup Tevbe 60'ta sayılmıştır (III). Güler yüz ve güzel sözün bir iyilik sayılması ise **sadakanın** geniş kapsamına aittir; zekât yalnızca mal ile verilir (II). Bu nedenle II'yi içeren B, C ve D yanlıştır; A ise III'ü dışarıda bıraktığı için eksiktir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Zekât–sadaka karşılaştırmalarında "farz–gönüllü", "belirli oran–sınırsız miktar", "yalnızca mal–maddi ve manevi", "belirli gruplar–herkes" karşıtlıklarını kullanın. Sadaka adabı sorularında gösterişten kaçınma ve başa kakmama (Bakara 264) en sık sorulan ilkelerdir.
+
 ## 7. Sadaka-i Cariye ve Fıtır Sadakası
 
 ### Sadaka-i cariye
@@ -253,7 +337,7 @@ Bir yoksula bir öğün yemek ısmarlamak çok değerli bir sadakadır; ancak fa
 - Fitre, zekât verilebilen kişilere verilir.
 - Fitrede zekâttaki "malın artıcı olması" ve "bir yıl geçmesi" şartları aranmaz.
 
-:::ornek Örnek 4 — Sadaka türlerini ayırt etme
+:::ornek Örnek 8 — Sadaka türlerini ayırt etme
 Aşağıdakilerden hangisi **sadaka-i cariyeye** örnek gösterilemez?
 
 A) Köyüne kütüphane yaptıran bir iş insanı
@@ -264,6 +348,8 @@ E) Yol kenarına herkesin kullanabileceği bir çeşme yaptıran aile
 ---
 Sadaka-i cariyenin ölçütü, faydasının ve sevabının **sürekli** olmasıdır. Kütüphane, ağaç, burs veren vakıf ve çeşme uzun yıllar insanlara fayda sağlar. D'deki yardım değerli bir sadakadır; ancak bir defalık olduğu için sadaka-i cariye sayılmaz. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Sadaka-i cariyede anahtar kelime "süreklilik"tir: okul, çeşme, kütüphane, ağaç, vakıf, faydalı kitap. Bir öğün yemek ya da bir defalık para yardımı değerli bir sadakadır ama sadaka-i cariye değildir. Fitre sorularında "bayram namazından önce" ifadesi belirleyicidir.
 
 ## 8. Zekât ve Sadakanın Bireysel ve Toplumsal Faydaları
 
@@ -289,7 +375,7 @@ Sadaka-i cariyenin ölçütü, faydasının ve sevabının **sürekli** olmasıd
 
 **Sadaka taşları**, Osmanlı döneminde bazı cami avlularında ve mahallelerde bulunan, genellikle insan boyunda, üstü çukur taşlardır. Yardım etmek isteyenler bu taşın içine gizlice para bırakır, ihtiyaç sahipleri de ihtiyacı kadarını alırdı. Bu uygulama, sadakanın **gizli** verilmesi ve ihtiyaç sahibinin **onurunun korunması** ilkelerinin somut bir örneğidir: Veren kime verdiğini, alan da kimden aldığını bilmezdi.
 
-:::ornek Örnek 5 — Yorumlama
+:::ornek Örnek 9 — Yorumlama
 "Osmanlı şehirlerinde bazı cami avlularında bulunan taşlara hayırseverler kimseye görünmeden para bırakır, ihtiyaç sahipleri de yalnızca ihtiyacı kadarını alırdı."
 
 Bu uygulama aşağıdaki ilkelerden hangisiyle **doğrudan** ilişkilidir?
@@ -302,6 +388,8 @@ E) Zekâtın anne-babaya verilememesi
 ---
 Metinde anlatılan sadaka taşı uygulamasında veren de alan da gizli kalır. Bu, sadakanın gösterişten uzak verilmesi ve ihtiyaç sahibinin onurunun korunması ilkesinin somut bir örneğidir. Diğer seçenekler zekât, öşür ve fitrenin zamanı ya da verileceği kişilerle ilgilidir; metinde bunlara dair bir bilgi yoktur. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Faydalar sorularında bireysel kazanımları (cimrilikten arınma, malın bereketlenmesi, şükür bilinci) toplumsal kazanımlardan (zengin–yoksul uçurumunun daralması, sosyal barış, kıskançlık ve suçların azalması) ayırın. Sadaka taşı örneği, yardımın alanı incitmeden gizlice yapılmasının tarihî simgesidir.
 
 ## 9. Mâûn Suresi ve Anlamı
 
@@ -324,7 +412,7 @@ Metinde anlatılan sadaka taşı uygulamasında veren de alan da gizli kalır. B
 
 Surenin temel mesajı, **ibadet ile sosyal sorumluluğun birbirinden ayrılamayacağıdır.** Namaz kılıp yetime ve yoksula sırtını dönen kişi, dinin özünü kavrayamamıştır. Sure, dini yalanlamanın yalnızca sözle değil, **davranışlarla** da ortaya çıkabileceğini gösterir.
 
-:::ornek Örnek 6 — Sure yorumu
+:::ornek Örnek 10 — Sure yorumu
 Mâûn suresinde gösteriş için namaz kılanlarla en küçük yardımı esirgeyenlerin birlikte kınanması aşağıdaki yargılardan hangisini **destekler**?
 
 A) İbadetler yalnızca bireysel bir meseledir.
@@ -335,6 +423,8 @@ E) Namaz yalnızca toplu kılındığında değerlidir.
 ---
 Surede ibadetini samimiyetle yapmayanlar ile yardımı esirgeyenler aynı bağlamda eleştirilmektedir. Bu da ibadetle sosyal sorumluluğun bir bütün olduğunu gösterir. A ve B bu bütünlüğü bozan yargılardır. D yanlıştır; sure "en küçük yardım" ifadesiyle herkesi sorumlu tutar. E'ye dair bir ifade surede yoktur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Mâûn suresinde yetimi itip kakmak, yoksulu doyurmaya teşvik etmemek, gösteriş için ibadet etmek ve en küçük yardımı bile esirgemek kınanır. Sure, ibadetin sosyal sorumlulukla bütünleşmesi gerektiği mesajıyla sorulur.
 
 ## 10. Özet Tablo
 
@@ -360,6 +450,8 @@ Surede ibadetini samimiyetle yapmayanlar ile yardımı esirgeyenler aynı bağla
 **Nisap = eşik, kırkta bir = oran, havl = bir yıl.** **Öşür = toprak, onda bir / yirmide bir.** **Tevbe 60 = sekiz grup.** Zekât yukarı (anne-baba, dede-nine) ve aşağı (çocuk-torun) soya ve eşe verilmez; kardeşe ve diğer akrabalara verilir. Zekât farzdır ve ölçülüdür; sadaka gönüllüdür ve sınırsızdır; sadaka-i cariye süreklidir; fitre Ramazan'a bağlıdır.
 :::
 
+**Sınav ipucu:** Özet tablodaki sayıları (80,18 gram, kırkta bir, onda bir, yirmide bir, bir kamerî yıl, sekiz grup) ayrı bir kartta toplayıp sınavdan önce tekrar edin; işlem soruları bu sayılardan üretilir.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -376,6 +468,8 @@ Surede ibadetini samimiyetle yapmayanlar ile yardımı esirgeyenler aynı bağla
 - Tevbe 60'taki sekiz grubu "ihtiyaç sahipleri (fakir, miskin, borçlu, yolda kalmış, köle)" ve "hizmet ve toplum (görevli, kalpleri ısındırılacak, Allah yolunda)" diye iki küme hâlinde ezberleyin.
 - Zekât verilemeyecek kişileri bir soy ağacı üzerinde gösterin: yukarısı (anne-baba, dede-nine), aşağısı (çocuk, torun) ve eş; yanlar (kardeş, amca, teyze) serbest.
 - Mâûn suresinin mealini okuyup her ayeti bir davranışla eşleştirin.
+
+**Sınav ipucu:** İşlem sorularında adımları yazarak ilerleyin: borç düşme, nisap kontrolü, yıl kontrolü, oran. Kavram sorularında ise "zaman" ipucuna bakın: hasat → öşür, bayramdan önce → fitre, yıl dolunca → zekât.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı'nın 8. sınıf "Zekât ve Sadaka" ünitesi kazanımları ile ortaöğretim programının ibadetlerle ilgili konuları esas alınarak özgün olarak hazırlanmıştır. Ayet mealleri Diyanet İşleri Başkanlığı meali üslubunda kısaltılarak verilmiştir. Nisap miktarı Diyanet İşleri Başkanlığı uygulaması esas alınarak verilmiştir; fitre miktarı her yıl yeniden ilan edilir. Bazı fıkhi ayrıntılarda (çocuğun malında zekât, öşre tabi ürünler, Mâûn suresinin iniş dönemi) mezhepler ve müfessirler arasında farklı görüşler bulunmaktadır.

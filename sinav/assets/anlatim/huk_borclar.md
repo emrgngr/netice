@@ -29,6 +29,8 @@ Borcun iki unsuru vardır: **borç** (borçlunun edimi yerine getirme ödevi) ve
 
 Bunların yanında **vekâletsiz iş görme** (TBK özel hükümler) ve doğrudan **kanun** da borç kaynağıdır (örneğin nafaka yükümlülüğü).
 
+**Sınav ipucu:** Borç kaynağı sorularında olayın iradeye mi (sözleşme), hukuka aykırı fiile mi (haksız fiil), yoksa sebepsiz malvarlığı kaymasına mı (sebepsiz zenginleşme) dayandığını belirleyin.
+
 ## 2. Sözleşmenin Kurulması
 
 ### Öneri ve kabul (TBK m. 1–11)
@@ -53,11 +55,24 @@ Sözleşmelerin geçerliliği, kanunda aksi öngörülmedikçe hiçbir şekle ba
 
 Kanunda şekle bağlanan başlıca sözleşmeler: Taşınmaz satışı (resmî şekil, tapu memuru önünde), alacağın devri (yazılı), kefalet (yazılı ve kanunda sayılan unsurlarla, kefilin el yazısıyla azami miktar ve tarih), bağışlama vaadi (yazılı), rekabet yasağı (yazılı).
 
+:::ornek Örnek 1 — Olumsuz kök
+Aşağıdaki sözleşmelerden hangisinin geçerliliği, TBK veya ilgili mevzuat bakımından kural olarak **herhangi bir şekle bağlı değildir**?
+A) Bir öğrencinin ikinci el buzdolabını komşusuna satması
+B) Bir arsanın satışı
+C) Bir banka kredisine kefil olunması
+D) Bir kişinin yeğenine ileride ev bağışlamayı vaat etmesi
+E) Bir alacağın üçüncü kişiye devredilmesi
+---
+Çözüm: Doğru cevap **A**. Taşınır bir malın (buzdolabı) satışı, şekil serbestisi ilkesi (TBK m. 12) gereği sözlü olarak da geçerli biçimde kurulabilir. B taşınmaz satışıdır ve tapu memuru önünde resmî şekle tabidir. C kefalet olup yazılı şekil ve kefilin el yazısıyla azami miktarı belirtmesi gerekir. D bağışlama vaadidir, yazılı şekle bağlıdır. E alacağın devridir ve m. 184 gereği yazılı şekilde yapılmalıdır.
+:::
+
 ### Yorum, muvazaa ve genel işlem koşulları
 
 Bir sözleşmenin türünün belirlenmesinde ve yorumlanmasında, tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın **gerçek ve ortak iradeleri** esas alınır (m. 19). **Muvazaa**, tarafların üçüncü kişileri aldatmak amacıyla gerçek iradelerine uymayan ve aralarında hüküm doğurmasını istemedikleri görünüşte bir işlem yapmalarıdır. Örneğin borçtan kaçmak için evini kâğıt üzerinde kardeşine "satan" kişinin işlemi mutlak muvazaalıdır; görünüşteki satış geçersizdir. Satış bedelini düşük gösteren ya da bağışlamayı satış gibi gösteren işlemlerde ise **nispi muvazaa** vardır: Görünüşteki işlem geçersiz, gizli işlem şekil koşullarını taşıyorsa geçerlidir. Yazılı bir borç tanımasına güvenerek alacağı devralan **iyiniyetli üçüncü kişiye karşı** muvazaa iddiası ileri sürülemez.
 
 **Genel işlem koşulları (m. 20–25):** Bir tarafın ileride çok sayıdaki benzer sözleşmede kullanmak amacıyla önceden tek başına hazırlayıp karşı tarafa sunduğu sözleşme hükümleridir (banka, sigorta, GSM sözleşmeleri). Düzenleyen taraf, karşı tarafa bu koşulların varlığı hakkında açıkça bilgi vermez ve içeriğini öğrenme imkânı sağlamazsa, bu koşullar **yazılmamış sayılır** (m. 21). Açık ve anlaşılır olmayan koşullar **düzenleyenin aleyhine** yorumlanır (m. 23). Dürüstlük kuralına aykırı olarak karşı tarafın aleyhine konulan hükümler geçersizdir (m. 25).
+
+**Sınav ipucu:** Kanunda şekle bağlanan sözleşmeleri (taşınmaz satışı, kefalet, bağışlama vaadi, alacağın devri, rekabet yasağı) liste hâlinde bilin; listede olmayan sözleşme şekil serbestisine tabidir.
 
 ## 3. Sözleşme Özgürlüğünün Sınırları
 
@@ -74,6 +89,24 @@ Buradaki imkânsızlık, **sözleşmenin kurulduğu anda var olan ve objektif** 
 Bir sözleşmede karşılıklı edimler arasında **açık bir oransızlık** varsa ve bu oransızlık, zarar görenin **zor durumda kalmasından, düşüncesizliğinden veya deneyimsizliğinden** yararlanılarak sağlanmışsa aşırı yararlanma vardır. Gabinin **objektif** (açık oransızlık) ve **subjektif** (zor durum, düşüncesizlik, deneyimsizlikten yararlanma) olmak üzere iki unsuru birlikte aranır.
 
 Zarar gören, durumun özelliklerine göre ya **sözleşmeyle bağlı olmadığını bildirebilir** ya da sözleşmeye bağlı kalarak **edimler arasındaki oransızlığın giderilmesini** isteyebilir. Bu hak, düşüncesizlik veya deneyimsizliğin öğrenildiği ya da zor durumun ortadan kalktığı tarihten başlayarak **bir yıl** ve her hâlde sözleşmenin kurulmasından başlayarak **beş yıl** içinde kullanılmalıdır.
+
+:::ornek Örnek 2 — Öncüllü
+TBK m. 28 kapsamında aşırı yararlanmanın (gabin) varlığı için aşağıdakilerden hangileri **birlikte** aranır?
+
+I. Karşılıklı edimler arasında açık bir oransızlık bulunması
+
+II. Bu oransızlığın, zarar görenin zor durumda kalmasından, düşüncesizliğinden veya deneyimsizliğinden yararlanılarak sağlanması
+
+III. Karşı tarafın, zarar göreni gerçeğe aykırı beyanlarla aldatmış olması
+
+A) Yalnız I
+B) Yalnız II
+C) I ve III
+D) I ve II
+E) I, II ve III
+---
+Çözüm: Doğru cevap **D**. Gabin objektif (I) ve subjektif (II) unsurların birlikte gerçekleşmesini ister; tek başına oransızlık veya tek başına zor durum yetmez, bu yüzden A ve B eksiktir. III aldatmanın (TBK m. 36) unsurudur; gabinde karşı tarafın aldatıcı davranışı aranmaz, yalnızca zarar görenin zayıf durumundan yararlanması yeterlidir. Bu nedenle C ve E yanlıştır.
+:::
 
 ### İrade bozuklukları (TBK m. 30–39)
 
@@ -95,7 +128,7 @@ Zarar gören, durumun özelliklerine göre ya **sözleşmeyle bağlı olmadığ�
 
 Yetkili bir temsilci tarafından temsil olunan adına ve hesabına yapılan hukuki işlemin sonuçları **doğrudan temsil olunanı** bağlar (m. 40). Temsil yetkisi kanundan (veli, vasi) veya hukuki işlemden (vekâletname ile verilen yetki) doğar. Yetkisiz temsilcinin yaptığı işlem, temsil olunan onaylamadıkça onu bağlamaz (m. 46); onay verilmezse yetkisiz temsilci, karşı tarafın işlemin geçersizliğinden doğan zararından sorumludur. Kendi adına fakat başkası hesabına hareket edilen **dolaylı temsilde** ise işlemin sonuçları önce temsilcide doğar, sonra ayrı bir işlemle temsil olunana aktarılır (ör. komisyoncu).
 
-:::ornek Örnek 1 — Sözleşmenin kurulması
+:::ornek Örnek 3 — Sözleşmenin kurulması
 Ayşe, yüz yüze görüştüğü Bora'ya arabasını 500.000 TL'ye satmayı önermiş, süre belirtmemiştir. Bora "Akşam haber veririm" diyerek ayrılmış, akşam arayıp kabul ettiğini söylemiştir. Ayşe ise arabayı öğleden sonra başkasına satmıştır. Bu olayla ilgili aşağıdakilerden hangisi **doğrudur**?
 
 A) Bora ile Ayşe arasında sözleşme kurulmuştur; Ayşe sözleşmeyi ihlal etmiştir.
@@ -106,6 +139,8 @@ E) Bora'nın kabulü, öneri olarak değerlendirilir ve Ayşe'yi bağlar.
 ---
 TBK m. 4'e göre hazır olanlar arasında süre belirtilmeden yapılan öneri **hemen kabul edilmezse** öneren önerisiyle bağlı kalmaz. Bora hemen kabul etmediği için öneri hükümsüz kalmıştır; akşamki "kabul" ancak yeni bir öneri niteliği taşıyabilir ve Ayşe bunu kabul etmedikçe bağlanmaz. A ve C, bağlılık süresini yanlış uzatmaktadır. D yanlıştır; taşınır satışı şekle bağlı değildir. E'de geç kabulün yeni öneri sayılacağı doğru olsa da bu öneri Ayşe'yi bağlamaz, Bora'yı bağlar. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** İrade bozukluklarında süreleri (yanılma ve aldatmada öğrenmeden, korkutmada korkunun etkisinin kalkmasından itibaren bir yıl) ve gabinin bir yıl/beş yıllık sürelerini karıştırmayın.
 
 ## 4. Haksız Fiil Sorumluluğu
 
@@ -147,7 +182,7 @@ Adam çalıştıran zarar görene ödediği tazminat için, zararı veren çalı
 
 Tazminat istemi, zarar görenin **zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yılın** ve her hâlde **fiilin işlendiği tarihten başlayarak on yılın** geçmesiyle zamanaşımına uğrar. Tazminat ceza kanunlarının daha uzun bir zamanaşımı öngördüğü cezayı gerektiren bir fiilden doğmuşsa, **ceza zamanaşımı** uygulanır.
 
-:::ornek Örnek 2 — Kusursuz sorumluluk
+:::ornek Örnek 4 — Kusursuz sorumluluk
 Bir kargo şirketinin kuryesi Can, teslimat sırasında dikkatsizce park ettiği motosikletin devrilmesiyle Elif'in aracına zarar vermiştir. Elif'in şirkete karşı açacağı davada aşağıdakilerden hangisi **doğrudur**?
 
 A) Elif, şirketin kusurlu olduğunu ispat etmek zorundadır.
@@ -158,6 +193,8 @@ E) Şirket tazminatı ödese bile Can'a rücu edemez.
 ---
 Bu olay **adam çalıştıranın sorumluluğu** (TBK m. 66) kapsamındadır. Kusursuz sorumluluk olduğundan Elif şirketin kusurunu ispat etmek zorunda değildir (A yanlış). Ancak kanun şirkete **kurtuluş kanıtı** getirme imkânı tanır (B yanlış, C doğru). Elif, Can'a karşı TBK m. 49'a göre de dava açabilir; ikisi arasında seçim serbesttir (D yanlış). Şirket ödediği tazminat için kusuru oranında Can'a rücu edebilir (E yanlış). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Haksız fiilde ispat yükü zarar görendedir; kusursuz sorumluluk hâllerinde ise sorumlunun kurtuluş kanıtı getirip getiremeyeceğine bakın.
 
 ## 5. Sebepsiz Zenginleşme (TBK m. 77–82)
 
@@ -170,6 +207,8 @@ Sebepsiz zenginleşmenin unsurları: **bir tarafta zenginleşme, diğer tarafta 
 **Geri verme kapsamı (m. 79):** Zenginleşen **iyiniyetliyse** yalnız geri isteme anında elinde kalan zenginleşmeyi; **kötüniyetliyse** zenginleşmenin tamamını geri verir. Bankanın yanlışlıkla hesabınıza yatırdığı parayı bildiğiniz hâlde harcarsanız kötüniyetli sayılırsınız ve tamamını iade etmeniz gerekir.
 
 **Zamanaşımı (m. 82):** Zenginleşmenin geri istenmesi, hak sahibinin geri isteme hakkını öğrendiği tarihten başlayarak **iki yılın** ve her hâlde zenginleşmenin gerçekleştiği tarihten başlayarak **on yılın** geçmesiyle zamanaşımına uğrar.
+
+**Sınav ipucu:** Borçlu olmadığını bilerek ödeyenin geri isteme hakkı bulunmadığını; yanılgı ile ödeyenin ise geri isteyebileceğini ayırt edin.
 
 ## 6. Borçların İfası
 
@@ -187,11 +226,24 @@ Borçlu, borcun ifasında **kişisel niteliği önemli değilse** borcunu bizzat
 
 **İfa zamanı (m. 90):** Sözleşmede veya kanunda aksi öngörülmemiş ya da hukuki ilişkinin niteliğinden aksi anlaşılmıyorsa her borç **doğumuyla birlikte muaccel olur** ve hemen ifa edilmesi istenebilir.
 
+:::ornek Örnek 5 — Vaka
+İzmir'de yerleşik koleksiyoncu Deniz, Ankara'da yerleşik Ozan'a, sözleşmenin kurulduğu sırada Bursa'daki deposunda bulunan belirli bir tabloyu satmıştır. Taraflar ifa yeri konusunda hiçbir kararlaştırma yapmamıştır ve ifa zamanında da yerleşim yerleri değişmemiştir. Buna göre tablonun teslim borcu ile Ozan'ın satış bedeli borcunun ifa yerleri sırasıyla neresidir?
+A) Bursa — Ankara
+B) Bursa — İzmir
+C) İzmir — İzmir
+D) Ankara — İzmir
+E) İzmir — Ankara
+---
+Çözüm: Doğru cevap **B**. Belirli bir tablonun teslimi **parça borcudur**; TBK m. 89'a göre sözleşmenin kurulduğu sırada malın bulunduğu yerde (Bursa) ifa edilir. Satış bedeli **para borcudur** ve alacaklının (Deniz) ifa zamanındaki yerleşim yerinde (İzmir) ödenir; para borcu götürülecek borçtur. A para borcunu borçlunun yerleşim yerinde ifa ettirdiği için yanlıştır. C ve E tabloyu satıcının yerleşim yerinde teslim ettirir; bu kural çeşit borçları için geçerlidir. D ise parça borcunu alıcının yerleşim yerine taşır.
+:::
+
 **Karşılıklı sözleşmelerde ifa (m. 97):** Karşılıklı borç yükleyen bir sözleşmede taraflardan biri, kendi borcunu ifa etmedikçe veya ifayı önermedikçe diğerinin ifasını isteyemez (**ödemezlik def'i**). Sözleşmeden veya niteliğinden önce ifa yükümlülüğü anlaşılıyorsa bu def'i ileri sürülemez.
 
 ### Alacaklının temerrüdü (m. 106 vd.)
 
 Borçlunun usulüne uygun olarak önerdiği edimi alacaklı haklı bir sebep olmaksızın kabul etmez veya ifa için gerekli hazırlık fiillerini yapmazsa **alacaklı temerrüde** düşer. Bu durumda borçlu, edimi alacaklı hesabına ve hasarı ona ait olmak üzere hâkimin belirleyeceği yere **tevdi** ederek borcundan kurtulabilir.
+
+**Sınav ipucu:** İfa yeri sorularında önce borcun türünü (para, parça, çeşit) bulun; tabloyu bilen bu soruları birkaç saniyede çözer.
 
 ## 7. Borca Aykırılık ve Borçlu Temerrüdü
 
@@ -216,7 +268,7 @@ Temerrüdün genel sonuçları: Borçlu **gecikme tazminatı** öder (m. 118); k
 
 Süre verilmesine gerek olmayan hâller (m. 124): Borçlunun içinde bulunduğu durumdan veya tutumundan süre vermenin sonuçsuz kalacağı anlaşılıyorsa, borçlunun temerrüdü yüzünden ifa alacaklı için yararsız kalmışsa, ya da ifanın belirli bir zamanda veya belirli bir süre içinde yapılmaması hâlinde sözleşmenin alacaklı için hükümsüz kalacağı anlaşılıyorsa (ör. düğün günü teslim edilmesi kararlaştırılan gelinlik).
 
-:::ornek Örnek 3 — Temerrüdün sonuçları
+:::ornek Örnek 6 — Temerrüdün sonuçları
 Bir ihracat firması, belirli bir tarihte teslim edilmek üzere bir makine satın almıştır. Satıcı teslim tarihinde makineyi teslim etmemiş, alıcının verdiği uygun ek süre de sonuçsuz kalmıştır. Alıcı, makineyi başka bir satıcıdan daha yüksek fiyata almış ve aradaki farkı istemek niyetindedir. Alıcının kullanması gereken seçimlik hak hangisidir?
 
 A) Sözleşmeden dönüp menfi zararının giderilmesini istemek
@@ -227,6 +279,8 @@ E) Ödemezlik def'ini ileri sürerek sözleşmenin askıya alınmasını istemek
 ---
 Alıcının istediği, sözleşme **ifa edilseydi** bulunacağı duruma getirilmektir: Aynı makineyi daha pahalıya almak zorunda kalmasından doğan fark, ifanın yapılmamasından doğan **müspet zarardır** (TBK m. 125). Sözleşmeden dönen alacaklı ise sözleşmenin hiç yapılmamış olmasına göre hesaplanan menfi zararı (ör. sözleşme masrafları) isteyebilir (A). C, öngörülemeyen olağanüstü durumlara; D, kuruluştaki sakatlığa; E ise henüz ifa etmemiş tarafın savunmasına ilişkindir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Temerrüt sorularında muacceliyet ve ihtar şartını, ardından alacaklının seçimlik haklarını sırayla kontrol edin; belirli vade varsa ihtar gerekmez.
 
 ## 8. Borcun Sona Ermesi
 
@@ -240,6 +294,19 @@ Alıcının istediği, sözleşme **ifa edilseydi** bulunacağı duruma getirilm
 | Takas (m. 139 vd.) | Karşılıklı, aynı türden ve muaccel iki alacağın, bildirimle küçük olanı oranında sona ermesi |
 
 **Aşırı ifa güçlüğü (m. 138):** Sözleşmenin yapıldığı sırada taraflarca öngörülmeyen ve öngörülmesi de beklenmeyen olağanüstü bir durum, borçludan kaynaklanmayan bir sebeple ortaya çıkar ve sözleşmenin yapıldığı sırada mevcut olgular kendisinden ifanın istenmesini dürüstlük kurallarına aykırı düşecek derecede borçlu aleyhine değiştirirse ve borçlu borcunu henüz ifa etmemiş ya da aşırı ifa güçlüğünden doğan haklarını saklı tutarak ifa etmişse, borçlu hâkimden sözleşmenin yeni koşullara **uyarlanmasını** isteyebilir; bu mümkün değilse **sözleşmeden dönebilir**. Sürekli edimli sözleşmelerde kural olarak dönme yerine **fesih** hakkı kullanılır. Bu kurum imkânsızlıktan farklıdır: İfa mümkündür ama aşırı ölçüde ağırlaşmıştır.
+
+:::ornek Örnek 7 — Vaka
+Kemal, amcası Hakan'a 100.000 TL borçludur. Borcun ödenmesinden önce Hakan ölmüş ve tek yasal mirasçısı Kemal olmuştur. Kemal'in bu borcu hangi sebeple sona erer?
+A) İbra
+B) Takas
+C) Birleşme
+D) Yenileme
+E) İfa imkânsızlığı
+---
+Çözüm: Doğru cevap **C**. Kemal mirasçı olarak Hakan'ın alacağını da devralmıştır; alacaklı ve borçlu sıfatı aynı kişide toplandığından borç **birleşme** (TBK m. 135) ile sona erer. İbra (A) alacaklının borçluyu borçtan kurtardığı bir sözleşme gerektirir. Takas (B) iki ayrı kişinin karşılıklı alacaklarında söz konusudur. Yenileme (D) eski borcun yerine yeni bir borç kurulmasıdır. İfa imkânsızlığı (E) ise para borçlarında kural olarak düşünülmez; para ödemek objektif olarak imkânsızlaşmaz.
+:::
+
+**Sınav ipucu:** Sona erme sebeplerinde anahtar sözcüklere bakın: "mirasçı olma" birleşmeyi, "karşılıklı muaccel alacak" takası, "yeni borç doğurma" yenilemeyi çağrıştırır.
 
 ## 9. Zamanaşımı
 
@@ -259,6 +326,8 @@ Zamanaşımı, belirli bir sürenin geçmesiyle alacağın **dava edilebilme nit
 "Zamanaşımı borcu sona erdirir" ifadesi yanlıştır. Zamanaşımına uğrayan borç **eksik borç** olarak varlığını sürdürür; borçlu öderse ödediğini sebepsiz zenginleşme hükümlerine göre geri isteyemez. Bir diğer karıştırma: **Haksız fiilde kusuru zarar gören ispatlar** (m. 50), **sözleşmeye aykırılıkta ise borçlu kusursuzluğunu ispatlar** (m. 112).
 :::
 
+**Sınav ipucu:** Hâkimin zamanaşımını kendiliğinden dikkate alamayacağı, hak düşürücü süreyi ise resen gözeteceği sık sorulan bir ayrımdır.
+
 ## 10. Borç İlişkilerinde Özel Durumlar ve Sözleşmeye Eklenen Kayıtlar
 
 ### Müteselsil borçluluk (m. 162 vd.)
@@ -275,11 +344,22 @@ Bir borcun doğumu, gerçekleşip gerçekleşmeyeceği belirsiz bir olguya bağl
 - **Cayma parası (m. 178):** Taraflara parayı feda ederek sözleşmeden dönme imkânı verir: Parayı veren, onu bırakarak; alan ise iki katını vererek sözleşmeden dönebilir.
 - **Ceza koşulu (m. 179–182):** Borcun hiç veya gereği gibi ifa edilmemesi hâlinde ödenmesi kararlaştırılan edimdir. Aksi kararlaştırılmadıkça alacaklı **ya ifayı ya cezayı** ister (seçimlik ceza); ceza, ifanın belirlenen zamanda veya yerde yapılmaması için kararlaştırılmışsa alacaklı **ifayla birlikte cezayı** da isteyebilir. Alacaklı hiçbir zarara uğramamış olsa bile ceza ödenir; zararı cezayı aşıyorsa borçlunun kusurunu ispat ederek aşan kısmı da isteyebilir. Hâkim **aşırı gördüğü** ceza koşulunu **kendiliğinden indirir** (m. 182/3). Ancak 6102 sayılı Türk Ticaret Kanunu gereği tacir sıfatıyla taahhüt edilen ceza koşulunun aşırılığı nedeniyle indirilmesi istenemez.
 
+:::ornek Örnek 8 — İşlem
+Alıcı Selin, satıcı Okan ile yaptığı sözleşme sırasında açıkça **cayma parası** olarak 20.000 TL vermiştir. Daha sonra Okan, sözleşmeden dönmek istemektedir. TBK m. 178'e göre Okan'ın sözleşmeden dönebilmesi için Selin'e toplam ne kadar ödemesi gerekir?
+A) 10.000 TL
+B) 20.000 TL
+C) 30.000 TL
+D) 60.000 TL
+E) 40.000 TL
+---
+Çözüm: Doğru cevap **E**. Cayma parasını alan taraf sözleşmeden ancak **iki katını** vererek dönebilir: 20.000 × 2 = 40.000 TL. Bu tutarın 20.000 TL'si aldığı paranın iadesi, 20.000 TL'si ise caymanın bedelidir. B yalnız iadeyi karşılar; böyle olsaydı cayan taraf hiçbir bedel ödememiş olurdu. Parayı veren Selin dönmek isteseydi, verdiği 20.000 TL'yi bırakması yeterli olurdu. Dikkat: Para cayma parası değil **bağlanma parası** olarak verilseydi kural olarak sözleşmenin kurulduğunun kanıtı sayılır ve dönme hakkı vermezdi.
+:::
+
 ### Alacağın devri ve borcun üstlenilmesi
 
 **Alacağın devri (m. 183 vd.):** Alacaklı, kanun, sözleşme veya işin niteliği engel olmadıkça, borçlunun rızasını aramaksızın alacağını üçüncü bir kişiye devredebilir. Devir sözleşmesi **yazılı şekle** tabidir (m. 184). Borçlu, devirden önce devredene ödeme yapmışsa iyiniyetli olduğu ölçüde borcundan kurtulur. **Borcun üstlenilmesi** ise borçlunun değişmesidir ve borçlunun yerine yenisinin geçebilmesi için **alacaklının kabulü** gerekir (dış üstlenme); borçlu ile üstlenen arasındaki iç üstlenme sözleşmesi yalnız onları bağlar.
 
-:::ornek Örnek 4 — Zamanaşımı
+:::ornek Örnek 9 — Zamanaşımı
 Murat, Selim'e verdiği borç paranın ödeme tarihinden on bir yıl sonra alacak davası açmıştır. Selim ise davada zamanaşımı itirazında bulunmamıştır. Bu durumla ilgili aşağıdakilerden hangisi **doğrudur**?
 
 A) Hâkim zamanaşımını kendiliğinden göz önüne alarak davayı reddetmelidir.
@@ -291,7 +371,7 @@ E) Murat'ın dava açması zamanaşımını geriye etkili olarak ortadan kaldır
 Genel zamanaşımı süresi on yıldır (TBK m. 146) ve süre dolmuştur; ancak zamanaşımı **def'i** niteliğindedir ve hâkim bunu **kendiliğinden** dikkate alamaz (m. 161). Selim itiraz etmediği sürece hâkim alacak lehine karar verebilir. A, hak düşürücü süreye ilişkin kuralı zamanaşımına uygulamaktadır; B, zamanaşımının borcu sona erdirdiğini varsayar ki yanlıştır. D, ödünç verilen paranın anapara alacağını beş yıllık süreye sokmaktadır; oysa beş yıllık süre faizler gibi dönemsel edimlere ilişkindir. E'de ise dolmuş bir süreyi dava açmanın kesemeyeceği gözden kaçırılmıştır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 5 — İrade bozukluğu
+:::ornek Örnek 10 — İrade bozukluğu
 Antikacı Rıza, bir koleksiyoncuya sıradan bir vazoyu "Osmanlı saray eseri" diyerek bilerek sahte belgeyle satmıştır. Koleksiyoncu durumu sekiz ay sonra öğrenmiştir. Koleksiyoncunun hukuki durumu için aşağıdakilerden hangisi **doğrudur**?
 
 A) Sözleşme kesin hükümsüz olduğundan herkes bunu ileri sürebilir.
@@ -303,7 +383,7 @@ E) Sözleşme muvazaalı olduğundan geçersizdir.
 Satıcının bilerek gerçeğe aykırı bilgi vermesi **aldatmadır** (TBK m. 36). Aldatılan taraf, yanılması esaslı olmasa bile sözleşmeyle bağlı değildir. Bu hakkın kullanılma süresi aldatmanın öğrenildiği andan başlayarak **bir yıldır** (m. 39); sekiz ay geçtiğinden süre dolmamıştır (D yanlış). İrade bozukluğu kesin hükümsüzlük değil, iradesi sakatlanana bağlanmama hakkı veren bir sakatlıktır (A yanlış). Gabin koşulları (zor durum, deneyimsizlik) olayda belirtilmemiştir (C). Muvazaada tarafların ortak aldatma iradesi aranır (E). Koleksiyoncu ayrıca haksız fiil hükümlerine göre tazminat da isteyebilir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Sebepsiz zenginleşme
+:::ornek Örnek 11 — Sebepsiz zenginleşme
 Kira borcu olmadığı hâlde bunu bilen Kerem, ev sahibine "nasılsa iyi bir insan" diyerek fazladan bir aylık kira tutarında ödeme yapmıştır. Daha sonra bu parayı geri istemiştir. Kerem'in talebi için aşağıdakilerden hangisi **doğrudur**?
 
 A) Sebepsiz zenginleşme gerçekleştiğinden her durumda geri isteyebilir.
@@ -314,6 +394,8 @@ E) Ödeme kira sözleşmesinin değişikliği sayılır.
 ---
 TBK m. 78'e göre borçlu olmadığı bir borcu **kendi isteğiyle** ödeyen kişi, ödemeyi **borçlu olduğu yanılgısıyla** yaptığını ispat etmedikçe geri isteyemez. Kerem borçlu olmadığını bilmektedir; yanılgı yoktur. Dolayısıyla A ve B yanlıştır. Ödeme bir haksız fiil değildir (D). Tek başına bir ödeme sözleşme değişikliği iradesi taşımaz (E). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bağlanma parası ile cayma parasını karıştırmayın; cayma parasında "veren bırakır, alan iki katını verir" kuralı işlem sorularının temelidir.
 
 ## 11. Özet Tablo
 
@@ -339,6 +421,8 @@ TBK m. 78'e göre borçlu olmadığı bir borcu **kendi isteğiyle** ödeyen ki�
 - Kusursuz sorumlulukta "kusursuz" kelimesi, **zarar görenin kusur ispat etmek zorunda olmadığı** anlamına gelir; sorumlu her zaman kurtulamaz değildir.
 :::
 
+**Sınav ipucu:** Tabloyu çalışırken her satır için bir olay örneği uydurun; olaylı sorularda kavramı tanımak kolaylaşır.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **Kurum tanıma soruları:** Olay anlatılır, kurumun adı sorulur (gabin mi, aldatma mı, muvazaa mı?). Anahtar ipuçları: "zor durumdan yararlanma" gabin; "bilerek yanlış bilgi" aldatma; "üçüncü kişileri aldatmak için görünüşte işlem" muvazaa; "ağır ve yakın tehlike" korkutma.
@@ -348,6 +432,8 @@ TBK m. 78'e göre borçlu olmadığı bir borcu **kendi isteğiyle** ödeyen ki�
 5. **"Hangisi değildir" tipi:** Muvazaa, ibra, takas, imkânsızlık gibi kavramlar irade bozuklukları veya sona erme sebepleri arasına karıştırılarak sorulur; her listeyi eksiksiz bilin.
 
 Çalışırken her maddeyi bir günlük hayat örneğiyle eşleştirin: Market fiyat etiketi (öneri), apartmandan düşen kiremit (yapı maliki), komşunun köpeği (hayvan bulunduran), yanlış hesaba yatan para (sebepsiz zenginleşme). Bu yöntem, uzun olay sorularında kurumu hızlıca tanımanızı sağlar.
+
+**Sınav ipucu:** Olaylı sorularda önce taraflar arasındaki ilişkiyi (sözleşme var mı, kim kime borçlu) çizin; seçenekleri ancak bundan sonra okuyun.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, 6098 sayılı Türk Borçlar Kanunu'nun genel hükümler kısmının (m. 1–206) yürürlükteki metni esas alınarak, HMGS ve KPSS A grubu hukuk kapsamı göz önünde tutularak özgün olarak hazırlanmıştır. Tacirler arasındaki ceza koşulu indirimi bakımından 6102 sayılı Türk Ticaret Kanunu'nun ilgili hükmü saklıdır. Örnekler kurgusaldır; faiz oranları gibi değişebilen düzenlemeleri güncel resmî metinden takip ediniz.

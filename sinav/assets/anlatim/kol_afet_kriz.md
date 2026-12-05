@@ -38,6 +38,8 @@ Basit bir formül olarak risk, **tehlike ile zarar görebilirliğin birleşimidi
 
 Bazı olaylar birden fazla kategoride değerlendirilebilir; örneğin orman yangını doğal nedenlerle başlayabileceği gibi insan eliyle de başlayabilir.
 
+**Sınav ipucu:** "Tehlike önlenemez, zarar görebilirlik azaltılabilir" mantığı sık sorulur: Risk düşürmeye yönelik seçenekler çoğunlukla yapıları, yerleşimi veya hazırlığı iyileştiren önlemlerdir; doğa olayını "ortadan kaldıran" seçenek çeldiricidir.
+
 ## 2. Türkiye'de Afet Yönetiminin Kurumsal Yapısı
 
 ### AFAD
@@ -62,6 +64,8 @@ Türkiye'de acil durumlarda aranacak **tek acil çağrı numarası 112'dir.** Es
 ### Toplanma alanları
 
 **Afet ve acil durum toplanma alanları**, afet sonrasında halkın güvenle bir araya gelmesi, bilgilendirilmesi ve ilk ihtiyaçlarının karşılanması için **önceden belirlenen** açık alanlardır. Vatandaşların kendi bölgelerindeki toplanma alanını bilmesi hazırlık aşamasının önemli bir parçasıdır.
+
+**Sınav ipucu:** AFAD'ın kuruluş kanununu (5902), bağlı olduğu bakanlığı (İçişleri) ve ildeki en üst sorumluyu (vali) birlikte hatırlayın; TAMP'ta "güvenlik ve trafik" hizmet grubunun kollukla ilişkisi sık sorulur.
 
 ## 3. Bütünleşik Afet Yönetimi Döngüsü
 
@@ -97,6 +101,8 @@ Dere yataklarında yapılaşmanın yasaklanması, sel riskini **kalıcı olarak 
 İki aşama da afet **öncesine** aittir; fark amaçtadır. **Zarar azaltma** riskin kendisini kalıcı olarak küçültür (dayanıklı bina, dere yatağına yapılaşma yasağı, istinat duvarı). **Hazırlık** ise riski değiştirmez, afet geldiğinde daha iyi müdahale edebilmek için kapasite kurar (plan, tatbikat, eğitim, afet çantası, erken uyarı). Ayrıca AFAD'ın kuruluşta Başbakanlığa bağlı olduğu, 2018'den beri İçişleri Bakanlığına bağlı olduğu unutulmamalıdır; "AFAD kurulduğundan beri İçişleri Bakanlığına bağlıdır" ifadesi tarihsel olarak doğru değildir.
 :::
 
+**Sınav ipucu:** Aşama sorularında eylemin zamanına bakın: afetten önce kalıcı riski düşüren önlem **zarar azaltma**, afete karşı müdahale kapasitesini artıran plan ve tatbikat **hazırlık**, afet anındaki çalışma **müdahale**, sonraki yeniden yapılanma **iyileştirme** aşamasıdır.
+
 ## 4. Kolluğun Afet ve Kriz Anındaki Görevleri
 
 ### Başlıca görevler
@@ -130,6 +136,20 @@ Büyük olaylarda uluslararası uygulamada yaygın olan **olay komuta sistemi** 
 
 Kitlesel ölümlü afetlerde hayatını kaybedenlerin **parmak izi, DNA ve diş kayıtları** gibi bilimsel yöntemlerle tanımlanmasına **afet kurbanlarının kimliklendirilmesi** denir. Bu çalışmada ölüm öncesi (yakınlardan toplanan) ve ölüm sonrası (cesetten elde edilen) veriler karşılaştırılır. Görsel teşhis, afet koşullarında tek başına güvenilir kabul edilmez.
 
+:::ornek Örnek 2 — Olumsuz kök (görev ayrımı)
+Büyük bir depremden sonra afet bölgesinde görevlendirilen kolluk birimine aşağıdaki işlerden hangisinin verilmesi kolluğun görev alanına **uygun değildir**?
+
+A) Hasarlı binalarda yapısal hasar tespiti yaparak binaların kullanılabilirliğine karar vermek
+B) Boşaltılan konut ve işyerlerini yağmaya karşı korumak
+C) Ambulans ve arama-kurtarma araçları için acil durum koridoru açmak
+D) Kayıp ihbarlarını kayda alıp kimliklendirme çalışmalarına destek olmak
+E) Çadır kentlerde ve yardım dağıtım noktalarında kamu düzenini sağlamak
+---
+Hasar tespiti teknik uzmanlık gerektirir ve ilgili teknik kurumların (mühendis ekiplerinin) görevidir; kolluk bu tespiti yapmaz, yalnızca tehlikeli yapıların çevresinde güvenlik çemberi oluşturur. B (yağmanın önlenmesi), C (trafik ve acil durum koridoru), D (kayıp kişi ve kimlik tespiti) ve E (kamu düzeni) metinde sayılan doğrudan kolluk görevleridir. Bu tür sorularda "teknik karar", "tıbbi tedavi", "ruhsat" gibi ifadeler başka kurumu işaret eder. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kolluğun görevleri "güvenlik, düzen, trafik, yağma, kayıp-kimlik" etrafında toplanır; teknik hasar tespiti, tıbbi tedavi ve ruhsat işlemleri başka kurumlara aittir. Olay komuta sisteminde "tek komuta" ve "ortak terminoloji" anahtar kavramlardır.
+
 ## 5. Triyaj
 
 ### Tanım ve amaç
@@ -157,7 +177,7 @@ Sahada yaygın kullanılan **START** (Basit Triyaj ve Hızlı Tedavi) yöntemind
 
 Kolluk görevlisi tıbbi personel değildir; ancak ilk ulaşan ekip olarak yürüyebilen yaralıları ayırma ve sağlık ekiplerinin çalışma alanını güvenli tutma gibi destek görevleri üstlenebilir.
 
-:::ornek Örnek 2 — Triyaj
+:::ornek Örnek 3 — Triyaj
 Bir otobüs kazasında olay yerine ulaşan sağlık ekibi, yaralıları triyaj sistemine göre ayırmaktadır. Ayağındaki kırık nedeniyle yürüyemeyen ancak bilinci açık, solunumu ve dolaşımı normal olan bir yolcu değerlendirilmektedir.
 
 Bu yolcu hangi renkle işaretlenmelidir?
@@ -170,6 +190,8 @@ E) Mavi
 ---
 Yolcu yürüyemediği için yeşil (A) olamaz. Solunumu, dolaşımı ve bilinci normal olduğundan hayati tehlike altında değildir; bu nedenle kırmızı (C) değildir. Siyah (D) hayatını kaybedenler içindir. Ciddi yaralı ancak müdahalesi bir süre ertelenebilir durumda olduğundan **sarı** kategoridedir (B). Mavi, yaygın dört renkli triyaj sisteminde yer almaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Triyaj sorularında sırayı izleyin: Yürüyebilen → yeşil; solunum yok (açılan hava yoluna rağmen) → siyah; solunum, dolaşım veya bilinçte bozukluk → kırmızı; geri kalan → sarı. Önce yürüme, sonra solunum kontrol edilir.
 
 ## 6. Kalabalık Yönetimi ve Toplumsal Olaylar
 
@@ -195,7 +217,7 @@ Klasik yaklaşımlar (ör. Le Bon), kalabalıktaki bireyin akılcılığını yi
 
 Toplantı ve gösteri yürüyüşü hakkı Anayasa'nın 34. maddesinde güvence altındadır; bu hakkın kullanımı **2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu** ile düzenlenir. Kanuna aykırı hâle gelen bir toplantının dağıtılmasında kolluk, kanunda öngörülen usule (dağılma çağrısı ve ihtar, dağılmamaları hâlinde kademeli zor kullanma) uyar.
 
-:::ornek Örnek 3 — Kalabalık yönetimi
+:::ornek Örnek 4 — Kalabalık yönetimi
 Bir futbol maçının bitiminde binlerce taraftar aynı anda stattan çıkmaya başlamıştır.
 
 Aşağıdaki durumlardan hangisi izdiham riskini **en çok** artırır?
@@ -208,6 +230,8 @@ E) Toplu taşıma seferlerinin artırılması
 ---
 Çıkış kapılarının kilitli veya daraltılmış olması, kalabalığı dar bir noktaya sıkıştırır ve ezilme riskini doğrudan artırır (C). A, B, D ve E ise akışı düzenleyen, yoğunluğu dağıtan ve riski azaltan önlemlerdir. Kalabalık yönetiminin temel ilkesi, kaçış ve dağılma yollarının **açık** bırakılmasıdır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Kalabalık sorularında çözüm genellikle "çıkışları açık tutma, iletişim kurma ve kademeli müdahale" yönündedir; izdihamın temel nedeni dar geçitlerde yoğunlaşmadır, bu nedenle kapıları kapatan veya daraltan seçenekler yanlıştır.
 
 ## 7. Olay Yeri Yönetimi
 
@@ -255,7 +279,7 @@ Bir delil bulunduğunda ilk yapılacak iş, **yerinden oynatılmadan önce foto�
 Meraklı bakışlardan korumak amacıyla cesedin üzerini rastgele bir örtüyle kapatmak, yanındaki eşyaları toplayıp kenara koymak veya "dağınık durmasın" diye odayı düzenlemek iyi niyetli ama **olay yeri güvenliğine aykırı** davranışlardır. Doğru yol, alanı kordon altına alıp meraklıları kordon dışında tutmak ve hiçbir şeye dokunmadan olay yeri inceleme ekibini beklemektir. Mahremiyeti korumak gerekiyorsa paravan gibi olay yerine temas etmeyen yöntemler tercih edilir ve yapılan her işlem kayda geçirilir.
 :::
 
-:::ornek Örnek 4 — Senaryo: Olay yerine ilk ulaşan ekip
+:::ornek Örnek 5 — Senaryo: Olay yerine ilk ulaşan ekip
 Bir ev içi silahlı saldırı ihbarına ilk ulaşan ekip, salonda yerde yatan ve hâlâ nefes alan bir yaralı görmüştür. Şüpheli olay yerinden kaçmıştır; yaralının yanında boş kovanlar bulunmaktadır.
 
 Ekibin yapması gereken **en doğru** işlem sırası aşağıdakilerden hangisidir?
@@ -268,6 +292,8 @@ E) Komşuları içeri alıp tanık olarak ifadelerini olay yerinde almak
 ---
 Olay yerine ilk ulaşan görevlinin önceliği **can güvenliğidir**: önce kendi güvenliği (şüpheli hâlâ evde mi?), ardından yaralıya yardım. Can kurtarma ile delil koruma çatışırsa önce hayat kurtarılır; ancak müdahale sırasında yapılan değişiklikler not edilir ve olay yeri korunur (B). A, delili insan hayatının önüne koyar. C, yaşayan bir kişiyi kaderine terk eder. D, gereksiz taşıma ve temizlikle hem yaralıya hem delillere zarar verir. E, yetkisiz kişileri olay yerine alarak iz karışmasına yol açar. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Olay yeri sorularında öncelik sırası sabittir: can güvenliği → yaralıya yardım → alanın korunması → delillerin belgelenmesi. "Delile dokunmadan önce belgeleme" ve "delil zincirinin kesintisizliği" en sık sorulan iki ilkedir.
 
 ## 8. Özel Tehlike Durumları
 
@@ -283,6 +309,22 @@ Sahipsiz ve şüpheli bir paket bulunduğunda kolluğun ilk yapması gereken, **
 ### Kimyasal, biyolojik, radyolojik ve nükleer (KBRN) olaylar
 
 Kimyasal madde sızıntısı olan bir olay yerine yaklaşırken **rüzgârı arkaya alarak** (rüzgârın geldiği yönden), mümkünse **yüksek bir noktadan** ve **güvenli mesafeden** yaklaşılır. Rüzgârın estiği yönde durmak, gaz bulutunun görevliye ulaşmasına neden olur. Koruyucu ekipmanı olmayan görevli tehlikeli bölgeye girmez; alanı geniş tutarak çevreyi korur ve uzman ekipleri bekler.
+
+:::ornek Örnek 6 — Vaka/senaryo (KBRN yaklaşımı)
+Bir sanayi bölgesindeki tesisten zehirli gaz sızdığı ihbarı alınmıştır. Olay yerine giden ekip, rüzgârın **kuzeyden güneye doğru** estiğini tespit ediyor. Tesisin kuzeyinde bir tepe, güneyinde ise yerleşim alanına inen bir vadi bulunmaktadır. Ekipte KBRN koruyucu donanım yoktur.
+
+Bu durumda ekibin izlemesi gereken en doğru yol aşağıdakilerden hangisidir?
+
+A) Vadiden, güney yönünden hızla tesise girerek sızıntının kaynağını kapatmak
+B) Gaz bulutunu daha iyi görmek için tesisin güneyindeki yerleşim alanında beklemek
+C) Tesise en kısa yoldan ulaşmak için rüzgâr yönünü dikkate almadan ilerlemek
+D) Kuzeydeki tepeden, güvenli mesafede konumlanıp alanı geniş tutarak uzman ekipleri beklemek
+E) Doğu ya da batıdan yaklaşıp koruyucu donanım olmadan tesise girmek
+---
+Rüzgâr kuzeyden estiğine göre "rüzgârı arkaya almak" kuzey tarafında durmak demektir; kuzeydeki tepe aynı zamanda **yüksek nokta** koşulunu da sağlar. Koruyucu donanımı olmayan ekip tehlikeli bölgeye girmez, alanı korur ve uzman ekipleri bekler. A ve B, gazın taşındığı **rüzgâr altı** (güney) yönündedir ve vadi gibi alçak noktalarda gaz birikebilir. C rüzgâr kuralını yok sayar. E ise donanımsız müdahaleyi önerdiği için yanlıştır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Şüpheli pakette "dokunma, boşalt, haber ver"; KBRN olayında "rüzgârı arkaya al, yüksekte dur, uzak dur" kalıplarını ezberleyin. Rüzgâr yönü verilen sorularda rüzgârın **geldiği** tarafı bulun.
 
 ## 9. Özet Tablo
 
@@ -311,6 +353,8 @@ Kimyasal madde sızıntısı olan bir olay yerine yaklaşırken **rüzgârı ark
 - **Kalabalıkta altın kural:** Kalabalığa kaçacak yer bırak.
 :::
 
+**Sınav ipucu:** Özet tablodaki kavram çiftlerini (zarar azaltma–hazırlık, risk yönetimi–kriz yönetimi, iç çember–dış çember) karşılaştırmalı tekrar edin; eşleştirme soruları bu çiftleri hedefler.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -321,7 +365,7 @@ Kimyasal madde sızıntısı olan bir olay yerine yaklaşırken **rüzgârı ark
 4. **Olay yeri vakaları:** İlk ulaşan görevlinin önceliği, olay yerine aykırı davranış, delil ambalajı, delil zinciri.
 5. **Kalabalık yönetimi:** İzdihamı artıran durum, temel ilkeler.
 
-:::ornek Örnek 5 — Delil zinciri
+:::ornek Örnek 7 — Delil zinciri
 Bir cinayet soruşturmasında olay yerinde bulunan bıçak, laboratuvara gönderilmeden önce iki gün boyunca kimin muhafazasında kaldığı kayda geçirilmeden bir dolapta bekletilmiştir.
 
 Bu durumun en önemli sonucu aşağıdakilerden hangisidir?
@@ -335,7 +379,7 @@ E) Hiçbir sonucu yoktur; önemli olan bıçağın bulunmasıdır.
 Delilin el değiştirdiği her aşamanın kesintisiz kaydına **delil zinciri** denir. İki günlük kayıtsız süre, delilin bu sürede değiştirilmediğinin kanıtlanmasını zorlaştırır ve delilin **güvenilirliğini tartışmalı** hâle getirir (B). A bilimsel olarak genelleme yapar; C ve D'nin hukuki dayanağı yoktur; E ise delil zincirinin önemini yok sayar. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Afet kavramı
+:::ornek Örnek 8 — Afet kavramı
 Bir olayın "afet" olarak nitelendirilmesinde **en belirleyici** unsur aşağıdakilerden hangisidir?
 
 A) Olayın doğa kaynaklı olması
@@ -347,7 +391,7 @@ E) Olayın birden fazla ili etkilemesi
 Afet; doğa, teknoloji veya insan kaynaklı olabilir, bu nedenle A belirleyici değildir. Can kaybı (B) her afette olmayabilir; can kaybı olan her olay da afet değildir. Medya ilgisi (C) ve birden fazla ili etkilemesi (E) tanım unsuru değildir. Afeti acil durumdan ayıran temel ölçüt, **etkilenen toplumun kendi kaynaklarıyla baş edememesi**, yani yerel kapasitenin aşılmasıdır (D). **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 7 — Olay yeri çemberi
+:::ornek Örnek 9 — Olay yeri çemberi
 Bir patlama olayının olay yerinde oluşturulan iç güvenlik çemberine aşağıdakilerden hangisinin girmesine izin verilir?
 
 A) Olay yerini merak eden yüksek rütbeli bir amirin
@@ -364,6 +408,8 @@ E) Yakınını arayan vatandaşların
 - Afet döngüsünü bir daire üzerinde çizin ve her aşamaya üçer örnek yazın.
 - Triyaj renklerini tek bir yaralı vakası üzerinden "yürüyor mu – nefes alıyor mu – dolaşım – bilinç" sırasıyla çalışın.
 - Olay yeri sorularında "bu davranış delile dokunuyor mu, olay yerine yeni iz bırakıyor mu?" sorusunu sorun; dokunan seçenek büyük olasılıkla yanlış davranıştır, ancak can kurtarma istisnasını unutmayın.
+
+**Sınav ipucu:** Senaryo sorularında önce "kim, nerede, hangi aşamada?" sorularını yanıtlayın; aşama belirlendiğinde doğru eylem genellikle kendiliğinden ortaya çıkar.
 
 :::dayanak Kaynak ve dayanak
 5902 sayılı Afet ve Acil Durum Yönetimi Başkanlığının Teşkilat ve Görevleri Hakkında Kanun; Türkiye Afet Müdahale Planı (TAMP); AFAD terminolojisi; 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu; 1982 Anayasası m.34; 5271 sayılı CMK'nın delil ve el koymaya ilişkin hükümleri. Triyaj ve olay yeri inceleme bilgileri alandaki genel kabul görmüş uygulamalara dayanır; kurumların iç talimatları ayrıntıda farklılık gösterebilir. TAMP'taki hizmet gruplarının adları ve seviye tanımları plan güncellemeleriyle değişebilir. Metin özgün olarak hazırlanmıştır.

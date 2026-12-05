@@ -32,6 +32,8 @@
 
 YDS, YÖKDİL ve YDT'de zaman soruları genellikle iki ipucuna dayanır: **cümledeki zaman zarfı** (since, ago, by the time, so far…) ve **cümleler/yan cümleler arasındaki zaman uyumu**. Bu anlatımın her bölümünde bu iki ipucunu nasıl yakalayacağınızı göreceksiniz.
 
+**Sınav ipucu:** Zaman sorularında önce "ne zaman?" (zaman), sonra "eylem nasıl görülüyor: tamamlanmış mı, süren mi?" (görünüş) sorusunu sorun. Şıkları bu iki eksene göre elemek, fiilin anlamını çözmeye çalışmaktan çok daha hızlıdır.
+
 ## 2. Şimdiki Zamanlar: Simple Present ve Present Continuous
 
 ### Simple Present (Geniş Zaman)
@@ -77,6 +79,27 @@ Bazı fiiller hem durum hem eylem anlamı taşır; eylem anlamındayken -ing ala
 Şıklarda "is knowing, are believing, is belonging" gibi biçimler gördüğünüzde bunları büyük olasılıkla eleyebilirsiniz.
 :::
 
+:::ornek Örnek 1 — Hatalı cümleyi bulma (durum fiilleri)
+Aşağıdaki cümlelerden hangisi dil bilgisi bakımından **hatalıdır**?
+
+A) Most researchers are knowing that the sample size of the study is too small.
+B) The committee is considering a new proposal on water management this week.
+C) This soup tastes rather salty, so I won't finish it.
+D) The chef is tasting the sauce to check whether it needs more pepper.
+E) The museum belongs to a private foundation established in 1950.
+---
+"Know" bir **durum (stative) fiilidir**; zihinsel bir hâli anlatır ve normal anlamında sürerlik (-ing) almaz. Doğrusu: "Most researchers **know** that…" (Araştırmacıların çoğu örneklemin çok küçük olduğunu bilir.)
+
+- B) "Consider" burada "değerlendirmek, üzerinde düşünmek" eylemi anlatır; bu anlamda Present Continuous ile kullanılabilir ("this week" geçici süreci destekler).
+- C) "Taste" burada "tadı … olmak" anlamında durum fiilidir ve doğru biçimde Simple Present ile kullanılmıştır.
+- D) "Taste" burada "tadına bakmak" anlamında bilinçli bir eylemdir; Present Continuous doğrudur. C ile D birlikte, aynı fiilin anlamına göre iki kullanımını gösterir.
+- E) "Belong to" durum fiilidir ve Simple Present ile doğru kullanılmıştır.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Şıklarda *-ing* biçimi gördüğünüzde fiilin durum mu eylem mi bildirdiğini kontrol edin; *know, believe, belong, contain, depend, own* gibi fiillerin sürerli biçimi neredeyse her zaman çeldiricidir. *Think, have, see, taste* gibi iki anlamlı fiillerde ise cümlenin anlamına bakın.
+
 ## 3. Geçmiş Zamanlar: Past Simple, Past Continuous, used to ve would
 
 ### Past Simple (Di'li Geçmiş)
@@ -119,6 +142,31 @@ Tek bir zaman farkı, olayların sırasını tamamen değiştirir. YDS'deki çev
 Bu yapılar şunlarla karıştırılmamalıdır:
 - **be used to + V-ing / isim:** bir şeye alışkın olmak. *I am used to working at night.* (Gece çalışmaya alışkınım.)
 - **get used to + V-ing / isim:** bir şeye alışmak (süreç). *You will soon get used to the climate.* (Yakında iklime alışacaksın.)
+
+:::ornek Örnek 2 — Diyalog tamamlama (used to / would)
+**Selin:** You grew up in a fishing village, didn't you? What were the summers like?
+
+**Mert:** Wonderful. Every morning my grandfather ---- me to the harbour, and we ---- the boats come in.
+
+**Selin:** That sounds lovely. Do you still go back there?
+
+A) has taken / were watched
+B) is used to taking / watch
+C) had taken / have watched
+D) would take / would watch
+E) was taking / are watching
+---
+Mert, çocukluğunda **düzenli olarak tekrarlanan** geçmiş alışkanlıkları anlatıyor ("every morning"). Geçmişte tekrarlanan **eylemler** için *used to* ya da *would* kullanılır; seçeneklerde bu işlevi doğru biçimde karşılayan "would take / would watch"tur. Anı anlatan bu tür metinlerde *would*, tekrarlanan eylemleri canlı bir anlatı tonuyla aktarır.
+
+- A) Present Perfect bitmiş çocukluk dönemiyle kullanılmaz; "were watched" edilgendir ve öznesi "we" olan cümlede anlamsızdır.
+- B) "Be used to + -ing" bir şeye **alışkın olmayı** anlatır, geçmiş alışkanlığı değil; ayrıca zaman şimdiki zamandır.
+- C) Past Perfect için önce gelen ikinci bir geçmiş olay yoktur; "have watched" bitmiş dönemle çelişir.
+- E) Past Continuous tek bir anda süren eylemi anlatır, "every morning" ile bildirilen tekrar için uygun değildir; "are watching" şimdiki zamandır.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** "Every summer, whenever, as a child" gibi tekrar ve geçmiş dönem ipuçları *used to / would* ister; ancak *would* durum fiilleriyle (*be, have, live*) kullanılmaz. *Be/get used to*'dan sonra -ing geldiğini ve anlamın "alışkın olmak" olduğunu unutmayın.
 
 ## 4. Present Perfect ve Present Perfect Continuous
 
@@ -173,7 +221,7 @@ live, work, teach, study gibi fiillerde iki biçim arasındaki fark çok azdır:
 "*I have finished the report yesterday.*" cümlesi **yanlıştır**. "Yesterday, ago, last year, in 2010, when I was young" gibi bitmiş zaman ifadeleri Present Perfect ile birlikte kullanılamaz; doğrusu *I finished the report yesterday.* olur. Tersine, "since 2010, so far, over the last decade, in recent years" gibi bugüne uzanan ifadeler Past Simple ile kullanılmaz. Şunu da unutmayın: "**in 2010**" Past Simple ister, "**since 2010**" Present Perfect ister. İki ifade arasındaki tek kelimelik fark, doğru şıkkı değiştirir.
 :::
 
-:::ornek Örnek 1 — Present Perfect / Past Simple ayrımı
+:::ornek Örnek 3 — Present Perfect / Past Simple ayrımı
 Although renewable energy ---- only a small share of global electricity in the early 2000s, its contribution ---- considerably over the last fifteen years.
 
 A) has provided / increased
@@ -191,6 +239,8 @@ Cümlede iki ayrı zaman ipucu vardır. "**In the early 2000s**" bitmiş, belirl
 
 **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** "Last year, in 2010, ago" gibi bitmiş zaman ifadesi gördüğünüz anda Present Perfect içeren şıkları eleyin; "since, for the past/last …, so far, up to now" gördüğünüzde ise önce Present Perfect (Continuous) şıklarına bakın.
 
 ## 5. Past Perfect ve Past Perfect Continuous
 
@@ -227,6 +277,29 @@ Yapısı **had been + V-ing**'dir. Geçmişteki bir noktaya kadar **bir süre de
 - *Her eyes were red because she had been crying.* (Gözleri kızarmıştı çünkü ağlıyordu/ağlamıştı.)
 
 "**for + süre**" ile birlikte **geçmişte bir referans noktası** (when/before/until + V2) görüyorsanız Past Perfect Continuous'u düşünün.
+
+:::ornek Örnek 4 — İngilizceden Türkçeye çeviri
+"By the time the firefighters arrived, the fire had already destroyed most of the historic library's manuscripts."
+
+Bu cümlenin en doğru Türkçe karşılığı hangisidir?
+
+A) İtfaiyeciler geldiğinde yangın, tarihî kütüphanenin el yazmalarının çoğunu yok ediyordu.
+B) İtfaiyeciler gelene kadar yangının tarihî kütüphanedeki el yazmalarının çoğunu yok etmesi bekleniyordu.
+C) İtfaiyeciler geldikten sonra yangın, tarihî kütüphanenin el yazmalarının çoğunu yok etti.
+D) Yangın tarihî kütüphanenin el yazmalarının çoğunu yok edince itfaiyeciler hemen geldi.
+E) İtfaiyeciler gelinceye kadar yangın, tarihî kütüphanenin el yazmalarının çoğunu çoktan yok etmişti.
+---
+"By the time … arrived" (gelinceye kadar / geldiklerinde) ile **Past Perfect** "had already destroyed" (çoktan yok etmişti) birlikte, yıkımın itfaiyecilerin gelişinden **önce tamamlandığını** gösterir. E seçeneği hem sıralamayı hem "already" (çoktan) vurgusunu korur.
+
+- A) "Yok ediyordu" Past Continuous karşılığıdır; eylemin bittiğini değil sürdüğünü söyler.
+- B) "Bekleniyordu" kaynak cümlede olmayan bir tahmin anlamı ekler.
+- C) "Geldikten sonra" olayların sırasını tersine çevirir.
+- D) Neden-sonuç ilişkisi ve "hemen" kaynak cümlede yoktur; sıra da değişmiştir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Cümlede iki geçmiş olay varsa "hangisi önce?" sorusunu sorun; önce olan Past Perfect'tir. "By the time, before, after, when, until" ile kurulan geçmiş cümlelerinde Past Perfect'in hangi yarıda olduğunu belirlemek şık sayısını genellikle ikiye indirir.
 
 ## 6. Gelecek Zaman Biçimleri
 
@@ -267,7 +340,7 @@ Ayrıca olağan akış içinde zaten gerçekleşecek eylemleri kibarca sormak i�
 
 **Future Perfect Continuous (will have been + V-ing):** Gelecekteki bir noktaya kadar **ne kadar süredir** devam ediyor olacağını anlatır: *By June, I will have been teaching for twenty years.* (Hazirana kadar yirmi yıldır öğretmenlik yapıyor olacağım.)
 
-:::ornek Örnek 2 — Gelecek zaman ve zaman yan cümlesi
+:::ornek Örnek 5 — Gelecek zaman ve zaman yan cümlesi
 By the time the new metro line ---- into service, the city council ---- nearly three billion liras on the project.
 
 A) will come / spent
@@ -285,6 +358,8 @@ E) is coming / spends
 
 **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Gelecek zaman sorularında "by + gelecek zaman ifadesi" (by 2030, by the end of next year) Future Perfect'in en güçlü işaretidir. "When, as soon as, before, by the time" ile başlayan yan cümlede *will* bulunan şıkları hemen eleyin.
 
 ## 7. Zaman Yan Cümleleri ve Zaman Uyumu
 
@@ -317,6 +392,27 @@ Haber verme fiili (said, told, reported, claimed) geçmiş zamandaysa, aktarıla
 
 Aktarılan bilgi **hâlâ geçerli bir genel doğruysa** kayma zorunlu değildir: *The teacher explained that water **boils** at 100°C at sea level.* (Öğretmen suyun deniz seviyesinde 100°C'de kaynadığını açıkladı.)
 
+:::ornek Örnek 6 — Cümle tamamlama
+By the time the rescue team reached the remote mountain village, ----.
+
+A) the storm had cut off the road and most residents had taken shelter in the school
+B) the storm cuts off the road and most residents take shelter in the school
+C) the storm will have cut off the road and most residents will take shelter
+D) the storm has cut off the road and most residents have taken shelter in the school
+E) the storm is cutting off the road while most residents are taking shelter
+---
+Yan cümle "By the time the rescue team **reached**" Past Simple ile geçmişte bir referans noktası kurar. Ana cümle, bu noktadan **önce tamamlanmış** olayları anlatmalıdır; bu da **Past Perfect** (had cut off / had taken) ister. (Kurtarma ekibi uzak dağ köyüne ulaştığında fırtına yolu kesmiş, köylülerin çoğu okula sığınmıştı.)
+
+- B) Simple Present genel doğru ya da alışkanlık anlatır; geçmişteki tek olayla uyumsuzdur.
+- C) Future Perfect, "by the time" yan cümlesi **şimdiki zamanda** (reaches) olsaydı uygun olurdu; burada zaman uyumu bozulur.
+- D) Present Perfect, geçmişte tamamlanmış ve bitmiş bir referans noktasına bağlanamaz.
+- E) Present Continuous zaman uyumunu tamamen bozar.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Cümle tamamlama sorularında önce verilen yarının fiil zamanını işaretleyin, ardından şıklarda aynı zaman düzlemine (geçmiş, şimdi, gelecek) ait olmayanları toplu hâlde eleyin. Zaman yan cümlesindeki fiil, ana cümlenin zaman düzlemini belirler.
+
 ## 8. Zaman Zarfları: Hızlı Tanıma Tablosu
 
 Sınavda zaman sorularının yaklaşık olarak çoğu, cümledeki zaman zarfının doğru okunmasıyla çözülür. Aşağıdaki tablo, ipucu → zaman eşleşmesini topluca verir:
@@ -335,7 +431,7 @@ Sınavda zaman sorularının yaklaşık olarak çoğu, cümledeki zaman zarfın�
 | until/before + bitmiş geçmiş dönem (Until the 1950s…) | Past Simple ya da Past Perfect (bağlama göre) |
 | throughout + bitmiş dönem (throughout the 19th century) | Past Simple |
 
-:::ornek Örnek 3 — Past Perfect Continuous
+:::ornek Örnek 7 — Past Perfect Continuous
 The volunteers ---- for survivors under the rubble for almost three days when they finally ---- a faint voice.
 
 A) have been searching / hear
@@ -354,7 +450,7 @@ E) are searching / will hear
 **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 4 — Since kalıbı
+:::ornek Örnek 8 — Since kalıbı
 Since the first vaccines ---- in the late eighteenth century, millions of lives ---- from diseases that were once fatal.
 
 A) had developed / were saved
@@ -373,7 +469,7 @@ E) developed / are saving
 **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 5 — Bitmiş dönem tuzağı
+:::ornek Örnek 9 — Bitmiş dönem tuzağı
 Throughout the nineteenth century, horse-drawn carriages ---- the main means of transport in European cities, but they ---- almost entirely by motor vehicles today.
 
 A) have been / were replaced
@@ -392,7 +488,7 @@ E) would be / will be replaced
 **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — No sooner / Hardly devrik yapısı
+:::ornek Örnek 10 — No sooner / Hardly devrik yapısı
 No sooner ---- the agreement than protests ---- in several cities.
 
 A) the government signed / had broken out
@@ -410,7 +506,7 @@ E) the government had signed / were breaking out
 **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Anlamca en yakın cümle (YDS çeviri mantığı)
+:::ornek Örnek 11 — Anlamca en yakın cümle (YDS çeviri mantığı)
 "Yeni yönetmelik yürürlüğe girdiğinde şirket üretim yöntemlerini çoktan değiştirmişti."
 
 Bu cümlenin en doğru İngilizce karşılığı hangisidir?
@@ -430,6 +526,8 @@ Türkçe cümlede "değiştirmişti" geçmişteki bir andan (yönetmeliğin yür
 
 **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Zarf tablosunu ezberlemek yararlıdır; ancak sınavda tek bir zarfa değil, cümledeki tüm zaman ifadelerine birlikte bakın. "Recently, already, just" gibi esnek zarflar tek başına karar verdirmez.
 
 ## 9. Özet Tablo
 
@@ -458,6 +556,8 @@ Türkçe cümlede "değiştirmişti" geçmişteki bir andan (yönetmeliğin yür
 - **used to + V1** = eskiden …-ırdı; **be used to + V-ing** = …-maya alışkın olmak.
 :::
 
+**Sınav ipucu:** Tabloyu sınavdan önce "ipucu kelime → zaman" eşlemesi olarak tekrar edin; soru çözerken zihninizde bu eşleme hızlı bir eleme listesi işlevi görür.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Soru tipleri
@@ -475,6 +575,8 @@ Türkçe cümlede "değiştirmişti" geçmişteki bir andan (yönetmeliğin yür
 - **Edilgen kontrolü:** Doğru zamanı bulduğunuz hâlde iki şık kalıyorsa farkı büyük olasılıkla çatıdadır.
 - **"Tuzak zarflar":** "Recently" hem Present Perfect hem (belirli zaman bağlamında) Past Simple ile kullanılabilir; "already" Past Perfect ile de gelir; "until" geçmiş dönemde Past Simple ya da Past Perfect isteyebilir. Tek kelimeye değil, cümlenin bütün zaman çizgisine bakın.
 - **Akademik metin dili:** YDS ve YÖKDİL cümleleri çoğunlukla bilimsel bulgulara, tarihsel olaylara ve istatistiklere dayanır. "Over the past decades, studies have shown…" (bugüne uzanan), "In the 1920s, scientists believed…" (kapanmış dönem) gibi kalıplar sürekli tekrarlanır; bu kalıpları okuma pratiğiyle pekiştirin.
+
+**Sınav ipucu:** Zaman sorularında süreyi korumak için önce iki boşluktan **daha kolay** olanını çözün; çoğu zaman tek boşluğun doğru cevabı şıkların dördünü eler.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, YDS, YÖKDİL ve YDT İngilizce sınavlarının dil bilgisi kapsamı ile MEB ortaöğretim İngilizce dersi öğretim programındaki zaman kazanımları esas alınarak, standart İngilizce dil bilgisi başvuru eserlerinde genel kabul gören kurallar doğrultusunda özgün olarak hazırlanmıştır. Örnek cümle ve sorular bu anlatım için yazılmıştır. Bazı kullanımlarda (ör. before/after ile Past Perfect'in isteğe bağlı olması, "No sooner did …" biçimi) kaynaklar arasında küçük farklar bulunabilir; sınavda en standart kalıbı tercih edin.

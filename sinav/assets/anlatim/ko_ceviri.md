@@ -33,6 +33,8 @@ Bu soru tipinde yanlış şıklar rastgele değil, **sistematik** olarak üretil
 
 Bu tablo, çeviri sorusunu çözerken **neye bakmanız gerektiğinin** de listesidir.
 
+**Sınav ipucu:** Çeviri sorusunda doğru şık, kaynak cümledeki her öğeyi (özne, nesne, zaman, olumsuzluk, kip) eksiksiz taşıyan şıktır; tek bir öğeyi değiştiren ya da metinde olmayan bir anlam ekleyen şıkkı elemek için önce bu öğeleri listeleyin.
+
 ## 2. Korece ile Türkçe: Benzerlikler ve Farklar
 
 Korece ile Türkçe, dilbilgisi bakımından birbirine şaşırtıcı ölçüde yakındır. Bu yakınlık çeviriyi kolaylaştırır; ancak aradaki farklar da çeldiricilerin kaynağıdır.
@@ -54,6 +56,8 @@ Korece ile Türkçe, dilbilgisi bakımından birbirine şaşırtıcı ölçüde 
 | Sayma sözcükleri | 사과 세 개 — üç (tane) elma; Türkçede çoğunlukla çevrilmez. |
 | Belirlilik ve çoğul | Korecede çoğul eki (-들) isteğe bağlıdır: 학생이 많아요 — öğrenci çok (çok öğrenci var). |
 
+**Sınav ipucu:** Korecede özne sıkça düşer; Türkçeye çevirirken özneyi yüklemdeki kişi ve saygı eklerinden (-시-) ve bağlamdan çıkarın. Şıklarda özneyi açıkça yanlış kişiye bağlayan seçenek çoğu zaman çeldiricidir.
+
 ## 3. Adım Adım Çeviri Yöntemi
 
 Korece cümle, Türkçede olduğu gibi asıl bilgiyi **sonda** taşır. Bu yüzden çözümlemeye yüklemden başlamak en güvenli yoldur.
@@ -67,6 +71,8 @@ Korece cümle, Türkçede olduğu gibi asıl bilgiyi **sonda** taşır. Bu yüzd
 7. **Kelimeleri doğrulayın.** Kalan şıklar arasında fark tek bir kelimedeyse (asker–polis, satmak–satın almak), kelime bilginizi kullanın.
 
 Bu sırayla ilerleyen öğrenci, çoğu soruda ilk üç adımda şıkların üçünü eler; geriye kalan iki şık arasındaki farkı ise dördüncü ve beşinci adım belirler.
+
+**Sınav ipucu:** Adım adım yöntemi her soruda aynı sırayla uygulayın: yüklem → zaman ve olumsuzluk → özne ve nesne → bağlama ekleri → zarflar. Sırayı korumak, uzun cümlelerde ayrıntı kaçırmayı önler.
 
 ## 4. Yüklem Sonlarının Türkçe Karşılıkları
 
@@ -130,6 +136,8 @@ E) Arkadaşım geçen hafta sonu dağa tırmanmayı önerdi ve ben de işim olma
 Cümle iki dolaylı anlatım içerir. Birincisi **가자고 했지만**: -자고 하다 bir **öneriyi** aktarır ("gidelim dedi, gitmeyi önerdi"); -지만 zıtlık kurar. İkincisi **못 간다고 했어요**: -ㄴ다고 하다 bir **bildirimi** aktarır, 못 ise "yapamama"dır: "gidemeyeceğimi söyledim". Arada **일이 있어서** sebep bildirir: "işim olduğu için". B'de öneri bildirime dönüşmüş ve 못 간다고 했어요 "gitmedim" olarak çevrilmiştir. C'de özneler yer değiştirmiştir. D'de öneri "emir"e, "gidemem" de "gitmek istemiyorum"a dönüşmüştür. E'de 이번 주말 (bu hafta sonu) "geçen hafta sonu" olmuş ve olumsuzluk kaybolmuştur. **Doğru cevap: A.**
 :::
 
+**Sınav ipucu:** Yüklem sonundaki -대요, -냐고 했어요, -자고 했어요, -(으)라고 했어요 gibi dolaylı anlatım eklerini görünce şıklarda "dedi, sordu, önerdi, söyledi" fiillerinden hangisinin geçtiğine bakın; bildirme, soru, öneri ve emir birbirine karıştırılarak çeldirici kurulur.
+
 ## 5. Olumsuzluk ve Niceleyiciler
 
 Olumsuzluğu kaçırmak, çeviri sorularında puan kaybının en sık nedenidir. Korecede olumsuzluk yalnızca 안 ve 못 ile değil, olumsuz anlamlı fiillerle ve olumsuzla kullanılan sözcüklerle de kurulur.
@@ -178,6 +186,22 @@ E) 회의에서 저만 물도 마셨어요.
 Türkçe cümlede iki kapsam öğesi vardır: "**ben de**" (başkaları gibi ben de) → **저도**; "**yalnızca su**" (sudan başka bir şey değil) → **물만**. B ikisini de doğru yere koyar. A'daki 저만 "yalnızca ben" anlamındadır: "Toplantıda yalnızca ben su içtim." C'deki 물도 "su da" anlamındadır: "Ben su da içtim." D olumsuzdur: "Ben de su içmedim." E'de "yalnızca ben su da içtim" gibi anlamsız bir birleşim vardır. Cümle: *Hoeui-eseo jeodo mulman masyeosseoyo.* **Doğru cevap: B.**
 :::
 
+:::ornek Örnek 3 — Anlamca en yakın cümle (kapsam)
+"회의에 온 사람이 세 명밖에 없었어요."
+
+Bu cümleye anlamca en yakın cümle hangisidir?
+
+A) 회의에 세 명이 안 왔어요.
+B) 회의에 세 명도 왔어요.
+C) 회의에 세 명 이상 왔어요.
+D) 회의에 아무도 안 왔어요.
+E) 회의에 세 명만 왔어요.
+---
+밖에 her zaman **olumsuz yüklemle** kullanılır ama anlamı olumludur: "yalnızca, -den başka … yok". Cümle "Toplantıya gelen kişi yalnızca üç kişiydi / Toplantıya sadece üç kişi geldi." demektir; çoğu zaman azlıktan duyulan hayal kırıklığını da taşır. E bu anlamı 만 ile olumlu yüklemle verir: "Toplantıya yalnızca üç kişi geldi." A olumsuzluğu gerçek olumsuzluk sanarak "üç kişi gelmedi" der. B'deki 도 "de, bile" anlamı katar. C "üçten fazla" diyerek kapsamı genişletir. D "hiç kimse gelmedi" diyerek olumsuzluğu tamamlar. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** 밖에 + olumsuz yüklem = 만 + olumlu yüklem eşitliğini ezberleyin; 아무도 + olumsuz "hiç kimse", 별로 + olumsuz "pek … değil", 전혀 + olumsuz "hiç, asla" anlamındadır. Olumsuz yüklemi gördüğünüz anda cümleyi olumsuz çevirmeyin, önce yanındaki niceleyiciye bakın.
+
 ## 6. Bağlama Ekleri: Mantıksal İlişkiyi Korumak
 
 Bağlama ekleri iki cümle arasındaki ilişkiyi kurar. Çeviri sorularında çeldiriciler, bu ilişkinin **türünü** (sebep yerine zıtlık) ya da **yönünü** (sebep ile sonucun yer değiştirmesi) bozar.
@@ -212,7 +236,7 @@ Korecede, Türkçede olduğu gibi **sebep önce, sonuç sonra** gelir; sebep bil
 
 -아서/어서 hem **sebep** hem **ardışıklık** bildirir; hangisinin geçerli olduğu bağlamdan anlaşılır. 늦게 일어나서 지각했어요 — "Geç kalktığım için geç kaldım" (sebep). 도서관에 가서 책을 빌렸어요 — "Kütüphaneye gidip kitap ödünç aldım" (ardışıklık). Ardışıklık anlamında ilk eylemin sonucu ikincisinde sürer (kütüphaneye gidip **orada** kitap almak).
 
-:::ornek Örnek 3 — Sebep ve beklenmedik sonuç (Korece → Türkçe)
+:::ornek Örnek 4 — Sebep ve beklenmedik sonuç (Korece → Türkçe)
 "아침에 알람이 안 울리는 바람에 첫 번째 수업에 늦었어요." cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Sabah ilk derse geç kaldığım için alarm çalmadı.
@@ -227,6 +251,22 @@ Yüklemden başlayalım: 늦었어요 "geç kaldım" (geçmiş). Bağlama eki **
 :::dikkat Sık yapılan hata: Sebep ile sonucun yerini değiştirmek
 Çeviri sorularının en klasik çeldiricisi, iki cümlenin içeriğini aynı bırakıp aralarındaki **yönü** değiştirmektir: "Çok çalıştığım için sınavı geçtim" yerine "Sınavı geçtiğim için çok çalıştım". Bu şık, tüm kelimeleri doğru içerdiği için cazip görünür. Korunmanın yolu basittir: Sebep bildiren eki (-아서, -(으)니까, -기 때문에, -는 바람에, 덕분에) **hangi cümlenin taşıdığını** bulun; Türkçede "-dığı için" ekini aynı cümleye koyun. Aynı kontrolü koşulda (-(으)면 hangi cümlede?) ve zıtlıkta (-지만 hangi cümlede?) da uygulayın.
 :::
+
+:::ornek Örnek 5 — Paragraf tamamlama
+요즘 많은 사람들이 출퇴근할 때 자전거를 이용한다. 자전거는 환경을 오염시키지 않고 건강에도 좋기 때문이다. ____. 그래서 시는 내년까지 자전거 도로를 더 만들 계획이다.
+
+Boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?
+
+A) 하지만 자동차는 여전히 아주 편리하다
+B) 버스 요금이 작년보다 조금 내렸다
+C) 나는 어렸을 때 자전거를 잘 못 탔다
+D) 그런데 자전거 도로가 부족해서 위험하다는 의견이 많다
+E) 자전거는 비싸서 사기가 어렵다
+---
+Boşluktan sonra gelen 그래서 "bu yüzden" bağlacı, boşluktaki cümlenin **belediyenin daha fazla bisiklet yolu yapma planının nedenini** vermesi gerektiğini gösterir. D bu nedeni sağlar: "Ancak bisiklet yolları yetersiz olduğu için tehlikeli olduğunu söyleyenler çok." Parçanın çevirisi: "Son zamanlarda pek çok kişi işe gidip gelirken bisiklet kullanıyor; çünkü bisiklet çevreyi kirletmiyor ve sağlığa da yararlı. Ancak bisiklet yollarının yetersizliği nedeniyle tehlikeli olduğu görüşü yaygın. Bu yüzden belediye gelecek yıla kadar daha fazla bisiklet yolu yapmayı planlıyor." A otomobile, B otobüs ücretine geçerek konudan ayrılır; C kişisel ve ilgisiz bir anıdır; E bisikletin pahalılığından söz eder ve yol yapımını açıklamaz. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Bağlama ekini çevirirken neden-sonuç yönünü Türkçede de koruyun: "A해서 B" yapısında A neden, B sonuçtur; şıklarda bu yönü tersine çeviren çeviri en yaygın çeldiricidir. Paragraf sorularında boşluğun ardındaki 그래서, 하지만, 그런데 gibi bağlaçlar boşluğa gelecek cümlenin işlevini belirler.
 
 ## 7. Sıfat-Fiil Zincirleri ve Uzun Cümleler
 
@@ -258,7 +298,7 @@ Korece uzun cümleler çoğunlukla **isim niteleyen cümlelerden** oluşur. Tür
 
 Bu yapı Türkçeye "galiba, sanırım, gibi görünüyor" ile aktarılır ve **kesin bilgi değildir**: 밖에 비가 오는 것 같아요 — "Galiba dışarıda yağmur yağıyor." Bunu "Dışarıda yağmur yağıyor" diye kesin çevirmek anlamı daraltır; sınavda "galiba / sanırım" içeren şık tercih edilmelidir.
 
-:::ornek Örnek 4 — Sıfat-fiil zinciri (Korece → Türkçe)
+:::ornek Örnek 6 — Sıfat-fiil zinciri (Korece → Türkçe)
 "어렸을 때 할머니께서 자주 만들어 주시던 음식을 오늘 처음으로 제가 직접 만들어 봤어요." cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Büyükannem bugün ilk kez benim için çocukluğumda sevdiğim yemeği yaptı.
@@ -269,6 +309,8 @@ E) Büyükannem çocukken sık sık yemek yapardı, ben de bugün onun için yem
 ---
 Önce ana yüklemi bulalım: **만들어 봤어요** — "yapmayı denedim, yaptım (deneyerek)"; özne **제가 직접** "ben kendim". Zaman: 오늘 처음으로 "bugün ilk kez". Nesne: 음식을 "yemeği". Bu nesneyi niteleyen zincir: [어렸을 때 할머니께서 자주 만들어 주시던] — "çocukken büyükannemin (bana) sık sık yaptığı". 께서 ve -시- özneyi büyükanne yapar; -아 주다 eylemin konuşan yararına yapıldığını, -던 geçmişte tekrarlanan eylemi gösterir. A'da özne büyükannedir; B'de verme yönü tersine dönmüştür (büyükanneme); D'de 만들다 "tatmak" olmuştur; E'de zaman ve yapı bozulmuştur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Uzun sıfat-fiil zincirlerinde nitelenen ismi bulup köşeli ayraçla yan cümleyi ayırın; Türkçeye "-en, -dığı" ile aktarırken yan cümlenin zamanını (-(으)ㄴ geçmiş, -는 şimdiki, -(으)ㄹ gelecek) korumayı unutmayın.
 
 ## 8. Edilgen, Ettirgen, Saygı ve Verme Yönü
 
@@ -301,7 +343,7 @@ Korece cümlede özne çoğu zaman düşer; bu durumda **saygı eki -시-** özn
 - 도와주시겠어요? — Bana yardım eder misiniz? (rica)
 - 도와드릴까요? — Size yardım edeyim mi? (teklif)
 
-:::ornek Örnek 5 — Saygı ve verme yönü (Korece → Türkçe)
+:::ornek Örnek 7 — Saygı ve verme yönü (Korece → Türkçe)
 "교수님께서 저에게 유학에 관한 좋은 책을 추천해 주셨어요." cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Ben profesörüme yurt dışında eğitimle ilgili iyi bir kitap önerdim.
@@ -316,6 +358,21 @@ E) Profesörüm yurt dışında eğitimle ilgili iyi bir kitap yazdı.
 :::dikkat Sık yapılan hata: Özneyi Türkçe şıkta kendiliğinden "ben" sanmak
 Korecede özne düşebildiği için öğrenciler özne yazılmayan cümleleri otomatik olarak "ben" diye çevirir. Oysa 어디에 가세요? cümlesindeki -세요 saygı eki, öznenin **dinleyici** olduğunu gösterir: "Nereye gidiyorsunuz?" (Konuşan kendisi için -시- kullanmaz.) Benzer biçimde 도와주시겠어요? "bana yardım eder misiniz?", 도와드릴까요? "size yardım edeyim mi?" anlamındadır; ilkinde yardım eden dinleyici, ikincisinde konuşandır. Özne düştüğünde **saygı ekine, verme fiilinin yönüne (주다 / 드리다) ve öneri–rica sonlarına** bakarak özneyi belirleyin.
 :::
+
+:::ornek Örnek 8 — Diyalog tamamlama (verme yönü)
+가: 짐이 많아 보이네요. 제가 ____?
+나: 네, 정말 감사합니다. 이것 좀 부탁해요.
+
+A) 들어 주실래요
+B) 들고 싶어요
+C) 들어 봤어요
+D) 들면 안 돼요
+E) 들어 드릴까요
+---
+Konuşan (제가) karşısındaki kişiye **yardım teklif etmektedir**: "Eşyanız çok görünüyor. Taşımamı ister misiniz?" Saygılı biçimde başkası için bir şey yapmayı -아/어 드리다, teklifi -(으)ㄹ까요 ifade eder: **들어 드릴까요?** İkinci konuşanın teşekkürü ve "şunu rica edeyim" demesi de teklifi doğrular. A (들어 주실래요) karşı taraftan **rica** etmektir ("taşır mısınız?") ve 제가 öznesiyle uyuşmaz. B istek, C deneyim ("taşıdım/denedim"), D yasak ("taşırsam olmaz") bildirir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** -아/어 주다 ve -아/어 드리다'da yardımın kimden kime gittiğini belirleyin: -아/어 주세요 rica, -아/어 드릴까요 teklif, -아/어 주셨어요 "bana yaptı (saygılı)". Edilgen ve ettirgen fiillerde ise Türkçede de aynı yapıyı (-il-, -dir-) kullanarak çevirin.
 
 ## 9. Sayılar, Saatler, Tarihler ve Karşılaştırma
 
@@ -338,7 +395,7 @@ Sayılar, çeviri sorularında en kolay bozulabilen ayrıntıdır; çünkü şı
 
 **Karşılaştırma yönü:** A은/는 B보다 … yapısında 보다 ekini alan B, **ölçüttür**: 이 문제는 그 문제보다 훨씬 어려워요 = "Bu soru o sorudan çok daha zor." Yaş ve miktar farkı da aynı mantıkla aktarılır: 형은 저보다 세 살 많아요 = "Ağabeyim benden üç yaş büyük." Artış ve azalışta 늘다 / 증가하다 (artmak), 줄다 / 감소하다 (azalmak), 오르다 (yükselmek), 떨어지다 (düşmek) fiillerine dikkat edin.
 
-:::ornek Örnek 6 — Sayı ve karşılaştırma (Korece → Türkçe)
+:::ornek Örnek 9 — Sayı ve karşılaştırma (Korece → Türkçe)
 "올해 자동차 수출은 작년보다 15퍼센트 늘었지만 수입은 오히려 줄었어요." cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Bu yıl otomobil ithalatı geçen yıla göre yüzde 15 arttı, ihracat ise azaldı.
@@ -349,6 +406,8 @@ E) Bu yıl otomobil ihracatı ve ithalatı geçen yıla göre yüzde 15 arttı.
 ---
 Cümle iki kısımdan oluşur ve **-지만** ("ama") ile bağlanır. Birinci kısım: 올해 (bu yıl) 자동차 수출 (otomobil ihracatı) 작년보다 (geçen yıla göre) 15퍼센트 늘었다 (yüzde 15 arttı). İkinci kısım: 수입은 (ithalat ise) 오히려 (aksine, tersine) 줄었다 (azaldı). A'da ihracat ile ithalat yer değiştirmiştir. B'de artış ve azalış ters çevrilmiştir. C'de karşılaştırmanın yönü bozulmuştur: ölçüt "geçen yıl" değil, karşılaştırılan "bu yıl"dır. E'de ithalatın azaldığı bilgisi kaybolmuştur. 수출 / 수입 (ihracat / ithalat) ve 늘다 / 줄다 (artmak / azalmak) çiftleri, sınavın sevdiği kelime tuzaklarındandır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Korecede iki sayı sistemi bulunduğundan sayıları her zaman birimle birlikte okuyun; 만 temelli büyük sayılarda ve 보다 ile kurulan karşılaştırmalarda hangi öğenin daha fazla olduğunu ayrıca kontrol edin.
 
 ## 10. Türkçe → Korece Yönünde Yapı Eşleştirme
 
@@ -383,7 +442,7 @@ Türkçe cümleyi Koreceye çevirirken (ya da Korece şıklar arasından doğru 
 | kimse … -madı | 아무도 … 안/않다 | Kimse gelmedi. — 아무도 안 왔어요. |
 | henüz … -madı | 아직 안 … -았/었다 | Henüz bitmedi. — 아직 안 끝났어요. |
 
-:::ornek Örnek 7 — Türkçe → Korece (amaç ve karar)
+:::ornek Örnek 10 — Türkçe → Korece (amaç ve karar)
 "Sağlığım için bu yıldan itibaren her gün yürüyüş yapmaya karar verdim." cümlesinin en uygun Korece karşılığı hangisidir?
 
 A) 건강 때문에 작년부터 매일 산책을 했어요.
@@ -395,7 +454,7 @@ E) 건강을 위해서 올해부터 일주일에 한 번 산책하기로 했어�
 Türkçe cümlenin öğeleri: "sağlığım için" (amaç) → **건강을 위해서**; "bu yıldan itibaren" → **올해부터**; "her gün" → **매일**; "yürüyüş yapmaya karar verdim" → **산책하기로 했어요** (-기로 하다 "karar vermek"). B hepsini doğru içerir. A'da 때문에 "yüzünden" anlamındadır, amaç değil sebep bildirir; ayrıca 작년부터 "geçen yıldan beri" ve 했어요 "yaptım" karar anlamını kaybettirir. C'de -고 싶어요 "istiyorum" anlamındadır, karar değil. D'de sebep (나빠서), süre (까지 "-e kadar") ve zorunluluk (-아야 하다) eklenmiştir. E'de 일주일에 한 번 "haftada bir" sıklığı bozmuştur. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Türkçe → Korece (eşzamanlılık ve özneler)
+:::ornek Örnek 11 — Türkçe → Korece (eşzamanlılık ve özneler)
 "Ben toplantıdayken müdür beni iki kez aramış." cümlesinin en uygun Korece karşılığı hangisidir?
 
 A) 제가 회의하는 동안 부장님께서 저에게 두 번 전화하셨대요.
@@ -406,6 +465,8 @@ E) 제가 회의하는 동안 부장님께서 저에게 한 번도 전화하지 
 ---
 Türkçe cümledeki öğeler: "ben toplantıdayken" → **제가 회의하는 동안** (-는 동안 "-iken, -dığı sürece"); "müdür" → saygı gösterilen özne **부장님께서**; "beni" → arama fiilinde alıcı **저에게**; "iki kez" → yerli sayı + 번: **두 번**; "aramış" → duyulan geçmiş: **전화하셨대요** (-았/었대요, "-mış, öyle söylendi"). A hepsini karşılar. B'de arayan ile aranan yer değiştirmiştir. C'de 2번 "iki numara" okunabilir ve zaman gelecektir. D'de -자마자 "-ar -maz" kullanılmış, eşzamanlılık bozulmuştur. E olumsuzdur: "hiç aramadı". **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Türkçe → Korece sorularda önce Türkçe cümledeki mantık ilişkisini (amaç, neden, eşzamanlılık) belirleyin ve yalnızca o ilişkiyi kuran eki taşıyan şıkları değerlendirin; ardından zaman ve özneyi kontrol edin.
 
 ## 11. Özet Tablo
 
@@ -438,6 +499,8 @@ Türkçe cümledeki öğeler: "ben toplantıdayken" → **제가 회의하는 �
 - **-(으)ㄴ/는 것 같다 = galiba;** kesin çeviri yapmayın.
 :::
 
+**Sınav ipucu:** Tablodaki her yapı için bir Korece, bir Türkçe örnek cümle yazın; sınavda yapılar tek başına değil, cümle içinde ve çoğu zaman bir başka yapıyla birlikte sorulur.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 Soru biçimi, sayısı ve dağılımı için güncel ÖSYM kılavuzu esas alınmalıdır. Korece çeviri soruları genel olarak iki yönde gelir:
@@ -454,6 +517,8 @@ Soru biçimi, sayısı ve dağılımı için güncel ÖSYM kılavuzu esas alınm
 - Uzun cümlelerde sıfat-fiil yapılarını ayraç içine alma alışkanlığı edinin; iskeleti bulan öğrenci, uzun cümleden korkmaz.
 - Sayıları (özellikle 만 ve 억 içeren) ve saat–süre ayrımını içeren cümleleri ayrıca çalışın; bu sorular dikkatle hızlı puan getirir.
 - Uygulamadaki hap bilgi kartları ve soru bankasıyla düzenli tekrar yapın; yanlış yaptığınız soruda **hangi ayrıntıyı** kaçırdığınızı not edin.
+
+**Sınav ipucu:** İki şık arasında kaldığınızda her birini Korece cümleye geri çevirin; kaynak cümlede karşılığı olmayan tek kelime içeren şıkkı eleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Korecenin standart dilbilgisi ve yazım kuralları ile yabancı dil olarak Korece öğretiminde genel kabul gören temel ve orta düzey (yaklaşık TOPIK I ve TOPIK II alt düzeylerine karşılık gelen) dilbilgisi ve söz varlığı kapsamı esas alınarak özgün olarak hazırlanmıştır. Okunuşlarda Güney Kore'nin resmî Latin harfli yazım sistemi (Revised Romanization) esas alınmıştır. Türkçe karşılıklar, anlamı eksiksiz aktaran en doğal çeviriyi hedefler; bazı yapılar (ör. -는데, -네요, -잖아요) bağlama göre farklı biçimlerde çevrilebilir. Sınav biçimine ilişkin bilgiler genel niteliktedir; soru sayısı, türü ve dağılımı için güncel ÖSYM kılavuzu esas alınmalıdır. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

@@ -43,6 +43,8 @@
 Hiyerarşi ile vesayeti ayırmanın anahtarı **tüzel kişiliktir.** Vali ile il müdürü aynı tüzel kişilik (Devlet) içindedir; ilişki **hiyerarşidir.** Vali ile belediye ayrı tüzel kişilerdir; ilişki **vesayettir.** Vesayet makamı belediye meclisi kararını kendi iradesiyle **değiştiremez**; ancak kanunun izin verdiği durumlarda onaylamayıp yeniden görüşülmesini isteyebilir veya yargıya taşıyabilir.
 :::
 
+**Sınav ipucu:** Kanunilik ilkesi sorularında idarenin düzenleyici işlem yetkisinin türev ve tamamlayıcı olduğunu, kanunun açıkça düzenlediği konuda kanuna aykırı düzenleme yapılamayacağını hatırlayın.
+
 ## 2. İdari İşlem: Tanımı ve Özellikleri
 
 **İdari işlem**, idarenin kamu gücüne dayanarak, idare hukuku alanında, **tek yanlı iradesiyle** yaptığı ve ilgililerin hukuki durumunda değişiklik meydana getiren hukuki tasarruftur.
@@ -65,6 +67,24 @@ Bu tanımı parçalara ayıralım:
 
 **Hukuka uygunluk karinesinin** en önemli sonucu, iptal davası açılmasının işlemin uygulanmasını **kendiliğinden durdurmamasıdır.** İşlemin uygulanmasını engellemek isteyen davacı, ayrıca **yürütmenin durdurulmasını** istemelidir.
 
+:::ornek Örnek 1 — Öncüllü
+İdari işlemin hukuki özelliklerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?
+
+I. İdari işlem, yetkili yargı merciince aksi saptanıncaya kadar hukuka uygun kabul edilir.
+
+II. İcrai nitelikteki idari işlem, başka bir makamın onayına gerek olmaksızın hukuki sonuç doğurur.
+
+III. İdare, kural olarak işlemini uygulayabilmek için önceden mahkemeden icra izni almak zorundadır.
+
+A) Yalnız I
+B) Yalnız III
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Çözüm: Doğru cevap **C**. I hukuka uygunluk karinesini, II icrailik özelliğini doğru biçimde anlatır. III yanlıştır: İdari işlemin **resen icra** özelliği gereği idare, işlemini yargı kararı almadan kendisi uygulayabilir (ör. kaçak yapının yıkımı). Özel hukukta alacaklının hakkını mahkeme ve icra yoluyla alması gerekirken idarenin bu yükten kurtulması, kamu gücü ayrıcalığının tipik görünümüdür. III'ü içeren B, D ve E yanlıştır; A ise II'yi dışarıda bırakır.
+:::
+
 ### İcrai olan ve olmayan işlemler
 
 İptal davası yalnızca **kesin ve yürütülmesi gereken** (icrai) işlemlere karşı açılabilir; bu husus ilk incelemede kendiliğinden gözetilir (İYUK m. 14/3). Şu işlemler kural olarak tek başına dava konusu olamaz:
@@ -74,6 +94,8 @@ Bu tanımı parçalara ayıralım:
 - **Bilgi verme işlemleri ve teyit işlemleri:** Önceki bir işlemi tekrarlayan, yeni bir hukuki sonuç doğurmayan yazılar.
 
 Hazırlık işlemindeki hukuka aykırılık, kesin işlemle birlikte dava edilerek ileri sürülebilir. Örneğin disiplin kurulunun hukuka aykırı biçimde oluşturulması, ceza kararına karşı açılan davada iptal sebebi olarak incelenir.
+
+**Sınav ipucu:** "Dava açılması işlemi durdurur mu?" sorusunun cevabı her zaman hayırdır; hukuka uygunluk karinesi nedeniyle ayrıca yürütmenin durdurulması istenmelidir.
 
 ## 3. İdari İşlemin Türleri
 
@@ -93,6 +115,31 @@ Hazırlık işlemindeki hukuka aykırılık, kesin işlemle birlikte dava ediler
 
 Şart işlemin özü şudur: Ahmet memur olarak atandığında, memurluğun aylık, izin, disiplin ve emeklilik kuralları Ahmet'e özgü olarak yazılmaz; **657 sayılı Kanun'daki statü** Ahmet'e uygulanmaya başlar. İşlem, kişiyi bu objektif statünün "şartını" gerçekleştirerek içine sokar.
 
+:::ornek Örnek 2 — Kavram eşleştirme
+Aşağıdaki idari işlemler ile Duguit sınıflandırmasındaki türler eşleştirilmiştir.
+
+I. Bir üniversitenin bütün öğrencilere uygulanacak yurt yönetmeliğini çıkarması
+
+II. Şartları taşıyan bir kamu görevlisinin emekliye ayrılması
+
+III. Bir kişiye, yalnız onun durumuna göre içeriği bireysel olarak belirlenen bir ödeme yükümlülüğünün tespit edilmesi
+
+a) Şart işlem
+
+b) Sübjektif işlem
+
+c) Kural işlem
+
+Buna göre doğru eşleştirme hangisidir?
+A) I-a, II-c, III-b
+B) I-b, II-a, III-c
+C) I-c, II-b, III-a
+D) I-c, II-a, III-b
+E) I-a, II-b, III-c
+---
+Çözüm: Doğru cevap **D**. Yönetmelik genel ve objektif bir hukuki durum yarattığından **kural işlemdir** (I-c). Emekliye ayırma, kişiyi kanunda önceden belirlenmiş genel emeklilik statüsüne sokar; statünün içeriği kişiye göre yazılmaz, bu nedenle **şart işlemdir** (II-a). İçeriği yalnız o kişiye özgü olarak belirlenen hukuki durum ise **sübjektif işlemdir** (III-b). A ve E yönetmeliği şart işlem sayar; B ve C ise emekliye ayırmayı sübjektif ya da kural işlem gibi değerlendirir. Ayırt edici soru: "Bu işlemle kişiye uygulanan kurallar önceden ve herkes için yazılmış mı?" Yazılmışsa şart işlemdir.
+:::
+
 ### İradenin oluşumu bakımından
 
 - **Basit işlem:** Tek bir makamın iradesiyle oluşur (kaymakamın ruhsat vermesi).
@@ -106,6 +153,8 @@ Terminoloji kaynaklara göre farklılık gösterir; sınavlarda belirleyici olan
 **Bağlı yetkide** kanun, belirli koşullar gerçekleştiğinde idarenin **hangi kararı vereceğini** de belirlemiştir; idarenin seçme serbestisi yoktur. Örneğin kanunda sayılan belgeleri eksiksiz sunan kişiye belirli bir belgenin verilmesi zorunluysa idare, belgeyi vermekle yükümlüdür.
 
 **Takdir yetkisinde** kanun idareye, aynı koşullar karşısında birden fazla karar arasından seçim yapma ya da karar alıp almama serbestisi tanır. Ancak takdir yetkisi **sınırsız değildir**: Kamu yararı, hizmet gerekleri, eşitlik ve ölçülülük ilkeleriyle sınırlıdır ve yargı denetimine tabidir. İdari yargı takdir yetkisinin **kullanılış biçiminin hukuka uygunluğunu** denetler; ancak idarenin yerine geçip "şu kararı vermeliydi" diyemez (yerindelik denetimi yasağı).
+
+**Sınav ipucu:** Duguit sınıflandırmasında şart işlem en çok karıştırılan türdür; kişiyi önceden yazılmış genel bir statüye sokan işlemler (atama, emekliye ayırma) şart işlemdir.
 
 ## 4. İdari İşlemin Unsurları ve Hukuka Aykırılık Hâlleri
 
@@ -165,7 +214,7 @@ Her idari işlemin genel amacı **kamu yararıdır.** Bazı yetkiler için kanun
 
 Amaç unsuru, iptal sebepleri içinde **ispatı en zor olanıdır**; çünkü idarenin gerçek amacı çoğu zaman işlem metninde görünmez. Yargı, olayın tüm koşullarından (zamanlama, benzer durumdaki kişilere farklı davranılması, işlemin gerekçesizliği) sonuca ulaşır.
 
-:::ornek Örnek 1 — Unsur tespiti
+:::ornek Örnek 3 — Unsur tespiti
 Bir ilçe belediye başkanı, seçim döneminde kendisini eleştiren bir işletmecinin kafeteryasının ruhsatını "gürültü şikâyetleri" gerekçesiyle iptal etmiştir. Yargılama sırasında son bir yılda işletmeyle ilgili tek bir şikâyet bulunmadığı, aynı caddedeki benzer işletmeler hakkında ise hiçbir işlem yapılmadığı anlaşılmıştır.
 
 Bu işlem öncelikle hangi unsurlar yönünden hukuka aykırıdır?
@@ -178,6 +227,8 @@ E) Yalnızca konu
 ---
 Gerekçe olarak gösterilen "gürültü şikâyetleri" gerçekte mevcut değildir; işlemin dayandığı olgu bulunmadığından **sebep** unsuru sakattır. Benzer işletmelere işlem yapılmaması ve eleştiri bağlamı ise işlemin kamu yararı yerine kişisel bir amaçla yapıldığını gösterir; bu da **amaç** sakatlığıdır. Belediye başkanı ruhsat konusunda yetkili olduğundan yetki unsuru (A, D) sorunlu değildir; ruhsat iptali kanunda öngörülen bir sonuç olduğundan konu (D, E) da sorun değildir. Usule ilişkin bir eksiklik belirtilmediğinden şekil (B) seçeneği de yanlıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Unsur sorularında sırayı izleyin: Kim yaptı (yetki), nasıl yaptı (şekil), neden yaptı (sebep), ne yaptı (konu), niçin yaptı (amaç)? Kişisel husumet içeren olaylarda amaç unsuru ön plandadır.
 
 ## 5. Yokluk ve İdari İşlemin Sona Ermesi
 
@@ -211,7 +262,7 @@ Birel işlemler kural olarak ilgiliye **yazılı bildirim (tebliğ)** ile; düze
 
 **Hukuka uygun işlemler geri alınamaz**; çünkü geçmişe etkili olarak kaldırılmaları kazanılmış hakları ihlal eder. Ancak kamu yararı gerektiriyorsa **ileriye etkili olarak kaldırılabilir.** Kaldırma ilgiliye zarar veriyorsa bu zarar, kusursuz sorumluluk ilkelerine göre tazmin edilebilir.
 
-:::ornek Örnek 2 — Geri alma ve kaldırma
+:::ornek Örnek 4 — Geri alma ve kaldırma
 Bir belediye, tüm koşulları taşıyan bir işletmeye 2020 yılında hukuka uygun olarak işyeri açma ruhsatı vermiştir. Sonraki yıllarda bölgenin imar planı değiştirilmiş ve bölge konut alanı ilan edilmiştir. Belediye 2026'da ruhsatı "2020 tarihinden itibaren geçersiz" sayan bir karar almıştır.
 
 Bu karar hakkında aşağıdakilerden hangisi doğrudur?
@@ -224,6 +275,8 @@ E) Belediye ruhsatı hiçbir şekilde ortadan kaldıramaz.
 ---
 Ruhsat verildiği tarihte **hukuka uygundur.** Hukuka uygun işlem geçmişe etkili olarak ortadan kaldırılamaz; aksi, işletmecinin 2020–2026 arasında edindiği hakları ortadan kaldırır. Bu nedenle kararın "2020'den itibaren" etkili olması hukuka aykırıdır. Belediye, değişen imar durumu karşısında kamu yararı gereği ruhsatı **ileriye etkili** olarak kaldırabilir. B seçeneği hukuka uygun işlemleri de kapsadığı için yanlıştır. C yanlıştır; sonradan değişen koşullar işlemi yokluk derecesinde sakatlamaz. D ve E ise idarenin kendi işlemini kaldırma yetkisini yok sayar. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Geri alma geçmişe, kaldırma ileriye etkilidir; hukuka uygun işlem geri alınamaz, yalnız kaldırılabilir. Yokluk ise süreye bağlı olmaksızın her zaman ileri sürülebilir.
 
 ## 6. Kamu Hizmeti
 
@@ -262,6 +315,8 @@ Bazı kaynaklar **bedelsizlik** ilkesini de sayar; ancak bu genel bir ilke deği
 
 İmtiyaz ile ruhsat karıştırılmamalıdır: İmtiyazda **idare ile özel kişi arasında bir sözleşme** vardır ve hizmet kişiye devredilir. Ruhsatta ise sözleşme yoktur; idare **tek yanlı bir izin işlemiyle** faaliyete olanak tanır ve denetler.
 
+**Sınav ipucu:** Kamu hizmeti ilkelerinde "değişkenlik" idareye hizmeti tek yanlı değiştirme yetkisi, "süreklilik" ise grev kısıtlamaları gibi sonuçlar verir; ilke ile sonucu eşleştiren sorulara hazırlıklı olun.
+
 ## 7. İdari Sözleşmeler
 
 İdare iki tür sözleşme yapabilir: **özel hukuk sözleşmeleri** (Hazine taşınmazının kiraya verilmesi, kırtasiye alımı) ve **idari sözleşmeler.** Bir sözleşmenin idari sözleşme sayılması için öğreti ve içtihatta üç ölçüt birlikte aranır:
@@ -292,7 +347,7 @@ Bu yetkilerin karşılığında karşı tarafın en önemli güvencesi **mali de
 
 İdarenin yaptığı bir sözleşme özel hukuk sözleşmesi olsa bile, sözleşmenin **yapılmasından önceki** ihale aşamasındaki kararlar (ihaleye katılma yasağı, ihalenin iptali, ihale komisyonu kararı) idari işlemdir ve sözleşmeden **ayrılabilir.** Bu işlemlere karşı idari yargıda iptal davası açılabilir. Sözleşme imzalandıktan sonra ifadan doğan uyuşmazlıklar ise sözleşmenin niteliğine göre adli veya idari yargıda görülür.
 
-:::ornek Örnek 3 — İdari sözleşme ve mali denge
+:::ornek Örnek 5 — İdari sözleşme ve mali denge
 Bir büyükşehir belediyesi, şehir içi otobüs hatlarını 15 yıllık imtiyaz sözleşmesiyle bir şirkete devretmiştir. Üçüncü yılda belediye, yeni açılan bir hastaneye ulaşımı sağlamak amacıyla şirketin işlettiği hatların güzergâhını tek yanlı olarak uzatmış ve sefer sayısını artırmıştır.
 
 Bu durumla ilgili aşağıdakilerden hangisi doğrudur?
@@ -305,6 +360,8 @@ E) Şirket hizmeti derhâl durdurarak belediyeyi zorlayabilir.
 ---
 İmtiyaz sözleşmesi tipik bir **idari sözleşmedir**; idare kamu yararı ve **değişkenlik ilkesi** gereği hizmetin koşullarını tek yanlı değiştirebilir. Bu yetki **mali dengenin korunması** yükümlülüğüyle sınırlıdır; artan maliyetin karşılanması gerekir (idarenin eylemi kuramı). A, idari sözleşmenin özel hukuk sözleşmesinden farkını göz ardı eder. B'nin hukuki dayanağı yoktur. D yanlıştır; uyuşmazlık idari yargının (veya öngörülmüşse tahkimin) konusudur. E, **süreklilik ilkesine** aykırıdır; imtiyazcı hizmeti kendiliğinden durduramaz. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** İdari sözleşmede idarenin üstün yetkilerinin karşılığı, karşı tarafın mali dengenin korunmasını isteme hakkıdır; bu ikiliyi birlikte düşünün.
 
 ## 8. Kolluk
 
@@ -336,7 +393,7 @@ Kolluk; düzenleyici işlemler (yönetmelik, genel emir), birel işlemler (izin,
 - **Özel amaç:** Kolluk yetkisi yalnızca kamu düzeni için kullanılabilir; mali gelir sağlamak gibi başka amaçlarla kullanılması yetki saptırmasıdır.
 - **Yargısal denetim:** Kolluk işlemleri ve eylemleri yargı denetimine tabidir; bu faaliyetten doğan zararlar idarece tazmin edilir.
 
-:::ornek Örnek 4 — Kolluk ve ölçülülük
+:::ornek Örnek 6 — Kolluk ve ölçülülük
 Bir ilçede gece saatlerinde bir eğlence mekânından kaynaklanan gürültüye ilişkin şikâyetler üzerine kaymakamlık, ilçedeki tüm eğlence mekânlarını süresiz olarak kapatma kararı almıştır.
 
 Bu kararın hukuki değerlendirmesi bakımından aşağıdakilerden hangisi en doğrudur?
@@ -349,6 +406,8 @@ E) Kolluk tedbirleri yargı denetimine tabi değildir.
 ---
 Gürültünün önlenmesi, **genel esenlik (huzur)** unsurunu korumaya yönelik **önleyici** bir faaliyettir; bu nedenle idari kolluktur, A yanlıştır. Sorun tek bir işletmeden kaynaklandığı hâlde tüm işletmelerin **süresiz** kapatılması, amaca ulaşmak için **gerekli** olandan çok daha ağır bir tedbirdir; ölçülülük ilkesine aykırıdır. C, kolluk yetkisinin sınırlarını yok sayar. D'de kavram karışıklığı vardır. E ise Anayasa m. 125 ile bağdaşmaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** İdari kolluk önleyici, adli kolluk suç işlendikten sonra soruşturmaya yönelik faaliyettir; aynı görevli iki sıfatla da hareket edebilir, belirleyici olan faaliyetin amacıdır.
 
 ## 9. Kamu Malları ve Kamulaştırma
 
@@ -373,6 +432,19 @@ Kamulaştırmada yargı yolu ikiye ayrılır ve sınavlarda sık sorulur:
 - **Bedelin tespiti ve taşınmazın idare adına tescili** davaları **adli yargıda (asliye hukuk mahkemesi)** görülür.
 
 İdarenin kamulaştırma yapmadan özel mülkiyetteki bir taşınmazı fiilen kullanmaya başlaması **kamulaştırmasız el atmadır**; bu, hukuka aykırı bir eylem niteliğindedir ve tazminat sorumluluğu doğurur.
+
+:::ornek Örnek 7 — Vaka
+Karayolu yapımı için tarlası kamulaştırılan Zeynep, hem kamu yararı kararının hukuka aykırı olduğunu hem de belirlenen bedelin taşınmazın gerçek değerinin çok altında kaldığını düşünmektedir. Zeynep'in başvuracağı yargı yolları bakımından aşağıdakilerden hangisi doğrudur?
+A) Kamulaştırma işlemine karşı idari yargıda iptal davası açabilir; bedele ilişkin uyuşmazlık ise adli yargıda (asliye hukuk mahkemesinde) görülür.
+B) Her iki uyuşmazlık da idare mahkemesinde tek bir tam yargı davasıyla görülür.
+C) Her iki uyuşmazlık da asliye hukuk mahkemesinde görülür.
+D) Kamulaştırma işlemine karşı Anayasa Mahkemesine bireysel başvuru yapması zorunludur.
+E) Bedel peşin ödendiğinden Zeynep hiçbir dava açamaz.
+---
+Çözüm: Doğru cevap **A**. Kamulaştırmada yargı yolu ikiye ayrılır: Kamu yararı kararı ve kamulaştırma kararı **idari işlem** olduğundan bunlara karşı idari yargıda **iptal davası** açılır; bedelin tespiti ve tescil ise **adli yargının** (asliye hukuk mahkemesi) görevindedir. B ve C bu ayrımı yok sayar. D yanlıştır; bireysel başvuru ancak olağan yollar tüketildikten sonra gidilebilecek ikincil bir yoldur. E ise Anayasa m. 125'teki yargı yolunun açıklığı ilkesine aykırıdır.
+:::
+
+**Sınav ipucu:** Kamulaştırmada "işlem idari yargı, bedel adli yargı" kuralı neredeyse her sınavda farklı bir olayla karşınıza çıkar.
 
 ## 10. İdari Yargı: 2577 Sayılı İYUK Çerçevesinde Dava Türleri ve Usul
 
@@ -405,6 +477,17 @@ Kamulaştırmada yargı yolu ikiye ayrılır ve sınavlarda sık sorulur:
 
 - **İYUK m. 10:** İlgililer, haklarında idari davaya konu olabilecek bir işlem veya eylemin yapılması için idareye başvurabilir. Kanunda öngörülen süre içinde cevap verilmezse istek **reddedilmiş sayılır (zımni ret)** ve dava açma süresi işlemeye başlar.
 - **İYUK m. 11:** İdari dava açmadan önce, dava açma süresi içinde, üst makama (üst makam yoksa işlemi yapan makama) başvurularak işlemin kaldırılması, geri alınması, değiştirilmesi veya yeni bir işlem yapılması istenebilir. Bu başvuru **işlemekte olan dava açma süresini durdurur.** İsteğin reddi veya zımni ret üzerine süre kaldığı yerden işlemeye devam eder.
+
+:::ornek Örnek 8 — İşlem
+Hakkında idare mahkemesinde dava açılabilecek bir işlem tebliğ edilen Murat, altmış günlük dava açma süresinin **20. gününde** İYUK m. 11 uyarınca üst makama başvurarak işlemin geri alınmasını istemiştir. Üst makam başvuruyu açıkça reddetmiş ve ret cevabı Murat'a tebliğ edilmiştir. Özel bir kanun hükmü bulunmadığına göre Murat'ın ret cevabının tebliğinden sonra dava açmak için kaç günü kalmıştır?
+A) 20
+B) 30
+C) 60
+D) 50
+E) 40
+---
+Çözüm: Doğru cevap **E**. İYUK m. 11'e göre üst makama başvuru işlemekte olan dava açma süresini **durdurur**; ret üzerine süre **kaldığı yerden** işlemeye devam eder. Altmış günün yirmisi kullanıldığından kalan süre 60 − 20 = **40 gündür**. C, sürenin baştan başladığını varsayar; bu "kesilme" mantığıdır ve m. 11'de geçerli değildir. A kullanılan süreyi, B ise vergi mahkemesindeki dava açma süresini verir. D hiçbir hesapla eşleşmez.
+:::
 
 ### Tam yargı davasında özel kurallar
 
@@ -449,6 +532,8 @@ Anayasaya göre idarenin her türlü eylem ve işlemine karşı yargı yolu aç�
 **"Dava açmak işlemin uygulanmasını durdurur"** ifadesi yanlıştır. Hukuka uygunluk karinesi gereği işlem uygulanmaya devam eder; durdurmak için ayrıca **yürütmenin durdurulması** istenmelidir ve iki şart **"ve"** bağlacıyla birlikte aranır. Ayrıca iptal davasında **menfaat**, tam yargı davasında **hak** ihlali aranır; bu iki kavramı yer değiştiren seçenekler en sık çeldiricidir.
 :::
 
+**Sınav ipucu:** Süre hesabı sorularında m. 11 başvurusunun süreyi durdurduğunu (kaldığı yerden devam), adli yargının görevsizlik kararında ise adli yargıda dava açılan tarihin esas alındığını ayırt edin.
+
 ## 11. İdarenin Sorumluluğu
 
 Anayasa m. 125/son: **"İdare, kendi eylem ve işlemlerinden doğan zararı ödemekle yükümlüdür."** İdarenin sorumluluğu, kusur sorumluluğu ve kusursuz sorumluluk olarak ikiye ayrılır. Her iki durumda da zararın **gerçekleşmiş (veya kesin olarak gerçekleşecek)**, **kişisel** ve idarenin eylem veya işlemiyle **illiyet bağı** içinde olması gerekir. İlliyet bağını kesen sebepler **mücbir sebep, zarar görenin kusuru** ve **üçüncü kişinin kusurudur**; bunlar sorumluluğu kaldırabilir veya azaltabilir.
@@ -478,7 +563,7 @@ Terör kaynaklı zararlar bakımından ayrıca **5233 sayılı Terör ve Terörl
 
 **Fedakârlığın denkleştirilmesinde** kritik ölçüt, zararın **özel** (herkese değil, belirli kişilere yönelik) ve **olağan dışı** (herkesin katlanması gereken olağan külfetleri aşan) olmasıdır. Yol çalışması nedeniyle bir günlük trafik sıkışıklığına uğrayan sürücünün zararı olağandır; ancak aylarca kapalı kalan bir dükkânın zararı özel ve olağan dışıdır.
 
-:::ornek Örnek 5 — Sorumluluk türü
+:::ornek Örnek 9 — Sorumluluk türü
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) İtfaiyenin ihbara rağmen saatler sonra gelmesi nedeniyle evin tamamen yanması — Hizmet kusuru
@@ -494,7 +579,7 @@ Anayasa m. 129/5'e göre kamu görevlilerinin **yetkilerini kullanırken** işle
 **Hizmet kusuru ile kusursuz sorumluluk** sıkça karıştırılır. Soruda "idarenin herhangi bir aksaklığı yoktu", "faaliyet hukuka uygundu" gibi ifadeler varsa kusursuz sorumluluk (risk, sosyal risk veya fedakârlığın denkleştirilmesi) aranmalıdır. "Geç geldi", "denetlemedi", "uyarı levhası koymadı" gibi ifadeler ise **hizmet kusurunu** gösterir. Ayrıca **sosyal risk** toplumsal olaylara (terör, toplumsal kargaşa), **risk** ise idarenin kendi tehlikeli araç ve faaliyetlerine ilişkindir.
 :::
 
-:::ornek Örnek 6 — Dava türü ve süre
+:::ornek Örnek 10 — Dava türü ve süre
 Ankara'da yaşayan bir kamu görevlisine, 10 Mart günü tebliğ edilen bir işlemle başka bir ile atandığı bildirilmiştir. Görevli, atamanın hukuka aykırı olduğunu düşünmekte, ayrıca yeni ile taşınma nedeniyle uğrayacağı zararı da talep etmek istemektedir. Görevli, dava açmadan önce Bakanlığa başvurarak işlemin geri alınmasını istemiştir.
 
 Bu durumla ilgili aşağıdakilerden hangisi **yanlıştır**?
@@ -507,6 +592,8 @@ E) Görevli, yürütmenin durdurulmasını talep edebilir.
 ---
 Hukuka uygunluk karinesi gereği dava açılması işlemin uygulanmasını **kendiliğinden durdurmaz**; bunun için ayrıca yürütmenin durdurulması istenmeli ve iki şartın birlikte varlığı gösterilmelidir. Bu nedenle D yanlıştır. A, İYUK m. 12'ye; B, m. 11'e; C, m. 7'ye uygundur. E ise m. 27'deki imkândır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Sorumluluk sorularında önce kusur olup olmadığını, kusur varsa hizmet kusuru mu kişisel kusur mu olduğunu belirleyin; kamu görevlisine doğrudan dava açılamaz, idare rücu eder.
 
 ## 12. Özet Tablo
 
@@ -534,6 +621,8 @@ Hukuka uygunluk karinesi gereği dava açılması işlemin uygulanmasını **ken
 **"YŞSKA"** (Yetki, Şekil, Sebep, Konu, Amaç) → beş unsur, beş iptal sebebi. **Geri alma geçmişe, kaldırma geleceğe.** **Yetki devri sorumluluğu taşır, imza devri taşımaz.** **İptal davası menfaat, tam yargı hak ister.** Yürütmenin durdurulmasında **"ve"** bağlacını unutmayın. Kamu görevlisinin kusurundan doğan dava **idareye** açılır, idare **rücu** eder.
 :::
 
+**Sınav ipucu:** Özet tablodaki dava türü, süre ve görevli merci sütunlarını birlikte tekrar etmek olaylı soruların çoğunu çözmeye yeter.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -544,7 +633,7 @@ Hukuka uygunluk karinesi gereği dava açılması işlemin uygulanmasını **ken
 4. **Yargı yolu soruları:** Hangi uyuşmazlık idari, hangisi adli yargıda? Kamulaştırma bedeli adli, kamulaştırma işlemi idari; idarenin özel hukuk sözleşmesi adli, ihale sürecindeki ayrılabilir işlemler idari.
 5. **"Hangisi yapılamaz?" soruları:** Yerindelik denetimi, idari işlem niteliğinde karar verme, takdir yetkisini kaldırma idari yargı için yasaktır.
 
-:::ornek Örnek 7 — Yerindelik denetimi
+:::ornek Örnek 11 — Yerindelik denetimi
 Bir idare mahkemesi, belediyenin bir mahallede park yapılmasına ilişkin kararını incelemektedir. Aşağıdakilerden hangisi mahkemenin yetkisi **dışında** kalır?
 
 A) Kararı alan belediye meclisinin usulüne uygun toplanıp toplanmadığını incelemek
@@ -562,6 +651,8 @@ A şekil, B konu, C amaç, E sebep unsurlarının denetimidir ve hukuka uygunluk
 - İYUK'un m. 2, 7, 9–15, 20, 27 ve 28. maddelerini kanun metninden en az bir kez okuyun; HMGS'de doğrudan madde içeriği sorulabilmektedir.
 - Kusursuz sorumluluk ilkelerini, Danıştay içtihatlarından bilinen tipik olaylarla (terör, askerî atış, kamu inşaatı) eşleştirerek çalışın.
 - Teşkilat, kamu görevlileri ve disiplin konularını "İdare (KPSS)" anlatımıyla birlikte tekrar edin; HMGS soruları bu konuları idari işlem kuramıyla birleştirerek sorar.
+
+**Sınav ipucu:** İdari yargı hukuka uygunluk denetimi yapar; seçeneklerde "daha uygun bir karar" veya "yerindelik" ifadesi görürseniz mahkemenin yetkisi dışında olduğunu düşünün.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 1982 Türkiye Cumhuriyeti Anayasası (2709 sayılı; özellikle m. 46, 123–129, 138, 155, 159), 2577 sayılı İdari Yargılama Usulü Kanunu (m. 2, 7, 9–15, 20, 27, 28 ve kanun yollarına ilişkin hükümler), 2942 sayılı Kamulaştırma Kanunu ve 5233 sayılı Kanun ile idare hukuku öğretisinde genel kabul gören kavramlar esas alınarak HMGS ve KPSS A grubu kapsamına göre özgün olarak hazırlanmıştır. İdari işlem türlerine ilişkin terminoloji (kolektif, karma, kurul işlemi) kaynaklara göre farklılık gösterebilir. Mevzuattaki süreler değişebileceğinden sınav öncesinde güncel kanun metnini kontrol ediniz.

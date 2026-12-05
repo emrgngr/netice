@@ -33,6 +33,8 @@ Bu alanla bağlantılı diğer belgeler de bilinmelidir: 1969 tarihli **Özel Mi
 | Diplomatik ajan | Misyon şefi veya misyonun diplomatik personelinden olan kişi |
 | Misyon binası | Mülkiyetine bakılmaksızın misyonun amaçları için kullanılan binalar, bina bölümleri ve bunlara bağlı arazi; misyon şefinin konutu dâhil |
 
+**Sınav ipucu:** Diplomasi hukukunda iki temel kaynak ayrı ayrı sorulur: 1961 Viyana Diplomatik İlişkiler Sözleşmesi büyükelçilik ve diplomatları, 1963 Viyana Konsolosluk İlişkileri Sözleşmesi konsoloslukları düzenler. Soru kökünde hangi kurumun geçtiğine bakarak sözleşmeyi seçin.
+
 ## 2. Diplomatik İlişkilerin Kurulması ve Misyonun Görevleri
 
 ### Karşılıklı rıza
@@ -54,6 +56,20 @@ Sözleşme, diplomatik misyonların **konsüler görevleri de yerine getirebilec
 ### Büyükelçilik ile konsolosluk arasındaki temel fark
 
 **Büyükelçilik**, kabul eden devletin **başkentinde** bulunur ve devletten devlete **siyasi temsili** yürütür. **Başkonsolosluk ve konsolosluklar** ise genellikle başkent dışındaki şehirlerde, ağırlıklı olarak **vatandaşlara yönelik hizmetler**, vize, ticari ve kültürel ilişkiler gibi konsüler görevleri yürütür. Bir devletin uluslararası örgüt nezdindeki misyonuna ise **daimi temsilcilik** denir (ör. BM nezdinde New York ve Cenevre'deki daimi temsilcilikler).
+
+:::ornek Örnek 1 — Olumsuz kök (misyonun görevleri)
+1961 Viyana Diplomatik İlişkiler Sözleşmesi'nin 3. maddesine göre aşağıdakilerden hangisi diplomatik misyonun görevleri arasında **yer almaz**?
+
+A) Gönderen devleti kabul eden devlette temsil etmek
+B) Kabul eden devletin hükümetiyle müzakere etmek
+C) Gönderen devletin ve vatandaşlarının çıkarlarını uluslararası hukukun izin verdiği sınırlar içinde korumak
+D) İki devlet arasındaki ekonomik, kültürel ve bilimsel ilişkileri geliştirmek
+E) Kabul eden devletteki gelişmeleri gerekirse kanuna aykırı yöntemlerle öğrenip gönderen devlete raporlamak
+---
+Sözleşme, misyonun kabul eden devletteki koşulları ve gelişmeleri öğrenip raporlamasını görev sayar; ancak bunu **"tüm meşru yollarla"** sınırlar. Kanuna aykırı yöntemlerle bilgi toplamak casusluk niteliği kazanır ve görev kapsamında değildir; kabul eden devletin persona non grata ilanına gerekçe olabilir. A, B, C ve D maddede sayılan temsil, müzakere, koruma ve dostane ilişkileri geliştirme görevleridir. Çeldirici seçenek, gerçek bir görevin ("raporlama") yasak bir yöntemle birleştirilmesiyle kurulmuştur; bu tür seçeneklerde niteleyici ifadeyi dikkatle okuyun. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Diplomatik ilişki karşılıklı rızayla kurulur; m.3'teki beş görev "temsil, koruma, müzakere, meşru yollarla bilgi edinip raporlama, dostane ilişkileri geliştirme" olarak ezberlenebilir. Büyükelçilik siyasi temsil, konsolosluk vatandaş hizmeti odaklıdır.
 
 ## 3. Misyon Personeli ve Misyon Şefi
 
@@ -96,6 +112,30 @@ Bir başkentte görev yapan yabancı diplomatik misyon mensuplarının tümüne 
 **Maslahatgüzar** ile **maslahatgüzar vekili** aynı şey değildir. Maslahatgüzar, dışişleri bakanı nezdinde atanmış **asıl** bir misyon şefi sınıfıdır. **Maslahatgüzar vekili** (geçici maslahatgüzar) ise misyon şefi makamı boşaldığında veya şef görevini yapamadığında misyonu **geçici olarak yöneten** kişidir (m. 19). Ayrıca **agreman** yalnızca misyon şefi için aranır; **ekzekatür** ise konsolosluk şefinin göreve başlama iznidir. Sırası şöyle akılda tutulabilir: *Önce agreman (onay), sonra itimatname (güven mektubu) — konsoloslukta ise ekzekatür.*
 :::
 
+:::ornek Örnek 2 — Kavram eşleştirme (atanma süreci ve protokol)
+Diplomasi hukukundaki bazı kavramlar (a–c) ile açıklamaları (1–3) verilmiştir.
+
+a) Agreman
+b) Güven mektubu (itimatname)
+c) Düayen
+
+1. Gönderen devletin devlet başkanınca kabul eden devletin devlet başkanına hitaben yazılan, elçinin gönderen devlet adına konuşmaya yetkili olduğunu bildiren belge
+2. Bir başkentteki kordiplomatiğin en kıdemli misyon şefi
+3. Misyon şefi atanmadan önce kabul eden devletten alınması gereken onay
+
+Doğru eşleştirme aşağıdakilerden hangisidir?
+
+A) a-3, b-1, c-2
+B) a-1, b-3, c-2
+C) a-3, b-2, c-1
+D) a-2, b-1, c-3
+E) a-1, b-2, c-3
+---
+**Agreman**, misyon şefi için atama öncesinde kabul eden devletten alınan onaydır (a-3); reddedilirse gerekçe bildirilmesi gerekmez. **Güven mektubu**, agreman alındıktan sonra elçinin göreve başlarken sunduğu, devlet başkanından devlet başkanına yazılan belgedir (b-1). **Düayen**, en yüksek sınıfta en önce göreve başlamış, yani kordiplomatiğin en kıdemli misyon şefidir (c-2). B seçeneği sık karıştırılan agreman ile güven mektubunu yer değiştirir; süreç sırası "önce agreman, sonra güven mektubu" şeklindedir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Personel kategorisi bağışıklığın kapsamını belirler: en geniş bağışıklık diplomatik personeldedir. Agreman yalnızca misyon şefi için aranır ve ret gerekçesi bildirilmez; misyon şefi sınıfları yalnızca öncelik ve protokol bakımından fark yaratır.
+
 ## 4. Persona Non Grata
 
 **Persona non grata** (istenmeyen kişi), kabul eden devletin bir misyon mensubunu artık kabul etmediğini bildirmesidir. 1961 Sözleşmesi'nin 9. maddesine göre:
@@ -107,7 +147,7 @@ Bir başkentte görev yapan yabancı diplomatik misyon mensuplarının tümüne 
 
 Persona non grata ilanı genellikle casusluk, iç işlere karışma, ağır bir suç işlenmesi ya da iki devlet arasındaki siyasi gerginlik durumunda başvurulan bir araçtır. Kabul eden devletin diplomata karşı **tutuklama ya da yargılama** gibi yolları kapalı olduğundan, persona non grata ilanı onun elindeki en etkili hukuki tepkidir.
 
-:::ornek Örnek 1 — Persona non grata
+:::ornek Örnek 3 — Persona non grata
 X Devleti, ülkesindeki Y Devleti büyükelçiliğinde görevli bir müsteşarı persona non grata ilan etmiş, ancak bu kararının gerekçesini açıklamamıştır.
 
 Buna göre aşağıdakilerden hangisi **doğrudur**?
@@ -120,6 +160,8 @@ E) Persona non grata ilanı yalnızca misyon şefi için yapılabilir.
 ---
 1961 Sözleşmesi'ne göre kabul eden devlet **gerekçe göstermeksizin** ilan yapabilir; bu nedenle A yanlıştır. Gönderen devlet kişiyi **geri çağırmak veya görevine son vermekle** yükümlüdür (B doğru). İlan, diplomatın kişisel dokunulmazlığını kaldırmaz; tutuklama yapılamaz (C). Hiçbir uluslararası örgütün onayı aranmaz (D). İlan misyon şefi dâhil tüm diplomatik personel için yapılabilir; diğer personel için "kabul edilemez" ifadesi kullanılır (E). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Persona non grata ilanı gerekçe göstermeden ve her zaman (kişi ülkeye varmadan önce bile) yapılabilir; sonuç, gönderen devletin kişiyi geri çağırması veya görevine son vermesidir.
 
 ## 5. Misyonun Ayrıcalık ve Bağışıklıkları
 
@@ -158,7 +200,7 @@ Misyonun arşivleri ve belgeleri **her zaman ve nerede bulunurlarsa bulunsunlar*
 
 Misyon ve diplomatlar; **gönderen devletin** bayrak ve armasını kullanma hakkı (misyon binasında, misyon şefinin konutunda ve ulaşım araçlarında; m. 20), ulusal güvenlik nedeniyle yasaklanmış bölgeler saklı kalmak üzere **serbest dolaşım**, birçok **vergi ve gümrük muafiyeti** gibi ayrıcalıklardan da yararlanır. Vergi muafiyetinin istisnaları vardır: Örneğin fiyata dâhil edilmiş dolaylı vergiler ve özel taşınmazlarla ilgili vergiler muafiyet kapsamında değildir.
 
-:::ornek Örnek 2 — Misyon binası ve misyon koruma
+:::ornek Örnek 4 — Misyon binası ve misyon koruma
 Bir büyükelçilikte görevli misyon koruma personeli, gece saatlerinde kabul eden devletin emniyet görevlilerinin "binada şüpheli bir kişi bulunduğu ihbarı aldıkları" gerekçesiyle izinsiz olarak binaya girmek istediğini görmüştür.
 
 Personelin dayanacağı temel kural ve izleyeceği doğru yol aşağıdakilerden hangisidir?
@@ -171,6 +213,8 @@ E) Görevliler savcılık kararı getirirse misyon şefinin izni aranmaz.
 ---
 1961 Sözleşmesi'nin 22. maddesi uyarınca kabul eden devlet görevlileri **misyon şefinin izni olmadan** binaya giremez; bu kural ihbar, savcılık kararı veya kamu düzeni gerekçesiyle değişmez (A ve E yanlış). Misyon binası gönderen devletin toprağı **değildir** ve sorun kuvvetle değil hukuki yolla, amirlere bildirim ve diplomatik iletişimle çözülür (B yanlış). İzin varsayımı yalnızca **1963 Sözleşmesi'nde konsolosluk binası** için yangın ve benzeri afetlerde öngörülmüştür; ihbar bu kapsama girmez (D yanlış). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Misyon binası sorularında iki yükümlülüğü birlikte düşünün: kabul eden devletin görevlileri misyon şefinin izni olmadan giremez (dokunulmazlık) ve kabul eden devlet binayı korumakla yükümlüdür (özel koruma yükümlülüğü). Diplomatik çanta açılamaz ve alıkonulamaz.
 
 ## 6. Diplomatik Ajanın Ayrıcalık ve Bağışıklıkları
 
@@ -216,7 +260,7 @@ Diplomatik ajanın **ev halkından olan** ve kabul eden devletin **vatandaşı o
 
 Ayrıcalık ve bağışıklıklar, kişinin görevine başlamak üzere kabul eden devletin ülkesine **girdiği andan**; zaten o ülkede bulunuyorsa atamasının **dışişleri bakanlığına bildirildiği andan** itibaren başlar (m. 39). Görev sona erdiğinde ülkeyi terk ettiği ana veya bunun için verilen makul sürenin bitimine kadar devam eder; silahlı çatışma hâlinde bile bu süre tanınır. Ancak **görevin ifası sırasında yapılan resmî işlemler** bakımından bağışıklık, görev sona erdikten sonra da **sürer**.
 
-:::ornek Örnek 3 — Yargı bağışıklığı
+:::ornek Örnek 5 — Yargı bağışıklığı
 Kabul eden devlette görevli bir diplomatik ajanla ilgili aşağıdaki davalardan hangisinde hukuk yargısından bağışıklık ileri **sürülemez**?
 
 A) Misyon adına imzaladığı kira sözleşmesinden doğan dava
@@ -233,6 +277,8 @@ Hukuk yargısından bağışıklığın istisnalarından biri, diplomatın kabul
 - "Diplomat bağışıklığından kendisi feragat edebilir" — **yanlış.** Feragat yalnızca **gönderen devlet** tarafından ve **açıkça** yapılır.
 - "Diplomatik ajan hukuk yargısından da tam bağışıktır" — **yanlış.** Tam bağışıklık **ceza yargısında**dır; hukuk ve idare yargısında taşınmaz, miras ve görev dışı ticari/mesleki faaliyet istisnaları vardır.
 :::
+
+**Sınav ipucu:** Diplomatik ajanın ceza yargısından bağışıklığı mutlaktır; hukuk yargısındaki istisnalar (özel taşınmaz, miras, ticari faaliyet) sık sorulur. Bağışıklıktan feragat kişinin değil gönderen devletin yetkisindedir ve açık olmalıdır.
 
 ## 7. Diplomatik İlişkilerin Kesilmesi ve Koruyucu Devlet
 
@@ -258,6 +304,22 @@ Bu üçüncü devlete **koruyucu devlet** denir. Uygulamada koruyucu devletin b�
 ### Diplomatik sığınma
 
 1961 Sözleşmesi, misyon binasında yerel makamlardan kaçan kişilere **siyasi sığınma (diplomatik sığınma) verme hakkı tanımaz.** Bu kurum bazı Latin Amerika devletleri arasında bölgesel antlaşmalarla kabul edilmiştir; genel uluslararası hukukta tanınmış bir hak değildir. Ancak misyon binası dokunulmaz olduğundan, binaya sığınan kişiyi yerel makamlar misyon şefinin izni olmadan zorla çıkaramaz; bu tür durumlar diplomatik krizlere yol açabilir.
+
+:::ornek Örnek 6 — Vaka/senaryo (koruyucu devlet)
+X ve Y devletleri arasında ağır bir siyasi kriz yaşanmış ve X devleti Y ile diplomatik ilişkilerini kesmiştir. X, Y'deki büyükelçilik binasının ve arşivlerinin korunmasını ve vatandaşlarının çıkarlarının gözetilmesini, Y'nin onayıyla Z devletine bırakmıştır. Bir süre sonra Z'nin Y'deki büyükelçiliği içinde X personelinin çalıştığı bir birim kurulmuştur.
+
+1961 Sözleşmesi çerçevesinde bu durumla ilgili aşağıdaki yargılardan hangisi **doğrudur**?
+
+A) İlişkiler kesildiği için Y, X'in misyon binasına girip arşive el koyabilir.
+B) Z devleti koruyucu devlet konumundadır; Z'nin büyükelçiliği içindeki birim bir çıkar şubesidir.
+C) Z devletinin bu görevi üstlenmesi için Y'nin onayı gerekmez.
+D) X ile Y arasında silahlı çatışma çıkarsa Y'nin misyon binasına saygı yükümlülüğü sona erer.
+E) Z'nin büyükelçiliğinde çalışan X personeli artık Z devletinin diplomatik personeli sayılır.
+---
+Gönderen devletin binası, arşivleri ve çıkarlarının korunmasını kabul eden devletin onayladığı üçüncü devlete bırakması **koruyucu devlet** kurumudur (m. 45); bu devletin büyükelçiliği içinde kurulan birime uygulamada **çıkar şubesi** denir. A ve D yanlıştır; kabul eden devlet **silahlı çatışma hâlinde bile** misyon binasına, eşyasına ve arşivlerine saygı göstermek ve bunları korumakla yükümlüdür. C yanlıştır; üçüncü devletin kabul eden devletçe onaylanması gerekir. E metinde ve sözleşmede dayanağı olmayan bir yargıdır. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** İlişkilerin kesilmesinde anahtar kavramlar koruyucu devlet ve çıkar şubesidir. Kabul eden devletin misyon binasına saygı yükümlülüğü silahlı çatışma hâlinde bile sürer; diplomatik sığınma ise 1961 Sözleşmesi'nde tanınmış bir hak değildir.
 
 ## 8. Konsüler İlişkiler (1963 Viyana Sözleşmesi)
 
@@ -319,7 +381,7 @@ Konsüler ayrıcalıklar, diplomatik ayrıcalıklara göre **daha dar** tutulmu�
 "Yangın çıktığında izin alınmış sayılarak binaya girilebilir" kuralı **1963 Konsüler Sözleşmesi**'nde, **konsolosluk binası** için öngörülmüştür. 1961 Sözleşmesi'nde **diplomatik misyon binası için böyle bir istisna yazılı değildir.** Sınavda büyükelçilik binası sorulduğunda bu istisnayı seçen seçenek yanlıştır. Benzer biçimde, **"tutuklanamaz"** kuralı diplomatik ajan için mutlaktır; konsolosluk memuru ise **ağır suç ve yargı kararı** şartıyla tutuklanabilir.
 :::
 
-:::ornek Örnek 4 — Diplomatik ve konsüler karşılaştırma
+:::ornek Örnek 7 — Diplomatik ve konsüler karşılaştırma
 Aşağıdaki ifadelerden hangisi **yanlıştır**?
 
 A) Konsolosluk binasında yangın çıkması hâlinde konsolosluk şefinin izninin verildiği varsayılır.
@@ -331,7 +393,7 @@ E) Konsolosluk şefi göreve kabul eden devletin verdiği ekzekatürle başlar.
 "Ağır suç ve yargı kararıyla tutuklanabilme" kuralı **konsolosluk memurları** için öngörülmüştür. **Diplomatik ajanın kişiliği dokunulmazdır; hiçbir şekilde tutuklanamaz** (m. 29). C bu iki rejimi karıştırdığı için yanlıştır. Diğer ifadeler 1961 ve 1963 Sözleşmelerine uygundur. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 5 — Konsüler görevler
+:::ornek Örnek 8 — Konsüler görevler
 Kabul eden devlette tutuklanan bir Türk vatandaşıyla ilgili olarak aşağıdakilerden hangisi 1963 Viyana Konsüler İlişkiler Sözleşmesi'ne **uygun değildir**?
 
 A) Yetkililerin kişiye konsolosluğuyla iletişim hakkını gecikmeksizin bildirmesi
@@ -343,7 +405,7 @@ E) Konsolosluğun tutukluyla yazışabilmesi
 Sözleşmenin 36. maddesi bildirim ve iletişim hakkını düzenler (A, B, E) ve konsolosluk memuruna tutukluyu ziyaret ve hukuki temsil ayarlama yetkisi verir (C). Ancak aynı madde, **kişi açıkça karşı çıkarsa** konsolosluk memurunun onun adına işlem yapmaktan **kaçınacağını** belirtir. D bu nedenle Sözleşmeye uygun değildir. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Öncüllü soru
+:::ornek Örnek 9 — Öncüllü soru
 Diplomatik ilişkiler hakkında aşağıdaki ifadelerden hangileri doğrudur?
 
 I. Diplomatik ilişkiler kesildiğinde kabul eden devletin misyon binasını koruma yükümlülüğü sona erer.
@@ -358,6 +420,8 @@ E) I, II ve III
 ---
 I yanlıştır: 1961 Sözleşmesi'nin 45. maddesine göre kabul eden devlet, ilişkiler kesilse ve **silahlı çatışma** çıksa bile misyon binasına, eşyasına ve arşivlerine saygı göstermek ve korumakla yükümlüdür. II doğrudur: sınıflar ayrıcalık ve bağışıklık bakımından değil, **öncelik ve protokol** bakımından fark yaratır. III doğrudur: 1963 Sözleşmesi'ne göre diplomatik ilişki rızası, aksi belirtilmedikçe konsüler ilişki rızasını da içerir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Konsüler sorularda karşılaştırma esastır: konsolosluk memuru ağır suç ve yetkili yargı kararı hâlinde tutuklanabilir; diplomatik ajan hiçbir biçimde tutuklanamaz. Konsolosluk şefi göreve ekzekatürle başlar; m.36 bildirim ve iletişim hakkı sık sorulur.
 
 ## 9. Özet Tablo
 
@@ -386,6 +450,8 @@ I yanlıştır: 1961 Sözleşmesi'nin 45. maddesine göre kabul eden devlet, ili
 **1961 = Diplomat, 1963 = Konsolos** (alfabede D, K'den önce gelir; yıl da önce gelir). • **A**greman **A**tamadan önce, **E**kzekatür **E**n son göreve başlarken. • Diplomat için **"asla tutuklanmaz"**, konsolos için **"ağır suç + hâkim kararı"**. • Büyükelçilikte **yangın istisnası yok**, konsoloslukta **var**. • Bağışıklık **devletin**dir, bu yüzden feragat de **devletin**dir.
 :::
 
+**Sınav ipucu:** Özet tablodaki madde numaralarını (m.4 agreman, m.9 persona non grata, m.22 misyon binası, m.27 diplomatik çanta, m.29 kişi dokunulmazlığı, m.31 yargı bağışıklığı, m.45 ilişkilerin kesilmesi) madde–kavram kartlarıyla tekrar edin.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -400,6 +466,8 @@ I yanlıştır: 1961 Sözleşmesi'nin 45. maddesine göre kabul eden devlet, ili
 - Sözleşmelerin madde numaralarını en kritik olanlarla sınırlı tutun: 1961'de **m. 4, 9, 14, 22, 24, 27, 29, 31, 32, 39, 41, 45**; 1963'te konsüler görevler (m. 5) ve vatandaşlarla iletişim (m. 36).
 - Her kavram için "kim verir, kime verir, gerekçe gerekir mi?" sorularını cevaplayan küçük kartlar hazırlayın.
 - "Her zaman", "hiçbir şekilde", "yalnızca" gibi ifadeler bu konuda bazen **doğru** seçeneğin parçasıdır (ör. "arşivler her zaman dokunulmazdır", "diplomat hiçbir şekilde tutuklanamaz"). Mutlak ifadeleri otomatik olarak elemeyin; kuralın gerçekten mutlak olup olmadığını kontrol edin.
+
+**Sınav ipucu:** Senaryo sorularında önce kişinin statüsünü (diplomat, idari-teknik personel, konsolosluk memuru, kabul eden devlet vatandaşı) belirleyin; bağışıklığın kapsamı bu statüye göre değiştiği için doğru cevap çoğunlukla bu ilk adımda ortaya çıkar.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 1961 tarihli Diplomatik İlişkiler Hakkında Viyana Sözleşmesi, 1963 tarihli Konsolosluk İlişkileri Hakkında Viyana Sözleşmesi, 1973 tarihli Diplomatik Ajanlar Dâhil Uluslararası Korunan Kişilere Karşı İşlenen Suçların Önlenmesi ve Cezalandırılması Hakkında Sözleşme ve Uluslararası Adalet Divanının ilgili kararları (Tahran Rehineleri, LaGrand, Avena) esas alınarak özgün olarak hazırlanmıştır. Madde numaraları Sözleşmelerin resmî metinlerine göre verilmiştir; ayrıntılı uygulama için Sözleşmelerin Türkçe resmî çevirileri ve Dışişleri Bakanlığı mevzuatı esas alınmalıdır.

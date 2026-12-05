@@ -12,6 +12,8 @@
 
 Konuyu dört dönemde inceleyeceğiz: **İslamiyet öncesi Arabistan**, **Hz. Muhammed dönemi (610–632)**, **Dört Halife dönemi (632–661)** ve **Emeviler-Abbasiler başta olmak üzere hanedanlar dönemi**. Son bölümde ise bu dönemlerin ortak ürünü olan **İslam medeniyetini** kurumları ve bilim insanlarıyla ele alacağız. Türklerle doğrudan ilgili gelişmeler (Nihavend sonrası komşuluk, Kuteybe bin Müslim'in fetihleri, mevali politikası, Talas Savaşı, Samarra ve Abbasi ordusundaki Türkler) "İlk Türk-İslam Devletleri" konusunda ayrıntılı işlendiğinden burada yalnızca bağlantı noktası olarak anılacaktır.
 
+**Sınav ipucu:** İslam tarihi soruları çoğu zaman Türk-İslam devletleriyle bağlantılı sorulur; divan, kadılık, cizye ve öşür gibi kavramları burada ilk biçimleriyle öğrenirseniz sonraki konularda doğrudan kullanırsınız.
+
 ## 2. İslamiyet Öncesi Arabistan (Cahiliye Dönemi)
 
 ### Coğrafya ve siyasi durum
@@ -56,6 +58,8 @@ E) Yarımadada ticaret yapılmıyordu.
 ---
 Metin, kuzeyde iki büyük gücün etkisi altındaki tampon devletleri ve iç kesimlerde bağımsız kabileleri anlatmaktadır; bu tablo **siyasi birliğin yokluğunu** gösterir. Merkezî devlet ifadesi metinle çelişir. Bizans ve Sasaniler yarımadanın tamamını doğrudan yönetmiyordu. Din ve ticaret hakkında metinde bilgi yoktur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Cahiliye dönemi sorularında üç başlığı ayırın: siyasi (kabile düzeni, tampon devletler), ekonomik (Mekke ticareti, haram aylar, panayırlar) ve kültürel (şiir, Muallakat). "Merkezî devlet vardı" diyen seçenek her zaman yanlıştır.
 
 ## 3. Hz. Muhammed Dönemi (571–632)
 
@@ -129,6 +133,8 @@ E) Bizans'la sınırların belirlenmesi
 Antlaşma, savaş hâlini sona erdirerek İslam'ın barış içinde tebliğ edilmesine imkân tanıdı ve Mekkeliler Müslümanları **eşit bir siyasi taraf** olarak kabul etti; bu da İslam'ın hızla yayılmasını sağladı. Ziyaretin ertelenmesi ve iade şartı Müslümanların aleyhineydi. Antlaşmada Hayber ya da Bizans ile ilgili bir madde yoktur. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Hz. Muhammed dönemi sorularında "ilk"leri ve yılları birlikte öğrenin: ilk hicret Habeşistan (615), ilk mescit Kuba, ilk eğitim kurumu Suffe, Bizans'la ilk savaş Mute (629). Hudeybiye'nin önemi "siyasi taraf olarak tanınma" ifadesiyle sorulur.
+
 ## 4. Dört Halife Dönemi (Hulefa-i Raşidin, 632–661)
 
 ### Halifelerin belirlenme yöntemleri
@@ -198,6 +204,8 @@ E) Halifelik kurumunun Dört Halife döneminde kaldırıldığını
 Dört halifenin dört farklı yöntemle belirlenmesi, sabit bir seçim usulü olmadığını gösterir. Dört Halife döneminde halifelik babadan oğula geçmemiştir; bu uygulama Emevilerle başlar. Askerî güç ya da Bizans onayı söz konusu değildir; halifelik bu dönemde kaldırılmamış, aksine kurumsallaşmıştır. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Dört Halife sorularında her halifeyi seçim yöntemi ve tek bir ayırt edici icraatla eşleştirin: Ebubekir ridde ve mushaf, Ömer kurumlaşma, Osman donanma ve mushafın çoğaltılması, Ali iç karışıklıklar.
+
 ## 5. Emeviler (661–750)
 
 ### Siyasi yapı ve halifeliğin saltanata dönüşmesi
@@ -226,6 +234,22 @@ Emevilerin iç politikasının belirleyici özelliği **Arap milliyetçiliği**d
 
 Arap olmayan Müslümanların hoşnutsuzluğu, Şii ve Harici isyanları, Arap kabileleri arasındaki rekabet ve taht kavgaları Emevileri zayıflattı. **Horasan**'da Ebu Müslim Horasani önderliğinde başlayan Abbasi hareketi **750**'de Zap Suyu kıyısındaki savaşla Emevi yönetimine son verdi. Hanedandan kurtulan bir şehzade (**Abdurrahman**) ise Endülüs'e geçerek orada yeni bir Emevi devleti kurdu.
 
+:::ornek Örnek 4 — yorum/çıkarım
+Emevi halifesi Abdülmelik bin Mervan döneminde Rumca ve Farsça tutulan divan kayıtları Arapçaya çevrilmiş, Bizans ve Sasani paraları yerine üzerinde Arapça ifadeler bulunan altın dinar ve gümüş dirhem basılmıştır.
+
+Bu uygulamalarla aşağıdakilerden hangisinin amaçlandığı **söylenebilir**?
+
+A) Fethedilen bölgelerin Bizans'a geri verilmesi
+B) Devlet yönetiminde ortak bir dil ve para birliği sağlanarak merkezî otoritenin güçlendirilmesi
+C) Arap olmayan Müslümanlara Araplarla eşit haklar tanınması
+D) Halifeliğin yeniden seçimle belirlenen bir makama dönüştürülmesi
+E) Ticaretin tamamen yasaklanması
+---
+Yönetim dilinin Arapçaya çevrilmesi ve devlete ait paranın basılması, farklı kökenlerden gelen eyaletleri tek bir idari düzende birleştirmeye ve devletin bağımsız kimliğini göstermeye yöneliktir. A metinle ilgisizdir. C Emevilerin mevali politikasıyla çelişir; eşitlikçi politika Abbasilere aittir. D yanlıştır, çünkü halifelik Emevilerde saltanata dönüşmüştür. E ise ortak paranın ticareti kolaylaştırdığı gerçeğiyle çelişir. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Emevi sorularında üç anahtar kavram vardır: saltanat (babadan oğula geçiş), Arap milliyetçiliği (mevali) ve fetihler (İspanya, Puvatya). Arapçanın resmî dil olması Hz. Ömer'e değil, Abdülmelik'e aittir.
+
 ## 6. Abbasiler (750–1258)
 
 ### Kuruluş ve altın çağ
@@ -253,6 +277,8 @@ IX. yüzyıldan itibaren uzak eyaletlerdeki valiler bağımsızlaştı (Mısır'
 Halifeliğin **saltanata dönüşmesi Emevilerle** başlar; Abbasiler bu yapıyı sürdürmüştür. "Abbasiler halifeliği yeniden seçimle belirlenen bir makama dönüştürdü" ifadesi yanlıştır. Ayrıca **halifeliğin Osmanlılara geçmesi** (1517) Abbasilerin Bağdat'taki yıkılışıyla (1258) değil, Kahire'deki **Abbasi halifeliğinin** devralınmasıyla ilgilidir. Son olarak **Şam Emevileri** ile **Endülüs Emevileri** farklı devletlerdir; Kurtuba (Córdoba) Endülüs Emevilerinin başkentidir.
 :::
 
+**Sınav ipucu:** Abbasi sorularında eşitlikçi politika, Bağdat, Beytü'l-Hikme ve İran devlet geleneği öne çıkar; halifeliğin 1517'de Osmanlıya geçişinin Kahire'deki Abbasi halifeliğiyle ilgili olduğunu unutmayın.
+
 ## 7. Endülüs Emevileri ve Diğer Devletler
 
 ### Endülüs Emevi Devleti (756–1031)
@@ -267,7 +293,7 @@ Kurtuba, X. yüzyılda kütüphaneleri, medreseleri, **Kurtuba Ulu Camii** ve ge
 
 Kuzey Afrika'da kurulan ve **Şii (İsmaili)** bir hanedan olan Fatımiler, halifelik iddiasıyla Abbasilere rakip oldu. Mısır'ı ele geçirdikten sonra **Kahire**'yi kurdular; **Ezher Camii** zamanla dünyanın en eski eğitim kurumlarından biri olan **Ezher Medresesi**'ne dönüştü. Fatımi yönetimine Eyyubi hükümdarı **Selahaddin Eyyubi** 1171'de son verdi.
 
-:::ornek Örnek 4 — Medeniyet aktarımı
+:::ornek Örnek 5 — Medeniyet aktarımı
 "XI ve XII. yüzyıllarda Toledo'da Arapça tıp, astronomi ve felsefe kitapları Latinceye çevrildi; İbn Rüşd'ün Aristoteles yorumları Avrupa üniversitelerinde tartışıldı."
 
 Bu bilgiler aşağıdakilerden hangisini **desteklemektedir**?
@@ -280,6 +306,8 @@ E) Toledo'nun Fatımilerin başkenti olduğunu
 ---
 Metin, Arapça eserlerin Latinceye çevrilmesini ve İbn Rüşd'ün Avrupa'daki etkisini anlattığından Endülüs'ün **köprü** rolünü destekler. "Tamamen" ifadesi abartılıdır, Rönesans'ın birçok nedeni vardır. Endülüs Emevileri bağımsızdı; Aristoteles yasaklanmamış, aksine şerh edilmiştir. Fatımilerin başkenti Kahire'dir. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Endülüs sorularında "köprü" kavramına odaklanın: Toledo çevirileri, İbn Rüşd ve Sicilya bilgiyi Avrupa'ya taşımıştır. Üç halife durumu ise İslam dünyasında siyasi birliğin bozulduğunu gösterir.
 
 ## 8. İslam Medeniyeti
 
@@ -353,7 +381,7 @@ Harezmi, Farabi, İbn Sina, Biruni, Ömer Hayyam ve Gazali "İlk Türk-İslam De
 | Ezher Camii | Kahire | Fatımiler |
 | Elhamra Sarayı | Gırnata (Granada) | Nasriler |
 
-:::ornek Örnek 5 — Kurum eşleştirme
+:::ornek Örnek 6 — Kurum eşleştirme
 Aşağıdakilerden hangisi İslam devletlerinde görev yapan kurum ve görevlilerle ilgili **yanlış** bir eşleştirmedir?
 
 A) Muhtesip — Çarşı ve pazarın denetimi
@@ -365,11 +393,15 @@ E) Divanü'l-Hatem — Gayrimüslimlerden baş vergisinin toplanması
 **Divanü'l-Hatem**, resmî belgelerin mühürlenmesi ve suretlerinin saklanmasıyla sahteciliği önleyen divandır. Gayrimüslim erkeklerden alınan baş vergisi **cizyedir** ve mali işlerle ilgilidir. Diğer eşleştirmeler doğrudur. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 6 — Kronoloji
+:::ornek Örnek 7 — Kronoloji
 I. Kerbela Olayı
+
 II. Hudeybiye Antlaşması
+
 III. Nihavend Savaşı
+
 IV. Puvatya Savaşı
+
 V. Cemel Vakası
 
 Yukarıdaki olayların kronolojik sıralaması aşağıdakilerden hangisidir?
@@ -382,6 +414,22 @@ E) V – II – III – I – IV
 ---
 Hudeybiye 628 (Hz. Muhammed dönemi), Nihavend 642 (Hz. Ömer), Cemel 656 (Hz. Ali), Kerbela 680 (Emeviler, Yezid), Puvatya 732 (Emeviler'in Avrupa'daki ilerleyişinin durdurulması). Dönem sırası "Hz. Muhammed → Dört Halife → Emeviler" olarak düşünülürse sıralama kolaylaşır. **Doğru cevap: A.**
 :::
+
+:::ornek Örnek 8 — vaka/senaryo
+Abbasi topraklarında yaşayan, askerlik yapmayan ve çalışabilir durumdaki gayrimüslim bir çiftçi, hem kendi elinde bırakılan toprağın ürünü için hem de kişi olarak ayrı ayrı vergi ödemektedir.
+
+Bu çiftçinin ödediği iki vergi sırasıyla aşağıdakilerden hangisidir?
+
+A) Zekât — Öşür
+B) Öşür — Cizye
+C) Humus — Haraç
+D) Haraç — Cizye
+E) Cizye — Zekât
+---
+Gayrimüslimlerin elinde bırakılan toprakların ürününden alınan vergi **haraç**, askerlik yapmayan gayrimüslim erkeklerden kişi başına alınan vergi ise **cizyedir**. Zekât ve öşür Müslümanlara ait yükümlülüklerdir; bu nedenle A, B ve E yanlıştır. Humus ise ganimetin beşte biridir ve bir çiftçiden alınan vergi değildir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Vergi sorularında iki soruyu sırayla sorun: Ödeyen Müslüman mı gayrimüslim mi? Vergi kişiden mi, topraktan mı, servetten mi alınıyor? Bu iki cevap doğru vergiyi kesin olarak belirler.
 
 ## 9. Özet Tablo
 
@@ -403,6 +451,8 @@ Hudeybiye 628 (Hz. Muhammed dönemi), Nihavend 642 (Hz. Ömer), Cemel 656 (Hz. A
 **Hicret 622 ama hicri takvim Hz. Ömer.** • **İlk hicret Habeşistan, ilk mescit Kuba, ilk eğitim kurumu Suffe, ilk yazılı anayasa benzeri belge Medine Sözleşmesi.** • **Bizans'la ilk savaş Mute, Müslümanlar arası ilk savaş Cemel, ilk deniz zaferi Zâtü's-Savârî.** • **Seçim usulleri: Ebubekir seçim, Ömer tavsiye, Osman şura, Ali biat.** • **Emevi = Şam + saltanat + Arap milliyetçiliği; Abbasi = Bağdat + eşitlik + Beytü'l-Hikme.** • **Cizye kişi, haraç toprak.**
 :::
 
+**Sınav ipucu:** Özet tablodaki dönemleri sırayla bir zaman şeridine yerleştirin; kronoloji sorularında olayları önce döneme (Hz. Muhammed – Dört Halife – Emeviler – Abbasiler), sonra yıla göre sıralayın.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -414,7 +464,7 @@ Hudeybiye 628 (Hz. Muhammed dönemi), Nihavend 642 (Hz. Ömer), Cemel 656 (Hz. A
 5. **Paragraf ve öncül yorumu:** Hudeybiye, Medine Sözleşmesi ya da Veda Hutbesi'nden bir bölüm verilerek hangi yargıya ulaşılabileceği sorulur.
 6. **Kronoloji:** Hz. Muhammed dönemi olaylarının ve fetihlerin sıralanması.
 
-:::ornek Örnek 7 — Metin yorumu
+:::ornek Örnek 9 — Metin yorumu
 Medine'ye hicretin ardından hazırlanan bir belgede şehirde yaşayan Müslümanlar ve Yahudilerin kendi dinlerinde serbest oldukları, şehre yapılacak bir saldırıya karşı birlikte savunma yapacakları ve aralarında çıkacak anlaşmazlıklarda Hz. Muhammed'in hakem olacağı belirtilmiştir.
 
 Bu belgeyle ilgili aşağıdaki yargılardan hangisine **ulaşılamaz**?
@@ -428,7 +478,7 @@ E) Medine'de yaşayan herkes İslam'ı kabul etmek zorunda bırakılmıştır.
 Belge, Yahudilerin kendi dinlerinde serbest olduğunu açıkça belirttiğinden herkesin İslam'ı kabul etmek zorunda bırakıldığı yargısı metinle çelişir. Ortak düzen, din özgürlüğü, Hz. Muhammed'in hakemliği ve ortak savunma metinde doğrudan yer alır. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 8 — Kurumlaşma
+:::ornek Örnek 10 — Kurumlaşma
 Aşağıdakilerden hangisi Hz. Ömer döneminde gerçekleştirilen düzenlemelerden biri **değildir**?
 
 A) Hicri takvimin resmî olarak kabul edilmesi
@@ -445,6 +495,8 @@ Divan kayıtlarının Rumca ve Farsçadan Arapçaya çevrilerek Arapçanın resm
 - Konuyu bir **zaman şeridi** üzerinde çalışın: 571 – 610 – 615 – 619 – 622 – 624 – 625 – 627 – 628 – 629 – 630 – 632 – 642 – 656 – 661 – 680 – 711 – 732 – 750 – 762 – 1258. Her yılın yanına tek bir anahtar kelime yazmanız yeterlidir.
 - Her halife için "**seçim yöntemi – fetih – kurum – iç olay**" dörtlüsünü bir karta yazın.
 - Bu konu "İlk Türk-İslam Devletleri" konusunun ön koşuludur: Nihavend, Kuteybe, mevali politikası, Talas, Samarra ve Büveyhilerin Bağdat'ı ele geçirmesi bilgilerini iki konuyu birlikte tekrar ederek pekiştirin.
+
+**Sınav ipucu:** "Ulaşılamaz" köklü metin sorularında metinle açıkça çelişen ya da metinde hiç dayanağı olmayan seçeneği arayın; kesin ve genelleyici ifadeler ("herkes", "tamamen") çoğunlukla doğru cevaptır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Tarih Dersi Öğretim Programı'nın İslam tarihi ve medeniyetine ilişkin kazanımları ile KPSS Genel Kültür–Tarih kapsamı esas alınarak, İslam tarihi alanındaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Bazı olayların yılları (ör. Hz. Muhammed'in doğum yılı, Akabe biatları, İstanbul kuşatmaları, Kudüs'ün teslim alınması) kaynaklarda bir-iki yıllık farklarla verilebilir; sınavlarda genellikle burada belirtilen yıllar esas alınır.

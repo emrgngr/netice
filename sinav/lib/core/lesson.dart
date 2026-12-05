@@ -63,6 +63,7 @@ class Lesson {
 
   static final Map<String, Lesson?> _cache = {};
   static final _opt = RegExp(r'^([A-E])\) (.*)$');
+  static final _premise = RegExp(r'^(I{1,3}|IV|V|VI{0,3})[.)] ');
 
   /// Konunun anlatımı; yoksa null.
   static Future<Lesson?> load(String topicId) async {
@@ -166,6 +167,12 @@ class Lesson {
             i++;
           }
           out.add(LList(items, numbered));
+        } else if (_premise.hasMatch(t)) {
+          // Öncüllü sorularda I., II., III. satırları alt alta kalsın.
+          flush();
+          para.add(t);
+          flush();
+          i++;
         } else {
           para.add(t);
           i++;

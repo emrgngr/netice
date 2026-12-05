@@ -20,6 +20,8 @@ Anlatım bozuklukları iki ana grupta incelenir:
 
 Bu ayrım sınavlarda önemlidir; çünkü sorular çoğu zaman "Hangisinde anlatım bozukluğu vardır?" diye sormanın ötesinde, **bozukluğun nedenini** ("Bu cümledeki bozukluk aşağıdakilerden hangisinden kaynaklanmaktadır?") ya da **nasıl giderileceğini** sorar.
 
+**Sınav ipucu:** Anlatım bozukluğu sorularında önce cümleyi anlam yönünden (gereksizlik, çelişki, mantık, belirsizlik), sonra yapı yönünden (öge, çatı, ek, kip uyumu) tarayın; bu sıra çözüm süresini kısaltır.
+
 ## 2. Anlamsal Bozukluklar
 
 ### 2.1 Gereksiz sözcük kullanımı
@@ -170,6 +172,20 @@ E) Bahçeye üç ağaçlar diktik.
 A seçeneğinde geleceğe ilişkin bir tahminden söz edilmektedir; bunun için "öngörmek" kullanılmalıdır. "Önermek" ise bir şeyin yapılmasını tavsiye etmektir; sözcük yanlış seçilmiştir. B'de gereksiz sözcük, C'de özne-yüklem uyumsuzluğu, D'de nesne eksikliği, E'de sayı sıfatından sonra gereksiz çokluk eki vardır. **Doğru cevap: A.**
 :::
 
+:::ornek Örnek 3 — Hatalı cümleyi bulma (anlam belirsizliği)
+Aşağıdaki cümlelerin hangisinde **anlam belirsizliği** vardır?
+
+A) Sabahları erkenden kalkıp parkta yürüyüş yapıyor.
+B) Kütüphaneden aldığım kitabı iki günde bitirdim.
+C) Toplantıda alınan kararlar bütün çalışanlara duyuruldu.
+D) Heyecanlı öğrencilere sınav kurallarını tek tek anlattı.
+E) Bahçedeki çiçekleri her sabah özenle suluyor.
+---
+D seçeneğinde "heyecanlı" sözcüğünün kimi nitelediği belli değildir: Heyecanlı olan **öğrenciler** mi, yoksa kuralları **anlatan kişi** mi? Anlatan kişi kastediliyorsa sözcükten sonra virgül konmalıdır: *Heyecanlı, öğrencilere sınav kurallarını tek tek anlattı.* Öğrenciler kastediliyorsa özne belirtilerek belirsizlik giderilebilir: *Öğretmen, heyecanlı öğrencilere...* A, B, C ve E seçeneklerinde ögeler açık ve tek anlamlıdır; sözcükler doğru yerde ve doğru anlamda kullanılmıştır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Anlamsal bozukluklarda en sık sorulanlar gereksiz sözcük ("geri iade", "yaklaşık ... kadar"), çelişen sözcükler ("kesinlikle ... -ebilir") ve "ne ... ne" bağlacıyla olumsuz yüklemdir.
+
 ## 3. Yapısal (Dil Bilgisel) Bozukluklar
 
 Yapısal bozuklukların büyük bölümü, **birden fazla yüklem içeren cümlelerde ortak kullanılan bir ögenin her yükleme uymamasından** doğar. Bu bozuklukları bulmanın en güvenilir yolu şudur:
@@ -295,7 +311,7 @@ Ortak öge sınamasında yalnızca **eke** bakmak yetmez; **anlama** da bakın. 
 - *Toplantıya geç kalmasının sebebi, trafiğin yoğun olmasından dolayıdır.* → "...trafiğin yoğun olmasıdır."
 - *Bunun nedeni, internetin yaygınlaşmasından kaynaklanmaktadır.* → "...internetin yaygınlaşmasıdır." ya da "Bu durum internetin yaygınlaşmasından kaynaklanmaktadır."
 
-:::ornek Örnek 3 — Bozukluğun nedeni
+:::ornek Örnek 4 — Bozukluğun nedeni
 "Ödevlerini zamanında teslim etmeyen öğrenciler, öğretmen tarafından uyardı." cümlesindeki anlatım bozukluğunun nedeni aşağıdakilerden hangisidir?
 
 A) Gereksiz sözcük kullanımı
@@ -307,7 +323,7 @@ E) Mantık hatası
 "Tarafından" sözü işi yapanı edilgen bir yükleme bağlar; bu nedenle yüklemin de edilgen olması gerekir: "uyarıldı". Etken "uyardı" yüklemi kullanıldığı için **çatı uyumsuzluğu** vardır. Cümlede gereksiz sözcük (A) ya da mantık hatası (E) yoktur; tek yüklem bulunduğu için ortak ögeden doğan nesne eksikliği (C) söz konusu değildir; ad soylu yargı da olmadığından ek eylem eksikliği (D) yoktur. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 4 — Öge eksikliği
+:::ornek Örnek 5 — Öge eksikliği
 Aşağıdaki cümlelerin hangisinde **dolaylı tümleç eksikliğinden** kaynaklanan bir anlatım bozukluğu vardır?
 
 A) Eski arkadaşlarını çok özlüyor ama hiç mektup yazmıyor.
@@ -319,7 +335,7 @@ E) Uzun yıllardır bu mahallede oturuyoruz ve çok sakin.
 A seçeneğini parçalara ayıralım: "Eski arkadaşlarını çok özlüyor" ve "(arkadaşlarını) hiç mektup yazmıyor". İkinci yüklem "kime?" sorusunun cevabını, yani yönelme hâlinde bir ögeyi ister: "onlara mektup yazmıyor". **Dolaylı tümleç** eksiktir. B'de "çocuklarına" ikinci yüklem için nesne olarak uymaz (nesne eksikliği); C'de ek eylem eksikliği; D'de çatı uyumsuzluğu; E'de ikinci yargının öznesi eksiktir. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 5 — Farklı olanı bulma
+:::ornek Örnek 6 — Farklı olanı bulma
 Aşağıdaki cümlelerden hangisi, **anlatım bozukluğunun nedeni bakımından diğerlerinden farklıdır**?
 
 A) Öncelikle ilk önce ellerimizi yıkayalım.
@@ -331,7 +347,7 @@ E) Otelde önceden rezervasyon yaptırdık.
 A, B, D ve E seçeneklerinde **gereksiz sözcük** kullanılmıştır: "öncelikle/ilk önce", "bütün", "sözlü olarak", "önceden". C seçeneğinde ise geçmişte yaşanan bir duruma ilişkin "çalışkan" ad soylu yargısı ek eylem almamıştır; doğrusu "çalışkandı" olmalıdır. Bu, **yapısal** bir bozukluktur (ek eylem eksikliği). **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Bozukluğu giderme
+:::ornek Örnek 7 — Bozukluğu giderme
 "Bu kitap hem çocuklar hem de yetişkinlerin ilgisini çekiyor." cümlesindeki anlatım bozukluğu aşağıdakilerden hangisiyle giderilir?
 
 A) "hem de" yerine "ve" getirilerek
@@ -343,7 +359,7 @@ E) "çekiyor" yerine "çekiyorlar" getirilerek
 "İlgisini" sözcüğü iki tamlayanın ortak tamlananıdır. Ortak tamlananı olan tamlamalarda **her tamlayan ilgi eki almalıdır**: "hem çocukların hem de yetişkinlerin ilgisi". A bağlacı değiştirir ama eksik eki tamamlamaz; C ve E yeni bir uyum sorunu yaratır; D ise doğru olan tamlayanı da bozar. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Paragrafta anlatım bozukluğu
+:::ornek Örnek 8 — Paragrafta anlatım bozukluğu
 (I) Kütüphaneler, bilgiye ulaşmanın en kolay yollarından biridir. (II) Ancak son yıllarda kütüphanelere giden kişi sayısı azaldı. (III) Bunun nedeni, internetin yaygınlaşmasından kaynaklanmaktadır. (IV) Yine de pek çok okur basılı kitabın yerini hiçbir şeyin tutamayacağını düşünüyor. (V) Bu nedenle kütüphanelerin önemi sürecektir.
 
 Bu paragrafta numaralanmış cümlelerin hangisinde **anlatım bozukluğu** vardır?
@@ -356,6 +372,42 @@ E) V
 ---
 III. cümle "Bunun nedeni" sözüyle başlamıştır; bu kalıp "...yaygınlaşmasıdır" biçiminde bir yüklem gerektirir. "Kaynaklanmaktadır" yüklemi kullanıldığında "neden kaynaklanmaktadır" gibi anlamsız bir yapı ortaya çıkar. I'de "en kolay yollarından biri" yapısı doğrudur; II, IV ve V'te dil bilgisi ya da anlam bakımından kusur yoktur. **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 9 — Bozukluğu giderme (çatı uyumu)
+*Proje taslağı kurula sunuldu ve ayrıntılı biçimde incelemeye başladı.*
+
+Bu cümledeki anlatım bozukluğu aşağıdakilerden hangisi yapılarak giderilebilir?
+
+A) "sunuldu" yerine "sunulmuştu" getirilerek
+B) "ayrıntılı biçimde" sözü cümleden çıkarılarak
+C) "ve" bağlacı yerine "ama" getirilerek
+D) "başladı" yerine "başlayacak" getirilerek
+E) "incelemeye başladı" yerine "incelenmeye başlandı" getirilerek
+---
+Cümlenin ilk yargısı edilgendir (*taslak sunuldu*), ikinci yargısı ise etkendir (*incelemeye başladı*). Ortak özne "taslak" ikinci yükleme uymaz; taslak kendi kendini incelemez. İkinci yüklem de edilgen yapılınca (*incelenmeye başlandı*) iki yargı ortak özneye bağlanabilir ve bozukluk giderilir. A ve D yalnızca zamanı değiştirir; çatı uyumsuzluğu sürer. B'deki sözün çıkarılması sorunu etkilemez. C ise yanlış bir karşıtlık ilişkisi kurarak yeni bir bozukluk yaratır. **Doğru cevap: E.**
+:::
+
+:::ornek Örnek 10 — Öncüllü soru (ek yanlışlıkları)
+I. Birkaç öğrenciler toplantıya katılmadı.
+
+II. Bu tür sorunlardan kaçınmalı, onları büyümeden çözmeliyiz.
+
+III. Hem müziğe hem de resme ilgi duyuyor.
+
+IV. Yeni komşumuzu dün akşam tanıştık.
+
+Numaralanmış cümlelerin hangilerinde anlatım bozukluğu vardır?
+
+A) I ve II
+B) I ve III
+C) II ve IV
+D) I ve IV
+E) III ve IV
+---
+I. cümlede "birkaç" belgisiz sıfatından sonra gelen ad çokluk eki almaz: *Birkaç öğrenci...* (çokluk eki yanlışlığı). IV. cümlede "tanışmak" fiili "-le" eki ister: *Yeni komşumuzla...* (hâl eki yanlışlığı). II. cümlede "kaçınmak" -den, "çözmek" ise "onları" nesnesiyle doğru kullanılmıştır; ikinci yüklemin nesnesi ayrıca verildiği için eksiklik yoktur. III. cümlede ortak yüklem "ilgi duymak" -e ister; her iki öge de "-e" eki almıştır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Yapısal bozukluklarda cümleyi yüklemlerine bölün ve ortak ögeyi her yükleme ayrı ayrı bağlayarak okuyun; uyuşmazlık nerede çıkıyorsa bozukluk oradadır.
 
 ## 4. Özet Tablo
 
@@ -385,6 +437,8 @@ III. cümle "Bunun nedeni" sözüyle başlamıştır; bu kalıp "...yaygınlaşm
 **Önce anlam, sonra yapı.** Cümleyi okuyun: Gereksiz, çelişkili, mantıksız ya da iki anlamlı bir şey var mı? Yoksa cümleyi **yüklemlerine göre böl**, ortak ögeyi **her yükleme ayrı ayrı bağla**. Uymuyorsa eksik olanı bul: **özne, nesne, dolaylı tümleç, yüklem ya da ek eylem.** Unutmayın: **iki kişi = "daha"**, **"ne ... ne" = olumlu yüklem**, **"tarafından" = edilgen yüklem**, **sayı sıfatı + çokluk eki = bozukluk**.
 :::
 
+**Sınav ipucu:** Özet tablodaki "tanıma ipucu" sütunu, neden sorularında seçeneklerdeki terimi cümledeki hatayla eşleştirmenin en hızlı yoludur.
+
 ## 5. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -408,6 +462,8 @@ III. cümle "Bunun nedeni" sözüyle başlamıştır; bu kalıp "...yaygınlaşm
 - Gazete haberlerinde ve sosyal medya metinlerinde gördüğünüz bozuk cümleleri not edin ve türünü yazın; gerçek örnekler kalıcı öğrenme sağlar.
 - Cümle ögeleri konusunu tekrar edin; yapısal bozuklukların tamamı öge bilgisine dayanır.
 - Bu uygulamadaki hap kartlardaki "geri iade, yaklaşık ... kadar, ne ... ne" gibi klasik örnekleri ezberlemekle yetinmeyin; her birinin **neden** bozuk olduğunu tek cümleyle açıklayabildiğinizden emin olun.
+
+**Sınav ipucu:** "Anlatım bozukluğu yoktur" kökünde dört bozuk cümle bulmanız gerektiğini unutmayın; emin olduğunuz bozuk seçenekleri işaretleyip kalanları yeniden okuyun.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Türkçe ve Türk Dili ve Edebiyatı dersi öğretim programlarının anlatım ve dil bilgisi kazanımları, ÖSYM YKS-TYT ve KPSS Türkçe sınavlarının kapsamı, Türk Dil Kurumunun Güncel Türkçe Sözlük'ü ve dil bilgisi yayınları esas alınarak özgün olarak hazırlanmıştır. İnsan dışı çoğul öznelerde yüklemin sayısı ve bazı sözcük çiftlerinin anlam farkı gibi konularda kaynaklar arasında yorum farkları bulunabilir; anlatımda sınavlarda genel kabul gören yaklaşım esas alınmıştır.

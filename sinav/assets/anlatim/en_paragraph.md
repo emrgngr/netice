@@ -29,6 +29,8 @@ Paragraf soruları iki temel kavrama dayanır:
 
 Sınavdaki tuzakların büyük bölümü bu iki kavram arasındaki boşluktan beslenir: Çeldirici cümleler çoğu zaman yüzeysel bağlantılara (aynı kelime, uygun bir zamir) sahiptir ama anlam akışını bozar.
 
+**Sınav ipucu:** Paragraf sorularında yalnızca İngilizce bilgisi değil, **mantıksal okuma** ölçülür. Her soruda önce paragrafın konusunu tek cümleyle (Türkçe) özetleyin; şıklar bu özete göre değerlendirildiğinde çeldiriciler çok daha kolay görünür.
+
 ## 2. İngilizce Paragrafın Yapısı
 
 Akademik İngilizce paragraflar, özellikle sınav metinleri, oldukça tahmin edilebilir bir yapıya sahiptir. Bu yapıyı tanımak hem anlam bütünlüğü hem paragraf tamamlama hem de okuma sorularında büyük hız kazandırır.
@@ -68,6 +70,8 @@ Paragrafı toparlar, ana fikri yeniden vurgular ya da bir sonuç/öneri sunar. *
 | Yaygın inanış → çürütme | "Çoğu kişi … sanır" → "Oysa araştırmalar…" | many people believe, it is commonly assumed, however, in fact |
 
 Son düzen sınavda çok sık karşınıza çıkar. *Many people believe that…* ya da *It is often assumed that…* ile başlayan bir paragrafta yazarın asıl görüşü neredeyse her zaman **ardından gelen** *However / In fact / Yet research shows* cümlesindedir. Bu durumda ana fikir, yaygın inanışın kendisi değil, onun **düzeltilmesidir**.
+
+**Sınav ipucu:** İlk cümle çoğu zaman konu cümlesidir ve paragrafın **sınırlarını** çizer; konu cümlesindeki anahtar kavramı (ör. "urban trees", "placebo effect") işaretleyin ve sonraki cümlelerin bu kavramı sürdürüp sürdürmediğini izleyin.
 
 ## 3. Bağdaşıklık Araçları: Cümleleri Birbirine Bağlayan İpler
 
@@ -116,6 +120,29 @@ Bağlaçlar konusunda ayrıntılı işlenen *however, therefore, moreover, for e
 | Moreover / In addition / Also … | Aynı yönde **ilk** bilgi |
 | In contrast / On the other hand … | Karşılaştırmanın **ilk** tarafı |
 
+:::ornek Örnek 1 — Gönderim (reference) sorusu
+Honeybees communicate the location of food sources through a series of movements known as the "waggle dance". The angle of the dance shows the direction of the food relative to the sun, while its duration indicates the distance. **This** allows other members of the colony to find flowers several kilometres away without wasting energy on random searches.
+
+Parçada kalın yazılan "This" sözcüğü aşağıdakilerden hangisine gönderme yapmaktadır?
+
+A) the sun
+B) the colony
+C) the distance to the food
+D) random searches
+E) the information conveyed by the waggle dance
+---
+"This" tek bir isme değil, **önceki cümlenin bütününe** gönderme yapar: Dansın açısının yönü, süresinin uzaklığı göstermesi; yani dansın aktardığı bilgi. Kovandaki diğer arıların uzaktaki çiçekleri bulmasını sağlayan şey bu bilgidir. (Bu, koloninin diğer üyelerinin rastgele aramalara enerji harcamadan birkaç kilometre uzaktaki çiçekleri bulmasını sağlar.)
+
+- A) Güneş yalnızca yön için referans noktasıdır; arıların yiyecek bulmasını sağlayan şey değildir.
+- B) Koloni, "This"in etkilediği gruptur (other members of the colony), göndergesi değil.
+- C) Uzaklık bilgisi doğru bilginin yalnızca bir parçasıdır; yön bilgisini dışarıda bırakır.
+- D) Rastgele aramalar tam da bu bilgi sayesinde **kaçınılan** şeydir; anlam terstir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** *This, that, these, such, the former / the latter, it* gibi gönderim sözcüklerinin göndergesini bulmak için zamiri olası her adayla değiştirip cümleyi yeniden okuyun; anlamı ve tekil-çoğul uyumunu koruyan aday doğrudur. Tekil *this* çoğu zaman önceki cümlenin tamamını özetler.
+
 ## 4. Anlam Bütünlüğünü Bozan Cümle
 
 Bu soru tipinde beş cümlelik bir paragraf verilir ve cümleler (I)–(V) diye numaralandırılır. Cümlelerden biri paragrafın konusuna ya da akışına uymaz; o cümle çıkarıldığında paragraf daha tutarlı hâle gelir.
@@ -143,7 +170,7 @@ Birinci cümle genellikle paragrafın konusunu kurduğu için çoğu soruda ceva
 Konu dışı cümleler bilinçli olarak paragrafın anahtar sözcüğünü (bees, volcano, octopus, library) içerecek biçimde yazılır. Öğrenciler bu sözcüğü görünce cümleyi "konuyla ilgili" sayar ve başka bir cümleyi işaretler. Ortak kelime, bütünlüğün kanıtı değildir. Belirleyici olan, cümlenin paragrafın **odak noktasını** geliştirip geliştirmediğidir. "Ahtapotların zekâsı" anlatılırken "ahtapot Akdeniz'de sevilen bir yemektir" cümlesi ahtapottan söz eder ama zekâdan söz etmez.
 :::
 
-:::ornek Örnek 1 — Anlam bütünlüğünü bozan cümle
+:::ornek Örnek 2 — Anlam bütünlüğünü bozan cümle
 (I) Many migrating birds travel thousands of kilometres each year without getting lost. (II) Researchers have found that they rely on several sources of information to find their way. (III) Some species use the position of the sun during the day and the pattern of stars at night. (IV) Many bird species have experienced sharp population declines as a result of habitat loss. (V) Others appear to sense the Earth's magnetic field, which acts as a kind of natural compass.
 
 A) I
@@ -159,7 +186,7 @@ IV. cümle "kuş türleri" ifadesini içerse de yön bulmadan değil, **habitat 
 Çeviri: (I) Birçok göçmen kuş her yıl yolunu kaybetmeden binlerce kilometre yol alır. (II) Araştırmacılar, kuşların yönlerini bulmak için çeşitli bilgi kaynaklarına dayandıklarını ortaya koymuştur. (III) Bazı türler gündüz güneşin konumunu, gece ise yıldızların dizilişini kullanır. (IV) Pek çok kuş türü habitat kaybı sonucunda keskin nüfus düşüşleri yaşamıştır. (V) Diğerleri ise bir tür doğal pusula işlevi gören Dünya'nın manyetik alanını algılıyor gibi görünmektedir.
 :::
 
-:::ornek Örnek 2 — Aynı konu, farklı odak
+:::ornek Örnek 3 — Aynı konu, farklı odak
 (I) Trees in cities do far more than make streets look attractive. (II) By providing shade, they can noticeably lower surface temperatures during hot summer days. (III) Their leaves also trap dust and some airborne pollutants, improving local air quality. (IV) Planting and maintaining trees, however, places a considerable burden on municipal budgets. (V) In addition, their roots help the soil absorb rainwater, which reduces the risk of flooding after heavy storms.
 
 A) I
@@ -176,6 +203,8 @@ Bu örnekten çıkan ders şudur: Bir cümlenin konuyla ilgili olması, odakla i
 
 Çeviri: (I) Kentlerdeki ağaçlar sokakları güzel göstermekten çok daha fazlasını yapar. (II) Gölge sağlayarak sıcak yaz günlerinde yüzey sıcaklıklarını belirgin biçimde düşürebilirler. (III) Yaprakları ayrıca tozu ve havadaki bazı kirleticileri tutarak yerel hava kalitesini iyileştirir. (IV) Ancak ağaç dikmek ve bakımını yapmak belediye bütçelerine önemli bir yük getirir. (V) Buna ek olarak kökleri toprağın yağmur suyunu emmesine yardımcı olur; bu da şiddetli fırtınalardan sonra sel riskini azaltır.
 :::
+
+**Sınav ipucu:** Akışı bozan cümle sorularında konu dışı cümle çoğunlukla aynı **anahtar kelimeyi** taşır ama farklı bir **odağa** kayar. Kelime tekrarına aldanmayın; cümlenin paragrafın ana fikrine hizmet edip etmediğini sorun.
 
 ## 5. Paragraf Tamamlama
 
@@ -210,7 +239,7 @@ Boşluğa genellikle **sonuç cümlesi** gelir. Doğru seçenek paragrafın ana 
 - **Yön hatası:** *However* gerektiren yerde aynı yönde bilgi verir ya da tersi.
 - **Kapsam hatası:** Paragrafın düzeyine göre fazla genel ya da fazla özel.
 
-:::ornek Örnek 3 — Paragraf tamamlama (boşluk ortada)
+:::ornek Örnek 4 — Paragraf tamamlama (boşluk ortada)
 The placebo effect occurs when patients experience real improvements after receiving a treatment that has no active ingredient. ---- . This suggests that the brain's expectations can influence how the body responds to illness. Interestingly, some studies have found that placebos can work even when patients are told that the pills they are taking are inactive.
 
 A) Pharmaceutical companies spend large amounts of money on advertising new medicines
@@ -226,7 +255,7 @@ A (ilaç şirketlerinin reklam harcamaları) konudan uzaktır; "This suggests…
 Çeviri: Plasebo etkisi, hastaların etken maddesi olmayan bir tedavi aldıktan sonra gerçek iyileşmeler yaşamasıyla ortaya çıkar. Örneğin ağrı için şeker hapı verilen kişiler, çoğu zaman ağrılarının azaldığını bildirir. Bu, beynin beklentilerinin vücudun hastalığa verdiği tepkiyi etkileyebileceğini düşündürmektedir. İlginç bir şekilde, bazı çalışmalar plasebonun, hastalara aldıkları hapların etkisiz olduğu söylendiğinde bile işe yarayabildiğini ortaya koymuştur.
 :::
 
-:::ornek Örnek 4 — Paragraf tamamlama (boşluk sonda)
+:::ornek Örnek 5 — Paragraf tamamlama (boşluk sonda)
 In many cities, parks and other green spaces were once regarded mainly as places for leisure. Today, however, urban planners increasingly see them as essential infrastructure. Trees and plants help to lower summer temperatures, absorb rainwater that might otherwise cause flooding, and filter certain pollutants from the air. Moreover, studies have linked regular access to green spaces with lower levels of stress among city residents. ---- .
 
 A) Many people visit parks at weekends to have picnics with their families
@@ -241,6 +270,27 @@ A, paragrafın eski "eğlence" algısına geri döner; yeni bir bilgi ya da sonu
 
 Çeviri: Birçok kentte parklar ve diğer yeşil alanlar bir zamanlar esas olarak eğlence yerleri olarak görülürdü. Ancak bugün kent planlamacıları onları giderek artan biçimde temel altyapı olarak görüyor. Ağaçlar ve bitkiler yaz sıcaklıklarının düşmesine yardımcı olur, aksi takdirde sele neden olabilecek yağmur suyunu emer ve bazı kirleticileri havadan süzer. Üstelik çalışmalar, yeşil alanlara düzenli erişimi kent sakinleri arasında daha düşük stres düzeyleriyle ilişkilendirmiştir. Bu nedenle yeşil alanları korumak ve genişletmek artık bir halk sağlığı ve iklim dayanıklılığı meselesi olarak görülüyor.
 :::
+
+:::ornek Örnek 6 — Paragraf tamamlama (boşluk başta)
+---- . For example, in some parts of Scandinavia, temperatures in winter can fall below minus thirty degrees, yet older houses built with thick timber walls and small windows remain surprisingly warm. Similarly, traditional homes in hot desert regions often have thick earthen walls and inner courtyards that keep the rooms cool during the day.
+
+A) Traditional architecture often reflects clever solutions to the challenges of local climate.
+B) Modern building materials are much more effective than traditional ones in extreme climates.
+C) Scandinavian countries have some of the highest living standards in the world.
+D) Desert regions receive very little rainfall throughout the year.
+E) Many people today prefer to live in modern apartments rather than in old houses.
+---
+Boşluk paragrafın başındadır; bu nedenle **konu cümlesi** olmalıdır. Sonraki cümleler *For example* ve *Similarly* ile iki örnek verir: soğuk iklimde sıcak kalan ahşap evler ve sıcak iklimde serin kalan toprak evler. Bu iki örneği kapsayan genel fikir, geleneksel mimarinin yerel iklim sorunlarına akıllıca çözümler ürettiğidir.
+
+- B) Paragraf geleneksel evlerin başarısını anlatır; modern malzemelerin üstünlüğü fikri örneklerle çelişir.
+- C) Yaşam standartları konu dışıdır ve çöl evleri örneğini kapsamaz.
+- D) Yalnızca ikinci örneğe ilişkin, üstelik ilgisiz bir ayrıntıdır.
+- E) İnsanların konut tercihleri, verilen örneklerin hiçbirini açıklamaz.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Boşluk baştaysa doğru seçenek, sonraki tüm örnekleri kapsayacak **genişlikte** bir genelleme olmalıdır; boşluk ortadaysa önceki ve sonraki cümleye birlikte bağlanmalı, boşluk sondaysa paragrafın vardığı sonucu ya da son cümledeki fikrin devamını vermelidir.
 
 ## 6. Anlamca En Yakın Cümle (Restatement)
 
@@ -294,7 +344,7 @@ Doğru seçenek, verilen cümlenin **kesinlik derecesini** korumalıdır:
 Anlamca en yakın cümle sorularında verilen cümleyle **en çok ortak kelimeyi paylaşan** seçenek çoğu zaman bir çeldiricidir: Aynı sözcükleri kullanıp zamanı, olumsuzluğu, neden-sonuç yönünü ya da kesinlik derecesini değiştirir. Her seçenekte şu dört şeyi kontrol edin: **Kim / ne** (özneler aynı mı?), **ne zaman** (önce-sonra ilişkisi korunmuş mu?), **olumlu mu olumsuz mu** (few / a few, needn't have / didn't need to), **ne kadar kesin** (may / must, some / all).
 :::
 
-:::ornek Örnek 5 — Restatement: zaman vurgusu
+:::ornek Örnek 7 — Restatement: zaman vurgusu
 It was not until the development of powerful microscopes that scientists were able to observe individual bacteria.
 
 A) Scientists developed powerful microscopes because they had already observed individual bacteria.
@@ -310,7 +360,7 @@ A neden-sonuç yönünü tersine çevirir (mikroskopları bakterileri gördükle
 Çeviri: Bilim insanları ancak güçlü mikroskopların geliştirilmesinden sonra tek tek bakterileri gözlemleyebildiler.
 :::
 
-:::ornek Örnek 6 — Restatement: kip yapısı
+:::ornek Örnek 8 — Restatement: kip yapısı
 The research team needn't have repeated the experiment, as the original results were already reliable.
 
 A) The research team didn't repeat the experiment because the original results were reliable.
@@ -325,6 +375,8 @@ A, *didn't need to* anlamına yakındır ve eylemin **yapılmadığını** söyl
 
 Çeviri: İlk sonuçlar zaten güvenilir olduğundan araştırma ekibinin deneyi tekrarlamasına gerek yoktu (ama tekrarladılar).
 :::
+
+**Sınav ipucu:** Restatement sorularında kaynak cümlenin **zamanını, kipini, olumluluğunu ve derecesini** tek tek kontrol edin; çeldiriciler genellikle aynı sözcükleri kullanıp bunlardan yalnızca birini değiştirir.
 
 ## 7. Okuma Parçası Soruları
 
@@ -354,7 +406,7 @@ Paragraf bilgisi, okuma parçası sorularının da temelidir. Okuma sorularında
 - **Doğru ama soruya yanıt değil:** Metinde geçen bir bilgi, ama sorulan şeyi (ör. ana fikri) karşılamıyor; yalnızca bir ayrıntı.
 - **Sözcük eşleştirme tuzağı:** Metindeki sözcükleri aynen tekrarlar ama anlamı değiştirir.
 
-:::ornek Örnek 7 — Çıkarım sorusu
+:::ornek Örnek 9 — Çıkarım sorusu
 Deserts are often imagined as empty, lifeless places. In reality, many deserts host a remarkable range of plants and animals, most of which have evolved specific strategies to cope with heat and drought. Some animals avoid the hottest part of the day by remaining underground and becoming active only at night. Certain plants store water in their thick stems, while others complete their entire life cycle within the few weeks that follow a rare rainfall.
 
 It can be inferred from the passage that ----.
@@ -372,7 +424,7 @@ A aşırı bir karşılaştırma yapar (Dünya'daki tüm ortamlardan daha fazla 
 Çeviri: Çöller çoğu zaman boş, cansız yerler olarak hayal edilir. Gerçekte ise birçok çöl, çoğu sıcaklık ve kuraklıkla başa çıkmak için özel stratejiler geliştirmiş, dikkat çekici çeşitlilikte bitki ve hayvana ev sahipliği yapar. Bazı hayvanlar yer altında kalarak günün en sıcak saatlerinden kaçınır ve yalnızca geceleri etkin hâle gelir. Bazı bitkiler kalın gövdelerinde su depolarken diğerleri tüm yaşam döngülerini seyrek bir yağışın ardından gelen birkaç hafta içinde tamamlar.
 :::
 
-:::ornek Örnek 8 — Örneğin işlevi
+:::ornek Örnek 10 — Örneğin işlevi
 Attempts to solve environmental problems can sometimes create new ones. When people introduce a species into a new region to control a pest, they cannot always predict how it will behave in its new environment. The cane toad, for example, was brought to Australia in the twentieth century to control beetles that were damaging sugar cane crops. However, the toads did little to reduce the beetle population, multiplied rapidly, and spread across large parts of the country, where their toxic skin has harmed many native predators.
 
 The example of the cane toad is given in the passage to show that ----.
@@ -390,7 +442,7 @@ A ve D metinde hiç yapılmayan üstünlük karşılaştırmaları içerir (kaps
 Çeviri: Çevre sorunlarını çözme girişimleri bazen yeni sorunlar doğurabilir. İnsanlar bir zararlıyla mücadele etmek için bir türü yeni bir bölgeye getirdiklerinde, o türün yeni ortamında nasıl davranacağını her zaman öngöremezler. Örneğin kara kurbağası (cane toad), yirminci yüzyılda şeker kamışı ürünlerine zarar veren böceklerle mücadele etmek amacıyla Avustralya'ya getirildi. Ancak kurbağalar böcek nüfusunu azaltmada pek işe yaramadı, hızla çoğaldı ve ülkenin geniş bölümlerine yayıldı; buralarda zehirli derileri pek çok yerli yırtıcıya zarar verdi.
 :::
 
-:::ornek Örnek 9 — Yazarın amacı ve tutumu
+:::ornek Örnek 11 — Yazarın amacı ve tutumu
 It is widely believed that reading on screens is just as effective as reading on paper. A growing body of research, however, suggests that this may not always be the case. When readers are asked to understand long or complex texts, several studies have found that comprehension tends to be somewhat lower on screens, possibly because people read digital texts more quickly and less carefully. These findings do not mean that digital reading should be abandoned, but they do indicate that the format in which we read deserves more attention than it usually receives.
 
 The author's main purpose in this passage is to ----.
@@ -407,6 +459,8 @@ Yazarın **tutumu** da temkinlidir: *may not always, tends to be, somewhat lower
 
 Çeviri: Ekranda okumanın kâğıtta okumak kadar etkili olduğuna yaygın olarak inanılır. Ancak giderek artan sayıda araştırma, bunun her zaman böyle olmayabileceğini düşündürüyor. Okurlardan uzun ya da karmaşık metinleri anlamaları istendiğinde, bazı çalışmalar ekranda kavramanın biraz daha düşük olma eğiliminde olduğunu bulmuştur; bunun nedeni muhtemelen insanların dijital metinleri daha hızlı ve daha az dikkatle okumasıdır. Bu bulgular dijital okumanın bırakılması gerektiği anlamına gelmez; ancak okuduğumuz biçimin genellikle gördüğünden daha fazla ilgiyi hak ettiğine işaret eder.
 :::
+
+**Sınav ipucu:** Okuma sorularında cevabı **metinde gösterebilmelisiniz**. Metinde dayanağı olmayan, metni aşırı genelleyen ya da "always, never, all" gibi mutlak ifadeler taşıyan şıklar çoğunlukla yanlıştır.
 
 ## 8. Özet Tablo
 
@@ -433,6 +487,8 @@ Yazarın **tutumu** da temkinlidir: *may not always, tends to be, somewhat lower
 - **Many people believe … However …** düzeninde yazarın görüşü **however**'dan sonradır.
 :::
 
+**Sınav ipucu:** Özet tabloyu soru tipine göre bir "ilk bakılacak yer" listesi olarak kullanın: bozan cümle için konu cümlesi, tamamlama için boşluğun komşu cümleleri, restatement için yüklem ve kip, okuma için soru kökündeki anahtar kelime.
+
 ## 9. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Zaman yönetimi
@@ -457,6 +513,8 @@ Paragraf soruları dil bilgisi sorularına göre daha uzun sürer. Önerilen yak
 - Okuduğunuz metinlerdeki *this, such, these* gibi gönderim sözcüklerinin neyi gösterdiğini not edin; bu alışkanlık paragraf tamamlama sorularında doğrudan puana dönüşür.
 - Bağlaçlar ve çeviri konularıyla birlikte çalışın: Geçiş ifadelerinin anlamını bilmek, paragraf sorularının yarısını çözer.
 - Uygulamadaki hap bilgi kartlarıyla *few / a few*, *hardly … when*, *by no means*, *needn't have* gibi anlam incelikli yapıları düzenli tekrar edin.
+
+**Sınav ipucu:** Paragraf soruları sınavın en zaman alan bölümüdür; dil bilgisi ve sözcük sorularından kazandığınız süreyi buraya aktarın ve tek bir paragrafa iki-üç dakikadan fazla takılmayın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin YDS, YÖKDİL ve YDT sınavlarında yer alan paragraf ve okuma soru tiplerinin genel yapısı ile MEB ortaöğretim İngilizce öğretim programının okuma becerilerine ilişkin kazanımları esas alınarak, akademik İngilizce yazma ve okuma alanındaki genel kabul görmüş ilkeler (paragraf yapısı, bağdaşıklık ve tutarlılık) doğrultusunda özgün olarak hazırlanmıştır. Tüm örnek paragraflar ve sorular özgündür; paragraflardaki bilimsel bilgiler genel ve yaygın kabul görmüş düzeyde tutulmuştur. Soru tiplerinin sınavlardaki sayısı ve sırası döneme göre değişebileceğinden güncel ÖSYM kılavuzları esas alınmalıdır.

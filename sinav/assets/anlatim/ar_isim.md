@@ -29,6 +29,8 @@ Bir kelimenin isim olduğunu gösteren başlıca işaretler şunlardır:
 
 YDS ve YÖKDİL Arapça sınavlarında isim konusu genellikle doğrudan tanım olarak değil, **boşluk doldurma** sorularında doğru i'râb ve doğru uyum biçimini seçme şeklinde sorulur. Bu nedenle bu bölümdeki her kuralı, bir cümle içinde hangi şıkkı eleyeceğinizi gösteren bir araç olarak öğrenmelisiniz.
 
+**Sınav ipucu:** Şıklarda bir kelime el- ve tenvini birlikte taşıyorsa ya da harf-i cerden sonra merfû geliyorsa doğrudan eleyin; ismin işaretleri ilk eleme aracıdır.
+
 ## 2. İsmin Temel Nitelikleri: Belirlilik, Cinsiyet ve Sayı
 
 ### Belirlilik (marife ve nekre)
@@ -111,9 +113,23 @@ Arapçada Türkçeden farklı olarak üç sayı vardır: **tekil (müfred)**, **
 | صَدِيقٌ | أَصْدِقَاءُ | ef'ilâ' — arkadaşlar |
 | مَدِينَةٌ | مُدُنٌ | fu'ul — şehirler |
 
+:::ornek Örnek 1 — Kelime biçimi (çoğul türü)
+Aşağıdaki tekil–çoğul eşleştirmelerinin hangisinde çoğul, ötekilerden **farklı** bir yolla yapılmıştır?
+
+A) مُعَلِّمٌ – مُعَلِّمُونَ
+B) كِتَابٌ – كُتُبٌ
+C) وَلَدٌ – أَوْلَادٌ
+D) رَجُلٌ – رِجَالٌ
+E) دَرْسٌ – دُرُوسٌ
+---
+A'da tekile -ûne eki eklenmiş, kelimenin iç yapısı korunmuştur; bu **eril sağlam çoğul**dur. B (fu'ul), C (ef'âl), D (fi'âl) ve E (fu'ûl) şıklarında ise kelimenin iç yapısı değişmiştir; hepsi **kırık çoğul**dur. Sınavda bu tür sorular, kırık çoğul kalıplarını tanıyıp tanımadığınızı ölçer; ekle yapılan çoğulu bulmak için kelimenin sonuna bakmak yeterlidir. **Doğru cevap: A.**
+:::
+
 :::dikkat Sık yapılan hata: ikil mi, çoğul mu?
 وَلَدَانِ (veledâni) "iki çocuk" demektir, çoğul değildir; çocuklar أَوْلَادٌ olur. Sınavda bir kelimenin çoğulu sorulduğunda ikil biçim mutlaka çeldirici olarak verilir. Ayrıca bir kelime kırık çoğul alıyorsa ona sağlam çoğul eki eklenmez: "وَلَدُونَ" diye bir biçim yoktur. Dişil sağlam çoğulun nasb hâlinde **esre** aldığını da unutmayın: رَأَيْتُ الطَّالِبَاتِ (öğrenci kızları gördüm); "الطَّالِبَاتَ" yanlıştır.
 :::
+
+**Sınav ipucu:** Çoğul sorulduğunda ikil biçim (-âni/-ayni) neredeyse her zaman çeldiricidir; önce kelimenin akıllı varlık mı, eşya mı olduğuna, sonra sağlam mı kırık mı çoğul aldığına bakın.
 
 ## 3. İ'râb: İsmin Hâlleri
 
@@ -157,7 +173,7 @@ Bazı isimlerin sonundaki harf, harekeyi telaffuzda göstermeye elverişli deği
 | رَأَيْتُ الْقَاضِيَ | raeytu'l-kâdiye — Hâkimi gördüm. |
 | سَلَّمْتُ عَلَى الْقَاضِي | sellemtu ale'l-kâdî — Hâkime selam verdim. |
 
-:::ornek Örnek 1 — Hâl (i'râb) belirleme
+:::ornek Örnek 2 — Hâl (i'râb) belirleme
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 سَافَرْتُ مَعَ ---- إِلَى أَنْقَرَةَ.
@@ -172,6 +188,8 @@ E) الْمُهَنْدِسَاتُ
 ---
 "Maa" (ile, birlikte) zarfı kendinden sonraki ismi tamlayan olarak alır; bu isim **mecrûr** olmalıdır. Eril sağlam çoğul mecrûr hâlde -îne eki alır: *el-muhendisîne*. A ve B merfû biçimdir; D ikil ve merfûdur, üstelik anlam "mühendisler" değil "iki mühendis" olur; E dişil çoğul ve merfûdur. Cümlede ayrıca أَنْقَرَةَ (Ankara) kelimesinin, yabancı özel isim olduğu için gayr-i munsarif sayıldığına ve harf-i cerden sonra fetha aldığına dikkat edin. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bir boşluğun hâlini belirlerken önce soldaki kelimeye bakın: harf-i cer veya muzâf varsa mecrûr, geçişli fiil ve öznesi varsa mansûb, hiçbiri yoksa çoğunlukla merfûdur.
 
 ## 4. Zamirler
 
@@ -222,6 +240,25 @@ Birinci tekil şahıs zamiri fiile eklendiğinde araya bir nûn girer (nûn-i vi
 
 "Sahip olmak" fiili Arapçada yoktur; sahiplik لِـ (li), عِنْدَ (inde) veya مَعَ (mea) ile anlatılır: لِي أَخٌ (lî ahun, bir erkek kardeşim var). Burada sahip olunan şey cümlenin sonraya kalmış öznesi (muahhar mübteda) olduğundan **merfû**dur.
 
+:::ornek Örnek 3 — Diyalog tamamlama (bitişik zamir)
+Aşağıdaki diyalogda boş bırakılan yere hangisi getirilmelidir?
+
+— أَيْنَ حَقِيبَتُكِ يَا زَيْنَبُ؟
+— ----
+
+(— Çantan nerede Zeynep? — …)
+
+A) حَقِيبَتُكَ فِي السَّيَّارَةِ.
+B) حَقِيبَتُهُ فِي السَّيَّارَةِ.
+C) حَقِيبَتُهُمْ فِي السَّيَّارَةِ.
+D) حَقِيبَتِي فِي السَّيَّارَةِ.
+E) الْحَقِيبَتِي فِي السَّيَّارَةِ.
+---
+Soru Zeynep'e "çantan" (*hakîbetuki*, ikinci tekil dişil) diye sorulmuştur; Zeynep kendi çantasından söz edeceği için birinci tekil iyelik eki ـِي gelmelidir: *hakîbetî fi's-seyyârati* (Çantam arabada). A "senin (erkek) çantan", B "onun (erkek) çantası", C "onların çantası" anlamına gelir; diyalogun mantığına uymaz. E'de zamir eki almış isme el- takısı eklenmiştir; zamire bitişen isim zaten belirli olduğu için bu biçim yanlıştır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Diyalog ve çeviri sorularında zamirin şahsını, cinsiyetini ve sayısını soru cümlesindeki hitaba göre kontrol edin; zamir eki almış isme el- eklenmiş şıklar her zaman yanlıştır.
+
 ## 5. İşaret İsimleri
 
 | Kime | Yakın (bu) | Uzak (şu, o) |
@@ -248,6 +285,22 @@ Bu ayrım sınavda çeviri sorularının temelidir:
 | هٰذَا هُوَ الْكِتَابُ | hâzâ huve'l-kitâbu | İşte kitap budur / Kitap bu. (Araya giren zamir cümle olduğunu gösterir) |
 
 İşaret edilen isim bir isim tamlamasıysa işaret ismi tamlamanın **sonuna** gelir, çünkü tamlamanın arasına başka bir kelime giremez: كِتَابُ الطَّالِبِ هٰذَا (öğrencinin bu kitabı).
+
+:::ornek Örnek 4 — Arapçadan Türkçeye çeviri
+تِلْكَ الْبُيُوتُ قَدِيمَةٌ.
+
+Cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
+
+A) Bunlar eski evlerdir.
+B) Şu ev eskidir.
+C) Bu evler eskidir.
+D) Şu eski evler…
+E) Şu evler eskidir.
+---
+تِلْكَ uzak dişil tekil işaret ismidir; burada akıl sahibi olmayan bir çoğula (الْبُيُوتُ, evler) işaret ettiği için dişil tekil kullanılmıştır. İşaret isminden sonra **el'li** isim geldiğinden "şu evler" öbeği oluşur; haber olan قَدِيمَةٌ da akıl dışı çoğula uyarak dişil tekildir: "Şu evler eskidir." A için işaret isminden sonra el'siz isim gerekirdi (هٰذِهِ بُيُوتٌ قَدِيمَةٌ). B tekil "ev" demektir (ذٰلِكَ الْبَيْتُ قَدِيمٌ). C yakın işaret ismi (هٰذِهِ) ister. D bir sıfat tamlamasıdır; bunun için sıfatın da el'li olması gerekirdi (تِلْكَ الْبُيُوتُ الْقَدِيمَةُ) ve cümle tamamlanmamış olurdu. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** İşaret isminden sonra el'siz isim cümle ("Bu bir kitaptır"), el'li isim öbek ("bu kitap…") kurar; insan dışı çoğula هٰذِهِ / تِلْكَ ile işaret edildiğini unutmayın.
 
 ## 6. İsim Tamlaması (İzâfet)
 
@@ -292,7 +345,7 @@ Tamlanana bir sıfat getirilecekse sıfat, tamlamayı bölmemek için **en sona*
 
 İki cümle arasındaki tek fark sıfatın son harekesidir; bu, sınavda çeviri sorularında ayırt edici ipucu olarak kullanılır.
 
-:::ornek Örnek 2 — Muzâfın i'râbı
+:::ornek Örnek 5 — Muzâfın i'râbı
 قَرَأْتُ ---- الْمُعَلِّمِ.
 
 (Öğretmenin kitabını okudum.)
@@ -305,6 +358,8 @@ E) كِتَابَ
 ---
 Boşluğa gelecek kelime iki görevi birlikte taşır: "okudum" fiilinin **nesnesi** olduğu için **mansûb**, "öğretmenin" kelimesine tamlandığı için **muzâf**tır. Muzâf el- ve tenvin almaz. Bu iki şartı birlikte karşılayan biçim *kitâbe*dir. A tenvinli, B el'li olduğu için muzâf olamaz; C mecrûr, D merfûdur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Muzâfta el, tenvin veya ikil/çoğul nûnu görüyorsanız o şık yanlıştır; muzâfun ileyh ise her zaman mecrûrdur.
 
 ## 7. Sıfat Tamlaması (Na't – Men'ût)
 
@@ -348,7 +403,7 @@ Arapçada "büyük ev" ile "ev büyüktür" arasındaki fark yalnızca belirlili
 Sıfat sorularında öğrencilerin çoğu yalnızca cinsiyete bakar. Oysa doğru şık dört uyumu birden sağlamalıdır. "ذَهَبْتُ إِلَى مَطْعَمٍ قَرِيبٍ" (Yakın bir lokantaya gittim) cümlesinde sıfat belirsiz ve mecrûr olduğundan mevsuf da belirsiz ve mecrûr olmalıdır; "الْمَطْعَمِ" mecrûr olsa da belirlilik uyumunu bozar. Akıl dışı çoğulda ise çoğul sıfat ("كُتُبٌ مُفِيدُونَ") seçmek tipik hatadır; doğrusu dişil tekil sıfattır.
 :::
 
-:::ornek Örnek 3 — Sıfat uyumu
+:::ornek Örnek 6 — Sıfat uyumu
 قَرَأْتُ كُتُبًا ---- فِي الْعُطْلَةِ.
 
 (Tatilde faydalı kitaplar okudum.)
@@ -361,6 +416,8 @@ E) الْمُفِيدَةَ
 ---
 Mevsuf "kutuben" belirsiz, mansûb ve **akıl sahibi olmayan bir çoğul**dur. Akıl dışı çoğulun sıfatı dişil tekil olur; belirlilik ve i'râbda da uyum gerektiğinden belirsiz ve mansûb biçim seçilmelidir: *mufîdeten*. A ve D eril sağlam çoğuldur (insanlar için); C merfûdur; E el'li olduğu için belirlilik uyumunu bozar. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Sıfat sorularında dört uyumu (belirlilik, cinsiyet, sayı, i'râb) sırayla kontrol edin; ilk bozulan uyum şıkkı eler.
 
 ## 8. İsim Cümlesi: Mübteda ve Haber
 
@@ -392,6 +449,8 @@ Mübteda belirsizse ve haber şibh-i cümle ise haber öne geçer; mübteda "son
 | عِنْدِي سُؤَالٌ | indî su'âlun — Bir sorum var. |
 
 Türkçedeki "var" anlamı çoğu zaman bu yapıyla verilir. Olumsuzu لَيْسَ ile ya da cins bildiren lâ ile yapılır: لَيْسَ فِي الْبَيْتِ أَحَدٌ (Evde kimse yok).
+
+**Sınav ipucu:** "Var" anlamı taşıyan Türkçe cümleler çoğu zaman öne geçmiş şibh-i cümle haberle (فِي الْبَيْتِ رَجُلٌ) çevrilir; sonraya kalan mübteda yine merfûdur.
 
 ## 9. İsim Cümlesine Giren Fiil ve Harfler (Nevâsıh)
 
@@ -470,7 +529,7 @@ Bir cinsin tamamını olumsuzlayan lâ, inne gibi çalışır: ismi mansûb, hab
 Bu iki grubu ayırmanın en kısa yolu şudur: **kâne grubu fiildir, değişikliği sondaki ögeye (habere) yapar; inne grubu harftir, değişikliği hemen yanındaki ögeye (isme) yapar.** "كَانَ الطَّالِبُ مُجْتَهِدًا" ve "إِنَّ الطَّالِبَ مُجْتَهِدٌ" cümlelerini birlikte ezberleyin. Ayrıca leyse'nin de kâne grubunda olduğunu unutmayın: "لَيْسَ الْبَيْتُ بَعِيدٌ" yanlıştır; doğrusu "بَعِيدًا"dır.
 :::
 
-:::ornek Örnek 4 — İnne ve ikil
+:::ornek Örnek 7 — İnne ve ikil
 إِنَّ ---- نَاجِحَانِ فِي الِامْتِحَانِ.
 
 A) الطَّالِبُونَ
@@ -481,6 +540,8 @@ E) الطَّالِبَانِ
 ---
 İnne ismini **mansûb** yapar. Haber *nâcihâni* ikil olduğundan, haberin uyduğu isim de ikil olmalıdır. İkil mansûb hâlde -ayni eki alır: *et-tâlibeyni*. E ikilin merfû biçimidir ve inne'den sonra gelemez. C çoğul olduğu için haberle sayı uyumu bozulur. A ve D eril sağlam çoğuldur; D mansûb olsa da çoğuldur ve ikil haberle uyuşmaz. Burada D ile B'nin yazımının çok benzediğine (-îne / -ayni) dikkat edin. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Kâne grubunda haberi, inne grubunda ismi kontrol edin: kâne sonu, inne başı mansûb yapar.
 
 ## 10. Sayılar ve Sayılan (Temyiz)
 
@@ -533,7 +594,7 @@ Sıra sayıları (birinci, ikinci…) sıfat olarak kullanılır ve nitelediği 
 | الدَّرْسُ الثَّالِثُ | ed-dersu's-sâlisu — üçüncü ders |
 | فِي السَّاعَةِ السَّابِعَةِ | fi's-sâ'ati's-sâbi'ati — saat yedide |
 
-:::ornek Örnek 5 — Sayılar
+:::ornek Örnek 8 — Sayılar
 اِشْتَرَيْتُ مِنَ الْمَعْرِضِ ---- .
 
 (Fuardan on beş kitap satın aldım.)
@@ -546,6 +607,8 @@ E) خَمْسَ عَشَرَ كِتَابٍ
 ---
 On beş, 13–19 grubundadır: sayılan isim **tekil ve mansûb** olur (*kitâben*); birinci parça sayılanın cinsiyetine ters, "on" parçası ise uyumludur. Kitap eril olduğundan *hamsete aşere* biçimi doğrudur. B'de cinsiyetler dişil sayılana göre kurulmuştur; C'de sayılan çoğul ve mecrûrdur (bu 3–10 kuralıdır); D "beş kitap" demektir; E'de hem sayı hem temyiz yanlıştır. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Sayı sorularında önce sayı grubunu (3–10, 11–99, 100–1000) belirleyin; sayılanın tekil mi çoğul mu, mansûb mu mecrûr mu olacağı buna göre kendiliğinden ortaya çıkar.
 
 ## 11. Gayr-i Munsarif İsimler
 
@@ -569,6 +632,8 @@ On beş, 13–19 grubundadır: sayılan isim **tekil ve mansûb** olur (*kitâbe
 
 Önemli bir istisna: gayr-i munsarif isim **el- aldığında veya muzâf olduğunda** cer hâlinde normal şekilde esre alır: فِي الْمَسَاجِدِ (mescitlerde), فِي مَسَاجِدِ الْمَدِينَةِ (şehrin mescitlerinde). Son örnekte sıfat (كَثِيرَةٍ) ise munsarif olduğundan tenvinli esre alır.
 
+**Sınav ipucu:** Özel isim veya mefâ'il kalıbında bir çoğul harf-i cerden sonra fetha alıyorsa yanlış sanmayın; el aldıysa veya muzâfsa esre almalıdır.
+
 ## 12. Esmâ-i Hamse (Beş İsim)
 
 أَبٌ (baba), أَخٌ (erkek kardeş), حَمٌ (kayınpeder), فُو (ağız) ve ذُو (sahip) isimleri, **birinci tekil şahıs (ـِي) dışında bir isme veya zamire muzâf** olduklarında i'râbı harfle gösterir:
@@ -581,6 +646,8 @@ On beş, 13–19 grubundadır: sayılan isim **tekil ve mansûb** olur (*kitâbe
 | Zû (sahip) | رَجُلٌ ذُو عِلْمٍ | raculun zû ilmin — ilim sahibi bir adam |
 
 Muzâf değilse bu isimler normal hareke alır: جَاءَ أَبٌ (bir baba geldi). Birinci tekil şahsa bitiştiğinde de i'râb takdirîdir: أَبِي (babam) üç hâlde de aynı yazılır.
+
+**Sınav ipucu:** Ebû/ebâ/ebî biçimlerinden hangisinin geleceğini kelimenin cümledeki görevi belirler; "ebî" (babam) üç hâlde de aynı kalır.
 
 ## 13. Üstünlük İsmi (İsm-i Tafdîl)
 
@@ -596,6 +663,8 @@ Muzâf değilse bu isimler normal hareke alır: جَاءَ أَبٌ (bir baba ge
 Ef'alu + min kalıbında kelime cinsiyet ve sayıya göre değişmez: هِيَ أَكْبَرُ مِنْهُ (O kadın ondan daha büyüktür). El'li kullanımda ise uyum gerekir ve dişil biçim fu'lâ (فُعْلَى) kalıbındadır: الْأَكْبَرُ → الْكُبْرَى, الْأَصْغَرُ → الصُّغْرَى.
 
 Renk ve kusur sıfatlarında ya da mezîd fiillerden gelen kavramlarda ef'alu doğrudan kurulamaz. O zaman أَكْثَرُ (daha çok), أَشَدُّ (daha şiddetli) gibi bir kelime ve ardından mansûb masdar (temyiz) kullanılır: هٰذَا الْجِهَازُ أَكْثَرُ اسْتِخْدَامًا (Bu cihaz daha çok kullanılır).
+
+**Sınav ipucu:** Ef'alu'dan sonra مِنْ geliyorsa "daha", belirsiz tekil isme tamlanmışsa "en" anlamı verin; çeviri sorularındaki çeldiriciler çoğunlukla bu ayrımı bozar.
 
 ## 14. Harf-i Cerler ve Mekân Zarfları
 
@@ -632,7 +701,21 @@ Harf-i cerden ve mekân/zaman zarfından sonra gelen isim **mecrûr**dur. Zarfla
 | الْبَيْتُ بِجَانِبِ الشَّجَرَةِ | el-beytu bi-cânibi'ş-şecerati — Ev ağacın yanında. |
 | جَلَسْتُ بَيْنَ أَخِي وَأَبِي | celestu beyne ehî ve ebî — Kardeşimle babamın arasında oturdum. |
 
-:::ornek Örnek 6 — Gayr-i munsarif ve esmâ-i hamse
+:::ornek Örnek 9 — Edat (harf-i cer) seçimi
+سَأَلَ الطَّالِبُ الْمُعَلِّمَ ---- الدَّرْسِ.
+
+(Öğrenci öğretmene ders hakkında soru sordu.)
+
+A) عَنِ
+B) فِي
+C) إِلَى
+D) مُنْذُ
+E) كَـ
+---
+"Hakkında, -e dair" anlamı سَأَلَ fiiliyle birlikte عَنْ harf-i ceriyle verilir; sonraki kelime el- ile başladığı için sükûnlu nûn, okunuşta esreyle bağlanır: *ani'd-dersi*. B "derste", C "derse doğru", D "dersten beri", E "ders gibi" anlamı verir; hiçbiri cümledeki "hakkında" karşılığını taşımaz. Hangi edat seçilirse seçilsin sonraki ismin mecrûr olduğuna da dikkat edin. **Doğru cevap: A.**
+:::
+
+:::ornek Örnek 10 — Gayr-i munsarif ve esmâ-i hamse
 Aşağıdaki cümlelerin hangisinde i'râb bakımından bir **yanlışlık** vardır?
 
 A) ذَهَبْتُ إِلَى مَكَّةَ مَعَ أَبِي.
@@ -644,7 +727,7 @@ E) سَافَرْتُ إِلَى إِسْطَنْبُولَ.
 D cümlesinde "ebâ" kelimesi mübteda olan işaret isminin **haberi**dir ve merfû olmalıdır; esmâ-i hamse izafette ref hâlinde و alır: *hâzâ ebû Aliyyin*. A'da Mekke dişil özel isim olduğu için cerde fetha alır; "ebî" birinci tekil şahsa bitiştiği için doğrudur. B'de "ehâ" mef'ûl olduğu için mansûbdur. C'de mesâcid muntehe'l-cumû' kalıbında olduğu için cerde fetha alır, sıfatı ise munsariftir. E'de İstanbul yabancı özel isim olarak gayr-i munsariftir. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 7 — Çeviri
+:::ornek Örnek 11 — Çeviri
 "Bu öğrenciler Türkiye'nin en büyük üniversitesinde okuyor." cümlesinin Arapça karşılığı aşağıdakilerden hangisidir?
 
 A) هٰذَا الطُّلَّابُ يَدْرُسُونَ فِي أَكْبَرِ جَامِعَةٍ فِي تُرْكِيَا.
@@ -655,6 +738,8 @@ E) هٰؤُلَاءِ الطُّلَّابُ يَدْرُسُونَ فِي جَ�
 ---
 Akıllı varlıkların çoğulu için yakın işaret ismi *hâulâi*'dir; "en büyük üniversite" ise ef'alu'nun belirsiz tekil isme tamlanmasıyla verilir: *ekberi câmi'atin*. Harf-i cerden sonra geldiği için ekber burada muzâf ve mecrûrdur. A ve D'de işaret ismi yanlıştır; D ayrıca geçmiş zamandır. C'de işaret isminden sonra el'siz isim geldiğinden cümle "Bunlar ... okuyan öğrencilerdir" anlamına kayar ve "en büyük" anlamı yoktur. E "Türkiye'den daha büyük bir üniversite" demektir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Edat sorularında fiilin hangi harf-i cerle kullanıldığını (سَأَلَ عَنْ ، ذَهَبَ إِلَى ، وَضَعَ عَلَى) kalıp olarak ezberleyin; harf-i cerden sonraki ismin mecrûr olduğunu da kontrol edin.
 
 ## 15. Özet Tablo
 
@@ -686,6 +771,8 @@ Akıllı varlıkların çoğulu için yakın işaret ismi *hâulâi*'dir; "en b�
 - **Gayr-i munsarif el veya izafet alınca normale döner.**
 :::
 
+**Sınav ipucu:** Tablodaki her satırı bir örnek cümleyle birlikte tekrar edin; sınavda kural değil, kuralın uygulandığı cümle sorulur.
+
 ## 16. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -696,7 +783,7 @@ Akıllı varlıkların çoğulu için yakın işaret ismi *hâulâi*'dir; "en b�
 4. **Hatalı cümleyi bulma:** Beş cümleden birinde i'râb veya uyum hatası vardır. Her cümlede yalnızca "riskli" kelimeyi (kâne'den sonraki haber, inne'den sonraki isim, esmâ-i hamse, gayr-i munsarif) kontrol etmek zaman kazandırır.
 5. **Kelime biçimi:** Bir kelimenin çoğulu, dişili veya tekili sorulur. Kırık çoğul kalıplarını ve ikil çeldiricisini tanıyın.
 
-:::ornek Örnek 8 — Kâne'nin haberi
+:::ornek Örnek 12 — Kâne'nin haberi
 كَانَ الطُّلَّابُ ---- فِي الْفَصْلِ أَمْسِ.
 
 (Öğrenciler dün sınıfta hazırdı.)
@@ -716,6 +803,8 @@ Kâne, haberini **mansûb** yapar. Öznenin anlamı (et-tullâb, erkek öğrenci
 - Her gün okuduğunuz kısa bir Arapça paragrafta beş ismin hâlini ve nedenini belirleyin; kural ezberinden çok bu alışkanlık başarı getirir.
 - Sayılar için tablodaki dört satırı (3, 11, 20, 100) örnek olarak ezberleyin; diğer sayıları bunlara benzeterek kurun.
 - Uygulamadaki hap bilgi kartlarıyla kâne–inne, sayılar ve gayr-i munsarif kurallarını aralıklı tekrar yapın.
+
+**Sınav ipucu:** Süre kısıtlı olduğunda her cümlede yalnız "riskli" kelimeye (kâne'nin haberi, inne'nin ismi, sayılan, esmâ-i hamse) odaklanın; geri kalan kelimeler nadiren sorunun konusudur.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, klasik Arap nahiv ve sarf geleneğinde genel kabul gören kurallar (i'râb, izâfet, na't, nevâsıh, adet–ma'dûd, men'-i sarf) ile ÖSYM'nin YDS ve YÖKDİL Arapça sınavlarının dil bilgisi, kelime ve çeviri odaklı soru yapısı esas alınarak özgün olarak hazırlanmıştır. Örnek sorular özgündür. Okunuşlar, Türkiye'deki Arapça öğretiminde yaygın kullanılan sadeleştirilmiş transkripsiyonla verilmiştir; bazı ayrıntılarda (ör. sayıların i'râbı, gayr-i munsarif grupları) farklı gramer kitaplarında terminoloji farkları bulunabilir.

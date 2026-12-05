@@ -1,0 +1,1891 @@
+{
+ "id": "meb_mevzuat",
+ "name": "MEB Mevzuatı",
+ "color": "0xFF374151",
+ "topics": [
+  {
+   "id": "mev_temel_kanun",
+   "title": "Millî Eğitim Temel Kanunu, 222 Sayılı Kanun ve Anayasa m. 42",
+   "minutes": 8,
+   "summary": [
+    [
+     "Anayasa m. 42",
+     "2709 sayılı Anayasa'nın 42. maddesi eğitim ve öğrenimi hem hak hem ödev olarak düzenler: Kimse bu haktan yoksun bırakılamaz. Eğitim, Atatürk ilkeleri ve inkılapları doğrultusunda, çağdaş bilim ve eğitim esaslarına göre, Devletin gözetim ve denetimi altında yapılır. İlköğretim kız ve erkek bütün vatandaşlar için zorunludur ve Devlet okullarında parasızdır."
+    ],
+    [
+     "m. 42'nin diğer hükümleri",
+     "Eğitim ve öğrenim hürriyeti Anayasa'ya sadakat borcunu kaldırmaz. Devlet, maddi imkânı olmayan başarılı öğrencilere burs ve benzeri yardımlar yapar, özel eğitime ihtiyacı olanlar için tedbir alır. Eğitim kurumlarında yalnız eğitim, öğretim, araştırma ve incelemeyle ilgili faaliyetler yürütülür; Türkçeden başka hiçbir dil Türk vatandaşlarına ana dili olarak okutulamaz."
+    ],
+    [
+     "1739 sayılı Kanun'un yapısı",
+     "1973 tarihli Millî Eğitim Temel Kanunu, Türk millî eğitiminin amaçlarını, temel ilkelerini ve sistemin genel yapısını belirleyen çerçeve kanundur. m. 1 amaç ve kapsamı, m. 2 genel amaçları, m. 3 özel amaçları, m. 4–17 temel ilkeleri düzenler; ardından sistemin yapısı ve öğretmenlik gelir."
+    ],
+    [
+     "Genel amaçlar (m. 2)",
+     "Genel amaçlar üç eksende toplanır: Atatürk ilke ve inkılaplarına bağlı, görev ve sorumluluklarını bilen yurttaş yetiştirmek; beden, zihin, ahlak, ruh ve duygu bakımından dengeli, hür ve bilimsel düşünen, yapıcı ve yaratıcı kişilik geliştirmek; ilgi ve yetenekleri doğrultusunda bireyleri hayata hazırlayıp meslek sahibi yapmak."
+    ],
+    [
+     "14 temel ilke (m. 4–17)",
+     "Genellik ve eşitlik; ferdin ve toplumun ihtiyaçları; yöneltme; eğitim hakkı; fırsat ve imkân eşitliği; devamlılık; Atatürk inkılap ve ilkeleri ve Atatürk milliyetçiliği; demokrasi eğitimi; laiklik; bilimsellik; planlılık; karma eğitim; okul ile ailenin iş birliği; her yerde eğitim."
+    ],
+    [
+     "Karıştırılan ilkeler",
+     "Genellik ve eşitlik ayrımsız erişimi ve imtiyaz yasağını; fırsat ve imkân eşitliği burs, parasız yatılılık ve özel eğitim gibi telafi edici destekleri anlatır. Demokrasi eğitimi siyasi ve ideolojik telkin yasağını içerir; laiklik ise din kültürü ve ahlak öğretiminin zorunlu ders olmasını da düzenler. Yöneltme rehberlik ve objektif ölçmeye dayanır."
+    ],
+    [
+     "Sistemin yapısı",
+     "Türk millî eğitim sistemi örgün eğitim ve yaygın eğitim olarak iki ana bölümden oluşur. Örgün eğitim okul öncesi, ilköğretim, ortaöğretim ve yükseköğretimi kapsar; yaygın eğitim örgün eğitimin yanında veya dışında düzenlenen, hayat boyu öğrenmeye dönük eğitimdir. Okul öncesi eğitim isteğe bağlıdır."
+    ],
+    [
+     "222 sayılı Kanun ve 4+4+4",
+     "1961 tarihli İlköğretim ve Eğitim Kanunu zorunlu ilköğretimi, ilköğretim kurumlarını ve velinin yükümlülüklerini düzenler; çocuğunu okula göndermeyen veliye yaptırım öngörür. 2012'de 6287 sayılı Kanun'la zorunlu eğitim 12 yıla çıkarılmış ve dört yıllık ilkokul, ortaokul ve ortaöğretim kademeleri oluşturulmuştur."
+    ]
+   ],
+   "mustKnow": [
+    "Eğitim ve öğrenim hakkı ve ödevi: Anayasa m. 42.",
+    "Anayasa'ya göre ilköğretim zorunlu ve Devlet okullarında parasızdır; 12 yıllık süre Anayasa'da değil kanunda yer alır.",
+    "1739 sayılı Millî Eğitim Temel Kanunu 1973 tarihlidir; temel ilkeler m. 4–17 arasında 14 tanedir.",
+    "Genel amaçlar m. 2'de: yurttaşlık, dengeli kişilik, hayata ve mesleğe hazırlama.",
+    "Siyasi ve ideolojik telkin yasağı demokrasi eğitimi ilkesindedir.",
+    "Din kültürü ve ahlak öğretiminin zorunlu ders oluşu laiklik ilkesinde ve Anayasa m. 24'te yer alır.",
+    "Okul-aile birlikleri okul ile ailenin iş birliği ilkesine dayanır.",
+    "Sistem örgün ve yaygın eğitimden oluşur; okul öncesi eğitim isteğe bağlıdır.",
+    "222 sayılı İlköğretim ve Eğitim Kanunu zorunlu eğitim ve veli yükümlülüğünü düzenler; 6287 sayılı Kanun (2012) 4+4+4 sistemini getirdi."
+   ],
+   "haps": [
+    {
+     "f": "1739'daki 14 temel ilkeyi say",
+     "b": "Genellik-eşitlik, ferdin ve toplumun ihtiyaçları, yöneltme, eğitim hakkı, fırsat ve imkân eşitliği, devamlılık, Atatürk inkılap ve ilkeleri, demokrasi eğitimi, laiklik, bilimsellik, planlılık, karma eğitim, okul-aile iş birliği, her yerde eğitim",
+     "hot": true
+    },
+    {
+     "f": "Anayasa m. 42'nin çekirdeği",
+     "b": "Eğitim hak ve ödevdir; Devlet gözetim ve denetimi; ilköğretim zorunlu ve Devlet okullarında parasız; burs ve özel eğitim tedbiri; kurumlarda yalnız eğitim faaliyeti; ana dil olarak yalnız Türkçe",
+     "hot": true
+    },
+    {
+     "f": "\"Burs, parasız yatılılık, kredi\" hangi ilke?",
+     "b": "Fırsat ve imkân eşitliği (m. 8)"
+    },
+    {
+     "f": "\"Siyasi ve ideolojik telkine okulda yer yok\" hangi ilke?",
+     "b": "Demokrasi eğitimi (m. 11) — laiklik değil"
+    },
+    {
+     "f": "Örgün eğitimin kademeleri",
+     "b": "Okul öncesi, ilköğretim, ortaöğretim, yükseköğretim; yaygın eğitim bunların yanında veya dışında"
+    },
+    {
+     "f": "4+4+4 hangi kanunla, ne zaman?",
+     "b": "6287 sayılı Kanun, 2012; 222 ve 1739 sayılı kanunlarda değişiklik"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Türkiye Cumhuriyeti Anayasası'nda eğitim ve öğrenim hakkı ve ödevi hangi maddede düzenlenmiştir?",
+     "o": [
+      "24. madde",
+      "10. madde",
+      "42. madde",
+      "130. madde",
+      "56. madde"
+     ],
+     "a": 2,
+     "e": "Eğitim ve öğrenim hakkı ve ödevi Anayasa m. 42'dedir. m. 24 din ve vicdan hürriyetini (din kültürü ve ahlak öğretimi dahil), m. 10 kanun önünde eşitliği, m. 130 yükseköğretim kurumlarını, m. 56 sağlık ve çevre hakkını düzenler.",
+     "l": 1
+    },
+    {
+     "q": "1739 sayılı Millî Eğitim Temel Kanunu'na göre Türk millî eğitim sistemi hangi iki ana bölümden oluşur?",
+     "o": [
+      "Örgün eğitim ve yaygın eğitim",
+      "Genel eğitim ve mesleki eğitim",
+      "Resmî eğitim ve özel eğitim",
+      "Zorunlu eğitim ve isteğe bağlı eğitim",
+      "Temel eğitim ve yükseköğretim"
+     ],
+     "a": 0,
+     "e": "Kanun sistemi örgün ve yaygın eğitim olarak iki ana bölüme ayırır. Genel-mesleki ayrımı ortaöğretimdeki program türlerini, resmî-özel ayrımı kurumların mülkiyetini, zorunlu-isteğe bağlı ayrımı kademelerin niteliğini anlatır; bunlar sistemin ana bölümleri değildir.",
+     "l": 1
+    },
+    {
+     "q": "Anayasa m. 42 ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "İlköğretim kız ve erkek bütün vatandaşlar için zorunludur.",
+      "On iki yıllık zorunlu eğitim süresi Anayasa'da açıkça belirtilmiştir.",
+      "İlköğretim Devlet okullarında parasızdır.",
+      "Eğitim, Devletin gözetim ve denetimi altında yapılır.",
+      "Kimse eğitim ve öğrenim hakkından yoksun bırakılamaz."
+     ],
+     "a": 1,
+     "e": "Anayasa yalnızca ilköğretimin zorunlu ve Devlet okullarında parasız olduğunu söyler; zorunlu eğitimin 12 yıl ve 4+4+4 olarak kademelenmesi 6287 sayılı Kanun'la (2012) kanun düzeyinde yapılmıştır. Diğer dört ifade m. 42'nin doğrudan hükümleridir.",
+     "l": 3
+    },
+    {
+     "q": "\"Eğitim kurumları dil, ırk, cinsiyet, engellilik ve din ayrımı gözetilmeksizin herkese açıktır.\" hükmü 1739 sayılı Kanun'daki hangi ilkeye aittir?",
+     "o": [
+      "Fırsat ve imkân eşitliği",
+      "Eğitim hakkı",
+      "Laiklik",
+      "Demokrasi eğitimi",
+      "Genellik ve eşitlik"
+     ],
+     "a": 4,
+     "e": "Ayrımsız erişim ve hiçbir kişi, aile, zümre ya da sınıfa imtiyaz tanınmaması genellik ve eşitlik ilkesidir (m. 4). Fırsat ve imkân eşitliği burs ve yatılılık gibi destekleri, eğitim hakkı ilköğretimin herkesin hakkı olmasını anlatır.",
+     "l": 1
+    },
+    {
+     "q": "Maddi imkânlardan yoksun başarılı öğrencilerin en yüksek eğitim kademelerine kadar okuyabilmeleri için parasız yatılılık, burs ve kredi gibi yardımlar yapılması 1739 sayılı Kanun'da hangi ilke altında düzenlenmiştir?",
+     "o": [
+      "Genellik ve eşitlik",
+      "Ferdin ve toplumun ihtiyaçları",
+      "Devamlılık",
+      "Fırsat ve imkân eşitliği",
+      "Planlılık"
+     ],
+     "a": 3,
+     "e": "Telafi edici destekler (burs, parasız yatılılık, kredi; özel eğitime ve korunmaya muhtaç çocuklar için tedbirler) fırsat ve imkân eşitliği ilkesindedir (m. 8). Genellik ve eşitlik ayrımsız erişimi anlatır; destek öngörmez. Devamlılık hayat boyu öğrenmeyi, planlılık kalkınma hedefleriyle uyumu içerir.",
+     "l": 2
+    },
+    {
+     "q": "Rehber öğretmen, ilgi ve yetenek envanteri sonuçları ile ders başarılarını birlikte değerlendirerek 9. sınıf öğrencisine alan seçiminde öneride bulunuyor. Bu uygulama en çok hangi ilkeyle ilişkilidir?",
+     "o": [
+      "Her yerde eğitim",
+      "Bilimsellik",
+      "Genellik ve eşitlik",
+      "Eğitim hakkı",
+      "Yöneltme"
+     ],
+     "a": 4,
+     "e": "Yöneltme ilkesi (m. 6) bireylerin ilgi, istidat ve kabiliyetleri doğrultusunda programlara ve okullara yönlendirilmesini, bunu yaparken rehberlik hizmetleri ile objektif ölçme ve değerlendirme yöntemlerinden yararlanılmasını öngörür. Bilimsellik programların ve yöntemlerin bilimsel esaslara göre geliştirilmesidir; tek başına bireyi yönlendirmeyi anlatmaz.",
+     "l": 2
+    },
+    {
+     "q": "Millî eğitimin amaçlarına ulaşmak için eğitimin sadece okulda değil evde, çevrede ve iş yerlerinde de her fırsatta yapılmaya çalışılması hangi ilkeyle ifade edilir?",
+     "o": [
+      "Her yerde eğitim",
+      "Devamlılık",
+      "Okul ile ailenin iş birliği",
+      "Ferdin ve toplumun ihtiyaçları",
+      "Yöneltme"
+     ],
+     "a": 0,
+     "e": "Eğitimin mekân sınırı olmaksızın her ortamda yapılması her yerde eğitim ilkesidir (m. 17). Devamlılık zamana (hayat boyu) vurgu yapar; mekâna değil. Okul-aile iş birliği okul ile ailenin ortak çalışmasını anlatır.",
+     "l": 1
+    },
+    {
+     "q": "Okullarda okul-aile birliklerinin kurulmasının 1739 sayılı Kanun'daki doğrudan dayanağı olan ilke hangisidir?",
+     "o": [
+      "Demokrasi eğitimi",
+      "Her yerde eğitim",
+      "Okul ile ailenin iş birliği",
+      "Ferdin ve toplumun ihtiyaçları",
+      "Genellik ve eşitlik"
+     ],
+     "a": 2,
+     "e": "Kanun, eğitim kurumlarının amaçlarına ulaşmasına yardım etmek için okul ile aile arasında iş birliği sağlanacağını ve bu amaçla okullarda okul-aile birlikleri kurulacağını belirtir (m. 16). Birliklerin çalışma esasları ayrıca Okul-Aile Birliği Yönetmeliği ile düzenlenir.",
+     "l": 1
+    },
+    {
+     "q": "Bir lisede bir öğretmenin derste güncel bir siyasi tartışmayı taraf tutarak işlemesi ve öğrencileri belirli bir görüşe yönlendirmesi, 1739 sayılı Kanun'daki hangi ilkeye en açık biçimde aykırıdır?",
+     "o": [
+      "Laiklik",
+      "Bilimsellik",
+      "Karma eğitim",
+      "Demokrasi eğitimi",
+      "Planlılık"
+     ],
+     "a": 3,
+     "e": "Demokrasi eğitimi ilkesi (m. 11), demokratik bilinç kazandırmayı amaçlarken eğitim kurumlarında siyasi ve ideolojik telkinlere ve bu nitelikteki günlük siyasi olay ve tartışmalara karışılmasına meydan verilmeyeceğini de hükme bağlar. Laiklik din ile ilgili tarafsızlığı, bilimsellik ise program ve yöntemlerin bilimsel temelini düzenler; çeldirici olarak sık kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Din kültürü ve ahlak öğretiminin ilköğretim ile lise ve dengi okullarda zorunlu dersler arasında yer alması, 1739 sayılı Kanun'da hangi ilkenin içinde düzenlenmiştir?",
+     "o": [
+      "Demokrasi eğitimi",
+      "Laiklik",
+      "Atatürk inkılap ve ilkeleri ve Atatürk milliyetçiliği",
+      "Genellik ve eşitlik",
+      "Ferdin ve toplumun ihtiyaçları"
+     ],
+     "a": 1,
+     "e": "1739 sayılı Kanun'un laiklik ilkesi (m. 12) \"Türk millî eğitiminde laiklik esastır\" hükmünün yanında din kültürü ve ahlak öğretiminin zorunlu dersler arasında yer aldığını da belirtir. Aynı esas Anayasa m. 24'te de vardır. Diğer ilkelerde bu hüküm bulunmaz.",
+     "l": 2
+    },
+    {
+     "q": "Millî eğitimin; ekonomik, sosyal ve kültürel kalkınma hedeflerine uygun olarak, eğitim-insan gücü-istihdam ilişkileri dikkate alınıp mesleki ve teknik eğitime ağırlık verilerek geliştirilmesi hangi ilkeyle ilgilidir?",
+     "o": [
+      "Bilimsellik",
+      "Ferdin ve toplumun ihtiyaçları",
+      "Planlılık",
+      "Yöneltme",
+      "Devamlılık"
+     ],
+     "a": 2,
+     "e": "Kalkınma hedefleri, insan gücü planlaması ve mesleki-teknik eğitime ağırlık verilmesi planlılık ilkesinin (m. 14) anahtar sözcükleridir. Ferdin ve toplumun ihtiyaçları ilkesi de toplum ihtiyacına değinir; ancak \"kalkınma planı, istihdam ilişkisi\" vurgusu planlılığa aittir. Sınavlarda bu iki ilke sık karıştırılır.",
+     "l": 3
+    },
+    {
+     "q": "Bütün ders programları, eğitim yöntemleri ve ders araç-gereçlerinin bilimsel ve teknolojik esaslara ve yeniliklere göre sürekli geliştirilmesi hangi ilkenin gereğidir?",
+     "o": [
+      "Planlılık",
+      "Devamlılık",
+      "Yöneltme",
+      "Her yerde eğitim",
+      "Bilimsellik"
+     ],
+     "a": 4,
+     "e": "Bilimsellik ilkesi (m. 13) programların, yöntemlerin ve araç-gereçlerin bilimsel ve teknolojik esaslara göre geliştirilmesini, eğitimde verimliliğin bilimsel araştırma ve değerlendirmelere dayandırılmasını öngörür. \"Sürekli\" sözcüğü devamlılığı çağrıştırsa da devamlılık bireyin hayat boyu eğitimiyle ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "1739 sayılı Kanun'a göre karma eğitim ilkesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Karma eğitim istisnasız bütün okullarda zorunludur.",
+      "Karma eğitim esastır; ancak eğitimin türüne, imkân ve zorunluluklara göre bazı okullar yalnız kız veya yalnız erkek öğrencilere ayrılabilir.",
+      "Karma eğitim yalnızca ilköğretim kurumlarında uygulanır.",
+      "Karma eğitim kız ve erkek öğrencilerin farklı programlara yöneltilmesidir.",
+      "Karma eğitim, engelli ve engelli olmayan öğrencilerin aynı sınıfta eğitilmesidir."
+     ],
+     "a": 1,
+     "e": "m. 15'e göre okullarda kız ve erkek karma eğitim yapılması esastır; fakat eğitimin türüne ve imkânlara göre bazı okullar tek cinsiyete ayrılabilir. Engelli ve engelli olmayan öğrencilerin birlikte eğitimi \"kaynaştırma/bütünleştirme\" kavramıdır; karma eğitimle karıştırılmamalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bireylerin genel ve mesleki eğitimlerinin hayat boyu sürmesinin esas olduğunu; gençlere ve yetişkinlere çalışma hayatına uyum için sürekli eğitim imkânı sağlanmasını öngören ilke hangisidir?",
+     "o": [
+      "Her yerde eğitim",
+      "Eğitim hakkı",
+      "Planlılık",
+      "Devamlılık",
+      "Ferdin ve toplumun ihtiyaçları"
+     ],
+     "a": 3,
+     "e": "Hayat boyu sürme vurgusu devamlılık ilkesine (m. 9) aittir. Her yerde eğitim mekâna, eğitim hakkı ilköğretimden yararlanma hakkına, planlılık kalkınma hedeflerine odaklanır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 1739 sayılı Millî Eğitim Temel Kanunu'nda sayılan temel ilkelerden biri değildir?",
+     "o": [
+      "Eğitimde yerinden yönetim",
+      "Ferdin ve toplumun ihtiyaçları",
+      "Devamlılık",
+      "Karma eğitim",
+      "Her yerde eğitim"
+     ],
+     "a": 0,
+     "e": "m. 4–17'deki 14 ilke arasında \"yerinden yönetim\" ya da \"özerklik\" yoktur; Türk eğitim sistemi merkezî bir yapıdadır. Ferdin ve toplumun ihtiyaçları (m. 5), devamlılık (m. 9), karma eğitim (m. 15) ve her yerde eğitim (m. 17) kanunda sayılan ilkelerdir.",
+     "l": 3
+    },
+    {
+     "q": "1739 sayılı Kanun'un 2. maddesindeki genel amaçlarla ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Atatürk inkılap ve ilkelerine bağlı yurttaşlar yetiştirmeyi hedefler.",
+      "Hür ve bilimsel düşünme gücüne sahip kişiler yetiştirmeyi hedefler.",
+      "Bireylerin ilgi ve yeteneklerine göre meslek sahibi olmasını hedefler.",
+      "Bireyleri belirli bir siyasi görüşe bağlı militanlar olarak yetiştirmeyi hedefler.",
+      "Türk milletini çağdaş uygarlığın yapıcı, yaratıcı ve seçkin bir ortağı yapmayı hedefler."
+     ],
+     "a": 3,
+     "e": "Genel amaçlar yurttaşlık bilinci, dengeli ve özgür düşünen kişilik ile hayata ve mesleğe hazırlamayı kapsar; bunların sonunda toplumun refahı ve Türk milletinin çağdaş uygarlığın seçkin bir ortağı olması hedeflenir. Belirli bir siyasi görüşe bağlı yetiştirme, hem genel amaçlara hem demokrasi eğitimi ilkesine aykırıdır.",
+     "l": 1
+    },
+    {
+     "q": "\"İlköğretim görmek her Türk vatandaşının hakkıdır. İlköğretimden sonraki eğitim kurumlarından vatandaşlar ilgi, istidat ve kabiliyetleri ölçüsünde yararlanırlar.\" Bu hüküm hangi ilkeye aittir?",
+     "o": [
+      "Genellik ve eşitlik",
+      "Eğitim hakkı",
+      "Yöneltme",
+      "Fırsat ve imkân eşitliği",
+      "Devamlılık"
+     ],
+     "a": 1,
+     "e": "Bu ifade eğitim hakkı ilkesidir (m. 7). İkinci cümledeki \"ilgi, istidat ve kabiliyet\" sözleri yöneltmeyi çağrıştırsa da hüküm, ilköğretimden sonraki kademelerden yararlanma hakkının sınırını çizer. Yöneltme ise rehberlik yoluyla programlara yönlendirmedir.",
+     "l": 3
+    },
+    {
+     "q": "1739 sayılı Kanun'a göre okul öncesi eğitimle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Zorunlu eğitimin ilk kademesidir.",
+      "Yaygın eğitim kapsamında yer alır.",
+      "Zorunlu ilköğretim çağına gelmemiş çocukların eğitimini kapsar ve isteğe bağlıdır.",
+      "Yalnızca özel eğitim kurumlarınca verilir.",
+      "Anayasa'ya göre Devlet okullarında zorunlu ve parasızdır."
+     ],
+     "a": 2,
+     "e": "Okul öncesi eğitim örgün eğitimin ilk kademesidir; zorunlu ilköğretim çağına gelmemiş çocukları kapsar ve isteğe bağlıdır. 12 yıllık zorunlu eğitim ilkokulla başlar. Anayasa'nın zorunlu ve parasız saydığı kademe ilköğretimdir.",
+     "l": 2
+    },
+    {
+     "q": "6287 sayılı Kanun'la (2012) yapılan düzenlemeye göre zorunlu eğitimin süresi ve kademelenmesi hangisinde doğru verilmiştir?",
+     "o": [
+      "8 yıl: kesintisiz ilköğretim",
+      "12 yıl: beş yıllık ilkokul, üç yıllık ortaokul, dört yıllık lise",
+      "9 yıl: bir yıl okul öncesi ve sekiz yıllık ilköğretim",
+      "12 yıl: üç yıllık okul öncesi, beş yıllık ilkokul, dört yıllık lise",
+      "12 yıl: dört yıllık ilkokul, dört yıllık ortaokul, dört yıllık ortaöğretim"
+     ],
+     "a": 4,
+     "e": "6287 sayılı Kanun zorunlu eğitimi 12 yıla çıkarmış ve 4+4+4 biçiminde kademelendirmiştir: ilkokul, ortaokul (imam hatip ortaokulu dahil) ve ortaöğretim. Sekiz yıllık kesintisiz eğitim 1997 düzenlemesiydi; 5+3 ve okul öncesini zorunlu sayan seçenekler yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "Çocuğunu zorunlu eğitim çağında okula göndermeyen veliye uygulanacak yaptırımları ve ilköğretimin zorunluluğunu ayrıntılı biçimde düzenleyen temel kanun hangisidir?",
+     "o": [
+      "222 sayılı İlköğretim ve Eğitim Kanunu",
+      "1739 sayılı Millî Eğitim Temel Kanunu",
+      "657 sayılı Devlet Memurları Kanunu",
+      "2547 sayılı Yükseköğretim Kanunu",
+      "5580 sayılı Özel Öğretim Kurumları Kanunu"
+     ],
+     "a": 0,
+     "e": "Zorunlu ilköğretim, okula kayıt-devam takibi ve velinin yükümlülükleri ile yaptırımları 222 sayılı Kanun'da yer alır. 1739 çerçeve kanundur; 2547 yükseköğretimi, 5580 özel öğretim kurumlarını, 657 memurların statüsünü düzenler.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi yaygın eğitim faaliyetine örnektir?",
+     "o": [
+      "Bir anaokulunda 5 yaş grubu eğitimi",
+      "Fen lisesinde 10. sınıf fizik dersi",
+      "Üniversitede lisans programı",
+      "Ortaokulda seçmeli yabancı dil dersi",
+      "Halk eğitimi merkezinde yetişkinlere açılan bilgisayar kursu"
+     ],
+     "a": 4,
+     "e": "Yaygın eğitim, örgün eğitimin yanında veya dışında; halk eğitimi merkezleri, kurslar ve hayat boyu öğrenme etkinlikleriyle yürütülen eğitimdir. Anaokulu (okul öncesi), lise, üniversite ve ortaokul dersleri örgün eğitimin kademeleridir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Anayasa m. 42'de yer alan hükümlerden biridir?",
+     "o": [
+      "Eğitim ve öğretim kurumlarında sadece eğitim, öğretim, araştırma ve inceleme ile ilgili faaliyetler yürütülür.",
+      "Üniversiteler Devlet tarafından kanunla kurulur.",
+      "Yükseköğretim kurumlarının planlanması Yükseköğretim Kurulunca yapılır.",
+      "Memurlar siyasi partilere üye olamazlar.",
+      "Herkes din ve vicdan hürriyetine sahiptir."
+     ],
+     "a": 0,
+     "e": "Eğitim kurumlarında yalnız eğitim-öğretim, araştırma ve inceleme faaliyetlerinin yürütülmesi m. 42'dedir. Üniversitelerin kanunla kurulması m. 130, YÖK m. 131, memurların parti üyeliği yasağı m. 68, din ve vicdan hürriyeti m. 24 kapsamındadır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Anayasa'nın 42. maddesinde düzenlenen konulardan biri değildir?",
+     "o": [
+      "Eğitim ve öğrenim hürriyetinin Anayasa'ya sadakat borcunu kaldırmaması",
+      "Özel ilk ve orta dereceli okulların esaslarının kanunla düzenlenmesi",
+      "Yükseköğretim kurumlarının bilimsel özerkliği",
+      "Özel eğitime ihtiyacı olanlar için tedbir alınması",
+      "Türkçeden başka bir dilin Türk vatandaşlarına ana dili olarak okutulamaması"
+     ],
+     "a": 2,
+     "e": "Üniversitelerin bilimsel özerkliği m. 130'da düzenlenir. Sadakat borcu, özel okulların kanunla düzenlenmesi, özel eğitim tedbirleri ve ana dil hükmü m. 42'nin fıkralarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Her derece ve türdeki ders programlarının hazırlanıp uygulanmasında Atatürk inkılap ve ilkelerinin ve Anayasa'da ifadesini bulan Atatürk milliyetçiliğinin temel alınması, millî ahlak ve kültürün korunup geliştirilmesi ve Türk diline önem verilmesi hangi ilkede yer alır?",
+     "o": [
+      "Laiklik",
+      "Atatürk inkılap ve ilkeleri ve Atatürk milliyetçiliği",
+      "Demokrasi eğitimi",
+      "Ferdin ve toplumun ihtiyaçları",
+      "Bilimsellik"
+     ],
+     "a": 1,
+     "e": "Bu unsurlar m. 10'daki \"Atatürk inkılap ve ilkeleri ve Atatürk milliyetçiliği\" ilkesine aittir. Laiklik ve demokrasi eğitimi ayrı ilkelerdir; bilimsellik program geliştirmenin yöntemini anlatır, içerik yönelimini değil.",
+     "l": 2
+    },
+    {
+     "q": "Anayasa m. 42'ye göre Devletin özel eğitime ihtiyacı olanlara yönelik yükümlülüğü nasıl ifade edilmiştir?",
+     "o": [
+      "Özel eğitime ihtiyacı olanları zorunlu eğitimden muaf tutar.",
+      "Özel eğitimi yalnızca özel okullar aracılığıyla sağlar.",
+      "Özel eğitime ihtiyacı olanlara yükseköğretimde kontenjan ayırmakla yükümlüdür.",
+      "Durumları sebebiyle özel eğitime ihtiyacı olanları topluma yararlı kılacak tedbirleri alır.",
+      "Özel eğitimi isteğe bağlı yaygın eğitim olarak düzenler."
+     ],
+     "a": 3,
+     "e": "m. 42, Devletin özel eğitime ihtiyacı olanları topluma yararlı kılacak tedbirleri alacağını belirtir. Muafiyet, yalnızca özel okul ya da kontenjan gibi ifadeler Anayasa'da yer almaz. 1739'daki fırsat ve imkân eşitliği ilkesi de özel eğitim tedbirlerini içerir.",
+     "l": 2
+    },
+    {
+     "q": "Bir ilçede belediye başkanının ricasıyla, yalnızca ilçenin ileri gelenlerinin çocuklarının kayıt olabildiği, imkânları diğerlerinden üstün ayrıcalıklı bir şube oluşturuluyor. Bu uygulama doğrudan hangi ilkeyi ihlal eder?",
+     "o": [
+      "Yöneltme",
+      "Genellik ve eşitlik",
+      "Karma eğitim",
+      "Okul ile ailenin iş birliği",
+      "Planlılık"
+     ],
+     "a": 1,
+     "e": "Genellik ve eşitlik ilkesine göre eğitimde hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz. Belirli bir zümreye ayrılan şube bu yasağın açık ihlalidir. Yöneltme ilgi ve yeteneğe göre yönlendirmedir; sosyal statüye göre ayırma yöneltme sayılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Yöneltme ilkesi ile ilgili aşağıdakilerden hangisi bu ilkenin unsurlarından biri değildir?",
+     "o": [
+      "İlgi, istidat ve kabiliyetlerin dikkate alınması",
+      "Rehberlik hizmetlerinden yararlanılması",
+      "Öğrencinin, ailesinin mesleği esas alınarak bir programa yerleştirilmesi",
+      "Objektif ölçme ve değerlendirme yöntemlerinin kullanılması",
+      "Eğitim süresince farklı programlara veya okullara yönlendirme yapılması"
+     ],
+     "a": 2,
+     "e": "Yöneltme bireyin kendi ilgi, istidat ve kabiliyetine dayanır; rehberlik ve objektif ölçme araçlarıyla, eğitim süresince yapılır. Ailenin mesleğine göre yerleştirme bireysel farklılıkları değil sosyal kökeni esas aldığından hem yöneltmeye hem eşitlik ilkesine aykırıdır.",
+     "l": 3
+    },
+    {
+     "q": "Ortaöğretimle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "İsteğe bağlıdır ve yalnızca genel liseleri kapsar.",
+      "Yalnızca örgün yoldan tamamlanabilir; açık öğretim yoluyla tamamlanamaz.",
+      "Yükseköğretim Kurulu'na bağlı olarak yürütülür.",
+      "Genel, mesleki ve teknik öğretim kurumlarını kapsar ve 12 yıllık zorunlu eğitimin son kademesidir.",
+      "Süresi Anayasa'nın 42. maddesinde dört yıl olarak belirlenmiştir."
+     ],
+     "a": 3,
+     "e": "Ortaöğretim; genel, mesleki ve teknik ile din öğretimi programlarını kapsayan, 6287 sayılı Kanun'la zorunlu hâle getirilen son kademedir ve açık öğretim yoluyla da tamamlanabilir. YÖK yükseköğretimden sorumludur; Anayasa'da ortaöğretim süresi yazmaz.",
+     "l": 2
+    },
+    {
+     "q": "I. Laiklik\nII. Karma eğitim\nIII. Özerklik\nIV. Bilimsellik\nYukarıdakilerden hangileri 1739 sayılı Kanun'da sayılan temel ilkelerdendir?",
+     "o": [
+      "I, II ve IV",
+      "Yalnız I",
+      "I ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 0,
+     "e": "Laiklik (m. 12), karma eğitim (m. 15) ve bilimsellik (m. 13) kanunda sayılan ilkelerdir. Özerklik ilkeler arasında yer almaz; bu kavram Anayasa'da üniversiteler için (m. 130) kullanılır. Öncüllü sorularda tek tek doğrulama yapıp kesin yanlışı (III) içeren seçenekleri elemek en güvenli yoldur.",
+     "l": 2
+    },
+    {
+     "q": "1739 sayılı Kanun'un \"Türk Millî Eğitiminin Temel İlkeleri\" kısmında kaç ilke sayılır ve bu ilkeler hangi madde aralığındadır?",
+     "o": [
+      "10 ilke; m. 1–10",
+      "12 ilke; m. 2–13",
+      "14 ilke; m. 18–31",
+      "16 ilke; m. 4–19",
+      "14 ilke; m. 4–17"
+     ],
+     "a": 4,
+     "e": "Kanunun ilk üç maddesi amaç-kapsam, genel amaçlar ve özel amaçlardır; temel ilkeler m. 4 (genellik ve eşitlik) ile başlayıp m. 17 (her yerde eğitim) ile biter: 17 − 4 + 1 = 14 ilke. m. 18'den itibaren sistemin yapısı düzenlenir. Sayı-aralık sorularında ilk ve son ilkeyi bilmek, aradaki sayıyı hesaplamaya yeter.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "mev_ogretmenlik_meslek",
+   "title": "Öğretmenlik Meslek Kanunu (7528) ve MEB Teşkilatı (652 Sayılı KHK)",
+   "minutes": 8,
+   "summary": [
+    [
+     "Öğretmenliğin hukuki niteliği",
+     "Öğretmenlik, Devletin eğitim, öğretim ve bunlarla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleğidir. Öğretmenler bu görevlerini Türk millî eğitiminin amaçlarına ve temel ilkelerine uygun olarak yerine getirir. Kamu personeli olarak 657 sayılı Kanun'daki Eğitim ve Öğretim Hizmetleri Sınıfında yer alırlar."
+    ],
+    [
+     "7528 sayılı Kanun",
+     "2024 yılında kabul edilen 7528 sayılı Öğretmenlik Meslek Kanunu, öğretmenlik mesleğine giriş, Millî Eğitim Akademisi, adaylık, kariyer basamakları ve mesleki gelişim gibi konuları tek bir kanunda toplar. Daha önce bu konuların bir kısmı 1739 sayılı Kanun'da ve yönetmeliklerde dağınık hâldeydi."
+    ],
+    [
+     "Millî Eğitim Akademisi",
+     "Akademi, öğretmen adaylarının mesleğe hazırlanması için Bakanlığa bağlı olarak kurulmuştur. Adaylar ÖSYM'nin yaptığı Akademi Giriş Sınavı (MEB-AGS) sonucuna göre hazırlık eğitimine kabul edilir; hazırlık eğitimi kuramsal derslerin yanında okullarda uygulamayı da kapsar. Uygulama ayrıntıları ve geçiş hükümleri güncel mevzuattan izlenmelidir."
+    ],
+    [
+     "Kariyer basamakları",
+     "Öğretmenlik mesleği öğretmen, uzman öğretmen ve başöğretmen basamaklarından oluşur. Bir üst basamağa geçiş, kanundaki hizmet süresini doldurmaya, ilgili eğitim programını tamamlamaya ve yazılı sınavda başarılı olmaya bağlıdır; uzun süredir her basamak için 10 yıllık hizmet şartı uygulanmaktadır. Okul müdürlüğü bir kariyer basamağı değil, yöneticilik görevlendirmesidir."
+    ],
+    [
+     "Adaylık",
+     "657 sayılı Kanun'a göre memurluğa ilk kez atananlar aday memurdur; adaylık süresi bir yıldan az, iki yıldan fazla olamaz. Adaylık süresinde temel eğitim, hazırlayıcı eğitim ve staj uygulanır. Başarılı olanlar asli memurluğa atanır, başarısız olanların memurlukla ilişiği kesilir; öğretmenler için ayrıntıları 7528 sayılı Kanun ve yönetmelik belirler."
+    ],
+    [
+     "Atama ve yer değiştirme",
+     "Öğretmenlerin ilk ataması Bakanlıkça, norm kadro ihtiyacına göre yapılır. Yer değiştirmeler il içi ve iller arası olarak, belirlenen dönemlerde hizmet puanı esasına göre yürütülür; eş durumu, sağlık durumu ve can güvenliği gibi özür gruplarında ayrıca yer değiştirme imkânı vardır."
+    ],
+    [
+     "652 sayılı KHK ve teşkilat",
+     "MEB'in teşkilat ve görevleri 2011 tarihli 652 sayılı KHK ile düzenlenmiş, 2018'de Cumhurbaşkanlığı hükümet sistemine geçişle birlikte değişiklikler yapılmıştır. Teşkilat merkez, taşra ve yurt dışı olmak üzere üç bölümden oluşur. Müsteşarlık kaldırılmış, Bakan yardımcıları getirilmiştir."
+    ],
+    [
+     "Kurullar ve birimler",
+     "Talim ve Terbiye Kurulu Bakanın bilimsel danışma ve karar organıdır; öğretim programlarını ve ders kitaplarını inceler ve karara bağlar. Millî Eğitim Şûrası Bakanlığın en yüksek danışma kuruludur ve kararları tavsiye niteliğindedir. Taşrada il ve ilçe millî eğitim müdürlükleri, yurt dışında eğitim müşavirlikleri ve ataşelikleri bulunur."
+    ]
+   ],
+   "mustKnow": [
+    "7528 sayılı Öğretmenlik Meslek Kanunu 2024 yılında kabul edilmiştir.",
+    "Kariyer basamakları: öğretmen → uzman öğretmen → başöğretmen.",
+    "Üst basamak için hizmet süresi + eğitim programı + yazılı sınav gerekir; okul müdürlüğü kariyer basamağı değildir.",
+    "MEB-AGS, Millî Eğitim Akademisi hazırlık eğitimine giriş sınavıdır ve ÖSYM tarafından yapılır.",
+    "Öğretmenlik, Devletin eğitim-öğretim ve ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleğidir.",
+    "657 m. 54: Adaylık süresi 1 yıldan az, 2 yıldan çok olamaz; başarısız adayın ilişiği kesilir.",
+    "MEB teşkilatı: merkez, taşra (il ve ilçe MEM), yurt dışı (eğitim müşavirliği ve ataşeliği).",
+    "Talim ve Terbiye Kurulu: programlar ve ders kitapları; Millî Eğitim Şûrası: en yüksek danışma kurulu, kararları tavsiye niteliğinde.",
+    "2018'den sonra müsteşarlık kaldırıldı; Bakan yardımcıları görev yapıyor."
+   ],
+   "haps": [
+    {
+     "f": "Kariyer basamakları ve geçiş şartları",
+     "b": "Öğretmen → uzman öğretmen → başöğretmen; hizmet süresi (uzun süredir 10'ar yıl) + eğitim programı + yazılı sınav",
+     "hot": true
+    },
+    {
+     "f": "MEB-AGS neyin sınavı?",
+     "b": "Millî Eğitim Akademisi hazırlık eğitimine kabul sınavı; ÖSYM yapar (7528 sayılı Kanun)",
+     "hot": true
+    },
+    {
+     "f": "Talim ve Terbiye Kurulu ne yapar?",
+     "b": "Bakanın bilimsel danışma ve karar organı; öğretim programları, ders kitapları ve eğitim materyalleri"
+    },
+    {
+     "f": "Millî Eğitim Şûrası",
+     "b": "Bakanlığın en yüksek danışma kurulu; kararları tavsiye niteliğinde"
+    },
+    {
+     "f": "MEB teşkilatının üç bölümü",
+     "b": "Merkez – taşra (il/ilçe MEM) – yurt dışı (müşavirlik, ataşelik)"
+    },
+    {
+     "f": "657'ye göre adaylık süresi",
+     "b": "En az 1, en çok 2 yıl; temel eğitim, hazırlayıcı eğitim, staj"
+    }
+   ],
+   "questions": [
+    {
+     "q": "2024 yılında kabul edilen ve öğretmenlik mesleğine giriş, Millî Eğitim Akademisi ve kariyer basamaklarını düzenleyen kanun hangisidir?",
+     "o": [
+      "1739 sayılı Millî Eğitim Temel Kanunu",
+      "652 sayılı Millî Eğitim Bakanlığının Teşkilat ve Görevleri Hakkında KHK",
+      "7528 sayılı Öğretmenlik Meslek Kanunu",
+      "222 sayılı İlköğretim ve Eğitim Kanunu",
+      "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu"
+     ],
+     "a": 2,
+     "e": "Öğretmenlik mesleğini müstakil olarak düzenleyen 7528 sayılı Kanun 2024'te kabul edilmiştir. 1739 çerçeve kanundur; 652 sayılı KHK Bakanlığın teşkilatını, 222 zorunlu ilköğretimi, 4688 kamu görevlilerinin sendika haklarını düzenler.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmenlik kariyer basamaklarının alttan üste doğru doğru sıralanışı hangisidir?",
+     "o": [
+      "Aday öğretmen – Öğretmen – Müdür",
+      "Öğretmen – Başöğretmen – Uzman öğretmen",
+      "Uzman öğretmen – Öğretmen – Başöğretmen",
+      "Öğretmen – Uzman öğretmen – Başöğretmen",
+      "Sözleşmeli öğretmen – Kadrolu öğretmen – Uzman öğretmen"
+     ],
+     "a": 3,
+     "e": "Kariyer basamakları öğretmen, uzman öğretmen ve başöğretmendir; başöğretmen en üst basamaktır. Adaylık mesleğe giriş aşamasıdır, müdürlük bir yöneticilik görevlendirmesidir; sözleşmeli/kadrolu ayrımı istihdam biçimiyle ilgilidir, kariyer basamağı değildir.",
+     "l": 1
+    },
+    {
+     "q": "MEB-AGS (Millî Eğitim Akademisi Giriş Sınavı) ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Millî Eğitim Akademisi hazırlık eğitimine kabul için yapılır ve ÖSYM tarafından uygulanır.",
+      "Uzman öğretmenliğe geçiş için yapılan yazılı sınavdır.",
+      "Okul müdürü görevlendirmesi için yapılan sözlü sınavdır.",
+      "Aday öğretmenlerin asli öğretmenliğe geçişi için il millî eğitim müdürlüğünce yapılır.",
+      "Yalnızca görevdeki öğretmenlerin girebildiği bir yükselme sınavıdır."
+     ],
+     "a": 0,
+     "e": "7528 sayılı Kanun'la öğretmenliğe giriş, Akademi hazırlık eğitimine bağlanmış; hazırlık eğitimine kabul ÖSYM'nin yaptığı Akademi Giriş Sınavı ile olmaktadır. Kariyer basamağı sınavı, yönetici görevlendirme ve adaylık değerlendirmesi ayrı süreçlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Millî Eğitim Akademisi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Yükseköğretim Kuruluna bağlı bir devlet üniversitesidir.",
+      "Öğrencilere lisans diploması veren bir eğitim fakültesidir.",
+      "Yalnızca okul yöneticilerine hizmet içi eğitim veren bir birimdir.",
+      "652 sayılı KHK ile 2011 yılında kurulmuştur.",
+      "Öğretmen adaylarını mesleğe hazırlamak amacıyla Millî Eğitim Bakanlığına bağlı olarak kurulmuştur."
+     ],
+     "a": 4,
+     "e": "Akademi 7528 sayılı Kanun'la Bakanlığa bağlı olarak kurulmuş ve öğretmen adaylarının hazırlık eğitimiyle görevlendirilmiştir. Üniversite ya da fakülte değildir, lisans diploması vermez; adaylar lisans mezunu olarak gelir. 652 sayılı KHK 2011 tarihlidir ve Akademiyi kurmamıştır.",
+     "l": 2
+    },
+    {
+     "q": "\"Devletin eğitim, öğretim ve bunlarla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleği\" tanımı aşağıdakilerden hangisine aittir?",
+     "o": [
+      "Okul yöneticiliği",
+      "Öğretmenlik",
+      "Maarif müfettişliği",
+      "Rehberlik ve psikolojik danışmanlık",
+      "Eğitim uzmanlığı"
+     ],
+     "a": 1,
+     "e": "Bu tanım öğretmenliğe aittir; 1739 sayılı Kanun'da yer almış, öğretmenlik mevzuatında da benimsenmiştir. Tanımdaki \"yönetim görevleri\" ifadesi yöneticiliği çağrıştırsa da tanımlanan meslek öğretmenliktir; yöneticilik öğretmenler arasından yapılan bir görevlendirmedir.",
+     "l": 1
+    },
+    {
+     "q": "Uzman öğretmen Ayşe Hanım, görev yaptığı ortaokula okul müdürü olarak görevlendirilmiştir. Bu durumla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Okul müdürlüğü başöğretmenliğin üstündeki dördüncü kariyer basamağıdır.",
+      "Okul müdürlüğü uzman öğretmenliğe eşdeğer bir kariyer basamağıdır.",
+      "Okul müdürlüğü kariyer basamağı yazılı sınavıyla kazanılır.",
+      "Okul müdürlüğü bir yöneticilik görevlendirmesidir; kariyer basamağı değildir.",
+      "Görevlendirmeyle birlikte uzman öğretmen unvanı sona erer."
+     ],
+     "a": 3,
+     "e": "7528 sayılı Kanun'daki kariyer basamakları yalnızca öğretmen, uzman öğretmen ve başöğretmendir. Okul müdürlüğü öğretmenler arasından ayrı mevzuata göre yapılan bir yöneticilik görevlendirmesidir; kariyer basamağı sayılmaz ve öğretmenin kazandığı kariyer unvanını ortadan kaldırmaz.",
+     "l": 3
+    },
+    {
+     "q": "I. Kanunda öngörülen hizmet süresini tamamlamak\nII. İlgili kariyer basamağı eğitim programını tamamlamak\nIII. Yazılı sınavda başarılı olmak\nIV. Lisansüstü diploma sahibi olmak\nUzman öğretmenliğe geçiş için yukarıdakilerden hangileri genel şart olarak aranır?",
+     "o": [
+      "Yalnız I",
+      "I ve III",
+      "II ve IV",
+      "I, II, III ve IV",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Üst basamağa geçiş hizmet süresi, eğitim programı ve yazılı sınav şartlarına bağlıdır. Lisansüstü eğitim genel bir şart değildir; mevzuat bazı hâllerde lisansüstü eğitime eğitim programından muafiyet gibi kolaylıklar tanıyabilir. Ayrıntı ve muafiyetler güncel mevzuattan kontrol edilmelidir.",
+     "l": 3
+    },
+    {
+     "q": "657 sayılı Kanun'un adaylık hükmüne göre Ekim 2025'te aday memur olarak göreve başlayan bir personelin adaylık süresi en geç hangi tarihte sona ermelidir?",
+     "o": [
+      "Nisan 2026",
+      "Ekim 2026",
+      "Ekim 2027",
+      "Ekim 2028",
+      "Ekim 2030"
+     ],
+     "a": 2,
+     "e": "657 m. 54'e göre adaylık süresi bir yıldan az, iki yıldan fazla olamaz. Ekim 2025 + en çok 2 yıl = Ekim 2027. Ekim 2026 adaylığın en erken bitebileceği tarihtir; altı ay ise alt sınırın altındadır.",
+     "l": 3
+    },
+    {
+     "q": "Millî Eğitim Bakanlığının teşkilat ve görevlerini düzenleyen temel düzenleme hangisidir?",
+     "o": [
+      "652 sayılı Kanun Hükmünde Kararname",
+      "1739 sayılı Kanun",
+      "657 sayılı Kanun",
+      "2547 sayılı Kanun",
+      "5442 sayılı İl İdaresi Kanunu"
+     ],
+     "a": 0,
+     "e": "MEB'in teşkilat ve görevleri 2011 tarihli 652 sayılı KHK ile düzenlenmiştir; 2018'de Cumhurbaşkanlığı hükümet sistemine geçişle bu düzenlemede değişiklikler yapılmıştır. 5442 il idaresinin genel çerçevesini, 2547 yükseköğretimi düzenler.",
+     "l": 1
+    },
+    {
+     "q": "Millî Eğitim Bakanlığı teşkilatı hangi bölümlerden oluşur?",
+     "o": [
+      "Merkez ve bölge teşkilatı",
+      "Merkez, taşra ve yurt dışı teşkilatı",
+      "Merkez, il ve belediye teşkilatı",
+      "Bakanlık, rektörlük ve dekanlık",
+      "Merkez, taşra ve özel öğretim teşkilatı"
+     ],
+     "a": 1,
+     "e": "MEB teşkilatı merkez, taşra (il ve ilçe millî eğitim müdürlükleri) ve yurt dışı teşkilatından (eğitim müşavirlikleri ve ataşelikleri) oluşur. Bölge teşkilatı, belediyeler ve üniversite birimleri MEB teşkilatının parçası değildir; özel öğretim kurumları ise Bakanlığın denetimindeki kurumlardır, teşkilat bölümü değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bakanın eğitim ve öğretimle ilgili bilimsel danışma ve karar organı olan; öğretim programlarını ve ders kitaplarını inceleyip karara bağlayan kurul hangisidir?",
+     "o": [
+      "Millî Eğitim Şûrası",
+      "Yüksek Disiplin Kurulu",
+      "Talim ve Terbiye Kurulu",
+      "Öğretmenler Kurulu",
+      "Yükseköğretim Kurulu"
+     ],
+     "a": 2,
+     "e": "Talim ve Terbiye Kurulu Bakanlığın bilimsel danışma ve karar organıdır; öğretim programları ile ders kitaplarının incelenmesi ve kabulü onun görevidir. Şûra en yüksek danışma kuruludur ama karar organı değildir; öğretmenler kurulu okul düzeyindedir; YÖK yükseköğretimden sorumludur.",
+     "l": 2
+    },
+    {
+     "q": "Millî Eğitim Şûrası ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kararları Bakanlığı doğrudan bağlar ve aynen uygulanmak zorundadır.",
+      "Her ders yılı başında il millî eğitim müdürlüklerinde toplanır.",
+      "Ders kitaplarını onaylayan karar organıdır.",
+      "Yalnızca okul müdürlerinden oluşan bir kuruldur.",
+      "Bakanlığın en yüksek danışma kuruludur ve kararları tavsiye niteliğindedir."
+     ],
+     "a": 4,
+     "e": "Şûra Bakanlığın en yüksek danışma kuruludur; aldığı kararlar tavsiye niteliğindedir ve Bakanlıkça uygun görülenler uygulamaya konur. Ders kitabı ve program kabulü Talim ve Terbiye Kurulunun işidir; Şûra il düzeyinde her yıl toplanan bir kurul değildir.",
+     "l": 2
+    },
+    {
+     "q": "I. İl millî eğitim müdürlüğü\nII. İlçe millî eğitim müdürlüğü\nIII. Eğitim müşavirliği\nIV. Talim ve Terbiye Kurulu\nYukarıdakilerden hangileri MEB'in taşra teşkilatında yer alır?",
+     "o": [
+      "Yalnız I",
+      "I, II ve III",
+      "III ve IV",
+      "I ve II",
+      "I, II ve IV"
+     ],
+     "a": 3,
+     "e": "Taşra teşkilatı il ve ilçe millî eğitim müdürlüklerinden oluşur. Eğitim müşavirlikleri ve ataşelikleri yurt dışı teşkilatında; Talim ve Terbiye Kurulu merkez teşkilatındadır.",
+     "l": 3
+    },
+    {
+     "q": "Yurt dışındaki Türk vatandaşlarının eğitim ihtiyaçlarına yönelik hizmetleri yerinde yürüten MEB birimleri hangileridir?",
+     "o": [
+      "İl millî eğitim müdürlükleri",
+      "Eğitim müşavirlikleri ve eğitim ataşelikleri",
+      "Halk eğitimi merkezleri",
+      "Rehberlik ve araştırma merkezleri",
+      "Talim ve Terbiye Kurulu üyelikleri"
+     ],
+     "a": 1,
+     "e": "Bakanlığın yurt dışı teşkilatı büyükelçilik ve başkonsolosluklar bünyesindeki eğitim müşavirlikleri ile eğitim ataşeliklerinden oluşur. Diğer seçenekler yurt içindeki taşra ya da merkez birimleri veya kurumlarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Yeni hazırlanan bir ortaokul öğretim programının ve bu programa uygun ders kitabının okullarda okutulabilmesi için kabul kararını veren merci hangisidir?",
+     "o": [
+      "Talim ve Terbiye Kurulu",
+      "Okul öğretmenler kurulu",
+      "Zümre öğretmenler kurulu",
+      "İl millî eğitim müdürlüğü",
+      "Millî Eğitim Şûrası"
+     ],
+     "a": 0,
+     "e": "Öğretim programlarının ve ders kitaplarının kabulü merkezde Talim ve Terbiye Kurulunca yapılır. Okul ve zümre kurulları programın uygulanmasını planlar; il müdürlüğü uygulamayı yürütür; Şûra yalnızca tavsiye kararı alır.",
+     "l": 2
+    },
+    {
+     "q": "Bir ilde millî eğitim hizmetleri il millî eğitim müdürlüğü eliyle yürütülür. İl genel idaresinde bu hizmetler bakımından en üst mülki amir kimdir?",
+     "o": [
+      "İl millî eğitim müdürü",
+      "Belediye başkanı",
+      "Vali",
+      "İl genel meclisi başkanı",
+      "Millî Eğitim Bakanı"
+     ],
+     "a": 2,
+     "e": "İl idaresinde bakanlıkların taşra teşkilatı valinin gözetim ve denetimi altındadır; il millî eğitim müdürlüğü de valiye bağlı olarak çalışır. İl millî eğitim müdürü birimin amiridir ama en üst mülki amir değildir; belediye ve il genel meclisi mahallî idare organlarıdır; Bakan merkezdeki en üst amirdir.",
+     "l": 3
+    },
+    {
+     "q": "657 sayılı Kanun'a göre adaylık süresi içinde uygulanan eğitim aşamaları hangileridir?",
+     "o": [
+      "Hizmet içi eğitim, lisansüstü eğitim ve yabancı dil eğitimi",
+      "Temel eğitim, hazırlayıcı eğitim ve staj",
+      "Oryantasyon, sözlü sınav ve rotasyon",
+      "Uzmanlık eğitimi, başöğretmenlik eğitimi ve sınav",
+      "Yalnızca staj"
+     ],
+     "a": 1,
+     "e": "657 sayılı Kanun adaylık süresinde temel eğitim, hazırlayıcı eğitim ve staj öngörür. Uzman öğretmenlik ve başöğretmenlik eğitimleri kariyer basamakları içindir; lisansüstü eğitim adaylığın parçası değildir. Öğretmen adayları için uygulamanın ayrıntıları 7528 sayılı Kanun ve ilgili yönetmelikte düzenlenir.",
+     "l": 3
+    },
+    {
+     "q": "Adaylık süresi içinde başarısız olan aday memur hakkında 657 sayılı Kanun'a göre genel olarak nasıl işlem yapılır?",
+     "o": [
+      "Kendiliğinden asli memurluğa atanır.",
+      "Kademe ilerlemesi bir yıl durdurulur.",
+      "Başka bir ile zorunlu olarak atanır.",
+      "Adaylık süresi sınırsız olarak uzatılır.",
+      "Memurlukla ilişiği kesilir."
+     ],
+     "a": 4,
+     "e": "Adaylık bir deneme dönemidir; başarılı olanlar asli memurluğa atanır, başarısız olanların memurlukla ilişiği kesilir. Kademe ilerlemesinin durdurulması bir disiplin cezasıdır; adaylık süresi en çok iki yılla sınırlıdır, sınırsız uzatılamaz.",
+     "l": 2
+    },
+    {
+     "q": "7528 sayılı Kanun'la getirilen sisteme göre öğretmenliğe ilk girişin doğru aşamaları hangisinde verilmiştir?",
+     "o": [
+      "Okul müdürünün teklifi → il müdürlüğünce doğrudan kadroya atanma",
+      "Uzman öğretmenlik sınavı → başöğretmenlik eğitimi → atanma",
+      "Lisans diploması → doğrudan asli öğretmen olarak atanma",
+      "AGS ile Akademiye kabul → hazırlık eğitimini tamamlama → aday öğretmen olarak atanma",
+      "Sözleşmeli öğretmenlik → başöğretmenlik → Akademiye giriş"
+     ],
+     "a": 3,
+     "e": "Yeni sistemde aday, Akademi Giriş Sınavı ile hazırlık eğitimine kabul edilir; hazırlık eğitimini başarıyla tamamlayanlar aday öğretmen olarak atanır ve adaylık sonrasında asli öğretmenliğe geçer. Kariyer basamağı sınavları göreve başladıktan çok sonra gündeme gelir. Geçiş dönemi uygulamaları için güncel duyurular izlenmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Uzman öğretmen ve başöğretmen kariyer basamaklarına yükselmenin öğretmene sağladığı başlıca sonuç aşağıdakilerden hangisidir?",
+     "o": [
+      "Unvan almak ve basamağa bağlı ek mali haklardan yararlanmak",
+      "Okul müdürü olarak otomatik görevlendirilmek",
+      "Ders yükünden tamamen muaf tutulmak",
+      "Disiplin hükümlerinin dışında kalmak",
+      "Memurluk statüsünden çıkıp sözleşmeli olmak"
+     ],
+     "a": 0,
+     "e": "Kariyer basamağı öğretmene unvan ve basamağa bağlı ek ödeme gibi mali haklar sağlar. Basamaklar yöneticiliğe otomatik geçiş sağlamaz, ders görevini kaldırmaz ve disiplin hükümlerinden muafiyet doğurmaz; öğretmen memur statüsünde kalır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmenlerin görevlerini hangi esaslara uygun olarak yerine getirmekle yükümlü oldukları kanunda nasıl ifade edilmiştir?",
+     "o": [
+      "Yalnızca okul müdürünün sözlü talimatlarına göre",
+      "Velilerin çoğunluk kararıyla belirlenen esaslara göre",
+      "Öğretmenin kişisel siyasi görüşüne göre",
+      "Türk millî eğitiminin amaçlarına ve temel ilkelerine uygun olarak",
+      "Yalnızca sendika kararlarına göre"
+     ],
+     "a": 3,
+     "e": "Öğretmenler görevlerini Türk millî eğitiminin amaçlarına (1739 m. 2) ve temel ilkelerine (m. 4–17) uygun olarak yerine getirmekle yükümlüdür. Amirin emirleri bu çerçevede ve hukuka uygun olduğu ölçüde bağlayıcıdır; veli, sendika ya da kişisel görüş mesleki görevlerin ölçütü değildir.",
+     "l": 1
+    },
+    {
+     "q": "657 sayılı Kanun'un 36. maddesindeki hizmet sınıflarından hangisi öğretmenlerin yer aldığı sınıftır?",
+     "o": [
+      "Genel İdare Hizmetleri Sınıfı",
+      "Eğitim ve Öğretim Hizmetleri Sınıfı",
+      "Teknik Hizmetler Sınıfı",
+      "Yardımcı Hizmetler Sınıfı",
+      "Avukatlık Hizmetleri Sınıfı"
+     ],
+     "a": 1,
+     "e": "657 m. 36 memurları hizmet sınıflarına ayırır; öğretmenler Eğitim ve Öğretim Hizmetleri Sınıfındadır. Okullardaki memurlar Genel İdare, hizmetliler Yardımcı Hizmetler sınıfında yer alabilir; ancak öğretmenlik ayrı bir sınıftır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi öğretmenlerin özür grubuna bağlı yer değiştirme gerekçelerinden biridir?",
+     "o": [
+      "Daha fazla ek ders ücreti alınabilecek bir okula geçme isteği",
+      "Okul müdürüyle yaşanan görüş ayrılığı",
+      "Görev yerinde can güvenliğinin tehlikeye girmesi",
+      "Daha büyük bir şehirde yaşama isteği",
+      "Kariyer basamağında yükselmiş olmak"
+     ],
+     "a": 2,
+     "e": "Özür grubu yer değiştirmeleri aile bütünlüğünü, sağlığı ve can güvenliğini korumak içindir: eş durumu, sağlık durumu ve can güvenliği bunların başında gelir. Mali avantaj, kişisel tercih, yöneticiyle anlaşmazlık ya da kariyer basamağı özür hâli sayılmaz; bu durumdaki öğretmen genel yer değiştirme dönemlerinde hizmet puanıyla başvurabilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmenlik mevzuatındaki düzenlemeler ile konuları arasında yapılan aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "o": [
+      "7528 sayılı Kanun – Bakanlığın teşkilatı; 652 sayılı KHK – kariyer basamakları",
+      "1739 sayılı Kanun – memurların disiplin cezaları; 657 sayılı Kanun – temel ilkeler",
+      "652 sayılı KHK – zorunlu eğitim; 222 sayılı Kanun – Talim ve Terbiye Kurulu",
+      "657 sayılı Kanun – Millî Eğitim Akademisi; 7528 sayılı Kanun – yıllık izin",
+      "7528 sayılı Kanun – kariyer basamakları ve Akademi; 652 sayılı KHK – Bakanlığın teşkilatı"
+     ],
+     "a": 4,
+     "e": "7528 öğretmenlik mesleğini (giriş, Akademi, kariyer), 652 sayılı KHK Bakanlığın teşkilat ve görevlerini düzenler. Disiplin cezaları ve izinler 657'de, temel ilkeler 1739'da, zorunlu eğitim 222'de yer alır.",
+     "l": 3
+    },
+    {
+     "q": "2018'de Cumhurbaşkanlığı hükümet sistemine geçişle birlikte MEB merkez teşkilatında hangi değişiklik olmuştur?",
+     "o": [
+      "Müsteşarlık kaldırılmış, Bakan yardımcıları getirilmiştir.",
+      "Talim ve Terbiye Kurulu kaldırılmıştır.",
+      "İl millî eğitim müdürlükleri kapatılmıştır.",
+      "Bakanlık Yükseköğretim Kuruluna bağlanmıştır.",
+      "Millî Eğitim Şûrası karar organına dönüştürülmüştür."
+     ],
+     "a": 0,
+     "e": "Cumhurbaşkanlığı hükümet sistemiyle bakanlıklarda müsteşarlık kaldırılmış, Bakan yardımcıları görevlendirilmiştir. Talim ve Terbiye Kurulu ve taşra müdürlükleri varlığını sürdürmektedir; Şûra danışma kurulu olarak kalmıştır.",
+     "l": 2
+    },
+    {
+     "q": "MEB merkez teşkilatına ilişkin aşağıdaki genel müdürlük-görev eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Temel Eğitim Genel Müdürlüğü – okul öncesi, ilkokul ve ortaokul hizmetleri",
+      "Hayat Boyu Öğrenme Genel Müdürlüğü – ilkokul ve ortaokulların öğretim işleri",
+      "Mesleki ve Teknik Eğitim Genel Müdürlüğü – mesleki ve teknik ortaöğretim",
+      "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü – özel eğitim ve rehberlik",
+      "Din Öğretimi Genel Müdürlüğü – imam hatip okulları"
+     ],
+     "a": 1,
+     "e": "Hayat Boyu Öğrenme Genel Müdürlüğü yaygın eğitim ve hayat boyu öğrenme hizmetlerinden (halk eğitimi merkezleri, açık öğretim vb.) sorumludur; ilkokul ve ortaokullar Temel Eğitim Genel Müdürlüğünün alanındadır. Diğer eşleştirmeler doğrudur. Birim adları zaman zaman değişebilir; güncel teşkilat şemasını kontrol edin.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmenlerin hizmet içi eğitimi ve mesleki gelişimine ilişkin politikaların merkezde yürütülmesinden sorumlu birim aşağıdakilerden hangisidir?",
+     "o": [
+      "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü",
+      "Destek Hizmetleri Genel Müdürlüğü",
+      "Strateji Geliştirme Başkanlığı",
+      "Hukuk Hizmetleri Genel Müdürlüğü",
+      "Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü"
+     ],
+     "a": 4,
+     "e": "Öğretmenlerin yetiştirilmesi, hizmet içi eğitimi ve mesleki gelişimi Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğünün alanıdır. Ölçme-değerlendirme birimi sınavlarla, destek hizmetleri satın alma ve lojistikle, strateji birimi bütçe ve planlamayla, hukuk birimi dava ve hukuki görüşle ilgilenir.",
+     "l": 2
+    },
+    {
+     "q": "Bir ilçedeki okulların atama, öğrenci işleri ve yazışmalarının yürütüldüğü, ilçe ölçeğinde millî eğitim hizmetlerinden sorumlu birim hangisidir?",
+     "o": [
+      "İlçe millî eğitim müdürlüğü",
+      "İl millî eğitim müdürlüğü",
+      "Talim ve Terbiye Kurulu",
+      "Eğitim ataşeliği",
+      "Okul-aile birliği"
+     ],
+     "a": 0,
+     "e": "İlçedeki eğitim hizmetleri ilçe millî eğitim müdürlüğünce, kaymakamın gözetiminde yürütülür. İl müdürlüğü il geneli, Talim ve Terbiye Kurulu merkez, ataşelik yurt dışı içindir; okul-aile birliği tek bir okulun destek örgütüdür.",
+     "l": 1
+    },
+    {
+     "q": "I. Kariyer basamaklarına yükselme esasları\nII. Millî Eğitim Akademisi ve hazırlık eğitimi\nIII. Ortaöğretim öğrencilerine verilecek disiplin cezaları\nYukarıdakilerden hangileri 7528 sayılı Öğretmenlik Meslek Kanunu'nun düzenleme alanındadır?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I ve II",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "7528 öğretmenlik mesleğini düzenler: kariyer basamakları ve Akademi bu kapsamdadır. Öğrencilere verilecek disiplin cezaları Ortaöğretim Kurumları Yönetmeliği'nde yer alır; öğretmen kanununun konusu değildir.",
+     "l": 1
+    },
+    {
+     "q": "Her kariyer basamağı için 10 yıllık hizmet şartının uygulandığı varsayılsın. 2008'de öğretmenliğe başlayan ve 2018'de uzman öğretmen unvanı alan bir öğretmen, hizmet süresi şartı bakımından başöğretmenliğe en erken hangi yıl başvurabilir?",
+     "o": [
+      "2018",
+      "2023",
+      "2028",
+      "2026",
+      "2038"
+     ],
+     "a": 2,
+     "e": "Başöğretmenlik için hesaplanan süre, uzman öğretmen olarak geçen süredir; öğretmenliğe başlama yılı değil. 2018 + 10 = 2028. 2018'i bulan aday toplam süreden hareket etmiş, 2038'i bulan ise süreyi iki kez eklemiştir. Gerçek uygulamada eğitim programı ve sınav şartları da aranır; süreler ve muafiyetler güncel mevzuattan kontrol edilmelidir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "mev_okul_yonetmelik",
+   "title": "Okul Yönetmelikleri: Devam, Sınıf Geçme, Ödül-Disiplin ve Kurullar",
+   "minutes": 8,
+   "summary": [
+    [
+     "Temel yönetmelikler",
+     "Okul düzeyindeki işleyiş başlıca üç yönetmelikle düzenlenir: MEB Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği (2014), MEB Ortaöğretim Kurumları Yönetmeliği (2013) ve MEB Okul-Aile Birliği Yönetmeliği (2012). Yönetmelikler kanunlara dayanır ve onlara aykırı olamaz; sık değiştiği için güncel metinleri izlenmelidir."
+    ],
+    [
+     "Devam ve devamsızlık",
+     "Devamsızlık özürlü (sağlık raporu, veli dilekçesi gibi belgelendirilen) ve özürsüz olarak ayrılır. Ortaöğretimde yönetmelik özürsüz ve toplam devamsızlık için ayrı gün sınırları koyar; sınırı aşan öğrenci o yıl başarısız sayılır. Okulu temsil gibi görevli-izinli sayılan hâller devamsızlıktan sayılmaz; sınırlar değişebildiği için güncel metinden kontrol edilmelidir."
+    ],
+    [
+     "Ortaöğretimde puanlama",
+     "Ortaöğretimde değerlendirme 100 tam puan üzerinden yapılır ve bir dersten başarılı sayılmak için yılsonu puanı en az 50 olmalıdır. Dersin yılsonu puanı birinci ve ikinci dönem puanlarının aritmetik ortalamasıdır. Yılsonu başarı puanı ise derslerin haftalık ders saatiyle ağırlıklandırılmış ortalamasıdır."
+    ],
+    [
+     "Sınıf geçme",
+     "Ortaöğretimde öğrenci tüm derslerden başarılı olarak doğrudan, ya da yönetmelikte belirtilen koşullarla başarısız derslerinden sorumlu olarak üst sınıfa geçer; sorumlu olunan derslerden sorumluluk sınavına girilir. Koşulları sağlamayan ya da devamsızlık sınırını aşan öğrenci sınıf tekrarı yapar. İlkokul ve ortaokulda sınıf tekrarı istisnai düzenlemelere bağlıdır."
+    ],
+    [
+     "Ödül",
+     "Ortaokul ve ortaöğretimde dönem puanları ağırlıklı ortalaması 70–84,99 olan ve davranışları olumlu öğrenciye teşekkür belgesi, 85 ve üzeri olana takdir belgesi verilir. Ortaöğretimde davranış ve tutumlarıyla örnek olan öğrencilere onur belgesi de verilebilir."
+    ],
+    [
+     "Öğrenci disiplini",
+     "Ortaöğretimde disiplin cezaları hafiften ağıra kınama, okuldan kısa süreli uzaklaştırma, okul değiştirme ve örgün eğitim dışına çıkarmadır. Ceza verilmeden önce öğrencinin savunması alınır. Örgün eğitim dışına çıkarılan öğrenci öğrenimini açık öğretim yoluyla sürdürebilir; ilkokul ve ortaokulda ise daha hafif, eğitici yaptırımlar esastır."
+    ],
+    [
+     "Okul kurulları",
+     "Öğretmenler kurulu okulun bütün öğretmenlerinden oluşur ve okul müdürünün başkanlığında eğitim-öğretimi planlar ve değerlendirir. Zümre öğretmenler kurulu aynı dersi okutan öğretmenlerden oluşur; ortak plan ve ölçme-değerlendirme esaslarını belirler. Şube öğretmenler kurulu aynı şubede ders okutan öğretmenlerden oluşur ve o şubenin başarı ve davranışını değerlendirir."
+    ],
+    [
+     "Okul-aile birliği",
+     "Okul-aile birliği 1739 sayılı Kanun'daki okul ile ailenin iş birliği ilkesine dayanır; eğitim-öğretimi desteklemek, okul ile aile arasında iş birliği sağlamak için kurulur. Bağışlar gönüllülük esasına dayanır; kayıt veya herhangi bir hizmet bağış şartına bağlanamaz. Ders dağıtımı, not verme ve disiplin gibi yönetim yetkileri birliğe ait değildir."
+    ]
+   ],
+   "mustKnow": [
+    "Ortaöğretim Kurumları Yönetmeliği 2013, Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği 2014, Okul-Aile Birliği Yönetmeliği 2012 tarihlidir.",
+    "Ortaöğretimde geçme puanı 100 üzerinden 50'dir; yılsonu puanı iki dönem puanının aritmetik ortalamasıdır.",
+    "Yılsonu başarı puanı haftalık ders saatine göre ağırlıklı ortalamadır.",
+    "Teşekkür 70–84,99; takdir 85 ve üzeri.",
+    "Ortaöğretimde disiplin cezaları: kınama → kısa süreli uzaklaştırma → okul değiştirme → örgün eğitim dışına çıkarma.",
+    "Savunma alınmadan öğrenciye disiplin cezası verilemez.",
+    "Devamsızlık sınırını aşan ortaöğretim öğrencisi başarısız sayılır; okulu temsil görevli-izinli sayılır.",
+    "Öğretmenler kurulu = tüm öğretmenler (başkan müdür); zümre = aynı dersin öğretmenleri; şube kurulu = aynı şubenin öğretmenleri.",
+    "Okul-aile birliğine bağış gönüllüdür; kayıt bağışa bağlanamaz."
+   ],
+   "haps": [
+    {
+     "f": "Ortaöğretim disiplin cezaları (hafiften ağıra)",
+     "b": "Kınama → okuldan kısa süreli uzaklaştırma → okul değiştirme → örgün eğitim dışına çıkarma",
+     "hot": true
+    },
+    {
+     "f": "Ortaöğretimde puan hesapları",
+     "b": "Geçme 50; ders yılsonu puanı = (1. dönem + 2. dönem) / 2; yılsonu başarı puanı = ders saatiyle ağırlıklı ortalama",
+     "hot": true
+    },
+    {
+     "f": "Teşekkür ve takdir aralıkları",
+     "b": "Teşekkür 70–84,99; takdir 85–100 (davranışların olumlu olması şartıyla)"
+    },
+    {
+     "f": "Üç öğretmen kurulu",
+     "b": "Öğretmenler kurulu (tüm okul, başkan müdür) – zümre (aynı ders) – şube (aynı sınıf/şube)"
+    },
+    {
+     "f": "Okul-aile birliğinin dayanağı",
+     "b": "1739 m. 16 okul ile ailenin iş birliği + Okul-Aile Birliği Yönetmeliği; bağış gönüllü"
+    },
+    {
+     "f": "Görevli-izinli sayılma",
+     "b": "Okulu temsil (yarışma, sportif ve kültürel etkinlik) devamsızlıktan sayılmaz"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir Anadolu lisesinde öğrencilerin devam-devamsızlık, sınıf geçme ve disiplin işlemlerinde başvurulacak temel düzenleme hangisidir?",
+     "o": [
+      "MEB Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği",
+      "MEB Okul-Aile Birliği Yönetmeliği",
+      "657 sayılı Devlet Memurları Kanunu",
+      "MEB Ortaöğretim Kurumları Yönetmeliği",
+      "7528 sayılı Öğretmenlik Meslek Kanunu"
+     ],
+     "a": 3,
+     "e": "Liseler ortaöğretim kurumudur; öğrenci işleri MEB Ortaöğretim Kurumları Yönetmeliği'yle yürütülür. İlköğretim yönetmeliği anaokulu, ilkokul ve ortaokulları; Okul-Aile Birliği Yönetmeliği birliği; 657 ve 7528 ise öğretmenleri düzenler.",
+     "l": 1
+    },
+    {
+     "q": "Ortaöğretim kurumlarında bir dersten başarılı sayılabilmek için 100 tam puan üzerinden ders yılsonu puanı en az kaç olmalıdır?",
+     "o": [
+      "50",
+      "45",
+      "55",
+      "60",
+      "70"
+     ],
+     "a": 0,
+     "e": "Ortaöğretimde değerlendirme 100 tam puan üzerinden yapılır ve geçme sınırı 50'dir. 50–59,99 aralığı \"geçer\" derecesidir. 70, teşekkür belgesinin alt sınırıdır; geçme notuyla karıştırılmamalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir lise öğrencisinin kimya dersinden birinci dönem puanı 44, ikinci dönem puanı 58'dir. Bu öğrencinin kimya dersindeki durumu hangisidir?",
+     "o": [
+      "Yılsonu puanı 44'tür; dersten başarısızdır.",
+      "Yılsonu puanı 58'dir; dersten başarılıdır.",
+      "Yılsonu puanı 51'dir; dersten başarılıdır.",
+      "Yılsonu puanı 49'dur; dersten başarısızdır.",
+      "Birinci dönemde başarısız olduğu için doğrudan sorumlu sayılır."
+     ],
+     "a": 2,
+     "e": "Dersin yılsonu puanı iki dönem puanının aritmetik ortalamasıdır: (44 + 58) / 2 = 51. 51 ≥ 50 olduğundan öğrenci başarılıdır. Yalnızca birinci ya da ikinci dönemi esas almak hatalıdır; bir dönemdeki başarısızlık tek başına sorumluluk doğurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrencinin yalnızca üç dersi olduğunu varsayalım: haftada 4 saat olan matematikten 80, 2 saat olan coğrafyadan 50, 2 saat olan görsel sanatlardan 70 yılsonu puanı almıştır. Haftalık ders saatine göre ağırlıklandırılmış yılsonu başarı puanı kaçtır?",
+     "o": [
+      "66,67",
+      "70",
+      "67,5",
+      "72,5",
+      "75"
+     ],
+     "a": 1,
+     "e": "Ağırlıklı ortalama = (80·4 + 50·2 + 70·2) / (4 + 2 + 2) = (320 + 100 + 140) / 8 = 560 / 8 = 70. Basit ortalama (80 + 50 + 70) / 3 = 66,67 olur; soru ağırlıklı ortalamayı istediği için bu seçenek çeldiricidir.",
+     "l": 3
+    },
+    {
+     "q": "Ortaöğretimde puanların derecelere karşılığı dikkate alındığında 72 yılsonu puanı hangi dereceye karşılık gelir?",
+     "o": [
+      "Pekiyi",
+      "Orta",
+      "Geçer",
+      "Başarısız",
+      "İyi"
+     ],
+     "a": 4,
+     "e": "Ortaöğretimde dereceler: 85–100 pekiyi, 70–84,99 iyi, 60–69,99 orta, 50–59,99 geçer, 0–49,99 başarısız. 72 \"iyi\" aralığındadır.",
+     "l": 2
+    },
+    {
+     "q": "Bir ortaokul öğrencisinin dönem puanlarının ağırlıklı ortalaması 78'dir ve davranışları olumludur. Bu öğrenciye dönem sonunda hangi belge verilir?",
+     "o": [
+      "Takdir belgesi",
+      "Teşekkür belgesi",
+      "Onur belgesi",
+      "Üstün başarı belgesi",
+      "Herhangi bir belge verilmez."
+     ],
+     "a": 1,
+     "e": "Teşekkür belgesi 70–84,99, takdir belgesi 85 ve üzeri ağırlıklı ortalamaya verilir. 78 teşekkür aralığındadır. Onur belgesi başarı puanına değil davranış ve tutumlarla örnek olmaya bağlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Ortaöğretim kurumlarında öğrencilere verilebilecek disiplin cezalarının hafiften ağıra doğru sıralanışı hangisidir?",
+     "o": [
+      "Kınama – okuldan kısa süreli uzaklaştırma – okul değiştirme – örgün eğitim dışına çıkarma",
+      "Uyarma – kınama – aylıktan kesme – okul değiştirme",
+      "Okul değiştirme – kınama – kısa süreli uzaklaştırma – örgün eğitim dışına çıkarma",
+      "Kınama – okul değiştirme – kısa süreli uzaklaştırma – örgün eğitim dışına çıkarma",
+      "Kısa süreli uzaklaştırma – kınama – okul değiştirme – sınıf tekrarı"
+     ],
+     "a": 0,
+     "e": "Ortaöğretimde disiplin cezaları kınama, okuldan kısa süreli uzaklaştırma, okul değiştirme ve örgün eğitim dışına çıkarmadır. Uyarma ve aylıktan kesme memurlara (657) ait cezalardır; sınıf tekrarı bir ceza değil akademik sonuçtur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi ortaöğretim kurumlarında öğrencilere verilebilecek disiplin cezalarından biri değildir?",
+     "o": [
+      "Kınama",
+      "Okuldan kısa süreli uzaklaştırma",
+      "Okul değiştirme",
+      "Örgün eğitim dışına çıkarma",
+      "Sınıf tekrarı"
+     ],
+     "a": 4,
+     "e": "Sınıf tekrarı, başarısızlık ya da devamsızlık sınırının aşılması sonucu ortaya çıkan akademik bir durumdur; disiplin cezası değildir. Diğer dört seçenek ortaöğretimdeki disiplin cezalarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir okulda öğretmenler kurulunun başkanı kimdir?",
+     "o": [
+      "En kıdemli öğretmen",
+      "Okul-aile birliği başkanı",
+      "İlçe millî eğitim müdürü",
+      "Okul müdürü",
+      "Zümre başkanlarının seçtiği öğretmen"
+     ],
+     "a": 3,
+     "e": "Öğretmenler kurulu okul müdürünün başkanlığında, okulun bütün öğretmenlerinin katılımıyla toplanır. Kıdem başkanlık için ölçüt değildir; okul-aile birliği ve ilçe müdürü kurulun üyesi değildir.",
+     "l": 1
+    },
+    {
+     "q": "Bir okulda aynı dersi okutan öğretmenlerin oluşturduğu ve ortak yıllık plan ile ölçme-değerlendirme esaslarını belirleyen kurul hangisidir?",
+     "o": [
+      "Şube öğretmenler kurulu",
+      "Öğretmenler kurulu",
+      "Zümre öğretmenler kurulu",
+      "Okul-aile birliği yönetim kurulu",
+      "Öğrenci davranışlarını değerlendirme kurulu"
+     ],
+     "a": 2,
+     "e": "Zümre öğretmenler kurulu aynı dersi (alanı) okutan öğretmenlerden oluşur ve dersin planlaması, ortak ölçme-değerlendirme ve öğretim yöntemleri üzerinde çalışır. Şube kurulu aynı şubeye ders veren farklı alan öğretmenlerinden, öğretmenler kurulu tüm öğretmenlerden oluşur.",
+     "l": 2
+    },
+    {
+     "q": "10/B sınıfında birinci dönem boyunca hem ders başarısı düşmüş hem de davranış sorunları artmıştır. Bu sınıfa ders veren bütün öğretmenler, rehber öğretmenle birlikte durumu değerlendirmek ve ortak önlem almak için toplanıyor. Bu toplantı hangi kurulun çalışmasıdır?",
+     "o": [
+      "Şube öğretmenler kurulu",
+      "Zümre öğretmenler kurulu",
+      "Okul zümre başkanları kurulu",
+      "Öğretmenler kurulu",
+      "Okul-aile birliği genel kurulu"
+     ],
+     "a": 0,
+     "e": "Belirli bir şubede ders okutan öğretmenlerin o şubenin başarı ve davranışını değerlendirdiği kurul şube öğretmenler kuruludur. Zümre aynı dersin öğretmenlerini, öğretmenler kurulu bütün okulu kapsar; kilit ifade \"bu sınıfa ders veren bütün öğretmenler\"dir.",
+     "l": 2
+    },
+    {
+     "q": "I. Dersin ortak yıllık planını hazırlamak\nII. Ortak ölçme-değerlendirme ölçütlerini belirlemek\nIII. Öğrenciye okul değiştirme cezası vermek\nYukarıdakilerden hangileri zümre öğretmenler kurulunun çalışma alanındadır?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Zümre kurulu öğretimin planlanması ve ölçme-değerlendirmeyle ilgilenir (I, II). Disiplin cezası vermek zümrenin değil, yönetmelikte belirlenen disiplin kurulunun yetkisindedir (III).",
+     "l": 3
+    },
+    {
+     "q": "Bir okul müdürü yeni kayıt döneminde velilere \"okul-aile birliğine bağış yapılmadan kayıt işlemi tamamlanmaz\" demektedir. Bu uygulama hakkında hangisi söylenebilir?",
+     "o": [
+      "Okul-aile birliğinin ihtiyacı varsa mevzuata uygundur.",
+      "Yalnızca özel okullarda yasaktır, resmî okullarda uygundur.",
+      "Bağış miktarı okul-aile birliğince belirlendiği sürece uygundur.",
+      "Mevzuata aykırıdır; bağış gönüllüdür ve kayıt bağış şartına bağlanamaz.",
+      "Okul müdürünün takdirindedir."
+     ],
+     "a": 3,
+     "e": "Anayasa ilköğretimi Devlet okullarında parasız sayar; okul-aile birliği mevzuatı da bağışların gönüllülük esasına dayandığını öngörür. Kayıt ya da herhangi bir eğitim hizmeti bağış şartına bağlanamaz. Bu konu Bakanlık genelgeleriyle de sık sık hatırlatılmaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi okul-aile birliğinin görev ve yetkileri arasında yer almaz?",
+     "o": [
+      "Eğitim-öğretim faaliyetlerini desteklemek",
+      "Okul ile aile arasında iş birliğini güçlendirmek",
+      "Öğretmenlerin ders dağıtımını yapmak ve öğrencilere not vermek",
+      "Gönüllü bağışlarla okulun ihtiyaçlarına katkı sağlamak",
+      "Velilerin okul etkinliklerine katılımını teşvik etmek"
+     ],
+     "a": 2,
+     "e": "Okul-aile birliği bir destek ve iş birliği örgütüdür. Ders dağıtımı okul yönetiminin, not verme öğretmenin, disiplin işlemleri ilgili kurulların yetkisindedir; birlik bu yönetsel ve akademik işlere karışamaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir lise öğrencisi, il düzeyinde düzenlenen bir bilgi yarışmasında okul müdürlüğünün izniyle okulunu temsil ettiği için iki gün derslere girememiştir. Bu iki gün için hangisi doğrudur?",
+     "o": [
+      "Özürsüz devamsızlık olarak işlenir.",
+      "Özürlü devamsızlık olarak işlenir ve toplam süreye eklenir.",
+      "Öğrenciye kınama cezası verilir.",
+      "Yarım gün devamsızlık olarak hesaplanır.",
+      "Görevli-izinli sayılır; devamsızlıktan sayılmaz."
+     ],
+     "a": 4,
+     "e": "Okulu temsil amacıyla yapılan yarışma, sportif ya da kültürel etkinliklere katılım görevli-izinli sayılır ve devamsızlık süresine eklenmez. Özürlü devamsızlık ise sağlık raporu, veli dilekçesi gibi belgelere dayanan devamsızlıktır ve toplam süreye eklenir.",
+     "l": 1
+    },
+    {
+     "q": "Özürsüz devamsızlık sınırının 10 gün, toplam (özürlü + özürsüz) devamsızlık sınırının 30 gün olduğu ve başka bir istisnanın bulunmadığı varsayılsın. Bir lise öğrencisinin ders yılı sonunda 7 gün özürsüz, 25 gün sağlık raporuna dayalı devamsızlığı vardır. Öğrencinin durumu nedir?",
+     "o": [
+      "Özürsüz devamsızlığı 10 günün altında olduğundan bir sorun yoktur.",
+      "Toplam devamsızlık 32 gün olduğundan sınırı aşmıştır; o yıl başarısız sayılır.",
+      "Raporlu günler devamsızlıktan sayılmadığından toplamı 7 gündür.",
+      "Sınırı aşmıştır ama yalnızca kınama cezası alır.",
+      "Toplam sınır 32 gün olduğundan sınırdadır."
+     ],
+     "a": 1,
+     "e": "Özürsüz sınır aşılmamıştır (7 < 10); ancak toplam devamsızlık 7 + 25 = 32 gün olup 30 günlük toplam sınırı aşar. Toplam sınırı aşan öğrenci o yıl başarısız sayılır. Raporlu günler özürlü devamsızlıktır ve toplama eklenir. Gerçek sınırlar ve istisnalar yönetmelik değişiklikleriyle farklılaşabilir; güncel metni kontrol edin.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki durumlardan hangisi özürsüz devamsızlık olarak değerlendirilir?",
+     "o": [
+      "Öğrencinin velisinin bilgisi ve herhangi bir belge olmaksızın okula gelmemesi",
+      "Öğrencinin hastanede tedavi görüp sağlık raporu alması",
+      "Öğrencinin birinci derece yakınının vefatı nedeniyle veli dilekçesiyle izin alması",
+      "Öğrencinin okulu temsilen bir spor müsabakasına katılması",
+      "Öğrencinin okul yönetiminin görevlendirmesiyle bir törende bulunması"
+     ],
+     "a": 0,
+     "e": "Belgelendirilmeyen ve mazereti kabul edilmeyen devamsızlık özürsüzdür. Sağlık raporu ve veli dilekçesiyle belgelendirilen mazeretler özürlü devamsızlıktır; okulu temsil ve okul görevlendirmesi ise görevli-izinli sayılır.",
+     "l": 2
+    },
+    {
+     "q": "MEB Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği hangi kurumları kapsar?",
+     "o": [
+      "Yalnızca anaokulları",
+      "Liseler ve meslek liseleri",
+      "Halk eğitimi merkezleri",
+      "Üniversitelere bağlı uygulama okulları ve fakülteler",
+      "Anaokulları, anasınıfları, ilkokullar ve ortaokullar"
+     ],
+     "a": 4,
+     "e": "Bu yönetmelik okul öncesi eğitim kurumları (anaokulu, anasınıfı) ile ilköğretim kurumlarını (ilkokul, ortaokul, imam hatip ortaokulu) kapsar. Liseler Ortaöğretim Kurumları Yönetmeliği'ne, halk eğitimi merkezleri yaygın eğitim mevzuatına, fakülteler YÖK mevzuatına tabidir.",
+     "l": 1
+    },
+    {
+     "q": "Bir sınıf rehber öğretmeninin görevleri dikkate alındığında aşağıdakilerden hangisi onun görevi değildir?",
+     "o": [
+      "Sınıf rehberlik planını uygulamak",
+      "Sınıfının devam durumunu izleyip gerektiğinde veliyle iletişim kurmak",
+      "Öğrenciye okul değiştirme cezası vermek",
+      "Şube öğretmenler kurulunun çalışmalarına katılmak",
+      "Öğrencileri rehberlik servisine yönlendirmek"
+     ],
+     "a": 2,
+     "e": "Sınıf rehber öğretmeni rehberlik etkinliklerini yürütür, devamı izler, veliyle iletişim kurar ve gerektiğinde öğrenciyi rehberlik servisine yönlendirir. Disiplin cezası vermek bireysel bir öğretmenin değil, yönetmelikte yetkilendirilmiş kurulun işidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi okulda nöbetçi öğretmenin görevleri arasında yer almaz?",
+     "o": [
+      "Teneffüslerde öğrencilerin güvenliğini gözetmek",
+      "Nöbet süresince okulun düzen ve temizliğini izlemek",
+      "Gelmeyen öğretmenlerin sınıflarıyla ilgili okul yönetimini bilgilendirmek",
+      "Öğrenciye disiplin cezası vermek",
+      "Nöbet sırasında yaşanan önemli olayları okul yönetimine bildirmek"
+     ],
+     "a": 3,
+     "e": "Nöbetçi öğretmen okulun düzenini, güvenliği ve temizliği izler, sorunları yönetime bildirir. Disiplin cezası vermek nöbetçi öğretmenin yetkisinde değildir; disiplin süreci savunma alınarak yetkili kurul ya da merci tarafından yürütülür.",
+     "l": 2
+    },
+    {
+     "q": "Ortaöğretimde öğrenci disiplin sürecine ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Öğrencinin savunması alınmadan disiplin cezası verilemez.",
+      "Kınama cezası sözlü olarak verilir ve kayda geçmez.",
+      "Disiplin cezaları yalnızca velinin onayıyla uygulanabilir.",
+      "Disiplin cezası verme yetkisi her öğretmene aittir.",
+      "Örgün eğitim dışına çıkarma cezası alan öğrenci hiçbir şekilde öğrenimine devam edemez."
+     ],
+     "a": 0,
+     "e": "Savunma hakkı disiplin hukukunun temel güvencesidir; ortaöğretimde de savunma alınmadan ceza verilemez. Cezalar yazılı ve kayıtlı yürütülür, veliye bildirilir ama onaya bağlı değildir. Örgün eğitim dışına çıkarılan öğrenci açık öğretim yoluyla öğrenimini sürdürebilir.",
+     "l": 2
+    },
+    {
+     "q": "Ortaöğretimde başarı puanından bağımsız olarak, davranış ve tutumlarıyla arkadaşlarına örnek olan öğrencilere verilebilen belge hangisidir?",
+     "o": [
+      "Teşekkür belgesi",
+      "Takdir belgesi",
+      "Sorumluluk belgesi",
+      "Öğrenim belgesi",
+      "Onur belgesi"
+     ],
+     "a": 4,
+     "e": "Onur belgesi, davranış ve tutumlarıyla örnek olan öğrencilere verilir. Teşekkür ve takdir belgeleri puan ortalamasına bağlıdır; öğrenim belgesi ise öğrencinin öğrenim durumunu gösteren resmî bir belgedir, ödül değildir.",
+     "l": 2
+    },
+    {
+     "q": "I. Ağırlıklı ortalaması 87 olan ve davranışları olumlu öğrenciye takdir belgesi verilir.\nII. Ağırlıklı ortalaması 70 olan ve davranışları olumlu öğrenciye teşekkür belgesi verilir.\nIII. Ağırlıklı ortalaması 66 olan öğrenciye teşekkür belgesi verilir.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "Yalnız II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Takdir 85 ve üzeri (I doğru), teşekkür 70–84,99 (II doğru; 70 alt sınır dahildir). 66 teşekkür aralığının altında kaldığından belge verilmez (III yanlış). Sınır değerlerin dahil olup olmadığına dikkat edin.",
+     "l": 2
+    },
+    {
+     "q": "Ortaöğretim kurumlarında bir ders yılı kaç dönemden oluşur ve dersin yılsonu puanı nasıl bulunur?",
+     "o": [
+      "Üç dönem; son dönem puanı",
+      "İki dönem; ikinci dönem puanı",
+      "Dört dönem; en yüksek dönem puanı",
+      "İki dönem; iki dönem puanının aritmetik ortalaması",
+      "Tek dönem; yazılı sınavların toplamı"
+     ],
+     "a": 3,
+     "e": "Ortaöğretimde ders yılı birinci ve ikinci dönem olmak üzere iki dönemdir. Dersin yılsonu puanı bu iki dönem puanının aritmetik ortalamasıdır. Yalnızca ikinci dönemi ya da en yüksek puanı esas almak yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "Ortaöğretimde \"sorumlu geçme\" ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Öğrenci başarısız olduğu dersleri sınıf tekrarı yaparak tamamlar.",
+      "Öğrenci başarısız derslerinden muaf tutulur ve bir daha sınava girmez.",
+      "Öğrenci yönetmelikteki koşulları sağlıyorsa başarısız derslerinden sorumlu olarak üst sınıfa geçer ve bu derslerden sorumluluk sınavına girer.",
+      "Sorumlu geçme yalnızca devamsızlık sınırını aşan öğrencilere uygulanır.",
+      "Sorumlu geçme bir disiplin cezasıdır."
+     ],
+     "a": 2,
+     "e": "Sorumlu geçmede öğrenci üst sınıfa geçer; başarısız olduğu derslerden sorumlu kalır ve bu dersler için sorumluluk sınavına girer. Devamsızlık sınırını aşan öğrenci sorumlu geçemez, başarısız sayılır. Sorumlu geçme ceza değil, sınıf geçme yöntemidir. Ders sayısı gibi koşullar yönetmelikte belirlenir ve değişebilir.",
+     "l": 3
+    },
+    {
+     "q": "Ortaöğretimde örgün eğitim dışına çıkarma cezası alan bir öğrenci öğrenimini hangi yolla sürdürebilir?",
+     "o": [
+      "Aynı okulda bir sonraki dönemde",
+      "Başka bir örgün liseye nakil yoluyla",
+      "Okul-aile birliğinin kararıyla aynı okulda",
+      "Hiçbir yolla sürdüremez.",
+      "Açık öğretim lisesi yoluyla"
+     ],
+     "a": 4,
+     "e": "Örgün eğitim dışına çıkarma, öğrencinin örgün ortaöğretim kurumlarıyla ilişiğinin kesilmesidir; başka bir örgün okula nakil bu cezanın sonucuyla bağdaşmaz. Ancak eğitim hakkı tamamen ortadan kalkmaz: Öğrenci açık öğretim lisesi gibi örgün dışı yollarla öğrenimini sürdürebilir. Okul değiştirme cezası ise başka bir örgün okulda devamı öngörür.",
+     "l": 3
+    },
+    {
+     "q": "Ortaöğretim Kurumları Yönetmeliği'ne göre okul değiştirme gibi ağır disiplin cezalarını görüşüp karara bağlamakla görevli okul düzeyindeki kurul hangisidir?",
+     "o": [
+      "Zümre öğretmenler kurulu",
+      "Okul-aile birliği yönetim kurulu",
+      "Okul öğrenci ödül ve disiplin kurulu",
+      "Okul zümre başkanları kurulu",
+      "Rehberlik hizmetleri yürütme komisyonu"
+     ],
+     "a": 2,
+     "e": "Ortaöğretimde ödül ve disiplin konuları yönetmelikte bu amaçla oluşturulan okul öğrenci ödül ve disiplin kurulunca görüşülür. Zümre ve zümre başkanları kurulu öğretimle, okul-aile birliği destek işleriyle, rehberlik komisyonu rehberlik planlamasıyla ilgilidir. Kurulun adı ve yetkileri yönetmelik değişiklikleriyle güncellenebilir.",
+     "l": 2
+    },
+    {
+     "q": "Ders yılı sonunda okulun genel başarı durumunun değerlendirildiği ve gelecek ders yılı için alınacak önlemlerin bütün öğretmenlerle birlikte görüşüldüğü kurul hangisidir?",
+     "o": [
+      "Şube öğretmenler kurulu",
+      "Öğretmenler kurulu",
+      "Zümre öğretmenler kurulu",
+      "Okul öğrenci ödül ve disiplin kurulu",
+      "Okul-aile birliği denetim kurulu"
+     ],
+     "a": 1,
+     "e": "Okulun bütününe ilişkin değerlendirme ve planlama, bütün öğretmenlerin katıldığı öğretmenler kurulunda yapılır. Öğretmenler kurulu genel olarak ders yılı başında, ikinci dönem başında ve ders yılı sonunda, gerektiğinde ise daha sık toplanır. Şube ve zümre kurulları daha dar kapsamlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Farklı zümrelerin çalışmalarını okul genelinde koordine etmek amacıyla zümre başkanlarının katılımıyla oluşturulan kurul hangisidir?",
+     "o": [
+      "Öğretmenler kurulu",
+      "Şube öğretmenler kurulu",
+      "Okul öğrenci ödül ve disiplin kurulu",
+      "Okul zümre başkanları kurulu",
+      "İlçe zümre başkanları kurulu"
+     ],
+     "a": 3,
+     "e": "Okuldaki zümre başkanlarından oluşan ve zümreler arası koordinasyonu sağlayan kurul okul zümre başkanları kuruludur; okul müdürü ya da görevlendireceği bir müdür yardımcısının başkanlığında toplanır. İlçe zümre başkanları kurulu ise okullar arası (ilçe düzeyinde) bir yapıdır.",
+     "l": 3
+    },
+    {
+     "q": "Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği'nin bir hükmünün 222 sayılı Kanun'a aykırı olduğu ileri sürülüyor. Normlar hiyerarşisi dikkate alındığında hangisi doğrudur?",
+     "o": [
+      "Kanun yönetmelikten üstündür; kanuna aykırı yönetmelik hükmü uygulanamaz ve yargı yoluyla iptal edilebilir.",
+      "Yönetmelik daha yeni olduğu için kanunun önüne geçer.",
+      "Yönetmelik ve kanun eşit düzeydedir; okul müdürü birini seçer.",
+      "Yönetmelik Bakanlıkça çıkarıldığı için yargı denetimine tabi değildir.",
+      "Aykırılık ancak Anayasa değişikliğiyle giderilebilir."
+     ],
+     "a": 0,
+     "e": "Normlar hiyerarşisinde Anayasa, kanun ve yönetmelik sıralaması vardır; yönetmelikler kanunlara dayanır ve onlara aykırı olamaz. Aykırı yönetmelik hükmü idari yargıda iptal edilebilir. \"Sonraki düzenleme önceki düzenlemeyi ortadan kaldırır\" ilkesi yalnızca aynı düzeydeki normlar arasında geçerlidir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "mev_devlet_memurlari",
+   "title": "657 Sayılı Devlet Memurları Kanunu ve Öğretmenlik Meslek Etiği",
+   "minutes": 8,
+   "summary": [
+    [
+     "Kanunun yeri",
+     "657 sayılı Devlet Memurları Kanunu (1965) memurların ödev, hak, yasak, izin ve disiplin rejimini düzenler; öğretmenler 657'ye tabi memurlardır ve m. 36'daki Eğitim ve Öğretim Hizmetleri Sınıfında yer alır. Kanun m. 4'te kamu hizmetlerinin memurlar, sözleşmeli personel, geçici personel ve işçiler eliyle yürütüleceğini belirtir."
+    ],
+    [
+     "Temel ödevler",
+     "Memur Anayasa'ya ve kanunlara sadakatle bağlıdır (m. 6); görevinde tarafsız davranır, siyasi ve ideolojik ayrım yapamaz ve siyasi partilere üye olamaz (m. 7). Görevini dikkat ve özenle yürütür, kendisine teslim edilen kamu malını korur. Görevi nedeniyle kişilere verdiği zarar için dava idare aleyhine açılır, idare kusurlu memura rücu edebilir."
+    ],
+    [
+     "Emre itaat (m. 11)",
+     "Memur amirinin emirlerini yerine getirir. Emri Anayasa, kanun veya diğer mevzuata aykırı görürse yerine getirmez ve aykırılığı amirine bildirir; amir emrinde yazılı olarak ısrar ederse emir yerine getirilir ve bu durumda emri yerine getiren sorumlu olmaz. Konusu suç oluşturan emir hiçbir surette yerine getirilmez; yerine getiren sorumluluktan kurtulamaz."
+    ],
+    [
+     "Yasaklar",
+     "Memurlar ticaret ve kazanç getirici faaliyette bulunamaz (m. 28), görevleriyle ilgili hediye alamaz ve menfaat sağlayamaz (m. 29), yetkili olmadıkça gizli bilgileri açıklayamaz. Toplu olarak göreve gelmemek ve kamu hizmetini aksatacak toplu eylemler de yasaktır. Kooperatif üyeliği ve yönetimde yer almadan şirket payı edinmek gibi istisnalar vardır."
+    ],
+    [
+     "Haklar",
+     "Memurlar kanunda belirtilen hâller dışında görevden çıkarılamama güvencesine, müracaat ve şikâyet hakkına, sendika kurma ve üye olma hakkına (4688 sayılı Kanun), çekilme hakkına, aylık ve sosyal haklara sahiptir. Şikâyetler amir sırasına uyularak ve bireysel olarak yapılır; toplu şikâyet yapılamaz."
+    ],
+    [
+     "Disiplin cezaları (m. 125)",
+     "Cezalar hafiften ağıra uyarma, kınama, aylıktan kesme (brüt aylığın 1/30–1/8'i), kademe ilerlemesinin durdurulması (1–3 yıl) ve Devlet memurluğundan çıkarmadır. Özürsüz 1–2 gün göreve gelmemek aylıktan kesme, kesintisiz 3–9 gün kademe durdurma, bir yılda toplam 20 gün memurluktan çıkarma gerektirir; kılık-kıyafet hükümlerine aykırılık uyarma gerektirir."
+    ],
+    [
+     "Disiplin usulü",
+     "Uyarma, kınama ve aylıktan kesme disiplin amirince; kademe ilerlemesinin durdurulması disiplin kurulu kararıyla; memurluktan çıkarma yüksek disiplin kurulu kararıyla verilir. Savunma alınmadan ceza verilemez. Fiil öğrenildikten sonra 1 ay (çıkarmada 6 ay) içinde soruşturma başlamazsa ve fiilin işlenmesinden itibaren 2 yıl içinde ceza verilmezse zamanaşımı işler; bütün cezalara karşı yargı yolu açıktır."
+    ],
+    [
+     "İzinler",
+     "Yıllık izin hizmeti 10 yıla kadar olanlar için 20, daha fazla olanlar için 30 gündür; öğretmenler yıllık izinlerini kural olarak tatillerde kullanmış sayılır. Doğum izni doğumdan önce ve sonra 8'er hafta, babalık izni 10 gün, evlenme ve yakın ölümünde izin 7 gündür; süt izni ilk 6 ay günde 3, ikinci 6 ay günde 1,5 saattir. Doğum sonrası 24 aya kadar aylıksız izin alınabilir."
+    ],
+    [
+     "Etik",
+     "5176 sayılı Kanun Kamu Görevlileri Etik Kurulu'nu kurmuş; etik davranış ilkeleri yönetmelikle belirlenmiştir: kamu hizmeti bilinci, dürüstlük ve tarafsızlık, çıkar çatışmasından kaçınma, hediye alma yasağı, kamu kaynaklarını yerinde kullanma, saydamlık, hesap verebilirlik. Öğretmenlik meslek etiği bunlara ek olarak öğrencinin üstün yararı, adalet, gizlilik ve mesleki gelişimi vurgular."
+    ]
+   ],
+   "mustKnow": [
+    "657 m. 4: memur, sözleşmeli personel, geçici personel, işçi.",
+    "m. 6 sadakat; m. 7 tarafsızlık ve Devlete bağlılık; m. 11 emre itaat.",
+    "Suç oluşturan emir hiçbir surette yerine getirilmez; getiren sorumlu olur.",
+    "m. 28 ticaret yasağı; m. 29 hediye alma ve menfaat sağlama yasağı.",
+    "Disiplin cezaları: uyarma → kınama → aylıktan kesme (1/30–1/8) → kademe durdurma (1–3 yıl) → memurluktan çıkarma.",
+    "Özürsüz devamsızlık: 1–2 gün aylıktan kesme; kesintisiz 3–9 gün kademe; yılda toplam 20 gün çıkarma.",
+    "Zamanaşımı: öğrenmeden itibaren 1 ay (çıkarmada 6 ay) içinde soruşturma; fiilden itibaren 2 yıl içinde ceza.",
+    "Yıllık izin: 10 yıla kadar 20 gün, üstü 30 gün; babalık izni 10 gün; evlenme 7 gün; doğum izni 8 + 8 hafta.",
+    "Bütün disiplin cezalarına karşı yargı yolu açıktır (Anayasa m. 129); savunma alınmadan ceza verilemez."
+   ],
+   "haps": [
+    {
+     "f": "Devamsızlığın disiplin karşılığı",
+     "b": "Özürsüz 1–2 gün: aylıktan kesme; kesintisiz 3–9 gün: kademe ilerlemesinin durdurulması; yılda toplam 20 gün: memurluktan çıkarma",
+     "hot": true
+    },
+    {
+     "f": "Emre itaat (m. 11) özeti",
+     "b": "Hukuka aykırı emir: yapma, bildir; amir yazılı ısrar ederse yap, sorumlu olmazsın. Suç oluşturan emir: asla yapma",
+     "hot": true
+    },
+    {
+     "f": "Disiplin cezasını kim verir?",
+     "b": "Uyarma, kınama, aylıktan kesme: disiplin amiri; kademe durdurma: disiplin kurulu; çıkarma: yüksek disiplin kurulu"
+    },
+    {
+     "f": "Zamanaşımı",
+     "b": "Öğrenmeden itibaren 1 ay (çıkarma 6 ay) içinde soruşturma; fiilden itibaren 2 yıl içinde ceza"
+    },
+    {
+     "f": "Mazeret izinleri",
+     "b": "Doğum 8+8 hafta (çoğulda doğum öncesine +2); babalık 10 gün; evlenme/ölüm 7 gün; amirin takdiriyle yılda 10 gün; süt izni 3 saat/1,5 saat"
+    },
+    {
+     "f": "Yıllık izin",
+     "b": "Hizmet 1–10 yıl (dahil): 20 gün; 10 yıldan fazla: 30 gün; öğretmenler tatilde kullanmış sayılır"
+    }
+   ],
+   "questions": [
+    {
+     "q": "657 sayılı Kanun'un 4. maddesine göre aşağıdakilerden hangisi kamu hizmetlerinin yürütülmesinde öngörülen istihdam şekillerinden biri değildir?",
+     "o": [
+      "Memurlar",
+      "Sözleşmeli personel",
+      "Gönüllü personel",
+      "Geçici personel",
+      "İşçiler"
+     ],
+     "a": 2,
+     "e": "657 m. 4 dört istihdam şekli sayar: memurlar, sözleşmeli personel, geçici personel ve işçiler. Gönüllü personel kanunda bir istihdam şekli olarak yer almaz.",
+     "l": 1
+    },
+    {
+     "q": "\"Devlet memurları, Türkiye Cumhuriyeti Anayasası'na ve kanunlarına sadakatle bağlı kalmak ve milletin hizmetinde bu kanunları sadakatle uygulamak zorundadır.\" ifadesi 657 sayılı Kanun'daki hangi ödevi anlatır?",
+     "o": [
+      "Tarafsızlık ve Devlete bağlılık",
+      "Sadakat",
+      "Emre itaat",
+      "Davranış ve iş birliği",
+      "Mal bildirimi"
+     ],
+     "a": 1,
+     "e": "Anayasa ve kanunlara sadakatle bağlılık 657 m. 6'daki sadakat ödevidir. Tarafsızlık (m. 7) siyasi ve ideolojik ayrım yasağını, emre itaat (m. 11) amirin emirlerine uyma ve sınırlarını düzenler.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmenin bir siyasi partiye üye olması 657 sayılı Kanun'daki hangi ödevle doğrudan bağdaşmaz?",
+     "o": [
+      "Sadakat",
+      "Kamu malını koruma",
+      "Mal bildirimi",
+      "Hediye alma yasağı",
+      "Tarafsızlık ve Devlete bağlılık"
+     ],
+     "a": 4,
+     "e": "657 m. 7, memurların siyasi partilere üye olamayacağını, görevlerini yerine getirirken siyasi ve ideolojik ayrım yapamayacağını düzenler; Anayasa m. 68 de aynı yasağı içerir. Siyasi partiye girmek Devlet memurluğundan çıkarma cezasını gerektiren fiiller arasındadır.",
+     "l": 2
+    },
+    {
+     "q": "Okul müdürü, öğretmen Ali Bey'e mevzuata aykırı olduğunu düşündüğü bir işlem için sözlü emir verir. Ali Bey aykırılığı müdüre bildirir; müdür emrinde yazılı olarak ısrar eder. Emrin konusu suç oluşturmamaktadır. 657 sayılı Kanun'a göre hangisi doğrudur?",
+     "o": [
+      "Ali Bey emri yerine getirir ve bu durumda emri yerine getirdiği için sorumlu olmaz.",
+      "Ali Bey emri hiçbir şekilde yerine getiremez.",
+      "Ali Bey emri yerine getirirse bütün sorumluluk kendisine aittir.",
+      "Ali Bey emri ancak il millî eğitim müdürü onaylarsa yerine getirebilir.",
+      "Ali Bey emri yerine getirmezse doğrudan memurluktan çıkarılır."
+     ],
+     "a": 0,
+     "e": "m. 11'e göre memur, mevzuata aykırı gördüğü emri yerine getirmez ve aykırılığı amirine bildirir. Amir emrinde ısrar eder ve emri yazılı olarak yenilerse emir yerine getirilir; bu durumda emri yerine getiren sorumlu olmaz, sorumluluk emri verene aittir. Tek istisna konusu suç oluşturan emirdir.",
+     "l": 2
+    },
+    {
+     "q": "657 sayılı Kanun'a göre konusu suç oluşturan bir emir hakkında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Amir yazılı olarak ısrar ederse yerine getirilir ve memur sorumlu olmaz.",
+      "Emir yalnızca sözlü verilmişse yerine getirilmez.",
+      "Emri yerine getiren memur, amirin emri olduğu için cezai sorumluluk taşımaz.",
+      "Amir yazılı olarak ısrar etse bile hiçbir surette yerine getirilmez; yerine getiren sorumluluktan kurtulamaz.",
+      "Emir disiplin amirinin onayıyla yerine getirilebilir."
+     ],
+     "a": 3,
+     "e": "Konusu suç oluşturan emir hiçbir surette yerine getirilmez; yerine getiren kişi \"amirimin emriydi\" diyerek sorumluluktan kurtulamaz (657 m. 11; Anayasa m. 137). Yazılı ısrarla yerine getirme kuralı yalnızca suç oluşturmayan hukuka aykırı emirler için geçerlidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmenin görevini yaparken kusuru nedeniyle bir öğrenci zarar görmüştür. Veli tazminat davası açmak istemektedir. Anayasa ve 657 sayılı Kanun'a göre hangisi doğrudur?",
+     "o": [
+      "Dava yalnızca öğretmene karşı açılır; idarenin sorumluluğu yoktur.",
+      "Dava okul-aile birliğine karşı açılır.",
+      "Memurlar görevleriyle ilgili hiçbir zarardan sorumlu tutulamaz.",
+      "Dava okul müdürüne karşı şahsen açılır.",
+      "Dava doğrudan öğretmene değil idareye karşı açılır; idare ödediği tazminat için kusurlu öğretmene rücu edebilir."
+     ],
+     "a": 4,
+     "e": "Kişilerin memurların görevleri nedeniyle uğradıkları zararlar için dava ilgili kurum aleyhine açılır; kurum, kusurlu memura rücu edebilir (Anayasa m. 129 ve 657 sayılı Kanun'daki hukuki sorumluluk hükmü). Bu düzen hem zarar göreni hem memuru korur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 657 sayılı Kanun'un 28. maddesindeki ticaret ve kazanç getirici faaliyet yasağına aykırıdır?",
+     "o": [
+      "Öğretmenin bir yapı kooperatifine üye olması",
+      "Öğretmenin yönetimde görev almadan bir anonim şirketten hisse alması",
+      "Öğretmenin yazdığı kitaptan telif geliri elde etmesi",
+      "Öğretmenin kendi adına bir mağaza açıp tacir olarak işletmesi",
+      "Öğretmenin mirasla kalan evini kiraya vermesi"
+     ],
+     "a": 3,
+     "e": "Memurlar ticaret ve kazanç getirici faaliyette bulunamaz, ticari işletme işletemez ve tacir sayılacak işler yapamaz. Kooperatif üyeliği, yönetimde yer almadan şirket payı edinmek, fikir ve sanat eserinden gelir elde etmek ve mal varlığını kiraya vermek bu yasağın kapsamı dışında kalan durumlardır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen, karne döneminde bir veliden değerli bir altın bilezik hediye olarak kabul etmiştir. Bu davranış öncelikle 657 sayılı Kanun'daki hangi yasağa aykırıdır?",
+     "o": [
+      "Hediye alma ve menfaat sağlama yasağı",
+      "Ticaret yasağı",
+      "Basına bilgi verme yasağı",
+      "Toplu hareket yasağı",
+      "Gizli bilgileri açıklama yasağı"
+     ],
+     "a": 0,
+     "e": "657 m. 29, memurların görevleri sırasında veya görevleri nedeniyle doğrudan ya da aracı eliyle hediye istemelerini, kabul etmelerini ve menfaat sağlamalarını yasaklar. Etik davranış ilkelerinde de hediye alma yasağı ayrıca düzenlenmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Bir rehber öğretmenin, bir öğrencinin aile sorunlarını içeren görüşme kayıtlarını izinsiz olarak sosyal medyada paylaşması 657 sayılı Kanun açısından öncelikle hangi yasakla ilgilidir?",
+     "o": [
+      "Ticaret yasağı",
+      "Hediye alma yasağı",
+      "Gizli bilgileri açıklama yasağı",
+      "Siyasi parti üyeliği yasağı",
+      "Toplu müracaat yasağı"
+     ],
+     "a": 2,
+     "e": "Memurlar, yetkili olmadıkça görevleriyle ilgili gizli bilgileri açıklayamaz (657 sayılı Kanun'daki gizli bilgileri açıklama yasağı). Rehberlik kayıtları öğrencinin özel hayatına ilişkin bilgiler içerdiğinden kişisel verilerin korunması mevzuatı ve meslek etiğindeki gizlilik ilkesi de ihlal edilmiş olur.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmene verilebilecek ve 657 sayılı Kanun'da sayılan disiplin cezaları hafiften ağıra doğru nasıl sıralanır?",
+     "o": [
+      "Kınama – uyarma – aylıktan kesme – kademe ilerlemesinin durdurulması – Devlet memurluğundan çıkarma",
+      "Uyarma – kınama – aylıktan kesme – kademe ilerlemesinin durdurulması – Devlet memurluğundan çıkarma",
+      "Uyarma – aylıktan kesme – kınama – kademe ilerlemesinin durdurulması – Devlet memurluğundan çıkarma",
+      "Uyarma – kınama – kademe ilerlemesinin durdurulması – aylıktan kesme – Devlet memurluğundan çıkarma",
+      "Kınama – okuldan uzaklaştırma – aylıktan kesme – okul değiştirme – Devlet memurluğundan çıkarma"
+     ],
+     "a": 1,
+     "e": "657 m. 125'teki sıra uyarma, kınama, aylıktan kesme, kademe ilerlemesinin durdurulması ve Devlet memurluğundan çıkarmadır. Uzaklaştırma ve okul değiştirme öğrenci disiplin cezalarıdır.",
+     "l": 1
+    },
+    {
+     "q": "657 sayılı Kanun'a göre aylıktan kesme cezası nasıl tanımlanır?",
+     "o": [
+      "Memurun brüt aylığından 1/30–1/8 arasında kesinti yapılmasıdır.",
+      "Memurun net aylığının yarısının kesilmesidir.",
+      "Memurun bir yıl süreyle aylık alamamasıdır.",
+      "Memurun kademesinde 1–3 yıl ilerleyememesidir.",
+      "Memurun yan ödemelerinin tamamen kesilmesidir."
+     ],
+     "a": 0,
+     "e": "Aylıktan kesme, memurun brüt aylığından 1/30–1/8 arasında kesinti yapılmasıdır. Kademede 1–3 yıl ilerleyememe kademe ilerlemesinin durdurulması cezasının tanımıdır.",
+     "l": 2
+    },
+    {
+     "q": "Kademe ilerlemesinin durdurulması cezasında memurun kademesindeki ilerleme fiilin ağırlığına göre ne kadar süreyle durdurulur?",
+     "o": [
+      "1–6 ay",
+      "3–5 yıl",
+      "5–10 yıl",
+      "Süresiz",
+      "1–3 yıl"
+     ],
+     "a": 4,
+     "e": "Kademe ilerlemesinin durdurulması, fiilin ağırlık derecesine göre memurun bulunduğu kademede ilerlemesinin 1–3 yıl durdurulmasıdır. Süresiz bir yaptırım ancak memurluktan çıkarmada söz konusudur.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen bir yıl içinde özürsüz olarak ocak ayında 4 gün, mart ayında 6 gün, mayıs ayında 5 gün ve ekim ayında 5 gün göreve gelmemiştir. Bu devamsızlıkların toplamı 657 sayılı Kanun'a göre hangi cezayı gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Aylıktan kesme",
+      "Devlet memurluğundan çıkarma",
+      "Kademe ilerlemesinin durdurulması"
+     ],
+     "a": 3,
+     "e": "Toplam: 4 + 6 + 5 + 5 = 20 gün. Özürsüz olarak bir yılda toplam 20 gün göreve gelmemek Devlet memurluğundan çıkarma cezasını gerektirir. Ayrı ayrı bakıldığında her bir kesintisiz 3–9 günlük dönem kademe ilerlemesinin durdurulmasını gerektirse de yıllık toplam 20 güne ulaştığında en ağır ceza söz konusu olur.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen özürsüz olarak kesintisiz 5 gün göreve gelmemiştir. Bu fiil 657 sayılı Kanun'a göre hangi disiplin cezasını gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Kademe ilerlemesinin durdurulması",
+      "Aylıktan kesme",
+      "Devlet memurluğundan çıkarma"
+     ],
+     "a": 2,
+     "e": "Özürsüz kesintisiz 3–9 gün göreve gelmemek kademe ilerlemesinin durdurulmasını gerektirir. 1–2 gün aylıktan kesme, bir yılda toplam 20 gün memurluktan çıkarma cezasını gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "657 sayılı Kanun'a göre belirlenen kılık ve kıyafet hükümlerine aykırı davranan bir memura verilecek disiplin cezası hangisidir?",
+     "o": [
+      "Kınama",
+      "Uyarma",
+      "Aylıktan kesme",
+      "Kademe ilerlemesinin durdurulması",
+      "Devlet memurluğundan çıkarma"
+     ],
+     "a": 1,
+     "e": "Belirlenen kılık ve kıyafet hükümlerine aykırı davranmak 657 m. 125'te uyarma cezasını gerektiren fiiller arasında sayılmıştır. Uyarma, memura görevinde ve davranışlarında daha dikkatli olması gerektiğinin yazıyla bildirilmesidir.",
+     "l": 1
+    },
+    {
+     "q": "657 sayılı Kanun'a göre disiplin cezaları ile bunları vermeye yetkili merciler arasındaki eşleştirmelerden hangisi doğrudur?",
+     "o": [
+      "Kademe ilerlemesinin durdurulması – disiplin kurulu kararı",
+      "Uyarma – yüksek disiplin kurulu kararı",
+      "Devlet memurluğundan çıkarma – disiplin amiri",
+      "Aylıktan kesme – yüksek disiplin kurulu kararı",
+      "Kınama – Cumhurbaşkanı onayı"
+     ],
+     "a": 0,
+     "e": "Uyarma, kınama ve aylıktan kesme disiplin amirlerince; kademe ilerlemesinin durdurulması disiplin kurulu kararıyla; Devlet memurluğundan çıkarma yüksek disiplin kurulu kararıyla verilir. Cezanın ağırlığı arttıkça yetkili merci kurullara geçer.",
+     "l": 3
+    },
+    {
+     "q": "Kınama cezasını gerektiren bir fiil, disiplin amiri tarafından 10 Mart'ta öğrenilmiştir. 657 sayılı Kanun'daki zamanaşımı hükmüne göre disiplin soruşturmasına en geç hangi tarihe kadar başlanmalıdır?",
+     "o": [
+      "10 Mart",
+      "10 Nisan",
+      "17 Mart",
+      "10 Eylül",
+      "10 Mart (iki yıl sonra)"
+     ],
+     "a": 1,
+     "e": "Uyarma, kınama, aylıktan kesme ve kademe ilerlemesinin durdurulması cezalarında disiplin soruşturmasına fiilin öğrenildiği tarihten itibaren 1 ay içinde başlanmalıdır: 10 Mart + 1 ay = 10 Nisan. 6 aylık süre yalnızca memurluktan çıkarma cezası içindir; 2 yıllık süre ise fiilin işlendiği tarihten itibaren ceza verilmesi için öngörülen üst sınırdır.",
+     "l": 3
+    },
+    {
+     "q": "Disiplin soruşturmasında memurun savunma hakkı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Uyarma cezası için savunma alınmasına gerek yoktur.",
+      "Savunma süresi en fazla 1 gündür.",
+      "Savunma yalnızca memurluktan çıkarma cezasında alınır.",
+      "Savunması alınmadan memura disiplin cezası verilemez; savunma için verilen süre 7 günden az olamaz.",
+      "Savunma hakkı yalnızca sendika üyesi memurlara tanınır."
+     ],
+     "a": 3,
+     "e": "Anayasa m. 129'a göre memura savunma hakkı tanınmadıkça disiplin cezası verilemez; 657 sayılı Kanun da savunma için verilecek sürenin 7 günden az olamayacağını öngörür. Bu kural bütün disiplin cezaları ve bütün memurlar için geçerlidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmene disiplin amirince uyarma cezası verilmiştir. Bu cezaya karşı yargı yolu ile ilgili hangisi doğrudur?",
+     "o": [
+      "Uyarma ve kınama cezaları yargı denetimi dışındadır.",
+      "Yalnızca memurluktan çıkarma cezasına karşı dava açılabilir.",
+      "Bütün disiplin kararları gibi uyarma cezasına karşı da yargı yolu açıktır.",
+      "Disiplin cezalarına karşı yalnızca sendikaya başvurulabilir.",
+      "Uyarma cezası sicile işlenmediği için dava konusu yapılamaz."
+     ],
+     "a": 2,
+     "e": "Anayasa m. 129'a göre disiplin kararları yargı denetimi dışında bırakılamaz; 2010 Anayasa değişikliğiyle uyarma ve kınama cezalarına ilişkin istisna kaldırılmıştır. Bu nedenle bütün disiplin cezalarına karşı idari yargı yolu açıktır.",
+     "l": 2
+    },
+    {
+     "q": "Memurluktaki hizmet süresi 12 yıl olan bir memurun 657 sayılı Kanun'a göre bir yıldaki yıllık izin süresi kaç gündür?",
+     "o": [
+      "20 gün",
+      "15 gün",
+      "25 gün",
+      "40 gün",
+      "30 gün"
+     ],
+     "a": 4,
+     "e": "Hizmet süresi 1 yıldan 10 yıla kadar (10 yıl dahil) olanlara 20 gün, 10 yıldan fazla olanlara 30 gün yıllık izin verilir. 12 yıl > 10 yıl olduğundan 30 gün. Öğretmenler ise yıllık izinlerini kural olarak yaz ve yarıyıl tatillerinde kullanmış sayılır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmenlerin yıllık izni ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Öğretmenler kural olarak yıllık izinlerini yaz ve yarıyıl tatillerinde kullanmış sayılır.",
+      "Öğretmenler ders yılı içinde her yıl 30 gün ek yıllık izin kullanır.",
+      "Öğretmenlerin hiçbir izin hakkı yoktur.",
+      "Öğretmenler yıllık izinlerini yalnızca ekim ayında kullanabilir.",
+      "Öğretmenlerin yıllık izni hizmet süresine bakılmaksızın 10 gündür."
+     ],
+     "a": 0,
+     "e": "Eğitim ve öğretim hizmetleri sınıfındaki öğretmenler, okulların tatil dönemlerinde görevden ayrı kaldıklarından yıllık izinlerini bu tatillerde kullanmış sayılır. Mazeret, hastalık, doğum ve aylıksız izin gibi diğer izin hakları ise öğretmenler için de geçerlidir.",
+     "l": 3
+    },
+    {
+     "q": "Eşi doğum yapan erkek memura 657 sayılı Kanun'a göre kaç gün mazeret (babalık) izni verilir?",
+     "o": [
+      "3 gün",
+      "10 gün",
+      "5 gün",
+      "7 gün",
+      "15 gün"
+     ],
+     "a": 1,
+     "e": "657 sayılı Kanun'a göre memura eşinin doğum yapması hâlinde 10 gün mazeret izni verilir. 7 gün kendisinin veya çocuğunun evlenmesi ya da yakınlarının ölümü hâlindeki izindir.",
+     "l": 1
+    },
+    {
+     "q": "Tekil gebeliği olan ve doğum öncesi izin süresinin tamamını kullanan bir kadın öğretmenin, 657 sayılı Kanun'a göre doğum öncesi ve sonrası analık izninin toplam süresi kaç haftadır?",
+     "o": [
+      "8 hafta",
+      "12 hafta",
+      "16 hafta",
+      "18 hafta",
+      "24 hafta"
+     ],
+     "a": 2,
+     "e": "Analık izni doğumdan önce 8, doğumdan sonra 8 hafta olmak üzere toplam 16 haftadır. Çoğul gebelikte doğum öncesi süreye 2 hafta eklenir (18 hafta çeldiricisi buradan gelir). Doğum öncesinde çalışmaya devam edilen süreler, mevzuattaki koşullarla doğum sonrasına eklenebilir.",
+     "l": 2
+    },
+    {
+     "q": "Analık izni bittikten sonra göreve dönen bir öğretmene 657 sayılı Kanun'a göre ilk altı ayda günde 3 saat süt izni verilir. Haftada 5 gün çalıştığı varsayılırsa bu öğretmen ilk altı ay içindeki bir haftada toplam kaç saat süt izni kullanabilir?",
+     "o": [
+      "7,5 saat",
+      "3 saat",
+      "10 saat",
+      "15 saat",
+      "21 saat"
+     ],
+     "a": 3,
+     "e": "İlk altı ayda süt izni günde 3 saattir: 3 × 5 = 15 saat. İkinci altı ayda günlük süre 1,5 saate iner (1,5 × 5 = 7,5 saat çeldiricisi buradan gelir). 21 saat, haftanın 7 gününü hesaba katan hatalı sonuçtur.",
+     "l": 3
+    },
+    {
+     "q": "Memurun kendisinin evlenmesi hâlinde isteği üzerine verilen mazeret izni kaç gündür?",
+     "o": [
+      "3 gün",
+      "5 gün",
+      "10 gün",
+      "15 gün",
+      "7 gün"
+     ],
+     "a": 4,
+     "e": "657 sayılı Kanun'a göre memura kendisinin veya çocuğunun evlenmesi ya da eşinin, çocuğunun, kendisinin veya eşinin anne, baba ve kardeşinin ölümü hâlinde 7 gün mazeret izni verilir. 10 gün babalık izni ve amirin takdirine bağlı yıllık mazeret izni süresidir.",
+     "l": 2
+    },
+    {
+     "q": "657 sayılı Kanun'a göre memura, kanunda ayrıca sayılan özel mazeret hâlleri dışında amirin takdiriyle bir yıl içinde toplam en fazla kaç gün mazeret izni verilebilir?",
+     "o": [
+      "5 gün",
+      "7 gün",
+      "20 gün",
+      "10 gün",
+      "30 gün"
+     ],
+     "a": 3,
+     "e": "Kanunda sayılan özel mazeret izinlerinin dışında, mazeretine binaen memura amirinin takdiriyle bir yıl içinde toplam 10 gün mazeret izni verilebilir. 20 ve 30 gün yıllık izin süreleridir.",
+     "l": 2
+    },
+    {
+     "q": "Doğum yapan bir memur, doğum sonrası analık izninin bitiminden itibaren çocuğunun bakımı için 657 sayılı Kanun'a göre en fazla ne kadar süreyle aylıksız izin kullanabilir?",
+     "o": [
+      "6 ay",
+      "12 ay",
+      "36 ay",
+      "48 ay",
+      "24 ay"
+     ],
+     "a": 4,
+     "e": "Doğum yapan memura veya eşi doğum yapan memura, isteği üzerine 24 aya kadar aylıksız izin verilebilir. Bu hak öğretmenler için de geçerlidir; aylıksız izinde geçen süre kural olarak kademe ilerlemesi ve emeklilik hesabında farklı değerlendirilir.",
+     "l": 2
+    },
+    {
+     "q": "Kamu Görevlileri Etik Kurulu'nu kuran ve kamu görevlilerinin etik davranış ilkelerinin belirlenmesine dayanak oluşturan kanun hangisidir?",
+     "o": [
+      "657 sayılı Kanun",
+      "5176 sayılı Kanun",
+      "1739 sayılı Kanun",
+      "4688 sayılı Kanun",
+      "3628 sayılı Kanun"
+     ],
+     "a": 1,
+     "e": "Kamu Görevlileri Etik Kurulu 5176 sayılı Kanun'la kurulmuş; etik davranış ilkeleri bu kanuna dayanan yönetmelikle belirlenmiştir. 4688 sendikal hakları, 3628 mal bildirimi ve yolsuzlukla mücadeleyi, 657 memur statüsünü düzenler.",
+     "l": 2
+    },
+    {
+     "q": "Bir matematik öğretmeni, kendi okulunda ders verdiği öğrencilere okul dışında ücretli özel ders vermekte ve sınav sorularını bu öğrencilerle önceden çalışmaktadır. Bu davranış öncelikle hangi etik ilkenin ihlalidir?",
+     "o": [
+      "Çıkar çatışmasından kaçınma",
+      "Saydamlık ve katılımcılık",
+      "Savurganlıktan kaçınma",
+      "Yöneticilerin hesap verme sorumluluğu",
+      "Bilgi verme"
+     ],
+     "a": 0,
+     "e": "Öğretmenin kendi öğrencisinden kişisel gelir elde etmesi, kamusal görevini (adil ölçme ve değerlendirme) kişisel çıkarıyla çatıştırır; bu çıkar çatışmasıdır. Sınav sorularının önceden çalışılması ayrıca adalet ve tarafsızlık ilkesini ihlal eder ve 657'deki kazanç getirici faaliyet ile ilgili sınırlamalarla da çatışır.",
+     "l": 3
+    },
+    {
+     "q": "MEB'in 2017'de yayımladığı Öğretmenlik Mesleği Genel Yeterlikleri hangi üç yeterlik alanından oluşur?",
+     "o": [
+      "Alan bilgisi; yönetim; sendikal faaliyet",
+      "Sınıf yönetimi; ölçme; rehberlik",
+      "Mesleki bilgi; mesleki beceri; tutum ve değerler",
+      "Kişisel gelişim; aile ilişkileri; okul geliştirme",
+      "Bilgi; teknoloji; yabancı dil"
+     ],
+     "a": 2,
+     "e": "Öğretmenlik Mesleği Genel Yeterlikleri mesleki bilgi, mesleki beceri ve tutum ve değerler alanlarından oluşur. Tutum ve değerler alanı millî, manevi ve evrensel değerler, öğrenciye yaklaşım, iletişim ve iş birliği ile kişisel ve mesleki gelişim gibi boyutları kapsar ve meslek etiğiyle doğrudan ilişkilidir.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

@@ -19,6 +19,8 @@ Türkçe ile Rusça arasındaki temel fark burada belirginleşir. Türkçe, yan 
 
 Rusçada yan cümle **istisnasız virgülle** ana cümleden ayrılır; bu, İngilizceden farklı olarak *что* ve *который* öncesinde de geçerlidir: *Я думаю, что он прав. Это книга, которую я купил.* Yan cümle ana cümlenin ortasına girmişse iki yanına virgül konur: *Дом, в котором я живу, очень старый.* Sıralama bağlaçlarından *а, но, зато, однако* öncesinde de virgül bulunur; *и* ve *или* ise iki **tam cümleyi** bağlıyorsa virgül alır, iki sözcüğü bağlıyorsa almaz: *Я купил хлеб и молоко* ama *Пошёл дождь, и мы вернулись домой.* Virgül, sınavda cümlenin hangi noktada bölündüğünü gösterdiği için okuma ve çeviri sorularında önemli bir ipucudur.
 
+**Sınav ipucu:** Rusçada yan cümle her zaman virgülle ayrılır; uzun bir cümlede virgülleri ve bağlaçları işaretleyerek ana cümleyi yan cümlelerden ayırın, ardından her parçanın yüklemini ayrı ayrı çevirin.
+
 ## 2. Sıralama Bağlaçları: и, а, но, или ve Diğerleri
 
 Sıralama bağlaçları, dilbilgisel olarak eşit öğeleri ya da cümleleri birleştirir. Bunlardan en çok karıştırılan üçü *и, а, но*'dur; çünkü Türkçede ikisi çoğu zaman "ve" ya da "ama" ile, biri ise bazen hiç çevrilmeden karşılanır.
@@ -59,6 +61,8 @@ Sıralama bağlaçları, dilbilgisel olarak eşit öğeleri ya da cümleleri bir
 
 *ни … ни* yapısında olumsuzluk iki kez görünür: hem *ни*'lerde hem de fiilde (*не* ya da *нет*): *Я не видел ни брата, ни сестры.* Rusçada **çifte olumsuzluk** olumsuzluğu güçlendirir, iptal etmez: *Никто ничего не знает.* (Kimse hiçbir şey bilmiyor.)
 
+**Sınav ipucu:** *а* "ise, oysa" (karşılaştırma), *но* "ama" (beklentiye aykırılık) bildirir; iki farklı özne ya da nitelik karşılaştırılıyorsa *а*, ilk cümleden doğan beklenti bozuluyorsa *но* seçin.
+
 ## 3. Bildirme ve Amaç: что ile чтобы
 
 Rusça bileşik cümlelerin en sık sınanan çifti *что* ve *чтобы*'dur. Yazılışları birbirine çok yakın olsa da işlevleri tamamen farklıdır.
@@ -88,6 +92,8 @@ Amaç anlamı daha resmî üslupta *для того чтобы* ya da *с тем
 :::dikkat Sık yapılan hata: что ve чтобы
 "-mesini istiyorum / -mesi gerekiyor / -mesini rica etti" yapılarında Türk öğrenciler Türkçedeki "-mesini" ekinin "-diğini" ile benzerliğine aldanıp *что* seçer. Ölçüt şudur: Yan cümledeki eylem **gerçekleşmiş ya da gerçek sayılan bir bilgi** ise *что*; **henüz gerçekleşmemiş, istenen, amaçlanan** bir eylem ise *чтобы*. *чтобы*'dan sonra gelecek zaman (*придёт*) asla kullanılmaz; fiil ya mastardır ya da geçmiş zaman biçimindedir: *чтобы ты пришёл*, *чтобы прийти*.
 :::
+
+**Sınav ipucu:** *что* bildirme, *чтобы* istek ve amaç bildirir; *сказать, попросить, хотеть* fiillerinden sonra yan cümlede geçmiş zaman biçimi varsa ve anlam "-mesini" ise *чтобы* gerekir.
 
 ## 4. Dolaylı Soru, ли ve Zaman Uyumu
 
@@ -142,6 +148,8 @@ E) потому что
 *посоветовать* (tavsiye etmek) bir istek ve yönlendirme bildirir; ana cümlenin öznesi *врач*, yan cümlenin öznesi *он* (baba) olduğundan özneler farklıdır. Bu durumda **чтобы + geçmiş zaman** gerekir; boşluktan sonra gelen *работал, отдыхал* geçmiş biçimler de bunu doğrular. A şıkkı (*что*) bilgi aktarırdı ("daha az çalıştığını tavsiye etti" anlamsızdır); C (*ли*) dolaylı evet/hayır sorusu kurar ve sorgulanan sözcükten sonra gelmesi gerekir; D (*если*) şart, E (*потому что*) neden bildirir ve anlamı bozar. Cümle: "Doktor babama daha az çalışmasını ve daha çok dinlenmesini tavsiye etti." **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Rusçada dolaylı anlatımda zaman uyumu yoktur: aktarılan cümle konuşanın kullandığı zamanı korur. *ли* ise "-ip -mediğini" anlamında, sorgulanan sözcüğün hemen ardından gelir.
+
 ## 5. Neden ve Sonuç Bağlaçları
 
 Neden–sonuç ilişkisi sınavda çok sık ölçülür; çünkü Türkçede "-dığı için" ile "bu yüzden" yönleri birbirinin tersidir ve şıklarda her iki yön de yer alır.
@@ -176,6 +184,21 @@ Bağlaçların yanında, aynı anlamı **isimle** veren edatlar da sınavda sık
 
 *благодаря* ile *из-за* arasındaki seçim **değerlendirmeye** dayanır: sonuç olumluysa *благодаря*, olumsuzsa *из-за*. *Благодаря интернету люди могут учиться дома* (İnternet sayesinde insanlar evde öğrenebiliyor), ama *Из-за пробок я опоздал* (Trafik sıkışıklığı yüzünden geç kaldım).
 
+:::ornek Örnek 2 — Diyalog tamamlama (neden bildiren edat)
+— Почему вчера отменили экскурсию?
+— Её отменили ---- плохой погоды.
+
+A) из-за
+B) благодаря
+C) потому что
+D) поэтому
+E) несмотря на
+---
+Boşluktan sonra bir **isim öbeği** (*плохой погоды*) gelir ve ilgi hâlindedir; olumsuz bir nedeni isimle bildiren edat **из-за** (+ ilgi hâli) "yüzünden"dir: "Gezi kötü hava yüzünden iptal edildi." B (*благодаря* "sayesinde") olumlu bir neden bildirir ve yönelme hâli ister (*благодаря хорошей погоде*). C (*потому что*) ve D (*поэтому*) bağlaçtır; ardından isim değil, çekimli fiilli bir cümle gelir. E (*несмотря на* "-e rağmen") anlamca zıtlık bildirir ve belirtme hâli ister. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Neden bildiren sözcüklerde ardından gelen yapıya bakın: cümle geliyorsa *потому что, так как, поскольку*; isim geliyorsa *из-за* (+ ilgi, olumsuz), *благодаря* (+ yönelme, olumlu), *от* (+ ilgi, duygu ve fiziksel tepki). *поэтому* ise sonucu bildirir ve neden cümlesinden sonra gelir.
+
 ## 6. Zıtlık ve Taviz Bağlaçları
 
 | Bağlaç | Anlam | Örnek ve çeviri |
@@ -190,7 +213,7 @@ Bağlaçların yanında, aynı anlamı **isimle** veren edatlar da sınavda sık
 
 *хотя* yan cümleyi açar; ana cümlede ayrıca *но* kullanılabilir (*Хотя он устал, но продолжал работать*) — bu yapı konuşma dilinde ve edebî metinlerde görülür, ancak sade üslupta *но* çoğunlukla düşer. *несмотря на* tek başına bir edattır ve isimle (belirtme hâli) kullanılır; ardından bir yan cümle gelecekse *несмотря на то что* biçimi zorunludur: *несмотря на дождь* ama *несмотря на то что шёл дождь*.
 
-:::ornek Örnek 2 — Anlam ilişkisi (zıtlık mı neden mi?)
+:::ornek Örnek 3 — Anlam ilişkisi (zıtlık mı neden mi?)
 ---- у него было мало опыта, его взяли на эту работу.
 
 A) Так как
@@ -201,6 +224,8 @@ E) Потому что
 ---
 Birinci cümlede olumsuz bir durum (deneyiminin az olması), ikinci cümlede ise bu durumdan beklenmeyecek bir sonuç (işe alınması) vardır. Beklentiye aykırılık **taviz** bildirir: *хотя*. A ve E nedeni bildirir; "deneyimi az olduğu için işe alındı" mantıksızdır, ayrıca *потому что* cümle başında kullanılmaz. B (*поэтому*) sonuç cümlesini açar ve yan cümlenin başında yer alamaz. C (*чтобы*) amaç bildirir ve mastar ya da geçmiş zaman ister; anlam da uymaz. Cümle: "Deneyimi az olmasına rağmen onu bu işe aldılar." **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** *хотя* ve *несмотря на то что* "-e rağmen" taviz bildirir, *потому что* neden bildirir; çeviri şıklarında bu ikisinin yer değiştirmesi en sık kullanılan çeldiricidir.
 
 ## 7. Şart, Zaman ve Karşılaştırma Bağlaçları
 
@@ -242,7 +267,7 @@ Yalnızca birinci cümleye *бы* koyup ikinci cümlede gelecek zaman kullanmak 
 - **как будто / будто / словно / точно**: "sanki": *Он смотрел на меня, как будто не узнал.* (Sanki tanımamış gibi bana bakıyordu.)
 - **так …, что …** ve **такой …, что …**: "öyle … ki": *Он так устал, что сразу уснул.* (O kadar yorulmuştu ki hemen uyudu.)
 
-:::ornek Örnek 3 — Çeviri (Türkçe → Rusça, şart)
+:::ornek Örnek 4 — Çeviri (Türkçe → Rusça, şart)
 "Bu kitabı daha önce okumuş olsaydım, sınavda zorlanmazdım."
 
 A) Если я прочитаю эту книгу раньше, мне не будет трудно на экзамене.
@@ -253,6 +278,8 @@ E) Если бы я прочитал эту книгу раньше, мне не
 ---
 Türkçe cümle **gerçekleşmemiş bir geçmiş varsayımı** anlatır ("okumuş olsaydım" — ama okumadım). Rusçada bu anlam *если бы* + geçmiş biçim ve sonuç cümlesinde de *бы* ile verilir: C. A şıkkı gelecekteki olası bir şartı anlatır ("okursam zorlanmayacağım"). B taviz cümlesidir ("okuduğum hâlde zorlandım"). D gerçekleşmiş bir neden–sonuç anlatır ("okudum, bu yüzden zorlanmadım"). E'de birinci yarım gerçek dışı, ikinci yarım gelecek zamanlıdır; iki şart türü karıştırılmıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** *если* gerçek şart, *если бы* + geçmiş zaman (ana cümlede de *бы*) gerçek dışı şart bildirir; gerçek dışı şartta iki cümlede de *бы* bulunmalıdır, birinde gelecek zaman kullanan şık yanlıştır.
 
 ## 8. İlgi Zamiri который: Çekim ve Kullanım
 
@@ -308,7 +335,7 @@ Aynı anlam ilgi-aitlik zamiri **чей** (чья, чьё, чьи) ile de verile
 Sınavın en klasik tuzağı, *который*'un hâlini **ana cümledeki ismin hâlinden** almaktır. *Я говорил с девушкой, которую ты знаешь* cümlesinde *девушкой* araç hâlindedir (ana cümle: *говорить с кем*), ama *который* belirtme hâlindedir (*ты знаешь кого?*). Ana cümle sadece cinsiyeti ve sayıyı verir; hâli **daima yan cümlenin fiili ve edatı** belirler. Bir diğer tuzak da canlılıktır: eril ve çoğul canlı isimlerde belirtme hâli ilgi hâliyle aynıdır: *человек, которого я знаю; люди, которых я видел*.
 :::
 
-:::ornek Örnek 4 — Boşluk doldurma (который + edat)
+:::ornek Örnek 5 — Boşluk doldurma (который + edat)
 Компания, ---- работает мой отец, открыла новый филиал в Казани.
 
 A) которая
@@ -319,6 +346,8 @@ E) которой
 ---
 Bağlı olunan isim *компания* dişil tekildir. Yan cümleyi bağımsız kurarsak: *мой отец работает в компании* (babam şirkette çalışıyor) — yer bildirdiği için *в* + bulunma hâli gerekir. Dişil bulunma hâli *которой*'dur ve edat başa gelir: *в которой*. A yalın hâldir (yan cümlede özne *отец* olduğundan *который* özne olamaz). C belirtme hâlidir; *работать* nesne almaz. D "ile, birlikte" anlamı verir ("birlikte çalıştığı şirket") ve cümlenin anlamına uymaz. E edatsızdır; *работать* yalnızca araç hâlini edatsız alır ve o da "… olarak çalışmak" anlamındadır, bir şirkete uygulanamaz. Cümle: "Babamın çalıştığı şirket Kazan'da yeni bir şube açtı." **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** *который* cinsiyet ve sayısını önceki isimden, hâlini ise yan cümledeki görevinden alır; edat varsa edat *который*'den önce gelir (*дом, в котором…*). Aitlik bildirirken *которого/которой* ismin arkasına yerleşir (*студент, брат которого…*).
 
 ## 9. Sıfat-fiil ve Zarf-fiil: Çeviride Tanıma
 
@@ -343,6 +372,22 @@ Eşdeğer yapılar:
 
 Bitmemiş görünüşlü zarf-fiil (*читая*) ana eylemle **eş zamanlı** bir eylemi ("-erek, -ken"), bitmiş görünüşlü zarf-fiil (*прочитав*) ana eylemden **önce tamamlanan** bir eylemi ("-ıp, -dıktan sonra, -ınca") bildirir. Zarf-fiilin öznesi daima ana cümlenin öznesiyle aynıdır.
 
+:::ornek Örnek 6 — Anlamca en yakın cümle (sıfat-fiil)
+«Студенты, сдавшие экзамен, могут идти домой.»
+
+Bu cümleye anlamca en yakın cümle hangisidir?
+
+A) Студенты, которые сдают экзамен, могут идти домой.
+B) Студенты, которые не сдали экзамен, могут идти домой.
+C) Студенты сдали экзамен и пошли домой.
+D) Студенты, которые будут сдавать экзамен, могут идти домой.
+E) Студенты, которые сдали экзамен, могут идти домой.
+---
+*сдавшие* tamamlanmış *сдать* fiilinden türemiş **geçmiş zaman etken sıfat-fiil**dir ve *который* + geçmiş zaman ile açılabilir: *которые сдали* "sınavı vermiş (geçmiş) olan". Cümle: "Sınavı geçen öğrenciler eve gidebilir." E bu dönüşümdür. A şimdiki zamanı ve tamamlanmamış görünüşü kullanır: *сдавать экзамен* "sınava girmek" demektir, *сдать* ise "sınavı geçmek, vermek". B olumsuzluk ekler. C, sıfat-fiili ana yükleme dönüştürüp izin bildiren *могут*'u yok eder. D zamanı geleceğe taşır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Sıfat-fiil ya da zarf-fiil içeren bir cümleyi çevirirken önce onu *который* ya da bir bağlaçla (*когда, после того как, потому что*) açın; böylece zamanı ve görünüşü kaybetmeden Türkçeye "-en, -dığı, -ınca" ile aktarırsınız.
+
 ## 10. Metin Bağlayıcıları ve Söylem Sözcükleri
 
 Okuma ve paragraf sorularında cümleler arasındaki mantıksal ilişkiyi kuran sözcükler belirleyicidir. Bunları işlevlerine göre gruplamak ezberi kolaylaştırır.
@@ -361,7 +406,7 @@ Okuma ve paragraf sorularında cümleler arasındaki mantıksal ilişkiyi kuran 
 
 *Таким образом* ve *итак* paragraf sonunda **özet ve sonuç** cümlesini açar; *наоборот* ise önceki cümledeki beklentinin **tam tersini** getirir: *Он не обиделся, наоборот, обрадовался.* (Gücenmedi, tam tersine sevindi.) *В конце концов* "en sonunda, nihayetinde" demektir; "sonuç olarak" anlamındaki *в результате* ile karıştırılmamalıdır.
 
-:::ornek Örnek 5 — Paragraf tamamlama (bağlayıcı)
+:::ornek Örnek 7 — Paragraf tamamlama (bağlayıcı)
 Многие думают, что изучать русский язык очень трудно. ----, при регулярных занятиях уже через год можно свободно читать простые тексты.
 
 A) Поэтому
@@ -372,6 +417,22 @@ E) Например
 ---
 Birinci cümle yaygın bir kanıyı ("Rusça öğrenmek çok zordur") aktarır; ikinci cümle bu kanıyı **çürüten** bir bilgi verir ("düzenli çalışmayla bir yıl içinde basit metinler rahatça okunabilir"). İki cümle arasında **karşıtlık** vardır: *Однако* (ancak). A ve B sonuç bildirir; zorluk iddiasından "kolayca okunabilir" sonucu çıkmaz. D (*Во-первых*) bir sıralama başlatır ama önceki cümleyi destekleyen gerekçeler sayılmaz. E (*Например*) örnek verir; ikinci cümle zorluğun örneği değil, tersidir. Cümle: "Birçok kişi Rusça öğrenmenin çok zor olduğunu düşünür. Ancak düzenli çalışmayla daha bir yıl içinde basit metinler rahatça okunabilir." **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 8 — Anlam akışını bozan cümle
+(I) В последние годы онлайн-обучение становится всё популярнее. (II) Во-первых, студенты могут заниматься в любое удобное время. (III) Во-вторых, такие курсы обычно стоят дешевле, чем обычные. (IV) Однако не всем легко учиться без живого общения с преподавателем. (V) Летом многие студенты любят отдыхать на море.
+
+Numaralanmış cümlelerden hangisi parçanın anlam akışını bozmaktadır?
+
+A) I
+B) II
+C) III
+D) IV
+E) V
+---
+Parçanın konusu **çevrim içi eğitim**dir: (I) konuyu açar, (II) *Во-первых* "birincisi" ve (III) *Во-вторых* "ikincisi" ile iki üstünlüğünü sayar, (IV) *Однако* "ancak" ile bir sakıncasını belirtir. (V) ise öğrencilerin yazın denizde dinlenmesinden söz eder; "öğrenci" sözcüğünü paylaşsa da çevrim içi eğitimle ilgisi yoktur. Bu tür sorularda ortak bir sözcük taşıyan ama konuyu değiştiren cümle aranmalıdır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** *во-первых, во-вторых, кроме того, однако, таким образом, например* gibi metin bağlayıcıları paragrafın iskeletini gösterir; paragraf tamamlama ve anlam akışını bozan cümle sorularında önce bu sözcükleri işaretleyin.
 
 ## 11. Kelime Bilgisi: Temel Gruplar ve Türetme
 
@@ -441,6 +502,22 @@ Fiil önekleri de anlamı sistematik biçimde değiştirir: *при-* varış (*
 *благодаря* ve *из-за* edatlarının farkı yalnızca hâl değildir (biri yönelme, öteki ilgi hâli ister); **anlam tonu** da zıttır. Çeviri sorularında "sayesinde" geçen bir Türkçe cümlenin karşılığı olarak *из-за* içeren şık, dilbilgisi doğru olsa bile yanlıştır. Ayrıca *благодаря* teşekkür fiili *благодарить*'tan türemiştir; bu bağlantıyı hatırlamak olumlu anlamı akılda tutmayı kolaylaştırır.
 :::
 
+:::ornek Örnek 9 — Zıt anlam
+«Этот вопрос оказался очень **сложным**, и никто не смог на него ответить.»
+
+Cümledeki *сложный* sıfatının zıt anlamlısı hangisidir?
+
+A) простой
+B) трудный
+C) сложенный
+D) серьёзный
+E) длинный
+---
+*сложный* "karmaşık, zor" anlamındadır; zıt anlamlısı **простой** "basit, kolay"dır: *Этот вопрос оказался очень простым* — "Bu soru çok basit çıktı." B (*трудный* "zor") eş anlamlıdır ve zıt anlam sorusunda en sık konan çeldiricidir. C (*сложенный*) aynı kökten gelen ama "katlanmış, toplanmış" anlamındaki bir sıfat-fiildir; biçim benzerliği nedeniyle karıştırılır. D (*серьёзный* "ciddi") ve E (*длинный* "uzun") anlamca ilgisizdir. Cümle: "Bu soru çok zor çıktı ve kimse ona cevap veremedi." **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Zıt ve eş anlam sorularında şıklardaki eş anlamlıyı ve aynı kökten türemiş benzer biçimli kelimeyi (*сложный/сложенный, представить/предоставить*) önce eleyin; ardından kelimenin cümledeki anlamına göre zıttını bulun.
+
 ## 12. Çeviri Stratejisi: Yapı Eşleştirme
 
 Türkçe yan cümle yapıları ile Rusça bağlaçlar arasındaki eşleşmeyi tablo hâlinde bilmek, çeviri sorularının en güçlü silahıdır.
@@ -471,7 +548,7 @@ Türkçe yan cümle yapıları ile Rusça bağlaçlar arasındaki eşleşmeyi ta
 3. **Zaman ve kip** uyumunu inceleyin: gerçek şart mı, gerçek dışı mı; olumlu mu olumsuz mu?
 4. Son olarak **anahtar kelimeleri** (özel terimler, sayılar, olumsuzluk sözcükleri *не, нет, ни, никогда*) tek tek doğrulayın. Çeldirici şıklar genellikle tek bir öğeyi (olumsuzluk, zaman, neden–sonuç yönü) bozar.
 
-:::ornek Örnek 6 — Çeviri (Rusça → Türkçe)
+:::ornek Örnek 10 — Çeviri (Rusça → Türkçe)
 «Несмотря на то что исследование заняло несколько лет, учёные, которые в нём участвовали, не смогли найти ответ на главный вопрос.»
 
 A) Araştırma birkaç yıl sürdüğü için, katılan bilim insanları temel soruya cevap bulabildi.
@@ -483,7 +560,7 @@ E) Araştırma birkaç yıl sürmesine rağmen, bilim insanları temel soruyu so
 Cümlenin iskeleti: *Несмотря на то что* (rağmen) + *исследование заняло несколько лет* (araştırma birkaç yıl sürdü); ana cümle *учёные … не смогли найти ответ на главный вопрос* (bilim insanları temel soruya cevap bulamadı); *которые в нём участвовали* ilgi cümlesi "ona katılan" anlamındadır. C şıkkı tüm öğeleri doğru aktarır. A taviz yerine neden kurmuş ve olumsuzluğu kaldırmıştır. B "vazgeçti" diyerek *не смогли* ("başaramadı, yapamadı") anlamını değiştirmiştir; taviz ilişkisi de kaybolmuştur. D olayların sırasını ve ilişkisini tamamen bozar. E *найти ответ* (cevap bulmak) yerine "soruyu sormak" demiştir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — İlgi zamiri ve aitlik
+:::ornek Örnek 11 — İlgi zamiri ve aitlik
 Мы познакомились с художником, ---- картины выставлены в Третьяковской галерее.
 
 A) который
@@ -495,7 +572,7 @@ E) которого
 Yan cümlede *картины* (tablolar) özne, ressam ise tabloların **sahibidir**: "tabloları Tretyakov Galerisi'nde sergilenen ressam". Aitlik, *чей* ile kurulursa zamir **sahip olunan nesneye** uyar: *картины* çoğul olduğundan *чьи*. Aynı anlam *картины которого* biçiminde de kurulabilirdi; fakat *которого* isimden önce gelemez, bu yüzden E boşluğa uymaz. A ve B, ana cümledeki *художником* (araç hâli) biçimine bakılarak kurulmuş çeldiricilerdir; yan cümlede ressam ne özne ne de araç hâlinde bir tamlayıcıdır. D tekil eril biçimdir ve *картины* ile uyuşmaz. Cümle: "Tabloları Tretyakov Galerisi'nde sergilenen ressamla tanıştık." **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 8 — Zaman bağlacı
+:::ornek Örnek 12 — Zaman bağlacı
 Не выключайте компьютер, ---- программа не закончит обновление.
 
 A) когда
@@ -506,6 +583,8 @@ E) если
 ---
 Anlam "Program güncellemeyi bitirene kadar bilgisayarı kapatmayın" olmalıdır. "-ene kadar" anlamı **пока не** ile verilir; boşluktan sonra *не* zaten bulunduğundan doğru seçim *пока*'dır. *пока не* yapısındaki *не* olumsuzluk anlamı taşımaz. A ile cümle "program güncellemeyi bitirmediğinde kapatmayın" gibi belirsiz bir anlama kayar; C ve D "bitirdikten sonra / bitirir bitirmez kapatmayın" diyerek mantığı tersine çevirir; E ("bitirmezse kapatmayın") şart bildirir ve süreç sınırını anlatmaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Çeviri sorusunda Rusça cümlenin bağlacını Türkçedeki karşılık gelen ekle eşleştirin (*хотя* "-mesine rağmen", *чтобы* "-mek için", *когда* "-ınca"); bağlacı yanlış çeviren şık, diğer kelimeler doğru olsa bile yanlıştır.
 
 ## 13. Özet Tablo: Bağlaçlar ve Bağlayıcı Sözcükler
 
@@ -534,6 +613,8 @@ Anlam "Program güncellemeyi bitirene kadar bilgisayarı kapatmayın" olmalıdı
 - **благодаря (+ yönelme) sayesinde, из-за (+ ilgi) yüzünden.**
 :::
 
+**Sınav ipucu:** Tabloyu "bağlaç – işlev – Türkçe karşılık" üçlüsü olarak tekrar edin ve her bağlaç için bir örnek cümle kurun; sınavda bağlaçlar hem boşluk doldurma hem çeviri sorularında sınanır.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS ve YÖKDİL Rusça sınavlarında bu konu, dilbilgisi sorularının yanı sıra cümle tamamlama, çeviri ve paragraf sorularının da temelini oluşturur.
@@ -551,6 +632,8 @@ YDS ve YÖKDİL Rusça sınavlarında bu konu, dilbilgisi sorularının yanı s�
 - *который*'un 24 biçimlik tablosunu bir kez elle doldurun; ardından her hâl için bir örnek cümle yazın.
 - Okuduğunuz Rusça metinlerde her virgülün neden orada olduğunu sorgulayın: bir yan cümlenin mi, sıralı bir cümlenin mi, bir sıfat-fiil öbeğinin mi sınırı?
 - Kelimeleri tematik gruplar ve zıt anlamlı çiftler hâlinde, her birini bir örnek cümleyle kaydedin.
+
+**Sınav ipucu:** Bağlaç boşluğu bulunan sorularda önce iki cümle arasındaki ilişkiyi Türkçe olarak adlandırın (neden, sonuç, zıtlık, amaç, zaman), ardından yalnız bu ilişkiyi kuran bağlaçları değerlendirin; dilbilgisel uyum (ardından isim mi cümle mi geldiği) son elemeyi yapar.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin YDS ve YÖKDİL Rusça sınavlarında ölçtüğü dilbilgisi, kelime ve çeviri becerileri ile Rusçanın standart (normatif) dilbilgisi esas alınarak özgün olarak hazırlanmıştır. Bağlaç sınıflandırması ve noktalama kuralları Rus dilbilgisi geleneğinde genel kabul gören sıralı/bileşik cümle ayrımına dayanır; bazı kullanımlarda (ör. *чей*'in ilgi zamiri olarak kullanımı, *хотя … но* yapısı) üslup değerlendirmeleri kaynaklara göre farklılık gösterebilir. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

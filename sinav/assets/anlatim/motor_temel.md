@@ -15,6 +15,8 @@ Sürücü adaylarına araç tekniği öğretilmesinin amacı onları usta yapmak
 
 **Motor**, yakıtın kimyasal enerjisini ısı enerjisine, ısı enerjisini de **mekanik enerjiye (harekete)** dönüştüren makinedir. Otomobillerde kullanılan motorlar, yakıtın silindir içinde yakıldığı **içten yanmalı** motorlardır. Günümüzde elektrikli ve hibrit araçlar da yaygınlaşmaktadır; ancak sürücü kursu ve sınav içeriği ağırlıklı olarak içten yanmalı motorlar üzerine kuruludur.
 
+**Sınav ipucu:** Sınavda araç tekniği soruları ustalık değil, sürücünün arızayı fark edip güvenli davranmasını ölçer; "ne yapmalı?" sorularında güvenliği önceleyen seçeneği arayın. Motorun enerji dönüşümü (kimyasal → ısı → mekanik) tanım sorusu olarak gelir.
+
 ## 2. Motorun Ana Parçaları
 
 | Parça | Görevi |
@@ -33,6 +35,8 @@ Sürücü adaylarına araç tekniği öğretilmesinin amacı onları usta yapmak
 | Karter | Motorun altındaki yağ haznesi |
 
 **Triger kayışı** özellikle önemlidir: Bu kayış, krank milinin hareketini kam miline iletir ve supapların pistonla uyumlu çalışmasını sağlar. Kayış koparsa **motor durur**; birçok motorda supaplar pistona çarparak **ağır hasar** görebilir. Bu nedenle üreticinin belirlediği kilometre veya süre dolduğunda kayış değiştirilmelidir.
+
+**Sınav ipucu:** Parça–görev eşleştirmesinde hareket dönüşümüne dikkat edin: biyel kolu pistonun hareketini iletir, krank mili doğrusal hareketi dairesele çevirir, kam mili supapları yönetir, triger kayışı krank ile kam milini senkronize eder.
 
 ## 3. Dört Zamanlı Motorun Çalışması
 
@@ -69,6 +73,8 @@ E) Yağlama
 Emme zamanında da piston aşağı iner ama bu hareketi krank milinin dönüşü sağlar, güç üretilmez (A). Sıkıştırma (B) ve egzoz (D) zamanlarında piston yukarı çıkar. Yağlama (E) bir zaman değil, bir sistemdir. Gücü üreten, yanan gazların pistonu ittiği **ateşleme (iş)** zamanıdır. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Dört zamanı E-S-A-E sırasıyla ve her zamanda supapların durumu ile birlikte öğrenin. Dizelde emme zamanında yalnızca hava alınır ve ateşleme kendiliğinden olur; kızdırma bujisi kıvılcım üretmez.
+
 ## 4. Yakıt Sistemi
 
 Yakıt sistemi, yakıtı depodan alıp temizleyerek doğru miktarda ve doğru zamanda silindirlere ulaştırır. Başlıca elemanları: **yakıt deposu, yakıt pompası, yakıt filtresi, enjektörler** ve bunları yöneten **elektronik kontrol ünitesi**dir. Eski benzinli araçlarda karışımı karbüratör hazırlardı; günümüzde yerini elektronik enjeksiyon sistemlerine bırakmıştır.
@@ -76,9 +82,13 @@ Yakıt sistemi, yakıtı depodan alıp temizleyerek doğru miktarda ve doğru za
 - **Yakıt filtresi:** Yakıttaki kir, pas ve tortuyu tutarak enjektörlerin tıkanmasını önler.
 - **Hava filtresi:** Motora giren havadaki toz ve kiri tutar. Tıkanırsa motor yeterli hava alamaz; **güç düşer, yakıt tüketimi artar**, egzoz dumanı koyulaşabilir.
 
+**Sınav ipucu:** Yakıt sisteminde filtreleri ayırın: yakıt filtresi yakıttaki kiri, hava filtresi motora giren havadaki tozu tutar. Tıkalı hava filtresi güç düşüşü, fazla tüketim ve koyu (siyah) duman olarak sorulur.
+
 ## 5. Ateşleme Sistemi (Benzinli Motorlar)
 
 Ateşleme sistemi, sıkıştırma zamanının sonunda bujide kıvılcım oluşturur. Akünün düşük gerilimini **ateşleme bobini** bujinin kıvılcım çakabileceği **yüksek gerilime** dönüştürür; elektronik sistem bu gerilimi doğru silindire, doğru zamanda gönderir; **buji** de kıvılcımı oluşturur. Bujilerin ömrü dolduğunda motor tekler, ilk çalıştırma zorlaşır ve yakıt tüketimi artar.
+
+**Sınav ipucu:** Ateşleme sisteminde ateşleme bobininin görevi akünün düşük gerilimini bujinin ihtiyaç duyduğu yüksek gerilime dönüştürmektir; ateşleme sistemi yalnızca benzinli motorlarda bulunur.
 
 ## 6. Yağlama Sistemi
 
@@ -101,6 +111,22 @@ Yağ seviyesi, araç **düz bir zeminde** iken ve motor **durdurulduktan bir sü
 ### Yağ basınç ikaz lambası
 
 Yağ basıncı lambası (genellikle kırmızı **yağdanlık** simgesi), kontak açıldığında yanar ve motor çalıştıktan kısa süre sonra **sönmelidir.** Seyir hâlinde yanarsa motorda **yağ basıncı yetersiz** demektir: Yağ azalmış, pompa arızalanmış ya da bir sızıntı vardır. Yağsız çalışan motor çok kısa sürede ağır hasar görür. Sürücü aracı **güvenli bir yerde hemen durdurmalı, motoru stop etmeli** ve yağ seviyesini kontrol etmelidir; sorun giderilmeden yola devam edilmez.
+
+:::ornek Örnek 2 — Vaka/senaryo (yağ basınç lambası)
+Şehirlerarası yolda giden bir sürücü, gösterge panelinde kırmızı **yağdanlık** simgeli lambanın yandığını ve sönmediğini fark ediyor. Motor sıcaklık göstergesi normal, araçta başka bir belirti yok.
+
+Bu durumda sürücünün yapması gereken en doğru davranış aşağıdakilerden hangisidir?
+
+A) Aracı güvenli bir yerde durdurup motoru kapatmak, düz zeminde bir süre bekledikten sonra yağ seviyesini kontrol etmek; sorun giderilemiyorsa aracı çalıştırmadan yardım istemek
+B) Hararet göstergesi normal olduğu için yolculuğa aynı hızla devam etmek
+C) Lambayı söndürmek için motoru yüksek devirde çalıştırmak
+D) Motor çalışırken radyatör kapağını açıp soğutma suyunu kontrol etmek
+E) Bir sonraki periyodik bakıma kadar lambayı dikkate almamak
+---
+Yağ basınç lambası kontak açıldığında yanıp motor çalışınca sönmelidir; **seyir hâlinde yanması yağ basıncının yetersiz olduğunu** gösterir. Yağsız çalışan motorda parçalar kısa sürede aşınır ve motor ciddi hasar görebilir. Kırmızı lamba acil müdahale gerektirdiğinden araç güvenli yerde durdurulup motor kapatılır; yağ seviyesi düz zeminde ve yağın kartere inmesi beklendikten sonra kontrol edilir. B ve E kırmızı lambanın anlamını yok sayar; C, yağsız motoru daha da zorlar; D ise yağ sistemiyle ilgisiz olduğu gibi tehlikelidir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Motor yağının görevleri (sürtünmeyi azaltma, soğutmaya yardım, sızdırmazlık, temizleme, korozyonu önleme) ve görevi olmayanlar (yakıtı ateşleme, donmayı önleme) olumsuz kök sorusu olarak gelir. Seyir hâlinde yanan kırmızı yağdanlık lambası "hemen dur" demektir.
 
 ## 7. Soğutma Sistemi
 
@@ -129,6 +155,8 @@ Hararet göstergesi yükselir ya da hararet lambası yanarsa araç güvenli bir 
 Hararet yapan motorda "hemen soğuk su dökerek soğutmak" ya da "kapağı açıp bakmak" yanlıştır. Kapağı açmak **basınçlı buhar yanığına**, sıcak motora soğuk su dökmek ise ani ısı farkı nedeniyle silindir kapağında çatlamaya yol açabilir. Doğru sıra: **Dur – motorun soğumasını bekle – sonra kontrol et.** Aynı şekilde termostatın görevi "motoru soğutmak" değil, **motorun çabuk ısınmasını sağlamak ve sıcaklığı düzenlemektir.**
 :::
 
+**Sınav ipucu:** Soğutma parçalarını görevleriyle eşleştirin; termostat motorun çabuk ısınmasını sağlar, soğutmaz. Hararet yapan motorda kapak açılmaz ve sıcak motora soğuk su dökülmez.
+
 ## 8. Elektrik ve Şarj Sistemi
 
 ### Akü
@@ -152,6 +180,22 @@ Hararet yapan motorda "hemen soğuk su dökerek soğutmak" ya da "kapağı açı
 
 **Marş motoru**, aküden aldığı elektrikle volanı döndürerek motora **ilk hareketi** verir. Motor çalıştıktan sonra marşta beklenmez; uzun süreli marş, aküyü boşaltır ve marş motorunu ısıtır. Motor çalışmıyorsa marş kısa aralıklarla denenir.
 
+:::ornek Örnek 3 — İşlem sırası (akü sökme ve takma)
+Bir sürücü, aracının aküsünü değiştirmek istemektedir. Bunun için eski aküyü sökecek, yeni aküyü takacaktır.
+
+Güvenli bir değişim için kutup başlarıyla ilgili işlem sırası aşağıdakilerden hangisinde doğru verilmiştir?
+
+A) Sökme: önce artı, sonra eksi – Takma: önce artı, sonra eksi
+B) Sökme: önce artı, sonra eksi – Takma: önce eksi, sonra artı
+C) Sökme: önce eksi, sonra artı – Takma: önce eksi, sonra artı
+D) Sökme ve takmada sıra önemli değildir.
+E) Sökme: önce eksi, sonra artı – Takma: önce artı, sonra eksi
+---
+Eksi kutup araç gövdesine bağlıdır. Sökerken **önce eksi** çıkarılırsa devre gövdeden ayrılır; sonra artı kutupta çalışırken anahtarın gövdeye değmesi kısa devre ve kıvılcım oluşturmaz. Takarken de aynı mantıkla **önce artı**, en son eksi bağlanır. Böylece işlem süresince artı kutupta çalışılırken gövde bağlantısı kurulmamış olur. A ve B sökmeye artıdan başlayarak kısa devre riski yaratır; C takmada eksiyi önce bağlar; D ise kıvılcım ve hidrojen gazı tehlikesini göz ardı eder. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Akü sökmede önce eksi, takmada önce artı kuralı ve takviye kablosu bağlama sırası (önce artılar, sonra eksi gövdeye) sık sorulur. Seyir hâlinde yanan şarj lambası alternatör veya kayış arızasını gösterir.
+
 ## 9. Güç Aktarma Organları
 
 Motorun ürettiği dönme hareketi tekerleklere doğrudan verilemez; hızın ve gücün yol koşullarına göre ayarlanması, dönerken tekerleklerin farklı hızlarda dönebilmesi gerekir. Bu işi **güç aktarma organları** üstlenir:
@@ -164,7 +208,7 @@ Motorun ürettiği dönme hareketi tekerleklere doğrudan verilemez; hızın ve 
 
 Otomatik vitesli araçlarda debriyaj pedalı yoktur; vites değişimlerini şanzıman kendisi yapar. Konumlar genellikle **P** (park), **R** (geri), **N** (boş), **D** (sürüş) harfleriyle gösterilir.
 
-:::ornek Örnek 2 — Parça-görev eşleştirme
+:::ornek Örnek 4 — Parça-görev eşleştirme
 Bir aracın virajı dönerken dış taraftaki tekerleğinin iç taraftaki tekerleğe göre daha hızlı dönebilmesini sağlayan parça hangisidir?
 
 A) Debriyaj
@@ -175,6 +219,8 @@ E) Amortisör
 ---
 Virajda dış tekerlek daha uzun bir yay çizer; tekerleklerin farklı hızlarda dönebilmesini **diferansiyel** sağlar. Debriyaj (A) motor ile vites kutusu arasındaki bağlantıyı kurar/keser; kardan mili (B) hareketi diferansiyele taşır; volan (D) motorun düzgün dönmesini sağlar; amortisör (E) süspansiyon elemanıdır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Güç aktarma organlarını hareketin yolu üzerinden sıralayın: motor → debriyaj → vites kutusu → (arkadan itişte kardan mili) → diferansiyel → akslar → tekerlek. Diferansiyelin virajdaki görevi en sık sorulan bilgidir.
 
 ## 10. Fren Sistemi
 
@@ -191,7 +237,7 @@ Otomobillerde **hidrolik** fren sistemi kullanılır: Fren pedalına basıldığ
 
 **ESP (elektronik denge programı)**, aracın savrulmaya başladığını algıladığında tekerlekleri ayrı ayrı frenleyerek ve gerektiğinde motor gücünü azaltarak aracı sürücünün yönlendirdiği doğrultuda tutmaya çalışır. **Çekiş kontrol sistemi** ise kalkışta ve hızlanmada tekerleklerin patinaj yapmasını önler. Bu sistemler sürücüye yardımcıdır; fizik kurallarını ortadan kaldırmaz ve hızın koşullara uydurulması zorunluluğunu değiştirmez.
 
-:::ornek Örnek 3 — ABS
+:::ornek Örnek 5 — ABS
 ABS donanımlı bir otomobille ilerleyen sürücü, yola aniden çıkan bir engel nedeniyle acil fren yapmak zorunda kalıyor.
 
 Sürücünün yapması gereken aşağıdakilerden hangisidir?
@@ -204,6 +250,8 @@ E) Vitesi boşa alıp frene hiç basmamak
 ---
 ABS, tekerleklerin kilitlenmesini kendisi önler; sürücünün pompalaması (A) sistemin çalışmasını engeller ve fren mesafesini uzatır. Pedaldaki titreşim normaldir, pedal bırakılmamalıdır (D). El freni (C) arka tekerlekleri kilitleyip savrulmaya yol açabilir. ABS sayesinde fren sırasında direksiyon hâkimiyeti korunduğu için engelden kaçınma manevrası yapılabilir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** ABS'li araçta ani frenlemede pedala sürekli ve kuvvetlice basılır, pompalama yapılmaz; ABS fren mesafesini her durumda kısaltmaz, direksiyon hâkimiyetini korur. Uzun inişlerde motor freni kullanılır.
 
 ## 11. Direksiyon ve Süspansiyon Sistemleri
 
@@ -218,6 +266,8 @@ ABS, tekerleklerin kilitlenmesini kendisi önler; sürücünün pompalaması (A)
 | Belirli bir hızda direksiyonda **titreme** | Tekerlek **balans** ayarının bozuk olması |
 | Düz yolda aracın sürekli **bir tarafa çekmesi** ve lastiklerin düzensiz aşınması | **Rot (ön düzen)** ayarının bozuk olması |
 | Virajda ve fren sırasında yalpalama, aşırı sallantı | Amortisörlerin zayıflaması |
+
+**Sınav ipucu:** Belirti–neden eşleştirmesi: belirli hızda direksiyon titremesi balans, aracın bir tarafa çekmesi rot ayarı, virajda ve frende yalpalama amortisör sorunudur.
 
 ## 12. Lastikler
 
@@ -239,7 +289,7 @@ Lastikler, aracın yolla temas eden tek parçasıdır; frenleme, yönlendirme ve
 
 Düşük lastik basıncı ayrıca **yakıt tüketimini artırır**, lastiği ısıtır ve yol tutuşunu bozar.
 
-:::ornek Örnek 4 — Lastik yorumu
+:::ornek Örnek 6 — Lastik yorumu
 Bir sürücü, aracının ön lastiklerinin yalnızca **iki kenarından (omuzlarından)** belirgin şekilde aşındığını, ortasının ise daha az aşındığını fark etmiştir.
 
 Bu durumun en olası nedeni aşağıdakilerden hangisidir?
@@ -253,6 +303,8 @@ E) Fren hidroliğinin eksik olması
 Basıncı düşük lastik ortasından içe doğru çöker; yükü **kenarları** taşır ve kenarlar hızla aşınır. Basınç fazla olduğunda ise lastik ortadan şişer ve **orta kısım** aşınır (A). Diğer seçeneklerin bu aşınma biçimiyle doğrudan ilgisi yoktur. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Lastik aşınmasında kural: iki kenar düşük basınç, orta yüksek basınç, tek kenar rot ayarı, dalgalı aşınma balans veya amortisördür. Lastik basıncı lastikler soğukken ölçülür; aynı dingilde aynı tip ve ebat lastik kullanılır.
+
 ## 13. Gösterge Paneli ve İkaz Lambaları
 
 Gösterge paneli, sürücünün araçla "konuştuğu" yerdir. İkaz lambalarında **renk kodu** önemli bir ipucudur:
@@ -264,6 +316,8 @@ Gösterge paneli, sürücünün araçla "konuştuğu" yerdir. İkaz lambalarınd
 | Yeşil / mavi | Bilgi; bir sistemin çalıştığını gösterir (ör. farlar, sinyal; mavi uzun far) |
 
 Sınavda sık sorulan lambalar: **yağ basıncı** (kırmızı yağdanlık – hemen dur), **hararet** (termometre ve dalgalar – dur, soğumasını bekle), **şarj** (akü simgesi – alternatör/kayış arızası), **fren sistemi** (daire içinde ünlem – el freni çekili olabilir ya da hidrolik eksik), **ABS** (sarı "ABS" yazısı – ABS devre dışı olabilir, normal fren çalışır), **motor arıza** (sarı motor silueti – motor yönetim sisteminde sorun), **hava yastığı**, **emniyet kemeri uyarısı.**
+
+**Sınav ipucu:** İkaz lambalarında önce rengi okuyun: kırmızı acil durma, sarı/turuncu en kısa sürede kontrol, yeşil/mavi bilgi. Mavi lamba uzun farı gösterir; arıza değildir.
 
 ## 14. Egzoz Dumanı ve Çevre
 
@@ -283,7 +337,7 @@ Soğuk havada ilk çalıştırmada kısa süre görülen ince beyaz buhar, egzoz
 
 **Katalitik konvertör**, egzoz hattında bulunan ve egzoz gazındaki zararlı maddeleri (karbonmonoksit, yanmamış hidrokarbonlar, azot oksitler) **daha az zararlı gazlara dönüştüren** parçadır. Dizel araçlarda ayrıca **partikül filtresi** isi tutar. Bu parçaların sökülmesi veya devre dışı bırakılması hem yasal yaptırım gerektirir hem hava kirliliğini artırır.
 
-:::ornek Örnek 5 — Arıza teşhisi
+:::ornek Örnek 7 — Arıza teşhisi
 Bir aracın egzozundan, motor tam olarak ısındıktan sonra da sürekli **yoğun beyaz duman** çıkmakta ve radyatördeki soğutma suyu sık sık eksilmektedir.
 
 Bu belirtilerin en olası nedeni aşağıdakilerden hangisidir?
@@ -297,6 +351,8 @@ E) Akünün zayıflaması
 Sürekli yoğun beyaz duman ile birlikte soğutma suyunun eksilmesi, **suyun yanma odasına karıştığını** gösterir; bunun en yaygın nedeni **silindir kapak contasının** yanmasıdır. Yağ yakma (A) mavi duman, hava filtresi tıkanması (B) siyah duman verir. D ve E'nin egzoz rengiyle ilgisi yoktur. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Duman rengi eşleştirmesi: mavi yağ yakma, siyah fazla yakıt (zengin karışım), sürekli yoğun beyaz soğutma suyunun yanma odasına karışması (çoğunlukla kapak contası). Soğuk havada kısa süreli ince beyaz buhar normaldir; bu ayrıma dikkat edin.
+
 ## 15. Günlük Kontroller, Bakım ve Güvenlik Donanımı
 
 Sürücü, özellikle uzun yolculuk öncesinde şu kontrolleri yapmalıdır:
@@ -308,7 +364,7 @@ Sürücü, özellikle uzun yolculuk öncesinde şu kontrolleri yapmalıdır:
 
 **Far ayarı** bozuk olursa farlar yolu yeterince aydınlatamaz ya da karşıdan gelen sürücülerin gözünü kamaştırır; yüklü araçta far yüksekliği ayarlanmalıdır. Araçta **yansıtıcı uyarı üçgeni (reflektör)**, **ilk yardım çantası** ve **yangın söndürme cihazı** gibi mevzuatın öngördüğü donanım bulundurulmalıdır; arıza hâlinde uyarı üçgenleri diğer sürücülerin aracı zamanında fark etmesi için yola konur.
 
-:::ornek Örnek 6 — Öncüller
+:::ornek Örnek 8 — Öncüller
 Motorun hararet yapmasının nedenleri arasında aşağıdakilerden hangileri sayılabilir?
 
 I. Soğutma suyunun eksik olması
@@ -325,6 +381,8 @@ E) I, II, III ve IV
 I: Su eksikse ısı yeterince taşınamaz. II: Termostat kapalı kalırsa sıcak su radyatöre gidemez, soğutulamaz. III: Fan çalışmazsa özellikle düşük hızda radyatörden hava geçmez. Bu üçü hararet nedenidir. IV ise olması gereken bir durumdur; antifriz donmayı önler ve kaynama noktasını yükseltir, hararete neden olmaz. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Günlük kontrol listesindeki sıvıları (motor yağı, soğutma suyu, fren hidroliği, cam suyu) ve güvenlik donanımlarını öncüllü sorular için gruplandırarak hatırlayın.
+
 ## 16. Yakıt Tasarrufu ve Çevreye Duyarlı Sürüş
 
 Yakıt tüketimi yalnızca motora değil, büyük ölçüde **sürücü alışkanlıklarına** bağlıdır:
@@ -338,6 +396,20 @@ Yakıt tüketimi yalnızca motora değil, büyük ölçüde **sürücü alışka
 - Yüksek hızda camları açık sürmek yerine havalandırmayı ölçülü kullanmak
 
 Bu alışkanlıklar yalnızca yakıt tasarrufu sağlamaz; egzoz emisyonunu, gürültüyü ve araçtaki aşınmayı da azaltır.
+
+:::ornek Örnek 9 — Olumsuz kök (yakıt tasarrufu)
+Aşağıdaki sürücü davranışlarından hangisi yakıt tasarrufuna ve çevreye duyarlı sürüşe **katkı sağlamaz**?
+
+A) Trafiği önceden okuyarak ani hızlanma ve ani frenden kaçınmak
+B) Lastik basıncını üreticinin önerdiği değerde tutmak
+C) Kullanılmayan tavan bagajını araçtan sökmek
+D) Uzun beklemelerde motoru rölantide çalışır hâlde bırakmak
+E) Motor devrine uygun vitesi kullanmak
+---
+Uzun beklemelerde motoru rölantide çalıştırmak, araç hareket etmediği hâlde **yakıt tüketir** ve gereksiz egzoz emisyonu üretir; bu nedenle tasarrufa katkı sağlamaz. A akıcı sürüşü, B doğru lastik basıncını (düşük basınç tüketimi artırır), C gereksiz yük ve hava direncinin azaltılmasını, E ise uygun devirde sürüşü ifade eder; hepsi yakıt tasarrufu sağlayan alışkanlıklardır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Yakıt tasarrufu sorularında doğru cevap akıcı sürüş, uygun vites, doğru lastik basıncı ve gereksiz yükten kaçınmadır; rölantide uzun bekleme, ani hızlanma ve düşük lastik basıncı tüketimi artırır.
 
 ## 17. Özet Tablo
 
@@ -369,6 +441,8 @@ Bu alışkanlıklar yalnızca yakıt tasarrufu sağlamaz; egzoz emisyonunu, gür
 **Kırmızı lamba = dur.** Yağ lambası yandıysa motoru hemen stop et; hararet yaptıysa kapağı açma, soğumasını bekle. Duman renkleri: **Mavi yağ, siyah yakıt, beyaz su.** Akü: **eksi ilk çıkar, artı ilk girer.** Lastik: **kenar düşük, orta yüksek basınç.** Direksiyon: **titriyorsa balans, çekiyorsa rot.**
 :::
 
+**Sınav ipucu:** Özet tablodaki belirti → arıza → doğru davranış üçlülerini kart hâline getirin; sınav sorularının büyük bölümü bu eşleştirmelerden birini ölçer.
+
 ## 18. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **Parça-görev eşleştirme:** Sınavın en büyük bölümünü oluşturur. Parçaları sistem sistem gruplandırarak çalışın (soğutma: radyatör, termostat, su pompası, fan, antifriz; güç aktarma: debriyaj, vites kutusu, kardan, diferansiyel). Bir sorudaki parçanın hangi sisteme ait olduğunu bilmek, çeldiricilerin çoğunu eler.
@@ -376,6 +450,8 @@ Bu alışkanlıklar yalnızca yakıt tasarrufu sağlamaz; egzoz emisyonunu, gür
 3. **"Ne yapmalı?" soruları:** Yağ lambası, hararet, ABS'li frenleme, ıslak fren, uzun yokuş inişi. Doğru cevap her zaman güvenliği önceleyen davranıştır.
 4. **"Hangisi görevlerinden değildir?"** soruları: Yağın yakıtı ateşlemesi, termostatın soğutması, ABS'nin fren mesafesini her durumda kısaltması gibi yanlış genellemeler çeldirici olarak kullanılır.
 5. **Öncüllü sorular:** Hararet nedenleri ve lastik bilgileri gibi konular I-II-III biçiminde sorulur; her öncülü ayrı değerlendirin.
+
+**Sınav ipucu:** Olumsuz köklü sorularda ("hangisi görevlerinden değildir?") her seçeneği ilgili parçanın görev listesiyle karşılaştırın; başka bir sisteme ait görevi taşıyan seçenek aranan cevaptır.
 
 :::dayanak Kaynak ve dayanak
 MEB sürücü kursu "Araç Tekniği" (Motor ve Araç Tekniği) ders içeriği, Karayolları Trafik Yönetmeliği'nin araç donanımı ve lastiklere ilişkin hükümleri ile otomotiv tekniğinin genel kabul görmüş bilgileri esas alınarak özgün olarak hazırlanmıştır. Lastik diş derinliği, kış lastiği zorunluluğu ve araçta bulundurulacak donanım gibi düzenlemeler değişebilir; güncel mevzuat esas alınmalıdır. Araçların teknik özellikleri ve bakım aralıkları için üreticinin kullanım kılavuzu esastır.

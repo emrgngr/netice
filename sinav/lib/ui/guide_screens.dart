@@ -57,6 +57,14 @@ _PrefInfo _info(Exam e) {
         'Okulun türünü (fen, Anadolu, sosyal bilimler...), yabancı dilini ve ulaşımı karşılaştır.',
         'Listeyi karışık kur; tercih ve yerleştirme kılavuzundaki kurallara göre okul müdürlüğünden onaylat.',
       ], [('MEB', 'https://www.meb.gov.tr')]);
+    case 'Öğretmenlik':
+      return const _PrefInfo(null, [
+        'MEB-AGS ve ÖABT başvuru kılavuzunu oku: hangi alanın sınavına girebileceğin mezun olduğun programa göre belirlenir.',
+        'Millî Eğitim Akademisi hazırlık eğitimine alınacak aday sayısı ve alan kontenjanları duyurulunca kendi alanını kontrol et.',
+        'Sıralama AGS ve ÖABT sonuçlarına göre yapılır; iki oturuma da hazırlan, ağırlıkları güncel kılavuzdan doğrula.',
+        'Geçmiş dönemin alan bazında en düşük puanlarına ÖSYM ve MEB duyurularından bak.',
+        'Başvuru ve tercih tarihlerini takvime ekle; MEB duyurularını düzenli takip et.',
+      ], [osym, ('MEB', 'https://www.meb.gov.tr')]);
     case 'Lisansüstü':
       return const _PrefInfo(null, [
         'Programların başvuru koşullarını ve istenen puan türünü (ALES sayısal, sözel, eşit ağırlık; DGS puanı) kontrol et.',

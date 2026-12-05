@@ -50,6 +50,22 @@ Bu ayrımın en önemli sonucu şudur: İnsancıl hukuk, **savaşın haklı veya
 
 İki alan birbirini dışlamaz; silahlı çatışma sırasında **birlikte** uygulanır.
 
+:::ornek Örnek 1 — Kavram ayrımı (jus ad bellum – jus in bello)
+A devleti, BM Şartı'na aykırı biçimde B devletine saldırmıştır. Çatışma sırasında B devletinin kuvvetleri, esir aldıkları A askerlerine "Saldırgan devletin askerleri olduğunuz için savaş esiri haklarından yararlanamazsınız." diyerek esirlere tanınan güvenceleri uygulamamıştır.
+
+Bu durumu değerlendiren aşağıdaki yargılardan hangisi uluslararası hukuka **uygundur**?
+
+A) Savaşa başvurmanın hukuka aykırı olması insancıl hukukun uygulanmasını etkilemez; B, A askerlerine savaş esiri güvencelerini tanımak zorundadır.
+B) Saldırgan devletin askerleri insancıl hukuktan yararlanamaz; B'nin tutumu hukuka uygundur.
+C) İnsancıl hukuk yalnızca haklı savaş yürüten tarafı bağlar.
+D) B devleti meşru müdafaa hâlinde olduğundan Cenevre Sözleşmeleri onun için askıya alınmıştır.
+E) Bu durumu yalnızca savaşa başvurma hukuku (jus ad bellum) düzenler.
+---
+Savaşa başvurma hukuku (jus ad bellum) "kuvvet kullanmak hukuka uygun mu?" sorusunu, insancıl hukuk (jus in bello) ise "kuvvet nasıl kullanılır, kimler korunur?" sorusunu yanıtlar ve bu iki alan **birbirinden bağımsızdır.** İnsancıl hukuk, savaşın haklı ya da haksız olmasına bakılmaksızın **tüm taraflara eşit** uygulanır; saldırgan tarafın askerleri de esir düştüklerinde korunur. B, C ve D bu bağımsızlık ilkesini reddeder; E ise esirlere muameleyi düzenleyen alanı yanlış belirler. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** İki ayrımı birbirine karıştırmayın: jus ad bellum (savaşa başvurma) – jus in bello (savaş sırasında hukuk) ve Lahey hukuku (yöntem ve araçlar) – Cenevre hukuku (mağdurların korunması). İnsancıl hukuk savaşın haklılığından bağımsız olarak tüm taraflara eşit uygulanır.
+
 ## 2. Tarihsel Gelişim ve Cenevre Sözleşmeleri
 
 ### Solferino'dan Cenevre'ye
@@ -89,7 +105,7 @@ Dört Sözleşmede de aynı biçimde yer alan bazı maddeler vardır:
 
 Ek Protokoller Cenevre Sözleşmeleri kadar evrensel katılıma ulaşmamıştır; Türkiye 1977 tarihli I. ve II. Ek Protokollere taraf değildir. Ancak bu Protokollerin içerdiği temel ilkelerin önemli bir kısmı **uluslararası örf ve adet hukukunun** parçası kabul edilir ve bu nitelikleriyle tüm devletleri bağlar.
 
-:::ornek Örnek 1 — Sözleşmelerin kapsamı
+:::ornek Örnek 2 — Sözleşmelerin kapsamı
 Bir silahlı çatışma sırasında batan bir savaş gemisinin denizde kalan mürettebatı ile işgal altındaki bir kasabada yaşayan halkın korunması sırasıyla hangi Cenevre Sözleşmelerinin konusudur?
 
 A) I. Sözleşme – III. Sözleşme
@@ -100,6 +116,8 @@ E) I. Sözleşme – IV. Sözleşme
 ---
 Denizde silahlı kuvvetlerin yaralı, hasta ve **kazazedelerini** koruyan **II. Sözleşmedir**. İşgal altındaki sivil halk ise sivillerin korunmasına ayrılmış **IV. Sözleşmenin** kapsamındadır. I. Sözleşme karadaki yaralı ve hastaları, III. Sözleşme savaş esirlerini korur. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Dört Cenevre Sözleşmesi'ni koruduğu gruplarla eşleştirin: I kara, II deniz (kazazedeler dâhil), III savaş esirleri, IV siviller. Ortak 3. madde uluslararası nitelikte olmayan çatışmalarda asgari korumayı sağlar.
 
 ## 3. İnsancıl Hukukun Temel İlkeleri
 
@@ -135,7 +153,7 @@ Taraflar savaş yöntem ve araçlarını seçmede sınırsız bir hakka sahip de
 
 Sözleşmelerde açıkça düzenlenmemiş durumlarda bile siviller ve savaşanlar, **insanlık ilkeleri ve kamu vicdanının gereklerinden** doğan uluslararası hukuk ilkelerinin koruması altında kalır. Bu ilkeye, 1899 Lahey Konferansı'nda bu ifadeyi öneren Rus diplomatın adıyla **Martens Kaydı** denir. Kaydın anlamı şudur: "Yazılı bir yasak yoksa her şey serbesttir" denemez.
 
-:::ornek Örnek 2 — İlkeleri ayırt etme
+:::ornek Örnek 3 — İlkeleri ayırt etme
 Bir saldırı planlanırken komutanlar hedefin askerî nitelikte olduğunu doğrulamak için ek keşif yapmış, sivil kaybı azaltmak amacıyla saldırıyı gece saatlerine almış ve bölgedeki sivilleri önceden uyarmıştır.
 
 Bu uygulamalar en çok hangi ilkenin gereğidir?
@@ -154,6 +172,8 @@ Hedefin doğrulanması, sivil zararı en aza indirecek zaman ve yöntemin seçil
 - "Askerî zorunluluk varsa toplu cezalandırma serbesttir" ifadesi **yanlıştır**. Toplu cezalandırma, rehin alma ve işkence gibi yasaklar **mutlaktır**; askerî zorunluluk gerekçesiyle aşılamaz.
 - **Orantılılık** ile **ihtiyat** sıkça karıştırılır: Orantılılık "beklenen sivil zarar askerî avantaja göre aşırı mı?" sorusudur; ihtiyat ise "sivil zararı azaltmak için mümkün olan önlemleri aldık mı?" sorusudur.
 :::
+
+**Sınav ipucu:** İlke sorularında anahtar kelimeleri izleyin: "sivil–asker ayrımı" ayrım ilkesi, "beklenen askerî üstünlüğe göre aşırı sivil zarar" orantılılık, "hedef doğrulama ve uyarı" ihtiyat, "gereksiz acı veren silah" gereksiz acı yasağı, "kurallar olmasa bile insanlık ilkeleri" Martens Kaydı.
 
 ## 4. Savaş Esirleri, Siviller ve Sağlık Hizmetleri
 
@@ -185,7 +205,7 @@ Sivillerin tehlikeli bir bölgeden **güvenli bir yere tahliye edilmesi** ise ya
 
 **Hastaneler, sağlık birimleri, sağlık personeli ve sağlık ulaşım araçları** koruma altındadır; bunlara saldırılamaz. Sağlık personeli yaralılara **tarafına bakmaksızın**, yalnızca tıbbi aciliyete göre bakar. Sağlık birimleri bu korumayı, insani görevlerinin dışına çıkarak düşmana zarar verecek eylemlerde kullanılmaları hâlinde ve yapılan uyarıya rağmen bu kullanımı sürdürmeleri durumunda yitirebilir.
 
-:::ornek Örnek 3 — Savaş esirleri
+:::ornek Örnek 4 — Savaş esirleri
 III. Cenevre Sözleşmesi'ne göre sorguya alınan bir savaş esiriyle ilgili aşağıdakilerden hangisi **doğrudur**?
 
 A) Birliğinin konumunu açıklamakla yükümlüdür.
@@ -196,6 +216,28 @@ E) Esareti süresince ailesiyle haberleşmesi yasaktır.
 ---
 Esir yalnızca kimliğini belirlemeye yarayan **dört bilgiyi** vermekle yükümlüdür (B). Askerî bilgi vermeye zorlanamaz (A); bilgi vermediği için yiyeceğinin kısılması yasak bir baskı yöntemidir (C); kamuoyu merakına teşhir açıkça yasaktır (D); esirlerin aileleriyle haberleşme hakkı vardır (E). **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 5 — Öncüllü (sivillerin korunması)
+İşgal altındaki bir bölgede işgalci devletin kuvvetleri şu uygulamaları gerçekleştirmiştir:
+
+I. Bir askerî araca yapılan saldırının ardından failler bulunamayınca saldırının yakınındaki köyün tüm sakinlerine para cezası vermek
+
+II. Belirli bir yerel yöneticinin ailesini, yönetici teslim oluncaya kadar alıkoymak
+
+III. Bölge halkının bir kısmını zorla işgalci devletin ülkesine nakletmek
+
+Bu uygulamalardan hangileri IV. Cenevre Sözleşmesi kapsamında **yasak** eylemlerdendir?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve III
+D) II ve III
+E) I, II ve III
+---
+I, kişilerin **bizzat işlemedikleri** bir fiil nedeniyle cezalandırılmasıdır; bu **toplu cezalandırma** yasağına girer. II, bir kişiyi başkasının davranışını zorlamak için alıkoymaktır; bu **rehin alma**dır. III, işgal altındaki ülkeden **zorla nakil ve sürgündür**. Üçü de IV. Sözleşme'de yasak eylemler arasında sayılmıştır. Buna karşılık sivillerin tehlikeli bir bölgeden güvenli yere geçici **tahliyesi** yasak değil koruyucu bir önlem olurdu; III'teki "zorla nakil" bundan farklıdır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Savaş esiri yalnızca kimlik bilgilerini vermekle yükümlüdür; sivillerin korunmasında rehin alma, toplu cezalandırma, yağma ve zorla sürgün yasaktır. Tahliye koruyucu önlemdir, sürgün ise yasaktır; bu ayrım sık sorulur.
 
 ## 5. Kızılhaç ve Kızılay Hareketi
 
@@ -222,7 +264,7 @@ Amblemlerin anlamı **dinî değildir**. Kırmızı kristal, kızılhaç veya k�
 
 **Kızılay amblemini ilk kez Osmanlı Devleti kullanmıştır.** Osmanlı Devleti, 1870'lerin ikinci yarısında yaşanan savaşlar sırasında kendi sağlık hizmetlerinde haç yerine hilali kullanacağını bildirmiş; kızılay amblemi daha sonra uluslararası belgelerde resmen tanınmıştır. **Türk Kızılay**, **11 Haziran 1868**'de "Mecruhîn ve Marda-yı Askeriyeye İmdat ve Muavenet Cemiyeti" (Yaralı ve Hasta Askerlere Yardım Cemiyeti) adıyla kurulmuş, zaman içinde Hilal-i Ahmer ve Kızılay adlarını almıştır. Bugün dünyanın köklü ulusal derneklerinden biridir ve afet ile insani yardım alanında yoğun faaliyet gösterir.
 
-:::ornek Örnek 4 — Amblemler
+:::ornek Örnek 6 — Amblemler
 Aşağıdaki ifadelerden hangisi **yanlıştır**?
 
 A) Uluslararası Kızılhaç Komitesi 1863'te Cenevre'de kurulmuştur.
@@ -233,6 +275,8 @@ E) Kızılhaç amblemini düşmanı aldatarak saldırmak için kullanmak savaş 
 ---
 Ayırt edici amblemlerin **dinî bir anlamı yoktur**; sağlık hizmetlerini ve insani faaliyetleri koruma ve belirtme işlevi görürler. Kırmızı kristalin kabul edilme nedenlerinden biri de amblemlerin dinî çağrışım yaptığı yönündeki algıları gidermektir. Diğer ifadeler doğrudur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Amblem sorularında amblemlerin dinî anlamı olmadığını ve koruyucu işlev – belirtici işlev ayrımını unutmayın; hareketin üç bileşeni (ICRC, IFRC, ulusal dernekler), yedi temel ilkesi ve görev alanları eşleştirme sorusu olarak gelir.
 
 ## 6. İnsan Hakları, Mülteci Hukuku ve Uluslararası Ceza Yargısı
 
@@ -269,7 +313,7 @@ Mülteci hukukunun köşe taşı **geri göndermeme (non-refoulement)** ilkesidi
 
 UCM, ulusal yargı sistemlerinin **yerini almaz**; devletin yargılama yapmaya **isteksiz veya gerçekten yetersiz** olduğu durumlarda devreye girer (**tamamlayıcılık ilkesi**). UCM bireyleri yargılar; devletler arası uyuşmazlıklara bakan **Uluslararası Adalet Divanı** ile karıştırılmamalıdır. Türkiye Roma Statüsü'ne taraf değildir.
 
-:::ornek Örnek 5 — Kavram eşleştirme
+:::ornek Örnek 7 — Kavram eşleştirme
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Non-refoulement — Kişinin zulüm göreceği ülkeye geri gönderilmemesi
@@ -280,6 +324,22 @@ E) Uluslararası Ceza Mahkemesi — Devletler arasındaki sınır uyuşmazlıkla
 ---
 Uluslararası Ceza Mahkemesi **bireylerin** soykırım, insanlığa karşı suçlar, savaş suçları ve saldırı suçundan cezai sorumluluğuna bakar. Devletler arasındaki uyuşmazlıkları çözmek ise BM'nin yargı organı olan **Uluslararası Adalet Divanının** görevidir. Diğer eşleştirmeler doğrudur. **Doğru cevap: E.**
 :::
+
+:::ornek Örnek 8 — Vaka/senaryo (geri göndermeme)
+Siyasi görüşleri nedeniyle kendi ülkesinde hapis ve işkence tehlikesiyle karşı karşıya olduğunu belgeleyen bir kişi, sınırı geçerek komşu ülkeye sığınmıştır. Sığınılan ülkenin yetkilileri, kişinin belgelerinin eksik olduğunu gerekçe göstererek onu derhâl kendi ülkesine iade etmeyi düşünmektedir.
+
+Uluslararası hukuk açısından aşağıdaki değerlendirmelerden hangisi **doğrudur**?
+
+A) Kişi, hayatının veya özgürlüğünün tehlikede olacağı ülkeye geri gönderilemez; bu, geri göndermeme (non-refoulement) ilkesinin gereğidir.
+B) Belgeleri eksik olduğu için kişi mülteci sayılamaz ve iade edilmesi zorunludur.
+C) Geri göndermeme ilkesi yalnızca silahlı çatışma dönemlerinde uygulanır.
+D) Kişi kendi ülkesinin sınırları dışına çıktığı için artık hiçbir koruma hakkına sahip değildir.
+E) Bu konuda yetkili tek kurum Uluslararası Ceza Mahkemesidir.
+---
+Kişi, siyasi düşüncesi nedeniyle zulme uğrayacağından haklı nedenlerle korkmakta ve vatandaşı olduğu ülkenin dışında bulunmaktadır; bu, mülteci tanımının unsurlarıyla örtüşür. 1951 Sözleşmesi'nin 33. maddesindeki **geri göndermeme** ilkesi, işkence yasağıyla birlikte kişinin tehlikeli ülkeye iadesini engeller. B, belge eksikliğini korumanın önüne koyar. C yanlıştır; mülteci hukuku savaşla sınırlı değildir. D tanımın tersidir. E yanlıştır; UCM bireylerin ağır uluslararası suçlarını yargılar, mültecilerin korunmasından sorumlu BM kuruluşu BMMYK'dır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Uluslararası Ceza Mahkemesi bireyleri, Uluslararası Adalet Divanı devletleri yargılar; bu ayrım en sık kullanılan çeldiricidir. Mülteci hukukunda geri göndermeme ilkesi (1951 Sözleşmesi m. 33) ve BMMYK'nın rolü öne çıkar.
 
 ## 7. Misyon Personelinin Davranış Kuralları
 
@@ -316,7 +376,7 @@ BM Güvenlik Konseyinin **31 Ekim 2000** tarihli **1325 sayılı kararı**, **"k
 "Görev yapılan ülkede rıza yaşı 16 ise, 16 yaşındaki biriyle ilişki BM kurallarına aykırı değildir" düşüncesi **yanlıştır**. BM kuralı **yerel hukuktan bağımsız** olarak **18 yaşı** esas alır ve yaş konusunda yanılgı savunma sayılmaz. Bir başka yaygın hata, bildirim yükümlülüğünü "kişisel tercih" saymaktır: Personel şüphelendiği ihlali **bildirmekle yükümlüdür**; sessiz kalmak da kurallara aykırıdır.
 :::
 
-:::ornek Örnek 6 — Davranış kuralları
+:::ornek Örnek 9 — Davranış kuralları
 Misyon personelinin davranış kurallarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?
 
 I. Görev yetkisini kişisel çıkar için kullanmamalıdır.
@@ -332,6 +392,8 @@ E) I, II, III ve IV
 ---
 I, II ve IV misyon personelinin temel yükümlülükleridir. III yanlıştır: Personel **hediye ve menfaat kabul etmez**; hele yardım alan kişilerden hediye almak, yardımın karşılıksız olması ilkesini ve tarafsızlığı zedeler. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Davranış kuralları sorularında cinsel sömürü ve istismara karşı "sıfır tolerans" ilkesi kesindir; yerel hukuk, rıza iddiası veya kültürel gerekçe bu yasağı değiştirmez. Tarafsızlık ve yerel halka saygı da temel ölçütlerdir.
 
 ## 8. Özet Tablo
 
@@ -356,6 +418,8 @@ I, II ve IV misyon personelinin temel yükümlülükleridir. III yanlıştır: P
 Cenevre Sözleşmeleri sırası: **"Kara – Deniz – Esir – Sivil"** (I–II–III–IV). • İlkeler: **"Ayır – Ölç – Önlem al"** (ayrım, orantılılık, ihtiyat). • Esirin dört bilgisi: **"Ad, rütbe, doğum, sicil."** • Amblemler: **"Haç – Hilal – Kristal"**, kristal **2005**. • Tarih zinciri: **1859 Solferino → 1863 ICRC → 1864 ilk Sözleşme → 1868 Türk Kızılay → 1949 dört Sözleşme → 1977 iki Protokol → 2005 kristal.**
 :::
 
+**Sınav ipucu:** Özet tablodaki belge–yıl–konu üçlülerini (1864 ilk Cenevre Sözleşmesi, 1949 dört sözleşme, 1977 Ek Protokoller, 1951 Mülteci Sözleşmesi, 1998 Roma Statüsü) karşılaştırmalı tekrar edin.
+
 ## 9. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -371,6 +435,8 @@ Cenevre Sözleşmeleri sırası: **"Kara – Deniz – Esir – Sivil"** (I–II
 - Dört Sözleşmeyi ve üç Protokolü tek bir tabloda, yıllarıyla birlikte çalışın.
 - İnsancıl hukuk ile insan hakları hukukunu karşılaştıran bir not çıkarın; "her zaman mı, yalnız çatışmada mı?" sorusu bu ayrımın özüdür.
 - Davranış kurallarını ezber yerine **gerekçeleriyle** öğrenin: Hediye yasağı tarafsızlığı, 18 yaş kuralı çocukları, bildirim yükümlülüğü örgütün güvenilirliğini korur.
+
+**Sınav ipucu:** Senaryo sorularında önce durumun silahlı çatışma mı barış mı olduğunu, sonra korunan kişinin statüsünü (sivil, esir, yaralı, mülteci) belirleyin; uygulanacak kural bu iki tespitten çıkar.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 1949 tarihli dört Cenevre Sözleşmesi ve 1977 ile 2005 tarihli Ek Protokoller, Lahey Sözleşmeleri, İnsan Hakları Evrensel Beyannamesi (1948), Avrupa İnsan Hakları Sözleşmesi (1950), 1951 Mültecilerin Hukuki Statüsüne İlişkin Sözleşme, Uluslararası Ceza Mahkemesi Roma Statüsü (1998), BM Genel Sekreterinin 2003 tarihli cinsel sömürü ve istismara ilişkin bülteni ve BM Güvenlik Konseyinin 1325 (2000) sayılı kararı ile Uluslararası Kızılhaç Komitesinin kamuya açık yayınları esas alınarak özgün olarak hazırlanmıştır. Devletlerin taraf olduğu antlaşmalar zamanla değişebileceğinden güncel taraf durumu için resmî kaynaklara bakılmalıdır.

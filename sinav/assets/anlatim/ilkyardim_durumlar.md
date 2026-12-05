@@ -18,6 +18,8 @@ Duruma özgü ilk yardımda üç ilke her zaman geçerlidir:
 2. **Bilinci kapalı kişiye ağızdan hiçbir şey verilmez.**
 3. Halk arasında yaygın ama zararlı uygulamalardan (yanığa diş macunu, yılan sokmasını emme, donan yeri ovma, burun kanamasında başı geriye atma) **kaçınılır.**
 
+**Sınav ipucu:** Duruma özgü her soruda önce olay yeri güvenliği ve birincil değerlendirme (bilinç, solunum, ciddi kanama) adımlarının atlanıp atlanmadığına bakın; seçeneklerde bu önceliği bozan uygulama genellikle yanlıştır.
+
 ## 2. Kanamalar
 
 Kanama, damar bütünlüğünün bozulması sonucu kanın damar dışına çıkmasıdır. Yetişkinde vücuttaki toplam kan miktarı vücut ağırlığının yaklaşık on üçte biri kadardır; bu miktarın önemli bir bölümünün kısa sürede kaybı **şoka** ve ölüme yol açabilir. Bu yüzden ciddi bir dış kanama, birincil değerlendirmeyle eş zamanlı olarak hemen durdurulmalıdır.
@@ -31,6 +33,31 @@ Kanama, damar bütünlüğünün bozulması sonucu kanın damar dışına çıkm
 | Kılcal damar kanaması | **Sızıntı** şeklinde | Sıyrık gibi yüzeysel yaralarda; genellikle kendiliğinden durur |
 
 Kanamalar ayrıca **dış kanama** (kan vücut dışına akar), **iç kanama** (kan vücut boşluklarında toplanır, görünmez) ve **doğal deliklerden olan kanamalar** (burun, kulak, ağız) olarak sınıflandırılır.
+
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıda üç farklı yaralıda gözlenen kanama biçimleri verilmiştir.
+
+I. Açık kırmızı renkli, kalp atımlarıyla uyumlu olarak fışkıran kanama
+
+II. Koyu kırmızı renkli, düzenli ve sürekli akan kanama
+
+III. Dizdeki sıyrıktan sızıntı şeklinde gelen kanama
+
+a) Kılcal damar kanaması
+
+b) Atardamar kanaması
+
+c) Toplardamar kanaması
+
+Buna göre doğru eşleştirme hangisidir?
+A) I-a, II-b, III-c
+B) I-c, II-b, III-a
+C) I-b, II-a, III-c
+D) I-a, II-c, III-b
+E) I-b, II-c, III-a
+---
+Çözüm: Doğru cevap **E**. Atardamarda kan kalpten basınçla pompalandığı için açık kırmızı ve fışkırır (I-b); bu, en hızlı kan kaybına yol açan ve en tehlikeli kanama türüdür. Toplardamarda kan kalbe dönmektedir, oksijeni azalmış olduğundan koyu kırmızıdır ve düzenli akar (II-c). Sıyrık gibi yüzeysel yaralarda görülen sızıntı kılcal damar kanamasıdır ve genellikle kendiliğinden durur (III-a). Diğer seçenekler renk ve akış biçimi ölçütlerini karıştırır. Tür ne olursa olsun dış kanamada ilk yapılacak uygulama doğrudan baskıdır.
+:::
 
 ### Dış kanamada ilk yardım
 
@@ -73,6 +100,17 @@ Kaza, düşme, darbe sonrası görünür kanama olmadığı hâlde kişide **şo
 
 **Başın geriye atılması yanlıştır**: Kan boğaza akar, yutulursa mide bulantısı ve kusmaya, hava yoluna kaçarsa boğulmaya yol açabilir; ayrıca kanamanın devam edip etmediği görülemez.
 
+:::ornek Örnek 2 — Olumsuz kök
+Burnu kanayan bir öğrenciye yapılan aşağıdaki uygulamalardan hangisi **yanlıştır**?
+A) Öğrencinin oturtulması
+B) Kanın boğaza akmaması için başının geriye doğru yatırılması
+C) Burun kanatlarının iki parmakla yaklaşık beş dakika sıkılması
+D) Burun üzerine soğuk uygulama yapılması
+E) Kanama durmazsa işlemin tekrarlanması ve gerekirse sağlık kuruluşuna başvurulması
+---
+Çözüm: Doğru cevap **B**. Baş geriye atıldığında kan boğaza akar; yutulursa bulantı ve kusmaya, hava yoluna kaçarsa boğulmaya yol açabilir, ayrıca kanamanın sürüp sürmediği izlenemez. Doğru uygulama başın **hafifçe öne eğilmesidir**. Seçenekteki "kanın boğaza akmaması için" gerekçesi, gerçekte tam tersi sonuca yol açtığı için tipik bir çeldiricidir. A, C, D ve E burun kanamasında önerilen doğru adımlardır.
+:::
+
 ### Kulak kanaması
 
 Kafa travması sonrası **kulaktan veya burundan kanla karışık sıvı** (beyin-omurilik sıvısı) gelmesi **kafa tabanı kırığını** düşündürür. Bu durumda akıntı **durdurulmaya çalışılmaz, kulak tıkanmaz**; üzeri temiz bir bezle hafifçe örtülür, baş-boyun ekseni korunur ve 112 aranır. Akıntının tıkanması kafa içi basıncını artırabilir.
@@ -80,6 +118,8 @@ Kafa travması sonrası **kulaktan veya burundan kanla karışık sıvı** (beyi
 :::dikkat Sık yapılan hata
 Kanayan yara üzerindeki kanla ıslanmış bezi "temizini koymak için" kaldırmak, oluşmaya başlayan pıhtıyı koparır ve kanamayı yeniden başlatır. **Bez kaldırılmaz, üzerine yenisi eklenir.** Turnike de ilk tercih değil, son çaredir; sınavda "dış kanamada ilk yapılacak" sorusunun cevabı daima **doğrudan baskıdır.**
 :::
+
+**Sınav ipucu:** "Dış kanamada ilk yapılacak" sorusunun cevabı doğrudan baskıdır; turnike son çaredir ve uygulandığı saat mutlaka not edilir.
 
 ## 3. Şok, Bayılma ve Anafilaksi
 
@@ -105,6 +145,8 @@ Kanayan yara üzerindeki kanla ıslanmış bezi "temizini koymak için" kaldırm
 
 Arı sokması, bazı besinler veya ilaçlar sonrası dakikalar içinde gelişebilen **dudak ve yüzde şişlik, boğazda takılma hissi, nefes darlığı, hırıltılı solunum, yaygın kaşıntı ve kızarıklık, baş dönmesi** tablosu **anafilaktik şoku** düşündürür. Hızla hava yolunu kapatabileceğinden derhal **112** aranır; kişi solunumunu kolaylaştıran (genellikle yarı oturur) pozisyonda tutulur, bilinç kaybolursa TYD algoritması uygulanır. Kişinin kendi hekiminin reçete ettiği otomatik enjektörü varsa, kişinin kendisi kullanabilir ya da kullanımına yardım edilebilir; ilk yardımcı kendiliğinden ilaç vermez.
 
+**Sınav ipucu:** Şok pozisyonunda bacaklar yaklaşık 30 cm kaldırılır; kırık, kafa-omurga veya göğüs yaralanmasında bu pozisyon verilmez. Yavaş ve dolgun nabız şok belirtisi değildir.
+
 ## 4. Yaralanmalar
 
 ### Batan cisimler
@@ -128,7 +170,7 @@ Kafa travmasında bilinç değişiklikleri, kulak-burundan sıvı gelmesi, göz 
 - Hayati tehlike yoksa sağlık ekibi beklenir; zorunlu çıkarmada Rentek manevrası ya da çok kişili eksen koruyucu teknikler kullanılır.
 - Bilinci kapalı ama solunumu olan omurga yaralısına koma pozisyonu ilk tercih değildir; hava yolu eksen korunarak açık tutulur.
 
-:::ornek Örnek 1 — Batan cisim
+:::ornek Örnek 3 — Batan cisim
 Bir iş kazasında yaralının uyluğuna metal bir çubuk batmış ve çubuk yerinde durmaktadır. Yara çevresinden az miktarda kan sızmaktadır.
 
 İlk yardımcının yapması gereken aşağıdakilerden hangisidir?
@@ -141,6 +183,8 @@ E) Çubuğu yarı yarıya çekip kanamanın durumuna bakmak
 ---
 Batan cisim **çıkarılmaz**; damarlara tampon görevi görüyor olabilir ve çıkarılması ani, kontrolsüz bir kanamaya yol açar. A, C ve E cismi çıkarmaya yönelik olduğu için yanlıştır. Yaraya alkol ya da başka madde dökmek (D) ilk yardım uygulaması değildir. Doğru uygulama, cismi sabitleyip yaralıyı hareket ettirmeden 112'yi aramaktır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Yaralanmalarda pozisyonları ezberleyin: göğüs yaralanmasında yarı oturur, karın yaralanmasında sırtüstü dizler bükük, omurga şüphesinde hareket ettirmeden baş-boyun-gövde ekseni korunarak.
 
 ## 5. Yanıklar
 
@@ -175,7 +219,7 @@ Kuru (toz) kimyasal önce fırçalanarak uzaklaştırılır; ardından bölge **
 
 Elektrik çarpmasında **ilk iş elektrik akımını kesmektir** (sigorta, şalter). Akım kesilmeden kişiye dokunan ilk yardımcı da çarpılır. Akım kesilemiyorsa ilk yardımcı kuru ve yalıtkan bir zemin üzerinde durarak tahta sopa gibi iletken olmayan bir cisimle kişiyi kaynaktan uzaklaştırır. Yüksek gerilim hatlarında yaklaşılmaz, yetkililere haber verilir. Elektrik, giriş ve çıkış noktalarında küçük görünen ama içte derin hasar bırakan yanıklara ve **kalp ritim bozukluklarına** yol açabilir; bu yüzden kişi iyi görünse bile sağlık kuruluşuna başvurmalıdır. Bilinç ve solunum kontrol edilir, gerekirse TYD yapılır.
 
-:::ornek Örnek 2 — Yanık
+:::ornek Örnek 4 — Yanık
 Mutfakta kaynar su dökülen bir kişinin kolunda kızarıklık ve içi sıvı dolu kabarcıklar oluşmuştur.
 
 Bu yanıkla ilgili aşağıdakilerden hangisi doğrudur?
@@ -188,6 +232,8 @@ E) Birinci derece yanıktır; bölge sıcak suyla yıkanmalıdır.
 ---
 **İçi sıvı dolu kabarcıklar** ikinci derece yanığın belirtisidir; bu nedenle A, D ve E derece bakımından yanlıştır. İkinci derece yanıkta kabarcıklar enfeksiyona karşı doğal bir örtüdür, patlatılmaz (B yanlış). Yanıkta temel uygulama **serin suyla soğutmadır**; diş macunu ve buz zararlıdır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Yanık sorularında "buz, yoğurt, diş macunu" gibi seçenekler daima yanlıştır; doğru uygulama en az 10–20 dakika çeşme suyuyla soğutmaktır.
 
 ## 6. Soğuk ve Sıcak Etkisi
 
@@ -206,6 +252,27 @@ Vücut iç ısısının tehlikeli ölçüde düşmesidir. Titreme, konuşma bozu
 Uzun süre sıcak ortamda kalma ya da güneş altında çalışma sonucu vücudun ısı düzenlemesinin bozulmasıdır. Belirtiler: Yüksek vücut ısısı, sıcak ve kuru (ya da kızarık) deri, baş ağrısı, baş dönmesi, bulantı, bilinç bulanıklığı, ileri durumda bilinç kaybı ve nöbet.
 
 İlk yardım: Kişi **serin ve gölge bir yere** alınır, giysileri gevşetilir, vücudu **ıslak bezlerle soğutulur** (özellikle boyun, koltuk altı, kasık); havalandırılır. Bilinci açıksa ve kusmuyorsa yudum yudum su verilebilir. **Alkollü içecek verilmez.** 112 aranır.
+
+:::ornek Örnek 5 — Tablo yorumu
+Bir doğa yürüyüşünde üç kişide aşağıdaki tablolar gözlenmiştir:
+
+| Kişi | Bulgular |
+|---|---|
+| K | Saatlerce güneş altında yürümüş; vücudu çok sıcak, derisi sıcak ve kuru, bilinci bulanık |
+| L | Soğuk dereye düşmüş; titriyor, konuşması bozuk, uyuşuk |
+| M | El parmakları soluk, sertleşmiş ve hissizleşmiş |
+
+Buna göre aşağıdaki ilk yardım uygulamalarından hangisi doğrudur?
+A) K'ye vücudunu ısıtması için alkollü bir içecek verilmesi
+B) M'nin parmaklarının ısınması için kuvvetlice ovuşturulması
+C) L'nin ıslak giysilerinin çıkarılıp kuru giysilerle sarılarak yavaşça ısıtılması
+D) K'nin üzerine kalın bir battaniye örtülmesi
+E) M'nin elinin doğrudan sobaya tutularak çözdürülmesi
+---
+Çözüm: Doğru cevap **C**. L'de hipotermi bulguları vardır; ıslak giysiler ısı kaybını artırdığından çıkarılır ve kişi yavaşça ısıtılır. K'de sıcak çarpması vardır; serin ve gölge bir yere alınıp ıslak bezlerle soğutulmalıdır, battaniye örtmek (D) ısıyı daha da yükseltir; alkol (A) hiçbir durumda verilmez. M'de donma vardır; donmuş bölge ovuşturulmaz (B) ve ateşe, sobaya doğrudan tutulmaz (E), ılık suyla yavaşça çözdürülür.
+:::
+
+**Sınav ipucu:** Soğuk ve sıcak etkisinin tamamında alkol verilmez; donmada ovuşturma ve doğrudan ateş, sıcak çarpmasında ise üstü örtme yanlış uygulamadır.
 
 ## 7. Kırık, Çıkık ve Burkulmalar
 
@@ -233,7 +300,7 @@ Eklemi oluşturan kemiklerin eklem yüzeylerinin birbirinden ayrılmasıdır. Be
 
 Eklem bağlarının zorlanması ya da yırtılmasıdır (en sık ayak bileğinde). İlk yardım: Bölge **hareketsiz** tutulur, **soğuk uygulama** yapılır (buz doğrudan değil, beze sarılarak), bölge **yükseltilir** ve gerekirse hafif baskılı sargıyla desteklenir. Kırık ayrımı yapılamadığından burkulmalar da şüpheli kırık gibi değerlendirilebilir.
 
-:::ornek Örnek 3 — Tespit
+:::ornek Örnek 6 — Tespit
 Düşme sonucu ön kolunda kırık şüphesi olan bir kişiye ilk yardım yapılmaktadır.
 
 Aşağıdakilerden hangisi kırık tespitiyle ilgili **yanlış** bir uygulamadır?
@@ -246,6 +313,8 @@ E) Tespitten sonra kolun üçgen sargıyla boyna asılması
 ---
 Kırık, ilk yardımcı tarafından **yerine oturtulmaya veya düzeltilmeye çalışılmaz**; bu, damar ve sinir hasarına, kapalı kırığın açık kırığa dönüşmesine yol açabilir. Diğer seçeneklerin hepsi doğru tespit ilkeleridir: üst ve alt eklemi kapsama (A), dolaşım kontrolü (B), dolgu (C), askı (E). **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Kırık tespitinde atelin kırığın altındaki ve üstündeki eklemleri içine alması gerektiğini ve tespitten önce ve sonra dolaşım kontrolü yapıldığını unutmayın.
 
 ## 8. Bilinç Bozuklukları ve Ani Hastalıklar
 
@@ -263,6 +332,17 @@ Nöbet sırasında kişide bilinç kaybı, kasılmalar, ağızda köpüklenme, i
 
 Şeker hastalarında en sık acil durum **kan şekerinin düşmesidir (hipoglisemi)**: Terleme, titreme, soluk deri, çarpıntı, açlık hissi, sinirlilik, konfüzyon, bilinç bulanıklığı görülür. **Bilinci açık ve yutabilen** kişiye **şekerli bir içecek ya da şeker** verilebilir; genellikle kısa sürede düzelme olur. **Bilinci kapalı** kişiye ağızdan hiçbir şey verilmez; koma pozisyonu verilir, 112 aranır.
 
+:::ornek Örnek 7 — Vaka
+Şeker hastası olduğunu bildiğiniz bir iş arkadaşınız öğle yemeğini atladıktan sonra terlemeye, titremeye başlamış; yüzü solmuş ve biraz huzursuzlaşmıştır. Bilinci açıktır, sorularınıza yanıt vermekte ve yutabilmektedir. Bu durumda yapılacak en uygun ilk yardım hangisidir?
+A) Çantasındaki insülinin hemen enjekte edilmesi
+B) Ağızdan hiçbir şey verilmeden koma pozisyonuna alınması
+C) Midesindeki besinleri çıkarması için kusturulması
+D) Şekerli bir içecek ya da şeker verilip durumunun izlenmesi
+E) Kan dolaşımı hızlansın diye bir süre yürütülmesi
+---
+Çözüm: Doğru cevap **D**. Öğün atlama, terleme, titreme, solukluk ve huzursuzluk **kan şekerinin düşmesini (hipoglisemi)** düşündürür. Bilinci açık ve yutabilen kişiye şeker veya şekerli içecek verilir; genellikle kısa sürede düzelme olur, düzelmezse 112 aranır. İnsülin (A) kan şekerini daha da düşürür; ayrıca ilk yardımcı ilaç uygulamaz. B, **bilinci kapalı** kişide yapılacak uygulamadır. C ve E'nin bu tabloda yeri yoktur ve kişiye zarar verebilir.
+:::
+
 ### Kalp krizi
 
 Göğüs ortasında baskı, sıkışma veya yanma tarzında, sol kola, boyna, çeneye, sırta yayılabilen ve dinlenmekle geçmeyen ağrı; terleme, nefes darlığı, bulantı ve ölüm korkusu kalp krizini düşündürür. Kişi **hareket ettirilmez, dinlendirilir**, rahat edeceği (genellikle yarı oturur) pozisyonda tutulur, sıkan giysiler gevşetilir, **hemen 112 aranır.** Bilinç kaybolur ve normal solunum yoksa TYD başlatılır, OED getirtilir. İlk yardımcı kendiliğinden ilaç vermez; 112 görevlisinin yönlendirmesine uyulur.
@@ -271,7 +351,7 @@ Göğüs ortasında baskı, sıkışma veya yanma tarzında, sol kola, boyna, ç
 
 Beyne giden kan akımının ani olarak bozulmasıdır. **Yüzün bir tarafında kayma, bir kolda veya bacakta ani güçsüzlük-uyuşma, konuşmada bozulma ya da anlamada güçlük, ani görme kaybı, ani ve şiddetli baş ağrısı** belirtileridir. İnmede tedavinin etkinliği zamana çok bağlı olduğundan belirtiler fark edildiğinde **vakit kaybetmeden 112 aranır** ve belirtilerin başladığı zaman not edilir. Kişiye ağızdan bir şey verilmez (yutma bozulmuş olabilir).
 
-:::ornek Örnek 4 — Sara nöbeti
+:::ornek Örnek 8 — Sara nöbeti
 Otobüs durağında aniden yere düşen bir genç kasılmalar geçirmektedir.
 
 İlk yardımcının yapması gereken davranış aşağıdakilerden hangisidir?
@@ -284,6 +364,8 @@ E) Ağzından ilaç vermek
 ---
 Sara nöbetinde amaç kişinin **yaralanmasını önlemektir**. Ağza cisim sokmak (A) diş kırığı ve hava yolu tıkanmasına, kasılmaları zorla durdurmak (B) kas ve kemik yaralanmalarına yol açabilir. Su çarpmak (C) işe yaramaz; ilaç vermek (E) ilk yardım değildir. Nöbet bittiğinde bilinç kapalı ve solunum varsa koma pozisyonu verilir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Bilinç bozukluklarında ağızdan bir şey verme kuralı tek ölçüte bağlıdır: bilinç açık ve yutabiliyorsa (örneğin hipoglisemide şeker) verilebilir, aksi hâlde hiçbir şey verilmez.
 
 ## 9. Zehirlenmeler
 
@@ -308,12 +390,34 @@ Tarım ilaçları gibi maddeler deriye bulaştığında ilk yardımcı eldiven t
 "Zehirlenen kişiyi hemen kusturmak gerekir" inancı yanlıştır. Bilinçsiz kişide kusmuk akciğere kaçar; yakıcı madde ve petrol ürünlerinde kusturmak ek hasara yol açar. Doğru davranış zehri tanımaya çalışmak, ambalajı saklamak ve **114 / 112** ile iletişime geçmektir. Karbonmonoksit zehirlenmesinde de ilk yardımcının kendisi zehirlenmeden, kişiyi önce **temiz havaya** çıkarması esastır.
 :::
 
+**Sınav ipucu:** Zehirlenmede kusturma seçeneği neredeyse her zaman yanlıştır; danışma için 114, hayati tehlikede 112 aranır.
+
 ## 10. Hayvan Isırma ve Sokmaları
 
 - **Arı sokması:** Deride kalan iğne, zehir kesesini sıkıp daha fazla zehir verebileceği için cımbızla sıkılarak değil, **kart gibi sert bir kenarla sıyırarak** çıkarılır. Bölgeye soğuk uygulama yapılır. Ağız-boğaz içinden sokma veya alerjik belirtiler (yüzde şişlik, nefes darlığı) varsa anafilaksi düşünülerek **112** aranır.
 - **Yılan sokması:** Kişi sakinleştirilir ve **hareket ettirilmez** (hareket zehrin yayılmasını hızlandırır); ısırılan uzuv kalp seviyesinin altında tutularak hareketsizleştirilir, takılar çıkarılır, 112 aranır. **Yara ağızla emilmez, kesilmez, yakılmaz**; buz uygulanmaz.
 - **Akrep sokması:** Kişi sakinleştirilir, soğuk uygulama yapılabilir, bölge hareketsiz tutulur ve sağlık kuruluşuna başvurulur; özellikle çocuklarda tablo ağır seyredebilir.
 - **Kedi-köpek ısırması:** Yara **bol sabunlu suyla** yıkanır ve üzeri temiz bezle kapatılır. Kuduz ve tetanoz riski nedeniyle kişi mutlaka **sağlık kuruluşuna** yönlendirilir; hayvanın sahibi ve aşı durumu öğrenilmeye çalışılır.
+
+:::ornek Örnek 9 — Öncüllü
+Bir bahçede bacağından yılan tarafından ısırılan kişiye yapılacak ilk yardımla ilgili aşağıdaki ifadelerden hangileri doğrudur?
+
+I. Kişi sakinleştirilir ve ısırılan uzuv kalp seviyesinin altında tutularak hareketsizleştirilir.
+
+II. Zehrin dışarı alınması için yara kesilir ve ağızla emilir.
+
+III. Şişme olasılığına karşı uzuvdaki takılar çıkarılır ve 112 aranır.
+
+A) I ve III
+B) Yalnız I
+C) Yalnız II
+D) I ve II
+E) II ve III
+---
+Çözüm: Doğru cevap **A**. Hareket zehrin yayılmasını hızlandırdığından kişi sakinleştirilir, uzuv kalp seviyesinin altında hareketsiz tutulur (I); takılar şişme olmadan çıkarılır ve 112 aranır (III). II yanlıştır: Yara **kesilmez, ağızla emilmez, yakılmaz**; bu uygulamalar enfeksiyonu ve doku hasarını artırır, ilk yardımcıyı da tehlikeye sokar. II'yi içeren C, D ve E yanlış; B ise III'ü dışarıda bırakır.
+:::
+
+**Sınav ipucu:** Arı iğnesinin sıyırarak çıkarılması, yılan sokmasında hareketsizlik ve kedi-köpek ısırmasında sabunlu suyla yıkama ve kuduz riski için sağlık kuruluşuna yönlendirme sık sorulan ayrıntılardır.
 
 ## 11. Göz, Kulak ve Buruna Yabancı Cisim; Suda Boğulma
 
@@ -322,7 +426,7 @@ Tarım ilaçları gibi maddeler deriye bulaştığında ilk yardımcı eldiven t
 - **Buruna yabancı cisim:** Kişiden diğer burun deliği kapatılarak burnunu sümkürmesi istenir; çıkmazsa müdahale edilmez, sağlık kuruluşuna başvurulur.
 - **Suda boğulma:** Kurtarıcı kendi güvenliğini tehlikeye atmadan (yüzme bilmiyorsa suya girmeden; ip, simit, sopa uzatarak) kişiyi sudan çıkarır. Bilinci kapalı ve solunumu yoksa **5 kurtarıcı nefesle** başlayan TYD uygulanır; çünkü boğulmada kalp durması oksijensizliğe bağlıdır. Akciğerden su çıkarmak için karna bastırmak, baş aşağı tutmak gibi uygulamalar yapılmaz; zaman kaybettirir.
 
-:::ornek Örnek 5 — Öncüller
+:::ornek Örnek 10 — Öncüller
 Zehirlenen bir kişiyle ilgili aşağıdaki ifadelerden hangileri doğrudur?
 
 I. Bilinci kapalıysa kusturulmaz.
@@ -339,7 +443,7 @@ E) I, II, III ve IV
 I ve II doğrudur: Bilinçsiz kişide kusmuk hava yoluna kaçar; yakıcı madde kusturulursa yemek borusunu ve ağzı ikinci kez yakar. III doğrudur: Zehrin türü, miktarı ve zamanı sağlık ekibine ve 114'e önemli bilgi sağlar. IV yanlıştır: Süt bir panzehir değildir ve bazı zehirlerin emilimini artırabilir; ilk yardımcı ağızdan "panzehir" vermez. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Uzuv kopması
+:::ornek Örnek 11 — Uzuv kopması
 Bir iş kazasında parmağı kopan işçinin kopan parçasının hastaneye ulaştırılması için en doğru yöntem aşağıdakilerden hangisidir?
 
 A) Parçayı doğrudan buzun içine gömmek
@@ -350,6 +454,8 @@ E) Parçayı olay yerinde bırakıp yalnızca yaralıyı göndermek
 ---
 Kopan parçanın **soğuk ama donmadan** korunması gerekir. Buza doğrudan temas (A) doku donmasına yol açar; ılık su (D) doku bozulmasını hızlandırır; alkol (B) dokuya zarar verir. Parça yaralıyla birlikte gönderilmelidir (E yanlış). Doğru yöntem çift poşet ve buzlu sudur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Batan cisim (gözde veya vücutta) çıkarılmaz; gözdeki batmış cisimde iki göz birden kapatılır. Boğulmada TYD 5 kurtarıcı nefesle başlar.
 
 ## 12. Özet Tablo
 
@@ -380,6 +486,8 @@ Kopan parçanın **soğuk ama donmadan** korunması gerekir. Buza doğrudan tema
 **Bastır, soğut, sabitle.** Kanamaya **bastır** (bezi kaldırma), yanığı suyla **soğut** (buz değil), kırığı ve batan cismi olduğu gibi **sabitle** (düzeltme, çıkarma). Bilinçsiz kişiye ağızdan hiçbir şey verme, zehirlenende kusturma, donana alkol verme. Baş öne (burun kanaması), bacak yukarı (şok, bayılma), gövde yarı oturur (göğüs yaralanması), dizler bükük (karın yaralanması).
 :::
 
+**Sınav ipucu:** Özet tablodaki her durum için "yapılır" ve "yapılmaz" sütunlarını ayrı ayrı tekrar edin; sınav soruları çoğunlukla yapılmaması gereken uygulamayı sorar.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **"Hangisi yapılmamalıdır?"** soruları bu konunun en sık soru tipidir. Doğru cevap çoğunlukla halk arasında yaygın bir yanlış uygulamadır: diş macunu, başı geriye atmak, ovuşturmak, emmek, kusturmak, ağza kaşık sokmak, cismi çıkarmak.
@@ -389,6 +497,8 @@ Kopan parçanın **soğuk ama donmadan** korunması gerekir. Buza doğrudan tema
 5. **Öncelik soruları:** Birden çok sorun aynı anda verildiyse önce hayati olanı (solunum, ciddi kanama) seçin.
 
 Bu konuyu çalışırken her uygulamayı **"neden?"** sorusuyla eşleştirin: Batan cisim tampon görevi görür; buz dokuyu dondurur; alkol ısı kaybını artırır; yakıcı madde kusturulursa ikinci kez yakar. Gerekçesi bilinen bilgi, soru kökü farklı biçimde sorulduğunda da doğru cevaplanır.
+
+**Sınav ipucu:** Olumsuz köklü ilk yardım sorularında halk arasında yaygın ama yanlış uygulamaları (başı geriye atma, kusturma, yanığa yoğurt sürme) çeldirici olarak bekleyin.
 
 :::dayanak Kaynak ve dayanak
 Sağlık Bakanlığı İlk Yardım Yönetmeliği kapsamındaki ilk yardım eğitim içeriği ve MEB sürücü kursu "İlk Yardım" ders içeriği esas alınarak, güncel uluslararası ilk yardım kılavuzlarının genel ilkeleri doğrultusunda özgün olarak hazırlanmıştır. Turnike, kanama kontrolü ve bazı özel durumlara ilişkin uygulama ayrıntıları kılavuz güncellemeleriyle değişebilir; en güncel resmi eğitim içeriği esas alınmalıdır. Bu metin uygulamalı ilk yardım eğitiminin yerini tutmaz.

@@ -18,6 +18,34 @@ Atatürk dönemi iç politikası, yeni kurulan Cumhuriyetin bir yandan köklü i
 
 Bu konu, "Atatürk İnkılapları" konusunda kısaca değinilen çok partili hayat denemelerini ve iç tepkileri **ayrıntılı** biçimde ele alır. Burada amaç olayları yalnızca sıralamak değil; her olayın **nedenini**, iktidarın verdiği **tepkiyi** ve olayın **inkılaplar, dış politika ve ekonomi** üzerindeki sonuçlarını bağlantılı biçimde görmektir. Dönemin iç politikasını bir zincir olarak düşünebilirsiniz: Muhalefetin doğuşu → muhalefet partisinin kurulması → isyan → olağanüstü yönetim → muhalefetin tasfiyesi → inkılapların hızlanması → yeni muhalefet denemesi → yeni irtica olayı → inkılapları halka benimsetme politikası.
 
+:::ornek Örnek 1 — kavram eşleştirme
+Aşağıda dönemin iç politikasında sık kullanılan kavramlar ve açıklamaları verilmiştir.
+
+I. Muhalefet
+
+II. İrtica
+
+III. Olağanüstü yönetim
+
+a. Ülkenin güvenliğini tehdit eden durumlarda hükümete geniş yetkiler veren geçici düzenleme
+
+b. İktidarın politikalarını eleştiren ve alternatif sunan meşru siyasi güç
+
+c. Yenilikleri reddederek din kurallarına dayalı eski düzeni geri getirmeye çalışma
+
+Kavramlarla açıklamaların doğru eşleştirilmesi hangisidir?
+
+A) I-a, II-b, III-c
+B) I-a, II-c, III-b
+C) I-c, II-b, III-a
+D) I-b, II-c, III-a
+E) I-b, II-a, III-c
+---
+Muhalefet iktidarı denetleyen ve ona alternatif sunan meşru siyasi güçtür (I-b). İrtica, yenilikleri reddedip din kurallarına dayalı eski düzeni geri getirme çabasıdır (II-c). Sıkıyönetim ve Takrir-i Sükûn Kanunu gibi düzenlemeler olağanüstü yönetimin örnekleridir (III-a). Diğer seçenekler en az bir kavramı başka bir kavramın tanımıyla eşleştirir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Bu konudaki soruların çoğu neden-sonuç zinciri üzerine kuruludur; bir olayı okurken hemen "Bunun nedeni ne, iktidarın tepkisi ne, sonucu ne?" üçlüsünü not edin.
+
 ## 2. Birinci TBMM'den Halk Fırkası'na: Muhalefetin Kökleri
 
 ### Birinci TBMM'deki gruplaşmalar
@@ -34,7 +62,7 @@ Millî Mücadele'nin askerî safhası bitip Lozan görüşmeleri sürerken, Mecl
 
 Seçimler sonucunda büyük çoğunluğu Müdafaa-i Hukuk Grubu adaylarından oluşan **II. TBMM** 11 Ağustos 1923'te açıldı. Müdafaa-i Hukuk Grubu, **9 Eylül 1923**'te **Halk Fırkası**'na dönüştürüldü. Böylece Cumhuriyetin ilanından önce, Cumhuriyeti ilan edecek ve inkılapları gerçekleştirecek parti kurulmuş oldu.
 
-:::ornek Örnek 1 — Kavram yorumu
+:::ornek Örnek 2 — Kavram yorumu
 Birinci TBMM'de bazı milletvekilleri, Başkomutanlık yetkilerinin uzatılmasına ve yönetimin tek kişide toplanmasına karşı çıkmış, Meclis'in yetkilerinin korunmasını savunmuştur. Ancak bu milletvekilleri ortak bir program ve teşkilatla örgütlenmiş değildi.
 
 Bu bilgilere göre aşağıdakilerden hangisi **söylenebilir**?
@@ -47,6 +75,8 @@ E) Birinci TBMM'de yalnızca tek bir görüş temsil edilmiştir.
 ---
 Metin, Meclis'te yönetime yönelik eleştirilerin açıkça dile getirildiğini gösterir; bu da Meclis'te **farklı görüşlerin varlığını** ve eleştiri ortamını kanıtlar. Ancak bu grup örgütlü bir parti olmadığından "ilk muhalefet partisi" yargısı yanlıştır; ilk muhalefet partisi Terakkiperver Cumhuriyet Fırkası'dır (1924). Askerî yönetimin Meclis'ten bağımsız olduğu ya da muhaliflerin saltanatı savunduğu metinde yer almaz; tek görüş ifadesi metinle çelişir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** "İlk muhalefet partisi" sorulursa cevap Terakkiperver Cumhuriyet Fırkası'dır; İkinci Grup örgütlü bir parti değil, Meclis içindeki ilk muhalif topluluktur. Dokuz Umde ise Halk Fırkası'nın programı niteliğindedir.
 
 ## 3. Terakkiperver Cumhuriyet Fırkası (1924–1925)
 
@@ -77,6 +107,8 @@ TCF'nin programı şu ana fikirler etrafında şekillenmişti:
 | Din | Dinî düşünce ve inançlara saygılı olunacağı ifadesi |
 
 Programdaki **"dinî inançlara saygı"** vurgusu, kendi başına bir inkılap karşıtlığı anlamına gelmese de dönemin koşullarında **inkılap ve Cumhuriyet karşıtı çevrelerin** partiye yönelmesine yol açtı. Parti kuruluşunun ardından İsmet Paşa hükümeti istifa etti ve daha ılımlı bir çizgide görülen **Ali Fethi (Okyar)** başbakanlığında yeni bir hükümet kuruldu (Kasım 1924). Bu da iktidar partisinin muhalefetle gerilimi yumuşatma arayışını gösterir.
+
+**Sınav ipucu:** TCF sorularında program tablosunu (liberalizm, ademimerkeziyet, inkılaplarda evrim, dinî inançlara saygı) kullanın; parti kapatılmıştır, kendini feshetmemiştir.
 
 ## 4. Şeyh Sait İsyanı ve Takrir-i Sükûn Dönemi (1925–1929)
 
@@ -113,10 +145,13 @@ Ayrıca bölgede kalıcı düzen sağlamak amacıyla 1925'te güvenlik, yönetim
 **Takrir-i Sükûn** bir **kanundur**; **İstiklal Mahkemeleri** ise bu dönemde yeniden görevlendirilen **olağanüstü mahkemelerdir**. İkisi birbirinin yerine kullanılamaz. Ayrıca Takrir-i Sükûn'un **nedeni** Şeyh Sait İsyanı'dır; TCF'nin kapatılması ise bir **sonuçtur**. "TCF kapatıldığı için Takrir-i Sükûn çıkarıldı" biçiminde neden-sonuç ilişkisini ters kuran seçenekler yanlıştır. Son olarak Menemen Olayı'nın faillerini **İstiklal Mahkemesi** değil, sıkıyönetim kapsamında kurulan **askerî mahkeme (Divan-ı Harp)** yargılamıştır.
 :::
 
-:::ornek Örnek 2 — Neden-sonuç
+:::ornek Örnek 3 — Neden-sonuç
 I. Terakkiperver Cumhuriyet Fırkası'nın kapatılması
+
 II. Takrir-i Sükûn Kanunu'nun kabul edilmesi
+
 III. Musul sorununda Türkiye'nin elinin zayıflaması
+
 IV. İstiklal Mahkemelerinin yeniden görevlendirilmesi
 
 Yukarıdakilerden hangileri Şeyh Sait İsyanı'nın **sonuçları** arasında gösterilebilir?
@@ -129,6 +164,8 @@ E) I, II, III ve IV
 ---
 İsyan üzerine Takrir-i Sükûn çıkarıldı (II), bu kanunla İstiklal Mahkemeleri yeniden görevlendirildi (IV), isyanla ilişkilendirilen TCF kapatıldı (I) ve isyan Musul meselesinde Türkiye'nin konumunu zayıflattı (III). Dördü de isyanın doğrudan ya da dolaylı sonucudur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Şeyh Sait sorularında neden-sonuç sırasını koruyun: İsyan → Takrir-i Sükûn ve İstiklal Mahkemeleri → TCF'nin kapatılması. Musul bağlantısı sorulursa "Türkiye'nin elini zayıflattı" ifadesini arayın.
 
 ## 5. İzmir Suikastı Girişimi (1926)
 
@@ -148,7 +185,7 @@ Yargılamaları **İstiklal Mahkemesi** yaptı. Yargılama İzmir'de suikastın 
 
 Bu olaylardan sonra Mustafa Kemal, **Ekim 1927**'de CHF'nin büyük kongresinde okuduğu **Nutuk**'ta 1919'dan itibaren yaşananları kendi bakış açısıyla değerlendirdi; TCF'nin kuruluşu ve Takrir-i Sükûn dönemine de geniş yer verdi. Nutuk, dönemin iç politikasını anlamak için birinci el bir kaynaktır; ancak bir tarafın anlatımı olduğu unutulmamalıdır.
 
-:::ornek Örnek 3 — Sonuç çıkarma
+:::ornek Örnek 4 — Sonuç çıkarma
 İzmir Suikastı girişiminin yargılanması sürecinde, suikastın doğrudan faillerinin yanı sıra eski İttihat ve Terakki yöneticileri ile kapatılmış bir muhalefet partisinin bazı üyeleri de yargılanmıştır.
 
 Bu durumun aşağıdakilerden hangisine yol açtığı **söylenebilir**?
@@ -161,6 +198,8 @@ E) Halifeliğin yeniden kurulması tartışmalarının başlamasına
 ---
 Yargılamanın muhalif kadroları ve eski İttihatçıları kapsaması, bu kişilerin **siyasi hayattan tasfiye edilmesi** sonucunu doğurdu. Çok partili hayata 1930'da kısa bir deneme yapılmış, kalıcı geçiş ancak 1946'da gerçekleşmiştir. Takrir-i Sükûn 1929'a kadar sürdü. İstiklal Mahkemeleri ilk kez Millî Mücadele yıllarında (1920) kurulmuştu. Halifeliğin geri getirilmesi bu sürecin sonucu değildir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** İzmir Suikastı sorularında yargılayan mahkeme (İstiklal Mahkemesi) ve sonuç (muhalif ve İttihatçı kadroların tasfiyesi) sorulur; Millî Mücadele komutanlarının beraat ettiğini unutmayın.
 
 ## 6. Serbest Cumhuriyet Fırkası (1930)
 
@@ -183,7 +222,7 @@ SCF'nin programı ekonomide **liberal** bir çizgideydi: Devletin ekonomideki a�
 
 Fethi Bey'in **Eylül 1930**'da İzmir'e yaptığı gezide toplanan kalabalıklar, partiye büyük bir halk desteği olduğunu gösterdi; ancak bu kalabalıklar arasında Cumhuriyet ve inkılap karşıtı unsurların da bulunduğu, yer yer olaylar çıktığı görüldü. **Ekim 1930 belediye seçimlerinde** SCF bazı yerlerde başarı kazandı; seçimlerde baskı ve usulsüzlük yapıldığına dair karşılıklı suçlamalar Meclis'e taşındı. Tartışmaların, CHF'nin genel başkanı da olan Mustafa Kemal ile Fethi Bey'i karşı karşıya getirebileceğinin anlaşılması üzerine **Ali Fethi Bey, partiyi 17 Kasım 1930'da kendisi feshetti.** Parti yaklaşık üç ay yaşayabildi. Aynı dönemde kurulan bazı küçük partiler de kısa ömürlü oldu ve tek parti dönemi 1945'e kadar sürdü.
 
-:::ornek Örnek 4 — Karşılaştırma
+:::ornek Örnek 5 — Karşılaştırma
 Terakkiperver Cumhuriyet Fırkası ile Serbest Cumhuriyet Fırkası için aşağıdakilerden hangisi **ortak** bir özelliktir?
 
 A) Kendi kendini feshetme
@@ -194,6 +233,8 @@ E) Şeyh Sait İsyanı'yla ilişkilendirilme
 ---
 Her iki parti de ekonomide **liberal** bir program benimsemiştir. TCF kapatılmış, SCF ise kendini feshetmiştir. SCF'yi Ali Fethi kurmuş, TCF'nin genel başkanı Kâzım Karabekir'dir. Mustafa Kemal'in teşviki yalnız SCF için geçerlidir. Şeyh Sait İsyanı (1925) ile yalnız TCF ilişkilendirilmiştir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** SCF sorularında üç anahtar: 1929 bunalımı (neden), Ali Fethi Okyar (kurucu), kendini feshetme (sona eriş). TCF ile karşılaştırmada ortak nokta liberal ekonomi programıdır.
 
 ## 7. Menemen Olayı (23 Aralık 1930) ve Sonrası
 
@@ -212,7 +253,7 @@ Bölgede **sıkıyönetim** ilan edildi; olaya karışanlar **askerî mahkemede 
 - **Laiklik** vurgusu güçlendi; irtica olaylarına karşı daha kararlı bir tutum benimsendi.
 - Çok partili hayata geçiş denemelerine **uzun süre ara verildi**; tek parti yönetimi kurumsallaştı.
 
-:::ornek Örnek 5 — Yorum
+:::ornek Örnek 6 — Yorum
 Menemen Olayı'ndan sonra iktidar, bir yandan olayın faillerini yargılamış, diğer yandan Halkevleri gibi kurumlar aracılığıyla inkılapların geniş halk kitlelerine anlatılmasına ağırlık vermiştir.
 
 Bu yaklaşım, iktidarın aşağıdaki tespitlerden hangisini yaptığını **gösterir**?
@@ -225,6 +266,8 @@ E) Dış politikada yeni ittifaklara ihtiyaç duyulduğunu
 ---
 İktidarın yargılamanın yanı sıra eğitim ve kültür kurumlarıyla halka ulaşmaya çalışması, inkılapların kalıcılığı için **cezai tedbirlerin tek başına yetmeyeceğini**, toplumsal benimsemenin de gerektiğini düşündüğünü gösterir. İnkılapların her kesimce benimsendiği yargısı Menemen'in gösterdiği tabloyla çelişir. Çok partili hayat, liberal ekonomi ve dış ittifak seçenekleri metinle ilgisizdir; aksine bu dönemde devletçiliğe geçilmiştir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Menemen sorularında olayın sonuçlarını "inkılapları benimsetme" başlığında toplayın: Halkevleri, altı ilke, laiklik vurgusu. Yargılayan mahkemenin askerî mahkeme olduğunu unutmayın.
 
 ## 8. Diğer İç Güvenlik Olayları ve Ortak Özellikleri
 
@@ -249,6 +292,8 @@ Bu olayları karşılaştırdığımızda bazı **ortak özellikler** dikkat çe
 "Atatürk dönemindeki iç isyanların tamamı dış kışkırtmayla çıkmıştır" ya da "hepsi yalnızca dinî amaçlıdır" gibi **genellemeler** yanlıştır. Sınavda doğru kabul edilen ifade, bu olayların **inkılaplara ve merkezî otoriteye tepki** niteliği taşıdığı, bir kısmının da dış politika sorunlarıyla bağlantılı olduğudur. Ayrıca **Koçgiri İsyanı (1921)** Atatürk dönemi iç politikası değil, Millî Mücadele dönemindeki iç isyanlar arasında yer alır; Cumhuriyet dönemi olaylarıyla karıştırmayın.
 :::
 
+**Sınav ipucu:** İç isyan sorularında "tamamı", "yalnızca" gibi genelleme içeren seçenekleri eleyin; Koçgiri İsyanı'nın Millî Mücadele dönemine ait olduğunu hatırlayın.
+
 ## 9. Tek Parti Yönetiminin Kurumsallaşması (1931–1938)
 
 SCF ve Menemen deneyiminden sonra CHF, inkılapları kalıcı hâle getirmek için hem ideolojisini netleştirdi hem de devletle bütünleşti:
@@ -260,6 +305,26 @@ SCF ve Menemen deneyiminden sonra CHF, inkılapları kalıcı hâle getirmek iç
 - **1937:** Altı ilke **Anayasa**'ya girdi.
 
 Bu tabloyu değerlendirirken ihtiyatlı olmak gerekir. Tek parti yönetimi bir yandan muhalefetin ve basının sınırlandığı, olağanüstü mahkemelerin kullanıldığı bir dönemdir. Öte yandan bu dönemde Atatürk'ün iki kez muhalefet partisi kurulmasına izin vermesi ve teşvik etmesi, kadınlara siyasi hakların tanınması ve bağımsız milletvekili uygulaması, **çok partili demokrasinin uzun vadeli bir hedef** olarak görüldüğünü gösterir. Tarihçilerin çoğu, iki denemenin başarısızlığını toplumsal ve kurumsal altyapının henüz yeterince gelişmemiş olmasına ve muhalefetin inkılap karşıtları için bir sığınağa dönüşmesine bağlar. 1946'da gerçekleşen kalıcı çok partili hayata geçiş "Çağdaş Türk ve Dünya Tarihi" konusunda ele alınmıştır.
+
+:::ornek Örnek 7 — öncüllü
+Aşağıdakilerden hangileri 1931–1938 yılları arasında tek parti yönetiminin kurumsallaşması sürecinde gerçekleşmiştir?
+
+I. Kadınlara milletvekili seçme ve seçilme hakkının tanınması
+
+II. İçişleri Bakanının aynı zamanda partinin genel sekreteri olmasıyla parti-devlet bütünleşmesinin sağlanması
+
+III. Halkevlerinin açılması
+
+A) Yalnız I
+B) Yalnız III
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Halkevleri 1932'de açılmış (III), kadınlara milletvekili seçme ve seçilme hakkı 1934'te tanınmış (I), parti-devlet bütünleşmesi 1936'da sağlanmıştır (II). Üçü de bu dönemin gelişmeleridir; bu nedenle öncüllerden herhangi birini dışarıda bırakan seçenekler eksiktir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Kurumsallaşma sorularında yıl-olay eşleşmesi sorulur: 1931 altı ilke, 1932 Halkevleri, 1934 kadınlara milletvekilliği hakkı, 1936 parti-devlet bütünleşmesi, 1937 altı ilkenin anayasaya girmesi.
 
 ## 10. İç Politika ve Ekonomi Politikaları Arasındaki Bağlantılar
 
@@ -274,7 +339,7 @@ Atatürk dönemi iç politikası, ekonomi politikalarından bağımsız düşün
 
 Bu tablodan çıkan genel sonuç şudur: 1929 bunalımı **hem** halkın hoşnutsuzluğunu artırarak SCF'nin kurulmasına zemin hazırlamış **hem de** özel sektörün yetersizliğini ortaya koyarak devletçiliğe geçişi hızlandırmıştır. Yani aynı ekonomik kriz, iç politikada muhalefet denemesine, ekonomide ise devletin ağırlığının artmasına yol açmıştır. Devletçilik döneminin kurumları "Atatürk İnkılapları" konusunda ayrıntılı işlendiğinden burada yalnızca bağlantısı verilmiştir.
 
-:::ornek Örnek 6 — Çok yönlü yorum
+:::ornek Örnek 8 — Çok yönlü yorum
 1929 Dünya Ekonomik Bunalımı'nın Türkiye'deki etkileri düşünüldüğünde aşağıdakilerden hangisi bu bunalımla **ilişkilendirilemez**?
 
 A) Serbest Cumhuriyet Fırkası'nın kurulmasına zemin hazırlaması
@@ -285,6 +350,8 @@ E) Halkın iktidara yönelik hoşnutsuzluğunun artması
 ---
 TCF 1925'te, Şeyh Sait İsyanı gerekçesiyle kapatılmıştır; 1929 bunalımından dört yıl önce gerçekleşen bu olayın bunalımla ilgisi yoktur. Diğer seçenekler bunalımın ekonomik, toplumsal ve siyasi sonuçlarıdır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** 1929 bunalımı hem SCF'nin kurulmasına hem devletçiliğe geçişe bağlanır; bunalımdan önce gerçekleşen bir olayı (ör. TCF'nin kapatılması) bunalıma bağlayan seçenek yanlıştır.
 
 ## 11. Özet Tablo: Kronolojik Akış
 
@@ -310,6 +377,8 @@ TCF 1925'te, Şeyh Sait İsyanı gerekçesiyle kapatılmıştır; 1929 bunalım�
 **TCF: Kâzım Karabekir, 1924, kapatıldı (Şeyh Sait). SCF: Fethi Okyar, 1930, kendini feshetti (belediye seçimleri ve gerginlik).** • **Zincir 1: Şeyh Sait → Takrir-i Sükûn + İstiklal Mahkemeleri → TCF kapandı → inkılaplar hızlandı (şapka, tekke) → Musul zayıfladı.** • **Zincir 2: 1929 bunalımı → SCF → fesih → Menemen → altı ilke (1931) + Halkevleri (1932) + devletçilik.** • **Takrir-i Sükûn: 1925–1929 (2+2 yıl).** • **Menemen'i askerî mahkeme, Şeyh Sait ve İzmir Suikastı'nı İstiklal Mahkemesi yargıladı.**
 :::
 
+**Sınav ipucu:** Kronoloji sorularında tabloyu yıl paketleri hâlinde hatırlayın; aynı yıl içindeki olaylarda (ör. 1925 ve 1930) ay bilgisi sıralamayı belirler.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -320,11 +389,15 @@ TCF 1925'te, Şeyh Sait İsyanı gerekçesiyle kapatılmıştır; 1929 bunalım�
 4. **Disiplinler arası bağlantı:** İç politikanın dış politikaya (Musul) ve ekonomiye (liberalizm-devletçilik) etkisi.
 5. **Yorum soruları:** "Bu durum neyi gösterir?" tipindeki sorularda metnin söylediğinin ötesine geçen ifadeleri (ör. "tamamen", "hiçbir zaman", "yalnızca") eleyin.
 
-:::ornek Örnek 7 — Kronoloji
+:::ornek Örnek 9 — Kronoloji
 I. Takrir-i Sükûn Kanunu'nun kabul edilmesi
+
 II. Serbest Cumhuriyet Fırkası'nın kurulması
+
 III. Terakkiperver Cumhuriyet Fırkası'nın kurulması
+
 IV. İzmir Suikastı girişimi
+
 V. Halkevlerinin açılması
 
 Yukarıdaki gelişmelerin kronolojik sıralaması aşağıdakilerden hangisidir?
@@ -338,7 +411,7 @@ E) III – I – IV – V – II
 TCF Kasım 1924 (III), Takrir-i Sükûn Mart 1925 (I), İzmir Suikastı Haziran 1926 (IV), SCF Ağustos 1930 (II), Halkevleri Şubat 1932 (V). Takrir-i Sükûn'un TCF'den önce olduğunu düşündüren seçenek, isyanın parti kurulduktan sonra çıktığını gözden kaçırır. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 8 — Değerlendirme
+:::ornek Örnek 10 — Değerlendirme
 Atatürk döneminde iki kez muhalefet partisi kurulmuş, her ikisi de kısa sürede siyasi hayattan çekilmiştir. Bununla birlikte Atatürk, 1930'da ikinci muhalefet partisinin kurulmasını bizzat teşvik etmiş; 1935 seçimlerinde de bazı milletvekilliklerinin bağımsız adaylara bırakılması sağlanmıştır.
 
 Bu bilgilere dayanarak aşağıdaki yargılardan hangisine **ulaşılabilir**?
@@ -357,6 +430,8 @@ Muhalefetin teşvik edilmesi ve bağımsız milletvekili uygulaması, çok parti
 - Bu konuyu "Atatürk İnkılapları" konusundaki **yıllara göre inkılap tablosu** ile yan yana çalışın: Hangi iç politika olayından hemen sonra hangi inkılabın geldiğini görmek (ör. Takrir-i Sükûn → şapka ve tekke kanunları; Menemen → Halkevleri ve altı ilke) yorum sorularını kolaylaştırır.
 - TCF ve SCF için iki sütunlu bir karşılaştırma kartı hazırlayın: kurucu, tarih, neden, program, sona eriş, sonuç.
 - Şeyh Sait İsyanı'nı mutlaka "Atatürk Dönemi Dış Politika" konusundaki Musul sorunu ile birlikte tekrar edin.
+
+**Sınav ipucu:** Yorum sorularında metindeki bilginin ötesine geçen kesin yargıları eleyin; doğru seçenek genellikle metindeki iki bilgiyi birleştiren ölçülü bir ifadedir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB T.C. İnkılap Tarihi ve Atatürkçülük Dersi Öğretim Programı ile KPSS Genel Kültür–Tarih kapsamı esas alınarak; Takrir-i Sükûn Kanunu (1925), Mustafa Kemal Atatürk'ün Nutuk'u ve Cumhuriyet dönemi siyasi tarihine ilişkin genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. İsyanların nitelendirilmesi, dış etkilerin ağırlığı ve yargılama sonuçlarının ayrıntıları (idam ve mahkûmiyet sayıları gibi) kaynaklara göre farklılık gösterebildiğinden burada yalnızca genel kabul gören bilgilere yer verilmiştir. Gün ve ay bilgileri kaynaklarda küçük farklılıklarla verilebilir.

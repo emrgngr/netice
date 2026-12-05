@@ -26,6 +26,28 @@ Türkiye'de iki farklı bölge ayrımı öne çıkar:
 Coğrafi bölgelerde bir il birden çok bölgeye girebilir (Sivas, Kahramanmaraş, Bolu, Afyonkarahisar gibi); İBBS'de ise her il **tek bir** birime aittir, çünkü sistem idari sınırlara dayanır. "Kalkınma ajansları 7 coğrafi bölgeye göre kurulmuştur" ifadesi yanlıştır; ajanslar **İBBS Düzey 2'deki 26 bölgeye** göre kurulmuştur.
 :::
 
+:::ornek Örnek 1 — Kavram – örnek eşleştirme
+Aşağıda üç farklı bölge örneği verilmiştir:
+
+I. Mersin Limanı'na yük gönderen ve bu limandan ürün alan iç kesimlerin oluşturduğu alan
+
+II. Yağışın yetersiz, bozkırın hâkim olduğu ve akarsularının denize ulaşamadığı Konya Kapalı Havzası
+
+III. Çay tarımının yapıldığı Doğu Karadeniz kıyı kesimi
+
+Bu örnekler sırasıyla hangi bölge türüne aittir?
+
+A) İşlevsel – Doğal – Beşerî ve ekonomik
+B) Doğal – İşlevsel – Beşerî ve ekonomik
+C) Beşerî ve ekonomik – Doğal – İşlevsel
+D) İşlevsel – Beşerî ve ekonomik – Doğal
+E) Doğal – Beşerî ve ekonomik – İşlevsel
+---
+I, bir merkez (liman) ile çevresi arasındaki ilişki ve akışlara göre belirlendiği için **işlevsel (fonksiyonel)** bölgedir; limanın hinterlandı tipik bir örnektir. II, iklim, bitki örtüsü ve su ağı gibi doğal özelliklerin benzerliğine dayanır: **doğal (şekilsel)** bölge. III, bir tarım ürününün yetiştirilmesi gibi beşerî bir faaliyete göre tanımlanmıştır: **beşerî ve ekonomik** bölge. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Bölge türü sorularında ölçüte bakın: doğal özellik benzerliği doğal bölge, faaliyet benzerliği beşerî ve ekonomik bölge, merkez–çevre ilişkisi işlevsel bölgedir. Kalkınma ajanslarının İBBS Düzey 2'ye göre kurulduğunu unutmayın.
+
 ## 2. Yedi Coğrafi Bölgenin Ayrıntılı Özellikleri
 
 Aşağıda her bölge; bölümleri arasındaki farklar, ekonomik yapısı ve temel sorunlarıyla ele alınmıştır. Bölgelerin kısa ayırt edici özellikleri ve turizm değerlerinin listesi "Doğal Afetler ve Bölgesel Özellikler" konusundadır; burada bölüm düzeyine inilmektedir.
@@ -86,7 +108,7 @@ Temel sorunlar: **sert iklim ve kısa vejetasyon süresi**, ulaşımın zor ve p
 
 Temel sorunlar: yaz sıcaklığı ve kuraklık, sulama yapılan alanlarda **tuzlanma**, sanayinin birkaç merkezde toplanması, **doğurganlık ve nüfus artış hızının** Türkiye ortalamasının üzerinde olması ve eğitim–istihdam ihtiyacı.
 
-:::ornek Örnek 1 — Bölüm tanıma
+:::ornek Örnek 2 — Bölüm tanıma
 Türkiye'de bir bölümle ilgili şu bilgiler verilmiştir:
 - Kalkerli yapı nedeniyle yüzey suyu azdır, nüfus seyrektir.
 - Akdeniz'e paralel uzanan dağlık alanın içinde, Antalya Körfezi'nin doğusunda yer alır.
@@ -103,7 +125,7 @@ E) Yukarı Murat–Van Bölümü
 Antalya Körfezi'nin **doğusunda**, kalkerli yapısı nedeniyle suların yer altına sızdığı ve nüfusun seyrek olduğu alan **Taşeli Platosu**dur. Teke Yöresi körfezin **batısında**dır; Çukurova verimli bir delta ovası olup nüfus yoğunluğu fazladır; Göller Yöresi kuzeyde göllerle tanınır; Yukarı Murat–Van ise Doğu Anadolu'dadır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 2 — Bölge sorunları
+:::ornek Örnek 3 — Bölge sorunları
 Aşağıdakilerden hangisi Doğu Karadeniz Bölümü'nün temel sorunlarından biri **değildir**?
 
 A) Heyelan ve sel olaylarının sık yaşanması
@@ -114,6 +136,8 @@ E) Bölge dışına göç verilmesi
 ---
 Doğu Karadeniz kıyıları **ılıman ve her mevsim yağışlı** bir iklime sahiptir; kıyı kesiminde kışlar sert değildir. Uzun ve sert kışlar ile kısa vejetasyon süresi **Doğu Anadolu**'nun (özellikle Erzurum–Kars) temel sorunudur. Heyelan, dağınık yerleşme, düz alan kıtlığı ve göç ise Doğu Karadeniz'in bilinen sorunlarıdır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Bölüm ve bölge sorunu sorularında iklim özelliğini doğru bölgeye bağlayın: uzun ve sert kış Doğu Anadolu'nun, heyelan ve dağınık yerleşme Doğu Karadeniz'in, su kıtlığı İç Anadolu ve Güneydoğu'nun öne çıkan sorunlarıdır.
 
 ## 3. Ulaşım Ağları
 
@@ -164,7 +188,7 @@ Dış ticarette yük miktarı bakımından en çok kullanılan ulaşım türü d
 
 Havayolu, uzun mesafeli yolculuk, **turizm** ve değerli yük taşımacılığında öne çıkar. Yolcu sayısı bakımından **İstanbul Havalimanı, Sabiha Gökçen ve Antalya** havalimanları ilk sıralardadır; Dalaman ve Milas–Bodrum gibi havalimanlarının yaz aylarında yoğunlaşması **turizmin mevsimlik** karakterini yansıtır. Boru hatları (petrol ve doğal gaz) ise "Madenler, Enerji, Sanayi ve Ticaret" konusunda ele alınmıştır.
 
-:::ornek Örnek 3 — Ulaşım ve yer şekli
+:::ornek Örnek 4 — Ulaşım ve yer şekli
 Aşağıdakilerden hangisi, Ege Bölgesi'nde kıyı ile iç kesimler arasındaki ulaşımın Karadeniz ve Akdeniz bölgelerine göre **daha kolay** olmasının temel nedenidir?
 
 A) Bölgenin yağış miktarının az olması
@@ -175,6 +199,28 @@ E) Jeotermal kaynakların bol olması
 ---
 Ege'de dağlar **kıyıya dik** uzanır; aralarındaki **graben ovaları ve akarsu vadileri**, kıyıdan iç kesimlere doğal koridorlar oluşturur. Karadeniz ve Akdeniz'de ise dağlar kıyıya paralel bir duvar gibi uzandığından bağlantı ancak **geçitlerle** sağlanır. Yağış, nüfus dağılışı, kıyı uzunluğu ve jeotermal kaynaklar bu farkı açıklamaz. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 5 — Öncüllü
+Türkiye'deki ulaşım ile ilgili aşağıdaki ifadeler veriliyor:
+
+I. Türkiye'nin ilk yüksek hızlı tren hattı Ankara–Eskişehir hattıdır.
+
+II. Kabotaj hakkı, yabancı bayraklı gemilerin Türk limanları arasında serbestçe yolcu ve yük taşımasını ifade eder.
+
+III. Bir limanın gelişmesini belirleyen en önemli etmen, hinterlandının genişliği ve ekonomik canlılığıdır.
+
+Bu ifadelerden hangileri **doğrudur**?
+
+A) Yalnız I
+B) Yalnız III
+C) I ve II
+D) I ve III
+E) II ve III
+---
+I doğrudur: ilk YHT hattı 2009'da açılan Ankara–Eskişehir hattıdır. III de doğrudur: limanın gelişmesinde hinterlandın genişliği ve ekonomik canlılığı belirleyicidir. II yanlıştır: **kabotaj**, bir ülkenin kendi limanları arasındaki deniz taşımacılığı hakkıdır ve Türkiye'de 1926 tarihli Kabotaj Kanunu ile bu hak **Türk bayraklı gemilere** tanınmıştır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Ulaşım sorularında önce yer şeklinin etkisini (geçit, vadi, graben) değerlendirin; dış ticarette yük miktarında denizyolu, yurt içi taşımacılıkta karayolu ilk sıradadır.
 
 ## 4. Turizm
 
@@ -207,7 +253,7 @@ Liste zaman içinde genişlediğinden alan sayısı değişebilir; sınavda en �
 
 Turizmin planlı gelişmesi için **1982 tarihli 2634 sayılı Turizmi Teşvik Kanunu** ile turizm merkezleri ve kültür ve turizm koruma ve gelişim bölgeleri belirlenmiştir. Bugün hedef; turizmi tüm yıla yaymak, alternatif turizm türlerini geliştirmek ve **sürdürülebilir turizm** anlayışıyla doğal ve kültürel değerleri korumaktır.
 
-:::ornek Örnek 4 — UNESCO alanı ve il
+:::ornek Örnek 6 — UNESCO alanı ve il
 Aşağıdaki UNESCO Dünya Mirası alanı – il eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Hattuşa – Çorum
@@ -218,6 +264,20 @@ E) Çatalhöyük – Eskişehir
 ---
 **Çatalhöyük**, dünyanın bilinen en eski yerleşim alanlarından biri olup **Konya**'dadır (Çumra). Hattuşa Çorum'da (Boğazkale), Ani Kars'ta, Arslantepe Malatya'da, Afrodisias ise Aydın'ın Karacasu ilçesindedir. **Doğru cevap: E.**
 :::
+
+:::ornek Örnek 7 — Olumsuz kök
+Kıyı turizminin hızla geliştiği bir ilçeyle ilgili aşağıdaki değişimlerden hangisi turizmin **olumsuz** etkileri arasında **gösterilemez**?
+
+A) Kıyı şeridinde plansız ve yoğun yapılaşmanın artması
+B) Yaz aylarında su ve enerji tüketiminin kapasiteyi zorlaması
+C) Döviz girdisinin artması ve hizmet sektöründe istihdam olanaklarının genişlemesi
+D) İstihdamın büyük ölçüde mevsimlik bir nitelik kazanması
+E) Kıyıdaki verimli tarım arazilerinin yapılaşmaya açılması
+---
+Plansız yapılaşma (A), yaz aylarında altyapıya binen yük (B), **mevsimlik istihdam** (D) ve tarım arazilerinin kaybı (E), turizmin bilinen olumsuz etkileridir. Döviz girdisi ve hizmet sektöründe yeni iş olanakları (C) ise turizmin **olumlu ekonomik** etkileridir; dış ticaret açığının kapanmasına da katkı sağlar. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Turizm sorularında etkileri "olumlu – olumsuz" ve "ekonomik – çevresel – sosyal" eksenlerinde ayırın; UNESCO alanlarında ise alan–il eşleştirmesi en sık soru tipidir.
 
 ## 5. Bölgesel Kalkınma ve Projeler
 
@@ -297,7 +357,7 @@ Batı Karadeniz'in **taşkömürü ve demir-çelik** üretimine bağımlı ekono
 | **ZBK** | Batı Karadeniz | Kömür ve demir-çelik bağımlılığı; ekonomik çeşitlendirme |
 | **YHGP** | Orta Karadeniz | Havza yönetimi, taşkın ve erozyon kontrolü |
 
-:::ornek Örnek 5 — Proje–hedef eşleştirme
+:::ornek Örnek 8 — Proje–hedef eşleştirme
 Aşağıdaki bölgesel proje – öncelikli hedef eşleştirmelerinden hangisi **yanlıştır**?
 
 A) KOP – Havzalar arası su aktarımı ve modern sulama
@@ -312,6 +372,22 @@ E) GAP – Çay tarımının yaygınlaştırılması
 :::dikkat Sık yapılan hata: Projeleri bölgeye göre değil sorunlarına göre ezberleyin
 Her proje, bölgenin **en temel sorununa** yanıt olarak doğmuştur: GAP → kullanılmayan su ve toprak, KOP → su kıtlığı, DOKAP → dik arazi ve ulaşım, DAP → sert iklim ve hayvancılığa dayalı ekonomi, ZBK → kömüre bağımlılık. Bir seçenekte projeye bölgesinin doğasına aykırı bir hedef (GAP'ta çay, DOKAP'ta geniş ova sulaması, KOP'ta yayla turizmi) yazılmışsa o seçenek yanlıştır. Ayrıca **Malatya ve Elazığ GAP illeri değildir**; bunlar DAP kapsamındadır.
 :::
+
+:::ornek Örnek 9 — Vaka / proje tanıma
+Bir bölgesel gelişme projesinin çıkış noktası şöyle özetlenmiştir: "Bölge ekonomisi uzun süre taşkömürü madenciliği ve demir-çelik üretimine bağımlı kalmıştır. Madencilikteki istihdamın azalması, ekonominin çeşitlendirilmesini zorunlu kılmıştır. Safranbolu'nun kültür turizmi, kıyıdaki turizm değerleri ve Filyos Vadisi'ndeki liman ve sanayi bölgesi yatırımları öne çıkan hedeflerdir."
+
+Bu açıklama aşağıdaki projelerden hangisine aittir?
+
+A) ZBK
+B) DOKAP
+C) YHGP
+D) DAP
+E) KOP
+---
+Taşkömürü ve demir-çelik bağımlılığı, Safranbolu ve Filyos Vadisi, **Zonguldak–Bartın–Karabük (ZBK) Bölgesel Gelişme Projesi**'nin ayırt edici unsurlarıdır. DOKAP (B) yayla turizmi, çay ve fındıkla; YHGP (C) Yeşilırmak havzasında taşkın ve erozyon kontrolüyle; DAP (D) büyükbaş hayvancılık ve kış turizmiyle; KOP (E) Konya Ovası'nda su kıtlığı ve Mavi Tünel ile öne çıkar. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Proje sorularında her projeyi tek bir anahtar sözcükle eşleştirin: GAP – sulama ve enerji, KOP – Mavi Tünel, DOKAP – yayla turizmi, DAP – hayvancılık, ZBK – kömür bağımlılığı, YHGP – havza yönetimi.
 
 ## 6. Korunan Alanlar
 
@@ -330,7 +406,7 @@ Doğal ve kültürel değerlerin gelecek kuşaklara aktarılması için farklı 
 | **Ramsar alanı** | Uluslararası öneme sahip sulak alan | Manyas Gölü, Göksu Deltası, Sultan Sazlığı, Kızılırmak Deltası |
 | **Biyosfer rezervi** | UNESCO'nun "İnsan ve Biyosfer" programı kapsamında, koruma ile sürdürülebilir kullanımı birleştiren alan | **Camili (Artvin)**, Türkiye'nin ilk biyosfer rezervidir |
 
-:::ornek Örnek 6 — Koruma statüsü
+:::ornek Örnek 10 — Koruma statüsü
 "Bilim ve eğitim bakımından önem taşıyan, nadir ve tehlike altındaki ekosistemleri barındıran, yalnızca **bilimsel araştırma** amacıyla kullanılmasına izin verilen ve rekreasyona açılmayan alan" tanımı aşağıdakilerden hangisine aittir?
 
 A) Milli park
@@ -341,6 +417,8 @@ E) Özel çevre koruma bölgesi
 ---
 Kullanımın yalnızca **bilimsel amaçla** sınırlandırıldığı, en sıkı koruma statüsü **tabiatı koruma alanı**dır. Milli parklar ve tabiat parkları koruma ile birlikte halkın **dinlenme ve ziyaretine** açıktır; tabiat anıtı tek bir doğal varlığı ya da küçük bir alanı korur; ÖÇKB ise koruma ve planlamayı birlikte yürütür ve içinde yerleşme ve turizm bulunabilir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Koruma statüsü sorularında kullanım serbestliğine bakın: en sıkı statü tabiatı koruma alanıdır; millî park ve tabiat parkı ziyarete açıktır, tabiat anıtı tek bir doğal varlığı korur.
 
 ## 7. Özet Tablo
 
@@ -369,6 +447,8 @@ Kullanımın yalnızca **bilimsel amaçla** sınırlandırıldığı, en sıkı 
 - **Tabiatı koruma alanı** en sıkı statüdür; **milli park** halka açıktır.
 :::
 
+**Sınav ipucu:** Özet tablodaki proje–bölge–hedef üçlüsü doğrudan eşleştirme sorusuna dönüşür; tabloyu bir sütunu kapatarak tekrar edin.
+
 ## 8. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -384,6 +464,8 @@ Kullanımın yalnızca **bilimsel amaçla** sınırlandırıldığı, en sıkı 
 - Türkiye dilsiz haritası üzerinde 21 bölümü işaretleyin ve her bölüme iki ekonomik, bir doğal ipucu yazın.
 - Projeleri "bölge – kuruluş – temel sorun – simge yapı" dörtlüsüyle tabloya dökün (ör. KOP – 2011 – su kıtlığı – Mavi Tünel).
 - Bu konuyu "Doğal Afetler ve Bölgesel Özellikler" ile "Madenler, Enerji, Sanayi ve Ticaret" anlatımlarıyla birlikte tekrar edin; bölge sorularının çoğu bu üç konunun kesişiminden gelir.
+
+**Sınav ipucu:** Bu konudaki soruların çoğu harita ve eşleştirme bilgisine dayanır; liman, YHT hattı, UNESCO alanı ve proje illerini boş bir harita üzerinde işaretleyerek çalışın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Coğrafya Dersi Öğretim Programı'nın bölgeler, ulaşım, turizm ve bölgesel kalkınma ile ilgili kazanımları ve KPSS Genel Kültür–Coğrafya kapsamı esas alınarak; 2873 sayılı Milli Parklar Kanunu, 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu, 2872 sayılı Çevre Kanunu, 5449 sayılı Kalkınma Ajansları Kanunu, 2634 sayılı Turizmi Teşvik Kanunu ile ilgili kurumların yayımladığı genel bilgiler doğrultusunda özgün olarak hazırlanmıştır. Proje kapsamındaki il listeleri, hizmete giren ulaşım hatları, UNESCO listesi ve korunan alanların sayısı zaman içinde değişebilir; güncel durum için ilgili kurumların açıklamaları esas alınmalıdır.

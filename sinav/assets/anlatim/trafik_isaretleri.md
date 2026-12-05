@@ -24,6 +24,8 @@ Türkiye'de kullanılan işaretler, büyük ölçüde uluslararası standartlarl
 | Yer işaretlemeleri | Yol çizgileri, oklar, yaya geçidi çizgileri, yazılar |
 | Trafik görevlisinin işaretleri | Kol ve düdük işaretleri, el feneri ve ışıklı çubuk işaretleri |
 
+**Sınav ipucu:** "Trafik işareti nedir?" sorularında levha, ışık, yer işaretlemesi ve görevli işaretlerinin dördünün de kapsamda olduğunu unutmayın; işaretlere uyma zorunluluğu kanuni bir yükümlülüktür.
+
 ## 2. Uyulma Önceliği: Çelişki Olursa Kime Uyulur?
 
 Bir noktada birden fazla işaret bulunabilir ve bunlar zaman zaman birbiriyle çelişebilir: Örneğin trafik ışığı yeşil yanarken kavşakta görev yapan polis sizi durdurabilir. Böyle durumlar için mevzuat açık bir öncelik sırası koyar:
@@ -38,6 +40,22 @@ Bu sıralamanın mantığı **anlık ve somut olanın, sabit ve genel olandan ö
 :::dikkat Sık yapılan hata
 "Işık levhadan güçlüdür, o hâlde ışık görevliden de güçlüdür" ya da "yol çizgisi her zaman yere çizildiği için en kesin olandır" gibi akıl yürütmeler yanlıştır. Sıra ezberlenmelidir: **Görevli → Işık → Levha → Çizgi.** Sınavda "aşağıdakilerden hangisi yanlıştır?" kalıbında "Yol çizgileri görevli işaretinden önce gelir" gibi ters çevrilmiş ifadeler sıkça kullanılır.
 :::
+
+:::ornek Örnek 1 — Vaka / senaryo
+Bir sürücü kavşağa yaklaştığında kendi yönündeki trafik ışığı yeşil yanmaktadır. Kavşağın ortasında görev yapan trafik polisi ise sürücüye dönük olarak kolunu kaldırıp durma işareti vermektedir. Yol üzerinde de "ana yol" levhası bulunmaktadır.
+
+Bu durumda sürücünün yapması gereken aşağıdakilerden hangisidir?
+
+A) Görevlinin işaretine uyarak durmalıdır.
+B) Işık yeşil olduğu için kavşağa girmelidir.
+C) Ana yol levhası öncelik verdiği için geçmelidir.
+D) Korna çalarak görevliyi uyarmalı, sonra geçmelidir.
+E) Yavaşlayıp sağdan gelen yoksa geçmelidir.
+---
+Uyulma önceliği **görevli → ışık → levha → çizgi** biçimindedir. Görevlinin işareti, yeşil ışıktan da ana yol levhasından da önce gelir; bu nedenle sürücü durmalıdır. B, ışığı görevliden üstün tutar; C, levhayı görevliden üstün tutar. D'deki korna kullanımı hem gereksizdir hem de görevlinin talimatına aykırıdır. E ise görevlinin bulunduğu yerde uygulanmayan genel öncelik kuralına dayanır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Çelişki sorularında seçenekleri öncelik sırasına göre tarayın; en üst sıradaki işarete (görevli varsa görevliye) uyan seçenek doğrudur.
 
 ## 3. Levhaların Biçim ve Renk Dili
 
@@ -56,6 +74,8 @@ Levhaları tek tek ezberlemeden önce sistemin "alfabesini" öğrenmek gerekir. 
 | Beyaz daire üzerinde ince siyah/gri çapraz çizgiler | Yasak ve kısıtlamaların sonu |
 
 İki istisna biçimin özellikle seçildiğine dikkat edin: **DUR** levhası sekizgen, **YOL VER** levhası ters üçgendir. Bu biçimler başka hiçbir levhada kullanılmaz; böylece kar ya da çamurla kaplanmış, arkadan görülen ya da üzerindeki yazı okunamayan bir levha bile yalnızca biçiminden tanınabilir.
+
+**Sınav ipucu:** Levha sorularında üç adımı izleyin: biçimden grubu (üçgen, daire, kare), renkten emir mi yasak mı olduğunu, sembolden ayrıntıyı belirleyin.
 
 ## 4. Tehlike Uyarı Levhaları
 
@@ -90,7 +110,7 @@ Demiryolu geçidi soruları sınavların "klasiği"dir; çünkü mantık sezgiye
 
 Bariyersiz geçitlere yaklaşırken ayrıca geçide yakın mesafede, beyaz zemin üzerinde kırmızı çapraz çizgiler (X biçimi, "Andreas haçı" olarak da bilinir) bulunan levhalar ve geçide kalan mesafeyi gösteren, üzerinde kırmızı eğik bantlar bulunan dikdörtgen işaret direkleri görülebilir. Bant sayısı azaldıkça geçide yaklaşılmaktadır.
 
-:::ornek Örnek 1 — Levha tanıma
+:::ornek Örnek 2 — Levha tanıma
 Kırmızı çerçeveli, beyaz zeminli eşkenar üçgen bir levhanın içinde siyah renkte bir çit (bariyer) resmi bulunmaktadır.
 
 Bu levhayı gören sürücü aşağıdakilerden hangisini düşünmelidir?
@@ -103,6 +123,8 @@ E) İleride ücretli otoyol gişesi vardır.
 ---
 Kırmızı çerçeveli üçgen, levhanın **tehlike uyarı** levhası olduğunu gösterir; dolayısıyla B seçeneğindeki "yasak" anlamı bu biçimle verilmez (yasaklar dairesel levhalarla gösterilir). Çit resmi, ileride **bariyerle korunan** bir demiryolu geçidi olduğunu anlatır. A seçeneği lokomotif resimli levhanın anlamıdır. D ve E bilgi levhalarıyla (mavi zeminli dikdörtgen) gösterilir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Tehlike uyarı levhaları yasak getirmez, uyarır; "bu levha ... yasaklar" ifadesi içeren seçenekler üçgen levhalar için çeldiricidir.
 
 ## 5. Trafik Tanzim Levhaları: Yasaklama, Kısıtlama ve Mecburiyet
 
@@ -152,6 +174,34 @@ Mavi dairenin içindeki beyaz sembol, **yapılması zorunlu** davranışı göst
 "50" rakamı kırmızı çerçeveli beyaz dairede ise **en çok 50** (azami hız), mavi zeminli dairede ise **en az 50** (asgari hız) anlamına gelir. Soruda rakamın değil, **zemin ve çerçeve renginin** tarif edildiği kısma odaklanın. Kırmızı = sınır koyan yasak; mavi = zorunluluk.
 :::
 
+:::ornek Örnek 3 — Kavram eşleştirme
+Aşağıda bazı levhalar sözlü olarak tarif edilmiş ve sürücüden beklenen davranışlar verilmiştir.
+
+I. Kırmızı zeminli, beyaz "DUR" yazılı sekizgen levha
+
+II. Köşesi aşağıya bakan, kırmızı çerçeveli beyaz ters üçgen levha
+
+III. Mavi zeminli dairede beyaz "30" rakamı
+
+a. Yol açıksa durmadan, kavşaktaki önceliği olanlara yol vererek geçmek
+
+b. Uygun koşullarda 30 km/sa hızın altına inmemek
+
+c. Yol tamamen boş olsa bile tam duruş yapıp sonra geçmek
+
+Levhalarla davranışların doğru eşleştirmesi hangisidir?
+
+A) I-a, II-c, III-b
+B) I-b, II-a, III-c
+C) I-c, II-a, III-b
+D) I-c, II-b, III-a
+E) I-a, II-b, III-c
+---
+DUR levhası, yol boş olsa bile **tam duruşu** zorunlu kılar (I-c). YOL VER levhasında yol açıksa durmak zorunlu değildir; önceliği olanlara yol verilerek geçilir (II-a). Mavi zeminli dairedeki rakam **asgari hız sınırıdır** (III-b); kırmızı çerçeveli dairede olsaydı azami hız anlamına gelirdi. A ve E, DUR ile YOL VER levhalarının farkını karıştırır; B ve D ise mavi dairedeki rakamı yanlış yorumlar. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Aynı rakam iki farklı levhada sorulabilir: kırmızı çerçeveli dairede azami, mavi zeminli dairede asgari hızdır; DUR ile YOL VER farkı ise tam duruş zorunluluğudur.
+
 ## 6. Duraklama ve Park Levhaları
 
 Bu levhaları anlamak için önce iki kavramı ayırmak gerekir. **Duraklama**, aracın yolcu indirip bindirmek ya da yük almak/bırakmak gibi kısa süreli bir amaçla durdurulmasıdır. **Park**, aracın zorunluluk dışında, duraklama süresinden daha uzun süre bırakılmasıdır. Her park bir duruştur ama her duruş park değildir.
@@ -160,7 +210,7 @@ Bu levhaları anlamak için önce iki kavramı ayırmak gerekir. **Duraklama**, 
 - **Duraklamak ve park etmek yasaktır:** Mavi zeminli, kırmızı çerçeveli dairede **çarpı (X) biçiminde iki** kırmızı çizgi. Yolcu indirmek için bile durulamaz.
 - **Park yeri:** Mavi zeminli kare levhada beyaz büyük **"P"** harfi. Altına eklenen ek levhalar park süresi, ücret veya hangi araçlara ayrıldığı (ör. engelli figürü) gibi bilgileri verir.
 
-:::ornek Örnek 2 — Ayırt etme
+:::ornek Örnek 4 — Ayırt etme
 Mavi zeminli, kırmızı çerçeveli bir dairenin içinde çarpı biçiminde iki kırmızı çizgi bulunan levhanın bulunduğu yerde aşağıdaki davranışlardan hangisi **kurallara uygundur**?
 
 A) Yolcu indirmek için kısa süre durmak
@@ -171,6 +221,8 @@ E) Trafik akışına uyarak durmadan yoluna devam etmek
 ---
 Çarpı biçimli iki çizgi **hem duraklamayı hem parkı** yasaklar. A ve C duraklama, B park, D ise amacı ne olursa olsun duraklama niteliğinde bir duruştur; hepsi yasak kapsamındadır. Yasak yalnızca durmayı ilgilendirdiğinden trafik akışıyla devam etmek kurala uygundur. Tek çizgili levha olsaydı A ve C (duraklama) serbest olacaktı. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Duraklama ve park sorularında çizgi sayısını sayın: tek çizgi yalnız parkı, çarpı biçimli iki çizgi hem duraklamayı hem parkı yasaklar.
 
 ## 7. Bilgi Levhaları ve Yön Levhaları
 
@@ -198,7 +250,7 @@ Bilgi levhaları sürücüye yasak ya da tehlike değil, **yol hakkında yararl�
 
 Yerleşim yeri giriş ve çıkış levhaları da sınavda sorulabilir: Yerleşim yerinin adını taşıyan levha, **yerleşim yeri içi kurallarının** (ör. genel hız sınırının) başladığını; aynı adın üzeri kırmızı çizgiyle çizili levha ise bu kuralların bittiğini gösterir.
 
-:::ornek Örnek 3 — Renk kodu
+:::ornek Örnek 5 — Renk kodu
 Bir sürücü yolculuğu sırasında zemini **yeşil** olan bir yön levhasını izleyerek ilerlemektedir.
 
 Bu durumla ilgili aşağıdakilerden hangisi söylenebilir?
@@ -211,6 +263,8 @@ E) Sürücünün izlediği yol tek yönlüdür.
 ---
 Ülkemizde yeşil zemin otoyol yön levhalarına özgüdür. Kahverengi zemin turistik yerleri (A), beyaz zemin genellikle yerleşim içi yönlendirmeyi (C) gösterir. Yolda çalışma bir tehlike uyarısıdır ve üçgen levhayla verilir (D). Tek yönlü yol, mavi zemin üzerinde beyaz okla gösterilir (E). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Yön levhası renk sorularında yeşil = otoyol, mavi = şehirlerarası yol, kahverengi = turistik yer eşleşmesi yeterlidir.
 
 ## 8. Trafik Işıkları
 
@@ -240,7 +294,7 @@ Yeşil ışık bir **izin**dir, bir **zorunluluk** değildir. Aşağıdaki durum
 - Sireni ve ışıklı işaretleri çalışan **geçiş üstünlüğüne sahip** bir araç (ambulans, itfaiye, polis) kavşağa yaklaşıyorsa,
 - Trafik görevlisi durma işareti veriyorsa.
 
-:::ornek Örnek 4 — Davranış
+:::ornek Örnek 6 — Davranış
 Bir sürücü kavşağa yaklaştığı sırada trafik ışığında kırmızı ve sarı birlikte yanmaktadır. Sürücünün önünde bekleyen araç yoktur.
 
 Sürücünün yapması gereken davranış aşağıdakilerden hangisidir?
@@ -254,6 +308,22 @@ E) Geri manevra ile kavşaktan uzaklaşmalıdır.
 Kırmızı ve sarının birlikte yanması, kırmızının **hâlâ geçerli olduğunu** ve yeşilin yanacağını haber verir. Bu sırada kavşağa girmek (A, B) kırmızı ışık ihlalidir. Kırmızıda sağa dönüş, ancak ayrıca bir yeşil ok varsa mümkündür (C). Geri manevra (E) ise gereksiz ve tehlikelidir. **Doğru cevap: D.**
 :::
 
+:::ornek Örnek 7 — Vaka / ışık davranışı
+Gece saatlerinde bir kavşağa yaklaşan sürücü, ışıklı işaret cihazında yalnızca **sarı ışığın yanıp söndüğünü** görmektedir. Kavşakta sürücünün yolunda "yol ver" levhası bulunmaktadır.
+
+Sürücünün davranışı için aşağıdakilerden hangisi doğrudur?
+
+A) Fasılalı sarı ışık "geç" anlamına geldiğinden levhayı dikkate almadan geçmelidir.
+B) Işık bozuk sayıldığı için kavşakta tam durup ışığın düzelmesini beklemelidir.
+C) Fasılalı sarı ışık kırmızı ışık gibi değerlendirilir; yeşil yanana kadar beklemelidir.
+D) Hızını artırarak kavşağı bir an önce terk etmelidir.
+E) Yavaşlayıp dikkatle yaklaşmalı, levhaya uyarak önceliği olan araçlara yol vermelidir.
+---
+Fasılalı (yanıp sönen) sarı ışık **"yavaşla, dikkatli geç"** anlamındadır; bu durumda kavşaktaki öncelik **levhalara** göre belirlenir. Yolunda "yol ver" levhası bulunan sürücü, önceliği olan araçlara yol vererek geçer. A, levhayı yok sayar. B ve C yanlıştır; fasılalı sarı bir arıza işareti ya da kırmızı ışık değildir, tam duruş ve bekleme fasılalı kırmızıda söz konusudur. D ise "dikkatle geç" ilkesine aykırıdır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Işık sorularında en çok sarı, kırmızı + sarı ve fasılalı ışıklar sorulur; kırmızı + sarı birlikte yanarken hareket etmek kırmızı ışık ihlalidir.
+
 ## 9. Trafik Görevlisinin İşaretleri
 
 Trafik görevlisi kollarıyla, düdükle ve gerektiğinde ışıklı çubukla trafiği yönetir. İşaretlerin mantığını kavramak için **görevlinin gövdesini bir duvar gibi** düşünün: Göğsü ve sırtı "kapalı", kol hizası "açık"tır.
@@ -266,7 +336,7 @@ Trafik görevlisi kollarıyla, düdükle ve gerektiğinde ışıklı çubukla tr
 | Kolunu aşağı yukarı sallaması | Yavaşla |
 | Düdükle kısa ve sert uyarı | Dikkat çekme, durma işaretini destekleme |
 
-:::ornek Örnek 5 — Görevli işareti
+:::ornek Örnek 8 — Görevli işareti
 Kavşakta görev yapan trafik polisi kollarını iki yana açmış durumdadır ve sürücü A, polisin tam karşısından (yüzüne doğru) gelmektedir. Sürücü B ise polisin sağ kolunun hizasından gelmektedir.
 
 Buna göre aşağıdakilerden hangisi doğrudur?
@@ -279,6 +349,8 @@ E) Önce sağdan gelen olduğu için B, sonra A geçer.
 ---
 Kollar yana açıkken görevlinin **önü ve arkası kapalıdır**: Göğsüne veya sırtına doğru gelen sürücüler durur. Kol hizasından gelenlerin yolu ise açıktır. Bu nedenle A durur, B geçer. Görevli varken "sağdan gelene yol verme" kuralı (E) uygulanmaz; görevlinin işareti her şeyden önce gelir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Görevli işaretlerinde "önü ve arkası kapalı, yanları açık" kuralını uygulayın; görevli varken genel öncelik kuralları geçerli değildir.
 
 ## 10. Yol Çizgileri ve Yer İşaretlemeleri
 
@@ -301,7 +373,7 @@ Yol çizgileri, levhaların yetişemediği yerde sürücüye **sürekli** rehber
 - **Taralı alanlar (çapraz ya da balık kılçığı çizgiler):** Taşıtların girmemesi gereken, akışları ayıran alanlardır; üzerinden geçilmez ve buralarda durulmaz.
 - **Yazılar:** "OKUL", "DUR", "BUS" gibi yazılar ilgili kuralı destekler.
 
-:::ornek Örnek 6 — Çizgi yorumu
+:::ornek Örnek 9 — Çizgi yorumu
 Çift yönlü bir yolda yolun ortasında sürekli çizgi ile kesik çizgi yan yana çizilmiştir. Kesik çizgi, K şeridinde ilerleyen sürücü tarafında; sürekli çizgi ise L şeridinde ilerleyen sürücü tarafındadır.
 
 Buna göre aşağıdakilerden hangisi doğrudur?
@@ -315,7 +387,7 @@ E) Çizgiler yalnızca gece geçerlidir.
 Yan yana çizgilerde sürücü **kendi tarafındaki** çizgiye bakar. K tarafında kesik çizgi olduğu için K'deki sürücü, görüş ve trafik uygunsa çizgiyi geçebilir. L tarafında sürekli çizgi olduğundan L'deki sürücü geçemez. Çift sürekli çizgi olsaydı D doğru olurdu. Çizgilerin geçerliliği gece-gündüz ayrımına bağlı değildir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Öncüller
+:::ornek Örnek 10 — Öncüller
 Aşağıdaki levhalardan hangileri **trafik tanzim (yasaklama-kısıtlama)** levhası grubundadır?
 
 I. Kırmızı çerçeveli beyaz dairede siyah "70" rakamı
@@ -331,6 +403,8 @@ E) I, III ve IV
 ---
 I azami hız sınırını bildiren yasak levhasıdır. II, üçgen olduğu için tehlike uyarı (kaygan yol) levhasıdır. III park yasağı levhasıdır; duraklama-park levhaları da bir kısıtlama getirdiğinden kısıtlama niteliği taşır ve sınavlarda tanzim işaretleri kapsamında değerlendirilir. IV hastane bilgi levhasıdır. Kısıtlama getirenler I ve III'tür. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Yan yana çizgi sorularında sürücünün kendi tarafındaki çizgiye bakın; kesik çizgi tarafındaki sürücü geçebilir, sürekli çizgi tarafındaki geçemez.
 
 ## 11. Özet Tablo
 
@@ -355,6 +429,8 @@ I azami hız sınırını bildiren yasak levhasıdır. II, üçgen olduğu için
 **Üçgen uyarır, daire emreder, kare bilgilendirir.** Daire kırmızıysa "yapma", maviyse "yap". Rakam kırmızı çerçevedeyse tavan (azami), mavi zemindeyse taban (asgari) hızdır. Levha size ileride ne göreceğinizi söyler: bariyer resmi → bariyer var; lokomotif resmi → bariyer yok, treni sen fark edeceksin.
 :::
 
+**Sınav ipucu:** Özet tablodaki eşleşmeler, sınavda en sık görülen levha ve ışık sorularının tamamını kapsar; tabloyu iki yönlü (görselden anlama, anlamdan görsele) çalışın.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -371,6 +447,8 @@ I azami hız sınırını bildiren yasak levhasıdır. II, üçgen olduğu için
 - Levhaları grup grup çalışın; her grubu çalıştıktan sonra uygulamadaki soru bankasında yalnız o grubu çözün.
 - Benzer levhaları **çift hâlinde** tekrar edin: azami/asgari hız, park yasak/duraklama-park yasak, lokomotif/çit, ana yol/ana yol sonu, karşıdan gelene yol ver/geçiş önceliği sizindir.
 - Gerçek trafikte gördüğünüz levhaları sesli adlandırın; bu, sınav ve sürüş için en kalıcı tekrardır.
+
+**Sınav ipucu:** "Hangisi farklı gruptandır?" sorularında önce biçimleri karşılaştırın; tek farklı biçimdeki levha çoğunlukla cevaptır.
 
 :::dayanak Kaynak ve dayanak
 2918 sayılı Karayolları Trafik Kanunu (özellikle m. 47) ve Karayolları Trafik Yönetmeliği'nin trafik işaretlerine ilişkin hükümleri ile Karayolları Genel Müdürlüğü'nün trafik işaretleri standartları esas alınarak özgün olarak hazırlanmıştır. Levhaların ayrıntılı çizim ve renk tonları, yerleştirme mesafeleri ve bazı işaretlerin ek levhaları zaman içinde güncellenebilir; uygulamada ve sınavda güncel mevzuat ile MEB sürücü kursu ders materyalleri esas alınmalıdır.

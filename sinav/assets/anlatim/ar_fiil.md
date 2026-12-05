@@ -41,6 +41,8 @@ Arap gramercileri bu kalıpları göstermek için ف ع ل (f-'-l, "yapmak") kö
 
 Arapçada sözlükte fiilin temel biçimi olarak mastar değil, **üçüncü tekil eril mâzî** kullanılır. Bu nedenle كَتَبَ hem "yazdı" anlamında bir fiil hem de "yazmak" fiilinin sözlük maddesidir. Sınav sorularında "كَتَبَ fiilinin masdarı / muzârisi / ism-i fâili" gibi ifadeler bu nedenle sık görülür.
 
+**Sınav ipucu:** Bilinmeyen bir kelimenin anlamını tahmin etmek için önce üç harfli kökünü, sonra kalıbını bulun; sınavdaki uzun kelimelerin çoğu bilinen bir kökün mezîd veya türemiş biçimidir.
+
 ## 2. Mâzî Fiil (Geçmiş Zaman)
 
 Mâzî fiil, konuşma anından önce gerçekleşmiş ve tamamlanmış işi anlatır. Türkçeye çoğunlukla **"-dı"** ile, bağlama göre **"-mış"** ile aktarılır. Mâzî fiilde şahıs **sona eklenen eklerle** gösterilir; fiilin başı değişmez.
@@ -74,6 +76,22 @@ Tabloda dikkat edilecek üç nokta vardır:
 Mâzî fiil **مَا** ile olumsuz yapılır: مَا كَتَبْتُ (mâ ketebtu — yazmadım). Ancak Modern Standart Arapçada geçmişte olumsuzluk için çok daha sık **لَمْ + meczûm muzâri** kullanılır: لَمْ أَكْتُبْ (lem ektub — yazmadım). Sınavda iki yapı da doğru kabul edilir; ancak "لَمْ + mâzî" (لَمْ كَتَبْتُ) **her zaman yanlıştır**.
 
 **قَدْ + mâzî**, işin gerçekleştiğini vurgular ve çoğu zaman yakın geçmişi bildirir: قَدْ وَصَلَ الْقِطَارُ (kad vasale'l-kıtâru — tren gerçekten/az önce geldi). Bu yapı **لَقَدْ** biçiminde daha da güçlendirilebilir: لَقَدْ نَجَحْتَ (lekad necahte — Gerçekten başardın).
+
+:::ornek Örnek 1 — Ek seçimi (mâzî şahıs eki)
+يَا فَاطِمَةُ، هَلْ ---- الرِّسَالَةَ؟
+
+(Fatma, mektubu yazdın mı?)
+
+A) كَتَبْتِ
+B) كَتَبْتَ
+C) كَتَبْتُ
+D) كَتَبَتْ
+E) كَتَبْتُمْ
+---
+Hitap edilen kişi Fatma'dır; ikinci tekil **dişil** şahıs için mâzî eki esreli tâdır: *ketebti* (sen-kadın yazdın). B (*ketebte*) erkeğe hitaptır; C (*ketebtu*) "ben yazdım", D (*ketebet*) "o (kadın) yazdı" anlamındadır; E (*ketebtum*) erkek çoğula hitaptır. Bu soru tipinde şıklar yalnız son harekeyle ayrıldığından seslenme edatından (يَا) sonra gelen ismin cinsiyetini ve sayısını mutlaka not edin. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Harekeli şıklarda كَتَبْتَ / كَتَبْتِ / كَتَبْتُ ayrımı yalnız son harekeyle yapılır; cümlede seslenilen kişinin cinsiyetini ve konuşanın kim olduğunu mutlaka belirleyin. لَمْ + mâzî içeren şık her zaman yanlıştır.
 
 ## 3. Muzâri Fiil (Şimdiki ve Geniş Zaman)
 
@@ -127,6 +145,20 @@ Bu bilgi özellikle **emir** yaparken önem kazanır (bkz. bölüm 5): muzâride
 Gelecek zamanın olumsuzu için سَـ veya سَوْفَ ile لَنْ yan yana getirilmez. "سَلَنْ أَذْهَبَ" ya da "لَنْ سَأَذْهَبُ" biçimleri yanlıştır; doğrusu yalnızca **لَنْ أَذْهَبَ** (gitmeyeceğim). Benzer biçimde "سَوْفَ لَا أَذْهَبُ" yapısı bazı basın metinlerinde görülse de standart dil bilgisinde tercih edilen biçim لَنْ'dir; sınavda şıklar arasında لَنْ + mansûb muzâri varsa doğru cevap odur. Bir başka tuzak da لَنْ'den sonra fiili ötreli bırakmaktır: "لَنْ أَذْهَبُ" yanlıştır.
 :::
 
+:::ornek Örnek 2 — Türkçeden Arapçaya çeviri (olumsuz gelecek)
+"Yarın okula gitmeyeceğim." cümlesinin Arapça karşılığı aşağıdakilerden hangisidir?
+
+A) مَا ذَهَبْتُ إِلَى الْمَدْرَسَةِ غَدًا.
+B) لَمْ أَذْهَبْ إِلَى الْمَدْرَسَةِ غَدًا.
+C) سَأَذْهَبُ إِلَى الْمَدْرَسَةِ غَدًا.
+D) لَنْ أَذْهَبَ إِلَى الْمَدْرَسَةِ غَدًا.
+E) لَنْ أَذْهَبُ إِلَى الْمَدْرَسَةِ غَدًا.
+---
+Geleceğin olumsuzu **لَنْ + mansûb muzâri** ile kurulur: *len ezhebe* (gitmeyeceğim). A ve B geçmişin olumsuzudur ve غَدًا (yarın) ile çelişir. C olumlu gelecektir (gideceğim). E'de لَنْ kullanılmış ama fiil ötreli (merfû) bırakılmıştır; لَنْ nasb edatı olduğu için fiil üstünle bitmelidir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Özne هِيَ ise ي ile başlayan, أَنَا ise أ dışındaki harfle başlayan muzâri şıklarını hemen eleyin; muzâri harfi şahsın ilk göstergesidir.
+
 ## 4. Muzârinin İ'râbı: Merfû, Mansûb ve Meczûm
 
 Mâzî ve emir fiiller **mebnîdir**, yani cümledeki konuma göre sonları değişmez. Muzâri ise **mu'rebdir**: önüne gelen edata göre üç hâlden birine girer. Bu bölüm, YDS ve YÖKDİL Arapça dil bilgisi sorularının en sık başvurduğu konudur.
@@ -177,7 +209,7 @@ Sonu ـَانِ ، ـُونَ ، ـِينَ ile biten muzâri biçimlerine **ef'
 
 **Dişil çoğul nûnu** (ـْنَ) ise bir zamirdir, i'râb işareti değildir; bu nedenle hiçbir edatla düşmez: هُنَّ يَكْتُبْنَ → لَنْ يَكْتُبْنَ → لَمْ يَكْتُبْنَ. Sınavda "لَمْ يَكْتُبْ" şıkkının dişil çoğul özneye uygun gibi gösterilmesi klasik bir çeldiricidir.
 
-:::ornek Örnek 1 — Nasb ve beş fiil
+:::ornek Örnek 3 — Nasb ve beş fiil
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 يُرِيدُ الطُّلَّابُ أَنْ ---- فِي الْمُسَابَقَةِ.
@@ -192,6 +224,8 @@ E) يُشَارِكُ
 ---
 أَنْ muzâriyi **mansûb** yapar. Öğrenciler (الطُّلَّابُ) eril çoğul ve daha önce geçtiği için ikinci fiil de çoğul olmalıdır (أَنْ'den sonraki fiilin öznesi gizli zamir "onlar"dır). يُشَارِكُونَ beş fiilden biridir; nasb hâlinde nûnu düşer ve sona yazıda elif eklenir: **يُشَارِكُوا**. A merfû biçimdir, أَنْ'den sonra kullanılamaz. C dişil çoğuldur; özne erkek öğrencilerdir. D mâzîdir; أَنْ + mâzî "-mış olması" anlamı verir ve "istiyor" ile bağdaşmaz. E tekildir; fiilden sonra gelen ikinci fiilin öznesi önceden geçen çoğul isme döndüğü için tam uyum gerekir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Edatı görünce fiilin sonunu kontrol edin: لَنْ / أَنْ / كَيْ üstün, لَمْ / لَا (nehiy) cezm ister; beş fiilde ise iki durumda da nûn düşer.
 
 ## 5. Emir ve Olumsuz Emir
 
@@ -232,7 +266,7 @@ Emir fiilinden sonra el- takılı bir kelime gelirse son sükûn esreye döner: 
 
 **Üçüncü şahsa ve birinci şahsa emir**, lâm-ı emr ile yapılır: لِيَكْتُبْ (yazsın), لِنَذْهَبْ (gidelim). Bu lâm, önüne وَ veya فَ gelince sükûnlu okunur: وَلْيَكْتُبْ ، فَلْنَذْهَبْ.
 
-:::ornek Örnek 2 — Olumsuz emir
+:::ornek Örnek 4 — Olumsuz emir
 "Toplantıda telefonlarınızı kullanmayın!" (erkeklere) cümlesinin Arapçası hangisidir?
 
 A) لَا تَسْتَخْدِمُونَ هَوَاتِفَكُمْ فِي الِاجْتِمَاعِ!
@@ -243,6 +277,8 @@ E) لَنْ تَسْتَخْدِمُوا هَوَاتِفَكُمْ فِي ال�
 ---
 Olumsuz emir, lâ-yı nâhiye + **meczûm muzâri** ile kurulur. تَسْتَخْدِمُونَ beş fiilden biridir; cezmde nûnu düşer: **لَا تَسْتَخْدِمُوا**. A'da nûn düşmemiştir; bu cümle "kullanmıyorsunuz" anlamında bir bildirme cümlesidir. C'de لَا emir kalıbının önüne getirilmiştir; Arapçada bu yapı yoktur. D "kullanmadınız" (geçmiş olumsuz), E "kullanmayacaksınız" (gelecek olumsuz) anlamındadır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Emir sorularında önce muzârinin ayn harekesine bakın: ötreliyse emir hemzesi ötreli (اُكْتُبْ), değilse esrelidir (اِجْلِسْ). Olumsuz emir لَا + meczûm muzâri ile kurulur, emir kalıbıyla kurulmaz.
 
 ## 6. Fiil–Özne Uyumu
 
@@ -268,9 +304,23 @@ Arapçada fiil cümlesinin doğal sırası **fiil + özne (fâil) + nesne (mef'�
 
 Erkek insanları gösteren **kırık çoğullarla** fiil önce geldiğinde dişil fiil de kullanılabilir (قَالَتِ الرِّجَالُ), ancak eril tekil kullanım (قَالَ الرِّجَالُ) çok daha yaygındır ve sınavda esas alınan budur.
 
+:::ornek Örnek 5 — Hatalı cümleyi bulma (fiil–özne uyumu)
+Aşağıdaki cümlelerin hangisinde fiil–özne uyumu bakımından bir **yanlışlık** vardır?
+
+A) وَصَلَتِ الطَّائِرَاتُ مُتَأَخِّرَةً.
+B) الْمُهَنْدِسُونَ حَضَرُوا الِاجْتِمَاعَ.
+C) سَافَرَ الطُّلَّابُ إِلَى مِصْرَ.
+D) الْكُتُبُ وَصَلَتْ أَمْسِ.
+E) الطَّالِبَاتُ ذَهَبَ إِلَى الْمَكْتَبَةِ.
+---
+E'de özne (الطَّالِبَاتُ, kız öğrenciler) fiilden **önce** gelmiştir; bu durumda fiil sayı ve cinsiyette tam uymalıdır: *et-tâlibâtu zehebne*. Eril tekil ذَهَبَ hem cinsiyet hem sayı bakımından yanlıştır. A'da akıl dışı çoğul özne (uçaklar) dişil tekil fiil almıştır. B'de özne önce geldiği için fiil çoğuldur. C'de fiil önce geldiği için tekil kalmıştır. D'de akıl dışı çoğul özne önce gelmiş, fiil dişil tekildir. **Doğru cevap: E.**
+:::
+
 :::dikkat Sık yapılan hata: Türkçedeki gibi her zaman çoğul fiil kullanmak
 Türkçede "Öğrenciler geldiler" ile "Öğrenciler geldi" ikisi de doğrudur; Arapçada ise fiilin yeri belirleyicidir. **Fiil isimden önceyse** "ذَهَبُوا الطُّلَّابُ" yanlıştır; doğrusu ذَهَبَ الطُّلَّابُ. **İsim önceyse** "الطُّلَّابُ ذَهَبَ" yanlıştır; doğrusu الطُّلَّابُ ذَهَبُوا. Akıl dışı çoğullarda ise iki durumda da fiil dişil tekildir: الْكُتُبُ وَصَلَتْ (Kitaplar ulaştı). "الْكُتُبُ وَصَلُوا" yalnız insanlar için kullanılabilecek bir biçimdir.
 :::
+
+**Sınav ipucu:** Fiil özneden önceyse tekil, sonraysa çoğul düşünün; akıl dışı çoğulda her iki sırada da dişil tekil fiil arayın.
 
 ## 7. Geçişlilik ve Harf-i Cerle Kullanılan Fiiller
 
@@ -299,6 +349,22 @@ Pek çok fiil ise nesnesine **belirli bir harf-i cerle** bağlanır. Harf-i cer 
 | اِشْتَمَلَ عَلَى | kapsadı, içerdi | يَشْتَمِلُ الْكِتَابُ عَلَى عَشَرَةِ فُصُولٍ — Kitap on bölüm içeriyor. |
 
 قَامَ بِـ yapısı modern basın dilinde çok sık kullanılır ve Türkçeye çoğu zaman "yaptı, gerçekleştirdi" ya da doğrudan masdarın fiil karşılığıyla aktarılır: قَامَ الْوَزِيرُ بِزِيَارَةٍ إِلَى أَنْقَرَةَ (Bakan Ankara'yı ziyaret etti).
+
+:::ornek Örnek 6 — Edat seçimi (harf-i cerle kullanılan fiil)
+حَصَلَتْ أُخْتِي ---- مِنْحَةٍ دِرَاسِيَّةٍ.
+
+(Kız kardeşim bir öğrenim bursu kazandı.)
+
+A) عَنْ
+B) إِلَى
+C) فِي
+D) عَلَى
+E) مِنْ
+---
+"Elde etmek, kazanmak" anlamındaki fiil حَصَلَ عَلَى kalıbıyla kullanılır: *hasalet uhtî alâ minhatin dirâsiyyetin*. A ile kurulan bir yapı bu fiilde yoktur; B "-e doğru", C "içinde", E "-den" anlamı katar ve hiçbiri "kazandı" anlamını vermez. Bu tür sorularda fiil–harf-i cer ikililerini kelime olarak değil, kalıp olarak ezberlemek gerekir. Harf-i cerden sonra gelen مِنْحَةٍ ve sıfatı دِرَاسِيَّةٍ da mecrûrdur. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Fiilden sonraki harf-i ceri boşaltan sorular çok yaygındır; tablodaki fiil–harf-i cer ikililerini örnek cümleleriyle birlikte tekrar edin.
 
 ## 8. Mezîd Fiiller: Babların Anlam ve Biçimi
 
@@ -338,6 +404,22 @@ Mezîd fiillerden **ism-i fâil** ve **ism-i mef'ûl** yapmanın genel kuralı �
 Türkçedeki pek çok Arapça kökenli kelime bu masdar kalıplarıdır: **tedris, takdir, tasdik** (tef'îl), **müsaade, mücadele, mükâfat** (mufâ'ale), **ihtiyaç, intihap, ictimâ** (ifti'âl), **inkılap, infilak** (infi'âl), **istikbal, istihdam, istiklal** (istif'âl), **teşekkür, tekâmül, tesadüf** (tefe''ul, tefâ'ul), **irsal, inşa, ikram** (if'âl). Bir kelimenin Türkçedeki biçimi babını tanımanıza, babı da Arapça muzârisini ve ism-i fâilini doğru kurmanıza yardım eder. Örneğin "istihdam" تَسْتَخْدِمُ ile, "ictimâ" اِجْتِمَاعٌ ile aynı kalıptadır.
 :::
 
+:::ornek Örnek 7 — Eş anlam
+هٰذَا الْبَرْنَامَجُ يُسْتَخْدَمُ فِي الْجَامِعَاتِ.
+
+Cümlesindeki يُسْتَخْدَمُ fiiline anlamca **en yakın** fiil aşağıdakilerden hangisidir?
+
+A) يُسْتَعْمَلُ
+B) يُسْتَقْبَلُ
+C) يُسْتَمَعُ
+D) يُسْتَطَاعُ
+E) يُسْتَيْقَظُ
+---
+Cümle "Bu program üniversitelerde kullanılıyor." anlamındadır. اِسْتَخْدَمَ (kullandı) ile اِسْتَعْمَلَ (kullandı) eş anlamlıdır ve ikisi de X. babdandır; edilgen muzârileri *yustahdemu* ve *yusta'melu* biçimindedir. B "karşılanıyor", C "dinleniyor" (üstelik اِسْتَمَعَ VIII. babdandır ve إِلَى ile kullanılır), D "güç yetiriliyor", E ise "uyandırılıyor" gibi anlamsız bir edilgen biçimdir. Şıkların hepsinin اِسْتَـ ile başlaması, anlamı değil kalıbı ezberleyen adayı yanıltmak içindir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Muzâri harfi ötreliyse fiil dört harfli (II, III, IV. bab) bir kalıptandır; ism-i fâil ile ism-i mef'ûlü ayırmak için sondan önceki harfin harekesine (esre/üstün) bakın.
+
 ## 9. Masdar ve Türemiş İsimler
 
 ### Masdar
@@ -373,7 +455,7 @@ Masdar, cümlede isim gibi her göreve girebilir: الْقِرَاءَةُ مُ�
 
 İsm-i fâil cümlede hem isim (كَاتِبٌ مَشْهُورٌ "ünlü bir yazar") hem de fiil gibi iş bildiren bir sıfat olarak kullanılabilir: أَنَا ذَاهِبٌ إِلَى السُّوقِ (Çarşıya gidiyorum / gitmekteyim). Bu kullanım özellikle hareket fiillerinde yaygındır ve Türkçeye şimdiki zamanla çevrilir.
 
-:::ornek Örnek 3 — Türemiş isim
+:::ornek Örnek 8 — Türemiş isim
 "اِسْتَقْبَلَ" (karşıladı) fiilinden türeyen ve "karşılanan, gelecek" anlamlarıyla bilinen ism-i mef'ûl hangisidir?
 
 A) اِسْتِقْبَالٌ
@@ -384,6 +466,8 @@ E) مَقْبُولٌ
 ---
 اِسْتَقْبَلَ X. babdandır (اِسْتَفْعَلَ). Muzârisi يَسْتَقْبِلُ'dir. İsm-i mef'ûl yapmak için muzâri harfi مُـ olur ve sondan önceki harf **üstün** alır: **مُسْتَقْبَلٌ** (müstakbel — gelecek). A masdardır (istikbal — karşılama). B ism-i fâildir (karşılayan; ayrıca "alıcı"). D sülâsî kökten ism-i fâil (kabul eden, uygun), E sülâsî kökten ism-i mef'ûldür (kabul edilmiş); kalıp olarak X. babla ilgisi yoktur. Türkçedeki "müstakbel" kelimesi tam olarak bu ism-i mef'ûldür. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Çeviri sorularında masdar çoğu zaman Türkçe "-me/-ma" ya da isim ile karşılanır; ism-i fâil "-en/-an", ism-i mef'ûl "-ilen/-ılan" anlamı verir.
 
 ## 10. Edilgen (Meçhûl) Fiil
 
@@ -406,7 +490,7 @@ Edilgen fiil de nâib-i fâille fiil–özne uyumu kurallarına uyar: كُتِب
 
 **Harekesiz metinlerde** etken ve edilgen biçimler aynı yazılır (كتب). Hangisinin kastedildiğini cümlenin yapısı gösterir: fiilden sonra gelen isim nesne gibi duruyorsa ve başka özne yoksa edilgen okumak gerekir. YDS/YÖKDİL okuma metinlerinde haber dilinde sık görülen يُعْتَبَرُ (sayılır, kabul edilir), يُقَالُ (denir), يُتَوَقَّعُ (beklenir), تُعْتَبَرُ … مِنْ أَهَمِّ (… en önemlilerinden sayılır) kalıplarını edilgen okumayı alışkanlık hâline getirin.
 
-:::ornek Örnek 4 — Edilgen fiil
+:::ornek Örnek 9 — Edilgen fiil
 Aşağıdaki cümlenin Türkçesi hangisidir?
 
 يُعْتَبَرُ التَّعْلِيمُ مِنْ أَهَمِّ عَوَامِلِ التَّنْمِيَةِ.
@@ -419,6 +503,8 @@ E) Eğitimde en önemli etken kalkınmadır.
 ---
 يُعْتَبَرُ, VIII. babdaki اِعْتَبَرَ (saydı, kabul etti) fiilinin **edilgen muzârisidir**: muzâri harfi ötreli, sondan önceki harf üstünlüdür. Ardından gelen التَّعْلِيمُ **merfû** olduğu için nesne değil nâib-i fâildir: "Eğitim … sayılır." مِنْ أَهَمِّ "en önemlilerinden", عَوَامِلِ التَّنْمِيَةِ "kalkınmanın etkenleri" demektir. A etken okumaya dayanır (يَعْتَبِرُ); bu okumada التَّعْلِيمَ mansûb olmalıydı. C ve E anlamı çarpıtır; D ise isimlerin görevlerini tersine çevirir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Edilgen fiilde ilk harf ötrelidir (كُتِبَ ، يُكْتَبُ); çeviri sorularında "tarafından" ifadesi yerine çoğu zaman özne hiç söylenmez.
 
 ## 11. İlletli (Mu'tel) Fiiller
 
@@ -455,7 +541,7 @@ Nâkıs fiillerin mâzîsinde de şahıs ekleri gelince son harf asıl biçimine
 
 **Mehmûz** (kökünde hemze bulunan) fiillerin çoğu düzenli çekilir: سَأَلَ / يَسْأَلُ (sordu), قَرَأَ / يَقْرَأُ (okudu). Ancak üç sık fiilin emri kısalır: أَخَذَ → **خُذْ** (al), أَكَلَ → **كُلْ** (ye), أَمَرَ → **مُرْ** (emret).
 
-:::ornek Örnek 5 — Ecvef fiilin cezmi
+:::ornek Örnek 10 — Ecvef fiilin cezmi
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 لَمْ ---- الْحَقِيقَةَ لِأَحَدٍ.
@@ -470,6 +556,8 @@ E) أَقُولْ
 ---
 لَمْ muzâriyi **cezm eder** ve geçmişte olumsuzluk bildirir. قَالَ ortası illetli (ecvef) bir fiildir (ق و ل); muzârisi أَقُولُ'dur. Cezmde son harf sükûn alınca uzun û ile sükûn yan yana gelir; bu yüzden و düşer ve fiil **أَقُلْ** olur. A merfû, C mansûb biçimdir. D mâzîdir; لَمْ'den sonra mâzî kullanılmaz. E, illet harfini koruyarak sükûn eklenmiş hatalı bir biçimdir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Ecvef ve nâkıs fiillerde cezm ve emir hâlinde illet harfi düşer (لَمْ يَقُلْ ، لَمْ يَدْعُ); illet harfini koruyan şık genellikle çeldiricidir.
 
 ## 12. Zaman, Görünüş ve Kip Bileşimleri
 
@@ -495,7 +583,7 @@ Arapçada fiil kalıbı yalnızca iki temel zaman (mâzî ve muzâri) gösterir;
 قَدْ'nin anlamı, ardından gelen fiilin türüne bağlıdır. **قَدْ + mâzî** kesinlik ve gerçekleşme bildirir: قَدْ نَجَحَ "(gerçekten) başardı". **قَدْ + muzâri** ise ihtimal ya da seyreklik bildirir: قَدْ يَنْجَحُ "belki başarır, başarabilir". Çeviri sorularında قَدْ + mâzî'yi "belki başardı" diye çeviren şık yanlıştır. Ayrıca قَدْ ile fiil arasına olumsuzluk edatı giremez: "قَدْ لَا" biçimi modern dilde görülse de "قَدْ لَمْ" yanlıştır.
 :::
 
-:::ornek Örnek 6 — Zaman bileşimi (çeviri)
+:::ornek Örnek 11 — Zaman bileşimi (çeviri)
 "Polis geldiğinde hırsız kaçmıştı." cümlesinin Arapçası hangisidir?
 
 A) عِنْدَمَا وَصَلَتِ الشُّرْطَةُ كَانَ اللِّصُّ يَهْرُبُ.
@@ -507,7 +595,7 @@ E) عِنْدَمَا وَصَلَتِ الشُّرْطَةُ لَمْ يَهْ�
 "-mişti" anlamı, yani geçmişteki bir olaydan **önce tamamlanmış** iş, **كَانَ قَدْ + mâzî** ile verilir: كَانَ اللِّصُّ قَدْ هَرَبَ. A'daki كَانَ + muzâri "kaçıyordu" anlamındadır (süreç). B geniş zamanlıdır ("polis geldiğinde hırsız kaçar"). D'de geçmiş ile gelecek zaman tutarsızdır. E "kaçmadı" diyerek anlamı tersine çevirir. Ayrıca الشُّرْطَةُ dişil olduğu için fiil وَصَلَتْ biçimindedir; okunuşta sonraki el- nedeniyle sükûn esreye döner. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — لَمْ ve nâkıs fiil
+:::ornek Örnek 12 — لَمْ ve nâkıs fiil
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 لَمْ ---- الطَّالِبُ عَنِ السُّؤَالِ بِسَبَبِ الْخَوْفِ.
@@ -523,7 +611,7 @@ E) يُجِيبُوا
 أَجَابَ / يُجِيبُ IV. babdan ve ortası illetli (ج و ب) bir fiildir. لَمْ muzâriyi cezm eder; uzun î ile sükûn yan yana gelince ي düşer: **لَمْ يُجِبْ** (okunuşta sonraki el- nedeniyle لَمْ يُجِبِ الطَّالِبُ). A merfû, B mansûb biçimdir; D mâzîdir ve لَمْ'den sonra kullanılmaz. E çoğuldur; fiil özneden önce geldiği için tekil olmalıdır. Ayrıca أَجَابَ fiilinin nesnesine عَنْ ile bağlandığına dikkat edin: أَجَابَ عَنِ السُّؤَالِ (soruyu cevapladı). **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 8 — Mezîd fiil ve anlam
+:::ornek Örnek 13 — Mezîd fiil ve anlam
 Aşağıdaki cümlede boş bırakılan yere anlam bakımından hangisi getirilmelidir?
 
 ---- الدُّوَلُ الْعَرَبِيَّةُ فِي مَجَالِ الطَّاقَةِ.
@@ -538,6 +626,8 @@ E) تَعَاوَنُوا
 ---
 "İş birliği yapmak, yardımlaşmak" karşılıklılık bildirir; bu anlam **VI. bab** (تَفَاعَلَ) ile verilir: تَعَاوَنَ. Özne الدُّوَلُ akıl dışı bir kırık çoğuldur; fiil önce geldiği için ve akıl dışı çoğul olduğu için **dişil tekil** olur: **تَعَاوَنَتْ**. A (III. bab) ve C (IV. bab) "birine yardım etti" anlamındadır ve nesne ister. D (X. bab) "yardım istedi, yararlandı" demektir (اِسْتَعَانَ بِـ). E eril çoğuldur; hem akıl dışı çoğul kuralına hem de "fiil önde tekil" kuralına aykırıdır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Zaman bileşimlerinde كَانَ'nın kendisi geçmişe, arkasındaki muzâri sürekliliğe/alışkanlığa işaret eder; "-ıyordu, -ardı" anlamını bu yapıda arayın.
 
 ## 13. Özet Tablo
 
@@ -569,6 +659,8 @@ E) تَعَاوَنُوا
 - **Cezmde illetli fiil kısalır:** يَقُولُ → لَمْ يَقُلْ, يَأْتِي → لَمْ يَأْتِ, يَدْعُو → لَمْ يَدْعُ.
 - **قَدْ + mâzî kesinlik, قَدْ + muzâri ihtimal.**
 :::
+
+**Sınav ipucu:** Tabloyu edat + fiil biçimi + anlam üçlüsü hâlinde tekrar edin; sınavda kural adı değil, edattan sonra gelen fiilin doğru biçimi sorulur.
 
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
@@ -607,6 +699,8 @@ YDS ve YÖKDİL Arapça sınavlarında fiil bilgisi, doğrudan "kural sorusu" ol
 - On mezîd babın her biri için Türkçede kullanılan iki kelime bulun; bu, babları ezberlemenin en kalıcı yoludur.
 - Okuduğunuz Arapça haber metinlerinde edilgen fiilleri (يُعْتَبَرُ ، تُعْقَدُ ، أُعْلِنَ) işaretleyin; harekesiz metinde edilgen okumayı fark etmek, okuma sorularında hız kazandırır.
 - Uygulamadaki hap bilgi kartlarıyla لَنْ–لَمْ ayrımını, illetli fiil cezmini ve edilgen kalıplarını aralıklı tekrar edin.
+
+**Sınav ipucu:** Önce edatı ve özneyi, sonra zaman ifadesini (أَمْسِ ، غَدًا ، الْآنَ) işaretleyin; bu üç ipucu şıkların çoğunu tek başına eler.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, klasik Arap sarf ve nahiv geleneğinde genel kabul gören kurallar (fiil çekimi, muzârinin i'râbı, bablar, türemiş isimler, meçhûl fiil, mu'tel fiillerin i'lâli) ile ÖSYM'nin YDS ve YÖKDİL Arapça sınavlarının dil bilgisi, kelime ve çeviri odaklı soru yapısı esas alınarak özgün olarak hazırlanmıştır. Örnek sorular özgündür. Okunuşlar Türkiye'de Arapça öğretiminde yaygın kullanılan sadeleştirilmiş transkripsiyonla verilmiştir. Bazı ayrıntılarda (ör. sülâsî masdarların semâî oluşu, akıllı kırık çoğullarla fiil uyumu, "سَوْفَ لَا" kullanımı) gramer kitapları arasında terminoloji ve tercih farkları bulunabilir.

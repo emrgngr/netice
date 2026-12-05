@@ -18,6 +18,8 @@
 
 Yapı bilgisi soruları sınavlarda üç biçimde karşımıza çıkar: bir sözcüğün **kökünü** ve **eklerini** ayırma, eklerin **türünü** (yapım ya da çekim, addan ya da fiilden) belirleme ve sözcüğün **yapıca türünü** (basit, türemiş, birleşik) bulma.
 
+**Sınav ipucu:** Yapı bilgisi sorularının neredeyse hepsi sözcüğü kök ve eklerine doğru ayırmaya dayanır; sözcüğü sondan başlayarak çözümlemek ve her ekin türünü yanına yazmak hata payını en aza indirir.
+
 ## 2. Temel Kavramlar: Kök, Ek, Gövde
 
 ### Kök
@@ -84,6 +86,20 @@ Ekler görevlerine göre ikiye ayrılır:
 
 1. **Çekim eki almış sözcük gövde değildir.** *Gözler* sözcüğünde "-ler" çekim eki olduğu için sözcük gövde olmaz; "göz" kökünün çekimli biçimidir.
 2. **Gövdenin türü, en son gelen yapım ekine göre belirlenir.** *Yaşlan-* (yaş + -lan) bir **fiil gövdesidir**; *yaşlanma, yaşlılık* ise ad gövdeleridir.
+
+:::ornek Örnek 1 — Sesteş köklerde ad–fiil ayrımı
+Aşağıdaki sözcüklerin hangisinin kökü **ad** köküdür?
+
+A) yazlık
+B) yazar
+C) yüzücü
+D) kazma
+E) atış
+---
+Sesteş köklerde hangi kökün kullanıldığına türeyen sözcüğün anlamıyla karar verilir. "Yazlık", yaz mevsiminde kullanılan yer ya da giysidir; kökü mevsim adı olan **yaz** sözcüğüdür ve "-lık" addan ad yapım ekidir. "Yazar" yazmak eyleminden (yaz-), "yüzücü" suda yüzmekten (yüz-), "kazma" kazmak eyleminden (kaz-), "atış" ise atmak eyleminden (at-) türemiştir; bunların kökleri fiildir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kökü bulurken anlam bağını mutlaka sınayın: "kuşku – kuş", "yazık – yaz-" gibi yalnız biçimce benzeyen parçalar kök değildir. Sesteş köklerde (yaz, yüz, at, kaz) hangi kökün kullanıldığına türeyen sözcüğün anlamıyla karar verin.
 
 ## 3. Yapım Ekleri
 
@@ -184,6 +200,20 @@ Kurallı birleşik fiillerdeki *-abil, -ıver, -adur, -ayaz* gibi parçalar yap�
 2. **Kavram sınaması:** Ek, yeni bir varlık, kavram ya da eylem mi ortaya çıkardı? *Kır- → kırıntı* (yeni bir varlık) yapım eki; *kır- → kırdı* (aynı eylemin zamanı) çekim ekidir.
 3. **Anlam ilgisi sınaması:** Kök ile türeyen sözcük arasında anlam bağı var mı? *Kapı* sözcüğünün kökeninde bir fiil bulunduğu ileri sürülse de bugünkü dilde bu ilgi hissedilmez. Tarihsel olarak türemiş olduğu bilinen ama ekini ve kökünü günümüz Türkçesinde ayırt edemediğimiz bu tür sözcükler (*kapı, kulak, yaprak* gibi) sınavlarda genellikle **basit** kabul edilir.
 
+:::ornek Örnek 2 — Ortak kök tuzağı
+Aşağıdaki fiillerden hangisi yapıca **basittir**?
+
+A) temizlemek
+B) azalmak
+C) boyamak
+D) iyileşmek
+E) susamak
+---
+"Boya" hem ad hem fiil olarak kullanılan **ortak bir köktür**; "boya-" fiili ayrıca bir yapım eki almamıştır, bu yüzden "boyamak" basit bir fiildir. Öteki seçeneklerde addan fiil yapım eki vardır: *temiz + -le-* (A), *az + -al-* (B), *iyi + -leş-* (D), *su + -sa-* (E). Bu soru, "boya" sözcüğündeki "-a" sesini yapım eki sanma hatasını sınar. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Bir ekin yapım eki olup olmadığını anlamak için eki attığınızda kalan parçanın anlamına bakın: Ek yeni bir sözcük (yeni bir kavram) oluşturuyorsa yapım ekidir; ortak köklerde (boya-, göç-, kuru-) ek aramayın.
+
 ## 4. Çekim Ekleri
 
 Çekim ekleri sözcüğün **anlamını değiştirmez**; onu cümleye bağlar, cümle içindeki görevini, kişisini, zamanını, sayısını gösterir. Çekim eki almış bir sözcük sözlükte ayrı bir madde oluşturmaz.
@@ -225,6 +255,20 @@ Karar ölçütü şudur: Sözcük cümlede hâlâ bir **eylem** anlatıyor mu?
 - *Kardeşim çilekli **dondurma** sever.* → yiyecek adı → türemiş (yapım eki)
 - *Meyve suyunu **dondurmayı** unutmuşuz.* → "dondurmak" eylemi → fiilimsi (yapım eki değil)
 
+:::ornek Örnek 3 — Kalıplaşmış ad ile fiilimsi
+Aşağıdaki cümlelerin hangisinde koyu yazılan sözcük, eylem anlamını yitirip bir varlığın adı olarak kalıplaşmış **türemiş** bir sözcüktür?
+
+A) Kış akşamlarında en çok kuru **yemiş** tüketiriz.
+B) Kitabı **okuyan** öğrenciler sınıfa döndü.
+C) Eve **gelince** beni hemen ara.
+D) Soruyu **çözmek** için çok uğraştı.
+E) Öğlen **kızartılan** patatesler çoktan soğumuştu.
+---
+A'daki "yemiş", kuru meyve ve çerezleri karşılayan bir yiyecek adıdır; cümlede bir eylem anlatmaz. Bu nedenle "-miş" burada yapım eki sayılır ve sözcük türemiştir. B'deki "okuyan", C'deki "gelince", D'deki "çözmek" ve E'deki "kızartılan" eylem anlamını korur (okuma, gelme, çözme, kızartılma işi sürmektedir); bunlar fiilimsidir ve günümüz sınav uygulamasında türemiş sayılmaz. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Çekim ekleri sözcüğün anlamını değiştirmez, ona cümlede görev kazandırır; fiilimsi eklerinde ise karar ölçütü sözcüğün cümlede hâlâ bir eylem bildirip bildirmediğidir.
+
 ## 5. Eklerin Sıralanışı ve İstisnalar
 
 ### Genel kural: önce yapım, sonra çekim
@@ -246,6 +290,8 @@ Bazı yapım ekleri çekim ekinden **sonra** da gelebilir. Sınavlarda "çekim e
 :::dikkat Sık yapılan hata
 "Evdeki" sözcüğündeki "-ki" ile "Seninki daha güzel." cümlesindeki "-ki" aynı değildir. "Evdeki kitap" yapısında "-ki" **sıfat yapan ektir**; sözcük "kitap" adını nitelemektedir. "Seninki" sözcüğünde ise "-ki" **ilgi zamiri**dir ve bir adın yerini tutar (senin kalemin, senin evin...). Bağlaç olan "ki" ise her zaman ayrı yazılır: *Duydum ki gidiyormuşsun.* Yapı bilgisi sorularında ekin hangi "-ki" olduğunu belirlemek için önce sözcüğün cümledeki görevine bakın.
 :::
+
+**Sınav ipucu:** Genel kural "önce yapım, sonra çekim" olsa da "-ki" (evdeki), "-gil" (annemgil), "-ca" (yıllarca) gibi istisnalar sınavda sıkça sorulur; bu ekleri çekim ekinden sonra gördüğünüzde kuralın bozulduğunu fark edin.
 
 ## 6. Biçimce Aynı, Görevce Farklı Ekler
 
@@ -311,7 +357,7 @@ Ayırt etme ölçütü: "-dır" bir **ad soylu sözcüğe** ya da **çekimli fii
 | Çokluk ve süre pekiştirmesi | *Saatlerce bekledik.* |
 | Küçültme ("-ca" + "-cık" kalıbı) | *Azıcık, ufacık* |
 
-:::ornek Örnek 1 — Ek görevi
+:::ornek Örnek 4 — Ek görevi
 Aşağıdaki cümlelerin hangisinde "-ı / -i" eki **yapım eki** olarak kullanılmıştır?
 
 A) Kapının önündeki **saksıyı** içeri aldı.
@@ -322,6 +368,8 @@ E) Bahçenin **kapısı** yine açık kalmış.
 ---
 C seçeneğindeki **yapı** sözcüğü "yap-" fiil kökünden "-ı" ekiyle türetilmiş, bir binayı karşılayan yeni bir addır; ek **fiilden ad yapım eki**dir. A'daki "saksıyı" ve D'deki "haberi" sözcüklerinde ek, "neyi?" sorusunun cevabını veren **belirtme hâl eki**dir. B'deki "odası" ve E'deki "kapısı" sözcüklerinde ek, ad tamlamasında tamlananı gösteren **3. tekil iyelik eki**dir. E'deki "kapı" sözcüğünün kendisinin de basit kabul edildiğine dikkat edin. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Biçimce aynı eklerde (-ı, -ın, -ar, -ma, -lık, -ca) görevi bulmak için eki atıp sözcüğün türünü sorgulayın: İsim mi kaldı, fiil mi? Eklendiği sözcüğün türü ile oluşan sözcüğün türü birlikte düşünülmelidir.
 
 ## 7. Sözcük Çözümleme Yöntemi
 
@@ -347,7 +395,7 @@ Bu yöntemi birkaç sözcük üzerinde uygulayalım:
 
 Tablodaki "yaşlandırılmış" örneği önemlidir: "-mış" eki *Bu ilaç yaşlandırılmış.* cümlesinde **kip eki**, *yaşlandırılmış peynir* öbeğinde ise **sıfat-fiil eki**dir. Her iki durumda da yapım eki değildir; bu yüzden yapım eki sayısı değişmez.
 
-:::ornek Örnek 2 — Ek sayısı
+:::ornek Örnek 5 — Ek sayısı
 Aşağıdaki sözcüklerin hangisinde **yapım eki sayısı** diğerlerinden farklıdır?
 
 A) Gözlükçü
@@ -358,6 +406,8 @@ E) Başarısızlık
 ---
 Sözcükleri ayıralım: **gözlükçü** = göz + -lük + -çü (2 yapım eki); **yolculuk** = yol + -cu + -luk (2); **temizlikçi** = temiz + -lik + -çi (2); **sevgili** = sev- + -gi + -li (2); **başarısızlık** = baş + -ar + -ı + -sız + -lık (4). Dört sözcükte iki yapım eki varken "başarısızlık" dört yapım eki almıştır. Bu soruda "başar-" fiilinin "baş" adından türediğini görmek belirleyicidir. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Ek sayısı sorularında yalnız yapım eklerini mi, yoksa bütün ekleri mi saymanız gerektiğini soru kökünden kontrol edin; birçok yanlış, çekim eklerini de sayıya katmaktan doğar.
 
 ## 8. Sözcüklerin Yapıca Türleri
 
@@ -423,7 +473,7 @@ Bitki ve hayvan adlarında TDK yazım kılavuzunun yaklaşımı şöyledir: Tür
 "Birleşik sözcük" ile "türemiş sözcük" aynı sözcükte birlikte bulunabilir. *Gözlükçülük* türemiştir; *bilgisayarcı* ise hem birleşik hem türemiştir: Önce *bilgisayar* birleşik sözcüğü oluşmuş, sonra ona "-cı" yapım eki getirilmiştir. Bu tür sözcükler sorulduğunda seçeneklerde genellikle "birleşik bir sözcüğe yapım eki gelmiştir" gibi açık bir ifade kullanılır. Seçenekleri karşılaştırırken her sözcüğü aynı ölçütle değerlendirin: Önce birleşme var mı, sonra yapım eki var mı?
 :::
 
-:::ornek Örnek 3 — Yapıca tür
+:::ornek Örnek 6 — Yapıca tür
 "Sabah erkenden kalkıp kahvaltımızı yaptık, ardından bahçedeki hanımelilerini suladık." cümlesindeki sözcüklerle ilgili aşağıdakilerden hangisi **yanlıştır**?
 
 A) "Kahvaltımızı" birleşik bir sözcüktür.
@@ -434,6 +484,8 @@ E) "Kalkıp" türemiş bir sözcüktür.
 ---
 "Kahvaltı" (kahve + altı) ses düşmesiyle, "hanımeli" anlam kaymasıyla oluşmuş birleşik sözcüklerdir; üzerlerindeki iyelik, çokluk ve hâl ekleri çekim ekidir ve yapıyı değiştirmez. "Suladık" sözcüğünde "su" adına "-la" addan fiil yapım eki gelmiştir; türemiştir. "Bahçedeki" sözcüğünde bulunma hâl eki "-de"den sonra sıfat yapan "-ki" gelmiştir. "Kalkıp" ise "kalk-" fiil kökü ile zarf-fiil ekinden oluşur; eylem anlamını koruyan fiilimsi eki yapım eki sayılmadığından sözcük **basittir**. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Basit, türemiş ve birleşik ayrımında önce birleşik sözcüğü arayın (iki ayrı kök), sonra yapım eki olup olmadığına bakın; çekim eki alan sözcük yapıca değişmez, basitse basit kalır.
 
 ## 9. Sınavlarda Sık Karşılaşılan Tuzaklar
 
@@ -449,7 +501,7 @@ E) "Kalkıp" türemiş bir sözcüktür.
 
 *Kitaplarımızdan* sözcüğünde üç ek bulunur (*-lar, -ımız, -dan*) ama hiçbiri yapım eki değildir. Sözcük ne kadar uzun olursa olsun **yalnızca çekim eki almışsa basittir.**
 
-:::ornek Örnek 4 — Basit sözcük bulma
+:::ornek Örnek 7 — Basit sözcük bulma
 Aşağıdaki cümlelerin hangisinde **yapıca basit** bir sözcük ayraç içinde verilmiştir?
 
 A) Toplantıda herkes (görüşlerini) açıkça söyledi.
@@ -461,7 +513,7 @@ E) Kütüphanedeki (kitaplık) tamamen yenilendi.
 "Çocuklar" sözcüğü "çocuk" köküne yalnızca çokluk eki almıştır; yapıca **basittir**. "Görüşlerini" (gör- + -üş: görüş, yapım eki), "yakıtımızı" (yak- + -ıt, yapım eki), "duygulandı" (duy- + -gu + -lan, iki yapım eki) ve "kitaplık" (kitap + -lık, yapım eki) türemiştir. Dikkat: "görüş" sözcüğü burada "fikir" anlamında kalıplaşmış bir addır; "-üş" eki yapım eki olarak işlev görür. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 5 — Ek türü
+:::ornek Örnek 8 — Ek türü
 "Kardeşimgil yarın akşam bize gelecekmiş; annem de onlar için içli köfte yapacak." cümlesiyle ilgili aşağıdakilerden hangisi **söylenemez**?
 
 A) "Kardeşimgil" sözcüğünde çekim ekinden sonra yapım eki gelmiştir.
@@ -473,7 +525,7 @@ E) "Annem" sözcüğü yapıca basittir.
 "Kardeşimgil" sözcüğünde 1. tekil iyelik eki "-im" çekim ekidir, "-gil" ise yapım ekidir; çekimden sonra yapım eki gelmiştir. "Gelecekmiş" sözcüğünde gelecek zaman eki "-ecek"ten sonra ek fiilin rivayet biçimi "-miş" gelmiştir; rivayet birleşik zamandır. "İçli" sözcüğü "iç" adına "-li" ekinin getirilmesiyle türemiştir. "Annem" ise "anne" köküne iyelik eki gelmiş basit bir sözcüktür. "Yapacak" sözcüğü ise "yap-" fiil kökü ile gelecek zaman kip ekinden oluşur; kip eki çekim ekidir, bu yüzden sözcük **basittir**. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Birleşik sözcük yazımı
+:::ornek Örnek 9 — Birleşik sözcük yazımı
 Aşağıdaki cümlelerin hangisinde birleşik bir fiilin **yazımı yanlıştır**?
 
 A) Yıllar önce kaybettiği yüzüğü dün buldu.
@@ -485,7 +537,7 @@ E) Uzun süre sabredip sonunda başardı.
 Birleşik fiillerde ses düşmesi ya da türemesi varsa bitişik, yoksa ayrı yazılır. "Kaybetmek" (kayıp + etmek, ünlü düşmesi), "reddetmek" (ret + etmek, ünsüz türemesi), "sabretmek" (sabır + etmek, ünlü düşmesi) bitişik yazılır. "Af dilemek" bir ad ile fiilden oluşan ve ses olayı içermeyen bir yapı olduğu için ayrı yazılmıştır, doğrudur. "Yardım etmek" yapısında hiçbir ses olayı yoktur; bu nedenle **ayrı** yazılmalıdır: *yardım edin.* **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Ek kökenini belirleme
+:::ornek Örnek 10 — Ek kökenini belirleme
 Aşağıdaki sözcüklerin hangisi **fiilden ad yapım eki** almamıştır?
 
 A) Kazanç
@@ -496,6 +548,8 @@ E) Süpürge
 ---
 "Kazanç" (kazan- + -ç), "yorgun" (yor- + -gun), "gelenek" (gel- + -enek) ve "süpürge" (süpür- + -ge) sözcüklerinde fiil köklerinden ad türetilmiştir; hepsinin kökü sonuna "-mak, -mek" alabilen bir fiildir. "Yoldaş" sözcüğünde ise "yol" ad köküne **addan ad yapım eki** "-daş" gelmiştir; sözcükte fiil kökü bulunmaz. Bu tür sorularda önce kökün ad mı fiil mi olduğunu belirlemek, ardından ekin ne türettiğine bakmak gerekir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Sesteşlik ("dolu", "yüz"), ünlü düşmesi ("ağzı", "kıvrık") ve çekimli sözcüğü türemiş sanma tuzakları, seçeneklerin çoğunda birlikte kullanılır; her seçeneği bu üç tuzağa karşı ayrı ayrı denetleyin.
 
 ## 10. Özet Tablo
 
@@ -516,6 +570,8 @@ E) Süpürge
 :::akilda Akılda kalsın
 **Sondan başla, çekimleri at, kalanı sına.** Yeni kavram doğduysa **yapım**, yalnızca görev değiştiyse **çekim**. **Uzun sözcük türemiş demek değildir:** *kitaplarımızdan* basittir. **Çatı eki her zaman yapım ekidir**, kip eki her zaman çekim ekidir. **Fiilimsi eki** kalıcı ad yapmadıkça yapım eki sayılmaz. **Ses düşmesi ya da türemesi varsa birleşik fiil bitişik yazılır.**
 :::
+
+**Sınav ipucu:** Özet tablodaki ekleri dört gruba (addan ad, addan fiil, fiilden ad, fiilden fiil) ayırarak her birine iki örnek sözcük yazın; sınavda ekin türünü örnekten hareketle hatırlamak daha kolaydır.
 
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
@@ -540,6 +596,8 @@ E) Süpürge
 - Her gün okuduğunuz bir paragraftan on sözcük seçin ve köklerine kadar ayırın. Her eki "yapım / çekim" olarak işaretleyin.
 - Dört yapım eki grubunun tablolarını kendi örnek sözcüklerinizle yeniden oluşturun; her ek için en az iki örnek bulun.
 - Bu konu **ses bilgisi** (kökteki ses değişmeleri), **sözcük türleri** (fiilimsiler, -ki'nin türleri) ve **yazım kuralları** (birleşik sözcüklerin yazımı) ile doğrudan bağlantılıdır; bu konuları birlikte tekrar edin. Uygulamadaki hap bilgi kartlarıyla ekleri düzenli olarak gözden geçirin.
+
+**Sınav ipucu:** Yapı bilgisi sorularında seçenekleri sırayla çözümleyip yanlarına "B, T, Bİ" (basit, türemiş, birleşik) gibi kısa işaretler koyun; farklı olanı bulmak bu işaretlerle saniyeler alır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Türkçe ve Türk Dili ve Edebiyatı dersi öğretim programlarının "yapı bilgisi" kazanımları, ÖSYM YKS-TYT ve KPSS Genel Yetenek Türkçe sınavlarının kapsamı ile Türk Dil Kurumunun Yazım Kılavuzu, Güncel Türkçe Sözlük ve dil bilgisi yayınları esas alınarak özgün olarak hazırlanmıştır. Fiilimsi eklerinin, olumsuzluk ekinin, eşitlik eki "-ca"nın ve vasıta eki "-la"nın yapım ya da çekim eki olarak sınıflandırılması ile tarihsel olarak türemiş sözcüklerin (kapı, kulak, yaprak vb.) yapıca türü dil bilgisi kaynaklarına göre farklılık gösterir; anlatımda güncel okul dil bilgisinde ve sınav uygulamasında genel kabul gören yaklaşım esas alınmıştır.

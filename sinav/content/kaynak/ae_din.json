@@ -1,0 +1,949 @@
+{
+ "id": "ae_din",
+ "name": "Din Eğitimi (Alan Eğitimi)",
+ "color": "0xFF35605A",
+ "topics": [
+  {
+   "id": "aed_yaklasim",
+   "title": "Din Eğitimi Kavramı, DKAB Programı, Gelişim Dönemleri ve Değerler Eğitimi",
+   "minutes": 7,
+   "summary": [
+    [
+     "Temel kavramlar",
+     "Din eğitimi, bireyin dinî gelişimini destekleyen planlı süreçlerin genel adıdır. Alan yazınında belli bir dinin inanç ve ibadetlerini benimsetmeye yönelik inanç merkezli (mezhebî/konfesyonel) eğitim ile dinleri ve dinî olguları bilgi ve kültür olarak tanıtan din hakkında öğretim ayrılır; 'dinden öğrenme' ise öğrencinin dinî içerikten kendi hayatına anlam çıkarmasını vurgular."
+    ],
+    [
+     "Din eğitimi yaklaşımları",
+     "Mezhebî (konfesyonel) yaklaşım tek bir din ya da mezhep içinden ve inanç kazandırma amacıyla; mezhepler üstü yaklaşım bir dinin ortak temel kaynaklarından ve mezhep farklarını dışlamadan; dinler tarihi/fenomenolojik yaklaşım farklı dinleri tarafsız tanıtarak öğretir. Hangi yaklaşımın seçileceği okulun ve dersin niteliğine bağlıdır."
+    ],
+    [
+     "DKAB dersinin yeri ve yaklaşımı",
+     "Din kültürü ve ahlak öğretimi Anayasa'nın 24. maddesine göre ilk ve ortaöğretim kurumlarında zorunlu derslerdendir. Program dinî bilgiyi temel kaynaklara (Kur'an ve sahih sünnet) dayanarak, akıl ve bilimle uyum içinde, belli bir mezhep anlayışını dayatmadan, kültürel ve ahlaki boyutuyla vermeyi amaçlar; öğrenci merkezli, sarmal ve değerleri önceleyen bir yapıdadır."
+    ],
+    [
+     "Din eğitiminin ilkeleri",
+     "Kolaylaştırma ve müjdeleme, aşamalılık (tedricilik), seviyeye ve bireysel farklılıklara uygunluk, sevgi ve şefkat, örnek olma, hayata yakınlık, zorlamama (dinde zorlama yoktur), akıl ve bilgiyle uyum, yaşayarak öğrenme ve tekrar din eğitiminin temel ilkeleridir."
+    ],
+    [
+     "Goldman'ın dinî düşünme evreleri",
+     "Goldman, Piaget'ye dayanarak dinî düşünmenin sezgisel (önsel), somut ve soyut evrelerden geçtiğini ileri sürmüştür. Küçük çocuk dinî anlatıları lafzi ve somut algılar; sembol ve soyut anlamı kavrama ergenlikte gelişir. Goldman bu nedenle küçük yaşta soyut kutsal metin anlatımı yerine çocuğun yaşantısından başlayan 'yaşam temaları' yaklaşımını önermiştir."
+    ],
+    [
+     "Fowler'ın inanç gelişimi evreleri",
+     "İlksel (farklılaşmamış) inanç, sezgisel-yansıtıcı, mitik-lafzi, sentetik-geleneksel, bireysel-dönüşlü, birleştirici ve evrenselleştirici inanç evreleri sıralanır. Okul çağı çocuğu anlatıları lafzi anlar (mitik-lafzi); ergen grup ve otoriteyle uyumlu bir inanç (sentetik-geleneksel) taşır; genç yetişkin inancını eleştirel biçimde sahiplenir (bireysel-dönüşlü)."
+    ],
+    [
+     "Ergenlik ve dinî şüphe",
+     "Ergenlikte soyut düşünmenin gelişmesiyle dinî sorgulama ve şüphe ortaya çıkabilir; bu gelişimsel olarak olağandır. Öğretmen soruları yasaklamak ya da kınamak yerine güvenli bir ortamda, bilgiye dayalı ve saygılı biçimde karşılamalıdır."
+    ],
+    [
+     "Değerler eğitimi",
+     "Değer aşılama (telkin, doğrudan öğretim), değer açıklama (öğrencinin kendi değerlerini seçme, değer verme ve davranışa dönüştürme süreci), ahlaki muhakeme (Kohlberg ikilemleri), değer analizi ve karakter eğitimi (ahlaki bilme, hissetme, davranma) başlıca yaklaşımlardır. Öğretmenin örnekliği ve okulun örtük programı da değer kazanımında belirleyicidir."
+    ]
+   ],
+   "mustKnow": [
+    "Din hakkında öğretim: tarafsız bilgi; inanç merkezli (mezhebî) eğitim: belli bir inancı benimsetme; dinden öğrenme: hayata anlam çıkarma.",
+    "DKAB: Anayasa m. 24'e göre ilk ve ortaöğretimde zorunlu ders.",
+    "DKAB programı: temel kaynaklara dayalı, akıl-bilimle uyumlu, mezhepler üstü, öğrenci merkezli, sarmal, değerleri öne çıkaran.",
+    "'Kolaylaştırınız, zorlaştırmayınız; müjdeleyiniz, nefret ettirmeyiniz' hadisi kolaylaştırma ve müjdeleme ilkesinin dayanağıdır.",
+    "Aşamalılık (tedricilik): bilgi ve sorumlulukların basitten karmaşığa, adım adım verilmesi.",
+    "Goldman: sezgisel → somut → soyut dinî düşünme; küçük yaşta 'yaşam temaları' yaklaşımı.",
+    "Fowler: ilksel, sezgisel-yansıtıcı, mitik-lafzi, sentetik-geleneksel, bireysel-dönüşlü, birleştirici, evrenselleştirici.",
+    "Mitik-lafzi evre: okul çağı; hikâyeler lafzi anlaşılır, Allah adil bir yargıç gibi algılanır.",
+    "Değer açıklama: seçme, değer verme, davranma; öğretmen değeri dayatmaz.",
+    "Kök değerler: adalet, dostluk, dürüstlük, öz denetim, sabır, saygı, sevgi, sorumluluk, vatanseverlik, yardımseverlik."
+   ],
+   "haps": [
+    {
+     "f": "Goldman'ın dinî düşünme evreleri?",
+     "b": "Sezgisel (önsel) → somut → soyut dinî düşünme (Piaget temelli). Öneri: küçük çocukta soyut anlatım yerine yaşam temaları.",
+     "hot": true
+    },
+    {
+     "f": "Fowler'ın inanç evreleri sırası?",
+     "b": "0 İlksel, 1 Sezgisel-yansıtıcı, 2 Mitik-lafzi, 3 Sentetik-geleneksel, 4 Bireysel-dönüşlü, 5 Birleştirici, 6 Evrenselleştirici.",
+     "hot": true
+    },
+    {
+     "f": "Mezhebî – mezhepler üstü – dinler tarihi yaklaşım?",
+     "b": "Mezhebî: tek mezhep içinden inanç kazandırma. Mezhepler üstü: ortak temel kaynaklar, mezhep dayatmadan. Dinler tarihi: farklı dinleri tarafsız tanıtma."
+    },
+    {
+     "f": "Kolaylaştırma ve müjdeleme ilkesi?",
+     "b": "Dinî bilgi ve uygulamalar korku ve zorlukla değil, sevgi, umut ve kolaylıkla sunulur; öğrenci dinden uzaklaştırılmaz."
+    },
+    {
+     "f": "Değer açıklama yaklaşımının özü?",
+     "b": "Öğrenci değerini özgürce seçer, ona değer verir, açıkça savunur ve davranışa dönüştürür; öğretmen yargılamaz, sorgulatır."
+    },
+    {
+     "f": "Ergenlikte dinî şüpheye öğretmen tutumu?",
+     "b": "Gelişimsel olarak olağan kabul edilir; yasaklama ve kınama yerine güvenli ortamda bilgiye dayalı, saygılı diyalog."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Farklı dinlerin inanç, ibadet ve kutsal metinlerini herhangi birini benimsetme amacı gütmeden, bilimsel ve tarafsız bir bakışla tanıtan din eğitimi yaklaşımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mezhebî (konfesyonel) yaklaşım",
+      "Telkin yaklaşımı",
+      "Dinler tarihi (fenomenolojik) yaklaşım",
+      "Cemaat merkezli yaklaşım",
+      "İtirafî yaklaşım"
+     ],
+     "a": 2,
+     "e": "Dinleri tarafsız ve betimleyici biçimde tanıtan yaklaşım dinler tarihi ya da fenomenolojik yaklaşımdır; din hakkında öğretime karşılık gelir. Mezhebî, itirafî ve cemaat merkezli yaklaşımlar belli bir inancı benimsetmeye yöneliktir; telkin ise bir yöntemdir.",
+     "l": 1
+    },
+    {
+     "q": "Din Kültürü ve Ahlak Bilgisi öğretim programının genel yaklaşımıyla ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Öğrencilere belli bir mezhebin görüşlerini tek doğru olarak benimsetmeyi amaçlar.",
+      "Dinî bilgileri temel kaynaklara dayanarak vermeyi amaçlar.",
+      "Dinî bilgilerin akıl ve bilimle uyumunu gözetir.",
+      "Değerler eğitimine önem verir.",
+      "Öğrenciyi etkin kılan yöntemlere yer verir."
+     ],
+     "a": 0,
+     "e": "Program mezhepler üstü bir yaklaşımla hazırlanmıştır; belli bir mezhebi tek doğru olarak dayatmaz, farklı yorumları kültürel zenginlik olarak tanıtır. Temel kaynaklara dayanma, akıl-bilim uyumu, değerler eğitimi ve öğrenci merkezlilik programın bilinen özellikleridir.",
+     "l": 1
+    },
+    {
+     "q": "Din kültürü ve ahlak öğretiminin ilk ve ortaöğretim kurumlarında zorunlu dersler arasında yer alacağı hükmü aşağıdakilerden hangisinde düzenlenmiştir?",
+     "o": [
+      "Anayasa'nın 10. maddesinde",
+      "Anayasa'nın 42. maddesinde",
+      "Anayasa'nın 2. maddesinde",
+      "Anayasa'nın 24. maddesinde",
+      "Anayasa'nın 174. maddesinde"
+     ],
+     "a": 3,
+     "e": "Din ve vicdan hürriyetini düzenleyen Anayasa'nın 24. maddesi, din kültürü ve ahlak öğretiminin ilk ve ortaöğretim kurumlarında okutulan zorunlu dersler arasında yer alacağını belirtir. 10. madde kanun önünde eşitliği, 42. madde eğitim ve öğrenim hakkını, 2. madde Cumhuriyetin niteliklerini, 174. madde inkılap kanunlarının korunmasını düzenler.",
+     "l": 1
+    },
+    {
+     "q": "Bir DKAB öğretmeni 5. sınıf öğrencilerine abdest konusunu işlerken önce abdestin anlamını ve temizliğin önemini sohbet havasında konuşuyor, ardından abdestin farzlarını uygulamalı olarak gösteriyor, sünnet ve âdâbını ise sonraki derslere bırakıyor. Öğretmenin uyguladığı ilke aşağıdakilerden hangisidir?",
+     "o": [
+      "Zorlama",
+      "Aşamalılık (tedricilik)",
+      "Soyuttan somuta",
+      "Bütünlük",
+      "Güncellik"
+     ],
+     "a": 1,
+     "e": "Konuyu temelden başlayarak adım adım ve öğrencinin kaldırabileceği ölçüde vermek aşamalılık (tedricilik) ilkesidir; Kur'an'daki hükümlerin zamanla ve aşamalı olarak gelmesi bu ilkenin dayanaklarından biri olarak gösterilir. 'Soyuttan somuta' bilinen ilkenin tersidir; zorlama din eğitiminin ilkelerine aykırıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen namaz konusunu işlerken 'Namazını kılmayanlar cehennemde şöyle azap görecek' diyerek ayrıntılı korku tasvirleri yapıyor; bazı öğrenciler dersten sonra kaygılı olduklarını ve konuyu konuşmak istemediklerini söylüyor. Öğretmenin uygulaması en çok hangi ilkeye aykırıdır?",
+     "o": [
+      "Aşamalılık",
+      "Hayata yakınlık",
+      "Bilimsellik",
+      "Tekrar",
+      "Kolaylaştırma ve müjdeleme"
+     ],
+     "a": 4,
+     "e": "Korkuyu öne çıkaran anlatım öğrencide kaygı ve uzaklaşma yaratır; 'Kolaylaştırınız, zorlaştırmayınız; müjdeleyiniz, nefret ettirmeyiniz' ilkesine aykırıdır. Din eğitiminde sevgi, umut ve anlam ön planda tutulur; konunun ceza boyutu da gelişim düzeyine uygun ve dengeli biçimde verilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "Goldman'a göre ilkokulun ilk yıllarındaki bir çocuk, Hz. Musa'nın denizi asasıyla yarması anlatısını dinlediğinde büyük olasılıkla nasıl yorumlar?",
+     "o": [
+      "Olayın sembolik ve ahlaki anlamını soyut düzeyde tartışır.",
+      "Olayı somut ve lafzi olarak, fiziksel ayrıntılara odaklanarak yorumlar.",
+      "Olayın tarihsel kaynaklarını eleştirel olarak değerlendirir.",
+      "Olayı farklı dinlerdeki benzer anlatılarla karşılaştırır.",
+      "Olayı metafor olarak görür ve evrensel ilkelere bağlar."
+     ],
+     "a": 1,
+     "e": "Goldman'ın Piaget'ye dayanan çalışmasına göre küçük çocuklar dinî anlatıları somut, lafzi ve çoğu zaman fiziksel ayrıntılar üzerinden anlamlandırır. Sembolik anlam, eleştirel değerlendirme ve karşılaştırma soyut dinî düşünmenin geliştiği ergenlik döneminde mümkün olur.",
+     "l": 2
+    },
+    {
+     "q": "Goldman'ın çalışmaları sonucunda din eğitimi için önerdiği yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Kutsal metinlerin bütününün okul öncesinde ezberletilmesi",
+      "Din eğitiminin yalnızca yetişkinlik döneminde başlatılması",
+      "Bütün yaş gruplarına aynı içeriğin aynı biçimde verilmesi",
+      "Küçük yaşlarda soyut kutsal metin anlatıları yerine çocuğun kendi yaşantısından başlayan yaşam temaları yaklaşımı",
+      "Çocuklara yalnızca dinler tarihi bilgisi verilmesi"
+     ],
+     "a": 3,
+     "e": "Goldman küçük çocuklara soyut kutsal metin anlatılarının erken verilmesinin yanlış anlamalara yol açabileceğini ileri sürmüş, çocuğun yaşantısındaki temalardan (aile, paylaşma, doğa, büyüme) hareketle dinî anlamlara ulaşan yaşam temaları yaklaşımını önermiştir. Din eğitimini erteleme ya da herkese aynı içeriği verme önerisi yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Fowler'ın inanç gelişimi kuramına göre, inancını aile, arkadaş grubu ve dinî otoritelerin beklentileriyle uyumlu biçimde kuran ve bu inancı henüz eleştirel olarak sorgulamayan bir ergen hangi evrededir?",
+     "o": [
+      "Sentetik-geleneksel inanç",
+      "Mitik-lafzi inanç",
+      "Bireysel-dönüşlü inanç",
+      "Birleştirici inanç",
+      "Sezgisel-yansıtıcı inanç"
+     ],
+     "a": 0,
+     "e": "Sentetik-geleneksel evre ergenlikte belirginleşir: Kişi inancını önemli diğerlerinin beklentileriyle uyumlu, grup ve otoriteye dayalı biçimde kurar; henüz kendi eleştirel çözümlemesiyle sahiplenmemiştir. Mitik-lafzi okul çağına, bireysel-dönüşlü eleştirel sahiplenmeye, birleştirici olgunluğa, sezgisel-yansıtıcı erken çocukluğa aittir.",
+     "l": 2
+    },
+    {
+     "q": "I. Sezgisel-yansıtıcı inanç\nII. Bireysel-dönüşlü inanç\nIII. Mitik-lafzi inanç\nIV. Sentetik-geleneksel inanç\nFowler'ın inanç evreleri gelişim sırasına göre dizildiğinde aşağıdakilerden hangisi elde edilir?",
+     "o": [
+      "I – III – IV – II",
+      "III – I – IV – II",
+      "I – IV – III – II",
+      "III – IV – I – II",
+      "I – III – II – IV"
+     ],
+     "a": 0,
+     "e": "Fowler'ın sıralaması ilksel inançtan sonra sezgisel-yansıtıcı (erken çocukluk), mitik-lafzi (okul çağı), sentetik-geleneksel (ergenlik) ve bireysel-dönüşlü (genç yetişkinlik) biçimindedir; ardından birleştirici ve evrenselleştirici evreler gelir.",
+     "l": 2
+    },
+    {
+     "q": "Bir 3. sınıf öğrencisi 'Allah iyilik yapanları hemen ödüllendirir, kötülük yapanı da hemen cezalandırır; çünkü O çok adil bir hakemdir' diyor. Öğrencinin bu ifadesi Fowler'ın hangi evresinin özelliklerini yansıtır?",
+     "o": [
+      "Bireysel-dönüşlü inanç",
+      "Birleştirici inanç",
+      "Mitik-lafzi inanç",
+      "Evrenselleştirici inanç",
+      "Sentetik-geleneksel inanç"
+     ],
+     "a": 2,
+     "e": "Mitik-lafzi evrede (okul çağı) çocuk dinî anlatıları lafzi anlar ve dünyayı karşılıklılık ve adalet ilkesiyle düzenlenmiş görür; Tanrı'yı adil bir yargıç ya da hakem olarak algılar. Bireysel-dönüşlü, birleştirici ve evrenselleştirici evreler yetişkinlikte, sentetik-geleneksel evre ergenlikte görülür.",
+     "l": 2
+    },
+    {
+     "q": "Bir lise öğrencisi DKAB dersinde 'Kader varsa insan neden sorumlu tutuluyor? Bu konuda ikna olmuş değilim' diyor. Öğretmenin bu duruma yaklaşımı için aşağıdakilerden hangisi en uygundur?",
+     "o": [
+      "Sorunun gelişimsel olarak olağan olduğunu kabul edip öğrenciyi kaynaklara dayalı, saygılı bir tartışmaya davet etmek",
+      "Öğrenciyi sınıf önünde uyarıp bu tür soruların sorulmamasını istemek",
+      "Soruyu duymazdan gelip konuya devam etmek",
+      "Öğrencinin ailesine durumu şikâyet etmek",
+      "Öğrenciye sorunun yanıtını ezberlemesini söylemek"
+     ],
+     "a": 0,
+     "e": "Ergenlikte soyut düşünmenin gelişmesiyle dinî sorgulama ortaya çıkabilir ve bu gelişimsel olarak olağandır. Öğretmen güvenli bir ortamda, temel kaynaklar ve farklı yorumlar ışığında diyaloga açık olmalıdır. Kınama, görmezden gelme, şikâyet ve ezber sorgulayan öğrenciyi dersten ve dinden uzaklaştırabilir.",
+     "l": 1
+    },
+    {
+     "q": "I. Öğrencinin kendi değerlerini fark etmesi\nII. Değerini alternatifler arasından özgürce seçmesi\nIII. Öğretmenin doğru değeri açıklayıp öğrencinin benimsemesini istemesi\nIV. Seçtiği değeri davranışa dönüştürmesi\nYukarıdakilerden hangileri değer açıklama yaklaşımının özellikleri arasındadır?",
+     "o": [
+      "I ve III",
+      "II ve III",
+      "I, II ve IV",
+      "I, III ve IV",
+      "II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Değer açıklama yaklaşımında öğrenci değerlerini fark eder, alternatifleri ve sonuçları düşünerek özgürce seçer, seçimine değer verir ve onu davranışa dönüştürür. Öğretmenin doğru değeri açıklayıp benimsetmesi (III) değer aşılama yaklaşımının özelliğidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir DKAB öğretmeni öğrencilerine şu durumu veriyor: 'Ayşe, sınavda en yakın arkadaşının kopya çektiğini görüyor. Öğretmene söylerse arkadaşlığı bozulabilir, söylemezse haksızlığa göz yummuş olacak. Ayşe ne yapmalı, neden?' Öğrenciler farklı gerekçelerle tartışıyor. Öğretmenin kullandığı değerler eğitimi yaklaşımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Değer aşılama",
+      "Ahlaki muhakeme (ahlaki ikilem) yaklaşımı",
+      "Doğrudan telkin",
+      "Model alma",
+      "Örtük program"
+     ],
+     "a": 1,
+     "e": "İki değerin (dostluk ve adalet/dürüstlük) çatıştığı bir ikilem üzerinden öğrencilerin gerekçeli tartışması, Kohlberg'in çalışmalarına dayanan ahlaki muhakeme yaklaşımıdır; amaç belli bir yanıtı dayatmak değil, gerekçelendirme düzeyini geliştirmektir. Değer aşılama ve telkin doğrudan aktarıma, model alma örnek davranışa, örtük program okulun yazılı olmayan etkilerine dayanır.",
+     "l": 2
+    },
+    {
+     "q": "Karakter eğitimi yaklaşımında iyi karakterin bileşenleri olarak gösterilen üçlü aşağıdakilerden hangisidir?",
+     "o": [
+      "Seçme, değer verme, davranma",
+      "Algılama, hatırlama, uygulama",
+      "Ahlaki bilme, ahlaki hissetme, ahlaki davranma",
+      "Dinleme, konuşma, yazma",
+      "Gözlem, deney, sonuç"
+     ],
+     "a": 2,
+     "e": "Karakter eğitimi yaklaşımında iyi karakter iyiyi bilmek, iyiyi istemek/hissetmek ve iyiyi yapmak bileşenleriyle açıklanır. 'Seçme, değer verme, davranma' değer açıklama yaklaşımının sürecidir; diğer seçenekler değerler eğitimiyle ilgisizdir.",
+     "l": 2
+    },
+    {
+     "q": "Bir DKAB öğretmeni öğrencilerinden dürüst olmalarını sık sık öğütlüyor; ancak kendisi ders saatlerine geç geliyor, verdiği sözleri tutmuyor. Bir süre sonra öğrencilerin öğütleri ciddiye almadığı görülüyor. Bu durum din ve değerler eğitiminin hangi ilkesinin ihmal edildiğini gösterir?",
+     "o": [
+      "Aşamalılık",
+      "Seviyeye uygunluk",
+      "Tekrar",
+      "Örnek olma (temsil)",
+      "Somutlaştırma"
+     ],
+     "a": 3,
+     "e": "Değerler sözle değil, büyük ölçüde örnek davranışla kazandırılır; öğretmenin söylediğiyle yaptığının çelişmesi öğütlerin etkisini ortadan kaldırır. Bu, örnek olma (temsil) ilkesinin ihmalidir. Diğer ilkeler bu senaryodaki sorunu açıklamaz.",
+     "l": 1
+    },
+    {
+     "q": "Bir okulda yardımlaşma değerine ilişkin herhangi bir ders planlanmamış olmasına rağmen okul yönetiminin ve öğretmenlerin her kış ihtiyaç sahiplerine yönelik kampanyaları içtenlikle yürütmesi, öğrencilerin de zamanla bu kampanyalara gönüllü katılmasını sağlıyor. Bu durum en iyi hangi kavramla açıklanır?",
+     "o": [
+      "Resmî program",
+      "Değer açıklama",
+      "Ahlaki ikilem",
+      "Kavram haritası",
+      "Örtük program"
+     ],
+     "a": 4,
+     "e": "Okulun yazılı programda yer almayan ama kültürü, uygulamaları ve yetişkinlerin örnekliğiyle öğrencilere aktardığı değer ve tutumlar örtük programı oluşturur. Senaryoda yardımlaşma resmî bir derste değil, okulun yaşantısı içinde kazanılmaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 1. sınıf düzeyindeki bir din eğitimi etkinliğinde 'Allah'ın her yerde olması'nı anlatmak için soyut tanımlar yapıyor. Öğrencilerden biri 'Öyleyse Allah sınıfın dolabında da mı saklanıyor?' diye soruyor. Bu durum için en doğru açıklama aşağıdakilerden hangisidir?",
+     "o": [
+      "Çocuk soyut dinî düşünme evresine ulaşmıştır.",
+      "Çocuk dersle alay etmektedir.",
+      "Çocuğun somut düşünme düzeyindeki bilişsel gelişimi, soyut dinî kavramları mekânsal ve fiziksel olarak algılamasına yol açmaktadır.",
+      "Çocuk bireysel-dönüşlü inanç evresindedir.",
+      "Çocuk sembolik anlatımı tam olarak kavramıştır."
+     ],
+     "a": 2,
+     "e": "Küçük çocuklar soyut kavramları somut ve fiziksel çerçevede anlamlandırır; Goldman ve Fowler'ın çalışmaları bu dönemde dinî kavramların lafzi ve somut algılandığını gösterir. Bu nedenle soyut tanımlar yerine çocuğun yaşantısına uygun anlatım ve örnekler seçilmelidir. Soru alay değil, gelişim düzeyinin doğal sonucudur.",
+     "l": 2
+    },
+    {
+     "q": "Din eğitiminde 'dinde zorlama yoktur' ilkesinin sınıf uygulamasına yansıması için aşağıdakilerden hangisi en uygundur?",
+     "o": [
+      "Dinî konuların sevgi ve ikna yoluyla, öğrencinin düşünmesine ve soru sormasına fırsat tanınarak işlenmesi",
+      "Öğrencilerin sınıfta ibadet yapmaya zorlanması",
+      "İbadetlerini yerine getirmeyen öğrencilerin notla cezalandırılması",
+      "Öğrencilerin dinî konularda soru sormasının yasaklanması",
+      "Farklı inançtaki öğrencilerin sınıfta küçümsenmesi"
+     ],
+     "a": 0,
+     "e": "Zorlamama ilkesi dinî eğitimde baskı, ceza ve dayatma yerine ikna, sevgi, akıl ve özgür düşünmenin esas alınmasını ister. Zorla ibadet yaptırma, notla cezalandırma, soru yasağı ve farklı inançtakileri küçümseme bu ilkeye açıkça aykırıdır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki öğretmen davranışlarından hangisi seviyeye uygunluk ve bireysel farklılıkları dikkate alma ilkesine en uygundur?",
+     "o": [
+      "Bütün öğrencilerden aynı sürede aynı sureleri ezberlemelerini istemesi",
+      "Kur'an okumada hızlı ilerleyen öğrencilere ek sure çalışmaları, zorlanan öğrencilere ise birebir destek ve daha kısa hedefler vermesi",
+      "Okumada zorlanan öğrencileri sınıf önünde uyarması",
+      "Sınıfı yalnızca en başarılı öğrencilerin hızına göre ilerletmesi",
+      "Farklı öğrenme hızlarını göz ardı ederek toplu tekrar yaptırması"
+     ],
+     "a": 1,
+     "e": "Öğrencilerin hazır bulunuşluk ve öğrenme hızları farklıdır; hedefleri ve desteği bu farklılıklara göre ayarlamak seviyeye uygunluk ve bireysel farklılık ilkesidir. Herkese aynı süre ve hedef, kınama ve en hızlı öğrenciye göre ilerleme bu ilkeye aykırıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir DKAB öğretmeni 'Komşuluk ilişkileri' konusunu işlerken öğrencilerden kendi apartmanlarında ya da sokaklarında gözlemledikleri yardımlaşma örneklerini anlatmalarını istiyor, ardından ilgili ayet ve hadislerle bu örnekleri ilişkilendiriyor. Öğretmenin uyguladığı ilke aşağıdakilerden hangisidir?",
+     "o": [
+      "Soyutlama",
+      "Ezbercilik",
+      "Tekrar",
+      "Hayata yakınlık (yaşamla ilişkilendirme)",
+      "Zorlama"
+     ],
+     "a": 3,
+     "e": "Dinî ve ahlaki bilgileri öğrencinin kendi yaşantısındaki örneklerle ilişkilendirmek hayata yakınlık ilkesidir; öğrenmeyi anlamlı ve kalıcı kılar. Ezbercilik ve zorlama din eğitimi ilkeleri değildir; soyutlama bu senaryonun tersidir.",
+     "l": 1
+    },
+    {
+     "q": "I. Dinî bilginin temel kaynaklara dayandırılması\nII. Farklı mezhep ve yorumların kültürel zenginlik olarak tanıtılması\nIII. Dinî bilgilerin akıl ve bilimle çatıştığının vurgulanması\nYukarıdakilerden hangileri DKAB programının mezhepler üstü ve akla dayalı yaklaşımıyla uyumludur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Program dinî bilgiyi temel kaynaklara dayandırır (I) ve farklı yorumları kültürel zenginlik olarak tanıtır (II). Program din ile akıl ve bilim arasındaki uyumu gözetir; çatışma vurgusu (III) programın yaklaşımıyla bağdaşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir DKAB öğretmeni sınıfında farklı inanç ve kültürel geçmişe sahip öğrenciler bulunduğunu biliyor. 'Dinler ve Kültürler' konusunu işlerken aşağıdakilerden hangisini yapması en uygundur?",
+     "o": [
+      "Farklı dinleri ön yargılı bir dille karşılaştırmak",
+      "Dinleri kendi kaynaklarına ve inananlarının anlayışına uygun, saygılı ve nesnel bir dille tanıtmak",
+      "Farklı inançtaki öğrencilerden inançlarını sınıfta savunmalarını zorunlu tutmak",
+      "Konuyu işlemeden geçmek",
+      "Yalnızca bir dinin bakış açısıyla diğer dinleri değerlendirmek"
+     ],
+     "a": 1,
+     "e": "Farklı dinleri tanıtırken nesnellik, saygı ve dinleri kendi kaynaklarıyla tanıtma ilkesi esastır; bu hem bilimsel tutum hem de birlikte yaşama kültürü açısından gereklidir. Ön yargılı karşılaştırma, öğrenciyi teşhir edecek zorunlu savunma ve konuyu atlamak uygun değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 'Fowler'ın kuramına göre bireysel-dönüşlü inanç evresine geçişte' öğrencilerinde görebileceği bir özelliği tartışıyor. Aşağıdakilerden hangisi bu geçişin tipik göstergesidir?",
+     "o": [
+      "Dinî anlatıları tamamen lafzi olarak anlaması",
+      "İnancını yalnızca ailesinin beklentileriyle tanımlaması",
+      "Hayal gücüyle oluşturduğu dinî imgelere dayanması",
+      "Bütün insanlığı kucaklayan özverili bir yaşam sürmesi",
+      "Kişinin inancını otoritelerin onayından bağımsız olarak eleştirel biçimde sorgulayıp kendi sorumluluğuyla sahiplenmesi"
+     ],
+     "a": 4,
+     "e": "Bireysel-dönüşlü evrede kişi daha önce sorgusuz benimsediği inanç ve değerleri eleştirel olarak değerlendirir ve kendi sorumluluğuyla yeniden sahiplenir. Lafzi anlama mitik-lafzi, aile ve grup beklentisi sentetik-geleneksel, imgelere dayanma sezgisel-yansıtıcı, evrensel özveri evrenselleştirici evrenin özelliğidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen ortaokul öğrencilerine 'Hz. Peygamber'in Taif dönüşü' anlatısını işledikten sonra öğrencilerden 'Kendinize haksızlık yapan birine karşı nasıl davranırdınız? Hz. Peygamber'in tutumundan kendi hayatınız için ne öğrendiniz?' sorularına yanıt yazmalarını istiyor. Bu uygulama din eğitimi yaklaşımlarından en çok hangisini yansıtır?",
+     "o": [
+      "Dinden öğrenme (öğrencinin dinî içerikten kendi hayatı için anlam çıkarması)",
+      "Yalnızca din hakkında tarafsız bilgi verme",
+      "Mezhebî ezber yaklaşımı",
+      "Dinler tarihi karşılaştırması",
+      "Kronolojik siyer ezberi"
+     ],
+     "a": 0,
+     "e": "Öğrencinin dinî bir anlatıdan kendi yaşamına yönelik anlam ve değer çıkarması 'dinden öğrenme' boyutudur. Yalnız tarafsız bilgi vermek din hakkında öğrenmedir; ezber ve kronolojik bilgi bu uygulamanın amacı değildir; farklı dinlerle karşılaştırma yapılmamaktadır.",
+     "l": 3
+    },
+    {
+     "q": "Bir DKAB öğretmeni değerler eğitimi kapsamında öğrencilerine 'Bu hafta hangi davranışınızla sorumluluk değerini gösterdiniz?' başlıklı bir günlük tutturuyor ve öğrenciler her hafta kendi davranışlarını değerlendiriyor. Bu uygulamanın değerler eğitimine en belirgin katkısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Değeri öğretmenin doğrudan telkiniyle kazandırması",
+      "Öğrencileri değerlere göre sıralayıp notlandırması",
+      "Öğrencinin kendi davranışları üzerine düşünerek değeri içselleştirmesini ve öz farkındalık geliştirmesini sağlaması",
+      "Değerin tanımını ezberletmesi",
+      "Değerleri yalnızca bilgi düzeyinde ölçmesi"
+     ],
+     "a": 2,
+     "e": "Öz değerlendirmeye dayalı günlük, öğrencinin değeri kendi davranışında fark etmesini ve üzerine düşünmesini sağlar; bu yansıtıcı süreç değerin içselleşmesini destekler. Telkin, sıralama-notlandırma, tanım ezberi ve yalnız bilgi düzeyinde ölçme bu uygulamanın amacı değildir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki öğretmen uygulamalarından hangisi Goldman'ın bulgularıyla en az uyumludur?",
+     "o": [
+      "İlkokulda dinî kavramları çocuğun yaşantısındaki somut örneklerle ilişkilendirmek",
+      "Okul öncesi çocuklarına sembolik anlamı yoğun, soyut kutsal metin pasajlarını ayrıntılı yorumlatmak",
+      "Ergenlere dinî anlatıların sembolik anlamlarını tartışma fırsatı vermek",
+      "Küçük çocuklarla aile, doğa ve paylaşma gibi yaşam temaları üzerinden çalışmak",
+      "Çocukların dinî anlatıları lafzi anlayabileceğini dikkate alarak açıklamalar yapmak"
+     ],
+     "a": 1,
+     "e": "Goldman, soyut ve sembolik dinî içeriğin çok erken yaşta verilmesinin yanlış anlamalara yol açabileceğini vurgulamıştır; okul öncesi çocuklara soyut pasaj yorumlatmak bu bulguyla çelişir. Somut örnekler, ergenlerde sembol tartışması, yaşam temaları ve lafzi anlamayı dikkate almak Goldman'ın önerileriyle uyumludur.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen 'Adalet' değerini öğretirken önce öğrencilerden bir okul kuralının herkese eşit uygulanmadığı bir durumu canlandırmalarını istiyor, ardından ilgili ayet ve hadisleri inceletiyor ve en son öğrencilerle birlikte sınıf kurallarını adil biçimde yeniden düzenliyor. Bu sürecin karakter eğitimi bileşenleriyle ilişkisi için aşağıdakilerden hangisi en doğrudur?",
+     "o": [
+      "Canlandırma ahlaki hissetmeyi, kaynak incelemesi ahlaki bilmeyi, kuralları düzenleme ahlaki davranmayı destekler.",
+      "Süreç yalnızca ahlaki bilme bileşenini hedefler.",
+      "Süreç yalnızca ahlaki davranma bileşenini hedefler.",
+      "Canlandırma ahlaki bilmeyi, kurallar ahlaki hissetmeyi destekler.",
+      "Süreç karakter eğitimiyle ilişkili değildir."
+     ],
+     "a": 0,
+     "e": "Haksızlığı yaşayarak hissetmek duygusal boyutu (ahlaki hissetme), ayet-hadis incelemesi bilişsel boyutu (ahlaki bilme), sınıf kurallarını adil düzenlemek ise eylem boyutunu (ahlaki davranma) destekler. Süreç üç bileşeni birlikte hedeflediği için tek bileşenli seçenekler yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Bir DKAB öğretmeni zekât konusunu işlerken öğrencilerin zekâtı yalnızca 'para vermek' olarak gördüğünü fark ediyor ve zekâtın sosyal adalet, paylaşma ve toplumsal dayanışma boyutlarını vaka örnekleriyle tartıştırıyor. Öğretmenin bu yaklaşımı programın hangi anlayışıyla en çok örtüşür?",
+     "o": [
+      "Yalnızca fıkhi ayrıntıların ezberlenmesi",
+      "İbadetlerin yalnızca şekil yönüyle öğretilmesi",
+      "Dinî bilgiyi anlam, değer ve toplumsal boyutlarıyla bütüncül olarak ele alma",
+      "Dinî konuların hayattan bağımsız işlenmesi",
+      "Öğrencilerin farklı görüşlerinin göz ardı edilmesi"
+     ],
+     "a": 2,
+     "e": "Program ibadetleri yalnız şekil ve hüküm boyutuyla değil, anlamı, bireysel ve toplumsal işlevi ve değerlerle ilişkisi içinde ele almayı öngörür. Zekâtın sosyal adalet ve dayanışma boyutunu vaka ile tartışmak bu bütüncül anlayışı yansıtır. Diğer seçenekler programın anlayışına aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen değer aşılama yaklaşımının sınırlılıklarını tartışırken aşağıdaki ifadelerden hangisini kullanırsa yanlış bir değerlendirme yapmış olur?",
+     "o": [
+      "Yalnız telkine dayalı aşılama öğrencinin eleştirel düşünmesini sınırlayabilir.",
+      "Aşılanan değer içselleştirilmezse davranışa yansımayabilir.",
+      "Aşılama yaklaşımı ödül, örnek gösterme ve doğrudan açıklama gibi teknikler kullanır.",
+      "Aşılama yaklaşımında değerler genellikle önceden belirlenmiştir.",
+      "Değer aşılama yaklaşımı öğretmenin değerleri hiçbir şekilde öğrencilere açıklamamasını öngörür."
+     ],
+     "a": 4,
+     "e": "Değer aşılama yaklaşımı değerleri doğrudan açıklama, örnek gösterme, ödül ve pekiştirme yoluyla kazandırır; dolayısıyla 'değerleri hiç açıklamamak' aşılamanın değil tam tersine değer açıklama yaklaşımındaki tarafsız öğretmen tutumunun bir yorumudur. Diğer ifadeler aşılamanın özellik ve sınırlılıklarını doğru tanımlar.",
+     "l": 3
+    },
+    {
+     "q": "I. Bir camide yaz Kur'an kursunda çocuklara namaz surelerinin ve ibadetlerin öğretilmesi\nII. Bir devlet okulunda farklı dinlerin bayram ve ibadet yerlerinin tarafsız biçimde tanıtılması\nIII. Bir okulda öğrencilerin bir peygamber kıssasından kendi hayatları için ders çıkarmaları\nYukarıdaki uygulamalar din eğitimi kavramları açısından sırasıyla aşağıdakilerden hangisiyle eşleşir?",
+     "o": [
+      "Din hakkında öğretim – inanç merkezli din eğitimi – dinden öğrenme",
+      "Dinden öğrenme – din hakkında öğretim – inanç merkezli din eğitimi",
+      "İnanç merkezli din eğitimi – dinden öğrenme – din hakkında öğretim",
+      "İnanç merkezli din eğitimi – din hakkında öğretim – dinden öğrenme",
+      "Din hakkında öğretim – dinden öğrenme – inanç merkezli din eğitimi"
+     ],
+     "a": 3,
+     "e": "Kur'an kursunda ibadet ve sure öğretimi, belli bir inancın mensuplarına o inancın gereklerini kazandırmaya yöneliktir (inanç merkezli). Farklı dinleri tarafsız tanıtmak din hakkında öğretimdir. Kıssadan kişisel anlam ve ders çıkarmak dinden öğrenmedir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "aed_uygulama",
+   "title": "DKAB ve Meslek Derslerinde Yöntemler, Kur'an Öğretimi ve Ölçme",
+   "minutes": 7,
+   "summary": [
+    [
+     "Anlatım ve soru-cevap",
+     "Anlatım (takrir) bilgiyi düzenli ve kısa sürede aktarmaya uygundur; ancak uzun ve tek düze kullanıldığında öğrenci pasifleşir, bu yüzden görsel, örnek ve soruyla desteklenmelidir. Soru-cevap yöntemi öğrenciyi düşünmeye yöneltir; sorular açık, düzeye uygun, üst düzey düşünmeyi de içeren nitelikte olmalı ve yanıt için yeterli bekleme süresi tanınmalıdır."
+    ],
+    [
+     "Örnek olay ve tartışma",
+     "Örnek olay (vaka) yöntemi gerçek ya da gerçeğe yakın bir durumu sınıfa getirerek dinî ve ahlaki ilkelerin hayata uygulanmasını tartıştırır. Olay öğrencinin düzeyine uygun, çözüm gerektiren ve birden çok bakış açısına açık olmalıdır. Tartışma yöntemi saygılı görüş alışverişi kurallarıyla yürütülür."
+    ],
+    [
+     "Drama ve rol oynama",
+     "Drama bir durumu ya da olayı canlandırarak duygusal ve bilişsel öğrenmeyi birleştirir; ısınma, canlandırma ve değerlendirme aşamalarından oluşur. DKAB derslerinde peygamberlerin ve sahabenin canlandırılmaması gibi hassasiyetler gözetilir; canlandırma genellikle günlük hayat durumları ve değer çatışmaları üzerinden yapılır."
+    ],
+    [
+     "Hikâye ve kıssa",
+     "Hikâye anlatımı soyut değerleri somutlaştırır, ilgi uyandırır ve kalıcı öğrenme sağlar. Kur'an'da kıssaların ibret ve öğüt amacıyla anlatılması bu yöntemin dayanaklarındandır. Hikâye öğrencinin düzeyine uygun seçilir, canlı anlatılır ve sonunda öğrencinin kendisi ders çıkarmaya yönlendirilir; ahlaki ders öğretmence dayatılmaz."
+    ],
+    [
+     "Gösterip yaptırma ve diğer yöntemler",
+     "İbadetlerin uygulamalı öğretiminde gösterip yaptırma (gösteri, birlikte yapma, bağımsız uygulama, düzeltme) kullanılır. Beyin fırtınası, kavram haritası, problem çözme, proje, gezi-gözlem (cami, külliye, müze) ve iş birlikli öğrenme DKAB ve meslek derslerinde sık kullanılır."
+    ],
+    [
+     "Kur'an okuma öğretimi",
+     "Geleneksel Bağdadi usulünde harfler adlarıyla öğretilir ve heceleme yoluyla (harf → hece → kelime) okumaya geçilir. Daha yeni kolay okuma yöntemleri harfleri doğrudan ses değerleriyle öğretip kısa sürede okumaya geçirir. Tashih-i huruf (harfleri mahrecinden doğru çıkarma), tecvid ve akıcı okuma birlikte hedeflenir."
+    ],
+    [
+     "Kur'an öğretiminde teknikler",
+     "Öğretmenin okuyup öğrencinin tekrar etmesi (dinleterek/telkin), öğrencinin öğretmene okuması (arz), toplu ya da karşılıklı okuma (mukabele) ve ezberde parçalara bölme, dağıtılmış tekrar, anlamıyla ezberleme gibi teknikler kullanılır. Tecvid kuralları kuramsal ezber yerine okuma içinde uygulamayla öğretilir."
+    ],
+    [
+     "Ölçme ve değerlendirme",
+     "DKAB'da bilgi, anlama ve beceriler ölçülür; öğrencinin inancı ve ibadet yapıp yapmaması notla değerlendirilmez. Çoktan seçmeli ve açık uçlu sorular, performans görevi, proje, dereceli puanlama anahtarı, gözlem formu, öz ve akran değerlendirme kullanılır. Kur'an okumada mahreç, tecvid ve akıcılık ölçütlü formlarla değerlendirilir."
+    ]
+   ],
+   "mustKnow": [
+    "Anlatım kısa, düzenli ve görsel-örnekle desteklenerek kullanılmalı; tek başına uzun anlatım öğrenciyi pasifleştirir.",
+    "Soru-cevapta düzeye uygun, açık sorular ve yeterli bekleme süresi; yalnız bilgi sorusu değil üst düzey soru.",
+    "Örnek olay: gerçek/gerçeğe yakın, çözüm gerektiren, çok boyutlu durum; dinî-ahlaki ilkeyi hayata uygulama.",
+    "Kıssa ve hikâye: somutlaştırma, ilgi, kalıcılık; dersi öğrenci çıkarır.",
+    "DKAB dramasında peygamber ve sahabe canlandırılmaz; günlük hayat durumları canlandırılır.",
+    "Gösterip yaptırma: gösterim → birlikte uygulama → bağımsız uygulama → düzeltme (ibadet öğretimi).",
+    "Bağdadi usulü: harf adları ve heceleme ile parçadan bütüne.",
+    "Tashih-i huruf: harfleri mahrecinden ve sıfatıyla doğru çıkarma.",
+    "Arz: öğrencinin öğretmene okuması; telkin: öğretmenin okuyup öğrencinin tekrarı; mukabele: karşılıklı/toplu okuma.",
+    "İnanç ve ibadet uygulaması notla ölçülmez; bilgi, anlama ve beceri ölçülür."
+   ],
+   "haps": [
+    {
+     "f": "DKAB'da neyin notla değerlendirilmediği?",
+     "b": "Öğrencinin inancı ve ibadetlerini yapıp yapmaması. Bilgi, anlama ve beceri (ör. abdestin aşamalarını açıklama) ölçülür.",
+     "hot": true
+    },
+    {
+     "f": "Bağdadi usulü ile kolay okuma yöntemleri farkı?",
+     "b": "Bağdadi: harf adları, heceleme, parçadan bütüne, uzun süre. Kolay okuma yöntemleri: harfin ses değeriyle doğrudan okumaya hızlı geçiş.",
+     "hot": true
+    },
+    {
+     "f": "Kıssa/hikâye yönteminde öğretmenin dikkat edeceği nokta?",
+     "b": "Düzeye uygun seçim, canlı anlatım, sonda dersi öğrencinin çıkarması; ahlaki sonucun dayatılmaması."
+    },
+    {
+     "f": "Örnek olayın nitelikleri?",
+     "b": "Gerçek ya da gerçeğe yakın, öğrenci düzeyine uygun, çözüm gerektiren, birden çok bakış açısına açık."
+    },
+    {
+     "f": "Arz – telkin – mukabele?",
+     "b": "Arz: öğrenci okur, öğretmen dinler. Telkin: öğretmen okur, öğrenci tekrar eder. Mukabele: biri okur, diğerleri takip eder (karşılıklı/toplu)."
+    },
+    {
+     "f": "Gösterip yaptırmanın basamakları?",
+     "b": "Hazırlık, öğretmenin gösterimi (açıklamalı), öğrenciyle birlikte uygulama, öğrencinin bağımsız uygulaması, düzeltme ve tekrar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir DKAB öğretmeni 7. sınıfta 'zekât ve sadaka' konusunu 40 dakika boyunca hiç ara vermeden ve görsel kullanmadan anlatıyor; dersin ikinci yarısında öğrencilerin dikkatinin dağıldığı görülüyor. Öğretmenin uygulamasındaki temel sorun aşağıdakilerden hangisidir?",
+     "o": [
+      "Anlatım yönteminin DKAB derslerinde hiç kullanılmaması gerektiği",
+      "Zekât konusunun bu sınıf düzeyine uygun olmaması",
+      "Anlatım yönteminin uzun ve tek düze kullanılması, soru, örnek ve görsellerle desteklenmemesi",
+      "Öğretmenin konuyu bilmemesi",
+      "Dersin sınıfta yapılması"
+     ],
+     "a": 2,
+     "e": "Anlatım bilgiyi düzenli aktarmada yararlı bir yöntemdir ancak uzun ve tek düze kullanıldığında öğrenci pasifleşir ve dikkat düşer. Anlatım kısa bölümlere ayrılmalı, soru-cevap, örnek ve görsellerle desteklenmelidir. Anlatımın tamamen yasak olduğu ya da konunun düzeye uygun olmadığı söylenemez.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen 'Hz. Peygamber'in Medine'ye hicreti' konusunda sınıfa 'Hicret hangi yılda gerçekleşti?', 'Hz. Peygamber'e hicrette kim eşlik etti?' ve 'Hicret neden Müslümanlar için yeni bir dönemin başlangıcı sayılmıştır?' sorularını yöneltiyor. Bu sorulara ilişkin aşağıdaki değerlendirmelerden hangisi doğrudur?",
+     "o": [
+      "İlk iki soru bilgi düzeyinde, üçüncü soru ise neden-sonuç ilişkisi kurmayı gerektiren üst düzey bir sorudur.",
+      "Üç soru da yalnızca bilgi düzeyindedir.",
+      "Üç soru da değerlendirme düzeyindedir.",
+      "İlk soru üst düzey, diğerleri bilgi düzeyindedir.",
+      "Sorular soru-cevap yöntemine uygun değildir."
+     ],
+     "a": 0,
+     "e": "Yıl ve kişi soran sorular hatırlama (bilgi) düzeyindedir; hicretin neden yeni bir dönem başlattığını sormak ise olaylar arasında neden-sonuç ilişkisi kurmayı ve yorumu gerektirir. Etkili soru-cevap uygulamasında bilgi soruları üst düzey sorularla dengelenmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Soru-cevap yönteminin etkili kullanımıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Sorular açık, anlaşılır ve öğrencinin düzeyine uygun olmalıdır.",
+      "Sorular yalnızca hatırlama değil, düşünmeyi de gerektirmelidir.",
+      "Soru sınıfın tamamına yöneltilip ardından bir öğrenciye söz verilmelidir.",
+      "Öğretmen soruyu sorduktan hemen sonra, öğrencilere düşünme süresi tanımadan cevabı kendisi vermelidir.",
+      "Yanlış cevap veren öğrenci kırılmadan doğru cevaba yönlendirilmelidir."
+     ],
+     "a": 3,
+     "e": "Soru sorduktan sonra yeterli bekleme süresi tanımak, öğrencilerin düşünmesine ve daha nitelikli yanıt vermesine olanak tanır; cevabı hemen öğretmenin vermesi yöntemi işlevsiz kılar. Diğer ifadeler etkili soru sormanın bilinen ilkeleridir.",
+     "l": 1
+    },
+    {
+     "q": "Bir DKAB öğretmeni öğrencilerine şu durumu veriyor: 'Selin'in sınıfına yeni gelen, farklı bir şehirden taşınmış bir öğrenci var. Diğer öğrenciler ona aksanı yüzünden gülüyor. Selin ne yapmalı? Bu durumda hangi dinî ve ahlaki ilkeler yol gösterebilir?' Öğrenciler grup hâlinde çözüm üretip ilgili ayet ve hadislerle ilişkilendiriyor. Öğretmenin kullandığı yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Anlatım",
+      "Örnek olay",
+      "Gösterip yaptırma",
+      "Gezi-gözlem",
+      "Programlı öğretim"
+     ],
+     "a": 1,
+     "e": "Gerçeğe yakın, çözüm gerektiren bir durumu grup hâlinde tartıştırıp dinî-ahlaki ilkelerle ilişkilendirmek örnek olay (vaka) yöntemidir. Anlatım bilgi aktarımı, gösterip yaptırma beceri öğretimi, gezi-gözlem yerinde inceleme, programlı öğretim ise küçük adımlı bireysel ilerlemedir.",
+     "l": 1
+    },
+    {
+     "q": "I. Gerçek ya da gerçeğe yakın olması\nII. Tek ve kesin bir cevabının bulunması\nIII. Öğrencinin düzeyine ve yaşantısına uygun olması\nIV. Birden çok bakış açısıyla tartışılabilmesi\nDKAB derslerinde kullanılacak bir örnek olayın taşıması gereken nitelikler yukarıdakilerden hangileridir?",
+     "o": [
+      "I ve II",
+      "II ve IV",
+      "I, II ve III",
+      "I, III ve IV",
+      "II, III ve IV"
+     ],
+     "a": 3,
+     "e": "İyi bir örnek olay gerçek ya da gerçeğe yakın (I), öğrenci düzeyine uygun (III) ve farklı bakış açılarıyla tartışılmaya elverişli (IV) olmalıdır. Tek ve kesin cevabı olan bir durum (II) tartışma ve problem çözmeye imkân vermez; örnek olayın amacıyla çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 'Kardeşlik ve yardımlaşma' konusunu işlerken Ensar ile Muhacirlerin kardeşliğini canlı bir dille anlatıyor; anlatı sonunda öğrencilere 'Bu hikâyeden kendi hayatınız için ne çıkardınız? Siz Ensar'dan biri olsaydınız neler hissederdiniz?' diye soruyor. Öğretmenin bu uygulaması ile ilgili aşağıdakilerden hangisi en doğrudur?",
+     "o": [
+      "Hikâyenin sonunda ahlaki dersi kendisi açıklamadığı için yöntemi yanlış kullanmıştır.",
+      "Hikâye yöntemini, dersi öğrencinin kendisinin çıkarmasına fırsat tanıyarak etkili biçimde kullanmıştır.",
+      "Tarihsel bir olayı hikâye olarak anlattığı için bilimsellik ilkesine aykırı davranmıştır.",
+      "Hikâyeyi duygusal bir dille anlattığı için öğrencileri yanıltmıştır.",
+      "Yalnızca anlatım yöntemini kullanmıştır."
+     ],
+     "a": 1,
+     "e": "Hikâye ve kıssa yönteminde anlatı canlı ve düzeye uygun yapılır; sonunda ahlaki dersin öğretmen tarafından dayatılması yerine öğrencinin kendisinin çıkarması teşvik edilir. Öğretmen hem bilişsel hem duygusal boyutu yoklayan sorularla bunu sağlamıştır. Tarihsel bir olayın hikâye tekniğiyle anlatılması bilimselliğe aykırı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an-ı Kerim'de geçmiş peygamberlerin ve toplumların kıssalarının anlatılması, din eğitiminde aşağıdaki yöntemlerden hangisinin dayanaklarından biri olarak gösterilir?",
+     "o": [
+      "Programlı öğretim",
+      "Beyin fırtınası",
+      "Deney",
+      "Hikâye (kıssa) anlatımı",
+      "İstasyon tekniği"
+     ],
+     "a": 3,
+     "e": "Kur'an'da kıssaların ibret ve öğüt amacıyla anlatılması, din eğitiminde hikâye ve kıssa yönteminin temel dayanaklarından biri sayılır. Programlı öğretim, beyin fırtınası, deney ve istasyon tekniği bu dayanakla ilişkilendirilmez.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen 6. sınıf öğrencileriyle 'Peygamberimizin hayatından bir gün' başlıklı bir drama etkinliği planlıyor ve bir öğrenciye Hz. Peygamber'i canlandırma rolü vermeyi düşünüyor. Bu plan için en doğru değerlendirme aşağıdakilerden hangisidir?",
+     "o": [
+      "Peygamber ve sahabenin canlandırılmaması hassasiyeti gözetilerek etkinlik, olayın etkilediği sıradan insanlar ya da günlük hayat durumları üzerinden yeniden kurgulanmalıdır.",
+      "Drama yöntemi DKAB derslerinde hiçbir biçimde kullanılamaz.",
+      "Rolü sınıfın en başarılı öğrencisine vermek sorunu ortadan kaldırır.",
+      "Canlandırmanın kostümle yapılması yeterli olur.",
+      "Plan olduğu gibi uygulanmalıdır; drama her konuda sınırsız kullanılabilir."
+     ],
+     "a": 0,
+     "e": "DKAB derslerinde drama kullanılabilir; ancak peygamberlerin ve sahabenin canlandırılmaması genel kabul gören bir hassasiyettir. Etkinlik, olayın tanıklarının ya da günlük hayatta benzer değeri yaşayan kişilerin gözünden kurgulanabilir. Dramanın tamamen yasak olduğu ya da sınırsız kullanılabileceği görüşleri yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 'Sorumluluk' değerini işlerken öğrencilerden 'Ödevini yapmadığı için arkadaşından kopya isteyen bir öğrenci ile ona hayır demekte zorlanan arkadaşı' arasındaki konuşmayı canlandırmalarını istiyor. Canlandırmanın ardından izleyen öğrenciler 'Sen olsan ne yapardın?' sorusunu tartışıyor. Bu etkinliğin değerlendirme aşamasında öğretmenin öncelikle yapması gereken aşağıdakilerden hangisidir?",
+     "o": [
+      "Rol oynayan öğrencileri oyunculuk becerilerine göre notlandırmak",
+      "Etkinliği değerlendirme yapmadan bitirmek",
+      "Canlandırmayı en iyi yapan öğrenciyi ödüllendirip konuyu kapatmak",
+      "Öğrencilere sadece doğru cevabı söylemek",
+      "Canlandıran ve izleyen öğrencilerin duygu ve düşüncelerini paylaşmasını sağlayıp durumu sorumluluk değeri ve ilgili kaynaklarla ilişkilendirmek"
+     ],
+     "a": 4,
+     "e": "Drama ve rol oynamada öğrenme büyük ölçüde değerlendirme aşamasında pekişir: Katılımcılar duygu ve düşüncelerini paylaşır, durum değerle ve kaynaklarla ilişkilendirilir. Oyunculuk notu, değerlendirmesiz bitirme ve yalnızca doğru cevabı söyleme etkinliğin amacını boşa çıkarır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 5. sınıf öğrencilerine abdest almayı öğretirken önce abdesti açıklamalı olarak kendisi alıyor, ardından öğrencilerle birlikte adım adım uyguluyor, sonra her öğrencinin tek başına uygulamasını izleyip hatalarını düzeltiyor. Öğretmenin kullandığı yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Örnek olay",
+      "Tartışma",
+      "Gösterip yaptırma",
+      "Beyin fırtınası",
+      "Anlatım"
+     ],
+     "a": 2,
+     "e": "Bir beceriyi önce açıklamalı gösterme, birlikte uygulama, bağımsız uygulama ve düzeltme basamakları gösterip yaptırma yöntemidir; ibadetlerin uygulamalı öğretiminde sık kullanılır. Örnek olay, tartışma ve beyin fırtınası düşünsel etkinliklerdir; anlatım yalnızca sözlü aktarımdır.",
+     "l": 1
+    },
+    {
+     "q": "Kur'an okuma öğretiminde geleneksel Bağdadi usulünün temel özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Harflerin adlarıyla öğretilmesi ve heceleme yoluyla harften heceye, heceden kelimeye ilerlenmesi",
+      "Harflerin hiç öğretilmeden doğrudan sure ezberiyle başlanması",
+      "Yalnızca tecvid kurallarının kuramsal olarak öğretilmesi",
+      "Okumaya anlam öğretimiyle başlanması",
+      "Harflerin yalnızca bilgisayar ortamında öğretilmesi"
+     ],
+     "a": 0,
+     "e": "Bağdadi usulünde harfler önce adlarıyla öğretilir, harekelerle heceleme yapılır ve parçadan bütüne (harf → hece → kelime → cümle) ilerlenir. Doğrudan ezber, yalnızca kuramsal tecvid ya da anlamla başlama bu usulün özellikleri değildir.",
+     "l": 1
+    },
+    {
+     "q": "Bir Kur'an öğreticisi, harfleri adları ve uzun heceleme alıştırmaları yerine doğrudan ses değerleriyle öğretiyor; öğrenciler ilk derslerden itibaren harfleri birleştirerek kısa kelimeler okumaya başlıyor. Bu uygulama Bağdadi usulüyle karşılaştırıldığında en belirgin farkı aşağıdakilerden hangisidir?",
+     "o": [
+      "Harflerin hiç öğretilmemesi",
+      "Tecvidin tamamen göz ardı edilmesi",
+      "Okumanın bütünden parçaya ilerlemesi ve harflerin öğretilmemesi",
+      "Öğrencinin öğretmenden hiç dinlememesi",
+      "Harflerin ses değerinden hareketle okumaya daha kısa sürede geçilmesi"
+     ],
+     "a": 4,
+     "e": "Kolay okuma yöntemleri olarak anılan uygulamalar harflerin adları ve uzun heceleme yerine ses değerlerini öğreterek okumaya hızlı geçişi amaçlar. Harfler yine öğretilir; tecvid göz ardı edilmez ve öğretmenin örnek okuması sürer.",
+     "l": 2
+    },
+    {
+     "q": "Bir Kur'an-ı Kerim dersinde öğretmen bir ayeti tane tane okuyor, öğrenciler ise aynı ayeti hep birlikte öğretmeni taklit ederek tekrar ediyor. Bu teknik aşağıdakilerden hangisidir?",
+     "o": [
+      "Arz",
+      "Telkin (dinletme ve tekrar ettirme)",
+      "Sessiz okuma",
+      "Beyin fırtınası",
+      "Kavram haritası"
+     ],
+     "a": 1,
+     "e": "Öğretmenin örnek okuyup öğrencinin taklit ederek tekrar etmesi telkin tekniğidir; özellikle başlangıç düzeyinde doğru telaffuz için kullanılır. Arzda öğrenci okur, öğretmen dinleyip düzeltir. Sessiz okuma, beyin fırtınası ve kavram haritası bu uygulamayla ilgili değildir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen her öğrencisinin ezberlediği sureyi tek tek kendisine okumasını istiyor ve hataları anında düzeltiyor. Öğretmenin kullandığı yöntem ve temel üstünlüğü aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Telkin; bütün sınıfın aynı anda okumasını sağlaması",
+      "Mukabele; öğrencilerin birbirini takip etmesini sağlaması",
+      "Arz; öğrencinin okumasındaki bireysel hataların tespit edilip düzeltilmesine imkân vermesi",
+      "Anlatım; bilgiyi kısa sürede aktarması",
+      "Tartışma; öğrencilerin görüş alışverişi yapması"
+     ],
+     "a": 2,
+     "e": "Öğrencinin okumasını öğretmene sunması arz yöntemidir; her öğrencinin mahreç, tecvid ve ezber hatalarının bireysel olarak görülüp düzeltilmesini sağlar. Telkinde öğretmen okur, öğrenci tekrar eder; mukabelede biri okur, diğerleri takip eder.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrencinin Kur'an okurken 'ح' (ha) harfini 'ه' (he) harfi gibi okuduğunu fark eden öğretmenin öncelikle üzerinde durması gereken konu aşağıdakilerden hangisidir?",
+     "o": [
+      "Sure ezberini hızlandırma",
+      "Ayetin meâlini ezberletme",
+      "Tecvidde med kurallarını kuramsal olarak anlatma",
+      "Tashih-i huruf, yani harfi mahrecinden ve sıfatıyla doğru çıkarma çalışması",
+      "Öğrenciyi okumadan muaf tutma"
+     ],
+     "a": 3,
+     "e": "İki harfin birbirine karıştırılması mahreç ve sıfat hatasıdır; öncelikle tashih-i huruf çalışmasıyla harfin çıkış yeri ve niteliği gösterilip tekrar ettirilmelidir. Ezberi hızlandırmak ya da meâl ezberletmek sorunu çözmez; med kuralları bu hatayla ilgili değildir; muafiyet ise çözüm değildir.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an öğretiminde tecvid kurallarının öğretimiyle ilgili aşağıdaki yaklaşımlardan hangisi en uygundur?",
+     "o": [
+      "Bütün tecvid kurallarının okumaya başlamadan önce ezberletilmesi",
+      "Tecvidin yalnızca yazılı sınavla değerlendirilmesi",
+      "Tecvid kurallarının hiç öğretilmemesi",
+      "Kuralların yalnızca tanımlarının deftere yazdırılması",
+      "Kuralların okunan ayetler içinde örneklerle fark ettirilip uygulamalı olarak pekiştirilmesi"
+     ],
+     "a": 4,
+     "e": "Tecvid bir okuma becerisidir; kurallar ayetler içinde fark ettirilip uygulamayla pekiştirildiğinde kalıcı olur. Okumadan önce bütün kuralları ezberletmek, yalnız yazılı sınav ve tanım yazdırmak kuramsal bilgide bırakır; tecvidi hiç öğretmemek ise doğru okumayı engeller.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen öğrencilerine Yasin suresinin bir bölümünü ezberletirken bölümü anlam bütünlüğü olan küçük parçalara ayırıyor, her parçayı anlamıyla birlikte veriyor ve günler içine yayılmış kısa tekrarlarla pekiştiriyor. Öğretmenin bu uygulamasının ezber açısından en önemli katkısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ezberi tek oturumda bitirmesi",
+      "Anlamı göz ardı ederek hız kazandırması",
+      "Anlamlı parçalara bölme ve dağıtılmış tekrar ile ezberin kalıcılığını artırması",
+      "Tekrar ihtiyacını tamamen ortadan kaldırması",
+      "Öğrencinin bireysel hızını dikkate almaması"
+     ],
+     "a": 2,
+     "e": "Anlam bütünlüğüne göre parçalara bölme, anlamla birlikte ezberleme ve zamana yayılmış (dağıtılmış) tekrar, öğrenme psikolojisinde kalıcılığı artırdığı bilinen ilkelerdir. Uygulama ezberi tek oturuma sıkıştırmaz, anlamı göz ardı etmez ve tekrarı ortadan kaldırmaz.",
+     "l": 2
+    },
+    {
+     "q": "I. Öğrencinin namaz kılıp kılmadığının not ile değerlendirilmesi\nII. Öğrencinin abdestin farzlarını açıklayıp uygulamalı olarak göstermesinin değerlendirilmesi\nIII. Öğrencinin bir ayetin anlamını günlük hayatla ilişkilendiren bir yazı yazmasının rubrikle değerlendirilmesi\nDKAB derslerinde ölçme ve değerlendirmeye ilişkin yukarıdaki uygulamalardan hangileri uygundur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "DKAB'da öğrencinin bilgi, anlama ve becerileri ölçülür: Abdestin farzlarını açıklama ve uygulamalı gösterme (II) ile ayeti hayatla ilişkilendiren yazının rubrikle değerlendirilmesi (III) uygundur. Öğrencinin ibadet uygulaması, yani namaz kılıp kılmaması (I), notla değerlendirilmez; bu din ve vicdan özgürlüğüyle de bağdaşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen Kur'an okuma değerlendirmesinde 'harflerin mahrecinden çıkarılması', 'tecvid kurallarına uyum', 'akıcılık' ve 'duraklara uyma' ölçütlerini dört düzeyli olarak puanlayan bir form kullanıyor. Bu aracın kullanılmasının en önemli yararı aşağıdakilerden hangisidir?",
+     "o": [
+      "Değerlendirme süresini sıfıra indirmesi",
+      "Puanlamanın nesnelliğini artırması ve öğrenciye ölçüt bazında geri bildirim sağlaması",
+      "Öğrencinin inancını ölçmesi",
+      "Öğrencileri yalnızca birbirleriyle karşılaştırması",
+      "Okuma becerisini değil yalnızca ezber miktarını ölçmesi"
+     ],
+     "a": 1,
+     "e": "Ölçütleri ve düzeyleri tanımlanmış analitik dereceli puanlama anahtarı, puanlayıcı öznelliğini azaltır ve öğrencinin hangi ölçütte geliştiğini ya da geliştirmesi gerektiğini gösteren ayrıntılı geri bildirim sağlar. İnanç ölçülmez; araç okuma becerisini ölçer ve süreyi ortadan kaldırmaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen ünite başında öğrencilerin 'kader' kavramını 'insanın hiçbir seçiminin olmaması' şeklinde anladığını fark etmek istiyor. Bu amaçla yapacağı değerlendirme türü ve kullanabileceği uygun araç aşağıdakilerden hangisinde birlikte doğru verilmiştir?",
+     "o": [
+      "Düzey belirleyici değerlendirme – dönem sonu yazılı sınavı",
+      "Biçimlendirici değerlendirme – karne notu",
+      "Tanılayıcı değerlendirme – ürün dosyasının dönem sonu puanı",
+      "Tanılayıcı değerlendirme – kavram ve gerekçe soran kısa bir ön test ya da kelime ilişkilendirme testi",
+      "Düzey belirleyici değerlendirme – proje ödevi"
+     ],
+     "a": 3,
+     "e": "Ünite başında ön bilgi ve kavram yanılgısını belirlemek tanılayıcı değerlendirmedir; kısa ön test, gerekçe isteyen sorular ya da kelime ilişkilendirme testi bu amaca uygundur. Dönem sonu sınavı, karne notu ve dönem sonu ürün dosyası puanı öğretim sonundaki düzeyi gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Bir DKAB öğretmeni 'İslam medeniyetinde vakıflar' konusu için öğrencilere yaşadıkları ildeki bir vakıf eserini (çeşme, cami, han, kütüphane) araştırıp tarihçesini, toplumsal işlevini ve bugünkü durumunu anlatan bir sunum hazırlama görevi veriyor. Bu uygulamaya ilişkin aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Bir performans görevidir.",
+      "Yerel kaynaklarla yaşama yakınlık sağlar.",
+      "Dereceli puanlama anahtarıyla değerlendirilmesi uygundur.",
+      "Yalnızca bilgi düzeyindeki öğrenmeleri ölçen bir araçtır.",
+      "Öğrencinin araştırma ve sunum becerilerini de geliştirir."
+     ],
+     "a": 3,
+     "e": "Vakıf eserini araştırıp toplumsal işlevini çözümleyen ve sunan öğrenci araştırma, çözümleme, ilişkilendirme ve sunum becerilerini kullanır; görev yalnız bilgi düzeyinde değildir. Uygulama bir performans görevidir, yaşama yakınlık sağlar ve rubrikle değerlendirilmesi uygundur.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen İmam Hatip Ortaokulu Siyer dersinde 'Hudeybiye Antlaşması' konusunu işlerken öğrencileri 'antlaşmayı kabul etmeli miyiz?' sorusu etrafında iki gruba ayırıp dönemin koşullarını dikkate alarak gerekçeli görüş sundurmayı, ardından Hz. Peygamber'in uzak görüşlülüğünü sonuçlar üzerinden tartıştırmayı planlıyor. Bu planla ilgili aşağıdakilerden hangisi en doğrudur?",
+     "o": [
+      "Siyer dersinde yalnızca anlatım yöntemi kullanılabileceği için uygun değildir.",
+      "Tartışma ve tarihsel empati içeren etkin bir öğrenme tasarımıdır; dönemin koşulları ve sonuçlar kaynaklarla desteklenmelidir.",
+      "Öğrencilerin dönemin koşullarını dikkate alması gerekmez.",
+      "Tartışma sonunda sonuçların ele alınması etkinliği gereksizleştirir.",
+      "Etkinlik yalnızca ezberi ölçmeye yöneliktir."
+     ],
+     "a": 1,
+     "e": "Öğrencilerin dönemin koşulları içinde gerekçeli görüş üretmesi ve ardından sonuçları değerlendirmesi, tartışmayı tarihsel empati ve neden-sonuç düşünmesiyle birleştirir; meslek derslerinde de etkin yöntemler kullanılabilir. Kaynaklara dayanmak tartışmanın niteliğini artırır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen 'Allah'ın isim ve sıfatları' konusunu işlerken sınıfı küçük gruplara ayırıyor; her grup bir sıfatın anlamını araştırıyor, günlük hayattan örnekler buluyor ve bunları ortak bir kavram haritasında birleştiriyor. Her grup üyesinin bir görevi var ve grubun başarısı herkesin katkısına bağlı. Bu uygulama için aşağıdakilerden hangisi en doğrudur?",
+     "o": [
+      "Yalnızca bireysel öğrenmeye dayalıdır.",
+      "Rekabete dayalı bir yarışma etkinliğidir.",
+      "Gösterip yaptırma yönteminin bir örneğidir.",
+      "Öğrencilerin birbirine bağımlı olmadığı geleneksel bir grup çalışmasıdır.",
+      "İş birlikli öğrenme ile kavram haritasını birleştiren, olumlu bağımlılık ve bireysel sorumluluk içeren bir uygulamadır."
+     ],
+     "a": 4,
+     "e": "Ortak hedef için her üyenin görev üstlendiği ve grubun başarısının herkesin katkısına bağlı olduğu düzen, iş birlikli öğrenmenin olumlu bağımlılık ve bireysel sorumluluk ilkelerini karşılar; ürünün kavram haritası olması ilişkileri görünür kılar. Uygulama bireysel, rekabetçi ya da gösterip yaptırma değildir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen 8. sınıfta 'Kur'an'ın ana konuları' ünitesini bitirdikten sonra öğrencilerine şu soruyu soruyor: 'Okuduğunuz ayetlerden birini seçin; bu ayetin bugün karşılaştığımız bir sorunu çözmede nasıl yol gösterebileceğini örnekle açıklayın.' Bu soru Bloom taksonomisinin hangi düzeyine en uygundur?",
+     "o": [
+      "Uygulama ve değerlendirme gibi üst düzey",
+      "Yalnızca hatırlama",
+      "Yalnızca tanıma",
+      "Yalnızca kopyalama",
+      "Psikomotor taklit"
+     ],
+     "a": 0,
+     "e": "Öğrencinin bir ayeti seçip güncel bir soruna nasıl yol gösterebileceğini örnekle açıklaması, bilgiyi yeni bir duruma aktarmayı ve gerekçeli yargıda bulunmayı gerektirir; bu üst düzey bilişsel bir sorudur. Hatırlama, tanıma ve kopyalama alt düzeydir; psikomotor taklit bilişsel alanla ilgili değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir DKAB öğretmeni 'Hac ve kurban' ünitesinde Kâbe'nin, Arafat'ın ve Mina'nın sanal turlarını, harita ve görsellerle birlikte kullanıyor; öğrencilerden hac menasikini bir akış şemasıyla göstermelerini istiyor. Öğretmenin bu uygulamayla öncelikle sağlamak istediği aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencilerin hacca gitmesini zorunlu kılmak",
+      "Konuyu yalnızca ezbere dayalı olarak işlemek",
+      "Öğrencilerin doğrudan yaşantı imkânı olmayan bir ibadeti görsel ve teknolojik araçlarla somutlaştırarak kavramalarını sağlamak",
+      "Görsel kullanımı yerine uzun anlatımı tercih etmek",
+      "Hac konusunu bilgi vermeden geçmek"
+     ],
+     "a": 2,
+     "e": "Öğrencilerin doğrudan deneyimleyemediği bir ibadeti sanal tur, harita, görsel ve akış şemasıyla somutlaştırmak somuttan soyuta ve görselleştirme ilkelerine uygundur. Zorlama, ezber, uzun anlatım ya da konuyu atlamak bu uygulamanın amacı değildir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen öğrencilerinden 'Ramazan ayında mahallemizde yardımlaşma' konulu bir proje hazırlamalarını istiyor; öğrenciler komşularıyla görüşüyor, fotoğraf çekiyor ve sonuçları okul panosunda sergiliyor. Öğretmen projeyi değerlendirirken öğrencilerin evde oruç tutup tutmadıklarını da puanlamaya katmayı düşünüyor. Bu durumla ilgili en uygun öneri aşağıdakilerden hangisidir?",
+     "o": [
+      "Proje yalnızca öğrencinin oruç tutup tutmamasına göre puanlanmalıdır.",
+      "Proje araştırma, düzenleme ve sunum ölçütleriyle değerlendirilmeli; öğrencinin oruç tutup tutmaması puanlamaya katılmamalıdır.",
+      "Oruç tutmayan öğrencinin projesi değerlendirmeye alınmamalıdır.",
+      "Proje hiç değerlendirilmemelidir.",
+      "Oruç tutan öğrencilere ek puan verilmelidir."
+     ],
+     "a": 1,
+     "e": "DKAB'da öğrencinin ibadet uygulaması notla değerlendirilmez; değerlendirme proje sürecindeki araştırma, veri toplama, düzenleme ve sunum becerilerine dayanmalıdır. İbadet uygulamasını puanlamaya katmak hem ölçmenin geçerliğini bozar hem de din ve vicdan özgürlüğüyle bağdaşmaz.",
+     "l": 3
+    },
+    {
+     "q": "I. Öğrencinin abdestin aşamalarını doğru sırayla uygulayıp uygulamadığını gözlemek için 'evet-hayır' sütunlu bir form\nII. Öğrencinin kıssadan çıkardığı dersleri yazdığı kompozisyonu ölçütlere göre puanlamak için düzeyli bir form\nIII. Öğrencinin dönem boyunca yaptığı çalışmaları ve öz değerlendirmelerini içeren bir dosya\nYukarıdaki araçlar sırasıyla aşağıdakilerden hangisidir?",
+     "o": [
+      "Dereceli puanlama anahtarı – kontrol listesi – ürün dosyası",
+      "Kontrol listesi – ürün dosyası – dereceli puanlama anahtarı",
+      "Kontrol listesi – dereceli puanlama anahtarı – ürün dosyası",
+      "Ürün dosyası – kontrol listesi – dereceli puanlama anahtarı",
+      "Dereceli puanlama anahtarı – ürün dosyası – kontrol listesi"
+     ],
+     "a": 2,
+     "e": "Davranışın var olup olmadığını evet-hayır ile işaretleyen araç kontrol listesidir (I). Ürünü ölçütlere ve düzeylere göre puanlayan araç dereceli puanlama anahtarıdır (II). Süreç boyunca çalışmaların ve öz değerlendirmelerin toplandığı dosya ürün dosyasıdır (III).",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen 'Hz. Peygamber'in merhameti' konusunu işlerken önce merhametin anlamını kısaca anlatıyor, ardından Hz. Peygamber'in çocuklara ve hayvanlara merhametine dair kısa hikâyeler aktarıyor, sonra öğrencilerin günlük hayatta merhamet örneklerini tartıştığı bir örnek olay çalışması yapıyor ve dersi öğrencilerin 'merhamet sözü' yazdığı kartlarla bitiriyor. Bu ders için en doğru değerlendirme aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnızca anlatım yöntemi kullanıldığı için öğrenci pasif kalmıştır.",
+      "Hikâye ve örnek olayın aynı derste kullanılması yöntem hatasıdır.",
+      "Farklı yöntemler (anlatım, hikâye, örnek olay) bir arada kullanılmış ve bilgi, duygu ve davranış boyutları birlikte hedeflenmiştir.",
+      "Ders yalnızca bilişsel boyutu hedeflemektedir.",
+      "Ders değerler eğitimiyle ilişkili değildir."
+     ],
+     "a": 2,
+     "e": "Kısa anlatım bilgi zemini kurar, hikâye duygusal boyutu ve modeli, örnek olay hayata uygulamayı, söz kartları davranışa yönelimi destekler. Yöntemlerin birlikte kullanılması (yöntem çeşitliliği) etkili ve öğrenciyi etkin kılan bir yaklaşımdır; ders açıkça değerler eğitimine yöneliktir.",
+     "l": 3
+    },
+    {
+     "q": "Bir Kur'an-ı Kerim öğretmeni bir dersi şöyle yürütüyor: Önce yeni sayfayı kendisi okuyor ve öğrenciler her ayeti onun ardından tekrar ediyor; sonra öğrenciler sırayla birer ayet okurken diğerleri mushaftan takip ediyor; dersin sonunda her öğrenci o sayfayı tek tek öğretmene okuyor. Bu derste sırasıyla kullanılan teknikler aşağıdakilerden hangisidir?",
+     "o": [
+      "Arz – telkin – mukabele",
+      "Mukabele – arz – telkin",
+      "Telkin – arz – mukabele",
+      "Arz – mukabele – telkin",
+      "Telkin – mukabele – arz"
+     ],
+     "a": 4,
+     "e": "Öğretmenin okuyup öğrencilerin tekrar etmesi telkin; birinin okuyup diğerlerinin takip ettiği karşılıklı okuma mukabele; öğrencinin öğretmene okuması arzdır. Bu sıralama, model alma ile başlayıp akran takibiyle süren ve bireysel kontrolle biten dengeli bir Kur'an dersi akışıdır.",
+     "l": 3
+    },
+    {
+     "q": "İmam Hatip Lisesi Fıkıh dersinde bir öğretmen, yolculukta namazın kısaltılması konusunda farklı mezheplerin görüşlerini ve dayandıkları delilleri bir tabloda karşılaştırtıyor; öğrencilerden görüş farklılıklarının nedenlerini açıklamalarını istiyor ve hiçbir mezhebi küçümseyici ifade kullanmıyor. Öğretmenin bu uygulamasıyla ilgili aşağıdakilerden hangisi en doğrudur?",
+     "o": [
+      "Öğrencilerin kafasını karıştıracağı için yalnızca tek görüş verilmelidir.",
+      "Mezhepler arası farkların nedenlerini tartışmak fıkıh öğretiminin amacı dışındadır.",
+      "Tablo kullanımı meslek derslerinde uygun değildir.",
+      "Farklı içtihatları delilleriyle tanıtarak hem çözümleme becerisini geliştiren hem de farklılığa saygıyı destekleyen bir uygulamadır.",
+      "Uygulama yalnızca ezber düzeyinde bir öğrenme sağlar."
+     ],
+     "a": 3,
+     "e": "Görüş farklılıklarını delilleriyle karşılaştırmak ve nedenlerini açıklatmak çözümleme düzeyinde bir etkinliktir; aynı zamanda farklı içtihatların ilmî temellerini görmeyi ve farklılığa saygıyı destekler. Bu, mezhepler üstü anlayışla da uyumludur. Tek görüşe indirgemek, farkların nedenini yok saymak ya da tabloyu uygunsuz görmek yanlıştır.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

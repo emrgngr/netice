@@ -21,6 +21,8 @@ Bu konunun belkemiği şu ilkedir: **Bir sözcüğün anlamı, içinde bulunduğ
 
 Aynı sözcüğün üç cümlede üç farklı anlama girmesi, konunun bütün mantığını özetler. Aşağıda bu anlam türlerini sırayla ve örnekleriyle inceleyeceğiz.
 
+**Sınav ipucu:** Sözcükte anlam sorularında sözcüğün anlamını hiçbir zaman tek başına değil, içinde bulunduğu cümleyle birlikte belirleyin; aynı sözcük iki seçenekte iki farklı anlamla kullanılmış olabilir.
+
 ## 2. Anlam Bakımından Sözcükler
 
 ### 2.1. Gerçek (temel) anlam
@@ -131,6 +133,8 @@ E) Akşamki yemek bana biraz ağır geldi.
 Verilen cümlede "ağır" sözcüğü **şiddetli, büyük, sert** anlamındadır. Aynı anlam C seçeneğindeki "ağır biçimde cezalandırılmak" sözünde de vardır. A'da "yavaş", B'de "kalın, mevsime uygun olmayan", D'de "tartısı fazla" (gerçek anlam), E'de "sindirimi zor" anlamları bulunur. Çözüm yolu: Verilen anlamı "şiddetli" diye karşılayıp her seçenekte bu sözcüğü yerine koymak. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Yan anlam ile mecazı ayırırken şunu sorun: Temel anlamla benzerlik ya da işlev bağı sürüyor mu (yan anlam), yoksa sözcük bambaşka bir alana mı aktarılmış (mecaz)? Terim anlamda ise belirli bir bilim, sanat ya da meslek bağlamı aranır.
+
 ## 3. Somut ve Soyut Anlam
 
 ### 3.1. Tanımlar
@@ -158,6 +162,20 @@ Dil, soyut kavramları daha kolay anlaşılır kılmak için onları somut bir n
 - ***Zaman** parmaklarımızın arasından akıp gidiyor.*
 
 Bunun tersi de olur: Somut bir sözcük mecaz kullanımda soyut bir anlam kazanabilir. "Dağ" somuttur; ama "*Aramıza **dağlar** girdi.*" cümlesinde iki kişi arasındaki uzaklık ve soğukluk anlatılır. Bu durum, aslında mecaz anlamın bir görünümüdür.
+
+:::ornek Örnek 3 — Somutlaştırma
+Aşağıdaki cümlelerin hangisinde **soyut** bir kavram **somut** bir nesneymiş gibi anlatılmıştır?
+
+A) Yılların yorgunluğunu sırtından indirip bir köşeye bıraktı.
+B) Rüzgâr, açık kalan pencereyi hızla çarptı.
+C) Mutfaktan odaya taze ekmek kokusu yayıldı.
+D) Çocuk, merakla kendisine uzatılan kutuyu açtı.
+E) Gecenin sessizliğinde duvar saatinin tıkırtısı duyuluyordu.
+---
+A'da soyut bir kavram olan "yorgunluk", sırttan indirilip bir köşeye bırakılabilen bir yük gibi anlatılmıştır; bu, soyut kavramın somutlaştırılmasıdır. B ve C'deki "rüzgâr" ve "koku" zaten somuttur (dokunma ve koklama duyusuyla algılanır) ve gerçek anlamlarıyla kullanılmıştır. D'de "merak" soyuttur, ama yalnızca durum bildirir; bir nesneye dönüştürülmemiştir. E'deki "tıkırtı" işitme duyusuyla algılanan somut bir sestir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Rüzgâr, koku, ses, ışık gibi gözle görülmeyen ama başka bir duyuyla algılanan sözcükler somuttur; "ruh, melek, cin" gibi varlığına inanılan kavramlar ise soyuttur. Sınavlarda en çok bu iki grupta yanılgı yapılır.
 
 ## 4. Sözcükler Arası Anlam İlişkileri
 
@@ -226,7 +244,7 @@ Sesteşliği çok anlamlılıktan ayırmanın ölçütü: İki anlam arasında *
 - **Aynı türden (eş düzeyli) sözcükler:** *elma – armut, masa – sandalye, çay – kahve, kalem – defter.* Bunlar arasında genel-özel ilişkisi yoktur.
 - **Parça – bütün:** Bir sözcük ötekinin bir parçasını karşılıyorsa: *yaprak – ağaç, sayfa – kitap, tekerlek – araba, oda – ev, parmak – el.*
 
-:::ornek Örnek 3 — Sözcükler arası ilişki
+:::ornek Örnek 4 — Sözcükler arası ilişki
 Aşağıdaki sözcük çiftlerinin hangisinde, ilk sözcük ikinci sözcüğün kapsadığı kavramlardan biridir?
 
 A) sayfa – kitap
@@ -237,6 +255,20 @@ E) gündüz – gece
 ---
 Soruda, ilk sözcüğün ikinci sözcüğün **içinde yer alan bir tür** olduğu çift isteniyor; yani "özel – genel" ilişkisi. "Çam" bir ağaç türüdür; "her çam bir ağaçtır" denebilir. **B** bu nedenle doğrudur. A'da ilişki "parça – bütün"dür: sayfa bir kitap türü değil, kitabın bir parçasıdır. C aynı türden (kırtasiye) iki eşyadır. D ve E'de ise karşıtlık ya da aynı düzeyden kavramlar söz konusudur. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 5 — Sesteşlik ile çok anlamlılık
+Aşağıdaki cümlelerin hangisinde koyu yazılan sözcükler arasında **sesteşlik** ilişkisi vardır?
+
+A) Kitabın **yüzü** yıpranmış; çocuğun **yüzü** utançtan kızarmış.
+B) Nehrin bir **kolu** köyün içinden geçiyor; Ali'nin **kolu** alçıya alındı.
+C) Dağın **eteğinde** küçük bir köy vardı; elbisesinin **eteği** yerlere değiyordu.
+D) Masanın **ayağı** sallanıyor; yorgunluktan **ayakları** şişmişti.
+E) Bahçedeki **gül** sonunda açtı; bu şakaya sen de biraz **gül**.
+---
+Sesteş sözcüklerin anlamları arasında hiçbir ilgi yoktur. E'de "gül" bir çiçek adıdır, öteki "gül" ise gülmek eyleminin kökü; ikisi tesadüfen aynı biçimi taşıyan ayrı sözcüklerdir. A, B, C ve D'de ise ikinci kullanım (insan yüzü, kolu, eteği, ayağı) temel anlamdır; ilk kullanım bu temel anlamdan **benzerlik yoluyla** türemiş yan anlamdır. Anlamlar arasında bağ bulunduğu için bunlar çok anlamlılık örneğidir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Zıt anlam sorularında olumsuzluk eki ile kurulan biçimleri (gelmek – gelmemek) zıt anlamlı saymayın; sesteşlik sorularında ise iki anlam arasında benzerlik bağı kurulabiliyorsa sözcük sesteş değil, çok anlamlıdır.
 
 ## 5. Anlam Aktarmaları ve Söz Sanatlarıyla İlgili Kavramlar
 
@@ -293,7 +325,7 @@ Dolaylama ile ad aktarması karıştırılabilir. Ad aktarmasında **tek bir sö
 
 Güzel adlandırmanın amacı **incelik**tir; dolaylamanın amacı ise bir özelliği **öne çıkarmaktır**. "Kara elmas" bir incelik değil, kömürün değerini vurgulayan bir anlatımdır; "vefat etmek" ise ölüm kavramını yumuşatır.
 
-:::ornek Örnek 4 — Anlam aktarması
+:::ornek Örnek 6 — Anlam aktarması
 "Mahalleli, yıllardır **kahvehanenin** ne düşündüğünü merak eder; çünkü orada söylenen söz bir gün içinde bütün kasabaya yayılır."
 
 Bu cümlede altı çizili sözcükle ilgili aşağıdakilerden hangisi söylenebilir?
@@ -306,6 +338,8 @@ E) Hoş olmayan bir kavram yumuşatılarak anlatılmıştır.
 ---
 Bir mekân olan kahvehane düşünemez; düşünen, kahvehaneye gelen insanlardır. Burada benzetme amacı olmadan, **yer ile yerdekiler** arasındaki ilgiden yararlanılmıştır; bu ad aktarmasıdır. A yanlıştır, çünkü bir benzetme yoktur. C yanlıştır, çünkü kahvehane zaten somuttur. D dolaylamayı, E güzel adlandırmayı tanımlar; ikisi de bu cümleye uymaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Ad aktarmasında benzetme amacı yoktur, bir ilgi (yer–insan, yazar–eser, parça–bütün) vardır; deyim aktarmasında ise benzetme, kişileştirme ya da somutlaştırma bulunur. Seçeneklerde "kahvehane düşündü, Ankara açıkladı" gibi yapılar ad aktarmasına işaret eder.
 
 ## 6. Ses ve Yapı Yoluyla Anlam Kazanan Sözcükler
 
@@ -348,6 +382,8 @@ Zıt anlamlı sözcüklerden oluşan ikilemeler ilginç bir anlam kayması göst
 :::akilda Akılda kalsın
 **Bağ sürüyor** → yan anlam (*masanın ayağı*) • **Bağ kopmuş** → mecaz (*soğuk davranış*) • **Alana özgü** → terim (*ancak o alanda*) • **Beş duyu** → somut • **Tek sözcük, başka ilgi** → ad aktarması (*salon alkışladı*) • **Birden çok sözcük, belirgin özellik** → dolaylama (*çöl gemisi*) • **Kaba olanı yumuşatma** → güzel adlandırma (*vefat etti*) • **Olumsuzu karşıtı değildir** (*gelmek ≠ gelmemek zıtlığı*)
 :::
+
+**Sınav ipucu:** İkileme sorularında ikilemenin türüne (eş anlamlı, zıt anlamlı, yansıma, biri anlamsız) ve kurduğu yeni anlama birlikte bakın; zıt anlamlı sözcüklerle kurulan ikilemelerde çoğu zaman yeni ve mecaz bir anlam doğar.
 
 ## 7. Kalıplaşmış Sözler
 
@@ -408,7 +444,7 @@ Sık sorulan deyimler ve anlamları:
 Ölçüt **yargı ve öğüt**tür. "Damlaya damlaya göl olur." bir yargıdır (küçük birikimler büyük sonuç verir): **atasözü**. "Dili dolaşmak", "göze girmek", "etekleri zil çalmak" ise bir durumu adlandırır, yargı bildirmez: **deyim**. İçinde "göz, el, ağız, kulak" gibi organ adları geçen ve sonu "-mak/-mek" ile biten kalıpların çok büyük kısmı deyimdir. Atasözleri ise çoğunlukla tam bir cümledir ve yükleme sahiptir.
 :::
 
-:::ornek Örnek 5 — Deyim anlamı
+:::ornek Örnek 7 — Deyim anlamı
 "Yeni projede herkes görev almak için sıraya girmişti; ama işin zorluğu ortaya çıkınca birçoğu ---- ."
 
 Bu cümlede boş bırakılan yere aşağıdaki deyimlerden hangisi getirilirse anlam bütünlüğü sağlanır?
@@ -422,6 +458,8 @@ E) eli açık davrandı
 Cümlede "ama" bağlacıyla bir karşıtlık kuruluyor: Önce herkes istekliyken, iş zorlaşınca bir kısmı geri çekilmiştir. Boşluğa "**sorumluluktan kaçmak, işten sıyrılmak**" anlamında bir deyim gerekir. "**Yan çizmek**" tam olarak bu anlamdadır. A gizlice dinlemeyi, B çok sevinmeyi, D beğeni kazanmayı, E cömertliği anlatır; hiçbiri "ama" ile kurulan karşıtlığa uymaz. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Deyim ile atasözünü ayırmanın en kısa yolu yargıya bakmaktır: Atasözü genel bir öğüt ya da yargı bildirir ve sözcükleri değiştirilemez; deyim ise çoğunlukla mastarla biter ve cümleye kişi, zaman eki alarak katılır.
+
 ## 8. Anlam Değişmeleri
 
 Sözcükler zaman içinde anlam kaybedebilir, kazanabilir ya da anlam yönü değişebilir. Bu konu sınavlarda daha seyrek sorulsa da sözcükte anlamın mantığını kavramak için önemlidir.
@@ -429,6 +467,20 @@ Sözcükler zaman içinde anlam kaybedebilir, kazanabilir ya da anlam yönü de�
 - **Anlam genişlemesi:** Sözcük, eski anlamına ek olarak yeni kavramları da karşılamaya başlar. Teknoloji alanındaki yeni kullanımlar buna güzel örnektir: "fare" (bilgisayar faresi), "pencere" (ekrandaki pencere), "virüs" (bilgisayar virüsü), "ağ" (internet ağı). Bu yeni anlamlar benzetme yoluyla oluştuğu için aynı zamanda **yan anlam** örneğidir.
 - **Anlam daralması:** Sözcük, daha önce karşıladığı geniş bir alanın yalnızca bir bölümünü karşılar hâle gelir.
 - **Anlam iyileşmesi ya da kötüleşmesi:** Sözcüğün çağrıştırdığı değer olumlu ya da olumsuz yönde değişebilir. Kaynaklarda örnekler ve tarihlendirmeler farklılık gösterebildiğinden sınavda bu tür sorular genellikle kavram tanımı düzeyinde kalır.
+
+:::ornek Örnek 8 — Anlam değişmesi (kavram eşleştirme)
+"Ağ" sözcüğünün, balık tutmaya yarayan örgü anlamını korurken bilgisayarları birbirine bağlayan sistemi de karşılamaya başlaması aşağıdakilerden hangisiyle açıklanır?
+
+A) Anlam daralması
+B) Anlam kötüleşmesi
+C) Sesteşlik
+D) Anlam genişlemesi
+E) Dolaylama
+---
+Sözcük eski anlamını yitirmemiş, ona **yeni bir anlam eklemiştir**; bu, anlam genişlemesidir. Yeni anlam, birbirine düğümlerle bağlı örgü yapısına benzerlikten doğmuştur. A bunun tersidir: Daralmada sözcük eskiden karşıladığı alanın yalnızca bir bölümünü karşılar. B'de sözcüğün çağrıştırdığı değer olumsuzlaşmalıdır; burada böyle bir şey yoktur. C yanlıştır; çünkü iki anlam arasında benzerlik ilişkisi bulunur. E'deki dolaylama bir kavramı tek sözcük yerine birkaç sözcükle anlatmaktır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Anlam değişmeleri sınavda çoğunlukla kavram düzeyinde sorulur: Eski anlam korunup yenisi ekleniyorsa genişleme, alan daralıyorsa daralma, değer yargısı değişiyorsa iyileşme ya da kötüleşme denir.
 
 ## 9. Bağlamın Belirleyiciliği: Sözcüğü Cümle İçinde Okumak
 
@@ -438,7 +490,7 @@ Sözcükte anlam sorularında yapılan hataların büyük bölümü, sözcüğü
 2. **Gerçek anlamla karşılaştırın.** Bulduğunuz karşılık, sözcüğün ilk anlamıyla bağlantılı mı? "İçten" ile "ısısı yüksek" arasında fiziksel bağ yok → mecaz.
 3. **Bağın türünü belirleyin.** Benzerlik/işlev bağı varsa yan anlam; ilişki bağı varsa (yer-yerdeki, kap-içindeki) ad aktarması; alan bağlamı varsa terim.
 
-:::ornek Örnek 6 — Gerçek-mecaz ayrımı
+:::ornek Örnek 9 — Gerçek-mecaz ayrımı
 Aşağıdaki cümlelerin hangisinde "**kırık**" sözcüğü ötekilerden farklı olarak **gerçek** anlamıyla kullanılmıştır?
 
 A) Annesinin kırık sesi, haberin kötü olduğunu anlatıyordu.
@@ -450,7 +502,7 @@ E) Arkadaşına karşı biraz kırık davrandı.
 "Kırık" sözcüğünün gerçek anlamı, bir nesnenin **parçalanmış, bütünlüğü bozulmuş** olmasıdır. Bu anlam yalnızca D seçeneğindeki camda vardır. A'da "üzüntülü, titrek", B'de "düşük, başarısız" (okul dilinde not kırmak), C'de "üzgün, incinmiş", E'de "küskün, gücenmiş" anlamları bulunur; bunlar mecazdır. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 7 — Yan anlam
+:::ornek Örnek 10 — Yan anlam
 I. Fırtınada teknenin **direği** kırıldı.
 II. Bu evin **direği** babasıydı.
 III. Kitabın **sırtı** yırtılmış.
@@ -467,7 +519,7 @@ E) III ve IV
 III'te "kitabın sırtı", insan sırtına konumca ve işlevce benzeyen bölümdür; organ anlamıyla bağ sürdüğü için **yan anlamdır**. I'deki "direk" teknenin direğidir; bu sözcüğün kendi gerçek anlamıdır (dikey taşıyıcı). II'de "evin direği" mecazdır: aileyi ayakta tutan, geçindiren kişi. IV'te "sırt" organ anlamında, yani gerçek anlamdadır. Yalnız III doğrudur. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — İkileme türü
+:::ornek Örnek 11 — İkileme türü
 Aşağıdaki cümlelerin hangisinde, **anlamca karşıt** iki sözcükten oluşmuş ve yeni bir anlam ("yaklaşık") kazanmış bir ikileme vardır?
 
 A) Eski püskü eşyaları depoya kaldırdık.
@@ -478,6 +530,8 @@ E) Dere şırıl şırıl akıyordu.
 ---
 "Aşağı" ve "yukarı" karşıt anlamlıdır; birlikte kullanıldıklarında ikisinin de gerçek anlamı kaybolur ve ikileme "**yaklaşık**" anlamını kazanır. A'da "püskü" tek başına anlamsızdır (biri anlamlı, biri anlamsız ikileme). C aynı sözcüğün tekrarıdır. D'de "çarşı" ve "pazar" yakın anlamlıdır. E yansıma ikilemedir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** "Aynı anlamda kullanılmıştır" türündeki sorularda verilen cümledeki sözcüğün yerine eş anlamlı bir sözcük koyun ve bu sözcüğü seçeneklerde de deneyin; anlamı bozmayan seçenek doğru cevaptır.
 
 ## 10. Özet Tablo
 
@@ -500,6 +554,8 @@ E) Dere şırıl şırıl akıyordu.
 | Atasözü | Anonim, yargı ve öğüt | *Ağaç yaşken eğilir.* |
 | Özdeyiş | Sahibi belli özlü söz | Atatürk'ün sözleri |
 
+**Sınav ipucu:** Özet tablodaki her kavramın yanına kendi kurduğunuz bir cümleyi yazın; sözcükte anlam bilgisi ancak cümle içinde tanınabildiğinde sınavda işe yarar.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -516,6 +572,8 @@ E) Dere şırıl şırıl akıyordu.
 - Gazete ve kitap okurken mecaz kullanımları işaretleyin; sınav cümleleri genellikle günlük dilden seçilir.
 - Deyim ve atasözlerini anlamlarıyla birlikte, kartlar üzerinde tekrar edin; uygulamadaki **hap bilgi kartları** bu iş için uygundur.
 - Yanlış yaptığınız her soruda, seçeneklerdeki diğer sözcüklerin hangi anlamda olduğunu da not edin; bir soru böylece beş ayrı bilgi kazandırır.
+
+**Sınav ipucu:** Sözcükte anlam sorularında seçeneklerin hepsini okuyun; çoğu zaman iki seçenek birbirine yakın anlam taşır ve doğru cevap ancak karşılaştırmayla ortaya çıkar.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; MEB Türkçe ve Türk Dili ve Edebiyatı dersi öğretim programlarının sözcükte anlam kazanımları, ÖSYM sınavlarının (KPSS, YKS, ALES, DGS) Türkçe kapsamı ve Türk Dil Kurumu'nun Güncel Türkçe Sözlük ile Yazım Kılavuzu esas alınarak özgün olarak hazırlanmıştır. Söz sanatlarının adlandırılmasında ve bazı sınıflandırmalarda (ör. somut-soyut sınırı, ikileme türleri) kaynaklar arasında küçük farklılıklar bulunabilir.

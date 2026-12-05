@@ -43,6 +43,8 @@ Vatandaşlık dersi açısından bu konunun önemli bir boyutu, Türkiye'nin ulu
 "Usulüne göre yürürlüğe konulmuş milletlerarası antlaşmalar Anayasa Mahkemesinde iptal davasına konu olabilir" ifadesi **yanlıştır**. Anayasa m. 90'a göre bu antlaşmalar **kanun hükmündedir**, ancak haklarında **Anayasaya aykırılık iddiasıyla AYM'ye başvurulamaz.** Ayrıca "her antlaşma kanunlardan üstündür" demek de yanlıştır; kanunlarla çatışmada antlaşmanın esas alınması kuralı yalnızca **temel hak ve özgürlüklere ilişkin** antlaşmalar içindir.
 :::
 
+**Sınav ipucu:** Uluslararası örgüt sorularında her kuruluş için dört bilgiyi birlikte öğrenin: kuruluş yılı, kuruluş yeri, merkez ve Türkiye'nin statüsü (kurucu, üye, aday, gözlemci, diyalog ortağı). Anayasa m. 90'daki antlaşma hükümleri de bu konuyla birlikte sorulur.
+
 ## 2. Birleşmiş Milletler (BM)
 
 ### Kuruluşu ve amaçları
@@ -118,6 +120,8 @@ E) Türkiye, BM'nin kurucu üyelerindendir.
 Genel Sekreter, **Güvenlik Konseyinin tavsiyesi üzerine Genel Kurul** tarafından atanır; daimi üyelerin kendi aralarından seçtiği biri değildir. Uygulamada Genel Sekreterin daimi üyelerin vatandaşı olmaması yönünde bir gelenek de vardır. Diğer ifadeler BM'nin yapısını doğru biçimde yansıtır. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** BM sorularında altı ana organı ve Güvenlik Konseyinin beş daimi üyesini (ABD, Rusya, Çin, Birleşik Krallık, Fransa) ezberleyin; Genel Sekreterin Güvenlik Konseyinin tavsiyesi üzerine Genel Kurulca atandığı sık sorulur.
+
 ## 3. NATO (Kuzey Atlantik Antlaşması Örgütü)
 
 ### Kuruluşu ve amacı
@@ -149,6 +153,8 @@ E) 13. madde
 ---
 Toprak bütünlüğü, siyasi bağımsızlık veya güvenliğin tehdit altında olduğu durumlarda **danışma** talebi **4. madde**ye dayanır. 5. madde ise fiilî bir **silahlı saldırı** durumunda kolektif savunmayı düzenler; danışma değil karşılıklı yardım yükümlülüğü doğurur. Senaryoda saldırıdan değil tehdit algısından söz edildiği için 5. madde uygun değildir. Diğer maddeler (iş birliği, yeni üyelik, antlaşmadan çekilme gibi) konuyla ilgili değildir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** NATO'da 4. madde danışma, 5. madde kolektif savunma maddesidir; Türkiye'nin 1952'de Yunanistan ile birlikte üye olduğunu ve NATO kararlarının oydaşma (konsensüs) ile alındığını bilin.
 
 ## 4. Avrupa Birliği (AB) ve Türkiye
 
@@ -221,6 +227,8 @@ E) I – III – V – II – IV
 Ankara Antlaşması **1963**, tam üyelik başvurusu **1987**, Gümrük Birliği'nin yürürlüğe girmesi **1996**, aday ülke statüsü **1999** (Helsinki), müzakerelerin başlaması **2005**'tir. Sıra **III – I – II – V – IV**'tür. Gümrük Birliği'nin adaylıktan **önce** gerçekleştiğine dikkat edin; bu sıralama sıkça ters çevrilir. **Doğru cevap: A.**
 :::
 
+**Sınav ipucu:** Türkiye–AB ilişkilerinde kronoloji sorusu neredeyse kesindir: 1963 Ankara Antlaşması, 1987 tam üyelik başvurusu, 1996 Gümrük Birliği, 1999 Helsinki adaylık, 2005 müzakerelerin başlaması. Katılım ölçütleri 1993 Kopenhag kriterleridir.
+
 ## 5. Avrupa Konseyi ve Avrupa İnsan Hakları Mahkemesi
 
 ### Kuruluşu ve amacı
@@ -246,6 +254,8 @@ Avrupa Konseyi bünyesinde hazırlanan diğer önemli belgeler arasında **Avrup
 :::dikkat Sık yapılan hata
 Üç benzer adı birbirinden ayırın: **Avrupa Konseyi (Council of Europe)** Strazburg merkezli, AB'den bağımsız bir insan hakları örgütüdür ve Türkiye 1949'dan beri üyesidir. **Avrupa Konseyi (European Council)** AB'nin devlet ve hükümet başkanlarından oluşan **zirve** organıdır. **AB Konseyi (Bakanlar Konseyi)** ise AB'nin bakanlardan oluşan yasama organıdır. Benzer şekilde **AİHM** (Strazburg, Avrupa Konseyi), **AB Adalet Divanı** (Lüksemburg, AB) ve **Uluslararası Adalet Divanı** (Lahey, BM) farklı mahkemelerdir. Lahey'deki **Uluslararası Ceza Mahkemesi** ise BM organı değildir ve Türkiye bu mahkemenin kurucu statüsüne taraf değildir.
 :::
+
+**Sınav ipucu:** Avrupa Konseyi ile Avrupa Birliği'ni karıştırmayın: Avrupa İnsan Hakları Mahkemesi Avrupa Konseyinin organıdır ve Strazburg'dadır; AB'nin Adalet Divanı ise Lüksemburg'dadır ve ayrı bir yargı organıdır.
 
 ## 6. Avrupa Güvenlik ve İşbirliği Teşkilatı (AGİT)
 
@@ -282,6 +292,8 @@ E) OECD
 Siyasi bağlayıcılığı olan belgelere dayanma, katılımcı devlet statüsü, üç boyutlu kapsamlı güvenlik anlayışı ve **Varşova merkezli ODIHR**'nin seçim gözlemi **AGİT**'in ayırt edici özellikleridir. Avrupa Konseyi ve NATO kurucu antlaşmalara dayanır; AB kısmen ulusüstüdür; OECD ise ekonomik iş birliği örgütüdür. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** AGİT'in ayırt edici özellikleri siyasi bağlayıcılığı olan belgelere dayanması, "katılımcı devlet" statüsü ve askerî-siyasi, ekonomik-çevresel ve insani olmak üzere üç boyutlu kapsamlı güvenlik anlayışıdır; bir savunma ittifakı değildir.
+
 ## 7. İslam İşbirliği Teşkilatı (İİT)
 
 **İslam Konferansı Örgütü** adıyla, Kudüs'teki **Mescid-i Aksa**'nın kundaklanması üzerine **1969**'da **Rabat**'ta toplanan zirvenin ardından kurulmuştur. **2011**'de adı **İslam İşbirliği Teşkilatı** olarak değiştirilmiştir. Genel sekreterliği **Cidde**'dedir. **57 üyesiyle** BM'den sonra en çok üyeye sahip hükümetlerarası örgütlerden biridir.
@@ -294,6 +306,20 @@ Amaçları; üye ülkeler arasında siyasi, ekonomik, sosyal ve kültürel dayan
 - Örgütün ekonomik iş birliği alanındaki komitesi **İSEDAK**'ın (Ekonomik ve Ticari İşbirliği Daimi Komitesi) başkanlığını **Türkiye Cumhurbaşkanı** yürütür.
 - İİT'ye bağlı **İslam Tarih, Sanat ve Kültür Araştırma Merkezi (IRCICA)** **İstanbul**'da, **İslam Ülkeleri İstatistik, Ekonomik ve Sosyal Araştırma ve Eğitim Merkezi (SESRIC)** **Ankara**'dadır.
 - Türk diplomat ve bilim insanı **Ekmeleddin İhsanoğlu**, 2005 yılından başlayarak yaklaşık dokuz yıl örgütün genel sekreterliğini yürütmüştür.
+
+:::ornek Örnek 5 — Kuruluş–merkez eşleştirmesi (olumsuz kök)
+Aşağıdaki kuruluş–merkez eşleştirmelerinden hangisi **yanlıştır**?
+
+A) İslam İşbirliği Teşkilatı Genel Sekreterliği – Rabat
+B) İslam Tarih, Sanat ve Kültür Araştırma Merkezi (IRCICA) – İstanbul
+C) İslam Ülkeleri İstatistik, Ekonomik ve Sosyal Araştırma ve Eğitim Merkezi (SESRIC) – Ankara
+D) KEİ Daimi Uluslararası Sekretaryası – İstanbul
+E) Karadeniz Ticaret ve Kalkınma Bankası – Selanik
+---
+İİT'nin kuruluşuna yol açan zirve 1969'da **Rabat**'ta toplanmıştır; ancak örgütün genel sekreterliği **Cidde**'dedir. Bu soru, kuruluş yeri ile merkezin karıştırılmasını sınar. B ve C'deki İİT'ye bağlı merkezler Türkiye'dedir (IRCICA İstanbul'da, SESRIC Ankara'da). D ve E'deki KEİ kurumlarının yerleri de doğru verilmiştir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** İİT'de kuruluş yeri (Rabat, 1969), merkez (Cidde) ve ad değişikliği (2011) üçlüsü ile Türkiye'de bulunan bağlı merkezler (IRCICA İstanbul, SESRIC Ankara) ve Türkiye'nin İSEDAK başkanlığı sık sorulur.
 
 ## 8. Türk Devletleri Teşkilatı (TDT) ve Türk Dünyası Kuruluşları
 
@@ -319,7 +345,7 @@ Türk dili konuşan ülkeler arasında kurumsal iş birliğini sağlamak amacıy
 | **Türk Kültür ve Mirası Vakfı** | Kültürel mirasın korunması | Bakü |
 | **TİKA** (Türk İşbirliği ve Koordinasyon Ajansı) | Türkiye'nin kalkınma yardımları (uluslararası örgüt değil, Türk kamu kurumu) | Ankara |
 
-:::ornek Örnek 5 — Statü bilgisi
+:::ornek Örnek 6 — Statü bilgisi
 Türk Devletleri Teşkilatı ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
 A) Nahçıvan Anlaşması ile kurulan Türk Keneşi'nin devamıdır.
@@ -331,6 +357,8 @@ E) Macaristan örgütte gözlemci statüsündedir.
 Türkmenistan örgütün **kurucu üyesi değildir**; gözlemci statüsündedir. Kurucu üyeler **Türkiye, Azerbaycan, Kazakistan ve Kırgızistan**'dır; Özbekistan 2019'da tam üye olmuştur. Macaristan ve KKTC de gözlemcidir. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Türk Devletleri Teşkilatı sorularında üyeler ile gözlemcileri ayrı listeler hâlinde öğrenin; örgütün 2009 Nahçıvan Anlaşması ile kurulduğunu ve 2021'de bugünkü adını aldığını unutmayın.
+
 ## 9. Karadeniz Ekonomik İşbirliği Teşkilatı (KEİ)
 
 Soğuk Savaş'ın sona ermesiyle Karadeniz havzasında ortaya çıkan yeni siyasi ortamda, **Türkiye'nin öncülüğünde** **1992**'de **İstanbul**'da yapılan zirvede imzalanan bildirgeyle bir iş birliği girişimi olarak kurulmuştur. **1998**'de imzalanan **Yalta Şartı**'nın 1999'da yürürlüğe girmesiyle **uluslararası bir örgüt** kimliği kazanmıştır. **Daimi Uluslararası Sekretaryası İstanbul**'dadır.
@@ -340,6 +368,20 @@ Soğuk Savaş'ın sona ermesiyle Karadeniz havzasında ortaya çıkan yeni siyas
 - İlgili kuruluşları: **KEİ Parlamenter Asamblesi (KEİPA)**, **Karadeniz Ticaret ve Kalkınma Bankası** (Selanik), KEİ İş Konseyi.
 
 KEİ, Türkiye'nin **bölgesel liderlik** ve **ekonomik iş birliği** vizyonunun önemli örneklerinden biri olarak değerlendirilir. Benzer şekilde Türkiye'nin kurucu olduğu **Ekonomik İşbirliği Teşkilatı (EİT)** (Türkiye, İran ve Pakistan'ın 1985'te kurduğu, merkezi Tahran'da olan örgüt) ve **D-8** (1997'de İstanbul'da kurulan, Müslüman nüfusun yoğun olduğu gelişmekte olan sekiz ülkenin iş birliği örgütü) de bölgesel ekonomik iş birliği kuruluşlarıdır.
+
+:::ornek Örnek 7 — Yorum ve çıkarım
+Karadeniz Ekonomik İşbirliği Teşkilatı'nın üyeleri arasında Azerbaycan, Ermenistan, Yunanistan ve Sırbistan gibi Karadeniz'e kıyısı olmayan ülkelerin de bulunması aşağıdakilerden hangisini gösterir?
+
+A) Örgütün bir kolektif savunma ittifakı olarak kurulduğunu
+B) Örgüt kararlarının üye devletler bakımından ulusüstü nitelik taşıdığını
+C) Örgütün Avrupa Birliği'nin bir alt kuruluşu olduğunu
+D) Türkiye'nin örgütte yalnızca gözlemci statüsünde bulunduğunu
+E) Örgüt üyeliğinin kıyıdaşlık ölçütüne değil, bölgesel ekonomik iş birliği anlayışına dayandığını
+---
+KEİ, Soğuk Savaş sonrasında Karadeniz havzasında ekonomik iş birliği yoluyla barış, istikrar ve refahı desteklemek amacıyla kurulmuştur. Kıyısı olmayan ülkelerin de üye olması, örgütün coğrafi kıyı ölçütüyle değil, **bölgenin ekonomik bütünlüğü** düşüncesiyle hareket ettiğini gösterir. A yanlıştır; KEİ bir savunma ittifakı değildir. B ve C'deki ulusüstülük ve AB bağlantısı parçada ya da örgütün yapısında yoktur. D yanlıştır; Türkiye örgütün öncüsü ve kurucusudur, sekretarya da İstanbul'dadır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** KEİ'nin Türkiye'nin öncülüğünde 1992'de İstanbul'da kurulduğunu ve 1999'da Yalta Şartı'nın yürürlüğe girmesiyle uluslararası örgüt kimliği kazandığını bilin; EİT ve D-8'i de kuruluş yılı ve üyeleriyle birlikte öğrenin.
 
 ## 10. G20 ve OECD
 
@@ -360,7 +402,7 @@ OECD, Marshall Planı yardımlarının dağıtımı için 1948'de kurulan **Avru
 - Uluslararası öğrenci başarısını ölçen **PISA** sınavı OECD tarafından düzenlenir.
 - Genellikle yüksek gelirli ve piyasa ekonomisine sahip ülkelerden oluştuğu için "zengin ülkeler kulübü" olarak da anılır; üye sayısı 38'dir.
 
-:::ornek Örnek 6 — Kurum-özellik eşleştirmesi
+:::ornek Örnek 8 — Kurum-özellik eşleştirmesi
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) G20 — Kalıcı sekretaryası bulunmayan, dönem başkanlığıyla çalışan forum
@@ -371,6 +413,8 @@ E) AGİT — Merkezi Brüksel'de olan kolektif savunma ittifakı
 ---
 AGİT'in sekretaryası **Viyana**'dadır ve bir **kolektif savunma ittifakı değildir**; kapsamlı güvenlik anlayışıyla çalışan bölgesel bir güvenlik örgütüdür. Merkezi Brüksel'de olan kolektif savunma ittifakı **NATO**'dur. Diğer eşleştirmeler doğrudur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** G20'nin bir uluslararası örgüt değil, sekretaryası olmayan bir iş birliği forumu olduğunu; OECD'nin ise merkezi Paris'te bulunan ve Türkiye'nin kurucu üyesi olduğu bir örgüt olduğunu ayırt edin.
 
 ## 11. Türkiye'nin Üyelikleri: Toplu Bakış
 
@@ -396,6 +440,8 @@ Bu tabloda dikkat edilmesi gereken nokta, Türkiye'nin **Batı ittifakı ve Avru
 
 Cumhuriyet döneminde Türkiye, bugünkü kuruluşlardan önce de bölgesel güvenlik paktlarında yer almıştır: **Balkan Antantı** (1934; Türkiye, Yunanistan, Yugoslavya, Romanya), **Sadabat Paktı** (1937; Türkiye, İran, Irak, Afganistan) ve **Bağdat Paktı** (1955; Irak'ın 1958'deki rejim değişikliğinden sonra ayrılmasıyla **CENTO** adını aldı ve 1979'da dağıldı). Bu paktlar bugün yürürlükte değildir.
 
+**Sınav ipucu:** Toplu bakış tablosundaki "Türkiye'nin konumu" sütunu sınavların en sevdiği bilgidir: Şanghay İşbirliği Örgütü'nde diyalog ortağı, AB'de aday, NATO ve Avrupa Konseyinde üye, BM, OECD, G20 ve KEİ'de kurucu konumunu karıştırmayın.
+
 ## 12. Özet Tablo
 
 | Kuruluş | Kuruluş | Merkez | Türkiye |
@@ -415,6 +461,8 @@ Cumhuriyet döneminde Türkiye, bugünkü kuruluşlardan önce de bölgesel güv
 "**Barışın evi New York, savunmanın evi Brüksel, insan haklarının evi Strazburg, AGİT'in evi Viyana, İİT'in evi Cidde; KEİ ve TDT İstanbul'da, OECD Paris'te, G20'nin evi yok.**" Türkiye: "**BM'ye 45'te kurucu, Avrupa Konseyi'ne 49'da, NATO'ya 52'de; AB'de 63 ortak, 87 başvuru, 96 Gümrük Birliği, 99 aday, 2005 müzakere.**"
 :::
 
+**Sınav ipucu:** Özet tabloyu "örgüt – yıl – merkez – Türkiye" sütunlarıyla boş bir kâğıda ezberden yeniden çizin; yanlış yazdığınız hücreler tekrar etmeniz gereken bilgileri gösterir.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -431,7 +479,7 @@ Cumhuriyet döneminde Türkiye, bugünkü kuruluşlardan önce de bölgesel güv
 - Örgütleri dört grupta sınıflandırın: **evrensel** (BM sistemi), **güvenlik** (NATO, AGİT), **Avrupa ve insan hakları** (AB, Avrupa Konseyi), **bölgesel ve kültürel** (İİT, TDT, KEİ, EİT, D-8), **ekonomik forum** (G20, OECD).
 - Üye sayıları, genel sekreterler ve müzakere durumları gibi **değişebilen** bilgileri sınav tarihine yakın bir zamanda resmî kaynaklardan güncelleyin.
 
-:::ornek Örnek 7 — Öncüllü soru
+:::ornek Örnek 9 — Öncüllü soru
 I. Türkiye, Avrupa Birliği'nin aday ülkesidir.
 II. Türkiye, NATO'nun kurucu üyelerindendir.
 III. Türkiye, OECD'nin kurucu üyelerindendir.
@@ -448,7 +496,7 @@ E) II, III ve IV
 Türkiye 1999'dan beri AB'nin **aday ülkesidir** (I doğru) ve OECD'nin **kurucu üyesidir** (III doğru). NATO 1949'da kurulmuş, Türkiye **1952**'de üye olmuştur; kurucu değildir (II yanlış). Şanghay İşbirliği Örgütü'nde Türkiye **diyalog ortağı** statüsündedir, tam üye değildir (IV yanlış). **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Anayasal bağlantı
+:::ornek Örnek 10 — Anayasal bağlantı
 Türkiye'nin taraf olduğu ve usulüne göre yürürlüğe konulmuş, insan haklarına ilişkin bir milletlerarası sözleşme ile bir kanun hükmü aynı konuda farklı düzenlemeler içermektedir.
 
 1982 Anayasası'na göre bu durumda aşağıdakilerden hangisi geçerlidir?
@@ -461,6 +509,8 @@ E) Cumhurbaşkanı hangisinin uygulanacağına karar verir.
 ---
 Anayasa m. 90'ın son fıkrasına göre usulüne göre yürürlüğe konulmuş **temel hak ve özgürlüklere ilişkin** milletlerarası antlaşmalarla kanunların aynı konuda farklı hükümler içermesi hâlinde **antlaşma hükümleri esas alınır** (2004). Sonraki kanun önceki kanunu kaldırır kuralı bu çatışmada uygulanmaz; antlaşmalar hakkında Anayasaya aykırılık iddiasıyla AYM'ye başvurulamaz; Cumhurbaşkanına böyle bir yetki tanınmamıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Öncüllü örgüt sorularında Türkiye'nin statüsüne dair her öncülü ayrı ayrı denetleyin; "kurucu üye" ile "sonradan katılan üye" ayrımı çeldiricilerin en çok kullanıldığı noktadır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 2709 sayılı Türkiye Cumhuriyeti Anayasası'nın güncel metni (özellikle m. 16, 90, 92, 104, 148), Birleşmiş Milletler Şartı, Kuzey Atlantik Antlaşması, Avrupa Konseyi Statüsü ve Avrupa İnsan Hakları Sözleşmesi, Helsinki Nihai Senedi, 1963 Ankara Antlaşması, ilgili örgütlerin kurucu belgeleri ile T.C. Dışişleri Bakanlığı'nın kamuya açık bilgileri ve KPSS Genel Kültür–Vatandaşlık ve Güncel Bilgiler kapsamı esas alınarak özgün olarak hazırlanmıştır. Üye sayıları, gözlemci statüleri, örgütlerin yöneticileri ve Türkiye-AB müzakerelerinin durumu gibi bilgiler zamanla değişebilir; sınavdan önce ilgili örgütlerin ve Dışişleri Bakanlığının resmî kaynaklarından güncel durum kontrol edilmelidir.

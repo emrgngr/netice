@@ -21,6 +21,8 @@
 - **Anlam bütünlüğü (tutarlılık):** Cümleler birbiriyle çelişmez; düşünce mantıklı bir sırayla ilerler.
 - **Bağdaşıklık:** Cümleler birbirine bağlayıcı sözcükler, zamirler, tekrarlar ve ekler aracılığıyla bağlanır ("bu, bunun için, ancak, ayrıca, o" gibi).
 
+**Sınav ipucu:** Paragraf sorularında önce soru kökünü okuyun; "ana düşünce" mi, "değinilmeyen" mi, "akışı bozan" mı sorulduğunu bilmek, parçayı hangi gözle okuyacağınızı belirler.
+
 ## 2. Paragrafın Yapısı
 
 Paragraf genellikle üç bölümden oluşur. Bu bölümlerin özelliklerini bilmek, özellikle **cümle sıralama**, **giriş/sonuç cümlesi bulma** ve **boşluk doldurma** sorularında belirleyicidir.
@@ -51,6 +53,8 @@ Sonuç cümlesi, paragrafta anlatılanları **bağlar, özetler** ya da bir **ya
 :::dikkat Sık yapılan hata: Bağlayıcı her zaman bağlamaz
 "Ancak, çünkü, bu yüzden" gibi sözlerle başlayan bir cümlenin **giriş cümlesi olamayacağı** doğrudur; ama bu sözlerle başlayan her cümle **sonuç cümlesi** değildir. "Çünkü" ile başlayan bir cümle bir nedeni açıklar ve genellikle gelişme bölümündedir. Sonuç cümlesi olmak için cümlenin paragrafın **tamamını** toparlaması gerekir. Benzer şekilde "Örneğin" ile başlayan bir cümle hemen hiçbir zaman sonuç cümlesi değildir; çünkü örnek, kendisinden önce söylenmiş bir yargıyı destekler.
 :::
+
+**Sınav ipucu:** Giriş cümlesi sorularında "bu, bunun, ayrıca, çünkü" gibi önceki bir cümleye gönderme yapan sözcüklerle başlayan seçenekleri hemen eleyin; sonuç cümlesi ise çoğunlukla "kısacası, demek ki, bu yüzden" gibi özetleyici bağlayıcılar taşır.
 
 ## 3. Paragrafta Anlam
 
@@ -133,6 +137,22 @@ Parça, çanak çömlek parçalarının **bilgi verici** olduğunu söyler; ama 
 
 Bazı sorular yazarın paragrafta **ne yaptığını** ya da **hangi tutumda olduğunu** sorar: eleştiriyor mu, yakınıyor mu, savunuyor mu, özendiriyor mu, uyarıyor mu? Bu sorularda yazarın kullandığı **değerlendirme sözcüklerine** ("ne yazık ki, oysa, maalesef, ne güzel ki, gerekir, -malı") ve paragrafın **son cümlesine** dikkat edin. Yazarın görüşü çoğunlukla sona doğru netleşir.
 
+:::ornek Örnek 3 — Yazarın tutumu
+"Şehirlerimizde son yıllarda yapılan meydanlar geniş, ama gölgesiz. Yaz öğlelerinde taş zeminden yükselen sıcak, yayaları kenardaki dar saçakların altına sığınmaya zorluyor. Akşam olunca da oturacak bir bank, dinlenecek bir ağaç bulamayan insanlar meydanı yalnızca bir geçiş yeri olarak kullanıyor. Bir meydanı meydan yapan büyüklüğü değil, insanı içinde tutabilmesidir; ne yazık ki tasarımcılar bunu çoğu kez unutuyor."
+
+Bu parçada yazarın tutumu için aşağıdakilerden hangisi söylenebilir?
+
+A) Kentlerdeki meydanların artmasını övgüyle karşılamaktadır.
+B) Meydan tasarımlarına ilişkin farklı görüşleri tarafsızca aktarmaktadır.
+C) Meydanların geleceğinden tümüyle umudunu kesmiştir.
+D) Meydanlardaki kalabalıktan yakınmaktadır.
+E) Meydanların insan ihtiyaçları gözetilmeden tasarlanmasını eleştirmektedir.
+---
+Yazar gölgesizlik, bank ve ağaç eksikliği gibi somut kusurları sıralıyor ve "ne yazık ki tasarımcılar bunu çoğu kez unutuyor" diyerek **eleştirel** bir tutum alıyor. Doğru cevap E'dir. A yanlıştır; yazar meydanları övmüyor. B yanlıştır; görüşler tarafsızca aktarılmıyor, yazar açıkça değerlendirme yapıyor. C'deki "tümüyle umudunu kesme" parçada yoktur; yazar bir eksikliği gösteriyor ama karamsar bir yargı kurmuyor. D yanlıştır; parçada kalabalıktan değil, insanların meydanda kalamamasından söz ediliyor. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Ana düşünce, yazarın parçayı yazma amacıdır ve genellikle karşıtlık bağlayıcısından ("oysa, ama, ancak") sonra ya da son cümlede gelir; "her zaman, bütün, en" gibi kesinlik bildiren seçenekler çoğunlukla çeldiricidir.
+
 ## 4. Paragrafın Yapısıyla İlgili Sorular
 
 ### 4.1. Düşüncenin akışını bozan cümle
@@ -172,7 +192,7 @@ Paragrafta boş bırakılan yere uygun cümle aranır. Boşluğun yerine göre f
 - **Boşluk ortada:** Hem önceki hem sonraki cümleyle uyumlu bir **köprü** cümlesi aranır. Özellikle sonraki cümlenin ilk sözcüğü (bu yüzden, çünkü, ancak) belirleyicidir.
 - **Boşluk sonda:** Paragrafı toparlayan, sonuç bildiren bir cümle aranır. Yeni bir konu açan seçenekler elenir.
 
-:::ornek Örnek 3 — Akışı bozan cümle
+:::ornek Örnek 4 — Akışı bozan cümle
 "(I) Develer, kurak ortamlarda yaşamaya olağanüstü uyum sağlamış hayvanlardır. (II) Hörgüçlerinde depoladıkları yağ, uzun süre yiyecek bulamadıklarında onlara enerji sağlar. (III) Kalın kirpikleri ve kapanabilen burun delikleri, kum fırtınalarında gözlerini ve solunum yollarını korur. (IV) Eski çağlarda deve kervanları, kıtalar arası ticaretin en önemli taşıyıcılarıydı. (V) Geniş ve yastıklı ayak tabanları ise kuma gömülmeden yürümelerini kolaylaştırır."
 
 Bu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?
@@ -186,7 +206,7 @@ E) V
 Parça, devenin kurak ortama **uyum sağlayan bedensel özelliklerini** anlatıyor: hörgüç (II), kirpik ve burun (III), ayak tabanı (V). IV. cümle "deve" sözcüğünü taşısa da konuyu **ticaret tarihine** kaydırarak bakış açısını değiştirmiştir. Ayrıca V. cümledeki "ise" bağlacı, III. cümledeki bedensel özelliklerin listesini sürdürmektedir; IV çıkarıldığında III ile V doğrudan bağlanır. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 4 — İkiye bölme
+:::ornek Örnek 5 — İkiye bölme
 "(I) Masallar, olağanüstü varlıkların ve olayların yer aldığı, zamanı ve mekânı belirsiz anlatılardır. (II) Devler, periler ve konuşan hayvanlar bu dünyanın sıradan sakinleridir. (III) Masal genellikle iyilerin ödüllendirilip kötülerin cezalandırıldığı mutlu bir sonla biter. (IV) Fabllarda ise kahramanlar çoğunlukla insan gibi düşünen ve konuşan hayvanlardır. (V) Bu anlatıların sonunda okura açık ya da örtük bir ders verilir."
 
 Bu parça iki paragrafa ayrılmak istense ikinci paragraf hangi cümleyle başlar?
@@ -199,6 +219,8 @@ E) V
 ---
 I, II ve III. cümleler **masalı** anlatır. IV. cümlede "ise" sözcüğüyle **fabla** geçilir; V. cümledeki "bu anlatılar" da fablları karşılar. Konu IV. cümlede değiştiği için ikinci paragraf bu cümleyle başlamalıdır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Akışı bozan cümle sorularında her cümlenin paragrafın konusuna değil, bakış açısına da uyup uymadığını sorgulayın; ikiye bölme sorularında konunun ya da zaman/kişi odağının değiştiği cümleyi arayın.
 
 ## 5. Anlatım Biçimleri
 
@@ -258,7 +280,7 @@ Betimleme ikiye ayrılır:
 Çoğu edebî paragrafta betimleme ve öyküleme birlikte bulunur. Hangisinin **ağır bastığına** karar verirken fiillere bakın. Fiiller **eylem ve değişim** bildiriyorsa (*koştu, açtı, gitti, sarıldı*) öyküleme; **durum ve görüntü** bildiriyorsa (*vardı, uzanıyordu, parlıyordu, kokuyordu, duyuluyordu*) betimleme ağır basar. Ayrıca paragrafta **bir olayın ilerleyip ilerlemediğine** bakın: Okuduğunuz paragrafın sonunda "ne oldu?" sorusuna cevap verebiliyorsanız öyküleme, yalnızca "nasıl görünüyordu?" sorusuna cevap verebiliyorsanız betimleme vardır.
 :::
 
-:::ornek Örnek 5 — Anlatım biçimi
+:::ornek Örnek 6 — Anlatım biçimi
 "Bazıları, ekranların yaygınlaşmasıyla birlikte basılı kitabın tarihe karışacağını iddia ediyor. Ancak çevremize baktığımızda okurların önemli bir kısmının hâlâ kâğıt sayfanın dokusunu ve kokusunu tercih ettiğini, kitapçıların ve kütüphanelerin kapılarını kapatmadığını görüyoruz. Teknoloji, kitabı ortadan kaldırmıyor; yalnızca okurun önüne yeni bir seçenek koyuyor."
 
 Bu parçada ağır basan anlatım biçimi aşağıdakilerden hangisidir?
@@ -271,6 +293,8 @@ E) Destansı anlatım
 ---
 Parça, "basılı kitap tarihe karışacak" görüşünü ortaya koyuyor, "ancak" ile başlayan cümlede bu görüşü **gerekçelerle çürütüyor** ve son cümlede yazarın kendi görüşünü savunuyor. Bu yapı **tartışmacı anlatımın** belirgin özelliğidir. Parçada olay örgüsü (öyküleme) ya da duyulara dayalı bir görüntü (betimleme) yoktur. Bilgi verilmiş olsa da amaç bilgilendirmek değil, **bir görüşe karşı çıkmaktır**; bu yüzden C değil D doğrudur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Anlatım biçimini sorarken parçanın temel amacına bakın: bilgi veriyorsa açıklayıcı, bir görüşü çürütüp yenisini savunuyorsa tartışmacı, zaman içinde gelişen olay varsa öyküleyici, duyulara seslenen ayrıntı varsa betimleyicidir.
 
 ## 6. Düşünceyi Geliştirme Yolları
 
@@ -318,7 +342,7 @@ Sayısal veri ile tanık gösterme sık sık birlikte kullanılır: "*Uzmanlara 
 Bir paragrafta tanınmış bir kişinin adı geçiyor diye hemen tanık gösterme denmez. Ölçüt, o kişinin **sözüne ya da görüşüne başvurulmasıdır**. "*Nitekim ünlü bir mucit, yüzlerce başarısız denemeden sonra ampulü geliştirmiştir.*" cümlesinde kişinin **yaşadığı olay** anlatıldığı için bu bir **örneklendirmedir**. "*Ünlü bir mucit, 'Başarısızlık, başarıya giden yolun bir parçasıdır.' demiştir.*" cümlesinde ise kişinin **sözü** aktarıldığı için **tanık göstermedir**.
 :::
 
-:::ornek Örnek 6 — Düşünceyi geliştirme yolları
+:::ornek Örnek 7 — Düşünceyi geliştirme yolları
 "Kâğıt kitap da e-kitap da okurun dünyasını genişletir; ancak ikisi farklı deneyimler sunar. Kâğıt kitap, sayfaların dokusu ve kokusuyla okura duyusal bir bağ kurdurur. E-kitap ise yüzlerce cildi tek bir cihazda taşıma kolaylığı sağlar. Biri yavaş ve derin okumayı, öteki hızlı ve pratik erişimi öne çıkarır."
 
 Bu parçada ağırlıklı olarak kullanılan düşünceyi geliştirme yolu aşağıdakilerden hangisidir?
@@ -332,6 +356,8 @@ E) Benzetme
 Parçada kâğıt kitap ile e-kitabın **ortak yönü** (ikisi de dünyayı genişletir) ve **farklı yönleri** (duyusal bağ – taşıma kolaylığı, derin okuma – hızlı erişim) yan yana konmuştur. "İse, biri ... öteki" yapıları bunun dilsel işaretidir. Parçada bir kavram tanımlanmamış, kimsenin sözüne başvurulmamış, sayısal veri kullanılmamış, iki şey birbirine benzetilmemiştir. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Düşünceyi geliştirme yollarında ipucu sözcüklere bakın: "örneğin" örneklendirmeyi, tırnak içinde adı verilen kişinin sözü tanık göstermeyi, "gibi, sanki" benzetmeyi, "daha, -e göre" karşılaştırmayı, rakamlar sayısal veriyi gösterir.
+
 ## 7. Anlatıcı ve Bakış Açısı
 
 Öyküleyici paragraflarda **anlatıcının** kim olduğu ve olaylara **hangi bakış açısıyla** baktığı sorulabilir.
@@ -343,6 +369,22 @@ Parçada kâğıt kitap ile e-kitabın **ortak yönü** (ikisi de dünyayı geni
 | Hâkim (ilahi) bakış açılı anlatıcı | Her şeyi bilir; kişilerin duygu ve düşüncelerini, geçmişini ve geleceğini anlatır | *İçinden, bunun son görüşmeleri olduğunu düşündü.* |
 
 Kahraman anlatıcıda okur her şeyi tek bir kişinin gözünden görür; bu da anlatıma içtenlik katar ama bilgiyi sınırlar. Hâkim anlatıcıda ise anlatıcının bilgisi sınırsızdır.
+
+:::ornek Örnek 8 — Anlatıcı ve bakış açısı
+"Kemal kapıyı yavaşça kapattı. Masadaki mektubu bir kez daha okudu; annesinin bu kararı yıllardır içinde taşıdığını, ama oğlunu üzmemek için söylemediğini şimdi anlıyordu. Annesi ise o sırada mutfakta, oğlunun mektubu bulup bulmadığını merak ederek çay demliyor, bir yandan da yıllar önce verdiği sözü düşünüyordu."
+
+Bu parçanın anlatıcısı ve bakış açısı için aşağıdakilerden hangisi doğrudur?
+
+A) Hâkim bakış açılı anlatıcı; iki kişinin de duygu ve düşüncelerini bilir.
+B) Kahraman anlatıcı; olayları Kemal kendi ağzından anlatır.
+C) Gözlemci anlatıcı; kişilerin yalnızca dışarıdan görünen davranışlarını aktarır.
+D) Kahraman anlatıcı; olayları anne kendi ağzından anlatır.
+E) Gözlemci anlatıcı; yalnızca Kemal'in hareketlerini izler.
+---
+Fiiller üçüncü kişi ile çekimlenmiş (kapattı, okudu, anlıyordu); bu nedenle B ve D'deki kahraman anlatıcı elenir. Anlatıcı yalnız davranışları değil, Kemal'in "anladığını" ve annenin "merak ettiğini, düşündüğünü" de biliyor; yani **iki ayrı kişinin iç dünyasına** giriyor. Bu, gözlemci anlatıcının yapamayacağı bir şeydir (C ve E elenir). Birden çok kişinin iç dünyasını bilen anlatıcı **hâkim (ilahi) bakış açılıdır**. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Anlatıcıyı belirlerken önce fiillerin kişi ekine bakın (birinci kişi ise kahraman anlatıcı); üçüncü kişili anlatımda kişilerin iç dünyası biliniyorsa hâkim, bilinmiyorsa gözlemci anlatıcıdır.
 
 ## 8. Bağlayıcı Sözcükler ve İşlevleri
 
@@ -359,6 +401,20 @@ Paragraf sorularının çoğunda çözümün anahtarı, cümleler arasındaki **
 | Zaman ve sıra | önce, ardından, sonra, daha sonra, en son, bunun üzerine |
 | Açıklama | yani, başka bir deyişle, diğer bir ifadeyle |
 
+:::ornek Örnek 9 — Bağlayıcının işlevi (olumsuz kök)
+Aşağıdaki cümlelerin hangisinde koyu yazılan bağlayıcı, iki yargı arasında **karşıtlık** ilişkisi kurmamıştır?
+
+A) Sınavdaki sorular beklenenden uzundu; **dolayısıyla** adayların çoğu süreyi zor yetiştirdi.
+B) Film iki buçuk saat sürdü, **ama** salondaki kimse sıkılmadı.
+C) Ekipteki herkes sabah erkenden geldi; Selin **ise** öğleye doğru göründü.
+D) Kitabı çok beğeneceğimi sanıyordum; **oysa** ilk bölümde ilgimi yitirdim.
+E) Hammadde fiyatları arttı; **buna karşın** şirketin satışları düşmedi.
+---
+A'daki "dolayısıyla", ilk cümlede verilen durumun (soruların uzunluğu) **sonucunu** bildirir; yani neden-sonuç ilişkisi kurar. Öteki seçeneklerdeki "ama, ise, oysa, buna karşın" bağlayıcılarının tümü, beklenenin tersine gelişen ya da birbirine zıt iki yargıyı bağlar. "İse" sözcüğünün karşılaştırma yoluyla karşıtlık kurduğu sıkça gözden kaçar. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Boşluk doldurma ve cümle sıralama sorularında bağlayıcının işlevini (karşıtlık, neden, sonuç, örnek) belirlemek, seçeneklerin yarısını tek başına eler; "ise" ve "de" gibi küçük sözcüklerin karşıtlık ve ekleme işlevini gözden kaçırmayın.
+
 ## 9. Uzun Paragraf ve Çoklu Bilgi Soruları
 
 Son yıllardaki sınavlarda uzun paragraflar ve tek paragrafa bağlı birden fazla soru sıkça yer alıyor. Bu tür sorularda:
@@ -367,7 +423,7 @@ Son yıllardaki sınavlarda uzun paragraflar ve tek paragrafa bağlı birden faz
 - Paragrafı okurken **anahtar sözcükleri** ve **bağlayıcıları** zihninizde ya da kâğıtta işaretleyin.
 - Paragraf iki görüşü karşılaştırıyorsa, hangi görüşün **yazara**, hangisinin **başkalarına** ait olduğunu ayırın. Yazarın görüşü genellikle "oysa, bence, aslında" gibi sözlerden sonra gelir.
 
-:::ornek Örnek 7 — Boşluk doldurma
+:::ornek Örnek 10 — Boşluk doldurma
 "Akıllı telefonlar hayatımızı pek çok açıdan kolaylaştırdı: Yol tarifinden banka işlemine, alışverişten haberleşmeye kadar her şey artık bir dokunuş uzağımızda. ---- Gün boyunca gelen bildirimler, yarım kalan okumalar ve sürekli bölünen konuşmalar, dikkatimizi parça parça dağıtıyor."
 
 Bu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?
@@ -381,7 +437,7 @@ E) Örneğin, telefonla fatura ödemek çok kolaydır.
 Boşluktan **önce** akıllı telefonların yararları, boşluktan **sonra** ise dikkat dağınıklığı gibi zararları anlatılıyor. Boşluğa gelecek cümle, olumludan olumsuza geçişi sağlayan bir **köprü** olmalıdır. B seçeneği "ancak" bağlacıyla bu yön değişimini kurar ve sonraki cümledeki "dikkat" konusunu hazırlar. A ve D konudan sapar; C, paragrafın yönüyle çelişir; E ise yalnızca önceki cümleyi sürdürür, sonraki cümleye bağlanmaz. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Cümle sıralama
+:::ornek Örnek 11 — Cümle sıralama
 I. Ardından fidan, kökleri zarar görmeden çukura yerleştirilir.
 II. Ağaç dikmeye başlamadan önce fidanın kökünden biraz daha geniş bir çukur kazılır.
 III. Son olarak fidan bol suyla sulanır ve çevresindeki toprak hafifçe bastırılır.
@@ -397,6 +453,8 @@ E) II – I – III – IV
 ---
 Süreç anlatan bu paragrafta **zaman bildiren bağlayıcılar** sırayı belirler. "Başlamadan önce" ifadesi II'nin ilk cümle olduğunu gösterir. "Ardından" ile başlayan I, çukur kazıldıktan sonra gelir. Fidan yerleştirildikten sonra çukur doldurulur (IV). "Son olarak" ile başlayan III ise en sonda yer alır. Sıralama II – I – IV – III olmalıdır. E seçeneği "son olarak" ile başlayan cümleyi sona koymadığı için, C ise çukur doldurulduktan sonra fidan yerleştirildiği için mantıksızdır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Uzun paragraflarda iki soru birden soruluyorsa parçayı bir kez dikkatle okuyup her iki sorunun kökünü de önceden görün; böylece ikinci kez okumaya gerek kalmadan ilgili cümleleri işaretleyebilirsiniz.
 
 ## 10. Özet Tablo
 
@@ -423,6 +481,8 @@ Süreç anlatan bu paragrafta **zaman bildiren bağlayıcılar** sırayı belirl
 :::akilda Akılda kalsın
 **Konu "ne?", ana düşünce "ne demek istiyor?"** • Ana düşünce çoğunlukla **ilk ya da son** cümlede • Akışı bozan cümle **anahtar sözcüğü taşır ama yönü farklıdır** • İkiye bölmede **"ise, oysa, öte yandan"** ipucudur • **Tartışma = karşı görüş + çürütme** • **Betimleme = duyular**, **öyküleme = olaylar** • **"Uzmanlara göre" = tanık gösterme** • Çıkarılamaz sorularında **"en, bütün, her zaman, kesinlikle"** gibi aşırılıklara dikkat
 :::
+
+**Sınav ipucu:** Özet tablodaki soru kökü–strateji eşleşmelerini ezberlemek yerine her biri için bir deneme sorusu çözün; strateji, ancak uygulandığında hız kazandırır.
 
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
@@ -453,6 +513,8 @@ Paragraf soruları Türkçe testinin en çok zaman alan bölümüdür. Bu yüzde
 - Her gün belirli sayıda paragraf sorusu çözün; paragraf becerisi süreklilikle gelişir.
 - Gazete köşe yazılarında ve deneme türündeki metinlerde her paragrafın ana düşüncesini bir cümleyle not edin.
 - Yanlış yaptığınız sorularda, yanlış seçeneğin **neden** cazip geldiğini yazın: aşırı genelleme mi, paragraftaki bir sözcüğü taşıması mı, yoksa yalnızca bir cümleyi karşılaması mı? Bu tuzaklar sınavlarda tekrar tekrar karşınıza çıkar.
+
+**Sınav ipucu:** Paragraf sorularına ayrılan süreyi sınav başında belirleyin ve tek bir soruya iki dakikadan fazla takılmayın; işaretleyip sona bırakmak, toplam neti artırır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; MEB Türkçe ve Türk Dili ve Edebiyatı öğretim programlarının okuma ve anlama kazanımları ile ÖSYM sınavlarının (KPSS, YKS, ALES, DGS) Türkçe kapsamı esas alınarak özgün olarak hazırlanmıştır. Örnek paragraflar bu anlatım için yazılmıştır; içlerindeki genel bilgiler (ör. devenin bedensel özellikleri, penisilinin bulunuş öyküsü) alandaki yaygın kabullere dayanır. Anlatım biçimleri ve düşünceyi geliştirme yollarının sınıflandırılmasında kaynaklar arasında küçük farklılıklar bulunabilir.

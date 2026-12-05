@@ -33,6 +33,8 @@ Koşul cümlelerini anlamanın anahtarı şu sorudur: **Konuşan, koşulun gerç
 
 YDS ve YÖKDİL'de koşul soruları çoğunlukla **çift boşluklu** gelir: bir boşluk yan cümlede, diğeri ana cümlededir. Bu tabloyu bildiğinizde, kolay boşluğu doldurup uyumsuz şıkları topluca eleyebilirsiniz.
 
+**Sınav ipucu:** Koşul sorusunda önce cümlenin **gerçek mi gerçek dışı mı** olduğuna karar verin; ardından koşulun ve sonucun **hangi zamana** (şimdi, gelecek, geçmiş) ait olduğunu ayrı ayrı belirleyin. İki yarının zamanı farklıysa karma koşul düşünün.
+
 ## 2. Type 0: Genel Doğrular
 
 **Yapı:** If + Simple Present, Simple Present.
@@ -45,6 +47,8 @@ Bilimsel gerçekleri, doğa yasalarını, değişmeyen sonuçları ve alışkanl
 - *Plants die if they don't get enough light.* (Bitkiler yeterli ışık almazlarsa ölür.)
 
 Ana cümlede emir kipi de kullanılabilir: *If the alarm sounds, leave the building immediately.* (Alarm çalarsa binayı hemen terk edin.)
+
+**Sınav ipucu:** "Always, whenever, as a rule" gibi ifadeler ve bilimsel genel doğrular Type 0 işaretidir; her iki yarıda da Simple Present beklenir. Bu cümlelerde *if* yerine *when* de kullanılabilir.
 
 ## 3. Type 1: Gerçekleşmesi Mümkün Gelecek
 
@@ -100,6 +104,8 @@ Konuşan, ormansızlaşmanın sürmesini **gerçekçi bir olasılık** olarak g�
 **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Koşul yan cümlesinde (*if, unless, as long as, provided that*) gelecek anlam taşısa bile *will* içeren şıkları eleyin; *will* yalnızca ana cümlede yer alır.
+
 ## 4. Type 2: Şimdiye ve Geleceğe Dair Gerçek Dışı Koşul
 
 **Yapı:** If + Past Simple, would + V1 (could / might + V1).
@@ -130,6 +136,31 @@ Type 2'de **be** fiili bütün şahıslarda **were** olarak kullanılır: *If I 
 
 **If + özne + were to + V1** yapısı, gelecekte olması çok düşük ya da **varsayımsal** bir durumu vurgular ve resmî üslupta kullanılır: *If the volcano were to erupt, the whole valley would be evacuated.* (Yanardağ patlayacak olsa bütün vadi boşaltılırdı.)
 
+:::ornek Örnek 2 — Diyalog tamamlama (Type 2)
+**Ece:** Have you decided whether to accept the job offer in Berlin?
+
+**Kerem:** Not yet. The salary is excellent, but I don't speak German at all. If I ---- the language, I ---- the offer without a second thought.
+
+**Ece:** Why don't you take an intensive course before you decide?
+
+A) will speak / accept
+B) had spoken / would accept
+C) speak / will accept
+D) spoke / would accept
+E) would speak / had accepted
+---
+Kerem şu anki gerçek durumu açıkça söylüyor: "I don't speak German at all." Koşul bu gerçeğin **tersini** varsayıyor ve sonuç şimdi/yakın gelecekle ilgili; bu, **Type 2** (if + V2, would + V1) yapısıdır: "If I **spoke** the language, I **would accept** the offer…" (Dili konuşsaydım teklifi hiç düşünmeden kabul ederdim.)
+
+- A) Koşul yan cümlesinde *will* kullanılmaz; ayrıca gerçek dışı anlam yoktur.
+- B) "Had spoken" Type 3 koşuludur ve geçmişe ait gerçek dışı durumu anlatır; sonuç kısmıyla da zaman uyumu yoktur.
+- C) Type 1 gerçekleşmesi mümkün bir durumu anlatır; Kerem'in Almanca bilmediği bilgisiyle çelişir.
+- E) Koşul yan cümlesinde *would* standart değildir; "had accepted" de yapıyı bozar.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Bağlamda koşulun tersini söyleyen bir **gerçek bilgi** (I don't…, it isn't…) varsa Type 2 arayın. *If I were you* kalıbı tavsiye bildirir ve sınavda *was* yerine *were* tercih edilir.
+
 ## 5. Type 3: Geçmişe Dair Gerçek Dışı Koşul
 
 **Yapı:** If + Past Perfect, would have + V3 (could have / might have + V3).
@@ -152,7 +183,7 @@ Type 3'te iki ayrı "gerçek" vardır: Koşul olumluysa gerçekte olumsuzdur, ol
 "*If I would have known, I would have told you*" ve "*If I would be rich, …*" biçimleri sınavda **yanlıştır**. Would (ve will) **ana cümleye** aittir; koşul yan cümlesine **Past Simple** (Type 2) ya da **Past Perfect** (Type 3) gelir: *If I **had known**, I would have told you. If I **were** rich, …* Çift boşluklu sorularda şıkların bir kısmı would'u yan cümleye, Past Perfect'i ana cümleye koyarak "ters" kurulur; bu şıkları ilk bakışta eleyin. (Tek istisna, Bölüm 3'te anlatılan kibar rica kullanımıdır: *I'd be grateful if you would…*)
 :::
 
-:::ornek Örnek 2 — Type 3
+:::ornek Örnek 3 — Type 3
 The company ---- bankrupt last year if the government ---- it a substantial emergency loan.
 
 A) would go / didn't give
@@ -170,6 +201,8 @@ E) went / hadn't given
 
 **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Ana cümlede *would have V3*, yan cümlede *had V3* görmek Type 3'ün kesin işaretidir; "last year, in 2010, yesterday" gibi bitmiş zaman ifadeleri bu yapıyı destekler. Yan cümleye asla *would have* yerleştirmeyin.
 
 ## 6. Karma (Mixed) Koşul Cümleleri
 
@@ -194,7 +227,7 @@ Geçmişte gerçekleşmeyen bir şeyin **bugünkü** sonucu anlatılır.
 - *If I weren't afraid of heights, I would have climbed the tower with you yesterday.* (Yükseklik korkum olmasaydı dün seninle kuleye çıkardım.) — Korku hâlâ var; çıkmama olayı geçmişte.
 - *If she spoke French, she would have got the job in Paris.* (Fransızca bilseydi Paris'teki işi alırdı.)
 
-:::ornek Örnek 3 — Karma koşul
+:::ornek Örnek 4 — Karma koşul
 If the city council ---- the historic market hall in the 1970s, tourists ---- one of the region's finest examples of Ottoman architecture today.
 
 A) didn't demolish / will still visit
@@ -212,6 +245,8 @@ Yan cümle **geçmişe** aittir ("in the 1970s") ve gerçekleşmiş bir olayı (
 
 **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Cümlede hem geçmiş zaman ifadesi (in the 1970s, last year) hem de şimdiki zaman ifadesi (today, now, still) varsa karma koşul olasılığı çok yüksektir: geçmiş koşul → *had V3*, bugünkü sonuç → *would V1*.
 
 ## 7. Devrik (Inverted) Koşul Yapıları
 
@@ -244,7 +279,7 @@ Devrik yapılarda **if kullanılmaz**: "*If had I known*" yanlıştır.
 
 But for ve without'tan sonra **cümle değil isim** gelir; zamanı ana cümleden anlarsınız.
 
-:::ornek Örnek 4 — Devrik Type 3
+:::ornek Örnek 5 — Devrik Type 3
 ---- the rescue team not located the climbers within a few hours, they ---- from hypothermia in the freezing conditions.
 
 A) If / would die
@@ -262,6 +297,8 @@ Boşluktan sonra "**the rescue team not located**" gelir: özne + not + V3. Bu d
 
 **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Boşluk cümlenin en başındaysa ve özneden önce geliyorsa devrik yapı düşünün: *Had* (Type 3), *Were* (Type 2), *Should* (Type 1). Devrik yapıda *if* kullanılmaz; *if* içeren şıkları eleyin.
 
 ## 8. if Dışındaki Koşul Bağlaçları
 
@@ -339,7 +376,7 @@ Bu üç bağlaç sınavda sürekli birbirinin çeldiricisi olarak gelir. Anlamı
 Ayrıca **unless** ve **in case** ile kurulan yan cümlede gelecek anlamı için de **will kullanılmaz**: "in case it will rain" yanlıştır.
 :::
 
-:::ornek Örnek 5 — Bağlaç seçimi
+:::ornek Örnek 6 — Bağlaç seçimi
 The new vaccine will not be approved for general use ---- the final phase of clinical trials confirms that it is both safe and effective.
 
 A) even if
@@ -357,6 +394,27 @@ Cümlenin anlamı şudur: Klinik deneylerin son aşaması aşının güvenli ve 
 
 **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 7 — Cümle tamamlama (koşul bağlaçları)
+----, the entire experiment will have to be repeated from the beginning.
+
+A) Unless the samples are stored at the correct temperature
+B) As long as the samples are stored at the correct temperature
+C) Even though the samples were stored at the correct temperature
+D) Provided that the samples will be stored at the correct temperature
+E) In case the samples had been stored at the correct temperature
+---
+Ana cümle olumsuz bir sonuç bildiriyor: Deneyin baştan tekrarlanması gerekecek. Bu sonuç, numunelerin **doğru sıcaklıkta saklanmaması** hâlinde ortaya çıkar. *Unless* "… -mazsa" anlamındadır ve Type 1 yapısına (Simple Present + will) uyar. (Numuneler doğru sıcaklıkta saklanmazsa deneyin tamamı baştan tekrarlanmak zorunda kalacak.)
+
+- B) *As long as* "… şartıyla, … olduğu sürece" demektir; doğru saklamanın deneyin tekrarına yol açacağını söyler ve mantığı tersine çevirir.
+- C) *Even though* gerçek bir zıtlık bildirir ve geçmiş zamanlıdır; ana cümleyle mantık ve zaman uyumu kurmaz.
+- D) Koşul yan cümlesinde *will* kullanılmaz; anlam da terstir.
+- E) *In case* "… ihtimaline karşı" demektir ve önlem bildirir; Past Perfect de ana cümleyle uyumsuzdur.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Bağlaç sorularında önce ana cümlenin **olumlu mu olumsuz mu** bir sonuç bildirdiğine bakın; *unless* "if … not" anlamını, *as long as / provided that* şartı, *even if* "-sa bile" zıtlığını, *in case* önlemi taşır. Bağlacı Türkçeye çevirip cümleyi yüksek sesle okumak mantık hatasını hemen gösterir.
 
 ## 9. Dilek Kipi: wish ve if only
 
@@ -383,7 +441,7 @@ Cümlenin anlamı şudur: Klinik deneylerin son aşaması aşının güvenli ve 
 - **wish + to + V1:** resmî "istemek". *I wish to speak to the manager.* (Müdürle görüşmek istiyorum.)
 - **wish + kişi + isim:** iyi dilek. *We wish you a happy new year.* (Mutlu yıllar dileriz.)
 
-:::ornek Örnek 6 — wish
+:::ornek Örnek 8 — wish
 Many of the participants in the study said they wished they ---- more attention to their health when they were younger, as they now suffer from chronic conditions that ---- with simple lifestyle changes.
 
 A) paid / could prevent
@@ -401,6 +459,29 @@ Katılımcıların pişmanlığı **gençlik yıllarına** yani geçmişe yönel
 
 **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 9 — İngilizceden Türkçeye çeviri
+"Many retired engineers wish they had been given the opportunity to share their experience with younger colleagues."
+
+Bu cümlenin en doğru Türkçe karşılığı hangisidir?
+
+A) Emekli mühendislerin çoğu, deneyimlerini genç meslektaşlarıyla paylaşma fırsatı bulmayı umuyor.
+B) Emekli mühendislerin çoğu, deneyimlerini genç meslektaşlarıyla paylaşma fırsatı verilseydi bunu yapacaklarını söylüyor.
+C) Emekli mühendislerin çoğu, genç meslektaşlarına deneyimlerini paylaşma fırsatı vermek istiyor.
+D) Emekli mühendislerin çoğuna, deneyimlerini genç meslektaşlarıyla paylaşma fırsatı verilmişti.
+E) Emekli mühendislerin çoğu, deneyimlerini genç meslektaşlarıyla paylaşma fırsatı kendilerine verilmiş olmasını isterdi.
+---
+"Wish + Past Perfect" (wish they **had been given**) geçmişte gerçekleşmemiş bir duruma duyulan **özlem ya da pişmanlığı** anlatır; edilgen yapı fırsatın onlara **verilmediğini** gösterir. E seçeneği hem gerçek dışı geçmiş anlamını ("verilmiş olmasını isterdi") hem de edilgen çatıyı korur.
+
+- A) "Umuyor" gelecekte gerçekleşebilecek bir beklentidir (hope); gerçek dışı geçmiş anlamı yoktur.
+- B) Kaynak cümlede olmayan bir koşul-sonuç ilişkisi ve "söylüyor" fiili eklenmiştir.
+- C) Rol değişmiştir: Fırsatı verecek olan mühendisler olmuştur; zaman da şimdiye kaymıştır.
+- D) Fırsatın verildiğini söyler; "wish" yapısının bildirdiği gerçek dışılığı tam tersine çevirir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** *Wish* sorularında zaman bir adım geriye kayar: Şimdiye dair dilek *wish + V2*, geçmişe dair pişmanlık *wish + had V3*, başkasının davranışından şikâyet *wish + would V1*. Kişinin kendisi hakkında *wish I would* kullanılmaz.
 
 ## 10. Gerçek Dışı Geçmiş Zamanı Kullanan Diğer Kalıplar
 
@@ -433,7 +514,7 @@ Bir şeyin **öyleymiş gibi** göründüğünü ya da yapıldığını anlatır
 
 *Suppose you were the mayor, what would you change first?* (Belediye başkanı olsan ilk neyi değiştirirdin?)
 
-:::ornek Örnek 7 — Devrik "Were it not for"
+:::ornek Örnek 10 — Devrik "Were it not for"
 ---- for the generous donations of local businesses, the community library ---- its doors years ago.
 
 A) Were it not / would close
@@ -452,7 +533,7 @@ E) Unless it had been / would be closing
 **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Anlamca en yakın cümle
+:::ornek Örnek 11 — Anlamca en yakın cümle
 "Haritayı yanımıza almasaydık ormanda kaybolurduk."
 
 Bu cümlenin en doğru İngilizce karşılığı hangisidir?
@@ -472,6 +553,8 @@ Türkçe cümle geçmişte gerçekleşmeyen bir durumu anlatır: haritayı aldı
 
 **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** *It's time, would rather, as if, suppose* sonrasında gelen V2 geçmiş anlamı taşımaz; şimdiki gerçek dışı durumu bildirir. Çeviri seçeneklerinde "-meli, -sa, sanki" karşılıklarını kontrol edin.
 
 ## 11. Özet Tablo
 
@@ -504,6 +587,8 @@ Türkçe cümle geçmişte gerçekleşmeyen bir durumu anlatır: haritayı aldı
 - **It's high time + V2**, **would rather + başka özne + V2**, **as if + V2/were** (gerçek dışı).
 :::
 
+**Sınav ipucu:** Tabloyu "if cümlesi / ana cümle" sütunlarıyla tekrar ederken her tipin devrik biçimini de yanına yazın; sınavda aynı tipin devrik ve bağlaçlı varyasyonları sorulur.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Soru tipleri
@@ -522,6 +607,8 @@ Türkçe cümle geçmişte gerçekleşmeyen bir durumu anlatır: haritayı aldı
 - **Zaman zarfları belirleyicidir:** last year, in the 1970s, at that time → geçmiş; now, today, these days, still → şimdi; next year, before the end of the century → gelecek.
 - **Olumsuzluk dengesi:** unless + olumlu fiil; Had it not been / Were it not; but for + isim.
 - **Akademik bağlam:** YDS ve YÖKDİL paragraflarında koşul cümleleri çoğunlukla bilimsel varsayım ("If global temperatures continue to rise, sea levels will…") ya da tarihsel karşı-olgusal yorum ("Had the treaty been signed, the war might have been avoided") için kullanılır. Bu cümlelerde yazarın neyin gerçekleştiğini, neyin gerçekleşmediğini ima ettiğini doğru okumak, paragraf sorularında da isabeti artırır.
+
+**Sınav ipucu:** Çeviri sorularında Türkçe "-saydı … -ırdı" kalıbının hem Type 2 hem Type 3 karşılığı olabileceğini unutmayın; hangisi olduğunu cümledeki zaman ifadesi ve bağlam belirler.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, YDS, YÖKDİL ve YDT İngilizce sınavlarının dil bilgisi kapsamı ile MEB ortaöğretim İngilizce dersi öğretim programındaki koşul cümleleri ve dilek kipi kazanımları esas alınarak, standart İngilizce dil bilgisi başvuru eserlerinde genel kabul gören kurallar doğrultusunda özgün olarak hazırlanmıştır. Örnek cümle ve sorular bu anlatım için yazılmıştır. Bazı kullanımlarda (ör. Type 2'de "If I was", "on condition that" sonrasında yalın fiil ya da Simple Present kullanımı, if-cümlesinde kibar rica bildiren will/would) İngiliz ve Amerikan İngilizcesi ile kaynaklar arasında farklar bulunabilir; sınavda en standart kalıbı tercih edin.

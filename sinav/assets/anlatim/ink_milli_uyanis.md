@@ -16,6 +16,8 @@
 
 LGS'de bu ünitede özellikle **kararların ne anlama geldiğini yorumlama**, **olaylar arasında neden-sonuç ilişkisi kurma** ve **"ilk" bilgilerini ayırt etme** becerisi ölçülür. Örneğin "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır." cümlesinin Millî Mücadele'nin *yöntemini* belirttiğini kavramak, tarihini bilmekten daha önemlidir.
 
+**Sınav ipucu:** Bu ünitede sorular çoğunlukla "neden-sonuç" ve "karar-amaç" ilişkisi üzerine kurulur; olayları ezberlemek yerine her olayın bir öncekine verilen tepki olduğunu görmeye çalışın.
+
 ## 2. I. Dünya Savaşı (1914–1918)
 
 ### Savaşın nedenleri
@@ -62,6 +64,20 @@ Osmanlı Devleti, Almanya'dan alınan ve **Yavuz** ile **Midilli** adı verilen 
 
 Cepheleri sınıflandırmak LGS'de sık sorulur: **Taarruz (saldırı) amaçlı** açılan cepheler Kafkas ve Kanal'dır; **savunma amaçlı** cepheler Çanakkale, Irak, Suriye-Filistin ve Hicaz-Yemen'dir; **yardım** cepheleri Galiçya, Romanya ve Makedonya'dır.
 
+:::ornek Örnek 1 — Olumsuz kök (cephe sınıflandırma)
+Osmanlı Devleti'nin I. Dünya Savaşı'nda savaştığı cephelerle ilgili aşağıdakilerden hangisi **savunma amacıyla** açılan ya da savunma niteliği taşıyan cephelerden biri **değildir**?
+
+A) Kafkas Cephesi
+B) Çanakkale Cephesi
+C) Irak Cephesi
+D) Suriye-Filistin Cephesi
+E) Hicaz-Yemen Cephesi
+---
+Kafkas Cephesi, Rusya'ya kaptırılan toprakları geri almak ve Türk dünyasına ulaşmak amacıyla **taarruz (saldırı)** amaçlı açılmıştır; Kanal Cephesi ile birlikte saldırı cephelerinin örneğidir. Çanakkale'de Boğazlar ve İstanbul, Irak'ta petrol bölgeleri ve Basra-Bağdat hattı, Suriye-Filistin'de İngiliz ilerleyişine karşı bölge, Hicaz-Yemen'de kutsal yerler savunulmuştur. Olumsuz kökte "değildir" ifadesini atlayan öğrenci genellikle bildiği ilk savunma cephesini işaretler. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Cephe sorularında önce "taarruz mu, savunma mı?" ayrımını yapın: Kafkas ve Kanal saldırı, diğerleri savunma amaçlıdır. Yavuz ve Midilli olayı Osmanlı'nın savaşa **fiilen** girişinin göstergesidir.
+
 ## 3. Çanakkale Cephesi (1915)
 
 ### İtilaf Devletleri'nin amaçları
@@ -89,7 +105,7 @@ Deniz yoluyla başarılı olamayan İtilaf Devletleri **25 Nisan 1915**'te Gelib
 | Sömürge halkları etkilendi | İtilaf Devletleri'nin yenilebileceğini görmek, sömürgelerdeki bağımsızlık hareketlerine cesaret verdi |
 | Büyük kayıplar | Her iki taraf da çok sayıda asker kaybetti; Osmanlı'nın yetişmiş genç nüfusu büyük zarar gördü |
 
-:::ornek Örnek 1 — Uluslararası etki
+:::ornek Örnek 2 — Uluslararası etki
 "Çanakkale Boğazı'nın geçilememesi nedeniyle müttefiklerinden destek alamayan Rusya'da yiyecek ve silah sıkıntısı derinleşti. Halkın hoşnutsuzluğu 1917'de rejimin değişmesiyle sonuçlandı ve yeni yönetim savaştan çekildi."
 
 Bu bilgilere göre Çanakkale Savaşları ile ilgili aşağıdakilerden hangisi söylenebilir?
@@ -102,6 +118,8 @@ E) İtilaf Devletleri'nin savaşı daha erken kazanmasına yol açmıştır.
 ---
 Metin, Çanakkale'nin geçilememesinin Rusya'daki rejim değişikliğine zemin hazırladığını anlatıyor; yani sonuçlar **uluslararası** boyutludur. A bu yorumun tersidir. C yanlıştır; Osmanlı savaştan yenik çıkmıştır. D'deki "tek neden" ifadesi metinden çıkarılamaz (metin bir etkeni anlatıyor). E ise tam tersidir; savaş uzamıştır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Çanakkale sorularında sonuçları "Osmanlı'ya etkisi" ve "dünyaya etkisi" olarak iki gruba ayırın; Rusya'ya yardım ulaştırılamaması ve savaşın uzaması uluslararası sonuçlar olarak sık sorulur.
 
 ## 4. Savaşın Sonu ve Mondros Ateşkes Antlaşması
 
@@ -133,6 +151,28 @@ Osmanlı Devleti ile İtilaf Devletleri adına İngiltere arasında, Limni Adas�
 :::dikkat Sık yapılan hata
 Mondros'un **7. maddesi** ile **24. maddesi** sık karıştırılır. 7. madde **bütün ülkeyi** tehdit eder (her stratejik nokta); 24. madde ise **yalnızca Doğu Anadolu'daki altı vilayeti** ve Ermeni yurdu planını ilgilendirir. Ayrıca Mondros bir **barış** değil **ateşkes** antlaşmasıdır; Osmanlı ile yapılan barış antlaşması **Sevr**'dir (1920) ve hukuken yürürlüğe girmemiştir. Wilson İlkeleri'ni de savaşın **nedenleri** arasında saymayın; bu ilkeler savaşın **sonlarına** doğru (1918) yayımlanmıştır.
 :::
+
+:::ornek Örnek 3 — Öncüllü (madde yorumu)
+Mondros Ateşkes Antlaşması'nın hükümleri ile ilgili şu bilgiler veriliyor:
+
+I. Boğazlar İtilaf Devletleri'ne açılacak ve bölgedeki istihkâmlar onların denetimine geçecektir.
+
+II. Ordu terhis edilecek; silah ve cephaneye el konulacaktır.
+
+III. İtilaf Devletleri, güvenliklerini tehdit eden bir durumda herhangi bir stratejik noktayı işgal edebilecektir.
+
+Bu hükümlerden hangileri Osmanlı Devleti'nin **kendini savunma imkânını** zayıflatan nitelikler taşır?
+
+A) Yalnız I
+B) Yalnız III
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Boğazların açılması başkenti ve Boğazları savunmasız bırakır (I). Ordunun terhisi ve silahlara el konulması doğrudan savunma gücünü ortadan kaldırır (II). 7. madde ise belirsiz ifadesiyle her yerin işgaline yol açabileceğinden ülkenin hiçbir bölgesini güvende bırakmaz (III). Üç hüküm de savunma imkânını zayıflattığı için tek veya ikili seçenekler eksik kalır. Mondros'un "Osmanlı Devleti'ni fiilen sona erdirdiği" yorumu da bu bütünlükten kaynaklanır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Mondros'ta en çok 7. ve 24. maddeler sorulur: 7. madde her yerin işgaline, 24. madde Doğu Anadolu'da Ermeni devleti kurulmasına zemin hazırlar. "Ateşkes" olmasına rağmen devleti fiilen bitirdiğini unutmayın.
 
 ## 5. İşgaller ve Halkın Tepkisi
 
@@ -194,7 +234,7 @@ Manda, savaştan sonra "kendini yönetemeyecek durumda" kabul edilen bir milleti
 
 Batı Anadolu'da **Yörük Ali Efe, Demirci Mehmet Efe, Çerkez Ethem**; Güney'de **Şahin Bey, Sütçü İmam** gibi isimler Kuvâ-yı Millîye kahramanları arasında anılır.
 
-:::ornek Örnek 2 — Tablo yorumlama
+:::ornek Örnek 4 — Tablo yorumlama
 Aşağıdaki tabloda Mondros sonrasında kurulan iki cemiyetin özellikleri verilmiştir:
 
 | Cemiyet | Kuran topluluk | Amacı |
@@ -212,6 +252,8 @@ E) X: Redd-i İlhak – Y: Mavri Mira
 ---
 "İlhak" bir yerin başka bir devlete katılması, "redd" ise reddetmek demektir; dolayısıyla X, **Redd-i İlhak** cemiyetidir. Karadeniz kıyılarında devlet kurmayı amaçlayan Rum cemiyeti **Pontus**'tur. Mavri Mira ise Bizans'ı yeniden kurmayı amaçlar (E'deki tuzak). İngiliz Muhipler ve Wilson Prensipleri manda yanlısıdır; Taşnak ve Hınçak Ermeni cemiyetleridir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Cemiyet sorularında adı çözümleyin: "Müdafaa-i Hukuk" hakları savunmayı, "Redd-i İlhak" katılmayı reddetmeyi anlatır. Millî cemiyetler bölgeseldi, zararlılar ise bağımsızlık karşıtıydı.
 
 ## 6. Mustafa Kemal Samsun'da: Millî Mücadele'nin Başlangıcı
 
@@ -255,7 +297,7 @@ Amasya Genelgesi ile **saltanata ve İstanbul Hükümeti'ne karşı** bir tutum 
 
 İstanbul Hükümeti Mustafa Kemal'i görevden aldı ve geri dönmesini istedi. Mustafa Kemal, Erzurum'dayken **askerlik görevinden istifa** etti ve mücadeleyi **milletin bir ferdi olarak**, sivil olarak sürdürme kararı aldı. Bu karar onun Millî Mücadele'ye ne kadar bağlı olduğunu ve kişisel kariyerini vatanın kurtuluşu için gözden çıkardığını gösterir. İstifasından sonra Erzurum Müdafaa-i Hukuk Cemiyeti yöneticileri ve Kâzım Karabekir Paşa ona destek vererek önderliğini kabul etti.
 
-:::ornek Örnek 3 — Karar yorumlama
+:::ornek Örnek 5 — Karar yorumlama
 Amasya Genelgesi'nde yer alan "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır." kararı ile ilgili,
 
 I. Kurtuluşun nasıl gerçekleşeceğini göstermektedir.
@@ -272,6 +314,8 @@ E) I, II ve III
 ---
 Karar, bağımsızlığın **milletin azim ve kararıyla** kazanılacağını söyleyerek mücadelenin **yöntemini** belirtir (I doğru). Kurtuluşu padişaha ya da hükûmete değil milletin iradesine bağlaması **millî egemenlik** anlayışını yansıtır (II doğru). III yanlıştır; genelge tam tersine İstanbul Hükümeti'nin sorumluluğunu yerine getiremediğini vurgular. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Genelge sorularında Amasya Genelgesi'nin "gerekçe – amaç – yöntem" cümlelerini ayırt etmeyi çalışın; "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır" ifadesi yöntem ve millî egemenlik vurgusudur.
 
 ## 7. Erzurum ve Sivas Kongreleri
 
@@ -319,6 +363,22 @@ Kongre sırasında Damat Ferit Hükümeti'nin kongreyi engelleme girişimleri or
 "**İlk**" ve "**kesin**" ayrımına dikkat edin: Manda ve himaye **ilk kez Erzurum**'da, **kesin olarak Sivas**'ta reddedildi. Temsil Heyeti **ilk kez Erzurum**'da kuruldu, Sivas'ta **bütün yurdu temsil edecek** şekilde genişletildi. Cemiyetlerin **tek çatı altında birleştirilmesi Sivas**'a aittir. **İrade-i Millîye** Sivas'ta, **Hâkimiyet-i Millîye** gazetesi ise daha sonra Ankara'da çıkarılmıştır.
 :::
 
+:::ornek Örnek 6 — Vaka/senaryo (karar-amaç eşleştirme)
+Sivas Kongresi öncesinde Batı Anadolu'da işgallere karşı direnen Kuvâ-yı Millîye birlikleri farklı liderlerin önderliğinde, birbirinden habersiz ve plansız hareket ediyordu. Bu durum düşmana karşı etkili bir direniş kurulmasını zorlaştırıyordu.
+
+Sivas Kongresi'nde alınan kararlardan hangisi doğrudan **bu sorunu çözmeye** yöneliktir?
+
+A) İrade-i Millîye gazetesinin çıkarılması
+B) Mebusan Meclisi'nin toplanmasının istenmesi
+C) Manda ve himayenin kesin olarak reddedilmesi
+D) Batı Anadolu Kuvâ-yı Millîye birliklerinin Ali Fuat Paşa komutasına verilmesi
+E) Temsil Heyeti'nin bütün yurdu temsil edecek şekilde genişletilmesi
+---
+Senaryodaki sorun birliklerin **dağınıklığı ve tek elden yönetilmemesidir.** Bu birliklerin Ali Fuat Paşa komutasına verilmesi tam olarak buna yöneliktir. A, mücadelenin sesini duyurmaya (basın-yayın); B, millî iradeyi meclis yoluyla yansıtmaya; C, bağımsızlık ilkesine; E ise siyasi temsilin genişletilmesine yöneliktir. Bunların hepsi Sivas'ın önemli kararlarıdır ama verilen askerî sorunu doğrudan çözmez. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** "İlk" ve "kesin" kalıplarına dikkat: Erzurum'da ilk kez, Sivas'ta kesin olarak. Kongreyi "toplanış" ve "kararlar" bakımından ayrı ayrı değerlendiren seçenekleri tablo üzerinden kontrol edin.
+
 ## 8. Amasya Görüşmeleri, Misak-ı Millî ve İstanbul'un İşgali
 
 ### Amasya Görüşmeleri (Ekim 1919)
@@ -353,7 +413,7 @@ Misak-ı Millî'nin kabulü İtilaf Devletleri'ni rahatsız etti. İstanbul **16
 
 Bu gelişme Mustafa Kemal'in uyarısını doğruladı ve Ankara'da **olağanüstü yetkilere sahip** yeni bir meclisin açılmasının yolunu açtı. Mustafa Kemal hemen seçim yapılması için bir genelge yayımladı. Ayrıca Millî Mücadele'yi yurt içine ve dünyaya duyurmak için **Anadolu Ajansı** kuruldu.
 
-:::ornek Örnek 4 — Neden-sonuç zinciri
+:::ornek Örnek 7 — Neden-sonuç zinciri
 Aşağıdaki olaylar neden-sonuç ilişkisine göre sıralanmak isteniyor:
 
 I. İstanbul'un resmen işgal edilmesi ve Mebusan Meclisi'nin dağıtılması
@@ -370,6 +430,8 @@ E) I – III – II
 ---
 Mebusan Meclisi önce Misak-ı Millî'yi kabul etti (II, 28 Ocak 1920). İtilaf Devletleri buna tepki olarak İstanbul'u resmen işgal etti ve meclis dağıtıldı (I, 16 Mart 1920 ve sonrası). Bu durum Ankara'da yeni meclisin açılmasına yol açtı (III, 23 Nisan 1920). Sıralama **II – I – III**'tür. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Misak-ı Millî, bir meclisin kabul ettiği millî sınır ve bağımsızlık belgesidir; İstanbul'un işgali bu kararlara verilen tepkidir. Sıralama sorularında bu neden-sonuç bağını kullanın.
 
 ## 9. Türkiye Büyük Millet Meclisi'nin Açılışı (23 Nisan 1920)
 
@@ -403,7 +465,7 @@ TBMM açıldıktan kısa süre sonra yurdun birçok yerinde ayaklanmalar çıkt�
 | **İstiklal Mahkemeleri** | Ayaklanmaları ve firarları hızla yargılamak; TBMM'nin yargı yetkisini kullanması |
 | Kuvâ-yı Millîye ve düzenli birliklerle ayaklanmaların bastırılması | İç güvenliği sağlamak |
 
-:::ornek Örnek 5 — Kavram ve uygulama
+:::ornek Örnek 8 — Kavram ve uygulama
 TBMM, açıldıktan sonra bir yandan kanunlar çıkarmış, bir yandan üyeleri arasından seçtiği bakanlarla ülkeyi yönetmiş, bir yandan da kurduğu mahkemelerle vatana ihanet suçlarını yargılamıştır.
 
 Bu durum TBMM'nin hangi özelliğini doğrudan yansıtır?
@@ -417,7 +479,7 @@ E) Cumhuriyet yönetimini ilan etmesi
 Kanun yapmak **yasama**, bakanlarla yönetmek **yürütme**, mahkemelerle yargılamak **yargı** yetkisidir. Üçünün de TBMM'de toplanması **güçler birliği** ilkesidir. A tam tersidir. C ile D ilgisizdir; saltanat 1922'de kaldırılmıştır. Cumhuriyet ise 1923'te ilan edilmiştir (E). **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — "İlk" bilgisini belirleme
+:::ornek Örnek 9 — "İlk" bilgisini belirleme
 Aşağıdakilerden hangisi Erzurum Kongresi için söylenebilecek bir "ilk" **değildir**?
 
 A) Manda ve himayenin reddedilmesi
@@ -428,6 +490,8 @@ E) Gerekirse geçici bir hükûmet kurulacağının belirtilmesi
 ---
 Manda ve himayenin reddi, Temsil Heyeti'nin seçilmesi, vatanın bütünlüğü ve geçici hükûmet fikri Erzurum Kongresi kararlarıdır. Bütün millî cemiyetlerin **Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti** adıyla birleştirilmesi ise **Sivas Kongresi**'ne aittir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** TBMM sorularında "güçler birliği" ilkesini (yasama, yürütme ve yargının mecliste toplanması) ve olağanüstü dönemde meclisin aldığı önlemleri karıştırmayın; ayaklanmaların kimler tarafından kışkırtıldığı da sık sorulur.
 
 ## 10. Özet Tablo: Millî Uyanış Kronolojisi
 
@@ -459,6 +523,8 @@ Manda ve himayenin reddi, Temsil Heyeti'nin seçilmesi, vatanın bütünlüğü 
 **Belgeler:** Amasya Görüşmeleri = **tanınma**; Misak-ı Millî = **sınır + tam bağımsızlık**; TBMM = **güçler birliği.**
 :::
 
+**Sınav ipucu:** Kronoloji tablosundaki tarihleri tek tek ezberlemek yerine "Mondros → işgaller → Samsun → genelgeler → kongreler → Misak-ı Millî → İstanbul'un işgali → TBMM" sırasını akılda tutun; sıralama soruları bu zincirle çözülür.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -475,6 +541,8 @@ Manda ve himayenin reddi, Temsil Heyeti'nin seçilmesi, vatanın bütünlüğü 
 - Erzurum ve Sivas kongrelerini yukarıdaki karşılaştırma tablosuyla tekrar edin.
 - Misak-ı Millî maddelerini "sınır, halk oylaması, Boğazlar, azınlık, kapitülasyon" başlıklarıyla gruplayın.
 - Uygulamadaki **hap bilgi kartları** ile Mondros maddelerini ve "ilk"leri düzenli tekrar edin.
+
+**Sınav ipucu:** Seçeneklerde "tek", "yalnızca", "kesinlikle" gibi aşırı genelleme yapan ifadeler çoğunlukla çeldiricidir; metin veya tablodan doğrudan çıkarılamayan yargıyı eleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaokul T.C. İnkılap Tarihi ve Atatürkçülük Dersi Öğretim Programı'nın "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar" ünitesi kazanımları esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Genelge ve kongre kararları özetlenerek ve sadeleştirilerek verilmiştir; özgün metinlerin ifadeleri kaynaklara göre farklılık gösterebilir. Örnek sorular özgündür; LGS'de sorular dört seçenekli olup bu uygulamada beş seçenekli biçimde verilmiştir.

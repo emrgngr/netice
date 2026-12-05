@@ -49,6 +49,30 @@
 
 Görevlinin karşısındaki kişiyi **dış görünüşüne** bakarak önceden yargılaması, **önyargı** engelinin tipik örneğidir. Kolluk dilinde jargon kullanmak da (ör. vatandaşa "Sizin hakkınızda 'tahkikat evrakı tanzim edilecek'" demek) bir dil engelidir; sade ve anlaşılır Türkçe tercih edilmelidir.
 
+:::ornek Örnek 1 — Kavram eşleştirme (iletişim öğeleri)
+Bir trafik denetiminde yaşanan iletişim sürecine ait durumlar (a–c) ile iletişim öğeleri (1–3) verilmiştir.
+
+a) Yoldan geçen kamyonların gürültüsü nedeniyle sürücünün polisin sözlerini duyamaması
+b) Sürücünün belgelerini uzatırken "Sigorta poliçesini de verebilirim." demesi
+c) Polisin talebini telsiz yerine yüz yüze konuşarak iletmesi
+
+1. Geri bildirim
+2. Kanal
+3. Gürültü
+
+Doğru eşleştirme aşağıdakilerden hangisidir?
+
+A) a-3, b-1, c-2
+B) a-3, b-2, c-1
+C) a-1, b-3, c-2
+D) a-2, b-1, c-3
+E) a-1, b-2, c-3
+---
+Mesajın anlaşılmasını bozan her etken **gürültüdür** (a-3). Alıcının mesaja verdiği tepki **geri bildirimdir**; sürücü hem belgeleri uzatarak hem de ek bilgi vererek talebi anladığını gösterir (b-1). Mesajın iletildiği yol olan yüz yüze konuşma **kanaldır** (c-2). B seçeneği geri bildirim ile kanalı, C ve E gürültü ile geri bildirimi karıştırır; D ise üç eşleştirmeden ikisini yanlış kurar. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Öğe sorularında "kim/ne yapıyor?" diye sorun: mesajı oluşturan kaynak, tepki veren alıcı (geri bildirim), aradaki yol kanal, bozan etken gürültüdür. Hiyerarşi, rütbe ve yetki iletişim öğesi değildir; olumsuz köklü sorularda sık çeldiricidir.
+
 ## 2. Sözlü ve Sözsüz İletişim
 
 ### Sözlü iletişim
@@ -92,7 +116,7 @@ Antropolog **Edward T. Hall**, insanların iletişimde kullandığı mesafeleri 
 
 Kolluk görevlisi gergin bir kişiyle konuşurken **kişinin mahrem alanına girmemeli**, hem kendi güvenliği hem de karşı tarafın tehdit algılamaması için uygun bir **güvenlik mesafesi** korumalıdır. Mesafeler kültüre göre değişebilir; tablo bir ortalamadır. "Hiyerarşik mesafe" diye bir Hall bölgesi yoktur.
 
-:::ornek Örnek 1 — Sözlü ve sözsüz mesaj çelişkisi
+:::ornek Örnek 2 — Sözlü ve sözsüz mesaj çelişkisi
 Bir trafik kazası yerinde görevli polis, sinirli sürücüye "Sakin olun, her şey kayıt altına alınacak." derken kollarını kavuşturmuş, yüzünü başka tarafa çevirmiş ve sesini yükseltmiştir.
 
 Bu durumda sürücünün **en olası** algısı aşağıdakilerden hangisidir?
@@ -105,6 +129,26 @@ E) Göz teması olmadığı için iletişimin gerçekleşmediğini düşünür.
 ---
 Sözlü mesaj ile sözsüz mesaj **çeliştiğinde** alıcı genellikle **sözsüz mesaja** güvenir. Kavuşturulmuş kollar, göz temasından kaçınma ve yükselen ses; ilgisizlik ve olumsuzluk mesajı verir (B). A, sözlü mesajın baskın olduğunu varsayar. C ve E yanlıştır; iletişimde "mesaj vermemek" mümkün değildir, susmak ve bakmamak da mesajdır. D'de ses tonu sözsüz iletişimin önemli bir unsurudur. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 3 — Tablo yorumu (proksemik)
+Bir eğitimde Edward Hall'un mesafe bölgeleri tablosu üzerinden şu durumlar tartışılıyor:
+
+- Komiser, toplantı salonunda 40 kişilik birliğe brifing veriyor; en öndeki personelle arasında yaklaşık 5 metre var.
+- Bir polis memuru, karakolda ifade veren bir tanıkla masanın iki yanında, yaklaşık 1,5 metre mesafede oturuyor.
+- Gergin bir sürücüyle konuşan görevli, sürücünün yüzüne 30 santimetre kadar yaklaşıyor.
+
+Tabloya göre bu durumlarla ilgili aşağıdaki yorumlardan hangisi **doğrudur**?
+
+A) Üç durumda da kişisel mesafe kullanılmıştır.
+B) Brifing sosyal mesafede, ifade alma kamusal mesafede yapılmıştır.
+C) Gergin sürücüyle konuşan görevli kişisel mesafeyi korumuştur.
+D) İfade alma mahrem mesafede yapıldığı için kurallara aykırıdır.
+E) Görevli gergin sürücünün mahrem alanına girmiştir; brifing ise genel (kamusal) mesafede yapılmıştır.
+---
+Tabloya göre 3,6 m ve üzeri **genel (kamusal)** mesafe, 1,2–3,6 m **sosyal** mesafe, 0–45 cm ise **mahrem** mesafedir. Brifing (5 m) kamusal, ifade alma (1,5 m) resmî ilişkilere uygun sosyal mesafede yapılmıştır; gergin sürücüye 30 cm yaklaşan görevli ise mahrem alana girmiştir. Bu, hem görevlinin güvenliğini tehlikeye atar hem de karşı tarafta tehdit algısı doğurur. A, B, C ve D tablodaki aralıklarla çelişir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Sözlü ve sözsüz mesaj çeliştiğinde alıcının sözsüz mesaja güvendiğini, Hall'un dört mesafe bölgesini ve yaklaşık sınırlarını (45 cm, 1,2 m, 3,6 m) bilin; "hiyerarşik mesafe" gibi uydurma bölgeler çeldiricidir.
 
 ## 3. Etkin Dinleme, Empati ve Ben Dili
 
@@ -151,7 +195,7 @@ Joseph Luft ve Harrington Ingham'ın geliştirdiği **Johari penceresi**, kişin
 
 Etkili iletişimde amaç **açık alanı genişletmektir.** Geri bildirim almak kör alanı, kendini açmak (uygun ölçüde) gizli alanı küçültür. Örneğin bir görevlinin farkında olmadan sert bir ses tonu kullandığını meslektaşlarının fark etmesi, onun **kör alanına** örnektir.
 
-:::ornek Örnek 2 — Ben dili
+:::ornek Örnek 4 — Ben dili
 Bir görevli, kaldırımı işgal eden ve yayaların yola inmesine neden olan bir esnafla konuşmaktadır.
 
 Aşağıdaki ifadelerden hangisi **ben dili** ile kurulmuştur?
@@ -164,6 +208,8 @@ E) "Herkes sizin yüzünüzden şikâyet ediyor."
 ---
 Ben dili; **davranışı** (kaldırımı kapatmak), **etkisini** (yayaların yola inmesi, kaza riski) ve **görevlinin duygusunu** (endişe) suçlamadan ifade eder (B). A, C ve E suçlayıcı, genelleyici sen dili örnekleridir. D ise tehdit içeren ve çatışmayı artıran bir ifadedir; görevli yasal yaptırımı bildirebilir ama bunu tehdit üslubuyla değil, bilgilendirme diliyle yapmalıdır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Ben dili cümlesinde üç unsur aranır: davranış, davranışın etkisi ve duyulan duygu. Suçlayan, genelleyen ("hep", "hiç") veya emreden ifadeler sen dilidir. Empati "onun yerine koyma", sempati "onun için üzülme"dir.
 
 ## 4. Kolluğun Halkla İlişkileri
 
@@ -197,6 +243,28 @@ Kriz dönemlerinde yanlış bilgiyle mücadele de önemlidir:
 
 Halkı yanıltıcı bilgiyi alenen yaymak, belirli şartlarla **TCK m.217/A** kapsamında suç olarak düzenlenmiştir.
 
+:::ornek Örnek 5 — Öncüllü (toplum destekli kolluk)
+Bir ilçe emniyet müdürlüğü aşağıdaki uygulamaları başlatmıştır:
+
+I. Mahalle muhtarları ve okul yöneticileriyle her ay düzenli toplantılar yapmak
+
+II. Aynı mahallede uzun süre görev yapan ve halk tarafından tanınan görevliler belirlemek
+
+III. Hırsızlık olaylarının yoğunlaştığı sokaklarda aydınlatma eksikliğini belediyeyle birlikte gidermek
+
+Bu uygulamalardan hangileri **toplum destekli kolluk** anlayışıyla bağdaşır?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I, II ve III
+E) II ve III
+---
+Toplum destekli kollukta halk güvenliğin **ortağıdır.** Muhtar ve okullarla düzenli iletişim (I), bölgede sürekli görev yapan ve tanınan görevliler (II) bu anlayışın doğrudan unsurlarıdır. III ise sorunu olay olduktan sonra değil **kaynağında** çözen **sorun odaklı** yaklaşımın tipik örneğidir ve yine bu modele aittir. Üç uygulamanın hepsi modele uygun olduğundan diğer seçenekler eksiktir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Halkla ilişkiler sorularında anahtar kelime "güven"dir; çift yönlülük ve süreklilik ilkeleri sık sorulur. Kasıtlı yanlış bilgi dezenformasyon, kasıtsız yanlış bilgi yanlış bilgi (misinformation) olarak ayrılır.
+
 ## 5. Gergin Kişilerle İletişim ve Kriz Müzakeresi
 
 ### Gerilimi düşürme (de-eskalasyon)
@@ -219,7 +287,7 @@ Rehine, barikat veya intihar girişimi gibi krizlerde müzakerenin temel amaçla
 "Sesini yükseltirsen karşı taraf geri adım atar" düşüncesi yaygındır; ancak gergin bir kişide yükseltilmiş ses ve tehditkâr yaklaşım **gerilimi artırır** ve zor kullanma ihtimalini yükseltir. Mesleki otorite; sakinlik, tutarlılık, netlik ve hukuki bilgiyle kurulur. Sınavlarda "gerilimi artırma riski taşıyan davranış" sorulduğunda ses yükseltme, kişiye hızla yaklaşma, tehdit etme ve alay etme seçenekleri doğru cevaptır.
 :::
 
-:::ornek Örnek 3 — Senaryo: Öfkeli vatandaş
+:::ornek Örnek 6 — Senaryo: Öfkeli vatandaş
 Karakola gelen bir vatandaş, şikâyetinin günlerdir sonuçlanmadığını söyleyerek yüksek sesle bağırmaya başlamıştır. Herhangi bir şiddet davranışı yoktur.
 
 Nöbetçi görevlinin ilk yaklaşımı aşağıdakilerden hangisi olmalıdır?
@@ -232,6 +300,8 @@ E) Bağırmasını görmezden gelerek başka bir işle meşgul olmak
 ---
 Şiddet içermeyen öfkede ilk hedef **gerilimi düşürmektir.** Duygunun kabul edilmesi ("Mağdur olduğunuzu düşündüğünüzü anlıyorum"), sakin dinleme ve somut bir adım önermek (C) kişinin kontrol duygusunu geri verir ve öfkeyi azaltır. A ve B gerilimi tırmandırır; D ve E kişide "önemsenmiyorum" algısı yaratır ve öfkeyi artırır. Ayrıca halkla ilişkiler açısından kurumun güvenilirliğini zedeler. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Öfkeli kişi senaryolarında ilk adım gerilimi düşürmektir: sakin ses, duyguyu kabul, güvenli mesafe ve seçenek sunma. Sesi yükseltmek, tehdit etmek ya da kişiyi küçümsemek doğru cevap olamaz.
 
 ## 6. Mağdur, Tanık ve Özel Gruplarla İletişim
 
@@ -269,7 +339,7 @@ Suç mağduru çocuklarla, özellikle cinsel istismar mağdurlarıyla görüşme
 
 Türkçe bilmeyen bir şüpheli, mağdur veya tanığın ifadesi alınırken **tercüman** sağlanmalıdır (CMK m.202). Tercüman olmadan alınan beyanlar, kişinin söylediğini anlamadığı iddiasına açık olur ve adil yargılanma hakkını zedeler. Kültürel farklılıklara (göz teması, dokunma, kadın-erkek iletişimi) duyarlılık da bu iletişimin parçasıdır.
 
-:::ornek Örnek 4 — Tanık sorgulama
+:::ornek Örnek 7 — Tanık sorgulama
 Bir kapkaç olayının tanığıyla görüşen görevlinin sorduğu aşağıdaki sorulardan hangisi tanığın anlatımını **en az** etkiler?
 
 A) "Kaçan kişi uzun boylu biriydi, değil mi?"
@@ -280,6 +350,8 @@ E) "Elinde bıçak var mıydı, bence vardı?"
 ---
 **Açık uçlu** ve **yönlendirmeyen** sorular tanığın kendi belleğine dayanmasını sağlar (C). A, B, D ve E seçeneklerinde görevli, cevabı soruya yerleştirmiştir; bu tür **yönlendirici** sorular tanığın belleğini değiştirebilir ve beyanın delil değerini düşürür. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Mağdur ve tanıkla iletişimde ikincil mağduriyeti önleme ile açık uçlu, yönlendirmeyen soru ilkesi en sık sorulan iki noktadır; özel gruplarda (çocuk, engelli, yabancı) iletişim aracının kişiye uyarlanması beklenir.
 
 ## 7. Stres ve Stres Yönetimi
 
@@ -333,7 +405,7 @@ Olay sonrası ilk saatlerde etkilenen kişilere (vatandaş veya personel) verile
 "Mağdurun acısını paylaşıp onunla birlikte ağlamak" sempatiye örnektir; empati, duyguyu **anlayıp anladığını göstermektir.** Selye modelinde ise kişinin dışarıdan normal göründüğü ama yoğun enerji harcadığı evre **direnç**, kaynakların bittiği ve hastalıkların başladığı evre **tükenme** evresidir. Soru kökünde "başlangıçta uyum sağladı ama zamanla enerjisi bitti, hastalandı" ifadesi varsa cevap **tükenme** evresidir.
 :::
 
-:::ornek Örnek 5 — Selye modeli
+:::ornek Örnek 8 — Selye modeli
 Yoğun bir dönemde çalışan bir kolluk personeli, ilk haftalarda yoğunluğa uyum sağlamış ve işlerini aksatmadan yürütmüştür. Ancak aylar sonra sürekli yorgunluk, sık hastalanma ve odaklanma güçlüğü yaşamaya başlamıştır.
 
 Personelin son durumu Selye'nin genel uyum sendromundaki hangi evreye karşılık gelir?
@@ -346,6 +418,8 @@ E) Toparlanma
 ---
 Selye'nin modeli **alarm – direnç – tükenme** evrelerinden oluşur. İlk haftalardaki uyum **direnç** evresine; kaynakların bittiği, hastalıkların ve performans düşüşünün başladığı son durum ise **tükenme** evresine karşılık gelir (C). D ve E bu modelin evreleri değildir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Selye modelinde evreleri sırayla öğrenin: alarm → direnç → tükenme. Tükenmişlik sendromunun duygusal tükenme, duyarsızlaşma ve kişisel başarı hissinde azalma boyutları sınavda belirti üzerinden sorulur.
 
 ## 8. Özet Tablo
 
@@ -373,6 +447,8 @@ Selye'nin modeli **alarm – direnç – tükenme** evrelerinden oluşur. İlk h
 - **Selye'yi "ADT" ile hatırla:** Alarm – Direnç – Tükenme.
 :::
 
+**Sınav ipucu:** Özet tablodaki karıştırılan çiftleri (empati–sempati, ben dili–sen dili, yanlış bilgi–dezenformasyon, direnç–tükenme) ayrı ayrı kartlara yazarak tekrar edin.
+
 ## 9. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -383,7 +459,7 @@ Selye'nin modeli **alarm – direnç – tükenme** evrelerinden oluşur. İlk h
 4. **Model ve kuram soruları:** Selye evreleri, Maslach'ın boyutları, Hall mesafeleri, Johari alanları.
 5. **Olumsuz kök:** "Hangisi etkin dinleme davranışı değildir?" Sözü kesmek, yargılamak, çözüm dayatmak.
 
-:::ornek Örnek 6 — Johari penceresi
+:::ornek Örnek 9 — Johari penceresi
 Bir komiser yardımcısı, vatandaşlarla konuşurken farkında olmadan sabırsız bir ses tonu kullanmaktadır. Bu durum ekip arkadaşları tarafından fark edilmiş, ancak kendisine henüz söylenmemiştir.
 
 Bu özellik, Johari penceresine göre komiser yardımcısının hangi alanında yer alır?
@@ -397,7 +473,7 @@ E) Ortak alan
 Kişinin **kendisinin bilmediği** ancak **başkalarının bildiği** özellikler **kör alanda** yer alır (B). Açık alanda hem kişi hem başkaları bilir; gizli alanda yalnızca kişi bilir; bilinmeyen alanda hiç kimse bilmez. "Ortak alan" Johari penceresinin bir alanı değildir. Ekip arkadaşlarının geri bildirim vermesi kör alanı küçültür ve açık alanı genişletir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Engelli bireyle iletişim
+:::ornek Örnek 10 — Engelli bireyle iletişim
 İşitme engelli bir vatandaş, cüzdanının çalındığını bildirmek için karakola gelmiştir.
 
 Görevlinin aşağıdaki davranışlarından hangisi **en uygundur**?
@@ -416,6 +492,8 @@ E) Ağzını kapatarak hızlı konuşmak
 - Kavramları **zıt çiftler** hâlinde çalışın: empati–sempati, ben dili–sen dili, açık uçlu–yönlendirici soru, eustres–distres.
 - Senaryo sorularında seçenekleri "bu davranış gerilimi artırır mı azaltır mı?" ve "bu davranış hukuka ve insan onuruna uygun mu?" sorularıyla eleyin.
 - Bu konuyu "İnsan Hakları ve Kolluk Etiği" konusuyla bağlantılı çalışın: nezaket, saygı ve eşitlik ilkeleri iletişim sorularında da sık geçer.
+
+**Sınav ipucu:** Senaryo sorularında görevlinin davranışını "güveni artırır mı, iletişimi kapatır mı?" ölçütüyle değerlendirin; kolluk iletişiminde doğru seçenek çoğunlukla saygılı, açıklayıcı ve gerilimi azaltan davranıştır.
 
 :::dayanak Kaynak ve dayanak
 İletişim kuramları (Shannon–Weaver, Hall, Luft–Ingham), stres ve tükenmişlik yaklaşımları (Selye, Maslach, Yerkes–Dodson) alandaki genel kabul görmüş akademik bilgiler doğrultusunda özetlenmiştir. Mevzuat dayanakları: 5271 sayılı CMK m.202 (tercüman); 5395 sayılı Çocuk Koruma Kanunu; 5237 sayılı TCK m.217/A. Hall mesafeleri yaklaşık değerlerdir ve kültüre göre farklılık gösterebilir. Metin özgün olarak hazırlanmıştır.

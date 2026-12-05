@@ -24,6 +24,22 @@ Bu dönemde edebiyatın üstlendiği görevleri şöyle sıralayabiliriz:
 - Türk tarihini, halk kültürünü ve Anadolu'yu edebiyatın konusu yapmak,
 - Savaş ve işgal yıllarında toplumun direnç ve umudunu dile getirmek.
 
+:::ornek Örnek 1 — Yorum/çıkarım
+"Balkan Savaşları'nda kaybedilen topraklardan Anadolu'ya akan göçmen kafileleri, İstanbul aydınının o güne kadar pek tanımadığı bir gerçeği önüne koydu. Devleti ayakta tutacağı düşünülen 'bütün unsurları tek çatı altında toplama' fikri dağılırken yazarlar yüzlerini Anadolu'ya, köye, cepheye çevirdi; yazdıklarını da artık dar bir çevrenin değil, bütün halkın anlayacağı bir dille yazmak istediler."
+
+Bu metinden aşağıdaki yargıların hangisine ulaşılabilir?
+
+A) Millî Edebiyat, dönemin siyasi ve toplumsal sarsıntılarının edebiyata yansıması olarak biçimlenmiştir.
+B) Millî Edebiyat sanatçıları "sanat için sanat" anlayışını benimsemiştir.
+C) Dönemin yazarları konularını yalnızca İstanbul'un konak ve yalılarından seçmiştir.
+D) Osmanlıcılık düşüncesi bu dönemde güç kazanarak edebiyatı yönlendirmiştir.
+E) Dilde sadeleşme isteği, halkla iletişim kaygısından bağımsız bir estetik tercihtir.
+---
+Metin, Balkan Savaşları'ndaki kayıpların ve Osmanlıcılık düşüncesinin çöküşünün yazarları Anadolu'ya ve halka yönelttiğini anlatır; yani edebiyatın yönü **tarihî ve toplumsal koşullar** tarafından belirlenmiştir (A). B yanlıştır; dönemde "sanat toplum içindir" anlayışı güç kazanmıştır. C metinle çelişir; yazarlar İstanbul'dan Anadolu'ya yönelmiştir. D yanlıştır; metinde Osmanlıcılığın dağıldığı söylenir. E de yanlıştır; sade dil, bütün halkın anlaması isteğinden, yani iletişim kaygısından doğmuştur. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Arka plan sorularında 1908 (II. Meşrutiyet), Trablusgarp, Balkan Savaşları, I. Dünya Savaşı ve Millî Mücadele zincirini ve bu olayların "Osmanlıcılıktan Türkçülüğe" geçişi hızlandırdığını hatırlayın. "Sanat toplum içindir" ilkesi dönemin ana çizgisidir.
+
 ## 2. Genç Kalemler ve "Yeni Lisan" Hareketi
 
 ### Genç Kalemler dergisi
@@ -55,6 +71,20 @@ Bu ilkeler bir yönüyle **tasfiyeciliğe** (dili bütün yabancı unsurlardan a
 | Ali Canip Yöntem | Ömer Seyfettin ile birlikte dergiyi yönetti; şiir ve eleştiri yazıları |
 | Ziya Gökalp | Hareketin fikrî dayanağını oluşturdu; Türkçülük düşüncesini sistemleştirdi |
 
+:::ornek Örnek 2 — Olumsuz kök
+Aşağıdakilerden hangisi "Yeni Lisan" hareketinin savunduğu ilkelerden biri **değildir**?
+
+A) Türkçeye yerleşmiş yabancı kökenli kelimelerin yerine Öz Türkçe karşılıklar türetilmesi
+B) İstanbul Türkçesinin yazı dilinin esası alınması
+C) Arapça ve Farsça tamlamaların kullanılmaması
+D) Arapça ve Farsça çokluk eklerinin ve edatlarının bırakılması
+E) Şiirde hece ölçüsünün millî ölçü olarak benimsenmesi
+---
+Yeni Lisan hareketi İstanbul Türkçesini esas alır (B), Arapça–Farsça tamlamaları (C) ve bu dillerin çokluk ekleri ile edatlarını (D) dışarıda bırakmayı, şiirde hece ölçüsünü kullanmayı (E) savunur. Ancak hareket, halkın benimsediği yabancı kökenli kelimeleri **Türkçe saymış** ve onların yerine uydurma kelime aranmamasını istemiştir. Bu nedenle A'daki tutum, Yeni Lisan'ın karşı çıktığı **tasfiyecilik** (Öz Türkçecilik) anlayışına aittir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Başlangıç sorularında "1911 – Selanik – Genç Kalemler – Yeni Lisan – Ömer Seyfettin" beşlisini birlikte düşünün. "İlk kez sade dil fikri" sorusunun cevabı Yeni Lisan değildir; bu fikrin kökleri Tanzimat'a uzanır.
+
 ## 3. Millî Edebiyat'ın Genel Özellikleri
 
 Dönemin edebî anlayışını şu başlıklar altında toplayabiliriz:
@@ -71,7 +101,7 @@ Dönemin edebî anlayışını şu başlıklar altında toplayabiliriz:
 
 **Mekân:** Roman ve hikâyede mekân İstanbul'un dışına taşındı; Anadolu, ilk kez bu kadar geniş biçimde edebiyatın merkezine yerleşti.
 
-:::ornek Örnek 1 — Dönem özelliği
+:::ornek Örnek 3 — Dönem özelliği
 Aşağıdakilerden hangisi Millî Edebiyat döneminin özelliklerinden biri **değildir**?
 
 A) İstanbul Türkçesinin yazı dilinin esası kabul edilmesi
@@ -82,6 +112,8 @@ E) Ağır, tamlamalı bir dille yalnızca seçkin bir okur kitlesine seslenilmes
 ---
 A, B, C ve D seçenekleri "Yeni Lisan" ilkeleri ve dönemin konu anlayışıyla doğrudan örtüşür. Ağır, tamlamalı dil ve seçkin okur kitlesi ise Servetifünun ve Fecriati sanatçılarının özelliğidir; Millî Edebiyat tam da bu anlayışa tepki olarak doğmuştur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Dönem özelliği sorularında doğru şık genellikle "sade dil, hece ölçüsü, Anadolu ve millî konular, halk edebiyatından yararlanma, sanat toplum içindir" kümesinden gelir. "Ağır tamlamalar", "bireysel ve karamsar konular" ya da "sanat için sanat" Servetifünun–Fecriati özellikleridir.
 
 ## 4. Dönemin Fikir Akımları
 
@@ -110,7 +142,7 @@ Kurtuluşun Batı'nın bilim, teknik ve kurumlarını bütünüyle benimsemekte 
 | Türkçülük | Dil, tarih, kültür birliği | Ziya Gökalp, Yusuf Akçura; Türk Yurdu |
 | Batıcılık | Batı medeniyetinin bütünüyle alınması | Abdullah Cevdet; İçtihat |
 
-:::ornek Örnek 2 — Fikir akımları
+:::ornek Örnek 4 — Fikir akımları
 "Bu akıma göre devleti oluşturan Türk, Rum, Ermeni, Arap, Arnavut gibi bütün topluluklar aynı haklara sahip vatandaşlar olarak tek bir kimlik altında birleşmelidir."
 
 Parçada sözü edilen fikir akımı aşağıdakilerden hangisidir?
@@ -123,6 +155,8 @@ E) Mavi Anadoluculuk
 ---
 Farklı din ve milletlerden toplulukları **eşit vatandaşlık** temelinde tek kimlik altında toplama düşüncesi Osmanlıcılığın tanımıdır. Türkçülük yalnızca Türk unsurunu, İslamcılık yalnızca Müslüman toplulukları esas alır; Batıcılık bir birleştirme politikası değil, medeniyet tercihidir. Mavi Anadoluculuk ise çok sonraki Cumhuriyet döneminin hümanist bir yaklaşımıdır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Fikir akımlarını ana sloganlarıyla ayırın: Osmanlıcılık "bütün unsurların birliği", İslamcılık "ümmet birliği", Türkçülük "millî kimlik, dil ve kültür", Batıcılık "Batı'nın bilim ve kurumlarının benimsenmesi". Mehmet Akif İslamcılığın, Ziya Gökalp Türkçülüğün, Abdullah Cevdet Batıcılığın simge adlarıdır.
 
 ## 5. Millî Edebiyat Dönemi Şiiri
 
@@ -165,6 +199,32 @@ Felsefeci kimliğiyle de tanınır. Hece ölçüsüyle, **halk şiiri ve tekke �
 
 **Beş Hececiler** (Faruk Nafiz Çamlıbel, Enis Behiç Koryürek, Halit Fahri Ozansoy, Orhan Seyfi Orhon, Yusuf Ziya Ortaç) bu dönemde şiire başlamış, asıl ürünlerini ise Cumhuriyet'in ilk yıllarında vermiştir. Bu nedenle ayrıntılı olarak Cumhuriyet dönemi konusunda ele alınırlar; ancak hece ölçüsünü yaygınlaştırma çabaları Millî Edebiyat ilkelerinin doğal bir sonucudur.
 
+:::ornek Örnek 5 — Kavram eşleştirme
+Aşağıda Millî Edebiyat döneminin bazı şairleri (I–IV) ve eserleri (a–d) verilmiştir.
+
+I. Mehmet Emin Yurdakul
+
+II. Mehmet Akif Ersoy
+
+III. Ziya Gökalp
+
+IV. Rıza Tevfik Bölükbaşı
+
+a) Safahat — b) Serab-ı Ömrüm — c) Türkçe Şiirler — d) Kızıl Elma
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-a, II-c, III-d, IV-b
+B) I-c, II-a, III-d, IV-b
+C) I-c, II-a, III-b, IV-d
+D) I-d, II-a, III-c, IV-b
+E) I-c, II-b, III-d, IV-a
+---
+**Türkçe Şiirler** Mehmet Emin Yurdakul'un (I-c), yedi kitaptan oluşan **Safahat** Mehmet Akif'in (II-a), manzum masal ve destanları içeren **Kızıl Elma** Ziya Gökalp'in (III-d), halk ve tekke şiiri söyleyişini sürdüren şiirlerin toplandığı **Serab-ı Ömrüm** ise Rıza Tevfik'in (IV-b) eseridir. A Mehmet Emin ile Akif'i, C Gökalp ile Rıza Tevfik'i, D Mehmet Emin ile Gökalp'i, E ise Akif ile Rıza Tevfik'i yer değiştirir. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Şiir sorularında ölçü tuzağına dikkat edin: Mehmet Akif ve Yahya Kemal aruzu, Mehmet Emin Yurdakul, Ziya Gökalp ve Rıza Tevfik heceyi kullanmıştır. "Manzum hikâye" ifadesi Mehmet Akif'i, "Türk Şairi" unvanı Mehmet Emin'i gösterir.
+
 ## 6. Millî Edebiyat Dönemi Hikâyesi
 
 ### Ömer Seyfettin (1884–1920)
@@ -200,7 +260,7 @@ Anadolu'yu **gerçekçi** bir bakışla Türk hikâyeciliğine taşıyan yazard�
 - Mizahi fıkra ve yazılarıyla da tanınır ("Kirpi" takma adı; Kirpinin Dedikleri).
 - Cumhuriyet döneminde romanlar da yazmıştır (ör. Sürgün, Yezid'in Kızı). Anıları: Minelbab İlelmihrab.
 
-:::ornek Örnek 3 — Hikâye tipi
+:::ornek Örnek 6 — Hikâye tipi
 "Hikâyede, babasının en sevdiği atın kaşağısını kıran bir çocuğun suçu küçük kardeşinin üzerine atması ve bunun sonunda yaşanan acı olay anlatılır. Yazar, olayı merak unsurunu koruyarak işler ve hikâyeyi etkili bir sonla bitirir."
 
 Bu açıklamaya göre söz konusu hikâyenin yazarı ve hikâye tipi aşağıdakilerin hangisinde doğru verilmiştir?
@@ -213,6 +273,8 @@ E) Halide Edip Adıvar — Durum hikâyesi
 ---
 Anlatılan hikâye Ömer Seyfettin'in "Kaşağı"sıdır. Belirgin bir olay örgüsü, merak unsuru ve etkileyici bir son, **olay (Maupassant) hikâyesinin** özellikleridir. Sait Faik ve Memduh Şevket durum hikâyesinin temsilcileridir ve Cumhuriyet döneminde öne çıkarlar; Refik Halit gerçekçi Anadolu hikâyeleriyle, Halide Edip ise daha çok romanlarıyla tanınır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Ömer Seyfettin olay hikâyesinin, milliyetçi ve tarihî konuların, sade dilin; Refik Halit Karay ise Anadolu'yu gözlemci bir dille anlatan Memleket Hikâyeleri'nin yazarı olarak sorulur. Hikâye tipi sorularında "beklenmedik son, merak, serim–düğüm–çözüm" ipuçları olay hikâyesini gösterir.
 
 ## 7. Millî Edebiyat Dönemi Romanı
 
@@ -254,7 +316,7 @@ Fecriati topluluğunda başlayıp Millî Edebiyat anlayışına geçmiştir. Rom
 
 Mensur şiir kitapları: Erenlerin Bağından, Okun Ucundan. Anıları: **Zoraki Diplomat**, **Anamın Kitabı**, Gençlik ve Edebiyat Hatıraları, Politikada 45 Yıl, Vatan Yolunda.
 
-:::ornek Örnek 4 — Yazar-eser eşleştirme
+:::ornek Örnek 7 — Yazar-eser eşleştirme
 Aşağıdaki yazar-eser eşleştirmelerinden hangileri doğrudur?
 
 I. Reşat Nuri Güntekin — Yeşil Gece
@@ -274,6 +336,8 @@ Yeşil Gece Reşat Nuri'nin, Sinekli Bakkal Halide Edip'in, Gurbet Hikâyeleri R
 :::dikkat Sık yapılan hata
 Üç büyük romancının Millî Mücadele romanları sık karıştırılır. Şöyle ayırın: **Halide Edip → Ateşten Gömlek, Vurun Kahpeye**; **Yakup Kadri → Yaban, Ankara**; Cumhuriyet döneminde **Tarık Buğra → Küçük Ağa**, **Kemal Tahir → Esir Şehrin İnsanları** (işgal İstanbul'u). Ayrıca "Çalıkuşu" ile "Yaprak Dökümü" Reşat Nuri'nindir; Halide Edip'in "Handan"ı ile karıştırmayın.
 :::
+
+**Sınav ipucu:** Roman sorularında yazar–eser eşleştirmesi baskındır: Halide Edip Ateşten Gömlek ve Sinekli Bakkal, Reşat Nuri Çalıkuşu ve Yaprak Dökümü, Yakup Kadri Kiralık Konak, Sodom ve Gomore, Yaban. Millî Mücadele'yi anlatan romanlarda Ateşten Gömlek ve Yaban sık sorulur.
 
 ## 8. Dönemin Bağımsız Sanatçıları
 
@@ -301,7 +365,7 @@ Ahmet Mithat Efendi'nin izinden giden, halk için yazan bir romancıdır. **Real
 
 - Romanları: **Şıpsevdi**, **Mürebbiye**, **Gulyabani**, Kuyruklu Yıldız Altında Bir İzdivaç, Metres, Kesik Baş
 
-:::ornek Örnek 5 — Bağımsız sanatçı
+:::ornek Örnek 8 — Bağımsız sanatçı
 "Şiirlerinde İstanbul'u ve Osmanlı tarihini bir medeniyet bilinciyle işleyen, aruzu Türkçenin doğal söyleyişine kusursuzca uyduran, bir dizeyi yıllarca işlemekten çekinmeyen bu şair, dönemin hece ölçüsü ve halk şiiri yönelimine katılmamıştır."
 
 Bu parçada sözü edilen şair aşağıdakilerden hangisidir?
@@ -314,6 +378,8 @@ E) Faruk Nafiz Çamlıbel
 ---
 İstanbul ve tarih bilinci, aruzun ustaca kullanımı ve mükemmeliyetçilik Yahya Kemal'in ayırt edici özellikleridir. Ahmet Haşim de bağımsız bir şairdir; ancak onun şiirinde tarih ve İstanbul değil, musiki, telkin ve akşam-göl gibi sembolist imgeler öne çıkar. Mehmet Emin, Ziya Gökalp ve Faruk Nafiz hece ölçüsünü benimsemiştir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Bağımsız sanatçıları dönemin ilkelerinden ayrıldıkları noktayla hatırlayın: Yahya Kemal aruz ve "kökü mazide olan âti" anlayışı, Ahmet Haşim sembolizm ve saf şiir, Hüseyin Rahmi ise mizahi ve natüralist İstanbul romanıyla bağımsız kalmıştır.
 
 ## 9. Öğretici Metinler ve Diğer Türler
 
@@ -332,7 +398,7 @@ Millî Edebiyat döneminde sade dilin yaygınlaşması, düzyazı türlerinin de
 
 **Ruşen Eşref Ünaydın**'ın "Diyorlar ki"si, dönemin tanınmış sanatçılarıyla yapılmış söyleşilerden oluşur ve Türk edebiyatında **mülakat** türünün ilk örneklerinden sayılır. Yazar, Atatürk'le yaptığı görüşmeleriyle de tanınır.
 
-:::ornek Örnek 6 — Tür bilgisi
+:::ornek Örnek 9 — Tür bilgisi
 Aşağıdaki eserlerden hangisi türü bakımından ötekilerden **farklıdır**?
 
 A) Zeytindağı
@@ -344,7 +410,7 @@ E) Miskinler Tekkesi
 Zeytindağı ve Ateş ve Güneş Falih Rıfkı'nın, Mor Salkımlı Ev Halide Edip'in, Zoraki Diplomat Yakup Kadri'nin **anı** türündeki eserleridir. Miskinler Tekkesi ise Reşat Nuri Güntekin'in **romanıdır**. Yakup Kadri'nin "Nur Baba"sındaki tekke konusuyla karıştırılmaması gerekir. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 7 — Paragrafta dönem tespiti
+:::ornek Örnek 10 — Paragrafta dönem tespiti
 "Yazar artık İstanbul'un yalılarında geçen ince duygu oyunlarını bir yana bırakmış; kahramanını cephe gerisindeki yoksul bir kasabaya, harmanda çalışan köylülerin, yetim çocukların, savaşa oğullarını gönderen anaların arasına götürmüştür. Cümleleri kısa, kelimeleri herkesin evinde konuşulan kelimelerdir."
 
 Bu parçada sözü edilen eserin ait olduğu dönemle ilgili aşağıdakilerden hangisi **söylenemez**?
@@ -357,6 +423,8 @@ E) Önceki dönemin İstanbul merkezli anlatısından uzaklaşmıştır.
 ---
 Parça; mekânın İstanbul'dan Anadolu'ya kaydığını, savaşın toplumsal etkilerinin işlendiğini ve dilin sadeleştiğini anlatır. Bunlar Millî Edebiyat'ın özellikleridir ve A, B, C, E seçenekleriyle doğrulanır. "Sanat için sanat" ve bireysel hayal dünyası ise Servetifünun-Fecriati anlayışıdır; parçadaki eser tam tersine toplumsal bir yönelim göstermektedir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Öğretici türlerde dönemin sanatçılarını türle eşleştirin; deneme, makale, sohbet ve hatıra türlerinde sorular çoğunlukla bir paragraf verip türünü ya da yazarını buldurmaya dayanır. Paragrafta "kişisel görüş, kesin yargıdan kaçınma" deneme; "kanıtlama, bir düşünceyi savunma" makale işaretidir.
 
 ## 10. Özet Tablo: Millî Edebiyat Dönemi Sanatçı ve Eserleri
 
@@ -386,6 +454,8 @@ Parça; mekânın İstanbul'dan Anadolu'ya kaydığını, savaşın toplumsal et
 - **Bağımsızlar:** Yahya Kemal (tarih-İstanbul), Ahmet Haşim (sembolizm), Hüseyin Rahmi (mizah-natüralizm).
 :::
 
+**Sınav ipucu:** Özet tabloyu tür sütunlarına göre (şiir, hikâye, roman, öğretici) ayırarak çalışın; sınavda "aynı türde eser veren sanatçılar" ya da "farklı türde eser veren sanatçılar" soruları bu ayrımla kolayca çözülür.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -403,6 +473,8 @@ Parça; mekânın İstanbul'dan Anadolu'ya kaydığını, savaşın toplumsal et
 - Dönemi karıştırmamak için her sanatçıyı bir "çapa" ile hatırlayın: Ömer Seyfettin–Yeni Lisan; Halide Edip–cephe; Reşat Nuri–öğretmen/müfettiş; Yakup Kadri–toplumsal panorama.
 - "Bu dönemde yaşadı" ile "bu dönemin ilkelerini benimsedi" ayrımına dikkat edin: bağımsızlar soruları bu ayrıma dayanır.
 - Sanatçıların Cumhuriyet döneminde de eser verdiğini unutmayın; soru "hangi dönemin sanatçısıdır" diye sorarsa, ilk ve belirleyici kimliklerini esas alın.
+
+**Sınav ipucu:** Paragrafta dönem tespiti sorularında ölçü, dil, konu ve sanat anlayışı ipuçlarını tek tek işaretleyin; dört ipucundan en az üçü Millî Edebiyat'ı gösteriyorsa yanıtınız güvenlidir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Türk Dili ve Edebiyatı Dersi Öğretim Programı'nın Millî Edebiyat dönemiyle ilgili kazanımları ve ÖSYM AYT Türk Dili ve Edebiyatı kapsamı esas alınarak, Türk edebiyatı tarihi alanındaki genel kabul görmüş bilgiler doğrultusunda özgün olarak hazırlanmıştır. Örnek sorular ve örnek parçalar özgündür. Mehmet Emin Yurdakul'un "Cenge Giderken" şiirinden yalnızca tek dize alıntılanmıştır. Bazı eserlerin yayım tarihleri ve dönem sınırları kaynaklara göre küçük farklılıklar gösterebilir.

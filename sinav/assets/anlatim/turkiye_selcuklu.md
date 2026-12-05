@@ -17,11 +17,15 @@ Konuyu dört ana başlıkta öğrenmek işinizi kolaylaştırır:
 3. **Zirve ve çöküş:** Alaaddin Keykubat'tan Kösedağ'a
 4. **Kültür ve toplum:** Ticaret, Ahilik, tasavvuf, mimari ve II. Beylikler
 
+**Sınav ipucu:** Anadolu'nun Türkleşmesi sorularında "kapıların açılması" Malazgirt'e, "Türk yurdu olmasının kesinleşmesi" Miryokefalon'a bağlanır; iki ifadeyi karıştırmayın.
+
 ## 2. Malazgirt'e Giden Yol ve Anadolu'nun Fethi
 
 Selçukluların Anadolu ile ilgisi Malazgirt'ten çok önce başlamıştı. **Çağrı Bey**'in XI. yüzyılın ilk çeyreğinde Doğu Anadolu'ya yaptığı keşif akını, bölgenin Bizans tarafından iyi savunulmadığını ortaya koydu. Tuğrul Bey döneminde Türkmen akınları sürdü; **Pasinler Savaşı** (1048) Türklerle Bizans arasındaki ilk büyük savaş oldu. Alparslan'ın **Ani**'yi (1064) alması ise Doğu Anadolu'nun kapısını araladı.
 
 Bu akınların Selçuklu yönetimi açısından iki işlevi vardı: Hem devletin merkez bölgelerinde (İran ve Horasan) yerleşik halkla sorun yaşayan göçebe **Türkmenleri** batıya, uç bölgelere yönlendirmek; hem de Bizans'ı yıpratmak. **26 Ağustos 1071 Malazgirt Savaşı**'nda Alparslan'ın Bizans imparatoru Romen Diyojen'i yenmesiyle bu süreç kesin bir yön kazandı ve Türkmen boyları Anadolu'nun içlerine kadar yayılmaya başladı.
+
+**Sınav ipucu:** Malazgirt öncesi akınlar (Çağrı Bey'in keşif akını, Pasinler Savaşı) "Anadolu'nun fethine hazırlık" olarak sorulur; fethin asıl başlangıcı 1071'dir.
 
 ## 3. I. Beylikler Dönemi
 
@@ -58,6 +62,8 @@ E) Çaka Beyliği — İzmir
 Danişmentliler **Sivas, Tokat ve Niksar** çevresinde kurulmuştur. İzmir, denizcilik faaliyetleriyle bilinen Çaka Bey'in merkezidir. Bu tür sorularda beylikleri haritada düşünmek işinizi kolaylaştırır: Doğu Anadolu'da Saltuklular (Erzurum) ve Mengücekliler (Erzincan); Orta-Kuzey Anadolu'da Danişmentliler; Güneydoğu'da Artuklular; Ege kıyısında Çaka Bey. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Beylik – merkez eşleştirmesinde Danişmentli (Sivas-Tokat-Niksar), Saltuklu (Erzurum), Mengücekli (Erzincan-Divriği), Artuklu (Hasankeyf-Mardin), Çaka (İzmir) sıralamasını harita üzerinde çalışın.
+
 ## 4. Türkiye Selçuklu Devleti'nin Kuruluşu
 
 ### Kutalmışoğlu Süleyman Şah (1075–1086)
@@ -75,6 +81,22 @@ Süleyman Şah'ın oğlu **I. Kılıç Arslan**, Melikşah'ın ölümünden sonr
 - İznik'in kaybedilmesi üzerine başkent **Konya**'ya taşındı. Bu, devletin Batı Anadolu'dan İç Anadolu'ya çekilmesi anlamına geliyordu.
 - Haçlılar geçtikten sonra Kılıç Arslan, Danişmentlilerle birlikte Anadolu'dan geçmek isteyen yeni Haçlı ordularını ağır yenilgilere uğrattı.
 - Doğuya, Musul'a yönelen Kılıç Arslan, Büyük Selçuklu kuvvetleriyle yaptığı mücadele sırasında **Habur Çayı**'nda boğularak öldü (1107).
+
+:::ornek Örnek 2 — Neden-sonuç zinciri
+I. Haçlı Seferi sırasında İznik'in Haçlılar tarafından alınması üzerine Türkiye Selçuklu Devleti'nin merkezi Konya'ya taşınmıştır.
+
+Bu gelişmenin doğrudan sonucu aşağıdakilerden hangisidir?
+
+A) Devletin ağırlık merkezinin Batı Anadolu'dan İç Anadolu'ya kayması
+B) Bizans'ın Anadolu'yu geri alma umudunu tamamen yitirmesi
+C) Moğollarla doğrudan komşu olunması
+D) Anadolu'da Türk siyasi birliğinin kesin olarak sağlanması
+E) Türkiye Selçuklularının ilk kez denize açılması
+---
+İznik'in kaybı ve başkentin Konya'ya taşınması, devletin Bizans sınırındaki Batı Anadolu'dan **İç Anadolu'ya çekilmesi** anlamına gelir. B, Miryokefalon'un (1176) sonucudur. C, Yassıçemen'in (1230) sonucudur. D yanlıştır; bu dönemde Danişmentliler gibi rakip beylikler varlığını sürdürmektedir. E ise Antalya ve Sinop'un alınmasıyla (XIII. yüzyıl başı) ilgilidir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kuruluş sorularında ilk başkentin İznik, Haçlılar sonrası başkentin Konya olduğunu unutmayın; "başkentin Bizans'a yakınlığı" yorum sorularında sık kullanılır.
 
 ## 5. Haçlı Seferleri (1096–1270'ler)
 
@@ -121,7 +143,7 @@ Seferlerin fitilini ateşleyen olay, **Papa II. Urbanus**'un 1095'te **Clermont*
 "Haçlı Seferleri sonucunda Avrupa'da **feodal beyler güçlendi**" yargısı yanlıştır; tam tersine feodalite zayıflamış, merkezî krallıklar güçlenmiştir. Ayrıca **Kudüs'ü Haçlılardan geri alan** Türkiye Selçukluları değil, **Selahaddin Eyyubi**'dir (Hıttin, 1187). Selahaddin'in kurduğu **Eyyubi Devleti'nin Kürt kökenli** olduğunu, **Urfa'yı geri alan İmadeddin Zengi**'nin ise Türk atabeyi olduğunu unutmayın.
 :::
 
-:::ornek Örnek 2 — Yorum
+:::ornek Örnek 3 — Yorum
 IV. Haçlı Seferi'ne katılanlar, Venedik'in yönlendirmesiyle Kudüs yerine Hristiyan bir şehir olan İstanbul'a yönelmiş ve şehri yağmalamıştır.
 
 Bu durum aşağıdakilerden hangisini **gösterir?**
@@ -134,6 +156,8 @@ E) Türkiye Selçuklularının Haçlılarla ittifak kurduğunu
 ---
 Hristiyan bir şehrin Hristiyan ordusu tarafından yağmalanması, seferlerin ilan edilen dinî amacından uzaklaştığını ve **ganimet, ticaret ve siyasi çıkarların** belirleyici hâle geldiğini açıkça gösterir. A bunun tam tersidir. C yanlıştır; saldırıya uğrayan Bizans'tır. D yanlıştır; bu olay Papa'nın ve Kilise'nin itibarını sarsmıştır. E'nin metinde dayanağı yoktur. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Haçlı Seferleri sorularında IV. Haçlı Seferi'nin İstanbul'u yağmalaması "dinî amaçtan sapma" yorumunun en güçlü kanıtıdır.
 
 ## 6. Yükseliş Dönemi
 
@@ -172,7 +196,7 @@ Türkiye Selçuklu Devleti **en parlak dönemini** I. Alaaddin Keykubat zamanın
 
 Alaaddin Keykubat, Moğol tehlikesini sezerek şehirlerin surlarını güçlendirmiş ve diplomatik yollarla bu tehlikeyi ertelemeye çalışmıştır.
 
-:::ornek Örnek 3 — Neden-sonuç
+:::ornek Örnek 4 — Neden-sonuç
 1230 Yassıçemen Savaşı'nda Türkiye Selçukluları Harzemşahları yenmiştir.
 
 Bu savaşın Türkiye Selçukluları açısından **uzun vadeli olumsuz** sonucu aşağıdakilerden hangisidir?
@@ -185,6 +209,34 @@ E) Danişmentlilerin bağımsızlığını ilan etmesi
 ---
 Harzemşahlar, Moğollar ile Türkiye Selçukluları arasında bir **tampon** konumundaydı. Yassıçemen'de Harzemşahların yenilmesi kısa vadede bir zafer olsa da Moğolların Anadolu'ya ulaşmasını kolaylaştırmış ve 1243 Kösedağ yenilgisine giden süreci başlatmıştır. A (1096), D (1097 sonrası) ve E kronolojik olarak tutarsızdır; B ise Miryokefalon'dan (1176) sonra imkânsızdır. **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 5 — Kavram eşleştirme
+Aşağıda Türkiye Selçuklu hükümdarları ile dönemlerinde yaşanan gelişmeler verilmiştir.
+
+I. II. Kılıç Arslan
+
+II. I. Gıyaseddin Keyhüsrev
+
+III. I. Alaaddin Keykubat
+
+a. Antalya'nın alınması
+
+b. Miryokefalon Savaşı
+
+c. Sudak Seferi
+
+Hükümdarlarla gelişmelerin doğru eşleştirmesi hangisidir?
+
+A) I-a, II-b, III-c
+B) I-c, II-a, III-b
+C) I-b, II-c, III-a
+D) I-a, II-c, III-b
+E) I-b, II-a, III-c
+---
+Miryokefalon Savaşı (1176) **II. Kılıç Arslan** dönemindedir (I-b). Antalya 1207'de **I. Gıyaseddin Keyhüsrev** tarafından alınmıştır (II-a). İlk deniz aşırı sefer olan Sudak Seferi ise **I. Alaaddin Keykubat** dönemine aittir (III-c). C seçeneğinde Sudak ile Antalya yer değiştirmiştir; A, B ve D'de Miryokefalon başka hükümdarlara bağlanmıştır. Kronolojiyi hatırlamak da yardımcıdır: Miryokefalon XII. yüzyılın sonlarında, liman fetihleri ve Sudak XIII. yüzyılın başlarındadır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Yükseliş dönemi sorularında Antalya ve Sinop "limanlara açılma", Alanya ve Sudak ise "deniz gücü ve deniz aşırı sefer" başlıklarıyla eşleşir.
 
 ## 7. Çöküş: Babai İsyanı, Kösedağ ve Moğol Egemenliği
 
@@ -209,6 +261,8 @@ Bu tepkinin en bilinen örneği **Karamanoğlu Mehmet Bey**'dir. Mehmet Bey 1277
 
 Türkiye Selçuklu Devleti, son sultan **II. Mesut**'un ölümüyle **1308**'de tamamen sona erdi.
 
+**Sınav ipucu:** Kösedağ sorularında sonuç olarak "Anadolu'da Moğol egemenliği" ve "yeni beyliklerin kurulması" beklenir; Babai İsyanı ise yenilgiyi hazırlayan iç neden olarak sorulur.
+
 ## 8. II. Beylikler Dönemi
 
 Kösedağ'dan sonra merkezî otoritenin zayıflamasıyla Anadolu'da çok sayıda beylik ortaya çıktı. Bu beylikler, uç bölgelerde Bizans'a karşı **gaza** faaliyetlerini sürdürdü ve Türkçenin yazı dili olarak gelişmesinde önemli rol oynadı.
@@ -232,7 +286,7 @@ Kösedağ'dan sonra merkezî otoritenin zayıflamasıyla Anadolu'da çok sayıda
 
 Selçuklu sarayında **Farsça** resmî ve edebî dil, **Arapça** ise bilim dili olarak kullanılmıştı; **Türkçe** halkın diliydi. II. Beylikler Dönemi'nde ise beylerin önemli bir kısmı Arapça ve Farsça bilmediğinden ve halka yakın bir yönetim anlayışı benimsediğinden **Türkçe eserler** desteklendi. Germiyanoğulları, Aydınoğulları ve Karamanoğulları gibi beyliklerin himayesinde tıp, din, tarih ve edebiyat alanında Türkçe eserler yazıldı ya da Türkçeye çevrildi. Bu durum, Anadolu Türkçesinin bir yazı dili olarak gelişmesinin temelini oluşturdu.
 
-:::ornek Örnek 4 — Öncüllü soru
+:::ornek Örnek 6 — Öncüllü soru
 Kösedağ Savaşı'ndan (1243) sonra Anadolu'da aşağıdaki gelişmelerden hangileri yaşanmıştır?
 
 I. Türkiye Selçuklularının Moğol egemenliğine girmesi
@@ -247,6 +301,8 @@ E) I, II ve III
 ---
 Kösedağ'dan sonra Selçuklular İlhanlı egemenliğine girmiş (I) ve siyasi birliğin bozulmasıyla uç bölgelerde yeni beylikler kurulmuştur (II). I. Haçlı Seferi ise 1096'da başlamıştır; Kösedağ'dan yaklaşık bir buçuk yüzyıl öncedir (III yanlış). Kronoloji sorularında "sonra" kelimesi verildiğinde her öncülün tarihini kontrol edin. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** II. Beylikler Dönemi sorularında Karamanoğlu Mehmet Bey'in Türkçe fermanı ve beylik saraylarında Türkçe eserlerin desteklenmesi "Türkçenin yazı dili olması" yorumuyla eşleşir.
 
 ## 9. Selçuklu Türkiyesi'nde Devlet, Ekonomi ve Toplum
 
@@ -281,7 +337,7 @@ Ahilik, Osmanlı döneminde **lonca** ve **gedik** sistemine dönüşmüştür.
 
 **Bacıyan-ı Rum**, Ahi Evran'ın eşi olduğu kabul edilen **Fatma Bacı** önderliğinde Anadolu'daki kadınların örgütlendiği teşkilattır. Kadınların dokumacılık gibi üretim faaliyetlerine ve sosyal hayata katılımını sağlamıştır.
 
-:::ornek Örnek 5 — Amaç sorusu
+:::ornek Örnek 7 — Amaç sorusu
 Türkiye Selçuklularında kervanların yol güzergâhında uğradığı zararların devlet hazinesinden karşılanması ve yabancı tüccarlara gümrük indirimleri yapılması aşağıdakilerden hangisini amaçlamaktadır?
 
 A) Gayrimüslimlerden alınan vergileri artırmayı
@@ -292,6 +348,22 @@ E) Tarımsal üretimi azaltmayı
 ---
 Zararın devletçe karşılanması ve gümrük kolaylıkları, tüccarlar için riskleri ve maliyetleri düşürür. Böylece ticaret yollarının Anadolu'dan geçmesi ve transit ticaretten elde edilen gelirin artması amaçlanmıştır. Diğer seçeneklerin bu uygulamalarla ilgisi yoktur; özellikle C, Ahiliğin ticaret ve üretimi destekleyen bir kurum olduğunu göz ardı eder. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 8 — Vaka / senaryo
+XIII. yüzyılda Konya'da yaşayan genç bir dokumacı, önce bir ustanın yanında çırak olarak çalışmış, yıllar sonra kalfalığa yükselmiş, sonunda düzenlenen bir törenle kuşak kuşanarak kendi dükkânını açma hakkı kazanmıştır. Ürettiği kumaşın kalitesi ve satış fiyatı da bağlı olduğu teşkilat tarafından denetlenmektedir.
+
+Bu senaryoda anlatılan yapılanma aşağıdakilerden hangisidir?
+
+A) İkta sistemi
+B) Atabeylik
+C) Devlet sigortası
+D) Ahilik teşkilatı
+E) Büyük Divan
+---
+Çırak – kalfa – usta hiyerarşisi, şed kuşanma töreni, kalite ve fiyat denetimi **Ahilik** teşkilatının temel özellikleridir. İkta (A) toprak ve askerlik düzenidir. Atabeylik (B) şehzadelerin yetiştirilmesiyle ilgilidir. Devlet sigortası (C) kervanların zararlarının karşılanmasıdır. Büyük Divan (E) devlet işlerinin görüşüldüğü yönetim organıdır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Ticaret politikası sorularında kervansaray, devlet sigortası ve gümrük kolaylığının ortak amacı "transit ticareti Anadolu'dan geçirmek"tir; "ihracatı yasaklamak" gibi seçenekler çeldiricidir.
 
 ## 10. Kültür, Tasavvuf ve Sanat
 
@@ -332,7 +404,7 @@ Selçuklu mimarisi, özellikle **taş işçiliği** ve **anıtsal taç kapılar�
 
 Selçuklu sanatında **çift başlı kartal**, aslan, ejder ve hayat ağacı gibi figürler sıkça kullanıldı. Bunlar İslamiyet öncesi Türk sanatındaki **hayvan üslubunun** devamı olarak yorumlanır. Çinicilik, halı ve kilim dokumacılığı da bu dönemde gelişmiştir.
 
-:::ornek Örnek 6 — Eşleştirme
+:::ornek Örnek 9 — Eşleştirme
 Aşağıdaki eser – yazar eşleştirmelerinden hangisi **doğrudur?**
 
 A) Makalat — Yunus Emre
@@ -343,6 +415,8 @@ E) Fütüvvetname — Nasreddin Hoca
 ---
 **Mesnevi** Mevlana'nın eseridir. Makalat Hacı Bektaş-ı Veli'nin, Risaletü'n-Nushiyye Yunus Emre'nin eseridir; A ve C'de yazarlar yer değiştirmiştir. Divan-ı Hikmet Karahanlı dönemi mutasavvıfı Ahmet Yesevi'ye aittir. Fütüvvetnameler ise Ahilik teşkilatının kurallarını anlatan eserlerin genel adıdır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Mutasavvıf – eser sorularında Mesnevi (Mevlana), Makalat (Hacı Bektaş-ı Veli) ve Risaletü'n-Nushiyye (Yunus Emre) eşleşmeleri en çok sorulanlardır.
 
 ## 11. Özet Tablo
 
@@ -372,6 +446,8 @@ E) Fütüvvetname — Nasreddin Hoca
 Denizler sırası: **Antalya** (Keyhüsrev) → **Sinop** (Keykavus) → **Alanya + Sudak** (Keykubat). "Ant-Sin-Al" diye hatırlayın.
 :::
 
+**Sınav ipucu:** Özet tablodaki savaş – hükümdar – sonuç üçlüsü kronoloji sorularının temelidir; her savaşı bir sonuç kelimesiyle (açılma, kesinleşme, tampon, Moğol) eşleştirin.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -382,7 +458,7 @@ Denizler sırası: **Antalya** (Keyhüsrev) → **Sinop** (Keykavus) → **Alany
 4. **Ekonomi politikası yorumu:** Kervansaray, sigorta, gümrük indirimi, liman fetihleri. Ortak amaç her zaman **ticaretin canlandırılması** ve **güven**dir.
 5. **Kültür soruları:** Mutasavvıf-eser-şehir eşleştirmeleri; Türkçenin durumu (Selçuklu'da Farsça, beyliklerde Türkçe).
 
-:::ornek Örnek 7 — Paragraf yorumu
+:::ornek Örnek 10 — Paragraf yorumu
 Türkiye Selçuklularında resmî yazışmalarda Farsça, bilimsel eserlerde Arapça kullanılırken II. Beylikler Dönemi'nde Germiyanoğulları, Aydınoğulları ve Karamanoğulları gibi beyliklerin desteğiyle pek çok Türkçe eser yazılmıştır.
 
 Bu bilgiye dayanarak aşağıdakilerden hangisine ulaşılabilir?
@@ -401,6 +477,8 @@ Metin, beyliklerin Türkçe eserleri desteklediğini açıkça belirtmektedir; b
 - Boş bir Türkiye haritası üzerine I. ve II. dönem beyliklerini merkezleriyle birlikte işaretleyin; harita üzerinde çalışmak eşleştirme sorularındaki hatayı büyük ölçüde azaltır.
 - Türkiye Selçuklu sultanlarını **Süleyman Şah → I. Kılıç Arslan → I. Mesut → II. Kılıç Arslan → I. Gıyaseddin Keyhüsrev → I. İzzeddin Keykavus → I. Alaaddin Keykubat → II. Gıyaseddin Keyhüsrev** sırasıyla bir zaman şeridine yerleştirin ve her birine bir olay bağlayın.
 - Bu konudaki ikta, Ahilik, beylikler ve uç kültürü bilgileri, bir sonraki konu olan **Osmanlı Devleti'nin kuruluşu** için doğrudan ön bilgidir.
+
+**Sınav ipucu:** Paragraf yorumunda metinde açıkça desteklenmeyen "hiç", "tamamen", "yalnızca" gibi kesin ifadeler içeren seçenekleri eleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Tarih Dersi Öğretim Programı'nın Selçuklu Türkiyesi, Haçlı Seferleri ve Anadolu beylikleriyle ilgili kazanımları ile KPSS Genel Kültür–Tarih kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Anadolu'daki ilk Türk beyliğinin hangisi olduğu, bazı seferlerin ve fetihlerin tarihleri ile beyliklerin Osmanlı'ya katılış yılları kaynaklara göre farklılık gösterebilir; sınavlarda yaygın kabul gören bilgiler esas alınmıştır.

@@ -40,6 +40,34 @@ Akımların "iflası" sorularında olayla akımı doğru eşleştirin:
 Bu iflaslar sonucunda en güçlü akım **Türkçülük** olmuş, Cumhuriyet'in millî devlet anlayışına zemin hazırlamıştır.
 :::
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıda XX. yüzyıl başındaki fikir akımları ile bu akımların temel düşünceleri verilmiştir.
+
+I. Osmanlıcılık
+
+II. Türkçülük
+
+III. Adem-i merkeziyet
+
+a. Yerinden yönetim ve bireysel girişim
+
+b. Din ve dil ayrımı gözetmeden bütün tebaayı ortak kimlikte birleştirme
+
+c. Türk kimliğini esas alma, dilde sadeleşme
+
+Akımlarla düşüncelerin doğru eşleştirmesi hangisidir?
+
+A) I-b, II-c, III-a
+B) I-a, II-c, III-b
+C) I-c, II-b, III-a
+D) I-b, II-a, III-c
+E) I-c, II-a, III-b
+---
+Osmanlıcılık, din ve dil farkı gözetmeden bütün tebaayı "Osmanlı" kimliğinde birleştirmeyi amaçlar (I-b). Türkçülük, Türk kimliğini esas alır ve dilde sadeleşmeyi savunur (II-c). Prens Sabahattin'in savunduğu adem-i merkeziyet ise yerinden yönetim ve teşebbüs-i şahsiyi (bireysel girişim) öne çıkarır (III-a). B ve E'de Osmanlıcılık yerinden yönetimle ya da Türkçülükle karıştırılmış, C ve D'de Türkçülük diğer akımların düşünceleriyle eşleştirilmiştir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Fikir akımı sorularında "iflas" ifadesi geçiyorsa olayı akımla eşleştirin: Balkan Savaşları Osmanlıcılığın, Arap isyanı İslamcılığın iflasını gösterir.
+
 ## 2. II. Meşrutiyet'in İlanı (1908)
 
 ### İttihat ve Terakki Cemiyeti
@@ -67,6 +95,8 @@ Dış politikada ise devletin geçiş dönemindeki karışıklığından yararla
 :::bilgi Biliyor muydunuz?
 II. Meşrutiyet, toplumda büyük bir coşkuyla karşılandı ve "hürriyet" kelimesi dönemin simgesi hâline geldi. Ancak meşrutiyetin ilanı, beklenenin aksine toprak kayıplarını durduramadı. Bu durum, yalnızca yönetim biçimini değiştirmenin devleti kurtarmaya yetmeyeceğini gösteren önemli bir tarihî derstir.
 :::
+
+**Sınav ipucu:** II. Meşrutiyet sorularında ilanı hızlandıran dış gelişmeler (Reval Görüşmesi gibi) ile iç gelişmeler (Makedonya'daki ordu ve İttihat ve Terakki baskısı) ayrı ayrı sorulabilir; kanunun yeniden yürürlüğe girdiğini, yeni bir anayasa yapılmadığını unutmayın.
 
 ## 3. 31 Mart Olayı ve 1909 Değişiklikleri
 
@@ -101,7 +131,7 @@ Ayaklanma, Selanik'ten gelen **Hareket Ordusu** tarafından bastırıldı. Ordun
 - **Babıali Baskını (23 Ocak 1913):** Balkan Savaşı sırasında Edirne'nin barış görüşmeleriyle teslim edileceği endişesiyle İttihatçılar hükümet binasını bastı ve Kâmil Paşa hükümetini istifa ettirdi. Bu olayla İttihat ve Terakki **iktidarı tek başına ele geçirdi.**
 - 1913'te Sadrazam Mahmut Şevket Paşa'nın öldürülmesinin ardından muhalefet tasfiye edildi ve fiilen tek parti yönetimi kuruldu. Bu dönemde **Enver, Talat ve Cemal paşalar** yönetimde belirleyici oldu.
 
-:::ornek Örnek 1 — Kavram yorumlama
+:::ornek Örnek 2 — Kavram yorumlama
 1909'da Kanun-i Esasi'de yapılan değişikliklerle hükümetin meclise karşı sorumlu tutulması, padişahın sürgün yetkisinin kaldırılması ve meclisi kapatma yetkisinin sınırlandırılması sağlanmıştır.
 
 Bu düzenlemelerle aşağıdakilerden hangisinin amaçlandığı söylenebilir?
@@ -114,6 +144,8 @@ E) Cumhuriyet yönetiminin kurulması
 ---
 Üç düzenlemenin ortak noktası, padişahın yetkilerini daraltmak ve seçilmiş meclisi güçlendirmektir; bu da C seçeneğini doğrular. Saltanat 1922'de, laik hukuk düzenine geçiş ve Cumhuriyet ise Cumhuriyet döneminde gerçekleşmiştir (A, D, E). Değişikliklerin halifelikle ilgisi yoktur (B). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** 1909 değişikliklerinin ortak yönü padişahın yetkilerinin daraltılması ve meclisin güçlendirilmesidir; "saltanatın kaldırılması" ya da "cumhuriyetin ilanı" seçenekleri çeldiricidir.
 
 ## 4. Trablusgarp Savaşı (1911–1912)
 
@@ -137,7 +169,7 @@ Balkan Savaşı'nın patlak vermesi üzerine Osmanlı, İtalya ile hızla barı�
 - Bölgedeki Müslüman halk **dinî yönden Osmanlı halifesine bağlı** kalacaktı. Halifelik bu antlaşmada diplomatik bir araç olarak kullanılmıştır.
 - **Onikiadalar**, İtalyan askerlerinin Trablusgarp'tan çekilmesine kadar **geçici olarak** İtalya'ya bırakıldı. Ancak Balkan Savaşları ve ardından I. Dünya Savaşı nedeniyle adalar geri alınamadı; 1923'te **Lozan Antlaşması** ile İtalya'ya kesin olarak bırakıldı.
 
-:::ornek Örnek 2 — Neden-sonuç
+:::ornek Örnek 3 — Neden-sonuç
 Trablusgarp Savaşı sırasında Osmanlı Devleti bölgeye düzenli ordu gönderememiş, bazı subaylar gönüllü olarak bölgeye giderek yerli halkı örgütlemiştir.
 
 Bu durumun ortaya çıkmasında aşağıdakilerden hangisi **doğrudan** etkili olmuştur?
@@ -150,6 +182,8 @@ E) Fransa'nın Tunus'tan çekilmesi
 ---
 Osmanlı'nın Trablusgarp'a ulaşabileceği iki yol vardı: Mısır üzerinden kara yolu (İngiliz denetiminde) ve Akdeniz üzerinden deniz yolu (İtalyan donanmasının üstünlüğü nedeniyle kapalı). Bu yüzden B doğrudur. Bölge halkı Osmanlı'ya bağlı kalmıştır (A yanlış). Kafkasya'daki savaş I. Dünya Savaşı'na aittir (D). C ve E'nin bu savaşla ilgisi yoktur. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Trablusgarp sorularında kara yolunun İngiliz denetimindeki Mısır'dan geçmesi ve donanmanın yetersizliği, düzenli ordu gönderilememesinin temel nedenidir; Uşi Antlaşması Kuzey Afrika'daki son toprağın kaybıdır.
 
 ## 5. Balkan Savaşları (1912–1913)
 
@@ -188,7 +222,7 @@ Sırbistan ile de 1914'te bir antlaşma imzalanarak ilişkiler düzenlenmiştir.
 - Balkanlardaki sorunlar çözülmedi; bölge Avrupa'nın "barut fıçısı" olarak kaldı ve I. Dünya Savaşı'nın kıvılcımı burada çaktı.
 - Ege adaları sorunu ortaya çıktı; bu sorun Cumhuriyet döneminde de Türk-Yunan ilişkilerini etkiledi.
 
-:::ornek Örnek 3 — Ayırt etme
+:::ornek Örnek 4 — Ayırt etme
 Aşağıdakilerden hangisi Balkan Savaşları'nın sonuçları arasında **yer almaz**?
 
 A) Rumeli'den Anadolu'ya büyük göçlerin yaşanması
@@ -199,6 +233,20 @@ E) Ege adaları sorununun ortaya çıkması
 ---
 Kuzey Afrika'daki son toprak (Trablusgarp ve Bingazi), Balkan Savaşları ile değil, **Trablusgarp Savaşı** sonunda imzalanan **Uşi Antlaşması** ile kaybedilmiştir. Bu iki savaş birbirine çok yakın tarihlerde olduğu ve Balkan Savaşı Uşi'nin imzalanmasını hızlandırdığı için sıkça karıştırılır. Diğer seçeneklerin hepsi Balkan Savaşları'nın doğrudan sonuçlarıdır. **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 5 — Tablo yorumu
+Balkan Savaşları sonrasında imzalanan antlaşmalara ilişkin tablodan hareketle aşağıdaki yargılardan hangisine **ulaşılamaz?**
+
+A) Edirne, Londra Antlaşması ile kaybedilmiş, İstanbul Antlaşması ile yeniden Osmanlı'da kalmıştır.
+B) Osmanlı Devleti, Bükreş Antlaşması'nın tarafı değildir.
+C) Ege adaları sorunu Atina Antlaşması ile çözüme kavuşturulamamıştır.
+D) Osmanlı Devleti, Balkan Savaşları'ndan sonra Rumeli'deki bütün topraklarını kaybetmiştir.
+E) Osmanlı, bazı antlaşmalarla Balkan devletlerindeki Türklerin haklarını güvenceye almaya çalışmıştır.
+---
+Tabloya göre İstanbul Antlaşması ile Edirne, Kırklareli ve Dimetoka Osmanlı'da kalmış, Meriç sınırı esas alınmıştır; dolayısıyla Rumeli'deki bütün toprakların kaybedildiği yargısı tabloyla **çelişir.** A, Londra ve İstanbul antlaşmalarının birlikte okunmasıyla; B, Bükreş satırındaki "Osmanlı taraf değil" bilgisiyle; C, Atina satırıyla; E ise İstanbul ve Atina antlaşmalarındaki haklar hükmüyle doğrudan desteklenir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Balkan Savaşları sorularında I. ve II. Balkan Savaşı'nın sonuçlarını ayırın: Edirne'nin kaybı birincide, geri alınması ikincide gerçekleşmiştir.
 
 ## 6. I. Dünya Savaşı: Nedenler ve Bloklar
 
@@ -229,6 +277,28 @@ I. Dünya Savaşı (1914–1918), tek bir olayın değil, uzun süredir biriken 
 I. Dünya Savaşı'nın nedenleri sorulurken **Sovyetler Birliği** veya **komünizmin yayılması** gibi seçenekler çeldiricidir. Rusya'da Bolşevik İhtilali savaşın içinde (1917) gerçekleşmiş, Sovyetler Birliği ise savaştan sonra (1922) kurulmuştur. Benzer biçimde **Milletler Cemiyeti** ve **manda sistemi** savaşın nedeni değil, **sonucudur**.
 :::
 
+:::ornek Örnek 6 — Öncüllü soru
+I. Dünya Savaşı'nın **genel nedenleri** arasında aşağıdakilerden hangileri gösterilebilir?
+
+I. Sanayileşmiş devletler arasındaki ham madde ve pazar rekabeti
+
+II. Fransa'nın Alsas-Loren'i geri alma isteği
+
+III. Milletler Cemiyeti'nin kurulması
+
+IV. Avrupa'da bloklaşma ve silahlanma yarışı
+
+A) I ve III
+B) II ve III
+C) III ve IV
+D) I, II ve III
+E) I, II ve IV
+---
+Ham madde ve pazar rekabeti (I), Alsas-Loren sorunu (II) ile bloklaşma ve silahlanma yarışı (IV) savaşın genel nedenleridir. Milletler Cemiyeti (III) ise savaşın **sonucunda** kurulmuştur; nedenler arasında gösterilemez. III'ü içeren A, B, C ve D seçenekleri bu nedenle elenir. Neden-sonuç sorularında her öncülün savaştan önce mi sonra mı ortaya çıktığını kontrol etmek en güvenli yoldur. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Savaşın nedenleri sorularında "kıvılcım" neden (Saraybosna suikastı) ile genel nedenleri ayırın; Milletler Cemiyeti ve manda sistemi nedeni değil sonucudur.
+
 ## 7. Osmanlı Devleti'nin Savaşa Girişi
 
 ### Osmanlı neden savaşa girdi?
@@ -248,6 +318,8 @@ I. Dünya Savaşı'nın nedenleri sorulurken **Sovyetler Birliği** veya **komü
 4. **Ekim 1914**'te Yavuz ve Midilli'nin de içinde bulunduğu Osmanlı donanması Karadeniz'de **Rus limanlarını bombaladı.** Bu olayla Osmanlı **fiilen savaşa girmiş** oldu.
 
 Savaşa giriş kararının alınmasında yönetimdeki İttihatçı liderlerin, özellikle de Harbiye Nazırı **Enver Paşa**'nın belirleyici rolü olmuştur.
+
+**Sınav ipucu:** Osmanlı'nın savaşa giriş nedenleri sorularında "kaybedilen toprakları geri alma", "yalnızlıktan kurtulma" ve "kapitülasyonlardan kurtulma" beklentileri öne çıkar; Goben ve Breslav olayı fiilî girişin göstergesidir.
 
 ## 8. Osmanlı Cepheleri
 
@@ -317,7 +389,7 @@ Kanal harekâtlarının başarısızlığından sonra İngilizler taarruza geçt
 
 Osmanlı, müttefiklerine destek olmak amacıyla **Galiçya** (Avusturya-Macaristan'a destek, Ruslara karşı), **Romanya** ve **Makedonya** cephelerine asker gönderdi. Bu durum, kendi topraklarında zor durumda olan Osmanlı'nın gücünü daha da dağıttı.
 
-:::ornek Örnek 4 — Cephe-amaç eşleştirme
+:::ornek Örnek 7 — Cephe-amaç eşleştirme
 I. Dünya Savaşı'nda Osmanlı Devleti'nin açtığı cephelerle ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Kafkas — Bakü petrollerine ulaşma ve Turancılık
@@ -328,6 +400,8 @@ E) Çanakkale — Osmanlı'nın taarruz amacıyla açtığı cephe
 ---
 Çanakkale, İtilaf Devletleri'nin saldırısına karşı savunulan bir **savunma cephesidir**; taarruz amacıyla açılan cepheler Kafkas ve Kanal'dır. A, B, C ve D seçeneklerindeki eşleştirmeler doğrudur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Cephe sorularında cepheleri amaçlarına göre gruplayın: taarruz (Kafkas, Kanal), savunma (Çanakkale, Irak, Suriye-Filistin, Hicaz-Yemen), müttefiklere yardım (Galiçya, Makedonya, Romanya).
 
 ## 9. Gizli Antlaşmalar ve Wilson İlkeleri
 
@@ -352,7 +426,7 @@ ABD Başkanı **Woodrow Wilson**, Ocak 1918'de savaş sonrası düzene ilişkin 
 
 Osmanlı açısından en önemli madde **12. maddedir**. Bu maddeye göre Osmanlı Devleti'nin **Türklerin çoğunlukta olduğu bölgelerinde Türk egemenliği tanınacak**, diğer milletlere ise kendi geleceklerini belirleme olanağı sağlanacaktı. Bu madde, yenilen Osmanlı'ya bir umut verdi ve **Mondros Ateşkes Antlaşması'nın imzalanmasında** etkili oldu. Ayrıca bu ilkeler, savaş sonrasında bazı aydınların **Amerikan mandası** fikrini savunmasının da zeminini oluşturdu.
 
-:::ornek Örnek 5 — Kaynak yorumlama
+:::ornek Örnek 8 — Kaynak yorumlama
 "İtilaf Devletleri savaş sürerken Osmanlı topraklarını gizli antlaşmalarla aralarında paylaşmıştı. Savaşın sonunda ise ABD Başkanı Wilson, milletlerin kendi geleceğini belirleme hakkını savunan ilkeler ortaya koydu. Paris Barış Konferansı'nda bu çelişki, 'manda' adı verilen bir yönetim biçimiyle aşılmaya çalışıldı."
 
 Bu metne göre manda sistemi için aşağıdakilerden hangisi söylenebilir?
@@ -365,6 +439,8 @@ E) Yalnızca Avrupa'daki halklar için öngörülmüştür.
 ---
 Metin, gizli antlaşmalar ile self-determinasyon ilkesi arasındaki çelişkinin manda sistemiyle "aşılmaya çalışıldığını" söyler; bu da B'yi doğrular. Manda sistemi, "kendini yönetemeyecek durumda" görülen halkları büyük bir devletin yönetimine bırakarak sömürgeciliği **örtülü biçimde** sürdürmüştür; bu nedenle A ve D yanlıştır. Sistem Osmanlı topraklarının paylaşılmasına hizmet ettiği için C yanlıştır. Manda, özellikle Orta Doğu ve Afrika'daki eski Osmanlı ve Alman toprakları için uygulandığından E de yanlıştır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Gizli antlaşmalar ile Wilson İlkeleri arasındaki çelişki, manda sisteminin ortaya çıkış nedenini açıklayan yorum sorularının temelidir.
 
 ## 10. Savaşın Sonu ve Barış Antlaşmaları
 
@@ -396,7 +472,7 @@ Bu antlaşmalar içinde **uygulanamayan tek antlaşma Sevr'dir.** Türk milleti 
 - Ağır barış şartları (özellikle Versay), yenilen devletlerde intikam duygusu yaratarak **II. Dünya Savaşı'na** zemin hazırladı.
 - ABD, dünya siyasetinde belirleyici bir güç olarak ortaya çıktı.
 
-:::ornek Örnek 6 — Kronoloji
+:::ornek Örnek 9 — Kronoloji
 Aşağıdaki olaylardan hangisi diğerlerinden **daha önce** gerçekleşmiştir?
 
 A) Babıali Baskını
@@ -407,6 +483,8 @@ E) Brest-Litovsk Antlaşması
 ---
 Olayları tarihleriyle sıralayalım: 31 Mart Olayı (Nisan 1909) → Uşi Antlaşması (Ekim 1912) → Babıali Baskını (Ocak 1913) → Çanakkale Deniz Zaferi (18 Mart 1915) → Brest-Litovsk Antlaşması (Mart 1918). En önce gerçekleşen 31 Mart Olayı'dır. Kronoloji sorularında her olayı önce bir yıla bağlamak, sonra sıralamak en güvenli yoldur. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Barış antlaşmaları eşleştirmesinde Almanya – Versay, Avusturya – Saint Germain, Bulgaristan – Nöyyi, Macaristan – Trianon, Osmanlı – Sevr eşleşmelerini ezberleyin.
 
 ## 11. Özet Tablo
 
@@ -433,6 +511,8 @@ Olayları tarihleriyle sıralayalım: 31 Mart Olayı (Nisan 1909) → Uşi Antla
 **Akımların iflası:** Balkan → Osmanlıcılık; Arap isyanı → İslamcılık. **Kuzey Afrika'nın sonu:** Uşi. **Edirne:** I. Balkan'da kayıp, II. Balkan'da geri. **Mustafa Kemal'in izi:** Hareket Ordusu (kurmay başkanı) → Tobruk-Derne → Arıburnu-Anafartalar → Muş-Bitlis → 7. Ordu ve Halep hattı. **Barış antlaşmaları sırası (ezber için):** "Ve-Sa-Nö-Tri-Se" = Versay (Almanya), Saint Germain (Avusturya), Nöyyi (Bulgaristan), Trianon (Macaristan), Sevr (Osmanlı).
 :::
 
+**Sınav ipucu:** Özet tablodaki antlaşma ve tarihler kronoloji sorularının ana kaynağıdır; olayları yıl sırasına dizerek "daha önce/sonra" sorularını hızla çözebilirsiniz.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -443,7 +523,7 @@ Olayları tarihleriyle sıralayalım: 31 Mart Olayı (Nisan 1909) → Uşi Antla
 4. **Neden-sonuç ve yorum:** Çanakkale'nin Rusya'ya etkisi, Wilson İlkeleri'nin Mondros'a etkisi, Balkan Savaşları'nın fikir akımlarına etkisi.
 5. **Kronoloji:** 1908 → 1909 → 1911–1912 → 1912–1913 → 1914 → 1915 → 1916 → 1917 → 1918 sırasını bir zaman şeridi üzerinde çalışın.
 
-:::ornek Örnek 7 — Çıkarım
+:::ornek Örnek 10 — Çıkarım
 I. Dünya Savaşı'nda Mustafa Kemal'in Suriye-Filistin cephesinde 7. Ordu komutanı olarak Halep'in kuzeyinde kurduğu savunma hattı, Mondros Ateşkes Antlaşması imzalandığında Türk askerinin elinde bulunuyordu.
 
 Bu bilginin Kurtuluş Savaşı dönemi açısından önemi aşağıdakilerden hangisidir?
@@ -463,6 +543,8 @@ Misak-ı Millî'nin ilk maddesi, Mondros imzalandığı sırada Türk ordusunun 
 - Her savaş için "neden – seyir – antlaşma – sonuç" şablonunu kullanın.
 - Bu konu, bir sonraki konu olan **Kurtuluş Savaşı Hazırlık Dönemi** ile doğrudan bağlantılıdır: Wilson İlkeleri, gizli antlaşmalar ve Mondros, oradaki işgallerin ve cemiyetlerin arka planını oluşturur. İki konuyu art arda tekrar edin.
 - Uygulamadaki **hap bilgi kartları** ile antlaşma ve cephe eşleştirmelerini düzenli aralıklarla tekrar edin.
+
+**Sınav ipucu:** Millî Mücadele ile bağlantı kuran çıkarım sorularında Mondros sırasında elde tutulan sınırlar ile Misak-ı Millî arasındaki ilişkiyi hatırlayın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Tarih ve T.C. İnkılap Tarihi ve Atatürkçülük dersi öğretim programlarının ilgili kazanımları ile KPSS Genel Kültür–Tarih kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Bazı tarihler (Rumi-Miladi farkı gibi) ve kayıp sayıları kaynaklara göre farklılık gösterebilir; bu nedenle metinde kesin rakam verilmemiştir.

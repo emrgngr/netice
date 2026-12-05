@@ -1,0 +1,2853 @@
+{
+ "id": "bilisim",
+ "name": "Bilişim Teknolojileri",
+ "color": "0xFF0E7C86",
+ "topics": [
+  {
+   "id": "bil_donanim_isletim",
+   "title": "Donanım, Sayı Sistemleri ve İşletim Sistemleri",
+   "minutes": 9,
+   "summary": [
+    [
+     "Von Neumann mimarisi",
+     "Bilgisayar; merkezî işlem birimi (CPU), ana bellek, giriş-çıkış birimleri ve bunları bağlayan veri, adres ve denetim yollarından oluşur. Komut ve veri aynı bellekte tutulur; CPU getir-çöz-yürüt döngüsüyle çalışır. Adres yolu n bit genişlikteyse 2ⁿ farklı bellek konumu adreslenebilir."
+    ],
+    [
+     "CPU ve performans",
+     "CPU; aritmetik-mantık birimi (ALU), denetim birimi (CU) ve yazmaçlardan (PC, IR, MAR, MDR, akümülatör) oluşur. İşlemci süresi = komut sayısı × CPI / saat frekansı formülüyle hesaplanır. RISC az sayıda, sabit uzunlukta, tek çevrimli komut kullanır; CISC karmaşık ve değişken uzunlukta komutlar içerir."
+    ],
+    [
+     "Bellek hiyerarşisi",
+     "Hızdan yavaşa ve pahalıdan ucuza sıralama: yazmaç → önbellek (L1, L2, L3; SRAM) → ana bellek (DRAM) → SSD/HDD → yedekleme ortamları. RAM uçucudur, ROM/EEPROM/flash kalıcıdır. Önbellek, yerellik ilkesine (zamansal ve uzamsal) dayanarak ortalama erişim süresini kısaltır."
+    ],
+    [
+     "Sayı sistemleri",
+     "İkilik (2), sekizlik (8), onluk (10) ve onaltılık (16) tabanlar arasında dönüşüm yapılır. Onluktan başka tabana tam kısım için ardışık bölme, kesirli kısım için ardışık çarpma uygulanır. İkilikten sekizliğe üçlü, onaltılığa dörtlü gruplama ile doğrudan geçilir."
+    ],
+    [
+     "İşaretli sayılar ve veri gösterimi",
+     "Negatif tam sayılar çoğunlukla ikiye tümleyen ile gösterilir: bitler ters çevrilip 1 eklenir. n bitlik ikiye tümleyen aralığı −2ⁿ⁻¹ ile 2ⁿ⁻¹ − 1 arasıdır (8 bitte −128…127). Karakterler ASCII (7 bit, 128 karakter) ya da Unicode (UTF-8 1–4 bayt) ile kodlanır; IEEE 754 tek duyarlıkta 1 işaret, 8 üs, 23 anlamlı kısım biti vardır."
+    ],
+    [
+     "Mantık kapıları",
+     "VE (AND), VEYA (OR), DEĞİL (NOT), VE DEĞİL (NAND), VEYA DEĞİL (NOR), ÖZEL VEYA (XOR) temel kapılardır. NAND ve NOR evrensel kapılardır; diğer tüm kapılar yalnız bunlarla kurulabilir. XOR girişler farklı olduğunda 1 üretir ve toplayıcı devrelerde toplam bitini verir."
+    ],
+    [
+     "İşletim sistemi ve süreç yönetimi",
+     "İşletim sistemi donanım ile kullanıcı arasında kaynak yöneticisidir. Süreç durumları: yeni, hazır, çalışıyor, bekliyor (bloke) ve sonlandı. CPU zamanlama algoritmaları FCFS, SJF, öncelik ve zaman dilimli (Round Robin) olarak sınıflanır; SJF ortalama bekleme süresini en aza indirir, Round Robin etkileşimli sistemlerde adalet sağlar."
+    ],
+    [
+     "Kilitlenme (deadlock)",
+     "Kilitlenme için karşılıklı dışlama, tut ve bekle, kesintisizlik (önalım yok) ve döngüsel bekleme koşullarının dördünün birlikte bulunması gerekir. Önleme bu koşullardan birini ortadan kaldırır; kaçınma (Bankacı algoritması) güvenli durumu korur; ayrıca tespit ve kurtarma yaklaşımı vardır."
+    ],
+    [
+     "Bellek ve dosya yönetimi",
+     "Sayfalama sabit boyutlu çerçeveler kullanır, iç parçalanmaya; değişken bölümleme ve bölütleme dış parçalanmaya yol açar. Sanal bellekte olmayan sayfaya erişim sayfa hatası üretir; FIFO, LRU ve en iyi (optimal) algoritmalarla sayfa değiştirilir. FIFO'da çerçeve artınca hata sayısının artabilmesine Belady anomalisi denir. FAT32'de tek dosya en çok 4 GB olabilir; NTFS ve ext4 günlüklü (journaling) dosya sistemleridir."
+    ]
+   ],
+   "mustKnow": [
+    "Adres yolu n bit ise 2ⁿ adres; 32 bit bayt adresleme = 4 GB.",
+    "CPU süresi = komut sayısı × CPI ÷ saat frekansı.",
+    "Hız sırası: yazmaç > önbellek > RAM > SSD > HDD; maliyet de aynı sırayla azalır.",
+    "8 bit ikiye tümleyen aralığı −128 … +127; negatif = tersle ve 1 ekle.",
+    "İkilik → sekizlik 3'lü, onaltılık 4'lü gruplanır.",
+    "NAND ve NOR evrensel kapıdır; XOR farklı girişte 1 verir.",
+    "Süreç durumları: yeni, hazır, çalışıyor, bekliyor, sonlandı.",
+    "Kilitlenmenin 4 koşulu: karşılıklı dışlama, tut-bekle, önalımsızlık, döngüsel bekleme.",
+    "Sayfalama iç, bölütleme dış parçalanma doğurur; Belady anomalisi FIFO'ya özgüdür.",
+    "RAID 0 şeritleme (yedeksiz), RAID 1 yansıtma, RAID 5 dağıtılmış eşlik (en az 3 disk)."
+   ],
+   "haps": [
+    {
+     "f": "8 bitte −18'in ikiye tümleyen gösterimi?",
+     "b": "18 = 00010010 → tersi 11101101 → +1 = 11101110.",
+     "hot": true
+    },
+    {
+     "f": "Kilitlenmenin dört koşulu?",
+     "b": "Karşılıklı dışlama, tut ve bekle, önalımsızlık (kesintisizlik), döngüsel bekleme. Biri bile yoksa kilitlenme oluşmaz.",
+     "hot": true
+    },
+    {
+     "f": "Belady anomalisi nedir?",
+     "b": "FIFO sayfa değiştirmede çerçeve sayısı artırıldığı hâlde sayfa hatası sayısının artabilmesi. LRU ve optimalde görülmez."
+    },
+    {
+     "f": "İç ve dış parçalanma farkı?",
+     "b": "İç: ayrılan sabit blokta kullanılmayan artık (sayfalama). Dış: toplam boş alan yeterli ama bitişik değil (değişken bölümleme, bölütleme)."
+    },
+    {
+     "f": "SRAM mi DRAM mı önbellekte?",
+     "b": "SRAM: tazeleme istemez, hızlı, pahalı → önbellek. DRAM: kapasitör tabanlı, tazeleme ister, ucuz → ana bellek."
+    },
+    {
+     "f": "Thrashing (sayfa çırpınması)?",
+     "b": "Sürecin çalışma kümesine yetecek çerçeve olmadığında CPU'nun zamanının çoğunu sayfa değiş tokuşuna harcaması; çoklu programlama derecesi düşürülerek giderilir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bayt adreslemeli bir sistemde adres yolu 32 bit genişliğindedir. Bu sistemin doğrudan adresleyebileceği en büyük bellek miktarı kaçtır?",
+     "o": [
+      "4 GB",
+      "32 GB",
+      "2 GB",
+      "64 GB",
+      "4 MB"
+     ],
+     "a": 0,
+     "e": "Adreslenebilir konum sayısı 2³² = 4.294.967.296'dır; her konum 1 bayt olduğundan 4 GB (GiB) eder. 32 GB veri yolu ile karıştırılan yanlış çarpımdır; 2 GB 2³¹'e, 64 GB 2³⁶'ya, 4 MB 2²²'ye karşılık gelir.",
+     "l": 1
+    },
+    {
+     "q": "Onluk tabandaki 156 sayısının onaltılık tabandaki karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "9C",
+      "8C",
+      "9A",
+      "C9",
+      "A6"
+     ],
+     "a": 0,
+     "e": "156 = 10011100₂. Dörtlü gruplar 1001 | 1100 → 9 ve C, yani 9C. Sağlama: 9 × 16 + 12 = 156. C9 basamakların ters yazılmasıdır (201); 8C = 140, 9A = 154, A6 = 166.",
+     "l": 1
+    },
+    {
+     "q": "8 bitlik ikiye tümleyen gösteriminde 11101110 dizisi hangi onluk sayıya karşılık gelir?",
+     "o": [
+      "−20",
+      "−18",
+      "−17",
+      "238",
+      "−110"
+     ],
+     "a": 1,
+     "e": "En anlamlı bit 1 olduğundan sayı negatiftir. Tersi alınıp 1 eklenir: 00010001 + 1 = 00010010 = 18; sayı −18'dir. 238 işaretsiz yorumdur; −17 yalnız ters çevirmeyle (bire tümleyen) bulunan değerdir.",
+     "l": 3
+    },
+    {
+     "q": "Bir program 2 × 10⁹ komut içermekte, komut başına ortalama çevrim sayısı (CPI) 1,5 ve işlemci saat frekansı 3 GHz'dir. Programın CPU süresi kaç saniyedir?",
+     "o": [
+      "0,5",
+      "2",
+      "1",
+      "1,5",
+      "4,5"
+     ],
+     "a": 2,
+     "e": "CPU süresi = komut sayısı × CPI / frekans = (2 × 10⁹ × 1,5) / (3 × 10⁹) = 3 × 10⁹ / 3 × 10⁹ = 1 s. 4,5 frekansla bölmek yerine çarpmaktan; 2 ve 0,5 CPI'nin ihmalinden ya da ters alınmasından doğar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki bellek türlerinden hangisi erişim hızı en yüksek olandan en düşük olana doğru doğru sıralanmıştır?",
+     "o": [
+      "L1 önbellek – yazmaç – RAM – HDD – SSD",
+      "RAM – yazmaç – L1 önbellek – SSD – HDD",
+      "Yazmaç – RAM – L1 önbellek – SSD – HDD",
+      "Yazmaç – L1 önbellek – RAM – SSD – HDD",
+      "Yazmaç – L1 önbellek – SSD – RAM – HDD"
+     ],
+     "a": 3,
+     "e": "Bellek hiyerarşisinde en hızlı birim CPU içindeki yazmaçlardır; ardından SRAM tabanlı önbellek, DRAM tabanlı ana bellek, flash tabanlı SSD ve mekanik HDD gelir. Diğer sıralamalarda önbellek-yazmaç, RAM-önbellek ya da SSD-RAM yer değiştirmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kilitlenmenin (deadlock) oluşması için gerekli koşullardan biri değildir?",
+     "o": [
+      "Karşılıklı dışlama",
+      "Açlık (starvation)",
+      "Tut ve bekle",
+      "Önalımsızlık",
+      "Döngüsel bekleme"
+     ],
+     "a": 1,
+     "e": "Coffman koşulları karşılıklı dışlama, tut ve bekle, önalımsızlık ve döngüsel beklemedir. Açlık, düşük öncelikli bir sürecin süresiz biçimde CPU ya da kaynak alamamasıdır; kilitlenmeyle karıştırılır ama onun koşulu değildir.",
+     "l": 1
+    },
+    {
+     "q": "Üç çerçeveli bir bellekte başlangıçta tüm çerçeveler boştur. 7, 0, 1, 2, 0, 3, 0, 4 sayfa başvuru dizisi için FIFO algoritmasıyla kaç sayfa hatası oluşur?",
+     "o": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "4"
+     ],
+     "a": 2,
+     "e": "7, 0, 1 ilk üç hata. 2 → 7 çıkar (4). 0 isabet. 3 → en eski 0 çıkar (5). 0 → en eski 1 çıkar (6). 4 → en eski 2 çıkar (7). Toplam 7 hata. 6, aynı dizinin LRU ile çözümünde bulunan sayıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aynı başvuru dizisi (7, 0, 1, 2, 0, 3, 0, 4) üç çerçeve ve LRU algoritmasıyla işletilirse kaç sayfa hatası oluşur?",
+     "o": [
+      "6",
+      "7",
+      "5",
+      "4",
+      "8"
+     ],
+     "a": 0,
+     "e": "7, 0, 1 → 3 hata. 2 → en uzun süredir kullanılmayan 7 çıkar (4). 0 isabet. 3 → kullanım sırasına göre en eski 1 çıkar (5). 0 isabet. 4 → en eski 2 çıkar (6). LRU 6 hata verir; FIFO'nun 7 hatasından azdır.",
+     "l": 3
+    },
+    {
+     "q": "Varış zamanları sıfır olan P1 (6 ms), P2 (3 ms) ve P3 (2 ms) süreçleri SJF (en kısa iş önce, kesintisiz) ile zamanlanırsa ortalama bekleme süresi kaç ms olur?",
+     "o": [
+      "5",
+      "11/3",
+      "2",
+      "7/3",
+      "3"
+     ],
+     "a": 3,
+     "e": "Sıra P3 (0–2), P2 (2–5), P1 (5–11). Bekleme süreleri 0, 2 ve 5; toplam 7, ortalama 7/3 ≈ 2,33 ms. 5 ms, aynı süreçler P1-P2-P3 sırasıyla FCFS uygulandığında çıkan değerdir (0 + 6 + 9 = 15, 15/3 = 5).",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi evrensel mantık kapısıdır?",
+     "o": [
+      "XOR",
+      "AND",
+      "NAND",
+      "OR",
+      "XNOR"
+     ],
+     "a": 2,
+     "e": "NAND (ve NOR) kapıları tek başına tüm Boole fonksiyonlarını kurmaya yeter; örneğin NOT, girişleri birleştirilmiş bir NAND ile elde edilir. AND, OR, XOR ve XNOR tek başına DEĞİL işlemini üretemediği için evrensel değildir.",
+     "l": 1
+    },
+    {
+     "q": "I. RAM uçucu bir bellektir.\nII. Önbellekte genellikle DRAM kullanılır.\nIII. EEPROM elektriksel olarak silinip yeniden yazılabilir.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "RAM'deki veri güç kesilince kaybolur (I doğru). Önbellekte tazeleme gerektirmeyen, hızlı SRAM kullanılır; DRAM ana bellektir (II yanlış). EEPROM elektrikle silinip yazılabilen kalıcı bellektir (III doğru).",
+     "l": 2
+    },
+    {
+     "q": "Onaltılık tabandaki 2F3 sayısının onluk karşılığı kaçtır?",
+     "o": [
+      "739",
+      "563",
+      "755",
+      "1011",
+      "723"
+     ],
+     "a": 2,
+     "e": "2F3₁₆ = 2 × 256 + 15 × 16 + 3 = 512 + 240 + 3 = 755. F'yi 15 yerine 14 almak 739'u, basamak değerlerini 16 yerine 10 kabul edip harfi atlamak farklı hatalı sonuçları verir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci 101101,101₂ sayısını onluk tabana çevirmektedir. Doğru sonuç aşağıdakilerden hangisidir?",
+     "o": [
+      "45,5",
+      "46,625",
+      "45,375",
+      "44,625",
+      "45,625"
+     ],
+     "a": 4,
+     "e": "Tam kısım: 32 + 8 + 4 + 1 = 45. Kesirli kısım: 1 × 2⁻¹ + 0 × 2⁻² + 1 × 2⁻³ = 0,5 + 0,125 = 0,625. Sonuç 45,625. 45,375 kesir bitlerinin ters okunmasından (0,25 + 0,125) doğar.",
+     "l": 2
+    },
+    {
+     "q": "Bir süreç G/Ç işlemi tamamlanmasını beklerken hangi durumda bulunur?",
+     "o": [
+      "Hazır",
+      "Bekliyor (bloke)",
+      "Çalışıyor",
+      "Yeni",
+      "Sonlandı"
+     ],
+     "a": 1,
+     "e": "G/Ç ya da bir olay bekleyen süreç bekliyor (bloke) durumuna geçer; olay tamamlanınca doğrudan çalışmaya değil hazır kuyruğuna döner. Hazır durumdaki süreç yalnızca CPU'yu bekler.",
+     "l": 1
+    },
+    {
+     "q": "Bir sistem yöneticisi 6 GB'lık bir video dosyasını USB belleğe kopyalayamamakta, \"dosya hedef dosya sistemi için çok büyük\" uyarısı almaktadır. Bellekte 30 GB boş alan vardır. Sorunun en olası nedeni nedir?",
+     "o": [
+      "USB belleğin NTFS ile biçimlendirilmiş olması",
+      "Dosyanın sıkıştırılmamış olması",
+      "USB 2.0 bağlantı noktası kullanılması",
+      "USB belleğin FAT32 ile biçimlendirilmiş olması",
+      "Belleğin iç parçalanmaya uğraması"
+     ],
+     "a": 3,
+     "e": "FAT32'de tek bir dosyanın boyutu 4 GB'ı (2³² − 1 bayt) aşamaz. NTFS, exFAT ve ext4 bu sınırı taşımaz. Bağlantı hızı yalnız süreyi etkiler; iç parçalanma bu uyarının nedeni olamaz.",
+     "l": 2
+    },
+    {
+     "q": "Sanal bellek kullanan bir sistemde CPU kullanımının düşerken disk etkinliğinin aşırı arttığı, süreçlerin sürekli sayfa hatası ürettiği gözlenmektedir. Bu durumun adı ve uygun çözümü hangisidir?",
+     "o": [
+      "Kilitlenme – Bankacı algoritmasını uygulamak",
+      "Thrashing – çoklu programlama derecesini azaltmak",
+      "Açlık – yaşlandırma (aging) uygulamak",
+      "Dış parçalanma – sıkıştırma yapmak",
+      "Belady anomalisi – çerçeve sayısını azaltmak"
+     ],
+     "a": 1,
+     "e": "Çalışma kümesine yetecek çerçeve bulunmadığında sistem zamanını sayfa taşımaya harcar; buna thrashing denir. Bellekteki süreç sayısını azaltmak ya da süreçlere daha fazla çerçeve vermek çözümdür. Diğer seçeneklerdeki kavramlar farklı sorunları anlatır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi ASCII ile Unicode (UTF-8) karşılaştırması bakımından yanlıştır?",
+     "o": [
+      "Standart ASCII 7 bitlik kodlama kullanır.",
+      "UTF-8, ASCII ile geriye dönük uyumludur.",
+      "Türkçe 'ş' karakteri standart ASCII'de yer almaz.",
+      "Unicode, farklı yazı sistemlerini tek kod alanında toplar.",
+      "UTF-8 her karakteri sabit 2 baytla kodlar."
+     ],
+     "a": 4,
+     "e": "UTF-8 değişken uzunluklu bir kodlamadır: ASCII karakterlerini 1 baytla, diğerlerini 2–4 baytla kodlar. Sabit 2 bayt UCS-2 gibi eski kodlamalara özgüdür. Diğer ifadeler doğrudur: ASCII 7 bittir (128 karakter), ilk 128 Unicode kod noktası ASCII ile aynıdır.",
+     "l": 2
+    },
+    {
+     "q": "XOR kapısının iki girişi A = 1 ve B = 1 iken çıkışı ile aynı girişlerde NOR kapısının çıkışı sırasıyla nedir?",
+     "o": [
+      "0 ve 0",
+      "1 ve 0",
+      "0 ve 1",
+      "1 ve 1",
+      "Tanımsız"
+     ],
+     "a": 0,
+     "e": "XOR girişler farklıysa 1 verir; 1-1 için çıkış 0'dır. NOR, OR çıkışının değilidir; 1 OR 1 = 1, değili 0. Her iki çıkış da 0'dır.",
+     "l": 1
+    },
+    {
+     "q": "Hangi bellek yönetimi yaklaşımı dış parçalanmayı ortadan kaldırır ancak iç parçalanmaya yol açabilir?",
+     "o": [
+      "Değişken boyutlu bölümleme",
+      "Bölütleme (segmentasyon)",
+      "En iyi uyan (best fit) yerleştirme",
+      "Sayfalama",
+      "Bitişik bellek ayırma"
+     ],
+     "a": 3,
+     "e": "Sayfalamada mantıksal adres uzayı sabit boyutlu sayfalara, fiziksel bellek aynı boyutlu çerçevelere bölünür; herhangi bir boş çerçeve kullanılabildiğinden dış parçalanma oluşmaz, ancak son sayfanın boş kalan kısmı iç parçalanmadır. Diğerleri değişken boyutlu ayırma yaptığı için dış parçalanmaya açıktır.",
+     "l": 2
+    },
+    {
+     "q": "RAID düzeyleri ile özellikleri eşleştirildiğinde hangisi yanlıştır?",
+     "o": [
+      "RAID 1 – veri iki diske birebir yansıtılır.",
+      "RAID 5 – eşlik bilgisi tüm disklere dağıtılır.",
+      "RAID 0 – disklerden biri bozulsa bile veri kaybı olmaz.",
+      "RAID 5 – en az üç disk gerektirir.",
+      "RAID 0 – şeritleme ile okuma-yazma hızını artırır."
+     ],
+     "a": 2,
+     "e": "RAID 0 yalnızca şeritleme yapar, yedeklilik içermez; tek diskin bozulması tüm dizinin verisini kullanılamaz hâle getirir. RAID 1 yansıtma, RAID 5 dağıtılmış eşlikle tek disk arızasına dayanır ve en az üç disk ister.",
+     "l": 2
+    },
+    {
+     "q": "Getir-çöz-yürüt döngüsünde, bir sonraki komutun bellekteki adresini tutan yazmaç hangisidir?",
+     "o": [
+      "Program sayacı (PC)",
+      "Komut yazmacı (IR)",
+      "Bellek veri yazmacı (MDR)",
+      "Akümülatör",
+      "Bayrak (durum) yazmacı"
+     ],
+     "a": 0,
+     "e": "Program sayacı sıradaki komutun adresini tutar ve her getirmeden sonra güncellenir. IR getirilen komutun kendisini, MDR bellekten okunan/belleğe yazılacak veriyi, akümülatör ALU ara sonuçlarını, bayrak yazmacı taşma-sıfır gibi durumları tutar.",
+     "l": 1
+    },
+    {
+     "q": "I. Round Robin'de zaman dilimi çok büyük seçilirse algoritma FCFS'ye yaklaşır.\nII. SJF, ortalama bekleme süresini en aza indiren algoritmadır.\nIII. Öncelik tabanlı zamanlamada açlık sorunu yaşlandırma ile azaltılabilir.\nYukarıdakilerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I, II ve III",
+      "II ve III",
+      "Yalnız III"
+     ],
+     "a": 2,
+     "e": "Zaman dilimi tüm süreçlerin çalışma süresinden büyükse hiçbir süreç kesilmez; davranış FCFS'ye döner (I). SJF'nin ortalama bekleme süresi bakımından en iyi olduğu kanıtlanmıştır (II). Bekleyen sürecin önceliğini zamanla artırmak (aging) açlığı önler (III). Üçü de doğrudur.",
+     "l": 3
+    },
+    {
+     "q": "1920 × 1080 çözünürlüklü, piksel başına 24 bit renk derinliği olan sıkıştırılmamış bir görüntü yaklaşık kaç MB yer kaplar?",
+     "o": [
+      "Yaklaşık 2",
+      "Yaklaşık 50",
+      "Yaklaşık 24",
+      "Yaklaşık 0,75",
+      "Yaklaşık 6"
+     ],
+     "a": 4,
+     "e": "Piksel sayısı 1920 × 1080 = 2.073.600. Her piksel 24 bit = 3 bayt; toplam 6.220.800 bayt ≈ 6,2 milyon bayt (≈ 5,9 MiB). Yaklaşık 50 değeri bitlerin bayta çevrilmemesinden (≈ 49,8 milyon bit) kaynaklanır.",
+     "l": 2
+    },
+    {
+     "q": "Dijkstra'nın Bankacı algoritması kilitlenmeye karşı hangi yaklaşımın örneğidir?",
+     "o": [
+      "Önleme (prevention)",
+      "Kaçınma (avoidance)",
+      "Tespit ve kurtarma",
+      "Göz ardı etme (devekuşu)",
+      "Önalım (preemption)"
+     ],
+     "a": 1,
+     "e": "Bankacı algoritması her kaynak isteğinde sistemin güvenli durumda kalıp kalmayacağını hesaplar ve güvensiz duruma götürecek isteği erteler; bu kaçınmadır. Önleme dört koşuldan birini yapısal olarak kaldırır; tespit-kurtarma kilitlenme oluştuktan sonra müdahale eder.",
+     "l": 2
+    },
+    {
+     "q": "İşletim sistemi çekirdek mimarileriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Monolitik çekirdekte tüm hizmetler kullanıcı alanında süreç olarak çalışır.",
+      "Mikroçekirdek, monolitik çekirdeğe göre her zaman daha hızlıdır.",
+      "Monolitik çekirdekte bir sürücü hatası sistemi asla etkilemez.",
+      "Mikroçekirdekte aygıt sürücüleri ve dosya sistemi gibi hizmetler çoğunlukla kullanıcı alanında çalışır.",
+      "Çekirdek, uygulama yazılımlarının bir alt kümesidir."
+     ],
+     "a": 3,
+     "e": "Mikroçekirdek yalnızca temel işlevleri (süreçler arası iletişim, temel zamanlama, bellek) çekirdek alanında tutar; diğer hizmetler kullanıcı alanında çalışır, bu güvenilirliği artırır ama mesajlaşma yükü getirebilir. Monolitik çekirdekte hizmetler çekirdek alanındadır ve hatalı bir sürücü tüm sistemi etkileyebilir.",
+     "l": 3
+    },
+    {
+     "q": "Bilgisayar açıldığında donanımın sınanması (POST), önyükleyicinin bulunması ve işletim sistemi çekirdeğinin belleğe yüklenmesi sürecine ne ad verilir?",
+     "o": [
+      "Bağlam değiştirme",
+      "Önyükleme (boot)",
+      "Kesme işleme",
+      "Sayfa değiştirme",
+      "Derleme"
+     ],
+     "a": 1,
+     "e": "Açılışta BIOS/UEFI donanımı sınar (POST), önyükleme aygıtındaki önyükleyiciyi çalıştırır, bu da çekirdeği belleğe yükler; tüm sürece önyükleme denir. Bağlam değiştirme süreçler arası CPU geçişidir; kesme işleme bir olayın CPU'ya bildirilmesidir.",
+     "l": 1
+    },
+    {
+     "q": "Bir disk denetleyicisinin büyük bir veri bloğunu CPU'yu her bayt için meşgul etmeden doğrudan ana belleğe aktarmasını sağlayan mekanizma hangisidir?",
+     "o": [
+      "Yoklama (polling)",
+      "Önbellek tutarlılığı",
+      "Boru hattı (pipelining)",
+      "Sanal bellek",
+      "DMA (doğrudan bellek erişimi)"
+     ],
+     "a": 4,
+     "e": "DMA denetleyicisi aktarımı yürütür ve bitince CPU'ya kesme gönderir; CPU bu sırada başka işlerle ilgilenebilir. Yoklamada CPU aygıtı sürekli sorgular ve zaman harcar. Boru hattı komut yürütmeyi örtüştürme tekniğidir.",
+     "l": 2
+    },
+    {
+     "q": "Onluk tabandaki 0,375 sayısının ikilik karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "0,011",
+      "0,101",
+      "0,110",
+      "0,0011",
+      "0,111"
+     ],
+     "a": 0,
+     "e": "Ardışık çarpma: 0,375 × 2 = 0,75 → 0; 0,75 × 2 = 1,5 → 1; 0,5 × 2 = 1,0 → 1. Bitler yukarıdan aşağı okunur: 0,011₂ = 0,25 + 0,125 = 0,375. 0,110 ters okumadan kaynaklanır (0,75).",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen öğrencilerine \"İş parçacığı (thread) ile süreç (process) arasındaki temel fark nedir?\" diye sormuştur. Hangi cevap doğrudur?",
+     "o": [
+      "İş parçacıklarının her birinin ayrı adres alanı vardır, süreçler ise belleği paylaşır.",
+      "İş parçacığı oluşturmak süreç oluşturmaktan daha maliyetlidir.",
+      "İş parçacıkları yalnız tek çekirdekli işlemcilerde çalışabilir.",
+      "Aynı sürecin iş parçacıkları adres alanını ve açık dosyaları paylaşır, her birinin kendi yığını ve yazmaçları vardır.",
+      "Bir süreç yalnızca bir iş parçacığına sahip olabilir."
+     ],
+     "a": 3,
+     "e": "İş parçacıkları aynı sürecin kod, veri ve açık dosya kaynaklarını paylaşır; program sayacı, yazmaçlar ve yığın her iş parçacığına özeldir. Bu nedenle oluşturulmaları ve aralarında geçiş süreçlere göre daha ucuzdur. Diğer seçenekler ilişkiyi ters kurar ya da yanlış kısıt getirir.",
+     "l": 3
+    },
+    {
+     "q": "16 bitlik işaretsiz bir tam sayı değişkeninin alabileceği en büyük değer ile 16 bitlik ikiye tümleyen işaretli değişkenin alabileceği en küçük değer sırasıyla hangisidir?",
+     "o": [
+      "65536 ve −32767",
+      "32767 ve −32768",
+      "65535 ve −32768",
+      "65535 ve −32767",
+      "65536 ve −32768"
+     ],
+     "a": 2,
+     "e": "İşaretsiz n bit: 0 … 2ⁿ − 1, yani 2¹⁶ − 1 = 65535. İkiye tümleyende en küçük değer −2ⁿ⁻¹ = −32768, en büyük 32767'dir. 65536 değeri olası değer sayısıdır, en büyük değer değildir; −32767 bire tümleyen ya da işaret-büyüklük gösteriminin alt sınırıdır.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "bil_programlama",
+   "title": "Algoritma ve Programlama",
+   "minutes": 9,
+   "summary": [
+    [
+     "Algoritma ve özellikleri",
+     "Algoritma, bir problemi çözmek için sonlu sayıda, açık ve sıralı adımlar dizisidir. İyi bir algoritmanın özellikleri sonluluk, belirlilik (her adım tek anlamlı), giriş, çıkış ve etkinliktir (her adım uygulanabilir). Algoritma dilden bağımsızdır; sözde kod ya da akış şemasıyla gösterilir."
+    ],
+    [
+     "Akış şeması sembolleri",
+     "Başla/bitir için yuvarlatılmış dikdörtgen (elips), işlem için dikdörtgen, giriş-çıkış için paralelkenar, karar için eşkenar dörtgen kullanılır. Döngüler karar sembolünden geriye dönen oklarla gösterilir; bağlantı noktası küçük dairedir."
+    ],
+    [
+     "Değişkenler, veri türleri ve operatörler",
+     "Değişken, bellekte adı ve türü olan bir alandır. Tam sayı, ondalıklı, karakter, metin ve mantıksal temel türlerdir. Aritmetik (mod, tam bölme), ilişkisel ve mantıksal (VE, VEYA, DEĞİL) operatörler öncelik sırasıyla değerlendirilir; birçok dil VE/VEYA'da kısa devre değerlendirme yapar."
+    ],
+    [
+     "Kontrol yapıları",
+     "Sıralı, seçimli (if-else, switch) ve tekrarlı (for, while, do-while) yapılar tüm algoritmaları kurmaya yeter (yapısal programlama). do-while koşulu sonda denetlediği için gövdeyi en az bir kez çalıştırır; break döngüden çıkar, continue o turun kalanını atlar."
+    ],
+    [
+     "Diziler",
+     "Dizi, aynı türden elemanların bitişik bellekte indeksle tutulmasıdır. Sıfırdan başlayan dillerde n elemanlı dizinin son indeksi n − 1'dir. İki boyutlu dizide satır öncelikli yerleşimde M[i][j] adresi = taban + (i × sütun sayısı + j) × eleman boyutu."
+    ],
+    [
+     "Fonksiyonlar ve özyineleme",
+     "Fonksiyon, belirli bir işi yapan ve yeniden kullanılabilen kod bloğudur. Değerle aktarımda kopya gönderilir, başvuruyla aktarımda asıl değişken değişebilir. Özyinelemeli fonksiyonun bir temel durumu olmalıdır; yoksa çağrı yığını taşar."
+    ],
+    [
+     "Nesne yönelimli programlama",
+     "Sınıf şablon, nesne onun örneğidir. Dört temel ilke: kapsülleme (veriyi gizleme), kalıtım (is-a ilişkisi), çok biçimlilik (aynı arayüz, farklı davranış; aşırı yükleme ve geçersiz kılma) ve soyutlama. Yapıcı (constructor) nesne oluşturulurken çağrılır; soyut sınıftan doğrudan nesne üretilemez."
+    ],
+    [
+     "Çeviriciler ve hata türleri",
+     "Derleyici tüm kaynak kodu çalıştırmadan önce makine koduna çevirir; yorumlayıcı satır satır çevirip çalıştırır. Sözdizimi hatası çeviri sırasında, çalışma zamanı hatası (sıfıra bölme, dizi sınırı aşımı) yürütmede yakalanır; mantık hatası program çalıştığı hâlde yanlış sonuç vermesidir."
+    ]
+   ],
+   "mustKnow": [
+    "Karar = eşkenar dörtgen; giriş/çıkış = paralelkenar; işlem = dikdörtgen.",
+    "Algoritma özellikleri: sonluluk, belirlilik, giriş, çıkış, etkinlik.",
+    "do-while en az bir kez çalışır; while hiç çalışmayabilir.",
+    "break döngüyü bitirir, continue yalnız o turu atlar.",
+    "n elemanlı dizinin indeksleri 0 … n − 1.",
+    "Özyinelemede temel durum yoksa yığın taşması olur.",
+    "Kapsülleme = veri gizleme; kalıtım = is-a; kompozisyon = has-a.",
+    "Aşırı yükleme (overloading) aynı sınıfta farklı parametre; geçersiz kılma (overriding) alt sınıfta yeniden tanımlama.",
+    "Soyut sınıftan nesne üretilmez; arayüz yalnız sözleşme tanımlar.",
+    "Program çalışıyor ama sonuç yanlışsa mantık hatası vardır."
+   ],
+   "haps": [
+    {
+     "f": "İç içe döngü: i = 1..n, j = i..n kaç kez döner?",
+     "b": "n + (n − 1) + … + 1 = n(n + 1)/2. n = 4 için 10.",
+     "hot": true
+    },
+    {
+     "f": "Değerle ve başvuruyla aktarım farkı?",
+     "b": "Değerle: fonksiyon kopyayla çalışır, asıl değişken değişmez. Başvuruyla: fonksiyon asıl değişkenin adresiyle çalışır, değişiklik dışarı yansır.",
+     "hot": true
+    },
+    {
+     "f": "f(a, b) = b = 0 ise a, değilse f(b, a mod b) neyi hesaplar?",
+     "b": "Öklid algoritması: EBOB. f(48, 18) = 6."
+    },
+    {
+     "f": "Overloading mi overriding mi: alt sınıf üst sınıftaki yöntemi aynı imzayla yeniden yazıyor.",
+     "b": "Overriding (geçersiz kılma) — çalışma zamanı çok biçimliliği."
+    },
+    {
+     "f": "Kısa devre değerlendirme nedir?",
+     "b": "VE'de ilk koşul yanlışsa, VEYA'da ilk koşul doğruysa ikinci koşul hiç değerlendirilmez. (x ≠ 0 VE 10/x > 1) sıfıra bölme hatası vermez."
+    },
+    {
+     "f": "Satır öncelikli M[i][j] adres formülü?",
+     "b": "Taban + (i × sütun sayısı + j) × eleman boyutu (indeksler 0'dan başlar)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Akış şemalarında bir koşulun doğru ya da yanlış olmasına göre iki farklı yola ayrılmayı gösteren sembol hangisidir?",
+     "o": [
+      "Paralelkenar",
+      "Eşkenar dörtgen",
+      "Dikdörtgen",
+      "Yuvarlatılmış dikdörtgen (elips)",
+      "Küçük daire"
+     ],
+     "a": 1,
+     "e": "Karar (koşul) sembolü eşkenar dörtgendir ve evet/hayır çıkışları vardır. Paralelkenar giriş-çıkış, dikdörtgen işlem, elips başla-bitir, küçük daire bağlantı noktası için kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "toplam ← 0\ni 1'den 10'a kadar 2'şer artarak tekrarla:\n    toplam ← toplam + i\nyaz toplam\nAlgoritmanın çıktısı nedir?",
+     "o": [
+      "30",
+      "55",
+      "20",
+      "25",
+      "24"
+     ],
+     "a": 3,
+     "e": "i sırasıyla 1, 3, 5, 7, 9 değerlerini alır (11 sınırı aşar). Toplam 1 + 3 + 5 + 7 + 9 = 25. 30, çift sayıların (2–10) toplamıdır; 55 ise 1–10 arası tüm sayıların toplamıdır.",
+     "l": 1
+    },
+    {
+     "q": "x ← 1, sayac ← 0\nx < 100 olduğu sürece:\n    x ← x × 3\n    sayac ← sayac + 1\nyaz sayac\nÇıktı nedir?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "3",
+      "243"
+     ],
+     "a": 1,
+     "e": "x değerleri: 3 (sayac 1), 9 (2), 27 (3), 81 (4), 243 (5). 243 < 100 koşulu sağlanmadığından döngü biter ve 5 yazılır. 4, 81'de durulduğunu sanmaktan; 243 ise sayac yerine x'in yazılmasından kaynaklanır.",
+     "l": 2
+    },
+    {
+     "q": "A = [4, 7, 1, 9, 3] dizisinde (indeksler 0'dan başlar):\nenb ← A[0]\ni 1'den 4'e kadar:\n    eğer A[i] > enb ise enb ← A[i]\nDöngü içinde enb değişkenine kaç kez atama yapılır?",
+     "o": [
+      "3",
+      "1",
+      "4",
+      "5",
+      "2"
+     ],
+     "a": 4,
+     "e": "Başta enb = 4. i = 1: 7 > 4, atama (1). i = 2: 1 > 7 değil. i = 3: 9 > 7, atama (2). i = 4: 3 > 9 değil. Döngü içinde 2 atama yapılır; döngü öncesindeki ilk atama sayılmaz.",
+     "l": 2
+    },
+    {
+     "q": "fonksiyon f(n):\n    eğer n ≤ 1 ise döndür 1\n    değilse döndür n × f(n − 2)\nf(7) çağrısının sonucu kaçtır?",
+     "o": [
+      "105",
+      "5040",
+      "315",
+      "35",
+      "15"
+     ],
+     "a": 0,
+     "e": "f(7) = 7 × f(5) = 7 × 5 × f(3) = 7 × 5 × 3 × f(1) = 105 × 1 = 105. Bu fonksiyon tek sayıların çarpımını (çift faktöriyel) hesaplar. 5040, 7! değeridir ve n − 1 adımıyla karıştırıldığında bulunur.",
+     "l": 3
+    },
+    {
+     "q": "fonksiyon g(n):\n    eğer n = 0 ise döndür 0\n    değilse döndür (n mod 10) + g(n div 10)\ng(4725) değeri kaçtır? (div tam bölmedir.)",
+     "o": [
+      "17",
+      "5274",
+      "4",
+      "18",
+      "20"
+     ],
+     "a": 3,
+     "e": "Fonksiyon basamakları toplar: 5 + g(472) = 5 + 2 + g(47) = 5 + 2 + 7 + g(4) = 5 + 2 + 7 + 4 + g(0) = 18. 5274, sayıyı ters çevirme algoritmasının sonucudur; 4 yalnız ilk basamaktır.",
+     "l": 3
+    },
+    {
+     "q": "Bir sınıfın veri alanlarını private yaparak dışarıdan doğrudan erişimi engellemek ve bu verilere yalnızca get/set yöntemleriyle denetimli erişim sağlamak hangi nesne yönelimli ilkeyle ilgilidir?",
+     "o": [
+      "Kalıtım",
+      "Çok biçimlilik",
+      "Kapsülleme",
+      "Aşırı yükleme",
+      "Özyineleme"
+     ],
+     "a": 2,
+     "e": "Veri ile onu işleyen yöntemleri bir arada toplayıp iç durumu gizlemek kapsüllemedir (bilgi gizleme). Kalıtım sınıflar arası is-a ilişkisidir; çok biçimlilik aynı arayüzün farklı davranışıdır; özyineleme NYP ilkesi değildir.",
+     "l": 1
+    },
+    {
+     "q": "Sekil adlı üst sınıftan türeyen Daire ve Kare sınıflarının her biri alanHesapla() yöntemini kendine göre yeniden tanımlamıştır. Sekil türündeki bir değişkene hangi nesne atanmışsa onun yöntemi çalışmaktadır. Bu durum hangi kavramı örnekler?",
+     "o": [
+      "Çalışma zamanı çok biçimliliği (geçersiz kılma)",
+      "Aşırı yükleme (overloading)",
+      "Kapsülleme",
+      "Kompozisyon",
+      "Statik bağlama"
+     ],
+     "a": 0,
+     "e": "Alt sınıfların üst sınıf yöntemini aynı imzayla yeniden yazması geçersiz kılmadır (overriding); hangi yöntemin çalışacağı nesnenin türüne göre çalışma zamanında belirlenir (dinamik bağlama). Aşırı yükleme aynı ad, farklı parametre listesidir ve derleme zamanında çözülür.",
+     "l": 1
+    },
+    {
+     "q": "Bir araç kiralama yazılımında Araba sınıfı bir Motor nesnesini alan olarak içermektedir; motor arabanın parçasıdır ama araba bir motor türü değildir. Bu ilişki için en uygun tanım hangisidir?",
+     "o": [
+      "Kalıtım (is-a)",
+      "Çoklu kalıtım",
+      "Kompozisyon (has-a)",
+      "Geçersiz kılma",
+      "Soyut sınıf"
+     ],
+     "a": 2,
+     "e": "\"Araba bir motora sahiptir\" ifadesi has-a ilişkisidir ve kompozisyon/birleştirme ile modellenir. Kalıtım is-a ilişkisidir (\"Otomobil bir Araçtır\"). Araba'yı Motor'dan türetmek tasarım hatası olur.",
+     "l": 2
+    },
+    {
+     "q": "Aynı sınıf içinde topla(int a, int b) ve topla(double a, double b, double c) biçiminde aynı adlı iki yöntem tanımlanmıştır. Bu durum aşağıdakilerden hangisidir?",
+     "o": [
+      "Geçersiz kılma (overriding)",
+      "Kalıtım",
+      "Kapsülleme",
+      "Soyutlama",
+      "Aşırı yükleme (overloading)"
+     ],
+     "a": 4,
+     "e": "Aynı sınıfta aynı ada sahip ama parametre sayısı ya da türü farklı yöntemler aşırı yüklemedir; derleyici çağrıdaki argümanlara bakarak hangisinin çalışacağını seçer. Geçersiz kılma için alt sınıf ve aynı imza gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Soyut sınıflarla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Soyut sınıf gövdesiz (soyut) yöntemler içerebilir.",
+      "Soyut sınıftan new ile doğrudan nesne oluşturulabilir.",
+      "Soyut sınıf gövdeli yöntemler de içerebilir.",
+      "Soyut sınıftan türeyen somut sınıf soyut yöntemleri gerçeklemelidir.",
+      "Soyut sınıf türünden değişken, alt sınıf nesnesini gösterebilir."
+     ],
+     "a": 1,
+     "e": "Soyut sınıf eksik tanımlı bir şablondur; doğrudan örneklenemez, ancak alt sınıflar aracılığıyla kullanılır. Soyut ve somut yöntemleri bir arada barındırabilir; üst sınıf türündeki değişken alt sınıf nesnesini tutabilir (çok biçimlilik).",
+     "l": 2
+    },
+    {
+     "q": "yordam artir(x):\n    x ← x + 5\na ← 10\nartir(a)\nyaz a\nParametre değerle aktarılırsa ve başvuruyla aktarılırsa yazılan değerler sırasıyla nedir?",
+     "o": [
+      "15 ve 15",
+      "10 ve 10",
+      "15 ve 10",
+      "10 ve 15",
+      "5 ve 15"
+     ],
+     "a": 3,
+     "e": "Değerle aktarımda yordam a'nın kopyasıyla çalışır; kopya 15 olur ama a 10 kalır. Başvuruyla aktarımda yordam doğrudan a'nın bellek alanını değiştirir; a 15 olur.",
+     "l": 3
+    },
+    {
+     "q": "x ← 0\neğer (x ≠ 0 VE 10 / x > 1) ise yaz \"büyük\"\ndeğilse yaz \"değil\"\nKısa devre değerlendirme yapan bir dilde bu kodun davranışı nedir?",
+     "o": [
+      "Sıfıra bölme nedeniyle çalışma zamanı hatası oluşur.",
+      "\"değil\" yazılır; sıfıra bölme gerçekleşmez.",
+      "\"büyük\" yazılır.",
+      "Sözdizimi hatası nedeniyle derlenmez.",
+      "Sonsuz döngüye girer."
+     ],
+     "a": 1,
+     "e": "VE işleminde ilk koşul (x ≠ 0) yanlış olduğundan sonuç kesin olarak yanlıştır ve ikinci koşul hiç hesaplanmaz; 10 / 0 işlemi yapılmaz, \"değil\" yazılır. Kısa devre olmasaydı sıfıra bölme hatası alınabilirdi.",
+     "l": 3
+    },
+    {
+     "q": "(17 mod 5) × (17 div 5) + 2³ ifadesinin değeri kaçtır? (mod kalanı, div tam bölümü verir.)",
+     "o": [
+      "17",
+      "10",
+      "26",
+      "11",
+      "14"
+     ],
+     "a": 4,
+     "e": "17 mod 5 = 2, 17 div 5 = 3. 2 × 3 = 6; 2³ = 8; 6 + 8 = 14. Kuvvet ve çarpma toplamadan önce yapılır. 17, mod sonucunu 3 almaktan (3 × 3 + 8); diğer seçenekler mod, div ya da kuvvetin yanlış hesaplanmasının ürünüdür.",
+     "l": 1
+    },
+    {
+     "q": "A = 5, B = 8, C = 3 iken (A < B) VE DEĞİL(C > A) VEYA (B = C) ifadesinin sonucu nedir? (Öncelik: DEĞİL, VE, VEYA.)",
+     "o": [
+      "Doğru",
+      "Yanlış",
+      "Tanımsız",
+      "Sözdizimi hatası",
+      "A'nın değerine eşit"
+     ],
+     "a": 0,
+     "e": "A < B → Doğru. C > A → 3 > 5 Yanlış; DEĞİL ile Doğru. Doğru VE Doğru = Doğru. B = C → Yanlış. Doğru VEYA Yanlış = Doğru.",
+     "l": 2
+    },
+    {
+     "q": "sayac ← 0\ni 1'den 4'e kadar:\n    j i'den 4'e kadar:\n        sayac ← sayac + 1\nyaz sayac\nÇıktı kaçtır?",
+     "o": [
+      "16",
+      "4",
+      "6",
+      "10",
+      "8"
+     ],
+     "a": 3,
+     "e": "i = 1 iken j 1–4 (4 tur), i = 2 iken 2–4 (3), i = 3 iken 3–4 (2), i = 4 iken yalnız 4 (1). Toplam 4 + 3 + 2 + 1 = 10 = n(n + 1)/2. 16, iç döngünün her seferinde 1'den başladığı varsayımıyla bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir algoritmanın taşıması gereken temel özelliklerden biri değildir?",
+     "o": [
+      "Sonlu sayıda adımda bitmesi",
+      "Her adımının açık ve tek anlamlı olması",
+      "Belirli bir programlama diliyle yazılmış olması",
+      "En az bir çıktı üretmesi",
+      "Adımlarının uygulanabilir olması"
+     ],
+     "a": 2,
+     "e": "Algoritma dilden bağımsızdır; sözde kod, akış şeması ya da doğal dille ifade edilebilir. Sonluluk, belirlilik, çıktı ve etkinlik temel özelliklerdir.",
+     "l": 1
+    },
+    {
+     "q": "Derleyici ile yorumlayıcı karşılaştırmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Derleyici kaynak kodun tamamını çalıştırmadan önce hedef koda çevirir; yorumlayıcı kodu satır satır çevirip çalıştırır.",
+      "Yorumlayıcı bağımsız çalıştırılabilir dosya üretir, derleyici üretmez.",
+      "Derlenmiş programlar her çalıştırmada yeniden çevrilir.",
+      "Yorumlayıcıda sözdizimi hataları hiçbir zaman bulunmaz.",
+      "Derleyici yalnızca nesne yönelimli dillerde kullanılır."
+     ],
+     "a": 0,
+     "e": "Derleyici bir kez çevirip çalıştırılabilir kod üretir; program sonra çeviri olmadan çalışır ve genellikle hızlıdır. Yorumlayıcı çeviri ile yürütmeyi birlikte yapar, hata ayıklaması kolaydır. Diğer seçenekler bu ilişkiyi tersine çevirir ya da yanlış kısıt getirir.",
+     "l": 1
+    },
+    {
+     "q": "Programlama dili ile paradigması eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Prolog – mantıksal",
+      "Haskell – fonksiyonel",
+      "SQL – nesne yönelimli",
+      "C – yordamsal (prosedürel)",
+      "Java – nesne yönelimli"
+     ],
+     "a": 2,
+     "e": "SQL, ne istendiğini tanımlayıp nasıl yapılacağını sisteme bırakan bildirimsel (declarative) bir sorgu dilidir; nesne yönelimli değildir. Prolog mantıksal, Haskell saf fonksiyonel, C yordamsal, Java nesne yönelimli dillerin tipik örnekleridir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrencinin yazdığı not ortalaması programı hatasız derlenip çalışmakta, ancak 70, 80 ve 90 notları için ortalamayı 210 olarak göstermektedir. Programdaki hatanın türü nedir?",
+     "o": [
+      "Sözdizimi hatası",
+      "Çalışma zamanı hatası",
+      "Derleyici hatası",
+      "Bağlayıcı (linker) hatası",
+      "Mantık hatası"
+     ],
+     "a": 4,
+     "e": "Program çalışıyor ama yanlış sonuç veriyor: Toplam bölüm sayısına bölünmemiştir. Bu mantık hatasıdır ve ancak test ve izleme ile bulunur. Sözdizimi hatası programın derlenmesini, çalışma zamanı hatası programın beklenmedik biçimde sonlanmasını sağlar.",
+     "l": 1
+    },
+    {
+     "q": "İndeksleri 0'dan başlayan 10 elemanlı bir A dizisinde A[10] elemanına erişilmeye çalışılması aşağıdakilerden hangisine yol açar?",
+     "o": [
+      "Dizinin son elemanının okunması",
+      "Dizi sınırı aşımı (çalışma zamanı hatası)",
+      "Sözdizimi hatası",
+      "Dizinin ilk elemanının okunması",
+      "Dizinin otomatik büyümesi"
+     ],
+     "a": 1,
+     "e": "Geçerli indeksler 0–9'dur; A[10] dizi dışıdır. Java, C# ve Python gibi diller bunu çalışma zamanında istisnayla yakalar; C'de ise tanımsız davranış ve güvenlik açığı (taşma) doğabilir. Son eleman A[9]'dur.",
+     "l": 1
+    },
+    {
+     "q": "M dizisi 3 satır × 4 sütunlu, satır öncelikli olarak bellekte saklanmaktadır; her eleman 4 bayt, M[0][0]'ın adresi 1000'dir. İndeksler 0'dan başladığına göre M[2][1] elemanının adresi kaçtır?",
+     "o": [
+      "1020",
+      "1032",
+      "1040",
+      "1036",
+      "1009"
+     ],
+     "a": 3,
+     "e": "Satır öncelikli adres = taban + (i × sütun sayısı + j) × boyut = 1000 + (2 × 4 + 1) × 4 = 1000 + 36 = 1036. 1020 sütun öncelikli formülle ((1 × 3 + 2) × 4), 1032 sütun indeksini unutarak, 1040 sütun indeksini 1'den başlatarak, 1009 eleman boyutuyla çarpmayı unutarak bulunur.",
+     "l": 3
+    },
+    {
+     "q": "a ← 7, b ← 3\na ← a + b\nb ← a − b\na ← a − b\nKod çalıştıktan sonra a ve b sırasıyla nedir?",
+     "o": [
+      "7 ve 3",
+      "3 ve 7",
+      "10 ve 7",
+      "3 ve 3",
+      "10 ve 3"
+     ],
+     "a": 1,
+     "e": "a = 10; b = 10 − 3 = 7; a = 10 − 7 = 3. Kod geçici değişken kullanmadan iki değeri yer değiştirir (takas). 10 ve 7, son satırın atlanmasıyla bulunur.",
+     "l": 2
+    },
+    {
+     "q": "n ← 153, s ← 0\nn > 0 olduğu sürece:\n    d ← n mod 10\n    s ← s × 10 + d\n    n ← n div 10\nyaz s\nÇıktı nedir?",
+     "o": [
+      "153",
+      "9",
+      "315",
+      "135",
+      "351"
+     ],
+     "a": 4,
+     "e": "Tur 1: d = 3, s = 3, n = 15. Tur 2: d = 5, s = 35, n = 1. Tur 3: d = 1, s = 351, n = 0. Algoritma sayıyı ters çevirir. 9, basamakların toplamıdır (s ← s + d olsaydı).",
+     "l": 3
+    },
+    {
+     "q": "Temel durumu (durma koşulu) tanımlanmamış özyinelemeli bir fonksiyon çağrıldığında en olası sonuç hangisidir?",
+     "o": [
+      "Çağrı yığınının taşması (stack overflow)",
+      "Sözdizimi hatası",
+      "Fonksiyonun hiç çağrılmaması",
+      "Bellek sızıntısının derleme zamanında bildirilmesi",
+      "Fonksiyonun tek bir kez çalışıp sonlanması"
+     ],
+     "a": 0,
+     "e": "Her özyinelemeli çağrı yığına yeni bir çerçeve ekler; durma koşulu yoksa çağrılar sonsuza dek sürer ve yığın belleği tükenir. Kod sözdizimi bakımından doğru olabildiğinden derleme hatası alınmaz.",
+     "l": 2
+    },
+    {
+     "q": "Döngü yapılarıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "while döngüsü koşulu sonda denetler.",
+      "for döngüsü yalnızca sonsuz döngüler için kullanılır.",
+      "break ifadesi döngünün yalnız o anki turunu atlar.",
+      "do-while döngüsünde gövde, koşul baştan yanlış olsa bile en az bir kez çalışır.",
+      "continue ifadesi programı sonlandırır."
+     ],
+     "a": 3,
+     "e": "do-while sonda denetimli döngüdür; gövde önce çalışır, sonra koşula bakılır. while başta denetimlidir. break döngüden tamamen çıkar; o turun kalanını atlayan continue'dur.",
+     "l": 1
+    },
+    {
+     "q": "i 1'den 6'ya kadar:\n    eğer i mod 2 = 0 ise sonraki tura geç (continue)\n    eğer i = 5 ise döngüden çık (break)\n    yaz i\nEkrana yazılan sayılar hangileridir?",
+     "o": [
+      "1, 3 ve 5",
+      "2 ve 4",
+      "1 ve 3",
+      "1, 2, 3 ve 4",
+      "Yalnız 1"
+     ],
+     "a": 2,
+     "e": "i = 1: tek, 5 değil → yaz 1. i = 2: continue. i = 3: yaz 3. i = 4: continue. i = 5: break, yazılmadan çıkılır. i = 6'ya hiç gelinmez. Çıktı 1 ve 3'tür.",
+     "l": 3
+    },
+    {
+     "q": "Bir sınıftan nesne oluşturulurken otomatik olarak çağrılan, genellikle sınıfla aynı adı taşıyan ve nesnenin ilk değerlerini atayan yönteme ne ad verilir?",
+     "o": [
+      "Yapıcı (constructor)",
+      "Yıkıcı (destructor)",
+      "Erişimci (getter)",
+      "Arayüz (interface)",
+      "Statik alan"
+     ],
+     "a": 0,
+     "e": "Yapıcı nesne oluşturulurken çalışır ve alanlara ilk değer verir. Yıkıcı nesne yok edilirken çağrılır. Getter bir alanın değerini döndüren yöntemdir; arayüz gövdesiz yöntem sözleşmesidir.",
+     "l": 1
+    },
+    {
+     "q": "Java benzeri bir dilde protected erişim belirleyicisiyle tanımlanmış bir alana aşağıdakilerden hangisi erişebilir?",
+     "o": [
+      "Yalnızca tanımlandığı sınıf",
+      "Programdaki tüm sınıflar ve ilgisiz dış kodlar",
+      "Tanımlandığı sınıf ve ondan türeyen alt sınıflar",
+      "Yalnızca aynı nesnenin yapıcısı",
+      "Hiçbir sınıf"
+     ],
+     "a": 2,
+     "e": "private yalnız sınıfın kendisine, protected sınıfa ve alt sınıflarına (Java'da ayrıca aynı pakete), public herkese erişim verir. Bu düzeyler kapsülleme ilkesinin uygulanmasını sağlar.",
+     "l": 2
+    },
+    {
+     "q": "fonksiyon h(a, b):\n    eğer b = 0 ise döndür a\n    değilse döndür h(b, a mod b)\nh(48, 18) çağrısının sonucu ve fonksiyonun hesapladığı değer hangisidir?",
+     "o": [
+      "144 – en küçük ortak kat",
+      "6 – en küçük ortak kat",
+      "3 – en büyük ortak bölen",
+      "18 – en büyük ortak bölen",
+      "6 – en büyük ortak bölen"
+     ],
+     "a": 4,
+     "e": "h(48, 18) → h(18, 12) → h(12, 6) → h(6, 0) → 6. Bu Öklid algoritmasıdır ve EBOB'u bulur. EKOK, a × b / EBOB = 48 × 18 / 6 = 144 ile hesaplanır ama bu fonksiyon onu döndürmez.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "bil_veri_yapilari",
+   "title": "Veri Yapıları ve Algoritma Analizi",
+   "minutes": 9,
+   "summary": [
+    [
+     "Algoritma analizi ve Big-O",
+     "Algoritmanın çalışma süresi ve bellek gereksinimi girdi boyutu n'ye göre büyüme hızıyla ifade edilir. Big-O üst sınırı gösterir; sabitler ve düşük dereceli terimler atılır (3n² + 5n + 100 → O(n²)). Büyüme sırası: O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ) < O(n!)."
+    ],
+    [
+     "Yığın (stack)",
+     "Son giren ilk çıkar (LIFO) ilkesiyle çalışır; temel işlemler push, pop ve peek (top) O(1)'dir. Fonksiyon çağrıları, geri al (undo), parantez denetimi, sonek (postfix) ifade hesaplama ve derinlik öncelikli arama yığın kullanır."
+    ],
+    [
+     "Kuyruk (queue)",
+     "İlk giren ilk çıkar (FIFO) ilkesiyle çalışır; ekleme arkadan (enqueue), çıkarma önden (dequeue) yapılır. Yazıcı iş sırası, CPU hazır kuyruğu ve genişlik öncelikli arama kuyruk kullanır. Dairesel kuyruk dizideki boş yerleri yeniden kullanır; öncelik kuyruğu genellikle yığın ağacı (heap) ile gerçeklenir."
+    ],
+    [
+     "Bağlı liste",
+     "Her düğüm veri ve bir sonraki düğümün adresini tutar; bellekte bitişik olmak zorunda değildir. Boyutu dinamiktir, bilinen konumda ekleme-silme kaydırma gerektirmez; ancak i. elemana erişim O(n)'dir. Çift yönlü listede her düğüm önceki ve sonraki adresleri, dairesel listede son düğüm ilk düğümü gösterir."
+    ],
+    [
+     "Ağaçlar",
+     "İkili arama ağacında (BST) sol alt ağaç kökten küçük, sağ alt ağaç büyük değerleri tutar; inorder (sol-kök-sağ) dolaşma sıralı çıktı verir. Preorder kök-sol-sağ, postorder sol-sağ-kök sırasıdır. Yüksekliği h olan ikili ağaçta en çok 2ʰ⁺¹ − 1 düğüm bulunur. AVL gibi dengeli ağaçlar arama, ekleme ve silmeyi O(log n)'de tutar."
+    ],
+    [
+     "Heap (yığın ağacı)",
+     "Tam ikili ağaçtır; max-heap'te her düğüm çocuklarından büyük ya da eşittir. Dizide 0 tabanlı indekste i. düğümün çocukları 2i + 1 ve 2i + 2, ebeveyni (i − 1) div 2'dir. En büyük elemana O(1)'de erişilir, ekleme ve silme O(log n)'dir."
+    ],
+    [
+     "Graflar",
+     "Graf düğümler (V) ve kenarlardan (E) oluşur. Komşuluk matrisi O(V²), komşuluk listesi O(V + E) yer kaplar. Genişlik öncelikli arama (BFS) kuyruk, derinlik öncelikli arama (DFS) yığın kullanır. Yönsüz grafta derecelerin toplamı 2E'dir; n düğümlü tam grafta n(n − 1)/2 kenar vardır. Dijkstra negatif olmayan ağırlıklarla en kısa yolu, Prim ve Kruskal en küçük kapsayan ağacı bulur."
+    ],
+    [
+     "Arama algoritmaları",
+     "Doğrusal arama sırasız dizide O(n)'dir. İkili arama sıralı dizide her adımda aralığı yarıya indirir ve O(log n)'dir; n = 1000 için en çok 10 karşılaştırma yeter. Hash tablosunda ortalama erişim O(1)'dir; çakışmalar zincirleme ya da açık adresleme (doğrusal yoklama) ile çözülür."
+    ],
+    [
+     "Sıralama algoritmaları",
+     "Kabarcık, seçmeli ve eklemeli sıralama O(n²)'dir; eklemeli ve bayraklı kabarcık sıralı girdide O(n)'ye iner. Birleştirme sıralaması her durumda O(n log n), kararlı ama O(n) ek bellek ister. Hızlı sıralama ortalama O(n log n), kötü pivot seçiminde O(n²)'dir. Yığın sıralaması O(n log n) ve yerindedir ama kararlı değildir."
+    ]
+   ],
+   "mustKnow": [
+    "Yığın LIFO (push/pop), kuyruk FIFO (enqueue/dequeue).",
+    "BFS kuyruk, DFS yığın (ya da özyineleme) kullanır.",
+    "BST'de inorder dolaşma sıralı çıktı verir.",
+    "Preorder: kök-sol-sağ; inorder: sol-kök-sağ; postorder: sol-sağ-kök.",
+    "Heap dizisinde (0 tabanlı) çocuklar 2i + 1 ve 2i + 2.",
+    "İkili arama sıralı dizi ister; O(log n); 1000 elemanda en çok 10 karşılaştırma.",
+    "Birleştirme sıralaması her durumda O(n log n) ve kararlıdır.",
+    "Hızlı sıralamanın en kötü durumu O(n²); seçmeli sıralama her durumda O(n²).",
+    "Tam grafta kenar sayısı n(n − 1)/2; derece toplamı = 2 × kenar sayısı.",
+    "Dijkstra negatif ağırlıkla çalışmaz; Prim ve Kruskal en küçük kapsayan ağaç bulur."
+   ],
+   "haps": [
+    {
+     "f": "Sıralama algoritmalarının en kötü durumları?",
+     "b": "Kabarcık, seçmeli, eklemeli, hızlı: O(n²). Birleştirme ve yığın sıralaması: O(n log n).",
+     "hot": true
+    },
+    {
+     "f": "Infix A + B × C − D'nin postfix karşılığı?",
+     "b": "A B C × + D −. Çarpma önce yapılır; eşit öncelikli + ve − soldan sağa işlenir.",
+     "hot": true
+    },
+    {
+     "f": "Kararlı (stable) sıralama nedir?",
+     "b": "Eşit anahtarlı elemanların ilk sırasını koruyan sıralama. Kararlı: kabarcık, eklemeli, birleştirme. Kararsız: seçmeli, hızlı, yığın."
+    },
+    {
+     "f": "Komşuluk matrisi mi listesi mi?",
+     "b": "Seyrek grafta liste (O(V + E) yer); yoğun grafta ya da sık 'kenar var mı?' sorgusunda matris (O(1) sorgu, O(V²) yer)."
+    },
+    {
+     "f": "for i = 1..n içinde j = 1; j < n iken j ← 2j döngüsünün karmaşıklığı?",
+     "b": "Dış döngü n, iç döngü log n kez döner: O(n log n)."
+    },
+    {
+     "f": "Hash çakışması nasıl çözülür?",
+     "b": "Zincirleme (aynı yuvadaki elemanları bağlı listede tutma) ya da açık adresleme (doğrusal yoklama: sonraki boş yuvaya yerleştirme)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir metin düzenleyicideki \"geri al\" (undo) özelliği, son yapılan işlemin ilk geri alınması ilkesine dayanır. Bu özelliği gerçeklemek için en uygun veri yapısı hangisidir?",
+     "o": [
+      "Kuyruk (queue)",
+      "İkili arama ağacı",
+      "Hash tablosu",
+      "Graf",
+      "Yığın (stack)"
+     ],
+     "a": 4,
+     "e": "Son yapılan işlem ilk geri alınır: Bu LIFO ilkesidir ve yığınla gerçeklenir. Kuyruk FIFO'dur ve ilk yapılan işlemi önce geri alırdı. Ağaç, hash tablosu ve graf sıralı geri alma ilişkisi için doğal değildir.",
+     "l": 1
+    },
+    {
+     "q": "Boş bir yığına sırasıyla push(5), push(3), pop(), push(7), push(2), pop(), pop() işlemleri uygulanıyor. Çıkarılan elemanların sırası ve son durumda yığının tepesindeki eleman hangisidir?",
+     "o": [
+      "3, 2, 7 – tepe 5",
+      "3, 7, 2 – tepe 5",
+      "5, 3, 7 – tepe 2",
+      "3, 2, 7 – yığın boş",
+      "2, 7, 3 – tepe 5"
+     ],
+     "a": 0,
+     "e": "push(5): [5]; push(3): [5, 3]; pop → 3; push(7): [5, 7]; push(2): [5, 7, 2]; pop → 2; pop → 7. Kalan [5], tepe 5. Çıkarma sırası 3, 2, 7'dir.",
+     "l": 2
+    },
+    {
+     "q": "Boş bir kuyruğa sırasıyla A, B, C eklenmiş; ardından bir eleman çıkarılmış, D eklenmiş ve bir eleman daha çıkarılmıştır. Kuyruğun önündeki (ilk çıkacak) eleman hangisidir?",
+     "o": [
+      "D",
+      "B",
+      "A",
+      "C",
+      "Kuyruk boştur"
+     ],
+     "a": 3,
+     "e": "Kuyruk FIFO'dur. A, B, C eklenince [A, B, C]; çıkarma A'yı alır: [B, C]; D eklenir: [B, C, D]; çıkarma B'yi alır: [C, D]. Önde C vardır. D, yığın mantığıyla düşünüldüğünde seçilen çeldiricidir.",
+     "l": 2
+    },
+    {
+     "q": "Sonek (postfix) gösterimdeki 6 2 3 + × 4 − ifadesinin değeri kaçtır?",
+     "o": [
+      "11",
+      "30",
+      "26",
+      "16",
+      "20"
+     ],
+     "a": 2,
+     "e": "Yığınla hesap: 6, 2, 3 yığına; + gelince 2 + 3 = 5 → [6, 5]; × gelince 6 × 5 = 30 → [30]; 4 yığına; − gelince 30 − 4 = 26. 30, son çıkarmanın atlanmasıyla; 11 ve 16 işlem sırasının soldan okunarak bozulmasıyla bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Ara ek (infix) gösterimdeki A + B × C − D ifadesinin sonek (postfix) karşılığı hangisidir?",
+     "o": [
+      "A B C × + D −",
+      "A B + C × D −",
+      "A B C D × + −",
+      "+ A − × B C D",
+      "A B C + × D −"
+     ],
+     "a": 0,
+     "e": "Çarpma toplamadan önce yapılır: B × C → B C ×. Sonra A + (B C ×) → A B C × +. Eşit öncelikli + ve − soldan sağa işlendiğinden en son D çıkarılır: A B C × + D −. A B + C × D −, (A + B) × C − D ifadesine karşılık gelir; '+ A − × B C D' önek biçiminde bir gösterimdir.",
+     "l": 3
+    },
+    {
+     "q": "Boş bir ikili arama ağacına sırasıyla 50, 30, 70, 20, 40, 60, 80 değerleri ekleniyor. Bu ağacın preorder (kök-sol-sağ) dolaşımı hangisidir?",
+     "o": [
+      "20, 30, 40, 50, 60, 70, 80",
+      "20, 40, 30, 60, 80, 70, 50",
+      "50, 30, 20, 40, 70, 60, 80",
+      "50, 30, 70, 20, 40, 60, 80",
+      "50, 70, 80, 60, 30, 40, 20"
+     ],
+     "a": 2,
+     "e": "Kök 50; solunda 30 (çocukları 20 ve 40), sağında 70 (çocukları 60 ve 80). Preorder: 50, sonra sol alt ağaç (30, 20, 40), sonra sağ alt ağaç (70, 60, 80). İkinci seçenek inorder (sıralı), üçüncüsü postorder, dördüncüsü düzey sırası (BFS) dolaşımıdır.",
+     "l": 3
+    },
+    {
+     "q": "İkili arama ağacındaki değerleri küçükten büyüğe sıralı biçimde veren dolaşma yöntemi hangisidir?",
+     "o": [
+      "Preorder (kök-sol-sağ)",
+      "Postorder (sol-sağ-kök)",
+      "Düzey sırası (level order)",
+      "Ters preorder",
+      "Inorder (sol-kök-sağ)"
+     ],
+     "a": 4,
+     "e": "BST'de her düğümün solundakiler küçük, sağındakiler büyüktür; önce sol, sonra kök, sonra sağ ziyaret edildiğinde değerler artan sırada çıkar. Diğer dolaşmalar ağacın yapısını yansıtır, sıralı çıktı vermez.",
+     "l": 1
+    },
+    {
+     "q": "Kökün derinliği 0 kabul edildiğinde yüksekliği 4 olan bir ikili ağaçta bulunabilecek en fazla düğüm sayısı kaçtır?",
+     "o": [
+      "16",
+      "31",
+      "15",
+      "32",
+      "63"
+     ],
+     "a": 1,
+     "e": "Derinliği d olan düzeyde en çok 2ᵈ düğüm bulunur: 1 + 2 + 4 + 8 + 16 = 31 = 2⁴⁺¹ − 1. 16 yalnızca son düzeydeki yaprak sayısıdır; 15 yüksekliği 3 olan ağacın üst sınırıdır; 63 yükseklik 5 içindir.",
+     "l": 2
+    },
+    {
+     "q": "0 tabanlı dizide saklanan [90, 70, 80, 30, 60, 50, 40] max-heap'inde 70 değerli düğümün çocukları hangileridir?",
+     "o": [
+      "80 ve 30",
+      "50 ve 40",
+      "60 ve 50",
+      "30 ve 60",
+      "90 ve 80"
+     ],
+     "a": 3,
+     "e": "70 indeks 1'dedir. Çocukları 2 × 1 + 1 = 3 ve 2 × 1 + 2 = 4 indekslerindeki 30 ve 60'tır. 50 ve 40, indeks 2'deki 80'in çocuklarıdır. 90 ise 70'in ebeveynidir.",
+     "l": 2
+    },
+    {
+     "q": "Bağlı listelerle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Düğümlerin bellekte bitişik olması gerekmez.",
+      "Tek yönlü bağlı listede i. elemana erişim O(1) sürede yapılır.",
+      "Konumu bilinen bir düğümden sonra ekleme, elemanları kaydırmadan yapılabilir.",
+      "Her düğüm, veriye ek olarak işaretçi için de bellek kullanır.",
+      "Çift yönlü listede bir düğümden hem öncekine hem sonrakine geçilebilir."
+     ],
+     "a": 1,
+     "e": "Bağlı listede indeksle doğrudan erişim yoktur; i. elemana ulaşmak için baştan itibaren i düğüm dolaşılır, bu O(n)'dir. O(1) erişim dizilere özgüdür. Diğer ifadeler bağlı listenin doğru özellikleridir.",
+     "l": 2
+    },
+    {
+     "q": "Komşulukları A: B, C; B: D; C: D, E; D: F; E: F olan yönlü grafta A'dan başlayan derinlik öncelikli arama (DFS), komşuları alfabetik sırayla ziyaret ederse düğümler hangi sırayla ziyaret edilir?",
+     "o": [
+      "A, B, C, D, E, F",
+      "A, C, E, F, D, B",
+      "A, B, D, C, E, F",
+      "A, B, C, D, F, E",
+      "A, B, D, F, C, E"
+     ],
+     "a": 4,
+     "e": "A → B (ilk komşu) → D → F (F'nin komşusu yok, geri dön) → D bitti → B bitti → A'nın sıradaki komşusu C → C'nin komşusu D zaten ziyaret edildi → E → F ziyaret edilmiş. Sıra A, B, D, F, C, E. A, B, C, D, E, F genişlik öncelikli (BFS) sırasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Genişlik öncelikli arama (BFS) ve derinlik öncelikli arama (DFS) algoritmalarının gerçeklenmesinde sırasıyla hangi yardımcı veri yapıları kullanılır?",
+     "o": [
+      "Kuyruk ve yığın",
+      "Yığın ve kuyruk",
+      "Yığın ve yığın",
+      "Hash tablosu ve kuyruk",
+      "Öncelik kuyruğu ve bağlı liste"
+     ],
+     "a": 0,
+     "e": "BFS önce yakın düğümleri ziyaret eder; keşfedilen düğümler FIFO kuyrukta bekler. DFS bir yolu sonuna kadar izleyip geri döner; bu LIFO yığınla ya da özyinelemeyle (çağrı yığını) sağlanır.",
+     "l": 1
+    },
+    {
+     "q": "6 düğümlü yönsüz tam bir grafta (her düğüm çifti arasında kenar olan) kaç kenar vardır?",
+     "o": [
+      "30",
+      "36",
+      "12",
+      "15",
+      "6"
+     ],
+     "a": 3,
+     "e": "Tam grafta kenar sayısı n(n − 1)/2 = 6 × 5 / 2 = 15. 30, kenarların iki kez sayılmasıyla (yönlü tam graf) bulunur; 36 = 6², düğüm çiftlerinin kendileriyle birlikte sayılmasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Yönsüz basit bir grafta 7 kenar bulunmaktadır. Bu graftaki tüm düğümlerin derecelerinin toplamı kaçtır?",
+     "o": [
+      "7",
+      "21",
+      "14",
+      "28",
+      "Düğüm sayısı bilinmeden hesaplanamaz"
+     ],
+     "a": 2,
+     "e": "Her kenar iki uç düğümün derecesine birer katkı yapar; bu nedenle derecelerin toplamı 2 × kenar sayısı = 14'tür (el sıkışma önermesi). Toplam, düğüm sayısından bağımsızdır.",
+     "l": 2
+    },
+    {
+     "q": "10.000 düğümlü ve yaklaşık 20.000 kenarlı seyrek bir sosyal ağ grafı bellekte saklanacaktır. Bellek kullanımı bakımından en uygun gösterim ve yer karmaşıklığı hangisidir?",
+     "o": [
+      "Komşuluk listesi – O(V + E)",
+      "Komşuluk matrisi – O(V²)",
+      "Komşuluk matrisi – O(V + E)",
+      "Komşuluk listesi – O(V²)",
+      "Kenar matrisi – O(E²)"
+     ],
+     "a": 0,
+     "e": "Komşuluk matrisi her düğüm çifti için yer ayırır: 10.000² = 10⁸ hücre, büyük kısmı boş. Komşuluk listesi yalnızca var olan kenarları saklar ve O(V + E) yer kaplar; seyrek graflar için uygundur.",
+     "l": 2
+    },
+    {
+     "q": "En kısa yol algoritmalarıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Dijkstra algoritması tek kaynaktan tüm düğümlere en kısa yolları bulur.",
+      "Ağırlıksız grafta BFS, kaynaktan en az kenarlı yolları bulur.",
+      "Dijkstra algoritması negatif ağırlıklı kenar içeren graflarda her zaman doğru sonuç verir.",
+      "Bellman-Ford algoritması negatif ağırlıklı kenarlarla çalışabilir.",
+      "Dijkstra algoritması öncelik kuyruğuyla verimli biçimde gerçeklenebilir."
+     ],
+     "a": 2,
+     "e": "Dijkstra, kesinleşen bir düğümün uzaklığının sonradan azalmayacağını varsayar; negatif ağırlık bu varsayımı bozar ve yanlış sonuç doğurabilir. Negatif ağırlıklar için Bellman-Ford kullanılır. Diğer ifadeler doğrudur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki algoritmalardan hangisi ağırlıklı bir grafın en küçük kapsayan ağacını (minimum spanning tree) bulmak için kullanılmaz?",
+     "o": [
+      "Prim",
+      "Kruskal",
+      "Borůvka",
+      "Her biri kullanılır",
+      "Dijkstra"
+     ],
+     "a": 4,
+     "e": "Prim, Kruskal ve Borůvka en küçük kapsayan ağaç algoritmalarıdır. Dijkstra ise tek kaynaktan en kısa yolları bulur; ürettiği en kısa yol ağacı, toplam kenar ağırlığı en küçük kapsayan ağaçla aynı olmak zorunda değildir.",
+     "l": 2
+    },
+    {
+     "q": "Sıralı 1000 elemanlı bir dizide ikili arama ile bir eleman aranmaktadır. En kötü durumda yapılacak en fazla karşılaştırma sayısı yaklaşık kaçtır?",
+     "o": [
+      "500",
+      "10",
+      "100",
+      "20",
+      "1000"
+     ],
+     "a": 1,
+     "e": "Her karşılaştırma arama aralığını yarıya indirir: 2¹⁰ = 1024 > 1000 olduğundan en çok yaklaşık 10 adım yeterlidir (⌈log₂(1001)⌉ = 10). 1000 doğrusal aramanın en kötü durumu, 500 ortalama durumudur.",
+     "l": 2
+    },
+    {
+     "q": "[3, 8, 15, 21, 34, 42, 57, 63, 70] dizisinde (indeksler 0–8) 57 değeri ikili aramayla aranıyor; orta indeks (alt + üst) div 2 ile bulunuyor. Aranan değer hangi elemanlarla sırasıyla karşılaştırılır?",
+     "o": [
+      "34, 63, 57",
+      "21, 42, 57",
+      "34, 42, 57",
+      "34, 57",
+      "42, 57"
+     ],
+     "a": 3,
+     "e": "alt = 0, üst = 8 → orta 4 → 34 < 57, alt = 5. alt = 5, üst = 8 → orta 6 → 57 bulundu. İki karşılaştırma yeterlidir. 34, 63, 57 sıralaması orta indeksi yukarı yuvarlamaktan doğar.",
+     "l": 2
+    },
+    {
+     "q": "[5, 1, 4, 2, 8] dizisine kabarcık sıralamasının (artan sırada) yalnızca birinci geçişi uygulanırsa dizi hangi duruma gelir?",
+     "o": [
+      "[1, 2, 4, 5, 8]",
+      "[1, 4, 2, 5, 8]",
+      "[1, 5, 4, 2, 8]",
+      "[1, 4, 5, 2, 8]",
+      "[5, 1, 4, 2, 8]"
+     ],
+     "a": 1,
+     "e": "Komşu çiftler karşılaştırılır: (5, 1) takas → [1, 5, 4, 2, 8]; (5, 4) takas → [1, 4, 5, 2, 8]; (5, 2) takas → [1, 4, 2, 5, 8]; (5, 8) takas yok. İlk geçiş sonunda en büyük eleman (8) zaten sondadır, 5 yerine oturmuştur. Tam sıralı dizi ancak sonraki geçişlerle elde edilir.",
+     "l": 2
+    },
+    {
+     "q": "[29, 10, 14, 37, 13] dizisine seçmeli sıralamanın (artan, her geçişte kalan kısmın en küçüğünü başa alan) ilk iki geçişi uygulanırsa dizi hangi duruma gelir?",
+     "o": [
+      "[10, 14, 13, 29, 37]",
+      "[10, 29, 14, 37, 13]",
+      "[10, 13, 29, 37, 14]",
+      "[10, 14, 29, 37, 13]",
+      "[10, 13, 14, 37, 29]"
+     ],
+     "a": 4,
+     "e": "1. geçiş: En küçük 10, 29 ile yer değiştirir → [10, 29, 14, 37, 13]. 2. geçiş: Kalan [29, 14, 37, 13] içinde en küçük 13, 29 ile yer değiştirir → [10, 13, 14, 37, 29]. Üçüncü seçenek yalnızca ilk geçişin sonucudur.",
+     "l": 3
+    },
+    {
+     "q": "Hangi sıralama algoritması, girdi zaten sıralı olduğunda en iyi durumda O(n) sürede çalışır?",
+     "o": [
+      "Eklemeli sıralama (insertion sort)",
+      "Seçmeli sıralama (selection sort)",
+      "Birleştirme sıralaması (merge sort)",
+      "Yığın sıralaması (heap sort)",
+      "Bayraksız klasik kabarcık sıralaması"
+     ],
+     "a": 0,
+     "e": "Eklemeli sıralamada sıralı girdide her eleman yalnızca bir kez öncekiyle karşılaştırılır; toplam n − 1 karşılaştırma yapılır. Seçmeli sıralama her durumda en küçüğü aramak için O(n²) karşılaştırma yapar; birleştirme ve yığın sıralaması O(n log n)'dir; kabarcık sıralaması ancak takas yapılmadığını izleyen bayrakla O(n)'ye iner.",
+     "l": 2
+    },
+    {
+     "q": "Birleştirme sıralaması (merge sort) ile ilgili hangisi doğrudur?",
+     "o": [
+      "Yerinde (ek bellek kullanmadan) çalışır ve en kötü durumu O(n²)'dir.",
+      "Yalnızca sıralı girdide O(n log n) sürede çalışır.",
+      "Kararsız bir algoritmadır.",
+      "En iyi, ortalama ve en kötü durumda O(n log n) sürede çalışır ve kararlıdır.",
+      "Pivot seçimine göre performansı büyük ölçüde değişir."
+     ],
+     "a": 3,
+     "e": "Birleştirme sıralaması diziyi her zaman ikiye böler (log n düzey) ve her düzeyde O(n) birleştirme yapar; bu nedenle tüm durumlarda O(n log n)'dir. Eşit elemanların sırasını koruduğu için kararlıdır; birleştirme için O(n) ek bellek ister. Pivot seçimi hızlı sıralamaya özgüdür.",
+     "l": 2
+    },
+    {
+     "q": "Hızlı sıralama (quicksort) her seferinde dizinin ilk elemanını pivot olarak seçecek biçimde gerçeklenmiştir. Bu gerçekleme hangi girdide en kötü performansı gösterir ve bu durumdaki karmaşıklık nedir?",
+     "o": [
+      "Rastgele karışık dizi – O(n²)",
+      "Zaten sıralı dizi – O(n log n)",
+      "Zaten sıralı dizi – O(n²)",
+      "Tüm elemanları farklı olan dizi – O(n)",
+      "Rastgele karışık dizi – O(2ⁿ)"
+     ],
+     "a": 2,
+     "e": "Sıralı dizide ilk eleman en küçüktür; bölme sonunda bir parça boş, diğeri n − 1 elemanlı kalır. Özyineleme derinliği n olur ve toplam karşılaştırma n(n − 1)/2 → O(n²). Rastgele dizide beklenen süre O(n log n)'dir. Rastgele ya da üçün ortancası pivot seçimi bu sorunu azaltır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sıralama algoritmalarından hangisi kararlıdır (eşit anahtarlı elemanların ilk sırasını korur)?",
+     "o": [
+      "Birleştirme sıralaması",
+      "Seçmeli sıralama",
+      "Hızlı sıralama",
+      "Yığın sıralaması",
+      "Kabuk (Shell) sıralaması"
+     ],
+     "a": 0,
+     "e": "Birleştirme sıralaması, eşitlikte sol yarıdaki elemanı önce alarak sırayı korur. Seçmeli sıralama uzak takaslar, hızlı sıralama bölme işlemi, yığın sıralaması heap yapısı, Shell sıralaması aralıklı eklemeler nedeniyle eşit elemanların sırasını bozabilir.",
+     "l": 2
+    },
+    {
+     "q": "Büyüme hızlarının küçükten büyüğe doğru sıralaması hangisinde doğru verilmiştir?",
+     "o": [
+      "O(1) < O(n) < O(log n) < O(n²) < O(n log n) < O(2ⁿ)",
+      "O(log n) < O(1) < O(n) < O(n log n) < O(2ⁿ) < O(n²)",
+      "O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ)",
+      "O(1) < O(log n) < O(n log n) < O(n) < O(n²) < O(2ⁿ)",
+      "O(1) < O(log n) < O(n) < O(n²) < O(n log n) < O(n!)"
+     ],
+     "a": 2,
+     "e": "Sabit zaman en yavaş büyür, ardından logaritmik, doğrusal, n log n, karesel ve üstel gelir. Diğer seçeneklerde log n ile n, n log n ile n² ya da 2ⁿ ile n² yer değiştirmiştir.",
+     "l": 1
+    },
+    {
+     "q": "i 1'den n'ye kadar:\n    j ← 1\n    j < n olduğu sürece:\n        j ← j × 2\nKod parçasının zaman karmaşıklığı hangisidir?",
+     "o": [
+      "O(n²)",
+      "O(n)",
+      "O(log n)",
+      "O(2ⁿ)",
+      "O(n log n)"
+     ],
+     "a": 4,
+     "e": "Dış döngü n kez döner. İç döngüde j her turda iki katına çıktığından j < n koşulu yaklaşık log₂ n tur sürer. Toplam n × log n → O(n log n). İç döngü j ← j + 1 olsaydı O(n²) olurdu.",
+     "l": 3
+    },
+    {
+     "q": "7 yuvalı bir hash tablosunda h(k) = k mod 7 fonksiyonu ve çakışmada doğrusal yoklama (bir sonraki boş yuvaya geçme) kullanılmaktadır. Boş tabloya sırasıyla 15, 22 ve 8 anahtarları eklenirse 8 hangi yuvaya yerleşir?",
+     "o": [
+      "1",
+      "3",
+      "2",
+      "4",
+      "8 eklenemez"
+     ],
+     "a": 1,
+     "e": "15 mod 7 = 1 → yuva 1. 22 mod 7 = 1 → yuva 1 dolu, yuva 2'ye. 8 mod 7 = 1 → yuva 1 ve 2 dolu, yuva 3'e yerleşir. 1, çakışmanın göz ardı edilmesinden; 2, yalnızca bir yoklama yapılmasından kaynaklanır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki uygulama-veri yapısı eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Web tarayıcısındaki geri düğmesi – yığın",
+      "İşletim sistemindeki hazır süreç kuyruğu – kuyruk",
+      "Dosya sistemindeki klasör hiyerarşisi – ağaç",
+      "Yazıcıya gönderilen belgelerin sırayla basılması – yığın",
+      "Şehirler arası yol ağı – graf"
+     ],
+     "a": 3,
+     "e": "Yazıcı belgeleri geliş sırasıyla, yani ilk gelen ilk basılır; bu FIFO kuyruktur. Geri düğmesi son ziyaret edilen sayfaya döndüğü için yığındır. Klasör hiyerarşisi ağaç, yol ağı graf yapısıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir algoritmanın adım sayısı T(n) = 3n² + 5n + 100 olarak hesaplanmıştır. Bu algoritmanın Big-O gösterimiyle zaman karmaşıklığı nedir?",
+     "o": [
+      "O(3n²)",
+      "O(n²)",
+      "O(n)",
+      "O(100)",
+      "O(n² + n)"
+     ],
+     "a": 1,
+     "e": "Big-O'da büyük n için baskın terim alınır, katsayılar ve düşük dereceli terimler atılır: 3n² + 5n + 100 → O(n²). O(3n²) ve O(n² + n) aynı sınıfı gösterir ama standart sadeleştirilmiş yazım değildir.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "bil_ag_guvenlik",
+   "title": "Bilgisayar Ağları ve Bilgi Güvenliği",
+   "minutes": 9,
+   "summary": [
+    [
+     "Ağ türleri ve topolojiler",
+     "Kapsama alanına göre PAN (kişisel, Bluetooth), LAN (yerel), MAN (kentsel) ve WAN (geniş alan; internet) ağlar vardır. Yıldız topolojide merkez cihaz arızası tüm ağı durdurur; ortak yol (bus) tek kablo arızasına duyarlıdır; tam bağlantılı (mesh) topolojide n düğüm için n(n − 1)/2 bağlantı gerekir ve yedeklilik en yüksektir."
+    ],
+    [
+     "OSI modeli",
+     "Yedi katman aşağıdan yukarıya: fiziksel, veri bağlantı, ağ, taşıma, oturum, sunum, uygulama. Veri birimleri: bit (fiziksel), çerçeve (veri bağlantı), paket (ağ), segment (taşıma). Sunum katmanı biçim dönüştürme, şifreleme ve sıkıştırmadan; oturum katmanı oturumun kurulması ve senkronizasyonundan sorumludur."
+    ],
+    [
+     "TCP/IP modeli",
+     "Dört katman: ağ erişim, internet (IP, ICMP, ARP), taşıma (TCP, UDP) ve uygulama (HTTP, DNS, SMTP vb.). TCP bağlantı yönelimli, güvenilir ve sıralı iletim sağlar; üçlü el sıkışma (SYN, SYN-ACK, ACK) ile bağlantı kurar. UDP bağlantısızdır, hızlıdır; DNS sorguları, canlı yayın ve çevrim içi oyunlarda tercih edilir."
+    ],
+    [
+     "Ağ cihazları",
+     "Hub (fiziksel katman) gelen veriyi tüm bağlantı noktalarına yayar; anahtar (switch, veri bağlantı katmanı) MAC adres tablosuyla yalnızca hedef bağlantı noktasına iletir; yönlendirici (router, ağ katmanı) IP adresine göre farklı ağlar arasında yol seçer. Tekrarlayıcı sinyali güçlendirir, erişim noktası kablosuz istemcileri kablolu ağa bağlar."
+    ],
+    [
+     "IPv4 adresleme ve alt ağ",
+     "IPv4 32 bit, IPv6 128 bit, MAC adresi 48 bittir. Özel adres blokları 10.0.0.0/8, 172.16.0.0/12 ve 192.168.0.0/16'dır; 127.0.0.0/8 geri döngü içindir. /n önekinde blok büyüklüğü 2³²⁻ⁿ, kullanılabilir ana bilgisayar sayısı 2³²⁻ⁿ − 2'dir; ilk adres ağ, son adres yayın adresidir."
+    ],
+    [
+     "Protokoller ve bağlantı noktaları",
+     "HTTP 80, HTTPS 443, FTP 20/21, SSH 22, Telnet 23, SMTP 25, DNS 53, DHCP 67/68, POP3 110, IMAP 143. DNS alan adını IP'ye, ARP IP adresini MAC adresine çözer; DHCP otomatik IP atamayı Discover-Offer-Request-Acknowledge (DORA) adımlarıyla yapar; ICMP ping ve hata iletileri için kullanılır."
+    ],
+    [
+     "Bilgi güvenliğinin temelleri",
+     "Bilgi güvenliğinin üç temel ilkesi gizlilik (yetkisiz kişilerin erişememesi), bütünlük (verinin yetkisiz değiştirilmemesi) ve erişilebilirliktir (yetkili kişinin gerektiğinde erişebilmesi). Kimlik doğrulama etmenleri bilinen (parola), sahip olunan (telefon, akıllı kart) ve kişinin kendisi (biyometri) olarak ayrılır; çok etmenli doğrulama farklı türleri birleştirir."
+    ],
+    [
+     "Kötü amaçlı yazılımlar ve saldırılar",
+     "Virüs bir dosyaya bulaşır ve çalıştırılmayı bekler; solucan kendi kendine ağ üzerinden yayılır; Truva atı yararlı görünüp zararlı iş yapar; fidye yazılımı dosyaları şifreleyip fidye ister. Oltalama (phishing) sahte e-posta veya sitelerle bilgi çalar; DDoS çok sayıda kaynaktan gelen trafikle hizmeti durdurur; SQL enjeksiyonu doğrulanmamış girdiyle sorguyu değiştirir."
+    ],
+    [
+     "Kriptografi ve savunma",
+     "Simetrik şifrelemede (AES) tek anahtar, asimetrik şifrelemede (RSA) açık-özel anahtar çifti kullanılır. Özet (hash) fonksiyonları (SHA-256) tek yönlüdür ve bütünlüğü denetler. Sayısal imza gönderenin özel anahtarıyla oluşturulup açık anahtarıyla doğrulanır. Güvenlik duvarı trafiği kurallarla süzer, IDS saldırıyı tespit eder, VPN ortak ağ üzerinde şifreli tünel kurar."
+    ]
+   ],
+   "mustKnow": [
+    "OSI: Fiziksel – Veri bağlantı – Ağ – Taşıma – Oturum – Sunum – Uygulama.",
+    "Hub L1, switch L2 (MAC), router L3 (IP).",
+    "TCP güvenilir ve bağlantılı (SYN, SYN-ACK, ACK); UDP bağlantısız ve hızlı.",
+    "/n için ana bilgisayar sayısı 2³²⁻ⁿ − 2; /26 → 62, /27 → 30, /24 → 254.",
+    "Özel IP: 10/8, 172.16–31, 192.168/16.",
+    "Port: HTTP 80, HTTPS 443, SSH 22, Telnet 23, SMTP 25, DNS 53, FTP 20/21.",
+    "DNS ad → IP; ARP IP → MAC; DHCP: DORA.",
+    "Gizlilik – bütünlük – erişilebilirlik (CIA) üçlüsü.",
+    "Solucan kendi yayılır; virüs taşıyıcı dosya ister.",
+    "Sayısal imza: gönderenin özel anahtarı ile imzala, açık anahtarı ile doğrula."
+   ],
+   "haps": [
+    {
+     "f": "192.168.10.75/26 için ağ ve yayın adresi?",
+     "b": "Blok 64: .0, .64, .128, .192. 75 → 64–127 bloğu. Ağ 192.168.10.64, yayın 192.168.10.127, kullanılabilir .65–.126.",
+     "hot": true
+    },
+    {
+     "f": "Gizli ileti ve sayısal imza için hangi anahtar?",
+     "b": "Gizlilik: alıcının açık anahtarıyla şifrele, alıcı özel anahtarıyla çözer. İmza: gönderenin özel anahtarıyla imzala, herkes gönderenin açık anahtarıyla doğrular.",
+     "hot": true
+    },
+    {
+     "f": "OSI katmanlarında veri birimleri?",
+     "b": "Fiziksel: bit; veri bağlantı: çerçeve; ağ: paket; taşıma: segment (UDP'de datagram); üst katmanlar: veri."
+    },
+    {
+     "f": "Virüs, solucan, Truva atı farkı?",
+     "b": "Virüs: dosyaya bulaşır, çalıştırılınca yayılır. Solucan: kullanıcı müdahalesi olmadan ağda kendini kopyalar. Truva atı: yararlı görünür, kendini çoğaltmaz, arka kapı açar."
+    },
+    {
+     "f": "/20 alt ağ maskesi?",
+     "b": "11111111.11111111.11110000.00000000 = 255.255.240.0; 4094 ana bilgisayar."
+    },
+    {
+     "f": "SQL enjeksiyonuna karşı temel önlem?",
+     "b": "Parametreli sorgular (hazır ifadeler), girdi doğrulama ve en az yetki ilkesi. Kullanıcı girdisi sorgu metnine doğrudan eklenmemeli."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Farklı ağlar arasında IP adreslerine göre en uygun yolu seçerek paketleri ileten cihaz OSI modelinin hangi katmanında çalışır?",
+     "o": [
+      "Veri bağlantı katmanı",
+      "Fiziksel katman",
+      "Ağ katmanı",
+      "Taşıma katmanı",
+      "Oturum katmanı"
+     ],
+     "a": 2,
+     "e": "Bu cihaz yönlendiricidir (router) ve mantıksal (IP) adreslemenin bulunduğu ağ katmanında (3. katman) çalışır. Anahtar MAC adresleriyle veri bağlantı katmanında, hub ve tekrarlayıcı fiziksel katmanda çalışır.",
+     "l": 1
+    },
+    {
+     "q": "OSI modelinde taşıma katmanında kullanılan protokol veri birimi (PDU) hangisidir?",
+     "o": [
+      "Segment",
+      "Çerçeve",
+      "Paket",
+      "Bit",
+      "Sinyal"
+     ],
+     "a": 0,
+     "e": "Taşıma katmanının veri birimi segmenttir (UDP için datagram da denir). Çerçeve veri bağlantı, paket ağ, bit fiziksel katmanın birimidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir okul laboratuvarında hub yerine anahtar (switch) kullanılmaya başlandıktan sonra ağdaki gereksiz trafik belirgin biçimde azalmıştır. Bunun temel nedeni nedir?",
+     "o": [
+      "Anahtarın IP adreslerine göre ağlar arası yönlendirme yapması",
+      "Anahtarın sinyali güçlendirerek mesafeyi artırması",
+      "Anahtarın MAC adres tablosu sayesinde çerçeveyi yalnızca hedef bağlantı noktasına iletmesi",
+      "Anahtarın tüm çerçeveleri bütün bağlantı noktalarına yayması",
+      "Anahtarın verileri şifreleyerek iletmesi"
+     ],
+     "a": 2,
+     "e": "Hub gelen her sinyali tüm bağlantı noktalarına yayar. Anahtar MAC adreslerini öğrenip tabloya yazar ve çerçeveyi yalnızca hedefin bağlı olduğu bağlantı noktasına gönderir; çakışma alanları küçülür. IP ile yönlendirme router'ın, sinyal güçlendirme tekrarlayıcının işidir.",
+     "l": 1
+    },
+    {
+     "q": "192.168.10.75/26 adresli bir bilgisayarın bulunduğu alt ağın ağ adresi ve yayın (broadcast) adresi sırasıyla hangisidir?",
+     "o": [
+      "192.168.10.0 ve 192.168.10.255",
+      "192.168.10.64 ve 192.168.10.128",
+      "192.168.10.75 ve 192.168.10.127",
+      "192.168.10.0 ve 192.168.10.63",
+      "192.168.10.64 ve 192.168.10.127"
+     ],
+     "a": 4,
+     "e": "/26'da son oktette 2 bit ağ, 6 bit ana bilgisayar vardır; blok büyüklüğü 2⁶ = 64. Bloklar .0, .64, .128, .192 ile başlar. 75, 64–127 bloğundadır: ağ adresi .64, yayın adresi .127. .0–.255 /24 için, .0–.63 ilk alt ağ içindir.",
+     "l": 3
+    },
+    {
+     "q": "/27 önekli bir alt ağda ana bilgisayarlara atanabilecek en fazla IP adresi sayısı kaçtır?",
+     "o": [
+      "32",
+      "30",
+      "62",
+      "14",
+      "27"
+     ],
+     "a": 1,
+     "e": "Ana bilgisayar biti 32 − 27 = 5; 2⁵ = 32 adres vardır. Bunlardan ağ adresi ve yayın adresi atanamaz: 32 − 2 = 30. 62, /26 için; 14, /28 için geçerlidir.",
+     "l": 2
+    },
+    {
+     "q": "/20 öneki aşağıdaki alt ağ maskelerinden hangisine karşılık gelir?",
+     "o": [
+      "255.255.255.240",
+      "255.255.248.0",
+      "255.255.224.0",
+      "255.255.240.0",
+      "255.240.0.0"
+     ],
+     "a": 3,
+     "e": "İlk 20 bit 1'dir: 8 + 8 + 4. Üçüncü oktet 11110000 = 240. Maske 255.255.240.0'dır. 255.255.255.240 /28'e, 255.255.248.0 /21'e, 255.255.224.0 /19'a, 255.240.0.0 /12'ye karşılık gelir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki IPv4 adreslerinden hangisi özel (private) adres aralığındadır?",
+     "o": [
+      "172.32.1.1",
+      "172.20.5.1",
+      "8.8.8.8",
+      "192.169.1.1",
+      "11.0.0.1"
+     ],
+     "a": 1,
+     "e": "Özel bloklar 10.0.0.0–10.255.255.255, 172.16.0.0–172.31.255.255 ve 192.168.0.0–192.168.255.255'tir. 172.20.5.1 ikinci bloktadır. 172.32 bu bloğun dışındadır; 192.169 ve 11.x de özel aralıkta değildir; 8.8.8.8 genel bir adrestir.",
+     "l": 2
+    },
+    {
+     "q": "IPv6 adresleri kaç bitten oluşur?",
+     "o": [
+      "32",
+      "48",
+      "64",
+      "256",
+      "128"
+     ],
+     "a": 4,
+     "e": "IPv6 adresleri 128 bittir ve onaltılık gösterimde iki nokta üst üste ile ayrılmış sekiz gruptan oluşur. 32 bit IPv4, 48 bit MAC adresinin uzunluğudur; 64 bit çoğunlukla IPv6'nın arayüz tanımlayıcı kısmıdır.",
+     "l": 1
+    },
+    {
+     "q": "Protokol ve varsayılan bağlantı noktası (port) eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "SSH – 23",
+      "HTTPS – 443",
+      "DNS – 53",
+      "SMTP – 25",
+      "HTTP – 80"
+     ],
+     "a": 0,
+     "e": "SSH'nin varsayılan bağlantı noktası 22'dir; 23 şifresiz uzak bağlantı protokolü Telnet'e aittir. Diğer eşleştirmeler doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "TCP ve UDP ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "TCP kaybolan segmentleri yeniden gönderir.",
+      "UDP'nin başlık yükü TCP'ye göre daha küçüktür.",
+      "Canlı video aktarımında UDP sıklıkla tercih edilir.",
+      "UDP veri göndermeden önce üçlü el sıkışma ile bağlantı kurar.",
+      "TCP verilerin sırasını korur."
+     ],
+     "a": 3,
+     "e": "Üçlü el sıkışma TCP'ye özgüdür. UDP bağlantısızdır; teslim, sıra ya da yeniden gönderim garantisi vermez, bu yüzden hızlı ve hafiftir. Gecikmeye duyarlı canlı yayınlarda geç gelen veri işe yaramadığından UDP tercih edilir.",
+     "l": 3
+    },
+    {
+     "q": "TCP bağlantısının kurulmasında kullanılan üçlü el sıkışmanın adımları doğru sırayla hangisidir?",
+     "o": [
+      "ACK → SYN → SYN-ACK",
+      "SYN → ACK → FIN",
+      "SYN → SYN-ACK → ACK",
+      "SYN-ACK → SYN → ACK",
+      "FIN → ACK → SYN"
+     ],
+     "a": 2,
+     "e": "İstemci SYN gönderir; sunucu SYN-ACK ile yanıtlar; istemci ACK ile onaylar ve bağlantı kurulur. FIN bağlantının sonlandırılmasında kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Ağa yeni bağlanan bir bilgisayarın DHCP sunucusundan IP adresi alma sürecindeki iletilerin doğru sırası hangisidir?",
+     "o": [
+      "Discover → Offer → Request → Acknowledge",
+      "Request → Offer → Discover → Acknowledge",
+      "Offer → Discover → Request → Acknowledge",
+      "Discover → Request → Offer → Acknowledge",
+      "Discover → Offer → Acknowledge → Request"
+     ],
+     "a": 0,
+     "e": "İstemci ağa yayınla DHCP sunucusu arar (Discover), sunucu bir adres önerir (Offer), istemci öneriyi ister (Request), sunucu onaylar (Acknowledge). Bu süreç DORA kısaltmasıyla hatırlanır.",
+     "l": 2
+    },
+    {
+     "q": "Yerel ağda, IP adresi bilinen bir cihazın fiziksel (MAC) adresini bulmak için kullanılan protokol hangisidir?",
+     "o": [
+      "DNS",
+      "DHCP",
+      "ARP",
+      "ICMP",
+      "FTP"
+     ],
+     "a": 2,
+     "e": "ARP (Adres Çözümleme Protokolü), \"Bu IP kimin?\" sorusunu yerel ağa yayınlar ve hedef cihaz MAC adresiyle yanıt verir. DNS alan adını IP'ye çevirir; DHCP IP atar; ICMP ping ve hata iletileri içindir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen sınıftaki bilgisayarlardan bir web sitesine IP adresini yazarak erişebildiğini, ancak alan adını (örneğin okul.example) yazdığında sitenin açılmadığını fark ediyor. Sorunun en olası kaynağı hangisidir?",
+     "o": [
+      "Fiziksel kablo bağlantısı",
+      "Varsayılan ağ geçidi",
+      "ARP tablosu",
+      "Ağ kartının MAC adresi",
+      "DNS çözümlemesi"
+     ],
+     "a": 4,
+     "e": "IP ile erişim çalıştığına göre fiziksel bağlantı, ağ geçidi ve yönlendirme sorunsuzdur. Alan adının IP'ye çevrilememesi DNS sorununu gösterir (DNS sunucusu ayarı ya da DNS hizmetine erişim).",
+     "l": 2
+    },
+    {
+     "q": "6 bilgisayarın her birinin diğer tüm bilgisayarlara doğrudan kabloyla bağlandığı tam bağlantılı (mesh) bir ağ için kaç bağlantı (kablo) gerekir?",
+     "o": [
+      "30",
+      "15",
+      "6",
+      "36",
+      "12"
+     ],
+     "a": 1,
+     "e": "Her bilgisayar çifti arasında bir bağlantı gerekir: n(n − 1)/2 = 6 × 5 / 2 = 15. 30, her bağlantının iki kez sayılmasıyla bulunur. Tam bağlantılı topoloji yedekliliği en yüksek ama maliyeti en fazla olan topolojidir.",
+     "l": 2
+    },
+    {
+     "q": "Akıllı saatin telefonla Bluetooth üzerinden kurduğu birkaç metrelik ağ hangi ağ türüne örnektir?",
+     "o": [
+      "LAN",
+      "MAN",
+      "WAN",
+      "PAN",
+      "SAN"
+     ],
+     "a": 3,
+     "e": "Kişisel alan ağı (PAN), bir kişinin çevresindeki birkaç metrelik alanda cihazları birbirine bağlar; Bluetooth tipik örnektir. LAN bina ya da kampüs, MAN şehir, WAN ülke ve kıtalar ölçeğindedir; SAN depolama alan ağıdır.",
+     "l": 1
+    },
+    {
+     "q": "Elektromanyetik girişimden etkilenmeyen, uzun mesafede yüksek bant genişliği sunan iletim ortamı hangisidir?",
+     "o": [
+      "Korumasız bükümlü çift (UTP)",
+      "Fiber optik kablo",
+      "Koaksiyel kablo",
+      "Kızılötesi bağlantı",
+      "Telefon kablosu"
+     ],
+     "a": 1,
+     "e": "Fiber optik kablo veriyi ışık darbeleriyle taşır; elektrik sinyali kullanmadığı için elektromanyetik girişimden etkilenmez, uzun mesafede düşük kayıp ve yüksek bant genişliği sağlar. Bakır kablolar (UTP, koaksiyel) girişime açıktır.",
+     "l": 1
+    },
+    {
+     "q": "Bir okulun e-okul benzeri sistemine sızan bir kişinin öğrenci notlarını değiştirmesi bilgi güvenliğinin öncelikle hangi ilkesini ihlal eder?",
+     "o": [
+      "Gizlilik",
+      "Erişilebilirlik",
+      "İnkâr edilemezlik",
+      "Ölçeklenebilirlik",
+      "Bütünlük"
+     ],
+     "a": 4,
+     "e": "Bütünlük, verinin yetkisiz biçimde değiştirilmemesidir; notların değiştirilmesi doğrudan bunu bozar. Notların yalnızca okunması gizliliği, sistemin çökertilmesi erişilebilirliği ihlal ederdi.",
+     "l": 1
+    },
+    {
+     "q": "Kullanıcının herhangi bir dosyayı açmasına gerek kalmadan ağdaki güvenlik açıklarını kullanarak bilgisayardan bilgisayara kendini kopyalayan kötü amaçlı yazılım türü hangisidir?",
+     "o": [
+      "Solucan (worm)",
+      "Virüs",
+      "Truva atı",
+      "Reklam yazılımı (adware)",
+      "Tuş kaydedici (keylogger)"
+     ],
+     "a": 0,
+     "e": "Solucan bağımsız çalışır ve ağ üzerinden kendiliğinden yayılır. Virüs bir taşıyıcı dosyaya bulaşır ve o dosya çalıştırıldığında etkinleşir. Truva atı kendini çoğaltmaz; yararlı görünerek kullanıcıyı kandırır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmenlere \"Maaş bilgileriniz güncellenmelidir\" başlıklı, resmî kurum görünümlü bir e-posta gönderilmekte ve bağlantıya tıklayanlardan kullanıcı adı ve parola istenmektedir. Bu saldırı türü hangisidir?",
+     "o": [
+      "Hizmet engelleme (DoS)",
+      "SQL enjeksiyonu",
+      "Kaba kuvvet (brute force)",
+      "Oltalama (phishing)",
+      "Ortadaki adam (MITM)"
+     ],
+     "a": 3,
+     "e": "Güvenilir bir kurum gibi görünerek sahte bağlantı ve form aracılığıyla kimlik bilgisi toplamak oltalamadır; sosyal mühendisliğin en yaygın türüdür. DoS hizmeti durdurmayı, kaba kuvvet parolaları denemeyi, MITM iletişimin arasına girmeyi amaçlar.",
+     "l": 1
+    },
+    {
+     "q": "Ali, Ayşe'ye gönderdiği belgenin gerçekten kendisinden geldiğini ve değiştirilmediğini kanıtlamak için sayısal imza kullanmak istiyor. Doğru işlem hangisidir?",
+     "o": [
+      "Ali belgeyi Ayşe'nin açık anahtarıyla imzalar; Ayşe kendi özel anahtarıyla doğrular.",
+      "Ali belgeyi kendi açık anahtarıyla imzalar; Ayşe Ali'nin özel anahtarıyla doğrular.",
+      "Ali belgenin özetini kendi özel anahtarıyla imzalar; Ayşe Ali'nin açık anahtarıyla doğrular.",
+      "Ali ve Ayşe aynı gizli anahtarı kullanır; imza bu anahtarla doğrulanır.",
+      "Ali belgeyi Ayşe'nin özel anahtarıyla imzalar; Ayşe Ali'nin açık anahtarıyla doğrular."
+     ],
+     "a": 2,
+     "e": "İmzayı yalnızca Ali'nin üretebilmesi için Ali'nin özel anahtarı kullanılır; herkes Ali'nin açık anahtarıyla doğrulayabilir. Bu kimlik doğrulama, bütünlük ve inkâr edilemezlik sağlar. Alıcının açık anahtarıyla şifreleme ise gizlilik içindir. Başkasının özel anahtarı hiçbir zaman bilinemez.",
+     "l": 3
+    },
+    {
+     "q": "Kriptografik algoritma ve türü eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "SHA-256 – asimetrik şifreleme",
+      "AES – simetrik şifreleme",
+      "RSA – asimetrik şifreleme",
+      "DES – simetrik şifreleme",
+      "MD5 – özet (hash) fonksiyonu"
+     ],
+     "a": 0,
+     "e": "SHA-256 bir özet (hash) fonksiyonudur; şifreleme değildir ve tersine çevrilemez. AES ve DES simetrik, RSA asimetrik algoritmadır. MD5 de bir özet fonksiyonudur ancak çakışma zafiyetleri nedeniyle güvenlik amaçlı kullanımı önerilmez.",
+     "l": 2
+    },
+    {
+     "q": "Kriptografik özet (hash) fonksiyonlarıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Girdi uzunluğu ne olursa olsun çıktı sabit uzunluktadır.",
+      "Girdideki küçük bir değişiklik özet değerini büyük ölçüde değiştirir.",
+      "Özet değerinden asıl veri, uygun anahtar kullanılarak geri elde edilir.",
+      "Dosya bütünlüğünün denetlenmesinde kullanılır.",
+      "Parolalar sistemlerde açık metin yerine tuzlanmış özet olarak saklanmalıdır."
+     ],
+     "a": 2,
+     "e": "Özet fonksiyonları tek yönlüdür ve anahtar kullanmaz; özetten asıl veriyi elde etmek hesaplama bakımından olanaksız olacak biçimde tasarlanır. Sabit uzunluk, çığ etkisi ve bütünlük denetimi temel özellikleridir; parolalar tuzlanmış özetle saklanır.",
+     "l": 2
+    },
+    {
+     "q": "Bir okul web sitesinin giriş formunda kullanıcı adı alanına ' OR '1'='1 yazıldığında parola bilinmeden sisteme girilebildiği görülmüştür. Bu açığa karşı en etkili yazılımsal önlem hangisidir?",
+     "o": [
+      "Sunucunun işlemcisini yükseltmek",
+      "Siteyi HTTP yerine FTP ile sunmak",
+      "Kullanıcı parolalarını daha uzun tutmak",
+      "Sitenin arka plan rengini değiştirmek",
+      "Sorgularda parametreli (hazır) ifadeler kullanmak"
+     ],
+     "a": 4,
+     "e": "Saldırgan girdiyi SQL sorgusunun parçası hâline getirerek koşulu her zaman doğru yapmıştır; bu SQL enjeksiyonudur. Parametreli sorgularda kullanıcı girdisi kod olarak değil veri olarak işlenir. Girdi doğrulama ve en az yetki ilkesi tamamlayıcı önlemlerdir. Parola uzunluğu bu açığı kapatmaz.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki kimlik doğrulama yöntemlerinden hangisi çok etmenli (çok faktörlü) doğrulama sayılmaz?",
+     "o": [
+      "Parola ve telefona gönderilen tek kullanımlık kod",
+      "Parola ve güvenlik sorusunun cevabı",
+      "Akıllı kart ve PIN",
+      "Parmak izi ve parola",
+      "Güvenlik anahtarı (donanım) ve parola"
+     ],
+     "a": 1,
+     "e": "Çok etmenli doğrulama farklı türden etmenleri birleştirir: bilinen (parola, PIN, güvenlik sorusu), sahip olunan (telefon, kart, anahtar) ve kişinin kendisi (biyometri). Parola ve güvenlik sorusu ikisi de \"bilinen\" türündendir; bu iki adımlı olsa da tek etmenlidir.",
+     "l": 3
+    },
+    {
+     "q": "Evden çalışan bir öğretmenin internet üzerinden okulun iç ağındaki sunucuya güvenli biçimde, ortak ağ üzerinde şifreli bir tünelle bağlanmasını sağlayan teknoloji hangisidir?",
+     "o": [
+      "IDS",
+      "NAT",
+      "Proxy önbelleği",
+      "VPN",
+      "VLAN"
+     ],
+     "a": 3,
+     "e": "VPN (sanal özel ağ) internet gibi ortak bir ağ üzerinde şifreli bir tünel oluşturarak uzaktaki kullanıcıyı iç ağa güvenle bağlar. IDS saldırı tespit sistemidir; NAT özel adresleri genel adrese çevirir; VLAN yerel ağı mantıksal parçalara böler.",
+     "l": 2
+    },
+    {
+     "q": "Tarayıcının adres çubuğunda kilit simgesi ve https:// ifadesi görülmesi öncelikle neyi gösterir?",
+     "o": [
+      "Sitenin içeriğinin kesinlikle güvenilir ve zararsız olduğunu",
+      "Tarayıcı ile sunucu arasındaki trafiğin TLS ile şifrelendiğini",
+      "Sitenin devlet kurumuna ait olduğunu",
+      "Bilgisayarda antivirüs yazılımı bulunduğunu",
+      "Bağlantının UDP üzerinden kurulduğunu"
+     ],
+     "a": 1,
+     "e": "HTTPS, HTTP'nin TLS ile şifrelenmiş hâlidir ve varsayılan olarak 443 numaralı bağlantı noktasını kullanır; sertifika sunucunun alan adını doğrular. Ancak oltalama siteleri de sertifika alabilir; kilit simgesi içeriğin güvenilir olduğunu tek başına kanıtlamaz.",
+     "l": 1
+    },
+    {
+     "q": "200.10.5.0/24 ağı eşit büyüklükte 4 alt ağa bölünecektir. Yeni alt ağ maskesi ve her alt ağda kullanılabilecek ana bilgisayar sayısı hangisidir?",
+     "o": [
+      "255.255.255.224 – 30",
+      "255.255.255.192 – 64",
+      "255.255.255.128 – 126",
+      "255.255.255.240 – 14",
+      "255.255.255.192 – 62"
+     ],
+     "a": 4,
+     "e": "4 alt ağ için 2 bit ödünç alınır (2² = 4): /24 → /26, maske 255.255.255.192. Ana bilgisayar biti 6: 2⁶ − 2 = 62. 64 toplam adres sayısıdır; ağ ve yayın adresleri çıkarılmalıdır. /25 iki, /27 sekiz alt ağ verir.",
+     "l": 3
+    },
+    {
+     "q": "OSI modelinde verinin karakter kodlaması, biçim dönüştürmesi, sıkıştırılması ve şifrelenmesinden sorumlu katman hangisidir?",
+     "o": [
+      "Sunum katmanı",
+      "Oturum katmanı",
+      "Uygulama katmanı",
+      "Taşıma katmanı",
+      "Veri bağlantı katmanı"
+     ],
+     "a": 0,
+     "e": "Sunum katmanı (6. katman) verinin gösterimiyle ilgilenir: biçim çevirme, sıkıştırma, şifreleme. Oturum katmanı iletişim oturumlarını kurar ve yönetir; uygulama katmanı kullanıcı uygulamalarına ağ hizmeti sunar; taşıma katmanı uçtan uca iletimden sorumludur.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de kişisel verilerin işlenmesinde temel hak ve özgürlükleri korumayı, verileri işleyen gerçek ve tüzel kişilerin yükümlülüklerini düzenleyen kanun hangisidir?",
+     "o": [
+      "5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi Hakkında Kanun",
+      "5846 sayılı Fikir ve Sanat Eserleri Kanunu",
+      "1739 sayılı Millî Eğitim Temel Kanunu",
+      "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+      "657 sayılı Devlet Memurları Kanunu"
+     ],
+     "a": 3,
+     "e": "Kişisel verilerin işlenmesi 6698 sayılı KVKK ile düzenlenir. 5651 sayılı Kanun internet ortamındaki yayınları ve yer, erişim, içerik sağlayıcılarının sorumluluklarını; 5846 sayılı Kanun fikir ve sanat eserleri üzerindeki hakları (telif) düzenler.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "bil_veritabani_web",
+   "title": "Veritabanı ve Web Teknolojileri",
+   "minutes": 9,
+   "summary": [
+    [
+     "Veritabanı ve VTYS",
+     "Veritabanı, birbiriyle ilişkili verilerin düzenli biçimde saklandığı yapıdır; veritabanı yönetim sistemi (VTYS) bu verilere erişimi, eş zamanlılığı, güvenliği ve yedeklemeyi yönetir. Dosya tabanlı sisteme göre veri tekrarını ve tutarsızlığı azaltır, veri bağımsızlığı ve merkezî denetim sağlar."
+    ],
+    [
+     "İlişkisel model",
+     "Veriler tablolarda (ilişki) tutulur; satır kayıt (demet), sütun nitelik (alan) olarak adlandırılır. Birincil anahtar her kaydı benzersiz tanımlar ve boş (NULL) olamaz. Yabancı anahtar başka tablonun birincil anahtarına başvurur ve başvuru bütünlüğünü sağlar."
+    ],
+    [
+     "Varlık-ilişki modeli",
+     "Kavramsal tasarımda varlıklar, nitelikler ve ilişkiler gösterilir. İlişki türleri bire-bir (1:1), bire-çok (1:N) ve çoka-çok (M:N)'dir. 1:N ilişkide çok tarafa yabancı anahtar eklenir; M:N ilişki iki yabancı anahtar içeren ara (bağlantı) tabloyla gerçeklenir."
+    ],
+    [
+     "Normalizasyon",
+     "Amaç veri tekrarını ve ekleme, silme, güncelleme anomalilerini azaltmaktır. 1NF: her hücrede atomik tek değer. 2NF: 1NF + anahtar olmayan niteliklerin bileşik anahtarın tamamına bağlı olması (kısmi bağımlılık yok). 3NF: 2NF + geçişli bağımlılık yok (anahtar olmayan nitelik başka bir anahtar olmayan niteliğe bağlı değil)."
+    ],
+    [
+     "SQL komut grupları",
+     "DDL: CREATE, ALTER, DROP, TRUNCATE (yapı). DML: SELECT, INSERT, UPDATE, DELETE (veri). DCL: GRANT, REVOKE (yetki). TCL: COMMIT, ROLLBACK (işlem). WHERE satırları gruplamadan önce, HAVING grupları toplama işlevlerinden sonra süzer; ORDER BY sıralar, varsayılan artan (ASC) sıradır."
+    ],
+    [
+     "Birleştirme ve toplama işlevleri",
+     "INNER JOIN yalnızca iki tabloda eşleşen kayıtları, LEFT JOIN sol tablonun tüm kayıtlarını (eşleşme yoksa NULL ile) getirir. COUNT, SUM, AVG, MIN, MAX toplama işlevleridir; COUNT(*) tüm satırları sayarken COUNT(sütun) ve AVG NULL değerleri dikkate almaz."
+    ],
+    [
+     "İşlemler ve ACID",
+     "İşlem (transaction) bölünmez iş birimidir. Atomiklik (ya hep ya hiç), tutarlılık, yalıtım (eş zamanlı işlemlerin birbirini etkilememesi) ve kalıcılık (onaylanan değişikliğin kaybolmaması) ACID özellikleridir."
+    ],
+    [
+     "HTML ve CSS",
+     "HTML sayfanın yapısını ve anlamını, CSS görünümünü, JavaScript davranışını belirler. Anlamsal etiketler (header, nav, main, article, footer) erişilebilirliği ve arama motoru uyumunu artırır; img etiketinde alt niteliği zorunlu düşünülmelidir. CSS önceliği satır içi > id > sınıf > etiket sırasındadır; kutu modeli içerik, iç boşluk, kenarlık ve dış boşluktan oluşur."
+    ],
+    [
+     "İstemci-sunucu ve HTTP",
+     "Tarayıcı (istemci) HTTP isteği gönderir, sunucu yanıt döndürür. HTML, CSS ve JavaScript istemcide; PHP, Python, Node.js gibi sunucu tarafı kodlar ve veritabanı sunucuda çalışır. GET verileri URL'de, POST istek gövdesinde taşır. Durum kodları: 200 başarılı, 301 kalıcı yönlendirme, 404 bulunamadı, 500 sunucu hatası."
+    ]
+   ],
+   "mustKnow": [
+    "Birincil anahtar benzersiz ve NULL olamaz; yabancı anahtar başvuru bütünlüğü sağlar.",
+    "M:N ilişki ara tabloyla gerçeklenir.",
+    "1NF atomik değer; 2NF kısmi bağımlılık yok; 3NF geçişli bağımlılık yok.",
+    "DDL: CREATE/ALTER/DROP; DML: SELECT/INSERT/UPDATE/DELETE; DCL: GRANT/REVOKE.",
+    "WHERE gruplamadan önce, HAVING sonra süzer.",
+    "COUNT(*) NULL'ları da sayar; COUNT(sütun) ve AVG saymaz.",
+    "INNER JOIN eşleşenler; LEFT JOIN sol tablonun tamamı.",
+    "ACID: atomiklik, tutarlılık, yalıtım, kalıcılık.",
+    "CSS önceliği: satır içi > id > sınıf > etiket.",
+    "GET URL'de, POST gövdede; 404 bulunamadı, 500 sunucu hatası."
+   ],
+   "haps": [
+    {
+     "f": "2NF ile 3NF ihlali nasıl ayırt edilir?",
+     "b": "2NF: bileşik anahtarın yalnız bir parçasına bağlı nitelik (DersKodu → DersAdı). 3NF: anahtar olmayan bir niteliğe bağlı nitelik (BölümKodu → BölümAdı).",
+     "hot": true
+    },
+    {
+     "f": "WHERE ile HAVING farkı?",
+     "b": "WHERE satırları gruplamadan önce süzer, toplama işlevi içeremez. HAVING GROUP BY sonrası grupları süzer: HAVING COUNT(*) > 30.",
+     "hot": true
+    },
+    {
+     "f": "DELETE, TRUNCATE, DROP farkı?",
+     "b": "DELETE satır siler (WHERE ile seçilebilir, DML). TRUNCATE tüm satırları hızla siler, yapı kalır (DDL). DROP tabloyu yapısıyla birlikte kaldırır (DDL)."
+    },
+    {
+     "f": "LIKE kalıplarında % ve _?",
+     "b": "% sıfır ya da daha çok karakter, _ tam bir karakter. LIKE '_e%': ikinci harfi e olanlar."
+    },
+    {
+     "f": "CSS kutu modeli (content-box) toplam genişlik?",
+     "b": "width + 2 × padding + 2 × border (+ 2 × margin kapladığı alan). box-sizing: border-box ise width kenarlık dahil genişliktir."
+    },
+    {
+     "f": "Silme anomalisi örneği?",
+     "b": "Bir dersi alan son öğrencinin kaydı silinince dersin adı ve kredisi bilgisinin de kaybolması. Ders bilgisi ayrı tabloya alınarak çözülür."
+    }
+   ],
+   "questions": [
+    {
+     "q": "İlişkisel veritabanı terminolojisinde bir tablodaki her bir satıra ne ad verilir?",
+     "o": [
+      "Nitelik",
+      "Alan adı",
+      "Şema",
+      "Etki alanı (domain)",
+      "Kayıt (demet)"
+     ],
+     "a": 4,
+     "e": "İlişkisel modelde satırlar kayıt ya da demet (tuple), sütunlar nitelik (alan) olarak adlandırılır. Şema tablonun yapısal tanımıdır; etki alanı bir niteliğin alabileceği değerler kümesidir.",
+     "l": 1
+    },
+    {
+     "q": "Birincil anahtar (primary key) ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Her kaydı benzersiz biçimde tanımlar.",
+      "Birincil anahtar sütununda NULL değer bulunabilir.",
+      "Birden fazla sütundan oluşabilir (bileşik anahtar).",
+      "Bir tabloda yalnızca bir birincil anahtar tanımlanır.",
+      "Başka tablolardaki yabancı anahtarlar tarafından başvurulabilir."
+     ],
+     "a": 1,
+     "e": "Varlık bütünlüğü kuralı gereği birincil anahtar boş (NULL) olamaz ve tekrar edemez. Bileşik anahtar birden çok sütundan oluşan tek bir birincil anahtardır; aday anahtar birden çok olabilir ama birincil anahtar birdir.",
+     "l": 1
+    },
+    {
+     "q": "Siparis tablosundaki MusteriNo sütunu, Musteri tablosunun birincil anahtarına başvurmaktadır. Musteri tablosunda bulunmayan bir MusteriNo değeriyle sipariş eklenmek istendiğinde VTYS'nin bu işlemi reddetmesi hangi kavramla açıklanır?",
+     "o": [
+      "Varlık bütünlüğü",
+      "Normalizasyon",
+      "Atomiklik",
+      "Başvuru (referans) bütünlüğü",
+      "İndeksleme"
+     ],
+     "a": 3,
+     "e": "Yabancı anahtar değerinin başvurduğu tabloda karşılığı bulunmalıdır; bu başvuru bütünlüğüdür. Varlık bütünlüğü birincil anahtarın boş ve tekrarlı olmamasıyla ilgilidir. İndeks sorgu hızı içindir.",
+     "l": 2
+    },
+    {
+     "q": "Bir Ogrenci tablosunda \"Telefonlar\" sütununa bazı öğrenciler için \"0555..., 0532...\" biçiminde virgülle ayrılmış birden çok numara yazılmıştır. Bu tablo hangi normal formu sağlamamaktadır?",
+     "o": [
+      "İkinci normal form (2NF)",
+      "Birinci normal form (1NF)",
+      "Üçüncü normal form (3NF)",
+      "Boyce-Codd normal formu",
+      "Tüm normal formları sağlar"
+     ],
+     "a": 1,
+     "e": "1NF her hücrenin atomik (bölünemez) tek bir değer içermesini ister. Bir hücrede birden çok telefon numarası tutmak bu kuralı bozar. Çözüm, telefonları ayrı bir tabloda öğrenci numarasıyla birlikte tutmaktır.",
+     "l": 2
+    },
+    {
+     "q": "NotTablosu(OgrNo, DersKodu, DersAdi, Not) tablosunda birincil anahtar (OgrNo, DersKodu) bileşimidir ve DersAdi yalnızca DersKodu'na bağlıdır. Bu tablodaki temel sorun ve ihlal edilen normal form hangisidir?",
+     "o": [
+      "Geçişli bağımlılık – 3NF",
+      "Atomik olmayan değer – 1NF",
+      "Kısmi bağımlılık – 3NF",
+      "Geçişli bağımlılık – 2NF",
+      "Kısmi bağımlılık – 2NF"
+     ],
+     "a": 4,
+     "e": "DersAdi bileşik anahtarın tamamına değil yalnızca DersKodu parçasına bağlıdır; bu kısmi bağımlılıktır ve 2NF'yi bozar. Çözüm Ders(DersKodu, DersAdi) tablosunu ayırmaktır. Geçişli bağımlılık anahtar olmayan bir niteliğin başka bir anahtar olmayan niteliğe bağlı olmasıdır (3NF).",
+     "l": 3
+    },
+    {
+     "q": "Ogrenci(OgrNo, Ad, BolumKodu, BolumAdi) tablosunda birincil anahtar OgrNo'dur; BolumAdi, BolumKodu'na bağlıdır. Bu tablo için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Geçişli bağımlılık vardır; tablo 3NF'de değildir.",
+      "Kısmi bağımlılık vardır; tablo 2NF'de değildir.",
+      "Tablo 1NF'de değildir.",
+      "Tablo 3NF'dedir; herhangi bir anomali beklenmez.",
+      "BolumAdi birincil anahtar olmalıdır."
+     ],
+     "a": 0,
+     "e": "OgrNo → BolumKodu → BolumAdi zinciri geçişli bağımlılıktır; anahtar olmayan BolumAdi başka bir anahtar olmayan niteliğe bağlıdır. Anahtar tek sütunlu olduğundan kısmi bağımlılık olamaz; tablo 2NF'dedir ama 3NF'de değildir. Bölüm bilgisi ayrı tabloya alınmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir okulda her öğrenci birden çok kulübe katılabilmekte, her kulüpte de birden çok öğrenci bulunmaktadır. Bu ilişki ilişkisel veritabanında en uygun biçimde nasıl gerçeklenir?",
+     "o": [
+      "Ogrenci tablosuna KulupNo sütunu eklenerek",
+      "Kulup tablosuna OgrNo sütunu eklenerek",
+      "İki tablo tek bir tabloda birleştirilerek",
+      "OgrNo ve KulupNo yabancı anahtarlarını içeren ara (bağlantı) tablo oluşturularak",
+      "Kulüp adlarını öğrenci tablosunda virgülle ayrılmış biçimde saklayarak"
+     ],
+     "a": 3,
+     "e": "Çoka-çok (M:N) ilişki iki tarafa tek bir yabancı anahtar eklenerek gösterilemez. Uyelik(OgrNo, KulupNo) gibi bir ara tablo her eşleşmeyi bir satırda tutar. Virgülle ayrılmış liste 1NF'yi bozar.",
+     "l": 2
+    },
+    {
+     "q": "SQL komutları ile ait oldukları alt dil eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "CREATE – DDL (veri tanımlama dili)",
+      "UPDATE – DML",
+      "DROP – DML (veri işleme dili)",
+      "GRANT – DCL (veri denetim dili)",
+      "ROLLBACK – TCL (işlem denetim dili)"
+     ],
+     "a": 2,
+     "e": "DROP bir nesneyi (tablo, görünüm vb.) yapısıyla birlikte kaldırır; yapıyla ilgili olduğundan DDL komutudur. DML komutları SELECT, INSERT, UPDATE ve DELETE'tir.",
+     "l": 2
+    },
+    {
+     "q": "SELECT ad, soyad FROM Ogrenci WHERE sinif = '10A' ORDER BY soyad DESC;\nsorgusu ne yapar?",
+     "o": [
+      "10A sınıfındaki öğrencilerin ad ve soyadlarını soyada göre Z'den A'ya sıralı listeler.",
+      "Tüm öğrencileri soyada göre A'dan Z'ye listeler.",
+      "10A sınıfındaki öğrencileri siler.",
+      "10A sınıfındaki öğrenci sayısını verir.",
+      "10A sınıfındaki öğrencilerin soyadlarını günceller."
+     ],
+     "a": 0,
+     "e": "WHERE satırları 10A ile sınırlar, SELECT yalnızca ad ve soyad sütunlarını getirir, ORDER BY soyad DESC azalan (Z'den A'ya) sıralar. Varsayılan sıralama ASC'dir (artan).",
+     "l": 1
+    },
+    {
+     "q": "Sinav tablosunun puan sütununda dört kayıt vardır: 70, 80, NULL, 90. SELECT COUNT(*), COUNT(puan), AVG(puan) FROM Sinav; sorgusunun sonucu hangisidir?",
+     "o": [
+      "4, 4, 60",
+      "3, 3, 80",
+      "4, 3, 80",
+      "4, 3, 60",
+      "3, 4, 80"
+     ],
+     "a": 2,
+     "e": "COUNT(*) NULL içeren satır dahil tüm satırları sayar: 4. COUNT(puan) NULL olmayan değerleri sayar: 3. AVG(puan) NULL'u dışarıda bırakır: (70 + 80 + 90) / 3 = 80. 60, NULL'u 0 kabul edip 4'e bölmekten doğar.",
+     "l": 3
+    },
+    {
+     "q": "SELECT bolum, COUNT(*) FROM Ogrenci GROUP BY bolum HAVING COUNT(*) > 30;\nsorgusunun sonucu aşağıdakilerden hangisidir?",
+     "o": [
+      "Tüm bölümlerin ilk 30 öğrencisi",
+      "Öğrenci sayısı 30 olan bölümler",
+      "30 numaralı bölümün öğrencileri",
+      "Toplam öğrenci sayısı 30'dan fazlaysa tüm öğrenciler",
+      "Öğrenci sayısı 30'dan fazla olan bölümler ve bu bölümlerin öğrenci sayıları"
+     ],
+     "a": 4,
+     "e": "GROUP BY öğrencileri bölüme göre gruplar, COUNT(*) her gruptaki satır sayısını hesaplar, HAVING ise yalnızca sayısı 30'dan büyük grupları bırakır. Toplama işlevi içeren koşul WHERE'de yazılamaz; bu nedenle HAVING kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Ogrenci tablosunda 5 kayıt, Kulup tablosunda kulüpler vardır; her öğrenci en çok bir kulübe üyedir ve öğrencilerden 2'si hiçbir kulübe üye değildir. Ogrenci ile Kulup tabloları kulüp numarası üzerinden INNER JOIN ve Ogrenci solda olacak biçimde LEFT JOIN ile birleştirilirse sonuç tablolarında sırasıyla kaç satır olur?",
+     "o": [
+      "5 ve 3",
+      "3 ve 5",
+      "5 ve 5",
+      "3 ve 3",
+      "2 ve 5"
+     ],
+     "a": 1,
+     "e": "INNER JOIN yalnızca eşleşen satırları getirir: kulübü olan 3 öğrenci. LEFT JOIN sol tablodaki tüm öğrencileri getirir; eşleşmeyen 2 öğrencinin kulüp sütunları NULL olur: 5 satır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen yanlışlıkla DELETE FROM Ogrenci; komutunu (WHERE olmadan) çalıştırmıştır. Sonuç ne olur?",
+     "o": [
+      "Tablo yapısıyla birlikte veritabanından kaldırılır.",
+      "Sözdizimi hatası verilir, hiçbir kayıt silinmez.",
+      "Yalnızca ilk kayıt silinir.",
+      "Tablodaki tüm kayıtlar silinir, tablonun yapısı korunur.",
+      "Yalnızca NULL değer içeren kayıtlar silinir."
+     ],
+     "a": 3,
+     "e": "WHERE olmadan DELETE tüm satırları siler ama tablo tanımı (sütunlar, kısıtlar) kalır. Tabloyu yapısıyla kaldıran DROP TABLE'dır. İşlem içinde çalışılıyorsa onaydan (COMMIT) önce ROLLBACK ile geri alınabilir.",
+     "l": 2
+    },
+    {
+     "q": "Bir bankacılık uygulamasında A hesabından B hesabına para aktarılırken A'dan para düşüldükten sonra sistem çökmüş, ancak yeniden başlatıldığında A'dan düşülen tutarın geri yüklendiği görülmüştür. Bu davranış ACID özelliklerinden hangisini örnekler?",
+     "o": [
+      "Kalıcılık",
+      "Atomiklik",
+      "Yalıtım",
+      "Normalizasyon",
+      "Ölçeklenebilirlik"
+     ],
+     "a": 1,
+     "e": "Aktarım tek bir işlemdir; ya tüm adımlar tamamlanır ya da hiçbiri uygulanmaz (ya hep ya hiç). Yarım kalan işlemin geri alınması atomikliktir. Kalıcılık, onaylanmış işlemin çökmeden sonra korunmasıdır; burada işlem onaylanmamıştır.",
+     "l": 3
+    },
+    {
+     "q": "SELECT ad FROM Ogrenci WHERE ad LIKE '_e%'; sorgusu hangi adları getirir?",
+     "o": [
+      "\"e\" ile başlayan adları",
+      "\"e\" ile biten adları",
+      "İçinde herhangi bir yerde \"e\" geçen adları",
+      "Yalnızca iki harfli adları",
+      "İkinci harfi \"e\" olan adları"
+     ],
+     "a": 4,
+     "e": "LIKE kalıbında _ tam bir karakteri, % sıfır ya da daha çok karakteri temsil eder. '_e%' kalıbı: bir karakter, ardından e, sonrası herhangi bir şey. Örneğin Mehmet ve Selin eşleşir, Elif eşleşmez.",
+     "l": 2
+    },
+    {
+     "q": "10A sınıfındaki tüm öğrencilerin sınıf bilgisini 11A olarak değiştirmek için doğru SQL komutu hangisidir?",
+     "o": [
+      "UPDATE Ogrenci SET sinif = '11A' WHERE sinif = '10A';",
+      "UPDATE Ogrenci WHERE sinif = '10A' SET sinif = '11A';",
+      "ALTER Ogrenci SET sinif = '11A' WHERE sinif = '10A';",
+      "INSERT INTO Ogrenci (sinif) VALUES ('11A') WHERE sinif = '10A';",
+      "SELECT Ogrenci SET sinif = '11A';"
+     ],
+     "a": 0,
+     "e": "UPDATE komutunun sözdizimi UPDATE tablo SET sütun = değer WHERE koşul biçimindedir. ALTER tablo yapısını değiştirir; INSERT yeni kayıt ekler ve WHERE almaz; SELECT veri okur.",
+     "l": 1
+    },
+    {
+     "q": "HTML'de <img> etiketinin alt niteliğinin temel amacı nedir?",
+     "o": [
+      "Görselin genişliğini belirlemek",
+      "Görsele tıklandığında başka sayfaya yönlendirmek",
+      "Görselin dosya yolunu belirtmek",
+      "Görsel yüklenemediğinde ya da ekran okuyucu kullanıldığında görselin metin karşılığını sunmak",
+      "Görselin kenarlık rengini ayarlamak"
+     ],
+     "a": 3,
+     "e": "alt niteliği görselin alternatif metnidir; görme engelli kullanıcıların ekran okuyucuları bu metni okur ve görsel yüklenemezse yerine gösterilir. Erişilebilirlik ve arama motoru uyumu için önemlidir. Dosya yolu src, bağlantı a etiketiyle verilir.",
+     "l": 1
+    },
+    {
+     "q": "HTML'de numaralı (sıralı) bir liste oluşturmak için hangi etiket kullanılır?",
+     "o": [
+      "<ul>",
+      "<dl>",
+      "<ol>",
+      "<li>",
+      "<nav>"
+     ],
+     "a": 2,
+     "e": "<ol> (ordered list) numaralı, <ul> (unordered list) madde işaretli listedir; her iki listenin öğeleri <li> ile yazılır. <dl> tanım listesi, <nav> gezinme bölümü içindir.",
+     "l": 1
+    },
+    {
+     "q": "Bir web formunda öğrencilerin parolalarını göndereceği giriş sayfası tasarlanmaktadır. Form için hangi HTTP yöntemi daha uygundur ve neden?",
+     "o": [
+      "POST; veriler URL'de görünmez, istek gövdesinde gönderilir.",
+      "GET; veriler istek gövdesinde şifreli gider.",
+      "GET; tarayıcı geçmişine kaydedilmesi güvenliği artırır.",
+      "POST; veriler otomatik olarak HTTPS olmadan da şifrelenir.",
+      "GET; büyük veri göndermeye daha uygundur."
+     ],
+     "a": 0,
+     "e": "GET form verilerini URL'ye sorgu dizesi olarak ekler; parola adres çubuğunda, tarayıcı geçmişinde ve sunucu kayıtlarında görünebilir. POST verileri istek gövdesinde taşır. Ancak POST tek başına şifreleme sağlamaz; gizlilik için HTTPS gereklidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir sayfada p { color: blue; } , .uyari { color: orange; } ve #not1 { color: red; } kuralları vardır. <p class=\"uyari\" id=\"not1\">Dikkat</p> öğesinin metin rengi ne olur? (Satır içi stil yoktur.)",
+     "o": [
+      "Mavi",
+      "Turuncu",
+      "Kırmızı",
+      "Siyah (varsayılan)",
+      "Son yazılan kural hangisiyse o"
+     ],
+     "a": 2,
+     "e": "CSS özgüllüğünde id seçicisi sınıf seçicisinden, sınıf seçicisi de etiket seçicisinden önceliklidir. Üç kural da aynı öğeyi hedeflediğinden id kuralı (#not1) kazanır: kırmızı. Sıra yalnızca özgüllükleri eşit kurallar arasında belirleyicidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir kutu için width: 200px; padding: 10px; border: 5px solid; margin: 20px; tanımlanmıştır ve box-sizing varsayılan değerdedir (content-box). Kutunun kenarlık dahil görünen genişliği kaç pikseldir?",
+     "o": [
+      "200",
+      "270",
+      "215",
+      "250",
+      "230"
+     ],
+     "a": 4,
+     "e": "content-box'ta width yalnızca içeriğin genişliğidir. Görünen genişlik = 200 + 2 × 10 (iç boşluk) + 2 × 5 (kenarlık) = 230 px. Dış boşluk da eklenirse kapladığı toplam alan 270 px olur, ancak margin kutunun görünen parçası değildir. border-box kullanılsaydı görünen genişlik 200 px olurdu.",
+     "l": 3
+    },
+    {
+     "q": "CSS'te .kutu ve #baslik seçicileri sırasıyla neyi hedefler?",
+     "o": [
+      "id=\"kutu\" olan öğeyi ve class=\"baslik\" olan öğeleri",
+      "class=\"kutu\" olan tüm öğeleri ve id=\"baslik\" olan öğeyi",
+      "<kutu> etiketlerini ve <baslik> etiketlerini",
+      "Yalnızca ilk kutu öğesini ve tüm başlık etiketlerini",
+      "Satır içi stilleri ve dış stil dosyasını"
+     ],
+     "a": 1,
+     "e": "Nokta (.) sınıf seçicisidir ve o sınıfa sahip tüm öğeleri seçer; diyez (#) id seçicisidir ve sayfada benzersiz olması gereken tek öğeyi seçer. Etiket seçicisi önek almaz (p, h1).",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki teknolojilerden hangisi geleneksel bir web uygulamasında sunucu tarafında çalışır?",
+     "o": [
+      "HTML",
+      "CSS",
+      "Tarayıcıda çalışan JavaScript",
+      "PHP",
+      "DOM"
+     ],
+     "a": 3,
+     "e": "PHP kodu sunucuda yorumlanır ve istemciye yalnızca ürettiği HTML gönderilir. HTML, CSS ve tarayıcıdaki JavaScript istemci tarafında (tarayıcıda) işlenir; DOM tarayıcının sayfayı temsil ettiği nesne modelidir. JavaScript, Node.js ile sunucuda da çalışabilir ama soru tarayıcıdaki kullanımı belirtmektedir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci okul sitesinde var olmayan bir sayfanın adresini yazdığında sunucu hangi HTTP durum koduyla yanıt verir?",
+     "o": [
+      "200",
+      "404",
+      "301",
+      "500",
+      "403"
+     ],
+     "a": 1,
+     "e": "404 Not Found istenen kaynağın bulunamadığını gösterir. 200 başarılı yanıt, 301 kalıcı yönlendirme, 403 erişim yasak, 500 sunucu tarafında iç hata anlamına gelir.",
+     "l": 1
+    },
+    {
+     "q": "Aynı web sayfasının telefon, tablet ve masaüstü ekranlarda ekran genişliğine göre farklı yerleşimle görüntülenmesini sağlayan CSS özelliği hangisidir?",
+     "o": [
+      "z-index",
+      "Sözde sınıf :hover",
+      "!important",
+      "font-family",
+      "Medya sorguları (@media)"
+     ],
+     "a": 4,
+     "e": "Duyarlı (responsive) tasarımda @media sorguları belirli ekran genişliklerinde farklı stil kuralları uygular; esnek kutu (flexbox) ve ızgara (grid) düzenleriyle birlikte kullanılır. z-index katman sırası, :hover fare üzerine gelme durumu içindir.",
+     "l": 2
+    },
+    {
+     "q": "Veritabanı yönetim sistemlerinin geleneksel dosya tabanlı sistemlere göre üstünlükleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Veri tekrarını ve tutarsızlığı artırır.",
+      "Çok kullanıcılı eş zamanlı erişimi denetler.",
+      "Yetkilendirme ile veri güvenliği sağlar.",
+      "Yedekleme ve kurtarma olanakları sunar.",
+      "Veri ile uygulama arasında bağımsızlık sağlar."
+     ],
+     "a": 0,
+     "e": "VTYS'nin temel amaçlarından biri verinin merkezî tutulmasıyla tekrarı ve buna bağlı tutarsızlıkları azaltmaktır. Eş zamanlılık denetimi, güvenlik, yedekleme-kurtarma ve veri bağımsızlığı VTYS'nin bilinen üstünlükleridir.",
+     "l": 1
+    },
+    {
+     "q": "https://www.okul.example:8080/dersler/liste.html?sinif=10 adresinde sinif=10 bölümü neyi ifade eder?",
+     "o": [
+      "Bağlantı noktasını",
+      "Protokolü",
+      "Alan adını",
+      "Sorgu dizesini (parametre)",
+      "Dosya yolunu"
+     ],
+     "a": 3,
+     "e": "Soru işaretinden sonra gelen anahtar=değer çiftleri sorgu dizesidir; sunucuya parametre iletir. https protokol, www.okul.example alan adı, 8080 bağlantı noktası, /dersler/liste.html yoldur.",
+     "l": 2
+    },
+    {
+     "q": "Çerez (cookie) ve oturum (session) ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Çerezler yalnızca sunucunun belleğinde saklanır.",
+      "Oturum verisi her zaman kullanıcının diskinde açık metin olarak tutulur.",
+      "Çerez verisi kullanıcının tarayıcısında, oturum verisi genellikle sunucuda tutulur.",
+      "HTTP protokolü durum bilgisini kendiliğinden saklar, çereze gerek yoktur.",
+      "Çerezler kişisel veri içeremez."
+     ],
+     "a": 2,
+     "e": "HTTP durumsuz bir protokoldür; kullanıcıyı istekler arasında tanımak için çerez ve oturum kullanılır. Çerez tarayıcıda saklanan küçük veridir; oturum verisi sunucuda tutulur ve tarayıcıda yalnızca oturum kimliği (çoğunlukla bir çerezde) bulunur. Çerezler kişisel veri içerebilir; bu nedenle KVKK kapsamında değerlendirilebilir.",
+     "l": 2
+    },
+    {
+     "q": "Normalleştirilmemiş bir Kayit(OgrNo, OgrAdi, DersKodu, DersAdi, Kredi) tablosunda, \"Robotik\" dersini alan tek öğrencinin kaydı silindiğinde Robotik dersinin adı ve kredi bilgisi de veritabanından kaybolmaktadır. Bu durum hangi sorunun örneğidir?",
+     "o": [
+      "Silme anomalisi",
+      "Ekleme anomalisi",
+      "Güncelleme anomalisi",
+      "Başvuru bütünlüğü",
+      "Kilitlenme"
+     ],
+     "a": 0,
+     "e": "Bir kaydın silinmesiyle istenmeyen başka bir bilginin de kaybolması silme anomalisidir. Henüz öğrencisi olmayan dersin eklenememesi ekleme, ders adının birçok satırda ayrı ayrı güncellenmesi gerekmesi güncelleme anomalisidir. Çözüm ders bilgisini ayrı tabloya almaktır.",
+     "l": 3
+    },
+    {
+     "q": "Bir web uygulamasında tarayıcıdaki JavaScript kodu, sayfanın tamamını yeniden yüklemeden sunucudan öğrenci listesini alıp tabloyu güncellemektedir. Sunucunun veriyi anahtar-değer çiftleri ve dizilerle, {\"ad\": \"Ece\", \"notlar\": [85, 90]} biçiminde döndürdüğü görülmektedir. Bu yaklaşımda kullanılan teknik ve veri biçimi hangisidir?",
+     "o": [
+      "Sayfa yenileme – HTML",
+      "FTP aktarımı – XML",
+      "Eşzamansız istek (AJAX/fetch) – JSON",
+      "Sunucu tarafı oturum – CSV",
+      "E-posta protokolü – JSON"
+     ],
+     "a": 2,
+     "e": "Sayfayı yenilemeden arka planda sunucuyla veri alışverişi eşzamansız isteklerle (XMLHttpRequest ya da fetch; genel adıyla AJAX) yapılır. Süslü parantez, anahtar-değer çiftleri ve köşeli parantezli diziler JSON biçimidir. XML etiket tabanlıdır; CSV virgülle ayrılmış düz tablodur.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "bil_ogretim",
+   "title": "Bilişim Teknolojileri Öğretimi",
+   "minutes": 9,
+   "summary": [
+    [
+     "Bilgi işlemsel düşünme",
+     "Jeannette Wing'in 2006'da yaygınlaştırdığı bilgi işlemsel düşünme, problemleri bilgisayar biliminin kavramlarıyla formüle edip çözme becerisidir. Temel bileşenleri ayrıştırma (problemi parçalara bölme), örüntü tanıma (benzerlikleri görme), soyutlama (gereksiz ayrıntıyı ayıklama) ve algoritma tasarımıdır (adım adım çözüm); değerlendirme ve genelleme de sıklıkla eklenir."
+    ],
+    [
+     "Programlama öğretimi yaklaşımları",
+     "Fişsiz (unplugged) etkinlikler kavramları bilgisayarsız, kart ve oyunlarla öğretir. Blok tabanlı ortamlar (Scratch, Code.org) sözdizimi yükünü azaltarak yeni başlayanların algoritmaya odaklanmasını sağlar; metin tabanlı dillere geçişte köprü işlevi görür. Eşli programlamada sürücü kodu yazar, gözlemci inceler ve yönlendirir; roller düzenli değiştirilir."
+    ],
+    [
+     "Öğretim yöntemleri",
+     "Proje tabanlı öğrenmede öğrenciler uzun süreli çalışmayla somut bir ürün ortaya koyar; probleme dayalı öğrenmede yapılandırılmamış, gerçek yaşamdan bir problem öğrenmeyi başlatır. Ters yüz sınıfta konu anlatımı evde videoyla izlenir, sınıf zamanı uygulamaya ayrılır. Oyunlaştırma puan, rozet ve liderlik tablosu gibi oyun öğelerini oyun dışı bağlamda kullanır."
+    ],
+    [
+     "Eğitsel yazılım türleri",
+     "Alıştırma-uygulama yazılımları önceden öğrenilen bilgiyi tekrar ve anında dönütle pekiştirir. Öğretici (tutorial) yazılımlar yeni bilgiyi sunar, sorar ve dönüt verir. Benzetimler (simülasyon) gerçek sistemin modelini tehlikesiz ve ucuz biçimde deneyimletir. Eğitsel oyunlar kural, rekabet ve eğlence öğesiyle öğrenmeyi destekler."
+    ],
+    [
+     "ADDIE modeli",
+     "Genel bir öğretim tasarımı çerçevesidir: Analiz (ihtiyaç, hedef kitle, içerik), Tasarım (hedefler, strateji, senaryo taslağı, ölçme araçları), Geliştirme (materyalin üretimi ve pilot deneme), Uygulama (öğrenme ortamında kullanım) ve Değerlendirme (biçimlendirici ve düzey belirleyici). Her aşamada biçimlendirici değerlendirmeyle geri dönüş yapılabilir."
+    ],
+    [
+     "ASSURE modeli",
+     "Heinich, Molenda, Russell ve Smaldino'nun sınıf düzeyinde medya ve teknoloji kullanımına yönelik modelidir: öğrenenleri çözümle, hedefleri belirle (ABCD: hedef kitle, davranış, koşul, ölçüt), yöntem-medya-materyal seç, medya ve materyali kullan, öğrenen katılımını sağla, değerlendir ve gözden geçir."
+    ],
+    [
+     "Motivasyon ve çoklu ortam tasarımı",
+     "Gagné'nin dokuz öğretim olayı dikkat çekmeyle başlar, kalıcılık ve transferle biter. Keller'in ARCS modeli dikkat, ilgi (uygunluk), güven ve doyum bileşenlerinden oluşur. Mayer'in çoklu ortam ilkelerine göre gereksiz öğeler çıkarılmalı (tutarlılık), animasyon ekran metni yerine sesli anlatımla desteklenmeli (kipler) ve önemli bilgiler işaretlenmelidir. Bilişsel yük kuramı içsel, dışsal ve etkili (germane) yükü ayırt eder."
+    ],
+    [
+     "Teknoloji entegrasyonu modelleri",
+     "TPACK (Mishra ve Koehler) öğretmenin teknoloji, pedagoji ve alan bilgisini bütünleştirmesini anlatır. SAMR (Puentedura) teknoloji kullanımını yer değiştirme, genişletme, değişiklik ve yeniden tanımlama düzeylerinde sınıflar; ilk ikisi geliştirme, son ikisi dönüştürme düzeyidir."
+    ],
+    [
+     "Etik ve dijital vatandaşlık",
+     "Dijital vatandaşlık, teknolojinin sorumlu, güvenli ve etik kullanımıdır; Ribble dijital erişim, ticaret, iletişim, okuryazarlık, görgü, hukuk, haklar-sorumluluklar, sağlık-esenlik ve güvenlik öğelerini sayar. Mason'ın PAPA çerçevesi bilgi çağının etik sorunlarını gizlilik, doğruluk, mülkiyet ve erişim başlıklarında toplar. Creative Commons lisansları atıf (BY), ticari olmayan (NC), türetilemez (ND) ve aynı lisansla paylaş (SA) koşullarını birleştirir."
+    ]
+   ],
+   "mustKnow": [
+    "Bilgi işlemsel düşünme: ayrıştırma, örüntü tanıma, soyutlama, algoritma tasarımı.",
+    "Fişsiz (unplugged) = bilgisayarsız kavram öğretimi.",
+    "Eşli programlama: sürücü yazar, gözlemci inceler; roller değişir.",
+    "ADDIE: Analiz – Tasarım – Geliştirme – Uygulama – Değerlendirme.",
+    "ASSURE: çözümle, hedef yaz (ABCD), seç, kullan, katılımı sağla, değerlendir.",
+    "ARCS: dikkat, ilgi/uygunluk, güven, doyum.",
+    "Mayer: tutarlılık (gereksizi çıkar), kipler (görsel + sesli anlatım), işaretleme, artıklık.",
+    "SAMR: yer değiştirme, genişletme, değişiklik, yeniden tanımlama.",
+    "PAPA: gizlilik, doğruluk, mülkiyet, erişim.",
+    "CC BY-NC-ND: atıf zorunlu, ticari kullanım yok, değiştirme yok."
+   ],
+   "haps": [
+    {
+     "f": "ASSURE'deki harfler neyi anlatır?",
+     "b": "A: öğrenenleri çözümle; S: hedefleri belirle; S: yöntem, medya ve materyal seç; U: medya ve materyali kullan; R: öğrenen katılımını sağla; E: değerlendir ve gözden geçir.",
+     "hot": true
+    },
+    {
+     "f": "Bilgi işlemsel düşünmenin dört bileşeni ve örnekleri?",
+     "b": "Ayrıştırma: oyunu karakter, puan, seviye parçalarına bölmek. Örüntü tanıma: benzer adımları fark etmek. Soyutlama: metro haritası gibi gereksiz ayrıntıyı atmak. Algoritma: adım adım çözüm yazmak.",
+     "hot": true
+    },
+    {
+     "f": "ABCD hedef yazımı?",
+     "b": "A (audience) hedef kitle, B (behavior) gözlenebilir davranış, C (condition) koşul, D (degree) başarı ölçütü. Örn. \"%80 doğrulukla\" D'dir."
+    },
+    {
+     "f": "Proje tabanlı ile probleme dayalı öğrenme farkı?",
+     "b": "Proje tabanlı: süreç sonunda somut ürün. Probleme dayalı: yapılandırılmamış gerçek problem öğrenmeyi başlatır, odak çözüm sürecidir."
+    },
+    {
+     "f": "Ücretsiz yazılım (freeware) ile açık kaynak farkı?",
+     "b": "Freeware ücretsizdir ama kaynak kodu kapalı olabilir. Açık kaynakta kaynak kodu erişilebilir, lisansa göre değiştirilip dağıtılabilir. Shareware deneme amaçlı, sonradan ücretli."
+    },
+    {
+     "f": "SAMR'de geliştirme ve dönüştürme düzeyleri?",
+     "b": "Geliştirme: yer değiştirme (işlev aynı), genişletme (işlevsel iyileşme). Dönüştürme: değişiklik (görevin yeniden tasarımı), yeniden tanımlama (teknolojisiz olanaksız görev)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir öğretmen, öğrencilerinden \"okul kantini sipariş sistemi\" problemini sipariş alma, ödeme, stok güncelleme ve fiş yazdırma gibi daha küçük ve yönetilebilir alt problemlere bölmelerini istemektedir. Bu etkinlik bilgi işlemsel düşünmenin hangi bileşenini geliştirmeye yöneliktir?",
+     "o": [
+      "Soyutlama",
+      "Ayrıştırma",
+      "Örüntü tanıma",
+      "Değerlendirme",
+      "Hata ayıklama"
+     ],
+     "a": 1,
+     "e": "Karmaşık bir problemi daha küçük, yönetilebilir parçalara bölmek ayrıştırmadır (decomposition). Soyutlama gereksiz ayrıntıları ayıklamak, örüntü tanıma benzerlikleri fark etmektir. Hata ayıklama programlama becerisidir.",
+     "l": 1
+    },
+    {
+     "q": "Metro haritalarında istasyonlar arasındaki gerçek mesafeler ve sokaklar gösterilmez; yalnızca hatlar, istasyonlar ve aktarma noktaları yer alır. Bu örnek bilgi işlemsel düşünmenin hangi bileşenini en iyi açıklar?",
+     "o": [
+      "Ayrıştırma",
+      "Algoritma tasarımı",
+      "Örüntü tanıma",
+      "Otomasyon",
+      "Soyutlama"
+     ],
+     "a": 4,
+     "e": "Soyutlama, problemi çözmek için gerekli olan özelliklere odaklanıp gereksiz ayrıntıları dışarıda bırakmaktır. Metro haritası yolcunun ihtiyaç duymadığı coğrafi ayrıntıları atar. Ayrıştırma parçalama, algoritma adım adım çözüm, örüntü tanıma benzerlik bulmadır.",
+     "l": 1
+    },
+    {
+     "q": "Kare, eşkenar üçgen ve düzgün altıgen çizen üç ayrı Scratch kodunu inceleyen öğrenciler, hepsinde \"kenar sayısı kadar tekrarla: ileri git, 360 / kenar sayısı kadar dön\" yapısının bulunduğunu fark ederek tek bir genel blok oluşturmuştur. Öğrencilerin benzerliği fark etmesi ve genel çözüme ulaşması öncelikle hangi beceriyle ilgilidir?",
+     "o": [
+      "Örüntü tanıma ve genelleme",
+      "Ayrıştırma",
+      "Hata ayıklama",
+      "Veri toplama",
+      "Paralellik"
+     ],
+     "a": 0,
+     "e": "Farklı problemlerdeki ortak yapıyı görmek örüntü tanımadır; bu ortak yapıdan tüm düzgün çokgenler için geçerli bir çözüm üretmek genellemedir. Ayrıştırma problemi parçalara bölmektir; burada parçalama değil benzerlik yakalama söz konusudur.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen, ikilik sayı sistemini öğretmek için 1, 2, 4, 8 ve 16 nokta bulunan kartları öğrencilere dağıtarak kartları çevirip sayı oluşturmalarını istemektedir; etkinlikte bilgisayar kullanılmamaktadır. Bu yaklaşım nasıl adlandırılır?",
+     "o": [
+      "Blok tabanlı programlama",
+      "Robotik kodlama",
+      "Ters yüz sınıf",
+      "Fişsiz (unplugged) etkinlik",
+      "Uzaktan eğitim"
+     ],
+     "a": 3,
+     "e": "Bilgisayar bilimi kavramlarını bilgisayar kullanmadan, kart, oyun ve beden hareketleriyle öğreten etkinliklere fişsiz (unplugged) etkinlik denir. Kavramsal temeli somutlaştırır, donanım olanağı sınırlı okullarda da uygulanabilir.",
+     "l": 1
+    },
+    {
+     "q": "Eşli programlama (pair programming) uygulamasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "İki öğrenci aynı anda iki ayrı bilgisayarda farklı programlar yazar.",
+      "Rollerin hiç değişmemesi öğrenmeyi en üst düzeye çıkarır.",
+      "Bir öğrenci kodu yazarken (sürücü) diğeri kodu inceler ve yön gösterir (gözlemci); roller belirli aralıklarla değiştirilir.",
+      "Gözlemci öğrencinin görevi yalnızca sonucu not almaktır.",
+      "Eşli programlama yalnızca ileri düzey programcılar için uygundur."
+     ],
+     "a": 2,
+     "e": "Eşli programlamada tek bilgisayarda iki kişi çalışır: Sürücü klavyeyi kullanır, gözlemci (yol gösterici) kodu anlık inceler, hata yakalar ve stratejiyi düşünür. Rollerin düzenli değişmesi her iki öğrencinin de etkin kalmasını sağlar. Yeni başlayanlarda da etkili bir iş birlikli öğrenme yöntemidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir bilişim teknolojileri öğretmeni, döngüler konusunu anlatan kısa videoları öğrencilerin derse gelmeden önce evde izlemesini istemekte; ders saatinde ise öğrencilerin küçük gruplar hâlinde döngü içeren problemler çözmesine rehberlik etmektedir. Öğretmenin kullandığı yaklaşım hangisidir?",
+     "o": [
+      "Ters yüz sınıf",
+      "Düz anlatım",
+      "Gösterip yaptırma",
+      "Programlı öğretim",
+      "Mikro öğretim"
+     ],
+     "a": 0,
+     "e": "Ters yüz (flipped) sınıfta bilgi aktarımı sınıf dışına (genellikle videoyla), uygulama ve etkileşim sınıf içine taşınır. Düz anlatımda bilgi sınıfta öğretmence aktarılır; gösterip yaptırmada beceri sınıfta gösterilip hemen uygulatılır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrencilerin gerçek bir kimya laboratuvarındaki tehlikeli tepkimeleri bilgisayar ortamında güvenle deneyimleyebildiği, değişkenleri değiştirip sonuçlarını gözlemleyebildiği eğitsel yazılım türü hangisidir?",
+     "o": [
+      "Alıştırma-uygulama",
+      "Öğretici (tutorial)",
+      "Benzetim (simülasyon)",
+      "Kelime işlemci",
+      "Sunu yazılımı"
+     ],
+     "a": 2,
+     "e": "Benzetimler gerçek bir sistemin ya da sürecin modelini sunar; öğrenci değişkenleri değiştirerek sonuçları gözlemler. Tehlikeli, pahalı ya da zaman alan deneyimler için idealdir. Alıştırma-uygulama pekiştirme, öğretici yazılım yeni bilgi sunma amaçlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrencilerin daha önce öğrendikleri onluk-ikilik sayı dönüşümlerini çok sayıda soruyla tekrar ettiği, her cevaba anında doğru/yanlış dönütü veren yazılım türü hangisidir?",
+     "o": [
+      "Benzetim",
+      "Öğretici (tutorial)",
+      "Problem çözme",
+      "Veritabanı yazılımı",
+      "Alıştırma-uygulama"
+     ],
+     "a": 4,
+     "e": "Alıştırma-uygulama yazılımları yeni bilgi öğretmez; önceden öğrenilen bilgi ve becerileri tekrar, anında dönüt ve pekiştirmeyle otomatikleştirir. Davranışçı yaklaşımın ilkelerine dayanır. Öğretici yazılım bilgiyi ilk kez sunar.",
+     "l": 1
+    },
+    {
+     "q": "ADDIE öğretim tasarımı modelinin aşamaları doğru sırayla hangisinde verilmiştir?",
+     "o": [
+      "Tasarım – Analiz – Geliştirme – Değerlendirme – Uygulama",
+      "Analiz – Tasarım – Geliştirme – Uygulama – Değerlendirme",
+      "Analiz – Geliştirme – Tasarım – Uygulama – Değerlendirme",
+      "Analiz – Tasarım – Uygulama – Geliştirme – Değerlendirme",
+      "Değerlendirme – Analiz – Tasarım – Geliştirme – Uygulama"
+     ],
+     "a": 1,
+     "e": "ADDIE adını aşamaların İngilizce baş harflerinden alır: Analysis (analiz), Design (tasarım), Development (geliştirme), Implementation (uygulama), Evaluation (değerlendirme). Materyal önce tasarlanır, sonra geliştirilir; uygulama geliştirmeden sonra gelir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretim tasarımcısı, e-öğrenme modülü için öğrenme hedeflerini yazmakta, öğretim stratejilerini belirlemekte, ekran ekran senaryo taslağını (storyboard) hazırlamakta ve ölçme araçlarını planlamaktadır. Tasarımcı ADDIE modelinin hangi aşamasındadır?",
+     "o": [
+      "Analiz",
+      "Geliştirme",
+      "Uygulama",
+      "Tasarım",
+      "Değerlendirme"
+     ],
+     "a": 3,
+     "e": "Hedeflerin yazılması, stratejilerin seçilmesi, senaryo taslağının ve ölçme araçlarının planlanması tasarım aşamasının işleridir. Analizde ihtiyaç, hedef kitle ve içerik belirlenir; geliştirmede tasarlanan materyal üretilir ve denenir.",
+     "l": 2
+    },
+    {
+     "q": "ASSURE modelinde \"R\" harfiyle ifade edilen aşamada öğretmenin temel görevi nedir?",
+     "o": [
+      "Öğrencilerin genel özelliklerini ve giriş davranışlarını çözümlemek",
+      "Öğrencilerin etkin katılımını sağlayacak etkinlikler düzenlemek ve dönüt vermek",
+      "Öğretim hedeflerini yazmak",
+      "Uygun medya ve materyali seçmek",
+      "Öğretimi değerlendirip gözden geçirmek"
+     ],
+     "a": 1,
+     "e": "R, Require learner participation (öğrenen katılımını sağlama) aşamasıdır; öğrencilerin materyalle etkileşime girmesi, uygulama yapması ve dönüt alması amaçlanır. Çözümleme A, hedef yazma ilk S, seçim ikinci S, değerlendirme E aşamasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen, ders planlamaya başlamadan önce sınıfının yaş aralığını, önceki programlama deneyimlerini ve öğrenme stillerini belirlemek için kısa bir anket uygulamıştır. Öğretmen ASSURE modelinin hangi aşamasını gerçekleştirmektedir?",
+     "o": [
+      "Hedefleri belirleme",
+      "Yöntem, medya ve materyal seçme",
+      "Medya ve materyali kullanma",
+      "Değerlendirme ve gözden geçirme",
+      "Öğrenenleri çözümleme"
+     ],
+     "a": 4,
+     "e": "ASSURE'nin ilk aşaması öğrenenlerin genel özelliklerini, giriş yeterliliklerini (ön bilgi ve beceriler) ve öğrenme stillerini çözümlemektir. Anket bu bilgileri toplamaya yöneliktir.",
+     "l": 2
+    },
+    {
+     "q": "\"6. sınıf öğrencileri, verilen bir labirent problemi için Scratch ortamında, döngü içeren bir algoritma oluşturur.\" hedef ifadesinde ASSURE modelinin ABCD ölçütlerinden hangisi eksiktir?",
+     "o": [
+      "D – başarı ölçütü (derece)",
+      "A – hedef kitle",
+      "B – davranış",
+      "C – koşul",
+      "Hiçbiri eksik değildir."
+     ],
+     "a": 0,
+     "e": "Hedef kitle (6. sınıf öğrencileri), koşul (verilen labirent problemi için, Scratch ortamında) ve davranış (döngü içeren algoritma oluşturur) belirtilmiştir. Davranışın hangi düzeyde kabul edileceğini gösteren ölçüt (örneğin \"en çok 15 blok kullanarak\" ya da \"hatasız\") eksiktir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen dersine, bir önceki derste öğrenilen koşul yapılarını öğrencilere kısa sorularla hatırlatarak başlamaktadır. Bu davranış Gagné'nin öğretim olaylarından hangisine karşılık gelir?",
+     "o": [
+      "Dikkat çekme",
+      "Hedeften haberdar etme",
+      "Dönüt verme",
+      "Ön öğrenmeleri hatırlatma",
+      "Kalıcılığı ve transferi sağlama"
+     ],
+     "a": 3,
+     "e": "Yeni öğrenmenin üzerine kurulacağı ön bilgilerin etkinleştirilmesi Gagné'nin üçüncü olayı olan ön öğrenmeleri hatırlatmadır. Dikkat çekme ilgi uyandırmaya, hedeften haberdar etme öğrencilere neyi öğreneceklerini bildirmeye yöneliktir.",
+     "l": 2
+    },
+    {
+     "q": "Programlama dersinde kaygı düzeyi yüksek öğrencileri için öğretmen, etkinlikleri kolaydan zora sıralamakta, başarı ölçütlerini önceden açıkça paylaşmakta ve küçük başarıların ardından olumlu dönüt vermektedir. Öğretmen Keller'in ARCS modelinin öncelikle hangi bileşenini desteklemektedir?",
+     "o": [
+      "Dikkat (attention)",
+      "İlgi / uygunluk (relevance)",
+      "Güven (confidence)",
+      "Doyum (satisfaction)",
+      "Hazırbulunuşluk"
+     ],
+     "a": 2,
+     "e": "Güven bileşeni öğrencinin başarabileceğine inanmasıyla ilgilidir; açık başarı ölçütleri, kolaydan zora aşamalı görevler ve başarı fırsatları bu inancı destekler. Dikkat merak uyandırma, uygunluk konunun öğrencinin amaçlarıyla ilişkisi, doyum ise öğrenmenin sonucundan memnuniyettir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmenin hazırladığı ağ protokolleri animasyonunda arka plan müziği, konu dışı süs görselleri ve eğlenceli ama ilgisiz anekdotlar bulunmaktadır. Mayer'in çoklu ortam ilkelerine göre bu materyal öncelikle hangi ilke doğrultusunda düzeltilmelidir?",
+     "o": [
+      "Tutarlılık (coherence) ilkesi",
+      "Kipler (modality) ilkesi",
+      "Bölümleme ilkesi",
+      "Kişiselleştirme ilkesi",
+      "Ön eğitim ilkesi"
+     ],
+     "a": 0,
+     "e": "Tutarlılık ilkesine göre öğrenme hedefiyle ilgisiz sözcük, ses ve görseller çıkarıldığında öğrenme daha iyi olur; bu öğeler dışsal bilişsel yük oluşturur. Kipler ilkesi görsel ile sesli anlatımın birlikte kullanılmasını, bölümleme ise içeriğin öğrenci denetiminde parçalara ayrılmasını önerir.",
+     "l": 3
+    },
+    {
+     "q": "Mayer'in kipler (modality) ilkesine göre karmaşık bir veri yapısı animasyonu nasıl sunulmalıdır?",
+     "o": [
+      "Animasyon, aynı anda hem sesli anlatım hem de bu anlatımın birebir ekran metniyle sunularak",
+      "Animasyon hiçbir açıklama olmadan tek başına sunularak",
+      "Animasyon, ekran metni yerine sesli anlatımla desteklenerek",
+      "Yalnızca ekran metniyle, animasyon kullanılmadan",
+      "Animasyon arka plan müziğiyle zenginleştirilerek"
+     ],
+     "a": 2,
+     "e": "Kipler ilkesine göre görsel bilgi ekrandaki yazıyla değil sesli anlatımla desteklendiğinde görsel kanal aşırı yüklenmez, işitsel kanal da kullanılır. Sesli anlatımın aynısını ekran metni olarak eklemek artıklık (redundancy) ilkesine aykırıdır; müzik ise tutarlılık ilkesini bozar.",
+     "l": 3
+    },
+    {
+     "q": "Bilişsel yük kuramına göre, ilgili açıklama ve şeklin ekranın farklı sayfalarında verilmesi nedeniyle öğrencinin bunları zihninde birleştirmek için harcadığı ek çaba hangi tür yüktür?",
+     "o": [
+      "İçsel (intrinsic) yük",
+      "Etkili (germane) yük",
+      "Duyuşsal yük",
+      "Fiziksel yük",
+      "Dışsal (extraneous) yük"
+     ],
+     "a": 4,
+     "e": "Dışsal yük öğretim materyalinin kötü tasarımından kaynaklanır ve öğrenmeye katkı sağlamaz; dikkat bölünmesi (split-attention) tipik örnektir. İçsel yük konunun doğasındaki karmaşıklıktan, etkili yük ise şema oluşturmaya harcanan verimli çabadan doğar.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmenin, öğretmek istediği konuya (örneğin özyineleme) ve öğrencilerine en uygun öğretim yöntemiyle birlikte hangi teknolojinin (örneğin görselleştirme aracı) kullanılacağını bilmesi hangi kavramla ifade edilir?",
+     "o": [
+      "Yalnızca alan bilgisi",
+      "Teknolojik pedagojik alan bilgisi (TPACK)",
+      "Yalnızca pedagojik bilgi",
+      "Bilgisayar okuryazarlığı",
+      "Dijital ayak izi"
+     ],
+     "a": 1,
+     "e": "Mishra ve Koehler'in TPACK çerçevesi, teknoloji, pedagoji ve alan bilgisinin kesişimindeki bütünleşik bilgiyi tanımlar: belirli bir içeriğin belirli bir pedagojik yaklaşımla ve uygun teknolojiyle nasıl öğretileceğini bilmek. Bileşenlerden yalnızca birini bilmek etkili teknoloji entegrasyonu için yetmez.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen öğrencilerinden kâğıda el yazısıyla yazdıkları ödevi bu kez kelime işlemcide yazıp yazdırmalarını istemektedir; görevin kendisinde ve öğrencinin yaptığı işte başka hiçbir değişiklik yoktur. SAMR modeline göre bu kullanım hangi düzeydedir?",
+     "o": [
+      "Genişletme (augmentation)",
+      "Değişiklik (modification)",
+      "Yeniden tanımlama (redefinition)",
+      "Yer değiştirme (substitution)",
+      "Dönüştürme"
+     ],
+     "a": 3,
+     "e": "Teknoloji yalnızca geleneksel aracın yerine geçmiş, işlevsel bir iyileşme ya da görev değişikliği olmamıştır: yer değiştirme. Yazım denetimi gibi işlevsel iyileştirmeler bilinçli olarak kullanılsaydı genişletme; görevin ortak eşzamanlı yazma ve yorumlarla yeniden tasarlanması değişiklik düzeyi olurdu.",
+     "l": 2
+    },
+    {
+     "q": "Kişinin internette paylaştığı gönderiler, yorumlar, beğeniler ve ziyaret ettiği sitelerin bıraktığı kalıcı izlerin bütününe ne ad verilir?",
+     "o": [
+      "Dijital uçurum",
+      "Dijital ayak izi",
+      "Dijital okuryazarlık",
+      "Siber zorbalık",
+      "Netiket"
+     ],
+     "a": 1,
+     "e": "Dijital ayak izi, çevrim içi etkinliklerin bıraktığı izlerdir; kişinin bilerek paylaştıkları (etkin) ve haberi olmadan toplananlar (edilgen) olarak ayrılabilir. Dijital uçurum teknolojiye erişim eşitsizliğidir; netiket çevrim içi görgü kurallarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci, sınıf arkadaşlarının sosyal medyada kendisi hakkında alay eden gönderiler paylaştığını öğretmenine bildirmiştir. Öğretmenin öğrenciye vereceği önerilerden hangisi uygun değildir?",
+     "o": [
+      "İletilerin ekran görüntülerini kanıt olarak saklaması",
+      "Zorbalık yapan hesapları engellemesi ve platforma bildirmesi",
+      "Ailesine ve okul rehberlik servisine durumu anlatması",
+      "Kişisel bilgilerini paylaşmama ve gizlilik ayarlarını gözden geçirmesi",
+      "Zorbalık yapanlara aynı biçimde karşılık vermesi"
+     ],
+     "a": 4,
+     "e": "Siber zorbalığa aynı biçimde karşılık vermek durumu tırmandırır ve mağduru da zorbalık davranışına iter. Kanıtları saklamak, engellemek ve bildirmek, güvenilir yetişkinlerden destek almak ve gizlilik ayarlarını düzenlemek önerilen adımlardır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen internette CC BY-NC-ND lisanslı bir infografik bulmuştur. Aşağıdaki kullanımlardan hangisi bu lisansa uygundur?",
+     "o": [
+      "İnfografiği değiştirmeden, eser sahibini belirterek ücretsiz ders materyalinde kullanmak",
+      "İnfografiğin renklerini ve metnini değiştirip eser sahibini belirterek sınıfta kullanmak",
+      "İnfografiği satılan bir kitapta eser sahibini belirterek kullanmak",
+      "İnfografiği eser sahibini belirtmeden okul sitesinde yayımlamak",
+      "İnfografiği uyarlayıp aynı lisansla paylaşmak"
+     ],
+     "a": 0,
+     "e": "BY atıf zorunluluğunu, NC ticari olmayan kullanımı, ND türetme (değiştirme) yasağını anlatır. Değiştirilmemiş eseri, atıf yaparak ticari olmayan amaçla kullanmak uygundur. Değiştirme ve uyarlama ND'ye, kitapta satış NC'ye, atıfsız kullanım BY'ye aykırıdır.",
+     "l": 3
+    },
+    {
+     "q": "Yazılım lisans türleri ile tanımları eşleştirildiğinde hangisi yanlıştır?",
+     "o": [
+      "Paylaşılan yazılım (shareware) – belirli süre ya da sınırlı özellikle denenip sonra ücret istenebilir",
+      "Açık kaynak yazılım – kaynak kodu erişilebilir ve lisans koşullarına göre değiştirilebilir",
+      "Özel mülk (ticari) yazılım – kullanım hakkı lisansla satın alınır, kaynak kodu genellikle kapalıdır",
+      "Ücretsiz yazılım (freeware) – kaynak kodunun herkese açık olması ve değiştirilebilmesi zorunludur",
+      "Kamu malı yazılım – telif hakkı sahibi tüm haklarından vazgeçmiştir"
+     ],
+     "a": 3,
+     "e": "Freeware ücretsiz dağıtılan yazılımdır, ancak kaynak kodunun açık olması gerekmez; birçok ücretsiz yazılım kapalı kaynaklıdır. Kaynak kodunun erişilebilir ve değiştirilebilir olması açık kaynak yazılımın özelliğidir. Diğer eşleştirmeler doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen, öğrencilerinin uzun süre ekran karşısında kalmaktan kaynaklanan duruş bozuklukları, göz yorgunluğu ve internet bağımlılığı belirtileri üzerine bir farkındalık etkinliği planlamaktadır. Bu etkinlik Ribble'ın dijital vatandaşlık öğelerinden hangisiyle doğrudan ilgilidir?",
+     "o": [
+      "Dijital ticaret",
+      "Dijital hukuk",
+      "Dijital sağlık ve esenlik",
+      "Dijital erişim",
+      "Dijital iletişim"
+     ],
+     "a": 2,
+     "e": "Dijital sağlık ve esenlik öğesi teknoloji kullanımının fiziksel (ergonomi, göz sağlığı) ve ruhsal (bağımlılık) etkilerini kapsar. Dijital ticaret çevrim içi alışveriş, hukuk yasal düzenlemeler, erişim teknolojiye eşit ulaşım, iletişim çevrim içi iletişim araçlarıyla ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Mason'ın bilgi çağının etik sorunlarını sınıflandırdığı PAPA çerçevesinde aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Hız (performans)",
+      "Gizlilik",
+      "Doğruluk",
+      "Mülkiyet",
+      "Erişim"
+     ],
+     "a": 0,
+     "e": "PAPA kısaltması Privacy (gizlilik), Accuracy (doğruluk), Property (mülkiyet) ve Accessibility (erişim) sözcüklerinden oluşur. Hız ya da performans teknik bir ölçüttür, bu çerçevenin etik başlıklarından biri değildir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrencinin internette bulduğu bir programın kodunu kaynak göstermeden, kendisi yazmış gibi proje ödevi olarak teslim etmesi hangi etik ihlale örnektir?",
+     "o": [
+      "Kimlik avı (phishing)",
+      "Siber zorbalık",
+      "İntihal",
+      "Dijital uçurum",
+      "Hizmet engelleme"
+     ],
+     "a": 2,
+     "e": "Başkasının emeğini kaynak belirtmeden kendi ürünü gibi sunmak intihaldir; akademik dürüstlüğü ve fikrî mülkiyet haklarını ihlal eder. Kaynak gösterme ve lisans koşullarına uyma, kod paylaşımında da geçerlidir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen, öğrencilerin Scratch ile geliştirdiği oyun projelerini \"algoritma ve mantık\", \"kod düzeni\", \"yaratıcılık\" ve \"kullanılabilirlik\" ölçütlerinin her birini dört düzeyde ayrı ayrı puanlayarak değerlendirmek istemektedir. En uygun ölçme aracı hangisidir?",
+     "o": [
+      "Çoktan seçmeli test",
+      "Bütüncül dereceli puanlama anahtarı",
+      "Doğru-yanlış testi",
+      "Eşleştirme testi",
+      "Analitik dereceli puanlama anahtarı"
+     ],
+     "a": 4,
+     "e": "Analitik dereceli puanlama anahtarı (rubrik) ürünü birden çok ölçüte ayırır ve her ölçütü düzeylere göre ayrı puanlar; ayrıntılı dönüt sağlar. Bütüncül rubrik ürünü tek bir genel puanla değerlendirir. Seçmeli testler süreç ve ürün becerilerini ölçmek için uygun değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrencilerin dört hafta boyunca okul kütüphanesinin ödünç verme işlemleri için bir mobil uygulama prototipi tasarlayıp geliştirdiği, süreç sonunda ürünlerini okul yönetimine sunduğu bir uygulama hangi yönteme en iyi örnektir?",
+     "o": [
+      "Düz anlatım",
+      "Proje tabanlı öğrenme",
+      "Soru-cevap",
+      "Alıştırma-uygulama",
+      "Gösteri"
+     ],
+     "a": 1,
+     "e": "Uzun süreli, gerçek bir bağlama dayanan, öğrencilerin planlama, araştırma ve üretim yaptığı ve somut bir ürünle sonuçlanan çalışma proje tabanlı öğrenmedir. Düz anlatım, soru-cevap ve gösteri öğretmen merkezli, kısa süreli yöntemlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Programlamaya yeni başlayan ortaokul öğrencilerinde blok tabanlı programlama ortamlarının (Scratch vb.) kullanılmasıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Sürükle-bırak yapısı sözdizimi hatalarını büyük ölçüde azaltır.",
+      "Öğrencinin dikkatini sözdizimi yerine algoritma ve mantığa yöneltir.",
+      "Anında görsel geri bildirim motivasyonu destekleyebilir.",
+      "Blok tabanlı ortamlar metin tabanlı programlama dillerinin öğretimini tümüyle gereksiz kılar.",
+      "Metin tabanlı dillere geçişte köprü işlevi görebilir."
+     ],
+     "a": 3,
+     "e": "Blok tabanlı ortamlar giriş düzeyinde bilişsel yükü azaltır, sözdizimi hatalarını önler ve algoritmik düşünmeye odaklanmayı sağlar. Ancak metin tabanlı dillerin öğretimini gereksiz kılmaz; ileri düzeyde metin tabanlı dillere geçiş planlanmalıdır.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

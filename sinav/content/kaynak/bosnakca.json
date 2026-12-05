@@ -1,0 +1,1556 @@
+{
+ "id": "bosnakca",
+ "name": "Boşnakça",
+ "color": "0xFF3730A3",
+ "topics": [
+  {
+   "id": "bs_gramer",
+   "title": "Temel dil bilgisi: hâller, fiil görünüşü, zamanlar",
+   "minutes": 6,
+   "summary": [
+    [
+     "Alfabe ve okunuş",
+     "Boşnakça 30 harfli Latin alfabesiyle (gajica) yazılır ve yazıldığı gibi okunur. c (ts), č (sert ç), ć (yumuşak ç), dž (sert c), đ (yumuşak c), š (ş), ž (j), j (y), lj ve nj tek ses."
+    ],
+    [
+     "Cinsiyet",
+     "Üç cins vardır: eril (ünsüzle biter: grad, student), dişil (-a: žena, knjiga), nötr (-o/-e: selo, more). Bazı dişiller ünsüzle biter: stvar, noć, ljubav."
+    ],
+    [
+     "Yedi hâl",
+     "nominativ (özne), genitiv (-in, -den), dativ (-e), akuzativ (-i, yön), vokativ (hitap), lokativ (-de, hakkında), instrumental (ile). Örnek: žena, žene, ženi, ženu, ženo, ženi, ženom."
+    ],
+    [
+     "Edat ve hâl",
+     "iz, od, do, bez, kod, zbog + genitiv; u/na + lokativ (yer) ya da akuzativ (yön); s/sa + instrumental (ile); o + lokativ (hakkında); prema + dativ."
+    ],
+    [
+     "Şimdiki zaman",
+     "Üç tip: čitam, čitaš, čita, čitamo, čitate, čitaju; govorim ... govore; pišem ... pišu. biti: sam, si, je, smo, ste, su; olumsuz nisam, nisi, nije."
+    ],
+    [
+     "Perfekt ve gelecek",
+     "Perfekt: biti + -l ortacı (radio/radila, vidio/vidjela). Gelecek: ću, ćeš, će ... + mastar (ja ću raditi), olumsuz neću. Gelecek II: ako budem imao ..."
+    ],
+    [
+     "Fiil görünüşü",
+     "Tamamlanmamış (čitati, pisati) süreç ve tekrar bildirir; tamamlanmış (pročitati, napisati) bitmiş tek eylem bildirir. Svaki dan pišem / Napisao sam pismo."
+    ],
+    [
+     "Şart ve emir",
+     "Şart: bih, bi, bi, bismo, biste, bi + -l ortacı (išao bih). Emir: čitaj!, govori!, piši!; olumsuz: nemoj + mastar ya da ne + emir."
+    ],
+    [
+     "Enklitikler ve uyum",
+     "Kısa biçimler cümlenin ikinci sırasına gelir: Jučer sam ga vidio. 2-4'ten sonra tekil genitiv (dva brata), 5+'tan sonra çoğul genitiv (pet studenata). Ijekavski: dijete, mlijeko, lijep."
+    ]
+   ],
+   "mustKnow": [
+    "Yer: u/na + lokativ (u školi); yön: u/na + akuzativ (u školu).",
+    "iz, od, do, bez + genitiv; s/sa + instrumental.",
+    "Perfekt: sam/si/je ... + -l ortacı; özneyle cinste uyar (radio/radila).",
+    "Gelecek: ću + mastar; olumsuz neću.",
+    "Tamamlanmış görünüş bitmiş eylem: pročitao sam knjigu.",
+    "Şart: bih + -l ortacı; gelecek koşul: ako budem + ortaç.",
+    "Enklitikler ikinci sırada: sam ga, ću ti.",
+    "dva/tri/četiri + tekil genitiv; pet+ çoğul genitiv.",
+    "Dönüşlü iyelik svoj öznenin kendisine aittir.",
+    "Boşnakça ijekavski konuşur ve yazar: dijete, rijeka, vrijeme."
+   ],
+   "haps": [
+    {
+     "f": "'Okula gidiyorum' mu 'okuldayım' mı: u školu / u školi?",
+     "b": "u školu = okula (yön, akuzativ); u školi = okulda (lokativ)",
+     "hot": true
+    },
+    {
+     "f": "'Kitabı okudum (bitirdim)' Boşnakça?",
+     "b": "Pročitao/Pročitala sam knjigu.",
+     "hot": true
+    },
+    {
+     "f": "'Gelmeyeceğim' Boşnakça?",
+     "b": "Neću doći."
+    },
+    {
+     "f": "'Beş öğrenci' Boşnakça?",
+     "b": "pet studenata (çoğul genitiv)"
+    },
+    {
+     "f": "'Vaktim olsaydı okurdum' Boşnakça?",
+     "b": "Da imam vremena, čitao bih."
+    },
+    {
+     "f": "'Adın ne?' Boşnakça?",
+     "b": "Kako se zoveš?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Diyaloğu tamamlayınız: – Kako si? – ----",
+     "o": [
+      "Zovem se Amar.",
+      "Iz Mostara sam.",
+      "Imam dvadeset godina.",
+      "Dobro sam, hvala. A ti?",
+      "Idem kući."
+     ],
+     "a": 3,
+     "e": "Kako si? 'Nasılsın?' sorusuna uygun cevap Dobro sam, hvala. A ti? 'İyiyim, teşekkürler. Ya sen?'dir. Diğer seçenekler ad (Kako se zoveš?), memleket (Odakle si?), yaş (Koliko imaš godina?) sorularının cevabıdır ya da 'Eve gidiyorum' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Ja ---- u Sarajevu.",
+     "o": [
+      "živiš",
+      "živi",
+      "živimo",
+      "žive",
+      "živim"
+     ],
+     "a": 4,
+     "e": "Özne ja (ben) birinci tekil kişidir: živim 'yaşıyorum'. Živiš 'sen', živi 'o', živimo 'biz', žive 'onlar' çekimidir. Živjeti -im grubundan bir fiildir.",
+     "l": 1
+    },
+    {
+     "q": "Mi ---- jučer u kino.",
+     "o": [
+      "idemo",
+      "smo išli",
+      "ćemo ići",
+      "su išli",
+      "ste išli"
+     ],
+     "a": 1,
+     "e": "Jučer (dün) geçmiş zaman ister; perfekt biti yardımcı fiilinin kısa biçimi + -l ortacıyla kurulur. Özne mi olduğu için smo išli 'gittik'. Idemo şimdiki, ćemo ići gelecek zamandır; su ve ste başka kişilere aittir.",
+     "l": 1
+    },
+    {
+     "q": "Knjiga je na ----.",
+     "o": [
+      "stola",
+      "stolom",
+      "stolu",
+      "stolovi",
+      "stolova"
+     ],
+     "a": 2,
+     "e": "Bulunma bildiren na (üzerinde) edatı lokativ hâli alır: na stolu 'masanın üzerinde'. Stola genitiv, stolom instrumental, stolovi ve stolova çoğul biçimlerdir.",
+     "l": 1
+    },
+    {
+     "q": "Sutra idemo u ----.",
+     "o": [
+      "školi",
+      "školu",
+      "škola",
+      "školom",
+      "škole"
+     ],
+     "a": 1,
+     "e": "Hareket ve yön bildiren u (-e) akuzativ ister: idemo u školu 'okula gidiyoruz'. U školi lokativdir ve 'okulda' (bulunma) anlamı verir; škola nominativ, školom instrumental, škole genitiv ya da çoğuldur.",
+     "l": 2
+    },
+    {
+     "q": "Putujem u Mostar sa ----.",
+     "o": [
+      "sestrom",
+      "sestra",
+      "sestru",
+      "sestri",
+      "sestre"
+     ],
+     "a": 0,
+     "e": "S/sa 'ile' birliktelik anlamında instrumental hâl alır: sa sestrom 'kız kardeşimle'. S, z, š, ž ile başlayan kelimelerden önce sa biçimi tercih edilir. Diğer seçenekler nominativ, akuzativ, dativ/lokativ ve genitiv biçimleridir.",
+     "l": 1
+    },
+    {
+     "q": "Amra je iz ----.",
+     "o": [
+      "Tuzle",
+      "Tuzla",
+      "Tuzlu",
+      "Tuzli",
+      "Tuzlom"
+     ],
+     "a": 0,
+     "e": "Iz '-den' edatı genitiv hâli alır; -a ile biten dişil isimlerde genitiv eki -e'dir: iz Tuzle 'Tuzla'dan, Tuzlalı'. Tuzla nominativ, Tuzlu akuzativ, Tuzli dativ/lokativ, Tuzlom instrumental biçimidir.",
+     "l": 3
+    },
+    {
+     "q": "Pijem kahvu bez ----.",
+     "o": [
+      "šećer",
+      "šećera",
+      "šećeru",
+      "šećerom",
+      "šećeri"
+     ],
+     "a": 1,
+     "e": "Bez 'olmadan, -sız' edatı genitiv hâli alır: bez šećera 'şekersiz'. Kahva 'kahve' Boşnakçaya özgü bir biçimdir. Šećer nominativ/akuzativ, šećeru dativ/lokativ, šećerom instrumental, šećeri çoğul biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "Dao sam knjigu ----.",
+     "o": [
+      "brat",
+      "brata",
+      "bratom",
+      "bratu",
+      "braće"
+     ],
+     "a": 3,
+     "e": "Vermek fiilinde alıcı dativ hâldedir: dao sam knjigu bratu 'kitabı kardeşime verdim'. Brat nominativ, brata genitiv/akuzativ, bratom instrumental, braće 'kardeşlerin' (topluluk çoğulunun genitivi) biçimidir.",
+     "l": 3
+    },
+    {
+     "q": "Jučer ---- vidio u gradu.",
+     "o": [
+      "ga sam",
+      "ga je sam",
+      "sam njemu",
+      "sam ga",
+      "si sam"
+     ],
+     "a": 3,
+     "e": "Kısa (enklitik) biçimler cümlenin ikinci sırasına gelir ve kendi aralarında sabit bir sırayla dizilir: önce yardımcı fiil (sam), sonra zamir (ga). Doğrusu Jučer sam ga vidio 'Onu dün gördüm'. Ga sam sırası yanlıştır; njemu dativdir ve 'görmek' akuzativ ister; si sam iki yardımcıyı yan yana getirir.",
+     "l": 3
+    },
+    {
+     "q": "Jučer sam ---- cijelu knjigu i sada znam kraj.",
+     "o": [
+      "pročitati",
+      "pročitam",
+      "čitam",
+      "pročitavši",
+      "pročitao"
+     ],
+     "a": 4,
+     "e": "Kitabın bitirildiği (cijelu knjigu, i sada znam kraj 'sonunu biliyorum') tamamlanmış eylem, tamamlanmış görünüşlü fiille (pročitati) anlatılır; perfekt için -l ortacı gerekir: pročitao sam. Pročitati mastar, pročitam şimdiki zaman biçimi, čitam tamamlanmamış şimdiki zaman, pročitavši zarf-fiildir.",
+     "l": 3
+    },
+    {
+     "q": "Sutra ---- posjetiti baku.",
+     "o": [
+      "sam",
+      "bih",
+      "budem",
+      "bi",
+      "ću"
+     ],
+     "a": 4,
+     "e": "Gelecek zaman htjeti fiilinin kısa biçimi (ću, ćeš, će ...) + mastar ile kurulur: Sutra ću posjetiti baku 'Yarın büyükannemi ziyaret edeceğim'. Sam perfekt yardımcısıdır ve ortaç ister; bih/bi şart kipi, budem gelecek II yardımcısıdır.",
+     "l": 1
+    },
+    {
+     "q": "Nažalost, sutra ---- doći na sastanak.",
+     "o": [
+      "nisam mogao",
+      "neću moći",
+      "nemoj moći",
+      "nije mogla",
+      "ne moći ću"
+     ],
+     "a": 1,
+     "e": "Olumsuz gelecek neću, nećeš, neće ... + mastar ile kurulur: neću moći doći 'gelemeyeceğim'. Nisam mogao ve nije mogla geçmiş zamandır ve sutra ile uyuşmaz; nemoj olumsuz emirdir; ne moći ću biçimi yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Kada bih imao više vremena, čitao ---- više.",
+     "o": [
+      "ću",
+      "sam",
+      "bih",
+      "budem",
+      "bijah"
+     ],
+     "a": 2,
+     "e": "Gerçek dışı koşulun sonuç kısmında da şart kipi (bih + -l ortacı) kullanılır: čitao bih više 'daha çok okurdum'. Ću gelecek, sam perfekt, budem gelecek II yardımcısıdır; bijah eski bir geçmiş zaman biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "Ako ---- imao vremena, doći ću.",
+     "o": [
+      "bih",
+      "ću",
+      "sam",
+      "budem",
+      "bi"
+     ],
+     "a": 3,
+     "e": "Gelecekteki koşul ako + gelecek II (budem + -l ortacı) ile kurulur: Ako budem imao vremena, doći ću 'Vaktim olursa geleceğim'. Bih/bi şart kipidir; ću -l ortacıyla birleşmez; sam ile kurulan geçmiş koşul ana cümledeki gelecekle uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Amar je ---- od svog brata.",
+     "o": [
+      "viši",
+      "visok",
+      "najviši",
+      "visočiji",
+      "više"
+     ],
+     "a": 0,
+     "e": "Karşılaştırma -iji/-ji ekiyle yapılır, karşılaştırılan öğe od + genitiv ile verilir; visok sıfatının karşılaştırma biçimi düzensizdir: viši 'daha uzun boylu'. Najviši üstünlük, visok yalın sıfat, visočiji yanlış biçim, više ise 'daha çok' anlamında zarftır.",
+     "l": 1
+    },
+    {
+     "q": "Ovo je ---- restoran u gradu.",
+     "o": [
+      "najbolji",
+      "bolji",
+      "dobriji",
+      "najdobriji",
+      "najboljeg"
+     ],
+     "a": 0,
+     "e": "Üstünlük naj- ön ekiyle yapılır; dobar sıfatının karşılaştırma biçimi düzensizdir: bolji, üstünlük najbolji 'en iyi'. Dobriji ve najdobriji yanlış biçimlerdir; najboljeg genitiv/akuzativ biçimidir ve restoran (nominativ) ile uyuşmaz; bolji cümlede karşılaştırılan öğe olmadığı için uygun değildir.",
+     "l": 2
+    },
+    {
+     "q": "Selma voli ---- sestru. (kendi kız kardeşini)",
+     "o": [
+      "njenu",
+      "svoja",
+      "svoju",
+      "svojoj",
+      "svojom"
+     ],
+     "a": 2,
+     "e": "İyelik öznenin kendisine aitse dönüşlü iyelik zamiri svoj kullanılır; sestru akuzativ dişil olduğu için svoju olur. Njenu 'onun (başka bir kadının)' anlamına gelir; svoja nominativ, svojoj dativ/lokativ, svojom instrumental biçimidir.",
+     "l": 3
+    },
+    {
+     "q": "U razredu ima pet ----.",
+     "o": [
+      "student",
+      "studenta",
+      "studenata",
+      "studente",
+      "studentima"
+     ],
+     "a": 2,
+     "e": "Beş ve daha büyük sayılardan sonra isim çoğul genitiv hâline girer: pet studenata. Studenta tekil genitiv biçimi 2, 3, 4 sayılarından sonra kullanılır (dva studenta); studente akuzativ çoğul, studentima dativ/lokativ/instrumental çoğuldur.",
+     "l": 3
+    },
+    {
+     "q": "Imam dva ----.",
+     "o": [
+      "brat",
+      "braća",
+      "brate",
+      "brata",
+      "bratu"
+     ],
+     "a": 3,
+     "e": "Dva, tri, četiri sayılarından sonra eril isim tekil genitiv biçimine benzeyen sayı biçimini alır: dva brata 'iki erkek kardeş'. Braća topluluk anlamlı çoğuldur ve sayıyla bu biçimde kullanılmaz; brate hitap (vokativ), bratu dativ/lokativ biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "Kako ---- zoveš?",
+     "o": [
+      "si",
+      "te",
+      "sebe",
+      "ti",
+      "se"
+     ],
+     "a": 4,
+     "e": "'Adın ne?' Boşnakçada dönüşlü fiille sorulur: zvati se 'adı ... olmak'; Kako se zoveš? Si yardımcı fiildir, te 'seni' anlamında akuzativ zamirdir; sebe dönüşlü zamirin uzun biçimidir ve bu kalıpta kullanılmaz; ti 'sen' ya da 'sana' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Ovdje ---- govori bosanski.",
+     "o": [
+      "se",
+      "si",
+      "je",
+      "smo",
+      "sam"
+     ],
+     "a": 0,
+     "e": "Kişi belirtmeyen edilgen anlam se ile kurulur: Ovdje se govori bosanski 'Burada Boşnakça konuşulur'. Si, je, smo ve sam biti fiilinin çekimleridir; govori ile birleşerek anlamlı bir yapı kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Grad u ---- živim je lijep.",
+     "o": [
+      "koji",
+      "koja",
+      "kojim",
+      "kojem",
+      "koju"
+     ],
+     "a": 3,
+     "e": "İlgi zamiri koji, atıfta bulunduğu isimle (grad, eril) cins ve sayıda uyar, hâlini ise yan cümledeki görevinden alır: bulunma bildiren u ile lokativ kojem. Koji nominativ/akuzativ (u koji yön bildirir), koja ve koju dişil, kojim instrumental biçimidir.",
+     "l": 3
+    },
+    {
+     "q": "Nisam došao na posao ---- sam bio bolestan.",
+     "o": [
+      "iako",
+      "ako",
+      "dok",
+      "nego",
+      "jer"
+     ],
+     "a": 4,
+     "e": "Gelmeme nedeni hastalıktır; sebep bağlacı jer 'çünkü'dür. Iako 'rağmen', ako 'eğer', dok 'iken, -e kadar', nego '-den (çok); ama, bilakis' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Boşnakça cümlelerden hangisi dil bilgisi bakımından yanlıştır?",
+     "o": [
+      "Sutra ću ići u grad.",
+      "Jučer ću ići u grad.",
+      "Knjiga je na stolu.",
+      "Idem u školu.",
+      "Razgovarao sam s prijateljem."
+     ],
+     "a": 1,
+     "e": "Jučer 'dün' geçmiş zaman ister; gelecek zaman yardımcısı ću ile kullanılamaz. Doğrusu Jučer sam išao u grad. Diğer cümlelerde zaman, hâl (na stolu lokativ, u školu akuzativ, s prijateljem instrumental) doğru kullanılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "'Şu anda mektup yazıyorum.' cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Napisao sam pismo.",
+      "Sutra ću pisati pismo.",
+      "Pisao sam pismo.",
+      "Napišem pismo.",
+      "Sada pišem pismo."
+     ],
+     "a": 4,
+     "e": "Şu anda süren eylem tamamlanmamış görünüşlü fiilin şimdiki zamanıyla verilir: Sada pišem pismo. Napisao sam 'yazdım (bitirdim)', pisao sam 'yazıyordum, yazdım', sutra ću pisati 'yarın yazacağım' anlamındadır; tamamlanmış görünüşlü napišem tek başına şimdiki zaman bildirmez.",
+     "l": 2
+    },
+    {
+     "q": "---- vrata, molim te!",
+     "o": [
+      "Zatvoriti",
+      "Zatvori",
+      "Zatvorio",
+      "Zatvaram",
+      "Zatvorila"
+     ],
+     "a": 1,
+     "e": "İkinci tekil kişiye emir -i/-j ekiyle kurulur: zatvoriti → Zatvori! 'Kapat!' Zatvoriti mastar, zatvorio/zatvorila -l ortacı, zatvaram şimdiki zaman biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "---- pušiti ovdje!",
+     "o": [
+      "Nemoj",
+      "Nemam",
+      "Nisi",
+      "Neću",
+      "Nije"
+     ],
+     "a": 0,
+     "e": "Olumsuz emir nemoj (nemojte) + mastar ile kurulabilir: Nemoj pušiti ovdje! 'Burada sigara içme!' Nemam 'yok, sahip değilim', nisi ve nije biti fiilinin olumsuzu, neću olumsuz gelecek yardımcısıdır.",
+     "l": 2
+    },
+    {
+     "q": "Izvinite, ----, gdje je autobuska stanica?",
+     "o": [
+      "gospodin",
+      "gospodina",
+      "gospodine",
+      "gospodinu",
+      "gospodinom"
+     ],
+     "a": 2,
+     "e": "Birine seslenirken vokativ (hitap) hâli kullanılır; eril isimlerde çoğunlukla -e eki alır: gospodine 'beyefendi'. Gospodin nominativ, gospodina genitiv/akuzativ, gospodinu dativ/lokativ, gospodinom instrumental biçimidir.",
+     "l": 3
+    },
+    {
+     "q": "Iako je padala kiša, ----. Cümlesini anlamca en uygun tamamlayan seçenek hangisidir?",
+     "o": [
+      "ostali smo kod kuće",
+      "jer je bilo hladno",
+      "otišli smo u šetnju",
+      "kiša je padala cijeli dan",
+      "nismo izašli napolje"
+     ],
+     "a": 2,
+     "e": "Iako 'rağmen' karşıtlık bildirir: 'Yağmur yağmasına rağmen yürüyüşe çıktık.' Evde kalmak ve dışarı çıkmamak yağmurun beklenen sonucudur, karşıtlık kurmaz; jer ile başlayan seçenek ikinci bir yan cümledir; dördüncü seçenek ilk bilgiyi tekrarlar.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "bs_kelime",
+   "title": "Kelime bilgisi ve kalıp ifadeler",
+   "minutes": 6,
+   "summary": [
+    [
+     "Sınavda kelime",
+     "Boşnakça bölümde kelime bilgisi doğrudan anlam, eş/zıt anlam, kalıp tamamlama, diyalog ve özellikle çeviri sorularında ölçülür. Devlet, hukuk, ekonomi, çevre, sağlık ve günlük yaşam kelimeleri öne çıkar."
+    ],
+    [
+     "Devlet ve hukuk",
+     "država devlet, vlada hükümet, skupština/parlament meclis, zakon kanun, izbori seçimler, granica sınır, vojska ordu, policija polis, sud mahkeme, sudija hâkim, svjedok tanık, zločin suç."
+    ],
+    [
+     "Ekonomi",
+     "privreda/ekonomija ekonomi, trgovina ticaret, tržište piyasa, cijena fiyat, novac para, plata maaş, porez vergi, nezaposlenost işsizlik, rast büyüme, razvoj kalkınma, ulaganje yatırım."
+    ],
+    [
+     "Çevre ve sağlık",
+     "okolina/okoliš çevre, zagađenje kirlilik, zrak hava, voda su, šuma orman, zdravlje sağlık, bolest hastalık, lijek ilaç, apoteka eczane, bolnica hastane, ljekar hekim."
+    ],
+    [
+     "Zaman zarfları",
+     "danas, sutra, jučer (juče), prekosutra, prekjučer; sada şimdi, uvijek her zaman, nikad asla, često sık, ponekad bazen, rano/kasno, još henüz/hâlâ, već çoktan, upravo tam şimdi, uskoro yakında."
+    ],
+    [
+     "Kalıp fiiller",
+     "donijeti odluku karar almak, podnijeti ostavku istifa etmek, učestvovati u katılmak, obratiti pažnju na dikkat etmek, imati pravo haklı olmak, položiti ispit sınavı geçmek, pada kiša yağmur yağmak."
+    ],
+    [
+     "Dativli kalıplar",
+     "Sviđa mi se hoşuma gidiyor, Treba mi bana lazım, Žao mi je üzgünüm, Drago mi je sevindim/memnun oldum, Hladno mi je üşüyorum, Muka mi je midem bulanıyor."
+    ],
+    [
+     "Türkçe kökenliler",
+     "čaršija, sokak, komšija, kapija, ćuprija, džamija, dućan, šećer, jastuk, čorba, džep, boja, avlija, bašča. Yanıltıcı: šaka avuç/yumruk (şaka = šala)."
+    ],
+    [
+     "Bağlaçlar",
+     "jer/zato što çünkü, zato bu yüzden, međutim ancak, ipak yine de, također ayrıca, na primjer örneğin, prema -e göre, zbog yüzünden, zahvaljujući sayesinde, uprkos rağmen."
+    ]
+   ],
+   "mustKnow": [
+    "donijeti odluku = karar almak; podnijeti ostavku = istifa etmek.",
+    "učestvovati u = katılmak; obratiti pažnju na = dikkat etmek.",
+    "Imati pravo / biti u pravu = haklı olmak.",
+    "Sviđa mi se (tekil) / Sviđaju mi se (çoğul) = hoşuma gidiyor.",
+    "Žao mi je = üzgünüm; Drago mi je = sevindim, memnun oldum.",
+    "položiti ispit = sınavı geçmek; polagati ispit = sınava girmek.",
+    "šaka = avuç/yumruk; şaka = šala.",
+    "još (olumsuzda) = henüz; već = çoktan.",
+    "prema = -e göre; zbog = yüzünden; zahvaljujući = sayesinde."
+   ],
+   "haps": [
+    {
+     "f": "'Karar almak' Boşnakça?",
+     "b": "donijeti odluku",
+     "hot": true
+    },
+    {
+     "f": "'Üzgünüm' Boşnakça?",
+     "b": "Žao mi je.",
+     "hot": true
+    },
+    {
+     "f": "'Rica ederim' Boşnakça?",
+     "b": "Nema na čemu."
+    },
+    {
+     "f": "'İşsizlik' Boşnakça?",
+     "b": "nezaposlenost"
+    },
+    {
+     "f": "Boşnakça 'šaka' ne demek?",
+     "b": "avuç, yumruk (şaka = šala)"
+    },
+    {
+     "f": "'Tebrikler!' Boşnakça?",
+     "b": "Čestitam!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Boşnakça 'bolnica' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "istasyon",
+      "okul",
+      "kütüphane",
+      "hastane",
+      "mahkeme"
+     ],
+     "a": 3,
+     "e": "Bolnica 'hastane' demektir (bolest 'hastalık', bolestan 'hasta' ile aynı kökten). İstasyon stanica, okul škola, kütüphane biblioteka, mahkeme sud kelimesiyle karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "'Hükümet' kelimesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "granica",
+      "vojska",
+      "sud",
+      "izbori",
+      "vlada"
+     ],
+     "a": 4,
+     "e": "Hükümet Boşnakçada vlada'dır (vladati 'yönetmek'). Granica 'sınır', vojska 'ordu', sud 'mahkeme', izbori 'seçimler' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Boşnakça 'zaboraviti' fiilinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hatırlamak",
+      "unutmak",
+      "beklemek",
+      "satın almak",
+      "kazanmak"
+     ],
+     "a": 1,
+     "e": "Zaboraviti 'unutmak' demektir: Nemoj zaboraviti! 'Unutma!' Hatırlamak sjećati se, beklemek čekati, satın almak kupiti, kazanmak pobijediti ya da zaraditi (para) ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "Boşnakça 'skup' sıfatının Türkçe karşılığı hangisidir?",
+     "o": [
+      "ucuz",
+      "yorgun",
+      "pahalı",
+      "hasta",
+      "meşgul"
+     ],
+     "a": 2,
+     "e": "Skup 'pahalı' demektir; zıt anlamlısı jeftin 'ucuz'dur. Yorgun umoran, hasta bolestan, meşgul zauzet ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "'Seçimler' kelimesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "zakon",
+      "skupština",
+      "budžet",
+      "porez",
+      "izbori"
+     ],
+     "a": 4,
+     "e": "Izbori 'seçimler' demektir; izabrati 'seçmek' fiiliyle ilişkilidir. Zakon 'kanun', skupština 'meclis', budžet 'bütçe', porez 'vergi' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Boşnakça 'nezaposlenost' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "işsizlik",
+      "maaş",
+      "vergi",
+      "büyüme",
+      "yatırım"
+     ],
+     "a": 0,
+     "e": "Nezaposlenost; ne- olumsuzluk ön eki, zaposlen 'istihdam edilmiş, çalışan' ve -ost soyut isim ekinden oluşur: 'işsizlik'. Maaş plata, vergi porez, büyüme rast, yatırım ulaganje ya da investicija ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Boşnakça 'zagađenje' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "çevre",
+      "iklim",
+      "sağlık",
+      "kirlilik",
+      "ilaç"
+     ],
+     "a": 3,
+     "e": "Zagađenje 'kirlilik' demektir: zagađenje zraka 'hava kirliliği'. Çevre okolina ya da okoliš, iklim klima, sağlık zdravlje, ilaç lijek ile karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "'Tanık' kelimesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "advokat",
+      "sudija",
+      "svjedok",
+      "novinar",
+      "radnik"
+     ],
+     "a": 2,
+     "e": "Tanık svjedok'tur (svjedočiti 'tanıklık etmek'). Advokat 'avukat', sudija 'hâkim', novinar 'gazeteci', radnik 'işçi' anlamındadır; hepsi aynı alandan seçildiği için dikkat ister.",
+     "l": 3
+    },
+    {
+     "q": "Boşnakça 'bogat' sıfatının zıt anlamlısı hangisidir?",
+     "o": [
+      "jeftin",
+      "siromašan",
+      "umoran",
+      "brz",
+      "sretan"
+     ],
+     "a": 1,
+     "e": "Bogat 'zengin', siromašan 'yoksul' demektir. Jeftin 'ucuz', umoran 'yorgun', brz 'hızlı', sretan 'mutlu' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Boşnakça 'rano' zarfının zıt anlamlısı hangisidir?",
+     "o": [
+      "kasno",
+      "brzo",
+      "danas",
+      "često",
+      "sada"
+     ],
+     "a": 0,
+     "e": "Rano 'erken', kasno 'geç' demektir: Došao je kasno 'Geç geldi'. Brzo 'çabuk', danas 'bugün', često 'sık sık', sada 'şimdi' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Boşnakça 'ljekar' kelimesiyle anlamca en yakın kelime hangisidir?",
+     "o": [
+      "nastavnik",
+      "prodavač",
+      "inžinjer",
+      "vozač",
+      "doktor"
+     ],
+     "a": 4,
+     "e": "Ljekar 'hekim' demektir (lijek 'ilaç' kökünden) ve günlük dilde doktor ile eş anlamlıdır. Nastavnik 'öğretmen', prodavač 'satıcı', inžinjer 'mühendis', vozač 'şoför' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Boşnakça 'jer' (çünkü) bağlacıyla anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "iako",
+      "dok",
+      "ako",
+      "zato što",
+      "zato"
+     ],
+     "a": 3,
+     "e": "Jer ve zato što ikisi de sebep bildirir: Nisam došao jer / zato što sam bio bolestan. Zato tek başına 'bu yüzden' anlamında sonuç bildirir; iako 'rağmen', dok 'iken', ako 'eğer' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Boşnakça 'stići' fiiliyle anlamca en yakın fiil hangisidir?",
+     "o": [
+      "otići",
+      "ući",
+      "izaći",
+      "ostati",
+      "doći"
+     ],
+     "a": 4,
+     "e": "Stići 'varmak, ulaşmak' demektir ve 'gelmek' anlamındaki doći ile yakın anlamlıdır: Voz je stigao / došao. Otići 'gitmek, ayrılmak', ući 'girmek', izaći 'çıkmak', ostati 'kalmak' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Nakon skandala, ministar je ---- ostavku.",
+     "o": [
+      "podnio",
+      "uzeo",
+      "napravio",
+      "otvorio",
+      "vidio"
+     ],
+     "a": 0,
+     "e": "'İstifa etmek' Boşnakçada podnijeti ostavku kalıbıyla söylenir; perfektte podnio je ostavku 'istifa etti'. Uzeo 'aldı', napravio 'yaptı', otvorio 'açtı', vidio 'gördü' kalıba uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Vlada je ---- važnu odluku o porezima.",
+     "o": [
+      "pojela",
+      "donijela",
+      "došla",
+      "otišla",
+      "rodila"
+     ],
+     "a": 1,
+     "e": "'Karar almak/vermek' donijeti odluku kalıbıyla söylenir: Vlada je donijela odluku 'Hükümet karar aldı'. Vlada dişil olduğu için ortaç -la ile biter. Pojela 'yedi', došla 'geldi', otišla 'gitti', rodila 'doğurdu' kalıba uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Mnogi studenti su ---- u jučerašnjoj konferenciji.",
+     "o": [
+      "dali",
+      "napravili",
+      "učestvovali",
+      "vidjeli",
+      "govorili"
+     ],
+     "a": 2,
+     "e": "'Katılmak' Boşnakçada učestvovati u + lokativ ile söylenir: učestvovali su u konferenciji 'konferansa katıldılar'. Dali 'verdiler', napravili 'yaptılar', vidjeli 'gördüler' u ile bu anlamı vermez; govorili u konferenciji da Boşnakçada doğal değildir (na konferenciji denir).",
+     "l": 2
+    },
+    {
+     "q": "Molim vas, ---- pažnju na ovo novo pravilo.",
+     "o": [
+      "uzmite",
+      "jedite",
+      "spavajte",
+      "obratite",
+      "prodajte"
+     ],
+     "a": 3,
+     "e": "'Dikkat etmek' obratiti pažnju na + akuzativ kalıbıyla söylenir; obratite nezaket/çoğul emir biçimidir. Uzmite 'alın', jedite 'yiyin', spavajte 'uyuyun', prodajte 'satın' kalıba uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Diyaloğu tamamlayınız: – Hvala vam puno na pomoći! – ----",
+     "o": [
+      "Doviđenja sutra.",
+      "Nema na čemu.",
+      "Žao mi je.",
+      "Živjeli!",
+      "Laku noć."
+     ],
+     "a": 1,
+     "e": "Teşekküre verilen kalıp cevap Nema na čemu 'Rica ederim, bir şey değil'dir. Doviđenja 'hoşça kalın', Žao mi je 'üzgünüm', Živjeli 'şerefe', Laku noć 'iyi geceler' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Diyaloğu tamamlayınız: – Položio sam ispit s najvišom ocjenom! – ----",
+     "o": [
+      "Izvinite!",
+      "Čestitam!",
+      "Molim!",
+      "Nema problema!",
+      "Doviđenja!"
+     ],
+     "a": 1,
+     "e": "Karşıdaki 'Sınavı en yüksek notla geçtim!' diyor; uygun tepki Čestitam! 'Tebrikler!'dir. Izvinite 'affedersiniz', Molim 'lütfen; efendim', Nema problema 'sorun değil', Doviđenja 'hoşça kalın' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Boşnakça kelimelerden hangisi Türkçeden geçmiş değildir?",
+     "o": [
+      "kuća",
+      "dućan",
+      "šećer",
+      "džamija",
+      "jastuk"
+     ],
+     "a": 0,
+     "e": "Dućan (dükkân), šećer (şeker), džamija (cami) ve jastuk (yastık) Osmanlı döneminde Türkçe aracılığıyla geçmiş kelimelerdir. Kuća 'ev' ise Slav kökenlidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Boşnakça–Türkçe kelime eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "sedmica – hafta",
+      "mjesec – ay",
+      "šaka – şaka",
+      "godina – yıl",
+      "noć – gece"
+     ],
+     "a": 2,
+     "e": "Šaka Boşnakçada 'avuç, yumruk' demektir; Türkçedeki 'şaka'nın karşılığı šala'dır. Bu, sık karıştırılan bir yanıltıcı benzerliktir. Diğer eşleştirmeler doğrudur: sedmica hafta, mjesec ay (ayrıca 'ay, gök cismi'), godina yıl, noć gece.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Boşnakça kelimelerden hangisi anlam bakımından diğerlerinden farklıdır?",
+     "o": [
+      "ponedjeljak",
+      "ljeto",
+      "utorak",
+      "četvrtak",
+      "petak"
+     ],
+     "a": 1,
+     "e": "Ponedjeljak (pazartesi), utorak (salı), četvrtak (perşembe) ve petak (cuma) haftanın günleridir. Ljeto ise bir mevsim adıdır: 'yaz'.",
+     "l": 3
+    },
+    {
+     "q": "Jako sam gladan, zato želim ----.",
+     "o": [
+      "nešto pojesti",
+      "malo spavati",
+      "popiti lijek",
+      "ići na posao",
+      "čitati knjigu"
+     ],
+     "a": 0,
+     "e": "Gladan sam 'açım' demektir; zato 'bu yüzden' mantıklı bir sonuç ister: želim nešto pojesti 'bir şey yemek istiyorum'. Uyumak, ilaç içmek, işe gitmek ve kitap okumak açlığın doğal sonucu değildir.",
+     "l": 2
+    },
+    {
+     "q": "Ovi lijekovi se prodaju samo u ----.",
+     "o": [
+      "knjižari",
+      "pekari",
+      "apoteci",
+      "stanici",
+      "sudu"
+     ],
+     "a": 2,
+     "e": "İlaç eczanede satılır: apoteka 'eczane', u apoteci 'eczanede' (lokativ). Knjižara 'kitapçı', pekara 'fırın', stanica 'istasyon, durak', sud 'mahkeme' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Boşnakça 'Imaš pravo.' cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Haklısın.",
+      "Acıktın.",
+      "Korkuyorsun.",
+      "Hastasın.",
+      "Yanılıyorsun."
+     ],
+     "a": 0,
+     "e": "Imati pravo kelimesi kelimesine 'hakka sahip olmak'tır ve 'haklı olmak' anlamına gelir; aynı anlam biti u pravu ile de verilir. Acıktın gladan si, korkuyorsun bojiš se, hastasın bolestan si, yanılıyorsun griješiš ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Boşnakça 'Žao mi je.' ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hoşuma gidiyor.",
+      "Sevindim.",
+      "Geliyorum.",
+      "Üzgünüm.",
+      "Umurumda değil."
+     ],
+     "a": 3,
+     "e": "Žao mi je 'üzgünüm, üzüldüm' anlamında dativli bir kalıptır. Hoşuma gidiyor sviđa mi se, sevindim / memnun oldum drago mi je, geliyorum dolazim ile karşılanır; umurumda değil baš me briga gibi ifadelerle verilir.",
+     "l": 3
+    },
+    {
+     "q": "'Prema zakonu, svi građani moraju plaćati porez.' cümlesinde prema kelimesinin anlamı hangisidir?",
+     "o": [
+      "-e rağmen",
+      "-in yerine",
+      "sayesinde",
+      "sırasında",
+      "-e göre"
+     ],
+     "a": 4,
+     "e": "Prema burada '-e göre' anlamındadır: 'Kanuna göre bütün vatandaşlar vergi ödemek zorundadır.' Prema ayrıca '-e doğru' anlamında da kullanılır (prema kući). Rağmen uprkos, yerine umjesto, sayesinde zahvaljujući, sırasında tokom ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Boşnakça 'međutim' bağlacının Türkçe karşılığı hangisidir?",
+     "o": [
+      "bu yüzden",
+      "ayrıca",
+      "bununla birlikte, ancak",
+      "örneğin",
+      "sonunda"
+     ],
+     "a": 2,
+     "e": "Međutim karşıtlık bildiren bir bağlaçtır: 'bununla birlikte, ancak'. 'Bu yüzden' zato / zbog toga, 'ayrıca' osim toga / također, 'örneğin' na primjer, 'sonunda' na kraju ile karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "Danas je vrijeme loše: ---- kiša i puše jak vjetar.",
+     "o": [
+      "gori",
+      "otvara",
+      "ostavlja",
+      "pada",
+      "jede"
+     ],
+     "a": 3,
+     "e": "'Yağmur yağmak' Boşnakçada pada kiša (yağmur düşer) kalıbıyla söylenir; rüzgâr için puše vjetar 'rüzgâr eser' kullanılır. Gori 'yanıyor', otvara 'açıyor', ostavlja 'bırakıyor', jede 'yiyor' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "Boşnakça 'već' zarfının 'Voz je već otišao.' cümlesindeki anlamı hangisidir?",
+     "o": [
+      "henüz",
+      "asla",
+      "bazen",
+      "yakında",
+      "çoktan, zaten"
+     ],
+     "a": 4,
+     "e": "Već 'çoktan, zaten' demektir: 'Tren çoktan gitti.' Henüz još (olumsuz cümlede), asla nikad(a), bazen ponekad, yakında uskoro ile karşılanır.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "bs_ceviri",
+   "title": "Çeviri: Türkçe ↔ Boşnakça",
+   "minutes": 6,
+   "summary": [
+    [
+     "Soru tipi",
+     "Çeviri sorularında Türkçe cümlenin Boşnakça ya da Boşnakça cümlenin Türkçe en yakın karşılığı istenir. Doğru seçenek anlamı eksiksiz ve fazlasız aktarır; çeldiriciler çoğunlukla tek bir öğeyi değiştirir."
+    ],
+    [
+     "Önce yükleme bak",
+     "Zaman ve kişi yardımcı fiil ile ortaçta görünür: išao sam (gittim), išli smo (gittik), išli su (gittiler); ću + mastar (gelecek), bih + ortaç (şart), ne/nisam/neću (olumsuz)."
+    ],
+    [
+     "Zaman eşleştirme",
+     "-dı: perfekt (radio sam); bitmiş eylem: tamamlanmış fiil (napisao sam); -ardı (alışkanlık): tamamlanmamış perfekt (svaki dan sam čitao); -acak: ću + mastar; -ardı (şart): bih + ortaç."
+    ],
+    [
+     "Fiilimsiler",
+     "Sıfat-fiil koji ile ilgi cümlesine döner: okuduğum kitap → knjiga koju čitam. -ken dok, -ır -maz čim, -meden önce prije nego što, -mek için da bih / da, -dığı için jer / pošto."
+    ],
+    [
+     "Hâl ve rol",
+     "Kim kime? Dativ alıcıyı (mi, bratu), akuzativ nesneyi (ga, knjigu), instrumental birlikteliği (sa sestrom) gösterir. Çeldiriciler sık sık veren ile alanı yer değiştirir."
+    ],
+    [
+     "Olumsuzluk",
+     "ne + fiil, nisam (biti), neću (gelecek), nemam (imati); niko ... nije (kimse), ništa (hiçbir şey), nikad (asla) olumsuz fiille kullanılır."
+    ],
+    [
+     "Küçük kelimeler",
+     "još/već, više/manje, samo/i, zbog/zahvaljujući, iako/jer, gotovo/potpuno gibi çiftler anlamı tersine çevirir."
+    ],
+    [
+     "Eş anlamlı cümle",
+     "Aynı anlam farklı yapıyla verilebilir: en yüksek = başka hiçbiri daha yüksek değil; biletsiz giremezsiniz = girmek için bilet gerekir; jer = pošto."
+    ]
+   ],
+   "mustKnow": [
+    "Çeviride zaman, kişi, cins, olumsuzluk, sayı ve yön birlikte korunur.",
+    "Perfekt ortacı cinsi gösterir: išao (erkek), išla (kadın).",
+    "'Hiç ... -dın mı?' = Jesi li ikad bio ...?",
+    "Gelecek koşul: ako + budem + ortaç, sonuç ću + mastar.",
+    "Gerçek dışı şart: da sam znao ..., došao bih.",
+    "Sıfat-fiil = koji/koja/koje ile ilgi cümlesi.",
+    "bez + genitiv = -meden, -sız; da bih = -mek için.",
+    "niko/ništa/nikad olumsuz fiille: niko nije došao.",
+    "zahvaljujući = sayesinde; zbog = yüzünden; uprkos = rağmen."
+   ],
+   "haps": [
+    {
+     "f": "'Hiç Bosna'ya gittin mi?' Boşnakça?",
+     "b": "Jesi li ikad bio u Bosni?",
+     "hot": true
+    },
+    {
+     "f": "'Henüz bitirmedim' Boşnakça?",
+     "b": "Još nisam završio/završila.",
+     "hot": true
+    },
+    {
+     "f": "'Bana iki bilet lazım' Boşnakça?",
+     "b": "Trebaju mi dvije karte."
+    },
+    {
+     "f": "'Okuduğum kitap' Boşnakça?",
+     "b": "knjiga koju čitam / koju sam čitao"
+    },
+    {
+     "f": "'Tek kelime etmeden' Boşnakça?",
+     "b": "bez ijedne riječi"
+    },
+    {
+     "f": "'Kapatabilir misiniz, lütfen?' Boşnakça?",
+     "b": "Možete li zatvoriti, molim vas?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"Dün akşam arkadaşlarımla sinemaya gittim.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Sutra uveče ću ići u kino sa prijateljima.",
+      "Sinoć su moji prijatelji išli u kino.",
+      "Sinoć nisam išao u kino sa prijateljima.",
+      "Sinoć sam išao u kino sa prijateljima.",
+      "Svako veče idem u kino sa prijateljima."
+     ],
+     "a": 3,
+     "e": "Sinoć 'dün akşam', perfekt sam išao 'gittim', sa prijateljima 'arkadaşlarımla' kaynak cümlenin bütün öğelerini verir. Diğer seçenekler zamanı geleceğe çevirir, özneyi 'arkadaşlarım' yapar, olumsuzluk ekler ya da alışkanlık bildirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Annem bir hastanede hemşire olarak çalışıyor.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Moja majka radi kao medicinska sestra u jednoj bolnici.",
+      "Moja majka radi kao ljekarka u jednoj bolnici.",
+      "Moja majka je radila kao medicinska sestra u jednoj bolnici.",
+      "Moja sestra radi kao medicinska sestra u jednoj bolnici.",
+      "Moja majka radi kao medicinska sestra u jednoj školi."
+     ],
+     "a": 0,
+     "e": "Kao medicinska sestra 'hemşire olarak', u jednoj bolnici 'bir hastanede', radi 'çalışıyor'. Çeldiriciler mesleği (ljekarka 'doktor'), zamanı (je radila 'çalışıyordu'), kişiyi (sestra 'kız kardeş') ya da yeri (škola 'okul') değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu kitap o kitaptan daha ilginç.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Ova knjiga je zanimljiva kao ona knjiga.",
+      "Ona knjiga je zanimljivija od ove knjige.",
+      "Ova knjiga je zanimljivija od one knjige.",
+      "Ova knjiga je najzanimljivija.",
+      "Ova knjiga nije zanimljiva."
+     ],
+     "a": 2,
+     "e": "Karşılaştırma -iji ekiyle (zanimljivija) ve od + genitiv (od one knjige) ile kurulur; yön 'bu > o'dur. Kao eşitlik bildirir; ikinci seçenek yönü tersine çevirir; najzanimljivija üstünlüktür; son seçenek olumsuzdur.",
+     "l": 1
+    },
+    {
+     "q": "\"Yarın yağmur yağarsa evde kalacağız.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Ako sutra ne bude padala kiša, mi ćemo ostati kod kuće.",
+      "Pošto je jučer padala kiša, ostali smo kod kuće.",
+      "Čak i ako sutra bude padala kiša, mi ćemo izaći.",
+      "Ako sutra bude padala kiša, mi ćemo ostati kod kuće.",
+      "Ako sutra bude padala kiša, mi ćemo ići u park."
+     ],
+     "a": 3,
+     "e": "Gelecekteki koşul ako + gelecek II (bude padala) ile, sonuç gelecek I (ćemo ostati) ile verilir; kod kuće 'evde'. Çeldiriciler koşulu olumsuz yapar, zamanı geçmişe çevirir, 'yağsa bile çıkacağız' der ya da sonucu 'parka gideceğiz' yapar.",
+     "l": 2
+    },
+    {
+     "q": "\"Henüz ödevimi bitirmedim.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Još nisam završio domaću zadaću.",
+      "Već sam završio domaću zadaću.",
+      "Nikad neću završiti domaću zadaću.",
+      "Jučer sam završio domaću zadaću.",
+      "Ne želim završiti domaću zadaću."
+     ],
+     "a": 0,
+     "e": "'Henüz ... -medim' još + olumsuz perfekt ile verilir: još nisam završio. Već 'çoktan bitirdim' zıt anlamdadır; nikad neću završiti 'asla bitirmeyeceğim', jučer sam završio 'dün bitirdim', ne želim 'istemiyorum' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Hiç Bosna'ya gittin mi?\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Hoćeš li ikad ići u Bosnu?",
+      "Jesi li iz Bosne?",
+      "Jesi li ikad bio u Bosni?",
+      "Kada si išao u Bosnu?",
+      "Jesi li ikad bio u Hrvatskoj?"
+     ],
+     "a": 2,
+     "e": "Deneyim sorusu (hiç ... -dın mı) perfekt ve ikad 'hiç, bir gün' ile kurulur: Jesi li ikad bio u Bosni? Çeldiriciler geleceği sorar, memleketi sorar (iz Bosne), zamanı sorar (kada) ya da ülkeyi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Pencereyi kapatabilir misiniz, lütfen?\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Možete li otvoriti prozor, molim vas?",
+      "Zašto ste zatvorili prozor?",
+      "Nemojte zatvarati prozor, molim vas!",
+      "Ko je zatvorio prozor?",
+      "Možete li zatvoriti prozor, molim vas?"
+     ],
+     "a": 4,
+     "e": "Kibar rica možete li + mastar ile yapılır: Možete li zatvoriti prozor? Otvoriti 'açmak' fiili değiştirir; diğer seçenekler 'neden kapattınız', 'kapatmayın' ve 'kim kapattı' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Toplantı, bakanın hastalığı nedeniyle ertelendi.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Sastanak je otkazan zbog ministrove bolesti.",
+      "Sastanak je odgođen zahvaljujući ministru.",
+      "Sastanak je održan uprkos ministrovoj bolesti.",
+      "Sastanak je odgođen zbog ministrove bolesti.",
+      "Ministar je odgodio sastanak zbog vremena."
+     ],
+     "a": 3,
+     "e": "Odgođen je 'ertelendi', zbog + genitiv 'nedeniyle', ministrove bolesti 'bakanın hastalığı'. Otkazan 'iptal edildi' fiili değiştirir; zahvaljujući 'sayesinde' olumlu sebep bildirir; održan uprkos 'rağmen yapıldı' anlamı tersine çevirir; son seçenek sebebi hava durumu yapar.",
+     "l": 3
+    },
+    {
+     "q": "\"Saraybosna'ya vardığımızda otobüs çoktan kalkmıştı.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Kada stignemo u Sarajevo, autobus će već otići.",
+      "Kada smo stigli u Sarajevo, autobus još nije otišao.",
+      "Kada su stigli u Sarajevo, autobus je već otišao.",
+      "Kada smo stigli u Sarajevo, autobus je već otišao.",
+      "Kada smo stigli u Sarajevo, autobus je tek dolazio."
+     ],
+     "a": 3,
+     "e": "Boşnakçada önceki geçmiş genellikle perfekt + već 'çoktan' ile verilir (je već otišao); daha eski bir zaman olan pluskvamperfekt (bio je otišao) de mümkündür. Çeldiriciler zamanı geleceğe taşır, 'henüz kalkmamıştı' der, kişiyi 'onlar' yapar ya da 'yeni geliyordu' anlamı verir.",
+     "l": 3
+    },
+    {
+     "q": "\"Kendimi iyi hissetmiyorum, doktora gitmem gerekiyor.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Osjećam se dobro, ne moram ići ljekaru.",
+      "Nije se osjećao dobro, morao je ići ljekaru.",
+      "Ne osjećam se dobro, moram ići ljekaru.",
+      "Ne osjećam se dobro, moraš ići ljekaru.",
+      "Ne osjećam se dobro, zato sam otišao ljekaru."
+     ],
+     "a": 2,
+     "e": "Ne osjećam se dobro 'kendimi iyi hissetmiyorum', moram ići ljekaru 'doktora gitmem gerekiyor' (yön dativ: ljekaru). Çeldiriciler olumsuzluğu kaldırır, zamanı ve kişiyi değiştirir, gerekliliği 'sen'e yükler ya da gerçekleşmiş olaya dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "\"Çocukken her yaz köyde dedemle kalırdım.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Kao dijete, jedno ljeto sam proveo na selu kod djeda.",
+      "Kao dijete, svako ljeto sam boravio na selu kod djeda.",
+      "Kao dijete, svaku zimu sam boravio na selu kod djeda.",
+      "Kao dijete, svako ljeto sam boravio u gradu kod nane.",
+      "Sada svako ljeto boravim na selu kod djeda."
+     ],
+     "a": 1,
+     "e": "Geçmişteki alışkanlık tamamlanmamış fiilin perfektiyle (sam boravio) ve svako ljeto 'her yaz' ile verilir; kod djeda 'dedemin yanında'. Jedno ljeto sam proveo tek seferlik olaydır; zimu 'kış' mevsimi değiştirir; u gradu kod nane iki öğeyi değiştirir; son seçenek şimdiki zamandır.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu yasa geçen ay mecliste kabul edildi.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Ovaj zakon će biti usvojen u parlamentu sljedećeg mjeseca.",
+      "Ovaj zakon je odbijen u parlamentu prošlog mjeseca.",
+      "Parlament nije usvojio ovaj zakon prošlog mjeseca.",
+      "Ovaj zakon je usvojen u vladi prošle sedmice.",
+      "Ovaj zakon je usvojen u parlamentu prošlog mjeseca."
+     ],
+     "a": 4,
+     "e": "Edilgen je usvojen 'kabul edildi', prošlog mjeseca 'geçen ay', u parlamentu 'mecliste'. Çeldiriciler zamanı geleceğe çevirir, fiili 'reddedildi' yapar, olumsuzlaştırır ya da kurumu ve zamanı (vlada, sedmica) değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Para kazanmak için değil, insanlara yardım etmek için çalışıyorum.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Radim da bih zaradio novac, a ne da bih pomogao ljudima.",
+      "Ne radim jer imam mnogo novca.",
+      "Radim da bih zaradio novac i pomogao ljudima.",
+      "Nisam radio da bih zaradio novac, nego da bih pomogao ljudima.",
+      "Ne radim da bih zaradio novac, nego da bih pomogao ljudima."
+     ],
+     "a": 4,
+     "e": "Amaç da bih + -l ortacı ile verilir; 'X için değil, Y için' karşıtlığı ne ... nego ile kurulur; pomoći dativ ister (ljudima). Çeldiriciler amaçların yerini değiştirir, 'çok param olduğu için çalışmıyorum' der, iki amacı birleştirir ya da zamanı geçmişe çevirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Ödülü kazanan öğrenci Mostarlı.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Student koji je izgubio nagradu je iz Mostara.",
+      "Studentica koja je osvojila nagradu je iz Tuzle.",
+      "Student iz Mostara će osvojiti nagradu.",
+      "Student koji je osvojio nagradu je iz Mostara.",
+      "Student koji je osvojio nagradu živi u Mostaru."
+     ],
+     "a": 3,
+     "e": "Türkçedeki sıfat-fiil (kazanan) koji ile kurulan ilgi cümlesine dönüşür; 'Mostarlı' iz Mostara ile verilir. Izgubio 'kaybetti', Tuzle 'Tuzla', će osvojiti 'kazanacak', živi u Mostaru 'Mostar'da yaşıyor' anlamı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bana iki bilet lazım.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Treba mi jedna karta.",
+      "Trebaju mi dvije karte.",
+      "Imam dvije karte.",
+      "Trebaju nam dvije karte.",
+      "Trebale su mi dvije karte."
+     ],
+     "a": 1,
+     "e": "Trebati 'gerekmek' yapısında ihtiyaç duyan kişi dativle (mi) verilir, gereken şey özne olduğundan fiil çoğuldur: trebaju; karta dişil olduğu için dvije. Jedna 'bir', imam 'var', nam 'bize', trebale su 'gerekiyordu' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Kardeşim bana bir mektup yazdı.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Ja sam napisao pismo svom bratu.",
+      "Moj brat će mi napisati pismo.",
+      "Moj brat je napisao pismo sestri.",
+      "Moj brat mi je napisao pismo.",
+      "Moj brat mi nije napisao nijedno pismo."
+     ],
+     "a": 3,
+     "e": "Özne moj brat, alıcı mi 'bana' (dativ enklitik), fiil tamamlanmış görünüşlü napisao je 'yazdı'. Çeldiriciler yazan ile alanı değiştirir, zamanı geleceğe çevirir, alıcıyı 'kız kardeşe' yapar ya da cümleyi olumsuzlaştırır.",
+     "l": 1
+    },
+    {
+     "q": "\"Ona govori tri strana jezika.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "O, üç yabancı dil konuşuyor.",
+      "O, iki yabancı dil konuşuyor.",
+      "O, üç yabancı dil öğrenmek istiyor.",
+      "O, üç yabancı dil konuşurdu.",
+      "Onlar üç yabancı dil konuşuyor."
+     ],
+     "a": 0,
+     "e": "Ona 'o (kadın)', govori 'konuşuyor', tri strana jezika 'üç yabancı dil' (üçten sonra sayı biçimi). Çeldiriciler sayıyı, fiili, zamanı ve kişiyi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Ne znam da li će doći sutra.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yarın geleceğini biliyorum.",
+      "Yarın gelip gelmeyeceğini bilmiyorum.",
+      "Dün gelip gelmediğini bilmiyorum.",
+      "Yarın gelmeyeceğini biliyorum.",
+      "Yarın gelirse haber veririm."
+     ],
+     "a": 1,
+     "e": "Ne znam 'bilmiyorum'; da li burada dolaylı soru kurar: '-ip -meyeceğini'; će doći sutra 'yarın gelecek'. Çeldiriciler bilmeyi bilmeye çevirir, zamanı geçmiş yapar ya da cümleyi koşul cümlesine dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "\"Čim je voz stigao, putnici su izašli.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Tren varır varmaz yolcular indi.",
+      "Tren varmadan yolcular indi.",
+      "Tren varınca yolcular bindi.",
+      "Tren varır varmaz yolcular inecek.",
+      "Tren gecikince yolcular indi."
+     ],
+     "a": 0,
+     "e": "Čim '-ır -maz' anlamında zaman bağlacıdır; izašli su 'çıktılar, indiler'. Çeldiriciler zaman ilişkisini (varmadan), fiili (bindi), zamanı (inecek) ya da olayı (gecikince) değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Rado bih putovao po Balkanu.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Balkanlarda gezdim.",
+      "Balkanlarda gezmek istemiyorum.",
+      "Balkanlarda gezmeyi çok isterdim.",
+      "Balkanlarda gezeceğim.",
+      "Balkanlarda gezmeyi çok isterdi."
+     ],
+     "a": 2,
+     "e": "Rado bih + -l ortacı 'seve seve -erdim, çok isterdim' anlamında kibar ya da gerçekleşmemiş bir isteği bildirir; bih birinci tekil kişidir. Çeldiriciler gerçekleşmiş olay, olumsuz istek, gelecek zaman ve üçüncü kişi (isterdi) bildirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Djeca se igraju u dvorištu.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çocuk avluda oynuyor.",
+      "Çocuklar avluda oynuyor.",
+      "Çocuklar avluda oynuyordu.",
+      "Çocuklar parkta oynayacak.",
+      "Çocuklar avluda oynamıyor."
+     ],
+     "a": 1,
+     "e": "Djeca 'çocuklar' (dijete'nin çoğulu), igraju se 'oynuyorlar', u dvorištu 'avluda'. Çeldiriciler sayıyı tekil yapar, zamanı geçmişe ya da geleceğe çevirir, yeri değiştirir veya olumsuzluk ekler.",
+     "l": 1
+    },
+    {
+     "q": "\"Iako je bio umoran, nastavio je raditi.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yorgun olduğu için çalışmayı bıraktı.",
+      "Yorgun değildi ama çalışmayı bıraktı.",
+      "Yorgun olmasına rağmen çalışmaya devam edecek.",
+      "Yorgun olduğu için çalışmaya devam etti.",
+      "Yorgun olmasına rağmen çalışmaya devam etti."
+     ],
+     "a": 4,
+     "e": "Iako 'rağmen' karşıtlık bildirir; nastavio je raditi 'çalışmaya devam etti'. Çeldiriciler karşıtlığı sebebe çevirir, olumsuzluk ekler, eylemi tersine çevirir ya da zamanı geleceğe taşır.",
+     "l": 2
+    },
+    {
+     "q": "\"Ova kuća je izgrađena prije sto godina.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu ev yüz yıl sonra inşa edilecek.",
+      "Bu evi yüz yıl önce dedem yaptı.",
+      "Bu ev on yıl önce inşa edildi.",
+      "Bu ev yüz yıl önce inşa edildi.",
+      "Bu ev yüz yıldır yıkık duruyor."
+     ],
+     "a": 3,
+     "e": "Je izgrađena edilgen geçmiştir: 'inşa edildi'; prije sto godina 'yüz yıl önce' (prije + genitiv). Çeldiriciler zamanı geleceğe çevirir, cümleye özne ekler, sayıyı değiştirir ya da başka bir durum anlatır.",
+     "l": 1
+    },
+    {
+     "q": "\"Žao mi je što nisam mogao doći na tvoje vjenčanje.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Düğününe geldiğim için mutluyum.",
+      "Düğününe gelemeyeceğim için üzgünüm.",
+      "Düğününe gelmeni istiyorum.",
+      "Düğününe gelemediğin için üzgünüm.",
+      "Düğününe gelemediğim için üzgünüm."
+     ],
+     "a": 4,
+     "e": "Žao mi je što 'üzgünüm ki', nisam mogao doći 'gelemedim' (geçmiş, birinci tekil), tvoje vjenčanje 'senin düğünün'. Çeldiriciler duyguyu ve olumsuzluğu tersine çevirir, zamanı geleceğe taşır, fiili değiştirir ya da gelemeyen kişiyi 'sen' yapar.",
+     "l": 3
+    },
+    {
+     "q": "\"Naš grad ima više od dvjesto hiljada stanovnika.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Şehrimizin iki yüz binden fazla nüfusu var.",
+      "Şehrimizin iki yüz binden az nüfusu var.",
+      "Şehrimizin nüfusu yaklaşık iki milyondur.",
+      "Şehirlerinin iki yüz binden fazla nüfusu var.",
+      "Şehrimizde iki yüz binden fazla turist var."
+     ],
+     "a": 0,
+     "e": "Naš grad 'şehrimiz', više od 'den fazla', dvjesto hiljada 'iki yüz bin', stanovnika 'sakin' (çoğul genitiv). Çeldiriciler karşılaştırmayı, sayıyı, iyeliği ya da kelimeyi (turist) değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Moramo više brinuti o okolini.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çevre için daha fazla para harcadık.",
+      "Çevreye daha fazla özen göstermeliyiz.",
+      "Çevreye yeterince özen gösteriyoruz.",
+      "Çevreye daha fazla özen göstermelisiniz.",
+      "Çevreye özen göstermek zorunda değiliz."
+     ],
+     "a": 1,
+     "e": "Moramo 'zorundayız, -meliyiz' (birinci çoğul), brinuti o + lokativ 'özen göstermek, ilgilenmek', više 'daha fazla'. Çeldiriciler fiili, gerekliliği, kişiyi (siz) ya da olumluluğu değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Da sam znao adresu, posjetio bih te.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Adresi bilseydim seni ziyaret ederdim.",
+      "Adresi bildiğim için seni ziyaret ettim.",
+      "Adresi öğrenirsem seni ziyaret edeceğim.",
+      "Adresi bilmeme rağmen seni ziyaret ettim.",
+      "Adresi bilseydin beni ziyaret ederdin."
+     ],
+     "a": 0,
+     "e": "Da + perfekt (da sam znao) gerçekleşmemiş geçmiş koşuldur: konuşan adresi bilmiyordu. Sonuç şart kipiyle verilir: posjetio bih te 'seni ziyaret ederdim'. Çeldiriciler koşulu sebebe, gerçek gelecek koşula ya da karşıtlığa çevirir; sonuncusu kişileri yer değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Niko nije vidio nesreću.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kazayı kimse görmedi.",
+      "Kazayı herkes gördü.",
+      "Kazayı birisi gördü.",
+      "Kimse kazadan söz etmedi.",
+      "Kazayı kimse görmeyecek."
+     ],
+     "a": 0,
+     "e": "Niko 'hiç kimse' Boşnakçada olumsuz fiille kullanılır: niko nije vidio 'kimse görmedi'. Herkes (svi), birisi (neko) anlamı tersine çevirir; söz etmek fiili değiştirir; görmeyecek zamanı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Otišao je bez ijedne riječi.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Birkaç söz söyleyip ayrıldı.",
+      "Tek kelime etmeden ayrıldı.",
+      "Tek kelime etmeden geldi.",
+      "Ayrılırken bir şey söyledi.",
+      "Tek kelime etmeden ayrılacak."
+     ],
+     "a": 1,
+     "e": "Bez + genitiv '-sız, -meden' anlamı verir: bez ijedne riječi 'tek bir kelime bile olmadan'; otišao je 'gitti, ayrıldı'. Çeldiriciler olumsuzluğu kaldırır, fiili 'geldi' yapar ya da zamanı geleceğe çevirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Knjiga koju si mi poklonio je veoma zanimljiva.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sana hediye ettiğim kitap çok ilginç.",
+      "Bana hediye ettiğin kitap hiç ilginç değil.",
+      "Bana hediye edeceğin kitap çok ilginç.",
+      "Bana ödünç verdiğin kitap çok ilginç.",
+      "Bana hediye ettiğin kitap çok ilginç."
+     ],
+     "a": 4,
+     "e": "Koju si mi poklonio 'bana hediye ettiğin': si ikinci tekil yardımcı, mi 'bana', poklonio 'hediye etti'. Çeldiriciler veren ile alanı değiştirir, anlamı olumsuza çevirir, zamanı geleceğe taşır ya da fiili 'ödünç vermek' yapar.",
+     "l": 3
+    },
+    {
+     "q": "\"Svako jutro popijem fildžan kahve prije nego što izađem iz kuće.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Her sabah evden çıktıktan sonra bir fincan kahve içerim.",
+      "Bu sabah evden çıkmadan önce bir fincan kahve içtim.",
+      "Her sabah evden çıkmadan önce bir fincan kahve içerim.",
+      "Her sabah evden çıkmadan önce bir fincan çay içerim.",
+      "Her akşam eve dönmeden önce bir fincan kahve içerim."
+     ],
+     "a": 2,
+     "e": "Svako jutro 'her sabah' alışkanlık bildirir; prije nego što izađem 'çıkmadan önce'; fildžan kahve 'bir fincan kahve' (fildžan Türkçe fincan'dan gelir). Çeldiriciler zaman sırasını, zamanı, içeceği ve günün vaktini değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Nikad nisam imao priliku da ga upoznam.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Onunla sık sık tanışma fırsatım oldu.",
+      "Onunla tanışmak istemiyorum.",
+      "Onunla tanışma fırsatım hiç olmadı.",
+      "Onunla yarın tanışma fırsatım olacak.",
+      "Onunla tanışma fırsatın hiç olmadı."
+     ],
+     "a": 2,
+     "e": "Nikad nisam imao 'hiç olmadı', prilika 'fırsat', da ga upoznam 'onunla tanışmak'. Çeldiriciler olumsuzluğu ve sıklığı değiştirir, isteğe ya da geleceğe çevirir veya kişiyi 'sen' yapar.",
+     "l": 3
+    },
+    {
+     "q": "\"On nije došao jer je bio bolestan.\" cümlesine anlamca en yakın Boşnakça cümle hangisidir?",
+     "o": [
+      "Iako je bio bolestan, došao je.",
+      "Došao je, ali je bio bolestan.",
+      "Ako je bolestan, neće doći.",
+      "Pošto je bio bolestan, nije došao.",
+      "Razbolio se jer je došao."
+     ],
+     "a": 3,
+     "e": "Kaynak cümle 'Hasta olduğu için gelmedi' der. Pošto '-dığı için' aynı sebep ilişkisini cümlenin başına alarak korur. Iako ve ali karşıtlık kurar ve geldiğini söyler; ako koşula ve geleceğe çevirir; son seçenek sebep-sonucu tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ovo je najviša planina u zemlji.\" cümlesine anlamca en yakın Boşnakça cümle hangisidir?",
+     "o": [
+      "Ova planina je visoka kao i druge planine.",
+      "U zemlji ima mnogo planina viših od ove.",
+      "Nijedna druga planina u zemlji nije viša od ove.",
+      "Ova planina je niža od drugih planina.",
+      "Ova planina nije jako visoka."
+     ],
+     "a": 2,
+     "e": "'Bu, ülkedeki en yüksek dağdır' cümlesi 'Ülkede başka hiçbir dağ bundan yüksek değildir' biçiminde yeniden ifade edilebilir. Kao i eşitlik bildirir; ikinci seçenek daha yüksek dağlar olduğunu söyler; niža 'daha alçak' anlamı tersine çevirir; son seçenek üstünlük bildirmez.",
+     "l": 3
+    },
+    {
+     "q": "\"Ne možete ući bez karte.\" cümlesine anlamca en yakın Boşnakça cümle hangisidir?",
+     "o": [
+      "Možete ući i bez karte.",
+      "Karta nije potrebna za ulazak.",
+      "Da biste ušli, morate imati kartu.",
+      "Možete ući samo ako nemate kartu.",
+      "Nakon ulaska morate kupiti kartu."
+     ],
+     "a": 2,
+     "e": "'Biletsiz giremezsiniz' cümlesinin eş anlamlısı 'Girmek için biletiniz olmalı'dır (da biste + ortaç amaç bildirir). Birinci ve ikinci çeldirici biletin gerekmediğini söyler; üçüncüsü mantığı tersine çevirir; sonuncusu bileti girişten sonraya taşır.",
+     "l": 2
+    },
+    {
+     "q": "Diyaloğu tamamlayınız: – Možete li mi reći koliko je sati? – ----",
+     "o": [
+      "Ja sam iz Zenice.",
+      "Nisam gladan, hvala.",
+      "Voz polazi sutra.",
+      "Da, imam dva brata.",
+      "Naravno, sada je pola četiri."
+     ],
+     "a": 4,
+     "e": "Soru 'Saatin kaç olduğunu söyleyebilir misiniz?' anlamındadır; cevap saati vermelidir: 'Elbette, şimdi saat üç buçuk' (pola četiri kelimesi kelimesine 'dördün yarısı' demektir). Diğer seçenekler memleket, açlık, trenin kalkış günü ve kardeş sayısı hakkındadır.",
+     "l": 1
+    },
+    {
+     "q": "Amra uči engleski već tri godine. ---- Zato sada može čitati knjige na engleskom bez rječnika. Paragraftaki boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Ona uopće ne voli engleski.",
+      "Uči svaki dan i gleda filmove bez titlova.",
+      "Njen brat radi u Londonu.",
+      "Jučer je izgubila svoj rječnik.",
+      "Ona će početi učiti engleski sljedeće godine."
+     ],
+     "a": 1,
+     "e": "Paragraf, Amra'nın artık sözlüksüz kitap okuyabilmesini (zato 'bu yüzden') bir sebebe bağlar. Uygun sebep 'Her gün çalışıyor ve altyazısız film izliyor' cümlesidir. İngilizceyi sevmemesi ve öğrenmeye gelecek yıl başlayacak olması paragrafla çelişir; ağabeyinin Londra'da çalışması ve sözlüğünü kaybetmesi sonucu açıklamaz.",
+     "l": 2
+    },
+    {
+     "q": "(I) Čitanje knjiga obogaćuje rječnik. (II) Ono također razvija maštu. (III) Djeca koja često čitaju bolje pišu. (IV) Voz za Mostar polazi u osam sati. (V) Zato roditelji trebaju podsticati djecu da čitaju. Numaralanmış cümlelerden hangisi anlam bütünlüğünü bozar?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf kitap okumanın yararlarını (kelime dağarcığı, hayal gücü, daha iyi yazma) ve anne babalara düşen görevi anlatır. IV. cümle 'Mostar treni saat sekizde kalkıyor' anlamındadır ve konu dışıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Türkiye ile Bosna-Hersek arasındaki ticaret son yıllarda arttı.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Trgovina između Turske i Bosne i Hercegovine povećala se posljednjih godina.",
+      "Trgovina između Turske i Bosne i Hercegovine smanjila se posljednjih godina.",
+      "Turizam između Turske i Bosne i Hercegovine povećao se posljednjih godina.",
+      "Trgovina između Turske i Bosne i Hercegovine povećat će se narednih godina.",
+      "Trgovina između Turske i Hrvatske povećala se posljednjih godina."
+     ],
+     "a": 0,
+     "e": "Trgovina 'ticaret', između + genitiv 'arasında', povećala se 'arttı', posljednjih godina 'son yıllarda'. Çeldiriciler artışı azalışa (smanjila se) çevirir, ticareti turizm yapar, zamanı geleceğe taşır ya da ülkeyi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Bence bu proje şehir için çok yararlı olacak.\" cümlesinin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Mislim da ovaj projekat neće biti koristan za grad.",
+      "Mislim da će ovaj projekat biti veoma koristan za grad.",
+      "Mislim da je ovaj projekat bio veoma koristan za grad.",
+      "Oni misle da će ovaj projekat biti veoma koristan za grad.",
+      "Mislim da će ovaj projekat biti veoma štetan za grad."
+     ],
+     "a": 1,
+     "e": "Mislim da 'bence, düşünüyorum ki', će biti 'olacak', koristan 'yararlı'. Çeldiriciler olumsuzluk ekler, zamanı geçmişe çevirir, görüş sahibini 'onlar' yapar ya da sıfatı zıt anlamlısıyla (štetan 'zararlı') değiştirir.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}

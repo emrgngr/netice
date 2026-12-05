@@ -20,6 +20,8 @@
 
 Yargı, Anayasanın "Cumhuriyetin Temel Organları" başlıklı Üçüncü Kısmının **Üçüncü Bölümünde** düzenlenir (m. 138–160). Sayıştay da bu bölüm içinde, m. 160'ta yer alır; ancak bir **yüksek mahkeme sayılmaz.**
 
+**Sınav ipucu:** Yargı yetkisinin "Türk Milleti adına" ve "bağımsız ve tarafsız mahkemelerce" kullanıldığını (m. 9) ve "tarafsız" ifadesinin 2017'de eklendiğini bilin; Sayıştay'ın yargı bölümünde düzenlendiği hâlde yüksek mahkeme sayılmadığı da sık sorulur.
+
 ## 2. Yargıya İlişkin Anayasal Güvenceler
 
 ### Hak arama özgürlüğü ve kanuni hâkim güvencesi (m. 36–37)
@@ -60,6 +62,8 @@ Hâkimler ve savcılar **azlolunamaz**, kendileri istemedikçe Anayasada göster
 :::dikkat Sık yapılan hata
 **Bağımsızlık** ile **teminat** farklı kavramlardır. Bağımsızlık (m. 138) "kimse hâkime talimat veremez" demektir ve **yargılama faaliyetini** korur. Hâkimlik teminatı (m. 139) ise "hâkim azlolunamaz, zorla emekliye ayrılamaz, özlük haklarından yoksun bırakılamaz" demektir ve **hâkimin kişisel statüsünü** korur. Teminat bağımsızlığın aracıdır. Sorudaki ifade "emir ve talimat" içeriyorsa bağımsızlık, "azil, emeklilik, aylık" içeriyorsa teminat aranıyordur.
 :::
+
+**Sınav ipucu:** Yargı güvencelerinde m. 138'deki yasakları (emir ve talimat verilemez, görülmekte olan dava hakkında yasama meclisinde soru sorulamaz ve görüşme yapılamaz) ve hâkimlerin azlolunamayacağını (m. 139) madde numaralarıyla eşleştirin.
 
 ## 3. Yargı Teşkilatı: Yargı Kolları ve Dereceler
 
@@ -107,6 +111,8 @@ E) Boşanma davası
 İdari yargı, **idarenin eylem ve işlemlerine** karşı açılan davalara bakar. Belediyenin imar planı kararı bir **idari işlemdir** ve iptali **idare mahkemesinde** istenir. A iş mahkemesine (adli yargı), B sulh hukuk veya asliye hukuka, D asliye cezaya (ceza yargısı da adli yargıdır), E aile mahkemesine aittir. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Görevli yargı kolu sorularında uyuşmazlığın taraflarına ve konusuna bakın: İdarenin eylem ve işlemleri idari yargıya, özel kişiler arasındaki uyuşmazlıklar ve suçlar adli yargıya gider. İlk derece, istinaf ve temyiz sırasını da yargı koluna göre bilin.
+
 ## 4. Anayasa Mahkemesi: Kuruluş (m. 146–147, 149)
 
 Anayasa Mahkemesi (AYM) Türkiye'de ilk kez **1961 Anayasası** ile kurulmuştur. 1982 Anayasası'nın ilk hâlinde **11 asıl ve 4 yedek** üyeden oluşurken **2010** değişikliğiyle yedek üyelik kaldırılmış ve üye sayısı **17**'ye çıkarılmıştır. **2017**'de askerî yüksek mahkemeler kaldırılınca bu mahkemelerden gelen iki üyelik de sona ermiş ve sayı **15**'e inmiştir.
@@ -139,6 +145,20 @@ Toplam: **TBMM 3 + Cumhurbaşkanı 12 = 15.** TBMM'deki seçimde ilk oylamada **
 - Mahkeme **Genel Kurul** ve **iki bölüm** hâlinde çalışır. Bölümler bir başkanvekilinin başkanlığında **dört üyenin** katılımıyla, Genel Kurul ise başkan veya başkanvekilinin başkanlığında **en az on üyenin** katılımıyla toplanır.
 - Kararlar kural olarak **salt çoğunlukla** alınır. **Anayasa değişikliklerinin iptali** ve **siyasi partilerin kapatılması** veya **Devlet yardımından yoksun bırakılması** için **üçte iki oy çokluğu** şarttır.
 - **Bireysel başvuruları bölümler**, diğer işleri (norm denetimi, parti kapatma, Yüce Divan) **Genel Kurul** karara bağlar. Şekil bozukluğu iddiasıyla açılan iptal davaları **öncelikle** incelenir.
+
+:::ornek Örnek 2 — AYM üye seçimi (işlem)
+Anayasa Mahkemesinin 15 üyesinden kaçını Cumhurbaşkanı, **Yargıtay Genel Kurulu, Danıştay Genel Kurulu ve Yükseköğretim Kurulunun gösterdiği adaylar arasından** seçer?
+
+A) 8
+B) 12
+C) 4
+D) 5
+E) 3
+---
+Cumhurbaşkanı toplam 12 üye seçer. Bunlardan **3**'ü Yargıtay Genel Kurulunun, **2**'si Danıştay Genel Kurulunun, **3**'ü YÖK'ün gösterdiği adaylar arasından seçilir: 3 + 2 + 3 = **8**. Kalan **4** üyeyi Cumhurbaşkanı aday gösterme süreci olmadan, doğrudan üst kademe yöneticileri, serbest avukatlar, birinci sınıf hâkim ve savcılar ile AYM raportörleri arasından seçer. B, Cumhurbaşkanının seçtiği toplam sayıdır; C doğrudan seçilen üye sayısıdır; E ise TBMM'nin seçtiği üye sayısıdır. D'deki 5, Yargıtay ve Danıştay kaynaklı üyelerin toplamıdır ama YÖK kaynaklı üyeleri dışarıda bırakır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** AYM üye dağılımını "TBMM 3 (2 Sayıştay, 1 baro), Cumhurbaşkanı 12 (3 Yargıtay, 2 Danıştay, 3 YÖK, 4 doğrudan)" kalıbıyla ezberleyin; 12 yıllık tek dönem, 65 yaş sınırı ve başkanın 4 yıl için seçilmesi ayrıca sorulur.
 
 ## 5. Anayasa Mahkemesinin Görevleri (m. 148)
 
@@ -198,6 +218,22 @@ Yüce Divanda **savcılık** görevini **Yargıtay Cumhuriyet Başsavcısı** ve
 - Milletvekilliğinin düşürülmesi veya yasama dokunulmazlığının kaldırılması kararlarına karşı yapılan **iptal başvurularını** incelemek (m. 85),
 - **Uyuşmazlık Mahkemesine** kendi üyeleri arasından başkan görevlendirmek (m. 158).
 
+:::ornek Örnek 3 — İtiraz yolu (vaka)
+Bir iş mahkemesinde görülen davada davacı, davada uygulanacak bir kanun hükmünün Anayasaya aykırı olduğunu ileri sürmüştür. Mahkeme bu iddiayı **ciddi** bulmuştur.
+
+Anayasanın 152. maddesine göre mahkemenin izlemesi gereken yol aşağıdakilerden hangisidir?
+
+A) Kanun hükmünü Anayasaya aykırı bularak davayı reddetmek
+B) Kanun hükmünü uygulamayıp doğrudan Anayasa hükmüne göre karar vermek
+C) Davacıyı 60 gün içinde Anayasa Mahkemesinde iptal davası açmaya yönlendirmek
+D) Dosyayı aykırılık iddiasının incelenmesi için Yargıtay'a göndermek
+E) Anayasa Mahkemesinin bu konuda vereceği karara kadar davayı geri bırakıp Anayasa Mahkemesine başvurmak
+---
+Somut norm denetiminde (itiraz yolu) mahkeme, aykırılık iddiasını ciddi bulursa **davayı geri bırakır** ve AYM'ye başvurur; AYM beş ay içinde karar verir. A ve B yanlıştır; Türkiye'de mahkemeler bir kanunu Anayasaya aykırı bularak kendiliğinden uygulamaz durumda bırakamaz, bu yetki AYM'nindir. C yanlıştır; iptal davasını yalnızca Cumhurbaşkanı, iki büyük parti grubu ve en az 120 milletvekili açabilir, bireyler açamaz. D'de Yargıtay'a böyle bir inceleme görevi verilmemiştir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Norm denetiminde üç yolu ayırt edin: iptal davası (soyut, 60 gün, kimin açabileceği sınırlı), itiraz yolu (somut, davaya bakan mahkeme başvurur, AYM 5 ayda karar verir) ve bireysel başvuru (herkes, 30 gün, kanun yolları tüketilmeli).
+
 ## 6. Anayasa Mahkemesi Kararlarının Niteliği ve Etkisi (m. 153)
 
 - AYM kararları **kesindir.** İptal kararları **gerekçesi yazılmadan açıklanamaz.**
@@ -206,7 +242,7 @@ Yüce Divanda **savcılık** görevini **Yargıtay Cumhuriyet Başsavcısı** ve
 - İptal kararları **geriye yürümez.**
 - AYM kararları Resmî Gazete'de **hemen** yayımlanır ve **yasama, yürütme ve yargı organlarını, idare makamlarını, gerçek ve tüzel kişileri bağlar.**
 
-:::ornek Örnek 2 — Norm denetimi
+:::ornek Örnek 4 — Norm denetimi
 Anayasa Mahkemesinin denetim yetkisiyle ilgili aşağıdaki ifadelerden hangisi **doğrudur**?
 
 A) Anayasa değişikliklerini hem şekil hem esas bakımından denetler.
@@ -222,6 +258,8 @@ m. 148'e göre şekil bozukluğuna dayanan iptal davası **10 gün** geçtikten 
 **İptal davası** ile **itiraz yolu** sıkça karıştırılır. İptal davasında (soyut denetim) ortada bir dava yoktur, süre **60 gündür** ve yalnızca sayılı siyasi aktörler açabilir. İtiraz yolunda (somut denetim) **görülmekte olan bir dava** vardır, başvuruyu **mahkeme** yapar, AYM'nin karar süresi **5 aydır**, esastan ret sonrası **10 yıl** yeniden başvuru yasağı vardır. **Bireysel başvuruyu** ise yalnızca hakkı ihlal edildiğini iddia eden **kişi** yapar ve süre **30 gündür.**
 :::
 
+**Sınav ipucu:** AYM kararları kesindir ve herkesi bağlar; iptal kararları geriye yürümez ve yürürlük tarihi en fazla bir yıl ertelenebilir. Kanunlarda şekil bozukluğu iddiasının 10 gün içinde ve yalnızca iptal davasıyla ileri sürülebildiğini unutmayın.
+
 ## 7. Yargıtay (m. 154)
 
 **Yargıtay**, adliye mahkemelerince verilen ve kanunun başka bir adli yargı merciine bırakmadığı karar ve hükümlerin **son inceleme merciidir.** Ayrıca kanunla gösterilen **belli davalara ilk ve son derece mahkemesi** olarak bakar. Hukuk ve ceza dairelerinden oluşur.
@@ -231,6 +269,8 @@ m. 148'e göre şekil bozukluğuna dayanan iptal davası **10 gün** geçtikten 
 - **Yargıtay Cumhuriyet Başsavcısı ve başsavcıvekili**, Yargıtay Genel Kurulunun kendi üyeleri arasından gizli oyla belirleyeceği **beşer aday** arasından **Cumhurbaşkanınca dört yıl** için seçilir; süresi bitenler yeniden seçilebilir.
 
 Yargıtay Cumhuriyet Başsavcısının önemli görevleri: Siyasi partilerin kapatılması davasını açmak, Yüce Divanda savcılık yapmak, siyasi partilerin kanuna aykırılıklarını izlemek.
+
+**Sınav ipucu:** Yargıtay üyelerini HSK, Yargıtay Cumhuriyet Başsavcısını ise Yargıtay Genel Kurulunun gösterdiği beş aday arasından Cumhurbaşkanı seçer; Cumhurbaşkanının Yargıtay üyesi seçme yetkisi yoktur.
 
 ## 8. Danıştay (m. 155)
 
@@ -243,6 +283,8 @@ Yargıtay Cumhuriyet Başsavcısının önemli görevleri: Siyasi partilerin kap
 
 **Danıştay–Sayıştay ilişkisi:** Vergi, benzeri mali yükümlülükler ve ödevler hakkında Danıştay ile Sayıştay kararları arasındaki uyuşmazlıklarda **Danıştay kararları esas alınır** (m. 160).
 
+**Sınav ipucu:** Danıştay hem yüksek mahkeme hem idarenin danışma organıdır; üyelerinin dörtte üçünü HSK, dörtte birini Cumhurbaşkanı seçer. Danıştay Başsavcısının Danıştay Genel Kurulunca seçildiğini, Yargıtay Başsavcısından ayırarak öğrenin.
+
 ## 9. Uyuşmazlık Mahkemesi (m. 158)
 
 Uyuşmazlık Mahkemesi, **adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını** kesin olarak çözmeye yetkilidir.
@@ -251,6 +293,22 @@ Uyuşmazlık Mahkemesi, **adli ve idari yargı mercileri arasındaki görev ve h
 - **Hüküm uyuşmazlığı:** Aynı konuda adli ve idari yargının verdiği kesinleşmiş kararların çelişmesi nedeniyle hakkın yerine getirilememesi.
 - **Başkanlık:** Uyuşmazlık Mahkemesine **AYM'nin kendi üyeleri arasından görevlendirdiği üye** başkanlık eder (2010 değişikliği).
 - **AYM ile diğer mahkemeler** arasındaki görev uyuşmazlıklarında **AYM'nin kararı esas alınır.**
+
+:::ornek Örnek 5 — Uyuşmazlık türü (vaka)
+Bir kamu kurumuna ait aracın yol açtığı kaza nedeniyle açılan tazminat davasında asliye hukuk mahkemesi "davaya idari yargı bakmalıdır" diyerek görevsizlik kararı vermiştir. Dava bunun üzerine açıldığı idare mahkemesi de "davaya adli yargı bakmalıdır" diyerek görevsizlik kararı vermiştir.
+
+Bu uyuşmazlığı kesin olarak çözecek merci ve uyuşmazlığın türü aşağıdakilerin hangisinde doğru verilmiştir?
+
+A) Yargıtay – olumsuz görev uyuşmazlığı
+B) Uyuşmazlık Mahkemesi – olumsuz görev uyuşmazlığı
+C) Uyuşmazlık Mahkemesi – hüküm uyuşmazlığı
+D) Danıştay – olumlu görev uyuşmazlığı
+E) Anayasa Mahkemesi – olumsuz görev uyuşmazlığı
+---
+Adli ve idari yargının ikisinin de "görevli değilim" demesi **olumsuz görev uyuşmazlığıdır**; adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözmeye **Uyuşmazlık Mahkemesi** yetkilidir (m. 158). C'deki hüküm uyuşmazlığı, iki yargı kolunun verdiği kesinleşmiş kararların çelişmesi hâlidir; burada henüz esasa ilişkin karar yoktur. D'deki olumlu görev uyuşmazlığında iki yargı kolu da kendini görevli sayar. A, D ve E'deki mahkemelerin bu uyuşmazlığı çözme görevi yoktur. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Uyuşmazlık Mahkemesi yalnızca adli ve idari yargı arasındaki görev ve hüküm uyuşmazlıklarına bakar; başkanını AYM kendi üyeleri arasından görevlendirir. AYM ile diğer mahkemeler arasındaki görev uyuşmazlıklarında ise AYM'nin kararı esas alınır.
 
 ## 10. Hâkimler ve Savcılar Kurulu (m. 159)
 
@@ -279,7 +337,7 @@ Toplam: **2 tabii + 4 (Cumhurbaşkanı) + 7 (TBMM) = 13.** Seçilen üyelerin g�
 
 **Kararların yargısal denetimi:** HSK kararlarına karşı **yargı yoluna başvurulamaz**; tek istisna **meslekten çıkarma** cezasına ilişkin kararlardır.
 
-:::ornek Örnek 3 — Seçme yetkisi
+:::ornek Örnek 6 — Seçme yetkisi
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Yargıtay üyeleri — Hâkimler ve Savcılar Kurulu
@@ -290,6 +348,8 @@ E) Anayasa Mahkemesi Başkanı — Anayasa Mahkemesi üyeleri
 ---
 m. 155'e göre **Danıştay Başsavcısı**, Danıştay Başkanı ve başkanvekilleriyle birlikte **Danıştay Genel Kurulunca** kendi üyeleri arasından dört yıl için seçilir; D yanlıştır. Yargıtay Cumhuriyet Başsavcısı ise Yargıtay Genel Kurulunun gösterdiği beş aday arasından Cumhurbaşkanınca seçilir (C doğru). A (m. 154), B (m. 155) ve E (m. 146) doğrudur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** HSK'nın 13 üyesini "2 tabii + Cumhurbaşkanı 4 + TBMM 7" biçiminde ezberleyin; başkanının Adalet Bakanı olduğu ve seçilen üyelerin dört yıl görev yaptığı sık sorulur.
 
 ## 11. Sayıştay (m. 160)
 
@@ -303,6 +363,8 @@ Sayıştay, **merkezî yönetim bütçesi kapsamındaki kamu idareleri** ile **s
 
 Sayıştay Anayasanın **yargı bölümünde** düzenlendiği ve "kesin hüküm" verdiği için **yargısal** bir yönü vardır; ancak TBMM adına çalıştığı için bir **yasama denetim** aracı olarak da görülür. Bu ikili niteliği nedeniyle **yüksek mahkeme sayılmaz.**
 
+**Sınav ipucu:** Sayıştay kararlarına karşı yalnızca 15 gün içinde bir kez karar düzeltme istenebilir ve idari yargı yolu kapalıdır; vergi konusunda Danıştay ile çatışmada Danıştay kararı esas alınır. Genel uygunluk bildiriminin 75 gün içinde sunulduğunu da bilin.
+
 ## 12. Yüksek Seçim Kurulu (m. 79) — Seçim Yargısı
 
 Seçimler, **yargı organlarının genel yönetim ve denetimi** altında yapılır. Seçimlerin başlamasından bitimine kadar seçimin düzen içinde yönetimi ve dürüstlüğüyle ilgili bütün işlemleri yapma ve yaptırma, seçim süresince ve seçimden sonra seçimle ilgili bütün yolsuzlukları, şikâyet ve itirazları inceleme ve kesin karara bağlama görevi **Yüksek Seçim Kuruluna** aittir.
@@ -311,7 +373,7 @@ Seçimler, **yargı organlarının genel yönetim ve denetimi** altında yapıl�
 - **YSK kararları kesindir;** aleyhine başka bir mercie (AYM dâhil) başvurulamaz.
 - Anayasa değişikliklerine ilişkin halkoylaması ile **Cumhurbaşkanlığı seçiminin** genel yönetim ve denetimi de milletvekili seçimine ilişkin hükümlere göre YSK tarafından yapılır.
 
-:::ornek Örnek 4 — Kurum tanıma
+:::ornek Örnek 7 — Kurum tanıma
 I. Kararlarına karşı yalnızca bir kez karar düzeltme istenebilir; idari yargı yolu kapalıdır.
 II. Mahalli idarelerin hesaplarını da denetler.
 III. Vergi konusunda Danıştay ile kararları çatışırsa Danıştay kararı esas alınır.
@@ -327,6 +389,8 @@ E) Hâkimler ve Savcılar Kurulu
 Üç öncül de m. 160'ta düzenlenen **Sayıştay**'a aittir: 15 gün içinde bir kereye mahsus karar düzeltme, idari yargı yolunun kapalı olması, mahalli idarelerin denetimi ve vergi konusunda Danıştay kararının esas alınması. DDK Cumhurbaşkanlığına bağlı bir denetim kuruludur ve kesin hüküm vermez; YSK seçim yargısı organıdır; Uyuşmazlık Mahkemesi görev ve hüküm uyuşmazlıklarını çözer; HSK hâkim ve savcıların özlük işlerini yürütür. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** YSK'nın 7 asıl ve 4 yedek üyesinin altısının Yargıtay, beşinin Danıştay genel kurullarınca seçildiğini ve kararlarına karşı AYM dâhil hiçbir mercie başvurulamadığını unutmayın.
+
 ## 13. Yargıyı Değiştiren Anayasa Değişiklikleri
 
 | Değişiklik | Yargıya etkisi |
@@ -336,7 +400,7 @@ E) Hâkimler ve Savcılar Kurulu
 | 2010 | **Bireysel başvuru** getirildi; AYM 17 üyeye çıktı, yedek üyelik kaldırıldı; HSYK genişletildi; Uyuşmazlık Mahkemesine AYM üyesinin başkanlığı getirildi; disiplin kararlarına yargı yolu açıldı |
 | 2017 | m. 9'a "tarafsız" eklendi; **Askerî Yargıtay ve AYİM kaldırıldı**; disiplin mahkemeleri dışında askerî mahkeme kurulamaz (savaş hâli hariç); AYM 15 üyeye indi; HSYK'nın adı HSK oldu, üye sayısı 13'e indi; Yüce Divan listesine TBMM Başkanı ve Cumhurbaşkanı yardımcıları eklendi; CBK'lar AYM denetimine tabi kılındı |
 
-:::ornek Örnek 5 — Kronoloji
+:::ornek Örnek 8 — Kronoloji
 Aşağıdakilerden hangisi **2017** Anayasa değişikliğiyle yargı alanında yapılan düzenlemelerden biri **değildir**?
 
 A) Askerî Yargıtay'ın kaldırılması
@@ -347,6 +411,8 @@ E) Yüce Divanda yargılanacaklar arasına TBMM Başkanının eklenmesi
 ---
 Bireysel başvuru **2010** değişikliğiyle getirilmiş, uygulama 2012'de başlamıştır. Diğer dört düzenleme 6771 sayılı Kanunla (2017) yapılmıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Yargıyı değiştiren anayasa değişikliklerinde yıl–içerik eşleştirmesi sorulur: 2004 DGM'lerin kaldırılması, 2010 bireysel başvuru ve AYM'nin 17 üyeye çıkması, 2017 askerî yüksek mahkemelerin kaldırılması ve AYM'nin 15 üyeye inmesi.
 
 ## 14. Özet Tablo: Yargıda Sayılar
 
@@ -374,6 +440,8 @@ Bireysel başvuru **2010** değişikliğiyle getirilmiş, uygulama 2012'de başl
 **Cumhurbaşkanı** yukarıdan seçer: AYM'nin 12'si, Danıştay'ın 1/4'ü, HSK'nın 4'ü, Yargıtay Başsavcısı. **TBMM** kendi denetim zincirinden seçer: AYM'nin 3'ü (Sayıştay ve barodan), HSK'nın 7'si. **HSK** mesleğin içinden seçer: Yargıtay'ın tamamı, Danıştay'ın 3/4'ü. **Yüksek mahkemeler** kendi başkanlarını kendileri seçer; tek istisna Yargıtay Başsavcısıdır.
 :::
 
+**Sınav ipucu:** Yargıdaki sayıları (15, 12, 65, 45, 60 gün, 10 gün, 5 ay, 10 yıl, 13) bir tabloya dökün ve her sayının yanına ilgili kurumu yazın; sınavda sayılar çoğu zaman kurumlar arasında yer değiştirilerek çeldirici yapılır.
+
 ## 15. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -384,7 +452,7 @@ Bireysel başvuru **2010** değişikliğiyle getirilmiş, uygulama 2012'de başl
 4. **Kavram ayrımı:** İptal davası–itiraz yolu–bireysel başvuru; bağımsızlık–teminat; istinaf–temyiz; görev uyuşmazlığı–hüküm uyuşmazlığı.
 5. **Değişiklik kronolojisi:** DGM'ler 2004, bireysel başvuru 2010, askerî yüksek mahkemeler 2017.
 
-:::ornek Örnek 6 — Bireysel başvuru
+:::ornek Örnek 9 — Bireysel başvuru
 Anayasa Mahkemesine bireysel başvuruyla ilgili aşağıdakilerden hangisi **yanlıştır**?
 
 A) Kamu gücünün ihlal ettiği iddia edilen hakkın hem Anayasada hem de AİHS kapsamında güvence altında olması gerekir.
@@ -401,6 +469,8 @@ E) Kanun yolunda gözetilmesi gereken hususlarda inceleme yapılamaz.
 - m. 138–160 arasını Anayasa metninden bir kez okuyun; her maddeye bir anahtar kelime yazın (138 bağımsızlık, 139 teminat, 141 aleniyet ve gerekçe, 146 AYM kuruluşu, 148 görevler, 152 itiraz, 153 kararlar, 154 Yargıtay, 155 Danıştay, 158 Uyuşmazlık, 159 HSK, 160 Sayıştay).
 - "Kim seçer?" tablosunu boş bir kâğıda hafızadan yeniden çizin; doğru çizene kadar tekrarlayın.
 - Temel haklar konusundaki bireysel başvuru bölümüyle birlikte çalışın; sorular iki konuyu sık birleştirir.
+
+**Sınav ipucu:** Yargı sorularında "kim seçer, kaç üye, ne kadar süre" sorularını ayrı ayrı yanıtlayın; birden fazla kurumu içeren eşleştirme sorularında önce emin olduğunuz eşleştirmeyle seçenek elemeye başlayın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, 2709 sayılı 1982 Türkiye Cumhuriyeti Anayasası'nın 2017 değişiklikleri (6771 sayılı Kanun) sonrasındaki güncel metni esas alınarak hazırlanmıştır. Başlıca maddeler: m. 9, 36–37, 69, 79, 85, 90, 138–142, 146–160, 164. Bireysel başvuru süresi ve kapsamı için 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun; Sayıştay üyelerinin seçimi için 6085 sayılı Sayıştay Kanunu; istinaf sistemine ilişkin bilgiler için ilgili yargı teşkilatı kanunları esas alınmıştır. Mahkeme türleri ve teşkilat ayrıntıları kanunlarla değişebileceğinden güncel mevzuattan kontrol edilmelidir. Anlatım ve örnek sorular özgün olarak hazırlanmıştır.

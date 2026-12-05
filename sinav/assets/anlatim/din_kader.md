@@ -17,6 +17,8 @@ Kader konusu, İslam düşünce tarihinde en çok tartışılan konulardan birid
 
 Bu anlatımda konu, MEB Din Kültürü ve Ahlak Bilgisi öğretim programındaki sırayı izleyerek ele alınacaktır: önce evrendeki düzen ve yasalar, ardından kader ve kaza kavramları, sonra insanın iradesi ve sorumluluğu, kaderle ilgili kavramlar ve son olarak Ayete'l-Kürsî.
 
+**Sınav ipucu:** Kader inancı, iman esaslarının sonuncusu olarak "Allah'ın ilmi, iradesi ve yaratması" kavramlarıyla birlikte sorulur. Şıklarda insanın iradesini tamamen yok sayan ya da Allah'ın bilgisini sınırlayan ifadeler her zaman yanlıştır.
+
 ## 2. Evrendeki Ölçü, Düzen ve Uyum
 
 ### Evrende rastlantıya yer yoktur
@@ -40,6 +42,22 @@ Bu ayetteki "ölçü" (kader) kelimesi, hem varlıkların miktarının ve özell
 | Toplum | Adaletin toplumu ayakta tutması, haksızlığın çöküş getirmesi |
 
 Evrendeki bu düzen, bir yandan Allah'ın varlığına ve birliğine işaret eden bir delil olarak görülür, öte yandan insana **güven** verir: Güneş'in yarın da doğacağını, tohumun toprağa atıldığında filizleneceğini bilen insan, hayatını planlayabilir.
+
+:::ornek Örnek 1 — Yorum/çıkarım
+Dünya'nın Güneş'e olan uzaklığı biraz daha az olsaydı yeryüzündeki sular buharlaşır, biraz daha fazla olsaydı donardı. Atmosferdeki gazların oranı, Dünya'nın eksen eğikliği ve dönüş hızı da canlı yaşamına imkân verecek ölçülerdedir. Bu değerlerden birindeki küçük bir değişiklik bile yeryüzündeki hayatı tehlikeye sokabilirdi.
+
+Bu metinden çıkarılabilecek en uygun yargı aşağıdakilerden hangisidir?
+
+A) Evren, rastlantıya yer bırakmayan bir ölçü ve düzen üzerine yaratılmıştır.
+B) İnsan, iradesiyle evrendeki dengeleri değiştirebilecek tek varlıktır.
+C) Evrendeki düzen yalnızca biyolojik yasalarla açıklanabilir.
+D) Canlı yaşamı için yalnızca suyun varlığı yeterlidir.
+E) Evrendeki yasalar zaman içinde rastgele değişir.
+---
+Metin, Dünya'daki yaşamı mümkün kılan değerlerin hassas bir ölçüyle belirlendiğini ve en küçük değişikliğin dengeyi bozacağını anlatır. Bu, Kur'an'daki "Biz her şeyi bir ölçüye göre yarattık." anlayışıyla örtüşen, evrende **rastlantıya yer olmadığı** yargısıdır (A). Metinde insan iradesinden söz edilmez (B); verilen örnekler biyolojik değil fiziksel ve astronomik değerlerdir (C); su yalnızca örneklerden biridir, tek başına yeterli olduğu söylenmez (D); yasaların rastgele değiştiği fikri ise metnin ana düşüncesiyle çelişir (E). **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Evrendeki düzen paragraflarında doğru cevap neredeyse her zaman "ölçü", "denge", "amaç", "rastlantıya yer olmaması" kavramlarından birini içerir. Metinde geçmeyen insan iradesi ya da toplumsal yasa gibi kavramları getiren şıkları eleyin.
 
 ## 3. Evrendeki Yasalar: Sünnetullah
 
@@ -81,7 +99,7 @@ Toplumsal yasalarla ilgili en çok bilinen ayetlerden biri şudur: *"Bir toplum 
 
 Sünnetullahın değişmez olması, insanın onu **keşfedip kullanabilmesini** mümkün kılar. Hekim, bedenin işleyişindeki yasaları bilerek tedavi eder; mühendis, fizik yasalarını bilerek köprü ve bina yapar; çiftçi, mevsimleri ve toprağın özelliklerini bilerek ürün alır. Bu nedenle bilim ve teknolojideki ilerleme, Allah'ın koyduğu yasaların keşfedilmesiyle mümkün olur. Kur'an'ın insanı sık sık evreni gözlemlemeye ve düşünmeye çağırması bu bakımdan anlamlıdır.
 
-:::ornek Örnek 1 — Yasa türlerini ayırt etme
+:::ornek Örnek 2 — Yasa türlerini ayırt etme
 Aşağıdakilerden hangisi **toplumsal yasalara** örnektir?
 
 A) Isıtılan metallerin genleşmesi
@@ -96,6 +114,8 @@ Toplumsal yasalar, toplumların ayakta kalması ya da çökmesiyle ilgili düzen
 :::dikkat Sık yapılan hata
 "Gece ile gündüzün oluşması" ve "mevsimlerin değişmesi" canlılarla ilgili göründüğü için bazen biyolojik yasa sanılır. Bunlar Dünya'nın hareketlerinden kaynaklanır; yani **fiziksel** yasadır. Buna karşılık "canlıların yaşlanması", "bitkinin büyümesi" gibi ifadeler her zaman **biyolojik** yasadır. Soruda olayın kaynağının cansız madde mi, canlı mı, toplum mu olduğuna bakın.
 :::
+
+**Sınav ipucu:** Yasa türü sorularında örneğin hangi alana ait olduğuna bakın: yer çekimi, suyun kaldırma kuvveti, mevsimler fiziksel; kalıtım, fotosentez, canlıların büyümesi biyolojik; adaletsizliğin toplumları çökertmesi, çalışanın kazanması toplumsal yasadır. Ahlaki yasaları (iyilik–kötülük) toplumsal yasalarla birlikte değerlendirebilirsiniz.
 
 ## 4. Kader ve Kaza
 
@@ -120,7 +140,19 @@ Kader konusunun en önemli noktası, **Allah'ın bir şeyi bilmesinin o şeyin o
 
 Bunu anlamak için sıklıkla şu benzetme kullanılır: Öğrencilerini çok iyi tanıyan deneyimli bir öğretmen, hiç çalışmayan bir öğrencinin sınavda başarısız olacağını önceden tahmin edebilir. Öğrenci başarısız olduğunda bunun nedeni öğretmenin tahmini değil, öğrencinin çalışmamasıdır. Elbette insanın tahmini yanılabilir, Allah'ın bilgisi ise yanılmaz; benzetme yalnızca **bilmenin zorlamak anlamına gelmediğini** göstermek içindir.
 
-:::ornek Örnek 2 — Kavram ilişkisi
+:::ornek Örnek 3 — Olumsuz kök
+Kader ve kaza ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
+
+A) Kader, Allah'ın olmuş ve olacak her şeyi ezelî ilmiyle bilip belirlemesidir.
+B) Kaza, takdir edilen şeyin vakti geldiğinde yaratılmasıdır.
+C) Allah'ın bilgisi geçmiş, şimdi ve geleceği aynı kesinlikle kuşatır.
+D) Allah bir şeyi bildiği için insan o davranışı yapmaya zorlanmış olur.
+E) Dinî terim olarak kaza, iyi ya da kötü ayrımı yapılmaksızın takdir edilenin gerçekleşmesini ifade eder.
+---
+A, kaderin; B, kazanın doğru tanımıdır. C, Allah'ın ilminin zamanla sınırlı olmadığını doğru biçimde ifade eder. E, günlük dildeki "kaza" (istenmeyen olay) anlamı ile terim anlamı arasındaki farkı doğru vurgular. D ise kader konusundaki en temel yanlıştır: **Allah'ın bilmesi zorlamak değildir.** Allah insanın özgür iradesiyle neyi seçeceğini bildiği için onu takdir etmiştir; insan, Allah öyle bildiği için o seçimi yapmak zorunda kalmamıştır. **Doğru cevap: D.**
+:::
+
+:::ornek Örnek 4 — Kavram ilişkisi
 "Bir mimar, inşa edeceği binanın her ayrıntısını önceden bir projeyle belirler. Zamanı gelince bina bu projeye uygun olarak yapılır."
 
 Bu benzetmede projenin hazırlanması ve binanın yapılması sırasıyla hangi kavramları karşılamaya en uygundur?
@@ -133,6 +165,8 @@ E) Külli irade — Cüz'i irade
 ---
 Projenin önceden hazırlanması, her şeyin önceden belirlenmesi anlamındaki **kader** kavramına; binanın zamanı gelince yapılması ise takdir edilenin gerçekleşmesi anlamındaki **kaza** kavramına benzer. A seçeneği sıralamayı ters vermiştir. C'deki ömür ve ecel hayat süresiyle, D'deki kavramlar insanın tutumuyla, E'dekiler ise irade türleriyle ilgilidir. Elbette benzetme yalnızca kavramları anlamaya yardımcıdır; Allah'ın takdiri insan planıyla bir tutulamaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** "Kader–plan, kaza–planın uygulanması" benzetmesini ve zaman boyutunu (kader ezelde, kaza olayın gerçekleştiği anda) birlikte hatırlayın. "Bilmek zorlamak değildir" ilkesi, bu konunun en çok soru üretilen cümlesidir.
 
 ## 5. İnsanın İradesi ve Sorumluluğu
 
@@ -167,6 +201,26 @@ Sorumluluk konusunu doğru anlamak için insanın hayatındaki durumları iki gr
 
 İnsan, birinci gruptaki durumlardan dolayı övülmez ya da kınanmaz; ancak bu durumlar karşısındaki **tavrından** sorumludur. Örneğin kimse doğduğu aileden sorumlu değildir, fakat ailesine nasıl davrandığından sorumludur. Deprem bir doğa olayıdır, fakat depreme dayanıksız bina yapmak bir tercihtir.
 
+:::ornek Örnek 5 — Öncüllü
+Aşağıdaki durumlardan hangileri kişinin **iradesine bağlı** olduğu için sorumluluk doğurur?
+
+I. Göz renginin kahverengi olması
+
+II. Sınav öncesinde düzenli ders çalışıp çalışmaması
+
+III. Deprem bölgesinde yönetmeliğe uygun bina yapıp yapmaması
+
+IV. Hangi şehirde doğduğu
+
+A) I ve II
+B) I ve IV
+C) II ve IV
+D) II ve III
+E) III ve IV
+---
+Göz rengi (I) ve doğulan şehir (IV) insanın seçimine bağlı değildir; kişi bunlardan dolayı övülmez ya da kınanmaz. Ders çalışmak (II) ve depreme dayanıklı bina yapmak (III) ise **cüz'i iradeyle** yapılan tercihlerdir ve kişiyi sorumlu kılar. III'teki ayrıntı önemlidir: Deprem bir doğa olayıdır, ancak ona karşı tedbir alıp almamak bir tercihtir. I ya da IV'ü içeren A, B, C ve E seçenekleri yanlıştır. **Doğru cevap: D.**
+:::
+
 ### Sorumluluk ve emek
 
 Kur'an, insanın yaptıklarının karşılığını göreceğini birçok ayette vurgular:
@@ -176,6 +230,8 @@ Kur'an, insanın yaptıklarının karşılığını göreceğini birçok ayette 
 - *"Allah hiç kimseye gücünün yetmeyeceği bir yükümlülük yüklemez."* (Bakara suresi, 286. ayet)
 
 Bu ayetler birlikte değerlendirildiğinde iki ilke ortaya çıkar: Birincisi, insan **yaptıklarından** sorumludur; ikincisi, sorumluluk **güç ve imkânla** sınırlıdır.
+
+**Sınav ipucu:** İrade sorularında olayın kendisi ile olay karşısındaki tavrı ayırın: hastalanmak iradeye bağlı olmayabilir, ama tedavi olmak bir tercihtir. "Külli irade–cüz'i irade" eşleştirmesinde "sınırlı seçme gücü" ifadesi her zaman cüz'i iradeyi gösterir.
 
 ## 6. Dinî Sorumluluğun Şartları
 
@@ -191,7 +247,7 @@ Bu şartlara ek olarak, davranışın kişinin **kendi iradesiyle** yapılmış 
 Sorumluluğun şartları **akıl, ergenlik ve bilgi**dir. "Zengin olmak", "sağlıklı olmak", "hacca gitmiş olmak" gibi şartlar genel dinî sorumluluğun değil, **bazı belirli ibadetlerin** şartıdır. Örneğin zenginlik zekâtın, sağlık ve yol imkânı haccın şartıdır. Soruda "dinen sorumlu olmanın şartı" mı, yoksa "bir ibadetin şartı" mı sorulduğunu ayırt edin.
 :::
 
-:::ornek Örnek 3 — Sorumluluk
+:::ornek Örnek 6 — Sorumluluk
 Aşağıdaki durumların hangisinde kişi davranışından dinen **sorumlu tutulmaz**?
 
 A) Arkadaşının borcunu bile bile ödemeyen bir yetişkin
@@ -202,6 +258,8 @@ E) İsrafın yanlış olduğunu bildiği hâlde yiyecekleri çöpe atan bir kiş
 ---
 Dinî sorumluluğun temel şartı akıldır. C seçeneğindeki kişi aklını kullanamadığı için davranışından dinen sorumlu tutulmaz. A, B ve E'deki kişiler akıllı ve ergendir, davranışlarını bilerek ve isteyerek yapmışlardır. D'de ise sorumluluk doğuracak olumsuz bir davranış yoktur; söz tutmak zaten övülen bir davranıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Mükellefiyet şartları sorularında akıl, ergenlik ve dinin hükümlerinden haberdar olmak dışında bir şart (zenginlik, belirli bir yaşın üstünde olmak, okur-yazarlık) şıklarda çeldirici olarak verilir. Uyuyan, çocuk ve akıl hastası için sorumluluğun kaldırıldığını bildiren hadisi hatırlayın.
 
 ## 7. Kaderle İlgili Kavramlar
 
@@ -228,6 +286,30 @@ Tevekkülü özetleyen meşhur hadis şudur: Bir bedevi, devesini bağlamadan Al
 
 Hiçbir tedbir almadan "Allah büyüktür" deyip beklemek tevekkül değil, **tembellik** ve sorumsuzluktur. Tedbir alıp sonucu yalnızca kendi gücüne bağlamak ise insanı kibre ve başarısızlık karşısında yıkıma götürür. Doğru tutum ikisinin dengesidir.
 
+:::ornek Örnek 7 — Kavram eşleştirme
+Aşağıda kaderle ilgili kavramlar (I–IV) ve tanımları (a–d) verilmiştir.
+
+I. Ömür
+
+II. Ecel
+
+III. Rızık
+
+IV. Tevekkül
+
+a) Allah'ın canlılara yaşamlarını sürdürmeleri için verdiği maddi ve manevi her türlü imkân — b) Gerekli tedbirleri aldıktan sonra sonucu Allah'a bırakıp O'na güvenmek — c) Doğumdan ölüme kadar geçen süre — d) Hayatın sona erdiği an
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-c, II-d, III-a, IV-b
+B) I-d, II-c, III-a, IV-b
+C) I-c, II-d, III-b, IV-a
+D) I-c, II-a, III-d, IV-b
+E) I-a, II-d, III-c, IV-b
+---
+**Ömür** bir zaman dilimidir: doğumdan ölüme kadar geçen süre (I-c). **Ecel** bir zaman noktasıdır: bu sürenin sona erdiği an (II-d). **Rızık** yalnızca yiyecek ve para değil; sağlık, bilgi, yetenek gibi maddi ve manevi bütün imkânlardır (III-a). **Tevekkül** ise tedbirden sonra sonucu Allah'a bırakmaktır (IV-b). B, ömür ile eceli; C, rızık ile tevekkülü yer değiştirir; D ve E ise rızkı süre ya da an kavramlarıyla karıştırır. **Doğru cevap: A.**
+:::
+
 ### Sebep-sonuç ilişkisi
 
 Allah evrende olayları belirli **sebeplere** bağlamıştır. Tohum ekilmeden ürün alınmaz, ders çalışılmadan bilgi edinilmez, tedavi olunmadan iyileşme beklenmez. Sebeplere sarılmak, sünnetullaha uymak demektir. Ancak sonucu yaratan Allah'tır; sebepler O'nun koyduğu bir düzenin parçasıdır. Mümin bu nedenle hem sebeplere sarılır hem de sonucu Allah'tan bekler.
@@ -236,7 +318,7 @@ Allah evrende olayları belirli **sebeplere** bağlamıştır. Tohum ekilmeden �
 
 Kader inancı, iyi (hayır) ve kötü (şer) görünen her şeyin Allah'ın bilgisi ve yaratması dahilinde olduğunu kabul eder. Ancak **Allah kötülüğe razı değildir.** İnsan cüz'i iradesiyle kötüyü seçtiğinde bunun sorumluluğu insana aittir. Ayrıca insana kötü görünen bazı olaylar (hastalık, kayıp, başarısızlık) sabır, ders çıkarma ve olgunlaşma için birer imtihan vesilesi olabilir. Kur'an'da ölümün ve hayatın, insanların hangisinin daha güzel davranacağını sınamak için yaratıldığı bildirilir (Mülk suresi, 2. ayet).
 
-:::ornek Örnek 4 — Tevekkül
+:::ornek Örnek 8 — Tevekkül
 Aşağıdakilerin hangisinde tevekkül kavramı **doğru** uygulanmıştır?
 
 A) Hasta olduğu hâlde doktora gitmeyip iyileşmeyi bekleyen bir kişi
@@ -247,6 +329,8 @@ E) Başarısını tamamen kendi zekâsına bağlayıp duayı gereksiz gören bir
 ---
 Tevekkül, önce tedbir ve çaba, sonra Allah'a güvenmektir. B seçeneğindeki öğrenci üzerine düşeni yapmış, ardından sonucu Allah'a bırakmıştır. A, C ve D'de tedbir terk edildiği için tevekkül değil tembellik ve sorumsuzluk vardır. E'de ise çaba olmasına karşın sonucun Allah'tan beklenmesi reddedilmiş, tevekkülün ikinci aşaması ihmal edilmiştir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Tevekkül sorularında doğru seçenek mutlaka iki aşamayı birlikte içerir: önce tedbir ve çalışma, sonra sonucu Allah'a bırakma. "Hiçbir şey yapmadan beklemek" tembellik, "sonucu yalnızca kendi gücüne bağlamak" ise kibirdir; ikisi de çeldiricidir.
 
 ## 8. Kader İnancının Bireye ve Topluma Kazandırdıkları
 
@@ -273,7 +357,7 @@ Kader inancı yanlış anlaşıldığında olumsuz tutumlara gerekçe yapılabil
 
 Örneğin trafik kurallarına uymayarak kaza yapan bir sürücünün "kaderim buymuş" demesi, kendi ihmalini kadere yüklemektir. İnsan, kurallara uymayı tercih etmediği için sorumludur.
 
-:::ornek Örnek 5 — Yanlış kader anlayışı
+:::ornek Örnek 9 — Yanlış kader anlayışı
 Bir öğrenci deneme sınavlarında sürekli düşük net yapmasına rağmen çalışma programını değiştirmiyor ve "Kaderimde kazanmak varsa zaten kazanırım." diyor.
 
 Bu öğrencinin düşüncesi aşağıdakilerden hangisini **göz ardı etmektedir**?
@@ -286,6 +370,8 @@ E) Rızkın yalnızca maddi olmadığını
 ---
 Öğrenci, sonucu kadere bağlayarak çalışma sorumluluğundan kaçmaktadır. Oysa Allah başarıyı çalışma gibi sebeplere bağlamıştır ve insan cüz'i iradesiyle yaptığı tercihlerden sorumludur. A ve B öğrencinin söyleminin dayanağı gibi görünebilir, ancak göz ardı ettiği şey değildir. D ve E ise durumla ilgisizdir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Yanlış kader anlayışı sorularında "Kaderimde varmış" diyerek tedbirsizliği ya da kötü davranışı mazur göstermek, başarısızlığın sorumluluğunu kadere yüklemek gibi tutumlar aranır. Kader inancının doğru kazanımları ise umut, sabır, sorumluluk bilinci ve ümitsizliğe düşmemektir.
 
 ## 9. Ayete'l-Kürsî ve Anlamı
 
@@ -313,7 +399,7 @@ Ayetin anlamı özetle şöyledir: *"Allah, kendisinden başka ilah olmayandır;
 
 "Kürsî" kelimesi çoğu müfessir tarafından Allah'ın **ilmini, kudretini ve hükümranlığını** ifade eden bir kavram olarak yorumlanmıştır; Allah'ın bir yere ya da makama ihtiyacı olmadığı için bu ifade mecazi bir anlatım olarak anlaşılır.
 
-:::ornek Örnek 6 — Ayet yorumu
+:::ornek Örnek 10 — Ayet yorumu
 Ayete'l-Kürsî'de aşağıdakilerden hangisine **değinilmez**?
 
 A) Allah'ın diri ve her şeyi ayakta tutan olduğuna
@@ -324,6 +410,8 @@ E) İnsanın iradesi olmadığı ve her davranışa zorlandığına
 ---
 A, B, C ve D seçeneklerindeki bilgiler ayetin anlamında açıkça yer alır. Ayette insanın davranışlarına zorlandığına dair bir ifade yoktur; üstelik böyle bir düşünce İslam'ın insanın cüz'i iradesi ve sorumluluğu ile ilgili öğretisine aykırıdır. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Ayete'l-Kürsî'nin Bakara suresinin 255. ayeti olduğunu ve Allah'ın hay (diri), kayyûm (her şeyi ayakta tutan), uyuklamayan, ilmi ve kürsüsü her şeyi kuşatan bir varlık olarak tanıtıldığını hatırlayın. Ayetten "Allah'ın izni olmadan şefaat edilemez" ve "Allah'ın ilmi her şeyi kuşatır" yargıları çıkarılabilir.
 
 ## 10. Özet Tablo
 
@@ -350,6 +438,8 @@ A, B, C ve D seçeneklerindeki bilgiler ayetin anlamında açıkça yer alır. A
 **Kader = plan (ezelde), kaza = gerçekleşme (zamanı gelince).** **Ömür = süre, ecel = an.** **Tevekkül = önce deveyi bağla, sonra güven.** Allah'ın bilmesi zorlamak değildir; insan cüz'i iradesiyle seçer ve seçiminden sorumludur. Kader, tembelliğin değil çalışmanın; kibrin değil şükrün; ümitsizliğin değil sabrın kaynağıdır.
 :::
 
+**Sınav ipucu:** Özet tablodaki kavram çiftlerini (kader–kaza, külli irade–cüz'i irade, ömür–ecel, tevekkül–tembellik) karşılaştırmalı tekrar edin; sınav soruları çoğunlukla bu çiftlerden birini ötekiyle karıştırmaya dayanır.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -367,6 +457,8 @@ A, B, C ve D seçeneklerindeki bilgiler ayetin anlamında açıkça yer alır. A
 - Her kavram için kendi hayatınızdan bir örnek bulun (ör. tevekkül için sınav hazırlığı, tedbir için emniyet kemeri).
 - Ayete'l-Kürsî'nin anlamını cümle cümle okuyup her cümlenin Allah'ın hangi sıfatını anlattığını not edin.
 - Paragraf sorularında "kaderimde varmış", "Allah'ın takdiri" gibi ifadeler gördüğünüzde kişinin sorumluluğunu kadere yükleyip yüklemediğini kontrol edin.
+
+**Sınav ipucu:** Ayet ve hadis içeren sorularda önce metnin vurguladığı kavramı (sorumluluk, emek, tevekkül, ölçü) bulun; sonra bu kavramı en doğru yansıtan seçeneği işaretleyin. Metinde olmayan bir bilgiyi çıkarım sanmayın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı'nın 8. sınıf "Kader İnancı" ünitesi kazanımları ile ortaöğretim programının ilgili inanç konuları esas alınarak özgün olarak hazırlanmıştır. Ayet mealleri Diyanet İşleri Başkanlığı meali üslubunda kısaltılarak verilmiştir. Kader konusunda İslam düşünce tarihinde farklı kelam yaklaşımları bulunduğu için burada ders kitaplarında esas alınan genel çerçeve sunulmuştur.

@@ -1,0 +1,1543 @@
+{
+ "id": "sirpca",
+ "name": "Sırpça",
+ "color": "0xFF991B1B",
+ "topics": [
+  {
+   "id": "sr_gramer",
+   "title": "Temel dil bilgisi: hâl, fiil, zamir",
+   "minutes": 6,
+   "summary": [
+    [
+     "Alfabe",
+     "Sırpça iki alfabeyle yazılır: 30 harfli Kiril (ћирилица) ve 30 harfli Latin (latinica). Her harf tek bir sesi karşılar; ''yazıldığı gibi okunur'' ilkesi geçerlidir. Resmî kullanımda Kiril esastır."
+    ],
+    [
+     "Ekavce",
+     "Sırbistan'da standart söyleyiş ekavcadır: млеко, лепо, дете, река. Bosna-Hersek ve Karadağ'da ijekavca biçimler kullanılır (млијеко, лијепо, дијете)."
+    ],
+    [
+     "Yedi hâl",
+     "İsimler yalın, genitif, datif, akuzatif, seslenme, instrumental ve lokatif olmak üzere yedi hâlde çekilir. Tanımlık yoktur; belirlilik bağlamdan anlaşılır."
+    ],
+    [
+     "Edat ve hâl",
+     "без, од, до, из, код + genitif; са/с + instrumental; о, при + lokatif. у ve на yer bildirirken lokatif (у граду), yön bildirirken akuzatif (у град) ister."
+    ],
+    [
+     "Sayılar",
+     "2, 3, 4'ten sonra isim tekil genitif biçimine benzer (два студента, две књиге); 5 ve sonrasında çoğul genitif gelir (пет студената, пет књига)."
+    ],
+    [
+     "Fiil zamanları",
+     "Şimdiki zaman kişi ekleri: -м, -ш, -∅, -мо, -те, -у/-е/-ју. Geçmiş: сам/си/је… + -л ortacı (радио сам). Gelecek: ћу/ћеш/ће… + mastar (радићу, ићи ћу)."
+    ],
+    [
+     "Görünüş ve kip",
+     "Fiiller tamamlanmamış/tamamlanmış çiftler hâlinde öğrenilir (читати/прочитати). Şart kipi бих, би, бисмо, бисте + ortaç; iki fiil arasında da + şimdiki zaman yaygındır (хоћу да радим)."
+    ],
+    [
+     "Klitikler",
+     "Kısa zamirler ve yardımcı fiiller cümlenin ikinci konumunda durur. Sıra: ли → сам/ћу → datif → akuzatif → се → је (Дао сам му га)."
+    ]
+   ],
+   "mustKnow": [
+    "Kiril ve Latin alfabeleri harf harf birbirine karşılık gelir: ч=č, ћ=ć, џ=dž, ђ=đ, ж=ž, ш=š, љ=lj, њ=nj, ј=j.",
+    "Tanımlık (article) yoktur; yedi hâl vardır.",
+    "у/на + lokatif = nerede; у/на + akuzatif = nereye.",
+    "без, од, до, из + genitif; са + instrumental; о + lokatif.",
+    "2, 3, 4 + tekil genitife benzeyen biçim (два студента, три књиге); 5 ve üzeri + çoğul genitif (пет студената, пет књига).",
+    "Geçmiş zaman: yardımcı fiil + -л ortacı; ortaç özneye uyar (радио/радила/радили).",
+    "Gelecek: ћу + mastar; -ти ile biten mastarlar birleşik yazılır (радићу), -ћи ile bitenler ayrı (ићи ћу).",
+    "Olumsuz бити: нисам, ниси, није, нисмо, нисте, нису; 'yok' нема + genitif.",
+    "Yumuşak ünsüzle biten erillerde instrumental -ем: пријатељем, мужем."
+   ],
+   "haps": [
+    {
+     "f": "Sırpça 'Okula gidiyorum' / 'Okuldayım'?",
+     "b": "Идем у школу (akuzatif) / У школи сам (lokatif).",
+     "hot": true
+    },
+    {
+     "f": "Sırpça gelecek zaman nasıl kurulur?",
+     "b": "ћу, ћеш, ће, ћемо, ћете, ће + mastar: радићу / ја ћу радити; ићи ћу.",
+     "hot": true
+    },
+    {
+     "f": "'Adın ne?' Sırpça?",
+     "b": "Како се зовеш? — Зовем се …"
+    },
+    {
+     "f": "пет + isim hangi hâl?",
+     "b": "Çoğul genitif: пет студената, пет књига."
+    },
+    {
+     "f": "Klitik sırası?",
+     "b": "ли → сам/ћу → datif → akuzatif → се → је: Дао сам му га."
+    },
+    {
+     "f": "'Hasta olduğum için' Sırpça bağlaç?",
+     "b": "јер / зато што: … јер сам био болестан."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ја ---- у Београду. (Belgrad'da yaşıyorum.)",
+     "o": [
+      "живим",
+      "живиш",
+      "живи",
+      "живимо",
+      "живе"
+     ],
+     "a": 0,
+     "e": "Özne ја (ben) birinci tekil kişidir; -ити fiillerinde 1. tekil eki -м'dir: живим [živim] 'yaşıyorum'. живиш 2. tekil, живи 3. tekil, живимо 1. çoğul, живе 3. çoğul kişiye aittir.",
+     "l": 1
+    },
+    {
+     "q": "Јуче смо ---- у биоскоп. (Dün sinemaya gittik.)",
+     "o": [
+      "идемо",
+      "ишао",
+      "иду",
+      "ићи ћемо",
+      "ишли"
+     ],
+     "a": 4,
+     "e": "Geçmiş zaman (перфекат) yardımcı fiilin kısa biçimi + -л ortacıyla kurulur. смо (biz) çoğul olduğu için ortaç da çoğul olmalıdır: ишли смо [išli smo]. ишао tekil eril, идемо ve иду şimdiki zaman, ићи ћемо gelecek zamandır; јуче (dün) geçmiş ister.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Sırpça cümlelerden hangisi dil bilgisi bakımından yanlıştır?",
+     "o": [
+      "Моја брат ради у болници.",
+      "Марија је купила хлеб.",
+      "Деца се играју у парку.",
+      "Петар и ја смо били у Нишу.",
+      "Ја ћу сутра ићи на посао."
+     ],
+     "a": 0,
+     "e": "брат eril bir isimdir; iyelik sıfatı da eril olmalıdır: Мој брат ради у болници. Diğer cümlelerde uyum doğrudur: купила dişil özne Марија'ya, играју çoğul anlamlı деца'ya, смо били 'Petar ve ben' (biz) öznesine uyar; ћу + mastar doğru gelecek zaman yapısıdır.",
+     "l": 2
+    },
+    {
+     "q": "Не пијем кафу без ----. (Kahveyi şekersiz içmem.)",
+     "o": [
+      "шећер",
+      "шећеру",
+      "шећером",
+      "шећера",
+      "шећери"
+     ],
+     "a": 3,
+     "e": "без 'olmadan, -sız' edatı genitif (генитив) ister: шећер → шећера. шећеру datif/lokatif, шећером instrumental, шећери yalın çoğuldur.",
+     "l": 1
+    },
+    {
+     "q": "Сваког јутра идем у ----. (Her sabah okula gidiyorum.)",
+     "o": [
+      "школи",
+      "школу",
+      "школа",
+      "школом",
+      "школе"
+     ],
+     "a": 1,
+     "e": "у edatı yön bildirirken (nereye?) akuzatif, yer bildirirken (nerede?) lokatif ister. 'Okula gitmek' yön bildirdiği için akuzatif школу gelir. школи 'okulda' (lokatif) anlamı verir; школа yalın, школом instrumental, школе genitif/çoğuldur.",
+     "l": 2
+    },
+    {
+     "q": "Моја сестра ради у ----. (Kız kardeşim bir bankada çalışıyor.)",
+     "o": [
+      "банци",
+      "банку",
+      "банка",
+      "банком",
+      "банке"
+     ],
+     "a": 0,
+     "e": "'Nerede?' sorusu lokatif ister. -ка ile biten dişil isimlerde datif/lokatif -и ekinden önce к → ц değişir (sibilarizacija): банка → банци. банку akuzatif (yön: 'bankaya'), банком instrumental, банке genitif/çoğuldur.",
+     "l": 3
+    },
+    {
+     "q": "Путујем у Ниш са ----. (Niş'e bir arkadaşımla yolculuk ediyorum.)",
+     "o": [
+      "пријатељом",
+      "пријатеља",
+      "пријатељем",
+      "пријатељу",
+      "пријатељи"
+     ],
+     "a": 2,
+     "e": "са/с 'ile (birlikte)' instrumental ister. Yumuşak ünsüzle (љ, њ, ј, ч, ћ, ђ, ж, ш, џ) biten eril isimlerde instrumental eki -ом değil -ем olur: пријатељ → пријатељем. пријатељом bu yüzden yanlıştır; пријатеља genitif/akuzatif, пријатељу datif/lokatif, пријатељи çoğuldur.",
+     "l": 2
+    },
+    {
+     "q": "Ана ---- је дала књигу. (Ana bana kitabı verdi.)",
+     "o": [
+      "ме",
+      "мене",
+      "мој",
+      "ми",
+      "ја"
+     ],
+     "a": 3,
+     "e": "'Bana' dolaylı nesne olduğu için datif gerekir; vurgusuz (kısa) datif zamiri ми'dir ve ikinci konumda је'den önce durur: Ана ми је дала књигу. ме ve мене akuzatif/genitif ('beni'), мој iyelik sıfatı, ја yalın hâldir.",
+     "l": 2
+    },
+    {
+     "q": "У учионици има пет ----. (Sınıfta beş öğrenci var.)",
+     "o": [
+      "студента",
+      "студенти",
+      "студената",
+      "студентима",
+      "студенте"
+     ],
+     "a": 2,
+     "e": "5 ve üzerindeki sayılardan sonra isim çoğul genitif olur: пет студената. студента (tekil genitif) 2, 3, 4'ten sonra kullanılır (два студента); студенти yalın çoğul, студентима datif/instrumental/lokatif çoğul, студенте akuzatif çoğuldur.",
+     "l": 3
+    },
+    {
+     "q": "Купио сам две ---- . (İki kitap aldım.)",
+     "o": [
+      "књига",
+      "књигу",
+      "књиге",
+      "књигама",
+      "књигом"
+     ],
+     "a": 2,
+     "e": "2, 3 ve 4 sayılarından sonra dişil isimler -е ile biten biçimi alır: две књиге. књига (çoğul genitif) beş ve üzerinden sonra gelir (пет књига); књигу tekil akuzatif, књигама çoğul datif/instrumental, књигом tekil instrumentaldir. Ayrıca dişil isimle два değil две kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Мој брат је ---- од мене. (Ağabeyim benden daha büyük.)",
+     "o": [
+      "стар",
+      "најстарији",
+      "старија",
+      "старији",
+      "старо"
+     ],
+     "a": 3,
+     "e": "Karşılaştırmada 'daha' anlamı karşılaştırma derecesiyle (компаратив) verilir ve 'den' edatı од + genitif'tir: старији од мене. стар yalın derece, најстарији üstünlük ('en yaşlı'), старија dişil, старо nötr biçimdir; брат eril olduğu için старији gelir.",
+     "l": 1
+    },
+    {
+     "q": "Ово је ---- филм који сам икада гледао. (Bu, şimdiye kadar izlediğim en iyi film.)",
+     "o": [
+      "бољи",
+      "добар",
+      "најбоље",
+      "добро",
+      "најбољи"
+     ],
+     "a": 4,
+     "e": "'En' anlamı üstünlük derecesiyle verilir: на- + karşılaştırma derecesi. добар düzensizdir: добар → бољи → најбољи. бољи 'daha iyi', добар 'iyi', најбоље ve добро nötr/zarf biçimleridir; филм eril olduğu için најбољи gelir.",
+     "l": 2
+    },
+    {
+     "q": "— Одакле си?\n— ----\nDiyaloğu en uygun biçimde tamamlayan seçenek hangisidir?",
+     "o": [
+      "Идем у Турску.",
+      "Имам двадесет година.",
+      "Зовем се Емре.",
+      "Из Турске сам, из Анкаре.",
+      "Добро сам, хвала."
+     ],
+     "a": 3,
+     "e": "Одакле 'nereden' sorusu kişinin nereli olduğunu sorar; cevap из + genitif ile verilir: Из Турске сам 'Türkiye'denim'. Идем у Турску 'Türkiye'ye gidiyorum' yön bildirir; diğerleri yaşı, adı ve hâl hatırı sorusunun cevabıdır.",
+     "l": 1
+    },
+    {
+     "q": "Ми ---- студенти, ми смо професори. (Biz öğrenci değiliz, biz profesörüz.)",
+     "o": [
+      "нису",
+      "нисам",
+      "нисте",
+      "нема",
+      "нисмо"
+     ],
+     "a": 4,
+     "e": "бити fiilinin olumsuz şimdiki zamanı нисам, ниси, није, нисмо, нисте, нису biçimindedir. Özne ми (biz) olduğu için нисмо gelir. нису 'onlar değil', нисам 'ben değilim', нисте 'siz değilsiniz' anlamındadır; нема ise 'yok' demektir.",
+     "l": 1
+    },
+    {
+     "q": "У фрижидеру ---- млека. (Buzdolabında süt yok.)",
+     "o": [
+      "нема",
+      "није",
+      "нису",
+      "нисам",
+      "немој"
+     ],
+     "a": 0,
+     "e": "Varlık bildiren има 'var' fiilinin olumsuzu нема 'yok'tur ve yokluk bildirilen şey genitif olur: нема млека. није ve нису 'değil' anlamındaki бити olumsuzlarıdır, нисам 'değilim', немој ise olumsuz emir ('yapma') bildirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Erkek kardeşim bana yeni bir telefon aldı.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Брат ми је купио нови телефон.",
+      "Брат ме је купио нови телефон.",
+      "Брат ми ће купити нови телефон.",
+      "Ја сам купио брату нови телефон.",
+      "Брат ми је купио стари телефон."
+     ],
+     "a": 0,
+     "e": "'Bana' datif kısa zamir ми ile verilir ve klitik sırasında је'den önce gelir: Брат ми је купио… ме 'beni' anlamındaki akuzatiftir; ће купити gelecek zamandır; üçüncü seçenekte alan kişi değişmiştir ('ben kardeşime aldım'); стари 'eski' anlamını bozar.",
+     "l": 2
+    },
+    {
+     "q": "Да имам више времена, више ---- читао. (Daha çok zamanım olsaydı daha çok okurdum.)",
+     "o": [
+      "бих",
+      "бисмо",
+      "ћу",
+      "сам",
+      "бисте"
+     ],
+     "a": 0,
+     "e": "Şart kipi (потенцијал) бих, би, би, бисмо, бисте, би + -л ortacıyla kurulur. Yan cümlede имам (ben) ve ortaç читао (eril tekil) olduğu için бих gelir. бисмо 'biz', бисте 'siz' çoğuldur; ћу gelecek, сам geçmiş zaman yardımcısıdır.",
+     "l": 3
+    },
+    {
+     "q": "Петар ---- сутра доћи на састанак. (Petar yarın toplantıya gelecek.)",
+     "o": [
+      "ћу",
+      "ћемо",
+      "је",
+      "сте",
+      "ће"
+     ],
+     "a": 4,
+     "e": "Gelecek zaman yardımcısı öznenin kişisine göre çekilir: ја ћу, ти ћеш, он ће, ми ћемо, ви ћете, они ће. Петар 3. tekil kişi olduğu için ће gelir. ћу 1. tekil, ћемо 1. çoğul; је ve сте ise бити'nin şimdiki zaman biçimleridir ve mastarla gelecek zaman kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "Јуче сам ---- целу књигу и сада могу да је вратим. (Dün kitabın tamamını okudum, şimdi geri verebilirim.)",
+     "o": [
+      "читао",
+      "читам",
+      "прочитао",
+      "прочитаћу",
+      "прочитати"
+     ],
+     "a": 2,
+     "e": "Eylem tamamlanmış ve sonucu şimdiye bağlanmıştır ('bitirdim, şimdi iade edebilirim'); bu yüzden tamamlanmış görünüşlü (свршени вид) прочитати fiilinin ortacı прочитао gelir. читао süreç bildirir ('okuyordum/okudum'), читам şimdiki zaman, прочитаћу gelecek zaman, прочитати mastardır.",
+     "l": 3
+    },
+    {
+     "q": "Књигу ---- дао јуче. (Kitabı ona dün verdim.)",
+     "o": [
+      "му сам",
+      "му је сам",
+      "га сам",
+      "сам се му",
+      "сам му"
+     ],
+     "a": 4,
+     "e": "Sırpçada kısa (klitik) biçimler cümlenin ikinci konumunda belirli bir sırayla dizilir: ли → yardımcı fiil (сам, си, смо…) → datif (му) → akuzatif → се → је. Bu yüzden önce сам, sonra му gelir: Књигу сам му дао. Diğer seçeneklerde sıra bozuktur.",
+     "l": 3
+    },
+    {
+     "q": "Дао сам поклон ----. (Hediyeyi anneme verdim.)",
+     "o": [
+      "мајка",
+      "мајку",
+      "мајком",
+      "мајци",
+      "мајке"
+     ],
+     "a": 3,
+     "e": "'Kime?' sorusunun karşılığı datif'tir. мајка → мајци (к → ц değişimi). мајка yalın, мајку akuzatif, мајком instrumental, мајке genitif biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Нисмо могли да дођемо јер није било аутобуса.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Otobüs olduğu hâlde gelmedik.",
+      "Otobüs olmadığı için gelemedik.",
+      "Otobüs olmasaydı gelemezdik.",
+      "Otobüs olmadığı için gelemeyeceğiz.",
+      "Otobüsü kaçırdığımız için geç geldik."
+     ],
+     "a": 1,
+     "e": "нема 'yok' ifadesinin geçmişi није било + genitif'tir: није било аутобуса 'otobüs yoktu'. нисмо могли да дођемо 'gelemedik', јер 'çünkü' anlamındadır. Diğer seçenekler sebep ilişkisini (olduğu hâlde), kipi (olmasaydı), zamanı (gelemeyeceğiz) ya da anlamı (kaçırdığımız) değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Ако сутра буде лепо време, ----\" cümlesini anlamca en uygun biçimde tamamlayan seçenek hangisidir?",
+     "o": [
+      "ишли смо на излет.",
+      "ићи ћемо на излет.",
+      "били бисмо код куће јуче.",
+      "јуче је падала киша.",
+      "нисмо ишли на излет."
+     ],
+     "a": 1,
+     "e": "Ако + будем/буде (ikinci gelecek zaman) gelecekteki bir şartı bildirir; ana cümle de gelecek zamanda olmalıdır: ићи ћемо на излет 'pikniğe gideceğiz'. Diğer seçenekler geçmiş zaman ya da geçmişe ait şart kipi içerdiği için 'yarın' ile çelişir.",
+     "l": 1
+    },
+    {
+     "q": "— Хоћеш ли доћи на моју рођенданску журку у суботу?\n— ----\nDiyaloğu en uygun biçimde tamamlayan seçenek hangisidir?",
+     "o": [
+      "Да, био сам на журци прошле суботе.",
+      "Нажалост, нећу моћи, у суботу радим.",
+      "Рођен сам у мају.",
+      "Не, нисам имао рођендан.",
+      "Хвала, журка је била одлична."
+     ],
+     "a": 1,
+     "e": "Soru gelecek zamandadır ('Cumartesi doğum günü partime gelecek misin?'). Uygun cevap da geleceğe yöneliktir: 'Maalesef gelemeyeceğim, cumartesi çalışıyorum.' нећу моћи 'yapamayacağım' anlamındadır. Diğer seçenekler geçmiş zamanda konuşur ya da soruyla ilgisizdir.",
+     "l": 3
+    },
+    {
+     "q": "Ово је човек ---- сам дао кључ. (Bu, anahtarı verdiğim adam.)",
+     "o": [
+      "кога",
+      "који",
+      "чији",
+      "која",
+      "коме"
+     ],
+     "a": 4,
+     "e": "Yan cümlede 'adama verdim' ilişkisi datif gerektirir: коме (ya da којем). кога akuzatif/genitif, који yalın, чији 'kimin', која dişil biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "Хоћу да ---- српски језик. (Sırpça öğrenmek istiyorum.)",
+     "o": [
+      "учити",
+      "учим",
+      "учио",
+      "учећи",
+      "учен"
+     ],
+     "a": 1,
+     "e": "Sırpçada, özellikle Sırbistan kullanımında, iki fiil arasında да + çekimli şimdiki zaman yapısı çok yaygındır: хоћу да учим. Özne aynı olduğu için fiil de 1. tekil kişi olur. учити mastardır ve да'dan sonra gelmez (хоћу учити biçimi da'sız olurdu); учио ortaç, учећи zarf-fiil, учен edilgen ortaçtır.",
+     "l": 3
+    },
+    {
+     "q": "Децо, ---- тише, беба спава! (Çocuklar, daha sessiz konuşun, bebek uyuyor!)",
+     "o": [
+      "причај",
+      "причамо",
+      "причајте",
+      "причају",
+      "причати"
+     ],
+     "a": 2,
+     "e": "Birden fazla kişiye seslenildiği için emir kipinin 2. çoğul biçimi gerekir: причајте. причај tekil emirdir; причамо ve причају şimdiki zaman, причати mastardır. Ayrıca деца 'çocuklar' kelimesinin seslenme biçimi децо'dur.",
+     "l": 2
+    },
+    {
+     "q": "----, дођи овамо! (Ana, buraya gel!)",
+     "o": [
+      "Ана",
+      "Ано",
+      "Ану",
+      "Ане",
+      "Анин"
+     ],
+     "a": 1,
+     "e": "Sırpçada seslenme hâli (вокатив) vardır; -а ile biten dişil isimlerde seslenme eki -о'dur: Ана → Ано. Ана yalın, Ану akuzatif, Ане genitif hâldir; Анин 'Ana'nın' anlamında iyelik sıfatıdır.",
+     "l": 2
+    },
+    {
+     "q": "Марко воли ---- сестру. (Marko kendi kız kardeşini seviyor.)",
+     "o": [
+      "своја",
+      "свом",
+      "своју",
+      "свој",
+      "своје"
+     ],
+     "a": 2,
+     "e": "Öznenin kendisine ait olanı gösteren dönüşlü iyelik sıfatı свој kullanılır ve nitelediği isme uyar. сестру dişil tekil akuzatif olduğu için своју gelir. своја yalın dişil, свом datif/lokatif, свој yalın eril, своје genitif dişil ya da çoğul biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Стан се налази ---- центра града, ---- реке.\" cümlesindeki boşluklara sırasıyla hangisi gelmelidir? (Daire şehir merkezine yakın, nehrin yanında.)",
+     "o": [
+      "у / на",
+      "са / о",
+      "кроз / за",
+      "близу / поред",
+      "према / к"
+     ],
+     "a": 3,
+     "e": "центра ve реке genitif biçimindedir. 'Yakınında' близу, 'yanında' поред ile verilir ve ikisi de genitif ister. у/на yer bildirirken lokatif, са instrumental, о lokatif, кроз/за akuzatif, према/к datif ister; bu yüzden diğer çiftler hem anlam hem hâl bakımından uymaz.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "sr_kelime",
+   "title": "Kelime bilgisi ve kalıp ifadeler",
+   "minutes": 6,
+   "summary": [
+    [
+     "YDS'de kelime",
+     "Sırpça bölümde kelime bilgisi hem doğrudan anlam sorularıyla hem de boşluk doldurma, eş/zıt anlam ve çeviri sorularıyla ölçülür. Kurum, toplum, ekonomi ve günlük yaşam kelimeleri önceliklidir."
+    ],
+    [
+     "Kurum ve yerler",
+     "болница hastane, аеродром havalimanı, железничка станица tren istasyonu, библиотека kütüphane, суд mahkeme, позориште tiyatro, биоскоп sinema, општина belediye."
+    ],
+    [
+     "Devlet ve toplum",
+     "држава devlet, влада hükümet, закон kanun, избори seçimler, председник cumhurbaşkanı, друштво toplum, становништво nüfus, незапосленост işsizlik, животна средина çevre."
+    ],
+    [
+     "Akademik fiiller",
+     "повећати artırmak, смањити azaltmak, побољшати iyileştirmek, спречити önlemek, утицати на etkilemek, зависити од bağlı olmak, захтевати gerektirmek, обезбедити sağlamak."
+    ],
+    [
+     "Günlük kalıplar",
+     "Добар дан, Хвала, Молим, Извините, Изволите, Пријатно (afiyet olsun), Живели (şerefe), Срећан пут (iyi yolculuklar), Како сте?, Колико кошта?"
+    ],
+    [
+     "Türkçe kökenli",
+     "комшија komşu, чарапа çorap, јастук yastık, шећер şeker, кашика kaşık, џеп cep, боја boya/renk, чаршија çarşı, авлија avlu."
+    ],
+    [
+     "Aldatıcı benzerler",
+     "година yıl (saat değil: сат), живот hayat (karın değil), недеља pazar/hafta, врата kapı (врат boyun), сутра yarın (sabah јутро)."
+    ],
+    [
+     "Bağlayıcılar",
+     "али ama, ипак yine de, међутим ancak, јер/зато што çünkü, зато bu yüzden, иако -e rağmen, због + genitif yüzünden, уместо yerine, осим dışında."
+    ]
+   ],
+   "mustKnow": [
+    "година = yıl; сат = saat; дан = gün; месец = ay.",
+    "недеља = pazar günü ve hafta; понедељак pazartesi.",
+    "живот = hayat (Rusçadaki 'karın' anlamı yok).",
+    "влада hükümet, држава devlet.",
+    "Пријатно = afiyet olsun; Живели = şerefe.",
+    "Молим = lütfen / rica ederim / efendim?",
+    "врата 'kapı' çoğul isimdir: врата су отворена.",
+    "повећати ↔ смањити; отворити ↔ затворити; скуп ↔ јефтин.",
+    "Sırpça воз, позориште, хлеб; Hırvatça vlak, kazalište, kruh."
+   ],
+   "haps": [
+    {
+     "f": "Sırpça 'година' ne demek?",
+     "b": "Yıl (saat: сат).",
+     "hot": true
+    },
+    {
+     "f": "Sırpça 'afiyet olsun' ve 'şerefe'?",
+     "b": "Пријатно! / Живели!",
+     "hot": true
+    },
+    {
+     "f": "Sırpça 'hükümet' ve 'devlet'?",
+     "b": "влада / држава"
+    },
+    {
+     "f": "Sırpça 'işsizlik'?",
+     "b": "незапосленост"
+    },
+    {
+     "f": "Sırpça 'çevre (doğal)'?",
+     "b": "животна средина"
+    },
+    {
+     "f": "Sırpça 'yine de'?",
+     "b": "ипак"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Sırpça 'аеродром' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hastane",
+      "kütüphane",
+      "havalimanı",
+      "tren istasyonu",
+      "mahkeme"
+     ],
+     "a": 2,
+     "e": "аеродром [aerodrom] Sırpçada 'havalimanı' anlamındadır: Београдски аеродром. Hastane болница, kütüphane библиотека, tren istasyonu железничка станица, mahkeme суд'dur.",
+     "l": 1
+    },
+    {
+     "q": "'hükümet' anlamındaki Sırpça kelime hangisidir?",
+     "o": [
+      "влада",
+      "држава",
+      "закон",
+      "суд",
+      "избори"
+     ],
+     "a": 0,
+     "e": "Hükümet влада [vlada]'dır. држава 'devlet', закон 'kanun', суд 'mahkeme', избори 'seçimler' anlamındadır; devlet ile hükümet karıştırılmamalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Sırpça 'година' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "saat",
+      "gün",
+      "hafta",
+      "ay",
+      "yıl"
+     ],
+     "a": 4,
+     "e": "Sırpçada година 'yıl' demektir: Имам двадесет година 'Yirmi yaşındayım'. Ukraynacada ve Rusçada benzer kelime 'saat' anlamı taşıdığı için dikkat edilmelidir; Sırpçada saat сат, gün дан, hafta недеља/седмица, ay месец'tir.",
+     "l": 3
+    },
+    {
+     "q": "Sırpça 'недеља' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "pazar günü; ayrıca hafta",
+      "pazartesi",
+      "cumartesi",
+      "ay",
+      "resmî tatil"
+     ],
+     "a": 0,
+     "e": "недеља hem 'pazar' günü hem 'hafta' anlamında kullanılır (hafta için седмица da kullanılır). Pazartesi понедељак, cumartesi субота, ay месец, resmî tatil празник'tir.",
+     "l": 3
+    },
+    {
+     "q": "Sırpça 'живот' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "karın",
+      "hayat",
+      "hayvan",
+      "canlı",
+      "sağlık"
+     ],
+     "a": 1,
+     "e": "Sırpçada живот [život] 'hayat, yaşam' demektir. Rusçada aynı yazılışlı kelime 'karın' anlamına geldiği için Rusça bilenler yanılabilir. Hayvan животиња, sağlık здравље'dir.",
+     "l": 3
+    },
+    {
+     "q": "'işsizlik' anlamındaki Sırpça kelime hangisidir?",
+     "o": [
+      "становништво",
+      "незапосленост",
+      "развој",
+      "образовање",
+      "истраживање"
+     ],
+     "a": 1,
+     "e": "İşsizlik незапосленост'tur (не- 'olumsuzluk' + запослен 'istihdam edilmiş' + -ост). становништво 'nüfus', развој 'gelişme', образовање 'eğitim', истраживање 'araştırma' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Ова торба је веома ----, кошта десет хиљада динара.\" cümlesinde boşluğa hangisi gelmelidir? (Bu çanta çok …, on bin dinar tutuyor.)",
+     "o": [
+      "јефтина",
+      "лака",
+      "скупа",
+      "празна",
+      "мала"
+     ],
+     "a": 2,
+     "e": "Fiyatın yüksek olduğu söylendiği için 'pahalı' anlamındaki скуп (dişil: скупа) gelir; торба dişildir. јефтина 'ucuz' anlamca çelişir; лака 'hafif', празна 'boş', мала 'küçük' fiyatla ilgili değildir.",
+     "l": 1
+    },
+    {
+     "q": "Sırpça 'отворити' (açmak) fiilinin zıt anlamlısı hangisidir?",
+     "o": [
+      "почети",
+      "наставити",
+      "отићи",
+      "затворити",
+      "ући"
+     ],
+     "a": 3,
+     "e": "отворити 'açmak' fiilinin zıddı затворити 'kapatmak'tır. почети 'başlamak', наставити 'devam etmek', отићи 'gitmek, ayrılmak', ући 'girmek' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Sırpça 'веома' (çok) kelimesine anlamca en yakın kelime hangisidir?",
+     "o": [
+      "мало",
+      "једва",
+      "никад",
+      "тек",
+      "врло"
+     ],
+     "a": 4,
+     "e": "веома ve врло sıfat ve zarfları güçlendiren 'çok' anlamında eş anlamlılardır: веома/врло леп 'çok güzel'. мало 'az', једва 'güçbela', никад 'asla', тек 'ancak, henüz' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "Sırpçada yemeğe başlarken 'Afiyet olsun!' anlamında hangisi söylenir?",
+     "o": [
+      "Живели!",
+      "Изволите!",
+      "Лаку ноћ!",
+      "Пријатно!",
+      "Срећан пут!"
+     ],
+     "a": 3,
+     "e": "Пријатно! yemek sırasında 'afiyet olsun' anlamında kullanılır; ayrıca vedalaşırken 'iyi günler' anlamına da gelir. Живели! 'şerefe', Изволите! 'buyurun', Лаку ноћ! 'iyi geceler', Срећан пут! 'iyi yolculuklar' demektir.",
+     "l": 2
+    },
+    {
+     "q": "Kadeh kaldırırken 'Şerefe!' anlamında Sırpça hangisi söylenir?",
+     "o": [
+      "Пријатно!",
+      "Извините!",
+      "Довиђења!",
+      "Хвала!",
+      "Живели!"
+     ],
+     "a": 4,
+     "e": "Живели! (kelimesi kelimesine 'yaşayın') kadeh kaldırırken söylenir. Пријатно 'afiyet olsun', Извините 'özür dilerim / affedersiniz', Довиђења 'hoşça kalın', Хвала 'teşekkürler' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Sırpça 'комшија' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "misafir",
+      "komşu",
+      "akraba",
+      "arkadaş",
+      "köylü"
+     ],
+     "a": 1,
+     "e": "комшија Türkçe 'komşu' kelimesinden geçmiştir ve aynı anlamı taşır. Misafir гост, akraba рођак, arkadaş пријатељ, köylü сељак'tır.",
+     "l": 1
+    },
+    {
+     "q": "Sırpça 'чарапа' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "ayakkabı",
+      "gömlek",
+      "çorap",
+      "şapka",
+      "eldiven"
+     ],
+     "a": 2,
+     "e": "чарапа Türkçe 'çorap' kelimesinden alınmıştır. Ayakkabı ципела, gömlek кошуља, şapka шешир/капа, eldiven рукавица'dır.",
+     "l": 1
+    },
+    {
+     "q": "\"Морам да ---- код лекара јер ме боли глава.\" cümlesinde boşluğa hangisi gelmelidir? (Başım ağrıdığı için doktora gitmeliyim.)",
+     "o": [
+      "заборавим",
+      "платим",
+      "одем",
+      "продам",
+      "напишем"
+     ],
+     "a": 2,
+     "e": "Baş ağrısı nedeniyle yapılması gereken şey doktora gitmektir: одем 'gideyim' (отићи'den). заборавим 'unutayım', платим 'ödeyeyim', продам 'satayım', напишем 'yazayım' bağlama uymaz. Ме боли глава 'başım ağrıyor' kalıbı da öğrenilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Sırpça 'сутра' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "sabah",
+      "dün",
+      "bugün",
+      "yarın",
+      "akşam"
+     ],
+     "a": 3,
+     "e": "сутра 'yarın'dır. Sabah јутро, dün јуче, bugün данас, akşam вече'dir. Rusçadaki 'утро' (sabah) ile karıştırılmamalıdır.",
+     "l": 2
+    },
+    {
+     "q": "'öğrenmek, ders çalışmak' anlamındaki Sırpça kelime hangisidir?",
+     "o": [
+      "учити",
+      "читати",
+      "писати",
+      "певати",
+      "играти"
+     ],
+     "a": 0,
+     "e": "учити 'öğrenmek, ders çalışmak' anlamındadır (учим српски 'Sırpça öğreniyorum'). читати 'okumak', писати 'yazmak', певати 'şarkı söylemek', играти 'oynamak'tır.",
+     "l": 1
+    },
+    {
+     "q": "\"Није био богат, ---- је увек помагао другима.\" cümlesinde boşluğa hangisi gelmelidir? (Zengin değildi, yine de hep başkalarına yardım ederdi.)",
+     "o": [
+      "зато",
+      "јер",
+      "ипак",
+      "ако",
+      "док"
+     ],
+     "a": 2,
+     "e": "İkinci cümle beklentiye aykırı bir durumu anlatır; 'yine de' anlamındaki ипак gelir. зато 'bu yüzden' sonuç, јер 'çünkü' sebep, ако 'eğer' şart, док 'iken' zaman bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Sırpça 'захтевати' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "önlemek",
+      "iyileştirmek",
+      "azaltmak",
+      "talep etmek, gerektirmek",
+      "tahmin etmek"
+     ],
+     "a": 3,
+     "e": "захтевати 'talep etmek, istemek, gerektirmek' anlamındadır: Овај посао захтева много стрпљења 'Bu iş çok sabır gerektirir'. Önlemek спречити, iyileştirmek побољшати, azaltmak смањити, tahmin etmek претпоставити/предвидети'dir.",
+     "l": 3
+    },
+    {
+     "q": "'önlemek' anlamındaki Sırpça kelime hangisidir?",
+     "o": [
+      "побољшати",
+      "повећати",
+      "смањити",
+      "обезбедити",
+      "спречити"
+     ],
+     "a": 4,
+     "e": "Önlemek спречити (tamamlanmamış: спречавати)'dir. побољшати 'iyileştirmek', повећати 'artırmak', смањити 'azaltmak', обезбедити 'sağlamak, temin etmek' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Због високих цена, број туриста у граду се ---- ове године.\" cümlesinde boşluğa hangisi gelmelidir? (Yüksek fiyatlar yüzünden bu yıl şehirdeki turist sayısı …)",
+     "o": [
+      "смањио",
+      "повећао",
+      "побољшао",
+      "родио",
+      "обукао"
+     ],
+     "a": 0,
+     "e": "Yüksek fiyatlar turist sayısını azaltır; 'azaldı' смањио се ile verilir. повећао се 'arttı' mantıkça çelişir; побољшао се 'iyileşti', родио се 'doğdu', обукао се 'giyindi' sayıyla kullanılmaz. због 'yüzünden' + genitif yapısına dikkat edin.",
+     "l": 3
+    },
+    {
+     "q": "Sırpça 'животна средина' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "orta yaş",
+      "çevre (doğal çevre)",
+      "yaşam süresi",
+      "sağlıklı yaşam",
+      "şehir merkezi"
+     ],
+     "a": 1,
+     "e": "животна средина 'çevre, doğal çevre' anlamındadır: заштита животне средине 'çevrenin korunması'. Kelimeleri tek tek çevirip 'yaşam ortası' gibi anlamlar çıkarmak yanıltıcıdır.",
+     "l": 2
+    },
+    {
+     "q": "Sırpça 'истраживање' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "gelişme",
+      "eğitim",
+      "nüfus",
+      "araştırma",
+      "seçim"
+     ],
+     "a": 3,
+     "e": "истраживање 'araştırma'dır (истраживати 'araştırmak'). Gelişme развој, eğitim образовање, nüfus становништво, seçim избор/избори'dir.",
+     "l": 1
+    },
+    {
+     "q": "— Колико кошта ова књига?\n— ----\nDiyaloğu en uygun biçimde tamamlayan seçenek hangisidir?",
+     "o": [
+      "У седам сати.",
+      "Осамсто динара.",
+      "На другом спрату.",
+      "Сваког дана.",
+      "Две године."
+     ],
+     "a": 1,
+     "e": "Колико кошта? 'Ne kadar?' sorusu fiyat sorar; cevap 'Sekiz yüz dinar' olur. Diğer seçenekler saati, yeri, sıklığı ve süreyi bildirir.",
+     "l": 1
+    },
+    {
+     "q": "'Lütfen', 'rica ederim' ve 'efendim? (anlamadım)' anlamlarında kullanılabilen Sırpça kelime hangisidir?",
+     "o": [
+      "Хвала",
+      "Извините",
+      "Здраво",
+      "Довиђења",
+      "Молим"
+     ],
+     "a": 4,
+     "e": "Молим 'lütfen', teşekküre karşılık 'rica ederim' ve duyulmayan sözü sorarken 'efendim?' anlamlarında kullanılır. Хвала 'teşekkürler', Извините 'affedersiniz', Здраво 'merhaba / hoşça kal', Довиђења 'hoşça kalın'dır.",
+     "l": 3
+    },
+    {
+     "q": "Sırpça 'воз' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "otobüs",
+      "tren",
+      "uçak",
+      "gemi",
+      "otomobil"
+     ],
+     "a": 1,
+     "e": "Sırpçada воз 'tren'dir (Hırvatçada vlak). Otobüs аутобус, uçak авион, gemi брод, otomobil аутомобил/кола'dır.",
+     "l": 1
+    },
+    {
+     "q": "Sırpça 'позориште' kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "sinema",
+      "müze",
+      "okul",
+      "tiyatro",
+      "park"
+     ],
+     "a": 3,
+     "e": "позориште 'tiyatro' anlamındadır (Hırvatçada kazalište). Sinema биоскоп, müze музеј, okul школа, park парк'tır.",
+     "l": 2
+    },
+    {
+     "q": "\"Није ми до тога.\" ifadesinin Türkçe anlamı hangisidir?",
+     "o": [
+      "Buna hiç havamda değilim.",
+      "Bu benim işim değil.",
+      "Bunu anlamadım.",
+      "Buna izin verilmiyor.",
+      "O yer buraya çok uzak."
+     ],
+     "a": 0,
+     "e": "Није ми до тога kalıbı 'Canım bunu istemiyor, buna hiç havamda değilim' anlamında kullanılır; до 'kadar, -e' anlamını çağrıştırsa da mesafe bildirmez. Diğer seçenekler farklı ifadelerin anlamlarıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Србија нема излаз на море, али има много ----, као што су Дунав, Сава и Морава.\" cümlesinde boşluğa hangisi gelmelidir?",
+     "o": [
+      "река",
+      "планина",
+      "мора",
+      "пустиња",
+      "острва"
+     ],
+     "a": 0,
+     "e": "Дунав (Tuna), Сава ve Морава nehir adlarıdır; 'birçok nehir' много река olur (много + çoğul genitif). планина 'dağ', мора 'deniz', пустиња 'çöl', острва 'ada' anlamındadır; ayrıca cümle Sırbistan'ın denize kıyısı olmadığını söyler.",
+     "l": 2
+    },
+    {
+     "q": "Sırpça 'врата' kelimesi için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "'Pencere' anlamındadır.",
+      "'Boyun' anlamındadır ve tekildir.",
+      "'Kapı' anlamındadır ve çoğul biçimde kullanılır.",
+      "'Kapı' anlamındadır ve eril tekildir.",
+      "'Duvar' anlamındadır."
+     ],
+     "a": 2,
+     "e": "врата 'kapı' anlamındadır ve yalnızca çoğul biçimi olan bir isimdir: Врата су отворена 'Kapı açık'. 'Boyun' врат'tır; benzer yazılış yüzünden karıştırılır. Pencere прозор, duvar зид'dir.",
+     "l": 3
+    },
+    {
+     "q": "'karar vermek' anlamındaki Sırpça kelime hangisidir?",
+     "o": [
+      "одговорити",
+      "отворити",
+      "одморити се",
+      "објаснити",
+      "одлучити"
+     ],
+     "a": 4,
+     "e": "Karar vermek одлучити (tamamlanmamış: одлучивати)'dir. одговорити 'cevap vermek', отворити 'açmak', одморити се 'dinlenmek', објаснити 'açıklamak' anlamındadır; hepsi од-/о- ile başladığı için çeldirici olarak seçilmiştir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "sr_ceviri",
+   "title": "Çeviri: Türkçe ↔ Sırpça",
+   "minutes": 6,
+   "summary": [
+    [
+     "Soru tipi",
+     "Sırpça sınavda Türkçeden Sırpçaya ve Sırpçadan Türkçeye 'en uygun çeviri' soruları önemli yer tutar. Doğru seçenek anlamı eksiksiz ve fazlasız aktarır; çeldiriciler genellikle tek bir öğeyi değiştirir."
+    ],
+    [
+     "Kontrol listesi",
+     "Her seçenekte beş öğeyi kontrol edin: zaman, kişi, olumluluk/olumsuzluk, bağlaç (ilişki) ve anahtar kelime. Bunlardan biri farklıysa seçenek elenir."
+    ],
+    [
+     "Zaman işaretleri",
+     "Geçmiş: сам/си/је + ortaç; gelecek: ћу/ћеш + mastar; şart: бих/би + ortaç. јуче, прошле године geçmiş; сутра, следеће недеље gelecek ister."
+    ],
+    [
+     "Şart yapıları",
+     "ако + будем/буде + ortaç gelecekteki gerçek şart ('…rsa'); да + geçmiş zaman / бих gerçekleşmemiş şart ('…saydı …rdı')."
+    ],
+    [
+     "İlişki bildiren kelimeler",
+     "јер/зато што çünkü, зато bu yüzden, иако -e rağmen, да би …mek için, чим …ır …maz, без обзира на ne olursa olsun."
+    ],
+    [
+     "Kalıplar",
+     "што се мене тиче bana kalırsa, мало је вероватно pek olası değil, требало би да …meli, хајде да haydi …elim, жао ми је üzgünüm."
+    ],
+    [
+     "Olumsuzluk",
+     "Sırpçada çifte olumsuzluk zorunludur: Никоме нећу рећи 'kimseye söylemeyeceğim', Никад не пушим 'asla sigara içmem'."
+    ]
+   ],
+   "mustKnow": [
+    "Doğru çeviri anlamı eksiksiz ve fazlasız aktarır.",
+    "Zaman, kişi, olumsuzluk, bağlaç ve anahtar kelime tek tek kontrol edilir.",
+    "за две недеље 'iki haftada'; пре две недеље 'iki hafta önce'.",
+    "недељом 'pazar günleri'; у недељу 'pazar günü (bu pazar)'.",
+    "да би + ortaç = …mek için.",
+    "чим = …ır …maz.",
+    "мало је вероватно = pek olası değil.",
+    "слободно место = boş yer; бесплатно = ücretsiz.",
+    "Olumsuz zamirle fiil de olumsuz olur: никоме нећу рећи."
+   ],
+   "haps": [
+    {
+     "f": "'Kimseye söylemeyeceğim' Sırpça?",
+     "b": "Никоме нећу рећи.",
+     "hot": true
+    },
+    {
+     "f": "'Yardımın olmasaydı başaramazdım' Sırpça?",
+     "b": "Да није било твоје помоћи, не бих успео.",
+     "hot": true
+    },
+    {
+     "f": "'Varır varmaz haber vereceğim' Sırpça?",
+     "b": "Чим стигнем, јавићу ти се."
+    },
+    {
+     "f": "'Bana kalırsa' Sırpça?",
+     "b": "Што се мене тиче"
+    },
+    {
+     "f": "'Pek olası değil' Sırpça?",
+     "b": "Мало је вероватно"
+    },
+    {
+     "f": "'Saat dört buçuk' Sırpça?",
+     "b": "Пола пет."
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"Her sabah yedide kalkarım.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Сваке вечери устајем у седам.",
+      "Сваког јутра устајем у седам.",
+      "Јутрос сам устао у седам.",
+      "Сваког јутра лежем у седам.",
+      "Сваког јутра устајем у осам."
+     ],
+     "a": 1,
+     "e": "Сваког јутра 'her sabah' alışkanlık bildirir ve şimdiki zamanla kullanılır; устајем 'kalkarım'. Diğer seçeneklerde zaman ifadesi (сваке вечери 'her akşam', јутрос 'bu sabah'), fiil (лежем 'yatarım') ya da saat (осам 'sekiz') değiştirilmiştir.",
+     "l": 1
+    },
+    {
+     "q": "\"Моја мајка ради као учитељица у основној школи.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Annem bir lisede müdür olarak çalışıyor.",
+      "Annem ilkokulda öğretmen olarak çalışıyordu.",
+      "Annem bir ilkokulda öğretmen olarak çalışıyor.",
+      "Kız kardeşim bir ilkokulda öğretmen olarak çalışıyor.",
+      "Annem ilkokula gidiyor."
+     ],
+     "a": 2,
+     "e": "мајка 'anne', ради као 'olarak çalışıyor', учитељица 'öğretmen (kadın)', основна школа 'ilkokul' demektir. Diğer seçenekler kurumu, zamanı (çalışıyordu), kişiyi ya da eylemi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Kütüphane pazar günleri kapalıdır.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Библиотека је недељом отворена.",
+      "Библиотека је суботом затворена.",
+      "Књижара је недељом затворена.",
+      "Библиотека ће у недељу бити затворена.",
+      "Библиотека је недељом затворена."
+     ],
+     "a": 4,
+     "e": "'Pazar günleri' tekrar eden bir zaman olduğu için instrumental недељом ile verilir; затворена 'kapalı'. отворена 'açık', суботом 'cumartesileri', књижара 'kitapçı' anlamındadır; у недељу ће бити yalnızca 'bu pazar kapalı olacak' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Нисам знао да говориш српски тако добро.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sırpçayı bu kadar iyi konuşabileceğini biliyordum.",
+      "Sırpçayı iyi konuşmadığını bilmiyordum.",
+      "Sırpçayı bu kadar iyi konuştuğumu bilmiyordun.",
+      "Sırpçayı bu kadar iyi konuştuğunu bilmiyordum.",
+      "Sırpçayı daha iyi konuşmanı isterdim."
+     ],
+     "a": 3,
+     "e": "нисам знао 'bilmiyordum' (1. tekil, olumsuz), да говориш 'konuştuğunu' (2. tekil), тако добро 'bu kadar iyi'. Diğer seçeneklerde olumsuzluk, kişi ya da kip değiştirilmiştir.",
+     "l": 2
+    },
+    {
+     "q": "\"Geçen yaz ailemle birlikte Karadağ'da tatil yaptık.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Следећег лета ћемо са породицом бити на одмору у Црној Гори.",
+      "Прошлог лета смо са породицом били на одмору у Црној Гори.",
+      "Прошле зиме смо са породицом били на одмору у Црној Гори.",
+      "Прошлог лета сам сам био на одмору у Црној Гори.",
+      "Прошлог лета смо са породицом били на одмору у Грчкој."
+     ],
+     "a": 1,
+     "e": "Прошлог лета 'geçen yaz', са породицом 'ailemle', били смо на одмору 'tatildeydik, tatil yaptık', у Црној Гори 'Karadağ'da' (lokatif). Diğer seçenekler zamanı, mevsimi, kişiyi (сам сам 'tek başıma') ya da yeri değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ако будеш имао питања, слободно ме позови.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sorun olduğu için beni aradın.",
+      "Sorun olsaydı beni arardın.",
+      "Sorun olursa beni çekinmeden ara.",
+      "Sorun olursa seni ararım.",
+      "Hiç sorun yoksa beni arama."
+     ],
+     "a": 2,
+     "e": "ако будеш имао gelecekteki bir şartı bildirir ('olursa'); слободно 'çekinmeden', ме позови 'beni ara' (emir). Diğer seçenekler zamanı, kipi, kişiyi ya da şartın yönünü değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu kitabı iki haftada okudum.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Ову књигу ћу прочитати за две недеље.",
+      "Ову књигу сам читао пре две недеље.",
+      "Ову књигу сам прочитао за две недеље.",
+      "Ову књигу сам прочитао за два дана.",
+      "Ову књигу нисам прочитао ни за две недеље."
+     ],
+     "a": 2,
+     "e": "Bir eylemin ne kadar sürede tamamlandığı за + akuzatif ile verilir: за две недеље 'iki haftada'. Tamamlanmış görünüşlü прочитао bitirilmiş eylemi bildirir. пре две недеље 'iki hafta önce' anlamındadır; diğer seçenekler zamanı, süreyi ya da olumluluğu değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Где могу да купим карту за аутобус?\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Otobüs biletini nereden alabilirim?",
+      "Otobüs bileti ne kadar?",
+      "Otobüs nereden kalkıyor?",
+      "Otobüs biletini nereden aldın?",
+      "Tren biletini nereden alabilirim?"
+     ],
+     "a": 0,
+     "e": "Где 'nerede/nereden', могу да купим 'alabilirim', карта за аутобус 'otobüs bileti'. Diğer seçenekler fiyatı, kalkış yerini, geçmiş zamanı ya da aracı (tren) sorar.",
+     "l": 1
+    },
+    {
+     "q": "\"Hava çok soğuk olmasına rağmen çocuklar dışarıda oynuyor.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Пошто је веома хладно, деца се играју унутра.",
+      "Иако је веома топло, деца се играју напољу.",
+      "Зато што је веома хладно, деца се играју напољу.",
+      "Иако је веома хладно, деца се играју напољу.",
+      "Иако је веома хладно, деца се нису играла напољу."
+     ],
+     "a": 3,
+     "e": "'-e rağmen' иако ile verilir; деца се играју 'çocuklar oynuyor', напољу 'dışarıda'. Пошто ve зато што sebep bildirir, топло 'sıcak' anlamındadır, son seçenek ise olumsuz geçmiş zamandır.",
+     "l": 3
+    },
+    {
+     "q": "\"Што више читаш, то боље пишеш.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çok okuyan herkes iyi yazar.",
+      "Daha az okursan daha iyi yazarsın.",
+      "Okumak yazmaktan daha iyidir.",
+      "Ne kadar çok okursan o kadar iyi yazarsın.",
+      "Ne kadar çok yazarsan o kadar iyi okursun."
+     ],
+     "a": 3,
+     "e": "што + karşılaştırma …, то + karşılaştırma kalıbı 'ne kadar …sa o kadar …' anlamındadır. Diğer seçenekler kalıbı genellemeye çevirir, karşılaştırma yönünü bozar ya da okuma ile yazmayı yer değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Erkek kardeşim benden iki yaş küçük.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Мој брат је две године старији од мене.",
+      "Мој брат је две године млађи од мене.",
+      "Мој брат има две године.",
+      "Мој брат је пет година млађи од мене.",
+      "Ја сам две године млађи од брата."
+     ],
+     "a": 1,
+     "e": "'Küçük (yaşça)' млађи, 'den' од мене ile verilir; две године 'iki yıl'. старији 'büyük', има две године 'iki yaşında'; diğerleri farkı ya da karşılaştırmanın yönünü değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Влада је најавила нове мере за смањење незапослености.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hükümet işsizliği artıran önlemleri kaldırdı.",
+      "Hükümet işsizliği azaltmak için yeni önlemler alacak.",
+      "Hükümet işsizliği azaltmak için yeni önlemler açıkladı.",
+      "Devlet yeni bir anayasa açıkladı.",
+      "Hükümet işsizliğin azaldığını açıkladı."
+     ],
+     "a": 2,
+     "e": "влада 'hükümet', најавила 'açıkladı, duyurdu' (geçmiş), мере 'önlemler', за смањење незапослености 'işsizliğin azaltılması için'. Diğer seçenekler eylemi, zamanı, öznesini ya da içeriği değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Doktor bana daha az kahve içmemi tavsiye etti.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Лекар ми је саветовао да пијем више кафе.",
+      "Лекар ми је забранио да пијем кафу.",
+      "Ја сам лекару саветовао да пије мање кафе.",
+      "Лекар ће ми саветовати да пијем мање кафе.",
+      "Лекар ми је саветовао да пијем мање кафе."
+     ],
+     "a": 4,
+     "e": "саветовати некоме да… 'birine …mesini tavsiye etmek'; мање кафе 'daha az kahve' (мање + genitif). више 'daha çok', забранио 'yasakladı'; diğerleri kişileri ya da zamanı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Данас је веома лепо време, хајде да идемо у парк.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bugün hava çok güzel, haydi parka gidelim.",
+      "Bugün hava çok kötü, evde kalalım.",
+      "Dün hava çok güzeldi, parka gittik.",
+      "Bugün hava çok güzel, ama parka gidemeyiz.",
+      "Yarın hava güzel olursa parka gideriz."
+     ],
+     "a": 0,
+     "e": "време burada 'hava' anlamındadır; хајде да идемо 'haydi gidelim' (хајде Türkçe 'haydi'den gelir). Diğer seçenekler havayı, zamanı ya da öneriyi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu proje tamamlanırsa şehirde trafik önemli ölçüde azalacak.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Ако се овај пројекат заврши, саобраћај у граду ће се знатно повећати.",
+      "Пошто је овај пројекат завршен, саобраћај у граду се знатно смањио.",
+      "Ако се овај пројекат не заврши, саобраћај у граду ће се знатно смањити.",
+      "Ако се овај пројекат заврши, саобраћај у граду ће се мало смањити.",
+      "Ако се овај пројекат заврши, саобраћај у граду ће се знатно смањити."
+     ],
+     "a": 4,
+     "e": "ако 'eğer', заврши се 'tamamlanır', саобраћај 'trafik', знатно 'önemli ölçüde', смањити се 'azalmak'. повећати се 'artmak', пошто … завршен 'tamamlandığı için' (gerçekleşmiş), не заврши olumsuz şart, мало 'biraz' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Истраживање је показало да деца која више спавају постижу боље резултате у школи.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Araştırma, okulda başarılı çocukların daha az uyuduğunu gösterdi.",
+      "Araştırma, daha çok uyuyan çocukların okulda daha kötü sonuçlar aldığını gösterdi.",
+      "Araştırmaya göre çocukların daha çok uyuması gerekir.",
+      "Araştırma, daha çok uyuyan çocukların okulda daha iyi sonuç alıp almadığını inceleyecek.",
+      "Araştırma, daha çok uyuyan çocukların okulda daha iyi sonuçlar elde ettiğini gösterdi."
+     ],
+     "a": 4,
+     "e": "показало је 'gösterdi', деца која више спавају 'daha çok uyuyan çocuklar', постижу боље резултате 'daha iyi sonuçlar elde ediyorlar'. Diğer seçenekler ilişkinin yönünü, sonucu (daha kötü), tespiti (gerekir) ya da zamanı (inceleyecek) değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Toplantı saat üçte başlayacak.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Састанак ће почети у три сата.",
+      "Састанак је почео у три сата.",
+      "Састанак ће почети у пет сати.",
+      "Састанак ће трајати три сата.",
+      "Састанак неће почети у три сата."
+     ],
+     "a": 0,
+     "e": "Gelecek zaman ће + mastar; saat у + sayı + сат/сати ile verilir (2–4 сата, 5+ сати). почео је geçmiş, трајати 'sürmek' süre bildirir, неће olumsuzdur.",
+     "l": 1
+    },
+    {
+     "q": "\"Без обзира на временске услове, утакмица ће се одиграти.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hava koşulları nedeniyle maç ertelendi.",
+      "Hava koşulları kötü olursa maç oynanmayacak.",
+      "Hava koşulları iyi olduğu için maç oynandı.",
+      "Maç, hava koşullarına göre planlanacak.",
+      "Hava koşulları ne olursa olsun maç oynanacak."
+     ],
+     "a": 4,
+     "e": "без обзира на 'ne olursa olsun, -e bakmaksızın' anlamında bir kalıptır; утакмица 'maç', одиграће се 'oynanacak'. Diğer seçenekler kalıbın anlamını tersine çevirir ya da zamanı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Annem beni her gün arıyor.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Мајка ме је звала јуче.",
+      "Ја зовем мајку сваког дана.",
+      "Мајка ме зове сваког дана.",
+      "Мајка ме зове сваке недеље.",
+      "Мајка ме никад не зове."
+     ],
+     "a": 2,
+     "e": "звати некога 'birini aramak' akuzatif ister: ме зове 'beni arıyor'; сваког дана 'her gün'. Diğer seçenekler zamanı, kişileri, sıklığı ya da olumluluğu değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Требало би да више пазимо на своје здравље.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sağlığımıza dikkat ettiğimiz için hastalanmadık.",
+      "Sağlığımıza daha az dikkat etmeliyiz.",
+      "Sağlığına daha çok dikkat etmelisin.",
+      "Sağlığımıza daha çok dikkat etmeliyiz.",
+      "Sağlığımız her şeyden önemlidir."
+     ],
+     "a": 3,
+     "e": "требало би да 'yapmalı(yız), gerekir' tavsiye bildirir; пазити на 'dikkat etmek', више 'daha çok', пазимо 1. çoğul kişi. Diğer seçenekler kipi, miktarı, kişiyi ya da anlamı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Türkiye ile Sırbistan arasındaki ticaret son yıllarda artmıştır.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Трговина између Турске и Србије је опала последњих година.",
+      "Трговина између Турске и Србије ће порасти следећих година.",
+      "Трговина између Турске и Грчке је порасла последњих година.",
+      "Туризам у Турској и Србији је порастао последњих година.",
+      "Трговина између Турске и Србије је порасла последњих година."
+     ],
+     "a": 4,
+     "e": "трговина 'ticaret', између + genitif 'arasında', порасла је 'arttı', последњих година 'son yıllarda'. опала 'azaldı'; diğerleri zamanı, ülkeyi ya da konuyu (туризам 'turizm') değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Извините, да ли је ово место слободно?\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Affedersiniz, burası neresi?",
+      "Affedersiniz, bu yer boş mu?",
+      "Affedersiniz, bu yer dolu.",
+      "Affedersiniz, bu yer ücretsiz mi?",
+      "Affedersiniz, burada sigara içilir mi?"
+     ],
+     "a": 1,
+     "e": "слободно место 'boş yer' demektir. слободан 'serbest, boş' anlamındadır; 'ücretsiz' бесплатан'dır, bu yüzden bu seçenek tuzaktır. Diğer seçenekler farklı sorulardır.",
+     "l": 1
+    },
+    {
+     "q": "\"Sınavı geçmek için çok çalışmalısın.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Мораш много да учиш иако ћеш положити испит.",
+      "Мораш много да учиш да би положио испит.",
+      "Нисам морао много да учим да бих положио испит.",
+      "Мораш мало да учиш да би положио испит.",
+      "Положио си испит јер си много учио."
+     ],
+     "a": 1,
+     "e": "морати 'zorunda olmak', да би + ortaç amaç bildirir ('…mek için'), положити испит 'sınavı geçmek'. Diğer seçenekler ilişkiyi (иако), kişiyi ve olumluluğu, miktarı (мало 'az') ya da kipi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Да није било твоје помоћи, не бих успео.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Senin yardımın olmadan da başardım.",
+      "Senin yardımın olursa başaracağım.",
+      "Senin yardımın olmasaydı başaramazdım.",
+      "Senin yardımın olmadığı için başaramadım.",
+      "Benim yardımım olmasaydı başaramazdın."
+     ],
+     "a": 2,
+     "e": "да није било 'olmasaydı' gerçekleşmemiş şart, не бих успео 'başaramazdım'. Diğer seçenekler gerçek bir olayı, gelecek şartı ya da kişileri değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu elbise bana çok büyük.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Ова хаљина ми је превелика.",
+      "Ова хаљина ми је премала.",
+      "Ова хаљина ми се свиђа.",
+      "Ова кошуља ми је превелика.",
+      "Ова хаљина јој је превелика."
+     ],
+     "a": 0,
+     "e": "пре- ön eki sıfata 'aşırı, fazla' anlamı katar: превелика 'fazla büyük'. ми 'bana' datiftir. премала 'çok küçük', свиђа ми се 'hoşuma gidiyor', кошуља 'gömlek', јој 'ona (kadına)' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Возови за Нови Сад полазе сваког сата.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Novi Sad'a otobüsler her saat başı kalkıyor.",
+      "Novi Sad'dan trenler her saat başı geliyor.",
+      "Novi Sad'a trenler günde bir kez kalkıyor.",
+      "Novi Sad'a trenler her saat başı kalkıyor.",
+      "Novi Sad'a giden tren bir saat sürüyor."
+     ],
+     "a": 3,
+     "e": "возови 'trenler', за Нови Сад 'Novi Sad'a (giden)', полазе 'kalkıyor', сваког сата 'her saat'. Diğer seçenekler aracı, yönü, sıklığı ya da anlamı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bana söylediklerini kimseye anlatmayacağım.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Свима ћу рећи оно што си ми рекао.",
+      "Никоме нисам рекао оно што си ми рекао.",
+      "Никоме нећеш рећи оно што сам ти рекао.",
+      "Никоме нећу рећи оно што ћеш ми рећи.",
+      "Никоме нећу рећи оно што си ми рекао."
+     ],
+     "a": 4,
+     "e": "Sırpçada olumsuz zamirler (никоме 'kimseye') fiilde de olumsuzlukla kullanılır: никоме нећу рећи. оно што си ми рекао 'bana söylediğin şey'. Diğer seçenekler olumluluğu, zamanı ya da kişileri değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Чим стигнем у хотел, јавићу ти се.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Otele vardığımda sana haber verdim.",
+      "Otele varır varmaz sana haber vereceğim.",
+      "Otele varmadan önce sana haber vereceğim.",
+      "Otele varınca bana haber ver.",
+      "Otele vardığını bana bildir."
+     ],
+     "a": 1,
+     "e": "чим '-ır -maz, …er …mez', стигнем 'varayım/varınca', јавити се 'haber vermek, ulaşmak', јавићу ти се 'sana haber vereceğim'. Diğer seçenekler zamanı, sırayı (önce) ya da kişileri değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Петар није дошао на посао јер је био болестан.\" cümlesine anlamca en yakın Sırpça cümle hangisidir?",
+     "o": [
+      "Петар је био болестан, али је дошао на посао.",
+      "Иако је био болестан, Петар није дошао на посао.",
+      "Петар се разболео на послу.",
+      "Петар је био болестан, зато није дошао на посао.",
+      "Петар неће доћи на посао ако буде болестан."
+     ],
+     "a": 3,
+     "e": "Asıl cümlede sebep (hastalık) јер ile verilmiştir. Aynı ilişki sebep önce, sonuç sonra gelecek biçimde зато 'bu yüzden' ile de kurulabilir. али ve иако karşıtlık bildirir; diğerleri olayı ya da zamanı değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Овај ресторан није скуп.\" cümlesine anlamca en yakın Sırpça cümle hangisidir?",
+     "o": [
+      "Овај ресторан је веома скуп.",
+      "Овај ресторан није отворен.",
+      "Овај ресторан није добар.",
+      "Овај ресторан је увек пун.",
+      "Овај ресторан је прилично јефтин."
+     ],
+     "a": 4,
+     "e": "није скуп 'pahalı değil' anlamı, zıt anlamlıyla прилично јефтин 'oldukça ucuz' biçiminde ifade edilebilir. Diğer seçenekler zıt anlamlıdır ya da açık olma, kalite, kalabalık gibi farklı özellikleri anlatır.",
+     "l": 2
+    },
+    {
+     "q": "\"Yarın yağmur yağarsa pikniğe gitmeyeceğiz.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Ако сутра буде падала киша, ићи ћемо на излет.",
+      "Пошто је јуче падала киша, нисмо ишли на излет.",
+      "Ако сутра не буде падала киша, нећемо ићи на излет.",
+      "Ако сутра буде падала киша, нећемо ићи на излет.",
+      "Ако сутра буде падала киша, нећу ићи на излет."
+     ],
+     "a": 3,
+     "e": "Gelecekteki şart ако + будем/буде + ortaç ile kurulur: буде падала киша 'yağmur yağarsa'. нећемо ићи 'gitmeyeceğiz'. Diğer seçenekler olumluluğu, zamanı, şartı ya da kişiyi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Деца су се радовала поклонима које су добила за Нову годину.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çocuklar yılbaşında hediye alamadıkları için üzüldüler.",
+      "Çocuklar yılbaşında aldıkları hediyelere sevindiler.",
+      "Çocuklar yılbaşı için ailelerine hediye aldılar.",
+      "Çocuklar doğum günlerinde aldıkları hediyelere sevindiler.",
+      "Çocuklar yılbaşında alacakları hediyeleri merak ediyor."
+     ],
+     "a": 1,
+     "e": "радовати се + datif 'bir şeye sevinmek', поклони 'hediyeler', добити 'almak (kendisine verilmek)', Нова година 'yılbaşı'. Diğer seçenekler duyguyu, eylemin yönünü, zamanı ya da olayı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Kitabını masanın üstünde unuttun.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Заборавио си своју књигу на столу.",
+      "Заборавио сам своју књигу на столу.",
+      "Оставио си своју књигу испод стола.",
+      "Заборавио си своју свеску на столу.",
+      "Нашао си своју књигу на столу."
+     ],
+     "a": 0,
+     "e": "заборавити 'unutmak', на столу 'masanın üstünde' (lokatif), си 2. tekil kişi. Diğer seçenekler kişiyi, yeri (испод 'altında'), nesneyi (свеска 'defter') ya da fiili (нашао 'buldun') değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Што се мене тиче, можемо да кренемо одмах.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bana kalırsa hemen yola çıkabiliriz.",
+      "Benim yüzümden hemen yola çıkamıyoruz.",
+      "Bana dokunmazsan hemen gideriz.",
+      "Benimle ilgili bir sorun yoksa yarın çıkarız.",
+      "Bana sorarsan biraz beklemeliyiz."
+     ],
+     "a": 0,
+     "e": "што се мене тиче 'bana kalırsa, bence' anlamında kalıp ifadedir (тицати се 'ilgilendirmek'); кренути 'yola çıkmak', одмах 'hemen'. 'Dokunmak' anlamını çıkarmak kelime kelime çeviri hatasıdır; diğer seçenekler zamanı ya da öneriyi değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu sorunu çözmenin tek yolu birbirimizle konuşmaktır.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Једини начин да решимо овај проблем јесте да не разговарамо.",
+      "Постоји много начина да решимо овај проблем.",
+      "Овај проблем није могуће решити разговором.",
+      "Једини начин да решимо овај проблем јесте да разговарамо једни са другима.",
+      "Једини начин да избегнемо овај проблем јесте да разговарамо једни са другима."
+     ],
+     "a": 3,
+     "e": "једини начин 'tek yol', да решимо 'çözmemiz(in)', једни са другима 'birbirimizle'. Diğer seçenekler olumsuzluk, 'birçok yol', 'mümkün değil' ya da избећи 'kaçınmak' fiiliyle anlamı değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Колико дуго учиш српски?\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sırpçayı neden öğreniyorsun?",
+      "Ne zamandır Sırpça öğreniyorsun?",
+      "Sırpçayı nerede öğrendin?",
+      "Sırpça öğrenmek ne kadar sürer?",
+      "Günde kaç saat Sırpça çalışıyorsun?"
+     ],
+     "a": 1,
+     "e": "колико дуго 'ne kadar süredir', şimdiki zamanla birlikte devam eden eylemin süresini sorar: 'Ne zamandır öğreniyorsun?' Diğer seçenekler sebebi, yeri, genel süreyi ya da günlük miktarı sorar.",
+     "l": 2
+    },
+    {
+     "q": "\"Öğretmen öğrencilerden ödevlerini cuma gününe kadar teslim etmelerini istedi.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Наставник је тражио од ученика да предају домаће задатке до петка.",
+      "Наставник је тражио од ученика да предају домаће задатке до понедељка.",
+      "Ученици су тражили од наставника да преда домаће задатке до петка.",
+      "Наставник је тражио од ученика да предају домаће задатке после петка.",
+      "Наставник ће тражити од ученика да предају домаће задатке до петка."
+     ],
+     "a": 0,
+     "e": "тражити од некога да… 'birinden …mesini istemek', предати 'teslim etmek', до петка 'cumaya kadar' (до + genitif). Diğer seçenekler günü, kişileri, zamanlamayı (после 'sonra') ya da zamanı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Мало је вероватно да ће цене пасти у скорије време.\" cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Fiyatların yakın zamanda düşmesi kesin.",
+      "Fiyatların yakın zamanda biraz düşmesi bekleniyor.",
+      "Fiyatların yakın zamanda düşmesi pek olası değil.",
+      "Fiyatlar son zamanlarda biraz düştü.",
+      "Fiyatların yakın zamanda yükselmesi pek olası değil."
+     ],
+     "a": 2,
+     "e": "мало је вероватно 'pek olası değil' (kelimesi kelimesine 'az olası'), пасти 'düşmek', у скорије време 'yakında, yakın zamanda'. мало kelimesini 'biraz' diye çevirmek hatadır; diğer seçenekler kesinlik derecesini, zamanı ya da yönü değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "— Можете ли да ми кажете колико је сати?\n— ----\nDiyaloğu en uygun biçimde tamamlayan seçenek hangisidir?",
+     "o": [
+      "Наравно, сада је пола пет.",
+      "Не, нисам био тамо.",
+      "Имам тридесет година.",
+      "Сат кошта две хиљаде динара.",
+      "Састанак је био јуче."
+     ],
+     "a": 0,
+     "e": "Колико је сати? 'Saat kaç?' sorusunun cevabı saat bildirmelidir: пола пет 'dört buçuk' (kelimesi kelimesine 'beşin yarısı'). Diğer seçenekler yeri, yaşı, saatin fiyatını ve geçmiş bir toplantıyı anlatır.",
+     "l": 2
+    },
+    {
+     "q": "\"Burası çok güzel bir şehir.\" cümlesinin Sırpça karşılığı hangisidir?",
+     "o": [
+      "Ово није леп град.",
+      "Ово је веома велики град.",
+      "Ово је веома леп град.",
+      "Ово је био веома леп град.",
+      "Ово је најлепши град."
+     ],
+     "a": 2,
+     "e": "веома леп 'çok güzel', град 'şehir'; şimdiki zamanda је kullanılır. Diğer seçenekler olumsuzluk, anlam (велики 'büyük'), zaman (је био 'idi') ya da derece (најлепши 'en güzel') bakımından farklıdır.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}

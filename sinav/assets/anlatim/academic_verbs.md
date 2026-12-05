@@ -23,6 +23,8 @@ Bu anlatımda fiilleri ezberlenecek bir liste olarak değil, **anlam grupları**
 Birçok akademik fiil birden fazla anlam taşır. *Sustain* hem "sürdürmek" (sustain growth) hem de "(zarar, yara) görmek" (sustain injuries) anlamına gelir. *Address* "hitap etmek" değil, akademik metinde çoğunlukla "(bir sorunu) ele almak, çözmeye çalışmak" demektir. *Conduct* "yönetmek" yanında "(araştırma) yürütmek" ve "(elektrik, ısı) iletmek" anlamlarını taşır. Kelime kartlarınıza en az iki anlam ve her anlam için bir eşdizim yazın.
 :::
 
+**Sınav ipucu:** Kelime sorusunda şıklar genellikle aynı türdendir (beş fiil); karar, boşluğun **nesnesine** ve cümledeki **yön ipucuna** (olumlu-olumsuz, artış-azalış) bakılarak verilir. Önce boşluktan sonraki nesnenin olumlu mu olumsuz mu bir şey olduğunu belirleyin.
+
 ## 2. Artırma, Geliştirme ve Destekleme Fiilleri
 
 Bu gruptaki fiiller olumlu bir değişimi, bir şeyin daha güçlü, daha büyük ya da daha iyi hâle gelmesini anlatır. Sınavda genellikle "yeni bir yöntem, teknoloji ya da politika" içeren cümlelerde karşınıza çıkarlar.
@@ -50,6 +52,29 @@ Bu gruptaki fiiller olumlu bir değişimi, bir şeyin daha güçlü, daha büyü
 - **boost:** Gayriresmî tonu biraz daha belirgindir; ekonomi, moral ve satış bağlamında sık geçer (*boost the economy, boost morale*).
 - **foster / promote / facilitate:** *Foster* bir duygu, ilişki ya da yetenek gibi zaman içinde gelişen şeyleri "besleyip büyütmek"tir. *Promote* bir şeyi "desteklemek, yaygınlaşmasını sağlamak"tır. *Facilitate* ise bir süreci "kolaylaştırmak", önündeki engelleri azaltmaktır.
 - **intensify / amplify:** *Intensify* bir sürecin, çatışmanın, talebin şiddetini artırır; *amplify* ise sesi, etkiyi ya da mesajı büyütür.
+
+:::ornek Örnek 1 — Eş anlamlı fiil bulma
+"The government introduced tax incentives to **foster** innovation among small and medium-sized enterprises."
+
+Cümlede kalın yazılan fiile anlamca en yakın seçenek hangisidir?
+
+A) restrict
+B) evaluate
+C) postpone
+D) encourage
+E) replace
+---
+*Foster* "geliştirmek, teşvik etmek, beslemek" anlamındadır ve olumlu bir gelişmeyi destekleme bildirir. Cümlede hükûmetin vergi teşvikleri getirmesi, küçük ve orta ölçekli işletmelerde yeniliği **teşvik etmek** amacını taşır; en yakın karşılık *encourage*'dır. (Hükûmet, KOBİ'ler arasında yeniliği teşvik etmek için vergi teşvikleri getirdi.)
+
+- A) *Restrict* (kısıtlamak) zıt yöndedir.
+- B) *Evaluate* (değerlendirmek) araştırma fiilidir; destekleme anlamı taşımaz.
+- C) *Postpone* (ertelemek) teşvikle ilgisizdir.
+- E) *Replace* (yerine koymak) değiştirme bildirir.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** *Enhance, boost, foster, promote, facilitate, reinforce* aynı ailedendir ama nesneleri farklılaşır: *facilitate* bir süreci kolaylaştırır, *foster* bir ilişkiyi ya da beceriyi besler, *boost* sayısal bir değeri hızla artırır. Eş anlam sorularında bu ince farklar yerine **genel yön** (artırma/destekleme) çoğu zaman yeterlidir.
 
 ## 3. Azaltma, Zayıflatma ve Engelleme Fiilleri
 
@@ -103,6 +128,29 @@ Bazı fiiller nesne almaz; özne kendiliğinden azalır ya da kötüleşir. Sın
 İki fiil de "azaltma" fikri taşıdığı için karıştırılır. Ölçüt **nesnedir**: *mitigate / alleviate* nesnesi kötü bir şeydir (*damage, pain, effects, risk*); *undermine / impair* nesnesi iyi bir şeydir (*confidence, trust, efforts, quality*). "Budget cuts may ---- the quality of education" cümlesinde nesne olumlu (quality) olduğundan doğru cevap *undermine*, "mitigate the quality" ise anlamsızdır. Aynı mantık *replenish* (stoğu yeniden doldurmak) ile *deplete* (stoğu tüketmek) arasında da geçerlidir.
 :::
 
+:::ornek Örnek 2 — Zıt anlamlı fiil bulma
+"The prolonged drought has **exacerbated** the food shortage in the region."
+
+Cümlede kalın yazılan fiilin anlamca **zıttı** hangisidir?
+
+A) worsened
+B) triggered
+C) revealed
+D) prolonged
+E) alleviated
+---
+*Exacerbate* "(kötü bir durumu) daha da kötüleştirmek, şiddetlendirmek" demektir. (Uzun süren kuraklık bölgedeki gıda kıtlığını daha da kötüleştirdi.) Zıt anlamı, olumsuz bir durumu **hafifletmek** anlamına gelen *alleviate*'tir.
+
+- A) *Worsen* (kötüleştirmek) eş anlamlıdır, zıt değildir.
+- B) *Trigger* (tetiklemek) bir şeyi başlatmayı anlatır; yine olumsuz yöndedir.
+- C) *Reveal* (ortaya çıkarmak) gösterme fiilidir; karşıt anlam ilişkisi yoktur.
+- D) *Prolong* (uzatmak) olumsuz durumu sürdürmeyi anlatır; zıt değildir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Azaltma fiillerinde nesnenin niteliği belirleyicidir: Olumsuz bir şeyi azaltmak *alleviate, mitigate, ease, relieve*; olumlu bir şeyi zayıflatmak *undermine, erode, weaken*. Zıt anlam sorularında "kötüleştirmek" (*exacerbate, aggravate*) ile "hafifletmek" (*alleviate, mitigate*) çiftini birlikte ezberleyin.
+
 ## 4. Araştırma, İnceleme ve Değerlendirme Fiilleri
 
 Bilimsel metinlerin bel kemiği bu fiillerdir. Hepsi "incelemek" gibi görünse de amaçları farklıdır: bir şeyin değerini mi ölçüyorsunuz, nedenini mi arıyorsunuz, doğruluğunu mu sınıyorsunuz?
@@ -132,6 +180,8 @@ Bilimsel metinlerin bel kemiği bu fiillerdir. Hepsi "incelemek" gibi görünse 
 - **verify / confirm:** *Verify* doğruluğu kontrol etme sürecini, *confirm* ise önceden var olan bir bilginin doğru olduğunu teyit etmeyi vurgular.
 - **conduct / carry out / perform:** Üçü de "deney, araştırma yürütmek" anlamında kullanılabilir; *conduct research* en akademik eşdizimdir.
 
+**Sınav ipucu:** *Examine, investigate, explore, assess, evaluate* fiilleri yakın anlamlıdır; sınavda farkı çoğunlukla nesne belirler: *assess / evaluate* bir değeri, etkiyi ya da riski ölçer; *investigate* bir olayın nedenini araştırır; *explore* bir olasılığı ya da konuyu keşfeder.
+
 ## 5. Gösterme, İleri Sürme ve Tahmin Etme Fiilleri
 
 Bir çalışmanın sonucunu raporlarken kullanılan bu fiiller, **ne kadar emin olunduğunu** da gösterir. Okuma sorularında yazarın tutumunu anlamak için bu derecelendirme hayati önemdedir.
@@ -158,6 +208,29 @@ Bir çalışmanın sonucunu raporlarken kullanılan bu fiiller, **ne kadar emin 
 
 Kesinlik derecesine göre bir sıralama yapmak, okuma ve kelime sorularında işinizi kolaylaştırır: **prove / demonstrate** (kesin) → **show / reveal / indicate** (güçlü) → **suggest / imply** (dolaylı, ihtiyatlı) → **claim / contend** (tartışmaya açık iddia).
 
+:::ornek Örnek 3 — İngilizce → Türkçe (kesinlik derecesi)
+"Preliminary findings suggest that the new drug may slow the progression of the disease, but further trials are needed."
+
+Bu cümlenin en doğru Türkçe karşılığı hangisidir?
+
+A) Ön bulgular yeni ilacın hastalığın ilerleyişini durdurduğunu kanıtlamış olsa da daha fazla deneye ihtiyaç vardır.
+B) Ön bulgulara göre yeni ilaç hastalığın ilerleyişini kesinlikle yavaşlatmaktadır ve başka deneye gerek yoktur.
+C) Yeni ilacın hastalığın ilerleyişini yavaşlatması için daha fazla deney yapılması önerilmektedir.
+D) Ön bulgular yeni ilacın hastalığın ilerleyişini yavaşlatabileceğini düşündürmektedir, ancak daha fazla deneye ihtiyaç vardır.
+E) Ön bulgular yeni ilacın hastalığın ilerleyişini yavaşlatmadığını gösterdiği için başka deneyler planlanmaktadır.
+---
+*Suggest* bulguların bir sonucu **kesin olarak değil, temkinli biçimde** desteklediğini anlatır ("düşündürmek, akla getirmek"); *may* de belirsizliği güçlendirir ("-ebileceğini"). D seçeneği bu temkinli dili, "slow" (yavaşlatmak) fiilini ve "but further trials are needed" (ancak daha fazla deneye ihtiyaç vardır) bölümünü eksiksiz korur.
+
+- A) "Kanıtlamış" (prove) kesinlik derecesini yükseltir; "durdurmak" da "slow" fiilinin karşılığı değildir.
+- B) "Kesinlikle" ve "başka deneye gerek yoktur" kaynak cümleyle çelişir.
+- C) *Suggest* burada "önermek" değil "düşündürmek" anlamındadır; cümlenin yapısı tamamen değişmiştir.
+- E) Olumsuz bir sonuç bildirir; anlam terstir.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Raporlama fiillerinin **kesinlik basamağını** bilin: *prove / demonstrate* > *show / reveal / indicate* > *suggest / imply* > *claim / argue*. Çeviri ve okuma sorularında bu basamağı bir adım yukarı ya da aşağı kaydıran seçenek yanlıştır.
+
 ## 6. Neden-Sonuç Bildiren Fiiller
 
 Bu fiiller hem kelime hem de cümle tamamlama sorularında çok sık sorulur; çünkü yön (neden → sonuç mu, sonuç ← neden mi) karıştırılmaya çok açıktır.
@@ -183,6 +256,8 @@ Bu fiiller hem kelime hem de cümle tamamlama sorularında çok sık sorulur; ç
 *Result in* sonucu, *result from* nedeni gösterir. "The accident resulted **in** two deaths" (Kaza iki ölümle sonuçlandı) ile "Two deaths resulted **from** the accident" (İki ölüm kazadan kaynaklandı) aynı olayı ters yönden anlatır. Sınavda iki şık birlikte verildiğinde boşluktan sonraki ismin "neden" mi "sonuç" mu olduğuna bakın. *Lead to, give rise to, bring about* "result in" ile; *stem from, arise from, derive from* "result from" ile aynı yöndedir.
 :::
 
+**Sınav ipucu:** Neden-sonuç fiillerinde yönü kontrol edin: *cause, lead to, result in, give rise to, bring about, trigger* nedenden sonuca; *stem from, result from, arise from, derive from* sonuçtan nedene gider. Boşluktan önceki öznenin neden mi sonuç mu olduğuna bakın.
+
 ## 7. Oluşma, İçerme ve Kapsama Fiilleri
 
 Bu grup, özellikle *comprise* yüzünden en çok hata yapılan gruptur.
@@ -203,6 +278,8 @@ Bu grup, özellikle *comprise* yüzünden en çok hata yapılan gruptur.
 | exclude | dışarıda bırakmak | The study excluded patients over 80. (Çalışma 80 yaş üstü hastaları dışarıda bıraktı.) |
 
 **Yön kuralı:** *Comprise, consist of, be composed of, be made up of* → özne **bütündür**. *Constitute, make up (etken), form* → özne **parçalardır**. *Consist of* edilgen yapılmaz (*is consisted of* yanlıştır). *Comprise*'ın edilgen kullanımı (*is comprised of*) günümüzde yaygınlaşmış olsa da birçok kaynakta hâlâ tartışmalı kabul edilir; sınavda en güvenli seçim *comprises* (edatsız) ya da *consists of* biçimidir.
+
+**Sınav ipucu:** *Comprise* (oluşmak / oluşturmak), *consist of* (-den oluşmak), *constitute* (oluşturmak) üçlüsünde edat ve yön farkı sorulur: *consist* her zaman *of* alır; *constitute* parçadan bütüne, *consist of* bütünden parçaya gider.
 
 ## 8. Kaynak, Koruma ve Sürdürme Fiilleri
 
@@ -226,6 +303,8 @@ Bu grup, özellikle *comprise* yüzünden en çok hata yapılan gruptur.
 | absorb | emmek, soğurmak | Forests absorb large amounts of carbon dioxide. (Ormanlar büyük miktarda karbondioksit soğurur.) |
 
 **preserve / conserve:** *Preserve* bir şeyi olduğu gibi, bozulmadan korumaktır (*preserve a building, preserve food*). *Conserve* bir kaynağı israf etmeden, tükenmesin diye korumaktır (*conserve energy, conserve water*).
+
+**Sınav ipucu:** Kaynak fiillerini olumlu-olumsuz çiftler hâlinde çalışın: *deplete – replenish, exploit – conserve, degrade – restore*. Cümlede "so, therefore, as a result" ile gelen sonuç bölümü, boşluğun hangi yönde olduğunu gösterir.
 
 ## 9. Değiştirme, Uyum ve Kurumsal Düzenleme Fiilleri
 
@@ -251,6 +330,8 @@ Bu grup, özellikle *comprise* yüzünden en çok hata yapılan gruptur.
 | prevail | hâkim olmak, galip gelmek | Optimism prevailed among investors. (Yatırımcılar arasında iyimserlik hâkimdi.) |
 | emerge | ortaya çıkmak, belirmek | New problems emerged during the trial. (Deneme sırasında yeni sorunlar ortaya çıktı.) |
 
+**Sınav ipucu:** Kurumsal ve yasal bağlamlarda *require, oblige, prohibit, ban, permit, enforce, comply with* fiilleri öne çıkar; *comply* ve *refrain* gibi fiillerin edatlarını (*comply with, refrain from*) kalıp olarak öğrenin.
+
 ## 10. Sık Karıştırılan Fiil Çiftleri ve Üçlüleri
 
 Sınav hazırlayıcılar, şıkları seçerken yazılışı ya da sesi benzeyen kelimeleri bilinçli olarak yan yana koyar (*introduce / reduce / deduce / produce* gibi). Aşağıdaki tablo bu tuzakların en yaygınlarını toplar.
@@ -274,6 +355,8 @@ Sınav hazırlayıcılar, şıkları seçerken yazılışı ya da sesi benzeyen 
 Bazı şıklar anlamca uyar ama **kalıp** uymaz. "The rules ---- companies **to disclose** their emissions" cümlesinde *prevent* de anlam olarak düşünülebilir; ancak *prevent* "sb **from** doing" kalıbıyla kullanılır, "sb to do" kalıbını *require, force, oblige, encourage, enable, allow* alır. Benzer biçimde *deprive* "sb **of** sth", *attribute* "sth **to** sth", *compete* "**with** sb", *refrain* "**from** doing" kalıplarıyla gelir. Boşluktan sonraki edat ya da fiil biçimi, çoğu zaman tek başına doğru cevabı gösterir.
 :::
 
+**Sınav ipucu:** Sık karıştırılan çiftlerde (*affect / effect, adapt / adopt, ensure / insure, raise / rise*) önce **fiilin geçişli mi** olduğunu, sonra yazım farkını kontrol edin; sınav yapıcı bu çiftleri aynı soruda yan yana koyar.
+
 ## 11. Önek ve Soneklerle Anlam Tahmini
 
 Bilmediğiniz bir fiille karşılaştığınızda kökü ve eki çözümlemek, en az iki şıkkı elemenizi sağlar.
@@ -295,9 +378,11 @@ Bilmediğiniz bir fiille karşılaştığınızda kökü ve eki çözümlemek, e
 
 Ayrıca fiillerin **sözcük ailesini** birlikte öğrenmek, hem kelime hem dil bilgisi sorularında işe yarar: *allocate → allocation*; *assess → assessment*; *sustain → sustainable, sustainability*; *deplete → depletion*; *mitigate → mitigation*; *comply → compliance*; *persist → persistent, persistence*; *emit → emission*.
 
+**Sınav ipucu:** Bilmediğiniz bir fiilde önek ve sonekten yararlanın: *re-* (yeniden), *de-* (azaltma / kaldırma), *-ify / -ize* (hâle getirme). Bu tahmin yöntemi kesin bilgi vermez, ancak şıkları yön bakımından eleyerek doğru cevaba yaklaştırır.
+
 ## 12. Çözümlü Örnekler
 
-:::ornek Örnek 1 — Nesneye göre seçim
+:::ornek Örnek 4 — Nesneye göre seçim
 Several international organisations have launched programmes to ---- the suffering of refugees who were forced to leave their homes because of the war.
 
 A) undermine
@@ -309,7 +394,7 @@ E) contradict
 Boşluktan sonraki nesne *the suffering* (acı, ıstırap) olumsuz bir kavramdır ve uluslararası kuruluşların program başlatma amacı bu acıyı **hafifletmektir**. *Alleviate* (hafifletmek) bu yüzden uygundur. *Undermine* olumlu bir şeyi zayıflatır; "acıyı baltalamak" anlamsızdır. *Comprise* (içermek), *deplete* (kaynağı tüketmek) ve *contradict* (çelişmek) bağlamla ilgisizdir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 2 — Kalıp ipucu
+:::ornek Örnek 5 — Kalıp ipucu
 Researchers ---- the sharp decline in bee populations to the widespread use of certain pesticides.
 
 A) attribute
@@ -321,7 +406,7 @@ E) contribute
 Cümlede "X'i Y'ye bağlamak" yapısı vardır: *attribute the decline **to** the use of pesticides*. *Prevent* "from" ister ve anlam uymaz. *Derive* nesneyle kullanıldığında "from" alır (*derive pleasure from*). *Result* geçişsizdir ve nesne almaz. *Contribute to* "katkıda bulunmak"tır ama yapısı "researchers contribute the decline to..." biçimini kaldırmaz. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 3 — Yön ayrımı
+:::ornek Örnek 6 — Yön ayrımı
 Women ---- nearly half of the country's workforce, yet they hold only a small share of senior positions.
 
 A) consist of
@@ -333,7 +418,7 @@ E) include
 Özne *women* bir **parçadır**; bütün ise *workforce*'tur. Parçanın bütünü oluşturduğunu anlatan fiil *constitute*'tur (aynı anlamda *make up* da kullanılabilir). *Consist of* ve *comprise* bütünü özne olarak ister ("The workforce comprises..."). *Contain* ve *include* "kapsamak" anlamındadır ve "kadınlar iş gücünü kapsar" anlamsız olur. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 4 — Bağlamsal tutarlılık
+:::ornek Örnek 7 — Bağlamsal tutarlılık
 Although early studies seemed promising, later research with larger samples failed to ---- the original findings, leading many scientists to doubt the theory.
 
 A) replicate
@@ -345,7 +430,7 @@ E) postpone
 *Although* ile kurulan karşıtlık önemlidir: ilk çalışmalar umut verici, sonraki araştırmalar ise **başarısız**. Bilimsel bulgunun "tekrarlanamaması" bir teoriye kuşkuyla bakılmasının tipik nedenidir; *replicate* (bir deneyi/bulguyu tekrarlamak, yeniden elde etmek) tam olarak budur. *Undermine* "zayıflatmak" anlamına gelse de "failed to undermine" bulguların zayıflatılamadığı, yani güçlü kaldığı anlamına gelir ve "doubt the theory" ile çelişir. *Abolish* yasa ve uygulamalar için, *emit* gaz için kullanılır; *postpone* (ertelemek) anlamsızdır. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 5 — Benzer biçimli şıklar
+:::ornek Örnek 8 — Benzer biçimli şıklar
 In order to ---- to the harsh desert climate, camels have developed the ability to go without water for long periods.
 
 A) adopt
@@ -357,7 +442,7 @@ E) adjourn
 *To ---- to the harsh climate* yapısında "-e uyum sağlamak" anlamı gerekir: *adapt to*. *Adopt* "benimsemek" ya da "evlat edinmek"tir ve "to" almaz. *Adept* bir sıfattır (usta, becerikli), fiil yerine kullanılamaz. *Admit* (kabul etmek, itiraf etmek) ve *adjourn* (toplantıya ara vermek, ertelemek) bağlama uymaz. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Neden-sonuç yönü
+:::ornek Örnek 9 — Neden-sonuç yönü
 Many of the health problems seen in elderly patients ---- poor nutrition rather than ageing itself.
 
 A) result in
@@ -369,7 +454,7 @@ E) lead to
 Cümlenin öznesi sağlık sorunlarıdır; yani **sonuçtur**. Boşluktan sonra gelen *poor nutrition* ise **nedendir**. Sonuçtan nedene giden yön "kaynaklanmak" fiilini gerektirir: *stem from*. Diğer dört şık (*result in, give rise to, bring about, lead to*) nedenden sonuca gider ve cümleyi "sağlık sorunları kötü beslenmeye yol açar" gibi ters bir anlama sokar. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Yasal bağlam
+:::ornek Örnek 10 — Yasal bağlam
 The new regulation ---- all restaurants to display the calorie content of each dish on their menus.
 
 A) prohibits
@@ -381,7 +466,7 @@ E) consists
 "sb **to** do" kalıbını alan ve anlam olarak "zorunlu kılmak" bildiren fiil *requires*'dır. *Prohibit* "yasaklamak"tır ve "from doing" kalıbıyla kullanılır; anlam da tersine döner. *Refrain from* "kaçınmak"tır, nesne almaz. *Deter* (caydırmak) "from" ister. *Consist of* "oluşmak"tır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Kaynak tüketimi
+:::ornek Örnek 11 — Kaynak tüketimi
 Decades of intensive farming have seriously ---- the nutrients in the soil, so farmers now rely heavily on chemical fertilisers.
 
 A) replenished
@@ -392,6 +477,8 @@ E) restored
 ---
 Cümlenin ikinci yarısı ipucudur: çiftçiler artık kimyasal gübreye **bağımlıdır**; demek ki topraktaki besinler azalmıştır. Bir kaynağın tükenmesini anlatan fiil *deplete*'tir. *Replenish* (yeniden doldurmak), *enhance* (artırmak), *preserve* (korumak) ve *restore* (eski hâline getirmek) ters yönlü, olumlu anlamlardır ve gübre ihtiyacını açıklamaz. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Örnekleri çözerken her soruda cevabı belirleyen **ipucu kelimeyi** (nesne, edat, bağlaç) işaretleyin; kelime sorularında başarı, bu ipuçlarını hızla görmekten gelir.
 
 ## 13. Özet Tablo
 
@@ -416,6 +503,8 @@ Cümlenin ikinci yarısı ipucudur: çiftçiler artık kimyasal gübreye **bağ�
 - *Adapt to* = uyum sağlamak, *adopt* = benimsemek; *affect* = etkilemek, *effect* = etki (isim).
 :::
 
+**Sınav ipucu:** Tabloyu anlam gruplarına göre tekrar edin ve her fiil için bir eşdizim (fiil + tipik nesne) ezberleyin: *alleviate poverty, undermine trust, conduct research, attribute X to Y*.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Soru tipleri
@@ -439,6 +528,8 @@ Cümlenin ikinci yarısı ipucudur: çiftçiler artık kimyasal gübreye **bağ�
 - Kelimeyi değil **eşdizimi** ezberleyin: *allocate funds, conduct research, pose a threat, establish a link, alleviate poverty, comply with regulations*.
 - İngilizce bilimsel haber sitelerinde okurken bu fiillerin altını çizin; her hafta en az 20 yeni örnek cümle toplayın.
 - Uygulamadaki soru bankasında yanlış yaptığınız fiilleri "karıştırılanlar" listenize ekleyin ve haftalık tekrar yapın.
+
+**Sınav ipucu:** Kelime sorularında emin değilseniz önce yön (olumlu/olumsuz) ve yapı (edat, geçişlilik) bakımından eleyin; kalan iki şık arasında karar vermek tahmin oranınızı belirgin biçimde artırır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin YDS, e-YDS ve YÖKDİL sınavlarındaki kelime bilgisi soru biçimi ile akademik İngilizce öğretiminde yaygın olarak kullanılan akademik kelime listeleri ve genel kabul görmüş İngilizce öğrenci sözlüklerindeki (Oxford, Cambridge, Longman) tanım ve kullanım bilgileri esas alınarak özgün olarak hazırlanmıştır. Örnek cümleler ve sorular yazara aittir. "Comprise" gibi bazı kullanımlar konusunda dil otoriteleri arasında görüş farkı bulunmaktadır; anlatımda sınav açısından en güvenli kullanım esas alınmıştır.

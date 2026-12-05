@@ -24,6 +24,8 @@ Divan edebiyatının beslendiği başlıca kaynaklar şunlardır:
 
 Anadolu'da divan şiirinin bilinen ilk temsilcisi **Hoca Dehhani**'dir (XIII. yüzyıl). Aynı yüzyılda **Mevlana**'nın Farsça yazdığı Mesnevi ve oğlu **Sultan Veled**'in Türkçe beyitleri de bu dönemin edebî ortamını gösterir. Divan şiiri XIV–XV. yüzyıllarda oluşum sürecini tamamlamış, **XVI. yüzyılda** Fuzuli ve Bâki ile **klasik çağını** yaşamış, XVII–XVIII. yüzyıllarda yeni üsluplar ve akımlarla çeşitlenmiş, XIX. yüzyılda ise etkisini yitirerek yerini Batı etkili edebiyata bırakmıştır.
 
+**Sınav ipucu:** Divan edebiyatının kaynakları sorulduğunda İslam dini, Arap ve Fars edebiyatları, tasavvuf ve Kur'an–hadis kültürü birlikte düşünülür. "Halk kültürü ve sözlü gelenek" ifadesi divan edebiyatının değil, halk edebiyatının kaynağıdır.
+
 ## 2. Genel Özellikler
 
 | Özellik | Açıklama |
@@ -63,6 +65,8 @@ Mazmunlar sayesinde şair, birkaç sözcükle geniş bir anlam alanını çağr�
 :::dikkat Sık yapılan hata
 "Divan şiirinde her şiir baştan sona tek bir konuyu işler" yargısı **yanlıştır**. Divan şiirinde **parça (beyit) güzelliği** esastır; bir gazelin beyitleri farklı duygu ve düşünceleri işleyebilir. Tüm beyitleri aynı konu ve duyguyu işleyen gazellere özel olarak **yek-ahenk gazel** denmesi de bunun istisna olduğunu gösterir. Benzer biçimde "divan şairi yeni konular arar" yargısı da yanlıştır; ustalık **söyleyiş** yeniliğindedir.
 :::
+
+**Sınav ipucu:** Mazmun sorularında sevgilinin yüzü–gül, boyu–servi, kaşı–yay, kirpiği–ok, ağzı–gonca gibi kalıplaşmış eşleştirmeleri tanıyın. "Somut ve kişisel benzetmeler" ifadesi divan şiirinin değil halk şiirinin özelliğidir.
 
 ## 3. Beyitle Kurulan Nazım Biçimleri
 
@@ -146,6 +150,8 @@ Her beyti **kendi içinde kafiyeli** olan nazım biçimidir: **aa bb cc dd …**
 
 **Matla beyti olmayan**, yani ilk beytinin dizeleri kendi arasında kafiyesiz olan, iki ya da daha çok beyitten oluşan nazım biçimidir. Kafiye düzeni **xa xa** biçimindedir. Çoğunlukla bir düşünceyi, öğüdü ya da nükteyi kısa yoldan vermek için kullanılır.
 
+**Sınav ipucu:** Gazelde matla, makta ve beytü'l-gazel; kasidede ise bölümlerin adları ve sırası sık sorulur. Mesnevinin her beytinin kendi içinde kafiyeli olması onu uzun hikâyeler için elverişli kılar; beş mesneviden oluşan seriye hamse denir.
+
 ## 4. Dörtlükle Kurulan Biçimler: Rubai ve Tuyuğ
 
 **Rubai:** Dört dizelik, **aaxa** (bazen aaaa) kafiyeli, aruzun **ahreb ve ahrem** kalıplarıyla yazılan nazım biçimidir. Dünyanın geçiciliği, hayatın anlamı, ölüm, kader gibi **felsefi** ve tasavvufi düşünceleri işler. Asıl düşünce genellikle üçüncü ve dördüncü dizelerde verilir. İran edebiyatında **Ömer Hayyam**'ın rubaileri dünyaca tanınır; Türk edebiyatında XVII. yüzyılda **Azmizade Haleti** rubaileriyle öne çıkar.
@@ -162,6 +168,22 @@ Her beyti **kendi içinde kafiyeli** olan nazım biçimidir: **aa bb cc dd …**
 :::dikkat Sık yapılan hata
 Rubai ile tuyuğu kafiye düzenine bakarak ayırt edemezsiniz; ikisi de **aaxa**dır. Ayırt edici ölçüt **aruz kalıbı** ve **kaynağıdır**: Tuyuğ tek bir kalıpla (fâilâtün fâilâtün fâilün) yazılır ve **Türklere özgüdür**; rubai ahreb-ahrem kalıplarıyla yazılır ve **İran** kaynaklıdır. "Türklere özgü divan biçimleri" sorulduğunda cevap **tuyuğ** ve **şarkı**dır.
 :::
+
+:::ornek Örnek 2 — Biçim tanıma
+Bir divan şiiri hakkında şu bilgiler veriliyor: Dört dizeden oluşuyor; kafiye düzeni aaxa; aruzun "fâilâtün fâilâtün fâilün" kalıbıyla yazılmış; kafiyelerde cinaslı sözcükler kullanılmış ve biçim Türklere özgü kabul ediliyor.
+
+Bu şiirin nazım biçimi aşağıdakilerden hangisidir?
+
+A) Tuyuğ
+B) Rubai
+C) Kıta
+D) Şarkı
+E) Murabba
+---
+Dört dize, aaxa kafiye, tek kalıp (**fâilâtün fâilâtün fâilün**), cinaslı kafiye ve Türklere özgü olma, **tuyuğ**un bütün özellikleridir (A). Rubai de dört dizeli ve aaxa kafiyelidir; ancak ahreb–ahrem kalıplarıyla yazılır ve İran kaynaklıdır (B). Kıta genellikle iki beyitten oluşur ve xaxa düzenindedir (C). Şarkı Türklere özgüdür ama bentlerle kurulur ve nakarat içerir (D). Murabba ise dörder dizelik bentlerden oluşan bentli bir biçimdir (E). Rubai ile tuyuğu ayırmada kafiye düzeni değil, **kalıp ve kaynak** belirleyicidir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** "Türklere özgü divan biçimleri" sorusunun cevabı tuyuğ ve şarkıdır; rubai ve kıta bu listeye girmez. Kadı Burhaneddin tuyuğ, Ömer Hayyam ve Azmizade Haleti rubai ile eşleştirilir.
 
 ## 5. Bentli Biçimler ve Şarkı
 
@@ -195,7 +217,7 @@ Terciibent ile terkibibenti ayırmanın pratik yolu: **"Tercî" tekrar** demekti
 
 Aruzla yazılan, her uzun dizeye kısa bir **ziyade** dize eklenmesiyle oluşan biçimdir. "Artırılmış" anlamına gelir. Servetifünun şairleri bu biçimi serbestleştirerek **serbest müstezat**ı oluşturmuştur.
 
-:::ornek Örnek 2 — Bentli biçimler
+:::ornek Örnek 3 — Bentli biçimler
 "Her bendin sonunda yer alan vasıta beyti, şiir boyunca değişmeden tekrar edilir; bu tekrar okuyucunun zihninde şiirin ana düşüncesini sabitler."
 
 Bu açıklama aşağıdaki nazım biçimlerinden hangisine aittir?
@@ -208,6 +230,8 @@ E) Mesnevi
 ---
 Vasıta beytinin her bentte **aynen tekrarlanması** terciibentin ayırt edici özelliğidir. Terkibibentte vasıta beyti her bentte değişir (A). Muhammes beşer dizelik bentlerden oluşur ama vasıta beyti yoktur (C). Kıta matlası olmayan kısa bir biçimdir (D); mesnevide ise her beyit kendi içinde kafiyelidir (E). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Bentli biçimlerde bent sonundaki vasıta beytinin hep aynı kalması terciibent, her bentte değişmesi terkibibent demektir. Şarkının nakaratı ve Türklere özgü oluşu, müstezatın ise uzun dizelerden sonra gelen kısa ziyade parçaları ayırt edici özelliktir.
 
 ## 6. Nazım Türleri: Konuya Göre Adlandırma
 
@@ -229,6 +253,32 @@ Divan şiirinde aynı biçimle farklı konular, farklı biçimlerle aynı konu i
 | Surname | Düğün, sünnet şenlikleri | Mesnevi ya da nesir |
 
 Divan şiirinde bir biçimin adıyla türün adını karıştırmamak gerekir. **Naat** bir türdür; Fuzuli'nin naatı kaside biçimindedir. **Mersiye** bir türdür; Bâki'nin mersiyesi terkibibent biçimindedir.
+
+:::ornek Örnek 4 — Kavram eşleştirme
+Aşağıda divan şiirinde konuya göre adlandırılan türler (I–IV) ve konuları (a–d) verilmiştir.
+
+I. Naat
+
+II. Mersiye
+
+III. Şehrengiz
+
+IV. Hilye
+
+a) Bir şehrin güzellikleri ve güzelleri — b) Peygamber'in dış görünüşü ve ahlakı — c) Peygamber övgüsü — d) Ölen birinin ardından duyulan acı (ağıt)
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-b, II-d, III-a, IV-c
+B) I-c, II-a, III-d, IV-b
+C) I-c, II-d, III-b, IV-a
+D) I-d, II-c, III-a, IV-b
+E) I-c, II-d, III-a, IV-b
+---
+**Naat** Peygamber'i öven şiirdir (I-c); **mersiye** ölen birinin ardından yazılan ağıttır (II-d); **şehrengiz** bir şehrin güzelliklerini ve güzellerini anlatır (III-a); **hilye** ise Peygamber'in dış görünüşünü ve ahlakını konu edinir (IV-b). A naat ile hilyeyi, B mersiye ile şehrengizi, C şehrengiz ile hilyeyi, D naat ile mersiyeyi karıştırır. Peygamber'le ilgili üç türü ayırt edin: övgü naat, dış görünüş hilye, hayatı siyer. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Tür (konu) ile biçimi karıştırmayın: "Fuzuli'nin Su Kasidesi" biçim olarak kaside, tür olarak naattır; Bâki'nin Kanuni Mersiyesi biçim olarak terkibibent, tür olarak mersiyedir. Soruda "nazım biçimi" mi "nazım türü" mü istendiğine bakın.
 
 ## 7. Yüzyıllara Göre Divan Şiiri ve Başlıca Şairler
 
@@ -288,7 +338,7 @@ Enderunlu Vasıf, Keçecizade İzzet Molla ve Leskofçalı Galip gibi şairler d
 
 Şeyh Galip'in "Hoşça bak zâtına kim zübde-i âlemsin sen / Merdüm-i dîde-i ekvân olan âdemsin sen" beyti, insanın evrenin özü olduğu düşüncesini işleyen tasavvufi anlayışın ve yoğun imge kullanımının bilinen örneğidir.
 
-:::ornek Örnek 3 — Sanatçı–eser
+:::ornek Örnek 5 — Sanatçı–eser
 Aşağıdaki sanatçı–eser eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Fuzuli — Leyla vü Mecnun
@@ -299,6 +349,8 @@ E) Süleyman Çelebi — Vesiletü'n-Necat
 ---
 **Harnâme**, XV. yüzyıl şairi **Şeyhi**'nin hiciv mesnevisidir. Nef'i de hicivleriyle tanınır, ancak onun hicivleri **Siham-ı Kaza** adlı eserde toplanmıştır; benzerlik nedeniyle bu iki eser sık karıştırılır. Diğer eşleştirmeler doğrudur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Yüzyıl sorularında her dönemin "anahtar şairi"ni çapa olarak kullanın: XIV. yüzyılda Kadı Burhaneddin ve Ahmedî, XV. yüzyılda Şeyhî ve Ahmet Paşa, XVI. yüzyılda Fuzuli ve Bâki, XVII. yüzyılda Nef'î ve Nâbî, XVIII. yüzyılda Nedim ve Şeyh Galip, XIX. yüzyılda Enderunlu Vasıf.
 
 ## 8. Divan Şiirinde Akımlar ve Üsluplar
 
@@ -332,7 +384,7 @@ XV–XVI. yüzyıllarda Arapça ve Farsça sözcüklerden kaçınarak **sade Tü
 | Hikemi tarz | Öğüt, düşünce | Nabi |
 | Türki-i basit | Sade Türkçe | Edirneli Nazmi, Aydınlı Visali |
 
-:::ornek Örnek 4 — Akım tanıma
+:::ornek Örnek 6 — Akım tanıma
 Bir divan şairi hakkında şu bilgiler veriliyor:
 - Şiirlerinde İstanbul'un gezinti yerlerini, eğlence hayatını ve gerçek mekânları anlatmıştır.
 - Halk arasında kullanılan deyim ve söyleyişlere yer vermiştir.
@@ -349,6 +401,8 @@ E) Şeyh Galip
 Gerçek İstanbul mekânları, gündelik hayat ve halk deyişleri **mahallileşme** akımının; bestelenmek üzere yazılan nakaratlı şiir ise **şarkı**nın özelliğidir. Bu iki özelliği birleştiren şair **Nedim**'dir. Nabi hikemi tarzın (A), Nailî ve Şeyh Galip Sebk-i Hindi'nin (B, E) temsilcisidir; Fuzuli ise XVI. yüzyılın aşk ve ıstırap şairidir (D). **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Akım sorularında anahtar kelimeleri eşleyin: "ince hayal, kapalı anlam, girift imge" Sebk-i Hindi (Nailî, Neşati, Şeyh Galip); "İstanbul hayatı, gündelik dil, yerli söyleyiş" mahallileşme (Nedim, Enderunlu Fazıl); "öğüt, hikmet, düşünce ağırlığı" hikemi tarz (Nabi); "Arapça–Farsça sözcüklerden arınmış sade Türkçe" Türki-i basit (Edirneli Nazmi, Aydınlı Visali).
+
 ## 9. Divan Nesri ve Nesir Türleri
 
 ### Nesrin üç üslubu
@@ -362,6 +416,18 @@ Divan edebiyatında düzyazı (nesir), dil ve anlatım özelliklerine göre üç
 | Süslü (inşa) nesir | Secili, sanatlı, Arapça-Farsça tamlamalarla dolu; edebî gösteri amaçlı | Sinan Paşa (Tazarruname), Veysi, Nergisi |
 
 **Sinan Paşa**'nın **Tazarruname**'si süslü nesrin ilk büyük örneği kabul edilir. **Fuzuli**'nin **Şikâyetname**'si, Kanuni döneminde maaşını alamayan şairin bunu yetkililere şikâyet ettiği, mizahi ve iğneleyici bir **mektup**tur; divan nesrinin en bilinen örneklerinden biridir.
+
+:::ornek Örnek 7 — Olumsuz kök
+Aşağıdaki eser–tür eşleştirmelerinden hangisi **yanlıştır**?
+
+A) Sinan Paşa, Tazarruname — Seyahatname
+B) Evliya Çelebi, Seyahatname — Gezi yazısı
+C) Sehi Bey, Heşt Behişt — Şuara tezkiresi
+D) Kâtip Çelebi, Cihannüma — Coğrafya
+E) Yirmisekiz Mehmet Çelebi, Fransa Sefaretnamesi — Sefaretname
+---
+Sinan Paşa'nın **Tazarruname**'si bir gezi eseri değil, Allah'a yakarış ve tasavvufi düşünceler içeren, **süslü (inşa) nesrin** ilk büyük örneği kabul edilen eserdir (A). Evliya Çelebi'nin Seyahatname'si gezi yazısıdır (B); Heşt Behişt Anadolu'daki ilk şuara tezkiresidir (C); Cihannüma bir coğrafya eseridir (D); Yirmisekiz Mehmet Çelebi'nin eseri elçilik gözlemlerini anlatan sefaretnamedir (E). **Doğru cevap: A.**
+:::
 
 ### Nesir türleri
 
@@ -384,6 +450,8 @@ Bazı türler hem manzum hem mensur yazılabilir: **surname** (şenlikler), **ş
 **Tezkire** ile **menakıpname** karıştırılır. Tezkire **şairlerin** biyografisidir ve şiir örnekleri içerir; menakıpname **din büyüklerinin** hayatını, kerametlerini anlatır. **Siyer** ise yalnızca **Peygamber'in** hayatıdır; Peygamber'in dış görünüşünü anlatan tür ise **hilye**dir.
 :::
 
+**Sınav ipucu:** Nesir üslubu sorularında "secili, sanatlı, tamlamalı" ifadeleri süslü nesri; "tarih, coğrafya, gezi" ifadeleri orta nesri; "halkın anlayacağı dil, dinî–ahlaki eser" ifadeleri sade nesri gösterir. Tezkire–menakıpname–siyer–hilye ayrımı olumsuz kök sorularında sık kullanılır.
+
 ## 10. Divan ve Halk Şiirinin Karşılaştırılması
 
 | Ölçüt | Divan şiiri | Halk şiiri |
@@ -399,6 +467,29 @@ Bazı türler hem manzum hem mensur yazılabilir: **surname** (şenlikler), **ş
 | Ağıt | Mersiye | Ağıt |
 | Yergi | Hiciv | Taşlama |
 | Türklere özgü biçim | Tuyuğ, şarkı | Mani, koşma |
+
+:::ornek Örnek 8 — Tablo yorumu
+X ve Y şiirleriyle ilgili bazı bilgiler aşağıdaki tabloda verilmiştir.
+
+| Ölçüt | X şiiri | Y şiiri |
+|---|---|---|
+| Ölçü | 11'li hece | Aruz |
+| Nazım birimi | Dörtlük | Beyit |
+| Kafiye | Yarım kafiye ve redif | Tam ve zengin kafiye |
+| İmge | Doğadan alınan somut benzetmeler | Kalıplaşmış mazmunlar |
+
+Tablodaki bilgilere göre aşağıdakilerden hangisi söylenebilir?
+
+A) X'te kafiye göz için kullanılmıştır.
+B) Y'nin nazım birimi dörtlüktür.
+C) X'in doğduğu ortam saray, konak ve medresedir.
+D) Y'de sade Türkçe ve somut benzetmeler ağırlıktadır.
+E) X lirik bir aşk şiiri (koşma) ise Y'de aynı işlevi gören biçim büyük olasılıkla gazeldir.
+---
+X'in özellikleri (hece, dörtlük, yarım kafiye–redif, somut imge) halk şiirine; Y'nin özellikleri (aruz, beyit, tam–zengin kafiye, mazmun) divan şiirine aittir. Halk şiirinde lirik aşk şiirinin biçimi **koşma**, divan şiirinde ise **gazel**dir (E). A yanlıştır; halk şiirinde kafiye kulak içindir. B yanlıştır; tabloda Y'nin birimi beyittir. C yanlıştır; halk şiirinin ortamı köy, kahvehane, meydan ve tekkedir. D yanlıştır; Y'de Arapça–Farsça ağırlıklı dil ve soyut mazmunlar vardır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Karşılaştırma tablosunu "karşılık" mantığıyla ezberleyin: gazel–koşma, mersiye–ağıt, hiciv–taşlama, tuyuğ–mani, aruz–hece, beyit–dörtlük. Sorular genellikle bu çiftlerden birini ters eşleştirerek çeldirici üretir.
 
 ## 11. Özet Tablo
 
@@ -421,6 +512,8 @@ Bazı türler hem manzum hem mensur yazılabilir: **surname** (şenlikler), **ş
 **Matla başlar, makta biter, mahlas maktada durur.** • **Girizgâh geçirir, fahriye övündürür.** • **Tercî = tekrar.** • **Nabi nasihat eder, Nedim neşelenir, Galip gizemli konuşur** (hikemi – mahallileşme – Sebk-i Hindi). • **Harnâme Şeyhi'nin, Siham-ı Kaza Nef'i'nin.**
 :::
 
+**Sınav ipucu:** Özet tabloyu biçim (beyitli, dörtlüklü, bentli) ve tür (konuya göre) olarak iki ayrı listede tekrar edin; sınavdaki karışıklığın büyük kısmı biçim ile türün aynı şey sanılmasından doğar.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -431,7 +524,7 @@ Bazı türler hem manzum hem mensur yazılabilir: **surname** (şenlikler), **ş
 4. **Genel özellik yargıları:** "Divan edebiyatıyla ilgili hangisi yanlıştır?" sorularında konu bütünlüğü, hece ölçüsü, sade dil gibi çeldiricilere dikkat edin.
 5. **Beyit yorumlama:** Bir beyit verilir; mazmun, sanat ya da tür (naat, münacat) bulunur.
 
-:::ornek Örnek 5 — Öncüllü soru
+:::ornek Örnek 9 — Öncüllü soru
 Divan edebiyatıyla ilgili aşağıdaki yargılardan hangileri doğrudur?
 
 I. Bir şairin beş mesneviden oluşan eser topluluğuna hamse denir.
@@ -447,7 +540,7 @@ E) II ve III
 I doğrudur: Beş mesneviye hamse denir. III doğrudur: Şarkı ve tuyuğ Türklere özgü biçimlerdir. II yanlıştır: Şairin kendini övdüğü bölüm **fahriye**dir; girizgâh ise giriş bölümünden övgüye geçilen beyittir. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Beyitten tür çıkarma
+:::ornek Örnek 10 — Beyitten tür çıkarma
 Bir kasidenin her beytinde Hz. Muhammed'in üstün ahlakı, şefaati ve âlemlere rahmet oluşu anlatılmakta, şair onun kapısına sığınarak bağışlanma dilemektedir.
 
 Bu kaside konusu bakımından aşağıdakilerden hangisidir?
@@ -466,6 +559,8 @@ Peygamber'i övmek amacıyla yazılan şiirlere **naat** denir. Tevhid Allah'ın
 - Yüzyıllara göre şairleri bir zaman şeridine yerleştirin; her şairin yanına **bir eser + bir akım/özellik** yazın.
 - Gazel ve kaside terimlerini, kendi seçtiğiniz bir gazel üzerinde (Fuzuli ya da Bâki'den) işaretleyerek öğrenin: matla, makta, mahlas, redif, kafiye.
 - Karıştırılan ikilileri ayrı kartlarda çalışın: rubai–tuyuğ, terciibent–terkibibent, tezkire–menakıpname, Harnâme–Siham-ı Kaza.
+
+**Sınav ipucu:** Beyit verilen sorularda önce aruz ve kafiye düzenine, sonra mazmun ve konuya bakın; konudan türe (naat, mersiye, methiye), kafiye düzeninden biçime (gazel, kaside, mesnevi) ulaşın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Türk Dili ve Edebiyatı Dersi Öğretim Programı'nın divan (klasik Türk) edebiyatı kazanımları ve ÖSYM AYT Türk Dili ve Edebiyatı kapsamı esas alınarak, alanda genel kabul gören edebiyat tarihi bilgisi doğrultusunda özgün olarak hazırlanmıştır. Şairlerin yüzyılları, bazı türlerin ilk örnekleri ve nazım biçimlerinin kafiye düzenleri kaynaklara göre küçük farklılıklar gösterebilir. Alıntılanan beyitler klasik dönem şairlerine aittir ve kısa tutulmuştur.

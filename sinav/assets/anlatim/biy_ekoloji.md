@@ -35,6 +35,28 @@ Aynı habitatta yaşayan iki tür farklı nişlere sahip olabilir. Örneğin ayn
 "Canlının yaşadığı yer" habitattır; "canlının ekosistemdeki görevi, beslenme ve yaşama biçimi" nişidir. Soruda "ne yediği, ne zaman avlandığı, hangi canlılarla etkileştiği" gibi ifadeler varsa cevap **niş**, "ormanın tabanı, gölün dibi" gibi yer bildiren ifadeler varsa cevap **habitat** olur. Ayrıca popülasyon tek tür, komünite birden çok tür içerir; komüniteye cansız çevre eklenince ekosistem oluşur.
 :::
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Bir araştırmacı Van Gölü havzasında aşağıdaki gözlemleri not etmiştir:
+
+I. İnci kefali balığının üremek için tatlı su akarsularına göç ettiği belirlenmiştir.
+
+II. Havzadaki tüm inci kefali bireylerinin sayısı tahmin edilmiştir.
+
+III. Göldeki algler, inci kefalleri, kuşlar ve bakteriler bir bütün olarak incelenmiştir.
+
+Bu gözlemler sırasıyla hangi kavramlarla en doğru biçimde ilişkilendirilir?
+
+A) Habitat — Komünite — Ekosistem
+B) Popülasyon — Ekolojik niş — Komünite
+C) Ekolojik niş — Popülasyon — Komünite
+D) Ekolojik niş — Komünite — Ekosistem
+E) Habitat — Popülasyon — Ekosistem
+---
+I, balığın üreme davranışını ve yaşam biçimini anlattığı için **ekolojik niş** ile ilgilidir; yalnızca "yaşadığı yer" belirtilseydi habitat olurdu. II, aynı türün belirli bir alandaki bireylerini kapsar: **popülasyon**. III'te farklı türlerin popülasyonları birlikte incelenmiş, cansız çevre (su, sıcaklık, mineraller) dâhil edilmemiştir: **komünite**. A ve E'de I habitat sayılmış; D'de II komünite sayılmış; E'de III'e cansız öğe bulunmadığı hâlde ekosistem denmiştir. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Kapsama sorularında üç soru sorun: Tek tür mü, çok tür mü? Cansız öğe var mı? Yer mi anlatılıyor, rol mü? Bu üç soru popülasyon, komünite, ekosistem, habitat ve niş ayrımını kesin olarak yapar.
+
 ## 2. Ekosistemin Bileşenleri
 
 Her ekosistem iki grup bileşenden oluşur: **cansız (abiyotik)** ve **canlı (biyotik)** faktörler. Bu iki grup birbirinden bağımsız değildir; örneğin bitkiler toprağın yapısını değiştirir, toprak da hangi bitkilerin yetişeceğini belirler.
@@ -71,6 +93,8 @@ Canlılar, ekosistemdeki beslenme rollerine göre üç gruba ayrılır:
 :::bilgi Biliyor muydunuz?
 Böcekçil (etçil) bitkiler, örneğin sinekkapan ve ibrik bitkisi, klorofilleri sayesinde fotosentez yapar; ancak azotça fakir topraklarda yaşadıkları için yakaladıkları böcekleri sindirerek azotlu madde gereksinimlerini karşılarlar. Bu bitkiler hem ototrof hem de heterotrof beslenme gösterdikleri için sınavlarda "karışık beslenme" örneği olarak sorulur. Öglena da ışıkta fotosentez yapıp ışıksız ortamda heterotrof beslenebilen tek hücreli bir canlıdır.
 :::
+
+**Sınav ipucu:** Üretici–tüketici–ayrıştırıcı sorularında "enerjinin giriş kapısı" üreticiyi, "madde döngüsünü tamamlayan" ayrıştırıcıyı işaret eder; kemosentez yapan bakterilerin de üretici olduğunu unutmayın.
 
 ## 3. Enerji Akışı: Besin Zinciri, Besin Ağı ve Ekolojik Piramitler
 
@@ -113,7 +137,7 @@ Besin zincirinde yukarı çıkıldıkça **genellikle** azalanlar: toplam enerji
 
 Bazı tarım ilaçları (ör. DDT), ağır metaller (cıva, kurşun, kadmiyum) ve bazı endüstriyel kimyasallar canlı vücudunda **yıkılamaz** ve **dışarı atılamaz**; özellikle yağ dokusunda birikir. Bir tüketici yaşamı boyunca çok sayıda av yediğinden, bu maddeler her basamakta **yoğunlaşarak** artar. Sonuçta besin zincirinin en üst basamağındaki canlılar (yırtıcı kuşlar, büyük balıklar, insan) en yüksek derişime maruz kalır. Yırtıcı kuşlarda yumurta kabuğunun incelmesi ve yavruların ölmesi, tarihte bu birikimin en iyi bilinen sonuçlarındandır.
 
-:::ornek Örnek 1 — Enerji aktarımı hesabı
+:::ornek Örnek 2 — Enerji aktarımı hesabı
 Bir ekosistemde üreticilerin besin zincirine aktarabildiği enerji 100 000 kJ'dir.
 
 Üretici → otçul böcek → kurbağa → yılan → şahin
@@ -129,7 +153,7 @@ E) 100 000
 Her basamakta enerji 10'a bölünür: üretici 100 000 kJ → otçul böcek 10 000 kJ → kurbağa 1000 kJ → yılan 100 kJ → şahin **10 kJ**. Şahin dördüncül tüketicidir ve üreticiden dört aktarım uzaktadır; bu nedenle 100 000 / 10⁴ = 10. C seçeneği ikincil tüketiciye (kurbağa), B seçeneği üçüncül tüketiciye (yılan) ulaşan miktardır; aktarım sayısını yanlış saymak bu çeldiricilere götürür. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 2 — Biyolojik birikim
+:::ornek Örnek 3 — Biyolojik birikim
 Bir göle karışan ve canlı vücudunda yıkılamayan bir tarım ilacının aşağıdaki canlıların hangisinde en yüksek derişimde bulunması beklenir?
 
 A) Fitoplankton
@@ -140,6 +164,8 @@ E) Ayrıştırıcı bakteriler
 ---
 Yıkılamayan maddeler her beslenme basamağında yoğunlaşır. Göldeki zincir fitoplankton → zooplankton → küçük balık → balıkçıl kuş şeklindedir; en üst basamak balıkçıl kuştur. Fitoplankton üreticidir ve en düşük derişimi taşır. Ayrıştırıcılar bu maddeyi parçalayamadığı için madde ekosistemden uzaklaşmaz, ancak ayrıştırıcılar besin zincirinin tepesinde yer almadığı için birikim onlarda en yüksek değildir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Enerji hesaplarında aktarım sayısını sayın: üreticiden n. tüketiciye n aktarım vardır ve enerji 10ⁿ kat azalır. Zehirli madde ise tam tersine yukarı doğru birikir.
 
 ## 4. Madde Döngüleri
 
@@ -182,11 +208,13 @@ Tarımda **nöbetleşe ekim** (bir yıl tahıl, sonraki yıl baklagil ekmek) ve 
 
 Fosfor; ATP, DNA, RNA, fosfolipitler, kemik ve dişlerin yapısına katılır. Fosfor döngüsünün en önemli özelliği **gaz hâlinde bir atmosfer evresinin bulunmamasıdır**: Fosfor kayaçlardan aşınma yoluyla toprağa ve suya geçer, bitkiler tarafından fosfat olarak alınır, besin zinciriyle aktarılır, ayrıştırıcılar aracılığıyla toprağa döner ve uzun sürede deniz tabanında çökelerek yeniden kayaçlara dönüşür. Bu nedenle fosfor döngüsü yavaştır ve fosfor birçok ekosistemde sınırlayıcı faktördür.
 
-:::ornek Örnek 3 — Azot döngüsü
+:::ornek Örnek 4 — Azot döngüsü
 Azot döngüsüyle ilgili,
 
 I. Rhizobium bakterileri atmosferdeki N₂'yi bitkilerin kullanabileceği azotlu bileşiklere dönüştürür.
+
 II. Nitrifikasyon bakterileri amonyağı nitrata dönüştürürken elde ettikleri enerjiyle kemosentez yapar.
+
 III. Denitrifikasyon bakterileri toprağın azotça zenginleşmesini sağlar.
 
 ifadelerinden hangileri doğrudur?
@@ -199,6 +227,8 @@ E) I, II ve III
 ---
 I doğrudur: Rhizobium baklagil kökündeki nodüllerde N₂'yi bağlar; bitki de ona organik besin sağlar (mutualizm). II doğrudur: Nitrifikasyon bakterileri amonyak ve nitriti yükseltgeyerek kazandıkları kimyasal enerjiyi CO₂'den organik madde üretmekte kullanır. III yanlıştır: Denitrifikasyon nitratı N₂'ye çevirip atmosfere verdiği için toprağın azotunu **azaltır**. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Döngü sorularında her bakteri grubunun girdisini ve çıktısını yazın; "toprağın azotunu artıran" ile "azotu atmosfere geri veren" bakterileri karıştırmak en sık hatadır. Fosforun atmosfer evresi olmadığını da hatırlayın.
 
 ## 5. Komünite Ekolojisi: Türler Arası İlişkiler
 
@@ -244,6 +274,8 @@ Ortak ve sınırlı bir kaynağı (besin, su, ışık, alan, eş) kullanan canl�
 Küsküt **tam parazittir**: fotosentez yapamaz, konaktan organik besin de alır. Ökseotu ise **yarı parazittir**: fotosentez yapar, konaktan yalnız su ve mineral alır; ama yine de konağa zarar verdiği için ilişki **parazitliktir**, kommensalizm değildir. Kommensalizmde ev sahibi hiçbir şekilde zarar görmez. Bir soruda "konağından su ve mineral alır" ifadesini görünce "zarar vermiyor" sonucuna atlamayın.
 :::
 
+**Sınav ipucu:** Türler arası ilişkilerde (+/+), (+/0), (+/−), (−/−) işaretlerini her seçeneğin yanına yazın; ökseotu gibi fotosentez yapan ama konağa zarar veren canlılar yine parazittir.
+
 ## 6. Ekolojik Süksesyon (Ardıl Gelişim)
 
 Bir alandaki komünitenin zaman içinde, birbirini izleyen aşamalarla, daha karmaşık ve daha kararlı bir komüniteye dönüşmesine **ekolojik süksesyon** denir. Süksesyon sonunda ulaşılan, iklim koşullarıyla dengede ve görece kararlı komüniteye **klimaks (doruk) komünite** adı verilir.
@@ -255,6 +287,22 @@ Bir alandaki komünitenin zaman içinde, birbirini izleyen aşamalarla, daha kar
 | Toprak oluşumu | Gerekir; bu nedenle çok yavaş ilerler | Toprak hazır olduğu için daha hızlı ilerler |
 
 Birincil süksesyonda likenler kayayı aşındırır, ölen kalıntıları ilk ince toprak katmanını oluşturur; ardından karayosunları, otsu bitkiler, çalılar ve sonunda ağaçlar gelir. Süksesyon ilerledikçe genel olarak **tür çeşitliliği, biyokütle, besin ağının karmaşıklığı ve toprak kalınlığı artar**; komünite daha kararlı hâle gelir.
+
+:::ornek Örnek 5 — Senaryo / yorum
+Bir yanardağ patlamasından sonra soğuyarak katılaşan lav yüzeyinde ve aynı yıl yangın geçiren, toprağı yerinde kalmış bir ormanlık alanda canlı toplulukların yeniden gelişimi izlenmiştir.
+
+Bu iki alanla ilgili aşağıdakilerden hangisi **söylenemez**?
+
+A) Lav yüzeyinde birincil, yanmış ormanda ikincil süksesyon gerçekleşir.
+B) Lav yüzeyinde öncü canlılar genellikle likenlerdir.
+C) Yanmış ormanda klimaks komüniteye ulaşma süresi genellikle daha kısadır.
+D) Lav yüzeyinde süksesyonun başlaması için önceden oluşmuş toprak gereklidir.
+E) Her iki alanda da süksesyon ilerledikçe tür çeşitliliği ve biyokütle genel olarak artar.
+---
+Soğumuş lav daha önce hiç canlı barındırmamış, toprağı olmayan bir yüzeydir; burada **birincil**, toprağı korunan yanmış ormanda ise **ikincil** süksesyon görülür (A doğru). Birincil süksesyonun öncüleri likenlerdir (B doğru). Toprak hazır olduğu için ikincil süksesyon daha hızlı ilerler (C doğru) ve iki süreçte de çeşitlilik ve biyokütle artar (E doğru). D yanlıştır: birincil süksesyon toprak **olmadan başlar**; toprağı likenlerin kayayı aşındırması ve ölü kalıntılar zamanla oluşturur. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Süksesyon sorularında başlangıç alanında toprak olup olmadığına bakın: toprak yoksa birincil ve öncü liken, toprak varsa ikincil ve daha hızlı süreç.
 
 ## 7. Popülasyon Ekolojisi
 
@@ -304,7 +352,7 @@ Yaş piramitleri, popülasyondaki bireylerin yaş gruplarına göre dağılımı
 | Tip II | Ölüm oranı yaşam boyunca yaklaşık sabittir | Bazı kuşlar, kemirgenler, sürüngenler |
 | Tip III | Yavru ölümü çok yüksektir; çok sayıda yavru, yavru bakımı yok ya da çok az | Balıkların çoğu, istiridye, birçok böcek ve bitki |
 
-:::ornek Örnek 4 — Popülasyon büyümesi
+:::ornek Örnek 6 — Popülasyon büyümesi
 Bir adaya getirilen tavşan popülasyonunun birey sayısı önce hızla artmış, bir süre sonra artış yavaşlamış ve birey sayısı belirli bir değer çevresinde dalgalanarak sabitlenmiştir.
 
 Bu durumla ilgili aşağıdakilerden hangisi **söylenemez**?
@@ -318,7 +366,7 @@ E) Adadaki kaynaklar sınırsızdır ve popülasyon sürekli üstel olarak büy�
 Önce hızlanan, sonra yavaşlayıp sabitlenen büyüme **S tipi (lojistik)** büyümedir (A doğru). Sabitlenme düzeyi ortamın taşıma kapasitesidir (B doğru). Yoğunluk arttıkça besin ve alan için tür içi rekabet şiddetlenir (C doğru); bu yoğunluğa bağlı sınırlayıcılar, popülasyon küçükken belirgin değilken popülasyon büyüdükçe etkili olur (D doğru). Sürekli üstel büyüme ancak sınırsız kaynakla mümkündür ve gözlemle çelişir. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 5 — Türler arası ilişki
+:::ornek Örnek 7 — Türler arası ilişki
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Liken — Mutualizm
@@ -329,6 +377,8 @@ E) Ökseotu ile konak ağaç — Kommensalizm
 ---
 Ökseotu fotosentez yapsa da konağın iletim dokusundan su ve mineral çeker; konak zarar gördüğü için ilişki **parazitliktir** (yarı parazitlik). Epifit orkide ise ağaçtan besin almaz, yalnızca tutunma yüzeyi olarak kullanır; ağaç etkilenmez, bu kommensalizmdir. Liken mutualizm, küsküt tam parazitlik, ortak kaynak kullanan iki otçul ise rekabet örneğidir. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Büyüme eğrisi sorularında grafik bir düzeyde sabitleniyorsa S tipi ve taşıma kapasitesi, sınırsız artış varsa J tipi aranır; yoğunluğa bağlı ve bağımsız faktörleri örnekleriyle ayırt edin.
 
 ## 8. Güncel Çevre Sorunları
 
@@ -373,7 +423,7 @@ Aşırı gübre ve tarım ilacı kullanımı, katı atıklar, sanayi atıkları 
 
 Nükleer kazalar, nükleer atıklar ve nükleer silah denemeleri radyoaktif kirliliğe yol açar; radyasyon DNA'da mutasyonlara ve kansere neden olabilir. Bunun yanında **gürültü kirliliği** (işitme kaybı, stres, uyku bozukluğu) ve **ışık kirliliği** (göçmen kuşların ve gece etkin canlıların yön bulmasının bozulması) de günümüzde önem kazanan sorunlardır. Plastik atıkların parçalanmasıyla oluşan **mikroplastikler** sucul besin zincirlerine girerek biyolojik birikime katkıda bulunabilir.
 
-:::ornek Örnek 6 — Ötrofikasyon
+:::ornek Örnek 8 — Ötrofikasyon
 Çevresinde yoğun tarım yapılan bir gölde aşağıdaki değişiklikler gözlenmiştir:
 
 - Su yüzeyinde yeşil bir alg tabakası oluşmuştur.
@@ -390,6 +440,8 @@ E) Sıcaklık düşüşü → alg çoğalması → fotosentezin artması → oks
 ---
 Gübrelerden gelen azot ve fosfor alglerin aşırı çoğalmasına yol açar. Algler öldükçe ayrıştırıcı bakteriler oksijenli solunumla onları parçalar ve sudaki oksijeni tüketir; oksijensiz kalan balıklar ölür. Bu süreç **ötrofikasyondur**. B'de asit yağmurlarının pH'ı **düşürdüğü** unutulmuştur; C, D ve E gözlemleri açıklamaz. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Çevre sorunlarında "neden – mekanizma – sonuç" zincirini kurun; ozon incelmesi (CFC, UV) ile sera etkisini (CO₂, CH₄, ısınma) karıştıran seçenekler en yaygın çeldiricidir.
 
 ## 9. Biyoçeşitlilik ve Korunması
 
@@ -411,6 +463,28 @@ Türkiye, Avrupa-Sibirya, Akdeniz ve İran-Turan olmak üzere üç bitki coğraf
 - **Yerinde (in situ) koruma:** Türleri doğal ortamlarında korumak. Türkiye'de bu amaçla **millî park**, **tabiat parkı**, **tabiatı koruma alanı**, **tabiat anıtı** ve **yaban hayatı geliştirme sahası** gibi koruma statüleri belirlenmiştir; sulak alanlar uluslararası sözleşmelerle de koruma altına alınır.
 - **Doğal ortamı dışında (ex situ) koruma:** Tohum ve gen bankaları, botanik bahçeleri, hayvanat bahçelerindeki üretme programları. Gen bankalarında tohumlar düşük sıcaklık ve nemde uzun süre saklanır.
 
+:::ornek Örnek 9 — Öncüllü
+Biyoçeşitliliğin korunmasına yönelik aşağıdaki uygulamalar veriliyor:
+
+I. Bir dağ ekosisteminin millî park ilan edilmesi
+
+II. Yabani buğday tohumlarının gen bankasında düşük sıcaklıkta saklanması
+
+III. Bir sulak alanın kuşları ve bitkileriyle birlikte koruma altına alınması
+
+Bu uygulamalardan hangileri **yerinde (in situ)** koruma örneğidir?
+
+A) Yalnız I
+B) I ve III
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Yerinde (in situ) koruma, türleri **doğal ortamlarında** korumaktır; millî park ilanı (I) ve sulak alanın koruma altına alınması (III) bu kapsamdadır. Gen bankasında tohum saklamak (II) ise türü doğal ortamı dışında korumaktır; **ex situ** koruma örneğidir. Bu nedenle II'yi içeren C, D ve E ile III'ü dışarıda bırakan A yanlıştır. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Koruma yöntemi sorularında "doğal ortamında" ifadesi yerinde (in situ), "gen bankası, botanik bahçesi, hayvanat bahçesi" ifadeleri doğal ortamı dışında (ex situ) korumayı gösterir.
+
 ## 10. Sürdürülebilirlik ve Bireysel Sorumluluk
 
 **Sürdürülebilir kalkınma**, bugünün ihtiyaçlarını gelecek kuşakların kendi ihtiyaçlarını karşılama olanağını tehlikeye atmadan karşılamaktır. Bu yaklaşımın ekolojideki karşılığı, doğal kaynakları yenilenme hızlarını aşmayacak biçimde kullanmaktır.
@@ -424,7 +498,7 @@ Sürdürülebilirliğe katkı sağlayan uygulamalar: yenilenebilir enerji kaynak
 
 **Ekolojik ayak izi**, bir kişinin, topluluğun ya da ülkenin tükettiği kaynakları üretmek ve ürettiği atıkları yok etmek için gereken biyolojik üretken alan miktarıdır. **Karbon ayak izi**, bir kişinin, kurumun ya da ürünün yol açtığı toplam sera gazı salımının karbondioksit eşdeğeri cinsinden ölçüsüdür. **Su ayak izi** ise bir ürünün üretim zinciri boyunca kullanılan toplam tatlı su miktarını ifade eder. Bu kavramlar, bireysel tüketim alışkanlıklarının çevreye etkisini somutlaştırdığı için sınavlarda yorum sorularına konu olur.
 
-:::ornek Örnek 7 — Çevre sorunları ve nedenleri
+:::ornek Örnek 10 — Çevre sorunları ve nedenleri
 Aşağıdaki çevre sorunu–neden eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Ozon tabakasının incelmesi — Kloroflorokarbonlar (CFC)
@@ -436,7 +510,7 @@ E) Erozyon — Bitki örtüsünün artması
 Bitki örtüsü toprağı kökleriyle tutar, yağmur damlalarının çarpma etkisini azaltır ve yüzey akışını yavaşlatır; bu nedenle bitki örtüsünün **artması** erozyonu azaltır. Erozyonu hızlandıran etken bitki örtüsünün **yok edilmesidir**. Diğer eşleştirmeler doğrudur. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 8 — Grafik ve döngü yorumu
+:::ornek Örnek 11 — Grafik ve döngü yorumu
 Kapalı ve ışıklı bir cam fanusa bir saksı bitkisi ve bir fare konuluyor; fanustaki CO₂ miktarı bir süre ölçülüyor. Ardından fanus tamamen karanlık bir ortama alınıyor.
 
 Buna göre karanlık ortamda fanustaki CO₂ ve O₂ miktarlarının değişimiyle ilgili aşağıdakilerden hangisi doğrudur?
@@ -457,6 +531,8 @@ Sera etkisi **troposferde** ısının tutulmasıyla ilgilidir ve başlıca CO₂
 :::dikkat Sık yapılan hata: Enerji ve madde
 "Ayrıştırıcılar enerjiyi üreticilere geri verir" ifadesi yanlıştır. Ayrıştırıcılar **maddeyi** (inorganik maddeler, mineraller) döngüye geri kazandırır; enerji ise her basamakta ısı olarak kaybolur ve geri dönmez. Kısaca: **madde döner, enerji akar.**
 :::
+
+**Sınav ipucu:** Kaynak sınıflandırmasında jeotermal ve biyokütle yenilenebilir, nükleer yakıtlar yenilenemez kabul edilir; ayak izi kavramlarını (ekolojik, karbon, su) ölçtükleri şeye göre ayırın.
 
 ## 11. Özet Tablo
 
@@ -489,6 +565,8 @@ Sera etkisi **troposferde** ısının tutulmasıyla ilgilidir ve başlıca CO₂
 - **Çevre sorunu → neden:** Ozon → CFC; asit yağmuru → SO₂ + NOₓ; küresel ısınma → CO₂ + CH₄; ötrofikasyon → N + P.
 :::
 
+**Sınav ipucu:** Özet tablodaki eşleştirmeler (ör. Rhizobium – azot bağlama, CFC – ozon) doğrudan bilgi sorusu olarak sorulur; tabloyu bir sütunu kapatarak kendinizi sınayın.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -507,6 +585,8 @@ Sera etkisi **troposferde** ısının tutulmasıyla ilgilidir ve başlıca CO₂
 - Azot ve karbon döngülerini boş bir kâğıda ezberden çizip her oka ilgili canlıyı ya da olayı yazın.
 - Çevre sorunları için "neden – mekanizma – sonuç – çözüm" dörtlüsünden oluşan kartlar hazırlayın; bu uygulamadaki hap bilgi kartlarıyla tekrar edin.
 - Bu konu 9. ve 10. sınıf (ekosistem ekolojisi, güncel çevre sorunları) ile 11. sınıf (komünite ve popülasyon ekolojisi) kazanımlarını birleştirir; TYT'de kavram ve yorum, AYT'de grafik ve popülasyon soruları ağırlıklıdır.
+
+**Sınav ipucu:** Öncüllü sorularda "her zaman", "yalnızca" gibi mutlak ifadeler gördüğünüzde bir istisna arayın; ekoloji konularında istisnası olmayan kural azdır (ör. ters dönebilen sayı piramidi).
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Biyoloji Dersi Öğretim Programı'nın ekosistem ekolojisi, güncel çevre sorunları, komünite ve popülasyon ekolojisi kazanımları ile ÖSYM TYT-AYT Biyoloji kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Basamaklar arası %10 enerji aktarımı ortalama bir kabuldür; gerçek oranlar ekosisteme göre değişir. Biyoçeşitlilik ve iklim verileri yakın dönem çalışmalarına göre güncellenebileceğinden kesin sayısal değer verilmemiştir.

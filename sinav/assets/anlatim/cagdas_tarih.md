@@ -30,6 +30,22 @@ Ekim 1929'da New York Borsası'nın çöküşüyle başlayan bunalım kısa sür
 
 Savaşın hemen öncesinde, **Ağustos 1939**'da Almanya ile SSCB arasında **Saldırmazlık Paktı (Molotov-Ribbentrop)** imzalandı. Bu pakt, Almanya'nın iki cephede savaşma kaygısını ortadan kaldırarak Polonya'ya saldırmasının önünü açtı.
 
+:::ornek Örnek 1 — yorum/çıkarım
+1938'de toplanan Münih Konferansı'nda İngiltere ve Fransa, Çekoslovakya'nın Südet bölgesinin Almanya'ya bırakılmasını kabul etmiş; ancak Almanya bir yıl sonra Çekoslovakya'nın geri kalanını da işgal etmiştir.
+
+Bu gelişmeler aşağıdaki yargılardan hangisini **destekler**?
+
+A) Saldırgan devlete taviz vererek savaşı önlemeye çalışan yatıştırma politikası amacına ulaşamamıştır.
+B) Milletler Cemiyeti, Almanya'ya etkili yaptırımlar uygulamıştır.
+C) Almanya, Versay düzenini korumak isteyen statükocu bir devlettir.
+D) İngiltere ve Fransa, Almanya'ya karşı hemen savaş ilan etmiştir.
+E) Çekoslovakya Münih Konferansı'ndan toprak kazanarak çıkmıştır.
+---
+Münih'te verilen taviz, Almanya'nın yayılmacılığını durdurmamış, aksine Çekoslovakya'nın tamamen işgaline zemin hazırlamıştır; bu da yatıştırma politikasının başarısızlığını gösterir. B yanlıştır, çünkü Cemiyet etkisiz kalmıştır. C'de Almanya'nın konumu tersine çevrilmiştir; Almanya revizyonist bir devlettir. D metinle çelişir; savaş ilanı 1939'da Polonya'ya saldırıdan sonradır. E de yanlıştır; Çekoslovakya toprak kaybetmiştir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** İki savaş arası dönem sorularında revizyonist devletleri (Almanya, İtalya, Japonya) ve saldırgan adımlarını yıllarıyla eşleştirin; 1929 bunalımının hem totaliter rejimleri hem de Türkiye'de devletçiliği beslediğini unutmayın.
+
 ## 2. II. Dünya Savaşı (1939–1945)
 
 ### Taraflar
@@ -67,6 +83,28 @@ Müttefik liderler savaş boyunca bir araya gelerek hem savaş stratejisini hem 
 
 BM Antlaşması **Haziran 1945**'te **San Francisco Konferansı**'nda imzalandı; örgüt **24 Ekim 1945**'te resmen kuruldu. Türkiye **kurucu üyeler** arasındadır. Örgütün temel amacı uluslararası barış ve güvenliği korumaktır. **Güvenlik Konseyi**'nin veto hakkına sahip beş **daimi üyesi** ABD, Rusya (önceden SSCB), Çin, Fransa ve Birleşik Krallık'tır. Almanya ve Japonya daimi üye değildir; sınavlarda bu çeldirici sıkça kullanılır.
 
+:::ornek Örnek 2 — kronolojik sıralama
+I. Japonya'nın Pearl Harbor'a saldırması
+
+II. Almanya'nın Polonya'ya saldırması
+
+III. Normandiya Çıkarması
+
+IV. Barbarossa Harekâtı
+
+II. Dünya Savaşı'na ait yukarıdaki olayların kronolojik sıralaması aşağıdakilerden hangisidir?
+
+A) II – I – IV – III
+B) IV – II – I – III
+C) II – III – IV – I
+D) II – IV – I – III
+E) I – II – IV – III
+---
+Polonya'ya saldırı (Eylül 1939) savaşı başlatmıştır. Almanya Haziran 1941'de Barbarossa Harekâtı ile SSCB'ye saldırmış, Japonya Aralık 1941'de Pearl Harbor'a saldırmış, Müttefikler Haziran 1944'te Normandiya'ya çıkmıştır. A seçeneği aynı yıl yaşanan Barbarossa ve Pearl Harbor'un sırasını ters çevirir; bu tür sorularda ay bilgisine dikkat etmek gerekir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Savaşın dönüm noktalarında 1941 yılına dikkat edin: Haziran'da Barbarossa (SSCB savaşa girdi), Aralık'ta Pearl Harbor (ABD savaşa girdi). BM daimi üyeleri arasında Almanya ve Japonya yoktur.
+
 ## 3. Türkiye ve II. Dünya Savaşı
 
 ### Dış politika: Aktif tarafsızlık
@@ -94,7 +132,7 @@ Türkiye savaşa girmese de savaşın ekonomik yükünü ağır biçimde hissett
 - **Toprak Mahsulleri Vergisi (1943):** Tarım ürünlerinden ayni olarak alınan vergi.
 - **Köy Enstitüleri (1940):** Maarif Vekili Hasan Âli Yücel döneminde, köylerin kalkınması için köyden gelen gençleri **öğretmen ve teknik eleman** olarak yetiştirmek amacıyla kuruldu. Uygulamalı eğitimi esas alan bu kurumlar daha sonra eleştirilere konu oldu ve 1950'lerde kapatıldı.
 
-:::ornek Örnek 1 — Neden
+:::ornek Örnek 3 — Neden
 Türkiye'nin II. Dünya Savaşı'nın son aylarında Almanya ve Japonya'ya savaş ilan etmesinin temel amacı aşağıdakilerden hangisidir?
 
 A) Kaybettiği toprakları geri almak
@@ -105,6 +143,8 @@ E) Marshall yardımından yararlanmak
 ---
 Yalta Konferansı'nda, San Francisco Konferansı'na yalnızca 1 Mart 1945'e kadar Mihver'e savaş ilan eden devletlerin çağrılması kararlaştırılmıştı. Türkiye, **BM'ye kurucu üye** olmak için 23 Şubat 1945'te sembolik olarak savaş ilan etti. Boğazlarda tam egemenlik 1936'da Montrö ile sağlanmıştı (C); NATO üyeliği 1952'de (D), Marshall yardımı 1948'den sonradır (E). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Türkiye'nin savaş yılları sorularında iki ayrı alan sorulur: dış politikada denge ve sembolik savaş ilanı, iç politikada Millî Korunma Kanunu, Varlık Vergisi ve ekmek karnesi.
 
 ## 4. Soğuk Savaş Dönemi (1945–1991)
 
@@ -159,9 +199,11 @@ Savaşın hemen sonunda SSCB, Mart 1945'te 1925 tarihli Türk-Sovyet Dostluk ve 
 
 Jüpiter füzelerinin Türkiye'ye danışılmadan sökülmesi ve özellikle **1964 Johnson Mektubu** (ABD'nin, Türkiye'nin Kıbrıs'a müdahalesini engellemek için ABD silahlarının bu amaçla kullanılamayacağını bildirmesi) Türk-Amerikan ilişkilerini sarstı. Türkiye, bu gelişmelerden sonra yalnızca ABD'ye bağlı bir politika yerine SSCB ve Bağlantısız ülkelerle de ilişkilerini geliştiren **çok yönlü** bir dış politikaya yöneldi.
 
-:::ornek Örnek 2 — Neden-sonuç
+:::ornek Örnek 4 — Neden-sonuç
 I. Küba Füze Krizi sonrası Jüpiter füzelerinin Türkiye'ye danışılmadan sökülmesi
+
 II. Johnson Mektubu
+
 III. Truman Doktrini
 
 Yukarıdakilerden hangileri Türkiye'nin 1960'larda çok yönlü dış politikaya yönelmesinde etkili olmuştur?
@@ -174,6 +216,8 @@ E) I, II ve III
 ---
 Jüpiter füzelerinin sökülmesi (1962–1963) ve Johnson Mektubu (1964), Türkiye'nin ABD'ye duyduğu güveni sarsarak dış politikasını çeşitlendirmesine yol açmıştır. Truman Doktrini (1947) ise tam tersine Türkiye'nin ABD'ye **yakınlaşmasını** sağlamıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Soğuk Savaş sorularında her kurumu blok ve alan olarak sınıflandırın; Türkiye'nin Batı'ya yönelmesinin temel nedeni Sovyet talepleri, NATO üyeliğinde etkili olan gelişme ise Kore Savaşı'dır.
 
 ## 5. Türkiye'de Çok Partili Hayat ve Siyasi Gelişmeler
 
@@ -203,7 +247,7 @@ DP döneminde tarımda makineleşme ve kara yolu yatırımları hızlandı, öze
 
 1961 Anayasası, Türkiye'de **anayasa yargısını** ilk kez kuran anayasadır; 1924 Anayasası'nda Anayasa Mahkemesi yoktu. Ekonomide ise planlı kalkınma dönemi başladı; **Devlet Planlama Teşkilatı** anayasal bir kurum hâline geldi ve beş yıllık kalkınma planları uygulandı. 1980'de alınan **24 Ocak Kararları** ile ithal ikameci modelden **dışa açık, ihracata dayalı** serbest piyasa ekonomisine geçiş başladı; bu dönüşüm 1980'lerde Özal hükümetleri döneminde sürdürüldü.
 
-:::ornek Örnek 3 — Karşılaştırma
+:::ornek Örnek 5 — Karşılaştırma
 1961 Anayasası ile ilgili aşağıdakilerden hangisi **söylenemez**?
 
 A) Halkoylamasıyla kabul edilmiştir.
@@ -214,6 +258,8 @@ E) Kadınlara ilk kez seçme ve seçilme hakkı tanınmıştır.
 ---
 Kadınlara milletvekili seçme ve seçilme hakkı **1934**'te, 1924 Anayasası'nda yapılan değişiklikle tanınmıştır. Diğer seçenekler 1961 Anayasası'nın ayırt edici özellikleridir. Bu tür sorularda "ilk kez" ifadesi taşıyan seçenekleri dikkatle kontrol edin. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** "İlk" sorularını bir listede toplayın: 1946 ilk tek dereceli seçim, 1950 iktidarın seçimle ilk kez değişmesi, 1961 halkoylamasıyla kabul edilen ilk anayasa ve ilk anayasa yargısı.
 
 ## 6. Kıbrıs Sorunu
 
@@ -236,6 +282,20 @@ Kıbrıs Barış Harekâtı'nın hukuki dayanağı, 1960 antlaşmalarının Tür
 :::dikkat Sık yapılan hata
 Kıbrıs'taki yönetim biçimleri sırasıyla karıştırılır: **1975 Kıbrıs Türk Federe Devleti** → **1983 Kuzey Kıbrıs Türk Cumhuriyeti**. Barış Harekâtı **1974**'tür; KKTC 1974'te değil **1983**'te ilan edilmiştir. Ayrıca garantör devletler arasında **ABD yoktur**: Türkiye, Yunanistan ve İngiltere.
 :::
+
+:::ornek Örnek 6 — olumsuz kök
+Kıbrıs sorunuyla ilgili aşağıdaki bilgilerden hangisi **yanlıştır**?
+
+A) Kuzey Kıbrıs Türk Cumhuriyeti, Kıbrıs Barış Harekâtı ile aynı yıl ilan edilmiştir.
+B) 1960'ta kurulan Kıbrıs Cumhuriyeti'nin garantör devletleri Türkiye, Yunanistan ve İngiltere'dir.
+C) Kıbrıs Barış Harekâtı'nın hukuki dayanağı garantörlük hakkıdır.
+D) Annan Planı'nı Kıbrıs Türkleri kabul etmiş, Rumlar reddetmiştir.
+E) 1964'teki Johnson Mektubu, Türkiye'nin adaya müdahalesini engellemiştir.
+---
+Kıbrıs Barış Harekâtı 1974'te yapılmış; 1975'te Kıbrıs Türk Federe Devleti, 15 Kasım 1983'te ise Kuzey Kıbrıs Türk Cumhuriyeti ilan edilmiştir. Bu nedenle A yanlıştır. B, C, D ve E tablodaki bilgilerle uyumludur. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kıbrıs kronolojisinde 1959–1960 → 1963 → 1964 → 1974 → 1975 → 1983 → 2004 sırasını kullanın; Federe Devlet ile KKTC'nin yıllarını karıştıran seçenek sık görülür.
 
 ## 7. Soğuk Savaş'ın Sonu ve Yeni Dünya Düzeni
 
@@ -265,6 +325,34 @@ SSCB'nin dağılmasıyla **Azerbaycan, Kazakistan, Kırgızistan, Özbekistan ve
 
 Soğuk Savaş sonrası dünyanın genel özellikleri **küreselleşme**, bilgi ve iletişim teknolojilerindeki hızlı gelişme, ekonomik bütünleşmeler, bölgesel çatışmalar ve uluslararası terörizmdir.
 
+:::ornek Örnek 7 — kavram eşleştirme
+Soğuk Savaş'ın sonu ve sonrasına ait kavramlar ile açıklamaları aşağıda verilmiştir.
+
+I. Glasnost
+
+II. Perestroyka
+
+III. Dayton Antlaşması
+
+a. Bosna-Hersek'teki savaşı sona erdiren antlaşma
+
+b. Gorbaçov döneminde açıklık politikası
+
+c. Gorbaçov döneminde ekonomik ve siyasi yeniden yapılanma politikası
+
+Kavramlarla açıklamaların doğru eşleştirilmesi hangisidir?
+
+A) I-a, II-b, III-c
+B) I-c, II-b, III-a
+C) I-b, II-a, III-c
+D) I-b, II-c, III-a
+E) I-c, II-a, III-b
+---
+Glasnost "açıklık" (I-b), Perestroyka "yeniden yapılanma" anlamına gelir (II-c); ikisi de Gorbaçov'un SSCB'deki politikalarıdır. Dayton Antlaşması (1995) Bosna-Hersek'teki savaşı sona erdirmiştir (III-a). B seçeneği Glasnost ile Perestroyka'nın anlamlarını yer değiştirir; sınavda en sık rastlanan çeldirici budur. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Soğuk Savaş sonrası sorularda Türkiye'nin Türk cumhuriyetlerini ilk tanıyan ülke olduğunu ve kurumların (TİKA, KEİ, TÜRKSOY, Türk Devletleri Teşkilatı) kuruluş yıllarını bilin.
+
 ## 8. Türkiye-Avrupa İlişkileri
 
 | Tarih | Gelişme |
@@ -283,7 +371,7 @@ Soğuk Savaş sonrası dünyanın genel özellikleri **küreselleşme**, bilgi v
 
 Kopenhag Kriterleri; demokrasi, hukukun üstünlüğü, insan hakları ve azınlıkların korunması (siyasi ölçütler), işleyen bir piyasa ekonomisi ve rekabet gücü (ekonomik ölçütler) ile AB mevzuatını üstlenebilme kapasitesini kapsar.
 
-:::ornek Örnek 4 — Kronoloji
+:::ornek Örnek 8 — Kronoloji
 Aşağıdaki gelişmelerden hangisi diğerlerinden **önce** gerçekleşmiştir?
 
 A) Türkiye'nin AB ile Gümrük Birliği'ne girmesi
@@ -294,6 +382,8 @@ E) Tam üyelik müzakerelerinin başlaması
 ---
 Sıralama: Ankara Antlaşması (**1963**) → tam üyelik başvurusu (1987) → Gümrük Birliği (1996) → adaylık (1999) → müzakereler (2005). Türkiye-Avrupa ilişkileri sorularında "ortaklık" (1963), "başvuru" (1987), "Gümrük Birliği" (1996), "aday" (1999) ve "müzakere" (2005) kavramlarını yıllarıyla eşleştirmek yeterlidir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Türkiye-AB sürecini beş anahtar kelimeyle çalışın: ortaklık (1963), başvuru (1987), Gümrük Birliği (1996), adaylık (1999), müzakere (2005).
 
 ## 9. Özet Tablo
 
@@ -310,6 +400,8 @@ Sıralama: Ankara Antlaşması (**1963**) → tam üyelik başvurusu (1987) → 
 **1945** BM (kurucu üye) • **1947** Truman • **1949** NATO kuruldu, Avrupa Konseyi • **1950** iktidar seçimle değişti, Kore • **1952** NATO üyeliği • **1955** Bağdat Paktı, Varşova Paktı, Bandung • **1960/1961** 27 Mayıs ve Anayasa Mahkemesi • **1963** Ankara Antlaşması (AET) • **1964** Johnson Mektubu • **1974** Barış Harekâtı • **1983** KKTC • **1989** Berlin Duvarı • **1991** SSCB dağıldı • **1996** Gümrük Birliği • **1999** adaylık • **2005** müzakere
 :::
 
+**Sınav ipucu:** Tablonun iki sütununu birbirine bağlayın: Her Türkiye gelişmesi için onu tetikleyen dünya olayını bulmak, neden-sonuç sorularında doğru seçeneği hızla gösterir.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -320,7 +412,7 @@ Sıralama: Ankara Antlaşması (**1963**) → tam üyelik başvurusu (1987) → 
 4. **Kronoloji:** Kıbrıs ve AB süreçleri en sık kronoloji sorusu gelen başlıklardır.
 5. **Dünya tarihi bilgi soruları:** II. Dünya Savaşı'nın dönüm noktaları, BM daimi üyeleri, Soğuk Savaş krizleri.
 
-:::ornek Örnek 5 — Kurum-blok eşleştirmesi
+:::ornek Örnek 9 — Kurum-blok eşleştirmesi
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) NATO — Batı Bloku'nun askerî ittifakı
@@ -332,7 +424,7 @@ E) Bandung Konferansı — Doğu Bloku'nun kuruluşu
 Bandung Konferansı (1955), Asya ve Afrika ülkelerinin **bloklar dışında kalma** iradesini ortaya koyduğu ve **Bağlantısızlar Hareketi**'nin temelini atan toplantıdır; Doğu Bloku'nun kuruluşuyla ilgisi yoktur. Diğer eşleştirmeler doğrudur. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 6 — Yorum
+:::ornek Örnek 10 — Yorum
 II. Dünya Savaşı sonrasında Sovyetler Birliği'nin Boğazlarda üs istemesi ve Doğu Anadolu'da toprak talebinde bulunması üzerine Türkiye, Truman Doktrini ve Marshall Planı kapsamında ABD yardımı almış, Kore Savaşı'na asker göndermiş ve NATO'ya üye olmuştur.
 
 Bu bilgilere göre aşağıdakilerden hangisine **ulaşılabilir**?
@@ -351,6 +443,8 @@ Metinde Sovyet tehdidine karşı Türkiye'nin art arda Batı ile yakınlaşan ad
 - Konuyu iki paralel zaman şeridiyle çalışın: üstte dünya, altta Türkiye. Her Türkiye gelişmesini tetikleyen dünya olayını oklarla bağlayın (Yalta → savaş ilanı, Sovyet talepleri → Truman, Kore → NATO, Küba → Jüpiter, Enosis darbesi → Barış Harekâtı, SSCB'nin dağılması → TİKA).
 - Benzer adlı kavramları (Balkan Antantı/Balkan Paktı, Sadabat/Bağdat, 1963 Ankara Antlaşması/1926 ve 1930 Ankara Antlaşmaları) ayrı bir karşılaştırma tablosunda toplayın.
 - Bu konu "Atatürk Dönemi Türk Dış Politikası" konusunun devamıdır; Montrö ve Hatay bilgilerini burada öğrendiklerinizle birlikte tekrar edin.
+
+**Sınav ipucu:** Benzer adlı kavramlarda (Balkan Antantı/Balkan Paktı, Sadabat/Bağdat, farklı Ankara antlaşmaları) önce yılı, sonra tehdidi kontrol edin; çeldiriciler genellikle bu karışıklık üzerine kurulur.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Çağdaş Türk ve Dünya Tarihi Dersi Öğretim Programı ve KPSS Genel Kültür–Tarih kapsamı esas alınarak; Birleşmiş Milletler Antlaşması, 1961 ve 1982 anayasaları, 1963 Ankara Antlaşması ve alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Bazı olayların gün ve ay bilgileri ile yorumlar (ör. Varlık Vergisi'nin değerlendirilmesi) kaynaklara göre farklılık gösterebilir. Yakın döneme ait gelişmeler değişebileceğinden güncel durum için resmî kaynaklar esas alınmalıdır.

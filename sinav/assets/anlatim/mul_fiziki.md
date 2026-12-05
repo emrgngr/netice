@@ -27,6 +27,8 @@ Hangi testlerin uygulanacağı, test sırası, süre ve tekrar barajları, puan 
 
 Bu konunun amacı, hangi test uygulanırsa uygulansın işe yarayan **antrenman bilgisini** vermektir. Aynı bilgiler bazı yazılı sınavlarda ve mülakatlarda da kavram bilgisi olarak sorulur.
 
+**Sınav ipucu:** Bu bölümden gelen yazılı sorularda testlerin hangi motorik özelliği ölçtüğü sorulur (parkur çeviklik ve koordinasyon, şınav-mekik-barfiks kuvvette devamlılık gibi). Barajlar ve puan tabloları kurumdan kuruma değiştiği için güncel kılavuzu esas alın.
+
 ## 2. Motorik Özellikler
 
 Motorik (biyomotor) özellikler, insanın hareket kapasitesini belirleyen temel niteliklerdir. Her fiziki test bunlardan bir veya birkaçını ağırlıklı olarak ölçer; antrenmanı doğru planlamak için önce testin **hangi özelliği** ölçtüğünü bilmek gerekir.
@@ -74,6 +76,8 @@ E) Uzun mesafe sakin tempolu koşu — Anaerobik dayanıklılık
 Uzun süreli, düşük-orta şiddetli koşu, oksijenin yeterli olduğu koşullarda yapılır ve **aerobik** dayanıklılığı geliştirir. Anaerobik dayanıklılık kısa süreli, çok yüksek şiddetli yüklenmelerde öne çıkar. Diğer eşleştirmelerin tamamı doğrudur. **Doğru cevap: E.**
 :::
 
+**Sınav ipucu:** Motorik özellikleri enerji sistemiyle eşleştirin: uzun süreli ve orta şiddetli çalışma aerobik dayanıklılık, kısa ve maksimal çalışma sürat ve anaerobik kapasitedir. Çeviklik yön değiştirme becerisi olarak sorulur.
+
 ## 3. Isınma ve Soğuma
 
 ### Isınmanın amacı ve etkileri
@@ -111,6 +115,8 @@ E) II – I – III
 ---
 Isınma genelden özele ve düşük şiddetten yükseğe ilerler: Önce vücut ısısını artıran hafif tempolu koşu (II), ardından eklem ve kasları hareket genişliğine hazırlayan dinamik germeler (III), en son teste özgü daha yüksek şiddetli hareketler (I). E seçeneğinde dinamik germe yapılmadan hızlanmalara geçildiği için sakatlık riski artar. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Isınma genelden özele ve düşükten yükseğe ilerler: hafif aerobik çalışma → dinamik germe → branşa özgü hareketler. Uzun süreli statik germe ana yüklenmeden önce değil, daha çok soğumada yer alır.
 
 ## 4. Antrenman Prensipleri
 
@@ -152,6 +158,8 @@ E) Süperkompanzasyon
 ---
 Vücut, yapılan çalışmaya özgü uyum sağlar; parkurda başarılı olmak için parkurdaki hareket kalıplarını çalışmak gerekir. Bu, **özellik** prensibidir. Süreklilik düzenli çalışmayı, bireysellik programın kişiye göre hazırlanmasını, geri dönüşüm antrenman bırakılınca kazanımların kaybını, süperkompanzasyon ise dinlenme sonrası aşırı toparlanmayı ifade eder. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Antrenman prensiplerini anahtar kelimelerle ayırın: "yapılan çalışmaya özgü uyum" özellik (özgüllük), "yükün kademeli artırılması" aşamalılık, "bırakınca kazanımların kaybı" geri dönüşüm (tersinirlik) ilkesidir; FITT öğelerinden aynı anda yalnız birini artırmak güvenlidir. FITT: sıklık, şiddet, süre, tür.
 
 ## 5. Nabız ve Antrenman Şiddeti
 
@@ -203,6 +211,8 @@ Adım 4 — Dinlenik nabzı ekleme: 60 + 98 = **158 atım/dk.**
 A seçeneği (140), dinlenik nabız hesaba katılmadan maksimumun %70'i alındığında bulunur (200 × 0,70); bu Karvonen değil, basit yüzde yöntemidir. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Nabız hesabında adımları sırayla uygulayın: maksimum nabız = 220 − yaş; basit yöntemde hedef = maksimum × yüzde; Karvonen'de hedef = (maksimum − dinlenik) × yüzde + dinlenik. Sonucu yuvarlamadan önce işlemi kontrol edin.
+
 ## 6. Kas Kasılma Türleri ve Temel Hareketler
 
 ### Kasılma türleri
@@ -236,6 +246,26 @@ Karın kasları ve kalça bükücüleri çalışır. Boyun elle çekilmez; harek
 ### Parkur ve çeviklik
 
 Parkur hazırlığında; kısa hızlanmalar, koni etrafında yön değiştirme, engel üzerinden adım ve sıçrama, sürünme, denge çalışmaları ve istasyon geçişleri **teknik olarak** çalışılır. Teknik önce yavaş ve doğru öğrenilir, sonra hızlandırılır. Kılavuzda kroki varsa benzer bir düzen kurup tüm parkuru bütün olarak da çalışmak, geçişlerde kaybedilen zamanı azaltır.
+
+:::ornek Örnek 5 — Kavram eşleştirme (kasılma türleri)
+Barfiks çalışan bir adayın hareketinin üç evresi (a–c) ile kas kasılma türleri eşleştirilmek isteniyor.
+
+a) Kollar bükülü hâlde, çene barın üzerindeyken 5 saniye beklemek
+b) Barın altından başlayıp kendini yukarı çekmek
+c) Barın üstünden yaklaşık 4 saniyede kontrollü biçimde aşağı inmek
+
+Doğru eşleştirme aşağıdakilerden hangisidir?
+
+A) a-Konsantrik, b-İzometrik, c-Eksantrik
+B) a-Eksantrik, b-Konsantrik, c-İzometrik
+C) a-İzometrik, b-Eksantrik, c-Konsantrik
+D) a-İzometrik, b-Konsantrik, c-Eksantrik
+E) a-Konsantrik, b-Eksantrik, c-İzometrik
+---
+Pozisyonda beklerken kas boyu **değişmez**; bu izometrik kasılmadır (a). Kendini yukarı çekerken çalışan sırt ve kol kasları **kısalır**; bu konsantrik kasılmadır (b). Kontrollü inişte kas gerilim altındayken **uzar**; bu eksantrik kasılmadır (c). Negatif barfiks olarak bilinen yavaş iniş çalışması bu nedenle eksantrik ağırlıklıdır ve gecikmiş kas ağrısının en çok görüldüğü evredir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Kasılma türlerinde kas boyuna bakın: değişmiyorsa izometrik, kısalıyorsa konsantrik, gerilim altında uzuyorsa eksantrik. Şınav ve barfiks için çalışan başlıca kaslar ve gelişim basamakları da sorulabilir.
 
 ## 7. Antrenman Yöntemleri ve Planlama
 
@@ -287,7 +317,7 @@ Ardışık iki günde aynı kas grubuna yüksek yük bindirmemek, ağır günler
 
 Her antrenmanda yapılan çalışma, süre, tekrar, nabız ve hissedilen zorluk not edilir. Günlük; gelişimi somut olarak görmeyi, aşamalılığı planlamayı ve aşırı antrenman belirtilerini erken fark etmeyi sağlar.
 
-:::ornek Örnek 5 — Hacim hesabı ve aşamalılık
+:::ornek Örnek 6 — Hacim hesabı ve aşamalılık
 Bir aday ilk hafta 3 set × 10 tekrar şınav yapıyor. Aşamalılık ilkesine göre ikinci hafta yalnızca tekrar sayısını artırarak 3 set × 12 tekrara geçiyor. İkinci haftadaki antrenman başına toplam tekrar, ilk haftaya göre kaç artmıştır?
 
 A) 2
@@ -298,6 +328,8 @@ E) 36
 ---
 İlk hafta: 3 × 10 = 30 tekrar. İkinci hafta: 3 × 12 = 36 tekrar. Artış: 36 − 30 = **6 tekrar.** A seçeneği (2) yalnızca set başına artışı verir; E (36) ise ikinci haftanın toplamıdır, artış değildir. Artışın yaklaşık %20 olması, şınav gibi vücut ağırlığıyla yapılan bir harekette başlangıç düzeyi için makul kabul edilebilir; ancak her ilerleme, tekniğin bozulmadığı koşulda yapılmalıdır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Hacim hesabı (set × tekrar) ve haftalık artış sorularında yüzdeyi önceki haftanın değerine göre hesaplayın; interval, devre ve pliometrik yöntemleri tanımlarıyla ayırın. Tapering, sınav öncesinde yükün azaltılmasıdır.
 
 ## 8. Sakatlıktan Korunma ve Aşırı Antrenman
 
@@ -346,7 +378,7 @@ Yüklenme ile toparlanma arasındaki denge bozulduğunda ortaya çıkar. Belirti
 Hazırlığa geç başlayan adaylar son haftalarda hacmi ve şiddeti birden artırarak açığı kapatmaya çalışır. Sonuç genellikle sakatlık ya da teste yorgun girmektir. Kuvvet ve dayanıklılık uyumu haftalar içinde oluşur; son günlerde yapılan ağır yükleme gelişim sağlamaz, yalnızca yorgunluk biriktirir. Sınava yakın dönemde doğru strateji **tapering**dir: hacmi azalt, kısa ve kaliteli tekrarlarla tempoyu koru, iyi uyu.
 :::
 
-:::ornek Örnek 6 — Mesafe artışı
+:::ornek Örnek 7 — Mesafe artışı
 Bir aday bu hafta toplam 20 km koşmuştur. Haftalık mesafeyi bir önceki haftaya göre yaklaşık %10'dan fazla artırmama kuralına uyarsa gelecek hafta en fazla yaklaşık kaç km koşmalıdır?
 
 A) 20
@@ -358,7 +390,7 @@ E) 40
 20 km'nin %10'u: 20 × 0,10 = 2 km. Gelecek hafta için üst sınır yaklaşık 20 + 2 = **22 km.** C (25) %25, D (30) %50, E (40) %100 artış demektir; bunlar sakatlık riskini belirgin biçimde yükseltir. A ise artış yapmamayı ifade eder; kural bir üst sınırdır, ancak soru en fazla değeri sormaktadır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Isınmaya uygunluk
+:::ornek Örnek 8 — Isınmaya uygunluk
 Aşağıdakilerden hangileri ısınma bölümüne uygun çalışmalardır?
 
 I. Hafif tempolu koşu
@@ -373,6 +405,22 @@ E) I, II ve III
 ---
 Isınma, vücudu kademeli olarak yüklenmeye hazırlar. Hafif tempolu koşu (I) ve dinamik germeler (II) bu amaca uygundur. Maksimal ağırlık denemesi (III) ise ısınmanın değil, ana bölümün en yüksek şiddetli çalışmasıdır; ısınma sırasında yapılması sakatlık riski taşır. **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 9 — Vaka/senaryo (yumuşak doku yaralanması)
+Parkur antrenmanında koni etrafında dönerken ayak bileğini burkan bir aday, bileğinde ağrı ve hafif şişlik hissediyor; ayağına kısmen yük verebiliyor, belirgin şekil bozukluğu ve uyuşma yok.
+
+İlk saatlerde yapılabilecek en uygun uygulama aşağıdakilerden hangisidir?
+
+A) Antrenmanı bırakmak, buzu bir bez içinde kısa aralıklarla uygulamak, bileği dolaşımı engellemeyecek sıkılıkta sarmak ve ayağı kalp seviyesinin üzerine kaldırmak
+B) Ağrının geçmesi için bileği sıcak suya koyup antrenmana devam etmek
+C) Buzu doğrudan cilde uzun süre kesintisiz uygulamak
+D) Bileği olabildiğince sıkı sararak kan akışını tamamen kesmek
+E) Şişliği azaltmak için hemen yoğun koşu ve sıçrama çalışması yapmak
+---
+Burkulma gibi yumuşak doku yaralanmalarında ilk saatlerdeki temel adımlar **dinlenme, soğuk uygulama, bandaj (kompresyon) ve yükseltmedir.** A bu dört adımı doğru biçimde içerir. B, ilk saatlerde sıcak uygulamayı ve yük altında devam etmeyi önerir. C, buzun doğrudan ve uzun süre uygulanmasıyla soğuk yanığı riskine yol açar. D, bandajın dolaşımı engellememesi kuralını ihlal eder. E ise yaralı bölgeye yük bindirir. Şiddetli ağrı, şekil bozukluğu, hiç yük verememe veya uyuşma olsaydı hekime başvurmak gerekirdi. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Sakatlık sorularında haftalık yük artışını yaklaşık %10 ile sınırlama kuralı ve burkulmada dinlenme–soğuk–bandaj–yükseltme sırası öne çıkar. Aşırı antrenmanın çözümü daha çok çalışmak değil, yükü azaltıp toparlanmayı artırmaktır.
 
 ## 9. Özet Tablo
 
@@ -403,6 +451,8 @@ Isınma, vücudu kademeli olarak yüklenmeye hazırlar. Hafif tempolu koşu (I) 
 **Kılavuzu oku, hekime danış, ısın, kademeli artır, dinlen.** Sayılar: **220 − yaş**, **15 sn × 4**, **15–30 sn** germe, haftalık **%10**. Kasılma: plank = **izometrik**, yukarı = **konsantrik**, iniş = **eksantrik**. Unutma: Gelişim antrenmanda değil, **dinlenmede** gerçekleşir.
 :::
 
+**Sınav ipucu:** Özet tablodaki formülleri (220 − yaş, Karvonen, hacim = set × tekrar) ve kavram tanımlarını ayrı ayrı tekrar edin; işlem soruları formül, yorum soruları tanım bilgisini ölçer.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Yazılı sınavlarda sık görülen soru tipleri
@@ -414,7 +464,7 @@ Isınma, vücudu kademeli olarak yüklenmeye hazırlar. Hafif tempolu koşu (I) 
 5. **Sıralama:** Isınma sırası, ilk müdahale adımları.
 6. **Güvenlik ve tutum:** "Kurumların parkur süreleriyle ilgili en doğru yaklaşım" → güncel kılavuz; "ağrıya rağmen devam" → yanlış.
 
-:::ornek Örnek 8 — Nabız aralığı
+:::ornek Örnek 10 — Nabız aralığı
 "220 − yaş" formülüne göre 25 yaşındaki bir adayın tahmini maksimum nabzının %60–70'i aralığındaki hedef nabız yaklaşık hangisidir?
 
 A) 105–115
@@ -433,6 +483,8 @@ Maksimum nabız: 220 − 25 = 195. Alt sınır: 195 × 0,60 = 117. Üst sınır:
 - Düzenli aralıklarla kendi kendinize **deneme testi** yapın; sonuçları günlüğe yazın.
 - Sağlık sorununuz varsa veya uzun süredir hareketsizseniz, programa başlamadan **hekim kontrolünden** geçin.
 - Sınav günü beslenme, sıvı, uyku ve stres yönetimi için "Sağlık, beslenme ve sınav günü hazırlığı" konusunu da çalışın.
+
+**Sınav ipucu:** İşlem sorularında ara sonuçları yazarak ilerleyin; yorum sorularında ise "güvenli, kademeli ve bireye uygun" ilkesine aykırı seçenekleri ilk turda eleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; spor bilimleri ve antrenman bilgisi alanında genel kabul görmüş temel bilgiler (motorik özellikler, antrenman prensipleri, nabız temelli şiddet belirleme, kas kasılma türleri, sakatlıktan korunma) esas alınarak özgün biçimde hazırlanmıştır. "220 − yaş" formülü ve "%10 kuralı" yaklaşık, pratik rehberlerdir; bireysel farklılıklar bulunabilir. Bu metin tıbbi tavsiye değildir; sağlık sorunu olanlar antrenmana başlamadan hekime danışmalıdır. Fiziki yeterlilik testlerinin türleri, uygulama kuralları, süre ve puan değerleri ile boy-kilo şartları kurumdan kuruma ve yıldan yıla değiştiğinden, her zaman ilgili kurumun güncel ilan ve kılavuzunu esas alın.

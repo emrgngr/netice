@@ -28,6 +28,8 @@ Yanlış seçenekler genellikle cümlenin büyük kısmını doğru aktarır ve 
 | Sözcük | de **deur** | pencere |
 | Çatı | Het huis **wordt** gebouwd. | Evi inşa ediyor. |
 
+**Sınav ipucu:** Doğru şık kaynak cümlenin her öğesini (kim, ne, ne zaman, ne kadar, olumlu mu) korur; tek bir öğesi değişmiş şık, ne kadar doğal görünürse görünsün yanlıştır.
+
 ## 2. Temel Yapı Farkları
 
 ### Kelime sırası
@@ -64,6 +66,8 @@ Hollandacada ilgi cümlesi ismin **arkasından** gelir; Türkçede ise ismin **�
 
 İlgi zamirinin cümle içindeki görevini (özne mi nesne mi) bulmak için yan cümlede başka bir özne olup olmadığına bakın: *De man **die** mij helpt* (bana yardım eden adam) ↔ *De man **die ik** help* (yardım ettiğim adam).
 
+**Sınav ipucu:** Hollandaca yan cümlede fiil sondadır; Türkçeye çevirirken *omdat, toen, als* gibi bağlaçları "-dığı için, -dığında, -se" eklerine, *die / dat* ilgi cümlelerini sıfat-fiile dönüştürün.
+
 ## 3. Zamanların Eşleştirilmesi
 
 | Hollandaca yapı | Örnek | Türkçe karşılık |
@@ -86,6 +90,8 @@ Hollandacada ilgi cümlesi ismin **arkasından** gelir; Türkçede ise ismin **�
 3. **Şimdiki zaman gelecek anlamı taşıyabilir.** Cümlede *morgen, volgende week, straks, over een uur* gibi bir zaman ifadesi varsa presens, Türkçede **gelecek zaman** ile çevrilir: *De vergadering begint morgen om negen uur.* = "Toplantı yarın saat dokuzda başlayacak."
 4. **Edilgen + gelecek zarfı:** *Het museum wordt volgend jaar gerenoveerd.* = "Müze gelecek yıl yenilenecek."
 
+**Sınav ipucu:** Önce yüklemin zamanını belirleyin; *al + süre + presens* "-dır …-yor", perfectum çoğu zaman "-dı", plusquamperfectum "-mıştı" ile karşılanır.
+
 ## 4. Süre İfadeleri: al, sinds, geleden, over, pas, nog
 
 Bu küçük sözcükler çeviri sorularında en sık bozulan ayrıntılardır.
@@ -106,9 +112,23 @@ Bu küçük sözcükler çeviri sorularında en sık bozulan ayrıntılardır.
 
 *al + süre* yapısında Hollandaca **şimdiki zaman** kullanır, Türkçede de "-dır -yor" çevirisi yapılır. Bu cümleyi "iki yıl yaşadım" diye geçmiş zamanla çevirmek, durumun hâlâ sürdüğü bilgisini kaybettirir.
 
+:::ornek Örnek 1 — Hollandaca → Türkçe (süre ifadesinin yönü)
+"Over drie maanden verhuizen we naar Utrecht." cümlesinin en uygun Türkçe karşılığı hangisidir?
+
+A) Üç ay önce Utrecht'e taşındık.
+B) Üç aydır Utrecht'te yaşıyoruz.
+C) Üç ay sonra Utrecht'ten taşınıyoruz.
+D) Üç ay sonra Utrecht'e taşınıyoruz.
+E) Utrecht'e taşınmamızın üzerinden üç ay geçti.
+---
+*over* + süre "… sonra" (şimdiden ileriye) demektir; *naar* "-e" yönünü bildirir; şimdiki zaman (*verhuizen*) bu bağlamda planlanmış geleceği anlatır: "Üç ay sonra Utrecht'e taşınıyoruz." A ve E süreyi geçmişe çevirir (*drie maanden geleden* olurdu). B *al drie maanden* yapısının çevirisidir. C süre ve zamanı doğru verir ama yönü ters çevirir (Utrecht'**ten**; *uit Utrecht* olurdu). **Doğru cevap: D.**
+:::
+
 :::dikkat Sık yapılan hata: Süre ifadesinin yönünü ters çevirmek
 *over twee weken* "iki hafta **sonra**", *twee weken geleden* "iki hafta **önce**", *al twee weken* "iki **haftadır**" demektir. *over* sözcüğü "hakkında" anlamını da taşıdığı için öğrenci süreyle kullanıldığında "sonra" anlamını gözden kaçırabilir. Ayrıca *voor* sözcüğü zaman ifadesinde "önce" anlamındadır (*voor het examen* = sınavdan önce), ama "önce" bir süreyle birlikte söyleniyorsa *geleden* kullanılır (*een uur geleden* = bir saat önce). Seçeneklerde süreyi, birimi (gün / ay / yıl) ve yönü (önce / sonra / -dır) ayrı ayrı kontrol edin.
 :::
+
+**Sınav ipucu:** Süre sözcüğünün yönünü kontrol edin: *over* "sonra", *geleden* "önce", *al* "-dır", *sinds* "-den beri"; birimi (gün, ay, yıl) de ayrıca karşılaştırın.
 
 ## 5. Modal Fiiller ve Kibarlık Kalıpları
 
@@ -140,6 +160,22 @@ Ayrımlar:
 | Hoe kom ik bij / naar het station? | İstasyona nasıl gidebilirim? |
 | Hoe laat …? | Saat kaçta …? |
 
+:::ornek Örnek 2 — Anlamca en yakın cümle (modal fiiller)
+"Je hoeft morgen niet te komen."
+
+Bu cümleye anlamca **en yakın** Hollandaca cümle hangisidir?
+
+A) Je moet morgen niet komen.
+B) Je mag morgen niet komen.
+C) Je kunt morgen niet komen.
+D) Je wilt morgen niet komen.
+E) Het is niet nodig dat je morgen komt.
+---
+*niet hoeven te* "-mesine gerek yok" demektir: "Yarın gelmene gerek yok." E aynı anlamı *niet nodig* "gerekli değil" ile verir. A (*moet niet*) "gelmemelisin", B (*mag niet*) "gelemezsin, gelmen yasak" anlamındadır; ikisi de gelmeyi engeller, oysa kaynak cümle yalnızca zorunluluğu kaldırır. C bir olanaksızlık ("gelemezsin"), D bir istek ("gelmek istemiyorsun") bildirir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** *moet niet* "-memeli", *hoeft niet te* "-mesine gerek yok", *mag niet* "yasak" demektir; bu üçlü çeviri sorularında birbirinin yerine konarak çeldirici yapılır.
+
 ## 6. Edilgen Çatı, laten ve er
 
 ### Edilgen
@@ -158,6 +194,8 @@ Türkçeye çeviride edilgen bazen etken yapılarak daha doğal hâle getirilebi
 - *Er is / Er zijn* = "var": *Er zijn veel toeristen in de stad.* → Şehirde çok turist var.
 - *Ik heb er twee.* → İki tane var (nicelik *er*'i çevrilmez).
 - *Ik denk erover na.* → Bunu düşünüyorum.
+
+**Sınav ipucu:** Edilgen cümlede "tarafından" anlamı *door* ile gelir; *laten* + mastar "yaptırmak" anlamındadır ve eylemi yapan kişiyi değiştirir.
 
 ## 7. Bağlaçlar ve Mantık İlişkileri
 
@@ -194,6 +232,8 @@ Bağlacın mantığı (neden mi, karşıtlık mı, koşul mu?) çeviri soruları
 
 **noch … noch** cümlesinin fiili olumludur ama anlamı olumsuzdur; Türkçede "ne … ne" yapısıyla birlikte fiil olumlu kalır ("ne kahve ne çay içerim"). Bunu "hem kahve hem çay içerim" ile karıştıran seçenek, olumsuzluğu tamamen siler.
 
+**Sınav ipucu:** Bağlacın mantık ilişkisini (sebep, sonuç, karşıtlık, koşul) Türkçe adlandırın; *want* ile *omdat* aynı anlamı taşısa da kelime sırası farklıdır.
+
 ## 8. Olumsuzluk ve Kapsam
 
 Olumsuzluk sözcüklerinin her biri farklı bir anlam rengi taşır; seçenekler bu renkleri birbirinin yerine koyar.
@@ -219,9 +259,23 @@ Bu sözcükler **hemen yanındaki** öğeyi niteler; yerleri değişince anlam d
 - *Ook **mijn vader** komt.* → Babam **da** geliyor. ↔ *Mijn vader komt ook **morgen**.* → Babam yarın da geliyor.
 - *Zelfs **de leraar** wist het antwoord niet.* → Öğretmen **bile** cevabı bilmiyordu.
 
+:::ornek Örnek 3 — Hatalı çeviriyi bulma (olumsuzluk ve kapsam)
+Aşağıdaki Hollandaca–Türkçe eşleştirmelerinin hangisinde çeviri **hatalıdır**?
+
+A) Niemand heeft de brief gelezen. — Mektubu kimse okumadı.
+B) We hebben geen melk meer. — Sütümüz kalmadı.
+C) Alleen mijn zus spreekt Duits. — Yalnızca kız kardeşim Almanca konuşuyor.
+D) Hij heeft het boek nog niet gelezen. — Kitabı artık okumuyor.
+E) Zelfs mijn opa gebruikt een smartphone. — Dedem bile akıllı telefon kullanıyor.
+---
+*nog niet* "henüz … değil" demektir: "Kitabı henüz okumadı." D'deki "artık okumuyor" çevirisi *niet meer* yapısına aittir ve "önce vardı, şimdi yok" anlamı katar. A'da *niemand* olumlu fiille birlikte Türkçeye olumsuz fiille aktarılmıştır. B'de *geen … meer* "artık … yok" anlamıyla doğru çevrilmiştir. C'de *alleen* özneyi, E'de *zelfs* özneyi nitelemiş ve doğru öğeye bağlanmıştır. **Doğru cevap: D.**
+:::
+
 :::dikkat Sık yapılan hata: Olumsuzluğu ya da kapsamı kaçırmak
 Uzun bir cümlede tek bir *niet*, *geen* ya da *nog* kolayca gözden kaçar. Seçenekler arasında biri olumlu biri olumsuz iki benzer çeviri varsa, kaynak cümleyi yeniden tarayıp olumsuzluk sözcüklerini **işaretleyin**. *niemand, niets, nergens, nooit, noch* gibi sözcüklerde Hollandaca fiil olumlu göründüğü hâlde Türkçe çeviri **olumsuz fiil** gerektirir. *alleen, ook, zelfs* sözcüklerinin **hangi öğeye** bağlı olduğunu (özneye mi, nesneye mi, zamana mı) kontrol edin.
 :::
+
+**Sınav ipucu:** *niemand, niets, nooit* içeren Hollandaca cümle Türkçeye olumsuz fiille çevrilir; *alleen, ook, zelfs* sözcüklerinin hangi öğeye bağlandığını mutlaka kontrol edin.
 
 ## 9. Karşılaştırma ve Derece
 
@@ -232,6 +286,20 @@ Uzun bir cümlede tek bir *niet*, *geen* ya da *nog* kolayca gözden kaçar. Se�
 - *Het is **te** duur.* → **Fazla / çok** pahalı (olumsuz değerlendirme: alınamayacak kadar).
 - *Hoe meer je oefent, hoe beter je spreekt.* → **Ne kadar** çok pratik yaparsan **o kadar** iyi konuşursun.
 - *Dit is het hoogste gebouw van de stad.* → Bu, şehrin en yüksek binasıdır.
+
+:::ornek Örnek 4 — Türkçe → Hollandaca (karşılaştırma)
+"Bu kitap o kitaptan çok daha ilginç." cümlesinin en uygun Hollandaca karşılığı hangisidir?
+
+A) Dit boek is even interessant als dat boek.
+B) Dat boek is veel interessanter dan dit boek.
+C) Dit boek is het interessantste boek.
+D) Dit boek is te interessant.
+E) Dit boek is veel interessanter dan dat boek.
+---
+"-den çok daha" yapısı *veel* + sıfatın karşılaştırma biçimi + *dan* ile kurulur: *Dit boek is veel interessanter dan dat boek.* A eşitlik bildirir ("o kadar ilginç"). B ögelerin yerini değiştirerek üstün olanı "o kitap" yapar. C en üstünlük derecesidir ("en ilginç kitap") ve kıyaslanan öge kaybolmuştur. D'deki *te* "fazla, aşırı" anlamında olumsuz bir değerlendirme katar. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Karşılaştırmada üstün olan öğeyi, kıyaslananı (*dan*'dan sonra) ve dereceyi (*veel*, *even … als*, *te*) ayrı ayrı eşleyin.
 
 ## 10. Adım Adım Çözüm Yöntemi
 
@@ -247,9 +315,11 @@ Her çeviri sorusunda aşağıdaki sırayı uygulayın; her adım bir ya da iki 
 
 Türkçeden Hollandacaya sorularında aynı listeyi ters yönde kullanın; ayrıca seçeneklerdeki **dil bilgisi hatalarını** (yan cümlede fiilin yeri, *de/het*, *niet/geen*, yardımcı fiil) arayın. Anlamca doğru görünen ama dil bilgisi bakımından bozuk seçenek doğru olamaz.
 
+**Sınav ipucu:** Adımları her soruda aynı sırayla uygulayın; yöntem alışkanlık hâline geldiğinde zaman baskısı altında yapılan hatalar belirgin biçimde azalır.
+
 ## 11. Çözümlü Örnekler
 
-:::ornek Örnek 1 — Hollandaca → Türkçe (zaman ve süre)
+:::ornek Örnek 5 — Hollandaca → Türkçe (zaman ve süre)
 "Mijn zus woont al vijf jaar in Rotterdam, maar ze heeft nog nooit het Rijksmuseum bezocht." cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Kız kardeşim beş yıl Rotterdam'da yaşadı ama Rijksmuseum'u hiç ziyaret etmedi.
@@ -261,7 +331,7 @@ E) Kız kardeşim beş yıl önce Rotterdam'a taşındı ama Rijksmuseum'u artı
 *al vijf jaar* + şimdiki zaman (*woont*) "beş yıldır … yaşıyor" anlamına gelir; durum hâlâ sürmektedir. *nog nooit … bezocht* "şimdiye kadar hiç ziyaret etmedi" demektir. *maar* (ama) karşıtlığı korunmalıdır. A geçmiş zaman kullanarak durumun sürdüğü bilgisini kaybettirir. C süreyi "sonra" yönüne çevirir ve olumsuzluğu siler. D olumsuzluğu siler (*nog nooit* → sık sık) ve bağlacı *en* gibi çevirir. E *al vijf jaar*'ı "beş yıl önce" (*vijf jaar geleden*) gibi, *nog nooit*'i ise "artık değil" (*niet meer*) gibi çevirir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 2 — Hollandaca → Türkçe (ilgi cümlesi ve roller)
+:::ornek Örnek 6 — Hollandaca → Türkçe (ilgi cümlesi ve roller)
 "De journalist die gisteren met de minister heeft gesproken, schrijft een artikel over de nieuwe wet." cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Dün bakanla görüşen gazeteci, yeni yasa hakkında bir makale yazıyor.
@@ -273,7 +343,7 @@ E) Yarın bakanla görüşecek olan gazeteci, eski yasa hakkında bir makale yaz
 Ana cümle: *De journalist … schrijft een artikel over de nieuwe wet* (gazeteci yeni yasa hakkında bir makale yazıyor). İlgi cümlesi *die gisteren met de minister heeft gesproken*: *die* yan cümlenin öznesidir ve *de journalist*'e döner; *met de minister* "bakanla" demektir → "dün bakanla görüşen (gazeteci)". Yan cümledeki *heeft gesproken* (perfectum) Türkçede sıfat-fiile dönüşür. B rolleri tersine çevirir (görüşmeyi yapan ve makaleyi yazan bakanmış gibi); bu, ilgi cümlelerindeki en klasik tuzaktır. C ana cümlenin öznesini ve eylemini değiştirir. D ana yüklemin zamanını (*schrijft* → yazmıştı) bozar. E zamanı (*gisteren* → yarın) ve sıfatı (*nieuwe* → eski) değiştirir. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 3 — Hollandaca → Türkçe (kiplik)
+:::ornek Örnek 7 — Hollandaca → Türkçe (kiplik)
 "Studenten hoeven hun studentenkaart niet mee te nemen, maar ze mogen in de bibliotheek niet eten." cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Öğrenciler öğrenci kartlarını yanlarında getirmemeli ve kütüphanede yemek yemelidir.
@@ -285,7 +355,7 @@ E) Öğrenciler kütüphanede yemek yemedikleri sürece öğrenci kartlarını g
 *niet hoeven te* "-mesine gerek yok" demektir; *mag niet* (çoğulda *mogen niet*) yasak bildirir: "-emez, -mesi yasak". *meenemen* ayrılabilen fiildir ve *te* araya girmiştir (*mee te nemen* — yanında getirmek/götürmek). A *hoeven niet*'i "-memeli" (*moeten niet*) gibi çevirir ve ikinci yasağı emre dönüştürür. B iki kipliği de tersine çevirir. D ikinci kısmın olumsuzluğunu siler. E iki ayrı bilgiyi bir koşul ilişkisine (*tenzij / zolang*) dönüştürür; kaynakta koşul yoktur, *maar* karşıtlık bildirir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 4 — Türkçe → Hollandaca (bağlaç ve kelime sırası)
+:::ornek Örnek 8 — Türkçe → Hollandaca (bağlaç ve kelime sırası)
 "Trafik çok yoğun olduğu için toplantıya geç kaldık." cümlesinin en uygun Hollandaca karşılığı hangisidir?
 
 A) Hoewel het verkeer erg druk was, kwamen we te laat op de vergadering.
@@ -297,7 +367,7 @@ E) Omdat we te laat op de vergadering kwamen, was het verkeer erg druk.
 "-dığı için" neden bildirir: *omdat*. Yan cümlede çekimli fiil sona gider (*omdat het verkeer erg druk **was***), yan cümle başta olduğu için ana cümle fiille başlar (*kwamen we te laat*). *te laat komen* "geç kalmak" demektir. A *hoewel* (-e rağmen) ile mantığı karşıtlığa çevirir. C'de iki sıra hatası vardır: yan cümlede fiil sona gitmemiş, ana cümlede devrik yapı kurulmamıştır. D sonucu tersine çevirir (*op tijd* = zamanında). E neden ile sonucun yerini değiştirir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 5 — Türkçe → Hollandaca (edilgen ve zaman)
+:::ornek Örnek 9 — Türkçe → Hollandaca (edilgen ve zaman)
 "Bu köprü iki yıl önce bir Türk şirketi tarafından inşa edildi." cümlesinin en uygun Hollandaca karşılığı hangisidir?
 
 A) Deze brug wordt over twee jaar door een Turks bedrijf gebouwd.
@@ -309,7 +379,7 @@ E) Deze brug heeft twee jaar geleden een Turks bedrijf gebouwd.
 Türkçe cümle **edilgen** (inşa edildi), **geçmiş** (iki yıl önce) ve eylemi yapanı belirtilmiş (tarafından) bir cümledir. Hollandacada geçmiş edilgen *werd* + ortaç, "iki yıl önce" *twee jaar geleden*, "tarafından" *door* ile verilir. A zamanı geleceğe çevirir (*over twee jaar* = iki yıl sonra). B etken yapıya geçer ve *al twee jaar* ile "iki yıldır inşa ediyor" anlamı verir. D'de *voor* "için" demektir: "bir Türk şirketi için inşa edildi" anlamı çıkar. E'de *heeft … gebouwd* etken yapıdır; cümle "Bu köprü iki yıl önce bir Türk şirketini inşa etti" gibi rolleri tersine çeviren anlamsız bir yapıya dönüşür. *een Turks bedrijf* öbeğinde sıfatın eksiz olduğuna dikkat edin (*het bedrijf*). **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Türkçe → Hollandaca (çift bağlaç ve olumsuzluk)
+:::ornek Örnek 10 — Türkçe → Hollandaca (çift bağlaç ve olumsuzluk)
 "Ne kardeşim ne de ben toplantıdan haberdardık." cümlesinin en uygun Hollandaca karşılığı hangisidir?
 
 A) Zowel mijn broer als ik wisten van de vergadering.
@@ -321,7 +391,7 @@ E) Noch mijn broer noch ik wisten niet van de vergadering.
 "Ne … ne" yapısının Hollandaca karşılığı **noch … noch**'tur ve fiil olumlu kalır: *Noch mijn broer noch ik wisten van de vergadering.* (*weten van* = -den haberdar olmak.) A *zowel … als* ile "hem … hem" anlamı vererek olumsuzluğu tamamen siler. B yalnızca bir kişiyi olumsuzlar. D *óf … óf* ile "ya … ya" anlamı verir. E'de *noch … noch* ile birlikte *niet* kullanılmıştır; *noch … noch* olumsuzluğu zaten taşıdığından ikinci bir *niet* eklemek standart Hollandacada hatadır (çift olumsuzluk). **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Hollandaca → Türkçe (laten ve saat)
+:::ornek Örnek 11 — Hollandaca → Türkçe (laten ve saat)
 "Ik laat mijn fiets morgen om half negen bij de fietsenmaker repareren." cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Bisikletimi yarın saat sekiz buçukta bisiklet tamircisinde tamir ettireceğim.
@@ -332,6 +402,8 @@ E) Bisiklet tamircisi yarın saat sekiz buçukta bisikletimi bana geri verecek.
 ---
 *laten* + mastar "yaptırmak" demektir: *laat … repareren* = tamir ettirmek. *morgen* ile birlikte şimdiki zaman gelecek anlamı verir: "ettireceğim". *half negen* "dokuzun yarısı", yani **8.30**'dur. B saati İngilizce/Türkçe mantıkla 9.30 olarak çevirir. C *laten*'in "yaptırma" anlamını kaldırıp eylemi konuşana yükler. D zamanı geçmişe çevirir. E cümlenin eylemini (tamir ettirme) "geri verme" ile değiştirir. *bij de fietsenmaker* "bisiklet tamircisinde" anlamındadır. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Çözümlü örneklerde her çeldiricinin hangi öğeyi değiştirdiğini (zaman, yön, kişi, olumsuzluk) not edin; çeldirici türleri sınavda tekrar eder.
 
 ## 12. Özet Tablo
 
@@ -356,6 +428,8 @@ E) Bisiklet tamircisi yarın saat sekiz buçukta bisikletimi bana geri verecek.
 "Tek ayrıntı, tek eleme." Doğru şık her anlam öğesini korur; yanlış şıklar genellikle yalnızca bir öğeyi bozar. Her soruda sırayla şu altı öğeyi kontrol edin: **zaman, olumsuzluk, roller (kim kime), bağlaç, kiplik, sayı-süre-saat.** Kısa ezberler: *al + süre = -dır*, *geleden = önce*, *over = sonra*; *hoeft niet te = gerek yok*, *mag niet = yasak*; *laten = yaptırmak*; *noch … noch + olumlu fiil*; *half negen = 8.30*.
 :::
 
+**Sınav ipucu:** Tabloyu iki yönlü çalışın: Hollandaca yapıyı görünce Türkçesini, Türkçe yapıyı görünce Hollandacasını söyleyebilmelisiniz.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS Hollandaca'da soru türlerinin dağılımı, soru sayısı ve süre için **güncel ÖSYM kılavuzu** ile ÖSYM'nin yayımladığı örnek ve çıkmış sorular esas alınmalıdır. Bu uygulamadaki çeviri soruları iki yönde hazırlanmıştır: Hollandaca cümlenin Türkçe karşılığı ve Türkçe cümlenin Hollandaca karşılığı.
@@ -377,6 +451,8 @@ YDS Hollandaca'da soru türlerinin dağılımı, soru sayısı ve süre için **
 - Bağlaç, süre ve kiplik tablolarını kendi örnek cümlelerinizle bir deftere geçirin.
 - Bu uygulamadaki çeviri sorularını çözerken her yanlış seçeneğin **hangi öğeyi** bozduğunu yazın; bir süre sonra hangi tuzağa daha sık düştüğünüzü görürsünüz.
 - Temel dil bilgisi (*nl_gramer*) ve kelime (*nl_kelime*) anlatımlarıyla birlikte çalışın: çeviri soruları bu iki konunun birleşimidir.
+
+**Sınav ipucu:** Şıkları dikey karşılaştırın: önce bütün şıklarda yüklemi, sonra süre ve olumsuzluk sözcüklerini, en son bağlaçları kontrol edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, standart Hollandaca ve standart Türkçenin genel kabul gören dil bilgisi kuralları (Algemene Nederlandse Spraakkunst çizgisindeki betimlemeler, Nederlandse Taalunie yazım kuralları; Türkçe için TDK yazım kuralları) ile çeviri sorularının genel çözüm ilkeleri esas alınarak özgün olarak hazırlanmıştır. Örnek cümleler ve sorular bu anlatım için yazılmıştır. YDS Hollandaca'nın soru türleri, sayısı ve biçimi için güncel ÖSYM kılavuzuna başvurunuz.

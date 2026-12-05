@@ -23,6 +23,8 @@ Bu alanda üç yapıyı ayırt etmek gerekir:
 
 Bu konunun çalışma mantığı şudur: Phrasal verb'leri tek tek liste hâlinde ezberlemek yerine **anlam gruplarına** ayırın ve her birini bir örnek cümle içinde öğrenin. Fiil + edat kalıplarını ise edata göre gruplayın (on alanlar, in alanlar, of alanlar...). Böylece sınavda aynı fiilin beş farklı parçacıkla verildiği seçenekleri hızla ayırt edebilirsiniz.
 
+**Sınav ipucu:** Phrasal verb sorularında fiilin kendi anlamından çok **parçacığın** taşıdığı anlama odaklanın (*up* tamamlama/artış, *down* azalma/çöküş, *out* tükenme/ortaya çıkma, *off* ayrılma/iptal). Parçacık anlamı, bilmediğiniz bir öbeği tahmin etmenizi sağlar.
+
 ## 2. Phrasal Verb'lerin Dil Bilgisi
 
 ### Geçişli ve geçişsiz phrasal verb'ler
@@ -61,6 +63,27 @@ Geçişli phrasal verb'ler ve prepositional verb'ler edilgen yapılabilir; parç
 Ayrılabilen phrasal verb'lerde nesne zamirse araya girmek zorundadır: *turn it off, put them on, give it up, pick her up*. Ama bu kural yalnızca **ayrılabilen** fiiller için geçerlidir; *look after, look into, deal with, cope with, get over* gibi ayrılmayan fiillerde zamir yine sona gelir: *look after them, deal with it, get over it*. Sınavda "Turn off it" gibi bir seçenek görürseniz dil bilgisi açısından elenir.
 :::
 
+:::ornek Örnek 1 — Hatalı cümleyi bulma (zamirin yeri)
+Aşağıdaki cümlelerden hangisi dil bilgisi bakımından **hatalıdır**?
+
+A) The council has called off the festival because of the storm warning.
+B) If you don't understand a word, look it up in the dictionary.
+C) She finally gave up smoking after twenty years.
+D) The television was too loud, so I switched off it and opened a book.
+E) The police are looking into the cause of the fire.
+---
+*Switch off* ayrılabilen bir phrasal verb'dür. Nesne **zamir** olduğunda (it, them, him) zamir mutlaka fiil ile parçacığın **arasına** girer: "switched **it off**". (Televizyonun sesi çok yüksekti, bu yüzden onu kapatıp bir kitap açtım.)
+
+- A) Nesne isim (the festival) olduğu için parçacıktan sonra gelebilir; doğrudur.
+- B) Zamir (it) fiil ile parçacığın arasına doğru yerleştirilmiştir.
+- C) *Give up* + V-ing doğrudur.
+- E) *Look into* ayrılmayan bir yapıdır; nesne edattan sonra gelir ve doğrudur.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Şıklarda "fiil + parçacık + zamir" (*turn off it, pick up them*) gördüğünüzde bu şıkkı eleyin; ayrılabilen fiillerde zamir her zaman ortaya girer. *Look into, look after, come across, deal with* gibi ayrılmayan yapılarda ise nesne her zaman sonda kalır.
+
 ## 3. Parçacıkların Anlamı
 
 Phrasal verb'lerin anlamı her zaman tahmin edilemez, ama parçacıkların taşıdığı **temel anlamlar** bilinirse yeni bir fiilin anlamını kestirmek kolaylaşır.
@@ -77,6 +100,8 @@ Phrasal verb'lerin anlamı her zaman tahmin edilemez, ama parçacıkların taş�
 | away | uzaklaşma; yok olma | give away (dağıtmak; ele vermek), pass away (vefat etmek), do away with (ortadan kaldırmak) |
 | back | geri; geciktirme; destek | set back (geciktirmek), cut back (kısmak), back up (desteklemek; yedeklemek) |
 | through | baştan sona; zorluğu aşma | go through (yaşamak; gözden geçirmek), get through (atlatmak), see through (iç yüzünü görmek) |
+
+**Sınav ipucu:** Bilmediğiniz bir phrasal verb'de cümlenin genel yönünü (olumlu / olumsuz, başlama / bitirme) belirleyip parçacığın anlamıyla eşleştirin; bu yöntem kesin bilgi vermese de şıkları ikiye indirir.
 
 ## 4. Anlam Gruplarına Göre Sık Kullanılan Phrasal Verb'ler
 
@@ -183,6 +208,29 @@ Phrasal verb'lerin anlamı her zaman tahmin edilemez, ama parçacıkların taş�
 | put forward | (öneri, kuram) ileri sürmek | She put forward a new theory. (Yeni bir kuram ileri sürdü.) |
 | account for | açıklamak; (oranı) oluşturmak | Tourism accounts for nearly a third of the island's income. (Turizm adanın gelirinin yaklaşık üçte birini oluşturuyor.) |
 
+:::ornek Örnek 2 — Eş anlamlı ifade bulma (phrasal verb → akademik fiil)
+"The health ministry has promised to **look into** the rising number of food poisoning cases in the province."
+
+Cümlede kalın yazılan ifadeye anlamca en yakın seçenek hangisidir?
+
+A) ignore
+B) postpone
+C) prevent
+D) report
+E) investigate
+---
+*Look into* "araştırmak, incelemek" anlamındadır. Akademik ve resmî metinlerde aynı anlam tek kelimelik *investigate* ile verilir. (Sağlık bakanlığı ildeki artan gıda zehirlenmesi vakalarını araştırma sözü verdi.)
+
+- A) *Ignore* (görmezden gelmek) zıt anlamlıdır.
+- B) *Postpone* (ertelemek) *put off*'un karşılığıdır.
+- C) *Prevent* (önlemek) araştırma değil, sonucu engelleme bildirir.
+- D) *Report* (bildirmek) incelemeden sonra gelebilecek ayrı bir eylemdir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** YDS ve YÖKDİL'de phrasal verb'ler sık sık tek kelimelik akademik eş anlamlılarıyla yer değiştirir: *carry out = conduct, look into = investigate, put off = postpone, come up with = devise, cut down on = reduce, set up = establish*. Bu eşleşmeleri çift hâlinde ezberleyin.
+
 ## 5. Çok Anlamlı Phrasal Verb'ler
 
 Sınav soruları çoğunlukla bir phrasal verb'ün **az bilinen ikinci anlamını** ölçer. Aşağıdaki fiillerin her anlamını bir cümleyle öğrenin.
@@ -214,6 +262,27 @@ YDS'nin en sevdiği tuzak, seçeneklerde **aynı fiilin** beş farklı parçacı
 - **give:** give up (bırakmak) – give in (boyun eğmek) – give away (bedava vermek; ele vermek) – give off (yaymak) – give out (dağıtmak)
 Çözümde boşluktan sonraki **nesneye** bakın: *the fire* → put out; *the meeting* → call off / put off; *a solution* → come up with; *smoke, heat* → give off.
 :::
+
+:::ornek Örnek 3 — Çok anlamlılık (aynı phrasal verb, farklı anlam)
+Aşağıdaki cümlelerin hangisinde "pick up" ifadesi "**kendiliğinden, kurs almadan öğrenmek**" anlamında kullanılmıştır?
+
+A) Could you pick me up from the airport at six?
+B) The economy is expected to pick up in the second half of the year.
+C) She picked up the broken glass carefully from the floor.
+D) He picked up a little Spanish while working in a hotel in Madrid.
+E) The radio can pick up signals from stations hundreds of kilometres away.
+---
+*Pick up* çok anlamlı bir phrasal verb'dür. D seçeneğinde, kişinin İspanyolcayı Madrid'deki bir otelde çalışırken **kendiliğinden, resmî eğitim almadan** öğrendiği anlatılır. (Madrid'de bir otelde çalışırken biraz İspanyolca öğrendi.)
+
+- A) "Birini (araçla) almak" anlamındadır.
+- B) "Canlanmak, toparlanmak" anlamındadır.
+- C) "Yerden almak, kaldırmak" anlamındadır.
+- E) "(Sinyal) almak, yakalamak" anlamındadır.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Çok anlamlı phrasal verb'lerde anlamı **nesne** belirler: nesne yoksa (*the economy picked up*) çoğunlukla geçişsiz anlam, kişi nesnesi (*pick someone up*) taşıma, beceri nesnesi (*pick up a language*) öğrenme anlamı verir. Sorudaki anlamı cümlenin bağlamıyla doğrulayın.
 
 ## 6. Fiil + Edat Kalıpları (Prepositional Verbs)
 
@@ -247,6 +316,8 @@ Ayırt etmek için *to*'nun arkasına bir isim koymayı deneyin: *look forward t
 *Used to + mastar* geçmişteki alışkanlığı anlatır: *I used to smoke* (Eskiden sigara içerdim; artık içmiyorum). *Be / get used to + -ing* ise "bir şeye alışkın olmak / alışmak" demektir: *I am used to getting up early* (Erken kalkmaya alışkınım), *She got used to living abroad* (Yurt dışında yaşamaya alıştı). İkinci yapıda *to* edattır; ardından mastar gelmez.
 :::
 
+**Sınav ipucu:** Fiil + edat kalıplarında edat, fiilin anlamından tahmin edilemeyebilir (*consist of, depend on, insist on, result in / from*). *To*'nun edat olduğu kalıplarda (*object to, contribute to, look forward to*) ardından V-ing geldiğini unutmayın.
+
 ## 7. Sıfat + Edat Kalıpları
 
 | Edat | Sıfatlar | Örnek cümle |
@@ -263,6 +334,8 @@ Ayırt etmek için *to*'nun arkasına bir isim koymayı deneyin: *look forward t
 
 **Anlamı edata göre değişen sıfatlar:** *concerned about* (endişeli) – *concerned with* (ile ilgili, konusu olan): *The book is concerned with ancient history* (Kitap eski çağ tarihini konu alıyor). *Good at* (bir işte iyi) – *good for* (yararlı) – *good to* (birine iyi davranan). *Responsible for* (bir şeyden sorumlu) – *responsible to* (birine karşı sorumlu, ona hesap veren).
 
+**Sınav ipucu:** Sıfat + edat kalıplarında sınav genellikle sıfatı verip edatı, ya da edatı verip sıfatı sorar. *Susceptible to, capable of, aware of, responsible for, dependent on, familiar with* en sık çıkan kalıplardandır.
+
 ## 8. İsim + Edat Kalıpları
 
 | İsim | Edat | Örnek |
@@ -278,6 +351,8 @@ Ayırt etmek için *to*'nun arkasına bir isim koymayı deneyin: *look forward t
 | contact / connection / problem | with | problems with the software (yazılımla ilgili sorunlar) |
 
 **Fark edin:** Bir şeyin *miktarı* değişirse *a rise **in** prices*; değişimin *büyüklüğü* söylenirse *a rise **of** 5%* (yüzde 5'lik artış) kullanılır.
+
+**Sınav ipucu:** İsim + edat kalıplarında *increase / decrease in* (bir şeyde artış), *demand for, solution to, effect on, access to* gibi öbekleri birlikte öğrenin; boşluktan sonraki ismin türü edatı belirlemeye yardımcı olur.
 
 ## 9. Akademik Edat Öbekleri
 
@@ -301,9 +376,11 @@ Bu öbekler hem kelime hem de bağlaç-geçiş sorularında karşınıza çıkar
 | in the light of | ışığında | In the light of new evidence, the case was reopened. (Yeni kanıtlar ışığında dava yeniden açıldı.) |
 | by accident / on purpose | kazara / kasten | He deleted the file by accident. (Dosyayı kazara sildi.) |
 
+**Sınav ipucu:** Akademik edat öbeklerinden sonra **isim ya da V-ing** gelir (*in terms of cost, at the expense of quality, regardless of age*); şıklarda tam cümle gelen yapı varsa *although, whereas* gibi bağlaçları tercih edin.
+
 ## 10. Çözümlü Örnekler
 
-:::ornek Örnek 1 — Aynı fiilin farklı parçacıkları
+:::ornek Örnek 4 — Aynı fiilin farklı parçacıkları
 After weeks of negotiations, the talks between the union and the employers ---- when neither side was willing to accept a compromise.
 
 A) broke out
@@ -315,7 +392,7 @@ E) broke off from
 Görüşmelerin uzlaşma olmadığı için **çöktüğü, başarısız olduğu** anlatılmaktadır: *talks broke down* (görüşmeler çıkmaza girdi / çöktü) kalıplaşmış bir kullanımdır. A (*break out*) savaş, yangın, salgın gibi ani başlayan olaylar için kullanılır. B (*break into*) "zorla girmek" demektir ve nesne ister. D (*break up with*) "biriyle ilişkiyi bitirmek" demektir ve nesne ister. E (*break off from*) bu bağlamda kalıplaşmış bir kullanım değildir; *break off* nesne alarak "görüşmeyi kesmek" anlamına gelir (*They broke off the talks*). **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 2 — Nesneye göre seçim
+:::ornek Örnek 5 — Nesneye göre seçim
 Since the heavy rain made the roads dangerous, the organisers decided to ---- the outdoor concert until the following weekend.
 
 A) put off
@@ -327,7 +404,7 @@ E) put forward
 Boşluktan sonra *until the following weekend* (bir sonraki hafta sonuna kadar) ifadesi vardır; bu, etkinliğin iptal edilmediğini, **ertelendiğini** gösterir. *Put off* = ertelemek. B (*put out*) ateş, sigara söndürmek demektir. C (*put up with*) "katlanmak" demektir. D (*put on*) "giymek; (gösteri) sahnelemek" anlamındadır; *until* ile bağdaşmaz. E (*put forward*) "öneri sunmak" demektir. Not: *call off* (iptal etmek) seçenekte olsaydı bile *until* ifadesi nedeniyle uymazdı. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 3 — Edat seçimi
+:::ornek Örnek 6 — Edat seçimi
 Some researchers attribute the sharp decline in the number of bees ---- the widespread use of certain pesticides.
 
 A) for
@@ -339,7 +416,7 @@ E) on
 *Attribute X to Y* (X'i Y'ye bağlamak, Y'nin sonucu saymak) kalıbında edat *to*'dur. Arıların sayısındaki düşüş (X), böcek ilaçlarının yaygın kullanımına (Y) bağlanmaktadır. Diğer edatlar *attribute* fiiliyle kalıp oluşturmaz: *blame sb for* (A), *associate X with Y* (B), *distinguish X from Y* (D), *base X on Y* (E) başka fiillerin kalıplarıdır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 4 — to + -ing
+:::ornek Örnek 7 — to + -ing
 Many employees who have worked from home for years now say that they are not used ---- in a crowded office anymore.
 
 A) work
@@ -351,7 +428,7 @@ E) to have worked
 *Be used to* "-e alışkın olmak" anlamındadır ve buradaki *to* **edattır**; ardından fiilin -ing biçimi gelir: *be used to working*. B (*to work*) seçeneği *used to work* biçimiyle "eskiden çalışırdı" anlamını çağrıştırır ve *are used* ile kullanılamaz. A ve D'de *to* edatı eksiktir. E'deki *to have worked* mastar yapısıdır ve edattan sonra gelemez. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 5 — Anlam ve bağlam
+:::ornek Örnek 8 — Anlam ve bağlam
 Although the new manager's proposals were initially rejected by the board, they ---- to be the most profitable strategy the company had ever adopted.
 
 A) turned out
@@ -363,7 +440,7 @@ E) turned over
 *Although* bir zıtlık kurar: Öneriler başta reddedildi, ama sonunda en kârlı strateji **olduğu ortaya çıktı**. *Turn out to be* = "... olduğu ortaya çıkmak" kalıbıdır ve ardından *to be* gelir. B (*turn down*) "reddetmek" demektir; zıtlık mantığını bozar ve ardından nesne ister. C (*turn up*) "çıkagelmek" demektir. D (*turn into*) "dönüşmek" demektir ve ardından doğrudan isim gelir (*turn into a success*), *to be* gelmez. E (*turn over*) "çevirmek; ciro yapmak" anlamındadır. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 6 — Üç parçalı fiil
+:::ornek Örnek 9 — Üç parçalı fiil
 The engineers worked through the night and finally ---- an ingenious way to repair the damaged pipeline without shutting down the entire system.
 
 A) came across
@@ -375,7 +452,7 @@ E) came over
 Nesne *an ingenious way* (yaratıcı bir yöntem) bir **fikir ya da çözümdür**; mühendislerin bütün gece çalışarak bulduğu bir şeydir. Fikir, çözüm, plan "bulmak, geliştirmek" anlamı *come up with* ile verilir. A (*come across*) "tesadüfen rastlamak" demektir; bütün gece çalışmayla kurulan emek anlamıyla uyuşmaz. C (*come down with*) "hastalığa yakalanmak" demektir. D (*come about*) geçişsizdir, nesne almaz ("meydana gelmek"). E (*come over*) "uğramak; (duygu) birini sarmak" anlamındadır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Sıfat + edat
+:::ornek Örnek 10 — Sıfat + edat
 Studies show that people who sleep less than six hours a night are more ---- to colds and other infections.
 
 A) capable
@@ -387,7 +464,7 @@ E) independent
 Boşluktan sonra *to* edatı ve hastalık isimleri vardır. "-e yatkın, -e karşı savunmasız" anlamı *susceptible to* ile verilir. A (*capable of*), C (*aware of*), D (*responsible for*) ve E (*independent of*) farklı edatlar alır; ayrıca anlam olarak da uymaz. Bu soru tipinde edat, seçenekleri doğrudan bire indirir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Edat öbeği
+:::ornek Örnek 11 — Edat öbeği
 Some critics argue that rapid economic growth in the region has come ---- the environment, as forests have been cleared to make room for factories.
 
 A) in terms of
@@ -398,6 +475,8 @@ E) by means of
 ---
 Cümlenin ikinci yarısı, fabrikalar için ormanların yok edildiğini söyler; yani büyüme **çevreye zarar verilerek** gerçekleşmiştir. "Pahasına, zararına" anlamı *at the expense of* ile karşılanır. A (*in terms of*, açısından) ve E (*by means of*, aracılığıyla) mantık ilişkisi kurmaz. B (*on behalf of*, adına) ve D (*in favour of*, lehine) cümlenin olumsuz anlamıyla çelişir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Phrasal verb ve edat sorularını çözerken boşluktan önce ve sonra gelen kelimeyi birlikte okuyun; bu sorular çoğu zaman tek bir kalıbın bilinip bilinmemesine dayanır ve üzerinde fazla durmak zaman kaybettirir.
 
 ## 11. Özet Tablo
 
@@ -424,16 +503,18 @@ Cümlenin ikinci yarısı, fabrikalar için ormanların yok edildiğini söyler;
 - **Edat kalıbı anlamı da belirler:** *concerned about* (endişeli) ≠ *concerned with* (ile ilgili); *result in* (sonuçlanmak) ≠ *result from* (kaynaklanmak).
 :::
 
+**Sınav ipucu:** Özet tabloyu her gün birkaç satır olacak biçimde, kalıpları kendi cümlelerinizin içinde kullanarak tekrar edin; edat bilgisi tek seferlik ezberle değil, düzenli tekrarla kalıcı olur.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 Phrasal verb ve edat bilgisi YDS / YÖKDİL'de birkaç biçimde ölçülür. Her biri için farklı bir yaklaşım gerekir.
 
 ### Soru tipleri
 
-1. **Phrasal verb anlam sorusu:** Seçeneklerde beş farklı phrasal verb (çoğu zaman aynı fiilin farklı parçacıkları) bulunur. Önce boşluktan sonra **nesne olup olmadığına** bakın: Nesne yoksa geçişsiz fiiller öne çıkar (*break down, turn out, die out, take off*). Nesne varsa nesnenin türü cevabı daraltır (Örnek 1, 2, 6).
-2. **Edat sorusu:** Seçeneklerde beş edat verilir. Boşluktan önceki fiil, sıfat ya da ismin hangi edatı aldığını bilmeniz gerekir. Kalıp bilinmiyorsa anlamdan gidilir: *from* çoğunlukla kaynak / ayrılma, *to* yön / hedef, *on* dayanak, *in* alan / içerik bildirir (Örnek 3, 7).
-3. **Dil bilgisi + edat:** *to*'dan sonra -ing, *used to / be used to* ayrımı, zamirin yeri gibi biçim bilgileri sorulur (Örnek 4).
-4. **Edat öbeği ve bağlaç soruları:** *despite / although, because of / because, in terms of, at the expense of* gibi öbekler seçeneklerde yer alır. Öbekten sonra **isim** mi yoksa **tam cümle** mi geldiğine bakın: *despite + isim*, *although + cümle* (Örnek 8).
+1. **Phrasal verb anlam sorusu:** Seçeneklerde beş farklı phrasal verb (çoğu zaman aynı fiilin farklı parçacıkları) bulunur. Önce boşluktan sonra **nesne olup olmadığına** bakın: Nesne yoksa geçişsiz fiiller öne çıkar (*break down, turn out, die out, take off*). Nesne varsa nesnenin türü cevabı daraltır (Örnek 4, 5, 9).
+2. **Edat sorusu:** Seçeneklerde beş edat verilir. Boşluktan önceki fiil, sıfat ya da ismin hangi edatı aldığını bilmeniz gerekir. Kalıp bilinmiyorsa anlamdan gidilir: *from* çoğunlukla kaynak / ayrılma, *to* yön / hedef, *on* dayanak, *in* alan / içerik bildirir (Örnek 6, 10).
+3. **Dil bilgisi + edat:** *to*'dan sonra -ing, *used to / be used to* ayrımı, zamirin yeri gibi biçim bilgileri sorulur (Örnek 7).
+4. **Edat öbeği ve bağlaç soruları:** *despite / although, because of / because, in terms of, at the expense of* gibi öbekler seçeneklerde yer alır. Öbekten sonra **isim** mi yoksa **tam cümle** mi geldiğine bakın: *despite + isim*, *although + cümle* (Örnek 11).
 5. **Okuma ve çeviri:** Phrasal verb'lerin akademik eş anlamlılarını bilmek, paragraf ve çeviri sorularında eşleştirme yapmayı kolaylaştırır: *carry out = conduct, look into = investigate, bring about = cause, put off = postpone, call off = cancel, find out = discover, point out = indicate, account for = explain, give up = abandon, set up = establish, cut down on = reduce, put up with = tolerate.*
 
 ### Hızlı eleme taktikleri
@@ -449,6 +530,8 @@ Phrasal verb ve edat bilgisi YDS / YÖKDİL'de birkaç biçimde ölçülür. Her
 - Fiil + edat kalıplarını edata göre gruplandırılmış listeler hâlinde tekrar edin; her gruptan her gün beş kalıbı kendi cümlenizle yazın.
 - Okuduğunuz akademik metinlerde *in terms of, due to, at the expense of* gibi edat öbeklerinin altını çizin.
 - Bu uygulamadaki hap bilgi kartlarıyla *carry out, look into, cope with, put up with, bring about* gibi en sık çıkan kalıpları düzenli tekrar edin.
+
+**Sınav ipucu:** Sınavda emin olmadığınız edat sorularında anlam ilişkisinden yola çıkın: kaynak ve ayrılma *from*, yön ve hedef *to*, dayanak *on*, alan *in*, aidiyet *of*. Bu ilke her soruyu çözmez, ama tahmini rastgele olmaktan çıkarır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, standart İngilizcenin genel kabul görmüş dil bilgisi kuralları, yaygın öğrenci sözlüklerindeki (Oxford, Cambridge, Longman, Collins) phrasal verb ve edat kullanım bilgileri ile ÖSYM'nin YDS, e-YDS ve YÖKDİL sınavlarındaki kelime ve edat soru biçimleri esas alınarak özgün olarak hazırlanmıştır. Örnek cümleler ve sorular bu anlatım için yazılmıştır. Bazı edat kalıplarında İngiliz ve Amerikan İngilizcesi arasında küçük farklar bulunur (ör. *fill in / fill out*, *different from / different than*); anlatımda sınav açısından en güvenli, en yaygın kullanım esas alınmıştır.

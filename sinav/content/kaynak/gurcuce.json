@@ -1,0 +1,1547 @@
+{
+ "id": "gurcuce",
+ "name": "Gürcüce",
+ "color": "0xFFB91C5C",
+ "topics": [
+  {
+   "id": "ka_gramer",
+   "title": "Gürcüce temel dil bilgisi: hâller, fiil ve zamir",
+   "minutes": 6,
+   "summary": [
+    [
+     "Alfabe",
+     "Gürcüce 33 harfli Mhedruli alfabesiyle yazılır; büyük-küçük harf ayrımı yoktur. Her harf tek bir sese karşılık gelir: თ (t, nefesli) ile ტ (t', patlamalı), ქ (k) ile კ (k'), ფ (p) ile პ (p') ayrı seslerdir."
+    ],
+    [
+     "Cinsiyet ve tanımlık yok",
+     "Gürcücede dil bilgisel cinsiyet ve tanımlık bulunmaz. ის hem \"o (erkek)\" hem \"o (kadın)\" hem de \"o (nesne)\" anlamına gelir; belirlilik bağlamdan anlaşılır."
+    ],
+    [
+     "Yedi hâl",
+     "Yalın (-ი), ergatif/etken (-მა / -მ), yönelme-datif (-ს), ilgi (-ის), araç (-ით), zarf (-ად) ve seslenme (-ო) hâlleri vardır: კაცი, კაცმა, კაცს, კაცის, კაცით, კაცად, კაცო."
+    ],
+    [
+     "Son çekim edatları",
+     "Türkçedeki gibi isimden sonra gelir ve çoğu ona bitişir: სახლში (evde), მაგიდაზე (masada), მეგობართან (arkadaşın yanında), დედისთვის (anne için), სახლიდან (evden), სახლამდე (eve kadar)."
+    ],
+    [
+     "Hâl değiştiren özne",
+     "Geçişli fiillerde öznenin hâli zamana göre değişir: şimdiki zamanda yalın (კაცი წერილს წერს), geçmiş zamanda (aorist) ergatif (კაცმა წერილი დაწერა). Nesne de buna göre datiften yalına geçer."
+    ],
+    [
+     "Fiilde kişi ekleri",
+     "Özne 1. kişisi ვ- önekiyle (ვწერ), çoğul -თ sonekiyle (ვწერთ), 3. tekil -ს/-ა/-ო ile (წერს) gösterilir. Nesne de fiile işlenir: მ- (beni), გ- (seni), გვ- (bizi): გხედავ \"seni görüyorum\"."
+    ],
+    [
+     "Önek ve zaman",
+     "Şimdiki zamandan geleceği ve geçmişi kuran unsur çoğunlukla bir ön ektir (preverb): ვწერ \"yazıyorum\" → დავწერ \"yazacağım\" → დავწერე \"yazdım\". Hareket fiillerinde önek yön de bildirir: მი- (oraya), მო- (buraya), წა- (uzağa)."
+    ],
+    [
+     "Datif özneli fiiller",
+     "Duygu, istek ve sahiplik fiillerinde mantıksal özne datif hâlindedir: მიყვარს \"seviyorum\", მინდა \"istiyorum\", მაქვს \"(cansız) var\", მყავს \"(canlı) var\". Kişi, fiildeki მ-/გ-/უ- ekinden anlaşılır."
+    ],
+    [
+     "Olumsuzluk ve kipler",
+     "არ \"değil\", ვერ \"-eme- (yapamama)\", ნუ \"yapma (yasak)\" olumsuzluk sözcükleridir. უნდა + istek kipi zorunluluk bildirir: უნდა წავიდე \"gitmeliyim\"."
+    ]
+   ],
+   "mustKnow": [
+    "Gürcücede cinsiyet ve tanımlık yoktur; ის = o (erkek/kadın/nesne).",
+    "Yalın -ი, ergatif -მა, datif -ს, ilgi -ის, araç -ით, zarf -ად, seslenme -ო.",
+    "Şimdiki zaman: özne yalın, nesne datif (კაცი წერილს წერს).",
+    "Aorist (geçişli): özne ergatif, nesne yalın (კაცმა წერილი დაწერა).",
+    "Sayıdan sonra isim tekildir: სამი წიგნი (üç kitap).",
+    "Sıfat çoğul eki almaz: დიდი სახლები.",
+    "მაქვს cansız, მყავს canlı varlıklar için \"var\" demektir.",
+    "მიყვარს, მინდა, მომწონს: özne datif, kişi fiil ekinden anlaşılır.",
+    "არ = değil, ვერ = yapamama, ნუ = yasaklama (ნუ წახვალ!).",
+    "უნდა + istek kipi = zorunluluk: უნდა ვისწავლო (öğrenmeliyim)."
+   ],
+   "haps": [
+    {
+     "f": "Gürcücede geçmiş zamanda (aorist) geçişli fiilin öznesi hangi hâldedir?",
+     "b": "Ergatif (-მა/-მ): ბავშვმა სურათი დახატა.",
+     "hot": true
+    },
+    {
+     "f": "\"Üç ev\" Gürcücede nasıl söylenir?",
+     "b": "სამი სახლი: sayıdan sonra isim tekil kalır.",
+     "hot": true
+    },
+    {
+     "f": "მაქვს ile მყავს farkı?",
+     "b": "მაქვს cansız (წიგნი მაქვს), მყავს canlı (ძმა მყავს) için kullanılır."
+    },
+    {
+     "f": "ვ- öneki ne gösterir?",
+     "b": "Öznenin 1. kişi olduğunu: ვწერ (yazıyorum), ვწერთ (yazıyoruz)."
+    },
+    {
+     "f": "არ, ვერ, ნუ farkı?",
+     "b": "არ: değil; ვერ: yapamama; ნუ: yasaklama (yapma!)."
+    },
+    {
+     "f": "\"Benden uzun\" nasıl kurulur?",
+     "b": "Karşılaştırılan isim -ზე alır: ჩემზე მაღალი; ya da უფრო მაღალი, ვიდრე მე."
+    }
+   ],
+   "questions": [
+    {
+     "q": "მე თბილისში ---- .",
+     "o": [
+      "ცხოვრობს",
+      "ვცხოვრობ",
+      "ცხოვრობენ",
+      "ვცხოვრობთ",
+      "ცხოვრობ"
+     ],
+     "a": 1,
+     "e": "Özne მე (ben) 1. tekil kişidir; fiil ვ- önekini alır, çoğul -თ almaz: ვცხოვრობ \"yaşıyorum\". ცხოვრობს 3. tekil, ცხოვრობენ 3. çoğul, ვცხოვრობთ \"yaşıyoruz\", ცხოვრობ \"yaşıyorsun\" anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "ჩვენ ქართულს ---- .",
+     "o": [
+      "ვსწავლობთ",
+      "ვსწავლობ",
+      "სწავლობს",
+      "სწავლობენ",
+      "სწავლობთ"
+     ],
+     "a": 0,
+     "e": "ჩვენ (biz) 1. çoğul kişidir: hem ვ- öneki hem -თ soneki gerekir: ვსწავლობთ \"öğreniyoruz\". სწავლობთ yalnız -თ taşır ve \"siz öğreniyorsunuz\" demektir; ვსწავლობ tekildir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Gürcüce cümlelerden hangisinde özne ile \"olmak\" fiili arasındaki kişi uyumu bozuktur?",
+     "o": [
+      "ჩვენ სტუდენტები ვართ.",
+      "ისინი ექიმები ვართ.",
+      "შენ ძალიან კარგი მეგობარი ხარ.",
+      "ის ჩემი მასწავლებელია.",
+      "თქვენ სად ხართ?"
+     ],
+     "a": 1,
+     "e": "\"Olmak\" fiili özneye göre çekimlenir: ისინი (onlar) için არიან gerekir; ვართ \"biziz\" demektir, bu yüzden ისინი ექიმები ვართ hatalıdır. Diğer cümlelerde özne ile fiil uyumludur: ჩვენ ... ვართ, შენ ... ხარ, ის ... -ა (არის), თქვენ ... ხართ.",
+     "l": 1
+    },
+    {
+     "q": "\"Seni görüyorum.\" anlamı için: მე შენ ---- .",
+     "o": [
+      "მხედავ",
+      "გხედავ",
+      "ხედავს",
+      "გვხედავ",
+      "ხედავ"
+     ],
+     "a": 1,
+     "e": "Nesne \"sen\" olduğunda fiil გ- önekini alır; 1. tekil özne ise ayrıca işaretlenmez: გხედავ \"seni görüyorum\". მხედავ \"beni görüyorsun\", გვხედავ \"bizi görüyorsun\", ხედავს \"görüyor\", ხედავ \"görüyorsun\" anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Öğretmen mektubu yazdı.\" anlamı için: ---- წერილი დაწერა.",
+     "o": [
+      "მასწავლებელი",
+      "მასწავლებელს",
+      "მასწავლებლის",
+      "მასწავლებელმა",
+      "მასწავლებლით"
+     ],
+     "a": 3,
+     "e": "დაწერა geçişli bir fiilin aorist (görülen geçmiş) biçimidir; bu zamanda özne ergatif hâlde (-მა) bulunur: მასწავლებელმა. Yalın, datif, ilgi (-ის) ve araç (-ით) hâlleri özne görevinde kullanılamaz.",
+     "l": 2
+    },
+    {
+     "q": "\"Çocuk resim çiziyor.\" anlamı için: ბავშვი ---- ხატავს.",
+     "o": [
+      "სურათი",
+      "სურათს",
+      "სურათმა",
+      "სურათის",
+      "სურათით"
+     ],
+     "a": 1,
+     "e": "Şimdiki zamanda (I. dizi) geçişli fiilin özne yalın, düz nesnesi datif hâldedir: სურათს ხატავს. Yalın hâl (სურათი) ancak aoristte nesne olur; ergatif özne hâlidir; ilgi ve araç hâlleri nesne görevine uymaz.",
+     "l": 2
+    },
+    {
+     "q": "\"Çocuk bir resim çizdi.\" anlamı için: ბავშვმა ---- დახატა.",
+     "o": [
+      "სურათს",
+      "სურათმა",
+      "სურათი",
+      "სურათის",
+      "სურათად"
+     ],
+     "a": 2,
+     "e": "Aoristte özne ergatif (ბავშვმა), düz nesne yalın hâldedir: სურათი დახატა. Datif (სურათს) şimdiki zamandaki nesne hâlidir; zarf hâli (სურათად) \"resim olarak\" anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "გუშინ მე წერილი ---- .",
+     "o": [
+      "დავწერ",
+      "ვწერ",
+      "დავწერე",
+      "დაწერა",
+      "დავწერეთ"
+     ],
+     "a": 2,
+     "e": "გუშინ (dün) geçmiş zaman ister; 1. tekil aorist biçimi დავწერე \"yazdım\"dır. დავწერ gelecek zaman (\"yazacağım\"), ვწერ şimdiki zaman, დაწერა 3. tekil (\"yazdı\"), დავწერეთ 1. çoğuldur (\"yazdık\").",
+     "l": 1
+    },
+    {
+     "q": "ხვალ ჩვენ კინოში ---- .",
+     "o": [
+      "წავალთ",
+      "წავედით",
+      "წავიდნენ",
+      "წავა",
+      "წახვალთ"
+     ],
+     "a": 0,
+     "e": "ხვალ (yarın) gelecek zaman, ჩვენ (biz) 1. çoğul kişi ister: წავალთ \"gideceğiz\". წავედით \"gittik\" geçmiş zamandır; წავიდნენ \"gittiler\", წავა \"gidecek\", წახვალთ \"gideceksiniz\" kişi bakımından uymaz.",
+     "l": 2
+    },
+    {
+     "q": "გუშინ საღამოს სტუმრები ---- .",
+     "o": [
+      "მოვლენ",
+      "მოვიდა",
+      "მოვედით",
+      "მოდიან",
+      "მოვიდნენ"
+     ],
+     "a": 4,
+     "e": "Özne სტუმრები (misafirler) 3. çoğuldur, zaman zarfı გუშინ საღამოს (dün akşam) geçmişi gösterir: მოვიდნენ \"geldiler\". მოვლენ gelecek, მოდიან şimdiki zaman, მოვიდა 3. tekil, მოვედით 1. çoğuldur.",
+     "l": 2
+    },
+    {
+     "q": "მაგიდაზე სამი ---- დევს.",
+     "o": [
+      "წიგნები",
+      "წიგნი",
+      "წიგნს",
+      "წიგნების",
+      "წიგნებს"
+     ],
+     "a": 1,
+     "e": "Gürcücede sayı sözcüğünden sonra isim tekil kalır (Türkçedeki \"üç kitap\" gibi): სამი წიგნი. Özne olduğu için yalın hâlde olmalıdır; çoğul ve datif biçimler yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki diyalogda boşluğa hangisi gelmelidir?\nა: ეს ვისი სახლებია?\nბ: ---- .",
+     "o": [
+      "ეს ჩემი ბიძის ახლები სახლებია",
+      "ეს ჩემი ბიძამ ახალი სახლებია",
+      "ეს ჩემი ბიძის ახალი სახლებია",
+      "ეს ჩემს ბიძას ახალ სახლებია",
+      "ეს ჩემი ბიძა ახალი სახლები არიან"
+     ],
+     "a": 2,
+     "e": "Soru \"Bunlar kimin evleri?\" anlamındadır; cevapta sahip ilgi hâlinde olmalıdır (ჩემი ბიძის \"amcamın\") ve sıfat çoğul eki almaz (ახალი სახლები). ახლები biçimi kurala aykırıdır; ბიძამ ergatif, ჩემს ბიძას datif hâldir ve sahiplik bildirmez; son seçenekte ilgi hâli kullanılmamıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu hediye annem için.\" anlamı için: ეს საჩუქარი ---- არის.",
+     "o": [
+      "დედისთვის",
+      "დედასთვის",
+      "დედაში",
+      "დედამდე",
+      "დედიდან"
+     ],
+     "a": 0,
+     "e": "-თვის \"için\" son çekim edatı ilgi hâline (დედის) eklenir: დედისთვის. დედაში \"annede\", დედამდე \"anneye kadar\", დედიდან \"anneden (yer olarak)\" anlamındadır; დედასთვის biçimi kurala aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Kitabım çantada.\" anlamı için: ჩემი წიგნი ---- არის.",
+     "o": [
+      "ჩანთაში",
+      "ჩანთიდან",
+      "ჩანთისთვის",
+      "ჩანთაზე",
+      "ჩანთამდე"
+     ],
+     "a": 0,
+     "e": "\"İçinde\" anlamı -ში ile verilir: ჩანთაში \"çantada\". -დან \"-den\", -თვის \"için\", -ზე \"üstünde\", -მდე \"-e kadar\" anlamı taşır.",
+     "l": 1
+    },
+    {
+     "q": "\"Türkiye'denim.\" anlamı için: მე ---- ვარ.",
+     "o": [
+      "თურქეთში",
+      "თურქეთზე",
+      "თურქეთისთვის",
+      "თურქეთიდან",
+      "თურქეთამდე"
+     ],
+     "a": 3,
+     "e": "Çıkış noktası (-den) -დან ile gösterilir; ünsüzle biten gövdeye araç hâlinin ünlüsüyle eklenir: თურქეთიდან. Diğer biçimler \"Türkiye'de\", \"Türkiye üzerine\", \"Türkiye için\", \"Türkiye'ye kadar\" anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"მაღაზია დილის ცხრა საათიდან საღამოს რვა საათამდე ღიაა.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mağaza sabah dokuzdan akşam sekize kadar açıktır.",
+      "Mağaza sabah sekizden akşam dokuza kadar açıktır.",
+      "Mağaza sabah dokuzda açılır ve akşam sekizde kapanmaz.",
+      "Mağaza akşam sekizden sonra açıktır.",
+      "Mağaza sabah dokuza kadar kapalıdır, akşam sekizde açılır."
+     ],
+     "a": 0,
+     "e": "-დან \"-den (itibaren)\", -მდე \"-e kadar\" anlamındadır: დილის ცხრა საათიდან \"sabah saat dokuzdan\", საღამოს რვა საათამდე \"akşam saat sekize kadar\"; ღიაა \"açıktır\". Saatleri yer değiştiren, kapanmayı ya da yalnız akşamı anlatan seçenekler anlamı bozar.",
+     "l": 2
+    },
+    {
+     "q": "\"Gürcü müziğini seviyorum.\" anlamı için: მე ქართული მუსიკა ---- .",
+     "o": [
+      "უყვარს",
+      "გიყვარს",
+      "გვიყვარს",
+      "მიყვარდა",
+      "მიყვარს"
+     ],
+     "a": 4,
+     "e": "მიყვარს datif özneli bir fiildir; \"ben\" fiildeki მ- ekiyle gösterilir. უყვარს \"o seviyor\", გიყვარს \"sen seviyorsun\", გვიყვარს \"biz seviyoruz\", მიყვარდა \"seviyordum\" anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Ağabeyimin iki çocuğu var.\" anlamı için: ჩემს ძმას ორი შვილი ---- .",
+     "o": [
+      "აქვს",
+      "მყავს",
+      "არის",
+      "ჰყავს",
+      "ჰყავთ"
+     ],
+     "a": 3,
+     "e": "Canlı varlıklar için sahiplik ჰყავს ile, cansızlar için აქვს ile anlatılır. Sahip olan (ჩემს ძმას) 3. tekil olduğu için ჰყავს doğrudur; მყავს \"benim var\", ჰყავთ \"onların/sizin var\" anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Onun yeni bir arabası var.\" anlamı için: მას ახალი მანქანა ---- .",
+     "o": [
+      "ჰყავს",
+      "მაქვს",
+      "არის",
+      "აქვს",
+      "აქვთ"
+     ],
+     "a": 3,
+     "e": "Araba cansız bir varlıktır; sahiplik აქვს ile anlatılır. ჰყავს canlılar içindir; მაქვს \"benim var\", აქვთ \"onların var\" anlamındadır. არის \"(o) -dir\" bildirir, sahiplik bildirmez.",
+     "l": 3
+    },
+    {
+     "q": "შენ რა ---- ?",
+     "o": [
+      "მინდა",
+      "გინდა",
+      "უნდა",
+      "გვინდა",
+      "გინდათ"
+     ],
+     "a": 1,
+     "e": "შენ (sen) 2. tekil kişidir; datif özneli istek fiilinde bu kişi გ- ekiyle verilir: გინდა \"istiyorsun\". გინდათ çoğul/kibar \"siz\" içindir; მინდა \"istiyorum\", უნდა \"istiyor\", გვინდა \"istiyoruz\" anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Gitmeliyim.\" anlamı için: უნდა ---- .",
+     "o": [
+      "წავედი",
+      "წავალ",
+      "წავიდა",
+      "მივდივარ",
+      "წავიდე"
+     ],
+     "a": 4,
+     "e": "Zorunluluk უნდა + istek kipi (optatif) ile kurulur: უნდა წავიდე. წავედი geçmiş, წავალ gelecek, მივდივარ şimdiki zaman, წავიდა 3. tekil geçmiştir; bunlar უნდა ile zorunluluk anlamı vermez.",
+     "l": 3
+    },
+    {
+     "q": "\"Gürcüce öğrenmek istiyorum.\" anlamı için: მინდა ქართული ---- .",
+     "o": [
+      "ვსწავლობდი",
+      "ისწავლა",
+      "ვისწავლე",
+      "სწავლობს",
+      "ვისწავლო"
+     ],
+     "a": 4,
+     "e": "İstek fiilinden sonraki eylem istek kipiyle kurulur ve kişi eki taşır: მინდა ვისწავლო. ვსწავლობდი \"öğreniyordum\", ვისწავლე \"öğrendim\", ისწავლა \"öğrendi\", სწავლობს \"öğreniyor\" anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Dün gelemedim.\" anlamı için: გუშინ ---- მოვედი.",
+     "o": [
+      "არ",
+      "ნუ",
+      "ვერ",
+      "არა",
+      "კი"
+     ],
+     "a": 2,
+     "e": "Yapamama (iktidarsızlık) olumsuzluğu ვერ ile verilir: ვერ მოვედი \"gelemedim\". არ მოვედი \"gelmedim\" demektir; ნუ yasak bildirir, არა \"hayır\", კი \"evet\" anlamında bağımsız sözcüklerdir.",
+     "l": 1
+    },
+    {
+     "q": "\"Pencereyi açma!\" anlamı için: ფანჯარას ---- გააღებ!",
+     "o": [
+      "ვერ",
+      "არა",
+      "თუ",
+      "ნუ",
+      "რომ"
+     ],
+     "a": 3,
+     "e": "Yasaklama ნუ ile ve fiilin gelecek zaman biçimiyle yapılır: ნუ გააღებ! ვერ \"yapamama\", არა \"hayır\" anlamındadır; თუ \"eğer\", რომ \"ki\" bağlaçtır.",
+     "l": 2
+    },
+    {
+     "q": "\"Çocukken sık sık denize giderdik.\" anlamı için: ბავშვობაში ხშირად ზღვაზე ---- .",
+     "o": [
+      "წავალთ",
+      "დავდივართ",
+      "დადიოდა",
+      "დავდიოდით",
+      "წავიდნენ"
+     ],
+     "a": 3,
+     "e": "Geçmişte alışkanlık bildiren eylem bitmemiş geçmiş (imperfekt) ile anlatılır: დავდიოდით \"giderdik\". დავდივართ şimdiki zaman, წავალთ gelecek, დადიოდა 3. tekil, წავიდნენ \"gittiler\" anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Arkadaşım bu evde oturuyor.\" anlamı için: ჩემი მეგობარი ---- სახლში ცხოვრობს.",
+     "o": [
+      "ეს",
+      "ამან",
+      "ამის",
+      "ესენი",
+      "ამ"
+     ],
+     "a": 4,
+     "e": "İşaret sıfatı yalın dışındaki hâllerde ve son çekim edatlı isimlerin önünde ამ biçimini alır: ამ სახლში. ეს yalın hâldir, ამან ergatif zamir, ამის ilgi zamiri, ესენი çoğul zamirdir.",
+     "l": 1
+    },
+    {
+     "q": "\"O bu kitabı okudu.\" anlamı için: ---- ეს წიგნი წაიკითხა.",
+     "o": [
+      "ის",
+      "მას",
+      "მან",
+      "მისი",
+      "მათი"
+     ],
+     "a": 2,
+     "e": "წაიკითხა geçişli fiilin aoristidir; özne ergatif hâlde olmalıdır. ის zamirinin ergatifi მან'dır. ის yalın, მას datif, მისი \"onun\", მათი \"onların\" anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Onu görüyorum.\" anlamı için: მე ---- ვხედავ.",
+     "o": [
+      "მას",
+      "მან",
+      "ის",
+      "მისი",
+      "ისინი"
+     ],
+     "a": 0,
+     "e": "Şimdiki zamanda düz nesne datif hâldedir; ის zamirinin datifi მას'tır: მე მას ვხედავ. მან ergatif (aorist öznesi), ის yalın, მისი iyelik, ისინი \"onlar\" anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Ağabeyim benden uzun.\" anlamı için: ჩემი ძმა ---- მაღალია.",
+     "o": [
+      "ჩემთან",
+      "ჩემში",
+      "ჩემგან",
+      "ჩემით",
+      "ჩემზე"
+     ],
+     "a": 4,
+     "e": "Karşılaştırmada \"-den daha\" anlamı karşılaştırılan sözcüğe -ზე eklenerek verilir: ჩემზე მაღალია. Aynı anlam უფრო მაღალია, ვიდრე მე ile de kurulabilir. ჩემთან \"yanımda\", ჩემში \"içimde\", ჩემგან \"benden (kaynak)\", ჩემით \"kendi başıma\" anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Dün gelen adam benim öğretmenim.\" anlamı için: ის კაცი, ---- გუშინ მოვიდა, ჩემი მასწავლებელია.",
+     "o": [
+      "ვინ",
+      "რა",
+      "რომელიც",
+      "სადაც",
+      "როდის"
+     ],
+     "a": 2,
+     "e": "Bir ismi niteleyen ilgi cümlesi რომელიც ile başlar: კაცი, რომელიც მოვიდა \"gelen adam\". ვინ, რა, როდის soru sözcükleridir; სადაც \"-diği yerde\" anlamıyla yer bildirir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "ka_kelime",
+   "title": "Gürcüce kelime bilgisi ve kalıp ifadeler",
+   "minutes": 6,
+   "summary": [
+    [
+     "Selamlaşma",
+     "გამარჯობა \"merhaba\" selamına გაგიმარჯოს ile karşılık verilir. გმადლობთ / მადლობა \"teşekkürler\", არაფრის \"rica ederim\", ბოდიში \"özür dilerim\", ნახვამდის \"hoşça kal\" en sık kalıplardır."
+    ],
+    [
+     "Evet / hayır",
+     "კი ve resmî დიახ \"evet\", არა \"hayır\" demektir. Konuşma dilinde ხო da \"evet\" yerine kullanılır."
+    ],
+    [
+     "Aile",
+     "დედა anne, მამა baba, ძმა erkek kardeş, და kız kardeş, ბებია nine, ბაბუა dede, შვილი evlat; დეიდა teyze, მამიდა hala, ბიძა amca/dayı. დედა ve მამა Türkçedeki \"mama\"yla karıştırılmamalıdır."
+    ],
+    [
+     "Zaman",
+     "დღეს bugün, ხვალ yarın, გუშინ dün, ზეგ öbür gün, გუშინწინ evvelsi gün, წელს bu yıl, შარშან geçen yıl, გაისად gelecek yıl. Günler: ორშაბათი, სამშაბათი, ოთხშაბათი, ხუთშაბათი, პარასკევი, შაბათი, კვირა."
+    ],
+    [
+     "Bedensel durum kalıpları",
+     "Datif özneli kalıplarla söylenir: მშია açım, მწყურია susadım, მცივა üşüyorum, მეძინება uykum geldi, თავი მტკივა başım ağrıyor."
+    ],
+    [
+     "Kelime yapımı",
+     "სა- -ო yer bildirir (სასტუმრო otel, საავადმყოფო hastane); მე- -ე meslek bildirir (მეთევზე balıkçı); -ელი köken bildirir (თბილისელი); -იანი \"-li\", უ- -ო \"-siz\" anlamı verir (მარილიანი / უმარილო)."
+    ],
+    [
+     "Dil ve ülke adları",
+     "Ülkeler çoğunlukla -ეთი ile (თურქეთი, საფრანგეთი), dil adları -ული/-ური ile (თურქული, ქართული, ინგლისური), \"o dilde\" anlamı zarf hâliyle (ქართულად) verilir."
+    ],
+    [
+     "Zıt anlamlılar",
+     "დიდი / პატარა, ახალი / ძველი, ძვირი / იაფი, ცხელი / ცივი, ადვილი / ძნელი (რთული), სწრაფი / ნელი, მაღალი / დაბალი, კარგი / ცუდი sık sorulan çiftlerdir."
+    ]
+   ],
+   "mustKnow": [
+    "გამარჯობა → გაგიმარჯოს; მადლობა → არაფრის.",
+    "დედა = anne, მამა = baba, და = kız kardeş, ძმა = erkek kardeş.",
+    "დეიდა teyze, მამიდა hala; ბიძა hem amca hem dayı.",
+    "მშია açım, მწყურია susadım, მცივა üşüyorum.",
+    "ზეგ öbür gün, გუშინწინ evvelsi gün, შარშან geçen yıl.",
+    "პარასკევი cuma, შაბათი cumartesi, კვირა pazar (ve hafta).",
+    "სა- -ო yer: სასტუმრო otel, საავადმყოფო hastane, სასადილო yemekhane.",
+    "მე- -ე meslek: მეთევზე balıkçı; -ელი köken: თბილისელი.",
+    "ძვირი pahalı ↔ იაფი ucuz; ძნელი/რთული zor ↔ ადვილი kolay."
+   ],
+   "haps": [
+    {
+     "f": "გამარჯობა selamına nasıl karşılık verilir?",
+     "b": "გაგიმარჯოს (birden çok kişiye: გაგიმარჯოთ).",
+     "hot": true
+    },
+    {
+     "f": "დედა ve მამა ne demektir?",
+     "b": "დედა anne, მამა baba.",
+     "hot": true
+    },
+    {
+     "f": "მშია / მწყურია?",
+     "b": "Açım / susadım (datif özneli kalıplar)."
+    },
+    {
+     "f": "სასტუმრო kelimesinin yapısı?",
+     "b": "სა- + სტუმარ(ი) \"misafir\" + -ო: misafir yeri = otel."
+    },
+    {
+     "f": "ზეგ ile გუშინწინ?",
+     "b": "ზეგ öbür gün (ileri), გუშინწინ evvelsi gün (geri)."
+    },
+    {
+     "f": "\"Gürcüce konuşuyorum\" nasıl söylenir?",
+     "b": "ქართულად ვლაპარაკობ: dil adı zarf hâlinde (-ად)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"წყალი\" kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ekmek",
+      "su",
+      "süt",
+      "şarap",
+      "çay"
+     ],
+     "a": 1,
+     "e": "წყალი \"su\" demektir. Ekmek პური, süt რძე, şarap ღვინო, çay ჩაი'dir.",
+     "l": 1
+    },
+    {
+     "q": "\"ექიმი\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "öğretmen",
+      "öğrenci",
+      "mühendis",
+      "satıcı",
+      "doktor"
+     ],
+     "a": 4,
+     "e": "ექიმი \"doktor\"dur. Öğretmen მასწავლებელი, öğrenci სტუდენტი / მოსწავლე, mühendis ინჟინერი, satıcı გამყიდველი'dir.",
+     "l": 1
+    },
+    {
+     "q": "\"Ekmek\" kelimesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ყველი",
+      "ხორცი",
+      "ხილი",
+      "პური",
+      "თევზი"
+     ],
+     "a": 3,
+     "e": "პური \"ekmek\"tir. ყველი peynir, ხორცი et, ხილი meyve, თევზი balık anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"დიდი\" kelimesinin karşıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "პატარა",
+      "მაღალი",
+      "ლამაზი",
+      "ახალი",
+      "ძველი"
+     ],
+     "a": 0,
+     "e": "დიდი \"büyük\", karşıtı პატარა \"küçük\"tür. მაღალი \"yüksek, uzun\", ლამაზი \"güzel\", ახალი \"yeni\", ძველი \"eski\" anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"ძვირი\" kelimesinin karşıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "ძველი",
+      "ცივი",
+      "იაფი",
+      "ნელი",
+      "ცუდი"
+     ],
+     "a": 2,
+     "e": "ძვირი \"pahalı\", karşıtı იაფი \"ucuz\"dur. ძველი eski, ცივი soğuk, ნელი yavaş, ცუდი kötü demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"ცხელი\" kelimesinin karşıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "თბილი",
+      "მშრალი",
+      "სუფთა",
+      "ცივი",
+      "ძნელი"
+     ],
+     "a": 3,
+     "e": "ცხელი \"sıcak\", karşıtı ცივი \"soğuk\"tur. თბილი \"ılık\" yakın anlamlıdır, karşıt değildir; მშრალი kuru, სუფთა temiz, ძნელი zor anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"რთული\" kelimesine anlamca en yakın sözcük aşağıdakilerden hangisidir?",
+     "o": [
+      "ადვილი",
+      "მარტივი",
+      "ძნელი",
+      "სწრაფი",
+      "ძლიერი"
+     ],
+     "a": 2,
+     "e": "რთული \"karmaşık, zor\" anlamındadır; eş anlamlısı ძნელი \"zor\"dur. ადვილი kolay ve მარტივი basit karşıt anlamlıdır; სწრაფი hızlı, ძლიერი güçlü demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"დიახ\" sözcüğüyle aynı anlamda kullanılan sözcük aşağıdakilerden hangisidir?",
+     "o": [
+      "არა",
+      "ბოდიში",
+      "კი",
+      "გმადლობთ",
+      "ნახვამდის"
+     ],
+     "a": 2,
+     "e": "დიახ resmî \"evet\"tir; günlük dilde aynı anlamı კი verir. არა hayır, ბოდიში özür dilerim, გმადლობთ teşekkürler, ნახვამდის hoşça kal demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"ლამაზი\" kelimesine anlamca en yakın sözcük aşağıdakilerden hangisidir?",
+     "o": [
+      "მშვენიერი",
+      "მახინჯი",
+      "ბნელი",
+      "ცარიელი",
+      "მძიმე"
+     ],
+     "a": 0,
+     "e": "ლამაზი \"güzel\" demektir; მშვენიერი \"güzel, harika\" anlamca en yakındır. მახინჯი çirkin (karşıt), ბნელი karanlık, ცარიელი boş, მძიმე ağır anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Annenin kız kardeşi (teyze)\" Gürcücede hangi sözcükle karşılanır?",
+     "o": [
+      "მამიდა",
+      "ბებია",
+      "ბიძაშვილი",
+      "რძალი",
+      "დეიდა"
+     ],
+     "a": 4,
+     "e": "Teyze დეიდა'dır; hala (babanın kız kardeşi) მამიდა'dır. ბებია nine, ბიძაშვილი kuzen, რძალი gelin anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"მამა\" kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "anne",
+      "dede",
+      "amca",
+      "baba",
+      "ağabey"
+     ],
+     "a": 3,
+     "e": "მამა \"baba\", დედა ise \"anne\"dir; Türkçedeki \"mama\" sözcüğüyle karıştırılmamalıdır. Dede ბაბუა, amca ბიძა, erkek kardeş ძმა'dır.",
+     "l": 1
+    },
+    {
+     "q": "\"Cuma\" gününün Gürcüce adı aşağıdakilerden hangisidir?",
+     "o": [
+      "ხუთშაბათი",
+      "პარასკევი",
+      "შაბათი",
+      "კვირა",
+      "ორშაბათი"
+     ],
+     "a": 1,
+     "e": "Cuma პარასკევი'dir. Gün adlarının çoğu შაბათი \"cumartesi\" üzerine kuruludur: ორშაბათი pazartesi, ხუთშაბათი perşembe; კვირა pazardır.",
+     "l": 2
+    },
+    {
+     "q": "\"ვყიდულობ\" fiilinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "satın alıyorum",
+      "satıyorum",
+      "ödüyorum",
+      "istiyorum",
+      "taşıyorum"
+     ],
+     "a": 0,
+     "e": "ვყიდულობ \"satın alıyorum\" demektir. \"Satıyorum\" ვყიდი, \"istiyorum\" მინდა'dır. Satın alma ile satma fiillerini karıştırmamak gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki diyalogda boşluğa hangisi gelmelidir?\nა: დიდი მადლობა დახმარებისთვის!\nბ: ---- .",
+     "o": [
+      "გამარჯობა",
+      "არაფრის",
+      "ნახვამდის",
+      "ბოდიში",
+      "გაუმარჯოს"
+     ],
+     "a": 1,
+     "e": "Teşekküre \"rica ederim\" anlamındaki არაფრის ile karşılık verilir. გამარჯობა merhaba, ნახვამდის hoşça kal, ბოდიში özür dilerim, გაუმარჯოს \"yaşasın, şerefe\" anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki diyalogda boşluğa hangisi gelmelidir?\nა: გამარჯობა, ნინო!\nბ: ---- , გიორგი! როგორ ხარ?",
+     "o": [
+      "ღამე მშვიდობისა",
+      "არაფრის",
+      "გაგიმარჯოს",
+      "ბოდიში",
+      "ნახვამდის"
+     ],
+     "a": 2,
+     "e": "გამარჯობა selamına geleneksel karşılık გაგიმარჯოს'dir. ღამე მშვიდობისა \"iyi geceler\" vedalaşmada, ნახვამდის ayrılırken söylenir; არაფრის ve ბოდიში selam karşılığı değildir.",
+     "l": 3
+    },
+    {
+     "q": "\"მშია\" ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Susadım.",
+      "Üşüyorum.",
+      "Acıktım.",
+      "Yoruldum.",
+      "Uykum geldi."
+     ],
+     "a": 2,
+     "e": "მშია \"açım, acıktım\" demektir. Susadım მწყურია, üşüyorum მცივა, yoruldum დავიღალე, uykum geldi მეძინება ile söylenir.",
+     "l": 2
+    },
+    {
+     "q": "მწყურია, ერთი ჭიქა ---- მომეცით.",
+     "o": [
+      "პური",
+      "ხორცი",
+      "ქაღალდი",
+      "ფული",
+      "წყალი"
+     ],
+     "a": 4,
+     "e": "Cümle \"Susadım, bana bir bardak ---- verin.\" anlamındadır. ჭიქა \"bardak\" ile susuzluk bağlamına uyan წყალი \"su\"dur. Ekmek, et, kâğıt ve para bağlama uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi anlamca diğerlerinden farklıdır?",
+     "o": [
+      "ვაშლი",
+      "მსხალი",
+      "ყურძენი",
+      "ატამი",
+      "მაგიდა"
+     ],
+     "a": 4,
+     "e": "ვაშლი elma, მსხალი armut, ყურძენი üzüm, ატამი şeftalidir; hepsi meyvedir. მაგიდა ise \"masa\"dır.",
+     "l": 1
+    },
+    {
+     "q": "ზამთარში აქ ძალიან ცივა და ხშირად ---- მოდის. ბავშვები ეზოში თოვლის კაცს აკეთებენ.",
+     "o": [
+      "თოვლი",
+      "მზე",
+      "ზაფხული",
+      "ცხელი ქარი",
+      "ყვავილი"
+     ],
+     "a": 0,
+     "e": "Parça \"Kışın burası çok soğuk olur ve sık sık ---- yağar. Çocuklar avluda kardan adam yapar.\" anlamındadır. Kardan adam (თოვლის კაცი) ve soğuk kış bağlamı თოვლი \"kar\" ister; güneş, yaz, sıcak rüzgâr ve çiçek bağlama aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"თბილისელი\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tiflis'te",
+      "Tiflis'e kadar",
+      "Tiflis için",
+      "Tiflisli",
+      "Tiflis'ten gelen mektup"
+     ],
+     "a": 3,
+     "e": "-ელი eki köken bildirir: თბილისელი \"Tiflisli\". Tiflis'te თბილისში, Tiflis'e kadar თბილისამდე, Tiflis için თბილისისთვის olur.",
+     "l": 2
+    },
+    {
+     "q": "\"მარილიანი\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "tuzsuz",
+      "tuzluk",
+      "tuzlu",
+      "tuzcu",
+      "tuz"
+     ],
+     "a": 2,
+     "e": "-იანი eki \"-li\" anlamı verir: მარილი \"tuz\" → მარილიანი \"tuzlu\". \"Tuzsuz\" უ- -ო ekleriyle უმარილო'dur.",
+     "l": 3
+    },
+    {
+     "q": "\"სასტუმრო\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "misafir",
+      "misafirlik",
+      "lokanta",
+      "otel",
+      "istasyon"
+     ],
+     "a": 3,
+     "e": "სა- -ო ekleri yer bildirir: სტუმარი \"misafir\" → სასტუმრო \"misafirlerin kaldığı yer, otel\". Lokanta რესტორანი, istasyon სადგური'dir.",
+     "l": 2
+    },
+    {
+     "q": "\"მეთევზე\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "balıkçı",
+      "balık",
+      "balıklı",
+      "akvaryum",
+      "balık restoranı"
+     ],
+     "a": 0,
+     "e": "მე- -ე ekleri meslek bildirir: თევზი \"balık\" → მეთევზე \"balıkçı\". \"Balıklı\" თევზიანი olurdu.",
+     "l": 3
+    },
+    {
+     "q": "\"Türkçe (dil adı)\" Gürcücede aşağıdakilerden hangisiyle karşılanır?",
+     "o": [
+      "თურქი",
+      "თურქული",
+      "თურქეთი",
+      "ქართული",
+      "ინგლისური"
+     ],
+     "a": 1,
+     "e": "Dil adları -ული/-ური ile kurulur: თურქული \"Türkçe\". თურქი \"Türk (kişi)\", თურქეთი \"Türkiye\", ქართული \"Gürcüce\", ინგლისური \"İngilizce\"dir.",
+     "l": 1
+    },
+    {
+     "q": "\"Gürcüce konuşuyor musun?\" anlamı için: ქართულად ---- ?",
+     "o": [
+      "ჭამ",
+      "ლაპარაკობ",
+      "დადიხარ",
+      "სვამ",
+      "ცხოვრობ"
+     ],
+     "a": 1,
+     "e": "Konuşmak ლაპარაკი fiilidir: ლაპარაკობ \"konuşuyorsun\". ჭამ \"yiyorsun\", დადიხარ \"gidip geliyorsun\", სვამ \"içiyorsun\", ცხოვრობ \"yaşıyorsun\" anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "დღეს ---- , ქოლგა წაიღე.",
+     "o": [
+      "ცხელა",
+      "მზიანი დღეა",
+      "ქარი არ არის",
+      "წვიმს",
+      "ძალიან თბილა"
+     ],
+     "a": 3,
+     "e": "Cümlenin ikinci yarısı \"şemsiye al\" demektir; buna uygun durum წვიმს \"yağmur yağıyor\"dur. ცხელა sıcak, მზიანი დღეა güneşli bir gün, ქარი არ არის rüzgâr yok, ძალიან თბილა çok ılık anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Hastane\" kelimesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "სკოლა",
+      "აფთიაქი",
+      "სადგური",
+      "ბაზარი",
+      "საავადმყოფო"
+     ],
+     "a": 4,
+     "e": "საავადმყოფო \"hastane\"dir (სა- -ო yer kalıbı). აფთიაქი eczane, სკოლა okul, სადგური istasyon, ბაზარი pazardır.",
+     "l": 2
+    },
+    {
+     "q": "\"თავი მტკივა\" ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Midem ağrıyor.",
+      "Başım ağrıyor.",
+      "Dişim ağrıyor.",
+      "Başım dönüyor.",
+      "Elim acıyor."
+     ],
+     "a": 1,
+     "e": "თავი \"baş\", მტკივა \"(bana) ağrıyor\" demektir. Diğer seçeneklerde organ (mide მუცელი, diş კბილი, el ხელი) ya da durum (baş dönmesi) farklıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"ზეგ\" sözcüğünün anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "öbür gün",
+      "dün",
+      "evvelsi gün",
+      "yarın",
+      "bugün"
+     ],
+     "a": 0,
+     "e": "ზეგ \"öbür gün\"dür. გუშინ dün, გუშინწინ evvelsi gün, ხვალ yarın, დღეს bugün demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"შარშან\" sözcüğünün anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "bu yıl",
+      "gelecek yıl",
+      "geçen ay",
+      "her yıl",
+      "geçen yıl"
+     ],
+     "a": 4,
+     "e": "შარშან \"geçen yıl\"dır. Bu yıl წელს, gelecek yıl გაისად / მომავალ წელს, geçen ay გასულ თვეს, her yıl ყოველ წელს ile söylenir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "ka_ceviri",
+   "title": "Çeviri: Türkçe ↔ Gürcüce",
+   "minutes": 6,
+   "summary": [
+    [
+     "Çeviri sorusunun mantığı",
+     "Doğru şık kaynak cümledeki bütün anlam öğelerini korur: kişi, zaman, olumluluk/olumsuzluk, nesne, yer ve bağlaç ilişkisi. Çeldiriciler genellikle bunlardan yalnız birini değiştirir."
+    ],
+    [
+     "Önce özneyi bul",
+     "Gürcücede -მა/-მ ekli sözcük geçişli fiilin aoristinde eylemi yapandır; datif (-ს) ise şimdiki zamanda nesne, sevmek-istemek fiillerinde hisseden kişidir. Hâli okuyamayan, \"kim kime ne yaptı\" sorusunu kaçırır."
+    ],
+    [
+     "Zamanı fiilden oku",
+     "ვწერ yazıyorum, ვწერდი yazıyordum/yazardım, დავწერ yazacağım, დავწერე yazdım. Ön ek + -ე/-ა sonu çoğunlukla görülen geçmiş, ön ek + şimdiki zaman çekimi gelecektir."
+    ],
+    [
+     "Olumsuzluk üçlüsü",
+     "არ \"-me\", ვერ \"-eme\", ნუ \"yapma\" anlamını verir. \"Gelmedim\" არ მოვედი, \"gelemedim\" ვერ მოვედი, \"gelme!\" ნუ მოხვალ."
+    ],
+    [
+     "Bağlaçlar",
+     "რადგან/იმიტომ რომ sebep, ამიტომ sonuç, მაგრამ karşıtlık, თუ şart, როცა zaman, სანამ \"-ene kadar / -meden önce\", რომ \"ki, diye\" anlamındadır."
+    ],
+    [
+     "Kalıplaşmış yapılar",
+     "უნდა + istek kipi \"-meli\", შეუძლია \"-ebilir\", ვაპირებ \"niyetindeyim\", ათი წელია ვიცნობთ \"on yıldır tanıyoruz\", რაც უფრო ... მით უფრო \"ne kadar ... o kadar\"."
+    ],
+    [
+     "Gerçek dışı şart",
+     "რომ + -დეს (istek) ... -დი (şart kipi): ფული რომ მქონდეს, ვიყიდდი \"Param olsaydı alırdım\". Bu yapı gerçekleşmemiş durumu anlatır."
+    ]
+   ],
+   "mustKnow": [
+    "Çeviride kişi, zaman, olumsuzluk, nesne ve bağlaç birlikte korunmalıdır.",
+    "-მა/-მ ekli sözcük aoristte eylemi yapandır: დედამ ... მოამზადა \"Annem hazırladı\".",
+    "არ = -me, ვერ = -eme, ნუ = yasak.",
+    "უნდა + istek kipi = -meli: უნდა დავლიო \"içmeliyim\".",
+    "რადგან sebep, ამიტომ sonuç, მაგრამ karşıtlık, თუ şart.",
+    "X წელია ვიცნობთ = X yıldır tanıyoruz (süregelen durum).",
+    "რაც უფრო ... მით უფრო = ne kadar ... o kadar.",
+    "ფული რომ მქონდეს, ვიყიდდი = param olsaydı alırdım."
+   ],
+   "haps": [
+    {
+     "f": "Çeviri sorusunda ilk bakılacak üç şey?",
+     "b": "Kişi (ვ-, -თ, -ენ), zaman (ön ek, -დი, -ე) ve olumsuzluk (არ/ვერ/ნუ).",
+     "hot": true
+    },
+    {
+     "f": "\"Gelemedim\" ile \"gelmedim\" farkı?",
+     "b": "ვერ მოვედი \"gelemedim\", არ მოვედი \"gelmedim\".",
+     "hot": true
+    },
+    {
+     "f": "\"Param olsaydı alırdım\" kalıbı?",
+     "b": "ფული რომ მქონდეს, ვიყიდდი."
+    },
+    {
+     "f": "ათი წელია ვიცნობთ ne demek?",
+     "b": "\"On yıldır tanıyoruz\": süregelen durum şimdiki zamanla anlatılır."
+    },
+    {
+     "f": "ვაპირებ ne anlatır?",
+     "b": "Niyet, plan: დასვენებას ვაპირებთ \"tatil yapmayı planlıyoruz\"."
+    },
+    {
+     "f": "მითხრა, რომ ... yapısı?",
+     "b": "\"Bana ... diye söyledi\": რომ dolaylı anlatımı başlatır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"მე თბილისში ვცხოვრობ და უნივერსიტეტში ვსწავლობ.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tiflis'te yaşadım ve üniversitede okudum.",
+      "Tiflis'te yaşıyoruz ve üniversitede çalışıyoruz.",
+      "Tiflis'te yaşıyorum ve üniversitede okuyorum.",
+      "Tiflis'ten geldim ve üniversiteye başlayacağım.",
+      "Tiflis'te yaşamıyorum ama üniversitede okuyorum."
+     ],
+     "a": 2,
+     "e": "Her iki fiil de 1. tekil şimdiki zamandadır (ვცხოვრობ yaşıyorum, ვსწავლობ okuyorum); bağlaç და \"ve\"dir. Diğer seçenekler zamanı, kişiyi, fiili ya da olumluluğu değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"ჩემი ძმა ექიმია და საავადმყოფოში მუშაობს.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kardeşim öğretmen ve okulda çalışıyor.",
+      "Kardeşim hasta ve hastanede yatıyor.",
+      "Babam doktor ve hastanede çalışıyor.",
+      "Kardeşim doktor olmak için hastanede çalışıyor.",
+      "Kardeşim doktor ve hastanede çalışıyor."
+     ],
+     "a": 4,
+     "e": "ძმა \"erkek kardeş\", ექიმია \"doktordur\", საავადმყოფოში \"hastanede\", მუშაობს \"çalışıyor\" demektir. Meslek, kişi ya da cümleler arası ilişki (amaç) değiştirilen seçenekler yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "\"გუშინ საღამოს მეგობრებთან ერთად კინოში წავედი.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yarın akşam arkadaşlarımla sinemaya gideceğim.",
+      "Dün akşam arkadaşlarım sinemaya gitti.",
+      "Dün akşam arkadaşlarımla sinemaya gitmedim.",
+      "Her akşam arkadaşlarımla sinemaya giderim.",
+      "Dün akşam arkadaşlarımla birlikte sinemaya gittim."
+     ],
+     "a": 4,
+     "e": "გუშინ საღამოს \"dün akşam\", მეგობრებთან ერთად \"arkadaşlarla birlikte\", წავედი \"gittim\" (1. tekil aorist). Gelecek, alışkanlık, olumsuz ve öznesi değişmiş seçenekler anlamı bozar.",
+     "l": 1
+    },
+    {
+     "q": "\"ხვალ თუ არ იწვიმებს, მთაში წავალთ.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yarın yağmur yağarsa dağa gideceğiz.",
+      "Dün yağmur yağmadığı için dağa gittik.",
+      "Yarın yağmur yağsa da dağa gideceğiz.",
+      "Yarın yağmur yağmazsa dağa gideceğiz.",
+      "Yarın yağmur yağmazsa denize gideceğiz."
+     ],
+     "a": 3,
+     "e": "თუ არ იწვიმებს \"yağmur yağmazsa\" olumsuz şarttır; მთაში წავალთ \"dağa gideceğiz\". Şartı olumluya çeviren, sebebe ya da \"-se de\" ilişkisine dönüştüren ve yeri (deniz) değiştiren seçenekler yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "\"ეს წიგნი იმ წიგნზე უფრო საინტერესოა.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "O kitap bu kitaptan daha ilginç.",
+      "Bu kitap o kitaptan daha ilginç.",
+      "Bu kitap o kitap kadar ilginç.",
+      "Bu kitap en ilginç kitaptır.",
+      "Bu kitap o kitaptan daha kalın."
+     ],
+     "a": 1,
+     "e": "იმ წიგნზე \"o kitaptan\" (-ზე karşılaştırma), უფრო საინტერესო \"daha ilginç\". Karşılaştırmanın yönünü çeviren, eşitlik ya da en üstünlük bildiren ve sıfatı değiştiren seçenekler yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "\"მატარებელი ათ წუთში გავა.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tren on dakika önce kalktı.",
+      "Tren on dakika içinde kalkacak.",
+      "Tren on dakika gecikti.",
+      "Tren saat onda kalkıyor.",
+      "Otobüs on dakika içinde kalkacak."
+     ],
+     "a": 1,
+     "e": "ათ წუთში \"on dakika içinde\", გავა \"çıkacak, kalkacak\" (gelecek zaman). Geçmiş zaman, gecikme, saat bildiren ve aracı değiştiren seçenekler yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "\"ბავშვობაში ბებიასთან სოფელში ვატარებდი ზაფხულს.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Çocukken yazları köyde ninemin yanında geçirirdim.",
+      "Bu yaz köyde ninemin yanında geçireceğim.",
+      "Çocukken ninem yazları bizim yanımızda kalırdı.",
+      "Çocukken kışları köyde dedemin yanında geçirirdim.",
+      "Geçen yaz köyde ninemi ziyaret ettim."
+     ],
+     "a": 0,
+     "e": "ვატარებდი imperfekt biçimidir ve geçmişteki alışkanlığı (\"geçirirdim\") anlatır; ბებიასთან \"ninemin yanında\", ზაფხულს \"yazı\". Zamanı, özneyi, mevsimi ya da akrabayı değiştiren seçenekler yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"ქართული ენა ძნელია, მაგრამ ძალიან ლამაზი.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Gürcüce zor ama çok güzel.",
+      "Gürcüce kolay ve çok güzel.",
+      "Gürcüce güzel olduğu için zor.",
+      "Gürcüce zor olduğu için öğrenmiyorum.",
+      "Gürcüce zor değil ama güzel de değil."
+     ],
+     "a": 0,
+     "e": "ძნელია \"zordur\", მაგრამ \"ama\" karşıtlık bağlacıdır, ძალიან ლამაზი \"çok güzel\". Sıfatı tersine çeviren, karşıtlığı sebebe dönüştüren ya da olumsuzluk ekleyen seçenekler yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "\"შეგიძლია ფანჯარა გააღო?\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Pencereyi açtın mı?",
+      "Pencereyi kapatabilir misin?",
+      "Pencereyi açmak istiyor musun?",
+      "Pencereyi açmamalısın.",
+      "Pencereyi açabilir misin?"
+     ],
+     "a": 4,
+     "e": "შეგიძლია \"yapabilirsin\" + გააღო (istek kipi, \"açasın\") bir rica sorusudur: \"Pencereyi açabilir misin?\" Geçmiş zaman, ters eylem (kapatmak), istek ve yasak bildiren seçenekler yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "\"მას შემდეგ, რაც სამუშაო დაამთავრა, სახლში წავიდა.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "İşini bitirdikten sonra eve gitti.",
+      "İşini bitirmeden önce eve gitti.",
+      "Eve gittikten sonra işini bitirdi.",
+      "İşini bitiremediği için eve gitmedi.",
+      "İşini bitirince eve gideceğim."
+     ],
+     "a": 0,
+     "e": "მას შემდეგ, რაც \"-dikten sonra\" anlamındadır: önce iş bitmiş, sonra eve gidilmiştir. Sırayı ters çeviren, olumsuzluk ekleyen ya da kişi ve zamanı değiştiren seçenekler yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"ძალიან მომწონს ეს ქალაქი, აქ ხალხი თბილი და სტუმართმოყვარეა.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu şehri beğenmedim; burada insanlar soğuk.",
+      "Bu şehri çok beğeniyorum; burada insanlar sıcakkanlı ve misafirperver.",
+      "Bu şehir çok kalabalık ama insanlar misafirperver.",
+      "Bu şehirde hava sıcak, insanlar da misafirperver.",
+      "Bu şehri seviyordum ama insanlar değişti."
+     ],
+     "a": 1,
+     "e": "მომწონს \"beğeniyorum\", ხალხი თბილი \"insanlar sıcak (sıcakkanlı)\", სტუმართმოყვარე \"misafirperver\". თბილი burada havayı değil insanları niteler; olumsuzluk, kalabalık ve geçmiş zaman katan seçenekler yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "\"ექიმმა მითხრა, რომ ბევრი წყალი უნდა დავლიო.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Doktora çok su içtiğimi söyledim.",
+      "Doktor bana çok su içmememi söyledi.",
+      "Doktor çok su içmesi gerektiğini düşünüyor.",
+      "Doktor bana çok su içmem gerektiğini söyledi.",
+      "Doktor bana çok çay içmem gerektiğini söyledi."
+     ],
+     "a": 3,
+     "e": "ექიმმა ergatiftir, yani söyleyen doktordur; მითხრა \"bana söyledi\"; უნდა დავლიო \"içmeliyim\". Söyleyeni değiştiren, olumsuzluk ekleyen, fiili (düşünmek) ya da nesneyi (çay) değiştiren seçenekler yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"ჩვენ ერთმანეთს ათი წელია ვიცნობთ.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Birbirimizi on yıl önce tanıdık.",
+      "Birbirimizi on yıl sonra tanıyacağız.",
+      "Birbirimizi on yıldır görmüyoruz.",
+      "Birbirimizi on yıldır tanıyoruz.",
+      "Onu on yıldır tanıyorum."
+     ],
+     "a": 3,
+     "e": "ათი წელია + şimdiki zaman, hâlâ süren bir durumu anlatır: \"on yıldır tanıyoruz\". ერთმანეთს \"birbirimizi\". Tek seferlik geçmiş, gelecek, fiil değişikliği ve kişi değişikliği içeren seçenekler yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"რამდენი ღირს ეს პერანგი?\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu gömleği nereden aldın?",
+      "Bu gömlek kaç para?",
+      "Bu gömlek kaç numara?",
+      "Bu gömlek kimin?",
+      "Bu gömlek çok pahalı."
+     ],
+     "a": 1,
+     "e": "რამდენი ღირს \"kaç para, ne kadar tutar\" kalıbıdır; პერანგი \"gömlek\". Yer, beden ve sahip soran ya da yargı bildiren seçenekler kaynak cümleyle örtüşmez.",
+     "l": 1
+    },
+    {
+     "q": "\"სადგურამდე როგორ მივიდე?\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "İstasyon ne kadar uzak?",
+      "İstasyondan nasıl geldin?",
+      "İstasyon nerede?",
+      "İstasyona nasıl gidebilirim?",
+      "İstasyona ne zaman gideceksin?"
+     ],
+     "a": 3,
+     "e": "სადგურამდე \"istasyona (kadar)\", როგორ \"nasıl\", მივიდე \"varayım, gideyim\" (istek kipi). Soru, yol tarifi ister. Uzaklık, yer ve zaman soran ya da yönü/kişiyi değiştiren seçenekler yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "\"ბოდიში, დამაგვიანდა, საცობში მოვხვდი.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Özür dilerim, geç kaldım; trafiğe takıldım.",
+      "Özür dilerim, erken geldim; yol boştu.",
+      "Özür dilerim, gelemeyeceğim; trafik var.",
+      "Geç kalma, trafik çok yoğun.",
+      "Özür dilerim, geç kaldım; otobüsü kaçırdım."
+     ],
+     "a": 0,
+     "e": "დამაგვიანდა \"geç kaldım\", საცობი \"trafik sıkışıklığı\", მოვხვდი \"içine düştüm, takıldım\". Gecikmenin nedeni ya da gecikmenin kendisi değiştirilen seçenekler yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "\"ფული რომ მქონდეს, ახალ მანქანას ვიყიდდი.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Param olduğu için yeni bir araba aldım.",
+      "Param olunca yeni bir araba alacağım.",
+      "Param olsaydı eski bir araba alırdım.",
+      "Param olsaydı yeni bir araba alırdım.",
+      "Param olmadığı hâlde yeni bir araba aldım."
+     ],
+     "a": 3,
+     "e": "რომ + მქონდეს ... ვიყიდდი gerçek dışı şart yapısıdır: \"Param olsaydı alırdım.\" Gerçekleşmiş durum (aldım), gelecek (alacağım) ve sıfat değişikliği (eski) içeren seçenekler yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"სტუმრების მოსვლამდე დედამ სახლი დაალაგა.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Misafirler geldikten sonra annem evi topladı.",
+      "Misafirler gelmeden önce annem yemek hazırladı.",
+      "Misafirler gidince annem evi toplayacak.",
+      "Misafirler gelmeden önce annem evi topladı.",
+      "Annem misafirlerden evi toplamalarını istedi."
+     ],
+     "a": 3,
+     "e": "მოსვლამდე \"gelmeden önce (gelişe kadar)\", დედამ ergatif (yapan anne), დაალაგა \"topladı, düzenledi\". Zaman sırası, eylem, zaman kipi ve eylemi yapan kişi değiştirilen seçenekler yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"ჩემს დას ორი შვილი ჰყავს: ვაჟი და ქალიშვილი.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Erkek kardeşimin iki çocuğu var: iki oğlu.",
+      "Kız kardeşimin iki kardeşi var.",
+      "Kız kardeşimin iki çocuğu var: bir oğlu ve bir kızı.",
+      "Kız kardeşim iki çocuğa bakıyor.",
+      "Kız kardeşimin üç çocuğu var: iki oğlu ve bir kızı."
+     ],
+     "a": 2,
+     "e": "ჩემს დას \"kız kardeşime\" (datif sahip), ჰყავს \"(canlı) var\", ვაჟი \"oğul\", ქალიშვილი \"kız evlat\". Akrabalığı, sayıyı ya da fiili değiştiren seçenekler yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "\"ამ ზაფხულს ზღვაზე დასვენებას ვაპირებთ.\" cümlesine anlamca en yakın Türkçe cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Geçen yaz deniz kenarında tatil yaptık.",
+      "Bu yaz deniz kenarında tatil yapmayı planlıyoruz.",
+      "Bu yaz denize gitmeyi düşünmüyoruz.",
+      "Bu kış dağda tatil yapmayı planlıyoruz.",
+      "Bu yaz deniz kenarında çalışacağız."
+     ],
+     "a": 1,
+     "e": "ამ ზაფხულს \"bu yaz\", დასვენება \"dinlenme, tatil\", ვაპირებთ \"niyetindeyiz, planlıyoruz\". Zaman, olumluluk, mevsim/yer ve eylem değiştirilen seçenekler yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "\"Yarın sabah saat yedide kalkacağım.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "გუშინ დილით შვიდ საათზე ავდექი.",
+      "ხვალ დილით რვა საათზე ავდგები.",
+      "ხვალ დილით შვიდ საათზე ავდგები.",
+      "ხვალ საღამოს შვიდ საათზე დავწვები.",
+      "ყოველ დილით შვიდ საათზე ვდგები."
+     ],
+     "a": 2,
+     "e": "ხვალ დილით \"yarın sabah\", შვიდ საათზე \"saat yedide\", ავდგები \"kalkacağım\". ავდექი \"kalktım\" geçmiştir; რვა sekizdir; დავწვები \"yatacağım\" anlamındadır; ყოველ დილით ... ვდგები alışkanlık bildirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Kız kardeşim çok güzel şarkı söyler.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ჩემი და ძალიან ლამაზად მღერის.",
+      "ჩემი ძმა ძალიან ლამაზად მღერის.",
+      "ჩემი და ძალიან ლამაზად ცეკვავს.",
+      "ჩემი და ლამაზად არ მღერის.",
+      "ჩემი და ძალიან ლამაზად იმღერა."
+     ],
+     "a": 0,
+     "e": "და \"kız kardeş\", ლამაზად \"güzel bir şekilde\", მღერის \"şarkı söyler\". ძმა erkek kardeştir; ცეკვავს \"dans eder\"; არ olumsuzluk katar; იმღერა geçmiş zamandır (\"söyledi\").",
+     "l": 1
+    },
+    {
+     "q": "\"Bu akşam evde kalacağız.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "გუშინ საღამოს სახლში დავრჩით.",
+      "დღეს საღამოს სახლში არ დავრჩებით.",
+      "დღეს საღამოს სახლიდან გავალთ.",
+      "დღეს საღამოს სახლში დარჩებიან.",
+      "დღეს საღამოს სახლში დავრჩებით."
+     ],
+     "a": 4,
+     "e": "დღეს საღამოს \"bu akşam\", დავრჩებით \"kalacağız\" (1. çoğul gelecek). დავრჩით geçmiştir; არ olumsuzluk katar; გავალთ \"çıkacağız\"; დარჩებიან 3. çoğuldur (\"kalacaklar\").",
+     "l": 1
+    },
+    {
+     "q": "\"აქ მოწევა აკრძალულია.\" cümlesine anlamca en yakın Türkçe cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Burada herkes sigara içiyor.",
+      "Burada sigara içilebilir.",
+      "Burada sigara içmek yasaktır.",
+      "Burada sigara satılıyor.",
+      "Burada sigara içmek sağlığa zararlıdır."
+     ],
+     "a": 2,
+     "e": "მოწევა \"sigara içme\", აკრძალულია \"yasaktır\". Aynı anlam აქ მოწევა არ შეიძლება ile de verilebilir. İzin, alışkanlık, satış ve zarar bildiren seçenekler kaynak cümlenin anlamını karşılamaz.",
+     "l": 2
+    },
+    {
+     "q": "\"Anneme bir hediye aldım.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "დედამ საჩუქარი მიყიდა.",
+      "დედას საჩუქარს ვუყიდი.",
+      "დედისთვის საჩუქარი არ ვიყიდე.",
+      "მამას საჩუქარი ვუყიდე.",
+      "დედას საჩუქარი ვუყიდე."
+     ],
+     "a": 4,
+     "e": "დედას (datif) \"anneme\", ვუყიდე \"(ona) aldım\" (1. tekil aorist, nesne yalın: საჩუქარი). დედამ მიყიდა \"annem bana aldı\" anlamındadır; ვუყიდი gelecektir; არ olumsuzluk katar; მამას \"babama\" demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Kapıyı kim açtı?\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "კარი ვინ გააღო?",
+      "კარი ვინ დაკეტა?",
+      "ფანჯარა ვინ გააღო?",
+      "კარი როდის გააღეს?",
+      "კარს ვინ აღებს?"
+     ],
+     "a": 0,
+     "e": "კარი \"kapı\", ვინ \"kim\", გააღო \"açtı\" (3. tekil aorist). დაკეტა \"kilitledi\"; ფანჯარა \"pencere\"; როდის \"ne zaman\"; აღებს şimdiki zamandır (\"açıyor\").",
+     "l": 2
+    },
+    {
+     "q": "\"Bu restoranda yemekler ucuz ve lezzetli.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ამ რესტორანში საჭმელი ძვირი და გემრიელია.",
+      "ამ რესტორანში საჭმელი იაფია, მაგრამ უგემურია.",
+      "ამ რესტორანში საჭმელი იაფი და გემრიელია.",
+      "იმ რესტორანში საჭმელი იაფი და გემრიელია.",
+      "ამ რესტორანში საჭმელი იაფი არ არის."
+     ],
+     "a": 2,
+     "e": "ამ რესტორანში \"bu restoranda\", იაფი \"ucuz\", გემრიელი \"lezzetli\". ძვირი pahalı, უგემური tatsız demektir; იმ \"o\" işaret sıfatıdır; son seçenek olumsuzdur.",
+     "l": 2
+    },
+    {
+     "q": "\"Çocuklar avluda top oynuyor.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ბავშვები ეზოში ბურთს თამაშობდნენ.",
+      "ბავშვები ეზოში ბურთს თამაშობენ.",
+      "ბავშვი ეზოში ბურთს თამაშობს.",
+      "ბავშვები სახლში ბურთს თამაშობენ.",
+      "ბავშვები ეზოში ბურთს არ თამაშობენ."
+     ],
+     "a": 1,
+     "e": "ბავშვები \"çocuklar\", ეზოში \"avluda\", ბურთს თამაშობენ \"top oynuyorlar\". თამაშობდნენ \"oynuyorlardı\" geçmiştir; ბავშვი tekildir; სახლში \"evde\"; არ olumsuzluk katar.",
+     "l": 1
+    },
+    {
+     "q": "\"İlk kez Gürcistan'dayım.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "მეორედ ვარ საქართველოში.",
+      "პირველად ვიყავი საქართველოში.",
+      "პირველად ვარ საქართველოში.",
+      "პირველად ვარ თურქეთში.",
+      "ხშირად ვარ საქართველოში."
+     ],
+     "a": 2,
+     "e": "პირველად \"ilk kez\", ვარ \"-im\", საქართველოში \"Gürcistan'da\". მეორედ \"ikinci kez\", ვიყავი \"idim\", თურქეთში \"Türkiye'de\", ხშირად \"sık sık\" anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu kitabı okudun mu?\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ეს წიგნი წაიკითხე?",
+      "ამ წიგნს კითხულობ?",
+      "ეს წიგნი წაიკითხა?",
+      "ამ წიგნს წაიკითხავ?",
+      "ეს წიგნი იყიდე?"
+     ],
+     "a": 0,
+     "e": "წაიკითხე \"okudun\" 2. tekil aoristtir; aoristte nesne yalındır (ეს წიგნი). კითხულობ \"okuyor musun\", წაიკითხა \"okudu mu (o)\", წაიკითხავ \"okuyacak mısın\", იყიდე \"aldın mı\" anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Gürcüce öğrenmek istiyorum ama vaktim yok.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ქართული ვისწავლე, რადგან დრო მქონდა.",
+      "მინდა ქართული ვისწავლო, მაგრამ დრო არ მაქვს.",
+      "მინდა ქართული ვისწავლო, რადგან დრო მაქვს.",
+      "არ მინდა ქართული ვისწავლო, მაგრამ დრო მაქვს.",
+      "უნდა ქართული ვისწავლო, მაგრამ დრო არ მაქვს."
+     ],
+     "a": 1,
+     "e": "მინდა ... ვისწავლო \"öğrenmek istiyorum\", მაგრამ \"ama\", დრო არ მაქვს \"vaktim yok\". İkinci seçenek geçmiş ve sebep bildirir; üçüncüde bağlaç ve olumluluk, dördüncüde istek değişmiştir; უნდა \"öğrenmeliyim\" zorunluluk anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ağabeyim benden üç yaş büyük.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ჩემი ძმა ჩემზე სამი წლით უმცროსია.",
+      "ჩემი და ჩემზე სამი წლით უფროსია.",
+      "ჩემი ძმა სამი წლისაა.",
+      "ჩემი ძმა ჩემზე ოცი წლით უფროსია.",
+      "ჩემი ძმა ჩემზე სამი წლით უფროსია."
+     ],
+     "a": 4,
+     "e": "ჩემზე \"benden\", სამი წლით \"üç yıl (farkla)\", უფროსი \"yaşça büyük\". უმცროსი \"küçük\", და \"kız kardeş\", სამი წლისაა \"üç yaşında\", ოცი \"yirmi\" anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Ne kadar çok çalışırsan o kadar başarılı olursun.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "რაც უფრო ნაკლებს იმუშავებ, მით უფრო წარმატებული იქნები.",
+      "რაც უფრო მეტს იმუშავებ, მით უფრო დაიღლები.",
+      "რაც უფრო მეტს იმუშავებ, მით უფრო წარმატებული იქნები.",
+      "ბევრს მუშაობ, მაგრამ წარმატებული არ ხარ.",
+      "ბევრს თუ არ იმუშავებ, წარმატებული იქნები."
+     ],
+     "a": 2,
+     "e": "რაც უფრო ... მით უფრო \"ne kadar ... o kadar\" orantı kalıbıdır; მეტს \"daha çok\", წარმატებული იქნები \"başarılı olacaksın\". ნაკლებს \"daha az\", დაიღლები \"yorulacaksın\"; diğer iki seçenek orantı kalıbını bozar.",
+     "l": 3
+    },
+    {
+     "q": "\"Telefonumu çaldılar, bu yüzden seni arayamadım.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ტელეფონი დავკარგე, ამიტომ ვერ დაგირეკე.",
+      "ტელეფონი მომპარეს, ამიტომ არ დაგირეკავ.",
+      "ტელეფონი მომპარეს, ამიტომ ვერ დაგირეკე.",
+      "ტელეფონი მომპარეს, მაგრამ მაინც დაგირეკე.",
+      "ტელეფონი მოგპარეს, ამიტომ ვერ დამირეკე."
+     ],
+     "a": 2,
+     "e": "მომპარეს \"benden çaldılar\", ამიტომ \"bu yüzden\", ვერ დაგირეკე \"seni arayamadım\". დავკარგე \"kaybettim\"; არ დაგირეკავ \"seni aramayacağım\"; მაგრამ მაინც \"ama yine de\"; son seçenekte kişiler yer değiştirmiştir.",
+     "l": 3
+    },
+    {
+     "q": "\"Yorgun olduğum için erken yattım.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "დაღლილი არ ვიყავი, ამიტომ გვიან დავწექი.",
+      "დაღლილი ვარ, ამიტომ ადრე დავწვები.",
+      "ადრე დავწექი, მაგრამ მაინც დაღლილი ვარ.",
+      "დაღლილი ვიყავი, ამიტომ ადრე დავწექი.",
+      "მშიერი ვიყავი, ამიტომ ადრე ვივახშმე."
+     ],
+     "a": 3,
+     "e": "Türkçedeki sebep ilişkisi Gürcücede \"yorgundum, bu yüzden erken yattım\" biçiminde ამიტომ ile verilebilir. İkinci seçenek olumsuz, üçüncüsü şimdiki/gelecek zamanda, dördüncüsü karşıtlık bildirir; sonuncuda durum (aç) ve eylem (akşam yemeği) farklıdır.",
+     "l": 2
+    },
+    {
+     "q": "\"Bize yardım edebilir misiniz?\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "შეგვიძლია დაგეხმაროთ?",
+      "შეგიძლიათ დაგვეხმაროთ?",
+      "დაგვეხმარეთ?",
+      "შეგიძლიათ დაეხმაროთ მას?",
+      "გინდათ დაგეხმაროთ?"
+     ],
+     "a": 1,
+     "e": "შეგიძლიათ \"yapabilirsiniz\", დაგვეხმაროთ \"bize yardım edesiniz\" (გვ- \"bizi/bize\"). შეგვიძლია \"yapabiliriz\" yönü çevirir; დაგვეხმარეთ geçmiş biçimdir; დაეხმაროთ მას \"ona yardım edesiniz\"; გინდათ \"istiyor musunuz\" anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Dün çok kar yağdı ve okullar kapalıydı.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ხვალ ბევრი თოვლი მოვა და სკოლები დაიკეტება.",
+      "გუშინ ბევრი წვიმა მოვიდა და სკოლები დაკეტილი იყო.",
+      "გუშინ თოვლი არ მოსულა და სკოლები ღია იყო.",
+      "გუშინ ბევრი თოვლი მოვიდა და სკოლები დაკეტილი იყო.",
+      "გუშინ ბევრი თოვლი მოვიდა, მაგრამ სკოლები ღია იყო."
+     ],
+     "a": 3,
+     "e": "თოვლი მოვიდა \"kar yağdı\", დაკეტილი იყო \"kapalıydı\". İkinci seçenek gelecek zamandır; üçüncüde yağış türü (yağmur), dördüncüde olumluluk, beşincide okulların durumu değişmiştir.",
+     "l": 2
+    },
+    {
+     "q": "\"Lütfen burada durmayın.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "გთხოვთ, აქ გაჩერდით.",
+      "გთხოვთ, აქ ნუ ეწევით.",
+      "გთხოვთ, იქ ნუ გაჩერდებით.",
+      "გთხოვთ, აქ ნუ ჭამთ.",
+      "გთხოვთ, აქ ნუ გაჩერდებით."
+     ],
+     "a": 4,
+     "e": "Kibar yasak გთხოვთ \"lütfen\" + ნუ + fiil ile kurulur: ნუ გაჩერდებით \"durmayın\". გაჩერდით \"durun\" olumludur; ეწევით \"sigara içiyorsunuz\", ჭამთ \"yiyorsunuz\" farklı eylemlerdir; იქ \"orada\" yeri değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Geçen yıl Batum'da bir ev satın aldılar.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "შარშან ბათუმში სახლი იყიდეს.",
+      "გაისად ბათუმში სახლს იყიდიან.",
+      "შარშან ბათუმში სახლი გაყიდეს.",
+      "შარშან ბათუმში სახლი ვიყიდეთ.",
+      "შარშან ბათუმში სახლი იქირავეს."
+     ],
+     "a": 0,
+     "e": "შარშან \"geçen yıl\", იყიდეს \"satın aldılar\" (3. çoğul aorist). გაისად ... იყიდიან \"gelecek yıl alacaklar\"; გაყიდეს \"sattılar\"; ვიყიდეთ \"aldık\"; იქირავეს \"kiraladılar\" anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Toplantı bittiğinde herkes eve gitti.\" cümlesinin Gürcüce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "კრება რომ დამთავრდება, ყველა სახლში წავა.",
+      "როცა კრება დამთავრდა, არავინ წავიდა სახლში.",
+      "როცა კრება დაიწყო, ყველა სახლში წავიდა.",
+      "კრება არ დამთავრებულა, მაგრამ ყველა სახლში წავიდა.",
+      "როცა კრება დამთავრდა, ყველა სახლში წავიდა."
+     ],
+     "a": 4,
+     "e": "როცა \"-dığında\", დამთავრდა \"bitti\", ყველა \"herkes\", წავიდა \"gitti\". İkinci seçenek gelecek zamandadır; არავინ \"hiç kimse\" olumsuzdur; დაიწყო \"başladı\"; son seçenek \"toplantı bitmedi ama...\" anlamındadır.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

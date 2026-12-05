@@ -17,6 +17,8 @@
 - *Genç, yazarın ilk romanını okudu.* → Romanı okuyan gençtir.
 - *Genç yazarın ilk romanını okudu.* → Okunan roman genç bir yazarındır.
 
+**Sınav ipucu:** Yazım ve noktalama sorularında ölçüt TDK Yazım Kılavuzu'dur; günlük kullanımda yaygın olan ya da size doğru gelen biçim değil, kılavuzdaki kural esas alınır.
+
 ## 2. Büyük Harflerin Kullanımı
 
 ### Büyük harfle başlayanlar
@@ -62,6 +64,20 @@
 "Ege Denizi" ile "Van kedisi" aynı mantıkla yazılmaz. **Coğrafi ad** olan yapılarda tür bildiren sözcük de özel adın parçasıdır ve büyük yazılır (Ege Denizi, Ağrı Dağı). **Hayvan ve bitki türü** bildiren yapılarda ise ikinci sözcük cins adıdır ve küçük yazılır (Van kedisi, Antep fıstığı). Aynı biçimde "salı günü" küçük, "29 Ekim 1923 Pazartesi" büyük yazılır; ölçüt, **belirli bir tarihin** bildirilip bildirilmediğidir.
 :::
 
+:::ornek Örnek 1 — Büyük harf (hatalı cümleyi bulma)
+Aşağıdaki cümlelerin hangisinde **büyük harflerin kullanımıyla ilgili** bir yanlışlık yapılmıştır?
+
+A) Tatilde köydeki bir aileden yavru bir Van Kedisi sahiplendik.
+B) Ege Denizi'nin kıyılarında yaz boyunca kamp yaptılar.
+C) Okullar bu yıl da eylül ayının ikinci haftasında açılacak.
+D) Ankara'nın doğusundaki köylerde kar kalınlığı yarım metreyi buldu.
+E) Cumhuriyet 29 Ekim 1923 Pazartesi günü ilan edildi.
+---
+Özel addan türemiş ama **tür bildiren** hayvan ve bitki adlarında ikinci sözcük cins adıdır ve küçük yazılır: doğrusu *Van kedisi*dir. B'de "Denizi" coğrafi özel adın parçası olduğu için büyük yazılmıştır. C'de belirli bir tarih bildirmeyen ay adı (eylül) küçük yazılmıştır. D'de "doğu" yer adının parçası değil, yalnız yön bildirdiği için küçüktür. E'de belirli bir tarih bildiren ay ve gün adları büyük yazılmıştır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Büyük harf sorularında iki karşıtlığı ezberleyin: coğrafi adlarda tür sözcüğü büyük (Ege Denizi), hayvan ve bitki türlerinde küçük (Van kedisi); belirli tarih bildiren ay ve gün büyük (29 Ekim 1923 Pazartesi), bildirmeyen küçük (salı günü).
+
 ## 3. Kesme İşareti (')
 
 ### Kesme işaretinin kullanıldığı yerler
@@ -90,7 +106,7 @@
 
 Sert ünsüzle biten özel adlara ünlüyle başlayan bir ek geldiğinde, söyleyişte yumuşama olsa bile yazıda gösterilmez: *Zonguldak'a* (Zonguldağ'a değil), *Sinop'u*, *Tokat'ın*. Buna karşılık ekin ilk ünsüzü, sert ünsüzden sonra sertleşir: *Zonguldak'ta, Ahmet'ten, Sinop'ta.*
 
-:::ornek Örnek 1 — Kesme işareti
+:::ornek Örnek 2 — Kesme işareti
 Aşağıdaki cümlelerin hangisinde **kesme işareti yanlış kullanılmıştır**?
 
 A) Ahmet'in bisikleti bahçede duruyor.
@@ -101,6 +117,8 @@ E) Belgeyi TDK'ye gönderdik.
 ---
 TDK kurallarına göre **kurum ve kuruluş adlarına gelen ekler kesmeyle ayrılmaz**; doğrusu "Türk Dil Kurumuna" biçimidir. A'da kişi adına gelen ilgi eki, C'de rakamla yazılmış sayıya gelen ek, D'de özel ada dâhil tür adına gelen ek, E'de kısaltmaya gelen ek doğru biçimde kesmeyle ayrılmıştır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Kesme işaretinde önce sözcüğün özel ad olup olmadığına, sonra kurum adı olup olmadığına bakın: Özel adlara gelen ekler kesmeyle ayrılır, kurum ve kuruluş adlarına gelen ekler ise ayrılmaz.
 
 ## 4. "De", "Ki" ve "Mi"nin Yazımı
 
@@ -143,6 +161,28 @@ Soru eki **her zaman ayrı** yazılır, ünlü uyumuna uyar ve **kendinden sonra
 "Bende" ile "ben de" arasındaki farkı anlamaya dayalı çözün. *Bende seninle gelmek istiyorum* cümlesinde "de" çıkarıldığında "Ben seninle gelmek istiyorum" cümlesi bozulmadan kalır; demek ki bağlaçtır ve **ayrı** yazılmalıdır: *Ben de seninle gelmek istiyorum.* *Kitap bende kaldı* cümlesinde ise "-de" çıkarılınca cümle bozulur ("Kitap ben kaldı"); bu hâl ekidir ve **bitişik** yazılır.
 :::
 
+:::ornek Örnek 3 — "De", "ki", "mi" (öncüllü)
+I. Madem ki geldin, biraz da otur.
+
+II. Seninkini de yanımda getirdim.
+
+III. Ahmet'te bu konuda haklı olabilir.
+
+IV. Bu filmi daha önce izlemiş miydin?
+
+Numaralanmış cümlelerin hangilerinde **yazım yanlışı** vardır?
+
+A) I ve II
+B) II ve IV
+C) I ve III
+D) III ve IV
+E) I, III ve IV
+---
+I'de kalıplaşmış "ki"li bağlaç bitişik yazılmalıdır: *Mademki*. III'te "de" bağlaçtır (çıkarılınca cümle bozulmaz) ve hiçbir zaman "te" biçimine girmez, kesmeyle de ayrılmaz: *Ahmet de*. II'de ilgi zamiri "-ki" bitişik (*seninkini*), bağlaç "de" ayrı yazılmıştır; doğrudur. IV'te soru eki ayrı, ondan sonraki ek ise soru ekine bitişik yazılmıştır (*miydin*); doğrudur. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** "De" ve "ki" sorularında sözcüğü cümleden çıkarın: Cümle bozulmuyorsa bağlaçtır ve ayrı yazılır, bozuluyorsa ektir ve bitişik yazılır. Soru eki "mi" her zaman ayrıdır, ama ondan sonra gelen ekler ona bitişir.
+
 ## 5. Birleşik Sözcüklerin ve Kalıpların Yazımı
 
 ### Bitişik yazılanlar
@@ -176,7 +216,7 @@ Soru eki **her zaman ayrı** yazılır, ünlü uyumuna uyar ve **kendinden sonra
 
 Aynı ilke *birçok* (pek çok) ile *bir çok* gibi yanlış ayrık yazımlar için de geçerlidir: "pek çok" anlamındaki sözcük daima bitişiktir.
 
-:::ornek Örnek 2 — Bitişik ve ayrı yazım
+:::ornek Örnek 4 — Bitişik ve ayrı yazım
 Aşağıdaki cümlelerin hangisinde **bitişik ya da ayrı yazımla ilgili bir yanlışlık yoktur**?
 
 A) Bu konuda hiç bir fikrim yok.
@@ -187,6 +227,8 @@ E) Bu kitabı sana hemen getire bilirim.
 ---
 D seçeneğinde yazım yanlışı yoktur; "açıklanacakmış" sözcüğündeki "-mış" ek eylemdir ve bitişik yazılır. A'da "hiçbir", B'de "her şey" (ayrı), C'de "birdenbire", E'de yeterlik fiili olan "getirebilirim" biçimi doğrudur. Bu seçeneklerin tümünde bitişik yazılması gereken ayrı ya da ayrı yazılması gereken bitişik yazılmıştır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Birleşik sözcüklerde iki soruyu sırayla sorun: Ses olayı var mı (kaybetmek, hissetmek)? Anlam kayması var mı (aslanağzı, hanımeli)? İkisinden biri varsa bitişik yazım, yoksa çoğunlukla ayrı yazım söz konusudur.
 
 ## 6. Sayıların, Kısaltmaların, Tarih ve Saatin Yazımı
 
@@ -221,7 +263,7 @@ D seçeneğinde yazım yanlışı yoktur; "açıklanacakmış" sözcüğündeki 
 | kg | kilogram | *kg'dan, kg'ı* |
 | km | kilometre | *km'ye, km'den* |
 
-:::ornek Örnek 3 — Sayı ve kısaltma
+:::ornek Örnek 5 — Sayı ve kısaltma
 Aşağıdakilerin hangisinde **yazım yanlışı vardır**?
 
 A) Tren saat 08.45'te kalkacak.
@@ -232,6 +274,8 @@ E) Kardeşim 1999'da doğdu.
 ---
 D seçeneğinde sıra sayısı hem nokta hem ekle yazılmıştır. Doğrusu "3." ya da "3'üncü" biçimidir. A'da saat noktayla ayrılmış, ek "kırk beş" okunuşuna uymuştur; B'de ondalık kesir virgülle ayrılmıştır; C'de ek "nato" okunuşuna uymuştur; E'de ek "dokuz" okunuşuna uymuştur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Sıra sayılarında rakamdan sonra ya nokta ya ek kullanılır, ikisi birlikte kullanılmaz (3. ya da 3'üncü); saat ve dakika arasında nokta, kısaltmalara gelen eklerde ise kısaltmanın okunuşu esas alınır.
 
 ## 7. Düzeltme İşareti (^) ve Yazımı Karıştırılan Sözcükler
 
@@ -279,6 +323,20 @@ D seçeneğinde sıra sayısı hem nokta hem ekle yazılmıştır. Doğrusu "3."
 :::dikkat Sık yapılan hata
 Düzeltme işareti kullanılmadığında anlam karışıklığı doğabilir. *Yıllar geçti ama o hala aynı sokakta oturuyor* cümlesinde "hala" babanın kız kardeşi anlamına gelir ve cümlenin anlamı değişir; doğrusu **hâlâ** olmalıdır. Ters yöndeki hata da sorulur: *Pazardan beş âdet karpuz aldık* cümlesinde sayı bildiren sözcük **adet** olmalıdır; "âdet" gelenek demektir.
 :::
+
+:::ornek Örnek 6 — Karıştırılan sözcükler ve düzeltme işareti
+Aşağıdaki cümlelerin hangisinde **yazım yanlışı yoktur**?
+
+A) Toplantıya herkez zamanında geldi.
+B) Askeri törene bütün aile birlikte katıldı.
+C) Laboratuar sonuçları yarın öğleden sonra açıklanacak.
+D) Bu yıl şirket beklenenden çok daha fazla kar etti.
+E) Yıllar geçse de o hâlâ aynı mütevazı evde oturuyor.
+---
+E'de "hâlâ" (henüz, şimdiye kadar) düzeltme işaretiyle, "mütevazı" ise doğru biçimiyle yazılmıştır. A'da "herkez" yanlıştır; doğrusu *herkes*tir. B'de nispet eki "-î" gösterilmemiştir; doğrusu *askerî*dir. C'de doğru yazım *laboratuvar*dır. D'de kazanç anlamındaki sözcük *kâr* biçiminde yazılmalıdır; "kar" yağan kar demektir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Düzeltme işareti sorularında anlamı değiştiren çiftleri (hâlâ – hala, kâr – kar, âdet – adet) ve nispet "-î" ekini (millî, askerî) bilmek, bu soru tipinin büyük bölümünü çözer.
 
 ## 8. Noktalama İşaretleri
 
@@ -372,7 +430,7 @@ Düzeltme işareti kullanılmadığında anlam karışıklığı doğabilir. *Y�
 - Maddeleri gösteren rakam ve harflerden sonra konur: *1), a).*
 - **Köşeli ayraç**, ayraç içinde yeniden ayraç kullanmak gerektiğinde ve alıntıya yazarın eklediği sözleri göstermek için kullanılır.
 
-:::ornek Örnek 4 — Noktalama
+:::ornek Örnek 7 — Noktalama
 I. Ayşe( ) bana bakar mısın?
 II. Kardeşim( ) annem ve ben sinemaya gittik.
 III. Bir sınavda( ) başarılı olmak için düzenli çalışmak gerekir.
@@ -388,7 +446,7 @@ E) I, II ve III
 I. cümlede "Ayşe" bir **hitaptır**; hitaptan sonra virgül konur. II. cümlede "kardeşim, annem ve ben" **eş görevli sözcüklerdir**; "ve"den önceki sözcükler virgülle ayrılır. III. cümlede "bir sınavda başarılı olmak" bir bütündür; araya virgül konursa öbek yapay biçimde bölünür. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 5 — Noktalı virgül
+:::ornek Örnek 8 — Noktalı virgül
 Aşağıdaki cümlelerin hangisinde ayraçla gösterilen yere **noktalı virgül** konmalıdır?
 
 A) Sabah kalktık( ) kahvaltımızı yaptık.
@@ -400,9 +458,11 @@ E) Ahmet( ) kardeşini okuldan aldı.
 B seçeneğinde ögeleri arasında virgül bulunan iki sıralı cümle vardır ("domates, biber" ve "gül, lale"). Bunları birbirinden ayırmak için **noktalı virgül** konur. A'da sıralı cümleler arasına virgül, C'de açıklamadan önce iki nokta, D'de duygu bildiren cümlenin sonuna ünlem işareti, E'de özneyi belirtmek için virgül konmalıdır. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Noktalama sorularında her işaretin "neden" kullanıldığını sorun: Virgül eş görevli ögeleri ve hitabı, noktalı virgül ögeleri arasında virgül bulunan sıralı cümleleri, iki nokta açıklama ve örnek verilecek bölümü ayırır.
+
 ## 9. Karma Çözümlü Örnek
 
-:::ornek Örnek 6 — Paragrafta yazım yanlışı
+:::ornek Örnek 9 — Paragrafta yazım yanlışı
 (I) Geçen hafta sonu ailecek Kapadokya'ya gittik. (II) Peri bacalarını görünce çok şaşırdık. (III) Balon turuna katılmak için sabah erkenden kalktık. (IV) Tur, Ürgüp'teki küçük bir alandan başladı. (V) Akşam üstü otele dönüp dinlendik.
 
 Bu paragrafta numaralanmış cümlelerin hangisinde **yazım yanlışı** yapılmıştır?
@@ -415,6 +475,8 @@ E) V
 ---
 V. cümledeki "akşam üstü" yazımı yanlıştır; kalıplaşmış birleşik sözcük olan **akşamüstü** bitişik yazılır. I'de özel ada gelen yönelme eki kesmeyle ayrılmış, IV'te "Ürgüp'teki" sözcüğünde sert ünsüzden sonra ek sertleşmiş ve kesmeyle ayrılmıştır. II ve III'te yazım kurallarına aykırı bir kullanım yoktur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Paragrafta yazım yanlışı aranan sorularda cümleleri tek tek okuyun ve her cümlede yalnız yazım kurallarının sık sınandığı noktalara (de/ki, birleşik sözcük, kesme, büyük harf) odaklanın.
 
 ## 10. Özet Tablo
 
@@ -442,6 +504,8 @@ V. cümledeki "akşam üstü" yazımı yanlıştır; kalıplaşmış birleşik s
 **Çıkar ve oku:** "de" ve "ki" çıkarıldığında cümle bozulmuyorsa bağlaçtır, **ayrı** yazılır. **Özel ad + çekim eki = kesme; özel ad + yapım eki ya da çokluk eki = kesme yok; kurum adı ve Türkçe gibi dil adları = kesme yok.** **Kısaltmada ve sayıda ek, okunuşa uyar** (3'te, TBMM'ye). **Ses olayı varsa bitişik, yoksa ayrı** (affetmek / yardım etmek).
 :::
 
+**Sınav ipucu:** Özet tablodaki kuralları, her birine bir doğru ve bir yanlış örnek yazarak tekrar edin; sınavda yanlış yazım genellikle "doğru gibi görünen" biçimiyle karşınıza çıkar.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -464,6 +528,8 @@ V. cümledeki "akşam üstü" yazımı yanlıştır; kalıplaşmış birleşik s
 - TDK'nin çevrim içi yazım kurallarını ve yazım kılavuzunu temel başvuru kaynağı olarak kullanın; tartışmalı bir sözcükte sözlüğe bakmayı alışkanlık hâline getirin.
 - Kendi yazdığınız bir metni yalnızca yazım açısından, ardından yalnızca noktalama açısından iki ayrı okumayla denetleyin.
 - Bu uygulamadaki hap kartlarda yer alan "yazımı karıştırılan sözcükler" listesini düzenli tekrar edin; bu sözcükler sınavlarda doğrudan sorulur.
+
+**Sınav ipucu:** Yazım sorularında seçenekleri hızla okuyup "kesin doğru" olanları eleyin ve kuşkulu kalan iki seçeneğe yoğunlaşın; kuralı bilmediğiniz bir sözcük yüzünden bütün soruyu boş bırakmayın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Türk Dil Kurumunun güncel Yazım Kılavuzu'nda ve çevrim içi yazım kurallarında yer alan ilkeler, MEB Türkçe ve Türk Dili ve Edebiyatı dersi öğretim programlarının yazım ve noktalama kazanımları ile ÖSYM YKS-TYT ve KPSS Türkçe kapsamı esas alınarak özgün olarak hazırlanmıştır. Yazım kuralları TDK tarafından zaman zaman güncellendiğinden, tereddüt edilen durumlarda TDK'nin en güncel yazım kılavuzu ve sözlüğü esas alınmalıdır.

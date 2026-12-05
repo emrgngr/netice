@@ -17,6 +17,8 @@
 
 Bu konuyu çalışırken her askerî başarının hemen ardından gelen **siyasi ve diplomatik sonucu** birlikte öğrenmek gerekir. Çünkü sınav sorularının büyük bölümü "Bu zaferin sonucu hangisidir?" veya "Bu antlaşma hangi zaferden sonra imzalanmıştır?" biçimindedir.
 
+**Sınav ipucu:** Bu dönemde her askerî başarıyı siyasi ve diplomatik sonucuyla birlikte öğrenin; soruların büyük bölümü "Bu zaferin sonucu hangisidir?" ya da "Bu antlaşma hangi zaferden sonradır?" biçimindedir.
+
 ## 2. TBMM'nin İlk Dönemi ve İç Ayaklanmalar
 
 ### TBMM'ye karşı ayaklanmaların nedenleri
@@ -51,6 +53,34 @@ TBMM açıldıktan kısa süre sonra yurdun çeşitli yerlerinde Meclis'e karş�
 "TBMM'ye karşı çıkan ayaklanmalardan hangisi **Kuva-yı Milliye kaynaklıdır**?" sorusunun cevabı **Çerkez Ethem**'dir. Çerkez Ethem, Kuva-yı Milliye komutanı olarak başlangıçta TBMM'ye hizmet etmiş, bazı iç ayaklanmaların bastırılmasında görev almıştır. Ancak birliklerinin düzenli orduya katılmasını reddedince ayaklanmış, yenilince **Yunanlılara sığınmıştır.** Onu "İstanbul Hükümeti'nin kışkırttığı" ayaklanmalar arasında saymak yanlıştır. Ayrıca **Koçgiri** ayaklanmasının Kürt Teali Cemiyeti ile bağlantısını unutmayın.
 :::
 
+:::ornek Örnek 1 — kavram eşleştirme
+TBMM'ye karşı çıkan bazı ayaklanmalar ve bunların kaynakları aşağıda verilmiştir.
+
+I. Anzavur ayaklanmaları
+
+II. Koçgiri Ayaklanması
+
+III. Çerkez Ethem ayaklanması
+
+a. Kuva-yı Milliye kaynaklı
+
+b. İstanbul Hükümeti ve İtilaf Devletleri'nin kışkırtması
+
+c. Ayrılıkçı bir cemiyetin etkisi
+
+Ayaklanmalarla kaynaklarının doğru eşleştirilmesi hangisidir?
+
+A) I-b, II-c, III-a
+B) I-a, II-b, III-c
+C) I-c, II-b, III-a
+D) I-b, II-a, III-c
+E) I-a, II-c, III-b
+---
+Anzavur ayaklanmaları İstanbul Hükümeti ve İtilaf Devletleri'nin kışkırtmasıyla çıkmıştır (I-b). Koçgiri Ayaklanması Kürt Teali Cemiyeti'nin etkisiyle ortaya çıkmıştır (II-c). Çerkez Ethem ise birliklerinin düzenli orduya katılmasına karşı çıkarak ayaklanmıştır ve bu ayaklanma Kuva-yı Milliye kaynaklıdır (III-a). Çerkez Ethem'i İstanbul'un kışkırttığı ayaklanmalar arasında gösteren seçenekler en sık görülen çeldiricidir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Ayaklanma sorularında kaynağa göre sınıflandırma yapın: İstanbul ve İtilaf kışkırtması (Anzavur, Kuva-yı İnzibatiye), ayrılıkçı kışkırtma (Koçgiri), Kuva-yı Milliye kaynaklı (Çerkez Ethem, Demirci Mehmet Efe). Hıyanet-i Vataniye Kanunu TBMM'nin ilk kanunudur.
+
 ## 3. Sevr Antlaşması (10 Ağustos 1920)
 
 ### İmzalanması ve hukuki durumu
@@ -78,6 +108,8 @@ Sevr, Türk milletine yalnızca Orta Anadolu'da küçük bir toprak parçası b�
 :::bilgi Biliyor muydunuz?
 Sevr'in imzalanması, Anadolu'daki millî direnişi zayıflatmak bir yana, tam tersine güçlendirdi. Sevr'in ağır şartları, manda ve himaye fikrini savunanların bile kurtuluşun ancak silahlı mücadeleyle mümkün olduğuna inanmasına yol açtı. Sevr'in geçersizliğini **ilk kabul eden devlet**, Gümrü Antlaşması ile **Ermenistan** olmuştur.
 :::
+
+**Sınav ipucu:** Sevr sorularında antlaşmanın Mebusan Meclisi'nce onaylanmadığı için hukuken geçersiz olduğunu ve uygulanamayan tek barış antlaşması olduğunu unutmayın; geçersizliğini ilk kabul eden devlet Ermenistan'dır.
 
 ## 4. Doğu Cephesi
 
@@ -110,7 +142,7 @@ TBMM ile **Sovyet Rusya** arasında imzalandı. Sovyet Rusya, İtilaf Devletleri
 
 Sakarya Zaferi'nden sonra TBMM ile **Ermenistan, Gürcistan ve Azerbaycan** arasında, **Sovyet Rusya'nın katılımıyla** imzalandı. Moskova Antlaşması'nın hükümleri bu Kafkas cumhuriyetlerine de kabul ettirildi ve **bugünkü doğu sınırımız büyük ölçüde kesinleşti.**
 
-:::ornek Örnek 1 — Antlaşma özellikleri
+:::ornek Örnek 2 — Antlaşma özellikleri
 Gümrü Antlaşması ile ilgili aşağıdakilerden hangisi **söylenemez**?
 
 A) TBMM'nin uluslararası alanda imzaladığı ilk antlaşmadır.
@@ -121,6 +153,8 @@ E) Doğu cephesi kapanmıştır.
 ---
 Gümrü Antlaşması'nın A, B, C ve E'deki özellikleri doğrudur. Ancak Ermenistan'da kısa süre sonra Sovyet yönetimi kurulunca Gümrü geçerliliğini yitirmiş, **doğu sınırımız Kars Antlaşması (1921)** ile kesinleşmiştir. "Kesin sınır" ifadesi Gümrü için kullanılamaz. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Doğu cephesi antlaşmalarını sırasıyla öğrenin: Gümrü (ilk uluslararası antlaşma), Moskova (Batum'un bırakılması, ilk taviz), Kars (doğu sınırının kesinleşmesi). "Kesin sınır" ifadesi Gümrü için kullanılamaz.
 
 ## 5. Güney Cephesi
 
@@ -154,7 +188,7 @@ Güney cephesi, Sakarya Zaferi'nden sonra Fransa ile imzalanan **Ankara Antlaşm
 - Fransa'nın İtilaf cephesinden ayrılması, **İtilaf bloğunun çözülmeye başladığını** gösterdi ve İngiltere'nin tepkisine yol açtı.
 - Hatay sınırlar dışında kaldığı için Ankara Antlaşması, Misak-ı Millî'den **verilen tavizlerden** biri sayılır.
 
-:::ornek Örnek 2 — Sonuç tespiti
+:::ornek Örnek 3 — Sonuç tespiti
 Ankara Antlaşması'nın (1921) TBMM'ye **askerî açıdan** sağladığı en önemli yarar aşağıdakilerden hangisidir?
 
 A) Doğu sınırının kesinleşmesi
@@ -165,6 +199,8 @@ E) Boğazların Türk egemenliğine geçmesi
 ---
 Fransa ile savaşın sona ermesi, güneydeki kuvvetlerin Yunanlılara karşı Batı cephesinde kullanılabilmesini sağladı; B doğrudur. Doğu sınırı Kars Antlaşması ile kesinleşmiştir (A). Hatay bu antlaşmayla sınırlar dışında kalmış, 1939'da katılmıştır (C). Kapitülasyonlar Lozan'da kaldırılmış (D), Boğazlar üzerindeki tam egemenlik ise 1936 Montrö Sözleşmesi ile sağlanmıştır (E). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Güney cephesinin halk savaşı niteliğini ve şehir-unvan eşleştirmesini bilin; Ankara Antlaşması'nın askerî yararı birliklerin batıya kaydırılması, diplomatik yararı ise Fransa'nın TBMM'yi tanımasıdır.
 
 ## 6. Batı Cephesi: Kuva-yı Milliye'den Düzenli Orduya
 
@@ -234,7 +270,7 @@ Tekalif-i Milliye, Kurtuluş Savaşı'nın bir **millet savaşı** olduğunun ve
 
 Kütahya-Eskişehir yenilgisiyle aynı günlerde, ülkenin en zor döneminde **Ankara**'da **Maarif (Eğitim) Kongresi** toplandı. Mustafa Kemal, cepheden gelerek kongreyi açtı ve **millî bir eğitim** sisteminin kurulması gerektiğini vurguladı. Bu olay, Kurtuluş Savaşı'nın yalnızca askerî değil, **kültürel bir bağımsızlık** mücadelesi olarak da görüldüğünü gösterir.
 
-:::ornek Örnek 3 — Neden-sonuç
+:::ornek Örnek 4 — Neden-sonuç
 Mustafa Kemal'e TBMM'nin yetkilerinin geçici olarak verilmesini sağlayan Başkomutanlık Kanunu'nun çıkarılmasında aşağıdakilerden hangisi **doğrudan** etkili olmuştur?
 
 A) I. İnönü Zaferi
@@ -245,6 +281,20 @@ E) Mudanya Ateşkesi'nin imzalanması
 ---
 Kütahya-Eskişehir yenilgisi üzerine ordu Sakarya'nın doğusuna çekilmiş, Meclis'te bunalım yaşanmış ve sorumluluğu tek elde toplamak amacıyla 5 Ağustos 1921'de Başkomutanlık Kanunu çıkarılmıştır; C doğrudur. A ve B bu kanundan önceki gelişmelerdir ancak doğrudan neden değildir. Sakarya (D) ve Mudanya (E) ise kanundan **sonra** gerçekleşmiştir. **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 5 — olumsuz kök
+Kütahya-Eskişehir yenilgisinden sonra yayımlanan Tekalif-i Milliye Emirleri arasında aşağıdakilerden hangisi **yer almaz**?
+
+A) Halkın elindeki silah ve cephanenin orduya teslim edilmesi
+B) Taşıma hayvanlarının ve arabaların ordu hizmetine verilmesi
+C) Halkın ve tüccarın elindeki yiyecek ve giyeceklerin belirli bir oranının ordu için ayrılması
+D) Demirci, marangoz ve terzi gibi ustaların ordunun ihtiyacı için çalıştırılması
+E) Memur maaşlarının tamamına el konularak ordu bütçesine aktarılması
+---
+Tekalif-i Milliye Emirleri, halkın elindeki mal, hayvan, araç ve emeğin belirli ölçülerde ordu için seferber edilmesini öngörmüştür; A, B, C ve D bu emirlerin içindedir. Memur maaşlarının tamamına el konulması ise bu emirler arasında yer almaz. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Batı cephesinde "İ-İ-K-S-B" sırasını kullanın ve her muharebeye sonuçlarını ekleyin: I. İnönü'den sonra Londra Konferansı ve 1921 Anayasası, Kütahya-Eskişehir'den sonra Başkomutanlık Kanunu ve Tekalif-i Milliye.
 
 ## 7. Sakarya Meydan Muharebesi (23 Ağustos – 13 Eylül 1921)
 
@@ -265,6 +315,8 @@ Yunan ordusu, Ankara'yı alarak Kurtuluş Savaşı'nı bitirmek amacıyla Sakary
 Sakarya'nın sonuçları sorulurken en sık kullanılan çeldirici **Londra Konferansı**'dır. Londra Konferansı, Sakarya'dan **önce**, **I. İnönü** zaferinin ardından toplanmıştır. Benzer biçimde **Moskova Antlaşması** (Mart 1921) de Sakarya'dan öncedir; Sakarya'dan sonra imzalanan Kafkas antlaşması **Kars Antlaşması**'dır. Unvanlar konusunda da dikkat: **Gazi** unvanı ve **Mareşal** rütbesi **Sakarya**'dan sonra; **Başkomutanlık** yetkisi ise Sakarya'dan **önce** verilmiştir.
 :::
 
+**Sınav ipucu:** Sakarya'nın sonuçlarında Kars ve Ankara antlaşmalarını, Mareşal rütbesi ile Gazi unvanını ve esir değişimini arayın; Londra Konferansı ve Moskova Antlaşması Sakarya'dan önce olduğu için sonuç olamaz.
+
 ## 8. Büyük Taarruz ve Başkomutanlık Meydan Muharebesi (1922)
 
 Sakarya'dan sonra Türk ordusu yaklaşık bir yıl boyunca taarruz için hazırlandı. Bu sürede ordu yeniden donatıldı, Ankara Antlaşması ile güneyden gelen birliklerle güçlendirildi. Başkomutanlık Kanunu'nun süresinin uzatılması Meclis'te tartışmalara yol açsa da sonunda yetki Mustafa Kemal'de kaldı.
@@ -277,7 +329,7 @@ Sakarya'dan sonra Türk ordusu yaklaşık bir yıl boyunca taarruz için hazırl
 
 Türk ordusunun Boğazlara doğru ilerlemesi, İngiltere ile bir çatışma tehlikesi doğurdu. İngiltere'nin müttefiklerinden ve kamuoyundan yeterli destek bulamaması üzerine İtilaf Devletleri ateşkes görüşmelerine razı oldu.
 
-:::ornek Örnek 4 — Kronoloji
+:::ornek Örnek 6 — Kronoloji
 Aşağıdaki gelişmeler kronolojik olarak sıralandığında hangisi **üçüncü** sırada yer alır?
 
 A) Sakarya Meydan Muharebesi
@@ -288,6 +340,8 @@ E) II. İnönü Muharebesi
 ---
 Batı cephesindeki muharebelerin sırası şöyledir: I. İnönü (Ocak 1921) → II. İnönü (Mart–Nisan 1921) → Kütahya-Eskişehir (Temmuz 1921) → Sakarya (Ağustos–Eylül 1921) → Büyük Taarruz (Ağustos 1922). Üçüncü sırada **Kütahya-Eskişehir Muharebeleri** yer alır. Bu sırayı "**İ-İ-K-S-B**" (İnönü, İnönü, Kütahya, Sakarya, Büyük Taarruz) biçiminde hatırlayabilirsiniz. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Büyük Taarruz sorularında tarihleri sırayla bilin: 26 Ağustos taarruz, 30 Ağustos Başkomutanlık Meydan Muharebesi, 1 Eylül "İlk hedefiniz Akdeniz" emri, 9 Eylül İzmir'in kurtuluşu.
 
 ## 9. Mudanya Ateşkes Antlaşması (11 Ekim 1922)
 
@@ -311,11 +365,29 @@ Ateşkes görüşmeleri **Mudanya**'da yapıldı. TBMM'yi **Batı Cephesi Komuta
 Mudanya bir **ateşkes** antlaşmasıdır, **barış** antlaşması değildir. Bu nedenle Mudanya'da kapitülasyonlar, borçlar, nüfus mübadelesi veya Boğazların statüsü gibi konular **çözülmemiştir**; bunlar **Lozan**'da ele alınmıştır. Mudanya'da İstanbul ve Boğazlar **barışa kadar İtilaf kuvvetlerinin elinde** kalmıştır. Ayrıca Mondros (1918) ile Mudanya'yı (1922) karıştırmayın: Mondros Osmanlı'nın yenilgisini, Mudanya Türk milletinin zaferini belgeler.
 :::
 
+:::ornek Örnek 7 — yorum/çıkarım
+Büyük Taarruz'un ardından imzalanan Mudanya Ateşkes Antlaşması'yla Doğu Trakya'nın Yunanlılar tarafından boşaltılarak hiçbir çatışma yaşanmadan TBMM'ye teslim edilmesi kararlaştırılmıştır.
+
+Bu gelişme aşağıdakilerden hangisinin göstergesidir?
+
+A) Kazanılan askerî zaferin diplomatik bir kazanca dönüştürüldüğünün
+B) Kapitülasyonların Mudanya'da kaldırıldığının
+C) İstanbul ve Boğazların Mudanya'yla birlikte TBMM birliklerince hemen teslim alındığının
+D) Yunanistan'ın ateşkesi İtilaf Devletleri'nden önce imzaladığının
+E) Mudanya'nın Kurtuluş Savaşı'nı sona erdiren barış antlaşması olduğunun
+---
+Doğu Trakya'nın savaş yapılmadan alınması, Büyük Taarruz'la elde edilen askerî üstünlüğün masa başında sonuca dönüştürülmesidir. B yanlıştır; kapitülasyonlar Lozan'da kaldırılmıştır. C yanlıştır; İstanbul ve Boğazlar barışa kadar İtilaf kuvvetlerinin elinde kalmıştır. D yanlıştır; Yunanistan ateşkesi birkaç gün sonra kabul etmiştir. E de yanlıştır; Mudanya bir ateşkestir, barış antlaşması Lozan'dır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Mudanya sorularında "ateşkes" kelimesini unutmayın: Kapitülasyonlar, borçlar ve Boğazların statüsü Mudanya'da değil Lozan'da çözülmüştür. Mudanya'nın ayırt edici özelliği Doğu Trakya'nın savaşmadan alınmasıdır.
+
 ## 10. Saltanatın Kaldırılması (1 Kasım 1922)
 
 Mudanya'dan sonra İtilaf Devletleri, barış görüşmeleri için toplanacak **Lozan Konferansı**'na hem **TBMM Hükümeti'ni** hem de **İstanbul Hükümeti'ni** çağırdı. Bu durum, uluslararası alanda iki ayrı hükümet varmış gibi bir görüntü yaratıyordu ve Türk tarafının konferansta bölünmesine yol açabilirdi. Bu **ikiliği ortadan kaldırmak** amacıyla TBMM, **1 Kasım 1922**'de **saltanatı kaldırdı**; halifelik ise siyasi yetkisi olmayan bir makam olarak bırakıldı.
 
 Saltanatın kaldırılmasının ardından **VI. Mehmet (Vahdettin)**, bir İngiliz savaş gemisiyle İstanbul'dan ayrıldı. TBMM, Osmanlı hanedanından **Abdülmecit Efendi**'yi **yalnızca halife** olarak seçti. Saltanatın kaldırılmasıyla **Osmanlı Devleti hukuken sona ermiş**, TBMM tek meşru hükümet olmuştur. Bu inkılabın ayrıntıları "Atatürk İlke ve İnkılapları" konusunda ele alınmaktadır.
+
+**Sınav ipucu:** Saltanatın kaldırılmasının doğrudan nedeni Lozan'a iki hükümetin çağrılmasıdır; bu soruda "ikiliği ortadan kaldırmak" ifadesini taşıyan seçenek doğrudur.
 
 ## 11. Lozan Barış Antlaşması (24 Temmuz 1923)
 
@@ -366,7 +438,7 @@ Kurtuluş Savaşı'nın sonunda Misak-ı Millî'nin bazı hedefleri gerçekleşt
 - **Batı Trakya** (halkoylaması yapılmadan Yunanistan'da kaldı),
 - **Ege adalarının** büyük bölümü ve **Boğazlar** üzerindeki tam egemenliğin ertelenmesi.
 
-:::ornek Örnek 5 — Karşılaştırma
+:::ornek Örnek 8 — Karşılaştırma
 Aşağıdakilerden hangisi Sevr Antlaşması'nda yer aldığı hâlde Lozan Antlaşması'nda **yer almamıştır**?
 
 A) Onikiadalar'ın İtalya'ya bırakılması
@@ -378,11 +450,13 @@ E) Boğazlar için uluslararası bir komisyon kurulması
 Sevr'de Doğu Anadolu'da bir Ermeni devleti kurulması öngörülmüştü; Lozan'da ise böyle bir hüküm yoktur ve Türkiye'nin doğu sınırı Kars Antlaşması ile belirlenmiştir. Onikiadalar (A) Lozan'da da İtalya'ya bırakılmıştır. Boğazlarda geçiş serbestliği (C) ve uluslararası komisyon (E) Lozan'da da vardır; fark, Lozan'daki komisyonun başkanının Türk olmasıdır. Suriye ve Irak (D) her iki antlaşmada da sınır dışında kalmıştır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Lozan'ın çözdükleri
+:::ornek Örnek 9 — Lozan'ın çözdükleri
 Lozan Konferansı'nda aşağıdaki konulardan hangileri çözüme kavuşturulmuştur?
 
 I. Kapitülasyonlar
+
 II. Türk-Yunan nüfus mübadelesi
+
 III. Musul sorunu
 
 A) Yalnız I
@@ -393,6 +467,8 @@ E) I, II ve III
 ---
 Kapitülasyonlar Lozan'da tamamen kaldırılmıştır (I). Türk-Yunan nüfus mübadelesi konferans sırasında imzalanan ayrı bir sözleşmeyle karara bağlanmıştır (II). Musul sorunu ise Türkiye ile İngiltere arasındaki ikili görüşmelere bırakılmış, Lozan'da çözülememiştir (III). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Lozan sorularında çözülen konuları (kapitülasyonlar, nüfus mübadelesi, Yunanistan sınırı) sonraya kalanlardan (Musul, Boğazlar, Hatay, etabli sorunu) ayırın; Misak-ı Millî ile madde madde karşılaştırma yapın.
 
 ## 12. Savaş Yıllarında Siyasi ve Kültürel Adımlar
 
@@ -408,7 +484,7 @@ Kurtuluş Savaşı yalnızca cephelerde kazanılmadı. Savaş sürerken atılan 
 
 1921 Anayasası, Kanun-i Esasi'yi yürürlükten kaldırmadı; iki anayasa bir süre birlikte yürürlükte kaldı ve çelişen hükümlerde 1921 Anayasası esas alındı. Bu anayasada **saltanat ve halifelikten söz edilmemesi**, yeni bir siyasi düzene geçişin ilk işaretlerindendir.
 
-:::ornek Örnek 7 — Kavram eşleştirme
+:::ornek Örnek 10 — Kavram eşleştirme
 1921 Anayasası'nda yasama ve yürütme yetkisinin TBMM'de toplanması aşağıdaki ilkelerden hangisinin uygulanmasıdır?
 
 A) Güçler ayrılığı
@@ -419,6 +495,8 @@ E) Federalizm
 ---
 Yasama ve yürütme yetkisinin tek bir organda, TBMM'de toplanması **güçler birliği** ilkesidir; Meclis, bakanları kendi içinden seçerek hükümeti yönetir. Güçler ayrılığında (A) yasama, yürütme ve yargı farklı organlara verilir. Laiklik (C) ve çok partili hayat (D) Cumhuriyet döneminin konularıdır. 1921 Anayasası illere geniş yetkiler tanısa da federal bir yapı (E) kurmamıştır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Siyasi ve kültürel adımları tarihleriyle bilin; 1921 Anayasası'nın millî egemenlik ve güçler birliği ilkelerini getirdiğini, saltanat ve halifelikten söz etmediğini unutmayın.
 
 ## 13. Özet Tablo
 
@@ -444,6 +522,8 @@ Yasama ve yürütme yetkisinin tek bir organda, TBMM'de toplanması **güçler b
 **Cephe → antlaşma:** Doğu → Gümrü (sonra Kars) • Güney → Ankara • Batı → Mudanya → Lozan. **"İlk"ler:** İlk antlaşma Gümrü • İlk düzenli ordu zaferi I. İnönü • TBMM'yi ilk muhatap alan İtilaf toplantısı Londra • İlk tanıyan Müslüman devlet Afganistan • İlk tanıyan İtilaf devleti Fransa • Savaşmadan çekilen ilk işgalci İtalya. **Sakarya'nın meyveleri:** Kars + Ankara + Mareşal-Gazi + esir değişimi.
 :::
 
+**Sınav ipucu:** Tablodaki "en çok sorulan bilgi" sütununu cephe-antlaşma eşleşmesiyle birlikte tekrar edin; antlaşma sorularında önce cepheyi, sonra antlaşmanın ayırt edici özelliğini belirleyin.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -459,6 +539,8 @@ Yasama ve yürütme yetkisinin tek bir organda, TBMM'de toplanması **güçler b
 - Cepheleri **coğrafi** olarak bir harita üzerinde, muharebeleri ise **kronolojik** olarak bir zaman şeridi üzerinde gösterin. Her muharebenin yanına "sonuç kutusu" ekleyin.
 - Lozan'ı çalışırken mutlaka Misak-ı Millî'yi yanınıza açın; maddeleri tek tek karşılaştırın. Bu yöntem, Lozan sorularının neredeyse tamamını çözmenizi sağlar.
 - Bu konu, bir sonraki konu olan **Atatürk İlke ve İnkılapları** ile doğrudan bağlantılıdır: Saltanatın kaldırılması, Lozan'dan sonra Cumhuriyet'in ilanı ve 1921 Anayasası'nın 1924 Anayasası'na dönüşümü bu iki konuyu birbirine bağlar.
+
+**Sınav ipucu:** Zafer-sonuç sorularında seçeneklerdeki olayların tarihini zaferin tarihiyle karşılaştırın; zaferden önce gerçekleşen bir olay o zaferin sonucu olamaz.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB T.C. İnkılap Tarihi ve Atatürkçülük dersi öğretim programının ilgili kazanımları ve KPSS Genel Kültür–Tarih kapsamı esas alınarak, Atatürk'ün Nutuk'u, Lozan Barış Antlaşması metni ve alandaki genel kabul görmüş akademik çalışmalar doğrultusunda özgün olarak hazırlanmıştır. Antlaşma hükümleri sadeleştirilerek aktarılmıştır; bazı muharebelerin başlangıç ve bitiş günleri kaynaklara göre küçük farklılıklar gösterebilir.

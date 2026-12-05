@@ -35,6 +35,8 @@ Atatürk dönemi dış politikası iki ana döneme ayrılarak incelenir:
 
 Bu ayrımın nedeni dünya koşullarıdır: 1920'lerde Türkiye'nin gündemi Lozan'ın tamamlanmamış işleriydi; 1930'larda ise İtalya ve Almanya'nın yayılmacı politikaları ve Milletler Cemiyeti'nin zayıflığı, Türkiye'yi güvenliğini **bölgesel paktlarla** sağlamaya yöneltti.
 
+**Sınav ipucu:** "İlkeler arasında yer almaz" kökünde yayılmacılık, toprak genişletme ya da başka devletlerin iç işlerine karışma ifadesini arayın; Hatay sorununun çözümü bile barışçı yollarla ve Misak-ı Millî temelinde açıklanır.
+
 ## 2. Lozan'dan Kalan Sorunlar (1923–1930)
 
 ### Musul sorunu
@@ -103,6 +105,22 @@ E) 1926 Ankara Antlaşması ile Musul Irak'a bırakılmıştır.
 Şeyh Sait İsyanı (1925), Türkiye'nin iç güvenliğini sarsmış ve İngiltere karşısındaki pazarlık gücünü **zayıflatmıştır**; sorunun Türkiye aleyhine sonuçlanmasında etkili olan iç gelişme budur. Diğer seçenekler sorunun gerçek aşamalarını doğru sıralamaktadır. **Doğru cevap: D.**
 :::
 
+:::ornek Örnek 2 — yorum/çıkarım
+1926'da Ege'de Fransız bandıralı Lotus gemisinin Türk bandıralı Bozkurt gemisine çarpması üzerine Türkiye, Fransız vardiya zabitini kendi mahkemelerinde yargılamış; Fransa'nın itirazıyla Lahey'e taşınan dava Türkiye lehine sonuçlanmıştır.
+
+Bu gelişmeden aşağıdaki sonuçlardan hangisine **ulaşılabilir**?
+
+A) Türkiye, Lozan'dan kalan sorunları silah zoruyla çözmüştür.
+B) Fransa, Türkiye ile Hatay konusunda uzlaşmıştır.
+C) Türkiye, Milletler Cemiyeti'ne bu dava sayesinde üye olmuştur.
+D) Kapitülasyonlar Lozan'dan sonra da hukuken yürürlükte kalmıştır.
+E) Türkiye'nin yargı bağımsızlığı uluslararası alanda da tescil edilmiştir.
+---
+Türk mahkemelerinin yabancı bir gemi zabitini yargılama yetkisinin uluslararası bir yargı organınca kabul edilmesi, Türkiye'nin yargı egemenliğini ve kapitülasyonların artık geçerli olmadığını gösterir. A yanlıştır; dava hukuki yolla çözülmüştür. B'deki Hatay uzlaşması 1937–1939'da ve başka nedenlerle gerçekleşmiştir. C'deki üyelik 1932'de davet üzerinedir. D ise davanın sonucuyla çelişir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Musul sorusunda aşamaları sıralayın: Haliç Konferansı → Brüksel Hattı → Şeyh Sait İsyanı → Milletler Cemiyeti kararı → 1926 Ankara. "İç gelişme" sorulursa cevap Şeyh Sait İsyanı'dır; iki "Ankara Antlaşması"nı taraflarıyla ayırt edin.
+
 ## 3. Barış ve Güvenlik Arayışları (1928–1932)
 
 1920'lerin sonunda Türkiye, Lozan'dan kalan sorunların büyük bölümünü çözmüş ve dünya barışını destekleyen uluslararası girişimlere katılmaya başlamıştı.
@@ -113,6 +131,8 @@ E) 1926 Ankara Antlaşması ile Musul Irak'a bırakılmıştır.
 - **Milletler Cemiyeti üyeliği (18 Temmuz 1932):** Türkiye, üye devletlerin **daveti** üzerine Cemiyet'e katıldı. Daveti, Türkiye'ye duyulan güvenin ve onun barışçı bir devlet olarak kabul edildiğinin göstergesi sayılır.
 
 Milletler Cemiyeti'ne katılma, Türkiye'nin Musul sorununda Cemiyet'e karşı duyduğu güvensizliği aştığını da gösterir. Türkiye, daha sonra Boğazlar ve Hatay sorunlarında da Cemiyet'i ve uluslararası hukuku etkin biçimde kullandı.
+
+**Sınav ipucu:** Briand-Kellogg ve Litvinov gibi girişimler "barışçılık" ilkesiyle, Milletler Cemiyeti'ne davetle üyelik ise "Türkiye'ye duyulan uluslararası güven" yorumuyla eşleştirilir.
 
 ## 4. 1930'ların Uluslararası Ortamı: Statükocular ve Revizyonistler
 
@@ -125,6 +145,22 @@ Milletler Cemiyeti'ne katılma, Türkiye'nin Musul sorununda Cemiyet'e karşı d
 
 Japonya'nın Mançurya'yı işgali (1931), Almanya'nın silahlanmaya başlaması ve İtalya'nın **Habeşistan'ı işgali** (1935–1936), Milletler Cemiyeti'nin **ortak güvenliği sağlayamadığını** gösterdi. Özellikle İtalya'nın On İki Ada'yı elinde bulundurması ve Akdeniz'i "Bizim Deniz" olarak gören yayılmacı söylemi, Türkiye için doğrudan bir tehditti. Türkiye bu tehdide karşı statükocu devletlerle iş birliğine yöneldi; Habeşistan meselesinde de **Milletler Cemiyeti'nin İtalya'ya uyguladığı ekonomik yaptırımlara katıldı**.
 
+:::ornek Örnek 3 — tablo yorumu
+1930'larda devletlerin I. Dünya Savaşı sonrası düzene bakışı şöyle özetlenebilir: Almanya, İtalya, Japonya ve Balkanlarda Bulgaristan antlaşmaları ve sınırları değiştirmek isteyen grupta; Türkiye, İngiltere, Fransa ve Balkanlarda Yunanistan, Yugoslavya, Romanya ise mevcut düzenin korunmasını isteyen gruptadır.
+
+Bu sınıflandırma ve dönemin gelişmeleri birlikte düşünüldüğünde aşağıdakilerden hangisi **söylenebilir**?
+
+A) Türkiye'nin Balkan Antantı'nda yer alan devletlerin tamamı statükocu gruptadır.
+B) Balkan Antantı'nın bütün üyeleri revizyonist devletlerdir.
+C) Türkiye, revizyonist devletlerle bölgesel paktlar kurmuştur.
+D) Bulgaristan, mevcut sınırları koruma amacıyla Balkan Antantı'na öncülük etmiştir.
+E) İtalya, Türkiye'nin Akdeniz'deki güvenliği için bir güvence oluşturmuştur.
+---
+Balkan Antantı'nın üyeleri (Türkiye, Yunanistan, Yugoslavya, Romanya) metindeki statükocu grupta yer alır; antantın amacı da mevcut sınırları korumaktır. B ve C bu bilgiyle çelişir. D yanlıştır; Bulgaristan revizyonist olduğu için antanta katılmamıştır. E de yanlıştır; İtalya'nın yayılmacı politikası Türkiye için bir tehditti. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Statükocu-revizyonist sorularında Bulgaristan ve İtalya'nın konumunu iyi bilin; Balkan Antantı ve Sadabat Paktı'nın ortak arka planı revizyonist devletlerin tehdidi ve Milletler Cemiyeti'nin yetersizliğidir.
+
 ## 5. Balkan Antantı (9 Şubat 1934)
 
 Balkan devletleri arasındaki iş birliği, **1930**'da Atina'da başlayan ve her yıl farklı bir başkentte toplanan **Balkan Konferansları** ile gelişti. Bu konferanslar, 1934'te **Atina**'da imzalanan **Balkan Antantı**'na zemin hazırladı.
@@ -135,7 +171,7 @@ Balkan devletleri arasındaki iş birliği, **1930**'da Atina'da başlayan ve he
 
 Balkan Antantı, II. Dünya Savaşı'nın başlamasıyla birlikte etkisini yitirdi; üyeler savaşta farklı tutumlar aldı ve ittifak fiilen dağıldı. Yine de Türkiye'nin **bölgesel barış ve statükoculuk** politikasının en somut örneklerinden biridir.
 
-:::ornek Örnek 2 — Neden
+:::ornek Örnek 4 — Neden
 Aşağıdakilerden hangisi Bulgaristan'ın Balkan Antantı'na katılmamasının temel nedenidir?
 
 A) Sovyetler Birliği'nin baskısı altında olması
@@ -146,6 +182,8 @@ E) İtalya'nın sömürgesi olması
 ---
 Bulgaristan, I. Dünya Savaşı sonrası antlaşmalarla kaybettiği toprakları geri almak isteyen **revizyonist** bir devletti. Balkan Antantı ise mevcut sınırların korunmasını amaçladığı için Bulgaristan'ın politikasıyla çelişiyordu. Türkiye ile Bulgaristan'ın ortak sınırı vardır (C yanlış); İtalya etkisi Arnavutluk için geçerli bir nedendir (E yanlış). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Balkan Antantı'nda katılmayan iki devleti ve nedenlerini birlikte öğrenin: Bulgaristan revizyonist politikası, Arnavutluk İtalya'nın etkisi nedeniyle katılmamıştır.
 
 ## 6. Boğazlar Sorunu ve Montrö Boğazlar Sözleşmesi (1936)
 
@@ -180,6 +218,22 @@ Montrö, Lozan'ın Türkiye aleyhine olan bir hükmünün **barışçı yollarla
 Montrö'de **barış zamanında ticaret gemilerinin geçişi serbesttir**; yasaklanmamıştır. Kısıtlamalar **savaş gemileri** içindir. Ayrıca "21 gün" kuralı, Karadeniz'e kıyısı olan değil **kıyısı olmayan** devletlerin savaş gemileri için geçerlidir. Montrö'nün imzalandığı ülke **İsviçre**'dir; Lozan da İsviçre'dedir, bu nedenle "imza yeri" sorularında iki sözleşmeyi şehir adıyla ayırt edin.
 :::
 
+:::ornek Örnek 5 — vaka/senaryo
+Barış zamanında, Karadeniz'e kıyısı olmayan bir devlet, önceden gerekli bildirimi yaparak bir savaş gemisini Boğazlardan geçirip Karadeniz'e göndermiştir.
+
+Montrö Boğazlar Sözleşmesi'ne göre bu gemiyle ilgili aşağıdakilerden hangisi **doğrudur**?
+
+A) Geminin Boğazlardan geçişi her durumda yasaktır.
+B) Gemi, Karadeniz'de süre sınırı olmaksızın kalabilir.
+C) Gemi, Karadeniz'de en fazla 21 gün kalabilir.
+D) Geçiş izni Milletler Cemiyeti'ne bağlı Boğazlar Komisyonunca verilir.
+E) Gemiye uygulanacak kurallar Karadeniz'e kıyısı olan devletlerin gemileriyle tamamen aynıdır.
+---
+Montrö'ye göre Karadeniz'e kıyısı olmayan devletlerin savaş gemileri Karadeniz'de en fazla 21 gün kalabilir. A yanlıştır; barış zamanında savaş gemilerinin geçişi yasak değil, bildirim, sayı ve tonaj sınırlamalarına bağlıdır. B bu süre sınırını yok sayar. D yanlıştır; Boğazlar Komisyonu Montrö ile kaldırılmış ve yetkileri Türkiye'ye geçmiştir. E de yanlıştır, çünkü 21 gün kuralı kıyısı olmayan devletlere özgüdür. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Montrö öncüllerinde "ticaret gemisi – savaş gemisi" ve "kıyısı olan – kıyısı olmayan" ayrımlarını kontrol edin; yöntem sorulursa cevap "nota vererek, barışçı görüşmeyle"dir.
+
 ## 7. Sadabat Paktı (8 Temmuz 1937)
 
 Türkiye, batısında Balkan Antantı ile güvenlik çemberi oluşturduktan sonra doğu ve güneydoğu sınırlarında da benzer bir yapı kurmak istedi. İtalya'nın Habeşistan'ı işgal ederek Orta Doğu'ya yönelik yayılmacı bir görüntü vermesi bölge devletlerini kaygılandırdı. Bu ortamda **Türkiye, İran, Irak ve Afganistan**, **Tahran**'daki **Sadabat Sarayı**'nda Sadabat Paktı'nı imzaladı.
@@ -197,6 +251,20 @@ Sadabat Paktı, Türkiye'nin doğu sınırlarını güvenceye almasını sağlad
 |---|---|---|---|
 | Balkan Antantı | 1934, Atina | Türkiye, Yunanistan, Yugoslavya, Romanya | Balkan sınırlarını korumak |
 | Sadabat Paktı | 1937, Tahran | Türkiye, İran, Irak, Afganistan | Doğu sınırlarında güvenlik, iç işlerine karışmama |
+
+:::ornek Örnek 6 — olumsuz kök
+Sadabat Paktı ile ilgili aşağıdaki yargılardan hangisi **yanlıştır**?
+
+A) Türkiye, İran, Irak ve Afganistan arasında imzalanmıştır.
+B) Tahran'da imzalanmıştır.
+C) Üyeler birbirlerinin iç işlerine karışmamayı taahhüt etmiştir.
+D) İtalya'nın Orta Doğu'ya yönelik yayılmacı görüntüsü paktın imzalanmasında etkili olmuştur.
+E) Üyelere ortak savunma yükümlülüğü getiren askerî bir ittifaktır.
+---
+Sadabat Paktı dostluk, saldırmazlık, sınırlara saygı, iç işlerine karışmama ve danışma esasına dayanır; askerî bir ittifak değildir ve ortak savunma yükümlülüğü getirmez. A, B, C ve D paktın üyeleri, imza yeri, hükümleri ve nedeniyle ilgili doğru bilgilerdir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Sadabat sorularında doğu ve güneydoğu komşularını (İran, Irak, Afganistan) düşünün; paktın askerî ittifak olduğunu söyleyen seçenek çeldiricidir.
 
 ## 8. Hatay Sorunu
 
@@ -221,12 +289,15 @@ Mondros'tan sonra Fransızlar tarafından işgal edilen Hatay, **1921 Ankara Ant
 
 Fransa'nın Türkiye'nin isteklerine olumlu yaklaşmasının temel nedeni, Avrupa'da artan **Almanya ve İtalya tehdidi** karşısında Akdeniz'de **Türkiye'nin dostluğuna** ihtiyaç duymasıydı. Türkiye, bu uluslararası konjonktürü doğru okuyarak sorunu **barışçı yollarla** ve uluslararası hukuka dayanarak çözdü.
 
-:::ornek Örnek 3 — Kronoloji
+:::ornek Örnek 7 — Kronoloji
 Hatay sorunuyla ilgili aşağıdaki gelişmeleri kronolojik sıraya koyunuz:
 
 I. Hatay Meclisi'nin Türkiye'ye katılma kararı alması
+
 II. Milletler Cemiyeti'nin Hatay için özel statü belirlemesi
+
 III. Hatay'ın 1921 Ankara Antlaşması ile Suriye sınırları içinde bırakılması
+
 IV. Hatay Devleti'nin kurulması
 
 A) III – II – IV – I
@@ -238,6 +309,8 @@ E) III – II – I – IV
 Doğru sıralama: **1921** Ankara Antlaşması (III) → **1937** Milletler Cemiyeti statüsü (II) → **1938** Hatay Devleti (IV) → **1939** katılma kararı (I). Hatay sorularında en sık yapılan hata, Hatay'ın Türkiye'ye katılmasını Atatürk dönemine yerleştirmektir; katılma Atatürk'ün **ölümünden sonra** (1939) gerçekleşmiştir. **Doğru cevap: A.**
 :::
 
+**Sınav ipucu:** Hatay kronolojisinde 1921 → 1937 → 1938 → 1939 sırasını kullanın; Hatay Devleti'nin kuruluşu Atatürk dönemindedir, Türkiye'ye katılma ise Atatürk'ün ölümünden sonradır.
+
 ## 9. Diğer Gelişmeler ve Komşularla İlişkiler
 
 Atatürk dönemi dış politikası yalnızca büyük antlaşmalardan ibaret değildir. Sınavlarda zaman zaman şu bilgiler de sorulur:
@@ -247,7 +320,7 @@ Atatürk dönemi dış politikası yalnızca büyük antlaşmalardan ibaret değ
 - **İngiltere ve Fransa ile yakınlaşma:** Musul sorunu nedeniyle gergin başlayan İngiltere ilişkileri, 1930'larda İtalya tehdidi karşısında yakınlaştı; bu yakınlaşma Atatürk'ün ölümünden sonra 1939 Türk-İngiliz-Fransız ittifakına uzanacaktır.
 - **Yunanistan ile dostluk:** 1930 Ankara Antlaşması, 1933 Misak-ı Samimi ve Balkan Antantı, iki ülke arasında Atatürk döneminin en dikkat çekici yakınlaşmasını oluşturur.
 
-:::ornek Örnek 4 — Genel yorum
+:::ornek Örnek 8 — Genel yorum
 Türkiye'nin Musul sorununu Milletler Cemiyeti'ne götürmesi, Boğazlar rejiminin değiştirilmesi için ilgili devletlere nota vermesi ve Hatay sorununu uluslararası görüşmelerle çözmesi aşağıdakilerden hangisinin göstergesidir?
 
 A) Türkiye'nin yayılmacı bir politika izlediğinin
@@ -258,6 +331,8 @@ E) Türkiye'nin dış politikada yalnızlığı tercih ettiğinin
 ---
 Üç örnekte de Türkiye, sorununu **savaş yerine diplomasi ve uluslararası hukuk** yoluyla çözmeye çalışmıştır. Musul sorunu Türkiye aleyhine sonuçlandığı için D yanlıştır; Türkiye bölgesel paktlara katıldığından E de yanlıştır. A, dönemin temel ilkelerine aykırıdır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Bu bölümdeki bilgiler genellikle "Türkiye'nin hangi devletle ilişkileri nasıl gelişti?" biçiminde sorulur; Yunanistan için 1930 – 1933 – 1934 çizgisini, SSCB için 1925 antlaşmasını hatırlayın.
 
 ## 10. Özet Tablo
 
@@ -284,6 +359,8 @@ E) Türkiye'nin dış politikada yalnızlığı tercih ettiğinin
 **Balkan = TYYR** (Türkiye, Yunanistan, Yugoslavya, Romanya), **Atina, 1934** • **Sadabat = Tİ-IA** (Türkiye, İran, Irak, Afganistan), **Tahran, 1937** • **Montrö 1936**: komisyon kalktı, silahlandırma serbest, ticaret gemisi serbest, kıyısı olmayanın savaş gemisi **21 gün** • **Musul** = 1926 Ankara (İngiltere-Irak) • **Mübadele-etabli** = 1930 Ankara (Yunanistan) • **Hatay**: 1921 → 1937 → 1938 → 1939
 :::
 
+**Sınav ipucu:** Tablodaki tarihleri iki gruba ayırın: 1923–1930 Lozan'dan kalan sorunlar, 1930–1938 barış ve güvenlik arayışı. Bir olayın hangi gruba girdiğini bilmek dönem sorularını kolaylaştırır.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -294,11 +371,13 @@ E) Türkiye'nin dış politikada yalnızlığı tercih ettiğinin
 4. **Dönem soruları:** Bir gelişmenin Atatürk döneminde olup olmadığını sorar. NATO (1952), Kıbrıs sorunu (1950'ler sonrası), Hatay'ın katılması (1939) ve borçların bitişi (1954) Atatürk dönemi dışındadır.
 5. **İlke soruları:** Verilen bir uygulamanın barışçılık, gerçekçilik, tam bağımsızlık, statükoculuk ilkelerinden hangisini yansıttığı sorulur.
 
-:::ornek Örnek 5 — Öncüllü
+:::ornek Örnek 9 — Öncüllü
 Montrö Boğazlar Sözleşmesi ile ilgili aşağıdaki ifadelerden hangileri doğrudur?
 
 I. Boğazlar Komisyonu kaldırılmıştır.
+
 II. Türkiye'ye Boğazlar bölgesini silahlandırma hakkı tanınmıştır.
+
 III. Barış zamanında ticaret gemilerinin geçişi Türkiye'nin iznine bağlanmıştır.
 
 A) Yalnız I
@@ -310,7 +389,7 @@ E) I, II ve III
 Montrö ile Boğazlar Komisyonu kaldırılmış (I) ve Türkiye Boğazları silahlandırma hakkı kazanmıştır (II). Ancak barış zamanında ticaret gemilerinin geçişi **serbesttir**; Türkiye'nin iznine bağlı değildir (III yanlış). **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Dönem ayırt etme
+:::ornek Örnek 10 — Dönem ayırt etme
 Aşağıdakilerden hangisi Atatürk döneminde gerçekleşen dış politika gelişmelerinden biri **değildir**?
 
 A) Türkiye'nin Milletler Cemiyeti'ne üye olması
@@ -327,6 +406,8 @@ Atatürk 10 Kasım 1938'de vefat etmiştir. Milletler Cemiyeti üyeliği (1932),
 - Konuyu bir **harita** üzerinde düşünün: Güneyde Musul ve Hatay, batıda Balkan Antantı ve Yunanistan, kuzeyde Boğazlar ve SSCB, doğuda Sadabat. Her sınır için "sorun – çözüm yolu – sonuç" üçlüsünü yazın.
 - "İnkılap Tarihi" konusundaki Şeyh Sait İsyanı ve 1929 bunalımı bilgilerini bu konuyla ilişkilendirin.
 - "Çağdaş Türk ve Dünya Tarihi" konusunda Montrö'nün II. Dünya Savaşı'ndaki rolünü ve SSCB'nin Boğazlar taleplerini birlikte tekrar edin.
+
+**Sınav ipucu:** Dönem sorularında 10 Kasım 1938 sınırını kullanın; 1939 Hatay'ın katılması, 1954 borçların bitişi ve NATO üyeliği Atatürk dönemi dışındadır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB T.C. İnkılap Tarihi ve Atatürkçülük Dersi Öğretim Programı ile KPSS Genel Kültür–Tarih kapsamı esas alınarak; Lozan Barış Antlaşması, 1926 ve 1930 Ankara Antlaşmaları, 1936 Montrö Boğazlar Sözleşmesi ve alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Musul petrol payının ödenme biçimi ile bazı gün ve ay bilgileri kaynaklara göre farklılık gösterebilir.

@@ -35,6 +35,28 @@ Türklerin ana yurdu, bugün **Orta Asya** olarak adlandırılan geniş bozkır 
 
 Bu bölgenin karasal iklimi, yazları sıcak ve kurak, kışları ise uzun ve sert geçer. Tarıma elverişli alanların sınırlı olması, toplulukları **hayvancılığa** ve buna bağlı olarak **konar-göçer (göçebe)** bir yaşama yöneltmiştir. Bu coğrafi gerçeklik, ilerleyen bölümlerde göreceğimiz pek çok kültürel özelliğin (atın önemi, çadır hayatı, taşınabilir sanat eserleri, savaşçı toplum yapısı) temel nedenidir.
 
+:::ornek Örnek 1 — öncüllü
+Orta Asya'nın karasal iklimi ve tarıma elverişli alanların sınırlı olması, burada yaşayan Türk topluluklarının yaşam biçimini doğrudan etkilemiştir.
+
+Aşağıdakilerden hangileri bu coğrafi koşulların **doğrudan** sonuçları arasında gösterilebilir?
+
+I. Hayvancılığa dayalı konar-göçer yaşamın yaygınlaşması
+
+II. Sanatın kemer tokası, koşum takımı ve halı gibi taşınabilir eşyalar üzerinde gelişmesi
+
+III. Uygurların Mani dinini benimsemesi
+
+A) Yalnız I
+B) Yalnız III
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Tarıma elverişsiz bozkır koşulları, toplulukları hayvancılığa ve sürekli yer değiştiren bir yaşama yöneltmiştir (I). Sürekli taşınan bir toplumda sanat da kolay taşınabilir eşyalar üzerinde gelişmiştir (II). Uygurların Maniheizmi benimsemesi (III) ise Bögü Kağan döneminde alınan dinî-siyasi bir karardır; coğrafi koşulların doğrudan sonucu değildir. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** "Türk adı" sorularında iki bilgiyi ayırın: Adın anlamı kaynaklara göre farklıdır, ancak devlet adı olarak ilk kullanım Göktürklere aittir. Coğrafya sorularında bozkır koşullarını hayvancılık, göçebelik ve at kültürüyle ilişkilendirin.
+
 ## 2. Orta Asya'dan Göçler
 
 ### Göçün nedenleri
@@ -65,7 +87,7 @@ Göçler dört ana yönde gerçekleşmiştir. Her yönün sonucu farklı olmuşt
 
 Göçlerin genel sonuçları şöyle özetlenebilir: Türk kültürü geniş bir coğrafyaya yayıldı; Türkler farklı medeniyetlerle etkileşime girdi; Asya ve Avrupa'nın siyasi haritası değişti; bazı Türk toplulukları gittikleri bölgede asimile olurken bazıları kalıcı devletler kurdu.
 
-:::ornek Örnek 1 — Neden-sonuç ilişkisi
+:::ornek Örnek 2 — Neden-sonuç ilişkisi
 "Orta Asya'da iklimin kuraklaşması ve otlakların daralması, Türk boylarının yeni yurt arayışına girmesine neden olmuştur."
 
 Bu bilgiye göre aşağıdakilerden hangisine **ulaşılabilir**?
@@ -78,6 +100,8 @@ E) Türkler tarımı bırakmıştır.
 ---
 Metinde iklim ve otlak gibi **coğrafi** etkenlerin göçe yol açtığı söylenmektedir. Bu da coğrafi koşulların yaşam biçimini etkilediği yargısını destekler. A seçeneği "tek neden" dediği için yanlıştır; C, D ve E ise metinde dayanağı olmayan genellemelerdir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Göç sorularında nedenleri doğal ve siyasi diye ikiye ayırın; "tek neden" ya da "yalnızca bir yön" diyen seçenekler genelleme hatası taşır. Göç yönlerini sonuçlarıyla (doğuda erime, batıda Avrupa devletleri) birlikte öğrenin.
 
 ## 3. Orta Asya Türk Kültür Merkezleri
 
@@ -94,6 +118,8 @@ Arkeolojik kazılar, Türklerin ve atalarının Orta Asya'da çok eski dönemler
 :::dikkat Sık yapılan hata
 Anav kültürü, yerleşik hayatın izlerini taşıdığı için "ilk yerleşik Türk devleti" ile karıştırılır. Anav bir **kültür merkezidir**, devlet değildir. **Yerleşik hayata geçen ilk Türk devleti Uygurlardır.** Soruda "devlet" mi "kültür merkezi" mi sorulduğuna dikkat edin.
 :::
+
+**Sınav ipucu:** Kültür merkezi sorularında "merkez" ile "devlet" ayrımına dikkat edin; Anav yerleşik hayatın izlerini taşıyan bir kültür merkezidir, yerleşik hayata geçen ilk Türk devleti ise Uygurlardır.
 
 ## 4. Temel Devlet Kavramları
 
@@ -143,13 +169,41 @@ Bu sistemin olumlu yanı geniş toprakların daha etkili yönetilmesiydi; olumsu
 | Ülüş | Ülkenin hanedan üyeleri arasında paylaştırılması |
 | Boy → İl | Aileden (oguş), sülaleye (urug), boya ve en sonunda ile (devlet) uzanan toplumsal yapı |
 
-:::ornek Örnek 2 — Kavram yorumlama
+:::ornek Örnek 3 — Kavram yorumlama
 "Hükümdar, Gök Tanrı'dan aldığına inanılan yetkiyle yönetir; ancak töreye aykırı davranamaz ve önemli kararlardan önce kurultayı toplar."
 
 Bu durum, İslamiyet öncesi Türk devletlerinde hükümdar yetkisiyle ilgili hangi yargıyı destekler?
 ---
 Metindeki üç unsur birlikte okunmalıdır: Kut (yetkinin kaynağı), töre (yetkinin sınırı) ve kurultay (danışma). Bu üç unsur bir araya geldiğinde hükümdarın yetkisinin **mutlak olmadığı**, töre ve danışma geleneğiyle **sınırlandırıldığı** sonucuna ulaşılır. "Hükümdar yetkisini halktan alır" ya da "Kurultay hükümdarı seçer" gibi yargılar ise metinden çıkarılamaz.
 :::
+
+:::ornek Örnek 4 — kavram eşleştirme
+Aşağıda İslamiyet öncesi Türk devletlerinde kullanılan kavramlar ve açıklamaları verilmiştir.
+
+I. Kut
+
+II. Töre
+
+III. Kurultay
+
+a. Hükümdar dâhil herkesin uymak zorunda olduğu yazısız hukuk kuralları
+
+b. Hükümdarlık yetkisinin Gök Tanrı tarafından verildiği inancı
+
+c. Devlet işlerinin görüşüldüğü danışma meclisi
+
+Kavramlarla açıklamaların doğru eşleştirilmesi hangisidir?
+
+A) I-b, II-a, III-c
+B) I-a, II-b, III-c
+C) I-b, II-c, III-a
+D) I-c, II-a, III-b
+E) I-a, II-c, III-b
+---
+Kut yetkinin kaynağını (I-b), töre yetkinin sınırını (II-a), kurultay ise danışma geleneğini (III-c) ifade eder. B seçeneği kut ile töreyi karıştırır; C ve E kurultayı hukuk kuralları ya da yetki kaynağı gibi gösterir. Bu üç kavramı "kaynak – sınır – danışma" üçlüsüyle hatırlamak eşleştirme sorularını kolaylaştırır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Devlet kavramlarını "kaynak – sınır – danışma – bölünme" zinciriyle öğrenin: kut yetkinin kaynağı, töre sınırı, kurultay danışma organı, ikili teşkilat ise bölünmeyi kolaylaştıran yapıdır.
 
 ## 5. Asya Hun Devleti
 
@@ -172,6 +226,8 @@ Mete Han'dan sonra taht kavgaları başladı. Çin, Hun beyleri arasında ayrıl
 :::akilda Akılda kalsın
 Asya Hun = **ilk** Türk devleti • **Mete** = onlu sistem • **Çin Seddi** = Türk baskısına karşı önlem • Yıkılışta **taht kavgası** + **Çin entrikası**
 :::
+
+**Sınav ipucu:** Asya Hun sorularında üç anahtar bilgi yeterlidir: bilinen ilk Türk devleti, Mete Han ve onlu sistem, Çin Seddi'nin Türk baskısının kanıtı olması.
 
 ## 6. Kavimler Göçü ve Avrupa Hun Devleti
 
@@ -201,6 +257,20 @@ Atilla'nın ölümünden (453) sonra oğulları arasındaki taht kavgaları ve b
 :::dikkat Sık yapılan hata
 "Kavimler Göçü'nü başlatan Avrupa Hunlarıdır" ifadesi kesin yanlış sayılmaz ama sınavlarda doğru ifade genellikle "**Hunların batıya ilerlemesi Kavimler Göçü'nü başlattı**" biçimindedir. Ayrıca **Batı Roma'yı Hunların yıktığı** söylenemez: Batı Roma 476'da Germen kavimlerinin baskısıyla yıkılmıştır; Hunlar bu sürecin **dolaylı** nedenidir.
 :::
+
+:::ornek Örnek 5 — olumsuz kök
+Aşağıdakilerden hangisi Kavimler Göçü'nün (375) sonuçlarından biri **değildir**?
+
+A) Avrupa'nın etnik ve siyasi haritasının değişmesi
+B) Batı Roma İmparatorluğu'nun yıkılış sürecinin hızlanması
+C) Avrupa'da feodalitenin ortaya çıkması
+D) Türk adının ilk kez devlet adı olarak kullanılması
+E) Hristiyanlığın yeni yerleşen kavimler arasında yayılması
+---
+Türk adını devlet adı olarak ilk kullanan Göktürklerdir ve bu gelişme 552'de, Orta Asya'da gerçekleşmiştir; Kavimler Göçü ile bir neden-sonuç ilişkisi yoktur. A, B, C ve E ise Kavimler Göçü'nün Avrupa üzerindeki siyasi, toplumsal ve dinî sonuçlarıdır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Kavimler Göçü sorularında Hunların doğrudan değil dolaylı etkisini vurgulayın; Batı Roma'yı Germen kavimleri yıkmıştır. Margos ve Anatolios antlaşmalarının Bizans'la yapıldığını unutmayın.
 
 ## 7. Göktürk (Kök Türk) Devleti
 
@@ -236,13 +306,35 @@ Orhun Yazıtları, II. Göktürk Devleti döneminde dikilmiş taş anıtlardır.
 
 Yazıtlar Danimarkalı dil bilimci **Vilhelm Thomsen** tarafından 1893'te okunmuştur. Yazıtlardan alınan "Türk milleti, kendi kağanını, kendi devletini bıraktığı için başına gelmedik kalmadı" anlamındaki uyarılar, **devlet ve millet bağımsızlığına** verilen önemin göstergesidir.
 
-:::ornek Örnek 3 — Kaynak yorumlama
+:::ornek Örnek 6 — Kaynak yorumlama
 Orhun Yazıtları'nda Bilge Kağan, halkını Çin'in tatlı sözlerine ve ipeklerine kanmaması, kendi yurdu Ötüken'den ayrılmaması konusunda uyarır.
 
 Bu uyarı aşağıdakilerden hangisinin göstergesidir?
 ---
 Yazıtta Çin'in kültürel ve ekonomik araçlarla (tatlı söz, ipek) Türkleri etkileyerek **asimile etme** tehlikesine dikkat çekilmektedir. Bu uyarı, Göktürk yöneticilerinin **millî kimliği ve bağımsızlığı koruma** bilincine sahip olduğunu gösterir. Sınavda bu tür sorularda "ekonomik kalkınma", "ticareti geliştirme" gibi seçenekler çeldiricidir; yazıtın vurgusu bağımsızlık ve kimliktir.
 :::
+
+:::ornek Örnek 7 — kronolojik sıralama
+I. Kürşad İhtilali
+
+II. Bumin Kağan önderliğinde Göktürk Devleti'nin kurulması
+
+III. İlteriş Kutluk Kağan'ın devleti yeniden kurması
+
+IV. Uygur, Basmil ve Karluk saldırısıyla II. Göktürk Devleti'nin yıkılması
+
+Yukarıdaki gelişmelerin kronolojik sıralaması aşağıdakilerden hangisidir?
+
+A) II – I – III – IV
+B) I – II – III – IV
+C) II – III – I – IV
+D) II – I – IV – III
+E) III – II – I – IV
+---
+Göktürk Devleti 552'de kurulmuş (II), Çin hâkimiyetindeki fetret döneminde 639'da Kürşad İhtilali yaşanmış (I), devlet 682'de İlteriş Kutluk Kağan tarafından yeniden kurulmuş (III) ve 744'te yıkılmıştır (IV). Kürşad İhtilali'nin fetret döneminde, yani iki Göktürk devleti arasında gerçekleştiğini bilmek sıralamanın anahtarıdır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Göktürk sorularında I. ve II. Göktürk dönemlerini fetret dönemiyle ayırın; Orhun Yazıtları II. Göktürk dönemine aittir ve "bağımsızlık" ile "millî kimlik" vurgusuyla sorulur.
 
 ## 8. Uygur Devleti
 
@@ -264,6 +356,20 @@ Uygur Devleti, **840**'ta **Kırgızların** saldırısıyla yıkıldı. Dağıl
 Uygurlarla ilgili bilgiler sorulurken "**ilk**" kelimesine dikkat edin: yerleşik hayata geçen **ilk** Türk devleti, matbaayı kullanan **ilk** Türk topluluğu, kâğıt ve kitap kullanımıyla öne çıkan **ilk** Türk topluluğu Uygurlardır. Ancak **Türk adını ilk kullanan** devlet Uygurlar değil Göktürklerdir; **ilk alfabe** de Göktürk alfabesidir. Yerleşik hayat nedeniyle Uygurlar **daha az savaşçı** hâle gelmiştir; bu da bir sonuç olarak sorulabilir.
 :::
 
+:::ornek Örnek 8 — neden-sonuç
+Uygurların şehirler kurması, tarımla uğraşması ve kalıcı yapılar inşa etmesi aşağıdaki gelişmelerden hangisini **doğrudan** kolaylaştırmıştır?
+
+A) Onlu sistemin kurulmasını
+B) Türk adının devlet adı olarak kullanılmasını
+C) Mimari, tarım ve yazılı kültür alanında ilerleme kaydedilmesini
+D) Kavimler Göçü'nün başlamasını
+E) Göktürk alfabesinin icat edilmesini
+---
+Yerleşik hayat; kalıcı binalar, tarım alanları ve kütüphaneler gibi birikime dayalı kurumların gelişmesine imkân tanır. Uygurların mimaride ilerlemesi, kâğıt ve matbaa kullanması bu sürecin sonucudur. A Asya Hunlarına (Mete Han), B ve E Göktürklere, D ise Hunların batıya ilerleyişine aittir. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Uygur sorularında "ilk"leri yerleşik hayata bağlayın: mimari, tarım, matbaa, kâğıt ve kütüphane. Maniheizmin savaşçılığı zayıflattığı görüşü de sık sorulan bir sonuçtur.
+
 ## 9. Diğer Türk Toplulukları ve Devletleri
 
 İslamiyet öncesi dönemde, büyük devletlerin yanı sıra pek çok Türk topluluğu farklı coğrafyalarda devletler kurdu. Sınavlarda bunlar genellikle tek bir ayırt edici özellikle sorulur:
@@ -283,6 +389,8 @@ Uygurlarla ilgili bilgiler sorulurken "**ilk**" kelimesine dikkat edin: yerleşi
 Avrupa'da Hristiyanlığı benimseyen Türk toplulukları (Peçenekler, Uzlar, Kumanlar, Tuna Bulgarları gibi) zamanla bu bölgelerin halklarıyla kaynaşarak dil ve kültürlerini büyük ölçüde kaybetti. Tarihçiler bunu, **din ve kültür farklılığının millî kimliğin korunmasındaki etkisine** örnek olarak gösterir.
 :::
 
+**Sınav ipucu:** Bu bölümdeki topluluklar genellikle tek bir ayırt edici özellikle sorulur; tablodaki üçüncü sütunu (Hazar-Musevilik, Avar-üzengi, Kırgız-Uygurları yıkma) ezberlemek yeterlidir.
+
 ## 10. Ekonomik ve Sosyal Hayat
 
 ### Ekonomi
@@ -299,6 +407,8 @@ Avrupa'da Hristiyanlığı benimseyen Türk toplulukları (Peçenekler, Uzlar, K
 Toplumun en küçük birimi ailedir (**oguş**). Ailelerden sülale (**urug**), sülalelerden **boy**, boylardan **budun** (millet) ve en sonunda **il** (devlet) oluşur. Türk toplumunda **kadın**, sosyal hayatta ve hatta devlet yönetiminde söz sahibiydi; hatunun kurultaya katılması ve elçileri kabul edebilmesi bunun göstergesidir. Toplumda katı bir sınıf ayrımı bulunmaz; bireyler arasında hareketlilik görülür.
 
 Türkler **ordu-millet** anlayışına sahipti: Savaşabilecek her erkek aynı zamanda askerdi. Bu durum, at üzerinde sürekli hareket hâlindeki bozkır yaşamının doğal sonucuydu ve Türklere askerî açıdan büyük üstünlük sağladı.
+
+**Sınav ipucu:** Ekonomi ve toplum sorularında ordu-millet anlayışını, kadının toplumdaki yerini ve İpek Yolu'nun önemini bilin; "katı sınıf ayrımı vardı" diyen seçenek yanlıştır.
 
 ## 11. İnanç, Sanat ve Bilim
 
@@ -329,6 +439,8 @@ Konar-göçer yaşam, sanatın **taşınabilir** eşyalar üzerinde gelişmesine
 - **Göktürk alfabesi:** 38 harften oluşan, sağdan sola yazılan ilk Türk alfabesidir.
 - **Uygur alfabesi:** Soğd kökenli, Uygurların kullandığı alfabedir; uzun süre Orta Asya'da yaygın biçimde kullanılmıştır.
 
+**Sınav ipucu:** İnanç ve sanat sorularında kurgan, balbal ve yuğ kavramlarını ahiret inancıyla, Pazırık Halısı'nı en eski düğümlü halıyla, hayvan üslubunu taşınabilir sanatla eşleştirin.
+
 ## 12. Özet Tablo: Kim, Ne İlki?
 
 Bu konudan sorulan soruların önemli bir bölümü "ilk"ler ve ayırt edici özellikler üzerine kuruludur. Aşağıdaki tablo, tekrar yaparken kullanabileceğiniz bir kontrol listesidir:
@@ -352,6 +464,8 @@ Bu konudan sorulan soruların önemli bir bölümü "ilk"ler ve ayırt edici öz
 **Kut** (yetki Tanrı'dan) → **taht kavgası** (kut kan yoluyla geçer) → **ikili teşkilat** (bölünmeyi kolaylaştırır) → devletlerin **kısa ömürlü** olması. Bu zincir, "İslamiyet öncesi Türk devletlerinin kısa sürede yıkılmasının nedenleri" sorusunun anahtarıdır.
 :::
 
+**Sınav ipucu:** Tablodaki her "ilk"i bir gerekçeye bağlayarak tekrar edin; eşleştirme sorularında çeldiriciler genellikle Göktürk ile Uygur bilgilerinin yer değiştirmesinden oluşur.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -361,7 +475,7 @@ Bu konudan sorulan soruların önemli bir bölümü "ilk"ler ve ayırt edici öz
 3. **Paragraf/kaynak yorumlama:** Orhun Yazıtları'ndan bir bölüm verilir ve hangi yargıya ulaşılabileceği sorulur. Metinde açıkça olmayan bilgiyi seçmeyin.
 4. **Neden-sonuç:** Kavimler Göçü'nün sonuçları, Uygurların yerleşik hayata geçmesinin sonuçları, taht kavgalarının nedenleri.
 
-:::ornek Örnek 4 — Neden-sonuç
+:::ornek Örnek 9 — Neden-sonuç
 Aşağıdakilerden hangisi İslamiyet öncesi Türk devletlerinin kısa sürede yıkılmasının nedenlerinden biri **değildir**?
 
 A) Kut anlayışı nedeniyle çıkan taht kavgaları
@@ -373,7 +487,7 @@ E) Kurultayın danışma organı olması
 A, B, C ve D seçenekleri devletleri zayıflatan ve bölünmeye yol açan etkenlerdir. Kurultayın danışma organı olması ise yönetimde **istişareyi** sağlayan bir unsurdur; tek başına devletin yıkılmasına neden olarak gösterilemez. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 5 — Ayırt etme
+:::ornek Örnek 10 — Ayırt etme
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Göktürkler — Türk adını devlet adı olarak kullanma
@@ -390,6 +504,8 @@ Orhun Yazıtları, **II. Göktürk (Kutluk) Devleti** dönemine aittir. Avarlar 
 - Önce **kavramları** (kut, töre, kurultay, ikili teşkilat) iyice anlayın; bu kavramlar ilerideki konularda (Türk-İslam devletleri, Osmanlı) karşılaştırma sorularında yeniden karşınıza çıkacaktır.
 - Devletleri **kronolojik sırayla** (Asya Hun → Avrupa Hun → Göktürk → Uygur) bir zaman şeridi üzerinde çalışın.
 - Her devlet için "kuruluş – en parlak dönem – önemli olay – yıkılış" dörtlüsünü bir karta yazın; bu uygulamadaki **hap bilgi kartları** ile tekrar yapın.
+
+**Sınav ipucu:** Paragraf sorularında metinde açıkça yer almayan yargıları seçmeyin; neden-sonuç sorularında ise seçeneklerin hangi devlete ve döneme ait olduğunu önce belirleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Tarih Dersi Öğretim Programı'nın ilgili kazanımları ve KPSS Genel Kültür–Tarih kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Tarihler ve bazı yorumlar (ör. "Türk" adının anlamı) kaynaklara göre farklılık gösterebilir.

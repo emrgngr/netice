@@ -17,6 +17,8 @@ Türk öğrencinin büyük bir avantajı vardır: Türkçede yüzlerce Farsça k
 
 Okunuşlar, Türk okurun kolayca izleyebileceği sadeleştirilmiş çeviriyazıyla verilmiştir: â, î, û uzun ünlüleri; ş = ش, ç = چ, c = ج, j = ژ, h = خ/ح/ه, ğ = غ/ق.
 
+**Sınav ipucu:** Kelime sorularında önce cümlenin konusunu ve boşluğun türünü belirleyin; tür veya bağlam uyuşmayan şıkları anlamına bakmadan eleyin.
+
 ## 2. Türkçeyle Ortak Kelimeler ve Yanlış Dostlar
 
 ### Anlamı aynı kalan ortak kelimeler
@@ -62,9 +64,25 @@ Bu tablo, sınavda en çok tuzak kurulan kelimeleri içerir. Her birini Türkçe
 | استاد | ostâd — öğretim üyesi, profesör; usta | üstat |
 | داستان | dâstân — öykü, hikâye | destan |
 
+:::ornek Örnek 1 — Boşluk doldurma (yanlış dostlar)
+دیروز ---- ما از شیراز آمدند و چند روز در خانهٔ ما می‌مانند.
+
+(Dün … Şiraz'dan geldi ve birkaç gün evimizde kalacaklar.)
+
+A) مهمانانِ
+B) مسافرانِ
+C) تصادف‌هایِ
+D) پول‌هایِ
+E) کارهایِ
+---
+Bir evde birkaç gün kalan kişiler **misafir**dir; Farsçada misafir مهمان (mehmân) kelimesiyle karşılanır: مهمانانِ ما (misafirlerimiz). B'deki مسافر Türkçedeki "misafir"i çağrıştırır ama Farsçada **yolcu** demektir; tipik bir yanlış dost çeldiricisidir. C'deki تصادف "kaza", D'deki پول "para", E'deki کار "iş" anlamındadır; hiçbiri "geldiler ve evimizde kalacaklar" yüklemine uymaz. **Doğru cevap: A.**
+:::
+
 :::dikkat Sık yapılan hata: Türkçe çağrışımla çeviri yapmak
 "خسته نباشید" ifadesini "hasta olmayın" diye çevirmek, مسافر kelimesini "misafir", تصادف kelimesini "tesadüf" sanmak en tipik hatalardır. Kural şudur: **Türkçede tanıdık görünen bir kelime, bağlamla uyuşmuyorsa anlam kayması olduğundan şüphelenin.** "به دلیل تصادف، جاده بسته شد" cümlesi "Tesadüf nedeniyle yol kapandı" değil, "**Kaza** nedeniyle yol kapatıldı" demektir. Benzer şekilde دولت haber dilinde neredeyse her zaman "hükümet" anlamındadır: دولت قانون جدیدی تهیه کرد (Hükümet yeni bir yasa hazırladı).
 :::
+
+**Sınav ipucu:** Türkçeye benzeyen bir kelime bağlamla uyuşmuyorsa anlam kayması olduğundan şüphelenin: مسافر yolcu, خسته yorgun, تصادف kaza, دولت çoğunlukla hükümettir.
 
 ## 3. Kelime Türetme: Ekler ve Önekler
 
@@ -119,7 +137,7 @@ Farsça kelime türetme bakımından son derece düzenlidir. Birkaç ek ve önek
 
 Kelime tahmini örneği: دانش (dâneş, bilgi) kökünden دانشگاه (üniversite), دانشکده (fakülte), دانشجو (dâneşcû, bilgi arayan → üniversite öğrencisi), دانش‌آموز (dâneş-âmûz, bilgi öğrenen → okul öğrencisi) ve دانشمند (dâneşmand, bilgin, bilim insanı) türer. Tek kökten beş kelime öğrenmiş olursunuz.
 
-:::ornek Örnek 1 — Kelime türetme ve anlam tahmini
+:::ornek Örnek 2 — Kelime türetme ve anlam tahmini
 "نویسنده" kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?
 
 A) okur
@@ -130,6 +148,8 @@ E) yazmak
 ---
 نویسنده (nevîsande), نوشتن (yazmak) fiilinin şimdiki kökü **نویس** ile "yapan kişi" anlamı veren **-ande** ekinden oluşur: "yazan kişi", yani yazar. A "okur" خواننده (hânande), C "yazı" نوشته (neveşte), D "mektup" نامه (nâme), E "yazmak" ise mastar biçimi نوشتن (neveştan)'dir. Ek bilgisi, şıklardaki diğer kelimeleri de tanımanızı sağlar. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Bilinmeyen kelimeyi ek ve önekine ayırın: -gâh/-estân yer, -ande yapan kişi, -î nitelik, نا- / بی- olumsuzluk bildirir; bu ipuçları anlamı çoğu zaman ele verir.
 
 ## 4. Tematik Kelime Listeleri
 
@@ -238,7 +258,7 @@ Haber, akademik metin ve resmî dil, sınav metinlerinin önemli kaynağıdır. 
 | گزارش | gozâreş | rapor; haber |
 | مصاحبه | mosâhebe | röportaj, mülakat |
 
-:::ornek Örnek 2 — Tematik kelime
+:::ornek Örnek 3 — Tematik kelime
 "محیط زیست" ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?
 
 A) sağlık
@@ -249,6 +269,8 @@ E) sınır
 ---
 محیط زیست (mohît-e zîst), "çevre" anlamındaki محیط ile "yaşam" anlamındaki زیست kelimelerinin izafetle birleşmesinden oluşur: "yaşam çevresi", yani doğal çevre. A "sağlık" سلامت, B "nüfus" جمعیت, D "ekonomi" اقتصاد, E "sınır" مرز kelimelerinin karşılığıdır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Tematik kelimeleri haber cümleleri içinde öğrenin; sınavdaki okuma ve çeviri metinleri büyük ölçüde siyaset, ekonomi, sağlık ve çevre alanlarından gelir.
 
 ## 5. Birleşik Fiiller
 
@@ -312,7 +334,7 @@ Birçok fiil کردن / شدن çifti oluşturur: biri geçişli (bir şeyi yapm
 
 Bazı fiiller bar-, dar-, farâ- gibi öneklerle yeni anlam kazanır: برگشتن (bargaştan, geri dönmek), برداشتن (bardâştan, almak, kaldırmak), درآوردن (darâvardan, çıkarmak), فرود آمدن (forûd âmadan, inmek; uçak için). فرودگاه (havalimanı) kelimesinin "iniş yeri" anlamı da buradan gelir.
 
-:::ornek Örnek 3 — Birleşik fiil
+:::ornek Örnek 4 — Birleşik fiil
 "تصمیم گرفتن" ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?
 
 A) unutmak
@@ -323,6 +345,8 @@ E) öğrenmek
 ---
 تصمیم (tasmîm) "karar", گرفتن ise "almak" demektir. Farsçada karar **alınır**; Türkçede ise **verilir**. Bu nedenle kelimesi kelimesine "karar almak" diye düşünmek yerine Türkçedeki yerleşik karşılığı "karar vermek" seçilmelidir. A فراموش کردن, B شرکت کردن, D کمک کردن, E یاد گرفتن ile karşılanır. Son şıkta گرفتن ortak öğedir; bu, yalnızca yardımcı fiile bakarak seçim yapılmaması gerektiğini gösterir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Birleşik fiilin anlamını yardımcı fiil değil isim parçası belirler; تصمیم گرفتن "karar vermek", زنگ زدن "telefon etmek" gibi kalıpları Türkçeye kelimesi kelimesine çevirmeyin.
 
 ## 6. Sıfatlar, Zarflar, Eş ve Zıt Anlamlılar
 
@@ -341,6 +365,22 @@ E) öğrenmek
 | پر / خالی | por / hâlî | dolu / boş |
 | شروع / پایان | şorû' / pâyân | başlangıç / son |
 | موفق / ناموفق | movaffaq / nâmovaffaq | başarılı / başarısız |
+
+:::ornek Örnek 5 — Zıt anlam
+این رستوران غذاهای خوبی دارد، اما خیلی **گران** است.
+
+(Bu lokantanın yemekleri iyi ama çok pahalı.)
+
+Cümledeki گران kelimesinin **zıt anlamlısı** aşağıdakilerden hangisidir?
+
+A) دشوار
+B) دور
+C) پر
+D) زیاد
+E) ارزان
+---
+گران (gerân) "pahalı" demektir; zıddı ارزان (arzân) "ucuz"dur. A (doşvâr, zor), B (dûr, uzak), C (por, dolu) ve D (ziyâd, çok) başka zıt anlamlı çiftlerin üyeleridir (آسان–دشوار, نزدیک–دور, خالی–پر, کم–زیاد). Cümledeki اما (ama) bağlacı, yemeklerin iyi olmasına karşın lokantanın olumsuz bir yönünü bildirdiğini gösterir; bu da "pahalı" anlamını doğrular. **Doğru cevap: E.**
+:::
 
 ### Eş anlamlı çiftler
 
@@ -375,7 +415,7 @@ Farsçada çoğu kavram için hem Farsça kökenli hem Arapça kökenli bir keli
 
 هرگز ve هیچ وقت fiil **olumsuz** olduğunda "asla" anlamı verir: هرگز دروغ نمی‌گوید (Asla yalan söylemez). هنوز olumlu fiille "hâlâ", olumsuz fiille "henüz" anlamındadır: هنوز اینجاست (Hâlâ burada), هنوز نیامده (Henüz gelmedi).
 
-:::ornek Örnek 4 — Eş anlamlı
+:::ornek Örnek 6 — Eş anlamlı
 Farsça "آغاز کردن" fiiliyle eş anlamlı olan aşağıdakilerden hangisidir?
 
 A) تمام کردن
@@ -386,6 +426,8 @@ E) خریدن
 ---
 آغاز کردن (âğâz kardan) Farsça kökenli bir birleşik fiildir ve "başlamak, başlatmak" anlamındadır; Arapça kökenli eş anlamlısı شروع کردن (şorû' kardan)'dır. A ve C "bitirmek" anlamında olup **zıt** anlamlıdır; çeldirici olarak özellikle seçilmişlerdir. D "unutmak", E "satın almak" anlamındadır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Zıt anlam sorusunda kökteki kelimenin eş anlamlısı, eş anlam sorusunda ise zıt anlamlısı çeldirici olarak verilir; soru kökündeki "zıt" ve "eş" sözcüklerinin altını çizin.
 
 ## 7. Zaman İfadeleri, Günler, Aylar ve Sayılar
 
@@ -435,6 +477,22 @@ Akılda tutma yolu: sayı, cumartesiden itibaren kaçıncı gün olduğunu göst
 
 Farsçada kullanılan rakamlar şunlardır: ۰ ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹. Sıra sayıları -om ekiyle yapılır: دوم (dovvom, ikinci), سوم (sevvom, üçüncü); "birinci" için اول (avval) veya نخست (nohost) kullanılır. -omîn biçimi isimden önce gelir: دومین روز (dovvomîn rûz, ikinci gün). Sıklık: روزی دو بار (rûzî do bâr, günde iki kez), هر پنج سال یک بار (beş yılda bir).
 
+:::ornek Örnek 7 — Zaman ifadeleri (çıkarım)
+امروز دوشنبه است. پس‌فردا چه روزی است؟
+
+(Bugün pazartesi. Öbür gün hangi gündür?)
+
+A) سه‌شنبه
+B) پنجشنبه
+C) یکشنبه
+D) چهارشنبه
+E) جمعه
+---
+پس‌فردا (pas-fardâ) "öbür gün", yani bugünden iki gün sonrasıdır. Pazartesiden (دوشنبه) iki gün sonra çarşamba gelir: چهارشنبه. Gün adlarındaki sayı, cumartesiden (شنبه) sonraki sırayı gösterir: دو (2) pazartesi, چهار (4) çarşambadır. A (salı) yarın, C (pazar) dün olurdu; B perşembe, E cumadır. پس‌فردا ile پریروز (evvelsi gün) da sıklıkla karıştırılır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Gün adlarını cumartesiden (شنبه) başlayan sayıyla çözün; پس‌فردا öbür gün, پریروز evvelsi gündür. Hicri Şemsi takvimde yıl Nevruz'da (فروردین) başlar.
+
 ## 8. Günlük Kalıp İfadeler ve Nezaket Dili
 
 Fars kültüründe nezaket (تعارف, taârof) önemli bir yer tutar ve dilde çok sayıda kalıp ifade vardır. Bunların çoğunun kelimesi kelimesine çevirisi ile işlevsel karşılığı farklıdır; sınavda her zaman **işlevsel karşılık** sorulur.
@@ -462,7 +520,7 @@ Fars kültüründe nezaket (تعارف, taârof) önemli bir yer tutar ve dilde 
 "خسته نباشید" cümlesindeki خسته "yorgun", نباشید ise "olmayın" demektir; ama bu ifade bir dilek değil, çalışan birine söylenen bir selamlama kalıbıdır ve tek doğru karşılığı **"Kolay gelsin"**dir. Benzer şekilde چشم ("göz") bir isteğe yanıt olarak "Baş üstüne" anlamına gelir. Sınav şıklarında "Geçmiş olsun", "Afiyet olsun", "Hoş geldiniz" gibi diğer kalıplar birlikte verilir; doğru seçim için ifadenin **hangi durumda** söylendiğini düşünün: yemek yiyene نوش جان, çalışana خسته نباشید, ikram edilene دستت درد نکند.
 :::
 
-:::ornek Örnek 5 — Kalıp ifade
+:::ornek Örnek 8 — Kalıp ifade
 Farsçada çalışan birine söylenen "خسته نباشید" ifadesinin Türkçedeki en uygun karşılığı aşağıdakilerden hangisidir?
 
 A) Afiyet olsun
@@ -473,6 +531,23 @@ E) İyi yolculuklar
 ---
 خسته نباشید (haste nabâşîd) kelimesi kelimesine "yorgun olmayasınız" demektir; çalışan ya da işini yeni bitirmiş birine söylenir ve işlevsel karşılığı "Kolay gelsin"dir. A'nın Farsça karşılığı نوش جان, C'ninki خوش آمدید'dir. B için بلا دور veya hasta birine söylenen dilekler, E için سفر به خیر (safar be heyr) kullanılır. **Doğru cevap: D.**
 :::
+
+:::ornek Örnek 9 — Diyalog tamamlama (nezaket dili)
+— بفرمایید، این چای را برای شما آوردم.
+— ----
+
+(— Buyurun, bu çayı size getirdim. — …)
+
+A) دستت درد نکند.
+B) خسته نباشید.
+C) خداحافظ.
+D) مبارک باشد.
+E) خوش آمدید.
+---
+Kendisine bir şey ikram edilen ya da hizmet edilen kişi teşekkür olarak دستت درد نکند (eline sağlık) der. B çalışan birine "kolay gelsin" demektir; C vedalaşma, D tebrik, E karşılama kalıbıdır. Bu kalıpların hepsi sınav şıklarında birlikte verilir; doğru seçim için ifadenin **hangi durumda** söylendiğini düşünmek gerekir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kalıp ifade sorularında kelime anlamını değil, ifadenin hangi durumda söylendiğini düşünün: çalışana خسته نباشید, ikram edene دستت درد نکند, yemek yiyene نوش جان.
 
 ## 9. Okuma ve Çeviri İçin Bağlayıcı İfadeler
 
@@ -494,7 +569,7 @@ Uzun metinlerde ve çeviri sorularında paragrafın mantığını kuran ifadeler
 
 Örnek: به دلیل تصادف، جاده بسته شد (Kaza nedeniyle yol kapatıldı). برادرم به عنوان پزشک کار می‌کند (Kardeşim doktor olarak çalışıyor).
 
-:::ornek Örnek 6 — Bağlam içinde kelime
+:::ornek Örnek 10 — Bağlam içinde kelime
 مسافران قطار پس از هشت ساعت به ایستگاه تهران رسیدند.
 
 Cümlesinde geçen "مسافران" kelimesinin bu bağlamdaki anlamı aşağıdakilerden hangisidir?
@@ -507,6 +582,22 @@ E) askerler
 ---
 Cümle "Tren yolcuları sekiz saat sonra Tahran istasyonuna vardılar" anlamındadır. مسافر (mosâfer) Farsçada **yolcu** demektir; Türkçedeki "misafir" anlamı Farsçada مهمان (mehmân) ile karşılanır. A şıkkı tam da bu yanlış dostluğa dayanan çeldiricidir. C "işçiler" کارگران, D "öğrenciler" دانشجویان / دانش‌آموزان, E "askerler" سربازان ile karşılanır. Bağlamdaki قطار (tren) ve ایستگاه (istasyon) kelimeleri de "yolcu" anlamını doğrular. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 11 — Paragraf tamamlama (bağlayıcı ifade)
+هوای تهران در زمستان گاهی بسیار آلوده می‌شود. ----، مدارس در بعضی روزها تعطیل می‌شوند.
+
+(Tahran'ın havası kışın bazen çok kirlenir. …, okullar bazı günler tatil edilir.)
+
+A) با این حال
+B) مثلاً
+C) به عبارت دیگر
+D) در حالی که
+E) بنابراین
+---
+İkinci cümle, birinci cümlede anlatılan hava kirliliğinin **sonucunu** bildirir; bu ilişki بنابراین (bu nedenle) ile kurulur. A (buna rağmen) beklentiye aykırılık, B (örneğin) örnekleme, C (başka bir deyişle) yeniden ifade bildirir; D (-ken, oysa) ise bir yan cümle başlatır ve noktalı yapıya uymaz. Paragraf tamamlama sorularında boşluğun önündeki ve arkasındaki cümle arasındaki ilişkiyi önce Türkçe olarak adlandırmak gerekir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Paragraf sorularında boşluğun iki yanındaki cümlelerin ilişkisini (sebep, sonuç, karşıtlık, örnek) belirleyip bağlayıcıyı buna göre seçin.
 
 ## 10. Özet Tablo
 
@@ -532,6 +623,8 @@ Cümle "Tren yolcuları sekiz saat sonra Tahran istasyonuna vardılar" anlamınd
 - **Kalıpta durum düşün:** çalışana خسته نباشید, yemek yiyene نوش جان, ikram edene دستت درد نکند.
 :::
 
+**Sınav ipucu:** Tablodaki yanlış dostları ve kalıp ifadeleri her tekrarınızda bir örnek cümleyle birlikte çalışın; kelimenin Türkçedeki anlamını değil Farsçadaki kullanımını ezberleyin.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 Sınavın güncel biçimi, soru sayısı ve bölümleri için **güncel ÖSYM kılavuzuna** bakın. Kelime bilgisi genellikle aşağıdaki soru tiplerinde belirleyici olur.
@@ -551,6 +644,8 @@ Sınavın güncel biçimi, soru sayısı ve bölümleri için **güncel ÖSYM k�
 - Yanlış dostlar tablosunu ayrı bir listede tutun ve haftada bir tekrar edin.
 - Farsça haber sitelerinden kısa haber başlıklarını okuyarak tematik kelimelerin gerçek kullanımını görün; bilinmeyen kelimeleri önce eklerinden tahmin edip sonra sözlükten doğrulayın.
 - Uygulamadaki hap bilgi kartlarıyla kalıp ifadeleri ve günleri aralıklı tekrar yapın.
+
+**Sınav ipucu:** Kelime sorularını hızla çözüp okuma ve çeviriye zaman ayırın; emin olmadığınız kelimede şıkları cümleye yerleştirip anlamın tutarlılığını kontrol edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, standart çağdaş Farsçanın (İran yazı dili) genel kabul gören söz varlığı, kelime türetme kuralları ve günlük kullanımdaki nezaket kalıpları ile ÖSYM'nin yabancı dil sınavlarındaki kelime, okuma ve çeviri odaklı soru yapısı esas alınarak özgün olarak hazırlanmıştır. Örnek sorular özgündür; bir kısmı uygulamanın kendi soru bankasındaki cümlelerden uyarlanmıştır, ÖSYM veya yayınevi sorularından alıntı yoktur. Sınavın güncel biçimi için ÖSYM'nin ilgili dönem kılavuzu esas alınmalıdır. Okunuşlar sadeleştirilmiş çeviriyazıyla verilmiştir; bazı kalıp ifadelerin konuşma dilindeki söylenişi (ör. دستت درد نکنه) yazı dilindeki biçiminden farklıdır.

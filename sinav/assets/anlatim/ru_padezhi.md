@@ -36,6 +36,8 @@ Sınav açısından hâl bilgisi, Rusça dilbilgisi sorularının belki de en b�
 Rusçada vurgusuz **о** "a"ya yakın okunur (*Москва* [maskvá], *окно* [akno]); vurgusuz **е** ve **я** "i"ye yaklaşır (*в Москве* [v maskvé], *сестра* [sistrá]). Hâl ekleri çoğunlukla vurgusuz olduğundan *-ого/-его* eklerindeki **г** harfi **v** okunur: *нового* [nóvava], *его* [yivó], *сегодня* [sivódnya]. Kelime sonundaki ötümlü ünsüz ötümsüzleşir: *город* [górat], *друг* [druk].
 :::
 
+**Sınav ipucu:** Hâl sorusunda boşluğun hangi hâli istediğini belirleyen üç kaynağı sırayla kontrol edin: önündeki edat, yönetici fiil ve varsa sayı ya da olumsuzluk (*нет, не было*). Hâli belirledikten sonra yalnız eki doğru olan şıkları değerlendirin.
+
 ## 2. Yalın Hâl (Именительный падеж)
 
 Yalın hâl, sözlükte bulunan temel biçimdir. Cümlenin **öznesi**, *это* ile kurulan tanım cümlelerinin yüklemi ve *быть* fiilinin şimdiki zamandaki (fiilsiz) yüklemi bu hâldedir:
@@ -59,6 +61,8 @@ Son iki örnek sınav açısından çok önemlidir: Türkçede "arabam var" ve "
 | -е, -ие (nötr) | -я | море → моря, здание → здания |
 
 **Düzensiz ve vurgulu -а çoğulları** ezberlenmelidir: *город → города, дом → дома, глаз → глаза, учитель → учителя, паспорт → паспорта*; *брат → братья, стул → стулья, друг → друзья, сын → сыновья*; *человек → люди, ребёнок → дети*; *мать → матери, дочь → дочери*; *время → времена, имя → имена*.
+
+**Sınav ipucu:** Çoğul yalın hâlde -г, -к, -х, -ж, -ш, -ч, -щ'den sonra -ы değil -и yazılır (*книги, ножи*); *дом → дома, город → города* gibi vurgulu -а çoğulları ve *человек → люди, ребёнок → дети* düzensizlikleri sık sorulur.
 
 ## 3. İlgi Hâli (Родительный падеж)
 
@@ -122,6 +126,8 @@ E) музеями
 *нет* ilgi hâli ister; *ни … ни* ("ne … ne") yapısındaki her iki öğe de bu hâle girer: *ни театра* (tekil ilgi hâli). Boşlukta çoğul bir isim ve *хороших* (çoğul ilgi hâli sıfat) vardır; *музей* -й ile bittiği için çoğul ilgi hâli eki **-ев** olur: *музеев*. A yalın/belirtme çoğul, B bulunma, D yönelme, E araç hâlidir. Cümle: "Bu küçük şehirde ne tiyatro ne de iyi müzeler var." **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** *нет, не было, не будет* ve miktar sözcükleri (*много, мало, несколько, сколько*) ilgi hâli ister; çoğul ilgi hâlinin üç ana eki (-ов/-ев, -ей, ekiz) şıklarda birbirine karıştırılarak sunulur.
+
 ## 4. Yönelme Hâli (Дательный падеж)
 
 Yönelme hâli, temelde eylemin **kime/neye yöneldiğini**, yani dolaylı nesneyi bildirir. Türkçedeki "kime?" sorusunun karşılığıdır.
@@ -155,6 +161,20 @@ Yönelme hâli, temelde eylemin **kime/neye yöneldiğini**, yani dolaylı nesne
 | Dişil -а/-я | -е: книге, неделе | -ам/-ям: книгам, неделям |
 | Dişil -ия, -ь | -и: станции, тетради | -ям: станциям, тетрадям |
 | мать, дочь | матери, дочери | матерям, дочерям |
+
+:::ornek Örnek 2 — Hatalı cümleyi bulma (fiil yönetimi)
+Aşağıdaki cümlelerden hangisinde hâl kullanımı **yanlıştır**?
+
+A) Мне двадцать два года.
+B) Брату очень нравится эта книга.
+C) Вчера вечером я позвонил маме.
+D) Нам нужно купить хлеб.
+E) Я всегда помогаю моего друга.
+---
+*помогать* (yardım etmek) fiili Türkçede "-e" ile kullanıldığı gibi Rusçada da **yönelme hâli** ister: *Я всегда помогаю **моему другу**.* — "Her zaman arkadaşıma yardım ederim." E'de nesne belirtme hâlinde (*моего друга*) verilmiştir; bu, fiili "birini görmek" gibi geçişli fiillerle karıştırmaktan doğan bir hatadır. A'da yaş bildiren yapıda kişi yönelme hâlindedir (*мне*). B'de *нравиться* fiili beğenen kişiyi yönelme hâlinde (*брату*), beğenilen şeyi yalın hâlde (*книга*) ister. C'de *звонить* kime telefon edildiğini yönelme hâliyle (*маме*) verir. D'de zorunluluk bildiren *нужно* kişiyi yönelme hâlinde (*нам*) ister. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** *помогать, звонить, советовать, мешать, верить* gibi yönelme hâli isteyen fiilleri bir liste hâlinde ezberleyin; kişisiz yapılarda (*мне холодно, нам нужно, ему нравится*) "yaşayan kişi" her zaman yönelme hâlindedir.
 
 ## 5. Belirtme Hâli (Винительный падеж)
 
@@ -190,6 +210,20 @@ Bu tablo sıfat ve zamirlere de aynen uygulanır: *Я знаю вашего от
 | несмотря на | -e rağmen | *несмотря на дождь* |
 | сквозь | arasından (sızma) | *сквозь туман* |
 
+:::ornek Örnek 3 — Boşluk doldurma (canlı belirtme hâli)
+Вчера в парке я случайно встретил ---- .
+
+A) старый друг
+B) старому другу
+C) старого друга
+D) старым другом
+E) о старом друге
+---
+*встретить* (rastlamak, karşılaşmak) geçişli bir fiildir ve nesnesi **belirtme hâlinde** olur. Eril **canlı** isimlerde belirtme hâli, ilgi hâliyle aynı biçimi alır; sıfat da buna uyar: *старого друга*. Cümle: "Dün parkta tesadüfen eski bir arkadaşıma rastladım." A, cansız eril isimlerin belirtme hâli kuralını (yalınla aynı) uygular; *друг* canlı olduğu için yanlıştır. B yönelme, D araç hâlidir; *встречаться с* yapısı araç hâli ister ama burada *с* edatı ve dönüşlü fiil yoktur. E bulunma hâlidir ve "eski arkadaş hakkında" anlamı verir. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Belirtme hâlinde önce ismin cinsiyetine ve canlı/cansız olmasına bakın: eril canlı (ve tüm çoğul canlılar) ilgi hâli biçimini alır (*вижу брата, вижу студентов*), dişil -а/-я isimler -у/-ю alır, cansız eril ve nötr isimler yalın hâlde kalır.
+
 ## 6. Araç Hâli (Творительный падеж)
 
 Araç hâli, Türkçedeki "ile"nin karşılığı olmasının yanında, **"olmak"** anlamlı ve **"ilgilenmek"** anlamlı pek çok fiilin istediği hâldir.
@@ -223,6 +257,21 @@ Araç hâli, Türkçedeki "ile"nin karşılığı olmasının yanında, **"olmak
 | Dişil -я | -ей (-ёй vurgulu): неделей, семьёй | -ями: неделями |
 | Dişil -ь | -ью: тетрадью, матерью | -ями: тетрадями |
 
+:::ornek Örnek 4 — Diyalog tamamlama (araç hâli)
+— Кем ты хочешь стать после университета?
+— Я хочу стать ---- , как мой отец.
+
+A) врач
+B) врача
+C) врачу
+D) врачом
+E) о враче
+---
+*стать* (olmak), *быть* (geçmiş ve gelecekte), *работать* (… olarak çalışmak) ve *являться* fiilleri meslek ya da nitelik bildiren ismi **araç hâlinde** ister. Sorudaki *Кем* sözcüğü de *кто*'nun araç hâlidir ve cevabın aynı hâlde olacağını gösterir: *Я хочу стать **врачом***, *как мой отец.* — "Babam gibi doktor olmak istiyorum." A yalın, B ilgi/belirtme, C yönelme hâlidir. E bulunma hâlidir ve "doktor hakkında" anlamı verir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Araç hâli sorularında *стать, быть, работать, заниматься, интересоваться, гордиться, пользоваться* fiillerini ve *с, за, под, над, перед, между* edatlarını arayın; sorudaki *кем/чем* sözcüğü de cevabın araç hâlinde olacağını gösterir.
+
 ## 7. Bulunma (Edat) Hâli (Предложный падеж)
 
 Bu hâl Rusçada **daima bir edatla** kullanılır; adı da buradan gelir ("edat hâli"). Başlıca kullanımlar:
@@ -248,6 +297,8 @@ Bazı tek heceli eril isimler, **в/на ile yer bildirirken** vurgulu **-у/-ю
 Hangi yerin *в* ile, hangisinin *на* ile kullanılacağı her zaman mantıkla bulunamaz; çoğu ezber gerektirir. **на** ile kullanılan sık isimler: *работа, почта, вокзал, станция, завод, фабрика, рынок, стадион, концерт, урок, лекция, собрание, экзамен, факультет, курс, улица, площадь, этаж, море, север/юг/восток/запад*, ada ve bazı bölgeler: *на Кавказе, на Урале, на Кипре, на Украине* (bu son kullanım günümüzde tartışmalıdır; resmî dilde *в Украине* biçimi de görülür). Genel eğilim şudur: kapalı mekânlar ve şehir/ülke adları *в* ile, etkinlikler (konser, ders, toplantı), açık alanlar ve kurumların bir kısmı *на* ile kullanılır. Hangi edatla "içinde" olunuyorsa ondan **ayrılma** da ona göre değişir: *в → из*, *на → с*.
 :::
 
+**Sınav ipucu:** Bulunma hâli her zaman bir edatla (*в, на, о, при*) kullanılır; *в лесу, в саду, на мосту, в аэропорту* gibi vurgulu -у ekiyle yer bildiren isimleri ayrıca ezberleyin.
+
 ## 8. Yer – Yön – Kaynak Üçlüsü
 
 Sınavlarda en sık ölçülen konulardan biri, aynı yerin "nerede?", "nereye?" ve "nereden?" sorularına göre nasıl değiştiğidir. Aşağıdaki tablo bu sistemin tamamını gösterir:
@@ -264,7 +315,7 @@ Bu tabloyla birlikte soru zarflarını da öğrenmek gerekir: *где?* (nerede)
 - *Отец на работе.* (Babam işte.) — *Отец идёт на работу.* — *Отец вернулся с работы поздно вечером.*
 - *Я был у врача.* (Doktordaydım.) — *Я иду к врачу.* — *Я иду от врача.* (Doktordan geliyorum.)
 
-:::ornek Örnek 2 — Yer/yön ayrımı
+:::ornek Örnek 5 — Yer/yön ayrımı
 Летом мы ездили ---- и две недели жили там в маленькой гостинице.
 
 A) на Кавказ
@@ -275,6 +326,8 @@ E) с Кавказа
 ---
 *ездить* bir hareket fiilidir ve "nereye?" sorusuna cevap ister; bu nedenle edattan sonra **belirtme hâli** gelir. *Кавказ* (Kafkasya) *на* ile kullanılan bölge adlarındandır. Böylece doğru biçim *на Кавказ* olur. B ve D "nerede?" bildiren bulunma hâlidir; C ve D'de edat yanlıştır; E "nereden?" anlamındadır. Cümle: "Yazın Kafkasya'ya gittik ve orada iki hafta küçük bir otelde kaldık." **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** "Nerede? – Nereye? – Nereden?" üçlüsünde *в* ile kullanılan yer *из* ile, *на* ile kullanılan yer *с* ile, kişi ise *у – к – от* ile verilir; *на Кавказе, на почте, на концерте* gibi на alan isimler sık sorulur.
 
 ## 9. Kişi Zamirlerinin Çekimi
 
@@ -297,6 +350,8 @@ Zamir çekimleri isimlerden farklıdır ve doğrudan ezberlenmelidir:
 :::dikkat Sık yapılan hata: его, её, их iyelik olarak çekilmez
 *его* (onun – erkek), *её* (onun – kadın) ve *их* (onların) **iyelik zamiri** olarak kullanıldıklarında hiçbir hâlde değişmez ve önlerine н- de almaz: *Я был у его брата* (onun ağabeyinin yanındaydım — *у него брата* değil!), *Мы говорили о её работе*, *с их детьми*. Buna karşılık *мой, твой, наш, ваш, свой* isimle birlikte çekilir. Şıklarda *нём/него* ile *его* karışık verildiğinde önce kelimenin **kişi zamiri mi, iyelik mi** olduğuna bakın.
 :::
+
+**Sınav ipucu:** Edattan sonra gelen 3. kişi zamirleri н- alır (*у него, к ней, с ними*); iyelik bildiren *его, её, их* ise değişmez ve н- almaz (*у его брата*). Bu ayrım zamir sorularının temel tuzağıdır.
 
 ## 10. Sıfat ve Zamir Uyumu
 
@@ -330,7 +385,7 @@ Yumuşak sıfatlar (*синий, последний, летний*) aynı modeli
 
 **свой kuralı:** Sahip, cümlenin öznesiyle aynı kişiyse 3. şahısta *свой* kullanılır: *Он любит свою сестру.* (Kendi kız kardeşini seviyor.) *Он любит его сестру* ise "başka bir erkeğin kız kardeşini seviyor" anlamına gelir. 1. ve 2. şahısta *свой* ile *мой/твой* arasındaki seçim çoğunlukla üslupla ilgilidir: *Я люблю свою / мою сестру.*
 
-:::ornek Örnek 3 — Araç hâli ve sıfat uyumu
+:::ornek Örnek 6 — Araç hâli ve sıfat uyumu
 После окончания университета моя сестра стала ---- .
 
 A) известная журналистка
@@ -341,6 +396,8 @@ E) известной журналистке
 ---
 *стать* ("olmak") fiili **araç hâli** ister. Dişil isim *журналистка* araç hâlinde *-ой* eki alır: *журналисткой*; sıfat da uyar: *известной*. Burada sıfatın biçimi (известной) C, D ve E'de aynıdır; fark isimdedir ve sınav da tam olarak bunu ölçmektedir. C ilgi, E yönelme/bulunma, B belirtme, A yalın hâldir. Cümle: "Üniversiteyi bitirdikten sonra kız kardeşim ünlü bir gazeteci oldu." **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Sıfat ve iyelik zamiri, nitelediği ismin cinsiyet, sayı ve hâline uymak zorundadır; şıklardaki sıfat-isim öbeklerinde önce ismin hâlini bulun, sonra yalnız sıfatı bu hâle uyan şıkkı seçin.
 
 ## 11. Sayılar ve Hâl
 
@@ -361,7 +418,7 @@ Dikkat edilecek noktalar:
 - 2–4'ten sonra gelen sıfat, eril ve nötrde çoğul ilgi hâlinde olur: *два новых студента*; dişil isimlerde yalın çoğul tercih edilir: *две новые книги*.
 - *человек* kelimesi sayılardan sonra çoğul ilgi hâlinde *человек* biçimini korur: *пять человек* (*людей* değil); *год* ise *лет* olur: *пять лет*.
 
-:::ornek Örnek 4 — Sayı ve isim uyumu
+:::ornek Örnek 7 — Sayı ve isim uyumu
 В этом году на наш факультет поступили двадцать два ---- из разных стран.
 
 A) студент
@@ -372,6 +429,8 @@ E) студентам
 ---
 Sayının **son rakamı 2**'dir; bu nedenle isim, yirmi iki gibi büyük bir sayı olmasına rağmen **ilgi hâli tekil** biçimini alır: *двадцать два студента*. C (*студентов*) en çok seçilen yanlış şıktır; bu biçim 5 ve üzeri ile 11–14 için geçerlidir. A yalnızca 1 ile biten sayılardan sonra gelir. Cümle: "Bu yıl fakültemize farklı ülkelerden yirmi iki öğrenci girdi." **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Sayılardan sonra hâl kuralı: 1 → yalın tekil; 2, 3, 4 → ilgi tekil; 5 ve üstü → ilgi çoğul. Bileşik sayılarda son rakama bakın (*двадцать один студент, двадцать два студента, двадцать пять студентов*); 11–14 her zaman ilgi çoğul ister.
 
 ## 12. Birden Fazla Hâl Alan Edatlar
 
@@ -389,6 +448,20 @@ Bazı edatların anlamı, ardından gelen hâle göre değişir. Bu edatlar sın
 :::dikkat Sık yapılan hata: "ile" her zaman с değildir
 Türkçedeki "ile" Rusçada üç farklı biçimde karşılanır: **araç** ise edatsız araç hâli (*писать карандашом* — kurşun kalemle yazmak), **birliktelik** ise *с* + araç hâli (*гулять с собакой* — köpekle yürüyüşe çıkmak), **taşıt** ise *на* + bulunma hâli (*ехать на метро, на поезде* — metroyla, trenle gitmek). *писать с ручкой* biçimi yanlıştır; "kalemle birlikte yazmak" gibi anlamsız bir anlam verir.
 :::
+
+:::ornek Örnek 8 — Rusça → Türkçe çeviri (iki hâlli edat)
+«Кошка спряталась под кровать, и теперь она сидит под кроватью и не выходит.»
+
+A) Kedi yatağın üstüne çıktı ve şimdi yatağın üstünde oturuyor, inmiyor.
+B) Kedi yatağın altında saklanıyordu, şimdi ise yatağın üstüne çıktı.
+C) Kedi yatağın arkasına saklandı ve şimdi orada oturup bekliyor.
+D) Kedi yatağın altından çıktı ve şimdi yatağın yanında oturuyor.
+E) Kedi yatağın altına saklandı ve şimdi yatağın altında oturuyor, dışarı çıkmıyor.
+---
+*под* edatı iki hâl alır: **belirtme hâliyle** (*под кровать*) **yön** "altına", **araç hâliyle** (*под кроватью*) **yer** "altında" bildirir. Cümle, önce hareketi (*спряталась под кровать* — yatağın altına saklandı), sonra ortaya çıkan durumu (*сидит под кроватью* — yatağın altında oturuyor) anlatır; *не выходит* "dışarı çıkmıyor" demektir. A edatı *на* (üstüne/üstünde) gibi çevirir. B zaman sırasını ve yönü bozar. C'deki "arkasına" *за* edatının anlamıdır. D hareketi tersine çevirir ("altından çıktı" *из-под* olurdu). **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** *в, на, за, под* edatlarında belirtme hâli "nereye?" (yön), bulunma ya da araç hâli "nerede?" (yer) sorusunu yanıtlar; cümledeki fiilin hareket (*положить, сесть, спрятаться*) mi yoksa durum (*лежать, сидеть*) mu bildirdiğine bakarak hâli seçin.
 
 ## 13. Zaman İfadelerinde Hâl Kullanımı
 
@@ -411,7 +484,7 @@ Zaman bildiren yapılar, hâl sisteminin neredeyse tamamını kullanır. Aşağ�
 | ...-den ...-e kadar | с + ilgi … до + ilgi | *с девяти до пяти* |
 | Tekrarlanan | по + yönelme çoğul | *по вечерам, по выходным* |
 
-:::ornek Örnek 5 — Çeviri (Türkçe → Rusça)
+:::ornek Örnek 9 — Çeviri (Türkçe → Rusça)
 "Ağabeyim her akşam telefonda arkadaşıyla bir saat konuşur."
 
 A) Мой брат каждый вечер час разговаривает по телефону с другом.
@@ -423,7 +496,7 @@ E) Мой брат каждого вечера час разговаривает
 Doğru seçeneği bulmak için her öğenin hâlini kontrol edelim: "her akşam" sıklık bildirdiği için belirtme hâlidir: *каждый вечер*; "bir saat" süre bildirir, edatsız belirtme: *час*; "telefonda / telefonla" *по телефону* (по + yönelme); "arkadaşıyla" birliktelik: *с другом* (с + araç). B'de zaman ifadeleri araç hâline sokulmuş ve *на телефоне* yanlış kullanılmış; C'de *с* düşmüş; D'de özne yanlışlıkla yönelme hâline konmuş; E'de *каждого вечера* ve *с телефоном* yanlıştır. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 6 — Zamir çekimi
+:::ornek Örnek 10 — Zamir çekimi
 Это мои старые школьные друзья. Я часто думаю о ----, но, к сожалению, редко пишу ---- .
 
 A) них / им
@@ -435,7 +508,7 @@ E) ними / них
 İlk boşlukta *о* (hakkında) edatı **bulunma hâli** ister; *они* zamirinin bulunma hâli *них*'tir (edattan sonra н- kuralı). İkinci boşlukta *писать кому?* "kime yazmak" sorusu **yönelme hâli** ister: *им*; edat olmadığı için н- eklenmez. B'de edattan sonra н- unutulmuş; C'de ikinci boşluk belirtme hâlinde; D'deki *ним* tekil eril/nötr araç ya da çoğul yönelmenin edatlı biçimidir; E'de hâller yer değiştirmiştir. Cümle: "Bunlar eski okul arkadaşlarım. Onları sık sık düşünüyorum ama ne yazık ki onlara nadiren yazıyorum." **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 7 — Anlam + hâl (edat seçimi)
+:::ornek Örnek 11 — Anlam + hâl (edat seçimi)
 Мы опоздали на поезд ---- сильной метели.
 
 A) благодаря
@@ -446,6 +519,8 @@ E) к
 ---
 *метель* (kar fırtınası) -ь ile biten dişil bir isimdir; ilgi, yönelme ve bulunma hâlleri aynıdır (*метели*), *сильной* sıfatı da bu üç hâlde aynı biçimdedir. Dolayısıyla hem *из-за* (ilgi) hem *благодаря* ve *к* (yönelme) biçim olarak uyar; karar **anlamla** verilir. Trene geç kalmanın olumsuz bir nedeni vardır: "yüzünden" → *из-за*. *благодаря* olumlu sonuçlar için ("sayesinde") kullanılır; *несмотря на* belirtme hâli ister (*несмотря на сильную метель*) ve anlamca da uymaz; *для* ve *к* anlamsızdır. Cümle: "Şiddetli kar fırtınası yüzünden trene geç kaldık." **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Zaman ifadelerinde gün *в* + belirtme (*в среду*), ay ve yıl *в* + bulunma (*в мае, в 2020 году*), hafta *на* + bulunma (*на этой неделе*), süre ise edatsız belirtme hâli (*час, всю ночь*) ile verilir.
 
 ## 14. Özet Tablo: Hâller, Edatlar ve Fiiller
 
@@ -467,12 +542,14 @@ E) к
 - **его / её / их iyelikte değişmez, н- almaz.**
 :::
 
+**Sınav ipucu:** Tabloyu "edat → hâl" ve "fiil → hâl" olarak iki ayrı listede tekrar edin; sınav sorularının büyük kısmı bu iki eşleştirmenin birinden kurulur.
+
 ## 15. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS ve YÖKDİL Rusça sınavlarında hâl bilgisi doğrudan dilbilgisi sorularında, cümle tamamlama ve çeviri sorularında ise dolaylı olarak ölçülür. En sık karşılaşılan soru tipleri ve çözüm yolları şunlardır:
 
 1. **Tek kelimenin beş hâli verilen boşluk doldurma.** Önce boşluktan **önceki** öğeye bakın: bir edat varsa (в, на, о, с, к, для…) hâl büyük ölçüde belirlenmiştir. Edat yoksa **yönetici fiile** bakın (помогать → yönelme, заниматься → araç, бояться → ilgi). Ardından sayı, olumsuzluk ve miktar sözcüklerini kontrol edin.
-2. **Edat seçimi soruları.** Şıklarda farklı edatlar, boşluktan sonra sabit bir isim biçimi verilir. Burada isim biçimi **hangi hâlde** ise yalnızca o hâli alan edatlar aday olur; adaylar arasında seçimi anlam belirler (Örnek 7'deki gibi).
+2. **Edat seçimi soruları.** Şıklarda farklı edatlar, boşluktan sonra sabit bir isim biçimi verilir. Burada isim biçimi **hangi hâlde** ise yalnızca o hâli alan edatlar aday olur; adaylar arasında seçimi anlam belirler (Örnek 11'deki gibi).
 3. **Sıfat–isim uyumu soruları.** İsim verilmiş, sıfat veya zamir boşsa ismin cinsiyetini, sayısını ve hâlini tespit edip sıfat tablosunu uygulayın. Eril canlı nesnelerde belirtme = ilgi kuralını unutmayın (*знаю вашего отца*).
 4. **Çeviri soruları.** Doğru şıkkı seçerken her şıkta en az bir "hâl hatası" arayın; çoğu yanlış şık, anlamı yakın ama hâli hatalı bir yapı içerir (ör. *помогать маму*, *на телефоне*, *в Москву* yerine *в Москве*).
 5. **Paragraf ve okuma.** Uzun cümlelerde özneyi bulmak için yalın hâldeki ismi arayın; Rusçada sözcük sırası serbest olduğundan özne fiilden sonra da gelebilir (*Вчера ко мне приехал брат.* — Dün bana ağabeyim geldi).
@@ -483,6 +560,8 @@ YDS ve YÖKDİL Rusça sınavlarında hâl bilgisi doğrudan dilbilgisi sorular�
 - Hâl isteyen fiilleri **örnek bir nesneyle** birlikte öğrenin: *помогать другу, заниматься спортом, бояться темноты*.
 - Çekim tablolarını bir kez yazılı olarak doldurun; ardından uygulamadaki hap bilgi kartlarıyla tekrar edin.
 - Okuduğunuz metinlerde her edatın altını çizip ardından gelen kelimenin hâlini belirlemeyi alışkanlık hâline getirin.
+
+**Sınav ipucu:** Hâl sorularında şıkları eklerine göre gruplayın ve her ekin hangi hâle ait olduğunu yanlarına not edin; boşluğun istediği hâli belirlediğinizde geriye çoğunlukla tek bir şık kalır, böylece kelime anlamına harcanan süre azalır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin YDS ve YÖKDİL sınavlarında Rusça için ölçtüğü dilbilgisi kapsamı ile Rusçanın standart (normatif) dilbilgisi esas alınarak özgün olarak hazırlanmıştır. Çekim tabloları Rusça yabancı dil öğretiminde genel kabul gören temel düzey (A2–B2) dilbilgisi kurallarına dayanır; bazı kullanımlarda (ör. *на Украине / в Украине*) normlar dönemsel ve üslupsal farklılık gösterebilir. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

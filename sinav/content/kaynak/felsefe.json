@@ -1,0 +1,2845 @@
+{
+ "id": "felsefe",
+ "name": "Felsefe, Psikoloji, Sosyoloji, Mantık",
+ "color": "0xFF4A3F8C",
+ "topics": [
+  {
+   "id": "fel_tarih",
+   "title": "Felsefe Tarihi",
+   "minutes": 8,
+   "summary": [
+    [
+     "İlk Çağ: doğa filozofları",
+     "Felsefe MÖ 6. yüzyılda İyonya'da arkhe (ilk ilke) sorusuyla başlar. Thales su, Anaksimandros apeiron (sınırsız), Anaksimenes hava, Herakleitos ateş ve değişim (logos), Pythagoras sayı, Empedokles dört öğe, Demokritos atom der. Parmenides ise değişmeyen, tek ve bütün varlığı savunur; Herakleitos'un oluş öğretisiyle karşıt kutbu oluşturur."
+    ],
+    [
+     "Sofistler, Sokrates, Platon, Aristoteles",
+     "Sofistler (Protagoras, Gorgias) bilgi ve ahlakta göreceliği savunur: 'İnsan her şeyin ölçüsüdür.' Sokrates ironi ve doğurtma (maieutik) yöntemiyle kavram tanımına ulaşmaya çalışır; erdemi bilgiyle özdeşleştirir. Platon idealar kuramını, Aristoteles form-madde ayrımını, dört neden öğretisini, formel mantığı ve altın orta ahlakını geliştirir."
+    ],
+    [
+     "Helenistik ve Roma dönemi",
+     "Epikürosçular hazzı acı ve kaygının yokluğu (ataraksia) olarak tanımlar; Stoacılar (Zenon, Seneca, Epiktetos, Marcus Aurelius) doğaya/logosa uygun yaşamı ve apatheiayı öğütler. Septikler (Pyrrhon) yargıyı askıya almayı (epokhe) önerir. Plotinos'un Yeni Platonculuğu, Bir'den taşma (sudur/emanasyon) öğretisiyle Orta Çağ düşüncesini etkiler."
+    ],
+    [
+     "Orta Çağ Hristiyan felsefesi",
+     "Patristik dönemde Augustinus 'Anlamak için inanıyorum' der, bilgiyi Tanrı'nın aydınlatmasına bağlar. Skolastik dönemde Anselmus ontolojik kanıtı, Thomas Aquinas beş yolu ve inanç-akıl uyumunu, Ockhamlı William nominalizmi ve 'Ockham'ın usturası'nı ortaya koyar. Tümeller tartışması realizm, kavramcılık ve nominalizm arasında geçer."
+    ],
+    [
+     "Orta Çağ İslam felsefesi",
+     "Kindî ilk İslam filozofu kabul edilir; Farabî 'Muallim-i Sani' unvanıyla mantık ve 'erdemli şehir' (Medinetü'l-Fazıla) siyaset felsefesini geliştirir. İbn Sina zorunlu-mümkün varlık ayrımı ve 'uçan adam' deneyiyle bilinir. Gazali 'Tehafütü'l-Felasife' ile filozofları eleştirir; İbn Rüşd 'Tehafütü't-Tehafüt' ile yanıt verir ve Aristoteles şerhleriyle Latin Batı'yı etkiler. İbn Haldun toplumu asabiyet kavramıyla açıklar."
+    ],
+    [
+     "Rönesans ve bilimsel devrim",
+     "Rönesans'ta hümanizm insanı merkeze alır; Machiavelli siyaseti ahlaktan ayıran gerçekçi bir devlet anlayışı, Thomas More 'Ütopya', Campanella 'Güneş Ülkesi' ütopyasını yazar. Francis Bacon tümevarımcı deneysel yöntemi ve dört idolü (soy, mağara, çarşı, tiyatro) tanıtır; Kopernik, Galileo ve Kepler doğa anlayışını değiştirir."
+    ],
+    [
+     "17–18. yüzyıl: rasyonalizm, empirizm, Aydınlanma",
+     "Descartes yöntemli şüpheyle 'Düşünüyorum, öyleyse varım'a ulaşır; Spinoza tek töz (Tanrı ya da doğa), Leibniz monadlar ve önceden kurulmuş uyum öğretisini savunur. Locke zihni boş levha (tabula rasa) sayar, Berkeley 'Var olmak algılanmaktır' der, Hume nedenselliği alışkanlığa bağlar. Kant eleştirel felsefesiyle akılcılık ile deneyciliği uzlaştırır; Rousseau toplum sözleşmesi ve genel irade kavramlarını işler."
+    ],
+    [
+     "19. yüzyıl",
+     "Hegel diyalektik idealizmi (tez-antitez-sentez şeması genellikle böyle özetlenir) ve Mutlak Tin'i, Marx diyalektik materyalizmi, Comte pozitivizmi ve üç hâl yasasını, Mill faydacılığı ve tümevarım yöntemlerini geliştirir. Schopenhauer dünyayı istenç olarak görür; Kierkegaard varoluşçuluğun öncüsüdür; Nietzsche değerlerin yeniden değerlendirilmesini ve güç istencini savunur."
+    ],
+    [
+     "20. yüzyıl",
+     "Husserl fenomenolojiyi, Heidegger Dasein çözümlemesini, Sartre 'Varoluş özden önce gelir' ilkesini, Bergson sezgiciliği ve yaşam atılımını ortaya koyar. Viyana Çevresi mantıkçı pozitivizmi, Wittgenstein dil felsefesini, Popper yanlışlanabilirliği, Kuhn paradigma kavramını geliştirir. Pragmatizm (Peirce, James, Dewey) bilginin değerini pratik sonuçlarına bağlar."
+    ]
+   ],
+   "mustKnow": [
+    "Arkhe: Thales–su, Anaksimandros–apeiron, Anaksimenes–hava, Herakleitos–ateş, Pythagoras–sayı, Empedokles–dört öğe, Demokritos–atom.",
+    "Herakleitos: her şey akar, değişim esastır; Parmenides: değişim yanılsamadır, varlık tek ve değişmezdir.",
+    "Sokrates: erdem bilgidir, kimse bile bile kötülük yapmaz; yöntemi ironi + doğurtma.",
+    "Platon: idealar dünyası, mağara alegorisi, bilgi = anımsama; Aristoteles: form-madde, dört neden, altın orta.",
+    "Farabî: Muallim-i Sani, erdemli şehir; İbn Sina: zorunlu-mümkün varlık, uçan adam deneyi.",
+    "Gazali Tehafütü'l-Felasife ile filozofları eleştirir; İbn Rüşd Tehafütü't-Tehafüt ile yanıtlar.",
+    "Bacon: dört idol ve tümevarım; Descartes: cogito ve yöntemli şüphe; Locke: tabula rasa.",
+    "Berkeley: var olmak algılanmaktır; Hume: nedensellik alışkanlıktır; Kant: kavramsız sezgiler kör, sezgisiz kavramlar boştur.",
+    "Comte: üç hâl yasası (teolojik, metafizik, pozitif); Marx: diyalektik materyalizm.",
+    "Sartre: varoluş özden önce gelir; Popper: yanlışlanabilirlik; Kuhn: paradigma ve bilimsel devrimler."
+   ],
+   "haps": [
+    {
+     "f": "Arkheyi 'apeiron' olarak belirleyen filozof kimdir?",
+     "b": "Anaksimandros: belirsiz, sınırsız, tükenmez ilk madde.",
+     "hot": true
+    },
+    {
+     "f": "'Muallim-i Sani' (ikinci öğretmen) kimdir?",
+     "b": "Farabî; birinci öğretmen Aristoteles kabul edilir."
+    },
+    {
+     "f": "Bacon'ın dört idolü nelerdir?",
+     "b": "Soy (kabile), mağara, çarşı (pazar yeri), tiyatro idolleri."
+    },
+    {
+     "f": "'Var olmak algılanmaktır' kimin sözüdür?",
+     "b": "George Berkeley (öznel idealizm, immaterializm).",
+     "hot": true
+    },
+    {
+     "f": "Comte'un üç hâl yasasının evreleri?",
+     "b": "Teolojik, metafizik, pozitif evre."
+    },
+    {
+     "f": "Ockham'ın usturası neyi söyler?",
+     "b": "Varlıklar zorunlu olmadıkça çoğaltılmamalıdır; en yalın açıklama tercih edilir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Varlığın ilk ilkesini sınırsız ve belirsiz bir madde olarak gören, bunu 'apeiron' kavramıyla ifade eden İlk Çağ filozofu kimdir?",
+     "o": [
+      "Anaksimenes",
+      "Thales",
+      "Empedokles",
+      "Anaksimandros",
+      "Herakleitos"
+     ],
+     "a": 3,
+     "e": "Apeiron kavramı Anaksimandros'a aittir. Thales suyu, Anaksimenes havayı, Herakleitos ateşi arkhe kabul eder; Empedokles ise toprak, su, hava ve ateşten oluşan dört öğeyi öne sürer.",
+     "l": 1
+    },
+    {
+     "q": "'Aynı ırmakta iki kez yıkanılmaz' sözüyle özetlenen ve değişimi varlığın temel niteliği sayan görüş hangi filozofa aittir?",
+     "o": [
+      "Parmenides",
+      "Herakleitos",
+      "Zenon",
+      "Demokritos",
+      "Pythagoras"
+     ],
+     "a": 1,
+     "e": "Herakleitos 'her şey akar' (panta rhei) düşüncesiyle oluşu esas alır ve değişimin içindeki düzeni logos olarak adlandırır. Parmenides ve öğrencisi Elealı Zenon değişimi yanılsama sayar; Demokritos atomcu, Pythagoras sayıcı görüşün temsilcisidir.",
+     "l": 1
+    },
+    {
+     "q": "Sokrates'in yönteminde muhatabın bilgisizliğini ortaya çıkarmaya yönelik ilk aşama hangisidir?",
+     "o": [
+      "Diyalektik sentez",
+      "Tümdengelim",
+      "Epokhe",
+      "Anımsama",
+      "İroni"
+     ],
+     "a": 4,
+     "e": "Sokratik yöntem iki aşamalıdır: ironi ile muhatabın sandığı bilginin sorgulanması, ardından doğurtma (maieutik) ile doğru tanıma ulaşılması. Epokhe Septiklerin yargıyı askıya alması, anımsama Platon'un bilgi kuramıdır.",
+     "l": 1
+    },
+    {
+     "q": "Platon'un mağara alegorisinde mağara duvarına yansıyan gölgeler neyi simgeler?",
+     "o": [
+      "İdealar dünyasının kendisini",
+      "İyi ideasını",
+      "Duyularla algılanan görünüşler dünyasını",
+      "Filozofun ulaştığı bilgiyi",
+      "Ruhun akıl bölümünü"
+     ],
+     "a": 2,
+     "e": "Gölgeler duyulur dünyadaki görünüşleri ve bunlara dayanan sanıyı (doksa) simgeler. Mağaradan çıkış idealar dünyasına yükselişi, güneş ise İyi ideasını temsil eder.",
+     "l": 1
+    },
+    {
+     "q": "Aristoteles'in dört neden öğretisinde 'bir heykelin heykeltıraş tarafından yontulması' hangi nedene örnektir?",
+     "o": [
+      "Etkin (fail) neden",
+      "Maddi neden",
+      "Formel (biçimsel) neden",
+      "Ereksel neden",
+      "İlk neden"
+     ],
+     "a": 0,
+     "e": "Değişimi başlatan güç etkin nedendir; heykeltıraş bu rolü üstlenir. Mermer maddi neden, heykelin biçimi formel neden, heykelin amacı (ör. süsleme, anma) ereksel nedendir.",
+     "l": 2
+    },
+    {
+     "q": "İlk Çağ ve Helenistik dönem düşünürlerine ilişkin aşağıdaki filozof-kavram eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Pyrrhon – Epokhe (yargıyı askıya alma)",
+      "Epikuros – Apatheia (tutkulardan arınma)",
+      "Plotinos – Sudur (Bir'den taşma)",
+      "Protagoras – İnsan her şeyin ölçüsüdür",
+      "Demokritos – Atom ve boşluk"
+     ],
+     "a": 1,
+     "e": "Apatheia Stoacıların idealidir; Epikuros'un amacı ataraksia (ruh dinginliği) ve acının yokluğu olarak haz anlayışıdır. Diğer eşleştirmelerin hepsi doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Farabî'nin siyaset felsefesine ilişkin aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Erdemli şehrin başkanını bilgelikle donanmış, filozof niteliklerine sahip kişi olarak düşünür.",
+      "Devleti asabiyet kavramıyla açıklar.",
+      "Siyaseti ahlaktan tümüyle ayırır.",
+      "Toplum sözleşmesini devletin kaynağı sayar.",
+      "Devletin ortadan kalkacağı sınıfsız bir toplum öngörür."
+     ],
+     "a": 0,
+     "e": "Farabî, Medinetü'l-Fazıla'da Platon'un filozof-kralına yakın bir başkan anlayışı geliştirir. Asabiyet İbn Haldun'a, siyaseti ahlaktan ayırma Machiavelli'ye, toplum sözleşmesi Hobbes-Locke-Rousseau'ya, sınıfsız toplum Marx'a aittir.",
+     "l": 2
+    },
+    {
+     "q": "Varlığı 'zorunlu varlık' ve 'mümkün varlık' olarak ayıran, 'uçan adam' düşünce deneyiyle ruhun bedenden bağımsız öz bilincini temellendirmeye çalışan filozof kimdir?",
+     "o": [
+      "Gazali",
+      "Kindî",
+      "İbn Rüşd",
+      "İbn Sina",
+      "İbn Haldun"
+     ],
+     "a": 3,
+     "e": "Vacibü'l-vücud / mümkinü'l-vücud ayrımı ve uçan adam deneyi İbn Sina'ya aittir. Gazali filozofları eleştiren kelamcı-mutasavvıf, İbn Rüşd Aristoteles şarihi, İbn Haldun tarih ve toplum düşünürüdür.",
+     "l": 1
+    },
+    {
+     "q": "Gazali'nin 'Tehafütü'l-Felasife' adlı eserinde filozofları küfürle itham ettiği üç mesele aşağıdakilerin hangisinde birlikte verilmiştir?",
+     "o": [
+      "Âlemin ezelîliği, nedensellik zorunluluğu, ruhun ölümsüzlüğü",
+      "Tanrı'nın birliği, nedensellik zorunluluğu, peygamberliğin inkârı",
+      "Âlemin ezelîliği, Tanrı'nın tikelleri bilmemesi, bedensel dirilişin inkârı",
+      "Ruhun ölümsüzlüğü, Tanrı'nın sıfatları, âlemin sonradan yaratılması",
+      "Tanrı'nın tikelleri bilmemesi, aklın önceliği, Tanrı'nın birliği"
+     ],
+     "a": 2,
+     "e": "Gazali filozofları yirmi meselede eleştirir; bunlardan yalnızca üçünde tekfir eder: âlemin ezelî olduğu görüşü, Tanrı'nın tikelleri (ayrıntıları) bilmediği görüşü ve cismani (bedensel) dirilişin inkârı. Nedensellik zorunluluğu gibi diğer konuları bidat sayar ama küfür hükmü vermez.",
+     "l": 3
+    },
+    {
+     "q": "İbn Rüşd'ün düşüncesine ilişkin aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Gazali'ye 'Tehafütü't-Tehafüt' ile yanıt verir.",
+      "Aristoteles şerhleriyle Latin Batı'da 'Şarih' olarak anılır.",
+      "Din ile felsefenin aynı hakikate farklı yollardan ulaştığını savunur.",
+      "Fasl'ul-Makal'de felsefe yapmayı dinen meşru görür.",
+      "Mistik sezgiyi aklın üzerinde tek bilgi kaynağı sayar."
+     ],
+     "a": 4,
+     "e": "İbn Rüşd akılcı bir filozoftur; sezgiyi akla üstün tutan görüş daha çok tasavvufa ve Gazali'nin son dönemine yakındır. Diğer seçenekler İbn Rüşd'ün bilinen görüşleri ve eserleridir.",
+     "l": 3
+    },
+    {
+     "q": "Tümeller tartışmasında 'tümeller yalnızca adlardan ibarettir, gerçekte var olan tek tek bireylerdir' görüşü hangi akıma aittir?",
+     "o": [
+      "Realizm",
+      "Nominalizm",
+      "Kavramcılık",
+      "Ilımlı realizm",
+      "Rasyonalizm"
+     ],
+     "a": 1,
+     "e": "Nominalizm (Roscelinus, Ockham) tümellere ad dışında bir gerçeklik tanımaz. Realizm tümellerin gerçek varlığını, kavramcılık tümellerin zihinde kavram olarak varlığını kabul eder.",
+     "l": 1
+    },
+    {
+     "q": "'Kendisinden daha büyüğü düşünülemeyen varlık' tanımından hareketle Tanrı'nın varlığını kanıtlamaya çalışan düşünür kimdir?",
+     "o": [
+      "Anselmus",
+      "Thomas Aquinas",
+      "Augustinus",
+      "Ockhamlı William",
+      "Boethius"
+     ],
+     "a": 0,
+     "e": "Bu ontolojik kanıt Canterburyli Anselmus'a aittir. Thomas Aquinas ontolojik kanıtı reddeder ve deneyimden yola çıkan beş yolu (hareket, nedensellik, olumsallık, derece, düzen) önerir.",
+     "l": 2
+    },
+    {
+     "q": "Francis Bacon'ın idollerinden hangisi, kelimelerin yanlış ve belirsiz kullanımından doğan yanılgıları ifade eder?",
+     "o": [
+      "Soy (kabile) idolleri",
+      "Mağara idolleri",
+      "Tiyatro idolleri",
+      "Çarşı (pazar yeri) idolleri",
+      "Okul idolleri"
+     ],
+     "a": 3,
+     "e": "İnsanların iletişiminde kelimelerin yarattığı karışıklık çarşı idolleridir. Soy idolleri insan doğasından, mağara idolleri kişisel eğilim ve eğitimden, tiyatro idolleri geleneksel öğretilere ve otoritelere körü körüne bağlılıktan kaynaklanır. 'Okul idolü' Bacon'ın sınıflamasında yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Machiavelli'nin 'Hükümdar' adlı eserinde savunduğu görüşle en uyumlu ifade hangisidir?",
+     "o": [
+      "Devlet, erdemli insanların mutluluğa ulaşması için kurulmuş ahlaki bir topluluktur.",
+      "Egemenlik halkın genel iradesinden doğar ve devredilemez.",
+      "Mülkiyetin olmadığı ideal bir ada toplumu en iyi düzendir.",
+      "Devlet, tarihte Mutlak Tin'in kendini gerçekleştirmesidir.",
+      "Devletin varlığını koruma amacı, gerektiğinde geleneksel ahlak kurallarının dışına çıkmayı haklı kılabilir."
+     ],
+     "a": 4,
+     "e": "Machiavelli siyaseti dinsel ve ahlaki ölçütlerden bağımsız, gerçekçi bir güç alanı olarak ele alır. Erdemli toplum Platon-Farabî, genel irade Rousseau, mülkiyetsiz ada More'un Ütopya'sı, Mutlak Tin Hegel'le ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Descartes'ın yöntemli şüphesine ilişkin I. Amacı kesin ve sarsılmaz bir bilgi temeli bulmaktır. II. Şüphe bir amaç değil araçtır. III. Şüphe, duyuların her zaman doğru bilgi verdiği sonucuna götürür. ifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Descartes'ın şüphesi yöntemseldir: Kesin bilgiye ulaşmak için bir araçtır (I ve II doğru). Duyuların yanıltabildiğini, bu nedenle güvenilir olmadığını düşünür; III yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci 'Zihnimiz doğuştan boş bir levhadır; bütün fikirlerimiz duyum ve düşünme (reflection) yoluyla deneyimden gelir.' diyor. Bu görüş hangi filozofa aittir?",
+     "o": [
+      "René Descartes",
+      "Gottfried Leibniz",
+      "Baruch Spinoza",
+      "Platon",
+      "John Locke"
+     ],
+     "a": 4,
+     "e": "Tabula rasa ve dış deneyim (duyum) ile iç deneyimi (yansıma/reflection) bilginin iki kaynağı sayma Locke'un empirizmidir. Descartes ve Leibniz doğuştan fikirleri kabul eden rasyonalistlerdir; Platon bilgiyi anımsama olarak görür.",
+     "l": 1
+    },
+    {
+     "q": "David Hume'un nedensellik eleştirisine göre 'ateşin pamuğu yakması' gibi olaylarda gözlemlediğimiz şey nedir?",
+     "o": [
+      "Neden ile sonuç arasındaki zorunlu bağın kendisi",
+      "Aklın a priori olarak kavradığı bir ilke",
+      "Tanrı'nın her an yeniden yarattığı bir düzen",
+      "İki olayın düzenli art arda gelişi; zorunlu bağ ise alışkanlıkla zihnin eklediği bir beklentidir.",
+      "Monadlar arasındaki önceden kurulmuş uyum"
+     ],
+     "a": 3,
+     "e": "Hume'a göre deneyimde yalnızca bitişiklik ve art ardalık algılanır; zorunluluk izlenimi yoktur, alışkanlıktan doğar. Önceden kurulmuş uyum Leibniz'e, 'Tanrı'nın her an yaratması' fikri vesilecilik ve Eş'arî kelamına yakındır.",
+     "l": 3
+    },
+    {
+     "q": "Kant'ın 'Kavramsız sezgiler kör, sezgisiz kavramlar boştur.' sözü aşağıdakilerden hangisini anlatır?",
+     "o": [
+      "Bilginin yalnızca akıldan doğduğunu",
+      "Bilginin, duyusal malzeme ile anlama yetisinin kategorilerinin birlikte çalışmasıyla oluştuğunu",
+      "Bilginin yalnızca deneyimden geldiğini",
+      "Kendinde şeyin bilinebileceğini",
+      "Sezginin akıldan üstün bir bilgi yolu olduğunu"
+     ],
+     "a": 1,
+     "e": "Kant eleştirel felsefesinde bilginin içeriğinin deneyimden, biçiminin (uzay-zaman ve kategoriler) zihinden geldiğini savunur; böylece rasyonalizm ile empirizmi uzlaştırır. Kendinde şey (numen) ona göre bilinemez.",
+     "l": 2
+    },
+    {
+     "q": "Auguste Comte'un üç hâl yasasına göre insan düşüncesinin olayları gözlem ve deneyle saptanan yasalarla açıkladığı evre hangisidir?",
+     "o": [
+      "Teolojik evre",
+      "Metafizik evre",
+      "Pozitif evre",
+      "Diyalektik evre",
+      "Mitolojik evre"
+     ],
+     "a": 2,
+     "e": "Comte'a göre zihin teolojik (doğaüstü güçler), metafizik (soyut özler) ve pozitif (gözlenebilir yasalar) evrelerden geçer. Diyalektik Hegel-Marx'a ait bir kavramdır.",
+     "l": 1
+    },
+    {
+     "q": "Marx'ın tarih anlayışında toplumsal değişmenin temel belirleyicisi olarak gördüğü öğe hangisidir?",
+     "o": [
+      "Üretim güçleri ve üretim ilişkileri (ekonomik altyapı)",
+      "Mutlak Tin'in kendini açması",
+      "Büyük kahramanların iradesi",
+      "Dinî inançların dönüşümü",
+      "Coğrafi ve iklimsel koşullar"
+     ],
+     "a": 0,
+     "e": "Tarihsel materyalizme göre ekonomik altyapı (üretim güçleri ve ilişkileri) hukuk, din, siyaset gibi üst yapıyı belirler; değişimin motoru sınıf çatışmasıdır. Mutlak Tin Hegel'in idealist açıklamasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Nietzsche'nin felsefesiyle ilişkilendirilemeyecek kavram hangisidir?",
+     "o": [
+      "Güç istenci",
+      "Üstinsan",
+      "Kategorik buyruk",
+      "Bengi dönüş",
+      "Değerlerin yeniden değerlendirilmesi"
+     ],
+     "a": 2,
+     "e": "Kategorik buyruk Kant ahlakının temel kavramıdır. Güç istenci, üstinsan (Übermensch), bengi dönüş ve değerlerin yeniden değerlendirilmesi Nietzsche'ye aittir.",
+     "l": 1
+    },
+    {
+     "q": "'İnsan önce vardır, dünyaya gelir, sonra kendini tanımlar; insan kendini nasıl yaparsa öyledir.' görüşü hangi akımın temel ilkesini dile getirir?",
+     "o": [
+      "Varoluşçuluk",
+      "Pozitivizm",
+      "Pragmatizm",
+      "Fenomenoloji",
+      "Yapısalcılık"
+     ],
+     "a": 0,
+     "e": "Sartre'ın 'Varoluş özden önce gelir' ilkesi ateist varoluşçuluğun özüdür: İnsanın önceden belirlenmiş bir özü yoktur, seçimleriyle kendini yaratır ve bundan sorumludur.",
+     "l": 1
+    },
+    {
+     "q": "Bilimsel bir kuramın bilimsel sayılabilmesi için gözlemle çürütülebilir olması gerektiğini savunan ve doğrulamacılığa karşı çıkan filozof kimdir?",
+     "o": [
+      "Thomas Kuhn",
+      "Karl Popper",
+      "Rudolf Carnap",
+      "Auguste Comte",
+      "John Stuart Mill"
+     ],
+     "a": 1,
+     "e": "Yanlışlanabilirlik ölçütü Popper'a aittir. Carnap ve Viyana Çevresi doğrulanabilirlik ölçütünü, Kuhn paradigma değişimlerini, Mill tümevarım yöntemlerini öne çıkarır.",
+     "l": 1
+    },
+    {
+     "q": "Bergson'a göre canlılığın ve sürenin (durée) özünü kavramaya yarayan bilgi yolu hangisidir?",
+     "o": [
+      "Analitik akıl",
+      "Duyu verileri",
+      "Tümdengelim",
+      "Deney",
+      "Sezgi"
+     ],
+     "a": 4,
+     "e": "Bergson aklın nesneleri parçalara ayırarak durağanlaştırdığını, yaşamın akışını ve sürenin özünü ancak sezginin kavrayabileceğini savunur; yaşamı élan vital (yaşam atılımı) ile açıklar.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Orta Çağ skolastik felsefesinin genel bir özelliği değildir?",
+     "o": [
+      "Dinî inançları akılla temellendirmeye çalışması",
+      "Aristoteles mantığını yoğun biçimde kullanması",
+      "Kilise ve manastır okullarında gelişmesi",
+      "Deneysel yöntemi bilginin tek ölçütü kabul etmesi",
+      "Otorite metinlerine yorumlar (şerhler) yazılması"
+     ],
+     "a": 3,
+     "e": "Skolastik felsefe dogmaları akıl ve mantıkla savunmayı amaçlar; deneysel yöntemi tek ölçüt sayma bilimsel devrim ve modern empirizmin özelliğidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıda verilen dönem-düşünür eşleştirmelerinden hangisi kronolojik olarak hatalıdır?",
+     "o": [
+      "Plotinos – Helenistik-Roma dönemi",
+      "Augustinus – Patristik dönem",
+      "Galileo – Bilimsel devrim",
+      "Comte – 19. yüzyıl",
+      "Thomas Aquinas – Rönesans"
+     ],
+     "a": 4,
+     "e": "Thomas Aquinas 13. yüzyıl skolastik felsefesinin en önemli temsilcisidir, Rönesans düşünürü değildir. Diğer eşleştirmeler dönemlerine uygundur.",
+     "l": 3
+    },
+    {
+     "q": "Bir felsefe öğretmeni şu ipuçlarını veriyor: 'Tek töz vardır; bu töz Tanrı ya da doğadır. Düşünce ve yer kaplama, bu tözün sonsuz sıfatlarından bildiğimiz ikisidir. Özgürlük, zorunluluğun bilinmesidir.' Öğretmen hangi filozofu tarif etmektedir?",
+     "o": [
+      "Descartes",
+      "Leibniz",
+      "Spinoza",
+      "Hegel",
+      "Plotinos"
+     ],
+     "a": 2,
+     "e": "Tek töz (Deus sive Natura), sıfatlar ve zorunluluğun kavranması olarak özgürlük Spinoza'nın panteist-monist felsefesidir. Descartes iki töz (düşünen ve yer kaplayan), Leibniz sonsuz sayıda monad kabul eder.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki ifadelerden hangisi Thomas Kuhn'un bilim anlayışını yansıtır?",
+     "o": [
+      "Bilim, gözlemlerin birikmesiyle düzgün ve kesintisiz biçimde ilerler.",
+      "Anlamlı önermeler yalnızca deneyle doğrulanabilen önermelerdir.",
+      "Bilimsel yöntemde 'her şey uyar' ilkesi geçerlidir.",
+      "Bilim, normal bilim dönemleri ile paradigmaların değiştiği devrimci dönemler arasında ilerler.",
+      "Bilim, metafizik evreden sonra gelen insanlığın son aşamasıdır."
+     ],
+     "a": 3,
+     "e": "Kuhn 'Bilimsel Devrimlerin Yapısı'nda bilimin birikimsel değil paradigma değişimleriyle ilerlediğini savunur. Birikimsel ilerleme klasik görüştür; doğrulanabilirlik Viyana Çevresi'ne, 'her şey uyar' Feyerabend'e, evre fikri Comte'a aittir.",
+     "l": 3
+    },
+    {
+     "q": "I. Hegel – Mutlak Tin  II. Schopenhauer – Dünya, istenç ve tasarımdır  III. Kierkegaard – Varoluşun estetik, etik ve dinî evreleri  IV. Mill – Kategorik buyruk  eşleştirmelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "II ve IV",
+      "I, II ve III",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "I, II ve III doğrudur. Kategorik buyruk Kant'a aittir; Mill ise faydacı ahlakın ve 'en çok sayıda insana en büyük mutluluk' ilkesinin savunucusudur. Bu nedenle IV yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Bir düşünürün görüşleri şöyle özetleniyor: 'Felsefe, doğa bilimlerinin yöntemine benzer biçimde dilin mantıksal çözümlemesine dönmelidir; metafizik önermeler doğrulanamadıkları için anlamsızdır.' Bu görüş hangi akımın tutumudur?",
+     "o": [
+      "Mantıkçı pozitivizm (Viyana Çevresi)",
+      "Varoluşçuluk",
+      "Fenomenoloji",
+      "Alman idealizmi",
+      "Yeni Platonculuk"
+     ],
+     "a": 0,
+     "e": "Metafiziğin anlamsız sayılması ve anlamın doğrulanabilirliğe bağlanması Viyana Çevresi'nin (Schlick, Carnap) mantıkçı pozitivizmidir. Fenomenoloji bilinç yaşantılarının özünü, varoluşçuluk bireyin varoluşunu konu alır.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "fel_disiplinler",
+   "title": "Felsefe Disiplinleri",
+   "minutes": 8,
+   "summary": [
+    [
+     "Bilgi felsefesi (epistemoloji)",
+     "Bilginin imkânı, kaynağı, sınırları ve doğruluk ölçütünü inceler. İmkân sorusuna septisizm (Pyrrhon, Gorgias), dogmatizm ve eleştiricilik (Kant) yanıt verir. Kaynak sorusunda rasyonalizm (akıl), empirizm (deneyim), kritisizm (akıl + deneyim), entüisyonizm (sezgi: Bergson, Gazali), pozitivizm (olgular) ve pragmatizm (yarar) öne çıkar."
+    ],
+    [
+     "Doğruluk kuramları ve bilgi türleri",
+     "Doğruluk uygunluk (karşılık), tutarlılık, pragmatik ve uzlaşım kuramlarıyla açıklanır. Bilgi türleri gündelik, teknik, sanat, dinî, bilimsel ve felsefi bilgi olarak ayrılır. Önermesel bilginin klasik tanımı 'gerekçelendirilmiş doğru inanç'tır; Gettier örnekleri bu tanımı sorgular."
+    ],
+    [
+     "Varlık felsefesi (ontoloji)",
+     "Varlığın var olup olmadığı (nihilizm: Gorgias), ne olduğu ve hangi niteliğe sahip olduğu sorularını inceler. Varlığın ne olduğuna idealizm (Platon, Hegel, Berkeley), materyalizm (Demokritos, Marx), düalizm (Descartes), fenomenoloji (Husserl), varoluşçuluk ve oluş felsefesi (Herakleitos, Bergson) farklı yanıtlar verir. Monizm tek, düalizm iki, plüralizm çok ilke kabul eder."
+    ],
+    [
+     "Ahlak felsefesi (etik)",
+     "İyi-kötü, özgürlük-sorumluluk, evrensel ahlak yasasının olup olmadığı sorularını inceler. Hazcılık (Aristippos, Epikuros), faydacılık (Bentham, Mill), egoizm (Hobbes), ödev ahlakı (Kant), erdem etiği (Aristoteles) ve varoluşçu ahlak (Sartre) başlıca yaklaşımlardır. Determinizm, indeterminizm ve otodeterminizm özgürlük sorusuna verilen yanıtlardır."
+    ],
+    [
+     "Siyaset felsefesi",
+     "İktidarın kaynağı ve meşruiyeti, ideal düzen, bireyin hak ve özgürlükleri ile adalet sorularını tartışır. Platon ve Farabî ideal devlet; Hobbes, Locke, Rousseau toplum sözleşmesi; Montesquieu kuvvetler ayrılığı; Marx sınıfsız toplum; Rawls 'adalet olarak hakkaniyet' ve cehalet peçesi kavramlarıyla anılır."
+    ],
+    [
+     "Din felsefesi",
+     "Tanrı'nın varlığına ilişkin kanıtları (ontolojik, kozmolojik, teleolojik, ahlak kanıtı), kötülük problemini ve inanç-akıl ilişkisini inceler. Teizm, deizm, panteizm, agnostisizm, ateizm ve fideizm temel tutumlardır. Din felsefesi bir dinin doğruluğunu savunmak için değil, dinî iddiaları akılla sorgulamak için yapılır."
+    ],
+    [
+     "Sanat felsefesi (estetik)",
+     "Güzelin ve sanat eserinin doğasını sorgular. Taklit kuramı (Platon, Aristoteles), yaratma kuramı (Croce, Bergson), oyun kuramı (Schiller), duygu ve dışavurum kuramı (Tolstoy, Croce), formalizm (Bell) ve kurumsal kuram (Dickie) başlıca yaklaşımlardır. Baumgarten estetiği bağımsız bir disiplin olarak adlandırmıştır."
+    ],
+    [
+     "Bilim felsefesi",
+     "Bilimin yöntemini, bilimsel bilginin değerini ve bilimi bilim olmayandan ayıran ölçütü (sınır problemi) inceler. Tümevarımcılık (Bacon, Mill), mantıkçı pozitivizm (doğrulanabilirlik), yanlışlamacılık (Popper), paradigma (Kuhn), araştırma programları (Lakatos) ve anarşist bilim anlayışı (Feyerabend) temel yaklaşımlardır."
+    ]
+   ],
+   "mustKnow": [
+    "Bilgi felsefesinin üç temel sorusu: Doğru bilgi mümkün mü? Kaynağı nedir? Sınırı ve ölçütü nedir?",
+    "Doğruluk kuramları: uygunluk (önerme-olgu karşılığı), tutarlılık (önermeler arası çelişmezlik), pragmatik (işe yararlık), uzlaşım (topluluk kabulü).",
+    "Ontolojide monizm tek, düalizm iki, plüralizm çok ilke kabul eder; Descartes düalist, Spinoza monisttir.",
+    "Determinizm: her şey nedenlere bağlıdır; indeterminizm: irade tam özgürdür; otodeterminizm: insan kendini belirler.",
+    "Kant: ödev ahlakı; eylem sonucu değil niyeti ve ödeve uygunluğuyla değerlendirilir.",
+    "Faydacılık eylemi sonucuna göre, ödev etiği niyet ve ilkeye göre değerlendirir.",
+    "Hobbes: doğa durumu herkesin herkese savaşı, mutlak egemen; Locke: doğal haklar, sınırlı devlet; Rousseau: genel irade.",
+    "Deizm: Tanrı evreni yarattı ama işleyişe karışmaz; panteizm: Tanrı ile evren özdeştir; agnostisizm: bilinemez.",
+    "Estetikte taklit kuramı Platon-Aristoteles, yaratma kuramı Croce-Bergson, oyun kuramı Schiller ile anılır.",
+    "Bilim felsefesinde sınır problemi: doğrulanabilirlik (Viyana Çevresi) ve yanlışlanabilirlik (Popper) ölçütleri."
+   ],
+   "haps": [
+    {
+     "f": "Uygunluk (karşılık) kuramına göre doğruluk nedir?",
+     "b": "Önermenin dış dünyadaki olguya uygun düşmesi.",
+     "hot": true
+    },
+    {
+     "f": "Otodeterminizm neyi savunur?",
+     "b": "İnsan dış nedenlerle sınırlı olsa da kendi iradesiyle kendini belirler; özgürlük ve sorumluluk vardır."
+    },
+    {
+     "f": "Rawls'un 'cehalet peçesi' ne işe yarar?",
+     "b": "Kişilerin toplumdaki yerini bilmeden adalet ilkelerini seçmesini sağlar; tarafsız ilkeler doğar."
+    },
+    {
+     "f": "Deizm ile teizmin farkı?",
+     "b": "Teizmde Tanrı evrene müdahale eder ve vahiy gönderir; deizmde yaratır ama işleyişe karışmaz.",
+     "hot": true
+    },
+    {
+     "f": "Estetik terimini disiplin adı olarak ilk kullanan?",
+     "b": "Alexander Baumgarten (18. yy)."
+    },
+    {
+     "f": "Teleolojik kanıt neye dayanır?",
+     "b": "Evrendeki düzen ve amaçlılığa; düzen bir düzenleyiciyi gerektirir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "'Bilginin kaynağı akıl mıdır, deneyim midir?' sorusu felsefenin hangi disiplininin temel sorularındandır?",
+     "o": [
+      "Bilgi felsefesi",
+      "Varlık felsefesi",
+      "Ahlak felsefesi",
+      "Sanat felsefesi",
+      "Siyaset felsefesi"
+     ],
+     "a": 0,
+     "e": "Bilginin kaynağı, imkânı ve sınırları epistemolojinin (bilgi felsefesi) konusudur. Varlık felsefesi varlığın ne olduğunu, ahlak felsefesi iyiyi, sanat felsefesi güzeli, siyaset felsefesi iktidarı sorgular.",
+     "l": 1
+    },
+    {
+     "q": "'Kar beyazdır' önermesinin doğru olması için karın gerçekten beyaz olması gerektiğini savunan doğruluk kuramı hangisidir?",
+     "o": [
+      "Tutarlılık kuramı",
+      "Pragmatik kuram",
+      "Uzlaşım kuramı",
+      "Apaçıklık kuramı",
+      "Uygunluk (karşılık) kuramı"
+     ],
+     "a": 4,
+     "e": "Uygunluk kuramında doğruluk, önerme ile olgu arasındaki karşılıktır. Tutarlılık kuramı önermenin diğer önermelerle çelişmemesine, pragmatik kuram işe yararlığına, uzlaşım kuramı bir topluluğun ortak kabulüne bakar.",
+     "l": 1
+    },
+    {
+     "q": "Matematikte bir teoremin doğruluğunun, kabul edilen aksiyomlarla çelişmemesine dayandırılması hangi doğruluk anlayışına örnektir?",
+     "o": [
+      "Uygunluk kuramı",
+      "Tutarlılık kuramı",
+      "Pragmatik kuram",
+      "Sezgicilik",
+      "Septisizm"
+     ],
+     "a": 1,
+     "e": "Matematik ve mantık gibi formel bilimlerde doğruluk, önermelerin sistem içindeki tutarlılığına göre belirlenir; bu, tutarlılık kuramıdır. Olgularla karşılaştırma (uygunluk) bu alanlarda belirleyici değildir.",
+     "l": 2
+    },
+    {
+     "q": "Doğru ve kesin bilginin imkânsız olduğunu savunan, bu nedenle yargıdan kaçınmayı öneren felsefi tutum hangisidir?",
+     "o": [
+      "Dogmatizm",
+      "Kritisizm",
+      "Pozitivizm",
+      "Septisizm (şüphecilik)",
+      "Rasyonalizm"
+     ],
+     "a": 3,
+     "e": "Kesin bilginin imkânsızlığını savunan tutum septisizmdir (Pyrrhon, Gorgias). Dogmatizm bilginin imkânını sorgusuz kabul eder; kritisizm (Kant) bilgi yetimizi önce eleştirir, sonra sınırlarını belirler.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bilgiye sezgi yoluyla ulaşılabileceğini savunan düşünürlerden biri değildir?",
+     "o": [
+      "Henri Bergson",
+      "Gazali",
+      "John Locke",
+      "Plotinos",
+      "Muhyiddin İbnü'l-Arabî"
+     ],
+     "a": 2,
+     "e": "Locke empiristtir; bilginin kaynağını deneyimde görür. Bergson, Gazali, Plotinos ve İbnü'l-Arabî sezgiyi (keşf, ilham, entüisyon) en yüksek bilgi yolu sayan düşünürlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Ontolojide varlığın özünü 'madde' olarak gören ve bilinci maddenin bir ürünü sayan yaklaşım hangisidir?",
+     "o": [
+      "İdealizm",
+      "Düalizm",
+      "Fenomenoloji",
+      "Nihilizm",
+      "Materyalizm"
+     ],
+     "a": 4,
+     "e": "Materyalizm varlığın temeline maddeyi koyar (Demokritos, La Mettrie, Marx). İdealizm varlığı düşünce/idea olarak, düalizm hem madde hem düşünce olarak görür; nihilizm (Gorgias) varlığın varlığını reddeder.",
+     "l": 1
+    },
+    {
+     "q": "Gorgias'ın 'Hiçbir şey yoktur; olsa bile bilinemez; bilinse bile başkasına aktarılamaz.' sözü hangi ontolojik soruya verilmiş bir yanıttır?",
+     "o": [
+      "Varlık var mıdır?",
+      "Varlığın niteliği nasıldır?",
+      "Varlık değişken midir?",
+      "Varlık tek midir, çok mudur?",
+      "Varlık maddi midir?"
+     ],
+     "a": 0,
+     "e": "Gorgias'ın sözünün ilk adımı varlığın varlığını reddeder; bu, 'Varlık var mıdır?' sorusuna verilen nihilist yanıttır. Sözün devamı bilgi felsefesiyle de ilgilidir, ama ontolojik bağlamda ilk soruya karşılık gelir.",
+     "l": 2
+    },
+    {
+     "q": "Varlığı yalnızca bir ilkeyle açıklayan görüşlere monizm denir. Buna göre aşağıdakilerden hangisi monist bir görüş değildir?",
+     "o": [
+      "Spinoza'nın tek töz öğretisi",
+      "Thales'in suyu arkhe kabul etmesi",
+      "Hegel'in Mutlak Tin anlayışı",
+      "Descartes'ın düşünen ve yer kaplayan töz ayrımı",
+      "Anaksimenes'in her şeyi havayla açıklaması"
+     ],
+     "a": 3,
+     "e": "Descartes iki ayrı töz kabul ettiği için düalisttir. Spinoza (tek töz), Thales (su), Hegel (Tin) ve Anaksimenes (hava) monist açıklamalar sunar. Empedokles ve Demokritos gibi birden çok ilke kabul edenler ise plüralist (çokçu) sayılır.",
+     "l": 2
+    },
+    {
+     "q": "Bir kişi 'Doğru davranış, sonuçları ne olursa olsun, evrensel bir ilke olarak istenebilecek ve ödev bilinciyle yapılan davranıştır.' diyor. Bu görüş hangi ahlak yaklaşımına aittir?",
+     "o": [
+      "Mill'in faydacılığı",
+      "Epikuros'un hazcılığı",
+      "Kant'ın ödev ahlakı",
+      "Hobbes'un egoizmi",
+      "Aristoteles'in erdem etiği"
+     ],
+     "a": 2,
+     "e": "Sonuçtan bağımsız, evrenselleştirilebilir ilke ve ödev bilinci Kant'ın deontolojik etiğinin özüdür. Faydacılık ve hazcılık eylemi sonucuna (fayda, haz), egoizm bireysel çıkara, erdem etiği karakter ve altın ortaya bakar.",
+     "l": 1
+    },
+    {
+     "q": "Bir hastanede beş hastayı kurtarmak için tek bir sağlıklı kişinin organlarının alınmasını 'toplam mutluluk artar' gerekçesiyle savunan biri hangi etik yaklaşımı aşırı biçimde uygulamaktadır ve bu yaklaşıma en güçlü itiraz hangi kuramdan gelir?",
+     "o": [
+      "Ödev ahlakı; faydacılığın en büyük mutluluk ilkesi",
+      "Eylem faydacılığı; Kant'ın 'insanı yalnızca araç olarak değil, amaç olarak gör' ilkesi",
+      "Hazcılık; Epikuros'un ataraksia anlayışı",
+      "Erdem etiği; Hobbes'un toplum sözleşmesi",
+      "Egoizm; Aristoteles'in altın ortası"
+     ],
+     "a": 1,
+     "e": "Toplam mutluluğu hesaplayarak tek tek eylemleri değerlendirmek eylem faydacılığıdır. Kant'ın kategorik buyruğunun insanlık formülü, bir insanın başkalarının yararı için yalnızca araç olarak kullanılmasını yasaklar; bu nedenle en güçlü itiraz ödev etiğinden gelir.",
+     "l": 3
+    },
+    {
+     "q": "İnsan davranışlarının tümüyle önceden belirlenmiş nedenlerin sonucu olduğunu, dolayısıyla mutlak bir özgürlükten söz edilemeyeceğini savunan görüş hangisidir?",
+     "o": [
+      "İndeterminizm",
+      "Otodeterminizm",
+      "Determinizm",
+      "Varoluşçuluk",
+      "Hedonizm"
+     ],
+     "a": 2,
+     "e": "Determinizm (belirlenimcilik) her olayın ve eylemin nedenlerle belirlendiğini savunur. İndeterminizm iradenin tam özgürlüğünü, otodeterminizm insanın sınırlılıklar içinde kendini belirlemesini savunur.",
+     "l": 1
+    },
+    {
+     "q": "'İnsan; biyolojik, toplumsal ve psikolojik koşullarla sınırlıdır, ancak bu koşulları bilerek kendi davranışlarını yönlendirebilir.' görüşü özgürlük sorununa hangi yaklaşımla bakar?",
+     "o": [
+      "Katı determinizm",
+      "Otodeterminizm",
+      "İndeterminizm",
+      "Kadercilik (fatalizm)",
+      "Septisizm"
+     ],
+     "a": 1,
+     "e": "Otodeterminizm (öz belirlenimcilik), insanın koşullardan etkilendiğini kabul eder ama iradesiyle kendini belirleyebildiğini savunur. Katı determinizm özgürlüğü reddeder, indeterminizm koşulları önemsizleştirir.",
+     "l": 2
+    },
+    {
+     "q": "Hobbes'un siyaset felsefesine ilişkin aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Doğa durumu barış içinde, özgür ve eşit bireylerin yaşadığı bir dönemdir.",
+      "Egemenlik halkın genel iradesindedir ve temsil edilemez.",
+      "Devlet zamanla gereksizleşip ortadan kalkacaktır.",
+      "Doğa durumunda insanlar sürekli bir güvensizlik içindedir; barış için yetkilerini mutlak bir egemene devrederler.",
+      "Yasama, yürütme ve yargı birbirinden ayrılmalıdır."
+     ],
+     "a": 3,
+     "e": "Hobbes'a göre doğa durumu 'herkesin herkese karşı savaşıdır'; güvenlik için Leviathan adlı mutlak egemen kurulur. Barışçıl doğa durumu Locke ve Rousseau'ya, genel irade Rousseau'ya, devletin sönmesi Marx'a, kuvvetler ayrılığı Montesquieu'ya aittir.",
+     "l": 2
+    },
+    {
+     "q": "Rawls'un adalet kuramında, toplumda hangi konumda olacaklarını bilmeyen bireylerin adalet ilkelerini seçmesini sağlayan düşünsel araç hangisidir?",
+     "o": [
+      "Genel irade",
+      "Doğa durumu",
+      "Kategorik buyruk",
+      "Görünmez el",
+      "Cehalet peçesi"
+     ],
+     "a": 4,
+     "e": "Rawls 'başlangıç durumu'nda kişilerin cehalet peçesi ardında, sınıf, yetenek ve yaşam tasarılarını bilmeden ilkeleri seçtiğini düşünür; böylece tarafsız ve hakkaniyetli ilkeler (eşit özgürlük ve fark ilkesi) ortaya çıkar.",
+     "l": 3
+    },
+    {
+     "q": "Tanrı'nın evreni yarattığını ama yarattıktan sonra evrenin işleyişine karışmadığını, peygamber ve vahye gerek olmadığını savunan görüş hangisidir?",
+     "o": [
+      "Deizm",
+      "Teizm",
+      "Panteizm",
+      "Agnostisizm",
+      "Fideizm"
+     ],
+     "a": 0,
+     "e": "Deizm yaratıcı bir Tanrı'yı kabul eder ama müdahaleyi ve vahyi reddeder. Teizm müdahaleyi ve vahyi kabul eder; panteizm Tanrı'yı evrenle özdeşleştirir; agnostisizm Tanrı'nın bilinemeyeceğini; fideizm dinî hakikatlere yalnızca inançla ulaşılabileceğini savunur.",
+     "l": 1
+    },
+    {
+     "q": "Bir saatin karmaşık düzeninin bir saatçiyi gerektirmesi gibi, evrendeki düzen ve amaçlılığın da akıllı bir düzenleyiciyi gerektirdiği yönündeki akıl yürütme hangi kanıta örnektir?",
+     "o": [
+      "Ontolojik kanıt",
+      "Teleolojik (düzen) kanıt",
+      "Kozmolojik kanıt",
+      "Ahlak kanıtı",
+      "Ortak inanç kanıtı"
+     ],
+     "a": 1,
+     "e": "Evrendeki düzen ve amaçlılıktan bir tasarımcıya varmak teleolojik kanıttır (Paley'in saatçi benzetmesi). Ontolojik kanıt Tanrı kavramından, kozmolojik kanıt nedenler zincirinden ve olumsallıktan, ahlak kanıtı ahlak yasasından yola çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Din felsefesinde 'kötülük problemi' aşağıdaki sorulardan hangisiyle en iyi ifade edilir?",
+     "o": [
+      "Tanrı'nın varlığı akılla kanıtlanabilir mi?",
+      "Din ile bilim çatışır mı?",
+      "Vahiy ile akıl aynı hakikate mi ulaşır?",
+      "Dinî dil anlamlı mıdır?",
+      "Her şeye gücü yeten ve mutlak iyi olan bir Tanrı varsa dünyada neden kötülük vardır?"
+     ],
+     "a": 4,
+     "e": "Kötülük problemi, Tanrı'nın kudreti, bilgisi ve iyiliği ile dünyadaki kötülüğün bir arada nasıl düşünülebileceği sorusudur; teodise çalışmaları buna yanıt arar. Diğer seçenekler din felsefesinin başka sorunlarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Sanatı, doğadaki ya da insan yaşamındaki nesne ve olayların yansıtılması olarak gören estetik kuram hangisidir?",
+     "o": [
+      "Yaratma kuramı",
+      "Oyun kuramı",
+      "Formalizm",
+      "Taklit (mimesis) kuramı",
+      "Kurumsal kuram"
+     ],
+     "a": 3,
+     "e": "Taklit kuramı Platon ve Aristoteles'e dayanır; sanat bir yansıtmadır. Yaratma kuramı sanatçının özgün sezgisini, oyun kuramı serbest oyunu, formalizm biçimsel yapıyı, kurumsal kuram sanat dünyasının onayını öne çıkarır.",
+     "l": 1
+    },
+    {
+     "q": "Platon'un sanata yönelik eleştirisinin temel gerekçesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Sanat, duyguları arındırarak (katharsis) insanı olgunlaştırır.",
+      "Sanat, sanatçının özgür yaratıcı sezgisinin dışavurumudur.",
+      "Sanat eseri, zaten idealar dünyasının kopyası olan nesneleri taklit ettiği için gerçeklikten iki kez uzaklaşır.",
+      "Sanatın değeri yalnızca biçimsel yapısında yatar.",
+      "Sanat eserini sanat kurumları belirler."
+     ],
+     "a": 2,
+     "e": "Platon'a göre duyulur nesne ideanın kopyasıdır; sanat ise bu kopyanın kopyasıdır, dolayısıyla hakikatten iki kez uzaktır. Katharsis Aristoteles'in trajediye yüklediği olumlu işlevdir; diğer seçenekler yaratma, formalizm ve kurumsal kuramlara aittir.",
+     "l": 2
+    },
+    {
+     "q": "Schiller'in sanat anlayışıyla en uyumlu ifade hangisidir?",
+     "o": [
+      "Sanat, insanın duyusal dürtüsü ile biçim dürtüsünü uzlaştıran özgür bir oyundur.",
+      "Sanat, doğanın en sadık biçimde taklit edilmesidir.",
+      "Sanat, toplumsal sınıf çatışmasının yansımasıdır.",
+      "Sanat eseri, sanat dünyasının onayıyla sanat olur.",
+      "Sanat yalnızca biçimsel ilişkilerden oluşur."
+     ],
+     "a": 0,
+     "e": "Schiller oyun kuramının temsilcisidir; oyun dürtüsü insanın duyusal ve akılsal yanlarını özgürce birleştirir. Taklit Platon-Aristoteles'e, kurumsal kuram Dickie'ye, formalizm Bell'e aittir.",
+     "l": 3
+    },
+    {
+     "q": "Bilim felsefesinde 'sınır problemi' (demarcation) aşağıdakilerden hangisini konu alır?",
+     "o": [
+      "Bilimsel araştırmaların etik sınırlarını",
+      "Bilimi bilim olmayandan ayıran ölçütün ne olduğunu",
+      "Bilimlerin birbirinden nasıl ayrıldığını",
+      "Bilimsel bilginin ulaşabileceği en ileri noktayı",
+      "Bilim insanlarının ülke sınırları arasındaki iş birliğini"
+     ],
+     "a": 1,
+     "e": "Sınır problemi, bilimsel olanı (fizik, biyoloji) bilimsel olmayandan (astroloji, metafizik) ayıran ölçütün belirlenmesidir. Viyana Çevresi doğrulanabilirlik, Popper yanlışlanabilirlik ölçütünü önermiştir.",
+     "l": 2
+    },
+    {
+     "q": "I. Bilimsel bilgi birikerek ve kesintisiz biçimde ilerler.  II. Bilim, olağan dönemlerde bir paradigma içinde bulmaca çözme etkinliğidir.  III. Paradigmalar arasında ortak ölçü bulunmaz (eş ölçülemezlik).  Bu ifadelerden hangileri Kuhn'un bilim anlayışıyla uyumludur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Kuhn'a göre olağan bilim bir paradigma içinde bulmaca çözmedir (II) ve rakip paradigmalar eş ölçülemezdir (III). Kuhn birikimsel ve kesintisiz ilerleme görüşünü (I) eleştirir; bilim devrimlerle ilerler.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki soru-disiplin eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "'Güzel nesnel midir, öznel midir?' – Bilgi felsefesi",
+      "'İnsan özgür müdür?' – Ahlak felsefesi",
+      "'İktidarın meşruiyeti nereden gelir?' – Siyaset felsefesi",
+      "'Tanrı'nın varlığı akılla kanıtlanabilir mi?' – Din felsefesi",
+      "'Bilimsel yöntem nedir?' – Bilim felsefesi"
+     ],
+     "a": 0,
+     "e": "Güzelin nesnelliği ya da öznelliği estetiğin (sanat felsefesi) sorusudur. Diğer eşleştirmeler doğrudur.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci 'Önerme ancak deneyle sınanabiliyorsa anlamlıdır; Tanrı, ruh ve öz hakkındaki önermeler ne doğru ne yanlıştır, anlamsızdır.' diyor. Bu öğrencinin tutumu ve bu tutuma yöneltilen klasik itiraz aşağıdakilerden hangisinde birlikte doğru verilmiştir?",
+     "o": [
+      "Pragmatizm; işe yarayan her şey doğru sayılamaz.",
+      "Rasyonalizm; akıl deneyimden bağımsız bilgi veremez.",
+      "Mantıkçı pozitivizm; doğrulanabilirlik ilkesinin kendisi de deneyle doğrulanamaz.",
+      "Varoluşçuluk; insanın özü önceden belirlenmiştir.",
+      "Fenomenoloji; bilinç yönelimsel değildir."
+     ],
+     "a": 2,
+     "e": "Metafizik önermeleri anlamsız sayan ve anlamı doğrulanabilirliğe bağlayan tutum mantıkçı pozitivizmdir. Bu ilkeye en bilinen itiraz, ilkenin kendisinin ne analitik ne de deneyle doğrulanabilir olması, yani kendi ölçütüne göre anlamsız düşmesidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir eylemin ahlaki değerini, eylemin kaç kişiye ne kadar fayda ve mutluluk getirdiğine göre ölçen yaklaşım ile eylemin kişiye haz verip vermediğine göre ölçen yaklaşım arasındaki temel fark aşağıdakilerden hangisidir?",
+     "o": [
+      "Faydacılık niyete, hazcılık sonuca bakar.",
+      "Hazcılık evrensel bir ahlak yasası kabul eder; faydacılık etmez.",
+      "Faydacılık Antik Çağ'da, hazcılık 19. yüzyılda doğmuştur.",
+      "İkisi arasında hiçbir fark yoktur; ikisi de egoizmdir.",
+      "Faydacılık mutluluğu toplumsal ölçekte hesaplar; bireysel hazcılık ise yalnızca kişinin kendi hazzını ölçüt alır."
+     ],
+     "a": 4,
+     "e": "Her iki yaklaşım da sonuççudur; ancak faydacılık (Bentham, Mill) en çok sayıda insanın en büyük mutluluğunu ölçüt alır, bireysel hazcılık (Aristippos) ise kişinin kendi hazzını. Kronoloji de tersine verilmiştir: Hazcılık Antik Çağ'da, faydacılık modern dönemde gelişmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Varoluşçu ahlak anlayışına göre aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Ahlaki değerler Tanrı tarafından değişmez biçimde belirlenmiştir.",
+      "Ahlakın amacı en çok sayıda insana en büyük mutluluğu sağlamaktır.",
+      "İnsan, önceden belirlenmiş evrensel değerler olmadan kendi seçimleriyle değer yaratır ve bunun sorumluluğunu taşır.",
+      "Ahlak, toplumun ortak vicdanından türeyen bir olgudur.",
+      "Erdem bilgidir; doğruyu bilen yanlış yapmaz."
+     ],
+     "a": 2,
+     "e": "Sartre'a göre insan özgürlüğe mahkûmdur; değerleri seçimleriyle yaratır ve yalnız kendisinden değil tüm insanlıktan sorumludur. Diğer seçenekler sırasıyla teolojik ahlak, faydacılık, Durkheimcı toplumsal ahlak ve Sokrates'in görüşüdür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki düşünür-estetik görüş eşleştirmelerinden hangisi doğrudur?",
+     "o": [
+      "Platon – Sanat, duyguları arındıran (katharsis) bir etkinliktir.",
+      "Schiller – Sanat, doğanın taklididir.",
+      "Aristoteles – Sanat, kurumsal onayla var olur.",
+      "Tolstoy – Sanatın değeri yalnızca biçimdedir.",
+      "Croce – Sanat bir sezgi ve dışavurumdur."
+     ],
+     "a": 4,
+     "e": "Croce sanatı sezgi-dışavurum olarak görür. Katharsis Aristoteles'e, oyun kuramı Schiller'e, kurumsal kuram Dickie'ye aittir; Tolstoy ise sanatı duyguların aktarılması olarak tanımlar, salt biçimcilik ona yabancıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir sınıfta tartışılan şu soruların hangisi felsefenin 'değer' alanına giren disiplinlerden biriyle ilgili değildir?",
+     "o": [
+      "Adil bir yasa nasıl olmalıdır?",
+      "Nesneler biz algılamasak da var mıdır?",
+      "Yalan söylemek her durumda kötü müdür?",
+      "Bir eseri sanat yapan nedir?",
+      "İnsan neden mutlu olmak ister?"
+     ],
+     "a": 1,
+     "e": "Değer felsefesi (aksiyoloji) ahlak, sanat (estetik), siyaset gibi değer alanlarını kapsar. 'Nesneler algılanmasa da var mıdır?' sorusu ise varlık ve bilgi felsefesinin (realizm-idealizm tartışması) konusudur.",
+     "l": 3
+    },
+    {
+     "q": "Bilgi felsefesinde 'gerekçelendirilmiş doğru inanç' tanımını, gerekçesi doğru olduğu hâlde şans eseri doğruya ulaşılan örneklerle sorgulayan filozof kimdir?",
+     "o": [
+      "Edmund Gettier",
+      "Karl Popper",
+      "Thomas Kuhn",
+      "Immanuel Kant",
+      "William James"
+     ],
+     "a": 0,
+     "e": "Gettier 1963'te yayımladığı kısa makalesinde, gerekçelendirilmiş doğru inancın bilgi için yeterli olmadığını gösteren örnekler sunmuştur. Bu örnekler 'Gettier problemi' olarak anılır.",
+     "l": 3
+    },
+    {
+     "q": "Varlık felsefesinde 'Varlığın ne olduğu sorusunu, bilincin nesnesine yönelişinde ortaya çıkan özleri betimleyerek yanıtlamak gerekir; bunun için dış dünyanın varlığına ilişkin ön kabuller paranteze alınmalıdır.' görüşü hangi yaklaşıma aittir ve temsilcisi kimdir?",
+     "o": [
+      "Varoluşçuluk – Sartre",
+      "Yeni ontoloji – Nicolai Hartmann",
+      "Oluş felsefesi – Bergson",
+      "Fenomenoloji – Husserl",
+      "Mantıkçı pozitivizm – Carnap"
+     ],
+     "a": 3,
+     "e": "Bilincin yönelimselliği, özlerin betimlenmesi ve ön kabullerin paranteze alınması (fenomenolojik indirgeme) Husserl fenomenolojisinin temel öğeleridir. Hartmann varlığı katmanlar hâlinde inceleyen yeni ontolojinin, Bergson oluş ve sezginin, Carnap ise metafiziği anlamsız sayan mantıkçı pozitivizmin temsilcisidir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "fel_mantik",
+   "title": "Mantık",
+   "minutes": 9,
+   "summary": [
+    [
+     "Mantığın konusu ve düşünce ilkeleri",
+     "Mantık, doğru düşünmenin ve geçerli akıl yürütmenin kurallarını inceler; içerikle değil biçimle ilgilenir. Klasik mantığın dört temel ilkesi özdeşlik (A, A'dır), çelişmezlik (A hem A hem A-değil olamaz), üçüncü hâlin imkânsızlığı (A ya B'dir ya B-değil) ve yeter sebep ilkesidir."
+    ],
+    [
+     "Kavram, terim ve tanım",
+     "Kavram, nesnelerin zihindeki genel tasarımıdır; dile getirilmiş hâline terim denir. İçlem kavramın nitelikleri, kaplam kapsadığı nesnelerdir; içlem arttıkça kaplam azalır. Beş tümel cins, tür, ayrım, ana nitelik (hassa) ve ilinektir (araz). İyi bir tanım yakın cins ve ayrımla yapılır; eş kaplamlı, olumlu, döngüsüz ve mecazsız olmalıdır."
+    ],
+    [
+     "Önerme ve önerme türleri",
+     "Önerme doğru ya da yanlış olabilen yargı bildiren cümledir; soru, emir, dilek cümleleri önerme değildir. Nitelik (olumlu-olumsuz) ve nicelik (tümel-tikel) birleşince A (tümel olumlu), E (tümel olumsuz), I (tikel olumlu), O (tikel olumsuz) önermeleri oluşur. Tekil önermeler kıyasta tümel gibi işlem görür."
+    ],
+    [
+     "Dağıtılmışlık ve karşı olma karesi",
+     "A önermesinde yalnız konu, E'de konu ve yüklem, I'da hiçbiri, O'da yalnız yüklem dağıtılmıştır. Karşı olma karesinde A-E karşıt (ikisi birden doğru olamaz), I-O alt karşıt (ikisi birden yanlış olamaz), A-O ve E-I çelişik (biri doğruysa diğeri kesin yanlış), A-I ve E-O altık (tümel doğruysa tikel doğru) ilişkisindedir."
+    ],
+    [
+     "Döndürme ve kıyasın yapısı",
+     "E ve I önermeleri düz döner; A önermesi nicelik kaybıyla (araz yoluyla) I'ya döner; O önermesi dönmez. Kıyas iki öncül ve bir sonuçtan oluşur; sonucun yüklemi büyük terim, konusu küçük terimdir; orta terim yalnız öncüllerde bulunur. Orta terimin yerine göre dört şekil vardır."
+    ],
+    [
+     "Kıyas kuralları",
+     "Kıyasta üç terim olmalı; orta terim en az bir öncülde dağıtılmış olmalı; öncülde dağıtılmamış terim sonuçta dağıtılmış olamaz. İki olumsuz ya da iki tikel öncülden sonuç çıkmaz; sonuç zayıf öncüle uyar (bir öncül olumsuzsa sonuç olumsuz, tikelse tikel). Geçerlilik biçimle, doğruluk içerikle ilgilidir."
+    ],
+    [
+     "Sembolik mantık: bağlaçlar",
+     "Değilleme (¬) değeri tersine çevirir; ve (∧) yalnız iki bileşen doğruysa doğrudur; veya (∨) yalnız ikisi yanlışsa yanlıştır; ise (→) yalnız öncül doğru ve sonuç yanlışken yanlıştır; ancak ve ancak (↔) iki bileşen aynı değeri alınca doğrudur. n önerme değişkenli doğruluk tablosunda 2ⁿ satır bulunur."
+    ],
+    [
+     "Totoloji, çelişme, denklik",
+     "Her satırda doğru olan bileşik önerme totoloji, her satırda yanlış olan çelişmedir; bazen doğru bazen yanlış olana olumsal denir. Önemli denklikler: p → q ≡ ¬p ∨ q ≡ ¬q → ¬p; ¬(p ∧ q) ≡ ¬p ∨ ¬q; ¬(p ∨ q) ≡ ¬p ∧ ¬q (De Morgan); ¬(p → q) ≡ p ∧ ¬q."
+    ],
+    [
+     "Çıkarım kuralları ve akıl yürütme türleri",
+     "Modus ponens (p → q, p ⊢ q), modus tollens (p → q, ¬q ⊢ ¬p), koşullu kıyas (p → q, q → r ⊢ p → r) ve ayrık kıyas (p ∨ q, ¬p ⊢ q) geçerli çıkarımlardır. Sonucu (ardılı) onaylamak ve öncülü olumsuzlamak ise biçimsel hatalardır. Tümdengelim genelden özele, tümevarım özelden genele, analoji benzerlikten benzerliğe gider."
+    ]
+   ],
+   "mustKnow": [
+    "İçlem ile kaplam ters orantılıdır: nitelik eklendikçe kapsam daralır.",
+    "A: konu dağıtılmış; E: konu ve yüklem; I: hiçbiri; O: yalnız yüklem.",
+    "Çelişik önermeler (A-O, E-I) hiçbir zaman aynı değeri almaz.",
+    "Karşıt (A-E) ikisi birden doğru olamaz; alt karşıt (I-O) ikisi birden yanlış olamaz.",
+    "Orta terim en az bir öncülde dağıtılmış olmalı; iki olumsuz veya iki tikel öncülden sonuç çıkmaz.",
+    "p → q yalnız p doğru, q yanlışken yanlıştır.",
+    "p → q ≡ ¬q → ¬p (ters döndürme); ama p → q, q → p'ye denk değildir.",
+    "De Morgan: ¬(p ∧ q) ≡ ¬p ∨ ¬q ve ¬(p ∨ q) ≡ ¬p ∧ ¬q.",
+    "n değişken → 2ⁿ satır; totoloji her satırda doğru, çelişme her satırda yanlış.",
+    "Ardılı onaylama (p → q, q ⊢ p) ve önceli olumsuzlama (p → q, ¬p ⊢ ¬q) geçersizdir."
+   ],
+   "haps": [
+    {
+     "f": "p → q hangi durumda yanlıştır?",
+     "b": "Yalnızca p doğru ve q yanlış olduğunda.",
+     "hot": true
+    },
+    {
+     "f": "A, E, I, O önermelerinde dağıtılmış terimler?",
+     "b": "A: konu; E: konu + yüklem; I: yok; O: yüklem.",
+     "hot": true
+    },
+    {
+     "f": "Modus tollens nedir?",
+     "b": "p → q ve ¬q ise ¬p (sonucu reddederek öncülü reddetme)."
+    },
+    {
+     "f": "Hangi önerme döndürülemez?",
+     "b": "O (tikel olumsuz) önermesi."
+    },
+    {
+     "f": "Beş tümel nelerdir?",
+     "b": "Cins, tür, ayrım (fasıl), ana nitelik (hassa), ilinek (araz)."
+    },
+    {
+     "f": "De Morgan kuralları?",
+     "b": "¬(p ∧ q) ≡ ¬p ∨ ¬q; ¬(p ∨ q) ≡ ¬p ∧ ¬q."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdakilerden hangisi mantık açısından bir önerme değildir?",
+     "o": [
+      "Bütün üçgenlerin iç açıları toplamı 180 derecedir.",
+      "Ankara Türkiye'nin başkentidir.",
+      "Bazı kuşlar uçamaz.",
+      "Lütfen pencereyi kapatır mısın?",
+      "Hiçbir kare beş kenarlı değildir."
+     ],
+     "a": 3,
+     "e": "Önerme doğru ya da yanlış olarak değerlendirilebilen yargı bildiren cümledir. Soru ve rica cümleleri yargı bildirmediği için doğruluk değeri almaz. Diğer seçeneklerin hepsi doğru ya da yanlış olabilen yargılardır.",
+     "l": 1
+    },
+    {
+     "q": "'Canlı – hayvan – memeli – kedi' kavram dizisinde soldan sağa gidildikçe içlem ve kaplam nasıl değişir?",
+     "o": [
+      "İçlem azalır, kaplam artar.",
+      "İçlem artar, kaplam azalır.",
+      "İkisi de artar.",
+      "İkisi de azalır.",
+      "İçlem değişmez, kaplam azalır."
+     ],
+     "a": 1,
+     "e": "Her adımda kavrama yeni nitelikler eklenir (içlem artar), bu niteliklere sahip nesne sayısı azalır (kaplam daralır). İçlem ile kaplam ters orantılıdır.",
+     "l": 1
+    },
+    {
+     "q": "'Bir şey aynı zamanda ve aynı bakımdan hem kendisi hem de kendisinin olumsuzu olamaz.' ifadesi hangi düşünce ilkesini dile getirir?",
+     "o": [
+      "Çelişmezlik ilkesi",
+      "Özdeşlik ilkesi",
+      "Üçüncü hâlin imkânsızlığı ilkesi",
+      "Yeter sebep ilkesi",
+      "Nedensellik ilkesi"
+     ],
+     "a": 0,
+     "e": "Bir şeyin aynı anda hem A hem A-değil olamayacağını söyleyen ilke çelişmezlik ilkesidir. Özdeşlik 'A, A'dır'; üçüncü hâlin imkânsızlığı 'ya A ya A-değil, üçüncüsü yok'; yeter sebep 'her şeyin bir nedeni vardır' der.",
+     "l": 1
+    },
+    {
+     "q": "Aristotelesçi tanım anlayışına göre 'İnsan düşünen bir hayvandır.' tanımında 'düşünen' kavramı hangi tümele karşılık gelir?",
+     "o": [
+      "Cins",
+      "Tür",
+      "Ana nitelik (hassa)",
+      "İlinek (araz)",
+      "Ayrım (fasıl)"
+     ],
+     "a": 4,
+     "e": "Tanım yakın cins + ayrım ile yapılır. 'Hayvan' yakın cinstir; 'düşünen' insanı aynı cinsteki diğer türlerden ayıran özsel niteliktir, yani ayrımdır. 'Gülen' gibi türe özgü ama özden çıkan nitelikler ana nitelik, 'esmer' gibi rastlantısal nitelikler ilinektir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki tanımlardan hangisinde tanım kurallarından biri ihlal edilmemiştir?",
+     "o": [
+      "Karanlık, ışığın olmamasıdır.",
+      "Hayat, bitmeyen bir yolculuktur.",
+      "Kare, dört kenarı ve dört açısı birbirine eşit olan dörtgendir.",
+      "Bilgi, bilinen şeylerin bilgisidir.",
+      "Öğretmen, okulda çalışan kişidir."
+     ],
+     "a": 2,
+     "e": "Kare tanımı yakın cins (dörtgen) ve ayrımla yapılmıştır; tanımlananla eş kaplamlıdır. Karanlık tanımı olumsuzdur, hayat tanımı mecazlıdır, bilgi tanımı döngülüdür (tanımlanan tanımda geçer); öğretmen tanımı ise çok geniştir (okulda çalışan herkes öğretmen değildir).",
+     "l": 2
+    },
+    {
+     "q": "'Bütün metaller iletkendir.' önermesi doğru kabul edildiğinde aşağıdakilerden hangisinin doğruluk değeri kesin olarak doğrudur?",
+     "o": [
+      "Hiçbir metal iletken değildir.",
+      "Bazı metaller iletken değildir.",
+      "Bütün iletkenler metaldir.",
+      "Bazı metaller iletkendir.",
+      "Bazı iletkenler metal değildir."
+     ],
+     "a": 3,
+     "e": "A doğruysa altığı I de doğrudur. Karşıtı E ve çelişiği O yanlıştır. 'Bütün iletkenler metaldir' ve 'Bazı iletkenler metal değildir' önermelerinin konusu farklıdır; verilen bilgiden doğruluk değerleri belirlenemez.",
+     "l": 2
+    },
+    {
+     "q": "'Bazı öğrenciler gözlüklüdür.' önermesi yanlış ise I. 'Bütün öğrenciler gözlüklüdür.' yanlıştır. II. 'Hiçbir öğrenci gözlüklü değildir.' doğrudur. III. 'Bazı öğrenciler gözlüklü değildir.' doğrudur. yargılarından hangileri kesin olarak doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "I yanlışsa çelişiği E doğrudur (II). Tikel yanlışsa tümeli A da yanlıştır (I). I ile O alt karşıttır, ikisi birden yanlış olamaz; I yanlış olduğuna göre O doğrudur (III). Ayrıca E doğruysa altığı O da doğrudur. Üç yargı da kesin doğrudur.",
+     "l": 3
+    },
+    {
+     "q": "'Bütün kelebekler böcektir.' önermesi geçerli biçimde döndürüldüğünde hangi önerme elde edilir?",
+     "o": [
+      "Bütün böcekler kelebektir.",
+      "Hiçbir böcek kelebek değildir.",
+      "Bazı böcekler kelebektir.",
+      "Bazı böcekler kelebek değildir.",
+      "Bazı kelebekler böcek değildir."
+     ],
+     "a": 2,
+     "e": "A önermesinin yüklemi dağıtılmamıştır; düz döndürülürse yüklem konu yerine geçip dağıtılmış olur ve hata doğar. Bu nedenle A önermesi nicelik kaybıyla (araz yoluyla) I önermesine döndürülür: 'Bazı böcekler kelebektir.'",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki önerme türlerinden hangisi geçerli biçimde döndürülemez?",
+     "o": [
+      "Tümel olumsuz (E)",
+      "Tikel olumsuz (O)",
+      "Tikel olumlu (I)",
+      "Tümel olumlu (A)",
+      "Tekil olumlu önerme"
+     ],
+     "a": 1,
+     "e": "O önermesinde konu dağıtılmamış, yüklem dağıtılmıştır. Döndürüldüğünde dağıtılmamış konu, olumsuz önermenin yüklemi olarak dağıtılmış hâle gelir; bu kural ihlali nedeniyle O önermesi döndürülemez. E ve I düz, A ise araz yoluyla döner.",
+     "l": 1
+    },
+    {
+     "q": "'Bütün sanatçılar duyarlıdır. Bazı öğretmenler sanatçıdır. O hâlde bazı öğretmenler duyarlıdır.' kıyasında büyük terim, küçük terim ve orta terim sırasıyla hangileridir?",
+     "o": [
+      "Duyarlı – öğretmen – sanatçı",
+      "Sanatçı – öğretmen – duyarlı",
+      "Öğretmen – duyarlı – sanatçı",
+      "Duyarlı – sanatçı – öğretmen",
+      "Sanatçı – duyarlı – öğretmen"
+     ],
+     "a": 0,
+     "e": "Sonucun yüklemi büyük terimdir (duyarlı), sonucun konusu küçük terimdir (öğretmen), öncüllerde bulunup sonuçta bulunmayan terim orta terimdir (sanatçı).",
+     "l": 1
+    },
+    {
+     "q": "'Bütün kediler memelidir. Bütün köpekler memelidir. O hâlde bütün köpekler kedidir.' kıyası hangi kural ihlal edildiği için geçersizdir?",
+     "o": [
+      "İki olumsuz öncülden sonuç çıkarılmıştır.",
+      "İki tikel öncülden sonuç çıkarılmıştır.",
+      "Kıyasta dört terim vardır.",
+      "Orta terim öncüllerin hiçbirinde dağıtılmamıştır.",
+      "Olumsuz öncülden olumlu sonuç çıkarılmıştır."
+     ],
+     "a": 3,
+     "e": "Orta terim 'memeli', iki öncülde de A önermesinin yüklemi olduğundan dağıtılmamıştır; kediler ve köpekler memeli kümesinin farklı bölümlerinde olabilir. Öncüllerin ikisi de tümel olumludur; terim sayısı üçtür.",
+     "l": 2
+    },
+    {
+     "q": "'Hiçbir balık memeli değildir. Hiçbir memeli solungaçla solumaz.' öncüllerinden geçerli bir sonuç çıkarılamamasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "İki tikel öncülden sonuç çıkmaz.",
+      "İki olumsuz öncülden sonuç çıkmaz.",
+      "Orta terim dağıtılmamıştır.",
+      "Öncüllerde dört terim vardır.",
+      "Büyük terim öncülde dağıtılmamıştır."
+     ],
+     "a": 1,
+     "e": "İki öncül de olumsuzdur; terimler orta terimle bağlantılı değil, ondan dışlanmış olarak verildiği için uç terimler arasında bir ilişki kurulamaz. Orta terim 'memeli' iki E önermesinde de dağıtılmıştır; öncüller tümeldir; terim sayısı üçtür.",
+     "l": 2
+    },
+    {
+     "q": "'Bütün kuşlar uçar. Penguen bir kuştur. O hâlde penguen uçar.' akıl yürütmesi için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Biçim olarak geçersizdir, çünkü sonuç yanlıştır.",
+      "Hem geçerli hem de içerikçe doğrudur.",
+      "Biçim olarak geçerlidir ama öncüllerden biri yanlış olduğu için sonucu yanlıştır.",
+      "Orta terim dağıtılmadığı için geçersizdir.",
+      "Tümevarımsal bir akıl yürütmedir."
+     ],
+     "a": 2,
+     "e": "Kıyas birinci şeklin geçerli bir kalıbına uyar (orta terim 'kuş' büyük öncülde dağıtılmış). Geçerlilik biçimle ilgilidir; 'Bütün kuşlar uçar' öncülü yanlış olduğu için sonuç yanlıştır. Geçerli ama sağlam (doğru öncüllü) olmayan bir akıl yürütmedir.",
+     "l": 3
+    },
+    {
+     "q": "p doğru, q yanlış ve r doğru olduğuna göre aşağıdaki bileşik önermelerden hangisinin doğruluk değeri doğrudur?",
+     "o": [
+      "(p ∧ q) → r",
+      "(p ∨ q) ∧ ¬r",
+      "p ↔ q",
+      "(p → q) ∧ r",
+      "¬(p ∨ r)"
+     ],
+     "a": 0,
+     "e": "(p ∧ q) → r = (1 ∧ 0) → 1 = 0 → 1 = 1. Diğerleri: (1 ∨ 0) ∧ 0 = 0; 1 ↔ 0 = 0; (1 → 0) ∧ 1 = 0 ∧ 1 = 0; ¬(1 ∨ 1) = 0.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki bileşik önermelerden hangisi bir totolojidir?",
+     "o": [
+      "p → (p ∧ q)",
+      "(p ∨ q) → p",
+      "q → (p ∧ q)",
+      "(p → q) → p",
+      "p → (p ∨ q)"
+     ],
+     "a": 4,
+     "e": "p → (p ∨ q): p doğruysa p ∨ q de doğrudur, p yanlışsa koşullu önerme zaten doğrudur; her satırda doğru. p → (p ∧ q) p = 1, q = 0 için; (p ∨ q) → p ve q → (p ∧ q) p = 0, q = 1 için; (p → q) → p ise p = 0 için yanlış olur.",
+     "l": 2
+    },
+    {
+     "q": "Dört farklı önerme değişkeni (p, q, r, s) içeren bir bileşik önermenin doğruluk tablosu kaç satırdan oluşur?",
+     "o": [
+      "16",
+      "8",
+      "4",
+      "12",
+      "32"
+     ],
+     "a": 0,
+     "e": "n değişkenli doğruluk tablosunda satır sayısı 2ⁿ'dir: 2⁴ = 16.",
+     "l": 1
+    },
+    {
+     "q": "'Yağmur yağarsa yollar ıslanır.' önermesine mantıksal olarak denk olan önerme hangisidir?",
+     "o": [
+      "Yollar ıslanmışsa yağmur yağmıştır.",
+      "Yağmur yağmazsa yollar ıslanmaz.",
+      "Yağmur yağar ve yollar ıslanmaz.",
+      "Yollar ıslanmamışsa yağmur yağmamıştır.",
+      "Yağmur yağar ya da yollar ıslanmaz."
+     ],
+     "a": 3,
+     "e": "p → q önermesi ters döndürülmüş hâline (¬q → ¬p) denktir. q → p (dönüşük) ve ¬p → ¬q (karşıt) p → q'ya denk değildir. 'Yağmur yağar ve yollar ıslanmaz' (p ∧ ¬q) ise önermenin değillemesidir.",
+     "l": 1
+    },
+    {
+     "q": "¬(p ∨ q) önermesine denk olan önerme aşağıdakilerden hangisidir?",
+     "o": [
+      "¬p ∨ ¬q",
+      "p ∧ q",
+      "¬p ∧ ¬q",
+      "¬p → q",
+      "p ↔ ¬q"
+     ],
+     "a": 2,
+     "e": "De Morgan kuralına göre 'veya'nın değillemesi, değillenmiş bileşenlerin 've'sidir: ¬(p ∨ q) ≡ ¬p ∧ ¬q. ¬p ∨ ¬q ise ¬(p ∧ q) önermesine denktir.",
+     "l": 1
+    },
+    {
+     "q": "(p ∧ ¬q) → r bileşik önermesinin doğruluk değeri yanlış olduğuna göre p, q ve r'nin doğruluk değerleri sırasıyla hangisidir? (1: doğru, 0: yanlış)",
+     "o": [
+      "1, 1, 0",
+      "1, 0, 0",
+      "0, 0, 0",
+      "1, 0, 1",
+      "0, 1, 0"
+     ],
+     "a": 1,
+     "e": "Koşullu önerme yalnızca öncül doğru, sonuç yanlışken yanlıştır. Sonuç r = 0 olmalı; öncül p ∧ ¬q = 1 olmalı, bunun için p = 1 ve ¬q = 1, yani q = 0. Sonuç: p = 1, q = 0, r = 0.",
+     "l": 2
+    },
+    {
+     "q": "p → q önermesi yanlış ve q ∨ r önermesi doğru olduğuna göre (p ∧ r) ↔ q önermesinin doğruluk değeri nedir?",
+     "o": [
+      "Doğru",
+      "r'nin değeri bilinmediğinden belirlenemez",
+      "p'nin değeri bilinmediğinden belirlenemez",
+      "Hem doğru hem yanlış olabilir",
+      "Yanlış"
+     ],
+     "a": 4,
+     "e": "p → q yanlış ise p = 1, q = 0. q ∨ r doğru ve q = 0 olduğuna göre r = 1. (p ∧ r) ↔ q = (1 ∧ 1) ↔ 0 = 1 ↔ 0 = 0, yani yanlış.",
+     "l": 3
+    },
+    {
+     "q": "Üç değişkenli doğruluk tablosunda (p → q) ∧ r bileşik önermesi kaç satırda doğru değerini alır?",
+     "o": [
+      "4",
+      "2",
+      "3",
+      "5",
+      "6"
+     ],
+     "a": 2,
+     "e": "Tablo 2³ = 8 satırdır. Önermenin doğru olması için r = 1 olmalıdır; bu 4 satırdır. Bu 4 satırda p → q, yalnızca p = 1, q = 0 durumunda yanlıştır; kalan 3 satırda doğrudur. Sonuç: 3 satır.",
+     "l": 3
+    },
+    {
+     "q": "'Eğer bir sayı 6'ya bölünüyorsa 3'e de bölünür. 21 sayısı 3'e bölünür. O hâlde 21 sayısı 6'ya bölünür.' akıl yürütmesindeki hata hangisidir?",
+     "o": [
+      "Öncülü olumsuzlama hatası",
+      "Modus tollens'in yanlış uygulanması",
+      "İki olumsuz öncülden sonuç çıkarma",
+      "Ayrık kıyas hatası",
+      "Sonucu (ardılı) onaylama hatası"
+     ],
+     "a": 4,
+     "e": "Biçim p → q, q ⊢ p'dir. Koşullu önermenin sonucunun doğru olması öncülün doğru olmasını gerektirmez; bu, ardılı onaylama hatasıdır. Örnek bunu açıkça gösterir: 21, 3'e bölünür ama 6'ya bölünmez.",
+     "l": 2
+    },
+    {
+     "q": "'Toplantıya Ayşe ya da Mehmet katılacak. Ayşe katılmadı.' öncüllerinden 'Mehmet katıldı.' sonucuna ulaşılmasını sağlayan çıkarım kuralı hangisidir?",
+     "o": [
+      "Ayrık (ayrışık) kıyas",
+      "Modus ponens",
+      "Modus tollens",
+      "Koşullu (hipotetik) kıyas",
+      "Ekleme (toplama) kuralı"
+     ],
+     "a": 0,
+     "e": "p ∨ q ve ¬p öncüllerinden q çıkarımı ayrık kıyastır (disjunctive syllogism). Modus ponens ve tollens koşullu önermeye dayanır; koşullu kıyas iki koşullu önermeyi zincirler.",
+     "l": 1
+    },
+    {
+     "q": "I. p → q, q → r ⊢ p → r  II. p → q, ¬p ⊢ ¬q  III. p → q, ¬q ⊢ ¬p  çıkarımlarından hangileri geçerlidir?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 3,
+     "e": "I koşullu kıyastır, geçerlidir. III modus tollenstir, geçerlidir. II öncülü olumsuzlama hatasıdır: p = 0, q = 1 iken öncüller doğru, sonuç ¬q yanlış olur; geçersizdir.",
+     "l": 3
+    },
+    {
+     "q": "'Ali derse çalışmazsa ve devamsızlık yaparsa sınıfta kalır.' önermesi p: Ali derse çalışır, q: Ali devamsızlık yapar, r: Ali sınıfta kalır biçiminde simgeleştirildiğinde hangisi elde edilir?",
+     "o": [
+      "¬(p ∧ q) → r",
+      "(¬p ∧ q) → r",
+      "(¬p ∨ q) → r",
+      "¬p ∧ (q → r)",
+      "r → (¬p ∧ q)"
+     ],
+     "a": 1,
+     "e": "Koşul kısmı 'çalışmaz ve devamsızlık yapar' = ¬p ∧ q; sonuç r'dir. Değilleme yalnız p'ye uygulanır, ¬(p ∧ q) ise iki bileşeni birlikte değiller ve anlamı değiştirir. r → (…) ise koşulun yönünü tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki bileşik önermelerden hangisi bir çelişmedir (her durumda yanlıştır)?",
+     "o": [
+      "(p ∧ q) → p",
+      "p ∨ (q ∧ ¬q)",
+      "(p ↔ q) ∨ (p ↔ ¬q)",
+      "¬p → (p → q)",
+      "(p → q) ∧ (p ∧ ¬q)"
+     ],
+     "a": 4,
+     "e": "p ∧ ¬q, p → q'nun değillemesidir; bir önerme ile değillemesinin 've' ile bağlanması her durumda yanlıştır. (p ∧ q) → p, (p ↔ q) ∨ (p ↔ ¬q) ve ¬p → (p → q) totolojidir; p ∨ (q ∧ ¬q) ise p'ye denk olup olumsaldır.",
+     "l": 3
+    },
+    {
+     "q": "Bir araştırmacı yüzlerce kuğu gözlemleyip hepsinin beyaz olduğunu görünce 'Bütün kuğular beyazdır.' sonucuna varıyor. Bu akıl yürütme türü ve temel zayıflığı aşağıdakilerin hangisinde birlikte doğru verilmiştir?",
+     "o": [
+      "Tümevarım; gözlenmemiş tek bir siyah kuğu genellemeyi çürütebilir, sonuç kesin değil olasıdır.",
+      "Tümdengelim; sonuç öncüllerden zorunlu olarak çıkar.",
+      "Analoji; iki farklı nesne arasındaki benzerlikten yola çıkar.",
+      "Tümdengelim; orta terim dağıtılmamıştır.",
+      "Tümevarım; sonuç kesin ve zorunludur."
+     ],
+     "a": 0,
+     "e": "Tikel gözlemlerden genel bir yargıya varmak tümevarımdır. Eksik tümevarımın sonucu olasılıklıdır; gözlenmemiş tek bir karşı örnek (siyah kuğu) genellemeyi yanlışlar. Tümdengelimde sonuç zorunludur; analoji ise iki tikel arasındaki benzerliğe dayanır.",
+     "l": 3
+    },
+    {
+     "q": "Bir tartışmada 'Bu ekonomik modeli öneren kişi daha önce iflas etmiş biridir; dolayısıyla modeli kesinlikle hatalıdır.' denmesi hangi akıl yürütme yanlışına örnektir?",
+     "o": [
+      "Otoriteye başvurma",
+      "Kaygan zemin",
+      "Kişiye saldırı (ad hominem)",
+      "Yanlış ikilem",
+      "Döngüsel akıl yürütme"
+     ],
+     "a": 2,
+     "e": "Argümanın içeriği yerine onu öne süren kişinin özellikleri hedef alınmıştır; bu ad hominem yanlışıdır. Otoriteye başvurma bir görüşü yalnızca otoritenin söylemesiyle doğru saymak, yanlış ikilem seçenekleri yapay biçimde ikiye indirmek, döngüsel akıl yürütme sonucu öncülde varsaymaktır.",
+     "l": 1
+    },
+    {
+     "q": "'Bütün M, P'dir. Bazı S, M değildir. O hâlde bazı S, P değildir.' kıyası için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Orta terim dağıtılmadığı için kıyas geçersizdir.",
+      "İki olumsuz öncül bulunduğu için kıyas geçersizdir.",
+      "Kıyas geçerlidir; birinci şeklin bir kalıbıdır.",
+      "Büyük terim P, sonuçta dağıtılmış olduğu hâlde öncülde dağıtılmamıştır; kıyas geçersizdir.",
+      "Kıyas geçerlidir; çünkü sonuç zayıf öncüle uymuştur."
+     ],
+     "a": 3,
+     "e": "Sonuç O önermesidir ve yüklemi P dağıtılmıştır. P, büyük öncülde (A önermesi) yüklem olduğu için dağıtılmamıştır. Öncülde dağıtılmamış bir terim sonuçta dağıtılamayacağından kıyas geçersizdir (büyük terimin usulsüz kullanımı). Orta terim M ise büyük öncülde konu olarak dağıtılmıştır; yalnız bir öncül olumsuzdur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki kavram çiftlerinden hangisi 'çelişik' kavramlara örnektir?",
+     "o": [
+      "Siyah – beyaz",
+      "Canlı – cansız",
+      "Sıcak – soğuk",
+      "Büyük – küçük",
+      "Zengin – yoksul"
+     ],
+     "a": 1,
+     "e": "Çelişik kavramlar arasında üçüncü bir hâl yoktur: Bir şey ya canlıdır ya cansızdır. Siyah-beyaz, sıcak-soğuk, büyük-küçük, zengin-yoksul ise karşıt kavramlardır; aralarında gri, ılık, orta büyüklükte, orta hâlli gibi ara durumlar bulunur.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "fel_psikoloji",
+   "title": "Psikoloji",
+   "minutes": 8,
+   "summary": [
+    [
+     "Psikolojinin bilimsel yöntemi",
+     "Psikoloji davranışı ve zihinsel süreçleri bilimsel yöntemle inceler. Deneyde bağımsız değişken araştırmacının değiştirdiği, bağımlı değişken ölçülen değişkendir; kontrol grubu karşılaştırma sağlar. Korelasyon iki değişkenin birlikte değişimini gösterir ama nedensellik kanıtlamaz; gözlem, vaka incelemesi ve anket betimleyici yöntemlerdir."
+    ],
+    [
+     "Psikoloji ekolleri",
+     "Wundt 1879'da Leipzig'de ilk psikoloji laboratuvarını kurmuş; yapısalcılık içebakışla bilincin öğelerini aramıştır. İşlevselcilik (James) bilincin uyum işlevini, davranışçılık (Watson, Skinner) gözlenebilir davranışı, Gestalt (Wertheimer, Köhler, Koffka) bütünün parçaların toplamından fazla olduğunu, psikanaliz (Freud) bilinçdışını, hümanizm (Maslow, Rogers) kendini gerçekleştirmeyi, bilişsel yaklaşım zihinsel süreçleri vurgular."
+    ],
+    [
+     "Duyum ve algı",
+     "Duyum, uyarıcının duyu organlarınca alınmasıdır; algı bu verinin örgütlenip anlamlandırılmasıdır. Mutlak eşik bir uyarıcının algılanabildiği en düşük şiddet, ayırt etme eşiği iki uyarıcı arasındaki fark edilebilen en küçük farktır; Weber yasasına göre bu fark uyarıcı şiddetiyle orantılıdır. Gestalt algı ilkeleri: şekil-zemin, yakınlık, benzerlik, kapalılık, süreklilik."
+    ],
+    [
+     "Klasik ve edimsel koşullanma",
+     "Pavlov'un klasik koşullanmasında nötr uyarıcı koşulsuz uyarıcıyla eşleşerek koşullu uyarıcı olur ve koşullu tepki doğurur; sönme, kendiliğinden geri gelme, genelleme ve ayırt etme temel süreçlerdir. Skinner'in edimsel koşullanmasında davranış sonuçlarıyla şekillenir: olumlu pekiştirme hoş uyarıcı ekler, olumsuz pekiştirme itici uyarıcıyı kaldırır; ikisi de davranışı artırır. Ceza davranışı azaltır."
+    ],
+    [
+     "Bilişsel ve sosyal öğrenme",
+     "Bandura'nın sosyal öğrenme kuramında model alma dikkat, hatırlama (akılda tutma), uygulama (yeniden üretme) ve güdülenme süreçlerinden geçer; dolaylı pekiştirme ve öz yeterlik temel kavramlardır. Köhler şempanzelerle kavrayış (içgörü) yoluyla öğrenmeyi, Tolman bilişsel harita ve örtük öğrenmeyi göstermiştir."
+    ],
+    [
+     "Bellek ve unutma",
+     "Atkinson-Shiffrin modelinde bilgi duyusal bellekten kısa süreli belleğe (yaklaşık 7 ± 2 birim, kısa süre), oradan uzun süreli belleğe geçer. Uzun süreli bellek açık (anısal ve anlamsal) ve örtük (işlemsel, koşullanma, hazırlama) belleklerden oluşur. Unutma bozulma, ket vurma (ileriye ve geriye ket vurma), bastırma ve geri getirme başarısızlığıyla açıklanır; Ebbinghaus unutmanın başta hızlı olduğunu göstermiştir."
+    ],
+    [
+     "Güdülenme ve duygu",
+     "Güdü davranışı başlatan, yönlendiren ve sürdüren güçtür; içsel ve dışsal güdüler ayrılır. Maslow'un hiyerarşisi fizyolojik, güvenlik, ait olma-sevgi, saygı ve kendini gerçekleştirme ihtiyaçlarından oluşur. Lewin çatışmaları yaklaşma-yaklaşma, kaçınma-kaçınma ve yaklaşma-kaçınma olarak sınıflar; Yerkes-Dodson yasasına göre orta düzey uyarılmışlık performansı en yükseğe çıkarır."
+    ],
+    [
+     "Kişilik kuramları",
+     "Freud kişiliği id (haz ilkesi), ego (gerçeklik ilkesi) ve süperego (ahlak ilkesi) yapılarıyla açıklar; ego kaygıyla başa çıkmak için savunma mekanizmalarına başvurur. Jung içe ve dışa dönüklüğü, kolektif bilinçdışını; Adler aşağılık duygusunu; Rogers benlik kavramını ve koşulsuz olumlu kabulü; özellik kuramları (Allport, Beş Faktör) ölçülebilir kişilik özelliklerini vurgular."
+    ],
+    [
+     "Sosyal psikoloji",
+     "Asch grup baskısı altında uymayı, Milgram otoriteye itaati, Festinger bilişsel çelişkiyi (uyumsuzluk) incelemiştir. Temel yükleme hatası başkalarının davranışını kişisel özelliklere bağlama eğilimidir. Seyirci etkisi, kalabalıkta yardım olasılığının azalmasıdır; sosyal kaytarma grupta bireysel çabanın düşmesi, grup düşüncesi uyum adına eleştirel değerlendirmenin bastırılmasıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Bağımsız değişken manipüle edilir, bağımlı değişken ölçülür; korelasyon nedensellik değildir.",
+    "Wundt 1879 Leipzig: ilk psikoloji laboratuvarı; yöntemi içebakış.",
+    "Gestalt: bütün parçaların toplamından fazladır; algıda şekil-zemin, yakınlık, benzerlik, kapalılık.",
+    "Weber yasası: ayırt etme eşiği, standart uyarıcının şiddetiyle orantılıdır.",
+    "Olumsuz pekiştirme ceza değildir; itici uyarıcı kaldırılır ve davranış artar.",
+    "Değişken oranlı tarife sönmeye en dirençli pekiştirme tarifesidir.",
+    "İleriye ket vurma: eski öğrenme yeniyi bozar; geriye ket vurma: yeni öğrenme eskiyi bozar.",
+    "Freud: id haz, ego gerçeklik, süperego ahlak ilkesiyle işler.",
+    "Maslow: fizyolojik → güvenlik → ait olma-sevgi → saygı → kendini gerçekleştirme.",
+    "Asch: uyma; Milgram: itaat; Festinger: bilişsel çelişki; seyirci etkisi: kalabalık yardımı azaltır."
+   ],
+   "haps": [
+    {
+     "f": "Olumsuz pekiştirme ile ceza farkı?",
+     "b": "Olumsuz pekiştirmede itici uyarıcı kaldırılır, davranış artar; cezada davranış azalır.",
+     "hot": true
+    },
+    {
+     "f": "İleriye ket vurma nedir?",
+     "b": "Önceki öğrenmelerin yeni öğrenilenin hatırlanmasını zorlaştırması."
+    },
+    {
+     "f": "Yerkes-Dodson yasası?",
+     "b": "Performans orta düzey uyarılmışlıkta en yüksektir; zor görevde optimum düzey daha düşüktür."
+    },
+    {
+     "f": "Yansıtma (projeksiyon) savunma mekanizması?",
+     "b": "Kişinin kabul edemediği duygu ya da dürtüyü başkasına yüklemesi.",
+     "hot": true
+    },
+    {
+     "f": "Bandura'ya göre model almanın dört süreci?",
+     "b": "Dikkat, hatırlama (akılda tutma), uygulama (yeniden üretme), güdülenme."
+    },
+    {
+     "f": "Temel yükleme hatası?",
+     "b": "Başkalarının davranışını durumsal etkenleri göz ardı edip kişilik özelliklerine bağlama."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir araştırmacı, uyku süresinin sınav başarısına etkisini incelemek için öğrencileri 4, 6 ve 8 saat uyuyan gruplara ayırıyor ve ertesi gün matematik testi uyguluyor. Bu araştırmada bağımlı değişken hangisidir?",
+     "o": [
+      "Uyku süresi",
+      "Matematik testi puanı",
+      "Öğrencilerin yaşı",
+      "Grupların sayısı",
+      "Araştırmacının beklentisi"
+     ],
+     "a": 1,
+     "e": "Bağımlı değişken, bağımsız değişkenin etkisiyle değişip değişmediği ölçülen değişkendir: test puanı. Uyku süresi araştırmacının düzenlediği bağımsız değişkendir; yaş kontrol edilmesi gereken bir değişken olabilir.",
+     "l": 1
+    },
+    {
+     "q": "Bir çalışmada dondurma satışları ile boğulma vakaları arasında güçlü pozitif bir ilişki bulunmuştur. Bu bulgudan çıkarılabilecek en doğru sonuç hangisidir?",
+     "o": [
+      "Dondurma yemek boğulmalara neden olur.",
+      "Boğulma vakaları dondurma satışlarını artırır.",
+      "İki değişken birlikte değişmektedir; ancak bu ilişki nedensellik kanıtlamaz, sıcak hava gibi üçüncü bir değişken etkili olabilir.",
+      "İki değişken arasında ilişki yoktur.",
+      "Bu bulgu deneysel yöntemle elde edilmiştir."
+     ],
+     "a": 2,
+     "e": "Korelasyon iki değişkenin birlikte değişimini gösterir ama yönü ve nedeni belirtmez. Burada mevsim ve sıcaklık gibi bir üçüncü değişken hem dondurma tüketimini hem yüzme etkinliğini artırır. Değişken manipüle edilmediği için yöntem deneysel değil, ilişkiseldir.",
+     "l": 2
+    },
+    {
+     "q": "Psikolojiyi bağımsız bir bilim olarak başlatan, ilk psikoloji laboratuvarını kuran ve içebakış yöntemini kullanan düşünür kimdir?",
+     "o": [
+      "William James",
+      "John B. Watson",
+      "Sigmund Freud",
+      "Max Wertheimer",
+      "Wilhelm Wundt"
+     ],
+     "a": 4,
+     "e": "Wundt 1879'da Leipzig'de ilk psikoloji laboratuvarını kurmuş, bilincin öğelerini eğitilmiş deneklerin içebakışıyla incelemiştir. James işlevselciliğin, Watson davranışçılığın, Freud psikanalizin, Wertheimer Gestalt'ın kurucusudur.",
+     "l": 1
+    },
+    {
+     "q": "Bilincin içeriğini değil, bilincin organizmanın çevreye uyumunda nasıl işe yaradığını incelemeyi amaçlayan ekol hangisidir?",
+     "o": [
+      "İşlevselcilik",
+      "Yapısalcılık",
+      "Davranışçılık",
+      "Psikanaliz",
+      "Gestalt"
+     ],
+     "a": 0,
+     "e": "İşlevselcilik (William James, Dewey) Darwin'in etkisiyle zihnin uyum işlevine odaklanır. Yapısalcılık bilincin öğelerini, davranışçılık yalnızca gözlenebilir davranışı, psikanaliz bilinçdışını, Gestalt algının bütünlüğünü inceler.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki ekol-temel kavram eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Psikanaliz – Bilinçdışı",
+      "Hümanist yaklaşım – Kendini gerçekleştirme",
+      "Davranışçılık – Gözlenebilir davranış",
+      "Gestalt – Uyarıcı-tepki bağı",
+      "Bilişsel yaklaşım – Bilgi işleme"
+     ],
+     "a": 3,
+     "e": "Uyarıcı-tepki (U-T) bağı davranışçılığın kavramıdır. Gestalt ekolü algının ve düşüncenin parçalara indirgenemeyeceğini, bütünün parçaların toplamından fazla olduğunu savunur.",
+     "l": 1
+    },
+    {
+     "q": "Bir kişi elinde 100 gramlık bir ağırlık tutarken, farkı fark edebilmesi için ağırlığın en az 2 gram artması gerekiyor. Weber yasasına göre aynı kişi 400 gramlık bir ağırlık tutarken farkı fark etmesi için en az kaç gramlık artış gerekir?",
+     "o": [
+      "2 gram",
+      "4 gram",
+      "6 gram",
+      "8 gram",
+      "16 gram"
+     ],
+     "a": 3,
+     "e": "Weber yasasına göre ayırt etme eşiği standart uyarıcının sabit bir oranıdır: 2 / 100 = 0,02. 400 × 0,02 = 8 gram. Eşik mutlak bir miktar değil, orandır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci yerdeki kesik çizgilerle çizilmiş bir daireyi tam bir daire olarak algılıyor. Bu durum hangi Gestalt algı ilkesiyle açıklanır?",
+     "o": [
+      "Kapalılık (tamamlama)",
+      "Yakınlık",
+      "Benzerlik",
+      "Şekil-zemin",
+      "Algısal değişmezlik"
+     ],
+     "a": 0,
+     "e": "Kapalılık ilkesine göre zihin eksik ya da kesik şekilleri tamamlayarak bütün olarak algılar. Yakınlık birbirine yakın öğeleri, benzerlik benzer öğeleri gruplamadır; şekil-zemin bir öğeyi arka plandan ayırmadır; değişmezlik ise uzaklık ve açı değişse de nesnenin aynı algılanmasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Uzaklaşan bir arkadaşının retinadaki görüntüsü küçüldüğü hâlde onu küçülüyormuş gibi değil, aynı boyda algılamamız neyle açıklanır?",
+     "o": [
+      "Mutlak eşik",
+      "Duyusal uyum",
+      "Büyüklük değişmezliği",
+      "Seçici dikkat",
+      "Hareket yanılsaması"
+     ],
+     "a": 2,
+     "e": "Algısal değişmezlik; büyüklük, biçim, renk ve parlaklıkta koşullar değişse de nesnenin aynı algılanmasıdır. Burada büyüklük değişmezliği vardır. Duyusal uyum, sürekli uyarıcıya karşı duyarlılığın azalmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Pavlov'un deneyinde, zil sesi defalarca yiyecekle birlikte verildikten sonra köpeğin yalnızca zil sesine salya salgılaması durumunda zil sesi ve salya salgılama sırasıyla nedir?",
+     "o": [
+      "Koşulsuz uyarıcı – koşulsuz tepki",
+      "Koşullu uyarıcı – koşullu tepki",
+      "Koşullu uyarıcı – koşulsuz tepki",
+      "Nötr uyarıcı – koşullu tepki",
+      "Koşulsuz uyarıcı – koşullu tepki"
+     ],
+     "a": 1,
+     "e": "Başlangıçta nötr olan zil, yiyecekle (koşulsuz uyarıcı) eşleşerek koşullu uyarıcıya dönüşür; ona verilen salya tepkisi de öğrenilmiş olduğu için koşullu tepkidir. Yiyeceğe verilen doğal salya ise koşulsuz tepkidir.",
+     "l": 1
+    },
+    {
+     "q": "Bir çocuk, bir kez beyaz önlüklü bir hemşire tarafından iğne yapıldıktan sonra beyaz önlük giyen herkesten, hatta beyaz önlüklü bir berberden de korkmaya başlıyor. Bu durum klasik koşullanmadaki hangi süreçle açıklanır?",
+     "o": [
+      "Ayırt etme",
+      "Sönme",
+      "Kendiliğinden geri gelme",
+      "Şekillendirme",
+      "Uyarıcı genellemesi"
+     ],
+     "a": 4,
+     "e": "Koşullu uyarıcıya benzeyen uyarıcılara da koşullu tepki verilmesi genellemedir. Ayırt etme benzer uyarıcılardan yalnızca koşullu olanına tepki vermektir; sönme pekiştirilmeyen tepkinin zayıflaması, kendiliğinden geri gelme sönmüş tepkinin bir süre sonra yeniden ortaya çıkmasıdır. Şekillendirme edimsel koşullanmaya aittir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen, ödevlerini eksiksiz yapan öğrencilerin o haftaki ek ev ödevini kaldırıyor; bunun sonucunda öğrencilerin ödev yapma davranışı artıyor. Öğretmenin uyguladığı işlem hangisidir?",
+     "o": [
+      "Olumlu pekiştirme",
+      "Birinci tür (olumlu) ceza",
+      "İkinci tür (olumsuz) ceza",
+      "Olumsuz pekiştirme",
+      "Sönme"
+     ],
+     "a": 3,
+     "e": "Hoşa gitmeyen bir uyarıcı (ek ödev) ortamdan kaldırılarak davranış artırılmıştır; bu olumsuz pekiştirmedir. Olumlu pekiştirme hoşa giden uyarıcı ekler. Cezalar davranışı azaltmayı amaçlar; burada davranış artmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Edimsel koşullanmada, pekiştirmenin ne zaman geleceği tahmin edilemediği için sönmeye en dirençli davranışı oluşturan pekiştirme tarifesi hangisidir?",
+     "o": [
+      "Sabit oranlı tarife",
+      "Sabit aralıklı tarife",
+      "Sürekli pekiştirme",
+      "Sabit süreli tarife",
+      "Değişken oranlı tarife"
+     ],
+     "a": 4,
+     "e": "Değişken oranlı tarifede pekiştirme belirsiz sayıda tepkiden sonra gelir (ör. şans oyunları); birey her tepkinin ödül getirebileceğini düşündüğü için davranış uzun süre sürer. Sürekli pekiştirme hızlı öğretir ama sönme de hızlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Ağabeyinin derste söz alıp öğretmeninden övgü aldığını gören bir çocuğun kendi sınıfında da söz almaya başlaması Bandura'nın kuramındaki hangi kavramla açıklanır?",
+     "o": [
+      "Kendiliğinden geri gelme",
+      "Dolaylı (vicarious) pekiştirme",
+      "Ayırt etme",
+      "İleriye ket vurma",
+      "Kavrayış (içgörü)"
+     ],
+     "a": 1,
+     "e": "Başkasının davranışının ödüllendirildiğini gözlemek gözlemcinin aynı davranışı yapma olasılığını artırır; bu dolaylı pekiştirmedir. Kavrayış Köhler'in, ket vurma bellek kuramlarının, kendiliğinden geri gelme ve ayırt etme klasik koşullanmanın kavramlarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Köhler'in, kafesin dışındaki muza uzanamayan şempanzenin bir süre durduktan sonra iki sopayı birleştirerek muzu alması deneyi aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "Deneme-yanılma yoluyla kademeli öğrenme",
+      "Klasik koşullanma yoluyla öğrenme",
+      "Problemin ögeleri arasındaki ilişkinin birden kavranmasıyla öğrenme (içgörü)",
+      "Model alarak öğrenme",
+      "Olumsuz pekiştirmeyle öğrenme"
+     ],
+     "a": 2,
+     "e": "Köhler'in Gestalt temelli deneyleri, çözümün kademeli deneme-yanılmayla değil, durumun bütün olarak yeniden örgütlenmesi ve ani bir kavrayışla (aha deneyimi) bulunduğunu gösterir. Deneme-yanılma Thorndike'ın yaklaşımıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir telefon numarasını tekrar etmeden yalnızca birkaç saniye aklında tutabilen ve aynı anda ancak sınırlı sayıda bilgiyi işleyebilen bellek sistemi hangisidir?",
+     "o": [
+      "Kısa süreli (çalışma) bellek",
+      "Duyusal bellek",
+      "Uzun süreli anısal bellek",
+      "İşlemsel bellek",
+      "Anlamsal bellek"
+     ],
+     "a": 0,
+     "e": "Kısa süreli bellek sınırlı kapasiteli (yaklaşık 7 ± 2 birim) ve kısa süreli bir sistemdir; tekrar yapılmazsa bilgi kısa sürede kaybolur. Duyusal bellek çok kısa süreli ama geniş kapasitelidir; uzun süreli bellek türleri kalıcıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bisiklet sürmeyi bilen birinin bunu nasıl yaptığını sözle tam olarak anlatamaması, bu bilginin uzun süreli belleğin hangi bölümünde depolandığını gösterir?",
+     "o": [
+      "Anısal (epizodik) bellek",
+      "Anlamsal bellek",
+      "İşlemsel (örtük) bellek",
+      "Duyusal bellek",
+      "Kısa süreli bellek"
+     ],
+     "a": 2,
+     "e": "Beceri ve alışkanlıklar, bilinçli olarak dile getirilemeyen örtük belleğin işlemsel bölümünde saklanır. Anısal bellek kişisel yaşantıları (ilk okul günü), anlamsal bellek genel bilgileri (başkentler, kavramlar) tutar; bunlar açık bellektir.",
+     "l": 2
+    },
+    {
+     "q": "Yeni bir telefon numarası öğrenen kişinin eski numarasını hatırlamakta zorlanması hangi unutma türüne örnektir?",
+     "o": [
+      "Geriye ket vurma",
+      "İleriye ket vurma",
+      "Bastırma",
+      "Bozulma (iz silinmesi)",
+      "Bilgiyi kodlamama"
+     ],
+     "a": 0,
+     "e": "Yeni öğrenilen bilgi eski bilginin hatırlanmasını engelliyorsa geriye ket vurmadır. Eski bilginin yeniyi engellemesi ileriye ket vurmadır (ör. eski numarayı yazmaya devam etmek).",
+     "l": 3
+    },
+    {
+     "q": "Ebbinghaus'un anlamsız hecelerle yaptığı çalışmalarda elde ettiği unutma eğrisi, unutmanın zamana göre seyri hakkında ne gösterir?",
+     "o": [
+      "Unutma zamanla düzenli ve sabit hızda ilerler.",
+      "Unutma ilk günlerde yavaş, sonra hızlıdır.",
+      "Anlamsız heceler hiç unutulmaz.",
+      "Unutma yalnızca bilinçdışı nedenlerle olur.",
+      "Unutma öğrenmeden hemen sonra hızlıdır, zamanla yavaşlar."
+     ],
+     "a": 4,
+     "e": "Unutma eğrisi başta dik düşer (ilk saatlerde ve günde büyük kayıp), sonra yatıklaşır. Bu yüzden öğrenmenin hemen ardından yapılan tekrarlar en etkilidir; aralıklı tekrar unutmayı azaltır.",
+     "l": 1
+    },
+    {
+     "q": "Uzun bir kelime listesini okuyan katılımcıların listenin başındaki ve sonundaki kelimeleri ortadakilerden daha iyi hatırlaması nasıl adlandırılır?",
+     "o": [
+      "Hazırlama (priming) etkisi",
+      "Dilinin ucunda olma durumu",
+      "Ket vurma",
+      "Dizi konum etkisi",
+      "Duyusal uyum"
+     ],
+     "a": 3,
+     "e": "Dizi konum etkisi, ilk öğelerin uzun süreli belleğe aktarılabilmesi (ilklik etkisi) ve son öğelerin hâlâ kısa süreli bellekte bulunması (sonluk etkisi) ile açıklanır; ortadaki öğeler daha az hatırlanır.",
+     "l": 2
+    },
+    {
+     "q": "Maslow'un ihtiyaçlar hiyerarşisinde alttan üste doğru sıralama aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Güvenlik – fizyolojik – saygı – ait olma ve sevgi – kendini gerçekleştirme",
+      "Fizyolojik – güvenlik – ait olma ve sevgi – saygı – kendini gerçekleştirme",
+      "Fizyolojik – ait olma ve sevgi – güvenlik – saygı – kendini gerçekleştirme",
+      "Fizyolojik – güvenlik – saygı – ait olma ve sevgi – kendini gerçekleştirme",
+      "Kendini gerçekleştirme – saygı – ait olma ve sevgi – güvenlik – fizyolojik"
+     ],
+     "a": 1,
+     "e": "Maslow'a göre temel düzeydeki ihtiyaçlar büyük ölçüde karşılanmadan üst düzey ihtiyaçlar belirleyici olmaz. Sıra: fizyolojik, güvenlik, ait olma-sevgi, saygı, kendini gerçekleştirme. 'Kendini gerçekleştirme' ile başlayan seçenek doğru öğeleri tersten (üstten alta) verir.",
+     "l": 1
+    },
+    {
+     "q": "Sevdiği iki üniversiteden aynı anda kabul alan ve hangisini seçeceğine karar veremeyen bir öğrencinin yaşadığı çatışma türü hangisidir?",
+     "o": [
+      "Kaçınma-kaçınma çatışması",
+      "Yaklaşma-kaçınma çatışması",
+      "Çifte yaklaşma-kaçınma çatışması",
+      "Rol çatışması",
+      "Yaklaşma-yaklaşma çatışması"
+     ],
+     "a": 4,
+     "e": "İki çekici hedef arasında seçim yapmak yaklaşma-yaklaşma çatışmasıdır ve genellikle en kolay çözülendir. Kaçınma-kaçınma iki istenmeyen seçenek, yaklaşma-kaçınma hem çekici hem itici yönleri olan tek hedef içerir.",
+     "l": 1
+    },
+    {
+     "q": "Yerkes-Dodson yasasına göre uyarılmışlık düzeyi ile performans arasındaki ilişkiye dair hangisi doğrudur?",
+     "o": [
+      "Uyarılmışlık arttıkça performans sürekli artar.",
+      "Uyarılmışlık arttıkça performans sürekli azalır.",
+      "Uyarılmışlık ile performans arasında ilişki yoktur.",
+      "Performans orta düzey uyarılmışlıkta en yüksektir; çok düşük ve çok yüksek uyarılmışlık performansı düşürür.",
+      "Zor görevlerde en iyi performans en yüksek uyarılmışlıkta görülür."
+     ],
+     "a": 3,
+     "e": "İlişki ters U biçimindedir: Orta düzey uyarılmışlık en iyi performansı verir. Karmaşık ve zor görevlerde en uygun uyarılmışlık düzeyi, kolay görevlere göre daha düşüktür; bu nedenle 'zor görevlerde en iyi performans en yüksek uyarılmışlıkta görülür' ifadesi yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Freud'un kişilik yapısında haz ilkesine göre işleyen, doğuştan gelen ve dürtülerin hemen doyurulmasını isteyen yapı hangisidir?",
+     "o": [
+      "Ego",
+      "Süperego",
+      "İd",
+      "Ego ideali",
+      "Bilinç öncesi"
+     ],
+     "a": 2,
+     "e": "İd bilinçdışı, doğuştan gelen ve haz ilkesine göre işleyen yapıdır. Ego gerçeklik ilkesine göre id ile süperego ve dış dünya arasında denge kurar; süperego toplumsal ve ahlaki kuralları içselleştiren vicdan yapısıdır.",
+     "l": 1
+    },
+    {
+     "q": "Sınavda başarısız olan bir öğrencinin 'Zaten bu ders hayatta hiçbir işime yaramayacaktı.' demesi hangi savunma mekanizmasına örnektir?",
+     "o": [
+      "Mantığa bürüme (rasyonalizasyon)",
+      "Yansıtma",
+      "Bastırma",
+      "Yüceltme",
+      "Gerileme"
+     ],
+     "a": 0,
+     "e": "Başarısızlığın yarattığı kaygıyı, kabul edilebilir ama gerçek nedeni gizleyen bir açıklamayla azaltmak mantığa bürümedir ('kedi uzanamadığı ciğere mundar der'). Yansıtma kendi dürtüsünü başkasına yüklemek, yüceltme dürtüyü toplumca değerli bir etkinliğe yönlendirmek, gerileme önceki gelişim dönemine ait davranışlara dönmektir.",
+     "l": 2
+    },
+    {
+     "q": "I. Jung – Kolektif bilinçdışı ve arketipler  II. Adler – Aşağılık duygusu ve üstünlük çabası  III. Rogers – Koşulsuz olumlu kabul  IV. Skinner – Ego savunma mekanizmaları  Yukarıdaki kuramcı-kavram eşleştirmelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "I ve IV",
+      "II ve III",
+      "I, II ve III",
+      "II, III ve IV"
+     ],
+     "a": 3,
+     "e": "Jung kolektif bilinçdışını, Adler aşağılık duygusunu, Rogers koşulsuz olumlu kabulü öne çıkarır. Savunma mekanizmaları psikanalitik bir kavramdır (Freud, Anna Freud); davranışçı Skinner içsel yapıları açıklama birimi olarak kullanmaz. IV yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Asch'in deneyinde katılımcıların bir kısmının, açıkça yanlış olduğu hâlde grubun çoğunluğunun verdiği cevaba katılması hangi kavramla açıklanır?",
+     "o": [
+      "İtaat",
+      "Uyma (konformite)",
+      "Sosyal kolaylaştırma",
+      "Seyirci etkisi",
+      "Bilişsel çelişki"
+     ],
+     "a": 1,
+     "e": "Asch'in çizgi uzunluğu deneyi grup baskısı karşısında uymayı gösterir. İtaat, otorite figürünün doğrudan emrine boyun eğmektir (Milgram). Sosyal kolaylaştırma başkalarının varlığında basit görevlerde performansın artmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Sigara içmenin zararlı olduğunu bilen ama sigara içmeye devam eden bir kişinin 'Dedem de içiyordu ve doksan yaşına kadar yaşadı.' diyerek kendini rahatlatması Festinger'in hangi kavramıyla açıklanır?",
+     "o": [
+      "Temel yükleme hatası",
+      "Grup düşüncesi",
+      "Bilişsel çelişki (uyumsuzluk)",
+      "Sosyal kaytarma",
+      "Kendini doğrulayan kehanet"
+     ],
+     "a": 2,
+     "e": "Kişinin birbiriyle çelişen inanç ve davranışlarından doğan rahatsızlık bilişsel çelişkidir; birey bu rahatsızlığı azaltmak için tutumunu değiştirir ya da çelişkiyi önemsizleştiren yeni bilişler ekler. Diğer kavramlar farklı sosyal psikoloji olgularıdır.",
+     "l": 3
+    },
+    {
+     "q": "Kalabalık bir caddede düşüp yaralanan birine, olayı gören onlarca kişiden hiçbirinin yardım etmemesi aşağıdakilerden hangisiyle açıklanır ve bu olgunun temel mekanizması nedir?",
+     "o": [
+      "Uyma; grubun yanlış cevabına katılma",
+      "İtaat; otoritenin emrine boyun eğme",
+      "Sosyal kolaylaştırma; başkalarının varlığında performans artışı",
+      "Grup düşüncesi; uyum için eleştirinin bastırılması",
+      "Seyirci etkisi; sorumluluğun kalabalıkta dağılması"
+     ],
+     "a": 4,
+     "e": "Seyirci etkisinde ortamda ne kadar çok kişi varsa bireyin yardım etme olasılığı o kadar düşer; temel mekanizma sorumluluğun dağılması ve başkalarının tepkisizliğinin durumu acil değilmiş gibi yorumlatmasıdır (çoğulcu bilgisizlik).",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen, derse geç kalan bir öğrenci için 'Bu çocuk tembel ve sorumsuz.' diye düşünürken, kendisi geç kaldığında bunu trafiğe bağlıyor. Bu durum hangi kavramla en iyi açıklanır?",
+     "o": [
+      "Bilişsel çelişki",
+      "Temel yükleme hatası ve aktör-gözlemci farkı",
+      "Halo (hale) etkisi",
+      "Kendini doğrulayan kehanet",
+      "Sosyal kaytarma"
+     ],
+     "a": 1,
+     "e": "Başkasının davranışını içsel (kişilik) nedenlere, kendi davranışımızı dışsal (durumsal) nedenlere bağlama eğilimi temel yükleme hatası ve aktör-gözlemci farkıdır. Halo etkisi tek bir olumlu özelliğin genel değerlendirmeyi etkilemesi, kendini doğrulayan kehanet beklentinin davranışı biçimlendirmesidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir psikolog, deney grubundaki katılımcılara yeni bir dikkat eğitimi uygularken kontrol grubuna herhangi bir eğitim vermiyor; ancak deney grubundaki katılımcılar özel ilgi gördüklerini bildikleri için daha istekli çalışıyor. Bu durum araştırmanın hangi geçerlilik sorununu doğurur ve nasıl önlenebilir?",
+     "o": [
+      "Katılımcı beklentisi (Hawthorne/plasebo etkisi); kontrol grubuna da benzer ilgi içeren bir plasebo etkinliği verilerek",
+      "Örneklem küçüklüğü; katılımcı sayısı artırılarak",
+      "Korelasyon-nedensellik karışıklığı; ilişkisel yöntem kullanılarak",
+      "Ölçme güvenirliği; testin uzunluğu azaltılarak",
+      "Araştırmacı yanlılığı; yalnız deney grubu ölçülerek"
+     ],
+     "a": 0,
+     "e": "Sonuç eğitimin kendisinden değil, ilgi görmenin yarattığı beklenti ve güdülenmeden kaynaklanabilir; bu Hawthorne ya da plasebo etkisidir ve iç geçerliliği bozar. Çözüm, kontrol grubuna da eşit ilgi içeren ama etkili öğe taşımayan bir etkinlik vermek ve mümkünse kör ya da çift kör desen kullanmaktır.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "fel_sosyoloji",
+   "title": "Sosyoloji",
+   "minutes": 8,
+   "summary": [
+    [
+     "Sosyolojinin doğuşu ve kurucular",
+     "Sosyoloji, Sanayi Devrimi ve Fransız İhtilali'nin yarattığı toplumsal dönüşümler içinde doğmuştur; adını Comte koymuş, İbn Haldun ise öncüsü sayılır. Comte üç hâl yasası ve toplumsal statik-dinamik ayrımıyla, Spencer toplumu organizmaya benzeterek toplumsal evrimle, Durkheim toplumsal olgu, dayanışma türleri ve anomi kavramlarıyla, Weber anlayıcı sosyoloji ve toplumsal eylem türleriyle, Marx sınıf çatışmasıyla anılır."
+    ],
+    [
+     "Temel kuramsal yaklaşımlar",
+     "Yapısal işlevselcilik (Durkheim, Parsons, Merton) toplumu dengeye yönelen, parçaları birbirini tamamlayan bir sistem olarak görür. Çatışma kuramı (Marx, Dahrendorf, Coser) toplumu çıkar ve güç çatışmalarıyla açıklar. Sembolik etkileşimcilik (Mead, Blumer, Goffman) anlamın gündelik etkileşimde semboller aracılığıyla kurulduğunu vurgular."
+    ],
+    [
+     "Toplumsal yapı: statü, rol, grup",
+     "Statü bireyin toplumsal yapıdaki konumudur; verilmiş (doğuştan) ve kazanılmış statüler ayrılır. Rol statünün gerektirdiği davranışlardır; bir kişinin farklı statülerinin beklentileri çeliştiğinde rol çatışması doğar. Cooley birincil grupları (yüz yüze, samimi: aile) ve ikincil grupları (resmî, amaca yönelik) ayırır."
+    ],
+    [
+     "Toplumsal kurumlar ve tabakalaşma",
+     "Aile, eğitim, din, ekonomi ve siyaset temel toplumsal kurumlardır. Tabakalaşma sistemleri kast (kapalı, doğuştan), zümre (feodal) ve sınıftır (görece açık). Toplumsal hareketlilik yatay (aynı düzeyde) ya da dikey (yukarı-aşağı), kuşak içi ya da kuşaklar arası olabilir."
+    ],
+    [
+     "Kültür ve sosyalleşme",
+     "Kültür maddi ve manevi öğelerden oluşur. Kültürleme bireyin kendi kültürünü öğrenmesi, kültürlenme farklı kültürlerin teması sonucu değişmedir. Etnosantrizm kendi kültürünü ölçü alıp diğerlerini küçümsemek, kültürel görecelik her kültürü kendi bağlamında değerlendirmektir. Alt kültür ana kültürün içinde farklılaşan, karşı kültür ise ana kültürün değerlerine karşı çıkan kültürdür."
+    ],
+    [
+     "Toplumsal değişme",
+     "Toplumsal değişme teknoloji, nüfus, ekonomi, ideoloji ve kültürel temas gibi etkenlerle gerçekleşir. Ogburn, maddi kültürün manevi kültürden hızlı değişmesini kültürel gecikme olarak adlandırır. Tönnies cemaat (Gemeinschaft) ile cemiyet (Gesellschaft), Durkheim mekanik ile organik dayanışma ayrımıyla geleneksel toplumdan modern topluma geçişi açıklar."
+    ],
+    [
+     "Araştırma yöntemleri",
+     "Nicel yöntemler (anket, istatistik, deney) ölçme ve genellemeye; nitel yöntemler (katılımlı gözlem, derinlemesine görüşme, yaşam öyküsü, alan çalışması) anlamaya yöneliktir. Le Play monografi yöntemini aile araştırmalarında kullanmıştır. Durkheim 'İntihar' çalışmasında istatistiksel karşılaştırmayı, Weber anlama (verstehen) ve ideal tip yöntemini önermiştir."
+    ],
+    [
+     "Türk sosyologları",
+     "Ziya Gökalp Durkheim'dan etkilenmiş, hars (kültür) ile medeniyet ayrımını yapmıştır. Prens Sabahattin Le Play'den etkilenerek teşebbüs-i şahsi ve adem-i merkeziyeti savunmuştur. Mümtaz Turhan kültür değişmesini, Mübeccel Kıray tampon kurumları, Behice Boran toplumsal yapı araştırmalarını, Şerif Mardin merkez-çevre ilişkisini, Sabri Ülgener iktisadi zihniyeti incelemiştir."
+    ]
+   ],
+   "mustKnow": [
+    "Sosyoloji adını Comte koymuştur; İbn Haldun Mukaddime'de asabiyet kavramıyla öncü sayılır.",
+    "Durkheim: toplumsal olgular şeyler gibi incelenmeli; mekanik-organik dayanışma; anomi; İntihar çalışması.",
+    "Weber: toplumsal eylem türleri (amaçsal-ussal, değer-ussal, duygusal, geleneksel); otorite türleri (geleneksel, karizmatik, yasal-ussal).",
+    "Merton: açık ve örtük işlev; işlev bozukluğu kavramları.",
+    "Tönnies: cemaat (Gemeinschaft) – cemiyet (Gesellschaft).",
+    "Ogburn: kültürel gecikme; maddi kültür manevi kültürden hızlı değişir.",
+    "Verilmiş statü doğuştan (cinsiyet, soy), kazanılmış statü çabayla (meslek, unvan) elde edilir.",
+    "Kültürleme = kendi kültürünü öğrenme; kültürlenme = kültürler arası temasla değişme.",
+    "Ziya Gökalp: hars-medeniyet; Prens Sabahattin: teşebbüs-i şahsi, adem-i merkeziyet.",
+    "Mümtaz Turhan: Kültür Değişmeleri; Mübeccel Kıray: tampon kurumlar; Şerif Mardin: merkez-çevre."
+   ],
+   "haps": [
+    {
+     "f": "Mekanik ve organik dayanışma kimin kavramlarıdır?",
+     "b": "Durkheim: benzerliğe dayalı geleneksel toplum (mekanik), iş bölümüne dayalı modern toplum (organik).",
+     "hot": true
+    },
+    {
+     "f": "Weber'in otorite türleri?",
+     "b": "Geleneksel, karizmatik, yasal-ussal (rasyonel-hukuki)."
+    },
+    {
+     "f": "Kültürel gecikme nedir?",
+     "b": "Ogburn: maddi kültürdeki değişime manevi kültürün (değer, norm) geç uyum sağlaması."
+    },
+    {
+     "f": "Gökalp'e göre hars ve medeniyet farkı?",
+     "b": "Hars millî ve özgündür (kültür); medeniyet milletlerarası, akla ve yönteme dayalıdır.",
+     "hot": true
+    },
+    {
+     "f": "Açık ve örtük işlev?",
+     "b": "Merton: açık işlev amaçlanan ve fark edilen; örtük işlev amaçlanmayan, fark edilmeyen sonuçtur."
+    },
+    {
+     "f": "Tampon kurumlar kavramı kime aittir?",
+     "b": "Mübeccel Kıray; değişme sürecinde geleneksel ile modern arasında geçişi yumuşatan yapılar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "'Sosyoloji' terimini ilk kez kullanan ve bilimler hiyerarşisinin en üst basamağına sosyolojiyi yerleştiren düşünür kimdir?",
+     "o": [
+      "Émile Durkheim",
+      "Herbert Spencer",
+      "Max Weber",
+      "Auguste Comte",
+      "İbn Haldun"
+     ],
+     "a": 3,
+     "e": "Comte, başta 'sosyal fizik' dediği bu bilime 'sosyoloji' adını vermiş, bilimleri basitten karmaşığa sıralayarak en üste sosyolojiyi koymuştur. Durkheim sosyolojiyi akademik bir disiplin olarak kurumsallaştırmış, İbn Haldun ise öncü sayılmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Toplumları bedevî ve hadarî olarak ayıran, devletlerin kuruluş ve çöküşünü 'asabiyet' kavramıyla açıklayan düşünür kimdir?",
+     "o": [
+      "İbn Haldun",
+      "Farabî",
+      "Ziya Gökalp",
+      "Montesquieu",
+      "Ferdinand Tönnies"
+     ],
+     "a": 0,
+     "e": "İbn Haldun Mukaddime'de göçebe (bedevî) ve yerleşik (hadarî) yaşamı karşılaştırır, toplumsal dayanışma duygusu olan asabiyetin güçlenip zayıflamasıyla devletlerin döngüsünü açıklar.",
+     "l": 1
+    },
+    {
+     "q": "Durkheim'a göre 'toplumsal olgu'nun temel özellikleri aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Bireyin iç dünyasından doğar ve yalnızca içebakışla anlaşılır.",
+      "Bireyin dışındadır, bireye zorlayıcı bir etkide bulunur ve toplumda genel bir yaygınlık gösterir.",
+      "Bireylerin bilinçli niyetlerinin toplamıdır.",
+      "Yalnızca ekonomik altyapı tarafından belirlenir.",
+      "Gündelik etkileşimde sembollerle sürekli yeniden kurulur."
+     ],
+     "a": 1,
+     "e": "Durkheim toplumsal olguları dışsallık, zorlayıcılık ve genellik özellikleriyle tanımlar ve onların 'şeyler gibi' incelenmesi gerektiğini söyler. Ekonomik belirlenim Marx'a, sembollerle kurulan anlam sembolik etkileşimciliğe aittir.",
+     "l": 2
+    },
+    {
+     "q": "Durkheim'ın dayanışma türlerine ilişkin aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Mekanik dayanışma modern sanayi toplumlarına özgüdür.",
+      "Organik dayanışmada kolektif bilinç en güçlü düzeydedir.",
+      "Organik dayanışmada bireyler birbirine benzedikleri için bağlıdır.",
+      "Dayanışma türleri ekonomik sınıflara göre belirlenir.",
+      "Mekanik dayanışma benzerliklere ve güçlü ortak bilince, organik dayanışma iş bölümü ve karşılıklı bağımlılığa dayanır."
+     ],
+     "a": 4,
+     "e": "Geleneksel toplumlarda bireyler benzer işler yapar ve güçlü bir ortak bilinç paylaşır (mekanik dayanışma). Modern toplumda iş bölümü uzmanlaşma ve karşılıklı bağımlılık yaratır (organik dayanışma); kolektif bilinç zayıflar, bireysellik artar.",
+     "l": 2
+    },
+    {
+     "q": "Hızlı toplumsal değişme dönemlerinde eski normların geçerliliğini yitirip yenilerinin henüz yerleşmemesiyle ortaya çıkan kuralsızlık durumu nasıl adlandırılır?",
+     "o": [
+      "Yabancılaşma",
+      "Kültürel gecikme",
+      "Anomi",
+      "Etnosantrizm",
+      "Asabiyet"
+     ],
+     "a": 2,
+     "e": "Anomi Durkheim'ın kavramıdır ve normsuzluk ya da kuralsızlık durumunu anlatır; Merton bu kavramı amaçlar ile araçlar arasındaki uyumsuzluk olarak geliştirmiştir. Yabancılaşma Marx'ın, kültürel gecikme Ogburn'ün kavramıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci, yalnızca alışkanlık hâline geldiği için her sabah aynı simitçiden simit alıyor. Weber'in toplumsal eylem sınıflamasına göre bu eylem hangi türe girer?",
+     "o": [
+      "Geleneksel eylem",
+      "Amaçsal-ussal eylem",
+      "Değer-ussal eylem",
+      "Duygusal eylem",
+      "Karizmatik eylem"
+     ],
+     "a": 0,
+     "e": "Alışkanlık ve gelenekten kaynaklanan, üzerinde düşünülmeden yapılan eylem geleneksel eylemdir. Amaçsal-ussal eylem araç-amaç hesabına, değer-ussal eylem bir değere bağlılığa, duygusal eylem anlık duygulara dayanır. 'Karizmatik' bir eylem türü değil, otorite türüdür.",
+     "l": 2
+    },
+    {
+     "q": "Liderin olağanüstü kişisel niteliklerine ve izleyicilerinin ona duyduğu bağlılığa dayanan otorite türü Weber'e göre hangisidir?",
+     "o": [
+      "Geleneksel otorite",
+      "Yasal-ussal otorite",
+      "Bürokratik otorite",
+      "Demokratik otorite",
+      "Karizmatik otorite"
+     ],
+     "a": 4,
+     "e": "Karizmatik otorite liderin olağanüstü sayılan niteliklerine dayanır. Geleneksel otorite görenek ve soya (ör. hanedan), yasal-ussal otorite yasalara ve kurallara (ör. bürokrasi) dayanır.",
+     "l": 1
+    },
+    {
+     "q": "Merton'un kavramlarına göre okulların 'öğrencilere bilgi ve beceri kazandırma' işlevinin yanında 'evlilik çağındaki gençlerin tanışıp eş seçmesine ortam hazırlaması' hangi işleve örnektir?",
+     "o": [
+      "Açık işlev",
+      "İşlev bozukluğu",
+      "Anomi",
+      "Örtük işlev",
+      "Kültürel gecikme"
+     ],
+     "a": 3,
+     "e": "Açık işlev kurumun amaçlanan ve bilinen sonucudur (bilgi kazandırma). Amaçlanmayan ve çoğu zaman fark edilmeyen sonuçlar örtük işlevdir. İşlev bozukluğu, sistemin uyumunu bozan sonuçlardır.",
+     "l": 3
+    },
+    {
+     "q": "Toplumu, insanların gündelik etkileşimde semboller ve anlamlar aracılığıyla sürekli yeniden kurduğu bir süreç olarak gören kuramsal yaklaşım hangisidir?",
+     "o": [
+      "Yapısal işlevselcilik",
+      "Sembolik etkileşimcilik",
+      "Çatışma kuramı",
+      "Pozitivizm",
+      "Organizmacılık"
+     ],
+     "a": 1,
+     "e": "Mead ve Blumer'in geliştirdiği sembolik etkileşimcilik mikro düzeyde anlam, benlik ve etkileşime odaklanır. İşlevselcilik ve çatışma kuramı makro düzeyde toplumsal yapıyı inceler; organizmacılık Spencer'ın toplumu canlı organizmaya benzeten yaklaşımıdır.",
+     "l": 1
+    },
+    {
+     "q": "Goffman'ın dramaturjik yaklaşımında bireylerin başkalarının önünde belirli bir izlenim yaratmak için davranışlarını düzenlediği alan nasıl adlandırılır?",
+     "o": [
+      "Arka sahne",
+      "Toplumsal olgu",
+      "Ön sahne",
+      "İdeal tip",
+      "Habitus"
+     ],
+     "a": 2,
+     "e": "Goffman sosyal yaşamı bir tiyatroya benzetir: Ön sahnede kişiler izlenim yönetimi yapar, arka sahnede rahatlar ve rollerinden kısmen çıkar. Habitus Bourdieu'nun, ideal tip Weber'in, toplumsal olgu Durkheim'ın kavramıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir kişinin hem hastanede çalışan bir doktor hem de hasta çocuğunun yanında olması gereken bir anne olması nedeniyle yaşadığı gerilim hangi kavramla açıklanır?",
+     "o": [
+      "Rol çatışması",
+      "Statü kaybı",
+      "Rol gerilimi (aynı statü içinde)",
+      "Anomi",
+      "Toplumsal hareketlilik"
+     ],
+     "a": 0,
+     "e": "Aynı kişinin farklı statülerinin (doktor ve anne) gerektirdiği rollerin birbiriyle çelişmesi rol çatışmasıdır. Aynı statünün içindeki beklentilerin çelişmesi (ör. öğretmenin hem disiplinli hem arkadaşça olması beklenmesi) ise rol gerilimidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kazanılmış statüye örnektir?",
+     "o": [
+      "Kadın olmak",
+      "Yaşlılık",
+      "Bir hanedanın üyesi olmak",
+      "Kardeşlerin en büyüğü olmak",
+      "Avukatlık"
+     ],
+     "a": 4,
+     "e": "Kazanılmış statü bireyin çabası ve seçimiyle elde edilir; avukatlık eğitim ve sınavla kazanılır. Cinsiyet, yaş, soy ve doğum sırası doğuştan ya da kişinin denetimi dışındaki etkenlerle belirlenen verilmiş statülerdir.",
+     "l": 1
+    },
+    {
+     "q": "Cooley'in grup sınıflamasına göre aşağıdakilerden hangisi birincil gruba örnektir?",
+     "o": [
+      "Bir şirketin muhasebe birimi",
+      "Çekirdek aile",
+      "Bir siyasi partinin il örgütü",
+      "Bir üniversitenin öğretim üyeleri kurulu",
+      "Bir sendikanın üyeleri"
+     ],
+     "a": 1,
+     "e": "Birincil gruplar yüz yüze, samimi, kalıcı ilişkilerin kurulduğu, kişiliğin biçimlendiği küçük gruplardır (aile, yakın arkadaş grubu). Şirket birimi, parti örgütü, kurul ve sendika belirli amaçlar için kurulmuş, resmî ve görece kişisel olmayan ikincil gruplardır.",
+     "l": 1
+    },
+    {
+     "q": "Bireyin toplumsal konumunun doğuştan belirlendiği, gruplar arası evliliğin yasaklandığı ve hareketliliğin neredeyse imkânsız olduğu tabakalaşma sistemi hangisidir?",
+     "o": [
+      "Sınıf",
+      "Zümre",
+      "Kast",
+      "Meritokrasi",
+      "Statü grubu"
+     ],
+     "a": 2,
+     "e": "Kast sistemi en kapalı tabakalaşma biçimidir; konum doğuştan gelir, içten evlilik zorunludur. Zümre (feodal) sisteminde de hareketlilik sınırlıdır ama kast kadar katı değildir; sınıf sistemi görece açıktır ve hareketliliğe izin verir.",
+     "l": 2
+    },
+    {
+     "q": "Bir çiftçinin oğlunun mühendis olması hangi toplumsal hareketlilik türüne örnektir?",
+     "o": [
+      "Kuşak içi yatay hareketlilik",
+      "Kuşaklar arası yatay hareketlilik",
+      "Kuşak içi dikey hareketlilik",
+      "Kuşaklar arası dikey hareketlilik",
+      "Coğrafi hareketlilik"
+     ],
+     "a": 3,
+     "e": "Hareketlilik bir kuşaktan diğerine (babadan oğula) gerçekleştiği için kuşaklar arası; toplumsal tabakalaşmada üst bir konuma geçiş olduğu için dikeydir. Kuşak içi hareketlilik aynı kişinin yaşamı boyunca konum değiştirmesidir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'den Almanya'ya göç eden bir ailenin zamanla Almanca konuşmaya başlaması, beslenme ve giyim alışkanlıklarının değişmesi hangi kavramla açıklanır?",
+     "o": [
+      "Kültürleme (enkültürasyon)",
+      "Kültürlenme (akültürasyon)",
+      "Etnosantrizm",
+      "Karşı kültür",
+      "Kültürel gecikme"
+     ],
+     "a": 1,
+     "e": "Farklı kültürlerin uzun süreli teması sonucu bir grubun kültürünün değişmesi kültürlenmedir. Kültürleme bireyin doğduğu toplumun kültürünü öğrenmesidir; etnosantrizm kendi kültürünü üstün görmektir.",
+     "l": 2
+    },
+    {
+     "q": "Bir turistin, ziyaret ettiği ülkedeki yemek alışkanlıklarını 'ilkel ve iğrenç' olarak nitelendirmesi hangi tutuma örnektir ve bu tutumun karşıtı nedir?",
+     "o": [
+      "Kültürel görecelik; etnosantrizm",
+      "Kültürlenme; kültürleme",
+      "Alt kültür; karşı kültür",
+      "Etnosantrizm; kültürel görecelik",
+      "Kültürel şok; kültürel yayılma"
+     ],
+     "a": 3,
+     "e": "Başka bir kültürü kendi kültürünün ölçütleriyle yargılayıp küçümsemek etnosantrizmdir (kültür merkezcilik). Karşıtı olan kültürel görecelik, her kültürü kendi bağlamı ve anlam dünyası içinde değerlendirmeyi önerir.",
+     "l": 2
+    },
+    {
+     "q": "Akıllı telefonların hızla yaygınlaşmasına rağmen dijital mahremiyet ve çevrim içi davranışa ilişkin toplumsal norm ve yasaların bu hıza yetişememesi hangi kavramla açıklanır?",
+     "o": [
+      "Kültürel yayılma",
+      "Anomi",
+      "Kültürel görecelik",
+      "Organik dayanışma",
+      "Kültürel gecikme"
+     ],
+     "a": 4,
+     "e": "Ogburn'e göre maddi kültür (teknoloji) manevi kültürden (değerler, normlar, kurumlar) daha hızlı değişir; aradaki uyumsuzluk kültürel gecikmedir. Kültürel yayılma bir kültür öğesinin başka toplumlara geçmesidir.",
+     "l": 2
+    },
+    {
+     "q": "Tönnies'in 'cemaat' (Gemeinschaft) kavramıyla nitelediği toplum tipi için aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "İlişkiler sözleşmeye, çıkara ve resmî kurallara dayanır.",
+      "Akrabalık ve komşuluk ilişkileri güçlüdür.",
+      "Ortak gelenekler ve değerler belirleyicidir.",
+      "İlişkiler duygusal ve kişiseldir.",
+      "Genellikle köy ve küçük yerleşimlerde görülür."
+     ],
+     "a": 0,
+     "e": "Sözleşmeye, çıkara ve resmî kurallara dayalı ilişkiler cemiyet (Gesellschaft) tipinin, yani kentleşmiş modern toplumun özelliğidir. Diğer seçenekler cemaat tipinin özellikleridir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sosyolog-kavram eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Bourdieu – Kültürel sermaye",
+      "Giddens – Yapılaşma (yapılanma) kuramı",
+      "Spencer – Mekanik ve organik dayanışma",
+      "Mead – Ben (I) ve beni (me)",
+      "Simmel – Formel (biçimsel) sosyoloji"
+     ],
+     "a": 2,
+     "e": "Mekanik ve organik dayanışma Durkheim'a aittir. Spencer toplumu organizmaya benzeten organizmacı yaklaşımı ve toplumsal evrimi savunur; ayrıca askerî ve sanayi toplumu ayrımını yapar. Diğer eşleştirmeler doğrudur.",
+     "l": 3
+    },
+    {
+     "q": "Bir sosyolog, bir mahalledeki gençlik çetelerinin dünyasını anlamak için bir yıl boyunca gençlerle birlikte zaman geçiriyor, onların gündelik yaşamına katılarak notlar tutuyor. Kullanılan yöntem ve bu yöntemin en belirgin sınırlılığı hangisinde doğru verilmiştir?",
+     "o": [
+      "Katılımlı gözlem; bulguların genellenmesi güçtür ve araştırmacının nesnelliği tehlikeye girebilir.",
+      "Anket; sorular yanlış anlaşılabilir.",
+      "Deney; değişkenler laboratuvarda kontrol edilir.",
+      "İçerik analizi; yalnızca yazılı belgeler incelenebilir.",
+      "Tarama; örneklem çok büyük olduğu için derinlik kaybolur."
+     ],
+     "a": 0,
+     "e": "Araştırmacının incelenen grubun yaşamına katılarak veri topladığı yöntem katılımlı gözlemdir; derinlemesine anlama sağlar. Ancak küçük ve özgül bir gruba dayandığı için genellenebilirliği düşüktür; araştırmacı grupla özdeşleşerek nesnelliğini yitirebilir.",
+     "l": 3
+    },
+    {
+     "q": "Weber'in toplumsal davranışı, onu yapan bireylerin davranışlarına yükledikleri öznel anlamları kavrayarak açıklama yöntemine ne ad verilir?",
+     "o": [
+      "Diyalektik yöntem",
+      "Monografi",
+      "Pozitif yöntem",
+      "Fenomenolojik indirgeme",
+      "Anlama (verstehen)"
+     ],
+     "a": 4,
+     "e": "Weber'in anlayıcı sosyolojisinde amaç, eylemin aktör açısından taşıdığı öznel anlamı kavramaktır (verstehen). Bu amaçla 'ideal tip' adlı kavramsal araçları kullanır. Diyalektik Marx, pozitif yöntem Comte ve Durkheim, monografi Le Play ile anılır.",
+     "l": 2
+    },
+    {
+     "q": "Bir ailenin bütün yönleriyle (gelir, harcama, yaşam biçimi, ilişkiler) ayrıntılı biçimde incelenmesine dayanan 'monografi' yöntemini sosyolojiye kazandıran ve Prens Sabahattin'i etkileyen düşünür kimdir?",
+     "o": [
+      "Émile Durkheim",
+      "Frédéric Le Play",
+      "Gabriel Tarde",
+      "Auguste Comte",
+      "Karl Marx"
+     ],
+     "a": 1,
+     "e": "Le Play aile monografileriyle tanınır ve Prens Sabahattin'in kurduğu 'İlm-i İçtimai' çizgisinin kaynağıdır. Durkheim ise Ziya Gökalp'i etkilemiştir. Tarde taklit kuramıyla bilinir.",
+     "l": 2
+    },
+    {
+     "q": "Kültürü 'hars' ve 'medeniyet' olarak ikiye ayıran; harsı millî ve özgün, medeniyeti ise milletlerarası ve yönteme dayalı gören Türk sosyoloğu kimdir?",
+     "o": [
+      "Prens Sabahattin",
+      "Mümtaz Turhan",
+      "Ziya Gökalp",
+      "Hilmi Ziya Ülken",
+      "Nurettin Topçu"
+     ],
+     "a": 2,
+     "e": "Hars-medeniyet ayrımı Ziya Gökalp'e aittir; ona göre Türk toplumu kendi harsını korurken Batı medeniyetinin yöntem ve tekniğini alabilir. Gökalp, Durkheim sosyolojisinin Türkiye'deki öncü temsilcisidir.",
+     "l": 1
+    },
+    {
+     "q": "Osmanlı'nın sorunlarının çözümünü 'teşebbüs-i şahsi' (bireysel girişim) ve 'adem-i merkeziyet' (yerinden yönetim) ilkelerinde gören düşünür hangisidir?",
+     "o": [
+      "Ziya Gökalp",
+      "Mübeccel Kıray",
+      "Behice Boran",
+      "Prens Sabahattin",
+      "Şerif Mardin"
+     ],
+     "a": 3,
+     "e": "Prens Sabahattin, Le Play'in sosyal bilim okulundan etkilenerek cemaatçi (kolektivist) toplum yapısının bireyci (partikülarist) bir yapıya dönüşmesi gerektiğini savunmuş, bunun için bireysel girişimi ve yerinden yönetimi önermiştir.",
+     "l": 1
+    },
+    {
+     "q": "I. Mümtaz Turhan – Kültür değişmeleri ve Batılılaşma  II. Mübeccel Kıray – Tampon kurumlar  III. Şerif Mardin – Merkez-çevre ilişkisi  IV. Sabri Ülgener – İktisadi zihniyet  Yukarıdaki eşleştirmelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve III",
+      "II ve IV",
+      "I, II ve III",
+      "I, II, III ve IV"
+     ],
+     "a": 4,
+     "e": "Dört eşleştirme de doğrudur. Turhan 'Kültür Değişmeleri' ve Batılılaşma üzerine çalışmalarıyla, Kıray Ereğli araştırmasında geliştirdiği tampon kurumlar kavramıyla, Mardin Türk siyasetini merkez-çevre ekseninde açıklamasıyla, Ülgener ise iktisadi çözülmeyi ahlak ve zihniyet dünyasıyla ilişkilendiren çalışmalarıyla tanınır.",
+     "l": 3
+    },
+    {
+     "q": "Yapısal işlevselcilik ile çatışma kuramının toplumsal eşitsizliğe bakışını karşılaştıran aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "İşlevselcilik eşitsizliği en yetenekli kişileri önemli konumlara yönlendiren işlevsel bir mekanizma sayar; çatışma kuramı ise onu güçlülerin çıkarlarını koruyan bir tahakküm aracı olarak görür.",
+      "İki kuram da eşitsizliği kaçınılmaz ve işlevsel sayar.",
+      "İşlevselcilik eşitsizliğin devrimle ortadan kalkacağını öngörür.",
+      "Çatışma kuramı eşitsizliği toplumsal dengenin güvencesi olarak görür.",
+      "İki kuram da eşitsizliği mikro düzeydeki sembolik etkileşimle açıklar."
+     ],
+     "a": 0,
+     "e": "Davis-Moore'un işlevselci tabakalaşma açıklamasına göre eşitsizlik, toplum için önemli konumların yetenekli kişilerce doldurulmasını sağlar. Çatışma kuramı (Marx ve izleyicileri) ise eşitsizliği egemen grupların çıkarlarını yeniden üreten bir yapı olarak görür ve değişimin çatışmadan doğduğunu savunur.",
+     "l": 3
+    },
+    {
+     "q": "Durkheim'ın İntihar çalışmasına göre toplumsal bütünleşmenin aşırı zayıf olduğu, bireyin topluma bağlarının koptuğu durumlarda görülen intihar türü hangisidir?",
+     "o": [
+      "Özgeci (altruist) intihar",
+      "Anomik intihar",
+      "Kaderci (fatalist) intihar",
+      "Bencil (egoist) intihar",
+      "Bireysel intihar"
+     ],
+     "a": 3,
+     "e": "Durkheim intiharı toplumsal bütünleşme ve düzenleme boyutlarına göre açıklar. Bütünleşme çok zayıfsa bencil, çok güçlüyse özgeci intihar görülür; düzenleme (norm) çok zayıfsa anomik, aşırı baskıcıysa kaderci intihar görülür.",
+     "l": 3
+    },
+    {
+     "q": "Bir araştırmacı, köyden kente göç eden ailelerde geniş aile bağlarının kentte bir süre daha dayanışma ağı olarak sürdüğünü, bunun da göçmenlerin kente uyumunu kolaylaştırdığını gözlemliyor. Bu gözlem hangi Türk sosyoloğunun kavramıyla en iyi açıklanır?",
+     "o": [
+      "Ziya Gökalp – hars ve medeniyet",
+      "Mübeccel Kıray – tampon kurumlar",
+      "Prens Sabahattin – teşebbüs-i şahsi",
+      "Şerif Mardin – merkez-çevre",
+      "Sabri Ülgener – iktisadi zihniyet"
+     ],
+     "a": 1,
+     "e": "Kıray'a göre hızlı değişme sürecinde geleneksel yapı ile modern yapı arasında geçişi yumuşatan, ikisinin de tam olarak karşılayamadığı ihtiyaçları karşılayan ara yapılar ortaya çıkar; bunlar tampon kurumlardır. Kentteki akrabalık dayanışma ağı bu kavrama tipik bir örnektir.",
+     "l": 3
+    },
+    {
+     "q": "Sosyolojide kültürün maddi ve manevi öğeleri ayrımına göre aşağıdakilerden hangisi maddi kültüre ait bir öğedir?",
+     "o": [
+      "Misafirperverlik değeri",
+      "Bayramlaşma geleneği",
+      "Geleneksel el dokuması bir halı",
+      "Ana dilin dil bilgisi kuralları",
+      "Atasözlerinde yansıyan dünya görüşü"
+     ],
+     "a": 2,
+     "e": "Maddi kültür insan eliyle üretilmiş somut nesnelerden (araç, gereç, yapı, giysi, halı) oluşur. Değerler, gelenekler, dil ve dünya görüşü ise soyut nitelikteki manevi kültür öğeleridir.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "fel_ogretim",
+   "title": "Felsefe Grubu Derslerinin Öğretimi",
+   "minutes": 8,
+   "summary": [
+    [
+     "Felsefe grubu derslerinin amacı",
+     "Felsefe, mantık, psikoloji ve sosyoloji dersleri bilgi aktarımından çok düşünme becerilerini geliştirmeyi amaçlar: sorgulama, gerekçelendirme, kavramsal çözümleme, farklı bakış açılarını değerlendirme ve tutarlı argüman kurma. Öğretmen otorite değil, araştırmayı yönlendiren bir rehberdir; ders, yanıtı hazır sorulardan çok açık uçlu felsefi sorular etrafında örgütlenir."
+    ],
+    [
+     "Çocuklar için felsefe",
+     "Matthew Lipman'ın geliştirdiği Çocuklar İçin Felsefe (P4C) programı, çocukların felsefi romanlar üzerinden soru üretip sınıfta bir 'araştırma topluluğu' kurmasına dayanır. Bu toplulukta öğrenciler birbirinin fikirlerini dinler, gerekçe ister, karşı örnek verir ve ortak bir anlayışa doğru ilerler. Lipman eleştirel, yaratıcı ve özenli (caring) düşünmeyi birlikte geliştirmeyi hedefler."
+    ],
+    [
+     "Sokratik sorgulama",
+     "Sokratik sorgulama, öğrencinin görüşünü sistemli sorularla açığa çıkarma, varsayımlarını ve tutarlılığını sınama yöntemidir. Paul ve Elder'in sınıflamasında açıklama, varsayım, kanıt-gerekçe, bakış açısı, sonuç-çıkarım ve soru hakkında soru türleri yer alır. Amaç öğrenciyi küçük düşürmek değil, düşüncesinin farkına varmasını sağlamaktır."
+    ],
+    [
+     "Eleştirel düşünme",
+     "Ennis eleştirel düşünmeyi neye inanacağına ya da ne yapacağına karar vermeye odaklanan makul ve yansıtıcı düşünme olarak tanımlar. Paul-Elder modeli açıklık, doğruluk, kesinlik, ilgililik, derinlik, genişlik, mantıklılık, önem ve adalet gibi entelektüel standartlar önerir. Eleştirel düşünme becerilerin yanında açık fikirlilik ve entelektüel alçakgönüllülük gibi eğilimleri de içerir."
+    ],
+    [
+     "Kavram öğretimi",
+     "Kavram öğretiminde tanım, ayırt edici özellikler, örnekler ve örnek olmayanlar birlikte sunulur. Kavram haritaları kavramlar arası ilişkileri, anlam çözümleme tabloları ayırt edici özellikleri görünür kılar. Kavram yanılgıları (ör. 'özgürlük, istediğini yapmaktır') tanılanıp çelişki yaratan örneklerle giderilir; kavram karikatürleri ve tanılayıcı testler bu amaçla kullanılır."
+    ],
+    [
+     "Metin tabanlı öğretim",
+     "Felsefi metin okuma, metnin bağlamını, temel sorusunu, ana tezini, kullandığı kavramları ve argüman yapısını (öncüller-sonuç) çözümlemeyi gerektirir. Öğrenci önce metni anlamaya, sonra değerlendirmeye ve kendi görüşünü gerekçelendirmeye yönlendirilir. Argüman haritalama, karşılaştırmalı metin okuma ve felsefi deneme yazma bu yaklaşımın temel etkinlikleridir."
+    ],
+    [
+     "Öğretim yöntem ve teknikleri",
+     "Tartışma, münazara, düşünce deneyi, ahlaki ikilem tartışması, örnek olay, drama, beyin fırtınası ve altı şapkalı düşünme felsefe grubu derslerinde sık kullanılır. Düşünce deneyleri (mağara alegorisi, Gyges'in yüzüğü, tramvay ikilemi) soyut sorunları somutlaştırır. Kohlberg'in ahlaki ikilemleri ahlaki muhakemeyi tartışmaya açar."
+    ],
+    [
+     "Ölçme ve değerlendirme",
+     "Felsefi düşünme becerileri yalnızca çoktan seçmeli testlerle ölçülemez; açık uçlu sorular, felsefi deneme, kavram haritası, portfolyo, öz ve akran değerlendirme kullanılır. Rubrikler puanlamayı tutarlı hâle getirir: Analitik rubrik ölçütleri ayrı ayrı, bütüncül rubrik performansı bir bütün olarak puanlar. Biçimlendirici değerlendirme süreç içinde geri bildirim, özetleyici değerlendirme dönem sonunda karar amacı taşır."
+    ]
+   ],
+   "mustKnow": [
+    "Çocuklar İçin Felsefe (P4C) Matthew Lipman'a aittir; temel kavram araştırma topluluğudur.",
+    "Araştırma topluluğunda öğretmen kolaylaştırıcıdır; sorular öğrencilerden gelir.",
+    "Sokratik sorgulama: açıklama, varsayım, kanıt, bakış açısı, sonuç ve soru hakkında soru türlerini içerir.",
+    "Ennis: eleştirel düşünme, neye inanılacağına veya ne yapılacağına karar vermeye odaklı yansıtıcı düşünmedir.",
+    "Kavram öğretiminde örnek ve örnek olmayanlar birlikte verilir; ayırt edici özellikler vurgulanır.",
+    "Kavram yanılgısı bilişsel çatışma yaratan örneklerle giderilir.",
+    "Felsefi metin çözümlemesi: bağlam, soru, tez, kavramlar, argüman yapısı, değerlendirme.",
+    "Düşünce deneyi soyut felsefi sorunları kurgusal bir durumla somutlaştırır.",
+    "Analitik rubrik her ölçütü ayrı, bütüncül rubrik tüm performansı tek puanla değerlendirir.",
+    "Biçimlendirici değerlendirme süreçte öğrenmeyi geliştirmeyi, özetleyici değerlendirme sonuçta karar vermeyi amaçlar."
+   ],
+   "haps": [
+    {
+     "f": "Çocuklar İçin Felsefe programının kurucusu ve temel kavramı?",
+     "b": "Matthew Lipman; araştırma topluluğu (community of inquiry).",
+     "hot": true
+    },
+    {
+     "f": "'Bunu söylerken neyi varsayıyorsun?' hangi Sokratik soru türüdür?",
+     "b": "Varsayımları sorgulayan soru."
+    },
+    {
+     "f": "Analitik ve bütüncül rubrik farkı?",
+     "b": "Analitik: her ölçüt ayrı puanlanır, ayrıntılı geri bildirim; bütüncül: tek genel puan, hızlı.",
+     "hot": true
+    },
+    {
+     "f": "Düşünce deneyine örnek?",
+     "b": "Gyges'in yüzüğü, mağara alegorisi, tramvay ikilemi, uçan adam."
+    },
+    {
+     "f": "Kavram yanılgısı nasıl giderilir?",
+     "b": "Önce tanılanır, sonra yanılgıyla çelişen örnekle bilişsel çatışma yaratılıp yeni kavram yapılandırılır."
+    },
+    {
+     "f": "Biçimlendirici değerlendirmenin amacı?",
+     "b": "Öğrenme sürecinde eksikleri belirleyip geri bildirimle öğrenmeyi geliştirmek."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Çocukların felsefi romanlar üzerinden kendi sorularını üretip sınıfta birlikte araştırdığı 'Çocuklar İçin Felsefe' programını geliştiren düşünür kimdir?",
+     "o": [
+      "John Dewey",
+      "Jean Piaget",
+      "Lawrence Kohlberg",
+      "Robert Ennis",
+      "Matthew Lipman"
+     ],
+     "a": 4,
+     "e": "Çocuklar İçin Felsefe (P4C) programı Matthew Lipman tarafından geliştirilmiştir; Lipman Dewey'in pragmatist eğitim anlayışından etkilenmiştir. Piaget bilişsel gelişim, Kohlberg ahlak gelişimi, Ennis eleştirel düşünme kuramlarıyla tanınır.",
+     "l": 1
+    },
+    {
+     "q": "Lipman'ın 'araştırma topluluğu' (community of inquiry) kavramına ilişkin aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Öğretmen doğru yanıtı açıklar, öğrenciler not alır.",
+      "Tartışma, en çok oy alan görüşün doğru kabul edilmesiyle sona erer.",
+      "Öğrenciler birbirinin fikirlerini dinleyip gerekçe ister, karşı örnek verir ve ortak bir anlayışa doğru birlikte ilerler.",
+      "Her öğrenci yalnızca kendi görüşünü savunur, başkalarının görüşünü değerlendirmez.",
+      "Sorular yalnızca öğretmen tarafından önceden belirlenir."
+     ],
+     "a": 2,
+     "e": "Araştırma topluluğu iş birliğine dayalı, öz düzeltici bir diyalog ortamıdır; sorular büyük ölçüde öğrencilerden gelir, öğretmen kolaylaştırıcıdır. Oylama ya da öğretmen otoritesi doğruluğun ölçütü değildir.",
+     "l": 1
+    },
+    {
+     "q": "Bir felsefe öğretmeni, 'Mutluluk para ile satın alınabilir.' diyen öğrencisine 'Bu görüşünü desteklemek için hangi kanıtları gösterebilirsin?' diye soruyor. Bu soru Sokratik sorgulamada hangi soru türüne örnektir?",
+     "o": [
+      "Açıklama isteyen soru",
+      "Kanıt ve gerekçeyi sorgulayan soru",
+      "Varsayımları sorgulayan soru",
+      "Bakış açısını sorgulayan soru",
+      "Sonuçları sorgulayan soru"
+     ],
+     "a": 1,
+     "e": "Öğrenciden görüşünün dayanağını göstermesi istenmiştir; bu, kanıt ve gerekçeye yönelik sorudur. Açıklama soruları 'Ne demek istiyorsun?', varsayım soruları 'Neyi kabul ederek bunu söylüyorsun?', bakış açısı soruları 'Başka biri buna nasıl bakardı?', sonuç soruları 'Bu doğruysa ne olur?' biçimindedir.",
+     "l": 1
+    },
+    {
+     "q": "'Bu görüşü kabul edersek, toplumda yalan söylemenin serbest olması da gerekmez mi?' sorusu Sokratik sorgulamada hangi işlevi görür?",
+     "o": [
+      "Görüşün sonuçlarını ve çıkarımlarını sınamak",
+      "Bir kavramın anlamını açıklatmak",
+      "Görüşün dayandığı kanıtı istemek",
+      "Sorunun kendisini sorgulamak",
+      "Öğrenciyi konudan uzaklaştırmak"
+     ],
+     "a": 0,
+     "e": "Soru, bir görüşün kabul edilmesi hâlinde doğacak sonuçları ortaya koyarak tutarlılığını sınamaktadır; sonuç ve çıkarım sorusudur. Sokrates'in de sık kullandığı bu teknik, kabul edilemez bir sonuca ulaşıldığında öncülün yeniden düşünülmesini sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Sokratik sorgulamanın sınıfta doğru uygulanmasına aykırıdır?",
+     "o": [
+      "Öğrencinin yanıtlarındaki varsayımların görünür kılınması",
+      "Sorular arasında öğrencilere düşünme süresi verilmesi",
+      "Öğrencinin kendi görüşündeki tutarsızlığı fark etmesinin sağlanması",
+      "Öğretmenin doğru yanıtı kısa sürede kendisinin söyleyip tartışmayı kapatması",
+      "Soruların öğrencinin bir önceki yanıtından türetilmesi"
+     ],
+     "a": 3,
+     "e": "Sokratik sorgulama öğrencinin düşüncesini kendisinin yeniden yapılandırmasını amaçlar; öğretmenin yanıtı hızla verip süreci kapatması bu amacı ortadan kaldırır. Diğer seçenekler yöntemin doğru uygulamalarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Robert Ennis'in tanımına göre eleştirel düşünme aşağıdakilerden hangisidir?",
+     "o": [
+      "Başkalarının görüşlerindeki hataları bulup onları eleştirme",
+      "Yeni ve özgün fikirler üretme",
+      "Bilgiyi olduğu gibi hatırlama ve tekrar etme",
+      "Neye inanacağına ya da ne yapacağına karar vermeye odaklanan makul ve yansıtıcı düşünme",
+      "Duygulara dayanarak hızlı karar verme"
+     ],
+     "a": 3,
+     "e": "Ennis eleştirel düşünmeyi karar vermeye yönelik, makul ve yansıtıcı düşünme olarak tanımlar. Eleştirel düşünme yalnızca 'kusur bulma' değildir; yeni fikir üretmek ise yaratıcı düşünmenin alanıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrencinin deneme yazısında 'Bazı insanlar bazen yanlış şeyler yapar.' gibi belirsiz ifadeler kullandığını gören öğretmen, ondan hangi insanların, hangi koşullarda, ne tür yanlışlar yaptığını açıkça belirtmesini istiyor. Öğretmen Paul-Elder modelindeki hangi entelektüel standardı öne çıkarmaktadır?",
+     "o": [
+      "Genişlik",
+      "Kesinlik (açıklık ve belirlilik)",
+      "Adalet",
+      "Önem",
+      "Derinlik"
+     ],
+     "a": 1,
+     "e": "İfadenin belirsizliğini gidermek ve ayrıntı istemek kesinlik ve açıklık standartlarıdır. Genişlik farklı bakış açılarını hesaba katmayı, adalet önyargısız değerlendirmeyi, önem konunun en önemli yönüne odaklanmayı, derinlik sorunun karmaşıklığını ele almayı gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi eleştirel düşünen bir bireyin eğilimleri (tutumları) arasında yer almaz?",
+     "o": [
+      "Açık fikirlilik",
+      "Entelektüel alçakgönüllülük",
+      "Kanıt arama isteği",
+      "Farklı görüşleri adil biçimde değerlendirme",
+      "Kendi görüşünü her koşulda değişmez kabul etme"
+     ],
+     "a": 4,
+     "e": "Eleştirel düşünen kişi yeterli kanıt karşısında görüşünü değiştirebilir; görüşünü her koşulda değişmez sayması dogmatik bir tutumdur. Açık fikirlilik, entelektüel alçakgönüllülük, kanıt arama ve adil değerlendirme eleştirel düşünme eğilimleridir.",
+     "l": 1
+    },
+    {
+     "q": "'Özgürlük' kavramını öğreten bir öğretmen, önce farklı durumları içeren kartlar dağıtıp öğrencilerden bunları 'özgürlük örneği' ve 'özgürlük örneği değil' olarak gruplamalarını, sonra ortak özellikleri bulup bir tanım oluşturmalarını istiyor. Öğretmenin kullandığı yaklaşım hangisidir?",
+     "o": [
+      "Tümdengelimsel (sunuş yoluyla) kavram öğretimi",
+      "Programlı öğretim",
+      "Tümevarımsal (buluş yoluyla) kavram öğretimi",
+      "Düz anlatım",
+      "Ezber yoluyla öğretim"
+     ],
+     "a": 2,
+     "e": "Öğrencilerin örnek ve örnek olmayanlardan hareketle ayırt edici özellikleri bulup tanıma ulaşması tümevarımsal, buluşa dayalı kavram öğretimidir (Bruner'in kavram kazanma yaklaşımına yakındır). Sunuş yoluyla öğretimde tanım önce verilir, ardından örneklere geçilir.",
+     "l": 2
+    },
+    {
+     "q": "Kavram öğretiminde 'örnek olmayan' (non-example) durumların kullanılmasının temel amacı nedir?",
+     "o": [
+      "Kavramın sınırlarını belirleyip ayırt edici özellikleri belirginleştirmek ve aşırı genellemeyi önlemek",
+      "Dersi eğlenceli hâle getirmek",
+      "Öğrencilerin dikkatini dağıtmak",
+      "Kavramı daha uzun sürede öğretmek",
+      "Yalnızca sınav sorusu hazırlamak"
+     ],
+     "a": 0,
+     "e": "Örnek olmayanlar kavramın neyi kapsamadığını göstererek ayırt edici özellikleri belirginleştirir; böylece öğrencinin kavramı fazla geniş kullanması (aşırı genelleme) önlenir. Örneklerle birlikte kullanıldığında kavram öğrenmesi güçlenir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrencinin 'Özgürlük, hiçbir kurala bağlı olmadan istediğini yapabilmektir.' demesi üzerine öğretmen, herkesin istediğini yapabildiği bir toplumda kimsenin güvenle sokağa çıkamayacağı bir durum tasarlatarak öğrencinin düşüncesini sorgulatıyor. Öğretmen hangi amaçla bu etkinliği yapmaktadır?",
+     "o": [
+      "Öğrencinin görüşünü doğrulamak",
+      "Ezberi pekiştirmek",
+      "Öğrenciyi cezalandırmak",
+      "Kavram yanılgısını bilişsel çatışma yaratarak gidermek",
+      "Konuyu değiştirmek"
+     ],
+     "a": 3,
+     "e": "Öğrencinin özgürlüğü sınırsızlıkla özdeşleştirmesi bir kavram yanılgısıdır. Öğretmen, bu anlayışın yol açacağı çelişkili sonucu göstererek bilişsel çatışma yaratır; öğrenci kavramı başkalarının özgürlüğü ve sorumluluk boyutuyla yeniden yapılandırır.",
+     "l": 3
+    },
+    {
+     "q": "Kavramlar arasındaki hiyerarşik ilişkileri bağlantı ifadeleriyle (ör. 'türüdür', 'gerektirir') gösteren ve hem öğretim hem değerlendirme aracı olarak kullanılan materyal hangisidir?",
+     "o": [
+      "Kavram haritası",
+      "Kavram karikatürü",
+      "Anlam çözümleme tablosu",
+      "Tanılayıcı dallanmış ağaç",
+      "Balık kılçığı diyagramı"
+     ],
+     "a": 0,
+     "e": "Kavram haritası (Novak) kavramları düğümler, aralarındaki ilişkileri ise etiketli bağlantı çizgileriyle gösterir. Kavram karikatürü farklı görüşleri karakterlerin ağzından sunar; anlam çözümleme tablosu kavramların özelliklerini karşılaştırır; tanılayıcı dallanmış ağaç yanılgıları belirler; balık kılçığı neden-sonuç çözümlemesidir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen 'adalet' kavramıyla ilgili, her biri farklı bir görüşü savunan üç çizgi karakterin konuşma balonlarını gösteriyor ve öğrencilerden hangi karaktere katıldıklarını gerekçeleriyle açıklamalarını istiyor. Kullanılan materyal hangisidir?",
+     "o": [
+      "Kavram haritası",
+      "Kavram karikatürü",
+      "Yapılandırılmış grid",
+      "Kelime ilişkilendirme testi",
+      "Vee diyagramı"
+     ],
+     "a": 1,
+     "e": "Kavram karikatürleri bir kavrama ilişkin alternatif görüşleri karakterler aracılığıyla sunar, tartışma başlatır ve kavram yanılgılarını açığa çıkarır. Yapılandırılmış gridde öğrenci verilen kutucuklar arasından seçim yapar; kelime ilişkilendirme testi anahtar kavrama çağrışım ister.",
+     "l": 2
+    },
+    {
+     "q": "Felsefi bir metnin çözümlenmesinde aşağıdaki aşamalardan hangisi metni değerlendirme aşamasına aittir?",
+     "o": [
+      "Metnin yazıldığı tarihsel bağlamı belirleme",
+      "Metnin temel sorusunu bulma",
+      "Argümanın öncüllerinin doğruluğunu ve sonucun öncüllerden çıkıp çıkmadığını sorgulama",
+      "Metinde geçen anahtar kavramları listeleme",
+      "Yazarın ana tezini kendi cümleleriyle ifade etme"
+     ],
+     "a": 2,
+     "e": "Bağlam, soru, kavram ve tez bulma metni anlama aşamasıdır. Öncüllerin doğruluğunu ve akıl yürütmenin geçerliliğini sorgulamak ise metni eleştirel olarak değerlendirmektir. Doğru sıra önce anlama, sonra değerlendirmedir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrencilerden bir felsefi metindeki iddiaları, gerekçeleri ve itirazları kutular ve oklarla görselleştirmeleri istenmektedir. Bu teknik hangisidir?",
+     "o": [
+      "Zihin haritası (serbest çağrışım)",
+      "Beyin fırtınası",
+      "Altı şapkalı düşünme",
+      "Drama",
+      "Argüman haritalama"
+     ],
+     "a": 4,
+     "e": "Argüman haritalama, iddia, gerekçe, itiraz ve yanıt ilişkilerini görselleştirerek akıl yürütmenin yapısını açığa çıkarır. Zihin haritası bir konunun çağrışımlarını dallandırır ama mantıksal destek ilişkisini göstermez.",
+     "l": 1
+    },
+    {
+     "q": "Platon'un 'Gyges'in yüzüğü' öyküsü (görünmez kılan bir yüzük bulan çobanın davranışları) felsefe dersinde hangi amaçla kullanılır ve bu bir ne türü etkinliktir?",
+     "o": [
+      "Bilimsel bir deneyin sonucu",
+      "Tarihsel bir olayın incelenmesi",
+      "Bir psikoloji testinin uygulanması",
+      "Mantık kurallarının ezberletilmesi",
+      "Görülmeme garantisi olsa da insanın adil davranıp davranmayacağını sorgulatan bir düşünce deneyi"
+     ],
+     "a": 4,
+     "e": "Gyges'in yüzüğü, ahlaklı davranışın yalnızca cezalandırılma korkusuna mı yoksa adaletin kendi değerine mi dayandığını sorgulatan klasik bir düşünce deneyidir. Düşünce deneyleri kurgusal durumlarla soyut felsefi sorunları somutlaştırır.",
+     "l": 1
+    },
+    {
+     "q": "Kohlberg'in 'Heinz ikilemi' (hasta karısı için ilacı çalmak zorunda kalan bir adam) gibi ahlaki ikilemlerin sınıfta tartışılmasında öğretmenin öncelikle dikkat etmesi gereken nokta hangisidir?",
+     "o": [
+      "Tek doğru yanıtı baştan açıklamak",
+      "Öğrencilerin hangi tarafı seçtiğine göre not vermek",
+      "Yalnızca sınıfın çoğunluğunun görüşünü dikkate almak",
+      "Öğrencilerin verdiği yanıttan çok, yanıtlarının arkasındaki gerekçelendirmenin niteliğine odaklanmak",
+      "Tartışmayı mümkün olduğunca kısa tutmak"
+     ],
+     "a": 3,
+     "e": "Kohlberg'e göre ahlaki gelişimi gösteren şey verilen karar değil, kararı destekleyen akıl yürütmenin düzeyidir. İkilem tartışmalarında öğretmen gerekçeleri derinleştiren sorular sorar, bir üst düzeydeki gerekçelerle karşılaşmayı sağlar.",
+     "l": 3
+    },
+    {
+     "q": "I. Analitik rubrik, performansın her ölçütü için ayrı puan verir.  II. Bütüncül rubrik, ayrıntılı ve ölçüt bazlı geri bildirim sağlamada analitik rubrikten daha güçlüdür.  III. Rubrikler puanlayıcı güvenirliğini artırmaya yardımcı olur.  Yukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "I doğrudur: Analitik rubrik ölçütleri ayrı ayrı puanlar. III doğrudur: Açık ölçütler farklı puanlayıcıların daha tutarlı puan vermesini sağlar. II yanlıştır: Ölçüt bazlı ayrıntılı geri bildirim analitik rubriğin üstünlüğüdür; bütüncül rubrik hızlıdır ama ayrıntı vermez.",
+     "l": 2
+    },
+    {
+     "q": "Bir felsefe öğretmeni dönem boyunca öğrencilerinin yazdığı denemeleri, kavram haritalarını, öz değerlendirme notlarını ve bunların gelişimini bir dosyada toplayarak değerlendiriyor. Kullanılan ölçme aracı ve en önemli üstünlüğü hangisidir?",
+     "o": [
+      "Çoktan seçmeli test; nesnel puanlama",
+      "Portfolyo (ürün dosyası); öğrencinin zaman içindeki gelişimini göstermesi",
+      "Doğru-yanlış testi; hızlı uygulama",
+      "Eşleştirme testi; geniş kapsam",
+      "Sözlü sınav; anlık değerlendirme"
+     ],
+     "a": 1,
+     "e": "Portfolyo öğrencinin çalışmalarını sistemli olarak bir araya getirerek süreç içindeki gelişimini gösterir, öz değerlendirme ve yansıtmayı destekler. Diğer araçlar tek bir zaman kesitindeki performansı ölçer.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen, ünite ortasında öğrencilerin 'bilgi' ve 'inanç' kavramlarını karıştırdığını kısa bir yazılı etkinlikle fark ediyor ve sonraki dersleri bu eksikliği giderecek biçimde yeniden düzenliyor. Bu uygulama hangi değerlendirme türüne örnektir?",
+     "o": [
+      "Biçimlendirici (izleme) değerlendirme",
+      "Özetleyici (düzey belirleme) değerlendirme",
+      "Norm dayanaklı değerlendirme",
+      "Yerleştirme amaçlı değerlendirme",
+      "Standart test değerlendirmesi"
+     ],
+     "a": 0,
+     "e": "Süreç içinde öğrenme eksiklerini belirleyip öğretimi buna göre düzenlemek biçimlendirici değerlendirmedir. Özetleyici değerlendirme dönem ya da ünite sonunda not ve karar amacı taşır; norm dayanaklı değerlendirme öğrenciyi grubuna göre konumlar.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen öğrencilerden 'Ölüm cezası ahlaken savunulabilir mi?' sorusunu tartışmalarını istiyor; sınıfı iki gruba ayırıyor, gruplar önceden belirlenen sürelerle görüşlerini savunuyor ve sonunda jüri karar veriyor. Kullanılan teknik ve olası sınırlılığı hangisinde doğru verilmiştir?",
+     "o": [
+      "Araştırma topluluğu; öğretmenin tartışmaya hiç karışmaması gerekir.",
+      "Beyin fırtınası; fikirler eleştirilmeden toplanır.",
+      "Drama; öğrenciler rol yapamayabilir.",
+      "Düz anlatım; öğrenciler pasif kalır.",
+      "Münazara; amacın ortak anlayış yerine kazanmak olması, öğrencilerin karşı görüşü anlamak yerine çürütmeye odaklanmasına yol açabilir."
+     ],
+     "a": 4,
+     "e": "Karşıt iki grubun kurallı biçimde görüş savunduğu ve jürinin karar verdiği teknik münazaradır. Rekabetçi yapısı nedeniyle öğrenciler hakikati birlikte aramak yerine kazanmaya odaklanabilir; bu, felsefi araştırma topluluğunun iş birlikçi yapısından farkıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen 'Ahlaki değerler görecelidir.' tezini savunan bir metni okuttuktan sonra öğrencilerden, metindeki argümanın öncüllerini ayırmalarını, örtük bir öncül olup olmadığını bulmalarını ve sonra kendi görüşlerini karşı örnekle desteklemelerini istiyor. Bu etkinlik revize Bloom taksonomisinin en çok hangi üst düzey basamaklarını hedefler?",
+     "o": [
+      "Hatırlama ve anlama",
+      "Anlama ve uygulama",
+      "Yalnızca hatırlama",
+      "Çözümleme ve değerlendirme",
+      "Yalnızca uygulama"
+     ],
+     "a": 3,
+     "e": "Argümanı parçalarına ayırmak ve örtük öncülü bulmak çözümleme; öncülleri sorgulayıp karşı örnekle görüş bildirmek değerlendirme basamağıdır. Hatırlama ve anlama alt düzey basamaklardır.",
+     "l": 3
+    },
+    {
+     "q": "Sınıf ortamında felsefi tartışma yürüten bir öğretmenin aşağıdaki davranışlarından hangisi Çocuklar İçin Felsefe yaklaşımının ilkeleriyle çelişir?",
+     "o": [
+      "Tartışma sırasında kendi felsefi görüşünü kesin doğru olarak sunup öğrencileri buna yönlendirmesi",
+      "Öğrencilerden birbirinin görüşüne dayanarak konuşmalarını istemesi",
+      "'Buna bir karşı örnek verebilir misin?' gibi sorular sorması",
+      "Tartışmanın gidişatını öğrencilerin sorularına göre biçimlendirmesi",
+      "Sessiz kalan öğrencileri nazikçe katılıma davet etmesi"
+     ],
+     "a": 0,
+     "e": "P4C'de öğretmen içerik bakımından tarafsız, yöntem bakımından yönlendiricidir: Düşünme süreçlerini (gerekçe, karşı örnek, tutarlılık) teşvik eder ama kendi görüşünü kesin doğru olarak dayatmaz. Diğer seçenekler araştırma topluluğunun iyi uygulamalarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir mantık öğretmeni, öğrencilerinin geçerlilik ile doğruluğu karıştırdığını fark ediyor. Bu kavram yanılgısını gidermek için aşağıdaki etkinliklerden hangisi en uygun olur?",
+     "o": [
+      "Geçerlilik tanımını öğrencilere beş kez yazdırmak",
+      "Yalnızca hem geçerli hem doğru öncüllü örnekler göstermek",
+      "Öncülleri yanlış ama biçimce geçerli ve öncülleri doğru ama biçimce geçersiz kıyaslar verip öğrencilerden karşılaştırmalarını istemek",
+      "Konuyu atlayıp sembolik mantığa geçmek",
+      "Kavram yanılgısını not ederek dönem sonu sınavında sormak"
+     ],
+     "a": 2,
+     "e": "Yanılgıyı gidermek için iki kavramı birbirinden ayıran karşıt örnekler (geçerli-yanlış, geçersiz-doğru) birlikte sunulmalıdır; bu, bilişsel çatışma yaratıp ayırt edici özelliği görünür kılar. Yalnızca iki özelliğin bir arada bulunduğu örnekler yanılgıyı pekiştirir; tekrar yazdırma ise anlamlı öğrenme sağlamaz.",
+     "l": 3
+    },
+    {
+     "q": "Bir psikoloji öğretmeni, Asch'in uyma deneyini anlattıktan sonra öğrencilerden sosyal medyadaki 'beğeni' davranışlarına ilişkin kendi gözlemlerini bu kavramla ilişkilendirmelerini istiyor. Bu etkinliğin öğretim açısından temel değeri nedir?",
+     "o": [
+      "Deneyin tarihini ezberletmesi",
+      "Kuramsal kavramı öğrencinin günlük yaşamıyla ilişkilendirerek anlamlı ve kalıcı öğrenmeyi desteklemesi",
+      "Öğrencileri sosyal medyadan uzaklaştırması",
+      "Ders süresini doldurması",
+      "Konuyu dağıtarak dikkat çekmesi"
+     ],
+     "a": 1,
+     "e": "Kavramların öğrencinin kendi yaşantısıyla ilişkilendirilmesi, yeni bilginin var olan bilişsel yapılarla bağlanmasını sağlayarak anlamlı öğrenmeyi (Ausubel) ve transferi destekler. Felsefe grubu derslerinde günlük yaşam örnekleri soyut kavramları somutlaştırır.",
+     "l": 2
+    },
+    {
+     "q": "Bir felsefe öğretmeni yazılı sınavında 'Bilgi nedir? Platon ve Locke'un görüşlerini karşılaştırarak kendi görüşünüzü gerekçelendiriniz.' sorusunu soruyor. Bu soru türünün puanlamasındaki temel sorunu azaltmak için ne yapılmalıdır?",
+     "o": [
+      "Soruyu çoktan seçmeli hâle getirmek",
+      "Yanıt uzunluğuna göre puan vermek",
+      "Öğrencinin el yazısının güzelliğini dikkate almak",
+      "Puanlama ölçütlerini önceden belirleyen bir rubrik hazırlayıp kullanmak ve mümkünse ikinci bir puanlayıcıya puanlatmak",
+      "Öğrencinin öğretmenle aynı görüşte olup olmadığına göre puanlamak"
+     ],
+     "a": 3,
+     "e": "Uzun yanıtlı (yazılı) sınavların temel sorunu puanlamanın öznelliği, yani puanlayıcı güvenirliğinin düşüklüğüdür. Önceden hazırlanmış rubrik ve bağımsız ikinci puanlayıcı bu sorunu azaltır. Uzunluk, el yazısı ya da görüş benzerliği geçersiz ölçütlerdir.",
+     "l": 3
+    },
+    {
+     "q": "Bir sosyoloji öğretmeni öğrencilerinden kendi mahallelerinde 'komşuluk ilişkilerinin değişimi' konusunda yaşlılarla görüşme yapmalarını, bulgularını Tönnies'in kavramlarıyla yorumlayıp sınıfta sunmalarını istiyor. Bu etkinlik için aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Araştırmaya dayalı öğrenmeyi destekler.",
+      "Kuramsal kavramları gerçek yaşam verileriyle ilişkilendirir.",
+      "Nitel veri toplama becerisi kazandırır.",
+      "Sunum ve iletişim becerilerini geliştirir.",
+      "Öğrencilerin yalnızca hatırlama düzeyinde bilgi kazanmasını amaçlar."
+     ],
+     "a": 4,
+     "e": "Etkinlik veri toplama, kavramla yorumlama ve sunma aşamaları içerdiği için uygulama, çözümleme ve değerlendirme gibi üst düzey becerileri hedefler; yalnızca hatırlama düzeyiyle sınırlı değildir. Diğer seçenekler etkinliğin gerçek kazanımlarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Felsefe derslerinde 'Felsefi bir soru nasıl ayırt edilir?' sorusuna öğretmenin vereceği en uygun yanıt hangisidir?",
+     "o": [
+      "Yanıtı bir ansiklopediden kesin olarak bulunabilen sorudur.",
+      "Yanıtı yalnızca gözlem ya da deneyle kesin olarak belirlenemeyen, kavramsal ve temel nitelikte, tartışmaya açık sorudur.",
+      "Yanıtı yalnızca bir sayı ya da tarih olan sorudur.",
+      "Yalnızca filozofların sorabileceği, günlük yaşamla ilgisi olmayan sorudur.",
+      "Yanıtı herkes için aynı olan ve tartışılamayan sorudur."
+     ],
+     "a": 1,
+     "e": "Felsefi sorular ('Adalet nedir?', 'Zihin beyinle aynı mıdır?') kavramsal, temel ve tartışmaya açıktır; olgusal yollarla kesin yanıtlanamaz. Bu sorular günlük yaşamdan da doğabilir; P4C yaklaşımı çocukların bile felsefi soru üretebildiğini gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen 'Gölge ile nesne arasındaki ilişki, bilgi ile gerçeklik arasındaki ilişkiye benzer mi?' sorusuyla dersine başlıyor ve öğrencilere önce mağara alegorisini canlandırtıyor, sonra tartışma yaptırıyor. Öğretmenin kullandığı yöntem bileşimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Düz anlatım ve soru-cevap",
+      "Programlı öğretim ve test",
+      "Drama ve düşünce deneyine dayalı tartışma",
+      "Gösterip yaptırma ve ezber",
+      "Laboratuvar deneyi ve rapor"
+     ],
+     "a": 2,
+     "e": "Mağara alegorisinin canlandırılması drama, alegorinin kendisi bir düşünce deneyidir; ardından yapılan tartışma öğrencinin kavramı sorgulamasını sağlar. Bu bileşim soyut bilgi kuramsal sorunları somut ve yaşantıya dayalı hâle getirir.",
+     "l": 2
+    },
+    {
+     "q": "Felsefe grubu derslerinde hedef belirlerken sıkça başvurulan revize edilmiş Bloom taksonomisinde bilişsel süreç boyutunun en üst basamağı hangisidir?",
+     "o": [
+      "Yaratma",
+      "Değerlendirme",
+      "Çözümleme",
+      "Uygulama",
+      "Anlama"
+     ],
+     "a": 0,
+     "e": "Revize Bloom taksonomisinde (Anderson ve Krathwohl) bilişsel süreçler hatırlama, anlama, uygulama, çözümleme, değerlendirme ve yaratma olarak sıralanır; en üst basamak yaratmadır. Özgün taksonomide ise en üstte değerlendirme yer alıyordu; bu fark sık sorulan bir çeldiricidir.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}

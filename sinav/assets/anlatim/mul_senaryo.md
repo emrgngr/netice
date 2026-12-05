@@ -39,6 +39,8 @@ Bu sıra, mülakatta cevabınızı da yapılandırır: "Önce can güvenliğini 
 Bazı adaylar etkileyici görünmek için kendi başına, mevzuat dışı ve sert çözümler önerir: "Rüşvet teklif edeni orada derslerini veririm", "Kural ihlal eden akrabamı herkesten sert cezalandırırım." Komisyon için bu cevaplar, adayın **yetkisini aşabileceğinin** işaretidir. Doğru cevap çoğu zaman sakin, usule uygun ve "sıkıcı" görünen cevaptır: reddet, kayda al, bildir, mevzuata göre işlem yap.
 :::
 
+**Sınav ipucu:** Seçenekleri karar sırasına (can – hukuk – tarafsızlık – görev – bildirim) göre tarayın; can güvenliğini sonraya bırakan ya da hukuku kişisel ilişkiye feda eden seçenek her zaman yanlıştır.
+
 ## 2. Kamu Görevlilerinin Etik Davranış İlkeleri
 
 Kamu görevlilerinin uyması gereken etik ilkeler, 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması Hakkında Kanun'a dayanılarak çıkarılan **Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik**'te düzenlenmiştir. Bu ilkeler, senaryo sorularının çoğunun gizli anahtarıdır:
@@ -63,6 +65,20 @@ Kamu görevlilerinin uyması gereken etik ilkeler, 5176 sayılı Kamu Görevlile
 
 Bunlara ek olarak 657 sayılı Devlet Memurları Kanunu, memurlar için doğrudan yasaklar içerir. Senaryolarla en çok ilgili olanlar: **m. 7** (tarafsızlık ve devlete bağlılık), **m. 11** (amirin emirlerine uyma ve aykırı emir), **m. 15** (basına bilgi veya demeç verme yasağı), **m. 29** (hediye alma ve menfaat sağlama yasağı), **m. 31** (gizli bilgileri açıklama yasağı). Kolluk ve askerî personel için kendi personel ve disiplin mevzuatlarında bunlara benzer ve çoğu zaman daha sıkı hükümler bulunur.
 
+:::ornek Örnek 1 — kavram eşleştirme (olumsuz kök)
+Aşağıdakilerin hangisinde kamu görevlisinin davranışı ile ilgili etik ilke **yanlış** eşleştirilmiştir?
+
+A) Yakın akrabasıyla ilgili işlemden çekilmek — Hediye alma ve menfaat sağlama yasağı
+B) İşlem bittikten sonra getirilen "teşekkür" hediyesini kabul etmemek — Hediye alma ve menfaat sağlama yasağı
+C) Vatandaşa işlemin neden bu şekilde yapıldığını açıklamak — Bilgi verme ve saydamlık
+D) Yetkisi olmayan bir konuda "İşinizi ben hallederim." dememek — Bağlayıcı açıklamalar ve gerçek dışı beyan
+E) Kendisine yapılan rüşvet teklifini amirine bildirmek — Yetkili makamlara bildirim
+---
+Yakın akrabayla ilgili işlemden çekilmek, kişisel menfaatin görevi etkilemesini önlemeye yöneliktir ve **çıkar çatışmasından kaçınma** ilkesinin karşılığıdır; ortada bir hediye ya da menfaat teklifi yoktur. B, C, D ve E'deki eşleştirmeler tablodaki ilkelerle birebir örtüşür. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Etik ilke sorularında davranışın hangi riski önlediğine bakın: Menfaat ve hediye varsa hediye yasağı, yakınlık varsa çıkar çatışması, kamu malı varsa kamu malını kullanma ilkesi.
+
 ## 3. Rüşvet, Hediye ve Menfaat Teklifleri
 
 ### Temel kural: Reddet – Kayda al – Bildir
@@ -86,7 +102,7 @@ Görevle bağlantılı "teşekkür hediyesi" de kabul edilmez. 657 sayılı Kanu
 
 Güçlü cevabın son cümlesi önemlidir: Teklif yapan kişinin yakını olan hükümlüye **kötü davranmak** da yanlıştır; görevli hem ayrıcalık tanımaz hem de cezalandırma yoluna gitmez.
 
-:::ornek Örnek 1 — Rüşvet teklifi
+:::ornek Örnek 2 — Rüşvet teklifi
 Trafik denetiminde kural ihlali yapan bir sürücü, ceza yazılmaması için görevliye para uzatıyor. Aşağıdakilerden hangisi **en doğru** davranıştır?
 
 A) Parayı alıp ceza yazmamak
@@ -97,6 +113,8 @@ E) Sürücüyü sözlü olarak uyarıp yoluna devam etmesine izin vermek
 ---
 Rüşvet teklif etmek başlı başına suçtur ve görevli, göreviyle bağlantılı olarak öğrendiği bu suçu bildirmekle yükümlüdür (TCK m. 279). A ve C doğrudan rüşvet suçudur; C'de cezanın yazılması suçu ortadan kaldırmaz. B bildirim yükümlülüğünü ihlal eder. E hem ihlali hem teklifi işlemsiz bırakır. Ayrıca asıl trafik ihlali için de mevzuata göre işlem yapılır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Rüşvet ve hediye sorularında doğru seçenek üç fiili birlikte taşır: reddet, kayda al, bildir. Yalnızca "reddetmek" içeren seçenek eksiktir.
 
 ## 4. Hukuka Aykırı Emir
 
@@ -122,7 +140,7 @@ Anayasa'nın 137. maddesine göre:
 | Mevzuata aykırı (suç değil), üst ısrar edip yazıyla yeniler | Yerine getirilir | Uygulayan sorumlu olmaz |
 | Konusu suç teşkil eden | Hiçbir şekilde yerine getirilmez | Yerine getiren sorumluluktan kurtulamaz |
 
-:::ornek Örnek 2 — Yazılı ısrar
+:::ornek Örnek 3 — Yazılı ısrar
 Mevzuata aykırı olduğunu bildirdiğiniz, ancak konusu suç teşkil etmeyen bir emirde amiriniz ısrar eder ve emri yazılı olarak yeniler. Anayasa m. 137'ye göre sonuç hangisidir?
 
 A) Emir hiçbir şekilde yerine getirilmez.
@@ -137,6 +155,8 @@ Anayasa m. 137'ye göre üst, aykırılık bildirimine rağmen emrinde ısrar ed
 :::dikkat Sık yapılan hata
 "Yazılı emir her şeyi meşru kılar" düşüncesi yanlıştır. Yazılı ısrar yalnızca **suç teşkil etmeyen** aykırı emirlerde uygulayanı sorumluluktan kurtarır. Konusu suç olan emir (ör. gözaltındaki kişiye kötü muamele, delil karartma, resmî belgede sahtecilik) yazılı da olsa, rütbesi ne olursa olsun kim verirse versin **hiçbir şekilde yerine getirilmez.** Sınavlarda bu iki durum genellikle iki ayrı soru olarak sorulur; "suç teşkil etmeyen" ifadesine dikkat edin.
 :::
+
+**Sınav ipucu:** Aykırı emir sorularında önce "konusu suç mu?" sorusunu sorun; suçsa yazılı ısrar da sonucu değiştirmez, suç değilse yazılı ısrarla emir uygulanır ve uygulayan sorumlu olmaz.
 
 ## 5. Ekip İçi Çatışma, Amirle İlişki ve Risk Bildirme
 
@@ -162,7 +182,7 @@ Ekip lideri planı onaylamış olsa bile, ciddi bir güvenlik açığı fark ede
 
 Bir amirin bir personeli sürekli başkalarının önünde aşağıladığını görüyorsanız, doğru yol durumu **kayıt altına almak** ve kurumun öngördüğü **şikâyet ve başvuru yollarını** kullanmaktır. Sosyal medyada paylaşmak, amirle kavga etmek ya da görmezden gelmek uygun değildir.
 
-:::ornek Örnek 3 — Alkollü personel
+:::ornek Örnek 4 — Alkollü personel
 Bir ekip arkadaşınız alkollü olarak göreve geldi ve silah taşıyacağı bir göreve çıkmak üzere. Aşağıdakilerden hangisi **en doğru** davranıştır?
 
 A) Arkadaşlığınız zarar görmesin diye görmezden gelmek
@@ -173,6 +193,8 @@ E) Kendi silahını da teslim edip görevi bırakmak
 ---
 Silahlı bir görevde alkollü personel, kendisi, ekip ve vatandaşlar için ağır ve acil bir risktir. Bu tür durumlarda "önce kişiyle konuşma" aşaması beklenmez; can güvenliği önceliklidir. A ve B riski sürdürür; D bildirimi geciktirir ve söylentiye dönüşür; E ise görevi aksatır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Ekip içi sorunlarda olağan sıra "önce kişiyle konuş, sonra amire ilet"tir; ancak sorudaki durumda can güvenliğine yönelik acil bir risk varsa doğru seçenek derhal bildirimdir.
 
 ## 6. Vatandaşla Gerginlik ve Zor Kullanma
 
@@ -213,7 +235,7 @@ Gözaltındaki kişinin **müdafi (avukat) ile görüşme hakkı** (CMK m. 149 v
 - **Kaybolan çocuk:** Çocuk güvenli bir noktada görevlinin yanında tutulur; anons veya telsizle ailesine ulaşılması sağlanır. Çocuğu yalnız bırakmak ya da tanımadığı birine teslim etmek yanlıştır.
 - **Kayıp başvurusu** için "24 saat bekleme" şartı yoktur; başvuru **bekletilmeden** alınır ve işlem hemen başlatılır. Özellikle çocuk, yaşlı ve hasta kayıplarında ilk saatler kritiktir.
 
-:::ornek Örnek 4 — Zor kullanmanın sona ermesi
+:::ornek Örnek 5 — Zor kullanmanın sona ermesi
 Bir şüpheliyi yakalama sırasında şüpheli direnmeyi bırakıp teslim oluyor. Aşağıdakilerden hangisi **en doğru** davranıştır?
 
 A) Bir daha direnmemesi için güç kullanmaya bir süre daha devam etmek
@@ -224,6 +246,8 @@ E) Olay yerinde görüntü alıp sosyal medyada paylaşmak
 ---
 Zor kullanma yalnızca direnmeyi kırmak için ve gerektiği ölçüde kullanılır; direnç sona erdiğinde güç kullanımı da derhal biter. A ve D kötü muameledir ve suç oluşturabilir. C görev ihmalidir; şüpheli hakkında yasal işlem yapılmalıdır. E gizlilik ve kişilik haklarını ihlal eder. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Zor kullanma sorularında dört ilkeyi (gerekli, orantılı, kademeli, direnç bitince biter) kontrol edin; teslim olmuş kişiye yönelik her türlü güç ya da aşağılama seçeneği yanlıştır.
 
 ## 7. Gizlilik, Basın ve Sosyal Medya
 
@@ -244,7 +268,7 @@ Basına açıklama yapma yetkisi yalnızca kurumun yetkilendirdiği kişilerdedi
 
 Misyon koruma, istihbarat ve özel operasyon gibi görevlerde güvenlik bilgileri **"bilmesi gereken" (need-to-know)** ilkesiyle sınırlıdır: Bir bilgiyi yalnızca o bilgiye görevi gereği ihtiyaç duyan kişi bilir. Yurt dışındaki temsilcilikte çalışan yerel bir personelin "merak ettiğim için" kamera yerlerini veya nöbet değişim saatlerini sorması, iyi niyetli bile olsa bir **güvenlik riskidir**: bilgi verilmez ve durum güvenlik sorumlusuna/amire bildirilir.
 
-:::ornek Örnek 5 — Yakın akrabanın sorusu
+:::ornek Örnek 6 — Yakın akrabanın sorusu
 Bir operasyon hakkında bilgi sahibi olduğunuzu bilen bir yakınınız, operasyonun saatini soruyor. "Kimseye söylemem, sadece merak ediyorum" diyor. Aşağıdakilerden hangisi **en doğru** davranıştır?
 
 A) Yakınınız olduğu için saati söylemek
@@ -255,6 +279,8 @@ E) Soruyu cevaplamak için amirinden izin istemek
 ---
 Göreve ilişkin bilgiler yakınlık derecesi ne olursa olsun yetkisiz kişilerle paylaşılmaz. A ve B bilgiyi kısmen ya da tamamen açıklar. D yalan söylemeyi gerektirir ve gereksizdir; nazik bir ret yeterlidir. E anlamsızdır, çünkü yetkisiz kişiye bilgi verilmesi zaten söz konusu olamaz. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Gizlilik sorularında "yakın akraba", "sadece merak ediyorum", "kimseye söylemem" ifadeleri çeldiricidir; yetkisiz kişi kavramına aile de dâhildir, basın ise yetkili sözcüye yönlendirilir.
 
 ## 8. Çıkar Çatışması ve Eşitlik
 
@@ -273,6 +299,22 @@ Anayasa m. 10'a göre herkes, dil, ırk, renk, cinsiyet, siyasi düşünce, fels
 
 Bir mahalle sakini komşusu hakkında yalnızca kişisel husumete dayanan bir talepte bulunup sizden "biraz sıkıştırmanızı" isterse: Somut bir suç veya ihlal iddiası **yoksa** kolluk yetkisi kişisel husumet için kullanılmaz. Somut bir ihbar **varsa** usulüne göre kayda alınıp değerlendirilir. Kolluk yetkisi kişisel kavgaların aracı değildir.
 
+:::ornek Örnek 7 — vaka/senaryo
+Bir mahalle sakini karakola gelerek komşusuyla aralarında eski bir kırgınlık olduğunu anlatıyor ve görevliden, komşusu hakkında herhangi bir somut olay bildirmeden "onu biraz sıkıştırmasını" istiyor.
+
+Görevlinin en doğru davranışı aşağıdakilerden hangisidir?
+
+A) Vatandaşı memnun etmek için komşunun kimliğini sık sık kontrol etmek
+B) Talebi alaycı bir dille geri çevirip vatandaşı karakoldan çıkarmak
+C) Komşuyu karakola çağırıp vatandaşla yüzleştirmek
+D) Talebi kabul edip durumu amirine bildirmemek
+E) Kolluk yetkisinin kişisel husumet için kullanılamayacağını nazikçe açıklamak; somut bir suç veya ihlal iddiası olursa bunun usulüne göre kayda alınacağını belirtmek
+---
+Somut bir suç ya da ihlal iddiası yoksa kolluk yetkisi kişisel kavgaların aracı olamaz; ancak gerçek bir ihbar gelirse usulüne göre kayda alınıp değerlendirilir. E bu iki yönü de içerir. A ve C yetkiyi kişisel husumete alet eder; D bunu gizlice yapar. B ise sonuç olarak doğru reddi içerse de nezaket ve saygı ilkesine aykırı bir üslup kullanır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Çıkar çatışmasında "Ben tarafsız davranırım" diyen seçenek yetersizdir; doğru cevap amire bildirip işlemden çekilmeyi içerir, çünkü tarafsızlık görüntüsü de korunmalıdır.
+
 ## 9. Dürüstlük, Hata Yönetimi ve Görev Disiplini
 
 - **Yapılan hata gizlenmez.** Tutanağa yanlışlıkla hatalı bilgi yazdığınızı fark ederseniz, amirinize bildirir ve mevzuatın öngördüğü usulle düzeltirsiniz. Resmî belgeyi kendi başınıza değiştirmek, yırtmak ya da yok etmek **resmî belgede sahtecilik** (TCK m. 204) veya **resmî belgeyi bozma, yok etme ya da gizleme** (TCK m. 205) suçunu oluşturabilir.
@@ -283,6 +325,26 @@ Bir mahalle sakini komşusu hakkında yalnızca kişisel husumete dayanan bir ta
 - **Sınav güvenliği:** Yetkisiz soru belgeleri kullanılmaz; sınav güvenliğini ihlal eden durum yetkililere bildirilir. Sınavda kopya teklifini reddetmek, kolluk adayının dürüstlük ilkesinin ilk sınavıdır.
 - **İzindeyken olay:** Hafta sonu izindeyken yaralılı bir trafik kazasına tanık olursanız, olay yerini güvenli hâle getirir, **112'yi** arar ve bildiğiniz ölçüde ilk yardım yaparsınız. Kamu görevlisinin sorumluluk bilinci mesai saatiyle sınırlı değildir.
 - **Hayat kurtarma önceliği:** Sahil Güvenlik ekibi içinde düzensiz göçmenler bulunan batmak üzere bir botla karşılaşırsa önce **hayatları kurtarır**, ardından yasal işlemleri mevzuata uygun şekilde yürütür.
+
+:::ornek Örnek 8 — öncüllü
+Aşağıdaki davranışlardan hangileri dürüstlük ve görev disiplini ilkelerine **uygundur**?
+
+I. Tutanağa hatalı bilgi yazdığını fark eden görevlinin belgeyi yırtıp kimseye söylemeden yenisini düzenlemesi
+
+II. Kendisine teslim edilen, içinde para bulunan cüzdanın içeriğiyle birlikte tutanağa geçirilip usulüne uygun teslim edilmesi
+
+III. İzinli olduğu bir gün yaralılı trafik kazasına tanık olan personelin olay yerini güvenli hâle getirip 112'yi araması
+
+A) Yalnız I
+B) Yalnız II
+C) I ve III
+D) II ve III
+E) I, II ve III
+---
+II'de bulunmuş eşya kayıt altına alınarak usulüne göre teslim edilmiştir; III'te kamu görevlisinin sorumluluk bilincinin mesai saatiyle sınırlı olmadığı gösterilmiştir. I ise hatayı gizlemektir ve resmî belgeyi yok etme ya da bozma suçunu oluşturabilir; doğrusu hatayı amire bildirip usulüyle düzeltmektir. I'i içeren A, C ve E yanlış; B ise III'ü dışarıda bırakır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Hata yönetimi sorularında "gizlemek", "yırtmak", "kendi başına düzeltmek" ifadeleri suç oluşturabilecek davranışları gösterir; doğru seçenek "bildir ve usulüyle düzelt" kalıbındadır.
 
 ## 10. Mülakatta Senaryo Cevabı Nasıl Kurulur?
 
@@ -301,7 +363,7 @@ Bir mahalle sakini komşusu hakkında yalnızca kişisel husumete dayanan bir ta
 
 Zayıf cevapların ilki kayırma, ikincisi ters yönde ayrımcılıktır; ikisi de eşitlik ilkesine aykırıdır.
 
-:::ornek Örnek 6 — Torpil teklifi
+:::ornek Örnek 9 — Torpil teklifi
 Yazılı sınavı kazanan bir aday, mülakattan önce bir tanıdığından "Komisyonda tanıdığım var, bir miktar ödersen halledebilirim" teklifi alıyor. Adayın en doğru davranışı aşağıdakilerden hangisidir?
 
 A) Teklifi kabul edip ödemeyi mülakat sonrasına bırakmak
@@ -313,7 +375,7 @@ E) Teklifin doğru olup olmadığını anlamak için küçük bir ön ödeme yap
 Böyle bir teklif liyakat ilkesine aykırıdır, rüşvet ve dolandırıcılık gibi suçlarla bağlantılı olabilir. Doğru tutum kesin ret, kendi hazırlığına güven ve gerektiğinde bildirimdir. A ve E suça iştirak riski taşır; B kapıyı açık bırakır; D ise sorunu yayar. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Kayıp başvurusu
+:::ornek Örnek 10 — Kayıp başvurusu
 Bir vatandaş, yakınının kaybolduğunu ancak "üzerinden 24 saat geçmediği için" başvuru yapamayacağını düşündüğünü söylüyor. Görevlinin en doğru davranışı hangisidir?
 
 A) 24 saat dolmadan başvuru alınamayacağını söylemek
@@ -324,6 +386,8 @@ E) Kaybolan kişinin yetişkin olması nedeniyle başvuruyu reddetmek
 ---
 Kayıp başvurusu için bekleme süresi şartı bulunmaz; özellikle ilk saatler kişinin bulunması açısından kritiktir. Başvuru bekletilmeden kayda alınır ve işlemler hemen başlatılır. A ve E yaygın bir yanlış inanca dayanır; B hizmeti vatandaşa yükler; D ise kayıt ve işlem gecikmesi yaratır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Mülakat cevabınızı dört cümleyle kurun: ilk tepki, hukuki dayanak, bildirim ve kayıt, görevin sürekliliği. Komisyon özellikle dayanak cümlesini dinler.
 
 ## 11. Özet Tablo
 
@@ -348,6 +412,8 @@ Kayıp başvurusu için bekleme süresi şartı bulunmaz; özellikle ilk saatler
 :::akilda Akılda kalsın
 Senaryo sorularının formülü: **CAN → HUKUK → TARAFSIZLIK → GÖREV → BİLDİRİM.** Rüşvette üç fiil: **reddet, kaydet, bildir.** Emirde iki kapı: suç değilse "bildir, yazılı ısrar varsa uygula"; suçsa "asla". Zor kullanmada dört ilke: **gerekli, orantılı, kademeli, direnç bitince biter.**
 :::
+
+**Sınav ipucu:** Tablodaki her durumu bir senaryoya çevirip yalnızca "doğru davranış" sütununu ezberleyin; çoktan seçmeli sorularda doğru seçenek genellikle bu sütundaki ifadelere çok yakındır.
 
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
@@ -374,6 +440,8 @@ Kalan seçenekler arasında **en eksiksiz** olanı seçin: "Reddetmek" doğru am
 - Bu konudaki her senaryo için dört cümlelik bir cevap (ilk tepki – dayanak – bildirim – süreklilik) yazın ve yüksek sesle söyleyin.
 - Anayasa m. 10, 17, 70 ve 137'yi, 657 sayılı Kanun m. 7, 11, 15, 29 ve 31'i birer cümleyle özetleyen bir kart hazırlayın.
 - Bu uygulamadaki hap bilgi kartları ve konu sorularıyla en az iki tur tekrar yapın.
+
+**Sınav ipucu:** Eleme taktiğini uyguladıktan sonra iki seçenek kalırsa daha eksiksiz olanı (bildirim ve kayıt adımını da içereni) seçin; istisnaları (acil risk, suç teşkil eden emir, can güvenliği) ayrıca kontrol edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 2709 sayılı Türkiye Cumhuriyeti Anayasası (m. 10 kanun önünde eşitlik, m. 17 işkence ve kötü muamele yasağı, m. 70 kamu hizmetine girme, m. 137 kanunsuz emir), 657 sayılı Devlet Memurları Kanunu (m. 7, 11, 15, 29, 31), 5237 sayılı Türk Ceza Kanunu (m. 24, 204, 205, 252, 256, 258, 279), 5271 sayılı Ceza Muhakemesi Kanunu (müdafi hakkına ilişkin hükümler), 2559 sayılı Polis Vazife ve Salahiyet Kanunu (m. 16 zor kullanma), 6698 sayılı Kişisel Verilerin Korunması Kanunu ve 5176 sayılı Kanun'a dayanan Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik esas alınarak özgün biçimde hazırlanmıştır. Kolluk ve askerî personelin kendi personel, disiplin ve görev mevzuatında ek ya da daha ayrıntılı hükümler bulunabilir; uygulamada güncel mevzuat metni esas alınmalıdır.

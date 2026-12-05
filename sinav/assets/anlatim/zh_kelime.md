@@ -65,6 +65,8 @@ E) büyükelçilik
 Sözcüğün son karakteri **馆** *guǎn* "kurum binası, salon" anlamını taşır ve 图书馆 (kütüphane), 饭馆 (lokanta), 大使馆 (büyükelçilik) sözcüklerinde de bulunur. Ayırt edici kısım 博物 *bówù* "çok sayıda nesne, doğa ve eşya bilgisi"dir: "eşyaların sergilendiği kurum" = **müze**. Kütüphane 图书馆'dır (图书 "kitap"), lokanta 饭馆'dır (饭 "yemek"), büyükelçilik 大使馆'dır (大使 "büyükelçi"). Hastane ise 馆 değil 院 alır: 医院. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Bilinmeyen bir sözcüğü karakterlerine ayırın: 馆 bina, 员 görevli, 家 uzman, 化 "-leşme", 性 nitelik bildirir; bu biçimbirimler anlamı büyük ölçüde ele verir.
+
 ## 2. Alanlara Göre Temel Sözcükler
 
 YDS ve benzeri sınavlarda çeviri cümleleri çoğunlukla gündelik yaşamın yanı sıra **resmî, toplumsal ve güvenlik** konularından seçilir. Aşağıdaki gruplar bu alanların en sık sözcüklerini, okunuşları ve Türkçe karşılıklarıyla verir. Her grubu çalışırken sözcükleri tek tek değil, birlikte geçtikleri sözcüklerle (eşdizimlerle) öğrenmek daha kalıcıdır: 保护环境 (çevreyi korumak), 举行会议 (toplantı düzenlemek), 提高工资 (maaşları artırmak) gibi.
@@ -164,6 +166,20 @@ YDS ve benzeri sınavlarda çeviri cümleleri çoğunlukla gündelik yaşamın y
 
 **天气 ile 空气 ve 气候:** 天气 *tiānqì* günlük **hava durumu**, 空气 *kōngqì* solunan **hava**, 气候 *qìhòu* uzun dönemli **iklim**dir. Üçü de Türkçede "hava" ile karşılanabildiği için çeviri şıklarında birbirinin yerine konarak çeldirici yapılır.
 
+:::ornek Örnek 2 — Boşluk doldurma (yakın anlamlı alan sözcükleri)
+今天 ---- 很好，不冷也不热，我们去公园散步吧。
+
+(Bugün … çok güzel, ne soğuk ne sıcak; parka yürüyüşe gidelim.)
+
+A) 天气
+B) 空气
+C) 气候
+D) 环境
+E) 能源
+---
+"Ne soğuk ne sıcak" ifadesi o günün **hava durumunu** anlatır; bunun karşılığı 天气 *tiānqì*'dir. B (空气) solunan havadır; temizliği veya kirliliği anlatılırken kullanılır, sıcaklık için değil. C (气候) uzun dönemli iklimdir ve 今天 (bugün) ile uyuşmaz. D (环境) çevre, E (能源) enerji kaynağıdır. Bu soru, Türkçede tek kelimeyle ("hava") karşılanan üç Çince sözcüğün ayrımını yoklar. **Doğru cevap: A.**
+:::
+
 ### Eğitim, bilim ve medya
 
 | Çince | Pinyin | Türkçe |
@@ -199,7 +215,7 @@ YDS ve benzeri sınavlarda çeviri cümleleri çoğunlukla gündelik yaşamın y
 
 **问题** *wèntí* hem "soru" hem "sorun" anlamına gelir: 我有一个问题 (Bir sorum var), 环境污染是一个严重的问题 (Çevre kirliliği ciddi bir sorundur). Bağlamdan hangisinin kastedildiğine karar verin; "sınav sorusu" anlamında 题 *tí* ya da 试题 de kullanılır.
 
-:::ornek Örnek 2 — Alan sözcüğü
+:::ornek Örnek 3 — Alan sözcüğü
 "嫌疑人" (xiányírén) sözcüğünün Türkçe karşılığı hangisidir?
 
 A) tanık
@@ -210,6 +226,8 @@ E) mağdur
 ---
 Sözcük üç parçadan oluşur: 嫌疑 *xiányí* "şüphe, kuşku" + 人 *rén* "kişi" = "hakkında şüphe bulunan kişi", yani **şüpheli**. Avukat 律师 *lǜshī*, yargıç 法官 *fǎguān*'dır; tanık için 证人 *zhèngrén* (证 "kanıt, tanıklık" + 人), mağdur için 受害者 *shòuhàizhě* (zarar gören kişi) kullanılır. Hukuk metinlerinde 嫌疑人 sıklıkla 警察 (polis), 逮捕 (tutuklamak), 调查 (soruşturmak) sözcükleriyle birlikte geçer. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Alan sözcüklerini tematik gruplar hâlinde, birlikte kullanıldıkları fiillerle öğrenin; Türkçede tek kelimeyle karşılanan sözcükler (天气 / 空气 / 气候) şıklarda yan yana verilir.
 
 ## 3. Haber ve Resmî Dilin Sık Fiilleri
 
@@ -237,6 +255,22 @@ Sözcük üç parçadan oluşur: 嫌疑 *xiányí* "şüphe, kuşku" + 人 *rén
 | 指出 | zhǐchū | işaret etmek, vurgulamak | 报告指出… |
 
 **增加 ile 提高:** İkisi de "artırmak" diye çevrilebilir, ama 增加 genellikle **sayılabilir miktarlar** (nüfus, insan sayısı, gelir) için, 提高 ise **düzey ve nitelik** (seviye, kalite, ücret, bilinç) için kullanılır: 增加人数 (kişi sayısını artırmak), 提高水平 (düzeyi yükseltmek). Benzer biçimde 减少 miktarın, 降低 düzeyin azalmasını anlatır.
+
+:::ornek Örnek 4 — Boşluk doldurma (resmî dil fiili)
+为了 ---- 教学质量，学校决定增加老师的人数。
+
+(Öğretim kalitesini … için okul, öğretmen sayısını artırmaya karar verdi.)
+
+A) 增加
+B) 减少
+C) 降低
+D) 提高
+E) 造成
+---
+Nesne 质量 *zhìliàng* "kalite"dir; kalite bir **düzey** olduğu için "yükseltmek" anlamında 提高 *tígāo* kullanılır: 提高教学质量. A (增加) da "artırmak" demektir ama sayılabilir miktarlar için kullanılır; nitekim cümlenin devamında 增加老师的人数 (öğretmen sayısını artırmak) geçer. B ve C yönü tersine çevirir (azaltmak, düşürmek) ve 为了 (amacıyla) ile çelişir. E (造成) olumsuz bir sonuca yol açmak demektir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Resmî fiillerde önce yönü (artış/azalış, olumlu/olumsuz) belirleyin, sonra nesnenin türüne bakın: miktar için 增加 / 减少, düzey için 提高 / 降低.
 
 ## 4. Zıt Anlamlılar
 
@@ -272,9 +306,27 @@ Sınavda zıt anlamlı sözcük doğrudan sorulabileceği gibi, çeviri şıklar
 | 忙 *máng* meşgul | 闲 *xián* boş, serbest | |
 | 和平 *hépíng* barış | 战争 *zhànzhēng* savaş | |
 
+:::ornek Örnek 5 — Zıt anlam
+这次比赛，我们队**赢**了。
+
+(Bu maçta takımımız kazandı.)
+
+Cümledeki 赢 *yíng* sözcüğünün **zıt anlamlısı** aşağıdakilerden hangisidir?
+
+A) 胜
+B) 卖
+C) 还
+D) 借
+E) 输
+---
+赢 maç veya yarışma kazanmak demektir; zıddı 输 *shū* "kaybetmek"tir. A (胜 *shèng*) "galip gelmek" anlamında 赢'e yakın anlamlıdır ve zıt anlam sorusunda tipik çeldiricidir. B (卖 satmak), C (还 geri vermek) ve D (借 ödünç almak) başka zıt anlamlı çiftlerin (买–卖, 借–还) üyeleridir; 赢 ile bir ilişkileri yoktur. **Doğru cevap: E.**
+:::
+
 :::dikkat Sık yapılan hata: Ses benzerliği olan sözcükleri karıştırmak
 Bazı sözcük çiftleri yazıda ve okunuşta birbirine çok benzer, ama anlamları zıttır ya da tamamen farklıdır: **买 *mǎi*** (satın almak) – **卖 *mài*** (satmak); 卖 karakterinin üstünde fazladan 十 bulunur. **进口** (ithalat) – **出口** (ihracat; ayrıca "çıkış kapısı"). **借** (ödünç almak) – **还 *huán*** (geri vermek); aynı 还 karakteri *hái* okunduğunda "hâlâ, daha" anlamına gelir. **大夫 *dàifu*** "doktor" demektir, "büyük adam" değil. Çeviri şıklarında bu çiftler sıklıkla yer değiştirilerek çeldirici yapılır; cümlenin yönünü (kim alıyor, kim satıyor) mutlaka kontrol edin.
 :::
+
+**Sınav ipucu:** Zıt anlam sorusunda kökteki sözcüğün eş anlamlısı (赢–胜) en güçlü çeldiricidir; 买 / 卖 gibi görsel olarak benzer çiftleri de karakterin üst kısmına bakarak ayırın.
 
 ## 5. Anlamca Yakın Sözcükler
 
@@ -296,7 +348,7 @@ Türkçede tek bir sözcükle karşılanan kavramlar Çincede çoğu zaman birde
 | 对 / 对于 *duì / duìyú* | "-e karşı" (geniş) / "… açısından" (yazı dili) | 对身体不好; 对于这个问题… |
 | 常常 / 经常 / 往往 | Sık sık (konuşma) / sık sık (yazı) / genellikle (düzenli eğilim) | 他常常迟到 |
 
-:::ornek Örnek 3 — Anlamca yakın sözcükler
+:::ornek Örnek 6 — Anlamca yakın sözcükler
 「Seni Türk sanıyordum, meğer Çinliymişsin.」
 
 A) 我觉得你是土耳其人，你是中国人。
@@ -307,6 +359,8 @@ E) 我认识你是土耳其人，但是你是中国人。
 ---
 Türkçe cümle **yanlış çıkmış bir sanıyı** anlatır ("sanıyordum, meğer"). Çincede bu anlam **以为** *yǐwéi* ile verilir; 以为 çoğu zaman düşüncenin gerçekle uyuşmadığını ima eder. "Meğer, anlaşılan" anlamı da **原来** *yuánlái* ile karşılanır. A'daki 觉得 yalnızca "bence, gibi geliyor" der ve sanının yanlış çıktığını bildirmez. B'de 认为 resmî bir görüş bildirir, 所以 ise anlamsız bir neden–sonuç kurar. D'deki 知道 "biliyordum" demektir; bilinen bir şeyin yanlış çıkması çelişkidir. E'de 认识 kişi tanımak içindir, bir bilgiyi nesne olarak almaz. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Anlamca yakın sözcüklerde nesnenin türüne bakın: bilgi 知道, kişi 认识, yer gezmek 参观, etkinliğe katılmak 参加; yanlış çıkan sanı ise 以为 ile verilir.
 
 ## 6. Birden Çok Okunuşu Olan Karakterler (多音字)
 
@@ -328,6 +382,20 @@ Bazı karakterler farklı sözcüklerde farklı okunur ve farklı anlam taşır.
 | 发 | *fā*: göndermek, çıkmak (发展) | *fà*: saç (头发 *tóufa*) |
 | 了 | *le*: görünüş sözcüğü | *liǎo*: anlamak, bitirebilmek (了解, 吃不了) |
 | 地 | *dì*: yer, toprak (地方, 地图) | *de*: zarf yapan görevli sözcük |
+
+:::ornek Örnek 7 — Birden çok okunuşlu karakter
+行 karakteri aşağıdaki sözcüklerin hangisinde *háng* olarak okunur?
+
+A) 银行
+B) 自行车
+C) 不行
+D) 旅行
+E) 行人
+---
+行 "sıra, meslek, kurum" anlamında *háng* okunur; 银行 *yínháng* "banka" bu okunuşun en sık örneğidir. B (自行车 *zìxíngchē* bisiklet), C (不行 *bùxíng* olmaz), D (旅行 *lǚxíng* yolculuk) ve E (行人 *xíngrén* yaya) sözcüklerinde karakter "yürümek, gitmek, olmak" anlamındaki *xíng* okunuşuyla kullanılmıştır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Birden çok okunuşlu karakterlerde okunuşu tek başına değil, içinde geçtiği sözcükle ezberleyin (银行 háng, 自行车 xíng); pinyinli sorularda bu bilgi doğrudan sorulur.
 
 ## 7. Sayılar, Ölçüler ve Zaman İfadeleri
 
@@ -379,11 +447,25 @@ Türkçede (ve Batı dillerinde) büyük sayılar **üçer basamaklı** gruplara
 
 **Sayı sözcüğü farkı:** 月 (ay) ve 星期 (hafta) ile 小时 (saat) süre bildirirken 个 alır (三个月, 两个星期, 五个小时); 天 (gün) ve 年 (yıl) ise doğrudan sayıyla gelir (三天, 五年). 一月 "ocak" ile 一个月 "bir ay" arasındaki fark, yalnızca 个'dir.
 
+:::ornek Örnek 8 — Çinceden Türkçeye çeviri (tarih ve süre)
+我三月去了北京，在那儿住了两个星期。
+
+Cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
+
+A) Üç ay Pekin'de kaldım, sonra iki hafta orada çalıştım.
+B) Mart ayında Pekin'e gittim ve orada iki ay kaldım.
+C) Üç ay sonra Pekin'e gideceğim ve orada iki hafta kalacağım.
+D) Mart ayında Pekin'e gittim ve orada iki gün kaldım.
+E) Mart ayında Pekin'e gittim ve orada iki hafta kaldım.
+---
+三月 (个 olmadan) "mart ayı" demektir; "üç ay" süresi 三个月 olurdu. 两个星期 "iki hafta"dır. 了 eylemlerin tamamlandığını gösterir. A ve C 三月'ı "üç ay" sanır; C ayrıca zamanı geleceğe taşır. B süreyi "iki ay", D "iki gün" olarak değiştirir; bunlar tipik nicelik çeldiricileridir. **Doğru cevap: E.**
+:::
+
 ### Para
 
 Resmî para birimi 人民币 *rénmínbì*'dir. Konuşmada 块 *kuài* (yazıda 元 *yuán*), onda biri 毛 *máo* (yazıda 角 *jiǎo*), yüzde biri 分 *fēn*'dir: 十五块五 (on beş buçuk yuan). Fiyat sorusu: 多少钱? (Ne kadar?).
 
-:::ornek Örnek 4 — Büyük sayılar
+:::ornek Örnek 9 — Büyük sayılar
 "这个国家的人口大约是八千五百万。" cümlesinde belirtilen nüfus Türkçede nasıl ifade edilir?
 
 A) yaklaşık seksen beş bin
@@ -394,6 +476,8 @@ E) yaklaşık sekiz milyar beş yüz milyon
 ---
 八千五百万 *bāqiān wǔbǎi wàn* = 8500 × 万 (10.000) = 85.000.000, yani **seksen beş milyon**. Dönüştürmede "万'dan önceki sayıya dört sıfır ekle" kuralı uygulanır: 8500 + 0000 → 85.000.000. A, 万'yı "bin" sanmanın sonucudur. B, 万'yı "bin" gibi okuyup bir basamak daha kaydırır. D'de bir basamak fazla eklenmiş, E'de ise 万 ile 亿 karıştırılmıştır. 大约 *dàyuē* "yaklaşık", 人口 *rénkǒu* "nüfus" demektir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Tarih ve süre ayrımı için 个'ye bakın: 三月 "mart", 三个月 "üç ay"; büyük sayılarda 万 (on bin) ve 亿 (yüz milyon) gruplamasını Türkçe binlik gruplamaya dikkatle çevirin.
 
 ## 8. Kalıp İfadeler ve Nezaket Sözleri
 
@@ -428,7 +512,7 @@ Bu ifadeler sözcük sözcük çevrildiğinde anlamsız ya da yanıltıcı olur;
 
 İki noktaya dikkat edin. Birincisi, 谢谢'ye verilen cevap **不客气** ya da **不用谢**'dir; 没关系 ise **özre** verilen cevaptır. İkincisi, 马马虎虎 bir kişiyi nitelerken "özensiz, baştan savma" anlamı da taşır: 他做事很马虎 (İşini baştan savma yapar).
 
-:::ornek Örnek 5 — Durum ifadesi
+:::ornek Örnek 10 — Durum ifadesi
 Arkadaşınız size "对不起，我来晚了。" diyor. Vereceğiniz en uygun karşılık hangisidir?
 
 A) 不客气。
@@ -439,6 +523,8 @@ E) 干杯！
 ---
 Arkadaşınız "Özür dilerim, geç kaldım" diyerek **özür** dilemektedir. Özre verilen standart cevap **没关系** *méi guānxi* (Önemli değil, sorun yok) ifadesidir. A'daki 不客气 teşekküre verilen cevaptır ("rica ederim"); Türkçe konuşanların en sık karıştırdığı çifttir. C (恭喜) tebrik, D (一路平安) yolculuğa çıkana iyi dilek, E (干杯) kadeh kaldırırken söylenen "şerefe"dir. 来晚了 *lái wǎn le* "geç geldim, geç kaldım" anlamındadır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Durum sorularında karşı tarafın sözünün işlevini (özür, teşekkür, tebrik, vedalaşma) belirleyin; 不客气 teşekküre, 没关系 özre verilen karşılıktır.
 
 ## 9. Deyimler (成语)
 
@@ -462,7 +548,7 @@ Arkadaşınız "Özür dilerim, geç kaldım" diyerek **özür** dilemektedir. �
 | 名不虚传 | míng bù xū chuán | ün boşuna yayılmamış | Ününü hak etmek |
 | 与众不同 | yǔ zhòng bù tóng | herkesle aynı olmamak | Sıra dışı, farklı |
 
-:::ornek Örnek 6 — Deyim
+:::ornek Örnek 11 — Deyim
 "他学了一个月的汉语就不学了，真是半途而废。" cümlesinde 半途而废 deyimi neyi anlatmaktadır?
 
 A) Bir işi çok hızlı bitirmeyi
@@ -477,6 +563,8 @@ Cümle "Bir ay Çince öğrendi, sonra bıraktı; gerçekten **yarı yolda bıra
 :::dikkat Sık yapılan hata: Sözcüğü tek karakterinden çevirmek
 İki karakterli sözcüğün anlamı, karakterlerin anlamlarının toplamı olmayabilir. 东西 *dōngxi* "doğu-batı" değil **şey, eşya**dır (tonuna dikkat: *dōngxī* okunduğunda gerçekten "doğu ve batı" anlamındadır). 马上 *mǎshàng* "atın üstünde" değil **hemen**dir. 小心 *xiǎoxīn* "küçük kalp" değil **dikkat**tir. 大家 *dàjiā* "büyük ev" değil **herkes**tir. 意思 *yìsi* "anlam" demektir, 有意思 *yǒu yìsi* ise "ilginç"tir. Karakter çözümlemesi güçlü bir araçtır ama sonucu her zaman **cümlenin bağlamıyla** sınayın.
 :::
+
+**Sınav ipucu:** Deyimlerin anlamını karakterlerden kelimesi kelimesine çıkarmaya çalışmayın; cümledeki bağlam (ör. 就不学了) deyimin olumlu mu olumsuz mu kullanıldığını gösterir.
 
 ## 10. Özet Tablo
 
@@ -505,6 +593,8 @@ Cümle "Bir ay Çince öğrendi, sonra bıraktı; gerçekten **yarı yolda bıra
 - **问题 hem soru hem sorun; 东西 şey.**
 :::
 
+**Sınav ipucu:** Tablodaki karıştırılan çiftleri her gün birkaç örnek cümleyle tekrar edin; sınavda sözcüğün tanımı değil, cümle içindeki doğru kullanımı sorulur.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS'nin Çince oturumunda soru sayısı, soru türleri ve dağılımı dönemden döneme farklılık gösterebilir; kesin bilgi için **güncel ÖSYM kılavuzu** esas alınmalıdır. Sözcük bilgisi, sınav biçimi ne olursa olsun bütün soruların temelidir: çeviri sorularında şıklar çoğu zaman yalnızca bir sözcük (bir sayı, bir fiilin yönü, bir kurum adı) bakımından birbirinden ayrılır. Uygulamadaki sorular ise sözcük bilgisini doğrudan ölçer.
@@ -522,6 +612,8 @@ YDS'nin Çince oturumunda soru sayısı, soru türleri ve dağılımı dönemden
 - Haber başlıkları ve kısa haber metinleri okuyarak resmî dilin fiillerine (表示, 指出, 举行, 进行) alışın.
 - Sayıları her gün birkaç örnekle iki yönlü dönüştürme alıştırması yapın (35.000.000 → 三千五百万).
 - Uygulamadaki hap bilgi kartlarını düzenli tekrar edin; yanlış yaptığınız sözcükleri ayrı bir listede toplayın.
+
+**Sınav ipucu:** Kelime sorularında önce cümlenin konusunu ve boşluğun türünü (isim, fiil, sıfat) belirleyin; tür uyuşmayan şıkları anlamına bakmadan eleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Standart Çincenin genel kabul görmüş sözcük yapısı betimlemesi ile yabancı dil olarak Çince öğretiminde yaygın kullanılan temel ve orta düzey sözcük kapsamı (yaklaşık HSK 1–4 düzeyi ve sık kullanılan resmî/haber sözcükleri) esas alınarak özgün olarak hazırlanmıştır. Karakterler basitleştirilmiş biçimde, okunuşlar Hanyu Pinyin ile verilmiştir; 不 ve 一 için konuşmadaki ton değişimi gösterilmiştir. Bazı sözcüklerin Türkçe karşılığı bağlama göre değişebilir (ör. 总统 "cumhurbaşkanı" ya da "devlet başkanı"). Deyimlerin Türkçe karşılıkları birebir çeviri değil, işlevsel eşdeğerlerdir. Sınav biçimine ilişkin ayrıntılar için güncel ÖSYM kılavuzu esas alınmalıdır. Örnek sorular özgün olarak yazılmıştır.

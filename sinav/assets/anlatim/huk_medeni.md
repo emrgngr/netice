@@ -21,6 +21,24 @@ TMK m. 1, Türk hukukunda hâkimin bir uyuşmazlığı çözerken izleyeceği s�
 
 Burada iki ayrıntı sınavda belirleyicidir. Birincisi, hâkim "kanunda hüküm yok" diyerek davayı reddedemez; hukuk boşluğunu doldurmak zorundadır. İkincisi, bilimsel görüşler ve yargı kararları **yardımcı kaynaktır**; hâkimi bağlamaz, ona yol gösterir. Hâkimin koyduğu kural yalnız önündeki olay için geçerlidir; genel ve soyut bir kanun hükmü hâline gelmez.
 
+:::ornek Örnek 1 — Öncüllü
+TMK m. 1'e göre hâkimin uyuşmazlığı çözerken izleyeceği yola ilişkin aşağıdaki ifadelerden hangileri doğrudur?
+
+I. Uygulanabilir bir kanun hükmü yoksa hâkim önce örf ve âdet hukukuna göre karar verir.
+
+II. Hâkim, bilimsel görüşler ve yargı kararlarıyla bağlıdır; bunlardan ayrılarak karar veremez.
+
+III. Hâkimin boşluk doldururken koyduğu kural, benzer bütün olaylarda uygulanacak genel ve soyut bir kanun hükmü niteliği kazanır.
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+---
+Çözüm: Doğru cevap **A**. m. 1'deki sıra kanun → örf ve âdet hukuku → hâkimin kural koymasıdır; I doğrudur. II yanlıştır: Bilimsel görüşler ve yargı kararları **yardımcı kaynaktır**, hâkime yol gösterir ama onu bağlamaz. III de yanlıştır: Hâkimin koyduğu kural yalnız önündeki somut olay için geçerlidir; kanun koyucunun yerine genel kural koymuş olmaz. II veya III'ü içeren seçenekler bu nedenle elenir.
+:::
+
 ### Dürüstlük kuralı ve hakkın kötüye kullanılması (TMK m. 2)
 
 Herkes haklarını kullanırken ve borçlarını yerine getirirken **dürüstlük kurallarına** uymak zorundadır. Dürüstlük kuralı, toplumda makul ve namuslu bir kişiden beklenen davranış ölçüsüdür. Maddenin ikinci fıkrası daha keskindir: **Bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz.**
@@ -42,6 +60,8 @@ Somut olay: Malik Kemal, kendi arsasında hiçbir işine yaramayan, yalnız kom�
 :::dikkat Sık yapılan hata
 "Hâkim, örf ve âdet hukuku yoksa Yargıtay kararlarına göre karar verir" ifadesi **yanlıştır**. Yargı kararları ve bilimsel görüşler, hâkimin kanun koyucu gibi kural koyarken **yararlandığı** yardımcı kaynaklardır; kendi başlarına bir basamak oluşturmazlar. Sıra daima: kanun → örf ve âdet → hâkimin kanun koyucu gibi kural koyması.
 :::
+
+**Sınav ipucu:** m. 1 sorularında sıralamayı (kanun → örf ve âdet → hâkimin kural koyması) ve yardımcı kaynakların bağlayıcı olmadığını; m. 3 sorularında iyiniyetin karine olduğunu hatırlayın.
 
 ## 2. Kişiler Hukuku
 
@@ -92,7 +112,7 @@ Tüzel kişiler, belirli bir amaca ulaşmak için bir araya gelen **kişi toplul
 - **Dernek (m. 56 vd.):** Kazanç paylaşma dışında, kanunlarla yasaklanmamış belirli ve ortak bir amacı gerçekleştirmek için **en az yedi gerçek veya tüzel kişinin** bilgi ve çalışmalarını sürekli olarak birleştirmesiyle oluşan kişi topluluğudur. Kuruluş bildirimini ve tüzüğü yetkili mülki amirliğe vermekle tüzel kişilik kazanır (serbest kuruluş sistemi). Zorunlu organları genel kurul, yönetim kurulu ve denetim kuruludur; en yetkili organ genel kuruldur.
 - **Vakıf (m. 101 vd.):** Gerçek veya tüzel kişilerin yeterli mal ve hakları belirli ve sürekli bir amaca özgülemesiyle oluşan mal topluluğudur. Resmî senetle veya ölüme bağlı tasarrufla kurulur ve **yerleşim yeri mahkemesince tutulan sicile tescil ile** tüzel kişilik kazanır. Tek zorunlu organı yönetim organıdır.
 
-:::ornek Örnek 1 — Ehliyet
+:::ornek Örnek 2 — Ehliyet
 On altı yaşındaki, ayırt etme gücüne sahip ve evli olmayan Deniz ile ilgili aşağıdaki işlemlerden hangisi, yasal temsilcisinin rızası olmadan yapıldığında **kendiliğinden geçerli** olmaz?
 
 A) Teyzesinin yaptığı yükümlülük içermeyen bir bağışı kabul etmesi
@@ -103,6 +123,8 @@ E) Kendisine yapılan hakaret nedeniyle şikâyette bulunması
 ---
 Deniz ayırt etme gücüne sahip bir küçük olduğu için **sınırlı ehliyetsizdir** (TMK m. 16). Karşılıksız kazanmalarda (A) ve kişiye sıkı sıkıya bağlı hakların kullanılmasında (B, E) rızaya gerek yoktur. Vasiyetname yapma ehliyeti için ayırt etme gücü ve **on beş yaşını doldurmuş olmak** yeterlidir (TMK m. 502); bu nedenle D de geçerlidir. Taksitli satış ise Deniz'i borç altına sokan bir işlemdir; yasal temsilcinin onayına kadar **askıda** kalır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Ehliyet sorularında kişiyi önce gruba yerleştirin (tam ehliyetli, sınırlı ehliyetli, sınırlı ehliyetsiz, tam ehliyetsiz); işlemin geçerliliği bu tespitle neredeyse kendiliğinden ortaya çıkar.
 
 ## 3. Aile Hukuku
 
@@ -120,6 +142,17 @@ Erkek veya kadın **on yedi yaşını** doldurmadıkça evlenemez; olağanüstü
 - **Önceki evlilik (m. 130):** Yeniden evlenmek isteyen kişi önceki evliliğinin sona erdiğini ispat etmelidir.
 - **Kadın için bekleme süresi (m. 132):** Evliliği sona eren kadın, sona erme tarihinden itibaren **üç yüz gün** geçmedikçe evlenemez; doğurmakla veya gebe olmadığı tıbben anlaşılınca süre sona erer, mahkeme de kaldırabilir.
 - **Akıl hastalığı (m. 133):** Evlenmeye engel akıl hastalığı bulunan kişi, resmî sağlık kurulu raporuyla engel bulunmadığı anlaşılmadıkça evlenemez.
+
+:::ornek Örnek 3 — Olumsuz kök
+Aşağıdaki kişiler arasından hangisinde TMK m. 129'a göre **evlenme engeli yoktur**?
+A) Teyze ile kız kardeşinin oğlu arasında
+B) Boşanmış bir erkek ile eski eşinin annesi arasında
+C) Evlat edinen ile evlatlık arasında
+D) Amca çocukları (kuzenler) arasında
+E) Aynı anne ve babadan olan kardeşler arasında
+---
+Çözüm: Doğru cevap **D**. m. 129, kuzenler arasında evlenmeyi yasaklamaz. A'da teyze ile yeğeni arasında kan hısımlığı engeli vardır. B'de kayın hısımlığı söz konusudur ve evlilik sona ermiş olsa bile eşlerden biri ile diğerinin üstsoyu arasında evlenme yasağı devam eder. C'de evlatlık ilişkisi kanunda açıkça engel sayılmıştır. E'de kardeşler arasında evlenme yasaktır. Sık yapılan hata, kayın hısımlığının boşanmayla sona erdiğini düşünerek B'yi işaretlemektir.
+:::
 
 Evlenme, nişanlıların yerleşim yerindeki evlendirme memuruna başvurusu üzerine, **iki tanık önünde** ve nişanlıların karşılıklı rıza açıklamasıyla yapılır; evlenme, dinsel tören yapılmasına bağlı değildir.
 
@@ -144,6 +177,17 @@ Boşanma sebepleri **özel** ve **genel** sebepler olarak iki gruptur:
 - **Suç işleme ve haysiyetsiz hayat sürme (m. 163):** Küçük düşürücü bir suç işleyen veya haysiyetsiz hayat süren eşle birlikte yaşamanın diğer eşten beklenemeyeceği hâl.
 - **Terk (m. 164):** Eşlerden biri evlilik birliğinden doğan yükümlülükleri yerine getirmemek amacıyla diğerini terk ederse veya haklı sebep olmadan ortak konuta dönmezse, ayrılık **en az altı ay** sürmüş ve devam ediyorsa terk edilen eş dava açabilir. İhtar, ancak terkin üzerinden **dört ay** geçtikten sonra istenebilir; ihtarda terk edenin **iki ay** içinde dönmesi gerektiği bildirilir.
 - **Akıl hastalığı (m. 165):** Ortak hayatı diğer eş için çekilmez kılan ve resmî sağlık kurulu raporuyla iyileşmesine olanak bulunmadığı tespit edilen akıl hastalığı.
+
+:::ornek Örnek 4 — İşlem
+TMK m. 164'e göre terk sebebiyle boşanma sürecinde, terk edilen eşin hâkim veya noter aracılığıyla ihtar isteyebilmesi için terkin üzerinden en az kaç ay geçmiş olmalıdır ve ihtarda terk eden eşe ortak konuta dönmesi için kaç aylık süre verilir?
+A) 2 ay — 4 ay
+B) 6 ay — 2 ay
+C) 4 ay — 2 ay
+D) 3 ay — 3 ay
+E) 4 ay — 6 ay
+---
+Çözüm: Doğru cevap **C**. İhtar, terkin üzerinden **dört ay** geçtikten sonra istenebilir; ihtarda terk edenin **iki ay** içinde dönmesi gerektiği bildirilir. İki süre toplandığında 4 + 2 = 6 ay eder; bu da dava açılabilmesi için aranan "ayrılığın en az altı ay sürmüş olması" koşuluyla örtüşür. Bu toplama ilişkisini hatırlamak süreleri karıştırmayı önler. B, altı aylık asgari ayrılık süresini ihtar süresiyle karıştırır; A sıralamayı tersine çevirir; D ve E kanunda dayanağı olmayan sürelerdir.
+:::
 
 **Genel sebep: evlilik birliğinin temelinden sarsılması (m. 166).** Ortak hayatı sürdürmeleri kendilerinden beklenemeyecek derecede evlilik birliği temelinden sarsılmışsa eşlerden her biri dava açabilir. Davalı itiraz ederse, davacının kusurunun daha ağır olması hâlinde itiraz hakkın kötüye kullanılması sayılmadıkça dava reddedilir. Bu maddenin iki özel görünümü vardır:
 
@@ -179,7 +223,7 @@ Rejimin sona ermesinde her eşin edinilmiş mallarından borçlar çıkarılarak
 
 **Vesayet (m. 396 vd.):** Velayet altında bulunmayan her küçüğe ve kısıtlanan erginlere vasi atanır. Vesayet makamları **vesayet dairesi** (sulh hukuk mahkemesi) ile **denetim makamı** (asliye hukuk mahkemesi) olarak ikiye ayrılır. Vesayet tedbirleri vasilik, **kayyımlık** (belirli işler veya malvarlığının yönetimi için) ve **yasal danışmanlıktır**.
 
-:::ornek Örnek 2 — Evliliğin butlanı
+:::ornek Örnek 5 — Evliliğin butlanı
 Selin, evlenirken eşinin daha önce ağır bir suçtan mahkûm olduğunu ve bunu kendisinden bilerek gizlediğini dört ay sonra öğrenmiştir. Bu durumla ilgili aşağıdakilerden hangisi **doğrudur**?
 
 A) Evlilik baştan itibaren yok hükmündedir.
@@ -194,6 +238,8 @@ Esaslı bir konuda bilerek gizleme, **aldatma** niteliğindedir ve nispi butlan 
 :::dikkat Sık yapılan hata
 "Evlilik birliğinin temelinden sarsılması" ile "anlaşmalı boşanma" ayrı sebepler gibi düşünülür; oysa anlaşmalı boşanma, genel sebebin (m. 166) özel bir görünümüdür ve **evliliğin en az bir yıl sürmüş olmasını** gerektirir. Ayrıca zina, hayata kast ve terk gibi **özel sebeplerde** hâkim ayrıca evlilik birliğinin sarsılıp sarsılmadığını araştırmaz; sebebin ispatı yeterlidir.
 :::
+
+**Sınav ipucu:** Aile hukukunda sürelere dikkat: nişanın bozulmasından doğan davalar 1 yıl, zina ve hayata kastta 6 ay/5 yıl, terkte 4 ay + 2 ay, kadının bekleme süresi 300 gün, boşanmadan doğan davalar 1 yıl.
 
 ## 4. Miras Hukuku
 
@@ -232,7 +278,7 @@ Mirasbırakan, malvarlığının tamamını dilediği gibi dağıtamaz. Kanunun 
 
 Saklı payı zedelenen mirasçı, tasarrufların yasal sınıra indirilmesi için **tenkis davası** açabilir (m. 560 vd.). Mirasbırakan, kanunda sayılan ağır sebeplerin varlığında saklı paylı mirasçısını ölüme bağlı tasarrufla **mirasçılıktan çıkarabilir** (m. 510). Bundan farklı olarak mirasbırakanı öldüren veya öldürmeye teşebbüs eden ya da ölüme bağlı tasarruf yapmasını hile, korkutma veya zorlamayla engelleyen kişi kanun gereği **mirastan yoksun** olur (m. 578).
 
-:::ornek Örnek 3 — Miras payı ve saklı pay hesabı
+:::ornek Örnek 6 — Miras payı ve saklı pay hesabı
 Murat, geride eşi Ayla ile iki çocuğu Ece ve Eren'i bırakarak ölmüştür. Terekenin net değeri 400.000 TL'dir. Murat, ölümünden önce düzenlediği geçerli bir vasiyetnameyle mümkün olan en büyük miktarı bir vakfa bırakmak istemiştir. Vakfa bırakılabilecek **en yüksek tutar** kaç TL'dir?
 
 A) 50.000
@@ -257,6 +303,24 @@ E) 250.000
 | El yazılı (m. 538) | Baştan sona mirasbırakanın el yazısıyla yazılır; **yıl, ay ve gün** olarak tarih ve imza taşır; tanık gerekmez |
 | Sözlü (m. 539) | Yakın ölüm tehlikesi, ulaşımın kesilmesi, salgın hastalık veya savaş gibi **olağanüstü durumlarda**; son arzu **iki tanığa** anlatılır |
 
+:::ornek Örnek 7 — Öncüllü
+On altı yaşında, ayırt etme gücüne sahip ve kısıtlı olmayan, evli de olmayan Can ile ilgili aşağıdaki işlemlerden hangilerini Can tek başına geçerli olarak yapabilir?
+
+I. Şekil koşullarına uygun el yazılı vasiyetname düzenlemek
+
+II. Miras sözleşmesi yapmak
+
+III. Resmî vasiyetname düzenlemek
+
+A) Yalnız I
+B) Yalnız II
+C) II ve III
+D) I ve II
+E) I ve III
+---
+Çözüm: Doğru cevap **E**. Vasiyet ehliyeti için ayırt etme gücü ve **on beş yaşını doldurmuş** olmak yeterlidir (m. 502); vasiyetnamenin türü (el yazılı veya resmî) bu ehliyeti değiştirmez, dolayısıyla I ve III mümkündür. Miras sözleşmesi ise iki taraflı bağlayıcı bir işlem olduğundan **erginlik** de aranır (m. 503); Can ergin olmadığından II yapılamaz. II'yi içeren B, C ve D yanlıştır; A ise resmî vasiyetnameyi dışarıda bırakır.
+:::
+
 Mirasbırakan ölüme bağlı tasarrufla **mirasçı atayabilir** (terekenin tamamı veya bir oranı için) ya da **belirli mal bırakabilir** (vasiyet alacaklısı yalnız bu malı isteme hakkı kazanır, mirasçı olmaz). Bu ayrım önemlidir: Atanmış mirasçı tereke borçlarından sorumluyken belirli mal bırakılan kişi kural olarak sorumlu değildir.
 
 ### Mirasın geçişi, reddi ve paylaşma
@@ -270,6 +334,8 @@ Paylaşmaya kadar mirasçılar arasında **miras ortaklığı** vardır; mirasç
 :::akilda Akılda kalsın: Miras üçlüsü
 **Zümre** kimin mirasçı olacağını, **eşin payı** (1/4 – 1/2 – 3/4 – tamamı) ne kadar alacağını, **saklı pay** (altsoy 1/2, ana-baba 1/4, eş tamamı veya 3/4) ne kadarının elinden alınamayacağını gösterir. Hesap sorularında sırayı asla değiştirmeyin: önce yasal pay, sonra saklı pay, en son tasarruf oranı.
 :::
+
+**Sınav ipucu:** Miras hesabında sırayı bozmayın: önce zümreyi ve eşin payını, sonra her mirasçının yasal payını, en son saklı pay ve tasarruf oranını hesaplayın.
 
 ## 5. Eşya Hukuku
 
@@ -320,9 +386,34 @@ Taşınırlarda mülkiyetin devri için **zilyetliğin devri** gerekir (m. 763).
 
 **Taşınmaz yükü (m. 839):** Bir taşınmazın malikini, o taşınmaz nedeniyle bir şey vermek veya bir şey yapmakla yükümlü kılar; malik yalnız taşınmazıyla sorumludur.
 
+:::ornek Örnek 8 — Kavram eşleştirme
+Aşağıdaki durumlar ile sınırlı aynî haklar eşleştirilmiştir.
+
+I. Bir şirketin, belediyeye ait arazi üzerinde otuz yıl süreyle otel binası yapma ve kullanma yetkisi
+
+II. Yaşlı bir kişiye, oğlunun evinin bir katında ömür boyu oturma yetkisi tanınması; bu hak devredilemez ve mirasçılara geçmez
+
+III. Genel yola yeterli bağlantısı olmayan bir tarla malikinin, komşu taşınmaz üzerinden yola çıkma yetkisi
+
+a) Geçit hakkı
+
+b) Üst hakkı
+
+c) Oturma hakkı
+
+Buna göre doğru eşleştirme hangisidir?
+A) I-a, II-c, III-b
+B) I-b, II-c, III-a
+C) I-c, II-b, III-a
+D) I-b, II-a, III-c
+E) I-c, II-a, III-b
+---
+Çözüm: Doğru cevap **B**. Başkasının arazisi üzerinde yapı yapma ve onu muhafaza etme yetkisi **üst hakkıdır** (I-b; m. 826); bağımsız ve sürekli nitelikteyse tapuda ayrı sayfaya kaydedilebilir. Bir yapıda oturma yetkisi veren, devredilemeyen ve mirasçılara geçmeyen hak **oturma hakkıdır** (II-c; m. 823). Komşu taşınmaz üzerinden yola çıkma yetkisi ise taşınmaz lehine kurulan **geçit hakkıdır** (III-a); yeterli geçidi olmayan malik bunu tam bedel karşılığında zorunlu geçit olarak da isteyebilir (m. 747). Diğer seçenekler bu hakların konusunu karıştırır.
+:::
+
 **Rehin hakları:** Bir alacağın güvencesi olarak eşyanın satışından alacağı alma yetkisi verir. Taşınmaz rehni **ipotek, ipotekli borç senedi ve irat senedi** şeklinde kurulabilir (m. 850). Taşınır rehninde kural olarak **teslim** şarttır; rehin alacaklısı eşyayı zilyetliğine almadıkça rehin hakkı doğmaz (m. 939). Borç ödenmediği takdirde rehinli malın alacaklının mülkiyetine geçeceğine dair anlaşmalar (**lex commissoria**) hükümsüzdür.
 
-:::ornek Örnek 4 — Zilyetlik ve aynî hak
+:::ornek Örnek 9 — Zilyetlik ve aynî hak
 Ahmet, sahibi olduğu daireyi Burak'a kiralamış; Burak da işyerine götürdüğü bilgisayarını yalnız ofiste kullanması için çalışanı Cem'e vermiştir. Bu olayla ilgili aşağıdakilerden hangisi **yanlıştır**?
 
 A) Ahmet daire üzerinde asli ve dolaylı zilyettir.
@@ -338,9 +429,11 @@ Malik sıfatıyla zilyet olan Ahmet asli, eşyayı elinde bulundurmayan olarak d
 Tescilin niteliği sorularında "mirasçı, taşınmazın mülkiyetini tapuya tescil edildiğinde kazanır" seçeneği tuzaktır. Hukuki işlemle (satış, bağışlama) kazanımda tescil **kurucu**, miras, mahkeme kararı, cebrî icra, işgal ve kamulaştırmada **açıklayıcıdır**. Bir diğer tuzak: el yazılı vasiyetnamede tanık aranmaz; tanık resmî ve sözlü vasiyetnameye özgüdür.
 :::
 
+**Sınav ipucu:** Aynî hakların herkese karşı ileri sürülebildiğini, devredilemeyen hakları (intifa, oturma) ve teslim şartını (taşınır rehni) ayrı ayrı not edin.
+
 ## 6. Bütüncül Vaka ve Ek Örnek
 
-:::ornek Örnek 5 — Başlangıç hükümleri
+:::ornek Örnek 10 — Başlangıç hükümleri
 Bir taşınmazı satın alan Zeynep'e karşı açılan davada davacı, Zeynep'in satıcının yetkisiz olduğunu bildiğini ileri sürmektedir. Mahkemede ne davacı ne de Zeynep bu konuda delil sunabilmiştir. Hâkimin bu konuda nasıl karar vermesi gerekir?
 
 A) Zeynep iyiniyetini ispat edemediği için kötüniyetli sayılır.
@@ -352,7 +445,7 @@ E) Dava, delil bulunmadığından düşer.
 TMK m. 3'e göre kanunun iyiniyete sonuç bağladığı hâllerde asıl olan iyiniyetin varlığıdır. Kötüniyet iddia eden davacı bunu ispat etmelidir (TMK m. 6 ile birlikte). İspat edilemediğinde Zeynep iyiniyetli kabul edilir. A, ispat yükünü ters çevirmektedir; C ve D'de ilgisiz başlangıç hükümleri kullanılmıştır; E ise usul açısından yanlıştır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Yasal mirasçılık
+:::ornek Örnek 11 — Yasal mirasçılık
 Altsoyu olmayan Hasan öldüğünde eşi Gül, babası Kemal ve annesinden olma kardeşi Ali hayattadır. Hasan'ın annesi Hasan'dan önce ölmüştür. Terekenin 800.000 TL olduğu bu durumda paylaşım nasıl olur?
 
 A) Gül 400.000, Kemal 400.000
@@ -363,6 +456,8 @@ E) Gül 800.000
 ---
 Altsoy olmadığından ikinci zümre mirasçıdır; eş bu zümreyle birlikte mirasın **yarısını** alır → 400.000 TL. Kalan 400.000 TL ana ve baba arasında eşit bölünür → her biri 200.000 TL. Ana önceden öldüğü için onun payı **kendi altsoyuna**, yani Ali'ye geçer (halefiyet, TMK m. 496). Sonuç: Gül 400.000, Kemal 200.000, Ali 200.000 TL. A seçeneği, annenin payının babaya geçtiğini varsayar; bu ancak annenin altsoyu olmasaydı doğru olurdu. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Bütüncül vakalarda olayı alt sorulara bölün; her alt soru farklı bir başlıktan (başlangıç hükümleri, miras, eşya) gelebilir.
 
 ## 7. Özet Tablo
 
@@ -391,6 +486,8 @@ Altsoy olmadığından ikinci zümre mirasçıdır; eş bu zümreyle birlikte mi
 - Kira nispi, intifa aynî haktır.
 :::
 
+**Sınav ipucu:** Özet tablodaki süreleri ve oranları (saklı paylar, eşin payları) kendi tablonuzu çizerek tekrar edin.
+
 ## 8. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **Madde içeriği soruları:** TMK m. 1–7 neredeyse her sınavda karşınıza çıkar. Her maddeyi bir anahtar kelimeyle eşleştirin: m. 1 boşluk doldurma, m. 2 dürüstlük, m. 3 iyiniyet, m. 4 hakkaniyet, m. 6 ispat, m. 7 resmî belge.
@@ -400,6 +497,8 @@ Altsoy olmadığından ikinci zümre mirasçıdır; eş bu zümreyle birlikte mi
 5. **Kavram ayrımı:** Paylı–elbirliği mülkiyeti, asli–fer'i zilyetlik, aynî–nispi hak, kurucu–açıklayıcı tescil ayrımları seçeneklerde birbirinin yerine konarak tuzak kurulur.
 
 HMGS'de sorular çoğunlukla somut olay biçimindedir; olaydaki her bilginin (yaş, süre, tanık, şekil) bir işlevi vardır. Fazladan verilen bilgi genellikle bir şıkkı elemek içindir.
+
+**Sınav ipucu:** Hesaplamalı miras sorularında önce terekeyi kesirli paylara bölüp sonra TL'ye çevirin; doğrudan TL ile çalışmak hata riskini artırır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, 4721 sayılı Türk Medeni Kanunu'nun yürürlükteki metni (özellikle m. 1–7, 8–35, 47–117, 118–494, 495–682, 683–1030) esas alınarak, HMGS ve KPSS A grubu hukuk kapsamı göz önünde tutularak özgün biçimde hazırlanmıştır. Saklı pay oranları 5650 sayılı Kanun'la 2007'de yapılan değişiklik sonrası metne göredir. Örnekler kurgusaldır; mevzuat değişikliklerini güncel resmî metinden takip ediniz.

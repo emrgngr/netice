@@ -35,6 +35,8 @@ Bu kuralların istisnaları sınavda tuzak olarak kullanılabilir: *la plage* (p
 
 Ünlüyle ya da okunmayan "h" (h muet) ile başlayan kelimelerden önce *le* ve *la* kesilerek **l'** olur: *l'ami, l'école, l'homme, l'hôpital*. Okunmayan ama "sessiz harf gibi davranan" h (h aspiré) ile başlayan kelimelerde kesme yapılmaz: *le héros, la haine, le haricot*. Bu ayrıntı sınavda nadiren doğrudan sorulsa da şıkları elerken işe yarar.
 
+**Sınav ipucu:** Fransızca isim grubu sorularında ilk iş ismin **cinsiyetini ve sayısını** belirlemektir; artikel, sıfat, iyelik ve zamir seçimi bu bilgiye bağlıdır. *-tion, -té, -ure* ile biten isimlerin çoğunlukla dişil, *-ment, -age, -isme* ile bitenlerin çoğunlukla eril olduğunu hatırlayın.
+
 ## 2. Belirli Artikel: le, la, l', les
 
 Belirli artikel, konuşanın ve dinleyenin **bildiği, tanımlanmış** bir varlığı ya da bir türün **tamamını** (genel anlam) gösterir.
@@ -68,6 +70,29 @@ Belirli artikel, konuşanın ve dinleyenin **bildiği, tanımlanmış** bir varl
 | de + les | des | la voiture des voisins — komşuların arabası |
 | à la / à l' / de la / de l' | Değişmez | à la gare, à l'école, de la ville, de l'hôpital |
 
+:::ornek Örnek 1 — Türkçeden Fransızcaya çeviri (genel anlam)
+"Çocuklar genellikle çikolatayı sever."
+
+Bu cümlenin en doğru Fransızca karşılığı hangisidir?
+
+A) Des enfants aiment généralement du chocolat.
+B) Les enfants aiment généralement du chocolat.
+C) Enfants aiment généralement le chocolat.
+D) Les enfants aiment généralement de chocolat.
+E) Les enfants aiment généralement le chocolat.
+---
+Cümle **genel bir doğru** anlatır: Genel olarak çocuklar, genel olarak çikolata. Fransızcada genel anlamdaki isimler **belirli artikel** alır: *les enfants*. Ayrıca *aimer, adorer, détester, préférer* gibi beğeni fiillerinden sonra nesne, türün tamamını kastettiği için yine belirli artikelle gelir: *le chocolat*.
+
+- A) *Des enfants* "bazı çocuklar" anlamına gelir; *du chocolat* beğeni fiilinden sonra kullanılmaz.
+- B) Özne doğrudur, ancak *aimer*'den sonra parçalı artikel (*du*) kullanılmaz.
+- C) Fransızcada özne konumundaki isim artikelsiz kullanılamaz.
+- D) *De* yalnızca olumsuzluk ve miktar ifadelerinden sonra gelir; burada yanlıştır.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Beğeni fiillerinden (*aimer, adorer, préférer, détester*) sonra belirli artikel, tüketme fiillerinden (*manger, boire, acheter, prendre*) sonra ise belirsiz miktar söz konusuysa parçalı artikel kullanılır: *J'aime le café* ama *Je bois du café*. *À + le = au*, *à + les = aux*, *de + le = du*, *de + les = des* kaynaşmalarını unutmayın.
+
 ## 3. Belirsiz Artikel: un, une, des
 
 Belirsiz artikel, **sayılabilen** ve ilk kez söz edilen, tanımlanmamış bir varlığı gösterir: *un livre* (bir kitap), *une idée* (bir fikir), *des étudiants* (birtakım öğrenciler). Türkçede çoğulda *des* çoğu zaman çevrilmez: *J'ai acheté des pommes.* (Elma aldım.)
@@ -80,6 +105,8 @@ Belirsiz artikel, **sayılabilen** ve ilk kez söz edilen, tanımlanmamış bir 
 - *Mon amie est une étudiante très sérieuse.* (Arkadaşım çok ciddi bir öğrencidir.)
 
 **Sıfat isimden önce gelince "des → de":** Özenli yazı dilinde, çoğul isimden önce sıfat gelirse *des* yerine *de* kullanılır: *de beaux jardins* (güzel bahçeler), *de grandes villes* (büyük şehirler). Sıfat isimden sonra gelirse kural işlemez: *des villes modernes*. Sıfat ile isim kalıplaşmış bir bütün oluşturuyorsa *des* korunur: *des jeunes filles* (genç kızlar), *des petits pois* (bezelye).
+
+**Sınav ipucu:** Belirsiz artikel (*un, une, des*) sayılabilir ve ilk kez söz edilen isimleri tanıtır. Meslek, din ve milliyet bildiren isimler *être* fiilinden sonra artikelsiz kullanılır (*Elle est médecin*); ancak isim bir sıfatla nitelenirse artikel geri gelir (*C'est un médecin célèbre*).
 
 ## 4. Parçalı (Partitif) Artikel: du, de la, de l', des
 
@@ -108,6 +135,31 @@ Parçalı artikel yalnızca yiyecek-içecekle sınırlı değildir. *faire de* +
 - *Il joue au football.* (Futbol oynuyor.) — *jouer à* + oyun/spor
 - *Il y a du vent / du soleil.* (Rüzgâr var / güneşli.)
 - *Il a du courage.* (Cesaretlidir.)
+
+:::ornek Örnek 2 — Diyalog tamamlama (parçalı artikel)
+**Léa :** Qu'est-ce qu'il nous faut pour faire des crêpes ?
+
+**Hugo :** Il nous faut ---- farine, ---- œufs et ---- lait. On a tout ?
+
+**Léa :** Non, je vais acheter le lait au supermarché.
+
+A) la / les / le
+B) de la / des / du
+C) de / d' / de
+D) une / un / un
+E) du / des / de la
+---
+Hugo, krep yapmak için gereken malzemeleri **belirsiz miktarda** sayıyor; bu nedenle parçalı artikel kullanılır. *Farine* dişil ve sayılamaz → *de la farine*; *œufs* çoğul → *des œufs*; *lait* eril ve sayılamaz → *du lait*. (Bize biraz un, yumurta ve süt lazım.)
+
+- A) Belirli artikel bilinen, belirli malzemeleri anlatır; burada miktar belirsizdir.
+- C) *De / d'* yalnızca olumsuz cümlede ve miktar ifadelerinden sonra kullanılır; cümle olumludur.
+- D) *Une farine, un œufs, un lait* hem sayılamayan isimlerle hem de çoğul *œufs* ile uyumsuzdur.
+- E) Cinsiyetler karıştırılmıştır: *farine* dişil, *lait* eril bir isimdir.
+
+**Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Parçalı artikel seçerken iki soruyu sorun: İsim sayılabilir mi, cinsiyeti ne? Eril → *du*, dişil → *de la*, ünlüyle başlayan → *de l'*, çoğul → *des*. "Biraz, bir miktar" anlamı Türkçede söylenmese bile Fransızcada artikel zorunludur.
 
 ## 5. Artikelin "de"ye Dönüştüğü ve Düştüğü Durumlar
 
@@ -146,6 +198,8 @@ Miktar bildiren zarf ve isimlerden sonra artikel düşer, yalnız **de** kalır:
 ### "de" ile kurulan fiil ve sıfatlardan sonra
 
 *avoir besoin de, manquer de, se passer de, plein de* gibi "de" alan yapılarda parçalı ya da belirsiz çoğul artikel düşer: *J'ai besoin d'argent.* (Paraya ihtiyacım var.) *La salle est pleine de gens.* Belirli bir şey kastediliyorsa belirli artikel korunur ve kaynaşır: *J'ai besoin du livre que tu m'as prêté.* (Bana ödünç verdiğin kitaba ihtiyacım var.)
+
+**Sınav ipucu:** Olumsuz cümlede (*ne … pas / plus / jamais*) ve miktar sözlerinden (*beaucoup, peu, trop, assez, un kilo*) sonra *un, une, du, de la, des* → *de / d'* olur. İstisna: *être* ile kurulan olumsuz cümlede artikel değişmez (*Ce n'est pas un problème*).
 
 ## 6. İşaret ve İyelik Belirleyicileri
 
@@ -186,6 +240,27 @@ Nötr işaret zamirleri *ce, ceci, cela (ça)* belirli bir isim yerine değil, b
 ### İyelik zamirleri
 
 İsmin yerine geçerler ve artikelle kullanılırlar: *le mien, la mienne, les miens, les miennes* (benimki), *le tien* (seninki), *le sien* (onunki), *le nôtre* (bizimki), *le vôtre* (sizinki), *le leur* (onlarınki). *Ce n'est pas mon stylo, c'est le sien.* (Bu benim kalemim değil, onunki.) Aitlik *être à + vurgulu zamir* ile de verilir: *Ce livre est à moi.* (Bu kitap benim.)
+
+:::ornek Örnek 3 — Hatalı cümleyi bulma (iyelik ve işaret sıfatları)
+Aşağıdaki cümlelerden hangisi dil bilgisi bakımından **hatalıdır**?
+
+A) Cet hôtel se trouve près de la gare.
+B) Ces étudiantes préparent leur examen ensemble.
+C) Mon école est à dix minutes de chez moi.
+D) Cette idée me paraît excellente.
+E) Ma amie habite à Lyon depuis deux ans.
+---
+*Amie* dişil bir isimdir, ancak **ünlüyle başladığı** için önüne *ma* değil *mon* gelir: *mon amie*. Bu kural telaffuz kolaylığı içindir ve ismin cinsiyetini değiştirmez. Doğrusu: "**Mon** amie habite à Lyon depuis deux ans."
+
+- A) *Hôtel* eril ve sessiz *h* ile başlar; eril işaret sıfatı *cet* doğrudur.
+- B) *Ces* çoğul işaret sıfatıdır; *leur examen* (her birinin kendi sınavı, ortak tekil bir kavram) doğrudur.
+- C) *École* dişildir ama ünlüyle başladığı için *mon école* doğrudur.
+- D) *Idée* dişildir ve ünlüyle başlasa da işaret sıfatı *cette* olur; doğrudur.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** İyelik sıfatı, Türkçedeki gibi sahibine göre değil, **sahip olunan ismin** cinsiyet ve sayısına göre seçilir: *sa voiture* hem "onun (erkeğin) arabası" hem "onun (kadının) arabası"dır. Ünlüyle başlayan dişil isimlerden önce *ma, ta, sa* yerine *mon, ton, son* gelir.
 
 ## 7. Edatlar (Prépositions)
 
@@ -248,6 +323,8 @@ YDS'de en çok puan getiren konulardan biri, fiilin hangi edatı aldığını bi
 
 Türkçede edatlı (yönelme ya da ayrılma durumlu) kullanılıp Fransızcada **doğrudan nesne** alan fiillere de dikkat edin: *attendre qn* (birini beklemek), *chercher qch* (bir şeyi aramak), *écouter la radio* (radyo dinlemek), *regarder* (bakmak), *payer le repas* (yemeğin parasını ödemek). Bu fiillerden sonra edat kullanmak hatadır: *J'attends le bus* (Otobüsü bekliyorum), *J'attends pour le bus* değil.
 
+**Sınav ipucu:** Ülke adlarında cinsiyeti belirleyin: dişil ülkeler ve ünlüyle başlayanlar *en*, eril ülkeler *au*, çoğul ülkeler *aux*, şehirler *à* alır. Zaman edatlarında *en* (süre içinde tamamlama), *dans* (… sonra), *pendant* (boyunca), *depuis* (-den beri) ayrımına dikkat edin.
+
 ## 8. Kişi Zamirleri
 
 Fransızcada kişi zamirinin biçimi, cümledeki **görevine** göre değişir. Türkçede "onu", "ona", "o" gibi hâl ekleriyle yapılan ayrım, Fransızcada farklı zamir biçimleriyle yapılır.
@@ -283,6 +360,8 @@ Edatsız nesnenin yerine geçer: *Tu connais Marie ? — Oui, je la connais bien
 4. **Karşılaştırmada que'dan sonra:** *Il est plus grand que moi.*
 5. **Bazı "à" alan fiillerle kişiler için:** *penser à, s'intéresser à, faire attention à, tenir à* fiilleri kişi söz konusu olduğunda *lui/leur* değil *à + vurgulu zamir* alır: *Je pense à elle.* (Onu düşünüyorum.) *Il s'intéresse à eux.*
 
+**Sınav ipucu:** Zamir sorularında fiilin hangi yapıyı aldığına bakın: Doğrudan nesne alan fiiller (*voir qqn, aider qqn*) *le, la, les*; *à* ile kurulan fiiller (*parler à, téléphoner à, répondre à*) *lui, leur* gerektirir. Bu ayrım Türkçeden farklı olabilir.
+
 ## 9. "y" ve "en" Zamirleri
 
 ### y
@@ -310,6 +389,8 @@ Edatsız nesnenin yerine geçer: *Tu connais Marie ? — Oui, je la connais bien
 Ayrıca *parler à qn* (biriyle konuşmak) kişi için *lui/leur* alır: *Je lui parle.* "à" gördüğünüz her yerde "y" seçmeyin; önce öncülün kişi mi şey mi olduğuna bakın.
 :::
 
+**Sınav ipucu:** *Y* çoğunlukla *à + şey / yer*, *en* ise *de + şey*, parçalı artikelli isim ya da miktar ifadesinin yerine geçer. Fiilin aldığı edatı bilmek (*penser à, avoir besoin de*) doğru zamiri seçmenin anahtarıdır.
+
 ## 10. Zamirlerin Cümledeki Sırası
 
 Nesne zamirleri çekimli fiilden (birleşik zamanlarda yardımcı fiilden) **önce** gelir: *Je le connais. Je l'ai vu. Je vais le voir.* (Son örnekte zamir mastarın önündedir, çünkü nesnesi olduğu fiil *voir*'dır.)
@@ -328,6 +409,8 @@ Nesne zamirleri çekimli fiilden (birleşik zamanlarda yardımcı fiilden) **ön
 
 Birleşik zamanlarda COD zamiri fiilden önce geldiği için geçmiş zaman ortacı (participe passé) onunla cinsiyet ve sayıca uyar: *Ces lettres, je les ai écrites.* "en" ile bu uyum yapılmaz: *Des pommes, j'en ai mangé.*
 
+**Sınav ipucu:** Zamir sırasını kısa bir formülle ezberleyin: *me / te / se / nous / vous* → *le / la / les* → *lui / leur* → *y* → *en*. Olumlu emir kipinde nesne zamirleri fiilden sonra gelir ve sıra değişir (*Donne-le-moi*).
+
 ## 11. Belgisiz Sözcükler ve Olumsuzluk Zamirleri
 
 | Olumlu | Olumsuz | Örnek |
@@ -343,6 +426,29 @@ Birleşik zamanda **rien** yardımcı fiil ile ortaç arasına girer (*je n'ai r
 *quelque chose, rien, quelqu'un, personne* sıfatla nitelendiğinde araya **de** girer ve sıfat eril tekil kalır: *quelque chose d'intéressant* (ilginç bir şey), *rien de nouveau* (yeni bir şey yok).
 
 Diğer belgisiz sözcükler: *chaque* (her, sıfat) / *chacun* (her biri, zamir); *tout le monde* (herkes, tekil fiil alır); *tous les jours* (her gün); *plusieurs* (birkaç, birçok); *certains* (bazıları); *d'autres* (başkaları); *le même* (aynısı).
+
+:::ornek Örnek 4 — Fransızcadan Türkçeye çeviri (olumsuzluk zamirleri)
+« Quand je suis arrivé au bureau, je n'ai vu personne et je n'ai rien entendu. »
+
+Bu cümlenin en doğru Türkçe karşılığı hangisidir?
+
+A) Ofise vardığımda birkaç kişi gördüm ama hiçbir şey duymadım.
+B) Ofise vardığımda kimse beni görmedi ve hiçbir şey söylemedi.
+C) Ofise vardığımda kimseyi göremeyeceğimi ve hiçbir şey duymayacağımı biliyordum.
+D) Ofise vardığımda kimseyi görmedim ve hiçbir şey duymadım.
+E) Ofise varmadan önce kimseyi görmemiş, bir şey duymamıştım.
+---
+*Ne … personne* "hiç kimse(yi)", *ne … rien* "hiçbir şey" anlamındadır. *Passé composé* (je n'ai vu, je n'ai rien entendu) geçmişte tamamlanmış eylemleri, *quand je suis arrivé* ise zamanı (vardığımda) bildirir. D seçeneği bu öğelerin tümünü korur.
+
+- A) *Personne* "birkaç kişi" olarak çevrilmiş; olumsuzluk kaybolmuştur.
+- B) Özne değişmiştir: Görmeyen ve duymayan "ben" iken cümle "kimse beni görmedi" olmuştur; *entendre* (duymak) "söylemek" olarak çevrilmiştir.
+- C) Gelecek ve "biliyordum" anlamı kaynakta yoktur.
+- E) *Quand* "-dığımda" anlamındadır; "varmadan önce" zaman ilişkisini değiştirir.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** *Ne … personne, ne … rien, ne … jamais, ne … plus, ne … aucun* yapılarında *pas* kullanılmaz; *personne* ve *rien* cümle başında özne olabilir (*Personne n'est venu. Rien n'a changé.*). Çeviri sorularında olumsuzluğun hangi öğeye ait olduğunu kontrol edin.
 
 ## 12. Karşılaştırma ve Üstünlük
 
@@ -373,9 +479,11 @@ Diğer belgisiz sözcükler: *chaque* (her, sıfat) / *chacun* (her biri, zamir)
 
 Kalıplaşmış yapılar: *de plus en plus* (gittikçe daha çok), *de moins en moins* (gittikçe daha az), *plus … plus …* (ne kadar … o kadar …): *Plus on lit, plus on apprend.* (İnsan okudukça daha çok öğrenir.)
 
+**Sınav ipucu:** Fransızcada *bon → meilleur* (sıfat), *bien → mieux* (zarf) ayrımı sınavın klasik sorusudur. Boşluk bir ismi niteliyorsa sıfat, bir fiili niteliyorsa zarf seçin; *plus bon* ve *plus bien* biçimlerini eleyin.
+
 ## 13. Çözümlü Örnekler
 
-:::ornek Örnek 1 — Artikel seçimi
+:::ornek Örnek 5 — Artikel seçimi
 Mon médecin m'a conseillé de manger moins ---- sucre et de boire beaucoup ---- eau.
 
 A) du / de l'
@@ -387,7 +495,7 @@ E) du / d'
 Her iki boşluk da miktar sözünden (*moins*, *beaucoup*) sonra gelir. Miktar sözlerinden sonra artikel düşer ve yalnız **de** kalır; ünlü önünde **d'** olur: *moins de sucre, beaucoup d'eau*. A ve E parçalı artikeli korumuş, C belirli artikel kullanmış, D ise ikinci boşlukta artikeli korumuştur. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 2 — Olumsuzlukta artikel
+:::ornek Örnek 6 — Olumsuzlukta artikel
 Aşağıdaki cümlelerin hangisinde boşluğa **de** getirilemez?
 
 A) Nous n'avons plus ---- pain.
@@ -399,7 +507,7 @@ E) Je n'ai pas acheté ---- légumes.
 A, B, D ve E'de belirsiz ya da parçalı artikel olumsuzluk nedeniyle **de**'ye dönüşür. C'de ise fiil **être**'dir; *être* fiilinden sonra artikel değişmez: *Ce n'est pas un problème grave.* (Bu ciddi bir sorun değil.) **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 3 — Coğrafi edatlar
+:::ornek Örnek 7 — Coğrafi edatlar
 Après avoir vécu cinq ans ---- Canada, il s'est installé ---- Portugal, puis ---- Espagne.
 
 A) au / au / en
@@ -411,7 +519,7 @@ E) aux / au / en
 *le Canada* ve *le Portugal* sessizle başlayan eril ülkelerdir → **au**. *l'Espagne* dişildir → **en**. B'de Canada için *en*, C'de Portugal için *en*, D'de ülke adlarıyla şehir edatı *à*, E'de ise çoğul ülke edatı *aux* kullanılmıştır. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 4 — y ve en
+:::ornek Örnek 8 — y ve en
 — Tu as besoin de ton dictionnaire pour l'examen ?
 — Oui, j'---- ai absolument besoin.
 
@@ -424,7 +532,7 @@ E) la
 *avoir besoin de* "de" ile kurulur ve öncül bir şeydir (sözlük). **de + şey** yerine **en** gelir: *J'en ai besoin.* A "à + şey" içindir; B ve E doğrudan nesne zamirleridir, oysa fiil edatlıdır; D ise *à + kişi* yerine geçer. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 5 — Zamir sırası
+:::ornek Örnek 9 — Zamir sırası
 — Tu as rendu les clés à la propriétaire ?
 — Oui, je ---- ai rendues ce matin.
 
@@ -437,7 +545,7 @@ E) la lui
 COD *les clés* → **les**, COI *à la propriétaire* (tekil kişi) → **lui**. Sıra kuralına göre üçüncü kişi COD, COI'den önce gelir: **les lui**. Participe'nin *rendues* biçiminde olması da öncülün dişil çoğul (*les clés*) olduğunu doğrular. A sırayı bozmuş, B ve C ise tekil kişi için çoğul *leur* kullanmış, E'de COD tekil verilmiştir. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Karşılaştırma
+:::ornek Örnek 10 — Karşılaştırma
 Cette nouvelle méthode donne des résultats ---- que l'ancienne, et les étudiants l'apprennent ---- .
 
 A) meilleurs / plus facilement
@@ -449,7 +557,7 @@ E) meilleurs / plus facile
 İlk boşluk *résultats* (eril çoğul isim) için sıfattır: **meilleurs**. İkinci boşluk *apprennent* fiilini niteler, dolayısıyla zarf gerekir: **plus facilement**. B'de zarf ve sıfat yer değiştirmiştir; C'deki *plus bons* yanlıştır; D'de cinsiyet uyumu ve zarf yanlıştır; E'de ikinci boşlukta sıfat kullanılmıştır. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 7 — Zaman edatları ve çeviri
+:::ornek Örnek 11 — Zaman edatları ve çeviri
 « Les chercheurs ont terminé cette étude en six mois et publieront les résultats dans deux semaines. »
 
 Bu cümlenin en uygun Türkçe karşılığı hangisidir?
@@ -462,6 +570,8 @@ E) Araştırmacılar bu çalışmayı altı ayda tamamlayacak ve sonuçları iki
 ---
 *en six mois* işin **bitirilme süresidir** ("altı ayda"); *dans deux semaines* ise geleceği gösterir ("iki hafta sonra"). Fiiller de *ont terminé* (geçmiş) ve *publieront* (gelecek) biçimindedir. A *depuis* anlamı vermiş, B *il y a* ve süreklilik eklemiş, D yayımlamayı geçmişe taşımış, E ise ilk fiili geleceğe kaydırmıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Çözümlü örnekleri tekrar ederken her sorunun **hangi kuralı** ölçtüğünü (artikel, edat, zamir, karşılaştırma) not edin; Fransızca dil bilgisi soruları aynı kuralları farklı cümlelerle tekrar tekrar sorar.
 
 ## 14. Özet Tablo
 
@@ -490,6 +600,8 @@ E) Araştırmacılar bu çalışmayı altı ayda tamamlayacak ve sonuçları iki
 - *meilleur* ismi, *mieux* fiili niteler.
 :::
 
+**Sınav ipucu:** Özet tabloyu "kural → istisna" düzeninde tekrar edin; sınav, kuralın kendisinden çok istisnalarını (*être* ile olumsuzluk, ünlüyle başlayan dişil isimler, *bien des*) sorar.
+
 ## 15. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -508,6 +620,8 @@ Türkçedeki hâl ekleri Fransızcadaki edatlarla birebir örtüşmez. "Otobüs�
 - Her yeni ismi artikeliyle öğrenin (*la plage*, *le musée*); cinsiyet bilgisi olmadan artikel, sıfat uyumu ve zamir sorularının hiçbiri güvenle çözülemez.
 - "à alan fiiller" ve "de alan fiiller" diye iki ayrı liste tutun; her fiilin yanına zamirli bir örnek yazın (*penser à → j'y pense / je pense à lui*).
 - Uygulamadaki hap bilgi kartlarıyla özellikle olumsuzlukta artikel, ülke edatları ve zamir sırası kurallarını aralıklı tekrar edin.
+
+**Sınav ipucu:** Fransızca sorularda önce boşluktan sonraki ismin cinsiyet ve sayısını, ardından fiilin aldığı edatı kontrol edin; bu iki kontrol çoğu soruda şıkların yarısından fazlasını eler.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin YDS ve YÖKDİL Fransızca dil testlerinde ölçülen dil bilgisi, kelime ve çeviri becerileri ile Avrupa Dilleri Ortak Başvuru Metni'nin (CECR) orta ve ileri düzey dil bilgisi kapsamı esas alınarak, Fransız dil bilgisinin genel kabul görmüş kuralları doğrultusunda özgün olarak hazırlanmıştır. Bazı kullanımlarda (ör. sıfattan önce "des → de" dönüşümü) gündelik konuşma dili ile özenli yazı dili arasında farklılık bulunur; sınavda yazı dili normu esas alınır.

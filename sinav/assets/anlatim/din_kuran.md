@@ -35,6 +35,18 @@ Kur'an'da bu kitabı niteleyen çeşitli isimler geçer:
 
 **Vahiy**, Allah'ın bildirmek istediği bilgileri peygamberlerine özel bir yolla ulaştırmasıdır. Kur'an, Hz. Muhammed'e vahiy yoluyla, çoğunlukla Cebrail aracılığıyla indirilmiştir. Kur'an'da Hz. Peygamber'in kendi arzusuyla konuşmadığı, söylediğinin ancak kendisine vahyedilen bir vahiy olduğu bildirilir (Necm suresi, 3-4. ayetler). Bu nedenle Kur'an'ın lafzı (sözleri) ve manası Allah'a aittir; Hz. Peygamber onu insanlara olduğu gibi ulaştırmıştır.
 
+:::ornek Örnek 1 — Olumsuz kök
+Aşağıdakilerden hangisi Kur'an-ı Kerim'in tanımında yer alan niteliklerden biri **değildir**?
+
+A) Hz. Peygamber'in vahyin anlamını kendi ifadeleriyle aktarması sonucu oluşmuş olması
+B) Allah tarafından Cebrail aracılığıyla indirilmiş olması
+C) Arapça olarak indirilmiş olması
+D) Değişikliğe uğramadan nesilden nesile aktarılarak günümüze ulaşmış olması
+E) Okunmasıyla ibadet edilmesi
+---
+Kur'an'ın tanımında kaynağın Allah, aracının Cebrail, dilinin Arapça olduğu (B, C), değişmeden aktarıldığı (D) ve okunmasının ibadet sayıldığı (E) belirtilir. A ise Kur'an'ın temel bir özelliğiyle çelişir: Kur'an'ın **hem lafzı (sözleri) hem manası Allah'a aittir**; Hz. Peygamber onu olduğu gibi ulaştırmıştır (Necm 3-4). Anlamı Hz. Peygamber'e ait olup ifadesi ona ait olan sözler hadis kapsamında değerlendirilir; bu ayrım sınavlarda sık sorulur. **Doğru cevap: A.**
+:::
+
 ### İlahi kitaplar içinde Kur'an'ın yeri
 
 İslam inancına göre Allah, insanlığa yol göstermek için peygamberleri aracılığıyla kitaplar ve sayfalar (suhuf) göndermiştir. Kur'an'da adı geçen dört büyük kitap şunlardır:
@@ -48,6 +60,8 @@ Kur'an'da bu kitabı niteleyen çeşitli isimler geçer:
 
 Kur'an, kendisinden önceki kitapları **doğrulayan (tasdik eden)** ve onları **gözetip koruyan** bir kitap olarak tanımlanır (Mâide suresi, 48. ayet). Bu, ilahi kitapların kaynağının ve temel mesajının (Allah'ın birliği, ahiret, ahlak) aynı olduğunu gösterir.
 
+**Sınav ipucu:** Kur'an'ın adları sorularında anlam ipucuna bakın: "hak ile batılı ayıran" Furkan, "öğüt veren" Zikr, "yol gösteren" Hüdâ, "aydınlatan" Nûr'dur. Kitap–peygamber eşleştirmesinde Zebur–Hz. Davud ilişkisi en sık karıştırılandır.
+
 ## 2. Kur'an'ın İnişi
 
 ### Başlangıç: Hira, Kadir gecesi, "Oku!"
@@ -59,6 +73,20 @@ Hz. Muhammed, peygamberlikten önce zaman zaman Mekke yakınlarındaki Nur Dağ�
 Kur'an'ın Ramazan ayında indirildiği Bakara suresinin 185. ayetinde, Kadir gecesinde indirildiği ise Kadir suresinin 1. ayetinde bildirilir.
 
 İlk inen ayetlerin **"Oku!"** emriyle başlaması ve **kalem**, **öğretme**, **bilmediğini bildirme** kavramlarını içermesi, İslam'ın bilgiye, okumaya, yazmaya ve öğrenmeye verdiği öneme işaret eder.
+
+:::ornek Örnek 2 — Yorum/çıkarım
+İlk inen ayetlerde "Oku!" emri iki kez tekrarlanır; Allah'ın insana kalemle yazmayı öğrettiği ve insana bilmediğini öğrettiği bildirilir (Alak 1-5).
+
+Bu ayetlerden öncelikle aşağıdaki yargılardan hangisine ulaşılabilir?
+
+A) Kur'an tek seferde ve toplu olarak indirilmiştir.
+B) İlk inen ayetler mushafın ilk suresinde yer alır.
+C) Vahiy, Hz. Peygamber'e Medine döneminde gelmeye başlamıştır.
+D) İlk ayetler ibadetlerin ayrıntılı hükümlerini içerir.
+E) İslam, okumaya, yazmaya ve öğrenmeye büyük önem verir.
+---
+Ayetlerde öne çıkan kavramlar **okumak, kalem ve öğretme**dir; bu da İslam'ın bilgiye ve öğrenmeye verdiği önemi gösterir (E). A yanlıştır; Kur'an yaklaşık 23 yılda parça parça inmiştir ve ayetler bu konuda bir şey söylemez. B yanlıştır; ilk inen ayetler Alak suresindendir, mushafın ilk suresi ise Fâtiha'dır. C yanlıştır; ilk vahiy 610'da Mekke yakınlarındaki Hira mağarasında gelmiştir. D yanlıştır; ibadetlerin ayrıntıları ağırlıklı olarak Medine döneminde bildirilmiştir. **Doğru cevap: E.**
+:::
 
 ### İnişin süresi ve biçimi
 
@@ -74,7 +102,7 @@ Kur'an'da, inkârcıların "Kur'an ona bir defada indirilmeli değil miydi?" iti
 4. **Peygamber'i ve müminleri destekleme:** Zor dönemlerde gelen ayetler, Hz. Peygamber'e ve Müslümanlara moral ve güç vermiştir.
 5. **Hükümlerin hayata geçirilmesi:** İnsanlar her yeni hükmü öğrenip uygulayarak hayatlarına yerleştirme fırsatı bulmuştur.
 
-:::ornek Örnek 1 — İniş hikmetleri
+:::ornek Örnek 3 — İniş hikmetleri
 Kur'an'ın olaylara ve ihtiyaçlara göre parça parça indirilmesinin faydalarından biri aşağıdakilerden hangisi **olamaz**?
 
 A) Ayetlerin kolayca ezberlenmesini sağlamak
@@ -85,6 +113,8 @@ E) İnsanların hükümleri hiç uygulamadan unutmasını sağlamak
 ---
 A, B, C ve D seçenekleri Kur'an'ın parça parça indirilmesinin hikmetleri arasında sayılır. E ise tam tersidir: Parça parça iniş, hükümlerin öğrenilip **uygulanmasını** kolaylaştırmıştır. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** "Parça parça iniş" sorularında kademeli uygulama (içkinin aşamalı yasaklanması), olaylara cevap verme, kolay ezberleme ve müminleri destekleme hikmetleri sorulur. "Arap dilinin kurallarını belirlemek" ya da "önceki kitapları yürürlükten kaldırmak için" gibi şıklar bu hikmetler arasında yer almaz.
 
 ## 3. Kur'an'ın Yapısı
 
@@ -134,6 +164,28 @@ Bu ayrım yer değil zaman esasına dayanır; hicretten sonra Mekke'de inen bir 
 
 Bu farklılık, Mekke döneminde öncelikle sağlam bir inanç temeli oluşturulduğunu, Medine döneminde ise bu temel üzerine bir toplum düzeni inşa edildiğini gösterir.
 
+:::ornek Örnek 4 — Tablo yorumu
+Bir öğrenci incelediği iki sure hakkında şu notları alıyor:
+
+| Özellik | X suresi | Y suresi |
+|---|---|---|
+| Ayetlerin uzunluğu | Kısa, ahenkli ayetler | Uzun ayetler |
+| Ağırlıklı konu | Tevhid, ahiret, önceki kavimlerin kıssaları | Miras, ticaret, aile hukuku |
+| Sık geçen hitap | "Ey insanlar!" | "Ey iman edenler!" |
+
+Tabloya göre aşağıdakilerden hangisi söylenebilir?
+
+A) X ve Y surelerinin ikisi de hicretten sonra inmiştir.
+B) X suresinin Mekki, Y suresinin Medeni olması kuvvetle muhtemeldir.
+C) Y suresi, mushafta X suresinden mutlaka sonra yer alır.
+D) X suresi, hicretten sonra Mekke'de indiği için Mekki sayılır.
+E) Y suresinin konuları, Müslümanların henüz bir toplum düzeni kurmadığı döneme uygundur.
+---
+Kısa ayetler, tevhid–ahiret–kıssa ağırlığı ve "Ey insanlar!" hitabı **Mekki**; uzun ayetler, hukuki ve toplumsal düzenlemeler ve "Ey iman edenler!" hitabı **Medeni** surelerin genel özellikleridir (B). A, X'in özellikleriyle çelişir. C yanlıştır; mushaftaki sıra iniş sırasına göre değildir. D yanlıştır; hicretten sonra inen bir ayet nerede inerse insin Medeni sayılır, ölçüt yer değil zamandır. E yanlıştır; miras ve ticaret hükümleri toplum düzeninin kurulduğu Medine dönemine uygundur. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Mekki–Medeni ayrımında tek ölçüt hicrettir; "Mekke'de inen her ayet Mekki'dir" ifadesi yanlıştır. Sayısal bilgilerde 114 sure, 30 cüz, en uzun Bakara, en kısa Kevser, ilk inen Alak 1-5, mushafın ilki Fâtiha ve sonu Nâs ezberlenmelidir.
+
 ## 4. Kur'an'ın Yazılması, Toplanması ve Çoğaltılması
 
 ### Hz. Peygamber döneminde: Yazma ve ezberleme
@@ -167,7 +219,7 @@ Sonraki dönemlerde, Arapçayı ana dili olarak konuşmayan Müslümanların do�
 
 Kur'an'da *"Şüphesiz Zikr'i (Kur'an'ı) biz indirdik, onun koruyucusu da elbette biziz."* (Hicr suresi, 9. ayet) buyrulur. Kur'an'ın değişmeden günümüze ulaşmasında ezber geleneği (hafızlık), titiz yazım ve kontrol yöntemleri, erken dönemde mushaf hâline getirilmesi ve sürekli okunması etkili olmuştur.
 
-:::ornek Örnek 2 — Toplanma süreci
+:::ornek Örnek 5 — Toplanma süreci
 Aşağıdaki olaylar oluş sırasına göre dizildiğinde hangisi **doğru** olur?
 
 I. Kur'an'ın Hz. Osman döneminde çoğaltılması
@@ -186,6 +238,8 @@ E) III - I - II
 :::dikkat Karıştırılan kavramlar
 **Hz. Ebubekir = toplama (cem, mushaf hâline getirme)**; **Hz. Osman = çoğaltma (istinsah).** Toplama fikrini öneren **Hz. Ömer**, iki heyette de görev alan isim **Zeyd b. Sâbit**tir. Toplamanın nedeni **Yemâme'de hafızların şehit olması**, çoğaltmanın nedeni **okuyuş farklılıkları**dır. "Kur'an Hz. Osman döneminde toplandı" ifadesi yanlıştır.
 :::
+
+**Sınav ipucu:** Toplanma süreci sorularında "kim, ne yaptı, neden?" üçlüsünü kurun: Hz. Peygamber döneminde vahiy kâtipleri yazdı ve hafızlar ezberledi; Hz. Ebubekir döneminde Yemâme Savaşı'nda hafızların şehit düşmesi üzerine Zeyd b. Sâbit başkanlığında kitap hâline getirildi (cem); Hz. Osman döneminde ise okuyuş farklılıkları nedeniyle çoğaltılıp merkezlere gönderildi (istinsah).
 
 ## 5. Kur'an'ın Ana Konuları
 
@@ -213,7 +267,7 @@ Bunların yanında Kur'an'da **dualar** (ör. Fâtiha), **öğütler**, **muamel
 
 Kur'an bir bilim ya da tarih kitabı değil, bir **hidayet (yol gösterme) kitabıdır.** Evrendeki olaylara değinmesi, insanı Allah'ın kudreti üzerine düşünmeye yöneltmek içindir. Bu nedenle "gezegenlerin kesin uzaklık tabloları" gibi teknik bilgiler Kur'an'ın konuları arasında sayılmaz.
 
-:::ornek Örnek 3 — Konu sınıflandırma
+:::ornek Örnek 6 — Konu sınıflandırma
 Kur'an'ın ana konularıyla ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Allah'ın birliğinin anlatılması — İnanç
@@ -224,6 +278,8 @@ E) Ahirette hesap verileceğinin bildirilmesi — İnanç
 ---
 Hz. Yusuf'un hayatı, geçmiş bir peygamberin ibret verici hikâyesi olduğu için **kıssa** kapsamındadır; ibadet değildir. Diğer eşleştirmelerin hepsi doğrudur. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Konu sınıflandırma sorularında ayetin anlattığı şeyin "neye inanılacağı" (inanç), "nasıl ibadet edileceği" (ibadet), "nasıl davranılacağı" (ahlak) ya da "geçmiş kavimlerden ibret" (kıssa) mi olduğunu sorun. Kıssaların amacı tarih anlatmak değil, ders ve ibret vermektir.
 
 ## 6. Kur'an'ın Temel Özellikleri
 
@@ -244,7 +300,7 @@ Hz. Yusuf'un hayatı, geçmiş bir peygamberin ibret verici hikâyesi olduğu i�
 
 **Mucize**, peygamberin peygamberliğini kanıtlamak için Allah'ın izniyle gerçekleşen, benzeri yapılamayan olağanüstü olaydır. Diğer peygamberlerin mucizeleri yaşadıkları dönemle sınırlıyken, Kur'an **kalıcı ve evrensel** bir mucizedir. Kur'an, insanları ve cinleri onun benzerini getirmeye çağırır ve bunu başaramayacaklarını bildirir (İsrâ suresi, 88. ayet). Kur'an'ın mucizeliği; dilinin ve üslubunun eşsizliği, verdiği bilgilerin derinliği, çelişkisizliği ve toplumları dönüştüren etkisiyle açıklanır.
 
-:::ornek Örnek 4 — Özellik belirleme
+:::ornek Örnek 7 — Özellik belirleme
 Kur'an'da birçok ayetin "Ey insanlar!" hitabıyla başlaması ve mesajlarının belirli bir toplumla sınırlandırılmaması Kur'an'ın hangi özelliğini **destekler**?
 
 A) Arapça indirilmesini
@@ -255,6 +311,8 @@ E) Cüzlere bölünmesini
 ---
 "Ey insanlar!" hitabı, Kur'an'ın yalnızca Araplara ya da Müslümanlara değil, bütün insanlığa seslendiğini gösterir; bu da evrenselliğinin kanıtıdır. A, B, D ve E Kur'an'ın dili, iniş biçimi ve yapısıyla ilgili bilgilerdir; hitapla doğrudan ilişkili değildir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Özellik sorularında "evrensel", "korunmuş", "mucize", "önceki kitapları tasdik eden" kavramları doğru; "yalnızca Araplara hitap eden" ya da "zamanla değiştirilebilen" ifadeleri yanlış seçeneklerdir. İ'caz (mucize oluş) sorularında Kur'an'ın benzerinin getirilemeyeceğine dair meydan okuma ayetlerini hatırlayın.
 
 ## 7. Kur'an'ın Evrensel Mesajları
 
@@ -270,6 +328,28 @@ Kur'an'ın her çağda ve her toplumda geçerli olan temel mesajları şunlardı
 - **Barış** ve **inanç özgürlüğü:** "Dinde zorlama yoktur." (Bakara 256)
 
 Bu mesajların evrenselliği, adalet, dürüstlük ve merhamet gibi değerlerin her toplumda ve her dönemde insanların ihtiyaç duyduğu değerler olmasıyla açıklanır.
+
+:::ornek Örnek 8 — Öncüllü
+Aşağıda bazı ayetler ve vurguladıkları evrensel mesajlar eşleştirilmiştir:
+
+I. Hucurât 13 (insanların kavim ve kabilelere tanışmaları için ayrıldığı, üstünlüğün takvada olduğu) — Eşitlik
+
+II. Bakara 256 ("Dinde zorlama yoktur.") — İnanç özgürlüğü
+
+III. İsrâ 70 ("Andolsun biz insanoğlunu şerefli kıldık.") — İsraftan kaçınma
+
+Bu eşleştirmelerden hangileri doğrudur?
+
+A) I ve II
+B) Yalnız III
+C) I ve III
+D) II ve III
+E) I, II ve III
+---
+Hucurât 13, ırk ve soy üstünlüğünü reddederek insanların **eşitliğini** vurgular (I doğru). Bakara 256, dinin zorla kabul ettirilemeyeceğini bildirerek **inanç özgürlüğünü** ortaya koyar (II doğru). İsrâ 70 ise insanın yaratılıştan **onurlu ve şerefli** kılındığını anlatır; israftan kaçınmayla ilgili değildir (III yanlış). Bu nedenle III'ü içeren B, C, D ve E elenir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Evrensel mesaj sorularında ayet–mesaj eşleştirmelerini bir tablo hâlinde ezberleyin: Nahl 90 adalet, İsrâ 70 insan onuru, Hucurât 13 eşitlik, Bakara 256 inanç özgürlüğü. "Belirli bir ırka ya da döneme özgü" ifadesi evrensellik ilkesine aykırıdır.
 
 ## 8. Kur'an'ı Anlamaya Yönelik Kavramlar
 
@@ -290,7 +370,7 @@ Meal, ayetlerin anlamını kısa ve öz olarak başka bir dile aktarır. Hiçbir
 
 Kur'an'ı doğru anlamak isteyen biri için en uygun yol, güvenilir meal ve tefsirlerden yararlanarak ayetleri **bağlamı ve bütünlüğü içinde** okumaktır. Bir ayeti diğer ayetlerden ve iniş ortamından koparıp tek başına yorumlamak yanlış anlamalara yol açabilir.
 
-:::ornek Örnek 5 — Kavram eşleştirme
+:::ornek Örnek 9 — Kavram eşleştirme
 Kur'an'la ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Meal — Ayetlerin başka bir dile çevirisi
@@ -301,6 +381,8 @@ E) Hatim — Kur'an'ı baştan sona okuyup bitirmek
 ---
 Tecvit, Kur'an'ın harflerini doğru çıkarma, uzatma, durma gibi **doğru ve güzel okuma kurallarını** öğreten bilgidir. Ayetlerin anlamının açıklanması ise **tefsirdir.** D seçeneğinde bu iki kavram karıştırılmıştır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Meal "çeviri", tefsir "açıklama ve yorum", tecvit "doğru okuma kuralları", hatim "baştan sona okuyup bitirme", mukabele "birinin okuyup diğerlerinin takip etmesi"dir. Ayeti bağlamından koparmanın yanlış anlamaya yol açacağı vurgusu paragraf sorularında sık kullanılır.
 
 ## 9. Yâsîn Suresi 78-83. Ayetler: Ahiret ve Diriliş
 
@@ -326,7 +408,7 @@ Ayetlerde, kendi yaratılışını unutan bir inkârcının eline çürümüş b
 
 Bu ayetlerin ana konusu, **öldükten sonra dirilişin gerçekliği** ve bunun dayanağı olan **Allah'ın sınırsız yaratma gücüdür.**
 
-:::ornek Örnek 6 — Ayet yorumu
+:::ornek Örnek 10 — Ayet yorumu
 Yâsîn suresinin son ayetlerinde "Çürümüş kemikleri kim diriltecek?" diye soran kişiye "Onları ilk defa yaratan diriltecek." cevabının verilmesiyle **asıl** vurgulanmak istenen düşünce aşağıdakilerden hangisidir?
 
 A) İnsanın dünyada sonsuza kadar yaşayacağı
@@ -337,6 +419,8 @@ E) İnsanın kendi kendini yaratabileceği
 ---
 Ayet, ilk yaratılışı ikinci yaratılışın delili olarak gösterir: İnsanı yoktan var eden Allah, onu öldükten sonra yeniden diriltmeye de kadirdir. A ve C ahiret inancına aykırıdır; D ve E ise ayetle ilgisizdir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Yâsîn 78-83. ayetlerde dirilişe getirilen deliller sorulur: insanın ilk kez yaratılması, yeşil ağaçtan ateş çıkarılması, gökleri ve yeri yaratanın benzerini yaratmaya gücünün yetmesi ve "Ol!" demesiyle her şeyin oluvermesi. Bu ayetlerin ana konusu ahiret ve yeniden diriliştir.
 
 ## 10. Özet Tablo
 
@@ -361,6 +445,8 @@ Ayet, ilk yaratılışı ikinci yaratılışın delili olarak gösterir: İnsan�
 **"Oku!" ile başladı (Alak), Fâtiha ile açılır, Nâs ile kapanır.** **114 sure, 30 cüz, 23 yıl.** **Ebubekir toplar, Osman çoğaltır, Zeyd ikisinde de görevlidir.** **Meal çevirir, tefsir açıklar, tecvit okutur, hafız ezberler.** Mekki = hicretten önce, inanç ağırlıklı; Medeni = hicretten sonra, toplum ve hukuk ağırlıklı.
 :::
 
+**Sınav ipucu:** Özet tabloyu "ilkler ve sayılar", "dönemler ve kişiler", "kavramlar" olarak üç gruba ayırıp tekrar edin; bu konudaki soruların büyük bölümü bu üç gruptan birine aittir.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -378,6 +464,8 @@ Ayet, ilk yaratılışı ikinci yaratılışın delili olarak gösterir: İnsan�
 - Toplanma sürecini "kim — ne yaptı — neden" tablosuyla çalışın.
 - Mekki ve Medeni surelerin özelliklerini karşılaştırmalı tabloda öğrenin; sınavda bir surenin özelliklerinden dönemini bulmanız istenebilir.
 - Yâsîn 78-83'ün mealini okuyup her ayetteki delili kendi cümlelerinizle ifade edin.
+
+**Sınav ipucu:** "İlk inen–ilk sure", "cem–istinsah", "meal–tefsir", "Mekki–Medeni" gibi çiftlerden birini soran sorularda, cevabı bulduktan sonra çiftin diğer üyesinin şıklarda çeldirici olarak bulunup bulunmadığını kontrol edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı'nın ilgili ünitelerindeki (Kur'an-ı Kerim ve özellikleri, Yâsîn suresinin son ayetleri) kazanımlar ile ortaöğretim programının Kur'an'la ilgili konuları esas alınarak özgün olarak hazırlanmıştır. Ayet mealleri Diyanet İşleri Başkanlığı meali üslubunda kısaltılarak verilmiştir. Ayet sayısı, Mekki-Medeni sure sayıları, son inen ayet ve Hz. Osman döneminde çoğaltılan nüshaların sayısı gibi konularda kaynaklarda farklı görüşler bulunmaktadır.

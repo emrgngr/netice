@@ -32,6 +32,8 @@ Ticaret hukukunu genel özel hukuktan ayıran ilkeler, TTK'nın birçok hükmün
 - **Yüksek özen:** Tacirden ortalama bir kişiden daha fazla dikkat beklenir (basiretli iş insanı).
 - **Kredinin korunması:** Kambiyo senetlerinin sıkı şekli ve def'ilerin sınırlandırılması, senetlerin tedavül kabiliyetini artırır.
 
+**Sınav ipucu:** Ticaret hukukunun karakteristik ilkelerini (hız, güven, basiret, müteselsil sorumluluk) somut kurallarla eşleştirmeye çalışın; sorular çoğunlukla "bu kural hangi ilkenin yansımasıdır" biçimindedir.
+
 ## 2. Ticari İşletme ve Esnaf İşletmesi
 
 ### Ticari işletme (TTK m. 11)
@@ -50,6 +52,19 @@ Ticari işletme, bir **malvarlığı bütünüdür**; tüzel kişiliği yoktur. 
 ### Esnaf işletmesi (m. 15)
 
 Esnaf, ister gezici ister sabit olsun, ekonomik faaliyeti sermayesinden fazla **bedenî çalışmasına dayanan** ve geliri Cumhurbaşkanınca belirlenen sınırı aşmayan, sanat veya ticaretle uğraşan kişidir. Esnaf **tacir değildir**; ancak esnaf da ticaret siciline değil **esnaf ve sanatkâr siciline** kaydolur. Mahalle terzisi, ayakkabı tamircisi, küçük çaplı bakkal tipik esnaf örnekleridir. Aynı faaliyet, gelir düzeyi ve organizasyon büyüdüğünde ticari işletmeye dönüşebilir.
+
+:::ornek Örnek 1 — Yorum/çıkarım
+Aşağıdaki durumların hangisinde ticari işletmenin varlığını engelleyen eksik unsur **devamlılıktır**?
+A) Bir şirkette maaşlı müdür olarak mağaza yöneten kişi
+B) Mirasla kalan tek arsasını bir kereye mahsus satan kişi
+C) Geliri esnaf sınırını aşmayan ve bedenî çalışmasıyla ayakkabı tamir eden kişi
+D) Bir şirkette işçi olarak çalışan ve şirketin ürünlerini pazarlayan satış elemanı
+E) Faaliyeti sermayesinden çok bedenî emeğine dayanan mahalle terzisi
+---
+Çözüm: Doğru cevap **B**. Tek bir arsanın bir kereye mahsus satışı süreklilik kastı taşımadığından **devamlılık** unsuru eksiktir. A ve D'de kişi faaliyeti kendi adına ve hesabına değil, başkasına bağımlı olarak yürüttüğünden eksik olan **bağımsızlık** unsurudur. C ve E'de ise faaliyet bedenî çalışmaya dayanmakta ve gelir sınırı aşılmamaktadır; bunlar **esnaf işletmesidir**, eksik olan esnaf sınırını aşma unsurudur. Soru, unsurları tek tek ayırt edebilme becerisini ölçer.
+:::
+
+**Sınav ipucu:** Ticari işletme sorularında dört unsuru (gelir sağlamayı hedefleme, esnaf sınırını aşma, devamlılık, bağımsızlık) tek tek kontrol edin; ticari işletmenin tüzel kişiliği olmadığını unutmayın.
 
 ## 3. Ticari İş ve Ticari İşlerin Karinesi
 
@@ -73,6 +88,19 @@ TTK m. 3'e göre **bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgil
 | Müteselsil sorumluluk (m. 7) | Ticari bir işten dolayı birlikte borçlananlar, aksi kararlaştırılmadıkça müteselsil sorumludur; ticari borca kefil olan da asıl borçluyla birlikte müteselsil sorumludur |
 | Ücret isteme (m. 20) | Tacir, ticari işletmesiyle ilgili olarak başkası için yaptığı iş veya hizmetten dolayı uygun bir ücret isteyebilir |
 | Ticari satışta ayıp ihbarı (m. 23) | Açık ayıpta alıcı iki gün içinde, açıkça belli olmayan ayıpta teslimden itibaren sekiz gün içinde inceleme yaparak ihbarda bulunmalıdır |
+
+:::ornek Örnek 2 — İşlem
+İki tacir arasındaki satışta alıcı, teslim aldığı mallarda hem teslim anında açıkça görülebilen bir ayıp hem de ilk bakışta belli olmayan, ancak incelemeyle anlaşılabilecek bir ayıp bulunduğunu fark etmiştir. TTK m. 23'e göre alıcı, açık ayıbı kaç gün içinde ihbar etmeli; açıkça belli olmayan ayıp için ise teslimden itibaren kaç gün içinde inceleme yaparak ihbarda bulunmalıdır?
+A) 8 gün — 2 gün
+B) 3 gün — 8 gün
+C) 2 gün — 30 gün
+D) 2 gün — 8 gün
+E) 7 gün — 15 gün
+---
+Çözüm: Doğru cevap **D**. Ticari satışta açık ayıp **iki gün** içinde ihbar edilir; açıkça belli olmayan ayıpta alıcı malı teslimden itibaren **sekiz gün** içinde incelemek veya incelettirmek ve ayıp varsa ihbar etmekle yükümlüdür. A süreleri ters çevirir. B, C ve E kanunda öngörülmeyen sürelerdir. Bu kısa süreler, tacirin basiretli iş insanı gibi davranma yükümlülüğünün bir yansımasıdır; ihbar süresi kaçırılırsa alıcı malı kabul etmiş sayılabilir.
+:::
+
+**Sınav ipucu:** Bir işin ticari olup olmadığını sorgularken önce m. 3'teki işletmeyle ilgililik ölçütüne, sonra m. 19'daki karineye ve gerçek kişi tacirin karineyi çürütme imkânına bakın.
 
 ## 4. Tacir
 
@@ -105,7 +133,7 @@ TTK m. 12'de tacir üç fıkrada düzenlenir ve sınavlarda her fıkradan soru g
 
 **Basiretli iş insanı** ölçüsü, tacirin kendi işleri hakkında bilgisizlik veya tecrübesizlik iddiasıyla sorumluluktan kurtulamaması anlamına gelir. Bir tacir, imzaladığı sözleşmenin ağır koşullarını "anlamadım" diyerek aşırı yararlanma (gabin) iddiasına dayanamayabilir; çünkü kendisinden ticari hayatın gereklerini bilmesi beklenir.
 
-:::ornek Örnek 1 — Tacir sıfatı
+:::ornek Örnek 3 — Tacir sıfatı
 Aşağıdaki kişilerden hangisi TTK'ya göre **tacir değildir**?
 
 A) Memur olduğu hâlde kendi adına bir elektronik eşya mağazası işleten Ayşe
@@ -116,6 +144,8 @@ E) Amacına ulaşmak için ticari işletme olarak otel işleten bir vakıf
 ---
 Tacir olmak için işletmenin **kendi adına** işletilmesi gerekir. Mehmet işletmeyi şirket **adına** yönetmektedir; tacir olan şirkettir, genel müdür değildir. C doğru cevaptır. A, m. 12/2 gereği ticaret yasağına rağmen tacirdir. B, ticaret şirketi olarak m. 16 gereği tacirdir. D, işletmeyi **kısmen de olsa** kendi adına işlettiği için tacirdir. E, ticari işletme işleten vakıf olarak tacirdir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Tacir sıfatı "kendi adına işletme" ile kazanılır; şirket adına işletmeyi yöneten müdür veya yönetim kurulu üyesi bu sıfatla tacir olmaz.
 
 ## 5. Ticaret Sicili, Unvan, İşletme Adı ve Ticari Defterler
 
@@ -143,9 +173,22 @@ Ticaret unvanı, tacirin ticari işletmesine ilişkin işlemlerini yaptığı ve
 
 Unvanda **gerçeğe aykırı**, yanıltıcı veya kamu düzenine aykırı ibareler kullanılamaz. Yeni tescil ettirilecek bir unvanın, daha önce tescil edilmiş unvanlardan **açıkça ayırt edilebilir** olması gerekir; tescilli unvan, sahibine onu kullanmada inhisari bir hak sağlar. Unvanı haksız olarak kullanılan kişi, kullanımın **tespitini, durdurulmasını**, haksız unvanın **değiştirilmesini veya silinmesini** ve kusur varsa **tazminat** isteyebilir. **İşletme adı** (m. 48) ise işletmeyi tanıtan ve unvandan farklı olan addır (ör. "Mavi Köşk Lokantası"); unvanın yerine kullanılamaz, yalnızca onunla birlikte kullanılabilir.
 
+:::ornek Örnek 4 — Olumsuz kök
+Aşağıdaki ticaret unvanlarından hangisi TTK'nın unvan oluşturma kurallarına **aykırıdır**?
+A) Gerçek kişi tacir Ayşe Demir için "Ayşe Demir Kırtasiye"
+B) Ortaklarından biri Ali Can olan kollektif şirket için "Ali Can ve Ortağı Kollektif Şirketi"
+C) Turizm alanında faaliyet gösteren bir anonim şirket için "Mavi Deniz Turizm Anonim Şirketi"
+D) Komandite ortağı Selim Kara olan komandit şirket için "Selim Kara ve Ortakları Komandit Şirketi"
+E) Gerçek kişi tacir Mehmet Yıldız için "M. Yıldız Tekstil"
+---
+Çözüm: Doğru cevap **E**. Gerçek kişi tacirin unvanı ad ve soyadından **kısaltılmadan** oluşur (m. 39); "M. Yıldız" ad kısaltıldığı için kurala aykırıdır. İşletmenin niteliğini gösteren ek ("Tekstil", "Kırtasiye") yapılabilir; bu yüzden A doğrudur. B'de kollektif şirket unvanında ortaklardan birinin ad ve soyadı, D'de komandite ortağın ad ve soyadı ile şirket türü yer almaktadır. C'de anonim şirket unvanı serbestçe seçilmiş, işletme konusu ve şirket türü belirtilmiştir.
+:::
+
 ### Ticari defterler
 
 Her tacir, ticari defterleri tutmak ve bu defterlerde ticari işlemleriyle ticari işletmesinin iktisadi ve mali durumunu **Türkiye Muhasebe Standartları** ile vergi mevzuatına göre açıkça görülebilir bir şekilde ortaya koymak zorundadır (m. 64). Defterlerin, üçüncü kişilere makul bir süre içinde işlemler ve işletmenin durumu hakkında fikir verebilecek şekilde tutulması gerekir. Ticari defterler ve belgeler **on yıl** süreyle saklanır (m. 82). Ticari defterler, hukuk davalarında **delil** olarak kullanılabilir.
+
+**Sınav ipucu:** Unvan sorularında tacir türünü belirleyin: gerçek kişi ve şahıs şirketlerinde ad-soyad zorunlu, sermaye şirketlerinde serbest seçim; işletme adının unvanın yerine kullanılamayacağını da hatırlayın.
 
 ## 6. Haksız Rekabet, Cari Hesap ve Acentelik
 
@@ -164,6 +207,24 @@ Haksız rekabet için tarafların **rakip olması zorunlu değildir**; tedarikç
 
 Haksız rekabetten zarar gören veya zarar tehlikesiyle karşılaşan kişi şu davaları açabilir (m. 56): fiilin haksız olup olmadığının **tespiti**, haksız rekabetin **men'i**, haksız rekabetin sonucu olan maddi durumun **ortadan kaldırılması**, kusur varsa **maddi ve manevi tazminat.** Bazı haksız rekabet fiilleri kasten işlendiğinde **suç** da oluşturur.
 
+:::ornek Örnek 5 — Öncüllü
+TTK'daki haksız rekabet hükümlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?
+
+I. Haksız rekabetin varlığı için tarafların rakip olması zorunlu değildir.
+
+II. Haksız rekabetin men'i davasının açılabilmesi için davalının kusurlu olması şarttır.
+
+III. Kişinin rızası olmadan ticari amaçlı istenmeyen elektronik ileti göndermek haksız rekabet oluşturabilir.
+
+A) I ve III
+B) Yalnız I
+C) Yalnız II
+D) I ve II
+E) II ve III
+---
+Çözüm: Doğru cevap **A**. I doğrudur; tedarikçi ile müşteri arasındaki ilişkileri etkileyen davranışlar da haksız rekabet sayılır (m. 54/2). III, kanunda sayılan saldırgan satış yöntemleri arasındadır. II yanlıştır: Haksız rekabette **kusur aranmaz**; tespit, men ve eski hâle getirme davaları kusursuz da açılabilir. Kusur yalnızca **tazminat** talebi için önemlidir. II'yi içeren C, D ve E yanlış; B ise III'ü dışarıda bıraktığı için eksiktir.
+:::
+
 ### Cari hesap (m. 89)
 
 Cari hesap sözleşmesi, iki kişinin birbirine teslim edecekleri değerlerin ayrı ayrı alacak ve borç kalemleri yerine hesaba geçirilmesini ve hesap kapatıldığında çıkacak farkın (bakiyenin) ödenmesini kararlaştırdıkları sözleşmedir. Hesaba geçirilen kalemler, bağımsızlığını yitirir; taraflar artık tek tek alacak isteyemez, yalnızca bakiyeyi isteyebilir. Cari hesap sözleşmesinin **yazılı** yapılması gerekir.
@@ -171,6 +232,8 @@ Cari hesap sözleşmesi, iki kişinin birbirine teslim edecekleri değerlerin ay
 ### Acente (m. 102)
 
 Acente, bir sözleşmeye dayanarak **ticari vekil, satış memuru, işçi** gibi tabi bir sıfatı olmaksızın, belirli bir yer veya bölge içinde **sürekli** olarak bir ticari işletmeyi ilgilendiren sözleşmelerde **aracılık etmeyi** veya bunları o işletme adına yapmayı meslek edinen kişidir. Acente **bağımsız bir tacirdir**; işçi değildir. Sigorta acenteleri ve seyahat acenteleri yaygın örneklerdir. Acentelik sözleşmesi sona erdiğinde acente, kanundaki koşullar varsa **denkleştirme (portföy) tazminatı** isteyebilir.
+
+**Sınav ipucu:** Haksız rekabette kusur yalnız tazminat için aranır; tespit, men ve eski hâle getirme davaları kusursuz da açılabilir.
 
 ## 7. Ticaret Şirketleri: Genel Hükümler
 
@@ -195,6 +258,8 @@ Ticaret şirketleri **tüzel kişiliğe** sahiptir (m. 125). Sermaye şirketleri
 | Anonim | Bir veya daha fazla gerçek veya tüzel kişi; azami sınır yok | Pay sahibi yalnız şirkete karşı pay bedelinden sorumlu; yönetim kurulu |
 | Limited | Bir ila elli gerçek veya tüzel kişi | Ortak şirkete karşı esas sermaye payıyla sorumlu (kamu borçlarına ilişkin özel hüküm saklı); müdür(ler) |
 
+**Sınav ipucu:** Şirket türü sorularında şu üç soruyu sorun: Tüzel kişi ortak olabilir mi? Ortağın sorumluluğu nasıl? Yönetim organı nedir?
+
 ## 8. Şahıs Şirketleri
 
 ### Kollektif şirket (m. 211)
@@ -212,6 +277,8 @@ Komandit şirkette iki tür ortak vardır:
 
 - **Komandite ortak:** Şirket alacaklılarına karşı sorumluluğu **sınırsız** olan ortaktır; **gerçek kişi** olmalıdır. Şirketi yönetir ve temsil eder.
 - **Komanditer ortak:** Sorumluluğu **koyduğu sermaye ile sınırlı** olan ortaktır; gerçek veya tüzel kişi olabilir. Şirketi yönetemez ve temsil edemez. Komanditer ortak, şirketi temsil ederek işlem yapar veya adının unvanda yer almasına izin verirse, iyiniyetli üçüncü kişilere karşı komandite gibi sorumlu olabilir.
+
+**Sınav ipucu:** Kollektif şirket ortağının sorumluluğu sınırsız ve müteselsil ama ikincildir; komanditer ortağın yönetim ve temsil yetkisi yoktur.
 
 ## 9. Sermaye Şirketleri
 
@@ -244,7 +311,7 @@ TTK m. 573'e göre limited şirket, bir veya daha fazla gerçek veya tüzel kiş
 **"Anonim şirket pay sahibi, şirket borçlarından sınırlı sorumludur"** ifadesi teknik olarak hatalıdır. Pay sahibinin şirket **alacaklılarına** karşı hiçbir sorumluluğu yoktur; yükümlülüğü yalnızca **şirkete karşı** taahhüt ettiği pay bedelini ödemektir. Ayrıca kollektif şirket ortağının sorumluluğu sınırsız ve müteselsil olsa da **ikincildir**; alacaklı önce şirkete başvurmalıdır. "Ortağa doğrudan başvurulabilir" diyen seçeneklere dikkat edin. **Müdürler kurulu** limited şirkete, **yönetim kurulu** anonim şirkete aittir.
 :::
 
-:::ornek Örnek 2 — Şirketler
+:::ornek Örnek 6 — Şirketler
 Aşağıdakilerden hangisi **yanlıştır**?
 
 A) Bir anonim şirket, kollektif şirkete ortak olamaz.
@@ -259,6 +326,8 @@ Komandit şirkette sorumluluğu **sınırsız** olan ortak **komandite**, koydu�
 ### Şirketlerin birleşmesi, bölünmesi ve tür değiştirmesi
 
 TTK, şirketlerin yapısal değişikliklerini ayrıntılı biçimde düzenler. **Birleşme**, bir şirketin diğerine katılması (devralma) veya iki şirketin yeni bir şirket kurarak birleşmesi şeklinde olabilir. **Bölünme**, bir şirketin malvarlığının bir kısmının veya tamamının başka şirketlere devredilmesidir. **Tür değiştirme** ise şirketin tüzel kişiliği devam ederek başka bir şirket türüne dönüşmesidir (ör. limited şirketin anonim şirkete dönüşmesi). Bu işlemlerde **ortakların ve alacaklıların korunmasına** ilişkin özel hükümler bulunur.
+
+**Sınav ipucu:** Anonim şirkette yönetim kurulu, limited şirkette müdür; limited şirkette ortak sayısının elliyi aşamayacağı ve pay devrinin noter onaylı yazılı şekle tabi olduğu sık sorulur.
 
 ## 10. Kıymetli Evrak
 
@@ -292,7 +361,7 @@ Def'i, borçlunun hak sahibine karşı ileri sürebileceği savunma araçlarıd�
 
 TTK m. 687'ye göre kambiyo senedinden dolayı kendisine başvurulan kişi, düzenleyen veya önceki hamillerle olan **kişisel ilişkilerine dayanan def'ileri**, hamil senedi iktisap ederken **bilerek borçlunun zararına hareket etmiş olmadıkça** hamile karşı ileri süremez. Bu kurala **def'ilerin sınırlandırılması** denir ve kambiyo senetlerinin güvenle tedavül etmesini sağlar.
 
-:::ornek Örnek 3 — Def'ilerin sınırlandırılması
+:::ornek Örnek 7 — Def'ilerin sınırlandırılması
 Ahmet, Burak'tan aldığı bir makine için Burak'a bir bono düzenlemiştir. Burak bonoyu, borcuna karşılık olarak Can'a ciro edip teslim etmiştir. Can, bononun bir makine satışından kaynaklandığından ve makinenin durumundan habersizdir. Vade gelince Can bonoyu Ahmet'e ibraz etmiş; Ahmet ise makinenin ayıplı çıktığını ileri sürerek ödemeyi reddetmiştir.
 
 Bu durumla ilgili aşağıdakilerden hangisi doğrudur?
@@ -305,6 +374,8 @@ E) Can, alacağını ancak Burak'tan isteyebilir.
 ---
 Malın ayıplı çıkması, Ahmet ile Burak arasındaki **temel ilişkiye** dayanan **kişisel (nispi) bir def'idir.** TTK m. 687 gereği bu def'i, senedi bilerek borçlunun zararına iktisap etmemiş **iyiniyetli hamil** Can'a karşı ileri sürülemez. Ahmet ödemeyi yapmak zorundadır; Burak'a karşı ise satış sözleşmesinden doğan haklarını kullanabilir. A ve B, def'inin niteliğini yanlış belirler. D yanlıştır; bono **kanunen emre yazılıdır** ve ciro edilebilir. E yanlıştır; hamil, senedin asıl borçlusu olan düzenleyene (Ahmet'e) başvurabilir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Def'i sorularında def'inin kime karşı ileri sürülebildiğini (herkese karşı mı, yalnız belirli hamile karşı mı) belirleyin; kişisel def'iler kural olarak iyiniyetli hamile karşı ileri sürülemez.
 
 ## 11. Kambiyo Senetleri
 
@@ -398,11 +469,22 @@ Senet vadesinde ödenmezse hamil, cirantalara, düzenleyene ve diğer senet bor�
 | Bono — düzenleyene karşı | Poliçeyi kabul eden muhatap gibi **üç yıl** |
 | Çek (m. 814) | İbraz süresinin bitiminden itibaren **altı ay** |
 
+:::ornek Örnek 8 — Tablo yorumu
+Yukarıdaki zamanaşımı tablosuna göre, İstanbul'da düzenlenen ve İstanbul'da ödenecek bir çeki süresi içinde bankaya ibraz eden, fakat karşılıksız çıkması üzerine ciranta ve düzenleyene başvurmak isteyen hamilin bu başvuru hakkı ne zaman zamanaşımına uğrar?
+A) Düzenleme tarihinden itibaren üç yıl geçince
+B) Vadeden itibaren bir yıl geçince
+C) İbraz süresinin bitiminden itibaren altı ay geçince
+D) Protesto tarihinden itibaren altı ay geçince
+E) Düzenleme tarihinden itibaren on yıl geçince
+---
+Çözüm: Doğru cevap **C**. Çekte zamanaşımı **ibraz süresinin bitiminden itibaren altı aydır** (m. 814). Düzenlendiği yerde ödenecek çekte ibraz süresi on gündür; dolayısıyla zamanaşımı bu on günün bitiminden itibaren işlemeye başlar. A, bono düzenleyenine veya poliçeyi kabul edene karşı geçerli üç yıllık süreyi; B ise poliçe hamilinin cirantalara karşı süresini çağrıştırır, üstelik çekte vade yoktur. D, altı ay süresini doğru verir ama başlangıç anını yanlış gösterir. E, TBK'daki genel zamanaşımı süresidir.
+:::
+
 :::dikkat Sık yapılan hata
 **Çek ile poliçeyi** ayırırken iki noktaya dikkat edin: (1) Çekin muhatabı **ancak bankadır**; poliçede muhatap herhangi bir kişi olabilir. (2) Çekte **vade yoktur**, çek görüldüğünde ödenir ve **kabul edilemez.** "Bono üç taraflıdır" ve "çek kredi aracıdır" ifadeleri tipik çeldiricidir. Ayrıca **hisse senedi** kıymetli evraktır ama **kambiyo senedi değildir**; kambiyo senetleri yalnızca poliçe, bono ve çektir.
 :::
 
-:::ornek Örnek 4 — Kambiyo senetlerinin unsurları
+:::ornek Örnek 9 — Kambiyo senetlerinin unsurları
 Aşağıdaki senetlerden hangisi, belirtilen eksikliğe rağmen kanundaki tamamlayıcı kurallar sayesinde ilgili kambiyo senedi niteliğini **korur**?
 
 A) Düzenleyenin imzası bulunmayan bono
@@ -414,7 +496,7 @@ E) Ödenecek bedel belirtilmemiş poliçe
 TTK m. 777'ye göre vadesi gösterilmemiş bono **görüldüğünde ödenecek** bono sayılır; yani vade eksikliği kanunla tamamlanır. B doğrudur. İmza (A), senedin adı (C) ve belirli bedel (E) tamamlanamayan zorunlu unsurlardır; eksiklikleri senedi kambiyo senedi olmaktan çıkarır. Çekte muhatabın **banka** olması zorunludur (D). **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 5 — Çek ibraz süresi
+:::ornek Örnek 10 — Çek ibraz süresi
 İstanbul'da düzenlenen ve İstanbul'daki bir bankada ödenecek bir çekin hamili, çeki düzenleme tarihinden yirmi gün sonra bankaya ibraz etmiştir.
 
 Bu durumla ilgili aşağıdakilerden hangisi doğrudur?
@@ -427,6 +509,8 @@ E) Çek vadeli bir senet olduğundan vadesinde ibraz edilmelidir.
 ---
 TTK m. 796'ya göre düzenlendiği yerde ödenecek çekler **on gün** içinde ibraz edilmelidir. Bir aylık süre, düzenlendiği yerden **başka bir yerde** ödenecek çekler için; üç aylık süre ise **farklı kıtalar** için geçerlidir; B ve D yanlıştır. Kanun açık bir ibraz süresi öngördüğünden C yanlıştır. Çekte vade yoktur; E yanlıştır. Süresinde ibraz edilmeyen çekte hamil, cirantalara ve diğer başvuru borçlularına karşı başvuru haklarını kaybetme riskiyle karşılaşır. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Kambiyo senetlerinde zorunlu unsurları ve eksikliğin kanunla tamamlanıp tamamlanamayacağını, ayrıca çekte ibraz ve zamanaşımı sürelerini tablo hâlinde ezberleyin.
 
 ## 12. Özet Tablo
 
@@ -456,6 +540,8 @@ TTK m. 796'ya göre düzenlendiği yerde ödenecek çekler **on gün** içinde i
 **Poliçe = 3 taraf, emir; bono = 2 taraf, vaat; çek = banka, vadesiz, kabulsüz.** **"Kısmen de olsa kendi adına"** → tacir. **"Yasak olsa da"** → tacir. **"İlan etti ama işletmedi"** → tacir değil, tacir gibi sorumlu. **Kollektif = herkes gerçek kişi, herkes sınırsız ama önce şirket.** **Limited = en çok elli.**
 :::
 
+**Sınav ipucu:** Özet tabloyu, her şirket ve senet türü için "bir cümlelik tanım" yazarak tekrar edin.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -466,7 +552,7 @@ TTK m. 796'ya göre düzenlendiği yerde ödenecek çekler **on gün** içinde i
 4. **Kıymetli evrak devir yolları:** Hamile–teslim, emre–ciro, nama–temlik eşleştirmesi.
 5. **Kambiyo senetleri:** Taraf sayısı, zorunlu unsurlar, tamamlayıcı kurallar, ibraz süreleri, aval ve ciro işlevleri, def'ilerin sınırlandırılması.
 
-:::ornek Örnek 6 — Ticari iş karinesi
+:::ornek Örnek 11 — Ticari iş karinesi
 Bir anonim şirket, yönetim kurulu üyelerinin dinlenmesi için bir yazlık ev satın almıştır. Ayrıca bir gerçek kişi tacir olan kuyumcu Selim, satıcıya alımın ailesinin kişisel ihtiyacı için olduğunu açıkça bildirerek bir otomobil almıştır.
 
 Bu işlemlerin niteliği bakımından aşağıdakilerden hangisi doğrudur?
@@ -485,6 +571,8 @@ TTK m. 19/1'deki "işin ticari işletmesiyle ilgili olmadığını açıkça bil
 - TTK m. 3, 11, 12, 15, 16, 18, 19, 22, 39, 43, 54, 124, 211, 304, 329, 338, 573, 574, 645, 671, 687, 776, 777, 780 ve 796'yı kanun metninden okuyun.
 - Kambiyo senetleri için üç sütunlu (poliçe–bono–çek) bir karşılaştırma tablosunu ezbere çizebilecek düzeye gelin.
 - Şirketler konusunu yalnızca ezberle değil, "neden?" sorusuyla çalışın: Kollektif şirkette ortakların gerçek kişi olması, sınırsız sorumluluğun anlamlı olabilmesi içindir; limited şirkette pay devrinin zorlaştırılması, şirketin kişisel niteliğini korumak içindir.
+
+**Sınav ipucu:** Olumsuz köklü sorularda "sınırlı sorumlu", "ortağa doğrudan başvurulur", "çek kabul edilebilir" gibi tipik çeldirici ifadeleri ilk okumada işaretleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 6102 sayılı Türk Ticaret Kanunu'nun ticari işletme, ticaret şirketleri ve kıymetli evrak kitaplarına ilişkin güncel hükümleri, 6098 sayılı Türk Borçlar Kanunu (adi ortaklık), 1163 sayılı Kooperatifler Kanunu, 5941 sayılı Çek Kanunu ve 6183 sayılı Kanun m. 35 ile ticaret hukuku öğretisinde genel kabul gören bilgiler esas alınarak HMGS ve KPSS A grubu kapsamına göre özgün olarak hazırlanmıştır. Esnaf–tacir ayrımında kullanılan gelir sınırı ile anonim ve limited şirketlerin asgari sermaye tutarları Cumhurbaşkanı kararlarıyla belirlendiğinden ve değişebildiğinden burada rakam verilmemiştir; güncel tutarlar için yürürlükteki kararlara bakınız.

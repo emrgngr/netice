@@ -37,6 +37,8 @@ Bu kuralın iki yardımcı kuralı daha vardır:
 | zitten (oturmak) | ik zit | Sonda çift ünsüz yazılmaz |
 | reizen (seyahat etmek) | ik reis | Sonda z, s olur |
 
+**Sınav ipucu:** Açık ve kapalı hece kuralı çoğul, sıfat çekimi ve fiil çekimindeki yazım değişikliklerini (*man → mannen, jaar → jaren*) açıklar; şıklardaki yazım çeldiricilerini bu kuralla eleyin.
+
 ## 2. İsim: de / het, Çoğul ve Küçültme
 
 ### İki belirli artikel
@@ -96,6 +98,22 @@ Almanca bilen öğrenciler *de* sözcüğünü Almancadaki *die* gibi "dişil" s
 
 *Dit is mijn broer.* (Bu benim kardeşim.) ve *Dat zijn mijn ouders.* (Şunlar benim annem babam.) cümlelerinde *dit / dat* tanıtıcı işlevdedir ve ardından gelen ismin cinsiyetine ya da sayısına bakılmaksızın kullanılır; fiil ise isimle uyum sağlar (*zijn*).
 
+:::ornek Örnek 1 — Boşluk doldurma (de / het ve küçültme)
+---- boekje ligt al een week op de tafel in de woonkamer.
+
+(Kitapçık bir haftadır oturma odasındaki masanın üstünde duruyor.)
+
+A) De
+B) Die
+C) Deze
+D) Onze
+E) Het
+---
+*boek* zaten bir het-sözcüğüdür; üstelik *-je* ile kurulan küçültme isimleri kök isim ne olursa olsun **her zaman het** alır: *het boekje*. A (*de*) ortak cins ve çoğul artikelidir. B (*die*) ve C (*deze*) yalnızca de-sözcükleri ve çoğullarla kullanılan işaret sözcükleridir; het-sözcüğü için *dat / dit* gerekirdi. D (*onze*) tekil het-sözcüğü önünde kullanılmaz; doğrusu *ons boekje* olurdu. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Her ismi artikeliyle ezberleyin; küçültme isimleri ve mastardan türeyen isimler her zaman *het*, çoğullar her zaman *de* alır. İşaret sözcüğü sorularında *deze/die* ile *dit/dat* ayrımı bu bilgiye dayanır.
+
 ## 3. Sıfat: Çekim ve Karşılaştırma
 
 ### -e eki kuralı
@@ -137,6 +155,8 @@ Düzensizler: **goed – beter – best** (iyi), **veel – meer – meest** (ç
 
 Sıfat isim önündeyse karşılaştırma biçimi de -e kuralına uyar: *de hoogste toren* (en yüksek kule), *een groter huis* (daha büyük bir ev — het-sözcüğü + een, ek yok). Yüklemdeki en üstünlükte **het** + -st kullanılır: *Deze toren is het hoogst.* (Bu kule en yüksektir.)
 
+**Sınav ipucu:** Sıfat sorularında üç şeye bakın: belirli mi belirsiz mi, de mi het mi, tekil mi çoğul mu; -e almayan tek durum belirsiz (een/geen/geen artikel) tekil het-sözcüğüdür.
+
 ## 4. Zamirler
 
 ### Şahıs, nesne ve iyelik zamirleri
@@ -162,6 +182,21 @@ Hollandacada çoğu zamirin **vurgulu** ve **vurgusuz** iki biçimi vardır (*ji
 - **hen / hun:** Yazı dilinde doğrudan nesne ve edattan sonra *hen* (*Ik zie hen. / met hen*), dolaylı nesnede *hun* (*Ik geef hun een boek.*) önerilir; konuşmada bunların yerine çoğunlukla *ze* kullanılır. *Hun hebben* biçimindeki özne kullanımı standart dışıdır.
 - Nesneler için şeylere atıfta: de-sözcükleri için çoğunlukla *hem*, het-sözcükleri için *het*: *Waar is de sleutel? Ik zie hem niet.* (Anahtar nerede? Onu göremiyorum.)
 
+:::ornek Örnek 2 — Diyalog tamamlama (iyelik zamiri)
+— Is dit jouw fiets?
+— Nee, dat is niet ---- fiets. Het is de fiets van mijn broer.
+
+(— Bu senin bisikletin mi? — Hayır, o … bisikletim değil. Kardeşimin bisikleti.)
+
+A) jouw
+B) zijn
+C) haar
+D) hun
+E) mijn
+---
+Soru *jouw fiets* "senin bisikletin" diye sorulmuştur; cevap veren kişi kendi bisikletinden söz ettiği için birinci tekil iyelik zamiri gelmelidir: *Dat is niet mijn fiets.* (O benim bisikletim değil.) A soruyu tekrarlar ve konuşanın kendisine "senin" demesi anlamsızdır. B "onun (erkek)", C "onun (kadın)", D "onların" anlamındadır; cümlenin devamında bisikletin kardeşe ait olduğu ayrıca söylendiği için bunlar da çelişki yaratır. **Doğru cevap: E.**
+:::
+
 ### Dönüşlülük zamirleri ve dönüşlü fiiller
 
 | Kişi | Dönüşlü zamir | Örnek: zich wassen (yıkanmak) |
@@ -175,6 +210,8 @@ Hollandacada çoğu zamirin **vurgulu** ve **vurgusuz** iki biçimi vardır (*ji
 | zij | zich | zij wassen zich |
 
 Sık dönüşlü fiiller: *zich voelen* (kendini hissetmek: *Ik voel me niet goed.* — Kendimi iyi hissetmiyorum), *zich vergissen* (yanılmak), *zich herinneren* (hatırlamak), *zich haasten* (acele etmek), *zich interesseren voor* (ilgilenmek), *zich schamen* (utanmak), *zich aanmelden* (kaydolmak).
+
+**Sınav ipucu:** Diyalog ve iyelik sorularında konuşanın kim olduğunu belirleyin; *ons* yalnız tekil het-sözcüğü önünde, öbür her durumda *onze* gelir.
 
 ## 5. Şimdiki Zaman (Presens)
 
@@ -213,6 +250,8 @@ Fiilin **kökü**, mastardan *-en* düşürülerek bulunur ve Bölüm 1'deki yaz
 Modal fiiller ardından **te almadan mastar** getirir ve bu mastar **cümle sonuna** gider: *Ik moet om zeven uur opstaan.* (Saat yedide kalkmak zorundayım.) / *Mag ik hier roken?* (Burada sigara içebilir miyim?) / *Hij kan goed zwemmen.* (İyi yüzebilir.)
 
 *hoeven* ("gerek olmak") yalnızca olumsuz ya da kısıtlayıcı bağlamda ve **te** ile kullanılır: *Je hoeft niet te komen.* (Gelmene gerek yok.) *moeten*'in olumsuzu "gerek yok" anlamı için *niet hoeven te* ile verilir; *Je moet niet komen* ise "Gelmemelisin" anlamına kayar.
+
+**Sınav ipucu:** Modal fiillerden sonra çıplak mastar gelir ve cümlenin sonuna gider; *jij/je* özne fiilden sonra gelince 2. tekil -t eki düşer (*Werk jij?*).
 
 ## 6. Geçmiş Zaman (Imperfectum)
 
@@ -271,6 +310,8 @@ Güçlü fiiller geçmişte kök ünlüsünü değiştirir; ek almaz. Bunlar **l
 | vragen (sormak) | vroeg / vroegen | gevraagd | hebben |
 | kunnen / mogen / moeten | kon / mocht / moest | gekund / gemogen / gemoeten | hebben |
 
+**Sınav ipucu:** Zayıf fiilde geçmiş ekini 't kofschip kuralıyla seçin (-te / -de); güçlü fiillerin geçmiş ve ortaç biçimlerini liste hâlinde ezberleyin.
+
 ## 7. Perfectum ve Plusquamperfectum
 
 ### Kuruluş
@@ -308,6 +349,8 @@ Modal fiil ya da *laten, gaan, blijven, zien, horen* bir mastarla birlikte perfe
 *gaan, komen, blijven, worden* gibi sık fiiller *zijn* alır: *Ik heb gegaan* değil **Ik ben gegaan**. Ayrıca *zijn* fiilinin kendisi de *zijn* alır: *Ik ben in China geweest* (Çin'de bulundum). Boşlukta yardımcı fiil soruluyorsa önce ortacı bulun, sonra o fiilin hareket/durum değişikliği bildirip bildirmediğine bakın. Ortacın yanında yön bildiren *naar …* öbeği varsa *zijn* olasılığı çok yüksektir.
 :::
 
+**Sınav ipucu:** Yer değiştirme veya durum değişikliği bildiren fiiller (*gaan, komen, worden, sterven*) perfectumda *zijn*, öbürleri *hebben* alır; ortaçtaki *ge-* önekinin vurgusuz öneklerde düştüğünü unutmayın.
+
 ## 8. Gelecek Zaman, Koşul ve Emir
 
 ### Geleceği anlatmanın üç yolu
@@ -327,9 +370,23 @@ Modal fiil ya da *laten, gaan, blijven, zien, horen* bir mastarla birlikte perfe
 
 **Gerçek koşul** ise *als* + şimdiki zaman ile kurulur: *Als het morgen regent, blijven we thuis.* (Yarın yağmur yağarsa evde kalırız.)
 
+:::ornek Örnek 3 — Türkçeden Hollandacaya çeviri (gerçek dışı koşul)
+"Vaktim olsaydı sana yardım ederdim." cümlesinin Hollandaca karşılığı aşağıdakilerden hangisidir?
+
+A) Als ik tijd heb, help ik je.
+B) Als ik tijd had, help ik je.
+C) Ik had tijd, dus ik hielp je.
+D) Als ik tijd had, zou ik je helpen.
+E) Omdat ik tijd heb, zal ik je helpen.
+---
+Gerçekleşmemiş (gerçek dışı) koşul, *als* + geçmiş zaman ve ana cümlede *zou(den)* + mastar ile kurulur: *Als ik tijd had, zou ik je helpen.* A gerçek koşuldur ("Vaktim olursa sana yardım ederim"). B'de koşul cümlesi geçmiş, ana cümle şimdiki zamandır; zaman uyumu bozuktur. C iki olayı gerçekleşmiş gösterir ("Vaktim vardı, bu yüzden sana yardım ettim"). E koşulu sebebe çevirir ("Vaktim olduğu için sana yardım edeceğim"). Yan cümleden sonra ana cümlede devrik yapıya (*zou ik*) da dikkat edin. **Doğru cevap: D.**
+:::
+
 ### Emir kipi
 
 Emir, fiilin **kökü** ile yapılır: *Kom binnen!* (Gir!), *Doe de deur dicht.* (Kapıyı kapat.), *Luister!* (Dinle!). *zijn* fiilinin emri düzensizdir: **Wees** *voorzichtig!* (Dikkatli ol!). Kibar emirde *u* eklenir ve -t kullanılır: *Komt u binnen.* (Buyurun, girin.) Ayrılabilen fiilde ön ek sona gider: *Bel me morgen op!*
+
+**Sınav ipucu:** "-erdi / -ardı" ve kibar rica için *zou(den)* arayın; gerçek koşul *als* + şimdiki zaman, gerçek dışı koşul *als* + geçmiş + *zou* ile kurulur.
 
 ## 9. Kelime Sırası
 
@@ -401,6 +458,8 @@ Vurgusuz ön ekli fiiller (*be-, ver-, ont-, her-* ile başlayanlar ve *vertrekk
 - **zonder … te** = "-meden": *Hij vertrok zonder iets te zeggen.*
 - **in plaats van … te** = "-mek yerine"; **door … te** = "-erek": *Door veel te oefenen, werd hij beter.*
 
+**Sınav ipucu:** Ana cümlede çekimli fiil ikinci sırada, yan cümlede (*omdat, dat, als, wanneer*) en sonda yer alır; *want* ve *maar* yan cümle değil sıralı cümle başlatır.
+
 ## 10. Olumsuzluk: niet ve geen
 
 **geen**, *een* ile ya da **artikelsiz** kullanılan bir ismi olumsuzlar; *een*'in yerine geçer: *Ik heb een auto. → Ik heb **geen** auto.* / *Hij drinkt koffie. → Hij drinkt **geen** koffie.*
@@ -413,6 +472,8 @@ Vurgusuz ön ekli fiiller (*be-, ver-, ont-, her-* ile başlayanlar ve *vertrekk
 - Ama **sıfat, edat öbeği, ayrılabilen ön ek, ortaç ve mastardan önce**: *Hij is **niet** ziek.* / *Ik ga **niet** naar school.* / *Ik bel je **niet** op.* / *Ik heb het boek **niet** gelezen.* / *Ik kan **niet** komen.*
 
 Öbür olumsuz sözcükler: **nooit** (asla, hiç), **niemand** (kimse), **niets / niks** (hiçbir şey), **nergens** (hiçbir yerde), **nog niet** (henüz değil), **nog nooit** (şimdiye kadar hiç), **niet meer / geen … meer** (artık … değil): *Ik rook niet meer.* (Artık sigara içmiyorum.) / *Ik heb geen geld meer.* (Artık hiç param kalmadı.)
+
+**Sınav ipucu:** Belirsiz isim veya artikelsiz isim olumsuzlanıyorsa *geen*, geri kalan her şeyde *niet* kullanın.
 
 ## 11. İlgi Zamirleri ve er
 
@@ -438,6 +499,8 @@ Not: *het meisje* het-sözcüğü olduğundan "orada oturan kız" *het meisje **
 4. **Edat + er** (şeylere atıfta *het* edattan sonra kullanılmaz): *Ik denk **erover** na.* (Bunu düşünüyorum.) / *Ik ben **ermee** klaar.* (Onunla işim bitti.) Soruda *waar-* olur: *Waarover praten jullie?* (Ne hakkında konuşuyorsunuz?)
 5. Ayrıca **öznesiz edilgen**de: *Er wordt hier veel gedanst.* (Burada çok dans edilir.)
 
+**Sınav ipucu:** İlgi zamirinde öncülün artikeline bakın: de-sözcüğü ve çoğul *die*, tekil het-sözcüğü *dat*; edattan sonra kişi için *wie*, şey için *waar-* + edat gelir.
+
 ## 12. Edilgen Çatı
 
 Edilgen, **worden + geçmiş ortacı** ile kurulur; eylemi yapan *door* (tarafından) ile verilir.
@@ -451,6 +514,8 @@ Edilgen, **worden + geçmiş ortacı** ile kurulur; eylemi yapan *door* (tarafı
 | Modal | moet gebouwd worden | Er moet een brug gebouwd worden. | Bir köprü inşa edilmeli. |
 
 Perfectum edilgende *geworden* **kullanılmaz**: *Het huis is gebouwd* doğrudur, *is gebouwd geworden* standart değildir. Gelecek anlamı çoğu kez şimdiki zaman + zaman zarfıyla verilir: *Het museum wordt volgend jaar gerenoveerd.* (Müze gelecek yıl yenilenecek.) Eylemi yapan: *De brief werd **door** de directeur geschreven.* (Mektup müdür tarafından yazıldı.)
+
+**Sınav ipucu:** Edilgen çatıda şimdiki ve geçmiş zaman *worden*, perfectum *zijn* ile kurulur (*is gebouwd*); "tarafından" anlamı *door* ile verilir.
 
 ## 13. Zaman ve Yer Edatları
 
@@ -476,9 +541,11 @@ Saat söyleyişine dikkat: **half negen** = 8.30 (dokuzun yarısı), *kwart over
 Üç ayrı konu tek bir bilgiye dayanır: **ismin het-sözcüğü olup olmadığı**. (1) *een / geen* + tekil het-sözcüğü önünde sıfat eksizdir: *een nieuw huis* ama *een nieuwe auto*. (2) "Bizim" tekil het-sözcüğü önünde *ons*, diğerlerinde *onze*'dir. (3) İlgi zamiri tekil het-sözcüğünde *dat*, diğerlerinde *die*'dır. Çoğul isim her zaman de-sözcüğü gibi davranır: *onze huizen, de huizen die …, grote huizen*. Boşluk sorusunda önce ismin artikelini ve sayısını belirlemek bu üç soru tipini birden çözer.
 :::
 
+**Sınav ipucu:** Zaman edatlarını kalıp olarak öğrenin: *om* saat, *op* gün, *in* ay/yıl/mevsim; yer edatlarında Türkçedeki hâl ekine değil, Hollandaca kalıba güvenin.
+
 ## 14. Çözümlü Örnekler
 
-:::ornek Örnek 1 — Sıfat çekimi
+:::ornek Örnek 4 — Sıfat çekimi
 Mijn ouders hebben vorig jaar een ---- huis aan zee gekocht.
 
 A) groot
@@ -490,7 +557,7 @@ E) grotere
 *het huis* bir het-sözcüğüdür, tekildir ve önünde *een* vardır; bu, sıfatın ek almadığı tek durumdur: **een groot huis** (deniz kenarında büyük bir ev). B (*grote*) *het grote huis* ya da *een grote auto* gibi yapılarda doğru olurdu. C (*groten*) Hollandacada sıfat çekimi olarak bulunmaz; Almancadan gelen bir çeldiricidir. D (*grootte*) "büyüklük, boyut" anlamına gelen bir isimdir. E (*grotere*) "daha büyük" anlamı verir ve -e almış olduğu için de-sözcüğü ya da belirli artikelle uyumlu olurdu (*een groter huis* olmalıydı). **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 2 — Yardımcı fiil seçimi
+:::ornek Örnek 5 — Yardımcı fiil seçimi
 Na het concert ---- we met de laatste trein naar huis gegaan.
 
 A) hebben
@@ -502,7 +569,7 @@ E) hadden
 Ortaç *gegaan*'dır ve *naar huis* öbeği hedefe yönelik bir yer değişikliğini gösterir; *gaan* perfectum'da **zijn** alır. Özne *we* olduğu için *zijn* (we zijn gegaan): "Konserden sonra son trenle eve gittik." A (*hebben*) ve E (*hadden*) yer değiştirme fiiliyle kullanılmaz. B (*worden*) edilgen yardımcısıdır, *gaan* edilgen yapılmaz. D (*waren*) dil bilgisi bakımından mümkündür ama plusquamperfectum (gitmiştik) kurar; cümlede daha önceki bir geçmiş olaya göndermede bulunan hiçbir öğe yoktur ve basit bir anlatımda perfectum beklenir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 3 — Kelime sırası (want / omdat)
+:::ornek Örnek 6 — Kelime sırası (want / omdat)
 Hangi cümle dil bilgisi bakımından doğrudur?
 
 A) Ik ga vandaag niet werken, omdat ik ben erg moe.
@@ -514,7 +581,7 @@ E) Ik ga vandaag niet werken, want ben ik erg moe.
 *omdat* bir yan cümle bağlacıdır; ardından gelen yan cümlede çekimli fiil (*ben*) **sona** gider: *omdat ik erg moe ben* (çok yorgun olduğum için). *want* ise sıralama bağlacıdır; ardından ana cümle sırası gelir: *want ik ben erg moe*. A, *omdat*'tan sonra ana cümle sırası kullanmıştır; B, *want*'tan sonra yan cümle sırası kullanmıştır (ikisinin sırası yer değiştirmiştir). D ve E'de fiil ikinci yere ve öznenin önüne konmuştur; bu devrik sıra bağlaçlardan sonra kullanılmaz. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 4 — İlgi zamiri
+:::ornek Örnek 7 — İlgi zamiri
 Het meisje ---- naast mij in de klas zit, komt uit Marokko.
 
 A) die
@@ -526,7 +593,7 @@ E) waar
 İlgi zamirinin öncülü *het meisje*'dir. *-je* ile biten küçültme isimleri her zaman het-sözcüğüdür; gerçek cinsiyet dikkate alınmaz. Tekil het-sözcüğünün ilgi zamiri **dat**'tır: "Sınıfta yanımda oturan kız Fas'tan geliyor." A (*die*) de-sözcükleri ve çoğullar içindir; "kız" kelimesinin anlamına bakan öğrencinin düştüğü tuzaktır. B (*wie*) ilgi zamiri olarak yalnızca edattan sonra kişiler için kullanılır (*met wie*). C (*wat*) *alles, iets* gibi belirsiz öncüllerden sonra gelir. E (*waar*) yer bildirir ya da edatla birleşir (*waarin*). **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 5 — Olumsuzluk
+:::ornek Örnek 8 — Olumsuzluk
 Sorry, ik kan je vanavond ---- helpen, want ik heb ---- tijd.
 
 A) niet – geen
@@ -538,7 +605,7 @@ E) nooit – niet
 Birinci boşlukta olumsuzlanan şey fiildir (*helpen*); fiil, mastar ve sıfatlar **niet** ile olumsuzlanır. İkinci boşlukta olumsuzlanan şey artikelsiz bir isimdir (*tijd*); artikelsiz ya da *een*'li isimler **geen** ile olumsuzlanır: *ik heb geen tijd* (vaktim yok). Bu yüzden sıra *niet – geen*'dir. B ikisinin yerini değiştirmiştir; C'deki *niet tijd* ve D'deki *geen helpen* biçimleri dil bilgisine aykırıdır. E'deki *nooit* (asla) anlamı bozar ve ikinci boşlukta yine *niet tijd* hatası vardır. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 6 — Ayrılabilen fiil ve yan cümle
+:::ornek Örnek 9 — Ayrılabilen fiil ve yan cümle
 Mijn moeder vraagt altijd hoe laat ik 's ochtends ----.
 
 A) sta op
@@ -550,7 +617,7 @@ E) opgestaan
 *hoe laat* burada dolaylı soru kuran bir yan cümle başlatır; yan cümlede çekimli fiil **sona** gider ve ayrılabilen fiilin ön eki kökle **birleşik** yazılır. Özne *ik* olduğu için kök kullanılır: *opsta* ("Annem sabahları saat kaçta kalktığımı hep sorar."). A ana cümle sırasıdır (*Ik sta om zeven uur op*), yan cümlede kullanılamaz. B ayrı yazılmıştır; yan cümlede ön ek ve kök bitişik yazılır. C üçüncü tekil (*hij opstaat*) biçimidir, öznemiz *ik*'tir. E ortaçtır ve yardımcı fiil olmadan tek başına kullanılamaz. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 7 — Geçmiş zaman ve 't kofschip
+:::ornek Örnek 10 — Geçmiş zaman ve 't kofschip
 Toen we in Amsterdam woonden, ---- we elke dag naar ons werk.
 
 A) fietsde
@@ -562,7 +629,7 @@ E) gefietst
 *toen* (geçmişte -dığında) cümlesi geçmiş bir dönemi anlattığından ana cümlede **imperfectum** gerekir. *fietsen* fiilinin kökü *fiets*'tir ve **s** ile biter; *s* *'t kofschip* ünsüzlerinden biri olduğu için ek **-te(n)** olur. Özne çoğul *we* olduğundan: **fietsten** ("Amsterdam'da oturduğumuzda her gün işe bisikletle giderdik."). A ve C'de yanlış ek (-de) seçilmiştir; A ayrıca tekildir. D şimdiki zamandır ve *toen … woonden* ile zaman uyumunu bozar. E ortaçtır, yardımcı fiil olmadan kullanılamaz. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — er kullanımı
+:::ornek Örnek 11 — er kullanımı
 — Heb je broers of zussen? — Ja, ik heb ---- drie.
 
 A) het
@@ -574,7 +641,7 @@ E) hun
 Sayı ya da miktar bildiren bir sözcük (*drie*) ismi olmadan kullanıldığında Hollandaca **nicelik bildiren er**'i zorunlu kılar: *Ik heb er drie.* ("Üç tane var.") Türkçeye çevrilmez ama Hollandacada atlanamaz. A (*het*) tekil nötr bir nesneyi karşılar; B (*ze*) "onları" demektir ve *ik heb ze drie* yapısı Hollandacada kurulmaz; D (*daar*) vurgulu "orada" demektir, yer anlamı bu cümleye uymaz. E (*hun*) iyelik ya da dolaylı nesnedir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 9 — Edilgen
+:::ornek Örnek 12 — Edilgen
 De nieuwe brug ---- vorig jaar door een Nederlands bedrijf ----.
 
 A) wordt – bouwen
@@ -585,6 +652,8 @@ E) werd – bouwde
 ---
 *door een Nederlands bedrijf* (bir Hollanda şirketi tarafından) eylemi yapanı verir; cümle **edilgendir**. *vorig jaar* (geçen yıl) geçmiş zamanı gösterdiğinden edilgen yardımcısı **werd**, ardından ortaç **gebouwd** gelir: "Yeni köprü geçen yıl bir Hollanda şirketi tarafından inşa edildi." A şimdiki zamandır ve mastar kullanmıştır. C *hebben* ile etken perfectum kurar; edilgen olamaz. D ve E'de ortaç yerine mastar ya da çekimli geçmiş biçimi kullanılmıştır. Ayrıca *een Nederlands bedrijf* öbeğinde sıfatın eksiz olduğuna dikkat edin: *het bedrijf* het-sözcüğüdür ve önünde *een* vardır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Çözümlü örneklerde her çeldiricinin hangi kurala takıldığını not edin; aynı kurallar sınavda farklı cümlelerle yeniden sorulur.
 
 ## 15. Özet Tablo
 
@@ -612,6 +681,8 @@ E) werd – bouwde
 "Önce artikel, sonra fiilin yeri." Bir boşlukla karşılaşınca iki soruyu sırayla sorun: (1) **İsim het-sözcüğü mü, tekil mi?** Bu cevap; sıfat ekini, *ons/onze*'yi, *die/dat*'ı ve *deze/dit*'i birlikte çözer. (2) **Cümle ana cümle mi, yan cümle mi?** Ana cümlede çekimli fiil ikinci yerde, yan cümlede (*dat, omdat, als, toen, terwijl, hoewel, zodra*) en sondadır. Kısa ezberler: *'t kofschip* (-te), "gaan, komen, blijven, worden, zijn → zijn", "jij devrikse -t gider", "een + het = eksiz sıfat", "half negen = sekiz buçuk".
 :::
 
+**Sınav ipucu:** Tabloyu her tekrarda bir örnek cümleyle canlandırın; özellikle de/het, ons/onze, die/dat ve hebben/zijn ikilileri sınavın en çok sorulan noktalarıdır.
+
 ## 16. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS Hollandaca sınavının soru sayısı, bölümleri ve soru türleri için mutlaka **güncel ÖSYM kılavuzu** ve ÖSYM'nin yayımladığı örnek/çıkmış sorular esas alınmalıdır; dil sınavlarının biçimi yıllar içinde değişebilir. Hangi biçimde sorulursa sorulsun, bu konudaki bilgi iki yolla ölçülür: doğrudan **dil bilgisi boşluğu** (artikel, sıfat eki, fiil biçimi, bağlaç, edat) ve dolaylı olarak **çeviri / anlam** soruları. Çeviri sorularında doğru şıkkı bulmak çoğu zaman bir dil bilgisi ayrıntısını (zaman, olumsuzluk, edilgen, ilgi cümlesinin kime ait olduğu) doğru okumaya bağlıdır.
@@ -638,6 +709,8 @@ YDS Hollandaca sınavının soru sayısı, bölümleri ve soru türleri için mu
 - Okuduğunuz kısa haber metinlerinde bütün yan cümle bağlaçlarının altını çizip fiilin sona gidişini gözlemleyin.
 - Yeni öğrendiğiniz her ismi artikeliyle ve çoğuluyla yazın: *het huis – de huizen*.
 - Bu uygulamadaki hap bilgi kartları ve konu sorularıyla *de/het*, *niet/geen* ve yardımcı fiil seçimini düzenli tekrar edin.
+
+**Sınav ipucu:** Kelime sırası sorularında önce bağlacın türünü (sıralı mı, yan cümle mi) belirleyin, ardından çekimli fiilin yerini kontrol edin; bu iki adım çoğu şıkkı eler.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, standart Hollandacanın genel kabul gören dil bilgisi kuralları (Algemene Nederlandse Spraakkunst çizgisindeki betimlemeler ve Nederlandse Taalunie'nin yazım kuralları; Avrupa Ortak Dil Çerçevesi A1–B2 düzeyindeki dil bilgisi içeriği) esas alınarak özgün olarak hazırlanmıştır. Örnek cümleler ve sorular bu anlatım için yazılmıştır. Bazı konularda (ör. *hen / hun / ze*, yan cümlede fiil kümesinin sırası, *dus*'tan sonraki kelime sırası) konuşma dili ile yazı dili ya da Hollanda ile Belçika (Flaman) kullanımı arasında farklılıklar bulunur; sınavda standart yazı dili esas alınır. YDS Hollandaca'nın biçimi için güncel ÖSYM kılavuzuna başvurunuz.

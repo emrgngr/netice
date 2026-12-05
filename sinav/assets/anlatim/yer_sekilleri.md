@@ -23,6 +23,30 @@ Yer şekilleri, yer kabuğunu biçimlendiren iki karşıt kuvvetin ürünüdür.
 
 Türkiye'nin yer şekillerinin büyük bölümü **III. ve IV. zamanlarda** biçimlendiği için Türkiye **genç oluşumlu** bir ülkedir. Genç oluşumun sonuçları sınavlarda sık sorulur: **engebeli yapı**, **yüksek ortalama yükselti**, **aktif fay hatları ve sık deprem**, **volkan konileri**, **sıcak su kaynakları**, akarsuların **derin vadiler** açması ve **hidroelektrik potansiyelinin** yüksekliği. Taşkömürü ise I. Zaman'da oluştuğundan genç oluşumla ilgili değildir; bu ayrıntı çeldirici olarak sık kullanılır.
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Aşağıda jeolojik zamanlar (I–IV) ile Türkiye'de bu zamanlarda gerçekleşen olaylar (a–d) verilmiştir.
+
+I. I. Zaman (Paleozoik)
+
+II. II. Zaman (Mezozoik)
+
+III. III. Zaman (Tersiyer)
+
+IV. IV. Zaman (Kuaterner)
+
+a) Boğazların ve Marmara Denizi'nin bugünkü görünümünü kazanması — b) Zonguldak taşkömürü yataklarının oluşması — c) Toroslar ile Kuzey Anadolu Dağları'nın kıvrılması — d) Tetis Denizi tabanında kalın kalker tabakalarının birikmesi
+
+Buna göre doğru eşleştirme hangisidir?
+
+A) I-b, II-d, III-c, IV-a
+B) I-d, II-b, III-c, IV-a
+C) I-b, II-c, III-d, IV-a
+D) I-a, II-d, III-c, IV-b
+E) I-b, II-d, III-a, IV-c
+---
+Taşkömürü yatakları **I. Zaman**'da, kalker tabakaları Türkiye'nin büyük bölümünü kaplayan Tetis Denizi altında **II. Zaman**'da oluşmuştur. Bu tabakalar **III. Zaman**'daki Alp orojenezi ile kıvrılarak Toroslar ve Kuzey Anadolu Dağları'nı meydana getirmiştir. Boğazlar ve Marmara ise **IV. Zaman**'da bugünkü görünümünü kazanmıştır. B, I ve II'yi; C, II ve III'ü yer değiştirir; D taşkömürünü en genç zamana bağlar; E ise Boğazların oluşumunu Alp orojenezine götürür. **Doğru cevap: A.**
+:::
+
 ### Levha hareketleri
 
 Türkiye, **Alp–Himalaya kıvrım kuşağı** üzerindedir. Güneyden **Afrika** ve **Arap** levhalarının kuzeye doğru hareketi, bunlarla **Avrasya** levhası arasında kalan **Anadolu levhasını** sıkıştırır. Sıkışan Anadolu levhası batıya doğru "kaçar". Bu hareketin sonuçları şunlardır:
@@ -30,6 +54,8 @@ Türkiye, **Alp–Himalaya kıvrım kuşağı** üzerindedir. Güneyden **Afrika
 - Kuzey–güney yönlü sıkışma, dağların genel olarak **doğu–batı doğrultusunda** uzanmasına yol açmıştır.
 - Anadolu levhasının kuzey sınırında **Kuzey Anadolu Fay Zonu (KAF)**, doğu sınırında **Doğu Anadolu Fay Zonu (DAF)** oluşmuştur. 1999 Marmara (Gölcük) depremi KAF üzerinde, 2023 Kahramanmaraş merkezli depremler DAF üzerinde meydana gelmiştir.
 - Ege'de yer kabuğu **kuzey–güney yönünde gerilmekte**dir. Bu gerilme, doğu–batı uzanışlı **horst** (yükselen blok) ve **graben** (çöken blok) sistemini meydana getirmiştir.
+
+**Sınav ipucu:** "Genç oluşumun sonucu değildir" kalıbındaki sorularda ilk bakılacak şık taşkömürüdür (I. Zaman). Levha hareketi soruları ise çoğunlukla "kuzey–güney sıkışma → doğu–batı uzanan dağlar" ve "Ege'de gerilme → horst–graben" ilişkisini ölçer.
 
 ## 2. İç Kuvvetler
 
@@ -56,6 +82,22 @@ Volkanizmanın Türkiye'deki diğer izleri: Kapadokya'da Erciyes, Hasan ve Melen
 
 **Epirojenez**, geniş alanların tabakaların yapısı bozulmadan yavaş yavaş yükselmesi ya da alçalmasıdır. Anadolu'nun III. Zaman'dan bu yana genel olarak yükselmesi; akarsuların **derin vadiler** açması, eski kıyı **taraçalarının** bugün deniz seviyesinin çok üstünde bulunması bunun kanıtıdır. Depremler ise fay hatları boyunca biriken enerjinin aniden boşalmasıdır; Türkiye'nin büyük bölümü birinci ve ikinci derece deprem riski taşıyan alanlardadır.
 
+:::ornek Örnek 2 — Vaka/senaryo
+Bir arazi çalışmasında öğrenciler bir bölgede şu gözlemleri kaydediyor: Doğu–batı doğrultusunda uzanan iki yüksek blok arasında geniş, alüvyonla dolu bir düzlük bulunuyor; düzlüğün kenarı boyunca dizilmiş sıcak su kaynakları ve kaplıcalar var; bölgede sık sık deprem yaşanıyor.
+
+Bu gözlemlerin tamamını açıklayan iç kuvvet aşağıdakilerden hangisidir?
+
+A) Kıvrılma
+B) Volkanizma
+C) Epirojenik alçalma
+D) Karstlaşma
+E) Kırılma (faylanma)
+---
+Yükselen bloklar (**horst**) arasında çöken düzlük (**graben**), fay hattı boyunca yüzeye çıkan sıcak sular ve sık deprem; bunların hepsi **kırılmanın** (faylanmanın) sonuçlarıdır. Ege'deki Gediz ve Büyük Menderes grabenleri bu durumun tipik örneğidir. Kıvrılma antiklinal–senklinal oluşturur, fay boyu kaplıca dizilimi beklenmez (A). Volkanizma koni, lav platosu, krater gibi izler bırakır (B). Epirojenez geniş alanların yapısı bozulmadan alçalmasıdır; horst–graben dizilimini açıklamaz (C). Karstlaşma bir iç kuvvet değil, çözünmeye dayalı bir dış kuvvet sürecidir (D). **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** İç kuvvet sorularında anahtar kelimeleri eşleyin: "antiklinal–senklinal" kıvrılma; "horst–graben, kaplıca, fay" kırılma; "tüf, peribacası, krater, lav platosu" volkanizma; "taraça, derin vadi, yapı bozulmadan yükselme" epirojenez.
+
 ## 3. Türkiye Yer Şekillerinin Genel Özellikleri
 
 Türkiye'nin ortalama yükseltisi **yaklaşık 1.132 metre**dir; bu değer Avrupa ortalamasının çok üzerindedir. Ortalama yükselti en az **Marmara**, en fazla **Doğu Anadolu** Bölgesi'ndedir. Genel olarak **batıdan doğuya doğru yükselti artar**. Bu artışın sonuçları şunlardır: doğuya gidildikçe sıcaklık azalır, karla örtülü gün sayısı ve kar yağışlı gün sayısı artar, vejetasyon süresi kısalır, tarım alanları daralır, nüfus seyrekleşir, yaylacılık ve hayvancılık önem kazanır. Ayrıca kıyılardan iç kesimlere doğru da ani yükselti artışı görülür; Karadeniz ve Akdeniz'de kıyıdan birkaç on kilometre içeride 2.000–3.000 metreyi aşan dağlar yükselir.
@@ -69,7 +111,7 @@ Türkiye'nin ortalama yükseltisi **yaklaşık 1.132 metre**dir; bu değer Avrup
 
 Türkiye genelinde dağların doğu–batı uzanması **kuzey–güney yönlü ulaşımı zorlaştırır**. Bu nedenle tarih boyunca dağları aşan geçitler büyük önem taşımıştır: Toroslar üzerindeki **Gülek Boğazı** Çukurova'yı İç Anadolu'ya, Amanos (Nur) Dağları üzerindeki **Belen Geçidi** İskenderun'u Antakya'ya bağlar. Kuzey Anadolu Dağları'nı aşan **Zigana Geçidi** de Trabzon'u iç kesimlere bağlayan tarihî yol üzerindedir.
 
-:::ornek Örnek 1 — Neden-sonuç
+:::ornek Örnek 3 — Neden-sonuç
 Aşağıdakilerden hangisi Türkiye'nin **genç oluşumlu** bir ülke olmasının sonuçlarından biri **değildir**?
 
 A) Sık sık deprem yaşanması
@@ -80,6 +122,8 @@ E) Ortalama yükseltinin fazla ve arazinin engebeli olması
 ---
 Taşkömürü yatakları **I. Zaman (Paleozoik)** ormanlarından oluşmuştur; bu nedenle Türkiye'nin genç oluşumuyla açıklanamaz. A (aktif faylar), B (yükselme ve derine aşındırma), C (fay hatları ve volkanizma) ve E (Alp orojenezi) Türkiye'nin III. ve IV. zamanlarda biçimlenmesinin sonuçlarıdır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Dağların kıyıya paralel ya da dik uzanmasının sonuçları (deniz etkisinin içerilere girmesi, kıyı ile iç kesim arasındaki ulaşım, girintili–çıkıntılı kıyı) hemen her yıl sorulur; Karadeniz ve Akdeniz'i "paralel", Ege'yi "dik" kalıbıyla düşünün.
 
 ## 4. Dağlar
 
@@ -102,6 +146,26 @@ Ege Bölgesi'ndeki horstlar kıyıya dik ve doğu–batı doğrultusunda uzanır
 
 Yukarıdaki tabloda verilen volkanik dağlar arasında en önemlisi **Ağrı Dağı**dır (yaklaşık 5.137 m). Ağrı, Türkiye'nin **en yüksek dağı**dır ve zirvesinde kalıcı buzul (takke buzulu) bulunur. İç Anadolu'nun en yüksek dağı **Erciyes**, Doğu Anadolu'daki önemli volkanlardan biri ise zirvesinde krater gölü bulunan **Nemrut Dağı**dır. Karacadağ, akıcı bazaltik lavlarla geniş alana yayılmış **kalkan (yayvan) volkan** örneğidir.
 
+:::ornek Örnek 4 — Öncüllü
+Aşağıda bazı dağlar ve oluşum biçimleri eşleştirilmiştir:
+
+I. Kaz Dağı — kırık (horst) dağı
+
+II. Erciyes — volkanik dağ
+
+III. Toroslar — kırık (horst) dağı
+
+Bu eşleştirmelerden hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Kaz Dağı, Ege'deki gerilme sonucu kırılarak yükselmiş bir **horst**tur (I doğru). Erciyes, İç Anadolu'nun en yüksek **volkanik** dağıdır (II doğru). Toroslar ise Alp orojenezi sırasında Tetis tortullarının kıvrılmasıyla oluşmuş bir **kıvrım** dağıdır (III yanlış). Bu nedenle III'ü içeren D ve E elenir; A ve B ise doğru eşleştirmelerden birini dışarıda bırakır. **Doğru cevap: C.**
+:::
+
 :::dikkat Sık yapılan hata: Dağ oluşumu eşleştirmeleri
 - **Kaz Dağı, Bozdağlar, Aydın Dağları, Uludağ** → kırılma (horst). Kıvrım ya da volkanik değildir.
 - **Toroslar, Kuzey Anadolu Dağları** → kıvrılma.
@@ -109,6 +173,8 @@ Yukarıdaki tabloda verilen volkanik dağlar arasında en önemlisi **Ağrı Da�
 - **Istranca (Yıldız) Dağları** → I. Zaman masifi. "Toros masifi" yoktur; Toroslar kıvrım dağıdır.
 - İki farklı **Nemrut** vardır: Bitlis'teki volkanik Nemrut Dağı ile Adıyaman'daki Kommagene heykelleriyle bilinen Nemrut Dağı karıştırılmamalıdır.
 :::
+
+**Sınav ipucu:** Dağ sorularında üç küme ezberlenirse sorunun çoğu çözülür: kıvrım (Kuzey Anadolu Dağları, Toroslar), kırık (Kaz Dağı, Madra, Yunt, Bozdağlar, Aydın Dağları, Uludağ), volkanik (Ağrı, Süphan, Tendürek, Nemrut, Erciyes, Hasan, Melendiz, Karacadağ).
 
 ## 5. Platolar
 
@@ -121,6 +187,8 @@ Yukarıdaki tabloda verilen volkanik dağlar arasında en önemlisi **Ağrı Da�
 | Karstik platolar | Kalkerli arazide erime | **Taşeli**, **Teke** (Akdeniz) |
 
 Platoların ekonomik kullanımı iklimle birlikte değerlendirilir. İç Anadolu platolarında **tahıl tarımı** ve **küçükbaş hayvancılık**, Erzurum–Kars Platosu'nda yaz yağışlarıyla yetişen gür çayırlar sayesinde **büyükbaş hayvancılık**, Güneydoğu platolarında ise sulama ile çeşitlenen tarım (pamuk, tahıl, antep fıstığı) öne çıkar. Taşeli ve Teke platolarında ise karstik yapı nedeniyle yüzey suları ve tarım alanları az olduğundan **nüfus seyrektir**.
+
+**Sınav ipucu:** Plato sorularında oluşum türü (aşınım, lav, karstik, tabaka düzlüğü) ile ekonomik kullanım (tahıl tarımı, büyükbaş hayvancılık, mera) birlikte sorulur; Erzurum–Kars'ı "lav platosu ve büyükbaş hayvancılık" kalıbıyla hatırlayın.
 
 ## 6. Ovalar
 
@@ -141,7 +209,7 @@ Bir akarsu ağzında delta oluşabilmesi için şu koşullar gerekir: akarsuyun 
 
 Ege'de graben ovaları kıyıya dik ve doğu–batı doğrultusunda uzandığı için hem deniz etkisini iç kesimlere taşır hem de kıyı ile iç kesim arasında ulaşımı kolaylaştırır. İzmir'in iç kesimlerle güçlü bağlantısı ve Ege tarım ürünlerinin limanlara kolay ulaşması bu uzanışın sonucudur. Doğu Anadolu'daki **Iğdır Ovası** ise çevresine göre alçakta kaldığı için ılık bir **mikroklimaya** sahiptir ve bölgede pamuk yetiştirilebilen nadir yerlerdendir.
 
-:::ornek Örnek 2 — Sınıflandırma
+:::ornek Örnek 5 — Sınıflandırma
 Aşağıdaki ovalardan hangisi oluşum bakımından **diğerlerinden farklıdır**?
 
 A) Çukurova
@@ -152,6 +220,8 @@ E) Silifke Ovası
 ---
 Çukurova (Seyhan–Ceyhan), Bafra (Kızılırmak), Çarşamba (Yeşilırmak) ve Silifke (Göksu) akarsuların denize döküldüğü yerde oluşan **delta ovalarıdır**. Gediz Ovası ise Ege'deki kırılma sisteminde çökmüş bir **graben (tektonik) ovasıdır**. Gediz'in denize döküldüğü yerdeki delta ovası Menemen Ovası'dır; bu ayrım seçenekte "Gediz Ovası" dendiğinde önemlidir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Ova sorularında oluşum türünü (delta, graben, karstik, tektonik çukur) ayırt eden ipucu genellikle soru kökündeki tek bir kelimedir: "akarsu ağzı" delta, "fay/çöküntü" graben, "çözünme" karstik ova (polye) anlamına gelir.
 
 ## 7. Akarsular
 
@@ -183,9 +253,32 @@ E) Silifke Ovası
 
 "Menderes" kelimesi Büyük Menderes Nehri'nin eğimin azaldığı düzlüklerde çizdiği büklümlerden gelir ve bu tür büklümlü akışın uluslararası adı olmuştur.
 
+:::ornek Örnek 6 — Tablo yorumu
+Türkiye'deki X ve Y akarsularının mevsimlere göre ortalama akımları (yıllık ortalamaya göre oran olarak) aşağıda verilmiştir.
+
+| Mevsim | X akarsuyu | Y akarsuyu |
+|---|---|---|
+| Kış | Yüksek | Orta |
+| İlkbahar | Çok yüksek | Yüksek |
+| Yaz | Çok düşük (yatak kuruyacak kadar) | Orta |
+| Sonbahar | Düşük | Orta |
+
+Tabloya göre aşağıdaki yorumlardan hangisi en uygundur?
+
+A) Y'nin her mevsim yağış alan bir havzada, X'in yazları kurak geçen bir havzada aktığı söylenebilir.
+B) X'in rejimi Y'ninkinden daha düzenlidir.
+C) Y, kapalı bir havzada aktığı için akımı yıl boyunca sabit kalmaktadır.
+D) X'in en yüksek akımı kar erimesinin geç başladığı yaz sonuna denk gelmektedir.
+E) İki akarsuyun da yaz akımını belirleyen başlıca etmen buharlaşmanın azalmasıdır.
+---
+Y'nin akımı mevsimler arasında az değiştiğinden rejimi görece **düzenlidir**; bu durum her mevsim yağış alan (ör. Karadeniz) havzalara uyar. X ise yazın neredeyse kuruyacak kadar azalır; bu da **yaz kuraklığı** olan (ör. Akdeniz iklimi etkisindeki) havzaların özelliğidir (A). B tersini söyler; X'in rejimi daha düzensizdir. C yanlıştır; kapalı havza akımın sabit olmasını değil, suyun denize ulaşmamasını anlatır. D yanlıştır; X'in en yüksek akımı ilkbahardadır. E yanlıştır; yazın buharlaşma azalmaz, artar. **Doğru cevap: A.**
+:::
+
 ### Baraj gölleri
 
 Türkiye'nin en büyük baraj gölü Fırat üzerindeki **Atatürk Baraj Gölü**dür. Fırat üzerinde **Keban** ve **Karakaya**, Dicle üzerinde **Ilısu**, Kızılırmak üzerinde **Hirfanlı** ve **Altınkaya**, Sakarya üzerinde **Sarıyar**, Yeşilırmak üzerinde **Hasan Uğurlu**, Çoruh üzerinde **Deriner**, Seyhan üzerinde **Seyhan**, Ceyhan üzerinde **Aslantaş** barajları önemli örneklerdir. "Sarıyar–Kızılırmak" eşleştirmesi yanlıştır; Sarıyar Sakarya üzerindedir.
+
+**Sınav ipucu:** Akarsu sorularında "rejim" kelimesini gördüğünüzde yağışın yıl içindeki dağılımını, "akım" kelimesini gördüğünüzde yağış miktarı ile havza büyüklüğünü düşünün. Döküldüğü deniz–akarsu eşleştirmelerinde Çoruh (Karadeniz), Aras (Hazar) ve Asi (Akdeniz) en sık çeldiricidir.
 
 ## 8. Göller
 
@@ -206,7 +299,7 @@ Türkiye'de göller oluşumlarına göre sınıflandırılır. Sınavda en çok 
 
 **Van Gölü**, Nemrut Dağı'nın lavlarının önünü kapatmasıyla oluşmuştur. Gideğeni olmadığı ve volkanik arazideki mineraller göle taşındığı için suyu **sodalı**dır. Yüzölçümünde ikinci sırada **Tuz Gölü** yer alır; kapalı havzada bulunması ve buharlaşmanın fazla olması suyunu çok tuzlu yapmıştır. Göller Yöresi'ndeki **Burdur** gibi gideğensiz göllerin suyu acı, **Eğirdir** ve **Beyşehir** gibi gideğeni olan göllerin suyu tatlıdır.
 
-:::ornek Örnek 3 — Göl oluşumu eşleştirme
+:::ornek Örnek 7 — Göl oluşumu eşleştirme
 Aşağıdaki göl – oluşum eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Van – Volkanik set
@@ -221,6 +314,8 @@ Eymir ve Mogan gölleri, Ankara'nın güneyinde akarsuların taşıdığı alüv
 :::dikkat Sık yapılan hata: Göllerde "set" türleri
 "Set gölü" denildiğinde önünü kapatan **malzemenin türüne** bakın: lav → volkanik set (Van, Çıldır); heyelan malzemesi → heyelan set (Tortum, Abant); akarsu alüvyonu → alüvyal set (Bafa, Mogan, Eymir); kıyı oku → kıyı set/lagün (Terkos, Küçükçekmece). **Tortum'u lagün, Terkos'u heyelan set gölü** sanmak en sık yapılan hatadır. Ayrıca Van Gölü volkanik **set** gölüdür, krater gölü değildir; krater gölü Nemrut'tadır.
 :::
+
+**Sınav ipucu:** Göl sorularında önce oluşum türünü (tektonik, volkanik, karstik, set, buzul) belirleyin; "set" gölü soruluyorsa setin neyle oluştuğunu (lav, heyelan, alüvyon, kıyı oku) ayrıca sorun kendinize. Tuzlu–sodalı göller hemen her zaman kapalı havzalardadır.
 
 ## 9. Dış Kuvvetler ve Oluşturdukları Şekiller
 
@@ -252,7 +347,7 @@ Günümüzde kalıcı buzullar **Ağrı** (takke buzulu), **Cilo–Sat** ve **Ka
 
 Aşınım şekilleri: denize dik inen kıyı yarı **falez**, falez önünde **abrazyon (aşınım) platformu**. Birikim şekilleri: **kumsal (plaj)**; kıyıya paralel dil biçiminde **kıyı oku**; bir adayı karaya bağlayan **tombolo** (Sinop ve Kapıdağ yarımadaları); kıyı okunun koyun önünü kapatmasıyla oluşan **lagün** (kıyı set gölü). Muğla Dalyan'daki **İztuzu** kumsalı, Caretta caretta kaplumbağalarının yumurtlama alanlarındandır.
 
-:::ornek Örnek 4 — Dış kuvvet şekilleri
+:::ornek Örnek 8 — Dış kuvvet şekilleri
 Aşağıdaki yer şekillerinden;
 I. Delta
 II. Kanyon
@@ -269,6 +364,8 @@ E) III ve IV
 Delta, akarsuyun denize döküldüğü yerde; birikinti konisi ise dağ eteğinde eğimin azaldığı yerde **biriktirdiği** malzemeyle oluşur. Kanyon (derine aşındırma) ve dev kazanı (girdaplı akışla oyma) **aşınım** şekilleridir. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Dış kuvvet sorularında aşındırma ve biriktirme şekillerini ayrı listelerde tutun: dev kazanı, kanyon, mağara, polye aşınım; delta, birikinti konisi, sarkıt–dikit, tombolo, kıyı oku birikim şeklidir. Soru "biriktirme sonucu oluşmamıştır" diyorsa aşınım şeklini arayın.
+
 ## 10. Kıyı Tipleri
 
 | Kıyı tipi | Özelliği | Türkiye'de örneği |
@@ -282,7 +379,7 @@ Delta, akarsuyun denize döküldüğü yerde; birikinti konisi ise dağ eteğind
 
 Ege kıyılarında adaların, yarımadaların ve körfezlerin fazla olması, IV. Zaman'da **Ege kara parçasının çökmesi** ve yükseltilerin ada olarak su üstünde kalmasıyla açıklanır. Boğazlar ise IV. Zaman'da akarsu vadilerinin sular altında kalmasıyla oluşmuştur.
 
-:::ornek Örnek 5 — Yer şekli ve ekonomi
+:::ornek Örnek 9 — Yer şekli ve ekonomi
 Türkiye'de görülen;
 I. Ege'de ovaların kıyıya dik uzanması
 II. Karadeniz'de kıyı ovalarının dar ve kesik olması
@@ -298,7 +395,7 @@ E) I, II ve III
 Ege'de horst ve grabenler kıyıya dik uzandığından ovalar da kıyıya dik uzanır (I). Karadeniz'de dağlar kıyıya paralel ve kıyıya çok yakın olduğu için kıyı ovaları dar ve kesik kalmıştır (II). Doğu Anadolu'da volkanik dağların fazla olması ise **volkanizmanın** (fay hatları ve levha hareketleri) sonucudur; dağların kıyıya göre uzanışıyla ilgisi yoktur (III). **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Karşılaştırmalı yorum
+:::ornek Örnek 10 — Karşılaştırmalı yorum
 Aynı yükseltideki iki yerden birinde düden, polye ve obruk gibi şekiller; diğerinde peribacaları yaygındır. Bu farkın **temel nedeni** aşağıdakilerden hangisidir?
 
 A) Yağış miktarlarının farklı olması
@@ -309,6 +406,8 @@ E) Denize uzaklıklarının farklı olması
 ---
 Düden, polye ve obruk **kalkerli** arazide erimeyle oluşan karstik şekillerdir. Peribacaları ise **volkanik tüflerin** aşınmasıyla oluşur. İki yer arasındaki farkı yaratan temel etmen ana kayanın türüdür. Yağış ve bitki örtüsü şekillerin gelişimini etkileyebilir, ancak bu iki farklı şekil grubunu belirleyen ana kayadır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Kıyı tipi sorularında dağların kıyıya göre uzanışı ile deniz seviyesindeki değişim birlikte düşünülür: boyuna kıyı Karadeniz ve Akdeniz, enine kıyı Ege, ria tipi Haliç için anahtar örnektir. "Türkiye'de görülmez" kalıbındaki sorularda fiyort kıyıyı hatırlayın.
 
 ## 11. Özet Tablo
 
@@ -336,6 +435,8 @@ Düden, polye ve obruk **kalkerli** arazide erimeyle oluşan karstik şekillerdi
 **Genç Türkiye** = engebe + yükselti + deprem + volkan + kaplıca + derin vadi + HES. **Dik dağ, dik ova, girintili kıyı, içeri sokulan deniz: Ege.** **Paralel dağ, dar ova, düz kıyı, kıyıda kalan deniz: Karadeniz ve Akdeniz.** Göllerde önce "çukur mu, set mi?" diye sorun; set ise önünü neyin kapattığına bakın.
 :::
 
+**Sınav ipucu:** Özet tabloyu "yer şekli → oluşturan kuvvet → Türkiye'den örnek" üçlüsü hâlinde kendi kendinize sınayın; sınav sorularının büyük bölümü bu üçlünün iki öğesini verip üçüncüsünü sorar.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -351,6 +452,8 @@ Düden, polye ve obruk **kalkerli** arazide erimeyle oluşan karstik şekillerdi
 - Önce iç kuvvet–dış kuvvet ayrımını sağlam kurun; ardından her şekil için "aşınım mı, birikim mi?" sorusunu yanıtlayarak bir tablo hazırlayın.
 - Göl sınıflandırmasını üç–dört örnekle ezberleyin; sınavlarda en çok Van, Tuz, Tortum, Salda, Terkos, Bafa, Mogan–Eymir, Nemrut, Meke ve Abant sorulur.
 - Uygulamadaki hap bilgi kartlarıyla delta ovası–akarsu ve baraj–akarsu eşleştirmelerini düzenli tekrar edin.
+
+**Sınav ipucu:** Harita ya da şekil verilen sorularda önce bölgeyi belirleyin, sonra o bölgeye özgü yer şeklini hatırlayın; şıklarda başka bölgeye ait örnek varsa doğrudan eleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Coğrafya Dersi Öğretim Programı'nın yer şekilleri, iç ve dış kuvvetler ile Türkiye'nin fiziki coğrafyasına ilişkin kazanımları ve KPSS Genel Kültür–Coğrafya kapsamı esas alınarak, genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Bazı göllerin oluşum sınıflandırması (ör. Eğirdir, Beyşehir, Tuz Gölü) kaynaklara göre farklılık gösterebilir; dağ yükseltileri ölçüm yöntemine göre küçük farklarla verilebilir.

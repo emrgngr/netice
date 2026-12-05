@@ -15,6 +15,8 @@ Askerî personel; muharebe ortamında, eğitimde, afetlerde ve kazalarda, sağl�
 
 Bu konuda sınav soruları genellikle "**doğru davranış hangisidir?**" veya "**ilk yapılması gereken nedir?**" biçimindedir. Bu tür soruları çözmenin anahtarı, her davranışın **nedenini** bilmektir: Kimyasal ajan neden yüksek yere çekilmeyi gerektirir? Elektrik yangınına neden su sıkılmaz? Şok hastasının bacakları neden kaldırılır? Nedeni bilen aday, ezberlemediği bir durumda bile doğru seçeneği bulur.
 
+**Sınav ipucu:** Bu konunun sorularında seçenekleri "kişiyi koruyor mu, tehlikeyi büyütüyor mu?" sorusuyla tarayın; tehlikeyi büyüten (su dökmek, taşımak, alçak yere inmek) seçenekler çeldiricidir.
+
 ## 2. KBRN: Temel Kavramlar
 
 **KBRN**, **Kimyasal, Biyolojik, Radyolojik ve Nükleer** tehditlerin kısaltmasıdır. Bu tehditler, ister bir saldırı ister bir endüstriyel kaza sonucu ortaya çıksın, ortak özellikler taşır: Çoğu zaman **gözle görülmez**, geniş alanları etkileyebilir ve korunma için **hızlı tepki** gerektirir.
@@ -27,6 +29,8 @@ Bireysel korunmanın temel adımları şöyle sıralanabilir:
 4. **Bulaşmış alandan uzaklaşmak:** Tehdidin türüne göre doğru yöne ve uygun yere çekilmek.
 5. **Arınma (dekontaminasyon):** Vücut ve malzemedeki bulaşıklığın giderilmesi.
 6. **Bildirmek ve sağlık desteği almak.**
+
+**Sınav ipucu:** KBRN adımlarının sırası sık sorulur: uyarıyı fark et → maske → kıyafet → uzaklaş → arın → bildir. "İlk" kelimesi geçen soruda cevap neredeyse her zaman maskedir.
 
 ## 3. Kimyasal Tehditler
 
@@ -62,6 +66,22 @@ E) Ajan bulutuna doğru ilerleyip hızla geçmek
 Kimyasal ajanların çoğu havadan ağırdır ve alçak yerlerde (vadi tabanı, hendek, bodrum) birikir; bu nedenle A, C ve D tehlikelidir. Ajanlar rüzgârla taşındığından rüzgâr altına gitmek de kişiyi bulutun içinde bırakır. E açıkça yanlıştır. Doğru davranış, **rüzgâr üstüne** ve **yüksek** bir yere çekilmektir. **Doğru cevap: B.**
 :::
 
+:::ornek Örnek 2 — Belirti – ajan eşleştirme
+Bir tatbikat senaryosunda, aynı anda birçok askerde göz bebeklerinde belirgin küçülme, aşırı salya ve burun akıntısı, terleme, kas seğirmesi ve göğüste sıkışma görüldüğü bildirilmiştir.
+
+Bu tabloya yol açan ajan türü ve bu ajana karşı kullanılan temel panzehir aşağıdakilerin hangisinde birlikte doğru verilmiştir?
+
+A) Sinir ajanı — atropin
+B) Yakıcı ajan — atropin
+C) Boğucu ajan — oksijen maskesi
+D) Kan ajanı — su ve sabun
+E) Göz yaşartıcı madde — turnike
+---
+Göz bebeklerinde küçülme, salya artışı, terleme, kas seğirmesi ve solunum güçlüğü **sinir ajanlarının** tipik belirtileridir; temel panzehir **atropindir.** Yakıcı ajanlar (B) deride kabarcık ve yanık yapar; boğucu ajanlar (C) özellikle öksürük ve nefes darlığına yol açar; kan ajanları (D) hücrelerin oksijen kullanımını engeller; göz yaşartıcı maddeler (E) genellikle geçici tahriş yapar ve turnikeyle ilgisi yoktur. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kimyasal ajan sorusunda "rüzgâr üstü + yüksek yer" ikilisini birlikte arayın; yalnızca birini içeren seçenek eksik ve dolayısıyla yanlıştır.
+
 ## 4. Biyolojik Tehditler
 
 Biyolojik ajanlar; hastalık yapan **bakteriler, virüsler, mantarlar** veya canlılardan elde edilen **toksinlerdir.** Biyolojik tehditlerin ayırt edici özellikleri şunlardır:
@@ -77,6 +97,22 @@ Korunma yolları:
 - **Aşılama:** Risk taşıyan hastalıklara karşı önceden bağışıklık.
 - **Hastaların ayrılması (izolasyon) ve temaslıların takibi.**
 - Şüpheli toz, paket veya maddeye dokunmamak ve durumu bildirmek.
+
+:::ornek Örnek 3 — Yorum / çıkarım
+Bir birlikte birkaç gün arayla, birbirinden bağımsız görünen çok sayıda askerde benzer ateş ve halsizlik belirtileri ortaya çıkmış; yapılan incelemede belirtilerin başlamasından günler önce şüpheli bir paketin açıldığı anlaşılmıştır.
+
+Bu durum biyolojik tehditlerin hangi özelliğinin bir sonucudur?
+
+A) Havadan ağır oldukları için alçak yerlerde birikmeleri
+B) Kâğıt veya deri tarafından durdurulabilmeleri
+C) Yalnızca rüzgâr altındaki bölgeyi etkilemeleri
+D) Etkilerinin 7-10 kuralına göre azalması
+E) Kuluçka süresi nedeniyle maruziyetin geç fark edilmesi
+---
+Biyolojik ajanlara maruz kalındıktan sonra belirtilerin ortaya çıkması saatler, günler hatta haftalar sürebilir; bu **kuluçka süresi**, maruziyetin geç fark edilmesine ve kaynağın (burada şüpheli paket) sonradan belirlenmesine yol açar. A kimyasal ajanların, B alfa radyasyonunun özelliğidir; C her tehdit için genelleme yapan yanlış bir ifadedir; D ise nükleer serpintideki doz hızıyla ilgilidir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Biyolojik tehdit sorularında "geç fark edilme", "bulaşıcılık" ve "salgın" anahtar kelimeleri belirleyicidir; "alçakta birikme" ifadesi kimyasal ajanlara aittir.
 
 ## 5. Radyolojik ve Nükleer Tehditler
 
@@ -110,7 +146,7 @@ Korunma yolları:
 
 Serpintiden kaynaklanan radyasyon doz hızı zamanla azalır. Pratik bir yaklaşım olan **7-10 kuralına** göre, patlamadan sonra geçen süre **7 katına** çıktığında doz hızı yaklaşık **10'da birine** düşer. Örneğin patlamadan 1 saat sonra ölçülen doz hızı, 7 saat sonra yaklaşık onda birine, 49 saat (yaklaşık 2 gün) sonra ise yaklaşık yüzde birine iner. Bu kural, **sığınakta beklemenin** neden hayati olduğunu açıklar: İlk saatler en tehlikeli dönemdir.
 
-:::ornek Örnek 2 — 7-10 kuralı (adım adım)
+:::ornek Örnek 4 — 7-10 kuralı (adım adım)
 Bir nükleer patlamadan 1 saat sonra bir bölgedeki serpinti doz hızı belirli bir değer olarak ölçülmüştür. 7-10 kuralına göre bu doz hızının yaklaşık yüzde birine inmesi için patlamadan itibaren yaklaşık ne kadar süre geçmesi gerekir?
 
 A) 7 saat
@@ -126,6 +162,28 @@ E) 100 saat
 A yalnızca 1/10'luk düşüşü verir; B, D ve E kuralın çarpımsal yapısının yanlış uygulanmasıyla bulunur. **Doğru cevap: C.**
 :::
 
+:::ornek Örnek 5 — Öncüllü
+Radyasyon ve radyasyondan korunma ile ilgili aşağıdaki ifadeler veriliyor:
+
+I. Alfa ışınımı dışarıdan kâğıt veya deri ile durdurulabilir; ancak solunum veya yutma yoluyla vücuda girerse tehlikelidir.
+
+II. Gama ışınımı ince bir metal levha ile tamamen durdurulur.
+
+III. Kaynaktan uzaklaşmak ve maruz kalma süresini kısaltmak alınan dozu azaltır.
+
+Bu ifadelerden hangileri **doğrudur**?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve III
+D) II ve III
+E) I, II ve III
+---
+I doğrudur: alfanın giriciliği düşüktür ama vücut içine alındığında tehlikelidir. III, radyasyondan korunmanın **mesafe** ve **zaman** ilkeleridir; doğrudur. II yanlıştır: ince metal levha **betayı** büyük ölçüde durdurur; **gama** çok giricidir ve kalın beton, toprak veya kurşun gibi yoğun engeller gerektirir. II'yi içeren B, D ve E ile III'ü dışarıda bırakan A yanlıştır. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Radyasyon türlerini giricilik sırasıyla (alfa < beta < gama) öğrenin; 7-10 kuralında süre çarpımla (×7), doz hızı bölmeyle (÷10) ilerler, toplama yapmayın.
+
 ## 6. Arınma (Dekontaminasyon)
 
 Arınma, vücuda, giysiye ve malzemeye bulaşmış KBRN maddelerinin uzaklaştırılması veya etkisiz hâle getirilmesidir. **Kişisel arınmanın** esasları:
@@ -139,6 +197,8 @@ Arınma, vücuda, giysiye ve malzemeye bulaşmış KBRN maddelerinin uzaklaştı
 :::dikkat Sık yapılan hata: "Önce temizlen, sonra maskeyi tak"
 KBRN alarmında sıralama hayati önem taşır: **Önce maske**, sonra koruyucu kıyafet ve tahliye, **ardından** arınma. Solunum yoluyla alınan ajan saniyeler içinde etki edebilir. Bir başka hata, kirlenmiş kişiyi veya malzemeyi temiz alana (araç, çadır, sağlık birimi) arınma yapmadan götürmektir; bu, bulaşıklığı yayar.
 :::
+
+**Sınav ipucu:** Arınma sorularında "baştan geçirmek", "sert fırçalamak" ve "kirliyi temiz alana taşımak" eylemleri yanlış seçeneklerdir.
 
 ## 7. Yangın Güvenliği
 
@@ -179,7 +239,7 @@ Elektrikli cihaz yangınları bu standartta ayrı bir sınıf olarak yer almaz; 
 - Kolu **sıcak olan kapı açılmaz**; arkasında yangın olabilir, açılırsa alev ve duman içeri dolar. Başka bir çıkış aranır.
 - Yangında **asansör kullanılmaz**; elektrik kesilebilir, asansör boşluğu duman bacası gibi çalışabilir.
 
-:::ornek Örnek 3 — Yangın sınıfı ve müdahale
+:::ornek Örnek 6 — Yangın sınıfı ve müdahale
 Bir mutfakta ocak üzerindeki yağ dolu tava alev almıştır. Bu yangının sınıfı ve yapılacak doğru müdahale aşağıdakilerden hangisinde birlikte doğru verilmiştir?
 
 A) B sınıfı — Tavaya bol su dökmek
@@ -190,6 +250,22 @@ E) F sınıfı — Tavayı lavaboya taşıyıp musluğu açmak
 ---
 Pişirme yağı yangınları **F sınıfıdır.** Bu yangına su atılırsa (A, D, E) yanan yağ sıçrayarak yangını büyütür. Tavayı taşımak (C, E) ise yanık ve yangının yayılması riski taşır. Doğru müdahale, ocağı kapatıp tavanın üzerini kapak, yangın battaniyesi veya ıslak bezle örterek **oksijeni kesmektir (boğma).** **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 7 — Kavram eşleştirme
+Bir tesiste borudan sızan doğal gaz alev almıştır. Görevli personel, müdahalenin ilk adımı olarak gaz hattındaki ana vanayı kapatmıştır.
+
+Bu müdahale yangın üçgeninin hangi unsurunu ortadan kaldırmaya yönelik hangi söndürme yöntemidir?
+
+A) Yanıcı madde — yanıcı maddeyi uzaklaştırma
+B) Isı — soğutma
+C) Oksijen — boğma
+D) Kimyasal reaksiyon — zincirleme reaksiyonu kesme
+E) Oksijen — soğutma
+---
+Vananın kapatılmasıyla alevi besleyen gaz, yani **yanıcı madde** kesilmiş olur; bu, **yanıcı maddeyi uzaklaştırma** yöntemidir (orman yangınında yangın şeridi açmak da aynı mantıktır). Soğutma (B) ısıyı, boğma (C) oksijeni, kuru kimyevi toz (D) zincirleme reaksiyonu hedefler. E'de unsur ile yöntem birbiriyle uyumsuzdur: soğutma oksijeni değil ısıyı ortadan kaldırır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Söndürme yöntemi sorularında önce ortadan kaldırılan unsuru belirleyin (ısı, oksijen, yanıcı madde, zincirleme reaksiyon); yöntem adı buradan kendiliğinden çıkar.
 
 ## 8. Deprem ve Diğer Afetler
 
@@ -211,6 +287,20 @@ Afetlere hazırlıkta **afet ve acil durum çantası** (su, dayanıklı gıda, e
 
 - **Afet ve Acil Durum Yönetimi Başkanlığı (AFAD)**, afet ve acil durumlarla ilgili koordinasyonu sağlayan kurumdur ve **İçişleri Bakanlığına** bağlıdır.
 - Türkiye'de sağlık, yangın, kolluk gibi acil ihbarlar **112 Acil Çağrı Merkezi** üzerinden tek numarada toplanmıştır.
+
+:::ornek Örnek 8 — Olumsuz kök
+Deprem sırasında ve hemen sonrasında bina içinde bulunan bir kişi için aşağıdaki davranışlardan hangisi **yanlıştır**?
+
+A) Sağlam bir masanın yanına çömelip başını ve ensesini kollarıyla korumak
+B) Pencere, camlı bölmeler ve devrilebilecek dolaplardan uzak durmak
+C) Sarsıntı bittikten sonra elektrik, gaz ve su vanalarını kapatmak
+D) Bina hasarlıysa güvenli bir yoldan toplanma alanına gitmek
+E) Sarsıntı sürerken binadan hızla çıkmak için asansöre binmek
+---
+A "Çök – Kapan – Tutun" hareketini, B camlı ve devrilebilecek eşyadan korunmayı, C ve D sarsıntı sonrası doğru davranışları anlatır. Deprem sırasında **asansör ve merdiven kullanılmaz**; elektrik kesilebilir, kişi asansörde mahsur kalabilir ve sarsıntı sırasında hareket etmek düşme, çarpma riskini artırır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Afet sorularında asansör, pencere kenarı ve "hemen dışarı koşmak" çeldirici olarak sık kullanılır; AFAD'ın bağlı olduğu kurumun İçişleri Bakanlığı olduğunu unutmayın.
 
 ## 9. Sahada İlk Yardım
 
@@ -255,7 +345,7 @@ Kırık şüphesi olan uzuv hareket ettirilmez; **tespit**, kırığın **bir ü
 - Isı yanıklarında yanık bölge en az **10–20 dakika** temiz, oda sıcaklığındaki suyla soğutulur; **buz uygulanmaz**, kabarcıklar patlatılmaz, yapışan giysiler zorla çıkarılmaz, yanık üzerine diş macunu, yoğurt gibi maddeler sürülmez.
 - **Göze kimyasal madde kaçtığında** göz, madde uzaklaşana kadar **uzun süre bol akan temiz suyla** yıkanır.
 
-:::ornek Örnek 4 — İlk yardım sırası
+:::ornek Örnek 9 — İlk yardım sırası
 Bir eğitim alanında, devrilen bir aracın yanında yaralı bir asker bulunmaktadır; araçtan yakıt sızmaktadır. Olay yerine ilk ulaşan personelin **ilk** yapması gereken hangisidir?
 
 A) Hemen yaralıya suni solunum yapmak
@@ -267,7 +357,7 @@ E) Yaralının fotoğrafını çekip amirine göndermek
 İlk yardımın ilk adımı **koruma**dır: Yakıt sızıntısı yangın tehlikesi doğurduğundan önce ilk yardımcının ve olay yerinin güvenliği sağlanmalı (motor kapatılmalı, ateş kaynakları uzaklaştırılmalı, gerekirse yaralı güvenli şekilde uzaklaştırılmalıdır). Ardından 112'ye bildirim yapılır ve kurtarma uygulamalarına geçilir. A ve C, güvenlik sağlanmadan yapılırsa ilk yardımcıyı da tehlikeye atar; D yanlıştır, çünkü yaralıya ağızdan bir şey verilmez; E ise hem gizlilik hem de zaman kaybı açısından uygunsuzdur. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 5 — Temel yaşam desteği
+:::ornek Örnek 10 — Temel yaşam desteği
 Bilinci kapalı ve normal solunumu olmayan bir yetişkine temel yaşam desteği uygulanacaktır. Aşağıdakilerden hangisi doğrudur?
 
 A) 15 göğüs basısı, 2 suni solunum; dakikada 60 bası
@@ -278,6 +368,8 @@ E) Yalnızca suni solunum yapılır, göğüs basısı uygulanmaz
 ---
 Güncel uygulamada yetişkinde temel yaşam desteği **30:2** oranında, **dakikada 100–120** bası hızında ve yaklaşık **5–6 cm** derinlikte uygulanır. A ve C eski veya yanlış oranları, D aşırı hız ve yetersiz derinliği içerir; E ise göğüs basısının hayati önemini göz ardı eder. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** İlk yardım vakalarında önce bilinç ve solunum durumunu ayrı ayrı belirleyin; uygulanacak işlem (şok pozisyonu, derlenme pozisyonu, temel yaşam desteği) bu iki bilgiden çıkar.
 
 ## 10. Triyaj
 
@@ -292,7 +384,7 @@ Güncel uygulamada yetişkinde temel yaşam desteği **30:2** oranında, **dakik
 
 Kitlesel yaralanmalarda yaygın olarak kullanılan hızlı triyaj yöntemlerinde değerlendirme kabaca şu sırayla yapılır: Önce **yürüyebilenler** ayrılır (yeşil). Yürüyemeyenlerde **solunum** kontrol edilir: Hava yolu açıldığı hâlde solunum yoksa siyah; solunum çok hızlıysa kırmızı. Ardından **dolaşım** (nabız, kapiller dolum) ve **bilinç** (basit emirlere uyabilme) değerlendirilir; bozukluk varsa kırmızı, yoksa sarı olarak sınıflandırılır.
 
-:::ornek Örnek 6 — Triyaj
+:::ornek Örnek 11 — Triyaj
 Bir afet bölgesinde yapılan triyajda aşağıdaki yaralılardan hangisine **kırmızı** kod verilmesi beklenir?
 
 A) Kolunda sıyrık olan ve kendi başına yürüyebilen yaralı
@@ -310,6 +402,8 @@ A ve E yürüyebilen hafif yaralılardır, **yeşil** kod alır. B ciddi ancak d
 - Bilinci kapalı ve **solunumu olmayan** hastaya ise **temel yaşam desteği (30:2)** uygulanır.
 Soru kökünde bilinç ve solunum durumunu mutlaka ayrı ayrı işaretleyin.
 :::
+
+**Sınav ipucu:** Triyajda "yürüyebiliyor mu?" ilk ölçüttür; yürüyebilen yaralı, yarası görünüşte kötü olsa bile ilk değerlendirmede yeşil kod alır.
 
 ## 11. Özet Tablo
 
@@ -345,6 +439,8 @@ Soru kökünde bilinç ve solunum durumunu mutlaka ayrı ayrı işaretleyin.
 - **"30'a 2, 100–120, 5–6 cm."** Yetişkinde temel yaşam desteği.
 :::
 
+**Sınav ipucu:** Tablodaki sayısal bilgiler (30:2, 100–120, 5–6 cm, 30 cm, ×7 ÷10) doğrudan bilgi sorusu olarak gelir; bunları ayrı bir kartta tekrar edin.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -361,6 +457,8 @@ Soru kökünde bilinç ve solunum durumunu mutlaka ayrı ayrı işaretleyin.
 - "Yapılmamalıdır" ve "yapılmalıdır" ifadelerini soru kökünde mutlaka işaretleyin; bu konudaki sorularda olumsuz kök çok sık kullanılır.
 - İlk yardım bilgileri zaman içinde güncellenebilir. Sınava hazırlanırken Sağlık Bakanlığının güncel ilk yardım eğitim materyallerini esas alın.
 - Bu bilgiler yalnızca sınav için değil, gerçek hayat içindir. Mümkünse onaylı bir ilk yardım kursuna katılarak uygulamalı eğitim alın; temel yaşam desteği ve kanama kontrolü ancak uygulamayla kalıcı bir beceriye dönüşür.
+
+**Sınav ipucu:** Olumsuz köklü sorularda her seçeneğin yanına D/Y yazarak ilerlemek, "yapılmamalıdır" ifadesini gözden kaçırma riskini azaltır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; Sağlık Bakanlığının kamuya açık ilk yardım eğitim içerikleri ve İlk Yardım Yönetmeliği çerçevesindeki temel uygulamalar, Avrupa Resüsitasyon Konseyi'nin yaygın kabul gören temel yaşam desteği önerileri, AFAD'ın kamuya açık afet bilinci içerikleri, yangın sınıflarına ilişkin TS EN 2 standardı ve KBRN korunmasına ilişkin genel kabul görmüş, kamuya açık temel bilgiler esas alınarak özgün olarak hazırlanmıştır. Herhangi bir operasyonel veya gizli bilgi içermez. İlk yardım önerileri bilimsel gelişmelere göre güncellenebileceğinden uygulamada güncel resmî rehberler esas alınmalıdır.

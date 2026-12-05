@@ -39,6 +39,8 @@ E) Adaba uyan sürücünün kurallara uyması gerekmez.
 A seçeneği iki kavramın özelliklerini yer değiştirerek vermiştir. Kural ve adap karşıt değil, tamamlayıcıdır (C yanlış). Adap, kuralların uygulanış biçimini iyileştirir; kurallara uymanın yerini tutmaz (E yanlış), gereksiz de değildir (D yanlış). **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Kural ile adap sorularında kuralın yazılı, yaptırımlı ve asgari; adabın ise çoğunlukla yazısız, iç denetime dayalı ve ideal olduğunu hatırlayın; ikisi birbirini tamamlar.
+
 ## 2. Trafik Adabının Temel Değerleri
 
 Trafik adabı, toplumun genel ahlaki değerlerinin trafikteki yansımasıdır. Sınavlarda bir davranış verilip bunun hangi değerle ilgili olduğu sıkça sorulur. Bu nedenle her değeri tanımı ve tipik örnekleriyle birlikte öğrenmek gerekir.
@@ -91,6 +93,8 @@ Işık yeşile döner dönmez korna çalmak sabrın değil, **sabırsızlığın
 **Empati** "onun yerinde olsam" diye düşünmektir (anlama); **hoşgörü** başkasının hatasını anlayışla karşılamaktır (kabul); **sabır** beklemeye katlanmaktır (zaman); **saygı** başkasının hakkını gözetmektir (hak). Sorudaki davranışın vurgusuna bakın: "yerine koyarak" ifadesi empatiyi, "hata yapan" ifadesi hoşgörüyü, "beklemek" sabrı, "hakkını gözetmek" saygıyı işaret eder. Bir davranış birden çok değerle ilişkili olabilir; seçeneklerde en doğrudan ilişkili olanı arayın.
 :::
 
+**Sınav ipucu:** Değer eşleştirme sorularında davranışın değeri yansıtıp yansıtmadığına bakın; "yeşil ışıkta hemen korna" gibi davranışlar bir değerin ihlalidir.
+
 ## 3. Sürücü Davranışını Etkileyen İnsan Faktörleri
 
 Trafik kazalarının büyük çoğunluğunda belirleyici etken **insan hatasıdır.** Araç ve yol kusurları da kazaya katkıda bulunabilir; ancak dikkatsizlik, hız, kurallara uymama, yorgunluk ve öfke gibi insan kaynaklı etkenler başı çeker. Bu nedenle trafik adabı, yalnızca nezaket değil, doğrudan **güvenlik** meselesidir.
@@ -111,6 +115,22 @@ Yorgunluk tepki süresini uzatır, dikkati azaltır ve **mikro uykulara** (birka
 ### Stres, acele ve öfke
 
 İş, aile veya ekonomik kaygılar sürücünün trafiğe stresli girmesine yol açabilir. **Acele etmek**, öfkeyi artıran en önemli etkenlerden biridir. Bunun en basit çözümü yolculuğa **zamanında ve yeterli süre ayırarak** çıkmaktır. Sıkışık trafikte geç kalacağını düşünen sürücü sabırsızlaşır, risk alır ve diğer sürücülerin hatalarına aşırı tepki verir.
+
+:::ornek Örnek 3 — Vaka / senaryo
+Gece boyunca uzun yol yapan bir sürücü, sık sık esnediğini, göz kapaklarının ağırlaştığını ve son birkaç kilometreyi hatırlamadığını fark ediyor. Varacağı yere yaklaşık bir saatlik yolu kalmıştır.
+
+Bu sürücünün yapması gereken en doğru davranış aşağıdakilerden hangisidir?
+
+A) İlk güvenli yerde durup dinlenmek, gerekirse uyumak
+B) Camı açıp müziğin sesini yükselterek yola devam etmek
+C) Bir an önce varmak için hızını artırmak
+D) Kahve içerek yola ara vermeden devam etmek
+E) Dörtlü ikaz lambasını yakarak emniyet şeridinde yola devam etmek
+---
+Esneme, göz kapaklarında ağırlık ve son kilometreleri hatırlamama **yorgunluk ve mikro uyku** belirtileridir. Yorgunluğun tek gerçek çözümü **dinlenmek ve uyumaktır**; bu da sorumluluk değerinin gereğidir. Cam açmak, yüksek sesli müzik (B) ya da kahve (D) uyanıklığı yalnızca kısa süre ve sınırlı ölçüde etkiler, mikro uyku riskini ortadan kaldırmaz. Hızı artırmak (C) riski büyütür. Emniyet şeridi (E) seyir için kullanılmaz. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** İnsan faktörü sorularında yorgunluğun tek çözümünün dinlenmek olduğunu, cam açmak ya da müzik gibi önlemlerin yetersiz kaldığını unutmayın.
 
 ## 4. Saldırgan Sürüş ve Öfke Yönetimi
 
@@ -145,6 +165,22 @@ Saldırgan sürüş zamanla trafikte **"trafik öfkesi"** denilen, sözlü ve fi
 "Haklıysam geri adım atmam" düşüncesi trafikte tehlikelidir. Haklı olmak, saldırgan bir davranışa saldırganlıkla karşılık vermeyi meşrulaştırmaz. Sınavda saldırgan sürücüyle ilgili sorularda "karşılık vermek", "uyarmak için fren yapmak", "inip konuşmak" gibi seçenekler çeldiricidir; doğru cevap **sakin kalmak, yol vermek ve uzaklaşmaktır.**
 :::
 
+:::ornek Örnek 4 — Vaka / senaryo
+Şehirlerarası yolda hız sınırına uyarak sol şeritte bir aracı sollamakta olan sürücünün arkasına başka bir araç çok yaklaşmış, sürekli selektör yapmaktadır.
+
+Sürücünün bu durumda göstermesi gereken en uygun davranış aşağıdakilerden hangisidir?
+
+A) Hız sınırına uyduğu için sol şeritte kalmayı sürdürmek ve yol vermemek
+B) Arkadaki sürücüyü uyarmak için kısa bir fren yapmak
+C) Aynadan göz teması kurarak el işaretiyle tepkisini göstermek
+D) Arkadaki aracın geçmesini zorlaştırmak için hızını artırmak
+E) Sollamayı güvenle tamamlayıp sağ şeride geçerek yol vermek ve mesafeyi açmak
+---
+Saldırgan davranış karşısında doğru tutum **karşılık vermemek, güvenli biçimde yol vermek ve uzaklaşmaktır**. Sollamayı tamamlayıp sağ şeride dönmek hem şerit disiplinine uygundur hem de gerginliği bitirir. A, "haklıysam geri adım atmam" düşüncesinin ürünüdür ve gerginliği sürdürür. B'deki "ders verme" amaçlı fren arkadan çarpmaya yol açabilir. C, göz teması ve el hareketiyle tartışmayı büyütür. D ise yarış ve saldırgan sürüş örneğidir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Saldırgan sürücüyle ilgili sorularda "karşılık vermek", "ders vermek için fren yapmak" ve "göz teması kurmak" içeren seçenekler her zaman yanlıştır.
+
 ## 5. Korunmasız Yol Kullanıcılarına Karşı Davranış
 
 **Yayalar, çocuklar, yaşlılar, engelliler, bisiklet ve motosiklet kullanıcıları** trafikte araç içindeki sürücülere göre çok daha korunmasızdır; bir çarpışmada ağır yaralanma olasılıkları yüksektir. Trafik adabı, güçlü olanın (araç sürücüsü) zayıf olanı korumasını gerektirir.
@@ -167,7 +203,7 @@ Saldırgan sürüş zamanla trafikte **"trafik öfkesi"** denilen, sözlü ve fi
 
 Bisikletli ve motosikletlileri sollarken **geniş yan mesafe** bırakılır; bu kullanıcılar rüzgâr, çukur veya kaygan zemin nedeniyle beklenmedik biçimde yalpalayabilir. Sağa dönüşlerde sağdan gelen bisikletli ve motosikletliler kontrol edilir. Park edilmiş araçtan inerken kapı açılmadan önce aynadan ve omuz üstünden arkaya bakılır; aniden açılan kapı bisikletli için ölümcül olabilir.
 
-:::ornek Örnek 3 — Durum değerlendirme
+:::ornek Örnek 5 — Durum değerlendirme
 Trafik ışıklarının bulunmadığı bir yaya geçidine yaklaşan sürücü, kaldırımda karşıya geçmek için bekleyen yaşlı bir kişiyi görüyor.
 
 Sürücünün en doğru davranışı aşağıdakilerden hangisidir?
@@ -180,6 +216,8 @@ E) Yayanın arkasından dolaşmak için şerit değiştirmek
 ---
 Yaya geçidinde **öncelik yayanındır**; bu öncelik yayanın geçide adım atmasını beklemez, geçmek üzere bekleyen yaya için de sürücü yavaşlar ve durur. Korna ve selektör (B, C) yayayı korkutur ve sindirir; şerit değiştirip dolaşmak (E) karşıdaki şeritten gelen araçlar için yayayı daha büyük tehlikeye atar. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Korunmasız yol kullanıcısı sorularında öncelik yayadadır; yaya geçidinde bekleyen yaya için de durulur, korna ve selektörle yaya acele ettirilmez.
 
 ## 6. Günlük Sürüşte Adap: Korna, Selektör, Far, Sinyal ve Şerit
 
@@ -194,7 +232,7 @@ Yaya geçidinde **öncelik yayanındır**; bu öncelik yayanın geçide adım at
 
 **Emniyet şeridi**, otoyol ve bölünmüş yollarda **arızalı araçlar ile ambulans, itfaiye, polis gibi acil durum araçlarının** kullanımına ayrılmıştır. Trafik sıkışıklığında emniyet şeridinden ilerlemek hem kural ihlalidir hem de trafik adabına aykırıdır; en önemli sakıncası **acil durum araçlarının geçişini engellemesidir.** Bir yaralıya ulaşmaya çalışan ambulansın emniyet şeridini dolu bulması, birinin hayatına mal olabilir.
 
-:::ornek Örnek 4 — Sonuç
+:::ornek Örnek 6 — Sonuç
 Yoğun trafikte bazı sürücülerin emniyet şeridini kullanarak ilerlemesinin **en önemli** sakıncası aşağıdakilerden hangisidir?
 
 A) Araçların yakıt tüketiminin artması
@@ -206,6 +244,8 @@ E) Lastiklerin daha çabuk aşınması
 Emniyet şeridi, acil durum araçları ve arızalı araçlar için ayrılmıştır. Bu şeridin işgal edilmesi, ambulans ve itfaiye gibi araçların olay yerine ulaşmasını geciktirir; bu da can kaybına yol açabilir. Diğer seçenekler ya önemsiz ya da konuyla ilgisiz sonuçlardır; D ise bir sakınca değildir. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Korna, selektör ve far sorularında meşru kullanım (tehlikeyi önleme, göz kamaşmasını engelleme) ile sindirme amaçlı kullanımı ayırın.
+
 ## 7. Kaza Yerinde Davranış Adabı
 
 Bir kaza yerine rastlayan ya da yakınından geçen kişilerin davranışı da adap kapsamındadır:
@@ -214,6 +254,8 @@ Bir kaza yerine rastlayan ya da yakınından geçen kişilerin davranışı da a
 - Kaza yerinde toplanıp **yaralıların fotoğrafını ve videosunu çekmek**, sosyal medyada paylaşmak **insan onuruna ve mahremiyete** aykırıdır; ayrıca ilk yardım ve kurtarma çalışmalarını engeller.
 - Yardım etmek isteyen kişi önce **kendi güvenliğini** sağlar, **112**'yi arar, ilk yardım bilgisi varsa uygular, bilgisi yoksa yaralıyı gereksiz yere hareket ettirmez.
 - Olay yerinde kalabalık oluşturulmaz; sağlık ve güvenlik ekiplerinin çalışma alanı açık bırakılır.
+
+**Sınav ipucu:** Kaza yeri sorularında merakla yavaşlamanın yeni kazalara, fotoğraf çekmenin mahremiyet ihlaline yol açtığı sonuç biçiminde sorulur.
 
 ## 8. Çevreye Duyarlılık
 
@@ -225,6 +267,20 @@ Trafik adabı yalnızca insanlara değil, **çevreye** karşı da sorumluluk iç
 - Kısa mesafelerde yürümek, bisiklet ve toplu taşımayı tercih etmek trafik yoğunluğunu ve kirliliği azaltır.
 - Aracın düzenli bakımı (egzoz emisyon ölçümü dahil) çevreye duyarlılığın bir parçasıdır.
 
+:::ornek Örnek 7 — Olumsuz kök
+Aşağıdaki davranışlardan hangisi **çevreye duyarlılıkla bağdaşmaz?**
+
+A) Kısa mesafelerde yürümeyi ya da bisikleti tercih etmek
+B) Aracı park yerinde uzun süre rölantide çalışır durumda bekletmek
+C) Aracın egzoz emisyon ölçümünü zamanında yaptırmak
+D) Ani hızlanmalardan kaçınarak sakin ve dengeli sürmek
+E) Araç içindeki çöpleri bir torbada biriktirip uygun yere atmak
+---
+Gereksiz yere motoru rölantide çalıştırmak **hava kirliliğini ve yakıt tüketimini** artırır; bu nedenle çevreye duyarlılıkla bağdaşmaz. Kısa mesafede yürümek ya da bisiklete binmek (A) trafik yoğunluğunu ve kirliliği azaltır. Emisyon ölçümü (C) düzenli bakımın parçasıdır. Ani hızlanmalardan kaçınmak (D) hem yakıt tüketimini hem emisyonu düşürür. Çöpleri araçta biriktirip uygun yere atmak (E), yola çöp atmanın doğru alternatifidir. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Çevre sorularında rölanti, ani hızlanma, çöp atma ve yüksek ses olumsuz; yürüme, toplu taşıma ve düzenli bakım olumlu davranışlardır.
+
 ## 9. Trafikte İletişim
 
 Trafikte sürücüler birbirleriyle konuşamaz; iletişim **sinyal, far, el işareti, aracın konumu ve hızı** üzerinden kurulur. Doğru iletişim belirsizliği azaltır, belirsizliğin azalması da hem kazayı hem gerginliği önler.
@@ -233,7 +289,7 @@ Trafikte sürücüler birbirleriyle konuşamaz; iletişim **sinyal, far, el işa
 - Yol verene el işaretiyle **teşekkür etmek**, hata yaptığında **özür dilemek** gerginliği azaltır ve olumlu bir trafik ortamı yaratır.
 - Yolcuların uyarılarını dikkate almak da iletişimin parçasıdır: Yolcuların uyarısına rağmen hız yapmaya devam eden sürücü **başkalarının güvenliğine ve isteğine saygısızlık** etmiş olur.
 
-:::ornek Örnek 5 — Öncüller
+:::ornek Örnek 8 — Öncüller
 Aşağıdaki ifadelerden hangileri trafikte öfke yönetimiyle ilgili **doğru** önerilerdir?
 
 I. Diğer sürücülerin hatalarını kişisel algılamamak
@@ -250,7 +306,7 @@ E) I, II, III ve IV
 I, II ve III öfkeyi azaltan ya da öfkenin sürüşe yansımasını engelleyen doğru önerilerdir. IV ise öfkeyi artırır, tartışmanın kavgaya dönüşme riskini doğurur; trafikte öfke "boşaltılmaz", **yönetilir.** **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Davranış yorumu
+:::ornek Örnek 9 — Davranış yorumu
 Bir sürücü, trafik kurallarını yalnızca trafik polisinin ve denetleme kameralarının bulunduğu yerlerde uygulamakta, denetim olmayan yerlerde hız sınırını aşmaktadır.
 
 Bu sürücünün davranışı en çok aşağıdakilerden hangisinin eksikliğini gösterir?
@@ -263,6 +319,8 @@ E) Yol bilgisinin
 ---
 Sürücü kuralları **bilmektedir**; çünkü denetim olan yerde uygulamaktadır. Bu nedenle bilgi ve beceri eksikliği (A, B, D, E) söz konusu değildir. Eksik olan, kurallara cezadan korktuğu için değil doğru olduğu için uyma, yani **iç denetimdir.** Trafik adabının temel hedefi de bu iç denetimi kazandırmaktır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** İletişim sorularında sinyalin zamanında verilmesi, teşekkür ve özür işaretleri ile yolcu uyarılarının dikkate alınması doğru davranış olarak beklenir.
 
 ## 10. Özet Tablo
 
@@ -289,6 +347,8 @@ Sürücü kuralları **bilmektedir**; çünkü denetim olan yerde uygulamaktadı
 **Kural asgariyi, adap ideali gösterir.** Trafik adabının anahtarı **empatidir**: Kendini yayanın, bisikletlinin, yaşlının, yeni sürücünün yerine koyan sürücü; sabırlı, saygılı ve hoşgörülü olur. Öfkeye öfkeyle değil, **sakinlik ve mesafeyle** karşılık ver. Emniyet şeridi bir **hayat şerididir.**
 :::
 
+**Sınav ipucu:** Özet tablodaki davranış – değer eşleşmeleri en sık soru tipinin doğrudan kaynağıdır; tabloyu davranıştan değere ve değerden davranışa iki yönlü çalışın.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **Davranış → değer eşleştirme:** En sık soru tipidir. Davranışın değeri **yansıttığını mı** yoksa **ihlal ettiğini mi** dikkatle belirleyin. Bazı sorular "hangi değerle bağdaşmaz?" biçiminde sorulur.
@@ -298,6 +358,8 @@ Sürücü kuralları **bilmektedir**; çünkü denetim olan yerde uygulamaktadı
 5. **Öncüllü sorular:** Her öncülü ayrı değerlendirin; "trafik adabına uygun" ve "uygun değil" ifadelerini karıştırmayın.
 
 Trafik adabı soruları genellikle sağduyuyla çözülebilir görünse de dikkatsiz okuma nedeniyle puan kaybedilen bir alandır. Soru kökündeki **olumsuz ifadeleri** (değildir, aykırıdır, bağdaşmaz, önerilmez) mutlaka işaretleyin.
+
+**Sınav ipucu:** Kısmen doğru görünen seçenekler arasında en güvenli, en sakin ve başkalarının hakkını en çok gözeten seçeneği işaretleyin.
 
 :::dayanak Kaynak ve dayanak
 MEB sürücü kursu "Trafik Adabı" ders içeriği ile 2918 sayılı Karayolları Trafik Kanunu ve Karayolları Trafik Yönetmeliği'nin ilgili genel hükümleri esas alınarak, trafik psikolojisi alanındaki genel kabul görmüş bilgiler doğrultusunda özgün olarak hazırlanmıştır. Bu metinde geçen davranışlardan kural ihlali niteliği taşıyanların yaptırımları için güncel mevzuat esas alınmalıdır.

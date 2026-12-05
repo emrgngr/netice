@@ -33,6 +33,8 @@ Sınav metinleri toplumsal ve resmî konular içerdiğinden **Çince kökenli ke
 - **Kelimeyi eşiyle öğrenin.** Zıt anlamlı çiftler (사다 / 팔다, 안전 / 위험) ve aynı heceyi paylaşan aileler (학생 / 학교 / 대학 / 과학) birlikte daha kolay hatırlanır.
 - **Kelimeyi kalıbıyla öğrenin.** 시험을 보다 (sınava girmek), 약을 먹다 (ilaç almak), 사진을 찍다 (fotoğraf çekmek), 감기에 걸리다 (grip olmak) gibi birliktelikler tek tek kelimelerden daha kullanışlıdır.
 
+**Sınav ipucu:** Bilmediğiniz bir kelimenin yerli Korece mi, Çince kökenli mi, yoksa yabancı kökenli mi olduğunu tahmin edin; Çince kökenli kelimeler heceye, yabancı kökenliler sesli okumaya dayanarak çoğu zaman çözülebilir.
+
 ## 2. Çince Kökenli Heceler: Bilinmeyen Kelimeyi Çözmenin Anahtarı
 
 Aşağıdaki tablo, sınav metinlerinde en sık karşılaşılan Çince kökenli heceleri ve bunlarla kurulan kelimeleri verir. Aynı Hangul hecesinin birden fazla Çince karaktere karşılık gelebileceğini unutmayın; anlamı belirleyen, kelimenin bütünüdür.
@@ -82,6 +84,20 @@ E) büyükelçilik / meclis
 ---
 Kelimeleri hecelerine ayıralım: 대사관 = 대사 (büyükelçi) + **관** (bina, kurum binası) → büyükelçilik. 법원 = **법** (hukuk) + **원** (kurum) → mahkeme. Cümlenin sonundaki 변호사 (avukat) da hukukla ilgili bir yeri, yani mahkemeyi doğrular. E'deki "meclis" Korecede 국회'dir; A'daki belediye 시청, hastane 병원; C'deki müze 박물관, karakol 경찰서; D'deki üniversite 대학'tır. Cümle: *Uri hyeong-eun daesagwan-eseo ilhago, nunaneun beobwon-eseo byeonhosaro ilhaeyo.* — "Ağabeyim büyükelçilikte çalışıyor, ablam da mahkemede avukat olarak çalışıyor." **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 2 — Türkçe → Korece çeviri (heceden kelime)
+"Havalimanında pasaportumu kaybettim." cümlesinin Korece karşılığı hangisidir?
+
+A) 공항에서 여권을 찾았어요.
+B) 항구에서 여권을 잃어버렸어요.
+C) 공항에서 지갑을 잃어버렸어요.
+D) 공항에서 여권을 잃어버릴 거예요.
+E) 공항에서 여권을 잃어버렸어요.
+---
+Kelimeler: 공항 *gonghang* = 공 (hava, boşluk) + **항** (liman) → havalimanı; 여권 *yeogwon* "pasaport"; 잃어버리다 "kaybetmek". Yer eki 에서 eylemin yapıldığı yeri, -었어요 geçmiş zamanı verir: *Gonghang-eseo yeogwoneul ireobeoryeosseoyo.* A "buldum" diyerek fiili tersine çevirir. B'deki 항구 *hanggu* da 항 hecesini taşır ama "liman (deniz limanı)" demektir; aynı heceyi paylaşan kelimeler sınavda bu şekilde çeldirici yapılır. C'de nesne "cüzdan" (지갑) olmuştur. D zamanı geleceğe taşır ("kaybedeceğim"). **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Ortak heceyi bilmek çözüm getirir ama tek başına yetmez: 공항/항구, 병원/법원 gibi bir heceyi paylaşan kelimeler çeldirici olarak verilir. Heceden çıkardığınız anlamı mutlaka cümlenin bağlamıyla doğrulayın.
 
 ## 3. Tematik Çekirdek Kelimeler
 
@@ -197,7 +213,7 @@ Korecede "ağabey" ve "abla" kavramları, **konuşanın erkek mi kadın mı oldu
 
 Öteki akrabalık adları: 아버지 / 아빠 (baba / babacığım), 어머니 / 엄마 (anne / anneciğim), 부모님 (anne baba), 할아버지 / 할머니 (büyükbaba / büyükanne), 남편 / 아내 (koca / karı), 아들 / 딸 (oğul / kız evlat), 삼촌 (amca), 이모 (teyze), 고모 (hala).
 
-:::ornek Örnek 2 — Akrabalık adı ve konuşanın cinsiyeti
+:::ornek Örnek 3 — Akrabalık adı ve konuşanın cinsiyeti
 Bir kadın konuşanın "Ağabeyim bir hastanede hemşire olarak çalışıyor." cümlesinin en uygun Korece karşılığı hangisidir?
 
 A) 형은 병원에서 의사로 일해요.
@@ -208,6 +224,20 @@ E) 언니는 병원에서 환자로 있어요.
 ---
 Konuşan kadın olduğu için "ağabey" **오빠**'dır; A'daki 형 erkek konuşanın kullandığı biçimdir (A ayrıca "doktor" der). D'deki 누나 ve E'deki 언니 "abla" anlamındadır. "Hastane" **병원**, "hemşire" **간호사**'dır; B'deki 약국 "eczane"dir. E'deki 환자 "hasta" demektir. Cümle: *Oppaneun byeongwon-eseo ganhosaro ilhaeyo.* **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 4 — Eş anlam
+"정부는 내년부터 세금을 **인상할** 계획이다." cümlesindeki 인상하다 kelimesine anlamca en yakın kelime hangisidir?
+
+A) 내리다
+B) 없애다
+C) 올리다
+D) 나누다
+E) 모으다
+---
+인상 *insang* = 인 (çekmek) + **상** (yukarı) → "artırma, yükseltme (fiyat, vergi, ücret)"; 인상하다 "artırmak, zam yapmak" demektir. Yerli Korece eş anlamlısı **올리다** "yükseltmek, artırmak"tır: 세금을 올리다. Cümle: "Hükümet gelecek yıldan itibaren vergileri artırmayı planlıyor." A (내리다 "indirmek") zıt anlamlıdır ve Çince kökenli karşılığı 인하하다'dır; 인상/인하 çifti sınavda sık sorulur. B "kaldırmak", D "bölmek, paylaştırmak", E "toplamak, biriktirmek" anlamındadır. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Tematik kelimeleri hem Çince kökenli hem yerli Korece karşılıklarıyla öğrenin (인상하다 = 올리다, 증가하다 = 늘다, 감소하다 = 줄다); haber metinlerinde Çince kökenli, günlük dilde yerli kelime kullanılır ve eş anlam soruları bu eşleşmeye dayanır.
 
 ## 4. Fiiller: Ad + 하다, Ad + 되다 ve Zıt Çiftler
 
@@ -252,6 +282,20 @@ Ayrıca 일하다 (çalışmak), 운동하다 (spor yapmak), 요리하다 (yemek
 
 **Türkçede tek kelimeyle, Korecede ayrı kelimelerle söylenenler:** "açmak" kapı ve pencere için **열다**, ışık ve cihaz için **켜다**; "giymek" üst ve alt giysi için **입다**, ayakkabı ve çorap için **신다**, şapka ve gözlük için **쓰다**, saat ve yüzük için **차다 / 끼다**; "almak" satın almak anlamında **사다**, kabul etmek anlamında **받다**, yanına almak anlamında **가지다**. Çeviri sorularında bu ayrımlar sık kullanılır.
 
+:::ornek Örnek 5 — Zıt anlam (fiil çifti)
+"이 가게는 오전 아홉 시에 문을 **열어요**." cümlesindeki fiilin zıt anlamlısıyla kurulan seçenek hangisidir?
+
+A) 이 가게는 밤 열 시에 문을 닫아요.
+B) 이 가게는 밤 열 시에 문을 나가요.
+C) 이 가게는 밤 열 시에 문을 꺼요.
+D) 이 가게는 밤 열 시에 문을 시작해요.
+E) 이 가게는 밤 열 시에 문을 들어가요.
+---
+문을 열다 "kapıyı açmak, (dükkân) açılmak" deyiminin zıttı **문을 닫다** "kapıyı kapatmak, (dükkân) kapanmak"tır: "Bu dükkân gece saat onda kapanır." C'deki 끄다 "kapatmak" yalnız ışık, televizyon gibi **elektrikli** şeyler için kullanılır ve zıttı 켜다'dır; kapı için kullanılamaz. B (나가다 "dışarı çıkmak") ve E (들어가다 "içeri girmek") yer değiştirme fiilleridir, 문을 nesnesiyle bu anlamı vermez. D (시작하다 "başlamak") nesne olarak 문'u almaz. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Fiil çiftlerini nesneleriyle birlikte öğrenin: 문을 열다/닫다, 불을 켜다/끄다, 옷을 입다/벗다, 신발을 신다/벗다. Türkçede tek fiille söylenen "açmak, kapatmak, çıkarmak" Korecede nesneye göre değişir.
+
 ## 5. Sıfatlar: Zıt Çiftler, Sıcaklık ve Tat
 
 | Sıfat | Zıt anlamlısı |
@@ -289,6 +333,20 @@ Türkçedeki "sıcak" ve "soğuk", Korecede **neyin** sıcak ya da soğuk olduğ
 :::dikkat Sık yapılan hata: Türkçedeki tek kelimeyi Korecede tek kelime sanmak
 Türkçede tek kelimeyle söylenen birçok kavram Korecede bağlama göre ayrı kelimeler alır. "Sıcak": hava için 덥다, nesne için 뜨겁다. "Soğuk": hava için 춥다, nesne için 차갑다. "Acı": biber için 맵다, ilaç için 쓰다. "Açmak": kapı için 열다, ışık için 켜다. "Giymek": giysi için 입다, ayakkabı için 신다, şapka ve gözlük için 쓰다. "Ağabey": erkek konuşan için 형, kadın konuşan için 오빠. Çeviri sorularında çeldirici şık çoğu zaman yakın anlamlı ama bağlama uymayan kelimeyi kullanır.
 :::
+
+:::ornek Örnek 6 — Boşluk doldurma (tat sıfatı)
+이 떡볶이는 고추장을 많이 넣어서 너무 ____. 물 좀 주세요.
+
+A) 싱거워요
+B) 시원해요
+C) 써요
+D) 차가워요
+E) 매워요
+---
+Cümlenin ilk kısmı nedeni verir: "Bu tteokbokkiye çok fazla gochujang (acı biber salçası) konduğu için çok ____." Ardından su istenmektedir; bağlam biber acısını gösterir: **맵다** → **매워요** "acı, yakıcı". C'deki 쓰다 → 써요 da Türkçede "acı" diye çevrilir, ancak ilaç ve kahve gibi **buruk acılık** için kullanılır, biber için değil. A (싱겁다 "tatsız, az tuzlu") bağlamla çelişir. B (시원하다 "serin, ferahlatıcı") ve D (차갑다 "soğuk") sıcaklık bildirir; ayrıca D yiyecek için kullanılabilse de biber salçası bağlamına uymaz. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Sıcaklık ve tat sorularında önce neyin nitelendiğine bakın: hava için 덥다/춥다, nesne için 뜨겁다/차갑다; biber için 맵다, ilaç ve kahve için 쓰다. Bağlamdaki tek bir kelime (고추장, 약, 날씨) doğru şıkkı belirler.
 
 ## 6. Sayılar ve Sayma Sözcükleri
 
@@ -342,7 +400,7 @@ Türkçede büyük sayılar **üçerli** basamaklarla (bin, milyon, milyar) grup
 
 **Dönüştürme yöntemi:** Sayıyı sağdan **dörderli** gruplara ayırın: 35.000 → 3|5000 → 삼만 오천; 1.200.000 → 120|0000 → 백이십만; 25.000.000 → 2500|0000 → 이천오백만. Korecede 만, 십, 백 ve 천 önüne genellikle 일 (bir) konmaz: 10.000 = **만** (일만 değil), 1.000 = **천**.
 
-:::ornek Örnek 3 — Büyük sayılar
+:::ornek Örnek 7 — Büyük sayılar
 "이 도시의 인구는 약 삼백오십만 명이에요." cümlesine göre şehrin nüfusu yaklaşık kaçtır?
 
 A) 350.000
@@ -354,7 +412,7 @@ E) 350.000.000
 Sayıyı parçalayalım: 삼백오십 = 350; 만 = 10.000. Dolayısıyla 삼백오십만 = 350 × 10.000 = **3.500.000** (üç milyon beş yüz bin). A (350.000) 삼십오만 olurdu; C (35.000.000) 삼천오백만; D (3.050.000) 삼백오만; E (350.000.000) 삼억 오천만 olurdu. 약 "yaklaşık", 인구 "nüfus", 명 "kişi" sayma sözcüğüdür. Cümle: *I dosi-ui inguneun yak sambaegosimman myeong-ieyo.* — "Bu şehrin nüfusu yaklaşık üç buçuk milyondur." **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 4 — Sayma sözcükleri ve saat
+:::ornek Örnek 8 — Sayma sözcükleri ve saat
 "Dün saat ikide kütüphaneye gittim ve üç saat ders çalıştım." cümlesinin en uygun Korece karşılığı hangisidir?
 
 A) 어제 이 시에 도서관에 가서 삼 시간 공부했어요.
@@ -365,6 +423,8 @@ E) 내일 두 시에 도서관에 가서 세 시간 동안 공부할 거예요.
 ---
 Saat (… 시) ve süre olarak saat (… 시간) **yerli sayılarla** söylenir: saat iki **두 시**, üç saat **세 시간**. A'da Çince kökenli sayılar (이 시, 삼 시간) kullanılmıştır; bu yanlıştır. C'de "saat" ile "süre" yer değiştirmiştir ("iki saat gidip saat üçte çalıştım"). D'deki 2일 "ayın ikisi" demektir. E'de zaman yanlıştır: 내일 "yarın", gelecek zaman. B'deki 동안 "boyunca" anlamındadır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Sayı sorularında sayı sistemini sayma sözcüğü belirler: saat (시), adet (개), kişi (명), yaş (살) yerli Korece sayı; dakika (분), tarih (일), para (원), ay (월) Çince kökenli sayı ister. Büyük sayılarda 만 (10.000) birimini Türkçeye dönüştürürken dört basamak kaydırın.
 
 ## 7. Zaman İfadeleri ve Zarflar
 
@@ -425,7 +485,7 @@ Bu zarflar cümle başında gelir ve iki cümle arasındaki mantıksal ilişkiyi
 | 결국 | sonunda | sonuç |
 | 특히 | özellikle | vurgu |
 
-:::ornek Örnek 5 — Bağlam ve zarf
+:::ornek Örnek 9 — Bağlam ve zarf
 환경 오염이 점점 심각해지고 있어요. ____ 많은 나라들이 재활용을 늘리고 플라스틱 사용을 줄이려고 노력하고 있어요.
 
 A) 그런데
@@ -436,6 +496,8 @@ E) 또는
 ---
 Birinci cümle bir **sorunu** ortaya koyar: "Çevre kirliliği giderek ciddileşiyor." İkinci cümle bu soruna karşı alınan **önlemleri** anlatır: "Pek çok ülke geri dönüşümü artırmaya ve plastik kullanımını azaltmaya çalışıyor." İki cümle arasındaki ilişki **sebep–sonuç**tur: **그래서** ("bu yüzden"). A (그런데 "ama") ve B (그래도 "yine de") zıtlık kurar; anlam bozulur. C (예를 들면 "örneğin") ikinci cümleyi birincinin örneği yapardı; oysa ikinci cümle bir örnek değil, bir tepkidir. E (또는 "ya da") seçenek bildirir. Kelimeler: 환경 오염 çevre kirliliği, 심각하다 ciddi, 재활용 geri dönüşüm, 늘리다 artırmak, 줄이다 azaltmak, 노력하다 çaba göstermek. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** 그래서 (sonuç), 그런데 (karşıtlık/konu değişimi), 그래도 (yine de), 그러니까 (bu yüzden, öyleyse) bağlaçlarında boşluktan önceki ve sonraki cümlenin ilişkisine bakın; 전혀, 별로 gibi zarfların olumsuz yüklem istediğini unutmayın.
 
 ## 8. Günlük Hayatın Kalıp İfadeleri
 
@@ -470,7 +532,7 @@ Kalıp ifadeler, kelime kelime çevrildiğinde anlamını yitiren, belirli durum
 Bu iki ifadenin farkı **kimin gittiğinde** saklıdır. 가세요 "gidin" anlamındaki 가다'dan gelir: **giden** kişiye söylenir ("esenlikle gidin" — güle güle). 계세요 "kalın, bulunun" anlamındaki 계시다'dan gelir: **kalan** kişiye söylenir ("esenlikle kalın" — hoşça kalın). Kafeden çıkan müşteri çalışana 안녕히 계세요 der; çalışan müşteriye 안녕히 가세요 der. İki kişi de ayrılıyorsa her ikisi de 안녕히 가세요 der. Benzer biçimde 잘 먹겠습니다 (yemekten **önce**, gelecek zaman -겠-) ile 잘 먹었습니다 (yemekten **sonra**, geçmiş zaman -었-) ayrımı da zaman ekinden çıkarılır.
 :::
 
-:::ornek Örnek 6 — Kalıp ifade ve durum
+:::ornek Örnek 10 — Kalıp ifade ve durum
 Misafir olarak gittiğiniz evde akşam yemeğini bitirdiniz ve ev sahibine teşekkür etmek istiyorsunuz. Ardından evden ayrılırken ev sahibine veda edeceksiniz. Hangi seçenekte söylenecek iki ifade sırasıyla doğru verilmiştir?
 
 A) 잘 먹겠습니다 / 안녕히 가세요
@@ -481,6 +543,8 @@ E) 수고하세요 / 처음 뵙겠습니다
 ---
 Yemek **bittikten sonra** söylenen ifade geçmiş zamanlı **잘 먹었습니다**'dır; A'daki 잘 먹겠습니다 yemeğe başlarken söylenir. Siz evden **ayrılan**sınız, ev sahibi **kalan** kişidir; kalana **안녕히 계세요** denir. C'deki 안녕히 가세요'yi ev sahibi size söyler. D'deki 많이 드세요 ikram eden ev sahibinin sözüdür. E'deki 처음 뵙겠습니다 ilk tanışmada söylenir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Kalıp ifadelerde konuşanın ayrılan mı kalan mı olduğuna dikkat edin: 안녕히 가세요 ayrılana, 안녕히 계세요 kalana söylenir. 잘 먹겠습니다 yemekten önce, 잘 먹었습니다 yemekten sonra kullanılır.
 
 ## 9. Eş Sesli Kelimeler ve Bağlamdan Anlam Çıkarma
 
@@ -503,7 +567,7 @@ Korecede aynı biçimde yazılıp okunan, ama anlamı farklı olan pek çok keli
 
 Eş sesli kelimelerde **ek ve fiil eşleşmesi** en güçlü ipucudur: 을/를 타다 "binmek", 이/가 타다 "yanmak"; 을/를 쓰다 bağlama göre "yazmak, kullanmak, takmak", 이/가 쓰다 "acı olmak".
 
-:::ornek Örnek 7 — Eş sesli kelime
+:::ornek Örnek 11 — Eş sesli kelime
 "어제 배를 너무 많이 먹어서 배가 아파요." cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Dün gemide çok yemek yediğim için midem bulanıyor.
@@ -514,6 +578,8 @@ E) Dün çok fazla yemek yemediğim için karnım ağrımıyor.
 ---
 Cümlede 배 iki kez ve iki farklı anlamda geçer. Birincisi **배를 먹어서**: nesne eki 를 ve 먹다 (yemek) fiiliyle "armut" anlamındadır. İkincisi **배가 아파요**: özne eki 가 ve 아프다 (ağrımak) ile "karın" anlamındadır. -아서/어서 sebep bildirir: "yediğim için". A'da 배 "gemi" olarak çevrilmiş ve yüklem değiştirilmiştir. C'de ikinci 배 "gemi" olarak alınmıştır. D'de sebep–sonuç ilişkisi ters çevrilmiştir. E olumsuzdur. Cümle: *Eoje baereul neomu mani meogeoseo baega apayo.* **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Eş sesli bir kelimeyle (배, 눈, 말, 차) karşılaştığınızda cümledeki yardımcı kelimeleri işaretleyin: 아프다 varsa 배 "karın", 먹다 varsa "armut", 타다 varsa "gemi"dir.
 
 ## 10. Özet Tablo
 
@@ -546,6 +612,8 @@ Cümlede 배 iki kez ve iki farklı anlamda geçer. Birincisi **배를 먹어서
 - **Eş seslide eke ve fiile bakın:** 배가 아파요 (karın), 배를 타요 (gemi).
 :::
 
+**Sınav ipucu:** Tabloyu Korece sütunu kapatarak Türkçeden Koreceye, ardından tersi yönde tekrar edin; sınavda kelime bilgisi çeviri sorularında da iki yönlü olarak ölçülür.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 Soru biçimi ve sayısı için güncel ÖSYM kılavuzu esas alınmalıdır; ancak Korece sınav oturumlarında kelime bilgisi genellikle şu biçimlerde sınanır:
@@ -563,6 +631,8 @@ Soru biçimi ve sayısı için güncel ÖSYM kılavuzu esas alınmalıdır; anca
 - Fiil ve sıfatları zıt eşiyle ve birlikte kullanıldığı ek ile öğrenin: 버스**를** 타다, 버스**에서** 내리다; 감기**에** 걸리다.
 - Sayıları her gün yüksek sesle okuyun: fiyatlar (만 원, 십만 원), nüfus (천만 명), saatler (세 시 십오 분).
 - Uygulamadaki hap bilgi kartlarıyla kalıp ifadeleri durum–ifade eşleşmesi biçiminde tekrar edin.
+
+**Sınav ipucu:** Kelime sorularında boşluktan sonra gelen eke dikkat edin: 을/를 varsa geçişli bir fiil, -하다 ile birleşebiliyorsa Çince kökenli bir isim gerekir. Sözcük türü uymayan şıkları anlamına bakmadan eleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Korecenin standart söz varlığı ve yazım kuralları ile yabancı dil olarak Korece öğretiminde genel kabul gören temel ve orta düzey (yaklaşık TOPIK I ve TOPIK II alt düzeylerine karşılık gelen) kelime kapsamı esas alınarak özgün olarak hazırlanmıştır. Okunuşlarda Güney Kore'nin resmî Latin harfli yazım sistemi (Revised Romanization) esas alınmıştır. Çince kökenli kelimelerin söz varlığı içindeki oranı kaynaklara göre farklılık gösterir; burada yalnızca genel eğilim belirtilmiştir. Sınav biçimine ilişkin bilgiler genel niteliktedir; soru sayısı, türü ve dağılımı için güncel ÖSYM kılavuzu esas alınmalıdır. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

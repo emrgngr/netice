@@ -31,6 +31,24 @@ Kıyas yasağının kapsamı **fail aleyhine** olan durumlarla sınırlıdır; �
 - Hapis cezasının ertelenmesi, koşullu salıverilme ve tekerrürle ilgili hükümler hariç, **infaz rejimine ilişkin hükümler derhal** uygulanır.
 - **Geçici veya süreli kanunlar**, yürürlükte bulundukları süre içinde işlenmiş suçlar hakkında uygulanmaya devam edilir. Örneğin olağanüstü bir dönem için çıkarılan ve belirli bir tarihte kendiliğinden yürürlükten kalkan bir kanun döneminde işlenen fiil, kanun yürürlükten kalktıktan sonra da o kanuna göre yargılanır.
 
+:::ornek Örnek 1 — Öncüllü
+TCK m. 7'deki zaman bakımından uygulama kurallarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?
+
+I. Suçun işlenmesinden sonra yürürlüğe giren kanun fiili suç olmaktan çıkarmışsa, verilmiş cezanın infazı ve kanuni sonuçları kendiliğinden kalkar.
+
+II. Lehe kanun belirlenirken önceki ve sonraki kanunun faile en elverişli hükümleri birleştirilerek uygulanabilir.
+
+III. Belirli bir süre için çıkarılan bir kanun, yürürlükte bulunduğu süre içinde işlenen suçlara, yürürlükten kalktıktan sonra da uygulanır.
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I ve III
+---
+Çözüm: Doğru cevap **E**. I, m. 7/1'in ikinci cümlesidir. III, geçici ve süreli kanunlara ilişkin m. 7/4 kuralıdır. II yanlıştır: Lehe kanun, her kanun somut olaya **bütün hükümleriyle ayrı ayrı** uygulanarak belirlenir; iki kanunun lehe hükümlerinden "üçüncü bir kanun" oluşturulamaz. II'yi içeren B, C ve D bu nedenle elenir; A ise III'ü dışarıda bıraktığı için eksiktir.
+:::
+
 ### Yer bakımından uygulama
 
 TCK **ülkesellik ilkesini** esas alır: Türkiye'de işlenen suçlar hakkında Türk kanunları uygulanır (m. 8). Fiilin kısmen veya tamamen Türkiye'de işlenmesi ya da neticenin Türkiye'de gerçekleşmesi hâlinde suç Türkiye'de işlenmiş sayılır. Türk kara ve hava sahaları ile Türk karasuları yanında açık denizde Türk deniz ve hava araçlarında işlenen suçlar da bu kapsamdadır. Türkiye'de işlenen bir suç nedeniyle yabancı ülkede hüküm verilmiş olsa bile **Türkiye'de yeniden yargılama** yapılır (m. 9).
@@ -43,6 +61,8 @@ TCK **ülkesellik ilkesini** esas alır: Türkiye'de işlenen suçlar hakkında 
 - **Kanunun bilinmemesi mazeret sayılmaz (m. 4/1):** Ancak kaçınılmaz bir hatayla fiilin haksızlık oluşturduğunu bilmeyen kişi istisnai olarak cezalandırılmaz (m. 30/4).
 - **Ceza sorumluluğunun şahsiliği (m. 20/1):** Kimse başkasının fiilinden dolayı sorumlu tutulamaz. Babanın suçu nedeniyle oğlun cezalandırılması mümkün değildir.
 - **Tüzel kişilerin sorumluluğu (m. 20/2):** Tüzel kişiler hakkında **ceza yaptırımı uygulanamaz**; ancak suç dolayısıyla kanunda öngörülen **güvenlik tedbiri niteliğindeki yaptırımlar** (faaliyet izninin iptali, müsadere, TCK m. 60) saklıdır. Tüzel kişinin faaliyeti çerçevesinde suç işleyen yöneticiler ve çalışanlar ise kişisel olarak cezalandırılır.
+
+**Sınav ipucu:** Kanunilik sorularında "yönetmelikle suç konulması", "aleyhe kıyas" ve "geriye yürüme" ifadelerini aykırılık sinyali olarak görün; lehe kıyasın mümkün olduğunu unutmayın.
 
 ## 2. Suçun Yapısı: Kanuni Tanım ve Manevi Unsur
 
@@ -81,7 +101,7 @@ Taksirle işlenen fiiller, **ancak kanunun açıkça belirttiği hâllerde** cez
 
 Bir fiilin, kasten işlenen suçun neticesinden daha ağır veya başka bir neticenin oluşmasına neden olması hâlinde, kişinin bu neticeden dolayı sorumlu tutulabilmesi için bu netice bakımından **en azından taksirle** hareket etmesi gerekir. Örneğin kasten yaralanan mağdurun bu yaralama sonucu ölmesi hâlinde fail, ölüm neticesi bakımından en azından taksirle hareket etmişse ağırlaşmış cezadan sorumlu tutulur. Ölüm, failin öngöremeyeceği tamamen olağanüstü bir olaydan kaynaklanmışsa (ör. hastaneye giderken ambulansın kaza yapması) fail ağır neticeden sorumlu tutulmaz.
 
-:::ornek Örnek 1 — Olası kast ve bilinçli taksir
+:::ornek Örnek 2 — Olası kast ve bilinçli taksir
 Bir sürücü, okul çıkışı öğrencilerle dolu bir caddede hız sınırının çok üstünde ilerlerken birine çarpabileceğini düşünmüş, ancak "Ben iyi şoförüm, bir şey olmaz" diyerek hızını korumuş ve bir öğrencinin ölümüne neden olmuştur. Sürücünün manevi unsuru bakımından hangisi **doğrudur**?
 
 A) Doğrudan kastla öldürme
@@ -92,6 +112,8 @@ E) Netice sebebiyle ağırlaşmış yaralama
 ---
 Sürücü neticeyi **öngörmüş**, fakat gerçekleşmesini istememiş ve becerisine güvenerek **olmayacağına inanmıştır**. Bu, TCK m. 22/3'teki **bilinçli taksirdir** ve taksirle öldürme cezası artırılır. Sürücü "çarparsa çarpsın" diyerek neticeyi kabullenmiş olsaydı olası kast (B) söz konusu olurdu. Neticeyi hiç öngörmeseydi basit taksir (D) olurdu. Ortada kasten işlenmiş bir yaralama olmadığı için E de yanlıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Kast-taksir ayrımında iki soru sorun: Fail neticeyi öngördü mü? Öngördüyse neticeyi kabullendi mi (olası kast) yoksa olmayacağına mı güvendi (bilinçli taksir)?
 
 ## 3. Hukuka Uygunluk Nedenleri
 
@@ -114,9 +136,36 @@ Saldırı sona ermişse artık meşru savunma değil, öç alma vardır. Öte ya
 
 **İlgilinin rızası (m. 26/2):** Kişinin **üzerinde mutlak surette tasarruf edebileceği** bir hakkına ilişkin olmak üzere, açıkladığı rızasına dayanılarak işlenen fiilden dolayı kimseye ceza verilmez. Mala zarar vermede malikin rızası geçerlidir; ancak **yaşam hakkı** üzerinde mutlak tasarruf yetkisi olmadığından rıza öldürme fiilini hukuka uygun hâle getirmez.
 
+:::ornek Örnek 3 — Kavram eşleştirme
+Aşağıdaki olaylar ile hukuka uygunluk nedenleri eşleştirilmiştir.
+
+I. Ani bir selde boğulmamak için başkasına ait bir kayığı izinsiz kullanan kişi
+
+II. Hakkında mahkemece yakalama kararı verilmiş bir şüpheliyi yakalayan kolluk görevlisi
+
+III. Sahibinin açık izniyle onun eski ve değersiz bir dolabını kırıp parçalayan kişi
+
+a) Zorunluluk hâli
+
+b) Kanunun hükmünü yerine getirme
+
+c) İlgilinin rızası
+
+Buna göre doğru eşleştirme hangisidir?
+A) I-a, II-b, III-c
+B) I-b, II-a, III-c
+C) I-a, II-c, III-b
+D) I-c, II-b, III-a
+E) I-b, II-c, III-a
+---
+Çözüm: Doğru cevap **A**. I'de tehlike haksız bir saldırıdan değil doğa olayından gelmekte ve fiil masum üçüncü kişinin malına yönelmektedir; bu **zorunluluk hâlidir** (m. 25/2). II'de görevli, kanunun ve mahkeme kararının gereğini yerine getirmektedir (m. 24/1). III'te mala zarar verme, malikin üzerinde mutlak tasarruf edebileceği bir hakkına ilişkin **rızası** ile hukuka uygun hâle gelir (m. 26/2). Diğer seçenekler bu üç ayrı nedenin kaynağını (doğa olayı, kanun, hak sahibinin iradesi) karıştırır.
+:::
+
 :::dikkat Sık yapılan hata
 **Hukuka uygunluk nedenleri ile kusurluluğu etkileyen nedenler karıştırılır.** Yaş küçüklüğü, akıl hastalığı, sarhoşluk, haksız tahrik, cebir ve tehdit fiilin hukuka aykırılığını ortadan kaldırmaz; yalnız **failin kusurunu** kaldırır veya azaltır. Bu yüzden 11 yaşındaki çocuğun saldırısına karşı meşru savunma yapılabilir; çünkü çocuğun saldırısı kusursuz olsa da **haksızdır**. Mahkemede de hukuka uygunluk nedeninin varlığında **beraat**, kusurluluğu kaldıran nedende ise **ceza verilmesine yer olmadığı** kararı verilir.
 :::
+
+**Sınav ipucu:** Hukuka uygunluk nedeninde fiil baştan hukuka uygundur ve beraat kararı verilir; kusurluluğu kaldıran nedenlerde ise fiil haksız kalır, ona karşı meşru savunma yapılabilir.
 
 ## 4. Kusurluluğu Kaldıran veya Azaltan Nedenler
 
@@ -156,7 +205,7 @@ Haksız bir fiilin meydana getirdiği **hiddet veya şiddetli elemin** etkisi al
 - **Hukuka uygunluk veya kusurluluğu etkileyen nedenlerin maddi koşullarında hata (m. 30/3):** Bu koşulların gerçekleştiği hususunda **kaçınılmaz bir hataya** düşen kişi, bu hatasından yararlanır. Gece evine giren ve elinde silaha benzeyen bir şey bulunan kişiyi hırsız sanarak ateş eden ev sahibi (sanal meşru savunma) bunun tipik örneğidir.
 - **Haksızlık yanılgısı (m. 30/4):** İşlediği fiilin haksızlık oluşturduğu hususunda **kaçınılmaz** bir hataya düşen kişi cezalandırılmaz.
 
-:::ornek Örnek 2 — Yaş ve kusurluluk
+:::ornek Örnek 4 — Yaş ve kusurluluk
 Aşağıdakilerden hangisinde failin ceza sorumluluğunun **bulunmadığı kesin olarak** söylenebilir?
 
 A) Fiili işlediği sırada 14 yaşında olan çocuğun hırsızlık yapması
@@ -168,7 +217,7 @@ E) Eşinin hakaretine uğradıktan sonra öfkeyle onu yaralayan kişi
 TCK m. 31/1'e göre fiili işlediği sırada **12 yaşını doldurmamış** çocukların ceza sorumluluğu yoktur; bunlar hakkında yalnız güvenlik tedbirleri uygulanabilir (C). 14 yaşındaki çocukta algılama ve yönlendirme yeteneğinin gelişip gelişmediği araştırılır; sonuç baştan kesin değildir (A). İsteyerek alınan alkol sorumluluğu kaldırmaz (B). 15–18 yaş grubunda ceza indirilir ama sorumluluk vardır (D). Haksız tahrik yalnız indirim nedenidir (E). **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 3 — Meşru savunma
+:::ornek Örnek 5 — Meşru savunma
 Gece evine giren ve elindeki bıçakla kendisine saldıran hırsızı, eline geçirdiği sopayla etkisiz hâle getirerek yaralayan Okan, hırsız yere düşüp kaçmaya çalışırken ona tekrar sopayla vurmuştur. Okan'ın sorumluluğu ile ilgili aşağıdakilerden hangisi **doğrudur**?
 
 A) Her iki darbe de meşru savunma kapsamındadır.
@@ -179,6 +228,8 @@ E) Konut dokunulmazlığı meşru savunmaya konu olabilecek bir hak değildir.
 ---
 Bıçaklı saldırı haksız, güncel ve bir hakka yöneliktir; sopayla etkisiz hâle getirme saldırıyla orantılı bir savunmadır (TCK m. 25/1). Ancak hırsız yere düşüp kaçmaya çalışırken **saldırı sona ermiştir**; bu andaki darbe artık savunma değil, öç almadır. Bu darbe için, koşulları varsa haksız tahrik veya sınırın aşılmasına ilişkin hükümler (ör. mazur görülebilecek heyecan, korku, telaş) ayrıca değerlendirilebilir; ancak meşru savunma koşulları bulunmaz. Haksız tahrik cezayı kaldırmaz, indirir (C). Konut dokunulmazlığı meşru savunmayla korunabilecek bir haktır (E). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Yaş gruplarını (12'den küçük, 12–15, 15–18) ve her grupta ceza sorumluluğunun koşullarını tablo hâlinde ezberleyin; sorular çoğunlukla bu sınırlar üzerine kurulur.
 
 ## 5. Suçun Özel Görünüş Biçimleri
 
@@ -196,6 +247,17 @@ Suçun icra hareketlerinden **gönüllü olarak vazgeçen** veya **kendi çabala
 
 Somut olay: Hırsızlık amacıyla bir dükkâna gece giren Hakan, içeride vicdanı sızlayarak hiçbir şey almadan çıkar. Hakan hırsızlığa teşebbüsten cezalandırılmaz; ancak dükkâna girerken kilidi kırdığı için **mala zarar verme** suçundan ve şartları varsa işyeri dokunulmazlığının ihlalinden sorumludur.
 
+:::ornek Örnek 6 — Vaka
+Arkadaşı Nazım'ı öldürmek amacıyla çayına öldürücü miktarda ilaç katan Levent, Nazım çayı içtikten kısa süre sonra pişman olmuş; kimse fark etmeden ambulans çağırarak Nazım'ın hastaneye ulaşmasını ve kurtulmasını sağlamıştır. Nazım bu süreçte birkaç gün tedavi görmüştür. Levent'in ceza sorumluluğu bakımından aşağıdakilerden hangisi doğrudur?
+A) Kasten öldürmeye teşebbüsten indirimli ceza alır.
+B) Netice gerçekleşmese de tamamlanmış kasten öldürmeden sorumludur.
+C) Hareketleri hazırlık aşamasında kaldığından hiçbir suçtan sorumlu olmaz.
+D) Öldürmeye teşebbüsten cezalandırılmaz; meydana gelen zarar ayrı bir suç oluşturuyorsa yalnız ondan sorumlu olur.
+E) Gönüllü vazgeçme yalnız icra hareketleri bitmeden mümkün olduğundan teşebbüs hükümleri uygulanır.
+---
+Çözüm: Doğru cevap **D**. Levent icra hareketlerini tamamlamış, fakat **kendi çabasıyla** neticenin gerçekleşmesini önlemiştir. TCK m. 36, yalnız icradan vazgeçmeyi değil, neticenin gerçekleşmesini kendi çabasıyla önlemeyi de kapsar (etkin pişmanlık niteliğinde gönüllü vazgeçme). Bu nedenle teşebbüsten cezalandırılmaz; ancak tamamlanan kısım (sağlığın bozulması) bir suç oluşturuyorsa ondan sorumludur. A ve E, m. 36'nın "neticeyi önleme" hâlini gözden kaçırır. B'de netice gerçekleşmediğinden tamamlanmış suç yoktur. C yanlıştır; ilacı çaya katmak hazırlık değil icra hareketidir.
+:::
+
 ### Suça iştirak (TCK m. 37–41)
 
 | İştirak şekli | Tanım | Ceza |
@@ -209,7 +271,7 @@ Somut olay: Hırsızlık amacıyla bir dükkâna gece giren Hakan, içeride vicd
 
 **Bağlılık kuralı ve özgü suçlar (m. 40):** Suçun işlenişine iştirak için kasten ve hukuka aykırı bir fiilin varlığı yeterlidir; her iştirakçi **kendi kusurlu fiiline göre** cezalandırılır. Bu nedenle azmettirilen failin yaş küçüklüğü veya akıl hastalığı nedeniyle cezalandırılmaması, azmettirenin cezalandırılmasına engel değildir. **Özgü suçlarda** ancak özel faillik niteliğini taşıyan kişi fail olabilir; suçun işlenişine iştirak eden diğer kişiler **azmettiren veya yardım eden** olarak sorumlu tutulur. İştirakten sorumlu tutulmak için suçun **en azından teşebbüs aşamasına** varması gerekir (m. 40/3). İştirak hâlinde ise kural olarak yalnız suçun tamamlanmasını veya neticenin gerçekleşmesini gönüllü olarak önleyen kişi gönüllü vazgeçmeden yararlanır; kanunda belirtilen durumlarda suçun önlenmesi için ciddi çaba gösterilmesi de yeterli sayılır (m. 41).
 
-:::ornek Örnek 4 — İştirak
+:::ornek Örnek 7 — İştirak
 Hazine bölümünde çalışan memur Ferhat'ın, kamu kasasındaki parayı kendi zimmetine geçirmesi için memur olmayan arkadaşı Gökhan, kasanın anahtarını kopyalayıp Ferhat'a vermiştir. Gökhan'ın sorumluluğu için aşağıdakilerden hangisi **doğrudur**?
 
 A) Gökhan zimmet suçunun müşterek failidir.
@@ -229,7 +291,7 @@ Bir kişinin birden çok suç işlemesi hâlinde kaç ceza verileceği içtima k
 - **Zincirleme suç (m. 43):** Bir suç işleme kararının icrası kapsamında, **değişik zamanlarda bir kişiye karşı aynı suçun birden fazla** işlenmesi hâlinde bir cezaya hükmolunur; ancak bu ceza **dörtte birinden dörtte üçüne** kadar artırılır. Suçun temel şekli ile daha ağır veya daha az cezayı gerektiren nitelikli şekilleri aynı suç sayılır. **Aynı suçun birden fazla kişiye karşı tek bir fiille** işlenmesi hâlinde de bu hüküm uygulanır (aynı neviden fikri içtima; ör. tek bir mesajla birden çok kişiye hakaret). Ancak **kasten öldürme, kasten yaralama, işkence ve yağma** suçlarında zincirleme suç hükmü **uygulanmaz**.
 - **Fikri içtima (m. 44):** İşlediği **bir fiil** ile **birden fazla farklı suçun** oluşmasına sebebiyet veren kişi, bunlardan **en ağır cezayı gerektiren** suçtan dolayı cezalandırılır. Örneğin tek bir taş atarak hem bir kişiyi yaralayan hem de dükkânın camını kıran fail bakımından kasten yaralama ve mala zarar verme suçları tek fiille oluşmuştur; fail bunlardan daha ağır cezayı gerektiren suçtan cezalandırılır. Hangi olayda tek fiil bulunduğu konusunda yargı kararları ve öğreti zaman zaman farklı sonuçlara ulaşabilir.
 
-:::ornek Örnek 5 — İçtima
+:::ornek Örnek 8 — İçtima
 Aşağıdaki olaylardan hangisinde **zincirleme suç** hükümleri uygulanamaz?
 
 A) Aynı kararla bir ay boyunca her gün aynı işyerinden para çalan çalışan
@@ -245,6 +307,8 @@ TCK m. 43/3'e göre **kasten yaralama** suçunda zincirleme suç hükümleri uyg
 **Fikri içtima** ile **zincirleme suç** karıştırılır. Fikri içtimada **tek fiil, farklı suçlar** vardır ve en ağır suçun cezası verilir; artırım yapılmaz. Zincirleme suçta ise **aynı suç** birden çok kez (veya tek fiille birden çok kişiye) işlenir ve tek ceza **artırılarak** verilir. Ayrıca bileşik suçta (yağma) unsur suçlar için ayrıca ceza verilmez.
 :::
 
+**Sınav ipucu:** Teşebbüs sorularında önce kast var mı, hareket elverişli mi, icraya başlandı mı sorularını yanıtlayın; ardından tamamlanmama nedeninin dış engel mi yoksa failin kendi iradesi mi olduğuna bakın.
+
 ## 6. Yaptırımlar: Cezalar ve Güvenlik Tedbirleri
 
 ### Cezalar (TCK m. 45–52)
@@ -259,6 +323,17 @@ Suç karşılığında uygulanan yaptırımlar **hapis** ve **adli para** cezala
 
 **Adli para cezası (m. 52):** **Beş günden az ve yedi yüz otuz günden fazla olmamak** üzere belirlenen tam gün sayısının, bir gün karşılığı en az **yirmi** ve en fazla **yüz** Türk lirası olan miktarla çarpılması sonucu hesaplanır. Gün sayısı suçun ağırlığına, günlük miktar ise kişinin ekonomik ve diğer şahsi hâllerine göre belirlenir.
 
+:::ornek Örnek 9 — İşlem
+Hâkim, bir sanık hakkında adli para cezasının gün sayısını suçun ağırlığına göre 100 gün, bir gün karşılığı miktarı ise sanığın ekonomik durumuna göre 50 TL olarak belirlemiştir. Buna göre hükmedilecek adli para cezası kaç TL'dir?
+A) 500
+B) 1.500
+C) 5.000
+D) 7.300
+E) 10.000
+---
+Çözüm: Doğru cevap **C**. TCK m. 52'ye göre adli para cezası, **tam gün sayısı × bir gün karşılığı miktar** formülüyle hesaplanır: 100 × 50 = 5.000 TL. Gün sayısı (5–730 gün) ve günlük miktar (20–100 TL) kanuni sınırlar içindedir. E, günlük miktarın üst sınırı olan 100 TL ile hesaplanmış; D ise azami gün sayısı (730) ile karıştırılmış bir sonuçtur. A ve B formüle dayanmayan tutarlardır.
+:::
+
 **Hapis cezasının ertelenmesi (m. 51):** İşlediği suçtan dolayı **iki yıl veya daha az** süreyle hapis cezasına mahkûm edilen kişinin cezası ertelenebilir. Bu sürenin üst sınırı, fiili işlediği sırada **on sekiz yaşını doldurmamış veya altmış beş yaşını bitirmiş** kişiler bakımından **üç yıldır**. Ertelemenin koşulları arasında kişinin daha önce kasıtlı bir suçtan üç aydan fazla hapis cezasına mahkûm edilmemiş olması ve yargılama sürecindeki davranışları dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede kanaat oluşması yer alır. Erteleme hâlinde bir **denetim süresi** belirlenir; bu süre iyi hâlle geçirilirse ceza infaz edilmiş sayılır.
 
 **Belirli hakları kullanmaktan yoksun bırakılma (m. 53):** Kasten işlenen suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olarak kişi; sürekli veya geçici bir kamu görevini üstlenmekten, seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan, velayet, vesayet ve kayyımlık yetkilerini kullanmaktan, bazı tüzel kişilerde yöneticilik yapmaktan ve kanunda sayılan diğer haklardan yoksun bırakılır. Bu yoksunluk kural olarak cezanın infazı tamamlanıncaya kadar sürer.
@@ -266,6 +341,8 @@ Suç karşılığında uygulanan yaptırımlar **hapis** ve **adli para** cezala
 ### Güvenlik tedbirleri (TCK m. 53–60)
 
 Güvenlik tedbirleri, kusurla değil **failin veya fiilin tehlikeliliğiyle** ilgilidir. Başlıcaları: belirli hakları kullanmaktan yoksun bırakılma, **eşya müsaderesi** (m. 54) ve **kazanç müsaderesi** (m. 55), çocuklara özgü güvenlik tedbirleri (m. 56), akıl hastalarına özgü güvenlik tedbirleri (m. 57; yüksek güvenlikli sağlık kurumunda koruma ve tedavi altına alınma) ve **tüzel kişiler hakkında güvenlik tedbirleri** (m. 60: faaliyet izninin iptali ve müsadere).
+
+**Sınav ipucu:** Sayısal sınırlara dikkat: süreli hapis 1 ay–20 yıl, kısa süreli hapis 1 yıl ve altı, erteleme 2 yıl (çocuk ve 65 yaş üstünde 3 yıl), adli para cezası 5–730 gün ve günlüğü 20–100 TL.
 
 ## 7. Davanın ve Cezanın Düşmesi
 
@@ -289,6 +366,19 @@ Güvenlik tedbirleri, kusurla değil **failin veya fiilin tehlikeliliğiyle** il
 - Beş yılı geçmemek üzere hapis veya adli para cezasını gerektiren suçlarda **sekiz yıl**.
 
 Fiili işlediği sırada on iki yaşını doldurmuş olup da on beş yaşını doldurmamış olanlar hakkında bu sürelerin **yarısının**, on beş yaşını doldurmuş olup da on sekiz yaşını doldurmamış olanlar hakkında **üçte ikisinin** geçmesiyle kamu davası düşer (m. 66/2). Dava zamanaşımı, şüpheli veya sanıklardan birinin Cumhuriyet savcısı huzurunda ifadesinin alınması veya sorguya çekilmesi, yakalama ve tutuklama kararı verilmesi, iddianame düzenlenmesi gibi işlemlerle **kesilir** (m. 67); ancak kesilme hâlinde süre, kanunda belirtilen sürenin en fazla yarısı kadar uzayabilir.
+
+:::ornek Örnek 10 — Tablo yorumu
+Yukarıdaki dava zamanaşımı süreleri ve m. 66/2 kuralı birlikte değerlendirildiğinde; fiili işlediği sırada **16 yaşında** olan bir fail tarafından işlenen ve kanunda **üst sınırı on yıl** hapis cezası olarak öngörülen bir suç bakımından dava zamanaşımı süresi kaç yıldır?
+A) 7,5 yıl
+B) 10 yıl
+C) 15 yıl
+D) 5 yıl
+E) 20 yıl
+---
+Çözüm: Doğru cevap **B**. Üst sınırı on yıl olan ceza "beş yıldan fazla ve yirmi yıldan az" dilimindedir; yetişkin için süre **on beş yıldır**. Fail on beş yaşını doldurmuş ama on sekiz yaşını doldurmamış olduğundan bu sürenin **üçte ikisi** uygulanır: 15 × 2/3 = 10 yıl. C, yaş indirimini uygulamamıştır. A, 15 yıl için 12–15 yaş grubuna ait yarı oranı kullanmıştır. D ve E ise yanlış dilimden hareket eder.
+:::
+
+**Sınav ipucu:** Zamanaşımı sorularında önce suçun ceza diliminden yetişkin süresini bulun, sonra failin yaşına göre yarı veya üçte iki oranını uygulayın.
 
 ## 8. Özet Tablo
 
@@ -318,6 +408,8 @@ Fiili işlediği sırada on iki yaşını doldurmuş olup da on beş yaşını d
 - Zincirleme suç istisnalarını "**Ö-Y-İ-Y**" (öldürme, yaralama, işkence, yağma) olarak ezberleyin.
 :::
 
+**Sınav ipucu:** Özet tablodaki her kavramı, "hangi madde, hangi sonuç" biçiminde iki kelimeyle eşleştirebiliyorsanız tekrarınız yeterlidir.
+
 ## 9. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **Manevi unsur tespiti:** Olayda failin ne düşündüğünü anlatan cümleye odaklanın ("olursa olsun" mu, "bir şey olmaz" mı?). Bu tek cümle, olası kast ile bilinçli taksiri ayırır.
@@ -328,6 +420,8 @@ Fiili işlediği sırada on iki yaşını doldurmuş olup da on beş yaşını d
 6. **Sayısal bilgiler:** Erteleme (2 yıl; 18 yaş altı ve 65 yaş üstü için 3 yıl), adli para cezası (5–730 gün; günlüğü 20–100 TL), süreli hapis (1 ay–20 yıl), şikâyet süresi (6 ay) ve zamanaşımı süreleri sıklıkla sorulur.
 
 Ceza hukukunda soruların büyük bölümü kısa vakalara dayanır. Olayı okurken kenara üç not alın: **fail kim, ne düşündü, neden durdu?** Bu üç soru; kast/taksir, hukuka uygunluk/kusurluluk ve teşebbüs/vazgeçme sorularının neredeyse tamamını çözmenize yeter.
+
+**Sınav ipucu:** Olaylı sorularda failin her hareketini ayrı ayrı değerlendirin; bir olayda hem teşebbüsten kurtulma hem de tamamlanan başka bir suçtan sorumluluk aynı anda bulunabilir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, 5237 sayılı Türk Ceza Kanunu'nun Birinci Kitap (Genel Hükümler) kısmının yürürlükteki metni (özellikle m. 1–75) ve 2709 sayılı Anayasa'nın 38. maddesi esas alınarak, HMGS ve KPSS A grubu hukuk kapsamı göz önünde tutularak özgün biçimde hazırlanmıştır. Zorunluluk hâlinin niteliği gibi bazı konular öğretide tartışmalıdır. Örnekler kurgusaldır; adli para cezasının günlük miktarı gibi değişebilen düzenlemeleri güncel resmî metinden takip ediniz.

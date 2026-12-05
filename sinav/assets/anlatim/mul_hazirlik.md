@@ -26,6 +26,22 @@ Mülakat yalnızca göreve girişte karşılaşılan bir aşama değildir. Göre
 
 Anayasa'nın 70. maddesi, her Türk'ün kamu hizmetine girme hakkına sahip olduğunu ve hizmete alınmada **görevin gerektirdiği niteliklerden başka hiçbir ayrım gözetilemeyeceğini** belirtir. Bu hüküm, mülakatın neyi ölçebileceğinin de sınırını çizer: Komisyon adayın göreve uygunluğunu ölçer; ailesinin ekonomik durumu, kimin akrabası olduğu ya da siyasi görüşü gibi göreve ilişkin olmayan unsurlar değerlendirme ölçütü olamaz. Mülakat soruları arasında bu nedenle "aşağıdakilerden hangisi değerlendirme ölçütü olamaz?" tipi sorular sıkça yer alır.
 
+:::ornek Örnek 1 — Yorum/çıkarım (Anayasa m. 70)
+Anayasa'nın 70. maddesi, hizmete alınmada görevin gerektirdiği niteliklerden başka hiçbir ayrım gözetilemeyeceğini belirtir.
+
+Bu hükme göre bir mülakat komisyonunun aşağıdaki sorularından hangisi, adayın **göreve uygunluğunu ölçme** amacıyla en açık biçimde bağdaşır?
+
+A) "Baskı altında karar vermeniz gereken bir durumu nasıl yönettiğinizi anlatır mısınız?"
+B) "Ailenizin hangi siyasi görüşü desteklediğini söyler misiniz?"
+C) "Hangi bölgeden geldiğinizi ve oranın insanlarını nasıl değerlendirdiğinizi anlatır mısınız?"
+D) "Bu kurumda tanıdığınız üst düzey bir yönetici var mı?"
+E) "Ailenizin ekonomik durumu nasıldır?"
+---
+m. 70, mülakatın ölçebileceği alanı görevin gerektirdiği niteliklerle sınırlar. A, baskı altında sakin kalma ve sorun çözme gibi kolluk görevi için doğrudan gerekli nitelikleri ölçer. B (siyasi görüş), C (bölgesel köken), D (tanıdık-kayırma ihtimali) ve E (ekonomik durum) görevle ilgisizdir; bu ölçütlere göre değerlendirme yapmak hem eşitlik ilkesine hem de liyakate aykırı olur. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Mülakatın yazılı sınav ve fiziki testten farkı, bilgiyi değil ifade, muhakeme, tavır ve temsil yeteneğini ölçmesidir. Anayasa m. 70'e göre komisyon yalnızca görevin gerektirdiği niteliklere bakabilir; siyasi görüş, köken veya tanıdık gibi ölçütler bu ilkeye aykırıdır.
+
 ## 2. Mülakat Türleri
 
 Mülakatlar iki farklı eksende sınıflandırılabilir: **soruların ne kadar önceden belirlendiği** (yapı ekseni) ve **soruların içeriği** (soru tipi ekseni). Bir mülakat aynı anda hem "yapılandırılmış" hem "kurul" hem de "durumsal" olabilir; bu kavramlar birbirini dışlamaz.
@@ -62,7 +78,7 @@ Mülakatlar iki farklı eksende sınıflandırılabilir: **soruların ne kadar �
 "Davranışsal" ile "durumsal" sorular sıkça karıştırılır. Ayırt etmenin en kısa yolu fiilin zamanına bakmaktır: **"Ne yaptınız / Anlatır mısınız / Hiç ... oldu mu?"** geçmişe dönüktür → davranışsal. **"Ne yapardınız / Olsa / Görseniz?"** varsayımsaldır → durumsal. "Beş yıl sonra kendinizi nerede görüyorsunuz?" ise ne davranışsal ne durumsaldır; motivasyon/hedef sorusudur.
 :::
 
-:::ornek Örnek 1 — Mülakat türünü ayırt etme
+:::ornek Örnek 2 — Mülakat türünü ayırt etme
 Bir komisyon tüm adaylara aynı beş soruyu aynı sırayla sormakta, her cevabı ortak bir puan cetveline göre 0–10 arasında puanlamaktadır. Ancak bir adayın cevabı belirsiz kaldığında üyelerden biri "Bunu biraz açar mısınız?" diye ek soru yöneltmektedir.
 
 Bu uygulama en doğru biçimde hangi mülakat türüyle tanımlanır?
@@ -75,6 +91,8 @@ E) Yazılı mülakat
 ---
 Temel soruların ve puan cetvelinin sabit olması yapılandırılmış bir çerçeveyi gösterir; ancak cevaba göre ek soru sorulabilmesi bu yapıyı **esnetir.** Bu nedenle uygulama **yarı yapılandırılmış** mülakattır. A yanlıştır, çünkü soru listesi vardır. C yanlıştır, çünkü bilinçli baskı unsuru yoktur; ek soru sormak baskı değildir. D ve E'nin metinde dayanağı yoktur. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Mülakat türlerini iki eksende ayırın: yapı bakımından yapılandırılmış – yarı yapılandırılmış – yapılandırılmamış; soru tipi bakımından davranışsal (geçmişte yaşanan olay), durumsal (varsayımsal senaryo) ve stres soruları. "Geçmişte ne yaptınız?" davranışsal, "Ne yapardınız?" durumsal sorudur.
 
 ## 3. Komisyonun Değerlendirdiği Nitelikler
 
@@ -100,7 +118,7 @@ Kamu kurumlarının mülakat düzenlemelerinde, ifadeleri küçük farklarla de�
 
 **Tutarlılık:** Komisyon aynı konuyu farklı sözcüklerle tekrar sorarak cevapların birbiriyle uyumunu kontrol edebilir. Gerçeğe dayanan cevaplar kendiliğinden tutarlıdır; ezber ya da abartılı cevaplar ise ikinci soruşta çelişki üretir. Ayrıca beyanlar, belgeler ve güvenlik soruşturmasıyla doğrulanabilir; gerçeğe aykırı beyanın ortaya çıkması adaya duyulan güveni bütünüyle ortadan kaldırır ve mevzuata göre ayrıca hukuki sonuç doğurabilir.
 
-:::ornek Örnek 2 — Değerlendirme ölçütleri
+:::ornek Örnek 3 — Değerlendirme ölçütleri
 Aşağıdakilerden hangisi bir kamu mülakat komisyonunun değerlendirme ölçütü **olamaz**?
 
 A) Adayın bir konuyu kavrayıp özetleyebilmesi
@@ -111,6 +129,8 @@ E) Adayın bilimsel ve teknolojik gelişmelere açıklığı
 ---
 A, B, D ve E seçenekleri adayın kendi niteliklerine ve göreve uygunluğuna ilişkindir. Ailenin ekonomik durumu ise adayın göreve uygunluğuyla ilgisi olmayan bir unsurdur; Anayasa m. 70'te yer alan "görevin gerektirdiği niteliklerden başka ayrım gözetilmez" ilkesine ve liyakat anlayışına aykırıdır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Ölçüt sorularında her ölçütü adayın gösterebileceği somut davranışla eşleştirin; liyakat "göreve en uygun kişinin getirilmesi", temsil kabiliyeti ise kurumu tavır, söz ve görünüşle yansıtabilmedir. Özgüven ile kibri karıştıran seçeneklere dikkat edin.
 
 ## 4. Kurumları Tanımak
 
@@ -139,7 +159,7 @@ Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığının İçişleri 
 
 Bu bilgiler ezberlenip sıralanmak için değil, motivasyon cevabını **somutlaştırmak** için kullanılır.
 
-:::ornek Örnek 3 — Kurum bilgisi
+:::ornek Örnek 4 — Kurum bilgisi
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Sahil Güvenlik Komutanlığı — İçişleri Bakanlığı
@@ -150,6 +170,8 @@ E) Jandarma Genel Komutanlığı — Millî Savunma Bakanlığı
 ---
 Jandarma Genel Komutanlığı, askerî nitelikte bir kolluk kuvveti olmakla birlikte **İçişleri Bakanlığına** bağlıdır. Diğer eşleştirmelerin tamamı doğrudur. Bu soru tipinde "askerî nitelik = Millî Savunma Bakanlığı" çağrışımı en güçlü çeldiricidir. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Kurum bilgisi sorularında bağlılık (ör. jandarma ve sahil güvenliğin İçişleri Bakanlığına bağlı olması), kuruluş tarihleri ve temel görevler sorulur; bu bilgileri güncel resmî kaynaklardan doğrulayın.
 
 ## 5. Sık Sorulan Sorular: Zayıf ve Güçlü Cevaplar
 
@@ -201,7 +223,7 @@ Zayıf cevap kronolojik bir nüfus kaydına dönüşür; komisyonun işine yaray
 
 Bu soru mülakatın kapanışıdır. Uzun bir konuşma yapmak ya da yeni bir konu açmak uygun değildir. Kısa bir teşekkürle mesleğe olan isteğinizi bir-iki cümleyle vurgulamak yeterlidir: "Değerlendirmeniz için teşekkür ederim. Bu mesleğe hazırlanmak için iki yıldır düzenli çalışıyorum; fırsat verilirse en iyi şekilde görev yapacağıma inanıyorum."
 
-:::ornek Örnek 4 — Cevap değerlendirme
+:::ornek Örnek 5 — Cevap değerlendirme
 "Neden sizi seçmeliyiz?" sorusuna verilen aşağıdaki cevaplardan hangisi **en uygundur**?
 
 A) "Çünkü diğer adaylardan çok daha iyiyim, burada en hak eden kişi benim."
@@ -219,6 +241,8 @@ Terfi, kurs ve görevlendirme mülakatlarında komisyon adayın görev geçmişi
 
 Yurt dışındaki diplomatik temsilciliklerde **misyon koruma** görevine seçimde, diğer görevlere göre daha belirgin biçimde **yabancı dil becerisi, kültürlerarası iletişim, temsil, disiplin ve gizlilik bilinci** öne çıkar. Adaydan, farklı kültürden biriyle yaşadığı bir iletişim sorununu nasıl çözdüğünü anlatması ya da yabancı dilde kısa bir konuşma yapması istenebilir. Kesin şartlar (dil puanı, hizmet süresi vb.) ilgili ilanda yer alır.
 
+**Sınav ipucu:** Güçlü cevabın ortak özellikleri: somut örnek, göreve bağlantı, dürüstlük ve gelişime açıklık. Davranışsal sorularda STAR sırası (Durum – Görev – Eylem – Sonuç) izlenir; "mükemmeliyetçilik" ve "hiç zayıf yönüm yok" kalıpları zayıf cevap örnekleridir.
+
 ## 6. Hazırlık Süreci: Adım Adım
 
 Hazırlık, rastgele soru ezberlemek değil; kılavuzla başlayan, prova ve geri bildirimle biten planlı bir süreçtir. Mantıklı sıra şöyledir:
@@ -231,7 +255,7 @@ Hazırlık, rastgele soru ezberlemek değil; kılavuzla başlayan, prova ve geri
 6. **Prova yapın.** Ayna karşısında, bir yakınınızla deneme mülakatı yaparak ve kendinizi kayda alarak. Kayıt, fark etmediğiniz beden dili alışkanlıklarını (göz kaçırma, ayak sallama) ve dolgu sözcükleri ("ııı", "yani", "şey") görmenizi sağlar.
 7. **Geri bildirime göre düzeltin** ve provayı tekrarlayın.
 
-:::ornek Örnek 5 — Sıralama
+:::ornek Örnek 6 — Sıralama
 Mülakata hazırlanan bir aday için aşağıdaki adımların en mantıklı sıralaması hangisidir?
 
 I. Olası soruları listeleyip anahtar kelimelerle cevap notları çıkarmak
@@ -260,6 +284,8 @@ Hazırlık kılavuz ve kurum bilgisiyle başlar (II); bu bilgiye dayanarak olas�
 | 6 | İnce ayar | Kıyafet ve belge kontrolü, ulaşım planı, uyku düzeni |
 
 Bu plan fiziki yeterlilik hazırlığıyla paralel yürütülmelidir; mülakat ve fiziki test genellikle birbirine yakın tarihlerde yapılır.
+
+**Sınav ipucu:** Hazırlık sıralaması sorularında mantık şudur: önce kılavuz ve kurum bilgisi, sonra olası soruların çıkarılması ve cevapların hazırlanması, ardından deneme mülakatlarıyla prova. Ezber cevap yerine ana fikir ve örnek hazırlanır.
 
 ## 7. Mülakat Günü ve Sık Yapılan Hatalar
 
@@ -291,7 +317,7 @@ Bu plan fiziki yeterlilik hazırlığıyla paralel yürütülmelidir; mülakat v
 Pek çok aday, bilmediği bir soruda sessiz kalmanın ya da "bilmiyorum" demenin puan kaybettireceğini düşünerek cevap uydurur. Oysa yanlış bir bilgiyi kendinden emin biçimde söylemek, bilmediğini kabul etmekten çok daha fazla zarar verir. En doğru yaklaşım: "Bu konuda kesin bilgim yok; bildiğim kadarıyla şu ilkeye dayanıyor, ayrıntısını araştırıp öğreneceğim." Bu cevap hem dürüstlüğü hem de öğrenmeye açıklığı gösterir.
 :::
 
-:::ornek Örnek 6 — Stres sorusu
+:::ornek Örnek 7 — Stres sorusu
 Komisyon üyelerinden biri, adayın birkaç dakika önce verdiği bir cevabı farklı sözcüklerle yeniden soruyor ve "Emin misiniz, az önce başka bir şey söylediniz gibi geldi" diyor.
 
 Bu durumda adayın en doğru davranışı aşağıdakilerden hangisidir?
@@ -304,6 +330,28 @@ E) Konuyu değiştirip başka bir başarısından söz etmek
 ---
 Bu, tutarlılığı ve baskı altında sakin kalabilmeyi ölçen tipik bir stres tekniğidir. Gerçeğe dayanan cevap tekrarlandığında da aynı kalır; aday sakin biçimde önceki cevabını teyit eder, yanlış anlaşılma ihtimali varsa ifadesini netleştirir. A saygısızlık, B tutarsızlık, D işbirliğine kapalılık, E ise kaçamak cevap izlenimi verir. **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 8 — Öncüllü (mülakatta kaçınılacak davranışlar)
+Bir aday mülakatta şu davranışları sergilemiştir:
+
+I. Bilmediği bir soruda "Bu konuda kesin bilgim yok, ancak şöyle düşünüyorum..." diyerek dürüstçe yaklaşımını açıklamıştır.
+
+II. Önceki işyerinden neden ayrıldığı sorulunca eski amirini ağır sözlerle eleştirmiştir.
+
+III. Komisyon üyesi güncel bir siyasi tartışma hakkında görüşünü sorduğunda tartışmaya girip bir siyasi partiyi savunmuştur.
+
+Bu davranışlardan hangileri adaya **düşük puan getirebilecek** hatalar arasındadır?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve III
+D) II ve III
+E) I, II ve III
+---
+II, eski işyerini veya amiri kötülemektir; sadakat ve temsil kabiliyeti konusunda soru işareti yaratır. III, siyasi tartışmaya girmektir; kamu görevlisinin tarafsızlık ilkesiyle bağdaşmaz. I ise bir hata değil, aksine **sağlıklı özgüvenin** göstergesidir: Bilmediğini kabul edip mantıklı bir yaklaşım sunmak, uydurmaktan çok daha yüksek puan getirir. I'i içeren A, C ve E elenir; B ise III'ü eksik bırakır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Kaçınılacak davranışlar listesini (ezber, uydurma, abartı, eski kurumu kötüleme, söz kesme, tutarsızlık, siyasi tartışma) öncüllü sorular için gruplandırın. "Bilmiyorum" demek hata değildir; uydurmak hatadır. Torpil teklifi etik dışıdır ve çoğu zaman dolandırıcılıktır.
 
 ## 8. Özet Tablo
 
@@ -328,6 +376,8 @@ Bu, tutarlılığı ve baskı altında sakin kalabilmeyi ölçen tipik bir stres
 **Kılavuz → Kurum → Kendin → Sorular → Prova → Düzelt.** Mülakatta tek bir ilke her soruyu kurtarır: **somut, dürüst ve tutarlı ol.** Somut örnek inandırıcılık, dürüstlük güven, tutarlılık ise stres sorularına karşı kalkan sağlar. Davranışsal = "yaptınız", durumsal = "yapardınız".
 :::
 
+**Sınav ipucu:** Özet tablodaki soru tipi – ölçülen nitelik – güçlü cevap formülü eşleşmelerini tekrar edin; cevap değerlendirme soruları bu eşleşmelerden üretilir.
+
 ## 9. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 Bu konu iki farklı biçimde sınanır: yazılı (çoktan seçmeli) sorularda kavram bilgisi olarak, gerçek mülakatta ise uygulama olarak.
@@ -341,7 +391,7 @@ Bu konu iki farklı biçimde sınanır: yazılı (çoktan seçmeli) sorularda ka
 5. **Kurum-bakanlık eşleştirme:** Jandarma ve Sahil Güvenliğin İçişleri Bakanlığına bağlı olması en sık çeldiricidir.
 6. **Sıralama:** Hazırlık adımları veya mülakat günü davranışları sıralatılır. İlk adım her zaman kılavuzdur.
 
-:::ornek Örnek 7 — Davranışsal soru tanıma
+:::ornek Örnek 9 — Davranışsal soru tanıma
 Aşağıdaki sorulardan hangisi **davranışsal** (geçmiş deneyime dayalı) bir mülakat sorusudur?
 
 A) Görevde size rüşvet teklif edilse ne yapardınız?
@@ -360,6 +410,8 @@ C seçeneği adaydan **yaşanmış** bir olayı ve o olaydaki davranışını an
 - Hazırladığınız deneyim hikâyelerini farklı sorulara uyarlayabilirsiniz: Aynı ekip deneyimi hem "liderlik" hem "çatışma çözme" sorusunun cevabı olabilir.
 - Komisyonun itirazını kişisel algılamayın; çoğu zaman bir ölçme tekniğidir.
 - Bu uygulamadaki **hap bilgi kartlarıyla** kavramları, deneme mülakatlarıyla da uygulamayı tekrar edin.
+
+**Sınav ipucu:** Cevap değerlendirme sorularında doğru seçenek genellikle somut, gerekçeli, dürüst ve göreve bağlı olandır; genel geçer, abartılı ya da başkasını suçlayan ifadeler içeren seçenekler çeldiricidir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 2709 sayılı Türkiye Cumhuriyeti Anayasası (m. 2 Cumhuriyetin nitelikleri, m. 70 kamu hizmetine girme), kamu personel seçimine ilişkin genel mevzuat ve kurumların yayımladığı alım kılavuzlarında yer alan değerlendirme ölçütleri ile personel seçimi ve mülakat tekniklerine ilişkin genel kabul görmüş bilgiler esas alınarak özgün biçimde hazırlanmıştır. Mülakat aşamaları, puan ağırlıkları, kıyafet kuralları ve diğer ayrıntılar kurumdan kuruma ve yıldan yıla değişebilir; her zaman ilgili kurumun güncel ilan ve kılavuzunu esas alın. Kurumların bağlı olduğu bakanlıklar yürürlükteki teşkilat mevzuatına göre verilmiştir.

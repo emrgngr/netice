@@ -35,6 +35,29 @@ Bu yapıyı çözümlerken üç kavramı ayırmak gerekir:
 
 Dikkat edilirse ilgi zamiri, yerini aldığı sözcüğü (she, it, her) cümlecikten **siler**. Bu yüzden ilgi zamirinden sonra aynı öğeyi bir kez daha yazmak dil bilgisi hatasıdır: *The report which the committee published ~~it~~* yanlıştır.
 
+:::ornek Örnek 1 — Türkçeden İngilizceye çeviri
+"Geçen yıl Kapadokya'da keşfedilen yeraltı şehri, şimdiye kadar bulunanların en büyüğü olabilir."
+
+Bu cümlenin en doğru İngilizce karşılığı hangisidir?
+
+A) The underground city in Cappadocia, which may be the largest, was discovered last year.
+B) Last year, the largest underground city that has ever been found was discovered in Cappadocia.
+C) The underground city which discovered in Cappadocia last year may be the largest ever found.
+D) The underground city that was discovered in Cappadocia last year may be the largest one found so far.
+E) It may be that an underground city found so far was discovered in Cappadocia last year.
+---
+Türkçedeki "-en" sıfat-fiili (keşfedilen) İngilizcede **edilgen bir relative clause** ile karşılanır: "that was discovered … last year". Ana yüklem "olabilir" (may be), üstünlük ve "şimdiye kadar" anlamı ise "the largest one found so far" ile korunur.
+
+- A) "Olabilir" ifadesi ana yüklemden ayrılarak ek bilgiye kaydırılmış, "şimdiye kadar bulunanların" anlamı kaybolmuştur; vurgu keşif tarihine geçmiştir.
+- B) "Olabilir" belirsizliği yok edilmiş, şehrin en büyük olduğu kesin bilgi gibi verilmiştir.
+- C) "Which discovered" etken çatıdır; şehir bir şeyi keşfetmiş gibi anlaşılır. Doğrusu "which was discovered" ya da kısaltılmış "discovered" olmalıdır.
+- E) Cümlenin anlamı tamamen bozulmuştur; "en büyük" karşılaştırması yoktur.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Türkçedeki "-en, -dığı, -acağı" ekli sıfat-fiiller çeviride neredeyse her zaman relative clause'a dönüşür. Önce Türkçe cümlenin **ana yüklemini** bulun; doğru İngilizce şıkta bu yüklem relative clause'un içinde değil, ana cümlede yer alır.
+
 ## 2. İlgi Zamirleri: who, whom, which, that, whose
 
 ### who
@@ -82,6 +105,27 @@ Cansız varlıklarda whose yerine daha resmî bir seçenek olarak **the + isim +
 **whose** iyelik bildiren ilgi zamiridir ve ardından **isim** gelir (*whose car*). **who's** ise *who is* ya da *who has* kısaltmasıdır ve ardından fiil ya da sıfat gelir (*who's leaving*). Boşluktan sonra yalın bir isim (car, research, headquarters) görüyorsanız ve bu isim öncülün "malı/parçası" ise cevap neredeyse kesinlikle **whose**'dur.
 :::
 
+:::ornek Örnek 2 — Hatalı cümleyi bulma (ilgi zamiri seçimi)
+Aşağıdaki cümlelerden hangisi dil bilgisi bakımından **hatalıdır**?
+
+A) The scientist which invented the new vaccine received an international award.
+B) The novel, whose author remains unknown, was first published in 1820.
+C) The engineer whom we interviewed yesterday has worked on three major bridges.
+D) The data that the team collected over two years were analysed carefully.
+E) This is the laboratory in which the first experiments were carried out.
+---
+Öncül "the scientist" bir **insandır**; insan öncüllerde özne görevindeki ilgi zamiri *who* ya da *that* olmalıdır. *Which* yalnızca nesne, hayvan ve kavramlar için kullanılır. Doğrusu: "The scientist **who** invented the new vaccine…"
+
+- B) *Whose* aidiyet bildirir (yazarı bilinmeyen roman) ve cansız öncüllerle de kullanılabilir; virgüller ek bilgi verildiğini gösterir.
+- C) *Whom* nesne görevindedir (we interviewed him); resmî ve doğrudur.
+- D) *That* nesne görevinde, cansız öncül için doğru kullanılmıştır. ("Data" akademik dilde çoğul kabul edildiğinden "were" de doğrudur.)
+- E) "In which" yer bildiren resmî yapıdır (= where); doğrudur.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Boşluktan sonra **isim** geliyorsa *whose*, **fiil** geliyorsa özne zamiri (*who / which / that*), **özne + fiil** geliyorsa nesne zamiri ya da ilgi zarfı düşünün. Öncülün insan mı nesne mi olduğuna bakmak şıkların yarısını eler.
+
 ## 3. Zamirin Görevi ve Zamirin Düşürülmesi
 
 İlgi zamirinin cümlecikteki görevi yalnızca hangi zamirin seçileceğini değil, zamirin **atılıp atılamayacağını** da belirler.
@@ -126,7 +170,7 @@ Edatın hangisi olacağı, cümlecikteki fiilin ya da sıfatın **birlikte kulla
 
 Bazı fiillerde edat fiilin ayrılmaz parçasıdır (phrasal verb). Bu fiillerde edat genellikle başa alınmaz: *the children **whom** she looks **after*** doğaldır; *after whom she looks* doğal değildir.
 
-:::ornek Örnek 1 — Edatlı ilgi zamiri
+:::ornek Örnek 3 — Edatlı ilgi zamiri
 The professor, ---- I owe much of my academic success, has recently published a groundbreaking study on climate adaptation.
 
 A) whom
@@ -141,6 +185,8 @@ Diğer seçenekler: A (whom) edatsız kaldığı için "to" eksik olur ve "owe" 
 
 Çeviri: Akademik başarımın büyük bölümünü borçlu olduğum profesör, yakın zamanda iklim uyumu üzerine çığır açan bir çalışma yayımladı.
 :::
+
+**Sınav ipucu:** Edatlı yapılarda edatı boşluğun önüne taşıyın: Edattan sonra yalnızca *whom* (insan) ve *which* (nesne) gelebilir; *to who, to that* gibi şıkları hemen eleyin.
 
 ## 4. İlgi Zarfları: where, when, why
 
@@ -182,7 +228,7 @@ why yalnızca **the reason** öncülünden sonra kullanılır:
 - *I admire how she handles difficult situations.* (Doğru, öncülsüz.)
 - *I admire ~~the way how~~ she handles…* (Yanlış.)
 
-:::ornek Örnek 2 — where ile which ayrımı
+:::ornek Örnek 4 — where ile which ayrımı
 Researchers have finally located the cave ---- the earliest known cave paintings in the region were discovered in.
 
 A) where
@@ -197,6 +243,8 @@ Diğer seçenekler: A (where) "in which" anlamını zaten taşır; sonda "in" bu
 
 Çeviri: Araştırmacılar, bölgede bilinen en eski mağara resimlerinin içinde keşfedildiği mağaranın yerini sonunda belirlediler.
 :::
+
+**Sınav ipucu:** *Where / when* ile *which* arasında karar verirken cümlecikte **eksik öğeye** bakın: Cümlecik özne ya da nesne bakımından eksikse ya da sonda edat varsa *which*; cümlecik dil bilgisi bakımından tamsa *where / when* gelir.
 
 ## 5. Sınırlayıcı ve Ek Bilgi Veren Cümlecikler
 
@@ -245,6 +293,28 @@ Virgülden sonra gelen **which**, bazen tek bir isme değil, **önceki cümlenin
 Boşluktan hemen önce virgül varsa ve boşluğa ilgi zamiri gelecekse **that otomatik olarak elenir**. Bir başka tuzak da **it** seçeneğidir: "…, it surprised everyone" yazılırsa iki bağımsız cümle bağlaçsız biçimde virgülle bitiştirilmiş olur (comma splice). İngilizcede iki tam cümle yalnızca virgülle bağlanamaz; araya bir bağlaç ya da ilgi zamiri (which) gerekir.
 :::
 
+:::ornek Örnek 5 — Anlam yorumu (sınırlayıcı / ek bilgi veren cümlecik)
+"The students, who had completed the online course, passed the final exam easily."
+
+Bu cümleden aşağıdakilerden hangisi **çıkarılabilir**?
+
+A) Online kursu tamamlamayan öğrenciler final sınavında başarısız oldu.
+B) Öğrencilerin yalnızca bir kısmı online kursu tamamlamıştı.
+C) Final sınavını geçen öğrenciler online kursa kaydolmayı düşünüyor.
+D) Online kurs, final sınavından sonra tamamlanmıştı.
+E) Söz konusu öğrencilerin hepsi online kursu tamamlamıştı ve hepsi sınavı kolayca geçti.
+---
+Cümlecik **virgüllerle** ayrılmıştır; bu nedenle **ek bilgi veren (non-defining)** cümleciktir. Ek bilgi veren cümlecik öğrencileri gruplara ayırmaz, hepsi hakkında bilgi ekler: Öğrencilerin **tamamı** kursu bitirmiş ve **tamamı** sınavı kolayca geçmiştir.
+
+- A) ve B) Bu yorumlar ancak virgülsüz, sınırlayıcı cümlecikte (The students who had completed the online course passed…) mümkündür; o zaman kursu bitirmeyen başka öğrencilerin olduğu ima edilir.
+- C) Cümlede gelecekle ilgili bir niyet bilgisi yoktur.
+- D) Past Perfect (had completed), kursun sınavdan **önce** bitirildiğini gösterir; sıra terstir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Virgül gördüğünüzde iki şeyi hatırlayın: *that* kullanılamaz ve zamir atılamaz. Anlam sorularında ise virgüllü cümlecik "hepsi", virgülsüz cümlecik "yalnızca bu özellikteki olanlar" anlamı taşır.
+
 ## 6. Miktar İfadeleri + of whom / of which
 
 Ek bilgi veren cümleciklerde, öncülün **bir kısmından** söz etmek için miktar bildiren sözcük + **of whom** (insanlar) ya da **of which** (nesneler) kullanılır:
@@ -268,7 +338,7 @@ Benzer biçimde, iyelik bildiren **whose** yerine resmî metinlerde *the + isim 
 
 - *The committee published a report, the conclusions of which were widely criticised.* (= whose conclusions) — Komite, sonuçları geniş çapta eleştirilen bir rapor yayımladı.
 
-:::ornek Örnek 3 — Miktar + of whom
+:::ornek Örnek 6 — Miktar + of whom
 The conference attracted more than two hundred delegates, the majority of ---- had travelled from developing countries.
 
 A) them
@@ -283,6 +353,8 @@ Diğer seçenekler: A (them) iki tam cümleyi bağlaçsız virgülle birleştiri
 
 Çeviri: Konferans iki yüzü aşkın delegeyi çekti; bunların çoğunluğu gelişmekte olan ülkelerden gelmişti.
 :::
+
+**Sınav ipucu:** "Some / many / most / all / none / both of" ifadelerinden sonra boşluk varsa ve cümle virgülle bağlanmışsa *whom* (insan) ya da *which* (nesne) seçin; *them / it* gibi kişi zamirleri iki cümleyi bağlaç olmadan birleştireceği için yanlıştır.
 
 ## 7. what, that ve which Ayrımı; that'in Tercih Edildiği Durumlar
 
@@ -319,7 +391,7 @@ Bu sözcükler de öncülsüzdür ve "her kim / her ne / hangisi" anlamı taşı
 - *Whoever finishes first will receive a prize.* — İlk kim bitirirse bir ödül alacak.
 - *You can choose whichever option suits you.* — Size hangisi uyuyorsa o seçeneği seçebilirsiniz.
 
-:::ornek Örnek 4 — what, that ve which
+:::ornek Örnek 7 — what, that ve which
 Despite months of negotiations, the two parties failed to agree on ---- should be done about the rising cost of public transport.
 
 A) which
@@ -334,6 +406,31 @@ Diğer seçenekler: A (which) ve B (that) bir öncüle bağlanmak zorundadır; b
 
 Çeviri: Aylarca süren müzakerelere rağmen iki taraf, toplu taşımanın artan maliyeti konusunda ne yapılması gerektiği üzerinde anlaşamadı.
 :::
+
+:::ornek Örnek 8 — Diyalog tamamlama (belirsiz ilgi zamiri)
+**Coach:** We have only one ticket left for the final match.
+
+**Player:** Who's going to get it? We all want to go.
+
+**Coach:** ---- scores the most goals in today's training will get the ticket. That's the fairest way.
+
+A) Whatever
+B) Which
+C) Who that
+D) Whoever
+E) Whom
+---
+Antrenör, bileti alacak kişiyi henüz **belirli olmayan** biri olarak tanımlıyor: "Antrenmanda en çok golü kim atarsa bileti o alacak." "Kim … -rsa" anlamını veren ve kendi başına cümlenin öznesi olabilen belirsiz ilgi zamiri *whoever*'dır (= the person who / anyone who).
+
+- A) *Whatever* nesne ve şeyler için kullanılır (ne … -rsa); burada kişi söz konusudur.
+- B) *Which* öncül ister; cümlede öncül yoktur.
+- C) "Who that" dil bilgisi bakımından mümkün bir yapı değildir.
+- E) *Whom* nesne görevindedir; burada boşluk "scores" fiilinin öznesidir. Ayrıca öncülsüz kullanılamaz.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Boşluktan önce **öncül yoksa** ve boşluk bir fiilin öznesi ya da nesnesi olarak "… olan şey" anlamı taşıyorsa *what* seçin; öncül varsa *what* her zaman yanlıştır. *All, everything, the only, the first* ve üstünlük sıfatlarından sonra *that* tercih edilir.
 
 ## 8. Kısaltılmış Relative Clause'lar (Reduced Relative Clauses)
 
@@ -378,7 +475,7 @@ Zamir + be + sıfat öbeği ya da isim öbeği de kısaltılabilir:
 Kısaltma yapılırken zamir ve yardımcı fiil **birlikte** atılır. *the students ~~who taking part~~* (zamir kalmış, yardımcı fiil gitmiş) ve *the buildings ~~which damaged~~* (edilgen anlam etken biçimde yazılmış: binalar kendisi bir şeye hasar vermiş gibi) en yaygın iki çeldiricidir. Ayrıca **having + V3** biçimi, adverbial clause (zarf cümleciği) kısaltmalarında kullanılır; sıfat cümleciği kısaltması olarak **kullanılmaz**: *The man ~~having written~~ the letter* yerine *The man who wrote / who had written the letter* denir.
 :::
 
-:::ornek Örnek 5 — Kısaltılmış relative clause
+:::ornek Örnek 9 — Kısaltılmış relative clause
 Many of the artefacts ---- during last year's excavation are now on display in the city museum.
 
 A) uncovering
@@ -393,6 +490,8 @@ Diğer seçenekler: A (uncovering) etken kısaltmadır; eserler bir şeyi ortaya
 
 Çeviri: Geçen yılki kazı sırasında gün ışığına çıkarılan eserlerin birçoğu şu anda şehir müzesinde sergileniyor.
 :::
+
+**Sınav ipucu:** Kısaltılmış relative clause sorusunda öncülün eylemi **yapan** mı (V-ing) yoksa eylemden **etkilenen** mi (V3) olduğunu belirleyin; *the first, the last, the only* ve sıra sayılarından sonra *to V1* bekleyin.
 
 ## 9. Ek Ayrıntılar ve Akademik Kullanımlar
 
@@ -422,7 +521,7 @@ Akademik metinlerde zaman ve süreç anlatımlarında sıkça karşılaşılır:
 - *The study covers a period **during which** the economy grew rapidly.* — Çalışma, ekonominin hızla büyüdüğü bir dönemi kapsıyor.
 - *The process **by which** plants convert light into energy is called photosynthesis.* — Bitkilerin ışığı enerjiye dönüştürdüğü sürece fotosentez denir.
 
-:::ornek Örnek 6 — Yer adı ama tam cümle
+:::ornek Örnek 10 — Yer adı ama tam cümle
 Ankara, ---- the Grand National Assembly of Türkiye is located, became the capital of Türkiye in 1923.
 
 A) which
@@ -437,6 +536,29 @@ Diğer seçenekler: A (which) cümlecikte özne ya da nesne eksik olsaydı ya da
 
 Çeviri: Türkiye Büyük Millet Meclisinin bulunduğu Ankara, 1923'te Türkiye'nin başkenti oldu.
 :::
+
+:::ornek Örnek 11 — İngilizceden Türkçeye çeviri (akademik in which)
+"The report describes the conditions under which the workers had to operate during the construction of the dam."
+
+Bu cümlenin en doğru Türkçe karşılığı hangisidir?
+
+A) Rapor, barajın inşası sırasında işçilerin çalışmak zorunda kaldığı koşulları anlatmaktadır.
+B) Rapor, barajın inşası sırasında işçilerin çalışma koşullarını iyileştirmenin zorunlu olduğunu anlatmaktadır.
+C) Rapor, işçilerin barajı inşa ederken hangi koşullarda çalışmak istediklerini anlatmaktadır.
+D) Barajın inşası sırasında işçiler, raporda anlatılan koşullar altında çalışmayı reddetmiştir.
+E) Rapor, işçilerin baraj inşaatından sonra çalıştıkları koşulları anlatmaktadır.
+---
+"Under which" resmî bir ilgi yapısıdır ve "under the conditions" ifadesini cümleciğe bağlar: "işçilerin … altında çalışmak zorunda kaldığı koşullar". "Had to" zorunluluğu (zorunda kalmak), "during the construction" ise zamanı (inşası sırasında) bildirir. A seçeneği bu öğelerin tümünü korur.
+
+- B) Kaynak cümlede "iyileştirmek" anlamı yoktur; zorunluluk yanlış öğeye bağlanmıştır.
+- C) "Had to" (zorunda kalmak) "istemek" olarak çevrilmiştir.
+- D) Özne ve yüklem değişmiş, "reddetmek" gibi kaynakta olmayan bir eylem eklenmiştir.
+- E) "During" (sırasında) "sonra" olarak çevrilmiştir.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Uzun akademik cümlelerde fiilin öncüle değil en yakın isme uydurulması sık yapılan hatadır; relative clause'un fiilini her zaman öncülün sayısına göre seçin (*one of the students who **are**…*, *the only one of the students who **is**…*).
 
 ## 10. Özet Tablo
 
@@ -467,6 +589,8 @@ Diğer seçenekler: A (which) cümlecikte özne ya da nesne eksik olsaydı ya da
 - Boşluktan **önce virgül** varsa → that yok; edat varsa → that ve who yok.
 :::
 
+**Sınav ipucu:** Özet tablodaki "öncül türü + görev → zamir" eşleşmesini kısa bir kontrol listesi olarak kullanın: kim/ne, özne/nesne/aidiyet, virgül var mı, edat var mı.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Soru tipleri
@@ -492,6 +616,8 @@ Diğer seçenekler: A (which) cümlecikte özne ya da nesne eksik olsaydı ya da
 - Okuduğunuz akademik metinlerde (bilimsel haberler, ders kitapları) her relative clause'un altını çizip öncülünü ve zamirin görevini belirleyin. Bu alıştırma, okuma sorularında uzun cümleleri çözümlemenizi de hızlandırır.
 - Sık kullanılan "fiil + edat" kalıplarından (depend on, rely on, consist of, refer to, deal with, result in, be based on) bir liste oluşturun; edatlı ilgi zamiri soruları büyük ölçüde bu kalıplara dayanır.
 - Bu uygulamadaki **hap bilgi kartları** ile "virgül → that yok", "edat → whom/which" ve "the first → to V1" kurallarını düzenli tekrar edin.
+
+**Sınav ipucu:** Relative clause soruları genellikle kısa sürede çözülür; ilk turda bu soruları hızla bitirip zamanı okuma ve paragraf sorularına ayırın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin YDS, YÖKDİL ve YDT sınavlarında yoklanan İngilizce dil bilgisi kapsamı ile MEB ortaöğretim İngilizce öğretim programının ilgili kazanımları esas alınarak, standart İngilizce betimleyici dil bilgisi kaynaklarında genel kabul gören kurallar doğrultusunda özgün olarak hazırlanmıştır. Örnek cümleler ve sorular özgündür. Bazı kullanımlar (ör. nesne görevinde who/whom, edatın cümle sonunda kalması) resmî ve gündelik dil arasında farklılık gösterir; sınavlarda resmî kullanım esas alınmalıdır.

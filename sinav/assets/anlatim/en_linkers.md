@@ -22,6 +22,8 @@ Bir bağlaç sorusunu doğru çözmek için iki ayrı soruyu yanıtlamak gerekir
 
 Sınav soruları bu iki eksenin kesiştiği yerden hazırlanır. Örneğin *although* ile *despite* aynı anlamı (zıtlık) taşır ama farklı yapı ister; *because* ile *although* aynı yapıyı (cümle) ister ama ters anlam taşır. Çeldiriciler genellikle ya doğru anlamlı ama yanlış yapılı ya da doğru yapılı ama yanlış anlamlı seçeneklerdir. Bu nedenle çözümde önce yapıya göre eleme yapmak, sonra kalan seçenekleri anlama göre sınamak en güvenli yoldur.
 
+**Sınav ipucu:** Bağlaç sorusunda anlamdan önce **yapıya** bakın: Boşluktan sonra tam cümle mi, isim öbeği mi, yoksa nokta/noktalı virgülden sonra virgüllü bir zarf mı geliyor? Bu tek kontrol çoğu zaman üç şıkkı eler.
+
 ## 2. Üç Temel Sınıf: Bağlaç, Bağlayıcı Zarf ve Edat
 
 Türkçede hepsine gevşek biçimde "bağlaç" dense de İngilizcede iki bölümü birbirine bağlayan sözcükler dil bilgisi açısından üç ayrı sınıfa ayrılır. Bu ayrımı bilmek, soruların yarısını anlam düşünmeden çözmenizi sağlar.
@@ -71,6 +73,8 @@ Bu zarflar cümlenin ortasına ya da sonuna da yerleşebilir: *The vaccine, howe
 :::dikkat Sık yapılan hata: Çift bağlaç ve virgülle cümle bağlama
 İki cümle **tek bir** bağlaçla birleştirilir. *~~Although~~ it was late, ~~but~~ they continued working* yanlıştır; ya *Although it was late, they continued* ya da *It was late, but they continued* denir. Aynı şekilde *because … so* de birlikte kullanılmaz. Tersi hata da sık görülür: İki tam cümle arasına yalnızca virgül ve *however / therefore / moreover* konursa (comma splice) cümle bozulur. Bir şıkta "virgül + however + tam cümle" görüyorsanız, boşluktan önce noktalı virgül ya da nokta yoksa o şık dil bilgisel olarak hatalıdır.
 :::
+
+**Sınav ipucu:** Aynı anlamı taşıyan üçlüleri birlikte ezberleyin: *although* (cümle) – *despite* (isim) – *however* (bağlayıcı zarf); *because* – *because of* – *therefore*. Sınav, anlamı doğru ama yapısı yanlış olan şıkla tuzak kurar.
 
 ## 3. Zıtlık ve Beklenmedik Durum (Contrast and Concession)
 
@@ -168,6 +172,8 @@ D (Unless) "-mezse" anlamında olumsuz koşul bildirir; "ilacın etkisi gösteri
 Çeviri: İlacın klinik deneylerde semptomları azalttığı gösterilmiş olsa da karaciğer üzerindeki uzun vadeli etkileri büyük ölçüde bilinmemektedir.
 :::
 
+**Sınav ipucu:** Zıtlık sorularında iki yarı arasındaki ilişkiyi Türkçe "-e rağmen" ile okuyun; anlam bozulmuyorsa zıtlık bağlacı doğrudur. *While / whereas* iki öğeyi karşılaştırır, *although / even though* beklenmedik sonucu bildirir.
+
 ## 4. Neden (Cause and Reason)
 
 ### 4.1. Cümle alan neden bağlaçları
@@ -217,6 +223,27 @@ Geleneksel dil bilgisinde **due to** özellikle *be* fiilinden sonra (*The delay
 Hem *due to* hem *because* neden bildirir; ama *due to*dan sonra **cümle gelmez**. *The flight was cancelled ~~due to~~ the weather was bad* yanlıştır; doğru biçimler *because the weather was bad* ya da *due to the bad weather* / *due to the fact that the weather was bad*. Şıklarda aynı anlamı taşıyan bir bağlaç ve bir edat birlikte bulunuyorsa, karar boşluktan sonraki yapının bir yüklem içerip içermemesine göre verilir.
 :::
 
+:::ornek Örnek 2 — Hatalı cümleyi bulma (neden bağlaçları)
+Aşağıdaki cümlelerden hangisi dil bilgisi bakımından **hatalıdır**?
+
+A) The flight was delayed due to the fact that the crew had not arrived.
+B) Owing to a shortage of funds, the project was suspended.
+C) As the museum is closed on Mondays, we will visit it on Tuesday.
+D) Since few people attended, the meeting was cancelled.
+E) The harvest was poor because of the summer was exceptionally dry.
+---
+*Because of* bir **edattır**; ardından isim ya da isim öbeği gelir. Bu cümlede ise ardından tam bir cümle (the summer **was** exceptionally dry) gelmiştir. Doğrusu: "…**because** the summer was exceptionally dry" ya da "…because of the exceptionally dry summer."
+
+- A) *Due to the fact that* bir öbek bağlaçtır ve tam cümle alır; doğrudur.
+- B) *Owing to* edattır ve isim öbeği (a shortage of funds) almıştır; doğrudur.
+- C) *As* burada neden bağlacıdır (… -dığı için) ve tam cümle almıştır.
+- D) *Since* burada zaman değil neden bildirir; tam cümle alır ve doğrudur.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** *Because of, due to, owing to, on account of, as a result of* edattır ve isim alır; sonuna *the fact that* eklenirse cümle alabilir. Şıklarda "edat + tam cümle" birleşimini gördüğünüz anda eleyin.
+
 ## 5. Sonuç (Result and Consequence)
 
 ### 5.1. Sonuç bildiren bağlaç ve zarflar
@@ -252,7 +279,7 @@ Bir niteliğin derecesinin yol açtığı sonucu bildirir: "o kadar … ki".
 
 Devrik yapıda *so* başa alınır: ***So** complex **was** the problem **that** even experts disagreed.* (Sorun o kadar karmaşıktı ki uzmanlar bile anlaşamadı.)
 
-:::ornek Örnek 2 — so … that / such … that
+:::ornek Örnek 3 — so … that / such … that
 The new material is ---- light and durable that engineers expect it to replace aluminium in many aircraft components.
 
 A) such
@@ -267,6 +294,8 @@ A (such) isimle birlikte kullanılır (*such a light material that…*); burada 
 
 Çeviri: Yeni malzeme o kadar hafif ve dayanıklıdır ki mühendisler onun birçok uçak bileşeninde alüminyumun yerini almasını bekliyor.
 :::
+
+**Sınav ipucu:** *So + sıfat/zarf + that*, *such + (a/an) + sıfat + isim + that* kalıbını boşluktan sonraki kelimeye bakarak seçin; *therefore, thus, consequently* ise nokta ya da noktalı virgülden sonra virgülle gelir ve iki cümleyi tek başına bağlamaz.
 
 ## 6. Amaç (Purpose)
 
@@ -291,6 +320,8 @@ A (such) isimle birlikte kullanılır (*such a light material that…*); burada 
 
 - *He left early **so that** he could catch the train.* — Treni yakalayabilsin diye erken çıktı. (amaç)
 - *He left early, **so** he caught the train.* — Erken çıktı, bu yüzden treni yakaladı. (sonuç)
+
+**Sınav ipucu:** Amaç sorularında öznenin değişip değişmediğine bakın: Aynı özne için *to / in order to / so as to + V1*, farklı özne için *so that + özne + can/could/will/would*. Olumsuz amaç *so as not to / in order not to* ile verilir; *to not* yerine bu kalıpları tercih edin.
 
 ## 7. Koşul (Condition)
 
@@ -321,6 +352,29 @@ A (such) isimle birlikte kullanılır (*such a light material that…*); burada 
 **but for / without + isim:** "… olmasaydı". Gerçek dışı koşul bildirir: ***But for** her support, the project would have failed.* (Onun desteği olmasaydı proje başarısız olurdu.)
 
 Koşul cümlelerinin zaman uyumu ayrı bir konu olarak işlenmektedir; burada bağlacın anlamını ve ardından gelen yapıyı tanımak yeterlidir.
+
+:::ornek Örnek 4 — Eş anlamlı ifade bulma
+"Participants will receive a certificate **provided that** they attend at least eighty per cent of the sessions."
+
+Bu cümledeki altı çizili ifadenin anlamca en yakın karşılığı hangisidir?
+
+A) as long as
+B) even if
+C) in case
+D) whereas
+E) unless
+---
+*Provided that* "… şartıyla, … olması koşuluyla" anlamında bir **şart** bağlacıdır. Aynı anlamı *as long as, providing (that), on condition that* verir. (Katılımcılar, oturumların en az yüzde sekseninde bulunmaları şartıyla sertifika alacaklar.)
+
+- B) *Even if* "-sa bile" demektir; şartın önemsiz olduğunu söyler, anlamı tersine çevirir.
+- C) *In case* "… ihtimaline karşı" anlamında önlem bildirir.
+- D) *Whereas* iki durumu karşılaştıran zıtlık bağlacıdır.
+- E) *Unless* "if … not" anlamındadır; cümleyi "katılmazlarsa sertifika alacaklar" gibi mantıksız bir anlama dönüştürür.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Koşul bağlaçlarının "olumlu / olumsuz" yönünü karıştırmayın: *unless* = *if … not*; *as long as / provided that* = *only if*. Bağlaç değiştirildiğinde cümlenin olumluluğunun da değişip değişmediğini kontrol edin.
 
 ## 8. Zaman (Time)
 
@@ -354,7 +408,7 @@ Bu kalıplarda üç kural vardır: İlk bölüm **past perfect** ile ve **devrik
 
 Benzer bir vurgu kalıbı *It was not until … that* yapısıdır: ***It was not until** the 1990s **that** the theory was widely accepted.* (Kuram ancak 1990'larda yaygın olarak kabul gördü.) Devrik biçimi: ***Not until** the 1990s **was** the theory widely accepted.*
 
-:::ornek Örnek 3 — Devrik zaman kalıbı
+:::ornek Örnek 5 — Devrik zaman kalıbı
 No sooner had the researchers published their findings ---- other laboratories began trying to replicate the experiment.
 
 A) when
@@ -369,6 +423,31 @@ A (when) ve E (before) *hardly / scarcely / barely* ile eşleşir; *no sooner* i
 
 Çeviri: Araştırmacılar bulgularını yayımlar yayımlamaz başka laboratuvarlar deneyi tekrarlamaya çalışmaya başladı.
 :::
+
+:::ornek Örnek 6 — Diyalog tamamlama (zaman bağlaçları)
+**Receptionist:** I'm afraid Dr. Arslan is still in surgery.
+
+**Patient:** Should I wait here or come back later?
+
+**Receptionist:** You can wait in the lounge. I'll let you know ---- she comes out of the operating room.
+
+A) as soon as
+B) by the time
+C) until
+D) while
+E) during
+---
+Resepsiyonist, doktor ameliyathaneden **çıkar çıkmaz** hastaya haber vereceğini söylüyor. Bir eylemin hemen ardından ikinci eylemin geleceğini bildiren bağlaç *as soon as*'tir (… -er -mez). Zaman yan cümlesinde gelecek anlamın Simple Present (comes out) ile verildiğine de dikkat edin.
+
+- B) *By the time* "… olana kadar (o zamana kadar çoktan)" anlamındadır ve genellikle ana cümlede Perfect yapı ister; haber verme eylemi için uygun değildir.
+- C) *Until* "… -e kadar" demektir; resepsiyonistin doktor çıkana kadar sürekli haber vermesi anlamsızdır.
+- D) *While* eş zamanlı süren eylemleri bağlar; "çıkmak" anlık bir eylemdir.
+- E) *During* edattır; ardından tam cümle değil isim gelir.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Zaman bağlaçlarında eylemin **anlık mı süreç mi** olduğuna bakın: anlık eylemler için *when, as soon as, the moment*; süreçler için *while, as*; bitiş noktası için *until / till*; "o zamana kadar çoktan" anlamı için *by the time* + Perfect yapı.
 
 ## 9. Ekleme, Örnekleme, Açıklama ve Benzerlik
 
@@ -418,7 +497,7 @@ Ekleme zarfları **aynı yönde** iki bilgi ekler. Bu nedenle olumlu bir özelli
 - **rather than:** "-den ziyade, -mek yerine". Ardından isim, V1, V-ing ya da paralel yapı gelir: *I would prefer to walk **rather than** take a taxi.*
 - **or / alternatively:** "ya da / alternatif olarak".
 
-:::ornek Örnek 4 — Ekleme mi, zıtlık mı?
+:::ornek Örnek 7 — Ekleme mi, zıtlık mı?
 Solar panels have become considerably cheaper over the past two decades. ----, their efficiency has steadily improved, making them an attractive option even in less sunny regions.
 
 A) However
@@ -433,6 +512,26 @@ A (However) ve E (Nevertheless) zıtlık ya da beklenmedik durum gerektirir; iki
 
 Çeviri: Güneş panelleri son yirmi yılda önemli ölçüde ucuzladı. Üstelik verimleri de sürekli arttı; bu da onları daha az güneşli bölgelerde bile cazip bir seçenek hâline getirdi.
 :::
+
+:::ornek Örnek 8 — Anlam bütünlüğünü bozan cümle
+(I) Urban gardens are becoming increasingly popular in many large cities around the world. (II) In addition to providing fresh vegetables, they offer residents a place to relax and meet their neighbours. (III) Moreover, studies suggest that such gardens can reduce the temperature of the surrounding area in summer. (IV) Nevertheless, the first skyscrapers were built in Chicago at the end of the nineteenth century. (V) For these reasons, several municipalities have started to support community gardening projects financially.
+
+Yukarıdaki parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?
+
+A) I
+B) II
+C) III
+D) IV
+E) V
+---
+Parça kent bahçelerinin yaygınlaşmasını ve faydalarını anlatıyor. Bağlaçlar akışı açıkça gösterir: II'de *in addition to* ile bir fayda eklenir, III'te *moreover* ile ikinci bir fayda gelir, V'te *for these reasons* ile sonuç bağlanır. IV ise gökdelenlerin tarihine geçer; konuyla ilgisizdir ve başındaki *nevertheless* (yine de) bağlacı önceki cümleyle hiçbir zıtlık ilişkisi kurmaz.
+
+- A), B), C) ve E) Her biri konuyu (kent bahçeleri) sürdürür ve kullandığı bağlaç bir önceki cümleyle mantıklı bir ilişki kurar.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Paragraf sorularında bağlaçlar "yol işaretidir": *moreover, in addition* aynı yönde devam, *however, nevertheless* yön değişimi, *for example* somutlaştırma, *therefore, for these reasons* sonuç bildirir. Bağlacın kurduğu ilişki önceki cümleyle uyuşmuyorsa o cümle büyük olasılıkla akışı bozan cümledir.
 
 ## 10. Çiftli Bağlaçlar (Correlative Conjunctions)
 
@@ -469,7 +568,7 @@ A (However) ve E (Nevertheless) zıtlık ya da beklenmedik durum gerektirir; iki
 *neither … nor* zaten olumsuz anlam taşır; yüklem ayrıca olumsuz yapılmaz. *Neither the doctor nor the nurse ~~didn't know~~* yanlıştır; doğrusu *Neither the doctor nor the nurse knew*. Olumsuz yüklemle birlikte *either … or* kullanılır: *The doctor didn't know, and the nurse didn't **either**.* Ayrıca *neither* ile *or*, *either* ile *nor* eşleşmez; sınavda en sık çeldirici bu yanlış eşleşmedir.
 :::
 
-:::ornek Örnek 5 — Çiftli bağlaç ve devrik yapı
+:::ornek Örnek 9 — Çiftli bağlaç ve devrik yapı
 Not only ---- the new regulation increase administrative costs, but it also discouraged small firms from entering the market.
 
 A) has
@@ -484,6 +583,8 @@ A (has) ve E (had) ardından V3 ister (*has increased / had increased*); "increa
 
 Çeviri: Yeni düzenleme yalnızca idari maliyetleri artırmakla kalmadı, aynı zamanda küçük firmaları piyasaya girmekten caydırdı.
 :::
+
+**Sınav ipucu:** *Not only … but also, neither … nor, either … or, both … and* yapılarında paralelliği kontrol edin: İki parça aynı türden olmalıdır (isim–isim, fiil–fiil). *Not only* cümle başındaysa ardından devrik yapı (yardımcı fiil + özne) gelir.
 
 ## 11. Diğer Önemli Edat Öbekleri
 
@@ -509,7 +610,7 @@ Akademik metinlerde ve YÖKDİL'de sık geçen, bağlaç işlevi gören edat öb
 - ***In the absence of** reliable data, the committee postponed its decision.* — Güvenilir veri bulunmadığından kurul kararını erteledi.
 - ***In terms of** cost, the second option is clearly better.* — Maliyet açısından ikinci seçenek açıkça daha iyidir.
 
-:::ornek Örnek 6 — Cloze test tarzı (iki boşluk)
+:::ornek Örnek 10 — Cloze test tarzı (iki boşluk)
 Many coastal cities are investing heavily in flood defences. (I) ---- these efforts, rising sea levels are expected to threaten millions of people by the end of the century. (II) ----, some planners argue that relocating vulnerable communities may eventually prove more practical than building ever-higher walls.
 
 A) Because of / Similarly
@@ -525,7 +626,7 @@ E) In spite of / In other words
 Çeviri: Birçok kıyı kenti sel savunmasına yoğun yatırım yapıyor. Bu çabalara rağmen yükselen deniz seviyesinin yüzyılın sonuna kadar milyonlarca insanı tehdit etmesi bekleniyor. Bu nedenle bazı planlamacılar, savunmasız toplulukları başka yerlere taşımanın sonunda giderek yükselen duvarlar inşa etmekten daha uygulanabilir olabileceğini savunuyor.
 :::
 
-:::ornek Örnek 7 — Amaç ve olumsuz amaç
+:::ornek Örnek 11 — Amaç ve olumsuz amaç
 The researchers did not tell the participants the real aim of the study ---- influence their responses.
 
 A) so that not
@@ -540,6 +641,8 @@ B (in order to) "etkilemek için" anlamına gelir; araştırmacıların yanıtla
 
 Çeviri: Araştırmacılar, yanıtlarını etkilememek için katılımcılara çalışmanın gerçek amacını söylemediler.
 :::
+
+**Sınav ipucu:** *In terms of, with regard to, in addition to, at the expense of, regardless of* gibi edat öbeklerinden sonra isim ya da V-ing gelir; bu öbekler sınavda en çok "anlam + yapı" birlikte sorulan kalıplardır.
 
 ## 12. Özet Tablo
 
@@ -565,6 +668,8 @@ B (in order to) "etkilemek için" anlamına gelir; araştırmacıların yanıtla
 - **On the contrary** reddeder; **in contrast** karşılaştırır.
 :::
 
+**Sınav ipucu:** Özet tabloyu "anlam" satırları ve "yapı" sütunlarıyla bir ızgara gibi çalışın; bir bağlacı gördüğünüzde hem anlamını hem de ardından ne geldiğini aynı anda söyleyebilmelisiniz.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Soru tipleri
@@ -589,6 +694,8 @@ B (in order to) "etkilemek için" anlamına gelir; araştırmacıların yanıtla
 - Bu konudaki bağlaçları anlam gruplarına göre üç sütunlu bir tabloya (+cümle / +isim / zarf) yazın ve her birine kendi örnek cümlenizi ekleyin. Yapı sınıfını bilmeden yapılan ezber sınavda işe yaramaz.
 - Okuduğunuz akademik makalelerde bağlayıcı zarfların altını çizin; her birinin önceki cümleyle nasıl bir ilişki kurduğunu (ekleme, zıtlık, sonuç) kenara not edin.
 - Uygulamadaki hap bilgi kartlarıyla *despite / although*, *whereas*, *much as*, *no sooner … than* gibi sık sorulan ayrımları düzenli tekrar edin.
+
+**Sınav ipucu:** Cloze test sorularında önce boşluğun bulunduğu cümleyi ve bir önceki cümleyi okuyun; bağlaç soruları paragrafın tamamını değil, çoğu zaman yalnızca bu iki cümlenin ilişkisini sorar.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin YDS, YÖKDİL ve YDT sınavlarında yoklanan İngilizce dil bilgisi kapsamı ile MEB ortaöğretim İngilizce öğretim programının bağlaçlar ve cümle bağlayıcılarla ilgili kazanımları esas alınarak, standart İngilizce betimleyici dil bilgisi kaynaklarında genel kabul gören kurallar doğrultusunda özgün olarak hazırlanmıştır. Örnek cümleler ve sorular özgündür. Bazı kullanımlar (cümle başında *due to*, gündelik dilde *though*, *whilst* gibi İngiliz İngilizcesine özgü biçimler) resmî ve gündelik dil arasında ya da İngiliz ve Amerikan İngilizcesi arasında farklılık gösterebilir; sınavlarda resmî yazı dili esas alınmalıdır.

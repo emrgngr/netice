@@ -49,6 +49,8 @@ Korecede yüklemin sonu, konuşanın dinleyiciyle ilişkisini ve ortamın resmiy
 
 Sınav metinlerinde gazete, kitap ve akademik yazının **-다** biçimi (가다 → 간다, 먹다 → 먹는다, 크다 → 크다) da sık görülür. Bu biçim "kaba" değil, **yazı dilinin tarafsız** üslubudur. Üslup farkı cümlenin **anlamını değiştirmez**; çeviri sorularında 갑니다, 가요 ve 간다 aynı Türkçe karşılığı alır.
 
+**Sınav ipucu:** Korece cümlede yüklem her zaman sondadır; uzun bir cümleyle karşılaştığınızda önce sondaki çekimli fiili ve onun saygı/zaman eklerini çözün, ardından eklere bakarak öğeleri geriye doğru ayırın.
+
 ## 2. İsim Cümleleri ve Varlık Bildiren Yüklemler
 
 ### 이다 ve 아니다: "-dır" ve "değil"
@@ -82,6 +84,8 @@ Yer bildiren isimler 의 olmadan doğrudan bağlanır ve 에 alır: 책상 **위
 | Yer | 여기 burası | 거기 orası | 저기 oradaki | 어디 nere |
 
 이·그·저 tek başına kullanılamaz, **mutlaka bir isimden önce** gelir. 그 ayrıca metinde **daha önce sözü geçen** şeyi gösterir ("o adam, söz konusu adam"): 그 사람 = o kişi. 그는 / 그녀는 yazı dilinde "o (erkek) / o (kadın)" zamiri olarak da kullanılır.
+
+**Sınav ipucu:** 이에요/예요 seçimi, önceki ismin ünsüzle mi ünlüyle mi bittiğine bağlıdır; olumsuzda ise 이/가 아니에요 kalıbı kullanılır. 있다/없다 ile 이다/아니다'yı karıştıran şıkları "var/yok" ile "-dır/değildir" ayrımıyla eleyin.
 
 ## 3. Ekler (조사): Korece Gramerin Kalbi
 
@@ -172,6 +176,20 @@ E) 에 / 로 / 에서
 Birinci boşluk **araç** bildirir: (으)로. 지하철 ㄹ ile bittiği için **으로 değil 로** alır; A ve D bu yüzden elenir. İkinci boşluk **gidilen yer**dir (가다): **에**; C'deki 에서 eylemin yapıldığı yer içindir. Üçüncü boşluk **çalışma eyleminin yapıldığı yer**dir (일하다): **에서**. E'de araç ve yer ekleri yer değiştirmiştir. Cümle: *Jeoneun maeil jihacheollo hoesa-e gayo. Hoesa-eseo keompyuteoro ilhaeyo.* — "Her gün metroyla işe giderim. İşyerinde bilgisayarla çalışırım." **Doğru cevap: B.**
 :::
 
+:::ornek Örnek 2 — Hatalı cümleyi bulma (ek uyumu)
+Aşağıdaki cümlelerden hangisinde ek kullanımı **yanlıştır**?
+
+A) 저는 대학생이에요.
+B) 동생이 도서관에 가요.
+C) 이것은 제 가방이에요.
+D) 친구와 같이 영화를 봤어요.
+E) 우리 집는 서울에 있어요.
+---
+Konu eki iki biçimlidir: ünsüzle biten isimden sonra **은**, ünlüyle biten isimden sonra **는** gelir. 집 *jip* (ev) ㅂ ünsüzüyle bittiği için doğru biçim **집은**dir: 우리 집은 서울에 있어요 — "Evimiz Seul'de." A'da 저 ünlüyle bittiğinden 는 doğrudur; B'de 동생 ünsüzle bittiğinden özne eki 이 doğrudur; C'de 이것 ünsüzle bittiği için 은 doğrudur; D'de 친구 ünlüyle bittiği için 와 doğrudur (ünsüzden sonra 과 gelirdi). **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Ek sorularında önce önceki ismin son sesine bakın (은/는, 이/가, 을/를, 과/와, 으로/로); ardından anlam ayrımına geçin: 은/는 konu ve karşıtlık, 이/가 yeni bilgi ve özne; 에 varış/bulunma, 에서 eylem yeri.
+
 ## 4. Fiil ve Sıfatların Çekimi
 
 Korecede fiiller (동사) ve sıfatlar (형용사) aynı biçimde çekimlenir; sıfatlar Türkçedeki "güzel**dir**" gibi doğrudan yüklem olur ve **이다 gerektirmez**: 날씨가 좋아요 (hava güzel). Sözlük biçimi **gövde + 다**'dır: 가다 (gitmek) → gövde 가-, 먹다 (yemek) → gövde 먹-, 좋다 (iyi olmak) → gövde 좋-.
@@ -221,6 +239,20 @@ Gövde **ünlüyle başlayan bir ek** (-아요/어요, -았/었-, -(으)면, -(�
 Sınavda en sık görülen çeldiriciler düzensiz gövdelerin "kurala uygun görünen" yanlış biçimleridir: 덥다 → 덥어요 (doğrusu **더워요**), 듣다 → 듣어요 (doğrusu **들어요**), 모르다 → 모르어요 (doğrusu **몰라요**), 바쁘다 → 바쁘어요 (doğrusu **바빠요**), 살다 → 살세요 (doğrusu **사세요**). Aynı kalıpta görünen düzenli fiilleri de karıştırmayın: 입다 → 입어요 (입워요 değil), 받다 → 받아요 (발아요 değil), 웃다 → 웃어요. Düzensizlik yalnızca **ünlüyle başlayan ek** önünde ortaya çıkar; -고, -지만, -습니다 gibi ünsüzle başlayan eklerde gövde değişmez: 덥고, 듣지만, 듣습니다.
 :::
 
+:::ornek Örnek 3 — Cümle tamamlama (düzensiz çekim)
+오늘은 날씨가 너무 ____. 에어컨을 켤까요?
+
+A) 덥어요
+B) 더와요
+C) 덥워요
+D) 더워요
+E) 덥아요
+---
+덥다 *deopda* (sıcak olmak) **ㅂ düzensiz** bir sıfattır: ünlüyle başlayan bir ek geldiğinde kökteki ㅂ, 우'ya dönüşür ve 우 + 어 → **워** olur: 덥 + 어요 → **더워요**. A ve E, düzensizliği yok sayan düzenli çekimlerdir. B, ㅂ→오 dönüşümünü uygular; bu yalnız 돕다 (돕다→도와요) ve 곱다 gibi birkaç kelimede görülür. C ise ㅂ'yi korurken 워'yu da ekler. Cümle: *Oneureun nalssiga neomu deowoyo. Eeokeoneul kyeolkkayo?* — "Bugün hava çok sıcak. Klimayı açalım mı?" **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Düzensiz fiil ve sıfatları (ㅂ, ㄷ, ㅅ, 르, ㅡ, ㅎ) gruplar hâlinde ezberleyin ve her birinin -아요/어요 biçimini sesli tekrar edin; çeldiriciler genellikle düzensizliği yok sayan "mantıklı görünen" düzenli biçimlerdir.
+
 ## 5. Zamanlar ve Görünüş
 
 | Yapı | İşlev | Örnek ve çeviri |
@@ -239,7 +271,7 @@ Geçmiş zaman eki gövdenin son ünlüsüne göre seçilir: ㅏ/ㅗ → **-았-
 
 -겠-'in 1. kişide niyet bildirmesi önemlidir: 제가 전화하겠습니다 (Ben ararım). 잘 먹겠습니다 (Afiyetle yiyeceğim — yemekten önce söylenen kalıp) ve 알겠습니다 (anladım, peki) bu ekin kalıplaşmış kullanımlarıdır.
 
-:::ornek Örnek 2 — Zaman ve çekim
+:::ornek Örnek 4 — Zaman ve çekim
 지난주에는 날씨가 아주 ____ 그래서 집에만 있었어요.
 
 A) 추워요
@@ -250,6 +282,8 @@ E) 춥고 있어요
 ---
 지난주 (geçen hafta) **geçmiş zaman** gerektirir; bu, D'deki gelecek zamanı ve A'daki şimdiki zamanı eler. 춥다 bir **ㅂ düzensiz** sıfattır: ㅂ → 우 olur, ardından 었 eklenir: 추우 + 었 → **추웠어요**. B'de düzensizlik uygulanmamıştır (춥었어요 yanlış). E'de -고 있다 sıfatla kullanılmıştır; sıfatlar süreklilik eki almaz. Cümle: *Jinanju-eneun nalssiga aju chuwosseoyo. Geuraeseo jibeman isseosseoyo.* — "Geçen hafta hava çok soğuktu. Bu yüzden yalnızca evde kaldım." **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Zaman sorularında cümledeki zaman zarfına (어제, 지금, 내일) bakın; -았/었- geçmiş, -고 있다 süren eylem, -(으)ㄹ 거예요 gelecek ve tahmin bildirir.
 
 ## 6. Olumsuzluk
 
@@ -283,7 +317,7 @@ Bazı sözcüklerin olumsuz karşılığı ayrı bir kelimedir: 있다 → **없
 
 **밖에** her zaman olumsuz yüklemle kullanılır ve anlamı olumludur ("yalnızca"): 천 원밖에 없어요 = Yalnızca bin wonum var. 만 ile benzer anlam verir, ancak 밖에 "yetersiz, beklenenden az" tonunu taşır.
 
-:::ornek Örnek 3 — Olumsuzluk (안 / 못)
+:::ornek Örnek 5 — Olumsuzluk (안 / 못)
 "Dün çok yorgun olduğum için ödevimi yapamadım." cümlesinin en uygun Korece karşılığı hangisidir?
 
 A) 어제 너무 피곤해서 숙제를 안 했어요.
@@ -294,6 +328,8 @@ E) 어제 숙제를 해서 너무 피곤했어요.
 ---
 Türkçe cümlede iki unsur var: **sebep** ("yorgun olduğum için" → -아서/어서) ve **yapamama** ("yapamadım" → 못). B ikisini de doğru verir: 피곤해서 (yorgun olduğu için), 숙제를 못 했어요 (ödevi yapamadım). A'daki **안** "yapmadım" anlamındadır; bilinçli tercihi anlatır, imkânsızlığı değil. C zıtlık (-지만) kurmuş ve sonucu olumlu yapmıştır. D'deki -지 마세요 bir yasak/rica kipidir ve geçmiş zaman anlatımında kullanılamaz. E'de sebep ile sonuç yer değiştirmiştir ("ödevi yaptığım için çok yoruldum"). Cümle: *Eoje neomu pigonhaeseo sukjereul mot haesseoyo.* **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** 안 isteğe bağlı olumsuzluk ("yapmadım"), 못 yetersizlik ("yapamadım") bildirir; kök sorusunda "-emedim" ifadesi varsa 못'lu şıkkı, "-medim" ifadesi varsa 안'lı şıkkı arayın.
 
 ## 7. Sıfat-Fiiller (관형형): İsmi Niteleyen Cümleler
 
@@ -317,7 +353,7 @@ Sıfat-fiil ekleri pek çok kalıbın da temelidir: -(으)ㄹ 때 (… -dığın
 
 **-는 것 ile isimleştirme:** 책을 읽**는 것**을 좋아해요 (Kitap okumayı severim). Konuşma dilinde 것 → 거 kısalır: 이거, 제 거 (benimki). **-기** de isimleştirir ve kalıplarda kullanılır: 한국어는 배우**기** 쉬워요 (Koreceyi öğrenmek kolay), -기 전에, -기 때문에, -기로 하다.
 
-:::ornek Örnek 4 — Sıfat-fiil (zaman seçimi)
+:::ornek Örnek 6 — Sıfat-fiil (zaman seçimi)
 어제 백화점에서 ____ 옷이 너무 작아서 내일 바꿀 거예요.
 
 A) 사는
@@ -328,6 +364,8 @@ E) 사서
 ---
 옷 (elbise) ismini niteleyen yapının **geçmiş zamanda** olması gerekir; çünkü elbise **dün** alınmıştır. Fiille geçmiş zamanlı sıfat-fiil **-(으)ㄴ** ekiyle yapılır: 사다 → **산** 옷 (aldığım elbise). A'daki -는 şimdiki zamandır ("almakta olduğum"), B'deki -(으)ㄹ gelecektir ("alacağım"). D ve E bağlama ekleridir (-고 "ve", -아서 "-ip/-dığı için") ve isimden önce niteleyici olarak kullanılamaz. Cümle: *Eoje baekhwajeom-eseo san osi neomu jagaseo naeil bakkul geoyeyo.* — "Dün alışveriş merkezinden aldığım elbise çok küçük olduğu için yarın değiştireceğim." **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Sıfat-fiillerde zamanı ekten okuyun: fiilde -(으)ㄴ geçmiş, -는 şimdiki, -(으)ㄹ gelecek; sıfatta ise -(으)ㄴ şimdiki durumdur. 먹은/먹는/먹을 şıklarını cümledeki zaman zarfına göre eleyin.
 
 ## 8. Bağlama Ekleri (연결어미)
 
@@ -399,7 +437,7 @@ Bağlama ekleri iki cümleyi birbirine bağlar ve aralarındaki **mantıksal ili
 İkisi de "-dığı için" diye çevrilir, ama kullanım kısıtları farklıdır. **-아서/어서** önüne geçmiş zaman eki almaz (왔어서 yanlış) ve arkasından emir/öneri gelmez (늦어서 빨리 가세요 yanlış). **-(으)니까** ise geçmiş zaman alabilir (비가 왔으니까) ve emir/öneri kurabilir (늦었으니까 빨리 가세요 — Geç kaldık, hızlı gidin). Selamlaşma ve özür kalıplarında yalnızca -아서 kullanılır: 늦어서 죄송합니다 (Geç kaldığım için özür dilerim), 만나서 반갑습니다 (Tanıştığımıza memnun oldum). Kural: Ana cümle **emir veya öneri** ise -(으)니까; **özür veya teşekkür** ise -아서.
 :::
 
-:::ornek Örnek 5 — Bağlama eki seçimi
+:::ornek Örnek 7 — Bağlama eki seçimi
 "Kore'ye geldikten sonra Korece kitapları okudukça daha çok ilgimi çekti." anlamına en yakın cümle hangisidir?
 
 A) 한국에 오기 전에 한국어 책을 읽으면서 관심이 생겼어요.
@@ -410,6 +448,21 @@ E) 한국에 오면 한국어 책을 읽거나 관심이 생길 거예요.
 ---
 Türkçe cümlenin iki ilişkisi vardır: "geldikten sonra" (ardışıklık) ve "okudukça" (derecelendirme). B'de 와서 ("gelip, geldikten sonra") ve 읽을수록 ("okudukça") doğru kullanılmıştır; 더 관심이 생겼어요 "daha çok ilgim oluştu" demektir. A'daki -기 전에 "-meden önce" anlamındadır; zaman ilişkisini tersine çevirir. C'de zıtlık (-지만) ve amaç (-(으)려고) vardır; anlam bozuktur. D "gelir gelmez okusam bile ilgim yoktu" der; olumsuzdur. E koşul ve gelecek zaman kullanır. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 8 — Diyalog tamamlama (neden bildiren ek)
+가: 어제 왜 파티에 안 왔어요?
+나: 몸이 ____ 못 갔어요. 미안해요.
+
+A) 아파서
+B) 아프면
+C) 아프지만
+D) 아프려고
+E) 아프고 싶어서
+---
+Soru 왜 "neden" ile sorulmuştur; cevabın ilk parçası **neden** bildirmelidir. -아서/어서 eki, sonuç cümlesinden önce gelen nedeni bağlar: 아프다 → **아파서** "hasta olduğum için": *Momi apaseo mot gasseoyo.* — "Hasta olduğum için gelemedim." B (-면) şart, C (-지만) karşıtlık, D (-(으)려고) amaç bildirir. E "hasta olmak istediğim için" gibi anlamsız bir neden kurar. Ayrıca -아서/어서 ile kurulan neden cümlesinden sonra emir ya da öneri gelemez; burada ana cümle bir bildirim olduğu için yapı doğrudur. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Bağlama eki seçerken iki cümle arasındaki ilişkiyi Türkçe adlandırın: -고 sıralama, -아서/어서 ve -(으)니까 neden, -지만 ve -는데 karşıtlık/arka plan, -(으)면 şart, -(으)려고 amaç. Ana cümle emir ya da öneriyse nedeni -(으)니까 ile bağlayın.
 
 ## 9. Kip Yapıları: Yeterlilik, Zorunluluk, İstek, Deneyim ve Tahmin
 
@@ -455,7 +508,7 @@ Bu dört yapı sınavda çoğu zaman birlikte, birbirinin çeldiricisi olarak ge
 
 -아/어 주다, eylemin **başkası yararına** yapıldığını gösterir: 친구가 숙제를 도와**줬어요** (Arkadaşım ödevime yardım etti). Eylem **saygı gösterilen birine** yapılıyorsa 드리다 kullanılır: 제가 할머니께 길을 알려 **드렸어요** (Büyükanneme yolu tarif ettim). Bu yüzden 도와주시겠어요? "bana yardım eder misiniz?" (rica), 도와드릴까요? ise "size yardım edeyim mi?" (teklif) anlamındadır; yön tamamen farklıdır.
 
-:::ornek Örnek 6 — Kip seçimi
+:::ornek Örnek 9 — Kip seçimi
 도서관에서는 큰 소리로 이야기하____ 안 돼요. 하지만 물은 마셔____ 돼요.
 
 A) 면 / 도
@@ -466,6 +519,8 @@ E) 도 / 면
 ---
 Birinci cümle bir **yasak** bildirir: "Kütüphanede yüksek sesle konuşmamalısınız" → -(으)면 안 되다: 이야기하**면** 안 돼요. İkinci cümle 하지만 ("ama") ile karşıtlık kurar ve bir **izin** verir: "ama su içebilirsiniz" → -아/어도 되다: 마셔**도** 돼요. D'deki 마셔야 돼요 "su içmek zorundasınız" anlamına gelir ve bağlama uymaz. B'deki -지 안 돼요 yapısı yoktur (-지 마세요 olmalıydı). C ve E kalıp oluşturmaz. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Kip yapılarını Türkçe karşılıklarıyla eşleyin: -(으)ㄹ 수 있다 "-ebilmek", -아야/어야 하다 "-meli", -고 싶다 "istemek", -(으)ㄴ 적이 있다 "-miş olmak (deneyim)", -(으)ㄹ 것 같다 "galiba". Kökteki Türkçe ifade doğru kalıbı doğrudan gösterir.
 
 ## 10. Saygı Dili (높임법)
 
@@ -512,7 +567,7 @@ Konuşan kendini ya da kendi tarafını alçaltarak da saygı gösterir:
 | 데리다 | 모시다 | (birini) götürmek, getirmek: 부모님을 모시고 왔어요. |
 | 에게 | 께 | kişiye: 사장님께 보고했어요. |
 
-:::ornek Örnek 7 — Saygı dili
+:::ornek Örnek 10 — Saygı dili
 할아버지____ 지금 방에서 ____.
 
 A) 가 / 자요
@@ -523,6 +578,8 @@ E) 에게 / 드세요
 ---
 Özne bir büyüktür (büyükbaba); özne saygısı gerekir. Özne eki 이/가'nın saygı biçimi **께서**'tır; C'deki 께 ise "kişiye" anlamındaki 에게'nin saygı biçimidir, özne eki değildir. E'deki 에게 de yönelme ekidir. 자다 (uyumak) fiilinin saygı biçimi **-시- eklenerek değil**, ayrı bir kelimeyle yapılır: **주무시다** → 주무세요. D'deki 자세요 bu yüzden yanlıştır. A'da hiç saygı biçimi yoktur. E'deki 드세요 "yiyorlar/için" demektir. Cümle: *Harabeoji-kkeseo jigeum bang-eseo jumuseyo.* — "Büyükbabam şu anda odasında uyuyor." **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Saygı dili sorusunda eylemi yapanın kim olduğunu belirleyin: büyük birinin eylemi için -(으)시- ve 드시다, 주무시다, 계시다 gibi özel fiiller kullanılır; konuşanın kendi eylemine -시- eklemek en sık yapılan hatadır.
 
 ## 11. Karşılaştırma, Edilgen ve Ettirgen Yapılar
 
@@ -578,7 +635,7 @@ Ettirgen ("yaptırmak") de iki yolla kurulur: sözcüksel ekler (**-이-, -히-,
 
 보이다 hem edilgen ("görünmek") hem ettirgen ("göstermek") olabilir; anlam, cümlede nesne (을/를) bulunup bulunmadığına göre belirlenir: 산이 보여요 (dağ görünüyor) / 사진을 보여 주세요 (fotoğrafı gösterin). **-게 하다** ise her fiille kullanılabilir ve çoğu zaman "izin vermek, -mesini sağlamak" tonu taşır: 어머니가 아이에게 숙제를 하**게 했어요** (Annesi çocuğa ödevini yaptırdı).
 
-:::ornek Örnek 8 — Edilgen yapı
+:::ornek Örnek 11 — Edilgen yapı
 "Yeni köprü geçen yıl inşa edildi ve şimdi her gün binlerce araç tarafından kullanılıyor." cümlesindeki iki edilgen fiilin Korece karşılığı hangi seçenekte doğru verilmiştir?
 
 A) 지었어요 / 사용해요
@@ -593,6 +650,8 @@ E) 지을 거예요 / 사용되었어요
 :::dikkat Sık yapılan hata: 은/는 ile 이/가'yı Türkçe "özne" mantığıyla seçmek
 Türkçede özne için tek bir biçim olduğundan öğrenciler 은/는 ile 이/가'yı rastgele seçme eğilimindedir. Üç kuralı aklınızda tutun: (1) **Soru sözcüğü** ve onun cevabı daima 이/가 alır: 누가 왔어요? — 민수가 왔어요 (민수는 değil). (2) **Sıfat-fiil cümlesinin öznesi** 이/가 alır: 제가 산 책 (저는 산 책 yanlış). (3) **Karşılaştırma** ve "bilinen konu" 은/는 alır: 저는 커피를 좋아하지만 동생은 차를 좋아해요. Ayrıca 받침 kuralını tersine çevirmeyin: 받침'li kelime **은/이/을**, 받침'siz kelime **는/가/를** alır.
 :::
+
+**Sınav ipucu:** Edilgen ve ettirgen fiiller çoğu zaman aynı biçimdedir (보이다 "görünmek/göstermek"); hangisi olduğunu cümledeki ekler belirler: nesne eki 을/를 varsa ettirgen, eylemi yapan 에게/한테 ile verilmişse edilgen olması muhtemeldir.
 
 ## 12. Özet Tablo
 
@@ -627,6 +686,8 @@ Türkçede özne için tek bir biçim olduğundan öğrenciler 은/는 ile 이/�
 - **Saygı: 께서 (özne), 께 (kişiye), -시-; 자다 → 주무시다, 먹다 → 드시다, 있다 → 계시다.**
 :::
 
+**Sınav ipucu:** Özet tabloyu bir boş kâğıda ezberden yeniden yazmayı deneyin; hatırlayamadığınız satırlar, sınavdan önce tekrar etmeniz gereken konuları gösterir.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ÖSYM'nin yabancı dil sınavlarında Korece gibi az talep gören diller için uygulanan soru biçimi, sayısı ve dağılımı dönemden döneme değişebilir; bu nedenle kesin bilgi için **güncel ÖSYM kılavuzu** esas alınmalıdır. Bu tür oturumlarda sorular genellikle çeviri ve anlam bilgisine yoğunlaşır. Gramer doğrudan "boşluk doldurma" olarak sorulmasa bile, beş şık arasındaki farkı yaratan unsur neredeyse her zaman bir dilbilgisi öğesidir: bir ek, bir zaman, bir olumsuzluk ya da bir bağlama eki. Uygulamadaki sorular ise gramer bilgisini doğrudan da ölçer.
@@ -643,6 +704,8 @@ Türkçede özne için tek bir biçim olduğundan öğrenciler 은/는 ile 이/�
 - Ekleri tek başına değil, **fiille birlikte** öğrenin: 에 가다, 에서 일하다, 을/를 타다 (binmek: 버스를 타요), 에서 내리다 (inmek), 이/가 되다, 을/를 좋아하다, 이/가 좋다.
 - Bağlama eklerini Türkçe karşılıklarıyla eşleştiren kartlar hazırlayın ve her ekle birer özgün cümle kurun.
 - Okuduğunuz her uzun cümlede sıfat-fiil yapılarını ayraç içine alın; iskeleti (özne – nesne – yüklem) bulmak çeviriyi kolaylaştırır.
+
+**Sınav ipucu:** Dilbilgisi sorularında önce ek uyumu (ünsüz/ünlü) gibi biçimsel hataları, sonra anlam uyumunu kontrol edin; biçimsel olarak yanlış şıkları elemek seçenek sayısını hızla azaltır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Korecenin standart dilbilgisi (표준어 ve 한글 맞춤법 esasları) ile yabancı dil olarak Korece öğretiminde genel kabul gören temel ve orta düzey (yaklaşık TOPIK I ve TOPIK II alt düzeylerine karşılık gelen) gramer kapsamı esas alınarak özgün olarak hazırlanmıştır. Okunuşlarda Güney Kore'nin resmî Latin harfli yazım sistemi (Revised Romanization) temel alınmış, okunabilirlik için bazı ses değişimleri sadeleştirilmiştir. Sınav biçimine ilişkin bilgiler genel niteliktedir; soru sayısı, türü ve dağılımı için güncel ÖSYM kılavuzu esas alınmalıdır. Bazı kullanımlarda (ör. 살다 ile 에/에서, -아야 하다/되다) konuşma dili ile normatif dil arasında tercih farkları bulunur. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

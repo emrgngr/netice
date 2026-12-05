@@ -49,6 +49,8 @@ Aşağıdaki Türkçe yazımlar yalnızca yaklaşıktır; gerçek okunuş bölge
 | Başta r, rr | gırtlaktan "h"ye yakın (BR) ya da gırtlak r'si (PT) | *Rio* ≈ "hiu" (BR) |
 | h | okunmaz | *hoje* (bugün) ≈ "oji" (BR) |
 
+**Sınav ipucu:** Portekizce cümlede özne zamiri çoğu zaman düşer; öznenin kim olduğunu fiil sonundan okuyun (*-o* ben, *-mos* biz, *-am/-em* onlar). Çeviri şıklarında kişiyi yanlış veren seçenek bu ayrıntı gözden kaçtığında doğru görünür.
+
 ## 2. İsimler: Cinsiyet, Çoğul ve Sıfat Uyumu
 
 ### Cinsiyet
@@ -86,6 +88,20 @@ Sıfat çoğunlukla isimden sonra gelir. Bazı sıfatlar isimden önce geldiğin
 | *um pobre homem* — zavallı bir adam | *um homem pobre* — yoksul bir adam |
 | *um velho amigo* — eski (uzun süreli) bir dost | *um amigo velho* — yaşlı bir arkadaş |
 | *um novo carro* — (bir öncekinden farklı) yeni bir araba | *um carro novo* — yepyeni, sıfır bir araba |
+
+:::ornek Örnek 1 — Hatalı cümleyi bulma (cinsiyet ve sayı uyumu)
+Aşağıdaki cümlelerden hangisinde dilbilgisi hatası vardır?
+
+A) As canções portuguesas são muito tristes.
+B) O problema era mais difícil do que pensávamos.
+C) Comprei dois pães e três limões.
+D) A mão dela estava fria.
+E) Os mapas antigos são muito bonitas.
+---
+*mapa*, **-a** ile bittiği hâlde **eril** bir isimdir (*o mapa*); dolayısıyla sıfat da eril çoğul olmalıdır: *Os mapas antigos são muito **bonitos**.* — "Eski haritalar çok güzel." A'da *canção* dişildir ve çoğulu *canções*'tir; sıfatlar da dişil çoğuldur. B'de *problema* de -a ile biten eril bir isimdir ve *o problema* doğru kullanılmıştır. C'de *pão → pães*, *limão → limões* çoğulları doğrudur. D'de *mão*, -ão ile bitmesine karşın dişildir (*a mão*) ve sıfat *fria* doğru uyar. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** -a ile biten eril (*o problema, o mapa, o dia, o sistema*) ve -o ile biten dişil (*a foto, a tribo*) istisnaları, ayrıca -ão ile bitenlerin üç farklı çoğulu (*-ões, -ães, -ãos*) sınavda en çok sorulan cinsiyet ve sayı tuzaklarıdır.
 
 ## 3. Artikeller ve Edatlarla Birleşmeleri
 
@@ -137,6 +153,8 @@ Crase **olmayan** durumlar da aynı ölçüde önemlidir:
 :::dikkat Sık yapılan hata: artikeli "gereksiz" sanıp atmak
 Türkçede artikel olmadığı için öğrenciler *Ele mora em Brasil* ya da *Gosto de chocolate do Brasil* gibi biçimlerde artikeli unutur ya da yanlış yere koyar. Doğrusu *Ele mora **no** Brasil*'dir, çünkü ülke adı *o Brasil*'dir. Buna karşılık *Portugal* artikel almaz: *Ele mora **em** Portugal*. Ayrıca *de, em, a, por* edatlarının artikelle birleşmesi **zorunludur**: *em o* ya da *de a* yazılmaz. Sınavda boşluğa gelecek biçim, hem edatın hem de ardından gelen ismin cinsiyet ve sayısına göre belirlenir.
 :::
+
+**Sınav ipucu:** *a* edatı ile dişil artikel *a* birleştiğinde *à* (crase) oluşur; boşluktan önceki fiilin *a* edatı isteyip istemediğine ve sonraki ismin dişil olup olmadığına bakarak crase'i kontrol edin.
 
 ## 4. Zamirler
 
@@ -211,6 +229,21 @@ Portekizcede **çift olumsuzluk** standarttır: *Não vi **ninguém**.* (Kimseyi
 
 *todo o dia* (bütün gün) ile *todos os dias* (her gün) farkına dikkat edin; Brezilya'da *todo dia* "her gün" anlamında da kullanılır.
 
+:::ornek Örnek 2 — Diyalog tamamlama (nesne zamiri)
+— Já compraste os bilhetes para o concerto?
+— Sim, ---- ontem à noite.
+
+A) comprei-os
+B) comprei-lhes
+C) os comprei-os
+D) comprei-as
+E) comprei-lhe
+---
+Cevaptaki zamir, sorudaki **doğrudan nesneyi** (*os bilhetes* — biletler, eril çoğul) karşılamalıdır; eril çoğul doğrudan nesne zamiri **os**'tur. Olumlu ana cümlede, Avrupa Portekizcesinde zamir fiilin arkasına tireyle bağlanır: ***comprei-os*** — "Evet, dün akşam aldım (onları)." (Brezilya kullanımında *os comprei* biçimi de doğrudur.) B ve E'deki *lhes / lhe* **dolaylı** nesne zamirleridir ("onlara / ona"); biletler alıcı değil, alınan şeydir. C'de zamir iki kez yazılmıştır. D'deki *as* dişildir; *bilhete* eril bir isimdir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Zamir sorusunda önce zamirin doğrudan mı (*o, a, os, as*) dolaylı mı (*lhe, lhes*) nesne olduğunu belirleyin, sonra cinsiyet ve sayı uyumuna bakın; yer sorusunda ise *não, que, já, quem* gibi zamiri öne çeken sözcükleri arayın.
+
 ## 5. ser, estar, ficar, haver, ter
 
 Türkçedeki "olmak" ve "-dir" eki, Portekizcede birkaç fiile dağılır. Bu ayrım, gramer sorularının en sık sorulan konularından biridir.
@@ -240,6 +273,20 @@ Saat ve tarih *ser* ile söylenir; saat çoğulsa fiil de çoğuldur: *É uma ho
 :::dikkat Sık yapılan hata: yer bildirirken her zaman estar kullanmak
 "Kitap masada" (*O livro está na mesa*) gibi hareket ettirilebilen nesnelerin ve kişilerin konumu *estar* ile söylenir. Ancak **olayların** yeri *ser* ile söylenir: *A reunião é na sala 5* (Toplantı 5 numaralı salonda). **Binaların, şehirlerin ve coğrafi yerlerin** sabit konumu ise çoğunlukla *ficar* (ya da *ser*) ile verilir: *Lisboa fica em Portugal*, *Onde fica a estação?* Ayrıca meslek, geçici bir iş gibi görünse de *ser* ile söylenir: *Ela é médica* (*está médica* yanlıştır).
 :::
+
+:::ornek Örnek 3 — Boşluk doldurma (ser / estar)
+A festa ---- no sábado passado, mas o João ---- doente e não pôde ir.
+
+A) foi / estava
+B) esteve / era
+C) estava / foi
+D) era / esteve
+E) foi / era
+---
+Birinci boşlukta bir **olayın** zamanı söylenmektedir; olayların yeri ve zamanı **ser** ile bildirilir: *A festa **foi** no sábado passado* (Parti geçen cumartesiydi). Tamamlanmış tek bir olay olduğu için pretérito perfeito (*foi*) kullanılır. İkinci boşlukta João'nun o sıradaki **geçici durumu** (hasta olmak) anlatılır; geçici durum **estar** ile, geçmişteki arka plan durumu da imperfeito ile verilir: *estava doente*. Cümle: "Parti geçen cumartesiydi ama João hastaydı ve gidemedi." B ve E'deki *era doente* "hastalıklı biriydi" gibi kalıcı bir nitelik anlamı taşır. C ve D olay için estar kullanır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** *ser* kalıcı nitelik, kimlik, meslek, saat ve olayların yeri/zamanı; *estar* geçici durum ve bulunulan yer için kullanılır. *ser/estar* ile anlamı değişen sıfatlar (*ser/estar aborrecido, ser/estar verde, ser/estar rico*) çeldirici olarak sık seçilir.
 
 ## 6. Fiiller: Gruplar ve Bildirme Kipi Zamanları
 
@@ -341,7 +388,7 @@ Bazı fiillerin iki particípio'su vardır: düzenli biçim *ter* ile, kısa bi�
 
 Gerúndio *-ando, -endo, -indo* ekleriyle yapılır: *falando, comendo, partindo*. *andar* ile kurulan yapı "son zamanlarda" anlamı verir: *Ando estudando muito / Ando a estudar muito* (Son zamanlarda çok çalışıyorum). *ir + gerúndio* aşamalı ilerlemeyi anlatır: *A situação vai melhorando.* (Durum yavaş yavaş düzeliyor.)
 
-:::ornek Örnek 1 — Geçmiş zaman seçimi
+:::ornek Örnek 4 — Geçmiş zaman seçimi
 Quando eu ---- pequeno, ---- todos os verões na casa dos meus avós.
 
 A) fui / passei
@@ -352,6 +399,8 @@ E) fui / passava
 ---
 Cümle çocukluktaki bir **durumu** (küçük olmak) ve **her yaz tekrarlanan** bir alışkanlığı anlatır; ikisi de pretérito imperfeito ister: *Quando eu **era** pequeno, **passava** todos os verões na casa dos meus avós.* — "Küçükken bütün yazları büyükannemlerin evinde geçirirdim." Yaş ve dönem bildiren "küçük olmak" bir kimlik/özellik durumudur, *ser* ile ve imperfeito'da (*era*) söylenir; *estava* geçici bir hâli anlatır ve bu bağlamda doğal değildir. *todos os verões* ifadesi tekrar bildirdiği için *passei* (tek seferlik, bitmiş) uygun değildir. A ve E'deki *fui* bitmiş tek bir olayı anlatır; çocukluk dönemi gibi sınırları belirsiz bir arka plan için kullanılmaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Pretérito perfeito tamamlanmış tek olay, imperfeito ise geçmişteki alışkanlık, süreç ve arka plan bildirir. Cümlede *todos os dias, sempre, quando era pequeno* gibi ifadeler imperfeito'ya, *ontem, em 2019, de repente* gibi ifadeler perfeito'ya işaret eder.
 
 ## 7. Dilek Kipi (Subjuntivo) ve Şart Cümleleri
 
@@ -409,7 +458,7 @@ Ana cümle presente, futuro, *ir* + mastar ya da emir kipinde olur. Aynı *quand
 
 **caso** ("-se, … durumunda") her zaman **presente ya da imperfeito do subjuntivo** ile kullanılır, futuro ile değil: *Caso **chova**, o jogo será adiado.* (Yağmur yağarsa maç ertelenecek.)
 
-:::ornek Örnek 2 — Kip seçimi (subjuntivo)
+:::ornek Örnek 5 — Kip seçimi (subjuntivo)
 O médico recomendou que o paciente ---- repouso durante uma semana.
 
 A) faz
@@ -421,7 +470,7 @@ E) faria
 Ana fiil *recomendar* (tavsiye etmek) bir **istek / öneri** bildirir ve *que* ile bağlanan yan cümlede **subjuntivo** ister. Ana fiil geçmiş zamanda (*recomendou*) olduğu için yan cümlede **imperfeito do subjuntivo** gelir: *que o paciente **fizesse** repouso* — "Doktor hastanın bir hafta dinlenmesini tavsiye etti." A (presente do indicativo) ve B (futuro do indicativo) bildirme kipindedir. D (*fizer*) futuro do subjuntivo'dur; *quando, se* gibi gelecek bildiren bağlaçlardan sonra kullanılır, *recomendar que*'den sonra değil. E (condicional) şart sonucunu ya da geçmişten bakılan geleceği anlatır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 3 — Gerçek dışı şart
+:::ornek Örnek 6 — Gerçek dışı şart
 Ontem chegámos atrasados à estação. Se nós ---- mais cedo de casa, não ---- o comboio.
 
 A) saímos / perdemos
@@ -432,6 +481,8 @@ E) tínhamos saído / perdíamos
 ---
 İlk cümle (*Ontem chegámos atrasados à estação.* — Dün istasyona geç vardık) olayın **geçmişte** olup bittiğini gösterir. Dolayısıyla ikinci cümle "Evden daha erken çıkmış olsaydık treni kaçırmazdık" anlamında **geçmişe ait gerçekleşmemiş şart**tır (aslında geç çıkıldı ve tren kaçırıldı). Bu anlam **se + mais-que-perfeito do subjuntivo** (*tivéssemos saído*) ve **condicional composto** (*teríamos perdido*) ile verilir: *Se nós **tivéssemos saído** mais cedo de casa, não **teríamos perdido** o comboio.* C (*saíssemos / perderíamos*) şimdiki ya da gelecekteki varsayımsal durum içindir ("çıksak kaçırmazdık"); geçmişte olmuş bir olay için uygun değildir. B gerçek şarttır ("çıkarsak kaçırmayacağız"). A bildirme kipiyle genel bir durum anlatır. E standart şart yapısına uymaz. (*comboio* PT'de "tren"dir; BR'de *trem*.) **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** *que* ile bağlanan yan cümlede kip seçerken ana fiile bakın: istek, duygu, şüphe ve gereklilik subjuntivo ister. *Se* ve *quando* ile gelecekle ilgili şartlarda futuro do subjuntivo (*se puderes, quando chegares*) Portekizceye özgüdür ve sık sorulur.
 
 ## 8. Çekimli Mastar, Emir Kipi, Edilgen ve Dolaylı Anlatım
 
@@ -490,6 +541,22 @@ Söyleme fiili geçmiş zamandaysa (*disse, perguntou, explicou*) aktarılan cü
 
 Zaman ve yer zarfları da değişir: *hoje → naquele dia, amanhã → no dia seguinte, ontem → no dia anterior, aqui → ali / lá*.
 
+:::ornek Örnek 7 — Anlamca en yakın cümle (dolaylı anlatım)
+"Terminarei o relatório amanhã", disse a Ana.
+
+Bu cümlenin dolaylı anlatımla en doğru karşılığı hangisidir?
+
+A) A Ana disse que terminou o relatório no dia anterior.
+B) A Ana disse que terminará o relatório hoje.
+C) A Ana perguntou se terminaria o relatório.
+D) A Ana disse que tinha terminado o relatório no dia seguinte.
+E) A Ana disse que terminaria o relatório no dia seguinte.
+---
+Söyleme fiili geçmiş zamanda (*disse*) olduğundan doğrudan anlatımdaki **futuro** (*terminarei*) dolaylı anlatımda **condicional**'e (*terminaria*) kayar; zaman zarfı *amanhã* da *no dia seguinte* olur: "Ana raporu ertesi gün bitireceğini söyledi." A zamanı geçmişe çevirir ve zarfı *no dia anterior* yapar. B zaman kaymasını uygulamaz ve zarfı yanlış dönüştürür. C bildirme cümlesini soruya (*perguntou se*) çevirir. D mais-que-perfeito (*tinha terminado*) kullanarak eylemi tamamlanmış gösterir; bu, *no dia seguinte* ile de çelişir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Dolaylı anlatım sorusunda üç şeyi sırayla kontrol edin: zaman kayması (presente → imperfeito, futuro → condicional), zaman/yer zarflarının değişimi (*amanhã → no dia seguinte*) ve cümle türü (bildirme *que*, evet/hayır sorusu *se*). Çekimli mastarda ise mastarın öznesine uyan kişi ekini arayın.
+
 ## 9. Edatlar ve Edat İsteyen Fiiller
 
 ### Temel edatlar
@@ -544,7 +611,7 @@ Portekizcede birçok fiil belirli bir edatla kullanılır; Türkçede karşılı
 | começar a / continuar a | -meye başlamak / devam etmek | *Começou a chover.* |
 | deixar de / acabar de / voltar a | bırakmak / az önce -mek / yeniden -mek | *Deixei de fumar.* |
 
-:::ornek Örnek 4 — Edat ve artikel birleşmesi
+:::ornek Örnek 8 — Edat ve artikel birleşmesi
 A conferência foi organizada ---- universidade e os participantes agradeceram ---- excelente hospitalidade.
 
 A) da / à
@@ -555,6 +622,8 @@ E) na / da
 ---
 Birinci boşlukta edilgen yapı (*foi organizada*) vardır; eylemi yapan **por** ile verilir ve *universidade* dişil olduğu için *por + a = **pela*** olur: "Konferans üniversite tarafından düzenlendi." İkinci boşlukta *agradecer* fiili, teşekkür edilen şeyi yine **por** ile alır: *agradeceram **pela** excelente hospitalidade* — "Katılımcılar gösterilen mükemmel konukseverlik için teşekkür ettiler." A, *de* ile edilgen faili kurar; bu, standart yapı değildir. C ve D *para*'yı kullanır; *para* amaç ve alıcı bildirir, fail ya da teşekkür nedeni bildirmez. E'deki *na* "üniversitede" anlamına gelir ve faili yok eder. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** *por* neden, araç, edilgende eylemi yapan ve "boyunca/içinden" anlamı; *para* amaç, yön ve alıcı bildirir. Edat isteyen fiilleri (*gostar de, pensar em, precisar de, depender de*) edatlarıyla birlikte ezberleyin; edat artikelle birleşerek *do, na, pelo* biçimini alır.
 
 ## 10. Karşılaştırma, İlgi Zamirleri ve Bağlaçlar
 
@@ -588,7 +657,7 @@ Sayılardan önce *que* değil **de** kullanılır: *Havia **mais de** cem pesso
 
 Edat isteyen bir fiil ilgi cümlesindeyse edat, ilgi zamirinin **önüne** gelir: *a casa **em que** moro* (oturduğum ev), *o filme **de que** gosto* (sevdiğim film), *a pessoa **em quem** confio* (güvendiğim kişi). Günlük dilde edat düşürülse de (*a casa que moro*) yazı dilinde ve sınavda edatlı biçim esas alınır.
 
-:::ornek Örnek 5 — İlgi zamiri (cujo)
+:::ornek Örnek 9 — İlgi zamiri (cujo)
 O escritor, ---- romances foram traduzidos para vinte línguas, visitará Istambul no próximo mês.
 
 A) que
@@ -611,7 +680,7 @@ Boşluk, yazarla romanları arasında **iyelik** ilişkisi kurar ("romanları yi
 
 Aynı anlam çoğu zaman iki yapıyla kurulabilir: *Embora estivesse cansado…* = *Apesar de estar cansado…* (Yorgun olmasına rağmen…). *Saí sem que ninguém me visse* = "Kimse beni görmeden çıktım"; *Saí sem dizer nada* = "Hiçbir şey söylemeden çıktım" (özne aynı olduğunda mastar).
 
-:::ornek Örnek 6 — Bağlaç ve kip
+:::ornek Örnek 10 — Bağlaç ve kip
 ---- o governo tenha aprovado a nova lei, muitos cidadãos continuam a protestar.
 
 A) Porque
@@ -622,6 +691,8 @@ E) Se
 ---
 Yan cümlenin fiili **subjuntivo** biçimindedir (*tenha aprovado*, pretérito perfeito do subjuntivo — onaylamış olsa da), ana cümle ise beklentiye aykırı bir sonucu anlatır ("birçok vatandaş protestoya devam ediyor"). Hem anlam hem kip **zıtlık-taviz** bağlacı **embora**'yı gösterir: "Hükümet yeni kanunu onaylamış olmasına rağmen birçok vatandaş protestoya devam ediyor." A (*porque*) ve B (*como*) neden bildirir ve indicativo ister; ayrıca anlam ilişkisi nedensellik değildir. D (*quando*) geçmiş bir olay için indicativo, gelecek için futuro do subjuntivo ister. E (*se*) bu biçimle (presente kökünden kurulan subjuntivo) kullanılmaz ve anlamı şarta çevirir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** *cujo* sahip olunan isme uyar, *o qual/a qual* önceki isme uyar; *embora, para que, caso, a não ser que* gibi bağlaçlar subjuntivo, *porque, já que, visto que* ise indicativo ister.
 
 ## 11. Süre ve Zaman Bildiren Yapılar
 
@@ -644,7 +715,7 @@ Yan cümlenin fiili **subjuntivo** biçimindedir (*tenha aprovado*, pretérito p
 
 *há* (haver fiili, "var" ve "önce") ile *a* (edat, ileri zaman ya da mesafe) karıştırılmamalıdır: *Cheguei **há** dois dias* (iki gün önce geldim) ↔ *A reunião é daqui **a** dois dias* (toplantı iki gün sonra). *há* ve *desde* farkı da önemlidir: *há* bir **süre**, *desde* bir **başlangıç noktası** alır.
 
-:::ornek Örnek 7 — Süre ifadesi ve zaman
+:::ornek Örnek 11 — Süre ifadesi ve zaman
 Não ---- os meus primos ---- o casamento da minha irmã, em 2019.
 
 A) vi / há
@@ -655,6 +726,8 @@ E) via / daqui a
 ---
 Cümlede bir **başlangıç noktası** (*o casamento da minha irmã, em 2019* — kız kardeşimin 2019'daki düğünü) vardır; başlangıç noktası *desde* ile verilir. O tarihten bu yana süren durum (görmemek) Portekizcede **presente** ile anlatılır: *Não **vejo** os meus primos **desde** o casamento da minha irmã, em 2019.* — "Kız kardeşimin 2019'daki düğününden beri kuzenlerimi görmüyorum." A ve D'deki *há* bir **süre** ister (*há três anos*), bir olay ya da tarih almaz. C (*durante*) "düğün boyunca görmedim" anlamı verir ve 2019 ile şimdiki an arasındaki bağı koparır. E'deki *daqui a* gelecek bildirir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** *há* "önce" (*há dois anos* — iki yıl önce) ve "-dir" (*há dois anos que trabalho aqui*), *desde* başlangıç noktası, *daqui a* "sonra (gelecekte)", *durante* "boyunca" anlamındadır; süre ifadesi sorularında önce zaman ifadesinin bir nokta mı yoksa süre mi olduğunu belirleyin.
 
 ## 12. Özet Tablo
 
@@ -692,6 +765,8 @@ Cümlede bir **başlangıç noktası** (*o casamento da minha irmã, em 2019* �
 - **cujo sahip olunana uyar; ilgi cümlesinde edat başa gelir: *a casa em que moro*.**
 :::
 
+**Sınav ipucu:** Tablodaki her kuralı bir doğru, bir yanlış örnek cümleyle eşleştirin; sınavda kurallar çoğu zaman "hangi cümle yanlıştır" biçiminde, doğru cümlelerin arasına yerleştirilmiş tek bir hatayla sorulur.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ÖSYM'nin YDS'de Portekizce oturumunda soruların ağırlıklı olarak çeviriye dayandığı bilinmektedir; ancak soru sayısı, bölümler ve dağılım dönemden döneme değişebileceği için **güncel ÖSYM kılavuzu** esas alınmalıdır. Gramer, çeviri sorularında beş şıkkı birbirinden ayıran temel unsurdur; uygulamadaki sorular ise grameri doğrudan boşluk doldurma biçiminde de ölçer.
@@ -715,6 +790,8 @@ Cümlede bir **başlangıç noktası** (*o casamento da minha irmã, em 2019* �
 - Kendi cümlelerinizi kurarak *ser / estar / ficar* ve *perfeito / imperfeito* ayrımını pekiştirin.
 - Futuro do subjuntivo'yu Türkçedeki "-dığımda, -ırsam" ile eşleştiren örnekler yazın; bu kip Türkçe konuşanlar için en yabancı ama en sık sorulan yapılardandır.
 - Kelime ve çeviri becerisi için uygulamadaki **pt_kelime** ve **pt_ceviri** anlatımlarıyla birlikte çalışın.
+
+**Sınav ipucu:** Boşluk doldurma sorularında iki boşluktan hangisi daha kesin ipucu veriyorsa ondan başlayın; tek bir boşluğu doğru çözmek çoğu zaman şıkların yarısından fazlasını eler.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Portekizcenin standart dilbilgisi ve yabancı dil olarak Portekizce öğretiminde genel kabul gören temel ve orta düzey (yaklaşık Avrupa Ortak Başvuru Metni A1–B2) gramer kapsamı esas alınarak özgün olarak hazırlanmıştır. Yazımda 1990 Portekizce Yazım Anlaşması sonrası biçimler esas alınmış, Avrupa ve Brezilya kullanımları arasındaki farklar (zamirin yeri, *estar a* / *estar* + gerúndio, bazı kelimeler ve yazımlar) ayrıca belirtilmiştir. Okunuş bilgileri Türkçe harflerle yaklaşık olarak verilmiştir ve bölgeye göre değişir. Sınav biçimine ilişkin bilgiler genel niteliktedir; güncel ÖSYM kılavuzu esas alınmalıdır. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

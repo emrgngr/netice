@@ -30,6 +30,8 @@ Belgeleri sınıflandırırken kullanılan dört yöntem, bu konunun anahtarıd�
 
 Tanzimat ve Islahat fermanları da padişahın tek yanlı iradesiyle ilan edilmiştir; ancak bunlar devletin temel organlarını düzenleyen birer **anayasa değildir**. Bu belgeler hak ve güvenceler vaat eden **anayasal nitelikli belgeler** ya da "anayasacılık hareketinin ilk adımları" olarak değerlendirilir. Osmanlı'nın **ilk ve tek yazılı anayasası Kanun-i Esasi**'dir.
 
+**Sınav ipucu:** Anayasa tarihi sorularında her belgeyi üç soruyla eşleştirin: Kim yaptı (yöntem)? Egemenlik kimde? Kime hangi güvence verildi? Bu üç sorunun cevabı, belge ayırt etme sorularının neredeyse tamamını çözer.
+
 ## 2. Osmanlı'da Anayasal Gelişmenin Arka Planı
 
 XVIII. yüzyılın sonlarından itibaren Osmanlı Devleti'nde merkezî otorite zayıflamış, taşrada **ayan** denilen yerel güç sahipleri kendi askerî ve ekonomik güçleriyle neredeyse bağımsız hareket eder hâle gelmiştir. Aynı dönemde Fransız İhtilali'nin yaydığı **milliyetçilik, eşitlik ve özgürlük** fikirleri, çok uluslu yapıdaki Osmanlı toplumunu derinden etkilemiştir. Avrupa devletleri de gayrimüslim tebaayı koruma gerekçesiyle Osmanlı'nın iç işlerine karışmaya başlamıştır.
@@ -41,6 +43,8 @@ Bu koşullarda yönetici kadro, devleti ayakta tutmak için üç hedefe yönelmi
 - Batı'nın siyasi ve hukuki kurumlarını örnek alarak yönetimi yeniden düzenlemek.
 
 Osmanlı anayasal gelişmesinin ortak özelliği, **halk hareketi sonucunda değil, yukarıdan aşağıya** gerçekleşmiş olmasıdır. Belgelerin çoğu iç ve dış baskılar karşısında devleti kurtarma amacı taşır. Bu nedenle sınavlarda "Osmanlı'daki anayasal gelişmelerin ortak özelliği" sorulduğunda, **devletin dağılmasını önleme amacı** ve **dış baskıların etkisi** öne çıkar.
+
+**Sınav ipucu:** Osmanlı anayasal gelişmelerinin ortak özelliği sorulduğunda "yukarıdan aşağıya", "devleti dağılmaktan kurtarma amacı" ve "dış baskıların etkisi" ifadelerini taşıyan seçenekleri öne çıkarın; "halk hareketi sonucu" ifadesi çoğunlukla çeldiricidir.
 
 ## 3. Sened-i İttifak (1808)
 
@@ -72,6 +76,26 @@ Bu nedenle Sened-i İttifak, gerçek anlamda bir anayasa değil, **anayasal geli
 Sened-i İttifak "halka hak tanıyan ilk belge" değildir. Güvence altına alınan taraf **ayanlardır**. Halkın can, mal ve namus güvenliğinin padişah tarafından güvenceye alınması **Tanzimat Fermanı (1839)** ile gerçekleşmiştir. Gayrimüslimlere geniş haklar ise **Islahat Fermanı (1856)** ile tanınmıştır. "Kime güvence?" sorusunu sorun: Sened-i İttifak → ayanlar; Tanzimat → tüm tebaa; Islahat → özellikle gayrimüslimler.
 :::
 
+:::ornek Örnek 1 — Sened-i İttifak (öncüllü)
+Sened-i İttifak (1808) ile ilgili olarak aşağıdakilerden hangileri doğrudur?
+
+I. Padişahın yetkileri ilk kez kendi dışındaki bir güç lehine sınırlanmıştır.
+
+II. Halkın can, mal ve namus güvenliği padişah tarafından güvence altına alınmıştır.
+
+III. Ayanların konumunu meşrulaştırdığı için merkezî otoriteyi zayıflatıcı bir etki yapmıştır.
+
+A) I ve III
+B) Yalnız I
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+I doğrudur; belge, padişah ile ayanlar arasında yapılmış bir sözleşme (misak) olarak padişahın yetkisini ilk kez sınırlamıştır. III de doğrudur; ayanların varlığını ve topraklarının babadan oğula geçmesini tanıması merkezî otoriteyi zayıflatmıştır. II yanlıştır; güvence halka değil **ayanlara** verilmiştir. Halkın can, mal ve namus güvenliği **Tanzimat Fermanı (1839)** ile güvenceye alınmıştır. II'yi içeren C, D ve E elenir; B ise III'ü eksik bırakır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Sened-i İttifak sorularında "ilk" vurgusuna dikkat edin: Padişahın yetkisini ilk kez sınırlayan belgedir, ama halka hak tanıyan ilk belge değildir; güvence ayanlara verilmiştir ve belge bir sözleşme (misak) niteliğindedir.
+
 ## 4. Tanzimat Fermanı (1839)
 
 ### Hazırlanış nedenleri
@@ -102,6 +126,8 @@ Tanzimat dönemi, yalnızca bir fermandan ibaret değildir; ardından yönetimde
 
 Ferman halkın talebiyle değil yönetici kadronun inisiyatifiyle ilan edilmiştir. Padişahın verdiği sözün uygulanmasını güvenceye alacak bağımsız bir mekanizma (meclis, anayasa mahkemesi gibi) öngörülmemiştir. Gayrimüslimler fermanı yeterli bulmamış, bazı Müslüman kesimler ise eşitlik ilkesine tepki göstermiştir.
 
+**Sınav ipucu:** Tanzimat Fermanı'nın anahtar kavramları can, mal ve namus güvenliği, yargılanmadan ceza verilmemesi, vergide adalet ve padişahın kendi koyduğu kurallara uyma taahhüdüdür; kanun üstünlüğü fikrinin ilk adımı olarak sorulur.
+
 ## 5. Islahat Fermanı (1856)
 
 ### Hazırlanış nedenleri
@@ -130,7 +156,7 @@ Islahat Fermanı, **Kırım Savaşı**'nın sonunda, barış görüşmeleri sür
 
 İki fermanın ortak yönleri: Her ikisi de **padişahın tek taraflı iradesiyle** ilan edilmiştir; ikisi de devletin dağılmasını önleme ve Avrupa desteğini kazanma amacı taşır; ikisi de **anayasa değildir**, ancak anayasal gelişmenin önemli halkalarıdır.
 
-:::ornek Örnek 1 — Belge ayırt etme
+:::ornek Örnek 2 — Belge ayırt etme
 Osmanlı Devleti'nde ilan edilen bir belgede yer alan "kimse mahkemede açıkça yargılanmadan cezalandırılamaz" ve "vergiler herkesin gelirine göre alınır" ilkeleri, padişahın da bu hükümlere uyacağına söz vermesiyle birlikte ilan edilmiştir.
 
 Bu belge aşağıdakilerden hangisidir?
@@ -143,6 +169,8 @@ E) 1909 Kanun-i Esasi değişikliği
 ---
 Yargılanmadan ceza verilmemesi, vergide gelire göre adalet ve padişahın da kurallara uyacağını taahhüt etmesi **Tanzimat Fermanı**'nın ayırt edici hükümleridir. Sened-i İttifak ayanlarla yapılmış bir sözleşmedir ve halka güvence getirmez. Islahat Fermanı'nın ağırlık noktası gayrimüslimlere tanınan haklardır. Kanun-i Esasi bir anayasadır ve meclis kurar; 1909 değişikliği ise padişahın yetkilerini meclis lehine daraltır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Islahat Fermanı'nı Tanzimat'tan ayıran özellik, gayrimüslimlere yönelik ayrıntılı haklar ve dış baskının belirgin etkisidir; "kime güvence?" sorusunun cevabı Islahat'ta özellikle gayrimüslimlerdir.
 
 ## 6. Kanun-i Esasi (1876) ve I. Meşrutiyet
 
@@ -174,6 +202,8 @@ Meclis-i Mebusan Mart 1877'de toplanmıştır. Ancak **1877–1878 Osmanlı-Rus 
 I. Meşrutiyet Meclis-i Mebusanı, gayrimüslim mebusların da yer aldığı çok unsurlu bir meclisti. Bu yapı, Osmanlıcılık düşüncesinin kurumsal bir yansımasıydı. Ne var ki Balkanlardaki milliyetçi hareketler ve Avrupa'nın müdahaleleri, Osmanlıcılığın beklenen birleştirici etkiyi göstermesine imkân vermedi.
 :::
 
+**Sınav ipucu:** Kanun-i Esasi'de ilk yazılı anayasa, iki meclisli yapı (Heyet-i Âyan ve Heyet-i Mebusan) ve padişahın 113. maddedeki sürgün yetkisi en çok sorulan noktalardır; egemenliğin hâlâ padişahta olduğunu unutmayın.
+
 ## 7. II. Meşrutiyet (1908) ve 1909 Değişiklikleri
 
 ### II. Meşrutiyet'in ilanı
@@ -203,7 +233,7 @@ Bu değişikliklerle Osmanlı yönetimi **parlamenter sisteme yaklaşmış**, eg
 
 Son Osmanlı Meclis-i Mebusanı, Mondros Mütarekesi'nden sonra yapılan seçimlerle Ocak 1920'de İstanbul'da toplanmış ve **Misak-ı Millî**'yi kabul etmiştir. İstanbul'un 16 Mart 1920'de resmen işgal edilmesi üzerine meclis çalışamaz hâle gelmiş, ardından padişah tarafından feshedilmiştir. Bu gelişme, Ankara'da **23 Nisan 1920**'de olağanüstü yetkilere sahip **TBMM**'nin açılmasının doğrudan nedenlerinden biridir.
 
-:::ornek Örnek 2 — Değişikliğin anlamı
+:::ornek Örnek 3 — Değişikliğin anlamı
 1909'da Kanun-i Esasi'de yapılan değişikliklerle Heyet-i Vükela'nın Meclis-i Mebusan'a karşı sorumlu tutulması ve padişahın sürgün yetkisinin kaldırılması aşağıdakilerden hangisinin göstergesidir?
 
 A) Millî egemenlik ilkesinin anayasaya girdiğinin
@@ -214,6 +244,8 @@ E) Osmanlı'da ilk kez anayasa yapıldığının
 ---
 Hükümetin meclise karşı sorumlu olması **parlamenter sistemin** temel özelliğidir; padişahın yetkilerinin daraltılması da bu yöndedir. Millî egemenlik 1909'da değil, **1921 Teşkilat-ı Esasiye Kanunu** ile açıkça benimsenmiştir. Meclis hükümeti sisteminde yasama ve yürütme mecliste toplanır; 1909'da padişah yürütmenin başı olmaya devam etmiştir. Laiklik ve ilk anayasa yapımı ise bu değişikliklerle ilgisizdir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** 1909 değişiklikleri sorulduğunda "padişahın yetkilerinin daraltılması" ve "hükümetin meclise karşı sorumlu kılınması" ifadelerini arayın; bu değişikliklerle Osmanlı'da parlamenter sisteme yaklaşılmıştır.
 
 ## 8. 1921 Teşkilat-ı Esasiye Kanunu
 
@@ -245,6 +277,8 @@ Cumhuriyet'in yeni bir anayasa yapılarak değil, **1921 Anayasası'nda değişi
 :::dikkat Sık yapılan hata
 1921 Anayasası **millî egemenliği ilk kez açıkça benimseyen** anayasadır; ancak **ilk anayasa** değildir (ilk anayasa Kanun-i Esasi'dir). Ayrıca 1921 Anayasası **halkoylamasıyla kabul edilmemiştir** ve **iki meclisli değildir**. Kuvvetler ayrılığı değil **kuvvetler birliği** vardır; yargıdan hiç söz etmez. Bu dört özelliği "ilk anayasa – halkoylaması – iki meclis – kuvvetler ayrılığı" tuzağına düşmeden ayırt edin.
 :::
+
+**Sınav ipucu:** 1921 Teşkilat-ı Esasiye Kanunu'nun ayırt edici özellikleri millî egemenlik, güçler birliği, meclis hükümeti sistemi ve temel haklar ile yargıya yer verilmemesidir; kısa (23 madde) ve olağanüstü koşulların ürünü olduğunu hatırlayın.
 
 ## 9. 1924 Teşkilat-ı Esasiye Kanunu
 
@@ -278,7 +312,7 @@ Kadınların siyasi hakları aşamalı olarak tanınmıştır: önce **belediye 
 
 1924 Anayasası tek partili dönemde yapılmış olmakla birlikte, çok partili siyasi hayatı yasaklayan bir hüküm içermiyordu. 1946'da **Demokrat Parti**'nin kurulmasıyla çok partili döneme geçilmiş, 1946 seçimleri **açık oy, gizli tasnif** esasıyla, 1950 seçimleri ise yeni seçim kanunuyla **gizli oy, açık tasnif** ve yargı gözetimi esasıyla yapılmıştır. 1950 seçimleriyle iktidar ilk kez seçim yoluyla el değiştirmiştir. Bu dönemde anayasanın sınırlı güvenceleri (anayasa yargısının yokluğu, meclis çoğunluğunun sınırsız gücü) tartışılmaya başlanmış; bu tartışmalar 1961 Anayasası'nın kurumlarını şekillendirmiştir.
 
-:::ornek Örnek 3 — Karşılaştırma
+:::ornek Örnek 4 — Karşılaştırma
 1921 ve 1924 Teşkilat-ı Esasiye kanunlarıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
 A) Her ikisi de TBMM tarafından kabul edilmiştir.
@@ -289,6 +323,8 @@ E) Her ikisi de halkoylamasına sunulmadan yürürlüğe girmiştir.
 ---
 1921 Anayasası **temel hak ve özgürlüklere hiç yer vermemiştir**; savaş koşullarında devletin temel örgütlenmesini düzenleyen kısa bir metindir. Temel haklar 1924 Anayasası'nda "tabii haklar" anlayışıyla düzenlenmiştir. Diğer ifadeler iki anayasa için de doğrudur: TBMM tarafından kabul, millî egemenlik, tek meclis ve halkoylamasına sunulmama. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** 1924 Anayasası'nın uzun ömürlü olduğunu (1960'a kadar), halkoylamasına sunulmadığını ve Cumhuriyet'in değiştirilemezliğini ilk kez düzenlediğini bilin; laiklik ilkesinin 1937'de Anayasaya girdiği sık sorulur.
 
 ## 10. 1961 Anayasası
 
@@ -322,7 +358,7 @@ E) Her ikisi de halkoylamasına sunulmadan yürürlüğe girmiştir.
 - Memurların sendika kurma hakkı kaldırılmıştır.
 - **Askerî Yüksek İdare Mahkemesi** kurulmuş, 1973'te **Devlet Güvenlik Mahkemeleri**nin kurulmasına anayasal zemin hazırlanmıştır.
 
-:::ornek Örnek 4 — "İlk"ler
+:::ornek Örnek 5 — "İlk"ler
 Aşağıdakilerden hangisi 1961 Anayasası ile Türk anayasa düzenine **ilk kez girmemiştir**?
 
 A) Anayasa Mahkemesi
@@ -333,6 +369,8 @@ E) Yüksek Hâkimler Kurulu
 ---
 İki meclisli yasama yapısı ilk kez **Kanun-i Esasi**'de (Heyet-i Âyan ve Heyet-i Mebusan) görülmüştür. 1961 Anayasası Millet Meclisi ve Cumhuriyet Senatosu ile bu yapıya yeniden dönmüştür; ancak "ilk" değildir. Anayasa Mahkemesi, MGK, sosyal devlet ilkesi ve Yüksek Hâkimler Kurulu ise ilk kez 1961 Anayasası ile getirilmiştir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** 1961 Anayasası "kurumlar anayasası" olarak düşünülmelidir: Anayasa Mahkemesi, iki meclisli yasama (Millet Meclisi ve Cumhuriyet Senatosu), sosyal devlet ilkesi ve özerk kurumlar bu anayasanın ayırt edici yeniliklerindendir.
 
 ## 11. 1982 Anayasası ve Değişiklikleri
 
@@ -370,6 +408,20 @@ Bu tablodaki halkoylaması bilgisini ayrıca bilmek gerekir: **1987, 2007, 2010 
 "Ölüm cezası 2001'de kaldırıldı" ifadesi eksiktir. **2001**'de ölüm cezası **savaş, çok yakın savaş tehdidi ve terör suçları dışında** kaldırılmış; Anayasadan **tamamen** çıkarılması **2004** değişikliğiyle olmuştur. Benzer biçimde Cumhurbaşkanının halk tarafından seçilmesi **2007**'de kabul edilmiş, ilk uygulaması **2014**'te yapılmıştır; Cumhurbaşkanlığı Hükümet Sistemi **2017**'de kabul edilmiş, **2018** seçimlerinden sonra uygulanmaya başlamıştır. "Kabul yılı" ile "uygulama yılı"nı karıştırmayın.
 :::
 
+:::ornek Örnek 6 — 1982 Anayasası değişiklikleri (olumsuz kök)
+1982 Anayasası'nda yapılan değişikliklerle ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
+
+A) 1987 – Eski siyasetçilere yönelik siyasi yasakların halkoylamasıyla kaldırılması
+B) 1995 – Seçmen yaşının 18'e indirilmesi
+C) 2004 – Ölüm cezasının Anayasadan tamamen çıkarılması
+D) 2010 – Bireysel başvuru yolunun getirilmesi
+E) 2001 – Cumhurbaşkanının halk tarafından seçilmesinin kabul edilmesi
+---
+Cumhurbaşkanının halk tarafından seçilmesi **2007** değişikliğiyle kabul edilmiş, ilk kez **2014**'te uygulanmıştır; 2001 değişikliği ise genel sınırlama sebeplerinin 13. maddeden çıkarılması ve ölüm cezasının savaş, çok yakın savaş tehdidi ve terör suçları dışında kaldırılması gibi konularla bilinir. A, B, C ve D'deki eşleştirmeler doğrudur. Bu tür sorularda "kabul yılı" ile "uygulama yılı"nı ve birbirine yakın paketleri (2001–2004, 2007–2010) karıştırmamak gerekir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** 1982 Anayasası değişikliklerinde yıl–içerik eşleştirmesi sıkça sorulur; halkoylamasıyla kabul edilen değişiklikleri (1987, 2007, 2010, 2017) ve reddedilen tek halkoylamasını (1988) ayrı bir liste olarak ezberleyin.
+
 ## 12. Karşılaştırmalı Değerlendirme ve "İlk"ler
 
 ### Egemenlik anlayışının evrimi
@@ -400,7 +452,7 @@ Bu tablodaki halkoylaması bilgisini ayrıca bilmek gerekir: **1987, 2007, 2010 
 | Bireysel başvuru; Kamu Denetçiliği | 2010 değişikliği (1982 Anayasası) |
 | Cumhurbaşkanının halk tarafından seçilmesi (kabul) | 2007 değişikliği (1982 Anayasası) |
 
-:::ornek Örnek 5 — Kronolojik sıralama
+:::ornek Örnek 7 — Kronolojik sıralama
 I. Cumhuriyetin ilanı
 II. Kadınlara milletvekili seçme ve seçilme hakkının tanınması
 III. "Devletin dini İslam'dır" ibaresinin Anayasadan çıkarılması
@@ -417,7 +469,7 @@ E) I – II – IV – III
 Cumhuriyet 1923'te, "Devletin dini İslam'dır" ibaresinin çıkarılması 1928'de, kadınlara milletvekili seçme ve seçilme hakkı 1934'te, laikliğin Anayasaya girmesi 1937'de gerçekleşmiştir. Doğru sıra **I – III – II – IV**'tür. En sık yapılan hata, 1928 ile 1937'yi birbirinin yerine koymaktır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Yöntem ve sistem
+:::ornek Örnek 8 — Yöntem ve sistem
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Sened-i İttifak — misak (sözleşme) yöntemi
@@ -429,7 +481,7 @@ E) 1924 Teşkilat-ı Esasiye — kurucu meclis ve halkoylaması
 1924 Teşkilat-ı Esasiye Kanunu TBMM tarafından kabul edilmiş, **halkoylamasına sunulmamıştır.** Kurucu meclis ve halkoylaması yöntemiyle kabul edilen anayasalar **1961 ve 1982** anayasalarıdır. Diğer eşleştirmeler doğrudur: Sened-i İttifak padişah-ayan sözleşmesi, Kanun-i Esasi padişahın bağışı, 1921 güçler birliğine dayanan meclis hükümeti, 1961 ise kuvvetler ayrılığına dayanan parlamenter sistemdir. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 7 — Paragraftan çıkarım
+:::ornek Örnek 9 — Paragraftan çıkarım
 "Bu anayasa, olağanüstü bir dönemde, savaş sürerken kabul edildi. Yasama ve yürütme yetkileri meclisin elinde toplandı; bakanları meclis tek tek seçiyordu. Metin kısa olmasına rağmen yerel yönetimlere geniş yer ayırdı."
 
 Paragrafta sözü edilen anayasa ile ilgili aşağıdakilerden hangisi **söylenemez**?
@@ -442,6 +494,8 @@ E) Kanun-i Esasi'yi açıkça yürürlükten kaldırmamıştır.
 ---
 Paragraf, **1921 Teşkilat-ı Esasiye Kanunu**'nu anlatmaktadır: savaş koşulları, güçler birliği, vekillerin meclisçe seçilmesi ve yerel yönetimlere geniş yer. Bu anayasa **yargıdan hiç söz etmez**; anayasa yargısı (Anayasa Mahkemesi) ilk kez 1961'de kurulmuştur. Diğer seçenekler 1921 Anayasası için doğrudur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** "İlk"ler sorularında belge adını yılıyla birlikte öğrenin; kronolojik sıralama sorularında önce en eski ve en yeni olayı belirlemek, seçeneklerin çoğunu tek adımda eler.
 
 ## 13. Özet Tablo
 
@@ -456,6 +510,8 @@ Paragraf, **1921 Teşkilat-ı Esasiye Kanunu**'nu anlatmaktadır: savaş koşull
 :::akilda Akılda kalsın
 "**Ayan sözleşti (1808), tebaa güvence aldı (1839), gayrimüslim eşitlendi (1856), padişah anayasa bağışladı (1876), meclis 30 yıl sustu (1878–1908), 1909'da hükümet meclise hesap verdi.**" Cumhuriyet tarafında: "**21 kısa ve millî, 24 uzun ömürlü ve Cumhuriyet'i dokunulmaz kıldı, 61 kurumları kurdu, 82 yürütmeyi güçlendirdi.**" Halkoylamasıyla kabul edilen anayasalar yalnız **61 ve 82**; iki meclisliler yalnız **1876 ve 1961**.
 :::
+
+**Sınav ipucu:** Özet tabloyu "yöntem – sistem – öne çıkan özellik" sütunlarıyla kendi elinizle yeniden çizin; tabloyu boş kâğıda ezberden kurabildiğinizde konu sınava hazırdır.
 
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
@@ -474,7 +530,7 @@ Paragraf, **1921 Teşkilat-ı Esasiye Kanunu**'nu anlatmaktadır: savaş koşull
 - Osmanlı belgelerini "kime güvence verdi?" sorusuyla, Cumhuriyet anayasalarını "hangi kurumu kurdu?" sorusuyla ayırt edin.
 - Bu konu, **Anayasa: temel ilkeler**, **Yasama**, **Yürütme** ve **Siyasi partiler, seçimler ve demokrasi** konularıyla doğrudan bağlantılıdır; değişiklik yıllarını o konulardaki güncel kurallarla birlikte tekrar edin.
 
-:::ornek Örnek 8 — Öncüllü soru
+:::ornek Örnek 10 — Öncüllü soru
 I. Bakanlar Kurulunun meclise karşı sorumlu tutulması
 II. Padişahın sürgün yetkisinin kaldırılması
 III. Millî egemenlik ilkesinin anayasaya girmesi
@@ -489,6 +545,8 @@ E) I, II ve III
 ---
 1909 değişiklikleriyle Heyet-i Vükela Meclis-i Mebusan'a karşı sorumlu kılınmış (I) ve padişahın 113. maddedeki sürgün yetkisi kaldırılmıştır (II). Millî egemenlik ise Osmanlı döneminde hiçbir zaman anayasal ilke olmamış; ilk kez **1921 Teşkilat-ı Esasiye Kanunu** ile benimsenmiştir (III yanlış). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Öncüllü sorularda her öncülü bağımsız olarak doğru ya da yanlış diye işaretleyin, ardından şıklara geçin; yanlış olduğunu bildiğiniz tek bir öncül bile çoğu zaman iki üç şıkkı birden eler.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; Sened-i İttifak, Tanzimat ve Islahat fermanları, 1876 Kanun-i Esasi ve 1909 değişiklikleri, 1921 ve 1924 Teşkilat-ı Esasiye kanunları, 1961 Anayasası ve 2709 sayılı 1982 Türkiye Cumhuriyeti Anayasası'nın (2017 ve sonrası değişikliklerle) metinleri ile KPSS Genel Kültür–Vatandaşlık ve MEB T.C. İnkılap Tarihi ve Atatürkçülük öğretim programlarının kapsamı esas alınarak özgün olarak hazırlanmıştır. Hükümet sistemlerinin nitelendirilmesi (özellikle 1924 Anayasası) ve bazı belgelerin anayasa sayılıp sayılmayacağı konusunda kaynaklar arasında görüş ayrılıkları bulunmaktadır. Tarih ve madde sayıları resmî metinlere göre verilmiş olup ayrıntılı bilgi için TBMM ve Resmî Gazete arşivlerine başvurulmalıdır.

@@ -45,6 +45,20 @@ Bu iki kavram öğrencilerin en çok karıştırdığı ikilidir:
 "Naat bir nazım biçimidir" yargısı yanlıştır. Naat bir **türdür**; kaside biçimiyle yazılabildiği gibi gazel ya da mesnevi biçiminde de yazılabilir. Soruda "biçim" mi "tür" mü istendiğini mutlaka kontrol edin.
 :::
 
+:::ornek Örnek 1 — Sınıflandırma
+Aşağıdakilerin hangisinde verilenlerin **hepsi nazım biçimidir**?
+
+A) Gazel – koşma – sone
+B) Naat – gazel – mani
+C) Koçaklama – kaside – rubai
+D) Tevhid – mesnevi – tuyuğ
+E) Güzelleme – taşlama – koşma
+---
+Nazım biçimi, şiirin dış yapısına (dize sayısı, kafiye düzeni, ölçü) göre verilen addır. **Gazel**, **koşma** ve **sone** dış yapılarıyla tanımlanan biçimlerdir (A). B'deki naat, C'deki koçaklama, D'deki tevhid, E'deki güzelleme ve taşlama ise konuya göre verilen **tür** adlarıdır; bu nedenle her biri bir tür adı içerdiği için yanlıştır. Pratik bir yol: "Hangi konuyu işler?" sorusuyla tanımlanan ad türdür; "Kaç dize, hangi kafiye düzeni?" sorusuyla tanımlanan ad biçimdir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Nazım birimi sorularında "temel birim" ifadesine dikkat edin: divan şiirinde beyit, halk şiirinde dörtlük. Biçim–tür ayrımında aynı biçimle (koşma, kaside) farklı türlerin (güzelleme, koçaklama, taşlama; tevhid, naat, methiye) yazılabildiğini hatırlayın.
+
 ## 2. Hece Ölçüsü
 
 ### Tanım ve özellikler
@@ -74,7 +88,7 @@ Halk şiirinde ezgiyle söylenme nedeniyle bazen bir hece fazla ya da eksik olab
 
 Kısa kalıplara (7 ve 8) **kısa ölçü**, 11 ve üzerine **uzun ölçü** denir. Halk şiirinde 11'li koşma ile 8'li semainin ayırt edilmesi en sık sorulan bilgidir.
 
-:::ornek Örnek 1 — Hece ölçüsü
+:::ornek Örnek 2 — Hece ölçüsü
 "Uzun ince bir yoldayım
 Gidiyorum gündüz gece"
 
@@ -88,6 +102,8 @@ E) Aruz, mefâîlün mefâîlün
 ---
 İlk dize "U-zun-in-ce / bir-yol-da-yım", ikinci dize "Gi-di-yo-rum / gün-düz-ge-ce" biçiminde 8'er hecedir ve dört hecelik iki parçaya ayrılır. Durak sözcük ortasına düşmemektedir. A'da hece sayısı, C ve D'de durak, E'de ölçü türü yanlıştır; bu dizelerde açık-kapalı hece dizilişine dayalı bir düzen aranmaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Hece sayarken her ünlü bir hecedir kuralını uygulayın ve duraklara bakın: 7'li hece mani ve ninni, 8'li semai ve varsağı, 11'li koşma, 14'lü ve daha uzun kalıplar modern şiirde sık görülür. Durağın sözcüğün ortasına düşmemesi gerekir; düşerse bu bir kusur sayılır.
 
 ## 3. Aruz Ölçüsü
 
@@ -139,6 +155,22 @@ Kalıp: **mef'ûlü / mefâîlü / feûlün** ( – – . / . – – . / . – 
 Ulama ile medi karıştırmayın. **Ulama** iki sözcük arasında olur ve kapalı bir heceyi açık heceye dönüştürür ("kamış olsam" → "ka-mı-şol-sam"). **Med** ise tek bir hecenin süresini uzatır ve o heceyi bir buçuk hece değerinde okutur. Biri hece sayısını yeniden düzenler, diğeri hecenin süresini uzatır.
 :::
 
+:::ornek Örnek 3 — Kavram tanıma
+Aruzlu bir dizede geçen "yolun ortası" sözü, ölçüye uydurulmak için "yo-lu-nor-ta-sı" biçiminde okunmuştur.
+
+Bu okuyuşta uygulanan aruz kuralı aşağıdakilerden hangisidir?
+
+A) İmale
+B) Zihaf
+C) Med
+D) Ulama
+E) Tef'ile
+---
+"Yolun" sözcüğünün sonundaki "n" ünsüzü, ünlüyle başlayan "ortası" sözcüğüne bağlanmış; böylece kapalı olan "lun" hecesi açık "lu" hecesine dönüşmüştür. Ünsüzle biten sözcüğü ünlüyle başlayan sonraki sözcüğe bağlamak **ulama (vasl)**dır ve kusur sayılmaz (D). İmale kısa heceyi uzun okumaktır (A); zihaf uzun heceyi kısa okumaktır (B); med tek bir heceyi bir buçuk hece değerinde okumaktır (C). Tef'ile ise kalıpları gösteren ölçü birimlerinin adıdır, bir okuma kuralı değildir (E). **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Aruz sorularında üç temel kuralı hızlıca uygulayın: ünlüyle biten hece açık (.), ünsüzle biten hece kapalı (–), dize sonundaki hece her zaman kapalı. İmale, zihaf, med ve ulama ayrımında "kusur mu, izin mi?" sorusunu da sorun: imale ve zihaf kusur, med ve ulama kusur değildir.
+
 ## 4. Kafiye ve Redif
 
 ### Redif
@@ -171,7 +203,7 @@ Uygulama adımları:
 
 Cinaslı kafiye, sözcükler tamamen aynı yazıldığı için ilk bakışta redif sanılabilir. Ayırt edici nokta **anlamdır**: Anlam aynıysa redif, anlam farklıysa cinaslı kafiyedir.
 
-:::ornek Örnek 2 — Redif ve kafiye ayırma
+:::ornek Örnek 4 — Redif ve kafiye ayırma
 Aşağıdaki dize sonlarının hangisinde redif bulunmaz, yalnızca kafiye vardır?
 
 A) gözlerim / sözlerim
@@ -200,7 +232,7 @@ Kafiye düzeni, kafiyeli dizelerin şiir içindeki dizilişidir. Harflerle göst
 
 Koşma tipinde ilk dörtlükte 2. ve 4. dizeler kafiyelidir; sonraki dörtlüklerin ilk üç dizesi kendi arasında, son dizesi ise ilk dörtlüğün kafiyesiyle kafiyelenir. Bu "bağlanma" dörtlükleri birbirine zincirler. Bazı koşmalarda ilk dörtlük **aaab** düzenindedir; sonraki dörtlükler **cccb** biçiminde devam eder. Sınavda genellikle xaxa bbba ccca şeması sorulur.
 
-:::ornek Örnek 3 — Kafiye düzeni
+:::ornek Örnek 5 — Kafiye düzeni
 Aşağıdaki nazım biçimi–kafiye düzeni eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Gazel — aa ba ca da
@@ -212,6 +244,8 @@ E) Rubai — abab
 Rubai, dört dizeli bir divan şiiri biçimidir ve kafiye düzeni maninin düzeniyle aynıdır: **aaxa** (bazen aaaa). Bu nedenle "abab" eşleştirmesi yanlıştır. Diğer eşleştirmeler doğrudur: gazelde ilk beytin dizeleri ve sonraki beyitlerin ikinci dizeleri kafiyelidir; mesnevide her beyit kendi içinde kafiyelidir; koşmada dörtlükler son dizeyle birbirine bağlanır. **Doğru cevap: E.**
 :::
 
+**Sınav ipucu:** Kafiye–redif ayrımında dize sonundan geriye doğru gidin: Aynı görevdeki ekler ve sözcükler rediftir, rediften önce kalan ses benzerliği kafiyedir. Tek ses yarım, iki ses tam, ikiden fazla ses zengin, sesteş sözcük cinaslı kafiyedir.
+
 ## 5. Ahenk Unsurları
 
 Şiiri düzyazıdan ayıran en önemli özellik **ahenk**tir (musiki). Ölçü ve kafiyenin yanı sıra şu unsurlar ahengi güçlendirir:
@@ -222,6 +256,23 @@ Rubai, dört dizeli bir divan şiiri biçimidir ve kafiye düzeni maninin düzen
 - **Nakarat:** Şiirin belli yerlerinde, genellikle bentlerin sonunda değişmeden tekrarlanan dize ya da dizeler. Türküdeki **kavuştak**, divan şiirindeki **şarkı**nın nakaratı ve terciibentteki **vasıta beyti** bu işlevi görür.
 
 Aliterasyon ve asonansı karıştırmamak için şu eşleştirme kullanışlıdır: **AL**iterasyon → ünsüz (konsonant, sert sesler); **AS**onans → ünlü (sesli).
+
+:::ornek Örnek 6 — Ahenk unsuru tanıma
+"Kırık kanatlı kuşlar kıyıda kaldı
+Kurumuş bir dalda kaygısız bekler"
+
+Bu dizelerde ahengi sağlayan en belirgin unsur aşağıdakilerden hangisidir?
+
+A) Asonans
+B) Nakarat
+C) Redif
+D) Tekrir
+E) Aliterasyon
+---
+Dizelerde "k" ünsüzü (kırık, kanatlı, kuşlar, kıyıda, kaldı, kurumuş, kaygısız, bekler) art arda tekrarlanarak sert ve vurgulu bir ses etkisi yaratır; aynı **ünsüzün** tekrarı **aliterasyon**dur (E). Asonans aynı **ünlünün** tekrarıdır; burada belirgin tek bir ünlü baskınlığı yoktur (A). Bentlerin sonunda değişmeden tekrarlanan bir dize olmadığı için nakarat (B), dize sonlarında aynı ek ya da sözcük tekrarlanmadığı için redif (C), aynı sözcük yinelenmediği için tekrir (D) söz konusu değildir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Aliterasyon–asonans sorularında harfleri ünsüz ve ünlü olarak ayırıp sayın; sorulan şey "en belirgin" unsursa en çok tekrarlanan sesin türüne göre karar verin. Nakarat bir dize ya da dize grubunun tekrarıdır; tek bir sözcüğün tekrarı tekrirdir.
 
 ## 6. Söz Sanatları I: Benzetmeye Dayalı Sanatlar
 
@@ -273,7 +324,7 @@ Bir sözcüğü **benzetme amacı gütmeden**, aralarındaki bir ilgiye dayanara
 
 Her intakta teşhis de vardır, çünkü konuşmak insana özgü bir özelliktir; ancak her teşhiste intak yoktur. Divan şiirinde sık görülen **münazara** (ör. "gül ile bülbül", "keman ile ney" tartışmaları) intakın en bilinen kullanım alanıdır.
 
-:::ornek Örnek 4 — İstiare türü
+:::ornek Örnek 7 — İstiare türü
 "Dalların arasından süzülen güneş, sabahın kulağına ninniler fısıldıyordu."
 
 Bu cümlede aşağıdaki sanatlardan hangisi **yoktur**?
@@ -286,6 +337,8 @@ E) Mecaz anlam
 ---
 Cümlede güneş (benzeyen) açıkça söylenmiş ve ona insana özgü "ninni fısıldama" eylemi verilmiştir; insan ise söylenmemiştir. Bu kapalı istiaredir ve teşhis de içerir (A, B, D doğru). "Sabahın kulağı" da sabaha insan organı yükleyen kapalı istiaredir; sözcükler mecaz anlamda kullanılmıştır (E). Konu edilen varlığın hiç anılmadan yalnızca benzetilen varlığın söylendiği bir kullanım, yani **açık istiare** yoktur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Benzetme sorularında unsurları tek tek arayın: benzeyen, kendisine benzetilen, benzetme yönü, benzetme edatı. Yalnız benzeyen varsa kapalı istiare, yalnız benzetilen varsa açık istiare; benzetme amacı olmadan bir sözcüğün başka bir sözcük yerine kullanılması mecazımürseldir.
 
 ## 7. Söz Sanatları II: Anlam ve Söyleyiş Sanatları
 
@@ -331,7 +384,7 @@ Hüsnütalil ile tecahülüarif karışır: Hüsnütalilde **neden** uydurulur; 
 **Kinaye** ile **tevriye** sık karıştırılır. Kinayede bir **sözün** (genellikle bir cümle ya da deyimin) hem gerçek hem mecaz anlamı geçerlidir ve mecazı kastedilir. Tevriyede ise tek bir **sözcüğün** iki ayrı anlamı vardır: yakın anlam ilk akla gelendir, ama kastedilen uzak anlamdır. **Tariz** ise kastedilenin tam tersini söyler; kinayede "tersini söyleme" yoktur.
 :::
 
-:::ornek Örnek 5 — Sanat ayırt etme
+:::ornek Örnek 8 — Sanat ayırt etme
 I. "Bu ay mı doğdu, yoksa yüzün mü göründü?"
 II. "Bahçeye geldiğini duyunca güller utancından kızardı."
 III. "Ne kadar da cömertsin! Bir bardak suyu bile çok gördün."
@@ -347,7 +400,7 @@ E) Tecahülüarif – Teşhis – Kinaye
 I'de şair, sevgilinin yüzü olduğunu bildiği hâlde bilmiyormuş gibi sorar: **tecahülüarif**. II'de güllerin kırmızılığı gerçek nedeni dışında, sevgilinin gelişinden duyulan utanca bağlanmıştır: **hüsnütalil** (cümlede teşhis de vardır ama baskın sanat güzel nedene bağlamadır). III'te cimri bir kişiye "cömert" denerek tersi kastedilmiştir: **tariz**. A'da ilk iki sıra ters, C'de kinaye, D'de ilk sanat yanlıştır; E'de ise II ve III için baskın sanat doğru belirlenmemiştir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Mecazımürsel ve istiare
+:::ornek Örnek 9 — Mecazımürsel ve istiare
 Aşağıdaki cümlelerin hangisinde **benzetme amacı olmadan** bir söz başka bir anlamda kullanılmıştır?
 
 A) Meydana bir kaplan çıktı, herkes geriledi.
@@ -358,6 +411,8 @@ E) Ay yüzlüm, neden bu kadar sessizsin?
 ---
 B'de "Yunus Emre okumak" sözüyle şairin **şiirleri** kastedilmiştir; sanatçı–eser ilgisine dayanan bu kullanımda benzetme yoktur: **mecazımürsel**. A'da yiğit kişi kaplana benzetilmiş ve yalnız benzetilen söylenmiştir (açık istiare). C'de gönül aynaya benzetilmiştir (teşbih-i beliğ). D'de şehre insana özgü yorgunluk ve uyuma verilmiştir (kapalı istiare, teşhis). E'de yüz aya benzetilmiştir (teşbih-i beliğ). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Anlam sanatlarında anahtar sorular şunlardır: Karşıt kavramlar mı var (tezat)? Gerçek dışı bir neden mi gösterilmiş (hüsnütalil)? Bilinen bir şey bilinmiyormuş gibi mi sorulmuş (tecahülüarif)? Ünlü bir olaya ya da kişiye gönderme mi yapılmış (telmih)? Bu sorular çoğu sanatı kısa sürede ayırt ettirir.
 
 ## 8. Konusuna Göre Şiir Türleri
 
@@ -392,7 +447,7 @@ Bir kişiyi, kurumu ya da toplumsal aksaklığı yeren şiirdir. Divan şiirinde
 
 Sahnede oynanmak üzere yazılan manzum tiyatro eserleridir. Abdülhak Hamit'in manzum tiyatroları bu türün Türk edebiyatındaki önemli örnekleridir. Dramatik şiir; trajedi, komedi ve dram biçimlerinde olabilir.
 
-:::ornek Örnek 7 — Şiir türü
+:::ornek Örnek 10 — Şiir türü
 "Bir koyun meler yamaçta, kuzusunu arar
 Çoban kavalını çıkarır, söğüdün gölgesinde
 Dere usulca akar, ekin dalgalanır rüzgârla"
@@ -408,6 +463,8 @@ E) Dramatik
 Dizelerde kır hayatı, çoban, koyun ve doğa tasviri öne çıkmaktadır; karşılıklı konuşma olmadığından idil niteliğinde **pastoral** şiirdir. Kahramanlık (A), yergi (B), öğüt (C) ya da sahnelenme amacı (E) yoktur. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Şiir türü sorularında baskın amaca bakın: duygu aktarımı lirik, kahramanlık ve olay anlatımı epik, bilgi ve öğüt didaktik, kır ve doğa hayatı pastoral, eleştiri ve alay satirik, diyaloğa dayalı sahne şiiri dramatik şiirdir. Pastoral şiirin idil ve eglog alt türlerini ayrıca hatırlayın.
+
 ## 9. Batı Kaynaklı Biçimler ve Serbest Şiir
 
 Tanzimat'tan sonra Türk şiiri, Batı şiirinin biçimlerini de denemeye başlamıştır. Bu biçimler AYT'de dönem sorularıyla birlikte gelir:
@@ -417,9 +474,31 @@ Tanzimat'tan sonra Türk şiiri, Batı şiirinin biçimlerini de denemeye başla
 - **Serbest müstezat:** Uzun ve kısa dizelerin serbestçe sıralandığı, aruzla yazılan biçim. Divan şiirindeki müstezattan (uzun dizeye kısa "ziyade" dize eklenen biçim) geliştirilmiştir; Servetifünun'un sevdiği biçimdir.
 - **Serbest şiir:** Ölçü ve kafiye zorunluluğu olmayan, ahengi iç ses ve tekrarlarla sağlayan şiir. Cumhuriyet döneminde yaygınlaşmıştır.
 
+:::ornek Örnek 11 — Öncüllü
+Batı kaynaklı biçimlerle ilgili olarak;
+
+I. Sone, iki dörtlük ve iki üçlükten oluşan on dört dizelik bir biçimdir.
+
+II. Terza-rima, dörtlüklerle kurulan ve sarma kafiyeli bir biçimdir.
+
+III. Serbest müstezat, hece ölçüsüyle yazılan bir biçimdir.
+
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+---
+Sone, iki dörtlük ve iki üçlükten oluşan on dört dizelik biçimdir (I doğru). Terza-rima ise dörtlüklerle değil **üçlüklerle** kurulur ve kafiyesi aba bcb cdc biçiminde **örüşük**tür (II yanlış). Serbest müstezat, divan şiirindeki müstezattan geliştirilmiş ve **aruzla** yazılan bir biçimdir; Servetifünun şairleri tarafından sevilmiştir (III yanlış). Yalnız I doğru olduğundan II ya da III'ü içeren bütün seçenekler elenir. **Doğru cevap: A.**
+:::
+
 :::bilgi Biliyor muydunuz?
 "Müstezat" sözcüğü "artırılmış" anlamına gelir. Divan şiirindeki müstezatta her uzun dizeye, kalıbı belli olan kısa bir dize (ziyade) eklenir. Servetifünun şairleri bu düzeni gevşeterek uzun ve kısa dizeleri istedikleri gibi sıralamış ve böylece aruzla yazıldığı hâlde düzyazıya yaklaşan, konuşma ritmine uygun bir biçim elde etmiştir.
 :::
+
+**Sınav ipucu:** Batı kaynaklı biçimlerde sayı ve kafiye ipuçlarını ezberleyin: sone 14 dize (4+4+3+3), terza-rima üçlükler ve örüşük kafiye, serbest müstezat aruzlu ve Servetifünun'a özgü, serbest şiir ölçüsüz ve kafiyesiz. Bu biçimler genellikle dönem sorularının içinde, bir çeldirici olarak karşınıza çıkar.
 
 ## 10. Özet Tablo
 
@@ -445,6 +524,8 @@ Tanzimat'tan sonra Türk şiiri, Batı şiirinin biçimlerini de denemeye başla
 **Redif önce, kafiye sonra** • **İmale uzatır, zihaf kısaltır** • **Açık istiarede "açıkta" kalan benzetilendir** (aslan görünür, yiğit gizlidir) • **Teşhis kişileştirir, intak konuşturur** • **AL**iterasyon ünsüz, **AS**onans ünlü.
 :::
 
+**Sınav ipucu:** Özet tabloyu "ölçü – birim – kafiye – sanat" sırasıyla bir şiir çözümleme kontrol listesine dönüştürün; her şiir sorusunda bu dört adımı uygulamak dikkatsizlik hatalarını önemli ölçüde azaltır.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -455,7 +536,7 @@ Tanzimat'tan sonra Türk şiiri, Batı şiirinin biçimlerini de denemeye başla
 4. **Kavram tanımı:** "Bir olayı güzel bir nedene bağlamak" gibi bir tanım verilip terim istenir. Bu sorular kolaydır ama terimlerin yazılışına ve birbirine yakın tanımlara (kinaye-tevriye-tariz) dikkat edin.
 5. **Biçim-tür ayrımı:** "Aşağıdakilerden hangisi konusuna göre adlandırılmıştır?" sorusunda tür (naat, güzelleme) aranır; biçim (gazel, koşma) çeldiricidir.
 
-:::ornek Örnek 8 — Öncüllü soru
+:::ornek Örnek 12 — Öncüllü soru
 Aruz ölçüsüyle ilgili aşağıdaki yargılardan hangileri doğrudur?
 
 I. Ünsüzle biten heceler kapalı (uzun) kabul edilir.
@@ -476,6 +557,8 @@ I doğrudur: Aruzda ünsüzle biten hece kapalıdır. II doğrudur: Dize sonunda
 - Her gün kısa bir beyit ya da dörtlük seçip **ölçü – kafiye – redif – sanat** dörtlüsünü yazılı olarak çözümleyin. Bu alıştırma, dönem konularında da şiir tanımanızı hızlandırır.
 - Söz sanatlarını bir tabloya, "ayırt edici ölçüt" sütunu ekleyerek yazın. Tanımı ezberlemek yerine "bu sanatı komşusundan ne ayırır?" sorusunu cevaplayın.
 - Hap bilgi kartlarında yanlış yaptığınız terimleri (özellikle imale-zihaf, açık-kapalı istiare) ayrı bir tekrar listesine alın.
+
+**Sınav ipucu:** Söz sanatı sorularında birden fazla sanat bulunabilir; soru "hangisi vardır" diyorsa en belirgin sanatı, "hangisi yoktur" diyorsa her şıkkı tek tek kontrol ederek cevap verin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Türk Dili ve Edebiyatı Dersi Öğretim Programı'nın şiir inceleme kazanımları ve ÖSYM AYT Türk Dili ve Edebiyatı kapsamı esas alınarak, alanda genel kabul gören edebiyat bilgisi doğrultusunda özgün olarak hazırlanmıştır. Örnek dizeler klasik ve halk şiirinden kısa alıntılar ya da anlatım için kurulmuş özgün dizelerdir. Kafiye türlerinin sınıflandırılmasında (özellikle yarım kafiyenin tanımında) ders kitapları arasında küçük farklılıklar bulunabilir.
