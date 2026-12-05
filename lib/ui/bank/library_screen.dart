@@ -1196,13 +1196,18 @@ class NoteCard extends StatelessWidget {
                     const SizedBox(width: 4),
                   ],
                   Expanded(
-                    child: Text(n.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15)),
+                    child: Text(n.shortTitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15)),
                   ),
                   if (n.favorite) const Icon(Icons.star_rounded, color: NColors.amber, size: 18),
                 ]),
                 const SizedBox(height: 2),
                 Text(
-                  [n.subject, n.grade, if (n.topicLabel != n.subject && n.topicLabel != n.displayTitle) n.topicLabel].where((s) => s.trim().isNotEmpty).join(' · ').ifEmpty(n.kind.label),
+                  [
+                    if (n.docSection case (final doc, _)) doc,
+                    n.subject,
+                    n.grade,
+                    if (n.topicLabel != n.subject && n.topicLabel != n.displayTitle) n.topicLabel,
+                  ].where((s) => s.trim().isNotEmpty).join(' · ').ifEmpty(n.kind.label),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(color: muted, fontWeight: FontWeight.w600, fontSize: 12.5),

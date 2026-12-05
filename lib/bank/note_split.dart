@@ -55,7 +55,7 @@ List<NotePart> splitNoteText(String text, {int target = 3000, int max = noteSpli
     if (len > 0 && ((heading && len >= target ~/ 3) || len + u.length > max || (len >= target && u.length > 200))) {
       flush();
     }
-    if (buf.isEmpty && title.isEmpty && heading) title = first.trim();
+    if (buf.isEmpty && title.isEmpty && heading && !first.trim().endsWith('?')) title = first.trim();
     // Tek başına çok uzun paragraf: cümle sonlarından parçala.
     if (u.length > max) {
       var rest = u;
@@ -75,4 +75,16 @@ List<NotePart> splitNoteText(String text, {int target = 3000, int max = noteSpli
   }
   flush();
   return parts;
+}
+
+/// Bölümün ilk satırlarındaki başlık (belge başlığı, tarih gibi satırlardan
+/// sonra gelen "1. Hafta: …" gibi). Bulunamazsa boş.
+String partHeading(String body) {
+  for (final l in body.split('\n').take(8)) {
+    final s = l.trim();
+    if (s.isNotEmpty && !s.endsWith('?') && looksLikeHeading(s) && RegExp(r'^(\d+[.)]|\d+\.\d+|[IVX]+[.)])\s|^(ünite|bölüm|konu|kısım|hafta|unit|chapter|section|lesson|week)\b', caseSensitive: false).hasMatch(s)) {
+      return s;
+    }
+  }
+  return '';
 }
