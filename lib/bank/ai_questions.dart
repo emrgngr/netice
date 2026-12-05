@@ -418,6 +418,7 @@ Future<AiResult> generateAiQuestions(
   if (base.isEmpty) {
     throw AiException(tr('Soru üretme hizmeti henüz açılmadı. Yakında kullanılabilecek.'));
   }
+  if (!usage.loaded || usage.device.isEmpty) await usage.load();
   if (usage.remaining(tier) < o.count) {
     throw AiException(quotaMessage(tier), quota: true);
   }

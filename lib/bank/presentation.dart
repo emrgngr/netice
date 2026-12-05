@@ -436,7 +436,7 @@ class DeckOptions {
 /// olur; maddeler, tanımlar ("X: …", "… denir"), sayılar, uyarılar ve en
 /// önemli cümleler (belgede sık geçen kavramları taşıyanlar) slayta dönüşür.
 List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()}) {
-  final clean = text.replaceAll('\r\n', '\n').replaceAll(RegExp(r'[ \t]+'), ' ').trim();
+  final clean = _dropNoise(_joinWrapped(text.replaceAll('\r\n', '\n').replaceAll(RegExp(r'[ \t]+'), ' ').trim()));
   if (clean.isEmpty) return const [];
   final sections = _sections(clean);
   final freq = _wordFreq(clean);
@@ -445,6 +445,8 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
   final out = <DeckSlide>[];
   final summary = <String>[];
   final usedSentences = <String>{};
+  // Bölümlerde kullanılmayan bilgiler: sunum hedef sayıya ulaşmazsa ek madde slaytı olur.
+  final spare = <(String, List<String>)>[];
 
   for (final (title, body) in sections) {
     final lines = body.split('\n').map((l) => l.trim()).where((l) => l.isNotEmpty).toList();
@@ -458,13 +460,18 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
       if (m == null) continue;
       (RegExp(r'^\d').hasMatch(l) ? steps : bullets).add(m[1]!.trim());
     }
-    final sentences = _sentences(lines.where((l) => !RegExp(r'^(?:[•\-–*▪●○■□►✓]|\d{1,2}[.)])\s').hasMatch(l)).join(' '));
+    // Her satır ayrı birimdir (PDF'te ortadan bölünen satırlar önceden birleştirildi); noktasız
+    // "hap bilgi" satırları da cümle sayılır.
+    final sentences = [
+      for (final l in lines)
+        if (!RegExp(r'^(?:[•\-–*▪●○■□►✓]|\d{1,2}[.)])\s').hasMatch(l)) ..._sentences(l),
+    ];
 
     // Tanımlar.
     final defs = <(String, String)>[];
     for (final l in lines) {
       final m = RegExp(r'^([^:：]{2,40})[:：]\s*(.{12,260})$').firstMatch(l);
-      if (m != null && !RegExp(r'\d{1,2}[:.]\d{2}').hasMatch(l)) defs.add((m[1]!.replaceAll(RegExp(r'^[•\-–*]\s*'), '').trim(), m[2]!.trim()));
+      if (m != null && !RegExp(r'\d{1,2}[:.]\d{2}').hasMatch(l) && !_isWarn(m[1]!)) defs.add((m[1]!.replaceAll(RegExp(r'^[•\-–*]\s*'), '').trim(), m[2]!.trim()));
     }
     for (final s in sentences) {
       if (defs.length >= 3) break;
@@ -475,11 +482,7 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     }
 
     // Uyarılar.
-    final warn = sentences.where((s) => RegExp(
-            r'\b(dikkat|unutma|unutmayın|önemli|sık yapılan|karıştırılmamalı|asla|mutlaka|note|remember|important|never|always|warning|achtung|wichtig|attention|importante|важно|注意|중요|महत्वपूर्ण)',
-            caseSensitive: false,
-            unicode: true)
-        .hasMatch(s));
+    final warn = sentences.where(_isWarn);
 
     // Sayılar (yıl, yüzde, ölçü).
     final stats = <SlideStat>[];
@@ -493,10 +496,10 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
 
     // En önemli cümleler.
     final ranked = [...sentences]..sort((a, b) => _score(b, freq).compareTo(_score(a, freq)));
-    final top = ranked.where((s) => s.length >= 25 && s.length <= 240).toList();
+    final top = ranked.where((s) => s.length >= 15 && s.length <= 240).toList();
 
     if (sections.length > 1 && title.isNotEmpty) {
-      slides.add(DeckSlide(kind: SlideKind.section, title: title, text: top.isEmpty ? '' : _short(top.first, 120), source: title));
+      slides.add(DeckSlide(kind: SlideKind.section, title: title, source: title));
     }
     if (top.isNotEmpty && o.style != DeckStyle.ozet) {
       final fact = top.first;
@@ -537,6 +540,50 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     final body0 = keepSection ? slides.sublist(1) : slides;
     final room = math.max(1, perSection - (keepSection ? 1 : 0));
     out.addAll([if (keepSection) slides.first, ...body0.take(room)]);
+    final shown = {for (final d in out) ...[d.text, ...d.points].map(stripEmphasis)};
+    final left = <String>[
+      for (final f in [...bullets, ...steps, ...sentences])
+        if (f.length >= 15 && !usedSentences.contains(f) && !shown.any((x) => x.startsWith(_short(f, 60).replaceAll('…', ''))))
+          _short(f, 120),
+    ];
+    if (left.isNotEmpty) spare.add((title, left));
+  }
+
+  // Hedef slayt sayısına ulaşılmadıysa kalan bilgilerden madde slaytları eklenir (belge sırasıyla).
+  var room = o.count.clamp(DeckOptions.minCount, DeckOptions.maxCount) - out.length;
+  if (room > 0 && spare.isNotEmpty) {
+    final extra = <(String, DeckSlide)>[];
+    var round = 0;
+    while (room > 0) {
+      var added = false;
+      for (final (title, facts) in spare) {
+        if (room <= 0) break;
+        final chunk = facts.skip(round * 5).take(5).toList();
+        if (chunk.isEmpty) continue;
+        extra.add((
+          title,
+          DeckSlide(
+            kind: SlideKind.bullets,
+            title: title.isEmpty ? tr('Ana fikirler') : title,
+            points: [for (final f in chunk) _highlight(f, freq)],
+            source: title,
+          ),
+        ));
+        room--;
+        added = true;
+      }
+      if (!added) break;
+      round++;
+    }
+    // Ek slaytlar kendi bölümünün son slaytından sonra yer alır.
+    for (final (title, d) in extra) {
+      final at = out.lastIndexWhere((x) => x.source == title);
+      if (at < 0) {
+        out.add(d);
+      } else {
+        out.insert(at + 1, d);
+      }
+    }
   }
 
   // Bölüm başlıkları bazen içeriği olmadan kalır; arka arkaya gelenler atılır.
@@ -547,10 +594,81 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     pruned.add(out[i]);
   }
   final limited = pruned.take(target).toList();
+  // Sondaki içeriksiz bölüm başlığı atılır.
+  while (limited.isNotEmpty && limited.last.kind == SlideKind.section) {
+    limited.removeLast();
+  }
   if (summary.isNotEmpty) {
     limited.add(DeckSlide(kind: SlideKind.summary, title: tr('Özet'), points: summary.take(7).toList()));
   }
   return limited;
+}
+
+final _warnWord = RegExp(
+    r'\b(dikkat|unutma|unutmayın|önemli|sık yapılan|karıştırılmamalı|asla|mutlaka|note|remember|important|never|always|warning|achtung|wichtig|attention|importante|важно|注意|중요|महत्वपूर्ण)',
+    caseSensitive: false,
+    unicode: true);
+
+bool _isWarn(String s) => _warnWord.hasMatch(s.replaceAll('İ', 'i').replaceAll('I', 'ı'));
+
+const _small = {'ve', 'ile', 'veya', 'ya', 'da', 'de', 'ki', 'of', 'and', 'the', 'in', 'on', 'for', 'to', 'a', 'an', 'und', 'der', 'die', 'das', 'et', 'la', 'le', 'les', 'del', 'y', 'e', 'il', 'di'};
+
+/// Küçük harfli kısa başlık: "Kök Türkler (Göktürkler)", "Uygurlar". Kelimeleri büyük
+/// harfle başlar, noktalama ile bitmez ve ardından daha uzun bir satır gelir.
+bool _titleLine(List<String> lines, int i) {
+  final s = lines[i].trim();
+  if (s.length < 3 || s.length > 50 || RegExp(r'[.,;:!?]$').hasMatch(s) || s.contains(':')) return false;
+  if (RegExp(r'^(?:[•\-–*▪●○■□►✓]|\d{1,2}[.)])\s').hasMatch(s)) return false;
+  final words = s.split(' ').where((w) => RegExp(r'\p{L}', unicode: true).hasMatch(w)).toList();
+  if (words.isEmpty || words.length > 6) return false;
+  for (final w in words) {
+    final c = w.replaceAll(RegExp(r'^[^\p{L}]+', unicode: true), '');
+    if (c.isEmpty || _small.contains(c.toLowerCase())) continue;
+    if (c[0] == c[0].toLowerCase()) return false;
+  }
+  final next = lines.skip(i + 1).map((l) => l.trim()).firstWhere((l) => l.isNotEmpty, orElse: () => '');
+  return next.isNotEmpty && (next.length > s.length + 10 || RegExp(r'^(?:[•\-–*▪●○■□►✓]|\d{1,2}[.)])\s').hasMatch(next));
+}
+
+/// PDF'ten gelen metinde satır sonunda bölünmüş cümleleri birleştirir:
+/// önceki satır noktalamayla bitmiyorsa ve sonraki küçük harfle başlıyorsa.
+String _joinWrapped(String text) {
+  final out = <String>[];
+  for (final raw in text.split('\n')) {
+    final l = raw.trim();
+    if (out.isNotEmpty && l.isNotEmpty && out.last.isNotEmpty) {
+      final prev = out.last;
+      final cont = RegExp(r'^[\p{Ll}(,;]', unicode: true).hasMatch(l) && !RegExp(r'[.!?:;。！？]$').hasMatch(prev);
+      if (cont && !RegExp(r'^(?:[•\-–*▪●○■□►✓]|\d{1,2}[.)])\s').hasMatch(l)) {
+        out[out.length - 1] = prev.endsWith('-') ? '${prev.substring(0, prev.length - 1)}$l' : '$prev $l';
+        continue;
+      }
+    }
+    out.add(l);
+  }
+  return out.join('\n');
+}
+
+/// Sayfa üst/alt bilgileri ve sayfa numaraları: belgede tekrar eden kısa
+/// satırlar ve tek başına sayılar sunuma girmez.
+String _dropNoise(String text) {
+  final lines = text.split('\n');
+  String key(String l) => l.trim().toLowerCase().replaceAll(RegExp(r'\d+'), '#');
+  final seen = <String, int>{};
+  for (final l in lines) {
+    final t = l.trim();
+    if (t.isEmpty || t.length > 90) continue;
+    seen[key(t)] = (seen[key(t)] ?? 0) + 1;
+  }
+  final pageNo = RegExp(r'^(?:(?:sayfa|page|seite|página|pagina|стр\.?|s\.)\s*)?[-–]?\s*\d{1,4}\s*(?:[/|]\s*\d{1,4}|[-–])?$', caseSensitive: false);
+  final out = <String>[];
+  for (final l in lines) {
+    final t = l.trim();
+    if (pageNo.hasMatch(t)) continue;
+    if (t.isNotEmpty && t.length <= 90 && (seen[key(t)] ?? 0) >= 2 && !RegExp(r'^(?:[•\-–*▪●○■□►✓]|\d{1,2}[.)])\s').hasMatch(t)) continue;
+    out.add(l);
+  }
+  return out.join('\n').trim();
 }
 
 List<(String, String)> _sections(String text) {
@@ -572,7 +690,7 @@ List<(String, String)> _sections(String text) {
   for (final (i, raw) in lines.indexed) {
     final l = raw.trim();
     final md = RegExp(r'^#{1,4}\s+(.+)$').firstMatch(l);
-    if (md != null || (!isItem(i) && looksLikeHeading(l) && !RegExp(r'^(?:[•\-–*]|\d{1,2}[.)])\s+\S+.{40,}').hasMatch(l))) {
+    if (md != null || (!isItem(i) && (looksLikeHeading(l) || _titleLine(lines, i)) && !RegExp(r'^(?:[•\-–*]|\d{1,2}[.)])\s+\S+.{40,}').hasMatch(l))) {
       flush();
       title = (md?[1] ?? l).replaceAll(RegExp(r'^(\d+[.)]|[IVX]+[.)]|\d+\.\d+)\s*'), '').trim();
       title = title.length > 3 && title == title.toUpperCase() ? _titleCase(title) : title;
@@ -723,6 +841,8 @@ Future<AiDeck> generateAiDeck(
 }) async {
   final base = (url ?? aiServiceUrl).trim();
   if (base.isEmpty) throw AiException(tr('Soru üretme hizmeti henüz açılmadı. Yakında kullanılabilecek.'));
+  // Cihaz kimliği ve hak sayacı yüklenmeden istek giderse sunucu 'bad_device' döner.
+  if (!usage.loaded || usage.device.isEmpty) await usage.load();
   final need = math.max(1, (o.count / 5).ceil());
   if (usage.remaining(tier) < need) throw AiException(quotaMessage(tier), quota: true);
   final st = store ?? BankStore.instance;
