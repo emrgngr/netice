@@ -34,6 +34,8 @@
 
 Soruyu her zaman **yükleme** yöneltin ve cevabı **öbek hâlinde** alın.
 
+**Sınav ipucu:** Öge sorularında işe her zaman yüklemi bularak başlayın; diğer bütün ögeler yükleme sorulan sorularla bulunur.
+
 ## 2. Yüklem
 
 **Yüklem**, cümlenin yargısını taşıyan, kip ve kişi bildiren temel ögedir. Cümle yüklemsiz kurulamaz; diğer bütün ögeler yükleme bağlıdır.
@@ -55,6 +57,8 @@ Yüklem tek sözcük olmayabilir. Yüklemi oluşturan tamlamalar, birleşik fiil
 :::dikkat Sık yapılan hata
 Yüklemden önceki her sözcüğü yükleme katmayın. *Anahtarlarımı **evde** unuttum* cümlesinde yüklem yalnızca "unuttum"dur; "evde" ayrı bir öge (dolaylı tümleç) olarak "nerede unuttum?" sorusunun cevabıdır. Yükleme katılan sözcük, yüklemle birlikte **tek bir kavram** oluşturmalıdır (tamlama, deyim, birleşik fiil). Yükleme ayrı bir soru sorulabiliyorsa o sözcük ayrı bir ögedir.
 :::
+
+**Sınav ipucu:** Yüklem öbeği bölünmez: birleşik fiil, deyim ya da ek fiil almış ad soylu öbek tek öge sayılır; "yardım etti" iki öge değil, tek yüklemdir.
 
 ## 3. Özne
 
@@ -115,6 +119,8 @@ E) Okulun bahçesine yeni ağaçlar dikildi.
 C seçeneğindeki "çalışılmalı" yüklemi edilgendir; ancak "çalışmak" geçişsiz bir fiil olduğu için "ne çalışılmalı?" sorusunun cevabı yoktur. Bu, **öznesiz** bir cümledir. A, B, D ve E seçeneklerinde ise yükleme "ne?" sorusu sorulduğunda işten etkilenen bir varlık bulunur: köprü, mektup, sınav sonuçları, yeni ağaçlar. Bunlar sözde öznedir. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Sözde özne sorularında yüklemin edilgen olup olmadığına bakın; edilgen yüklemli cümlede "ne/kim?" sorusunun cevabı sözde öznedir, geçişsiz fiilden türeyen edilgen yüklemde sözde özne bulunmaz.
+
 ## 4. Nesne
 
 **Nesne**, öznenin yaptığı işten doğrudan etkilenen ögedir. Yalnızca **geçişli** fiillerle kurulan cümlelerde bulunur.
@@ -149,6 +155,20 @@ Belirtme hâl eki almaz; yükleme **"ne?"** sorusu sorularak bulunur:
 "-ı" ekli her sözcük nesne değildir. *Arkadaşının evi okula çok yakındı* cümlesinde "evi" sözcüğündeki "-i" **iyelik ekidir** ("arkadaşının evi" tamlaması); bu öbek cümlenin **öznesidir**. Belirtme hâl ekini iyelik ekinden ayırmak için önünde tamlayan olup olmadığına bakın ve yükleme "neyi?" sorusunu sorun. Ayrıca "-ı" eki alan sözcük bir tamlamanın içindeyse (*okulun önündeki ağaçları*) tamlamanın tamamı tek ögedir.
 :::
 
+:::ornek Örnek 2 — Belirtisiz nesneyi bulma
+Aşağıdaki cümlelerin hangisinde **belirtisiz nesne** vardır?
+
+A) Bahçede çocuklar neşeyle oynuyor.
+B) Sabah erkenden yola çıktık.
+C) Kapı rüzgârın etkisiyle birden açıldı.
+D) Annem akşam yemeği için börek yaptı.
+E) Toplantı tam saat beşte başladı.
+---
+D seçeneğinde önce özne bulunur: "Kim yaptı?" → *annem*. Ardından "Annem ne yaptı?" diye sorulur → *börek*. Belirtme hâl eki almadığı için bu öge **belirtisiz nesnedir**. A'da "çocuklar" öznedir; "oynamak" geçişsiz kullanılmıştır. B'de "yola çıkmak" geçişsiz bir yüklemdir; nesne yoktur. C'de yüklem edilgendir; "ne açıldı?" sorusunun cevabı olan "kapı" **sözde öznedir**. E'de "toplantı" öznedir; "başlamak" burada nesne almamıştır. "Ne?" sorusunun hem özneyi hem belirtisiz nesneyi buldurabildiğini unutmayın: önce özneyi bulmak bu karışıklığı önler. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Belirtme hâl eki ile iyelik ekini karıştırmayın; önünde tamlayan bulunan "-ı" çoğunlukla iyelik ekidir ve sözcük nesne değildir.
+
 ## 5. Dolaylı Tümleç (Yer Tamlayıcısı)
 
 **Dolaylı tümleç**, yüklemin bildirdiği işin yöneldiği, gerçekleştiği ya da çıktığı yeri bildiren ögedir. **Yönelme (-a), bulunma (-da) ve ayrılma (-dan) hâl eklerinden birini** alır ve "nereye? nerede? nereden? kime? kimde? kimden? neye? nede? neden?" sorularına cevap verir.
@@ -164,6 +184,8 @@ Bir cümlede birden fazla dolaylı tümleç olabilir: ***Okuldan eve** yürüyer
 Ad soylu yüklemli cümlelerde de dolaylı tümleç bulunur: *Yeni evimiz **okula** çok yakın.* → Nereye yakın?
 
 Dolaylı tümleç bir tamlama ya da sıfat-fiil öbeği olabilir: ***Çocukluğumu geçirdiğim kasabaya** yıllar sonra döndüm. Çocuklar **bahçedeki ağaçların altında** oynuyordu.*
+
+**Sınav ipucu:** Dolaylı tümleç ile zarf tümleci karışıyorsa hâl ekine bakın: -a, -da, -dan eki alan ve yer, yön ya da kişi bildiren öge dolaylı tümleçtir; "içeri, yukarı" gibi ek almamış yön sözcükleri zarf tümlecidir.
 
 ## 6. Zarf Tümleci
 
@@ -195,7 +217,7 @@ Zarf-fiil eki alan sözcük ve ona bağlı sözcükler bir bütün olarak genell
 "-a, -da, -dan" eki alan her söz dolaylı tümleç değildir. Ek almış söz **zaman** bildiriyorsa zarf tümlecidir: *Sabahtan beri yağmur yağıyor* (ne zamandan beri?), *Akşama kadar bekledim* (ne zamana kadar?). Tersine, "içeri, dışarı, yukarı, aşağı, ileri, geri" sözcükleri hâl eki almadan yön bildirirse **zarf tümleci**, hâl eki alırsa **dolaylı tümleç** olur: *İçeri girdi* (zarf tümleci) / *İçeriye girdi* (dolaylı tümleç).
 :::
 
-:::ornek Örnek 2 — Tümleç ayrımı
+:::ornek Örnek 3 — Tümleç ayrımı
 Aşağıdaki cümlelerin hangisinde **yön bildiren bir zarf tümleci** vardır?
 
 A) Misafirler yukarıya çıktı.
@@ -206,6 +228,8 @@ E) Topu aşağıya attı.
 ---
 B seçeneğindeki "içeri" sözcüğü hâl eki almadan "girdi" yükleminin yönünü bildirmektedir; **zarf tümleci**dir. A ve E'de yönelme, C'de ayrılma, D'de bulunma hâl eki alan yön sözcükleri "nereye, nereden, nerede" sorularına cevap veren **dolaylı tümleç**tir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Zarf-fiil ve edat öbekleri bütünüyle zarf tümlecidir; "okula giderken", "arkadaşı için" gibi öbekleri bölüp ayrı öge saymayın.
 
 ## 7. Söz Öbekleri Bölünmez
 
@@ -224,7 +248,7 @@ B seçeneğindeki "içeri" sözcüğü hâl eki almadan "girdi" yükleminin yön
 
 Bu kural nedeniyle uzun bir cümle az sayıda ögeden oluşabilir: *Bahçedeki yaşlı çınarın gölgesinde oturup kitap okuyan dedem, bizi görünce gülümsedi.* Bu cümle yalnızca **üç ögeden** oluşur: özne (bahçedeki ... dedem), zarf tümleci (bizi görünce), yüklem (gülümsedi).
 
-:::ornek Örnek 3 — Öge sayısı
+:::ornek Örnek 4 — Öge sayısı
 "Yaşlı adam, torununa her akşam eski masallar anlatırdı." cümlesi kaç ögeden oluşur?
 
 A) 3
@@ -235,6 +259,8 @@ E) 7
 ---
 Önce yüklemi bulalım: "anlatırdı". "Kim anlatırdı?" → **yaşlı adam** (özne). "Kime anlatırdı?" → **torununa** (dolaylı tümleç). "Ne zaman anlatırdı?" → **her akşam** (zarf tümleci). "Ne anlatırdı?" → **eski masallar** (belirtisiz nesne). Yüklemle birlikte beş öge vardır. "Yaşlı adam", "her akşam" ve "eski masallar" sıfat tamlamaları olduğu için bölünmez; bölünseydi A, D ya da E gibi yanlış sayılara ulaşılırdı. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Öge sayısı sorularında sıfat-fiil, isim-fiil ve tamlama öbeklerini tek öge olarak sayın; öbeğin içindeki sözcüklerin kendi görevleri öge sayısını değiştirmez.
 
 ## 8. Ara Söz ve Cümle Dışı Unsurlar
 
@@ -261,6 +287,8 @@ Aşağıdakiler cümlede bulunur ama **hiçbir ögeye dâhil edilmez**:
 
 Bağlaç **sözcükleri** bağladığında (*Ali ile Ayşe geldi*) bağladığı ögenin içinde kalır; **cümleleri** bağladığında cümle dışı unsurdur.
 
+**Sınav ipucu:** Ara söz, açıkladığı ögenin görevini alır; cümle dışı unsurlar (ünlem, hitap, bağlaç) ise öge sayısına katılmaz.
+
 ## 9. Vurgu ve Ortak Öge
 
 ### Vurgu
@@ -280,7 +308,7 @@ Birden çok yüklemin aynı ögeyi paylaşması **ortak öge**dir. Ortak ögenin
 - *Sabah erkenden kalktı, kahvaltısını yaptı, işe gitti.* → ortak öge: özne (o)
 - ***Eski fotoğrafları** özenle temizledi ve albüme yerleştirdi.* → ortak öge: belirtili nesne
 
-:::ornek Örnek 4 — Ara söz
+:::ornek Örnek 5 — Ara söz
 "En yakın dostumu, Ayşe'yi, yıllardır görmüyorum." cümlesindeki ara söz hangi ögeyi açıklamaktadır?
 
 A) Özneyi
@@ -291,6 +319,20 @@ E) Yüklemi
 ---
 "Ayşe'yi" ara sözü, hemen önündeki "en yakın dostumu" sözünü açıklar. Bu söz, "kimi görmüyorum?" sorusunun cevabıdır ve belirtme hâl ekini taşır; yani **belirtili nesne**dir. Ara sözün de aynı eki ("-yi") alması bu sonucu doğrular. Cümlenin öznesi gizli "ben"dir; "yıllardır" zarf tümlecidir ve açıklanmamıştır. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 6 — Vurgu
+Aşağıdaki cümlelerin hangisinde vurgu **özne** üzerindedir?
+
+A) Ben bu kitabı dün akşam okudum.
+B) Dün akşam ben bu kitabı okudum.
+C) Bu kitabı ben dün akşam kütüphaneye götürdüm.
+D) Ben dün akşam bu kitabı arkadaşıma verdim.
+E) Dün akşam bu kitabı kütüphaneye ben götürdüm.
+---
+Kurallı cümlede vurgu, **yüklemden hemen önceki ögededir.** E seçeneğinde yüklemden önce "ben" (özne) yer aldığı için vurgu öznededir. A'da yüklemden önce "dün akşam" (zarf tümleci), B'de "bu kitabı" (belirtili nesne), C'de "kütüphaneye" (dolaylı tümleç), D'de "arkadaşıma" (dolaylı tümleç) bulunur. Bu tür sorularda cümlenin tamamını çözümlemeye gerek yoktur; yalnızca yüklemden bir önceki ögenin türünü belirlemek yeterlidir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Vurgu sorularında yalnız yüklemden hemen önceki ögenin türünü belirleyin; devrik cümlelerde bu kural aynı biçimde uygulanmaz.
 
 ## 10. Cümle Türleri
 
@@ -330,7 +372,7 @@ E) Yüklemi
 
 Hangi zarf-fiillerle kurulan cümlenin şartlı birleşik cümle sayılacağı kaynaklara göre farklılık gösterir. "-sa" ekiyle kurulanlar her kaynakta şartlı birleşik cümledir; "-ınca, -dıkça" gibi koşul anlamı taşıyan zarf-fiillerle kurulanları bazı kaynaklar şartlı, bazıları girişik birleşik cümle sayar.
 
-:::ornek Örnek 5 — Cümle türü
+:::ornek Örnek 7 — Cümle türü
 Aşağıdaki cümlelerden hangisi **biçimce olumlu, anlamca olumsuz**dur?
 
 A) Bu güzel haberi duyup da sevinmemek elde değil.
@@ -342,9 +384,11 @@ E) Kardeşim bu akşam bize gelmeyecek.
 C seçeneğinde yüklemler ("yaptı, topladı") olumsuzluk eki almamıştır; ancak "ne ... ne" bağlacı iki işin de yapılmadığını anlatır. Cümle biçimce olumlu, anlamca olumsuzdur. A ve B ise tersine biçimce olumsuz, anlamca olumludur (herkes sevinir; elbette gelirim). D ve E hem biçimce hem anlamca olumsuzdur. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Cümle türü sorularında "biçimce olumlu, anlamca olumsuz" kalıbında "ne ... ne" bağlacını ve soru biçimindeki olumlu anlamları (gelmez olur muyum?) arayın.
+
 ## 11. Karma Çözümlü Örnekler
 
-:::ornek Örnek 6 — Öge dizilişi
+:::ornek Örnek 8 — Öge dizilişi
 "Geçen hafta komşumuz bize köyünden taze peynir getirdi." cümlesinin öge dizilişi aşağıdakilerden hangisidir?
 
 A) Zarf tümleci – Özne – Dolaylı tümleç – Dolaylı tümleç – Belirtisiz nesne – Yüklem
@@ -356,7 +400,7 @@ E) Zarf tümleci – Özne – Dolaylı tümleç – Özne – Yüklem
 Yüklem "getirdi"dir. "Ne zaman?" → **geçen hafta** (zarf tümleci). "Kim getirdi?" → **komşumuz** (özne). "Kime?" → **bize** (dolaylı tümleç). "Nereden?" → **köyünden** (dolaylı tümleç). "Ne getirdi?" → **taze peynir** (belirtme eki almadığı için belirtisiz nesne). B seçeneği iki dolaylı tümleci tek sayar ve nesneyi belirtili gösterir; C dizilişi yanlış başlatır; D "bize" sözünü zarf tümleci sayar; E nesneyi özne olarak verir. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 7 — Olmayan öge
+:::ornek Örnek 9 — Olmayan öge
 "Uzun yıllar yurt dışında yaşayan dayım, geçen ay memleketine geri döndü." cümlesinde aşağıdaki ögelerden hangisi **yoktur**?
 
 A) Özne
@@ -367,6 +411,8 @@ E) Yüklem
 ---
 Yüklem "döndü"dür. "Kim döndü?" → **uzun yıllar yurt dışında yaşayan dayım** (özne; sıfat-fiil öbeği bölünmez, içindeki "yurt dışında" ayrı bir öge değildir). "Ne zaman?" → **geçen ay**; "nasıl/nereye (eksiz yön)?" → **geri** (zarf tümleçleri). "Nereye?" → **memleketine** (dolaylı tümleç). "Dönmek" geçişsiz bir fiil olduğu için "neyi?" sorusunun cevabı yoktur. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Karma sorularda her ögeyi sırayla yükleme sorulan soruyla bulup kâğıda kısaltmayla (Ö, N, DT, ZT, Y) yazmak dikkatsizlik hatalarını önler.
 
 ## 12. Özet Tablo
 
@@ -386,6 +432,8 @@ Yüklem "döndü"dür. "Kim döndü?" → **uzun yıllar yurt dışında yaşaya
 :::akilda Akılda kalsın
 **Yüklem → Özne → Nesne → Tümleçler.** Soruyu daima yükleme sor, cevabı **öbek** hâlinde al. **Ek varsa (-a, -da, -dan) dolaylı tümleç; zaman ya da durum bildiriyorsa zarf tümleci.** **Edilgen yüklem + "ne?" = sözde özne; geçişsiz fiil + edilgen = öznesiz cümle.** Ara söz kendi başına öge değildir; açıkladığı ögenin bir parçasıdır.
 :::
+
+**Sınav ipucu:** Özet tablodaki soru – öge eşleşmeleri doğrudan bilgi sorularının temelidir; özellikle "neyi/kimi?" (belirtili nesne) ile "ne?" (belirtisiz nesne ya da özne) ayrımını tekrar edin.
 
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
@@ -410,6 +458,8 @@ Yüklem "döndü"dür. "Kim döndü?" → **uzun yıllar yurt dışında yaşaya
 - Her gün okuduğunuz bir metinden beş cümle seçip ögelerine ayırın; özellikle uzun, fiilimsi içeren cümleleri tercih edin.
 - Yanlış yaptığınız soruların öge dizilişini yeniden yazın ve hatanın "öbek bölme", "hâl eki–zaman karışıklığı" ya da "edilgen yüklem" kaynaklı olup olmadığını not edin.
 - Bu konu, **anlatım bozuklukları** konusunun temelidir: Özne, nesne ve tümleç eksikliklerini anlamak için ortak öge mantığını burada iyice oturtun.
+
+**Sınav ipucu:** "Hangi öge yoktur?" köklü sorularda cümledeki ögeleri tek tek işaretledikten sonra seçeneklere bakın; seçenekten cümleye gitmek zaman kaybettirir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Türkçe ve Türk Dili ve Edebiyatı dersi öğretim programlarının cümle bilgisi kazanımları, ÖSYM YKS-TYT ve KPSS Türkçe sınavlarının kapsamı ve Türk Dil Kurumunun dil bilgisi yayınları esas alınarak özgün olarak hazırlanmıştır. "Edat tümleci", "gizli/örtülü özne" ve birleşik cümle türlerinin sınıflandırılması gibi konularda dil bilgisi kaynakları arasında terim ve sınıflandırma farklılıkları bulunmaktadır; anlatımda güncel sınav uygulamasında genel kabul gören yaklaşım esas alınmıştır.

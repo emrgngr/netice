@@ -18,6 +18,8 @@ Fiilin sözlükteki biçimine **mastar** denir ve "-mak, -mek" ekiyle gösterili
 
 Sözcük türleri konusunda fiil genel çizgileriyle tanıtılmıştı. Bu anlatımda fiilin çekim sistemi, ek fiil, çatı ve fiilimsiler ayrıntılı biçimde ve sınav sorularının dayandığı ince noktalarla birlikte ele alınacaktır.
 
+**Sınav ipucu:** Fiil sorularında bir sözcüğün fiil olup olmadığını anlamak için mastar ekini (-mak, -mek) getirip anlamlı bir eylem oluşup oluşmadığını deneyin.
+
 ## 2. Anlamlarına Göre Fiiller
 
 Fiiller bildirdikleri eylemin niteliğine göre üç gruba ayrılır. Bu ayrım, özellikle çatı konusunda (geçişli-geçişsiz) ve paragraf sorularında anlam yorumlamada işe yarar.
@@ -45,6 +47,20 @@ Sınama yolu: Fiilin önüne "onu" sözcüğünü getirin. *Onu kırdı, onu boy
 :::dikkat Sık yapılan hata
 Oluş fiili ile durum fiili, ikisi de nesne almadığı için karıştırılır. Ayırt etmek için "Bu değişim bir anda mı oldu, zamanla kendiliğinden mi gerçekleşti?" diye sorun. *Çocuk ağladı* cümlesinde ağlamanın başladığı an bellidir (durum). *Çocuk büyüdü* cümlesinde ise büyümenin başladığı ve bittiği an söylenemez (oluş). Ayrıca oluş fiilleri genellikle bir **renk, boyut ya da nitelik değişimi** anlatır ve çoğu addan türemiştir: *sarar-, kızar-, yaşlan-, büyü-.*
 :::
+
+:::ornek Örnek 1 — Anlamına göre fiil türü
+Aşağıdaki cümlelerin hangisinde yüklem **oluş fiilidir**?
+
+A) Babam bahçe kapısını yeşile boyadı.
+B) Yorgun yolcular sabaha kadar uyudu.
+C) Kardeşim filmin sonunda hüngür hüngür ağladı.
+D) Annem akşam için hamur yoğurdu.
+E) Uzun yaz boyunca bahçedeki üzümler olgunlaştı.
+---
+E seçeneğindeki "olgunlaşmak" eylemi, öznenin **kendiliğinden ve zaman içinde** geçirdiği bir değişimi bildirir; başlangıç ve bitiş anı kesin olarak belirlenemez. Bu nedenle **oluş fiilidir**. A ve D'deki "boyamak" ve "yoğurmak" nesne alabilen (onu boyadı, onu yoğurdu) **iş fiilleridir**. B ve C'deki "uyumak" ve "ağlamak" nesne almaz; ancak başladıkları an bellidir ve öznenin içinde bulunduğu hâli anlatırlar; bu nedenle **durum fiilleridir**. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** İş, durum ve oluş ayrımında önce "onu" sınamasını yapın; nesne alabiliyorsa iş fiilidir. Nesne almıyorsa değişimin zamanla ve kendiliğinden olup olmadığına bakarak durum ile oluşu ayırın.
 
 ## 3. Kip ve Kişi
 
@@ -76,6 +92,8 @@ Soru eki "mi" ayrı yazılır, ancak kişi ekinin önünde mi arkasında mı yer
 - **2. tip (iyelik kökenli) kişi ekleriyle**, soru eki **kişi ekinden sonra** gelir: *Geldin mi? Gelseniz mi?*
 
 Bu kural, "soru ekinin yazımı" ve "kişi eki" sorularının temel dayanağıdır.
+
+**Sınav ipucu:** Kişi eki sorularında istek kipine özgü birinci çoğul kişi ekini (-lım, -lim) ve emir kipinin kendine özgü ek dizisini ayrı tutun.
 
 ## 4. Haber Kipleri
 
@@ -110,6 +128,8 @@ Geniş zamanın olumsuz çekimi düzensizdir: **1. kişilerde** "-ma" eki kişi 
 
 Bu nedenle *gelmem* sözcüğündeki "-ma"yı isim-fiil eki sanmamak gerekir: *Yarın gelmem* (geniş zamanın olumsuzu, yüklem) ile *Gelmem gerekiyordu* (isim-fiil + iyelik, özne) farklıdır.
 
+**Sınav ipucu:** Haber kiplerinde öğrenilen geçmiş (-miş) ile görülen geçmiş (-dı) farkı ve geniş zamanın olumsuz biçimleri (-maz, -mez) en sık sorulan ayrıntılardır.
+
 ## 5. Dilek Kipleri
 
 | Kip | Ek | Anlam | Örnek |
@@ -134,6 +154,8 @@ Emir kipinin 1. kişisi yoktur; 1. kişilerde bu boşluğu **istek kipi** doldur
 
 Gereklilik kipi, özellikle "olmak" fiiliyle birlikte, bir zorunluluktan çok **tahmin** bildirebilir: *Şimdiye kadar eve varmış olmalı.* Bu, kipin anlamca kaymasıdır.
 
+**Sınav ipucu:** Dilek kipi sorularında şart (-sa), istek (-a), gereklilik (-malı) ve emir kiplerini tanıyın; gereklilik kipinin tahmin anlamı ("şimdi evde olmalı") sık kullanılan bir tuzaktır.
+
 ## 6. Zaman ve Kip Kayması
 
 Bir kip ekinin **kendi zamanı ya da anlamı dışında** kullanılmasına zaman (kip) kayması denir. Kaymayı yakalamak için cümledeki **zaman bildiren sözcükle** (*yarın, dün, her gün, birazdan*) kip ekini karşılaştırın.
@@ -150,7 +172,7 @@ Bir kip ekinin **kendi zamanı ya da anlamı dışında** kullanılmasına zaman
 | Şimdiki zaman | Emir | *Hemen odanı topluyorsun!* |
 | Geniş zaman (soru) | Rica | *Pencereyi kapatır mısın?* |
 
-:::ornek Örnek 1 — Zaman kayması
+:::ornek Örnek 2 — Zaman kayması
 Aşağıdaki cümlelerin hangisinde **zaman kayması yoktur**?
 
 A) Haftaya bu saatlerde tatildeyiz, denize giriyoruz.
@@ -161,6 +183,8 @@ E) Bu raporu akşama kadar teslim ediyorsun.
 ---
 D seçeneğinde "şu an" zaman sözü ile şimdiki zaman eki "-yor" uyumludur; eylem gerçekten konuşma anında sürmektedir. A ve B'de şimdiki zaman gelecek anlamında, C'de görülen geçmiş zaman gelecek anlamında (bitireceksin), E'de şimdiki zaman emir anlamında kullanılmıştır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Zaman kayması sorularında cümledeki zaman sözcüğü (yarın, dün, haftaya, şu an) ile fiilin aldığı zaman ekini karşılaştırın; uyuşmazlık varsa kayma vardır.
 
 ## 7. Ek Fiil (Ek Eylem)
 
@@ -212,7 +236,7 @@ Birleşik zamanın adı, **ilk kipin adı + ek fiilin biçimi** ile söylenir: *
 "-dır" eki fiil cümlelerinde de kullanılabilir: *Toplantı başlamıştır.* Bu ek, yüklemi ad cümlesi yapmaz; çekimli fiile **kesinlik ya da tahmin** anlamı katar (*Şimdiye kadar varmışlardır.*). Cümle yine **fiil cümlesidir**. Öte yandan *Amacım kazanmaktır* cümlesinde yüklem bir isim-fiil + ek fiil yapısıdır ve cümle **ad cümlesidir**. Ek fiilin hangi sözcük türüne geldiğine bakarak karar verin.
 :::
 
-:::ornek Örnek 2 — Ek fiilin görevi
+:::ornek Örnek 3 — Ek fiilin görevi
 Aşağıdaki cümlelerin hangisinde ek fiil, **basit zamanlı bir fiili birleşik zamanlı** yapmıştır?
 
 A) Çocukken en mutlu günlerimi bu sokakta yaşadım.
@@ -223,6 +247,8 @@ E) Hava bugün de soğuksa dışarı çıkmayalım.
 ---
 C seçeneğindeki "bitmişse" sözcüğünde öğrenilen geçmiş zaman eki "-miş"ten sonra ek fiilin şart biçimi "-se" gelmiştir; basit zamanlı fiil **birleşik zamanlı** olmuştur (öğrenilen geçmiş zamanın şartı). A seçeneğinde "çocukken" sözcüğünde ek fiil "-ken" biçimiyle bir ada gelmiş ve zarf-fiil oluşturmuştur; yüklem "yaşadım" ise basit zamanlıdır. B, D ve E'de ek fiil yalnızca ad soylu sözcükleri ("yorgun", "öğrencisi", "soğuk") yüklem yapmıştır; bu, ek fiilin **birinci görevidir**. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Ek fiil sorularında görevi ayırın: ad soylu sözcüğe geliyorsa yüklem yapar; çekimli fiile geliyorsa basit zamanı birleşik zamana dönüştürür.
 
 ## 8. Yapılarına Göre Fiiller
 
@@ -241,6 +267,34 @@ C seçeneğindeki "bitmişse" sözcüğünde öğrenilen geçmiş zaman eki "-mi
 | Yaklaşma | -a/-e + yaz- | Az kalsın olma | *Merdivenden düşeyazdı.* |
 
 Yeterlik fiilinin olumsuzunda "bil-" yardımcı fiili düşer ve "-ama, -eme" kalıbı kullanılır: *gel-eme-di, oku-ya-ma-yacak.* "Gelemedi" sözcüğünü "gel- + -me (olumsuzluk)" biçiminde çözümlemek yanlıştır; sözcükteki "-e" yeterlik bildirir.
+
+:::ornek Örnek 4 — Kurallı birleşik fiil eşleştirme
+Aşağıdaki cümlelerde geçen kurallı birleşik fiiller ile bildirdikleri anlamlar eşleştirilmek isteniyor.
+
+I. Kapıyı kapatırken parmağını sıkıştırayazdı.
+
+II. Mektubu okuyunca olduğu yerde donakaldı.
+
+III. Komşumuz bize bir tabak kurabiye getiriverdi.
+
+a. Tezlik
+
+b. Yaklaşma
+
+c. Sürerlik
+
+Doğru eşleştirme aşağıdakilerden hangisidir?
+
+A) I-b, II-c, III-a
+B) I-a, II-b, III-c
+C) I-c, II-a, III-b
+D) I-b, II-a, III-c
+E) I-a, II-c, III-b
+---
+"Sıkıştırayazdı" sözcüğünde **-a + yaz-** yapısı vardır ve işin az kalsın gerçekleştiğini bildirir: **yaklaşma** (I-b). "Donakaldı" sözcüğünde **-a + kal-** yapısı, şaşkınlıkla bir hâlde kalakalmayı anlatır: **sürerlik** (II-c). "Getiriverdi" sözcüğünde **-ı + ver-** yapısı, işin çabukluk ve kolaylıkla yapıldığını gösterir: **tezlik** (III-a). D, "donakaldı"yı tezlik sayarak kal- ile ver- yardımcı fiillerini karıştırır; B, C ve E ise yaz- yardımcı fiilinin yaklaşma anlamını göz ardı eder. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kurallı birleşik fiil sorularında yardımcı fiile bakın: bil- yeterlik, ver- tezlik, dur-/gel-/kal- sürerlik, yaz- yaklaşma bildirir; "-ama, -eme" yeterliğin olumsuzudur.
 
 ## 9. Fiillerde Çatı
 
@@ -294,7 +348,7 @@ Pratik sınama: Cümleye "kendini" sözcüğünü ekleyin. *Çocuk kendini yıka
 
 İşteş fiil iki anlam taşır: **karşılıklılık** (*Kardeşler barıştı, eski dostlar mektuplaştı*) ve **birliktelik** (*Çocuklar gülüştü, kuşlar uçuştu*). Ancak "-ış" eki taşıyan her fiil işteş değildir: *çalışmak, yetişmek, ulaşmak, alışmak* gibi fiiller ekin işlevini yitirdiği kalıplaşmış sözcüklerdir ve tek bir özneyle kullanılır: *Ali çok çalıştı.* Bu fiiller **işteş sayılmaz**.
 
-:::ornek Örnek 3 — Çatı
+:::ornek Örnek 5 — Çatı
 "Eski evin bahçesindeki duvar, geçen hafta belediye görevlilerince yıktırıldı." cümlesindeki yüklemin çatısıyla ilgili aşağıdakilerden hangisi **doğrudur**?
 
 A) Etken ve geçişli
@@ -305,6 +359,8 @@ E) İşteş ve geçişsiz
 ---
 Yüklem "yıktırıldı" sözcüğüdür: yık- (geçişli) + -tır (ettirgen) + -ıl (edilgen). Son gelen "-ıl" eki fiili edilgen yapmıştır; "duvar" sözde öznedir ve "belediye görevlilerince" sözü, işi yaptıranı "tarafından" anlamında belirtmektedir. Edilgen ekini almış bir fiil artık nesne alamaz; bu yüzden fiil **geçişsizdir**. Çatı ekleri sırayla değerlendirildiğinde son ekin belirleyici olduğu unutulmamalıdır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Çatı sorularında son çatı ekine bakın: en sondaki ek (-ıl, -ın, -ış, -dır) özne-yüklem çatısını belirler; geçişlilik ise fiilin nesne alıp alamamasına göre değerlendirilir.
 
 ## 10. Fiilimsiler (Eylemsiler)
 
@@ -377,7 +433,7 @@ Zarf-fiiller cümlede **zarf** görevi üstlenir; eylemin nasıl, ne zaman, niç
 Sıfat-fiil ile kip eki karıştırılır. *Yorulmuş bir hâli vardı* cümlesinde "yorulmuş" sözcüğü "hâl" adını nitelediği için sıfat-fiildir. *Çok yorulmuş* cümlesinde ise yüklemdir ve "-muş" öğrenilen geçmiş zaman kip ekidir. Benzer biçimde *Bu iş olmaz* (kip, yüklem) ile *olmaz işler* (sıfat-fiil) farklıdır. Karar vermeden önce sözcüğün **yüklem mi**, yoksa bir **adı niteleyen** sözcük mü olduğuna bakın.
 :::
 
-:::ornek Örnek 4 — Fiilimsi türü
+:::ornek Örnek 6 — Fiilimsi türü
 "Yıllardır görmediği köyüne dönünce çocukluğunun geçtiği evi aramaya koyuldu." cümlesinde aşağıdaki fiilimsi türlerinden hangileri vardır?
 
 A) Yalnızca sıfat-fiil
@@ -389,7 +445,7 @@ E) Yalnızca zarf-fiil
 Cümledeki eylem soylu sözcükleri inceleyelim: "görmediği" (-dik + iyelik; "köyüne" sözcüğünü niteler) **sıfat-fiil**; "dönünce" (-ünce; ne zaman?) **zarf-fiil**; "geçtiği" (-tiği; "evi" sözcüğünü niteler) **sıfat-fiil**; "aramaya" (-ma + yönelme hâl eki) **isim-fiil**; "koyuldu" ise kip ve kişi eki almış çekimli fiildir. Cümlede üç fiilimsi türü de bulunmaktadır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 5 — Kip ve kişi
+:::ornek Örnek 7 — Kip ve kişi
 Aşağıdaki cümlelerin hangisinde yüklem **dilek kiplerinden biriyle** çekimlenmiştir?
 
 A) Bu kitabı mutlaka okursun.
@@ -401,7 +457,7 @@ E) Kardeşim de bizimle geliyor.
 B seçeneğindeki "kalalım" sözcüğünde istek kipi eki "-a" ve 3. tip (istek kipine özgü) birinci çoğul kişi eki bulunmaktadır; istek bir **dilek kipidir**. A'daki "okursun" geniş zaman, C'deki "ertelenmiş" öğrenilen geçmiş zaman, D'deki "çıkacağız" gelecek zaman, E'deki "geliyor" şimdiki zamandır; bunların hepsi **haber kipidir**. A'daki cümlede tavsiye anlamı sezilse de biçim olarak geniş zaman ekidir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Birleşik zaman
+:::ornek Örnek 8 — Birleşik zaman
 "Annem, ben küçükken her akşam bana masal okurdu; bazen de ben uyuyana kadar şarkı söylerdi." cümlesindeki çekimli fiillerle ilgili aşağıdakilerden hangisi **doğrudur**?
 
 A) İkisi de öğrenilen geçmiş zamanla çekimlenmiştir.
@@ -413,7 +469,7 @@ E) Biri şart kipinin hikâyesidir.
 "Okurdu" ve "söylerdi" sözcüklerinde geniş zaman eki "-r, -er" ile ek fiilin hikâye biçimi "-du, -di" birleşmiştir; ikisi de **geniş zamanın hikâyesi**dir ve geçmişteki alışkanlığı anlatır. "Küçükken" ve "uyuyana kadar" çekimli fiil değildir: Birincisi ek fiille kurulmuş zarf-fiil, ikincisi sıfat-fiil + edat öbeğidir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Ek fiil ve isim cümlesi
+:::ornek Örnek 9 — Ek fiil ve isim cümlesi
 Aşağıdaki cümlelerin hangisinin yüklemi **fiilimsiye ek fiil getirilerek** oluşturulmuştur?
 
 A) En büyük hayalim dünyayı gezmekti.
@@ -424,6 +480,8 @@ E) Kapıyı açınca içeri soğuk hava doldu.
 ---
 A seçeneğinde yüklem "gezmekti" sözcüğüdür: "gez-" fiiline isim-fiil eki "-mek" gelmiş, ardından ek fiilin hikâye biçimi "-ti" eklenmiştir. Fiilimsi, ek fiil alarak yüklem olmuştur; cümle bir **ad cümlesidir**. B'de "gitmeyi" isim-fiil nesne, D'de "konuşmak" isim-fiil nesnedir; yüklemler çekimli fiildir. C'de "yürüyüş" kalıplaşmış bir ad olarak belirtisiz nesnedir; yüklem "yapardı" çekimli fiildir. E'de "açınca" zarf-fiildir. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Fiilimsi sorularında sıfat-fiilin bir adı nitelediğini ya da adlaştığını, isim-fiilin ad gibi çekimlendiğini, zarf-fiilin ise yüklemi zaman, durum ya da neden yönünden belirttiğini sınayın.
 
 ## 11. Özet Tablo
 
@@ -449,6 +507,8 @@ A seçeneğinde yüklem "gezmekti" sözcüğüdür: "gez-" fiiline isim-fiil eki
 **Kip önce, kişi sonra.** **-dı ve -sa'da soru eki kişiden sonra gelir** (*geldin mi*), diğerlerinde önce (*geliyor musun*). **Ek fiil fiil köküne gelmez**; ad soyluya ya da çekimli fiile gelir. **Emrin 1. kişisi ve birleşik zamanı yoktur.** **Çatıda son ek belirleyicidir**: *yıktırıldı* edilgendir. **"Kendini" ekle**: anlamlıysa dönüşlü. **Fiilimsi yüklem olamaz**, ancak ek fiil alırsa yüklem olur ve cümle ad cümlesi olur.
 :::
 
+**Sınav ipucu:** Özet tablodaki ek – kip – anlam eşleşmeleri, "hangi kip/zaman" sorularında seçenekleri hızla elemenizi sağlar.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -473,6 +533,8 @@ A seçeneğinde yüklem "gezmekti" sözcüğüdür: "gez-" fiiline isim-fiil eki
 - Bir fiil seçin ve onu bütün kiplerde, olumlu-olumsuz-soru biçimleriyle çekimleyin. Bu alıştırma kişi eki tiplerini ve soru ekinin yerini kalıcı olarak öğretir.
 - Okuduğunuz bir metindeki yüklemlerin çatısını iki ölçüte göre ayrı ayrı yazın.
 - Bu konu **cümle ögeleri** (sözde özne, öznesiz cümle, fiilimsi öbekleri), **cümle türleri** (ad-fiil cümlesi, girişik birleşik cümle) ve **anlatım bozuklukları** (çatı ve kip uyumsuzluğu) konularının temelidir; bu konularla birlikte tekrar edin.
+
+**Sınav ipucu:** Çekimli fiil ile fiilimsiyi karıştırmamak için sözcüğün kişi eki alıp almadığına ve cümlede yüklem olup olmadığına bakın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Türkçe ve Türk Dili ve Edebiyatı dersi öğretim programlarının fiil, ek fiil ve fiilimsi kazanımları, ÖSYM YKS-TYT ve KPSS Genel Yetenek Türkçe sınavlarının kapsamı ile Türk Dil Kurumunun dil bilgisi yayınları ve Yazım Kılavuzu esas alınarak özgün olarak hazırlanmıştır. Kişi eklerinin tiplere ayrılması, "-dıktan sonra" gibi kalıpların zarf-fiil sayılması, ek fiilin "-dır" biçiminin tahmin anlamı ve kurallı birleşik fiillerin sınıflandırılması gibi konularda dil bilgisi kaynakları arasında terim ve sınıflandırma farklılıkları bulunmaktadır; anlatımda sınav uygulamasında genel kabul gören yaklaşım esas alınmıştır.

@@ -16,6 +16,8 @@ Bu konuyu öğrenirken şu soruların cevabını aramalısınız:
 2. Her padişah döneminde hangi yönde genişlendi ve hangi kurumlar ortaya çıktı?
 3. Ankara yenilgisi devleti neden yıkmadı ve devlet nasıl yeniden toparlandı?
 
+**Sınav ipucu:** "Kuruluş tarihi" sorulduğunda geleneksel kabul olan 1299, "ilk büyük zafer" ya da "Bizans ile ilk savaş" sorulduğunda 1302 (Koyunhisar) beklenir; soru kökündeki ifadeye dikkat edin.
+
 ## 2. Kuruluş Ortamı: XIII. Yüzyılın Sonunda Bölgenin Durumu
 
 Osmanlı Beyliği'nin hızla büyümesi, çevresindeki siyasi boşlukla doğrudan ilgilidir:
@@ -28,6 +30,8 @@ Osmanlı Beyliği'nin hızla büyümesi, çevresindeki siyasi boşlukla doğruda
 | Balkanlar | Sırp, Bulgar ve diğer krallıklar birbiriyle mücadele ediyordu; bölgede feodal düzen nedeniyle köylü halk ağır yükler altındaydı; Katolik-Ortodoks ayrılığı birlik kurulmasını engelliyordu |
 
 Bu tablo, Osmanlıların hem Anadolu'da hem Balkanlarda **güçlü bir rakiple karşılaşmadan** büyüyebilmesinin zeminini oluşturur.
+
+**Sınav ipucu:** "Osmanlı'nın büyümesini kolaylaştıran dış etkenler" sorularında doğru seçenek genellikle komşu güçlerin zayıflığını (Bizans'ın iç karışıklığı, İlhanlıların çözülmesi, Balkanlardaki dağınıklık) anlatır.
 
 ## 3. Kuruluşla İlgili Görüşler
 
@@ -52,6 +56,34 @@ Osmanlı tarihçisi **Âşıkpaşazade**, Anadolu'da kuruluş dönemine katkı s
 - **Abdalan-ı Rum:** Halkı manevi yönden yönlendiren dervişler,
 - **Bacıyan-ı Rum:** Kadınların teşkilatı.
 
+:::ornek Örnek 1 — Kavram eşleştirme
+Âşıkpaşazade'nin saydığı dört zümreden üçü ile bunların toplumdaki işlevleri eşleştirilmek isteniyor.
+
+I. Gaziyan-ı Rum
+
+II. Ahiyan-ı Rum
+
+III. Abdalan-ı Rum
+
+a. Esnaf ve sanatkârları örgütleme
+
+b. Halkı manevi yönden yönlendirme
+
+c. Bizans'a karşı sınırda savaşma
+
+Buna göre doğru eşleştirme aşağıdakilerden hangisidir?
+
+A) I-a, II-b, III-c
+B) I-b, II-c, III-a
+C) I-c, II-a, III-b
+D) I-c, II-b, III-a
+E) I-a, II-c, III-b
+---
+Gaziyan-ı Rum, uç bölgesinde Bizans'a karşı gaza yapan savaşçılardır (I-c). Ahiyan-ı Rum, şehirlerde esnaf ve sanatkârı örgütleyen Ahilerdir (II-a). Abdalan-ı Rum ise halkı manevi yönden yönlendiren dervişlerdir (III-b). D seçeneği Ahileri dervişlerle karıştırır; A, B ve E ise gazileri esnafla ya da dervişlerle eşleştirerek uç toplumunun savaşçı yapısını göz ardı eder. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Görüş-tarihçi eşleştirmesinde anahtar kelimeleri kullanın: Wittek = gaza, Köprülü = Türk-Anadolu birikimi, İnalcık = istimalet ve uç toplumu, Barkan = kolonizatör dervişler.
+
 ## 4. Osmanlı Beyliği'nin Hızla Büyümesinin Nedenleri
 
 Bu başlık, kuruluş döneminin en çok sorulan yorum konusudur. Nedenleri iç ve dış etkenler olarak ayırmak akılda tutmayı kolaylaştırır:
@@ -74,6 +106,8 @@ Bu başlık, kuruluş döneminin en çok sorulan yorum konusudur. Nedenleri iç 
 Kuruluş döneminde Osmanlı'nın büyümesinin nedenleri arasında **"denizlerde Venedik'ten üstün olması"** ya da **"güçlü bir donanmaya sahip olması"** yer almaz. Osmanlılar ilk kez Karesioğullarının katılmasıyla deniz gücü edinmiş, Venedik ile yapılan ilk deniz savaşını da (1416) kaybetmiştir. Denizlerde üstünlük çok daha sonra, XVI. yüzyılda sağlanmıştır.
 :::
 
+**Sınav ipucu:** Büyüme nedenleri sorularında "donanma üstünlüğü" ve "merkeziyetçi mutlak monarşinin tamamlanması" gibi sonraki dönemlere ait ifadeler çeldiricidir.
+
 ## 5. Osman Bey Dönemi
 
 **Osman Bey**, babası Ertuğrul Gazi'nin ölümünden sonra Kayı boyunun başına geçti. Söğüt'ten başlayarak Bizans'ın tekfurlarına (yerel yöneticilerine) ait kaleleri ele geçirdi. **Bilecik, Yarhisar, İnegöl** ve **Yenişehir** bu dönemde alındı; Yenişehir bir süre beyliğin merkezi oldu.
@@ -82,6 +116,8 @@ Kuruluş döneminde Osmanlı'nın büyümesinin nedenleri arasında **"denizlerd
 - Bursa kuşatma altına alındı; ancak şehir Osman Bey'in sağlığında alınamadı.
 - Osman Bey'in kayınpederi olan **Şeyh Edebali**, beyliğin kuruluşunda **manevi önder** olarak kabul edilir. Osman Bey'e yönetim, adalet ve hoşgörü üzerine verdiği öğütler, Osmanlı devlet anlayışının ahlaki temellerini yansıtır.
 - Geleneksel anlatıya göre bu dönemde ilk kadılık görevi verilmiş, hutbe okutulmuştur.
+
+**Sınav ipucu:** Osman Bey dönemi sorularında Bursa'nın kuşatıldığını ancak Orhan Bey döneminde (1326) alındığını unutmayın; "Bursa'nın fethi" Osman Bey'e bağlanırsa seçenek yanlıştır.
 
 ## 6. Orhan Bey Dönemi: Beylikten Devlete
 
@@ -109,7 +145,7 @@ Rumeli'ye geçişten sonra Anadolu'dan getirilen Türkmen aileleri bu bölgelere
 - **İlk Osmanlı medresesi** 1331'de **İznik**'te açıldı; ilk müderrisi **Davud-ı Kayseri**'dir.
 - Fethedilen yerler sancaklara ayrılarak yönetilmeye başlandı.
 
-:::ornek Örnek 1 — "Değildir" sorusu
+:::ornek Örnek 2 — "Değildir" sorusu
 Aşağıdakilerden hangisi Orhan Bey döneminde gerçekleşen gelişmelerden biri **değildir?**
 
 A) Bursa'nın başkent yapılması
@@ -120,6 +156,8 @@ E) Karesioğulları Beyliği'nin topraklara katılması
 ---
 Devşirme sistemi ve buna bağlı olarak Kapıkulu ocaklarının kuruluşu **I. Murat** dönemine aittir. A, B, C ve E seçeneklerindeki gelişmelerin tamamı Orhan Bey dönemindedir. Bu tür sorularda Orhan Bey'i "ilk"lerle (ilk başkent Bursa, ilk para, ilk medrese, ilk düzenli ordu, ilk beylik, Rumeli'ye ilk geçiş), I. Murat'ı ise "kurumsallaşma" ile (Kapıkulu, beylerbeylik, kazasker) eşleştirin. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Orhan Bey sorularında "ilk" ifadesini arayın; para, medrese, düzenli ordu, katılan ilk beylik ve Rumeli'ye ilk geçiş bu döneme aittir.
 
 ## 7. I. Murat Dönemi (Hüdavendigâr)
 
@@ -161,6 +199,8 @@ Bu politika, Osmanlı'nın Müslüman Türk beyliklerine karşı savaşmaktan ka
 :::dikkat Sık yapılan hata
 **Pençik** ile **devşirme** aynı şey değildir. Pençik, **savaş esirlerinden** beşte birinin devlete ayrılmasıdır. Devşirme ise **Osmanlı tebaası** olan Hristiyan ailelerden çocukların toplanmasıdır. Her ikisinin amacı da Kapıkulu askeri yetiştirmektir. Ayrıca **ilk düzenli ordu** (yaya-müsellem, Orhan Bey) ile **ilk sürekli/maaşlı ordu** (Kapıkulu, I. Murat) farklı kavramlardır.
 :::
+
+**Sınav ipucu:** I. Murat sorularında "sürekli/maaşlı ordu", "beylerbeylik", "kazasker" ve "Haçlılarla ilk savaş" ifadeleri belirleyicidir; Anadolu'da barışçı yöntemler de bu padişahla eşleşir.
 
 ## 8. Yıldırım Bayezid Dönemi
 
@@ -204,7 +244,7 @@ Ankara Savaşı'nın sonuçları:
 | Bizans | İstanbul'un fethi yaklaşık **yarım yüzyıl gecikti** |
 | Balkanlar | Osmanlı, Rumeli'deki topraklarının **büyük kısmını korudu**; bu durum devletin toparlanmasını kolaylaştırdı |
 
-:::ornek Örnek 2 — Neden-sonuç
+:::ornek Örnek 3 — Neden-sonuç
 Timur, Ankara Savaşı'ndan sonra Yıldırım Bayezid'in topraklarına kattığı Anadolu beyliklerini yeniden kurmuş ve beylerini eski topraklarının başına geçirmiştir.
 
 Timur'un bu uygulamasının temel amacı aşağıdakilerden hangisidir?
@@ -217,6 +257,8 @@ E) Haçlı Seferleri'ni yeniden başlatmak
 ---
 Timur, beylikleri yeniden kurarak Anadolu'daki siyasi birliği bilinçli olarak bozmuş; böylece Osmanlı'nın yeniden güçlenip kendisine rakip olmasını engellemek istemiştir. B ve C tam tersi sonuçlardır; Ankara yenilgisi Bizans'ın ömrünü uzatmıştır. D ve E'nin metinle ve tarihsel gerçeklikle ilgisi yoktur. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Ankara Savaşı sorularında nedenler (beylerin Timur'a sığınması, liderlik iddiası) ile sonuçlar (Anadolu birliğinin bozulması, Fetret, İstanbul'un fethinin gecikmesi) ayrı ayrı sorulur; seçenekleri bu iki gruba göre ayırın.
 
 ## 9. Fetret Devri (1402–1413)
 
@@ -241,6 +283,8 @@ Bu dönemde Bizans ve Balkan devletleri, şehzadeleri birbirine karşı destekle
 Fetret Devri'ni **Çelebi Mehmet** bitirmiştir; Fatih Sultan Mehmet ile ilgisi yoktur. Fetret'te taht mücadelesine katılan şehzadeler Yıldırım'ın oğullarıdır (Süleyman, İsa, Musa, Mehmet). **Cem Sultan**, Fatih'in oğludur ve II. Bayezid döneminin konusudur. Çeldirici olarak sıkça kullanılır.
 :::
 
+**Sınav ipucu:** Fetret Devri sorularında Bizans'ın şehzadeleri birbirine karşı kullanması ile kardeş katlinin meşrulaşması arasındaki neden-sonuç ilişkisi sıkça yorumlatılır.
+
 ## 10. Çelebi Mehmet Dönemi (1413–1421)
 
 Devletin birliğini yeniden sağladığı için **"Osmanlı Devleti'nin ikinci kurucusu"** olarak anılır. Dönemin özellikleri:
@@ -249,6 +293,8 @@ Devletin birliğini yeniden sağladığı için **"Osmanlı Devleti'nin ikinci k
 - **Şeyh Bedreddin İsyanı:** Dinî ve toplumsal nitelik taşıyan, mal ortaklığı gibi düşüncelerle geniş kitleleri etkileyen bu isyan bastırıldı. Fetret Devri'nin yarattığı toplumsal bunalımın bir sonucu olarak değerlendirilir.
 - **Venedik ile ilk deniz savaşı (1416):** Gelibolu açıklarında yapıldı ve kaybedildi. Bu, Osmanlı'nın denizlerde henüz yeterli güce sahip olmadığını gösterir.
 - **Düzmece Mustafa** olayı başladı: Yıldırım Bayezid'in oğlu olduğunu iddia eden Mustafa'yı Bizans koz olarak kullandı.
+
+**Sınav ipucu:** "İkinci kurucu" unvanı Çelebi Mehmet'e aittir; bu ifade Fatih ya da II. Murat ile eşleştirilmişse seçenek çeldiricidir.
 
 ## 11. II. Murat Dönemi (1421–1451)
 
@@ -275,7 +321,7 @@ Varna'dan sonra Edirne'de yaşanan karışıklıklar (Buçuktepe olayı) üzerin
 
 II. Murat döneminde Türk kökenine ve Oğuz geleneğine ilgi arttı: Kayı boyunun damgası bazı paralarda kullanıldı, Oğuz destanları ve Selçuklu tarihi derlendi. **Edirne Üç Şerefeli Camii** bu dönemin mimari eseridir ve Osmanlı cami mimarisinde merkezî kubbeye geçişin önemli aşamalarından biri sayılır.
 
-:::ornek Örnek 3 — Kronolojik eşleştirme
+:::ornek Örnek 4 — Kronolojik eşleştirme
 Aşağıdaki savaş – padişah eşleştirmelerinden hangisi **yanlıştır?**
 
 A) Koyunhisar — Osman Bey
@@ -286,6 +332,30 @@ E) II. Kosova — II. Murat
 ---
 Varna Savaşı (1444), II. Murat döneminde, Edirne-Segedin Antlaşması'nın Haçlılarca bozulması üzerine yapılmıştır. Çelebi Mehmet dönemi Fetret'in sona ermesi, Şeyh Bedreddin İsyanı ve Venedik ile ilk deniz savaşıyla bilinir. Diğer eşleştirmeler doğrudur. **Doğru cevap: D.**
 :::
+
+:::ornek Örnek 5 — Kronolojik sıralama
+Aşağıdaki olaylar gerçekleşme sırasına göre dizildiğinde **üçüncü sırada** hangisi yer alır?
+
+I. Niğbolu Savaşı
+
+II. Koyunhisar (Bafeus) Savaşı
+
+III. Varna Savaşı
+
+IV. Sırpsındığı Savaşı
+
+V. Ankara Savaşı
+
+A) Ankara Savaşı
+B) Varna Savaşı
+C) Niğbolu Savaşı
+D) Sırpsındığı Savaşı
+E) Koyunhisar (Bafeus) Savaşı
+---
+Doğru sıralama: Koyunhisar (1302, Osman Bey) → Sırpsındığı (1364, I. Murat) → Niğbolu (1396, Yıldırım Bayezid) → Ankara (1402, Yıldırım Bayezid) → Varna (1444, II. Murat). Üçüncü sırada **Niğbolu** vardır. Padişah sırasını bilmek bu tür soruları tarih ezberlemeden çözmeyi sağlar: Niğbolu ile Ankara aynı padişah dönemindedir, ancak Ankara yenilgisi saltanatın sonunda yaşandığı için Niğbolu ondan öncedir. A dördüncü, B beşinci, D ikinci, E birinci sıradaki olaydır. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** Edirne-Segedin → Varna → II. Kosova sırası tek bir neden-sonuç zinciri olarak öğrenilmelidir; "Balkanlarda Türk egemenliğinin kesinleşmesi" ifadesi II. Kosova'yı gösterir.
 
 ## 12. Kuruluş Döneminde Devlet ve Toplum
 
@@ -314,7 +384,7 @@ Kuruluş döneminin iki temel fetih politikası birbirini tamamlar:
 - **İskân politikası:** Fethedilen yerlere, özellikle Rumeli'ye, Anadolu'dan Türkmen ve Yörük aileleri yerleştirildi. Bu aileler bazen gönüllü olarak, bazen de devletin planlı "sürgün" uygulamasıyla göç ettirildi. Amaç, fethedilen yerleri **Türkleştirmek** ve fetihleri **kalıcı** hâle getirmekti. Dervişlerin kurduğu zaviyeler, bu yerleşimlerin çekirdeği oldu.
 - **İstimalet politikası:** Fethedilen yerlerdeki halkın **gönlünü kazanma** politikasıdır. Halkın dinine, diline ve geleneklerine karışılmadı; feodal yükler kaldırıldı, vergiler hafifletildi, bazı yerel yöneticiler görevlerinde bırakıldı. Bu politika, Balkan halkının Osmanlı yönetimini benimsemesini kolaylaştırdı.
 
-:::ornek Örnek 4 — Amaç sorusu
+:::ornek Örnek 6 — Amaç sorusu
 Osmanlı Devleti kuruluş döneminde Rumeli'de fethettiği yerlere Anadolu'dan Türkmen aileleri yerleştirmiştir.
 
 Bu uygulamanın temel amacı aşağıdakilerden hangisidir?
@@ -334,7 +404,7 @@ Bu uygulama **iskân politikasıdır**; amacı fethedilen yerlerde Türk nüfusu
 - **Edebiyat:** Süleyman Çelebi'nin yazdığı **Mevlid** (Vesiletü'n-Necat), Yıldırım Bayezid döneminin en bilinen Türkçe eseridir. Germiyan sarayında yetişen Ahmedi ve Şeyhi gibi şairler Osmanlı edebiyatının ilk temsilcileri arasındadır.
 - **Mimari:** Bursa, ilk Osmanlı mimarisinin merkezidir. **Bursa Ulu Camii** (Yıldırım Bayezid), **Yeşil Cami ve Yeşil Türbe** (Çelebi Mehmet), İznik **Yeşil Camii** ve Edirne **Üç Şerefeli Camii** (II. Murat) bu dönemin başlıca eserleridir. Bursa'da, aynı zamanda zaviye olarak kullanılan ve ters T planlı olarak bilinen cami tipi gelişmiştir.
 
-:::ornek Örnek 5 — Öncüllü yorum
+:::ornek Örnek 7 — Öncüllü yorum
 Osmanlı Beyliği'nin kısa sürede büyümesinde,
 
 I. Bizans sınırında kurulmuş olması,
@@ -352,7 +422,7 @@ E) I, II ve III
 Bizans sınırında kurulmuş olmak gaza imkânı yarattığı için beyliğe insan gücü çekmiştir (I). Anadolu beyliklerinin kendi aralarındaki mücadeleleri Osmanlı'yı rakipsiz bırakmıştır (II). İstimalet politikası, fethedilen bölgelerde halkın Osmanlı yönetimini benimsemesini kolaylaştırmıştır (III). Üç öncül de hızlı büyümenin nedenleri arasındadır. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 6 — Yorum
+:::ornek Örnek 8 — Yorum
 Edirne'nin fethedilmesinin ardından başkentin Bursa'dan Edirne'ye taşınması aşağıdakilerden hangisini göstermektedir?
 
 A) Osmanlı'nın Anadolu'yu tamamen terk ettiğini
@@ -363,6 +433,22 @@ E) Anadolu beyliklerinin tamamının ele geçirildiğini
 ---
 Başkentin bir bölgeye taşınması, devletin o bölgedeki faaliyetleri merkezden yönetmek istediğini gösterir. Edirne, Balkanlardaki fetihler için doğal bir üstür. Bu nedenle başkentin Edirne'ye taşınması, **Rumeli'deki fetihlere ağırlık verildiğinin** göstergesidir. A ve E aşırı ve yanlış genellemelerdir; C ve D'nin dayanağı yoktur. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 9 — Vaka / senaryo
+Rumeli'de yeni fethedilen bir kasabada Osmanlı yönetimi, yerli halkın kilisesine ve geleneklerine dokunmamış, eski feodal beyin köylüden aldığı angarya ve ağır vergileri kaldırmış, kasabanın eski yöneticilerinden bazılarını da görevinde bırakmıştır.
+
+Bu senaryoda anlatılan uygulama aşağıdakilerden hangisiyle açıklanır?
+
+A) İstimalet politikası
+B) İskân politikası
+C) Devşirme sistemi
+D) Pençik sistemi
+E) Kardeş katli
+---
+Fethedilen yerlerdeki **yerli halkın gönlünü kazanmaya** yönelik bu uygulamalar istimalet politikasıdır. İskân (B) yerli halka değil, bölgeye Anadolu'dan getirilip yerleştirilen Türk nüfusa yöneliktir; senaryoda göç ya da yerleştirme yoktur. Devşirme (C) ve pençik (D) asker yetiştirmeye yönelik sistemlerdir. Kardeş katli (E) taht kavgalarını önlemeye yönelik bir uygulamadır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** İskân ile istimalet sorularında hedef kitleye bakın: Türk nüfus yerleştiriliyorsa iskân, yerli halkın gönlü kazanılıyorsa istimalet söz konusudur.
 
 ## 13. Özet Tablo: Kuruluş Döneminin "İlk"leri
 
@@ -394,6 +480,8 @@ Başkentin bir bölgeye taşınması, devletin o bölgedeki faaliyetleri merkezd
 İki hisarı karıştırmayın: **Anadolu Hisarı = Yıldırım**, **Rumeli Hisarı = Fatih.**
 :::
 
+**Sınav ipucu:** "İlk"ler tablosu doğrudan bilgi sorularının kaynağıdır; özellikle "ilk" ile "ilk ve tek" (I. Murat'ın savaş alanında şehit olması) ayrımına dikkat edin.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -404,7 +492,7 @@ Başkentin bir bölgeye taşınması, devletin o bölgedeki faaliyetleri merkezd
 4. **Politika yorumu:** İskân ve istimalet; Anadolu'da barışçı yöntemler (çeyiz, satın alma, vasiyet) ile Yıldırım'ın zor kullanması arasındaki fark.
 5. **Kronoloji:** Koyunhisar → Bursa → İznik → Çimpe → Sırpsındığı → I. Kosova → Niğbolu → Ankara → Varna → II. Kosova sıralaması.
 
-:::ornek Örnek 7 — Karşılaştırma
+:::ornek Örnek 10 — Karşılaştırma
 I. Murat Anadolu'da Germiyanoğullarından çeyiz, Hamitoğullarından satın alma yoluyla toprak edinmiştir. Yıldırım Bayezid ise Anadolu beyliklerinin çoğunu askerî güç kullanarak topraklarına katmıştır.
 
 Bu iki politika karşılaştırıldığında aşağıdakilerden hangisine **ulaşılabilir?**
@@ -423,6 +511,8 @@ I. Murat'ın barışçı yöntemleri yavaş ama sorunsuz bir genişleme sağlam�
 - Her padişah için bir kart hazırlayın: **siyasi olaylar – teşkilat – ilkler.** Kartların arkasına o döneme ait olmayan, ama sık karıştırılan bir olayı yazın (ör. Orhan kartının arkasına "devşirme I. Murat'tır").
 - Haritada Söğüt'ten başlayarak Bursa, İznik, İzmit, Çimpe, Gelibolu, Edirne, Kosova ve Niğbolu'yu sırayla işaretleyin; fetihlerin yönü (önce Marmara çevresi, sonra Rumeli) kendiliğinden ortaya çıkacaktır.
 - Bu konudaki kavramlar (tımar, devşirme, istimalet, kardeş katli) **yükselme dönemi** ve **Osmanlı medeniyeti** konularında da karşınıza çıkacaktır.
+
+**Sınav ipucu:** Uzun öncüllü sorularda her öncülü ait olduğu padişahın adıyla işaretleyin; böylece dönem dışı kalan öncül hızla ayıklanır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Tarih Dersi Öğretim Programı'nın Osmanlı Devleti'nin kuruluşu ve beylikten devlete geçiş sürecine ilişkin kazanımları ile KPSS Genel Kültür–Tarih kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Osmanlı'nın kuruluş tarihi, Osman ve Orhan Bey'in saltanat yılları, Edirne'nin fetih tarihi ve başkent olma zamanı ile bazı "ilk"ler (ilk vezir, ilk para gibi) kaynaklara göre farklılık gösterebilir; sınavlarda yaygın kabul gören bilgiler esas alınmıştır.

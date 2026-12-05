@@ -38,6 +38,8 @@
 
 Bir cümle **dört ölçüte göre de** birer türe girer. Örneğin *Bu kitabı okumadın mı?* cümlesi fiil cümlesi, kurallı, olumsuz biçimli soru ve basit cümledir.
 
+**Sınav ipucu:** Yargı sayısı sorularında çekimli fiilleri ve fiilimsileri (sıfat-fiil, zarf-fiil, isim-fiil) sayın; temel yargı yüklemde, yan yargılar fiilimsilerdedir.
+
 ## 2. Yükleminin Türüne Göre Cümleler
 
 ### Fiil (eylem) cümlesi
@@ -93,6 +95,8 @@ E) Akşam yemeğinden sonra hep birlikte yürüyüşe çıktık.
 C seçeneğinde yüklem "sabırlı olmasıydı" öbeğidir. Bu öbek, "olmak" fiilinin "-ma" isim-fiil ekini ve iyelik ekini almış biçimine ek fiilin hikâye biçimi ("-ydı") getirilerek kurulmuştur; fiilimsi ek fiil aldığı için yüklem ad soyludur ve cümle **ad cümlesidir**. A'da "olmak" fiili çekimlenmiştir ("oldu"); bu seçenek, "olmak" fiilinin ad cümlesi kurduğunu düşünen öğrenciyi yanıltmak için konmuştur. B, D ve E'nin yüklemleri de çekimli fiildir. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Ad cümlesi ile fiil cümlesi ayrımında yalnız yüklemin son sözcüğüne bakın: yüklem çekimli fiilse fiil cümlesi, ad soylu sözcükse (ek fiil alsa da) ad cümlesidir; birleşik cümlede ölçüt temel cümlenin yüklemidir.
+
 ## 3. Yükleminin Yerine Göre Cümleler
 
 ### Kurallı (düz) cümle
@@ -125,6 +129,20 @@ Yüklemi **söylenmemiş**, okura ya da dinleyiciye bırakılmış cümledir. Ya
 :::dikkat Sık yapılan hata
 Üç nokta ile biten her cümle eksiltili değildir. *Bekledik, bekledik, sonunda geldi...* cümlesinde yüklem ("geldi") vardır; üç nokta yalnızca sözün sürdürülebileceğini gösterir. Bu cümle kurallıdır. Eksiltili cümleyi tanımanın tek yolu, **çekimli fiil ya da ek fiilli ad soylu yüklem bulunup bulunmadığına** bakmaktır. Ayrıca devrik cümlede yüklem vardır ama yeri değişmiştir; eksiltili cümlede ise yüklem hiç yoktur.
 :::
+
+:::ornek Örnek 2 — Eksiltili cümleyi bulma
+Aşağıdaki cümlelerden hangisi **eksiltili cümledir**?
+
+A) Sevdiklerinizle birlikte sağlıklı ve mutlu bir yıl!
+B) Yürüdük, yürüdük, sonunda köye vardık...
+C) Gördüm onu dün akşam pazarda.
+D) Bu yaz tatilde bol bol kitap okuyacağım.
+E) Çocuklar bahçede akşama kadar top oynadı.
+---
+A seçeneğinde çekimli bir fiil ya da ek fiil almış ad soylu bir yüklem yoktur; "dilerim" gibi bir yüklem okura bırakılmıştır. Bu nedenle cümle **eksiltilidir.** B üç noktayla bittiği hâlde "vardık" yüklemini taşır; üç nokta yalnızca sözün sürdürülebileceğini gösterir. C'de yüklem ("gördüm") başta olduğu için cümle **devriktir**. D ve E'de yüklem sondadır; cümleler **kurallıdır**. Eksiltili cümleyi noktalama işaretinden değil, yüklemin bulunup bulunmamasından tanıyın. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Devrik ve eksiltili cümle sorularında noktalama işaretine değil yüklemin yerine ve varlığına bakın; üç nokta tek başına eksiltili cümle göstergesi değildir.
 
 ## 4. Anlamına Göre Cümleler
 
@@ -190,7 +208,7 @@ Bu cümleler yüklemin dilek kipleriyle çekimlenmesiyle kurulur ve anlamca bire
 
 Anlama göre sınıflandırmada kip eki tek ölçüt değildir; **cümlenin bütün anlamı** dikkate alınır. *Hemen odana gidiyorsun!* cümlesinin yüklemi şimdiki zamanla çekimlenmiştir ama cümle anlamca **emir** bildirir.
 
-:::ornek Örnek 2 — Biçim ve anlam
+:::ornek Örnek 3 — Biçim ve anlam
 Aşağıdaki cümlelerin hangisi **biçimce olumsuz, anlamca olumlu**dur?
 
 A) Bu yaz tatile gidemeyeceğiz.
@@ -201,6 +219,8 @@ E) Kardeşim henüz okuldan dönmedi.
 ---
 B seçeneğinde "kızmamak" sözcüğündeki olumsuzluk eki ile "değil" sözcüğü birbirini götürür; cümle "Herkes kızar." anlamındadır. Yani biçimce olumsuz, anlamca olumludur. A ve E hem biçimce hem anlamca olumsuzdur. C'de yüklemler olumsuzluk eki almamıştır ama "ne ... ne" bağlacı olumsuzluk anlamı verir; D ise soru biçiminde olumsuz anlam taşır. Bu iki seçenek **biçimce olumlu, anlamca olumsuz** cümlelerdir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Biçim-anlam uyuşmazlığı sorularında "değil" ile olumsuzluk ekinin birbirini götürdüğü yapıları (sevmemek elde değil) ve "ne ... ne" bağlacını arayın.
 
 ## 5. Yapısına Göre Cümleler
 
@@ -282,7 +302,7 @@ Ortak öge yalnızca özne olmak zorunda değildir; nesne, tümleç ya da yükle
 
 Bağlı cümle sayılması için bağlacın **iki yargıyı** bağlaması gerekir. Bağlaç iki sözcüğü ya da öbeği bağlıyorsa (*Ali ve Ayşe geldi*) cümle basittir. Cümle başındaki bağlaç ise önceki cümleyle ilgi kurar ve cümleyi bağlı cümle yapmaz: *Ama bu sefer haklısın.*
 
-:::ornek Örnek 3 — Yapı
+:::ornek Örnek 4 — Yapı
 Aşağıdaki cümlelerden hangisi **yapıca diğerlerinden farklıdır**?
 
 A) Kitabı okurken uyuyakalmış.
@@ -294,7 +314,7 @@ E) Yolda karşılaştığımız adam bize selam verdi.
 C seçeneği "-sa" ekiyle kurulmuş bir koşul–sonuç ilişkisi içerir; **şartlı birleşik cümledir** ve bu sınıflandırma her kaynakta aynıdır. A'da "kitabı okurken" zarf-fiil öbeği, B'de "çalıştığı için" sıfat-fiil + edat öbeği, D'de "sahilde yürüyen" sıfat-fiil öbeği, E'de "yolda karşılaştığımız" sıfat-fiil öbeği yan cümle durumundadır; bu cümleler **girişik birleşik cümledir**. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 4 — Sıralı cümle
+:::ornek Örnek 5 — Sıralı cümle
 "Yağmur dindi, bulutlar dağıldı, gökyüzünde renkli bir gökkuşağı belirdi." cümlesiyle ilgili aşağıdakilerden hangisi **doğrudur**?
 
 A) Bağımlı sıralı bir cümledir.
@@ -306,7 +326,7 @@ E) Ki'li birleşik bir cümledir.
 Cümlede virgüllerle sıralanmış üç yargı vardır: "Yağmur dindi" (özne: yağmur), "bulutlar dağıldı" (özne: bulutlar), "gökyüzünde renkli bir gökkuşağı belirdi" (özne: gökkuşağı). Yargıların özneleri ve öteki ögeleri farklıdır; ortak öge yoktur. Bu nedenle cümle **bağımsız sıralı cümledir**. Bağlaç bulunmadığı için bağlı, fiilimsi öbeği ve "ki" bulunmadığı için girişik ya da ki'li birleşik cümle değildir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 5 — İç içe birleşik cümle
+:::ornek Örnek 6 — İç içe birleşik cümle
 Aşağıdaki cümlelerin hangisi **iç içe birleşik cümledir**?
 
 A) Annem bana yarın erken gelmemi söyledi.
@@ -317,6 +337,20 @@ E) Kardeşim yarın gelecek, birlikte sinemaya gideceğiz.
 ---
 B seçeneğinde tırnak içindeki cümle kendi çekimli yüklemiyle ("olmuş") tam bir cümledir ve "dedi" yükleminin **nesnesi** olarak başka bir cümlenin içine yerleşmiştir; cümle **iç içe birleşik cümledir**. A'da aktarılan söz "gelmemi" isim-fiil öbeğine dönüştürülmüştür (dolaylı anlatım) ve cümle girişik birleşik cümledir. C'de "-sa" ekiyle kurulan şartlı birleşik cümle, D'de "ki" bağlacıyla kurulan ki'li birleşik cümle, E'de ise virgülle sıralanmış yargılardan oluşan sıralı cümle vardır. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 7 — Bağlı cümleyi bulma
+Aşağıdaki cümlelerin hangisi **bağlı cümledir**?
+
+A) Annem ve babam bu akşam bize gelecek.
+B) Erken gelirsen birlikte çalışırız.
+C) Rüzgâr dindi, deniz duruldu.
+D) Kitabı çok beğendi ama yazarını hiç tanımıyordu.
+E) Arkadaşımın önerdiği kitabı bir solukta okudum.
+---
+D seçeneğinde "Kitabı çok beğendi" ve "yazarını hiç tanımıyordu" yargıları **"ama" bağlacıyla** bağlanmıştır; bu nedenle cümle **bağlı cümledir**. A'da "ve" bağlacı iki yargıyı değil iki sözcüğü (annem, babam) bağlar; tek yüklem vardır ve cümle **basittir**. B "-sa" ekiyle kurulmuş **şartlı birleşik** cümledir. C'de iki bağımsız yargı virgülle ayrılmıştır ve ortak öge yoktur: **bağımsız sıralı** cümle. E'de "önerdiği" sıfat-fiiliyle kurulmuş bir yan cümle bulunur; cümle **girişik birleşik** cümledir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Yapı sorularında önce bağlaç ve virgülle bağlanan bağımsız yargıları (bağlı, sıralı), sonra fiilimsi ya da "-sa" ile kurulan yan cümleleri (girişik, şartlı) belirleyin; iki sözcüğü bağlayan "ve" cümleyi bağlı yapmaz.
 
 ## 6. Bir Cümleyi Dört Ölçüte Göre Çözümlemek
 
@@ -332,7 +366,7 @@ Sınavlarda bir cümle verilip bu cümle için "hangisi söylenemez?" diye sorul
 
 Tablodaki ilk örnekte yüklem "yok" sözcüğüdür ve ad soyludur. İkinci örnekte iki bağımsız yargı vardır: Birincisi devrik ve emir, ikincisi kurallı ve ad cümlesidir; sıralı cümlelerde her yargı ayrı değerlendirilir. Dördüncü örnekte temel cümlenin yüklemi "duydum" olduğu için cümle fiil cümlesidir; yan cümlenin yükleminin ("yokmuş") ad soylu olması sonucu değiştirmez.
 
-:::ornek Örnek 6 — Çoklu ölçüt
+:::ornek Örnek 8 — Çoklu ölçüt
 "Uzun süredir görüşmediğim çocukluk arkadaşımla dün akşam tesadüfen karşılaştım." cümlesi için aşağıdakilerden hangisi **söylenemez**?
 
 A) Fiil cümlesidir.
@@ -344,7 +378,7 @@ E) Bağımlı sıralı cümledir.
 Yüklem "karşılaştım"dır; çekimli fiil olduğu için cümle **fiil cümlesi**, yüklem sonda olduğu için **kurallı**, olumsuzluk bildiren bir unsur bulunmadığından **olumludur**. "Uzun süredir görüşmediğim" sıfat-fiil öbeği yan cümle olduğu için cümle **girişik birleşik cümledir**. Cümlede virgülle ya da noktalı virgülle ayrılmış ikinci bir bağımsız yargı bulunmadığından sıralı cümle değildir. **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 7 — Sözde soru
+:::ornek Örnek 9 — Sözde soru
 Aşağıdaki cümlelerin hangisinde **cevap beklenmeyen** bir soru vardır?
 
 A) Toplantı saat kaçta başlayacak?
@@ -355,6 +389,8 @@ E) Hangi otobüsle gideceğiz?
 ---
 C seçeneğindeki soru bir bilgi almak için değil, "Kimse annesinin emeğini unutamaz." yargısını güçlü biçimde anlatmak için sorulmuştur; bu bir **sözde (retorik) sorudur**. Cümle sonundaki "ki" ve soru sözcüğü "kim" bu anlamı pekiştirir. Diğer seçeneklerde konuşan bir bilgi ya da cevap beklemektedir (saat, okuma durumu, gelme imkânı, otobüs). D seçeneği bir rica da içerir, ancak yine cevap beklenir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Çoklu ölçüt sorularında dört ölçütü (yüklemin türü, yeri, anlam, yapı) sırayla yazın; seçeneklerden yalnızca biri bu dörtlüden biriyle çelişir.
 
 ## 7. Özet Tablo
 
@@ -379,6 +415,8 @@ C seçeneğindeki soru bir bilgi almak için değil, "Kimse annesinin emeğini u
 **Yüklemi bul, cümleyi tanı.** Çekimli fiil → fiil cümlesi; "olmak" fiildir, "değil, var, yok" ad soyludur. **Yüklem sondaysa kurallı, değilse devrik, yoksa eksiltili.** **İki olumsuz bir olumlu eder.** **Fiilimsi öbeği → girişik, "-sa" → şartlı, "ki" → ki'li, tırnaklı aktarma → iç içe.** **Virgül → sıralı, bağlaç → bağlı**; ama bağlaç iki sözcüğü bağlıyorsa cümle basittir.
 :::
 
+**Sınav ipucu:** Özet tablodaki ölçüt – tür eşleşmeleri "hangisi yanlıştır?" kökündeki sınıflandırma sorularının doğrudan kaynağıdır.
+
 ## 8. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -402,6 +440,8 @@ C seçeneğindeki soru bir bilgi almak için değil, "Kimse annesinin emeğini u
 - Okuduğunuz bir gazete yazısından on cümle seçin ve her birini dört ölçüte göre tablo hâlinde sınıflandırın.
 - Aynı yargıyı farklı türlerde yeniden yazmayı deneyin: kurallıdan devriğe, sıralıdan bağlıya, dolaylı anlatımdan doğrudan anlatıma (girişikten iç içeye).
 - Bu konu **cümle ögeleri**, **fiiller** (kip, ek fiil, fiilimsi) ve **anlatım bozuklukları** (ortak öge yanlışlıkları, olumsuzluk uyumsuzluğu) konularıyla doğrudan bağlantılıdır. Hap bilgi kartlarıyla türleri düzenli olarak tekrar edin.
+
+**Sınav ipucu:** "Yapıca farklı" sorularında her cümlenin yanına türünü kısaltmayla yazın; tek farklı tür cevaptır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Türkçe ve Türk Dili ve Edebiyatı dersi öğretim programlarının cümle bilgisi kazanımları, ÖSYM YKS-TYT ve KPSS Genel Yetenek Türkçe sınavlarının kapsamı ile Türk Dil Kurumunun dil bilgisi yayınları ve Yazım Kılavuzu esas alınarak özgün olarak hazırlanmıştır. Fiilimsi içeren cümlelerin ne zaman girişik birleşik cümle sayılacağı, "-ınca, -dıkça" gibi zarf-fiillerle kurulan cümlelerin şartlı ya da girişik birleşik cümle olarak sınıflandırılması ve sıralı cümlelerde ortak öge yorumları gibi konularda dil bilgisi kaynakları arasında farklılıklar bulunmaktadır; anlatımda sınav uygulamasında genel kabul gören yaklaşım esas alınmıştır.

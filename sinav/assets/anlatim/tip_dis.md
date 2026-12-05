@@ -54,6 +54,8 @@ E) Üst sol ikinci süt molar – alt sol daimi ikinci premolar
 FDI'da **6** üst sol **süt** kadranıdır; süt dişlenmesinde **4** birinci süt molardır. Dolayısıyla 64 = **üst sol birinci süt molar**. Universal sistemde 17 alt sol üçüncü molar, 18 alt sol ikinci molar, **19 alt sol birinci molardır**. B seçeneği süt kadranını daimi kadranla karıştırmıştır; D'de kadran yönü yanlıştır. **Doğru cevap: A.**
 :::
 
+**Sınav ipucu:** FDI numaralama sorularında önce ilk rakamla kadranı ve dişlenme tipini (1–4 daimi, 5–8 süt), sonra ikinci rakamla dişi belirleyin; Universal sistemde numaralamanın üst sağ üçüncü molardan başladığını unutmayın.
+
 ## 2. Sürme Kronolojisi
 
 Diş sürmesi, dişin gelişim yerinden çene kemiği ve mukozayı aşarak ağız boşluğuna ve okluzal düzleme ulaşmasıdır. Sürme zamanları bireyler ve toplumlar arasında farklılık gösterir; aşağıdaki değerler **yaklaşık** aralıklardır ve kaynaklara göre küçük farklılıklar bulunur.
@@ -96,6 +98,22 @@ Doğumda ağızda bulunan dişlere **natal**, doğumdan sonraki ilk ay içinde s
 - **Primat boşlukları:** Süt dişlenmesinde **üst kaninin mezialinde** ve **alt kaninin distalinde** görülen fizyolojik boşluklardır.
 - **Leeway (fazla) boşluğu:** Süt kanin ve süt molarlarının toplam meziodistal genişliği, yerlerine gelen daimi kanin ve premolarların toplam genişliğinden fazladır. Bu fark **alt çenede daha büyüktür** ve birinci daimi molarların meziale kayarak Sınıf I ilişkiye geçmesine katkıda bulunur.
 - **"Çirkin ördek yavrusu" dönemi:** Üst daimi kesicilerin sürdüğü dönemde, kaninlerin henüz sürmemiş olmasına bağlı olarak santral kesiciler arasında geçici diastema ve kesici kronlarda distale yelpaze görünümü; kaninler sürdükçe genellikle kendiliğinden düzelir.
+
+:::ornek Örnek 2 — Vaka / olumsuz kök
+Rutin kontrole getirilen, normal büyüme ve gelişme gösteren 7,5 yaşındaki bir çocuğun ağız muayenesi yapılıyor.
+
+Sürme kronolojisi dikkate alındığında, bu çocuğun ağzında aşağıdaki daimi dişlerden hangisinin sürmüş olarak görülmesi **beklenmez?**
+
+A) Alt santral kesici
+B) Üst santral kesici
+C) Alt birinci molar
+D) Alt lateral kesici
+E) Üst kanin
+---
+Birinci molarlar ve alt santral kesiciler 6–7 yaşta, üst santral ve alt lateral kesiciler 7–8 yaşta sürer; bu nedenle A, B, C ve D seçeneklerindeki dişlerin 7,5 yaşında ağızda bulunması beklenir (B ve D sürme aralığının içindedir). **Üst kanin** ise 11–12 yaşta sürer; üst çenede premolarlardan sonra süren, en geç sürenlerden biridir. Bu çocukta üst kaninin yerinde hâlâ süt kanini bulunur. Bu tür sorularda önce yaşa uyan sürme aralıklarını belirleyin, ardından aralığın çok dışında kalan dişi seçin. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Sürme sırası sorularında iki istisna sık sorulur: süt dişlenmesinde birinci süt molar süt kaninden önce, daimi dişlenmede alt kanin premolarlardan önce, üst kanin ise sonra sürer.
 
 ## 3. Diş Morfolojisi
 
@@ -146,6 +164,8 @@ Süt molarlarıyla ilgili klasik benzetmeler: **Üst ikinci süt molar üst daim
 :::dikkat Sık yapılan hata
 Sınavlarda "kök" ve "kanal" sayıları sıklıkla karıştırılır. **Alt birinci molar iki köklüdür ama çoğunlukla üç (bazen dört) kanallıdır**; mezial kökte iki kanal bulunur. **Üst birinci molar üç köklüdür ama meziobukkal kökte ikinci kanal (MB2) sıktır**, bu nedenle dört kanallı olabilir. **Üst birinci premolar** genellikle iki köklü, **üst ikinci premolar** tek köklüdür. Ayrıca "**en uzun kök**" kanine, "**en uzun diş**" üst kanine, "**en küçük daimi diş**" alt santral kesiciye aittir; "en sık gömülü diş" ise üçüncü molardır, üst kanin ikinci sıradadır.
 :::
+
+**Sınav ipucu:** Morfoloji sorularında "en çok kökü olan", "en uzun köklü" (üst kanin) ve "en sık varyasyon gösteren" (üçüncü molarlar, üst lateral kesici) gibi uç özellikler hedeflenir.
 
 ## 4. Odontogenez: Diş Gelişimi
 
@@ -206,7 +226,7 @@ Sürmenin mekanizması tam olarak aydınlatılmamıştır; ancak **dental folik�
 | Dental floroz | Mine gelişimi sırasında aşırı florür alımı; beyaz opak lekelerden kahverengi çukurlu mineye kadar değişen bulgular |
 | Tetrasiklin renklenmesi | Diş gelişimi sırasında ilacın kalsiyumla bağlanması; gri-kahverengi bantlar, ultraviyole ışıkta floresan |
 
-:::ornek Örnek 2 — Odontogenez
+:::ornek Örnek 3 — Odontogenez
 Diş gelişimiyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
 A) Ameloblastlar ağız ektodermi kökenli iç mine epitelinden farklılaşır.
@@ -217,6 +237,8 @@ E) Sement, periodontal ligament ve alveol kemiğinin bir bölümü dental folik�
 ---
 Odontogenezde sıra **dentin önce, mine sonradır**: iç mine epiteli odontoblastları indükler, odontoblastlar ilk dentini (predentin) salgılar, bu dentin de ameloblastların farklılaşmasını ve mine salgılamasını tetikler. C seçeneği bu sırayı tersine çevirdiği için yanlıştır. Diğer ifadeler doğrudur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Odontogenez sorularında sıra mantığı belirleyicidir: indüksiyon iç mine epitelinden başlar, önce odontoblast ve dentin, sonra ameloblast ve mine oluşur.
 
 ## 5. Diş Dokularının Histolojisi
 
@@ -313,6 +335,8 @@ Dişeti, **serbest dişeti** (dişin servikalini çevreleyen, kemiğe yapışık
 
 Alveol krestinin üzerinde, birleşim epiteli ve bağ dokusu ataşmanının birlikte oluşturduğu yapıya **biyolojik genişlik** (güncel terimle **suprakrestal doku ataşmanı**) denir; restorasyon kenarlarının bu bölgeyi ihlal etmesi kronik inflamasyon ve kemik kaybına yol açabilir.
 
+**Sınav ipucu:** Histoloji sorularında mine (ektoderm, yenilenmez, hücresiz) ile dentin ve pulpanın (ektomezenkim, odontoblast uzantılı) köken ve yenilenme farkını karşılaştırma biçiminde bekleyin.
+
 ## 6. Tükürük Bezleri ve Tükürük
 
 ### Majör tükürük bezleri
@@ -352,6 +376,28 @@ Tükürüğün başlıca bileşenleri ve işlevleri:
 - **Mukosel:** Minör tükürük bezi kanalının travmatik yırtılmasıyla salgının dokuya sızması (ekstravazasyon); en sık **alt dudakta**. Ağız tabanında, sublingual bezden kaynaklanan büyük mukosellere **ranula** denir.
 - **Kabakulak (epidemik parotit):** Paramiksovirüsün neden olduğu, sıklıkla iki taraflı **parotis** şişliği.
 - **Tükürük bezi tümörleri:** Tükürük bezi tümörlerinin çoğu **parotiste** görülür ve çoğu benigndir. **En sık tükürük bezi tümörü pleomorfik adenomdur**; tam çıkarılmazsa nüks edebilir ve uzun sürede malign dönüşüm gösterebilir. **Warthin tümörü** neredeyse yalnızca parotiste, sigara içen ileri yaştaki bireylerde görülür ve iki taraflı olabilir. En sık malign tükürük bezi tümörü **mukoepidermoid karsinomdur**; **adenoid kistik karsinom** ise minör tükürük bezlerinde sık görülür ve **perinöral invazyon** eğilimiyle bilinir. Bir tükürük bezindeki tümörün malign olma olasılığı, bez küçüldükçe artar (sublingual ve minör bezlerde daha yüksektir).
+
+:::ornek Örnek 4 — Öncüllü soru
+Tükürük bezleri ve tükürükle ilgili aşağıdaki ifadeler veriliyor.
+
+I. Salgı hızı arttığında tükürükteki bikarbonat konsantrasyonu ve tampon kapasitesi artar.
+
+II. Parotis bezinin parasempatik lifleri n. facialis ve chorda tympani yoluyla beze ulaşır.
+
+III. Tükürük taşı en sık submandibular bezde görülür.
+
+Bu ifadelerden hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+---
+I doğrudur: Uyarılmış tükürükte kanallarda geri emilime daha az zaman kalır; HCO₃⁻ konsantrasyonu ve tampon kapasitesi artar. II yanlıştır: Parotisin parasempatik lifleri **n. glossopharyngeus (IX)** → n. petrosus minor → otik ganglion → n. auriculotemporalis yolunu izler; n. facialis ve chorda tympani **submandibular ve sublingual** bezlerin yoludur. III doğrudur: Wharton kanalının uzun ve yukarı kıvrımlı seyri ile salgının daha alkali, müsin ve kalsiyumdan zengin olması taş oluşumunu kolaylaştırır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Tükürük sorularında innervasyon yolları eşleştirme biçiminde sorulur: parotis = IX ve otik ganglion; submandibular ve sublingual = VII, chorda tympani ve submandibular ganglion.
 
 ## 7. Ağız–Çene Anatomisi ve Lokal Anestezi
 
@@ -402,7 +448,7 @@ Alt dişlerden kaynaklanan enfeksiyonların yayılım yönünü **m. mylohyoideu
 
 **Ludwig anjini**, submandibular, sublingual ve submental boşlukların **iki taraflı** olarak tutulduğu, hızla yayılan bir selülittir; sıklıkla alt ikinci ve üçüncü molar enfeksiyonlarından kaynaklanır. Ağız tabanının ve dilin yukarı-arkaya itilmesi nedeniyle **hava yolu tıkanması** riski taşıyan acil bir durumdur. Üst çene ön bölge ve üst dudak enfeksiyonları ise kapakçıksız yüz venleri, oftalmik venler ve pterigoid venöz pleksus aracılığıyla **kavernöz sinüs trombozuna** yol açabilir ("tehlikeli üçgen").
 
-:::ornek Örnek 3 — Vaka: anestezi
+:::ornek Örnek 5 — Vaka: anestezi
 Alt sol birinci büyük azı dişinin çekimi planlanan hastaya alt alveoler sinir bloğu yapılıyor. Hasta birkaç dakika sonra alt dudağında ve dilinin sol ön bölümünde uyuşma olduğunu bildiriyor. Ancak diş hekimi dişetini dişten ayırmaya başladığında, hasta dişin yanak tarafındaki dişetinde keskin ağrı hissediyor.
 
 Bu bölgenin anestezisi için ek olarak hangi sinirin bloğu gereklidir?
@@ -415,6 +461,8 @@ E) N. mylohyoideus
 ---
 Alt dudak ve dilin ön bölümündeki uyuşma, **n. alveolaris inferior** ve **n. lingualis** bloğunun başarılı olduğunu gösterir. **Alt molarların bukkal dişeti ise n. buccalis** ile innerve edilir ve standart alt alveoler sinir bloğunda genellikle anestezi olmaz; bu nedenle ayrı bir bukkal sinir enjeksiyonu gerekir. N. mentalis alt alveoler sinirin dalıdır ve zaten bloke olmuştur. Superior alveoler sinirler üst çeneye aittir. N. mylohyoideus'un bazı bireylerde alt dişlere ek duyu lifleri verebileceği bildirilse de bukkal dişetinin duyusundan sorumlu değildir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Lokal anestezi vakalarında uyuşan bölgeye bakın: alt dudak ve çene = n. alveolaris inferior (mentalis dalı), dil = n. lingualis, alt molar bukkal dişeti = n. buccalis.
 
 ## 8. Dental Plak ve Diş Çürüğü
 
@@ -479,7 +527,7 @@ Diş gelişimi sırasında **aşırı florür alımı**, ameloblast işlevini bo
 
 **Erken çocukluk çağı çürüğü** (eski adıyla biberon çürüğü), şekerli sıvıların uzun süre ve sık, özellikle uykuda biberonla verilmesine bağlıdır. Tipik olarak **üst kesiciler** önce ve ağır biçimde tutulur; **alt kesiciler ise dilin örtmesi ve sublingual/submandibular tükürük akımının koruyucu etkisiyle çoğunlukla korunur.**
 
-:::ornek Örnek 4 — Vaka: çürük mikrobiyolojisi
+:::ornek Örnek 6 — Vaka: çürük mikrobiyolojisi
 Sık aralıklarla şekerli içecek tüketen 15 yaşındaki bir hastada, birçok dişin aproksimal yüzeyinde beyaz nokta lezyonları ve birkaç kavitasyon saptanıyor.
 
 Bu hastada çürüğün başlamasında en önemli rolü oynayan bakteri ve bu rolü sağlayan temel özellik aşağıdakilerin hangisinde birlikte verilmiştir?
@@ -492,6 +540,22 @@ E) Aggregatibacter actinomycetemcomitans – lökotoksin üretimi
 ---
 Çürüğün başlatılmasında temel bakteri **S. mutans**'tır. **Glukoziltransferaz** enzimiyle sakkarozdan yapışkan, suda çözünmeyen **glukanlar** üretir; bu, bakterinin diş yüzeyine tutunmasını ve asidojenik biyofilmin oluşmasını sağlar. Ayrıca asidojenik ve asidüriktir. Laktobasiller çürüğün **ilerlemesinde** rol oynar ve ilk tutunan bakteriler değildir. A ve E periodontal patojenlerdir; D aktinomikozla ilişkilidir. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 7 — Vaka / sınıflama
+Bir hastanın üst sağ santral kesicisinin mezial yüzünde başlayıp **insizal açıyı da içine alan** bir çürük lezyonu saptanıyor.
+
+Bu lezyon G.V. Black sınıflamasına göre hangi sınıfa girer?
+
+A) Sınıf IV
+B) Sınıf III
+C) Sınıf II
+D) Sınıf V
+E) Sınıf I
+---
+Kesici ve kaninlerin aproksimal yüzlerindeki çürükler, **insizal açıyı içermiyorsa Sınıf III**, **içeriyorsa Sınıf IV** olarak sınıflanır; vakada insizal açı tutulduğu için lezyon Sınıf IV'tür. Sınıf III (B) insizal açının korunduğu durumdur. Sınıf II (C) premolar ve molarların aproksimal yüzleri içindir. Sınıf V (D) fasiyal ya da lingual yüzlerin servikal üçte biridir. Sınıf I (E) pit ve fissür çürükleridir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Çürük sorularında başlatıcı bakteri S. mutans, ilerlemede ve dentin çürüğünde laktobasiller öne çıkar; Black sınıflamasında aproksimal lezyonlarda diş tipi ve insizal açı belirleyicidir.
 
 ## 9. Periodontal Hastalıklar
 
@@ -535,7 +599,7 @@ Eski terminoloji soru ve kaynaklarda hâlâ karşınıza çıkabilir: **kronik p
 
 **Nekrotizan gingivitis** (eski adıyla akut nekrotizan ülseratif gingivitis), interdental papillalarda **zımbalanmış (krater biçimli) nekroz**, gri psödomembran, **şiddetli ağrı**, spontan kanama ve **belirgin ağız kokusu** ile seyreder. İlişkili mikroorganizmalar **fuziform bakteriler (Fusobacterium)**, ***Prevotella intermedia*** ve **spiroketlerdir (Treponema)**. Predispozan etkenler: psikolojik stres, uykusuzluk, sigara, malnütrisyon ve **HIV enfeksiyonu** gibi immün yetmezlikler. Ataşman kaybı geliştiğinde nekrotizan periodontitis, kemik açığa çıktığında ise nekrotizan stomatit adını alır.
 
-:::ornek Örnek 5 — Vaka: periodontal hastalık
+:::ornek Örnek 8 — Vaka: periodontal hastalık
 Final sınavı döneminde yoğun stres altında olan ve günde bir paketten fazla sigara içen 21 yaşındaki üniversite öğrencisi, birkaç gündür süren şiddetli dişeti ağrısı, fırçalamayla ve kendiliğinden olan kanama ve kötü ağız kokusuyla başvuruyor. Muayenede ön dişlerde interdental papillaların tepelerinin krater biçiminde yıkıldığı ve gri bir psödomembranla örtüldüğü görülüyor.
 
 En olası tanı ve bu tabloyla en çok ilişkilendirilen mikroorganizmalar aşağıdakilerin hangisinde birlikte verilmiştir?
@@ -548,6 +612,8 @@ E) Deskuamatif gingivitis – otoimmün mekanizma
 ---
 Genç erişkinde stres ve sigara zemininde ani başlayan **şiddetli ağrı**, **papillalarda krater biçimli nekroz**, psödomembran, spontan kanama ve ağız kokusu **nekrotizan gingivitisin** tipik bulgularıdır; fuziform bakteriler, *P. intermedia* ve spiroketlerle ilişkilidir. Primer herpetik gingivostomatit genellikle çocuklarda, ateş ve yaygın veziküllerle seyreder; papilla nekrozu tipik değildir. Plağa bağlı gingivitiste şiddetli ağrı ve nekroz beklenmez. Kandidiyazis ve deskuamatif gingivitis farklı klinik tablolardır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Periodontal vakalarda yaş, risk faktörü (sigara, diyabet, stres) ve klinik bulgu (papil nekrozu, kemik kaybı paterni) birlikte değerlendirilir; nekrotizan hastalıkta ağrı ve kötü koku ayırt edicidir.
 
 ## 10. Pulpa–Periapikal Hastalıklar ve Odontojenik Lezyonlar
 
@@ -577,7 +643,7 @@ Genç erişkinde stres ve sigara zemininde ani başlayan **şiddetli ağrı**, *
 
 Diğer önemli oral lezyonlar: **Lökoplaki** (silinemeyen ve başka bir lezyona bağlanamayan beyaz plak) ve **eritroplaki** (kırmızı plak; displazi ve karsinom olasılığı lökoplakiden çok daha yüksek) **potansiyel olarak malign** lezyonlardır. **Oral skuamöz hücreli karsinom**, ağız kanserlerinin büyük çoğunluğunu oluşturur; en sık dil yan kenarı ve ağız tabanında görülür; sigara ve alkol en önemli risk etkenleridir ve birlikte kullanımları riski sinerjik olarak artırır. Orofarenks kanserlerinde **HPV** (özellikle tip 16) giderek artan bir etkendir.
 
-:::ornek Örnek 6 — Vaka: odontojenik lezyon
+:::ornek Örnek 9 — Vaka: odontojenik lezyon
 Yirmi beş yaşındaki hastanın panoramik radyografisinde, gömülü alt sağ üçüncü moların kronunu çevreleyen ve mine–sement birleşimi hizasında köke tutunan, sınırları düzgün, tek gözlü radyolüsent bir lezyon saptanıyor. Diş canlı ve ağızda sürmemiş durumda.
 
 En olası tanı ve lezyonun kaynaklandığı epitel aşağıdakilerin hangisinde birlikte verilmiştir?
@@ -590,6 +656,8 @@ E) Kompleks odontoma – dental papilla
 ---
 **Gömülü bir dişin kronunu çevreleyen** ve **mine–sement birleşimine tutunan**, tek gözlü radyolüsent lezyon **dentigeröz kistin** tipik görünümüdür; kaynağı kronu örten **redükte mine epitelidir**. Radiküler kist canlılığını yitirmiş dişin apeksinde gelişir. Odontojenik keratokist ve ameloblastom da gömülü dişle birlikte görülebilir; ancak tek gözlü, kronu çevreleyen ve mine–sement birleşimine tutunan tipik görünüm dentigeröz kisti düşündürür ve kesin tanı histopatolojiyle konur. Kompleks odontoma radyoopak bir kitledir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Odontojenik lezyon vakalarında lezyonun ilişkili olduğu dişe bakın: devital diş apeksi = radiküler kist, gömülü diş kronu = dentigeröz kist.
 
 ## 11. Dental Materyaller
 
@@ -667,7 +735,7 @@ Kullanım alanları: siman (yapıştırma), kaide ve astar, servikal (Sınıf V)
 
 Dental alçılar sertlik ve dayanıklılıklarına göre sınıflandırılır: Tip I ölçü alçısı, Tip II model alçısı, Tip III dental taş (stone), Tip IV yüksek dayanıklılıklı ve düşük genleşmeli die taşı, Tip V yüksek dayanıklılıklı ve yüksek genleşmeli die taşı.
 
-:::ornek Örnek 7 — Materyal seçimi
+:::ornek Örnek 10 — Materyal seçimi
 Derin bir çürük temizlendikten sonra kavite tabanında pulpaya çok yakın, ince bir dentin tabakası kalan dişe ışıkla sertleşen kompozit restorasyon yapılacaktır. Hekim, kaide materyali olarak pulpaya yatıştırıcı etkisi nedeniyle çinko oksit öjenolü düşünmektedir.
 
 Bu tercih neden **uygun değildir**?
@@ -685,6 +753,8 @@ E) Çinko oksit öjenol sertleşirken yüksek ısı açığa çıkarır.
 Materyallerin "imza" özellikleri sıkça karıştırılır: **Dişe kimyasal bağlanan ilk siman polikarboksilattır; kimyasal bağlanma ve florür salımı birlikte cam iyonomerin özelliğidir.** **Ekzotermik sertleşme ve düşük başlangıç pH'sı çinko fosfata**, **pulpaya yatıştırıcı etki ve rezin polimerizasyonunu inhibe etme çinko oksit öjenole** aittir. **En zayıf amalgam fazı γ2'dir** ve yüksek bakırlı amalgamlarda büyük ölçüde ortadan kalkar. **Boyutsal stabilitesi en yüksek ölçü materyali adisyon silikondur**; **yan ürün olarak alkol** oluşturan ise kondansasyon silikondur.
 :::
 
+**Sınav ipucu:** Materyal sorularında kimyasal etkileşimler (öjenolün kompozit polimerizasyonunu inhibe etmesi, cam iyonomerin florür salımı ve kimyasal bağlanması) sık sorulan ayrıntılardır.
+
 ## 12. Diş Hekimliği Pratiğinde Sistemik Bağlantılar
 
 - **Enfektif endokardit profilaksisi:** Güncel kılavuzlarda antibiyotik profilaksisi yalnızca **yüksek riskli** hastalarda (protez kalp kapağı ya da kapak onarımında protez materyal kullanılmış olanlar, daha önce enfektif endokardit geçirmiş olanlar, belirli doğuştan kalp hastalıkları ve kapak hastalığı gelişmiş kalp nakli hastaları) ve **dişeti dokusunun ya da periapikal bölgenin manipüle edildiği veya ağız mukozasının delindiği** işlemlerde önerilmektedir. Profilaksi kararları güncel kılavuzlara göre verilmelidir.
@@ -693,7 +763,7 @@ Materyallerin "imza" özellikleri sıkça karıştırılır: **Dişe kimyasal ba
 - **Antikoagülan kullanan hasta, diyabetik hasta, steroid kullanan hasta:** Kanama kontrolü, hipoglisemi riski ve adrenal yetmezlik riski açısından değerlendirilmelidir (farmakoloji anlatımında ayrıntılı ele alınmıştır).
 - **Ağızda sistemik hastalık bulguları:** Lösemide dişeti büyümesi ve kanaması, Addison hastalığında mukozal pigmentasyon, Crohn hastalığında mukozal kaldırım taşı görünümü, pemfigus vulgarisin ilk bulgusu olarak oral erozyonlar, C vitamini eksikliğinde dişeti kanaması ve büyümesi, HIV enfeksiyonunda oral kıllı lökoplaki ve Kaposi sarkomu.
 
-:::ornek Örnek 8 — Diş dokusu ve histoloji
+:::ornek Örnek 11 — Diş dokusu ve histoloji
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Reaksiyoner dentin – hafif uyarana yanıt olarak mevcut odontoblastlarca yapılır
@@ -704,6 +774,8 @@ E) Mine iğcikleri – mine–dentin birleşimini aşan odontoblast uzantıları
 ---
 **Birleşim epiteli keratinize değildir**; hücreler arası boşlukları geniş, **geçirgen** ve **yenilenme hızı çok yüksek** bir epiteldir. Bu geçirgenlik dişeti oluğu sıvısının oluşumunu ve savunma hücrelerinin geçişini sağlar. Diğer eşleştirmeler doğrudur: reaksiyoner dentin mevcut odontoblastların ürünüdür; selüler sement apikal ve furkasyon bölgelerinde bulunur; oblik lifler dikey kuvvetlere direnen en kalabalık gruptur; mine iğcikleri odontoblast uzantılarının mineye uzanan uçlarıdır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Sistemik hastalık bağlantılı sorularda antikoagülan, antirezorptif ilaç (bisfosfonat ve denosumab; çene osteonekrozu) ve endokardit profilaksisi gibi diş hekimliği girişimini değiştiren durumlar ön plandadır.
 
 ## 13. Özet Tablo
 
@@ -746,6 +818,8 @@ E) Mine iğcikleri – mine–dentin birleşimini aşan odontoblast uzantıları
 **FDI'da "1-2-3-4 daimi, 5-6-7-8 süt"; sağ üstten başla, saat yönünde dön.** **Süt dişi sırası "S-L-M-K-M":** santral, lateral, molar, kanin, molar. **Köken kuralı:** "Mine dışarıdan (ektoderm), gerisi krestten (nöral krest)". **Kanallar:** Stenon parotis–üst 7, Wharton submandibular–dil altı. **Çürük dörtlüsü:** diş + bakteri + şeker + zaman. **Simanlar:** fosfat ısıtır, polikarboksilat ilk bağlanır, cam iyonomer bağlanır ve florür verir, öjenol yatıştırır ama kompoziti bozar.
 :::
 
+**Sınav ipucu:** Özet tablodaki "en sık" bilgileri (en sık gömülü diş, en sık tükürük bezi tümörü, en sık taş görülen bez) doğrudan bilgi sorularının kaynağıdır.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -764,6 +838,8 @@ E) Mine iğcikleri – mine–dentin birleşimini aşan odontoblast uzantıları
 - Periodontal hastalıklarda **2017 sınıflamasını** temel alın, ancak eski terimlerin karşılıklarını da bilin; sorular her iki terminolojiyle de gelebilir.
 - Materyaller için her materyalin **bir avantajını, bir dezavantajını ve bir kontrendikasyonunu** içeren kartlar hazırlayın; bu uygulamadaki **hap bilgi kartları** ile aralıklı tekrar yapın.
 - Farmakoloji anlatımındaki **lokal anestezikler, antibiyotikler ve ağızdaki ilaç yan etkileri** bölümleri bu konuyla doğrudan bağlantılıdır; birlikte çalışılması önerilir.
+
+**Sınav ipucu:** Vaka sorularında önce klinik bulguları tek bir tanıya bağlayın, sonra seçeneklerdeki ikinci bilgiyi (etken, köken, tedavi) kontrol edin; iki bileşenli seçeneklerde bir yarının doğru olması yeterli değildir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, DUS Temel Bilimler kapsamında yer alan diş anatomisi ve morfolojisi, ağız histolojisi ve embriyolojisi, ağız fizyolojisi ve mikrobiyolojisi, temel periodontoloji ve dental materyaller konuları esas alınarak; Ten Cate oral histoloji, Wheeler diş anatomisi, Carranza periodontoloji ve dental materyaller ders kitaplarında yer alan genel kabul görmüş bilgiler doğrultusunda özgün olarak hazırlanmıştır. Sürme zamanları ve bileşim oranları yaklaşık değerlerdir ve kaynaklara göre farklılık gösterebilir. Periodontal hastalıkların sınıflaması (2017 AAP/EFP çalıştayı), odontojenik lezyonların adlandırılması (Dünya Sağlık Örgütü sınıflamaları), antibiyotik profilaksisi ve ilaçla ilişkili çene osteonekrozu tanımları zaman içinde güncellenebilir; klinik uygulamada güncel kılavuzlar esas alınmalıdır.

@@ -14,6 +14,8 @@
 
 TUS ve DUS mikrobiyoloji soruları genellikle üç düzeyde kurulur: **etkenin tanınması** (boyanma, morfoloji, biyokimyasal testler, besiyeri), **virülans mekanizması** (toksin, kapsül, enzim) ve **klinik tablo** (hangi hastalık, hangi risk grubu, hangi komplikasyon). Başarılı bir çalışma, her mikroorganizma için bu üç düzeyi bir arada tutan bir "kimlik kartı" oluşturmayı gerektirir. İmmünoloji soruları ise mekanizma ağırlıklıdır ve patoloji, dahiliye ve pediatri sorularının da temelini oluşturur.
 
+**Sınav ipucu:** Vaka sorularında önce anahtar bulguyu (gram boyası, katalaz, oksidaz, bulaş öyküsü, kültür özelliği) belirleyin; seçeneklerde bu bulguyla çelişen etkenleri hemen eleyin.
+
 ## 2. Bakteri Hücresinin Yapısı
 
 ### Prokaryot ve ökaryot farkları
@@ -79,6 +81,28 @@ Bu farklar antimikrobiyal ilaçların **seçici toksisitesinin** temelidir: beta
 - **Filtrasyon:** Isıya duyarlı sıvılar.
 - **Prionlar**, standart sterilizasyon yöntemlerine en dayanıklı enfeksiyöz ajanlardır; özel protokoller gerektirir.
 
+:::ornek Örnek 1 — Senaryo (yöntem seçimi)
+Bir hastanenin sterilizasyon ünitesinde şu malzemeler işleme alınacaktır:
+
+I. Isıya dayanıklı metal cerrahi aletler
+
+II. Isıya duyarlı plastik bileşenler içeren bir endoskopi aksesuarı
+
+III. Isıya duyarlı bir ilaç çözeltisi
+
+Bu malzemeler için en uygun yöntemler sırasıyla aşağıdakilerin hangisinde verilmiştir?
+
+A) Otoklav – etilen oksit veya hidrojen peroksit plazması – filtrasyon
+B) Filtrasyon – otoklav – kuru ısı
+C) Kuru ısı – filtrasyon – otoklav
+D) Etilen oksit – otoklav – filtrasyon
+E) Otoklav – kuru ısı – etilen oksit
+---
+Isıya dayanıklı metal aletler için en güvenilir ve en sık kullanılan yöntem **otoklavdır** (I). Isıya duyarlı tıbbi aletlerde düşük sıcaklık yöntemleri olan **etilen oksit** ya da **hidrojen peroksit plazması** tercih edilir (II). Isıya duyarlı sıvılar **filtrasyonla** sterilize edilir (III). B, C ve E'de ısıya duyarlı malzemelere ısı uygulanmıştır; D'de ise ısıya duyarlı alete otoklav önerilmiştir. Yöntem seçiminde ilk soru her zaman "malzeme ısıya dayanıklı mı, katı mı sıvı mı?" olmalıdır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Gen aktarımı sorularında "antibiyotik direncinin yayılması" konjugasyonu, "toksin geninin fajla kazanılması" transdüksiyon ve lizojenik konversiyonu gösterir; sterilizasyonda ise malzemenin ısıya dayanıklılığı yöntemi belirler.
+
 ## 3. Bakteriyel Toksinler
 
 ### Endotoksin ve ekzotoksin karşılaştırması
@@ -114,7 +138,7 @@ Bu farklar antimikrobiyal ilaçların **seçici toksisitesinin** temelidir: beta
 | Bacillus cereus emetik toksini | Isıya dayanıklı toksin | **Bekletilmiş kızarmış pilav** sonrası kusma |
 | Bacillus anthracis toksini | Koruyucu antijen + ödem faktörü (adenilat siklaz) + letal faktör | Şarbon |
 
-:::ornek Örnek 1 — Vaka (toksin)
+:::ornek Örnek 2 — Vaka (toksin)
 Altı aylık bir bebek, birkaç gündür süren kabızlığın ardından emmede zayıflık, ağlamanın zayıflaması, göz kapaklarında düşüklük ve giderek artan genel gevşeklik ile getiriliyor. Annesi bebeğin ağlamasını kesmek için emziğini bala batırdığını söylüyor. Ateş yok.
 
 Bu tablodan sorumlu toksinin etki mekanizması aşağıdakilerden hangisidir?
@@ -127,6 +151,8 @@ E) Gs proteininin sürekli aktivasyonuyla cAMP artışı
 ---
 Bal tüketimi sonrası gelişen kabızlık, emme güçlüğü, pitoz ve **gevşek (hipotonik) paralizi**, **infant botulizmini** düşündürür. Bebeklerde bağırsak florası henüz gelişmediğinden **Clostridium botulinum sporları** bağırsakta çimlenip **toksin üretir** (erişkinde ise daha çok önceden oluşmuş toksinin alınmasıyla besin kaynaklı botulizm görülür). Botulinum toksini presinaptik SNARE proteinlerini parçalayarak **asetilkolin salınımını engeller**. Glisin salınımının engellenmesi (A) tetanoza ait olup spastik paralizi yapar. Reseptör antikoru (B) myasthenia gravisin mekanizmasıdır. D difteri, E kolera toksininin mekanizmasıdır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Toksin sorularında mekanizma kelimesini yakalayın: asetilkolin salınımının engellenmesi = botulinum, inhibitör nörotransmitter salınımının engellenmesi = tetanoz, EF-2 ADP-ribozilasyonu = difteri, cAMP artışı = kolera.
 
 ## 4. Gram Pozitif Bakteriler
 
@@ -171,6 +197,8 @@ S. aureus'un virülans etkenleri: **protein A** (IgG'nin Fc kısmını bağlayar
 | Nocardia | Aerob; **zayıf aside dirençli**, dallanan filamentler | Bağışıklığı baskılanmışlarda akciğer ve beyin apsesi; sülfonamid |
 | Actinomyces israelii | **Anaerob**, aside dirençli değil; dallanan filamentler | Yüz-çene bölgesinde fistülize apse, akıntıda **sülfür granülleri**; diş işlemleri ve kötü ağız hijyeni sonrası; penisilin |
 
+**Sınav ipucu:** Gram pozitif ayrımında katalaz (stafilokok/streptokok), koagülaz (S. aureus) ve hemoliz tipi basamaklı olarak sorulur; Listeria'nın soğukta üremesi ve sefalosporin direnci sık ipucudur.
+
 ## 5. Gram Negatif Bakteriler
 
 ### Neisseria (oksidaz pozitif diplokoklar)
@@ -213,7 +241,7 @@ S. aureus'un virülans etkenleri: **protein A** (IgG'nin Fc kısmını bağlayar
 | **Brucella** (B. melitensis, B. abortus) | Küçük kokobasil, fakültatif hücre içi; kültürde yavaş ürer | **Bruselloz**: ülkemizde endemik bir zoonoz; **pastörize edilmemiş süt ve taze peynir** ya da hayvanla temas; dalgalı ateş, terleme, eklem ağrısı, **sakroiliit** ve spondilit, hepatosplenomegali, epididimoorşit; tanıda kan kültürü ve serolojik testler (**Rose Bengal**, **standart tüp aglütinasyonu — Wright**, Coombs'lu aglütinasyon) |
 | **Francisella tularensis** | Kültürü zor, laboratuvar enfeksiyon riski yüksek | **Tularemi**; ülkemizde özellikle **kontamine su** ile bulaşan **orofaringeal** form (farenjit + belirgin servikal lenfadenopati) ön plandadır; kemirgenler, keneler |
 
-:::ornek Örnek 2 — Vaka (gram negatif)
+:::ornek Örnek 3 — Vaka (gram negatif)
 Kırk beş yaşında, hayvancılıkla uğraşan bir erkek; üç haftadır süren, akşamları yükselen ateş, aşırı terleme, halsizlik ve bel ağrısı ile başvuruyor. Evde üretilen taze peyniri sık tükettiğini belirtiyor. Muayenede hepatosplenomegali ve sağ sakroiliak eklemde hassasiyet saptanıyor.
 
 Bu hastada en olası etken ve tanıda kullanılan bir test aşağıdakilerden hangisinde doğru verilmiştir?
@@ -226,6 +254,8 @@ E) Francisella tularensis — optokin duyarlılığı
 ---
 **Pastörize edilmemiş süt ürünleri** tüketimi, hayvancılıkla uğraşma, **dalgalı ve gece terlemeli ateş**, hepatosplenomegali ve **sakroiliit**, **brusellozun** tipik tablosudur. Tanıda kan kültürü ile birlikte **Rose Bengal** (tarama) ve **standart tüp aglütinasyonu (Wright)** gibi serolojik testler kullanılır. Weil-Felix testi riketsiyalar için kullanılan eski bir testtir (A). CAMP testi B grubu streptokoku tanımlar (C). Rose Bengal testi tüberküloz için değil bruselloz içindir (D). Optokin duyarlılığı S. pneumoniae'ye özgüdür (E). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Gram negatif vakalarda bulaş öyküsü belirleyicidir: pastörize edilmemiş süt ve hayvancılık = Brucella, kontamine su = Vibrio cholerae, klimalı ortam ve su sistemleri = Legionella.
 
 ## 6. Mikobakteriler, Spiroketler ve Hücre İçi Bakteriler
 
@@ -266,6 +296,8 @@ E) Francisella tularensis — optokin duyarlılığı
 - **Akut romatizmal ateş yalnızca farenjit sonrası**, **glomerülonefrit ise hem farenjit hem deri enfeksiyonu (impetigo) sonrası** gelişebilir.
 - **Optokin** S. pneumoniae'yi (duyarlı) viridans streptokoklardan (dirençli); **basitrasin** A grubunu (duyarlı) B grubundan (dirençli); **novobiyosin** S. epidermidis'i (duyarlı) S. saprophyticus'tan (dirençli) ayırır. Hangi testin hangi ikiliyi ayırdığını karıştırmayın.
 :::
+
+**Sınav ipucu:** Mikobakteri ve spiroket sorularında boyama ve tanı yöntemleri (aside dirençli boyama, karanlık alan mikroskopisi, treponemal ve nontreponemal testler) eşleştirme biçiminde sorulur.
 
 ## 7. Viroloji
 
@@ -368,7 +400,7 @@ Tanıda tarama için **dördüncü kuşak testler** (p24 antijeni + HIV-1/2 anti
 
 Kural olarak: **yalnızca anti-HBs pozitif** → aşılı; **anti-HBs + anti-HBc IgG pozitif** → geçirilmiş ve iyileşmiş enfeksiyon; **HBsAg + anti-HBc IgM** → akut enfeksiyon; **HBsAg + anti-HBc IgG, 6 aydan uzun** → kronik enfeksiyon.
 
-:::ornek Örnek 3 — Seroloji (hepatit B)
+:::ornek Örnek 4 — Seroloji (hepatit B)
 Sağlık çalışanı olarak işe başlayacak bir kişinin tarama testlerinde HBsAg negatif, anti-HBs pozitif, anti-HBc IgG negatif, anti-HBc IgM negatif bulunuyor.
 
 Bu sonuçların en olası yorumu aşağıdakilerden hangisidir?
@@ -381,6 +413,8 @@ E) Geçirilmiş ve iyileşmiş doğal enfeksiyon
 ---
 Hepatit B aşısı yalnızca **HBsAg proteinini** içerir; bu nedenle aşılı kişide **yalnızca anti-HBs** oluşur, **anti-HBc oluşmaz**. Doğal enfeksiyonu geçirip iyileşen kişide ise anti-HBs ile birlikte **anti-HBc IgG** de pozitiftir (E). Akut enfeksiyonda HBsAg ve anti-HBc IgM (A), kronik taşıyıcılıkta HBsAg ve anti-HBc IgG (B), pencere döneminde ise yalnızca **anti-HBc IgM** (C) pozitiftir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Hepatit B serolojisinde anti-HBc'nin yalnız doğal enfeksiyonda oluştuğunu hatırlayın; aşılı kişide yalnız anti-HBs pozitiftir.
 
 ## 8. Klinikte Önemli Mantar ve Parazitlere Kısa Bakış
 
@@ -410,6 +444,20 @@ Hepatit B aşısı yalnızca **HBsAg proteinini** içerir; bu nedenle aşılı k
 | Taenia solium | Az pişmiş domuz eti (bağırsak teniyazisi); yumurtaların alınması | **Nörosistiserkoz** — endemik bölgelerde edinsel epilepsinin önemli nedeni |
 
 Helmint enfeksiyonlarında bağışıklık yanıtı **Th2, IgE ve eozinofil** ağırlıklıdır; dokuya invazyon yapan helmintler belirgin **eozinofili** yapar.
+
+:::ornek Örnek 5 — Kavram eşleştirme
+Aşağıdaki mikroorganizma – laboratuvar ya da klinik özellik eşleştirmelerinden hangisi **yanlıştır?**
+
+A) Cryptococcus neoformans – BOS'ta çini mürekkebiyle görülen kapsül
+B) Candida albicans – 37 °C'de serumda germ tüp oluşturma
+C) Mucorales – septasız, geniş ve dik açıyla dallanan hifler
+D) Aspergillus fumigatus – kültürde üretilemeyip gümüş boyamayla tanınma
+E) Enterobius vermicularis – tanıda selofan bant yöntemi
+---
+Kültürde üretilemeyen ve gümüş boyama, immünfloresan ya da PCR ile tanınan mantar **Pneumocystis jirovecii**'dir. Aspergillus fumigatus ise **septalı, dar açılı (yaklaşık 45°) dallanan hifleriyle** tanınır ve kültürde üretilebilir. Diğer eşleştirmeler doğrudur: Cryptococcus kapsülü çini mürekkebiyle (A), Candida germ tüple (B), Mucorales septasız ve dik açılı hiflerle (C), Enterobius ise selofan bant yöntemiyle (E) tanınır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Mantar sorularında hif yapısı (septalı-dar açı = Aspergillus; septasız-dik açı = Mucorales) ve risk grubu (diyabetik ketoasidoz, nötropeni, AIDS) birlikte değerlendirilir.
 
 ## 9. Temel İmmünoloji
 
@@ -510,7 +558,7 @@ Saf polisakkarit aşılar **T hücresinden bağımsız** antijenlerdir; özellik
 
 Tip II ile tip III arasındaki temel fark, **antijenin yeridir**: tip II'de antijen hücreye ya da dokuya **sabittir**; tip III'te antijen dolaşımdadır ve **kompleksler** sonradan bir yerde birikir. Tip I, II ve III antikor aracılıdır; **tip IV tek T hücre aracılı** reaksiyondur. Tip IV reaksiyonlar antikor ya da serumla aktarılamaz, ancak T hücreleriyle aktarılabilir.
 
-:::ornek Örnek 4 — Vaka (aşırı duyarlılık)
+:::ornek Örnek 6 — Vaka (aşırı duyarlılık)
 Yılan sokması nedeniyle at serumundan elde edilmiş antivenom uygulanan bir hastada, yaklaşık 10 gün sonra ateş, yaygın ürtikeryal döküntü, eklem ağrıları ve lenfadenopati gelişiyor. İdrar tetkikinde proteinüri saptanıyor, serum kompleman düzeyleri düşük bulunuyor.
 
 Bu tablonun mekanizması aşağıdakilerden hangisidir?
@@ -548,9 +596,11 @@ Yabancı serum proteinlerine karşı birkaç gün içinde antikorlar oluşur; do
 - Selektif IgA eksikliği olan hastada kan ürünü transfüzyonunda **anafilaksi** gelişebilir; bu hastalara yıkanmış ya da IgA eksik vericilerden ürünler tercih edilir.
 :::
 
+**Sınav ipucu:** Aşırı duyarlılık sorularında zamanlama ipucudur: dakikalar = tip I veya hiperakut rejeksiyon, günler sonra ateş-döküntü-artralji = tip III (serum hastalığı), 48–72 saat = tip IV.
+
 ## 10. Ek Çözümlü Örnekler
 
-:::ornek Örnek 5 — Vaka (gram pozitif)
+:::ornek Örnek 7 — Vaka (gram pozitif)
 Kırk günlük bir bebek ateş, beslenme güçlüğü ve bilinç değişikliği ile getiriliyor. BOS incelemesinde gram pozitif kısa basiller görülüyor. Kültürde üreyen bakterinin buzdolabı sıcaklığında üreyebildiği, mikroskopide "takla atma" tarzı hareket gösterdiği ve katalaz pozitif olduğu bildiriliyor. Anne, gebeliğinin son haftalarında pastörize edilmemiş peynir tükettiğini hatırlıyor.
 
 Bu bebekte tedavi seçimi açısından etkenin en önemli özelliği aşağıdakilerden hangisidir?
@@ -564,7 +614,7 @@ E) Kapsülü sayesinde vankomisine dirençli olması
 Yenidoğan menenjiti, **gram pozitif kısa basil**, **soğukta üreme**, **takla atma hareketi** ve **pastörize edilmemiş süt ürünleri** öyküsü **Listeria monocytogenes**'i gösterir. Listeria **sefalosporinlere doğal olarak dirençlidir**; bu nedenle yenidoğan ve ileri yaştaki hastalarda ampirik menenjit tedavisine **ampisilin** eklenir. Listeria'nın tedavideki temel ilacı ampisilin olduğundan A yanlıştır. Hücre duvarı olmayan bakteri Mycoplasma'dır (C). Aside dirençli boyama mikobakteriler ve Nocardia içindir (D). E seçeneğinin bilimsel dayanağı yoktur. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Vaka (immün yetmezlik)
+:::ornek Örnek 8 — Vaka (immün yetmezlik)
 On aylık bir erkek bebek, 6. aydan bu yana tekrarlayan pnömoni ve orta kulak iltihabı nedeniyle değerlendiriliyor. Muayenede tonsiller neredeyse hiç görülmüyor ve lenf nodları ele gelmiyor. Akım sitometride periferik kanda CD19⁺ B hücresi saptanmıyor, T hücre sayıları normal; serumda tüm immünoglobulin düzeyleri çok düşük. Dayısında benzer öykü var.
 
 Bu bebekte en olası tanı ve sorumlu defekt aşağıdakilerden hangisidir?
@@ -578,7 +628,7 @@ E) Hiper-IgM sendromu — CD40 ligandı eksikliği
 Erkek bebek, **dayıda benzer öykü** (X'e bağlı kalıtım), anneden gelen IgG'nin azaldığı **6. aydan sonra başlayan** tekrarlayan bakteriyel enfeksiyonlar, **B hücrelerinin yokluğu**, tüm Ig'lerin düşüklüğü ve **lenfoid dokuların hipoplazisi** **X'e bağlı agamaglobulinemiyi (Bruton)** gösterir; defekt **BTK** genindedir. DiGeorge'da T hücreleri azalır, hipokalsemi ve kalp anomalisi beklenir (A). Selektif IgA eksikliğinde yalnızca IgA düşüktür (B). Kronik granülomatöz hastalıkta Ig'ler normal ya da yüksektir (D). Hiper-IgM sendromunda B hücreleri vardır ve IgM normal ya da yüksektir (E). **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Kavram (viroloji)
+:::ornek Örnek 9 — Kavram (viroloji)
 Aşağıdaki virüs–özellik eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Parvovirüs B19 — tek zincirli DNA virüsü; orak hücre anemisinde aplastik kriz
@@ -590,7 +640,7 @@ E) Hepatit B — tek zincirli RNA virüsü; fekal-oral bulaş
 Hepatit B, **Hepadnaviridae** ailesinden kısmen çift zincirli dairesel **DNA** genomu taşıyan bir virüstür ve **kan, cinsel temas ve perinatal** yolla bulaşır. Fekal-oral bulaşan hepatit virüsleri **hepatit A ve E**'dir. Diğer eşleştirmelerin tümü doğrudur: Parvovirüs B19 tek zincirli DNA taşır ve eritroid öncülleri hedefler (A); rotavirüs Reoviridae ailesinin çift zincirli, segmentli RNA virüsüdür (B); influenza A'nın segmentli genomu yeniden karışmaya olanak tanır (C); hepatit D zarfı için HBsAg'ye muhtaçtır (D). **Doğru cevap: E.**
 :::
 
-:::ornek Örnek 8 — Mekanizma (immünoloji)
+:::ornek Örnek 10 — Mekanizma (immünoloji)
 Böbrek nakli yapılan bir hastada, damar anastomozları tamamlanıp kan akımı başlatıldıktan sonraki dakikalar içinde böbreğin morarıp yumuşadığı görülüyor. Biyopside yaygın damar içi tromboz ve nötrofil infiltrasyonu saptanıyor.
 
 Bu tablonun mekanizması aşağıdakilerden hangisidir?
@@ -603,6 +653,8 @@ E) IgE aracılı mast hücresi degranülasyonu
 ---
 Kan akımının başlamasından **dakikalar** sonra gelişen greft kaybı **hiperakut rejeksiyondur**. Alıcıda **önceden oluşmuş antikorlar** (ABO uyumsuzluğu, önceki transfüzyon, gebelik ya da nakil sonrası oluşan anti-HLA antikorları) greft endoteline bağlanır, komplemanı aktive eder ve yaygın tromboza yol açar; mekanizma tip II aşırı duyarlılıkla uyumludur. Nakil öncesi **çapraz uygunluk (crossmatch) testi** bu durumu önlemeye yöneliktir. A seçeneği graft-versus-host hastalığını, C akut hücresel rejeksiyonu, D kronik rejeksiyonu tanımlar; E ise anafilaksi mekanizmasıdır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Bu bölümdeki vakalar konu bölümlerindeki ayırt edici bulguları birleştirir; her vakada yaş, öykü ve laboratuvar bulgusunu ayrı ayrı not edip tek tanıda buluşturun.
 
 ## 11. Özet Tablo
 
@@ -622,6 +674,8 @@ Kan akımının başlamasından **dakikalar** sonra gelişen greft kaybı **hipe
 | Ig | IgG plasenta ve serumda en fazla; IgM ilk yanıt, pentamer; IgA mukoza ve süt; IgE mast hücresi |
 | Aşırı duyarlılık | I IgE; II hücreye sabit antijen (transfüzyon); III immün kompleks (serum hastalığı); IV T hücre (PPD, kontakt dermatit) |
 
+**Sınav ipucu:** Özet tablodaki "en sık" ve "tipik" eşleşmeler doğrudan bilgi sorularının kaynağıdır; tablo satırlarını iki yönlü (etkenden bulguya, bulgudan etkene) çalışın.
+
 ## 12. Akılda Kalsın
 
 :::akilda Akılda kalsın
@@ -633,6 +687,8 @@ Kan akımının başlamasından **dakikalar** sonra gelişen greft kaybı **hipe
 - **Aşırı duyarlılık "ACID":** **A**nafilaktik (I), **C**itotoksik (II), **I**mmün kompleks (III), **D**elayed — gecikmiş (IV).
 - **İmmünoglobulin "en"leri:** Plasenta ve serumda en çok G; ilk yanıt M; mukoza ve süt A; alerji ve parazit E.
 :::
+
+**Sınav ipucu:** Akılda kalsın kutusundaki kısa eşleşmeler sınav öncesi son tekrar için idealdir; özellikle istisnaları (ör. Listeria'nın sefalosporine doğal direnci) gözden geçirin.
 
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
@@ -650,6 +706,8 @@ Kan akımının başlamasından **dakikalar** sonra gelişen greft kaybı **hipe
 - "**En sık**" bilgilerini ayrı bir listede toplayın: İYE (E. coli), toplum kökenli pnömoni (S. pneumoniae), konjenital viral enfeksiyon (CMV), primer immün yetmezlik (selektif IgA eksikliği), bebeklerde bronşiyolit (RSV), soğuk algınlığı (rinovirüs).
 - Ülkemizde endemik ya da halk sağlığı açısından önemli enfeksiyonlara (bruselloz, KKKA, kist hidatik, tularemi, tüberküloz) ayrıca önem verin; bu konular hem temel hem klinik bilimler sorularında öne çıkar.
 - DUS adayları için **ağız florası** (S. mutans ve diş çürüğü, viridans streptokoklar ve endokardit), **Actinomyces**, **HSV-1** ve **kandidiyaz** konularına ek ağırlık verin.
+
+**Sınav ipucu:** "Yanlıştır" köklü eşleştirme sorularında her seçeneği ayrı bir doğru-yanlış sorusu gibi değerlendirin; bir seçenekte etken doğru, özellik başka bir etkene ait olabilir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, TUS ve DUS Temel Tıp Bilimleri mikrobiyoloji ve immünoloji kapsamı esas alınarak, standart mikrobiyoloji ve immünoloji ders kitaplarındaki (ör. Murray Tıbbi Mikrobiyoloji, Jawetz Tıbbi Mikrobiyoloji, Abbas Temel İmmünoloji) genel kabul görmüş bilgiler doğrultusunda özgün olarak hazırlanmıştır. Virüs ve bakteri sınıflamasında son yıllarda bazı aile ve cins adları değişmiştir (ör. Clostridioides difficile, bunyavirüslerin yeni aileleri, kızamıkçık virüsünün ayrı aileye alınması); sınavlarda klasik adlar da kullanılabilir. Tedaviye ilişkin bilgiler (ör. C. difficile tedavisi) kılavuzların güncellenmesiyle değişebilir; güncel ulusal ve uluslararası kılavuzlar esas alınmalıdır. CD4 eşik değerleri ve sıklıklar yaklaşık değerlerdir.

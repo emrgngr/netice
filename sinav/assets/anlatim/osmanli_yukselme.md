@@ -20,6 +20,8 @@ Bu konuda başarılı olmak için her padişahın **dış politika yönünü** b
 | Kanuni Sultan Süleyman | Her yönde | Orta Avrupa, Akdeniz, Irak, Hint Okyanusu |
 | II. Selim (Sokullu) | Deniz ve ticaret yolları | Kıbrıs, kanal projeleri, Kuzey Afrika |
 
+**Sınav ipucu:** Dönem adlandırması sorularında "yükselme" teriminin geleneksel, "dünya gücü" ifadesinin ise güncel öğretim programındaki kullanım olduğunu bilin; tarih sınırları kaynaklara göre değişebilir.
+
 ## 2. Dönemin Dünyası: Osmanlı'yı Etkileyen Gelişmeler
 
 Osmanlı'nın yükselişi, Avrupa'da derin dönüşümlerin yaşandığı bir döneme denk gelir. Sınavlarda bu gelişmelerin **Osmanlı'ya etkileri** sıkça sorulur:
@@ -30,6 +32,8 @@ Osmanlı'nın yükselişi, Avrupa'da derin dönüşümlerin yaşandığı bir d�
 | Rönesans | Bilim, sanat ve düşüncede yeniden doğuş | Osmanlı, uzun süre bu gelişmelerin dışında kaldı; ilerleyen yüzyıllarda Avrupa ile arasındaki bilimsel ve teknik fark açıldı |
 | Reform | Hristiyanlıkta Katolik-Protestan ayrılığı | Avrupa'nın **mezhep olarak bölünmesi**, Osmanlı'ya karşı ortak bir Haçlı ittifakını zorlaştırdı; Osmanlı, Habsburglara karşı Protestanları destekledi |
 | Habsburg-Fransa rekabeti | Avrupa'da üstünlük mücadelesi | Osmanlı, Fransa'yı destekleyerek Avrupa'nın birleşmesini engelledi; Fransa'ya kapitülasyonlar verildi |
+
+**Sınav ipucu:** Rönesans, Reform ve Coğrafi Keşifler sorularında Osmanlı'ya etkisi sorulur: Reform'un Avrupa'yı bölmesi olumlu, Keşiflerin ticaret yollarını değiştirmesi uzun vadede olumsuz etkidir.
 
 ## 3. Fatih Sultan Mehmet Dönemi (1451–1481)
 
@@ -118,6 +122,8 @@ E) Bizans İmparatorluğu'nu yeniden kurmak
 Katolik ve Ortodoks kiliseleri arasındaki ayrılığı korumak, Avrupa'nın Osmanlı'ya karşı birleşmesini zorlaştırıyordu. Patrikhanenin Osmanlı himayesine alınması, Ortodoksların Katolik dünyayla birleşmesini önleyerek **Haçlı ittifakı ihtimalini** azaltmayı amaçlıyordu. Aynı zamanda istimalet politikasının bir devamıdır. B (1517), C ve D bu uygulamayla ilgisizdir; E ise tam tersidir. **Doğru cevap: A.**
 :::
 
+**Sınav ipucu:** İstanbul'un fethinin sonuçları sorularında "Orta Çağ'ın kapanması" evrensel, "merkezî otoritenin güçlenmesi" ve "Çandarlı ailesinin etkisini yitirmesi" ise Osmanlı iç tarihi açısından sonuçtur; seçenekleri bu düzeylere göre ayırın.
+
 ## 4. II. Bayezid Dönemi (1481–1512)
 
 ### Cem Sultan olayı
@@ -137,6 +143,22 @@ Cem Sultan olayının en önemli sonucu, Avrupalıların Cem'i Osmanlı'ya karş
 | Şahkulu İsyanı (1511) | **Safevi** propagandasının etkisiyle Teke yöresinde çıktı; Safevi tehlikesinin boyutunu ortaya koydu |
 
 II. Bayezid'in son yıllarında şehzadeler arasındaki mücadeleyi, yeniçerilerin desteğini alan **Selim** kazandı ve babasını tahttan çekilmeye zorladı (1512). Bu olay, **yeniçerilerin padişah değişikliğinde etkili olduğu ilk örneklerden** biri olarak dikkat çeker.
+
+:::ornek Örnek 2 — Vaka / senaryo
+Bir tarih öğretmeni öğrencilerine şu durumu anlatıyor: "Bir padişah, tahtta hak iddia eden kardeşinin Avrupa'da bir Haçlı ordusunun başında sınırlarına gönderilebileceğinden çekindiği için yıllarca Batı'ya büyük bir sefer düzenlemedi; bunun yerine denizcilik ve doğu sınırlarıyla ilgilendi."
+
+Öğretmenin sözünü ettiği padişah ve durum aşağıdakilerin hangisinde doğru verilmiştir?
+
+A) Fatih Sultan Mehmet – Düzmece Mustafa olayı
+B) Yavuz Sultan Selim – Şahkulu İsyanı
+C) II. Bayezid – Cem Sultan olayı
+D) Kanuni Sultan Süleyman – Şehzade Mustafa olayı
+E) II. Selim – İnebahtı yenilgisi
+---
+Senaryodaki kardeş **Cem Sultan**, padişah ise **II. Bayezid**'dir. Cem'in Rodos Şövalyeleri aracılığıyla Avrupa'ya götürülmesi ve Avrupalılarca koz olarak kullanılması, II. Bayezid'in Batı'da çekingen bir politika izlemesinin temel nedenidir. Düzmece Mustafa (A) kuruluş döneminin, Şahkulu İsyanı (B) II. Bayezid döneminin sonunun ve Safevi propagandasının konusudur; ayrıca bir kardeş meselesi değildir. Şehzade Mustafa (D) Kanuni'nin oğludur. İnebahtı (E) bir deniz yenilgisidir; taht meselesiyle ilgisi yoktur. **Doğru cevap: C.**
+:::
+
+**Sınav ipucu:** II. Bayezid dönemi sorularında "Batı'da çekingen politika" ifadesi neredeyse her zaman Cem Sultan olayının sonucu olarak beklenir.
 
 ## 5. Yavuz Sultan Selim Dönemi (1512–1520)
 
@@ -185,7 +207,7 @@ Yavuz döneminde ayrıca **Barbaros Hayreddin**, Kuzey Afrika'daki **Cezayir**'i
 Yavuz dönemindeki dört savaşı karıştırmayın: **Çaldıran (1514) → Safeviler**, **Turnadağ (1515) → Dulkadiroğulları**, **Mercidabık (1516) ve Ridaniye (1517) → Memlükler.** "Akdeniz'in Türk gölü hâline gelmesi" Yavuz'un değil, Kanuni dönemindeki **Preveze**'nin (1538) sonucudur. Yavuz'un Mısır Seferi ile Akdeniz'in **doğusunda** egemenlik kurulmuştur, tamamında değil.
 :::
 
-:::ornek Örnek 2 — "Değildir" sorusu
+:::ornek Örnek 3 — "Değildir" sorusu
 Aşağıdakilerden hangisi Yavuz Sultan Selim'in Mısır Seferi'nin sonuçlarından biri **değildir?**
 
 A) Halifeliğin Osmanlı'ya geçmesi
@@ -196,6 +218,8 @@ E) Akdeniz'in bir Türk gölü hâline gelmesi
 ---
 A, B, C ve D seçenekleri Mercidabık ve Ridaniye zaferleriyle Memlüklerin yıkılmasının doğrudan sonuçlarıdır. Akdeniz'in Türk gölü hâline gelmesi ise Barbaros Hayreddin Paşa'nın kazandığı **Preveze Deniz Savaşı**'nın (1538, Kanuni dönemi) sonucudur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Yavuz sorularında doğu siyaseti (Çaldıran, Turnadağ, Mısır) ağırlıklıdır; "Akdeniz'in Türk gölü olması" ise Kanuni dönemi ve Preveze ile ilgilidir.
 
 ## 6. Kanuni Sultan Süleyman Dönemi (1520–1566)
 
@@ -255,7 +279,7 @@ Fransa'ya kapitülasyon verilmesinin nedenleri:
 
 Kapitülasyonlar, Osmanlı'nın güçlü olduğu bu dönemde padişahın **tek taraflı bir lütfu** olarak verilmiştir ve her padişah değişikliğinde yenilenmesi gerekirdi. Devletin zayıfladığı XVIII. ve XIX. yüzyıllarda ise kapitülasyonlar sürekli hâle gelmiş ve Osmanlı ekonomisine ağır zararlar vermiştir.
 
-:::ornek Örnek 3 — "Yoktur" sorusu
+:::ornek Örnek 4 — "Yoktur" sorusu
 Kanuni Sultan Süleyman'ın Fransa ile yakınlaşmasının ve bu devlete ayrıcalıklar tanımasının nedenleri arasında aşağıdakilerden hangisi **yoktur?**
 
 A) Habsburglara karşı Fransa'yı desteklemek
@@ -271,6 +295,8 @@ Fransa Osmanlı'ya vergi ödememiştir; Osmanlı'nın Fransa ile yakınlaşması
 
 - Kanunnameler ile devlet düzeni yeniden düzenlendi. Bu çalışmalarda **Şeyhülislam Ebussuud Efendi**, şer'i hukuk ile örfi hukukun uyumunu sağlayan fetvalarıyla etkili oldu.
 - Dönemin sonlarında şehzadeler **Mustafa** ve **Bayezid**'in ölümüyle sonuçlanan olaylar, taht meselesinin devlet için hâlâ ciddi bir sorun olduğunu gösterdi.
+
+**Sınav ipucu:** Kanuni dönemi sorularında cepheleri ayırın: Orta Avrupa (Mohaç, Viyana), Doğu (Safevi), Akdeniz (Preveze), Hint Okyanusu (Portekiz) ve Fransa ilişkileri ayrı soru başlıklarıdır.
 
 ## 7. II. Selim Dönemi ve Sokullu Mehmet Paşa (1566–1579)
 
@@ -299,6 +325,20 @@ Sokullu Mehmet Paşa'nın 1579'da öldürülmesiyle geleneksel dönemlendirmeye 
 **Preveze (1538)** ile **İnebahtı (1571)** birbirinin tersidir: Preveze Barbaros'un **zaferi**, İnebahtı ise Osmanlı donanmasının **ilk büyük yenilgisidir.** İnebahtı'yı Çeşme (1770), Navarin (1827) veya Sinop (1853) baskınlarıyla karıştırmayın; bunlar çok daha sonraki dönemlere aittir. Ayrıca **Kıbrıs** Kanuni değil, **II. Selim** döneminde alınmıştır; **Malta** ise hiç alınamamıştır.
 :::
 
+:::ornek Örnek 5 — Olumsuz kök (tablo yorumu)
+Sokullu Mehmet Paşa'nın kanal projelerine ilişkin tablodaki bilgilerden hareketle aşağıdaki yargılardan hangisine **ulaşılamaz?**
+
+A) Projeler ticaret yollarının denetlenmesine yöneliktir.
+B) Don-Volga Kanalı Safevilere karşı stratejik bir amaç da taşımaktadır.
+C) Süveyş Kanalı projesi Portekiz'e karşı mücadeleyle ilişkilidir.
+D) Projelerin tamamı Sokullu'nun sağlığında başarıyla tamamlanmıştır.
+E) Marmara-Karadeniz Kanalı İstanbul'un iaşesini kolaylaştırmaya yöneliktir.
+---
+Tabloda Don-Volga çalışmalarının yarım kaldığı, Süveyş ve Marmara-Karadeniz kanallarının ise gerçekleştirilemediği belirtilmiştir; bu nedenle projelerin tamamlandığı yargısına **ulaşılamaz.** A, projelerin ortak amacıdır. B, Safevileri kuzeyden kuşatma amacıyla; C, donanmayı Hint Okyanusu'na hızla ulaştırma amacıyla; E ise kereste ve erzak taşımacılığıyla tabloda doğrudan desteklenir. "Ulaşılamaz" kökünde, tabloda karşılığı bulunmayan ya da tabloyla çelişen seçeneği arayın. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Kıbrıs'ın fethi ve İnebahtı II. Selim dönemine aittir; "bir kış içinde yeni donanma kurulması" ifadesi ekonomik gücün sürdüğünü gösteren yorum sorularında kullanılır.
+
 ## 8. Yükselişin Nedenleri ve Değerlendirme
 
 Osmanlı'nın bu dönemde dünya gücü hâline gelmesinin nedenleri şöyle özetlenebilir:
@@ -311,6 +351,28 @@ Osmanlı'nın bu dönemde dünya gücü hâline gelmesinin nedenleri şöyle öz
 - Ticaret yollarının ve zengin eyaletlerin (Mısır, Suriye) gelirleri.
 
 Bununla birlikte dönemin sonunda bazı olumsuz eğilimler de ortaya çıkmaya başlamıştı: Coğrafi Keşiflerin ticaret gelirlerini azaltması, Hint Okyanusu'ndaki başarısızlık, padişahların seferlere bizzat katılmamaya başlaması ve şehzadelerin sancağa çıkma geleneğinin zayıflaması gibi.
+
+:::ornek Örnek 6 — Öncüllü sınıflandırma
+Aşağıdakilerden hangileri, yükselme döneminin sonunda ortaya çıkmaya başlayan **olumsuz eğilimler** arasında gösterilebilir?
+
+I. Coğrafi Keşifler nedeniyle ticaret gelirlerinin azalmaya başlaması
+
+II. Tımar sistemi sayesinde hazineye yük olmadan atlı ordu beslenmesi
+
+III. Padişahların seferlere bizzat katılmamaya başlaması
+
+IV. Avrupa'nın mezhep rekabetleriyle bölünmüş olması
+
+A) I ve II
+B) II ve IV
+C) III ve IV
+D) I, II ve IV
+E) I ve III
+---
+Ticaret gelirlerinin azalması (I) ve padişahların seferlere katılmamaya başlaması (III), dönemin sonunda görülen olumsuz eğilimlerdendir. Tımar sisteminin işlemesi (II) ve Avrupa'nın bölünmüşlüğü (IV) ise Osmanlı'nın yükselişini **kolaylaştıran** nedenlerdir. Bu soru tipinde öncülleri önce "yükselişin nedeni" ve "duraklamanın habercisi" diye iki gruba ayırmak hatayı önler. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Yükselişin nedenleri sorularında iç etkenler (merkezî otorite, tımar, Kapıkulu, istimalet) ile dış etkenler (Avrupa'nın bölünmüşlüğü) birlikte verilebilir; "dış etken" istenirse yalnız Avrupa'daki durumu seçin.
 
 ## 9. Dönemin Bilim, Sanat ve Kültür İnsanları
 
@@ -325,7 +387,7 @@ Bununla birlikte dönemin sonunda bazı olumsuz eğilimler de ortaya çıkmaya b
 | Fuzuli | Divan şiiri | Bağdat'ta yaşadı; Leyla ile Mecnun mesnevisi |
 | Ebussuud Efendi | Hukuk | Kanuni dönemi şeyhülislamı |
 
-:::ornek Örnek 4 — Eşleştirme
+:::ornek Örnek 7 — Eşleştirme
 Mimar Sinan'ın "çıraklık, kalfalık ve ustalık eserim" dediği yapılar sırasıyla aşağıdakilerin hangisinde doğru olarak verilmiştir?
 
 A) Süleymaniye – Şehzade – Selimiye
@@ -337,7 +399,7 @@ E) Süleymaniye – Selimiye – Şehzade
 Mimar Sinan; İstanbul'daki **Şehzade Camii**'ni çıraklık, **Süleymaniye Camii**'ni kalfalık, Edirne'deki **Selimiye Camii**'ni ise ustalık eseri olarak nitelendirmiştir. Akılda tutmak için yapıların sırasının alfabetik değil, Sinan'ın mesleki olgunlaşmasını yansıttığını ve en büyük kubbenin Selimiye'de olduğunu hatırlayın. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 5 — Neden-sonuç
+:::ornek Örnek 8 — Neden-sonuç
 Avrupa'da Katolik ve Protestanlar arasındaki mezhep ayrılığının derinleşmesi, Osmanlı Devleti açısından olumlu bir gelişme olarak değerlendirilmiştir.
 
 Bunun temel nedeni aşağıdakilerden hangisidir?
@@ -351,7 +413,7 @@ E) Kapitülasyonların kaldırılması
 Reform hareketleri Avrupa'yı mezhep temelinde böldü ve Habsburgların Hristiyan dünyasını Osmanlı'ya karşı birleştirmesini zorlaştırdı. Bu nedenle Osmanlı, Habsburglara karşı Protestanları desteklemiştir. A, C, D ve E tarihsel olarak yanlıştır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Öncüllü soru
+:::ornek Örnek 9 — Öncüllü soru
 Kanuni Sultan Süleyman dönemiyle ilgili,
 
 I. Preveze Deniz Savaşı kazanılmıştır.
@@ -368,6 +430,8 @@ E) I, II ve III
 ---
 Preveze (1538) ve Mohaç (1526) Kanuni dönemine aittir. Mercidabık (1516) ve Ridaniye (1517) ise Yavuz Sultan Selim döneminde yapılmıştır. Bu tür sorularda her öncülü önce padişaha, sonra yıla bağlamak hatayı önler. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bilim ve sanat eşleştirmelerinde Piri Reis (Kitab-ı Bahriye), Seydi Ali Reis (Mir'atü'l-Memalik), Takiyüddin (rasathane) ve Mimar Sinan sık sorulan isimlerdir.
 
 ## 10. Özet Tablo
 
@@ -401,6 +465,8 @@ Yönleri hatırlayın: **Fatih = Batı + İstanbul**, **Bayezid = Cem yüzünden
 Deniz üçlüsü: **Preveze kazandırdı**, **Cerbe pekiştirdi**, **İnebahtı yaktı ama Osmanlı bir kışta yeniden yaptı.**
 :::
 
+**Sınav ipucu:** Özet tablodaki padişah – olay eşleştirmeleri doğrudan bilgi sorularının kaynağıdır; özellikle Yavuz (Mısır) ile Kanuni (Mohaç, Preveze) olaylarının karıştırıldığı seçeneklere dikkat edin.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -411,7 +477,7 @@ Deniz üçlüsü: **Preveze kazandırdı**, **Cerbe pekiştirdi**, **İnebahtı 
 4. **Avrupa'daki gelişmelerin etkisi:** Coğrafi Keşifler (gümrük gelirlerinin azalması), Reform (Avrupa'nın bölünmesi), Rönesans (Osmanlı'nın bu süreçte geri kalması).
 5. **Kültür soruları:** Piri Reis, Seydi Ali Reis, Mimar Sinan, Baki, Ali Kuşçu, Ebussuud Efendi eşleştirmeleri.
 
-:::ornek Örnek 7 — Yorum
+:::ornek Örnek 10 — Yorum
 1533 İstanbul Antlaşması'na göre Avusturya arşidükü protokolde Osmanlı padişahına değil, Osmanlı sadrazamına denk sayılmıştır.
 
 Bu durum aşağıdakilerden hangisini **gösterir?**
@@ -430,6 +496,8 @@ Bir hükümdarın protokolde karşı tarafın hükümdarına değil, onun veziri
 - Bir dünya haritası üzerinde Osmanlı'nın 1453, 1520 ve 1566'daki yaklaşık sınırlarını üç renkle işaretleyin; Yavuz'un güneye-doğuya, Kanuni'nin batıya ve denizlere yöneldiğini görsel olarak kavrayın.
 - Kara ve deniz savaşlarını iki ayrı zaman şeridinde çalışın: Kara: İstanbul → Otlukbeli → Çaldıran → Turnadağ → Mercidabık → Ridaniye → Mohaç → Viyana → Zigetvar. Deniz: Rodos → Preveze → Trablusgarp → Cerbe → Malta → Sakız → Kıbrıs → İnebahtı → Tunus.
 - Bu dönemin devlet teşkilatı, toprak sistemi ve sosyal yapısı **Osmanlı medeniyeti** konusunda ayrıntılı olarak işlenir; yükselişin nedenlerini o konudaki kurumlarla birlikte tekrar edin.
+
+**Sınav ipucu:** Protokol, unvan ve antlaşma maddesi verilen yorum sorularında doğru cevap çoğunlukla iki devlet arasındaki güç dengesini anlatır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Tarih Dersi Öğretim Programı'nın "Dünya gücü Osmanlı" dönemine ilişkin kazanımları ile KPSS Genel Kültür–Tarih kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Yükselme döneminin bitiş tarihi (1566, 1579 veya XVI. yüzyıl sonu), kapitülasyonların verildiği tarih ve bazı seferlerin yılları kaynaklara göre farklılık gösterebilir; sınavlarda yaygın kabul gören tarihler esas alınmıştır.

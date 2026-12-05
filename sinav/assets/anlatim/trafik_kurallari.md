@@ -34,6 +34,8 @@ KTK'nin tanımlar maddesi (m. 3) birçok kavramı açıklar. Soruların doğru a
 
 Geçiş **hakkı** ile geçiş **üstünlüğü** sıkça karıştırılır. Hak, kavşakta hangi aracın önce geçeceğini belirleyen genel bir kuraldır; üstünlük ise yalnızca belirli araçlara, görev sırasında ve ışıklı-sesli uyarıyı kullanmaları şartıyla tanınan **özel** bir ayrıcalıktır.
 
+**Sınav ipucu:** Kavram sorularında geçiş hakkı ile geçiş üstünlüğünü ayırın: hak herkes için geçerli genel kuraldır; üstünlük yalnız görevdeki ve ışıklı-sesli uyarı kullanan araçlara tanınır.
+
 ## 2. Sürücü Belgesi, Aday Sürücülük ve Araç Belgeleri
 
 Motorlu araç kullanabilmek için aracın sınıfına uygun **sürücü belgesi** gereklidir. Belge sınıfları araç türüne göre harflerle gösterilir: motosikletler için M, A1, A2, A; otomobil ve kamyonet için **B**; kamyon ve çekiciler için C1, C; otobüs ve minibüs için D1, D; römork çekenler için E ekli sınıflar (BE, CE vb.); traktör için F; iş makineleri için G sınıfı. Hususi otomobil kullanmak isteyen bir yetişkinin alacağı belge B sınıfıdır. Her sınıf için yaş, deneyim ve ehliyet sırası gibi şartlar yönetmelikte ayrıca düzenlenmiştir.
@@ -43,6 +45,8 @@ Motorlu araç kullanabilmek için aracın sınıfına uygun **sürücü belgesi*
 **Araçta bulundurulacak belgeler:** Sürücü araç kullanırken **sürücü belgesini** ve aracın **tescil belgesini** yanında bulundurmalı, aracın **zorunlu mali sorumluluk sigortası** (halk arasında trafik sigortası) yürürlükte olmalıdır. KTK m. 91 uyarınca motorlu araç işletenlerin bu sigortayı yaptırması zorunludur; sigorta, aracın üçüncü kişilere verdiği zararları teminat altına alır. Ayrıca araç **periyodik muayeneden** geçmiş olmalıdır.
 
 **Ceza puanı sistemi:** Trafik kurallarını ihlal edenlere idari para cezasının yanında ceza puanı da verilir (KTK m. 118). Belirli bir süre içinde puanların belirli bir sınırı aşması hâlinde sürücü belgesi geçici olarak geri alınır ve sürücü eğitime tabi tutulur. Ceza puanlarının ve para cezalarının tutarları değiştirilebildiğinden, güncel tutarlar için yürürlükteki mevzuat esas alınmalıdır.
+
+**Sınav ipucu:** Belge sorularında aday sürücülük süresinin 2 yıl olduğu ve zorunlu mali sorumluluk sigortasının üçüncü kişilere verilen zararları karşıladığı sık sorulur; ceza tutarları değişebileceğinden kavramı öğrenin.
 
 ## 3. Seyir Kuralları: Sağdan Gitme ve Şerit Kullanımı
 
@@ -55,6 +59,8 @@ Türkiye'de trafik **sağdan akar**. Sürücüler, taşıt yolunun sağ tarafın
 **Şerit değiştirme** sırası her zaman aynıdır: **Ayna kontrolü → sinyal → kör nokta kontrolü (omuz üstünden bakış) → güvenliyse şerit değiştirme → sinyali kapatma.** Sinyal vermek size hak doğurmaz; yalnızca niyetinizi bildirir. Şerit değiştirmeden önce hedef şeritteki aracın hızını ve mesafesini değerlendirmek sürücünün sorumluluğudur. Sürekli çizgi bulunan yerlerde şerit değiştirilmez.
 
 **Geri manevra** yalnızca kısa mesafede, zorunlu hâllerde ve çevre kontrol edilerek yapılır; gerekirse birinden yardım alınır. Otoyollarda, kavşaklarda, tünellerde, köprülerde ve görüşün yetersiz olduğu yerlerde geri gitmek yasaktır.
+
+**Sınav ipucu:** Şerit değiştirme sırası sorularında "ayna → sinyal → kör nokta → şerit değiştirme" sıralaması beklenir; sinyal vermenin hak doğurmadığını unutmayın.
 
 ## 4. Hız Kuralları
 
@@ -97,6 +103,8 @@ E) 80
 Kural: en az hızın yarısı kadar metre. 80 ÷ 2 = **40 m.** 80 m (E) hızın kendisi kadar mesafedir; daha fazla mesafe bırakmak yasak değildir ama soru "en az" değeri sormaktadır. Yağışlı havada 40 m'nin de yetmeyeceği, mesafenin artırılması gerektiği unutulmamalıdır. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Takip mesafesi sorularında hızın yarısını alın; "en az" ifadesi asgari değeri gösterir, kötü hava koşulunda bu mesafe artırılır.
+
 ## 5. Sollama (Öndeki Aracı Geçme)
 
 Sollama, trafik kazalarının en ağır sonuçlarını doğuran manevralardan biridir; çünkü kısa bir süre için karşı yön şeridi kullanılabilir ve kafa kafaya çarpışma riski doğar. KTK'nin geçme kurallarına ilişkin hükümleri (m. 54 ve devamı) bu nedenle ayrıntılıdır.
@@ -130,6 +138,26 @@ Kural olarak sağdan sollama yapılmaz. İstisna: Öndeki araç **sola döneceğ
 Sollama yasakları ezberlenirken "yasak olmayan" yer sorulduğunda şaşırılır. Görüşün yeterli olduğu, **kesik çizgili düz yol** sollamanın serbest olduğu tipik yerdir. Bir de "sağdan sollama hiçbir koşulda yapılamaz" ifadesi **yanlıştır**: Sola dönmek için sinyal verip sola yanaşmış aracın sağından geçmek kurallara uygundur.
 :::
 
+:::ornek Örnek 2 — Öncüllü soru
+Aşağıdaki geçme davranışlarından hangileri kurallara **uygundur?**
+
+I. Tepe üstüne yaklaşırken, yavaş giden bir traktörü sollamak
+
+II. Sola döneceğini sinyalle belirtip sola yanaşmış bir aracın sağından geçmek
+
+III. Öndeki araç başka bir aracı sollarken onu da sollamaya başlamak
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+I yanlıştır: Tepe üstlerinde ve tepeye yaklaşırken görüş yetersiz olduğundan sollama yasaktır; aracın yavaş gitmesi bu yasağı kaldırmaz. II doğrudur: Sola dönmek için sinyal verip sola yanaşmış aracın **sağından geçmek**, sağdan geçme yasağının kanunda kabul edilen istisnasıdır. III yanlıştır: İkinci sıradan sollama, karşı şeritte iki aracın aynı anda bulunmasına yol açtığı için yasaktır. Yalnız II kurala uygundur. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Sollama sorularında "yasak olmayan yer" sorulursa görüşün yeterli olduğu kesik çizgili düz yolu arayın; sağdan geçmenin tek istisnası sola dönmek için yanaşmış araçtır.
+
 ## 6. Kavşaklarda Geçiş Hakkı ve Dönüş Kuralları
 
 Kavşaklar, farklı yönlerden gelen akımların aynı alanı paylaştığı ve kazaların yoğunlaştığı noktalardır. KTK'nin kavşaklarda geçiş hakkına ilişkin hükümleri (m. 57) aşağıdaki mantıkla özetlenebilir. Önce şu soru sorulur: **Kavşakta görevli ya da ışık var mı?** Varsa onlara uyulur. Yoksa **levha var mı?** Varsa (DUR, YOL VER, ANA YOL) levhaya göre hareket edilir. Hiçbiri yoksa genel kurallar uygulanır.
@@ -150,7 +178,7 @@ Kavşaklar, farklı yönlerden gelen akımların aynı alanı paylaştığı ve 
 - **Sola dönüş:** Önceden sinyal verilir, iki yönlü yolda yolun ortasına yakın, çok şeritli yolda **en sol şeride** geçilir; karşıdan gelenlere yol verilerek dönülür. Dönüşte girilen yolun kendi şeridine girilir.
 - Dönüş yapılan yolda yaya geçidi varsa geçmekte olan yayalara yol verilir.
 
-:::ornek Örnek 2 — Geçiş hakkı
+:::ornek Örnek 3 — Geçiş hakkı
 Işık, görevli ve levha bulunmayan, eşit önemdeki iki yolun kesiştiği bir kavşağa aynı anda üç araç yaklaşmaktadır. K aracının sağından L aracı, L aracının sağından M aracı gelmektedir. M aracının sağından gelen başka araç yoktur.
 
 Kavşağa ilk girmesi gereken araç hangisidir?
@@ -168,6 +196,22 @@ Eşit yollarda **sağdan gelene yol verilir.** K, sağındaki L'ye; L de sağın
 
 İki aracın yan yana geçemeyeceği dar ve eğimli bir yolda karşılaşma olursa kural olarak **yokuş aşağı inen araç**, yokuş yukarı çıkan araca yol verir. Gerekçe: Yokuş yukarı duran ağır bir aracın yeniden kalkışı ve geri manevrası çok daha zor ve tehlikelidir. Eğimsiz dar yolda ise yol vermeye uygun yere (genişleme cebi) yakın olan sürücü durarak yol verir; levha varsa ("karşıdan gelene yol ver", "geçiş önceliği sizindir") levhaya uyulur.
 
+:::ornek Örnek 4 — Vaka / senaryo
+İki aracın yan yana geçemeyeceği dar ve eğimli bir dağ yolunda, yokuş aşağı inen bir otomobil ile yokuş yukarı çıkan yüklü bir kamyonet karşılaşmıştır. Bölgede bu durumu düzenleyen bir levha ya da görevli bulunmamaktadır.
+
+Bu durumda hangi davranış kurallara uygundur?
+
+A) Yokuş aşağı inen otomobil, yokuş yukarı çıkan kamyonete yol vermelidir.
+B) Yokuş yukarı çıkan kamyonet geri manevrayla yol açmalıdır.
+C) Daha hızlı olan araç önce geçmelidir.
+D) Sağdan gelen araç önce geçmelidir.
+E) Kornaya ilk basan sürücü geçiş hakkını kazanır.
+---
+Dar ve eğimli yolda kural olarak **yokuş aşağı inen araç**, yokuş yukarı çıkan araca yol verir; çünkü yokuş yukarı duran, özellikle yüklü bir aracın yeniden kalkışı ve geri manevrası çok daha zor ve tehlikelidir. B bu gerekçeye ters düşer. C ve E'nin mevzuatta karşılığı yoktur. D, eşit önemdeki yolların kavşaklarında uygulanan genel kuraldır; dar yolda karşılaşma durumuna uygulanmaz. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kavşak sorularında sıra şudur: görevli, ışık, levha, sonra genel kural; genel kuralda ana yol önceliklidir, eşit yollarda sağdan gelene, dönel kavşakta içerideki araca yol verilir.
+
 ## 7. Geçiş Üstünlüğü Olan Araçlar
 
 Görev hâlinde, **ışıklı ve sesli uyarı işaretlerini** birlikte kullanan ambulans, itfaiye, polis ve kanunda sayılan diğer araçlar geçiş üstünlüğüne sahiptir. Bu araçlarla karşılaşan sürücü:
@@ -177,6 +221,8 @@ Görev hâlinde, **ışıklı ve sesli uyarı işaretlerini** birlikte kullanan 
 - Kırmızı ışıkta beklerken arkadan ambulans gelirse **kavşaktaki trafiği kontrol ederek, güvenli biçimde** yer açar; panikle kavşağa dalmak yeni bir kazaya yol açabilir.
 - Bu araçları yakından takip ederek "arkalarından" trafikten kurtulmaya çalışamaz.
 - Çok şeritli yollarda ve tıkanık trafikte, araçlar şeritler arasında bir **geçiş koridoru** açacak şekilde kenarlara yanaşır; emniyet şeridi boş tutulur.
+
+**Sınav ipucu:** Geçiş üstünlüğü sorularında doğru davranış "sağa yanaşarak yol vermek" ve "güvenli biçimde yer açmak"tır; panikle kavşağa dalmak ya da aracı yakından izlemek yanlış seçeneklerdir.
 
 ## 8. Yayalar, Çocuklar ve Okul Taşıtları
 
@@ -189,6 +235,8 @@ Yaya, trafiğin en korunmasız kullanıcısıdır. Sürücüler:
 
 Yayalar için de kurallar vardır: Yaya yolu (kaldırım) varsa onu kullanırlar. **Kaldırımı olmayan yolda** yayalar taşıt yolunun **en solundan**, yani karşıdan gelen trafiği görecek şekilde yürür. Böylece kendilerine yaklaşan aracı görüp kaçınabilirler. Gece yürüyen yayaların açık renkli giysi veya yansıtıcı kullanması önerilir.
 
+**Sınav ipucu:** Yaya sorularında kaldırımsız yolda yayanın en soldan, karşıdan gelen trafiği görecek biçimde yürümesi sık sorulur; sürücünün yayayı korna ile acele ettirmesi her zaman yanlıştır.
+
 ## 9. Demiryolu Geçitleri
 
 - Demiryolu geçidine yaklaşırken hız azaltılır; geçide yaklaşırken ve geçit üzerinde **sollama yapılmaz**.
@@ -196,6 +244,8 @@ Yayalar için de kurallar vardır: Yaya yolu (kaldırım) varsa onu kullanırlar
 - Bariyersiz geçitte durup sağa sola bakılarak trenin gelmediğinden emin olunur; fasılalı kırmızı ışık veya DUR levhası varsa tam duruş yapılır.
 - Karşı tarafta aracın sığacağı boşluk yoksa geçide girilmez; araç asla rayların üzerinde bekletilmez.
 - **Araç geçit üzerinde arızalanırsa** önce **yolcular hızla indirilip güvenli yere alınır**; sonra araç geçitten uzaklaştırılmaya çalışılır ve tren gelme ihtimaline karşı uyarı yapılır, yetkililere haber verilir. Can güvenliği araçtan önce gelir.
+
+**Sınav ipucu:** Demiryolu geçidi arıza sorularında ilk adım yolcuların hızla indirilip güvenli yere alınmasıdır; can güvenliği her zaman araçtan önce gelir.
 
 ## 10. Duraklama ve Park Kuralları
 
@@ -213,7 +263,7 @@ Yasak mesafelerinin metre cinsinden ayrıntıları yönetmelikte düzenlenmişti
 
 **Eğimli yolda park:** Yokuş aşağı park edilen araçta **ön tekerlekler kaldırıma (yol kenarına) doğru** çevrilir; böylece araç kayarsa kaldırıma dayanıp durur. El freni çekilir, araç vitese (yokuş aşağıda geri vitese, yokuş yukarıda birinci vitese) alınır; otomatik vitesli araçta P konumu kullanılır. Kaldırım yoksa tekerlekler, araç kayarsa yol dışına doğru gidecek şekilde çevrilir.
 
-:::ornek Örnek 3 — Kavram
+:::ornek Örnek 5 — Kavram
 Aşağıdakilerden hangisi **park etmenin** tanımına uygundur?
 
 A) Kırmızı ışıkta beklemek
@@ -225,6 +275,8 @@ E) Arıza nedeniyle aracın yolda kalması
 Işıkta ve trafik nedeniyle durmak (A, B) trafiğin gereği olan **zorunlu duruştur**; ne duraklama ne park sayılır. Yolcu indirmek için kısa süre durmak (C) **duraklamadır**. Arıza nedeniyle yolda kalmak (E) zorunluluktan doğar. Park, aracın zorunluluk dışında duraklama süresini aşacak şekilde bırakılmasıdır. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Duraklama ve park sorularında zorunlu duruş (ışık, trafik, arıza), duraklama (kısa süreli indirme-bindirme) ve park (uzun süreli bırakma) ayrımını yapın.
+
 ## 11. Işıkların Kullanımı
 
 - **Yakını gösteren (kısa) far:** Gece karşı yönden araç gelirken, öndeki aracı yakından izlerken ve aydınlatılmış yerleşim yeri içinde kullanılır. Karşıdaki sürücünün gözünün kamaşması önlenir.
@@ -232,6 +284,8 @@ Işıkta ve trafik nedeniyle durmak (A, B) trafiğin gereği olan **zorunlu duru
 - **Tünel:** Tünel aydınlatılmış olsa bile **yakını gösteren farlar** yakılır; gözün karanlığa uyumu ve diğer sürücülerce görülme bunu gerektirir.
 - **Sis farı ve sis lambası:** Yalnızca görüşü önemli ölçüde azaltan **sis, kar ve yoğun yağışta** kullanılır. Açık havada kullanılan arka sis lambası, arkadaki sürücünün gözünü alır ve fren lambasıyla karıştırılabilir.
 - **Dörtlü ikaz (flaşör):** Arıza, kaza ya da ani tehlike durumunda diğer sürücüleri uyarmak için kullanılır; "her yere park etme izni" değildir.
+
+**Sınav ipucu:** Işık kullanımı sorularında tünelde aydınlatma olsa bile kısa farın yakıldığını, sis lambasının yalnız görüşü azaltan koşullarda kullanıldığını hatırlayın.
 
 ## 12. Emniyet Kemeri, Cep Telefonu ve Alkol
 
@@ -245,6 +299,8 @@ Işıkta ve trafik nedeniyle durmak (A, B) trafiğin gereği olan **zorunlu duru
 "Arka koltukta kemer takmak zorunlu değildir" yargısı **yanlıştır**: Kemer bulunan her koltukta kemer takılır. Aynı şekilde "0,50 promil sınırı tüm sürücüler için geçerlidir" yargısı da yanlıştır; bu sınır **hususi otomobil** sürücüleri içindir. Sınavda "herkes", "her zaman", "hiçbir koşulda" gibi kesin ifadeler taşıyan şıklara dikkat edin.
 :::
 
+**Sınav ipucu:** Kemer ve alkol sorularında kesin ifadelere dikkat edin: kemer arka koltukta da zorunludur; 0,50 promil sınırı yalnız hususi otomobil sürücüleri içindir.
+
 ## 13. Otoyol ve Bölünmüş Yol Kuralları
 
 Otoyollar yüksek hızlı, erişim kontrollü yollardır; buradaki hatalar ağır sonuç doğurur. Otoyolda:
@@ -256,9 +312,27 @@ Otoyollar yüksek hızlı, erişim kontrollü yollardır; buradaki hatalar ağı
 - Otoyola katılırken hızlanma şeridinde akışın hızına ulaşılır ve ana akıştaki araçlara yol verilerek katılınır; çıkışta yavaşlama şeridine erken geçilir.
 - Duraklamak ve park etmek (zorunlu hâller ve dinlenme tesisleri dışında) yasaktır.
 
+:::ornek Örnek 6 — Vaka / senaryo
+Otoyolda ilerleyen bir sürücü, gitmesi gereken şehrin çıkışını son anda fark etmiş ve çıkış ağzını geçmiştir.
+
+Sürücünün yapması gereken aşağıdakilerden hangisidir?
+
+A) Emniyet şeridinde durup geri giderek çıkışa dönmek
+B) Dörtlü ikaz lambasını yakıp emniyet şeridinden geri gitmek
+C) İlk uygun yerde U dönüşü yaparak çıkışa geri dönmek
+D) Emniyet şeridinde durup yardım istemek
+E) Yoluna devam ederek bir sonraki çıkışı kullanmak
+---
+Otoyolda **geri gitmek, U dönüşü yapmak ve karşı yöne geçmek yasaktır**; çıkışı kaçıran sürücü durmaz, geri gitmez ve **bir sonraki çıkışı** kullanır. A ve B'deki geri gitme, dörtlü ikaz yakılsa bile yasaktır ve arkadan yüksek hızla gelen araçlar için ölümcül risk oluşturur. C'deki U dönüşü yasaktır. D'de emniyet şeridi, arıza ve acil durum dışında amacı dışında kullanılmaktadır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Otoyol sorularında yasak davranışlar (geri gitme, U dönüşü, emniyet şeridinden ilerleme) ile doğru davranış (bir sonraki çıkışı kullanma) birlikte verilir.
+
 ## 14. Kötü Hava ve Gece Sürüşü
 
 Yağmur, kar, buz, sis ve gece; hem görüşü hem lastiklerin yol tutuşunu azaltır. Bu koşullarda sürücü **hızını azaltır, takip mesafesini artırır**, ani fren, ani hızlanma ve ani direksiyon hareketinden kaçınır. Yağmurun ilk dakikalarında yol yüzeyindeki toz ve yağ birikintisi suyla karışarak yolu özellikle kaygan hâle getirir. Su birikintilerinde yüksek hızla gitmek lastiğin yolla temasını kaybetmesine (su kızağı, "aquaplaning") yol açabilir; böyle bir durumda frene sertçe basılmaz, gaz yavaşça bırakılarak direksiyon düz tutulur.
+
+**Sınav ipucu:** Kötü hava sorularında doğru seçenek neredeyse her zaman "hızı azaltmak, takip mesafesini artırmak, ani hareketlerden kaçınmak" üçlüsünü içerir.
 
 ## 15. Arıza ve Kaza Anında Yapılacaklar
 
@@ -277,7 +351,7 @@ Trafik kazasına karışan sürücüler:
 
 Kazalarda kusurun belirlenmesinde KTK m. 84'te sayılan **asli kusur** hâlleri (kırmızı ışıkta geçme, şerit ihlali, arkadan çarpma, geçme yasağı olan yerde geçme, geçiş hakkına uymama, manevra kurallarına uymama, park edilmiş araca çarpma, kavşaklara geçiş önceliğine uymadan girme gibi) özellikle önemlidir; bu hâllerde sürücü kazada asli kusurlu sayılır.
 
-:::ornek Örnek 4 — Arıza
+:::ornek Örnek 7 — Arıza
 Şehirlerarası yolda ilerleyen bir otomobil arızalanarak yol kenarında kalmıştır.
 
 Sürücünün öncelikle yapması gerekenlerden biri aşağıdakilerden hangisidir?
@@ -291,6 +365,8 @@ E) Yolcuları araç içinde bekletip kapıları kilitlemek
 Arıza anında ilk iş, aracın diğer sürücülerce **zamanında fark edilmesini** sağlamaktır: dörtlü ikaz ve yansıtıcı üçgen. Arızayı aramak (A) güvenlik önlemi alındıktan sonra gelir. Aracı işaretlemeden bırakmak (B) ve uzun far kullanmak (C, karşıdan gelenlerin gözünü kamaştırır) yanlıştır. Yolcuların araçta bekletilmesi (E) arkadan çarpma riskine karşı uygun değildir. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Arıza ve kaza sorularında sıra güvenlik önlemi (dörtlü ikaz, üçgen), yardım çağırma (112) ve ilk yardım biçimindedir; arızayı aramak ya da aracı işaretsiz bırakmak ilk adım olamaz.
+
 ## 16. Yük ve Yolcu Taşıma
 
 - Araçta **tescil belgesinde yazılı yolcu sayısı** aşılamaz.
@@ -298,7 +374,7 @@ Arıza anında ilk iş, aracın diğer sürücülerce **zamanında fark edilmesi
 - Araçtan taşan uzun yüklerin uç kısmı gündüz kırmızı bez, gece kırmızı ışık veya yansıtıcı ile işaretlenir.
 - Kamyon kasasında yolcu taşımak, araç dışında (basamakta, kapıda) yolcu taşımak yasaktır.
 
-:::ornek Örnek 5 — Öncüller
+:::ornek Örnek 8 — Öncüller
 Işıksız ve görevlisiz bir kavşakla ilgili aşağıdaki ifadelerden hangileri doğrudur?
 
 I. Kavşağa yaklaşan sürücü hızını azaltır.
@@ -314,7 +390,7 @@ E) I, II ve III
 I doğrudur: Kavşağa yaklaşırken hız azaltmak genel kuraldır. II doğrudur: Eşit yollarda sağdan gelen önceliklidir. III yanlıştır: Kavşak içinde duraklamak da park etmek de yasaktır; çünkü kavşakta duran araç tüm akımları tıkar ve görüşü kapatır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Durum değerlendirme
+:::ornek Örnek 9 — Durum değerlendirme
 Bir sürücü yeşil ışıkta kavşağa girmek üzereyken, kavşağın sağ tarafından sireni ve tepe lambaları çalışan bir itfaiye aracının yaklaştığını fark ediyor.
 
 Sürücünün yapması gereken aşağıdakilerden hangisidir?
@@ -327,6 +403,8 @@ E) Sola yanaşarak kavşağın ortasında beklemelidir.
 ---
 Görev hâlinde ışıklı ve sesli işaret kullanan araç **geçiş üstünlüğüne** sahiptir; bu üstünlük trafik ışığının verdiği geçiş iznini de geride bırakır. Sürücü kavşağa girmez, yol verir. Kavşağın ortasında beklemek (E) itfaiyenin yolunu tıkar; arkasına takılmak (D) yasak ve tehlikelidir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Yük ve yolcu sorularında tescil belgesindeki yolcu sayısının aşılamayacağı ve taşan yükün gündüz kırmızı bez, gece kırmızı ışık veya yansıtıcıyla işaretleneceği sık sorulur.
 
 ## 17. Özet Tablo
 
@@ -352,6 +430,8 @@ Görev hâlinde ışıklı ve sesli işaret kullanan araç **geçiş üstünlü�
 Trafik kurallarının ortak mantığı **"öngörülebilirlik"tir**: Herkes aynı kurala uyduğunda diğerinin ne yapacağını önceden bilir. Sağdan git, soldan geç; sağdan geleni bekle, içeridekini (dönel kavşak) bekle, karşıdan düz geleni bekle (sola dönüş), yukarı çıkanı bekle (dar eğimli yol). Mesafe = hız ÷ 2.
 :::
 
+**Sınav ipucu:** Özet tablodaki sayısal değerler (hız sınırları, promil, aday sürücülük süresi) doğrudan bilgi sorularının kaynağıdır; değerlerin mevzuat değişikliğiyle güncellenebileceğini unutmayın.
+
 ## 18. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **Sayısal sorular:** Hız sınırları, takip mesafesi, alkol sınırı, aday sürücülük süresi. Takip mesafesinde her zaman "hızın yarısı" işlemini yapın; şıklarda hızın kendisi ve dörtte biri çeldirici olarak bulunur.
@@ -361,6 +441,8 @@ Trafik kurallarının ortak mantığı **"öngörülebilirlik"tir**: Herkes ayn�
 5. **Öncüllü sorular:** Her öncülü bağımsız değerlendirin; bir öncül yanlışsa onu içeren tüm şıkları eleyin.
 
 Çalışırken her kuralı bir "neden" ile bağlayın (ör. yokuş aşağı inen yol verir, çünkü yokuş yukarı kalkış zordur). Gerekçesi bilinen kural sınav stresinde unutulmaz.
+
+**Sınav ipucu:** Senaryo sorularında önce özel önceliği olan kişi ya da aracı (görevli, geçiş üstünlüğü olan araç, yaya) belirleyin; genel kurala ancak bunlar yoksa geçin.
 
 :::dayanak Kaynak ve dayanak
 2918 sayılı Karayolları Trafik Kanunu (m. 3 tanımlar, m. 47 işaretlere uyma, m. 48 alkol, m. 51 hız, m. 54 ve devamı geçme, m. 57 kavşaklar, m. 78 emniyet kemeri, m. 84 asli kusur, m. 91 zorunlu sigorta, m. 118 ceza puanı) ve Karayolları Trafik Yönetmeliği ile MEB sürücü kursu "Trafik ve Çevre Bilgisi" içeriği esas alınarak özgün olarak hazırlanmıştır. Hız sınırları, alkol sınırları, ceza puanları, para cezası tutarları ve mesafe değerleri mevzuat değişiklikleriyle güncellenebilir; daima yürürlükteki metin esas alınmalıdır.
