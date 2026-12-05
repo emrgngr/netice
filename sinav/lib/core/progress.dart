@@ -8,6 +8,7 @@ import 'package:path_provider/path_provider.dart';
 
 import 'badges.dart';
 import 'content.dart';
+import 'official_calendar.dart';
 import 'home_widget.dart';
 import 'models.dart';
 import 'security.dart';
@@ -251,15 +252,40 @@ class Progress extends ChangeNotifier {
   DateTime examDate(String id) {
     final s = examDates[id];
     if (s != null) return DateTime.parse(s);
-    final e = Content.exam(id);
     final now = DateTime.now();
+    final o = OfficialCalendar.instance.of(id);
+    if (o != null && !o.date.isBefore(DateTime(now.year, now.month, now.day))) return o.date;
+    final e = Content.exam(id);
     if (e.usualMonth == 0) return DateTime(now.year, now.month, now.day + 30);
     var d = DateTime(now.year, e.usualMonth, 15);
     if (!d.isAfter(now)) d = DateTime(now.year + 1, e.usualMonth, 15);
     return d;
   }
 
-  bool examDateEstimated(String id) => !examDates.containsKey(id);
+  bool examDateEstimated(String id) => !examDates.containsKey(id) && !examDateOfficial(id);
+
+  /// Tarih kullanıcı girmeden resmî takvimden (ÖSYM) mi geliyor?
+  bool examDateOfficial(String id) {
+    if (examDates.containsKey(id)) return false;
+    final o = OfficialCalendar.instance.of(id);
+    final now = DateTime.now();
+    return o != null && !o.date.isBefore(DateTime(now.year, now.month, now.day));
+  }
+
+  /// Kullanıcının girdiği tarihi siler; resmî ya da tahmini tarihe döner.
+  void clearExamDate(String id) {
+    examDates.remove(id);
+    _changed();
+  }
+
+  /// Başvuru dönemi: kullanıcınınki, yoksa resmî takvimdeki (yyyy-mm-dd).
+  List<String>? applyDatesOf(String id) {
+    final a = applyDates[id];
+    if (a != null) return a;
+    final o = OfficialCalendar.instance.of(id);
+    if (o == null || o.applyEnd == null) return null;
+    return [o.applyStart == null ? '' : dayKey(o.applyStart!), dayKey(o.late ?? o.applyEnd!)];
+  }
 
   int daysLeft(String id) {
     final now = DateTime.now();
@@ -459,7 +485,7 @@ class Progress extends ChangeNotifier {
 
   /// Başvuru dönemi: bitişe 14 günden az kaldıysa ya da dönem açıksa kalan gün.
   int? applyDaysLeft(String id) {
-    final a = applyDates[id];
+    final a = applyDatesOf(id);
     if (a == null || a.length < 2 || a[1].isEmpty) return null;
     final now = DateTime.now();
     final today = DateTime(now.year, now.month, now.day);
@@ -695,6 +721,9 @@ class Progress extends ChangeNotifier {
   }
 
   BadgeDef? takeNewBadge() => newBadges.isEmpty ? null : newBadges.removeAt(0);
+
+  /// Dış veri (ör. ÖSYM takvimi) değişince ekranları yeniler; kayıt gerekmez.
+  void externalChanged() => notifyListeners();
 
   void _changed() {
     _checkBadges();

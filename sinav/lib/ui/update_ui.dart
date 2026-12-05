@@ -1,7 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../core/content.dart';
 import '../core/mevzuat.dart';
+import '../core/official_calendar.dart';
+import 'calendar_screen.dart';
 import '../core/progress.dart';
 import '../core/updates.dart';
 import '../l10n/l10n.dart';
@@ -294,3 +297,57 @@ Future<void> showMevzuatDetail(BuildContext context, MevzuatUpdate u) => showMod
         );
       },
     );
+
+/// ÖSYM takvimi değişince (sınav ya da başvuru tarihi) ana sayfada bilgi kartı.
+class OfficialCalendarBanner extends StatelessWidget {
+  const OfficialCalendarBanner({super.key});
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: OfficialCalendar.instance,
+        builder: (context, _) {
+          final p = ProgressScope.of(context);
+          final c = context.c;
+          final cal = OfficialCalendar.instance;
+          final list = cal.changedFor(p.exams);
+          if (list.isEmpty) return const SizedBox.shrink();
+          return Padding(
+            padding: const EdgeInsets.only(bottom: 14),
+            child: _InfoCard(
+              colors: [c.hero1, c.hero2],
+              icon: Icons.event_available_rounded,
+              title: tr('ÖSYM sınav takvimi güncellendi'),
+              text: tr('Geri sayım ve başvuru hatırlatıcısı resmî tarihlere göre güncellendi.'),
+              extra: [
+                const SizedBox(height: 8),
+                for (final id in list)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 4),
+                    child: Text(
+                      '• ${Content.exam(id).name}: ${fmtDate(cal.of(id)!.date)}'
+                      '${cal.of(id)!.applyStart != null ? ' · ${tr('başvuru {0}', [fmtDate(cal.of(id)!.applyStart!)])}' : ''}',
+                      style: const TextStyle(color: Colors.white, fontSize: 13, fontWeight: FontWeight.w600),
+                    ),
+                  ),
+                const SizedBox(height: 6),
+                Text(tr('Kaynak: {0}', [OfficialCalendar.sourceName]),
+                    style: TextStyle(color: Colors.white.withValues(alpha: .85), fontSize: 12)),
+              ],
+              actions: [
+                FilledButton.icon(
+                  style: _whiteFilled(c.hero2),
+                  onPressed: cal.dismiss,
+                  icon: const Icon(Icons.check_rounded, size: 18),
+                  label: Text(tr('Anladım'), style: const TextStyle(fontWeight: FontWeight.w800)),
+                ),
+                TextButton(
+                  style: _whiteText,
+                  onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const CalendarScreen())),
+                  child: Text(tr('Takvimi aç')),
+                ),
+              ],
+            ),
+          );
+        },
+      );
+}

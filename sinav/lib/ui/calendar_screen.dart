@@ -3,6 +3,8 @@ import 'package:share_plus/share_plus.dart';
 
 import '../core/calendar.dart';
 import '../core/content.dart';
+import '../core/official_calendar.dart';
+import 'package:url_launcher/url_launcher.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -106,7 +108,10 @@ class _ExamCalCard extends StatelessWidget {
     final e = Content.exam(examId);
     final date = p.examDate(examId);
     final est = p.examDateEstimated(examId);
-    final a = p.applyDates[examId];
+    final a = p.applyDatesOf(examId);
+    final official = p.examDateOfficial(examId);
+    final od = OfficialCalendar.instance.of(examId);
+    final cal = OfficialCalendar.instance;
     final aStart = a == null || a[0].isEmpty ? null : DateTime.tryParse(a[0]);
     final aEnd = a == null || a.length < 2 || a[1].isEmpty ? null : DateTime.tryParse(a[1]);
     final weeks = applyWeeksBefore(examId);
@@ -123,7 +128,11 @@ class _ExamCalCard extends StatelessWidget {
           _Row(
             icon: Icons.event_rounded,
             title: tr('Sınav günü'),
-            value: est ? tr('{0} (tahmini)', [fmtDate(date)]) : fmtDate(date),
+            value: est
+                ? tr('{0} (tahmini)', [fmtDate(date)])
+                : official
+                    ? tr('{0} · ÖSYM resmî takvimi', [fmtDate(date)])
+                    : fmtDate(date),
             onTap: () async {
               final d = await CalendarScreen._pick(context, date);
               if (d != null) p.setExamDate(examId, d);
@@ -142,6 +151,32 @@ class _ExamCalCard extends StatelessWidget {
               p.setApplyDates(examId, s, en);
             },
           ),
+          if (od != null)
+            Padding(
+              padding: const EdgeInsets.only(top: 2, bottom: 6),
+              child: InkWell(
+                onTap: () => launchUrl(Uri.parse(OfficialCalendar.sourceUrl), mode: LaunchMode.externalApplication),
+                child: Row(children: [
+                  Icon(Icons.verified_rounded, size: 16, color: c.good),
+                  const SizedBox(width: 6),
+                  Expanded(
+                    child: Text(
+                      [
+                        tr('Kaynak: ÖSYM sınav takvimi'),
+                        if (cal.checkedAt != null) tr('son kontrol {0}', [fmtDate(cal.checkedAt!)]),
+                        if (od.result != null) tr('sonuç {0}', [fmtDate(od.result!)]),
+                      ].join(' · '),
+                      style: TextStyle(color: c.sub, fontSize: 12.5),
+                    ),
+                  ),
+                  if (!official && od.date != date)
+                    TextButton(
+                      onPressed: () => p.clearExamDate(examId),
+                      child: Text(tr('Resmî tarihi kullan')),
+                    ),
+                ]),
+              ),
+            ),
           if (left != null) ...[
             const SizedBox(height: 4),
             Container(

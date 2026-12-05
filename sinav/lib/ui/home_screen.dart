@@ -64,6 +64,7 @@ class HomeScreen extends StatelessWidget {
       // Yeni sürüm ve mevzuat değişikliği kartları (yoksa yer kaplamaz).
       const UpdateBanner(),
       const MevzuatBanner(),
+      const OfficialCalendarBanner(),
       _Hero(p: p),
       const SizedBox(height: 16),
       IntrinsicHeight(
