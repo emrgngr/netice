@@ -44,6 +44,8 @@ Uzun bir Japonca cümleyi çözümlemenin en güvenli yolu, Türkçedeki gibi **
 
 Şıkları okumadan önce bu beş adımla kendi "taslak çevirinizi" kafanızda kurarsanız, çeldiricilerin sizi yönlendirmesi zorlaşır.
 
+**Sınav ipucu:** Şıkları okumadan önce Japonca cümlenin yüklemini, zamanını ve olumlu/olumsuz durumunu bir kenara not edin; bu üç bilgiyle şıkların yarısı genellikle elenir.
+
 ## 2. Yüklemi Çözmek: Zaman, Olumsuzluk ve Kip
 
 Japonca cümlenin bütün kritik bilgisi yüklemde toplanır. Aşağıdaki tablo, çeviri sorularında en sık karşılaşılan yüklem biçimlerini ve Türkçe karşılıklarını verir.
@@ -92,6 +94,8 @@ Ayrıca 〜ている **alışkanlık ve meslek** de bildirebilir: 毎朝ジョ�
 :::dikkat Sık yapılan hata: 結婚している, 知っている ve 〜ていません
 結婚しています "evleniyor" diye çevrilmez; "evli" demektir. "Evleniyor (yakında)" anlamı 結婚します ya da 結婚する予定です ile verilir. 知っています "biliyorum" demektir; olumsuzu ise **知りません**'dir (知っていません denmez). まだ〜ていません ise "henüz …-madım" anlamı verir ve şıklarda sık sık "…-mayacağım" ya da "…-madım (bitti)" ile karıştırılır: まだ食べていません = "Henüz yemedim (ama yiyeceğim)". Buna karşılık まだ食べています = "Hâlâ yiyorum".
 :::
+
+**Sınav ipucu:** 〜ている'nın "-iyor" mu yoksa "-miş durumda" mı anlamına geldiğini fiilin türüne göre belirleyin: 結婚している, 知っている, 住んでいる süren bir eylem değil, sonuç durumu bildirir.
 
 ## 3. Zaman ve Görünüş İfadeleri
 
@@ -142,6 +146,8 @@ E) Bu belgeyi gelecek pazartesi teslim etmemize gerek yok.
 ---
 *Kono shorui wa raishū no getsuyōbi made ni teishutsu shinakereba narimasen.* Yüklem 〜なければなりません zorunluluk bildirir ve şimdiki/gelecek zamandadır; までに ise **son tarih**tir. Bu iki bilgi birlikte "en geç gelecek pazartesiye kadar teslim edilmesi gerekiyor" anlamını verir. A, まで ile までに'yi karıştırarak "her gün" anlamı katar; teslim tek seferlik bir eylemdir. C "-den sonra" diyerek zamanı tersine çevirir. D zamanı geçmişe taşır (来週 "gelecek hafta" demektir, 先週 "geçen hafta"). E zorunluluğu "gerek yok" (〜なくてもいい) ile değiştirir. Türkçede özne düşük olduğundan "teslim etmeliyiz" ya da "teslim edilmesi gerekiyor" biçimleri eşdeğer kabul edilir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** まで "-e kadar (süre boyunca)", までに "en geç -e kadar (son tarih)" anlamındadır; çeviri şıklarında "her gün", "boyunca" gibi süre ifadesi taşıyan seçenek まで/までに karışıklığına dayanıyor olabilir.
 
 ## 4. Eylemin Yönü: Kim Kime Ne Yaptı?
 
@@ -215,6 +221,8 @@ E) Çocukken her sabah babamın gazetesini okumak isterdim.
 *Kodomo no koro, watashi wa chichi ni maiasa shinbun o yomaseraremashita.* Yüklem 読ませられました, 読む fiilinin **ettirgen-edilgen** biçimidir: özne (私) eylemi istemeden, başkasının zorlamasıyla yapmıştır; zorlayan kişi に ile işaretli 父'dur. Türkçede bu, "babam bana zorla okuturdu / babam yüzünden okumak zorunda kalırdım" anlamına gelir. A, に'yi alıcı sanarak "babama okurdum" der ve zorlama anlamını yok eder. B okuyanı babaya çevirir (bu 父が読んでくれました olurdu). D izni olumsuzlar; bu 読ませてくれませんでした olurdu. E isteği (〜たかった) katar. Geçmişte tekrarlanan eylem Türkçede "-ırdı" ile doğal biçimde karşılanır. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** "Kim kime ne yaptı?" sorusunu cümle üzerinde işaretleyerek cevaplayın: が/は yapan, を nesne, に edilgende eylemi yapan, ettirgende eylemi yapmaya zorlanan kişidir. Rolleri ters çeviren şık en yaygın çeldiricidir.
+
 ## 5. Bağlaçlar ve Mantık İlişkileri
 
 İki yan cümle arasındaki ilişkiyi yanlış kurmak, çeviri sorularındaki en sık hata türüdür. Çeldiriciler genellikle **nedeni zıtlığa, zıtlığı şarta, şartı zamana** dönüştürür. Aşağıdaki tablo, ilişki türlerine göre kalıpları toplar.
@@ -287,6 +295,22 @@ E) Bu plana karşı çıkanlarla birlikte çalışmaya devam edeceğim.
 *Tatoe hantai sarete mo, watashi wa kono keikaku o tsuzukeru tsumori desu.* たとえ〜ても "-se bile, -sa dahi" anlamında varsayımsal bir tavizdir; 反対される edilgendir ("karşı çıkılmak"); 続けるつもりです "sürdürmeye niyetliyim" demektir. A nedeni (から) koyar ve yüklemi olumsuzlar. B gerçekleşmiş zıtlık (のに) kurar ve yüklemi geçmişe alır; oysa cümlede ne karşı çıkma gerçekleşmiş ne de devam etme bitmiştir. D şartı (たら/ば) koyar ve sonucu tersine çevirir. E edilgen yapıyı yok sayarak yeni bir anlam üretir. **Doğru cevap: C.**
 :::
 
+:::ornek Örnek 4 — Paragraf tamamlama
+日本では、地震（じしん）に 備（そな）えて、家に 非常用（ひじょうよう）の 水や 食料（しょくりょう）を 準備（じゅんび）している 家庭（かてい）が 多い。----。そのため、専門家（せんもんか）は 少なくとも 三日分（みっかぶん）の 備えを すすめている。
+
+Boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?
+
+A) 日本の 夏は とても 暑くて、湿度（しつど）が 高い
+B) 最近（さいきん）、外国人 観光客（かんこうきゃく）が 増（ふ）えている
+C) 多くの 家庭では、毎日 新鮮（しんせん）な 食料を 買っている
+D) 大きな 地震の 後は、電気や 水道（すいどう）が すぐには 使えない ことが ある
+E) 地震は 日本では ほとんど 起（お）きない
+---
+Boşluktan sonra gelen そのため "bu nedenle" bağlacı, boşluktaki cümlenin **uzmanların en az üç günlük hazırlık önermesinin nedenini** vermesi gerektiğini gösterir. D bu nedeni sağlar: "Büyük bir depremden sonra elektrik ve su hemen kullanılamayabilir." Parça: "Japonya'da depreme karşı evde acil durum suyu ve yiyeceği hazırlayan çok aile vardır. Büyük bir depremden sonra elektrik ve su hemen kullanılamayabilir. Bu nedenle uzmanlar en az üç günlük hazırlık önermektedir." A ve B konu dışıdır. C, hazırlık yapma gerekçesiyle çelişir (her gün taze yiyecek almak stok tutmayı açıklamaz). E ise parçanın ana fikrini çürütür. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Bağlaç taşıyan her yerde durup ilişkiyi Türkçe adlandırın; paragraf tamamlama sorularında boşluğun hemen ardından gelen そのため, しかし, つまり gibi bağlaçlar boşluğa gelecek cümlenin işlevini doğrudan söyler.
+
 ## 6. Uzun Cümleleri Parçalamak: İsim Niteleyen Cümleler, Dolaylı Soru ve Alıntı
 
 ### İsim niteleyen cümleler
@@ -332,7 +356,7 @@ Bir soru cümlesi, düz üsluba getirilip sonuna か eklenerek başka bir cümle
 
 〜という (〜って) bir ismi tanımlar ya da adlandırır: 「さくら」という店 ("Sakura" adlı dükkân), 試験が延期されたというニュース (sınavın ertelendiği haberi).
 
-:::ornek Örnek 4 — Japonca → Türkçe (isim niteleyen cümle)
+:::ornek Örnek 5 — Japonca → Türkçe (isim niteleyen cümle)
 「去年（きょねん） 私が 案内（あんない）した 観光客（かんこうきゃく）から、きのう 手紙（てがみ）が 届（とど）きました。」
 
 A) Geçen yıl beni gezdiren turistlere dün bir mektup gönderdim.
@@ -343,6 +367,21 @@ E) Turistlere rehberlik etmem için geçen yıl bana bir mektup gönderildi.
 ---
 *Kyonen watashi ga annai shita kankōkyaku kara, kinō tegami ga todokimashita.* Önce yüklem: 届きました "ulaştı, geldi" (geçmiş). Öznesi 手紙が "mektup", kaynağı から ile işaretli 観光客 "turistler"dir. 観光客'yi nitelendiren yan cümle [去年私が案内した] "geçen yıl benim gezdirdiğim"dir; buradaki 私が, yan cümlenin öznesidir. A, yan cümledeki yönü ters çevirir ("beni gezdiren") ve から'yı "-e" yapar. C zaman zarflarını yer değiştirir: 去年 yan cümleye, きのう ana cümleye aittir. D ve E metinde olmayan anlamlar ekler. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 6 — Diyalog tamamlama (dolaylı soru)
+A：山田（やまだ）さんは 明日（あした）の パーティーに 来ますか。
+B：さあ、----。本人（ほんにん）に 聞（き）いて みて ください。
+
+A) 必（かなら）ず 来ますよ
+B) 来ないと 言っていました
+C) 来たか どうか 覚（おぼ）えています
+D) 来ても いいですよ
+E) 来るか どうか わかりません
+---
+B'nin cevabı さあ "hmm, bilmem" ile başlar ve "Kendisine sorun" önerisiyle biter; aradaki ifade **bilgisizlik** bildirmelidir. Evet-hayır sorusu dolaylı soruya dönüştürülürken **〜かどうか** kullanılır: 来るかどうかわかりません "Gelip gelmeyeceğini bilmiyorum." A kesin bilgi verir ve さあ ile çelişir. B de kesin bir bilgi aktarır (alıntı: 〜と言っていました); bilgi varken "kendisine sorun" demek anlamsızdır. C geçmişe ilişkindir ve "hatırlıyorum" diyerek bilgisizlikle çelişir. D izin verir; soru izinle ilgili değildir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Uzun cümlede köşeli ayraçla isim niteleyen yan cümleyi ayırın, sonra ana cümleyi çevirin; zaman zarflarının (去年, きのう) hangi yükleme ait olduğunu bu ayırma sayesinde doğru belirlersiniz.
 
 ## 7. Tahmin, Görünüş ve Duyum
 
@@ -366,6 +405,22 @@ Türkçedeki "-mış" eki hem duyum hem çıkarım bildirebilir; Japoncada ise b
 :::dikkat Sık yapılan hata: iki そうだ'yı karıştırmak
 降り**そう**です (ます kökü + そう) "yağacak gibi görünüyor" demektir; konuşan gökyüzüne bakarak tahmin yapar. 降る**そう**です (sözlük biçimi + そう) ise "yağacakmış" demektir; konuşan bilgiyi başkasından duymuştur. Ayrım yalnızca そう'dan önceki biçimdedir. Aynı şekilde おいしそう "lezzetli görünüyor", おいしいそう ise "lezzetliymiş (öyle duydum)" anlamındadır. Şıklarda "-mış" ile "-ecek gibi" birbirinin yerine konduğunda bu ayrıma bakın.
 :::
+
+:::ornek Örnek 7 — Anlamca en yakın cümle (duyum)
+「天気予報（てんきよほう）に よると、明日は 雪（ゆき）が 降（ふ）る そうだ。」
+
+Bu cümleye anlamca en yakın cümle hangisidir?
+
+A) 明日は 雪が 降りそうだ。
+B) 明日は 雪が 降る はずが ない。
+C) 明日は 雪が 降った らしい。
+D) 明日は 雪が 降って ほしい。
+E) 天気予報では、明日は 雪が 降ると 言っている。
+---
+Cümle, sözlük biçimine eklenen **そうだ** ile **duyum** bildirir: "Hava durumuna göre yarın kar yağacakmış." Bilginin kaynağı hava durumu raporudur. E aynı bilgiyi alıntı yapısıyla verir: "Hava durumunda yarın kar yağacağı söyleniyor." A, fiil köküne eklenen そう ile **gözleme dayalı tahmin** bildirir ("kar yağacak gibi görünüyor"); kaynak duyum değil, görüntüdür. B "yağması imkânsız" diyerek anlamı tersine çevirir. C zamanı geçmişe kaydırır ("yağmış gibi"). D istek bildirir ("yağmasını istiyorum"). **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** 降るそうだ (duyum) ile 降りそうだ (görünüş) arasındaki farkı fiilin biçiminden ayırın; らしい ve ようだ'nın "galiba, anlaşılan" tonunu Türkçede "-miş gibi, anlaşılan" ile karşılayın.
 
 ## 8. Olumsuzluk, Kapsam ve Miktar Tuzakları
 
@@ -397,7 +452,7 @@ Tek bir olumsuzluk ekinin konumu ya da bir miktar sözcüğü, cümlenin anlamı
 
 **Kısmi olumsuzluk** (〜わけではない, 必ずしも〜ない, 全部〜わけではない) şıklarda en sık **tam olumsuzlukla** karıştırılır: 全部の学生が反対しているわけではない "Öğrencilerin hepsi karşı değil" demektir (bir kısmı karşı olabilir); "Hiçbir öğrenci karşı değil" demek değildir.
 
-:::ornek Örnek 5 — Japonca → Türkçe (kısmi olumsuzluk)
+:::ornek Örnek 8 — Japonca → Türkçe (kısmi olumsuzluk)
 「専門家（せんもんか）の 意見（いけん）が いつも 正（ただ）しいとは 限（かぎ）りません。」
 
 A) Uzmanların görüşleri her zaman doğrudur.
@@ -408,6 +463,8 @@ E) Uzmanların görüşlerine her zaman uymak gerekmez.
 ---
 *Senmonka no iken ga itsumo tadashii to wa kagirimasen.* 〜とは限らない "her zaman … olmayabilir, … olduğu söylenemez" anlamında **kısmi olumsuzluk** bildirir; いつも ile birlikte "her zaman doğru değildir" demektir. A olumsuzluğu tamamen atar. B kısmi olumsuzluğu tam olumsuzluğa (決して〜ない) dönüştürür. D, yargıyı uzmanların kendisine yükleyerek özneyi değiştirir. E "uymak gerekmez" diyerek kelime düzeyinde yeni bir anlam ekler. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** 〜とは限らない, 必ずしも〜ない, 〜わけではない kısmi olumsuzluk bildirir; şıklarda "hiçbir zaman" ya da "asla" diyen seçenek tam olumsuzluğa kaydığı için yanlıştır.
 
 ## 9. Resmî ve Haber Dili: Kalıplar ve Kelime Alanları
 
@@ -449,7 +506,7 @@ YDS çeviri sorularında cümleler sıklıkla haber, hukuk, güvenlik, ekonomi, 
 
 Özellikle **輸出 / 輸入** (ihracat / ithalat), **増加 / 減少** (artış / azalış), **逮捕 / 釈放** (tutuklama / serbest bırakma), **施行 / 廃止** (yürürlüğe girme / kaldırılma) çiftleri, şıklarda zıt anlamlı çeldirici üretmek için kullanılır. Kanjinin anlamından yola çıkmak çoğu zaman işe yarar: 輸**出** (dışarı), 輸**入** (içeri); 増 (artmak), 減 (azalmak).
 
-:::ornek Örnek 6 — Japonca → Türkçe (haber dili)
+:::ornek Örnek 9 — Japonca → Türkçe (haber dili)
 「政府（せいふ）の 調査（ちょうさ）に よると、昨年（さくねん）の 輸出額（ゆしゅつがく）は 前年（ぜんねん）に 比（くら）べて 減少（げんしょう）した。」
 
 A) Hükümetin araştırmasına göre geçen yılki ihracat tutarı bir önceki yıla göre azaldı.
@@ -460,6 +517,8 @@ E) Hükümet, ihracatın azalmasını önlemek için araştırma başlattı.
 ---
 *Seifu no chōsa ni yoru to, sakunen no yushutsugaku wa zennen ni kurabete genshō shita.* 〜によると "… göre", 昨年 "geçen yıl", 輸出額 "ihracat tutarı", 前年に比べて "bir önceki yıla kıyasla", 減少した "azaldı" demektir. B iki kelimeyi birden zıt anlamlısıyla değiştirir (輸入 ithalat, 増加 artış). C zamanı geleceğe taşır ve bilginin kaynağını değiştirir. D "değişmedi" diyerek yüklemi bozar. E amaç cümlesi ekler. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Haber dilinde 〜によると (kaynak), 〜に比べて (karşılaştırma), 増加/減少 (artış/azalış) ve 輸出/輸入 (ihracat/ithalat) çiftleri çok sık sınanır; rakam ve yön bildiren kelimeleri tek tek eşleştirin.
 
 ## 10. Türkçe → Japonca Çeviri: Eklerden Kalıplara
 
@@ -490,7 +549,7 @@ Türkçeden Japoncaya çeviri sorularında, Türkçe cümlenin **eklerini** Japo
 
 Türkçe → Japonca sorularda şıklar genellikle **aynı kelimeleri farklı biçimlerde** verir. Kontrol sırası şöyle olmalıdır: (1) yüklemin zamanı ve olumluluğu, (2) bağlaç, (3) verme–alma ve edilgen/ettirgen yönü, (4) partiküller, (5) zaman ifadeleri (昨日/明日, 先週/来週, まで/までに).
 
-:::ornek Örnek 7 — Türkçe → Japonca (şart ve pişmanlık)
+:::ornek Örnek 10 — Türkçe → Japonca (şart ve pişmanlık)
 「Hava durumunu kontrol etseydim şemsiyemi yanıma alırdım.」
 
 A) 天気予報（てんきよほう）を 確認（かくにん）したので、傘（かさ）を 持（も）って きました。
@@ -502,7 +561,7 @@ E) 天気予報を 確認したのに、傘を 持って きませんでした�
 Türkçe cümle **gerçekleşmemiş geçmiş şart** bildirir: konuşan hava durumuna bakmamış, şemsiyesini de almamıştır; cümlede pişmanlık vardır. Japoncadaki karşılığı 〜ていれば〜たのに kalıbıdır: *Tenki yohō o kakunin shite ireba, kasa o motte kita noni.* D doğrudur. A, şartı nedene çevirir ve olayları gerçekleşmiş gösterir ("kontrol ettiğim için şemsiyemi getirdim"). B geleceğe dönük gerçek şarttır ("kontrol edersem götürürüm"). C taviz bildirir ("kontrol etsem bile götürmem"). E gerçekleşmiş bir zıtlık kurar ("kontrol ettiğim hâlde getirmedim"). **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 8 — Türkçe → Japonca (verme–alma ve kibarlık)
+:::ornek Örnek 11 — Türkçe → Japonca (verme–alma ve kibarlık)
 「Komşum, ben yokken çiçeklerimi suladı (bana bu iyiliği yaptı).」
 
 A) 私が いない 間（あいだ）、隣（となり）の 人が 花（はな）に 水（みず）を やって くれました。
@@ -513,6 +572,8 @@ E) 隣の 人が いない 間、私が 花に 水を やって あげました�
 ---
 Türkçe cümlede iyiliği yapan komşu, iyiliği alan konuşandır; bu yön Japoncada **〜てくれる** ile verilir: *Watashi ga inai aida, tonari no hito ga hana ni mizu o yatte kuremashita.* A doğrudur. B, 〜てあげる kullanarak iyiliği konuşandan komşuya yöneltir ("komşu için suladım"). C "sulamak istiyordu" diyerek kipi değiştirir. D yan cümleyi olumlu yapar (いる間 "ben varken"). E kişilerin yerlerini değiştirir. Not: 水をやる "(bitkiye) su vermek" demektir; günlük dilde 水をあげる da kullanılır. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Türkçe → Japonca sorularda önce Türkçe cümledeki kip ve kibarlık düzeyini belirleyin ("-meliydim" pişmanlık, "-er misiniz" rica); sonra yalnızca bu kipi taşıyan Japonca şıklar arasında seçim yapın.
 
 ## 11. Özet Tablo
 
@@ -548,6 +609,8 @@ Türkçe cümlede iyiliği yapan komşu, iyiliği alan konuşandır; bu yön Jap
 - **〜とは限らない ve 〜わけではない kısmi olumsuzluktur: "hepsi değil", "her zaman değil".**
 :::
 
+**Sınav ipucu:** Tablodaki kalıpları iki yönlü çalışın: Japonca kalıbı görünce Türkçesini, Türkçe ifadeyi görünce Japonca kalıbı hızla söyleyebilmelisiniz; sınavda her iki yönde de soru gelir.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS'de Japonca soruların biçimi ve sayısı için güncel ÖSYM kılavuzu esas alınmalıdır; aşağıdaki stratejiler, çeviri ağırlıklı her soru biçiminde uygulanabilir.
@@ -574,6 +637,8 @@ YDS'de Japonca soruların biçimi ve sayısı için güncel ÖSYM kılavuzu esas
 - Yanlış yaptığınız her soruda hatanın türünü not edin (zaman, olumsuzluk, yön, bağlaç, kapsam, kelime). Birkaç hafta sonra hangi türde zorlandığınızı açıkça görürsiniz.
 - Haber dilindeki kalıpları (によると, に関する, とみられる, を明らかにした) Japonca haber başlıkları üzerinde tanımaya çalışın.
 - Gramer ve kelime için uygulamadaki **ja_gramer** ve **ja_kelime** anlatımlarıyla birlikte çalışın; çeviri becerisi bu iki alanın birleşimidir.
+
+**Sınav ipucu:** İki şık arasında kaldığınızda, Japonca metinde karşılığı olmayan tek bir kelime ("her gün", "zorla", "asla") içeren şıkkı eleyin; doğru çeviri ne ekler ne eksiltir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, standart Japonca dilbilgisi ve yabancı dil olarak Japonca öğretiminde genel kabul gören temel ve orta düzey (yaklaşık JLPT N5–N3 düzeyine karşılık gelen) yapılar esas alınarak özgün olarak hazırlanmıştır; Türkçe karşılıklar Türkçenin dilbilgisi yapısıyla karşılaştırmalı olarak verilmiştir. Sınav biçimine ilişkin bilgiler genel niteliktedir: YDS Japonca oturumundaki soru sayısı, bölüm dağılımı ve soru türleri dönemden döneme değişebileceği için güncel ÖSYM kılavuzu esas alınmalıdır. Bazı yapılarda (ör. 水をやる / 水をあげる, ば şartından sonra istek cümlesi) konuşma dili ile normatif kullanım arasında farklar bulunur. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

@@ -22,6 +22,8 @@ Okunuşlarda vurgulu hece **´** ile gösterilmiştir; **th** İngilizce *think*
 
 Yunancanın Türk öğrenci için bir avantajı da vardır: Türkçeye Batı dilleri aracılığıyla girmiş pek çok uluslararası sözcük Yunanca kökenlidir. *οικονομία* (ekonomi), *δημοκρατία* (demokrasi), *πολιτική* (politika), *ιστορία* (tarih; krş. "histori"), *φιλοσοφία* (felsefe), *τεχνολογία* (teknoloji), *κρίση* (kriz), *πρόβλημα* (problem), *σύστημα* (sistem), *θεωρία* (teori) gibi sözcükleri tanımak, okuma parçalarında anlamı tahmin etmeyi kolaylaştırır. Ayrıca iki dil arasında karşılıklı alıntılar bulunur: Türkçedeki *liman* (λιμάνι), *fener* (φανάρι), *kilise* (εκκλησία) Yunancadan; Yunancadaki *καφές* (kahve), *τσάι*, *κιόσκι*, *μπογιά* (boya), *χαλί* (halı) Türkçeden ya da Türkçe aracılığıyla geçmiştir.
 
+**Sınav ipucu:** Kelime sorularında önce cümlenin konu alanını (hukuk, ekonomi, sağlık, günlük yaşam) belirleyin; şıklardan bu alana ait olmayanları eleyerek seçenekleri hızla daraltın.
+
 ## 2. Kurumlar, Yerler ve Şehir Hayatı
 
 Bu alandaki kelimeler hem gündelik hem resmî metinlerde sık geçer. Özellikle *-είο* ile biten nötr isimlerin çoğu bir **yer ya da kurum** bildirir: *γραφείο* (büro), *σχολείο* (okul), *νοσοκομείο* (hastane), *μουσείο* (müze), *ταχυδρομείο* (postane), *υπουργείο* (bakanlık), *φαρμακείο* (eczane), *εστιατόριο* (lokanta).
@@ -50,6 +52,8 @@ Bu alandaki kelimeler hem gündelik hem resmî metinlerde sık geçer. Özellikl
 | η οδός | odhós | cadde (adreslerde: οδός Ερμού) |
 
 Ulaşım ve yolculuk: *το λεωφορείο* (otobüs), *το τρένο* (tren), *το αεροπλάνο* (uçak), *το πλοίο* (gemi), *το ταξί* (taksi), *το αυτοκίνητο* (araba), *το εισιτήριο* (bilet), *η πτήση* (uçuş), *το διαβατήριο* (pasaport), *οι αποσκευές* (bagaj), *η αναχώρηση* (kalkış), *η άφιξη* (varış), *το εξωτερικό* (yurt dışı): *Έχεις πάει ποτέ στο εξωτερικό;* [éhis pái poté sto eksoterikó] — Hiç yurt dışına gittin mi?
+
+**Sınav ipucu:** Kurum adlarında sonek anlamı taşır: *-είο* yer ve kurum bildirir (*φαρμακείο, ταχυδρομείο, υπουργείο*), *-ήριο* de yer ya da kurum bildirir (*δικαστήριο* — *δικαστής* "yargıç" kökünden). Kökü tanıdığınızda kurumun ne iş yaptığını çıkarabilirsiniz.
 
 ## 3. Devlet, Siyaset, Hukuk ve Güvenlik
 
@@ -89,6 +93,20 @@ Bu alanın sık fiilleri: *ψηφίζω* (oy vermek), *εκλέγω* (seçmek), 
 *η κυβέρνηση* yürütme organıdır, yani **hükümet** (bakanlar kurulu); *το κράτος* soyut ve kalıcı yapı olarak **devlet**; *η βουλή* ise yasama organı olan **meclis**tir. Çeviri sorularında "Hükümet yeni bir yasa hazırladı" cümlesinin karşılığında *κυβέρνηση* yerine *βουλή* ya da *κράτος* kullanılan şıklar tipik çeldiricidir. Benzer biçimde *η αστυνομία* (polis teşkilatı) ile *ο στρατός* (ordu), *ο δικαστής* (hâkim) ile *ο δικηγόρος* (avukat), *ο μάρτυρας* (tanık) ile *ο ένοχος* (suçlu) birbirine karıştırılmamalıdır.
 :::
 
+:::ornek Örnek 1 — Yunanca → Türkçe çeviri (hukuk ve güvenlik)
+«Η αστυνομία συνέλαβε χθες δύο υπόπτους για την κλοπή.»
+
+A) Polis dün iki tanığın ifadesini aldı.
+B) Polis dün iki şüpheliyi serbest bıraktı.
+C) Mahkeme dün iki şüpheliyi hırsızlıktan mahkûm etti.
+D) Polis yarın iki şüpheliyi tutuklayacak.
+E) Polis dün hırsızlık nedeniyle iki şüpheliyi tutukladı.
+---
+Öğeler: *η αστυνομία* "polis (teşkilat)", *συνέλαβε* — *συλλαμβάνω* "tutuklamak, yakalamak" fiilinin aoristos 3. tekil biçimi ("tutukladı"), *χθες* "dün", *δύο υπόπτους* "iki şüpheli" (*ο ύποπτος*, belirtme çoğul), *για την κλοπή* "hırsızlık için / hırsızlık nedeniyle". E bu öğelerin hepsini doğru aktarır. [i astinomía sinélave hthes dhío ipóptus ya tin klopí] A'da nesne "tanık" (*μάρτυρας*) olmuştur. B fiilin anlamını tersine çevirir. C'de özne ve fiil değişmiştir (*δικαστήριο* "mahkeme", *καταδικάζω* "mahkûm etmek"). D zamanı geleceğe taşır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Hukuk ve güvenlik alanındaki fiilleri çiftler hâlinde öğrenin (*συλλαμβάνω* tutuklamak / *απελευθερώνω* serbest bırakmak, *καταδικάζω* mahkûm etmek / *αθωώνω* beraat ettirmek); çeviri şıkları çoğu zaman bu zıt çiftlerden kurulur.
+
 ## 4. Toplum, Ekonomi, Çevre ve Bilim
 
 | Yunanca | Okunuş | Türkçe |
@@ -122,6 +140,20 @@ Bu alanın sık fiilleri: *ψηφίζω* (oy vermek), *εκλέγω* (seçmek), 
 *η υγεία* sözcüğü kadeh kaldırırken söylenen kalıpta da geçer: *Στην υγειά μας!* (Sağlığımıza!). Gündelik selamlaşmadaki *Γεια σου / Γεια σας* da aynı kökten gelir ve kelimesi kelimesine "sağlık sana/size" demektir.
 
 Ekonomi haberlerinde sık geçen fiiller: *αυξάνω / αυξάνομαι* (artırmak / artmak), *μειώνω / μειώνομαι* (azaltmak / azalmak), *επηρεάζω* (etkilemek), *επενδύω* (yatırım yapmak), *εξάγω / εισάγω* (ihraç / ithal etmek): *Η οικονομική κρίση επηρέασε πολλούς ανθρώπους.* [i ikonomikí krísi epireáse polús anthrópus] — Ekonomik kriz birçok insanı etkiledi.
+
+:::ornek Örnek 2 — Boşluk doldurma (tematik kelime)
+Φέτος η ---- αυξήθηκε πολύ· πολλοί νέοι τελειώνουν το πανεπιστήμιο αλλά δεν βρίσκουν δουλειά.
+
+A) οικονομία
+B) εκπαίδευση
+C) υγεία
+D) περιβάλλον
+E) ανεργία
+---
+Cümlenin ikinci kısmı boşluğu açıklar: "Birçok genç üniversiteyi bitiriyor ama iş bulamıyor." Bu durumun adı **ανεργία** "işsizlik"tir (*α(ν)-* olumsuzluk öneki + *εργ-* "iş" kökü): "Bu yıl işsizlik çok arttı." A (*οικονομία* "ekonomi") genel bir alandır ve "arttı" ile anlamlı bir bilgi vermez. B (*εκπαίδευση* "eğitim"), C (*υγεία* "sağlık") ve D (*περιβάλλον* "çevre") açıklama cümlesiyle bağlantılı değildir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Boşluk doldurmada boşluğu açıklayan yan cümleyi (çoğu zaman noktalı virgül ya da *γιατί, αφού* ile gelen kısım) bulun; tematik kelimeyi bu açıklamadan çıkarın ve *α-/αν-* gibi önekleri anlam ipucu olarak kullanın.
 
 ## 5. Temel Fiiller: Üç Biçimiyle
 
@@ -161,6 +193,8 @@ Metinlerde fiiller çoğu zaman geçmiş zaman ya da να biçimiyle geçer; bu 
 
 *ξέρω* ve *γνωρίζω* farkı da önemlidir: *ξέρω* bir bilgiyi ya da beceriyi bilmek (*Ξέρω να κολυμπάω.* — Yüzmeyi bilirim), *γνωρίζω* ise biriyle tanışık olmak ya da (resmî dilde) bilmek anlamındadır (*Γνωρίζεις τον Νίκο;* — Nikos'u tanıyor musun?). *Χάρηκα που σας γνώρισα.* — Sizinle tanıştığıma memnun oldum.
 
+**Sınav ipucu:** Temel fiilleri üç biçimiyle (şimdiki, aoristos, gelecek/να gövdesi) öğrenin; metinde *πήρε, είδε, είπε, ήρθε* gibi düzensiz aoristos biçimlerini tanımak, fiilin anlamını bulmanın ilk adımıdır.
+
 ## 6. Sıfatlar ve Zıt Anlamlı Çiftler
 
 Sıfatlar en kolay **zıt anlamlı çiftler** hâlinde öğrenilir; sınavdaki "zıt anlamlısı hangisidir?" soruları da bu çiftlere dayanır.
@@ -186,6 +220,8 @@ Sıfatlar en kolay **zıt anlamlı çiftler** hâlinde öğrenilir; sınavdaki "
 | κοντινός | μακρινός | yakın – uzak |
 
 İnsanları niteleyen sık sıfatlar: *έξυπνος* (zeki), *εργατικός* (çalışkan), *τεμπέλης* (tembel), *ευγενικός* (kibar), *κουρασμένος* (yorgun), *άρρωστος* (hasta), *θυμωμένος* (kızgın), *ευτυχισμένος* (mutlu, mesut), *περίεργος* (meraklı; tuhaf).
+
+**Sınav ipucu:** Zıt anlam sorusunda kelimenin bağlamdaki anlamını belirleyin; *γεμάτος* (dolu) – *άδειος* (boş), *ακριβός* (pahalı) – *φθηνός* (ucuz) gibi çiftlerde çeldirici, aynı alandan ama farklı ölçüte ait bir sıfattır.
 
 ## 7. Zarflar: Zaman, Sıklık, Yer ve Derece
 
@@ -232,6 +268,8 @@ Zarflar çeviri sorularında en çok değiştirilen öğelerdir: *νωρίς* ye
 - **ναι / όχι**: *ναι* [ne] **evet**, *όχι* [óhi] **hayır** demektir. Türkçe "ne?" ile benzerliği yüzünden ters çevrilebilir.
 :::
 
+**Sınav ipucu:** *ακόμα* "hâlâ / henüz", *πια* "artık", *ήδη* "zaten, çoktan", *ποτέ* "hiç, asla" anlamındadır; olumsuz cümlede *δεν … πια* "artık … değil", *δεν … ακόμα* "henüz … değil" demektir. Bu ikisinin karıştırılması en sık çeviri hatasıdır.
+
 ## 8. Zaman Kavramları: Günler, Aylar, Mevsimler, Sayılar ve Saat
 
 ### Günler
@@ -275,6 +313,23 @@ Mevsimler: *η άνοιξη* (ilkbahar), *το καλοκαίρι* (yaz), *το 
 
 Saat **σε + τις** ile sorulur ve verilir (saatler dişil çoğul *ώρες* sayıldığı için): *Τι ώρα είναι;* (Saat kaç?) — *Είναι τρεις.* (Saat üç.) *Η συνάντηση θα αρχίσει στις τρεις.* (Toplantı saat üçte başlayacak.) *στις τρεις και μισή* (üç buçukta), *στις τέσσερις και τέταρτο* (dördü çeyrek geçe), *στις πέντε παρά τέταρτο* (beşe çeyrek kala). Sıklık: *δύο φορές την ημέρα* (günde iki kez), *κάθε πέντε χρόνια* (beş yılda bir), *μία φορά την εβδομάδα* (haftada bir).
 
+:::ornek Örnek 3 — Diyalog tamamlama (saat)
+— Τι ώρα αρχίζει το μάθημα;
+— ---- .
+
+(Ders sabah 9.15'te başlamaktadır.)
+
+A) Στις εννιά παρά τέταρτο
+B) Στις εννιά και μισή
+C) Στις τέσσερις και εννιά
+D) Στις εννιά και τέταρτο
+E) Στις εννιά το βράδυ
+---
+Saat **σε + τις** ile verilir; çeyrek geçe **και τέταρτο**, buçuk **και μισή**, çeyrek kala **παρά τέταρτο** ile söylenir. 9.15 "dokuzu çeyrek geçe" demektir: ***Στις εννιά και τέταρτο.*** [stis enniá ke tétarto] A "dokuza çeyrek kala" (8.45), B "dokuz buçukta" (9.30) anlamındadır. C saat ile dakikayı yer değiştirerek anlamsız bir ifade kurar. E "akşam dokuzda" demektir ve sabah saatiyle çelişir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Saat ifadelerinde *και* "geçe", *παρά* "kala" anlamındadır; gün ve tarih sorularında ise *την Τρίτη* (salı günü), *τον Μάιο* (mayısta) gibi belirtme hâlli kalıpları tanıyın. *Τετάρτη* (çarşamba) ile *τέταρτο* (çeyrek) aynı kökten gelir, karıştırmayın.
+
 ## 9. Gündelik Kalıplar, Nezaket ve Dilek İfadeleri
 
 | Yunanca | Okunuş | Türkçe / Kullanım |
@@ -304,7 +359,7 @@ Saat **σε + τις** ile sorulur ve verilir (saatler dişil çoğul *ώρες*
 
 **Παρακαλώ** üç farklı durumda kullanılır: rica ederken "lütfen" (*Ένα νερό, παρακαλώ.*), teşekküre cevap olarak "rica ederim", telefonu açarken ya da bir şey uzatırken "buyurun". **Συγγνώμη** hem özür dilemek hem de birinin dikkatini çekmek için ("affedersiniz") kullanılır. Hava durumu ifadeleri **κάνω** fiiliyle kurulur: *Κάνει κρύο / ζέστη.* (Hava soğuk / sıcak.) *Βρέχει.* (Yağmur yağıyor.) *Χιονίζει.* (Kar yağıyor.)
 
-:::ornek Örnek 1 — Durum ve kalıp ifade
+:::ornek Örnek 4 — Durum ve kalıp ifade
 Arkadaşınız hastalandığını ve birkaç gün evden çıkamayacağını söylüyor. Ona aşağıdakilerden hangisini söylemek en uygun olur?
 
 A) Καλή όρεξη!
@@ -315,6 +370,8 @@ E) Στην υγειά μας!
 ---
 Hastalık karşısında söylenen dilek **Περαστικά** [perastiká] "geçmiş olsun"dur; kelime *περνάω* (geçmek) fiilinden türemiştir. *Καλή όρεξη* yemekte "afiyet olsun", *Χρόνια πολλά* doğum günü ve bayramlarda "nice yıllara", *Καλό ταξίδι* yolculuğa çıkana "iyi yolculuklar", *Στην υγειά μας* kadeh kaldırırken "sağlığımıza / şerefe" anlamında kullanılır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Kalıp ifadelerde ifadenin söylendiği durumu ezberleyin: *Περαστικά* hastaya, *Χρόνια πολλά* bayram ve doğum gününde, *Καλή όρεξη* yemekte, *Καλό ταξίδι* yola çıkana söylenir. Şıklar genellikle başka bir durumda doğru olan ifadelerden oluşur.
 
 ## 10. Deyimsel Fiil Kalıpları
 
@@ -339,7 +396,7 @@ Yunancada bazı temel fiiller isimlerle birleşerek kelimesi kelimesine çevrile
 
 Bunlara ek olarak sık duyulan kalıplar: *Σιγά σιγά* (yavaş yavaş; acele etme), *Δεν πειράζει* (fark etmez, olsun), *Τι να κάνουμε;* (Ne yapalım, elden ne gelir), *Μακάρι!* (Keşke, inşallah), *Έλα!* (Gel!; telefonda "Alo, efendim"; şaşırma: "Hadi ya!"), *Αμάν!* (Aman!), *Κρίμα!* (Yazık!).
 
-:::ornek Örnek 2 — Deyimsel kalıp
+:::ornek Örnek 5 — Deyimsel kalıp
 Η Μαρία δεν ήρθε στην εκδρομή, γιατί αύριο ---- εξετάσεις στο πανεπιστήμιο.
 
 A) παίρνει
@@ -350,6 +407,8 @@ E) χάνει
 ---
 Yunancada "sınava girmek" anlamı **δίνω εξετάσεις** kalıbıyla verilir; Türkçedeki gibi "sınava girmek" ya da İngilizcedeki gibi "sınav almak" denmez. Öteki fiiller bu isimle bu anlamı kurmaz: *παίρνω* almak, *κάνω* yapmak, *βάζω* koymak, *χάνω* kaybetmek. (Öğretmen için "sınav yapmak" anlamında *κάνω εξετάσεις / διαγώνισμα* denebilir, fakat bu cümlede sınava giren öğrenci Maria'dır.) Cümle: "Maria geziye gelmedi, çünkü yarın üniversitede sınava giriyor." **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Deyimsel fiil kalıplarında (*κάνω μπάνιο, παίρνω απόφαση, δίνω εξετάσεις, χάνω το λεωφορείο*) fiili tek başına değil, isimle birlikte öğrenin; Türkçedeki karşılık çoğu zaman farklı bir fiille kurulur.
 
 ## 11. Kelime Türetme ve Kelime Aileleri
 
@@ -385,7 +444,7 @@ Yunanca, kelime türetmede son derece üretken bir dildir. Ön ek ve son ekleri 
 
 **Kelime ailesine örnek (γραφ- / γραμ- "yazı"):** *γράφω* (yazmak), *γράμμα* (mektup, harf), *γραφείο* (büro, yazı masası), *γραμματέας* (sekreter), *γραμματική* (dilbilgisi), *συγγραφέας* (yazar), *φωτογραφία* (fotoğraf), *ορθογραφία* (yazım, imla). Benzer biçimde *οίκος* (ev) kökünden *οικονομία* (ekonomi, "ev yönetimi"), *οικογένεια* (aile), *οικολογία* (ekoloji) türemiştir.
 
-:::ornek Örnek 3 — Türetmeyle anlam tahmini
+:::ornek Örnek 6 — Türetmeyle anlam tahmini
 Το κόμμα πήρε μια σημαντική ---- για το μέλλον της χώρας.
 
 A) απόφαση
@@ -396,6 +455,8 @@ E) αποφασιστικά
 ---
 Boşluktan önce dişil belirsiz tanımlık *μια* ve dişil sıfat *σημαντική* vardır; dolayısıyla boşluğa **dişil tekil bir isim** gelmelidir. *-ση* eki eylem adı türetir: *αποφασίζω → απόφαση* (karar). B ve D çekimli fiil, C sıfat ("kararlı"), E zarftır ("kararlılıkla"). Ayrıca *παίρνω απόφαση* "karar almak/vermek" kalıbı da cevabı doğrular. Cümle: "Parti, ülkenin geleceği için önemli bir karar aldı." **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Bir kelime ailesinde (*απόφαση, αποφασίζω, αποφασισμένος, αποφασιστικά*) boşluğun sözcük türünü belirleyin: tanımlıktan sonra isim, *να*'dan sonra fiil, isimden önce sıfat, fiilden sonra zarf gelir.
 
 ## 12. Söylem Belirleyicileri ve Bağlantı Sözcükleri
 
@@ -419,7 +480,7 @@ Okuma parçalarında ve uzun çeviri cümlelerinde anlam akışını belirleyen 
 | τελικά | sonunda | sonuç, varış |
 | σύμφωνα με | -e göre | kaynak: *σύμφωνα με τον νόμο* |
 
-:::ornek Örnek 4 — Eş anlamlı fiil
+:::ornek Örnek 7 — Eş anlamlı fiil
 Η συνάντηση θα ---- στις δέκα το πρωί και θα τελειώσει το μεσημέρι.
 
 A) σταματήσει
@@ -431,7 +492,7 @@ E) γυρίσει
 Cümlede *θα τελειώσει* (bitecek) ile **karşıtlık** kurulmuştur; toplantının bir başlangıç saati verilmektedir. "Başlamak" anlamı *αρχίζω* ya da eş anlamlısı **ξεκινώ** ile verilir: *θα ξεκινήσει* [tha ksekinísi]. *σταματάω* durmak, *ξεχνάω* unutmak, *χάνω* kaybetmek, *γυρίζω* dönmek demektir. Cümle: "Toplantı sabah onda başlayacak ve öğlen bitecek." **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 5 — Zıt anlam ve bağlam
+:::ornek Örnek 8 — Zıt anlam ve bağlam
 Το εστιατόριο είναι πολύ ----· ένα απλό γεύμα κοστίζει πενήντα ευρώ.
 
 A) φθηνό
@@ -443,7 +504,7 @@ E) εύκολο
 İkinci cümle (üst noktadan sonra) birinciyi **açıklar**: "Basit bir yemek elli avro tutuyor." Bu fiyat bilgisi restoranın **pahalı** olduğunu gösterir: *ακριβό*. *φθηνό* (ucuz) tam ters anlamdadır ve tipik çeldiricidir; *άδειο* (boş), *κοντινό* (yakın), *εύκολο* (kolay) fiyatla ilgili değildir. Sıfatın nötr (*-ό*) olması *το εστιατόριο* ile uyumdan kaynaklanır. Dikkat: *ακριβός* "pahalı" anlamındadır; zarf *ακριβώς* ise "tam olarak" demektir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — Zarf ayrımı
+:::ornek Örnek 9 — Zarf ayrımı
 "O artık bu şirkette çalışmıyor." cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?
 
 A) Δεν δουλεύει ακόμα σε αυτή την εταιρεία.
@@ -455,7 +516,7 @@ E) Θα δουλέψει σύντομα σε αυτή την εταιρεία.
 "Artık … -mıyor" anlamı olumsuz fiille birlikte **πια** ile verilir: *Δεν δουλεύει πια* [dhen dhulévi pia]. A "henüz çalışmıyor" (yakında başlayacak gibi) anlamını verir; B "hâlâ çalışıyor"dur; C "hiç çalışmadı", E "yakında çalışacak" demektir. *ακόμα* ile *πια* arasındaki fark bu tür sorularda doğrudan ölçülür. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 7 — Kurum adları
+:::ornek Örnek 10 — Kurum adları
 "Hasta, ambulansla en yakın hastaneye götürüldü." cümlesinde "hastane" anlamına gelen sözcük aşağıdakilerden hangisidir?
 
 A) φαρμακείο
@@ -466,6 +527,20 @@ E) υπουργείο
 ---
 "Hastane" **νοσοκομείο** [nosokomío] sözcüğüdür (*νόσος* "hastalık" + *κομώ* "bakmak" kökleri). Şıkların hepsi *-είο* yer/kurum ekini taşıdığından ek tek başına yol göstermez; kök bilinmelidir: *φαρμακείο* eczane (*φάρμακο* ilaç), *ταχυδρομείο* postane (*ταχυδρόμος* postacı), *δικαστήριο* mahkeme (*δικαστής* hâkim), *υπουργείο* bakanlık (*υπουργός* bakan). Cümlenin Yunancası: *Ο ασθενής μεταφέρθηκε με ασθενοφόρο στο πλησιέστερο νοσοκομείο.* **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 11 — Boşluk doldurma (söylem belirleyicisi)
+Η Αθήνα έχει σοβαρά προβλήματα κυκλοφορίας τις ώρες αιχμής. ----, ο δήμος σχεδιάζει νέες γραμμές μετρό και περισσότερα λεωφορεία.
+
+A) Γι' αυτό
+B) Παρ' όλα αυτά
+C) Για παράδειγμα
+D) Αντίθετα
+E) Δηλαδή
+---
+İlk cümle bir **sorunu** ("Atina'da yoğun saatlerde ciddi trafik sorunları var"), ikinci cümle bu soruna karşı alınan **önlemi** ("belediye yeni metro hatları ve daha fazla otobüs planlıyor") bildirir; ilişki **neden-sonuç**tur ve **Γι' αυτό** "bu yüzden" ile kurulur. B (*Παρ' όλα αυτά* "buna rağmen") ve D (*Αντίθετα* "aksine") zıtlık bildirir. C (*Για παράδειγμα* "örneğin") örnekleme, E (*Δηλαδή* "yani") açıklama yapar; ikinci cümle ilk cümlenin örneği ya da açıklaması değildir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Söylem belirleyicisi sorularında iki cümle arasındaki ilişkiyi Türkçe adlandırın: sonuç (*γι' αυτό, επομένως, άρα*), zıtlık (*ωστόσο, όμως, παρ' όλα αυτά*), ekleme (*επίσης, επιπλέον*), açıklama (*δηλαδή*). *λόγω* ve *εξαιτίας*'ın ilgi hâli istediğini unutmayın.
 
 ## 13. Özet Tablo: Sık Karıştırılan Sözcükler
 
@@ -494,14 +569,16 @@ E) υπουργείο
 - Kalıplar: **δίνω εξετάσεις, παίρνω μέρος, παίρνω τηλέφωνο, κάνω λάθος, έχω δίκιο, κάνει κρύο.**
 :::
 
+**Sınav ipucu:** Tablodaki karıştırılan sözcükleri (*κυβέρνηση/κράτος/βουλή* gibi) her biri için bir örnek cümleyle tekrar edin; sınav, anlamca yakın sözcüklerden yalnızca birinin bağlama uyduğu şıklar kurar.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ÖSYM'nin yabancı dil sınavlarında Yunanca için soru sayısı, soru türleri ve sınavın biçimi (kâğıt ya da elektronik ortam) dönemden döneme değişebilir; kesin bilgi için **güncel ÖSYM kılavuzunu** esas alın. Kelime bilgisi ise hangi biçim uygulanırsa uygulansın aşağıdaki soru tiplerinde doğrudan belirleyicidir:
 
-1. **Anlam eşleştirme (Yunanca → Türkçe, Türkçe → Yunanca).** Şıklar çoğu zaman aynı anlam alanından seçilir (beş kurum adı, beş fiil). Kökü tanımaya çalışın; ek tek başına yetmeyebilir (Örnek 7).
-2. **Boşluk doldurma (bağlamdan kelime seçme).** Önce boşluğun **sözcük türünü** belirleyin: önünde tanımlık ve sıfat varsa isim, θα/να varsa fiil, isimden önce sıfat gelir (Örnek 3). Sonra cümledeki **ipucu sözcüklere** bakın: zıtlık bağlacı (*αλλά, ενώ*), açıklama (·), karşıt fiil (*τελειώνει*).
+1. **Anlam eşleştirme (Yunanca → Türkçe, Türkçe → Yunanca).** Şıklar çoğu zaman aynı anlam alanından seçilir (beş kurum adı, beş fiil). Kökü tanımaya çalışın; ek tek başına yetmeyebilir (Örnek 10).
+2. **Boşluk doldurma (bağlamdan kelime seçme).** Önce boşluğun **sözcük türünü** belirleyin: önünde tanımlık ve sıfat varsa isim, θα/να varsa fiil, isimden önce sıfat gelir (Örnek 6). Sonra cümledeki **ipucu sözcüklere** bakın: zıtlık bağlacı (*αλλά, ενώ*), açıklama (·), karşıt fiil (*τελειώνει*).
 3. **Eş ve zıt anlam soruları.** Zıt çiftleri tablo hâlinde tekrar edin; şıklarda doğru cevabın **eş anlamlısı** yer alıyorsa (zıt anlam istenirken) dikkat edin.
-4. **Durum–ifade eşleştirme.** "Bu durumda ne söylenir?" sorularında kalıbın **hangi anda** kullanıldığını bilin: yemekte, hastalıkta, yolculukta, kutlamada (Örnek 1).
+4. **Durum–ifade eşleştirme.** "Bu durumda ne söylenir?" sorularında kalıbın **hangi anda** kullanıldığını bilin: yemekte, hastalıkta, yolculukta, kutlamada (Örnek 4).
 5. **Çeviri sorularında kelime tuzakları.** Yanlış şıklar çoğu kez tek bir kelimeyi değiştirir: zaman zarfı (*χθες / αύριο*), sıklık (*πάντα / ποτέ*), kurum (*νοσοκομείο / σχολείο*), miktar (*χιλιάδες / εκατομμύρια*). Her şıkta kaynak cümledeki **her içerik sözcüğünün** karşılığını tek tek işaretleyin.
 
 ### Çalışma önerileri
@@ -510,6 +587,8 @@ E) υπουργείο
 - Haber başlıkları gibi kısa, gerçek metinlerde geçen resmî sözcükleri (*κυβέρνηση, εκλογές, οικονομία*) işaretleyin; bu alan okuma parçalarında yoğun biçimde yer alır.
 - Fiilleri üç biçimiyle seslendirerek tekrar edin; geçmiş zaman biçiminden sözlük biçimine geri dönmeyi alıştırma hâline getirin (*ήπια → πίνω, είδα → βλέπω*).
 - Uygulamadaki hap bilgi kartlarını ve kelime sorularını aralıklı tekrar mantığıyla, birkaç gün arayla yeniden çözün.
+
+**Sınav ipucu:** Kelime sorusunda bilmediğiniz bir şıkkı hemen doğru ya da yanlış saymayın; bildiğiniz şıkları bağlama göre eleyin ve kalan seçenekleri kök ve eklerine ayırarak anlamını tahmin edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Modern Yunancanın standart sözlük ve dilbilgisi normları esas alınarak ve yabancı dil olarak Yunanca öğretiminde temel–orta düzeyde (A2–B2) beklenen söz varlığı dikkate alınarak özgün olarak hazırlanmıştır. Bazı sözcüklerde birden fazla yazım ya da biçim kabul görür (ör. *χθες / χτες, επτά / εφτά, ακόμα / ακόμη*); kelime kökenleri genel kabul gören etimolojik bilgilere dayanır. Sınav biçimi ve kapsamı için güncel ÖSYM kılavuzu esas alınmalıdır. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

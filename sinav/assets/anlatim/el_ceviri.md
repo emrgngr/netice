@@ -20,6 +20,8 @@ Yanlış seçenekler çoğunlukla dilbilgisi bakımından kusursuzdur; onları y
 
 Okunuşlarda vurgulu hece **´** ile gösterilmiştir; **th** İngilizce *think*, **dh** İngilizce *this* sesini karşılar.
 
+**Sınav ipucu:** Çeviri sorusunda doğru şık, kaynak cümledeki öğelerin hiçbirini eksiltmeyen ve metinde olmayan bir anlam eklemeyen şıktır; şıkları okumadan önce kaynak cümlenin yüklemini, zamanını ve olumlu/olumsuz durumunu belirleyin.
+
 ## 2. Türkçe ile Yunanca Arasındaki Temel Yapı Farkları
 
 | Özellik | Türkçe | Yunanca |
@@ -38,6 +40,8 @@ Okunuşlarda vurgulu hece **´** ile gösterilmiştir; **th** İngilizce *think*
 Bu farkların her biri, çeviri sorularında bir kontrol noktasıdır. Örneğin Türkçede "o" zamirinin cinsi belli değildir; Türkçeden Yunancaya çeviride *αυτός* (erkek) ya da *αυτή* (kadın) seçimi **bağlamdan** yapılır; bağlam cinsiyeti belirtmiyorsa iki seçim de doğru kabul edilebilir. Buna karşılık Yunancadan Türkçeye çeviride *ο αδελφός μου* "erkek kardeşim / ağabeyim", *η αδελφή μου* "kız kardeşim / ablam" anlamındadır ve Türkçe şıkta "kardeşim" denmesi yeterlidir.
 
 **Belirlilik ve "-i" eki:** Türkçede belirtme eki (*kitabı*) çoğunlukla Yunanca belirli tanımlığa (*το βιβλίο*), eksiz nesne (*kitap okuyorum*) ise tanımlıksız ya da belirsiz tanımlıklı nesneye karşılık gelir: *Διαβάζω το βιβλίο.* (Kitabı okuyorum.) — *Διαβάζω βιβλίο / ένα βιβλίο.* (Kitap / bir kitap okuyorum.)
+
+**Sınav ipucu:** Türkçede yüklem sonda, Yunancada çoğunlukla ortadadır; Türkçe eklerin (-dığı için, -ınca, -mek için) Yunancada ayrı bağlaçlarla (*επειδή, όταν, για να*) karşılandığını bilin ve çeviride önce bu eşleşmeyi kurun.
 
 ## 3. Zaman ve Görünüş: Türkçe Kipler Yunancada Nasıl Karşılanır?
 
@@ -65,6 +69,8 @@ Yunanca → Türkçe yönde **παρατατικός** biçimini görünce iki T
 Türkçede "-miş" iki işlev taşır: (1) **sonuç/bitmişlik** ("Kitabı okumuşum, hatırlamıyorum") ve (2) **duyulan, dolaylı bilgi** ("Bakan istifa etmiş"). Yunancada duyulan geçmişi gösteren bir ek **yoktur**; bu anlam sözcüklerle verilir: *λένε ότι* (diyorlar ki), *λέγεται ότι* (söyleniyor ki), *φαίνεται ότι* (görünüşe göre), *σύμφωνα με πληροφορίες* (haberlere göre): *Λέγεται ότι ο υπουργός παραιτήθηκε.* — Bakanın istifa ettiği söyleniyor / Bakan istifa etmiş. Bu nedenle Yunanca bir cümlede böyle bir ifade yoksa Türkçe çeviride "-miş" ile kurulan rivayet anlamı **fazladan anlam** sayılır; tersine, kaynakta *λένε ότι* varken kesin bilgi bildiren "istifa etti" seçeneği eksik çeviridir.
 :::
 
+**Sınav ipucu:** παρατατικός "-ıyordu / -ırdı", aoristos "-dı", *είχα* + değişmez biçim "-mişti" ile karşılanır; Türkçede "hafta sonları, her gün, -ken" gibi ifadeler sürekli geçmişi, "bir kez, dün" tek seferlik geçmişi gösterir.
+
 ## 4. Kip ve Kiplik: Gereklilik, Yeterlilik, İstek, Emir
 
 Mastar olmadığı için Türkçedeki kiplik yapıları Yunancada **να'lı yapılarla** karşılanır.
@@ -85,6 +91,8 @@ Mastar olmadığı için Türkçedeki kiplik yapıları Yunancada **να'lı yap
 | -meyin (olumsuz emir) | μην + να biçimi | *Μην καπνίζετε εδώ.* — Burada sigara içmeyin. |
 
 İki ayrıntıya dikkat edin: **πρέπει** ve **μπορεί** (olasılık anlamında) kişiye göre çekilmez, kişiyi να'dan sonraki fiil gösterir; **μπορώ** ise yeterlilik anlamında kişiyle çekilir. *Μπορεί να έρθει* "Gelebilir (gelmesi mümkün)" ile *Μπορεί να έρθει* "Gelebiliyor (gelme imkânı var)" yazılışta aynıdır; ayrım bağlamdan yapılır.
+
+**Sınav ipucu:** *πρέπει να* "-meli", *μπορώ να* "-ebilmek", *θέλω να* "istemek" yapılarında *να*'dan sonraki gövdeye bakın: tamamlanmış gövde tek seferlik eylemi, sürekli gövde alışkanlığı bildirir. Olumsuz emir *μην* ile kurulur.
 
 ## 5. Yan Cümleler: Türkçe Ek-Fiilimsiler ve Yunanca Bağlaçlar
 
@@ -117,6 +125,22 @@ Türkçede yan cümleler fiile eklenen eklerle (*-ken, -ınca, -dıktan sonra*) 
 **İlgi cümlesinde sıra:** Türkçe sıfat-fiil grubu ismin **önündedir** ("dün gördüğüm adam"), Yunancada ise ilgi cümlesi isimden **sonra** gelir ("adam ki dün gördüm" → *ο άνθρωπος που είδα χθες*). Uzun Türkçe sıfat-fiil gruplarını çevirirken önce ana ismi bulun, sonra ilgi cümlesini *που* ile arkaya ekleyin: "Geçen yıl Atina'da tanıştığımız öğretmen" → *ο δάσκαλος που γνωρίσαμε πέρσι στην Αθήνα*.
 
 **Dolaylı anlatım:** Aktarılan bir **bilgi** *ότι* ile, aktarılan bir **emir/istek** ise *να* ile verilir: *Μου είπε ότι θα έρθει.* — Bana geleceğini söyledi. / *Μου είπε να περιμένω.* — Bana beklememi söyledi.
+
+:::ornek Örnek 1 — Paragraf tamamlama
+Τα τελευταία χρόνια όλο και περισσότεροι τουρίστες επισκέπτονται τα μικρά ελληνικά νησιά. ----. Γι' αυτό, οι κάτοικοι ζητούν από την κυβέρνηση να περιορίσει τον αριθμό των επισκεπτών το καλοκαίρι.
+
+Boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?
+
+A) Τα ελληνικά νησιά είναι γνωστά για τις όμορφες παραλίες τους
+B) Πολλοί νέοι Έλληνες σπουδάζουν στο εξωτερικό
+C) Γι' αυτό οι κάτοικοι είναι πολύ ευχαριστημένοι
+D) Ο τουρισμός φέρνει πολλά χρήματα στα νησιά
+E) Όμως σε μερικά νησιά δεν υπάρχει αρκετό νερό και οι δρόμοι είναι γεμάτοι
+---
+Boşluğun ardından gelen *Γι' αυτό* "bu yüzden" bağlacı, boşluktaki cümlenin **adalıların ziyaretçi sayısının sınırlandırılmasını istemesinin nedenini** vermesi gerektiğini gösterir. E bu nedeni sağlar: "Ancak bazı adalarda yeterli su yok ve yollar dolu." Parça: "Son yıllarda giderek daha fazla turist küçük Yunan adalarını ziyaret ediyor. Ancak bazı adalarda yeterli su yok ve yollar dolu. Bu yüzden ada sakinleri hükümetten yazın ziyaretçi sayısını sınırlandırmasını istiyor." A ve D turizmin olumlu yanlarını anlatır ve sınırlama talebini açıklamaz. B konu dışıdır. C sakinlerin memnun olduğunu söyleyerek sonraki cümleyle çelişir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Yan cümle bağlaçlarını Türkçe ek-fiilimsilerle eşleştirerek çalışın (*όταν* "-ınca", *ενώ* "-ken / oysa", *αφού* "-dıktan sonra / madem", *για να* "-mek için"); paragraf sorularında ise boşluktan sonra gelen *γι' αυτό, όμως, επίσης* gibi bağlayıcılar boşluğun işlevini gösterir.
 
 ## 6. Kim Kime Ne Yaptı? Zamirler ve "Ters Yapılar"
 
@@ -162,6 +186,22 @@ Eylemi yapan **από** ile verilir: *Το βιβλίο γράφτηκε από 
 
 **Ettirgen:** Türkçe "-dır, -t" ekleri için Yunancada tek bir ek yoktur; **βάζω κάποιον να** (birine yaptırmak), **κάνω κάποιον να** (birini bir duruma sokmak) ya da ayrı bir fiil kullanılır: *Ο δάσκαλος έβαλε τους μαθητές να διαβάσουν το κείμενο.* — Öğretmen öğrencilere metni okuttu. *Με έκανε να γελάσω.* — Beni güldürdü. Gündelik dilde hizmeti başkasına yaptırma çoğu kez etken fiille söylenir: *Έκοψα τα μαλλιά μου.* — Saçımı kestirdim (kelimesi kelimesine: kestim).
 
+:::ornek Örnek 2 — Anlamca en yakın cümle (edilgen çatı)
+«Το σπίτι χτίστηκε από τον παππού μου πριν από πενήντα χρόνια.»
+
+Bu cümleye anlamca en yakın cümle hangisidir?
+
+A) Ο παππούς μου έμενε σε αυτό το σπίτι πριν από πενήντα χρόνια.
+B) Το σπίτι έχτισε τον παππού μου πριν από πενήντα χρόνια.
+C) Ο παππούς μου θα χτίσει το σπίτι σε πενήντα χρόνια.
+D) Ο παππούς μου αγόρασε το σπίτι πριν από πενήντα χρόνια.
+E) Ο παππούς μου έχτισε το σπίτι πριν από πενήντα χρόνια.
+---
+*χτίστηκε*, *χτίζω* "inşa etmek" fiilinin **edilgen aoristos** biçimidir; eylemi yapan *από* + belirtme hâliyle (*από τον παππού μου*) verilmiştir: "Ev elli yıl önce dedem tarafından yapıldı." [to spíti htístike apó ton papú mu prin apó penínda hrónia] Etken çatıya çevrildiğinde eylemi yapan özne olur: *Ο παππούς μου έχτισε το σπίτι* — "Dedem evi elli yıl önce yaptı." (E) A fiili "oturuyordu" olarak değiştirir. B rolleri ters çevirir ("ev dedemi yaptı"). C zamanı geleceğe taşır. D fiili "satın aldı" yapar. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** *αρέσει, λείπει, πονάει* gibi "ters yapılı" fiillerde Türkçedeki öznenin Yunancada ilgi/belirtme hâlindeki zamir ya da *σε* ile verildiğini unutmayın; edilgen cümlede ise eylemi yapanı *από* + belirtme hâlinde arayın.
+
 ## 7. Varlık, Miktar, Karşılaştırma ve Zaman İfadeleri
 
 Bu öğeler çeviri şıklarında en kolay değiştirilen "küçük ayrıntılardır"; her şıkta ayrı ayrı kontrol edilmelidir.
@@ -189,6 +229,21 @@ Bu öğeler çeviri şıklarında en kolay değiştirilen "küçük ayrıntılar
 
 **Olumsuzluk ve belirsizlik sözcükleri:** *Δεν ήρθε κανείς.* — Kimse gelmedi. *Όλοι ήρθαν.* — Herkes geldi. *Δεν ξέρω τίποτα.* — Hiçbir şey bilmiyorum. *Ούτε εγώ.* — Ben de (değil). Yunancada çift olumsuzluk olağandır; Türkçeye tek olumsuzlukla çevrilir.
 
+:::ornek Örnek 3 — Diyalog tamamlama (karşılaştırma)
+— Ποιο είναι πιο ακριβό, το τρένο ή το αεροπλάνο;
+— Το αεροπλάνο είναι ---- το τρένο, αλλά είναι πολύ πιο γρήγορο.
+
+A) πιο ακριβό από
+B) πιο φθηνό από
+C) λιγότερο ακριβό από
+D) το πιο ακριβό
+E) πιο ακριβό σαν
+---
+Cevabın ikinci kısmı *αλλά* "ama" ile uçağın bir **üstünlüğünü** (çok daha hızlı olması) bildirir; dolayısıyla ilk kısım bir **dezavantaj** içermelidir: "Uçak trenden daha pahalı, ama çok daha hızlı." Karşılaştırma *πιο* + sıfat + **από** + belirtme hâli ile kurulur: *πιο ακριβό από το τρένο*. B ve C uçağı daha ucuz gösterir; iki olumlu özellik *αλλά* ile bağlanmaz. D en üstünlük derecesidir ve *από το τρένο* ile birlikte kullanılamaz. E'deki *σαν* "gibi" benzetme bildirir, karşılaştırma için kullanılmaz. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Miktar ve karşılaştırma ifadelerinde *πιο … από* "-den daha", *τόσο … όσο* "kadar", *λιγότερο … από* "-den daha az" anlamındadır; çeviri şıklarında karşılaştırmanın yönünü ters çeviren seçenek en sık görülen çeldiricidir.
+
 ## 8. Adım Adım Çözüm Yöntemi ve Çeldirici Türleri
 
 ### Beş adımlı kontrol
@@ -215,9 +270,11 @@ Bu sırayla ilerlerken her adımda uyumsuz şıkları **eleyin**; genellikle ü�
 | Ayrıntı | "iki milyon" yerine "iki bin"; "hastane" yerine "okul"; "hemen" yerine "geç" |
 | Fazladan anlam | kaynakta olmayan "yaklaşık", "belki", "-miş" eklenmesi |
 
+**Sınav ipucu:** Beş adımlı kontrolü her soruda aynı sırayla uygulayın; çeldirici türlerini (zaman kayması, olumsuzluk ekleme/silme, rol değişimi, kesinlik derecesi değişimi) tanıdığınızda şıkları gerekçeli olarak eleyebilirsiniz.
+
 ## 9. Çözümlü Örnekler
 
-:::ornek Örnek 1 — Yunanca → Türkçe (παρατατικός)
+:::ornek Örnek 4 — Yunanca → Türkçe (παρατατικός)
 "Όταν ήμουν φοιτητής, δούλευα τα Σαββατοκύριακα σε ένα καφέ." cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
 
 A) Öğrenciyken bir hafta sonu bir kafede çalıştım.
@@ -229,7 +286,7 @@ E) Öğrenci olunca hafta sonları bir kafede çalışacağım.
 Önce zamanı belirleyelim: *ήμουν* (idim) ve *δούλευα* (çalışırdım/çalışıyordum) geçmiştir; *δούλευα* bir **παρατατικός** biçimidir ve *τα Σαββατοκύριακα* (hafta sonları, çoğul) tekrarlanan bir alışkanlık bildirir. Bu anlam Türkçede "-ardı" ile verilir: "çalışırdım". A'da tek seferlik "çalıştım" ve tekil "bir hafta sonu" vardır; C'de *όταν* (-dığında) sebep bağlacına çevrilmiş ve zaman şimdiki olmuştur; D olumsuzdur; E gelecek zamandır. [ótan ímun fititís, dhúleva ta savatokíriaka se éna kafé] **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 2 — Türkçe → Yunanca (pluperfekt ve sıralama)
+:::ornek Örnek 5 — Türkçe → Yunanca (pluperfekt ve sıralama)
 "Bu kitabı okumadan önce filmini izlemiştim." cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?
 
 A) Αφού διάβασα αυτό το βιβλίο, είδα την ταινία του.
@@ -241,7 +298,7 @@ E) Ενώ διάβαζα αυτό το βιβλίο, έβλεπα την ται�
 Kaynak cümlede iki kontrol noktası vardır: **sıralama** (önce film, sonra kitap: "okumadan önce" = *πριν διαβάσω*) ve **zaman** ("izlemiştim" = *είχα δει*, pluperfekt). C ikisini de doğru verir. A sırayı tersine çevirir ("okuduktan sonra izledim"); B geleceğe taşır ("izleyeceğim"); D olumsuzdur ("izlememiştim"); E eş zamanlılık bildirir ("okurken izliyordum"). *πριν*'den sonra fiilin θα'sız tamamlanmış gövdeyle (*διαβάσω*) gelmesine de dikkat edin. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 3 — Yunanca → Türkçe (λείπει yapısı)
+:::ornek Örnek 6 — Yunanca → Türkçe (λείπει yapısı)
 "Από τότε που μετακόμισα στην Αθήνα, μου λείπει πολύ η οικογένειά μου." cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
 
 A) Atina'ya taşındığımdan beri ailem beni çok özlüyor.
@@ -253,7 +310,7 @@ E) Ailem Atina'ya taşındığından beri onları çok özlüyorum.
 *μου λείπει η οικογένειά μου* yapısında duyguyu yaşayan kişi **μου** (ben), özlenen ise yalın hâldeki **η οικογένειά μου** (ailem)'dir: "Ailemi özlüyorum." A yönü tersine çevirmiştir. *Από τότε που μετακόμισα* "taşındığımdan beri" demektir; B bunu "taşınmadan önce"ye, E ise taşınan kişiyi "ailem"e çevirmiştir (*μετακόμισα* 1. tekil kişidir). D'de özlem anlamı kaybolmuştur. [apó tóte pu metakómisa stin athína, mu lípi polí i ikoyéniá mu] **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 4 — Türkçe → Yunanca (dolaylı emir)
+:::ornek Örnek 7 — Türkçe → Yunanca (dolaylı emir)
 "Öğretmen bize ödevi yarına kadar bitirmemizi söyledi." cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?
 
 A) Ο δάσκαλος μάς είπε να τελειώσουμε την εργασία μέχρι αύριο.
@@ -265,7 +322,7 @@ E) Ο δάσκαλος μάς είπε να τελειώσουμε την εργ
 Aktarılan söz bir **emir/istek** olduğu için *ότι* değil **να** ile kurulur; να'dan sonraki fiil, işi yapacak kişiye (biz) göre çekilir: *να τελειώσουμε*. B, aktarılan içeriği bilgiye çevirmiş ve işi bitireni öğretmen yapmıştır; C konuşanla dinleyenin yerini değiştirmiştir; D olumsuz, E ise zaman bakımından (*χθες* dün) hatalıdır. A'daki vurgulu **μάς**, zamirin "bize" anlamında nesne olduğunu gösterir; vurgusuz *ο δάσκαλός μας* "öğretmenimiz" demek olurdu. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 5 — Yunanca → Türkçe (rivayet)
+:::ornek Örnek 8 — Yunanca → Türkçe (rivayet)
 "Λέγεται ότι η γέφυρα θα κλείσει για επισκευές τον επόμενο μήνα." cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
 
 A) Köprü geçen ay onarım için kapatıldı.
@@ -277,7 +334,7 @@ E) Köprünün onarımının gelecek ay biteceği söyleniyor.
 *Λέγεται ότι* "söyleniyor ki", yani **duyulan bilgi** bildirir; *θα κλείσει* gelecek zaman, *τον επόμενο μήνα* "gelecek ay", *για επισκευές* "onarım için" demektir. B bütün öğeleri korur. A zamanı ve rivayet anlamını, C kesinlik ekleyerek rivayet anlamını bozar; D olumsuzdur; E'de "kapanma" yerine "onarımın bitmesi" konmuştur. [léğete óti i yéfira tha klísi ya episkevés ton epómeno mína] **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Türkçe → Yunanca (αρέσει ve sayı uyumu)
+:::ornek Örnek 9 — Türkçe → Yunanca (αρέσει ve sayı uyumu)
 "Bu şarkılar annemin çok hoşuna gidiyor." cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?
 
 A) Η μητέρα μου αρέσει πολύ αυτά τα τραγούδια.
@@ -289,7 +346,7 @@ E) Η μητέρα μου τραγουδάει συχνά αυτά τα τραγ
 *αρέσω* yapısında beğenen kişi **σε + belirtme** (*στη μητέρα μου*) ya da ilgi zamiriyle verilir; beğenilen şey öznedir ve fiil onunla sayı bakımından uyar. Özne *αυτά τα τραγούδια* çoğul olduğundan fiil de çoğul olmalıdır: **αρέσουν**. A'da beğenen kişi yalın hâlde özne yapılmış ve fiil tekildir; B'de fiil tekil kalmıştır; C olumsuzdur ve "çok" anlamı kaybolmuştur; E "annem bu şarkıları sık sık söyler" demektir. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 7 — Türkçe → Yunanca (geçmişte gerçek dışı koşul)
+:::ornek Örnek 10 — Türkçe → Yunanca (geçmişte gerçek dışı koşul)
 "Daha çok çalışsaydın sınavı geçerdin." cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?
 
 A) Αν διαβάσεις περισσότερο, θα περάσεις τις εξετάσεις.
@@ -301,7 +358,7 @@ E) Αν δεν είχες διαβάσει περισσότερο, δεν θα �
 "Çalışsaydın … geçerdin" yapısı, **geçmişte gerçekleşmemiş** bir koşulu anlatır (çalışmadın, geçemedin). Bu anlam *αν + είχα + απαρέμφατο → θα είχα + απαρέμφατο* ile verilir: D. A gerçekleşebilir gelecek koşuldur ("çalışırsan geçersin"); B bir sebep–sonuç ("çalıştığın için geçtin"), C bir zıtlık ("çok çalışmana rağmen geçemedin") bildirir; E ise koşulu ve sonucu olumsuz yaparak anlamı tersine çevirir (kişinin çalıştığını ve geçtiğini ima eder). **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 8 — Yunanca → Türkçe (-οντας ulacı ve olumsuzluk)
+:::ornek Örnek 11 — Yunanca → Türkçe (-οντας ulacı ve olumsuzluk)
 "Μπαίνοντας στο σπίτι, κατάλαβα αμέσως ότι κάτι δεν πήγαινε καλά." cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
 
 A) Eve girer girmez her şeyin yolunda olduğunu anladım.
@@ -313,7 +370,7 @@ E) Eve girdiğimde bir şeylerin yolunda gitmediğini sonradan anladım.
 *Μπαίνοντας* (*μπαίνω* "girmek" fiilinin ulacı) "girerken / girince" anlamındadır; *κατάλαβα αμέσως* "hemen anladım", *κάτι δεν πήγαινε καλά* "bir şey iyi gitmiyordu / bir şeyler yolunda değildi" demektir. B tüm öğeleri korur. A olumsuzluğu kaldırmıştır; C'de "girmek" yerine "çıkmak" (*βγαίνοντας*) gelmiştir; D sıralamayı ve zamanı ("girmeden önce … anlamıştım") değiştirmiştir; E'de *αμέσως* (hemen) yerine "sonradan" konmuştur. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 9 — Cümle tamamlama (zıtlık ilişkisi)
+:::ornek Örnek 12 — Cümle tamamlama (zıtlık ilişkisi)
 Παρόλο που έβρεχε πολύ όλη μέρα, ----.
 
 A) μείναμε στο σπίτι και είδαμε τηλεόραση
@@ -324,6 +381,8 @@ E) τα παιδιά δεν πήγαν στο σχολείο
 ---
 *Παρόλο που* "-e rağmen, -dığı hâlde" anlamında **zıtlık** kurar: ikinci cümle, yağmurun normalde yol açacağı sonucun **tersini** içermelidir. "Bütün gün çok yağmur yağmasına rağmen parkta yürüyüşe çıktık" (C) bu beklentiyi karşılar. A, D ve E yağmurun **beklenen sonuçlarıdır** (evde kalmak, yolun kapanması, okula gidilmemesi) ve ancak *επειδή* (çünkü) ile kurulabilir; B ise yağmuru tekrar gerekçe olarak sunduğu için zıtlık ilişkisi kurmaz. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Çözümlü örnekleri yeniden çözerken her şık için hangi çeldirici türüne girdiğini yazın; kendi hatalarınızın hangi türde yoğunlaştığını görmek, sınavdan önce nereye odaklanmanız gerektiğini gösterir.
 
 ## 10. Özet Tablo: Çeviride Kontrol Noktaları
 
@@ -351,6 +410,8 @@ E) τα παιδιά δεν πήγαν στο σχολείο
 - İlgi cümlesi Yunancada **isimden sonra**: *ο άνθρωπος που είδα*.
 :::
 
+**Sınav ipucu:** Tablodaki kontrol noktalarını sınavda bir zihin listesi olarak kullanın: zaman, kip, olumsuzluk, kişi ve bağlaç; beşini de doğrulayan şık doğru cevaptır.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ÖSYM'nin yabancı dil sınavlarında Yunanca için çeviri sorularının sayısı, iki yönün (Yunanca → Türkçe, Türkçe → Yunanca) dağılımı ve sınavın biçimi dönemden döneme değişebilir; kesin bilgi için **güncel ÖSYM kılavuzunu** esas alın. Hangi düzenleme uygulanırsa uygulansın, çeviri soruları için şu stratejiler geçerlidir:
@@ -367,6 +428,8 @@ E) τα παιδιά δεν πήγαν στο σχολείο
 - Yanlış yaptığınız çeviri sorularında hatanın **türünü** (zaman, rol, sıralama, olumsuzluk, kelime) not edin; birkaç hafta sonra hangi tür hatayı sık yaptığınızı görür ve ona odaklanırsınız.
 - *αρέσει, λείπει, πονάει* gibi "ters yapılı" fiilleri ve *λένε ότι* tipi rivayet kalıplarını ayrı bir listede toplayın.
 - Uygulamadaki çeviri sorularını ve hap bilgi kartlarını aralıklı tekrarla yeniden çözün; özellikle el_gramer konusundaki fiil sistemi tablosunu çeviri çalışmasından önce gözden geçirin.
+
+**Sınav ipucu:** İki şık arasında kaldığınızda her birini kaynak dile geri çevirin; kaynak cümlede karşılığı olmayan tek bir kelime ("kesin olarak", "hemen", "artık") içeren şıkkı eleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Modern Yunancanın ve Türkiye Türkçesinin standart dilbilgisi normları esas alınarak, iki dilin yapısal karşılaştırması temelinde özgün olarak hazırlanmıştır. Zaman ve kip eşleştirmeleri olağan karşılıkları gösterir; bağlama göre başka çeviri seçenekleri de doğru olabilir. Sınav biçimi, soru sayısı ve kapsamı için güncel ÖSYM kılavuzu esas alınmalıdır. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

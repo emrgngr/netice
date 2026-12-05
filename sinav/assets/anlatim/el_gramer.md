@@ -23,6 +23,8 @@ Sınav açısından bakıldığında Yunanca dilbilgisi soruları büyük ölç�
 
 Bu anlatımda örnek cümlelerin yanında köşeli parantez içinde Latin harfli okunuş verilmiştir. Vurgulu hece **´** işaretiyle gösterilir. Türk okuru için şu üç sese dikkat edin: **θ = th** (İngilizce *think* sözcüğündeki ses), **δ = dh** (İngilizce *this* sözcüğündeki ses), **γ** ise a, o, u ve ünsüz önünde gırtlaktan gelen yumuşak bir ğ, e ve i önünde **y** gibi okunur. **χ**, Türkçe h'den daha sert, gırtlaktan çıkan bir "h"dir.
 
+**Sınav ipucu:** Yunancada fiil sonu kişiyi gösterdiği için özne zamiri çoğu zaman düşer; cümlenin öznesini fiil ekinden (*-ω* ben, *-εις* sen, *-ουμε* biz, *-ουν* onlar) okuyun ve şıklardaki kişi uyumsuzluğunu buna göre eleyin.
+
 ## 2. Alfabe, Harf Grupları ve Vurgu
 
 ### Yunan alfabesi
@@ -89,6 +91,8 @@ Ayrıca vurgunun yeri iki ayrı sözcüğü ayırabilir: *γέρος* [yéros] y
 **İki nokta işareti (διαλυτικά):** İki ünlünün grup olarak değil, ayrı okunacağını gösterir: *τσάι* [tsái] (vurgu yeterli), *κοροϊδεύω* [koroidhévo] alay etmek.
 
 **Noktalama:** Yunancada soru işareti **;** biçimindedir (*Τι κάνεις;* — Nasılsın?). Üst nokta (·, άνω τελεία) Türkçedeki noktalı virgül işlevini görür.
+
+**Sınav ipucu:** Vurgu işareti anlam ayırt eder (*γέρος* yaşlı adam / *γερός* sağlam, *νόμος* yasa / *νομός* il); iki şık yalnız vurgu yeriyle ayrılıyorsa, anlamı bağlamdan belirleyin.
 
 ## 3. İsim: Cins, Sayı, Hâl ve Tanımlık
 
@@ -159,6 +163,8 @@ E) στις / στον
 *θάλασσα* (deniz) dişil tekildir: σε + τη → **στη**. Kelime θ ile başladığı için son -ν düşer (*στη θάλασσα*). *βουνά* (dağlar) nötr *βουνό*'nun çoğuludur: σε + τα → **στα**. A'da eril tekil ve dişil çoğul biçimler, C'de nötr tekil ve eril çoğul biçimler, D'de ikinci boşluk tekil, E'de her ikisi de uyumsuzdur. Cümle: "Her pazar ailem denize ve dağlara gider." [káthe kiriakí i ikoyénia mu piyéni sti thálasa ke sta vuná] **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** *σε* + tanımlık kaynaşmasında (*στον, στη, στο, στους, στις, στα*) önce ismin cinsini ve sayısını belirleyin; ardından son -ν'nin korunup korunmadığını ünsüz kuralına göre kontrol edin.
+
 ## 4. İsim Çekimi: Sık Modeller
 
 Aşağıdaki modeller, sınavda karşılaşılacak isimlerin büyük çoğunluğunu kapsar. Her tabloda tanımlıkla birlikte verilmiştir; çünkü sınavda hâl çoğu kez **tanımlık + isim** ikilisinden anlaşılır.
@@ -228,6 +234,8 @@ Gündelik dildeki edatların hemen hepsi **belirtme hâli** ister:
 
 Yer bildiren zarflar edatla birleşerek öbek kurar: *κοντά σε* (yakınında), *μακριά από* (uzağında), *δίπλα σε* (yanında), *μέσα σε* (içinde), *έξω από* (dışında), *πάνω σε* (üstünde), *κάτω από* (altında), *μπροστά σε/από* (önünde), *πίσω από* (arkasında), *απέναντι από* (karşısında): *Η στάση δεν είναι μακριά από εδώ.* — Durak buradan uzak değil.
 
+**Sınav ipucu:** Edatlardan sonra isim belirtme hâline girer (*με τον φίλο μου, για τη Μαρία*); ilgi hâli ise iyelik ve tamlamada kullanılır (*το σπίτι του πατέρα*). Edattan sonra yalın ya da ilgi hâli içeren şık genellikle yanlıştır.
+
 ## 5. Sıfat ve Karşılaştırma
 
 Sıfat, nitelediği isimle **cins, sayı ve hâl** bakımından uyar ve normalde **isimden önce** gelir: *η όμορφη θάλασσα, ένας καλός φίλος, τα μεγάλα σπίτια*.
@@ -270,6 +278,8 @@ Karşılaştırılan öğe **από + belirtme hâli** ile verilir: *Ο Νίκο
 :::dikkat Sık yapılan hata: Karşılaştırmada "-den" με değil, από'dur
 Türkçedeki "ile" karşılığı olan *με*, karşılaştırmada **asla** kullanılmaz. "Benden daha büyük" *μεγαλύτερος από μένα*'dır. İkinci sık hata **çift karşılaştırmadır**: *πιο ψηλότερος* yanlıştır; ya *πιο ψηλός* ya *ψηλότερος* denir. Üçüncü olarak "en" anlamı için mutlaka **tanımlık** gerekir: *το ψηλότερο βουνό* = en yüksek dağ, ama *ένα ψηλότερο βουνό* = daha yüksek bir dağ. Sıfatın, nitelediği ismin cinsine uymasını da kontrol edin: *βουνό* nötr olduğu için *το ψηλότερο*, *θάλασσα* dişil olduğu için *η πιο όμορφη*.
 :::
+
+**Sınav ipucu:** Karşılaştırmada *πιο* + sıfat ya da *-τερος* ekli biçim kullanılır, ikisi birlikte kullanılmaz (*πιο μεγαλύτερος* yanlıştır); karşılaştırılan öğe *από* + belirtme hâliyle verilir. Sıfatın, nitelediği isme cins, sayı ve hâlde uyduğunu kontrol edin.
 
 ## 6. Zamirler
 
@@ -327,6 +337,8 @@ E) Θα δώσω το γράμμα αυτή αύριο.
 ---
 Zayıf zamir çekimli fiilden önce, **θα ile fiil arasına** girer: *θα της δώσω* [tha tis dhóso]. "Ona (kime?)" dolaylı nesne olduğundan **ilgi** biçimi *της* gerekir. A'da zamir fiilin arkasına atılmış (yalnızca emirde mümkün), B'de θα'nın önüne geçmiş, D'de belirtme biçimi *την* kullanılmış (bu "onu" demektir), E'de ise yalın *αυτή* nesne yerinde kullanılmıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Zayıf zamir çekimli fiilden önce, olumlu emirden ve ulaçtan sonra gelir; *θα* ve *να* ile fiil arasına girer (*θα της δώσω, να το κάνεις*). Zamirin fiilin arkasına yerleştirildiği bildirme cümlesi yanlıştır.
 
 ## 7. Fiil: Gövdeler, Çekim Grupları ve Şimdiki Zaman
 
@@ -415,6 +427,20 @@ Her fiilin bir **sürekli (ενεστωτικό) gövdesi** ve bir **tamamlanmı
 
 *ξέρω* (bilmek) ve *είμαι* (olmak) fiillerinin tamamlanmış gövdesi yoktur: *θα ξέρω, να είμαι, ήξερα, ήμουν*.
 
+:::ornek Örnek 3 — Hatalı cümleyi bulma (kişi uyumu)
+Aşağıdaki cümlelerden hangisinde fiil çekimi **yanlıştır**?
+
+A) Εγώ είμαι φοιτητής στο πανεπιστήμιο.
+B) Εμείς μένουμε στην Αθήνα.
+C) Τα παιδιά παίζουν στο πάρκο.
+D) Η Μαρία έρχεται αύριο.
+E) Εσύ μιλάει πολύ καλά ελληνικά.
+---
+*μιλάω/μιλώ* (konuşmak) vurgusu son hecede olan B grubu bir fiildir; 2. tekil kişi biçimi **μιλάς**'tır: *Εσύ **μιλάς** πολύ καλά ελληνικά.* — "Sen Yunancayı çok iyi konuşuyorsun." [esí milás polí kalá eliniká] E'deki *μιλάει* 3. tekil kişi biçimidir ve *εσύ* öznesiyle uyuşmaz. A'da *είμαι* 1. tekil, B'de *μένουμε* 1. çoğul, C'de *παίζουν* 3. çoğul kişiyle doğru çekilmiştir. D'deki *έρχεται*, -ομαι ile biten *έρχομαι* fiilinin 3. tekil biçimidir ve doğrudur. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Çekim sorusunda fiilin hangi grupta olduğunu (A grubu *-ω*, B grubu vurgusu sonda *-άω/-ώ*, edilgen görünümlü *-ομαι*) belirleyin; ardından öznenin kişisine bakarak eki seçin. Sürekli ve tek seferlik gövdeyi (*παίρνω / πάρω*) birbirinden ayırmak gelecek ve να'lı yapıların anahtarıdır.
+
 ## 8. Geçmiş Zamanlar
 
 ### Aoristos (αόριστος): tek seferlik geçmiş
@@ -458,6 +484,8 @@ Yunancanın bileşik zamanları, **έχω** yardımcı fiili ile **απαρέμ�
 - **Υπερσυντέλικος (pluperfekt) — είχα + απαρέμφατο:** Geçmişteki bir andan önce tamamlanmış eylem; Türkçe **"-mıştı"**: *Όταν έφτασα στον σταθμό, το τρένο είχε ήδη φύγει.* — İstasyona vardığımda tren çoktan gitmişti.
 - **Συντελεσμένος μέλλοντας — θα έχω + απαρέμφατο:** Gelecekteki bir ana kadar tamamlanmış olacak eylem; "-mış olacak": *Μέχρι το Σάββατο θα έχω τελειώσει.* — Cumartesiye kadar bitirmiş olacağım.
 
+**Sınav ipucu:** Aoristos tamamlanmış tek bir olayı, παρατατικός süren ya da alışkanlık hâlindeki geçmişi bildirir. *χθες, πέρσι, ξαφνικά* aoristosa; *κάθε μέρα, συχνά, όταν ήμουν παιδί* παρατατικός'a işaret eder.
+
 ## 9. Gelecek Zaman, να'lı Yapı ve Emir
 
 ### Gelecek zaman: θα
@@ -483,7 +511,7 @@ Modern Yunancada **mastar yoktur**. Türkçede mastarla kurulan "öğrenmek isti
 
 να'lı yapıyı açan başka sözcükler: **για να** (-mek için: *Ήρθα για να σε δω.* — Seni görmek için geldim), **χωρίς να** (-meden: *Έφυγε χωρίς να πει τίποτα.* — Hiçbir şey söylemeden gitti), **πριν (να)** (-meden önce: *Πρέπει να γυρίσουμε σπίτι πριν νυχτώσει.* — Hava kararmadan eve dönmeliyiz), **ας** (-elim, -sin: *Ας πάμε!* — Gidelim!).
 
-:::ornek Örnek 3 — να'lı yapıda kişi ve gövde
+:::ornek Örnek 4 — να'lı yapıda kişi ve gövde
 Ο γιατρός είπε ότι πρέπει ---- αυτό το φάρμακο δύο φορές την ημέρα.
 
 A) να παίρνεις
@@ -510,6 +538,8 @@ Düzensiz ve çok sık emirler: *έλα / ελάτε* (gel/gelin), *πες / π�
 
 **Olumsuz emirde emir biçimi kullanılmaz;** **μην + υποτακτική** gelir: *Μην ανοίγεις το παράθυρο!* — Pencereyi açma! (genel/sürekli) *Μην ανοίξεις το παράθυρο!* — (Şimdi) pencereyi açma! *Μην καπνίζετε εδώ.* — Burada sigara içmeyin. Kibar rica için emir yerine soru tercih edilir: *Μπορείτε να κλείσετε το παράθυρο;* — Pencereyi kapatır mısınız?
 
+**Sınav ipucu:** Yunancada mastar yoktur; "-mek istiyorum, -meliyim, -ebilirim" yapıları *να* + fiil ile kurulur. Tek seferlik eylemde *να* + tamamlanmış gövde (*να πάρεις*), süreklilik ya da alışkanlıkta *να* + sürekli gövde (*να παίρνεις*) seçin.
+
 ## 10. Olumsuzluk ve Koşul Cümleleri
 
 ### δεν – μην – όχι
@@ -532,6 +562,20 @@ Yunancada **çift olumsuzluk** kuraldır: *κανείς, τίποτα, ποτέ,
 | Geçmişte gerçek dışı | αν + είχα + απαρέμφατο → θα είχα + απαρέμφατο | *Αν το είχα ξέρει, θα σου είχα πει.* (Bilseydim sana söylerdim.) |
 
 Koşul cümlesinde *αν*'dan sonra **θα gelmez**: "Yarın yağmur yağarsa" *Αν θα βρέξει* değil, *Αν βρέξει*'dir.
+
+:::ornek Örnek 5 — Türkçe → Yunanca çeviri (gerçekleşebilir koşul)
+"Erken bitirirsek sinemaya gideceğiz."
+
+A) Αν τελειώναμε νωρίς, θα πηγαίναμε σινεμά.
+B) Αν θα τελειώσουμε νωρίς, θα πάμε σινεμά.
+C) Όταν τελειώσαμε νωρίς, πήγαμε σινεμά.
+D) Αν δεν τελειώσουμε νωρίς, θα πάμε σινεμά.
+E) Αν τελειώσουμε νωρίς, θα πάμε σινεμά.
+---
+Türkçe cümle gelecekte **gerçekleşebilir** bir koşul bildirir. Bu koşul Yunancada *αν* + tamamlanmış gövde (θα'sız) ile, sonuç ise *θα* + fiil ile kurulur: *Αν τελειώσουμε νωρίς, θα πάμε σινεμά.* [an teliósume norís, tha páme sinemá] A παρατατικός ile **gerçek dışı** koşul kurar ("erken bitirseydik sinemaya giderdik"). B'de *αν*'dan sonra *θα* kullanılmıştır; bu yapı standart dilde yanlıştır. C geçmişte gerçekleşmiş bir olayı anlatır ("erken bitirdiğimizde sinemaya gittik"). D koşulu olumsuz yapar ("bitirmezsek"). **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Olumsuzlukta *δεν* bildirme kipinde, *μην* ise *να*'lı yapı ve olumsuz emirde kullanılır. Koşul cümlesinde zamanı belirleyen ana cümlenin yüklemidir: *θα* + şimdiki biçim gerçekleşebilir, *θα* + παρατατικός gerçek dışı koşul bildirir.
 
 ## 11. Bağlaçlar ve Yan Cümleler
 
@@ -562,7 +606,7 @@ Bağlaçlar, hem dilbilgisi hem çeviri sorularında anlam ilişkisini kuran kil
 Türkçede "Bitirince seni arayacağım" cümlesindeki "bitirince" gelecekten söz etse de Yunancada **όταν, μόλις, αν, πριν, αφού** gibi bağlaçlardan sonra gelecek anlamı **θα'sız tamamlanmış gövdeyle** (υποτακτική) verilir: *Όταν τελειώσω, θα σε πάρω τηλέφωνο.* *Όταν θα τελειώσω* biçimi gündelik konuşmada duyulsa da standart dilbilgisinde ve sınav şıklarında tercih edilmez. Ana cümledeki *θα* ise yerinde kalır.
 :::
 
-:::ornek Örnek 4 — Aoristos mu, παρατατικός mu?
+:::ornek Örnek 6 — Aoristos mu, παρατατικός mu?
 Πέρσι, όταν δούλευα στη Θεσσαλονίκη, κάθε Σάββατο ---- στη θάλασσα με τους συναδέλφους μου.
 
 A) πήγα
@@ -574,7 +618,7 @@ E) έχω πάει
 *Πέρσι* (geçen yıl) ve yan cümledeki *δούλευα* geçmişi gösterir; bu, B, C ve E'yi eler. *κάθε Σάββατο* (her cumartesi) ise **geçmişte tekrarlanan alışkanlık** bildirir; bu anlam aoristos (*πήγα* — tek seferlik "gittim") ile değil, **παρατατικός** ile verilir: *πήγαινα* [píyena] "giderdim". Cümle: "Geçen yıl Selanik'te çalışırken her cumartesi iş arkadaşlarımla denize giderdim." **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 5 — Pluperfekt
+:::ornek Örnek 7 — Pluperfekt
 Όταν φτάσαμε στο θέατρο, η παράσταση ---- ήδη.
 
 A) αρχίζει
@@ -586,7 +630,7 @@ E) να αρχίσει
 Cümlede geçmişteki bir an (*φτάσαμε* — vardık) ve **o andan önce tamamlanmış** bir eylem vardır; *ήδη* (çoktan) bu anlamı pekiştirir. Bu Türkçedeki "-mıştı" yapısıdır ve **είχα + απαρέμφατο** ile kurulur: *είχε αρχίσει* [íhe arhísi]. D'deki perfekt, olayı şimdiki zamana bağlar ve geçmişteki bir an için uygun değildir; A ve C zaman bakımından uyumsuzdur; E'deki να'lı yapı bağımsız yüklem olamaz. Cümle: "Tiyatroya vardığımızda gösteri çoktan başlamıştı." **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Sıfat uyumu ve karşılaştırma
+:::ornek Örnek 8 — Sıfat uyumu ve karşılaştırma
 Η Αθήνα είναι ---- πόλη της Ελλάδας.
 
 A) ο μεγαλύτερος
@@ -598,7 +642,7 @@ E) το μεγαλύτερο
 "En büyük" anlamı **tanımlık + karşılaştırma biçimi** ile verilir. *πόλη* dişil tekil olduğundan hem tanımlık hem sıfat dişil olmalıdır: *η μεγαλύτερη*. A eril, E nötrdür; B'de *πιο* ile *-τερη* birlikte kullanılarak çift karşılaştırma hatası yapılmıştır; C'de anlamsız bir *από* vardır. Cümle: "Atina, Yunanistan'ın en büyük şehridir." [i athína íne i megalíteri póli tis eládhas] **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 7 — Olumsuzluk sözcüğü
+:::ornek Örnek 9 — Olumsuzluk sözcüğü
 Σε παρακαλώ, ---- ξεχάσεις να μου τηλεφωνήσεις όταν φτάσεις.
 
 A) δεν
@@ -610,7 +654,7 @@ E) χωρίς
 Cümle bir rica/öğüttür ve boşluktan sonraki *ξεχάσεις* fiili **υποτακτική** (tamamlanmış gövde, να'lı biçim) hâlindedir. Olumsuz emir ve dilek kipi **μην** ile kurulur: *μην ξεχάσεις* [min ksehásis] — unutma. *δεν* bildirme kipinde kullanılır ve υποτακτική ile tek başına gelmez; *όχι* fiili olumsuzlamaz; *ούτε* "ne de" anlamındadır; *χωρίς* "-sız" demektir ve να gerektirir (*χωρίς να*). Cümle: "Lütfen, vardığında beni aramayı unutma." **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 8 — İlgi hâli ve tanımlık
+:::ornek Örnek 10 — İlgi hâli ve tanımlık
 Η απόφαση ---- για τη νέα οικονομική πολιτική ανακοινώθηκε χθες.
 
 A) η κυβέρνηση
@@ -621,6 +665,20 @@ E) τις κυβερνήσεις
 ---
 Boşluk, *η απόφαση* (karar) ismini tamamlayan bir **tamlayandır**: "hükümetin kararı". İyelik ilgi hâliyle verilir; *κυβέρνηση* dişil tekil olduğundan tanımlık **της**, isim de -ς eklenmiş biçimde olur: *της κυβέρνησης*. A yalın, B belirtme hâlidir; D "hükümete/hükümette" anlamındadır; E belirtme çoğuldur. Cümle: "Hükümetin yeni ekonomi politikasıyla ilgili kararı dün açıklandı." **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 11 — Cümle tamamlama (bağlaç)
+Πήγα στο φαρμακείο ---- αγοράσω ασπιρίνες, γιατί είχα πονοκέφαλο.
+
+A) για να
+B) γιατί
+C) ενώ
+D) αν
+E) όταν
+---
+Boşluktan sonra gelen fiil *αγοράσω*, tamamlanmış gövdenin υποτακτική biçimidir ve yalnızca *να*'lı yapıyla ya da *αν, όταν* gibi bağlaçlarla kullanılabilir. Anlam olarak eczaneye gitmenin **amacı** ifade edilmektedir; amaç **για να** ile bildirilir: "Başım ağrıdığı için aspirin almak üzere eczaneye gittim." [píga sto farmakío ya na agoráso aspirínes, yiatí íha ponokéfalo] B (*γιατί* "çünkü") neden bildirir ve bildirme kipi ister; ayrıca neden cümlenin sonunda zaten verilmiştir. C (*ενώ* "-ken, oysa"), D (*αν* "eğer") ve E (*όταν* "-dığında") amaç anlamı vermez ve geçmiş zamanlı ana cümleyle bu biçimde mantıklı bir ilişki kurmaz. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Bağlaçtan sonra gelen fiil biçimine bakın: *για να, πριν, αν, όταν, μόλις* gelecek anlamında θα'sız tamamlanmış gövde alır; *γιατί, επειδή, ότι* ise bildirme kipiyle kullanılır. Biçim uyumu, anlam incelemesine geçmeden şıkları eler.
 
 ## 12. Özet Tablo: Yunanca Fiil Sistemi
 
@@ -656,6 +714,8 @@ Boşluk, *η απόφαση* (karar) ismini tamamlayan bir **tamlayandır**: "h�
 - **Vurgu anlam değiştirir:** που / πού, πως / πώς, η / ή; ότι / ό,τι.
 :::
 
+**Sınav ipucu:** Tablodaki her zamanı aynı fiille (*γράφω*: γράφω, έγραφα, έγραψα, θα γράφω, θα γράψω, έχω γράψει, είχα γράψει) yan yana çekerek tekrar edin; sınav şıkları çoğu zaman aynı fiilin farklı zaman biçimlerinden oluşur.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ÖSYM'nin yabancı dil sınavlarında Yunanca için soru sayısı, soru türlerinin dağılımı ve sınavın hangi biçimde (kâğıt ya da elektronik ortamda) yapıldığı dönemden döneme değişebilir; başvuru öncesinde mutlaka **güncel ÖSYM kılavuzunu** inceleyin. Dilbilgisi bilgisi ise hangi biçim uygulanırsa uygulansın şu soru tiplerinde belirleyicidir:
@@ -672,6 +732,8 @@ Boşluk, *η απόφαση* (karar) ismini tamamlayan bir **tamlayandır**: "h�
 - İsimleri **tanımlığıyla** yazın: *η μέθοδος, το δάσος, ο καφές*.
 - Zayıf zamirleri kısa kalıplar hâlinde ezberleyin: *το ξέρω, δεν τον ξέρω, θα σου πω, μου αρέσει, πες μου*.
 - Okuduğunuz her Yunanca cümlede fiilin zamanını ve gövdesini (sürekli/tamamlanmış) belirlemeyi alışkanlık hâline getirin; ardından uygulamadaki hap bilgi kartlarıyla tekrar yapın.
+
+**Sınav ipucu:** Dilbilgisi sorusunda önce boşluğun çevresindeki işaretlere (*θα, να, αν, χθες, κάθε μέρα*) bakın; bu sözcükler gövdeyi ve zamanı belirler, böylece şıklar anlam incelemesine gerek kalmadan daralır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Modern Yunancanın standart (normatif) dilbilgisi esas alınarak özgün olarak hazırlanmıştır; yazım ve çekimlerde Yunanistan'da okutulan ve genel kabul gören standart dilbilgisi normları (tek vurgulu yazım, Triantafyllidis geleneğindeki çekim modelleri) dikkate alınmıştır. Bazı biçimlerde (ör. *δεν / δε*, *αγαπάει / αγαπά*, *ήμουν / ήμουνα*, *γράφουν / γράφουνε*) birden fazla biçim doğru kabul edilir ve kullanım üsluba göre değişir. Sınav biçimi ve kapsamı için güncel ÖSYM kılavuzu esas alınmalıdır. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

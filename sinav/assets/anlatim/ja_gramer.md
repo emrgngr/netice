@@ -47,6 +47,8 @@ Japoncada her yüklemin iki temel üslubu vardır. **Kibar üslup** (丁寧形 t
 
 Düz üslubun önemi yalnızca konuşma diliyle sınırlı değildir: **Yan cümlelerin ve isim niteleyen cümlelerin içinde yüklem daima düz üsluptadır.** "Dün okuduğum kitap" 昨日読んだ本 (*kinō yonda hon*) olur, 昨日読みました本 olmaz. Bu kural, sınavdaki pek çok çekim sorusunun anahtarıdır.
 
+**Sınav ipucu:** Uzun bir Japonca cümlede önce en sondaki yüklemi bulun, sonra partikülleri izleyerek geriye doğru öğeleri ayırın; Türkçeyle aynı dizilim, cümlenin iskeletini birkaç saniyede görmenizi sağlar.
+
 ## 2. İsim Cümleleri ve İşaret Sözcükleri
 
 İsim cümlesi "A, B'dir" anlamını verir ve **AはBです** kalıbıyla kurulur:
@@ -68,6 +70,8 @@ Soru, cümle sonuna **か** eklenerek kurulur; sözcük sırası değişmez. Kib
 | Yön (kibar) | こちら *kochira* | そちら | あちら | どちら |
 
 これ・それ・あれ tek başına zamir olarak kullanılır; この・その・あの ise **mutlaka bir isimden önce** gelir. この**は**本です demek yanlıştır; doğrusu これは本です ya da この本は…'dır.
+
+**Sınav ipucu:** こ・そ・あ・ど dizisinde これ/それ/あれ tek başına isim yerine geçer, この/その/あの ise mutlaka bir isimden önce gelir; "この は" gibi isimsiz kullanım içeren şık doğrudan elenir.
 
 ## 3. Partiküller (助詞): Japonca Gramerin Kalbi
 
@@ -165,6 +169,8 @@ E) へ / で
 Her iki boşlukta da yer, bir **etkinliğin** yapıldığı yerdir: *働く* (çalışmak) ve *テニスをする* (tenis oynamak) eylem bildiren yüklemlerdir; dolayısıyla her ikisi de **で** alır. に bulunma ve varış yeri içindir (住む, ある, 行く); A ve B'deki に bu yüzden yanlıştır. C'deki を hareket fiilleriyle geçilen yeri gösterir, tenis oynamakla kullanılmaz. E'deki へ yalnızca yön bildirir. Cümle: *Ane wa ginkō de hataraite imasu ga, maishūmatsu chikaku no kōen de tenisu o shimasu.* — "Ablam bankada çalışıyor, ama her hafta sonu yakındaki parkta tenis oynuyor." **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Partikül sorusunda boşluğun kendisine değil, yükleme bakın: 住む・ある・行く に, 働く・勉強する・食べる で, 出る・渡る・歩く を ister. Önce yüklemin istediği partikülü belirleyin, sonra şıklara geçin.
+
 ## 4. Varlık Bildiren あります ve います
 
 Türkçedeki "var / yok" ve "-de bulunmak" anlamları Japoncada iki fiille karşılanır:
@@ -184,6 +190,20 @@ Olumsuzları ありません (*nai*) ve いません (*inai*), geçmişleri あ�
 Yer bildiren isimler: 上 *ue* (üst), 下 *shita* (alt), 中 *naka* (iç), 外 *soto* (dış), 前 *mae* (ön), 後ろ *ushiro* (arka), 隣 *tonari* (yan, bitişik), 近く *chikaku* (yakın), 間 *aida* (ara). Bunlar の ile bağlanır: 箱**の中に**, 駅**の近くに**.
 
 **Sahiplik** de aynı fiillerle anlatılır: 私は車があります (Arabam var), 私は兄が二人います (İki ağabeyim var). Etkinlikler (パーティー, 会議, 試験) ある ile bildirilir ve yeri **で** alır: 大学**で**パーティーがあります (Üniversitede parti var) — çünkü parti bir olaydır, bir nesne değildir.
+
+:::ornek Örnek 2 — Hatalı cümleyi bulma (ある / いる)
+Aşağıdaki cümlelerden hangisi dilbilgisi bakımından **yanlıştır**?
+
+A) 冷蔵庫（れいぞうこ）の中に 卵（たまご）が あります。
+B) 池（いけ）の中に 魚（さかな）が います。
+C) 来週（らいしゅう）、学校で 運動会（うんどうかい）が あります。
+D) 私は 妹（いもうと）が 一人 います。
+E) 駅の 前に たくさんの 学生が あります。
+---
+Varlık fiilinin seçimi öznenin **canlı ve kendiliğinden hareket edebilen** bir varlık olup olmamasına bağlıdır. E'de özne 学生 (öğrenciler) insandır; dolayısıyla あります değil **います** gerekir: 駅の前にたくさんの学生がいます (İstasyonun önünde çok sayıda öğrenci var). A'da yumurta cansızdır (ある doğru); B'de balık hareket eden bir canlıdır (いる doğru); C'de 運動会 (spor şenliği) bir olaydır ve olaylar ある ile bildirilir, yeri de で alır; D sahiplik kalıbıdır ve kardeş insan olduğu için います doğrudur. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** ある/いる ayrımında öznenin canlı olup olmadığına bakın; bitkiler ある, balık ve böcek dahil hayvanlar いる alır. Olay bildiren isimlerde (パーティー, 試験) yer partikülünün で olduğunu unutmayın.
 
 ## 5. Fiiller: Gruplar ve Çekim
 
@@ -242,6 +262,8 @@ Japonca fiiller sözlük biçiminde daima **-u** sesiyle biter (書く *kaku*, �
 
 Japoncada ayrı bir gelecek zaman eki yoktur; ます biçimi bağlama göre geniş zaman ya da gelecek zaman anlamı taşır. Şu anda süren eylem ise 〜ています ile anlatılır (bkz. bölüm 7).
 
+**Sınav ipucu:** -eru/-iru ile biten bir fiilin grubundan emin değilseniz istisnaları (帰る, 入る, 走る, 知る, 切る) hatırlayın; て biçimi sorularının çoğu bu 1. grup istisnaları ve 行く→行って düzensizliği üzerinden kurulur.
+
 ## 6. Sıfatlar: い-sıfatlar ve な-sıfatlar
 
 Japoncada iki tür sıfat vardır. **い-sıfatlar** kendi başına çekimlenir (fiil gibi zaman ve olumsuzluk eki alır); **な-sıfatlar** ise isim gibi davranır ve です/だ ile çekimlenir.
@@ -265,7 +287,7 @@ Japoncada iki tür sıfat vardır. **い-sıfatlar** kendi başına çekimlenir 
 
 **Sıfatları bağlamak:** İki sıfat "ve" ile bağlanırken birincisi て biçimine girer: この店は安**くて**おいしいです (Bu dükkân ucuz ve lezzetli). この町は静か**で**きれいです (Bu kasaba sessiz ve güzel).
 
-:::ornek Örnek 2 — Sıfat çekimi
+:::ornek Örnek 3 — Sıfat çekimi
 先週（せんしゅう）の 試験（しけん）は あまり ---- 。
 
 A) 難（むずか）しいでした
@@ -276,6 +298,8 @@ E) 難しくないでした
 ---
 *あまり* zarfı olumsuz yüklemle "pek … değil" anlamı verir; *先週* (geçen hafta) ise geçmiş zamanı gerektirir. Dolayısıyla **olumsuz geçmiş** い-sıfat biçimi aranır: 難しい → 難しく**なかった** + です. A ve B'de geçmiş zaman でした ile verilmiş; い-sıfatlar でした almaz (B'de ayrıca çift geçmiş vardır). A olumlu da olduğundan あまり ile de uyuşmaz. D'de い-sıfat な-sıfat gibi (じゃない) olumsuzlanmıştır ve zaman yanlıştır. E'de olumsuz biçim doğru kurulmuş ama geçmiş zaman でした ile eklenmiştir. Cümle: *Senshū no shiken wa amari muzukashiku nakatta desu.* — "Geçen haftaki sınav pek zor değildi." **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bir sıfatın geçmiş ya da olumsuz biçimi sorulduğunda önce い- mi な- mı olduğunu belirleyin; きれい ve 有名 gibi い ile biten な-sıfatlar ve いい→よかった düzensizliği en sık kullanılan çeldiricilerdir.
 
 ## 7. て Biçimiyle Kurulan Kalıplar
 
@@ -310,7 +334,7 @@ Geçişsiz fiil + ています yalnızca **durumu** anlatır: ドア**が**開�
 Sınavdaki çeldiriciler çoğunlukla "mantıklı görünen ama yanlış" て biçimlerinden oluşur: 撮る → 撮**りて** (doğrusu 撮**って**), 書く → 書**きて** (doğrusu 書**いて**), 飲む → 飲**みて** (doğrusu 飲**んで**), 行く → 行**いて** (doğrusu 行**って**). Ayrıca 〜てはいけません'deki は *wa* okunur ve atlanamaz: 撮っていけません yanlıştır. Kural basittir: て biçimini her zaman **sözlük biçiminin son hecesinden** türetin, ます kökünden değil.
 :::
 
-:::ornek Örnek 3 — Kalıp seçimi (izin, yasak, zorunluluk)
+:::ornek Örnek 4 — Kalıp seçimi (izin, yasak, zorunluluk)
 「Bu ilacı yemekten sonra içmeniz gerekiyor; ama alkollü içkiyle birlikte içmemelisiniz.」
 この 薬（くすり）は 食事（しょくじ）の 後（あと）で 飲（の）まなければ なりません。でも、お酒（さけ）と いっしょに ---- 。
 
@@ -322,6 +346,8 @@ E) 飲んでおきます
 ---
 Türkçe cümlenin ikinci yarısı bir **yasak** bildirir ("içmemelisiniz"): 〜てはいけません. 飲む fiilinin て biçimi 飲**んで**'dir; dolayısıyla 飲んではいけません. A izin verir ("içebilirsiniz") ve anlamı tersine çevirir. C "içmenize gerek yok" der; bu yasak değil, gereksizlik bildirir. D "içip deneyeceğim", E "önceden içip hazır olacağım" anlamındadır. İlk cümledeki 〜なければなりません zorunluluğu, でも ise karşıtlığı gösterir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Türkçe kökte "-ebilir miyim / -meyin / -mek zorunda" ifadelerini görünce sırasıyla てもいいですか, ないでください, なければなりません kalıplarını arayın; olumlu-olumsuz yer değiştirmiş şıklar en tipik tuzaktır.
 
 ## 8. Bağlı Cümleler: Neden, Zıtlık, Zaman, Amaç
 
@@ -366,6 +392,20 @@ Türkçe cümlenin ikinci yarısı bir **yasak** bildirir ("içmemelisiniz"): �
 
 ために ayrıca "yüzünden, nedeniyle" anlamında da kullanılır: 事故の**ために**、電車が遅れました (Kaza nedeniyle tren gecikti).
 
+:::ornek Örnek 5 — Cümle tamamlama (bağlaç)
+雨（あめ）が 降（ふ）っている ----、試合（しあい）は 予定（よてい）どおり 行（おこな）われた。
+
+A) ので
+B) から
+C) ために
+D) のに
+E) と
+---
+Cümlenin iki parçası arasında **beklenmedik bir sonuç** ilişkisi vardır: yağmur yağıyor, buna rağmen maç planlandığı gibi yapıldı. "-e rağmen" anlamını, çoğu zaman şaşkınlık ya da hayal kırıklığı tonuyla, **のに** verir: *Ame ga futte iru noni, shiai wa yotei dōri okonawareta.* — "Yağmur yağmasına rağmen maç planlandığı gibi yapıldı." A (ので) ve B (から) neden-sonuç bildirir; "yağdığı için maç yapıldı" mantıksızdır. C (ために) amaç ya da nesnel neden bildirir. E (と) "-ince, -dığında" anlamında doğal ya da kaçınılmaz sonuç bağlar ve bu zıtlığı karşılamaz. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Bağlaç sorularında iki cümle arasındaki mantıksal ilişkiyi Türkçe olarak adlandırın (neden, zıtlık, zaman, amaç); から/ので neden, が/けど/のに zıtlık, ために/ように amaç bildirir. のに'de konuşanın şaşkınlığı ya da sitemi hissedilir.
+
 ## 9. İsim Niteleyen Cümleler, Alıntı ve Dolaylı Soru
 
 ### İsim niteleyen cümle (Türkçedeki sıfat-fiil)
@@ -393,7 +433,7 @@ Soru sözcüğü içeren yan soru **か** ile, evet/hayır sorusu ise **かど�
 - 会議が何時に始まる**か**知っていますか。 — Toplantının saat kaçta başlayacağını biliyor musunuz?
 - 彼が来る**かどうか**わかりません。 — Gelip gelmeyeceğini bilmiyorum.
 
-:::ornek Örnek 4 — Çeviri (Türkçe → Japonca, isim niteleyen cümle)
+:::ornek Örnek 6 — Çeviri (Türkçe → Japonca, isim niteleyen cümle)
 「Geçen yıl Kyoto'da çektiğim fotoğrafları size göstermek istiyorum.」
 
 A) 去年（きょねん） 京都（きょうと）で 撮りました 写真を 見せたいです。
@@ -404,6 +444,8 @@ E) 去年 京都で 写真を 撮って、見せてください。
 ---
 "Çektiğim fotoğraflar" isim niteleyen bir cümledir; yüklem **düz üslup geçmiş** biçimdedir: 撮っ**た**写真. Eylemin yeri "Kyoto'da" で ile gösterilir; "göstermek istiyorum" 見せ**たい**です'tir. B tüm öğeleri doğru içerir. A'da niteleyen cümlenin yüklemi kibar üsluptadır (撮りました写真); bu biçim standart değildir. C'de yer で yerine に ile verilmiş ve 見たい "görmek istiyorum" anlamı çıkmıştır. D bir neden cümlesi kurar ("Kyoto'da çektiğim için göstermek istiyorum") ve anlamı değiştirir. E bir rica cümlesidir ("çekip gösterin"). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** İsim niteleyen cümlede nitelenen isim her zaman en sondadır ve cümle içindeki özne が ya da の alır, は almaz; çeviride Türkçe "-en, -dığı" sıfat-fiiliyle karşılayın.
 
 ## 10. Şart, Verme–Alma, Edilgen ve Ettirgen
 
@@ -461,6 +503,22 @@ Ettirgen yapı ～せる/～させる ile kurulur (書かせる, 食べさせる
 "Arkadaşım bana kitap verdi" cümlesinin karşılığı 友達が私に本を**くれました**'dır; **あげました** değildir. あげる, verenin konuşan ya da konuşanın tarafındaki biri olduğu, alıcının **dışarıda** kaldığı durumlar içindir. Pratik ölçüt: Eylemin sonunda nesne **bana / bize** geliyorsa くれる (veren özne) ya da もらう (ben özne) kullanılır; **benden dışarı** gidiyorsa あげる. もらう cümlesinde veren に ya da から ile işaretlenir ve özne alıcıdır: 私は友達**に**本をもらいました.
 :::
 
+:::ornek Örnek 7 — Anlamca en yakın cümle (edilgen)
+先生（せんせい）は 私を ほめました。
+
+Yukarıdaki cümleye anlamca en yakın cümle hangisidir?
+
+A) 私は 先生を ほめられました。
+B) 先生は 私に ほめさせました。
+C) 私は 先生に ほめさせられました。
+D) 先生は 私に ほめられました。
+E) 私は 先生に ほめられました。
+---
+Etken cümle "Öğretmen beni övdü." anlamındadır. Edilgene çevirirken eylemden etkilenen kişi (私) özne olur ve は/が alır, eylemi yapan (先生) **に** ile gösterilir, fiil edilgen biçime girer: ほめる → **ほめられる**. E bu yapıdır: *Watashi wa sensei ni homeraremashita.* — "Öğretmen tarafından övüldüm." A'da eylemi yapan を ile verilmiştir; edilgende を kullanılmaz. B ettirgendir ("öğretmen bana övdürdü"), C ettirgen-edilgendir ("öğretmen bana zorla övdürdü" anlamı), D ise rolleri ters çevirir ("öğretmen benim tarafımdan övüldü"). **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Edilgen (〜られる), ettirgen (〜させる) ve ettirgen-edilgen (〜させられる) biçimlerini fiil sonuna bakarak hemen ayırın; ardından eylemi yapanın に ile gösterilip gösterilmediğini kontrol edin.
+
 ## 11. Karşılaştırma, Sınırlama, Tahmin ve Görünüş
 
 ### Karşılaştırma
@@ -496,7 +554,7 @@ Ettirgen yapı ～せる/～させる ile kurulur (書かせる, 食べさせる
 
 İki そうです'in ayrımı sınavın gözde konularındandır: **降り**そうです (ます kökü — görünüş, "yağacak gibi") ile **降る**そうです (sözlük biçimi — duyum, "yağacakmış") farklı anlamlar taşır. いい ve ない ile görünüş biçimi düzensizdir: よさそう (iyi görünüyor), なさそう (yok gibi).
 
-:::ornek Örnek 5 — Anlam farkı (そうです)
+:::ornek Örnek 8 — Anlam farkı (そうです)
 「天気予報（てんきよほう）によると、明日（あした）は 雪（ゆき）が 降（ふ）る そうです。」 cümlesinin Türkçe karşılığı hangisidir?
 
 A) Hava durumuna bakılırsa yarın kar yağacak gibi görünüyor, gökyüzü bulutlu.
@@ -507,6 +565,8 @@ E) Hava durumu raporu yanlış; yarın kar yağmayabilir.
 ---
 *〜によると* "… -e göre" anlamında bir **bilgi kaynağı** belirtir; ardından **sözlük biçimi + そうです** (降る**そうです**) gelir. Bu yapı **duyum** bildirir: "-mış, -dığı söyleniyor". B bu iki öğeyi doğru aktarır. A, ます kökü + そうです (降り**そう**) yapısının anlamını ("yağacak gibi görünüyor") verir; ayrıca cümlede olmayan "bulutlu" bilgisini ekler. C olumsuzluk eklemiştir. D şart cümlesi kurar. E cümlede olmayan bir değerlendirme içerir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** そうです sorularında fiilin biçimine bakın: kök + そう "görünüyor", düz biçim + そう "duydum ki" anlamındadır. らしい ve ようだ da tahmin bildirir; şıklarda üçü bir arada geliyorsa kaynağın gözlem mi, duyum mu olduğunu ayırt edin.
 
 ## 12. Saygı Dili (敬語) ve Geçişli/Geçişsiz Fiiller
 
@@ -555,7 +615,7 @@ Japoncada pek çok eylem, **geçişli** (nesne alan, を) ve **geçişsiz** (nes
 Geçişsiz fiiller nesne almaz: ドア**を**開いています yanlıştır; doğrusu ドア**が**開いています'dır. Geçişli fiil + ています ise "birinin o anda yaptığı eylemi" anlatır: 母が窓を開けています (Annem pencereyi açıyor). Bir **durumu** anlatmak için ya geçişsiz fiil + ています (窓が開いています) ya da geçişli fiil + てあります (窓が開けてあります) kullanılır. Ayrıca 始まる/始める çiftinde sınav, olayın kendiliğinden mi (授業**が**始まる) yoksa biri tarafından mı (先生**が**授業**を**始める) başladığını sorar.
 :::
 
-:::ornek Örnek 6 — Verme–alma (çeviri)
+:::ornek Örnek 9 — Verme–alma (çeviri)
 「Doğum günümde ablam bana güzel bir saat verdi.」
 
 A) 誕生日（たんじょうび）に、姉（あね）が 私に きれいな 時計（とけい）を あげました。
@@ -567,7 +627,7 @@ E) 誕生日に、姉は 私から きれいな 時計を もらいました。
 Nesne (saat) dışarıdan **konuşana** geliyor ve veren kişi (abla) özne konumunda: **〜が私に〜をくれました**. C doğrudur. A'da あげる kullanılmıştır; あげる konuşana doğru verilen şeyde kullanılmaz. B'de özne "ben", alıcı abla olmuş, fiil ise くれる; yön tamamen bozulmuştur. D anlamı tersine çevirir ("ablama saat verdim"). E'de abla alıcı, konuşan verendir ("ablam benden saat aldı"). Ayrıca きれい bir な-sıfat olduğundan isimden önce **きれいな** biçimini alır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Şart biçimi seçimi
+:::ornek Örnek 10 — Şart biçimi seçimi
 駅（えき）に ---- 、すぐ 電話（でんわ）して ください。
 
 A) 着くと
@@ -579,7 +639,7 @@ E) 着いても
 Sonuç cümlesinde bir **rica** (〜てください) vardır ve şart tek seferlik, somut bir olaydır: "İstasyona varınca hemen arayın." Bu koşullarda en uygun biçim **たら**'dır. A (と) doğal ve kaçınılmaz sonuçlar içindir; arkasından istek ve emir gelemez. C (ば) genel ve varsayımsal koşul bildirir; ardından rica gelmesi standart dilde kısıtlıdır ve "varırsan (koşulu sağlarsan)" vurgusu cümleye uymaz. D (なら) "madem istasyona gideceksin" anlamına kayar ve aramanın varıştan önce yapılması gibi bir okuma doğurur. E (ても) "varsan bile" diyerek anlamı bozar. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Sınırlama (しか / だけ)
+:::ornek Örnek 11 — Sınırlama (しか / だけ)
 「Cüzdanımda sadece beş yüz yen kaldı (bu yetmez).」
 財布（さいふ）に 五百円（ごひゃくえん）---- 。
 
@@ -591,6 +651,21 @@ E) ほど あります
 ---
 "Sadece … (yetersiz)" anlamı **しか + olumsuz yüklem** ile kurulur: 五百円**しか**あり**ません**. しか olumlu yüklemle kullanılamaz; B bu yüzden yanlıştır. A'daki まで "-e kadar" anlamındadır ve miktarla bu biçimde kullanılmaz. Not: 五百円**だけ**あります da dilbilgisel olarak doğru olurdu ("sadece beş yüz yen var"), ancak "yetmez" tonunu taşıyan ve Türkçe cümleye tam karşılık gelen yapı しか〜ない'dır. D'deki ばかり "hep, sürekli" anlamındadır ve olumsuzla bu anlamı vermez. E (ほど) "yaklaşık, kadar" anlamındadır. **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 12 — Diyalog tamamlama (saygı dili)
+店員（てんいん）：いらっしゃいませ。お飲（の）み物（もの）は 何に ----か。
+客（きゃく）：コーヒーを 一つ お願いします。
+
+A) なさいます
+B) いたします
+C) まいります
+D) おります
+E) 申（もう）します
+---
+Garson, müşterinin **kendi** yapacağı seçimi sormaktadır; karşıdaki kişinin eylemi yüceltilirken する fiilinin **saygı (尊敬語)** karşılığı なさる kullanılır: *O-nomimono wa nani ni nasaimasu ka.* — "İçecek olarak ne alırsınız?" B (いたします), C (まいります), D (おります) ve E (申します) **alçakgönüllülük (謙譲語)** biçimleridir; konuşan kendi eylemini anlatırken kullanır (いたします "yaparım", まいります "giderim/gelirim", おります "bulunurum", 申します "derim, adım …"). Bunları müşterinin eylemi için kullanmak saygı dili hatasıdır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Saygı dili sorusunda önce eylemin kime ait olduğunu belirleyin: karşı tarafın eylemi → 尊敬語 (いらっしゃる, なさる, 召し上がる), konuşanın eylemi → 謙譲語 (まいる, いたす, いただく). Geçişli/geçişsiz çiftlerinde を alan fiilin geçişli olduğunu hatırlayın.
 
 ## 13. Özet Tablo
 
@@ -625,6 +700,8 @@ E) ほど あります
 - **しか daima olumsuzla.**
 :::
 
+**Sınav ipucu:** Tablodaki "sık tuzak" sütunu doğrudan çeldirici listesidir; sınavdan önce bu sütunu kapatıp her satırın tuzağını kendiniz söyleyebiliyor musunuz, sınayın.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ÖSYM'nin YDS'de Japonca gibi az talep gören diller için uyguladığı oturumlarda sorular ağırlıklı olarak **çeviri** (Japonca → Türkçe ve Türkçe → Japonca) ve anlam bilgisine dayanır; güncel soru dağılımı her dönemin kılavuzundan kontrol edilmelidir. Bu biçimde gramer doğrudan "boşluk doldurma" olarak sorulmasa bile, beş şık arasındaki farkı yaratan unsur neredeyse her zaman bir dilbilgisi öğesidir. Uygulamadaki sorular ise gramer bilgisini doğrudan da ölçer.
@@ -641,6 +718,8 @@ E) ほど あります
 - Partikülleri tek başına değil, **fiille birlikte** öğrenin: 〜に住む, 〜で働く, 〜を出る, 〜に乗る, 〜を降りる, 〜がわかる.
 - Okuduğunuz her cümlede isim niteleyen cümleleri köşeli ayraca alın; bu, uzun çeviri sorularında cümlenin iskeletini hızla görmenizi sağlar.
 - Kalıpları Türkçe karşılıklarıyla eşleştiren kartlar hazırlayın ve uygulamadaki hap bilgi kartlarıyla düzenli tekrar edin.
+
+**Sınav ipucu:** Süre sıkıştığında önce dilbilgisi boşluk doldurma sorularını çözün; bunlar yüklem ve partikül kontrolüyle kısa sürede yanıtlanır. Çeviri ve paragraf sorularına kalan süreyi ayırın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Japoncanın standart dilbilgisi ile yabancı dil olarak Japonca öğretiminde genel kabul gören temel ve orta düzey (yaklaşık JLPT N5–N3 düzeyine karşılık gelen) gramer kapsamı esas alınarak özgün olarak hazırlanmıştır. Sınav biçimine ilişkin bilgiler ÖSYM'nin YDS uygulamasına dayanır; soru sayısı ve dağılımı dönemden döneme değişebileceğinden güncel kılavuz esas alınmalıdır. Bazı kullanımlarda (ör. ら'sız olanak biçimleri, ば şartından sonra istek cümlesi) konuşma dili ile normatif dil arasında farklar bulunur. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

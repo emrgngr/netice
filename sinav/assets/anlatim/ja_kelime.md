@@ -22,6 +22,8 @@ Japonca kelime öğreniminin Türk öğrenci için iki özel zorluğu vardır. B
 - **Kelimeyi eşiyle öğrenin.** Zıt anlamlı çiftler (安全 / 危険), geçişli–geçişsiz çiftler (開ける / 開く) ve aynı kanjiyi paylaşan aileler (図書館 / 博物館 / 映画館) birlikte daha kolay hatırlanır.
 - **Kelimeyi kalıbıyla öğrenin.** 約束を守る (sözünü tutmak), 薬を飲む (ilaç içmek/almak), 写真を撮る (fotoğraf çekmek) gibi kalıplar tek tek kelimelerden daha kullanışlıdır.
 
+**Sınav ipucu:** Kelime sorularında bilmediğiniz bir kelimeyle karşılaşınca hemen eleme yapmayın; önce cümlenin konusunu (afet, hukuk, sağlık) belirleyin, sonra şıklarda o alana ait olmayanları eleyin.
+
 ## 2. Yazı ve Okunuş: Kanjiyi Doğru Okumak
 
 ### On'yomi ve kun'yomi
@@ -59,6 +61,8 @@ Japoncada ünlü uzunluğu ve ünsüz ikizleşmesi **anlam ayırt eder**. Bu, s�
 | 雪 *yuki* | kar | 勇気 *yūki* | cesaret |
 
 *Byōin* ile *biyōin* örneğinde fark yalnızca uzunlukta değil, hece yapısındadır: 病院 *byō-in* (びょう: tek hecede küçük ょ), 美容院 *bi-yō-in* (び・よう: iki ayrı hece). Hiragana yazımına dikkat etmek (びょういん / びよういん) bu karışıklığı önler.
+
+**Sınav ipucu:** Okunuş sorularında uzun ünlü (ō, ū) ve ikiz ünsüz (っ) farkına odaklanın; 来て/切って, おばさん/おばあさん gibi tek ses farkı taşıyan çiftler çeldiricilerin temel kaynağıdır.
 
 ## 3. Kanji ile Kelime Kurma: Ortak Parçalardan Anlam Çıkarmak
 
@@ -110,6 +114,8 @@ E) Spor salonu
 ---
 Kelimenin son kanjisi 館 "bina, salon" anlamındadır; dolayısıyla bütün şıklar birer bina adıdır ve karar ilk kanjilerden verilir. 博 "geniş, çok bilgili", 物 "nesne, eşya" demektir: "pek çok nesnenin sergilendiği bina", yani **müze**. Kütüphane 図書館 (図書 "kitaplar"), büyükelçilik 大使館 (大使 "büyükelçi"), sinema 映画館 (映画 "film"), spor salonu 体育館 (体育 "beden eğitimi") biçimindedir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bilmediğiniz bir bileşik kelimede her kanjinin anlamını ayrı ayrı çıkarın: 〜場 yer, 〜者 kişi, 不〜/無〜/未〜 olumsuzluk bildirir. Bu parçalardan kurulan anlam çoğu zaman doğru şıkkı tek başına gösterir.
 
 ## 4. Tematik Çekirdek Kelimeler
 
@@ -193,6 +199,22 @@ E) 輸入（ゆにゅう）
 Cümle bir uyarı metnidir: "Deprem sırasında asansörü kullanmayın, merdivenlerden ---- edin." Bağlama uyan tek kelime 避難 *hinan* "tahliye, güvenli yere sığınma"dır; 避難する "tahliye olmak" anlamında bir fiil kurar. 逮捕 (tutuklama) adli bir terimdir; 約束 (söz) ve 輸入 (ithalat) bağlamla ilgisizdir; 平和 (barış) する ile fiil kurmaz. Cümle: *Jishin no toki, erebētā o tsukawanaide, kaidan de hinan shite kudasai.* **Doğru cevap: C.**
 :::
 
+:::ornek Örnek 3 — Eş anlam
+「大雨（おおあめ）の ため、サッカーの 試合（しあい）は 延期（えんき）された。」
+
+Cümledeki 「延期された」 ifadesine anlamca en yakın seçenek hangisidir?
+
+A) 後（あと）の 日に 延（の）ばされた
+B) 中止（ちゅうし）された
+C) 予定（よてい）より 早く 始（はじ）まった
+D) 時間が 短（みじか）く された
+E) 休（やす）まずに 続（つづ）けられた
+---
+延期 *enki* "erteleme" demektir; 延期される "ertelenmek", yani etkinliğin **daha sonraki bir güne kaydırılması**dır. A (後の日に延ばされた — "sonraki bir güne uzatıldı/kaydırıldı") bu anlamı açıklayarak verir. B'deki 中止 *chūshi* "iptal" anlamındadır ve sınavda 延期 ile en sık karıştırılan kelimedir; iptal edilen etkinlik yeniden yapılmaz. C "plandan erken başladı", D "süresi kısaltıldı", E "ara vermeden sürdürüldü" anlamındadır. Cümle: "Şiddetli yağmur nedeniyle futbol maçı ertelendi." **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Tematik kelimeleri ikili gruplar hâlinde çalışın: 延期/中止, 輸入/輸出, 逮捕/釈放, 増加/減少. Sınav, aynı alandan ve aynı kanjiyi paylaşan kelimeleri yan yana şık yaparak ayırt etme gücünüzü ölçer.
+
 ## 5. Zıt Anlamlılar, Eş Sesliler ve Karıştırılanlar
 
 ### Zıt anlamlı sıfat çiftleri
@@ -251,6 +273,8 @@ Sıcaklık bildiren sıfatlarda **hava** için 暑い / 寒い, **dokunma** içi
 :::dikkat Sık yapılan hata: okunuşu "yaklaşık" bilmek
 Japoncada uzun ünlü (ō, ū, ī), ikiz ünsüz (tt, kk, pp) ve küçük ゃ・ゅ・ょ ile oluşan birleşik heceler **ayrı birer ses** değeri taşır. 病院 *byōin* (hastane) ile 美容院 *biyōin* (kuaför), おばさん *obasan* (teyze) ile おばあさん *obāsan* (büyükanne), 来て *kite* ile 切手 *kitte* (pul) arasındaki fark tam da budur. Kelime öğrenirken rōmaji'yi "yaklaşık" yazmak (byoin, obasan) bu farkları siler; kelimeleri daima hiragana yazımıyla ve uzunluk işaretiyle birlikte kaydedin.
 :::
+
+**Sınav ipucu:** Zıt anlam sorusunda kelimenin cümledeki anlamını bulmadan şıklara bakmayın; 高い (yüksek/pahalı), 軽い, 甘い gibi çok anlamlı sıfatların zıttı bağlama göre değişir.
 
 ## 6. Zarflar ve Bağlaçlar
 
@@ -313,7 +337,7 @@ Japoncada bazı zarflar yalnızca olumsuz yüklemle anlam kazanır. Türkçede b
 
 **しかし** yazı dilinde, **でも** konuşma dilinde daha yaygındır. **だから** konuşanın çıkarımını, **それで** ise olayların doğal akışını ("ve böylece, o yüzden") vurgular.
 
-:::ornek Örnek 3 — Zarf ve olumsuzluk (çeviri)
+:::ornek Örnek 4 — Zarf ve olumsuzluk (çeviri)
 「Raporu henüz bitirmedim; yarın sabaha kadar bitireceğim.」
 
 A) レポートは もう 終（お）わりました。明日（あした）の 朝（あさ）までに 終わります。
@@ -324,6 +348,20 @@ E) レポートは まだ 終わっています。明日の 朝から 終わら�
 ---
 "Henüz bitirmedim" **まだ + 〜ていません** ile verilir: まだ終わっていません. "Yarın sabaha kadar" bir **son tarih** bildirir: 明日の朝**までに**; "bitireceğim" ise ettirgen-geçişli 終わらせます ("bitireceğim, tamamlayacağım") ile karşılanır. B doğrudur. A "çoktan bitti" diyerek anlamı tersine çevirir. C'de あまり "pek … değil" anlamı taşır ve ikinci cümle geçmiş zamandadır. D'de 全然 olumlu yüklemle kullanılmıştır. E'de まだ + olumlu "hâlâ bitmiş durumda" gibi anlamsız bir yapı ve "sabahtan itibaren" (から) vardır. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 5 — Paragraf içinde bağlaç seçimi
+この 町（まち）は 駅（えき）に 近（ちか）くて、交通（こうつう）が とても 便利（べんり）だ。----、家賃（やちん）が 高（たか）いので、若い 人が 住（す）むのは 簡単（かんたん）ではない。
+
+A) だから
+B) それで
+C) つまり
+D) 例（たと）えば
+E) しかし
+---
+İlk cümle kasabanın **olumlu** bir yönünü (istasyona yakın, ulaşım çok kolay), ikinci cümle ise **olumsuz** bir yönünü (kiralar yüksek, gençlerin yaşaması kolay değil) bildirir. İki cümle arasında **karşıtlık** ilişkisi vardır; bunu yazı dilinde **しかし** "ancak" kurar. A (だから) ve B (それで) sonuç bildirir; "ulaşım kolay, bu yüzden kiralar yüksek" yorumu mümkün olsa da ikinci cümledeki "yaşamak kolay değil" vurgusu sonucu değil karşıtlığı öne çıkarır. C (つまり) önceki cümleyi açıklar, D (例えば) örnek verir. Cümle: "Bu kasaba istasyona yakın ve ulaşımı çok kolay. Ancak kiralar yüksek olduğundan gençlerin burada yaşaması kolay değil." **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** 全然, 決して, 少しも, あまり gibi zarflar olumsuz yüklem ister; şıklarda olumlu yüklemle kullanılmışsa o şık yanlıştır. Bağlaç sorularında boşluktan önceki ve sonraki cümlenin olumlu/olumsuz yönünü işaretleyin.
 
 ## 7. Sayma Sözcükleri ve Düzensiz Okunan Sayılar
 
@@ -352,7 +390,7 @@ Japoncada bir şey sayılırken sayıya, sayılan nesnenin **biçimine ve türü
 
 Sayma sözcüğü genellikle partikülden sonra, fiilden hemen önce gelir: りんご**を三つ**買いました (Üç elma aldım), 学生**が五人**います (Beş öğrenci var). Alternatif olarak の ile isimden önce de gelebilir: 三つのりんご.
 
-:::ornek Örnek 4 — Sayma sözcüğü
+:::ornek Örnek 6 — Sayma sözcüğü
 かばんの 中（なか）に 鉛筆（えんぴつ）が 三（さん）---- と 辞書（じしょ）が 一（いっ）---- あります。
 
 A) 枚 / 台
@@ -363,6 +401,8 @@ E) 台 / 匹
 ---
 Kalem (鉛筆) **uzun ve ince** bir nesnedir ve 本 ile sayılır; 三本 *sanbon* okunur. Sözlük (辞書) bir **kitap** olduğundan 冊 ile sayılır; 一冊 *issatsu* okunur (ilk boşluktaki 三 sonrası *bon*, ikinci boşluktaki 一 sonrası *ssatsu* ses değişimleri de bunu doğrular). 枚 yassı nesneler, 台 makineler, 個 küçük yuvarlak nesneler, 人 kişiler, 匹 küçük hayvanlar içindir. Cümle: "Çantanın içinde üç kalem ve bir sözlük var." **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Sayma sözcüğü seçerken nesnenin biçimine bakın: ince-yassı 枚, uzun-silindir 本, küçük hayvan 匹, makine-taşıt 台, kitap 冊. 一人, 二人, 二十日 ve 一日 gibi düzensiz okunuşlar ayrıca sorulabilir.
 
 ## 8. Kalıp İfadeler ve Günlük Dil
 
@@ -394,7 +434,7 @@ Japonca, belirli durumlarda söylenmesi gereken **kalıplaşmış ifadeler** bak
 
 Acil durum ve kamusal alan kelimeleri hem günlük hayatta hem çeviri sorularında sık geçer: 入口 *iriguchi* (giriş), 出口 *deguchi* (çıkış), 非常口 *hijōguchi* (acil çıkış), 禁煙 *kin'en* (sigara içilmez), 立入禁止 *tachiiri kinshi* (girilmez), 危険 *kiken* (tehlike), 注意 *chūi* (dikkat), 営業中 *eigyōchū* (açık, hizmette), 押 / 引 (it / çek; kapılarda). 危ない! *Abunai!* ünlemi ise "Dikkat!" anlamında bir uyarı olarak söylenir.
 
-:::ornek Örnek 5 — Durum ve kalıp ifade
+:::ornek Örnek 7 — Durum ve kalıp ifade
 Hastanede yatan bir arkadaşınızı ziyaret ettiniz. Ayrılırken ona hangisini söylemeniz uygundur?
 
 A) いただきます
@@ -405,6 +445,22 @@ E) お邪魔します
 ---
 Hasta birinden ayrılırken söylenen kalıp **お大事に** *odaiji ni*'dir; kelimesi kelimesine "kendinize iyi bakın", Türkçedeki karşılığıyla "geçmiş olsun"dur. A yemeğe başlarken, C eve dönerken, D tebrik ederken, E birinin evine girerken söylenir. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 8 — Diyalog tamamlama
+（会社で、夕方（ゆうがた））
+田中：今日の 仕事（しごと）は 終（お）わりました。お先（さき）に 失礼（しつれい）します。
+山田：----
+
+A) いただきます。
+B) お邪魔（じゃま）します。
+C) おめでとうございます。
+D) お疲（つか）れ様（さま）でした。
+E) 行（い）ってきます。
+---
+İş yerinde mesai sonunda erken ayrılan kişi お先に失礼します ("izninizle, önden çıkıyorum") der; kalan kişi emeği takdir eden **お疲れ様でした** *otsukaresama deshita* ("kolay gelsin, emeğinize sağlık") ile karşılık verir. A yemeğe başlarken, B birinin evine girerken, C tebrik ederken söylenir. E (行ってきます) evden ya da bulunduğu yerden çıkıp geri dönecek olan kişinin kendisi söyler; ayrılan kişiye verilen bir cevap değildir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Kalıp ifade sorularında ifadeyi kimin, hangi anda söylediğini belirleyin: いってきます/いってらっしゃい ve ただいま/おかえりなさい gibi çiftlerde konuşanla dinleyicinin rolü karıştırılarak çeldirici kurulur.
 
 ## 9. Katakana Kelimeler ve Yabancı Kökenli Sözcükler
 
@@ -425,7 +481,7 @@ Katakana ile yazılan kelimelerin çoğu İngilizceden, bir kısmı ise Portekiz
 
 *Pasokon, eakon, sumaho, sararīman* gibi kelimeler Japonya'da üretilmiş ve İngilizcede bu biçimde kullanılmayan sözcüklerdir (和製英語 *wasei eigo*). Çeviri sorularında bunları İngilizce kökleriyle değil, Japoncadaki anlamlarıyla değerlendirmek gerekir. Katakana kelimelerde uzunluk işareti (ー) de anlam ayırt eder: ビル *biru* (bina) ve ビール *bīru* (bira).
 
-:::ornek Örnek 6 — Çeviri (Japonca → Türkçe)
+:::ornek Örnek 9 — Çeviri (Japonca → Türkçe)
 「警察（けいさつ）は 交通事故（こうつうじこ）の 原因（げんいん）を 調（しら）べて います。」
 
 A) Polis trafik kazasının nedenini araştırıyor.
@@ -437,7 +493,7 @@ E) Polis, trafik kazası olduğunu ihbar etti.
 Cümle öğeleri: 警察 *keisatsu* "polis" (konu), 交通事故の原因 *kōtsū jiko no gen'in* "trafik kazasının nedeni" (nesne, を), 調べています *shirabete imasu* "araştırıyor, inceliyor" (süren eylem: 〜ています). A bu öğelerin tamamını doğru aktarır. B'de özne (itfaiye — 消防), olay (yangın — 火事) ve zaman (geçmiş) değişmiştir. C ve D yüklemi ve anlamı değiştirmiştir; D'de ayrıca özne avukattır (弁護士). E "ihbar etti" diyerek hem fiili hem zamanı bozar. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 7 — Zıt anlam (bağlama göre)
+:::ornek Örnek 10 — Zıt anlam (bağlama göre)
 「この 山（やま）は とても 高（たか）いです。」 cümlesindeki 「高い」 kelimesinin zıt anlamlısı hangisidir?
 
 A) 安（やす）い
@@ -449,7 +505,7 @@ E) 狭（せま）い
 高い iki anlamlıdır: "pahalı" ve "yüksek". Cümlede söz konusu olan bir **dağ** olduğundan anlam "yüksek"tir; bunun zıttı 低い *hikui* "alçak"tır. A (安い "ucuz") yalnızca fiyat anlamındaki 高い'nın zıttıdır ve dağ için kullanılamaz. C "kısa (uzunluk)", D "eski", E "dar" anlamındadır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Yakın okunuşlu kelimeler
+:::ornek Örnek 11 — Yakın okunuşlu kelimeler
 「Geçen pazar büyükannemle birlikte tapınağa gittim.」 cümlesinde "büyükanne" anlamındaki kelime hangisidir?
 
 A) おばさん
@@ -460,6 +516,22 @@ E) おかあさん
 ---
 "Büyükanne" **おばあさん** *obāsan* kelimesidir; ikinci hecedeki uzun **ā** (ばあ) anlamı belirler. A (おばさん *obasan*) "teyze, hala, orta yaşlı kadın" demektir ve tek bir ses farkıyla bambaşka bir anlam taşır. B "büyükbaba", D "amca, dayı", E "anne" anlamındadır. Not: Konuşan kendi büyükannesinden başkalarına söz ederken alçakgönüllülük gereği çoğu zaman 祖母 *sobo* kelimesini kullanır; おばあさん ise başkasının büyükannesi ve genel olarak yaşlı kadınlar için de kullanılır. **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 12 — Anlam akışını bozan cümle
+(I) 最近（さいきん）、スーパーや コンビニで セルフレジが 増（ふ）えている。(II) 客（きゃく）は 自分で 商品（しょうひん）の バーコードを 読（よ）み取（と）り、代金（だいきん）を 払（はら）う。(III) この 仕組（しく）みに よって、店は 少ない 店員（てんいん）でも 営業（えいぎょう）できるように なった。(IV) コンビニの おにぎりは 種類（しゅるい）が 多（おお）く、若者（わかもの）に 人気（にんき）が ある。(V) 一方（いっぽう）で、機械（きかい）の 使い方が わからず 困（こま）る 高齢者（こうれいしゃ）も 少なくない。
+
+Yukarıdaki parçada numaralanmış cümlelerden hangisi anlam akışını bozmaktadır?
+
+A) I
+B) II
+C) III
+D) IV
+E) V
+---
+Parçanın konusu **self-servis kasalar (セルフレジ)**dır: (I) konuyu açar, (II) sistemin nasıl işlediğini anlatır, (III) mağazaya sağladığı yararı, (V) ise 一方で "öte yandan" bağlacıyla yaşlılar açısından doğan sorunu bildirir. (IV) ise market onigirilerinin çeşitliliğinden ve gençler arasındaki popülerliğinden söz eder; aynı mekânı (コンビニ) anmasına rağmen konuyla ilgisi yoktur. Bu tür sorularda ortak bir kelime içeren ama farklı bir konuya geçen cümle aranmalıdır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Katakana kelimeyi sesli okuyarak kaynak dildeki karşılığını tahmin edin, ancak パソコン, スマホ, サラリーマン gibi Japonya'da türetilmiş kelimelerde anlamı İngilizceye göre değil Japoncadaki kullanıma göre verin.
 
 ## 10. Özet Tablo
 
@@ -491,6 +563,8 @@ E) おかあさん
 - **いただきます yemeğe başlarken, ごちそうさまでした bitince; 失礼します girerken ve çıkarken.**
 :::
 
+**Sınav ipucu:** Tabloyu tekrar ederken her satırdaki kelimeyi bir örnek cümle içinde kullanın; bağlamsız ezberlenen kelime, sınavdaki bağlam sorusunda kolayca çeldiriciyle karışır.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 1. **"Kelimenin Türkçe karşılığı nedir?" soruları.** Önce kelimenin **son kanjisine** bakın: bina mı (館), yer mi (所, 場), kişi mi (者, 員, 士)? Bu, şıkları çoğu zaman ikiye indirir. Ardından ilk kanjinin anlamıyla seçimi tamamlayın. Okunuş parantez içinde verilmişse uzun ünlülere dikkat edin.
@@ -505,6 +579,8 @@ E) おかあさん
 - Her hafta bir **kanji ailesi** (ör. 館'lı kelimeler, 者'li kelimeler) ve bir **tema** (ör. afet, hukuk) seçerek çalışın.
 - Zıt anlamlı çiftleri ve sayma sözcüklerini kartlarla tekrar edin; düzensiz okunuşları (一人, 二人, 一日, 二十日, 二十歳) ayrı bir listede tutun.
 - Haber başlıkları ve uyarı tabelaları gibi kısa, gerçek metinleri okuyarak kelimeleri bağlam içinde görün.
+
+**Sınav ipucu:** Kelime sorularında önce boşluğun sözcük türünü (isim, する-fiil, sıfat, zarf) belirleyin; tür uyuşmazlığı olan şıklar anlamına bakmadan elenir ve süre kazandırır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, yabancı dil olarak Japonca öğretiminde genel kabul gören temel ve orta düzey (yaklaşık JLPT N5–N3 düzeyine karşılık gelen) kelime ve kanji kapsamı ile Japoncanın standart yazım ve okunuş kuralları esas alınarak özgün olarak hazırlanmıştır. Sınav biçimine ilişkin bilgiler ÖSYM'nin YDS uygulamasına dayanır; soru sayısı ve dağılımı dönemden döneme değişebileceğinden güncel kılavuz esas alınmalıdır. Bazı sayma sözcüklerinde (ör. 三階 *sangai / sankai*) okunuşlar konuşucuya ve bölgeye göre farklılık gösterebilir. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

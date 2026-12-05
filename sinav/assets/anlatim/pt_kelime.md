@@ -21,6 +21,8 @@ Bunlara ek olarak, **bağlaçlar ve fiil kalıpları** tek kelime olmasalar da c
 
 Bu yüzden kelimeler **tek başına değil, kalıp içinde** öğrenilmelidir: *gostar **de***, *pensar **em***, *ter saudades **de***, *entrar **em** vigor*. Bu anlatımda her kelime grubu örnek cümlelerle ve Türkçe karşılıklarıyla verilmiştir.
 
+**Sınav ipucu:** Bir şıkta tek bir kelime metindekinden farklıysa (ör. *libertou* "serbest bıraktı" yerine "tutukladı") o şık yanlıştır; kelime sorularında anlamı belirleyen fiili ve ismi tek tek eşleştirmek en güvenli yöntemdir.
+
 ## 2. Yanıltıcı Kelimeler (Falsos Amigos)
 
 Portekizce kelimelerin önemli bir kısmı Latince kökenlidir ve İngilizce ya da Fransızcadan Türkçeye geçmiş sözcüklere benzer. Bu benzerlik çoğu zaman yardımcı olur (*informação* = enformasyon, bilgi; *problema* = problem), ancak aşağıdaki kelimelerde **yanıltır**:
@@ -60,6 +62,20 @@ Bu tabloda iki grup özellikle önemlidir. Birincisi, **haber ve resmî dilde** 
 İngilizce bilen adaylar Portekizce kelimeyi İngilizce benzerinden çevirme eğilimindedir. *O diretor realizou que havia um problema* gibi bir cümle standart Portekizcede **yanlıştır**; "farkına vardı" anlamı *percebeu / deu-se conta de* ile verilir. Aynı şekilde *Atualmente, ele é professor* "Aslında öğretmen" değil, "**Şu anda** öğretmen"dir. *Pretendo viajar em julho* "Temmuzda seyahat etmiş gibi yapıyorum" değil, "Temmuzda seyahat etmeyi **düşünüyorum**"dur. Şıklarda bu kelimelerin İngilizce anlamını taşıyan bir çeviri varsa, o şık çoğunlukla çeldiricidir.
 :::
 
+:::ornek Örnek 1 — Boşluk doldurma (yanıltıcı kelime)
+Ontem fui a uma ---- no centro da cidade e comprei dois romances e um dicionário.
+
+A) biblioteca
+B) papelaria
+C) farmácia
+D) livraria
+E) padaria
+---
+Cümlede kitap (*dois romances* — iki roman, *um dicionário* — bir sözlük) **satın alındığı** (*comprei*) söylenmektedir; kitap satılan yer **livraria** "kitapçı"dır: "Dün şehir merkezinde bir kitapçıya gittim ve iki roman ile bir sözlük aldım." A'daki *biblioteca* "kütüphane"dir; kütüphaneden kitap satın alınmaz, ödünç alınır. İngilizcedeki *library* benzerliği nedeniyle *livraria* sıklıkla "kütüphane" sanılır; bu, tipik bir yanıltıcı kelimedir. B (*papelaria* — kırtasiye), C (*farmácia* — eczane) ve E (*padaria* — fırın) bağlama uymaz. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Yanıltıcı kelimelerde İngilizce ya da Fransızca benzerliğe güvenmeyin; *realizar, atualmente, eventualmente, pretender, livraria, educado* gibi kelimeler görüldüğünde Türkçe karşılığını tabloda öğrendiğiniz gerçek anlamla kontrol edin.
+
 ## 3. Vurgu İşaretiyle Anlamı Değişen Kelimeler
 
 Portekizcede vurgu işaretleri yalnızca okunuşu değil, çoğu zaman **anlamı** da belirler. Çeviri sorularında tek bir işaret şıkkı değiştirebilir.
@@ -79,6 +95,20 @@ Portekizcede vurgu işaretleri yalnızca okunuşu değil, çoğu zaman **anlamı
 | secretária | sekreter (kadın); PT: çalışma masası | secretaria — sekreterlik, idari birim |
 
 Yaklaşık okunuş: *avô* ≈ "avo" (o kapalı, "o" gibi), *avó* ≈ "avö"ye yakın açık bir "o"; *país* ≈ "pa-iş" (PT) / "pa-is" (BR), iki hece; *pais* ≈ "payş" / "pays", tek hece.
+
+:::ornek Örnek 2 — Boşluk doldurma (vurgu işareti)
+Ele não ---- vir à reunião ontem, porque os ---- dele chegaram do Brasil.
+
+A) pode / país
+B) pôde / pais
+C) pôde / país
+D) pode / pais
+E) pôr / pais
+---
+Birinci boşlukta *ontem* "dün" zarfı **geçmiş zaman** gerektirir: *poder* fiilinin pretérito perfeito 3. tekil biçimi **pôde** "yapabildi"dir; vurgusuz *pode* şimdiki zamandır ("yapabilir"). İkinci boşlukta Brezilya'dan **gelen kişiler** söz konusudur ve fiil çoğuldur (*chegaram*); "anne babası" anlamındaki **pais** (*pai*'nin çoğulu) gerekir. *país* "ülke" demektir ve tekildir. Cümle: "Dün toplantıya gelemedi, çünkü anne babası Brezilya'dan geldi." A ve D'de zaman yanlıştır; C'de "ülke" anlamı bağlamla çelişir; E'deki *pôr* "koymak" demektir. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Vurgu işareti sorularında boşluğun dilbilgisel işlevini belirleyin: fiil mi (*é, está, pôde, têm*), isim mi (*país, avó*), edat ya da bağlaç mı (*e, por, a*)? İşlevi bulmak, işaretli ve işaretsiz biçim arasındaki seçimi kendiliğinden yapar.
 
 ## 4. Fiil Kalıpları (Perífrases Verbais)
 
@@ -105,7 +135,7 @@ Portekizcede bir yardımcı fiil, edat ve mastardan oluşan kalıplar, eylemin b
 
 *dever* fiilinin iki anlamına özellikle dikkat edin: **zorunluluk** (*Os soldados devem obedecer às ordens* — Askerler emirlere uymak zorundadır) ve **tahmin** (*Deve ser meia-noite* — Gece yarısı olmalı). Hangisinin kastedildiği bağlamdan çıkar; tahmin anlamı genellikle *ser, estar, ter* gibi durum fiilleriyle gelir.
 
-:::ornek Örnek 1 — Fiil kalıbı (Portekizce → Türkçe)
+:::ornek Örnek 3 — Fiil kalıbı (Portekizce → Türkçe)
 "Depois de dois anos no estrangeiro, o meu irmão voltou a viver com os nossos pais."
 
 A) Yurt dışında geçen iki yılın ardından ağabeyim annemlerle yeniden yaşamaya başladı.
@@ -116,6 +146,8 @@ E) Ağabeyim iki yıl sonra yurt dışından döneceğini annemlere söyledi.
 ---
 *voltar a + mastar* "yeniden … -mek" anlamındadır; *voltou a viver com os nossos pais* "annemlerle yeniden yaşamaya başladı / yeniden birlikte yaşar oldu" demektir. *depois de dois anos no estrangeiro* "yurt dışında iki yıldan sonra"dır. B, *voltar*'ı "ayrılmak" gibi yorumlayarak anlamı tersine çevirir. C *deixar de* (bırakmak) anlamı katar. D, *pais* (anne baba) kelimesini *parentes* (akrabalar) ile karıştırır. E zamanı geleceğe taşır ve "söyledi" fiilini ekler. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Fiil kalıplarında yardımcı fiilin anlamı değiştirdiğini unutmayın: *voltar a* "yeniden", *deixar de* "bırakmak", *acabar de* "az önce", *costumar* "-mayı alışkanlık edinmek", *estar para* "üzere olmak". Kalıbı bilmeyen aday ana fiile bakarak yanlış şıkkı seçer.
 
 ## 5. Sabit İfadeler: ter, dar, fazer, estar, tomar
 
@@ -165,7 +197,7 @@ Brezilya'da *ter fome* yerine *estar com fome* ("aç olmak") da yaygındır: *Es
 - ***Que pena!** / **É pena** que não possas vir.* — Ne yazık! / Gelemeyecek olman ne yazık. (*pena* burada "ceza" değil, "yazık, üzüntü" anlamındadır.)
 - ***Não faz mal.*** — Önemli değil, sorun değil.
 
-:::ornek Örnek 2 — Sabit ifade (Türkçe → Portekizce)
+:::ornek Örnek 4 — Sabit ifade (Türkçe → Portekizce)
 "Yurt dışında yaşadığım yıllarda ailemi çok özledim."
 
 A) Nos anos em que vivi no estrangeiro, tive muitas saudades da minha família.
@@ -176,6 +208,21 @@ E) Depois de viver no estrangeiro, deixei de ter saudades da minha família.
 ---
 "Özlemek" Portekizcede **ter saudades de** ile anlatılır; özlenen kişi *de* ile gelir: *tive muitas saudades da minha família* (de + a = da). A doğrudur. B "ailemi sık sık unuttum" der (*esquecer-se de*). C özne ve nesneyi yer değiştirir ("ailem beni özledi"). D *ter vontade de* (canı istemek) ile "akrabalarımı görmek istedim" anlamı verir ve *família* yerine *parentes* kullanır. E "yurt dışında yaşadıktan sonra ailemi özlemeyi bıraktım" anlamındadır. **Doğru cevap: A.**
 :::
+
+:::ornek Örnek 5 — Diyalog tamamlama (kalıp ifade)
+— O meu pai foi operado ontem.
+— ----! Espero que ele recupere depressa.
+
+A) As melhoras
+B) Parabéns
+C) Bom proveito
+D) Boa viagem
+E) Saúde
+---
+Konuşan, babasının dün ameliyat olduğunu söylemektedir; uygun karşılık hastaya şifa dileyen kalıp ifade **As melhoras!** "Geçmiş olsun, şifalar olsun!"dur (Brezilya'da kısaca *Melhoras!* de denir). Arkasından gelen *Espero que ele recupere depressa* "Umarım çabuk iyileşir" cümlesi de bunu doğrular. B (*Parabéns* — tebrikler) sevinçli bir haber için, C (*Bom proveito* — afiyet olsun) yemek için, D (*Boa viagem* — iyi yolculuklar) yola çıkan için, E (*Saúde* — çok yaşa / şerefe) hapşırana ya da kadeh kaldırırken söylenir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** *ter, dar, fazer, tomar* ile kurulan sabit ifadeleri kelime kelime çevirmeyin: *ter saudades* "özlemek", *dar jeito* "işe yaramak", *fazer anos* "doğum günü olmak", *tomar conta de* "ilgilenmek, bakmak". Kalıp ifadelerde ise ifadenin hangi durumda söylendiğini ezberleyin.
 
 ## 6. Bağlaçlar ve Söylem Belirleyicileri
 
@@ -210,6 +257,20 @@ Bazı bağlaçların özellikle dikkat isteyen kullanımları vardır:
 *Embora* ve *apesar de* "-e rağmen" (beklentiye aykırılık), *porque* ve *por causa de* ise "-dığı için, yüzünden" (neden) bildirir. Çeldirici şıklar çoğunlukla aynı kelimelerle bu ilişkiyi tersine çevirir: *Apesar da chuva, o jogo realizou-se* "Yağmura rağmen maç yapıldı" demektir; "Yağmur yüzünden maç yapılmadı" (*Por causa da chuva, o jogo não se realizou*) değildir. İki yarımın mantığını kontrol edin: sonuç beklenene **aykırıysa** taviz, beklenene **uygunsa** neden bağlacı gelir. Ayrıca *portanto* (bu yüzden) ile *porém* (ancak) yazılışça benzediği için hızlı okumada karışır.
 :::
 
+:::ornek Örnek 6 — Cümle tamamlama (söylem belirleyicisi)
+O restaurante novo da avenida é bastante caro; ----, a comida é excelente e vale a pena experimentar.
+
+A) por isso
+B) porque
+C) portanto
+D) como
+E) no entanto
+---
+Noktalı virgülden önceki kısım restoranın **olumsuz** bir yönünü (*bastante caro* — oldukça pahalı), sonraki kısım ise **olumlu** bir yönünü (yemekler mükemmel, denemeye değer) bildirir. İki kısım arasında **zıtlık** vardır ve bunu ***no entanto*** "bununla birlikte, ancak" kurar: "Caddedeki yeni restoran oldukça pahalı; bununla birlikte yemekleri mükemmel ve denemeye değer." A (*por isso*) ve C (*portanto*) sonuç bildirir ve "pahalı, bu yüzden yemekler mükemmel" gibi mantıksız bir ilişki kurar. B (*porque*) neden bildirir. D (*como*) cümle başında "-dığı için" anlamındadır ve bu konumda kullanılmaz. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Bağlaç sorularında boşluğun iki yanındaki cümleleri "olumlu/olumsuz" diye işaretleyin; yönler zıtsa *mas, porém, no entanto, contudo*, aynıysa *além disso*, neden-sonuç ilişkisi varsa *porque* ya da *por isso* seçilir.
+
 ## 7. Zaman ve Sıklık Zarfları
 
 | Zarf | Anlam | Zarf | Anlam |
@@ -238,7 +299,7 @@ Bazı bağlaçların özellikle dikkat isteyen kullanımları vardır:
 
 *de propósito* (kasten), *sem querer* (istemeden), *por acaso* (tesadüfen), *cada vez mais* (gittikçe daha çok), *pelo menos* (en azından), *sobretudo* (özellikle), *em vez de* (yerine), *a partir de* (-den itibaren), *ao longo de* (boyunca), *em relação a* (ile ilgili olarak), *através de* (aracılığıyla), *mais ou menos* (aşağı yukarı; şöyle böyle).
 
-:::ornek Örnek 3 — Zaman zarfları (Portekizce → Türkçe)
+:::ornek Örnek 7 — Zaman zarfları (Portekizce → Türkçe)
 "O meu avô já não conduz, mas ainda vai ao mercado a pé todas as manhãs."
 
 A) Dedem henüz araba kullanmayı öğrenmedi, ama her sabah pazara yürüyerek gidiyor.
@@ -249,6 +310,8 @@ E) Dedem araba kullanmayı bıraktığı için her sabah pazara yürüyerek gitm
 ---
 *já não conduz* "artık araba kullanmıyor", *ainda vai* "hâlâ gidiyor", *a pé* "yürüyerek", *todas as manhãs* "her sabah" demektir. *avô* (kapalı o) "dede"dir; "büyükanne" *avó*'dur. C doğrudur. A *já não*'yu *ainda não* (henüz değil) gibi çevirir. B, *avô* ile *avó*'yu karıştırır. D iki zarfı yer değiştirir. E, *mas* (ama) bağlacını neden ilişkisine çevirip "zorunda" anlamı ekler. (*conduzir* PT'de "araba kullanmak"tır; BR'de *dirigir*.) **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** *já* ile *ainda*, *já não* ile *ainda não* ayrımı çeviri sorularının klasik tuzağıdır: *já não* "artık … değil", *ainda não* "henüz … değil", *ainda* "hâlâ" anlamındadır.
 
 ## 8. Tematik Kelime Alanları
 
@@ -357,7 +420,7 @@ YDS'deki çeviri cümleleri sıklıkla hukuk, devlet yönetimi, güvenlik, ekono
 | anunciar / divulgar | duyurmak / yaymak, açıklamak | *Os resultados foram divulgados.* |
 | afirmar / declarar | ileri sürmek / beyan etmek | |
 
-:::ornek Örnek 4 — Tematik kelime (Portekizce → Türkçe)
+:::ornek Örnek 8 — Tematik kelime (Portekizce → Türkçe)
 "O tribunal libertou o arguido por falta de provas, mas o Ministério Público vai recorrer da decisão."
 
 A) Mahkeme sanığı delil yetersizliğinden tutukladı, ancak savcılık karara itiraz etmeyecek.
@@ -368,6 +431,8 @@ E) Mahkeme, savcılığın itirazı üzerine sanığı serbest bıraktı.
 ---
 *libertar* "serbest bırakmak", *arguido* (PT) "sanık", *por falta de provas* "delil yetersizliğinden", *Ministério Público* "savcılık", *recorrer da decisão* "karara itiraz etmek (üst mahkemeye başvurmak)", *vai recorrer* "itiraz edecek" demektir. B doğrudur. A *libertar*'ı tersine çevirir ve gelecekteki itirazı olumsuzlar. C *arguido*'yu "tanık" (*testemunha*) yapar ve yüklemi değiştirir. D, karar veren ile itiraz eden kurumları yer değiştirir. E sıralamayı ve neden-sonuç ilişkisini bozar. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Tematik kelimeleri haber cümleleri içinde çalışın; *arguido, Ministério Público, recorrer, despedir, desemprego, incêndio, cheia* gibi kelimeler sınavda çoğu zaman aynı alandan bir yakın anlamlıyla birlikte şık yapılır.
 
 ## 9. Kelime Türetme: Ekler ve Önekler
 
@@ -397,6 +462,8 @@ Portekizce eklerin büyük kısmı Latince kökenlidir ve düzenli bir anlam ta�
 | anti- / contra- | karşı | *antivírus*, *contra-ataque* |
 | sub- / super- | alt / üst, aşırı | *subdesenvolvido* (az gelişmiş), *superlotado* (aşırı kalabalık) |
 | co- / com- | birlikte | *cooperação* (işbirliği) |
+
+**Sınav ipucu:** Bilmediğiniz bir kelimeyi kök ve eklerine ayırın: *des-, in-, im-* olumsuzluk; *-mento, -ção* eylem adı; *-dor, -ista* kişi; *-vel* "-ebilir" anlamı verir. *desemprego* = *des-* + *emprego* "işsizlik" gibi çözümlemeler doğru şıkkı bulmanıza yeter.
 
 ## 10. Eş ve Zıt Anlamlılar
 
@@ -438,7 +505,7 @@ Portekizce eklerin büyük kısmı Latince kökenlidir ve düzenli bir anlam ta�
 | exportar (ihraç etmek) | importar (ithal etmek) |
 | guerra (savaş) | paz (barış) |
 
-:::ornek Örnek 5 — Zıt anlam ve bağlam
+:::ornek Örnek 9 — Zıt anlam ve bağlam
 "Devido à crise, as exportações ---- quinze por cento, o que levou muitas empresas a despedir trabalhadores."
 
 A) aumentaram
@@ -449,6 +516,22 @@ E) duplicaram
 ---
 Cümle bir **neden** (*devido à crise* — kriz nedeniyle) ve olumsuz bir **sonuç** (*levou muitas empresas a despedir trabalhadores* — birçok şirketin işçi çıkarmasına yol açtı) içerir. Bu mantıkla uyumlu tek seçenek ihracatın **azaldığını** bildiren *diminuíram*'dır: "Kriz nedeniyle ihracat yüzde on beş azaldı; bu da birçok şirketin işçi çıkarmasına yol açtı." A, C, D ve E (arttı, büyüdü, iyileşti, ikiye katlandı) olumlu gelişmeler bildirir ve işçi çıkarma sonucuyla çelişir; ayrıca E'deki *duplicar* (ikiye katlanmak) "yüzde on beş" ile anlamca uyuşmaz. (*despedir* "işten çıkarmak" demektir; *despedir-se* ise "vedalaşmak"tır.) **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 10 — Eş anlam
+"No seu discurso, o ministro **salientou** a importância da educação para o futuro do país."
+
+Cümledeki *salientou* kelimesine anlamca en yakın kelime hangisidir?
+
+A) ignorou
+B) diminuiu
+C) negou
+D) criticou
+E) destacou
+---
+*salientar* "vurgulamak, öne çıkarmak, altını çizmek" anlamındadır; eş anlamlısı ***destacar***'tır. Cümle: "Bakan konuşmasında eğitimin ülkenin geleceği için önemini vurguladı." A (*ignorar* — göz ardı etmek) ve B (*diminuir* — azaltmak, küçümsemek) anlamca karşıttır. C (*negar* — inkâr etmek, reddetmek) ve D (*criticar* — eleştirmek) cümlenin olumlu tonuyla bağdaşmaz. Haber dilinde *sublinhar* ve *frisar* da aynı anlamda kullanılır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Eş anlam sorusunda kelimenin cümledeki tonunu (olumlu, olumsuz, tarafsız) belirleyin; zıt tonlu şıklar hemen elenir. Haber dilinin "söyleme" fiillerini (*afirmar, declarar, salientar, sublinhar, negar, admitir*) anlam farklarıyla öğrenin.
 
 ## 11. Brezilya ve Portekiz Kullanımları
 
@@ -474,7 +557,7 @@ Cümle bir **neden** (*devido à crise* — kriz nedeniyle) ve olumsuz bir **son
 
 Yazımda da farklar vardır: BR *econômico, ônibus, Antônio* — PT *económico, autocarro, António* (vurgulu e/o'dan sonra m ya da n geldiğinde BR'de kapalı ünlü işareti ^, PT'de açık ünlü işareti ´ kullanılır). 1990 Yazım Anlaşması'yla bazı farklar azaltılmıştır (ör. PT'de *acção → ação*, *actual → atual*), ancak bütün farklar ortadan kalkmamıştır (*facto / fato* gibi).
 
-:::ornek Örnek 6 — Yanıltıcı kelime (Türkçe → Portekizce)
+:::ornek Örnek 11 — Yanıltıcı kelime (Türkçe → Portekizce)
 "Hükümet, gelecek yıl yeni bir sağlık programı uygulamaya koymayı planlıyor."
 
 A) O governo realizou no ano passado um novo programa de saúde.
@@ -485,6 +568,8 @@ E) O governo percebeu que o novo programa de saúde entrou em vigor este ano.
 ---
 "Planlamak, niyet etmek" Portekizcede **pretender** ile, "uygulamaya koymak" **pôr em prática** ile, "gelecek yıl" **no próximo ano** ile karşılanır. C doğrudur. B'deki *fingir* "-mış gibi yapmak" anlamındadır; İngilizce *pretend*'in karşılığı olduğu için *pretender* ile karıştırılmasını hedefleyen bir çeldiricidir. A zamanı geçmişe taşır (*realizou… no ano passado* — geçen yıl gerçekleştirdi). D, *revogar* (yürürlükten kaldırmak) ile anlamı tersine çevirir. E "hükümet programın bu yıl yürürlüğe girdiğini fark etti" der. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Avrupa ve Brezilya Portekizcesi arasındaki kelime farkları (*comboio/trem, autocarro/ônibus, pequeno-almoço/café da manhã, telemóvel/celular*) iki biçimin de doğru olduğu durumlarda soru konusu olmaz; ancak bir metinde iki kelimeyi tanıyamamak çeviriyi engeller, bu yüzden iki biçimi de bilin.
 
 ## 12. Özet Tablo
 
@@ -515,6 +600,8 @@ E) O governo percebeu que o novo programa de saúde entrou em vigor este ano.
 - **prender tutuklamak, libertar serbest bırakmak; entrar em vigor yürürlüğe girmek, revogar kaldırmak.**
 :::
 
+**Sınav ipucu:** Özet tabloyu "sanılan anlam" sütununu kapatarak tekrar edin; sınavdaki çeldiriciler tam olarak bu sütundaki yanlış anlamlar üzerine kurulur.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS Portekizce oturumundaki soru türleri ve sayısı için güncel ÖSYM kılavuzu esas alınmalıdır. Kelime bilgisinin ölçüldüğü başlıca durumlar ve uygulanabilecek stratejiler şunlardır:
@@ -532,6 +619,8 @@ YDS Portekizce oturumundaki soru türleri ve sayısı için güncel ÖSYM kılav
 - Fiil + edat kalıplarını (*gostar de, pensar em, casar com, ter saudades de*) edatıyla birlikte sesli tekrar edin.
 - Portekizce haber başlıklarını okuyarak hukuk, ekonomi ve güvenlik terimlerini bağlam içinde görün.
 - Gramer ve çeviri becerisi için uygulamadaki **pt_gramer** ve **pt_ceviri** anlatımlarıyla birlikte çalışın.
+
+**Sınav ipucu:** Kelime sorusunda bilmediğiniz şıkları hemen elemeyin; bildiğiniz şıkları bağlama göre eledikten sonra kalan tek bilinmeyen kelime çoğu zaman doğru cevaptır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Portekizcenin standart söz varlığı ve yabancı dil olarak Portekizce öğretiminde genel kabul gören temel ve orta düzey (yaklaşık Avrupa Ortak Başvuru Metni A2–B2) kelime kapsamı esas alınarak özgün olarak hazırlanmıştır. Avrupa ve Brezilya kullanımları arasındaki farklar ayrıca belirtilmiş; yazımda 1990 Portekizce Yazım Anlaşması sonrası biçimler esas alınmıştır. Bazı kelimelerin anlamı bölgeye göre değişir (ör. *constipado, perceber, entretanto*); bu kelimelerde bağlam belirleyicidir. Sınav biçimine ilişkin bilgiler genel niteliktedir; güncel ÖSYM kılavuzu esas alınmalıdır. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.
