@@ -19,6 +19,8 @@ Kolluk ve askerî alımlarda aday yalnızca yazılı sınav ve mülakatta değil
 
 Görevdeki personel için de konu önemlidir: Vardiyalı çalışma, uzun nöbetler, sıcakta eğitim ve kronik iş stresi, meslek hayatı boyunca yönetilmesi gereken sağlık riskleridir.
 
+**Sınav ipucu:** Sınır değer soran sorularda kurumların şartlarının değişebildiğini unutmayın; sınavda genellikle kurum sınırı değil, DSÖ sınıflaması ve genel ilke sorulur.
+
 ## 2. Beden Kitle İndeksi (BKİ)
 
 ### Hesaplama
@@ -59,6 +61,8 @@ Adım 1: 1,80² = 3,24.
 Adım 2: 90 ÷ 3,24 ≈ 27,8.
 27,8 değeri 25,0–29,9 aralığındadır; bu da **fazla kilolu** sınıfına karşılık gelir. Ancak kişi kas kütlesi yüksek biriyse BKİ yağlanmayı olduğundan fazla gösterebilir; bu, BKİ'nin bilinen sınırlılığıdır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** BKİ sorularında önce boyu metreye çevirip karesini alın; 25,0 "fazla kilolu", 30,0 "obez" sınıfının başlangıcıdır. Boyun karesini almayı unutan çeldirici şık neredeyse her soruda bulunur.
 
 ## 3. Enerji ve Besin Öğeleri
 
@@ -113,6 +117,8 @@ Toplam: 200 + 80 + 90 = **370 kcal.**
 A (280) yağ hesaba katılmadığında, B (320) yağ da 4 kcal/g alındığında bulunur. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Enerji hesabında 4–4–9 katsayılarını kullanın; yağı 4 ile çarpan ya da hiç hesaba katmayan sonuçlar seçeneklerde çeldirici olarak yer alır.
+
 ## 4. Sağlıklı Kilo Yönetimi
 
 ### Temel ilke: Enerji dengesi
@@ -160,6 +166,8 @@ Yağ kaybı: 15.400 ÷ 7700 = **2 kg.**
 Bu, haftada yaklaşık 0,5 kg'a karşılık gelir ve önerilen sürdürülebilir hız aralığının içindedir. Gerçek hayatta vücudun uyumu nedeniyle sonuç biraz farklı olabilir; hesap yaklaşık bir tahmindir. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Kilo kaybı sorularında "günlük açık × gün ÷ 7700" işlemini yapın, sonra bulduğunuz hızın haftada 0,5–1 kg aralığında olup olmadığını kontrol edin.
+
 ## 5. Sıvı Tüketimi
 
 ### Sıvı ihtiyacını artıran durumlar
@@ -175,6 +183,22 @@ Sıcak hava, yoğun egzersiz, yüksek nem, ateşli hastalık, kusma-ishal ve uzu
 ### Hiponatremi: Fazla düz su da risklidir
 
 Sıcak havada **saatlerce süren** ve yoğun terlemeye yol açan bir eğitimde, terle yalnızca su değil **tuz (sodyum)** da kaybedilir. Bu durumda yalnızca çok miktarda düz su içmek, kandaki sodyumu tehlikeli biçimde düşürebilir; buna **hiponatremi** denir. Baş ağrısı, bulantı, kafa karışıklığı ve ağır durumlarda nöbet ve bilinç kaybıyla seyredebilir. Uzun süreli yoğun egzersizde sıvıyla birlikte tuz içeren yiyecekler veya uygun elektrolitli içecekler kullanılması, aşırı miktarda düz su içmekten kaçınılması önerilir. Kısa süreli (bir saatin altındaki) normal antrenmanlarda ise su genellikle yeterlidir.
+
+:::ornek Örnek 4 — vaka/senaryo
+Yaz aylarında dört saat süren bir arazi eğitiminde yoğun terleyen bir aday, susuz kalmamak için yalnızca düz su içmiş ve oldukça fazla miktarda tüketmiştir. Eğitimin sonuna doğru baş ağrısı, bulantı ve kafa karışıklığı yaşamaya başlamıştır.
+
+Bu tabloda öncelikle hangi durumdan şüphelenilmelidir?
+
+A) Uzun süreli terlemede aşırı düz su tüketimine bağlı hiponatremi
+B) Yetersiz protein alımına bağlı kas kaybı
+C) Antrenman öncesi karbonhidrat fazlalığı
+D) Kafein yoksunluğuna bağlı uykusuzluk
+E) Gecikmiş kas ağrısı
+---
+Saatlerce süren yoğun terlemede su ile birlikte sodyum da kaybedilir; bu sırada yalnızca çok miktarda düz su içilirse kandaki sodyum düşer. Baş ağrısı, bulantı ve kafa karışıklığı hiponatreminin tipik belirtileridir; ağır durumda acil sağlık yardımı gerekir. B ve C beslenmeyle ilgili ama bu belirtileri açıklamayan durumlardır; D ve E ise tablodaki bilinç değişikliğini açıklamaz. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Sıvı sorularında iki ucu birlikte düşünün: Susamayı beklemek de, uzun terlemede yalnızca çok miktarda düz su içmek de hatalıdır; doğru seçenek düzenli alım ve gerektiğinde tuz/elektrolittir.
 
 ## 6. Uyku ve Toparlanma
 
@@ -207,7 +231,7 @@ Görevdeki personel için:
 - Vardiya sonrası eve dönerken güneş gözlüğü kullanmak, sabah ışığının uyanıklık etkisini azaltmaya yardımcı olabilir.
 - Uzun süreli uyku sorunu yaşayan personel hekime başvurmalıdır.
 
-:::ornek Örnek 4 — Uyku hijyeni
+:::ornek Örnek 5 — Uyku hijyeni
 Aşağıdakilerden hangisi uyku kalitesini artırmaya yönelik **doğru** bir uygulamadır?
 
 A) Sınavdan önceki gece geç saatlere kadar tekrar yapıp kahveyle uyanık kalmak
@@ -218,6 +242,8 @@ E) Yatak odasında televizyonu açık bırakarak uyumak
 ---
 Düzenli yatış-kalkış saati biyolojik saati düzenler; yatmadan önce ekran kullanımını azaltmak uykuya geçişi kolaylaştırır. A ve C kafein nedeniyle uykuyu bozar; B biyolojik ritmi düzensizleştirir; E ışık ve ses nedeniyle uyku kalitesini düşürür. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Uyku sorularında "düzenli saat, karanlık-sessiz-serin oda, akşam kafeinsiz" üçlüsü doğru seçeneği verir; "son gece geç saate kadar tekrar" her zaman yanlıştır.
 
 ## 7. Stres ve Kaygı Yönetimi
 
@@ -252,7 +278,7 @@ Bir miktar sınav kaygısı normaldir. Ancak kaygı **günlük işlevleri bozuyo
 
 Görevdeki personelde uzun süreli yoğun iş stresine bağlı olarak gelişebilen **tükenmişlik sendromu**; duygusal tükenme, işe ve insanlara karşı yabancılaşma (duyarsızlaşma) ve kişisel başarı hissinde azalma ile kendini gösterir. Düzenli dinlenme, izinlerin kullanılması, sosyal destek, fiziksel aktivite ve gerektiğinde kurumun psikolojik destek birimlerinden ya da uzmanlardan yardım alınması önerilir.
 
-:::ornek Örnek 5 — Kaygı ve performans
+:::ornek Örnek 6 — Kaygı ve performans
 Kaygı ve performans ilişkisiyle ilgili aşağıdaki ifadelerden hangisi **en doğrudur**?
 
 A) Kaygı ne kadar düşükse performans o kadar yüksek olur.
@@ -263,6 +289,34 @@ E) Sınav öncesinde hiç heyecan duymamak başarının tek koşuludur.
 ---
 Ters U ilişkisine göre performans, orta düzeyde uyarılmada en yüksektir; uçlarda (isteksizlik ya da yoğun kaygı) düşer. A ve E heyecanın tamamen ortadan kalkmasını ideal sayar; oysa çok düşük uyarılma da performansı düşürür. B doğrusal bir ilişki varsayar. D ise iyi bilinen ilişkiyi yok sayar. **Doğru cevap: C.**
 :::
+
+:::ornek Örnek 7 — kavram eşleştirme
+Aşağıda stres yönetimi teknikleri ve açıklamaları verilmiştir.
+
+I. Kutu nefes
+
+II. Yeniden çerçeveleme
+
+III. Zihinsel prova
+
+a. Olumsuz ve felaketleştirici düşünceyi gerçekçi bir ifadeyle değiştirmek
+
+b. Eşit sürelerle nefes alıp tutmak, vermek ve beklemek
+
+c. Sınav anını baştan sona, başarılı biçimde gözünde canlandırmak
+
+Tekniklerle açıklamaların doğru eşleştirilmesi hangisidir?
+
+A) I-a, II-b, III-c
+B) I-a, II-c, III-b
+C) I-c, II-a, III-b
+D) I-b, II-c, III-a
+E) I-b, II-a, III-c
+---
+Kutu nefes bedeni sakinleştiren bir solunum tekniğidir ve eşit sürelerle al–tut–ver–bekle döngüsüne dayanır (I-b). Yeniden çerçeveleme düşünceyi gerçekçi ve olumlu bir ifadeyle değiştirmektir (II-a). Zihinsel prova sınav anının başarılı biçimde canlandırılmasıdır (III-c). Diğer seçenekler en az bir tekniği yanlış açıklamayla eşleştirir; özellikle A, nefes tekniğini düşünce düzenlemeyle karıştırır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Ters U sorularında doğru seçenek "orta düzey uyarılma" ifadesini içerir; heyecanın tamamen yok edilmesini öneren seçenek çeldiricidir.
 
 ## 8. Sınav Günü Hazırlığı
 
@@ -292,7 +346,7 @@ Sınav günü **daha önce denenmemiş hiçbir şey** kullanılmaz: yeni ayakkab
 
 Performans artırıcı takviye, "yağ yakıcı" ürünler ya da enerji içecekleri **hekime danışmadan** kullanılmamalıdır. İçeriği tam bilinmeyen ürünler; kalp ritim bozukluğu, yüksek tansiyon, karaciğer ve böbrek sorunları gibi ciddi riskler taşıyabilir. Bazı ürünlerin etiketinde yer almayan yasaklı maddeler içerebildiği de bilinmektedir. Kolluk ve askerî alımlarda yapılabilecek sağlık ve madde testleri açısından da içeriği belirsiz ürünler ayrıca risk oluşturur. İlaç kullanan adaylar, ilacın kullanımını sınav öncesinde kendi başına değiştirmemeli, hekimine danışmalıdır.
 
-:::ornek Örnek 6 — Sınav günü
+:::ornek Örnek 8 — Sınav günü
 Fiziki yeterlilik testi günü için aşağıdakilerden hangisi **doğru** bir öneridir?
 
 A) Daha iyi performans için sınav sabahı ilk kez denenecek bir enerji içeceği içmek
@@ -303,6 +357,8 @@ E) Kilo şartını tutturmak için sınav sabahı hiç su içmemek
 ---
 Sınav günü "yenilik yok" kuralı geçerlidir; ayağa oturmuş, denenmiş ayakkabı vurma, kayma ve sakatlık riskini en aza indirir. A ve B denenmemiş ürün ve malzeme kullanımıdır. D, teste yorgun girmeye neden olur. E sıvı eksikliğiyle performansı düşürür ve sağlık riski taşır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Sınav günü sorularında "ilk kez", "yeni", "denenmemiş" sözcüklerini taşıyan seçenekleri hemen eleyin; altın kural "yenilik yok" ilkesidir.
 
 ## 9. Sıcak Hava Riskleri
 
@@ -325,7 +381,7 @@ Sıcak çarpmasını sıcak bitkinliğinden ayıran en önemli işaret **bilinç
 - Ateşli hastalık sonrası ya da uykusuz günlerde yoğun antrenmandan kaçınmak
 - Ekip içinde birbirini gözlemek: Konuşması bozulan, sendeleyen arkadaş hemen bildirilmelidir.
 
-:::ornek Örnek 7 — Sıcak çarpması
+:::ornek Örnek 9 — Sıcak çarpması
 Sıcak havada uzun süreli eğitim yapan bir personelde vücut ısısı çok yükselmiş, bilinç bulanıklığı ve konfüzyon gelişmiştir. Bu durum en çok hangisine işaret eder ve ilk yapılması gereken nedir?
 
 A) Kas yorgunluğu; kısa bir dinlenmeden sonra eğitime devam etmek
@@ -337,6 +393,8 @@ E) Sıcak krampı; kası ovup eğitime devam ettirmek
 Vücut ısısının çok yükselmesiyle birlikte bilinç değişikliği (konfüzyon, bulanıklık), sıcak çarpmasının temel işaretidir ve hayati acil durumdur. Öncelik hızlı soğutma ve acil sağlık yardımı çağırmaktır. A, D ve E durumun ciddiyetini göz ardı eder; C hem yanlış tanı içerir hem de bilinci bulanık bir kişiye sıvı içirmek boğulma riski taşır. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Sıcak bitkinliği ile sıcak çarpmasını ayıran işaret bilinç değişikliğidir; bilinç bozuksa doğru seçenek "serin yer – soğutma – 112" sırasını içerir, zorla sıvı içirmek yanlıştır.
+
 ## 10. Sigara, Alkol ve Diğer Riskli Alışkanlıklar
 
 - **Sigara:** Dumandaki karbon monoksit kandaki hemoglobine bağlanarak **kanın oksijen taşıma kapasitesini** azaltır; zamanla **akciğer fonksiyonları** bozulur. Sonuç olarak dayanıklılık performansı düşer, toparlanma yavaşlar. Sigarayı bırakmak için Sağlık Bakanlığının ücretsiz danışma hattından ve sigara bırakma polikliniklerinden destek alınabilir.
@@ -346,6 +404,26 @@ Vücut ısısının çok yükselmesiyle birlikte bilinç değişikliği (konfüz
 :::dikkat Sık yapılan hata: "Susamadım, demek ki ihtiyacım yok"
 Susama hissi, vücudun sıvı açığına **geç** verdiği bir işarettir. Özellikle sıcakta, uzun testlerde ve heyecanlı anlarda susama hissi geç ortaya çıkabilir. Gün boyunca düzenli aralıklarla su içmek ve idrar rengini izlemek daha güvenilirdir. Ancak öbür uçtaki hata da tehlikelidir: Uzun süreli yoğun terlemede yalnızca çok miktarda düz su içmek hiponatremiye yol açabilir.
 :::
+
+:::ornek Örnek 10 — öncüllü
+Düzenli sigara kullanımının dayanıklılık performansını düşürmesiyle ilgili aşağıdaki açıklamalardan hangileri doğrudur?
+
+I. Dumandaki karbon monoksit hemoglobine bağlanarak kanın oksijen taşıma kapasitesini azaltır.
+
+II. Akciğer fonksiyonları zamanla bozulur.
+
+III. Kas glikojen depoları artar ve yüksek şiddetli egzersiz kolaylaşır.
+
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+---
+Karbon monoksitin hemoglobine bağlanması (I) ve akciğer fonksiyonlarındaki bozulma (II), sigaranın dayanıklılığı düşürmesinin temel nedenleridir. III ise yanlıştır: Sigaranın glikojen depolarını artırıp performansı kolaylaştıran bir etkisi yoktur. Bu nedenle III'ü içeren C, D ve E yanlış; A ise II'yi dışarıda bıraktığı için eksiktir. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Bu bölümdeki sorular genellikle neden-sonuç ilişkisi kurar: Sigara → oksijen taşıma kapasitesi ve akciğer fonksiyonu; alkol → sıvı kaybı ve uyku kalitesi.
 
 ## 11. Özet Tablo
 
@@ -376,6 +454,8 @@ Susama hissi, vücudun sıvı açığına **geç** verdiği bir işarettir. Öze
 **BKİ = kg ÷ m²**, normal **18,5–24,9**. **4–4–9** (karbonhidrat–protein–yağ). Haftada **0,5–1 kg**, 1 kg yağ ≈ **7700 kcal**. Uyku **7–9 saat**. Sınav günü kuralı: **"Yeni hiçbir şey yok."** Sıcak çarpması: **serin yer – soğut – 112.**
 :::
 
+**Sınav ipucu:** Tablodaki sayıları (18,5–24,9; 4–4–9; 7700; 7–9 saat; 0,5–1 kg) ayrı bir kartta toplayın; sayısal sorular bu değerlerin dışına çıkmaz.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık görülen soru tipleri
@@ -386,7 +466,7 @@ Susama hissi, vücudun sıvı açığına **geç** verdiği bir işarettir. Öze
 4. **Kavram soruları:** Hiponatremi, tükenmişlik, yeniden çerçeveleme, ters U, kutu nefes.
 5. **Doğru davranış soruları:** Sınav günü, uyku hijyeni, takviye kullanımı, sıcak çarpması. Doğru seçenek genellikle **en güvenli ve en temkinli** olandır: denenmiş, hafif, hekime danışılmış, kademeli.
 
-:::ornek Örnek 8 — Ters BKİ hesabı
+:::ornek Örnek 11 — Ters BKİ hesabı
 Boyu 1,70 m olan bir adayın BKİ değerinin 24,9'u aşmaması isteniyor. Bu adayın ağırlığı en fazla yaklaşık kaç kg olabilir?
 
 A) 62
@@ -406,6 +486,8 @@ Kontrol: 72 ÷ 2,89 ≈ 24,9 → normal sınırın üst ucu. 76 kg ile BKİ ≈ 
 - Kılavuzdaki sağlık ve boy-kilo şartlarını erkenden kontrol edin; sınırda iseniz hekim veya diyetisyen desteğiyle planlı ilerleyin.
 - Sınav gününü bir "prova günü" ile deneyin: Aynı saatte kalkın, aynı kahvaltıyı yapın, aynı ayakkabıyla deneme testi yapın.
 - Bu uygulamadaki hap bilgi kartlarıyla formülleri ve sayıları tekrar edin; hesap sorularını adım adım çözün.
+
+**Sınav ipucu:** Hesap sorularında sonucu bulduktan sonra mutlaka ters işlemle kontrol edin; seçenekler çoğu zaman birim hatası yapan adayı yakalayacak biçimde hazırlanır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; Dünya Sağlık Örgütünün yetişkinler için BKİ sınıflaması ve sağlıklı yaşam önerileri, beslenme ve spor beslenmesine ilişkin genel kabul görmüş bilgiler, uyku ve stres yönetimine ilişkin temel kavramlar ile ilk yardım eğitimlerinde yer alan sıcak hastalıklarına yaklaşım esas alınarak özgün biçimde hazırlanmıştır. "1 kg yağ ≈ 7700 kcal" ve benzeri değerler yaklaşık hesaplama araçlarıdır. Bu metin tıbbi veya diyet tavsiyesi değildir; sağlık sorunu olanlar hekime danışmalıdır. Kurumların boy, kilo, BKİ ve diğer sağlık şartları ilgili mevzuat ve kılavuzlarla belirlenir, değişebilir; her zaman güncel ilan ve kılavuzu esas alın.

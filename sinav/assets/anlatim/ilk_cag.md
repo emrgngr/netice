@@ -68,6 +68,8 @@ Organik kalıntıların yaşını belirleyen **Karbon-14** yöntemi gibi fen kö
 **Paleografya** ile **epigrafya** sık karıştırılır. Paleografya genel olarak eski yazıları (çoğu kez kâğıt, deri, papirüs üzerindeki el yazmalarını) okumayla; epigrafya ise **taş, kaya, maden** gibi sert maddeler üzerine kazınmış yazılarla (ör. Orhun Yazıtları) ilgilenir. Yine **nümizmatik** (para) ile **sigilografi** (mühür), **heraldik** (arma) ile **diplomatik** (resmî belge) birbirine karıştırılmamalıdır.
 :::
 
+**Sınav ipucu:** Tarih biliminin özellikleri sorulduğunda anahtar kelimelere bakın: "bugünün ölçüleriyle" anakronizm ve tarafsızlık ihlalini, "yeni belge bulundu" tarihî bilginin değişebilirliğini, "tekrar edilemez" deney yapılamamasını gösterir.
+
 ## 2. Tarihî Kaynaklar, Çağlar ve Takvimler
 
 ### Kaynakların sınıflandırılması
@@ -145,6 +147,8 @@ E) Coğrafya
 Paraları inceleyen bilim **nümizmatik**tir. Sigilografi mühürleri, heraldik arma ve sembolleri, filoloji dili, coğrafya ise olayın geçtiği mekânı inceler. Sikke üzerindeki figür bir sembol olsa da incelenen nesnenin kendisi bir **para** olduğundan doğru alan nümizmatiktir. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Takvim hesabında önce miladi yılı bulun, sonra yüzyıl ve çeyreği belirleyin; MÖ yıllarda sayıların geriye doğru azaldığını, yüzyılın ilk yarısının büyük sayılardan oluştuğunu unutmayın.
+
 ## 3. Tarih Öncesi Devirler ve Anadolu
 
 Tarih öncesi devirler, insanların kullandığı **araç-gerecin yapıldığı malzemeye** göre adlandırılır. Bu devirler hakkındaki bilgilerimizin neredeyse tamamı arkeolojik buluntulara dayanır.
@@ -170,6 +174,26 @@ Tarih öncesi devirler, insanların kullandığı **araç-gerecin yapıldığı 
 :::dikkat Sık yapılan hata
 "Yerleşik hayata geçen ilk Türk devleti" (Uygurlar) ile "insanlığın yerleşik hayata geçtiği devir" (Neolitik/Cilalı Taş) farklı sorulardır. Ayrıca **yazının bulunması Tunç Çağı'nda** olmuştur; "yazı Demir Çağı'nda bulundu" ifadesi yanlıştır. Son olarak, **Kültepe** bir Neolitik merkez değil, Anadolu'nun yazıyla tanıştığı **Tunç Çağı ticaret merkezidir.**
 :::
+
+:::ornek Örnek 3 — öncüllü
+Cilalı Taş (Neolitik) Devri'nde yaşanan değişimin "Neolitik Devrim" olarak adlandırılmasında aşağıdakilerden hangileri etkili olmuştur?
+
+I. İnsanların tarıma başlaması ve hayvanları evcilleştirmesi
+
+II. Yerleşik hayata geçilerek ilk köylerin kurulması
+
+III. Ürün ve toprakla birlikte mülkiyet kavramının ortaya çıkması
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Neolitik dönemde avcı-toplayıcı yaşamdan üreticiliğe geçilmiş (I), bunun sonucunda insanlar yerleşik hayata geçip köyler kurmuş (II) ve üretilen ürün ile toprak üzerinde mülkiyet anlayışı doğmuştur (III). Bu üç gelişme birlikte insan yaşamını kökten değiştirdiği için döneme "devrim" adı verilir. Öncüllerden birini dışarıda bırakan seçenekler eksiktir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Tarih öncesi devir sorularında merkez-devir eşleştirmesi sorulur: Karain ve Yarımburgaz Paleolitik, Beldibi Mezolitik, Çatalhöyük ve Çayönü Neolitik, Alacahöyük, Truva ve Kültepe Tunç Çağı merkezidir.
 
 ## 4. Mezopotamya Uygarlıkları
 
@@ -198,7 +222,7 @@ Babil'in en ünlü hükümdarı **Hammurabi**'dir (MÖ XVIII. yüzyıl). **Hammu
 
 Kuzey Mezopotamya'da kurulan Asurlar (başkent **Ninova**) **ticaret** ve **savaşçılıklarıyla** tanınır. Anadolu'daki **Kaniş-Karum** (Kültepe, Kayseri) gibi ticaret kolonilerinde Anadolu halkıyla kalay, kumaş ve gümüş ticareti yaptılar. Bu ticarete ilişkin **Kültepe tabletleri**, Anadolu'nun ilk yazılı belgeleridir ve Anadolu'yu yazıyla, dolayısıyla tarih çağlarıyla tanıştırmıştır. Asur kralı **Asurbanipal**'in Ninova'daki kil tablet koleksiyonu, bilinen ilk düzenli **kütüphanelerden** biridir. Asur Devleti, MÖ 612'de Med ve Babil saldırılarıyla Ninova'nın düşmesi sonucu yıkıldı.
 
-:::ornek Örnek 3 — Coğrafya-tarih ilişkisi
+:::ornek Örnek 4 — Coğrafya-tarih ilişkisi
 Mezopotamya'da çok sayıda devlet kurulup yıkılmış, siyasi birlik uzun süre korunamamıştır.
 
 Bu durumun ortaya çıkmasında aşağıdakilerden hangisi **en etkili** olmuştur?
@@ -212,6 +236,8 @@ E) Ticaretin gelişmemiş olması
 Mezopotamya'yı çevreleyen dağ, çöl ya da deniz gibi koruyucu doğal sınırlar yoktur; bu da bölgeyi istilalara açık hâle getirmiş ve devletlerin kısa ömürlü olmasına yol açmıştır. Bölge Dicle-Fırat sayesinde verimlidir, bu yüzden tarıma elverişsizlik doğru değildir. Ticaret gelişmiştir (Asur kolonileri). Çok tanrılılık ve yazının bulunması siyasi istikrarsızlığı açıklamaz. Mısır'la karşılaştırıldığında fark daha da belirginleşir: Kapalı coğrafyaya sahip Mısır'da merkezî yönetim çok daha uzun sürmüştür. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Mezopotamya sorularında coğrafya-yönetim bağlantısını kurun: Açık coğrafya istilaları, istilalar kısa ömürlü devletleri ve kültürlerin aktarımını açıklar. "İlk" sorularında Sümer, Akad ve Asur'u karıştırmayın.
+
 ## 5. Mısır Uygarlığı
 
 Heredot'un "**Mısır, Nil'in armağanıdır**" sözü, bu uygarlığın Nil Nehri'ne ne kadar bağlı olduğunu özetler. Nil'in düzenli taşkınları toprağı verimli kılmış, tarım ekonomisinin temelini oluşturmuştur. Mısır'ın doğusunda ve batısında çöller, kuzeyinde Akdeniz bulunduğundan **kapalı ve korunaklı bir coğrafya** vardır. Bu nedenle Mısır'da **uzun ömürlü, merkezî ve istikrarlı** bir yönetim kurulmuş, kültür kesintisiz biçimde gelişmiştir.
@@ -223,6 +249,8 @@ Heredot'un "**Mısır, Nil'in armağanıdır**" sözü, bu uygarlığın Nil Neh
 **Bilim ve yazı:** Nil taşkınlarının zamanını önceden bilme ihtiyacı **astronomiyi** ve 365 günlük **güneş takvimini** doğurdu. Taşkınlardan sonra tarla sınırlarını yeniden belirleme ihtiyacı **geometriyi** geliştirdi. Mısırlılar resim-yazı niteliğindeki **hiyeroglifi** kullandılar ve **papirüs** bitkisinden yazı malzemesi yaptılar. Hiyeroglif, **Rosetta (Reşit) Taşı** üzerindeki üç dilli metin sayesinde 1822'de Fransız bilgin **Champollion** tarafından çözüldü.
 
 **Kadeş Savaşı ve Antlaşması:** Suriye'nin denetimi için Mısır ile Hititler arasında yapılan **Kadeş Savaşı**'ndan (MÖ XIII. yüzyıl) sonra, Mısır firavunu **II. Ramses** ile Hitit kralı **III. Hattuşili** arasında **Kadeş Antlaşması** imzalandı. Bu antlaşma; saldırmazlık, karşılıklı yardım ve sığınmacıların iadesi gibi maddeler içerir ve ders kitaplarında **bilinen ilk yazılı (barış) antlaşması** olarak geçer. Antlaşmanın tarihi kaynaklarda küçük farklarla verilir.
+
+**Sınav ipucu:** Mısır sorularında Nil'in sonuçlarını zincir hâlinde düşünün: taşkınlar → astronomi ve güneş takvimi, sınırların yeniden çizilmesi → geometri, ölümden sonra hayat inancı → mumya ve tıp.
 
 ## 6. Anadolu Uygarlıkları
 
@@ -258,7 +286,7 @@ Van Gölü çevresinde, başkent **Tuşpa** (Van) merkezli kuruldular. Asurlular
 
 **Karyalılar** Güneybatı Anadolu'da (bugünkü Muğla çevresi) yaşadı; Halikarnas'taki Kral Mausolos'un anıt mezarı **Mausoleion**, yedi harikadan biri sayılır ve "mozole" kelimesi buradan gelir. **Likyalılar** ise Teke Yarımadası'nda (Antalya-Muğla arası) yaşadı. Likya şehirleri, şehirlerin büyüklüğüne göre oy hakkının belirlendiği **Likya Birliği** adlı bir birlik oluşturdu. Bu yapı, **federasyon** ve temsilî yönetimin Antik Çağ'daki en dikkat çekici örneklerinden biri olarak gösterilir. Likyalılar kayalara oyulmuş anıtsal mezarlarıyla da tanınır (Ksanthos).
 
-:::ornek Örnek 4 — Uygarlık-katkı eşleştirmesi
+:::ornek Örnek 5 — Uygarlık-katkı eşleştirmesi
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Lidyalılar — Madeni paranın ilk kullanılması
@@ -269,6 +297,8 @@ E) Likyalılar — Federatif nitelikte bir birlik
 ---
 Bilim ve felsefenin Anadolu'daki doğuş yeri **İyonya**'dır (Thales, Herakleitos). Frigler ise tarım ekonomisi, Kibele inancı ve Gordion ile bilinir. Diğer dört eşleştirme doğrudur: Lidya parayı, Hititler tazminat esaslı hukuku, Urartular su mühendisliğini, Likya federasyon örneğini temsil eder. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Anadolu uygarlıklarında her uygarlığı başkenti ve tek bir ayırt edici katkısıyla öğrenin: Hattuşa-tazminat hukuku, Gordion-tarım ve Kibele, Sardes-para, Milet-felsefe, Tuşpa-su kanalları, Likya-federasyon.
 
 ## 7. İran Uygarlığı, Fenikeliler ve İbraniler
 
@@ -291,6 +321,22 @@ Bugünkü **Lübnan kıyılarında** (Sur, Sayda, Biblos) yaşayan Fenikeliler, 
 ### İbraniler
 
 Filistin'de yaşayan İbraniler, **tek tanrılı** bir inanç olan Museviliği benimsedi; Hz. Davud ve Hz. Süleyman dönemlerinde güçlendiler. Sınavlarda İbraniler, insanlık tarihine kazandırdıkları **tek tanrı inancı** ile sorulur.
+
+:::ornek Örnek 6 — vaka/yorum
+Hint sınırından Ege'ye uzanan geniş bir imparatorlukta hükümdar; ülkeyi eyaletlere ayırmış, her eyalete merkezden yönetici atamış, bu yöneticileri denetlemek için ayrıca görevliler göndermiş, eyaletleri başkente bağlayan yollar ve posta teşkilatı kurdurmuştur.
+
+Bu uygulamaların temel amacı aşağıdakilerden hangisidir?
+
+A) Eyaletlere tam bağımsızlık tanımak
+B) Ülkeyi şehir devletlerine bölmek
+C) Dinî otoriteyi siyasi otoritenin üstüne çıkarmak
+D) Geniş topraklarda merkezî otoriteyi ve denetimi güçlendirmek
+E) Yönetimi seçimle gelen meclislere bırakmak
+---
+Metinde anlatılan Pers hükümdarı I. Darius'un satraplık sistemi, denetçiler, Kral Yolu ve posta teşkilatıdır. Bu düzenlemelerin hepsi geniş bir ülkenin merkezden yönetilmesini, haberleşmenin hızlanmasını ve yerel yöneticilerin denetlenmesini amaçlar. A ve B merkezî yapıyla çelişir; C ve E ise metinde dayanağı olmayan yorumlardır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Pers sorularında yönetim yeniliklerini (satraplık, Kral Yolu, posta) merkezî otoriteyle; Fenike'yi dar topraklar → denizcilik → alfabe zinciriyle; İbranileri tek tanrı inancıyla ilişkilendirin.
 
 ## 8. Ege, Yunan ve Helenistik Uygarlık
 
@@ -321,7 +367,7 @@ Makedonya kralı **Büyük İskender** (MÖ 336–323) MÖ 334'te Anadolu'ya ge�
 
 İskender'in fetihleriyle başlayan ve Roma'nın Doğu Akdeniz'e hâkim olmasına kadar süren döneme **Helenistik dönem** denir. Bu dönemin temel özelliği **Yunan kültürü ile Doğu (Mısır, Mezopotamya, İran, Anadolu) kültürlerinin kaynaşmasıdır.** İskenderiye ve **Bergama** büyük bilim merkezleri oldu. İskenderiye Kütüphanesi ünlüdür; Bergama'da papirüse alternatif olarak geliştirilen deri yazı malzemesine bu kentin adından **parşömen** (pergamen) denmiştir. Öklid geometri, Arşimet fizik ve matematik, Eratosthenes coğrafya ve astronomi alanında çalıştı.
 
-:::ornek Örnek 5 — Kavram ve yorum
+:::ornek Örnek 7 — Kavram ve yorum
 "MÖ IV. yüzyılın sonlarından itibaren Doğu Akdeniz ve Ön Asya'da Yunan dili ve sanatı yaygınlaşırken Mısır, Mezopotamya ve İran'ın dinî inançları ile yönetim gelenekleri de Yunan dünyasını etkiledi; İskenderiye ve Bergama bu karşılıklı etkileşimin bilim merkezleri hâline geldi."
 
 Bu metinde anlatılan dönem ve özelliği aşağıdakilerin hangisinde doğru verilmiştir?
@@ -334,6 +380,8 @@ E) Miken dönemi — Deniz ticaretinin gelişmesi
 ---
 Metindeki zaman ifadesi (MÖ IV. yüzyıl sonu) Büyük İskender'in fetihlerini, karşılıklı kültürel etkileşim vurgusu ve İskenderiye-Bergama örnekleri **Helenistik dönemi** işaret eder. Arkaik dönem ve Miken çok daha eskidir; Pers ve Roma seçenekleri metindeki kültürel kaynaşma vurgusunu karşılamaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Atina-Sparta karşılaştırmasında yönetim (demokrasi-oligarşi) ve eğitim farkı sorulur; Atina demokrasisinin kadınları, köleleri ve yabancıları kapsamadığını unutmayın. Helenistik dönem "kültürlerin kaynaşması" ile tanımlanır.
 
 ## 9. Roma Uygarlığı
 
@@ -353,7 +401,7 @@ Hristiyanlık Roma'da başlangıçta yasaklandı ve Hristiyanlar uzun süre bask
 
 Romalılar özellikle **hukuk, mühendislik ve yönetim** alanlarında özgün katkılar sundu: imparatorluğu birbirine bağlayan **yollar**, şehirlere su taşıyan **su kemerleri**, **hamamlar**, **amfitiyatrolar** (Kolezyum), **bazilikalar** ve kubbeli yapılar (Pantheon). **Latince**, Orta Çağ boyunca Avrupa'nın bilim ve kilise dili oldu; Fransızca, İtalyanca, İspanyolca gibi diller Latinceden türedi.
 
-:::ornek Örnek 6 — Neden-sonuç
+:::ornek Örnek 8 — Neden-sonuç
 Roma'da plebler, soyluların hukuku istedikleri gibi yorumlamasından şikâyet ediyordu. Bu mücadele sonucunda hukuk kuralları yazılı hâle getirilerek herkesin görebileceği bir yerde sergilendi.
 
 Bu gelişmenin aşağıdakilerden hangisine katkı sağladığı **söylenebilir**?
@@ -366,6 +414,8 @@ E) Kısas esaslı ceza anlayışının yerleşmesine
 ---
 Kuralların yazılması, onları keyfî yoruma karşı korur ve herkesin bilebileceği hâle getirir; bu, hukuk güvenliğinin (öngörülebilirliğin) temelidir. Senato varlığını sürdürmüştür; Hristiyanlık ve Roma'nın ikiye ayrılması yüzyıllar sonraki olaylardır. Kısas anlayışı Hammurabi Kanunlarıyla özdeşleşir. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Roma sorularında On İki Levha Kanunları'nı hukukun yazılı ve öngörülebilir hâle gelmesiyle, 313-325-380-395-476 tarihlerini ise Hristiyanlık ve imparatorluğun bölünmesiyle eşleştirin.
 
 ## 10. Hint ve Çin Uygarlıkları
 
@@ -400,9 +450,11 @@ Hint uygarlığının bilime en önemli katkısı **sıfır kavramı** ve **onlu
 
 **Buluşlar:** İpek, kâğıt, porselen, pusula, barut ve matbaa (kalıp baskı) Çin kökenlidir. Bunlardan kâğıt Talas Savaşı (751) sonrasında İslam dünyasına, oradan Avrupa'ya geçmiştir. Pusula, barut ve matbaanın yaygınlaşması İlk Çağ'dan sonraki dönemlere aittir.
 
-:::ornek Örnek 7 — Karşılaştırma
+:::ornek Örnek 9 — Karşılaştırma
 I. Hükümdarın yönetme yetkisini Gök'ten aldığına inanılması
+
 II. Toplumun doğuştan belirlenen ve aralarında geçiş olmayan sınıflara ayrılması
+
 III. Yazılı kurallarla hukukun belirli hâle getirilmesi
 
 Yukarıdaki özellikler sırasıyla hangi uygarlıklarla eşleştirilebilir?
@@ -415,6 +467,8 @@ E) Mısır — Çin — Roma
 ---
 "Gök'ün buyruğu" anlayışı **Çin**'e, kast sistemi **Hint** toplumuna, On İki Levha Kanunları ise **Roma**'ya aittir. Mısır'da firavun tanrı-kral kabul edilse de "Gök'ten alınan ve kaybedilebilen yetki" kavramı Çin'e özgüdür. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Hint ve Çin sorularında ayırt edici kavramları kullanın: kast, sıfır ve ondalık sistem Hint'e; Gök'ün buyruğu, kâğıt ve Konfüçyüs Çin'e aittir. Budizmin kast ayrımını reddettiğini unutmayın.
 
 ## 11. Özet Tablo: İlk Çağ Uygarlıklarının Katkıları
 
@@ -445,6 +499,8 @@ E) Mısır — Çin — Roma
 **Yazı Sümer, alfabe Fenike, para Lidya.** • **İlk kanun Urkagina, en bilinen kanun Hammurabi (kısas), en yumuşak kanun Hitit (tazminat), yazılı halk hukuku Roma (12 Levha).** • **Açık coğrafya (Mezopotamya) = kısa ömürlü devletler; kapalı coğrafya (Mısır) = uzun ömürlü merkezî yönetim.** • **Anadolu tarih çağına Kültepe tabletleriyle girdi.** • **Heredot hikâyeci, Tukididis öğretici, İbn Haldun bilimsel tarihçiliğin öncüsü.**
 :::
 
+**Sınav ipucu:** Tablodaki "ilk"leri birbirine yakın çiftler hâlinde tekrar edin (yazı-alfabe, ilk kanun-en bilinen kanun, para-parşömen); yanlış eşleştirme sorularında çeldiriciler bu çiftlerden seçilir.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -455,7 +511,7 @@ E) Mısır — Çin — Roma
 4. **Takvim ve kronoloji:** Hicri-miladi dönüşüm, yüzyıl-çeyrek hesabı, MÖ yılların sıralanması.
 5. **Öncül ve paragraf yorumu:** Bir uygarlığa ait bilgi verilir ve hangi yargıya ulaşılabileceği sorulur. Metinde dayanağı olmayan genellemeleri ("tek", "ilk", "bütün") eleyin.
 
-:::ornek Örnek 8 — Tarih biliminin özellikleri
+:::ornek Örnek 10 — Tarih biliminin özellikleri
 "Bir tarihçi, XIX. yüzyılda yaşamış bir devlet adamının kararlarını, bugünün insan hakları anlayışına göre değerlendirerek sert biçimde eleştirmiştir."
 
 Bu tarihçinin tutumu, tarih biliminin aşağıdaki ilkelerinden hangisine **aykırıdır**?
@@ -474,6 +530,8 @@ Geçmişteki bir olayı bugünün değer yargılarıyla yargılamak **anakronizm
 - İlk Çağ uygarlıklarını **bölgelere göre** (Mezopotamya, Mısır, Anadolu, İran, Ege-Yunan, Roma, Hint, Çin) bir harita üzerinde çalışın; coğrafya bilgisi pek çok yorumu kendiliğinden verir.
 - Her uygarlık için "**yönetim – inanç – hukuk – katkı**" dörtlüsünü bir karta yazın ve uygulamadaki hap bilgilerle tekrar edin.
 - Bu konu "İslamiyet Öncesi Türk Tarihi" konusuyla bağlantılıdır: Çin Seddi, Kavimler Göçü ile Batı Roma'nın yıkılışı, Budizmin Uygurlara ulaşması ve Gök'ün buyruğu-kut benzerliği karşılaştırma sorularında birlikte sorulabilir.
+
+**Sınav ipucu:** Paragraf sorularında metnin zaman ifadesini (ör. "MÖ IV. yüzyıl sonu") ve anahtar kavramını (ör. "kaynaşma") bulun; bu iki ipucu dönemi ya da uygarlığı çoğu zaman tek başına gösterir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Tarih Dersi Öğretim Programı'nın "Tarih ve Zaman", "İnsanlığın İlk Dönemleri" ve "Orta Çağ'a geçiş" kazanımları ile KPSS Genel Kültür–Tarih kapsamı esas alınarak, alandaki genel kabul görmüş arkeolojik ve tarihsel bilgiler doğrultusunda özgün olarak hazırlanmıştır. İlk Çağ'a ait tarihler çoğunlukla yaklaşık değerlerdir ve kaynaklara göre farklılık gösterebilir (ör. yazının bulunuşu, Kadeş Antlaşması, devletlerin kuruluş ve yıkılış yılları). Hicri-miladi dönüşüm formülü yaklaşık sonuç verir.

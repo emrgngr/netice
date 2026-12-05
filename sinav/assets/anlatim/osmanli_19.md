@@ -22,6 +22,8 @@ XIX. yüzyıl, Osmanlı tarihinde geleneksel dönemlendirmede **Dağılma Dönem
 
 Osmanlı Devleti bu baskılar karşısında dört temel yönteme başvurdu: **denge politikası** (büyük devletlerin rekabetinden yararlanma), **ıslahat yapma** (iç işlere karışma bahanelerini ortadan kaldırma), **fikir akımlarıyla** toplumu bir arada tutma (Osmanlıcılık, İslamcılık, Türkçülük) ve **anayasal düzene** geçiş.
 
+**Sınav ipucu:** Fransız İhtilali'ni milliyetçilik ve azınlık isyanlarıyla, Sanayi Devrimi'ni ham madde-pazar arayışı ve dışa bağımlılıkla, Doğu Sorunu'nu da büyük devletlerin Osmanlı toprakları üzerindeki rekabetiyle eşleştirin; soruların çoğu bu üç sebep-sonuç bağı üzerine kurulur.
+
 ## 2. II. Mahmut Dönemi (1808–1839)
 
 ### Sened-i İttifak (1808)
@@ -68,6 +70,8 @@ E) Mekteb-i Sultani'nin (Galatasaray) açılması
 Yeniçeri Ocağı'nın kaldırılması (1826), nazırlıkların kurulması, Takvim-i Vekayi (1831) ve ilk nüfus sayımı (1831) II. Mahmut dönemine aittir. **Mekteb-i Sultani** ise **1868**'de **Abdülaziz** döneminde açılmıştır; Fransızca eğitim veren ve farklı dinlerden öğrencileri bir arada okutan bu okul **Osmanlıcılık** politikasının ürünüdür. **Doğru cevap: E.**
 :::
 
+**Sınav ipucu:** II. Mahmut sorularında Sened-i İttifak'ı "padişah yetkisinin ilk kez sınırlanması", Vaka-i Hayriye'yi ise "yeniliklerin önündeki engelin kalkması" olarak hatırlayın; Mekteb-i Sultani gibi sonraki dönem kurumları sık çeldiricidir.
+
 ## 3. Milliyetçi İsyanlar: Sırp ve Yunan İsyanları
 
 ### Sırp İsyanı
@@ -93,7 +97,21 @@ Fransız İhtilali'nin yaydığı milliyetçilik akımının Osmanlı'daki **ilk
 "Milliyetçilik etkisiyle **ilk isyan eden**" ile "**ilk bağımsız olan**" farklı topluluklardır: İlk isyan eden **Sırplar** (1804), ilk bağımsız olan **Yunanlar**dır (1829–1830). Sırplar ancak 1878 Berlin Antlaşması ile bağımsız olmuştur. Ayrıca ilk ayrıcalık tanınan azınlık da Sırplardır (Bükreş, 1812). Bu üç "ilk" sorularda sıklıkla birbirinin çeldiricisi olarak kullanılır.
 :::
 
+:::ornek Örnek 2 — olumsuz kök
+Aşağıdakilerden hangisi **Yunan (Mora) İsyanı** sürecinde yaşanan gelişmelerden biri **değildir**?
+
+A) İsyanın Etnik-i Eterya cemiyeti tarafından örgütlenmesi
+B) Osmanlı'nın isyanı bastırmak için Mısır valisi Kavalalı Mehmet Ali Paşa'dan yardım istemesi
+C) Avrupa devletlerinin birleşik donanmasının Navarin'de Osmanlı-Mısır donanmasını yakması
+D) Osmanlı ile Rusya arasında Hünkâr İskelesi Antlaşması'nın imzalanması
+E) Edirne Antlaşması ile Osmanlı'nın Yunanistan'ın kurulmasını kabul etmesi
+---
+A, B, C ve E doğrudan Yunan isyanı sürecine aittir. **Hünkâr İskelesi Antlaşması** (1833) ise **Mısır sorunu** sırasında, Kavalalı'nın ilerleyişi karşısında Rusya'dan yardım alınması sonucunda imzalanmıştır; Yunan isyanıyla değil, Kavalalı isyanıyla ilgilidir. **Doğru cevap: D.**
+:::
+
 Bu dönemde Osmanlı'nın bir başka kaybı da **Cezayir**'dir: Fransa, 1830'da Cezayir'i işgal etti. Osmanlı, Yunan isyanı ve Rus savaşıyla uğraştığı için buna karşılık veremedi. Cezayir, Osmanlı'nın **Kuzey Afrika'da kaybettiği ilk toprak** olarak bilinir.
+
+**Sınav ipucu:** "İlk isyan eden" (Sırplar), "ilk ayrıcalık tanınan" (Sırplar, Bükreş) ve "ilk bağımsız olan" (Yunanlar) ayrımını ezberleyin; Edirne Antlaşması hem Sırbistan hem Yunanistan sorularında karşınıza çıkar.
 
 ## 4. Mısır Sorunu (Kavalalı Mehmet Ali Paşa İsyanı)
 
@@ -111,7 +129,7 @@ Mısır valisi **Kavalalı Mehmet Ali Paşa**, Mısır'da Batı tarzında ordu, 
 
 Mısır sorununun sonuçları şöyle özetlenebilir: Osmanlı, kendi valisinin isyanını **kendi gücüyle bastıramamış**, Avrupa'nın yardımına muhtaç kalmıştır. Boğazlar meselesi uluslararası bir sorun hâline gelmiştir. Mısır fiilen Osmanlı'dan kopma sürecine girmiş; 1882'de İngiltere tarafından işgal edilmiştir.
 
-:::ornek Örnek 2 — Antlaşma yorumlama
+:::ornek Örnek 3 — Antlaşma yorumlama
 Hünkâr İskelesi Antlaşması'ndan sonra imzalanan 1841 Londra Boğazlar Sözleşmesi ile Boğazların barış zamanında bütün yabancı savaş gemilerine kapalı olacağı kabul edilmiştir.
 
 Bu düzenlemenin İngiltere açısından **en önemli** kazanımı aşağıdakilerden hangisidir?
@@ -124,6 +142,8 @@ E) Kavalalı Mehmet Ali Paşa'nın bağımsızlığının tanınması
 ---
 Hünkâr İskelesi Antlaşması ile Boğazlar fiilen Rusya'nın çıkarına göre kapatılabilir hâle gelmişti. 1841 sözleşmesi, Boğazları **barışta herkese kapalı** kılarak bu ayrıcalığı ortadan kaldırdı ve Boğazlar sorununu uluslararası denetime aldı. A yanlıştır; egemenlik Osmanlı'da kaldı. C yanlıştır; sözleşme İngiliz savaş gemilerini de kapsar. D ve E de yanlıştır; Mısır 1882'de işgal edilmiştir, Kavalalı'ya bağımsızlık değil, Osmanlı'ya bağlı irsî valilik verilmiştir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Mısır sorununda sıra şöyledir: Kütahya ve Hünkâr İskelesi (1833) → Nizip (1839) → Londra Antlaşması (1840) → Londra Boğazlar Sözleşmesi (1841). Boğazların ilk kez uluslararası statüye kavuşması 1841'dir.
 
 ## 5. Ekonomide Dışa Bağımlılık Süreci
 
@@ -147,6 +167,27 @@ Balta Limanı, kapitülasyonların XIX. yüzyılda nasıl yıkıcı bir hâl ald
 - **Muharrem Kararnamesi (1881) ve Duyun-u Umumiye:** II. Abdülhamit döneminde alacaklı devletlerin temsilcileriyle yapılan düzenlemeyle borçlar yeniden yapılandırıldı ve **Duyun-u Umumiye İdaresi** kuruldu. Bu idareye bazı önemli devlet gelirlerini (tuz, tütün, ipek, damga gibi) doğrudan toplama yetkisi verildi. Böylece **Osmanlı maliyesi yabancıların denetimine girdi**; bu durum, ekonomik bağımsızlığın büyük ölçüde kaybedilmesi anlamına geliyordu.
 
 Kurtuluş Savaşı ve Lozan döneminde kapitülasyonların kaldırılması ile Osmanlı borçlarının paylaştırılmasının neden bu kadar önemli olduğunu ancak bu süreci bilerek kavrayabilirsiniz.
+
+:::ornek Örnek 4 — tablo yorumu
+| Yıl | Gelişme |
+|---|---|
+| 1838 | Balta Limanı Ticaret Antlaşması |
+| 1854 | İlk dış borç |
+| 1875 | Ramazan Kararnamesi |
+| 1881 | Muharrem Kararnamesi ve Duyun-u Umumiye İdaresi |
+
+Tablodaki gelişmeler birlikte değerlendirildiğinde aşağıdaki yargılardan hangisine **ulaşılabilir**?
+
+A) Osmanlı Devleti'nin ekonomik bağımsızlığı aşamalı olarak zayıflamıştır.
+B) Osmanlı Devleti dış borçlarını kısa sürede ödeyerek mali dengesini sağlamıştır.
+C) Yerli üretim, Avrupa malları karşısında güçlenmiştir.
+D) Kapitülasyonlar bu dönemde tamamen kaldırılmıştır.
+E) Osmanlı maliyesi bu dönemde yabancı denetiminden kurtulmuştur.
+---
+Tablo, gümrük ve ticaret ayrıcalıklarıyla başlayan (Balta Limanı), borçlanmayla süren (1854), ödemelerin durdurulmasıyla iflasa varan (1875) ve gelirlerin bir kısmının yabancı denetimli bir idareye bırakılmasıyla (Duyun-u Umumiye) sonuçlanan bir süreci gösterir; bu, ekonomik bağımsızlığın adım adım kaybedilmesidir. B, C ve E tablodakiyle çelişir. D yanlıştır; kapitülasyonlar ancak 1914'te tek taraflı olarak kaldırılmak istenmiş, kesin olarak Lozan'da kaldırılmıştır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Ekonomi sorularında kronolojiyi koruyun: Balta Limanı (1838) → ilk dış borç (1854, Kırım Savaşı) → Ramazan Kararnamesi (1875) → Muharrem Kararnamesi ve Duyun-u Umumiye (1881).
 
 ## 6. Tanzimat Fermanı (1839) ve Tanzimat Dönemi
 
@@ -195,7 +236,7 @@ II. Mahmut'un ölümünden sonra tahta çıkan **Abdülmecit** döneminde, Haric
 
 Tanzimat döneminin en karakteristik sorunu **ikiliklerdir**: hukukta (şer'iye–nizamiye mahkemeleri), eğitimde (medrese–mektep), toplumda (gelenekçi ve Batıcı yaşam tarzları). Bu ikilikler, Cumhuriyet döneminde Tevhid-i Tedrisat ve Türk Medeni Kanunu gibi inkılaplarla giderilmeye çalışılmıştır.
 
-:::ornek Örnek 3 — Doğru-yanlış ayırt etme
+:::ornek Örnek 5 — Doğru-yanlış ayırt etme
 Tanzimat Fermanı ile ilgili aşağıdakilerden hangisi **yanlıştır**?
 
 A) Can, mal ve namus güvenliği güvence altına alınmıştır.
@@ -206,6 +247,8 @@ E) Vergilerin gelire göre alınması öngörülmüştür.
 ---
 Tanzimat Fermanı kişi haklarını güvence altına almış, ancak bir **meclis** ya da **anayasa** getirmemiştir. Halkın meclis aracılığıyla yönetime katılması ilk kez **I. Meşrutiyet** (1876) ile gerçekleşmiştir. A, B, D ve E fermanın bilinen özelliklerindendir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Tanzimat Fermanı hak ve güvenceler getirir ama meclis ve anayasa getirmez; "halkın yönetime katılması" ifadesi gördüğünüzde I. Meşrutiyet'i düşünün.
 
 ## 7. Kırım Savaşı ve Islahat Fermanı
 
@@ -248,7 +291,7 @@ Kırım Savaşı'nı sona erdiren **Paris Antlaşması**'nın başlıca hüküml
 
 Paris Antlaşması, Osmanlı'ya Avrupa devletler topluluğuna katılma imkânı verdi. Ancak Rusya, Fransa'nın Prusya karşısındaki yenilgisinden yararlanarak Karadeniz hükümlerini tanımadığını açıkladı ve **1871 Londra Konferansı** ile **Karadeniz'in tarafsızlığı kaldırıldı**. Böylece Rusya yeniden Karadeniz'de donanma bulundurabilir hâle geldi.
 
-:::ornek Örnek 4 — Amaç yorumlama
+:::ornek Örnek 6 — Amaç yorumlama
 Tanzimat Fermanı (1839), Islahat Fermanı (1856) ve I. Meşrutiyet'in ilanı (1876) farklı koşullarda gerçekleşmiş olsa da bu üç gelişmenin dış politikayla ilgili **ortak amacı** aşağıdakilerden hangisidir?
 
 A) Osmanlı'yı mutlak monarşi olarak güçlendirmek
@@ -259,6 +302,8 @@ E) Rusya ile ittifak kurmak
 ---
 Tanzimat, Mısır sorununda Avrupa desteğini kazanmak ve iç işlere karışmayı önlemek için; Islahat Fermanı, Paris Konferansı'nda azınlık meselesinin gündeme gelmesini önlemek için; I. Meşrutiyet ise Balkan sorunlarının görüşüleceği **Tersane Konferansı**'nın açıldığı gün ilan edilerek Avrupa'nın müdahalesini boşa çıkarmak için gerçekleştirilmiştir. A yanlıştır; üçü de padişah yetkilerini az ya da çok sınırlar. C tam tersidir. D ve E bu belgelerin konusu değildir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Kırım Savaşı'nı ilk dış borç (1854) ve Paris Antlaşması ile, Islahat Fermanı'nı ise gayrimüslimlere yönelik haklar ve Avrupa'nın müdahalesini önleme amacıyla birlikte öğrenin.
 
 ## 8. Abdülaziz Dönemi (1861–1876)
 
@@ -276,6 +321,8 @@ Abdülaziz döneminde Tanzimat yenilikleri sürdü; dönemin önde gelen devlet 
 1865'te kurulan **Genç Osmanlılar** (Yeni Osmanlılar) cemiyeti, Tanzimat'ın yetersiz kaldığını düşünen aydınlardan oluşuyordu. Önde gelen üyeleri **Namık Kemal**, **Ziya Paşa** ve **Ali Suavi**dir; Şinasi de bu düşüncenin öncüleri arasında sayılır. Cemiyet, devleti kurtarmanın yolunun padişahın yetkilerinin anayasa ve meclisle sınırlandığı **meşrutiyet** yönetiminden geçtiğini savundu. Namık Kemal, **vatan** ve **hürriyet** kavramlarını eserleriyle (ör. *Vatan yahut Silistre*) geniş kitlelere yaydı. Genç Osmanlılar, düşüncelerini basın yoluyla yaymaları nedeniyle baskıya uğrayıp bir süre yurt dışında faaliyet gösterdiler.
 
 Abdülaziz, 1876'da **Mithat Paşa** ve **Hüseyin Avni Paşa** gibi devlet adamlarının öncülüğünde tahttan indirildi. Yerine geçen **V. Murat**, sağlık durumu gerekçesiyle yaklaşık üç ay sonra tahttan indirildi. Meşrutiyeti ilan edeceğine söz veren **II. Abdülhamit** tahta çıkarıldı.
+
+**Sınav ipucu:** Abdülaziz dönemi sorularında Genç Osmanlılar'ı meşrutiyet talebiyle, Mekteb-i Sultani ve Tabiiyet Kanunu'nu Osmanlıcılıkla, 1875 ödemelerin durdurulmasını da mali iflasla ilişkilendirin.
 
 ## 9. I. Meşrutiyet ve Kanun-i Esasi (1876)
 
@@ -304,6 +351,8 @@ Meclis-i Mebusan 1877'de toplandı. **93 Harbi** sırasında meclisteki eleştir
 :::dikkat Sık yapılan hata
 "Sınırlandırma" ifadesi geçen üç belgeyi karıştırmayın: **Sened-i İttifak** (1808) padişahın yetkisini **ilk kez**, **ayanlar lehine** ve baskıyla sınırlar. **Tanzimat Fermanı** (1839) padişahın yetkisini **kendi isteğiyle** ve **halk lehine** sınırlar, ama meclis getirmez. **Kanun-i Esasi** (1876) **ilk anayasa** ve **ilk meclistir**; halk ilk kez yönetime katılır. Ayrıca Kanun-i Esasi'de Meclis-i Âyan seçimle değil **atamayla** oluşur; seçimle gelen yalnızca Meclis-i Mebusan'dır.
 :::
+
+**Sınav ipucu:** Kanun-i Esasi'de padişahın yetkileri geniş tutulmuştur; meclisi açıp kapatma ve sürgün yetkisi gibi ayrıntılar "meşrutiyetin sınırlılığı" sorularında belirleyicidir.
 
 ## 10. 93 Harbi (1877–1878) ve Berlin Antlaşması
 
@@ -337,7 +386,7 @@ Bu antlaşma, Rusya'yı Balkanlarda ve Ege'ye uzanan Bulgaristan aracılığıyl
 
 Berlin Antlaşması, Ayastefanos'a göre Osmanlı lehine bazı düzeltmeler içerse de Osmanlı'nın **Balkanlardaki varlığının büyük ölçüde sona erdiği**, Ermeni ve Makedonya sorunlarının uluslararasılaştığı bir antlaşmadır. 93 Harbi'nin ardından Balkanlardan ve Kafkasya'dan Anadolu'ya büyük **göç** dalgaları yaşandı; Anadolu'nun nüfus yapısında Müslüman nüfusun oranı arttı.
 
-:::ornek Örnek 5 — Neden-sonuç
+:::ornek Örnek 7 — Neden-sonuç
 93 Harbi sonunda imzalanan Ayastefanos Antlaşması kısa süre sonra yerini Berlin Antlaşması'na bırakmıştır.
 
 Bu değişikliğin yapılmasında etkili olan **temel neden** aşağıdakilerden hangisidir?
@@ -350,6 +399,8 @@ E) Sırbistan'ın bağımsızlığının Rusya tarafından reddedilmesi
 ---
 Ayastefanos ile kurulan Büyük Bulgaristan, Rusya'nın etkisini Ege'ye kadar taşıyordu. Bu durum, Akdeniz'deki çıkarlarını korumak isteyen **İngiltere** ile Balkanlarda Rusya'yla rekabet eden **Avusturya**'yı rahatsız etti ve Berlin'de yeni bir düzenleme yapılmasını sağladı. A yanlıştır; Osmanlı savaşı kaybetmiştir. C, D ve E'nin değişiklikte belirleyici bir rolü yoktur; Sırbistan'ın bağımsızlığı her iki antlaşmada da kabul edilmiştir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Ayastefanos ile Berlin'i karşılaştıran sorularda Büyük Bulgaristan'ın üçe bölünmesini, Bosna-Hersek yönetiminin Avusturya'ya bırakılmasını ve Ermeni meselesinin uluslararasılaşmasını kontrol edin.
 
 ## 11. II. Abdülhamit Dönemi (XIX. Yüzyıl Olayları)
 
@@ -376,6 +427,26 @@ Berlin Antlaşması'ndan sonra Ermeni sorunu, büyük devletlerin Osmanlı'ya ba
 - **Eğitim:** Bu dönem, Tanzimat'ta başlayan modern eğitimin taşraya yayıldığı dönemdir; ilk ve orta dereceli okullar ile pek çok yüksekokul (hukuk, ticaret, sanayi, güzel sanatlar, sivil tıp gibi) açıldı. **Darülfünun** (üniversite) 1900'de kalıcı olarak öğretime başladı.
 - **Muhalefet:** Meşrutiyetin yeniden ilanını isteyen **Jön Türkler** örgütlendi; **İttihat ve Terakki Cemiyeti**'nin temeli 1889'da Askerî Tıbbiye öğrencileri tarafından atıldı. Bu gelişmeler 1908'de II. Meşrutiyet'i doğuracaktır (XX. yüzyıl konusu).
 
+:::ornek Örnek 8 — öncüllü
+II. Abdülhamit döneminde gerçekleştirilen aşağıdaki uygulamalardan hangileri **İslamcılık (Panislamizm)** politikasıyla doğrudan ilişkilendirilebilir?
+
+I. Hicaz Demiryolu'nun yapımı
+
+II. Aşiret Mektebi'nin açılması
+
+III. Bağdat Demiryolu imtiyazının Almanya'ya verilmesi
+
+A) Yalnız I
+B) Yalnız III
+C) I ve III
+D) II ve III
+E) I ve II
+---
+Hicaz Demiryolu (I) kutsal topraklarla bağlantıyı güçlendiren ve İslam dünyasının bağışlarıyla desteklenen bir projedir; Aşiret Mektebi (II) ise aşiret liderlerinin çocuklarını eğiterek onları devlete ve halifeliğe bağlamayı amaçlar. Bağdat Demiryolu imtiyazı (III) ise İslamcılıkla değil, Osmanlı-Alman yakınlaşması ve Almanya'nın ekonomik çıkarlarıyla ilgilidir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** II. Abdülhamit dönemini İslamcılık (Hicaz Demiryolu, Aşiret Mektebi), Almanya ile yakınlaşma (Bağdat Demiryolu) ve toprak kayıpları (Tunus 1881, Mısır 1882, Doğu Rumeli 1885) başlıklarıyla gruplayın.
+
 ## 12. XIX. Yüzyılın Fikir Akımları
 
 Devleti dağılmaktan kurtarmak amacıyla XIX. yüzyılda dört temel fikir akımı ortaya çıkmıştır:
@@ -389,7 +460,7 @@ Devleti dağılmaktan kurtarmak amacıyla XIX. yüzyılda dört temel fikir akı
 
 Bu akımların sırasıyla neden başarısız olduğunu bilmek önemlidir: Osmanlıcılık, milliyetçilikle hareket eden gayrimüslimleri devlete bağlayamadığı için; İslamcılık, Müslüman toplulukların (Arnavutlar, Araplar) da milliyetçi hareketlere yönelmesiyle etkisini yitirdi. Türkçülük ise Cumhuriyet'in millî devlet anlayışına giden yolu açtı.
 
-:::ornek Örnek 6 — Fikir akımı ilişkilendirme
+:::ornek Örnek 9 — Fikir akımı ilişkilendirme
 1869'da çıkarılan Tabiiyet-i Osmaniye Kanunu ile din ve soy ayrımı gözetilmeksizin Osmanlı ülkesinde yaşayanların tamamı "Osmanlı vatandaşı" olarak tanımlanmıştır.
 
 Bu düzenleme en çok hangi fikir akımıyla ilgilidir?
@@ -402,6 +473,8 @@ E) Panslavizm
 ---
 Kanun, bütün tebaayı din ve soy farkı gözetmeden ortak bir vatandaşlık çatısında birleştirmeyi amaçladığı için **Osmanlıcılık** akımının ürünüdür. İslamcılık din temelli, Türkçülük millet temelli bir birlik öngörür. Batıcılık Batı kurumlarının alınmasını savunur; bu kanunun Batı'daki vatandaşlık anlayışından etkilendiği söylenebilir ama asıl amacı "Osmanlı milleti" oluşturmaktır. Panslavizm ise Rusya'nın Slavları birleştirme politikasıdır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Fikir akımı sorularında uygulamanın amacına bakın: ortak vatandaşlık Osmanlıcılık, halifelik vurgusu İslamcılık, Batı kurumlarının alınması Batıcılık, dil ve millet vurgusu Türkçülüktür.
 
 ## 13. Özet Tablo
 
@@ -434,6 +507,8 @@ Kanun, bütün tebaayı din ve soy farkı gözetmeden ortak bir vatandaşlık ç
 XIX. yüzyılın mantığı tek bir zincirde özetlenebilir: **Milliyetçilik → isyan → Avrupa müdahalesi → ıslahat fermanı → yeni toprak kaybı.** Osmanlı, her müdahaleyi bir ıslahatla (Tanzimat, Islahat, Meşrutiyet) önlemeye çalıştı; her savaşın maliyetini borçla ödedi (1854 → 1875 iflas → 1881 Duyun-u Umumiye). "Hangi belge hangi konferansı önlemek için?" sorusunun cevabı: Islahat → **Paris**, Meşrutiyet → **Tersane**.
 :::
 
+**Sınav ipucu:** Özet tabloyu padişah sırasına göre okuyun; bir olayın hangi padişah döneminde gerçekleştiğini sormak bu konunun en sık soru tipidir.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -444,10 +519,12 @@ XIX. yüzyılın mantığı tek bir zincirde özetlenebilir: **Milliyetçilik �
 4. **Dönem-yenilik:** II. Mahmut, Abdülmecit (Tanzimat), Abdülaziz ve II. Abdülhamit dönemlerinin yeniliklerini ayırt etme. Okulları dönemlere göre sıralayın: Tıbbiye ve Harbiye (II. Mahmut) → Darülmuallimin ve Mülkiye (Abdülmecit) → Mekteb-i Sultani ve Darülmuallimat (Abdülaziz) → Darülfünun ve Aşiret Mektebi (II. Abdülhamit).
 5. **Fikir akımı ilişkilendirme:** Bir uygulama verilir, hangi akımla ilgili olduğu sorulur.
 
-:::ornek Örnek 7 — Öncül değerlendirme
+:::ornek Örnek 10 — Öncül değerlendirme
 1829 Edirne Antlaşması ile ilgili
 I. Yunanistan'ın kurulması Osmanlı tarafından kabul edilmiştir.
+
 II. Sırbistan'a özerklik verilmiştir.
+
 III. Kırım Hanlığı bağımsız olmuştur.
 yargılarından hangileri doğrudur?
 
@@ -465,6 +542,8 @@ Edirne Antlaşması, Yunan isyanı ve ardından gelen 1828–1829 Osmanlı-Rus S
 - Yüzyılı **padişahlara göre dört bloğa** ayırın: II. Mahmut (1808–1839), Abdülmecit (1839–1861), Abdülaziz (1861–1876), II. Abdülhamit (1876–1909). Her bloğa "iç gelişme – dış gelişme – ekonomi" sütunları açın.
 - **Haritada** kayıpları izleyin: Balkanlarda Yunanistan, Sırbistan, Karadağ, Romanya, Bulgaristan; Kuzey Afrika'da Cezayir, Tunus, Mısır; Doğu'da Elviye-i Selase; Akdeniz'de Kıbrıs ve Girit.
 - Bu konu, **XX. yüzyıl başı**, **Kurtuluş Savaşı** ve **Lozan** konularının zeminidir: Kapitülasyonlar, Duyun-u Umumiye, Boğazlar, Ermeni meselesi, azınlık hakları, Elviye-i Selase ve Batum gibi başlıklar daha sonra yeniden karşınıza çıkacaktır.
+
+**Sınav ipucu:** Öncüllü sorularda her öncülü ayrı ayrı doğru-yanlış diye işaretleyip sonra seçeneklere geçin; XVIII. yüzyıla ait bir bilgi (ör. Küçük Kaynarca) sıklıkla XIX. yüzyıl çeldiricisi olarak konur.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Tarih ve T.C. İnkılap Tarihi ve Atatürkçülük dersi öğretim programlarının XIX. yüzyıl Osmanlı tarihiyle ilgili kazanımları ve KPSS Genel Kültür–Tarih kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Yunanistan'ın bağımsızlığının tarihi (1829 Edirne Antlaşması ile kabul, 1830 Londra Protokolü ile kesinleşme) ve bazı kurumların kuruluş yılları kaynaklara göre farklı biçimlerde verilebilmektedir.

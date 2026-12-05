@@ -22,6 +22,26 @@ Bu iki katman birbirini desteklemelidir. "Baskı altında sakin kalabilirim" diy
 İletişim üzerine popüler yayınlarda sık geçen "mesajın yalnızca yüzde 7'si kelimelerle iletilir" iddiası, aslında duygu ve tutum ifade eden tek kelimelik mesajlar üzerine yapılmış sınırlı deneylerden genellenmiştir ve her konuşmaya uygulanamaz. Mülakatta içerik (ne söylediğiniz) belirleyicidir; sözsüz iletişim bu içeriğin inandırıcılığını artırır ya da azaltır. İkisini birbirinin yerine değil, birbirinin tamamlayıcısı olarak düşünün.
 :::
 
+:::ornek Örnek 1 — öncüllü
+Bir mülakat adayına ait aşağıdaki öğelerden hangileri **sözsüz iletişim** kapsamında değerlendirilir?
+
+I. Cevap verirken ses tonunun yükselip alçalması
+
+II. Bir kavramı açıklarken seçilen kelimelerin sözlük anlamı
+
+III. Komisyon masasına göre korunan oturma mesafesi
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I ve III
+---
+Ses tonu, hızı ve şiddeti paralinguistik öğelerdir ve sözsüz iletişime girer (I). Kişisel alan ve mesafe de sözsüz iletişimin öğesidir (III). Kelimelerin sözlük anlamı ise sözlü iletişime aittir (II); bu nedenle II'yi içeren B, C ve D yanlıştır, A ise III'ü dışarıda bıraktığı için eksiktir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** "Hangisi sözsüz iletişim öğesi değildir?" kökünde kelime seçimi ve sözlük anlamı aranır; ses tonu, hız ve mesafe her zaman sözsüz öğedir.
+
 ## 2. Girişten Çıkışa: İlk ve Son İzlenim
 
 İlk izlenim, aday daha tek kelime etmeden oluşmaya başlar. Kolluk ve askerî kurumlarda bu izlenimin önemi daha da büyüktür; çünkü komisyon, adayın kurallara ve hiyerarşiye saygısını ilk dakikalarda görür.
@@ -36,7 +56,7 @@ Bu iki katman birbirini desteklemelidir. "Baskı altında sakin kalabilirim" diy
 
 Son izlenim de ilk izlenim kadar önemlidir: Mülakat boyunca sakin kalan ama çıkarken aceleyle kapıyı çarpan bir aday, komisyonun aklında bu son görüntüyle kalabilir.
 
-:::ornek Örnek 1 — Giriş sırası
+:::ornek Örnek 2 — Giriş sırası
 Mülakat odasına girişte izlenecek en uygun davranış sırası aşağıdakilerden hangisidir?
 
 A) Kapıyı çalmadan girip hemen boş sandalyeye oturmak
@@ -47,6 +67,8 @@ E) Odaya girer girmez telefonla kısa bir görüşmeyi tamamlamak
 ---
 Nezaket ve düzen beklenen bir ortamda doğru sıra izin almak, selam vermek ve oturma izni beklemektir. A izinsiz giriş ve oturma, C sırt dönme ve masaya eşya yayma, D selamsız başlangıç, E ise telefonla ilgilenme nedeniyle saygısızlık izlenimi verir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Sıralama sorularında "izin al – selam ver – oturma iznini bekle" akışını bozan seçeneği eleyin; çıkışta sonuç sormak ya da yorum yapmak çeldirici olarak sık kullanılır.
 
 ## 3. Beden Dili
 
@@ -77,6 +99,22 @@ Selamlaşmada ve uygun anlarda **ölçülü bir gülümseme** sıcaklık katar. 
 | Doğal, aralıklı göz teması | Göz kaçırma ya da sabit, uzun bakış |
 | Yerinde, ölçülü gülümseme | Ciddi konularda gülme; sürekli saate bakma |
 
+:::ornek Örnek 3 — vaka/senaryo
+Bir aday, "Ekip çalışmasına çok yatkınım ve stres altında sakin kalırım." derken kollarını göğsünde kavuşturmuş, bir ayağını sürekli sallamakta ve komisyon üyelerine bakmamaktadır.
+
+Bu durumla ilgili komisyonun yapabileceği **en olası** değerlendirme hangisidir?
+
+A) Sözlü ve sözsüz mesaj çeliştiği için adayın ifadelerinin inandırıcılığı zayıflar.
+B) Sözsüz iletişim yalnızca kıyafetle ilgili olduğundan adayın davranışları önemsizdir.
+C) Kavuşturulmuş kollar açık ve iletişime istekli bir tutumu gösterir.
+D) Ayak sallamak, adayın kendine güvendiğinin belirtisidir.
+E) Kelimeler doğru seçildiği sürece beden dili değerlendirmeye alınmaz.
+---
+Aday sakinlik ve iş birliğinden söz ederken bedeni gerginlik (ayak sallama), kapalılık (kavuşturulmuş kollar) ve çekingenlik (göz kaçırma) mesajı vermektedir. Söz ile beden çeliştiğinde dinleyici sözsüz mesaja daha çok güvenir, bu yüzden inandırıcılık düşer. B sözsüz iletişimi kıyafete indirger; C ve D davranışların anlamını tersine çevirir; E ise sözsüz iletişimin değerlendirme dışı kaldığını varsayar. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Beden dili sorularında seçenekleri "açık/rahat" ve "kapalı/gergin" diye iki gruba ayırın; kavuşturulmuş kol, ayak sallama ve kalem çevirme her zaman olumsuz gruptadır.
+
 ## 4. Göz Teması
 
 Doğal ve **aralıklı** göz teması güven ve ilgi gösterir. İki uç da olumsuzdur:
@@ -96,7 +134,7 @@ Panelde bütün üyeler puan verir. Bu nedenle:
 
 Yalnızca soruyu sorana ya da yalnızca en kıdemli görünen üyeye bakmak, diğer üyelerin kendini dışlanmış hissetmesine yol açar.
 
-:::ornek Örnek 2 — Panelde göz teması
+:::ornek Örnek 4 — Panelde göz teması
 Kurul mülakatında bir üye soru sorduğunda adayın göz temasıyla ilgili en doğru davranışı hangisidir?
 
 A) Yalnızca soruyu sorana bakmak, diğer üyeleri hiç dikkate almamak
@@ -107,6 +145,8 @@ E) Göz teması yerine sürekli not kâğıdına bakmak
 ---
 Panelde tüm üyeler puan verdiği için soruyu sorana odaklanırken diğer üyeleri de iletişime katmak gerekir. A ve B diğer üyeleri dışlar; D ve E göz temasını tamamen ortadan kaldırarak çekingenlik izlenimi verir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Göz teması sorularında iki uç (göz kaçırma ve sabit bakış) birlikte yanlıştır; doğru seçenek "doğal ve aralıklı" ya da panelde "ağırlık soruyu sorana, diğerlerine de dönüş" ifadesini taşır.
 
 ## 5. Kıyafet ve Görünüm
 
@@ -124,6 +164,8 @@ Kıyafetin amacı dikkat çekmek değil, dikkati **söylediklerinize** yöneltme
 :::dikkat Sık yapılan hata
 "Kıyafet önemli değil, önemli olan bilgi" düşüncesi yanlıştır. Kolluk ve askerî kurumlarda görünüm, **temsil kabiliyeti** ölçütünün doğrudan bir parçasıdır. Diğer yandan pahalı ya da gösterişli kıyafet de avantaj sağlamaz; ölçüt temizlik, düzen ve kurallara uygunluktur. Mülakattan bir gün önce kıyafeti giyip denemek, yırtık, leke veya eksik düğme gibi sürprizleri önler.
 :::
+
+**Sınav ipucu:** Kıyafet sorularında ilk ölçüt kılavuzdaki kuraldır; "pahalı", "gösterişli" ya da "dikkat çekici" sözcüğü geçen seçenekler genellikle çeldiricidir.
 
 ## 6. Ses, Üslup ve Dinleme
 
@@ -153,7 +195,7 @@ Argo, laubali hitap ve aşırı samimi ifadelerden kaçının. Kurumun hitap gel
 
 **Yansıtma**, karşı tarafın söylediğini kısaca özetleyip doğrulamaktır: "Yani ekipte görevlerin net dağıtılmamasının sorun yarattığını söylüyorsunuz, doğru mu anlamışım?" Yansıtma, karşı tarafa dinlendiğini hissettirir; özellikle uzun ve çok parçalı senaryo sorularında yanlış anlamayı önler.
 
-:::ornek Örnek 3 — Yansıtma
+:::ornek Örnek 5 — Yansıtma
 Aşağıdaki ifadelerden hangisi dinleme becerilerinden **yansıtmaya** (özetleyerek geri bildirme) örnektir?
 
 A) "Bu soruyu daha önce de duymuştum."
@@ -164,6 +206,8 @@ E) "Ne demek istediğinizi bilmiyorum."
 ---
 Yansıtma, karşı tarafın söylediğini kendi sözleriyle özetleyip doğrulatmaktır; B seçeneği tam olarak bunu yapar. A ilgisiz bir yorumdur; C karşı tarafın konusunu küçümser; D söz kesmedir; E ise netleştirme yerine iletişimi kapatan bir ifadedir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Dinleme sorularında "Yani … diyorsunuz, doğru mu?" kalıbı yansıtmayı, "Tekrar edebilir misiniz?" kalıbı netleştirmeyi gösterir; söz kesme içeren seçenek her zaman elenir.
 
 ## 7. STAR Yöntemi
 
@@ -192,12 +236,15 @@ Bu cevapta somut bir olay yoktur (S yok), adayın görevi belirsizdir (T yok), n
 
 **Güçlü cevap:** "Geçen yıl çalıştığım depoda yılsonu sayımında iki personel hastalandı ve sayım bir gün içinde bitmesi gerekiyordu *(Durum)*. Vardiya sorumlusu, kalan beş kişilik ekibin koordinasyonunu bana verdi *(Görev)*. Önce depoyu bölgelere ayırdım, her bölgeye bir kişi verdim; sayım listelerini bölgelere göre bastırdım. Her iki saatte bir kısa bir kontrol yapıp geride kalan bölgeye destek kaydırdım. Tutarsızlık çıkan kalemleri ayrı bir listeye alıp en sonda iki kişiyle yeniden saydırdım *(Eylem)*. Sayım mesai bitiminden önce tamamlandı ve denetimde fark çıkmadı. Bu deneyimden, baskı altında işi parçalara ayırıp düzenli ara kontrol yapmanın ne kadar işe yaradığını öğrendim *(Sonuç)*."
 
-:::ornek Örnek 4 — STAR sıralaması
+:::ornek Örnek 6 — STAR sıralaması
 Bir adayın cevabındaki aşağıdaki cümleler STAR yöntemine göre hangi sırayla dizilmelidir?
 
 I. Sonuçta ekip aynı gün içinde vardiyayı aksatmadan tamamladı.
+
 II. Görev yaptığım işyerinde bir gün iki çalışan habersiz gelmedi.
+
 III. Vardiya sorumlusu olarak işlerin aksamamasını sağlamak bana düşüyordu.
+
 IV. Görevleri yeniden dağıttım ve yoğun saatlerde kasaya ben geçtim.
 
 A) I – II – III – IV
@@ -208,6 +255,8 @@ E) II – IV – III – I
 ---
 Durum (II: iki çalışanın gelmemesi) → Görev (III: vardiya sorumlusu olarak işin aksamamasını sağlamak) → Eylem (IV: görevleri yeniden dağıtmak, kasaya geçmek) → Sonuç (I: vardiyanın aksamadan tamamlanması). E seçeneği eylemi görevden önce verdiği için mantık akışını bozar. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** STAR sorularında önce Sonuç cümlesini bulun (genellikle "sonuçta", "böylece" ile başlar), sonra Durum cümlesini; ortadaki Görev ve Eylem sırası kendiliğinden oturur.
 
 ## 8. Zor Sorulara Yaklaşım
 
@@ -250,7 +299,7 @@ Kamu görevlisi adayına siyasi bir tartışma konusundaki kişisel görüşü s
 
 Zor bir soru karşısında heyecanlanırsanız derin bir nefes alıp **"Kısa bir süre düşünebilir miyim?"** demek doğaldır ve olgunluk göstergesidir. Ardından birkaç saniye içinde cevaba başlamak gerekir; uzun sessizlik kararsızlık izlenimi verir.
 
-:::ornek Örnek 5 — Provokasyon sorusu
+:::ornek Örnek 7 — Provokasyon sorusu
 Bir komisyon üyesi adaya "Bu görev için fazla gençsiniz, zorlanacağınızı düşünüyorum." diyor. Aşağıdaki cevaplardan hangisi **en uygundur**?
 
 A) "Yaşın hiçbir önemi yok, bunu söylemeniz yanlış."
@@ -261,6 +310,8 @@ E) Cevap vermeden bir sonraki soruyu beklemek
 ---
 C seçeneği kaygıyı kabul eder, savunmaya geçmeden somut niteliklerle karşılık verir. A ve D komisyonla tartışmaya girer, saygısız bir üslup taşır. B özgüven eksikliği ve kararsızlık gösterir. E ise iletişimi keser. Provokasyon sorularında doğru tutum sakin, saygılı ve somut olmaktır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** "En uygun cevap" sorularında sakin, dürüst, somut ve saygılı seçeneği arayın; komisyonla tartışan, tümüyle geri adım atan ya da bilgi uyduran seçenekler elenir.
 
 ## 9. Cevap Uzunluğu, Yapı ve Ben Dili
 
@@ -285,6 +336,8 @@ Mülakatta bir çatışma deneyimi anlatırken ben dilini kullanmak, adayın olg
 Pek çok aday hazırladığı uzun cevabı soruya uysa da uymasa da baştan sona söylemeye çalışır. Komisyon "kısaca" dediğinde ya da yalnızca bir bölümü sorduğunda ezber metni sürdürmek, **dinlemediğinizi** gösterir. Hazırlık notlarınızı tam metin olarak değil, anahtar kelimeler olarak tutun; böylece cevabı soruya göre kısaltıp uzatabilirsiniz.
 :::
 
+**Sınav ipucu:** Ben dili sorusunda "sen", "siz", "herkes" ile başlayan suçlayıcı cümleleri eleyin; doğru seçenek konuşanın kendi duygusunu ve ihtiyacını anlatır.
+
 ## 10. Çevrim İçi (Görüntülü) Görüşmeler
 
 Bazı ön görüşmeler ya da yurt dışı görevlendirme mülakatları görüntülü yapılabilir. Yüz yüze görüşmenin tüm kuralları geçerlidir; ek olarak:
@@ -294,6 +347,20 @@ Bazı ön görüşmeler ya da yurt dışı görevlendirme mülakatları görünt
 - Işık kaynağı yüzünüzün önünde olmalı; pencereyi arkanıza almayın.
 - İnternet bağlantısını, mikrofonu ve programı önceden deneyin; bildirim seslerini kapatın.
 - Üst kıyafet kadar alt kıyafeti de uygun seçin; ayağa kalkmanız gerekebilir.
+
+:::ornek Örnek 8 — olumsuz kök
+Görüntülü (çevrim içi) bir mülakata hazırlanan adayın aşağıdaki davranışlarından hangisi **uygun değildir**?
+
+A) Kamerayı göz hizasına sabitlemek
+B) Bağlantıyı ve mikrofonu görüşmeden önce denemek
+C) Sade ve düzenli bir arka plan seçmek
+D) Pencereyi arkasına alarak oturmak
+E) Bilgisayardaki bildirim seslerini kapatmak
+---
+Işık kaynağı yüzün önünde olmalıdır; pencereyi arkaya almak yüzün karanlık görünmesine yol açar, bu nedenle D uygun değildir. A göz temasını kolaylaştırır, B teknik aksaklıkları önler, C dikkatin adaya yönelmesini sağlar, E ise görüşmenin bölünmesini engeller. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Çevrim içi görüşme sorularında ışık, kamera hizası ve arka plan kuralları sorulur; yüz yüze görüşmenin tüm kurallarının burada da geçerli olduğunu unutmayın.
 
 ## 11. Özet Tablo
 
@@ -318,6 +385,8 @@ Bazı ön görüşmeler ya da yurt dışı görevlendirme mülakatları görünt
 **Söz ile beden aynı şeyi söylemeli.** STAR'ı "**D**urumu **G**österip **E**ylemi **S**öyle" diye hatırlayın: Durum kısa, Görev kısa, **Eylem uzun**, Sonuç mutlaka. Zor soruda üç adım: **nefes al – kabul et – somut cevap ver.**
 :::
 
+**Sınav ipucu:** Tablodaki her satırı bir soru köküne çevirerek çalışın (ör. "Panelde göz teması nasıl olmalıdır?"); sınavda bu satırlar çoğunlukla doğru seçeneğin ifadesidir.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Çoktan seçmeli sorularda sık görülen tipler
@@ -328,7 +397,7 @@ Bazı ön görüşmeler ya da yurt dışı görevlendirme mülakatları görünt
 4. **En uygun cevap:** Zayıf yön, başarısızlık, provokasyon, siyasi görüş, bilinmeyen bilgi soruları. Doğru seçenek sakin, dürüst, somut ve tarafsız olandır.
 5. **Ben dili / yansıtma örneği bulma:** Ben dili kendi duygusunu anlatır ve "sen" ile başlayan suçlama içermez; yansıtma "Yani … diyorsunuz, doğru mu?" kalıbındadır.
 
-:::ornek Örnek 6 — Eksik STAR aşaması
+:::ornek Örnek 9 — Eksik STAR aşaması
 Bir aday şu cevabı veriyor: "Okulun spor kulübünde turnuva düzenleme görevi bana verildi. Gönüllüleri görevlere ayırdım, takvimi hazırladım ve sponsorlarla görüştüm."
 
 STAR yöntemine göre bu cevapta en belirgin biçimde **eksik kalan** aşama hangisidir?
@@ -342,7 +411,7 @@ E) Hiçbiri; cevap eksiksizdir
 Cevapta bağlam (spor kulübü, turnuva) ve görev (düzenleme görevinin verilmesi) yer alır; eylemler (görev dağıtma, takvim, sponsor görüşmesi) de anlatılmıştır. Ancak turnuvanın nasıl sonuçlandığı ve adayın bu deneyimden ne öğrendiği söylenmemiştir. Sonuçsuz hikâye yarım kalır. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 7 — Ben dili
+:::ornek Örnek 10 — Ben dili
 Aşağıdaki cümlelerden hangisi çatışma anında **ben dili** kullanımına örnektir?
 
 A) "Sen hep nöbet listesini son anda değiştiriyorsun."
@@ -360,6 +429,8 @@ Ben dili, karşı tarafı suçlamadan konuşanın kendi duygu ve ihtiyacını di
 - Hazırladığınız deneyim hikâyelerini STAR kalıbına dökün ve her birini **bir-iki dakikada** anlatabilecek hâle getirin.
 - Bir yakınınızdan sizi bilerek sıkıştırmasını isteyin (itiraz, tekrar soru, sessizlik); provokasyon sorularına sakin cevap vermeyi deneyin.
 - Bu uygulamadaki hap bilgi kartlarıyla kavramları, konu sorularıyla da "en uygun cevap" tipini tekrar edin.
+
+**Sınav ipucu:** Olumsuz köklü sorularda ("uygun değildir", "beklenmez") kökün altını çizin; her seçeneğe "doğru mu?" diye değil "kurala aykırı mı?" diye bakın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; kişilerarası iletişim, sözsüz iletişim ve yapılandırılmış/davranışsal mülakat tekniklerine ilişkin genel kabul görmüş bilgiler ile 657 sayılı Devlet Memurları Kanunu m. 7 (tarafsızlık ve devlete bağlılık) esas alınarak özgün biçimde hazırlanmıştır. Beden dili yorumları kültüre ve bağlama göre değişebilir; burada verilenler Türkiye'deki resmî mülakat ortamı için genel eğilimlerdir. Kıyafet kuralları ve mülakat usulleri için her zaman ilgili kurumun güncel ilan ve kılavuzunu esas alın.

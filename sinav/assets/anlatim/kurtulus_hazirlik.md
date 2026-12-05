@@ -15,6 +15,8 @@ Dönemi anlamak için şu soruların cevabını arayacağız: Osmanlı Devleti h
 
 Bu konunun ana fikri şu cümlede özetlenebilir: Hazırlık dönemi, **bölgesel ve dağınık direnişten ulusal ve merkezî bir mücadeleye**, **padişah ve İstanbul Hükümeti'ne bağlı yönetimden millet iradesine dayanan bir meclise** geçiş sürecidir.
 
+**Sınav ipucu:** Hazırlık dönemi sorularının ana fikri "dağınık ve bölgesel direnişten ulusal ve merkezî mücadeleye, padişaha bağlı yönetimden millî iradeye dayalı meclise" geçiştir; yorum sorularında bu dönüşümü vurgulayan seçeneği arayın.
+
 ## 2. Mondros Ateşkes Antlaşması (30 Ekim 1918)
 
 ### İmzalanması
@@ -48,6 +50,26 @@ Mondros'un 25 maddesini hükümlerinin amacına göre gruplamak hem anlamayı he
 **7. madde** ile **24. madde** sıkça karıştırılır. 7. madde **genel** işgal hakkıdır ve "herhangi bir stratejik nokta" için geçerlidir. 24. madde ise **yalnızca altı doğu vilayeti** ile ilgilidir ve Ermeni meselesine yöneliktir. Ayrıca **Trabzon** Vilayet-i Sitte'ye dahil değildir; bu, şık olarak sık kullanılan bir çeldiricidir. Bir başka hata da Mondros'u bir **barış** antlaşması sanmaktır: Mondros bir **ateşkes** antlaşmasıdır; Osmanlı ile yapılan barış antlaşması Sevr'dir.
 :::
 
+:::ornek Örnek 1 — öncüllü
+Mondros Ateşkes Antlaşması'nın aşağıdaki hükümlerinden hangileri **Türk ordusunu etkisiz hâle getirmeye** yöneliktir?
+
+I. Ordunun sınır güvenliği ve iç düzen için gerekli olanın dışında terhis edilmesi
+
+II. Silah ve cephanenin teslim edilmesi
+
+III. Savaş gemilerinin teslim edilmesi
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Üç hüküm de Osmanlı'nın savunma gücünü ortadan kaldırmaya yöneliktir: Terhisle asker sayısı azaltılmış (I), silah ve cephanenin teslimiyle kara gücü (II), savaş gemilerinin teslimiyle deniz gücü (III) etkisizleştirilmiştir. 7. ve 24. maddeler ise işgale dayanak sağlamaya yönelik hükümlerdir ve bu soruda yer almaz. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Mondros sorularında hükümleri amaçlarına göre gruplayın; 7. madde genel işgal hakkı, 24. madde altı doğu vilayeti içindir. Trabzon'un Vilayet-i Sitte'de olmadığını ve Mondros'un barış değil ateşkes antlaşması olduğunu unutmayın.
+
 ## 3. Mondros Sonrası İşgaller ve İzmir'in İşgali
 
 ### İşgallerin genel görünümü
@@ -78,6 +100,22 @@ Ateşkesin hemen ardından İtilaf Devletleri, gizli antlaşmalarla belirledikle
 ### İstanbul Hükümeti'nin tutumu
 
 Bu dönemde İstanbul'da **Vahdettin** (VI. Mehmet) padişah, **Damat Ferit Paşa** ise çoğu zaman sadrazamdı. İstanbul Hükümeti, İtilaf Devletleri'yle iyi geçinerek ve onların gözüne girerek devleti kurtarabileceğine inanıyordu. Bu nedenle silahlı direnişi tehlikeli buluyor, millî hareketi bastırmaya çalışıyordu. Bu tutum, ileride Anadolu ile İstanbul arasında derin bir ayrılığa dönüşecekti.
+
+:::ornek Örnek 2 — yorum/çıkarım
+Mondros'tan sonra pek çok yer işgal edilmesine rağmen yurdun dört bir yanında protesto mitingleri ve hızlı bir silahlı örgütlenme, en çok 15 Mayıs 1919'da İzmir'in Yunanlılar tarafından işgal edilmesinin ardından görülmüştür.
+
+Bu durumun temel nedeni aşağıdakilerden hangisidir?
+
+A) İşgali yapan devletin kısa süre önce Osmanlı tebaası olan bir milletin devleti olması ve işgalin kalıcı ilhak niyeti taşıması
+B) İzmir'in Mondros'un 24. maddesi kapsamındaki altı vilayetten biri olması
+C) İzmir'in Sykes-Picot Antlaşması ile Yunanistan'a bırakılmış olması
+D) İşgalin İstanbul Hükümeti tarafından desteklenmesi
+E) İzmir'in işgal edilen ilk Osmanlı şehri olması
+---
+İzmir'in işgali, bir büyük devletin değil kısa süre önce Osmanlı tebaası olan bir milletin devletinin işgalidir ve kalıcı ilhak amacı taşıdığı açıktır; bu nedenle millî bilincin uyanmasında dönüm noktası olmuştur. B yanlıştır; Vilayet-i Sitte doğu vilayetleridir. C yanlıştır; İzmir gizli antlaşmalarla İtalya'ya vaat edilmiş, Yunan işgaline Paris Barış Konferansı'nda izin verilmiştir. D işgalin niteliğiyle ilgili değildir. E de yanlıştır; Musul gibi yerler daha önce işgal edilmiştir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** İşgal sorularında devlet-bölge eşleştirmesini ve "ilk"leri bilin: 7. maddeye dayanan ilk işgal Musul, düşmana ilk kurşun Hasan Tahsin. Bristol Raporu Türk tezinin uluslararası belgeyle haklı çıkmasıdır.
 
 ## 4. Cemiyetler
 
@@ -124,7 +162,7 @@ Mondros sonrasında toplumun farklı kesimleri, yaşanan gelişmelere karşı ç
 | Sulh ve Selamet-i Osmaniye Cemiyeti | İstanbul Hükümeti ve padişah yanlısı; millî hareketi zararlı bulur |
 | Hürriyet ve İtilaf Fırkası | İttihatçı karşıtlığı nedeniyle millî mücadeleye mesafeli, İstanbul Hükümeti'ni destekler |
 
-:::ornek Örnek 1 — Sınıflandırma
+:::ornek Örnek 3 — Sınıflandırma
 Aşağıdaki cemiyetlerden hangisi Kurtuluş Savaşı döneminde kurulan **millî (yararlı)** cemiyetlerden biri **değildir**?
 
 A) Redd-i İlhak Cemiyeti
@@ -135,6 +173,8 @@ E) Vilayat-ı Şarkiye Müdafaa-i Hukuk-ı Milliye Cemiyeti
 ---
 Kürt Teali Cemiyeti, Doğu Anadolu'da ayrı bir devlet kurmayı amaçlayan, dolayısıyla vatanın bütünlüğüne aykırı **zararlı** bir cemiyettir. Diğer seçeneklerdeki cemiyetler bölgelerini işgallere ve ilhaklara karşı korumayı amaçlayan millî cemiyetlerdir. İpucu: Adında "**Müdafaa-i Hukuk**", "**Muhafaza-i Hukuk**" veya "**Redd-i İlhak**" bulunan cemiyetler millî cemiyetlerdir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Cemiyet sorularında adın içindeki ipuçlarını kullanın: "Müdafaa-i Hukuk", "Muhafaza-i Hukuk" ve "Redd-i İlhak" millî cemiyetleri; manda, himaye ya da ayrı devlet isteyenler zararlı cemiyetleri gösterir.
 
 ## 5. Kuva-yı Milliye
 
@@ -169,6 +209,20 @@ Kuva-yı Milliye'yi örgütlemek ve yönlendirmek amacıyla çeşitli bölgelerd
 - **Trakya:** Trakya-Paşaeli Cemiyeti'nin girişimiyle Edirne ve Lüleburgaz'da kongreler yapıldı.
 
 Bu kongreler **bölgesel** nitelik taşıdı. Ulusal ölçekte örgütlenme ise **Erzurum ve Sivas kongreleri** ile sağlandı.
+
+:::ornek Örnek 4 — olumsuz kök
+Aşağıdakilerden hangisi Kuva-yı Milliye'nin **ortaya çıkış nedenlerinden** biri **değildir**?
+
+A) Mondros ile ordunun terhis edilmesi ve silahlarının toplanması
+B) İşgallerin artması, özellikle İzmir'in işgal edilmesi
+C) İstanbul Hükümeti'nin işgallere karşı tepkisiz kalması
+D) TBMM'nin düzenli ordu kurma kararı alması
+E) Halkın yurdunu kendi gücüyle koruma kararlılığı
+---
+Düzenli ordunun kurulması, Kuva-yı Milliye'nin ortaya çıkışının değil, **Kuva-yı Milliye döneminin sona ermesinin** nedenidir; üstelik TBMM, Kuva-yı Milliye'nin doğuşundan sonra açılmıştır. A, B, C ve E ise düzenli ordunun bulunmadığı bir ortamda halkın kendi silahlı birliklerini kurmasına yol açan etkenlerdir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Kuva-yı Milliye sorularında ortaya çıkış nedenlerini (terhis, işgaller, İstanbul'un tepkisizliği) sona eriş nedeninden (düzenli ordu ihtiyacı) ayırın; ilk silahlı direnişin Dörtyol'da olduğunu unutmayın.
 
 ## 6. Mustafa Kemal'in Samsun'a Çıkışı ve Genelgeler
 
@@ -207,7 +261,7 @@ Amasya Genelgesi, Mustafa Kemal'in yanı sıra **Rauf (Orbay), Ali Fuat (Cebesoy
 - Milletin temsilcilerinden oluşan bir kurul oluşturma ve kongre toplama kararı, **millî egemenliğe dayalı yeni bir yönetim** oluşturma düşüncesini gösterir.
 - Delegelerin yola çıkışlarının gizli tutulmasının istenmesi, İtilaf Devletleri ve İstanbul Hükümeti'nin kongreyi **engelleyebileceği** endişesinden kaynaklanır.
 
-:::ornek Örnek 2 — Madde yorumlama
+:::ornek Örnek 5 — Madde yorumlama
 Amasya Genelgesi'nde yer alan "Her türlü etki ve denetimden uzak millî bir kurul oluşturulmalıdır." ve "Sivas'ta ulusal bir kongre toplanmalıdır." kararları aşağıdakilerden hangisini **doğrudan** gösterir?
 
 A) Saltanatın kaldırılacağını
@@ -222,6 +276,34 @@ Milletin seçtiği temsilcilerden oluşan bir kurul ve ulusal bir kongre, yönet
 ### Mustafa Kemal'in askerlikten istifası
 
 Amasya Genelgesi'nden sonra İstanbul Hükümeti, Mustafa Kemal'i görevinden aldı. Mustafa Kemal, resmî görevini kaybederek hareket özgürlüğünü yitirmemek ve mücadeleyi **sivil olarak** sürdürmek için **8–9 Temmuz 1919** gecesi **Erzurum**'da **askerlik görevinden istifa** etti. Bu kritik dönemde 15. Kolordu Komutanı **Kâzım Karabekir**'in Mustafa Kemal'in emrinde olduğunu bildirmesi, millî hareketin askerî desteğini güvence altına aldı. Mustafa Kemal ardından Erzurum Müdafaa-i Hukuk Cemiyeti'nin başkanlığına getirildi ve böylece Erzurum Kongresi'ne delege olarak katılabildi.
+
+:::ornek Örnek 6 — kavram eşleştirme
+Aşağıda hazırlık dönemine ait belgeler ve kongreler ile bunların ayırt edici özellikleri verilmiştir.
+
+I. Havza Genelgesi
+
+II. Amasya Genelgesi
+
+III. Erzurum Kongresi
+
+a. Manda ve himayenin ilk kez reddedilmesi
+
+b. İşgallerin mitinglerle protesto edilmesinin istenmesi
+
+c. Kurtuluş Savaşı'nın amaç, gerekçe ve yönteminin ilk kez belirtilmesi
+
+Belgelerle özelliklerin doğru eşleştirilmesi hangisidir?
+
+A) I-a, II-b, III-c
+B) I-c, II-b, III-a
+C) I-b, II-a, III-c
+D) I-a, II-c, III-b
+E) I-b, II-c, III-a
+---
+Havza Genelgesi millî bilinci uyandırmak için mitinglerle protesto istemiştir (I-b). Amasya Genelgesi Kurtuluş Savaşı'nın amacını, gerekçesini ve yöntemini ilk kez ortaya koymuştur (II-c). Manda ve himaye ise ilk kez Erzurum Kongresi'nde reddedilmiştir (III-a). Diğer seçenekler bu "ilk"leri farklı belgelere bağlayarak çeldirici oluşturur. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Genelge sorularında Havza'yı "protesto ve bilinçlendirme", Amasya'yı "amaç-gerekçe-yöntem" ve "ihtilal beyannamesi" ifadeleriyle eşleştirin; "milletin azim ve kararı" ifadesi millî egemenliğin ilk işaretidir.
 
 ## 7. Erzurum Kongresi (23 Temmuz – 7 Ağustos 1919)
 
@@ -258,6 +340,8 @@ Geçici hükümet kurma düşüncesi ve Temsil Heyeti'nin seçilmesi, millî ira
 Erzurum Kongresi'nin toplanması Amasya Genelgesi'nden **önce** planlanmıştı; Amasya Genelgesi bu kongreyi de anar.
 :::
 
+**Sınav ipucu:** Erzurum Kongresi'nde toplanış bölgesel, kararlar ulusaldır; manda ve himayenin ilk reddi ile Temsil Heyeti'nin ilk kuruluşu bu kongreye aittir.
+
 ## 8. Sivas Kongresi (4–11 Eylül 1919)
 
 ### Toplanması ve engelleme girişimleri
@@ -288,11 +372,13 @@ Ali Galip Olayı'nın ardından Temsil Heyeti, İstanbul Hükümeti ile **haberl
 - Temsil Heyeti tüm yurdu temsil eden bir **yürütme gücü** niteliği kazandı.
 - Manda ve himaye kesin olarak reddedildi; tam bağımsızlık ilkesi güçlendi.
 
-:::ornek Örnek 3 — Kongreleri karşılaştırma
+:::ornek Örnek 7 — Kongreleri karşılaştırma
 Aşağıdakilerden hangileri Erzurum Kongresi'nde gerçekleşmiştir?
 
 I. Manda ve himayenin reddedilmesi
+
 II. Temsil Heyeti'nin seçilmesi
+
 III. Bütün millî cemiyetlerin tek çatı altında birleştirilmesi
 
 A) Yalnız I
@@ -303,6 +389,8 @@ E) I, II ve III
 ---
 Erzurum Kongresi'nde manda ve himaye ilk kez reddedilmiş (I) ve Temsil Heyeti ilk kez seçilmiştir (II). Cemiyetlerin "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti" adıyla birleştirilmesi ise **Sivas Kongresi**'nde gerçekleşmiştir (III). Bu nedenle yalnızca I ve II doğrudur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Sivas Kongresi'nde "birleşme" anahtar kelimedir: cemiyetler tek çatı altında birleşmiş, Temsil Heyeti bütün yurdu temsil eder hâle gelmiştir. Damat Ferit hükümetinin düşmesi millî iradenin ilk kez bir hükümeti düşürmesidir.
 
 ## 9. Amasya Görüşmeleri ve Temsil Heyeti'nin Ankara'ya Gelişi
 
@@ -325,6 +413,8 @@ Temsil Heyeti **27 Aralık 1919**'da **Ankara**'ya geldi ve Ankara, millî müca
 - Halkın millî mücadeleyi desteklemesi ve güvenli bir iç bölgede yer alması.
 
 Ankara'nın **denize kıyısı yoktur**; bu nedenle "denize kıyısı olması" seçim nedenleri arasında gösterilemez. Aksine kıyıdan uzak olması, deniz kuvvetlerine sahip işgalcilerin ulaşmasını zorlaştırdığı için bir avantajdır.
+
+**Sınav ipucu:** Amasya Görüşmeleri'nde Temsil Heyeti'nin İstanbul Hükümeti tarafından hukuken tanındığını; Ankara'nın seçilme nedenleri arasında "denize kıyısı olması"nın yer almadığını unutmayın.
 
 ## 10. Son Osmanlı Mebusan Meclisi ve Misak-ı Millî
 
@@ -352,7 +442,7 @@ Mustafa Kemal'in isteğiyle millî mücadele yanlısı mebuslar **Felah-ı Vatan
 - **Son Osmanlı Mebusan Meclisi**'nin kabul ettiği belgedir; **TBMM** o tarihte henüz açılmamıştı. Ancak TBMM, Misak-ı Millî'yi kendi programı olarak benimsemiştir.
 - Misak-ı Millî'nin hedeflerinin büyük bölümü **Lozan Antlaşması** ile gerçekleştirilmiştir; Musul, Batum ve Batı Trakya gibi bazı bölgeler ise sınırların dışında kalmıştır.
 
-:::ornek Örnek 4 — İlke tespiti
+:::ornek Örnek 8 — İlke tespiti
 Misak-ı Millî'de yer alan "Azınlıkların hakları, komşu ülkelerdeki Müslümanlara tanınan haklar ölçüsünde güvence altına alınacaktır." maddesi aşağıdaki ilkelerden hangisini yansıtır?
 
 A) Self-determinasyon
@@ -363,6 +453,8 @@ E) Halkçılık
 ---
 Azınlık haklarının, komşu ülkelerdeki Müslümanlara tanınan haklarla **eşit** tutulması, iki tarafın birbirine aynı ölçüde davranmasını esas alan **karşılıklılık (mütekabiliyet)** ilkesidir. Self-determinasyon (A) halkoylaması öngören maddelerde (Kars-Ardahan-Batum, Batı Trakya) görülür. C, D ve E seçeneklerindeki ilkelerin bu maddeyle doğrudan ilgisi yoktur. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Misak-ı Millî maddelerini ilkelerle eşleştirin: halkoylaması self-determinasyon, azınlık hakları karşılıklılık, sınırlamaların kaldırılması kapitülasyonlar. Belgeyi TBMM'nin değil son Osmanlı Mebusan Meclisi'nin kabul ettiğini unutmayın.
 
 ## 11. İstanbul'un Resmen İşgali ve TBMM'nin Açılışı
 
@@ -396,13 +488,17 @@ Bu esaslar, **güçler birliği** ilkesine dayanan bir **meclis hükümeti siste
 - **İrade-i Milliye** gazetesi Sivas'ta çıkarılmıştır; **Hâkimiyet-i Milliye** gazetesi ise daha sonra Ankara'da yayımlanmaya başlamıştır.
 :::
 
-:::ornek Örnek 5 — Kronoloji
+:::ornek Örnek 9 — Kronoloji
 Aşağıdaki gelişmelerin doğru kronolojik sıralaması hangisidir?
 
 I. Sivas Kongresi
+
 II. Amasya Genelgesi
+
 III. Havza Genelgesi
+
 IV. Erzurum Kongresi
+
 V. Misak-ı Millî'nin kabulü
 
 A) III – II – IV – I – V
@@ -414,7 +510,7 @@ E) III – II – I – IV – V
 Tarihleri sıralayalım: Havza Genelgesi (Mayıs 1919) → Amasya Genelgesi (22 Haziran 1919) → Erzurum Kongresi (23 Temmuz – 7 Ağustos 1919) → Sivas Kongresi (4–11 Eylül 1919) → Misak-ı Millî (28 Ocak 1920). Bu sıra A seçeneğinde verilmiştir. Kronoloji sorularında ayları hatırlamak yeterlidir: **Mayıs – Haziran – Temmuz/Ağustos – Eylül – Ocak.** **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 6 — Neden-sonuç
+:::ornek Örnek 10 — Neden-sonuç
 "İtilaf Devletleri 16 Mart 1920'de İstanbul'u resmen işgal etti; Meclis-i Mebusan basıldı ve bazı mebuslar Malta'ya sürüldü."
 
 Bu gelişmenin **doğrudan** sonucu aşağıdakilerden hangisidir?
@@ -427,6 +523,8 @@ E) İzmir'in işgal edilmesi
 ---
 İstanbul'un resmen işgali ve Mebusan Meclisi'nin dağıtılması üzerine Mustafa Kemal 19 Mart 1920 genelgesini yayımlamış ve 23 Nisan 1920'de Ankara'da TBMM açılmıştır; C doğrudur. Diğer seçeneklerdeki olaylar (Mondros 1918, İzmir'in işgali ve Amasya Genelgesi 1919, Erzurum Kongresi 1919) İstanbul'un resmen işgalinden **önce** gerçekleşmiştir; bir olayın sonucu ondan önce yaşanamaz. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** İstanbul'un resmen işgali ile TBMM'nin açılışı arasındaki neden-sonuç ilişkisini kurun; 24 Nisan 1920 kararlarında güçler birliği ve millî egemenlik vardır, Cumhuriyet ilanı ya da saltanatın kaldırılması yoktur.
 
 ## 12. Özet Tablo
 
@@ -450,6 +548,8 @@ E) İzmir'in işgal edilmesi
 **Genelgeler:** Havza = **protesto** (bilinçlendirme) • Amasya = **amaç-gerekçe-yöntem** (ihtilal beyannamesi). **Kongreler:** Erzurum = **ilk**ler (manda reddi, Temsil Heyeti, millî sınır) • Sivas = **birleşme** (cemiyetler, Temsil Heyeti tüm yurdu temsil). **Belgeler zinciri:** Amasya'da "milletin azmi" → Erzurum'da "geçici hükümet" fikri → Sivas'ta Temsil Heyeti'nin yürütme gücü → Misak-ı Millî'de millî sınır → TBMM'de millî egemenlik.
 :::
 
+**Sınav ipucu:** Tablodaki tarihleri ay sırasıyla ezberleyin (Mayıs – Haziran – Temmuz/Ağustos – Eylül – Ekim – Aralık – Ocak – Mart – Nisan); kronoloji sorularının çoğu bu sıralamayla çözülür.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -465,6 +565,8 @@ E) İzmir'in işgal edilmesi
 - Konuyu bir **zaman şeridi** üzerinde, Mondros'tan TBMM'ye kadar ay ay çizerek çalışın. Hazırlık döneminin sorularının önemli bölümü sıralama ve "önce-sonra" mantığına dayanır.
 - Her belge için üç soru sorun: **Kim yaptı? Ne dedi? Neden önemli?**
 - Bu konu, bir önceki konu (gizli antlaşmalar, Wilson İlkeleri) ile bir sonraki konunun (TBMM'ye karşı isyanlar, Sevr, cepheler) arasında köprüdür. Özellikle **Misak-ı Millî ile Lozan'ı** karşılaştırmalı çalışmak, birçok yorum sorusunun anahtarıdır.
+
+**Sınav ipucu:** "İlk" sorularında yukarıdaki listeyi kullanın; belge-ifade eşleştirmesinde ise alıntıdaki anahtar kavramı (milletin azmi, manda, Mondros sırasındaki sınırlar) belgeye bağlayın.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB T.C. İnkılap Tarihi ve Atatürkçülük dersi öğretim programının ilgili kazanımları ve KPSS Genel Kültür–Tarih kapsamı esas alınarak, Atatürk'ün Nutuk'u ve alandaki genel kabul görmüş akademik çalışmalar doğrultusunda özgün olarak hazırlanmıştır. Belgelerin maddeleri sadeleştirilerek aktarılmıştır; bazı bölgesel kongrelerin tarihleri ve Temsil Heyeti üye sayıları kaynaklara göre farklılık gösterebilir.

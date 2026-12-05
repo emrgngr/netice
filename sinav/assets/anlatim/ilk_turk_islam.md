@@ -18,6 +18,8 @@ Bu konuyu çalışırken üç ana soruya cevap aradığınızı unutmayın:
 
 Sınav sorularının çok büyük kısmı bu üç eksenden birine oturur. Özellikle üçüncü eksen, yani "süreklilik ve değişim" sorusu, son yıllarda yorum gerektiren soruların temelini oluşturmaktadır.
 
+**Sınav ipucu:** Yorum sorularında üç eksenden hangisinin sorulduğunu belirleyin: İslamiyetin kabulü mü, devletlerin ayırt edici özelliği mi, yoksa süreklilik-değişim mi? Doğru seçenek genellikle sorunun eksenine uygun olandır.
+
 ## 2. Türk-Arap İlişkileri
 
 ### Nihavend Savaşı (642) ve komşuluğun başlaması
@@ -64,6 +66,26 @@ Abbasi hizmetindeki Türklerin bir kısmı komutan ve vali olarak yükseldi. Bun
 
 Bu iki devlet, Türklerin henüz Orta Asya'da kitlesel olarak Müslüman olmadığı bir dönemde Abbasi sisteminin içinden çıkarak devlet kurabildiğini gösterir. Ancak her ikisi de Türk nüfusa değil, asker-yönetici bir zümreye dayandığı için kalıcı olamamıştır.
 
+:::ornek Örnek 1 — öncüllü
+Talas Savaşı'nın (751) sonuçlarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?
+
+I. Türk-Arap ilişkileri düşmanlıktan yakınlaşmaya doğru değişmiştir.
+
+II. Çin'in Orta Asya'daki yayılması uzun süre için durmuştur.
+
+III. Kâğıt yapımı Semerkant üzerinden İslam dünyasına yayılmıştır.
+
+A) Yalnız I
+B) Yalnız III
+C) I ve II
+D) II ve III
+E) I, II ve III
+---
+Abbasiler ile Çin arasında yapılan savaşta Karlukların Abbasi safına geçmesi Türk-Arap yakınlaşmasını hızlandırmış (I), Abbasi zaferi Çin'in Orta Asya'ya yayılmasını durdurmuş (II), esir alınan Çinli ustalar aracılığıyla kâğıt yapımı Semerkant'a ve oradan İslam dünyasına geçmiştir (III). Üç sonuç da doğrudur; herhangi birini dışarıda bırakan seçenekler eksiktir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Türk-Arap ilişkilerinde üç kilit gelişmeyi sıralayın: Nihavend komşuluğu başlattı, Emevi mevali politikası geçişi yavaşlattı, Abbasi hoşgörüsü ve Talas geçişi hızlandırdı. Talas'ın taraflarının Abbasiler ve Çin olduğunu unutmayın.
+
 ## 3. Türklerin İslamiyeti Kabul Etme Nedenleri ve Sonuçları
 
 ### Nedenler
@@ -89,7 +111,7 @@ Türklerin İslamiyeti benimsemesinde tek bir etken değil, birbirini tamamlayan
 İdil (İtil) Bulgarları, X. yüzyılın başlarında Abbasi halifesine elçi göndererek İslamiyeti kabul ettiklerini bildirmişlerdir. Bu nedenle bazı kaynaklarda **"İslamiyeti kabul eden ilk Türk topluluklarından biri"** olarak anılırlar. Ancak sınavların kabul ettiği bilgiye göre **ilk Türk-İslam devleti Karahanlılardır.** İki bilgiyi karıştırmayın: biri "topluluk", diğeri "Türk-İslam devleti" sorusudur.
 :::
 
-:::ornek Örnek 1 — Neden-sonuç
+:::ornek Örnek 2 — Neden-sonuç
 Emeviler döneminde Arap olmayan Müslümanlardan Arap Müslümanlara göre daha ağır vergiler alınmış, bu kişiler yönetimde görev alamamıştır.
 
 Bu uygulamanın Türkler üzerindeki etkisi aşağıdakilerden hangisidir?
@@ -102,6 +124,8 @@ E) Türklerin Bizans'a sığınması
 ---
 Metinde anlatılan uygulama **mevali politikasıdır.** Arap ırkını üstün tutan bu anlayış, Türklerin İslamiyete karşı ilgisini azaltmış ve geçişi yavaşlatmıştır. A seçeneği tam tersidir; geçişi hızlandıran Abbasilerin hoşgörü politikasıdır. B yanlıştır, çünkü Talas Savaşı Abbasiler döneminde ve Çin'e karşı yapılmıştır. D ve E'nin metinle ilgisi yoktur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** "İlk Türk-İslam devleti" Karahanlılar, "İslamiyeti kabul eden ilk Türk topluluklarından biri" İdil Bulgarlarıdır; soru kökündeki "devlet" ve "topluluk" ayrımına dikkat edin.
 
 ## 4. Karahanlılar (840–1212)
 
@@ -153,6 +177,34 @@ Bu dönemde yazılan eserler, **ilk Türk-İslam edebiyatı ürünleridir** ve s
 Eser-yazar eşleştirmelerinde en sık karıştırılan ikililer şunlardır: **Kutadgu Bilig — Yusuf Has Hacib** (Kaşgarlı Mahmud değil); **Siyasetname — Nizamülmülk** (Büyük Selçuklu; Firdevsi değil); **Şehname — Firdevsi** (Gazneli). Ayrıca Ahmet Yesevi bir mutasavvıftır; adıyla anılan Yesevilik tarikatı, Anadolu'ya gelen dervişleri (Horasan erenleri) de etkilemiştir.
 :::
 
+:::ornek Örnek 3 — kavram eşleştirme
+Karahanlı dönemine ait eserler ve yazarları aşağıda karışık olarak verilmiştir.
+
+I. Kutadgu Bilig
+
+II. Divan-ı Lügati't-Türk
+
+III. Atabetü'l-Hakayık
+
+a. Edip Ahmet Yükneki
+
+b. Yusuf Has Hacib
+
+c. Kaşgarlı Mahmud
+
+Eserlerle yazarların doğru eşleştirilmesi hangisidir?
+
+A) I-a, II-b, III-c
+B) I-c, II-b, III-a
+C) I-b, II-a, III-c
+D) I-b, II-c, III-a
+E) I-c, II-a, III-b
+---
+Kutadgu Bilig Yusuf Has Hacib'in (I-b), Divan-ı Lügati't-Türk Kaşgarlı Mahmud'un (II-c), Atabetü'l-Hakayık ise Edip Ahmet Yükneki'nin (III-a) eseridir. B seçeneği en sık yapılan hatayı, yani Kutadgu Bilig'i Kaşgarlı Mahmud'a bağlama hatasını içerir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Karahanlı sorularında anahtar kavram Türk kültürünün korunmasıdır: Türkçe resmî dil, Türkçe unvanlar, ikili teşkilat. Eser-yazar eşleştirmesinde Kutadgu Bilig ile Divan-ı Lügati't-Türk'ün yazarlarını karıştırmayın.
+
 ## 5. Gazneliler (963–1187)
 
 ### Kuruluş
@@ -182,7 +234,7 @@ Gazneliler İran coğrafyasında hüküm sürdükleri ve halkın çoğunluğu Fa
 
 Gazneli Mahmut'un oğlu **Mesut** döneminde Selçuklularla mücadele başladı. Selçuklular **Nesa Savaşı** (1035) ile Horasan'da yurt edindi, **Dandanakan Savaşı** (1040) ile Gaznelileri kesin olarak yendi. Bu yenilgiden sonra Gazneliler Afganistan ve Kuzey Hindistan'a çekildi; devlet 1187'de **Gurlular** tarafından yıkıldı.
 
-:::ornek Örnek 2 — Karşılaştırma
+:::ornek Örnek 4 — Karşılaştırma
 Aşağıdakilerden hangisi Karahanlılar ile Gazneliler arasındaki **farklardan** biridir?
 
 A) Karahanlıların Türkçeyi resmî dil olarak kullanması, Gaznelilerde ise Farsçanın ön plana çıkması
@@ -193,6 +245,8 @@ E) Gaznelilerin Talas Savaşı'na katılması
 ---
 Karahanlılar Türkçeyi resmî dil olarak kullanmış ve Türk geleneklerini korumuştur. Gazneliler ise İran kültürünün etkisiyle Farsçayı saray ve edebiyat dili yapmıştır. B yanlıştır, çünkü iki devlet de Müslümandır. C'de coğrafyalar ters verilmiştir. D yanlıştır; Batı Karahanlılar Selçuklulara bağlanmıştır. E'deki Talas Savaşı (751) her iki devletin kuruluşundan öncedir. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Gazneli sorularında üç anahtar bilgi yeterlidir: sultan unvanı, Hindistan seferleri ve sarayda Farsçanın ön plana çıkması. Gaznelileri Dandanakan'da Selçuklular yenmiş, devleti Gurlular yıkmıştır.
 
 ## 6. Büyük Selçuklu Devleti (1040–1157)
 
@@ -262,10 +316,13 @@ Büyük Selçukluların dağılmasından sonra **Kirman, Suriye, Irak ve Türkiy
 | Haçlı Seferleri | Devletin batı kanadı yıprandı |
 | Karahitay ve Oğuz saldırıları | Katvan ve Oğuz isyanı devleti çökertti |
 
-:::ornek Örnek 3 — Kronoloji ve sonuç
+:::ornek Örnek 5 — Kronoloji ve sonuç
 I. Dandanakan Savaşı
+
 II. Bağdat Seferi
+
 III. Malazgirt Savaşı
+
 IV. Pasinler Savaşı
 
 Yukarıdaki olayların kronolojik sıralaması aşağıdakilerden hangisidir?
@@ -278,6 +335,8 @@ E) I – III – II – IV
 ---
 Olayların yılları sırasıyla şöyledir: Dandanakan 1040, Pasinler 1048, Bağdat Seferi 1055, Malazgirt 1071. Buna göre doğru sıra **I – IV – II – III** olur. Bu tür sorularda önce kesin bildiğiniz ilk ve son olayı yerleştirin: Dandanakan kuruluş savaşı olduğu için en başta, Malazgirt Alparslan dönemine ait olduğu için en sondadır. Geriye kalan Pasinler ve Bağdat Seferi Tuğrul Bey dönemine aittir; Bizans'la ilk savaş olan Pasinler daha öncedir. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Büyük Selçuklu sorularında her sultanı olaylarıyla eşleştirin: Tuğrul (Dandanakan, Pasinler, Bağdat), Alparslan (Malazgirt), Melikşah (en geniş sınırlar, Nizamiye, Celali takvimi), Sencer (Katvan, Oğuz İsyanı).
 
 ## 7. Harzemşahlar ve Diğer Türk-İslam Devletleri
 
@@ -302,6 +361,22 @@ Selçuklu meliklerini (şehzadelerini) yetiştirmekle görevli **atabeyler**, me
 :::dikkat Sık yapılan hata
 **Eyyubiler** Türk değil, **Kürt kökenli** bir hanedandır; Selahaddin Eyyubi Zengilerin hizmetinde yetişmiştir. Haçlılarla mücadelede Türklerle birlikte anılması nedeniyle "Türk-İslam devleti" şıkkı olarak karşınıza çıkarsa dikkatli olun. Benzer şekilde **Fatımiler** Şii bir Arap hanedanıdır ve İhşidileri yıkmıştır; **Büveyhoğulları** ise İranlı Şii bir hanedandır.
 :::
+
+:::ornek Örnek 6 — neden-sonuç
+Moğollara karşı direnen Celaleddin Harzemşah batıya çekilmiş ve 1230'da Yassıçemen Savaşı'nda Türkiye Selçuklularına yenilmiştir.
+
+Bu savaşın Anadolu açısından en önemli sonucu aşağıdakilerden hangisidir?
+
+A) Haçlı Seferleri'nin başlaması
+B) Büyük Selçuklu Devleti'nin kurulması
+C) Abbasi halifeliğinin Kahire'ye taşınması
+D) Anadolu'nun kapılarının Türklere açılması
+E) Türkiye Selçukluları ile Moğollar arasındaki tampon bölgenin ortadan kalkması
+---
+Harzemşahlar, Moğollar ile Türkiye Selçukluları arasında bir set işlevi görüyordu. Yassıçemen'deki yenilgiyle bu tampon ortadan kalkmış ve Moğol tehlikesi doğrudan Anadolu'ya yönelmiştir. A ve D Malazgirt'le ilişkili gelişmelerdir; B Dandanakan'ın sonucudur; C ise Memlüklerle ilgilidir ve Yassıçemen'den sonra, 1260'larda gerçekleşmiştir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Harzemşah ve atabeylik sorularında Otrar Olayı'nı Moğol istilasıyla, Yassıçemen'i tampon bölgenin kalkmasıyla, Zengileri Haçlılarla mücadeleyle ilişkilendirin; Eyyubilerin Türk olmadığını unutmayın.
 
 ## 8. Türk-İslam Devletlerinde Devlet Teşkilatı
 
@@ -386,7 +461,7 @@ Türk-İslam devletlerinde **şer'i hukuk** (İslam hukuku) ile **örfi hukuk** 
 
 Başlıca vergiler: Müslüman çiftçinin ürününden alınan **öşür** (onda bir), gayrimüslimlerin topraklarından alınan **haraç**, askerlik yapmayan gayrimüslim erkeklerden alınan **cizye**.
 
-:::ornek Örnek 4 — Kavram eşleştirme
+:::ornek Örnek 7 — Kavram eşleştirme
 Selçuklu Devleti'nde devlet kurumlarını ve görevlilerin işlerini denetleyen divan aşağıdakilerden hangisidir?
 
 A) Divan-ı Arz
@@ -397,6 +472,8 @@ E) Divan-ı Mezalim
 ---
 Denetim görevi **Divan-ı İşraf**'a aittir; başında Müşrif-i Memalik bulunur. Divan-ı Arz ordu, Divan-ı İstifa maliye, Divan-ı İnşa yazışmalar ile ilgilidir. Divan-ı Mezalim ise bir divan şubesi değil, halkın şikâyetlerinin hükümdar başkanlığında karara bağlandığı yüksek mahkemedir. İpucu: "işraf" kelimesi Arapçada "yukarıdan bakma, gözetme" anlamı taşır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Teşkilat sorularında divanların adlarını görevleriyle eşleştirin (İnşa-yazışma, İstifa-maliye, İşraf-denetim, Arz-ordu); süreklilik-değişim sorularında kurultayın Büyük Divan'a, iktanın tımara dönüştüğünü hatırlayın.
 
 ## 9. Bilim, Kültür ve Sanat
 
@@ -424,7 +501,7 @@ Türk-İslam edebiyatında üç dil birlikte kullanılmıştır: **Arapça** bil
 - **Kümbet ve türbeler:** Göçebe Türklerin çadır biçiminden etkilendiği düşünülen anıt mezarlar; Merv'deki **Sultan Sencer Türbesi** Büyük Selçuklu mimarisinin önemli örneklerindendir.
 - **Süsleme:** Tuğla işçiliği, alçı süsleme ve geometrik desenler yaygınlaştı.
 
-:::ornek Örnek 5 — Süreklilik ve değişim
+:::ornek Örnek 8 — Süreklilik ve değişim
 Büyük Selçuklu Devleti'nde devlet işlerinin görüşüldüğü Büyük Divan'a hükümdar adına vezir başkanlık etmiş; ülke hanedan üyelerinin ortak malı kabul edilerek şehzadeler melik unvanıyla eyaletlere gönderilmiştir.
 
 Bu bilgiler aşağıdakilerden hangisine **kanıt olarak gösterilebilir?**
@@ -438,11 +515,13 @@ E) Selçukluların Moğol devlet geleneğini benimsediğine
 Büyük Divan, eski kurultay geleneğinin devamı sayılır; ancak vezirin başkanlık etmesi İslam ve İran devlet geleneğinden gelen bir yeniliktir. Ülkenin hanedanın ortak malı sayılması ise doğrudan İslamiyet öncesi Türk anlayışıdır. Bu ikisi birlikte, eski geleneklerin yeni kurumlarla **birlikte yaşatıldığını** gösterir. A tam tersini söyler. C yanlıştır, çünkü ortak mal anlayışı bölünmelere yol açmıştır. D'deki yargı metinden çıkmaz; vezir hükümdar **adına** başkanlık eder. E ise kronolojik olarak imkânsızdır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Öncüllü soru
+:::ornek Örnek 9 — Öncüllü soru
 İlk Türk-İslam devletleriyle ilgili aşağıdaki yargılardan hangileri doğrudur?
 
 I. Gazneliler Hindistan'da İslamiyetin yayılmasını sağlamıştır.
+
 II. Karahanlılar Türkçeyi resmî dil olarak kullanmıştır.
+
 III. Büyük Selçuklular Bizans ile ilk kez Malazgirt'te savaşmıştır.
 
 A) Yalnız I
@@ -453,6 +532,8 @@ E) I, II ve III
 ---
 I doğrudur: Gazneli Mahmut'un 17 Hindistan seferi bölgede İslamiyeti yaymıştır. II doğrudur: Karahanlılar Türkçeyi resmî dil olarak kullanan ilk Türk-İslam devletidir. III yanlıştır: Türklerle Bizans arasındaki **ilk** savaş 1048'deki **Pasinler** Savaşı'dır; Malazgirt (1071) ilk değil, en sonuç doğurucu savaştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bilgin sorularında ayırt edici bilgiye odaklanın: Harezmi cebir ve algoritma, Farabi Muallim-i Sani, İbn-i Sina El-Kanun, Biruni Hindistan incelemesi, Ömer Hayyam Celali takvimi.
 
 ## 10. Özet Tablo: İlk Türk-İslam Devletleri
 
@@ -485,6 +566,8 @@ I doğrudur: Gazneli Mahmut'un 17 Hindistan seferi bölgede İslamiyeti yaymış
 Divanlar için kısa yol: **İnşa = yazışma (Tuğrai)**, **İstifa = maliye (Müstevfi)**, **İşraf = denetim (Müşrif)**, **Arz = ordu (Arız)**.
 :::
 
+**Sınav ipucu:** Tablodaki "ilk"leri bir devlete ve bir gerekçeye bağlayarak tekrar edin; sınavda aynı devletin iki farklı "ilk"i (ör. Karahanlıların ilk Türk-İslam devleti olması ve Türkçeyi resmî dil yapması) birlikte sorulabilir.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -495,7 +578,7 @@ Divanlar için kısa yol: **İnşa = yazışma (Tuğrai)**, **İstifa = maliye (
 4. **Süreklilik-değişim yorumu:** Bir uygulama verilir ve bunun eski Türk geleneğinin devamı mı yoksa İslam etkisiyle gelen bir yenilik mi olduğu sorulur. Kurultay → Büyük Divan, ortak mal anlayışı → taht kavgaları, ikta → tımar bağlantılarını hazır tutun.
 5. **Neden-sonuç ve kronoloji:** Talas'ın, Malazgirt'in, Katvan'ın sonuçları; Nesa → Dandanakan → Pasinler → Bağdat → Malazgirt sıralaması.
 
-:::ornek Örnek 7 — Yorum
+:::ornek Örnek 10 — Yorum
 Türk-İslam devletlerinde ikta sistemi uygulanırken toprağın mülkiyeti devlette kalmış, ikta sahiplerine yalnızca toprağın vergi gelirini kullanma hakkı verilmiştir.
 
 Bu uygulamanın temel amacı aşağıdakilerden hangisidir?
@@ -514,6 +597,8 @@ Mülkiyetin devlette kalması, ikta sahibinin toprağı kendi malı gibi kullana
 - Dört devlet için (Karahanlı, Gazneli, Büyük Selçuklu, Harzemşah) "kuruluş – en parlak dönem – kültürel özellik – yıkılış" tablosunu kendiniz doldurun.
 - Büyük Selçuklu sultanlarını **Tuğrul → Alparslan → Melikşah → (Berkyaruk) → Sencer** sırasıyla bir zaman şeridine yerleştirin ve her birine iki olay bağlayın.
 - Divanlar ve hükümdarlık alametleri, Osmanlı teşkilatı konusunda yeniden karşınıza çıkacaktır. Bu konuda kavramları iyi öğrenirseniz Osmanlı'daki karşılıklarını (Divan-ı Hümayun, nişancı, defterdar, kazasker, tımar) kolayca eşleştirirsiniz.
+
+**Sınav ipucu:** Kronoloji sorularında önce kesin bildiğiniz ilk ve son olayı yerleştirin, sonra aradakileri hükümdar dönemlerine göre sıralayın; öncüllü sorularda "ilk" ifadesini taşıyan yargıyı ayrıca kontrol edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Tarih Dersi Öğretim Programı'nın Türklerin İslamiyeti kabulü ve ilk Türk-İslam devletlerine ilişkin kazanımları ile KPSS Genel Kültür–Tarih kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Karahanlıların kuruluş tarihi ve kurucusu, Gaznelilerin kuruluş yılı ve bazı hükümdarların saltanat yılları kaynaklara göre farklılık gösterebilir; sınavlarda yaygın kabul gören tarihler kullanılmıştır.

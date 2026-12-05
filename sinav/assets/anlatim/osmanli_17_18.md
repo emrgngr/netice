@@ -17,6 +17,22 @@ Bununla birlikte günümüz tarihçiliği, bu dönemi yalnızca bir çöküş ol
 
 Bu dönemi kavramak için üç temel soruya cevap aramak yeterlidir: Devlet **neden** zorlandı? Bu zorlanmaya **nasıl** tepki verdi (ıslahatlar)? Dış politikada **ne kaybetti, neyi korudu** (antlaşmalar)?
 
+:::ornek Örnek 1 — yorum/çıkarım
+Günümüz tarih yazımında XVII. ve XVIII. yüzyıl Osmanlı tarihi, yalnızca bir "duraklama ve gerileme" süreci olarak değil; tımarın yerini iltizam ve malikânenin alması, Babıâli bürokrasisinin güçlenmesi ve taşrada ayanların yükselmesi gibi değişimlerin yaşandığı bir dönem olarak da ele alınmaktadır.
+
+Bu yaklaşıma göre aşağıdaki yargılardan hangisine **ulaşılabilir**?
+
+A) Osmanlı Devleti bu dönemde kurumlarını değişen koşullara uyum sağlayacak biçimde dönüştürmüştür.
+B) Osmanlı Devleti bu dönemde hiçbir toprak kaybına uğramamıştır.
+C) Tımar sistemi XVIII. yüzyılda eski gücüne kavuşmuştur.
+D) Duraklama ve gerileme kavramları sınavlarda artık hiç kullanılmamaktadır.
+E) Ayanların yükselişi merkezî otoriteyi güçlendirmiştir.
+---
+Metin, dönemi bir çöküşten çok kurumların dönüşümü olarak görmeyi önerir; A bu yaklaşımın özüdür. B yanlıştır; Karlofça ve Küçük Kaynarca gibi antlaşmalarla büyük kayıplar yaşanmıştır. C metinle çelişir; tımarın yerini iltizam ve malikâne almıştır. D yanlıştır; geleneksel dönemlendirme sınavlarda hâlâ bilinmelidir. E de yanlıştır; ayanlar taşrada merkezin yerini almaya başlamıştır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Soru metninde "duraklama-gerileme" ya da "değişen dünya dengeleri" ifadelerinden hangisi geçerse geçsin aynı dönemden söz edildiğini unutmayın; 1579–1699 ve 1699–1792 sınırlarını bilin.
+
 ## 2. Duraklamanın Nedenleri
 
 ### İç nedenler
@@ -47,7 +63,7 @@ Bu dönemi kavramak için üç temel soruya cevap aramak yeterlidir: Devlet **ne
 - **Avrupa'nın güçlenmesi:** Rönesans, Reform ve Bilimsel Devrim'le Avrupa'nın bilim, teknik ve devlet örgütlenmesinde ilerlemesi; merkezî monarşilerin güçlenmesi.
 - **Yeni rakipler:** Avusturya'nın güçlenmesi ve XVIII. yüzyılda **Rusya**'nın Deli Petro döneminde (I. Petro) modernleşerek sıcak denizlere inme politikası izlemesi.
 
-:::ornek Örnek 1 — Neden ayırt etme
+:::ornek Örnek 2 — Neden ayırt etme
 Aşağıdakilerden hangisi Osmanlı Devleti'nin XVII. yüzyılda zorlanmasının **dış** nedenlerinden biridir?
 
 A) Kafes usulünün uygulanması
@@ -58,6 +74,8 @@ E) Tımar topraklarının iltizama verilmesi
 ---
 Coğrafi Keşifler, Osmanlı'nın denetimi dışında, Avrupa'da başlayan bir gelişmedir ve ticaret yollarının okyanuslara kaymasıyla Osmanlı gelirlerini azaltmıştır; bu nedenle **dış** nedendir. A (yönetim), B (ordu), D (eğitim) ve E (toprak düzeni) seçeneklerindeki sorunlar ise devletin kendi kurumlarındaki bozulmayla ilgili **iç** nedenlerdir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** İç-dış neden ayrımında ölçütü kullanın: Devletin kendi kurumlarındaki bozulma (kafes usulü, devşirme, tımar, medrese) iç neden; Osmanlı'nın denetimi dışında gelişen olaylar (Coğrafi Keşifler, Fiyat Devrimi, Avrupa'nın güçlenmesi) dış nedendir.
 
 ## 3. XVII. Yüzyıl İsyanları
 
@@ -92,6 +110,26 @@ Eyaletlerdeki yöneticilerin (beylerbeyi, paşa) merkeze karşı başkaldırıla
 Celali isyanlarını **milliyetçilik** temelli isyanlarla karıştırmayın. Celali isyanları ekonomik ve sosyal nedenlidir; ayrılıkçı bir ulus devlet kurma amacı taşımaz. Milliyetçilik akımıyla çıkan ilk isyan XIX. yüzyıldaki **Sırp İsyanı**dır. Ayrıca XVII. yüzyıl isyanlarının hiçbiri devlet yapısını değiştirmek ya da anayasal düzen kurmak amacı taşımamıştır.
 :::
 
+:::ornek Örnek 3 — öncüllü
+Aşağıdakilerden hangileri Celali isyanlarının **sonuçları** arasında gösterilebilir?
+
+I. Anadolu'da tarımsal üretimin ve güvenliğin bozulması
+
+II. Köylülerin topraklarını terk ederek daha güvenli bölgelere kaçması
+
+III. Milliyetçilik akımının etkisiyle bağımsız devletlerin kurulması
+
+A) Yalnız I
+B) Yalnız III
+C) I ve III
+D) I ve II
+E) I, II ve III
+---
+Celali isyanları Anadolu'da üretimi ve güvenliği bozmuş (I), köylülerin topraklarını terk ettiği ve kaynaklarda "Büyük Kaçgun" olarak anılan bir göç hareketine yol açmıştır (II). Celali isyanları ise ekonomik ve sosyal nedenlidir; milliyetçilik temelli değildir ve bağımsız devlet kurulmasıyla sonuçlanmamıştır (III). **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** İsyan sorularında üç grubu ayırın: İstanbul isyanları (yeniçeri), Celali isyanları (ekonomik-sosyal, Anadolu), eyalet isyanları (Abaza Mehmet Paşa). Hiçbiri milliyetçilik temelli değildir.
+
 ## 4. XVII. Yüzyıl Islahatları
 
 ### Islahatçılar ve uygulamaları
@@ -124,6 +162,8 @@ Layihaların ortak yönü, kurtuluşu **eski güçlü dönemin düzenine (Kanuni
 3. Islahatlar **kişilere bağlıdır**; uygulayan kişi ortadan kalkınca etkisini yitirmiştir.
 4. **Sert yöntemlere** (baskı, idam, cezalandırma) dayanır; sorunların kaynağına değil, görünen sonuçlarına yöneliktir.
 5. Köklü ve kalıcı değildir.
+
+**Sınav ipucu:** XVII. yüzyıl ıslahatları "eski düzene dönüş", "sert yöntem", "kişiye bağlılık" ve "Batı'nın örnek alınmaması" ifadeleriyle tanımlanır; Tarhuncu'nun denk bütçesi ve Köprülü'nün şartları sık sorulur.
 
 ## 5. XVII. Yüzyıl Siyasi Olayları ve Antlaşmalar
 
@@ -172,10 +212,13 @@ Rusya ile ayrıca imzalanan **İstanbul Antlaşması** (1700) ile **Azak Kalesi*
 
 Karlofça'nın sonuçları şöyle özetlenebilir: Osmanlı **Orta Avrupa'dan çekilme** sürecine girdi; dış politikada **saldırı yerine savunma** dönemi başladı ve temel hedef **kaybedilen toprakları geri almak** oldu; Avrupa'nın üstünlüğü fark edilmeye başlandı ve bu durum XVIII. yüzyılda Batı'yı örnek alan ıslahatların zeminini hazırladı.
 
-:::ornek Örnek 2 — Kronoloji
+:::ornek Örnek 4 — Kronoloji
 I. Kasr-ı Şirin Antlaşması
+
 II. Zitvatorok Antlaşması
+
 III. Karlofça Antlaşması
+
 IV. Bucaş Antlaşması
 
 Yukarıdaki antlaşmaların imzalanma sırası aşağıdakilerden hangisidir?
@@ -188,6 +231,8 @@ E) IV – II – I – III
 ---
 Zitvatorok 1606, Kasr-ı Şirin 1639, Bucaş 1672, Karlofça 1699 yılında imzalanmıştır. Doğru sıra **II – I – IV – III**'tür. Kronoloji sorularında yalnızca yılları ezberlemek yerine olayları padişahlara bağlamak işinizi kolaylaştırır: Zitvatorok (I. Ahmet), Kasr-ı Şirin (IV. Murat), Bucaş (IV. Mehmet, Köprülüler dönemi), Karlofça (II. Mustafa, Kutsal İttifak savaşlarının sonu). **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** XVII. yüzyıl antlaşmalarını "ilk" ve "en geniş" ifadeleriyle eşleştirin: Zitvatorok eşitlik, Kasr-ı Şirin bugünkü İran sınırı, Bucaş batıda en geniş sınır, Bahçesaray Rusya ile ilk antlaşma, Karlofça ilk büyük toprak kaybı.
 
 ## 6. XVIII. Yüzyıl: Kayıpları Geri Alma Çabası
 
@@ -251,7 +296,7 @@ Savaş, I. Abdülhamit'in tahta çıkışından kısa süre sonra **Küçük Kay
 
 Küçük Kaynarca'nın uzun vadeli sonuçları çok önemlidir: Karadeniz bir Türk gölü olmaktan çıktı; Rusya'nın Balkan ve Boğazlar politikasının hukuki zemini oluştu; XIX. yüzyılın **Doğu Sorunu**'nun temelleri atıldı.
 
-:::ornek Örnek 3 — Antlaşma yorumlama
+:::ornek Örnek 5 — Antlaşma yorumlama
 Küçük Kaynarca Antlaşması'nda Kırım'ın bağımsız olmasına karşın Kırım halkının dinî bakımdan Osmanlı halifesine bağlı kalacağı kabul edilmiştir.
 
 Bu hüküm aşağıdakilerden hangisinin **ilk örneğidir**?
@@ -281,6 +326,20 @@ Osmanlı, siyasi olarak kaybettiği Kırım üzerindeki etkisini **halifelik sı
 
 XVIII. yüzyılın sonlarından itibaren Osmanlı, artık tek başına büyük devletlere karşı koyamayacağını anlamış ve **Avrupa devletleri arasındaki çıkar çatışmalarından yararlanarak** toprak bütünlüğünü korumaya çalışmıştır. Buna **denge politikası** denir. 1790'da Prusya ile yapılan ittifak, Mısır'ın işgalinde İngiltere ve Rusya ile kurulan ittifak bu politikanın örnekleridir. Denge politikası XIX. yüzyılda Osmanlı dış politikasının temel aracı olacaktır.
 
+:::ornek Örnek 6 — olumsuz kök
+Aşağıdakilerden hangisi **Lale Devri**'nde gerçekleştirilen yeniliklerden biri **değildir**?
+
+A) Avrupa başkentlerinde daimî elçiliklerin açılması
+B) İbrahim Müteferrika ve Said Efendi'nin girişimiyle matbaanın kurulması
+C) Yalova'da kâğıt fabrikasının kurulması
+D) İstanbul'daki yangınlarla mücadele için Tulumbacı Ocağı'nın kurulması
+E) Doğu ve Batı eserlerinin çevrilmesi için tercüme heyetinin oluşturulması
+---
+Lale Devri'nde Avrupa'ya yalnızca **geçici** elçiler gönderilmiştir; daimî elçilikler ilk kez III. Selim döneminde açılmıştır. B, C, D ve E ise III. Ahmet ve Nevşehirli Damat İbrahim Paşa döneminin yenilikleridir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** XVIII. yüzyıl sorularında her padişahı "imza yenilik" ve antlaşmasıyla eşleştirin; Küçük Kaynarca'nın ilk savaş tazminatı, ilk Müslüman toprak kaybı ve halifeliğin siyasi araç olarak kullanılması hükümlerini mutlaka bilin.
+
 ## 7. XVIII. Yüzyılda Ekonomi ve Taşrada Dönüşüm
 
 XVIII. yüzyılda savaş masraflarının artması ve tımar gelirlerinin azalması, hazineyi sürekli nakit arayışına itti. Bu süreçte uygulanan başlıca mali yöntemler:
@@ -291,6 +350,34 @@ XVIII. yüzyılda savaş masraflarının artması ve tımar gelirlerinin azalmas
 - **Tağşiş:** Paranın değerli maden oranının düşürülmesi.
 
 Bu uygulamaların önemli bir sonucu, taşrada **ayan** denilen yerel güç sahiplerinin yükselmesidir. Ayanlar, vergi toplama haklarını üstlenerek, yerel güvenliği sağlayarak ve kendi silahlı kuvvetlerini oluşturarak taşrada merkezin yerini almaya başladılar. Devlet, savaşlarda asker ve kaynak bulmak için ayanlara giderek daha fazla bağımlı hâle geldi. Bu süreç, XIX. yüzyılın başında **Sened-i İttifak** (1808) ile sonuçlanacaktır.
+
+:::ornek Örnek 7 — kavram eşleştirme
+XVIII. yüzyılda hazinenin nakit ihtiyacını karşılamak için başvurulan mali yöntemler ve açıklamaları aşağıda verilmiştir.
+
+I. İltizam
+
+II. Malikâne
+
+III. Esham
+
+a. Vergi gelirlerine dayanarak halka satılan devlet tahvilleri
+
+b. Vergi toplama hakkının peşin bedel karşılığında bir kişiye ömür boyu verilmesi
+
+c. Vergi toplama hakkının kısa süreli olarak açık artırmayla verilmesi
+
+Kavramlarla açıklamaların doğru eşleştirilmesi hangisidir?
+
+A) I-a, II-b, III-c
+B) I-b, II-c, III-a
+C) I-c, II-a, III-b
+D) I-c, II-b, III-a
+E) I-b, II-a, III-c
+---
+İltizam vergi toplama hakkının kısa süreli olarak açık artırmayla verilmesidir (I-c). Malikâne bu hakkın ömür boyu verilmesidir (II-b). Esham ise halka satılan devlet tahvilleridir ve iç borçlanmanın ilk örneklerindendir (III-a). B seçeneği iltizam ile malikâneyi karıştırır; ikisini ayıran ölçüt hakkın süresidir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Mali yöntem sorularında hakkın süresine ve ödeme biçimine bakın: kısa süre iltizam, ömür boyu malikâne, halka satılan tahvil esham. Bu uygulamaların taşradaki sonucu ayanların yükselişidir.
 
 ## 8. III. Selim ve Nizam-ı Cedit
 
@@ -317,12 +404,15 @@ Mısır'ın işgali, Osmanlı'nın denge politikasının ilk büyük sınavı ol
 
 Nizam-ı Cedit'in yaygınlaştırılması girişimleri, yeniçerilerin ve yenileşmeden çıkarı zedelenen çevrelerin tepkisini çekti. **1807**'de **Kabakçı Mustafa** önderliğinde çıkan isyanda Nizam-ı Cedit ordusu dağıtıldı, ıslahatlar durduruldu ve **III. Selim tahttan indirildi**. Ardından IV. Mustafa tahta çıktı. Rusçuk ayanı **Alemdar Mustafa Paşa**, III. Selim'i yeniden tahta çıkarmak amacıyla İstanbul'a yürüdü; ancak III. Selim öldürüldü ve **II. Mahmut** tahta geçirildi (bu gelişmeler XIX. yüzyıl konusunun başlangıcıdır).
 
-:::ornek Örnek 4 — Dönem ayırt etme
+:::ornek Örnek 8 — Dönem ayırt etme
 Aşağıdakilerden hangileri III. Selim döneminde gerçekleşmiştir?
 
 I. Nizam-ı Cedit ordusunun kurulması
+
 II. Avrupa başkentlerinde daimî elçiliklerin açılması
+
 III. İlk Türk matbaasının kurulması
+
 IV. Mühendishane-i Berr-i Hümayun'un açılması
 
 A) I ve II
@@ -333,6 +423,8 @@ E) I, II, III ve IV
 ---
 Nizam-ı Cedit ordusu, daimî elçilikler ve Mühendishane-i Berr-i Hümayun (1795) III. Selim dönemine aittir. İlk Türk matbaası ise **Lale Devri**'nde (III. Ahmet) kurulmuştur. III'ü içeren B, D ve E yanlıştır; IV'ü dışarıda bırakan A eksiktir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** III. Selim sorularında Nizam-ı Cedit ordusu, İrad-ı Cedit hazinesi, daimî elçilikler ve Mühendishane-i Berr-i Hümayun birlikte sorulur; matbaayı ve geçici elçilikleri bu döneme bağlayan seçenekler yanlıştır.
 
 ## 9. XVII. ve XVIII. Yüzyıl Islahatlarının Karşılaştırılması
 
@@ -347,7 +439,7 @@ Nizam-ı Cedit ordusu, daimî elçilikler ve Mühendishane-i Berr-i Hümayun (17
 
 XVIII. yüzyıl ıslahatlarının başarısızlığının başlıca nedenleri şunlardır: Yeniçeri Ocağı'nın ve yeniliklerden çıkarı zedelenen çevrelerin direnişi; ıslahatların halkın geniş kesimlerine anlatılamaması; ekonomik kaynak yetersizliği; ıslahatları sürdürecek yetişmiş insan gücünün eksikliği.
 
-:::ornek Örnek 5 — Karşılaştırma
+:::ornek Örnek 9 — Karşılaştırma
 XVIII. yüzyıl Osmanlı ıslahatlarını XVII. yüzyıl ıslahatlarından ayıran **en önemli** özellik aşağıdakilerden hangisidir?
 
 A) Devletin bozulma nedenlerinin araştırılması
@@ -358,6 +450,8 @@ E) Askerî alanda düzenlemeler yapılması
 ---
 Her iki yüzyılın ıslahatlarında da bozulmanın nedenleri araştırılmış (A: XVII. yüzyılda Koçi Bey Risalesi, XVIII. yüzyılda III. Selim'in layihaları), merkezî otorite güçlendirilmek istenmiş (B), padişahlar öncülük etmiş (D: IV. Murat, III. Selim) ve askerî alanda düzenlemeler yapılmıştır (E). Bunlar ortak özelliklerdir. İki dönemi ayıran temel fark, XVIII. yüzyılda **Avrupa'nın üstünlüğünün kabul edilmesi ve Batı'nın örnek alınmasıdır.** **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Karşılaştırma sorularında iki dönemin ortak yönlerini (bozulma nedenlerinin araştırılması, padişah öncülüğü, askerî düzenlemeler) eleyin; temel fark XVIII. yüzyılda Batı'nın örnek alınmasıdır.
 
 ## 10. Özet Tablo: Antlaşmalar
 
@@ -384,6 +478,8 @@ Her iki yüzyılın ıslahatlarında da bozulmanın nedenleri araştırılmış 
 **"İlk"ler ve "son"lar:** İlk büyük toprak kaybı **Karlofça** • İlk savaş tazminatı ve ilk Müslüman toprak kaybı **Küçük Kaynarca** • Batı'da son kazanç **Belgrad** • Avusturya ile son savaş **Ziştovi** • Rusya ile ilk antlaşma **Bahçesaray** • Batıda en geniş sınır **Bucaş**, doğuda **Ferhat Paşa** • Bugünkü İran sınırı **Kasr-ı Şirin** • İlk denk bütçe **Tarhuncu** • İlk matbaa **Müteferrika (Lale Devri)** • İlk daimî elçilik **III. Selim** • Kapitülasyonların sürekli olması **1740**.
 :::
 
+**Sınav ipucu:** Tablodaki antlaşmaları taraf devlete göre gruplayarak tekrar edin; toprak kayıplarının yönünün XVIII. yüzyılda batıdan kuzeye kaydığını ve asıl rakibin Rusya olduğunu görmek yorum sorularını kolaylaştırır.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -394,7 +490,7 @@ Her iki yüzyılın ıslahatlarında da bozulmanın nedenleri araştırılmış 
 4. **Karşılaştırma:** XVII. ve XVIII. yüzyıl ıslahatlarının farkı; "söylenemez" ya da "ortak özellik değildir" kalıplarına dikkat edin.
 5. **Kronoloji:** Antlaşmaları ya da olayları sıralama. Olayları padişahlara bağlayarak çalışmak en etkili yoldur.
 
-:::ornek Örnek 6 — Neden-sonuç
+:::ornek Örnek 10 — Neden-sonuç
 XVII. yüzyılda tımar topraklarının hak etmeyenlere verilmesi ve iltizama dönüştürülmesi yaygınlaşmıştır.
 
 Bu durumun doğrudan sonuçları arasında aşağıdakilerden hangisi **gösterilemez**?
@@ -413,6 +509,8 @@ Tımar sisteminin bozulması eyalet askerlerini azaltmış (A), ordu maaşlı as
 - Bir **zaman şeridi** çizin: Üst tarafa padişahları (I. Ahmet → II. Osman → IV. Murat → İbrahim → IV. Mehmet → II. Mustafa → III. Ahmet → I. Mahmut → III. Mustafa → I. Abdülhamit → III. Selim), alt tarafa antlaşmaları ve yenilikleri yazın.
 - Haritada çalışın: Karlofça'da kaybedilen yerleri (Macaristan, Erdel, Mora, Podolya), Küçük Kaynarca ve Yaş ile Karadeniz'in kuzeyindeki kayıpları işaretleyin. Toprak kayıplarının **batıdan kuzeye** doğru yön değiştirdiğini, XVIII. yüzyılın asıl rakibinin **Rusya** olduğunu görün.
 - Bu konu, XIX. yüzyılın anlaşılması için temeldir: Ayanların yükselişi Sened-i İttifak'ı, yeniçerinin direnci 1826'yı, Küçük Kaynarca'daki Ortodoks hükmü Kırım Savaşı'nı, sürekli kapitülasyonlar Balta Limanı'nı hazırlar.
+
+**Sınav ipucu:** "Gösterilemez" köklü neden-sonuç sorularında seçeneklerdeki olayın dönemini kontrol edin; farklı bir döneme ya da alana ait gelişme genellikle doğru cevaptır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB Ortaöğretim Tarih Dersi Öğretim Programı'nın XVII. ve XVIII. yüzyıl Osmanlı siyaseti, ekonomisi ve ıslahatlarıyla ilgili kazanımları ve KPSS Genel Kültür–Tarih kapsamı esas alınarak, alandaki genel kabul görmüş akademik bilgiler doğrultusunda özgün olarak hazırlanmıştır. Dönemlendirme (duraklama, gerileme, dönüşüm) ve bazı olayların değerlendirilmesi (ör. Prut'un sonuçları, Küçük Kaynarca'daki Ortodoks hükmünün kapsamı) tarihçiler arasında farklı biçimlerde yorumlanmaktadır.
