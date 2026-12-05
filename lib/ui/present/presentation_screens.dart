@@ -130,6 +130,8 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
         final store = StoreScope.of(context);
         final tier = AiUsage.tierOf(store);
         final usage = AiUsage.instance;
+        await usage.load();
+        if (!mounted) return;
         if (!usage.consent) {
           final ok = await showDialog<bool>(
             context: context,
