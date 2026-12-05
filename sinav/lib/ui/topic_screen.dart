@@ -6,7 +6,9 @@ import '../core/content.dart';
 import '../core/mevzuat.dart';
 import '../core/mevzuat_kaynak.dart';
 import '../core/models.dart';
+import '../core/lesson.dart';
 import 'hap_screen.dart';
+import 'lesson_view.dart';
 import 'library_screen.dart';
 import 'mevzuat_screen.dart';
 import 'quiz_screen.dart';
@@ -15,13 +17,38 @@ import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 
-/// Konu özeti: kısa bölümler + "Sınavda çıkar" kutusu + hap bilgi ve test.
-class TopicScreen extends StatelessWidget {
+/// Konu: ayrıntılı anlatım (varsa) ya da kısa özet + "Sınavda çıkar" kutusu + hap bilgi ve test.
+class TopicScreen extends StatefulWidget {
   final Topic topic;
   const TopicScreen({super.key, required this.topic});
 
   @override
+  State<TopicScreen> createState() => _TopicScreenState();
+}
+
+class _TopicScreenState extends State<TopicScreen> {
+  Lesson? _lesson;
+  bool _loaded = false;
+  bool _short = false; // kısa özet görünümü
+
+  Topic get topic => widget.topic;
+
+  @override
+  void initState() {
+    super.initState();
+    Lesson.load(topic.id).then((l) {
+      if (!mounted) return;
+      setState(() {
+        _lesson = l;
+        _loaded = true;
+      });
+    });
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final lesson = _lesson;
+    final full = lesson != null && !_short;
     final p = ProgressScope.of(context);
     final c = context.c;
     final s = Content.subjectOfTopic(topic.id);
@@ -37,7 +64,7 @@ class TopicScreen extends StatelessWidget {
         Text(topic.title, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: c.ink, height: 1.2)),
         const SizedBox(height: 8),
         Wrap(spacing: 8, runSpacing: 8, children: [
-          Pill(tr('{0} dk okuma', [topic.minutes]), icon: Icons.schedule_rounded),
+          Pill(tr('{0} dk okuma', [full ? lesson.minutes : topic.minutes]), icon: Icons.schedule_rounded),
           Pill(tr('{0} hap bilgi', [topic.haps.length]), icon: Icons.medication_outlined, bg: c.emSoft, fg: c.em),
           if (read) Pill(tr('Okundu'), icon: Icons.check_rounded, bg: c.emSoft, fg: c.em),
         ]),
@@ -45,13 +72,35 @@ class TopicScreen extends StatelessWidget {
           const SizedBox(height: 10),
           Align(alignment: Alignment.centerLeft, child: MevzuatLinkChip(topicId: topic.id)),
         ],
+        if (lesson != null) ...[
+          const SizedBox(height: 16),
+          SegmentedButton<bool>(
+            segments: [
+              ButtonSegment(value: false, icon: const Icon(Icons.menu_book_rounded, size: 18), label: Text(tr('Konu anlatımı'))),
+              ButtonSegment(value: true, icon: const Icon(Icons.bolt_rounded, size: 18), label: Text(tr('Kısa özet'))),
+            ],
+            selected: {_short},
+            showSelectedIcon: false,
+            style: ButtonStyle(
+              foregroundColor: WidgetStateProperty.resolveWith((st) => st.contains(WidgetState.selected) ? (c.dark ? c.bg : Colors.white) : c.ink),
+              backgroundColor: WidgetStateProperty.resolveWith((st) => st.contains(WidgetState.selected) ? c.acc : Colors.transparent),
+            ),
+            onSelectionChanged: (v) => setState(() => _short = v.first),
+          ),
+        ],
         const SizedBox(height: 18),
-        for (final part in topic.summary) ...[
+        if (!_loaded)
+          const SizedBox(height: 4)
+        else if (full)
+          LessonView(lesson: lesson)
+        else
+          for (final part in topic.summary) ...[
           Text(part.heading, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: c.ink)),
           const SizedBox(height: 6),
           Text(part.body, style: TextStyle(fontSize: 15.5, height: p.lineHeight, color: c.ink.withValues(alpha: .88))),
           const SizedBox(height: 18),
         ],
+        if (full) const SizedBox(height: 8),
         Container(
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(
