@@ -1,0 +1,1544 @@
+{
+ "id": "japonca",
+ "name": "Japonca",
+ "color": "0xFF059669",
+ "topics": [
+  {
+   "id": "ja_gramer",
+   "title": "Gramer: partiküller, fiil biçimleri, sıfatlar",
+   "minutes": 6,
+   "summary": [
+    [
+     "Cümle yapısı ve yazı",
+     "Japonca özne-nesne-yüklem (SOV) dizilir; yüklem sondadır. Hiragana dil bilgisi eklerinde, katakana yabancı kelimelerde, kanji kök kelimelerde kullanılır. Bağlamdan anlaşılan özne çoğu zaman düşer."
+    ],
+    [
+     "Temel partiküller",
+     "は: konu (私は). が: özne, varlık ve bazı fiillerin nesnesi (日本語がわかる). を: nesne. に: saat, varış yeri, bulunma yeri, alıcı. で: eylem yeri, araç. へ: yön. の: iyelik. と: ile. から/まで: -den/-e kadar."
+    ],
+    [
+     "あります / います",
+     "Cansız varlıkların bulunması あります (本があります), canlılarınki います (子どもがいます) ile söylenir. Yer に ile verilir: 机の上に本があります."
+    ],
+    [
+     "Sıfatlar",
+     "い-sıfatlar: 寒い → 寒くない (olumsuz), 寒かった (geçmiş), 寒くなかった. な-sıfatlar isimden önce な alır (静かな部屋), cümle sonunda です/でした ile çekimlenir (静かでした)."
+    ],
+    [
+     "て biçimi kalıpları",
+     "～てください (lütfen ...), ～ています (süreklilik ya da durum: 降っています, 開いています), ～てもいいです (izin), ～てはいけません (yasak), ～ないでください (yapmayın), ～てから (-dıktan sonra/beri)."
+    ],
+    [
+     "Deneyim, yetenek, tavsiye",
+     "～たことがあります: deneyim. ～ことができます ya da potansiyel biçim (話せる): yetenek. ～た方がいい: tavsiye. ～ながら: aynı anda iki eylem."
+    ],
+    [
+     "Şart ve neden",
+     "～たら (olursa/olunca), ～ば (-se), ～と (her seferinde). Neden: ～から, ～ので. Zıtlık: ～のに, ～けれど/けど, ～ても (-se bile)."
+    ],
+    [
+     "Verme ve alma",
+     "あげる: konuşan başkasına verir. くれる: başkası konuşana verir. もらう: konuşan alır (友達に/から もらう). Saygılı biçimler: くださる, いただく."
+    ],
+    [
+     "Edilgen ve ettirgen",
+     "Edilgen ～られる/～れる: 先生にほめられました (öğretmen tarafından övüldüm). Ettirgen ～させる/～せる: 子どもに野菜を食べさせました (çocuğa sebze yedirdi)."
+    ],
+    [
+     "Karşılaştırma ve sınırlama",
+     "AはBより～: A, B'den daha ... . AはBほど～ない: A, B kadar ... değil. しか + olumsuz: sadece. ～ば～ほど: ne kadar ... o kadar."
+    ]
+   ],
+   "mustKnow": [
+    "は konu, が özne, を nesne, で eylem yeri, に zaman/varış/bulunma yeri.",
+    "あります cansız, います canlı varlık için.",
+    "い-sıfat geçmiş: 寒かった; な-sıfat isimden önce な alır.",
+    "～てはいけません yasak, ～てもいいです izin.",
+    "～たことがあります deneyim bildirir.",
+    "あげる/くれる/もらう verme-alma yönüne dikkat.",
+    "～られる edilgen, ～させる ettirgen.",
+    "しか her zaman olumsuz fiille kullanılır."
+   ],
+   "haps": [
+    {
+     "f": "あります ile います farkı?",
+     "b": "あります cansız varlıklar, います insan ve hayvanlar için.",
+     "hot": true
+    },
+    {
+     "f": "Yasak kalıbı?",
+     "b": "～てはいけません: ここで写真を撮ってはいけません.",
+     "hot": true
+    },
+    {
+     "f": "Deneyim nasıl anlatılır?",
+     "b": "た biçimi + ことがあります: 日本に行ったことがあります."
+    },
+    {
+     "f": "で ile に (yer) farkı?",
+     "b": "で eylemin yapıldığı yer, に bulunma yeri ve varış noktası."
+    },
+    {
+     "f": "しか nasıl kullanılır?",
+     "b": "Olumsuz fiille 'sadece': コーヒーしか飲みません."
+    },
+    {
+     "f": "開ける / 開く farkı?",
+     "b": "開ける geçişli (açmak), 開く geçişsiz (açılmak): ドアが開いています."
+    }
+   ],
+   "questions": [
+    {
+     "q": "私（わたし）は 学生（がくせい）----。",
+     "o": [
+      "です",
+      "あります",
+      "います",
+      "ます",
+      "ある"
+     ],
+     "a": 0,
+     "e": "İsim cümlesi kibar dilde です ile biter: 学生です (öğrenciyim).",
+     "l": 1
+    },
+    {
+     "q": "毎朝（まいあさ） 七時（しちじ）---- 起（お）きます。",
+     "o": [
+      "を",
+      "で",
+      "へ",
+      "が",
+      "に"
+     ],
+     "a": 4,
+     "e": "Belirli saat ve tarihler に ile işaretlenir: 七時に.",
+     "l": 1
+    },
+    {
+     "q": "図書館（としょかん）---- 本（ほん）を 読（よ）みます。",
+     "o": [
+      "を",
+      "と",
+      "で",
+      "に",
+      "へ"
+     ],
+     "a": 2,
+     "e": "Eylemin yapıldığı yer で ile gösterilir.",
+     "l": 1
+    },
+    {
+     "q": "日本（にほん）---- 行（い）きたいです。",
+     "o": [
+      "を",
+      "が",
+      "の",
+      "へ",
+      "で"
+     ],
+     "a": 3,
+     "e": "Hareketin yönü へ (ya da に) ile gösterilir: 日本へ行きたい.",
+     "l": 1
+    },
+    {
+     "q": "机（つくえ）の 上（うえ）に 本（ほん）が ----。",
+     "o": [
+      "いきます",
+      "あります",
+      "おります",
+      "います",
+      "します"
+     ],
+     "a": 1,
+     "e": "Cansız varlıkların bulunması あります, canlılarınki います ile söylenir.",
+     "l": 1
+    },
+    {
+     "q": "公園（こうえん）に 子（こ）どもが ----。",
+     "o": [
+      "ます",
+      "あります",
+      "です",
+      "あるです",
+      "います"
+     ],
+     "a": 4,
+     "e": "İnsan ve hayvan gibi canlıların bulunması います ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "昨日（きのう）は とても ---- です。",
+     "o": [
+      "寒かったでした",
+      "寒（さむ）かった",
+      "寒いだった",
+      "寒くない",
+      "寒いでした"
+     ],
+     "a": 1,
+     "e": "い-sıfatların geçmiş zamanı い düşürülüp かった eklenerek yapılır: 寒かったです.",
+     "l": 2
+    },
+    {
+     "q": "この 部屋（へや）は ---- 部屋です。",
+     "o": [
+      "静（しず）かな",
+      "静かの",
+      "静かに",
+      "静か",
+      "静かだ"
+     ],
+     "a": 0,
+     "e": "な-sıfatlar isimden önce な alır: 静かな部屋.",
+     "l": 2
+    },
+    {
+     "q": "窓（まど）を ---- ください。",
+     "o": [
+      "開けれ",
+      "開けます",
+      "開ける",
+      "開（あ）けて",
+      "開けた"
+     ],
+     "a": 3,
+     "e": "Rica kalıbı fiilin て biçimi + ください ile kurulur.",
+     "l": 2
+    },
+    {
+     "q": "ここで 写真（しゃしん）を ---- いけません。",
+     "o": [
+      "撮ったら",
+      "撮るは",
+      "撮（と）っては",
+      "撮りては",
+      "撮って"
+     ],
+     "a": 2,
+     "e": "Yasak ～てはいけません kalıbıyla söylenir: 撮ってはいけません.",
+     "l": 2
+    },
+    {
+     "q": "日本語（にほんご）を ---- ことが できます。",
+     "o": [
+      "話した",
+      "話し",
+      "話して",
+      "話（はな）す",
+      "話せる"
+     ],
+     "a": 3,
+     "e": "Yetenek kalıbı sözlük biçimi + ことができます ile kurulur.",
+     "l": 2
+    },
+    {
+     "q": "「Fuji Dağı'na tırmanmışlığım var」 anlamı için: 富士山（ふじさん）に ---- ことが あります。",
+     "o": [
+      "登（のぼ）った",
+      "登って",
+      "登り",
+      "登れ",
+      "登ろう"
+     ],
+     "a": 0,
+     "e": "Deneyim, fiilin た biçimi + ことがあります ile anlatılır.",
+     "l": 2
+    },
+    {
+     "q": "雨（あめ）が 降（ふ）っている ----、出（で）かけません。",
+     "o": [
+      "まで",
+      "だけ",
+      "から",
+      "より",
+      "ほど"
+     ],
+     "a": 2,
+     "e": "Neden bildiren bağlaç から (ya da ので) cümle sonundaki fiile eklenir.",
+     "l": 2
+    },
+    {
+     "q": "兄（あに）は 私 ---- 背（せ）が 高（たか）いです。",
+     "o": [
+      "ほど",
+      "より",
+      "から",
+      "まで",
+      "の"
+     ],
+     "a": 1,
+     "e": "Karşılaştırmada A は B より ... yapısı kullanılır: 私より高い.",
+     "l": 2
+    },
+    {
+     "q": "この 本は あの 本 ---- 面白（おもしろ）くないです。",
+     "o": [
+      "しか",
+      "まで",
+      "から",
+      "を",
+      "ほど"
+     ],
+     "a": 4,
+     "e": "A は B ほど ... ない yapısı 'A, B kadar ... değil' anlamı verir.",
+     "l": 3
+    },
+    {
+     "q": "私は 日本語 ---- わかります。",
+     "o": [
+      "へ",
+      "で",
+      "と",
+      "が",
+      "に"
+     ],
+     "a": 3,
+     "e": "わかる fiilinde anlaşılan şey が ile işaretlenir: 日本語がわかります.",
+     "l": 2
+    },
+    {
+     "q": "友達（ともだち）---- プレゼントを もらいました。",
+     "o": [
+      "へ",
+      "まで",
+      "から",
+      "で",
+      "を"
+     ],
+     "a": 2,
+     "e": "もらう fiilinde verenden alınan kaynak から (ya da に) ile gösterilir.",
+     "l": 2
+    },
+    {
+     "q": "私は 妹（いもうと）に 本を ----。",
+     "o": [
+      "くれました",
+      "あげました",
+      "なりました",
+      "ありました",
+      "くださいました"
+     ],
+     "a": 1,
+     "e": "Konuşan başkasına verdiğinde あげる kullanılır; くれる başkasının konuşana vermesidir.",
+     "l": 2
+    },
+    {
+     "q": "もし 時間（じかん）が ----、映画（えいが）を 見（み）ます。",
+     "o": [
+      "あった",
+      "あるし",
+      "あります",
+      "あって",
+      "あったら"
+     ],
+     "a": 4,
+     "e": "Şart ～たら ile kurulur: 時間があったら = vaktim olursa.",
+     "l": 2
+    },
+    {
+     "q": "もっと 勉強（べんきょう）---- 方（ほう）が いいですよ。",
+     "o": [
+      "した",
+      "して",
+      "しよう",
+      "し",
+      "しろ"
+     ],
+     "a": 0,
+     "e": "Tavsiye kalıbı fiilin た biçimi + 方がいい ile kurulur.",
+     "l": 3
+    },
+    {
+     "q": "電車（でんしゃ）の 中（なか）で 電話（でんわ）---- ください。",
+     "o": [
+      "しない",
+      "しませんで",
+      "しなくて",
+      "しないで",
+      "しなかった"
+     ],
+     "a": 3,
+     "e": "Olumsuz rica ～ないでください ile yapılır.",
+     "l": 2
+    },
+    {
+     "q": "私は 先生（せんせい）に ----。",
+     "o": [
+      "ほめましょう",
+      "ほめたいです",
+      "ほめられました",
+      "ほめました",
+      "ほめています"
+     ],
+     "a": 2,
+     "e": "Edilgen yapıda eylemi yapan に ile gösterilir, fiil ～られる alır: 先生にほめられました (öğretmen tarafından övüldüm).",
+     "l": 3
+    },
+    {
+     "q": "母（はは）は 子（こ）どもに 野菜（やさい）を ----。",
+     "o": [
+      "食べたがりました",
+      "食べました",
+      "食べています",
+      "食べにいきました",
+      "食（た）べさせました"
+     ],
+     "a": 4,
+     "e": "Ettirgen yapı ～させる ile kurulur; yaptırılan kişi に alır: 子どもに食べさせました.",
+     "l": 3
+    },
+    {
+     "q": "日本（にほん）に 来（き）て ---- 三年（さんねん）に なります。",
+     "o": [
+      "ので",
+      "から",
+      "だけ",
+      "ほど",
+      "まで"
+     ],
+     "a": 1,
+     "e": "～てから '...-dıktan beri/sonra' anlamı verir: 来てから三年.",
+     "l": 2
+    },
+    {
+     "q": "私は 毎日（まいにち） ジョギング ---- しています。",
+     "o": [
+      "を",
+      "で",
+      "が",
+      "に",
+      "へ"
+     ],
+     "a": 0,
+     "e": "する fiilinin nesnesi を ile işaretlenir: ジョギングをする.",
+     "l": 1
+    },
+    {
+     "q": "これは 私 ---- 本です。",
+     "o": [
+      "が",
+      "で",
+      "を",
+      "に",
+      "の"
+     ],
+     "a": 4,
+     "e": "İyelik の ile gösterilir: 私の本 (benim kitabım).",
+     "l": 1
+    },
+    {
+     "q": "「Sadece kahve içerim」 anlamı için: 私は コーヒー ---- 飲（の）みません。",
+     "o": [
+      "から",
+      "しか",
+      "ほど",
+      "まで",
+      "より"
+     ],
+     "a": 1,
+     "e": "しか + olumsuz fiil 'sadece' anlamı verir: コーヒーしか飲みません.",
+     "l": 2
+    },
+    {
+     "q": "今（いま）、雨（あめ）が ----。",
+     "o": [
+      "降りてます",
+      "降るでした",
+      "降（ふ）っています",
+      "降ってです",
+      "降るです"
+     ],
+     "a": 2,
+     "e": "Şu anda süren eylem ～ています ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "音楽（おんがく）を 聞（き）き ---- 勉強（べんきょう）します。",
+     "o": [
+      "たら",
+      "から",
+      "ので",
+      "ながら",
+      "ても"
+     ],
+     "a": 3,
+     "e": "Fiilin ます kökü + ながら iki eylemin aynı anda yapıldığını bildirir.",
+     "l": 2
+    },
+    {
+     "q": "ドアが ---- います。",
+     "o": [
+      "開（あ）いて",
+      "開け",
+      "開いた",
+      "開く",
+      "開けて"
+     ],
+     "a": 0,
+     "e": "Geçişsiz fiil + ています bir durumun sürdüğünü bildirir: ドアが開いています (kapı açık).",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "ja_kelime",
+   "title": "Kelime bilgisi, kanji ve kalıp ifadeler",
+   "minutes": 6,
+   "summary": [
+    [
+     "YDS'de kelime",
+     "Japonca YDS çeviri sorularından oluşur; kanjiyi okuyup anlamını tanımak ve kalıp ifadeleri bilmek doğru çeviriyi seçmenin temelidir."
+    ],
+    [
+     "Kanji ile kelime kurma",
+     "Ortak kanjiler anlam ipucu verir: 館 (bina) → 図書館 kütüphane, 博物館 müze, 映画館 sinema, 大使館 büyükelçilik, 体育館 spor salonu. 所 (yer) → 裁判所 mahkeme, 事務所 büro."
+    ],
+    [
+     "Hukuk ve güvenlik",
+     "警察 (polis), 軍隊 (ordu), 兵士 (asker), 法律 (kanun), 裁判所 (mahkeme), 弁護士 (avukat), 犯罪 (suç), 容疑者 (şüpheli), 逮捕 (tutuklama), 安全 (güvenlik), 危険/危ない (tehlike/tehlikeli), 国境 (sınır), 戦争 / 平和 (savaş / barış)."
+    ],
+    [
+     "Afet ve acil durum",
+     "地震 (deprem), 事故 (kaza), 火事 (yangın), 緊急 (acil), 避難 (tahliye). Bu kelimeler uyarı ve talimat cümlelerinde sık geçer."
+    ],
+    [
+     "Bağlaç ve zarflar",
+     "しかし (ancak), だから (bu yüzden), それから (ondan sonra), でも (ama). まだ + olumsuz (henüz), もう + olumlu (çoktan), ゆっくり (yavaşça), とても (çok), あまり + olumsuz (pek ... değil)."
+    ],
+    [
+     "Benzer okunuşlar",
+     "病院 byōin (hastane) ile 美容院 biyōin (kuaför) gibi uzun ve kısa ünlüler anlamı değiştirir. 高い hem 'pahalı' (zıttı 安い) hem 'yüksek' (zıttı 低い) demektir."
+    ],
+    [
+     "Sayma sözcükleri",
+     "人: kişi (一人 hitori, 二人 futari, 三人 sannin). つ: genel nesne (一つ, 二つ). 枚: yassı nesneler. 本: uzun nesneler. 台: makine ve araçlar."
+    ],
+    [
+     "Kalıp ifadeler",
+     "いただきます (yemeğe başlarken), ごちそうさまでした (yemek bitince), 失礼します (girerken/ayrılırken), 頑張ってください (başarılar, gayret et), よろしくお願いします (tanışma ve ricada)."
+    ]
+   ],
+   "mustKnow": [
+    "病院 = hastane, 美容院 = kuaför.",
+    "館 içeren kelimeler bina bildirir (図書館, 大使館).",
+    "まだ + olumsuz = henüz; もう + olumlu = çoktan.",
+    "高い pahalı/yüksek; zıtları 安い / 低い.",
+    "二人 futari okunur (iki kişi).",
+    "いただきます yemeğe başlarken söylenir.",
+    "安全 güvenlik, 危ない tehlikeli.",
+    "しかし ancak, だから bu yüzden."
+   ],
+   "haps": [
+    {
+     "f": "病院 ile 美容院 farkı?",
+     "b": "病院 (byōin) hastane, 美容院 (biyōin) kuaför.",
+     "hot": true
+    },
+    {
+     "f": "'İki kişi' nasıl okunur?",
+     "b": "二人 → ふたり (futari).",
+     "hot": true
+    },
+    {
+     "f": "警察 ne demek?",
+     "b": "Polis (keisatsu)."
+    },
+    {
+     "f": "地震 ne demek?",
+     "b": "Deprem (jishin)."
+    },
+    {
+     "f": "まだ食べていません?",
+     "b": "Henüz yemedim."
+    },
+    {
+     "f": "失礼します ne zaman söylenir?",
+     "b": "Bir yere girerken ya da ayrılırken nezaket için."
+    }
+   ],
+   "questions": [
+    {
+     "q": "「警察（けいさつ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Hakim",
+      "İtfaiye",
+      "Polis",
+      "Avukat",
+      "Asker"
+     ],
+     "a": 2,
+     "e": "警察 (keisatsu) 'polis' demektir.",
+     "l": 1
+    },
+    {
+     "q": "「軍隊（ぐんたい）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Polis",
+      "Hükümet",
+      "Hastane",
+      "Ordu",
+      "Okul"
+     ],
+     "a": 3,
+     "e": "軍隊 (guntai) 'ordu, askerî birlik' demektir.",
+     "l": 2
+    },
+    {
+     "q": "「法律（ほうりつ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Kanun",
+      "Seçim",
+      "Suç",
+      "Mahkeme",
+      "Ceza"
+     ],
+     "a": 0,
+     "e": "法律 (hōritsu) 'kanun, yasa' demektir.",
+     "l": 2
+    },
+    {
+     "q": "「裁判所（さいばんしょ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Belediye",
+      "Karakol",
+      "Bakanlık",
+      "Hastane",
+      "Mahkeme"
+     ],
+     "a": 4,
+     "e": "裁判 'yargılama', 所 'yer' demektir; 裁判所 mahkemedir.",
+     "l": 2
+    },
+    {
+     "q": "「弁護士（べんごし）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Öğretmen",
+      "Avukat",
+      "Hakim",
+      "Savcı",
+      "Doktor"
+     ],
+     "a": 1,
+     "e": "弁護士 (bengoshi) 'avukat' demektir.",
+     "l": 2
+    },
+    {
+     "q": "「犯罪（はんざい）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Mahkeme",
+      "Tanık",
+      "Kanun",
+      "Suç",
+      "Seçim"
+     ],
+     "a": 3,
+     "e": "犯罪 (hanzai) 'suç' demektir.",
+     "l": 2
+    },
+    {
+     "q": "「安全（あんぜん）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Barış",
+      "Özgürlük",
+      "Sağlık",
+      "Tehlike",
+      "Güvenlik, güvenli"
+     ],
+     "a": 4,
+     "e": "安全 (anzen) 'güvenlik, güvenli' demektir; tehlikeli 危ない ya da 危険'dir.",
+     "l": 1
+    },
+    {
+     "q": "「戦争（せんそう）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Barış",
+      "Ordu",
+      "Savaş",
+      "Asker",
+      "Zafer"
+     ],
+     "a": 2,
+     "e": "戦争 (sensō) 'savaş', 平和 (heiwa) 'barış' demektir.",
+     "l": 1
+    },
+    {
+     "q": "「平和（へいわ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Barış",
+      "Halk",
+      "Savaş",
+      "Ülke",
+      "Bayrak"
+     ],
+     "a": 0,
+     "e": "平和 (heiwa) 'barış' demektir.",
+     "l": 1
+    },
+    {
+     "q": "「事故（じこ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Yangın",
+      "Kaza",
+      "Deprem",
+      "Hırsızlık",
+      "Hastalık"
+     ],
+     "a": 1,
+     "e": "事故 (jiko) 'kaza' demektir; 交通事故 trafik kazasıdır.",
+     "l": 1
+    },
+    {
+     "q": "「地震（じしん）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Yangın",
+      "Kaza",
+      "Deprem",
+      "Sel",
+      "Fırtına"
+     ],
+     "a": 2,
+     "e": "地震 (jishin) 'deprem' demektir.",
+     "l": 1
+    },
+    {
+     "q": "'Hastane' kelimesinin Japonca karşılığı hangisidir?",
+     "o": [
+      "美容院（びよういん）",
+      "銀行（ぎんこう）",
+      "駅（えき）",
+      "学校（がっこう）",
+      "病院（びょういん）"
+     ],
+     "a": 4,
+     "e": "Hastane 病院 (byōin)'dir; 美容院 (biyōin) kuaför demektir, okunuşları karıştırılmamalıdır.",
+     "l": 2
+    },
+    {
+     "q": "'Kütüphane' kelimesinin Japonca karşılığı hangisidir?",
+     "o": [
+      "映画館（えいがかん）",
+      "大使館（たいしかん）",
+      "博物館（はくぶつかん）",
+      "図書館（としょかん）",
+      "体育館（たいいくかん）"
+     ],
+     "a": 3,
+     "e": "図書館 (toshokan) kütüphanedir; 博物館 müze, 映画館 sinema, 大使館 büyükelçilik, 体育館 spor salonudur.",
+     "l": 2
+    },
+    {
+     "q": "「大使館（たいしかん）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Spor salonu",
+      "Büyükelçilik",
+      "Müze",
+      "Sinema",
+      "Kütüphane"
+     ],
+     "a": 1,
+     "e": "大使 'büyükelçi', 館 'bina' demektir; 大使館 büyükelçiliktir.",
+     "l": 2
+    },
+    {
+     "q": "「しかし」 bağlacının Türkçe karşılığı nedir?",
+     "o": [
+      "Ancak, fakat",
+      "Ayrıca",
+      "Bu yüzden",
+      "Örneğin",
+      "Sonra"
+     ],
+     "a": 0,
+     "e": "しかし zıtlık bildirir: 'ancak, fakat'.",
+     "l": 2
+    },
+    {
+     "q": "「だから」 bağlacının Türkçe karşılığı nedir?",
+     "o": [
+      "Bu yüzden",
+      "Henüz",
+      "Ancak",
+      "Örneğin",
+      "Rağmen"
+     ],
+     "a": 0,
+     "e": "だから sonuç bildirir: 'bu yüzden, o hâlde'.",
+     "l": 2
+    },
+    {
+     "q": "「それから」 ifadesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Ancak",
+      "Örneğin",
+      "Bu nedenle",
+      "Ondan sonra",
+      "Asla"
+     ],
+     "a": 3,
+     "e": "それから olayları sıralar: 'ondan sonra, sonra da'.",
+     "l": 2
+    },
+    {
+     "q": "「ゆっくり」 zarfının Türkçe karşılığı nedir?",
+     "o": [
+      "Aniden",
+      "Yüksek sesle",
+      "Hızlıca",
+      "Erkenden",
+      "Yavaşça, acele etmeden"
+     ],
+     "a": 4,
+     "e": "ゆっくり 'yavaşça, rahatça' demektir: ゆっくり話してください.",
+     "l": 1
+    },
+    {
+     "q": "「まだ 食（た）べていません」 cümlesindeki 「まだ」 ne anlama gelir?",
+     "o": [
+      "Sadece",
+      "Henüz",
+      "Tekrar",
+      "Her zaman",
+      "Çoktan"
+     ],
+     "a": 1,
+     "e": "まだ + olumsuz 'henüz ... değil' anlamı verir: Henüz yemedim.",
+     "l": 2
+    },
+    {
+     "q": "「もう 食（た）べました」 cümlesinin anlamı nedir?",
+     "o": [
+      "Birazdan yiyeceğim.",
+      "Tekrar yiyeceğim.",
+      "Çoktan yedim.",
+      "Henüz yemedim.",
+      "Asla yemem."
+     ],
+     "a": 2,
+     "e": "もう + olumlu geçmiş 'çoktan, zaten' anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "'Pahalı' anlamındaki 「高（たか）い」 kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "古（ふる）い",
+      "低（ひく）い",
+      "易（やさ）しい",
+      "安（やす）い",
+      "短（みじか）い"
+     ],
+     "a": 3,
+     "e": "高い hem 'pahalı' hem 'yüksek' demektir; pahalının zıttı 安い (ucuz), yüksekliğin zıttı 低い'dır.",
+     "l": 2
+    },
+    {
+     "q": "「雨（あめ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Rüzgâr",
+      "Yağmur",
+      "Bulut",
+      "Kar",
+      "Gök gürültüsü"
+     ],
+     "a": 1,
+     "e": "雨 (ame) 'yağmur' demektir; kar 雪 (yuki)'dir.",
+     "l": 1
+    },
+    {
+     "q": "'Kar' kelimesinin Japonca karşılığı hangisidir?",
+     "o": [
+      "空（そら）",
+      "雨（あめ）",
+      "雪（ゆき）",
+      "雲（くも）",
+      "風（かぜ）"
+     ],
+     "a": 2,
+     "e": "Kar 雪 (yuki)'dir; 風 rüzgâr, 雲 bulut, 空 gökyüzüdür.",
+     "l": 1
+    },
+    {
+     "q": "「危（あぶ）ない」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Sağlıklı",
+      "Önemli",
+      "Kolay",
+      "Güvenli",
+      "Tehlikeli"
+     ],
+     "a": 4,
+     "e": "危ない 'tehlikeli' demektir; uyarı olarak 'Dikkat!' anlamında da söylenir.",
+     "l": 2
+    },
+    {
+     "q": "「頑張（がんば）ってください」 ifadesi hangi durumda söylenir?",
+     "o": [
+      "Birini çabalamaya teşvik ederken",
+      "Özür dilerken",
+      "Eve girerken",
+      "Yemeğe başlarken",
+      "Teşekkür ederken"
+     ],
+     "a": 0,
+     "e": "頑張って 'elinden geleni yap, başarılar' anlamında cesaret verir.",
+     "l": 2
+    },
+    {
+     "q": "「いただきます」 ifadesi ne zaman söylenir?",
+     "o": [
+      "Evden çıkarken",
+      "Yemeğe başlarken",
+      "Uyumadan önce",
+      "Yemek bittiğinde",
+      "Özür dilerken"
+     ],
+     "a": 1,
+     "e": "いただきます yemeğe başlarken; ごちそうさまでした yemek bitince söylenir.",
+     "l": 1
+    },
+    {
+     "q": "「失礼（しつれい）します」 ifadesi hangi durumda kullanılır?",
+     "o": [
+      "Doğum günü kutlarken",
+      "Yemeğe başlarken",
+      "Teşekkür ederken",
+      "Birini tebrik ederken",
+      "Bir odaya girerken ya da ayrılırken nezaket için"
+     ],
+     "a": 4,
+     "e": "失礼します 'rahatsız ediyorum / müsaadenizle' anlamında, girerken ve ayrılırken söylenir.",
+     "l": 3
+    },
+    {
+     "q": "「約束（やくそく）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Söz, vaat",
+      "Mektup",
+      "Hediye",
+      "Ders",
+      "Ceza"
+     ],
+     "a": 0,
+     "e": "約束 'söz, vaat' demektir: 約束を守る = sözünü tutmak.",
+     "l": 2
+    },
+    {
+     "q": "「忘（わす）れる」 fiilinin Türkçe karşılığı nedir?",
+     "o": [
+      "Öğrenmek",
+      "Hatırlamak",
+      "Beklemek",
+      "Unutmak",
+      "Ödünç almak"
+     ],
+     "a": 3,
+     "e": "忘れる 'unutmak' demektir; 覚える ise 'ezberlemek, aklında tutmak'tır.",
+     "l": 1
+    },
+    {
+     "q": "'İki kişi' Japoncada nasıl söylenir?",
+     "o": [
+      "にだい（二台）",
+      "にまい（二枚）",
+      "ふたり（二人）",
+      "ふたつ（二つ）",
+      "にほん（二本）"
+     ],
+     "a": 2,
+     "e": "Kişiler 人 ile sayılır ve 'iki kişi' düzensiz olarak ふたり okunur; 枚 yassı, 本 uzun nesneler, 台 araç ve makineler içindir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "ja_ceviri",
+   "title": "Cümle çevirisi (Türkçe ↔ Japonca)",
+   "minutes": 6,
+   "summary": [
+    [
+     "Soru tipi",
+     "YDS'de Japonca, verilen cümlenin en yakın Türkçe ya da Japonca karşılığını bulmaya dayanır. Şıklar aynı kelimeleri paylaşır; fark zaman, olumsuzluk, özne-nesne ilişkisi ya da kalıptadır."
+    ],
+    [
+     "Yüklem sonda",
+     "Japonca ve Türkçe aynı dizilişe sahiptir; çözümde önce cümle sonundaki yüklemi oku: zaman (ます / ました), olumluluk (ます / ません) ve kip (～たい, ～てください, ～なければなりません) buradadır."
+    ],
+    [
+     "Özne ve yön",
+     "Özne çoğu zaman düşer; partiküllere bak. Edilgen (～られる) ve ettirgen (～させる) yapılarda に alan kişi eylemi yapan ya da yaptırılandır. あげる/くれる/もらう verme yönünü gösterir."
+    ],
+    [
+     "Zaman tuzakları",
+     "～から～ています: ...-dır (sürüyor). まだ～ていません: henüz değil. もう～ました: çoktan. ～てから: -dıktan sonra/beri. まで: -e kadar (süre); までに: en geç ...-e kadar (son tarih)."
+    ],
+    [
+     "Şart ve zıtlık",
+     "～たら / ～ば: -se, -ırsa. ～ていれば～たのに: gerçekleşmemiş geçmiş şart. ～ばいいのに: keşke. ～のに / ～けれど: -e rağmen / ama. ～ても: -se bile. ～ば～ほど: ne kadar ... o kadar."
+    ],
+    [
+     "Dolaylı soru",
+     "～か: soru cümlesini yan cümle yapar (何時に来るか). ～かどうか: olup olmadığını (知っているかどうか)."
+    ]
+   ],
+   "mustKnow": [
+    "Önce cümle sonundaki yüklemi oku: zaman ve olumsuzluk orada.",
+    "～たことがありません = hiç ...madım.",
+    "までに son tarih, まで süre bildirir.",
+    "～られる edilgen, ～させる ettirgen.",
+    "～のに = -e rağmen.",
+    "～ばいいのに = keşke.",
+    "～かどうか = olup olmadığını.",
+    "～ば～ほど = ne kadar ... o kadar."
+   ],
+   "haps": [
+    {
+     "f": "まで ile までに farkı?",
+     "b": "まで: -e kadar (süre boyunca); までに: en geç (son tarih).",
+     "hot": true
+    },
+    {
+     "f": "～ばいいのに?",
+     "b": "Keşke ...: 時間があればいいのに.",
+     "hot": true
+    },
+    {
+     "f": "～かどうか?",
+     "b": "... olup olmadığını: 知っているかどうか聞きました."
+    },
+    {
+     "f": "～ようになりました?",
+     "b": "...-abilir/...-r hâle geldim: 話せるようになりました."
+    },
+    {
+     "f": "施行される?",
+     "b": "Yürürlüğe girmek (kanun)."
+    },
+    {
+     "f": "～てから～になります?",
+     "b": "...-eli ... oldu: 日本に来てから五年になります."
+    }
+   ],
+   "questions": [
+    {
+     "q": "「私は 三年前（さんねんまえ）から 日本語を 勉強（べんきょう）しています。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Üç yıl önce Japonca çalıştım.",
+      "Üç yıl boyunca Japonca öğrettim.",
+      "Üç yıldır Japonca çalışmıyorum.",
+      "Üç yıl sonra Japonca çalışmaya başlayacağım.",
+      "Üç yıldır Japonca çalışıyorum."
+     ],
+     "a": 4,
+     "e": "～から ～ています geçmişte başlayıp süren eylemi bildirir: '...-dır ...yorum'.",
+     "l": 2
+    },
+    {
+     "q": "「もっと 勉強していれば、試験（しけん）に 合格（ごうかく）できたのに。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Daha çok çalışırsam sınavı geçeceğim.",
+      "Daha çok çalışsaydım sınavı geçebilirdim.",
+      "Çok çalıştığım için sınavı geçtim.",
+      "Sınavı geçmek için daha çok çalışmalıyım.",
+      "Daha çok çalışsam da sınavı geçemezdim."
+     ],
+     "a": 1,
+     "e": "～ていれば ～できたのに gerçekleşmemiş geçmiş şartı ve pişmanlığı anlatır.",
+     "l": 3
+    },
+    {
+     "q": "「疲（つか）れていたのに、彼（かれ）は 働（はたら）き続（つづ）けました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yorgun olsaydı çalışmayı bırakırdı.",
+      "Yorgun olduğu için çalışmayı bıraktı.",
+      "Yorgun değildi, bu yüzden çalışmaya devam etti.",
+      "Yorgun olmasına rağmen çalışmaya devam etti.",
+      "Çalışmaya devam ettiği için yoruldu."
+     ],
+     "a": 3,
+     "e": "のに '-e rağmen', ～続ける '...maya devam etmek' demektir.",
+     "l": 2
+    },
+    {
+     "q": "「警察（けいさつ）は 空港（くうこう）で 容疑者（ようぎしゃ）を 逮捕（たいほ）しました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Polis şüpheliyi havalimanında tutukladı.",
+      "Polis şüpheliyi havalimanında serbest bıraktı.",
+      "Polis havalimanında şüpheliyi arıyor.",
+      "Şüpheli havalimanında polise teslim oldu.",
+      "Polis havalimanında bir şüpheli gördü."
+     ],
+     "a": 0,
+     "e": "容疑者 'şüpheli', 逮捕する 'tutuklamak' demektir; fiil geçmiş zamandadır.",
+     "l": 2
+    },
+    {
+     "q": "「ここで たばこを 吸（す）っては いけません。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Burada sigara satılmaz.",
+      "Burada sigara içebilirsiniz.",
+      "Burada sigara içmemelisiniz.",
+      "Burada sigara içmek ister misiniz?",
+      "Burada sigara içmeyi bıraktım."
+     ],
+     "a": 2,
+     "e": "～てはいけません yasak bildirir.",
+     "l": 1
+    },
+    {
+     "q": "「駅（えき）は どこですか。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "İstasyon nerede?",
+      "Tren ne zaman kalkıyor?",
+      "İstasyonda mısınız?",
+      "İstasyona nasıl gidilir?",
+      "İstasyon uzak mı?"
+     ],
+     "a": 0,
+     "e": "どこ 'nerede' demektir; 駅 istasyondur.",
+     "l": 1
+    },
+    {
+     "q": "「まだ 報告書（ほうこくしょ）を 書（か）き終（お）わっていません。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Raporu hiç yazmayacağım.",
+      "Raporu henüz yazıp bitirmedim.",
+      "Raporu çoktan yazıp bitirdim.",
+      "Raporu yazmaya başlamadım bile.",
+      "Raporu yarın yazacağım."
+     ],
+     "a": 1,
+     "e": "まだ + ～ていません 'henüz ...medim' anlamı verir; 書き終わる 'yazıp bitirmek'tir.",
+     "l": 2
+    },
+    {
+     "q": "「雨（あめ）が 降（ふ）ったら、家（いえ）に います。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yağmur yağmadan eve döndüm.",
+      "Yağmur yağsa da dışarı çıkacağım.",
+      "Yağmur yağarsa evde kalacağım.",
+      "Yağmur yağarken evdeydim.",
+      "Yağmur yağdığı için evde kaldım."
+     ],
+     "a": 2,
+     "e": "～たら burada şart bildirir; ana fiil gelecek anlamlıdır.",
+     "l": 2
+    },
+    {
+     "q": "「この 本を 読（よ）んだ ことが ありますか。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu kitabı ne zaman okuyacaksınız?",
+      "Bu kitabı okuyor musunuz?",
+      "Bu kitabı okuyabilir misiniz?",
+      "Bu kitabı okumak ister misiniz?",
+      "Bu kitabı hiç okudunuz mu?"
+     ],
+     "a": 4,
+     "e": "～たことがありますか deneyim sorar: 'Hiç ...dınız mı?'",
+     "l": 2
+    },
+    {
+     "q": "「毎朝（まいあさ） 六時（ろくじ）に 起（お）きて、ジョギングを します。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu sabah altıda kalkıp koşu yaptım.",
+      "Her akşam altıda koşu yapıp yatarım.",
+      "Her sabah altıda kalkarım ama koşu yapmam.",
+      "Her sabah altıda kalkıp koşu yaparım.",
+      "Yarın sabah altıda kalkıp koşacağım."
+     ],
+     "a": 3,
+     "e": "毎朝 'her sabah'; て biçimi iki eylemi sıralar.",
+     "l": 1
+    },
+    {
+     "q": "「兵士（へいし）たちは 一晩中（ひとばんじゅう） 国境（こっきょう）を 守（まも）りました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Askerler bütün gece sınırı korudu.",
+      "Askerler sınırı koruyamadı.",
+      "Askerler sınırın yakınında uyudu.",
+      "Askerler bu gece sınırı koruyacak.",
+      "Askerler gece sınırı geçti."
+     ],
+     "a": 0,
+     "e": "兵士 asker, 国境 sınır, 守る korumak, 一晩中 bütün gece demektir.",
+     "l": 2
+    },
+    {
+     "q": "「地震（じしん）の 時（とき）は、エレベーターを 使（つか）わないで ください。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Asansörde deprem olursa sakin olun.",
+      "Deprem sırasında asansörü kullanın.",
+      "Deprem sırasında asansörü kullanmayın.",
+      "Depremden sonra asansör çalışmıyor.",
+      "Deprem sırasında merdivenleri kullanmayın."
+     ],
+     "a": 2,
+     "e": "～ないでください olumsuz rica/uyarıdır; 地震の時 'deprem sırasında' demektir.",
+     "l": 1
+    },
+    {
+     "q": "「日本に 来（き）てから、もう 五年（ごねん）に なります。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Japonya'ya beş yıl önce gitmeyi düşündüm.",
+      "Japonya'ya gelmeden önce beş yıl çalıştım.",
+      "Beş yıl sonra Japonya'ya geleceğim.",
+      "Japonya'ya geleli beş yıl oldu.",
+      "Japonya'da beş yıl kalmak istiyorum."
+     ],
+     "a": 3,
+     "e": "～てから 'den beri', もう～になります 'şimdiden ... oldu' anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "「彼は 私より 三歳（さんさい） 年上（としうえ）です。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ben ondan üç yaş büyüğüm.",
+      "O üç yaşında.",
+      "O ve ben aynı yaştayız.",
+      "O benden üç yaş küçük.",
+      "O benden üç yaş büyük."
+     ],
+     "a": 4,
+     "e": "AはBより年上 'A, B'den yaşça büyük' demektir; küçük 年下'dır.",
+     "l": 2
+    },
+    {
+     "q": "「先生（せんせい）に 名前（なまえ）を 呼（よ）ばれました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğretmenin adını unuttum.",
+      "Öğretmen adımı seslendi.",
+      "Öğretmenin adını seslendim.",
+      "Öğretmen adımı sormadı.",
+      "Öğretmene adımı söyledim."
+     ],
+     "a": 1,
+     "e": "呼ばれる edilgendir; eylemi yapan 先生に ile verilmiştir: öğretmen tarafından adım çağrıldı.",
+     "l": 3
+    },
+    {
+     "q": "「母（はは）は 私に 部屋（へや）を 掃除（そうじ）させました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Annem odayı temizlememe izin vermedi.",
+      "Ben annemin odasını temizledim.",
+      "Odayı annemle birlikte temizledik.",
+      "Annem odamı temizledi.",
+      "Annem bana odayı temizletti."
+     ],
+     "a": 4,
+     "e": "～させる ettirgendir: yaptıran anne, yapan 'ben'dir (私に).",
+     "l": 3
+    },
+    {
+     "q": "「日本語が 話（はな）せるように なりました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Japonca konuşmak zorunda kaldım.",
+      "Japonca konuşmayı bıraktım.",
+      "Japonca konuşmaya karar verdim.",
+      "Japonca konuşabilir hâle geldim.",
+      "Japonca konuşamıyorum."
+     ],
+     "a": 3,
+     "e": "Potansiyel biçim + ようになる bir yeteneğin zamanla kazanıldığını bildirir.",
+     "l": 3
+    },
+    {
+     "q": "「この 薬（くすり）を 飲（の）めば、すぐ 治（なお）りますよ。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu ilacı içmemelisin.",
+      "Bu ilacı içmene rağmen iyileşmedin.",
+      "Bu ilacı içersen hemen iyileşirsin.",
+      "Bu ilacı içmeden iyileştin.",
+      "Bu ilaç yüzünden hastalandın."
+     ],
+     "a": 2,
+     "e": "～ば şart bildirir: 飲めば = içersen; 治る 'iyileşmek'tir.",
+     "l": 2
+    },
+    {
+     "q": "「会議（かいぎ）は 明日（あした）の 午後（ごご） 三時（さんじ）から 始（はじ）まります。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Toplantı yarın sabah saat üçte başlayacak.",
+      "Toplantı yarın öğleden sonra saat üçte başlayacak.",
+      "Toplantı yarın öğleden sonra saat üçe kadar sürecek.",
+      "Toplantı dün öğleden sonra saat üçte başladı.",
+      "Toplantı yarın öğleden sonra saat üçte bitecek."
+     ],
+     "a": 1,
+     "e": "午後 'öğleden sonra', 始まる 'başlamak' demektir; ます biçimi geleceği de bildirir.",
+     "l": 1
+    },
+    {
+     "q": "「彼が 何時（なんじ）に 来（く）るか、だれも 知（し）りません。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Onun saat kaçta geleceğini kimse bilmiyor.",
+      "Herkes onun saat üçte geleceğini biliyor.",
+      "Onun saat kaçta geldiğini herkes biliyor.",
+      "O, saat kaçta gelmesi gerektiğini bilmiyor.",
+      "Kimse ona saat kaçta geleceğini sormadı."
+     ],
+     "a": 0,
+     "e": "～か dolaylı soru bildirir; だれも + olumsuz 'hiç kimse' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Bu kitap çok ilginç.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "あの 本は とても 面白かったです。",
+      "この 本は あまり 面白くないです。",
+      "この 本は とても 面白（おもしろ）いです。",
+      "この 本は とても 難（むずか）しいです。",
+      "この 本は 面白くて 安（やす）いです。"
+     ],
+     "a": 2,
+     "e": "とても 'çok', 面白い 'ilginç' demektir; この 'bu', あの 'şu/o' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "“Yarın okula gitmeyeceğim.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "毎日（まいにち）、学校に 行きません。",
+      "明日（あした）、学校（がっこう）に 行（い）きません。",
+      "明日、学校に 行きます。",
+      "昨日（きのう）、学校に 行きませんでした。",
+      "明日、学校に 行きたいです。"
+     ],
+     "a": 1,
+     "e": "ません biçimi gelecekteki olumsuzluğu da bildirir; 明日 'yarın'dır.",
+     "l": 1
+    },
+    {
+     "q": "“Japonca konuşabiliyor musunuz?” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "日本語を 話したいですか。",
+      "日本語を 話しましたか。",
+      "日本語を 話していますか。",
+      "日本語が 話（はな）せますか。",
+      "日本語を 勉強していますか。"
+     ],
+     "a": 3,
+     "e": "話せる, 話す fiilinin yeterlilik biçimidir: 'konuşabilmek'.",
+     "l": 1
+    },
+    {
+     "q": "“Kapıyı kapatmayı unutmayın.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ドアが 閉まっています。",
+      "ドアを 閉めましたか。",
+      "ドアを 閉めないで ください。",
+      "ドアを 閉めるのを 忘れました。",
+      "ドアを 閉（し）めるのを 忘（わす）れないで ください。"
+     ],
+     "a": 4,
+     "e": "忘れないでください 'unutmayın' demektir; 閉めるのを 'kapatmayı' karşılar.",
+     "l": 2
+    },
+    {
+     "q": "“Odada kimse yok.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "部屋（へや）に だれも いません。",
+      "部屋に だれか います。",
+      "部屋に みんな います。",
+      "部屋は だれのですか。",
+      "部屋に 何（なに）も ありません。"
+     ],
+     "a": 0,
+     "e": "だれも + いません 'hiç kimse yok' demektir; 何もありません 'hiçbir şey yok' olur.",
+     "l": 2
+    },
+    {
+     "q": "“Burada fotoğraf çekebilir miyim?” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ここで 写真を 撮りたくないです。",
+      "ここで 写真を 撮って ください。",
+      "ここで 写真を 撮っては いけません。",
+      "ここで 写真を 撮りましたか。",
+      "ここで 写真（しゃしん）を 撮（と）っても いいですか。"
+     ],
+     "a": 4,
+     "e": "İzin ～てもいいですか ile istenir.",
+     "l": 2
+    },
+    {
+     "q": "“Polis kazanın nasıl olduğunu araştırıyor.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "警察は だれが 事故を 起こしたか 調べる つもりです。",
+      "警察（けいさつ）は 事故（じこ）が どのように 起（お）きたか 調（しら）べています。",
+      "警察は 事故が どこで 起きたか 調べました。",
+      "警察は 調べている 時に 事故に あいました。",
+      "警察は 事故が どのように 起きたか 知っています。"
+     ],
+     "a": 1,
+     "e": "調べています 'araştırıyor', どのように 'nasıl' demektir.",
+     "l": 3
+    },
+    {
+     "q": "“Daha önce hiç Japonya'ya gitmedim.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "日本には もう 行きません。",
+      "日本に 行った ことが 何度（なんど）も あります。",
+      "日本に 行（い）った ことが ありません。",
+      "日本に 行きたいと 思っています。",
+      "日本に 行く ことは できません。"
+     ],
+     "a": 2,
+     "e": "Deneyimin olmaması ～たことがありません ile anlatılır.",
+     "l": 2
+    },
+    {
+     "q": "“Hava çok soğuk olduğu için dışarı çıkmadık.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "とても 寒（さむ）かったので、出（で）かけませんでした。",
+      "寒く なるから、出かけないで ください。",
+      "明日は 寒いので、出かけません。",
+      "寒かったけれど、出かけました。",
+      "寒くなかったので、出かけました。"
+     ],
+     "a": 0,
+     "e": "ので neden bildirir; iki fiil de geçmiş zamandadır, ana fiil olumsuzdur.",
+     "l": 2
+    },
+    {
+     "q": "“Rapor cuma gününe kadar teslim edilmeli.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "報告書は 金曜日に 出しました。",
+      "報告書は 金曜日まで 出さなくても いいです。",
+      "報告書は 来週（らいしゅう）の 金曜日に 出す つもりです。",
+      "報告書（ほうこくしょ）は 金曜日（きんようび）までに 出（だ）さなければ なりません。",
+      "報告書は 金曜日の 後（あと）で 出しても いいです。"
+     ],
+     "a": 3,
+     "e": "までに son tarihi bildirir; ～なければなりません zorunluluk anlatır.",
+     "l": 3
+    },
+    {
+     "q": "“Bana bu sorunun cevabını bilip bilmediğimi sordu.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "私は、彼が この 質問の 答えを 知っているか どうか 聞きました。",
+      "彼は、私が この 質問（しつもん）の 答（こた）えを 知（し）っているか どうか 聞（き）きました。",
+      "彼は、この 質問の 答えは 何（なん）か 聞きました。",
+      "私は 彼の 質問の 答えを 知りませんでした。",
+      "彼は、この 質問の 答えを 知っていると 言（い）いました。"
+     ],
+     "a": 1,
+     "e": "～かどうか 'olup olmadığını' demektir; soran 彼, bilen 私'dır.",
+     "l": 3
+    },
+    {
+     "q": "“Ne kadar erken başlarsak o kadar erken bitiririz.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "遅く 始めたら、終わりません。",
+      "終わる 前（まえ）に、もう 一度（いちど） 始めます。",
+      "早く 始めても、早く 終わりません。",
+      "早く 始めたのに、遅（おそ）く 終わりました。",
+      "早（はや）く 始（はじ）めれば 始めるほど、早く 終（お）わります。"
+     ],
+     "a": 4,
+     "e": "～ば～ほど 'ne kadar ... o kadar' anlamı verir.",
+     "l": 3
+    },
+    {
+     "q": "“Keşke daha çok boş vaktim olsa.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "もっと 自由な 時間が あります。",
+      "もっと 自由な 時間を 作（つく）って ください。",
+      "もっと 自由な 時間が ありました。",
+      "もっと 自由（じゆう）な 時間（じかん）が あれば いいのに。",
+      "自由な 時間は いりません。"
+     ],
+     "a": 3,
+     "e": "～ばいいのに gerçekleşmeyen bir dileği bildirir: 'keşke ... olsa'.",
+     "l": 3
+    },
+    {
+     "q": "“Çok çalışmasına rağmen sınavı geçemedi.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "一生懸命（いっしょうけんめい） 勉強したのに、試験（しけん）に 合格（ごうかく）できませんでした。",
+      "あまり 勉強しなかったので、試験に 落（お）ちました。",
+      "一生懸命 勉強したので、試験に 合格しました。",
+      "試験に 合格する ために、一生懸命 勉強しました。",
+      "一生懸命 勉強していたら、合格できたのに。"
+     ],
+     "a": 0,
+     "e": "のに '-e rağmen' bildirir; ana fiil olumsuz yeterliliktir (合格できませんでした).",
+     "l": 2
+    },
+    {
+     "q": "“Yeni kanun gelecek ay yürürlüğe girecek.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "新しい 法律は 来月 廃止（はいし）されます。",
+      "新しい 法律は 一か月前から 施行されています。",
+      "新（あたら）しい 法律（ほうりつ）は 来月（らいげつ） 施行（しこう）されます。",
+      "新しい 法律は 先月（せんげつ） 施行されました。",
+      "新しい 法律は 来月 話し合われます。"
+     ],
+     "a": 2,
+     "e": "施行される 'yürürlüğe girmek', 廃止される 'kaldırılmak' demektir; 来月 'gelecek ay'dır.",
+     "l": 3
+    },
+    {
+     "q": "“Müze saat kaçta açılıyor?” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "博物館は どこに ありますか。",
+      "博物館（はくぶつかん）は 何時（なんじ）に 開（あ）きますか。",
+      "博物館は 今日（きょう） 休（やす）みです。",
+      "博物館の 入場料（にゅうじょうりょう）は いくらですか。",
+      "博物館は 何時に 閉（し）まりますか。"
+     ],
+     "a": 1,
+     "e": "何時に 'saat kaçta', 開く 'açılmak' demektir; 閉まる 'kapanmak'tır.",
+     "l": 1
+    },
+    {
+     "q": "“Acil bir durumda polisi arayın.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "緊急（きんきゅう）の 時は、警察に 電話（でんわ）して ください。",
+      "警察は 緊急の 時に 電話に 出（で）ません。",
+      "緊急の 時に、警察に 電話しました。",
+      "警察から 緊急の 電話が ありました。",
+      "緊急で なければ、警察に 電話しないで ください。"
+     ],
+     "a": 0,
+     "e": "緊急の時 'acil durumda', ～てください rica/talimat bildirir.",
+     "l": 2
+    },
+    {
+     "q": "“Yardımınız için çok teşekkür ederim.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "手伝いましょうか。",
+      "手伝って ください。",
+      "手伝う ことが できません。",
+      "手伝（てつだ）って くださって、ありがとう ございます。",
+      "手伝って くれなくても いいです。"
+     ],
+     "a": 3,
+     "e": "～てくださって ありがとうございます 'yaptığınız için teşekkürler' kalıbıdır.",
+     "l": 1
+    },
+    {
+     "q": "“Erkek kardeşim benden iki yaş küçük.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "弟は 私より 二歳 年上（としうえ）です。",
+      "私は 弟より 二歳 年下です。",
+      "弟（おとうと）は 私より 二歳（にさい） 年下（としした）です。",
+      "弟と 私は 同（おな）じ 年（とし）です。",
+      "弟は 二歳です。"
+     ],
+     "a": 2,
+     "e": "年下 'yaşça küçük', 年上 'yaşça büyük' demektir; karşılaştırma より ile yapılır.",
+     "l": 2
+    },
+    {
+     "q": "“Sınav sonuçları önümüzdeki hafta açıklanacak.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "試験の 結果は 先週（せんしゅう） 発表されました。",
+      "試験は 来週 行（おこな）われます。",
+      "試験の 結果は 発表されません。",
+      "試験の 結果は 明日（あした） 発表されます。",
+      "試験（しけん）の 結果（けっか）は 来週（らいしゅう） 発表（はっぴょう）されます。"
+     ],
+     "a": 4,
+     "e": "発表される 'açıklanmak', 来週 'gelecek hafta' demektir.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}

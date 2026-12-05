@@ -5,6 +5,10 @@ import 'cografya.g.dart';
 import 'vatandaslik.g.dart';
 import 'turkce.g.dart';
 import 'matematik.g.dart';
+import 'edebiyat.g.dart';
+import 'fizik.g.dart';
+import 'kimya.g.dart';
+import 'biyoloji.g.dart';
 import 'fen.g.dart';
 import 'inkilap.g.dart';
 import 'din.g.dart';
@@ -12,6 +16,8 @@ import 'kolluk.g.dart';
 import 'askeri.g.dart';
 import 'misyon.g.dart';
 import 'mulakat.g.dart';
+import 'hukuk.g.dart';
+import 'tip_temel.g.dart';
 import 'grammar.g.dart';
 import 'vocabulary.g.dart';
 import 'reading.g.dart';
@@ -23,6 +29,8 @@ import 'trafik.g.dart';
 import 'ilkyardim.g.dart';
 import 'motor.g.dart';
 import 'trafik_adabi.g.dart';
+import 'japonca.g.dart';
+import 'portekizce.g.dart';
 
 /// Uygulamadaki tüm dersler.
 const allSubjects = <Subject>[
@@ -31,6 +39,10 @@ const allSubjects = <Subject>[
   subject_vatandaslik,
   subject_turkce,
   subject_matematik,
+  subject_edebiyat,
+  subject_fizik,
+  subject_kimya,
+  subject_biyoloji,
   subject_fen,
   subject_inkilap,
   subject_din,
@@ -38,6 +50,8 @@ const allSubjects = <Subject>[
   subject_askeri,
   subject_misyon,
   subject_mulakat,
+  subject_hukuk,
+  subject_tip_temel,
   subject_grammar,
   subject_vocabulary,
   subject_reading,
@@ -49,4 +63,6 @@ const allSubjects = <Subject>[
   subject_ilkyardim,
   subject_motor,
   subject_trafik_adabi,
+  subject_japonca,
+  subject_portekizce,
 ];

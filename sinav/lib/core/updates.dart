@@ -54,8 +54,10 @@ String get currentPlatform => kIsWeb
 /// pubspec.yaml'daki sürüm birlikte artırılır. Metinler Türkçe yazılır, tr() ile çevrilir.
 List<ReleaseNote> releaseNotes() => [
       ReleaseNote('1.0.1', [
-        ReleaseItem(tr('Soru sayısı 8.000\'i aştı: KPSS Tarih, Türkçe, Coğrafya ve Vatandaşlık\'ta yaklaşık 1.000\'er soru.')),
+        ReleaseItem(tr('Soru sayısı 10.000\'i aştı: KPSS Tarih, Türkçe, Coğrafya ve Vatandaşlık\'ta yaklaşık 1.000\'er soru.')),
         ReleaseItem(tr('LGS için Fen Bilimleri, İnkılap Tarihi ve Din Kültürü dersleri.')),
+        ReleaseItem(tr('YKS için Fizik, Kimya, Biyoloji ve Edebiyat; HMGS ve KPSS A için Hukuk; TUS ve DUS için Temel Tıp Bilimleri.')),
+        ReleaseItem(tr('YDS Japonca ve Portekizce soruları.')),
         ReleaseItem(tr('Güvenlik ve Askerî bölümü: polis, jandarma, sahil güvenlik, TSK ve diğer güvenlik kadroları için 17 sınav; Kolluk Meslek Bilgisi, Askerî Genel Bilgiler, Misyon Koruma, Mülakat ve Fiziki Yeterlilik dersleri.')),
         ReleaseItem(tr('Fiziki yeterlilik kronometresi, mülakat provası, nöbet modu ve terfi takvimi.')),
         ReleaseItem(tr('Düello kodları tüm sınavlarda çalışır.')),

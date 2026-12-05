@@ -1,0 +1,3792 @@
+{
+ "id": "fizik",
+ "name": "Fizik",
+ "color": "0xFF2563EB",
+ "topics": [
+  {
+   "id": "fiz_madde_ozellik",
+   "title": "Madde ve Özellikleri",
+   "minutes": 6,
+   "summary": [
+    [
+     "Madde ve ortak özellikler",
+     "Kütlesi ve hacmi olan her şey maddedir. Kütle, hacim, eylemsizlik ve tanecikli yapı tüm maddelerin ortak (ayırt edici olmayan) özellikleridir. Özkütle, erime-kaynama noktası, genleşme katsayısı ve esneklik gibi özellikler ise ayırt edicidir."
+    ],
+    [
+     "Özkütle",
+     "Özkütle, birim hacimdeki madde miktarıdır: d = m / V. Birimi g/cm³ veya kg/m³'tür (1 g/cm³ = 1000 kg/m³). Saf suyun özkütlesi yaklaşık 1 g/cm³'tür. Aynı sıcaklık ve basınçta saf bir maddenin özkütlesi miktardan bağımsızdır; sıcaklık ve basınç değişirse (özellikle gazlarda) özkütle değişebilir."
+    ],
+    [
+     "Karışımların özkütlesi",
+     "Karışmayan ya da hacim kaybı olmadan karışan maddelerde karışımın özkütlesi d = (m1 + m2) / (V1 + V2) bağıntısıyla bulunur. Eşit hacimler karıştırılırsa d = (d1 + d2) / 2; eşit kütleler karıştırılırsa d = 2·d1·d2 / (d1 + d2) olur. Karışımın özkütlesi her zaman bileşenlerin özkütleleri arasında kalır."
+    ],
+    [
+     "Kütle-hacim grafiği",
+     "Kütle-hacim (m-V) grafiğinde doğrunun eğimi özkütleyi verir. Eğimi büyük olan maddenin özkütlesi büyüktür. Hacim-kütle (V-m) grafiğinde ise eğim özkütlenin tersidir."
+    ],
+    [
+     "Dayanıklılık",
+     "Bir cismin dayanıklılığı, kesit alanının hacmine oranıyla (A/V) orantılıdır. Aynı maddeden yapılmış benzer cisimlerde boyut k katına çıkarsa kesit alanı k², hacim k³ katına çıkar; dayanıklılık 1/k katına düşer. Bu yüzden küçük canlılar kendi ağırlıklarına göre daha dayanıklıdır; kenar uzunluğu a olan küpte dayanıklılık 1/a ile orantılıdır."
+    ],
+    [
+     "Adezyon ve kohezyon",
+     "Kohezyon aynı cins moleküller arasındaki çekim kuvvetidir; adezyon farklı cins moleküller arasındaki çekimdir. Adezyon kohezyondan büyükse sıvı yüzeyi ıslatır ve ince boruda yükselir, yüzeyi iç bükey (çukur) olur (su-cam). Kohezyon büyükse sıvı yüzeyi ıslatmaz, ince boruda alçalır ve yüzeyi dış bükey (tümsek) olur (cıva-cam)."
+    ],
+    [
+     "Kılcallık",
+     "Sıvıların ince borularda yükselmesi veya alçalması kılcallıktır. Boru inceldikçe yükselme (veya alçalma) miktarı artar. Bitkilerde suyun taşınması, kâğıt havlunun suyu çekmesi, kandil fitili kılcallığa örnektir."
+    ],
+    [
+     "Yüzey gerilimi",
+     "Sıvı yüzeyindeki moleküllerin kohezyon kuvvetleri nedeniyle yüzeyin gerilmiş bir zar gibi davranmasıdır. Sıcaklık arttıkça ve suya deterjan/sabun eklendikçe yüzey gerilimi azalır. Su üzerinde yürüyen su örümceği, suda yüzen jilet ve damlaların küresel olması yüzey gerilimiyle açıklanır."
+    ],
+    [
+     "Plazma",
+     "Maddenin katı, sıvı ve gaz dışındaki dördüncü hâli plazmadır: çok yüksek sıcaklıkta iyonlaşmış gazdır. Elektriği iletir, manyetik alandan etkilenir. Güneş ve yıldızlar, şimşek, kutup ışıkları ve floresan lambalar plazmaya örnektir; evrendeki görünür maddenin büyük kısmı plazma hâlindedir."
+    ]
+   ],
+   "mustKnow": [
+    "Özkütle d = m/V; ayırt edicidir, miktara bağlı değildir.",
+    "1 g/cm³ = 1000 kg/m³; suyun özkütlesi ≈ 1 g/cm³.",
+    "Eşit hacim karışım: (d1+d2)/2; eşit kütle karışım: 2d1d2/(d1+d2).",
+    "m-V grafiğinde eğim = özkütle.",
+    "Dayanıklılık ∝ kesit alanı / hacim; boyut k katına çıkarsa dayanıklılık 1/k.",
+    "Adezyon > kohezyon: ıslatır, kılcal boruda yükselir, iç bükey yüzey (su).",
+    "Kohezyon > adezyon: ıslatmaz, kılcal boruda alçalır, dış bükey yüzey (cıva).",
+    "Sıcaklık artışı ve deterjan yüzey gerilimini azaltır.",
+    "Plazma: iyonlaşmış gaz; elektriği iletir (Güneş, şimşek, floresan)."
+   ],
+   "haps": [
+    {
+     "f": "Özkütle bağıntısı nedir?",
+     "b": "d = m / V (kütle bölü hacim)."
+    },
+    {
+     "f": "Eşit kütlelerde karıştırılan iki sıvının karışım özkütlesi?",
+     "b": "d = 2·d1·d2 / (d1 + d2)."
+    },
+    {
+     "f": "Kenarı 2 katına çıkan küpün dayanıklılığı ne olur?",
+     "b": "Yarıya iner (A/V oranı 1/2 katına düşer)."
+    },
+    {
+     "f": "Su cam boruda neden yükselir?",
+     "b": "Su-cam adezyonu, suyun kohezyonundan büyük olduğu için."
+    },
+    {
+     "f": "Yüzey gerilimini azaltan iki etken?",
+     "b": "Sıcaklığı artırmak ve deterjan/sabun eklemek."
+    },
+    {
+     "f": "Maddenin dördüncü hâli ve örneği?",
+     "b": "Plazma; Güneş, şimşek, floresan lamba."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdakilerden hangisi maddeler için ayırt edici bir özelliktir?",
+     "o": [
+      "Kütle",
+      "Hacim",
+      "Özkütle",
+      "Eylemsizlik",
+      "Tanecikli yapı"
+     ],
+     "a": 2,
+     "e": "Özkütle her saf madde için farklı bir değere sahiptir ve miktara bağlı değildir; bu yüzden ayırt edicidir. Kütle, hacim ve eylemsizlik tüm maddelerde ortaktır.",
+     "l": 1
+    },
+    {
+     "q": "Kütlesi 60 g, hacmi 20 cm³ olan bir cismin özkütlesi kaç g/cm³'tür?",
+     "o": [
+      "3 g/cm³",
+      "0,3 g/cm³",
+      "1,5 g/cm³",
+      "4 g/cm³",
+      "1200 g/cm³"
+     ],
+     "a": 0,
+     "e": "d = m / V = 60 / 20 = 3 g/cm³ olur.",
+     "l": 1
+    },
+    {
+     "q": "Özkütlesi 2,7 g/cm³ olan alüminyumdan yapılmış 54 g kütleli bir parçanın hacmi kaç cm³'tür?",
+     "o": [
+      "2 cm³",
+      "27 cm³",
+      "145,8 cm³",
+      "20 cm³",
+      "5,4 cm³"
+     ],
+     "a": 3,
+     "e": "V = m / d = 54 / 2,7 = 20 cm³ bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Özkütleleri 1 g/cm³ ve 3 g/cm³ olan, birbiriyle hacim kaybı olmadan karışan iki sıvıdan eşit hacimler alınarak karışım hazırlanıyor. Karışımın özkütlesi kaç g/cm³ olur?",
+     "o": [
+      "1,5 g/cm³",
+      "2 g/cm³",
+      "2,5 g/cm³",
+      "4 g/cm³",
+      "3 g/cm³"
+     ],
+     "a": 1,
+     "e": "Eşit hacimli karışımda özkütle aritmetik ortalamadır: (1 + 3) / 2 = 2 g/cm³.",
+     "l": 2
+    },
+    {
+     "q": "Özkütleleri 2 g/cm³ ve 3 g/cm³ olan iki sıvıdan eşit kütleler alınıp hacim kaybı olmadan karıştırılıyor. Karışımın özkütlesi kaç g/cm³'tür?",
+     "o": [
+      "2,5 g/cm³",
+      "2,2 g/cm³",
+      "2,6 g/cm³",
+      "5 g/cm³",
+      "2,4 g/cm³"
+     ],
+     "a": 4,
+     "e": "Eşit kütleli karışımda d = 2·d1·d2 / (d1 + d2) = 2·2·3 / 5 = 2,4 g/cm³ olur; sonuç küçük özkütleye daha yakındır.",
+     "l": 3
+    },
+    {
+     "q": "Özkütlesi 1,5 g/cm³ olan sıvıdan 30 g ile özkütlesi 2 g/cm³ olan sıvıdan 40 g, hacim kaybı olmadan karıştırılıyor. Karışımın özkütlesi kaç g/cm³ olur?",
+     "o": [
+      "1,5 g/cm³",
+      "1,75 g/cm³",
+      "1,6 g/cm³",
+      "1,8 g/cm³",
+      "3,5 g/cm³"
+     ],
+     "a": 1,
+     "e": "Hacimler 30/1,5 = 20 cm³ ve 40/2 = 20 cm³'tür. d = (30 + 40) / (20 + 20) = 70 / 40 = 1,75 g/cm³.",
+     "l": 2
+    },
+    {
+     "q": "Bir maddenin kütle-hacim grafiğinde doğrunun eğimi hangi büyüklüğü verir?",
+     "o": [
+      "Ağırlığı",
+      "Hacmi",
+      "Öz ısıyı",
+      "Özkütleyi",
+      "Basıncı"
+     ],
+     "a": 3,
+     "e": "Eğim = kütle / hacim = özkütledir; eğimi büyük olan maddenin özkütlesi büyüktür.",
+     "l": 1
+    },
+    {
+     "q": "2,5 g/cm³ özkütle SI biriminde kaç kg/m³'e eşittir?",
+     "o": [
+      "2500 kg/m³",
+      "25 kg/m³",
+      "250 kg/m³",
+      "0,0025 kg/m³",
+      "25 000 kg/m³"
+     ],
+     "a": 0,
+     "e": "1 g/cm³ = 1000 kg/m³ olduğundan 2,5 g/cm³ = 2500 kg/m³'tür.",
+     "l": 2
+    },
+    {
+     "q": "Ağzına kadar suyla dolu bir taşırma kabına 120 g kütleli, suda tamamen batan bir cisim bırakıldığında 15 cm³ su taşıyor. Cismin özkütlesi kaç g/cm³'tür?",
+     "o": [
+      "1,8 g/cm³",
+      "6 g/cm³",
+      "12 g/cm³",
+      "0,125 g/cm³",
+      "8 g/cm³"
+     ],
+     "a": 4,
+     "e": "Taşan suyun hacmi cismin hacmine eşittir: V = 15 cm³. d = 120 / 15 = 8 g/cm³.",
+     "l": 2
+    },
+    {
+     "q": "Aynı maddeden yapılmış küp biçimli bir cismin tüm kenarları 3 katına çıkarılırsa cismin dayanıklılığı nasıl değişir?",
+     "o": [
+      "3 katına çıkar",
+      "9 katına çıkar",
+      "1/3 katına iner",
+      "1/9 katına iner",
+      "Değişmez"
+     ],
+     "a": 2,
+     "e": "Kesit alanı 9, hacim 27 katına çıkar; dayanıklılık (alan/hacim) 9/27 = 1/3 katına iner.",
+     "l": 3
+    },
+    {
+     "q": "Bir karıncanın kendi ağırlığının kat kat fazlasını taşıyabilmesi en iyi hangi kavramla açıklanır?",
+     "o": [
+      "Karıncanın özkütlesinin büyük olmasıyla",
+      "Adezyon kuvvetinin kohezyondan küçük olmasıyla",
+      "Küçük cisimlerde kesit alanının hacme oranının büyük olmasıyla",
+      "Yüzey geriliminin büyük olmasıyla",
+      "Karıncanın kütle çekiminden etkilenmemesiyle"
+     ],
+     "a": 2,
+     "e": "Dayanıklılık kesit alanı/hacim oranıyla orantılıdır; boyut küçüldükçe bu oran büyür, bu nedenle küçük canlılar daha dayanıklıdır.",
+     "l": 2
+    },
+    {
+     "q": "Suyun ince bir cam boruda kaptaki seviyesinden yukarı yükselmesinin nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Su ile cam arasındaki adezyonun suyun kohezyonundan büyük olması",
+      "Suyun kohezyonunun adezyondan büyük olması",
+      "Suyun özkütlesinin camınkinden büyük olması",
+      "Açık hava basıncının boru içinde artması",
+      "Suyun yüzey geriliminin sıfır olması"
+     ],
+     "a": 0,
+     "e": "Adezyon kohezyondan büyük olduğunda sıvı yüzeyi ıslatır ve kılcal boruda yükselir.",
+     "l": 1
+    },
+    {
+     "q": "Cam bir boruya konan cıvanın serbest yüzeyi nasıl görünür?",
+     "o": [
+      "İç bükey (çukur)",
+      "Tamamen düz",
+      "Dalgalı",
+      "Dış bükey (tümsek)",
+      "Boru kenarlarında yükselmiş"
+     ],
+     "a": 3,
+     "e": "Cıvada kohezyon, cıva-cam adezyonundan büyüktür; cıva camı ıslatmaz ve yüzeyi dış bükey olur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kılcallık olayına örnek değildir?",
+     "o": [
+      "Bitkilerde suyun köklerden yapraklara taşınması",
+      "Pipetle meyve suyu içilmesi",
+      "Kâğıt havlunun dökülen suyu çekmesi",
+      "Kandil fitilinin yağı yukarı çekmesi",
+      "Çaya batırılan kesme şekerin ıslanarak yukarıdan da ıslanması"
+     ],
+     "a": 1,
+     "e": "Pipetle sıvı içilmesi, pipet içindeki basıncın düşürülmesi ve açık hava basıncının sıvıyı itmesiyle olur; kılcallıkla ilgisi yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Bir kaptaki suyun yüzey gerilimini azaltmak için aşağıdakilerden hangisi yapılmalıdır?",
+     "o": [
+      "Suyu soğutmak",
+      "Suyu daha geniş bir kaba aktarmak",
+      "Suyun miktarını artırmak",
+      "Kabın ağzını kapatmak",
+      "Suya deterjan eklemek"
+     ],
+     "a": 4,
+     "e": "Deterjan ve sabun su molekülleri arasındaki kohezyonu zayıflatarak yüzey gerilimini azaltır; sıcaklığı artırmak da aynı etkiyi yapar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi yüzey gerilimiyle açıklanamaz?",
+     "o": [
+      "Su örümceğinin su üzerinde yürüyebilmesi",
+      "Çelik bir geminin denizde yüzmesi",
+      "Dikkatle bırakılan jiletin su yüzeyinde kalması",
+      "Yağmur damlalarının küresele yakın şekil alması",
+      "Dikiş iğnesinin yavaşça bırakılınca su yüzünde durması"
+     ],
+     "a": 1,
+     "e": "Geminin yüzmesi kaldırma kuvveti (Arşimet ilkesi) ile açıklanır; diğerleri yüzey geriliminin sonucudur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi plazma hâline örnek değildir?",
+     "o": [
+      "Güneş'in yapısındaki madde",
+      "Şimşek sırasında havada oluşan iletken kanal",
+      "Floresan lambanın içindeki iyonlaşmış gaz",
+      "Kaynayan sudan çıkan su buharı",
+      "Kutup ışıkları"
+     ],
+     "a": 3,
+     "e": "Su buharı iyonlaşmamış gaz hâlidir. Güneş, şimşek, floresan lamba ve kutup ışıkları iyonlaşmış gaz yani plazma örnekleridir.",
+     "l": 1
+    },
+    {
+     "q": "Plazma ile ilgili;\nI. İyonlaşmış gaz hâlidir.\nII. Elektrik akımını iletir.\nIII. Evrende en az bulunan madde hâlidir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Plazma iyonlaşmış gazdır ve elektriği iletir. Ancak evrendeki görünür maddenin büyük kısmı (yıldızlar) plazma hâlindedir; III yanlıştır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Bir sıvı ince cam boruya konulduğunda serbest yüzeyinin iç bükey (çukur) olduğu görülüyor. Buna göre;\nI. Sıvının cam ile adezyonu, kendi kohezyonundan büyüktür.\nII. Sıvının ince borudaki seviyesi, borunun daldırıldığı kaptaki seviyeden yüksektir.\nIII. Sıvı camı ıslatmaz.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "İç bükey yüzey adezyonun büyük olduğunu gösterir; böyle sıvılar camı ıslatır ve kılcal boruda yükselir. III yanlıştır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Saf bir maddenin özkütlesi aşağıdakilerden hangisine bağlı değildir?",
+     "o": [
+      "Maddenin miktarına",
+      "Sıcaklığa",
+      "Basınca",
+      "Maddenin cinsine",
+      "Maddenin fiziksel hâline"
+     ],
+     "a": 0,
+     "e": "Aynı koşullarda saf maddenin özkütlesi miktardan bağımsızdır; kütle artarsa hacim de aynı oranda artar.",
+     "l": 2
+    },
+    {
+     "q": "X maddesinden 40 g'ın hacmi 20 cm³, Y maddesinden 30 g'ın hacmi 30 cm³'tür. X ve Y'den eşit hacimler alınıp hacim kaybı olmadan karışım yapılırsa karışımın özkütlesi kaç g/cm³ olur?",
+     "o": [
+      "1,2 g/cm³",
+      "1,33 g/cm³",
+      "1,75 g/cm³",
+      "3 g/cm³",
+      "1,5 g/cm³"
+     ],
+     "a": 4,
+     "e": "d_X = 40/20 = 2 g/cm³, d_Y = 30/30 = 1 g/cm³. Eşit hacimde karışım: (2 + 1) / 2 = 1,5 g/cm³.",
+     "l": 3
+    },
+    {
+     "q": "Boş kütlesi 100 g olan bir kap tamamen suyla doldurulunca 300 g, aynı kap başka bir sıvıyla tamamen doldurulunca 260 g geliyor. Bu sıvının özkütlesi kaç g/cm³'tür? (d_su = 1 g/cm³)",
+     "o": [
+      "0,6 g/cm³",
+      "0,87 g/cm³",
+      "0,8 g/cm³",
+      "1,2 g/cm³",
+      "1,3 g/cm³"
+     ],
+     "a": 2,
+     "e": "Suyun kütlesi 200 g olduğundan kabın hacmi 200 cm³'tür. Sıvının kütlesi 160 g; d = 160 / 200 = 0,8 g/cm³.",
+     "l": 3
+    },
+    {
+     "q": "Kenar uzunluğu 2 cm olan türdeş bir küpün kütlesi 64 g'dır. Küpün yapıldığı maddenin özkütlesi kaç g/cm³'tür?",
+     "o": [
+      "4 g/cm³",
+      "16 g/cm³",
+      "8 g/cm³",
+      "32 g/cm³",
+      "2 g/cm³"
+     ],
+     "a": 2,
+     "e": "Hacim 2³ = 8 cm³'tür; d = 64 / 8 = 8 g/cm³.",
+     "l": 2
+    },
+    {
+     "q": "Aynı cins moleküller arasındaki çekim kuvvetine ne ad verilir?",
+     "o": [
+      "Kohezyon",
+      "Adezyon",
+      "Kılcallık",
+      "Yüzey gerilimi",
+      "Sürtünme"
+     ],
+     "a": 0,
+     "e": "Aynı cins moleküller arasındaki çekim kohezyon, farklı cins moleküller arasındaki çekim adezyondur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi tüm maddelerin ortak özelliklerinden biridir?",
+     "o": [
+      "Özkütle",
+      "Kaynama noktası",
+      "Öz ısı",
+      "Eylemsizlik",
+      "Genleşme katsayısı"
+     ],
+     "a": 3,
+     "e": "Eylemsizlik kütlesi olan her maddede bulunur. Özkütle, kaynama noktası, öz ısı ve genleşme katsayısı ayırt edici özelliklerdir.",
+     "l": 2
+    },
+    {
+     "q": "Aynı maddeden yapılmış ve kenar uzunlukları 1 cm ve 2 cm olan iki küpün dayanıklılıkları D1 ve D2'dir. D1 / D2 oranı kaçtır?",
+     "o": [
+      "1/4",
+      "2",
+      "1/2",
+      "1",
+      "4"
+     ],
+     "a": 1,
+     "e": "Dayanıklılık kesit alanı/hacim, yani küp için 1/a ile orantılıdır. D1 / D2 = (1/1) / (1/2) = 2 bulunur.",
+     "l": 3
+    },
+    {
+     "q": "Su dolu bir kaba daldırılan cam kılcal boru daha geniş çaplı bir boruyla değiştirilirse suyun boruda yükselme miktarı nasıl değişir?",
+     "o": [
+      "Artar",
+      "Değişmez",
+      "Su boruda alçalır",
+      "Su borudan taşar",
+      "Azalır"
+     ],
+     "a": 4,
+     "e": "Kılcal yükselme boru çapıyla ters orantılıdır; boru genişledikçe yükselme azalır.",
+     "l": 2
+    },
+    {
+     "q": "Sabit basınçta ısıtılan bir gazın özkütlesi nasıl değişir?",
+     "o": [
+      "Artar",
+      "Azalır",
+      "Değişmez",
+      "Önce artar sonra azalır",
+      "Sıfır olur"
+     ],
+     "a": 1,
+     "e": "Isınan gaz genleşir; kütle sabitken hacim arttığı için özkütle (m/V) azalır.",
+     "l": 2
+    },
+    {
+     "q": "200 cm³ su (1 g/cm³) ile 300 cm³ alkol (0,8 g/cm³) hacim kaybı olmadığı varsayılarak karıştırılıyor. Karışımın özkütlesi kaç g/cm³'tür?",
+     "o": [
+      "0,9 g/cm³",
+      "0,84 g/cm³",
+      "0,92 g/cm³",
+      "0,88 g/cm³",
+      "1,8 g/cm³"
+     ],
+     "a": 3,
+     "e": "Kütleler 200 g ve 300·0,8 = 240 g'dır. d = (200 + 240) / (200 + 300) = 440 / 500 = 0,88 g/cm³.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi özkütle birimidir?",
+     "o": [
+      "kg/m³",
+      "N/m²",
+      "kg·m/s²",
+      "J/kg",
+      "m³/kg"
+     ],
+     "a": 0,
+     "e": "Özkütle kütle bölü hacimdir; SI birimi kg/m³'tür. N/m² basınç, kg·m/s² kuvvet birimidir.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "fiz_kuvvet_hareket",
+   "title": "Kuvvet ve Hareket",
+   "minutes": 8,
+   "summary": [
+    [
+     "Temel kavramlar",
+     "Yol (alınan toplam mesafe) skaler, yer değiştirme (ilk konumdan son konuma çizilen vektör) vektörel bir büyüklüktür. Sürat = toplam yol / toplam zaman; hız = yer değiştirme / zaman. Kuvvet, hız, ivme, yer değiştirme ve momentum vektörel; kütle, zaman, enerji, iş ve sıcaklık skalerdir."
+    ],
+    [
+     "Düzgün doğrusal hareket",
+     "Hız sabittir, ivme sıfırdır: x = v·t. Konum-zaman grafiğinin eğimi hızı, hız-zaman grafiğinin altındaki alan yer değiştirmeyi verir."
+    ],
+    [
+     "Düzgün değişen hareket",
+     "İvme sabittir: a = Δv / Δt. Bağıntılar: v = v0 + a·t, x = v0·t + ½·a·t², v² = v0² + 2·a·x. Hız-zaman grafiğinin eğimi ivmeyi verir. Hız ile ivme aynı yönlüyse cisim hızlanır, zıt yönlüyse yavaşlar."
+    ],
+    [
+     "Newton'un hareket yasaları",
+     "1. yasa (eylemsizlik): Net kuvvet sıfırsa cisim durgunsa durur, hareketliyse sabit hızla devam eder. 2. yasa: F_net = m·a; ivme net kuvvetle aynı yöndedir. 3. yasa (etki-tepki): Etki ve tepki kuvvetleri eşit büyüklükte, zıt yönlüdür ve farklı cisimlere etki eder. 1 N, 1 kg kütleye 1 m/s² ivme kazandıran kuvvettir."
+    ],
+    [
+     "Ağırlık ve kütle",
+     "Kütle madde miktarıdır, değişmez (kg, eşit kollu terazi). Ağırlık G = m·g kütleye etki eden kütle çekim kuvvetidir (N, dinamometre); bulunulan yere göre değişir. Bu bölümde g = 10 m/s² alınır."
+    ],
+    [
+     "Sürtünme kuvveti",
+     "Sürtünme kuvveti harekete veya hareket eğilimine zıt yöndedir. Kinetik sürtünme f = k·N (k: sürtünme katsayısı, N: yüzeyin tepki kuvveti); yatay düzlemde ek kuvvet yoksa N = m·g. Sürtünme yüzeylerin cinsine ve tepki kuvvetine bağlıdır, temas yüzeyinin alanına bağlı değildir. Statik sürtünmenin en büyük değeri kinetik sürtünmeden biraz büyüktür."
+    ],
+    [
+     "Serbest düşme",
+     "Hava direnci ihmal edilirse cisimler kütlelerinden bağımsız olarak g ivmesiyle düşer: v = g·t, h = ½·g·t², v² = 2·g·h. Yukarı atışta cisim tepe noktasına t = v0/g sürede çıkar; çıkış yüksekliği h = v0²/(2g)'dir; tepe noktasında hız sıfır, ivme yine g'dir."
+    ],
+    [
+     "Yatay ve eğik atış",
+     "Yatay atışta yatay hız sabittir (x = v0·t), düşey hareket serbest düşmedir (h = ½·g·t²); uçuş süresi yalnızca yüksekliğe bağlıdır. Eğik atışta hız bileşenlere ayrılır: vx = v·cosα sabit kalır, vy = v·sinα ile düşey atış yapılır. Aynı süratle atılan cisimlerde menzil 45°'de en büyüktür; 30° ve 60° gibi tümler açılarda menziller eşittir. Tepe noktasında hız sıfır değil, vx'e eşittir."
+    ],
+    [
+     "Bağıl hareket",
+     "Aynı yönde giden iki aracın birbirine göre hızı hızlarının farkı, zıt yönde gidenlerin ise toplamıdır. Akıntılı suda yüzücünün yere göre hızı, kendi hızı ile akıntı hızının vektörel toplamıdır; karşı kıyıya geçiş süresi yalnızca akıntıya dik hız bileşenine bağlıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Yer değiştirme, hız, ivme, kuvvet, momentum vektörel; yol, sürat, kütle, enerji skaler.",
+    "v = v0 + at;  x = v0t + ½at²;  v² = v0² + 2ax.",
+    "x-t eğimi = hız; v-t eğimi = ivme; v-t altındaki alan = yer değiştirme.",
+    "F_net = m·a; etki-tepki farklı cisimlere etki eder, birbirini dengelemez.",
+    "G = m·g (g = 10 m/s²); kütle her yerde aynı, ağırlık yere göre değişir.",
+    "f_k = k·N; sürtünme yüzey alanına bağlı değildir.",
+    "Serbest düşme: h = ½gt², v = gt; kütleden bağımsız.",
+    "Yukarı atış: çıkış süresi v0/g, maksimum yükseklik v0²/2g.",
+    "Yatay atışta uçuş süresi yalnız yüksekliğe bağlı; menzil = v0·t.",
+    "Eğik atışta menzil 45°'de en büyük; tümler açılarda menzil eşit."
+   ],
+   "haps": [
+    {
+     "f": "Hız-zaman grafiğinin eğimi neyi verir?",
+     "b": "İvmeyi."
+    },
+    {
+     "f": "Newton'un 2. yasası?",
+     "b": "F_net = m·a; ivme net kuvvet yönündedir."
+    },
+    {
+     "f": "Etki-tepki kuvvetleri neden birbirini dengelemez?",
+     "b": "Farklı cisimlere etki ederler."
+    },
+    {
+     "f": "20 m/s ile yukarı atılan cisim kaç metre yükselir? (g = 10)",
+     "b": "h = v²/2g = 400/20 = 20 m."
+    },
+    {
+     "f": "Yatay atışta uçuş süresi neye bağlıdır?",
+     "b": "Yalnızca atış yüksekliğine (h = ½gt²)."
+    },
+    {
+     "f": "Aynı süratle atışta en büyük menzil hangi açıda?",
+     "b": "45°."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdakilerden hangisi vektörel bir büyüklüktür?",
+     "o": [
+      "Kütle",
+      "Sürat",
+      "İvme",
+      "Enerji",
+      "Zaman"
+     ],
+     "a": 2,
+     "e": "İvmenin büyüklüğü yanında yönü de vardır; bu yüzden vektöreldir. Kütle, sürat, enerji ve zaman skalerdir.",
+     "l": 1
+    },
+    {
+     "q": "72 km/h'lik hız kaç m/s'ye eşittir?",
+     "o": [
+      "20 m/s",
+      "7,2 m/s",
+      "12 m/s",
+      "36 m/s",
+      "259,2 m/s"
+     ],
+     "a": 0,
+     "e": "km/h'yi m/s'ye çevirmek için 3,6'ya bölünür: 72 / 3,6 = 20 m/s.",
+     "l": 1
+    },
+    {
+     "q": "Sabit 15 m/s hızla doğrusal yolda giden bir bisikletli 4 saniyede kaç metre yol alır?",
+     "o": [
+      "3,75 m",
+      "19 m",
+      "45 m",
+      "60 m",
+      "120 m"
+     ],
+     "a": 3,
+     "e": "Düzgün doğrusal harekette x = v·t = 15·4 = 60 m.",
+     "l": 1
+    },
+    {
+     "q": "Durgun hâlden 2 m/s² sabit ivmeyle harekete başlayan bir aracın 5. saniyenin sonundaki hızı kaç m/s olur?",
+     "o": [
+      "2,5 m/s",
+      "10 m/s",
+      "7 m/s",
+      "25 m/s",
+      "50 m/s"
+     ],
+     "a": 1,
+     "e": "v = v0 + a·t = 0 + 2·5 = 10 m/s.",
+     "l": 2
+    },
+    {
+     "q": "Durgun hâlden 4 m/s² sabit ivmeyle hızlanan bir cisim ilk 5 saniyede kaç metre yol alır?",
+     "o": [
+      "20 m",
+      "40 m",
+      "100 m",
+      "25 m",
+      "50 m"
+     ],
+     "a": 4,
+     "e": "x = ½·a·t² = ½·4·5² = 50 m.",
+     "l": 2
+    },
+    {
+     "q": "20 m/s hızla giden bir otomobil frene basıldığında 5 m/s² sabit ivmeyle yavaşlıyor. Otomobil duruncaya kadar kaç metre yol alır?",
+     "o": [
+      "4 m",
+      "40 m",
+      "20 m",
+      "80 m",
+      "100 m"
+     ],
+     "a": 1,
+     "e": "v² = v0² − 2·a·x bağıntısından 0 = 400 − 2·5·x, x = 40 m bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Kütlesi 5 kg olan bir cisme 20 N büyüklüğünde net kuvvet etki ediyor. Cismin ivmesi kaç m/s²'dir?",
+     "o": [
+      "0,25 m/s²",
+      "15 m/s²",
+      "25 m/s²",
+      "4 m/s²",
+      "100 m/s²"
+     ],
+     "a": 3,
+     "e": "Newton'un 2. yasasına göre a = F_net / m = 20 / 5 = 4 m/s².",
+     "l": 2
+    },
+    {
+     "q": "Sürtünmesiz yatay düzlemdeki 2 kg kütleli cisme doğu yönünde 30 N, batı yönünde 10 N büyüklüğünde iki yatay kuvvet uygulanıyor. Cismin ivmesi kaç m/s²'dir?",
+     "o": [
+      "10 m/s² (doğu yönünde)",
+      "20 m/s² (doğu yönünde)",
+      "5 m/s² (batı yönünde)",
+      "15 m/s² (doğu yönünde)",
+      "40 m/s² (doğu yönünde)"
+     ],
+     "a": 0,
+     "e": "Net kuvvet 30 − 10 = 20 N doğu yönündedir; a = 20 / 2 = 10 m/s² ve yönü net kuvvetle aynıdır.",
+     "l": 2
+    },
+    {
+     "q": "Yatay düzlemde duran 4 kg kütleli cisme 20 N yatay kuvvet uygulanıyor. Cisim ile yüzey arasındaki kinetik sürtünme katsayısı 0,2 ise cismin ivmesi kaç m/s² olur? (g = 10 m/s²)",
+     "o": [
+      "2 m/s²",
+      "5 m/s²",
+      "4 m/s²",
+      "1 m/s²",
+      "3 m/s²"
+     ],
+     "a": 4,
+     "e": "Sürtünme f = k·m·g = 0,2·4·10 = 8 N. Net kuvvet 20 − 8 = 12 N, a = 12 / 4 = 3 m/s².",
+     "l": 3
+    },
+    {
+     "q": "Kütlesi 70 kg olan bir askerin yeryüzündeki ağırlığı kaç N'dur? (g = 10 m/s²)",
+     "o": [
+      "7 N",
+      "70 N",
+      "700 N",
+      "80 N",
+      "7000 N"
+     ],
+     "a": 2,
+     "e": "G = m·g = 70·10 = 700 N.",
+     "l": 1
+    },
+    {
+     "q": "Bir astronot Dünya'dan Ay'a gittiğinde kütlesi ve ağırlığı için ne söylenebilir?",
+     "o": [
+      "Kütlesi de ağırlığı da azalır.",
+      "Kütlesi azalır, ağırlığı değişmez.",
+      "Kütlesi değişmez, ağırlığı azalır.",
+      "Kütlesi de ağırlığı da değişmez.",
+      "Kütlesi artar, ağırlığı azalır."
+     ],
+     "a": 2,
+     "e": "Kütle madde miktarıdır ve her yerde aynıdır. Ay'ın çekim ivmesi daha küçük olduğu için ağırlık (G = m·g) azalır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi eylemsizliğe örnektir?",
+     "o": [
+      "Otobüs aniden fren yapınca ayaktaki yolcuların öne doğru savrulması",
+      "Topa vurulunca topun hızlanması",
+      "Yokuş aşağı bırakılan arabanın hızlanması",
+      "Mıknatısın çiviyi çekmesi",
+      "Yağmur damlalarının yere düşmesi"
+     ],
+     "a": 0,
+     "e": "Yolcuların bedeni hareket durumunu korumak ister; otobüs yavaşlarken yolcular öne doğru hareketine devam eder. Bu, eylemsizliktir.",
+     "l": 1
+    },
+    {
+     "q": "Masa üzerinde duran bir kitaba Dünya'nın uyguladığı çekim kuvvetinin (ağırlığın) tepkisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Masanın kitaba uyguladığı tepki kuvveti",
+      "Kitabın masaya uyguladığı baskı kuvveti",
+      "Masanın Dünya'ya uyguladığı kuvvet",
+      "Kitabın Dünya'yı kendine çekmesi",
+      "Havanın kitaba uyguladığı basınç kuvveti"
+     ],
+     "a": 3,
+     "e": "Etki-tepki çiftinde cisimler yer değiştirir: Dünya kitabı çekiyorsa tepki, kitabın Dünya'yı çekmesidir. Masanın kitaba uyguladığı kuvvet ise dengeleyici bir kuvvettir.",
+     "l": 2
+    },
+    {
+     "q": "Kinetik sürtünme kuvveti aşağıdakilerden hangisine bağlı değildir?",
+     "o": [
+      "Yüzeylerin cinsine",
+      "Temas eden yüzeylerin alanına",
+      "Yüzeyin cisme uyguladığı tepki kuvvetine",
+      "Yüzeylerin pürüzlülüğüne",
+      "Cismin ağırlığına (yatay düzlemde)"
+     ],
+     "a": 1,
+     "e": "f = k·N bağıntısında yüzey alanı yer almaz; sürtünme yüzeylerin cinsine ve tepki kuvvetine bağlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Hava direncinin ihmal edildiği bir ortamda serbest bırakılan cismin 3. saniyenin sonundaki hızı kaç m/s'dir? (g = 10 m/s²)",
+     "o": [
+      "3 m/s",
+      "10 m/s",
+      "45 m/s",
+      "90 m/s",
+      "30 m/s"
+     ],
+     "a": 4,
+     "e": "Serbest düşmede v = g·t = 10·3 = 30 m/s.",
+     "l": 1
+    },
+    {
+     "q": "45 m yükseklikten serbest bırakılan bir cisim kaç saniyede yere ulaşır? (g = 10 m/s², hava direnci yok)",
+     "o": [
+      "2 s",
+      "3 s",
+      "4,5 s",
+      "9 s",
+      "1,5 s"
+     ],
+     "a": 1,
+     "e": "h = ½·g·t² ⇒ 45 = 5·t², t² = 9, t = 3 s.",
+     "l": 2
+    },
+    {
+     "q": "Yerden 30 m/s hızla düşey yukarı atılan bir cisim en fazla kaç metre yükselir? (g = 10 m/s², hava direnci yok)",
+     "o": [
+      "30 m",
+      "60 m",
+      "90 m",
+      "45 m",
+      "15 m"
+     ],
+     "a": 3,
+     "e": "h_max = v0² / (2g) = 900 / 20 = 45 m.",
+     "l": 2
+    },
+    {
+     "q": "Hava direncinin önemsiz olduğu ortamda 40 m/s hızla düşey yukarı atılan cismin atıldıktan 5 s sonraki hızı için ne söylenebilir? (g = 10 m/s²)",
+     "o": [
+      "10 m/s, aşağı yönde",
+      "10 m/s, yukarı yönde",
+      "Sıfır, tepe noktasındadır",
+      "50 m/s, aşağı yönde",
+      "90 m/s, aşağı yönde"
+     ],
+     "a": 0,
+     "e": "Cisim 40/10 = 4 s'de tepe noktasına çıkar; kalan 1 s serbest düşer ve 10·1 = 10 m/s hızla aşağı yönde hareket eder (v = 40 − 50 = −10 m/s).",
+     "l": 3
+    },
+    {
+     "q": "80 m yükseklikteki bir yapının tepesinden 15 m/s hızla yatay atılan cisim, atıldığı noktanın düşey izdüşümünden kaç metre uzağa düşer? (g = 10 m/s², hava direnci yok)",
+     "o": [
+      "45 m",
+      "80 m",
+      "120 m",
+      "30 m",
+      "60 m"
+     ],
+     "a": 4,
+     "e": "Uçuş süresi h = ½·g·t² ⇒ 80 = 5·t², t = 4 s. Yatay uzaklık x = 15·4 = 60 m.",
+     "l": 2
+    },
+    {
+     "q": "20 m yükseklikten 10 m/s hızla yatay atılan bir cismin yere çarpma hızının büyüklüğü kaç m/s'dir? (g = 10 m/s², hava direnci yok)",
+     "o": [
+      "20 m/s",
+      "30 m/s",
+      "10√5 m/s",
+      "10√3 m/s",
+      "10√2 m/s"
+     ],
+     "a": 2,
+     "e": "Düşme süresi 2 s olduğundan düşey hız 10·2 = 20 m/s olur. Yatay hız 10 m/s sabittir: v = √(10² + 20²) = √500 = 10√5 m/s.",
+     "l": 3
+    },
+    {
+     "q": "Yatayla 37° açı yapacak şekilde 50 m/s hızla atılan cismin tepe noktasındaki hızı kaç m/s'dir? (sin37° = 0,6; cos37° = 0,8; hava direnci yok)",
+     "o": [
+      "0 m/s",
+      "30 m/s",
+      "40 m/s",
+      "50 m/s",
+      "25 m/s"
+     ],
+     "a": 2,
+     "e": "Tepe noktasında düşey hız sıfırdır, yalnızca sabit kalan yatay bileşen vardır: vx = 50·cos37° = 50·0,8 = 40 m/s.",
+     "l": 2
+    },
+    {
+     "q": "Yerden yatayla 53° açı yapacak şekilde 50 m/s hızla atılan cismin menzili kaç metredir? (sin53° = 0,8; cos53° = 0,6; g = 10 m/s², hava direnci yok)",
+     "o": [
+      "240 m",
+      "120 m",
+      "160 m",
+      "250 m",
+      "320 m"
+     ],
+     "a": 0,
+     "e": "vy = 50·0,8 = 40 m/s, vx = 50·0,6 = 30 m/s. Uçuş süresi 2·40/10 = 8 s; menzil x = 30·8 = 240 m.",
+     "l": 3
+    },
+    {
+     "q": "Hava direnci ihmal edildiğinde, aynı süratle yerden eğik atılan cisimlerin menzili hangi atış açısında en büyük olur?",
+     "o": [
+      "30°",
+      "60°",
+      "90°",
+      "45°",
+      "15°"
+     ],
+     "a": 3,
+     "e": "Menzil sin2α ile orantılıdır ve 2α = 90° yani α = 45° olduğunda en büyüktür.",
+     "l": 1
+    },
+    {
+     "q": "Düz bir yolda aynı yönde giden iki araçtan birinin hızı 90 km/h, diğerininki 60 km/h'tir. Hızlı araçtaki yolcu, yavaş aracı kendine göre hangi hızla hareket ediyor görür?",
+     "o": [
+      "150 km/h, kendi hareket yönünde",
+      "30 km/h, kendi hareket yönüne zıt yönde",
+      "30 km/h, kendi hareket yönünde",
+      "60 km/h, kendi hareket yönüne zıt yönde",
+      "150 km/h, kendi hareket yönüne zıt yönde"
+     ],
+     "a": 1,
+     "e": "Bağıl hız v_yavaş − v_hızlı = 60 − 90 = −30 km/h'tir; yolcu yavaş aracın geride kaldığını, yani 30 km/h ile geriye gittiğini görür.",
+     "l": 2
+    },
+    {
+     "q": "Genişliği 80 m olan bir nehirde akıntı hızı 3 m/s'dir. Durgun suda 4 m/s hızla yüzebilen bir yüzücü kıyıya dik doğrultuda yüzmeye başlarsa karşı kıyıya vardığında başladığı noktanın tam karşısından akıntı yönünde kaç metre uzakta olur?",
+     "o": [
+      "20 m",
+      "80 m",
+      "100 m",
+      "45 m",
+      "60 m"
+     ],
+     "a": 4,
+     "e": "Karşıya geçiş süresi yalnız dik bileşene bağlıdır: t = 80 / 4 = 20 s. Bu sürede akıntı yönünde 3·20 = 60 m sürüklenir.",
+     "l": 3
+    },
+    {
+     "q": "Hız-zaman grafiğinde grafik ile zaman ekseni arasında kalan alan hangi büyüklüğü verir?",
+     "o": [
+      "İvmeyi",
+      "Yer değiştirmeyi",
+      "Kuvveti",
+      "Kütleyi",
+      "Momentumu"
+     ],
+     "a": 1,
+     "e": "v-t grafiğinin altındaki alan hız × zamandır, yani yer değiştirmeyi verir. Eğim ise ivmeyi verir.",
+     "l": 1
+    },
+    {
+     "q": "Newton'un hareket yasalarıyla ilgili;\nI. Bir cisme etki eden net kuvvet sıfırsa cisim kesinlikle durgundur.\nII. Cismin ivmesi her zaman net kuvvetle aynı yöndedir.\nIII. Etki ve tepki kuvvetleri aynı cisme etki ettikleri için birbirini dengeler.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Net kuvvet sıfırsa cisim durgun olabileceği gibi sabit hızla da hareket edebilir (I yanlış). Etki-tepki farklı cisimlere etki eder (III yanlış). Yalnız II doğrudur.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Hava direncinin olmadığı bir ortamda aynı yükseklikten aynı anda serbest bırakılan 1 kg ve 5 kg kütleli iki demir bilye için ne söylenebilir?",
+     "o": [
+      "5 kg'lık bilye 5 kat önce düşer.",
+      "1 kg'lık bilye önce düşer.",
+      "5 kg'lık bilye biraz önce düşer.",
+      "İkisi aynı anda yere düşer.",
+      "İkisinin ivmesi farklıdır."
+     ],
+     "a": 3,
+     "e": "Serbest düşmede tüm cisimler kütleden bağımsız olarak aynı g ivmesiyle düşer; bu yüzden yere aynı anda ulaşırlar.",
+     "l": 2
+    },
+    {
+     "q": "Sürtünmesiz yatay düzlemde birbirine bitişik duran 2 kg ve 3 kg kütleli iki bloktan 2 kg'lık olana 20 N yatay kuvvet uygulanarak bloklar birlikte itiliyor. 2 kg'lık blok 3 kg'lık bloğa kaç N kuvvet uygular?",
+     "o": [
+      "12 N",
+      "8 N",
+      "20 N",
+      "10 N",
+      "4 N"
+     ],
+     "a": 0,
+     "e": "Sistemin ivmesi a = 20 / (2 + 3) = 4 m/s²'dir. 3 kg'lık bloğu hızlandıran kuvvet 3·4 = 12 N'dur.",
+     "l": 3
+    },
+    {
+     "q": "Bir araç 120 km'lik yolun ilk 60 km'sini 60 km/h, kalan 60 km'sini 30 km/h sabit süratle gidiyor. Aracın bu yolculuktaki ortalama sürati kaç km/h'tir?",
+     "o": [
+      "45 km/h",
+      "50 km/h",
+      "35 km/h",
+      "90 km/h",
+      "40 km/h"
+     ],
+     "a": 4,
+     "e": "İlk bölüm 1 saat, ikinci bölüm 2 saat sürer. Ortalama sürat = toplam yol / toplam zaman = 120 / 3 = 40 km/h; süratlerin aritmetik ortalaması (45) değildir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "fiz_is_enerji",
+   "title": "İş, Güç ve Enerji",
+   "minutes": 7,
+   "summary": [
+    [
+     "İş",
+     "Fizikte iş, kuvvetin cismi kendi doğrultusunda yer değiştirmesiyle yapılır: W = F·x·cosθ. Birimi joule'dür (1 J = 1 N·m). Kuvvet harekete dik ise (θ = 90°) iş sıfırdır; örneğin çantayı yatay yolda sabit yükseklikte taşıyan kişi çantanın ağırlığına karşı iş yapmaz, dairesel harekette merkezcil kuvvet iş yapmaz. Kuvvet harekete zıtsa (sürtünme) iş negatiftir."
+    ],
+    [
+     "Güç",
+     "Güç, birim zamanda yapılan iş veya aktarılan enerjidir: P = W / t. Birimi watt'tır (1 W = 1 J/s). Sabit hızla hareket ettiren kuvvet için P = F·v. 1 kW = 1000 W; elektrik tüketiminde kullanılan 1 kWh = 3,6·10⁶ J'dür (bir enerji birimidir)."
+    ],
+    [
+     "Kinetik enerji",
+     "Hareket enerjisidir: Ek = ½·m·v². Hız 2 katına çıkarsa kinetik enerji 4 katına çıkar. İş-enerji teoremine göre net kuvvetin yaptığı iş kinetik enerjideki değişime eşittir: W_net = ΔEk."
+    ],
+    [
+     "Potansiyel enerji",
+     "Yer çekimi potansiyel enerjisi Ep = m·g·h'dir; h seçilen referans düzeyine göre ölçülür. Esneklik potansiyel enerjisi Ep = ½·k·x² (k yay sabiti, x uzama veya sıkışma miktarı)."
+    ],
+    [
+     "Mekanik enerjinin korunumu",
+     "Sürtünmesiz ortamda mekanik enerji (Ek + Ep) korunur. h yüksekliğinden serbest bırakılan cismin yere çarpma hızı v = √(2gh)'tır ve kütleye bağlı değildir. Sürtünme varsa mekanik enerjinin bir kısmı ısı enerjisine dönüşür; toplam enerji yine korunur (enerji yoktan var edilemez, vardan yok edilemez)."
+    ],
+    [
+     "Verim",
+     "Verim = (yararlı enerji veya iş / harcanan toplam enerji) × 100. Gerçek makinelerde sürtünme nedeniyle verim her zaman %100'den küçüktür. Örneğin 500 J enerji harcayıp 400 J yararlı iş yapan makinenin verimi %80'dir."
+    ],
+    [
+     "Enerji kaynakları",
+     "Yenilenebilir kaynaklar: güneş, rüzgâr, hidroelektrik, jeotermal, biyokütle, dalga, gel-git. Yenilenemez kaynaklar: kömür, petrol, doğal gaz (fosil yakıtlar) ve nükleer yakıtlar. Hidroelektrik santralde suyun potansiyel enerjisi önce kinetik, sonra elektrik enerjisine dönüşür."
+    ]
+   ],
+   "mustKnow": [
+    "W = F·x·cosθ; kuvvet harekete dik ise iş sıfır.",
+    "P = W/t = F·v; 1 W = 1 J/s; 1 kWh = 3,6·10⁶ J.",
+    "Ek = ½mv²; hız 2 kat → Ek 4 kat.",
+    "Ep = mgh; esneklik Ep = ½kx².",
+    "W_net = ΔEk (iş-enerji teoremi).",
+    "Sürtünmesiz: Ek + Ep sabit; düşme hızı √(2gh), kütleden bağımsız.",
+    "Verim = yararlı / harcanan × 100; gerçek makinede < %100.",
+    "kWh bir güç değil enerji birimidir."
+   ],
+   "haps": [
+    {
+     "f": "Kuvvet hareket yönüne dik ise yapılan iş?",
+     "b": "Sıfırdır (cos 90° = 0)."
+    },
+    {
+     "f": "1 kWh kaç joule'dür?",
+     "b": "3,6·10⁶ J."
+    },
+    {
+     "f": "Hızı 3 katına çıkan cismin kinetik enerjisi?",
+     "b": "9 katına çıkar."
+    },
+    {
+     "f": "5 m yükseklikten bırakılan cismin yere çarpma hızı? (g = 10)",
+     "b": "v = √(2·10·5) = 10 m/s."
+    },
+    {
+     "f": "İş-enerji teoremi nedir?",
+     "b": "Net kuvvetin yaptığı iş = kinetik enerji değişimi."
+    },
+    {
+     "f": "Verim formülü?",
+     "b": "Verim = (yararlı iş / harcanan enerji) × 100."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdaki büyüklüklerden hangisinin SI birimi joule'dür?",
+     "o": [
+      "Güç",
+      "Kuvvet",
+      "Kinetik enerji",
+      "Basınç",
+      "Momentum"
+     ],
+     "a": 2,
+     "e": "Joule iş ve enerji birimidir; kinetik enerji de bir enerji türüdür. Gücün birimi watt, kuvvetin newton, basıncın pascaldır.",
+     "l": 1
+    },
+    {
+     "q": "Bir cisme 50 N'luk kuvvet uygulanarak cisim kuvvet doğrultusunda 4 m yer değiştiriyor. Bu kuvvetin yaptığı iş kaç J'dür?",
+     "o": [
+      "200 J",
+      "12,5 J",
+      "54 J",
+      "46 J",
+      "400 J"
+     ],
+     "a": 0,
+     "e": "W = F·x = 50·4 = 200 J.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki durumların hangisinde fiziksel anlamda iş yapılmaz?",
+     "o": [
+      "Bir öğrencinin çantasını yerden masaya kaldırması",
+      "Bir vincin yükü yukarı çekmesi",
+      "Bir atın arabayı yolda çekmesi",
+      "Bir kişinin hareket etmeyen bir duvarı dakikalarca itmesi",
+      "Bir askerin sandığı zeminde iterek kaydırması"
+     ],
+     "a": 3,
+     "e": "İş için kuvvet doğrultusunda yer değiştirme gerekir. Duvar hareket etmediği için yorulmaya rağmen iş yapılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Bir kişi çantasını yatay yolda sabit hızla ve sabit yükseklikte taşıyor. Kişinin çantayı tutmak için uyguladığı düşey kuvvetin yaptığı iş için ne söylenebilir?",
+     "o": [
+      "Pozitiftir, çünkü kişi yorulur.",
+      "Sıfırdır, çünkü kuvvet yer değiştirmeye diktir.",
+      "Negatiftir, çünkü kuvvet aşağı yöndedir.",
+      "Çantanın ağırlığı ile yolun çarpımına eşittir.",
+      "Çantanın kinetik enerjisine eşittir."
+     ],
+     "a": 1,
+     "e": "W = F·x·cos90° = 0'dır. Düşey kuvvet yatay yer değiştirmeye dik olduğundan iş yapmaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir sandık, yatayla 60° açı yapan 100 N'luk kuvvetle yatay zeminde 10 m çekiliyor. Bu kuvvetin yaptığı iş kaç J'dür? (cos60° = 0,5)",
+     "o": [
+      "1000 J",
+      "50 J",
+      "866 J",
+      "200 J",
+      "500 J"
+     ],
+     "a": 4,
+     "e": "W = F·x·cosθ = 100·10·0,5 = 500 J. Yalnızca kuvvetin hareket doğrultusundaki bileşeni iş yapar.",
+     "l": 2
+    },
+    {
+     "q": "Bir motor 30 saniyede 600 J iş yapıyor. Motorun gücü kaç W'tır?",
+     "o": [
+      "0,05 W",
+      "20 W",
+      "18 000 W",
+      "630 W",
+      "200 W"
+     ],
+     "a": 1,
+     "e": "P = W / t = 600 / 30 = 20 W.",
+     "l": 2
+    },
+    {
+     "q": "Gücü 1200 W olan bir elektrikli ısıtıcı 2 saat çalıştırılırsa kaç kWh elektrik enerjisi harcar?",
+     "o": [
+      "0,6 kWh",
+      "1,2 kWh",
+      "24 kWh",
+      "2,4 kWh",
+      "2400 kWh"
+     ],
+     "a": 3,
+     "e": "E = P·t = 1,2 kW · 2 h = 2,4 kWh.",
+     "l": 2
+    },
+    {
+     "q": "Gücün SI birimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Watt",
+      "Joule",
+      "Newton",
+      "Pascal",
+      "Kilowattsaat"
+     ],
+     "a": 0,
+     "e": "Güç birim zamanda yapılan iştir; birimi watt'tır (1 W = 1 J/s). Kilowattsaat ise enerji birimidir.",
+     "l": 1
+    },
+    {
+     "q": "Kütlesi 4 kg olan bir cisim 5 m/s hızla hareket ediyor. Cismin kinetik enerjisi kaç J'dür?",
+     "o": [
+      "10 J",
+      "20 J",
+      "100 J",
+      "200 J",
+      "50 J"
+     ],
+     "a": 4,
+     "e": "Ek = ½·m·v² = ½·4·5² = 50 J.",
+     "l": 2
+    },
+    {
+     "q": "Kütlesi sabit olan bir cismin hızı 2 katına çıkarılırsa kinetik enerjisi nasıl değişir?",
+     "o": [
+      "2 katına çıkar.",
+      "Değişmez.",
+      "4 katına çıkar.",
+      "Yarıya iner.",
+      "8 katına çıkar."
+     ],
+     "a": 2,
+     "e": "Kinetik enerji hızın karesiyle orantılıdır (Ek = ½mv²); hız 2 kat olursa enerji 2² = 4 kat olur.",
+     "l": 1
+    },
+    {
+     "q": "Kütlesi 2 kg olan bir saksı yerden 15 m yükseklikteki balkonda duruyor. Saksının yere göre potansiyel enerjisi kaç J'dür? (g = 10 m/s²)",
+     "o": [
+      "30 J",
+      "150 J",
+      "300 J",
+      "17 J",
+      "3000 J"
+     ],
+     "a": 2,
+     "e": "Ep = m·g·h = 2·10·15 = 300 J.",
+     "l": 2
+    },
+    {
+     "q": "Yay sabiti 200 N/m olan bir yay 0,1 m sıkıştırılıyor. Yayda depolanan esneklik potansiyel enerjisi kaç J'dür?",
+     "o": [
+      "1 J",
+      "2 J",
+      "10 J",
+      "20 J",
+      "0,5 J"
+     ],
+     "a": 0,
+     "e": "Ep = ½·k·x² = ½·200·(0,1)² = 1 J.",
+     "l": 2
+    },
+    {
+     "q": "Hava direncinin ihmal edildiği ortamda 20 m yükseklikten serbest bırakılan bir cismin yere çarpma hızı kaç m/s'dir? (g = 10 m/s²)",
+     "o": [
+      "10 m/s",
+      "14 m/s",
+      "40 m/s",
+      "20 m/s",
+      "200 m/s"
+     ],
+     "a": 3,
+     "e": "Mekanik enerjinin korunumundan v = √(2·g·h) = √(2·10·20) = √400 = 20 m/s.",
+     "l": 2
+    },
+    {
+     "q": "Sürtünmesiz bir rampada yerden 5 m yükseklikteki noktadan durgun hâlde bırakılan cisim, yerden 1,8 m yükseklikteki noktadan geçerken kaç m/s hızla hareket eder? (g = 10 m/s²)",
+     "o": [
+      "6 m/s",
+      "8 m/s",
+      "10 m/s",
+      "4 m/s",
+      "64 m/s"
+     ],
+     "a": 1,
+     "e": "İnilen yükseklik 5 − 1,8 = 3,2 m'dir. v² = 2·g·Δh = 2·10·3,2 = 64, v = 8 m/s.",
+     "l": 3
+    },
+    {
+     "q": "Yatay pürüzlü bir zeminde 10 m/s hızla kaymaya başlayan 2 kg kütleli cisim bir süre sonra duruyor. Bu süreçte sürtünme nedeniyle ısıya dönüşen enerji kaç J'dür?",
+     "o": [
+      "20 J",
+      "50 J",
+      "200 J",
+      "10 J",
+      "100 J"
+     ],
+     "a": 4,
+     "e": "İş-enerji teoremine göre sürtünmenin yaptığı iş kinetik enerjideki azalmaya eşittir: ½·2·10² = 100 J ısıya dönüşür.",
+     "l": 3
+    },
+    {
+     "q": "Yatay zeminde 10 m/s hızla kaymaya başlayan 2 kg kütleli cisme hareketi boyunca 5 N büyüklüğünde sabit sürtünme kuvveti etki ediyor. Cisim durana kadar kaç metre yol alır?",
+     "o": [
+      "10 m",
+      "20 m",
+      "4 m",
+      "40 m",
+      "50 m"
+     ],
+     "a": 1,
+     "e": "Başlangıç kinetik enerjisi ½·2·10² = 100 J'dür. Sürtünme işi f·x = 100 J ⇒ x = 100 / 5 = 20 m.",
+     "l": 3
+    },
+    {
+     "q": "Bir makineye 500 J enerji verildiğinde makine 400 J yararlı iş yapıyor. Makinenin verimi yüzde kaçtır?",
+     "o": [
+      "%20",
+      "%40",
+      "%90",
+      "%80",
+      "%125"
+     ],
+     "a": 3,
+     "e": "Verim = (yararlı iş / harcanan enerji) × 100 = (400 / 500) × 100 = %80.",
+     "l": 1
+    },
+    {
+     "q": "Verimi %75 olan bir elektrik motoru 1500 W yararlı mekanik güç üretiyor. Motorun şebekeden çektiği güç kaç W'tır?",
+     "o": [
+      "2000 W",
+      "1125 W",
+      "1875 W",
+      "2250 W",
+      "1500 W"
+     ],
+     "a": 0,
+     "e": "Harcanan güç = yararlı güç / verim = 1500 / 0,75 = 2000 W.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi yenilenebilir bir enerji kaynağı değildir?",
+     "o": [
+      "Rüzgâr",
+      "Güneş",
+      "Jeotermal",
+      "Biyokütle",
+      "Doğal gaz"
+     ],
+     "a": 4,
+     "e": "Doğal gaz fosil yakıttır; oluşması milyonlarca yıl sürer ve tükenebilir. Diğerleri yenilenebilir kaynaklardır.",
+     "l": 1
+    },
+    {
+     "q": "Bir hidroelektrik santralde enerji dönüşümü hangi sırayla gerçekleşir?",
+     "o": [
+      "Kimyasal enerji → ısı enerjisi → elektrik enerjisi",
+      "Kinetik enerji → potansiyel enerji → elektrik enerjisi",
+      "Potansiyel enerji → kinetik enerji → elektrik enerjisi",
+      "Nükleer enerji → ısı enerjisi → elektrik enerjisi",
+      "Işık enerjisi → elektrik enerjisi → kinetik enerji"
+     ],
+     "a": 2,
+     "e": "Barajda yüksekte biriken suyun potansiyel enerjisi düşerken kinetik enerjiye dönüşür; türbinleri döndüren su, jeneratörde elektrik enerjisi üretir.",
+     "l": 2
+    },
+    {
+     "q": "Bir vinç 500 kg kütleli yükü sabit hızla 12 m yukarı 20 saniyede kaldırıyor. Vincin yüke aktardığı güç kaç kW'tır? (g = 10 m/s²)",
+     "o": [
+      "0,3 kW",
+      "6 kW",
+      "3 kW",
+      "60 kW",
+      "30 kW"
+     ],
+     "a": 2,
+     "e": "Yapılan iş W = m·g·h = 500·10·12 = 60 000 J. P = 60 000 / 20 = 3000 W = 3 kW.",
+     "l": 3
+    },
+    {
+     "q": "Bir araç 2000 N'luk sabit çekiş kuvvetiyle 15 m/s sabit hızla gidiyor. Motorun bu kuvvetle sağladığı güç kaç kW'tır?",
+     "o": [
+      "30 kW",
+      "3 kW",
+      "15 kW",
+      "133 kW",
+      "300 kW"
+     ],
+     "a": 0,
+     "e": "P = F·v = 2000·15 = 30 000 W = 30 kW.",
+     "l": 2
+    },
+    {
+     "q": "Hava direncinin olmadığı ortamda serbest düşen bir cisim için;\nI. Kinetik enerjisi artar.\nII. Yere göre potansiyel enerjisi azalır.\nIII. Mekanik enerjisi artar.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Cisim düşerken potansiyel enerjisi kinetik enerjiye dönüşür; sürtünme olmadığından mekanik enerji sabit kalır. III yanlış, I ve II doğrudur.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Kütlesi 60 kg olan bir polis memuru 3 m yükseklikteki bir kata merdivenle çıkıyor. Memurun yer çekimine karşı yaptığı iş kaç J'dür? (g = 10 m/s²)",
+     "o": [
+      "180 J",
+      "600 J",
+      "20 J",
+      "1800 J",
+      "18 000 J"
+     ],
+     "a": 3,
+     "e": "W = m·g·h = 60·10·3 = 1800 J. Bu iş, çıkılan yola değil yalnızca yükseklik farkına bağlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Kütlesi 60 kg olan bir öğrenci 4 m yüksekliğe merdivenle 8 saniyede çıkıyor. Öğrencinin ortalama gücü kaç W'tır? (g = 10 m/s²)",
+     "o": [
+      "30 W",
+      "300 W",
+      "150 W",
+      "2400 W",
+      "600 W"
+     ],
+     "a": 1,
+     "e": "W = 60·10·4 = 2400 J; P = 2400 / 8 = 300 W.",
+     "l": 3
+    },
+    {
+     "q": "Kütlesi m, hızı v olan bir cismin kinetik enerjisi aşağıdakilerden hangisiyle hesaplanır?",
+     "o": [
+      "m·v",
+      "m·g·h",
+      "½·k·x²",
+      "m·v²",
+      "½·m·v²"
+     ],
+     "a": 4,
+     "e": "Kinetik enerji Ek = ½·m·v² bağıntısıyla bulunur; m·v momentum, m·g·h potansiyel enerjidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir enerji birimi değildir?",
+     "o": [
+      "Joule",
+      "Watt",
+      "Kalori",
+      "Kilowattsaat",
+      "Elektronvolt"
+     ],
+     "a": 1,
+     "e": "Watt güç birimidir. Joule, kalori, kilowattsaat ve elektronvolt enerji birimleridir.",
+     "l": 2
+    },
+    {
+     "q": "Yerden 10 m/s hızla düşey yukarı atılan bir topun kinetik enerjisinin yere göre potansiyel enerjisine eşit olduğu yükseklik kaç metredir? (g = 10 m/s², hava direnci yok)",
+     "o": [
+      "5 m",
+      "1 m",
+      "2 m",
+      "2,5 m",
+      "10 m"
+     ],
+     "a": 3,
+     "e": "Toplam mekanik enerji ½·m·10² = 50m J'dür. Ek = Ep olduğunda Ep = 25m ⇒ m·10·h = 25m, h = 2,5 m.",
+     "l": 3
+    },
+    {
+     "q": "Sürtünmeli bir yüzeyde kayan cismin mekanik enerjisi ve toplam enerjisi için ne söylenebilir?",
+     "o": [
+      "Mekanik enerjisi azalır, toplam enerji korunur.",
+      "Mekanik enerjisi de toplam enerji de korunur.",
+      "Mekanik enerjisi artar, toplam enerji azalır.",
+      "İkisi de azalır.",
+      "Mekanik enerjisi korunur, toplam enerji azalır."
+     ],
+     "a": 0,
+     "e": "Sürtünme mekanik enerjinin bir kısmını ısıya dönüştürür; enerji yok olmadığı için toplam enerji korunur.",
+     "l": 2
+    },
+    {
+     "q": "Kütlesi 1000 kg olan bir otomobil 20 m/s hızla gidiyor. Otomobilin kinetik enerjisi kaç kJ'dür?",
+     "o": [
+      "20 kJ",
+      "10 kJ",
+      "400 kJ",
+      "2000 kJ",
+      "200 kJ"
+     ],
+     "a": 4,
+     "e": "Ek = ½·1000·20² = 200 000 J = 200 kJ.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "fiz_isi_sicaklik",
+   "title": "Isı, Sıcaklık ve Genleşme",
+   "minutes": 7,
+   "summary": [
+    [
+     "Isı ve sıcaklık",
+     "Sıcaklık, maddenin taneciklerinin ortalama kinetik enerjisinin bir ölçüsüdür; termometreyle ölçülür, temel büyüklüktür ve SI birimi kelvindir (K). Isı, sıcaklık farkı nedeniyle sıcak maddeden soğuk maddeye aktarılan enerjidir; birimi joule veya kaloridir (1 cal ≈ 4,18 J). Isı kalorimetre kabıyla ölçülür, sıcaklık termometreyle."
+    ],
+    [
+     "Sıcaklık ölçekleri",
+     "Celsius'ta suyun donma noktası 0 °C, kaynama noktası 100 °C; Fahrenheit'ta 32 °F ve 212 °F; Kelvin'de 273 K ve 373 K'dir. Dönüşümler: T(K) = t(°C) + 273; F = 1,8·C + 32 (C/100 = (F − 32)/180). Mutlak sıfır 0 K = −273 °C'dir; negatif kelvin değeri yoktur."
+    ],
+    [
+     "Öz ısı ve ısı sığası",
+     "Bir maddenin sıcaklığını değiştirmek için gereken ısı Q = m·c·ΔT bağıntısıyla bulunur. Öz ısı (c), 1 g maddenin sıcaklığını 1 °C artırmak için gereken ısıdır ve ayırt edicidir; suyun öz ısısı 1 cal/g°C'dir. Isı sığası (m·c) ise kütleye bağlıdır, ayırt edici değildir. Öz ısısı büyük olan madde geç ısınır, geç soğur; bu yüzden deniz kıyılarında sıcaklık farkları azdır."
+    ],
+    [
+     "Isıl denge",
+     "Farklı sıcaklıktaki maddeler temas ettiğinde ısı alışverişi, sıcaklıklar eşitlenene kadar sürer: alınan ısı = verilen ısı. Aynı maddeden m1 kütleli T1 ve m2 kütleli T2 sıcaklıktaki sıvılar karışırsa denge sıcaklığı (m1·T1 + m2·T2) / (m1 + m2) olur."
+    ],
+    [
+     "Hâl değişimi",
+     "Hâl değişimi sırasında saf maddenin sıcaklığı sabit kalır; alınan ısı tanecikler arası bağları zayıflatmak için kullanılır: Q = m·L (L: erime veya buharlaşma ısısı). Buzun erime ısısı yaklaşık 80 cal/g, suyun buharlaşma ısısı yaklaşık 540 cal/g'dır. Erime, buharlaşma ve süblimleşme ısı alarak; donma, yoğuşma ve kırağılaşma ısı vererek gerçekleşir. Saf bir maddenin erime ve donma sıcaklıkları aynıdır."
+    ],
+    [
+     "Kaynama ve buharlaşma",
+     "Buharlaşma her sıcaklıkta sıvı yüzeyinde olur; kaynama ise belirli sıcaklıkta sıvının her yerinde olur. Dış basınç azaldıkça kaynama noktası düşer (yüksek dağlarda su 100 °C'nin altında kaynar); düdüklü tencerede basınç arttığı için kaynama noktası yükselir. Suya tuz gibi bir madde eklenirse kaynama noktası yükselir, donma noktası düşer."
+    ],
+    [
+     "Isının yayılma yolları",
+     "İletim: Katılarda tanecikler arası çarpışmalarla (metal kaşığın ısınması). Konveksiyon (taşınım): Akışkanlarda maddenin kendisinin hareketiyle (kalorifer ile odanın ısınması, deniz-kara meltemi). Işıma: Elektromanyetik dalgalarla, maddesel ortam gerekmeden (Güneş'ten Dünya'ya ısı). Koyu ve mat yüzeyler ışımayı iyi soğurur ve iyi yayar."
+    ],
+    [
+     "Genleşme",
+     "Isınan maddelerin hacmi genellikle artar. Boyca uzama ΔL = L0·λ·ΔT bağıntısıyla bulunur (λ: boyca uzama katsayısı, ayırt edici). Genleşme miktarı ilk boy, sıcaklık değişimi ve maddenin cinsine bağlıdır. Genel olarak gazlar sıvılardan, sıvılar katılardan çok genleşir. Raylar ve köprülerde boşluk bırakılması, perçinleme, bimetal termostatlar genleşmenin uygulamalarıdır."
+    ],
+    [
+     "Suyun özel durumu",
+     "Su 0 °C ile 4 °C arasında ısıtılırsa hacmi azalır (büzülür); en büyük özkütleye +4 °C'de ulaşır. Su donarken hacmi artar; bu yüzden buz suda yüzer ve göllerin yüzeyi donarken altta 4 °C'lik su kalır, canlılar yaşamını sürdürür. Kışın su borularının patlaması da bu nedenle olur."
+    ]
+   ],
+   "mustKnow": [
+    "Sıcaklık: ortalama kinetik enerji (termometre); ısı: aktarılan enerji (kalorimetre).",
+    "T(K) = t(°C) + 273; F = 1,8C + 32; mutlak sıfır −273 °C.",
+    "Q = m·c·ΔT; suyun öz ısısı 1 cal/g°C.",
+    "Hâl değişiminde sıcaklık sabit; Q = m·L.",
+    "Buz erime ısısı ≈ 80 cal/g; su buharlaşma ısısı ≈ 540 cal/g.",
+    "Basınç azalınca kaynama noktası düşer; düdüklü tencerede yükselir.",
+    "İletim (katı), konveksiyon (akışkan), ışıma (boşlukta da olur).",
+    "ΔL = L0·λ·ΔT; gaz > sıvı > katı genleşme.",
+    "Su en yoğun +4 °C'de; donarken hacmi artar."
+   ],
+   "haps": [
+    {
+     "f": "Isı ile sıcaklık arasındaki temel fark?",
+     "b": "Sıcaklık ortalama kinetik enerjinin ölçüsü; ısı ise sıcaklık farkıyla aktarılan enerjidir."
+    },
+    {
+     "f": "25 °C kaç kelvindir?",
+     "b": "298 K."
+    },
+    {
+     "f": "100 °F'nin yaklaşık karşılığı?",
+     "b": "C = (100 − 32)/1,8 ≈ 37,8 °C."
+    },
+    {
+     "f": "Hâl değişimi sırasında saf maddenin sıcaklığı?",
+     "b": "Sabit kalır."
+    },
+    {
+     "f": "Suyun özkütlesi hangi sıcaklıkta en büyüktür?",
+     "b": "+4 °C."
+    },
+    {
+     "f": "Güneş'ten Dünya'ya ısı hangi yolla gelir?",
+     "b": "Işıma (elektromanyetik dalgalar)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir maddenin sıcaklığı hangi araçla ölçülür?",
+     "o": [
+      "Kalorimetre kabı",
+      "Dinamometre",
+      "Termometre",
+      "Barometre",
+      "Manometre"
+     ],
+     "a": 2,
+     "e": "Sıcaklık termometreyle ölçülür. Kalorimetre kabı ısı alışverişini ölçmekte, dinamometre kuvvet, barometre açık hava basıncı ölçmekte kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "27 °C sıcaklık kaç kelvine (K) karşılık gelir?",
+     "o": [
+      "300 K",
+      "246 K",
+      "27 K",
+      "273 K",
+      "327 K"
+     ],
+     "a": 0,
+     "e": "T(K) = t(°C) + 273 = 27 + 273 = 300 K.",
+     "l": 1
+    },
+    {
+     "q": "Mutlak sıfır sıcaklığı Celsius ölçeğinde yaklaşık kaç derecedir?",
+     "o": [
+      "0 °C",
+      "−100 °C",
+      "−32 °C",
+      "−273 °C",
+      "−460 °C"
+     ],
+     "a": 3,
+     "e": "Mutlak sıfır 0 K'dir ve yaklaşık −273 °C'ye karşılık gelir; bu sıcaklığın altı yoktur.",
+     "l": 2
+    },
+    {
+     "q": "50 °C sıcaklık Fahrenheit ölçeğinde kaç derecedir?",
+     "o": [
+      "82 °F",
+      "122 °F",
+      "90 °F",
+      "104 °F",
+      "323 °F"
+     ],
+     "a": 1,
+     "e": "F = 1,8·C + 32 = 1,8·50 + 32 = 90 + 32 = 122 °F.",
+     "l": 2
+    },
+    {
+     "q": "200 g suyun sıcaklığını 20 °C'den 70 °C'ye çıkarmak için kaç kalori ısı gerekir? (c_su = 1 cal/g°C)",
+     "o": [
+      "4000 cal",
+      "14 000 cal",
+      "1000 cal",
+      "250 cal",
+      "10 000 cal"
+     ],
+     "a": 4,
+     "e": "Q = m·c·ΔT = 200·1·50 = 10 000 cal.",
+     "l": 2
+    },
+    {
+     "q": "50 g kütleli bir sıvıya 500 cal ısı verildiğinde sıcaklığı 20 °C artıyor. Sıvının öz ısısı kaç cal/g°C'dir?",
+     "o": [
+      "0,2 cal/g°C",
+      "0,5 cal/g°C",
+      "2 cal/g°C",
+      "5 cal/g°C",
+      "25 cal/g°C"
+     ],
+     "a": 1,
+     "e": "c = Q / (m·ΔT) = 500 / (50·20) = 0,5 cal/g°C.",
+     "l": 2
+    },
+    {
+     "q": "80 °C sıcaklıktaki 200 g su ile 20 °C sıcaklıktaki 300 g su, ısı kaybı olmayan bir kapta karıştırılıyor. Karışımın denge sıcaklığı kaç °C olur?",
+     "o": [
+      "50 °C",
+      "40 °C",
+      "56 °C",
+      "44 °C",
+      "36 °C"
+     ],
+     "a": 3,
+     "e": "Denge sıcaklığı = (200·80 + 300·20) / (200 + 300) = (16 000 + 6000) / 500 = 44 °C.",
+     "l": 3
+    },
+    {
+     "q": "0 °C sıcaklıktaki 50 g buzu tamamen eritmek için kaç kalori ısı gerekir? (Buzun erime ısısı 80 cal/g)",
+     "o": [
+      "4000 cal",
+      "130 cal",
+      "1600 cal",
+      "400 cal",
+      "27 000 cal"
+     ],
+     "a": 0,
+     "e": "Hâl değişiminde Q = m·L = 50·80 = 4000 cal; bu süreçte sıcaklık 0 °C'de sabit kalır.",
+     "l": 2
+    },
+    {
+     "q": "−10 °C sıcaklıktaki 20 g buzu 0 °C'de tamamen suya dönüştürmek için kaç kalori ısı gerekir? (c_buz = 0,5 cal/g°C, buzun erime ısısı 80 cal/g)",
+     "o": [
+      "1600 cal",
+      "1800 cal",
+      "100 cal",
+      "1900 cal",
+      "1700 cal"
+     ],
+     "a": 4,
+     "e": "Buzu 0 °C'ye ısıtmak: 20·0,5·10 = 100 cal. Eritmek: 20·80 = 1600 cal. Toplam 1700 cal.",
+     "l": 3
+    },
+    {
+     "q": "Saf bir madde hâl değiştirirken sıcaklığı için ne söylenebilir?",
+     "o": [
+      "Sürekli artar.",
+      "Sürekli azalır.",
+      "Sabit kalır.",
+      "Önce artar, sonra azalır.",
+      "Isı miktarına göre rastgele değişir."
+     ],
+     "a": 2,
+     "e": "Hâl değişimi sırasında alınan veya verilen ısı tanecikler arasındaki bağları değiştirmekte kullanılır; saf maddenin sıcaklığı sabit kalır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki hâl değişimlerinden hangisi ısı vererek gerçekleşir?",
+     "o": [
+      "Erime",
+      "Buharlaşma",
+      "Donma",
+      "Süblimleşme",
+      "Kaynama"
+     ],
+     "a": 2,
+     "e": "Donma, yoğuşma ve kırağılaşma ısı vererek; erime, buharlaşma, kaynama ve süblimleşme ısı alarak gerçekleşir.",
+     "l": 1
+    },
+    {
+     "q": "Yüksek dağlarda suyun 100 °C'nin altında kaynamasının nedeni nedir?",
+     "o": [
+      "Açık hava basıncının düşük olması",
+      "Havanın soğuk olması",
+      "Suyun öz ısısının artması",
+      "Yer çekiminin artması",
+      "Havadaki oksijenin artması"
+     ],
+     "a": 0,
+     "e": "Dış basınç azaldıkça sıvının kaynama noktası düşer. Yükseklere çıkıldıkça açık hava basıncı azaldığı için su daha düşük sıcaklıkta kaynar.",
+     "l": 2
+    },
+    {
+     "q": "Ağzı sıkıca kapanan düdüklü tencerede yemeğin normal tencereye göre kısa sürede pişmesi nasıl açıklanır?",
+     "o": [
+      "İçerideki basınç azaldığı için suyun kaynama noktasının düşmesi",
+      "Suyun öz ısısının azalması",
+      "Tencerenin ısıyı daha az iletmesi",
+      "İçerideki basınç arttığı için suyun kaynama noktasının yükselmesi",
+      "Buharlaşmanın tamamen durması"
+     ],
+     "a": 3,
+     "e": "Kapalı tencerede buhar basıncı artar, kaynama noktası 100 °C'nin üstüne çıkar; yemek daha yüksek sıcaklıkta daha çabuk pişer.",
+     "l": 2
+    },
+    {
+     "q": "Buharlaşma ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yalnızca kaynama noktasında gerçekleşir.",
+      "Her sıcaklıkta ve yalnızca sıvının yüzeyinde gerçekleşir.",
+      "Sıvının her yerinde aynı anda gerçekleşir.",
+      "Isı vererek gerçekleşir.",
+      "Rüzgârlı havada yavaşlar."
+     ],
+     "a": 1,
+     "e": "Buharlaşma her sıcaklıkta yüzeyde olur ve ısı alarak gerçekleşir; rüzgâr ve sıcaklık buharlaşmayı hızlandırır. Kaynama ise belirli sıcaklıkta sıvının her yerinde olur.",
+     "l": 2
+    },
+    {
+     "q": "Güneş'ten Dünya'ya ısı enerjisi hangi yolla ulaşır?",
+     "o": [
+      "İletim",
+      "Konveksiyon",
+      "Buharlaşma",
+      "Yoğuşma",
+      "Işıma"
+     ],
+     "a": 4,
+     "e": "Güneş ile Dünya arasında boşluk vardır. Işıma elektromanyetik dalgalarla gerçekleştiği için maddesel ortam gerektirmez.",
+     "l": 1
+    },
+    {
+     "q": "Kaloriferin bulunduğu odanın her yerinin ısınması öncelikle hangi ısı yayılma yoluyla olur?",
+     "o": [
+      "İletim",
+      "Konveksiyon (taşınım)",
+      "Yalıtım",
+      "Yansıma",
+      "Süblimleşme"
+     ],
+     "a": 1,
+     "e": "Kalorifer yakınında ısınan hava yükselir, soğuk hava aşağı iner; havanın kendisi hareket ederek ısıyı taşır. Bu, konveksiyondur.",
+     "l": 2
+    },
+    {
+     "q": "Sıcak çaya konan metal kaşığın sapının bir süre sonra ısınması hangi yolla gerçekleşir?",
+     "o": [
+      "Işıma",
+      "Konveksiyon",
+      "Yoğuşma",
+      "İletim",
+      "Erime"
+     ],
+     "a": 3,
+     "e": "Katılarda ısı, taneciklerin birbirine çarparak enerji aktarmasıyla yayılır; buna iletim denir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi saf maddeler için ayırt edici bir özelliktir?",
+     "o": [
+      "Öz ısı",
+      "Isı sığası",
+      "Kütle",
+      "Sıcaklık",
+      "Alınan ısı miktarı"
+     ],
+     "a": 0,
+     "e": "Öz ısı birim kütleye göre tanımlandığı için her maddede farklıdır. Isı sığası (m·c) kütleye bağlı olduğundan ayırt edici değildir.",
+     "l": 2
+    },
+    {
+     "q": "Deniz kıyısındaki yerleşim yerlerinde gece ile gündüz arasındaki sıcaklık farkının iç kesimlere göre az olmasının temel nedeni nedir?",
+     "o": [
+      "Suyun öz ısısının küçük olması",
+      "Deniz suyunun tuzlu olması",
+      "Kıyılarda rüzgâr esmemesi",
+      "Suyun ısıyı hiç iletmemesi",
+      "Suyun öz ısısının büyük olması"
+     ],
+     "a": 4,
+     "e": "Öz ısısı büyük olan su geç ısınır, geç soğur; gündüz ısıyı depolar, gece verir ve sıcaklık farkını azaltır.",
+     "l": 2
+    },
+    {
+     "q": "Boyu 10 m olan demir bir rayın sıcaklığı 50 °C artırılıyor. Demirin boyca uzama katsayısı 1,2·10⁻⁵ 1/°C ise ray kaç milimetre uzar?",
+     "o": [
+      "0,6 mm",
+      "1,2 mm",
+      "6 mm",
+      "12 mm",
+      "60 mm"
+     ],
+     "a": 2,
+     "e": "ΔL = L0·λ·ΔT = 10·1,2·10⁻⁵·50 = 6·10⁻³ m = 6 mm.",
+     "l": 3
+    },
+    {
+     "q": "Demir yolu raylarının birleşim yerlerinde küçük boşluklar bırakılmasının nedeni nedir?",
+     "o": [
+      "Trenin daha hızlı gitmesini sağlamak",
+      "Rayları elektrikten yalıtmak",
+      "Sıcak havada rayların genleşerek eğilmesini önlemek",
+      "Yağmur suyunun akmasını sağlamak",
+      "Rayların kütlesini azaltmak"
+     ],
+     "a": 2,
+     "e": "Isınan raylar genleşir; boşluk bırakılmazsa raylar birbirini iterek eğilir. Boşluk genleşmeye yer açar.",
+     "l": 2
+    },
+    {
+     "q": "0 °C'deki su yavaşça 4 °C'ye kadar ısıtılırsa hacmi nasıl değişir?",
+     "o": [
+      "Azalır.",
+      "Artar.",
+      "Değişmez.",
+      "Önce artar sonra azalır.",
+      "Sıfır olur."
+     ],
+     "a": 0,
+     "e": "Su 0–4 °C arasında ısıtılınca büzülür, hacmi azalır ve özkütlesi +4 °C'de en büyük değerine ulaşır. Bu suyun özel durumudur.",
+     "l": 2
+    },
+    {
+     "q": "Kışın göllerin yalnızca yüzeyinin donması ve canlıların altta yaşamını sürdürebilmesiyle ilgili;\nI. Buzun özkütlesi suyun özkütlesinden küçüktür.\nII. Göl tabanındaki su yaklaşık +4 °C'de kalır.\nIII. Su donarken hacmi azalır.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Su donarken hacmi artar ve özkütlesi azalır, bu yüzden buz yüzer (III yanlış). En yoğun su +4 °C'de olduğu için tabana çöker; I ve II doğrudur.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Pirinç ve demirden yapılmış bir bimetal şerit ısıtılıyor. Pirincin genleşme katsayısı demirinkinden büyükse şerit nasıl davranır?",
+     "o": [
+      "Pirinç tarafına doğru bükülür.",
+      "Hiç bükülmez, yalnızca uzar.",
+      "Kısalır ve düzleşir.",
+      "Genleşme katsayısı küçük olan demir tarafına doğru bükülür.",
+      "Ortasından kırılır."
+     ],
+     "a": 3,
+     "e": "Pirinç daha çok uzadığı için şerit, daha az uzayan demir iç tarafta kalacak şekilde demir tarafına doğru bükülür. Termostatlar bu ilkeyle çalışır.",
+     "l": 2
+    },
+    {
+     "q": "Eşit kütleli X ve Y sıvılarına eşit miktarda ısı veriliyor. X'in sıcaklığı 20 °C, Y'nin sıcaklığı 40 °C artıyorsa öz ısıları arasındaki ilişki nedir?",
+     "o": [
+      "c_Y = 2·c_X",
+      "c_X = 2·c_Y",
+      "c_X = c_Y",
+      "c_X = 4·c_Y",
+      "c_Y = 4·c_X"
+     ],
+     "a": 1,
+     "e": "Q = m·c·ΔT; Q ve m eşitse c·ΔT eşittir: c_X·20 = c_Y·40 ⇒ c_X = 2·c_Y. Öz ısısı büyük olan daha az ısınır.",
+     "l": 3
+    },
+    {
+     "q": "Saf suya bir miktar tuz eklenip çözülürse suyun;\nI. Kaynama noktası yükselir.\nII. Özkütlesi azalır.\nIII. Donma noktası düşer.\nyargılarından hangileri doğru olur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Çözünen madde kaynama noktasını yükseltir, donma noktasını düşürür. Tuzlu suyun özkütlesi saf sudan büyüktür; II yanlıştır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Isı ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Termometreyle ölçülür.",
+      "SI birimi kelvindir.",
+      "Isı alan her maddenin sıcaklığı kesinlikle artar.",
+      "Kendiliğinden soğuk maddeden sıcak maddeye akar.",
+      "Kendiliğinden sıcak maddeden soğuk maddeye akar."
+     ],
+     "a": 4,
+     "e": "Isı, sıcaklık farkı nedeniyle sıcaktan soğuğa aktarılan enerjidir; birimi joule veya kaloridir. Hâl değişiminde ısı alındığı hâlde sıcaklık artmaz.",
+     "l": 2
+    },
+    {
+     "q": "Deniz seviyesinde suyun kaynama sıcaklığı Fahrenheit ölçeğinde kaç derecedir?",
+     "o": [
+      "100 °F",
+      "212 °F",
+      "180 °F",
+      "32 °F",
+      "373 °F"
+     ],
+     "a": 1,
+     "e": "Fahrenheit ölçeğinde suyun donma noktası 32 °F, kaynama noktası 212 °F'tır.",
+     "l": 1
+    },
+    {
+     "q": "0 °C sıcaklıktaki 100 g buz ile 80 °C sıcaklıktaki 100 g su, ısı kaybı olmayan bir kapta karıştırılıyor. Isıl denge kurulduğunda kapta ne bulunur? (c_su = 1 cal/g°C, buzun erime ısısı 80 cal/g)",
+     "o": [
+      "40 °C'de 200 g su",
+      "0 °C'de 50 g buz ve 150 g su",
+      "20 °C'de 200 g su",
+      "0 °C'de 200 g su",
+      "10 °C'de 200 g su"
+     ],
+     "a": 3,
+     "e": "Suyun 0 °C'ye inerken verebileceği ısı 100·1·80 = 8000 cal'dir; buzun tamamını eritmek için gereken ısı da 100·80 = 8000 cal'dir. Buz tamamen erir, son sıcaklık 0 °C olur.",
+     "l": 3
+    },
+    {
+     "q": "Sıcaklığı 20 °C artırılan bir maddenin sıcaklık artışı kelvin cinsinden kaçtır?",
+     "o": [
+      "20 K",
+      "293 K",
+      "253 K",
+      "36 K",
+      "68 K"
+     ],
+     "a": 0,
+     "e": "Kelvin ve Celsius ölçeklerinde bir derecelik aralık eşittir; sıcaklık değişimi aynı sayıyla ifade edilir: 20 K.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "fiz_basinc_kaldirma",
+   "title": "Basınç ve Kaldırma Kuvveti",
+   "minutes": 7,
+   "summary": [
+    [
+     "Katı basıncı",
+     "Basınç, birim yüzeye dik etki eden kuvvettir: P = F / A. Birimi pascaldır (1 Pa = 1 N/m²). Katılar üzerlerine uygulanan kuvveti aynı doğrultuda iletir. Aynı ağırlıktaki cismin yere temas alanı küçüldükçe basıncı artar (bıçağın keskin tarafı, çivinin sivri ucu); alan büyütülerek basınç azaltılır (kar ayakkabısı, tank paleti)."
+    ],
+    [
+     "Düzgün cisimlerin basıncı",
+     "Düzgün (prizma veya silindir) türdeş bir cismin zemine yaptığı basınç P = h·d·g ile de bulunur; taban alanından bağımsızdır, yalnızca yükseklik ve özkütleye bağlıdır."
+    ],
+    [
+     "Sıvı basıncı",
+     "Durgun sıvının bir noktada yaptığı basınç P = h·d·g'dir (h: noktanın serbest yüzeyden derinliği). Sıvı basıncı kabın şekline ve taban alanına bağlı değildir; derinlik ve sıvının özkütlesine bağlıdır. Aynı derinlikteki noktalarda basınç her yönde eşittir. Bileşik kaplarda aynı sıvı her kolda aynı seviyede durur. Sıvının tabana uyguladığı kuvvet F = P·A'dır."
+    ],
+    [
+     "Pascal ilkesi",
+     "Kapalı kaptaki sıvıya uygulanan basınç, sıvı tarafından her yöne aynen iletilir. Su cenderesinde (hidrolik pres) F1/A1 = F2/A2; küçük pistona uygulanan küçük kuvvetle büyük pistonda büyük kuvvet elde edilir. Hidrolik fren, kriko ve berber koltuğu bu ilkeyle çalışır."
+    ],
+    [
+     "Açık hava basıncı",
+     "Atmosferin yaptığı basınçtır. Torricelli deneyinde deniz seviyesinde 0 °C'de cıva sütunu 76 cm yükselir: 1 atm = 76 cmHg ≈ 10⁵ Pa. Yükseklere çıkıldıkça açık hava basıncı azalır. Açık hava basıncı barometreyle, kapalı kaptaki gaz basıncı manometreyle ölçülür. Pipetle su içme, vantuz, enjektöre sıvı çekme açık hava basıncının etkisidir."
+    ],
+    [
+     "Gaz basıncı",
+     "Kapalı kaptaki gazın basıncı tanecik sayısı arttıkça ve sıcaklık arttıkça artar, hacim arttıkça azalır. Sabit sıcaklıkta P·V = sabittir (Boyle yasası): hacim yarıya inerse basınç 2 katına çıkar."
+    ],
+    [
+     "Akışkanların hızı ve basınç",
+     "Akışkanların hızının arttığı yerde basıncı azalır (Bernoulli ilkesi). Uçak kanadının üst yüzeyinde hava daha hızlı aktığından basınç düşer ve kaldırma oluşur. Hızlı geçen trenin yanında durmanın tehlikeli olması, rüzgârda çatıların uçması ve sprey şişeleri bu ilkeyle açıklanır."
+    ],
+    [
+     "Kaldırma kuvveti",
+     "Sıvı içindeki cisme yukarı yönde kaldırma kuvveti etki eder (Arşimet ilkesi): Fk = V_batan·d_sıvı·g. Kaldırma kuvveti, cismin yer değiştirdiği sıvının ağırlığına eşittir; cismin kütlesine veya özkütlesine değil, batan hacmine ve sıvının özkütlesine bağlıdır."
+    ],
+    [
+     "Yüzme, askıda kalma, batma",
+     "Cismin özkütlesi sıvınınkinden küçükse cisim yüzer ve Fk = G olur; batan hacmin toplam hacme oranı d_cisim/d_sıvı'dır. Özkütleler eşitse cisim askıda kalır (Fk = G). Cismin özkütlesi büyükse batar (Fk < G) ve tabana N = G − Fk kadar kuvvet uygular. Gemi, denizaltı, balon ve hidrometre bu ilkeyle çalışır. Gazlar da kaldırma kuvveti uygular (sıcak hava balonu)."
+    ]
+   ],
+   "mustKnow": [
+    "Katı basıncı P = F/A; 1 Pa = 1 N/m².",
+    "Sıvı basıncı P = h·d·g; kabın şekline bağlı değil.",
+    "Pascal: F1/A1 = F2/A2 (hidrolik pres, fren).",
+    "1 atm = 76 cmHg ≈ 10⁵ Pa; yükseldikçe azalır.",
+    "Barometre açık hava basıncı, manometre kapalı gaz basıncı ölçer.",
+    "Boyle: sabit sıcaklıkta P·V sabit.",
+    "Akış hızı artınca basınç azalır (uçak kanadı).",
+    "Fk = V_batan·d_sıvı·g; yer değiştiren sıvının ağırlığı.",
+    "Yüzen cisim: Fk = G, V_batan/V = d_cisim/d_sıvı."
+   ],
+   "haps": [
+    {
+     "f": "Kar ayakkabısı neden batmayı önler?",
+     "b": "Temas alanını büyütüp basıncı azaltır."
+    },
+    {
+     "f": "10 m derinlikte suyun basıncı? (d = 1000 kg/m³, g = 10)",
+     "b": "P = 10·1000·10 = 10⁵ Pa (açık hava basıncı hariç)."
+    },
+    {
+     "f": "Torricelli deneyinde deniz seviyesinde cıva yüksekliği?",
+     "b": "76 cm (0 °C'de)."
+    },
+    {
+     "f": "Kaldırma kuvveti neye bağlıdır?",
+     "b": "Batan hacme ve sıvının özkütlesine (ve g'ye)."
+    },
+    {
+     "f": "Özkütlesi 0,8 g/cm³ olan cisim suda hacminin ne kadarı batık yüzer?",
+     "b": "%80'i (0,8/1)."
+    },
+    {
+     "f": "Uçak kanadında kaldırmayı ne sağlar?",
+     "b": "Üstte hava daha hızlı akar, basınç düşer; alttaki yüksek basınç kanadı iter."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Basıncın SI birimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Newton",
+      "Joule",
+      "Pascal (N/m²)",
+      "Watt",
+      "Kilogram"
+     ],
+     "a": 2,
+     "e": "Basınç birim yüzeye dik etki eden kuvvettir; birimi pascaldır (1 Pa = 1 N/m²).",
+     "l": 1
+    },
+    {
+     "q": "Ağırlığı 600 N olan bir kişinin ayaklarının yere toplam temas alanı 0,03 m²'dir. Kişinin yere yaptığı basınç kaç Pa'dır?",
+     "o": [
+      "20 000 Pa",
+      "18 Pa",
+      "2000 Pa",
+      "200 Pa",
+      "180 000 Pa"
+     ],
+     "a": 0,
+     "e": "P = F / A = 600 / 0,03 = 20 000 Pa.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi basıncı artırmaya yönelik bir uygulamadır?",
+     "o": [
+      "Kar ayakkabısının tabanının geniş yapılması",
+      "Tankların paletli yapılması",
+      "Ağır yük kamyonlarında çok sayıda tekerlek kullanılması",
+      "Çivinin ucunun sivri yapılması",
+      "Sırt çantası askılarının geniş yapılması"
+     ],
+     "a": 3,
+     "e": "Sivri uç temas alanını küçülterek aynı kuvvetle daha büyük basınç oluşturur. Diğerleri alanı büyüterek basıncı azaltır.",
+     "l": 1
+    },
+    {
+     "q": "Dikdörtgenler prizması biçimindeki bir tuğla yatay zemine farklı yüzeyleri üzerine konuluyor. Tuğlanın zemine yaptığı basınç ne zaman en büyük olur?",
+     "o": [
+      "Alanı en büyük yüzeyi üzerine konulduğunda",
+      "Alanı en küçük yüzeyi üzerine konulduğunda",
+      "Her durumda eşittir",
+      "Tuğla yatırıldığında",
+      "Tuğlanın kütlesi artırıldığında değişmez"
+     ],
+     "a": 1,
+     "e": "Ağırlık her durumda aynıdır; P = G / A olduğundan temas alanı en küçük olduğunda basınç en büyük olur.",
+     "l": 2
+    },
+    {
+     "q": "Bir havuzda 5 m derinlikteki bir noktada suyun yaptığı basınç kaç Pa'dır? (d_su = 1000 kg/m³, g = 10 m/s², açık hava basıncı ihmal)",
+     "o": [
+      "5000 Pa",
+      "500 Pa",
+      "200 Pa",
+      "500 000 Pa",
+      "50 000 Pa"
+     ],
+     "a": 4,
+     "e": "P = h·d·g = 5·1000·10 = 50 000 Pa.",
+     "l": 2
+    },
+    {
+     "q": "Durgun bir sıvının kap tabanına yaptığı basınç aşağıdakilerden hangisine bağlı değildir?",
+     "o": [
+      "Sıvının yüksekliğine",
+      "Kabın şekline ve taban alanına",
+      "Sıvının özkütlesine",
+      "Yer çekimi ivmesine",
+      "Sıvının cinsine"
+     ],
+     "a": 1,
+     "e": "Sıvı basıncı P = h·d·g'dir; kabın şekli ve taban alanı bu bağıntıda yer almaz.",
+     "l": 2
+    },
+    {
+     "q": "Taban alanı 0,05 m² olan silindir biçimli bir kapta 20 cm yüksekliğinde, özkütlesi 800 kg/m³ olan sıvı vardır. Sıvının kap tabanına uyguladığı kuvvet kaç N'dur? (g = 10 m/s²)",
+     "o": [
+      "1600 N",
+      "160 N",
+      "8 N",
+      "80 N",
+      "40 N"
+     ],
+     "a": 3,
+     "e": "Basınç P = h·d·g = 0,2·800·10 = 1600 Pa. Kuvvet F = P·A = 1600·0,05 = 80 N.",
+     "l": 3
+    },
+    {
+     "q": "Bir hidrolik preste küçük pistonun alanı 10 cm², büyük pistonun alanı 500 cm²'dir. Küçük pistona 40 N kuvvet uygulanırsa büyük pistonda kaç N kuvvet elde edilir?",
+     "o": [
+      "2000 N",
+      "0,8 N",
+      "400 N",
+      "200 N",
+      "20 000 N"
+     ],
+     "a": 0,
+     "e": "Pascal ilkesine göre F1/A1 = F2/A2: 40/10 = F2/500 ⇒ F2 = 2000 N.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Pascal ilkesiyle çalışır?",
+     "o": [
+      "Pipetle sıvı içme",
+      "Vantuz",
+      "Uçak kanadı",
+      "Termometre",
+      "Araçların hidrolik fren sistemi"
+     ],
+     "a": 4,
+     "e": "Hidrolik frende pedala uygulanan basınç, kapalı yağ tarafından tekerleklerdeki pistonlara aynen iletilir; bu Pascal ilkesidir.",
+     "l": 1
+    },
+    {
+     "q": "Torricelli deneyi deniz seviyesinden daha yüksek bir dağın tepesinde tekrarlanırsa cıva sütununun yüksekliği nasıl değişir?",
+     "o": [
+      "Artar.",
+      "Değişmez.",
+      "Azalır.",
+      "Sıfır olur.",
+      "Önce artar sonra azalır."
+     ],
+     "a": 2,
+     "e": "Yükseklere çıkıldıkça açık hava basıncı azalır; cıva sütununu dengeleyen basınç azaldığından sütun 76 cm'den kısa olur.",
+     "l": 2
+    },
+    {
+     "q": "Kapalı bir kaptaki gazın basıncını ölçmek için kullanılan alet aşağıdakilerden hangisidir?",
+     "o": [
+      "Barometre",
+      "Termometre",
+      "Manometre",
+      "Dinamometre",
+      "Ampermetre"
+     ],
+     "a": 2,
+     "e": "Kapalı kaptaki gaz basıncı manometreyle, açık hava basıncı barometreyle ölçülür.",
+     "l": 1
+    },
+    {
+     "q": "Sabit sıcaklıkta 6 L hacimli bir gazın basıncı 2 atm'dir. Gaz 3 L hacme sıkıştırılırsa basıncı kaç atm olur?",
+     "o": [
+      "4 atm",
+      "1 atm",
+      "3 atm",
+      "6 atm",
+      "12 atm"
+     ],
+     "a": 0,
+     "e": "Boyle yasasına göre P1·V1 = P2·V2: 2·6 = P2·3 ⇒ P2 = 4 atm.",
+     "l": 2
+    },
+    {
+     "q": "Hızla geçen bir trenin yanında durmanın tehlikeli olması aşağıdakilerden hangisiyle açıklanır?",
+     "o": [
+      "Trenin yer çekimini artırması",
+      "Havanın kaldırma kuvvetinin artması",
+      "Tren rayının genleşmesi",
+      "Akış hızının arttığı yerde hava basıncının azalması",
+      "Ses dalgalarının basıncı artırması"
+     ],
+     "a": 3,
+     "e": "Tren ile kişi arasında hava hızlı akar ve basınç düşer; diğer taraftaki yüksek basınç kişiyi trene doğru iter.",
+     "l": 2
+    },
+    {
+     "q": "Hacmi 200 cm³ olan bir cisim suya tamamen batırılmıştır. Cisme etki eden kaldırma kuvveti kaç N'dur? (d_su = 1000 kg/m³, g = 10 m/s²)",
+     "o": [
+      "0,2 N",
+      "2 N",
+      "20 N",
+      "200 N",
+      "2000 N"
+     ],
+     "a": 1,
+     "e": "V = 200 cm³ = 2·10⁻⁴ m³. Fk = V·d·g = 2·10⁻⁴·1000·10 = 2 N.",
+     "l": 2
+    },
+    {
+     "q": "Bir sıvıya tamamen batmış cisme etki eden kaldırma kuvveti aşağıdakilerden hangisine bağlı değildir?",
+     "o": [
+      "Cismin hacmine",
+      "Sıvının özkütlesine",
+      "Yer çekimi ivmesine",
+      "Batan hacme",
+      "Cismin kütlesine"
+     ],
+     "a": 4,
+     "e": "Fk = V_batan·d_sıvı·g'dir. Cismin kütlesi ya da özkütlesi bu bağıntıda yer almaz.",
+     "l": 2
+    },
+    {
+     "q": "Özkütlesi 0,6 g/cm³ ve hacmi 500 cm³ olan bir tahta blok suda dengede yüzüyor. Bloğun su yüzeyinin üstünde kalan kısmının hacmi kaç cm³'tür? (d_su = 1 g/cm³)",
+     "o": [
+      "300 cm³",
+      "200 cm³",
+      "100 cm³",
+      "250 cm³",
+      "60 cm³"
+     ],
+     "a": 1,
+     "e": "Yüzen cisimde batan hacim oranı d_cisim / d_sıvı = 0,6'dır; batan hacim 300 cm³, dışarıda kalan hacim 500 − 300 = 200 cm³.",
+     "l": 3
+    },
+    {
+     "q": "Bir cisim dinamometreye asıldığında havada 50 N, suya tamamen batırıldığında 30 N gösteriyor. Cismin özkütlesi kaç kg/m³'tür? (d_su = 1000 kg/m³, g = 10 m/s²)",
+     "o": [
+      "1500 kg/m³",
+      "1670 kg/m³",
+      "2000 kg/m³",
+      "2500 kg/m³",
+      "5000 kg/m³"
+     ],
+     "a": 3,
+     "e": "Kaldırma kuvveti 50 − 30 = 20 N; V = 20 / (1000·10) = 2·10⁻³ m³. Kütle 5 kg olduğundan d = 5 / 0,002 = 2500 kg/m³.",
+     "l": 3
+    },
+    {
+     "q": "Bir cismin bir sıvı içinde askıda kalabilmesi için hangi koşul sağlanmalıdır?",
+     "o": [
+      "Cismin özkütlesi sıvının özkütlesine eşit olmalıdır.",
+      "Cismin özkütlesi sıvınınkinden büyük olmalıdır.",
+      "Cismin özkütlesi sıvınınkinden küçük olmalıdır.",
+      "Cismin hacmi sıvının hacmine eşit olmalıdır.",
+      "Cismin kütlesi sıvının kütlesine eşit olmalıdır."
+     ],
+     "a": 0,
+     "e": "Özkütleler eşit olduğunda tamamen batmış cisme etki eden kaldırma kuvveti ağırlığa eşit olur ve cisim askıda kalır.",
+     "l": 2
+    },
+    {
+     "q": "Yüklü bir gemi nehirden (tatlı su) denize (tuzlu su) geçtiğinde geminin batan hacmi nasıl değişir?",
+     "o": [
+      "Artar.",
+      "Değişmez.",
+      "Gemi batar.",
+      "Önce artar sonra azalır.",
+      "Azalır."
+     ],
+     "a": 4,
+     "e": "Gemi her iki ortamda da yüzdüğü için kaldırma kuvveti ağırlığa eşit ve sabittir. Deniz suyunun özkütlesi büyük olduğundan aynı kuvvet için daha az hacim batar.",
+     "l": 2
+    },
+    {
+     "q": "Bir sıvıda dengede yüzen cisim için;\nI. Kaldırma kuvveti cismin ağırlığına eşittir.\nII. Cismin özkütlesi sıvının özkütlesinden küçüktür.\nIII. Batan hacim cismin tüm hacmine eşittir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Yüzen cisimde Fk = G'dir ve cismin özkütlesi sıvınınkinden küçüktür; cismin bir kısmı sıvının dışında kaldığından III yanlıştır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "İçinde su bulunan U biçimli bir borunun bir koluna suyla karışmayan, özkütlesi 0,8 g/cm³ olan yağdan 10 cm yüksekliğinde dökülüyor. Denge sağlandığında diğer koldaki su yüzeyi, yağ-su ayrım yüzeyinin kaç cm yukarısında olur?",
+     "o": [
+      "10 cm",
+      "12,5 cm",
+      "8 cm",
+      "2 cm",
+      "5 cm"
+     ],
+     "a": 2,
+     "e": "Ayrım yüzeyi hizasında iki kolda basınçlar eşittir: h_su·1 = 10·0,8 ⇒ h_su = 8 cm.",
+     "l": 3
+    },
+    {
+     "q": "Durgun bir sıvıda aynı derinlikte bulunan noktalar için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kabın ortasındaki noktada basınç daha büyüktür.",
+      "Kenara yakın noktada basınç daha büyüktür.",
+      "Sıvı basınçları eşittir ve her yöne aynı büyüklükte etki eder.",
+      "Basınç yalnızca aşağı yönde etki eder.",
+      "Basınç kabın taban alanına göre değişir."
+     ],
+     "a": 2,
+     "e": "Durgun sıvıda basınç yalnız derinliğe ve özkütleye bağlıdır; aynı derinlikteki noktalarda eşittir ve her yönde etki eder.",
+     "l": 2
+    },
+    {
+     "q": "Deniz seviyesinde ve 0 °C'de 1 atmosferlik açık hava basıncı kaç cm yüksekliğindeki cıva sütununun basıncına eşittir?",
+     "o": [
+      "76 cm",
+      "10 cm",
+      "50 cm",
+      "100 cm",
+      "760 cm"
+     ],
+     "a": 0,
+     "e": "Torricelli deneyinde deniz seviyesinde cıva 76 cm yükselir; 1 atm = 76 cmHg.",
+     "l": 1
+    },
+    {
+     "q": "Yüksekliği 2 m, özkütlesi 3000 kg/m³ olan türdeş, silindir biçimli bir beton sütunun zemine yaptığı basınç kaç Pa'dır? (g = 10 m/s²)",
+     "o": [
+      "6000 Pa",
+      "15 000 Pa",
+      "1500 Pa",
+      "60 000 Pa",
+      "600 000 Pa"
+     ],
+     "a": 3,
+     "e": "Düzgün türdeş cisimlerde P = h·d·g = 2·3000·10 = 60 000 Pa; taban alanından bağımsızdır.",
+     "l": 2
+    },
+    {
+     "q": "Aynı maddeden yapılmış, yükseklikleri eşit iki türdeş silindirden birinin taban alanı A, diğerininki 2A'dır. Zemine yaptıkları basınçların oranı P1 / P2 kaçtır?",
+     "o": [
+      "1/2",
+      "1",
+      "2",
+      "1/4",
+      "4"
+     ],
+     "a": 1,
+     "e": "Düzgün türdeş cisimde P = h·d·g'dir; yükseklik ve özkütle aynı olduğundan basınçlar eşittir ve oran 1'dir. Ağırlık 2 kat olsa da alan da 2 kattır.",
+     "l": 3
+    },
+    {
+     "q": "Uçakların havalanmasını sağlayan kaldırma kuvveti nasıl oluşur?",
+     "o": [
+      "Kanadın altında hava daha hızlı aktığı için basınç artar.",
+      "Motorların uçağın kütlesini azaltmasıyla oluşur.",
+      "Havanın özkütlesi uçağınkinden büyük olduğu için oluşur.",
+      "Yüksekte yer çekimi ortadan kalktığı için oluşur.",
+      "Kanadın üstünde hava daha hızlı aktığı için basınç düşer, alttaki büyük basınç kanadı yukarı iter."
+     ],
+     "a": 4,
+     "e": "Bernoulli ilkesine göre akış hızının büyük olduğu kanat üstünde basınç küçüktür; basınç farkı yukarı yönlü kuvvet oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Sıcak hava balonunun yükselmesinin nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Balondaki havanın kütlesinin artması",
+      "Balondaki sıcak havanın özkütlesinin dışarıdaki havanınkinden küçük olması",
+      "Sıcak havanın yer çekiminden etkilenmemesi",
+      "Açık hava basıncının balonun üstünde daha büyük olması",
+      "Balon kumaşının ısıyı iletmesi"
+     ],
+     "a": 1,
+     "e": "Isınan hava genleşir ve özkütlesi azalır. Gazlar da kaldırma kuvveti uygular; balonun toplam ağırlığı yer değiştirdiği soğuk havanın ağırlığından küçük olunca balon yükselir.",
+     "l": 2
+    },
+    {
+     "q": "Sabit sıcaklıkta kapalı bir kaptaki gazın basıncını azaltmak için ne yapılabilir?",
+     "o": [
+      "Kaba aynı gazdan eklenmelidir.",
+      "Gaz ısıtılmalıdır.",
+      "Kabın hacmi azaltılmalıdır.",
+      "Kabın hacmi artırılmalıdır.",
+      "Kap küçük bir kaba aktarılmalıdır."
+     ],
+     "a": 3,
+     "e": "Sabit sıcaklıkta P·V sabittir; hacim artarsa basınç azalır. Gaz eklemek veya ısıtmak basıncı artırır.",
+     "l": 2
+    },
+    {
+     "q": "Bir dalgıç denizde 20 m derinlikte bulunuyor. Açık hava basıncı 10⁵ Pa ise dalgıca etki eden toplam basınç kaç Pa'dır? (d_deniz suyu ≈ 1000 kg/m³, g = 10 m/s²)",
+     "o": [
+      "3·10⁵ Pa",
+      "2·10⁵ Pa",
+      "10⁵ Pa",
+      "2,1·10⁵ Pa",
+      "4·10⁵ Pa"
+     ],
+     "a": 0,
+     "e": "Sıvı basıncı h·d·g = 20·1000·10 = 2·10⁵ Pa'dır. Açık hava basıncı eklenirse toplam 2·10⁵ + 10⁵ = 3·10⁵ Pa olur.",
+     "l": 3
+    },
+    {
+     "q": "Pipetle meyve suyu içebilmemizi sağlayan temel etken nedir?",
+     "o": [
+      "Kılcallık",
+      "Kaldırma kuvveti",
+      "Yüzey gerilimi",
+      "Sıvının özkütlesinin küçük olması",
+      "Açık hava basıncı"
+     ],
+     "a": 4,
+     "e": "Pipetin içindeki hava emilince içerideki basınç düşer; bardaktaki sıvıyı açık hava basıncı pipete doğru iter.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "fiz_elektrik_manyetizma",
+   "title": "Elektrik ve Manyetizma",
+   "minutes": 8,
+   "summary": [
+    [
+     "Elektrik yükü",
+     "Yükler pozitif ve negatiftir; aynı cins yükler iter, zıt cins yükler çeker. Yükün birimi coulomb (C) olup en küçük yük birimi elektronun yüküdür: e = 1,6·10⁻¹⁹ C. Katılarda yük aktarımını elektronlar yapar; elektron kaybeden cisim pozitif, elektron kazanan cisim negatif yüklenir. Yalıtılmış sistemde toplam yük korunur."
+    ],
+    [
+     "Elektriklenme",
+     "Sürtünmeyle elektriklenmede cisimler zıt cins ve eşit miktarda yüklenir. Dokunmayla elektriklenmede cisimler aynı cins yüklenir; özdeş iki küre dokundurulursa toplam yük eşit paylaşılır. Etkiyle (indüksiyon) elektriklenmede yüklü cisim yaklaştırılan iletkenin yakın ucunda zıt, uzak ucunda aynı cins yük toplanır. Elektroskop, bir cismin yüklü olup olmadığını ve yükünün cinsini anlamaya yarar. Topraklanan iletken nötrleşir."
+    ],
+    [
+     "Coulomb yasası",
+     "İki noktasal yük arasındaki elektriksel kuvvet F = k·q1·q2 / d² (k = 9·10⁹ N·m²/C²). Kuvvet yüklerin çarpımıyla doğru, aralarındaki uzaklığın karesiyle ters orantılıdır: uzaklık 2 katına çıkarsa kuvvet 1/4'üne iner."
+    ],
+    [
+     "Akım, gerilim, direnç",
+     "Akım şiddeti birim zamanda iletkenin kesitinden geçen yük miktarıdır: I = q / t (amper). Potansiyel farkı (gerilim) volt, direnç ohm (Ω) ile ölçülür. Ohm yasası: V = I·R. Bir iletkenin direnci R = ρ·L / A'dır; boyla doğru, kesit alanıyla ters orantılı, maddenin cinsine (özdirenç) ve sıcaklığa bağlıdır. Ampermetre devreye seri, voltmetre paralel bağlanır."
+    ],
+    [
+     "Dirençlerin bağlanması",
+     "Seri bağlamada aynı akım geçer, eşdeğer direnç R = R1 + R2 + ... olur. Paralel bağlamada uçlar arası gerilim aynıdır, eşdeğer direnç 1/R = 1/R1 + 1/R2 + ...'dir; iki direnç için R = R1·R2/(R1 + R2). Paralel eşdeğer direnç en küçük dirençten de küçüktür. Evlerdeki prizler ve lambalar birbirine paralel bağlıdır."
+    ],
+    [
+     "Elektrik enerjisi ve güç",
+     "Elektriksel güç P = V·I = I²·R = V²/R; enerji E = P·t. Örneğin 220 V'luk gerilimde 2 A çeken bir cihazın gücü 440 W'tır. Elektrik faturaları kilowattsaat (kWh) üzerinden hesaplanır. Sigorta, devreden aşırı akım geçince devreyi keserek koruma sağlar."
+    ],
+    [
+     "Üreteçler",
+     "Seri bağlı özdeş üreteçlerin toplam gerilimi artar, lamba daha parlak yanar fakat üreteçler daha çabuk biter. Paralel bağlı özdeş üreteçlerde toplam gerilim tek üretecin gerilimine eşittir; üreteçler daha uzun süre kullanılır. Kısa devre, akımın dirençsiz yoldan geçmesidir; kısa devre edilen lamba yanmaz."
+    ],
+    [
+     "Mıknatıs ve manyetik alan",
+     "Mıknatısların N ve S kutupları vardır; aynı kutuplar iter, zıt kutuplar çeker. Manyetik alan çizgileri mıknatısın dışında N'den S'ye doğrudur. Mıknatıs bölündüğünde her parçada yine iki kutup oluşur; tek kutuplu mıknatıs yoktur. Dünya'nın coğrafi kuzeyi yakınında manyetik güney (S) kutbu bulunur; bu yüzden pusulanın N ucu kuzeyi gösterir. Demir, nikel ve kobalt mıknatıstan etkilenir."
+    ],
+    [
+     "Akım ve manyetizma",
+     "Üzerinden akım geçen tel çevresinde manyetik alan oluşturur (Oersted). Bobinin (akım makarası) içine demir çekirdek konursa elektromıknatıs elde edilir; sarım sayısı ve akım arttıkça alan güçlenir. Manyetik alan içindeki akım taşıyan tele kuvvet etki eder; elektrik motoru bu ilkeyle elektrik enerjisini hareket enerjisine dönüştürür."
+    ],
+    [
+     "Elektromanyetik indüksiyon",
+     "Bir bobinden geçen manyetik akı değişirse bobinde indüksiyon akımı oluşur (Faraday). Mıknatıs bobine ne kadar hızlı yaklaştırılır veya uzaklaştırılırsa akım o kadar büyük olur; mıknatıs bobin içinde hareketsizse akım oluşmaz. Lenz kuralına göre indüksiyon akımı, kendisini oluşturan değişime karşı koyacak yöndedir. Jeneratör (dinamo) hareket enerjisini elektrik enerjisine, transformatör ise alternatif gerilimi yükseltip düşürmeye yarar (V1/V2 = N1/N2)."
+    ]
+   ],
+   "mustKnow": [
+    "e = 1,6·10⁻¹⁹ C; katılarda yükü elektronlar taşır.",
+    "Sürtünme: zıt ve eşit yük; dokunma: aynı cins yük; etki: yakın uçta zıt yük.",
+    "Coulomb: F = k·q1·q2/d²; d 2 kat → F 1/4.",
+    "V = I·R; R = ρL/A.",
+    "Seri: R toplanır, akım aynı. Paralel: gerilim aynı, 1/R toplanır.",
+    "P = VI = I²R = V²/R; E = P·t.",
+    "Ampermetre seri, voltmetre paralel bağlanır.",
+    "Mıknatıs dışında alan çizgileri N'den S'ye.",
+    "Akım geçen tel manyetik alan oluşturur; motor: elektrik → hareket.",
+    "Değişen manyetik akı indüksiyon akımı doğurur; jeneratör: hareket → elektrik; transformatör V1/V2 = N1/N2."
+   ],
+   "haps": [
+    {
+     "f": "Ohm yasası?",
+     "b": "V = I·R."
+    },
+    {
+     "f": "6 Ω ve 3 Ω paralel bağlanırsa eşdeğer direnç?",
+     "b": "6·3/(6+3) = 2 Ω."
+    },
+    {
+     "f": "Telin boyu 2 katına çıkarılırsa direnci?",
+     "b": "2 katına çıkar (R = ρL/A)."
+    },
+    {
+     "f": "Ampermetre ve voltmetre nasıl bağlanır?",
+     "b": "Ampermetre seri, voltmetre paralel."
+    },
+    {
+     "f": "Elektrik motoru hangi enerji dönüşümünü yapar?",
+     "b": "Elektrik enerjisi → hareket (mekanik) enerjisi."
+    },
+    {
+     "f": "İndüksiyon akımı ne zaman oluşur?",
+     "b": "Bobinden geçen manyetik akı değiştiğinde."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Elektrik yükleri arasındaki etkileşimle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Aynı cins yükler birbirini çeker.",
+      "Zıt cins yükler birbirini iter.",
+      "Aynı cins yükler birbirini iter.",
+      "Yüklü cisimler nötr cisimlerle hiç etkileşmez.",
+      "Yükler arasındaki kuvvet uzaklıkla artar."
+     ],
+     "a": 2,
+     "e": "Aynı cins yükler iter, zıt cins yükler çeker; kuvvet uzaklık arttıkça azalır.",
+     "l": 1
+    },
+    {
+     "q": "Bir devrede ampermetre ve voltmetre nasıl bağlanmalıdır?",
+     "o": [
+      "Ampermetre seri, voltmetre paralel",
+      "Ampermetre paralel, voltmetre seri",
+      "İkisi de seri",
+      "İkisi de paralel",
+      "Ampermetre üretece, voltmetre toprağa"
+     ],
+     "a": 0,
+     "e": "Ampermetre ölçeceği akımın geçtiği kola seri, voltmetre gerilimini ölçeceği elemanın uçlarına paralel bağlanır.",
+     "l": 1
+    },
+    {
+     "q": "Direnci 4 Ω olan bir iletkenin uçları arasına 12 V gerilim uygulanırsa iletkenden geçen akım kaç A olur?",
+     "o": [
+      "0,33 A",
+      "8 A",
+      "16 A",
+      "3 A",
+      "48 A"
+     ],
+     "a": 3,
+     "e": "Ohm yasasına göre I = V / R = 12 / 4 = 3 A.",
+     "l": 1
+    },
+    {
+     "q": "2 Ω, 3 Ω ve 5 Ω'luk üç direnç seri bağlanırsa eşdeğer direnç kaç Ω olur?",
+     "o": [
+      "1 Ω",
+      "10 Ω",
+      "0,97 Ω",
+      "30 Ω",
+      "5 Ω"
+     ],
+     "a": 1,
+     "e": "Seri bağlamada dirençler toplanır: 2 + 3 + 5 = 10 Ω.",
+     "l": 2
+    },
+    {
+     "q": "6 Ω ve 3 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω olur?",
+     "o": [
+      "9 Ω",
+      "4,5 Ω",
+      "3 Ω",
+      "18 Ω",
+      "2 Ω"
+     ],
+     "a": 4,
+     "e": "İki paralel direnç için R = R1·R2 / (R1 + R2) = 18 / 9 = 2 Ω; sonuç en küçük dirençten de küçüktür.",
+     "l": 2
+    },
+    {
+     "q": "6 Ω ve 12 Ω'luk iki direnç birbirine paralel bağlanıyor; bu gruba 4 Ω'luk bir direnç seri bağlanıp devre 24 V'luk üretece bağlanıyor. Üretecin bulunduğu ana koldan geçen akım kaç A'dir? (Üretecin iç direnci yok)",
+     "o": [
+      "1 A",
+      "3 A",
+      "2 A",
+      "4 A",
+      "6 A"
+     ],
+     "a": 1,
+     "e": "Paralel kısım 6·12 / 18 = 4 Ω'dur; toplam direnç 4 + 4 = 8 Ω. I = 24 / 8 = 3 A.",
+     "l": 3
+    },
+    {
+     "q": "Bir telin boyu 2 katına çıkarılıp kesit alanı yarıya indirilirse direnci nasıl değişir? (Sıcaklık ve madde aynı)",
+     "o": [
+      "2 katına çıkar.",
+      "Değişmez.",
+      "Yarıya iner.",
+      "4 katına çıkar.",
+      "8 katına çıkar."
+     ],
+     "a": 3,
+     "e": "R = ρ·L / A'dır. L 2 kat, A 1/2 kat olursa R = 2 / (1/2) = 4 katına çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Bir iletkenin kesitinden 2 dakikada 240 C yük geçiyor. İletkenden geçen akım kaç A'dir?",
+     "o": [
+      "2 A",
+      "120 A",
+      "4 A",
+      "0,5 A",
+      "480 A"
+     ],
+     "a": 0,
+     "e": "Süre 2 dakika = 120 s'dir. I = q / t = 240 / 120 = 2 A.",
+     "l": 2
+    },
+    {
+     "q": "220 V gerilimde çalışan ve 5 A akım çeken bir elektrikli cihazın gücü kaç W'tır?",
+     "o": [
+      "44 W",
+      "225 W",
+      "215 W",
+      "2200 W",
+      "1100 W"
+     ],
+     "a": 4,
+     "e": "P = V·I = 220·5 = 1100 W.",
+     "l": 2
+    },
+    {
+     "q": "Gücü 2000 W olan bir ütü 30 dakika çalıştırılırsa kaç kWh enerji harcar?",
+     "o": [
+      "60 kWh",
+      "2 kWh",
+      "1 kWh",
+      "0,5 kWh",
+      "4 kWh"
+     ],
+     "a": 2,
+     "e": "E = P·t = 2 kW · 0,5 h = 1 kWh.",
+     "l": 2
+    },
+    {
+     "q": "Üzerinde '220 V – 100 W' yazan bir lamba normal çalışırken direnci kaç Ω'dur?",
+     "o": [
+      "2,2 Ω",
+      "48,4 Ω",
+      "484 Ω",
+      "22 000 Ω",
+      "120 Ω"
+     ],
+     "a": 2,
+     "e": "P = V² / R ⇒ R = V² / P = 220² / 100 = 48 400 / 100 = 484 Ω.",
+     "l": 3
+    },
+    {
+     "q": "Başlangıçta nötr olan iki farklı cisim birbirine sürtülerek elektrikleniyor. Cisimlerin son yükleri için ne söylenebilir?",
+     "o": [
+      "Zıt cins ve eşit miktarda yüklenirler.",
+      "Aynı cins ve eşit miktarda yüklenirler.",
+      "Yalnızca biri yüklenir.",
+      "Zıt cins fakat farklı miktarda yüklenirler.",
+      "İkisi de pozitif yüklenir."
+     ],
+     "a": 0,
+     "e": "Sürtünmede birinin kaybettiği elektronları diğeri kazanır; yük korunduğu için cisimler eşit miktarda zıt yükle yüklenir.",
+     "l": 2
+    },
+    {
+     "q": "Yünlü kumaşa sürtülen plastik bir çubuk negatif yükleniyor. Bunun nedeni nedir?",
+     "o": [
+      "Çubuğun kumaşa elektron vermesi",
+      "Çubuğun kumaştan proton alması",
+      "Çubuğun kumaşa proton vermesi",
+      "Çubuğun kumaştan elektron alması",
+      "Çubukta yeni elektronların oluşması"
+     ],
+     "a": 3,
+     "e": "Katılarda yük aktarımını elektronlar yapar; elektron kazanan cisim negatif, elektron kaybeden cisim pozitif yüklenir.",
+     "l": 2
+    },
+    {
+     "q": "Yükleri +8q ve −2q olan özdeş iki iletken küre birbirine dokundurulup ayrılıyor. Ayrıldıktan sonra her bir kürenin yükü ne olur?",
+     "o": [
+      "+5q",
+      "+3q",
+      "+6q",
+      "−3q",
+      "+4q"
+     ],
+     "a": 1,
+     "e": "Özdeş kürelerde toplam yük eşit paylaşılır: (+8q − 2q) / 2 = +3q.",
+     "l": 3
+    },
+    {
+     "q": "Aralarında d uzaklığı bulunan iki noktasal yük birbirine F büyüklüğünde elektriksel kuvvet uyguluyor. Yükler değiştirilmeden aradaki uzaklık 3d yapılırsa kuvvet ne olur?",
+     "o": [
+      "F/3",
+      "3F",
+      "9F",
+      "F",
+      "F/9"
+     ],
+     "a": 4,
+     "e": "Coulomb yasasına göre kuvvet uzaklığın karesiyle ters orantılıdır: uzaklık 3 kat olursa kuvvet 1/3² = 1/9 katına, yani F/9'a iner.",
+     "l": 3
+    },
+    {
+     "q": "İki noktasal yük arasındaki uzaklık sabit tutulup yüklerden biri 2 katına, diğeri 3 katına çıkarılırsa aralarındaki elektriksel kuvvet ilk kuvvetin kaç katı olur?",
+     "o": [
+      "5 katı",
+      "6 katı",
+      "1,5 katı",
+      "9 katı",
+      "36 katı"
+     ],
+     "a": 1,
+     "e": "F = k·q1·q2 / d²; yüklerin çarpımı 2·3 = 6 katına çıktığından kuvvet de 6 katına çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Elektrik akım şiddetinin SI birimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Volt",
+      "Ohm",
+      "Coulomb",
+      "Amper",
+      "Watt"
+     ],
+     "a": 3,
+     "e": "Akım şiddeti amperle (A) ölçülür. Volt gerilim, ohm direnç, coulomb yük, watt güç birimidir.",
+     "l": 1
+    },
+    {
+     "q": "Evlerdeki lambaların birbirine paralel bağlanmasının temel nedeni nedir?",
+     "o": [
+      "Her lamba aynı gerilimi alır ve biri bozulduğunda diğerleri yanmaya devam eder.",
+      "Toplam direnç büyüyerek enerji tasarrufu sağlanır.",
+      "Lambaların hepsinden aynı akım geçer.",
+      "Bir lamba bozulunca hepsi söner.",
+      "Lambaların gücü toplanarak tek lambaya aktarılır."
+     ],
+     "a": 0,
+     "e": "Paralel bağlamada her kol aynı şebeke gerilimine bağlıdır ve kollar birbirinden bağımsızdır; biri arızalansa diğerleri çalışır.",
+     "l": 2
+    },
+    {
+     "q": "Elektrik tesisatlarında sigortanın görevi aşağıdakilerden hangisidir?",
+     "o": [
+      "Gerilimi yükseltmek",
+      "Akımı sürekli artırmak",
+      "Alternatif akımı doğru akıma çevirmek",
+      "Elektrik enerjisini depolamak",
+      "Devreden aşırı akım geçtiğinde devreyi keserek koruma sağlamak"
+     ],
+     "a": 4,
+     "e": "Sigorta, kısa devre veya aşırı yük durumunda devreyi açarak kabloların ısınıp yangın çıkarmasını önler.",
+     "l": 2
+    },
+    {
+     "q": "Özdeş iki pil seri bağlanarak bir lambaya bağlanırsa, tek pille çalışan aynı lambaya göre ne değişir?",
+     "o": [
+      "Lamba daha sönük yanar, piller daha uzun dayanır.",
+      "Lambanın parlaklığı değişmez, piller daha uzun dayanır.",
+      "Lamba daha parlak yanar, piller daha kısa sürede tükenir.",
+      "Lamba hiç yanmaz.",
+      "Lamba daha parlak yanar, piller daha uzun dayanır."
+     ],
+     "a": 2,
+     "e": "Seri bağlı pillerin gerilimleri toplanır; lambadan daha büyük akım geçer, lamba parlak yanar ama piller daha çabuk biter.",
+     "l": 2
+    },
+    {
+     "q": "Pusula iğnesinin N (kuzey) ucunun coğrafi kuzeyi göstermesinin nedeni nedir?",
+     "o": [
+      "Dünya'nın coğrafi kuzeyinde manyetik kuzey (N) kutbunun bulunması",
+      "Pusula iğnesinin elektrik yüklü olması",
+      "Dünya'nın coğrafi kuzeyi yakınında manyetik güney (S) kutbunun bulunması",
+      "Güneş'in pusula iğnesini çekmesi",
+      "Kuzeyde yer çekiminin daha büyük olması"
+     ],
+     "a": 2,
+     "e": "Zıt kutuplar birbirini çeker. Pusulanın N ucu, Dünya'nın coğrafi kuzeyine yakın olan manyetik S kutbu tarafından çekilir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki maddelerden hangisi mıknatıs tarafından çekilmez?",
+     "o": [
+      "Alüminyum",
+      "Demir",
+      "Nikel",
+      "Kobalt",
+      "Çelik"
+     ],
+     "a": 0,
+     "e": "Demir, nikel, kobalt ve demir alaşımı çelik mıknatıstan belirgin biçimde etkilenir; alüminyum çekilmez.",
+     "l": 1
+    },
+    {
+     "q": "Çubuk bir mıknatıs ortasından ikiye kırılırsa parçalar için ne söylenebilir?",
+     "o": [
+      "Bir parça yalnız N, diğeri yalnız S kutuplu olur.",
+      "Parçaların mıknatıslığı tamamen kaybolur.",
+      "Yalnızca büyük parça mıknatıs olur.",
+      "Her parça yine N ve S kutuplu bir mıknatıs olur.",
+      "Parçalar elektrik yükü kazanır."
+     ],
+     "a": 3,
+     "e": "Tek kutuplu mıknatıs yoktur; mıknatıs kaç parçaya bölünürse bölünsün her parçada N ve S kutbu oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Bir elektromıknatısın oluşturduğu manyetik alanı güçlendirmek için aşağıdakilerden hangisi yapılmalıdır?",
+     "o": [
+      "Demir çekirdeği çıkarıp yerine plastik koymak",
+      "Bobinin sarım sayısını artırmak",
+      "Bobinden geçen akımı azaltmak",
+      "Devredeki pil sayısını azaltmak",
+      "Bobinin sarımlarını seyrekleştirip sayısını azaltmak"
+     ],
+     "a": 1,
+     "e": "Elektromıknatısın gücü sarım sayısı, akım şiddeti ve demir çekirdek varlığıyla artar.",
+     "l": 2
+    },
+    {
+     "q": "Elektrik motorunda gerçekleşen temel enerji dönüşümü aşağıdakilerden hangisidir?",
+     "o": [
+      "Hareket enerjisi → elektrik enerjisi",
+      "Kimyasal enerji → elektrik enerjisi",
+      "Işık enerjisi → elektrik enerjisi",
+      "Isı enerjisi → kimyasal enerji",
+      "Elektrik enerjisi → hareket (mekanik) enerjisi"
+     ],
+     "a": 4,
+     "e": "Motorda manyetik alan içindeki akım taşıyan bobine kuvvet etki eder ve bobin döner; elektrik enerjisi harekete dönüşür.",
+     "l": 1
+    },
+    {
+     "q": "İdeal bir transformatörün birinci (giriş) bobininde 200, ikinci (çıkış) bobininde 1000 sarım vardır. Giriş gerilimi 220 V ise çıkış gerilimi kaç V'tur?",
+     "o": [
+      "44 V",
+      "1100 V",
+      "220 V",
+      "440 V",
+      "2200 V"
+     ],
+     "a": 1,
+     "e": "İdeal transformatörde V1/V2 = N1/N2: 220 / V2 = 200 / 1000 ⇒ V2 = 1100 V. Çıkışta sarım fazla olduğu için gerilim yükseltilmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Bir bobin uçları duyarlı bir ampermetreye bağlanmış ve bir çubuk mıknatıs bobine yaklaştırılıyor. Buna göre;\nI. Mıknatıs bobinin içinde hareketsiz tutulursa da indüksiyon akımı oluşur.\nII. Mıknatıs daha hızlı yaklaştırılırsa oluşan akım büyür.\nIII. Bobinin sarım sayısı artırılırsa oluşan akım büyür.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "İndüksiyon akımı manyetik akı değişirken oluşur; mıknatıs hareketsizse akı değişmez ve akım olmaz (I yanlış). Hızlı hareket ve fazla sarım akımı büyütür.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Bisiklet dinamosunda gerçekleşen enerji dönüşümü aşağıdakilerden hangisidir?",
+     "o": [
+      "Elektrik enerjisi → hareket enerjisi",
+      "Işık enerjisi → hareket enerjisi",
+      "Kimyasal enerji → hareket enerjisi",
+      "Hareket enerjisi → elektrik enerjisi",
+      "Elektrik enerjisi → kimyasal enerji"
+     ],
+     "a": 3,
+     "e": "Dinamo (jeneratör) tekerleğin dönmesiyle bobindeki manyetik akıyı değiştirir ve indüksiyon akımı üretir.",
+     "l": 2
+    },
+    {
+     "q": "İç direnci önemsiz 12 V'luk bir üretecin uçlarına 6 Ω ve 12 Ω'luk iki direnç paralel bağlanıyor. 12 Ω'luk dirençten geçen akım kaç A'dir?",
+     "o": [
+      "1 A",
+      "2 A",
+      "3 A",
+      "0,5 A",
+      "1,5 A"
+     ],
+     "a": 0,
+     "e": "Paralel kolların gerilimi üreteç gerilimine eşittir: 12 V. I = 12 / 12 = 1 A (6 Ω'dan 2 A, ana koldan 3 A geçer).",
+     "l": 3
+    },
+    {
+     "q": "Bir elektronun yükünün büyüklüğü yaklaşık kaç coulombdur?",
+     "o": [
+      "1,6·10¹⁹ C",
+      "9·10⁹ C",
+      "1 C",
+      "3·10⁸ C",
+      "1,6·10⁻¹⁹ C"
+     ],
+     "a": 4,
+     "e": "Temel yük e = 1,6·10⁻¹⁹ C'dur; doğadaki yükler bu değerin tam katlarıdır.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "fiz_dalgalar_optik",
+   "title": "Dalgalar ve Optik",
+   "minutes": 8,
+   "summary": [
+    [
+     "Dalga kavramı",
+     "Dalga, enerjiyi madde taşımadan ileten titreşimdir. Titreşim doğrultusu yayılma doğrultusuna dik olan dalgalar enine (yay dalgası, su dalgası yüzeyi, ışık), paralel olanlar boyuna dalgalardır (ses, sarmal yayda sıkışma-genleşme). Mekanik dalgalar (ses, su, yay) yayılmak için ortam ister; elektromanyetik dalgalar (ışık, radyo, X ışını) boşlukta da yayılır."
+    ],
+    [
+     "Dalga bağıntıları",
+     "Periyot (T) bir tam dalganın oluşma süresi, frekans (f) 1 saniyedeki dalga sayısıdır: f = 1/T (hertz). Dalga boyu (λ), ardışık iki tepe arası uzaklıktır. Dalga hızı v = λ·f = λ/T. Dalganın hızı yalnızca ortama bağlıdır; frekans kaynağa bağlıdır ve dalga başka ortama geçerken değişmez. Genlik dalganın taşıdığı enerjiyle ilgilidir."
+    ],
+    [
+     "Yay ve su dalgaları",
+     "Gergin yayda dalga hızı yayın gerginliği arttıkça artar, birim uzunluğun kütlesi arttıkça azalır. Sabit uçtan yansıyan atma ters döner, serbest uçtan yansıyan atma düz döner. Su dalgaları derin yerde hızlı, sığ yerde yavaş ilerler; derinden sığa geçen dalganın dalga boyu kısalır, frekansı değişmez."
+    ],
+    [
+     "Ses dalgaları",
+     "Ses boyuna, mekanik bir dalgadır; boşlukta yayılmaz. Genel olarak katılarda en hızlı, gazlarda en yavaş yayılır; havada yaklaşık 340 m/s hızla ilerler. Sesin yüksekliği (ince-kalın) frekansa, şiddeti (yüksek-alçak ses, desibel) genliğe bağlıdır; tını ise kaynağı ayırt etmemizi sağlar. İnsan kulağı yaklaşık 20 Hz – 20 000 Hz aralığını duyar; 20 000 Hz üstü ultrason, 20 Hz altı infrasondur. Yansıyan sesin tekrar duyulmasına yankı denir; sonar ve ultrason cihazları bu ilkeyle çalışır."
+    ],
+    [
+     "Aydınlanma",
+     "Işık şiddetinin birimi kandela (cd), ışık akısınınki lümen (lm), aydınlanma şiddetinin lüks (lx)'tür. Noktasal kaynağın dik gelen ışıkla oluşturduğu aydınlanma E = I / d²'dir; uzaklık 2 katına çıkarsa aydınlanma 1/4'üne düşer. Işık doğrusal yayılır; gölge ve yarı gölge bunun sonucudur. Işığın boşluktaki hızı yaklaşık 3·10⁸ m/s'dir."
+    ],
+    [
+     "Yansıma",
+     "Yansıma kanunları: gelen ışın, yansıyan ışın ve normal aynı düzlemdedir; gelme açısı yansıma açısına eşittir. Düz aynada görüntü sanal, düz, cisimle aynı boyda ve aynaya eşit uzaklıktadır; sağ-sol yer değiştirmiş görünür. İki düz ayna arasındaki açı α ise görüntü sayısı (360/α) − 1'dir. Çukur aynalar ışığı toplar (far, el feneri yansıtıcısı, makyaj aynası), tümsek aynalar dağıtır ve geniş görüş alanı sağlar (araç yan aynaları, mağaza güvenlik aynaları); tümsek aynada görüntü daima sanal, düz ve küçüktür."
+    ],
+    [
+     "Kırılma",
+     "Işık bir ortamdan başka ortama geçerken hız değiştirdiği için doğrultusunu değiştirir. Az yoğun ortamdan çok yoğun ortama (havadan suya) geçen ışık normale yaklaşır; tersinde normalden uzaklaşır. Kırılma indisi n = c / v'dir. Çok yoğun ortamdan az yoğuna geçerken gelme açısı sınır açısını aşarsa tam yansıma olur (fiber optik kablolar, serap). Suya batırılan kalemin kırık görünmesi ve havuzun olduğundan sığ görünmesi kırılmadandır. Beyaz ışık prizmada renklerine ayrılır; en çok kırılan mor, en az kırılan kırmızıdır."
+    ],
+    [
+     "Mercekler",
+     "İnce kenarlı (yakınsak) mercekler ışığı toplar; büyüteç, fotoğraf makinesi ve göz merceği bu türdür, hipermetropide kullanılır. Kalın kenarlı (ıraksak) mercekler ışığı dağıtır; miyopide kullanılır ve daima sanal, düz, küçük görüntü verir. Miyop göz uzağı, hipermetrop göz yakını net göremez. Merceğin odak uzaklığı f ise yakınsaklığı 1/f'dir (metre cinsinden f için birim diyoptri)."
+    ],
+    [
+     "Renkler",
+     "Işığın ana renkleri kırmızı, yeşil ve mavidir; üçü eşit şiddette birleşirse beyaz ışık oluşur. Kırmızı + yeşil = sarı, kırmızı + mavi = magenta, yeşil + mavi = cyan. Cisimler yalnızca yansıttıkları rengi gösterir: beyaz ışık altında kırmızı görünen cisim, mavi ışık altında siyah görünür."
+    ]
+   ],
+   "mustKnow": [
+    "Ses ve sarmal yay sıkışması boyuna; ışık ve su yüzeyi dalgası enine.",
+    "v = λ·f; f = 1/T; hız ortama, frekans kaynağa bağlı.",
+    "Ses boşlukta yayılmaz; havada ≈ 340 m/s; katıda en hızlı.",
+    "Yükseklik (ince-kalın) frekansa, şiddet genliğe bağlı; duyma aralığı 20–20 000 Hz.",
+    "E = I/d²; uzaklık 2 kat → aydınlanma 1/4.",
+    "Gelme açısı = yansıma açısı; düz aynada görüntü sanal, eşit boy.",
+    "İki düz ayna arası açı α: görüntü sayısı 360/α − 1.",
+    "Az yoğundan çok yoğuna geçen ışık normale yaklaşır; n = c/v.",
+    "Miyopi: kalın kenarlı (ıraksak) mercek; hipermetropi: ince kenarlı (yakınsak).",
+    "Ana renkler kırmızı, yeşil, mavi; hepsi = beyaz."
+   ],
+   "haps": [
+    {
+     "f": "Dalga hızı bağıntısı?",
+     "b": "v = λ·f."
+    },
+    {
+     "f": "Ses neden boşlukta yayılmaz?",
+     "b": "Mekanik dalgadır; yayılmak için madde ister."
+    },
+    {
+     "f": "Sesin inceliği-kalınlığı neye bağlıdır?",
+     "b": "Frekansa."
+    },
+    {
+     "f": "Araç yan aynalarında hangi ayna kullanılır?",
+     "b": "Tümsek ayna (geniş görüş alanı)."
+    },
+    {
+     "f": "Miyopi hangi mercekle düzeltilir?",
+     "b": "Kalın kenarlı (ıraksak) mercek."
+    },
+    {
+     "f": "Fiber optik kablolar hangi olaya dayanır?",
+     "b": "Tam yansıma."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdakilerden hangisi boyuna dalgaya örnektir?",
+     "o": [
+      "Işık dalgası",
+      "Radyo dalgası",
+      "Ses dalgası",
+      "Su yüzeyindeki dalga",
+      "Gergin ipte oluşturulan atma"
+     ],
+     "a": 2,
+     "e": "Seste hava tanecikleri yayılma doğrultusunda ileri-geri titreşir; bu yüzden ses boyuna dalgadır. Işık, radyo ve gergin ipteki atma enine dalgadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki dalgalardan hangisi boşlukta yayılamaz?",
+     "o": [
+      "Ses dalgası",
+      "Görünür ışık",
+      "Radyo dalgası",
+      "X ışını",
+      "Mikrodalga"
+     ],
+     "a": 0,
+     "e": "Ses mekanik bir dalgadır ve yayılmak için madde ister. Diğerleri elektromanyetik dalgadır ve boşlukta da yayılır.",
+     "l": 1
+    },
+    {
+     "q": "Dalga boyu 2 m ve frekansı 5 Hz olan bir dalganın yayılma hızı kaç m/s'dir?",
+     "o": [
+      "0,4 m/s",
+      "2,5 m/s",
+      "7 m/s",
+      "10 m/s",
+      "3 m/s"
+     ],
+     "a": 3,
+     "e": "v = λ·f = 2·5 = 10 m/s.",
+     "l": 2
+    },
+    {
+     "q": "Periyodu 0,25 s olan bir dalganın frekansı kaç Hz'dir?",
+     "o": [
+      "0,25 Hz",
+      "4 Hz",
+      "2,5 Hz",
+      "25 Hz",
+      "40 Hz"
+     ],
+     "a": 1,
+     "e": "f = 1 / T = 1 / 0,25 = 4 Hz.",
+     "l": 1
+    },
+    {
+     "q": "Bir dalga bir ortamdan başka bir ortama geçtiğinde aşağıdakilerden hangisi değişmez?",
+     "o": [
+      "Hızı",
+      "Dalga boyu",
+      "Yayılma doğrultusu",
+      "Hem hızı hem dalga boyu",
+      "Frekansı"
+     ],
+     "a": 4,
+     "e": "Frekans dalgayı oluşturan kaynağa bağlıdır ve ortam değişince değişmez; hız ve dalga boyu ortama göre değişir.",
+     "l": 2
+    },
+    {
+     "q": "Su dalgaları derin bölgeden sığ bölgeye geçtiğinde hızı ve dalga boyu nasıl değişir?",
+     "o": [
+      "İkisi de artar.",
+      "İkisi de azalır.",
+      "Hızı artar, dalga boyu azalır.",
+      "Hızı azalır, dalga boyu artar.",
+      "İkisi de değişmez."
+     ],
+     "a": 1,
+     "e": "Su dalgaları sığ yerde yavaşlar. Frekans değişmediği için λ = v / f bağıntısına göre dalga boyu da kısalır.",
+     "l": 2
+    },
+    {
+     "q": "Gergin bir yayın sabit (duvara bağlı) ucundan yansıyan atma için ne söylenebilir?",
+     "o": [
+      "Düz olarak yansır.",
+      "Yansımaz, tamamen soğurulur.",
+      "Hızı iki katına çıkar.",
+      "Ters dönerek yansır.",
+      "Frekansı değişir."
+     ],
+     "a": 3,
+     "e": "Sabit uçtan yansıyan atma ters döner; serbest uçtan yansıyan atma ise düz (aynı biçimde) yansır.",
+     "l": 2
+    },
+    {
+     "q": "Sesin ince ya da kalın olması (sesin yüksekliği) hangi özelliğe bağlıdır?",
+     "o": [
+      "Frekans",
+      "Genlik",
+      "Ses hızı",
+      "Ortamın sıcaklığı",
+      "Kaynağa uzaklık"
+     ],
+     "a": 0,
+     "e": "Frekansı büyük olan ses ince (tiz), küçük olan ses kalın (pes) duyulur. Genlik ise sesin şiddetini belirler.",
+     "l": 1
+    },
+    {
+     "q": "Bir hoparlörün ses düzeyini artırmak sesin hangi özelliğini değiştirir?",
+     "o": [
+      "Frekansını",
+      "Hızını",
+      "Tınısını",
+      "Dalga türünü",
+      "Şiddetini (genliğini)"
+     ],
+     "a": 4,
+     "e": "Ses düzeyini artırmak dalganın genliğini ve taşıdığı enerjiyi artırır; sesin şiddeti desibel (dB) ile ölçülür.",
+     "l": 2
+    },
+    {
+     "q": "Bir kişi bir duvara doğru bağırdığında yankıyı 2 saniye sonra duyuyor. Ses hızı 340 m/s ise kişi ile duvar arasındaki uzaklık kaç metredir?",
+     "o": [
+      "170 m",
+      "680 m",
+      "340 m",
+      "1360 m",
+      "85 m"
+     ],
+     "a": 2,
+     "e": "Ses 2 s'de gidip geldiği için toplam yol 340·2 = 680 m'dir; duvara uzaklık bunun yarısı olan 340 m'dir.",
+     "l": 2
+    },
+    {
+     "q": "Frekansı 20 000 Hz'den büyük olan ve insan kulağının duyamadığı seslere ne ad verilir?",
+     "o": [
+      "İnfrason",
+      "Yankı",
+      "Ultrason",
+      "Tını",
+      "Rezonans"
+     ],
+     "a": 2,
+     "e": "İnsan kulağı yaklaşık 20–20 000 Hz arasını duyar. 20 000 Hz üstü ultrason, 20 Hz altı infrasondur.",
+     "l": 2
+    },
+    {
+     "q": "Ses dalgalarıyla ilgili;\nI. Genel olarak katılarda gazlardan daha hızlı yayılır.\nII. Boşlukta yayılmaz.\nIII. Aynı ortamda frekansı büyük olan ses daha hızlı yayılır.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Ses mekanik dalgadır; boşlukta yayılmaz ve genellikle katılarda en hızlıdır. Sesin hızı ortama bağlıdır, frekansa bağlı değildir; III yanlıştır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Noktasal bir ışık kaynağının dik olarak aydınlattığı bir yüzeyin kaynağa uzaklığı 2 katına çıkarılırsa yüzeyin aydınlanma şiddeti nasıl değişir?",
+     "o": [
+      "1/4'üne iner.",
+      "Yarıya iner.",
+      "Değişmez.",
+      "2 katına çıkar.",
+      "4 katına çıkar."
+     ],
+     "a": 0,
+     "e": "Aydınlanma E = I / d²'dir; uzaklık 2 kat olursa aydınlanma 1/2² = 1/4 katına iner.",
+     "l": 2
+    },
+    {
+     "q": "Işık şiddeti 100 cd olan noktasal bir kaynağın 2 m uzağındaki, ışığın dik geldiği yüzeyin aydınlanma şiddeti kaç lükstür (lx)?",
+     "o": [
+      "50 lx",
+      "200 lx",
+      "400 lx",
+      "25 lx",
+      "12,5 lx"
+     ],
+     "a": 3,
+     "e": "E = I / d² = 100 / 2² = 25 lx.",
+     "l": 3
+    },
+    {
+     "q": "Düz bir aynaya gelme açısı 30° olan ışın gönderiliyor. Yansıma açısı kaç derecedir?",
+     "o": [
+      "60°",
+      "30°",
+      "15°",
+      "90°",
+      "150°"
+     ],
+     "a": 1,
+     "e": "Yansıma kanununa göre gelme açısı yansıma açısına eşittir: 30°.",
+     "l": 1
+    },
+    {
+     "q": "Düz aynada oluşan görüntünün özellikleri aşağıdakilerden hangisidir?",
+     "o": [
+      "Gerçek, ters ve küçük",
+      "Sanal, ters ve büyük",
+      "Gerçek, düz ve aynı boyda",
+      "Sanal, düz ve küçük",
+      "Sanal, düz ve cisimle aynı boyda"
+     ],
+     "a": 4,
+     "e": "Düz aynada görüntü sanaldır, düzdür, cisimle aynı boydadır ve aynaya cisimle eşit uzaklıktadır.",
+     "l": 1
+    },
+    {
+     "q": "Düz bir aynanın 2 m önünde duran bir kişi ile aynadaki görüntüsü arasındaki uzaklık kaç metredir?",
+     "o": [
+      "2 m",
+      "4 m",
+      "1 m",
+      "8 m",
+      "0 m"
+     ],
+     "a": 1,
+     "e": "Görüntü aynanın 2 m arkasında oluşur; kişi ile görüntüsü arasındaki uzaklık 2 + 2 = 4 m'dir.",
+     "l": 2
+    },
+    {
+     "q": "Aralarındaki açı 60° olan iki düz aynanın arasına konulan bir cismin aynalarda toplam kaç görüntüsü oluşur?",
+     "o": [
+      "6",
+      "3",
+      "4",
+      "5",
+      "2"
+     ],
+     "a": 3,
+     "e": "Görüntü sayısı n = (360 / α) − 1 = (360 / 60) − 1 = 5 olarak bulunur.",
+     "l": 3
+    },
+    {
+     "q": "Araçların yan aynalarında geniş görüş alanı sağlamak için hangi ayna türü kullanılır?",
+     "o": [
+      "Tümsek ayna",
+      "Çukur ayna",
+      "Düz ayna",
+      "İnce kenarlı mercek",
+      "Prizma"
+     ],
+     "a": 0,
+     "e": "Tümsek ayna ışığı dağıtır ve daha geniş bir alanı küçük, düz ve sanal görüntüyle gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Araç farlarında ve el fenerlerinde ışığı paralel demet hâlinde göndermek için hangi ayna kullanılır?",
+     "o": [
+      "Tümsek ayna",
+      "Düz ayna",
+      "Kalın kenarlı mercek",
+      "Bükülmüş cam levha",
+      "Çukur ayna"
+     ],
+     "a": 4,
+     "e": "Çukur aynanın odak noktasına konan kaynaktan çıkan ışınlar yansıdıktan sonra paralel olarak ilerler.",
+     "l": 2
+    },
+    {
+     "q": "Havadan suya eğik olarak geçen bir ışık ışını için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Hızı artar ve normalden uzaklaşır.",
+      "Hızı azalır ve normalden uzaklaşır.",
+      "Hızı azalır ve normale yaklaşarak kırılır.",
+      "Hızı değişmez, doğrultusu değişmez.",
+      "Hızı artar ve normale yaklaşır."
+     ],
+     "a": 2,
+     "e": "Su havadan daha yoğun bir optik ortamdır; ışık suda yavaşlar ve normale yaklaşarak kırılır.",
+     "l": 2
+    },
+    {
+     "q": "Suyun kırılma indisi 4/3'tür. Işığın boşluktaki hızı 3·10⁸ m/s ise sudaki hızı kaç m/s'dir?",
+     "o": [
+      "4·10⁸ m/s",
+      "3·10⁸ m/s",
+      "2,25·10⁸ m/s",
+      "1,5·10⁸ m/s",
+      "2·10⁸ m/s"
+     ],
+     "a": 2,
+     "e": "n = c / v ⇒ v = c / n = 3·10⁸ / (4/3) = 2,25·10⁸ m/s.",
+     "l": 3
+    },
+    {
+     "q": "Fiber optik kablolarda ışığın kablo içinde ilerlemesini sağlayan olay aşağıdakilerden hangisidir?",
+     "o": [
+      "Tam yansıma",
+      "Kırınım",
+      "Dağınık yansıma",
+      "Soğurulma",
+      "Girişim"
+     ],
+     "a": 0,
+     "e": "Işık, çekirdekten daha az yoğun kılıfa sınır açısından büyük açıyla geldiğinde tamamen geri yansır ve kablo boyunca ilerler.",
+     "l": 2
+    },
+    {
+     "q": "Beyaz ışık bir cam prizmadan geçirildiğinde en çok kırılan renk hangisidir?",
+     "o": [
+      "Kırmızı",
+      "Sarı",
+      "Yeşil",
+      "Mor",
+      "Turuncu"
+     ],
+     "a": 3,
+     "e": "Prizmada dalga boyu küçük olan renkler daha çok kırılır; en çok mor, en az kırmızı kırılır.",
+     "l": 2
+    },
+    {
+     "q": "Uzağı net göremeyen (miyop) bir göz kusuru hangi tür mercekle düzeltilir?",
+     "o": [
+      "İnce kenarlı (yakınsak) mercek",
+      "Kalın kenarlı (ıraksak) mercek",
+      "Çukur ayna",
+      "Tümsek ayna",
+      "Düz cam"
+     ],
+     "a": 1,
+     "e": "Miyop gözde görüntü ağ tabakanın önüne düşer; ışığı dağıtan kalın kenarlı mercek görüntüyü ağ tabakaya taşır.",
+     "l": 1
+    },
+    {
+     "q": "Büyüteç olarak kullanılan mercek türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Kalın kenarlı (ıraksak) mercek",
+      "Tümsek ayna",
+      "Düz ayna",
+      "Prizma",
+      "İnce kenarlı (yakınsak) mercek"
+     ],
+     "a": 4,
+     "e": "Odak noktası ile mercek arasına konan cismin ince kenarlı mercekte düz, büyük ve sanal görüntüsü oluşur; büyüteç bu ilkeyle çalışır.",
+     "l": 2
+    },
+    {
+     "q": "Beyaz ışık altında kırmızı görünen bir kumaş, karanlık bir odada yalnızca mavi ışıkla aydınlatılırsa hangi renkte görünür?",
+     "o": [
+      "Kırmızı",
+      "Siyah",
+      "Mavi",
+      "Mor",
+      "Beyaz"
+     ],
+     "a": 1,
+     "e": "Kırmızı kumaş yalnızca kırmızıyı yansıtır, diğer renkleri soğurur. Mavi ışığı soğurduğu için göze ışık gelmez ve siyah görünür.",
+     "l": 3
+    },
+    {
+     "q": "Beyaz bir perde üzerine eşit şiddette kırmızı ve yeşil ışık birlikte düşürülürse perde hangi renkte görünür?",
+     "o": [
+      "Mavi",
+      "Mor",
+      "Beyaz",
+      "Sarı",
+      "Cyan (camgöbeği)"
+     ],
+     "a": 3,
+     "e": "Işık renklerinin toplamında kırmızı + yeşil = sarı olur. Üç ana renk birlikte beyazı oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Odak uzaklığı 50 cm olan ince kenarlı bir merceğin yakınsaklığı kaç diyoptridir?",
+     "o": [
+      "2 diyoptri",
+      "0,5 diyoptri",
+      "50 diyoptri",
+      "5 diyoptri",
+      "0,02 diyoptri"
+     ],
+     "a": 0,
+     "e": "Yakınsaklık = 1 / f'dir ve f metre cinsinden alınır: 1 / 0,5 = 2 diyoptri.",
+     "l": 3
+    },
+    {
+     "q": "Bir dalga kaynağı 10 saniyede 50 tam dalga üretiyor. Oluşan dalgaların dalga boyu 0,4 m ise dalgaların yayılma hızı kaç m/s'dir?",
+     "o": [
+      "5 m/s",
+      "20 m/s",
+      "0,08 m/s",
+      "12,5 m/s",
+      "2 m/s"
+     ],
+     "a": 4,
+     "e": "Frekans f = 50 / 10 = 5 Hz'dir. v = λ·f = 0,4·5 = 2 m/s.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "fiz_modern",
+   "title": "Atom Fiziği ve Modern Fizik",
+   "minutes": 7,
+   "summary": [
+    [
+     "Atom modelleri",
+     "Dalton atomu bölünemez, içi dolu küre olarak düşündü. Thomson elektronu keşfetti ve 'üzümlü kek' modelini önerdi. Rutherford, altın levha deneyinde alfa parçacıklarının çoğunun sapmadan geçmesinden atomun büyük kısmının boşluk olduğunu, birkaçının geri dönmesinden pozitif yükün ve kütlenin küçük bir çekirdekte toplandığını gösterdi. Bohr, elektronların belirli enerji düzeylerinde dolandığını, düzeyler arası geçişte enerjinin foton olarak alınıp verildiğini söyledi; modeli yalnız tek elektronlu atomları (hidrojen) iyi açıklar. Modern atom modelinde elektronun yeri kesin bilinmez, bulunma olasılığı (orbital) konuşulur."
+    ],
+    [
+     "Atomun yapısı",
+     "Çekirdekte proton (+) ve nötron (yüksüz), çevresinde elektron (−) bulunur. Atom numarası proton sayısıdır; kütle numarası proton ve nötron sayılarının toplamıdır. Proton sayısı aynı, nötron sayısı farklı atomlar izotoptur. Nötron Chadwick tarafından keşfedilmiştir."
+    ],
+    [
+     "Kuantum ve foton",
+     "Planck'a göre enerji kesikli paketler (kuanta) hâlinde yayılır. Işık paketine foton denir; enerjisi E = h·f = h·c/λ'dır (h: Planck sabiti). Frekans büyüdükçe (dalga boyu küçüldükçe) foton enerjisi artar: mor ışık kırmızı ışıktan, X ışını görünür ışıktan daha enerjiklidir."
+    ],
+    [
+     "Fotoelektrik olay",
+     "Metal yüzeye yeterince yüksek frekanslı ışık düşürüldüğünde yüzeyden elektron koparılmasıdır; Einstein ışığın tanecik (foton) modeliyle açıkladı ve Nobel ödülünü bu çalışmayla aldı. Elektron koparabilmek için ışığın frekansı metalin eşik frekansından büyük olmalıdır. Kopan elektronun en büyük kinetik enerjisi Ek = h·f − (bağlanma enerjisi)'dir; ışık şiddeti değil frekansı bu enerjiyi belirler. Işık şiddeti artarsa (frekans eşiği geçiyorsa) kopan elektron sayısı, dolayısıyla akım artar. Fotosel kapılar, güneş panelleri ve ışık sensörleri bu olaydan yararlanır."
+    ],
+    [
+     "Işığın ikili doğası",
+     "Işık girişim ve kırınım gibi olaylarda dalga, fotoelektrik ve Compton olayında tanecik gibi davranır. De Broglie, maddesel parçacıkların da dalga özelliği taşıdığını öne sürdü (λ = h / (m·v)); elektron mikroskobu bu ilkeyle çalışır."
+    ],
+    [
+     "Özel görelilik",
+     "Einstein'ın iki temel varsayımı: Fizik yasaları tüm eylemsiz (sabit hızlı) gözlem çerçevelerinde aynıdır ve ışığın boşluktaki hızı gözlemcinin ya da kaynağın hareketinden bağımsız olarak herkes için aynıdır (c ≈ 3·10⁸ m/s). Sonuçları: Hareketli saatler daha yavaş işler (zaman genişlemesi), hareket doğrultusundaki boylar kısalır (boy kısalması); bu etkiler ancak ışık hızına yakın hızlarda belirgin olur. Kütle ve enerji eşdeğerdir: E = m·c². Hiçbir kütleli cisim ışık hızına ulaşamaz."
+    ],
+    [
+     "Radyoaktivite",
+     "Kararsız çekirdeklerin kendiliğinden ışıma yaparak daha kararlı hâle geçmesidir; Becquerel keşfetmiş, Marie ve Pierre Curie polonyum ile radyumu bulmuştur. Alfa ışıması (helyum çekirdeği, ⁴₂He) ile kütle numarası 4, atom numarası 2 azalır; giricilik en azdır, bir kâğıt yaprağı durdurabilir. Beta eksi ışımasında bir nötron protona dönüşür: atom numarası 1 artar, kütle numarası değişmez. Gama ışıması yüksek enerjili elektromanyetik dalgadır; yüksüzdür, kütle ve atom numarasını değiştirmez, giriciliği en fazladır (kurşun veya kalın beton gerekir). Elektrik alanda alfa ve beta sapar, gama sapmaz."
+    ],
+    [
+     "Yarı ömür",
+     "Radyoaktif çekirdeklerin yarısının bozunması için geçen süredir; sıcaklık, basınç gibi dış etkenlerle değişmez. n yarı ömür sonunda kalan miktar başlangıç miktarının (1/2)ⁿ katıdır: 80 g'lık örnekten 3 yarı ömür sonra 10 g kalır. Karbon-14 ile yaş tayini bu ilkeye dayanır."
+    ],
+    [
+     "Fisyon ve füzyon",
+     "Fisyon, ağır bir çekirdeğin (uranyum-235 gibi) nötronla bölünerek daha hafif çekirdeklere ayrılmasıdır; nükleer santrallerde ve atom bombasında zincirleme tepkimeyle enerji üretir. Füzyon, hafif çekirdeklerin (hidrojen izotopları) birleşerek daha ağır çekirdek oluşturmasıdır; Güneş ve yıldızların enerji kaynağıdır ve çok yüksek sıcaklık gerektirir. Her ikisinde de kütle kaybı E = m·c²'ye göre enerjiye dönüşür."
+    ]
+   ],
+   "mustKnow": [
+    "Dalton: bölünemez küre; Thomson: üzümlü kek, elektron; Rutherford: çekirdek; Bohr: enerji düzeyleri.",
+    "Kütle no = proton + nötron; izotop: proton aynı, nötron farklı.",
+    "Foton enerjisi E = h·f; frekans artınca enerji artar.",
+    "Fotoelektrik: frekans eşik frekansından büyük olmalı; şiddet elektron sayısını artırır.",
+    "Ek(max) = hf − bağlanma enerjisi.",
+    "Görelilik: ışık hızı herkes için aynı; zaman genişlemesi, boy kısalması; E = mc².",
+    "Alfa: A −4, Z −2, en az girici; beta eksi: Z +1; gama: değişim yok, en girici.",
+    "n yarı ömür sonra kalan = başlangıç × (1/2)ⁿ.",
+    "Fisyon: ağır çekirdek bölünür (santral); füzyon: hafifler birleşir (Güneş)."
+   ],
+   "haps": [
+    {
+     "f": "Atomun çekirdeğini keşfeden deney?",
+     "b": "Rutherford'un altın levha (alfa saçılması) deneyi."
+    },
+    {
+     "f": "Fotoelektrik olayda kopan elektronların enerjisini ne belirler?",
+     "b": "Işığın frekansı (şiddeti değil)."
+    },
+    {
+     "f": "Alfa bozunmasında kütle ve atom numarası?",
+     "b": "Kütle numarası 4, atom numarası 2 azalır."
+    },
+    {
+     "f": "En girici radyoaktif ışıma?",
+     "b": "Gama ışıması."
+    },
+    {
+     "f": "Güneş'in enerji kaynağı?",
+     "b": "Füzyon (hidrojenin helyuma dönüşmesi)."
+    },
+    {
+     "f": "Özel göreliliğe göre ışık hızı?",
+     "b": "Tüm eylemsiz gözlemciler için aynıdır (≈ 3·10⁸ m/s)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Elektronu keşfeden ve 'üzümlü kek' atom modelini öneren bilim insanı kimdir?",
+     "o": [
+      "Dalton",
+      "Rutherford",
+      "Thomson",
+      "Bohr",
+      "Chadwick"
+     ],
+     "a": 2,
+     "e": "J. J. Thomson katot ışınlarıyla elektronu keşfetti ve pozitif yüklü küre içine gömülü elektronlardan oluşan üzümlü kek modelini önerdi.",
+     "l": 1
+    },
+    {
+     "q": "Rutherford'un altın levha deneyinde çok az sayıdaki alfa parçacığının geri dönmesi aşağıdaki sonuçlardan hangisine götürmüştür?",
+     "o": [
+      "Atomun pozitif yükünün ve kütlesinin büyük kısmının küçük bir çekirdekte toplandığına",
+      "Atomun bölünemez ve içi dolu bir küre olduğuna",
+      "Elektronların belirli enerji düzeylerinde dolandığına",
+      "Nötronun var olduğuna",
+      "Elektronun yerinin kesin bilinemeyeceğine"
+     ],
+     "a": 0,
+     "e": "Pozitif alfa parçacıklarını geri itebilecek kadar yoğun ve pozitif yüklü küçük bir bölge, yani çekirdek olmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bohr atom modeliyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Atom bölünemez, içi dolu bir küredir.",
+      "Elektronlar pozitif yüklü bir küre içine gömülüdür.",
+      "Çok elektronlu atomların spektrumlarını eksiksiz açıklar.",
+      "Elektronlar çekirdek çevresinde belirli enerji düzeylerinde bulunur ve düzeyler arası geçişte foton alınır ya da verilir.",
+      "Elektronun yeri ve hızı aynı anda kesin olarak bilinir."
+     ],
+     "a": 3,
+     "e": "Bohr, elektronların kararlı enerji düzeylerinde dolandığını öne sürdü. Modeli hidrojen gibi tek elektronlu atomlarda başarılıdır; çok elektronlu atomları açıklayamaz.",
+     "l": 2
+    },
+    {
+     "q": "Atomu içi dolu ve bölünemeyen bir küre olarak tanımlayan bilim insanı kimdir?",
+     "o": [
+      "Thomson",
+      "Dalton",
+      "Rutherford",
+      "Bohr",
+      "Einstein"
+     ],
+     "a": 1,
+     "e": "Dalton atom modelinde atom, bölünemez ve içi dolu küçük bir küre olarak düşünülmüştür.",
+     "l": 1
+    },
+    {
+     "q": "Rutherford deneyinde alfa parçacıklarının büyük çoğunluğunun altın levhadan hiç sapmadan geçmesi neyi gösterir?",
+     "o": [
+      "Atomun içinin tamamen dolu olduğunu",
+      "Elektronların pozitif yüklü olduğunu",
+      "Alfa parçacıklarının yüksüz olduğunu",
+      "Altın atomlarında çekirdek bulunmadığını",
+      "Atomun büyük kısmının boşluk olduğunu"
+     ],
+     "a": 4,
+     "e": "Parçacıkların çoğunun engelle karşılaşmadan geçmesi, atom hacminin çok büyük kısmının boş olduğunu gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Çekirdeğinde 11 proton ve 12 nötron bulunan bir atomun kütle numarası kaçtır?",
+     "o": [
+      "11",
+      "23",
+      "12",
+      "1",
+      "34"
+     ],
+     "a": 1,
+     "e": "Kütle numarası = proton sayısı + nötron sayısı = 11 + 12 = 23. Atom numarası ise 11'dir.",
+     "l": 2
+    },
+    {
+     "q": "İzotop atomlar için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Proton sayıları farklı, nötron sayıları aynıdır.",
+      "Kütle numaraları aynı, atom numaraları farklıdır.",
+      "Elektron sayıları farklı, proton sayıları aynı iyonlardır.",
+      "Proton sayıları aynı, nötron sayıları farklıdır.",
+      "Proton ve nötron sayıları tamamen aynıdır."
+     ],
+     "a": 3,
+     "e": "İzotoplar aynı elementin farklı kütle numaralı atomlarıdır: proton sayıları eşit, nötron sayıları farklıdır.",
+     "l": 2
+    },
+    {
+     "q": "Görünür ışığın renkleri arasında foton enerjisi en büyük olan hangisidir?",
+     "o": [
+      "Mor",
+      "Kırmızı",
+      "Turuncu",
+      "Sarı",
+      "Yeşil"
+     ],
+     "a": 0,
+     "e": "Foton enerjisi E = h·f'dir. Görünür ışıkta frekansı en büyük (dalga boyu en küçük) olan mor ışığın fotonları en enerjiklidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir ışığın dalga boyu yarıya indirilirse fotonlarının enerjisi nasıl değişir?",
+     "o": [
+      "Yarıya iner.",
+      "Değişmez.",
+      "4 katına çıkar.",
+      "1/4'üne iner.",
+      "2 katına çıkar."
+     ],
+     "a": 4,
+     "e": "E = h·c / λ olduğundan foton enerjisi dalga boyuyla ters orantılıdır; dalga boyu yarıya inerse enerji 2 katına çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Bir metal yüzeye eşik frekansından küçük frekanslı ışık düşürülüyor. Işığın şiddeti çok artırılırsa ne olur?",
+     "o": [
+      "Kopan elektron sayısı artar.",
+      "Kopan elektronların hızı artar.",
+      "Yüzeyden yine elektron kopmaz.",
+      "Metal ışığın rengini değiştirir.",
+      "Metal pozitif yüklenir ve akım artar."
+     ],
+     "a": 2,
+     "e": "Fotoelektrik olayda tek bir fotonun enerjisi bağlanma enerjisini aşmalıdır. Frekans eşiğin altındaysa şiddet ne kadar artarsa artsın elektron kopmaz.",
+     "l": 2
+    },
+    {
+     "q": "Eşik frekansından büyük frekanslı ışıkla yapılan bir fotoelektrik deneyinde;\nI. Işığın şiddeti artırılırsa birim zamanda kopan elektron sayısı artar.\nII. Işığın şiddeti artırılırsa kopan elektronların en büyük kinetik enerjisi artar.\nIII. Işığın frekansı artırılırsa kopan elektronların en büyük kinetik enerjisi artar.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Şiddet foton sayısını, dolayısıyla kopan elektron sayısını artırır; elektronların en büyük kinetik enerjisi ise yalnızca frekansa bağlıdır. II yanlıştır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Bağlanma enerjisi 2 eV olan bir metal yüzeye enerjisi 5 eV olan fotonlar düşürülüyor. Yüzeyden kopan elektronların en büyük kinetik enerjisi kaç eV olur?",
+     "o": [
+      "2 eV",
+      "5 eV",
+      "3 eV",
+      "7 eV",
+      "2,5 eV"
+     ],
+     "a": 2,
+     "e": "Ek(max) = foton enerjisi − bağlanma enerjisi = 5 − 2 = 3 eV.",
+     "l": 3
+    },
+    {
+     "q": "Fotoelektrik olayı ışığın tanecikli (foton) yapısıyla açıklayan ve bu çalışmasıyla Nobel ödülü alan bilim insanı kimdir?",
+     "o": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Ernest Rutherford",
+      "Niels Bohr",
+      "Marie Curie"
+     ],
+     "a": 0,
+     "e": "Einstein 1905'te ışığın enerjisinin foton denen paketler hâlinde taşındığını öne sürerek fotoelektrik olayı açıkladı ve 1921 Nobel Fizik Ödülü'nü aldı.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi fotoelektrik olaydan yararlanılarak çalışır?",
+     "o": [
+      "Hidrolik fren",
+      "Sıvılı termometre",
+      "Transformatör",
+      "Fotosel ile çalışan otomatik kapı",
+      "Büyüteç"
+     ],
+     "a": 3,
+     "e": "Fotoselde ışık metal yüzeyden elektron koparır ve akım oluşur; ışık kesilince akım değişir ve kapı mekanizması çalışır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi ışığın dalga modeliyle açıklanamayıp tanecik (foton) modeliyle açıklanabilir?",
+     "o": [
+      "Girişim",
+      "Fotoelektrik olay",
+      "Kırınım",
+      "Polarizasyon (kutuplanma)",
+      "Çift yarıkta aydınlık-karanlık saçaklar oluşması"
+     ],
+     "a": 1,
+     "e": "Girişim, kırınım ve kutuplanma dalga modeliyle açıklanır. Fotoelektrik olayda eşik frekansının varlığı ancak foton modeliyle açıklanabilir.",
+     "l": 2
+    },
+    {
+     "q": "Maddesel parçacıkların da dalga özelliği gösterdiğini öne süren ve parçacığa eşlik eden dalganın boyunu λ = h / (m·v) bağıntısıyla veren bilim insanı kimdir?",
+     "o": [
+      "Planck",
+      "Thomson",
+      "Becquerel",
+      "Chadwick",
+      "De Broglie"
+     ],
+     "a": 4,
+     "e": "De Broglie hipotezine göre hareketli her parçacığın bir dalga boyu vardır; elektron mikroskobu bu ilkeden yararlanır.",
+     "l": 2
+    },
+    {
+     "q": "Özel görelilik kuramına göre ışığın boşluktaki hızı için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Işık kaynağına doğru giden gözlemci için daha büyüktür.",
+      "Kaynağın ve gözlemcinin hareketinden bağımsız olarak tüm eylemsiz gözlemciler için aynıdır.",
+      "Kaynaktan uzaklaşan gözlemci için daha küçüktür.",
+      "Yalnızca durgun gözlemciler için 3·10⁸ m/s'dir.",
+      "Kütleli cisimler bu hızı aşabilir."
+     ],
+     "a": 1,
+     "e": "Einstein'ın ikinci varsayımına göre ışığın boşluktaki hızı (≈ 3·10⁸ m/s) tüm eylemsiz gözlem çerçevelerinde aynıdır.",
+     "l": 2
+    },
+    {
+     "q": "Işık hızına yakın hızla hareket eden bir uzay aracındaki saat, Dünya'daki durgun gözlemciye göre nasıl işler?",
+     "o": [
+      "Daha hızlı işler.",
+      "Aynı hızda işler.",
+      "Tamamen durur.",
+      "Daha yavaş işler.",
+      "Geriye doğru işler."
+     ],
+     "a": 3,
+     "e": "Özel göreliliğe göre hareketli saatler durgun gözlemciye göre daha yavaş işler; buna zaman genişlemesi denir.",
+     "l": 2
+    },
+    {
+     "q": "Özel görelilik kuramıyla ilgili;\nI. Fizik yasaları tüm eylemsiz (sabit hızlı) gözlem çerçevelerinde aynıdır.\nII. Kütleli bir cisim yeterince hızlandırılırsa ışık hızını aşabilir.\nIII. Işık hızına yakın hızla hareket eden bir cismin hareket doğrultusundaki boyu, durgun gözlemci tarafından kısalmış ölçülür.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "I kuramın birinci varsayımı, III ise boy kısalmasıdır. Kütleli hiçbir cisim ışık hızına ulaşamaz; II yanlıştır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "E = m·c² bağıntısına göre 1 g kütlenin tamamı enerjiye dönüşseydi kaç joule enerji açığa çıkardı? (c = 3·10⁸ m/s)",
+     "o": [
+      "9·10¹³ J",
+      "3·10⁵ J",
+      "9·10¹⁶ J",
+      "3·10¹¹ J",
+      "9·10¹⁰ J"
+     ],
+     "a": 0,
+     "e": "m = 1 g = 10⁻³ kg. E = m·c² = 10⁻³·(3·10⁸)² = 10⁻³·9·10¹⁶ = 9·10¹³ J.",
+     "l": 3
+    },
+    {
+     "q": "Alfa (α) parçacığı aşağıdakilerden hangisine eşdeğerdir?",
+     "o": [
+      "Elektron",
+      "Foton",
+      "Nötron",
+      "Hidrojen atomu",
+      "Helyum çekirdeği"
+     ],
+     "a": 4,
+     "e": "Alfa parçacığı 2 proton ve 2 nötrondan oluşur; yani helyum-4 çekirdeğidir.",
+     "l": 1
+    },
+    {
+     "q": "Atom numarası 92, kütle numarası 238 olan bir çekirdek bir alfa ışıması yaparsa oluşan yeni çekirdeğin atom numarası ve kütle numarası ne olur?",
+     "o": [
+      "Atom numarası 94, kütle numarası 242",
+      "Atom numarası 90, kütle numarası 238",
+      "Atom numarası 90, kütle numarası 234",
+      "Atom numarası 91, kütle numarası 234",
+      "Atom numarası 92, kütle numarası 234"
+     ],
+     "a": 2,
+     "e": "Alfa ışımasında çekirdek bir helyum çekirdeği (Z = 2, A = 4) kaybeder: Z = 92 − 2 = 90, A = 238 − 4 = 234.",
+     "l": 3
+    },
+    {
+     "q": "Atom numarası 6, kütle numarası 14 olan karbon-14 çekirdeği bir beta eksi (β⁻) ışıması yaparsa oluşan çekirdeğin atom ve kütle numarası ne olur?",
+     "o": [
+      "Atom numarası 5, kütle numarası 14",
+      "Atom numarası 6, kütle numarası 13",
+      "Atom numarası 7, kütle numarası 14",
+      "Atom numarası 7, kütle numarası 15",
+      "Atom numarası 4, kütle numarası 10"
+     ],
+     "a": 2,
+     "e": "β⁻ ışımasında bir nötron protona dönüşür: atom numarası 1 artar (7), kütle numarası değişmez (14). Oluşan çekirdek azot-14'tür.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki radyoaktif ışımalardan hangisinin giricilik özelliği en fazladır?",
+     "o": [
+      "Gama (γ) ışıması",
+      "Alfa (α) ışıması",
+      "Beta (β) ışıması",
+      "Hepsinin giriciliği eşittir",
+      "Proton ışıması"
+     ],
+     "a": 0,
+     "e": "Gama ışıması yüksüz ve kütlesiz yüksek enerjili elektromanyetik dalgadır; durdurmak için kurşun ya da kalın beton gerekir.",
+     "l": 1
+    },
+    {
+     "q": "Bir kâğıt yaprağıyla durdurulabilen radyoaktif ışıma aşağıdakilerden hangisidir?",
+     "o": [
+      "Gama (γ) ışıması",
+      "Beta (β) ışıması",
+      "X ışını",
+      "Alfa (α) ışıması",
+      "Nötron ışıması"
+     ],
+     "a": 3,
+     "e": "Alfa parçacıkları büyük kütleli ve +2 yüklü olduğundan madde ile kolay etkileşir; giricilikleri en azdır ve bir kâğıt yaprağı bile durdurabilir.",
+     "l": 1
+    },
+    {
+     "q": "Radyoaktif ışımalar bir elektrik alan içinden geçirildiğinde hangisi sapmadan yoluna devam eder?",
+     "o": [
+      "Alfa (α) ışıması",
+      "Gama (γ) ışıması",
+      "Beta eksi (β⁻) ışıması",
+      "Beta artı (β⁺) ışıması",
+      "Proton demeti"
+     ],
+     "a": 1,
+     "e": "Gama ışıması yüksüz olduğundan elektrik ve manyetik alanlardan etkilenmez; yüklü alfa ve beta parçacıkları ise sapar.",
+     "l": 2
+    },
+    {
+     "q": "80 g'lık radyoaktif bir örnekten 3 yarı ömür süresi sonunda kaç gram bozunmadan kalır?",
+     "o": [
+      "40 g",
+      "26,7 g",
+      "20 g",
+      "5 g",
+      "10 g"
+     ],
+     "a": 4,
+     "e": "Her yarı ömürde miktar yarıya iner: 80 → 40 → 20 → 10 g.",
+     "l": 2
+    },
+    {
+     "q": "Radyoaktif bir maddenin bozunmadan kalan miktarı 15 yılda başlangıç miktarının 1/8'ine iniyor. Bu maddenin yarı ömrü kaç yıldır?",
+     "o": [
+      "3 yıl",
+      "5 yıl",
+      "7,5 yıl",
+      "8 yıl",
+      "120 yıl"
+     ],
+     "a": 1,
+     "e": "1/8 = (1/2)³ olduğundan 15 yılda 3 yarı ömür geçmiştir; yarı ömür 15 / 3 = 5 yıldır.",
+     "l": 3
+    },
+    {
+     "q": "Güneş'in enerjisini üretmesini sağlayan çekirdek tepkimesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Ağır çekirdeklerin bölünmesi (fisyon)",
+      "Alfa bozunması",
+      "Fotoelektrik olay",
+      "Hafif çekirdeklerin birleşmesi (füzyon)",
+      "Kimyasal yanma"
+     ],
+     "a": 3,
+     "e": "Güneş'in merkezinde çok yüksek sıcaklıkta hidrojen çekirdekleri birleşerek helyum oluşturur; kütle kaybı enerjiye dönüşür.",
+     "l": 2
+    },
+    {
+     "q": "Günümüzdeki nükleer santrallerde elektrik üretmek için kullanılan çekirdek tepkimesi hangisidir?",
+     "o": [
+      "Fisyon (ağır çekirdeğin bölünmesi)",
+      "Füzyon (hafif çekirdeklerin birleşmesi)",
+      "Fotoelektrik olay",
+      "Elektromanyetik indüksiyon",
+      "Süblimleşme"
+     ],
+     "a": 0,
+     "e": "Nükleer santrallerde uranyum-235 gibi ağır çekirdekler nötronla bölünür (fisyon); açığa çıkan ısıyla buhar elde edilip türbin döndürülür.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}
