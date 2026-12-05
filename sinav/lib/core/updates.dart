@@ -17,7 +17,7 @@ import '../l10n/l10n.dart';
 ///   ("Sınav sürümünü duyur" iş akışı yazar); internet yoksa sessizce atlanır.
 
 /// Uygulamanın sürümü: pubspec.yaml'daki `version` ile aynı tutulur.
-const appVersion = '1.0.0';
+const appVersion = '1.0.1';
 
 /// Mağaza ve indirme sayfaları.
 const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.netice.sinav';
@@ -53,6 +53,13 @@ String get currentPlatform => kIsWeb
 /// Yeni sürüm çıkarken buraya en üste bir giriş eklenir ve [appVersion] ile
 /// pubspec.yaml'daki sürüm birlikte artırılır. Metinler Türkçe yazılır, tr() ile çevrilir.
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.1', [
+        ReleaseItem(tr('Soru sayısı 8.000\'i aştı: KPSS Tarih, Türkçe, Coğrafya ve Vatandaşlık\'ta yaklaşık 1.000\'er soru.')),
+        ReleaseItem(tr('LGS için Fen Bilimleri, İnkılap Tarihi ve Din Kültürü dersleri.')),
+        ReleaseItem(tr('Güvenlik ve Askerî bölümü: polis, jandarma, sahil güvenlik, TSK ve diğer güvenlik kadroları için 17 sınav; Kolluk Meslek Bilgisi, Askerî Genel Bilgiler, Misyon Koruma, Mülakat ve Fiziki Yeterlilik dersleri.')),
+        ReleaseItem(tr('Fiziki yeterlilik kronometresi, mülakat provası, nöbet modu ve terfi takvimi.')),
+        ReleaseItem(tr('Düello kodları tüm sınavlarda çalışır.')),
+      ]),
       ReleaseNote('1.0.0', [
         ReleaseItem(tr('KPSS, YDS, YÖKDİL, ALES, DGS, YKS, ehliyet ve diğer sınavlar için konu özeti, hap bilgi ve soru.')),
         ReleaseItem(tr('Süreli denemeler, zayıf konu radarı, yanlış defteri ve günlük 5 dakikalık paket.')),
