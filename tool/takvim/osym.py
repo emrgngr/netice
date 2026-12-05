@@ -154,6 +154,8 @@ def _sutunlar(baslik):
     g = {}
     for i, h in enumerate(baslik):
         k = kucuk(h)
+        if 'ön başvuru' in k:
+            continue  # ön başvuru ve sonucu (GUY gibi) asıl başvuru değildir
         if 'geç' in k:
             g.setdefault('gec', i)
         elif 'başvuru' in k:
@@ -276,8 +278,19 @@ def main(argv=None):
         print(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', belge))[:4000])
         for i, t in enumerate(tablolar(belge)):
             print(f'--- tablo {i} ({len(t)} satır)')
-            for r in t[:60]:
-                print(' | '.join(r))
+            for r in t[:3] + [r for r in t if '2027' in ' '.join(r)][:40]:
+                print(' | '.join(r)[:300])
+        for js in re.findall(r'src=["\'](/js/yeniTakvim[^"\']*)["\']', belge):
+            try:
+                print('--- js', js)
+                print(getir('https://www.osym.gov.tr' + js)[:6000])
+            except Exception as e:  # noqa: BLE001
+                print('js açılamadı', e)
+        for m in re.finditer(r'(?i)(yıl|year|2027)', belge):
+            pass
+        print('--- 2027 geçen yerler:', len(re.findall('2027', belge)))
+        for m in list(re.finditer('2027', belge))[:15]:
+            print('  …', re.sub(r'\s+', ' ', belge[max(0, m.start()-200):m.start()+100]))
     rows = satirlar(belge)
     yeni = takvim(rows, a.bugun)
     ozet(f'### ÖSYM sınav takvimi\n{len(rows)} satır okundu, {len(yeni)} sınava tarih eşlendi.')
