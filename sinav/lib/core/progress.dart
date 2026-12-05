@@ -132,7 +132,12 @@ class Progress extends ChangeNotifier {
   bool loaded = false;
   bool onboarded = false;
   String nickname = '';
-  String themeMode = 'system'; // system | light | dark
+  /// Görünüm: auto (saate göre) | system (cihazın koyu tema ayarı) | light | dark
+  String themeMode = 'auto';
+
+  /// Otomatik görünümde gündüzün ve gecenin başladığı saat (0–23).
+  int dayStartHour = 7;
+  int nightStartHour = 19;
   double textScale = 1.0;
 
   /// Arayüz dili (boş: cihazın dili).
@@ -303,6 +308,13 @@ class Progress extends ChangeNotifier {
 
   void setTheme(String m) {
     themeMode = m;
+    _changed();
+  }
+
+  /// Otomatik görünümde gündüzün/gecenin başladığı saati değiştirir.
+  void setDayNightHours({int? dayStart, int? nightStart}) {
+    if (dayStart != null) dayStartHour = dayStart.clamp(0, 23);
+    if (nightStart != null) nightStartHour = nightStart.clamp(0, 23);
     _changed();
   }
 
@@ -711,6 +723,9 @@ class Progress extends ChangeNotifier {
         'onboarded': onboarded,
         'nickname': nickname,
         'theme': themeMode,
+        'themeV': 2,
+        'dayStart': dayStartHour,
+        'nightStart': nightStartHour,
         'textScale': textScale,
         'lang': language,
         'font': font,
@@ -760,7 +775,13 @@ class Progress extends ChangeNotifier {
     List<String> strs(Object? v) => [for (final x in (v as List?) ?? const []) '$x'];
     onboarded = m['onboarded'] == true;
     nickname = '${m['nickname'] ?? ''}';
-    themeMode = '${m['theme'] ?? 'system'}';
+    themeMode = '${m['theme'] ?? 'auto'}';
+    if (!const {'auto', 'system', 'light', 'dark'}.contains(themeMode)) themeMode = 'auto';
+    // Eski sürümlerde varsayılan cihaza uymaktı; artık varsayılan saate göre Otomatik.
+    if (m['themeV'] == null && themeMode == 'system') themeMode = 'auto';
+    final ds = m['dayStart'], ns = m['nightStart'];
+    if (ds is int && ds >= 0 && ds < 24) dayStartHour = ds;
+    if (ns is int && ns >= 0 && ns < 24) nightStartHour = ns;
     textScale = (m['textScale'] as num?)?.toDouble() ?? 1.0;
     language = '${m['lang'] ?? ''}';
     font = '${m['font'] ?? 'PlusJakartaSans'}';

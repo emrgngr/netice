@@ -12,6 +12,7 @@ import 'core/store.dart';
 import 'core/updates.dart';
 import 'l10n/l10n.dart';
 import 'ui/back_nav.dart';
+import 'ui/day_night.dart';
 import 'ui/home_screen.dart';
 import 'ui/music_player_bar.dart';
 import 'ui/splash_screen.dart';
@@ -73,7 +74,12 @@ class NeticeApp extends StatelessWidget {
           // Ayarlar > Görünüm'de seçilen yazı tipi ve yazı boyutu.
           NTheme.family = AppFont.of(store.uiFont).family;
           final textScale = store.uiTextScale;
-          return MaterialApp(
+          // Otomatik görünüm saate bağlı: gündüz/gece geçişinde yeniden çizilir.
+          return DayNightTicker(
+          enabled: store.themeMode == 'auto',
+          dayStart: store.dayStartHour,
+          nightStart: store.nightStartHour,
+          builder: (context) => MaterialApp(
           key: ValueKey(L10n.code),
           navigatorKey: back.navigatorKey,
           navigatorObservers: [back.observer],
@@ -91,16 +97,13 @@ class NeticeApp extends StatelessWidget {
           debugShowCheckedModeBanner: false,
           theme: NTheme.light(),
           darkTheme: NTheme.dark(),
-          themeMode: switch (store.themeMode) {
-            'light' => ThemeMode.light,
-            'dark' => ThemeMode.dark,
-            _ => ThemeMode.system,
-          },
+          themeMode: DayNight.resolve(store.themeMode, dayStart: store.dayStartHour, nightStart: store.nightStartHour),
           themeAnimationDuration: const Duration(milliseconds: 350),
           locale: L10n.locale,
           supportedLocales: [for (final l in AppLanguage.all) Locale(l.code)],
           localizationsDelegates: GlobalMaterialLocalizations.delegates,
           home: _home(),
+          ),
           );
         },
       ),

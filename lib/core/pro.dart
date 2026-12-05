@@ -144,6 +144,18 @@ class ProService {
     ];
   }
 
+  /// Mağaza fiyatı gösterilen yıllık planın notu: "Ayda yaklaşık …" mağaza
+  /// fiyatından hesaplanır; böylece fiyat ile aylık karşılığı hep uyuşur.
+  static String storeNote(String id, String priceText, String note) {
+    if (id == proYearlyId) {
+      return tr('Ayda yaklaşık {0} · ayda {1} yapay zekâ sorusu', [_monthly(priceText), AiUsage.proMonthlyLimit]);
+    }
+    if (id == proAiYearlyId) {
+      return tr('Ayda yaklaşık {0} · ayda {1} yapay zekâ sorusu', [_monthly(priceText), AiUsage.aiMonthlyLimit]);
+    }
+    return note;
+  }
+
   /// "399 TL / yıl" → "33 TL" (aylık karşılığı, para birimiyle).
   static String _monthly(String yearlyText) {
     final noPeriod = yearlyText.replaceFirst(RegExp(r'\s*/.*$'), '');
@@ -263,7 +275,8 @@ class ProService {
                 '${base[f.id]!.price} / ${per(f.id)}')
           else if (base[f.id] != null)
             // Teklif mağazada yoksa normal fiyat ve normal not gösterilir.
-            ProPlan(f.id, f.title, '${base[f.id]!.price} / ${per(f.id)}', normal.firstWhere((n) => n.id == f.id).note, base[f.id])
+            ProPlan(f.id, f.title, '${base[f.id]!.price} / ${per(f.id)}',
+                storeNote(f.id, base[f.id]!.price, normal.firstWhere((n) => n.id == f.id).note), base[f.id])
           else
             fallback.firstWhere((n) => n.id == f.id),
       ];
@@ -377,7 +390,8 @@ class ProService {
     return [
       for (final f in normal)
         if (_msProducts[f.id] != null)
-          ProPlan(f.id, f.title, '${_msProducts[f.id]!.price} / ${per(f.id)}', f.note, _msDetails(_msProducts[f.id]!))
+          ProPlan(f.id, f.title, '${_msProducts[f.id]!.price} / ${per(f.id)}', storeNote(f.id, _msProducts[f.id]!.price, f.note),
+              _msDetails(_msProducts[f.id]!))
         else
           f,
     ];
