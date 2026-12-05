@@ -45,6 +45,22 @@
     {
      "f": "Ülke adlarında edat?",
      "b": "en France (dişil), au Canada (eril), aux États-Unis (çoğul)."
+    },
+    {
+     "f": "aimer, adorer, détester'den sonra hangi artikel gelir?",
+     "b": "Belirli artikel: J'aime le café, je déteste la pluie."
+    },
+    {
+     "f": "à + le / à + les nasıl birleşir?",
+     "b": "au / aux: au cinéma, aux États-Unis (à la ve à l' değişmez)."
+    },
+    {
+     "f": "İki nesne zamiri birlikte gelince sıra nasıldır?",
+     "b": "me/te/se/nous/vous → le/la/les → lui/leur → y → en: je le lui donne."
+    },
+    {
+     "f": "Ünlüyle başlayan dişil isimden önce iyelik sıfatı?",
+     "b": "mon/ton/son: mon amie, son adresse."
     }
    ],
    "questions": [
@@ -170,6 +186,331 @@
      ],
      "a": 0,
      "e": "Üstünlük: la plus + sıfat; maison dişil → la plus belle."
+    },
+    {
+     "q": "J'aime beaucoup ---- chocolat.",
+     "o": [
+      "un",
+      "le",
+      "au",
+      "de",
+      "du"
+     ],
+     "a": 1,
+     "e": "aimer, adorer, détester gibi beğeni fiillerinden sonra belirli artikel gelir: le chocolat.",
+     "l": 2
+    },
+    {
+     "q": "Il boit ---- eau minérale tous les matins.",
+     "o": [
+      "du",
+      "le",
+      "de l'",
+      "de la",
+      "des"
+     ],
+     "a": 2,
+     "e": "Sayılamayan bir miktar için partitif kullanılır; ünlüyle başlayan isimde de l' olur.",
+     "l": 2
+    },
+    {
+     "q": "Il y a beaucoup ---- touristes en été.",
+     "o": [
+      "de",
+      "du",
+      "aux",
+      "des",
+      "les"
+     ],
+     "a": 0,
+     "e": "beaucoup, peu, trop gibi miktar sözlerinden sonra yalnız 'de' gelir.",
+     "l": 2
+    },
+    {
+     "q": "Je viens ---- Japon.",
+     "o": [
+      "en",
+      "du",
+      "de",
+      "au",
+      "des"
+     ],
+     "a": 1,
+     "e": "Japon eril ülke adıdır; 'den gelmek' de + le = du Japon olur.",
+     "l": 2
+    },
+    {
+     "q": "Elle vient ---- Italie.",
+     "o": [
+      "en",
+      "du",
+      "d'",
+      "au",
+      "de l'"
+     ],
+     "a": 2,
+     "e": "Dişil ülke adlarında 'den' anlamı artikelsiz de ile verilir: d'Italie.",
+     "l": 2
+    },
+    {
+     "q": "Nous allons ---- cinéma ce soir.",
+     "o": [
+      "du",
+      "à le",
+      "en",
+      "au",
+      "à la"
+     ],
+     "a": 3,
+     "e": "à + le birleşerek au olur: au cinéma.",
+     "l": 1
+    },
+    {
+     "q": "C'est le livre ---- professeur.",
+     "o": [
+      "en",
+      "à la",
+      "au",
+      "de le",
+      "du"
+     ],
+     "a": 4,
+     "e": "Sahiplikte de + le birleşerek du olur: le livre du professeur.",
+     "l": 1
+    },
+    {
+     "q": "Tu as vu tes parents ? — Oui, je ---- ai vus hier.",
+     "o": [
+      "leur",
+      "les",
+      "leurs",
+      "l'",
+      "lui"
+     ],
+     "a": 1,
+     "e": "voir doğrudan nesne alır; çoğul doğrudan nesne zamiri 'les'tir.",
+     "l": 2
+    },
+    {
+     "q": "Tu as téléphoné à tes parents ? — Oui, je ---- ai téléphoné.",
+     "o": [
+      "lui",
+      "les",
+      "l'",
+      "leurs",
+      "leur"
+     ],
+     "a": 4,
+     "e": "téléphoner à + kişi dolaylı nesnedir; çoğulda 'leur' kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Tu donnes le livre à Marie ? — Oui, je ---- donne.",
+     "o": [
+      "la lui",
+      "lui en",
+      "les leur",
+      "le lui",
+      "lui le"
+     ],
+     "a": 3,
+     "e": "İki zamir birlikteyken sıra le/la/les → lui/leur'dur: je le lui donne.",
+     "l": 3
+    },
+    {
+     "q": "Tu penses à ton examen ? — Oui, ---- souvent.",
+     "o": [
+      "j'en pense",
+      "j'y pense",
+      "je la pense",
+      "je lui pense",
+      "je le pense"
+     ],
+     "a": 1,
+     "e": "penser à + şey yerine 'y' kullanılır (kişi için à lui).",
+     "l": 3
+    },
+    {
+     "q": "Il a parlé ---- son voyage pendant une heure.",
+     "o": [
+      "pour",
+      "en",
+      "à",
+      "sur",
+      "de"
+     ],
+     "a": 4,
+     "e": "parler de: bir şeyden söz etmek.",
+     "l": 2
+    },
+    {
+     "q": "Marie a oublié ---- adresse e-mail.",
+     "o": [
+      "sa",
+      "sien",
+      "son",
+      "s'",
+      "ses"
+     ],
+     "a": 2,
+     "e": "Ünlüyle başlayan dişil isimden önce sa yerine son kullanılır: son adresse.",
+     "l": 2
+    },
+    {
+     "q": "---- arbre est très vieux.",
+     "o": [
+      "Cette",
+      "Celui",
+      "Ces",
+      "Cet",
+      "Ce"
+     ],
+     "a": 3,
+     "e": "Ünlüyle başlayan eril isimden önce ce yerine cet kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "C'est le ---- restaurant de la ville.",
+     "o": [
+      "plus bon",
+      "meilleur",
+      "bon plus",
+      "plus meilleur",
+      "mieux"
+     ],
+     "a": 1,
+     "e": "bon sıfatının üstünlüğü düzensizdir: le meilleur.",
+     "l": 2
+    },
+    {
+     "q": "Il chante ---- que sa sœur.",
+     "o": [
+      "meilleur",
+      "plus bien",
+      "plus bon",
+      "mieux",
+      "bon"
+     ],
+     "a": 3,
+     "e": "bien zarfının karşılaştırması düzensizdir: mieux.",
+     "l": 2
+    },
+    {
+     "q": "Je ne mange jamais ---- viande.",
+     "o": [
+      "du",
+      "des",
+      "de la",
+      "de",
+      "une"
+     ],
+     "a": 3,
+     "e": "Olumsuz cümlede partitif artikel 'de'ye dönüşür.",
+     "l": 2
+    },
+    {
+     "q": "Je vais ---- mes grands-parents ce week-end.",
+     "o": [
+      "en",
+      "à",
+      "dans",
+      "aux",
+      "chez"
+     ],
+     "a": 4,
+     "e": "Birinin evine gitmek 'chez' ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "J'habite dans cet appartement ---- 2018.",
+     "o": [
+      "pendant",
+      "il y a",
+      "dans",
+      "pour",
+      "depuis"
+     ],
+     "a": 4,
+     "e": "Geçmişte başlayıp süren durum 'depuis' ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "J'ai vu ce film ---- deux semaines.",
+     "o": [
+      "il y a",
+      "pour",
+      "depuis",
+      "dans",
+      "jusqu'à"
+     ],
+     "a": 0,
+     "e": "Bitmiş bir olayın ne kadar önce olduğu 'il y a' ile verilir (iki hafta önce).",
+     "l": 2
+    },
+    {
+     "q": "Ce cadeau est pour ----. (o, erkek)",
+     "o": [
+      "lui",
+      "il",
+      "se",
+      "son",
+      "le"
+     ],
+     "a": 0,
+     "e": "Edattan sonra vurgulu zamir kullanılır: pour lui.",
+     "l": 1
+    },
+    {
+     "q": "Je n'ai vu ---- dans la rue.",
+     "o": [
+      "personne",
+      "quelqu'un",
+      "jamais",
+      "aucun",
+      "rien"
+     ],
+     "a": 0,
+     "e": "ne ... personne birleşik zamanda participe'ten sonra gelir: je n'ai vu personne (rien ise önce gelir: je n'ai rien vu).",
+     "l": 3
+    },
+    {
+     "q": "Nous sommes partis ---- avion.",
+     "o": [
+      "en",
+      "avec",
+      "à",
+      "sur",
+      "dans"
+     ],
+     "a": 0,
+     "e": "İçine binilen taşıtlarla 'en' kullanılır: en avion, en train.",
+     "l": 1
+    },
+    {
+     "q": "Ce sont des fleurs très ----.",
+     "o": [
+      "bels",
+      "bel",
+      "belles",
+      "belle",
+      "beaux"
+     ],
+     "a": 2,
+     "e": "fleur dişil ve çoğuldur; sıfat belles olur.",
+     "l": 1
+    },
+    {
+     "q": "Mon amie est ---- étudiante très sérieuse.",
+     "o": [
+      "de",
+      "des",
+      "une",
+      "un",
+      "du"
+     ],
+     "a": 2,
+     "e": "Sıfatla nitelenen meslek/durum isminde belirsiz artikel gerekir; étudiante dişil → une.",
+     "l": 1
     }
    ]
   },
@@ -215,6 +556,22 @@
     {
      "f": "Passé composé mi imparfait mi?",
      "b": "Bitmiş tek olay → passé composé; alışkanlık/betimleme → imparfait."
+    },
+    {
+     "f": "Passé composé'yi être ile kuran fiiller?",
+     "b": "Hareket/durum değişimi fiilleri (aller, venir, partir, naître, mourir...) ve bütün dönüşlü fiiller."
+    },
+    {
+     "f": "Si + présent'ten sonra ne gelir?",
+     "b": "Présent, futur ya da impératif: Si tu as le temps, appelle-moi."
+    },
+    {
+     "f": "Si + plus-que-parfait'ten sonra ne gelir?",
+     "b": "Conditionnel passé: Si j'avais su, je serais venu."
+    },
+    {
+     "f": "je pense que / je ne pense pas que farkı?",
+     "b": "Olumlu düşünce fiili indicatif, olumsuz ya da soru biçimi subjonctif alır."
     }
    ],
    "questions": [
@@ -339,6 +696,331 @@
      ],
      "a": 0,
      "e": "Fiili niteleyen zarf karşılaştırılır: plus vite."
+    },
+    {
+     "q": "Demain, il ---- beau.",
+     "o": [
+      "fasse",
+      "faisait",
+      "fera",
+      "ferait",
+      "a fait"
+     ],
+     "a": 2,
+     "e": "Demain gelecek bildirir; faire'in futur simple'ı: il fera.",
+     "l": 1
+    },
+    {
+     "q": "Nous ---- en train de dîner quand tu as appelé.",
+     "o": [
+      "avons été",
+      "étions",
+      "serons",
+      "serions",
+      "sommes"
+     ],
+     "a": 1,
+     "e": "Geçmişte süren arka plan durum imparfait ile verilir: nous étions en train de...",
+     "l": 2
+    },
+    {
+     "q": "Elle ---- à Paris en 2010.",
+     "o": [
+      "est née",
+      "a née",
+      "a né",
+      "naissait",
+      "est né"
+     ],
+     "a": 0,
+     "e": "naître passé composé'yi être ile kurar ve özneye uyar: elle est née.",
+     "l": 1
+    },
+    {
+     "q": "Les lettres que j'ai ---- sont sur la table.",
+     "o": [
+      "écrire",
+      "écrit",
+      "écrite",
+      "écrits",
+      "écrites"
+     ],
+     "a": 4,
+     "e": "avoir'la kurulan zamanda doğrudan nesne (que = les lettres) önde ise participe ona uyar: écrites.",
+     "l": 3
+    },
+    {
+     "q": "Ce matin, elle ---- à sept heures.",
+     "o": [
+      "s'est levée",
+      "a levé",
+      "s'est lever",
+      "s'a levée",
+      "s'est levé"
+     ],
+     "a": 0,
+     "e": "Dönüşlü fiiller être ile çekilir ve özneye uyar: elle s'est levée.",
+     "l": 2
+    },
+    {
+     "q": "Je veux que vous ---- à l'heure.",
+     "o": [
+      "soyez",
+      "étiez",
+      "seriez",
+      "serez",
+      "êtes"
+     ],
+     "a": 0,
+     "e": "vouloir que'dan sonra subjonctif gelir: que vous soyez.",
+     "l": 2
+    },
+    {
+     "q": "Il est possible qu'il ---- demain.",
+     "o": [
+      "vienne",
+      "viendrait",
+      "viendra",
+      "vient",
+      "venait"
+     ],
+     "a": 0,
+     "e": "Il est possible que ihtimal bildirir ve subjonctif ister: qu'il vienne.",
+     "l": 2
+    },
+    {
+     "q": "Je pense qu'il ---- raison.",
+     "o": [
+      "avoir",
+      "a",
+      "ait",
+      "eût",
+      "ayant"
+     ],
+     "a": 1,
+     "e": "Olumlu 'je pense que' indicatif ister: il a raison.",
+     "l": 3
+    },
+    {
+     "q": "Quand tu rentreras, nous ---- le dîner.",
+     "o": [
+      "préparerions",
+      "préparons",
+      "aurons préparé",
+      "avons préparé",
+      "avions préparé"
+     ],
+     "a": 2,
+     "e": "Gelecekteki bir andan önce bitmiş olacak iş futur antérieur ile anlatılır.",
+     "l": 3
+    },
+    {
+     "q": "Si tu m'avais prévenu, je ---- venu.",
+     "o": [
+      "étais",
+      "serai",
+      "serais",
+      "aurais",
+      "suis"
+     ],
+     "a": 2,
+     "e": "Si + plus-que-parfait'ten sonra conditionnel passé gelir; venir être alır: je serais venu.",
+     "l": 3
+    },
+    {
+     "q": "Si j'étais toi, j'---- ce travail.",
+     "o": [
+      "acceptais",
+      "accepterai",
+      "accepterais",
+      "accepte",
+      "accepterait"
+     ],
+     "a": 2,
+     "e": "Si + imparfait'ten sonra conditionnel présent gelir: j'accepterais.",
+     "l": 2
+    },
+    {
+     "q": "Le train ---- partir ; tu l'as raté de deux minutes.",
+     "o": [
+      "allait",
+      "va",
+      "doit",
+      "vient de",
+      "est en train de"
+     ],
+     "a": 3,
+     "e": "Az önce olmuş bir iş passé récent (venir de + mastar) ile anlatılır.",
+     "l": 2
+    },
+    {
+     "q": "Le bébé dort ; ne fais pas de bruit, tu ---- le réveiller !",
+     "o": [
+      "as",
+      "viens de",
+      "fais",
+      "vas",
+      "es"
+     ],
+     "a": 3,
+     "e": "Yakın gelecek futur proche (aller + mastar) ile anlatılır.",
+     "l": 2
+    },
+    {
+     "q": "Ce magasin ---- par une famille italienne.",
+     "o": [
+      "tenu",
+      "est tenant",
+      "a tenu",
+      "tient",
+      "est tenu"
+     ],
+     "a": 4,
+     "e": "Edilgen yapı être + participe passé ile kurulur: est tenu par...",
+     "l": 2
+    },
+    {
+     "q": "---- tes devoirs avant de jouer ! (tu, faire)",
+     "o": [
+      "Faire",
+      "Feras",
+      "Fasses",
+      "Fait",
+      "Fais"
+     ],
+     "a": 4,
+     "e": "faire'in tu emir kipi 'fais'tir.",
+     "l": 1
+    },
+    {
+     "q": "Ne ---- pas, nous avons le temps ! (tu, se dépêcher)",
+     "o": [
+      "te dépêches",
+      "te dépêche",
+      "toi dépêche",
+      "dépêche-toi",
+      "se dépêche"
+     ],
+     "a": 1,
+     "e": "Olumsuz emirde zamir fiilden önce kalır: ne te dépêche pas.",
+     "l": 3
+    },
+    {
+     "q": "« Il ouvrit la porte et sortit. » cümlesindeki fiiller hangi zamandadır?",
+     "o": [
+      "futur simple",
+      "imparfait",
+      "passé composé",
+      "passé simple",
+      "présent"
+     ],
+     "a": 3,
+     "e": "ouvrit ve sortit yazı dilinde kullanılan passé simple biçimleridir.",
+     "l": 2
+    },
+    {
+     "q": "Il écoute de la musique ---- ses devoirs.",
+     "o": [
+      "en faisant",
+      "en faire",
+      "en fait",
+      "à faire",
+      "fait"
+     ],
+     "a": 0,
+     "e": "Aynı anda yapılan iş gérondif (en + participe présent) ile verilir.",
+     "l": 2
+    },
+    {
+     "q": "Mes sœurs ---- arrivées hier soir.",
+     "o": [
+      "est",
+      "ont",
+      "a",
+      "seront",
+      "sont"
+     ],
+     "a": 4,
+     "e": "arriver être ile çekilir; özne çoğul → sont arrivées.",
+     "l": 1
+    },
+    {
+     "q": "Depuis combien de temps ---- le français ?",
+     "o": [
+      "apprenant-vous",
+      "apprendrez-vous",
+      "apprendre-vous",
+      "apprenez-vous",
+      "appris-vous"
+     ],
+     "a": 3,
+     "e": "depuis ile hâlâ süren eylem présent ile sorulur.",
+     "l": 2
+    },
+    {
+     "q": "Rentrons avant qu'il ne ---- trop tard.",
+     "o": [
+      "sera",
+      "soit",
+      "serait",
+      "était",
+      "est"
+     ],
+     "a": 1,
+     "e": "avant que subjonctif ister: avant qu'il ne soit trop tard.",
+     "l": 3
+    },
+    {
+     "q": "L'année prochaine, je ---- vous voir à Paris.",
+     "o": [
+      "venais",
+      "vienne",
+      "venu",
+      "viendrai",
+      "venirai"
+     ],
+     "a": 3,
+     "e": "venir'in futur simple kökü düzensizdir: viendr- → je viendrai.",
+     "l": 2
+    },
+    {
+     "q": "Il faut que nous ---- partir tout de suite.",
+     "o": [
+      "pouvons",
+      "pourrions",
+      "puissions",
+      "pourrons",
+      "pouvions"
+     ],
+     "a": 2,
+     "e": "il faut que subjonctif ister; pouvoir → que nous puissions.",
+     "l": 2
+    },
+    {
+     "q": "Ces tableaux ---- par Picasso.",
+     "o": [
+      "avaient peint",
+      "sont peignés",
+      "ont été peintes",
+      "ont peint",
+      "ont été peints"
+     ],
+     "a": 4,
+     "e": "Geçmişte edilgen: avoir été + participe; tableaux eril çoğul → peints.",
+     "l": 3
+    },
+    {
+     "q": "Si tu ---- le temps demain, appelle-moi.",
+     "o": [
+      "avoir",
+      "as",
+      "auras",
+      "aies",
+      "aurais"
+     ],
+     "a": 1,
+     "e": "Gerçek şartta si'den sonra présent gelir; si + futur kullanılmaz.",
+     "l": 2
     }
    ]
   },
@@ -383,6 +1065,22 @@
     {
      "f": "grâce à / à cause de farkı?",
      "b": "grâce à: sayesinde (olumlu); à cause de: yüzünden (olumsuz)."
+    },
+    {
+     "f": "ce qui / ce que farkı?",
+     "b": "ce qui özne olur (ce qui me plaît), ce que nesne olur (ce que je veux)."
+    },
+    {
+     "f": "Edattan sonra şey için hangi ilgi zamiri kullanılır?",
+     "b": "lequel / laquelle / lesquels / lesquelles: le stylo avec lequel j'écris."
+    },
+    {
+     "f": "jusqu'à ce que, avant que, pour que hangi kipi ister?",
+     "b": "Subjonctif: jusqu'à ce qu'il vienne."
+    },
+    {
+     "f": "malgré ile bien que farkı?",
+     "b": "İkisi de 'rağmen'; malgré isimle (malgré la pluie), bien que subjonctif'li cümleyle kullanılır."
     }
    ],
    "questions": [
@@ -510,6 +1208,331 @@
      "a": 0,
      "e": "grâce à = sayesinde; plus tôt = daha erken; peuvent = -ebiliyor.",
      "l": 3
+    },
+    {
+     "q": "Le film ---- j'ai vu hier était excellent.",
+     "o": [
+      "où",
+      "dont",
+      "qui",
+      "lequel",
+      "que"
+     ],
+     "a": 4,
+     "e": "İlgi zamiri yan cümlede nesnedir (j'ai vu le film) → que.",
+     "l": 1
+    },
+    {
+     "q": "Le jour ---- je l'ai rencontré, il pleuvait.",
+     "o": [
+      "qui",
+      "dont",
+      "où",
+      "lequel",
+      "quoi"
+     ],
+     "a": 2,
+     "e": "Zaman bildiren öncülden sonra 'où' kullanılır: le jour où.",
+     "l": 2
+    },
+    {
+     "q": "Le stylo avec ---- j'écris est cassé.",
+     "o": [
+      "quoi",
+      "que",
+      "lequel",
+      "qui",
+      "dont"
+     ],
+     "a": 2,
+     "e": "Edattan sonra şey için lequel/laquelle kullanılır; stylo eril → avec lequel.",
+     "l": 3
+    },
+    {
+     "q": "La femme ---- le mari est médecin habite ici.",
+     "o": [
+      "laquelle",
+      "dont",
+      "que",
+      "qui",
+      "où"
+     ],
+     "a": 1,
+     "e": "Sahiplik (le mari de la femme) 'dont' ile verilir.",
+     "l": 2
+    },
+    {
+     "q": "Je ne sais pas ---- il veut.",
+     "o": [
+      "qu'",
+      "dont",
+      "ce qui",
+      "quoi",
+      "ce qu'"
+     ],
+     "a": 4,
+     "e": "Dolaylı soruda nesne 'ce que' ile verilir; özne il olduğu için ce qu'il veut.",
+     "l": 3
+    },
+    {
+     "q": "---- me plaît, c'est sa gentillesse.",
+     "o": [
+      "Qui",
+      "Dont",
+      "Ce que",
+      "Ce qui",
+      "Que"
+     ],
+     "a": 3,
+     "e": "Boşluk plaire fiilinin öznesidir → ce qui.",
+     "l": 3
+    },
+    {
+     "q": "Il est resté à la maison ---- la pluie.",
+     "o": [
+      "à cause de",
+      "parce que",
+      "puisque",
+      "bien que",
+      "car"
+     ],
+     "a": 0,
+     "e": "İsimden önce sebep 'à cause de' ile verilir; diğerleri cümle bağlar.",
+     "l": 2
+    },
+    {
+     "q": "Il est sorti ---- la pluie.",
+     "o": [
+      "bien que",
+      "malgré",
+      "car",
+      "pourtant",
+      "parce que"
+     ],
+     "a": 1,
+     "e": "İsimden önce 'rağmen' anlamı malgré ile verilir; bien que cümle ister.",
+     "l": 2
+    },
+    {
+     "q": "Je ne suis pas venu ---- j'étais fatigué.",
+     "o": [
+      "pour",
+      "malgré",
+      "car",
+      "donc",
+      "afin de"
+     ],
+     "a": 2,
+     "e": "Sebep bildiren cümle bağlacı car'dır.",
+     "l": 2
+    },
+    {
+     "q": "Il a beaucoup travaillé ; ----, il a réussi son examen.",
+     "o": [
+      "bien que",
+      "cependant",
+      "par conséquent",
+      "malgré",
+      "pourtant"
+     ],
+     "a": 2,
+     "e": "Sonuç bildiren bağlayıcı 'par conséquent'tir (bu yüzden).",
+     "l": 2
+    },
+    {
+     "q": "Il fait très beau ; ----, je reste à la maison.",
+     "o": [
+      "pourtant",
+      "c'est pourquoi",
+      "ainsi",
+      "par conséquent",
+      "donc"
+     ],
+     "a": 0,
+     "e": "Beklenene ters düşen durum 'pourtant' (yine de) ile bağlanır.",
+     "l": 2
+    },
+    {
+     "q": "---- tu ne viens pas, je partirai seul.",
+     "o": [
+      "Quand",
+      "Si",
+      "Bien que",
+      "Pour que",
+      "Car"
+     ],
+     "a": 1,
+     "e": "Şart cümlesi 'si' ile kurulur ve présent alır.",
+     "l": 1
+    },
+    {
+     "q": "Je travaille ---- gagner de l'argent.",
+     "o": [
+      "parce que",
+      "afin que",
+      "car",
+      "pour que",
+      "pour"
+     ],
+     "a": 4,
+     "e": "Mastardan önce amaç 'pour' ile verilir; pour que/afin que cümle ister.",
+     "l": 1
+    },
+    {
+     "q": "Attends-moi ici ---- je revienne.",
+     "o": [
+      "pendant que",
+      "depuis que",
+      "après que",
+      "jusqu'à ce que",
+      "jusqu'à"
+     ],
+     "a": 3,
+     "e": "'-e kadar' anlamındaki jusqu'à ce que subjonctif ister: je revienne.",
+     "l": 3
+    },
+    {
+     "q": "---- il était malade, il est allé travailler.",
+     "o": [
+      "Parce qu'",
+      "Afin qu'",
+      "Pour qu'",
+      "Même s'",
+      "Puisqu'"
+     ],
+     "a": 3,
+     "e": "Karşıtlık bildiren ve indicatif alan bağlaç 'même si'dir.",
+     "l": 3
+    },
+    {
+     "q": "Le contraire de « facile » est ----.",
+     "o": [
+      "rapide",
+      "possible",
+      "simple",
+      "agréable",
+      "difficile"
+     ],
+     "a": 4,
+     "e": "facile 'kolay', difficile 'zor' demektir.",
+     "l": 1
+    },
+    {
+     "q": "« Cependant » kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "ancak",
+      "sonunda",
+      "bu nedenle",
+      "örneğin",
+      "ayrıca"
+     ],
+     "a": 0,
+     "e": "cependant karşıtlık bildirir: ancak, bununla birlikte.",
+     "l": 1
+    },
+    {
+     "q": "« L'environnement » kelimesinin anlamı hangisidir?",
+     "o": [
+      "eğitim",
+      "hükümet",
+      "çevre",
+      "toplum",
+      "ekonomi"
+     ],
+     "a": 2,
+     "e": "l'environnement 'çevre' demektir.",
+     "l": 1
+    },
+    {
+     "q": "« Améliorer » fiilinin anlamı hangisidir?",
+     "o": [
+      "iyileştirmek",
+      "azaltmak",
+      "ölçmek",
+      "korumak",
+      "engellemek"
+     ],
+     "a": 0,
+     "e": "améliorer 'daha iyi hâle getirmek, iyileştirmek' demektir.",
+     "l": 2
+    },
+    {
+     "q": "« Commencer » fiilinin eş anlamlısı hangisidir?",
+     "o": [
+      "finir",
+      "débuter",
+      "terminer",
+      "quitter",
+      "arrêter"
+     ],
+     "a": 1,
+     "e": "commencer ve débuter 'başlamak' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "« Bien que la vie soit chère dans les grandes villes, beaucoup de jeunes veulent y habiter. » cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Birçok genç, hayat ucuz olduğu için büyük şehirlerde yaşıyor.",
+      "Büyük şehirlerde hayat pahalı olduğu için gençler orada yaşamak istemiyor.",
+      "Büyük şehirlerde yaşayan gençler hayatın pahalı olduğundan şikâyet ediyor.",
+      "Hayat pahalılaştıkça gençler büyük şehirlerden ayrılıyor.",
+      "Büyük şehirlerde hayat pahalı olsa da birçok genç orada yaşamak istiyor."
+     ],
+     "a": 4,
+     "e": "bien que 'olsa da, -e rağmen' demektir; y 'orada' anlamında şehirleri karşılar.",
+     "l": 2
+    },
+    {
+     "q": "„Daha çok çalışsaydın sınavı geçerdin.“ cümlesinin en uygun Fransızca karşılığı hangisidir?",
+     "o": [
+      "Si tu travaillais plus, tu réussirais l'examen.",
+      "Si tu avais travaillé plus, tu aurais réussi l'examen.",
+      "Si tu travailles plus, tu réussiras l'examen.",
+      "Bien que tu aies travaillé plus, tu as réussi l'examen.",
+      "Si tu avais travaillé plus, tu avais réussi l'examen."
+     ],
+     "a": 1,
+     "e": "Geçmişe ait gerçek dışı şart: si + plus-que-parfait, conditionnel passé.",
+     "l": 3
+    },
+    {
+     "q": "De plus en plus de personnes font du vélo en ville. ----, ce moyen de transport ne pollue pas ; ----, il permet de rester en forme. Boşluklara hangisi gelmelidir?",
+     "o": [
+      "Sinon / alors",
+      "Plus / plus",
+      "Ni / ni",
+      "D'une part / d'autre part",
+      "Soit / soit"
+     ],
+     "a": 3,
+     "e": "Bir durumun iki ayrı yönünü sıralamak için d'une part ... d'autre part kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Dis-moi ---- tu pars en vacances.",
+     "o": [
+      "dont",
+      "qui",
+      "lequel",
+      "quand",
+      "ce que"
+     ],
+     "a": 3,
+     "e": "Dolaylı soruda zaman 'quand' ile sorulur.",
+     "l": 2
+    },
+    {
+     "q": "Il parle ---- il savait tout.",
+     "o": [
+      "comme s'",
+      "bien qu'",
+      "comme",
+      "si",
+      "pour qu'"
+     ],
+     "a": 0,
+     "e": "'-mış gibi' anlamı comme si + imparfait ile verilir.",
+     "l": 2
     }
    ]
   }

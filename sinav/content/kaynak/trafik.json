@@ -45,6 +45,26 @@
     {
      "f": "Kırmızı çerçeveli üçgen?",
      "b": "Tehlike uyarı işareti."
+    },
+    {
+     "f": "Kırmızı çerçeveli dairede siyah rakam?",
+     "b": "Azami hız sınırı."
+    },
+    {
+     "f": "Mavi dairede beyaz rakam?",
+     "b": "Asgari hız sınırı."
+    },
+    {
+     "f": "Mavi zeminde tek kırmızı çapraz çizgi?",
+     "b": "Park etmek yasak (duraklamak serbest)."
+    },
+    {
+     "f": "Mavi zeminde çarpı (X) kırmızı çizgiler?",
+     "b": "Duraklamak ve park etmek yasak."
+    },
+    {
+     "f": "Yanıp sönen kırmızı ışık?",
+     "b": "DUR levhası gibi: dur, yol uygunsa geç."
     }
    ],
    "questions": [
@@ -171,6 +191,528 @@
      "a": 0,
      "e": "Okul bölgesinde hız düşürülür ve çocuklara karşı dikkatli olunur.",
      "l": 1
+    },
+    {
+     "q": "Kırmızı çerçeveli beyaz bir dairenin içinde siyah renkli büyük bir rakam (örneğin 70) bulunan levha neyi bildirir?",
+     "o": [
+      "Asgari hız sınırını",
+      "Tavsiye edilen hızı",
+      "Yerleşim yerine olan uzaklığı",
+      "Yolun numarasını",
+      "Azami hız sınırını"
+     ],
+     "a": 4,
+     "e": "Kırmızı çerçeveli dairedeki rakam, o yolda aşılmaması gereken en yüksek hızı gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Mavi zeminli dairenin içinde beyaz renkli bir rakam bulunan levha neyi bildirir?",
+     "o": [
+      "Azami hız sınırını",
+      "Asgari hız sınırını",
+      "Kavşağa olan uzaklığı",
+      "Park süresini",
+      "Şerit sayısını"
+     ],
+     "a": 1,
+     "e": "Mavi daireler mecburiyet bildirir; içindeki rakam bu yolda inilmemesi gereken en düşük hızdır.",
+     "l": 2
+    },
+    {
+     "q": "Kırmızı çerçeveli beyaz bir dairenin içinde biri siyah, diğeri kırmızı iki otomobil resmi bulunan levha ne anlama gelir?",
+     "o": [
+      "İki yönlü trafik",
+      "Takip mesafesine dikkat",
+      "Öndeki taşıtı geçmek yasaktır",
+      "Kamyonların giremeyeceği yol",
+      "Trafik sıkışıklığı"
+     ],
+     "a": 2,
+     "e": "Yan yana iki otomobil resmi bulunan kırmızı çerçeveli daire, öndeki taşıtı geçmenin (sollamanın) yasak olduğunu bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Kırmızı zeminli bir dairenin ortasında beyaz yatay bir bant bulunan levha ne anlama gelir?",
+     "o": [
+      "Taşıt trafiğine kapalı yol",
+      "Girişi olmayan yol",
+      "Dur",
+      "Park etmek yasaktır",
+      "Yol çalışması"
+     ],
+     "a": 1,
+     "e": "Kırmızı daire üzerindeki beyaz yatay bant, o yöne taşıtların girişinin yasak olduğunu gösterir.",
+     "l": 1
+    },
+    {
+     "q": "İçi tamamen beyaz, yalnızca kırmızı çerçevesi olan daire biçimindeki levha ne anlama gelir?",
+     "o": [
+      "Girişi olmayan yol",
+      "Bütün yasakların sonu",
+      "Ana yol",
+      "Her iki yönden taşıt trafiğine kapalı yol",
+      "Park yeri"
+     ],
+     "a": 3,
+     "e": "İçi boş kırmızı çerçeveli daire, yolun her iki yönden de taşıt trafiğine kapalı olduğunu bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Mavi zeminli, kırmızı çerçeveli dairenin içinde tek bir kırmızı çapraz çizgi bulunan levha ne anlama gelir?",
+     "o": [
+      "Duraklamak ve park etmek yasaktır",
+      "Girişi olmayan yol",
+      "Sollamak yasaktır",
+      "Dönüş yasaktır",
+      "Park etmek yasaktır"
+     ],
+     "a": 4,
+     "e": "Mavi zemin üzerindeki tek kırmızı çapraz çizgi yalnızca park etmeyi yasaklar; duraklamak serbesttir.",
+     "l": 2
+    },
+    {
+     "q": "Mavi zeminli, kırmızı çerçeveli dairenin içinde çarpı biçiminde iki kırmızı çizgi bulunan levha ne anlama gelir?",
+     "o": [
+      "Yalnız park etmek yasaktır",
+      "Duraklamak ve park etmek yasaktır",
+      "Kavşak",
+      "Demiryolu geçidi",
+      "Bütün yasakların sonu"
+     ],
+     "a": 1,
+     "e": "Çarpı biçimindeki iki kırmızı çizgi hem duraklamanın hem de park etmenin yasak olduğunu gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Sarı zeminli, beyaz çerçeveli, köşesi üstte duran kare (eşkenar dörtgen) biçimindeki levha ne anlama gelir?",
+     "o": [
+      "Ana yol",
+      "Yol ver",
+      "Dur",
+      "Tali yol kavşağı",
+      "Kaygan yol"
+     ],
+     "a": 0,
+     "e": "Sarı-beyaz eşkenar dörtgen levha, üzerinde bulunulan yolun ana yol olduğunu bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Ana yol levhasının üzerinden siyah ya da gri çapraz bir çizgi geçiyorsa bu levha neyi bildirir?",
+     "o": [
+      "Ana yolun başladığını",
+      "Ana yolun sona erdiğini",
+      "Yolun kapalı olduğunu",
+      "Park yasağını",
+      "Hız sınırının kalktığını"
+     ],
+     "a": 1,
+     "e": "Ana yol levhasının üzeri çapraz çizgiyle çizilmişse ana yol önceliği bitmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Beyaz zeminli dairenin üzerinde çapraz gri ya da siyah ince çizgiler bulunan levha ne anlama gelir?",
+     "o": [
+      "Girişi olmayan yol",
+      "Taşıt trafiğine kapalı yol",
+      "Ana yol sonu",
+      "Bütün yasaklama ve kısıtlamaların sonu",
+      "Asgari hız sınırı"
+     ],
+     "a": 3,
+     "e": "Beyaz daire üzerindeki çapraz çizgiler, daha önce konulan yasak ve kısıtlamaların sona erdiğini gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Mavi zeminli dairenin içinde sağa yönelen beyaz bir ok bulunan levha ne anlama gelir?",
+     "o": [
+      "Sağa dönülmez",
+      "Sağa tehlikeli viraj",
+      "Sağdan daralan yol",
+      "Sağ şerit kapalı",
+      "İleride sağa mecburi yön"
+     ],
+     "a": 4,
+     "e": "Mavi daire mecburiyet bildirir; içindeki ok yönünde gidilmesi zorunludur.",
+     "l": 1
+    },
+    {
+     "q": "Kırmızı çerçeveli beyaz dairenin içinde sola kıvrılan siyah bir ok ve okun üzerinde kırmızı çapraz çizgi bulunan levha ne anlama gelir?",
+     "o": [
+      "Sola mecburi yön",
+      "Sola tehlikeli viraj",
+      "Sola U dönüşü serbest",
+      "Sola dönülmez",
+      "Soldan daralan kaplama"
+     ],
+     "a": 3,
+     "e": "Kırmızı çerçeveli dairede ok üzerinde çapraz çizgi, o yöne dönüşün yasak olduğunu gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Kırmızı çerçeveli beyaz dairenin içinde üzeri çizili bir korna (boru) resmi bulunan levha ne anlama gelir?",
+     "o": [
+      "Hastane bölgesi",
+      "Gürültülü yol çalışması",
+      "Okul bölgesi",
+      "Gümrük",
+      "Sesli ikaz cihazlarını kullanmak yasaktır"
+     ],
+     "a": 4,
+     "e": "Üzeri çizili korna resmi, o bölgede korna çalmanın yasak olduğunu bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Kırmızı çerçeveli üçgen içinde siyah bir ünlem işareti (!) bulunan levha ne anlama gelir?",
+     "o": [
+      "Dikkat, başka tehlikeler var",
+      "Dur",
+      "Yol ver",
+      "Kaza bölgesi değildir",
+      "Yol çalışması bitti"
+     ],
+     "a": 0,
+     "e": "Ünlem işaretli üçgen, diğer levhalarla anlatılamayan genel bir tehlikeye karşı uyarır.",
+     "l": 1
+    },
+    {
+     "q": "Kırmızı çerçeveli üçgen içinde savrulan bir otomobil ve arkasında kıvrımlı iz bulunan levha ne anlama gelir?",
+     "o": [
+      "Tehlikeli viraj",
+      "Kaygan yol",
+      "Gevşek şev",
+      "Yol çalışması",
+      "Sollamak yasaktır"
+     ],
+     "a": 1,
+     "e": "Kayan araç ve kıvrımlı tekerlek izi gösteren üçgen levha, yolun kaygan olduğunu bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Kırmızı çerçeveli üçgen içinde yan yana yürüyen iki çocuk resmi bulunan levha neyi bildirir?",
+     "o": [
+      "Okul geçidi",
+      "Yaya geçidi",
+      "Oyun alanı girişi",
+      "Yaya yolu",
+      "Yayaların giremeyeceği yol"
+     ],
+     "a": 0,
+     "e": "İki çocuk resmi taşıyan uyarı levhası yaklaşılan yerde okul geçidi olduğunu bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Kırmızı çerçeveli üçgen içinde bir buharlı lokomotif resmi bulunan levha neyi bildirir?",
+     "o": [
+      "Kontrollü (bariyerli) demiryolu geçidi",
+      "Kontrolsüz (bariyersiz) demiryolu geçidi",
+      "Tren istasyonu",
+      "Tramvay durağı",
+      "Demiryolu müzesi"
+     ],
+     "a": 1,
+     "e": "Lokomotif resimli üçgen levha bariyersiz, yani kontrolsüz demiryolu geçidine yaklaşıldığını bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Kırmızı çerçeveli üçgen içinde bir çit (bariyer) resmi bulunan levha neyi bildirir?",
+     "o": [
+      "Kontrolsüz demiryolu geçidi",
+      "Yol kapalı",
+      "Gümrük kapısı",
+      "Kontrollü (bariyerli) demiryolu geçidi",
+      "Ücretli otoyol gişesi"
+     ],
+     "a": 3,
+     "e": "Çit resmi, ileride bariyerle korunan kontrollü demiryolu geçidi bulunduğunu gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Kırmızı çerçeveli üçgen içinde kazma yapan bir işçi resmi bulunan levha neyi bildirir?",
+     "o": [
+      "Yaya geçidi",
+      "Gevşek malzemeli yol",
+      "Yolda çalışma var",
+      "Tarım makinesi çıkabilir",
+      "Taş düşebilir"
+     ],
+     "a": 2,
+     "e": "Kazma yapan işçi resmi, ileride yol çalışması olduğu için dikkatli olunması gerektiğini bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Kırmızı çerçeveli üçgen içinde birbirine zıt yönlü iki dikey ok bulunan levha ne anlama gelir?",
+     "o": [
+      "İki yönlü trafik",
+      "Karşıdan gelene yol ver",
+      "Şerit değiştirmek yasaktır",
+      "Bölünmüş yol başlangıcı",
+      "Dönel kavşak"
+     ],
+     "a": 0,
+     "e": "Zıt yönlü iki ok içeren üçgen, tek yönlü yoldan iki yönlü trafiğe geçildiğini uyarır.",
+     "l": 2
+    },
+    {
+     "q": "Kırmızı çerçeveli dairede biri kırmızı, diğeri siyah zıt yönlü iki ok bulunan ve siyah ok yukarı bakan levha ne anlama gelir?",
+     "o": [
+      "Geçiş önceliği sizindir",
+      "İki yönlü trafik",
+      "Tek yönlü yol",
+      "U dönüşü yasaktır",
+      "Karşıdan gelene yol ver"
+     ],
+     "a": 4,
+     "e": "Bu levha dar yolda karşıdan gelen trafiğin önceliği olduğunu, sürücünün ona yol vermesi gerektiğini bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Mavi zeminli kare levhada yukarı bakan büyük beyaz ok ile aşağı bakan küçük kırmızı ok bulunuyorsa levha ne anlama gelir?",
+     "o": [
+      "Karşıdan gelene yol verin",
+      "Geçiş önceliği karşıdan gelene göre sizindir",
+      "İki yönlü trafik",
+      "Tek yönlü yol sonu",
+      "Dönel kavşak"
+     ],
+     "a": 1,
+     "e": "Büyük beyaz ok sizin yönünüzü gösterir; dar geçitte önceliğin size ait olduğunu bildiren bilgi levhasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Mavi zeminli kare levhanın ortasında beyaz büyük bir 'P' harfi neyi bildirir?",
+     "o": [
+      "Park yeri",
+      "Polis noktası",
+      "Benzin istasyonu",
+      "Park etmek yasaktır",
+      "Pazar yeri"
+     ],
+     "a": 0,
+     "e": "Mavi zemin üzerinde 'P' harfi, araçların park edebileceği yeri gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Mavi zeminli kare levhanın ortasında beyaz büyük bir 'H' harfi neyi bildirir?",
+     "o": [
+      "Havaalanı",
+      "Hız sınırı",
+      "Hastane",
+      "Helikopter pisti",
+      "Hal (pazar) yeri"
+     ],
+     "a": 2,
+     "e": "Mavi bilgi levhasındaki 'H' harfi yakında hastane bulunduğunu belirtir.",
+     "l": 1
+    },
+    {
+     "q": "Ülkemizde otoyollara ait yön levhaları hangi zemin renginde olur?",
+     "o": [
+      "Mavi",
+      "Kahverengi",
+      "Sarı",
+      "Kırmızı",
+      "Yeşil"
+     ],
+     "a": 4,
+     "e": "Otoyol yön levhaları yeşil zeminli, diğer şehirlerarası yolların yön levhaları ise mavi zeminlidir.",
+     "l": 2
+    },
+    {
+     "q": "Kahverengi zeminli yön ve bilgi levhaları genellikle neyi gösterir?",
+     "o": [
+      "Otoyol çıkışlarını",
+      "Hastaneleri",
+      "Turistik ve tarihî yerleri",
+      "Askeri bölgeleri",
+      "Yol çalışmalarını"
+     ],
+     "a": 2,
+     "e": "Kahverengi zemin, müze, ören yeri gibi turistik ve kültürel yerleri gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Trafik ışıklarında kırmızı ışıkla birlikte sarı ışık yandığında sürücü ne yapmalıdır?",
+     "o": [
+      "Hemen kavşağa girmelidir",
+      "Durmaya devam edip yeşil ışığa hazırlanmalıdır",
+      "Geri manevra yapmalıdır",
+      "Kornaya basarak geçmelidir",
+      "Sağa dönüş yapabilir"
+     ],
+     "a": 1,
+     "e": "Kırmızı ve sarı birlikte, yeşilin yanacağını haber verir; yeşil yanana kadar geçilmez.",
+     "l": 2
+    },
+    {
+     "q": "Yanıp sönen (fasılalı) sarı ışık sürücüye ne bildirir?",
+     "o": [
+      "Mutlaka durmasını",
+      "Geri dönmesini",
+      "Hızlanmasını",
+      "Hızını azaltarak dikkatli geçmesini",
+      "Kavşağın kapalı olduğunu"
+     ],
+     "a": 3,
+     "e": "Yanıp sönen sarı ışık dur anlamına gelmez; yavaşlayıp dikkatle geçmek gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Yanıp sönen (fasılalı) kırmızı ışık sürücüye ne bildirir?",
+     "o": [
+      "Durup yol durumu uygunsa geçmesini",
+      "Durmadan dikkatle geçmesini",
+      "Yeşil ışığın yanacağını",
+      "Yolun tamamen kapandığını",
+      "Yalnız sağa dönülebileceğini"
+     ],
+     "a": 0,
+     "e": "Yanıp sönen kırmızı ışık DUR levhası gibidir; araç durdurulur, yol güvenliyse geçilir.",
+     "l": 3
+    },
+    {
+     "q": "Trafik görevlisi kollarını yana doğru açmış, yüzü size dönük durumdaysa siz ne yapmalısınız?",
+     "o": [
+      "Geçebilirsiniz",
+      "Yalnız sağa dönebilirsiniz",
+      "Durmalısınız",
+      "Geri manevra yapmalısınız",
+      "Sollama yapabilirsiniz"
+     ],
+     "a": 2,
+     "e": "Görevlinin önünden ve arkasından gelenler durur; yalnızca yanlarından (kol hizasından) gelenler geçer.",
+     "l": 3
+    },
+    {
+     "q": "Trafik görevlisi kolunu dikey olarak yukarı kaldırdığında bu işaret ne anlama gelir?",
+     "o": [
+      "Bütün yönlerden gelenler durmalıdır",
+      "Yalnız sağdan gelenler geçebilir",
+      "Herkes geçebilir",
+      "Yayalar durmalıdır",
+      "Sadece toplu taşıma geçebilir"
+     ],
+     "a": 0,
+     "e": "Görevlinin yukarı kaldırılmış kolu 'dikkat-dur' anlamındadır; kavşak içindekiler kavşağı boşaltır, diğerleri durur.",
+     "l": 2
+    },
+    {
+     "q": "Yol üzerinde sürekli çizgi ile kesik çizgi yan yana çizilmişse hangi şeritteki sürücü çizgiyi geçebilir?",
+     "o": [
+      "Sürekli çizgi tarafındaki",
+      "Her iki taraftaki",
+      "Hiçbir taraftaki",
+      "Kesik çizgi tarafındaki",
+      "Yalnız ağır taşıt kullananlar"
+     ],
+     "a": 3,
+     "e": "Çift çizgide sürücü kendi tarafındaki çizgiye uyar; kesik çizgi tarafında olan geçebilir.",
+     "l": 2
+    },
+    {
+     "q": "Kavşak girişinde yol üzerine enine çizilmiş kalın beyaz çizgi neyi gösterir?",
+     "o": [
+      "Yaya geçidini",
+      "Hız kesiciyi",
+      "Park sınırını",
+      "Otobüs durağını",
+      "Durulması gereken yeri (dur çizgisi)"
+     ],
+     "a": 4,
+     "e": "Enine kalın beyaz çizgi, DUR levhası veya kırmızı ışıkta aracın durması gereken yeri belirtir.",
+     "l": 2
+    },
+    {
+     "q": "Yol üzerine boyanmış, yolun eksenine paralel kalın beyaz şeritlerden oluşan (zebra) çizgiler neyi gösterir?",
+     "o": [
+      "Dur çizgisini",
+      "Şerit sonunu",
+      "Park alanını",
+      "Yaya geçidini",
+      "Bisiklet yolunu"
+     ],
+     "a": 3,
+     "e": "Zebra biçimindeki çizgiler yaya geçidini gösterir; sürücü burada yayaya yol vermelidir.",
+     "l": 1
+    },
+    {
+     "q": "Trafik işaretleriyle ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+     "o": [
+      "Tehlike uyarı işaretlerinin çoğu üçgendir",
+      "Mavi daireler mecburiyet bildirir",
+      "Yol çizgileri, trafik görevlisinin işaretinden önce gelir",
+      "DUR levhası sekizgendir",
+      "Bilgi levhaları genellikle kare ya da dikdörtgendir"
+     ],
+     "a": 2,
+     "e": "Uyulma sırasında en önce trafik görevlisinin işareti gelir; yol çizgileri en sondadır.",
+     "l": 2
+    },
+    {
+     "q": "Bir kavşakta trafik ışığı yeşil yanıyor, ancak kavşağa girilecek yolda trafik sıkışmış ve araçlar ilerleyemiyor. Sürücü ne yapmalıdır?",
+     "o": [
+      "Kavşağı tıkamamak için girmeden beklemelidir",
+      "Yeşil yandığı için kavşağa girmelidir",
+      "Korna çalarak araçları uyarmalıdır",
+      "Karşı şeride geçerek ilerlemelidir",
+      "Emniyet şeridini kullanmalıdır"
+     ],
+     "a": 0,
+     "e": "Yeşil ışık yansa bile kavşağı geçemeyecek sürücü kavşağa girip trafiği kilitlememelidir.",
+     "l": 3
+    },
+    {
+     "q": "DUR levhasıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Sekizgen biçimindedir.\nII. Görüş açık olsa bile araç tam olarak durdurulmalıdır.\nIII. Durduktan sonra ana yoldaki araçlara yol verilerek geçilir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "DUR levhası sekizgendir; görüş açık olsa da araç tam durdurulur ve yoldaki araçlara yol verildikten sonra geçilir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki levhalardan hangileri trafik tanzim (yasaklama-kısıtlama) işaretidir?\nI. Kırmızı çerçeveli dairede azami hız rakamı\nII. Kırmızı çerçeveli üçgen içinde kaygan yol resmi\nIII. Mavi zeminli kırmızı çerçeveli dairede çarpı çizgiler",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Azami hız ve duraklama-park yasağı tanzim işaretidir; üçgen kaygan yol levhası ise tehlike uyarı işaretidir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Kırmızı çerçeveli üçgen içinde soldan sağa doğru keskin biçimde bükülen siyah bir çizgi bulunan levha ne anlama gelir?",
+     "o": [
+      "Sola tehlikeli viraj",
+      "Sağa mecburi yön",
+      "Sağa tehlikeli viraj",
+      "Sağa dönülmez",
+      "Sağdan daralan yol"
+     ],
+     "a": 2,
+     "e": "Üçgen içindeki bükülen çizgi, virajın yönünü gösterir; çizgi sağa kıvrılıyorsa viraj sağadır.",
+     "l": 2
+    },
+    {
+     "q": "Kırmızı çerçeveli üçgen içinde yürüyen tek bir yetişkin resmi bulunan levha neyi bildirir?",
+     "o": [
+      "Okul geçidi",
+      "Yayaların giremeyeceği yol",
+      "Yaya geçidi",
+      "Yaya bölgesi sonu",
+      "Bisiklet yolu"
+     ],
+     "a": 2,
+     "e": "Tek yaya resmi taşıyan üçgen uyarı levhası yaklaşılan yerde yaya geçidi olduğunu bildirir.",
+     "l": 2
     }
    ]
   },
@@ -216,6 +758,26 @@
     {
      "f": "Hususi otomobil alkol sınırı?",
      "b": "0,50 promil."
+    },
+    {
+     "f": "Otomobil hız sınırları (yerleşim / iki yönlü / bölünmüş / otoyol)?",
+     "b": "50 / 90 / 110 / 120 km/saat."
+    },
+    {
+     "f": "Eğimli dar yolda kim yol verir?",
+     "b": "Yokuş aşağı inen araç."
+    },
+    {
+     "f": "Kaldırımsız yolda yaya nereden yürür?",
+     "b": "Yolun en solundan, karşıdan gelen trafiğe bakarak."
+    },
+    {
+     "f": "Aday sürücülük süresi?",
+     "b": "2 yıl."
+    },
+    {
+     "f": "Sola dönerken kime yol verilir?",
+     "b": "Karşıdan düz gelen araçlara."
     }
    ],
    "questions": [
@@ -228,7 +790,7 @@
       "82",
       "90"
      ],
-     "a": 0,
+     "a": 1,
      "e": "Yerleşim yeri içinde otomobiller için azami hız 50 km/saattir.",
      "l": 1
     },
@@ -241,7 +803,7 @@
       "120",
       "130"
      ],
-     "a": 0,
+     "a": 3,
      "e": "Otoyolda otomobiller için sınır 120 km/saattir."
     },
     {
@@ -253,7 +815,7 @@
       "90",
       "100"
      ],
-     "a": 0,
+     "a": 1,
      "e": "Takip mesafesi hızın yarısı kadar metredir: 45 m."
     },
     {
@@ -327,7 +889,7 @@
       "0,80",
       "1,00"
      ],
-     "a": 0,
+     "a": 2,
      "e": "Hususi otomobil sürücüleri için sınır 0,50 promildir."
     },
     {
@@ -341,6 +903,528 @@
      ],
      "a": 0,
      "e": "Dönüşten önce sinyal verilir, uygun şeride geçilir ve hız azaltılır."
+    },
+    {
+     "q": "Hız sınırı belirtilmemiş, şehirlerarası iki yönlü bir karayolunda otomobiller için azami hız saatte kaç km'dir?",
+     "o": [
+      "70",
+      "90",
+      "80",
+      "110",
+      "120"
+     ],
+     "a": 1,
+     "e": "Şehirlerarası bölünmemiş (iki yönlü) karayolunda otomobillerin azami hızı 90 km/saattir.",
+     "l": 1
+    },
+    {
+     "q": "Hız sınırı belirtilmemiş bölünmüş yolda otomobiller için azami hız saatte kaç km'dir?",
+     "o": [
+      "90",
+      "110",
+      "100",
+      "120",
+      "130"
+     ],
+     "a": 1,
+     "e": "Bölünmüş yolda otomobiller için genel hız sınırı 110 km/saattir.",
+     "l": 2
+    },
+    {
+     "q": "Saatte 100 km hızla giden bir otomobilin önündeki araçla bırakması gereken en az takip mesafesi kaç metredir?",
+     "o": [
+      "50",
+      "25",
+      "40",
+      "75",
+      "100"
+     ],
+     "a": 0,
+     "e": "Takip mesafesi en az hızın yarısı kadar metredir; 100 km/saat için 50 metre.",
+     "l": 1
+    },
+    {
+     "q": "Saatte 70 km hızla giden bir sürücünün bırakması gereken en az takip mesafesi kaç metredir?",
+     "o": [
+      "20",
+      "30",
+      "50",
+      "70",
+      "35"
+     ],
+     "a": 4,
+     "e": "Hızın yarısı kadar metre kuralına göre 70 km/saatte en az 35 metre mesafe bırakılır.",
+     "l": 2
+    },
+    {
+     "q": "Sollama genel olarak hangi taraftan yapılır?",
+     "o": [
+      "Soldan",
+      "Sağdan",
+      "Emniyet şeridinden",
+      "Banketten",
+      "Uygun olan her iki taraftan"
+     ],
+     "a": 0,
+     "e": "Sollama kural olarak öndeki aracın sol tarafından yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Arkasındaki aracın kendisini sollamak istediğini anlayan sürücü ne yapmalıdır?",
+     "o": [
+      "Hızını artırarak sollamayı önlemelidir",
+      "Sola yanaşarak yolu kapatmalıdır",
+      "Ani fren yapmalıdır",
+      "Uzun farlarla uyarmalıdır",
+      "Hızını artırmamalı, mümkünse sağa yanaşarak kolaylık sağlamalıdır"
+     ],
+     "a": 4,
+     "e": "Sollanan sürücü hızını artırmamalı ve sağa yanaşarak sollayan araca kolaylık göstermelidir.",
+     "l": 1
+    },
+    {
+     "q": "Kavşakta sola dönecek bir sürücü karşı yönden düz gelen araçlara karşı nasıl davranmalıdır?",
+     "o": [
+      "Önceliği olduğu için hemen dönmelidir",
+      "Korna çalarak dönmelidir",
+      "Karşıdan gelenlerin durmasını beklememelidir",
+      "Karşıdan gelen araçlara yol vermelidir",
+      "Selektör yaparak geçmelidir"
+     ],
+     "a": 3,
+     "e": "Sola dönen sürücü, karşı yönden düz gelen ya da sağa dönen araçların geçişini beklemelidir.",
+     "l": 2
+    },
+    {
+     "q": "Dar ve eğimli bir yolda iki araç karşılaştığında kural olarak hangisi diğerine yol vermelidir?",
+     "o": [
+      "Yokuş yukarı çıkan araç",
+      "Daha hızlı olan araç",
+      "Daha büyük olan araç",
+      "Sağdan gelen araç",
+      "Yokuş aşağı inen araç"
+     ],
+     "a": 4,
+     "e": "Eğimli dar yolda yokuş aşağı inen araç, kalkışı daha zor olan yokuş yukarı çıkan araca yol verir.",
+     "l": 3
+    },
+    {
+     "q": "Yaya yolu (kaldırım) bulunmayan bir karayolunda yayalar nasıl yürümelidir?",
+     "o": [
+      "Yolun en solundan, karşıdan gelen trafiği görecek şekilde",
+      "Yolun en sağından, trafikle aynı yönde",
+      "Yolun ortasından",
+      "İki sıra hâlinde yolun sağından",
+      "Şeritler arasından"
+     ],
+     "a": 0,
+     "e": "Yaya yolu yoksa yayalar karşıdan gelen taşıtları görebilmek için taşıt yolunun en sol kenarından yürür.",
+     "l": 2
+    },
+    {
+     "q": "Demiryolu geçidine yaklaşan sürücü bariyerlerin inmeye başladığını görürse ne yapmalıdır?",
+     "o": [
+      "Hızlanarak bariyerler kapanmadan geçmelidir",
+      "Durup bariyerler tamamen kalkana kadar beklemelidir",
+      "Korna çalarak geçmelidir",
+      "Bariyerin yanından dolaşmalıdır",
+      "Geri manevra yapmalıdır"
+     ],
+     "a": 1,
+     "e": "Bariyer inerken ya da ışıklı uyarı varken geçide girilmez; bariyer kalkana kadar beklenir.",
+     "l": 1
+    },
+    {
+     "q": "Demiryolu geçidinin üzerinde aracı arızalanan bir sürücünün önce yapması gereken nedir?",
+     "o": [
+      "Aracın motorunu tamir etmeye çalışmak",
+      "Araçta kalıp yardım beklemek",
+      "Aracı kilitleyip uzaklaşmak",
+      "Yolcuları hızla araçtan indirip güvenli yere almak",
+      "Sadece dörtlü ikaz lambasını yakmak"
+     ],
+     "a": 3,
+     "e": "Önce insan hayatı korunur; yolcular indirilir, sonra aracın geçitten çıkarılması ve treni uyarma çalışılır.",
+     "l": 2
+    },
+    {
+     "q": "Geceleyin karşı yönden araç gelirken sürücünün hangi farı kullanması gerekir?",
+     "o": [
+      "Uzağı gösteren (uzun) far",
+      "Sis farı ile uzun far",
+      "Yakını gösteren (kısa) far",
+      "Hiçbir far",
+      "Dörtlü ikaz lambası"
+     ],
+     "a": 2,
+     "e": "Karşılaşmalarda karşı sürücünün gözünü kamaştırmamak için yakını gösteren farlar yakılır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi araç kullanırken cep telefonu kullanımıyla ilgili doğru bir bilgidir?",
+     "o": [
+      "Kırmızı ışıkta beklerken elde tutarak mesajlaşmak serbesttir",
+      "Şehir dışında elde tutarak konuşmak serbesttir",
+      "Telefon ancak eller serbest (kulaklık, araç bağlantısı) donanımıyla kullanılabilir",
+      "Düşük hızda elde tutarak konuşmak serbesttir",
+      "Telefonu elde tutmak yalnızca gece yasaktır"
+     ],
+     "a": 2,
+     "e": "Sürüş sırasında telefonu elde tutarak kullanmak yasaktır; yalnız eller serbest donanımla konuşulabilir.",
+     "l": 2
+    },
+    {
+     "q": "Emniyet kemeriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kemer bulunan koltuklarda ön ve arkada oturan herkes kemer takmalıdır",
+      "Yalnız sürücü kemer takmalıdır",
+      "Şehir içinde kemer takmak zorunlu değildir",
+      "Arka koltukta kemer takmak gerekmez",
+      "Kısa mesafeli yolculukta kemer gerekmez"
+     ],
+     "a": 0,
+     "e": "Kemer bulunan araçlarda sürücü ve tüm yolcular, şehir içi ya da dışı fark etmeksizin kemer takmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Otoyolda yanlış çıkışı kaçıran bir sürücü ne yapmalıdır?",
+     "o": [
+      "Durup geri geri gelmelidir",
+      "Emniyet şeridinde geri gitmelidir",
+      "Bir sonraki çıkışı kullanmalıdır",
+      "Orta refüjden U dönüşü yapmalıdır",
+      "Aracı durdurup yardım beklemelidir"
+     ],
+     "a": 2,
+     "e": "Otoyolda geri gitmek ve U dönüşü yapmak yasaktır; bir sonraki çıkış kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Otoyolda aşağıdakilerden hangisi yasaktır?",
+     "o": [
+      "Sol şeritten sollama yapmak",
+      "Sağ şeritten seyretmek",
+      "Gece kısa far kullanmak",
+      "Geri gitmek",
+      "Dinlenme tesisine girmek"
+     ],
+     "a": 3,
+     "e": "Otoyolda geri gitmek, U dönüşü yapmak ve zorunlu hâller dışında durmak yasaktır.",
+     "l": 1
+    },
+    {
+     "q": "Birden fazla şeritli yolda yavaş giden araçlar hangi şeridi kullanmalıdır?",
+     "o": [
+      "En soldaki şeridi",
+      "Orta şeridi",
+      "Emniyet şeridini",
+      "Herhangi bir şeridi",
+      "En sağdaki şeridi"
+     ],
+     "a": 4,
+     "e": "Yavaş giden araçlar en sağ şeritten gider; sol şeritler sollama ve daha hızlı akış içindir.",
+     "l": 1
+    },
+    {
+     "q": "Hususi otomobillerde yetişkin sürücülerin kullanabileceği sürücü belgesi sınıfı hangisidir?",
+     "o": [
+      "A",
+      "C",
+      "B",
+      "D",
+      "M"
+     ],
+     "a": 2,
+     "e": "Otomobil ve kamyonet kullanmak için B sınıfı sürücü belgesi gerekir.",
+     "l": 1
+    },
+    {
+     "q": "Sürücü belgesi ilk kez alınan sürücüler belgenin alındığı tarihten itibaren kaç yıl 'aday sürücü' sayılır?",
+     "o": [
+      "1",
+      "3",
+      "4",
+      "5",
+      "2"
+     ],
+     "a": 4,
+     "e": "Sürücü belgesini ilk kez alan kişi iki yıl süreyle aday sürücüdür.",
+     "l": 2
+    },
+    {
+     "q": "Zorunlu mali sorumluluk (trafik) sigortası için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Trafiğe çıkan motorlu araçların yaptırması zorunludur",
+      "İsteğe bağlıdır",
+      "Yalnız ticari araçlar için zorunludur",
+      "Sadece yeni araçlar için zorunludur",
+      "Yalnız şehirlerarası yolculuklarda gerekir"
+     ],
+     "a": 0,
+     "e": "Karayolunda trafiğe çıkan motorlu araçlar için zorunlu trafik sigortası yaptırılmadan araç trafiğe çıkamaz.",
+     "l": 1
+    },
+    {
+     "q": "Dönel kavşağa yaklaşan sürücüyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Önce kavşağa girer, sonra yol verir",
+      "Kavşak içindeki araçlar ona yol vermelidir",
+      "Kavşağa girerken hızlanmalıdır",
+      "Kavşak içindeki araçlara yol verdikten sonra kavşağa girer",
+      "Kavşağa soldan girmelidir"
+     ],
+     "a": 3,
+     "e": "Dönel kavşakta geçiş önceliği kavşak içindeki araçlarındır; dışarıdaki sürücü bekler.",
+     "l": 2
+    },
+    {
+     "q": "Trafik ışığı ya da görevli bulunmayan bir kavşakta ana yoldan gelen araç ile tali yoldan gelen araç karşılaşırsa geçiş hakkı kimindir?",
+     "o": [
+      "Ana yoldaki aracın",
+      "Tali yoldaki aracın",
+      "Sağdan gelen aracın",
+      "Hızı fazla olan aracın",
+      "Kavşağa ilk ulaşan aracın"
+     ],
+     "a": 0,
+     "e": "Ana yol-tali yol kavşağında tali yoldan gelen sürücü ana yoldaki araçlara yol verir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki yerlerin hangisinde duraklamak ve park etmek yasaktır?",
+     "o": [
+      "Yaya geçidinin üzerinde",
+      "Park yeri levhası bulunan alanda",
+      "Uygun yol kenarında",
+      "Otoparkta",
+      "İzin verilen cep alanında"
+     ],
+     "a": 0,
+     "e": "Yaya geçitleri, kavşaklar, tüneller, köprüler ve demiryolu geçitlerinde duraklamak ve park etmek yasaktır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi park etmenin tanımına uygundur?",
+     "o": [
+      "Aracın trafik ışığında durması",
+      "Yolcu indirmek için kısa süre durulması",
+      "Trafik sıkışıklığında beklenmesi",
+      "Aracın zorunluluk dışında, yolcu indirip bindirme süresinden daha uzun süre durdurulması",
+      "Arıza nedeniyle zorunlu durulması"
+     ],
+     "a": 3,
+     "e": "Duraklama kısa süreli indirme-bindirme amacıyladır; bunu aşan isteğe bağlı bekleme park etmektir.",
+     "l": 3
+    },
+    {
+     "q": "Yokuş aşağı park edilen bir otomobilde tekerlekler nasıl çevrilmelidir?",
+     "o": [
+      "Ön tekerlekler yolun ortasına doğru çevrilmelidir",
+      "Tekerlekler düz bırakılmalıdır",
+      "Arka tekerlekler kaldırıma çevrilmelidir",
+      "Tekerleklerin konumu önemsizdir",
+      "Ön tekerlekler kaldırıma (yol kenarına) doğru çevrilmelidir"
+     ],
+     "a": 4,
+     "e": "Yokuş aşağı park edilen araç kayarsa kaldırıma takılsın diye ön tekerlekler kaldırıma doğru çevrilir.",
+     "l": 3
+    },
+    {
+     "q": "Seyir hâlindeki bir aracın arızalanıp yolda kalması durumunda sürücünün ilk yapması gerekenlerden biri hangisidir?",
+     "o": [
+      "Aracı olduğu yerde bırakıp uzaklaşmak",
+      "Dörtlü ikaz lambasını yakıp aracın önüne ve arkasına yansıtıcı (reflektör) koymak",
+      "Diğer sürücülere elle işaret verip yolun ortasında beklemek",
+      "Hiçbir uyarı koymadan aracı tamir etmek",
+      "Uzağı gösteren farları yakıp aracın içinde beklemek"
+     ],
+     "a": 1,
+     "e": "Arızalı araç diğer sürücülere dörtlü ikaz lambası ve yeterli uzaklığa konan reflektörlerle bildirilir.",
+     "l": 2
+    },
+    {
+     "q": "Sürücülerin trafikte yolcu ya da yük taşırken uyması gereken kurallardan hangisi doğrudur?",
+     "o": [
+      "Yolcu sayısı sürücünün isteğine bağlıdır",
+      "Fazla yolcu kısa mesafede taşınabilir",
+      "Araç tescil belgesinde yazılı yolcu sayısı aşılmamalıdır",
+      "Çocuklar sayılmaz",
+      "Bagaj bölümünde yolcu taşınabilir"
+     ],
+     "a": 2,
+     "e": "Araçta tescil belgesinde belirtilen yolcu ve yük sınırının üzerine çıkılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Geçiş üstünlüğü olan bir aracın sirenli şekilde yaklaştığı bir kavşakta trafik ışığı size yeşil yanıyorsa ne yapmalısınız?",
+     "o": [
+      "Yeşil yandığı için geçmelisiniz",
+      "Kavşağa girmeyip geçiş üstünlüğü olan araca yol vermelisiniz",
+      "Hızlanarak önünden geçmelisiniz",
+      "Korna çalarak uyarmalısınız",
+      "Şerit değiştirerek önünü kesmelisiniz"
+     ],
+     "a": 1,
+     "e": "Görev hâlindeki geçiş üstünlüğü olan araçlara ışık yeşil olsa bile yol verilir.",
+     "l": 2
+    },
+    {
+     "q": "Yolcu indirmek için durmuş bir okul taşıtının yanından geçecek sürücü ne yapmalıdır?",
+     "o": [
+      "Hızını artırarak geçmelidir",
+      "Yavaşlayıp çocuklara karşı çok dikkatli geçmelidir",
+      "Korna çalarak çocukları uyarmalıdır",
+      "Sollamaya devam etmelidir",
+      "Emniyet şeridine geçmelidir"
+     ],
+     "a": 1,
+     "e": "Okul taşıtlarının çevresinde çocuklar aniden yola çıkabileceğinden yavaşlamak ve dikkatli olmak gerekir.",
+     "l": 1
+    },
+    {
+     "q": "Yağışlı ve sisli havalarda sürücünün hızla ilgili davranışı nasıl olmalıdır?",
+     "o": [
+      "Levhadaki azami hızla gitmelidir",
+      "Asgari hızın altına inmemelidir",
+      "Hızını artırmalıdır",
+      "Yol ve görüş koşullarına göre hızını azaltmalıdır",
+      "Diğer araçların hızına uymalıdır"
+     ],
+     "a": 3,
+     "e": "Azami hız sınırı uygun koşullar içindir; yağış, sis ve kaygan yolda hız mutlaka azaltılır.",
+     "l": 2
+    },
+    {
+     "q": "Sis farı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Gece her zaman yakılmalıdır",
+      "Gündüz süs amaçlı yakılabilir",
+      "Uzun far yerine kullanılmalıdır",
+      "Yalnızca görüşü azaltan sis, kar ve yoğun yağışta kullanılmalıdır",
+      "Şehir içinde sürekli yakılmalıdır"
+     ],
+     "a": 3,
+     "e": "Sis farları görüşü kısıtlayan hava koşullarına özgüdür; gereksiz kullanımı diğer sürücüleri rahatsız eder.",
+     "l": 2
+    },
+    {
+     "q": "Takip mesafesi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Hız arttıkça takip mesafesi artırılmalıdır",
+      "Ağır taşıtların arkasında mesafe artırılmalıdır",
+      "Kaygan yolda takip mesafesi kısaltılmalıdır",
+      "Sisli havada mesafe artırılmalıdır",
+      "Yorgunken mesafe artırılmalıdır"
+     ],
+     "a": 2,
+     "e": "Kaygan yolda durma mesafesi uzadığından takip mesafesi kısaltılmaz, artırılır.",
+     "l": 2
+    },
+    {
+     "q": "Sürücü belgesi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Fotokopisi yeterlidir",
+      "Yalnız şehir dışında gerekir",
+      "Sadece ticari araç sürücüleri taşımalıdır",
+      "Belge evde bırakılabilir",
+      "Araç kullanırken sürücü belgesi yanında bulundurulmalıdır"
+     ],
+     "a": 4,
+     "e": "Sürücüler araç kullanırken sürücü belgelerini yanlarında taşımak ve istendiğinde göstermek zorundadır.",
+     "l": 1
+    },
+    {
+     "q": "Şeritli bir yolda şerit değiştirmek isteyen sürücü sırasıyla ne yapmalıdır?",
+     "o": [
+      "Önce şerit değiştirir, sonra sinyal verir",
+      "Sinyal vermeden ani hareketle geçer",
+      "Aynalardan kontrol edip sinyal verir, güvenliyse şerit değiştirir",
+      "Korna çalarak geçer",
+      "Sadece sağ aynaya bakması yeterlidir"
+     ],
+     "a": 2,
+     "e": "Şerit değiştirmeden önce aynalar ve kör nokta kontrol edilir, sinyal verilir ve güvenli ise geçilir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangileri sollamanın yasak olduğu yerlerdendir?\nI. Tepe üstleri\nII. Demiryolu geçitleri\nIII. Görüşün yeterli olduğu, kesik çizgili düz yol",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Tepe üstleri ve demiryolu geçitleri görüş ve güvenlik nedeniyle sollama yasağı olan yerlerdir; kesik çizgili düz yolda koşullar uygunsa sollanabilir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Işıksız ve görevlisiz bir kavşakta aşağıdaki ifadelerden hangileri doğrudur?\nI. Kavşağa yaklaşan sürücü hızını azaltır.\nII. Eşit yollarda sağdan gelene yol verilir.\nIII. Kavşakta duraklamak serbesttir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Kavşağa yaklaşırken yavaşlanır ve eşit yollarda sağdan gelene yol verilir; kavşakta duraklamak ise yasaktır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Bir sürücü kırmızı ışıkta beklerken arkasındaki bir ambulans sireni çalıyor. Sürücü için en doğru davranış hangisidir?",
+     "o": [
+      "Kırmızı ışıkta olduğu için hiç kıpırdamamak",
+      "Kavşaktaki trafiği kontrol ederek, güvenli biçimde ambulansa yer açmak",
+      "Hızla kavşağa dalıp yol açmak",
+      "Kornaya basarak öndeki araçları uyarmak",
+      "Aracı terk etmek"
+     ],
+     "a": 1,
+     "e": "Geçiş üstünlüğü olan araca yol verilmelidir; ancak bu, kavşaktaki diğer trafiği tehlikeye atmadan yapılmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir aracın ancak hangi durumda sağdan sollanması kurallara uygundur?",
+     "o": [
+      "Öndeki araç yavaş gidiyorsa",
+      "Öndeki araç sola döneceğini belirtip sola yanaşmışsa",
+      "Sol şerit doluysa",
+      "Sürücü acele ediyorsa",
+      "Gece vakti trafik azsa"
+     ],
+     "a": 1,
+     "e": "Sola dönmek için sinyal verip sola yanaşan araç, yeterli yer varsa sağından geçilebilir.",
+     "l": 3
+    },
+    {
+     "q": "Araçla geri manevra yapan sürücü için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Geri manevra kısa mesafede ve çevre kontrol edilerek yapılmalıdır",
+      "Kavşak içinde geri gitmek serbesttir",
+      "Otoyolda geri gitmek serbesttir",
+      "Geri giderken aynalara bakmaya gerek yoktur",
+      "Uzun mesafeler geri giderek alınabilir"
+     ],
+     "a": 0,
+     "e": "Geri manevra zorunlu olduğunda, kısa mesafede, çevreyi tehlikeye sokmadan yapılır.",
+     "l": 3
+    },
+    {
+     "q": "Tünele giren sürücü farlarını nasıl kullanmalıdır?",
+     "o": [
+      "Farlarını söndürmelidir",
+      "Yalnız park lambasını yakmalıdır",
+      "Tünel aydınlatılmış olsa bile yakını gösteren farlarını yakmalıdır",
+      "Uzun farlarını yakmalıdır",
+      "Sis farını yakmalıdır"
+     ],
+     "a": 2,
+     "e": "Tünellerde aydınlatma olsa da yakını gösteren farlar yakılarak sürülür.",
+     "l": 2
     }
    ]
   }

@@ -45,6 +45,22 @@
     {
      "f": "trotz / wegen hangi hali ister?",
      "b": "Genitiv: trotz des Regens, wegen des Streiks."
+    },
+    {
+     "f": "n-Deklination nedir?",
+     "b": "Bazı eril isimler Nominativ dışındaki bütün hallerde -(e)n alır: der Student → den/dem/des Studenten."
+    },
+    {
+     "f": "Artikelli ülke adlarına gidiş nasıl söylenir?",
+     "b": "in + Akkusativ: in die Schweiz, in die Türkei, in die USA."
+    },
+    {
+     "f": "Genitiv'de eril ve nötr isimler ne alır?",
+     "b": "-s ya da -es eki: des Vaters, des Hauses."
+    },
+    {
+     "f": "Belirsiz artikelli nötr isimde sıfat (Nom./Akk.) hangi eki alır?",
+     "b": "-es: ein rotes Kleid, ein neues Auto."
     }
    ],
    "questions": [
@@ -170,6 +186,331 @@
      "a": 0,
      "e": "mit Dativ ister; Dativ çoğul → mit den Kindern.",
      "l": 1
+    },
+    {
+     "q": "Der Lehrer dankt ---- Schülern für ihre Mitarbeit.",
+     "o": [
+      "der",
+      "den",
+      "des",
+      "die",
+      "dem"
+     ],
+     "a": 1,
+     "e": "danken Dativ ister; Dativ çoğul artikeli 'den' olur ve isim -n alır: den Schülern.",
+     "l": 1
+    },
+    {
+     "q": "Wir gehen heute Abend ---- Freunden.",
+     "o": [
+      "bei",
+      "zu",
+      "nach",
+      "auf",
+      "in"
+     ],
+     "a": 1,
+     "e": "Kişilere gidiş 'zu' + Dativ ile anlatılır: zu Freunden.",
+     "l": 1
+    },
+    {
+     "q": "Das Ende ---- Films war überraschend.",
+     "o": [
+      "den",
+      "der",
+      "dem",
+      "die",
+      "des"
+     ],
+     "a": 4,
+     "e": "İsim tamlamasında Genitiv kullanılır; Film eril → des Films.",
+     "l": 2
+    },
+    {
+     "q": "Sie hängt das Bild an ---- Wand.",
+     "o": [
+      "dem",
+      "die",
+      "den",
+      "das",
+      "der"
+     ],
+     "a": 1,
+     "e": "hängen burada hareket (Wohin?) bildirir → Akkusativ; Wand dişil → an die Wand.",
+     "l": 2
+    },
+    {
+     "q": "Die Apotheke liegt zwischen ---- Bank und ---- Post.",
+     "o": [
+      "der / der",
+      "die / die",
+      "des / der",
+      "dem / der",
+      "den / die"
+     ],
+     "a": 0,
+     "e": "liegen durum (Wo?) bildirir → Dativ; Bank ve Post dişil → zwischen der Bank und der Post.",
+     "l": 2
+    },
+    {
+     "q": "Ich interessiere mich sehr ---- moderne Kunst.",
+     "o": [
+      "auf",
+      "über",
+      "mit",
+      "für",
+      "an"
+     ],
+     "a": 3,
+     "e": "sich interessieren für + Akkusativ kalıbıdır.",
+     "l": 2
+    },
+    {
+     "q": "Sie fährt jeden Morgen mit ---- Fahrrad zur Arbeit.",
+     "o": [
+      "den",
+      "der",
+      "des",
+      "das",
+      "dem"
+     ],
+     "a": 4,
+     "e": "mit her zaman Dativ ister; Fahrrad nötr → mit dem Fahrrad.",
+     "l": 1
+    },
+    {
+     "q": "Sie wohnt noch ---- ihren Eltern, weil die Mieten zu hoch sind.",
+     "o": [
+      "aus",
+      "von",
+      "bei",
+      "nach",
+      "zu"
+     ],
+     "a": 2,
+     "e": "Birinin yanında/evinde kalmak 'bei' + Dativ ile anlatılır.",
+     "l": 2
+    },
+    {
+     "q": "Ich gebe ---- Kind ein Eis.",
+     "o": [
+      "den",
+      "das",
+      "des",
+      "dem",
+      "der"
+     ],
+     "a": 3,
+     "e": "geben'de kişi Dativ'dedir; Kind nötr → dem Kind.",
+     "l": 1
+    },
+    {
+     "q": "Sie trägt ein ---- Kleid.",
+     "o": [
+      "roter",
+      "rote",
+      "rotes",
+      "roten",
+      "rotem"
+     ],
+     "a": 2,
+     "e": "Belirsiz artikelli nötr isimde Akkusativ'de sıfat -es alır: ein rotes Kleid.",
+     "l": 3
+    },
+    {
+     "q": "Er kommt aus ---- kleinen Dorf in Bayern.",
+     "o": [
+      "einen",
+      "eines",
+      "einer",
+      "ein",
+      "einem"
+     ],
+     "a": 4,
+     "e": "aus Dativ ister; Dorf nötr → aus einem kleinen Dorf.",
+     "l": 2
+    },
+    {
+     "q": "Wir wohnen in einer ---- Wohnung.",
+     "o": [
+      "schönen",
+      "schöne",
+      "schönem",
+      "schöner",
+      "schönes"
+     ],
+     "a": 0,
+     "e": "einer'den (Dativ dişil) sonra sıfat -en alır: in einer schönen Wohnung.",
+     "l": 2
+    },
+    {
+     "q": "Das ist der Wagen meines ---- Bruders.",
+     "o": [
+      "älteres",
+      "älterem",
+      "ältere",
+      "älteren",
+      "älterer"
+     ],
+     "a": 3,
+     "e": "Genitiv'de artikel/iyelik sözcüğünden sonra sıfat -en alır: meines älteren Bruders.",
+     "l": 3
+    },
+    {
+     "q": "Bei ---- Wetter bleiben wir lieber zu Hause.",
+     "o": [
+      "solches",
+      "solchen",
+      "solchem",
+      "solche",
+      "solcher"
+     ],
+     "a": 2,
+     "e": "Artikelsiz Dativ nötr isimde sıfat ve solch- güçlü çekim (-em) alır: bei solchem Wetter.",
+     "l": 3
+    },
+    {
+     "q": "Gegen ---- Willen seiner Eltern wurde er Schauspieler.",
+     "o": [
+      "die",
+      "des",
+      "dem",
+      "den",
+      "der"
+     ],
+     "a": 3,
+     "e": "gegen her zaman Akkusativ ister; der Wille → den Willen.",
+     "l": 2
+    },
+    {
+     "q": "Dieses Buch gehört ---- Freundin.",
+     "o": [
+      "meiner",
+      "meine",
+      "meinen",
+      "meinem",
+      "meines"
+     ],
+     "a": 0,
+     "e": "gehören Dativ ister; Freundin dişil → meiner Freundin.",
+     "l": 1
+    },
+    {
+     "q": "Die Meinung des ---- ist wichtig.",
+     "o": [
+      "Students",
+      "Student",
+      "Studenten",
+      "Studente",
+      "Studentes"
+     ],
+     "a": 2,
+     "e": "Student n-Deklination'a girer; Genitiv'de -en alır: des Studenten.",
+     "l": 3
+    },
+    {
+     "q": "Kennst du den neuen ---- schon? Er arbeitet erst seit Montag hier.",
+     "o": [
+      "Kollegen",
+      "Kollege",
+      "Kolleges",
+      "Kollegem",
+      "Kollegens"
+     ],
+     "a": 0,
+     "e": "Kollege n-Deklination ismidir; Akkusativ tekilde -n alır: den neuen Kollegen.",
+     "l": 3
+    },
+    {
+     "q": "Kannst du mir bitte ---- Salz geben?",
+     "o": [
+      "dem",
+      "den",
+      "der",
+      "des",
+      "das"
+     ],
+     "a": 4,
+     "e": "geben'in nesnesi Akkusativ'dir; Salz nötr → das Salz.",
+     "l": 1
+    },
+    {
+     "q": "Wir treffen uns ---- Mittwoch ---- 10 Uhr.",
+     "o": [
+      "um / am",
+      "am / um",
+      "im / um",
+      "an / im",
+      "in / am"
+     ],
+     "a": 1,
+     "e": "Günlerden önce 'am', saatten önce 'um' kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Wir fahren im Sommer ---- Schweiz.",
+     "o": [
+      "auf die",
+      "an die",
+      "nach",
+      "zu",
+      "in die"
+     ],
+     "a": 4,
+     "e": "Artikelli ülke adlarına gidişte 'in' + Akkusativ kullanılır: in die Schweiz.",
+     "l": 2
+    },
+    {
+     "q": "Ich muss heute noch ---- Arzt.",
+     "o": [
+      "beim",
+      "in den",
+      "zu",
+      "zum",
+      "nach"
+     ],
+     "a": 3,
+     "e": "Kişiye ya da meslek sahibine gidiş zu + Dativ'dir: zu dem → zum Arzt.",
+     "l": 1
+    },
+    {
+     "q": "Herr Schmidt ist der Vater ---- Kinder.",
+     "o": [
+      "der",
+      "dem",
+      "die",
+      "des",
+      "den"
+     ],
+     "a": 0,
+     "e": "Çoğul Genitiv artikeli 'der'dir: der Vater der Kinder.",
+     "l": 3
+    },
+    {
+     "q": "Sie hat ---- Bruder und zwei Schwestern.",
+     "o": [
+      "einer",
+      "einen",
+      "eines",
+      "einem",
+      "ein"
+     ],
+     "a": 1,
+     "e": "haben Akkusativ ister; Bruder eril → einen Bruder.",
+     "l": 1
+    },
+    {
+     "q": "Guten Tag, Frau Weber! Wie geht es ----?",
+     "o": [
+      "Ihres",
+      "Sie",
+      "Ihnen",
+      "Ihrer",
+      "Ihr"
+     ],
+     "a": 2,
+     "e": "'Wie geht es ...?' kalıbında kişi Dativ'dedir; resmî hitap Sie → Ihnen.",
+     "l": 1
     }
    ]
   },
@@ -215,6 +556,22 @@
     {
      "f": "sich freuen auf / über farkı?",
      "b": "auf: beklenen gelecek; über: olmuş, sahip olunan şey."
+    },
+    {
+     "f": "Perfekt'i sein ile kuran fiiller hangileridir?",
+     "b": "Yer değiştirme (gehen, fahren), durum değişimi (einschlafen, sterben) bildirenler ve sein, bleiben, werden."
+    },
+    {
+     "f": "Ayrılabilen fiilin Partizip II'si nasıl yapılır?",
+     "b": "ge- önek ile kök arasına girer: aufstehen → aufgestanden, einkaufen → eingekauft."
+    },
+    {
+     "f": "be-, ver-, er-, ent- önekli fiiller Partizip II'de ge- alır mı?",
+     "b": "Hayır: besucht, verstanden, erklärt, entdeckt."
+    },
+    {
+     "f": "lassen + mastar ne anlatır?",
+     "b": "Bir işi başkasına yaptırmayı: Ich lasse mein Auto reparieren."
     }
    ],
    "questions": [
@@ -340,6 +697,331 @@
      ],
      "a": 0,
      "e": "Gelecekte beklenen şey için 'sich freuen auf'."
+    },
+    {
+     "q": "Letztes Jahr ---- wir nach Italien geflogen.",
+     "o": [
+      "hatten",
+      "haben",
+      "werden",
+      "sind",
+      "wurden"
+     ],
+     "a": 3,
+     "e": "fliegen yer değiştirme bildirdiği için Perfekt'i sein ile kurar: wir sind geflogen.",
+     "l": 1
+    },
+    {
+     "q": "Er ---- gestern bis Mitternacht gearbeitet.",
+     "o": [
+      "wurde",
+      "war",
+      "hat",
+      "ist",
+      "wird"
+     ],
+     "a": 2,
+     "e": "arbeiten Perfekt'i haben ile kurar: er hat gearbeitet.",
+     "l": 1
+    },
+    {
+     "q": "Als Kind ---- ich jeden Sommer bei meiner Oma.",
+     "o": [
+      "war",
+      "bin",
+      "sei",
+      "wäre",
+      "werde"
+     ],
+     "a": 0,
+     "e": "Geçmişteki durum sein'in Präteritum'u ile anlatılır: ich war.",
+     "l": 1
+    },
+    {
+     "q": "Mein Sohn ist erst drei Jahre alt; er ---- noch nicht lesen.",
+     "o": [
+      "darf",
+      "soll",
+      "mag",
+      "muss",
+      "kann"
+     ],
+     "a": 4,
+     "e": "Yetenek (bir şeyi yapabilmek) können ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "Der Täter ist gestern verhaftet ----.",
+     "o": [
+      "werden",
+      "geworden",
+      "gewesen",
+      "wurde",
+      "worden"
+     ],
+     "a": 4,
+     "e": "Edilgen Perfekt: sein + Partizip II + worden (geworden değil).",
+     "l": 3
+    },
+    {
+     "q": "In Deutschland ---- viel Bier getrunken.",
+     "o": [
+      "haben",
+      "worden",
+      "hat",
+      "werden",
+      "wird"
+     ],
+     "a": 4,
+     "e": "Edilgen Präsens: werden + Partizip II; özne yok, fiil 3. tekil: es wird getrunken.",
+     "l": 2
+    },
+    {
+     "q": "Wenn du mich angerufen ----, hätte ich dich abgeholt.",
+     "o": [
+      "wärst",
+      "hast",
+      "hättest",
+      "hattest",
+      "würdest"
+     ],
+     "a": 2,
+     "e": "Geçmişe yönelik gerçek dışı şart Konjunktiv II Plusquamperfekt ister: hättest angerufen.",
+     "l": 3
+    },
+    {
+     "q": "Ich wünschte, ich ---- mehr Zeit für meine Familie.",
+     "o": [
+      "habe",
+      "hätte",
+      "hatte",
+      "wäre",
+      "werde"
+     ],
+     "a": 1,
+     "e": "Gerçekleşmemiş dilek Konjunktiv II ile anlatılır: ich hätte.",
+     "l": 2
+    },
+    {
+     "q": "Ich muss ---- beeilen, sonst verpasse ich den Zug.",
+     "o": [
+      "sich",
+      "mir",
+      "uns",
+      "mich",
+      "dich"
+     ],
+     "a": 3,
+     "e": "sich beeilen dönüşlü fiildir; ich için zamir 'mich' olur.",
+     "l": 1
+    },
+    {
+     "q": "Ich wasche ---- die Hände.",
+     "o": [
+      "mein",
+      "mir",
+      "meine",
+      "mich",
+      "sich"
+     ],
+     "a": 1,
+     "e": "Cümlede ayrıca Akkusativ nesne (die Hände) olduğundan dönüşlü zamir Dativ olur: mir.",
+     "l": 3
+    },
+    {
+     "q": "Wann ---- der Film an?",
+     "o": [
+      "fängt",
+      "anfangen",
+      "anfängt",
+      "fangt",
+      "angefangen"
+     ],
+     "a": 0,
+     "e": "anfangen ayrılabilen fiildir; ana cümlede çekimli kısım ikinci sırada, an sonda: fängt ... an.",
+     "l": 1
+    },
+    {
+     "q": "Hast du dein Zimmer schon ----?",
+     "o": [
+      "aufgeräumt",
+      "räumtauf",
+      "aufgeräumen",
+      "aufräumt",
+      "geaufräumt"
+     ],
+     "a": 0,
+     "e": "Ayrılabilen fiilde ge- önek ile kök arasına girer: aufgeräumt.",
+     "l": 2
+    },
+    {
+     "q": "Ich habe das Wort nicht ----.",
+     "o": [
+      "versteht",
+      "verstanden",
+      "verstand",
+      "verstehen",
+      "geverstanden"
+     ],
+     "a": 1,
+     "e": "ver- ayrılmayan önektir, Partizip II ge- almaz: verstanden.",
+     "l": 1
+    },
+    {
+     "q": "Morgen ---- es wahrscheinlich regnen.",
+     "o": [
+      "werden",
+      "wird",
+      "ist",
+      "wurde",
+      "hat"
+     ],
+     "a": 1,
+     "e": "Futur I: werden + mastar; özne es → wird.",
+     "l": 1
+    },
+    {
+     "q": "Es ist schwer, eine neue Sprache ----.",
+     "o": [
+      "lernen",
+      "gelernt",
+      "zu lernen",
+      "zu gelernt",
+      "lernt"
+     ],
+     "a": 2,
+     "e": "'Es ist schwer' gibi ifadelerden sonra zu + mastar gelir.",
+     "l": 2
+    },
+    {
+     "q": "Ich möchte heute Abend ins Kino ----.",
+     "o": [
+      "gehen",
+      "ging",
+      "gegangen",
+      "geht",
+      "zu gehen"
+     ],
+     "a": 0,
+     "e": "Kip fiillerinden (möchte) sonra mastar zu'suz gelir.",
+     "l": 1
+    },
+    {
+     "q": "Sie denkt oft ---- ihre Kindheit.",
+     "o": [
+      "für",
+      "über",
+      "an",
+      "von",
+      "auf"
+     ],
+     "a": 2,
+     "e": "Birini/bir şeyi düşünmek, anmak: denken an + Akkusativ.",
+     "l": 2
+    },
+    {
+     "q": "Er hat sich sehr ---- seinen Chef geärgert.",
+     "o": [
+      "mit",
+      "auf",
+      "über",
+      "für",
+      "an"
+     ],
+     "a": 2,
+     "e": "sich ärgern über + Akkusativ: birine/bir şeye kızmak.",
+     "l": 2
+    },
+    {
+     "q": "Ich bin ---- meinem neuen Job sehr zufrieden.",
+     "o": [
+      "für",
+      "an",
+      "über",
+      "mit",
+      "von"
+     ],
+     "a": 3,
+     "e": "zufrieden sein mit + Dativ kalıbıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bevor wir ins Kino gingen, ---- wir zu Abend gegessen.",
+     "o": [
+      "würden",
+      "hatten",
+      "waren",
+      "haben",
+      "sind"
+     ],
+     "a": 1,
+     "e": "Geçmişteki bir olaydan önce olan iş Plusquamperfekt ile anlatılır; essen haben alır: hatten gegessen.",
+     "l": 2
+    },
+    {
+     "q": "Ich kann das nicht selbst; deshalb ---- ich mein Auto in der Werkstatt reparieren.",
+     "o": [
+      "gebe",
+      "habe",
+      "mache",
+      "lasse",
+      "bin"
+     ],
+     "a": 3,
+     "e": "Bir işi başkasına yaptırmak lassen + mastar ile anlatılır.",
+     "l": 2
+    },
+    {
+     "q": "---- bitte das Fenster zu! (du)",
+     "o": [
+      "Mach",
+      "Machst",
+      "Macht",
+      "Machen",
+      "Gemacht"
+     ],
+     "a": 0,
+     "e": "du için emir kipi şahıs eki almaz: Mach(e) das Fenster zu!",
+     "l": 1
+    },
+    {
+     "q": "---- das Buch bis morgen! (du, lesen)",
+     "o": [
+      "Les",
+      "Gelesen",
+      "Las",
+      "Liest",
+      "Lies"
+     ],
+     "a": 4,
+     "e": "e → ie ünlü değişimi olan fiillerde du emri de değişir: lesen → lies!",
+     "l": 2
+    },
+    {
+     "q": "Gestern ---- er einen langen Brief an seine Mutter.",
+     "o": [
+      "schreibt",
+      "schrieben",
+      "geschrieben",
+      "schreibte",
+      "schrieb"
+     ],
+     "a": 4,
+     "e": "schreiben düzensiz fiildir; Präteritum'u schrieb olur.",
+     "l": 2
+    },
+    {
+     "q": "Das Buch wurde ---- einem bekannten Autor geschrieben.",
+     "o": [
+      "bei",
+      "mit",
+      "durch",
+      "von",
+      "aus"
+     ],
+     "a": 3,
+     "e": "Edilgen cümlede eylemi yapan kişi 'von' + Dativ ile verilir.",
+     "l": 2
     }
    ]
   },
@@ -384,6 +1066,22 @@
     {
      "f": "obwohl ile trotzdem farkı?",
      "b": "obwohl yan cümle bağlacı; trotzdem ana cümlede zarf (fiil hemen ardından)."
+    },
+    {
+     "f": "dass ile ob farkı nedir?",
+     "b": "dass: '-dığını' (bilgi); ob: '-ip -madığını' (evet/hayır belirsizliği)."
+    },
+    {
+     "f": "um ... zu ile damit farkı?",
+     "b": "İki cümlenin öznesi aynıysa um ... zu, farklıysa damit kullanılır."
+    },
+    {
+     "f": "Je ..., desto ... ne anlatır?",
+     "b": "'-dıkça o kadar': Je mehr man liest, desto mehr weiß man."
+    },
+    {
+     "f": "deshalb / deswegen'den sonra kelime sırası nasıldır?",
+     "b": "Ana cümle zarfıdır; çekimli fiil hemen ardından gelir: deshalb bin ich ..."
     }
    ],
    "questions": [
@@ -509,6 +1207,331 @@
      ],
      "a": 0,
      "e": "obwohl = -e rağmen; keine Ergebnisse = sonuç yok.",
+     "l": 3
+    },
+    {
+     "q": "---- ich in Deutschland studieren möchte, lerne ich Deutsch.",
+     "o": [
+      "Da",
+      "Deshalb",
+      "Denn",
+      "Trotzdem",
+      "Obwohl"
+     ],
+     "a": 0,
+     "e": "Sebep bildiren yan cümle 'da' ile başlar; denn ve deshalb yan cümle kuramaz.",
+     "l": 2
+    },
+    {
+     "q": "Ich war sehr müde, ---- bin ich früh ins Bett gegangen.",
+     "o": [
+      "obwohl",
+      "deshalb",
+      "dass",
+      "denn",
+      "weil"
+     ],
+     "a": 1,
+     "e": "deshalb ana cümle zarfıdır, ardından fiil gelir (deshalb bin ich).",
+     "l": 2
+    },
+    {
+     "q": "Er geht heute nicht zur Arbeit, ---- er ist krank.",
+     "o": [
+      "deshalb",
+      "weil",
+      "damit",
+      "denn",
+      "obwohl"
+     ],
+     "a": 3,
+     "e": "denn ana cümle bağlar, fiil ikinci sırada kalır: denn er ist krank.",
+     "l": 2
+    },
+    {
+     "q": "Ich hoffe, ---- du bald wieder gesund wirst.",
+     "o": [
+      "ob",
+      "damit",
+      "wenn",
+      "weil",
+      "dass"
+     ],
+     "a": 4,
+     "e": "Umut/düşünce içeriği 'dass' ile verilir.",
+     "l": 1
+    },
+    {
+     "q": "Immer ---- ich ihn besuche, kocht er für mich.",
+     "o": [
+      "wann",
+      "dass",
+      "wenn",
+      "als",
+      "ob"
+     ],
+     "a": 2,
+     "e": "Tekrarlanan durumlarda (her seferinde) 'wenn' kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Kannst du mir sagen, ---- der Zug abfährt?",
+     "o": [
+      "als",
+      "was",
+      "wenn",
+      "wann",
+      "dass"
+     ],
+     "a": 3,
+     "e": "Dolaylı soruda zaman sorulduğunda soru sözcüğü 'wann' kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "---- mehr du lernst, ---- bessere Noten bekommst du.",
+     "o": [
+      "Wenn / dann",
+      "Je / desto",
+      "So / wie",
+      "Ob / oder",
+      "Als / so"
+     ],
+     "a": 1,
+     "e": "'-dıkça o kadar' anlamı je ... desto ile kurulur.",
+     "l": 2
+    },
+    {
+     "q": "Er spricht nicht nur Englisch, ---- auch Französisch.",
+     "o": [
+      "sondern",
+      "denn",
+      "aber",
+      "oder",
+      "und"
+     ],
+     "a": 0,
+     "e": "nicht nur ... sondern auch: sadece ... değil, ... de.",
+     "l": 1
+    },
+    {
+     "q": "Ich trinke ---- Kaffee ---- Tee; ich mag nur Wasser.",
+     "o": [
+      "entweder / oder",
+      "weder / noch",
+      "nicht nur / sondern auch",
+      "zwar / aber",
+      "sowohl / als auch"
+     ],
+     "a": 1,
+     "e": "İkisini de reddetmek weder ... noch (ne ... ne) ile anlatılır.",
+     "l": 2
+    },
+    {
+     "q": "Der Film, ---- wir gestern gesehen haben, war spannend.",
+     "o": [
+      "dem",
+      "der",
+      "den",
+      "die",
+      "dessen"
+     ],
+     "a": 2,
+     "e": "İlgi zamiri yan cümlede sehen'in nesnesidir; Film eril → den.",
+     "l": 2
+    },
+    {
+     "q": "Die Frau, ---- Auto gestohlen wurde, ging zur Polizei.",
+     "o": [
+      "der",
+      "deren",
+      "die",
+      "dessen",
+      "denen"
+     ],
+     "a": 1,
+     "e": "Sahiplik bildiren ilgi zamiri dişil öncülde 'deren' olur.",
+     "l": 3
+    },
+    {
+     "q": "Die Studenten, ---- ich geholfen habe, haben die Prüfung bestanden.",
+     "o": [
+      "denen",
+      "dem",
+      "den",
+      "deren",
+      "die"
+     ],
+     "a": 0,
+     "e": "helfen Dativ ister; çoğul Dativ ilgi zamiri 'denen'dir.",
+     "l": 3
+    },
+    {
+     "q": "Das ist die Stadt, in ---- ich geboren bin.",
+     "o": [
+      "dem",
+      "den",
+      "deren",
+      "die",
+      "der"
+     ],
+     "a": 4,
+     "e": "in burada yer (Wo?) bildirir → Dativ; Stadt dişil → in der.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisinin kelime dizilişi doğrudur?",
+     "o": [
+      "Gestern bin ich gegangen ins Kino.",
+      "Gestern ich ins Kino gegangen bin.",
+      "Ich gestern bin ins Kino gegangen.",
+      "Gestern ich bin ins Kino gegangen.",
+      "Gestern bin ich ins Kino gegangen."
+     ],
+     "a": 4,
+     "e": "Ana cümlede çekimli fiil ikinci sırada, Partizip II sonda yer alır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi dil bilgisi bakımından doğrudur?",
+     "o": [
+      "Ich weiß, dass er heute nicht kommen kann.",
+      "Ich weiß, dass er heute kann nicht kommen.",
+      "Ich weiß, dass kann er heute nicht kommen.",
+      "Ich weiß, dass er heute nicht kann kommen.",
+      "Ich weiß, dass er kann heute nicht kommen."
+     ],
+     "a": 0,
+     "e": "Yan cümlede çekimli fiil (kann) en sona, mastarın arkasına gelir.",
+     "l": 3
+    },
+    {
+     "q": "Ich gehe in die Bibliothek, ---- in Ruhe zu lernen.",
+     "o": [
+      "dass",
+      "ob",
+      "um",
+      "damit",
+      "weil"
+     ],
+     "a": 2,
+     "e": "Amaç bildiren zu'lu mastar yapısı um ... zu ile kurulur.",
+     "l": 2
+    },
+    {
+     "q": "Er verließ den Raum, ---- ein Wort zu sagen.",
+     "o": [
+      "damit",
+      "dass",
+      "weil",
+      "ohne",
+      "um"
+     ],
+     "a": 3,
+     "e": "'-meden' anlamı ohne ... zu ile verilir.",
+     "l": 2
+    },
+    {
+     "q": "Warte bitte hier, ---- ich zurückkomme.",
+     "o": [
+      "bevor",
+      "seit",
+      "nachdem",
+      "während",
+      "bis"
+     ],
+     "a": 4,
+     "e": "'-e kadar' anlamındaki yan cümle bağlacı 'bis'tir.",
+     "l": 2
+    },
+    {
+     "q": "Das Gegenteil von „schwierig“ ist ----.",
+     "o": [
+      "falsch",
+      "schwer",
+      "einfach",
+      "langsam",
+      "teuer"
+     ],
+     "a": 2,
+     "e": "schwierig 'zor' demektir; zıttı einfach 'kolay'dır.",
+     "l": 1
+    },
+    {
+     "q": "„Die Umwelt“ kelimesinin Türkçesi hangisidir?",
+     "o": [
+      "ekonomi",
+      "sağlık",
+      "çevre",
+      "toplum",
+      "bilim"
+     ],
+     "a": 2,
+     "e": "die Umwelt 'çevre' anlamına gelir.",
+     "l": 1
+    },
+    {
+     "q": "„Gleichzeitig“ kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "örneğin",
+      "aynı zamanda",
+      "bu nedenle",
+      "sonunda",
+      "buna rağmen"
+     ],
+     "a": 1,
+     "e": "gleich (aynı) + Zeit (zaman): aynı zamanda.",
+     "l": 1
+    },
+    {
+     "q": "„beginnen“ fiilinin eş anlamlısı hangisidir?",
+     "o": [
+      "beenden",
+      "verlassen",
+      "aufhören",
+      "bleiben",
+      "anfangen"
+     ],
+     "a": 4,
+     "e": "beginnen ve anfangen 'başlamak' demektir.",
+     "l": 1
+    },
+    {
+     "q": "„Je älter man wird, desto mehr schätzt man die Zeit.“ cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yaşlı insanlar zamanı iyi kullanamaz.",
+      "İnsan yaşlandığında zamanı daha az önemser.",
+      "İnsan zamanın değerini bilirse yaşlanmaz.",
+      "İnsan yaşlandıkça zamanın değerini daha çok bilir.",
+      "Zaman geçtikçe insanlar daha az değer görür."
+     ],
+     "a": 3,
+     "e": "je ... desto '-dıkça daha' anlamı verir; schätzen 'değer vermek'tir.",
+     "l": 2
+    },
+    {
+     "q": "„Hava çok soğuk olduğu için dışarı çıkmadık.“ cümlesinin en uygun Almanca karşılığı hangisidir?",
+     "o": [
+      "Es war sehr kalt, trotzdem sind wir nicht hinausgegangen.",
+      "Weil es sehr kalt war, sind wir hinausgegangen.",
+      "Wenn es sehr kalt ist, gehen wir nicht hinaus.",
+      "Weil es sehr kalt war, sind wir nicht hinausgegangen.",
+      "Obwohl es sehr kalt war, sind wir hinausgegangen."
+     ],
+     "a": 3,
+     "e": "'-dığı için' sebep bildirir (weil); fiil olumsuzdur (nicht hinausgegangen).",
+     "l": 3
+    },
+    {
+     "q": "Viele Menschen arbeiten heute von zu Hause aus. ---- sparen sie Zeit, ---- fehlt ihnen oft der Kontakt zu Kollegen. Boşluklara hangisi gelmelidir?",
+     "o": [
+      "Einerseits / andererseits",
+      "Sowohl / als auch",
+      "Entweder / oder",
+      "Je / desto",
+      "Weder / noch"
+     ],
+     "a": 0,
+     "e": "Bir durumun iki farklı yönü einerseits ... andererseits (bir yandan ... öte yandan) ile verilir.",
      "l": 3
     }
    ]

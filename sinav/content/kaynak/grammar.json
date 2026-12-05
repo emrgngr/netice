@@ -40,6 +40,22 @@
      "id": "h_gr_2",
      "f": "\"… ago\" hangi zamanla kullanılır?",
      "b": "Past Simple."
+    },
+    {
+     "f": "\"It is the first time ...\" kalıbından sonra hangi zaman gelir?",
+     "b": "Present Perfect: It is the first time I have seen it."
+    },
+    {
+     "f": "\"By the time + Past Simple\" yan cümlesinde ana cümle genellikle hangi zamandadır?",
+     "b": "Past Perfect (had + V3)."
+    },
+    {
+     "f": "\"This time tomorrow / At this time next week\" hangi zamanı ister?",
+     "b": "Future Continuous (will be + V-ing)."
+    },
+    {
+     "f": "Bilimsel gerçekler, tarifeler ve alışkanlıklar hangi zamanla anlatılır?",
+     "b": "Simple Present."
     }
    ],
    "questions": [
@@ -168,6 +184,319 @@
      ],
      "a": 0,
      "e": "'since' ile bugüne uzanan değişim: Present Perfect."
+    },
+    {
+     "q": "I ---- my keys; I can't find them anywhere.",
+     "o": [
+      "lose",
+      "have lost",
+      "was losing",
+      "will have lost",
+      "am losing"
+     ],
+     "a": 1,
+     "e": "Geçmişte olan ama etkisi şimdi süren (anahtarlar hâlâ kayıp) eylem Present Perfect ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "Look! The children ---- in the garden.",
+     "o": [
+      "are playing",
+      "play",
+      "have played",
+      "played",
+      "had played"
+     ],
+     "a": 0,
+     "e": "'Look!' şu anda gerçekleşen eylemi gösterir; Present Continuous gerekir.",
+     "l": 1
+    },
+    {
+     "q": "She usually ---- to work by bus, but today she is driving.",
+     "o": [
+      "is going",
+      "has gone",
+      "went",
+      "had gone",
+      "goes"
+     ],
+     "a": 4,
+     "e": "'usually' alışkanlık bildirir; alışkanlıklar Simple Present ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "We ---- dinner when the power suddenly went out.",
+     "o": [
+      "have had",
+      "are having",
+      "will have",
+      "were having",
+      "have been having"
+     ],
+     "a": 3,
+     "e": "Geçmişte süren bir eylem (Past Continuous) kısa bir eylemle (Past Simple) kesilmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Marie Curie ---- the Nobel Prize twice, in 1903 and 1911.",
+     "o": [
+      "has won",
+      "had won",
+      "won",
+      "has been winning",
+      "wins"
+     ],
+     "a": 2,
+     "e": "Belirli geçmiş tarihler (1903, 1911) ve yaşamını tamamlamış bir kişi → Past Simple.",
+     "l": 1
+    },
+    {
+     "q": "Until the 1950s, very few households in Europe ---- a television set.",
+     "o": [
+      "have owned",
+      "will own",
+      "own",
+      "owned",
+      "are owning"
+     ],
+     "a": 3,
+     "e": "'Until the 1950s' geçmişte bitmiş bir dönemi anlatır; Past Simple uygundur."
+    },
+    {
+     "q": "Global average temperatures ---- by about 1.1°C since the pre-industrial period.",
+     "o": [
+      "rose",
+      "had risen",
+      "will rise",
+      "are rising",
+      "have risen"
+     ],
+     "a": 4,
+     "e": "'since' ile bugüne uzanan değişim Present Perfect ister."
+    },
+    {
+     "q": "By the end of this decade, engineers ---- the tunnel connecting the two continents.",
+     "o": [
+      "have completed",
+      "will have completed",
+      "had completed",
+      "are completing",
+      "completed"
+     ],
+     "a": 1,
+     "e": "'By + gelecekteki zaman' o zamana kadar bitmiş olacak eylemi gösterir: Future Perfect."
+    },
+    {
+     "q": "When I arrived at the station, the train ----, so I had to wait an hour for the next one.",
+     "o": [
+      "has already left",
+      "already leaves",
+      "had already left",
+      "will have left",
+      "is leaving"
+     ],
+     "a": 2,
+     "e": "Geçmişteki bir andan (arrived) daha önce bitmiş eylem Past Perfect ile anlatılır."
+    },
+    {
+     "q": "Researchers ---- the effects of the drug for three years before they published any results.",
+     "o": [
+      "had been studying",
+      "have been studying",
+      "are studying",
+      "will study",
+      "study"
+     ],
+     "a": 0,
+     "e": "Geçmişteki bir eylemden (published) önce bir süre devam etmiş eylem: Past Perfect Continuous."
+    },
+    {
+     "q": "So far this year, the museum ---- over two million visitors.",
+     "o": [
+      "attracted",
+      "has attracted",
+      "had attracted",
+      "attracts",
+      "will attract"
+     ],
+     "a": 1,
+     "e": "'So far' bugüne kadarki sonucu bildirir; Present Perfect gerekir."
+    },
+    {
+     "q": "The number of internet users ---- dramatically since 2000, and experts predict that it ---- even further in the coming years.",
+     "o": [
+      "has increased / will grow",
+      "increased / grew",
+      "had increased / has grown",
+      "increases / had grown",
+      "is increasing / grew"
+     ],
+     "a": 0,
+     "e": "'since 2000' → Present Perfect; 'in the coming years' gelecek bildirir → will."
+    },
+    {
+     "q": "Hardly anyone ---- of the disease until it ---- in several countries at once.",
+     "o": [
+      "has heard / has broken out",
+      "hears / will break out",
+      "will hear / broke out",
+      "had been hearing / is breaking out",
+      "had heard / broke out"
+     ],
+     "a": 4,
+     "e": "Salgının başlamasından (Past Simple) önceki durum Past Perfect ile anlatılır.",
+     "l": 3
+    },
+    {
+     "q": "It is the first time I ---- such a beautiful sunset.",
+     "o": [
+      "saw",
+      "had seen",
+      "am seeing",
+      "have seen",
+      "see"
+     ],
+     "a": 3,
+     "e": "'It is the first time' kalıbından sonra Present Perfect kullanılır."
+    },
+    {
+     "q": "Ever since the factory ----, residents ---- about the noise.",
+     "o": [
+      "has opened / complained",
+      "had opened / complain",
+      "opened / have been complaining",
+      "opens / had complained",
+      "was opening / will complain"
+     ],
+     "a": 2,
+     "e": "'Ever since + Past Simple' başlangıç noktasıdır; ana cümlede bugüne süren eylem Present Perfect Continuous olur.",
+     "l": 3
+    },
+    {
+     "q": "Throughout the 19th century, coal ---- the main source of energy for industry.",
+     "o": [
+      "has been",
+      "is",
+      "will have been",
+      "was",
+      "has been being"
+     ],
+     "a": 3,
+     "e": "19. yüzyıl bitmiş bir dönemdir; Past Simple kullanılır."
+    },
+    {
+     "q": "In recent years, scientists ---- that the oceans absorb much of the excess heat caused by greenhouse gases.",
+     "o": [
+      "had discovered",
+      "discover",
+      "will discover",
+      "were discovering",
+      "have discovered"
+     ],
+     "a": 4,
+     "e": "'In recent years' bugüne uzanan dönem bildirir; Present Perfect uygundur."
+    },
+    {
+     "q": "By the time the vaccine ----, the virus ---- to over fifty countries.",
+     "o": [
+      "has been developed / spreads",
+      "is developed / has spread",
+      "was developed / had spread",
+      "will be developed / spread",
+      "was developing / will have spread"
+     ],
+     "a": 2,
+     "e": "'By the time + Past Simple' yan cümlesi; ana cümlede daha önce tamamlanan eylem Past Perfect olur.",
+     "l": 3
+    },
+    {
+     "q": "I ---- this book for two weeks, but I still haven't finished it.",
+     "o": [
+      "have been reading",
+      "read",
+      "had read",
+      "will read",
+      "was reading"
+     ],
+     "a": 0,
+     "e": "İki haftadır süren ve hâlâ biten bir eylem: Present Perfect Continuous."
+    },
+    {
+     "q": "The Earth ---- around the Sun once every 365.25 days or so.",
+     "o": [
+      "is revolving",
+      "revolves",
+      "revolved",
+      "has revolved",
+      "had revolved"
+     ],
+     "a": 1,
+     "e": "Bilimsel genel gerçekler Simple Present ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "At this time tomorrow, the delegates ---- the new trade agreement in Geneva.",
+     "o": [
+      "discussed",
+      "have discussed",
+      "had discussed",
+      "will be discussing",
+      "were discussing"
+     ],
+     "a": 3,
+     "e": "'At this time tomorrow' gelecekte belirli bir anda sürecek eylemi gösterir: Future Continuous."
+    },
+    {
+     "q": "Over the past few decades, life expectancy in most countries ----, largely because medical care ---- more accessible.",
+     "o": [
+      "had increased / becomes",
+      "increases / will become",
+      "has increased / has become",
+      "will increase / had become",
+      "was increasing / becomes"
+     ],
+     "a": 2,
+     "e": "'Over the past few decades' bugüne uzanır; iki eylem de Present Perfect olmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Archaeologists ---- the site for months before they finally ---- the entrance to the tomb.",
+     "o": [
+      "have excavated / discover",
+      "were excavated / had discovered",
+      "excavate / have discovered",
+      "will excavate / were discovering",
+      "had been excavating / discovered"
+     ],
+     "a": 4,
+     "e": "Geçmişteki keşiften (Past Simple) önce aylarca süren kazı Past Perfect Continuous ile anlatılır.",
+     "l": 3
+    },
+    {
+     "q": "The company's profits ---- steadily until the economic crisis ---- in 2008.",
+     "o": [
+      "had grown / began",
+      "have grown / has begun",
+      "grow / will begin",
+      "will have grown / begins",
+      "are growing / had begun"
+     ],
+     "a": 0,
+     "e": "2008 belirli geçmiş tarih → Past Simple; ondan önceki süreç → Past Perfect.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye ---- a member of NATO since 1952.",
+     "o": [
+      "was",
+      "has been",
+      "is",
+      "had been",
+      "will be"
+     ],
+     "a": 1,
+     "e": "'since 1952' ile bugün de süren üyelik Present Perfect ister.",
+     "l": 1
     }
    ]
   },
@@ -213,6 +542,22 @@
     {
      "f": "should have done ne anlatır?",
      "b": "Yapmalıydın ama yapmadın (eleştiri/pişmanlık)."
+    },
+    {
+     "f": "Geçmişe yönelik kesin olumlu çıkarım (\"kesin yapmıştır\") nasıl ifade edilir?",
+     "b": "must have + V3."
+    },
+    {
+     "f": "\"needn't have done\" ile \"didn't need to do\" farkı nedir?",
+     "b": "needn't have done: yapıldı ama gereksizdi; didn't need to: gerek yoktu (genelde yapılmadı)."
+    },
+    {
+     "f": "Geçmişte belirli bir durumda başarılan tek eylem için hangisi kullanılır: could mi, was able to mu?",
+     "b": "was able to / managed to."
+    },
+    {
+     "f": "\"mustn't\" ile \"don't have to\" farkı nedir?",
+     "b": "mustn't: yasak; don't have to: zorunlu değil."
     }
    ],
    "questions": [
@@ -338,6 +683,318 @@
      "a": 0,
      "e": "had better + yalın fiil.",
      "l": 1
+    },
+    {
+     "q": "You ---- smoke here; this is a hospital.",
+     "o": [
+      "mustn't",
+      "don't have to",
+      "needn't",
+      "might",
+      "could"
+     ],
+     "a": 0,
+     "e": "Hastanede sigara içmek yasaktır; yasak 'mustn't' ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "Tomorrow is a holiday, so we ---- get up early.",
+     "o": [
+      "mustn't",
+      "couldn't",
+      "had better",
+      "must",
+      "don't have to"
+     ],
+     "a": 4,
+     "e": "Tatil olduğu için erken kalkmak zorunlu değildir: don't have to.",
+     "l": 1
+    },
+    {
+     "q": "---- I open the window? It's very hot in here.",
+     "o": [
+      "Have",
+      "Ought",
+      "Had",
+      "Shall",
+      "Need to"
+     ],
+     "a": 3,
+     "e": "Birine yardım/öneri sunarken 'Shall I ...?' kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Ali isn't answering his phone. He ---- be in a meeting.",
+     "o": [
+      "ought to have",
+      "might",
+      "needn't",
+      "had to",
+      "would rather"
+     ],
+     "a": 1,
+     "e": "Şu ana dair tahmin (olasılık) 'might' ile yapılır.",
+     "l": 1
+    },
+    {
+     "q": "The old bridge ---- collapsed at any moment; luckily, engineers closed it in time.",
+     "o": [
+      "must have",
+      "should have",
+      "could have",
+      "needn't have",
+      "would rather have"
+     ],
+     "a": 2,
+     "e": "Geçmişte olabilecek ama olmamış bir ihtimal 'could have + V3' ile anlatılır.",
+     "l": 3
+    },
+    {
+     "q": "When she was young, she ---- walk five kilometres to school every day.",
+     "o": [
+      "must",
+      "had to",
+      "has to",
+      "should have",
+      "may"
+     ],
+     "a": 1,
+     "e": "Geçmişteki zorunluluk 'had to' ile anlatılır; 'must'ın geçmiş biçimi yoktur.",
+     "l": 1
+    },
+    {
+     "q": "The lights are off and nobody answers the door. They ---- out.",
+     "o": [
+      "should have gone",
+      "needn't have gone",
+      "must have gone",
+      "would have gone",
+      "can have gone"
+     ],
+     "a": 2,
+     "e": "Kanıta dayanan, geçmişe yönelik kesin çıkarım: must have + V3."
+    },
+    {
+     "q": "Drivers ---- slow down near schools to protect children.",
+     "o": [
+      "ought",
+      "would rather",
+      "need",
+      "used to",
+      "ought to"
+     ],
+     "a": 4,
+     "e": "'ought to' tavsiye/görev bildirir ve 'to' ile kullanılır."
+    },
+    {
+     "q": "I ---- stay at home tonight than go to that noisy party.",
+     "o": [
+      "would rather",
+      "had better",
+      "should",
+      "must",
+      "prefer"
+     ],
+     "a": 0,
+     "e": "'than' ile tercih bildiren kalıp: would rather + V1 + than + V1."
+    },
+    {
+     "q": "Contracts ---- be signed by both parties to be legally valid.",
+     "o": [
+      "needn't",
+      "might not",
+      "would rather",
+      "must",
+      "can't have"
+     ],
+     "a": 3,
+     "e": "Yasal geçerlilik için zorunluluk 'must' ile anlatılır."
+    },
+    {
+     "q": "She ---- speak three languages fluently by the age of ten.",
+     "o": [
+      "can",
+      "is able to",
+      "must have",
+      "should",
+      "was able to"
+     ],
+     "a": 4,
+     "e": "Geçmişteki yetenek: was able to; 'by the age of ten' geçmişi gösterir."
+    },
+    {
+     "q": "He ---- been at the party last night; I was with him at the hospital all evening.",
+     "o": [
+      "can't have",
+      "must have",
+      "should have",
+      "may have",
+      "needn't have"
+     ],
+     "a": 0,
+     "e": "Geçmişe yönelik kesin olumsuz çıkarım 'can't have + V3' ile yapılır."
+    },
+    {
+     "q": "We ---- leave now, or we'll miss the last train.",
+     "o": [
+      "would rather",
+      "needn't",
+      "had better",
+      "might have",
+      "used to"
+     ],
+     "a": 2,
+     "e": "Uyarı içeren güçlü tavsiye: had better + V1."
+    },
+    {
+     "q": "Before the invention of the compass, sailors ---- navigate by the stars.",
+     "o": [
+      "must",
+      "needn't",
+      "would rather",
+      "had to",
+      "ought to have"
+     ],
+     "a": 3,
+     "e": "Geçmişte başka seçenek yokken zorunlu olunan eylem 'had to' ile anlatılır."
+    },
+    {
+     "q": "The results ---- be accurate, but we should check them again to be sure.",
+     "o": [
+      "must have",
+      "may",
+      "needn't",
+      "had to",
+      "ought"
+     ],
+     "a": 1,
+     "e": "Emin olunmayan olasılık 'may' ile bildirilir; tekrar kontrol ihtiyacı bunu gösterir."
+    },
+    {
+     "q": "If you felt ill, you ---- have called a doctor instead of coming to work.",
+     "o": [
+      "must",
+      "can't",
+      "need",
+      "should",
+      "would rather"
+     ],
+     "a": 3,
+     "e": "Geçmişte yapılması gereken ama yapılmayan eylem için eleştiri: should have + V3."
+    },
+    {
+     "q": "It's Monday morning, and Professor Ak always teaches then, so she ---- be in her office now.",
+     "o": [
+      "must",
+      "has to",
+      "should",
+      "needs to",
+      "can't"
+     ],
+     "a": 4,
+     "e": "Ders verdiği bilindiğinden ofiste olması imkânsızdır: can't."
+    },
+    {
+     "q": "Only registered members ---- borrow books from this library.",
+     "o": [
+      "are supposed not",
+      "have",
+      "are allowed to",
+      "must not",
+      "needn't to"
+     ],
+     "a": 2,
+     "e": "İzin bildiren yapı 'be allowed to + V1'dir."
+    },
+    {
+     "q": "Considering how tired he looked, he ---- all night.",
+     "o": [
+      "should have worked",
+      "must have been working",
+      "needn't have worked",
+      "would rather work",
+      "ought to work"
+     ],
+     "a": 1,
+     "e": "Yorgun görünmesine dayanan, geçmişte süren eyleme dair kesin çıkarım: must have been + V-ing.",
+     "l": 3
+    },
+    {
+     "q": "The ancient Egyptians ---- used simple ramps to move the huge stones, but historians are still not certain.",
+     "o": [
+      "may have",
+      "must have",
+      "can't have",
+      "should have",
+      "needn't have"
+     ],
+     "a": 0,
+     "e": "'not certain' ifadesi geçmişe dair olasılık bildirir: may have + V3.",
+     "l": 3
+    },
+    {
+     "q": "The patient ---- have died if the ambulance had arrived just a few minutes later.",
+     "o": [
+      "must",
+      "should",
+      "needn't",
+      "can't",
+      "might"
+     ],
+     "a": 4,
+     "e": "Gerçekleşmemiş geçmiş koşulun olası sonucu 'might have + V3' ile anlatılır.",
+     "l": 3
+    },
+    {
+     "q": "You ---- told me about the meeting; I had already heard about it from Ayşe.",
+     "o": [
+      "mustn't have",
+      "would rather have",
+      "had better have",
+      "needn't have",
+      "was able to have"
+     ],
+     "a": 3,
+     "e": "Yapılan ama gereksiz olan eylem: needn't have + V3.",
+     "l": 3
+    },
+    {
+     "q": "Students ---- use dictionaries during the exam; it is against the rules.",
+     "o": [
+      "don't have to",
+      "needn't",
+      "are not allowed to",
+      "would rather not",
+      "are able to"
+     ],
+     "a": 2,
+     "e": "Kurallara aykırı olduğu için yasak söz konusudur: are not allowed to."
+    },
+    {
+     "q": "Despite her injury, the athlete ---- finish the race and won a silver medal.",
+     "o": [
+      "can",
+      "was able to",
+      "must",
+      "should have",
+      "had better"
+     ],
+     "a": 1,
+     "e": "Geçmişte belirli bir durumda başarılan eylem 'was able to' ile anlatılır.",
+     "l": 3
+    },
+    {
+     "q": "There ---- be a mistake in the calculations; the total is far too high.",
+     "o": [
+      "must",
+      "needn't",
+      "can't",
+      "would rather",
+      "had better"
+     ],
+     "a": 0,
+     "e": "Toplamın çok yüksek olması güçlü bir çıkarıma işaret eder: must.",
+     "l": 1
     }
    ]
   },
@@ -383,6 +1040,22 @@
     {
      "f": "have something done?",
      "b": "Bir işi başkasına yaptırmak."
+    },
+    {
+     "f": "Edilgen (passive) yapının formülü nedir?",
+     "b": "be (zamana uygun) + V3."
+    },
+    {
+     "f": "\"make sb do\" yapısı edilgen olunca nasıl olur?",
+     "b": "be made to do (to geri gelir)."
+    },
+    {
+     "f": "\"It is said that he is rich.\" cümlesinin kişili edilgen hali?",
+     "b": "He is said to be rich."
+    },
+    {
+     "f": "\"Saçımı kestirdim.\" İngilizcede nasıl söylenir?",
+     "b": "I had/got my hair cut. (ettirgen yapı)"
     }
    ],
    "questions": [
@@ -507,6 +1180,319 @@
      ],
      "a": 0,
      "e": "by the time + geçmiş → Past Perfect; mektup teslim edilir (edilgen)."
+    },
+    {
+     "q": "The first bridge over the Bosphorus ---- in 1973.",
+     "o": [
+      "opened",
+      "was opened",
+      "has opened",
+      "is opened",
+      "had opened"
+     ],
+     "a": 1,
+     "e": "Köprü açılmıştır (eylemi yapan değil, etkilenen); belirli geçmiş tarih → was + V3.",
+     "l": 1
+    },
+    {
+     "q": "Millions of cars ---- in Japan every year.",
+     "o": [
+      "produce",
+      "are producing",
+      "have produced",
+      "produced",
+      "are produced"
+     ],
+     "a": 4,
+     "e": "Genel bir gerçek ve edilgen anlam: am/is/are + V3.",
+     "l": 1
+    },
+    {
+     "q": "The winners ---- tomorrow at the ceremony.",
+     "o": [
+      "will announce",
+      "announced",
+      "have announced",
+      "will be announced",
+      "are announcing"
+     ],
+     "a": 3,
+     "e": "Kazananlar açıklanır (edilgen); 'tomorrow' gelecek → will be + V3.",
+     "l": 1
+    },
+    {
+     "q": "Smoking ---- in all restaurants in the city since last year.",
+     "o": [
+      "banned",
+      "was banning",
+      "has been banned",
+      "bans",
+      "had banned"
+     ],
+     "a": 2,
+     "e": "'since last year' → Present Perfect; yasaklanan sigara olduğu için edilgen: has been banned."
+    },
+    {
+     "q": "The meeting room ---- when we arrived, so we had to wait outside.",
+     "o": [
+      "was being cleaned",
+      "was cleaning",
+      "has been cleaned",
+      "is cleaned",
+      "had cleaned"
+     ],
+     "a": 0,
+     "e": "Geçmişte süren edilgen eylem: was/were being + V3."
+    },
+    {
+     "q": "The suspect is reported ---- the country last week.",
+     "o": [
+      "to leave",
+      "leaving",
+      "to be left",
+      "having been left",
+      "to have left"
+     ],
+     "a": 4,
+     "e": "Ana fiilden (is reported) önce olmuş eylem için perfect infinitive: to have + V3.",
+     "l": 3
+    },
+    {
+     "q": "It ---- that more than 7,000 languages are spoken in the world today.",
+     "o": [
+      "is estimated",
+      "estimates",
+      "has estimated",
+      "was estimating",
+      "is estimating"
+     ],
+     "a": 0,
+     "e": "'It is estimated that ...' kişisiz edilgen kalıptır."
+    },
+    {
+     "q": "The students ---- to use their phones during the exam.",
+     "o": [
+      "did not allow",
+      "have not allowed",
+      "were not allowed",
+      "were not allowing",
+      "had not allowing"
+     ],
+     "a": 2,
+     "e": "Öğrencilere izin verilmedi: edilgen 'be allowed to'."
+    },
+    {
+     "q": "She got her hair ---- before the wedding.",
+     "o": [
+      "to cut",
+      "cutting",
+      "be cut",
+      "cut",
+      "cuts"
+     ],
+     "a": 3,
+     "e": "Ettirgen yapı: get/have + nesne + V3."
+    },
+    {
+     "q": "The novel ---- into more than forty languages so far.",
+     "o": [
+      "translated",
+      "has been translated",
+      "was translating",
+      "is translating",
+      "had translated"
+     ],
+     "a": 1,
+     "e": "'so far' → Present Perfect; roman çevrilir → has been + V3."
+    },
+    {
+     "q": "I don't like ---- what to do all the time.",
+     "o": [
+      "telling",
+      "to tell",
+      "been told",
+      "being told",
+      "be told"
+     ],
+     "a": 3,
+     "e": "'like' sonrası edilgen gerund: being + V3 (bana söylenmesi).",
+     "l": 3
+    },
+    {
+     "q": "The manager had the assistant ---- the report again.",
+     "o": [
+      "checked",
+      "to check",
+      "check",
+      "checking",
+      "be checked"
+     ],
+     "a": 2,
+     "e": "Etken ettirgen: have + kişi + yalın fiil.",
+     "l": 3
+    },
+    {
+     "q": "The ancient coins ---- by a farmer while he was ploughing his field.",
+     "o": [
+      "discovered",
+      "had discovered",
+      "were discovering",
+      "have discovered",
+      "were discovered"
+     ],
+     "a": 4,
+     "e": "Sikkeleri bulan çiftçidir (by a farmer) → geçmiş zaman edilgen: were + V3.",
+     "l": 1
+    },
+    {
+     "q": "All applications ---- by the end of this month.",
+     "o": [
+      "must be submitted",
+      "must submit",
+      "must have submitted",
+      "must be submitting",
+      "must submitted"
+     ],
+     "a": 0,
+     "e": "Modal edilgen: modal + be + V3."
+    },
+    {
+     "q": "The Hagia Sophia ---- as a church in the 6th century.",
+     "o": [
+      "built",
+      "was built",
+      "has been built",
+      "is built",
+      "had built"
+     ],
+     "a": 1,
+     "e": "Yapı inşa edilmiştir; belirli geçmiş dönem → was + V3.",
+     "l": 1
+    },
+    {
+     "q": "The new airport is expected ---- next year.",
+     "o": [
+      "to complete",
+      "to be completed",
+      "completing",
+      "to have completed",
+      "being completing"
+     ],
+     "a": 1,
+     "e": "Havalimanı tamamlanacaktır; gelecekteki edilgen eylem: to be + V3."
+    },
+    {
+     "q": "By the time the firefighters arrived, most of the paintings ---- from the burning gallery.",
+     "o": [
+      "have been rescued",
+      "were rescuing",
+      "had rescued",
+      "had been rescued",
+      "are rescued"
+     ],
+     "a": 3,
+     "e": "Geçmişteki bir andan önce tamamlanmış edilgen eylem: had been + V3."
+    },
+    {
+     "q": "The results of the survey ---- next week, after they ---- carefully.",
+     "o": [
+      "will publish / are analysing",
+      "are published / will analyse",
+      "will be published / have been analysed",
+      "were published / had analysed",
+      "have been published / will be analysed"
+     ],
+     "a": 2,
+     "e": "Gelecek → will be published; 'after' ile zaman yan cümlesinde will yerine Present Perfect gelir.",
+     "l": 3
+    },
+    {
+     "q": "Who ---- this beautiful mosque ---- by?",
+     "o": [
+      "did / design",
+      "has / designing",
+      "is / design",
+      "were / designing",
+      "was / designed"
+     ],
+     "a": 4,
+     "e": "'by' sonda olduğu için edilgen soru: Who was it designed by?"
+    },
+    {
+     "q": "The issue ---- at the next meeting.",
+     "o": [
+      "is going to be discussed",
+      "is going to discuss",
+      "has discussed",
+      "discussing",
+      "was discussing"
+     ],
+     "a": 0,
+     "e": "Konu tartışılacak: be going to be + V3.",
+     "l": 1
+    },
+    {
+     "q": "The old factory, which ---- for decades, is now being turned into a museum.",
+     "o": [
+      "has abandoned",
+      "is abandoning",
+      "abandons",
+      "has been abandoned",
+      "was abandoning"
+     ],
+     "a": 3,
+     "e": "Fabrika terk edilmiştir (edilgen) ve durum bugüne kadar sürmüştür: has been + V3.",
+     "l": 3
+    },
+    {
+     "q": "More research ---- before the drug can ---- to patients.",
+     "o": [
+      "needs to do / give",
+      "needs to be done / be given",
+      "need doing / to be given",
+      "is needed to do / giving",
+      "needs to be doing / be giving"
+     ],
+     "a": 1,
+     "e": "Araştırma yapılır, ilaç verilir; iki eylem de edilgen olmalı: needs to be done / can be given.",
+     "l": 3
+    },
+    {
+     "q": "Turkish ---- with the Latin alphabet since 1928.",
+     "o": [
+      "has been written",
+      "was written",
+      "is written",
+      "had written",
+      "writes"
+     ],
+     "a": 0,
+     "e": "'since 1928' → Present Perfect; dil yazılır → has been written."
+    },
+    {
+     "q": "The children were made ---- their rooms before going out.",
+     "o": [
+      "tidy",
+      "tidying",
+      "to tidy",
+      "tidied",
+      "to be tidied"
+     ],
+     "a": 2,
+     "e": "'make sb do' edilgen olunca 'to' geri gelir: be made to do.",
+     "l": 3
+    },
+    {
+     "q": "It is said that the castle ---- by a powerful king in the 12th century.",
+     "o": [
+      "has built",
+      "is built",
+      "built",
+      "was building",
+      "was built"
+     ],
+     "a": 4,
+     "e": "Kale 12. yüzyılda yapılmıştır: geçmiş zaman edilgen was + V3."
     }
    ]
   },
@@ -552,6 +1538,22 @@
     {
      "f": "in case ne demektir?",
      "b": "...ihtimaline karşı."
+    },
+    {
+     "f": "Type 3 koşul cümlesinin yapısı nedir?",
+     "b": "If + Past Perfect, would have + V3."
+    },
+    {
+     "f": "\"Were it not for\" ve \"Had it not been for\" ne anlama gelir?",
+     "b": "... olmasaydı (şimdi / geçmiş); \"but for\" ile eş anlamlı."
+    },
+    {
+     "f": "\"unless\" neyle eş anlamlıdır?",
+     "b": "if ... not (... -mezse)."
+    },
+    {
+     "f": "\"Only if\" cümle başına gelince ana cümlede ne olur?",
+     "b": "Ana cümle devrik olur: Only if ..., will they ..."
     }
    ],
    "questions": [
@@ -676,6 +1678,319 @@
      "a": 0,
      "e": "Type 0 (genel doğru): If + present, present.",
      "l": 1
+    },
+    {
+     "q": "If you heat ice, it ----.",
+     "o": [
+      "would melt",
+      "melts",
+      "melted",
+      "had melted",
+      "will have melted"
+     ],
+     "a": 1,
+     "e": "Değişmeyen bilimsel gerçek: Type 0 → If + present, present.",
+     "l": 1
+    },
+    {
+     "q": "What would you do if you ---- a million dollars?",
+     "o": [
+      "win",
+      "will win",
+      "won",
+      "had won",
+      "have won"
+     ],
+     "a": 2,
+     "e": "'would do' ile hayali şimdiki durum: Type 2 → If + Past Simple.",
+     "l": 1
+    },
+    {
+     "q": "If we had left earlier, we ---- the train.",
+     "o": [
+      "wouldn't have missed",
+      "won't miss",
+      "didn't miss",
+      "hadn't missed",
+      "wouldn't miss"
+     ],
+     "a": 0,
+     "e": "Type 3: If + Past Perfect, would have + V3.",
+     "l": 1
+    },
+    {
+     "q": "---- it not been for your help, I would never have finished the project.",
+     "o": [
+      "Were",
+      "Should",
+      "Has",
+      "Did",
+      "Had"
+     ],
+     "a": 4,
+     "e": "'Had it not been for' = If it hadn't been for (Type 3 devrik).",
+     "l": 3
+    },
+    {
+     "q": "---- the government to raise taxes, many small businesses would close.",
+     "o": [
+      "Had",
+      "Should",
+      "Unless",
+      "Were",
+      "Did"
+     ],
+     "a": 3,
+     "e": "'Were + özne + to V1' Type 2 koşulunun devrik biçimidir.",
+     "l": 3
+    },
+    {
+     "q": "You can borrow my car ---- you bring it back by six.",
+     "o": [
+      "unless",
+      "in case",
+      "even if",
+      "as long as",
+      "whether"
+     ],
+     "a": 3,
+     "e": "'as long as' = ... şartıyla."
+    },
+    {
+     "q": "I'll go to the beach tomorrow ---- it rains; I love swimming in the rain.",
+     "o": [
+      "unless",
+      "even if",
+      "as long as",
+      "provided that",
+      "only if"
+     ],
+     "a": 1,
+     "e": "Yağmur yağsa bile gideceğim: even if."
+    },
+    {
+     "q": "If she ---- the instructions carefully, she wouldn't have made so many mistakes.",
+     "o": [
+      "had read",
+      "read",
+      "has read",
+      "would read",
+      "reads"
+     ],
+     "a": 0,
+     "e": "Ana cümle 'wouldn't have made' → Type 3, koşul Past Perfect."
+    },
+    {
+     "q": "I wish I ---- to the concert last night; everyone says it was amazing.",
+     "o": [
+      "went",
+      "would go",
+      "had gone",
+      "have gone",
+      "go"
+     ],
+     "a": 2,
+     "e": "Geçmişe dair pişmanlık: wish + Past Perfect."
+    },
+    {
+     "q": "If only it ---- raining! We want to go out.",
+     "o": [
+      "stops",
+      "will stop",
+      "has stopped",
+      "is stopping",
+      "would stop"
+     ],
+     "a": 4,
+     "e": "Şu an rahatsız eden bir durumun değişmesi dileği: if only/wish + would."
+    },
+    {
+     "q": "If he ---- harder last year, he ---- a better job now.",
+     "o": [
+      "had worked / would have",
+      "worked / would have had",
+      "has worked / will have",
+      "works / would have had",
+      "had worked / will have had"
+     ],
+     "a": 0,
+     "e": "Karma koşul: geçmiş koşul (had worked) + bugünkü sonuç (would have, now).",
+     "l": 3
+    },
+    {
+     "q": "Suppose you ---- lost in a foreign city, what would you do?",
+     "o": [
+      "get",
+      "will get",
+      "have got",
+      "got",
+      "had been got"
+     ],
+     "a": 3,
+     "e": "'would do' hayali bir durum bildirir; suppose + Past Simple."
+    },
+    {
+     "q": "We'll miss the flight ---- we leave right now.",
+     "o": [
+      "if",
+      "provided",
+      "unless",
+      "in case",
+      "as long as"
+     ],
+     "a": 2,
+     "e": "Hemen çıkmazsak uçağı kaçırırız: unless = if not.",
+     "l": 1
+    },
+    {
+     "q": "If the doctors ---- the disease earlier, the patient ---- alive today.",
+     "o": [
+      "diagnosed / would have been",
+      "had diagnosed / would be",
+      "had diagnosed / will be",
+      "have diagnosed / would be",
+      "would diagnose / had been"
+     ],
+     "a": 1,
+     "e": "Karma koşul: geçmiş (had diagnosed) + bugün (would be ... today).",
+     "l": 3
+    },
+    {
+     "q": "Take some cash with you ---- the card machine isn't working.",
+     "o": [
+      "unless",
+      "provided that",
+      "even though",
+      "so that",
+      "in case"
+     ],
+     "a": 4,
+     "e": "Olası bir duruma karşı önlem: in case."
+    },
+    {
+     "q": "But for the scholarship, she ---- able to study abroad last year.",
+     "o": [
+      "wouldn't have been",
+      "won't be",
+      "hadn't been",
+      "isn't",
+      "wasn't"
+     ],
+     "a": 0,
+     "e": "'But for' = olmasaydı; 'last year' geçmiş → wouldn't have been.",
+     "l": 3
+    },
+    {
+     "q": "If you mix blue and yellow, you ---- green.",
+     "o": [
+      "got",
+      "get",
+      "would get",
+      "had got",
+      "will have got"
+     ],
+     "a": 1,
+     "e": "Her zaman doğru olan sonuç: Type 0, iki taraf da Simple Present.",
+     "l": 1
+    },
+    {
+     "q": "She would have called you ---- she had known your number.",
+     "o": [
+      "unless",
+      "in case",
+      "if",
+      "whether",
+      "as though"
+     ],
+     "a": 2,
+     "e": "Type 3 koşul bağlacı 'if': numaranı bilseydi arardı.",
+     "l": 1
+    },
+    {
+     "q": "It's high time we ---- home; it's getting dark.",
+     "o": [
+      "go",
+      "will go",
+      "have gone",
+      "went",
+      "had gone"
+     ],
+     "a": 3,
+     "e": "'It's (high) time + özne' kalıbından sonra Past Simple gelir."
+    },
+    {
+     "q": "Had the engineers tested the materials properly, the bridge ----.",
+     "o": [
+      "would not collapse",
+      "will not collapse",
+      "had not collapsed",
+      "did not collapse",
+      "would not have collapsed"
+     ],
+     "a": 4,
+     "e": "'Had + özne + V3' devrik Type 3 koşuldur; sonuç would have + V3."
+    },
+    {
+     "q": "---- you follow a balanced diet, you will stay healthy.",
+     "o": [
+      "Unless",
+      "Even though",
+      "Provided that",
+      "In case",
+      "Whereas"
+     ],
+     "a": 2,
+     "e": "Provided that = ... şartıyla (if)."
+    },
+    {
+     "q": "Only if the weather improves ---- the ceremony outdoors.",
+     "o": [
+      "they will hold",
+      "will they hold",
+      "they hold",
+      "held they",
+      "they would hold"
+     ],
+     "a": 1,
+     "e": "'Only if' cümle başında gelince ana cümle devrik olur: will they hold.",
+     "l": 3
+    },
+    {
+     "q": "If I were taller, I ---- join the basketball team.",
+     "o": [
+      "could",
+      "can",
+      "will",
+      "could have",
+      "had"
+     ],
+     "a": 0,
+     "e": "Type 2 (were) → ana cümlede would/could + V1."
+    },
+    {
+     "q": "I would rather you ---- smoke in the house.",
+     "o": [
+      "don't",
+      "won't",
+      "not",
+      "didn't",
+      "hadn't"
+     ],
+     "a": 3,
+     "e": "'would rather + başka özne' şimdiki/gelecek tercih için Past Simple alır.",
+     "l": 3
+    },
+    {
+     "q": "In the event that the alarm ----, leave the building immediately.",
+     "o": [
+      "will sound",
+      "would sound",
+      "sounded",
+      "had sounded",
+      "sounds"
+     ],
+     "a": 4,
+     "e": "Koşul yan cümlesinde gelecek anlamı için Simple Present kullanılır."
     }
    ]
   },
@@ -721,6 +2036,22 @@
     {
      "f": "what ile which farkı?",
      "b": "what önünde isim olmadan 'şey'i anlatır; which bir isme bağlanır."
+    },
+    {
+     "f": "Virgüllü (non-defining) relative clause'da hangi zamir kullanılamaz?",
+     "b": "that"
+    },
+    {
+     "f": "\"all of / some of / none of\" sonrası insan ve nesne için hangi zamirler gelir?",
+     "b": "İnsan: of whom; nesne: of which."
+    },
+    {
+     "f": "\"the city ---- he lives in\" boşluğuna where gelebilir mi?",
+     "b": "Hayır; edat sonda ise which/that gelir (ya da edatsız where / in which)."
+    },
+    {
+     "f": "\"the first / the last / the only\" sonrası relative clause nasıl kısaltılır?",
+     "b": "to + V1: the first person to land ..."
     }
    ],
    "questions": [
@@ -844,6 +2175,319 @@
      ],
      "a": 0,
      "e": "Önceki cümlenin tamamına işaret eden virgüllü which."
+    },
+    {
+     "q": "The car ---- he bought last week has already broken down.",
+     "o": [
+      "who",
+      "whose",
+      "where",
+      "what",
+      "that"
+     ],
+     "a": 4,
+     "e": "Nesne (car) için 'that/which' kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Do you know the girl ---- is talking to the teacher?",
+     "o": [
+      "which",
+      "whose",
+      "who",
+      "where",
+      "whom"
+     ],
+     "a": 2,
+     "e": "İnsan + özne konumu → who.",
+     "l": 1
+    },
+    {
+     "q": "The town ---- we spent our holiday was very peaceful.",
+     "o": [
+      "which",
+      "who",
+      "whose",
+      "where",
+      "what"
+     ],
+     "a": 3,
+     "e": "Yer bildiren ve cümlede edat yoksa 'where' kullanılır."
+    },
+    {
+     "q": "I'll never forget the day ---- I first met her.",
+     "o": [
+      "where",
+      "when",
+      "which",
+      "whose",
+      "who"
+     ],
+     "a": 1,
+     "e": "Zaman bildiren isimden (day) sonra 'when' gelir.",
+     "l": 1
+    },
+    {
+     "q": "The company, ---- headquarters are in Istanbul, employs over 3,000 people.",
+     "o": [
+      "whose",
+      "which",
+      "where",
+      "that",
+      "who"
+     ],
+     "a": 0,
+     "e": "Aitlik (şirketin merkezi) → whose."
+    },
+    {
+     "q": "The hotel ---- we stayed at was very expensive.",
+     "o": [
+      "where",
+      "in which",
+      "at which",
+      "whose",
+      "which"
+     ],
+     "a": 4,
+     "e": "Edat (at) sonda olduğu için 'which'; 'where' edatla birlikte kullanılmaz."
+    },
+    {
+     "q": "This is the laboratory in ---- the vaccine was developed.",
+     "o": [
+      "which",
+      "that",
+      "where",
+      "whom",
+      "what"
+     ],
+     "a": 0,
+     "e": "Edattan sonra nesne için 'which' gelir; 'that' edattan sonra kullanılmaz."
+    },
+    {
+     "q": "The professor, ---- I owe much of my success, retired last year.",
+     "o": [
+      "whom",
+      "to whom",
+      "who",
+      "to which",
+      "whose"
+     ],
+     "a": 1,
+     "e": "'owe sth to sb' → edat başa alınınca 'to whom'.",
+     "l": 3
+    },
+    {
+     "q": "He gave me three books, none of ---- I have read yet.",
+     "o": [
+      "them",
+      "whom",
+      "that",
+      "which",
+      "what"
+     ],
+     "a": 3,
+     "e": "'none of' + nesne → of which."
+    },
+    {
+     "q": "---- surprised me most was the size of the crowd.",
+     "o": [
+      "Which",
+      "That",
+      "What",
+      "Who",
+      "Whose"
+     ],
+     "a": 2,
+     "e": "'What' = the thing that; cümlenin öznesi olur."
+    },
+    {
+     "q": "The students ---- in the competition will receive certificates.",
+     "o": [
+      "taking part",
+      "took part",
+      "who taking part",
+      "have taken part",
+      "which took part"
+     ],
+     "a": 0,
+     "e": "Etken relative clause kısaltması: V-ing (who take part → taking part).",
+     "l": 3
+    },
+    {
+     "q": "Most of the buildings ---- in the earthquake have been rebuilt.",
+     "o": [
+      "damaging",
+      "damaged",
+      "which damaged",
+      "were damaged",
+      "that damaging"
+     ],
+     "a": 1,
+     "e": "Edilgen relative clause kısaltması: V3 (which were damaged → damaged).",
+     "l": 3
+    },
+    {
+     "q": "There are several reasons ---- many students choose to study abroad.",
+     "o": [
+      "which",
+      "where",
+      "when",
+      "whose",
+      "why"
+     ],
+     "a": 4,
+     "e": "'reason' isminden sonra 'why' gelir."
+    },
+    {
+     "q": "Yuri Gagarin was the first person ---- into space.",
+     "o": [
+      "travelling",
+      "travelled",
+      "who travelling",
+      "to travel",
+      "travels"
+     ],
+     "a": 3,
+     "e": "'the first' sonrası kısaltma: to + V1.",
+     "l": 3
+    },
+    {
+     "q": "Everything ---- he said turned out to be true.",
+     "o": [
+      "what",
+      "who",
+      "that",
+      "whose",
+      "where"
+     ],
+     "a": 2,
+     "e": "'everything' sonrası 'that' kullanılır; 'what' kullanılmaz."
+    },
+    {
+     "q": "We visited the village ---- my grandfather was born in.",
+     "o": [
+      "where",
+      "in which",
+      "whose",
+      "which",
+      "when"
+     ],
+     "a": 3,
+     "e": "Edat (in) sonda kaldığı için 'which'; 'where' veya 'in which' ile 'in' tekrar edilmez.",
+     "l": 3
+    },
+    {
+     "q": "She has two brothers, both of ---- work as engineers.",
+     "o": [
+      "who",
+      "whom",
+      "them",
+      "which",
+      "whose"
+     ],
+     "a": 1,
+     "e": "İnsan + 'both of' → of whom."
+    },
+    {
+     "q": "Spring is the season ---- many birds return from the south.",
+     "o": [
+      "which",
+      "where",
+      "whose",
+      "who",
+      "when"
+     ],
+     "a": 4,
+     "e": "Zaman bildiren isim (season) → when.",
+     "l": 1
+    },
+    {
+     "q": "The museum has a collection of coins, some of ---- date back to Roman times.",
+     "o": [
+      "which",
+      "whom",
+      "them",
+      "that",
+      "what"
+     ],
+     "a": 0,
+     "e": "Nesne + 'some of' → of which."
+    },
+    {
+     "q": "The method ---- the researchers solved the problem was surprisingly simple.",
+     "o": [
+      "which",
+      "whose",
+      "by which",
+      "where",
+      "in whom"
+     ],
+     "a": 2,
+     "e": "Yöntemle (by) çözüldü → by which.",
+     "l": 3
+    },
+    {
+     "q": "Antibiotics, ---- were first widely used in the 1940s, have saved millions of lives.",
+     "o": [
+      "that",
+      "who",
+      "what",
+      "whose",
+      "which"
+     ],
+     "a": 4,
+     "e": "Virgüllü (non-defining) yapıda 'that' kullanılmaz; nesne için 'which'."
+    },
+    {
+     "q": "The man ---- car was stolen called the police immediately.",
+     "o": [
+      "who",
+      "whose",
+      "which",
+      "that",
+      "whom"
+     ],
+     "a": 1,
+     "e": "Aitlik (adamın arabası) → whose.",
+     "l": 1
+    },
+    {
+     "q": "The problem ---- we are now dealing is far more complex than we thought.",
+     "o": [
+      "with which",
+      "which",
+      "in which",
+      "whom",
+      "with whom"
+     ],
+     "a": 0,
+     "e": "'deal with' → edat başa gelince 'with which'.",
+     "l": 3
+    },
+    {
+     "q": "The documents ---- on the desk need to be signed.",
+     "o": [
+      "lie",
+      "are lying",
+      "lying",
+      "which lying",
+      "lay"
+     ],
+     "a": 2,
+     "e": "'which are lying' kısaltılınca 'lying' kalır."
+    },
+    {
+     "q": "Ankara is the city ---- the Grand National Assembly of Türkiye is located.",
+     "o": [
+      "which",
+      "whose",
+      "when",
+      "where",
+      "who"
+     ],
+     "a": 3,
+     "e": "Yer + edatsız tam cümle → where.",
+     "l": 1
     }
    ]
   },
@@ -889,6 +2533,22 @@
     {
      "f": "Not only ... ?",
      "b": "... but also."
+    },
+    {
+     "f": "Despite / In spite of'tan sonra ne gelir?",
+     "b": "İsim, isim öbeği ya da V-ing; tam cümle için \"despite the fact that\"."
+    },
+    {
+     "f": "\"No sooner ... than\" ve \"Hardly ... when\" ne anlama gelir?",
+     "b": "-er -mez; devrik yapı ve Past Perfect ile kullanılır."
+    },
+    {
+     "f": "Sonuç bildiren bağlaçlara örnekler?",
+     "b": "therefore, thus, hence, consequently, as a result"
+    },
+    {
+     "f": "\"Much as\" ne anlama gelir?",
+     "b": "Her ne kadar ... -se de (= although)."
     }
    ],
    "questions": [
@@ -1013,6 +2673,318 @@
      "a": 0,
      "e": "Ek bilgi: In addition.",
      "l": 1
+    },
+    {
+     "q": "She was tired, ---- she kept working until midnight.",
+     "o": [
+      "so",
+      "because",
+      "or",
+      "since",
+      "but"
+     ],
+     "a": 4,
+     "e": "Yorgun olmasına karşın çalışmaya devam etti: zıtlık → but.",
+     "l": 1
+    },
+    {
+     "q": "We stayed indoors ---- it was raining heavily.",
+     "o": [
+      "because",
+      "although",
+      "unless",
+      "despite",
+      "whereas"
+     ],
+     "a": 0,
+     "e": "İçeride kalmanın nedeni yağmurdur: because.",
+     "l": 1
+    },
+    {
+     "q": "---- being very young, he managed the company successfully.",
+     "o": [
+      "Although",
+      "In spite of",
+      "Because of",
+      "Even though",
+      "Since"
+     ],
+     "a": 1,
+     "e": "Boşluktan sonra V-ing var ve zıtlık bildiriliyor: In spite of.",
+     "l": 3
+    },
+    {
+     "q": "The roads were icy. ----, many schools were closed.",
+     "o": [
+      "Nevertheless",
+      "In contrast",
+      "As a result",
+      "For instance",
+      "Otherwise"
+     ],
+     "a": 2,
+     "e": "Buzlu yollar okulların kapanmasına yol açtı: sonuç → As a result.",
+     "l": 1
+    },
+    {
+     "q": "You should wear a helmet; ----, you might get seriously injured.",
+     "o": [
+      "therefore",
+      "moreover",
+      "whereas",
+      "otherwise",
+      "likewise"
+     ],
+     "a": 3,
+     "e": "'Aksi halde' anlamı: otherwise."
+    },
+    {
+     "q": "Some animals, ---- bears and hedgehogs, sleep through most of the winter.",
+     "o": [
+      "such as",
+      "as well",
+      "for instance of",
+      "in addition",
+      "so as"
+     ],
+     "a": 0,
+     "e": "Örnek vermek için isimlerden önce 'such as' kullanılır."
+    },
+    {
+     "q": "The new drug is cheap. ----, it has fewer side effects than older treatments.",
+     "o": [
+      "However",
+      "Instead",
+      "Thus",
+      "Nonetheless",
+      "Moreover"
+     ],
+     "a": 4,
+     "e": "İkinci olumlu özellik ekleniyor: Moreover (üstelik)."
+    },
+    {
+     "q": "---- the economy grew rapidly, unemployment remained high.",
+     "o": [
+      "Because",
+      "Since",
+      "Due to",
+      "Even though",
+      "Unless"
+     ],
+     "a": 3,
+     "e": "Ekonominin büyümesine rağmen işsizlik yüksek kaldı: Even though + cümle."
+    },
+    {
+     "q": "The experiment failed, ---- the researchers had prepared carefully.",
+     "o": [
+      "so that",
+      "even though",
+      "because of",
+      "therefore",
+      "as a result"
+     ],
+     "a": 1,
+     "e": "Dikkatli hazırlığa rağmen başarısızlık: zıtlık → even though."
+    },
+    {
+     "q": "Urban areas are often crowded and noisy, ---- rural areas tend to be quieter.",
+     "o": [
+      "so",
+      "because",
+      "while",
+      "as long as",
+      "thus"
+     ],
+     "a": 2,
+     "e": "İki durum karşılaştırılıyor: while (= whereas)."
+    },
+    {
+     "q": "---- the bad weather, the flight was cancelled.",
+     "o": [
+      "Although",
+      "Despite",
+      "Owing to",
+      "Since",
+      "Even though"
+     ],
+     "a": 2,
+     "e": "İsimden önce neden bildiren edat: Owing to (= because of)."
+    },
+    {
+     "q": "The museum is closed on Mondays; ----, you can visit it on any other day.",
+     "o": [
+      "therefore",
+      "for example",
+      "as a result",
+      "in other words",
+      "however"
+     ],
+     "a": 4,
+     "e": "Pazartesi kapalı, ama diğer günler açık: zıtlık → however."
+    },
+    {
+     "q": "Both the price ---- the quality of the product matter to customers.",
+     "o": [
+      "and",
+      "or",
+      "nor",
+      "but",
+      "as"
+     ],
+     "a": 0,
+     "e": "'both ... and' kalıbı.",
+     "l": 1
+    },
+    {
+     "q": "---- I admire his work, I cannot agree with his conclusions.",
+     "o": [
+      "As soon as",
+      "Much as",
+      "As far as",
+      "Just as",
+      "As long as"
+     ],
+     "a": 1,
+     "e": "'Much as' = her ne kadar ... -se de (although).",
+     "l": 3
+    },
+    {
+     "q": "The policy was criticised not because it was expensive ---- because it was unfair.",
+     "o": [
+      "and",
+      "or",
+      "nor",
+      "but",
+      "yet"
+     ],
+     "a": 3,
+     "e": "'not ... but ...' kalıbı: pahalı olduğu için değil, adaletsiz olduğu için."
+    },
+    {
+     "q": "Either you finish the report today, ---- you will lose the client.",
+     "o": [
+      "nor",
+      "and",
+      "but",
+      "or",
+      "so"
+     ],
+     "a": 3,
+     "e": "'either ... or' kalıbı.",
+     "l": 1
+    },
+    {
+     "q": "The population is ageing rapidly; ----, the government must reform the pension system.",
+     "o": [
+      "nevertheless",
+      "consequently",
+      "on the contrary",
+      "in contrast",
+      "whereas"
+     ],
+     "a": 1,
+     "e": "Yaşlanan nüfusun sonucu olarak reform gerekir: consequently."
+    },
+    {
+     "q": "---- the fact that he had no experience, he was offered the job.",
+     "o": [
+      "Although",
+      "Because",
+      "Despite",
+      "Even though",
+      "In spite"
+     ],
+     "a": 2,
+     "e": "'the fact that' ile kullanılan zıtlık edatı: Despite (In spite of olurdu).",
+     "l": 3
+    },
+    {
+     "q": "Some scientists support the theory. Others, ----, reject it completely.",
+     "o": [
+      "as a result",
+      "for example",
+      "in addition",
+      "similarly",
+      "on the other hand"
+     ],
+     "a": 4,
+     "e": "İki karşıt görüş: on the other hand."
+    },
+    {
+     "q": "The project was delayed ---- a shortage of skilled workers.",
+     "o": [
+      "because of",
+      "because",
+      "although",
+      "so that",
+      "in order to"
+     ],
+     "a": 0,
+     "e": "İsim öbeğinden önce neden edatı: because of.",
+     "l": 1
+    },
+    {
+     "q": "He left the office early ---- to get stuck in traffic.",
+     "o": [
+      "so that not",
+      "in case not",
+      "unless not",
+      "because not",
+      "so as not"
+     ],
+     "a": 4,
+     "e": "Olumsuz amaç: so as not to + V1.",
+     "l": 3
+    },
+    {
+     "q": "---- you like it or not, you have to follow the rules.",
+     "o": [
+      "Whether",
+      "If",
+      "Unless",
+      "Either",
+      "Although"
+     ],
+     "a": 0,
+     "e": "'whether ... or not' = ... olsun ya da olmasın."
+    },
+    {
+     "q": "Hardly had the concert begun ---- the power failed.",
+     "o": [
+      "than",
+      "then",
+      "that",
+      "when",
+      "so"
+     ],
+     "a": 3,
+     "e": "'Hardly ... when' kalıbı: -er -mez.",
+     "l": 3
+    },
+    {
+     "q": "No sooner had we sat down ---- the phone rang.",
+     "o": [
+      "when",
+      "than",
+      "then",
+      "that",
+      "as"
+     ],
+     "a": 1,
+     "e": "'No sooner ... than' kalıbı: -er -mez.",
+     "l": 3
+    },
+    {
+     "q": "The research was poorly designed; ----, its conclusions cannot be trusted.",
+     "o": [
+      "yet",
+      "instead",
+      "hence",
+      "meanwhile",
+      "likewise"
+     ],
+     "a": 2,
+     "e": "Kötü tasarımın sonucu güvenilmez bulgulardır: hence (bu nedenle)."
     }
    ]
   },
@@ -1058,6 +3030,22 @@
     {
      "f": "remember doing / to do farkı?",
      "b": "doing: yaptığını hatırlamak; to do: yapmayı unutmamak."
+    },
+    {
+     "f": "remember / forget / regret + to V ile + V-ing farkı nedir?",
+     "b": "to V: yapılacak eylem; V-ing: daha önce yapılmış eylem."
+    },
+    {
+     "f": "\"stop to do\" ile \"stop doing\" farkı nedir?",
+     "b": "stop to do: bir şey yapmak için durmak; stop doing: yapmayı bırakmak."
+    },
+    {
+     "f": "\"make\" ve \"let\" fiillerinden sonra nasıl bir yapı gelir?",
+     "b": "Nesne + yalın fiil (to olmadan): make him wait."
+    },
+    {
+     "f": "Edattan (in, of, at, look forward to) sonra fiil hangi biçimde gelir?",
+     "b": "V-ing"
     }
    ],
    "questions": [
@@ -1182,6 +3170,318 @@
      ],
      "a": 0,
      "e": "allow + nesne + to V1."
+    },
+    {
+     "q": "She avoided ---- the same mistake again.",
+     "o": [
+      "to make",
+      "make",
+      "making",
+      "made",
+      "to making"
+     ],
+     "a": 2,
+     "e": "'avoid' fiilinden sonra V-ing gelir.",
+     "l": 1
+    },
+    {
+     "q": "We hope ---- you again soon.",
+     "o": [
+      "seeing",
+      "to see",
+      "see",
+      "seen",
+      "to seeing"
+     ],
+     "a": 1,
+     "e": "'hope' fiilinden sonra to + V1 gelir.",
+     "l": 1
+    },
+    {
+     "q": "Would you mind ---- the window?",
+     "o": [
+      "to close",
+      "close",
+      "closed",
+      "closing",
+      "to closing"
+     ],
+     "a": 3,
+     "e": "'mind' fiilinden sonra V-ing gelir.",
+     "l": 1
+    },
+    {
+     "q": "He refused ---- the documents without reading them.",
+     "o": [
+      "to sign",
+      "signing",
+      "sign",
+      "signed",
+      "to signing"
+     ],
+     "a": 0,
+     "e": "'refuse' fiilinden sonra to + V1 gelir.",
+     "l": 1
+    },
+    {
+     "q": "I'm considering ---- abroad next year.",
+     "o": [
+      "to study",
+      "study",
+      "studied",
+      "to studying",
+      "studying"
+     ],
+     "a": 4,
+     "e": "'consider' fiilinden sonra V-ing gelir."
+    },
+    {
+     "q": "The doctor advised him ---- less sugar.",
+     "o": [
+      "to eat",
+      "eating",
+      "eat",
+      "eaten",
+      "to eating"
+     ],
+     "a": 0,
+     "e": "'advise + kişi + to V1' yapısı."
+    },
+    {
+     "q": "On the way home, we stopped ---- some bread.",
+     "o": [
+      "buying",
+      "buy",
+      "bought",
+      "to buying",
+      "to buy"
+     ],
+     "a": 4,
+     "e": "Bir şey yapmak için durmak: stop to do."
+    },
+    {
+     "q": "I regret ---- you that your application has been rejected.",
+     "o": [
+      "informing",
+      "to inform",
+      "inform",
+      "informed",
+      "to informing"
+     ],
+     "a": 1,
+     "e": "Resmî kötü haber verirken 'regret to inform' (bildirmekten üzüntü duyarım) kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "He admitted ---- the money from the safe.",
+     "o": [
+      "to take",
+      "take",
+      "taken",
+      "taking",
+      "to taking"
+     ],
+     "a": 3,
+     "e": "'admit' fiilinden sonra V-ing gelir."
+    },
+    {
+     "q": "The children are not old enough ---- alone.",
+     "o": [
+      "travelling",
+      "travel",
+      "to travel",
+      "for travel",
+      "to travelling"
+     ],
+     "a": 2,
+     "e": "'sıfat + enough + to V1' yapısı."
+    },
+    {
+     "q": "The box was too heavy for me ---- .",
+     "o": [
+      "lifting",
+      "lift",
+      "lifted",
+      "to lifting",
+      "to lift"
+     ],
+     "a": 4,
+     "e": "'too + sıfat + (for sb) + to V1' yapısı.",
+     "l": 1
+    },
+    {
+     "q": "Many residents object to ---- a new motorway near the village.",
+     "o": [
+      "build",
+      "building",
+      "to build",
+      "built",
+      "be built"
+     ],
+     "a": 1,
+     "e": "'object to' içindeki 'to' edattır; ardından V-ing gelir.",
+     "l": 3
+    },
+    {
+     "q": "She is interested in ---- a business of her own.",
+     "o": [
+      "starting",
+      "to start",
+      "start",
+      "started",
+      "to starting"
+     ],
+     "a": 0,
+     "e": "Edattan (in) sonra V-ing gelir."
+    },
+    {
+     "q": "The teacher let the students ---- early.",
+     "o": [
+      "to leave",
+      "leaving",
+      "leave",
+      "left",
+      "to leaving"
+     ],
+     "a": 2,
+     "e": "'let + nesne + yalın fiil' yapısı."
+    },
+    {
+     "q": "He seems ---- a lot of experience in this field.",
+     "o": [
+      "having",
+      "have",
+      "had",
+      "to have",
+      "to having"
+     ],
+     "a": 3,
+     "e": "'seem' fiilinden sonra to + V1 gelir."
+    },
+    {
+     "q": "The suspect denied ---- at the scene of the crime.",
+     "o": [
+      "to have been",
+      "to be",
+      "be",
+      "having been",
+      "have been"
+     ],
+     "a": 3,
+     "e": "'deny' V-ing alır; inkâr edilen eylem daha önce olduğu için having + V3.",
+     "l": 3
+    },
+    {
+     "q": "I'll never forget ---- the Grand Canyon for the first time.",
+     "o": [
+      "to see",
+      "see",
+      "seen",
+      "to have see",
+      "seeing"
+     ],
+     "a": 4,
+     "e": "Geçmişte yaşanmış bir anıyı unutmamak: forget + V-ing."
+    },
+    {
+     "q": "There's no point in ---- with him; he never listens.",
+     "o": [
+      "arguing",
+      "to argue",
+      "argue",
+      "argued",
+      "to arguing"
+     ],
+     "a": 0,
+     "e": "'There's no point in' kalıbından sonra V-ing gelir."
+    },
+    {
+     "q": "Instead of ---- the bus, why don't we walk?",
+     "o": [
+      "to take",
+      "take",
+      "taking",
+      "took",
+      "taken"
+     ],
+     "a": 2,
+     "e": "Edattan (instead of) sonra V-ing gelir.",
+     "l": 1
+    },
+    {
+     "q": "The government has promised ---- taxes for small businesses.",
+     "o": [
+      "reducing",
+      "to reduce",
+      "reduce",
+      "reduced",
+      "to reducing"
+     ],
+     "a": 1,
+     "e": "'promise' fiilinden sonra to + V1 gelir."
+    },
+    {
+     "q": "I would prefer ---- at home tonight rather than go out.",
+     "o": [
+      "to stay",
+      "staying",
+      "stay",
+      "stayed",
+      "to staying"
+     ],
+     "a": 0,
+     "e": "'would prefer to V1 rather than V1' yapısı."
+    },
+    {
+     "q": "She can't help ---- whenever she hears that song.",
+     "o": [
+      "to cry",
+      "cry",
+      "cried",
+      "crying",
+      "to crying"
+     ],
+     "a": 3,
+     "e": "'can't help + V-ing' = kendini ... -mekten alamamak.",
+     "l": 3
+    },
+    {
+     "q": "The scientists expect the results ---- next month.",
+     "o": [
+      "to announce",
+      "announcing",
+      "being announced",
+      "announced",
+      "to be announced"
+     ],
+     "a": 4,
+     "e": "'expect + nesne + to V1'; sonuçlar açıklanacağı için edilgen: to be announced.",
+     "l": 3
+    },
+    {
+     "q": "He is said ---- three novels before he turned thirty.",
+     "o": [
+      "to write",
+      "writing",
+      "to have written",
+      "having written",
+      "to be written"
+     ],
+     "a": 2,
+     "e": "Geçmişte tamamlanmış eylem için perfect infinitive: to have + V3.",
+     "l": 3
+    },
+    {
+     "q": "It's worth ---- the museum if you have time.",
+     "o": [
+      "to visit",
+      "visiting",
+      "visit",
+      "visited",
+      "to visiting"
+     ],
+     "a": 1,
+     "e": "'be worth + V-ing' kalıbı."
     }
    ]
   }

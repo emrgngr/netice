@@ -14,7 +14,8 @@ Kaynak biçimi (bir ders):
 id verilmezse h_<konu>_<n> / q_<konu>_<n> üretilir (sıra değişmemeli: ilerleme kayıtları bu kimliklere bağlı).
 
 Denetimler: benzersiz kimlikler, tam 5 şık, cevap aralıkta, boş metin yok, tekrar eden soru yok.
-python3 tool/icerik/uret.py
+Program üretimli sorular (content/uretilen/<ders>.json, konu → soru listesi) konunun sonuna eklenir.
+python3 tool/icerik/sayisal.py && python3 tool/icerik/uret.py
 """
 import glob
 import hashlib
@@ -27,6 +28,7 @@ import sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 SRC = os.path.join(ROOT, 'content', 'kaynak')
 OUT = os.path.join(ROOT, 'lib', 'content')
+GEN = os.path.join(ROOT, 'content', 'uretilen')  # tool/icerik/sayisal.py çıktıları
 
 # Derslerin uygulamadaki sırası (listede olmayanlar sona, ada göre).
 ORDER = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'grammar', 'vocabulary', 'reading', 'almanca', 'fransizca', 'arapca', 'rusca', 'trafik', 'ilkyardim', 'motor', 'trafik_adabi']
@@ -59,6 +61,23 @@ def arrange(qid, o, a, fixed):
     return o2, o2.index(right)
 
 
+def _mentions(text, opt):
+    text, opt = text.replace('−', '-'), opt.replace('−', '-')
+    return re.search(r'(?<![\d,.])' + re.escape(opt.strip()) + r'(?![\d,])', text) is not None
+
+
+def warn_numeric(qid, q):
+    """Sayısal şıklarda açıklama başka bir şıkkı cevap gibi anıyor, doğru şıkkı hiç anmıyorsa durdurur
+    (yanlış 'a' değerini yakalamak için)."""
+    o, a, e = q['o'], q['a'], q.get('e', '')
+    if not all(re.match(r'^[-−]?[0-9][0-9.,/]*$', x.strip()) for x in o):
+        return
+    if not (0 <= a < len(o)):
+        return
+    if not _mentions(e, o[a]) and any(_mentions(e, x) for i, x in enumerate(o) if i != a):
+        fail('%s: açıklama doğru şıkkı (%s) anmıyor; cevap (a) yanlış olabilir' % (qid, o[a]))
+
+
 def fail(msg):
     print('HATA:', msg)
     sys.exit(1)
@@ -83,7 +102,10 @@ def main():
             'const subject_%s = Subject(id: %s, name: %s, color: %s, topics: [' % (sid, s(sid), s(d['name']), d['color']),
         ]
         nq = nh = 0
+        gen_path = os.path.join(GEN, '%s.json' % sid)
+        gen = json.load(open(gen_path, encoding='utf-8')) if os.path.exists(gen_path) else {}
         for t in d['topics']:
+            t['questions'] = t.get('questions', []) + gen.pop(t['id'], [])
             tid = t['id']
             if tid in ids:
                 fail('tekrar eden kimlik ' + tid)
@@ -112,6 +134,7 @@ def main():
                 if qid in ids:
                     fail('tekrar eden kimlik ' + qid)
                 ids.add(qid)
+                warn_numeric(qid, q)
                 o, ans = arrange(qid, q['o'], q['a'], bool(q.get('id')) or q.get('sabit'))
                 if len(o) != 5:
                     fail('%s: şık sayısı %d' % (qid, len(o)))
@@ -130,6 +153,8 @@ def main():
                     s(qid), s(q['q']), ', '.join(s(x) for x in o), ans, s(q['e']), '' if lvl == 2 else ', level: %d' % lvl))
                 nq += 1
             lines.append('  ]),')
+        if gen:
+            fail('%s: üretilen sorularda bilinmeyen konu %s' % (sid, ', '.join(gen)))
         lines.append(']);')
         lines.append('')
         open(os.path.join(OUT, '%s.g.dart' % sid), 'w', encoding='utf-8').write('\n'.join(lines))

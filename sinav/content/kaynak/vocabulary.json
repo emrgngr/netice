@@ -43,6 +43,22 @@
      "id": "h_voc_4",
      "f": "comprise",
      "b": "oluşmak, içermek (≈ consist of)"
+    },
+    {
+     "f": "alleviate ne anlama gelir?",
+     "b": "Hafifletmek, azaltmak (= mitigate, ease)."
+    },
+    {
+     "f": "deplete ne anlama gelir?",
+     "b": "(Kaynağı) tüketmek, azaltmak; zıt anlamlısı replenish."
+    },
+    {
+     "f": "inhibit ne anlama gelir?",
+     "b": "Engellemek, baskılamak (= hinder, suppress)."
+    },
+    {
+     "f": "persist ne anlama gelir?",
+     "b": "Sürmek, devam etmek; (in) ısrar etmek."
     }
    ],
    "questions": [
@@ -171,6 +187,318 @@
      ],
      "a": 0,
      "e": "introduce a law = yasa getirmek."
+    },
+    {
+     "q": "Researchers hope to ---- a vaccine against the virus within two years.",
+     "o": [
+      "deny",
+      "develop",
+      "ignore",
+      "resign",
+      "borrow"
+     ],
+     "a": 1,
+     "e": "develop = geliştirmek; aşı geliştirilir.",
+     "l": 1
+    },
+    {
+     "q": "The study aims to ---- how social media affects teenagers' sleep.",
+     "o": [
+      "postpone",
+      "decorate",
+      "investigate",
+      "surrender",
+      "abandon"
+     ],
+     "a": 2,
+     "e": "investigate = araştırmak, incelemek.",
+     "l": 1
+    },
+    {
+     "q": "Heavy rain can ---- the soil and wash away valuable nutrients.",
+     "o": [
+      "applaud",
+      "negotiate",
+      "dedicate",
+      "enrich",
+      "erode"
+     ],
+     "a": 4,
+     "e": "erode = aşındırmak; besinleri süpürmek aşınmayla uyumludur."
+    },
+    {
+     "q": "The government decided to ---- the old law and replace it with a modern one.",
+     "o": [
+      "abolish",
+      "inhabit",
+      "illustrate",
+      "accelerate",
+      "establish"
+     ],
+     "a": 0,
+     "e": "abolish = yürürlükten kaldırmak; eski yasa kaldırılıp yenisi getirilir."
+    },
+    {
+     "q": "The new evidence seems to ---- the earlier claims that the painting is a fake.",
+     "o": [
+      "cultivate",
+      "consume",
+      "commemorate",
+      "contradict",
+      "compensate"
+     ],
+     "a": 3,
+     "e": "contradict = çelişmek, aksini göstermek."
+    },
+    {
+     "q": "Experts ---- that global demand for water will continue to rise in the coming decades.",
+     "o": [
+      "prohibit",
+      "predict",
+      "pretend",
+      "preserve",
+      "prevail"
+     ],
+     "a": 1,
+     "e": "predict = öngörmek, tahmin etmek.",
+     "l": 1
+    },
+    {
+     "q": "The museum works hard to ---- ancient manuscripts for future generations.",
+     "o": [
+      "preserve",
+      "exploit",
+      "discard",
+      "emit",
+      "overlook"
+     ],
+     "a": 0,
+     "e": "preserve = korumak, muhafaza etmek.",
+     "l": 1
+    },
+    {
+     "q": "Factories that ---- harmful gases into the air will face heavy fines.",
+     "o": [
+      "absorb",
+      "inhibit",
+      "donate",
+      "emit",
+      "restore"
+     ],
+     "a": 3,
+     "e": "emit = (gaz, ışık vb.) yaymak, salmak."
+    },
+    {
+     "q": "The drug works by ---- the growth of cancer cells.",
+     "o": [
+      "stimulating",
+      "accommodating",
+      "inhibiting",
+      "fascinating",
+      "nominating"
+     ],
+     "a": 2,
+     "e": "inhibit = engellemek, baskılamak; ilaç kanser hücresinin büyümesini engeller."
+    },
+    {
+     "q": "It took the team years to ---- the ancient script.",
+     "o": [
+      "dissolve",
+      "distribute",
+      "disguise",
+      "dismantle",
+      "decipher"
+     ],
+     "a": 4,
+     "e": "decipher = (yazı, şifre) çözmek.",
+     "l": 3
+    },
+    {
+     "q": "Rising sea levels ---- millions of people living in coastal areas.",
+     "o": [
+      "reassure",
+      "threaten",
+      "entertain",
+      "encourage",
+      "satisfy"
+     ],
+     "a": 1,
+     "e": "threaten = tehdit etmek.",
+     "l": 1
+    },
+    {
+     "q": "The company had to ---- its plans after the sudden fall in sales.",
+     "o": [
+      "resemble",
+      "resent",
+      "reside",
+      "rehearse",
+      "revise"
+     ],
+     "a": 4,
+     "e": "revise = gözden geçirip değiştirmek."
+    },
+    {
+     "q": "Many studies have ---- a strong link between smoking and lung cancer.",
+     "o": [
+      "abandoned",
+      "refused",
+      "dissolved",
+      "established",
+      "concealed"
+     ],
+     "a": 3,
+     "e": "establish a link = bağlantıyı ortaya koymak, kanıtlamak."
+    },
+    {
+     "q": "Unlike their parents, young people tend to ---- new technologies quickly.",
+     "o": [
+      "adopt",
+      "adjourn",
+      "deplete",
+      "withhold",
+      "dispose"
+     ],
+     "a": 0,
+     "e": "adopt = benimsemek, kullanmaya başlamak."
+    },
+    {
+     "q": "The two countries agreed to ---- their differences through dialogue.",
+     "o": [
+      "provoke",
+      "exaggerate",
+      "resolve",
+      "deteriorate",
+      "dispatch"
+     ],
+     "a": 2,
+     "e": "resolve = (sorun, anlaşmazlık) çözmek."
+    },
+    {
+     "q": "The author uses several examples to ---- her main argument.",
+     "o": [
+      "evacuate",
+      "irrigate",
+      "extinguish",
+      "illustrate",
+      "vanish"
+     ],
+     "a": 3,
+     "e": "illustrate = örneklerle açıklamak."
+    },
+    {
+     "q": "Overfishing has severely ---- fish stocks in the Mediterranean.",
+     "o": [
+      "replenished",
+      "enhanced",
+      "flourished",
+      "originated",
+      "depleted"
+     ],
+     "a": 4,
+     "e": "deplete = (kaynağı) tüketmek, azaltmak.",
+     "l": 3
+    },
+    {
+     "q": "The new regulations ---- companies to disclose their carbon emissions every year.",
+     "o": [
+      "prevent",
+      "require",
+      "refrain",
+      "deter",
+      "consist"
+     ],
+     "a": 1,
+     "e": "require sb to do = birini bir şeyi yapmaya zorunlu kılmak."
+    },
+    {
+     "q": "Scientists are trying to ---- why some people are more resistant to the disease than others.",
+     "o": [
+      "dominate",
+      "deceive",
+      "determine",
+      "diminish",
+      "devote"
+     ],
+     "a": 2,
+     "e": "determine = belirlemek, saptamak."
+    },
+    {
+     "q": "Small farmers often struggle to ---- with large agricultural companies.",
+     "o": [
+      "compete",
+      "compile",
+      "compose",
+      "compress",
+      "comprise"
+     ],
+     "a": 0,
+     "e": "compete with = ile rekabet etmek.",
+     "l": 3
+    },
+    {
+     "q": "Clear evidence is needed before the court can ---- that the man is guilty.",
+     "o": [
+      "conceal",
+      "confine",
+      "consult",
+      "conclude",
+      "convert"
+     ],
+     "a": 3,
+     "e": "conclude = sonucuna varmak.",
+     "l": 3
+    },
+    {
+     "q": "The heat wave is expected to ---- until the end of the week.",
+     "o": [
+      "perish",
+      "persist",
+      "persuade",
+      "perceive",
+      "pursue"
+     ],
+     "a": 1,
+     "e": "persist = sürmek, devam etmek.",
+     "l": 3
+    },
+    {
+     "q": "Volunteers were asked to ---- food and blankets to the earthquake survivors.",
+     "o": [
+      "deprive",
+      "diminish",
+      "deduce",
+      "defer",
+      "distribute"
+     ],
+     "a": 4,
+     "e": "distribute = dağıtmak.",
+     "l": 1
+    },
+    {
+     "q": "The findings ---- that early education has long-term benefits.",
+     "o": [
+      "indicate",
+      "intervene",
+      "interrupt",
+      "imitate",
+      "immigrate"
+     ],
+     "a": 0,
+     "e": "indicate = göstermek, işaret etmek."
+    },
+    {
+     "q": "Rapid urbanisation has ---- the demand for affordable housing.",
+     "o": [
+      "alleviated",
+      "evaporated",
+      "intensified",
+      "withdrawn",
+      "apologised"
+     ],
+     "a": 2,
+     "e": "intensify = yoğunlaştırmak, artırmak; hızlı kentleşme konut talebini artırır.",
+     "l": 3
     }
    ]
   },
@@ -212,6 +540,22 @@
     {
      "f": "contradictory ne demektir?",
      "b": "Çelişkili."
+    },
+    {
+     "f": "Karşılaştırma (comparative) sıfatını güçlendiren zarflar hangileridir?",
+     "b": "much, far, a lot, considerably; en üstünlük için by far."
+    },
+    {
+     "f": "-ed ve -ing sıfatlarının farkı nedir (bored / boring)?",
+     "b": "-ed: kişinin hissettiği; -ing: o hissi uyandıran şey."
+    },
+    {
+     "f": "\"so\" ve \"such\" farkı nedir?",
+     "b": "so + sıfat/zarf + that; such (a) + (sıfat) + isim + that."
+    },
+    {
+     "f": "\"enough\" sıfat ve isimle hangi sırada kullanılır?",
+     "b": "Sıfattan sonra (strong enough), isimden önce (enough money)."
     }
    ],
    "questions": [
@@ -338,6 +682,317 @@
      ],
      "a": 0,
      "e": "Biri destekliyor, öbürü reddediyor → çelişkili: contradictory."
+    },
+    {
+     "q": "She speaks English very ----.",
+     "o": [
+      "fluent",
+      "fluency",
+      "influence",
+      "fluently",
+      "flowing"
+     ],
+     "a": 3,
+     "e": "Fiili (speaks) niteleyen zarf gerekir: fluently.",
+     "l": 1
+    },
+    {
+     "q": "This is the ---- building in the city.",
+     "o": [
+      "taller",
+      "most tall",
+      "tallest",
+      "tall",
+      "more taller"
+     ],
+     "a": 2,
+     "e": "'the' + en üstünlük: tall → the tallest.",
+     "l": 1
+    },
+    {
+     "q": "The exam was ---- than I expected.",
+     "o": [
+      "easiest",
+      "easier",
+      "more easy",
+      "easy",
+      "most easier"
+     ],
+     "a": 1,
+     "e": "'than' karşılaştırma ister: easy → easier.",
+     "l": 1
+    },
+    {
+     "q": "The film was so ---- that I fell asleep.",
+     "o": [
+      "boring",
+      "bored",
+      "bore",
+      "boredom",
+      "boringly"
+     ],
+     "a": 0,
+     "e": "Sıkıcı olan filmdir; hissi uyandıran şey -ing sıfatıyla anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "Prices have risen ---- over the past year.",
+     "o": [
+      "sharp",
+      "sharpen",
+      "sharpness",
+      "sharper",
+      "sharply"
+     ],
+     "a": 4,
+     "e": "Fiili (have risen) niteleyen zarf: sharply."
+    },
+    {
+     "q": "The more you practise, the ---- you become.",
+     "o": [
+      "best",
+      "better",
+      "good",
+      "well",
+      "more good"
+     ],
+     "a": 1,
+     "e": "'The + comparative, the + comparative': good → better."
+    },
+    {
+     "q": "The new phone is ---- as the old one; it costs exactly the same.",
+     "o": [
+      "as expensive",
+      "more expensive",
+      "the most expensive",
+      "expensive",
+      "so expensively"
+     ],
+     "a": 0,
+     "e": "Eşitlik karşılaştırması: as + sıfat + as."
+    },
+    {
+     "q": "The ---- growing population of the city puts pressure on public services.",
+     "o": [
+      "rapid",
+      "rapidity",
+      "rapider",
+      "rapidness",
+      "rapidly"
+     ],
+     "a": 4,
+     "e": "Sıfat görevindeki 'growing' kelimesini zarf niteler: rapidly."
+    },
+    {
+     "q": "Scientists have made ---- progress in understanding the brain.",
+     "o": [
+      "considerate",
+      "considerably",
+      "considerable",
+      "consideration",
+      "considering"
+     ],
+     "a": 2,
+     "e": "İsmi (progress) niteleyen sıfat: considerable (önemli ölçüde); considerate 'düşünceli' demektir.",
+     "l": 3
+    },
+    {
+     "q": "The professor gave a ---- account of the war, covering every major event.",
+     "o": [
+      "compulsory",
+      "competitive",
+      "complimentary",
+      "comprehensive",
+      "compatible"
+     ],
+     "a": 3,
+     "e": "comprehensive = kapsamlı; her önemli olayı kapsaması bunu gösterir.",
+     "l": 3
+    },
+    {
+     "q": "The economy is ---- dependent on tourism, so the pandemic hit it hard.",
+     "o": [
+      "hardly",
+      "heavy",
+      "lately",
+      "barely",
+      "heavily"
+     ],
+     "a": 4,
+     "e": "heavily dependent = büyük ölçüde bağımlı."
+    },
+    {
+     "q": "Despite years of research, the cause of the disease remains ----.",
+     "o": [
+      "unknown",
+      "unknowingly",
+      "knowledgeable",
+      "well-known",
+      "known"
+     ],
+     "a": 0,
+     "e": "'Despite' yıllarca süren araştırmaya rağmen nedenin hâlâ bilinmediğini gösterir."
+    },
+    {
+     "q": "Students who study ---- tend to get better grades.",
+     "o": [
+      "regular",
+      "regularly",
+      "regularity",
+      "regulate",
+      "regulation"
+     ],
+     "a": 1,
+     "e": "Fiili (study) niteleyen zarf: regularly."
+    },
+    {
+     "q": "The bridge is not ---- strong to carry heavy lorries.",
+     "o": [
+      "sufficient",
+      "enough",
+      "such",
+      "sufficiently",
+      "too"
+     ],
+     "a": 3,
+     "e": "Sıfattan önce gelen zarf 'sufficiently'dir; 'enough' sıfattan sonra gelir.",
+     "l": 3
+    },
+    {
+     "q": "It was ---- a difficult question that nobody could answer it.",
+     "o": [
+      "so",
+      "too",
+      "such",
+      "very",
+      "enough"
+     ],
+     "a": 2,
+     "e": "'such + a + sıfat + isim + that' kalıbı."
+    },
+    {
+     "q": "Rainfall in the region is ---- unpredictable, which makes farming difficult.",
+     "o": [
+      "high",
+      "highest",
+      "height",
+      "highly",
+      "heighten"
+     ],
+     "a": 3,
+     "e": "Sıfatı (unpredictable) niteleyen zarf: highly (son derece)."
+    },
+    {
+     "q": "The results were ---- similar to those of the previous study.",
+     "o": [
+      "remarkable",
+      "remarkably",
+      "remark",
+      "remarked",
+      "remarking"
+     ],
+     "a": 1,
+     "e": "Sıfatı (similar) niteleyen zarf: remarkably."
+    },
+    {
+     "q": "Air quality in the city has improved ---- since the new rules were introduced.",
+     "o": [
+      "significant",
+      "significance",
+      "significantly",
+      "signify",
+      "signified"
+     ],
+     "a": 2,
+     "e": "Fiili (has improved) niteleyen zarf: significantly."
+    },
+    {
+     "q": "The museum's collection is ---- the largest in the country.",
+     "o": [
+      "very",
+      "much more",
+      "so",
+      "too",
+      "by far"
+     ],
+     "a": 4,
+     "e": "En üstünlük derecesini güçlendiren ifade: by far.",
+     "l": 3
+    },
+    {
+     "q": "This method is ---- more efficient than the traditional one.",
+     "o": [
+      "far",
+      "very",
+      "too",
+      "so",
+      "most"
+     ],
+     "a": 0,
+     "e": "Karşılaştırma sıfatını güçlendiren zarf: far/much (very kullanılmaz).",
+     "l": 3
+    },
+    {
+     "q": "Many ---- animals, such as the tiger and the rhino, are protected by law.",
+     "o": [
+      "endangering",
+      "danger",
+      "dangerously",
+      "endangered",
+      "endanger"
+     ],
+     "a": 3,
+     "e": "Nesli tehlike altındaki hayvanlar: endangered (edilgen anlamlı sıfat)."
+    },
+    {
+     "q": "The two theories are not ---- exclusive; both may be partly true.",
+     "o": [
+      "mutual",
+      "mutually",
+      "mutuality",
+      "mutate",
+      "mutation"
+     ],
+     "a": 1,
+     "e": "'mutually exclusive' = birbirini dışlayan; sıfatı zarf niteler.",
+     "l": 3
+    },
+    {
+     "q": "The child was ---- afraid of the dark that she couldn't sleep alone.",
+     "o": [
+      "so",
+      "such",
+      "too",
+      "enough",
+      "very"
+     ],
+     "a": 0,
+     "e": "'so + sıfat + that' kalıbı.",
+     "l": 1
+    },
+    {
+     "q": "Rising temperatures are a ---- threat to coral reefs.",
+     "o": [
+      "grown",
+      "grow",
+      "growing",
+      "growth",
+      "grows"
+     ],
+     "a": 2,
+     "e": "İsmi (threat) niteleyen sıfat: growing (giderek artan)."
+    },
+    {
+     "q": "She answered all the questions ---- and confidently.",
+     "o": [
+      "accurate",
+      "accuracy",
+      "accuse",
+      "accurateness",
+      "accurately"
+     ],
+     "a": 4,
+     "e": "'and confidently' ile paralel zarf gerekir: accurately."
     }
    ]
   },
@@ -379,6 +1034,22 @@
     {
      "f": "cope ---- ?",
      "b": "cope with: başa çıkmak."
+    },
+    {
+     "f": "break out ile break down farkı nedir?",
+     "b": "break out: (savaş, yangın, salgın) patlak vermek; break down: bozulmak / çökmek."
+    },
+    {
+     "f": "put up with ne demektir?",
+     "b": "Katlanmak, tahammül etmek (= tolerate)."
+    },
+    {
+     "f": "come up with ne demektir?",
+     "b": "(Fikir, çözüm) bulmak, ortaya atmak."
+    },
+    {
+     "f": "bring about ne demektir?",
+     "b": "Neden olmak, yol açmak (= cause)."
     }
    ],
    "questions": [
@@ -505,6 +1176,317 @@
      ],
      "a": 0,
      "e": "put off = ertelemek."
+    },
+    {
+     "q": "Please ---- your coat; it's warm inside.",
+     "o": [
+      "put on",
+      "turn up",
+      "get over",
+      "run out",
+      "take off"
+     ],
+     "a": 4,
+     "e": "take off = (giysi) çıkarmak; içerisi sıcak.",
+     "l": 1
+    },
+    {
+     "q": "We have ---- milk; can you buy some on your way home?",
+     "o": [
+      "run out of",
+      "run into",
+      "made up",
+      "set off",
+      "come across"
+     ],
+     "a": 0,
+     "e": "run out of = tükenmek, bitmek.",
+     "l": 1
+    },
+    {
+     "q": "It took her months to ---- the death of her father.",
+     "o": [
+      "get on",
+      "get over",
+      "take after",
+      "bring up",
+      "set up"
+     ],
+     "a": 1,
+     "e": "get over = (hastalık, acı) atlatmak.",
+     "l": 1
+    },
+    {
+     "q": "He ---- his grandfather; they have the same eyes and smile.",
+     "o": [
+      "takes over",
+      "looks for",
+      "takes after",
+      "turns down",
+      "puts up"
+     ],
+     "a": 2,
+     "e": "take after = (aile büyüğüne) çekmek, benzemek."
+    },
+    {
+     "q": "She ---- the job offer because the salary was too low.",
+     "o": [
+      "turned up",
+      "brought about",
+      "filled in",
+      "turned down",
+      "held on"
+     ],
+     "a": 3,
+     "e": "turn down = reddetmek."
+    },
+    {
+     "q": "We ---- early in the morning to avoid the traffic.",
+     "o": [
+      "put up",
+      "broke out",
+      "gave in",
+      "looked up",
+      "set off"
+     ],
+     "a": 4,
+     "e": "set off = yola çıkmak."
+    },
+    {
+     "q": "Please ---- this form and return it to the reception desk.",
+     "o": [
+      "fill in",
+      "take in",
+      "break in",
+      "give in",
+      "drop in"
+     ],
+     "a": 0,
+     "e": "fill in = (form) doldurmak."
+    },
+    {
+     "q": "The car ---- on the motorway, so we had to call a mechanic.",
+     "o": [
+      "broke up",
+      "broke out",
+      "brought up",
+      "broke down",
+      "went off"
+     ],
+     "a": 3,
+     "e": "break down = (araç, makine) bozulmak."
+    },
+    {
+     "q": "World War I ---- in 1914.",
+     "o": [
+      "broke down",
+      "broke out",
+      "took off",
+      "turned out",
+      "set up"
+     ],
+     "a": 1,
+     "e": "break out = (savaş, yangın) patlak vermek."
+    },
+    {
+     "q": "The new government promised to ---- corruption.",
+     "o": [
+      "put up with",
+      "come up with",
+      "do away with",
+      "catch up with",
+      "keep up with"
+     ],
+     "a": 2,
+     "e": "do away with = ortadan kaldırmak, son vermek.",
+     "l": 3
+    },
+    {
+     "q": "I can't ---- his rude behaviour any longer.",
+     "o": [
+      "come up with",
+      "look down on",
+      "get away with",
+      "put up with",
+      "run out of"
+     ],
+     "a": 3,
+     "e": "put up with = katlanmak, tahammül etmek."
+    },
+    {
+     "q": "The engineers ---- a brilliant solution to the problem.",
+     "o": [
+      "came down with",
+      "got on with",
+      "came up with",
+      "fell out with",
+      "put up with"
+     ],
+     "a": 2,
+     "e": "come up with = (fikir, çözüm) bulmak."
+    },
+    {
+     "q": "It ---- that the rumours were completely false.",
+     "o": [
+      "turned over",
+      "took up",
+      "made out",
+      "gave away",
+      "turned out"
+     ],
+     "a": 4,
+     "e": "turn out = ... olduğu ortaya çıkmak.",
+     "l": 3
+    },
+    {
+     "q": "She ---- the piano at the age of forty.",
+     "o": [
+      "took up",
+      "took off",
+      "gave off",
+      "put out",
+      "ran over"
+     ],
+     "a": 0,
+     "e": "take up = (hobi, uğraş) başlamak."
+    },
+    {
+     "q": "The plane ---- an hour late because of the storm.",
+     "o": [
+      "took up",
+      "took off",
+      "took after",
+      "set up",
+      "gave out"
+     ],
+     "a": 1,
+     "e": "take off = (uçak) havalanmak.",
+     "l": 1
+    },
+    {
+     "q": "Firefighters managed to ---- the fire before it reached the forest.",
+     "o": [
+      "put out",
+      "put off",
+      "put on",
+      "bring out",
+      "give off"
+     ],
+     "a": 0,
+     "e": "put out = (ateş) söndürmek."
+    },
+    {
+     "q": "The company was ---- in 1998 by two university students.",
+     "o": [
+      "set off",
+      "put away",
+      "turned in",
+      "set up",
+      "brought down"
+     ],
+     "a": 3,
+     "e": "set up = kurmak."
+    },
+    {
+     "q": "Students must ---- their assignments before Friday.",
+     "o": [
+      "give up",
+      "hand in",
+      "call off",
+      "break in",
+      "look up"
+     ],
+     "a": 1,
+     "e": "hand in = teslim etmek."
+    },
+    {
+     "q": "Please ---- the TV; I'm trying to sleep.",
+     "o": [
+      "turn on",
+      "turn up",
+      "turn into",
+      "turn over",
+      "turn off"
+     ],
+     "a": 4,
+     "e": "turn off = kapatmak; uyumaya çalışan kişi televizyonun kapanmasını ister.",
+     "l": 1
+    },
+    {
+     "q": "The scandal ---- the resignation of the minister.",
+     "o": [
+      "brought up",
+      "brought in",
+      "brought about",
+      "brought back",
+      "brought out"
+     ],
+     "a": 2,
+     "e": "bring about = neden olmak, yol açmak.",
+     "l": 3
+    },
+    {
+     "q": "Many species are ---- because of habitat loss.",
+     "o": [
+      "dying down",
+      "dying out",
+      "giving off",
+      "carrying on",
+      "looking up"
+     ],
+     "a": 1,
+     "e": "die out = (tür) tükenmek, nesli yok olmak.",
+     "l": 3
+    },
+    {
+     "q": "The manager was accused ---- stealing company funds.",
+     "o": [
+      "for",
+      "with",
+      "of",
+      "about",
+      "on"
+     ],
+     "a": 2,
+     "e": "accuse sb of sth = birini bir şeyle suçlamak."
+    },
+    {
+     "q": "Too much sugar can contribute ---- obesity and diabetes.",
+     "o": [
+      "to",
+      "for",
+      "on",
+      "at",
+      "with"
+     ],
+     "a": 0,
+     "e": "contribute to = katkıda bulunmak, yol açmak."
+    },
+    {
+     "q": "Tourism ---- nearly a third of the island's income.",
+     "o": [
+      "looks after",
+      "takes over",
+      "gets along",
+      "sets aside",
+      "accounts for"
+     ],
+     "a": 4,
+     "e": "account for = (oranı) oluşturmak.",
+     "l": 3
+    },
+    {
+     "q": "She is very good ---- solving complex problems.",
+     "o": [
+      "in",
+      "on",
+      "for",
+      "at",
+      "with"
+     ],
+     "a": 3,
+     "e": "be good at = ... konusunda iyi olmak.",
+     "l": 1
     }
    ]
   }

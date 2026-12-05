@@ -37,6 +37,22 @@
      "f": "Since + geçmiş zaman ana cümlede ne ister?",
      "b": "Present Perfect.",
      "hot": true
+    },
+    {
+     "f": "Cümle tamamlamada ilk neye bakılır?",
+     "b": "Zaman uyumuna ve bağlacın anlamına (zıtlık, neden, sonuç, koşul)."
+    },
+    {
+     "f": "\"Although / Even though\" ile başlayan cümle nasıl tamamlanır?",
+     "b": "Beklenenin tersi bir sonuçla."
+    },
+    {
+     "f": "\"It was only after ...\" yapısında boşluğa ne gelir?",
+     "b": "that + cümle: It was only after ... that he realised ..."
+    },
+    {
+     "f": "\"The + comparative ..., the + comparative ...\" örneği?",
+     "b": "The more you read, the better you write."
     }
    ],
    "questions": [
@@ -162,6 +178,318 @@
      "a": 0,
      "e": "It was not until ... that ... kalıbı.",
      "l": 3
+    },
+    {
+     "q": "Because the museum was closed for renovation, ----.",
+     "o": [
+      "it attracted a record number of visitors that day",
+      "the paintings had been sold years ago",
+      "we will buy tickets online",
+      "we visited the old castle instead",
+      "the guide is explaining its history"
+     ],
+     "a": 3,
+     "e": "Müze kapalı olduğu için başka bir yer ziyaret edildi; neden-sonuç ve zaman uyumlu.",
+     "l": 1
+    },
+    {
+     "q": "If you water the plants regularly, ----.",
+     "o": [
+      "they would have died",
+      "they had been green",
+      "they grew last year",
+      "they were never watered",
+      "they will grow healthy and strong"
+     ],
+     "a": 4,
+     "e": "Type 1 koşul: If + present, will + V1.",
+     "l": 1
+    },
+    {
+     "q": "----, she still managed to finish the marathon.",
+     "o": [
+      "Because she had trained for months",
+      "Although she had injured her ankle",
+      "Since the weather was perfect",
+      "Because she had the best equipment",
+      "So that she could win"
+     ],
+     "a": 1,
+     "e": "'still' zıtlık gösterir; Although ile başlayan engel bildiren yan cümle uygundur.",
+     "l": 1
+    },
+    {
+     "q": "The scientists repeated the experiment several times ----.",
+     "o": [
+      "so that they could be sure of the results",
+      "although they wanted reliable results",
+      "unless the results were accurate",
+      "because of they had time",
+      "even if the results are published"
+     ],
+     "a": 0,
+     "e": "Deneyin tekrarlanma amacı: so that + could."
+    },
+    {
+     "q": "Whereas some people learn best by reading, ----.",
+     "o": [
+      "reading is the best way to learn",
+      "books are becoming cheaper",
+      "others prefer to learn through practice",
+      "they also enjoy reading",
+      "so do many teachers"
+     ],
+     "a": 2,
+     "e": "Whereas iki grubu karşılaştırır: some people ... others ...",
+     "l": 1
+    },
+    {
+     "q": "The new bridge will reduce travel time considerably ----.",
+     "o": [
+      "after it had been built",
+      "once it is completed",
+      "when it was opened last year",
+      "until it was designed",
+      "since it has been closed"
+     ],
+     "a": 1,
+     "e": "Gelecek (will) ile uyumlu zaman yan cümlesi: once + present."
+    },
+    {
+     "q": "----, the experiment would have been a complete failure.",
+     "o": [
+      "If the team notices the error",
+      "Unless the team notices the error",
+      "As the team noticed the error",
+      "Had the team not noticed the error in time",
+      "When the team will notice the error"
+     ],
+     "a": 3,
+     "e": "'would have been' Type 3 sonucudur; koşul devrik 'Had ... not' olmalı."
+    },
+    {
+     "q": "So many people applied for the job ----.",
+     "o": [
+      "because the salary was low",
+      "although the company needed more staff",
+      "that the company had to hold extra interviews",
+      "unless they had experience",
+      "in order that the job was easy"
+     ],
+     "a": 2,
+     "e": "'so many ... that' kalıbı sonuç bildirir."
+    },
+    {
+     "q": "No sooner had the film started ----.",
+     "o": [
+      "than the lights in the cinema went out",
+      "when the audience had left",
+      "that everybody enjoyed it",
+      "then the tickets sold out",
+      "as soon as we arrived"
+     ],
+     "a": 0,
+     "e": "'No sooner ... than' kalıbı tamamlanmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "It is widely believed that regular reading ----.",
+     "o": [
+      "to improve vocabulary",
+      "improving vocabulary",
+      "being improved concentration",
+      "for improving concentration",
+      "improves vocabulary and concentration"
+     ],
+     "a": 4,
+     "e": "'that' sonrası özne + çekimli fiil gerekir: reading improves."
+    },
+    {
+     "q": "Not only did the storm damage hundreds of homes, ----.",
+     "o": [
+      "but it also left thousands without electricity",
+      "and therefore it was very weak",
+      "so people were happy",
+      "but nobody was affected",
+      "or the roads were repaired"
+     ],
+     "a": 0,
+     "e": "'Not only ... but also' kalıbı ve olumsuz etkilerin sıralanması.",
+     "l": 1
+    },
+    {
+     "q": "Even though the city has an excellent public transport system, ----.",
+     "o": [
+      "most people use buses and trains every day",
+      "it is easy to get around without a car",
+      "tickets are cheap and widely available",
+      "many residents still prefer to drive to work",
+      "the metro runs every five minutes"
+     ],
+     "a": 3,
+     "e": "'Even though' beklenmedik bir sonuç ister: iyi toplu taşımaya rağmen araba kullanmak."
+    },
+    {
+     "q": "The harder the task seemed, ----.",
+     "o": [
+      "she gave up more easily",
+      "the more determined she became",
+      "the most she tried",
+      "more determined she became",
+      "she became the more determined"
+     ],
+     "a": 1,
+     "e": "'The + comparative ..., the + comparative ...' kalıbı.",
+     "l": 3
+    },
+    {
+     "q": "Unless the two sides agree to compromise, ----.",
+     "o": [
+      "the agreement was signed last week",
+      "they reached an agreement easily",
+      "both sides were satisfied",
+      "peace would have been achieved",
+      "the negotiations are likely to fail"
+     ],
+     "a": 4,
+     "e": "Unless + present → gelecekteki olası olumsuz sonuç.",
+     "l": 1
+    },
+    {
+     "q": "The ancient city was buried under volcanic ash, ----.",
+     "o": [
+      "who lived there for many years",
+      "whose volcano erupts every day",
+      "which helped preserve its buildings for centuries",
+      "because of it was very old",
+      "although it is located near a volcano"
+     ],
+     "a": 2,
+     "e": "Virgülden sonra 'which' önceki cümlenin tamamını niteler: kül binaları korudu."
+    },
+    {
+     "q": "----, the company was forced to close several of its factories.",
+     "o": [
+      "Faced with falling sales and rising costs",
+      "Having made record profits",
+      "Thanks to growing demand",
+      "As its products became more popular",
+      "Although its sales had dropped"
+     ],
+     "a": 0,
+     "e": "Fabrikaların kapanmasının nedeni zor koşullardır: Faced with ... (ile karşılaşınca).",
+     "l": 3
+    },
+    {
+     "q": "Some scientists argue that the dinosaurs died out because of a giant asteroid, ----.",
+     "o": [
+      "so they all agree on a single cause",
+      "which proves that dinosaurs are still alive",
+      "because asteroids rarely hit the Earth",
+      "although no scientist has studied the subject",
+      "while others believe that volcanic activity also played a major role"
+     ],
+     "a": 4,
+     "e": "'Some ... while others ...' karşıt görüşleri bağlar."
+    },
+    {
+     "q": "It was only after he had moved abroad ----.",
+     "o": [
+      "when he was missing his family",
+      "which he had never missed",
+      "that he realised how much he missed his family",
+      "so that he misses his family",
+      "because his family was there"
+     ],
+     "a": 2,
+     "e": "'It was only after ... that ...' vurgu kalıbı.",
+     "l": 3
+    },
+    {
+     "q": "As people live longer, ----.",
+     "o": [
+      "the number of elderly people is falling",
+      "the demand for health care services is increasing",
+      "health care costs have disappeared",
+      "fewer doctors will be needed for older patients",
+      "children were born less often"
+     ],
+     "a": 1,
+     "e": "Uzayan yaşam sağlık hizmetlerine talebi artırır; 'As' burada 'arttıkça' anlamındadır."
+    },
+    {
+     "q": "Had the warning been taken seriously, ----.",
+     "o": [
+      "many people will be rescued",
+      "nobody listens to the experts",
+      "the disaster was predicted",
+      "many lives could have been saved",
+      "the town is safe now"
+     ],
+     "a": 3,
+     "e": "Devrik Type 3 koşulun sonucu: could/would have + V3.",
+     "l": 3
+    },
+    {
+     "q": "Although the region receives very little rain, ----.",
+     "o": [
+      "it is extremely dry most of the year",
+      "water is scarce and expensive",
+      "deserts cover much of the land",
+      "farmers grow a surprising variety of crops there",
+      "few plants can survive there"
+     ],
+     "a": 3,
+     "e": "Although beklenmeyen bir sonuç ister: az yağmura rağmen çeşitli ürün."
+    },
+    {
+     "q": "Many companies now allow employees to work from home ----.",
+     "o": [
+      "because offices were never needed",
+      "so that they can save the time spent commuting",
+      "although commuting takes a lot of time",
+      "in order that they had worked longer",
+      "unless they live near the office"
+     ],
+     "a": 1,
+     "e": "Evden çalışmanın amacı: so that + can."
+    },
+    {
+     "q": "By the time the ambulance arrived, ----.",
+     "o": [
+      "the man will have recovered",
+      "the neighbours are calling for help",
+      "the injured man had already been taken to hospital by a neighbour",
+      "the accident happens again",
+      "the injured man has been waiting for an hour"
+     ],
+     "a": 2,
+     "e": "'By the time + Past Simple' → ana cümle Past Perfect."
+    },
+    {
+     "q": "What makes this species unusual ----.",
+     "o": [
+      "is its ability to survive without water for months",
+      "that it lives in the desert",
+      "which can survive without water",
+      "because it survives without water",
+      "it is able to live for months"
+     ],
+     "a": 0,
+     "e": "'What ...' özne cümlesidir; ardından yüklem (is) gelmelidir.",
+     "l": 3
+    },
+    {
+     "q": "Provided that the funding is approved, ----.",
+     "o": [
+      "the library was built last year",
+      "the project had already been cancelled",
+      "nobody would have used the library",
+      "the old library has been closed since 2010",
+      "construction of the new library will begin in spring"
+     ],
+     "a": 4,
+     "e": "Provided that + present → gelecek sonuç (will)."
     }
    ]
   },
@@ -198,6 +526,22 @@
     {
      "f": "It is estimated that ...?",
      "b": "... olduğu tahmin ediliyor."
+    },
+    {
+     "f": "Çeviri sorularında önce neye bakılır?",
+     "b": "Ana fiil, zaman ve olumsuzluk; sonra bağlaçlar ve niceleyiciler (most, few, only)."
+    },
+    {
+     "f": "\"Far from + V-ing\" nasıl çevrilir?",
+     "b": "... şöyle dursun / ... bir yana."
+    },
+    {
+     "f": "\"The extent to which\" ne anlama gelir?",
+     "b": "... ne ölçüde / ne derecede."
+    },
+    {
+     "f": "\"Contrary to popular belief\" nasıl çevrilir?",
+     "b": "Sanılanın (yaygın inanışın) aksine."
     }
    ],
    "questions": [
@@ -323,6 +667,318 @@
      ],
      "a": 0,
      "e": "It is estimated = tahmin ediliyor; nearly half = yaklaşık yarısı."
+    },
+    {
+     "q": "„Many students find it difficult to concentrate when they are tired.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Yorgun öğrenciler genellikle daha iyi konsantre olur.",
+      "Pek çok öğrenci konsantre olamadığı için yorulur.",
+      "Öğrencilerin çoğu yorgunluğa rağmen kolayca odaklanabilir.",
+      "Pek çok öğrenci yorgun olduğunda konsantre olmakta zorlanır.",
+      "Bazı öğrenciler yorgun olmadıklarında bile odaklanamaz."
+     ],
+     "a": 3,
+     "e": "find it difficult = zorlanmak; when they are tired = yorgun olduklarında.",
+     "l": 1
+    },
+    {
+     "q": "„Kütüphane her gün sabah dokuzda açılır.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The library opened at nine yesterday morning.",
+      "The library has been open since nine o'clock.",
+      "The library opens at nine every morning.",
+      "The library closes at nine every morning.",
+      "Every morning at nine, people leave the library."
+     ],
+     "a": 2,
+     "e": "Her gün tekrarlanan durum Simple Present ile çevrilir: opens at nine every morning.",
+     "l": 1
+    },
+    {
+     "q": "„Unless we take action now, it may be too late to save the coral reefs.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Şimdi harekete geçtiğimiz için mercan resiflerini kurtarabiliriz.",
+      "Mercan resiflerini kurtarmak için harekete geçmek artık çok geç.",
+      "Mercan resiflerini kurtarmak için geç kalmadan harekete geçtik.",
+      "Harekete geçsek bile mercan resiflerini kurtarmak mümkün olmayabilir.",
+      "Şimdi harekete geçmezsek mercan resiflerini kurtarmak için çok geç olabilir."
+     ],
+     "a": 4,
+     "e": "Unless = -mezsek; may be too late = çok geç olabilir."
+    },
+    {
+     "q": "„Araştırmacılar, düzenli uykunun hafızayı güçlendirdiğini bulmuştur.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Researchers found it difficult to sleep regularly because of their memory.",
+      "Researchers have found that regular sleep strengthens memory.",
+      "Regular sleep was found to weaken memory by researchers.",
+      "Researchers have been trying to find out whether memory affects sleep.",
+      "According to researchers, memory is stronger in people who sleep less."
+     ],
+     "a": 1,
+     "e": "bulmuştur = have found; düzenli uyku hafızayı güçlendirir = regular sleep strengthens memory.",
+     "l": 1
+    },
+    {
+     "q": "„The report, which was published last month, has attracted considerable criticism.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Geçen ay yayımlanan rapor oldukça fazla eleştiri almıştır.",
+      "Geçen ay yayımlanacak olan rapor eleştirilere yol açabilir.",
+      "Rapor, aldığı eleştiriler nedeniyle geçen ay yayımlanmadı.",
+      "Geçen ay yayımlanan eleştiriler raporu dikkate almadı.",
+      "Rapor geçen ay yayımlandığında hiçbir eleştiri almadı."
+     ],
+     "a": 0,
+     "e": "which was published last month = geçen ay yayımlanan; considerable criticism = oldukça fazla eleştiri."
+    },
+    {
+     "q": "„Eğer daha erken yola çıksaydık, trafiğe takılmazdık.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "If we set off earlier, we won't get stuck in traffic.",
+      "If we had set off earlier, we wouldn't have got stuck in traffic.",
+      "We set off early so that we wouldn't get stuck in traffic.",
+      "Although we set off earlier, we got stuck in traffic.",
+      "Unless we set off earlier, we will get stuck in traffic."
+     ],
+     "a": 1,
+     "e": "Geçmişte gerçekleşmemiş koşul ve sonuç: Type 3 (had set off / wouldn't have got)."
+    },
+    {
+     "q": "„Not until the 20th century did women gain the right to vote in many countries.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Pek çok ülkede kadınlar 20. yüzyıldan önce oy kullanma hakkına sahipti.",
+      "20. yüzyılda pek çok ülkede kadınların oy hakkı kaldırıldı.",
+      "Kadınlar 20. yüzyılda oy kullanma hakkı için mücadele etmeye başladı.",
+      "Pek çok ülkede kadınlar ancak 20. yüzyılda oy kullanma hakkı elde etti.",
+      "Pek çok ülkede kadınlar 20. yüzyıla kadar oy kullanmayı reddetti."
+     ],
+     "a": 3,
+     "e": "Not until ... did = ancak ... -de; hak 20. yüzyıldan önce yoktu.",
+     "l": 3
+    },
+    {
+     "q": "„Teknolojinin hızla gelişmesi, bazı mesleklerin ortadan kalkmasına yol açabilir.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The rapid development of technology may lead to the disappearance of some professions.",
+      "Some professions have been developing rapidly thanks to technology.",
+      "Technology develops rapidly because some professions disappear.",
+      "The disappearance of some professions has slowed down technological development.",
+      "Rapid technological development will certainly create new professions."
+     ],
+     "a": 0,
+     "e": "yol açabilir = may lead to; ortadan kalkması = disappearance."
+    },
+    {
+     "q": "„It is essential that all participants register before the conference begins.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Konferans başladıktan sonra tüm katılımcılar kayıt yaptırabilir.",
+      "Katılımcıların bazıları konferanstan önce kayıt yaptırmadı.",
+      "Kayıt yaptıran tüm katılımcılar konferansa erken gelmelidir.",
+      "Konferansa katılmak için kayıt yaptırmak gerekli değildir.",
+      "Tüm katılımcıların konferans başlamadan önce kayıt yaptırması şarttır."
+     ],
+     "a": 4,
+     "e": "It is essential that = ... şarttır; before the conference begins = konferans başlamadan önce."
+    },
+    {
+     "q": "„Sanılanın aksine, yarasalar kör değildir.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "As is commonly believed, bats are blind.",
+      "Bats are believed to be blind because they fly at night.",
+      "Contrary to popular belief, bats are not blind.",
+      "Many people think bats can see better than other animals.",
+      "Bats, which are blind, are not popular animals."
+     ],
+     "a": 2,
+     "e": "Sanılanın aksine = contrary to popular belief; kör değildir = are not blind."
+    },
+    {
+     "q": "„The government has been criticised for failing to address the housing shortage.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Hükümet, konut sıkıntısını çözdüğü için övgü almıştır.",
+      "Hükümet, konut sıkıntısını eleştirenlere yanıt vermemiştir.",
+      "Konut sıkıntısı, hükümetin eleştirilerine rağmen sürmektedir.",
+      "Hükümet, konut sıkıntısını gidermekte başarısız olduğu için eleştirilmiştir.",
+      "Hükümet, konut sıkıntısının nedenlerini eleştirmiştir."
+     ],
+     "a": 3,
+     "e": "has been criticised for failing to = ... başarısız olduğu için eleştirilmiştir; address = ele almak, gidermek."
+    },
+    {
+     "q": "„Bu ilacın uzun süreli etkileri henüz bilinmemektedir.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The long-term effects of this drug have been well known for years.",
+      "This drug will be effective for a long time.",
+      "The long-term effects of this drug are not yet known.",
+      "Nobody wants to know the long-term effects of this drug.",
+      "The drug's effects lasted longer than expected."
+     ],
+     "a": 2,
+     "e": "henüz bilinmemektedir = are not yet known; uzun süreli etkiler = long-term effects.",
+     "l": 1
+    },
+    {
+     "q": "„Had it not been for the volunteers, the festival could not have taken place.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Gönüllüler olmasına rağmen festival gerçekleşemedi.",
+      "Festival gönüllüler sayesinde her yıl düzenleniyor.",
+      "Gönüllüler gelmeseydi festivale kimse katılmayacaktı.",
+      "Festival gerçekleşmediği için gönüllüler gelmedi.",
+      "Gönüllüler olmasaydı festival gerçekleşemezdi."
+     ],
+     "a": 4,
+     "e": "Had it not been for = ... olmasaydı; could not have taken place = gerçekleşemezdi.",
+     "l": 3
+    },
+    {
+     "q": "„Dünyadaki tatlı suyun büyük kısmı buzullarda depolanmıştır.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Glaciers store only a small part of the world's fresh water.",
+      "Most of the fresh water on Earth is stored in glaciers and ice sheets.",
+      "Most glaciers on Earth are melting because of fresh water.",
+      "Fresh water on Earth was stored in glaciers only in the past.",
+      "The world's glaciers contain more salt water than fresh water."
+     ],
+     "a": 1,
+     "e": "büyük kısmı = most of; depolanmıştır = is stored."
+    },
+    {
+     "q": "„The new policy is likely to benefit small businesses rather than large corporations.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Yeni politikanın büyük şirketlerden çok küçük işletmelere fayda sağlaması muhtemeldir.",
+      "Yeni politika hem küçük işletmelere hem de büyük şirketlere eşit fayda sağlayacaktır.",
+      "Yeni politika büyük şirketlerin küçük işletmeleri satın almasını kolaylaştırmaktadır.",
+      "Yeni politikanın küçük işletmelere zarar vermesi beklenmektedir.",
+      "Büyük şirketler yeni politikadan küçük işletmelerden daha çok yararlanacaktır."
+     ],
+     "a": 0,
+     "e": "is likely to = muhtemeldir; rather than = -den çok, yerine."
+    },
+    {
+     "q": "„Ne kadar çok pratik yaparsan, o kadar akıcı konuşursun.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "If you practised more, you spoke fluently.",
+      "You speak fluently, so you don't need to practise.",
+      "The more fluently you speak, the less you practise.",
+      "However much you practise, you won't speak fluently.",
+      "The more you practise, the more fluently you will speak."
+     ],
+     "a": 4,
+     "e": "Ne kadar ... o kadar = The more ..., the more ..."
+    },
+    {
+     "q": "„Scientists are not sure whether the ancient structure was a temple or an observatory.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Bilim insanları antik yapının hem tapınak hem de gözlemevi olarak kullanıldığını kanıtladı.",
+      "Bilim insanları, bu antik yapının bir tapınak mı yoksa bir gözlemevi mi olduğundan emin değil.",
+      "Bilim insanları antik yapının bir gözlemevi olduğundan emin.",
+      "Antik tapınak, bilim insanları tarafından gözlemevine dönüştürüldü.",
+      "Bilim insanları antik yapının ne zaman yapıldığını bilmiyor."
+     ],
+     "a": 1,
+     "e": "whether ... or ... = ... mı yoksa ... mı; not sure = emin değil."
+    },
+    {
+     "q": "„Toplantı, müdürün hastalanması nedeniyle ertelendi.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The manager postponed the meeting although he was ill.",
+      "The meeting was cancelled, so the manager fell ill.",
+      "The meeting was postponed because the manager fell ill.",
+      "The manager fell ill during the meeting.",
+      "Because the meeting was postponed, the manager was ill."
+     ],
+     "a": 2,
+     "e": "ertelendi = was postponed; müdürün hastalanması nedeniyle = because the manager fell ill.",
+     "l": 1
+    },
+    {
+     "q": "„Far from solving the problem, the new measures have made it even worse.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Yeni önlemler sorunu çözmek şöyle dursun, daha da kötüleştirdi.",
+      "Yeni önlemler sorunu tamamen olmasa da büyük ölçüde çözdü.",
+      "Sorun, yeni önlemler alınmadan önce daha kötüydü.",
+      "Yeni önlemler sorunu çözmeye yakındı ama zaman yetmedi.",
+      "Sorunu çözmek için uzak bölgelerde yeni önlemler alındı."
+     ],
+     "a": 0,
+     "e": "Far from + V-ing = ... şöyle dursun; even worse = daha da kötü.",
+     "l": 3
+    },
+    {
+     "q": "„Uzmanlar, iklim değişikliğinin tarımı ciddi biçimde etkileyeceği konusunda uyarıyor.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Experts claim that agriculture has no effect on climate change.",
+      "Climate change was seriously affected by agricultural experts.",
+      "Agricultural experts were warned about climate change.",
+      "Experts warn that climate change will seriously affect agriculture.",
+      "Experts doubt that climate change will have any effect on farming."
+     ],
+     "a": 3,
+     "e": "uyarıyor = warn; etkileyeceği = will affect.",
+     "l": 1
+    },
+    {
+     "q": "„Only a small proportion of the plastic we use is actually recycled.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Kullandığımız plastiğin büyük bölümü geri dönüştürülüyor.",
+      "Daha az plastik kullanırsak geri dönüşüm artar.",
+      "Plastiği geri dönüştürmek için yalnızca küçük bir çaba yeterlidir.",
+      "Geri dönüştürülmüş plastik kullanmak giderek yaygınlaşıyor.",
+      "Kullandığımız plastiğin yalnızca küçük bir bölümü gerçekten geri dönüştürülüyor."
+     ],
+     "a": 4,
+     "e": "Only a small proportion = yalnızca küçük bir bölümü; is recycled = geri dönüştürülüyor."
+    },
+    {
+     "q": "„Proje, bütçe yetersizliğine rağmen zamanında tamamlandı.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The project couldn't be completed on time due to a lack of funds.",
+      "The project was completed on time despite the lack of funds.",
+      "Because the budget was sufficient, the project was finished early.",
+      "The budget was completed on time despite the project.",
+      "Although the project was on time, the budget ran out."
+     ],
+     "a": 1,
+     "e": "rağmen = despite; zamanında tamamlandı = was completed on time."
+    },
+    {
+     "q": "„The extent to which genes determine intelligence remains a matter of debate.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Genlerin zekâyı tamamen belirlediği artık tartışılmıyor.",
+      "Zekâ, genlerden çok çevre tarafından belirlenir.",
+      "Genler ve zekâ arasındaki ilişki hiç tartışılmamıştır.",
+      "Genlerin zekâyı ne ölçüde belirlediği hâlâ tartışma konusudur.",
+      "Zekâyı belirleyen genlerin sayısı tartışma yaratmıştır."
+     ],
+     "a": 3,
+     "e": "The extent to which = ne ölçüde; remains a matter of debate = hâlâ tartışma konusudur.",
+     "l": 3
+    },
+    {
+     "q": "„Ancak yeterli kanıt toplandıktan sonra bir sonuca varılabilir.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Enough evidence was collected after a conclusion had been reached.",
+      "A conclusion can be reached even without enough evidence.",
+      "Only after enough evidence has been collected can a conclusion be reached.",
+      "Only enough evidence was collected to reach a conclusion.",
+      "Before collecting evidence, a conclusion must be reached."
+     ],
+     "a": 2,
+     "e": "Ancak ... -dikten sonra = Only after ... + devrik yapı (can a conclusion be reached).",
+     "l": 3
+    },
+    {
+     "q": "„Whatever the reason may be, the decline in bird populations is alarming.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Nedeni ne olursa olsun, kuş popülasyonlarındaki azalma endişe vericidir.",
+      "Kuş popülasyonlarındaki azalmanın nedeni artık bilinmektedir.",
+      "Kuş popülasyonları azaldığı için alarm sistemleri kuruldu.",
+      "Kuş popülasyonlarının azalmasının tek nedeni belirsizdir.",
+      "Kuş popülasyonları, nedenleri anlaşılmadan artmaya başladı."
+     ],
+     "a": 0,
+     "e": "Whatever the reason may be = nedeni ne olursa olsun; alarming = endişe verici.",
+     "l": 3
     }
    ]
   },
@@ -364,6 +1020,22 @@
      "f": "Hardly had X when Y ne demek?",
      "b": "X olur olmaz Y oldu.",
      "hot": true
+    },
+    {
+     "f": "Anlam bütünlüğünü bozan cümle sorusunda nasıl ilerlenir?",
+     "b": "Önce ana konuyu bul; aynı anahtar kelimeyi taşısa bile akışı başka konuya götüren cümleyi seç."
+    },
+    {
+     "f": "\"few\" ile \"a few\" farkı nedir?",
+     "b": "few: çok az (olumsuz anlam); a few: birkaç (olumlu anlam)."
+    },
+    {
+     "f": "Paragrafta boşluktan sonra \"As a result\" geliyorsa boşluğa ne gelmelidir?",
+     "b": "Sonraki cümlede anlatılan sonucun nedeni."
+    },
+    {
+     "f": "\"The author's main purpose\" soruları neyi sorar?",
+     "b": "Yazarın amacını: bilgi vermek, bir inanışı çürütmek, karşılaştırmak vb."
     }
    ],
    "questions": [
@@ -491,6 +1163,327 @@
      ],
      "a": 0,
      "e": "by no means as ... as = hiç de ... kadar değil: beklenenden çok daha az etkili."
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Regular physical activity has many benefits for mental health. (II) Many gyms offer discounted memberships to students. (III) Exercise increases the release of chemicals in the brain that improve mood. (IV) It can also reduce symptoms of anxiety and depression. (V) For this reason, doctors increasingly recommend exercise as part of treatment.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Parça egzersizin ruh sağlığına yararlarını anlatır; II. cümle spor salonu üyelik indirimlerine geçerek akışı bozar.",
+     "sabit": true,
+     "l": 1
+    },
+    {
+     "q": "„Honey can last for a very long time if it is stored properly. Its low water content and high acidity make it very difficult for bacteria to grow. Archaeologists have even found pots of honey in ancient tombs that had hardly changed over thousands of years.“ It is clear from the passage that ----.",
+     "o": [
+      "bacteria grow easily in honey",
+      "honey should be stored in tombs",
+      "honey's chemical properties help it to last for a very long time",
+      "ancient people did not eat honey",
+      "honey has a high water content"
+     ],
+     "a": 2,
+     "e": "Parça balın az su ve yüksek asit içeriği sayesinde bozulmadan kaldığını söyler.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Desert plants have developed several ways to survive with very little water. (II) Many of them have thick, waxy leaves that reduce water loss. (III) Others, such as cacti, store water in their stems. (IV) Some species have extremely long roots that reach underground water. (V) Deserts are also home to a surprising number of reptiles.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça çöl bitkilerinin susuzluğa uyumunu anlatır; V. cümle sürüngenlere geçer.",
+     "sabit": true
+    },
+    {
+     "q": "„The term 'urban heat island' refers to the fact that cities are often several degrees warmer than the surrounding countryside. Concrete and asphalt absorb heat during the day and release it slowly at night, while the lack of trees means there is less shade and cooling. Planting trees and creating green roofs are among the measures cities use to reduce the effect.“ According to the passage, ----.",
+     "o": [
+      "the countryside is usually warmer than cities",
+      "green roofs increase the heat in cities",
+      "concrete releases heat faster than soil during the day",
+      "trees have no effect on city temperatures",
+      "the materials used in cities contribute to higher urban temperatures"
+     ],
+     "a": 4,
+     "e": "Parçaya göre beton ve asfalt ısıyı depolayıp gece yavaşça bıraktığı için şehirler daha sıcaktır."
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Many people enjoy reading novels while they are on holiday. (II) Libraries have changed significantly in the digital age. (III) Besides lending books, many now offer free internet access and computer courses. (IV) Many also provide e-books that members can borrow online. (V) As a result, libraries have become community centres rather than just places to store books.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 0,
+     "e": "Parça kütüphanelerin dijital çağdaki değişimini anlatır; I. cümle tatilde roman okumaktan söz eder ve konu dışıdır.",
+     "sabit": true,
+     "l": 3
+    },
+    {
+     "q": "„For centuries, the Silk Road connected China with the Mediterranean world. Although it is named after silk, many other goods, such as spices, paper and precious metals, travelled along it. Equally important was the exchange of ideas, religions and technologies between distant cultures.“ The main idea of the passage is that ----.",
+     "o": [
+      "silk was the only product traded on the Silk Road",
+      "the Silk Road connected China only with India",
+      "religions spread mainly by sea rather than by land",
+      "the Silk Road was important for cultural as well as commercial exchange",
+      "paper was first produced in the Mediterranean world"
+     ],
+     "a": 3,
+     "e": "Parça hem ticari ürünlerin hem de fikir ve kültürlerin bu yolla taşındığını vurgular."
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Recycling helps to reduce the amount of waste sent to landfills. (II) It also saves energy, because making products from recycled materials usually requires less energy than making them from raw materials. (III) Some people collect old glass bottles as a hobby because of their attractive shapes. (IV) Moreover, recycling reduces the need to extract new raw materials such as metal ores. (V) For these reasons, many cities have introduced recycling programmes.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Parça geri dönüşümün yararlarını sıralar; III. cümle şişe biriktirme hobisinden söz eder.",
+     "sabit": true
+    },
+    {
+     "q": "„Many people believe that multitasking makes them more productive. However, research shows that the brain cannot fully focus on two demanding tasks at once. Instead, it switches rapidly between them, and each switch costs time and increases the chance of errors.“ The author's main purpose is to ----.",
+     "o": [
+      "challenge a common belief about multitasking",
+      "encourage people to do several things at once",
+      "describe the structure of the human brain",
+      "compare different types of jobs",
+      "explain how to become a faster reader"
+     ],
+     "a": 0,
+     "e": "Yazar, çoklu görevin verimliliği artırdığı inancını araştırmalarla çürütmektedir."
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Sleep patterns change significantly during adolescence. (II) Teenagers' internal body clocks shift, making them feel sleepy later at night. (III) However, early school start times force them to wake up early. (IV) Some teenagers prefer to study in groups rather than alone. (V) As a result, many teenagers do not get enough sleep, which can affect their performance at school.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça ergenlikte uyku düzenini anlatır; IV. cümle grup çalışmasına geçerek akışı bozar.",
+     "sabit": true
+    },
+    {
+     "q": "„Bilingual children sometimes mix words from both languages in a single sentence. Parents may worry that this is a sign of confusion, but linguists say it is a normal part of bilingual development. In fact, such mixing often shows that the child is skilfully using all the language resources available.“ It can be inferred from the passage that ----.",
+     "o": [
+      "bilingual children learn languages more slowly than others",
+      "parents' concerns about language mixing are usually unnecessary",
+      "linguists advise parents to stop children from mixing languages",
+      "mixing languages is a sign of a learning disorder",
+      "children should learn only one language at a time"
+     ],
+     "a": 1,
+     "e": "Dilbilimciler karıştırmanın normal ve hatta beceri göstergesi olduğunu söylediğine göre ailelerin endişesi yersizdir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Volunteering offers benefits not only to communities but also to volunteers themselves. (II) Charities in many countries depend heavily on government funding. (III) People who volunteer often report feeling happier and less stressed. (IV) They also gain new skills and expand their social networks. (V) Some studies even suggest that volunteering is linked to better physical health.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Parça gönüllülüğün gönüllülere yararlarını anlatır; II. cümle hayır kurumlarının finansmanına geçer.",
+     "sabit": true,
+     "l": 3
+    },
+    {
+     "q": "„A popular myth claims that glass is actually a slow-moving liquid, which is why old church windows are thicker at the bottom. Scientists have rejected this idea. The uneven thickness is due to the way glass was made in the past, and builders often placed the thicker edge at the bottom for stability.“ According to the passage, old windows are often thicker at the bottom because of ----.",
+     "o": [
+      "the slow downward flow of glass over centuries",
+      "how the glass was produced and installed",
+      "the unstable ground under old churches",
+      "builders' wish to let in less light",
+      "the extra weight glass gains as it ages"
+     ],
+     "a": 1,
+     "e": "Parçaya göre kalınlık farkı eski üretim yönteminden ve kalın kenarın alta yerleştirilmesinden kaynaklanır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Octopuses are considered among the most intelligent invertebrates. (II) They can solve puzzles, open jars and escape from tanks. (III) Some have even been observed using coconut shells as shelters. (IV) Researchers believe their large and complex nervous system makes such behaviour possible. (V) Octopus is a popular dish in many Mediterranean countries.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça ahtapotların zekâsını anlatır; V. cümle yemek kültürüne geçer.",
+     "sabit": true,
+     "l": 1
+    },
+    {
+     "q": "„The Mediterranean diet, rich in vegetables, fruit, olive oil, fish and whole grains, has long been associated with a lower risk of heart disease. Researchers believe that it is not one single food but the combination of these foods that produces the benefits.“ According to researchers, ----.",
+     "o": [
+      "olive oil alone prevents heart disease",
+      "people should avoid fish and whole grains",
+      "the diet has no effect on heart health",
+      "eating only fruit is the healthiest option",
+      "the health benefits come from the overall combination of foods"
+     ],
+     "a": 4,
+     "e": "Araştırmacılara göre fayda tek bir besinden değil, besinlerin bir aradalığından gelir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Remote work has become common in many industries in recent years. (II) Many employees appreciate the flexibility and the time saved on commuting. (III) Public transport fares have risen in several major cities. (IV) However, some workers complain of loneliness and difficulty separating work from home life. (V) Companies are therefore experimenting with hybrid models that combine office and home working.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Parça uzaktan çalışmanın artı ve eksilerini anlatır; III. cümle toplu taşıma ücretlerine geçer.",
+     "sabit": true,
+     "l": 3
+    },
+    {
+     "q": "„Electric scooters have become a popular way to travel short distances in cities. ----. As a result, several cities have introduced speed limits and banned riding on pavements.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "However, they have also caused a rise in accidents involving pedestrians",
+      "They were first designed for children",
+      "Many people also enjoy cycling at weekends",
+      "Electric cars are becoming cheaper every year",
+      "Most scooters are produced in large factories"
+     ],
+     "a": 0,
+     "e": "'As a result' ile gelen hız sınırı ve kaldırım yasağının nedeni boşlukta olmalı: yayalarla ilgili kazalar."
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) The invention of the printing press in the 15th century transformed European society. (II) Books, which had previously been copied by hand, could now be produced quickly and cheaply. (III) This allowed new ideas to spread far more widely than before. (IV) Modern printers can produce thousands of colour pages per hour. (V) Literacy rates also began to rise as books became more accessible.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça matbaanın Avrupa toplumuna etkisini anlatır; IV. cümle modern yazıcılara geçer.",
+     "sabit": true
+    },
+    {
+     "q": "„Some animals change colour depending on the season. ----. In summer, by contrast, its coat turns brown or grey to match the rocks and soil.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Many birds fly south in winter to find food",
+      "Foxes usually hunt small animals such as mice",
+      "The Arctic fox, for example, has a white coat in winter that blends in with the snow",
+      "Some people keep foxes as pets",
+      "Winter is the coldest season of the year"
+     ],
+     "a": 2,
+     "e": "Sonraki cümledeki 'its coat' ve 'In summer, by contrast' kışın renk değiştiren tek bir hayvan örneği gerektirir."
+    },
+    {
+     "q": "„Light pollution, caused by excessive artificial lighting at night, affects not only astronomers but also wildlife. Newly hatched sea turtles, for instance, use the light of the moon reflected on the sea to find their way to the water. Bright lights from nearby buildings can confuse them and lead them inland instead.“ The example of sea turtles is given to show that ----.",
+     "o": [
+      "sea turtles prefer to live near buildings",
+      "astronomers are the only people affected by light pollution",
+      "the moon is brighter near the coast",
+      "artificial light can disturb animals' natural behaviour",
+      "bright lights help sea turtles reach the sea"
+     ],
+     "a": 3,
+     "e": "Örnek, yapay ışığın yavru kaplumbağaların denize yönelmesini bozduğunu gösterir."
+    },
+    {
+     "q": "„The price of the tickets put many people off attending the concert.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The concert was postponed because ticket prices were too high.",
+      "Many people decided not to attend the concert because the tickets were too expensive.",
+      "Many people attended the concert even though the tickets were expensive.",
+      "The tickets were cheap, so many people attended the concert.",
+      "Ticket prices rose because many people wanted to attend the concert."
+     ],
+     "a": 1,
+     "e": "put sb off doing = birinin hevesini kaçırmak; bilet fiyatı yüzünden pek çok kişi gitmedi."
+    },
+    {
+     "q": "„It was such a complicated problem that even the experts could not solve it.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The problem was so complicated that even the experts were unable to solve it.",
+      "The experts solved the problem easily although it was complicated.",
+      "The problem was too simple for the experts to deal with.",
+      "Only the experts could solve such a complicated problem.",
+      "The problem became complicated because the experts could not solve it."
+     ],
+     "a": 0,
+     "e": "such ... that = so ... that; could not = were unable to.",
+     "l": 1
+    },
+    {
+     "q": "„You should have consulted a lawyer before signing the contract.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "You consulted a lawyer, but it was unnecessary.",
+      "You must consult a lawyer before you sign the contract.",
+      "It was a mistake for you not to consult a lawyer before signing the contract.",
+      "A lawyer advised you not to sign the contract.",
+      "You signed the contract after a lawyer had checked it."
+     ],
+     "a": 2,
+     "e": "should have + V3 geçmişte yapılmayan doğru eylemi eleştirir: avukata danışmaman hataydı."
+    },
+    {
+     "q": "„Few of the participants were aware of the true purpose of the study.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "All the participants knew the real purpose of the study.",
+      "A few participants refused to take part in the study.",
+      "The purpose of the study was explained to most participants.",
+      "Most of the participants did not know what the study was really for.",
+      "Many participants were interested in the purpose of the study."
+     ],
+     "a": 3,
+     "e": "'Few' olumsuz anlamlıdır (çok azı): katılımcıların çoğu amacı bilmiyordu.",
+     "l": 3
+    },
+    {
+     "q": "„No other planet in the solar system is as large as Jupiter.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Jupiter is larger than some, but not all, planets in the solar system.",
+      "Several planets are as large as Jupiter.",
+      "Jupiter is the only planet in the solar system.",
+      "No planet is smaller than Jupiter.",
+      "Jupiter is the largest planet in the solar system."
+     ],
+     "a": 4,
+     "e": "'Hiçbir gezegen Jüpiter kadar büyük değil' = Jüpiter en büyük gezegendir.",
+     "l": 1
+    },
+    {
+     "q": "„The flight was delayed on account of the heavy snow.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Despite the heavy snow, the flight left on time.",
+      "The flight was delayed until it started snowing.",
+      "Heavy snow caused the flight to be delayed.",
+      "The heavy snow stopped after the flight was delayed.",
+      "The flight was cancelled so that the snow could be cleared."
+     ],
+     "a": 2,
+     "e": "on account of = because of; rötarın nedeni yoğun kardır."
     }
    ]
   }

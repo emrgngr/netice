@@ -49,6 +49,26 @@
     {
      "f": "Koma pozisyonu kime verilir?",
      "b": "Bilinci kapalı ama solunumu olan kişiye."
+    },
+    {
+     "f": "İlk yardımcı ilaç verebilir mi?",
+     "b": "Hayır, ilk yardımda ilaç verilmez."
+    },
+    {
+     "f": "Bilinçsiz yetişkinde nabız nereden?",
+     "b": "Şah damarından (boyun)."
+    },
+    {
+     "f": "Bebekte kalp masajı?",
+     "b": "İki parmakla, göğüs kemiğinin alt yarısına."
+    },
+    {
+     "f": "Tam tıkanmada yetişkine?",
+     "b": "5 sırta vurma + 5 karına bası."
+    },
+    {
+     "f": "Araçtan omurga korunarak yaralı çıkarma?",
+     "b": "Rentek manevrası."
     }
    ],
    "questions": [
@@ -74,7 +94,7 @@
       "156",
       "177"
      ],
-     "a": 0,
+     "a": 1,
      "e": "Acil çağrı numarası 112'dir.",
      "l": 1
     },
@@ -123,7 +143,7 @@
       "30",
       "60"
      ],
-     "a": 0,
+     "a": 1,
      "e": "Bak-dinle-hisset 10 saniye uygulanır."
     },
     {
@@ -174,6 +194,528 @@
      "a": 0,
      "e": "İlk adım korumadır: önce ilk yardımcının ve olay yerinin güvenliği sağlanır.",
      "l": 1
+    },
+    {
+     "q": "İlk yardımın amaçları arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Hastaya ilaç vererek tedavi etmek",
+      "Hayati tehlikeyi ortadan kaldırmak",
+      "Yaşamsal fonksiyonların sürdürülmesini sağlamak",
+      "Hasta ya da yaralının durumunun kötüleşmesini önlemek",
+      "İyileşmeyi kolaylaştırmak"
+     ],
+     "a": 0,
+     "e": "İlk yardımcı tanı koymaz, ilaç vermez ve tedavi yapmaz; bunlar sağlık personelinin işidir.",
+     "l": 1
+    },
+    {
+     "q": "İlk yardımcının aşağıdaki davranışlarından hangisi yanlıştır?",
+     "o": [
+      "Kendi güvenliğini sağlaması",
+      "112'yi araması",
+      "Yaralıyı sakinleştirmesi",
+      "Gereksiz hareket ettirmemesi",
+      "Yaralıya ağrı kesici ilaç vermesi"
+     ],
+     "a": 4,
+     "e": "İlk yardımcı hiçbir şekilde ilaç vermez.",
+     "l": 1
+    },
+    {
+     "q": "112 aranırken aşağıdaki bilgilerden hangisinin verilmesi gerekmez?",
+     "o": [
+      "Olayın kesin yeri",
+      "Yaralıların kimlik numaraları",
+      "Olayın türü",
+      "Yaralı sayısı ve durumları",
+      "Arayanın adı ve aradığı numara"
+     ],
+     "a": 1,
+     "e": "112'ye yer, olay, yaralı sayısı ve durumu ile arayanın bilgisi verilir; kimlik numarası gerekmez.",
+     "l": 2
+    },
+    {
+     "q": "112 ile görüşmeyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Bilgileri hızla verip hemen telefonu kapatmak",
+      "Telefonu görevli kapatmadan kapatmamak",
+      "Yalnız adresi söyleyip kapatmak",
+      "Görevliye soru sordurmamak",
+      "Panik içinde bağırarak konuşmak"
+     ],
+     "a": 1,
+     "e": "Görevli gerekli bilgileri alıp yönlendirmeler yapacağından telefon onun kapatması beklenerek sonlandırılır.",
+     "l": 2
+    },
+    {
+     "q": "Bilinci kapalı bir yetişkinde hava yolunu açmak için hangi yöntem uygulanır?",
+     "o": [
+      "Baş geri - çene yukarı pozisyonu",
+      "Baş öne eğilir",
+      "Kişi yüzüstü çevrilir",
+      "Ağza su verilir",
+      "Kişi oturtulur"
+     ],
+     "a": 0,
+     "e": "Bilinçsiz kişide dil geriye kayarak hava yolunu tıkayabilir; baş geri itilip çene kaldırılarak yol açılır.",
+     "l": 1
+    },
+    {
+     "q": "Bilinci kapalı kişide hava yolu tıkanmasının en sık nedeni nedir?",
+     "o": [
+      "Burun kanaması",
+      "Dilin geriye kayması",
+      "Kol kırığı",
+      "Yüksek ateş",
+      "Göz yaralanması"
+     ],
+     "a": 1,
+     "e": "Bilinçsiz kişide kas gerginliği azalır ve dil geriye düşerek hava yolunu kapatabilir.",
+     "l": 2
+    },
+    {
+     "q": "Hayat kurtarma zincirinin ilk halkası hangisidir?",
+     "o": [
+      "Hastanede tedavi",
+      "Erken defibrilasyon",
+      "Durumun erken tanınması ve 112'nin aranması",
+      "İleri yaşam desteği",
+      "Rehabilitasyon"
+     ],
+     "a": 2,
+     "e": "Zincir, durumu fark edip yardım çağırmakla başlar; ardından temel yaşam desteği, defibrilasyon ve ileri yaşam desteği gelir.",
+     "l": 2
+    },
+    {
+     "q": "Otomatik eksternal defibrilatör (OED) ne amaçla kullanılır?",
+     "o": [
+      "Durmuş ya da düzensiz çalışan kalbe elektrik şoku vererek normal ritmi sağlamak için",
+      "Kan basıncını ölçmek için",
+      "Kırık kemikleri sabitlemek için",
+      "Yanık bölgesini soğutmak için",
+      "Kan şekerini ölçmek için"
+     ],
+     "a": 0,
+     "e": "OED, kalp durmasında uygun ritimlerde elektrik şoku vererek kalbin yeniden çalışmasına yardım eder.",
+     "l": 2
+    },
+    {
+     "q": "Bilinci kapalı bir yetişkinde nabız hangi atardamardan kontrol edilir?",
+     "o": [
+      "Şah damarı (boyun - karotis)",
+      "Ayak bileği atardamarı",
+      "El bileği atardamarı",
+      "Kasık atardamarı",
+      "Kol atardamarı"
+     ],
+     "a": 0,
+     "e": "Bilinçsiz yetişkinde en güvenilir nabız boyundaki şah damarından alınır.",
+     "l": 2
+    },
+    {
+     "q": "Bebeklerde nabız en uygun olarak nereden alınır?",
+     "o": [
+      "Şah damarından",
+      "Ayak bileğinden",
+      "Şakaktan",
+      "El bileğinden",
+      "Kol atardamarından (üst kolun iç yüzü)"
+     ],
+     "a": 4,
+     "e": "Bebeklerin boynu kısa olduğundan nabız üst kolun iç yüzündeki kol atardamarından alınır.",
+     "l": 3
+    },
+    {
+     "q": "Sağlıklı bir yetişkinde dakikadaki normal nabız sayısı yaklaşık hangi aralıktadır?",
+     "o": [
+      "60–100",
+      "20–40",
+      "40–50",
+      "120–160",
+      "160–200"
+     ],
+     "a": 0,
+     "e": "Sağlıklı bir yetişkinin dinlenme nabzı dakikada yaklaşık 60–100 arasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Sağlıklı bir yetişkinde dakikadaki normal solunum sayısı yaklaşık hangi aralıktadır?",
+     "o": [
+      "2–5",
+      "30–40",
+      "40–60",
+      "60–80",
+      "12–20"
+     ],
+     "a": 4,
+     "e": "Dinlenme hâlindeki yetişkin dakikada yaklaşık 12–20 kez solur.",
+     "l": 2
+    },
+    {
+     "q": "Kılcal dolum zamanı kontrolünde tırnak yatağı bastırılıp bırakıldığında rengin normalde ne kadar sürede geri gelmesi beklenir?",
+     "o": [
+      "10 saniyede",
+      "30 saniyede",
+      "2 saniye içinde",
+      "1 dakikada",
+      "Hiç geri gelmez"
+     ],
+     "a": 2,
+     "e": "Kılcal dolaşım normalse renk yaklaşık 2 saniye içinde geri döner; daha uzun sürmesi dolaşım bozukluğunu düşündürür.",
+     "l": 3
+    },
+    {
+     "q": "Temel yaşam desteğinde kalp masajı dakikada hangi hızla yapılır?",
+     "o": [
+      "100–120",
+      "30–40",
+      "50–60",
+      "60–80",
+      "150–180"
+     ],
+     "a": 0,
+     "e": "Etkili göğüs basısı için dakikada 100–120 bası yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Kalp masajı sırasında her basıdan sonra yapılması gereken nedir?",
+     "o": [
+      "Elleri göğüsten tamamen kaldırıp başka yere koymak",
+      "Nabız kontrol etmek",
+      "Göğsün tamamen eski hâline gelmesine izin vermek",
+      "Göğsü yana itmek",
+      "Bası arasında 10 saniye beklemek"
+     ],
+     "a": 2,
+     "e": "Basılar arasında göğüs kafesinin tam olarak geri gelmesi, kalbin yeniden kanla dolmasını sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Yetişkinde kalp masajı yapılırken ilk yardımcının kollarının konumu nasıl olmalıdır?",
+     "o": [
+      "Dirsekler bükülmeden, kollar göğse dik olmalıdır",
+      "Dirsekler bükülü olmalıdır",
+      "Tek kol kullanılmalıdır",
+      "Kollar göğse paralel olmalıdır",
+      "Avuçlar karına yerleştirilmelidir"
+     ],
+     "a": 0,
+     "e": "Kollar dik ve dirsekler kilitli tutulursa vücut ağırlığı kullanılarak etkili bası yapılır.",
+     "l": 2
+    },
+    {
+     "q": "Bebeklerde kalp masajı nasıl uygulanır?",
+     "o": [
+      "İki el üst üste konularak",
+      "Tek elin topuğuyla karına",
+      "İki parmakla, göğüs kemiğinin alt yarısına",
+      "Yumrukla göğsün sol tarafına",
+      "Avuç içiyle sırta"
+     ],
+     "a": 2,
+     "e": "Bebeklerde göğüs kafesi küçük olduğundan bası iki parmakla göğüs kemiğinin alt yarısına uygulanır.",
+     "l": 2
+    },
+    {
+     "q": "Çocuk ve bebeklerde temel yaşam desteğine başlarken, yetişkinden farklı olarak ne yapılır?",
+     "o": [
+      "Hiç solunum verilmez",
+      "Kalp masajı yapılmaz",
+      "Önce sırta vurulur",
+      "Kalp masajından önce 5 kurtarıcı solunum verilir",
+      "Ayakları yukarı kaldırılır"
+     ],
+     "a": 3,
+     "e": "Çocuk ve bebeklerde kalp durması genellikle solunum kaynaklı olduğundan 5 kurtarıcı solunumla başlanır.",
+     "l": 3
+    },
+    {
+     "q": "Bilinci kapalı, solunumu olmayan bir yetişkine temel yaşam desteği ne zamana kadar sürdürülür?",
+     "o": [
+      "Sadece 1 dakika",
+      "Sadece 5 döngü",
+      "Kişi ilk kez nefes alana kadar ve sonra hemen bırakılır",
+      "Sağlık ekibi gelene, kişi uyanana ya da ilk yardımcı yorulup devam edemeyene kadar",
+      "10 bası yapılana kadar"
+     ],
+     "a": 3,
+     "e": "TYD; kişi kendine gelene, sağlık ekibi devralana ya da ilk yardımcı tükenene kadar kesintisiz sürdürülür.",
+     "l": 2
+    },
+    {
+     "q": "Koma pozisyonu (derlenme pozisyonu) verilmesinin temel amacı nedir?",
+     "o": [
+      "Kanamayı durdurmak",
+      "Kusmuk ve salgılarla hava yolunun tıkanmasını önlemek",
+      "Kırığı sabitlemek",
+      "Ateşi düşürmek",
+      "Kalp masajını kolaylaştırmak"
+     ],
+     "a": 1,
+     "e": "Yan yatış pozisyonunda ağızdaki salgılar dışarı akar, dil geriye kaçmaz ve hava yolu açık kalır.",
+     "l": 2
+    },
+    {
+     "q": "Hava yolu kısmen tıkanmış, öksürebilen ve konuşabilen bir yetişkine ne yapılmalıdır?",
+     "o": [
+      "Hemen karına bası yapılmalıdır",
+      "Sırtına sert biçimde vurulmalıdır",
+      "Su içirilmelidir",
+      "Ağzına parmakla körlemesine girilmelidir",
+      "Öksürmeye teşvik edilip izlenmelidir"
+     ],
+     "a": 4,
+     "e": "Kısmi tıkanmada kişi öksürerek cismi çıkarmaya çalışır; ilk yardımcı müdahale etmeden onu destekler.",
+     "l": 2
+    },
+    {
+     "q": "Tam hava yolu tıkanması olan bilinci açık yetişkinde Heimlich uygulamasından önce kaç kez sırta vurulur?",
+     "o": [
+      "1",
+      "2",
+      "5",
+      "10",
+      "30"
+     ],
+     "a": 2,
+     "e": "Kişi öne eğilerek kürek kemikleri arasına 5 kez vurulur; sonuç alınamazsa 5 kez karına bası yapılır.",
+     "l": 3
+    },
+    {
+     "q": "Hava yolu tıkanan bebeklerde aşağıdakilerden hangisi uygulanmaz?",
+     "o": [
+      "Sırta vurma",
+      "Göğüs basısı",
+      "Bebeği ön kol üzerinde baş aşağı tutma",
+      "Karına bası (Heimlich)",
+      "112'yi arama"
+     ],
+     "a": 3,
+     "e": "Bebeklerde iç organlar zarar görebileceğinden karına bası yapılmaz; 5 sırta vurma ve 5 göğüs basısı uygulanır.",
+     "l": 3
+    },
+    {
+     "q": "Hava yolu tıkanan şişman bir kişi ya da hamile kadında karına bası yerine ne uygulanır?",
+     "o": [
+      "Ayaklardan baş aşağı sallama",
+      "Su içirme",
+      "Karına yumrukla vurma",
+      "Yüzüstü yatırma",
+      "Göğüs basısı"
+     ],
+     "a": 4,
+     "e": "Karına bası yapılamayan şişman kişiler ve gebelerde eller göğüs kemiğine konarak göğüs basısı yapılır.",
+     "l": 3
+    },
+    {
+     "q": "Hava yolu tıkanması nedeniyle bilinci kaybolan bir yetişkine ne yapılmalıdır?",
+     "o": [
+      "Ayağa kaldırılıp sırtına vurulmalıdır",
+      "Yere yatırılıp 112 aranarak temel yaşam desteğine başlanmalıdır",
+      "Su içirilmelidir",
+      "Ayakta karına bası sürdürülmelidir",
+      "Yalnız koma pozisyonu verilmelidir"
+     ],
+     "a": 1,
+     "e": "Bilinç kaybolunca kişi sert zemine yatırılır, 112 aranır ve göğüs basısıyla TYD başlatılır.",
+     "l": 3
+    },
+    {
+     "q": "Olay yerinde ilk değerlendirmede hangi bilgiye öncelikle bakılır?",
+     "o": [
+      "Kırıklara",
+      "Küçük sıyrıklara",
+      "Bilinç durumuna",
+      "Kişinin kimliğine",
+      "Eşyalarının durumuna"
+     ],
+     "a": 2,
+     "e": "İlk değerlendirme bilinç, hava yolu, solunum ve dolaşım gibi hayati durumlarla başlar.",
+     "l": 1
+    },
+    {
+     "q": "İlk yardımcının olay yerinde yapması gereken ilk iş aşağıdakilerden hangisidir?",
+     "o": [
+      "Yaralıya hemen kalp masajı yapmak",
+      "Yaralıları araçlardan çekip çıkarmak",
+      "Yaralıya su vermek",
+      "Olay yerinin ve kendisinin güvenliğini sağlamak",
+      "Fotoğraf çekmek"
+     ],
+     "a": 3,
+     "e": "Güvenlik sağlanmadan yapılan müdahale ilk yardımcının da yaralanmasına yol açabilir.",
+     "l": 1
+    },
+    {
+     "q": "Trafik kazasında olay yeri güvenliği için aşağıdakilerden hangisi yapılmalıdır?",
+     "o": [
+      "Kaza yapan araçların kontağı kapatılmalı ve çevre işaretlenmelidir",
+      "Araçlar çalışır durumda bırakılmalıdır",
+      "Kaza yerinde sigara içilmelidir",
+      "Yolun ortasında toplanılmalıdır",
+      "Yaralılar hemen sürüklenmelidir"
+     ],
+     "a": 0,
+     "e": "Yangın riskine karşı kontak kapatılır, sigara içilmez ve diğer sürücüler uyarılarak ikinci kaza önlenir.",
+     "l": 1
+    },
+    {
+     "q": "Araç içinde sıkışmış, omurga yaralanması şüphesi olan yaralıyı tek ilk yardımcının araçtan çıkarmak zorunda kaldığı durumda hangi teknik kullanılır?",
+     "o": [
+      "Heimlich manevrası",
+      "İtfaiyeci yöntemi",
+      "Kucakta taşıma",
+      "Rentek manevrası",
+      "Sürükleme yöntemi ile ayaklarından çekme"
+     ],
+     "a": 3,
+     "e": "Rentek manevrasında yaralının baş-boyun-gövde ekseni korunarak araç dışına alınması sağlanır.",
+     "l": 3
+    },
+    {
+     "q": "Yaralı neden gereksiz yere yerinden oynatılmamalıdır?",
+     "o": [
+      "Ilk yardımcı yorulur",
+      "Var olan yaralanmalar (özellikle omurga) ağırlaşabilir",
+      "Olay yeri bozulur",
+      "Yaralı üşür",
+      "Sağlık ekibi yerini bulamaz"
+     ],
+     "a": 1,
+     "e": "Yangın, patlama gibi tehlike yoksa yaralı yerinden oynatılmaz; aksi hâlde kırık ve omurga hasarı artabilir.",
+     "l": 2
+    },
+    {
+     "q": "Yaralının yerinden hemen hareket ettirilmesini zorunlu kılan durum hangisidir?",
+     "o": [
+      "Hafif yaralanma olması",
+      "Yaralının üşümesi",
+      "Yangın, patlama ya da zehirli gaz tehlikesi bulunması",
+      "Yağmur yağması",
+      "Kalabalık toplanması"
+     ],
+     "a": 2,
+     "e": "Yaralı yalnızca olay yerinde hayatını tehdit eden bir tehlike varsa yerinden hareket ettirilir.",
+     "l": 2
+    },
+    {
+     "q": "Bilinç değerlendirmesinde sesli uyarana yanıt vermeyen kişiye ne yapılır?",
+     "o": [
+      "Yüzüne su dökülür",
+      "Sert şekilde sarsılır",
+      "Tokat atılır",
+      "Omuzlarına hafifçe dokunularak tepkisi değerlendirilir",
+      "Ayağa kaldırılır"
+     ],
+     "a": 3,
+     "e": "Bilinç sesli uyaranla ve omuzlara hafifçe dokunularak kontrol edilir; sarsmak omurgaya zarar verebilir.",
+     "l": 1
+    },
+    {
+     "q": "Bilinci yerinde olmayan bir kişiye aşağıdakilerden hangisi yapılmamalıdır?",
+     "o": [
+      "Hava yolunun açılması",
+      "Ağızdan su ya da yiyecek verilmesi",
+      "Solunumunun kontrol edilmesi",
+      "112'nin aranması",
+      "Üzerinin örtülmesi"
+     ],
+     "a": 1,
+     "e": "Bilinçsiz kişiye verilen sıvı hava yoluna kaçarak boğulmaya neden olabilir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi ilk yardım çantasında bulunması gereken malzemelerden biri değildir?",
+     "o": [
+      "Steril gazlı bez",
+      "Reçeteli antibiyotik",
+      "Sargı bezi",
+      "Üçgen sargı",
+      "Tek kullanımlık eldiven"
+     ],
+     "a": 1,
+     "e": "İlk yardımda ilaç verilmez; çantada pansuman ve koruyucu malzemeler bulunur.",
+     "l": 1
+    },
+    {
+     "q": "İlk yardımcının yaralıya müdahale ederken tek kullanımlık eldiven takmasının başlıca amacı nedir?",
+     "o": [
+      "Elini sıcaktan korumak",
+      "Daha güçlü bası yapmak",
+      "Yaralıyı ısıtmak",
+      "Parmak izi bırakmamak",
+      "Kan yoluyla bulaşabilecek hastalıklardan korunmak"
+     ],
+     "a": 4,
+     "e": "Eldiven, kan ve vücut sıvılarıyla bulaşan enfeksiyonlara karşı hem ilk yardımcıyı hem yaralıyı korur.",
+     "l": 1
+    },
+    {
+     "q": "Bir olay yerinde birden çok yaralı varsa ilk yardımcı önceliği kime vermelidir?",
+     "o": [
+      "Bağıran yaralıya",
+      "En yakındaki yaralıya",
+      "Hava yolu, solunum ya da dolaşımı tehlikede olan yaralıya",
+      "Tanıdığı kişiye",
+      "En hafif yaralıya"
+     ],
+     "a": 2,
+     "e": "Önce hayatını kaybetme riski en yüksek olan, yani hayati fonksiyonları tehlikede olan yaralıya müdahale edilir.",
+     "l": 2
+    },
+    {
+     "q": "Koma pozisyonu ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Bilinci kapalı ve solunumu olan kişiye verilir.\nII. Omurga yaralanması şüphesi olan kişiye ilk tercih olarak verilir.\nIII. Kişinin solunumu düzenli aralıklarla kontrol edilir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Koma pozisyonu bilinçsiz ama soluyan kişiye verilir ve solunumu izlenir; omurga yaralanması şüphesinde yaralı hareket ettirilmez.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Yetişkinde temel yaşam desteği uygulanırken aşağıdakilerden hangileri doğrudur?\nI. Kişi sert ve düz bir zemine sırtüstü yatırılır.\nII. 30 göğüs basısından sonra 2 solunum yapılır.\nIII. Basılar göğüs kemiğinin üst ucuna yapılır.",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "TYD sert zeminde 30:2 oranıyla yapılır; bası noktası göğüs kemiğinin alt yarısıdır, üst ucu değil.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Solunumu durmuş bir kişide 'bak-dinle-hisset' uygulanırken 'bak' ile neyin kontrol edildiği anlatılır?",
+     "o": [
+      "Göz bebeklerinin büyüklüğü",
+      "Cilt renginin değişmesi",
+      "Ayakların hareketi",
+      "Göğüs kafesinin inip kalkması",
+      "Yaralanma yerleri"
+     ],
+     "a": 3,
+     "e": "Bakarak göğüs hareketi, dinleyerek nefes sesi, hissederek de soluğun yanağa çarpması kontrol edilir.",
+     "l": 2
+    },
+    {
+     "q": "Yetişkinde kalp masajı için eller göğüs üzerine nasıl yerleştirilir?",
+     "o": [
+      "İki el yan yana karına konur",
+      "Tek elin parmak uçları köprücük kemiğine konur",
+      "Eller göğsün sol tarafına, kalbin üzerine yumruk yapılarak konur",
+      "İki başparmak göğüs kemiğinin üst ucuna konur",
+      "Bir elin topuğu göğüs kemiğinin alt yarısına konur, diğer el bunun üzerine kenetlenir"
+     ],
+     "a": 4,
+     "e": "Bası, bir elin topuğu göğüs kemiğinin alt yarısında, diğer el üstüne kenetlenmiş olarak yapılır.",
+     "l": 2
     }
    ]
   },
@@ -219,6 +761,26 @@
     {
      "f": "Turnike ne zaman?",
      "b": "Uzuv kopması ya da durdurulamayan kanamada son çare olarak."
+    },
+    {
+     "f": "Atardamar kanaması nasıl görünür?",
+     "b": "Açık kırmızı, fışkırarak (nabızla uyumlu)."
+    },
+    {
+     "f": "Zehir Danışma Merkezi numarası?",
+     "b": "114."
+    },
+    {
+     "f": "Göğüs yaralanmasında pozisyon?",
+     "b": "Yarı oturur pozisyon."
+    },
+    {
+     "f": "Kopan uzuv nasıl taşınır?",
+     "b": "Temiz beze sarılı poşet, buzlu su dolu ikinci poşette; buza doğrudan değmez."
+    },
+    {
+     "f": "Sara nöbetinde yapılmayacaklar?",
+     "b": "Zorla tutmak, ağzına bir şey koymak."
     }
    ],
    "questions": [
@@ -343,6 +905,528 @@
      ],
      "a": 0,
      "e": "Batan cisim çıkarılmaz; göz hareketini azaltmak için iki göz de kapatılır."
+    },
+    {
+     "q": "Kanın açık kırmızı renkte ve kalp atımlarıyla uyumlu olarak fışkırır biçimde aktığı kanama hangisidir?",
+     "o": [
+      "Atardamar kanaması",
+      "Toplardamar kanaması",
+      "Kılcal damar kanaması",
+      "İç kanama",
+      "Burun kanaması"
+     ],
+     "a": 0,
+     "e": "Atardamarlarda basınç yüksek olduğundan kan açık kırmızı renkte ve fışkırarak akar.",
+     "l": 2
+    },
+    {
+     "q": "Koyu kırmızı renkli kanın düzenli ve sürekli biçimde aktığı kanama hangisidir?",
+     "o": [
+      "Toplardamar kanaması",
+      "Atardamar kanaması",
+      "Kılcal damar kanaması",
+      "Göz kanaması",
+      "Kulak kanaması"
+     ],
+     "a": 0,
+     "e": "Toplardamar kanamasında kan koyu kırmızıdır ve fışkırmadan düzenli akar.",
+     "l": 2
+    },
+    {
+     "q": "Sıyrık gibi yüzeysel yaralarda görülen, kanın sızıntı şeklinde aktığı kanama türü hangisidir?",
+     "o": [
+      "Atardamar kanaması",
+      "Toplardamar kanaması",
+      "Kılcal damar kanaması",
+      "İç kanama",
+      "Beyin kanaması"
+     ],
+     "a": 2,
+     "e": "Kılcal damar kanamaları yüzeyseldir ve kan sızıntı biçiminde gelir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi şok belirtilerinden biri değildir?",
+     "o": [
+      "Soğuk, soluk ve nemli deri",
+      "Hızlı ve yüzeysel solunum",
+      "Yavaş ve dolgun nabız",
+      "Susama hissi",
+      "Huzursuzluk"
+     ],
+     "a": 2,
+     "e": "Şokta nabız hızlı ve zayıftır; yavaş ve dolgun nabız şok belirtisi değildir.",
+     "l": 2
+    },
+    {
+     "q": "İç kanama şüphesi olan bir yaralıya ilk yardımda ne yapılmalıdır?",
+     "o": [
+      "Bol su içirilmelidir",
+      "Şok pozisyonu verilip üstü örtülmeli ve 112 aranmalıdır",
+      "Yürütülmelidir",
+      "Sıcak içecek verilmelidir",
+      "Karnına masaj yapılmalıdır"
+     ],
+     "a": 1,
+     "e": "İç kanamada yaralı şoka girebilir; uygun pozisyon verilir, ısı kaybı önlenir, ağızdan bir şey verilmez.",
+     "l": 2
+    },
+    {
+     "q": "Kopan bir parmağın hastaneye taşınması için doğru yöntem hangisidir?",
+     "o": [
+      "Temiz bir beze sarılıp poşete konur, bu poşet de içinde buzlu su bulunan ikinci bir poşete yerleştirilir",
+      "Doğrudan buzun içine gömülür",
+      "Alkollü bir kaba konur",
+      "Sıcak suya konur",
+      "Açıkta bırakılır"
+     ],
+     "a": 0,
+     "e": "Kopan uzuv buza doğrudan temas ettirilmeden, soğuk ortamda taşınarak yeniden dikilme şansı korunur.",
+     "l": 3
+    },
+    {
+     "q": "Turnike uygulanan bir yaralıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Turnike her birkaç dakikada bir sökülüp takılmalıdır",
+      "Turnike sarılı bölgenin üzeri sıkıca kapatılıp gizlenmelidir",
+      "Turnikenin uygulandığı saat not edilmelidir",
+      "Turnike ince bir iple yapılmalıdır",
+      "Turnike ilk tercih olarak her kanamaya uygulanmalıdır"
+     ],
+     "a": 2,
+     "e": "Turnikenin uygulama saati not edilir ve görünür bırakılır; sağlık ekibi bu bilgiye ihtiyaç duyar.",
+     "l": 3
+    },
+    {
+     "q": "Yaraya batmış ve hâlâ yerinde duran bir cisim (örneğin bıçak) için ne yapılmalıdır?",
+     "o": [
+      "Hemen çekilip çıkarılmalıdır",
+      "Cisim çevrilerek gevşetilmelidir",
+      "Yaraya derin bastırılmalıdır",
+      "Üzerine merhem sürülmelidir",
+      "Cisim çıkarılmadan çevresi desteklenerek sabitlenmelidir"
+     ],
+     "a": 4,
+     "e": "Batan cisim çıkarılırsa kanama artabilir; cisim olduğu yerde sabitlenir.",
+     "l": 2
+    },
+    {
+     "q": "Göğsüne delici cisim batmış ve solunum güçlüğü çeken bilinci açık yaralıya hangi pozisyon verilir?",
+     "o": [
+      "Yüzüstü pozisyon",
+      "Yarı oturur pozisyon",
+      "Baş aşağı pozisyon",
+      "Şok pozisyonu",
+      "Ayakta bekletme"
+     ],
+     "a": 1,
+     "e": "Göğüs yaralanmalarında yarı oturur pozisyon solunumu kolaylaştırır.",
+     "l": 3
+    },
+    {
+     "q": "Karın bölgesindeki yaradan iç organlar dışarı çıkmışsa ne yapılmalıdır?",
+     "o": [
+      "Organlar elle içeri itilmelidir",
+      "Yaraya su dökülerek organlar yıkanmalıdır",
+      "Yaralıya su içirilmelidir",
+      "Organlar içeri itilmeden üzeri nemli temiz bir bezle örtülmelidir",
+      "Yaralı yüzüstü yatırılmalıdır"
+     ],
+     "a": 3,
+     "e": "Dışarı çıkan organlar içeri sokulmaz; kurumaması için nemli temiz bezle örtülür.",
+     "l": 3
+    },
+    {
+     "q": "Kulağından ya da burnundan kanla karışık sıvı gelen kafa travmalı yaralıda bu durum neyi düşündürür?",
+     "o": [
+      "Basit burun kanamasını",
+      "Kulak iltihabını",
+      "Diş yaralanmasını",
+      "Kafa tabanı kırığını",
+      "Göz yaralanmasını"
+     ],
+     "a": 3,
+     "e": "Kulak ya da burundan kanlı sıvı gelmesi kafa tabanı kırığının önemli bir belirtisidir.",
+     "l": 3
+    },
+    {
+     "q": "Kulağından kanlı sıvı gelen yaralıya ilk yardımda aşağıdakilerden hangisi yapılmamalıdır?",
+     "o": [
+      "112'nin aranması",
+      "Kulağın tıkanarak akıntının durdurulması",
+      "Yaralının hareket ettirilmemesi",
+      "Bilinç ve solunumun izlenmesi",
+      "Üstünün örtülmesi"
+     ],
+     "a": 1,
+     "e": "Kafa tabanı kırığında akıntı tıkanmaz; tıkamak kafa içi basıncını artırabilir.",
+     "l": 3
+    },
+    {
+     "q": "Yanığın derinliğine göre, ciltte yalnızca kızarıklık ve ağrı oluşan yanık hangisidir?",
+     "o": [
+      "İkinci derece yanık",
+      "Üçüncü derece yanık",
+      "Kimyasal yanık",
+      "Elektrik yanığı",
+      "Birinci derece yanık"
+     ],
+     "a": 4,
+     "e": "Birinci derece yanıklar derinin yüzeysel tabakasını etkiler; kızarıklık ve ağrı görülür.",
+     "l": 1
+    },
+    {
+     "q": "Ciltte içi sıvı dolu kabarcıkların (su toplanması) oluştuğu yanık hangisidir?",
+     "o": [
+      "İkinci derece yanık",
+      "Birinci derece yanık",
+      "Üçüncü derece yanık",
+      "Donma",
+      "Güneş çarpması"
+     ],
+     "a": 0,
+     "e": "İkinci derece yanıkta derinin üst ve orta tabakaları etkilenir ve içi sıvı dolu kabarcıklar oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Yanan bölgeye yapışmış giysilerle ilgili ne yapılmalıdır?",
+     "o": [
+      "Giysi zorla çekilmelidir",
+      "Giysi üzerine yağ dökülmelidir",
+      "Yapışan giysi çıkarılmaya çalışılmamalıdır",
+      "Giysi bıçakla kazınmalıdır",
+      "Giysinin üzerine buz konmalıdır"
+     ],
+     "a": 2,
+     "e": "Deriye yapışmış giysi çekilirse doku zarar görür; yapışmayan kısımlar ise çıkarılabilir.",
+     "l": 2
+    },
+    {
+     "q": "Yanık bölgede bulunan yüzük, bilezik gibi takılarla ilgili ne yapılmalıdır?",
+     "o": [
+      "Olduğu gibi bırakılmalıdır",
+      "Şişme oluşmadan çıkarılmalıdır",
+      "Üzerine buz konmalıdır",
+      "Sıkıca bantlanmalıdır",
+      "Isıtılmalıdır"
+     ],
+     "a": 1,
+     "e": "Yanan bölge şişeceğinden takılar dolaşımı engellemeden önce çıkarılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Gözüne kimyasal madde sıçrayan bir kişiye ne yapılmalıdır?",
+     "o": [
+      "Göz ovuşturulmalıdır",
+      "Göze göz damlası damlatılmalıdır",
+      "Göz sıkıca kapatılıp beklenmelidir",
+      "Göz bol ve temiz suyla uzun süre yıkanmalıdır",
+      "Göze süt dökülmelidir"
+     ],
+     "a": 3,
+     "e": "Kimyasal maddeyi uzaklaştırmanın en etkili yolu gözü bol temiz suyla uzun süre yıkamaktır.",
+     "l": 2
+    },
+    {
+     "q": "Elektrik çarpmasına uğramış bir kişiye müdahale etmeden önce ilk yapılması gereken nedir?",
+     "o": [
+      "Kişiye hemen elle dokunmak",
+      "Elektrik akımını kesmek",
+      "Kişiye su dökmek",
+      "Kalp masajına başlamak",
+      "Kişiyi ayağa kaldırmak"
+     ],
+     "a": 1,
+     "e": "Akım kesilmeden kişiye dokunan ilk yardımcı da elektrik çarpmasına uğrayabilir.",
+     "l": 1
+    },
+    {
+     "q": "Donma vakasında aşağıdakilerden hangisi yapılmamalıdır?",
+     "o": [
+      "Kişinin ılık bir ortama alınması",
+      "Islak giysilerinin çıkarılması",
+      "Üzerinin örtülmesi",
+      "Bilinci açıksa ılık şekerli içecek verilmesi",
+      "Donan bölgenin ovuşturulması"
+     ],
+     "a": 4,
+     "e": "Donan dokular ovuşturulursa zarar görür; vücut yavaş ve kontrollü biçimde ısıtılır.",
+     "l": 2
+    },
+    {
+     "q": "Donma vakasında kişiye aşağıdakilerden hangisi kesinlikle verilmemelidir?",
+     "o": [
+      "Ilık şekerli içecek",
+      "Battaniye",
+      "Alkollü içki",
+      "Kuru giysi",
+      "Sıcak bir ortam"
+     ],
+     "a": 2,
+     "e": "Alkol damarları genişleterek vücut ısısının daha hızlı kaybedilmesine yol açar.",
+     "l": 1
+    },
+    {
+     "q": "Kırık şüphesi olan bir kolu tespit ederken aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kırık yerine oturtulmaya çalışılır",
+      "Tespitten önce ve sonra parmak uçlarında dolaşım kontrol edilir",
+      "Tespit çok sıkı yapılarak kan akışı durdurulur",
+      "Kol mümkün olduğunca hareket ettirilir",
+      "Kırık yerine masaj yapılır"
+     ],
+     "a": 1,
+     "e": "Tespit malzemesinin dolaşımı engellemediğinden emin olmak için parmak ucunda renk, ısı ve his kontrol edilir.",
+     "l": 2
+    },
+    {
+     "q": "Açık kırıkta kemik ucu deriden dışarı çıkmışsa ne yapılmalıdır?",
+     "o": [
+      "Kemik içeri itilir",
+      "Kemik içeri itilmeden yara temiz bezle örtülür ve bölge tespit edilir",
+      "Kemik ucuna alkol dökülür",
+      "Kemik çekilerek düzeltilir",
+      "Yara açık bırakılıp üzerine toprak dökülür"
+     ],
+     "a": 1,
+     "e": "Kemik içeri itilirse enfeksiyon ve ek hasar oluşur; yara örtülüp kırık olduğu gibi tespit edilir.",
+     "l": 2
+    },
+    {
+     "q": "Çıkık şüphesi olan bir eklemle ilgili ne yapılmalıdır?",
+     "o": [
+      "Eklem hemen yerine oturtulmalıdır",
+      "Eklem sıcak suyla ovulmalıdır",
+      "Eklem zorla hareket ettirilmelidir",
+      "Eklem yerine oturtulmaya çalışılmadan bulunduğu şekilde tespit edilmelidir",
+      "Eklem bantla sıkıca sarılıp hareket ettirilmelidir"
+     ],
+     "a": 3,
+     "e": "Çıkığı yerine oturtmaya çalışmak damar ve sinirlere zarar verebilir; yalnız sabitlenir.",
+     "l": 2
+    },
+    {
+     "q": "Burkulan bir ayak bileğine ilk yardımda ne uygulanır?",
+     "o": [
+      "Sıcak uygulama yapılır",
+      "Bölgeye masaj yapılır",
+      "Kişi yürütülerek açılır",
+      "Bölge sıkıca ovulur",
+      "Soğuk uygulama yapılır ve bölge yükseltilip hareketsiz tutulur"
+     ],
+     "a": 4,
+     "e": "Burkulmalarda soğuk uygulama, dinlendirme ve yükseltme şişlik ve ağrıyı azaltır.",
+     "l": 1
+    },
+    {
+     "q": "Sara (epilepsi) nöbeti geçiren bir kişiye ilk yardımda ne yapılmalıdır?",
+     "o": [
+      "Çevresindeki tehlikeli eşyalar uzaklaştırılmalı, kişi zorla tutulmamalıdır",
+      "Kasılmalar zorla durdurulmalıdır",
+      "Ağzına sert bir cisim sokulmalıdır",
+      "Yüzüne su dökülmelidir",
+      "Nöbet sırasında su içirilmelidir"
+     ],
+     "a": 0,
+     "e": "Nöbet sırasında kişi zorla tutulmaz, ağzına bir şey konmaz; yaralanmaması için çevre güvenli hâle getirilir.",
+     "l": 1
+    },
+    {
+     "q": "Nöbeti sona eren, bilinci kapalı ama solunumu olan sara hastasına ne yapılır?",
+     "o": [
+      "Ayağa kaldırılır",
+      "Yürütülür",
+      "Koma pozisyonu verilir",
+      "Ağzından yemek verilir",
+      "Oturtulur"
+     ],
+     "a": 2,
+     "e": "Nöbet sonrası kişi yan yatırılarak salgıların hava yolunu tıkaması önlenir.",
+     "l": 2
+    },
+    {
+     "q": "Bilinci açık ve kan şekeri düşmüş (hipoglisemi) olduğu düşünülen şeker hastasına ne yapılabilir?",
+     "o": [
+      "İnsülin iğnesi yapılır",
+      "Bol tuzlu su içirilir",
+      "Şekerli bir içecek ya da şeker verilebilir",
+      "Hiçbir şey verilmez, yalnız yatırılır",
+      "Kusturulur"
+     ],
+     "a": 2,
+     "e": "Kan şekeri düşen ve bilinci açık kişiye şeker vermek durumu hızla düzeltebilir; ilk yardımcı ilaç vermez.",
+     "l": 2
+    },
+    {
+     "q": "Zehirlenmelerde danışma amacıyla aranabilecek Ulusal Zehir Danışma Merkezi'nin telefon numarası hangisidir?",
+     "o": [
+      "110",
+      "155",
+      "156",
+      "114",
+      "177"
+     ],
+     "a": 3,
+     "e": "Ulusal Zehir Danışma Merkezi (UZEM) 114 numaralı hattan 24 saat hizmet verir.",
+     "l": 2
+    },
+    {
+     "q": "Kapalı bir ortamda kömür sobasından karbonmonoksit zehirlenmesine uğrayan kişiye ilk yapılacak nedir?",
+     "o": [
+      "Kişi güvenli biçimde temiz havaya çıkarılmalıdır",
+      "Kişiye süt içirilmelidir",
+      "Kişi kusturulmalıdır",
+      "Kişi aynı ortamda uyutulmalıdır",
+      "Kişiye sıcak duş aldırılmalıdır"
+     ],
+     "a": 0,
+     "e": "Karbonmonoksit zehirlenmesinde ilk iş ortamı havalandırıp kişiyi temiz havaya çıkarmaktır.",
+     "l": 1
+    },
+    {
+     "q": "Arı sokmasında deride kalan iğne nasıl çıkarılmalıdır?",
+     "o": [
+      "Kart gibi sert bir kenarla sıyırarak",
+      "Parmaklarla sıkarak",
+      "Cımbızla zehir kesesinden sıkarak",
+      "Ağızla emerek",
+      "Bıçakla deri kesilerek"
+     ],
+     "a": 0,
+     "e": "İğne sıkılırsa kesedeki zehir deriye boşalır; bu yüzden sıyırarak çıkarılır.",
+     "l": 3
+    },
+    {
+     "q": "Yılan sokmasında aşağıdakilerden hangisi yapılmamalıdır?",
+     "o": [
+      "Kişinin sakinleştirilmesi",
+      "Yaranın ağızla emilmesi",
+      "Sokulan bölgenin hareketsiz tutulması",
+      "Yüzük ve takıların çıkarılması",
+      "112'nin aranması"
+     ],
+     "a": 1,
+     "e": "Yara emilmez ve kesilmez; bu yöntemler zehri yaymaz ama ilk yardımcıyı da zehirleyebilir ve enfeksiyona yol açar.",
+     "l": 2
+    },
+    {
+     "q": "Köpek ısırmasında yaraya ilk yardımda ne yapılmalıdır?",
+     "o": [
+      "Yara dikilmelidir",
+      "Yaraya toprak konmalıdır",
+      "Yara hiç yıkanmamalıdır",
+      "Yaraya yağ sürülmelidir",
+      "Yara bol sabunlu suyla yıkanmalı ve kişi sağlık kuruluşuna yönlendirilmelidir"
+     ],
+     "a": 4,
+     "e": "Kuduz ve enfeksiyon riskine karşı yara sabunlu suyla yıkanır, kişi aşı ve kontrol için hekime gönderilir.",
+     "l": 1
+    },
+    {
+     "q": "Güneş çarpması ya da sıcak çarpması geçiren bilinci açık kişiye ne yapılmamalıdır?",
+     "o": [
+      "Serin bir yere alınması",
+      "Giysilerinin gevşetilmesi",
+      "Islak bezlerle soğutulması",
+      "112'nin aranması",
+      "Alkollü içecek verilmesi"
+     ],
+     "a": 4,
+     "e": "Alkol vücudun ısı ve sıvı dengesini bozar; kişi serinletilir ve gerekirse 112 aranır.",
+     "l": 1
+    },
+    {
+     "q": "Bayılan bir kişiye ilk yardımda hangi pozisyon verilir?",
+     "o": [
+      "Yüzüstü yatırılır",
+      "Ayağa kaldırılır",
+      "Oturtulup başı geriye atılır",
+      "Sırtüstü yatırılıp bacakları yukarı kaldırılır",
+      "Baş aşağı sallanır"
+     ],
+     "a": 3,
+     "e": "Bayılmada beyne giden kan akışını artırmak için kişi sırtüstü yatırılıp bacakları yükseltilir.",
+     "l": 1
+    },
+    {
+     "q": "Boğazında takılma hissi, dudak ve yüzde şişlik, nefes darlığı ve kaşıntı gibi ani alerjik belirtiler gösteren kişide hangi durum düşünülür?",
+     "o": [
+      "Sıcak çarpması",
+      "Kas krampı",
+      "Anafilaktik şok",
+      "Burkulma",
+      "Hipotermi"
+     ],
+     "a": 2,
+     "e": "Ani gelişen yaygın alerjik reaksiyon ve solunum sıkıntısı anafilaktik şok belirtisidir; hemen 112 aranır.",
+     "l": 3
+    },
+    {
+     "q": "Omurga yaralanması şüphesi olan bilinci açık bir kazazede için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ayağa kalkıp yürümesi istenir",
+      "Başını sağa sola çevirmesi istenir",
+      "Oturtulup su içirilir",
+      "Sırtına masaj yapılır",
+      "Kımıldamaması söylenir ve baş-boyun hareketsiz tutulur"
+     ],
+     "a": 4,
+     "e": "Omurga yaralanması şüphesinde kişinin hareket etmesi engellenir, baş-boyun-gövde ekseni korunur.",
+     "l": 2
+    },
+    {
+     "q": "Yanıklarda ilk yardımla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Yanık bölge serin suyla soğutulur.\nII. Oluşan su kabarcıkları patlatılır.\nIII. Yanık üzerine diş macunu sürülmez.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Yanık serin suyla soğutulur ve üzerine diş macunu gibi maddeler sürülmez; kabarcıklar enfeksiyon riskinden ötürü patlatılmaz.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Zehirlenen bir kişi için aşağıdaki ifadelerden hangileri doğrudur?\nI. Bilinci kapalıysa kusturulmaz.\nII. Yakıcı (asit, baz) madde içmişse kusturulmaz.\nIII. Zehrin türü ve alındığı zaman öğrenilmeye çalışılır.",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Bilinçsiz ya da yakıcı madde içmiş kişi kusturulmaz; zehrin türü ve zamanı sağlık ekibine iletilmek üzere öğrenilir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Kol kırığı tespit edildikten sonra kolu boyna asmak için genellikle hangi malzeme kullanılır?",
+     "o": [
+      "Üçgen sargı (askı)",
+      "Turnike",
+      "Kalın bir halat",
+      "Plastik poşet",
+      "Islak havlu"
+     ],
+     "a": 0,
+     "e": "Üçgen sargıyla yapılan kol askısı, tespit edilmiş kolu destekleyip hareketsiz tutar.",
+     "l": 1
+    },
+    {
+     "q": "Burun kanaması durmayan bir kişide aşağıdakilerden hangisi yapılmamalıdır?",
+     "o": [
+      "Kişinin oturtulup başının hafifçe öne eğilmesi",
+      "Burun kanatlarının sıkılması",
+      "Buruna soğuk uygulama yapılması",
+      "Başın geriye doğru yatırılması",
+      "Kanama durmazsa sağlık kuruluşuna başvurulması"
+     ],
+     "a": 3,
+     "e": "Baş geriye atılırsa kan boğaza akar, yutulur ya da hava yoluna kaçabilir; bu yüzden baş öne eğilir.",
+     "l": 2
     }
    ]
   }

@@ -42,6 +42,26 @@
      "id": "h_cog_3",
      "f": "Dağların güney yamaçlarının daha sıcak olmasının nedeni hangi konum özelliğidir?",
      "b": "Matematik konum: Türkiye Yengeç Dönencesi'nin kuzeyindedir, ışınlar güneyden gelir."
+    },
+    {
+     "f": "Türkiye'nin en kuzey noktası neresidir?",
+     "b": "Sinop'taki İnceburun."
+    },
+    {
+     "f": "Türkiye'nin en uzun ve en kısa kara sınırı hangi ülkelerledir?",
+     "b": "En uzun: Suriye; en kısa: Azerbaycan (Nahçıvan)."
+    },
+    {
+     "f": "Türkiye'nin ortak saati (UTC+3) hangi meridyenin yerel saatidir?",
+     "b": "45° doğu meridyeni."
+    },
+    {
+     "f": "Türkiye'nin kuzeyi ile güneyi arası kaç km'dir?",
+     "b": "Yaklaşık 666 km (6 paralel × 111 km)."
+    },
+    {
+     "f": "Türkiye-Yunanistan kara sınırını büyük ölçüde hangi akarsu oluşturur?",
+     "b": "Meriç Nehri."
     }
    ],
    "questions": [
@@ -175,6 +195,397 @@
      ],
      "a": 0,
      "e": "Aynı enlemde Güneş ışınlarının geliş açısı aynıdır; fark yükselti, denize uzaklık ve bakı gibi özel konum etkenlerinden gelir. En temel olanı yükseltidir."
+    },
+    {
+     "q": "Türkiye'nin en kuzey noktası aşağıdakilerden hangisidir?",
+     "o": [
+      "Yason Burnu (Ordu)",
+      "Anamur Burnu (Mersin)",
+      "Baba Burnu (Çanakkale)",
+      "Kerempe Burnu (Kastamonu)",
+      "İnceburun (Sinop)"
+     ],
+     "a": 4,
+     "e": "Türkiye'nin en kuzey ucu Sinop'taki İnceburun'dur; yaklaşık 42° kuzey paraleli buradan geçer.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'nin en güney ucu hangi ilimizin sınırları içindedir?",
+     "o": [
+      "Antalya",
+      "Mersin",
+      "Şanlıurfa",
+      "Hatay",
+      "Muğla"
+     ],
+     "a": 3,
+     "e": "Türkiye'nin en güney noktası Hatay'ın Yayladağı ilçesindeki Beysun köyü çevresindedir.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'nin en batı ucu aşağıdakilerden hangisinin sınırları içinde yer alır?",
+     "o": [
+      "Bozcaada (Çanakkale)",
+      "Datça (Muğla)",
+      "Çeşme (İzmir)",
+      "Enez (Edirne)",
+      "Gökçeada (Çanakkale)"
+     ],
+     "a": 4,
+     "e": "Türkiye'nin en batı noktası Çanakkale'ye bağlı Gökçeada'dadır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'nin kuzeyi ile güneyi arasındaki kuş uçuşu uzaklık yaklaşık kaç km'dir?",
+     "o": [
+      "888",
+      "666",
+      "555",
+      "444",
+      "777"
+     ],
+     "a": 1,
+     "e": "İki paralel arası yaklaşık 111 km'dir; 42 − 36 = 6 paralel farkı × 111 km ≈ 666 km eder.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de ülke genelinde kullanılan ortak saat (UTC+3) hangi meridyenin yerel saatine karşılık gelir?",
+     "o": [
+      "36° doğu meridyeni",
+      "26° doğu meridyeni",
+      "45° doğu meridyeni",
+      "42° doğu meridyeni",
+      "30° doğu meridyeni"
+     ],
+     "a": 2,
+     "e": "Her 15° boylam 1 saatlik fark yaratır; 3 × 15 = 45°, yani UTC+3 45° doğu meridyeninin yerel saatidir.",
+     "l": 2
+    },
+    {
+     "q": "30° doğu meridyeni üzerindeki A kentinde yerel saat 12.00 iken 40° doğu meridyeni üzerindeki B kentinde yerel saat kaçtır?",
+     "o": [
+      "12.40",
+      "11.20",
+      "12.20",
+      "11.40",
+      "13.00"
+     ],
+     "a": 0,
+     "e": "10 boylam × 4 dk = 40 dk fark vardır; doğudaki B kentinde saat ileridir, yani 12.40'tır.",
+     "l": 2
+    },
+    {
+     "q": "İzmir (yaklaşık 27° D) ile Van (yaklaşık 43° D) arasındaki yerel saat farkı kaç dakikadır?",
+     "o": [
+      "72",
+      "56",
+      "64",
+      "76",
+      "48"
+     ],
+     "a": 2,
+     "e": "43 − 27 = 16 boylam farkı vardır; 16 × 4 = 64 dakika eder.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de öğle vakti cisimlerin gölge boyu en uzun aşağıdaki yerlerden hangisinde olur?",
+     "o": [
+      "Hatay",
+      "Mersin",
+      "Anamur",
+      "Sinop",
+      "Antalya"
+     ],
+     "a": 3,
+     "e": "Türkiye'nin en kuzeyinde bulunan Sinop'ta Güneş ışınları en eğik açıyla geldiği için gölge boyu en uzundur.",
+     "l": 2
+    },
+    {
+     "q": "21 Haziran'da Türkiye'de gündüz süresinin en uzun olduğu yer aşağıdakilerden hangisidir?",
+     "o": [
+      "Sinop",
+      "Anamur",
+      "Edirne",
+      "Hatay",
+      "Iğdır"
+     ],
+     "a": 0,
+     "e": "21 Haziran'da Kuzey Yarım Küre'de kuzeye gidildikçe gündüz süresi uzar; bu nedenle en kuzeydeki Sinop'ta gündüz en uzundur.",
+     "l": 2
+    },
+    {
+     "q": "21 Aralık'ta Türkiye'de gündüz süresinin en uzun olduğu yer aşağıdakilerden hangisidir?",
+     "o": [
+      "Rize",
+      "Sinop",
+      "Edirne",
+      "Anamur",
+      "Kars"
+     ],
+     "a": 3,
+     "e": "21 Aralık'ta Kuzey Yarım Küre'de kuzeye gidildikçe gündüzler kısalır; güneydeki Anamur'da gündüz süresi daha uzundur.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'de Güneş ışınlarının yıl içinde hiçbir zaman dik açıyla gelmemesinin nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Yengeç Dönencesi'nin kuzeyinde bulunması",
+      "Asya ile Avrupa arasında bulunması",
+      "Ortalama yükseltisinin fazla olması",
+      "Doğu Yarım Küre'de bulunması",
+      "Üç tarafının denizlerle çevrili olması"
+     ],
+     "a": 0,
+     "e": "Güneş ışınları en fazla Yengeç Dönencesi'ne kadar dik gelebilir; Türkiye bu dönencenin kuzeyinde olduğu için ışınlar hep eğik gelir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'nin orta kuşakta yer almasının en belirgin sonucu aşağıdakilerden hangisidir?",
+     "o": [
+      "Dört mevsimin belirgin olarak yaşanması",
+      "Boğazların stratejik önem taşıması",
+      "Deprem kuşağında bulunması",
+      "Kıyılarda turizmin gelişmesi",
+      "Yerel saat farklarının oluşması"
+     ],
+     "a": 0,
+     "e": "Orta kuşaktaki ülkelerde Güneş ışınlarının geliş açısı yıl içinde belirgin biçimde değiştiğinden dört mevsim ayırt edilir.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de görülen;\nI. Dağların güney yamaçlarında yerleşme ve tarım üst sınırının daha yüksek olması\nII. Güneş'in doğuda batıdan daha önce doğması\nIII. Kuzeyden güneye gidildikçe ortalama sıcaklığın artması\ndurumlarından hangileri Türkiye'nin enlem konumuyla açıklanır?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "I ve III enlemle ilgilidir; Güneş'in doğuda önce doğması ise boylam konumunun sonucudur.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Türkiye'nin en uzun kara sınırı aşağıdaki ülkelerden hangisiyledir?",
+     "o": [
+      "Gürcistan",
+      "Irak",
+      "İran",
+      "Suriye",
+      "Bulgaristan"
+     ],
+     "a": 3,
+     "e": "Türkiye'nin en uzun kara sınırı yaklaşık 900 km ile Suriye sınırıdır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'nin en kısa kara sınırı aşağıdakilerden hangisiyledir?",
+     "o": [
+      "Azerbaycan (Nahçıvan)",
+      "Ermenistan",
+      "Bulgaristan",
+      "Gürcistan",
+      "Yunanistan"
+     ],
+     "a": 0,
+     "e": "Türkiye'nin Azerbaycan'a bağlı Nahçıvan ile olan sınırı yaklaşık 10 km'dir ve en kısa kara sınırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki ülkelerden hangisi Türkiye ile kara sınırına sahip değildir?",
+     "o": [
+      "Ermenistan",
+      "Bulgaristan",
+      "Türkmenistan",
+      "İran",
+      "Irak"
+     ],
+     "a": 2,
+     "e": "Türkiye'nin kara komşuları Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran, Irak ve Suriye'dir; Türkmenistan komşu değildir.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye ile Yunanistan arasındaki kara sınırının büyük bölümünü oluşturan doğal unsur aşağıdakilerden hangisidir?",
+     "o": [
+      "Ergene Nehri",
+      "Aras Nehri",
+      "Asi Nehri",
+      "Tunca Nehri",
+      "Meriç Nehri"
+     ],
+     "a": 4,
+     "e": "Türkiye-Yunanistan kara sınırı büyük ölçüde Meriç Nehri boyunca uzanır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye-Suriye sınırının önemli bir bölümü aşağıdakilerden hangisi esas alınarak çizilmiştir?",
+     "o": [
+      "Dicle Nehri",
+      "Fırat Nehri",
+      "Bağdat Demiryolu",
+      "Asi Nehri",
+      "Toros Dağları"
+     ],
+     "a": 2,
+     "e": "Türkiye-Suriye sınırının uzun bir kesimi Bağdat Demiryolu hattı boyunca belirlenmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'nin yüzölçümü (göllerle birlikte) yaklaşık ne kadardır?",
+     "o": [
+      "950 bin km²",
+      "780 bin km²",
+      "450 bin km²",
+      "1,2 milyon km²",
+      "600 bin km²"
+     ],
+     "a": 1,
+     "e": "Türkiye'nin göllerle birlikte yüzölçümü yaklaşık 783 bin km²'dir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye topraklarının yaklaşık yüzde kaçı Avrupa kıtasında (Trakya'da) yer alır?",
+     "o": [
+      "%25",
+      "%3",
+      "%10",
+      "%20",
+      "%15"
+     ],
+     "a": 1,
+     "e": "Türkiye topraklarının yaklaşık %97'si Anadolu'da, %3'ü Trakya'da bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Tamamen Türkiye toprakları ile çevrili olan iç deniz aşağıdakilerden hangisidir?",
+     "o": [
+      "Ege Denizi",
+      "Akdeniz",
+      "Marmara Denizi",
+      "Azak Denizi",
+      "Karadeniz"
+     ],
+     "a": 2,
+     "e": "Marmara Denizi kıyılarının tamamı Türkiye'ye aittir, bu nedenle bir iç denizdir.",
+     "l": 1
+    },
+    {
+     "q": "Çanakkale Boğazı hangi iki denizi birbirine bağlar?",
+     "o": [
+      "Karadeniz ile Ege Denizi",
+      "Ege Denizi ile Akdeniz",
+      "Marmara Denizi ile Akdeniz",
+      "Marmara Denizi ile Ege Denizi",
+      "Karadeniz ile Marmara Denizi"
+     ],
+     "a": 3,
+     "e": "Çanakkale Boğazı Marmara Denizi'ni Ege Denizi'ne bağlar; İstanbul Boğazı ise Karadeniz ile Marmara'yı birleştirir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Türkiye'nin matematik konumu ile açıklanamaz?",
+     "o": [
+      "Güney yamaçların kuzey yamaçlardan sıcak olması",
+      "Doğu ile batı arasında yerel saat farkı olması",
+      "Dört mevsimin belirgin yaşanması",
+      "Kuzeye gidildikçe sıcaklığın azalması",
+      "Enerji nakil hatlarının geçtiği bir ülke olması"
+     ],
+     "a": 4,
+     "e": "Enerji nakil hatlarının geçmesi, Türkiye'nin petrol ve doğal gaz üreten bölgeler ile Avrupa arasındaki göreceli (özel) konumunun sonucudur.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de güneyden kuzeye gidildikçe aşağıdakilerden hangisi azalır?",
+     "o": [
+      "Gölge boyu",
+      "Kutup Yıldızı'nın ufuktan yüksekliği",
+      "Güneş ışınlarının geliş açısı",
+      "Kış aylarında gece süresi",
+      "Yaz mevsiminde gündüz süresi"
+     ],
+     "a": 2,
+     "e": "Türkiye'de kuzeye gidildikçe ışınlar daha eğik gelir, yani geliş açısı küçülür.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'nin en güney noktası ile Ekvator arasındaki uzaklık yaklaşık kaç km'dir?",
+     "o": [
+      "6000",
+      "3000",
+      "2000",
+      "5000",
+      "4000"
+     ],
+     "a": 4,
+     "e": "Türkiye'nin güneyi yaklaşık 36° kuzey enlemindedir; 36 × 111 km ≈ 4000 km eder.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye kaç paralel dairesi tarafından kesilir?",
+     "o": [
+      "7",
+      "6",
+      "20",
+      "8",
+      "19"
+     ],
+     "a": 0,
+     "e": "36°, 37°, 38°, 39°, 40°, 41° ve 42° paralelleri Türkiye'den geçer; toplam 7 paralel.",
+     "l": 2
+    },
+    {
+     "q": "Aynı meridyen üzerinde bulunan iki yer için aşağıdakilerden hangisi kesinlikle aynıdır?",
+     "o": [
+      "Gündüz süresi",
+      "Yerel saat",
+      "Güneş ışınlarının geliş açısı",
+      "Ortalama sıcaklık",
+      "Yıllık yağış miktarı"
+     ],
+     "a": 1,
+     "e": "Yerel saat boylama bağlıdır; aynı meridyen üzerindeki yerlerin yerel saati aynıdır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de kuzeye gidildikçe aşağıdakilerden hangisi artar?",
+     "o": [
+      "21 Aralık'ta gündüz süresi",
+      "Yerel saat",
+      "Güneş ışınlarının geliş açısı",
+      "Ortalama sıcaklık",
+      "Kutup Yıldızı'nın ufuk düzlemiyle yaptığı açı"
+     ],
+     "a": 4,
+     "e": "Kutup Yıldızı'nın ufuktan yüksekliği bulunulan yerin enlemine eşittir; kuzeye gidildikçe enlem ve bu açı artar.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye aşağıdaki hangi iki çizgi arasında yer alır?",
+     "o": [
+      "Oğlak Dönencesi ile Ekvator",
+      "Yengeç Dönencesi ile Kuzey Kutup Dairesi",
+      "Oğlak Dönencesi ile Güney Kutup Dairesi",
+      "Ekvator ile Yengeç Dönencesi",
+      "Kuzey Kutup Dairesi ile Kuzey Kutup Noktası"
+     ],
+     "a": 1,
+     "e": "Türkiye 36°–42° kuzey enlemleri arasındadır; bu alan Yengeç Dönencesi (23°27') ile Kuzey Kutup Dairesi (66°33') arasındaki orta kuşakta kalır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'nin boğazlara sahip olması aşağıdakilerden hangisini doğrudan etkiler?",
+     "o": [
+      "Doğu ile batı arasındaki yerel saat farkını",
+      "Karadeniz'e kıyısı olan ülkelerin açık denizlere ulaşımını",
+      "Ülkede dört mevsimin yaşanmasını",
+      "Kuzey ile güney arasındaki sıcaklık farkını",
+      "Güney yamaçların daha sıcak olmasını"
+     ],
+     "a": 1,
+     "e": "Boğazlar Karadeniz'i Akdeniz'e bağlayan tek su yoludur; bu göreceli konum özelliği Karadeniz ülkelerinin dünya denizlerine ulaşımını etkiler.",
+     "l": 3
     }
    ]
   },
@@ -233,6 +644,26 @@
     {
      "f": "Türkiye'nin en uzun akarsuyu hangisidir?",
      "b": "Kızılırmak."
+    },
+    {
+     "f": "Türkiye'nin ortalama yükseltisi kaç metredir?",
+     "b": "Yaklaşık 1132 m."
+    },
+    {
+     "f": "Sinop ve Kapıdağ yarımadaları hangi kıyı şekliyle karaya bağlanmıştır?",
+     "b": "Tombolo."
+    },
+    {
+     "f": "Bafra ve Çarşamba deltalarını hangi akarsular oluşturmuştur?",
+     "b": "Bafra: Kızılırmak; Çarşamba: Yeşilırmak."
+    },
+    {
+     "f": "Haliç hangi kıyı tipine örnektir?",
+     "b": "Ria tipi kıyı (sular altında kalmış akarsu vadisi)."
+    },
+    {
+     "f": "Boğazlar hangi jeolojik zamanda oluşmuştur?",
+     "b": "IV. Zaman (Kuaterner)."
     }
    ],
    "questions": [
@@ -365,6 +796,396 @@
      "a": 1,
      "e": "Salda Gölü kalkerli arazide erime sonucu oluşmuş karstik bir göldür. Tortum heyelan set gölüdür.",
      "l": 2
+    },
+    {
+     "q": "Türkiye'nin ortalama yükseltisi yaklaşık kaç metredir?",
+     "o": [
+      "1532",
+      "2132",
+      "532",
+      "1132",
+      "832"
+     ],
+     "a": 3,
+     "e": "Türkiye'nin ortalama yükseltisi yaklaşık 1132 m'dir; bu değer dünya ve Avrupa ortalamasının oldukça üzerindedir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'nin en yüksek dağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Erciyes Dağı",
+      "Ağrı Dağı",
+      "Uludağ",
+      "Süphan Dağı",
+      "Kaçkar Dağı"
+     ],
+     "a": 1,
+     "e": "Ağrı Dağı yaklaşık 5137 m ile Türkiye'nin en yüksek dağıdır ve volkanik kökenlidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki dağlardan hangisi kıvrılma sonucu oluşmuştur?",
+     "o": [
+      "Erciyes Dağı",
+      "Toros Dağları",
+      "Hasan Dağı",
+      "Nemrut Dağı (Bitlis)",
+      "Süphan Dağı"
+     ],
+     "a": 1,
+     "e": "Toroslar, Alp orojenezi sırasında tortul tabakaların kıvrılmasıyla oluşmuştur; diğerleri volkanik dağlardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki dağlardan hangisi kırılma sonucu yükselmiş bir horsttur?",
+     "o": [
+      "Ağrı Dağı",
+      "Erciyes Dağı",
+      "Kaçkar Dağları",
+      "Süphan Dağı",
+      "Aydın Dağları"
+     ],
+     "a": 4,
+     "e": "Ege'deki Aydın Dağları, Bozdağlar gibi kırık hatları boyunca yükselen horstlardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki ovalardan hangisi bir graben ovası değildir?",
+     "o": [
+      "Büyük Menderes Ovası",
+      "Küçük Menderes Ovası",
+      "Çarşamba Ovası",
+      "Bakırçay Ovası",
+      "Gediz Ovası"
+     ],
+     "a": 2,
+     "e": "Çarşamba Ovası Yeşilırmak'ın oluşturduğu bir delta ovasıdır; diğerleri Ege'deki çöküntü (graben) ovalarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bafra Ovası hangi akarsuyun biriktirmesiyle oluşmuş bir delta ovasıdır?",
+     "o": [
+      "Seyhan",
+      "Sakarya",
+      "Göksu",
+      "Kızılırmak",
+      "Yeşilırmak"
+     ],
+     "a": 3,
+     "e": "Bafra Ovası Kızılırmak'ın Karadeniz'e döküldüğü yerde oluşturduğu deltadır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi karstik bir yer şekli değildir?",
+     "o": [
+      "Polye",
+      "Lapya",
+      "Peribacası",
+      "Traverten",
+      "Dolin"
+     ],
+     "a": 2,
+     "e": "Peribacaları volkanik tüflerin sel ve yağmur sularıyla aşınmasıyla oluşur; diğerleri kalkerin erimesi ya da kireçli suların çökeltmesiyle oluşan karstik şekillerdir.",
+     "l": 2
+    },
+    {
+     "q": "Pamukkale travertenleri hangi ilimizdedir?",
+     "o": [
+      "Antalya",
+      "Muğla",
+      "Afyonkarahisar",
+      "Denizli",
+      "Nevşehir"
+     ],
+     "a": 3,
+     "e": "Pamukkale travertenleri Denizli'de, kireçli sıcak su kaynaklarının çökelttiği karstik birikim şekilleridir.",
+     "l": 1
+    },
+    {
+     "q": "Kapadokya'daki peribacalarının oluşumunda en etkili dış kuvvet aşağıdakilerden hangisidir?",
+     "o": [
+      "Rüzgârın biriktirmesi",
+      "Akarsu ve sel sularının aşındırması",
+      "Kimyasal çözünme (karstlaşma)",
+      "Buzulların aşındırması",
+      "Dalgaların aşındırması"
+     ],
+     "a": 1,
+     "e": "Erciyes ve Hasan Dağı'nın püskürttüğü tüfler, sel ve yağmur sularıyla farklı direnç gösterecek biçimde aşınarak peribacalarını oluşturmuştur.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de rüzgâr erozyonunun en belirgin görüldüğü ve bununla mücadele çalışmalarıyla bilinen yer aşağıdakilerden hangisidir?",
+     "o": [
+      "Rize",
+      "Bafra (Samsun)",
+      "Kars",
+      "Fethiye (Muğla)",
+      "Karapınar (Konya)"
+     ],
+     "a": 4,
+     "e": "Konya'nın Karapınar ilçesi kurak iklim ve zayıf bitki örtüsü nedeniyle rüzgâr erozyonunun en çok görüldüğü yerdir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de buzul aşındırmasıyla oluşmuş sirk göllerine aşağıdaki yerlerden hangisinde rastlanır?",
+     "o": [
+      "Karacadağ",
+      "Menteşe Yöresi",
+      "Istranca (Yıldız) Dağları",
+      "Ergene Havzası",
+      "Kaçkar Dağları"
+     ],
+     "a": 4,
+     "e": "Sirk gölleri yüksek dağlarda buzulların aşındırdığı çanaklarda oluşur; Kaçkar Dağları bunun bilinen örneğidir.",
+     "l": 2
+    },
+    {
+     "q": "İstanbul'daki Haliç hangi kıyı tipinin örneğidir?",
+     "o": [
+      "Boyuna kıyı",
+      "Dalmaçya tipi kıyı",
+      "Limanlı (lagünlü) kıyı",
+      "Enine kıyı",
+      "Ria tipi kıyı"
+     ],
+     "a": 4,
+     "e": "Akarsu vadilerinin deniz sularıyla dolmasıyla oluşan kıyılara ria denir; Haliç bunun örneğidir.",
+     "l": 2
+    },
+    {
+     "q": "Dağların kıyıya dik uzandığı, kıyı çizgisinin girintili çıkıntılı olduğu enine kıyı tipi Türkiye'de en çok hangi denizde görülür?",
+     "o": [
+      "Marmara Denizi",
+      "Karadeniz",
+      "Ege Denizi",
+      "Van Gölü",
+      "Akdeniz"
+     ],
+     "a": 2,
+     "e": "Ege'de dağlar kıyıya dik uzandığı için enine kıyı tipi oluşmuştur.",
+     "l": 1
+    },
+    {
+     "q": "Sinop ve Kapıdağ yarımadalarının karaya bağlanmasını sağlayan kıyı birikim şekli aşağıdakilerden hangisidir?",
+     "o": [
+      "Tombolo",
+      "Kıyı oku",
+      "Delta",
+      "Falez",
+      "Lagün"
+     ],
+     "a": 0,
+     "e": "Kıyı ile bir adayı birleştiren kum ve çakıl birikintisine tombolo denir; Sinop ve Kapıdağ (Erdek) bunun örneğidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki göllerden hangisi kıyı set gölüdür?",
+     "o": [
+      "Hazar Gölü",
+      "Terkos Gölü",
+      "Tortum Gölü",
+      "Van Gölü",
+      "Nemrut Krater Gölü"
+     ],
+     "a": 1,
+     "e": "Terkos Gölü, kıyı akıntılarının biriktirdiği kumlarla bir koyun önünün kapanmasıyla oluşmuş bir kıyı set gölüdür.",
+     "l": 2
+    },
+    {
+     "q": "Tortum Gölü oluşum şekline göre aşağıdakilerden hangisidir?",
+     "o": [
+      "Karstik göl",
+      "Krater gölü",
+      "Heyelan set gölü",
+      "Tektonik göl",
+      "Buzul gölü"
+     ],
+     "a": 2,
+     "e": "Tortum Gölü bir vadinin heyelanla taşınan malzemelerle kapanmasıyla oluşmuştur.",
+     "l": 2
+    },
+    {
+     "q": "Bafa Gölü'nün oluşumu aşağıdakilerden hangisiyle açıklanır?",
+     "o": [
+      "Büyük Menderes'in taşıdığı alüvyonların bir körfezin önünü kapatması",
+      "Fay hattı boyunca oluşan çöküntü alanının sularla dolması",
+      "Buzulların aşındırdığı çanağın sularla dolması",
+      "Kalkerli arazide erime sonucu oluşan çukurun dolması",
+      "Volkanik lavların bir vadinin önünü kapatması"
+     ],
+     "a": 0,
+     "e": "Bafa Gölü, Büyük Menderes'in alüvyonlarıyla denizle bağlantısı kesilen eski bir körfezdir; alüvyal set gölüdür.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki göllerden hangisi tektonik kökenlidir?",
+     "o": [
+      "Bafa Gölü",
+      "Hazar Gölü",
+      "Tortum Gölü",
+      "Nemrut Krater Gölü",
+      "Terkos Gölü"
+     ],
+     "a": 1,
+     "e": "Hazar Gölü Doğu Anadolu Fay Hattı üzerinde oluşmuş tektonik bir göldür.",
+     "l": 2
+    },
+    {
+     "q": "Sularını denize ulaştıramayan akarsu havzalarına ne ad verilir?",
+     "o": [
+      "Kapalı havza",
+      "Delta",
+      "Açık havza",
+      "Su bölümü çizgisi",
+      "Kanyon"
+     ],
+     "a": 0,
+     "e": "Sularını denize ulaştıramayan, bir göl ya da çukurda sona eren havzalara kapalı havza denir; Tuz Gölü ve Van Gölü havzaları örnektir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki akarsulardan hangisi sularını Türkiye sınırları içinde denize ulaştırır?",
+     "o": [
+      "Fırat",
+      "Kura",
+      "Aras",
+      "Dicle",
+      "Sakarya"
+     ],
+     "a": 4,
+     "e": "Sakarya Karadeniz'e Türkiye topraklarında dökülür; diğerleri sularını yurt dışında denize ya da göle ulaştırır.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'de rejimi en düzenli akarsular hangi bölgededir?",
+     "o": [
+      "Ege",
+      "Güneydoğu Anadolu",
+      "Akdeniz",
+      "Karadeniz",
+      "İç Anadolu"
+     ],
+     "a": 3,
+     "e": "Karadeniz'de her mevsim yağış görüldüğü için akarsuların yıl içindeki debi değişimi azdır, rejimleri daha düzenlidir.",
+     "l": 2
+    },
+    {
+     "q": "Akarsuların eğimin azaldığı düzlüklerde çizdiği büklümlere verilen 'menderes' adı hangi akarsudan gelir?",
+     "o": [
+      "Gediz",
+      "Büyük Menderes",
+      "Sakarya",
+      "Kızılırmak",
+      "Seyhan"
+     ],
+     "a": 1,
+     "e": "Ege'deki Büyük Menderes Nehri'nin kıvrımlı akışı bu şekle adını vermiştir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki platolardan hangisi volkanik kökenlidir?",
+     "o": [
+      "Haymana Platosu",
+      "Teke Platosu",
+      "Cihanbeyli Platosu",
+      "Taşeli Platosu",
+      "Erzurum-Kars Platosu"
+     ],
+     "a": 4,
+     "e": "Erzurum-Kars Platosu yatay lav tabakalarından oluşmuş volkanik bir platodur; Teke ve Taşeli karstiktir.",
+     "l": 2
+    },
+    {
+     "q": "Akdeniz Bölgesi'ndeki Taşeli ve Teke platolarında nüfusun seyrek olmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Karstik yapı nedeniyle yüzey sularının ve tarım alanlarının az olması",
+      "Heyelanın çok sık görülmesi",
+      "Deniz seviyesinin altında bulunmaları",
+      "Kış sıcaklıklarının çok düşük olması",
+      "Volkanik toprakların verimsiz olması"
+     ],
+     "a": 0,
+     "e": "Kalkerli bu platolarda sular yer altına sızdığından yüzeyde su ve verimli toprak azdır; bu da yerleşmeyi sınırlar.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'de dağların genel olarak doğu-batı doğrultusunda uzanması aşağıdakilerden hangisini zorlaştırır?",
+     "o": [
+      "Seracılığı",
+      "Deniz ulaşımını",
+      "Kuzey-güney yönlü ulaşımı",
+      "Kıyılarda turizmi",
+      "Doğu-batı yönlü ulaşımı"
+     ],
+     "a": 2,
+     "e": "Doğu-batı uzanan dağlar kıyı ile iç kesimler arasında engel oluşturur; kuzey-güney yönlü ulaşım geçitlerle sağlanabilir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de akarsuların derin vadiler açması ve eski kıyı taraçalarının bugün deniz seviyesinin çok üstünde bulunması hangi olayın kanıtıdır?",
+     "o": [
+      "Epirojenik yükselme",
+      "Rüzgâr aşındırması",
+      "Karstlaşma",
+      "Delta oluşumu",
+      "Buzul erimesi"
+     ],
+     "a": 0,
+     "e": "Anadolu'nun blok halinde yükselmesi (epirojenez) akarsuların aşındırma gücünü artırmış ve eski kıyı şekillerini yükseğe taşımıştır.",
+     "l": 3
+    },
+    {
+     "q": "Kuzey Anadolu Dağları ve Toros Dağları hangi jeolojik zamanda oluşmuştur?",
+     "o": [
+      "III. Zaman (Tersiyer)",
+      "I. Zaman (Paleozoik)",
+      "IV. Zaman (Kuaterner)",
+      "İlkel Zaman",
+      "II. Zaman (Mezozoik)"
+     ],
+     "a": 0,
+     "e": "Türkiye'nin kıvrım dağları III. Zaman'da Alp-Himalaya orojenezi sırasında oluşmuştur.",
+     "l": 2
+    },
+    {
+     "q": "İstanbul ve Çanakkale boğazlarının bugünkü görünümlerini kazanması hangi jeolojik zamanda gerçekleşmiştir?",
+     "o": [
+      "III. Zaman (Tersiyer)",
+      "I. Zaman (Paleozoik)",
+      "İlkel Zaman",
+      "IV. Zaman (Kuaterner)",
+      "II. Zaman (Mezozoik)"
+     ],
+     "a": 3,
+     "e": "Boğazlar IV. Zaman'da akarsu vadilerinin deniz suları altında kalmasıyla oluşmuştur.",
+     "l": 3
+    },
+    {
+     "q": "Tuz Gölü'nün suyunun çok tuzlu olmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Volkanik bir krater içinde bulunması",
+      "Buzul erimeleriyle beslenmesi",
+      "Akarsuların gölden çıkıp denize akması",
+      "Kapalı havzada bulunması ve buharlaşmanın fazla olması",
+      "Denizle bağlantısının bulunması"
+     ],
+     "a": 3,
+     "e": "Gölün suyu denize akmadığı ve kurak iklimde buharlaşma fazla olduğu için tuz gölde birikir.",
+     "l": 2
+    },
+    {
+     "q": "Mağaralarda tavandan aşağıya doğru sarkan kireç birikintilerine ne ad verilir?",
+     "o": [
+      "Sütun",
+      "Dikit",
+      "Sarkıt",
+      "Dolin",
+      "Lapya"
+     ],
+     "a": 2,
+     "e": "Kireçli suyun tavandan damlarken bıraktığı birikintiler sarkıt, tabandan yukarı yükselenler dikit olarak adlandırılır.",
+     "l": 1
     }
    ]
   },
@@ -424,6 +1245,26 @@
     {
      "f": "Kışın Türkiye'yi etkileyen soğuk-kuru basınç merkezi hangisidir?",
      "b": "Sibirya Yüksek Basıncı."
+    },
+    {
+     "f": "Marmara'da kışın sıcaklığı artıran güneybatı rüzgârı hangisidir?",
+     "b": "Lodos."
+    },
+    {
+     "f": "Kuzeydoğudan esen soğuk rüzgârın adı nedir?",
+     "b": "Poyraz."
+    },
+    {
+     "f": "Karadeniz ikliminde en çok yağış hangi mevsimde düşer?",
+     "b": "Sonbahar (her mevsim yağışlı olsa da)."
+    },
+    {
+     "f": "Dağdan inerken ısınan sıcak ve kuru rüzgâra ne denir?",
+     "b": "Fön (föhn) rüzgârı; Doğu Karadeniz'de kışın ani ısınmalara yol açar."
+    },
+    {
+     "f": "Karadeniz kıyılarında maki ile orman bitkilerinin karışık görüldüğü topluluğa ne denir?",
+     "b": "Psödomaki (yalancı maki)."
     }
    ],
    "questions": [
@@ -556,6 +1397,396 @@
      "a": 1,
      "e": "Akdeniz bölgesinde makilerin üst sınırından itibaren kızılçam ormanları başlar.",
      "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Türkiye'de görülen iklim tiplerinden biri değildir?",
+     "o": [
+      "Karadeniz iklimi",
+      "Marmara (geçiş) iklimi",
+      "Akdeniz iklimi",
+      "Muson iklimi",
+      "Karasal iklim"
+     ],
+     "a": 3,
+     "e": "Muson iklimi Güney ve Güneydoğu Asya'da görülür; Türkiye'de görülmez.",
+     "l": 1
+    },
+    {
+     "q": "Akdeniz ikliminde yağışlar en çok hangi mevsimde düşer?",
+     "o": [
+      "Sonbahar",
+      "Her mevsim eşit",
+      "Yaz",
+      "Kış",
+      "İlkbahar"
+     ],
+     "a": 3,
+     "e": "Akdeniz ikliminde yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Karadeniz ikliminin doğal bitki örtüsü aşağıdakilerden hangisidir?",
+     "o": [
+      "Orman",
+      "Bozkır",
+      "Alpin çayır",
+      "Maki",
+      "Garig"
+     ],
+     "a": 0,
+     "e": "Her mevsim yağışlı Karadeniz ikliminde geniş yapraklı ve karışık ormanlar doğal bitki örtüsüdür.",
+     "l": 1
+    },
+    {
+     "q": "Karasal iklimin görüldüğü İç Anadolu'nun doğal bitki örtüsü aşağıdakilerden hangisidir?",
+     "o": [
+      "Maki",
+      "Bozkır (step)",
+      "Savan",
+      "Tundra",
+      "Geniş yapraklı orman"
+     ],
+     "a": 1,
+     "e": "Yaz kuraklığı ve az yağış nedeniyle İç Anadolu'da ilkbaharda yeşeren, yazın kuruyan otlardan oluşan bozkır yaygındır.",
+     "l": 1
+    },
+    {
+     "q": "Doğu Karadeniz'de nemli hava kütlelerinin dağ yamaçları boyunca yükselip soğumasıyla oluşan yağış türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Dolu",
+      "Kırağı",
+      "Cephe yağışı",
+      "Orografik (yamaç) yağış",
+      "Konveksiyonel yağış"
+     ],
+     "a": 3,
+     "e": "Nemli hava dağ yamacı boyunca yükselirken soğur ve yağış bırakır; buna orografik yağış denir.",
+     "l": 1
+    },
+    {
+     "q": "Akdeniz ve Marmara kıyılarında kış aylarında sıcak ve soğuk hava kütlelerinin karşılaşmasıyla oluşan yağış türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Orografik yağış",
+      "Cephe (frontal) yağışı",
+      "Çiy",
+      "Konveksiyonel yağış",
+      "Kırağı"
+     ],
+     "a": 1,
+     "e": "Farklı sıcaklıktaki hava kütlelerinin karşılaştığı cephelerde sıcak hava yükselerek soğur ve cephe yağışı oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Marmara Bölgesi'nde güneybatıdan esen ve kışın sıcaklığı artıran rüzgâr aşağıdakilerden hangisidir?",
+     "o": [
+      "Poyraz",
+      "Yıldız",
+      "Karayel",
+      "Keşişleme",
+      "Lodos"
+     ],
+     "a": 4,
+     "e": "Lodos güneybatıdan eser; kışın sıcaklığı yükseltir ve denizde fırtınalara neden olabilir.",
+     "l": 1
+    },
+    {
+     "q": "Kışın kuzeydoğudan esen, Marmara ve Karadeniz kıyılarında sıcaklık düşüşüne ve kar yağışına neden olan rüzgâr aşağıdakilerden hangisidir?",
+     "o": [
+      "Kıble",
+      "Günbatısı",
+      "Keşişleme",
+      "Lodos",
+      "Poyraz"
+     ],
+     "a": 4,
+     "e": "Poyraz kuzeydoğudan esen soğuk bir rüzgârdır; kışın sıcaklıkları düşürür.",
+     "l": 2
+    },
+    {
+     "q": "Kış aylarında Doğu Karadeniz kıyılarında güneyden esen rüzgârın dağları aşıp kuzey yamaçtan inerken ısınması ve sıcaklığı ani yükseltmesi hangi olayla açıklanır?",
+     "o": [
+      "Sera etkisi",
+      "Seyreltme etkisi",
+      "Fön (föhn) etkisi",
+      "Enverziyon (sıcaklık terselmesi)",
+      "Konveksiyon"
+     ],
+     "a": 2,
+     "e": "Alçalan hava sıkışarak ısınır; dağdan inen bu sıcak ve kuru rüzgâra fön denir, kışın karların erimesine yol açabilir.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'de kış sıcaklıklarının en düşük olduğu yöre aşağıdakilerden hangisidir?",
+     "o": [
+      "Antalya kıyıları",
+      "Erzurum-Kars Platosu",
+      "Ege kıyıları",
+      "Çukurova",
+      "Doğu Karadeniz kıyıları"
+     ],
+     "a": 1,
+     "e": "Yükseltinin fazla ve deniz etkisinin az olması nedeniyle Erzurum-Kars yöresinde kışlar çok soğuktur.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de yıllık sıcaklık farkının en az olduğu yer aşağıdakilerden hangisidir?",
+     "o": [
+      "İç Anadolu",
+      "Doğu Karadeniz kıyıları",
+      "Erzurum-Kars Platosu",
+      "Güneydoğu Anadolu",
+      "Van Gölü çevresi"
+     ],
+     "a": 1,
+     "e": "Deniz etkisi, bulutluluk ve nemin fazlalığı nedeniyle Karadeniz kıyılarında yaz-kış sıcaklık farkı azdır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de yaz sıcaklıklarının en yüksek değerlere ulaştığı bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "İç Anadolu",
+      "Karadeniz",
+      "Doğu Anadolu",
+      "Marmara",
+      "Güneydoğu Anadolu"
+     ],
+     "a": 4,
+     "e": "Güneydoğu Anadolu güneyde olması, Basra alçak basıncının ve çöllerden gelen sıcak havanın etkisiyle yazın çok sıcaktır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de karla örtülü gün sayısının en fazla olduğu bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Akdeniz",
+      "Güneydoğu Anadolu",
+      "Doğu Anadolu",
+      "Ege",
+      "Marmara"
+     ],
+     "a": 2,
+     "e": "Yükselti ve karasallığın fazla olması nedeniyle Doğu Anadolu'da kar yağışı ve karla örtülü gün sayısı en fazladır.",
+     "l": 2
+    },
+    {
+     "q": "Bir yerde karasallığın artması aşağıdakilerden hangisinin de artmasına neden olur?",
+     "o": [
+      "Yıllık yağış miktarının",
+      "Deniz etkisinin",
+      "Günlük ve yıllık sıcaklık farkının",
+      "Bağıl nemin",
+      "Bulutlu gün sayısının"
+     ],
+     "a": 2,
+     "e": "Karasal yerlerde nem ve bulutluluk az olduğundan gündüz-gece ve yaz-kış sıcaklık farkları büyüktür.",
+     "l": 2
+    },
+    {
+     "q": "Doğu Karadeniz'de kıyıdan yüksek kesimlere doğru bitki kuşaklarının sıralanışı aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Geniş yapraklı orman – karışık orman – iğne yapraklı orman – alpin çayır",
+      "Alpin çayır – iğne yapraklı orman – karışık orman – geniş yapraklı orman",
+      "Karışık orman – maki – geniş yapraklı orman – bozkır",
+      "İğne yapraklı orman – geniş yapraklı orman – karışık orman – alpin çayır",
+      "Maki – bozkır – iğne yapraklı orman – alpin çayır"
+     ],
+     "a": 0,
+     "e": "Yükseldikçe sıcaklık düştüğünden kıyıda geniş yapraklılar, yukarıda karışık ve iğne yapraklı ormanlar, orman üst sınırının üstünde alpin çayırlar görülür.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki bitki türlerinden hangisi maki topluluğu içinde yer almaz?",
+     "o": [
+      "Kocayemiş",
+      "Ladin",
+      "Keçiboynuzu",
+      "Defne",
+      "Mersin"
+     ],
+     "a": 1,
+     "e": "Ladin Doğu Karadeniz'in nemli ve serin yamaçlarında yetişen iğne yapraklı bir ağaçtır; diğerleri maki türleridir.",
+     "l": 2
+    },
+    {
+     "q": "Muğla'nın Köyceğiz çevresinde doğal olarak yayılış gösteren ve 'günlük ağacı' olarak da bilinen ağaç türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Ardıç",
+      "Kayın",
+      "Sedir",
+      "Ladin",
+      "Sığla"
+     ],
+     "a": 4,
+     "e": "Sığla (günlük) ağacı Köyceğiz çevresinde doğal olarak yetişir; reçinesinden elde edilen yağ ekonomik değer taşır.",
+     "l": 3
+    },
+    {
+     "q": "İç Anadolu'da insanların ormanları tahrip etmesi sonucu ortaya çıkan bozkır alanlarına ne ad verilir?",
+     "o": [
+      "Antropojen bozkır",
+      "Savan",
+      "Garig",
+      "Psödomaki",
+      "Alpin çayır"
+     ],
+     "a": 0,
+     "e": "Doğal ormanların kesilmesi ve yakılmasıyla bozkıra dönüşen alanlara insan kaynaklı anlamında antropojen bozkır denir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bozkır bitki örtüsünün özelliklerinden biri değildir?",
+     "o": [
+      "Karasal iklim alanlarında yayılış göstermesi",
+      "Otsu bitkilerden oluşması",
+      "Yıl boyunca yeşil kalması",
+      "İlkbahar yağışlarıyla yeşermesi",
+      "Yaz kuraklığında sararıp kuruması"
+     ],
+     "a": 2,
+     "e": "Bozkır otları ilkbaharda yeşerir, yaz kuraklığında kurur; yıl boyunca yeşil kalan bitki örtüsü maki ve ormandır.",
+     "l": 2
+    },
+    {
+     "q": "Karadeniz kıyılarında yer yer maki türlerinin orman ağaçlarıyla karışık olarak görüldüğü bitki topluluğuna ne ad verilir?",
+     "o": [
+      "Psödomaki (yalancı maki)",
+      "Antropojen bozkır",
+      "Tundra",
+      "Alpin çayır",
+      "Garig"
+     ],
+     "a": 0,
+     "e": "Karadeniz kıyılarındaki ılıman kesimlerde maki türleri orman bitkileriyle karışık bulunur; bu topluluğa psödomaki denir.",
+     "l": 3
+    },
+    {
+     "q": "Artvin'de Çoruh Vadisi'nde zeytin yetiştirilebilmesi aşağıdakilerden hangisiyle açıklanır?",
+     "o": [
+      "Sibirya yüksek basıncının etkisi",
+      "Akdeniz ikliminin bölgede egemen olması",
+      "Toprakların volkanik olması",
+      "Yükseltinin çok fazla olması",
+      "Mikroklima alanı oluşması"
+     ],
+     "a": 4,
+     "e": "Çoruh Vadisi çevresine göre daha ılık ve kuru bir yerel iklim (mikroklima) gösterir; bu da zeytin yetişmesine imkân verir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de kış aylarında ılık ve yağışlı havaya neden olan basınç merkezi aşağıdakilerden hangisidir?",
+     "o": [
+      "İzlanda Alçak Basıncı",
+      "Basra Alçak Basıncı",
+      "Kutup Yüksek Basıncı",
+      "Sibirya Yüksek Basıncı",
+      "Asor Yüksek Basıncı"
+     ],
+     "a": 0,
+     "e": "İzlanda Alçak Basıncı kışın Türkiye'ye ılık ve nemli hava taşıyarak yağışlara neden olur.",
+     "l": 2
+    },
+    {
+     "q": "Karadeniz ikliminde yağışlar en çok hangi mevsimde düşer?",
+     "o": [
+      "İlkbahar",
+      "Yağışlar yalnızca kışın görülür",
+      "Yaz",
+      "Sonbahar",
+      "Kış"
+     ],
+     "a": 3,
+     "e": "Karadeniz iklimi her mevsim yağışlıdır; en fazla yağış sonbaharda görülür.",
+     "l": 2
+    },
+    {
+     "q": "Marmara Bölgesi'nin iklimi hangi iklim tipleri arasında geçiş özelliği gösterir?",
+     "o": [
+      "Karadeniz ve tundra iklimi",
+      "Çöl ve karasal iklim",
+      "Muson ve Akdeniz iklimi",
+      "Yalnızca Akdeniz ve muson iklimi",
+      "Akdeniz, Karadeniz ve karasal iklim"
+     ],
+     "a": 4,
+     "e": "Marmara'da Akdeniz, Karadeniz ve karasal iklimin özellikleri bir arada görülür; bu yüzden geçiş iklimi denir.",
+     "l": 2
+    },
+    {
+     "q": "Ocak ayında İzmir'in Erzurum'dan daha sıcak olmasının nedenleri arasında aşağıdakilerden hangisi gösterilemez?",
+     "o": [
+      "İzmir'in deniz etkisi altında bulunması",
+      "Erzurum'un yükseltisinin daha fazla olması",
+      "Erzurum'un daha doğuda olması nedeniyle Güneş'in orada daha erken doğması",
+      "İzmir'in daha güneyde bulunması",
+      "Erzurum'un kışın Sibirya Yüksek Basıncı'ndan daha çok etkilenmesi"
+     ],
+     "a": 2,
+     "e": "Güneş'in doğma zamanı boylama bağlıdır ve sıcaklığı etkilemez; diğer seçenekler İzmir'in daha sıcak olmasını açıklar.",
+     "l": 3
+    },
+    {
+     "q": "Toros Dağları'nın yüksek kesimlerinde yayılış gösteren iğne yapraklı ağaç türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Sedir",
+      "Kayın",
+      "Ladin",
+      "Keçiboynuzu",
+      "Zeytin"
+     ],
+     "a": 0,
+     "e": "Sedir ve göknar Toroslar'ın yüksek kesimlerinde görülen iğne yapraklı türlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de bağıl nemin en yüksek olduğu kıyılar aşağıdakilerden hangisidir?",
+     "o": [
+      "Ege kıyıları",
+      "Marmara'nın güney kıyıları",
+      "Karadeniz kıyıları",
+      "Güneydoğu Anadolu",
+      "Akdeniz kıyıları"
+     ],
+     "a": 2,
+     "e": "Her mevsim yağış alan ve bulutluluğu fazla olan Karadeniz kıyılarında bağıl nem en yüksektir.",
+     "l": 1
+    },
+    {
+     "q": "Kıyı kesimlerde don olaylarının iç kesimlere göre daha az görülmesinin temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Bitki örtüsünün az olması",
+      "Karasallığın fazla olması",
+      "Yükseltinin fazla olması",
+      "Denizin ılımanlaştırıcı etkisi",
+      "Kutup hava kütlelerinin etkisi"
+     ],
+     "a": 3,
+     "e": "Deniz geç ısınıp geç soğuduğu için kıyılarda kışlar daha ılık geçer ve don olayı azalır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de yükseltinin artmasına bağlı olarak aşağıdakilerden hangisi azalır?",
+     "o": [
+      "Kışın şiddeti",
+      "Ortalama sıcaklık",
+      "Don olaylı gün sayısı",
+      "Kar yağışlı gün sayısı",
+      "Karla örtülü gün sayısı"
+     ],
+     "a": 1,
+     "e": "Yükseldikçe her 100 m'de sıcaklık yaklaşık 0,5–1 °C azalır; kar ve don ise artar.",
+     "l": 2
+    },
+    {
+     "q": "Aynı enlemde bulunan Antalya kıyılarında turunçgil yetişirken Toroslar'ın iç yamaçlarında yetişmemesinin temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Güneş ışınlarının iç kesimlere daha dik gelmesi",
+      "İç kesimlerde yağışın daha fazla olması",
+      "Kıyıda toprakların daha asitli olması",
+      "Yükselti ve dağların deniz etkisini engellemesi nedeniyle kışların soğuk geçmesi",
+      "İç kesimlerin farklı bir saat diliminde bulunması"
+     ],
+     "a": 3,
+     "e": "Turunçgiller dona karşı hassastır; dağlar deniz etkisini kestiği ve yükselti arttığı için iç kesimlerde kışlar soğuktur.",
+     "l": 3
     }
    ]
   },
@@ -610,6 +1841,26 @@
     {
      "f": "Türkiye'de iç göçlerin temel nedeni nedir?",
      "b": "Ekonomik nedenler (iş bulma, daha iyi yaşam)."
+    },
+    {
+     "f": "Kent nüfusu kır nüfusunu ilk kez hangi sayımda geçti?",
+     "b": "1985 nüfus sayımında."
+    },
+    {
+     "f": "2007'den beri nüfus hangi sistemle belirlenir?",
+     "b": "Adrese Dayalı Nüfus Kayıt Sistemi (ADNKS)."
+    },
+    {
+     "f": "Divan nedir, nerede görülür?",
+     "b": "Birkaç mahallenin birleşmesiyle oluşan, köyden küçük yerleşme; Batı Karadeniz'de görülür."
+    },
+    {
+     "f": "Nüfus artış hızının en düşük olduğu dönem hangisidir?",
+     "b": "1940–1945 (II. Dünya Savaşı yılları)."
+    },
+    {
+     "f": "Türkiye'den Almanya'ya işçi göçü hangi anlaşmayla başladı?",
+     "b": "1961'de imzalanan Türkiye-Almanya iş gücü anlaşmasıyla."
     }
    ],
    "questions": [
@@ -740,6 +1991,397 @@
      ],
      "a": 0,
      "e": "Hızlı göç kentlerde altyapı yetersizliğine, gecekondu ve çarpık kentleşmeye, işsizliğe yol açar."
+    },
+    {
+     "q": "Türkiye'de 2007 yılından itibaren nüfus bilgileri hangi sistemle belirlenmektedir?",
+     "o": [
+      "Seçmen kütüklerine dayalı tahmin",
+      "Adrese Dayalı Nüfus Kayıt Sistemi (ADNKS)",
+      "Beş yılda bir yapılan genel nüfus sayımı",
+      "Yalnızca örnekleme anketi",
+      "On yılda bir yapılan sokağa çıkma yasaklı sayım"
+     ],
+     "a": 1,
+     "e": "2007'den beri nüfus, kişilerin yerleşim yeri adresleriyle kaydedildiği ADNKS ile her yıl belirlenmektedir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de 1935–1990 yılları arasında genel nüfus sayımları kaç yılda bir yapılmıştır?",
+     "o": [
+      "3",
+      "10",
+      "5",
+      "2",
+      "8"
+     ],
+     "a": 2,
+     "e": "1935'ten 1990'a kadar sayımlar 5 yılda bir yapılmış, 1990'dan sonra 2000 yılında yapılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Cumhuriyet döneminde nüfus artış hızının en düşük olduğu dönem aşağıdakilerden hangisidir?",
+     "o": [
+      "1980–1985",
+      "1950–1955",
+      "1927–1935",
+      "1960–1965",
+      "1940–1945"
+     ],
+     "a": 4,
+     "e": "II. Dünya Savaşı yıllarında erkek nüfusun askere alınması ve ekonomik zorluklar nedeniyle 1940–1945 döneminde artış hızı en düşük düzeye inmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de 1950'li yıllardan sonra köyden kente göçün hızlanmasının en önemli nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Dış göçün tamamen durması",
+      "Kentlerde konut sorununun bulunmaması",
+      "Doğal afetlerin yalnızca köylerde görülmesi",
+      "Kırsal alanda nüfusun azalması",
+      "Tarımda makineleşmeyle kırsalda iş gücü ihtiyacının azalması"
+     ],
+     "a": 4,
+     "e": "Traktör kullanımının yaygınlaşmasıyla tarımda daha az insana ihtiyaç duyulmuş, açıkta kalan nüfus kentlere göç etmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Tabanı geniş, yukarıya doğru hızla daralan bir nüfus piramidi aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "Doğum oranının yüksek, genç nüfusun fazla olduğunu",
+      "Doğum oranının çok düşük olduğunu",
+      "Nüfusun azalmakta olduğunu",
+      "Ortalama yaşam süresinin çok uzun olduğunu",
+      "Yaşlı nüfus oranının çok yüksek olduğunu"
+     ],
+     "a": 0,
+     "e": "Geniş taban, 0–14 yaş grubunun kalabalık olduğunu yani doğurganlığın yüksek olduğunu gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de doğurganlık hızının en yüksek olduğu bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "İç Anadolu",
+      "Güneydoğu Anadolu",
+      "Ege",
+      "Marmara",
+      "Karadeniz"
+     ],
+     "a": 1,
+     "e": "Kırsal nüfus oranı ve geleneksel aile yapısı nedeniyle Güneydoğu Anadolu'da doğurganlık en yüksektir.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de nüfusun en fazla olduğu coğrafi bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Ege",
+      "Karadeniz",
+      "Akdeniz",
+      "Marmara",
+      "İç Anadolu"
+     ],
+     "a": 3,
+     "e": "Sanayi, ticaret ve hizmet olanakları nedeniyle Marmara en kalabalık bölgedir.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de kent nüfusunun kır nüfusunu ilk kez geçtiği nüfus sayımı hangi yıl yapılmıştır?",
+     "o": [
+      "2000",
+      "1950",
+      "1965",
+      "1975",
+      "1985"
+     ],
+     "a": 4,
+     "e": "1985 nüfus sayımında kentlerde yaşayanların oranı ilk kez kırsalda yaşayanları geçmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Aritmetik nüfus yoğunluğu nasıl hesaplanır?",
+     "o": [
+      "Toplam nüfus / tarım alanı",
+      "Kent nüfusu / kır nüfusu",
+      "Doğumlar – ölümler",
+      "Tarımla uğraşan nüfus / tarım alanı",
+      "Toplam nüfus / toplam yüzölçümü"
+     ],
+     "a": 4,
+     "e": "Aritmetik nüfus yoğunluğu, bir yerde km² başına düşen ortalama kişi sayısıdır.",
+     "l": 1
+    },
+    {
+     "q": "Tarımla uğraşan nüfusun tarım alanına bölünmesiyle bulunan değer aşağıdakilerden hangisidir?",
+     "o": [
+      "Bağımlı nüfus oranı",
+      "Fizyolojik nüfus yoğunluğu",
+      "Tarımsal nüfus yoğunluğu",
+      "Aritmetik nüfus yoğunluğu",
+      "Doğal nüfus artışı"
+     ],
+     "a": 2,
+     "e": "Tarımsal nüfus yoğunluğu, tarım alanının birim alanına düşen tarımla geçinen kişi sayısını gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Toplam nüfusun tarım alanına bölünmesiyle elde edilen ve bir ülkenin tarım alanları üzerindeki nüfus baskısını gösteren değer aşağıdakilerden hangisidir?",
+     "o": [
+      "Nüfus artış hızı",
+      "Aritmetik nüfus yoğunluğu",
+      "Tarımsal nüfus yoğunluğu",
+      "Kentleşme oranı",
+      "Fizyolojik nüfus yoğunluğu"
+     ],
+     "a": 4,
+     "e": "Fizyolojik yoğunlukta toplam nüfus yalnızca tarım alanına bölünür; değer yüksekse tarım alanları üzerinde baskı fazladır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi nüfusun dağılışını etkileyen beşerî (ekonomik) faktörlerden biridir?",
+     "o": [
+      "İklim koşulları",
+      "Su kaynakları",
+      "Sanayinin gelişmiş olması",
+      "Yer şekilleri",
+      "Toprağın verimliliği"
+     ],
+     "a": 2,
+     "e": "Sanayi, ticaret ve ulaşım gibi faktörler beşerî; iklim, yer şekilleri, su ve toprak ise doğal faktörlerdir.",
+     "l": 1
+    },
+    {
+     "q": "Göçebe hayvancılık yapan toplulukların çadırlardan oluşan geçici yerleşmelerine ne ad verilir?",
+     "o": [
+      "Kasaba",
+      "Divan",
+      "Oba",
+      "Mahalle",
+      "Çiftlik"
+     ],
+     "a": 2,
+     "e": "Oba, göçebe toplulukların kurduğu çadırlardan oluşan geçici kırsal yerleşmedir.",
+     "l": 2
+    },
+    {
+     "q": "Özellikle Batı Karadeniz'de görülen, birkaç mahallenin birleşmesinden oluşan ve köyden küçük olan kırsal yerleşme birimine ne ad verilir?",
+     "o": [
+      "Oba",
+      "Mezra",
+      "Kom",
+      "Divan",
+      "Yayla"
+     ],
+     "a": 3,
+     "e": "Divan; Kastamonu, Bartın ve Zonguldak çevresinde görülen, mahalleden büyük köyden küçük yerleşmedir.",
+     "l": 3
+    },
+    {
+     "q": "Doğu ve Güneydoğu Anadolu'da köye bağlı olarak tarım ve hayvancılık amacıyla kurulan küçük yerleşmelere ne ad verilir?",
+     "o": [
+      "Mezra",
+      "Oba",
+      "Kasaba",
+      "Site",
+      "Divan"
+     ],
+     "a": 0,
+     "e": "Mezralar köylere bağlı, tarla ve hayvancılık faaliyetleri için kurulmuş küçük kırsal yerleşmelerdir.",
+     "l": 2
+    },
+    {
+     "q": "Yaz aylarında hayvanların otlatılması için yüksek kesimlerde kullanılan ve son yıllarda turizm amaçlı da kullanılan geçici yerleşmelere ne ad verilir?",
+     "o": [
+      "Yayla",
+      "Mezra",
+      "Kasaba",
+      "Çiftlik",
+      "Divan"
+     ],
+     "a": 0,
+     "e": "Yaylalar yazın hayvancılık için çıkılan yüksek yerlerdeki geçici yerleşmelerdir; Karadeniz ve Toroslar'da yaygındır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki şehirlerden hangisinin gelişmesinde madencilik fonksiyonu ön plandadır?",
+     "o": [
+      "Zonguldak",
+      "Ankara",
+      "Konya",
+      "Mersin",
+      "Antalya"
+     ],
+     "a": 0,
+     "e": "Zonguldak taşkömürü yatakları sayesinde madencilik fonksiyonuyla gelişmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Batman şehrinin gelişmesinde aşağıdakilerden hangisi en etkili olmuştur?",
+     "o": [
+      "Turizm",
+      "Liman",
+      "Çay tarımı",
+      "Petrol çıkarılması ve rafineri",
+      "Kış sporları"
+     ],
+     "a": 3,
+     "e": "Batman, petrol yataklarının işletilmesi ve rafinerinin kurulmasıyla hızla büyümüştür.",
+     "l": 2
+    },
+    {
+     "q": "Ankara'nın hızla büyümesinde aşağıdaki fonksiyonlardan hangisi ön plandadır?",
+     "o": [
+      "Madencilik",
+      "Yönetim (başkent olması)",
+      "Turizm",
+      "Balıkçılık",
+      "Liman"
+     ],
+     "a": 1,
+     "e": "Ankara'nın 1923'te başkent olması kamu kurumlarını ve nüfusu buraya çekmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'den Almanya'ya işçi göçünü başlatan iş gücü anlaşması hangi yıl imzalanmıştır?",
+     "o": [
+      "1946",
+      "1989",
+      "1923",
+      "1961",
+      "1974"
+     ],
+     "a": 3,
+     "e": "Türkiye ile Federal Almanya arasında 1961'de imzalanan anlaşmayla yurt dışına işçi göçü başlamıştır.",
+     "l": 2
+    },
+    {
+     "q": "Yetişmiş ve nitelikli kişilerin daha iyi koşullarda çalışmak amacıyla başka ülkelere göç etmesine ne ad verilir?",
+     "o": [
+      "Zorunlu göç",
+      "Mübadele",
+      "Beyin göçü",
+      "İç göç",
+      "Mevsimlik göç"
+     ],
+     "a": 2,
+     "e": "Eğitimli ve uzman kişilerin yurt dışına göçü beyin göçü olarak adlandırılır.",
+     "l": 1
+    },
+    {
+     "q": "Fındık hasadı için Karadeniz'e, pamuk toplamak için Çukurova'ya yapılan göçler aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Sürekli dış göç",
+      "Mevsimlik tarım işçisi göçü",
+      "Mübadele",
+      "Siyasi göç",
+      "Beyin göçü"
+     ],
+     "a": 1,
+     "e": "Belli bir dönemde iş için yapılan ve iş bitince geri dönülen bu göçler mevsimlik (geçici) göçtür.",
+     "l": 2
+    },
+    {
+     "q": "Lozan Antlaşması kapsamında Türkiye ile Yunanistan arasında yapılan karşılıklı ve zorunlu nüfus değişimine ne ad verilir?",
+     "o": [
+      "Mevsimlik göç",
+      "Tersine göç",
+      "Mübadele",
+      "Sürgün",
+      "Beyin göçü"
+     ],
+     "a": 2,
+     "e": "1923'te imzalanan sözleşmeyle Türkiye'deki Rumlar ile Yunanistan'daki Türkler karşılıklı olarak yer değiştirmiştir; buna mübadele denir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de nüfusun giderek yaşlanmasının aşağıdaki sonuçlarından hangisi beklenmez?",
+     "o": [
+      "İlkokula başlayacak öğrenci sayısında hızlı artış olması",
+      "Sağlık harcamalarının artması",
+      "Sosyal güvenlik sistemi üzerindeki yükün artması",
+      "Yaşlı bakım hizmetlerine talebin artması",
+      "Çalışma çağındaki nüfus oranının azalması"
+     ],
+     "a": 0,
+     "e": "Yaşlanan nüfusta doğumlar azaldığı için okul çağı nüfusu artmaz; diğer seçenekler yaşlanmanın beklenen sonuçlarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Nüfus bilgilerinde 'bağımlı nüfus' kapsamına hangi yaş grupları girer?",
+     "o": [
+      "0–14 yaş ile 65 yaş ve üzeri",
+      "Yalnızca 65 yaş ve üzeri",
+      "18–65 yaş",
+      "Yalnızca 0–6 yaş",
+      "15–64 yaş"
+     ],
+     "a": 0,
+     "e": "Çalışma çağı dışında kalan çocuklar (0–14) ve yaşlılar (65+) bağımlı nüfusu oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Bir yılda doğanların sayısından ölenlerin sayısının çıkarılmasıyla bulunan değer aşağıdakilerden hangisidir?",
+     "o": [
+      "Net göç",
+      "Doğal nüfus artışı",
+      "Bağımlılık oranı",
+      "Nüfus yoğunluğu",
+      "Kentleşme oranı"
+     ],
+     "a": 1,
+     "e": "Doğal nüfus artışı doğum ile ölüm sayısı arasındaki farktır; göçler bu hesaba katılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de kalıcı yerleşmelerin en yüksek yükseltilere çıktığı bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Ege",
+      "Doğu Anadolu",
+      "Marmara",
+      "Karadeniz",
+      "Akdeniz"
+     ],
+     "a": 1,
+     "e": "Ortalama yükseltinin en fazla olduğu Doğu Anadolu'da kalıcı yerleşmeler de en yüksek kesimlerde kurulmuştur.",
+     "l": 2
+    },
+    {
+     "q": "Karadeniz Bölgesi'nde kırsal konutların yapımında ağaç (ahşap) malzemenin yaygın kullanılmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Toprağın kerpiç yapımına çok elverişli olması",
+      "Deprem riskinin hiç olmaması",
+      "Taşın hiç bulunmaması",
+      "Orman varlığının fazla olması",
+      "Kuraklığın fazla olması"
+     ],
+     "a": 3,
+     "e": "Bol yağış nedeniyle geniş ormanlara sahip Karadeniz'de en kolay ulaşılan yapı malzemesi ahşaptır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangileri Türkiye'de doğum oranlarının azalmasında etkili olmuştur?\nI. Kentleşme oranının artması\nII. Kadınların eğitim düzeyinin yükselmesi\nIII. Tarımda çalışan nüfus oranının artması",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Kentleşme ve kadınların eğitim düzeyinin yükselmesi doğurganlığı azaltır; tarımsal nüfusun artması ise doğum oranını artırıcı bir etkendir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Türkiye'de il statüsü kazanan en son il aşağıdakilerden hangisidir?",
+     "o": [
+      "Osmaniye",
+      "Karabük",
+      "Kilis",
+      "Yalova",
+      "Düzce"
+     ],
+     "a": 4,
+     "e": "Düzce 1999 yılında il olmuştur ve Türkiye'nin 81. ilidir.",
+     "l": 2
     }
    ]
   },
@@ -798,6 +2440,26 @@
     {
      "f": "Türkiye'nin en verimli balıkçılık denizi hangisidir?",
      "b": "Karadeniz (hamsi)."
+    },
+    {
+     "f": "Çam balı üretimiyle öne çıkan il hangisidir?",
+     "b": "Muğla."
+    },
+    {
+     "f": "Yağlık gül ve gül yağı üretimiyle tanınan il hangisidir?",
+     "b": "Isparta."
+    },
+    {
+     "f": "Haşhaş tarımı nasıl yapılır, hangi il öne çıkar?",
+     "b": "Devlet izni ve denetimiyle; Afyonkarahisar."
+    },
+    {
+     "f": "Çeltik (pirinç) üretiminde öne çıkan Trakya ili hangisidir?",
+     "b": "Edirne."
+    },
+    {
+     "f": "Örtü altı (sera) tarımı en çok hangi ilde yapılır?",
+     "b": "Antalya."
     }
    ],
    "questions": [
@@ -928,6 +2590,396 @@
      ],
      "a": 0,
      "e": "Doğu Anadolu'da ilkbahar-yaz yağışları gür çayırlar oluşturur; bu da büyükbaş (sığır) hayvancılığını geliştirir."
+    },
+    {
+     "q": "Türkiye'de fındık üretiminin en fazla yapıldığı bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Ege",
+      "Akdeniz",
+      "Karadeniz",
+      "İç Anadolu",
+      "Güneydoğu Anadolu"
+     ],
+     "a": 2,
+     "e": "Fındık nemli ve ılıman iklim ister; üretimin büyük bölümü Ordu ve Giresun başta olmak üzere Karadeniz'de yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de zeytin üretiminin en fazla yapıldığı bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Ege",
+      "Doğu Anadolu",
+      "Karadeniz",
+      "İç Anadolu",
+      "Güneydoğu Anadolu"
+     ],
+     "a": 0,
+     "e": "Zeytin Akdeniz iklimi ürünüdür; en çok Ege Bölgesi'nde yetiştirilir.",
+     "l": 1
+    },
+    {
+     "q": "Kuru incir üretimiyle öne çıkan il aşağıdakilerden hangisidir?",
+     "o": [
+      "Konya",
+      "Aydın",
+      "Rize",
+      "Erzurum",
+      "Edirne"
+     ],
+     "a": 1,
+     "e": "Aydın, Büyük Menderes vadisinde yetiştirilen kuru inciriyle bilinir.",
+     "l": 2
+    },
+    {
+     "q": "Çekirdeksiz kuru üzüm (sultaniye) üretimiyle öne çıkan il aşağıdakilerden hangisidir?",
+     "o": [
+      "Rize",
+      "Kars",
+      "Manisa",
+      "Trabzon",
+      "Sinop"
+     ],
+     "a": 2,
+     "e": "Manisa, Gediz havzasında yetiştirilen çekirdeksiz kuru üzümüyle tanınır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de çeltik (pirinç) üretiminde öne çıkan Trakya ili aşağıdakilerden hangisidir?",
+     "o": [
+      "Edirne",
+      "İstanbul",
+      "Tekirdağ",
+      "Kırklareli",
+      "Çanakkale"
+     ],
+     "a": 0,
+     "e": "Çeltik bol su ister; Meriç ve Ergene ovalarındaki sulama imkânları sayesinde Edirne çeltik üretiminde öne çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de ayçiçeği üretiminin en yoğun olduğu yöre aşağıdakilerden hangisidir?",
+     "o": [
+      "Antalya kıyıları",
+      "Erzurum-Kars Platosu",
+      "Doğu Karadeniz",
+      "Trakya",
+      "Hakkari yöresi"
+     ],
+     "a": 3,
+     "e": "Ayçiçeği üretiminin en yoğun yapıldığı yer Trakya'daki Ergene havzasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de buğday üretiminin en fazla olduğu bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Karadeniz",
+      "Ege",
+      "Doğu Anadolu",
+      "Akdeniz",
+      "İç Anadolu"
+     ],
+     "a": 4,
+     "e": "Buğday ilkbahar yağışı ve yaz kuraklığına uygun bir tahıldır; en çok İç Anadolu'da, özellikle Konya'da yetiştirilir.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de haşhaş tarımı nasıl yapılır ve hangi il bu üründe öne çıkar?",
+     "o": [
+      "Serbestçe yapılır; Rize öne çıkar.",
+      "Serbestçe yapılır; Edirne öne çıkar.",
+      "Yasaktır; hiçbir ilde yetiştirilmez.",
+      "Devlet izni ve denetimiyle yapılır; Trabzon öne çıkar.",
+      "Devlet izni ve denetimiyle yapılır; Afyonkarahisar öne çıkar."
+     ],
+     "a": 4,
+     "e": "Haşhaş tarımı ilaç sanayisi için devlet izniyle ve denetimle yapılır; adını Afyon'a veren bu üründe Afyonkarahisar öne çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Antep fıstığı üretiminde öne çıkan bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Ege",
+      "Karadeniz",
+      "Marmara",
+      "Güneydoğu Anadolu",
+      "Doğu Anadolu"
+     ],
+     "a": 3,
+     "e": "Antep fıstığı sıcak ve kurak yazlara uyum sağlar; en çok Gaziantep ve Şanlıurfa'da yetiştirilir.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de kırmızı mercimek üretiminin en fazla yapıldığı bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Akdeniz",
+      "Karadeniz",
+      "Marmara",
+      "Güneydoğu Anadolu",
+      "Ege"
+     ],
+     "a": 3,
+     "e": "Kırmızı mercimek en çok Güneydoğu Anadolu'da, özellikle Şanlıurfa ve çevresinde yetiştirilir.",
+     "l": 2
+    },
+    {
+     "q": "Yağlık gül tarımı ve gül yağı üretimiyle tanınan il aşağıdakilerden hangisidir?",
+     "o": [
+      "Isparta",
+      "Kars",
+      "Sinop",
+      "Rize",
+      "Zonguldak"
+     ],
+     "a": 0,
+     "e": "Isparta, yağlık gül tarımı ve gül yağı üretimiyle bilinir.",
+     "l": 2
+    },
+    {
+     "q": "Patates üretimiyle öne çıkan Niğde ve Nevşehir hangi bölgededir?",
+     "o": [
+      "Karadeniz",
+      "İç Anadolu",
+      "Doğu Anadolu",
+      "Ege",
+      "Akdeniz"
+     ],
+     "a": 1,
+     "e": "Niğde ve Nevşehir İç Anadolu'da yer alır ve patates üretimiyle tanınır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de örtü altı (sera) tarımının en çok yapıldığı il aşağıdakilerden hangisidir?",
+     "o": [
+      "Sivas",
+      "Antalya",
+      "Erzurum",
+      "Konya",
+      "Kars"
+     ],
+     "a": 1,
+     "e": "Kışların ılık geçmesi ve güneşlenme süresinin uzun olması nedeniyle seracılık en çok Antalya'da yapılır.",
+     "l": 1
+    },
+    {
+     "q": "İç Anadolu'da tarlaların bir yıl ekilip bir yıl boş bırakılarak toprağın nem biriktirmesinin sağlanmasına ne ad verilir?",
+     "o": [
+      "Teraslama",
+      "Damlama sulama",
+      "Nadas",
+      "Münavebe",
+      "Aşılama"
+     ],
+     "a": 2,
+     "e": "Kurak bölgelerde toprağın nemini ve verimini toplaması için tarlanın boş bırakılmasına nadas denir.",
+     "l": 2
+    },
+    {
+     "q": "Akdeniz Bölgesi'nde makilik alanlarda yaygın olarak beslenen hayvan türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Merinos koyunu",
+      "Kültür ırkı sığır",
+      "Tiftik keçisi",
+      "Manda",
+      "Kıl keçisi"
+     ],
+     "a": 4,
+     "e": "Kıl keçisi engebeli ve makilik alanlarda kolayca beslenebildiği için Toroslar'da yaygındır.",
+     "l": 2
+    },
+    {
+     "q": "Kültür ırkı sığır yetiştiriciliği ve modern süt hayvancılığının en gelişmiş olduğu bölgeler aşağıdakilerden hangisidir?",
+     "o": [
+      "İç Anadolu ve Doğu Anadolu",
+      "Marmara ve Ege",
+      "Akdeniz ve Güneydoğu Anadolu",
+      "Karadeniz ve Doğu Anadolu",
+      "Doğu Anadolu ve Güneydoğu Anadolu"
+     ],
+     "a": 1,
+     "e": "Büyük pazarlara yakınlık, sermaye ve yem bitkisi üretimi nedeniyle kültür ırkı ve ahır hayvancılığı Marmara ile Ege'de gelişmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Dut ağacı yapraklarıyla beslenen ipekböceği yetiştiriciliğinin geleneksel merkezi aşağıdakilerden hangisidir?",
+     "o": [
+      "Kars",
+      "Bursa",
+      "Erzurum",
+      "Şanlıurfa",
+      "Van"
+     ],
+     "a": 1,
+     "e": "Bursa ve çevresi ipekböcekçiliği ve ipek dokumacılığı ile tarih boyunca tanınmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Çam balı üretimiyle öne çıkan il aşağıdakilerden hangisidir?",
+     "o": [
+      "Aksaray",
+      "Kars",
+      "Muğla",
+      "Konya",
+      "Ardahan"
+     ],
+     "a": 2,
+     "e": "Muğla'daki kızılçam ormanlarında yaşayan bir böceğin salgısından üretilen çam balı bu ilin önemli ürünüdür.",
+     "l": 2
+    },
+    {
+     "q": "Karadeniz'de en çok avlanan balık türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Alabalık",
+      "Sazan",
+      "Levrek",
+      "Çipura",
+      "Hamsi"
+     ],
+     "a": 4,
+     "e": "Hamsi Karadeniz'de av miktarı en fazla olan balıktır.",
+     "l": 1
+    },
+    {
+     "q": "Deniz kafeslerinde çipura ve levrek yetiştiriciliğinin en yaygın olduğu kıyılar aşağıdakilerden hangisidir?",
+     "o": [
+      "Ege kıyıları",
+      "Marmara'nın kuzey kıyıları",
+      "Tuz Gölü kıyıları",
+      "Doğu Karadeniz kıyıları",
+      "Van Gölü kıyıları"
+     ],
+     "a": 0,
+     "e": "Girintili çıkıntılı, korunaklı koylara sahip Ege kıyıları (özellikle Muğla ve İzmir) çipura-levrek yetiştiriciliğinde öne çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Karadeniz kıyılarında pamuk tarımı yapılamamasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Sulama suyunun bulunmaması",
+      "Toprakların verimsiz olması",
+      "Kışların çok soğuk geçmesi",
+      "Yaz sıcaklıklarının yetersiz olması ve olgunlaşma-hasat döneminde yağış görülmesi",
+      "Arazinin tamamen düz olması"
+     ],
+     "a": 3,
+     "e": "Pamuk yüksek yaz sıcaklığı ve hasatta kuru hava ister; Karadeniz'de yaz serin ve yağışlıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi tarımda birim alandan alınan verimi artırmaya yönelik bir uygulama değildir?",
+     "o": [
+      "Sertifikalı tohum kullanılması",
+      "Tarımsal mücadele (ilaçlama) yapılması",
+      "Sulama imkânlarının artırılması",
+      "Bilinçli gübreleme yapılması",
+      "Nadas alanlarının genişletilmesi"
+     ],
+     "a": 4,
+     "e": "Nadas toprağı boş bırakmak demektir; nadas alanının genişlemesi üretimi artırmaz, azaltır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de tarım alanlarının sınırlı kalmasının en önemli doğal nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Denizlerle çevrili olması",
+      "Nüfusun az olması",
+      "Arazinin engebeli ve eğimli olması",
+      "Akarsuların az olması",
+      "Tüm toprakların çorak olması"
+     ],
+     "a": 2,
+     "e": "Türkiye'nin dağlık ve eğimli yapısı tarıma uygun düz alanları sınırlar.",
+     "l": 2
+    },
+    {
+     "q": "Makine, sulama, gübre ve ıslah edilmiş tohum kullanılarak birim alandan yüksek verim alınan tarım şekline ne ad verilir?",
+     "o": [
+      "Göçebe tarım",
+      "Nadas tarımı",
+      "Entansif (yoğun) tarım",
+      "Ekstansif (geleneksel) tarım",
+      "Kuru tarım"
+     ],
+     "a": 2,
+     "e": "Entansif tarımda modern yöntemler kullanılır ve birim alandan alınan ürün fazladır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de hayvancılıkta et ve süt veriminin düşük olmasının nedenlerinden biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Mera alanlarının hiç bulunmaması",
+      "Yem bitkisi üretiminin çok fazla olması",
+      "Kültür ırklarının yaygın olması",
+      "Yerli ırkların yaygın olması ve meraların bozulması",
+      "Hayvan sayısının çok az olması"
+     ],
+     "a": 3,
+     "e": "Verimi düşük yerli ırklar ve aşırı otlatma nedeniyle bozulan meralar hayvancılıkta verimi düşürür.",
+     "l": 3
+    },
+    {
+     "q": "Çukurova'da aynı tarladan bir yıl içinde birden fazla ürün alınabilmesinin temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Vejetasyon süresinin uzun olması",
+      "Toprakların volkanik olması",
+      "Nadas uygulanması",
+      "Kış yağışlarının kar şeklinde düşmesi",
+      "Yükseltinin fazla olması"
+     ],
+     "a": 0,
+     "e": "Kışları ılık geçen Çukurova'da bitkilerin büyüyebildiği süre (vejetasyon süresi) uzundur; bu da ikinci ürüne imkân verir.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'de vejetasyon süresinin en kısa olduğu yer aşağıdakilerden hangisidir?",
+     "o": [
+      "Amik Ovası",
+      "Erzurum-Kars Platosu",
+      "Çukurova",
+      "Antalya kıyıları",
+      "Ege kıyıları"
+     ],
+     "a": 1,
+     "e": "Yükseltinin fazla, kışın uzun ve sert olması nedeniyle Erzurum-Kars yöresinde bitkilerin gelişebildiği süre en kısadır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki ürün – öne çıkan il eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Antep fıstığı – Gaziantep",
+      "Haşhaş – Afyonkarahisar",
+      "Kayısı – Malatya",
+      "İncir – Aydın",
+      "Fındık – Konya"
+     ],
+     "a": 4,
+     "e": "Fındık nemli Karadeniz ikliminin ürünüdür; Ordu ve Giresun öne çıkar. Kurak Konya'da fındık yetiştiriciliği yapılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Doğu Anadolu'da hayvanların yaz aylarında yaylalara çıkarılıp kışın köylerdeki ahırlarda beslenmesinin temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Kışların uzun, soğuk ve karlı geçmesi",
+      "Hayvanların yazın satılması",
+      "Yazın otlakların kuruması",
+      "Ahırların yazın kullanılamaması",
+      "Kışın meraların daha verimli olması"
+     ],
+     "a": 0,
+     "e": "Uzun ve karlı kışlarda meralar kullanılamaz; hayvanlar ahırda depolanan otla beslenir, yazın ise gür yayla çayırlarına çıkarılır.",
+     "l": 3
+    },
+    {
+     "q": "Bir tarım ürünü için şu bilgiler veriliyor: 'Yetişme döneminde bol suya ihtiyaç duyar, tarlaları su altında bırakılarak yetiştirilir; Türkiye'de Meriç, Ergene ve Kızılırmak boylarında yaygındır.' Bu ürün aşağıdakilerden hangisidir?",
+     "o": [
+      "Tütün",
+      "Buğday",
+      "Antep fıstığı",
+      "Çeltik",
+      "Zeytin"
+     ],
+     "a": 3,
+     "e": "Çeltik (pirinç) su altında yetiştirilen bir üründür; Edirne ve Samsun (Bafra) çevresinde yaygındır.",
+     "l": 3
     }
    ]
   },
@@ -986,6 +3038,26 @@
     {
      "f": "Demir madeni en çok nerede çıkarılır?",
      "b": "Sivas-Divriği ve Malatya-Hekimhan."
+    },
+    {
+     "f": "Lületaşı ve oltu taşı hangi illerde çıkarılır?",
+     "b": "Lületaşı: Eskişehir; oltu taşı: Erzurum (Oltu)."
+    },
+    {
+     "f": "Türkiye'nin ilk nükleer santrali nerede inşa ediliyor?",
+     "b": "Akkuyu (Gülnar, Mersin)."
+    },
+    {
+     "f": "TürkAkım boru hattı nerede karaya çıkar?",
+     "b": "Kıyıköy (Kırklareli)."
+    },
+    {
+     "f": "Türkiye'nin en büyük linyit yatakları nerededir?",
+     "b": "Afşin-Elbistan (Kahramanmaraş)."
+    },
+    {
+     "f": "Anadolu'nun ilk demiryolu hattı hangisidir?",
+     "b": "İzmir–Aydın hattı (yapımı 1856'da başladı)."
     }
    ],
    "questions": [
@@ -1118,6 +3190,396 @@
      "a": 4,
      "e": "Ilısu Barajı Dicle Nehri üzerindedir. Diğerleri Fırat üzerindedir.",
      "l": 2
+    },
+    {
+     "q": "Türkiye'nin en büyük linyit yataklarının bulunduğu yer aşağıdakilerden hangisidir?",
+     "o": [
+      "Afşin-Elbistan (Kahramanmaraş)",
+      "Zonguldak",
+      "Seydişehir (Konya)",
+      "Divriği (Sivas)",
+      "Murgul (Artvin)"
+     ],
+     "a": 0,
+     "e": "Türkiye'nin en büyük linyit rezervi Kahramanmaraş'ın Afşin-Elbistan havzasındadır; burada büyük termik santraller kurulmuştur.",
+     "l": 2
+    },
+    {
+     "q": "Elazığ'daki Guleman yöresi hangi madenin çıkarılmasıyla tanınır?",
+     "o": [
+      "Boksit",
+      "Kükürt",
+      "Bor",
+      "Krom",
+      "Taşkömürü"
+     ],
+     "a": 3,
+     "e": "Guleman, Türkiye'nin önemli krom yataklarındandır.",
+     "l": 2
+    },
+    {
+     "q": "Artvin'deki Murgul ve Diyarbakır'daki Ergani hangi madenin çıkarıldığı yerlerdir?",
+     "o": [
+      "Bor",
+      "Demir",
+      "Linyit",
+      "Krom",
+      "Bakır"
+     ],
+     "a": 4,
+     "e": "Murgul ve Ergani Türkiye'nin bilinen bakır yataklarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bor yataklarının bulunduğu yerlerden biri değildir?",
+     "o": [
+      "Kırka",
+      "Bigadiç",
+      "Kestelek",
+      "Murgul",
+      "Emet"
+     ],
+     "a": 3,
+     "e": "Kırka (Eskişehir), Bigadiç (Balıkesir), Emet (Kütahya) ve Kestelek (Bursa) bor yataklarıdır; Murgul bakır yatağıdır.",
+     "l": 2
+    },
+    {
+     "q": "Adını mermerden alan ve mermer çıkarımıyla bilinen ada aşağıdakilerden hangisidir?",
+     "o": [
+      "Gökçeada",
+      "Cunda Adası",
+      "Bozcaada",
+      "Marmara Adası",
+      "Büyükada"
+     ],
+     "a": 3,
+     "e": "Marmara Adası'nın adı Yunanca mermer anlamına gelen sözcükten gelir; ada mermer ocaklarıyla tanınır.",
+     "l": 2
+    },
+    {
+     "q": "Pipo ve süs eşyası yapımında kullanılan lületaşı en çok hangi ilde çıkarılır?",
+     "o": [
+      "Erzurum",
+      "Rize",
+      "Eskişehir",
+      "Zonguldak",
+      "Muğla"
+     ],
+     "a": 2,
+     "e": "Lületaşı Eskişehir'e özgü bir mineraldir ve el sanatlarında kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Takı yapımında kullanılan siyah renkli oltu taşı hangi ilde çıkarılır?",
+     "o": [
+      "Denizli",
+      "Eskişehir",
+      "Afyonkarahisar",
+      "Erzurum",
+      "Balıkesir"
+     ],
+     "a": 3,
+     "e": "Oltu taşı adını Erzurum'un Oltu ilçesinden alır.",
+     "l": 1
+    },
+    {
+     "q": "Isparta'nın Keçiborlu ilçesi hangi madenin çıkarıldığı yer olarak bilinir?",
+     "o": [
+      "Boksit",
+      "Bakır",
+      "Kükürt",
+      "Krom",
+      "Bor"
+     ],
+     "a": 2,
+     "e": "Keçiborlu, Türkiye'nin bilinen kükürt yataklarının bulunduğu yerdir.",
+     "l": 3
+    },
+    {
+     "q": "Karadeniz'de keşfedilen Sakarya Gaz Sahası'ndan çıkarılan doğal gazın karaya ulaştırıldığı yer aşağıdakilerden hangisidir?",
+     "o": [
+      "Akkuyu (Mersin)",
+      "Kıyıköy (Kırklareli)",
+      "Aliağa (İzmir)",
+      "Ceyhan (Adana)",
+      "Filyos (Zonguldak)"
+     ],
+     "a": 4,
+     "e": "Sakarya Gaz Sahası'ndan çıkarılan gaz deniz altı boru hattıyla Zonguldak'ın Filyos bölgesindeki tesislere taşınır.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'de kurulu gücü en büyük olan baraj ve hidroelektrik santrali aşağıdakilerden hangisidir?",
+     "o": [
+      "Hirfanlı Barajı",
+      "Seyhan Barajı",
+      "Atatürk Barajı",
+      "Sarıyar Barajı",
+      "Keban Barajı"
+     ],
+     "a": 2,
+     "e": "Fırat üzerindeki Atatürk Barajı Türkiye'nin en büyük barajı ve kurulu gücü en yüksek hidroelektrik santralidir.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de jeotermal enerji potansiyelinin yüksek olmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Akarsuların düzenli rejimli olması",
+      "Fay hatlarının ve genç volkanizmanın yaygın olması",
+      "Ormanların geniş yer kaplaması",
+      "Kıyı uzunluğunun fazla olması",
+      "Kömür yataklarının çok olması"
+     ],
+     "a": 1,
+     "e": "Fay hatları boyunca yerin derinliklerindeki sıcak sular yüzeye çıkabilir; bu da jeotermal potansiyeli artırır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de rüzgâr enerjisi santrallerinin en yoğun olduğu yöre aşağıdakilerden hangisidir?",
+     "o": [
+      "Doğu Anadolu'nun iç kesimleri",
+      "Hakkari yöresi",
+      "Doğu Karadeniz vadileri",
+      "Güneydoğu Anadolu",
+      "Ege ve Marmara kıyıları"
+     ],
+     "a": 4,
+     "e": "Sürekli ve güçlü rüzgâr alan Ege ve Marmara kıyıları (İzmir, Balıkesir, Çanakkale) rüzgâr santrallerinde öne çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de güneş enerjisi potansiyelinin en yüksek olduğu bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Güneydoğu Anadolu",
+      "Karadeniz",
+      "Doğu Anadolu",
+      "Marmara",
+      "Ege"
+     ],
+     "a": 0,
+     "e": "Güneydoğu Anadolu güneyde olması ve bulutlu gün sayısının az olması nedeniyle en fazla güneşlenme süresine sahiptir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'nin ilk nükleer güç santrali hangi ilde inşa edilmektedir?",
+     "o": [
+      "Mersin",
+      "Sinop",
+      "Kırklareli",
+      "İzmir",
+      "Samsun"
+     ],
+     "a": 0,
+     "e": "Türkiye'nin ilk nükleer santrali Mersin'in Gülnar ilçesindeki Akkuyu'da inşa edilmektedir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisinde petrol rafinerisi bulunmaz?",
+     "o": [
+      "İzmit",
+      "Batman",
+      "Aliağa",
+      "Trabzon",
+      "Kırıkkale"
+     ],
+     "a": 3,
+     "e": "Türkiye'deki rafineriler İzmit, Aliağa (İzmir), Kırıkkale ve Batman'dadır.",
+     "l": 2
+    },
+    {
+     "q": "Bakü-Tiflis-Ceyhan boru hattı ile aşağıdakilerden hangisi taşınır?",
+     "o": [
+      "Ham petrol",
+      "Doğal gaz",
+      "Bor",
+      "Elektrik",
+      "Su"
+     ],
+     "a": 0,
+     "e": "BTC boru hattı Azerbaycan'ın Hazar petrolünü Gürcistan üzerinden Ceyhan limanına taşır.",
+     "l": 2
+    },
+    {
+     "q": "Azerbaycan doğal gazını Türkiye üzerinden Avrupa'ya taşıyan boru hattı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mavi Akım",
+      "TANAP",
+      "Bakü-Tiflis-Ceyhan",
+      "Kerkük-Yumurtalık",
+      "TürkAkım"
+     ],
+     "a": 1,
+     "e": "Trans Anadolu Doğal Gaz Boru Hattı (TANAP) Azerbaycan gazını Türkiye'den geçirerek Avrupa'ya ulaştırır.",
+     "l": 3
+    },
+    {
+     "q": "Rusya doğal gazını Karadeniz'in altından geçirerek Türkiye'ye ulaştıran TürkAkım boru hattının karaya çıktığı yer aşağıdakilerden hangisidir?",
+     "o": [
+      "Ceyhan (Adana)",
+      "Kıyıköy (Kırklareli)",
+      "Trabzon",
+      "Samsun",
+      "Filyos (Zonguldak)"
+     ],
+     "a": 1,
+     "e": "TürkAkım boru hattı Trakya'da Kırklareli'nin Kıyıköy beldesinde karaya çıkar.",
+     "l": 3
+    },
+    {
+     "q": "Cumhuriyet döneminde 1926'da kurulan ilk şeker fabrikaları hangi yerlerdedir?",
+     "o": [
+      "Adapazarı ve Amasya",
+      "Kayseri ve Sivas",
+      "Ankara ve Konya",
+      "Eskişehir ve Turhal",
+      "Uşak ve Alpullu"
+     ],
+     "a": 4,
+     "e": "Cumhuriyetin ilk şeker fabrikaları 1926'da Uşak ve Alpullu'da (Kırklareli) açılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisinde demir-çelik fabrikası bulunmaz?",
+     "o": [
+      "Payas (Hatay)",
+      "Ereğli (Zonguldak)",
+      "Karabük",
+      "İskenderun",
+      "Seydişehir"
+     ],
+     "a": 4,
+     "e": "Seydişehir'de demir-çelik değil, boksite dayalı alüminyum tesisi bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'nin ilk kâğıt fabrikası hangi şehirde kurulmuştur?",
+     "o": [
+      "İzmit",
+      "Kastamonu",
+      "Giresun",
+      "Bursa",
+      "Balıkesir"
+     ],
+     "a": 0,
+     "e": "İlk kâğıt fabrikası 1936'da İzmit'te (SEKA) kurulmuştur.",
+     "l": 2
+    },
+    {
+     "q": "Çimento fabrikalarının Türkiye'nin hemen her yöresinde bulunmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Hammaddesinin ithal edilmesi",
+      "Ürünün kısa sürede bozulması",
+      "Hammaddesinin yaygın bulunması ve ürünün uzak mesafelere taşınmasının pahalı olması",
+      "Yalnızca liman kentlerinde üretilebilmesi",
+      "Çok fazla iş gücü gerektirmesi"
+     ],
+     "a": 2,
+     "e": "Kalker ve kil gibi hammaddeler yaygındır; ağır ve ucuz bir ürün olan çimentoyu uzağa taşımak maliyetli olduğundan fabrikalar tüketim alanlarına yakın kurulur.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'nin ihracatında en büyük paya sahip ürün grubu aşağıdakilerden hangisidir?",
+     "o": [
+      "Tarım ürünleri",
+      "Canlı hayvanlar",
+      "Ham madenler",
+      "Sanayi ürünleri",
+      "Ham petrol"
+     ],
+     "a": 3,
+     "e": "Türkiye'nin ihracatının büyük kısmını otomotiv, tekstil, makine gibi sanayi ürünleri oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Anadolu'da yapılan ilk demiryolu hattı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ankara–Sivas",
+      "İstanbul–Edirne",
+      "İzmir–Aydın",
+      "Haydarpaşa–İzmit",
+      "Samsun–Sivas"
+     ],
+     "a": 2,
+     "e": "Anadolu'daki ilk demiryolu 1856'da yapımına başlanan İzmir–Aydın hattıdır.",
+     "l": 3
+    },
+    {
+     "q": "İstanbul Boğazı'nın altından geçen demiryolu tüneli ile Avrupa ve Asya yakalarını birbirine bağlayan proje aşağıdakilerden hangisidir?",
+     "o": [
+      "Marmaray",
+      "Yavuz Sultan Selim Köprüsü",
+      "Çanakkale 1915 Köprüsü",
+      "Osmangazi Köprüsü",
+      "Avrasya Tüneli"
+     ],
+     "a": 0,
+     "e": "Marmaray, Boğaz'ın altından geçen tüp tünelle iki yakayı demiryoluyla bağlar.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'nin dış ticaretinde (yük miktarı bakımından) en çok kullanılan ulaşım türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Demiryolu",
+      "Karayolu",
+      "Havayolu",
+      "Boru hattı",
+      "Denizyolu"
+     ],
+     "a": 4,
+     "e": "Büyük miktarda yükü ucuza taşıyabildiği için dış ticarette en çok denizyolu kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir kış turizmi merkezi değildir?",
+     "o": [
+      "Erciyes",
+      "Pamukkale",
+      "Palandöken",
+      "Kartalkaya",
+      "Uludağ"
+     ],
+     "a": 1,
+     "e": "Pamukkale travertenleriyle bilinen bir termal ve doğal güzellik merkezidir; diğerleri kayak merkezleridir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki maden – yöre eşleştirmelerinden hangisi doğrudur?",
+     "o": [
+      "Murgul – Demir",
+      "Kırka – Bor",
+      "Soma – Taşkömürü",
+      "Guleman – Boksit",
+      "Divriği – Krom"
+     ],
+     "a": 1,
+     "e": "Kırka (Eskişehir) bor yatağıdır. Murgul bakır, Divriği demir, Guleman krom, Soma linyit yataklarıyla bilinir.",
+     "l": 3
+    },
+    {
+     "q": "Linyitle çalışan termik santrallerin genellikle linyit yataklarının yakınına kurulmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Linyitin yalnızca kıyılarda çıkarılması",
+      "Linyitin ithal edilmesi",
+      "Linyitin ısı değerinin düşük olması nedeniyle taşımanın ekonomik olmaması",
+      "Santrallerin bol su gerektirmemesi",
+      "Elektriğin taşınamaması"
+     ],
+     "a": 2,
+     "e": "Isı değeri düşük linyiti uzağa taşımak pahalıdır; bu nedenle santraller Afşin-Elbistan, Soma gibi yatakların yanında kurulur.",
+     "l": 3
+    },
+    {
+     "q": "Hidroelektrik enerji potansiyeli en yüksek olan akarsuyumuz aşağıdakilerden hangisidir?",
+     "o": [
+      "Meriç",
+      "Fırat",
+      "Kızılırmak",
+      "Gediz",
+      "Sakarya"
+     ],
+     "a": 1,
+     "e": "Bol suyu ve yüksek eğimli yatağı nedeniyle Fırat, Türkiye'de hidroelektrik potansiyeli en yüksek akarsudur; Keban, Karakaya ve Atatürk barajları bunun üzerindedir.",
+     "l": 2
     }
    ]
   },
@@ -1172,6 +3634,26 @@
     {
      "f": "Deprem riskinin en az olduğu yerler nerelerdir?",
      "b": "Konya-Karaman çevresi ve Güneydoğu'nun bazı kesimleri."
+    },
+    {
+     "f": "KAF ile DAF nerede birleşir?",
+     "b": "Karlıova (Bingöl)."
+    },
+    {
+     "f": "Türkiye'nin 7 bölgesi kaç bölüme ayrılır?",
+     "b": "21 bölüme."
+    },
+    {
+     "f": "GAP kaç ili kapsar?",
+     "b": "9 il: Adıyaman, Batman, Diyarbakır, Gaziantep, Kilis, Mardin, Siirt, Şanlıurfa, Şırnak."
+    },
+    {
+     "f": "Hiposantr ile episantr arasındaki fark nedir?",
+     "b": "Hiposantr depremin yer altındaki odak noktası; episantr bunun yeryüzündeki tam üstü (merkez üssü)."
+    },
+    {
+     "f": "Mavi Tünel hangi projenin parçasıdır?",
+     "b": "KOP: Göksu suyunu Konya Ovası'na aktarır."
     }
    ],
    "questions": [
@@ -1303,6 +3785,397 @@
      ],
      "a": 0,
      "e": "Çığ; yüksek, eğimli ve kar örtüsünün uzun süre kaldığı yerlerde olur. Bu koşullar en çok Doğu Anadolu'dadır."
+    },
+    {
+     "q": "6 Şubat 2023'te Kahramanmaraş merkezli yaşanan büyük depremler hangi fay sistemi üzerinde meydana gelmiştir?",
+     "o": [
+      "Doğu Anadolu Fay Zonu",
+      "Tuz Gölü Fayı",
+      "Ölü Deniz Fayı'nın Ürdün kesimi",
+      "Batı Anadolu Graben Sistemi",
+      "Kuzey Anadolu Fay Zonu"
+     ],
+     "a": 0,
+     "e": "Kahramanmaraş depremleri Doğu Anadolu Fay Zonu ve buna bağlı kollar üzerinde oluşmuştur.",
+     "l": 2
+    },
+    {
+     "q": "17 Ağustos 1999 Gölcük (Kocaeli) depremi hangi fay hattı üzerinde gerçekleşmiştir?",
+     "o": [
+      "Kuzey Anadolu Fay Hattı",
+      "Doğu Anadolu Fay Hattı",
+      "Ege Graben Sistemi",
+      "Tuz Gölü Fayı",
+      "Batı Anadolu Fay Sistemi"
+     ],
+     "a": 0,
+     "e": "1999 Gölcük depremi Kuzey Anadolu Fay Hattı'nın Marmara'daki kesiminde meydana gelmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Kuzey Anadolu Fay Hattı ile Doğu Anadolu Fay Hattı'nın birleştiği yer aşağıdakilerden hangisidir?",
+     "o": [
+      "Gölcük (Kocaeli)",
+      "Karlıova (Bingöl)",
+      "Saros Körfezi",
+      "Hatay",
+      "Erzincan"
+     ],
+     "a": 1,
+     "e": "İki büyük fay hattı Bingöl'ün Karlıova ilçesinde birleşir.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'de afet ve acil durumlarla ilgili koordinasyondan sorumlu kamu kurumu aşağıdakilerden hangisidir?",
+     "o": [
+      "TMO",
+      "DSİ",
+      "AFAD",
+      "MTA",
+      "TÜİK"
+     ],
+     "a": 2,
+     "e": "Afet ve Acil Durum Yönetimi Başkanlığı (AFAD) afet öncesi, sırası ve sonrası çalışmaları yürütür.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de sel ve taşkınların en sık görüldüğü bölgelerden biri Karadeniz'dir. Bunun temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Yağışın fazla ve eğimin yüksek olması",
+      "Arazinin tamamen düz olması",
+      "Kapalı havzaların yaygın olması",
+      "Bitki örtüsünün hiç bulunmaması",
+      "Kar yağışının hiç görülmemesi"
+     ],
+     "a": 0,
+     "e": "Bol ve sağanak yağışlar, dik yamaçlardan hızla akışa geçerek dar vadilerde sel ve taşkınlara yol açar.",
+     "l": 2
+    },
+    {
+     "q": "Erozyonla mücadele, ağaçlandırma ve doğal varlıkları koruma amacıyla çalışan tanınmış sivil toplum kuruluşu aşağıdakilerden hangisidir?",
+     "o": [
+      "Kızılay",
+      "AFAD",
+      "DSİ",
+      "TÜBİTAK",
+      "TEMA Vakfı"
+     ],
+     "a": 4,
+     "e": "TEMA Vakfı erozyonla mücadele ve doğal varlıkların korunması için çalışan bir sivil toplum kuruluşudur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi erozyonu önlemeye yönelik bir uygulama değildir?",
+     "o": [
+      "Eğimli yamaçlarda taraçalama yapılması",
+      "Ağaçlandırma yapılması",
+      "Aşırı otlatmanın önlenmesi",
+      "Eğimli arazide eğim yönünde sürüm yapılması",
+      "Rüzgâr perdeleri oluşturulması"
+     ],
+     "a": 3,
+     "e": "Eğim yönünde sürüm suyun toprağı daha kolay taşımasına neden olur; sürüm eğime dik yapılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de orman yangınlarının en sık görüldüğü kıyılar aşağıdakilerden hangisidir?",
+     "o": [
+      "Van Gölü kıyıları",
+      "Akdeniz ve Ege kıyıları",
+      "Tuz Gölü çevresi",
+      "Doğu Karadeniz kıyıları",
+      "Batı Karadeniz kıyıları"
+     ],
+     "a": 1,
+     "e": "Yaz kuraklığı, yüksek sıcaklık ve kolay tutuşan kızılçam ormanları nedeniyle yangınlar en çok Akdeniz ve Ege kıyılarında görülür.",
+     "l": 1
+    },
+    {
+     "q": "Depremin yerin içinde ilk oluştuğu noktaya ne ad verilir?",
+     "o": [
+      "Artçı sarsıntı",
+      "Hiposantr (odak noktası)",
+      "Magma",
+      "Fay hattı",
+      "Episantr (merkez üssü)"
+     ],
+     "a": 1,
+     "e": "Depremin yer altında başladığı nokta hiposantrdır; bunun yeryüzündeki tam üstüne episantr denir.",
+     "l": 1
+    },
+    {
+     "q": "Depremin odak noktasının yeryüzündeki tam üstünde bulunan ve sarsıntının en şiddetli hissedildiği yere ne ad verilir?",
+     "o": [
+      "Fay aynası",
+      "Volkan bacası",
+      "Sismograf",
+      "Hiposantr",
+      "Episantr (merkez üssü)"
+     ],
+     "a": 4,
+     "e": "Episantr, odak noktasının yeryüzündeki izdüşümüdür; deprem en şiddetli burada hissedilir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'nin deprem riskinin yüksek olmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Orta kuşakta bulunması",
+      "Üç tarafının denizlerle çevrili olması",
+      "Alp-Himalaya deprem kuşağı üzerinde bulunması",
+      "Ortalama yükseltinin fazla olması",
+      "Akarsularının düzensiz rejimli olması"
+     ],
+     "a": 2,
+     "e": "Türkiye levhaların sıkıştığı Alp-Himalaya kuşağındadır; bu nedenle aktif fay hatları yaygındır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye 1941'deki Coğrafya Kongresi'nde 7 bölgeye ayrılmıştır. Bu bölgeler toplam kaç bölüme ayrılır?",
+     "o": [
+      "25",
+      "7",
+      "21",
+      "18",
+      "14"
+     ],
+     "a": 2,
+     "e": "Yedi coğrafi bölge toplam 21 bölüme ayrılmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'nin yüzölçümü en küçük coğrafi bölgesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Marmara",
+      "Güneydoğu Anadolu",
+      "Akdeniz",
+      "Ege",
+      "Karadeniz"
+     ],
+     "a": 1,
+     "e": "Güneydoğu Anadolu yüzölçümü en küçük bölgedir; en büyük bölge ise Doğu Anadolu'dur.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'nin coğrafi bölgeleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Bölgeler yalnızca iklim özelliklerine göre ayrılmıştır.",
+      "Bir ilin toprakları birden fazla bölgede yer alabilir.",
+      "Her bölgenin denize kıyısı vardır.",
+      "Her bölge eşit sayıda bölüme ayrılmıştır.",
+      "Bölge sınırları il sınırlarına göre çizilmiştir."
+     ],
+     "a": 1,
+     "e": "Bölge sınırları doğal ve beşerî özelliklere göre çizildiği için bazı illerin toprakları iki ya da üç bölgeye yayılır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki bölüm – bölge eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Çatalca-Kocaeli Bölümü – Marmara",
+      "Dicle Bölümü – Güneydoğu Anadolu",
+      "Konya Bölümü – Akdeniz",
+      "Yukarı Fırat Bölümü – Doğu Anadolu",
+      "Adana Bölümü – Akdeniz"
+     ],
+     "a": 2,
+     "e": "Konya Bölümü İç Anadolu Bölgesi'ne aittir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki bölgelerden hangisi dört bölüme ayrılmamıştır?",
+     "o": [
+      "Marmara",
+      "İç Anadolu",
+      "Doğu Anadolu",
+      "Karadeniz",
+      "Hiçbiri; hepsi dört bölümlüdür"
+     ],
+     "a": 3,
+     "e": "Karadeniz Bölgesi Batı, Orta ve Doğu Karadeniz olmak üzere üç bölüme ayrılır; Marmara, İç Anadolu ve Doğu Anadolu dörder bölümlüdür.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Hem Karadeniz'e hem Ege Denizi'ne kıyısı olan coğrafi bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Akdeniz",
+      "Ege",
+      "İç Anadolu",
+      "Karadeniz",
+      "Marmara"
+     ],
+     "a": 4,
+     "e": "Marmara Bölgesi'nin Karadeniz, Marmara Denizi ve Ege Denizi'ne kıyısı vardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Güneydoğu Anadolu Projesi (GAP) kapsamındaki illerden biri değildir?",
+     "o": [
+      "Şırnak",
+      "Batman",
+      "Adıyaman",
+      "Kilis",
+      "Malatya"
+     ],
+     "a": 4,
+     "e": "GAP'ın kapsadığı dokuz il Adıyaman, Batman, Diyarbakır, Gaziantep, Kilis, Mardin, Siirt, Şanlıurfa ve Şırnak'tır; Malatya bunlar arasında değildir.",
+     "l": 2
+    },
+    {
+     "q": "DOKAP kısaltmasıyla bilinen bölgesel kalkınma projesi hangi yöreyi kapsar?",
+     "o": [
+      "Zonguldak-Bartın-Karabük",
+      "Güneydoğu Anadolu",
+      "Konya Ovası",
+      "Doğu Anadolu",
+      "Doğu Karadeniz"
+     ],
+     "a": 4,
+     "e": "DOKAP, Doğu Karadeniz Bölgesel Gelişme Projesi'dir.",
+     "l": 2
+    },
+    {
+     "q": "Göksu Havzası'ndaki suyu Toroslar'ın altından geçirerek Konya Ovası'na aktaran Mavi Tünel hangi projenin parçasıdır?",
+     "o": [
+      "GAP",
+      "DOKAP",
+      "KOP (Konya Ovası Projesi)",
+      "DAP",
+      "ZBK"
+     ],
+     "a": 2,
+     "e": "Mavi Tünel, kurak Konya Ovası'nın sulanması amacıyla yürütülen Konya Ovası Projesi'nin (KOP) önemli bir parçasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Atatürk Barajı'ndaki suyu Harran Ovası'na ulaştıran Şanlıurfa Tünelleri hangi projenin parçasıdır?",
+     "o": [
+      "KOP",
+      "GAP",
+      "DAP",
+      "ZBK",
+      "DOKAP"
+     ],
+     "a": 1,
+     "e": "Şanlıurfa Tünelleri, GAP kapsamında Harran Ovası'nın sulanması için yapılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de ortalama yükseltinin en fazla olduğu bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Akdeniz",
+      "Marmara",
+      "Güneydoğu Anadolu",
+      "Doğu Anadolu",
+      "Ege"
+     ],
+     "a": 3,
+     "e": "Doğu Anadolu, Türkiye'nin en yüksek ve en engebeli bölgesidir.",
+     "l": 1
+    },
+    {
+     "q": "Kıyı uzunluğu en fazla olan coğrafi bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Karadeniz",
+      "Marmara",
+      "Akdeniz",
+      "Güneydoğu Anadolu",
+      "Ege"
+     ],
+     "a": 4,
+     "e": "Dağların kıyıya dik uzanması nedeniyle Ege kıyıları girintili çıkıntılıdır ve kıyı uzunluğu en fazla olan bölge Ege'dir.",
+     "l": 2
+    },
+    {
+     "q": "Bir doğal afetle ilgili şu bilgiler veriliyor: 'Kar örtüsünün eğimli yamaçlardan aniden kayarak aşağıya inmesidir; yerleşmelere ve karayollarına zarar verir; ağaçlandırma ve set yapımıyla zararı azaltılabilir.' Bu afetin en sık görüldüğü bölgelerden ikisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Çukurova ve Amik Ovası",
+      "Güneydoğu Anadolu ve İç Anadolu",
+      "Trakya ve Ege",
+      "Doğu Anadolu ve Doğu Karadeniz",
+      "Ege ve Akdeniz kıyıları"
+     ],
+     "a": 3,
+     "e": "Tarif edilen afet çığdır; yüksek, eğimli ve bol kar alan Doğu Anadolu ile Doğu Karadeniz'in yüksek kesimlerinde sık görülür.",
+     "l": 3
+    },
+    {
+     "q": "Heyelanın oluşmasında etkili olan faktörler arasında aşağıdakilerden hangisi yoktur?",
+     "o": [
+      "Arazinin düz ve geçirimsiz olması",
+      "Eğimin fazla olması",
+      "Yağışların fazla olması",
+      "Kil gibi kayganlaşan tabakaların bulunması",
+      "Yamaçlarda yol yapımı gibi kazıların yapılması"
+     ],
+     "a": 0,
+     "e": "Heyelan eğimli yamaçlarda, suya doymuş kaygan tabakaların kaymasıyla oluşur; düz arazide heyelan beklenmez.",
+     "l": 2
+    },
+    {
+     "q": "İç Anadolu'da Konya Ovası çevresinde görülen ve tarım alanlarında aniden oluşan derin çukurlar (obruklar) aşağıdakilerden hangisiyle ilişkilidir?",
+     "o": [
+      "Volkanik patlamalar",
+      "Tsunami",
+      "Buzul aşındırması",
+      "Yer altındaki kalkerli tabakaların erimesi ve yer altı suyunun aşırı kullanılması",
+      "Dalga aşındırması"
+     ],
+     "a": 3,
+     "e": "Kalkerli arazide oluşan boşlukların tavanı, yer altı su seviyesinin düşmesiyle çökerek obrukları oluşturur.",
+     "l": 3
+    },
+    {
+     "q": "Kuraklık riskinin en yüksek olduğu bölgelerimizden biri aşağıdakilerden hangisidir?",
+     "o": [
+      "İç Anadolu",
+      "Rize çevresi",
+      "Marmara'nın Karadeniz kıyısı",
+      "Doğu Karadeniz",
+      "Batı Karadeniz"
+     ],
+     "a": 0,
+     "e": "Yağışın az, buharlaşmanın fazla olduğu İç Anadolu kuraklık riskinin yüksek olduğu bölgelerdendir.",
+     "l": 2
+    },
+    {
+     "q": "Doğal afetlerle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Orman yangını – Muğla",
+      "Deprem – Kuzey Anadolu Fay Hattı",
+      "Rüzgâr erozyonu – Karapınar",
+      "Çığ – Çukurova",
+      "Heyelan – Doğu Karadeniz"
+     ],
+     "a": 3,
+     "e": "Çukurova alçak ve kışları ılık bir ovadır, çığ görülmez; diğer eşleştirmeler doğrudur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki bölgelerden hangisinin denize kıyısı yoktur?",
+     "o": [
+      "Akdeniz",
+      "Karadeniz",
+      "Ege",
+      "Doğu Anadolu",
+      "Marmara"
+     ],
+     "a": 3,
+     "e": "İç Anadolu, Doğu Anadolu ve Güneydoğu Anadolu bölgelerinin denize kıyısı yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Ege Bölgesi'nde depremlerin sık görülmesi aşağıdakilerden hangisiyle doğrudan ilişkilidir?",
+     "o": [
+      "Horst-graben yapısını oluşturan kırık (fay) hatlarının yaygın olması",
+      "Akdeniz ikliminin görülmesi",
+      "Dağların kıyıya dik uzanması nedeniyle deniz etkisinin içerilere sokulması",
+      "Akarsuların denize dökülürken delta oluşturması",
+      "Maki bitki örtüsünün yaygın olması"
+     ],
+     "a": 0,
+     "e": "Ege'deki horst ve grabenler yer kabuğunun kırılmasıyla oluşmuştur; bu fay hatları boyunca depremler sık yaşanır.",
+     "l": 3
     }
    ]
   }
