@@ -135,8 +135,13 @@ class AppStore extends ChangeNotifier {
   /// sınıf için ayrı yazdırıldıysa). Kapalıyken sınıf öğrenci numarasından bulunur.
   bool bulkTrustCode = false;
 
-  /// Görünüm: 'system' (cihaza göre), 'light' (gündüz) veya 'dark' (gece).
-  String themeMode = 'system';
+  /// Görünüm: 'auto' (saate göre: gündüz açık, gece koyu), 'system' (cihazın
+  /// koyu tema ayarına göre), 'light' (hep gündüz) veya 'dark' (hep gece).
+  String themeMode = 'auto';
+
+  /// Otomatik görünümde gündüzün ve gecenin başladığı saat (0–23).
+  int dayStartHour = 7;
+  int nightStartHour = 19;
 
   /// Veli mesajı şablonu (boşsa hazır mesaj). Yer tutucular: {student},
   /// {exam}, {date}, {score}, {max}, {mean}, {correct}, {wrong}, {blank},
@@ -523,6 +528,9 @@ class AppStore extends ChangeNotifier {
         'bulkScanMode': bulkScanMode,
         if (bulkTrustCode) 'bulkTrustCode': true,
         'themeMode': themeMode,
+        'themeV': 2,
+        'dayStartHour': dayStartHour,
+        'nightStartHour': nightStartHour,
         if (parentTemplate.isNotEmpty) 'parentTemplate': parentTemplate,
         'parentChannel': parentChannel,
         'parentAutoNext': parentAutoNext,
@@ -630,7 +638,13 @@ class AppStore extends ChangeNotifier {
     parentChannel = j['parentChannel'] as String? ?? 'auto';
     parentAutoNext = j['parentAutoNext'] as bool? ?? true;
     final tm = j['themeMode'];
-    if (tm == 'system' || tm == 'light' || tm == 'dark') themeMode = tm as String;
+    if (tm == 'auto' || tm == 'system' || tm == 'light' || tm == 'dark') themeMode = tm as String;
+    // Eski sürümlerde "Otomatik" cihazın ayarına uyuyordu ('system'); artık
+    // Otomatik saate göre çalışır, o seçimi yapmış olanlar Otomatik'e geçer.
+    if (j['themeV'] == null && themeMode == 'system') themeMode = 'auto';
+    final ds = j['dayStartHour'], ns = j['nightStartHour'];
+    if (ds is int && ds >= 0 && ds < 24) dayStartHour = ds;
+    if (ns is int && ns >= 0 && ns < 24) nightStartHour = ns;
     final uf = j['uiFont'];
     uiFont = uf is String && AppFont.isValid(uf) ? uf : 'netice';
     final us = j['uiTextScale'];
@@ -755,7 +769,14 @@ class AppStore extends ChangeNotifier {
     _changed();
   }
 
-  /// Gece/gündüz görünümünü değiştirir ('system', 'light', 'dark').
+  /// Otomatik görünümde gündüzün/gecenin başladığı saati değiştirir.
+  void setDayNightHours({int? dayStart, int? nightStart}) {
+    if (dayStart != null) dayStartHour = dayStart.clamp(0, 23);
+    if (nightStart != null) nightStartHour = nightStart.clamp(0, 23);
+    _changed();
+  }
+
+  /// Gece/gündüz görünümünü değiştirir ('auto', 'system', 'light', 'dark').
   void setThemeMode(String mode) {
     if (mode == themeMode) return;
     themeMode = mode;

@@ -744,7 +744,7 @@ class _GroupScreenState extends State<GroupScreen> with _Loads {
                 Wrap(spacing: 8, runSpacing: 6, children: [
                   Pill(tr('{0} dk odak', [st?['minutes'] ?? 0]), icon: Icons.timer_outlined),
                   Pill(tr('{0} soru', [answered]), icon: Icons.quiz_outlined),
-                  Pill(answered == 0 ? tr('%0 doğru') : tr('%{0} doğru', [(100 * correct / answered).round()]), icon: Icons.check_rounded),
+                  Pill(answered == 0 ? tr('%{0} doğru', [0]) : tr('%{0} doğru', [(100 * correct / answered).round()]), icon: Icons.check_rounded),
                   Pill(tr('{0} gün seri', [st?['streak'] ?? 0]), icon: Icons.local_fire_department_outlined),
                 ]),
                 if (days.isNotEmpty) ...[

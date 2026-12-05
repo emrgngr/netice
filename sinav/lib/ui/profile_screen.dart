@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../core/badges.dart';
 import '../core/content.dart';
+import 'day_night.dart';
 import 'exam_picker.dart';
 import 'scope.dart';
 import 'share_card.dart';
@@ -181,9 +182,10 @@ class ProfileScreen extends StatelessWidget {
             const SizedBox(height: 10),
             SegmentedButton<String>(
               segments: [
-                ButtonSegment(value: 'system', label: Text(tr('Sistem'))),
-                ButtonSegment(value: 'light', label: Text(tr('Gündüz'))),
-                ButtonSegment(value: 'dark', label: Text(tr('Gece'))),
+                ButtonSegment(value: 'auto', label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Otomatik'), maxLines: 1))),
+                ButtonSegment(value: 'system', label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Sistem'), maxLines: 1))),
+                ButtonSegment(value: 'light', label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Gündüz'), maxLines: 1))),
+                ButtonSegment(value: 'dark', label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Gece'), maxLines: 1))),
               ],
               selected: {p.themeMode},
               showSelectedIcon: false,
@@ -193,6 +195,40 @@ class ProfileScreen extends StatelessWidget {
               ),
               onSelectionChanged: (s) => p.setTheme(s.first),
             ),
+            const SizedBox(height: 8),
+            Text(
+              switch (p.themeMode) {
+                'system' => tr('Sistem: telefonun veya bilgisayarın koyu tema ayarına uyar'),
+                'light' => tr('Her zaman gündüz görünümü'),
+                'dark' => tr('Her zaman gece görünümü'),
+                _ => tr('Otomatik: {0}–{1} arası gündüz, diğer saatlerde gece',
+                    [DayNight.hour(p.dayStartHour), DayNight.hour(p.nightStartHour)]),
+              },
+              style: TextStyle(fontSize: 12.5, color: c.sub),
+            ),
+            if (p.themeMode == 'auto')
+              Wrap(spacing: 16, crossAxisAlignment: WrapCrossAlignment.center, children: [
+                for (final (night, label, value) in [
+                  (false, tr('Gündüz başlar'), p.dayStartHour),
+                  (true, tr('Gece başlar'), p.nightStartHour),
+                ])
+                  Row(mainAxisSize: MainAxisSize.min, children: [
+                    Icon(night ? Icons.dark_mode_rounded : Icons.light_mode_rounded, size: 18, color: c.accInk),
+                    const SizedBox(width: 6),
+                    Text(label, style: TextStyle(fontWeight: FontWeight.w600, color: c.ink)),
+                    const SizedBox(width: 8),
+                    DropdownButton<int>(
+                      value: value,
+                      underline: const SizedBox(),
+                      borderRadius: BorderRadius.circular(12),
+                      items: [for (var h = 0; h < 24; h++) DropdownMenuItem(value: h, child: Text(DayNight.hour(h)))],
+                      onChanged: (h) {
+                        if (h == null) return;
+                        night ? p.setDayNightHours(nightStart: h) : p.setDayNightHours(dayStart: h);
+                      },
+                    ),
+                  ]),
+              ]),
             const SizedBox(height: 14),
             Text(tr('Yazı boyutu'), style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
             Slider(value: p.textScale, min: .85, max: 1.4, divisions: 11, activeColor: c.btn, label: '%${(p.textScale * 100).round()}', onChanged: p.setTextScale),

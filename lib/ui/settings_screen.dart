@@ -12,6 +12,7 @@ import '../core/legal.dart';
 import '../main.dart';
 import 'onboarding_screen.dart';
 import 'doc_badges_screen.dart';
+import 'day_night.dart';
 import 'download_links.dart';
 import 'font_settings.dart';
 import 'rate_share.dart';
@@ -286,7 +287,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Text(tr('Gece ve gündüz modu'), style: const TextStyle(fontWeight: FontWeight.w700)),
-                      Text(tr('Otomatik seçilirse telefonun ayarına uyar'),
+                      Text(
+                          switch (store.themeMode) {
+                            'system' => tr('Sistem: telefonun veya bilgisayarın koyu tema ayarına uyar'),
+                            'light' => tr('Her zaman gündüz görünümü'),
+                            'dark' => tr('Her zaman gece görünümü'),
+                            _ => tr('Otomatik: {0}–{1} arası gündüz, diğer saatlerde gece',
+                                [DayNight.hour(store.dayStartHour), DayNight.hour(store.nightStartHour)]),
+                          },
                           style: TextStyle(fontSize: 13, color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.6))),
                     ]),
                   ),
@@ -298,7 +306,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     showSelectedIcon: false,
                     style: ButtonStyle(visualDensity: VisualDensity.compact, padding: WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 4)), textStyle: WidgetStatePropertyAll(Theme.of(context).textTheme.labelLarge?.copyWith(fontSize: 13, fontWeight: FontWeight.w700))),
                     segments: [
-                      ButtonSegment(value: 'system', icon: const Icon(Icons.brightness_auto_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Otomatik'), maxLines: 1, softWrap: false))),
+                      ButtonSegment(value: 'auto', icon: const Icon(Icons.schedule_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Otomatik'), maxLines: 1, softWrap: false))),
+                      ButtonSegment(value: 'system', icon: const Icon(Icons.brightness_auto_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Sistem'), maxLines: 1, softWrap: false))),
                       ButtonSegment(value: 'light', icon: const Icon(Icons.light_mode_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Gündüz'), maxLines: 1, softWrap: false))),
                       ButtonSegment(value: 'dark', icon: const Icon(Icons.dark_mode_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Gece'), maxLines: 1, softWrap: false))),
                     ],
@@ -306,6 +315,24 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     onSelectionChanged: (v) => store.setThemeMode(v.first),
                   ),
                 ),
+                // Otomatik: gündüzün ve gecenin başladığı saat seçilebilir.
+                if (store.themeMode == 'auto') ...[
+                  const SizedBox(height: 12),
+                  Wrap(spacing: 16, runSpacing: 8, crossAxisAlignment: WrapCrossAlignment.center, children: [
+                    _HourPick(
+                      icon: Icons.light_mode_rounded,
+                      label: tr('Gündüz başlar'),
+                      value: store.dayStartHour,
+                      onChanged: (h) => store.setDayNightHours(dayStart: h),
+                    ),
+                    _HourPick(
+                      icon: Icons.dark_mode_rounded,
+                      label: tr('Gece başlar'),
+                      value: store.nightStartHour,
+                      onChanged: (h) => store.setDayNightHours(nightStart: h),
+                    ),
+                  ]),
+                ],
               ]),
             ),
           ),
@@ -700,5 +727,32 @@ class _MelodyOption extends StatelessWidget {
         ),
       ),
     );
+  }
+}
+
+
+/// Otomatik görünümde saat seçici (00:00–23:00).
+class _HourPick extends StatelessWidget {
+  final IconData icon;
+  final String label;
+  final int value;
+  final ValueChanged<int> onChanged;
+  const _HourPick({required this.icon, required this.label, required this.value, required this.onChanged});
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(mainAxisSize: MainAxisSize.min, children: [
+      Icon(icon, size: 18, color: NColors.on(context, NColors.emerald)),
+      const SizedBox(width: 6),
+      Text(label, style: const TextStyle(fontWeight: FontWeight.w600)),
+      const SizedBox(width: 8),
+      DropdownButton<int>(
+        value: value,
+        underline: const SizedBox(),
+        borderRadius: BorderRadius.circular(12),
+        items: [for (var h = 0; h < 24; h++) DropdownMenuItem(value: h, child: Text(DayNight.hour(h)))],
+        onChanged: (h) => h == null ? null : onChanged(h),
+      ),
+    ]);
   }
 }
