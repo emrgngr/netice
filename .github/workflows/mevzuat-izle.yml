@@ -12,11 +12,6 @@ on:
   schedule:
     - cron: '17 4 * * 1' # Pazartesi 07:17 (TSİ)
   workflow_dispatch:
-  push:
-    branches: ['claude/**']
-    paths:
-      - '.github/workflows/mevzuat-izle.yml'
-      - 'tool/mevzuat/**'
 
 permissions:
   contents: write
@@ -31,10 +26,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      # Zamanlanmış çalışma varsayılan daldan (main) başlar; betikler ilk-surum dalında.
+      # Bu kopya main'de durur (zamanlı işler yalnız varsayılan daldan başlar);
+      # betikler ilk-surum dalında olduğu için her zaman oradan alınır.
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event_name == 'schedule' && 'ilk-surum' || '' }}
+          ref: ilk-surum
       - name: izle.py denetimi
         run: python3 tool/mevzuat/izle_test.py
       - name: reklamlar dalını al

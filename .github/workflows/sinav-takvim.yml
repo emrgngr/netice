@@ -10,11 +10,6 @@ on:
   schedule:
     - cron: '23 5 * * *' # her gün 08:23 (TSİ)
   workflow_dispatch:
-  push:
-    branches: ['claude/**']
-    paths:
-      - '.github/workflows/sinav-takvim.yml'
-      - 'tool/takvim/**'
 
 permissions:
   contents: write
@@ -28,10 +23,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      # Zamanlanmış çalışma varsayılan daldan (main) başlar; betikler ilk-surum dalında.
+      # Bu kopya main'de durur (zamanlı işler yalnız varsayılan daldan başlar);
+      # betikler ilk-surum dalında olduğu için her zaman oradan alınır.
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event_name == 'schedule' && 'ilk-surum' || '' }}
+          ref: ilk-surum
       - name: osym.py denetimi
         run: python3 tool/takvim/osym_test.py
       - name: reklamlar dalını al
