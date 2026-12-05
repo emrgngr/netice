@@ -1,0 +1,949 @@
+{
+ "id": "ae_sosyal",
+ "name": "Sosyal Bilgiler Alan Eğitimi",
+ "color": "0xFF78350F",
+ "topics": [
+  {
+   "id": "aes_yaklasim",
+   "title": "Sosyal Bilgiler Programı, Beceri-Değer Öğretimi ve Yöntemler",
+   "minutes": 9,
+   "summary": [
+    [
+     "Sosyal bilgilerin doğası ve amacı",
+     "Sosyal bilgiler tarih, coğrafya, ekonomi, hukuk, siyaset bilimi, sosyoloji, antropoloji, psikoloji ve felsefe gibi disiplinlerden beslenen bütünleşik bir derstir. Nihai amacı bilgi, beceri ve değerleri kullanarak demokratik topluma etkin ve sorumlu biçimde katılan vatandaşlar yetiştirmektir. Program öğrenme alanları, kazanımlar, beceriler ve değerler etrafında sarmal biçimde düzenlenir."
+    ],
+    [
+     "Beceri öğretimi",
+     "Programda empati, eleştirel düşünme, karar verme, problem çözme, kanıt kullanma, zaman ve kronolojiyi algılama, mekânı algılama, harita ve grafik okuryazarlığı, dijital ve medya okuryazarlığı, sosyal katılım gibi beceriler yer alır. Beceri doğrudan öğretimde tanıtma, model olma (sesli düşünme), rehberli uygulama, bağımsız uygulama ve aktarma aşamalarıyla kazandırılır."
+    ],
+    [
+     "Değer öğretimi yaklaşımları",
+     "Telkin (aşılama) değeri doğrudan aktarır, ödül ve örnekle pekiştirir. Değer açıklamada öğrenci kendi değerlerini seçme, değer verme ve davranma basamaklarıyla fark eder; öğretmen yargılamaz. Ahlaki muhakeme (Kohlberg) ikilem tartışmalarıyla muhakeme düzeyini yükseltmeyi amaçlar. Değer analizi değer kararlarını kanıt ve mantıkla gerekçelendirir. Öğretmenin davranışları örtük program yoluyla değer öğretir."
+    ],
+    [
+     "Disiplinlerarası yaklaşım",
+     "Bir tema (su, göç, afet, kentleşme) ya da soru etrafında farklı disiplinlerin bilgi ve yöntemleri birleştirilir. Disiplinlerarası planlamada kazanımlar farklı disiplinlerden seçilir, ortak bir ürün ya da soru öğrenmeyi bütünleştirir. Sosyal bilgiler yapısı gereği disiplinlerarası olduğundan tematik planlamaya uygundur."
+    ],
+    [
+     "Vatandaşlık eğitimi",
+     "Etkin vatandaşlık hak ve sorumlulukları bilmenin ötesinde katılımı gerektirir. Westheimer ve Kahne üç vatandaşlık anlayışını ayırır: kişisel sorumluluk sahibi (kurallara uyar, bağış yapar), katılımcı (toplumsal etkinlik örgütler), adalet odaklı (sorunların yapısal nedenlerini sorgular). Okul meclisi, hizmet ederek öğrenme ve sosyal katılım projeleri yaşantı yoluyla vatandaşlık eğitimidir."
+    ],
+    [
+     "Drama",
+     "Drama hazırlık-ısınma, canlandırma ve değerlendirme-tartışma aşamalarından oluşur; süreç odaklı ve doğaçlamaya dayalıdır, izleyici için yapılmaz. Teknikler: rol oynama, doğaçlama, donuk imge, düşünce izleme, sıcak sandalye, vicdan koridoru, forum tiyatro. Değerlendirme aşaması atlanırsa yaşantı öğrenmeye dönüşmez."
+    ],
+    [
+     "Gezi-gözlem ve örnek olay",
+     "Gezi-gözlem öncesi (amaç, izin, ön inceleme, gözlem formu), sırası (gözlem, not, soru) ve sonrası (tartışma, kazanımla ilişkilendirme, ürün, değerlendirme) aşamalarıyla planlanır; sanal müze turları alternatiftir. Örnek olay yönteminde gerçek ya da gerçeğe yakın bir durum incelenir, sorun analiz edilir, çözüm önerileri gerekçelendirilir; tek doğru çözüm yoktur."
+    ],
+    [
+     "Tartışma yöntemleri",
+     "Münazarada iki grup karşıt görüşleri savunur, jüri değerlendirir. Panelde küçük bir uzman grubu başkan yönetiminde sohbet havasında görüş bildirir, sonra dinleyici soruları alınır. Sempozyumda konunun farklı yönleri uzmanlarca ayrı ve resmî sunumlarla ele alınır. Forumda dinleyiciler doğrudan tartışmaya katılır. Beyin fırtınasında fikirler eleştirilmeden çoğaltılır."
+    ]
+   ],
+   "mustKnow": [
+    "Sosyal bilgilerin nihai amacı etkin ve sorumlu vatandaş yetiştirmektir.",
+    "Beceri öğretimi: tanıtma → model olma → rehberli uygulama → bağımsız uygulama → aktarma.",
+    "Değer açıklamada öğretmen yargılamaz; öğrenci kendi değerini fark eder.",
+    "Kohlberg ikilemleri ahlaki muhakeme düzeyini yükseltmeyi amaçlar.",
+    "Adalet odaklı vatandaş sorunların yapısal nedenlerini sorgular.",
+    "Hizmet ederek öğrenmede toplum hizmeti kazanımla ve yansıtmayla birleşir.",
+    "Drama: ısınma → canlandırma → değerlendirme; süreç odaklıdır.",
+    "Sıcak sandalye: roldeki öğrenciye sınıf soru sorar.",
+    "Münazara: karşıt iki grup + jüri; panel: sohbet havası; sempozyum: ayrı resmî sunumlar.",
+    "Beyin fırtınasında ilk aşamada fikirler eleştirilmez."
+   ],
+   "haps": [
+    {
+     "f": "Değer açıklama yaklaşımının basamakları?",
+     "b": "Seçme (özgürce, seçenekler arasından, sonuçlarını düşünerek), değer verme (benimseme, açıklama), davranma (tekrar tekrar uygulama).",
+     "hot": true
+    },
+    {
+     "f": "Münazara ile panel farkı?",
+     "b": "Münazara: karşıt iki grup, jüri, kazanan. Panel: uzmanlar başkan yönetiminde sohbet havasında görüş bildirir.",
+     "hot": true
+    },
+    {
+     "f": "Westheimer-Kahne'nin üç vatandaşı?",
+     "b": "Kişisel sorumluluk sahibi, katılımcı, adalet odaklı."
+    },
+    {
+     "f": "Dramada hangi aşama atlanmamalı?",
+     "b": "Değerlendirme-tartışma; yaşantı ancak üzerine konuşulunca öğrenmeye dönüşür."
+    },
+    {
+     "f": "Donuk imgede öğretmen bir öğrenciye dokunup düşüncesini söyletirse?",
+     "b": "Düşünce izleme tekniği."
+    },
+    {
+     "f": "Beceri öğretiminde öğretmenin sesli düşünerek gösterdiği aşama?",
+     "b": "Model olma (gösterme)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Sosyal bilgiler dersinin doğasıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Birçok sosyal bilim disiplininden beslenen bütünleşik bir derstir.",
+      "Bilgi, beceri ve değerleri birlikte kazandırmayı amaçlar.",
+      "Tarih ve coğrafya bilgilerinin birbirinden bağımsız olarak ayrı ayrı aktarıldığı bir derstir.",
+      "Öğrencinin yakın çevresinden başlayarak uzak çevreye doğru genişleyen konular içerir.",
+      "Etkin ve sorumlu vatandaş yetiştirmeyi amaçlar."
+     ],
+     "a": 2,
+     "e": "Sosyal bilgiler, tarih ve coğrafyanın yanı sıra ekonomi, hukuk, siyaset bilimi, sosyoloji gibi disiplinleri bütünleştiren bir derstir; disiplinleri ayrı ayrı aktarmak dersin doğasına aykırıdır. Diğer ifadeler dersin temel özelliklerini doğru biçimde yansıtır.",
+     "l": 1
+    },
+    {
+     "q": "Sosyal bilgiler öğretiminin nihai amacı en iyi hangisiyle ifade edilir?",
+     "o": [
+      "Öğrencilere tarihî olayların tarihlerini eksiksiz ezberletmek",
+      "Öğrencileri yalnızca merkezî sınavlara hazırlamak",
+      "Coğrafi bilgileri harita çizimiyle sınırlı olarak öğretmek",
+      "Bilgi, beceri ve değerleri kullanarak demokratik topluma etkin biçimde katılan sorumlu vatandaşlar yetiştirmek",
+      "Öğrencilerin tek bir disiplinde uzmanlaşmasını sağlamak"
+     ],
+     "a": 3,
+     "e": "Sosyal bilgiler alanyazınında dersin nihai amacı genellikle etkin vatandaşlık olarak tanımlanır: Bilgiyi beceri ve değerlerle birleştirip toplumsal yaşama katılan bireyler yetiştirmek. Tarih ezberi, sınav odaklılık, harita çizimiyle sınırlama ve tek disiplinde uzmanlaşma bu amacı karşılamaz.",
+     "l": 1
+    },
+    {
+     "q": "Harita üzerinde bir yerin konumunu bulma becerisini öğreten öğretmen, önce kendisi bir şehri bulurken 'Önce lejanta bakıyorum, sonra yön okunu kontrol ediyorum...' diyerek düşüncelerini sesli olarak paylaşıyor. Bu durum beceri öğretiminin hangi aşamasına aittir?",
+     "o": [
+      "Tanıtma",
+      "Model olma (gösterme)",
+      "Rehberli uygulama",
+      "Bağımsız uygulama",
+      "Aktarma"
+     ],
+     "a": 1,
+     "e": "Model olma aşamasında öğretmen beceriyi kendisi uygular ve sesli düşünerek zihinsel süreci görünür kılar. Tanıtma becerinin ne olduğunu ve neden önemli olduğunu açıklamaktır; rehberli uygulamada öğrenci öğretmen desteğiyle, bağımsız uygulamada tek başına uygular; aktarmada beceri yeni bağlamlarda kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen öğrencilerden, savaş nedeniyle yurdunu terk etmek zorunda kalan bir ailenin çocuğu olduklarını düşünerek yeni okullarındaki ilk günlerini anlatan bir mektup yazmalarını istiyor. Bu etkinlik en çok hangi beceriyi geliştirmeye yöneliktir?",
+     "o": [
+      "Konum analizi",
+      "Tablo ve grafik çizme",
+      "Empati",
+      "Finansal okuryazarlık",
+      "Zaman ve kronolojiyi algılama"
+     ],
+     "a": 2,
+     "e": "Kendini başka birinin yerine koyarak onun duygu ve düşüncelerini anlamaya çalışmak empati becerisidir. Etkinlikte mekân, grafik, para yönetimi ya da kronoloji öne çıkmaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler okul çevresindeki trafik sorununu belirleyip veri topluyor, belediyeye dilekçe yazıyor ve okul aile birliğiyle birlikte imza kampanyası düzenliyor. Bu çalışma en çok hangi beceriyi geliştirir?",
+     "o": [
+      "Mekânı algılama",
+      "Kronolojik düşünme",
+      "Harita okuryazarlığı",
+      "Değişim ve sürekliliği algılama",
+      "Sosyal katılım"
+     ],
+     "a": 4,
+     "e": "Toplumsal bir sorunun çözümüne yönelik olarak kurumlara başvurma ve topluluk etkinliği düzenleme sosyal katılım becerisinin özüdür. Diğer beceriler bu çalışmanın odağında değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen, öğrencilerden boş zamanlarını geçirmek için önemli buldukları etkinlikleri sıralamalarını, bu sıralamanın nedenlerini açıklamalarını ve tercihlerinin gerçekten günlük davranışlarına yansıyıp yansımadığını düşünmelerini istiyor. Öğretmen hiçbir tercihi doğru ya da yanlış olarak nitelendirmiyor. Kullanılan değer öğretimi yaklaşımı hangisidir?",
+     "o": [
+      "Telkin (aşılama)",
+      "Ahlaki muhakeme",
+      "Değer analizi",
+      "Karakter eğitimi",
+      "Değer açıklama"
+     ],
+     "a": 4,
+     "e": "Değer açıklama yaklaşımında öğrenci seçenekler arasından seçim yapar, seçimini benimseyip açıklar ve bunun davranışa yansıyıp yansımadığını sorgular; öğretmen yargılamaz. Telkin değeri doğrudan aktarır; ahlaki muhakeme ikilemlerle muhakeme düzeyini geliştirir; değer analizi mantıksal ve kanıta dayalı gerekçelendirme ister.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen, hasta annesine ilaç alacak parası olmayan ve eczaneden ilacı izinsiz alıp almamayı düşünen bir gencin öyküsünü anlatıyor; öğrencilerden ne yapılması gerektiğini ve nedenini tartışmalarını istiyor. Bu etkinliğin temel amacı hangisidir?",
+     "o": [
+      "Öğrencilerin ahlaki muhakeme düzeylerini tartışma yoluyla bir üst basamağa taşımak",
+      "Öğrencilere tek ve doğru davranışı ezberletmek",
+      "Öğrencilerin hukuk bilgisini ölçmek",
+      "Öğrencilerin harita becerilerini geliştirmek",
+      "Öğrencilerin kronolojik düşünmesini geliştirmek"
+     ],
+     "a": 0,
+     "e": "Kohlberg'in yaklaşımında ahlaki ikilemler tartışılır; önemli olan verilen karar değil, kararın gerekçesidir. Öğrencilerin bir üst düzeydeki gerekçelerle karşılaşması muhakeme gelişimini destekler. İkilemlerin tek bir doğru cevabı ezberletmek ya da hukuk bilgisini ölçmek gibi bir amacı yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Değer analizi yaklaşımını diğer değer öğretimi yaklaşımlarından ayıran en belirgin özellik hangisidir?",
+     "o": [
+      "Değer kararlarının olguların toplanması, doğruluğunun sınanması ve mantıksal akıl yürütmeyle gerekçelendirilmesi",
+      "Değerin öğretmen tarafından doğrudan aktarılıp ödülle pekiştirilmesi",
+      "Öğrencinin kendi değerlerini fark etmesi ve öğretmenin yargılamaması",
+      "Ahlaki ikilemler aracılığıyla muhakeme düzeyinin geliştirilmesi",
+      "Değerlerin yalnızca öğretmenin davranışlarıyla örtük biçimde kazandırılması"
+     ],
+     "a": 0,
+     "e": "Değer analizi, değer sorusunu bilimsel bir sorun gibi ele alır: Sorun tanımlanır, ilgili olgular toplanır, doğrulukları sınanır, ilkeler belirlenir ve gerekçeli bir karara ulaşılır. Doğrudan aktarma telkin, öğrencinin kendi değerini fark etmesi değer açıklama, ikilem tartışması ahlaki muhakeme, öğretmen davranışıyla öğretim ise örtük programdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi telkin (aşılama) yaklaşımıyla değer öğretimine örnektir?",
+     "o": [
+      "Öğrencilerin bir ikilem öyküsünü tartışıp farklı gerekçeler üretmesi",
+      "Öğrencilerin kendi değer sıralamalarını yapıp gerekçelendirmesi",
+      "Öğrencilerin bir değer sorununu araştırıp kanıtlarla karar vermesi",
+      "Öğretmenin yardımlaşmanın önemini anlatıp yardımlaşan öğrencileri sınıf panosunda 'ayın öğrencisi' olarak ödüllendirmesi",
+      "Öğrencilerin farklı kültürlerin değerlerini karşılaştırması"
+     ],
+     "a": 3,
+     "e": "Telkin yaklaşımında istenen değer doğrudan anlatılır, örnek gösterilir, istenen davranış ödül gibi pekiştireçlerle güçlendirilir. İkilem tartışması ahlaki muhakeme, değer sıralaması değer açıklama, kanıtla karar verme değer analizi yaklaşımıdır; kültür karşılaştırması ise bir etkinlik türüdür.",
+     "l": 2
+    },
+    {
+     "q": "Sınıfta saygı değerini öğretmeye çalışan bir öğretmen, ders sırasında öğrencilerin sözünü sık sık kesiyor ve onların görüşlerini küçümseyen ifadeler kullanıyor. Bu durum en iyi hangi kavramla açıklanır?",
+     "o": [
+      "Resmî program",
+      "Sarmal program",
+      "Dışlanmış program",
+      "Disiplinlerarası program",
+      "Örtük program"
+     ],
+     "a": 4,
+     "e": "Örtük program, yazılı olmadığı hâlde okul ve sınıf yaşamında öğretmen davranışları, kurallar ve ilişkiler yoluyla öğrencilere aktarılan tutum ve değerlerdir. Öğretmenin davranışı anlattığı değerle çeliştiğinde öğrenciler çoğu zaman davranıştan öğrenir. Resmî program yazılı programdır; dışlanmış program bilinçli ya da bilinçsiz olarak öğretilmeyenlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen 'Su' temasını seçiyor; öğrenciler antik dönem su yapılarını (tarih), akarsu havzalarını (coğrafya), suyun ekonomik değerini (ekonomi) ve suya erişim hakkını (vatandaşlık) inceleyip ortak bir sergi hazırlıyor. Bu planlama hangi yaklaşıma örnektir?",
+     "o": [
+      "Tek disiplinli konu merkezli yaklaşım",
+      "Disiplinlerarası tematik yaklaşım",
+      "Düz anlatım",
+      "Programlı öğretim",
+      "Tam öğrenme modeli"
+     ],
+     "a": 1,
+     "e": "Ortak bir tema etrafında farklı disiplinlerin bilgi ve bakış açılarının birleştirilip tek bir ürün altında bütünleştirilmesi disiplinlerarası tematik yaklaşımdır. Tek disiplinli yaklaşım konuyu yalnızca bir alanın içinde ele alır; düz anlatım, programlı öğretim ve tam öğrenme bu planlamayı tanımlamaz.",
+     "l": 1
+    },
+    {
+     "q": "Okulda kan bağışıyla ilgili üç öğrencinin davranışları şöyledir: Ali gönüllü olarak kan bağışında bulunuyor. Ayşe okulda kan bağışı kampanyası düzenliyor. Mert ise kan stoklarının neden sık sık yetersiz kaldığını araştırıp yapısal nedenleri ve çözüm önerilerini yerel yöneticilere sunuyor. Westheimer ve Kahne'nin sınıflamasına göre Mert'in davranışı hangi vatandaşlık anlayışını yansıtır?",
+     "o": [
+      "Adalet odaklı vatandaşlık",
+      "Kişisel sorumluluk sahibi vatandaşlık",
+      "Katılımcı vatandaşlık",
+      "Pasif vatandaşlık",
+      "Küresel vatandaşlık"
+     ],
+     "a": 0,
+     "e": "Westheimer ve Kahne'ye göre kişisel sorumluluk sahibi vatandaş bireysel olarak katkı yapar (Ali), katılımcı vatandaş toplumsal etkinlikleri örgütler (Ayşe), adalet odaklı vatandaş ise sorunların yapısal nedenlerini sorgulayıp bunlara yönelik değişim arar (Mert). Pasif ve küresel vatandaşlık bu üçlü sınıflamanın kategorileri değildir.",
+     "l": 3
+    },
+    {
+     "q": "Okul meclisi seçimlerinde öğrencilerin aday olması, seçim kampanyası yürütmesi, oy kullanması ve seçilenlerin okul yönetimine önerilerde bulunması en çok neyin örneğidir?",
+     "o": [
+      "Düz anlatım yoluyla vatandaşlık bilgisinin aktarılmasının",
+      "Ezbere dayalı kavram öğretiminin",
+      "Yalnızca ders dışı eğlence etkinliğinin",
+      "Yaşantı yoluyla demokrasi ve vatandaşlık eğitiminin",
+      "Telkin yoluyla değer öğretiminin"
+     ],
+     "a": 3,
+     "e": "Okul meclisi, öğrencilerin demokratik süreçleri bizzat yaşayarak öğrenmesini sağlayan bir etkinlik vatandaşlığı uygulamasıdır. Anlatım ve ezberden farklı olarak katılımı içerir; yalnızca eğlence ya da telkin değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler sosyal bilgiler dersinde yaşlıların toplumsal yaşamdaki sorunlarını inceledikten sonra bir huzurevinin ihtiyaçlarını belirliyor, bir proje planlayıp uyguluyor ve süreç boyunca yaşadıklarını yansıtıcı günlüklere yazıp sınıfta tartışıyor. Bu uygulamayı sıradan bir gönüllü ziyaretten ayıran temel özellik hangisidir?",
+     "o": [
+      "Huzurevine gidilmesi",
+      "Toplum hizmetinin ders kazanımlarıyla ilişkilendirilmesi ve yansıtma süreciyle öğrenmeye dönüştürülmesi",
+      "Öğrencilerin grup olarak çalışması",
+      "Etkinliğin okul saatleri dışında yapılması",
+      "Öğrencilerin yardım malzemesi götürmesi"
+     ],
+     "a": 1,
+     "e": "Hizmet ederek öğrenme, toplum hizmetini akademik kazanımlarla ve yapılandırılmış yansıtmayla birleştirir. Yalnızca ziyaret, grup çalışması, zamanlama ya da malzeme götürme bu yaklaşımı sıradan gönüllülükten ayırmaz; ayırt edici olan kazanım bağlantısı ve yansıtmadır.",
+     "l": 3
+    },
+    {
+     "q": "Drama çalışmasının değerlendirme aşamasında aşağıdakilerden hangisi yapılır?",
+     "o": [
+      "Öğrencilerin bedenlerini ve seslerini çalıştıran ısınma oyunları oynanır.",
+      "Canlandırma sırasında yaşanan duygu ve düşünceler paylaşılır, canlandırma kazanımla ilişkilendirilerek tartışılır.",
+      "Gruplar senaryoyu doğaçlama olarak canlandırır.",
+      "Öğrencilere roller dağıtılır ve mekân hazırlanır.",
+      "Öğrencilerin oyunculuk yetenekleri puanlanır."
+     ],
+     "a": 1,
+     "e": "Değerlendirme-tartışma aşamasında canlandırma deneyimi üzerine konuşulur; öğrenciler duygu ve düşüncelerini paylaşır, yaşanan durum kazanımla ilişkilendirilir. Isınma oyunları hazırlık aşamasında, rol dağıtımı ve canlandırma canlandırma aşamasındadır. Dramada amaç oyunculuk yeteneğini puanlamak değildir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci Mimar Sinan rolünde sınıfın ortasındaki sandalyeye oturuyor; diğer öğrenciler ona eserleri, yaşadığı dönem ve karşılaştığı güçlükler hakkında sorular soruyor, o da rolünden çıkmadan yanıtlıyor. Kullanılan drama tekniği hangisidir?",
+     "o": [
+      "Donuk imge",
+      "Vicdan koridoru",
+      "Sıcak sandalye",
+      "Forum tiyatro",
+      "Pandomim"
+     ],
+     "a": 2,
+     "e": "Sıcak sandalye tekniğinde roldeki öğrenci ortaya oturur ve grubun sorularını rolünden çıkmadan yanıtlar; karakteri derinlemesine anlamayı ve tarihsel empatiyi destekler. Donuk imge hareketsiz görüntü, vicdan koridoru bir karara ilişkin karşıt seslerin dile getirilmesi, forum tiyatro izleyicinin sahneye müdahalesi, pandomim ise sözsüz canlandırmadır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler Kurtuluş Savaşı'nda Anadolu kadınlarının cepheye mühimmat taşıdığı bir anı hareketsiz bir görüntü olarak canlandırıyor. Öğretmen görüntüdeki öğrencilerden birinin omzuna dokunuyor ve o öğrenci, canlandırdığı kişinin o an ne düşündüğünü yüksek sesle söylüyor. Öğretmenin dokunarak başlattığı teknik hangisidir?",
+     "o": [
+      "Sıcak sandalye",
+      "Vicdan koridoru",
+      "Doğaçlama",
+      "Düşünce izleme",
+      "Rol değiştirme"
+     ],
+     "a": 3,
+     "e": "Hareketsiz görüntünün kendisi donuk imgedir; öğretmenin dokunduğu öğrencinin karakterin iç sesini dile getirmesi ise düşünce izleme tekniğidir. Bu ikili, tarihsel bir anın duygusal ve düşünsel boyutunu görünür kılar. Sıcak sandalyede sınıf soru sorar; vicdan koridorunda karşıt sesler sıralanır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler karşılıklı iki sıra oluşturuyor. Göç edip etmemeye karar vermesi gereken köylü rolündeki öğrenci iki sıranın arasından yavaşça yürürken bir sıradakiler göç etmesi, diğer sıradakiler kalması için gerekçeler söylüyor. Koridorun sonunda öğrenci kararını açıklıyor. Bu teknik hangisidir?",
+     "o": [
+      "Sıcak sandalye",
+      "Donuk imge",
+      "Forum tiyatro",
+      "Vicdan koridoru (karar koridoru)",
+      "Sözlü tarih"
+     ],
+     "a": 3,
+     "e": "Vicdan koridorunda bir karakter bir ikilemle karşı karşıyayken grup iki sıra hâlinde karşıt görüşleri dile getirir; karakter koridorun sonunda kararını verir. Teknik, karar verme ve farklı bakış açılarını değerlendirme becerisini destekler. Sözlü tarih bir drama tekniği değil, tarih öğretiminde kaynak toplama yöntemidir.",
+     "l": 3
+    },
+    {
+     "q": "Gezi-gözlem yönteminde gezi sonrası aşamada yapılması gereken en önemli çalışma hangisidir?",
+     "o": [
+      "Gezi yerinin önceden görülmesi",
+      "Gözlem notlarının sınıfta tartışılması, gezinin kazanımlarla ilişkilendirilmesi ve öğrenci ürünlerinin değerlendirilmesi",
+      "Velilerden izin alınması",
+      "Gözlem formlarının hazırlanması",
+      "Ulaşım planının yapılması"
+     ],
+     "a": 1,
+     "e": "Gezi sonrasında toplanan bilgi ve izlenimler sınıfta paylaşılır, tartışılır ve kazanımlarla bağlantılandırılır; rapor, sergi ya da sunum gibi ürünler değerlendirilir. Gezi yerini önceden görme, izin alma, form hazırlama ve ulaşım planı gezi öncesi aşamaya aittir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrencilerin uzak bir şehirdeki arkeoloji müzesini ziyaret etmesi mümkün değildir. 'Anadolu'daki ilk uygarlıkların kültürel ögelerini tanır.' kazanımına yönelik en uygun alternatif hangisidir?",
+     "o": [
+      "Müzede bulunan eserlerin listesini ezberletmek",
+      "Konuyu gezi yapılamadığı için atlamak",
+      "Müzenin sanal turunu öğrencilerin bir gözlem formuyla belirli eserleri inceleyerek yapmasını sağlamak ve ardından gözlemleri sınıfta tartışmak",
+      "Müze hakkında kısa bir yazıyı yüksek sesle okumak",
+      "Eserlerin fotoğraflarını tahtaya asıp yorum yapmadan geçmek"
+     ],
+     "a": 2,
+     "e": "Sanal müze turu, gezi-gözlemin temel öğelerini (amaçlı gözlem, gözlem formu, sonrasında tartışma) koruyarak fiziksel geziye alternatif sunar. Liste ezberi, konuyu atlamak, metin okumak ve yorumsuz fotoğraf göstermek gözlem ve çıkarım becerisini geliştirmez.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen, bir köyde kurulması planlanan barajın köylülerin yaşamı, tarım arazileri ve tarihî bir köprü üzerindeki olası etkilerini anlatan gerçeğe yakın bir metin dağıtıyor. Gruplar sorunu analiz edip farklı tarafların çıkarlarını gözeten çözüm önerileri geliştiriyor ve gerekçelendiriyor. Kullanılan yöntem hangisidir?",
+     "o": [
+      "Düz anlatım",
+      "Gösterip yaptırma",
+      "Örnek olay",
+      "Soru-cevap",
+      "Programlı öğretim"
+     ],
+     "a": 2,
+     "e": "Gerçek ya da gerçeğe yakın bir durumun incelenmesi, sorunun analiz edilmesi ve gerekçeli çözüm önerileri geliştirilmesi örnek olay yönteminin temel özellikleridir; genellikle tek bir doğru çözüm yoktur. Diğer yöntemler sorun analizine ve karar vermeye dayanmaz.",
+     "l": 1
+    },
+    {
+     "q": "Sınıf iki gruba ayrılıyor; bir grup 'Şehirlerde özel araç kullanımı sınırlandırılmalıdır.' görüşünü, diğer grup karşı görüşü savunuyor. Gruplar sırayla konuşuyor ve öğrencilerden oluşan bir jüri hangi grubun daha iyi kanıt sunduğuna karar veriyor. Kullanılan tartışma türü hangisidir?",
+     "o": [
+      "Panel",
+      "Sempozyum",
+      "Forum",
+      "Beyin fırtınası",
+      "Münazara"
+     ],
+     "a": 4,
+     "e": "Bir önermenin karşıt iki grup tarafından savunulduğu ve jürinin değerlendirdiği tartışma türü münazaradır. Panelde uzmanlar sohbet havasında görüş bildirir; sempozyumda konunun farklı yönleri ayrı sunumlarla işlenir; forumda dinleyiciler doğrudan katılır; beyin fırtınasında fikirler eleştirilmeden toplanır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen 'Şehirleşmenin çevreye etkileri' konusunda bir belediye çalışanını, bir çevre mühendisini ve bir sosyoloğu sınıfa davet ediyor. Konuklar bir başkanın yönetiminde masa etrafında oturup karşılıklı sohbet havasında görüşlerini paylaşıyor; sonunda öğrencilerin soruları yanıtlanıyor. Bu tartışma türü hangisidir?",
+     "o": [
+      "Münazara",
+      "Sempozyum",
+      "Panel",
+      "Forum",
+      "Beyin fırtınası"
+     ],
+     "a": 2,
+     "e": "Panelde konusunda bilgili küçük bir grup, başkanın yönetiminde resmî olmayan sohbet havasında görüş bildirir; ardından dinleyicilerin soruları alınır. Sempozyumda konuşmacılar konunun farklı yönlerini önceden hazırlanmış ayrı ve resmî sunumlarla ele alır; münazarada iki karşıt grup ve jüri vardır; forumda ise dinleyicilerin tamamı tartışmaya doğrudan katılır.",
+     "l": 3
+    },
+    {
+     "q": "Beyin fırtınasının fikir üretme aşamasında öğretmenin aşağıdaki davranışlardan hangisinden kaçınması gerekir?",
+     "o": [
+      "Tüm fikirleri tahtaya yazmak",
+      "Öğrencileri olabildiğince çok fikir üretmeye teşvik etmek",
+      "Sıra dışı fikirleri kabul etmek",
+      "Başkalarının fikirlerini geliştirmeye izin vermek",
+      "Öne sürülen fikirleri o anda değerlendirip eleştirmek"
+     ],
+     "a": 4,
+     "e": "Beyin fırtınasında fikir üretme aşamasında eleştiri yapılmaz; amaç olabildiğince çok, özgün ve çeşitli fikir toplamaktır. Değerlendirme ayrı bir aşamada yapılır. Fikirleri yazmak, çok fikri teşvik etmek, sıra dışı fikirleri kabul etmek ve fikirleri geliştirmek tekniğin kurallarına uygundur.",
+     "l": 1
+    },
+    {
+     "q": "'Yakın çevresindeki tarihî ve doğal mekânları tanır ve bunların korunmasına yönelik öneriler geliştirir.' kazanımı için en uygun öğretim yöntemi hangisidir?",
+     "o": [
+      "Yakındaki tarihî bir mekâna gözlem formuyla yerel gezi düzenleyip ardından koruma önerilerini grup olarak geliştirmek",
+      "Türkiye'deki tarihî mekânların listesini ezberletmek",
+      "Konuyu ders kitabından sessiz okutmak",
+      "Dünya mirası listesindeki yerleri tarih sırasına koydurmak",
+      "Konuyla ilgili çoktan seçmeli test çözdürmek"
+     ],
+     "a": 0,
+     "e": "Kazanım 'yakın çevre', 'tanıma' ve 'öneri geliştirme' öğelerini içerir. Yerel gezi-gözlem yakın çevreyi doğrudan tanımayı, ardından yapılan grup çalışması da öneri geliştirmeyi sağlar. Liste ezberi, sessiz okuma, uzak örnekler ve test bu öğeleri karşılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Dramayı dramatizasyondan ayıran en temel özellik hangisidir?",
+     "o": [
+      "Dramada kostüm ve dekorun zorunlu olması",
+      "Dramanın yalnızca tarih konularında kullanılabilmesi",
+      "Dramada ezberlenmiş replikler kullanılması",
+      "Dramanın sonunda bir gösteri sunulması zorunluluğu",
+      "Dramanın önceden yazılmış bir metne değil doğaçlamaya dayanması, süreç odaklı olması ve izleyici için yapılmaması"
+     ],
+     "a": 4,
+     "e": "Dramatizasyon genellikle önceden yazılmış bir metnin rollerle canlandırılması ve sunulmasıdır. Drama ise doğaçlamaya dayalı, ürün yerine sürecin ve yaşantının önemsendiği, izleyiciye gösteri amacı taşımayan bir yöntemdir. Kostüm-dekor zorunluluğu, ezber replik ve gösteri zorunluluğu dramaya özgü değildir; drama her derste kullanılabilir.",
+     "l": 3
+    },
+    {
+     "q": "Değer öğretimiyle ilgili;\nI. Değerler yalnızca ayrı bir ders saatinde, konu dışı etkinliklerle öğretilir.\nII. Değerler kazanımlara ve etkinliklere yerleştirilerek açık ve örtük biçimde kazandırılır.\nIII. Öğretmenin tutum ve davranışları değer öğretiminde etkilidir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Sosyal bilgiler programında değerler kazanımlar ve etkinliklerle ilişkilendirilerek ders içinde açık ve örtük biçimde kazandırılır (II doğru); öğretmenin model olması bu süreçte belirleyicidir (III doğru). Değerlerin yalnızca ayrı bir ders saatinde öğretildiği görüşü programın yaklaşımına uymaz (I yanlış).",
+     "l": 2
+    },
+    {
+     "q": "Öğrencilerden bir haber metnindeki ifadeleri 'kanıtlanabilir olgu' ve 'yazarın görüşü' olarak ayırmaları ve haberin kaynağını sorgulamaları isteniyor. Bu etkinlik en çok hangi beceriyi geliştirir?",
+     "o": [
+      "Mekânı algılama",
+      "Eleştirel düşünme ve medya okuryazarlığı",
+      "Girişimcilik",
+      "Zaman yönetimi",
+      "Konum analizi"
+     ],
+     "a": 1,
+     "e": "Olgu ile görüşü ayırt etmek, kaynağın güvenilirliğini ve amacını sorgulamak eleştirel düşünme ve medya okuryazarlığının temel bileşenleridir. Mekân, konum ve girişimcilik becerileri bu etkinliğin odağı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen sınıfı altı masaya bölüyor; her masada farklı bir göç türüne ilişkin belge, fotoğraf ve sorular bulunuyor. Gruplar belirli sürelerle masadan masaya geçerek önceki grubun bıraktığı çalışmayı geliştiriyor. Kullanılan teknik hangisidir?",
+     "o": [
+      "İstasyon tekniği",
+      "Münazara",
+      "Sıcak sandalye",
+      "Panel",
+      "Düz anlatım"
+     ],
+     "a": 0,
+     "e": "İstasyon tekniğinde sınıf farklı görev masalarına (istasyonlara) bölünür; gruplar belirli sürelerle dönüşümlü olarak istasyonlara geçer ve önceki grupların çalışmalarını geliştirerek ortak bir ürün oluşturur. Diğer seçenekler bu dönüşümlü grup çalışmasını tanımlamaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen göç konusunda öğrencilere etkili bir drama çalışması yaptırıyor; canlandırma biter bitmez zil çaldığı için bir sonraki derste yeni konuya geçiyor. Bu uygulamadaki en önemli eksiklik hangisidir?",
+     "o": [
+      "Canlandırmadaki yaşantının paylaşıldığı ve kazanımla ilişkilendirildiği değerlendirme-tartışma aşamasının atlanması",
+      "Isınma etkinliklerinin fazla uzun tutulması",
+      "Öğrencilere kostüm verilmemesi",
+      "Dramanın tarih dersinde kullanılmaması",
+      "Öğrencilerin rollerini ezberlememiş olması"
+     ],
+     "a": 0,
+     "e": "Dramada öğrenmeyi asıl kalıcı kılan, canlandırma sonrasında duygu ve düşüncelerin paylaşıldığı ve yaşantının kazanımla bağlantılandırıldığı değerlendirme aşamasıdır. Bu aşama atlandığında drama eğlenceli bir etkinlikte kalır. Kostüm ve ezber dramada zorunlu değildir; ısınma süresiyle ilgili bir bilgi verilmemiştir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "aes_uygulama",
+   "title": "Tarih, Coğrafya ve Vatandaşlık Öğretimi; Harita, Grafik ve Ölçme",
+   "minutes": 9,
+   "summary": [
+    [
+     "Tarihsel düşünme becerileri",
+     "Tarih öğretiminde amaç olgu ezberi değil, tarihsel düşünmedir: kronolojik düşünme, değişim ve süreklilik, neden-sonuç (çok nedenlilik), kanıt kullanma, tarihsel empati ve tarihsel önem. Geçmişi bugünün ölçütleriyle yargılamak (şimdicilik) ve olayları kendi dönemine ait olmayan öğelerle anlatmak (anakronizm) tarihsel düşünmenin önündeki temel engellerdir."
+    ],
+    [
+     "Kronolojik düşünme",
+     "Zaman kavramı somuttan soyuta ve yakından uzağa öğretilir: kişisel zaman şeridi → aile tarihi → yakın tarih → uzak geçmiş. Yüzyıl hesabında yılın ilk iki rakamına bir eklenir (yıl 00 ile bitmiyorsa). Paralel zaman şeritleri eşzamanlılığı, zaman çizelgeleri sıralamayı ve süreyi görünür kılar."
+    ],
+    [
+     "Kanıt kullanma ve kaynaklar",
+     "Birincil kaynaklar olayın tanıklarınca ya da döneminde üretilmiştir (mektup, fotoğraf, ferman, gazete, eşya); ikincil kaynaklar sonradan yapılan yorumlardır (ders kitabı, araştırma kitabı, ansiklopedi). Kaynak sorgulama: Kim, ne zaman, hangi amaçla üretti; başka kaynaklarla doğrulanıyor mu? Çelişen kaynaklar tarihsel bilginin yoruma açık doğasını öğretmek için fırsattır. Sözlü tarih yaşayan tanıklardan bilgi toplar; bellek ve öznellik sınırlılığı vardır."
+    ],
+    [
+     "Coğrafya kavramları ve harita okuryazarlığı",
+     "Harita becerisi sınıf krokisinden okul, mahalle ve şehir haritasına doğru geliştirilir; kuşbakışı, yön, lejant, sembol ve ölçek temel öğelerdir. Gerçek uzaklık = harita uzaklığı × ölçek paydası. Büyük ölçekli haritalarda payda küçük, ayrıntı fazladır. Fiziki haritada renkler yükseltiyi gösterir; yeşil 'ormanlık' demek değildir. Mutlak konum koordinatla, göreli konum başka bir yere göre belirtilir."
+    ],
+    [
+     "Grafik okuryazarlığı",
+     "Çizgi grafik zaman içindeki değişimi, sütun grafik kategorileri karşılaştırmayı, daire grafik bütünün parçalarının oranını gösterir. Curcio'nun düzeyleri: veriyi okuma, veriler arasını okuma (karşılaştırma, ilişki) ve verinin ötesini okuma (tahmin, çıkarım). Eksenin sıfırdan başlamadığı grafikler farkı abartabilir; eksen ve ölçek kontrolü öğretilmelidir."
+    ],
+    [
+     "Vatandaşlık kavramlarının öğretimi",
+     "Hak, sorumluluk, demokrasi, devlet, hükümet, egemenlik gibi soyut kavramlar tanım, kritik nitelikler, örnekler ve örnek olmayanlar ile öğretilir. Devlet ile hükümetin karıştırılması, hakların sınırsız sanılması, hava durumu ile iklimin karıştırılması yaygın yanılgılardır. Kavram karşılaştırma tabloları ve örnek olaylar etkilidir."
+    ],
+    [
+     "Alternatif ölçme ve değerlendirme",
+     "Performans görevi (broşür, zaman şeridi, harita, sözlü tarih raporu) dereceli puanlama anahtarıyla; süreç ve gelişim ürün dosyasıyla; grup çalışması öz ve akran değerlendirmeyle; kavramsal anlayış yapılandırılmış grid, tanılayıcı dallanmış ağaç, kavram haritası ve kelime ilişkilendirmeyle; davranışlar kontrol listesi ve gözlem formuyla değerlendirilir."
+    ],
+    [
+     "Sınıf içi uygulama ilkeleri",
+     "Yerel tarih ve yakın çevre başlangıç noktasıdır. Kaynakla çalışma, haritayı gerçek yönle ilişkilendirme, grafikten çıkarım yapma ve kavramları örnek olaylarla somutlaştırma esastır. Öğretmen öğrencinin hatalı açıklamasını düzeltmek yerine kanıt ve karşı örnekle sorgulatmalıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Birincil kaynak döneminde/tanıkça üretilir; ders kitabı ikincil kaynaktır.",
+    "Şimdicilik: geçmişi bugünün değerleriyle yargılamak; tarihsel empati kanıta dayanır.",
+    "Yüzyıl: yıl 00 ile bitmiyorsa ilk iki rakam + 1 (1923 → 20. yüzyıl).",
+    "Zaman kavramı: kişisel zaman şeridi → aile → yakın tarih → uzak geçmiş.",
+    "Gerçek uzaklık = harita uzaklığı × ölçek paydası.",
+    "Büyük ölçek = küçük payda = çok ayrıntı.",
+    "Çizgi: zamanla değişim; sütun: karşılaştırma; daire: bütünün oranları.",
+    "Curcio: veriyi okuma, veriler arasını okuma, verinin ötesini okuma.",
+    "Hava durumu kısa süreli; iklim uzun yıllar ortalaması.",
+    "Performans görevi dereceli puanlama anahtarıyla değerlendirilir."
+   ],
+   "haps": [
+    {
+     "f": "1/200.000 ölçekli haritada 5 cm kaç km'dir?",
+     "b": "5 × 200.000 = 1.000.000 cm = 10 km.",
+     "hot": true
+    },
+    {
+     "f": "Birincil mi, ikincil mi: Bir askerin cepheden mektubu?",
+     "b": "Birincil kaynak (olayın tanığı, döneminde üretilmiş).",
+     "hot": true
+    },
+    {
+     "f": "'Osmanlılar neden telefon kullanmadı, tembel miydiler?' hangi sorun?",
+     "b": "Şimdicilik / tarihsel empati eksikliği: Geçmişi bugünün koşullarıyla yargılama."
+    },
+    {
+     "f": "'2030'da nüfus ne olur?' grafik sorusu hangi Curcio düzeyi?",
+     "b": "Verinin ötesini okuma (tahmin, çıkarım)."
+    },
+    {
+     "f": "Mutlak ve göreli konum?",
+     "b": "Mutlak: enlem-boylam koordinatı. Göreli: başka bir yere göre (caminin karşısında)."
+    },
+    {
+     "f": "Paralel zaman şeritleri neyi öğretir?",
+     "b": "Eşzamanlılığı: Aynı dönemde farklı yerlerde olanları."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Dördüncü sınıfta zaman kavramını öğretmeye başlayan bir öğretmen için en uygun ilk etkinlik hangisidir?",
+     "o": [
+      "Öğrencilerin doğumlarından bugüne kendi yaşamlarındaki önemli olayları bir zaman şeridine yerleştirmesi",
+      "Türk tarihindeki önemli savaşların tarihlerini ezberletmek",
+      "Yüzyıllar boyunca kurulan devletlerin listesini çıkarmak",
+      "Milattan önce ve sonra kavramlarını tanımlatmak",
+      "Dünya tarihinin dönemlerini sıralatmak"
+     ],
+     "a": 0,
+     "e": "Zaman kavramı somuttan soyuta ve yakından uzağa doğru geliştirilir; öğrencinin kendi yaşamı en somut ve anlamlı zaman dilimidir. Kişisel zaman şeridi, sıralama ve süre kavramlarını öğrencinin deneyimiyle kurar. Uzak geçmişe ait tarih ve dönem ezberi bu yaş için soyuttur.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci 1923 yılının 19. yüzyıla ait olduğunu söylüyor. Bu hatanın kaynağı ve öğretmenin vereceği en uygun açıklama hangisidir?",
+     "o": [
+      "Öğrenci haklıdır; 1923 yılı 19. yüzyıldadır.",
+      "Öğrenci milattan önceki yılları karıştırmıştır.",
+      "Öğrenci yüzyılı on yıllık dönem sanmıştır.",
+      "Öğrenci yılın ilk iki rakamını yüzyıl sanmıştır; 1901-2000 yılları 20. yüzyılı oluşturduğu için 1923, 20. yüzyıldadır.",
+      "Öğrenci yılı ters okumuştur."
+     ],
+     "a": 3,
+     "e": "Yüzyıl belirlenirken yıl 00 ile bitmiyorsa ilk iki rakama bir eklenir: 1923 → 19 + 1 = 20. yüzyıl. Öğrencinin hatası ilk iki rakamı doğrudan yüzyıl sanmaktır. Bunu gidermek için yüzyılları zaman şeridinde yüzer yıllık dilimler hâlinde göstermek etkilidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi birincil kaynaktır?",
+     "o": [
+      "Çanakkale Savaşı'nı anlatan bir ders kitabı bölümü",
+      "Çanakkale cephesindeki bir askerin ailesine yazdığı mektup",
+      "Bir tarihçinin Çanakkale Savaşı üzerine yazdığı araştırma kitabı",
+      "Çanakkale Savaşı hakkında bir ansiklopedi maddesi",
+      "Savaşın 100. yılında hazırlanan bir belgesel"
+     ],
+     "a": 1,
+     "e": "Birincil kaynak olayın tanıkları tarafından ya da olay döneminde üretilmiş kaynaktır; cephedeki askerin mektubu bu niteliktedir. Ders kitabı, araştırma kitabı, ansiklopedi maddesi ve sonradan hazırlanmış belgesel olay hakkında sonradan yapılmış yorumlar olduğu için ikincil kaynaktır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrencilerine kanıt kullanma becerisini kazandırmak isteyen bir öğretmen, bir tarihî belgenin güvenilirliğini değerlendirirken öğrencilerin hangi soruları sormasını sağlamalıdır?\nI. Belgeyi kim, ne zaman üretti?\nII. Belgeyi üretenin amacı ve hedef kitlesi neydi?\nIII. Belgedeki bilgiler başka kaynaklarla doğrulanabiliyor mu?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "I, II ve III",
+      "II ve III"
+     ],
+     "a": 3,
+     "e": "Kaynak sorgulama; kaynağın kökenini (kim, ne zaman), bağlamını ve amacını (neden, kime) ve diğer kaynaklarla tutarlılığını (çapraz doğrulama) birlikte ele alır. Üç soru da kanıt kullanma becerisinin temel bileşenleridir; birinin eksikliği değerlendirmeyi zayıflatır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci 'Osmanlı döneminde insanlar haberleşmek için neden telefon kullanmadı, o kadar mı geri kalmışlardı?' diyor. Öğrencinin düşüncesindeki temel sorun hangisidir?",
+     "o": [
+      "Birincil kaynakla ikincil kaynağı karıştırması",
+      "Harita ölçeğini yanlış hesaplaması",
+      "Geçmişi bugünün koşulları ve ölçütleriyle değerlendirmesi (şimdicilik) ve tarihsel empati eksikliği",
+      "Mutlak ve göreli konumu karıştırması",
+      "Grafik eksenini yanlış okuması"
+     ],
+     "a": 2,
+     "e": "Öğrenci, bir dönemi o dönemin teknolojik ve toplumsal koşullarını dikkate almadan bugünün ölçütleriyle yargılamaktadır. Bu şimdicilik (presentism) olarak adlandırılır ve tarihsel empatinin, yani geçmişi kendi bağlamında anlama becerisinin eksikliğini gösterir. Diğer seçenekler bu ifadeyle ilişkili değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen öğrencilerden 19. yüzyılda yaşamış bir köylünün gözünden bir günlük sayfası yazmalarını istiyor. Bu etkinliğin tarihsel empati etkinliği olarak nitelendirilebilmesi için en temel koşul hangisidir?",
+     "o": [
+      "Öğrencilerin köylüye acıdıklarını duygusal ifadelerle anlatması",
+      "Günlüğün bugünkü yaşam koşullarıyla anlatılması",
+      "Günlüğün mümkün olduğunca uzun yazılması",
+      "Öğrencilerin hayal güçlerini hiçbir sınırlama olmadan kullanması",
+      "Öğrencilerin yazdıklarını dönemin koşullarına ilişkin kanıtlara (belge, fotoğraf, yaşam koşulları bilgisi) dayandırması"
+     ],
+     "a": 4,
+     "e": "Tarihsel empati, geçmişteki insanların düşünce ve davranışlarını onların dönemine ait koşullar, inançlar ve bilgiler çerçevesinde anlamaya çalışmaktır ve kanıta dayanır. Yalnızca duygusal özdeşleşme ya da sınırsız hayal gücü tarihsel empati değildir; günlüğü bugünün koşullarıyla yazmak ise şimdiciliktir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenciler büyükanne ve büyükbabalarıyla görüşerek onların çocukluğunda oynanan oyunları öğreniyor; bunları bugünkü oyunlarla karşılaştırıp değişen ve hâlâ süren yönleri tabloya yazıyor. Bu etkinlik en çok hangi beceriyi geliştirir?",
+     "o": [
+      "Konum analizi",
+      "Değişim ve sürekliliği algılama",
+      "Harita okuma",
+      "Finansal okuryazarlık",
+      "Mekânı algılama"
+     ],
+     "a": 1,
+     "e": "Geçmiş ile bugünü karşılaştırıp neyin değiştiğini ve neyin sürdüğünü belirlemek değişim ve sürekliliği algılama becerisidir. Etkinlik sözlü tarih yöntemiyle veri toplamayı da içerir. Mekân, konum, harita ve finans becerileri bu etkinliğin odağında değildir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci Birinci Dünya Savaşı'nın tek nedeninin Avusturya-Macaristan veliahdına yapılan suikast olduğunu söylüyor. Bu düşünceyi geliştirmek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Savaşın başlama tarihini ezberletmek",
+      "Savaşa katılan devletlerin listesini yazdırmak",
+      "Suikastin ayrıntılarını anlatan bir metni okutmak",
+      "Savaşın sonuçlarını sıralatmak",
+      "Savaşın nedenlerini uzun vadeli, kısa vadeli ve tetikleyici nedenler olarak sınıflandıran bir neden-sonuç diyagramı oluşturtmak"
+     ],
+     "a": 4,
+     "e": "Öğrenci tek nedenli bir açıklama yapmakta, tetikleyici olayı tek neden sanmaktadır. Nedenleri zaman ölçeği ve türüne göre sınıflandıran diyagram çok nedenlilik anlayışını geliştirir. Tarih ezberi, liste ve suikast ayrıntısı tek nedenli düşünceyi pekiştirebilir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenciler mahallelerindeki yaşlılarla görüşme yapıp onların anılarını kaydederek mahallenin geçmişini araştırıyor. Bu çalışmada öğretmenin öğrencilerin dikkatini çekmesi gereken en önemli nokta hangisidir?",
+     "o": [
+      "Yaşlıların anlattıklarının her zaman kesin doğru olduğu",
+      "Görüşmelerin kayıt altına alınmaması gerektiği",
+      "Yalnızca bir kişiyle görüşmenin yeterli olduğu",
+      "Anlatılanların bellek yanılmaları ve kişisel bakış açısından etkilenebileceği, bu nedenle başka kaynaklarla karşılaştırılması gerektiği",
+      "Sözlü tarihin tarih araştırmalarında kullanılmadığı"
+     ],
+     "a": 3,
+     "e": "Sözlü tarih yaşayan tanıklardan değerli bilgiler sağlar; ancak bellek zamanla değişebilir ve anlatım kişisel bakış açısını yansıtır. Bu nedenle birden fazla tanıkla görüşmek, fotoğraf ve belge gibi kaynaklarla karşılaştırmak gerekir. Diğer seçenekler sözlü tarihin ilkelerine aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "1/500.000 ölçekli bir haritada iki şehir arasındaki uzaklık 4 cm olarak ölçülmüştür. İki şehir arasındaki gerçek uzaklık kaç km'dir?",
+     "o": [
+      "20",
+      "2",
+      "200",
+      "125",
+      "2000"
+     ],
+     "a": 0,
+     "e": "Gerçek uzaklık = harita uzaklığı × ölçek paydası = 4 × 500.000 = 2.000.000 cm. 1 km = 100.000 cm olduğundan 2.000.000 / 100.000 = 20 km. Birim dönüşümünde basamak kaydırma hatası 2 ya da 200 sonucunu verir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen okul ve yakın çevresindeki binaları, sokakları ve parkları ayrıntılı biçimde gösteren bir harita kullanmak istiyor. Bu amaçla seçilecek haritayla ilgili hangisi doğrudur?",
+     "o": [
+      "Küçük ölçekli, yani ölçek paydası büyük bir harita olmalıdır.",
+      "Ölçeği olmayan bir dünya haritası olmalıdır.",
+      "Büyük ölçekli, yani ölçek paydası küçük bir harita olmalıdır.",
+      "Ölçek paydası büyüdükçe ayrıntı artacağından paydası en büyük harita seçilmelidir.",
+      "Ölçek seçimi ayrıntı düzeyini etkilemez."
+     ],
+     "a": 2,
+     "e": "Büyük ölçekli haritalarda ölçek paydası küçüktür; harita küçük bir alanı çok ayrıntılı gösterir. Okul ve çevresi gibi dar alanların ayrıntılı gösterimi için büyük ölçek gerekir. Payda büyüdükçe ölçek küçülür ve ayrıntı azalır; ölçek ayrıntı düzeyini doğrudan belirler.",
+     "l": 2
+    },
+    {
+     "q": "Harita okuryazarlığı becerisini geliştirmeye başlayan bir öğretmen için en uygun ilk etkinlik hangisidir?",
+     "o": [
+      "Dünya siyasi haritasında başkentleri ezberletmek",
+      "Türkiye fiziki haritasındaki dağların yükseltilerini yazdırmak",
+      "Enlem ve boylam derecelerini hesaplatmak",
+      "Öğrencilerin sınıflarının kuşbakışı krokisini çizip sıraları, kapıyı ve pencereleri sembollerle göstermesi",
+      "Projeksiyon türlerini karşılaştırmak"
+     ],
+     "a": 3,
+     "e": "Harita becerisi yakından uzağa ve somuttan soyuta geliştirilir. Sınıf krokisi kuşbakışı bakış, sembol kullanma ve oransal küçültme kavramlarını öğrencinin doğrudan bildiği bir mekânla kurar. Diğer seçenekler daha soyut ve uzak alanlarla ilgilidir; başlangıç için uygun değildir.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye fiziki haritasını inceleyen bir öğrenci 'Haritada yeşil renkli yerler ormanlık alanlardır.' diyor. Bu yanılgıyı gidermek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Öğrenciye ormanların yerini ezberletmek",
+      "Haritadaki renkleri boyama çalışması yaptırmak",
+      "Siyasi haritaya geçmek",
+      "Yeşil rengin anlamını tartışmadan derse devam etmek",
+      "Haritanın lejantındaki renk basamaklarının yükseltiyi gösterdiğini inceletmek; yeşil renkli kıyı ovalarının yükselti, fotoğraf ve bitki örtüsü özelliklerini karşılaştırtmak"
+     ],
+     "a": 4,
+     "e": "Öğrenci fiziki haritadaki rengi günlük çağrışımıyla (yeşil = bitki) okumaktadır. Lejantın yükselti basamaklarını gösterdiğini incelemek ve yeşil renkle gösterilen alçak alanların gerçek görünümünü fotoğraflarla karşılaştırmak, harita sembollerinin anlamının lejanttan okunması gerektiğini öğretir. Diğer seçenekler yanılgıyı hedeflemez.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenciler kilden bir tepe modeli yapıp modeli eşit aralıklarla yatay olarak kesiyor ve her kesitin dış çizgisini kâğıda üst üste çiziyor. Bu etkinliğin temel amacı hangisidir?",
+     "o": [
+      "Eş yükselti eğrilerinin nasıl oluştuğunu ve eğrilerin sıklaştığı yerlerde eğimin arttığını somut olarak kavratmak",
+      "Kilin fiziksel özelliklerini öğretmek",
+      "Haritadaki siyasi sınırları göstermek",
+      "Ölçek hesaplamayı öğretmek",
+      "Yön bulmayı öğretmek"
+     ],
+     "a": 0,
+     "e": "Model üzerinde eşit yükselti aralıklarıyla alınan kesitlerin kâğıda aktarılması eş yükselti eğrilerinin mantığını somutlaştırır; dik yamaçlarda kesit çizgilerinin birbirine yaklaştığı görülür. Etkinlik soyut bir harita gösterimini üç boyutlu gerçeklikle ilişkilendirir. Diğer seçenekler bu etkinliğin amacı değildir.",
+     "l": 3
+    },
+    {
+     "q": "Grafik türü seçimiyle ilgili;\nI. Bir ilin nüfusunun yıllara göre değişimini göstermek için çizgi grafik uygundur.\nII. Bir ildeki arazinin tarım, orman ve yerleşim alanı olarak oranlarını göstermek için daire grafik uygundur.\nIII. Farklı illerin buğday üretim miktarlarını karşılaştırmak için sütun grafik uygundur.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I, II ve III",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 1,
+     "e": "Çizgi grafik zaman içindeki değişimi (I), daire grafik bütünün parçalarının oranlarını (II), sütun grafik farklı kategorilerin karşılaştırılmasını (III) göstermek için en uygun grafik türüdür. Üç ifade de doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci, dikey ekseni 1000'den başlayan bir sütun grafiğinde 1050 ve 1100 değerlerine sahip iki sütuna bakarak 'İkinci il birincinin iki katı üretim yapıyor.' diyor. Öğretmenin bu durumda öğretmesi gereken en önemli grafik okuryazarlığı becerisi hangisidir?",
+     "o": [
+      "Sütunların renklerine dikkat etmek",
+      "Grafiğin başlığını ezberlemek",
+      "Yalnızca en yüksek sütunu dikkate almak",
+      "Grafikleri her zaman daire grafiğine dönüştürmek",
+      "Grafiği yorumlamadan önce eksenlerin başlangıç değerini ve ölçeğini kontrol etmek"
+     ],
+     "a": 4,
+     "e": "Eksen sıfırdan başlamadığında sütun yükseklikleri arasındaki görsel fark gerçek farktan çok büyük görünür; gerçekte 1100, 1050'den yaklaşık yüzde 5 fazladır. Eksen başlangıcını ve ölçeği kontrol etmek, yanıltıcı grafiklere karşı eleştirel grafik okuryazarlığının temelidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen bir ilin son yirmi yıllık nüfus grafiğini gösterip öğrencilere 'Bu eğilim sürerse on yıl sonra nüfus ne olur, bu artış ilin hangi hizmetlerini etkiler?' sorusunu yöneltiyor. Bu soru Curcio'nun grafik anlama düzeylerinden hangisine karşılık gelir?",
+     "o": [
+      "Veriyi okuma",
+      "Veriler arasını okuma",
+      "Verinin ötesini okuma",
+      "Grafik çizme",
+      "Veri toplama"
+     ],
+     "a": 2,
+     "e": "Curcio'ya göre veriyi okuma grafikteki bir değeri doğrudan bulmak, veriler arasını okuma değerleri karşılaştırıp ilişki kurmak, verinin ötesini okuma ise grafikten hareketle tahmin ve çıkarım yapmaktır. Gelecekteki nüfusu tahmin etmek ve sonuçlarını yorumlamak en üst düzey olan verinin ötesini okumadır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen 'hak' kavramını öğretirken öğrencilere eğitim hakkı, seçme hakkı, sağlık hakkı gibi örneklerle birlikte 'en sevdiğim yemeği seçmek' gibi kavramın örneği olmayan durumlar sunuyor ve öğrencilerden örneklerin ortak ayırt edici özelliklerini bulmalarını istiyor. Bu kavram öğretimi stratejisiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Kavramın tanımı önce verilip ezberletilmektedir.",
+      "Kavram yalnızca örnek olmayanlarla öğretilmektedir.",
+      "Örnek ve örnek olmayan durumların karşılaştırılmasıyla kavramın ayırt edici niteliklerine tümevarımla ulaşılmaktadır.",
+      "Strateji yalnızca somut kavramlar için kullanılabilir.",
+      "Strateji öğrencinin etkin katılımını gerektirmez."
+     ],
+     "a": 2,
+     "e": "Örnek ve örnek olmayanların karşılaştırılarak ayırt edici niteliklerin öğrencilerce bulunması tümevarımsal bir kavram öğretimidir ve hak, demokrasi gibi soyut kavramlarda özellikle etkilidir. Tanımın önce verilmesi tümdengelimdir; strateji hem örnekleri hem örnek olmayanları kullanır ve öğrencinin etkin düşünmesini gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci 'Seçimden sonra hükümet değiştiği için devlet de değişti.' diyor. Bu yanılgıyı gidermek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Devletin tanımını ezberletmek",
+      "Bakanlıkların adlarını listeletmek",
+      "Seçim tarihlerini sıralatmak",
+      "Devlet ve hükümet kavramlarını süreklilik, unsurlar ve değişebilirlik ölçütleriyle karşılaştıran bir tablo hazırlatıp gerçek seçim örnekleriyle tartıştırmak",
+      "Anayasanın tüm maddelerini okutmak"
+     ],
+     "a": 3,
+     "e": "Öğrenci sürekli bir tüzel kişilik olan devlet ile belirli dönemlerde değişebilen yürütme organı olan hükümeti karıştırmaktadır. Ölçütlü karşılaştırma tablosu ve gerçek örnekler iki kavramın farkını görünür kılar. Tanım ezberi, liste ve tarih sıralaması kavramlar arasındaki ilişkiyi kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci 'Haklarımı istediğim gibi kullanabilirim, haklarımın hiçbir sınırı yoktur.' diyor. Öğretmenin bu düşünceyi sorgulatmak için kullanabileceği en uygun etkinlik hangisidir?",
+     "o": [
+      "Hakların listesini ezberletmek",
+      "Gece yüksek sesle müzik dinleyen bir komşunun diğer komşuların dinlenme hakkını nasıl etkilediğini anlatan bir örnek olayı tartıştırmak",
+      "Haklarla ilgili şarkı söyletmek",
+      "Anayasanın kabul tarihini sordurmak",
+      "Hakların tanımını tahtaya yazdırmak"
+     ],
+     "a": 1,
+     "e": "Örnek olay, bir kişinin hakkını kullanmasının başkalarının haklarıyla sınırlandığını somut bir durum üzerinden gösterir ve öğrencinin düşüncesiyle çatışır. Hak ve sorumluluk ilişkisi böylece yaşantıya bağlanır. Diğer seçenekler bu sınırı fark ettirmez.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci 'Dün İstanbul'a kar yağdı; demek ki İstanbul'un iklimi çok soğuk.' diyor. Öğrencinin yanılgısı hangisidir?",
+     "o": [
+      "Mutlak konumu göreli konumla karıştırmak",
+      "Birincil kaynağı ikincil kaynakla karıştırmak",
+      "Kısa süreli hava durumunu uzun yılların ortalaması olan iklimle karıştırmak",
+      "Ölçeği yanlış hesaplamak",
+      "Devleti hükümetle karıştırmak"
+     ],
+     "a": 2,
+     "e": "Hava durumu belirli bir yerde kısa süre içindeki atmosfer koşullarıdır; iklim ise geniş bir alanda uzun yıllar boyunca gözlenen ortalama koşullardır. Tek bir günlük kar yağışından iklim hakkında genelleme yapmak bu iki kavramın karıştırıldığını gösterir. Uzun yıllık sıcaklık-yağış verilerinin incelenmesi yanılgıyı gidermeye yardımcı olur.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci okulunun yerini 'Okulumuz belediye binasının karşısında, parkın hemen yanındadır.' diye tarif ediyor. Öğrencinin kullandığı konum türü hangisidir?",
+     "o": [
+      "Mutlak konum",
+      "Matematik konum",
+      "Mutlak yükselti",
+      "Coğrafi koordinat",
+      "Göreli konum"
+     ],
+     "a": 4,
+     "e": "Bir yerin başka yerlere göre belirtilmesi göreli konumdur. Mutlak konum enlem ve boylam koordinatlarıyla belirtilir; matematik konum ve coğrafi koordinat da bu anlama gelir. Mutlak yükselti bir yerin deniz seviyesine göre yüksekliğidir, konum tarifi değildir. Coğrafya ders kitaplarında göreli konuma yakın anlamda 'özel konum' terimi de kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen öğrencilerinden yaşadıkları ilin tarihî ve doğal güzelliklerini tanıtan bir broşür hazırlamalarını istiyor. Bu çalışmayı değerlendirmek için en uygun yol hangisidir?",
+     "o": [
+      "Broşürü yalnızca 'oldu-olmadı' biçiminde not vermek",
+      "İçerik doğruluğu, kaynak kullanımı, görsel düzen ve özgünlük gibi ölçütleri içeren bir dereceli puanlama anahtarı kullanmak",
+      "Broşür yerine çoktan seçmeli test uygulamak",
+      "Broşürü yalnızca uzunluğuna göre puanlamak",
+      "Broşürü değerlendirmeden sınıf panosuna asmak"
+     ],
+     "a": 1,
+     "e": "Broşür bir performans görevidir; ürünün birden çok boyutunu değerlendirmek ve öğrenciye geri bildirim vermek için ölçütleri önceden belirlenmiş dereceli puanlama anahtarı en uygun araçtır. Tek ölçütlü ya da uzunluğa dayalı puanlama, test ve değerlendirmesiz sergileme bu amaca hizmet etmez.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen numaralandırılmış dokuz kutucuğa 'cumhuriyet', 'saltanat', 'seçim', 'meclis', 'padişah', 'anayasa' gibi kavramlar yazıyor ve öğrencilerden 'Hangi kutucuklar demokratik yönetimle ilişkilidir?' gibi sorulara uygun kutu numaralarını yazmalarını istiyor. Bu ölçme aracı ile ilgili hangisi doğrudur?",
+     "o": [
+      "Yapılandırılmış grid olup öğrencinin seçtiği yanlış kutucuklar kavram yanılgılarını ortaya çıkarabilir.",
+      "Tanılayıcı dallanmış ağaç olup doğru-yanlış maddeleri zinciriyle ilerler.",
+      "Kelime ilişkilendirme testi olup çağrışım yazdırır.",
+      "Kontrol listesi olup davranışları gözlemler.",
+      "Dereceli puanlama anahtarı olup ürün kalitesini düzeylere göre puanlar."
+     ],
+     "a": 0,
+     "e": "Numaralı kutucuklardaki bilgiler arasından sorulara uygun olanların seçildiği araç yapılandırılmış griddir; hem doğru seçimler hem de yanlış seçilen kutucuklar öğrencinin kavramsal yapısını ve yanılgılarını gösterir. Diğer seçenekler farklı araçların işleyişini tanımlar.",
+     "l": 3
+    },
+    {
+     "q": "Grup projesi sonunda öğretmen, her öğrencinin grup arkadaşlarının çalışmaya katkısını 'görev paylaşımı', 'zamanında teslim', 'fikir üretme' ölçütleriyle değerlendirdiği bir form doldurmasını istiyor. Kullanılan değerlendirme türü hangisidir?",
+     "o": [
+      "Öz değerlendirme",
+      "Akran değerlendirme",
+      "Tanılayıcı değerlendirme",
+      "Standart test",
+      "Ürün dosyası"
+     ],
+     "a": 1,
+     "e": "Öğrencilerin birbirlerinin çalışmalarını belirli ölçütlerle değerlendirmesi akran değerlendirmedir; grup içindeki bireysel katkıyı görünür kılar. Öz değerlendirmede öğrenci kendini değerlendirir; tanılayıcı değerlendirme öğretim öncesi eksikleri belirler; standart test ve ürün dosyası farklı amaçlara hizmet eder.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler aynı tarihî olayı anlatan iki farklı kaynakta katılan asker sayılarının birbirinden çok farklı verildiğini fark ediyor ve 'Hangisi doğru?' diye soruyor. Öğretmenin bu durumda yapması gereken en uygun şey hangisidir?",
+     "o": [
+      "Doğru sayıyı söyleyip tartışmayı kapatmak",
+      "İki kaynağı da güvenilmez ilan edip kullanmamak",
+      "Ders kitabındaki sayıyı esas alıp diğer kaynağı göz ardı etmek",
+      "Kaynakların kim tarafından, ne zaman, hangi amaçla yazıldığını karşılaştırtıp farklılığın olası nedenlerini ve diğer kaynaklarla doğrulama yollarını tartıştırmak",
+      "Sayıların ortalamasını alıp doğru kabul etmek"
+     ],
+     "a": 3,
+     "e": "Çelişen kaynaklar, tarihsel bilginin kanıta dayalı ama yoruma açık olduğunu öğretmek için değerli bir fırsattır. Kaynak sorgulama ve çapraz doğrulama, öğrencinin kanıt kullanma becerisini geliştirir. Cevabı doğrudan vermek, kaynakları tümden reddetmek, otoriteye dayanmak ya da ortalama almak tarihsel düşünmeyi geliştirmez.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen tahtaya aynı yüzyılı kapsayan üç paralel zaman şeridi çiziyor: birinde Anadolu'daki, birinde Avrupa'daki, birinde Asya'daki önemli gelişmeler yer alıyor. Bu etkinlik en çok hangi kronolojik düşünme boyutunu geliştirir?",
+     "o": [
+      "Tek bir olayın tarihini ezberleme",
+      "Yüzyıl hesaplama",
+      "Farklı yerlerde aynı dönemde yaşanan gelişmeleri ilişkilendirme (eşzamanlılık)",
+      "Konum belirleme",
+      "Grafik çizme"
+     ],
+     "a": 2,
+     "e": "Paralel zaman şeritleri, aynı zaman diliminde farklı coğrafyalarda neler olduğunu yan yana göstererek eşzamanlılık kavrayışını ve olaylar arası etkileşimi görmeyi sağlar. Tek tarih ezberi, yüzyıl hesabı, konum ve grafik çizme bu etkinliğin temel kazanımı değildir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci 'Kuzey her zaman yukarı demektir; okulun kuzeyi binanın çatısıdır.' diyor. Bu yanılgıyı gidermek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Okul bahçesinde pusulayla gerçek kuzeyi buldurup haritayı yere koyarak gerçek yönlerle çakışacak biçimde yönlendirtmek",
+      "Yön adlarını ezberletmek",
+      "Haritayı duvara asıp üst kısmının kuzey olduğunu tekrarlatmak",
+      "Dünya haritasındaki ülkeleri boyatmak",
+      "Yön oklarını deftere çizdirmek"
+     ],
+     "a": 0,
+     "e": "Öğrenci, duvara asılı haritalarda kuzeyin üstte gösterilmesinden hareketle yön kavramını 'yukarı' ile karıştırmaktadır. Pusulayla gerçek kuzeyi bulup haritayı yere yatırarak yönlendirmek, kuzeyin dünyadaki gerçek bir yön olduğunu fark ettirir. Duvar haritasında tekrar yanılgıyı pekiştirir; ezber ve boyama yanılgıyı hedeflemez.",
+     "l": 2
+    },
+    {
+     "q": "İstanbul'un fethini canlandıran bir resim çizen öğrenci, surların önünde telsizle haberleşen askerler çiziyor. Öğretmenin öğrencinin dikkatini çekmesi gereken tarihsel düşünme sorunu hangisidir?",
+     "o": [
+      "Tarihsel önemi abartmak",
+      "Birincil kaynakla ikincil kaynağı karıştırmak",
+      "Göreli konumu mutlak konumla karıştırmak",
+      "Grafik eksenini yanlış okumak",
+      "Anakronizm: bir olayı kendi dönemine ait olmayan öğelerle anlatmak"
+     ],
+     "a": 4,
+     "e": "Bir olayı ya da dönemi o döneme ait olmayan araç, kavram veya düşüncelerle anlatmak anakronizmdir; telsiz fetih döneminde bulunmayan bir teknolojidir. Bu tür hatalar, dönemin maddi kültürünü gösteren görsel ve yazılı kaynaklarla çalışılarak giderilir. Diğer seçenekler resimdeki hatayla ilişkili değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen öğrencilerden matbaanın Osmanlı topraklarında yaygınlaşmasının neden önemli bir gelişme olduğunu; kimler için, hangi açılardan ve uzun vadede hangi değişimlere yol açtığı ölçütleriyle tartışmalarını istiyor. Bu etkinlik en çok hangi tarihsel düşünme kavramını geliştirmeye yöneliktir?",
+     "o": [
+      "Tarihsel önem",
+      "Kronolojik sıralama",
+      "Konum analizi",
+      "Grafik okuryazarlığı",
+      "Harita ölçeği"
+     ],
+     "a": 0,
+     "e": "Bir olayın neden önemli olduğunu, kimler için önemli olduğunu ve yol açtığı uzun vadeli değişimleri ölçütlerle tartışmak tarihsel önem kavramıyla ilgilidir. Bu kavram öğrencinin tarihî olayların öneminin bakış açısına ve ölçütlere göre değişebileceğini fark etmesini sağlar. Kronoloji sıralamayla, diğerleri ise coğrafya ve grafik becerileriyle ilgilidir.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}
