@@ -28,7 +28,30 @@ void main() {
       }
       for (final e in Content.exams) {
         for (final s in e.subjectIds) {
-          expect(Content.subjects.any((x) => x.id == s), isTrue);
+          // Yazımı süren dersler (kolluk, askeri...) içerik gelene kadar atlanır.
+          expect(Content.subjects.any((x) => x.id == s) || Content.pendingSubjectIds.contains(s), isTrue, reason: '${e.id}: $s');
+        }
+        expect(() => Content.subjectsOf(e.id), returnsNormally);
+      }
+    });
+
+    test('sınav kataloğu: kimlikler benzersiz, gruplar tanımlı', () {
+      final ids = Content.exams.map((e) => e.id).toList();
+      expect(ids.toSet().length, ids.length);
+      for (final e in Content.exams) {
+        expect(Content.groups, contains(e.group), reason: e.id);
+      }
+      final sec = Content.exams.where((e) => e.group == 'Güvenlik').toList();
+      expect(sec.length, greaterThanOrEqualTo(15));
+      for (final e in sec) {
+        expect(e.prep, isTrue);
+        expect(e.hasContent, isTrue);
+        expect(Content.subjectsOf(e.id), isNotEmpty, reason: e.id);
+      }
+      // İçeriği henüz gelmemiş ders kimliği çökmez, atlanır.
+      for (final e in sec) {
+        for (final s in Content.subjectsOf(e.id)) {
+          expect(e.subjectIds, contains(s.id));
         }
       }
     });

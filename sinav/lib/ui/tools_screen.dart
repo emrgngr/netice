@@ -13,6 +13,7 @@ import 'quiz_screen.dart';
 import 'score_screen.dart';
 import 'splash_screen.dart';
 import 'scope.dart';
+import 'security_screen.dart';
 import 'share_card.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -61,6 +62,7 @@ class ToolsScreen extends StatelessWidget {
     final lang = Vocab.forExam(p.activeExam);
     final items = <(IconData, String, String, VoidCallback)>[
       (Icons.diversity_3_rounded, tr('Topluluk'), tr('Lig, Türkiye geneli deneme, gruplar'), () => push(const CommunityScreen())),
+      (Icons.shield_outlined, tr('Güvenlik ve Askerî'), tr('Fiziki yeterlilik, mülakat, nöbet modu, terfi takvimi'), () => push(const SecurityScreen())),
       (Icons.slow_motion_video_rounded, tr('Kısa anlatımlar'), tr('60 saniyede "Sınavda çıkar" kartları'), () => push(const ShortLessonsScreen())),
       (Icons.map_outlined, tr('Kadro ve tercih rehberi'), tr('Tercih adımları, il il tercih listem'), () => push(const PreferenceGuideScreen())),
       (Icons.document_scanner_outlined, tr('Fotoğraftan soru'), tr('Çözemediğin soruyu çek, adım adım öğren'), () => push(const PhotoSolveScreen())),

@@ -84,7 +84,7 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'denetle'
     subjects = load_src()
     texts = existing_texts(subjects)
-    files = sys.argv[2:] if cmd == 'denetle' and len(sys.argv) > 2 else sorted(glob.glob(os.path.join(EK, '*.json')))
+    files = sys.argv[2:] if len(sys.argv) > 2 else sorted(glob.glob(os.path.join(EK, '*.json')))
     total, bad = 0, False
     for f in files:
         errs, n = check(f, subjects, texts)
@@ -97,13 +97,17 @@ def main():
         sys.exit(1)
     if cmd == 'birlestir':
         idx = topic_index(subjects)
+        changed = set()
         for f in files:
             for tid, body in json.load(open(f, encoding='utf-8')).items():
-                _, t = idx[tid]
+                p, t = idx[tid]
+                changed.add(p)
                 t.setdefault('questions', []).extend(body.get('questions', []))
                 t.setdefault('haps', []).extend(body.get('haps', []))
             os.remove(f)
         for p, d in subjects.items():
+            if p not in changed:
+                continue
             json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print('birleştirildi')
 

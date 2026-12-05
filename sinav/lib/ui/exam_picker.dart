@@ -99,7 +99,7 @@ class _PickerSheet extends StatelessWidget {
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                         Text(e.name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
                         const SizedBox(height: 2),
-                        Text(tr('{0} · {1} soru · {2} dk', [e.detail, e.questionCount, e.minutes]), style: TextStyle(fontSize: 12.5, color: c.sub)),
+                        Text(e.prep ? tr('{0} · deneme: {1} soru · {2} dk', [e.detail, e.questionCount, e.minutes]) : tr('{0} · {1} soru · {2} dk', [e.detail, e.questionCount, e.minutes]), style: TextStyle(fontSize: 12.5, color: c.sub)),
                         if (!e.hasContent) ...[const SizedBox(height: 6), Pill(tr('İçerik yakında'), bg: c.line, fg: c.sub)],
                       ]),
                     ),

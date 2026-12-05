@@ -34,11 +34,11 @@ class Content {
     Exam(id: 'yds_ermenice', name: 'YDS Ermenice', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
     Exam(id: 'yds_gurcuce', name: 'YDS Gürcüce', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
     Exam(id: 'yds_hollandaca', name: 'YDS Hollandaca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
-    Exam(id: 'yds_japonca', name: 'YDS Japonca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_japonca', name: 'YDS Japonca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4, subjectIds: ['japonca']),
     Exam(id: 'yds_korece', name: 'YDS Korece', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
     Exam(id: 'yds_lehce', name: 'YDS Lehçe', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
     Exam(id: 'yds_macarca', name: 'YDS Macarca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
-    Exam(id: 'yds_portekizce', name: 'YDS Portekizce', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
+    Exam(id: 'yds_portekizce', name: 'YDS Portekizce', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4, subjectIds: ['portekizce']),
     Exam(id: 'yds_rumence', name: 'YDS Rumence', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
     Exam(id: 'yds_sirpca', name: 'YDS Sırpça', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
     Exam(id: 'yds_ukraynaca', name: 'YDS Ukraynaca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
@@ -47,28 +47,57 @@ class Content {
     Exam(id: 'yds_bulgarca', name: 'YDS Bulgarca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4),
     Exam(id: 'ales', name: 'ALES', group: 'Lisansüstü', detail: 'Sayısal + Sözel', questionCount: 100, minutes: 150, usualMonth: 5, subjectIds: ['matematik', 'turkce']),
     Exam(id: 'dgs', name: 'DGS', group: 'Lisansüstü', detail: 'Sayısal + Sözel', questionCount: 100, minutes: 150, usualMonth: 7, subjectIds: ['matematik', 'turkce']),
-    Exam(id: 'yks_tyt', name: 'YKS TYT', group: 'Üniversite', detail: 'Temel Yeterlilik Testi', questionCount: 120, minutes: 165, usualMonth: 6, subjectIds: ['turkce', 'matematik', 'tarih', 'cografya']),
-    Exam(id: 'yks_ayt', name: 'YKS AYT', group: 'Üniversite', detail: 'Alan Yeterlilik Testleri', questionCount: 160, minutes: 180, usualMonth: 6),
+    Exam(id: 'yks_tyt', name: 'YKS TYT', group: 'Üniversite', detail: 'Temel Yeterlilik Testi', questionCount: 120, minutes: 165, usualMonth: 6, subjectIds: ['turkce', 'matematik', 'tarih', 'cografya', 'fizik', 'kimya', 'biyoloji', 'din']),
+    Exam(id: 'yks_ayt', name: 'YKS AYT', group: 'Üniversite', detail: 'Alan Yeterlilik Testleri', questionCount: 160, minutes: 180, usualMonth: 6, subjectIds: ['matematik', 'edebiyat', 'tarih', 'cografya', 'fizik', 'kimya', 'biyoloji']),
     Exam(id: 'yks_ydt', name: 'YKS YDT', group: 'Üniversite', detail: 'Yabancı Dil Testi', questionCount: 80, minutes: 120, usualMonth: 6, subjectIds: _yds),
-    Exam(id: 'lgs', name: 'LGS', group: 'Lise', detail: '8. sınıf merkezi sınav', questionCount: 90, minutes: 155, usualMonth: 6),
+    Exam(id: 'lgs', name: 'LGS', group: 'Lise', detail: '8. sınıf merkezi sınav', questionCount: 90, minutes: 155, usualMonth: 6, subjectIds: ['turkce', 'matematik', 'fen', 'inkilap', 'din', 'grammar', 'vocabulary']),
     Exam(id: 'ehliyet', name: 'Ehliyet (e-sınav)', group: 'Sürücü', detail: 'Trafik, motor, ilk yardım, adap', questionCount: 50, minutes: 45, usualMonth: 0, subjectIds: ['trafik', 'ilkyardim', 'motor', 'trafik_adabi']),
-    Exam(id: 'tus', name: 'TUS', group: 'Sağlık', detail: 'Temel + Klinik Tıp Bilimleri', questionCount: 200, minutes: 300, usualMonth: 3),
-    Exam(id: 'dus', name: 'DUS', group: 'Sağlık', detail: 'Diş hekimliği uzmanlık', questionCount: 120, minutes: 150, usualMonth: 4),
-    Exam(id: 'kpss_oabt', name: 'KPSS ÖABT', group: 'Kamu', detail: 'Öğretmenlik alan bilgisi', questionCount: 75, minutes: 150, usualMonth: 7),
-    Exam(id: 'kpss_a', name: 'KPSS A Grubu', group: 'Kamu', detail: 'Hukuk, iktisat, işletme...', questionCount: 80, minutes: 120, usualMonth: 7),
-    Exam(id: 'hmgs', name: 'HMGS', group: 'Kamu', detail: 'Hâkimlik ve savcılık ön sınavı', questionCount: 120, minutes: 150, usualMonth: 4),
+    Exam(id: 'tus', name: 'TUS', group: 'Sağlık', detail: 'Temel + Klinik Tıp Bilimleri', questionCount: 200, minutes: 300, usualMonth: 3, subjectIds: ['tip_temel', 'biyoloji']),
+    Exam(id: 'dus', name: 'DUS', group: 'Sağlık', detail: 'Diş hekimliği uzmanlık', questionCount: 120, minutes: 150, usualMonth: 4, subjectIds: ['tip_temel', 'biyoloji']),
+    Exam(id: 'kpss_oabt', name: 'KPSS ÖABT', group: 'Kamu', detail: 'Öğretmenlik alan bilgisi', questionCount: 75, minutes: 150, usualMonth: 7, subjectIds: ['edebiyat', 'tarih', 'cografya', 'matematik', 'fizik', 'kimya', 'biyoloji']),
+    Exam(id: 'kpss_a', name: 'KPSS A Grubu', group: 'Kamu', detail: 'Hukuk, iktisat, işletme...', questionCount: 80, minutes: 120, usualMonth: 7, subjectIds: ['hukuk', 'vatandaslik', 'turkce', 'matematik', 'tarih', 'cografya']),
+    Exam(id: 'hmgs', name: 'HMGS', group: 'Kamu', detail: 'Hâkimlik ve savcılık ön sınavı', questionCount: 120, minutes: 150, usualMonth: 4, subjectIds: ['hukuk', 'vatandaslik', 'turkce', 'matematik', 'tarih', 'cografya']),
     Exam(id: 'ekpss', name: 'EKPSS', group: 'Kamu', detail: 'Engelli kamu personeli seçme', questionCount: 120, minutes: 130, usualMonth: 4, subjectIds: _kpss),
+
+    // Güvenlik ve askerî sınavlar (adaylar, görevdeki personel, emekliler).
+    // Bunlar hazırlık girişleridir: resmî soru sayısı, süre ve tarih kurumların
+    // güncel kılavuzunda ilan edilir ve burada verilmez. questionCount/minutes
+    // uygulamadaki karma deneme boyutudur (50 soru / 60 dk, 40 soru / 45 dk);
+    // usualMonth 0: tarihi kullanıcı girer (girmezse 30 günlük tahmini geri sayım).
+    // Yeni girişleri listenin SONUNA ekleyin: düello kodu sınavın sırasını kullanır.
+    Exam(id: 'guv_polis_akademisi', name: 'Polis Akademisi girişi', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'kolluk', 'mulakat']),
+    Exam(id: 'guv_polis_okullari', name: 'Polis okulları (polis memurluğu)', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'kolluk', 'mulakat']),
+    Exam(id: 'guv_komiser_terfi', name: 'Komiser yardımcılığı ve rütbe terfi', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['kolluk', 'vatandaslik', 'turkce', 'mulakat']),
+    Exam(id: 'guv_ozel_harekat', name: 'Özel harekât', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['kolluk', 'ilkyardim', 'vatandaslik', 'mulakat']),
+    Exam(id: 'guv_bekci', name: 'Çarşı ve mahalle bekçisi', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['kolluk', 'vatandaslik', 'ilkyardim', 'mulakat']),
+    Exam(id: 'guv_jsga', name: 'Jandarma ve Sahil Güvenlik Akademisi', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'kolluk', 'askeri', 'mulakat']),
+    Exam(id: 'guv_jandarma_astsubay', name: 'Jandarma / Sahil Güvenlik astsubay ve uzman erbaş', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'askeri', 'kolluk', 'mulakat']),
+    Exam(id: 'guv_msu', name: 'MSÜ askerî öğrenci', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['turkce', 'matematik', 'fen', 'tarih', 'cografya', 'inkilap', 'askeri', 'mulakat']),
+    Exam(id: 'guv_amyo', name: 'Astsubay meslek yüksekokulları', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['turkce', 'matematik', 'fen', 'tarih', 'cografya', 'inkilap', 'askeri', 'mulakat']),
+    Exam(id: 'guv_uzman_cavus', name: 'Uzman çavuş / sözleşmeli er', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['turkce', 'matematik', 'inkilap', 'askeri', 'ilkyardim', 'mulakat']),
+    Exam(id: 'guv_tsk_terfi', name: 'TSK terfi ve kurs sınavları', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['askeri', 'inkilap', 'vatandaslik', ..._yds]),
+    Exam(id: 'guv_korucu', name: 'Güvenlik korucusu', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['askeri', 'vatandaslik', 'ilkyardim', 'mulakat']),
+    Exam(id: 'guv_gumruk', name: 'Gümrük muhafaza memurluğu', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'kolluk', 'mulakat']),
+    Exam(id: 'guv_infaz', name: 'İnfaz ve koruma memurluğu', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'kolluk', 'mulakat']),
+    Exam(id: 'guv_ozel_guvenlik', name: 'Özel güvenlik (ÖGG)', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['kolluk', 'ilkyardim', 'vatandaslik']),
+    Exam(id: 'guv_itfaiye', name: 'İtfaiye eri', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['turkce', 'matematik', 'ilkyardim', 'trafik', 'mulakat']),
+    Exam(id: 'guv_misyon', name: 'Misyon koruma ve yurt dışı görev (BM/NATO)', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['misyon', ..._yds, 'arapca', 'fransizca', 'rusca', 'ilkyardim', 'mulakat']),
   ];
 
-  static const groups = ['Kamu', 'Dil', 'Lisansüstü', 'Üniversite', 'Lise', 'Sürücü', 'Sağlık'];
+  static const groups = ['Kamu', 'Dil', 'Lisansüstü', 'Üniversite', 'Lise', 'Sürücü', 'Sağlık', 'Güvenlik'];
+
+  /// Yazımı süren dersler: katalogda geçebilir, içerik gelene kadar atlanır.
+  static const pendingSubjectIds = {'askeri', 'mulakat', 'hukuk', 'edebiyat', 'fizik', 'kimya', 'biyoloji', 'tip_temel', 'japonca', 'portekizce'};
 
   static const _kpss = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik'];
   static const _yds = ['grammar', 'vocabulary', 'reading'];
 
   static Exam exam(String id) => exams.firstWhere((e) => e.id == id, orElse: () => exams.first);
 
-  static List<Subject> subjectsOf(String examId) =>
-      exam(examId).subjectIds.map((s) => subjects.firstWhere((x) => x.id == s)).toList();
+  /// Sınavın dersleri. Henüz içeriği gelmemiş ders kimlikleri sessizce atlanır.
+  static List<Subject> subjectsOf(String examId) => [
+        for (final id in exam(examId).subjectIds) ...subjects.where((x) => x.id == id).take(1),
+      ];
 
   static Subject? subjectOfTopic(String topicId) {
     for (final s in subjects) {

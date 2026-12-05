@@ -1,0 +1,4282 @@
+{
+ "id": "fen",
+ "name": "Fen Bilimleri",
+ "color": "0xFF16A34A",
+ "topics": [
+  {
+   "id": "fen_mevsimler",
+   "title": "Mevsimler ve İklim",
+   "minutes": 6,
+   "summary": [
+    [
+     "Dünya'nın hareketleri",
+     "Dünya kendi ekseni etrafında batıdan doğuya yaklaşık 24 saatte bir tur döner; bu dönme hareketi gece ile gündüzü oluşturur. Güneş etrafındaki dolanma hareketi ise yaklaşık 365 gün 6 saat sürer. Dolanma sırasında Dünya'nın ekseni hep aynı yöne eğik kalır."
+    ],
+    [
+     "Eksen eğikliği ve mevsimler",
+     "Dünya'nın dönme ekseni, yörünge düzlemine dik doğrultuyla yaklaşık 23° 27' açı yapar. Eksen eğikliği ve Güneş etrafında dolanma birlikte, yıl boyunca güneş ışınlarının bir yere geliş açısını ve gündüz süresini değiştirir; mevsimler bu yüzden oluşur. Eksen eğik olmasaydı mevsimler belirgin şekilde oluşmazdı."
+    ],
+    [
+     "Geliş açısı ve enerji",
+     "Güneş ışınları bir yere ne kadar dik gelirse birim yüzeye düşen enerji o kadar artar ve o yer daha çok ısınır. Eğik gelen ışınlar daha geniş bir alana yayılır, birim yüzeye düşen enerji azalır. Işınlar dikleştikçe cisimlerin gölge boyu kısalır."
+    ],
+    [
+     "Uzaklık mevsim nedeni değildir",
+     "Dünya'nın yörüngesi elipse çok yakındır; Dünya Güneş'e ocak ayının başında en yakın, temmuz ayının başında en uzak konumdadır. Kuzey Yarım Küre'de ocakta kış yaşanması, mevsimlerin Güneş'e uzaklıktan kaynaklanmadığını gösterir. İki yarım kürede aynı anda zıt mevsimler yaşanır."
+    ],
+    [
+     "21 Haziran ve 21 Aralık",
+     "21 Haziran'da güneş ışınları öğle vakti Yengeç Dönencesi'ne dik gelir: Kuzey Yarım Küre'de yaz başlar, en uzun gündüz yaşanır; Güney Yarım Küre'de kış başlar, en uzun gece yaşanır. 21 Aralık'ta ışınlar Oğlak Dönencesi'ne dik gelir ve durum tersine döner: Kuzey Yarım Küre'de en uzun gece yaşanır, kış başlar."
+    ],
+    [
+     "21 Mart ve 23 Eylül (ekinokslar)",
+     "Bu tarihlerde güneş ışınları öğle vakti Ekvator'a dik gelir; Dünya'nın her yerinde gece ve gündüz süresi eşittir. 21 Mart'ta Kuzey Yarım Küre'de ilkbahar, Güney Yarım Küre'de sonbahar başlar; 23 Eylül'de Kuzey Yarım Küre'de sonbahar, Güney Yarım Küre'de ilkbahar başlar. Ekvator'da yıl boyunca gece ve gündüz yaklaşık eşittir."
+    ],
+    [
+     "Hava olayları ve iklim",
+     "Hava olayları; sıcaklık, nem, basınç, rüzgâr ve yağış gibi kısa süreli ve dar alanda görülen atmosfer olaylarıdır; bunları meteoroloji bilimi ve meteorologlar inceler. İklim ise geniş bir bölgede uzun yıllar (yaklaşık 30-35 yıl) gözlenen hava olaylarının ortalamasıdır; iklimi klimatoloji bilimi ve klimatologlar inceler. Hava durumu tahmini birkaç günlüktür, iklim ise kolay kolay değişmez."
+    ],
+    [
+     "Rüzgârın oluşumu",
+     "Yerin farklı ısınması sıcaklık farkı, sıcaklık farkı da basınç farkı oluşturur. Isınan hava genleşip yükselir ve alçak basınç alanı oluşur; soğuyan hava alçalır ve yüksek basınç alanı oluşur. Hava yüksek basınç alanından alçak basınç alanına doğru hareket eder; bu yatay hava hareketine rüzgâr denir. Basınç farkı arttıkça rüzgârın hızı artar."
+    ],
+    [
+     "Kara ve deniz meltemi",
+     "Kara, denize göre gündüz daha çabuk ısınır, gece daha çabuk soğur. Gündüz denizden karaya deniz meltemi, gece karadan denize kara meltemi eser. Alçak basınç alanlarında yükselen nemli hava soğuyarak bulut ve yağış oluşturur; yüksek basınç alanlarında hava genellikle açık ve kurudur."
+    ],
+    [
+     "İklim değişikliği",
+     "Fosil yakıtların yakılması ve ormanların yok edilmesi atmosferdeki karbondioksit gibi sera gazlarını artırır. Sera etkisinin güçlenmesi küresel ısınmaya; küresel ısınma da buzulların erimesine, deniz seviyesinin yükselmesine, kuraklık ve aşırı hava olaylarına yol açar. Yenilenebilir enerji kullanımı ve ağaçlandırma iklim değişikliğiyle mücadelede önemlidir."
+    ]
+   ],
+   "mustKnow": [
+    "Mevsimlerin nedeni: eksen eğikliği + Güneş etrafında dolanma (Güneş'e uzaklık değil).",
+    "Eksen eğikliği yaklaşık 23° 27'; dönme gece-gündüzü, dolanma mevsimleri oluşturur.",
+    "21 Haziran: Yengeç Dönencesi'ne dik ışın, Kuzey Yarım Küre'de en uzun gündüz ve yaz başlangıcı.",
+    "21 Aralık: Oğlak Dönencesi'ne dik ışın, Kuzey Yarım Küre'de en uzun gece ve kış başlangıcı.",
+    "21 Mart ve 23 Eylül: Ekvator'a dik ışın, tüm Dünya'da gece-gündüz eşit.",
+    "Işın dikleştikçe birim yüzeye düşen enerji artar, gölge boyu kısalır.",
+    "Hava olayları kısa süreli/dar alan (meteoroloji); iklim uzun süreli/geniş alan (klimatoloji).",
+    "Rüzgâr yüksek basınçtan alçak basınca eser; sıcak hava yükselir, alçak basınç oluşturur."
+   ],
+   "haps": [
+    {
+     "f": "Mevsimlerin oluşmasının iki nedeni nedir?",
+     "b": "Dünya'nın eksen eğikliği ve Güneş etrafında dolanması.",
+     "hot": true
+    },
+    {
+     "f": "21 Haziran'da güneş ışınları nereye dik gelir?",
+     "b": "Yengeç Dönencesi'ne; Kuzey Yarım Küre'de en uzun gündüz yaşanır.",
+     "hot": true
+    },
+    {
+     "f": "Tüm Dünya'da gece ve gündüzün eşit olduğu tarihler hangileridir?",
+     "b": "21 Mart ve 23 Eylül (ışınlar Ekvator'a dik)."
+    },
+    {
+     "f": "İklimi inceleyen bilim dalı ve uzmanı nedir?",
+     "b": "Klimatoloji; klimatolog. Hava olaylarını ise meteoroloji (meteorolog) inceler.",
+     "hot": true
+    },
+    {
+     "f": "Rüzgâr hangi yönde eser?",
+     "b": "Yüksek basınç alanından alçak basınç alanına doğru."
+    },
+    {
+     "f": "Güneş ışınları dikleştikçe gölge boyu nasıl değişir?",
+     "b": "Kısalır; birim yüzeye düşen enerji artar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Dünya'da mevsimlerin oluşmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Güneş'in yıl içinde farklı miktarda ışık yayması",
+      "Dünya'nın Güneş'e olan uzaklığının değişmesi",
+      "Dünya'nın eksen eğikliği ile Güneş etrafında dolanması",
+      "Ay'ın Dünya etrafında dolanması",
+      "Dünya'nın kendi ekseni etrafında dönmesi"
+     ],
+     "a": 2,
+     "e": "Eksen eğikliği ve dolanma hareketi birlikte, ışınların geliş açısını ve gündüz süresini yıl boyunca değiştirerek mevsimleri oluşturur.",
+     "l": 1
+    },
+    {
+     "q": "Dünya'nın kendi ekseni etrafında dönmesinin doğrudan sonucu aşağıdakilerden hangisidir?",
+     "o": [
+      "Gündüz sürelerinin yıl içinde değişmesi",
+      "Dönencelerin yer değiştirmesi",
+      "Mevsimlerin oluşması",
+      "Gece ve gündüzün birbirini izlemesi",
+      "Ekinoks tarihlerinin oluşması"
+     ],
+     "a": 3,
+     "e": "Dönme hareketi sonucunda Dünya'nın Güneş'e bakan yarısı aydınlık, diğer yarısı karanlık olur; böylece gece ve gündüz birbirini izler.",
+     "l": 1
+    },
+    {
+     "q": "Dünya'nın dönme ekseninin yörünge düzlemine dik doğrultuyla yaptığı açı yaklaşık kaç derecedir?",
+     "o": [
+      "90°",
+      "12°",
+      "45°",
+      "66° 33'",
+      "23° 27'"
+     ],
+     "a": 4,
+     "e": "Dünya'nın ekseni yaklaşık 23° 27' eğiktir; bu eğiklik mevsimlerin oluşmasında rol oynar.",
+     "l": 1
+    },
+    {
+     "q": "21 Haziran'da öğle vakti güneş ışınları aşağıdakilerden hangisine dik açıyla gelir?",
+     "o": [
+      "Yengeç Dönencesi",
+      "Güney Kutup Noktası",
+      "Kuzey Kutup Dairesi",
+      "Ekvator",
+      "Oğlak Dönencesi"
+     ],
+     "a": 0,
+     "e": "21 Haziran'da güneş ışınları Yengeç Dönencesi'ne dik gelir ve Kuzey Yarım Küre'de yaz başlar.",
+     "l": 1
+    },
+    {
+     "q": "Kuzey Yarım Küre'de yılın en uzun gecesi hangi tarihte yaşanır?",
+     "o": [
+      "3 Ocak",
+      "21 Aralık",
+      "21 Haziran",
+      "21 Mart",
+      "23 Eylül"
+     ],
+     "a": 1,
+     "e": "21 Aralık'ta ışınlar Oğlak Dönencesi'ne dik gelir; Kuzey Yarım Küre'de en uzun gece yaşanır ve kış başlar.",
+     "l": 1
+    },
+    {
+     "q": "Dünya'nın her yerinde gece ve gündüz sürelerinin eşit olduğu tarihlerden biri aşağıdakilerden hangisidir?",
+     "o": [
+      "21 Haziran",
+      "1 Ocak",
+      "21 Aralık",
+      "23 Eylül",
+      "4 Temmuz"
+     ],
+     "a": 3,
+     "e": "21 Mart ve 23 Eylül'de ışınlar Ekvator'a dik gelir; aydınlanma çizgisi kutuplardan geçtiği için her yerde gece ve gündüz eşittir.",
+     "l": 1
+    },
+    {
+     "q": "İklimi inceleyen bilim dalı aşağıdakilerden hangisidir?",
+     "o": [
+      "Klimatoloji",
+      "Meteoroloji",
+      "Jeoloji",
+      "Astronomi",
+      "Ekoloji"
+     ],
+     "a": 0,
+     "e": "İklimi klimatoloji inceler; bu alanda çalışan uzmana klimatolog denir.",
+     "l": 1
+    },
+    {
+     "q": "Rüzgârın esme yönü için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yalnızca denizden karaya doğru eser.",
+      "Basınçları eşit olan iki alan arasında en hızlı eser.",
+      "Her zaman kuzeyden güneye doğru eser.",
+      "Alçak basınç alanından yüksek basınç alanına doğru eser.",
+      "Yüksek basınç alanından alçak basınç alanına doğru eser."
+     ],
+     "a": 4,
+     "e": "Hava, basıncın yüksek olduğu yerden basıncın alçak olduğu yere doğru hareket eder; bu hareket rüzgârdır.",
+     "l": 1
+    },
+    {
+     "q": "21 Mart tarihinde Güney Yarım Küre'de hangi mevsim başlar?",
+     "o": [
+      "Hiçbir mevsim başlamaz",
+      "Sonbahar",
+      "İlkbahar",
+      "Yaz",
+      "Kış"
+     ],
+     "a": 1,
+     "e": "İki yarım kürede zıt mevsimler yaşanır; 21 Mart'ta Kuzey Yarım Küre'de ilkbahar, Güney Yarım Küre'de sonbahar başlar.",
+     "l": 1
+    },
+    {
+     "q": "Hava olaylarını inceleyen ve hava tahmini yapan uzmana ne ad verilir?",
+     "o": [
+      "Klimatolog",
+      "Jeolog",
+      "Meteorolog",
+      "Astronom",
+      "Sismolog"
+     ],
+     "a": 2,
+     "e": "Kısa süreli hava olaylarını meteoroloji bilimi inceler; bu bilimle uğraşan uzman meteorologdur.",
+     "l": 1
+    },
+    {
+     "q": "Güneş ışınları bir bölgeye daha dik açıyla geldiğinde aşağıdakilerden hangisi gerçekleşir?",
+     "o": [
+      "Birim yüzeye düşen enerji miktarı artar.",
+      "Cisimlerin gölge boyu uzar.",
+      "Bölgenin sıcaklığı azalır.",
+      "Birim yüzeye düşen enerji azalır.",
+      "Işınlar daha geniş bir alana yayılır."
+     ],
+     "a": 0,
+     "e": "Dik gelen ışınlar dar bir alanda toplanır; birim yüzeye düşen enerji artar, gölge kısalır ve sıcaklık yükselir.",
+     "l": 2
+    },
+    {
+     "q": "Dünya, Güneş'e ocak ayı başında en yakın konumdayken Kuzey Yarım Küre'de kış mevsimi yaşanır. Bu bilgi aşağıdaki yargılardan hangisini destekler?",
+     "o": [
+      "Dünya'nın yörüngesi tam bir çemberdir.",
+      "Dünya'nın ekseni eğik değildir.",
+      "Mevsimlerin oluşmasında Güneş'e uzaklık belirleyici değildir.",
+      "Güneş'e yaklaşıldıkça sıcaklık her zaman artar.",
+      "Kış mevsimi Güneş'e yakınlıktan kaynaklanır."
+     ],
+     "a": 2,
+     "e": "Güneş'e en yakın olunan dönemde Kuzey Yarım Küre'nin kış yaşaması, mevsimlerin nedeninin uzaklık değil eksen eğikliği olduğunu gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Dünya'nın ekseni eğik olmasaydı aşağıdakilerden hangisi gerçekleşirdi?",
+     "o": [
+      "Gece ve gündüz oluşmazdı.",
+      "Ekvator en soğuk bölge olurdu.",
+      "Dünya Güneş etrafında dolanamazdı.",
+      "Mevsimler belirgin şekilde oluşmazdı.",
+      "Bir yıl 365 günden kısa olurdu."
+     ],
+     "a": 3,
+     "e": "Eksen eğik olmasaydı ışınlar yıl boyu hep Ekvator'a dik gelir, gündüz süreleri değişmez ve belirgin mevsimler oluşmazdı; dönme devam ettiği için gece-gündüz yine olurdu.",
+     "l": 2
+    },
+    {
+     "q": "21 Haziran tarihinde aşağıdaki şehirlerden hangisinde gündüz süresi en uzundur?",
+     "o": [
+      "Ekvator üzerindeki bir şehir",
+      "Kuzey Yarım Küre'de, Ekvator'dan en uzak olan şehir",
+      "Oğlak Dönencesi üzerindeki bir şehir",
+      "Güney Yarım Küre'de, Ekvator'dan en uzak olan şehir",
+      "Bütün şehirlerde gündüz süresi eşittir."
+     ],
+     "a": 1,
+     "e": "21 Haziran'da Kuzey Yarım Küre'de gündüzler gecelerden uzundur ve kutba doğru gidildikçe gündüz süresi uzar.",
+     "l": 2
+    },
+    {
+     "q": "Kuzey Yarım Küre'de bulunan bir şehirde aynı çubuğun öğle vakti gölge boyu yıl içinde ölçülüyor. Gölge boyunun en kısa olduğu tarih hangisidir?",
+     "o": [
+      "3 Ocak",
+      "23 Eylül",
+      "21 Mart",
+      "21 Aralık",
+      "21 Haziran"
+     ],
+     "a": 4,
+     "e": "Kuzey Yarım Küre'de güneş ışınları öğle vakti en dik açıyla 21 Haziran'da gelir; ışın dikleştikçe gölge kısalır.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'de 21 Aralık tarihinde aşağıdakilerden hangisi gözlenir?",
+     "o": [
+      "Yılın en kısa gecesi yaşanır.",
+      "Yılın en kısa gündüzü yaşanır.",
+      "Yaz mevsimi başlar.",
+      "Gece ve gündüz süreleri eşittir.",
+      "Güneş ışınları öğle vakti yılın en dik açısıyla gelir."
+     ],
+     "a": 1,
+     "e": "Türkiye Kuzey Yarım Küre'dedir; 21 Aralık'ta burada en kısa gündüz, en uzun gece yaşanır ve kış başlar.",
+     "l": 2
+    },
+    {
+     "q": "Hava olayları ile iklim arasındaki fark aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Hava olaylarını klimatologlar, iklimi meteorologlar inceler.",
+      "Hava olayları geniş alanları, iklim dar alanları kapsar.",
+      "İklim günlük olarak değişir, hava olayları değişmez.",
+      "Hava olayları kısa sürede değişir, iklim uzun yılların ortalamasıdır.",
+      "İklim yalnızca sıcaklığa, hava olayları yalnızca yağışa bağlıdır."
+     ],
+     "a": 3,
+     "e": "Hava olayları dar alanda kısa süreli; iklim ise geniş alanda uzun yıllar boyunca gözlenen ortalama durumdur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi iklim ile ilgili bir ifadedir?",
+     "o": [
+      "Bugün öğleden sonra hava 32 °C olacak.",
+      "Bu sabah Erzurum'da sis vardı.",
+      "Yarın İzmir'de sağanak yağış bekleniyor.",
+      "Hafta sonu rüzgâr kuvvetli esecek.",
+      "Akdeniz kıyılarında yazlar sıcak ve kurak, kışlar ılık ve yağışlı geçer."
+     ],
+     "a": 4,
+     "e": "Uzun yıllar boyunca geniş bir bölgede görülen ortalama durumu anlatan ifade iklimle; günlük ve kısa süreli durumlar hava olaylarıyla ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi hava olaylarıyla ilgili bir ifadedir?",
+     "o": [
+      "Ankara'da yarın kar yağışı bekleniyor.",
+      "İç Anadolu'da yazlar sıcak ve kurak geçer.",
+      "Karadeniz kıyıları her mevsim yağışlıdır.",
+      "Kutuplarda yıl boyu soğuk bir iklim hâkimdir.",
+      "Ekvator çevresinde yıl boyu sıcak ve yağışlı bir iklim görülür."
+     ],
+     "a": 0,
+     "e": "Kısa süreli ve dar alanda görülen bir durumu (yarınki kar yağışı) anlatan ifade hava olaylarıyla ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir bölgede hava ısınarak genleşir ve yükselirse o bölgede nasıl bir basınç alanı oluşur?",
+     "o": [
+      "Basınç hiç değişmez",
+      "Basınçsız bir alan",
+      "Alçak basınç alanı",
+      "Yüksek basınç alanı",
+      "Önce alçak sonra yüksek basınç alanı"
+     ],
+     "a": 2,
+     "e": "Isınan hava hafifleyip yükselir, yere yaptığı basınç azalır ve alçak basınç alanı oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Gündüz saatlerinde denizden karaya doğru esen rüzgârın nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Deniz üzerinde alçak basınç oluşması",
+      "Kara üzerinde havanın alçalması",
+      "Denizin karadan daha çabuk ısınması",
+      "Gece karanın daha çabuk soğuması",
+      "Karanın denizden daha çabuk ısınması"
+     ],
+     "a": 4,
+     "e": "Gündüz kara daha çabuk ısınır, üzerinde alçak basınç oluşur; deniz üzerindeki yüksek basınçlı hava karaya doğru eser (deniz meltemi).",
+     "l": 2
+    },
+    {
+     "q": "Alçak basınç alanlarında genellikle hangi hava koşulları görülür?",
+     "o": [
+      "Bulutlu ve yağışlı hava",
+      "Rüzgârsız ve sisli hava",
+      "Her zaman kar yağışı",
+      "Açık ve kuru hava",
+      "Çok soğuk ve açık hava"
+     ],
+     "a": 0,
+     "e": "Alçak basınç alanında yükselen hava soğur, içindeki nem yoğuşur; bu nedenle bulut ve yağış oluşur.",
+     "l": 2
+    },
+    {
+     "q": "23 Eylül'den 21 Aralık'a kadar geçen sürede Kuzey Yarım Küre'de gündüz süreleri nasıl değişir?",
+     "o": [
+      "Önce kısalır sonra uzar.",
+      "Giderek kısalır.",
+      "Giderek uzar.",
+      "Hiç değişmez.",
+      "Önce uzar sonra kısalır."
+     ],
+     "a": 1,
+     "e": "23 Eylül'de gece ve gündüz eşittir; 21 Aralık'a kadar Kuzey Yarım Küre'de gündüzler giderek kısalır, en kısa gündüz 21 Aralık'tadır.",
+     "l": 2
+    },
+    {
+     "q": "21 Haziran tarihinde Kuzey Kutup Noktası'nda nasıl bir durum yaşanır?",
+     "o": [
+      "Gece ve gündüz 12'şer saattir.",
+      "Güneş ışınları dik açıyla gelir.",
+      "Yılın en soğuk günü yaşanır.",
+      "24 saat boyunca gündüz yaşanır.",
+      "24 saat boyunca gece yaşanır."
+     ],
+     "a": 3,
+     "e": "21 Haziran'da Kuzey Yarım Küre Güneş'e doğru eğik olduğu için Kuzey Kutup Noktası gün boyu aydınlıkta kalır.",
+     "l": 2
+    },
+    {
+     "q": "Güney Yarım Küre'deki bir ülkede yaz mevsiminin başladığı tarih hangisidir?",
+     "o": [
+      "21 Haziran",
+      "23 Eylül",
+      "21 Aralık",
+      "1 Haziran",
+      "21 Mart"
+     ],
+     "a": 2,
+     "e": "21 Aralık'ta ışınlar Oğlak Dönencesi'ne dik gelir; Güney Yarım Küre'de yaz, Kuzey Yarım Küre'de kış başlar.",
+     "l": 2
+    },
+    {
+     "q": "Atmosferdeki sera gazlarının artmasıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Aşırı hava olaylarının sıklaşmasıyla ilişkilidir.",
+      "Küresel ısınmaya yol açar.",
+      "Fosil yakıtların yakılmasıyla hızlanır.",
+      "Deniz seviyesinin yükselmesine katkı sağlar.",
+      "Buzulların kütlesinin artmasına neden olur."
+     ],
+     "a": 4,
+     "e": "Sera gazlarının artması sıcaklığı yükseltir; buzullar büyümez, aksine erir.",
+     "l": 2
+    },
+    {
+     "q": "Bir bölgenin iklim özelliklerinin belirlenmesi için hava olaylarının en az yaklaşık ne kadar süre gözlenmesi gerekir?",
+     "o": [
+      "1 hafta",
+      "1 yıl",
+      "5 yıl",
+      "30-35 yıl",
+      "1 ay"
+     ],
+     "a": 3,
+     "e": "İklim, uzun yıllar (yaklaşık 30-35 yıl) boyunca gözlenen hava olaylarının ortalamasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Dünya'nın eksen eğikliğinin sonuçlarıyla ilgili;\nI. Yıl içinde gündüz sürelerinin değişmesi\nII. Güneş ışınlarının bir yere geliş açısının yıl içinde değişmesi\nIII. Gece ve gündüzün oluşması\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Gece ve gündüz Dünya'nın dönmesiyle oluşur; eksen eğikliği ise geliş açısının ve gündüz sürelerinin yıl içinde değişmesine yol açar.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Kuzey Yarım Küre'deki bir şehirde 21 Haziran günü için;\nI. Gündüz süresi geceden uzundur.\nII. Öğle vakti gölge boyu yıl içindeki en kısa hâlindedir.\nIII. Yaz mevsimi başlar.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "21 Haziran'da Kuzey Yarım Küre'de en uzun gündüz yaşanır, ışınlar yılın en dik açısıyla gelir (gölge en kısa) ve yaz başlar.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Rüzgârın oluşumuyla ilgili;\nI. İki bölge arasındaki basınç farkı arttıkça rüzgârın hızı artar.\nII. Sıcaklık farkı basınç farkına yol açar.\nIII. Rüzgâr alçak basınçtan yüksek basınca doğru eser.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Sıcaklık farkı basınç farkı oluşturur, basınç farkı büyüdükçe rüzgâr hızlanır; ancak rüzgâr yüksek basınçtan alçak basınca doğru eser.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Bir öğrenci el fenerini masaya önce dik, sonra eğik tutarak ışığın oluşturduğu aydınlık alanı inceliyor. Eğik tuttuğunda aydınlık alanın büyüdüğünü, parlaklığın azaldığını gözlüyor. Bu etkinlik aşağıdakilerden hangisini modellemektedir?",
+     "o": [
+      "Gece ve gündüzün oluşmasını",
+      "Dünya'nın Güneş'e uzaklığının mevsimleri belirlemesini",
+      "Işınların geliş açısı küçüldükçe birim yüzeye düşen enerjinin azalmasını",
+      "Ay'ın evrelerinin oluşmasını",
+      "Dünya'nın Güneş etrafındaki yörüngesinin şeklini"
+     ],
+     "a": 2,
+     "e": "Eğik gelen ışık daha geniş alana yayılır ve birim alana düşen enerji azalır; bu durum mevsimlerdeki sıcaklık farkını modeller.",
+     "l": 3
+    },
+    {
+     "q": "Aynı gün öğle vakti Ankara (yaklaşık 40° kuzey) ile Sidney (yaklaşık 34° güney) arasında sıcaklık karşılaştırması yapılıyor. Ankara'da hava Sidney'den belirgin şekilde sıcaktır. Bu ölçüm hangi tarihte yapılmış olabilir?",
+     "o": [
+      "5 Ocak",
+      "15 Temmuz",
+      "15 Ocak",
+      "21 Aralık",
+      "10 Şubat"
+     ],
+     "a": 1,
+     "e": "Temmuz ayında Kuzey Yarım Küre'de yaz, Güney Yarım Küre'de kış yaşanır; bu yüzden Ankara Sidney'den sıcaktır.",
+     "l": 3
+    },
+    {
+     "q": "Bir yerde öğle vakti ölçülen gölge boyu 21 Mart'tan 21 Haziran'a kadar sürekli kısalıyor, 21 Haziran'dan sonra uzamaya başlıyor. Bu yer için aşağıdakilerden hangisi kesinlikle söylenebilir?",
+     "o": [
+      "Kuzey Yarım Küre'de bulunmaktadır.",
+      "Güney Yarım Küre'de bulunmaktadır.",
+      "Gece ve gündüz süreleri yıl boyu eşittir.",
+      "21 Haziran'da kış mevsimi başlar.",
+      "Ekvator üzerinde bulunmaktadır."
+     ],
+     "a": 0,
+     "e": "21 Haziran'a kadar ışınlar giderek dikleşiyor ve o tarihte en dik açıyla geliyorsa yer Kuzey Yarım Küre'dedir; 21 Haziran'da orada yaz başlar.",
+     "l": 3
+    },
+    {
+     "q": "Dünya'nın eksen eğikliği 23° 27' yerine daha fazla olsaydı aşağıdakilerden hangisi beklenirdi?",
+     "o": [
+      "Gece ile gündüz oluşmazdı.",
+      "Dünya'nın Güneş etrafında bir tur dolanma süresi kısalırdı.",
+      "Yaz ve kış mevsimleri arasındaki sıcaklık farkı artardı.",
+      "Mevsimler tamamen ortadan kalkardı.",
+      "Yaz ve kış arasındaki fark azalırdı."
+     ],
+     "a": 2,
+     "e": "Eğiklik arttıkça ışınların yıl içindeki geliş açısı ve gündüz süreleri daha çok değişir; mevsimler arası sıcaklık farkı büyür.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye'de bir öğrenci 'Yazın Güneş'e daha yakın olduğumuz için hava sıcak olur.' diyor. Bu düşüncenin yanlış olduğunu gösteren en güçlü kanıt aşağıdakilerden hangisidir?",
+     "o": [
+      "İlkbaharda gece ve gündüzün eşitlenmesi",
+      "Kışın gölgelerin uzun olması",
+      "Yazın gündüzlerin uzun olması",
+      "Güneş'in Dünya'dan çok büyük olması",
+      "Aynı anda Güney Yarım Küre'de kış yaşanması"
+     ],
+     "a": 4,
+     "e": "Uzaklık mevsimin nedeni olsaydı iki yarım kürede aynı mevsim yaşanırdı; aynı anda zıt mevsimler yaşanması bu düşünceyi çürütür.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki tarih aralıklarının hangisinde Kuzey Yarım Küre'de gündüz süresi geceden uzundur ve günler giderek kısalmaktadır?",
+     "o": [
+      "21 Haziran - 23 Eylül",
+      "23 Eylül - 21 Aralık",
+      "1 Ocak - 21 Mart",
+      "21 Mart - 21 Haziran",
+      "21 Aralık - 21 Mart"
+     ],
+     "a": 0,
+     "e": "21 Haziran'dan 23 Eylül'e kadar Kuzey Yarım Küre'de gündüzler hâlâ geceden uzundur ama her gün biraz kısalır; 23 Eylül'de eşitlenir.",
+     "l": 3
+    },
+    {
+     "q": "Kıyıdaki bir kasabada gece saatlerinde rüzgârın karadan denize doğru estiği gözleniyor. Bunun nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Kara üzerinde havanın ısınıp yükselmesi",
+      "Deniz üzerinde yüksek basınç oluşması",
+      "Gece kara ile deniz arasında sıcaklık farkı kalmaması",
+      "Karanın geceleyin denizden daha hızlı soğuyup üzerinde yüksek basınç oluşması",
+      "Denizin geceleyin karadan hızlı soğuması"
+     ],
+     "a": 3,
+     "e": "Gece kara hızlı soğur, üzerindeki hava alçalır ve yüksek basınç oluşur; deniz üzerinde ise görece alçak basınç vardır, bu yüzden kara meltemi eser.",
+     "l": 3
+    },
+    {
+     "q": "Güneş ışınlarının Ekvator'a dik geldiği 21 Mart tarihi için;\nI. Kuzey ve Güney Yarım Küre'de aynı anda ilkbahar başlar.\nII. Aydınlanma çizgisi kutup noktalarından geçer.\nIII. Ekvator'da öğle vakti dik duran bir çubuğun gölgesi oluşmaz.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "21 Mart'ta aydınlanma çizgisi kutuplardan geçer ve Ekvator'a dik gelen ışınlar öğle vakti gölge oluşturmaz; ancak Güney Yarım Küre'de ilkbahar değil sonbahar başlar.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "İklim değişikliğiyle mücadele için;\nI. Toplu taşıma ve bisiklet kullanımını artırmak\nII. Ormanları korumak ve ağaçlandırma yapmak\nIII. Elektrik üretiminde kömür yerine güneş ve rüzgârı tercih etmek\nuygulamalarından hangileri etkilidir?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Üç uygulama da atmosfere salınan sera gazlarını azaltır veya karbondioksitin atmosferden uzaklaştırılmasına katkı sağlar.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "21 Mart'tan başlayarak Kuzey Yarım Küre'de mevsimlerin başlangıç tarihleri sırasıyla hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "İlkbahar 21 Mart, yaz 21 Haziran, sonbahar 23 Eylül, kış 21 Aralık",
+      "İlkbahar 21 Mart, yaz 23 Eylül, sonbahar 21 Haziran, kış 21 Aralık",
+      "Sonbahar 21 Mart, kış 21 Haziran, ilkbahar 23 Eylül, yaz 21 Aralık",
+      "İlkbahar 21 Mart, yaz 21 Aralık, sonbahar 23 Eylül, kış 21 Haziran",
+      "Kış 21 Mart, ilkbahar 21 Haziran, yaz 23 Eylül, sonbahar 21 Aralık"
+     ],
+     "a": 0,
+     "e": "Kuzey Yarım Küre'de ilkbahar 21 Mart, yaz 21 Haziran, sonbahar 23 Eylül, kış 21 Aralık'ta başlar.",
+     "l": 2,
+     "sabit": true
+    }
+   ]
+  },
+  {
+   "id": "fen_dna_genetik",
+   "title": "DNA ve Genetik Kod",
+   "minutes": 8,
+   "summary": [
+    [
+     "DNA ve nükleotit",
+     "DNA, canlının kalıtsal özelliklerini taşıyan ve hücrenin yönetimini sağlayan moleküldür; hücrede çekirdekte bulunur. DNA'nın yapı birimi nükleotittir. Bir nükleotit; fosfat, deoksiriboz şekeri ve bir organik bazdan oluşur. Dört çeşit organik baz vardır: adenin (A), timin (T), guanin (G), sitozin (C)."
+    ],
+    [
+     "Çift sarmal yapı",
+     "DNA, birbirine sarılmış iki zincirden oluşan çift sarmal (sarmal merdiven) yapıdadır. Karşılıklı zincirlerde adenin daima timinle, guanin daima sitozinle eşleşir. Bu yüzden bir DNA'da A sayısı T sayısına, G sayısı C sayısına eşittir. Çift sarmal modeli 1953'te Watson ve Crick tarafından önerildi; Rosalind Franklin'in X-ışını çalışmaları bu modele önemli katkı sağladı."
+    ],
+    [
+     "Gen ve kromozom",
+     "Gen, DNA'nın belirli bir kalıtsal özelliği belirleyen bölümüdür. DNA proteinlerle birlikte paketlenerek kromozomları oluşturur; kromozomlar hücre bölünmesi sırasında kısalıp kalınlaşarak belirgin hâle gelir. İnsanın vücut hücrelerinde 46 (23 çift), üreme hücrelerinde 23 kromozom bulunur. Nükleotit < gen < DNA < kromozom sıralaması küçükten büyüğe doğrudur."
+    ],
+    [
+     "DNA'nın kendini eşlemesi",
+     "Hücre bölünmeden önce DNA kendini eşler. Zincirler fermuar gibi birbirinden ayrılır; her zincirin karşısına uygun nükleotitler (A karşısına T, G karşısına C) gelerek iki yeni DNA oluşur. Böylece yeni hücrelere aynı genetik bilgi aktarılır."
+    ],
+    [
+     "Kalıtım ve Mendel",
+     "Kalıtsal özelliklerin anne-babadan yavruya aktarılmasına kalıtım denir. Gregor Mendel bezelyelerle yaptığı çaprazlamalarla kalıtımın temel kurallarını ortaya koydu. Her özellik bir çift genle belirlenir; genlerden biri anneden, biri babadan gelir. Baskın (dominant) gen büyük harfle, çekinik (resesif) gen küçük harfle gösterilir. Çekinik özellik yalnızca iki çekinik gen bir aradaysa (aa) ortaya çıkar."
+    ],
+    [
+     "Genotip, fenotip, çaprazlama",
+     "Genotip bir özelliğin gen yapısı (AA, Aa, aa), fenotip ise dışa yansıyan görünüşüdür. Aynı genleri taşıyan bireye saf döl (homozigot: AA veya aa), farklı genleri taşıyana melez (heterozigot: Aa) denir. Aa x Aa çaprazlamasında genotip oranı 1 AA : 2 Aa : 1 aa, fenotip oranı 3 baskın : 1 çekiniktir. Aa x aa çaprazlamasında oran 1 : 1'dir. Bezelyede yuvarlak tohum, sarı tohum, mor çiçek ve uzun boy baskındır."
+    ],
+    [
+     "Soy ağacı ve cinsiyet",
+     "Soy ağacında kareler erkekleri, daireler dişileri gösterir; özelliği taşıyanlar boyanır. İnsanda dişi bireyler XX, erkek bireyler XY kromozomuna sahiptir. Yumurta her zaman X taşır; çocuğun cinsiyetini babadan gelen spermin X ya da Y taşıması belirler. Her doğumda kız ya da erkek çocuk olma olasılığı %50'dir. Akraba evlilikleri çekinik genlerle taşınan hastalıkların görülme olasılığını artırır."
+    ],
+    [
+     "Mutasyon",
+     "Mutasyon, DNA'nın yapısında meydana gelen kalıcı değişikliklerdir. Radyasyon, X ve UV ışınları, bazı kimyasallar ve yüksek sıcaklık mutasyona yol açabilir. Üreme hücrelerinde oluşan mutasyonlar yavrulara aktarılır; vücut hücrelerindekiler aktarılmaz. Mutasyonların çoğu zararlıdır, çok azı yararlı olabilir. Down sendromu (fazladan bir 21. kromozom, toplam 47) ve albinizm mutasyon örnekleridir."
+    ],
+    [
+     "Modifikasyon",
+     "Modifikasyon, çevre koşullarının etkisiyle genlerin işleyişinde ortaya çıkan, kalıtsal olmayan değişikliklerdir; DNA değişmez. Himalaya tavşanında soğuk bölgelerde siyah tüy çıkması, çuha çiçeğinin sıcaklığa göre beyaz ya da kırmızı açması, ortanca çiçeğinin toprağın asitliğine göre renk değiştirmesi, aynı larvalardan beslenmeye göre kraliçe ya da işçi arı gelişmesi ve güneşte bronzlaşma modifikasyon örnekleridir."
+    ],
+    [
+     "Adaptasyon ve biyoteknoloji",
+     "Adaptasyon, canlının yaşadığı ortamda hayatta kalma ve üreme şansını artıran kalıtsal özelliklerdir; kutup ayısının kalın yağ tabakası, kaktüsün diken hâline gelmiş yaprakları, çöl tilkisinin büyük kulakları örnektir. Biyoteknoloji, canlılardan yararlanılarak ürün ve hizmet üretilmesidir; genetiği değiştirilmiş organizmalar (GDO), bakterilere insülin ürettirme, klonlama (Dolly koyunu), gen tedavisi ve DNA parmak izi uygulamaları bu alandadır. Biyoteknolojinin yararlarının yanında etik ve ekolojik riskleri de tartışılır."
+    ]
+   ],
+   "mustKnow": [
+    "Nükleotit = fosfat + deoksiriboz şekeri + organik baz (A, T, G, C).",
+    "A-T ve G-C eşleşir; bir DNA'da A = T, G = C.",
+    "Küçükten büyüğe: nükleotit < gen < DNA < kromozom.",
+    "İnsan vücut hücresi 46, üreme hücresi 23 kromozom; erkek XY, dişi XX; cinsiyeti baba belirler.",
+    "Aa x Aa: fenotip 3:1, genotip 1:2:1; çekinik özellik yalnız aa'da görülür.",
+    "Mutasyon DNA'yı değiştirir; üreme hücresindeyse kalıtsaldır.",
+    "Modifikasyon çevre etkisidir, DNA değişmez, kalıtsal değildir.",
+    "Adaptasyon kalıtsaldır; biyoteknoloji: GDO, insülin, klonlama, gen tedavisi, DNA parmak izi."
+   ],
+   "haps": [
+    {
+     "f": "Bir nükleotit hangi üç birimden oluşur?",
+     "b": "Fosfat, deoksiriboz şekeri ve organik baz.",
+     "hot": true
+    },
+    {
+     "f": "DNA'da hangi bazlar eşleşir?",
+     "b": "Adenin-timin (A-T), guanin-sitozin (G-C).",
+     "hot": true
+    },
+    {
+     "f": "Çocuğun cinsiyetini hangi ebeveyn belirler?",
+     "b": "Baba; spermin X ya da Y kromozomu taşıması."
+    },
+    {
+     "f": "Mutasyon ile modifikasyonun temel farkı nedir?",
+     "b": "Mutasyon DNA'yı değiştirir (kalıtsal olabilir); modifikasyon DNA'yı değiştirmez, kalıtsal değildir.",
+     "hot": true
+    },
+    {
+     "f": "Aa x Aa çaprazlamasında fenotip oranı nedir?",
+     "b": "3 baskın : 1 çekinik."
+    },
+    {
+     "f": "Klonlanan ilk memeli hangisidir?",
+     "b": "Dolly adlı koyun (1996)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "DNA'nın yapı birimine ne ad verilir?",
+     "o": [
+      "Çekirdekçik",
+      "Protein",
+      "Kromozom",
+      "Gen",
+      "Nükleotit"
+     ],
+     "a": 4,
+     "e": "DNA, nükleotit adı verilen birimlerin art arda dizilmesiyle oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi DNA'da bulunan organik bazlardan biri değildir?",
+     "o": [
+      "Guanin",
+      "Urasil",
+      "Sitozin",
+      "Adenin",
+      "Timin"
+     ],
+     "a": 1,
+     "e": "DNA'da adenin, timin, guanin ve sitozin bulunur; urasil DNA'da bulunmaz.",
+     "l": 1
+    },
+    {
+     "q": "DNA'da adenin bazının karşısına hangi baz gelir?",
+     "o": [
+      "Timin",
+      "Guanin",
+      "Sitozin",
+      "Adenin",
+      "Urasil"
+     ],
+     "a": 0,
+     "e": "DNA'nın karşılıklı zincirlerinde adenin daima timinle eşleşir.",
+     "l": 1
+    },
+    {
+     "q": "İnsanın vücut hücrelerinde kaç kromozom bulunur?",
+     "o": [
+      "23",
+      "92",
+      "46",
+      "44",
+      "48"
+     ],
+     "a": 2,
+     "e": "İnsanın vücut hücrelerinde 23 çift, yani 46 kromozom bulunur; üreme hücrelerinde ise 23 kromozom vardır.",
+     "l": 1
+    },
+    {
+     "q": "Bezelyeler üzerinde yaptığı çalışmalarla kalıtımın temel kurallarını ortaya koyan bilim insanı kimdir?",
+     "o": [
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Isaac Newton",
+      "Gregor Mendel",
+      "Robert Hooke"
+     ],
+     "a": 3,
+     "e": "Mendel, bezelyelerle yaptığı çaprazlamalar sonucunda kalıtımın temel ilkelerini açıklamıştır.",
+     "l": 1
+    },
+    {
+     "q": "DNA'nın çift sarmal modelini 1953 yılında öneren bilim insanları aşağıdakilerden hangisinde verilmiştir?",
+     "o": [
+      "Pasteur ve Koch",
+      "Mendel ve Darwin",
+      "Hooke ve Schwann",
+      "Watson ve Crick",
+      "Newton ve Galileo"
+     ],
+     "a": 3,
+     "e": "Watson ve Crick, Rosalind Franklin'in X-ışını verilerinden de yararlanarak DNA'nın çift sarmal modelini önermiştir.",
+     "l": 1
+    },
+    {
+     "q": "Çevre koşullarının etkisiyle canlıda ortaya çıkan ve kalıtsal olmayan değişikliklere ne ad verilir?",
+     "o": [
+      "Adaptasyon",
+      "Mutasyon",
+      "Klonlama",
+      "Kalıtım",
+      "Modifikasyon"
+     ],
+     "a": 4,
+     "e": "Modifikasyonda DNA değişmez, yalnızca genlerin işleyişi çevreden etkilenir; bu değişiklikler kalıtsal değildir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir mutasyon örneğidir?",
+     "o": [
+      "Down sendromu",
+      "Himalaya tavşanında soğuk bölgelerde siyah tüy çıkması",
+      "Güneşte bronzlaşma",
+      "Spor yapan kişinin kaslarının gelişmesi",
+      "Ortanca çiçeğinin toprağa göre renk değiştirmesi"
+     ],
+     "a": 0,
+     "e": "Down sendromu kromozom sayısındaki bir değişiklikle (fazladan 21. kromozom) oluşan bir mutasyondur; diğerleri modifikasyondur.",
+     "l": 1
+    },
+    {
+     "q": "İnsanda bir erkek bireyin cinsiyet kromozomları aşağıdakilerden hangisidir?",
+     "o": [
+      "XX",
+      "XY",
+      "XXY",
+      "YY",
+      "Yalnızca X"
+     ],
+     "a": 1,
+     "e": "Erkek bireyler XY, dişi bireyler XX cinsiyet kromozomlarına sahiptir.",
+     "l": 1
+    },
+    {
+     "q": "İlk klonlanan memeli hayvan aşağıdakilerden hangisidir?",
+     "o": [
+      "Bir inek",
+      "Bir maymun",
+      "Dolly adlı koyun",
+      "Bir köpek",
+      "Bir fare"
+     ],
+     "a": 2,
+     "e": "1996 yılında klonlanan Dolly adlı koyun, yetişkin bir hücreden klonlanan ilk memelidir.",
+     "l": 1
+    },
+    {
+     "q": "Bir nükleotidin yapısında aşağıdakilerden hangisi bulunmaz?",
+     "o": [
+      "Amino asit",
+      "Organik baz",
+      "Deoksiriboz şekeri",
+      "Adenin ya da guanin gibi bir baz",
+      "Fosfat"
+     ],
+     "a": 0,
+     "e": "Nükleotit; fosfat, deoksiriboz şekeri ve bir organik bazdan oluşur. Amino asitler proteinlerin yapı birimidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki yapılardan hangisi küçükten büyüğe doğru doğru sıralanmıştır?",
+     "o": [
+      "DNA - gen - nükleotit - kromozom",
+      "Nükleotit - DNA - gen - kromozom",
+      "Gen - nükleotit - kromozom - DNA",
+      "Nükleotit - gen - DNA - kromozom",
+      "Kromozom - DNA - gen - nükleotit"
+     ],
+     "a": 3,
+     "e": "Nükleotitler genleri, genler DNA'yı oluşturur; DNA proteinlerle paketlenerek kromozomu oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Bir DNA molekülünde 300 adenin bazı bulunduğuna göre bu molekülde kaç timin bazı vardır?",
+     "o": [
+      "150",
+      "300",
+      "600",
+      "450",
+      "200"
+     ],
+     "a": 1,
+     "e": "Adenin her zaman timinle eşleştiği için bir DNA'daki adenin sayısı timin sayısına eşittir: 300.",
+     "l": 2
+    },
+    {
+     "q": "DNA'nın bir zincirindeki baz dizilimi ATGCCA ise karşı zincirdeki dizilim aşağıdakilerden hangisidir?",
+     "o": [
+      "TAGCCT",
+      "UACGGU",
+      "GCATTG",
+      "ATGCCA",
+      "TACGGT"
+     ],
+     "a": 4,
+     "e": "A karşısına T, T karşısına A, G karşısına C, C karşısına G gelir; ATGCCA'nın karşısı TACGGT olur.",
+     "l": 2
+    },
+    {
+     "q": "DNA'nın kendini eşlemesi ne zaman gerçekleşir?",
+     "o": [
+      "Yalnızca canlı büyümeyi tamamlayınca",
+      "Hücre bölünmesi bittikten hemen sonra her seferinde iki kez",
+      "Hücre bölünmeden önce",
+      "Hücre öldükten sonra",
+      "Yalnızca üreme hücreleri oluşurken"
+     ],
+     "a": 2,
+     "e": "Hücre bölünmeden önce DNA kendini eşler; böylece oluşan yeni hücrelerin her biri aynı genetik bilgiyi alır.",
+     "l": 2
+    },
+    {
+     "q": "Gen kavramı için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kromozomdan daha büyük bir yapıdır.",
+      "DNA'nın belirli bir kalıtsal özelliği belirleyen bölümüdür.",
+      "Hücre zarında bulunan bir yapıdır.",
+      "Yalnızca üreme hücrelerinde bulunur.",
+      "Organik bazların tek başına adıdır."
+     ],
+     "a": 1,
+     "e": "Gen, DNA üzerinde bulunan ve bir özelliğin ortaya çıkmasını sağlayan bilgiyi taşıyan bölümdür.",
+     "l": 2
+    },
+    {
+     "q": "Bezelyede yuvarlak tohum (Y) buruşuk tohuma (y) baskındır. Genotipi Yy olan iki bezelye çaprazlandığında oluşacak bezelyelerin kaçta kaçı buruşuk tohumlu olur?",
+     "o": [
+      "1/4",
+      "1",
+      "3/4",
+      "1/2",
+      "0"
+     ],
+     "a": 0,
+     "e": "Yy x Yy çaprazlamasında YY, Yy, Yy, yy oluşur; yalnızca yy (1/4) buruşuk tohumludur.",
+     "l": 2
+    },
+    {
+     "q": "Saf döl (homozigot) uzun boylu (UU) bir bezelye ile kısa boylu (uu) bir bezelye çaprazlanıyor. Uzun boy baskın olduğuna göre oluşan bezelyeler nasıl olur?",
+     "o": [
+      "Hepsi kısa boyludur.",
+      "Yarısı uzun, yarısı kısa boyludur.",
+      "Hepsi uzun boylu ve saf döldür.",
+      "Dörtte biri kısa boyludur.",
+      "Hepsi uzun boylu ve melezdir."
+     ],
+     "a": 4,
+     "e": "UU x uu çaprazlamasında tüm yavrular Uu olur; baskın gen bulunduğu için uzun boylu, farklı genler taşıdığı için melezdir.",
+     "l": 2
+    },
+    {
+     "q": "Mor çiçek rengi (M) beyaz çiçek rengine (m) baskındır. Mm ile mm genotipli bezelyeler çaprazlanırsa yavruların fenotip oranı ne olur?",
+     "o": [
+      "1 mor : 3 beyaz",
+      "Hepsi beyaz",
+      "Hepsi mor",
+      "1 mor : 1 beyaz",
+      "3 mor : 1 beyaz"
+     ],
+     "a": 3,
+     "e": "Mm x mm çaprazlamasında yarısı Mm (mor), yarısı mm (beyaz) olur; oran 1:1'dir.",
+     "l": 2
+    },
+    {
+     "q": "Çekinik bir özelliğin bireyde görülebilmesi için genotip nasıl olmalıdır?",
+     "o": [
+      "En az bir baskın gen bulunmalıdır.",
+      "İki geni de baskın olmalıdır.",
+      "İki geni de çekinik olmalıdır.",
+      "Melez olmalıdır.",
+      "Gen taşımamalıdır."
+     ],
+     "a": 2,
+     "e": "Baskın gen varken çekinik özellik ortaya çıkmaz; çekinik özellik yalnızca iki çekinik gen (aa) bir aradayken görülür.",
+     "l": 2
+    },
+    {
+     "q": "Bir ailenin ilk üç çocuğu kızdır. Dördüncü çocuğun erkek olma olasılığı nedir?",
+     "o": [
+      "%75",
+      "%100",
+      "%25",
+      "%50",
+      "%0"
+     ],
+     "a": 3,
+     "e": "Her doğum birbirinden bağımsızdır; babadan X ya da Y gelme olasılığı eşit olduğundan erkek çocuk olma olasılığı her seferinde %50'dir.",
+     "l": 2
+    },
+    {
+     "q": "Çocuğun cinsiyetinin belirlenmesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Cinsiyeti anneden gelen yumurta belirler.",
+      "Spermlerin hepsi Y kromozomu taşır.",
+      "Yumurtalar X ya da Y kromozomu taşıyabilir.",
+      "Cinsiyet beslenmeye göre belirlenir.",
+      "Cinsiyeti babadan gelen spermin taşıdığı kromozom belirler."
+     ],
+     "a": 4,
+     "e": "Yumurta her zaman X taşır; sperm X ya da Y taşıyabilir. Bu nedenle cinsiyeti baba belirler.",
+     "l": 2
+    },
+    {
+     "q": "Akraba evliliklerinin önerilmemesinin temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Kromozom sayısının yarıya inmesi",
+      "Çekinik genlerle taşınan kalıtsal hastalıkların görülme olasılığının artması",
+      "Çocukların hep aynı cinsiyette doğması",
+      "Baskın genlerin ortadan kalkması",
+      "Modifikasyonların kalıtsal hâle gelmesi"
+     ],
+     "a": 1,
+     "e": "Akrabaların aynı çekinik geni taşıma ihtimali yüksektir; bu da çocukta iki çekinik genin bir araya gelme olasılığını artırır.",
+     "l": 2
+    },
+    {
+     "q": "Mutasyonlarla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Vücut hücrelerinde oluşan mutasyonlar yavrulara aktarılır.",
+      "DNA'nın yapısında kalıcı değişikliktir.",
+      "Üreme hücrelerindeki mutasyonlar kalıtsaldır.",
+      "Çoğunlukla zararlıdır.",
+      "Radyasyon ve bazı kimyasallar mutasyona yol açabilir."
+     ],
+     "a": 0,
+     "e": "Yalnızca üreme hücrelerinde oluşan mutasyonlar yavrulara aktarılır; vücut hücrelerindeki mutasyonlar aktarılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi mutasyona neden olabilecek etkenlerden biri değildir?",
+     "o": [
+      "Bazı zararlı kimyasallar",
+      "X ışınları",
+      "Dengeli beslenme",
+      "Güneşin morötesi (UV) ışınları",
+      "Nükleer radyasyon"
+     ],
+     "a": 2,
+     "e": "Radyasyon, X ve UV ışınları ile bazı kimyasallar DNA'ya zarar verebilir; dengeli beslenme mutasyon nedeni değildir.",
+     "l": 2
+    },
+    {
+     "q": "Aynı yaşta ve aynı genetik yapıdaki dişi arı larvalarından arı sütüyle beslenen kraliçe, polen ve balla beslenen işçi arı olur. Bu durum aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Mutasyon",
+      "Klonlama",
+      "Adaptasyon",
+      "Gen aktarımı",
+      "Modifikasyon"
+     ],
+     "a": 4,
+     "e": "Genetik yapı aynı olduğu hâlde beslenme farkı nedeniyle farklı bireyler gelişmesi, çevrenin etkisiyle oluşan modifikasyondur.",
+     "l": 2
+    },
+    {
+     "q": "Kutup ayısının kalın yağ tabakası ve yoğun kürkü aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Klonlama",
+      "Modifikasyon",
+      "Biyoteknoloji",
+      "Adaptasyon",
+      "Mutasyon"
+     ],
+     "a": 3,
+     "e": "Kalın yağ tabakası kutup ayısının soğuk ortamda hayatta kalma şansını artıran kalıtsal bir özelliktir; bu bir adaptasyondur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi biyoteknoloji uygulamalarından biri değildir?",
+     "o": [
+      "Tarlanın el ile çapalanması",
+      "Bakterilere insan insülini ürettirilmesi",
+      "Gen tedavisi çalışmaları",
+      "Suçluların DNA parmak izi ile belirlenmesi",
+      "Genetiği değiştirilmiş bitki geliştirilmesi"
+     ],
+     "a": 0,
+     "e": "Biyoteknoloji canlılar ve genetik bilgi kullanılarak yapılan uygulamalardır; el ile çapalama bir tarım işçiliğidir.",
+     "l": 2
+    },
+    {
+     "q": "Adli olaylarda ve babalık testlerinde kullanılan biyoteknolojik yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Melezleme",
+      "DNA parmak izi analizi",
+      "Fermantasyon",
+      "Aşılama",
+      "Klonlama"
+     ],
+     "a": 1,
+     "e": "Her bireyin DNA dizilimi kendine özgüdür (tek yumurta ikizleri hariç); bu yüzden DNA parmak izi kimlik belirlemede kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Çuha çiçeği 15-20 °C'de yetiştirildiğinde kırmızı, 30-35 °C'de yetiştirildiğinde beyaz çiçek açar. Bu bilgiye göre aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Beyaz çiçek rengi yavrulara mutlaka aktarılır.",
+      "Bitkinin genotipi sıcaklığa göre değişmiştir.",
+      "Sıcaklık, genlerin işleyişini etkileyerek fenotipi değiştirmiştir.",
+      "Sıcaklık bitkinin DNA'sını değiştirmiştir.",
+      "Bu durum bir mutasyondur."
+     ],
+     "a": 2,
+     "e": "Genotip aynı kalırken çevre sıcaklığı fenotipi değiştirmiştir; bu kalıtsal olmayan bir modifikasyondur.",
+     "l": 2
+    },
+    {
+     "q": "Bir DNA molekülündeki toplam 1000 nükleotidin 200'ü guanin içermektedir. Bu DNA'da kaç adenin bulunur?",
+     "o": [
+      "800",
+      "300",
+      "600",
+      "400",
+      "200"
+     ],
+     "a": 1,
+     "e": "G = C = 200 olduğundan G + C = 400 nükleotit eder; geriye kalan 600 nükleotit A ve T'dir, A = T olduğundan adenin sayısı 300 bulunur.",
+     "l": 3
+    },
+    {
+     "q": "Sarı tohum rengi (S) yeşile (s) baskındır. Sarı tohumlu bir bezelye yeşil tohumlu bir bezelyeyle çaprazlanıyor ve yavruların yarısı sarı, yarısı yeşil tohumlu çıkıyor. Sarı tohumlu ebeveynin genotipi nedir?",
+     "o": [
+      "Ss",
+      "SS",
+      "SS ya da Ss olabilir",
+      "Belirlenemez",
+      "ss"
+     ],
+     "a": 0,
+     "e": "Yavruların bir kısmı yeşil (ss) olduğuna göre sarı ebeveyn de s geni vermiştir; genotipi Ss'dir ve Ss x ss 1:1 oranı verir.",
+     "l": 3
+    },
+    {
+     "q": "Kahverengi göz renginin (K) maviye (k) baskın olduğu varsayılıyor. Kahverengi gözlü anne ve babanın mavi gözlü bir çocuğu oluyor. Bu ailenin bir sonraki çocuğunun mavi gözlü olma olasılığı nedir?",
+     "o": [
+      "1/2",
+      "3/4",
+      "1/4",
+      "0",
+      "1"
+     ],
+     "a": 2,
+     "e": "Mavi gözlü (kk) çocuk olduğuna göre anne ve baba Kk'dir; Kk x Kk çaprazlamasında kk olasılığı 1/4'tür.",
+     "l": 3
+    },
+    {
+     "q": "Bir bahçıvan aynı ortanca bitkisinden aldığı çelikleri farklı topraklara dikiyor. Asidik toprağa dikilen bitkiler mavi, diğerleri pembe çiçek açıyor. Mavi çiçekli bitkinin tohumları pembe çiçek veren toprakta yetiştirilirse ne beklenir?",
+     "o": [
+      "Yarı mavi yarı pembe çiçekler açması",
+      "Hiç çiçek açmaması",
+      "Mutlaka mavi çiçek açması",
+      "Toprağın özelliğine göre pembe çiçekler açması",
+      "Mutasyon geçirmesi"
+     ],
+     "a": 3,
+     "e": "Çiçek rengindeki fark toprağın asitliğinden kaynaklanan bir modifikasyondur; kalıtsal olmadığı için yeni toprakta o toprağa uygun renk görülür.",
+     "l": 3
+    },
+    {
+     "q": "Mutasyon ve modifikasyonla ilgili;\nI. İkisi de canlının özelliklerinde değişikliğe yol açabilir.\nII. Mutasyonda DNA değişir, modifikasyonda değişmez.\nIII. Modifikasyonlar yalnızca üreme hücrelerinde görülürse kalıtsaldır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "İkisi de özellikleri değiştirebilir ve mutasyonda DNA değişir; modifikasyonlar DNA'yı değiştirmediği için hiçbir durumda kalıtsal değildir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Biyoteknoloji uygulamalarıyla ilgili;\nI. Diyabet hastaları için insülin, genetiği değiştirilmiş bakterilerle üretilebilir.\nII. Zararlılara dayanıklı bitkiler geliştirilebilir.\nIII. Genetiği değiştirilmiş organizmaların ekosisteme etkileri konusunda tartışmalar vardır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Gen aktarımıyla insülin üretimi ve dayanıklı bitkiler mümkündür; GDO'ların çevre ve sağlık etkileri ise tartışılmaktadır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Adaptasyonla ilgili;\nI. Kalıtsaldır ve yavrulara aktarılır.\nII. Canlının yaşadığı ortamda hayatta kalma şansını artırır.\nIII. Bir bireyin yaşamı boyunca çevreye göre kendini isteyerek değiştirmesidir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Adaptasyonlar kalıtsaldır ve hayatta kalmayı artırır; bireyin yaşamı içinde isteyerek kazandığı bir değişiklik değildir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Çöl tilkisinin kulakları büyük, kutup tilkisinin kulakları küçüktür. Bu farkın en uygun açıklaması aşağıdakilerden hangisidir?",
+     "o": [
+      "Kulak büyüklüğü yalnızca yaşa bağlıdır.",
+      "Kulak büyüklüğünün yaşanan ortamla bir ilgisi yoktur.",
+      "Çöl tilkisinin kulakları kum fırtınaları sırasında uzamıştır.",
+      "Kutup tilkisinin kulakları soğukta büzüşerek küçülmüştür.",
+      "Büyük kulak sıcakta ısı kaybını artırır, küçük kulak soğukta ısı kaybını azaltır."
+     ],
+     "a": 4,
+     "e": "Geniş yüzeyli kulaklar sıcak çölde vücut ısısını dışarı vermeye, küçük kulaklar soğukta ısıyı korumaya yarar; bunlar kalıtsal adaptasyonlardır.",
+     "l": 3
+    },
+    {
+     "q": "Bir hücrede eşlenme öncesi DNA'nın bir zincirinde 120 timin ve 80 sitozin vardır. Karşı zincirde kaç adenin ve kaç guanin bulunur?",
+     "o": [
+      "80 adenin, 80 guanin",
+      "80 adenin, 120 guanin",
+      "120 adenin, 120 guanin",
+      "120 adenin, 80 guanin",
+      "60 adenin, 40 guanin"
+     ],
+     "a": 3,
+     "e": "Bir zincirdeki timinin karşısına adenin, sitozinin karşısına guanin gelir; karşı zincirde 120 adenin ve 80 guanin bulunur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki olaylar canlıda görülen değişimin türüne göre eşleştirilirse hangisi doğru olur?\n1. Himalaya tavşanının buz torbası bağlanan bölgesinde siyah tüy çıkması\n2. Albino (renk pigmenti olmayan) bir yavrunun doğması\n3. Kaktüs yapraklarının dikene dönüşmüş olması",
+     "o": [
+      "1 modifikasyon, 2 mutasyon, 3 adaptasyon",
+      "1 mutasyon, 2 modifikasyon, 3 adaptasyon",
+      "1 adaptasyon, 2 mutasyon, 3 modifikasyon",
+      "1 modifikasyon, 2 adaptasyon, 3 mutasyon",
+      "1 mutasyon, 2 adaptasyon, 3 modifikasyon"
+     ],
+     "a": 0,
+     "e": "Soğukla tüy renginin değişmesi modifikasyon, albinizm genetik bir değişiklik olan mutasyon, kaktüsün dikenleri ise su kaybını azaltan bir adaptasyondur.",
+     "l": 3,
+     "sabit": true
+    }
+   ]
+  },
+  {
+   "id": "fen_basinc",
+   "title": "Basınç",
+   "minutes": 6,
+   "summary": [
+    [
+     "Basınç nedir?",
+     "Birim yüzeye dik olarak etki eden kuvvete basınç denir. Katılarda basınç = dik kuvvet (ağırlık) / yüzey alanı bağıntısıyla bulunur. Basıncın birimi pascaldır (Pa); 1 Pa = 1 N/m²."
+    ],
+    [
+     "Katı basıncı",
+     "Katıların basıncı, uyguladıkları dik kuvvetle doğru, temas yüzeyinin alanıyla ters orantılıdır. Ağırlık değişmeden yüzey alanı küçülürse basınç artar, büyürse basınç azalır. Bir tuğla en küçük yüzeyi üzerine konduğunda zemine en büyük basıncı uygular."
+    ],
+    [
+     "Katı basıncı günlük hayatta",
+     "Bıçağın keskin ağzı, iğne ve çivinin sivri ucu, raptiye, hayvanların sivri dişleri ve pençeleri yüzeyi küçültüp basıncı artırır. Kar ayakkabısı, paletli araçlar, geniş tekerlekli traktörler, devenin geniş tabanlı ayakları ve sırt çantasının geniş askıları yüzeyi büyütüp basıncı azaltır."
+    ],
+    [
+     "Sıvı basıncı",
+     "Sıvılar bulundukları kabın tabanına ve yan yüzeylerine, yani her yöne basınç uygular. Sıvı basıncı, sıvının derinliğine (yüksekliğine) ve yoğunluğuna bağlıdır; derinlik ve yoğunluk arttıkça basınç artar. Sıvı basıncı kabın şekline, taban alanına ve sıvının miktarına bağlı değildir."
+    ],
+    [
+     "Sıvı basıncının etkileri",
+     "Barajların gövdesi derinlik arttıkça kalınlaştırılır. Dalgıçlar derine indikçe daha büyük basınca maruz kalır, bu yüzden özel giysiler kullanılır. Su deposu yüksekte olan binalarda alt katlarda musluktan su daha hızlı akar. Aynı sıvının konulduğu bileşik kaplarda sıvı seviyesi, kapların şekli ne olursa olsun aynı yükseklikte olur."
+    ],
+    [
+     "Pascal prensibi",
+     "Kapalı bir kaptaki sıvıya uygulanan basınç, sıvı tarafından her yöne aynen iletilir. Hidrolik kriko, hidrolik fren, berber ve dişçi koltukları, damperli kamyonlar ve iş makineleri bu ilkeyle çalışır. Küçük pistona uygulanan küçük bir kuvvet, büyük pistonda büyük bir kuvvet oluşturur."
+    ],
+    [
+     "Gaz basıncı",
+     "Gaz tanecikleri sürekli ve gelişigüzel hareket ederek bulundukları kabın çeperlerine çarpar ve her yöne basınç uygular. Kapalı bir kaptaki gazın sıcaklığı artarsa ya da hacmi küçülürse basıncı artar. Bisiklet lastiğinin şişmesi, balonun her yöne eşit şişmesi gaz basıncıyla ilgilidir."
+    ],
+    [
+     "Açık hava basıncı",
+     "Atmosferdeki havanın ağırlığından kaynaklanan basınca açık hava (atmosfer) basıncı denir. Torricelli deney ile deniz seviyesinde açık hava basıncının 76 cm civa sütununun basıncına eşit olduğunu gösterdi. Deniz seviyesinden yükseğe çıkıldıkça hava azalacağı için açık hava basıncı azalır."
+    ],
+    [
+     "Açık hava basıncı günlük hayatta",
+     "Pipetle meyve suyu içmek, vantuzun yüzeye yapışması, şırıngaya sıvı çekilmesi açık hava basıncı sayesindedir. Yüksek yerlerde açık hava basıncı azaldığı için su daha düşük sıcaklıkta kaynar ve kulaklarda tıkanma hissedilir. Düdüklü tencerede ise basınç artırılarak suyun kaynama sıcaklığı yükseltilir ve yemek daha çabuk pişer."
+    ]
+   ],
+   "mustKnow": [
+    "Basınç = dik kuvvet / yüzey alanı; birim pascal (N/m²).",
+    "Katı basıncı: ağırlıkla doğru, yüzey alanıyla ters orantılı.",
+    "Sıvı basıncı: derinlik ve yoğunlukla artar; kap şekline ve sıvı miktarına bağlı değil.",
+    "Sıvılar basıncı her yöne iletir (Pascal): hidrolik fren, kriko, berber koltuğu.",
+    "Barajların tabanı kalın yapılır; derinlikle sıvı basıncı artar.",
+    "Gaz basıncı taneciklerin çarpmasından; sıcaklık artarsa veya hacim azalırsa artar.",
+    "Açık hava basıncı yükseklik arttıkça azalır; deniz seviyesinde 76 cmHg (Torricelli).",
+    "Basınç azalınca kaynama sıcaklığı düşer, artınca (düdüklü tencere) yükselir."
+   ],
+   "haps": [
+    {
+     "f": "Ağırlık sabitken yüzey alanı artarsa katı basıncı nasıl değişir?",
+     "b": "Azalır (kar ayakkabısı, palet).",
+     "hot": true
+    },
+    {
+     "f": "Sıvı basıncı hangi iki etkene bağlıdır?",
+     "b": "Sıvının derinliği ve yoğunluğu.",
+     "hot": true
+    },
+    {
+     "f": "Barajların alt kısmı neden kalın yapılır?",
+     "b": "Derinlik arttıkça suyun basıncı arttığı için."
+    },
+    {
+     "f": "Hidrolik frenin çalışma ilkesi nedir?",
+     "b": "Pascal ilkesi: sıvılar basıncı her yöne aynen iletir.",
+     "hot": true
+    },
+    {
+     "f": "Açık hava basıncını ilk ölçen bilim insanı kimdir?",
+     "b": "Torricelli; deniz seviyesinde 76 cmHg."
+    },
+    {
+     "f": "Yüksek bir dağda su neden daha düşük sıcaklıkta kaynar?",
+     "b": "Açık hava basıncı azaldığı için."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Birim yüzeye dik olarak etki eden kuvvete ne ad verilir?",
+     "o": [
+      "Kütle",
+      "Enerji",
+      "Basınç",
+      "Sürtünme",
+      "Ağırlık"
+     ],
+     "a": 2,
+     "e": "Basınç, birim yüzey alanına dik olarak etki eden kuvvettir.",
+     "l": 1
+    },
+    {
+     "q": "Uluslararası birim sisteminde basıncın birimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Newton (N)",
+      "Pascal (Pa)",
+      "Kilogram (kg)",
+      "Joule (J)",
+      "Watt (W)"
+     ],
+     "a": 1,
+     "e": "Basıncın birimi pascaldır; 1 Pa, 1 metrekarelik yüzeye 1 newtonluk dik kuvvet uygulandığında oluşan basınçtır.",
+     "l": 1
+    },
+    {
+     "q": "Karlı arazide yürümeyi kolaylaştırmak için kar ayakkabısı kullanılmasının amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Sürtünmeyi tamamen ortadan kaldırmak",
+      "Ağırlığı artırmak",
+      "Ağırlığı azaltmak",
+      "Yüzey alanını azaltarak basıncı artırmak",
+      "Yüzey alanını artırarak basıncı azaltmak"
+     ],
+     "a": 4,
+     "e": "Kar ayakkabısı ağırlığı geniş bir yüzeye dağıtır; basınç azaldığı için kişi kara gömülmez.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisinde basıncın artırılması amaçlanmıştır?",
+     "o": [
+      "Bıçağın bilenmesi",
+      "Tırların çok sayıda tekerlekli yapılması",
+      "Kar ayakkabısı giyilmesi",
+      "Sırt çantasında geniş askı kullanılması",
+      "İş makinelerinde palet kullanılması"
+     ],
+     "a": 0,
+     "e": "Bıçak bilendiğinde ağzının yüzey alanı küçülür ve aynı kuvvetle daha büyük basınç oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Sıvı basıncı aşağıdakilerden hangisine bağlıdır?",
+     "o": [
+      "Sıvının toplam miktarına",
+      "Kabın şekline",
+      "Kabın yapıldığı maddeye",
+      "Sıvının derinliğine",
+      "Kabın taban alanına"
+     ],
+     "a": 3,
+     "e": "Sıvı basıncı derinliğe ve sıvının yoğunluğuna bağlıdır; kabın şekli ve sıvı miktarı basıncı etkilemez.",
+     "l": 1
+    },
+    {
+     "q": "Barajların alt kısmının üst kısmından daha kalın yapılmasının nedeni nedir?",
+     "o": [
+      "Derinlik arttıkça suyun basıncının artması",
+      "Derinlik arttıkça suyun basıncının azalması",
+      "Suyun yüzeyde daha soğuk olması",
+      "Beton malzemenin tasarrufu",
+      "Üst kısmın rüzgârdan korunması"
+     ],
+     "a": 0,
+     "e": "Su basıncı derinlikle arttığı için barajın tabana yakın kısmı daha büyük basınca dayanacak şekilde kalın yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Hidrolik fren sistemi hangi ilkeye dayanarak çalışır?",
+     "o": [
+      "Açık hava basıncının yükseklikle azalması",
+      "Katıların basıncı yalnızca aşağıya iletmesi",
+      "Sıvıların genleşmesi",
+      "Gazların sıkıştırılamaması",
+      "Sıvıların basıncı her yöne aynen iletmesi"
+     ],
+     "a": 4,
+     "e": "Pascal ilkesine göre kapalı kaptaki sıvıya uygulanan basınç her yöne aynen iletilir; hidrolik fren bu ilkeyle çalışır.",
+     "l": 1
+    },
+    {
+     "q": "Deniz seviyesinde açık hava basıncını ilk kez ölçen bilim insanı kimdir?",
+     "o": [
+      "Arşimet",
+      "Torricelli",
+      "Mendel",
+      "Pascal",
+      "Newton"
+     ],
+     "a": 1,
+     "e": "Torricelli, civa ile yaptığı deneyde deniz seviyesinde açık hava basıncının 76 cm civa sütununa eşit olduğunu bulmuştur.",
+     "l": 1
+    },
+    {
+     "q": "Deniz seviyesinden yükseklere çıkıldıkça açık hava basıncı nasıl değişir?",
+     "o": [
+      "Değişmez.",
+      "Artar.",
+      "Azalır.",
+      "Önce artar sonra azalır.",
+      "Sıfır olur."
+     ],
+     "a": 2,
+     "e": "Yükseldikçe üzerimizdeki hava tabakasının kalınlığı ve yoğunluğu azalır, bu yüzden açık hava basıncı azalır.",
+     "l": 1
+    },
+    {
+     "q": "Gazların bulundukları kabın çeperlerine basınç uygulamasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Gazların sıvılardan ağır olması",
+      "Kabın gazı sıkıştırması",
+      "Gaz taneciklerinin hareketsiz olması",
+      "Gaz taneciklerinin hareket ederek çeperlere çarpması",
+      "Gazların belirli bir şeklinin olması"
+     ],
+     "a": 3,
+     "e": "Gaz tanecikleri sürekli ve gelişigüzel hareket eder; kabın çeperlerine çarpmaları gaz basıncını oluşturur.",
+     "l": 1
+    },
+    {
+     "q": "600 N ağırlığındaki bir kutu, 2 m² alanlı yüzeyi üzerine yere konuyor. Kutunun yere uyguladığı basınç kaç pascaldır?",
+     "o": [
+      "300",
+      "1200",
+      "302",
+      "150",
+      "600"
+     ],
+     "a": 0,
+     "e": "Basınç = ağırlık / yüzey alanı = 600 / 2 = 300 Pa.",
+     "l": 2
+    },
+    {
+     "q": "Ağırlığı 40 N olan bir cisim yere 800 Pa basınç uyguluyor. Cismin yere temas eden yüzeyinin alanı kaç m²'dir?",
+     "o": [
+      "5",
+      "0,5",
+      "0,02",
+      "20",
+      "0,05"
+     ],
+     "a": 4,
+     "e": "Yüzey alanı = ağırlık / basınç = 40 / 800 = 0,05 m².",
+     "l": 2
+    },
+    {
+     "q": "Dikdörtgenler prizması şeklindeki bir tuğla zemine üç farklı yüzeyi üzerine konuyor. Tuğlanın zemine uyguladığı basınç hangi durumda en büyük olur?",
+     "o": [
+      "Orta büyüklükteki yüzeyi üzerine konduğunda",
+      "En küçük yüzeyi üzerine konduğunda",
+      "Her durumda basınç eşittir",
+      "En büyük yüzeyi üzerine konduğunda",
+      "Tuğla eğik tutulduğunda"
+     ],
+     "a": 1,
+     "e": "Ağırlık değişmediğinden basınç, yüzey alanının en küçük olduğu durumda en büyüktür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki canlı özelliklerinden hangisi basıncı azaltmaya yöneliktir?",
+     "o": [
+      "Aslanın keskin dişleri",
+      "Arının iğnesi",
+      "Devenin geniş tabanlı ayakları",
+      "Ağaçkakanın sivri gagası",
+      "Kartalın sivri pençeleri"
+     ],
+     "a": 2,
+     "e": "Devenin geniş ayak tabanı ağırlığı geniş yüzeye dağıtarak kuma gömülmesini önler; diğerleri basıncı artırır.",
+     "l": 2
+    },
+    {
+     "q": "Aynı sıvı bulunan farklı şekillerdeki kaplarda sıvı yükseklikleri eşittir. Kapların tabanlarındaki sıvı basıncı için ne söylenebilir?",
+     "o": [
+      "Dar kapta en büyüktür.",
+      "Sıvı miktarı fazla olan kapta en büyüktür.",
+      "Taban alanı büyük olan kapta en büyüktür.",
+      "Tüm kaplarda eşittir.",
+      "Kabın şekline göre değişir."
+     ],
+     "a": 3,
+     "e": "Sıvı basıncı derinlik ve yoğunluğa bağlıdır; ikisi de aynı olduğundan taban basınçları eşittir.",
+     "l": 2
+    },
+    {
+     "q": "Bir pet şişenin farklı yüksekliklerinde delikler açılıp şişe suyla dolduruluyor. Hangi delikten çıkan su en uzağa fışkırır?",
+     "o": [
+      "Hepsinden eşit uzaklığa",
+      "En üstteki delikten",
+      "Hiçbirinden su çıkmaz",
+      "Ortadaki delikten",
+      "En alttaki delikten"
+     ],
+     "a": 4,
+     "e": "En alttaki delikte su derinliği en fazla olduğu için basınç en büyüktür; su en uzağa fışkırır.",
+     "l": 2
+    },
+    {
+     "q": "Su ve tuzlu su aynı yükseklikte iki ayrı kaba konuyor. Tuzlu suyun taban basıncının daha büyük olmasının nedeni nedir?",
+     "o": [
+      "Tuzlu suyun derinliğinin daha fazla olması",
+      "Tuzlu suyun daha sıcak olması",
+      "Kapların şeklinin farklı olması",
+      "Tuzlu suyun yoğunluğunun daha büyük olması",
+      "Saf suyun basınç uygulamaması"
+     ],
+     "a": 3,
+     "e": "Derinlikler eşit olduğunda yoğunluğu büyük olan sıvının basıncı daha büyük olur.",
+     "l": 2
+    },
+    {
+     "q": "Bileşik kaplara su konduğunda tüm kollarda su seviyesinin aynı yükseklikte olması neyle açıklanır?",
+     "o": [
+      "Kolların şeklinin basıncı belirlemesiyle",
+      "Kolların aynı genişlikte olmasıyla",
+      "Aynı derinlikte sıvı basıncının eşit olmasıyla",
+      "Suyun sıkıştırılabilmesiyle",
+      "Açık hava basıncının yalnızca bir kola etki etmesiyle"
+     ],
+     "a": 2,
+     "e": "Aynı sıvıda aynı derinlikteki noktalarda basınç eşit olduğundan su, kolların şekli ne olursa olsun aynı seviyede dengelenir.",
+     "l": 2
+    },
+    {
+     "q": "Dalgıçlar denizin derinliklerine indikçe özel donanım kullanmak zorunda kalır. Bunun temel nedeni nedir?",
+     "o": [
+      "Derinlik arttıkça su basıncının artması",
+      "Derinlik arttıkça su basıncının azalması",
+      "Derinlerde suyun ağırlığının olmaması",
+      "Açık hava basıncının derinde artması",
+      "Suyun derinlerde daha az yoğun olması"
+     ],
+     "a": 0,
+     "e": "Derine inildikçe dalgıcın üzerindeki su sütunu büyür ve vücuduna etki eden sıvı basıncı artar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Pascal ilkesiyle çalışmaz?",
+     "o": [
+      "Berber koltuğu",
+      "Pipetle meyve suyu içilmesi",
+      "Hidrolik kriko",
+      "Araçların hidrolik freni",
+      "Damperli kamyon"
+     ],
+     "a": 1,
+     "e": "Pipetle sıvı içilmesi açık hava basıncıyla ilgilidir; diğerleri sıvıların basıncı iletmesi (Pascal ilkesi) ile çalışır.",
+     "l": 2
+    },
+    {
+     "q": "Pipetle meyve suyu içilmesini sağlayan etken aşağıdakilerden hangisidir?",
+     "o": [
+      "Katı basıncı",
+      "Sıvının kendi basıncı",
+      "Açık hava basıncı",
+      "Meyve suyunun sıcaklığı",
+      "Pipetin yüzey alanı"
+     ],
+     "a": 2,
+     "e": "Pipetteki hava çekildiğinde içerideki basınç düşer; bardaktaki sıvı yüzeyine etki eden açık hava basıncı sıvıyı pipete iter.",
+     "l": 2
+    },
+    {
+     "q": "Yüksek bir dağda su 100 °C'nin altında kaynar. Bunun nedeni nedir?",
+     "o": [
+      "Açık hava basıncının deniz seviyesine göre düşük olması",
+      "Açık hava basıncının deniz seviyesine göre yüksek olması",
+      "Dağda havanın daha sıcak olması",
+      "Suyun dağda daha saf olması",
+      "Yerçekiminin dağda olmaması"
+     ],
+     "a": 0,
+     "e": "Açık hava basıncı azaldığında sıvıların kaynama sıcaklığı düşer; bu yüzden yüksek yerlerde su daha düşük sıcaklıkta kaynar.",
+     "l": 2
+    },
+    {
+     "q": "Düdüklü tencerede yemeklerin daha çabuk pişmesinin nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Tencerenin ısıyı yalıtması",
+      "Tencere içindeki basınç arttığı için suyun daha yüksek sıcaklıkta kaynaması",
+      "Buharın dışarı hiç çıkmaması nedeniyle suyun donması",
+      "Suyun daha düşük sıcaklıkta kaynaması",
+      "Tencere içindeki basıncın azalması"
+     ],
+     "a": 1,
+     "e": "Kapalı tencerede buhar birikir, basınç artar; kaynama sıcaklığı yükselir ve yemek daha yüksek sıcaklıkta daha çabuk pişer.",
+     "l": 2
+    },
+    {
+     "q": "Kapalı bir kaptaki gaz ısıtıldığında gaz basıncı nasıl değişir ve neden?",
+     "o": [
+      "Değişmez; gaz miktarı aynıdır.",
+      "Azalır; tanecikler yavaşlar.",
+      "Artar; taneciklerin sayısı artar.",
+      "Artar; tanecikler daha hızlı hareket edip çeperlere daha sık ve şiddetli çarpar.",
+      "Azalır; tanecikler birbirine yapışır."
+     ],
+     "a": 3,
+     "e": "Sıcaklık artınca gaz taneciklerinin hareket enerjisi artar ve çeperlere daha çok çarparak basıncı artırır; tanecik sayısı değişmez.",
+     "l": 2
+    },
+    {
+     "q": "Yazın sıcak bir günde güneş altında bırakılan aşırı şişirilmiş bisiklet lastiğinin patlama riski artar. Bunun nedeni nedir?",
+     "o": [
+      "Lastiğin kütlesinin artması",
+      "Açık hava basıncının yükselmesi",
+      "Sıcaklık artınca hava basıncının azalması",
+      "Lastiğe giren havanın soğuması",
+      "Sıcaklık artınca lastikteki hava basıncının artması"
+     ],
+     "a": 4,
+     "e": "Kapalı bir hacimdeki gazın sıcaklığı arttığında basıncı da artar ve lastik zorlanır.",
+     "l": 2
+    },
+    {
+     "q": "Vantuzun düz bir yüzeye yapışıp kalmasını sağlayan etken aşağıdakilerden hangisidir?",
+     "o": [
+      "Vantuzun ağırlığı",
+      "Vantuzun içindeki sıvı basıncı",
+      "Yapışkan bir madde",
+      "Dışarıdan etki eden açık hava basıncı",
+      "Yüzeyin mıknatıs özelliği"
+     ],
+     "a": 3,
+     "e": "Vantuz bastırılınca içindeki hava dışarı çıkar; içerideki basınç azalır ve dıştaki açık hava basıncı vantuzu yüzeye bastırır.",
+     "l": 2
+    },
+    {
+     "q": "Uçakla yükselirken kulaklarda tıkanma hissedilmesinin nedeni nedir?",
+     "o": [
+      "Uçağın sıvı basıncı oluşturması",
+      "Dış ortamdaki hava basıncının hızla değişmesi",
+      "Ses dalgalarının durması",
+      "Kulak içindeki sıvının donması",
+      "Havadaki oksijenin artması"
+     ],
+     "a": 1,
+     "e": "Yükseklik değiştikçe dış basınç hızla değişir; kulak içindeki basınçla dış basınç arasındaki fark tıkanma hissi oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Katı basıncıyla ilgili;\nI. Ağırlık arttıkça basınç artar.\nII. Yüzey alanı arttıkça basınç artar.\nIII. Basınç, ağırlığın yüzey alanına bölünmesiyle bulunur.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Katı basıncı ağırlıkla doğru, yüzey alanıyla ters orantılıdır; yüzey alanı artarsa basınç azalır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Bir kaptaki sıvının tabana yaptığı basıncı;\nI. Kaba aynı sıvıdan biraz daha eklemek\nII. Sıvıyı aynı yükseklikte kalacak şekilde taban alanı daha büyük bir kaba aktarmak\nIII. Sıvıyı yoğunluğu daha büyük bir sıvıyla aynı yükseklikte değiştirmek\nişlemlerinden hangileri artırır?",
+     "o": [
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Sıvı eklemek derinliği, yoğun sıvı kullanmak yoğunluğu artırır; yükseklik aynı kaldığında taban alanını büyütmek basıncı değiştirmez.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Açık hava basıncıyla ilgili;\nI. Deniz seviyesinde 76 cm civa sütununun basıncına eşittir.\nII. Yükseklik arttıkça azalır.\nIII. Her yöne etki eder.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Açık hava basıncı deniz seviyesinde 76 cmHg'dir, yükseldikçe azalır ve gazlarda olduğu gibi her yöne etki eder.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Bir öğrenci ağırlıkları eşit iki kutudan K'yı 0,5 m², L'yi 0,25 m² alanlı yüzeyleri üzerine yere koyuyor. K'nın yere uyguladığı basınç P ise L'nin uyguladığı basınç kaç P olur?",
+     "o": [
+      "P/4",
+      "4P",
+      "P",
+      "P/2",
+      "2P"
+     ],
+     "a": 4,
+     "e": "Ağırlıklar eşit, L'nin yüzey alanı K'nınkinin yarısı olduğundan L'nin basıncı K'nınkinin iki katı, yani 2P olur.",
+     "l": 3
+    },
+    {
+     "q": "Ağırlığı 60 N olan bir kitap, yüzey alanı 0,03 m² olan yüzeyi üzerine masaya konuyor. Kitabın üzerine 30 N ağırlığında aynı boyutlarda ikinci bir kitap üst üste konursa masaya uygulanan toplam basınç kaç Pa olur?",
+     "o": [
+      "3000",
+      "1000",
+      "4500",
+      "2000",
+      "900"
+     ],
+     "a": 0,
+     "e": "Toplam ağırlık 60 + 30 = 90 N, temas alanı değişmeden 0,03 m² kalır; basınç = 90 / 0,03 = 3000 Pa.",
+     "l": 3
+    },
+    {
+     "q": "Hidrolik bir sistemde küçük pistonun alanı 10 cm², büyük pistonun alanı 200 cm²'dir. Küçük pistona 50 N kuvvet uygulanırsa büyük pistonda kaç N kuvvet oluşur?",
+     "o": [
+      "500",
+      "50",
+      "1000",
+      "2500",
+      "250"
+     ],
+     "a": 2,
+     "e": "Basınç her iki pistonda eşittir: 50/10 = 5 N/cm². Büyük pistonda kuvvet = 5 x 200 = 1000 N.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci boş bir pet şişenin kapağını dağın zirvesinde sıkıca kapatıyor. Dağdan deniz seviyesine indiğinde şişenin içe doğru büzüldüğünü görüyor. Bunun nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Plastiğin deniz seviyesinde erimesi",
+      "Şişe içindeki hava basıncının dış basınçtan büyük olması",
+      "Şişe içindeki havanın miktarının artması",
+      "Deniz seviyesinde açık hava basıncının daha küçük olması",
+      "Deniz seviyesinde dışarıdaki açık hava basıncının şişe içindeki basınçtan büyük olması"
+     ],
+     "a": 4,
+     "e": "Şişedeki hava zirvedeki düşük basınçta hapsolmuştur; aşağıda dış basınç daha büyük olduğu için şişe içe doğru ezilir.",
+     "l": 3
+    },
+    {
+     "q": "Torricelli deneyi deniz seviyesi yerine yüksek bir dağın tepesinde yapılırsa tüpteki civa yüksekliği için ne söylenebilir?",
+     "o": [
+      "Civa tüpe hiç yükselmez.",
+      "76 cm'den az olur.",
+      "76 cm'den fazla olur.",
+      "Tüpün kalınlığına göre değişir.",
+      "Tam 76 cm olur."
+     ],
+     "a": 1,
+     "e": "Dağın tepesinde açık hava basıncı daha düşüktür; civa sütununu daha az yükseğe itebilir ve yükseklik 76 cm'nin altında kalır.",
+     "l": 3
+    },
+    {
+     "q": "Özdeş üç kaba farklı sıvılar aynı yüksekliğe kadar konuyor. Kaplardaki taban basınçları P1 > P2 > P3 olarak ölçülüyor. Bu sonuca göre sıvıların yoğunlukları için ne söylenebilir?",
+     "o": [
+      "Yoğunluk hakkında bir şey söylenemez.",
+      "İkinci kaptaki sıvının yoğunluğu en büyüktür.",
+      "Birinci kaptaki sıvının yoğunluğu en büyük, üçüncü kaptakinin en küçüktür.",
+      "Üçüncü kaptaki sıvının yoğunluğu en büyüktür.",
+      "Üç sıvının yoğunluğu eşittir."
+     ],
+     "a": 2,
+     "e": "Derinlikler eşit olduğunda sıvı basıncı yalnızca yoğunluğa bağlıdır; basıncı en büyük olan sıvının yoğunluğu da en büyüktür.",
+     "l": 3
+    },
+    {
+     "q": "Bir kavanozda bulunan su başka bir kavanoza aktarıldığında su yüksekliğinin yarıya indiği görülüyor. Kabın tabanındaki su basıncı nasıl değişir?",
+     "o": [
+      "Yarıya iner.",
+      "İki katına çıkar.",
+      "Dört katına çıkar.",
+      "Değişmez.",
+      "Dörtte birine iner."
+     ],
+     "a": 0,
+     "e": "Aynı sıvıda basınç derinlikle doğru orantılıdır; yükseklik yarıya inerse taban basıncı da yarıya iner.",
+     "l": 3
+    },
+    {
+     "q": "Bir şırınganın ucu kapatılıp pistonu itildiğinde içindeki hava için;\nI. Hacmi azalır.\nII. Basıncı artar.\nIII. Tanecik sayısı artar.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 2,
+     "e": "Piston itilince havanın hacmi küçülür ve tanecikler çeperlere daha sık çarptığı için basınç artar; kap kapalı olduğundan tanecik sayısı değişmez.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki durumlardan hangilerinde basıncın azaltılması amaçlanmıştır?\nI. Yumuşak toprakta çalışan traktörlerin arka tekerleklerinin geniş yapılması\nII. Raptiyenin ucunun sivri yapılması\nIII. Ağır yük taşıyan tırların çok sayıda tekerleğe sahip olması",
+     "o": [
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Geniş tekerlek ve çok sayıda tekerlek yüzey alanını artırarak basıncı azaltır; sivri raptiye ucu ise basıncı artırır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aynı bina içinde musluklar farklı katlardadır ve su deposu binanın çatısındadır. Musluklardan akan suyun hızıyla ilgili hangisi doğrudur?",
+     "o": [
+      "Ortadaki katta su en hızlı akar.",
+      "Hiçbir musluktan su akmaz.",
+      "En üst kattaki musluktan su en hızlı akar.",
+      "En alt kattaki musluktan su en hızlı akar.",
+      "Tüm musluklardan su aynı hızla akar."
+     ],
+     "a": 3,
+     "e": "Alt kattaki musluk depodaki su yüzeyinden en derinde kalır; sıvı basıncı en büyük olduğu için su en hızlı akar.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "fen_madde_endustri",
+   "title": "Madde ve Endüstri",
+   "minutes": 8,
+   "summary": [
+    [
+     "Periyodik sistem",
+     "Elementler benzer özelliklerine göre periyodik sistemde düzenlenir. Mendeleyev elementleri atom kütlelerine göre sıralayıp boşluklar bırakarak bulunmamış elementlerin özelliklerini tahmin etti. Moseley elementleri atom numarasına göre sıraladı; günümüzdeki periyodik sistem atom numarası esas alınarak düzenlenmiştir. Yatay sıralara periyot (7 tane), dikey sütunlara grup (18 tane: 8 A, 10 B grubu) denir. Aynı gruptaki elementlerin kimyasal özellikleri benzerdir."
+    ],
+    [
+     "Özel gruplar",
+     "1A grubundaki metaller (hidrojen hariç) alkali metaller, 2A grubu toprak alkali metaller, 7A grubu halojenler, 8A grubu soy gazlar olarak adlandırılır. B grubu elementlerine geçiş metalleri denir. Hidrojen 1A grubunda yer alsa da bir ametaldir. Soy gazlar (helyum, neon, argon gibi) kararlı yapıdadır ve tepkimeye girmeye isteksizdir."
+    ],
+    [
+     "Metal, ametal, yarı metal",
+     "Metaller parlaktır, tel ve levha hâline getirilebilir, ısı ve elektriği iyi iletir; civa dışında oda sıcaklığında katıdır. Ametaller genellikle mat ve kırılgandır, ısı ve elektriği iyi iletmez (grafit hariç); oda sıcaklığında katı, sıvı (brom) ya da gaz olabilirler. Yarı metaller (bor, silisyum gibi) hem metal hem ametal özelliği gösterir ve yarı iletken olarak elektronik sanayisinde kullanılır."
+    ],
+    [
+     "Fiziksel ve kimyasal değişim",
+     "Fiziksel değişimde maddenin yalnızca dış görünüşü veya hâli değişir, kimliği değişmez: buzun erimesi, camın kırılması, şekerin suda çözünmesi, metalin genleşmesi gibi. Kimyasal değişimde maddenin kimliği değişir ve yeni maddeler oluşur: yanma, demirin paslanması, meyvenin çürümesi, sütün yoğurda dönüşmesi, besinlerin sindirimi gibi. Kimyasal değişimler kimyasal tepkimelerle gerçekleşir; tepkimelerde atomların sayısı ve türü korunur, bu yüzden toplam kütle değişmez."
+    ],
+    [
+     "Asitler ve bazlar",
+     "Asitler suda çözündüklerinde H⁺ iyonu oluşturur; tatları ekşidir, mavi turnusol kâğıdını kırmızıya çevirir, pH değerleri 7'den küçüktür ve bazı metallerle tepkimeye girerek hidrojen gazı açığa çıkarır. Bazlar suda OH⁻ iyonu oluşturur; tatları acıdır, ele kayganlık hissi verir, kırmızı turnusol kâğıdını maviye çevirir, pH değerleri 7'den büyüktür. Saf su nötrdür (pH = 7). Asit ve bazlar tahriş edicidir; tadılarak veya dokunularak tanınmaya çalışılmamalıdır."
+    ],
+    [
+     "Asit-baz örnekleri ve nötrleşme",
+     "Limon (sitrik asit), sirke (asetik asit), yoğurt (laktik asit) ve mide öz suyu (hidroklorik asit) asidiktir. Sabun, diş macunu, çamaşır suyu, kireç suyu ve amonyak baziktir. Asit ile baz tepkimeye girdiğinde tuz ve su oluşur; buna nötrleşme denir. Mide ekşimesinde kullanılan antiasitler bazik özelliktedir. Fenolftalein bazik ortamda pembe renk alır; kırmızı lahana suyu doğal bir ayıraçtır."
+    ],
+    [
+     "Asit yağmurları",
+     "Fosil yakıtların yakılmasıyla havaya karışan kükürt dioksit ve azot oksitler yağmur suyuyla birleşerek asit yağmurlarına neden olur. Asit yağmurları ormanlara, toprağa, göllerdeki canlılara ve mermer gibi taşlardan yapılmış tarihi yapılara zarar verir. Asitlenen topraklara kireç gibi bazik maddeler eklenerek toprak iyileştirilebilir."
+    ],
+    [
+     "Isı ve sıcaklık",
+     "Isı, sıcaklıkları farklı maddeler arasında aktarılan enerjidir; birimi joule (J) veya kaloridir, kalorimetre kabı ile ölçülür. Sıcaklık, maddeyi oluşturan taneciklerin ortalama hareket enerjisinin bir göstergesidir; termometre ile ölçülür, birimi °C'dir. Isı sıcak maddeden soğuk maddeye, sıcaklıklar eşitlenene (ısıl denge) kadar akar. Öz ısı, 1 g maddenin sıcaklığını 1 °C artırmak için gereken ısıdır ve maddeler için ayırt edicidir; suyun öz ısısı yüksek olduğu için denizler karalardan geç ısınır, geç soğur."
+    ],
+    [
+     "Hâl değişimi",
+     "Erime, buharlaşma ve süblimleşme ısı alarak; donma, yoğuşma ve kırağılaşma ısı vererek gerçekleşir. Saf maddeler hâl değiştirirken sıcaklıkları sabit kalır. Saf bir maddenin erime sıcaklığı donma sıcaklığına, kaynama sıcaklığı yoğuşma sıcaklığına eşittir ve bunlar ayırt edici özelliktir. Terleyen vücudun serinlemesi, ele dökülen kolonyanın serinlik vermesi buharlaşmanın çevreden ısı almasıyla açıklanır."
+    ],
+    [
+     "Türkiye'de kimya endüstrisi",
+     "Kimya endüstrisi ham maddeleri kimyasal işlemlerle ilaç, gübre, plastik, boya, deterjan, cam ve yakıt gibi ürünlere dönüştürür. Türkiye dünyadaki bor rezervlerinin büyük bölümüne sahiptir; bor cam, deterjan, seramik ve enerji teknolojilerinde kullanılır. Kimya mühendisi, kimyager, eczacı ve metalurji mühendisi bu alanda çalışan meslek gruplarıdır. Kimyasal atıkların doğru yönetimi çevre sağlığı için gereklidir."
+    ]
+   ],
+   "mustKnow": [
+    "Modern periyodik sistem atom numarasına göre (Moseley); 7 periyot, 18 grup.",
+    "1A alkali metal (H hariç), 2A toprak alkali, 7A halojen, 8A soy gaz; B grupları geçiş metali.",
+    "Fiziksel değişim: kimlik aynı; kimyasal değişim: yeni madde (yanma, paslanma, çürüme).",
+    "Asit: H⁺, pH < 7, mavi turnusol → kırmızı; baz: OH⁻, pH > 7, kırmızı turnusol → mavi.",
+    "Asit + baz → tuz + su (nötrleşme); antiasitler baziktir.",
+    "Isı enerjidir (J, kalorimetre); sıcaklık ortalama hareket enerjisinin göstergesidir (°C, termometre).",
+    "Erime, buharlaşma, süblimleşme ısı alır; donma, yoğuşma, kırağılaşma ısı verir.",
+    "Hâl değişimi sırasında saf maddenin sıcaklığı sabit kalır; öz ısı ayırt edicidir."
+   ],
+   "haps": [
+    {
+     "f": "Günümüzdeki periyodik sistem neye göre düzenlenmiştir?",
+     "b": "Atom numarasına göre (Moseley).",
+     "hot": true
+    },
+    {
+     "f": "8A grubundaki elementlere ne ad verilir?",
+     "b": "Soy gazlar; tepkimeye girmeye isteksizdir."
+    },
+    {
+     "f": "Asitler turnusol kâğıdının rengini nasıl değiştirir?",
+     "b": "Mavi turnusolü kırmızıya çevirir.",
+     "hot": true
+    },
+    {
+     "f": "Asit ile baz tepkimeye girdiğinde ne oluşur?",
+     "b": "Tuz ve su (nötrleşme).",
+     "hot": true
+    },
+    {
+     "f": "Isı ve sıcaklık hangi araçlarla ölçülür?",
+     "b": "Isı kalorimetre kabıyla, sıcaklık termometreyle."
+    },
+    {
+     "f": "Oda sıcaklığında sıvı olan metal hangisidir?",
+     "b": "Civa."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Günümüzde kullanılan periyodik sistemde elementler neye göre sıralanmıştır?",
+     "o": [
+      "Alfabetik sıraya göre",
+      "Atom kütlesine göre",
+      "Keşfedilme tarihine göre",
+      "Atom numarasına göre",
+      "Yoğunluklarına göre"
+     ],
+     "a": 3,
+     "e": "Moseley'nin çalışmalarından sonra periyodik sistem atom numarası artışına göre düzenlenmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Periyodik sistemdeki yatay sıralara ne ad verilir?",
+     "o": [
+      "Periyot",
+      "Sütun",
+      "Aile",
+      "Grup",
+      "Blok"
+     ],
+     "a": 0,
+     "e": "Yatay sıralar periyot, dikey sütunlar grup olarak adlandırılır.",
+     "l": 1
+    },
+    {
+     "q": "8A grubunda bulunan helyum, neon ve argon gibi elementlere ne ad verilir?",
+     "o": [
+      "Toprak alkali metaller",
+      "Geçiş metalleri",
+      "Alkali metaller",
+      "Halojenler",
+      "Soy gazlar"
+     ],
+     "a": 4,
+     "e": "8A grubu elementleri kararlı yapıda olup tepkimeye girmeye isteksiz olan soy gazlardır.",
+     "l": 1
+    },
+    {
+     "q": "Oda sıcaklığında sıvı hâlde bulunan metal aşağıdakilerden hangisidir?",
+     "o": [
+      "Alüminyum",
+      "Bakır",
+      "Civa",
+      "Altın",
+      "Demir"
+     ],
+     "a": 2,
+     "e": "Metallerin çoğu oda sıcaklığında katıdır; civa ise sıvı hâlde bulunan metaldir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kimyasal bir değişimdir?",
+     "o": [
+      "Buzun erimesi",
+      "Demirin paslanması",
+      "Şekerin suda çözünmesi",
+      "Camın kırılması",
+      "Suyun buharlaşması"
+     ],
+     "a": 1,
+     "e": "Paslanmada demir oksijen ve nemle tepkimeye girerek yeni bir madde oluşturur; diğerleri fiziksel değişimdir.",
+     "l": 1
+    },
+    {
+     "q": "Asitlerin turnusol kâğıdına etkisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Turnusol kâğıdının rengini değiştirmez.",
+      "Kırmızı turnusol kâğıdını maviye çevirir.",
+      "Turnusol kâğıdını sarıya çevirir.",
+      "Mavi turnusol kâğıdını kırmızıya çevirir.",
+      "Turnusol kâğıdını yeşile çevirir."
+     ],
+     "a": 3,
+     "e": "Asitler mavi turnusolü kırmızıya, bazlar kırmızı turnusolü maviye çevirir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki maddelerden hangisi baziktir?",
+     "o": [
+      "Yoğurt",
+      "Mide öz suyu",
+      "Sirke",
+      "Limon suyu",
+      "Sabun"
+     ],
+     "a": 4,
+     "e": "Sabun baziktir; limon, sirke, yoğurt ve mide öz suyu asidiktir.",
+     "l": 1
+    },
+    {
+     "q": "Saf suyun pH değeri kaçtır?",
+     "o": [
+      "7",
+      "14",
+      "10",
+      "3",
+      "0"
+     ],
+     "a": 0,
+     "e": "Saf su nötrdür ve pH değeri 7'dir.",
+     "l": 1
+    },
+    {
+     "q": "Sıcaklığı ölçmek için kullanılan araç aşağıdakilerden hangisidir?",
+     "o": [
+      "Dinamometre",
+      "Termometre",
+      "Ampermetre",
+      "Kalorimetre kabı",
+      "Barometre"
+     ],
+     "a": 1,
+     "e": "Sıcaklık termometreyle ölçülür; ısı ise kalorimetre kabıyla ölçülür.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki hâl değişimlerinden hangisi sırasında madde çevreye ısı verir?",
+     "o": [
+      "Süblimleşme",
+      "Erime",
+      "Donma",
+      "Kaynama",
+      "Buharlaşma"
+     ],
+     "a": 2,
+     "e": "Donma, yoğuşma ve kırağılaşma sırasında madde çevreye ısı verir; diğerleri ısı alarak gerçekleşir.",
+     "l": 1
+    },
+    {
+     "q": "Mendeleyev'in periyodik sistem çalışmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Periyodik sistemi 18 periyot olarak düzenlemiştir.",
+      "Soy gazları ilk kez kendisi keşfetmiştir.",
+      "Elementleri atom numarasına göre sıralamıştır.",
+      "Henüz bulunmamış elementler için boşluklar bırakıp özelliklerini tahmin etmiştir.",
+      "Elementleri alfabetik olarak sıralamıştır."
+     ],
+     "a": 3,
+     "e": "Mendeleyev elementleri atom kütlelerine göre sıralamış, bilinmeyen elementler için boşluk bırakarak onların özelliklerini önceden tahmin etmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Aynı gruptaki elementlerin ortak özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Kimyasal özelliklerinin benzer olması",
+      "Kütlelerinin eşit olması",
+      "Hepsinin metal olması",
+      "Atom numaralarının aynı olması",
+      "Hepsinin gaz olması"
+     ],
+     "a": 0,
+     "e": "Periyodik sistemde aynı grupta bulunan elementler benzer kimyasal özellikler gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi metallerin genel özelliklerinden biri değildir?",
+     "o": [
+      "Tel ve levha hâline getirilebilmeleri",
+      "Kırılgan ve mat olmaları",
+      "Parlak olmaları",
+      "Civa dışında oda sıcaklığında katı olmaları",
+      "Isı ve elektriği iyi iletmeleri"
+     ],
+     "a": 1,
+     "e": "Kırılganlık ve matlık ametallerin özelliğidir; metaller parlak, işlenebilir ve iletkendir.",
+     "l": 2
+    },
+    {
+     "q": "Bilgisayar çiplerinde ve güneş panellerinde yarı iletken olarak kullanılan silisyum hangi element sınıfındadır?",
+     "o": [
+      "Alkali metal",
+      "Halojen",
+      "Yarı metal",
+      "Geçiş metali",
+      "Soy gaz"
+     ],
+     "a": 2,
+     "e": "Silisyum yarı metaldir; hem metal hem ametal özelliği gösterir ve yarı iletken olarak elektronikte kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Hidrojen elementi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Oda sıcaklığında sıvı bir metaldir.",
+      "Bir alkali metaldir.",
+      "8A grubunda bulunan bir soy gazdır.",
+      "Periyodik sistemin son elementidir.",
+      "1A grubunda yer almasına rağmen ametaldir."
+     ],
+     "a": 4,
+     "e": "Hidrojen 1A grubunda bulunur ama metal özelliği göstermez; alkali metaller grubuna dahil edilmez.",
+     "l": 2
+    },
+    {
+     "q": "Oda sıcaklığında sıvı hâlde bulunan ametal aşağıdakilerden hangisidir?",
+     "o": [
+      "Brom",
+      "Civa",
+      "Kükürt",
+      "Oksijen",
+      "Karbon"
+     ],
+     "a": 0,
+     "e": "Brom oda sıcaklığında sıvı olan ametaldir; civa ise sıvı olan metaldir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki olaylardan hangisi fiziksel değişimdir?",
+     "o": [
+      "Elmanın kesilince kararması",
+      "Çikolatanın sıcakta erimesi",
+      "Ekmeğin midede sindirilmesi",
+      "Kâğıdın yanması",
+      "Sütün yoğurda dönüşmesi"
+     ],
+     "a": 1,
+     "e": "Çikolatanın erimesinde yalnızca hâl değişir, maddenin kimliği aynı kalır; diğer olaylarda yeni maddeler oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Kapalı bir kapta gerçekleşen kimyasal tepkimede tepkimeden önce ve sonra toplam kütle ölçülüyor. Bu ölçümle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Toplam kütle artar.",
+      "Atomların türü değişir.",
+      "Toplam kütle azalır.",
+      "Toplam kütle değişmez, çünkü atomların türü ve sayısı korunur.",
+      "Yeni atomlar oluşur."
+     ],
+     "a": 3,
+     "e": "Kimyasal tepkimelerde atomlar yeniden düzenlenir; yeni atom oluşmaz ve kaybolmaz, bu yüzden kapalı kapta kütle korunur.",
+     "l": 2
+    },
+    {
+     "q": "Asit ile baz tepkimeye girdiğinde oluşan ürünler aşağıdakilerden hangisidir?",
+     "o": [
+      "Karbondioksit ve azot",
+      "Yalnızca asit",
+      "Tuz ve su",
+      "Metal ve gaz",
+      "Oksijen ve hidrojen"
+     ],
+     "a": 2,
+     "e": "Asit ile bazın tepkimesine nötrleşme denir; bu tepkimede tuz ve su oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Mide ekşimesi şikâyeti olan bir kişiye verilen antiasit ilaçlar hangi özelliktedir?",
+     "o": [
+      "Asidik",
+      "Hem asidik hem bazik",
+      "Radyoaktif",
+      "Nötr",
+      "Bazik"
+     ],
+     "a": 4,
+     "e": "Mide ekşimesi fazla asitten kaynaklanır; bazik antiasitler bu asidi nötrleştirir.",
+     "l": 2
+    },
+    {
+     "q": "pH değerleri 2, 7 ve 12 olan üç çözelti için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Üçü de asidiktir.",
+      "pH'ı 2 olan baziktir.",
+      "pH'ı 2 olan asidik, 7 olan nötr, 12 olan baziktir.",
+      "pH'ı 12 olan asidiktir.",
+      "pH'ı 7 olan baziktir."
+     ],
+     "a": 2,
+     "e": "pH 7'den küçükse asidik, 7 ise nötr, 7'den büyükse bazik çözeltidir.",
+     "l": 2
+    },
+    {
+     "q": "Fenolftalein ayıracı aşağıdakilerden hangisine damlatıldığında pembe renk oluşur?",
+     "o": [
+      "Limon suyu",
+      "Sirke",
+      "Portakal suyu",
+      "Saf su",
+      "Sabunlu su"
+     ],
+     "a": 4,
+     "e": "Fenolftalein bazik ortamda pembe renk alır; sabunlu su baziktir.",
+     "l": 2
+    },
+    {
+     "q": "Asit yağmurlarının oluşumunda etkili olan gazlar aşağıdakilerden hangisinde verilmiştir?",
+     "o": [
+      "Kükürt dioksit ve azot oksitler",
+      "Argon ve hidrojen",
+      "Oksijen ve azot",
+      "Helyum ve neon",
+      "Su buharı ve oksijen"
+     ],
+     "a": 0,
+     "e": "Fosil yakıtların yanmasıyla oluşan kükürt dioksit ve azot oksitler yağmur suyuyla birleşerek asit yağmurlarını oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Isı ile sıcaklık arasındaki farkla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Isı ve sıcaklık aynı kavramdır.",
+      "Sıcaklığın birimi joule'dür.",
+      "Isı termometreyle ölçülür.",
+      "Isı bir enerji türüdür, sıcaklık ise enerji değildir.",
+      "Sıcaklık kalorimetre kabıyla ölçülür."
+     ],
+     "a": 3,
+     "e": "Isı aktarılan enerjidir (joule, kalori); sıcaklık taneciklerin ortalama hareket enerjisinin göstergesidir ve enerji değildir.",
+     "l": 2
+    },
+    {
+     "q": "Sıcaklıkları farklı iki madde temas ettirildiğinde ısı alışverişiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Isı, kütlesi büyük maddeden küçüğe akar.",
+      "Isı, sıcaklığı yüksek maddeden düşük maddeye sıcaklıklar eşitlenene kadar akar.",
+      "Isı akışı hiç durmaz.",
+      "Sıcaklıklar eşitlenince ısı akışı hızlanır.",
+      "Isı soğuk maddeden sıcak maddeye akar."
+     ],
+     "a": 1,
+     "e": "Isı alışverişi sıcaktan soğuğa doğrudur ve iki madde ısıl dengeye gelince durur.",
+     "l": 2
+    },
+    {
+     "q": "Kıyı bölgelerde gece ile gündüz arasındaki sıcaklık farkının iç bölgelere göre az olmasının temel nedeni nedir?",
+     "o": [
+      "Karaların öz ısısının sudan büyük olması",
+      "Denizin hiç ısı almaması",
+      "Kıyılarda Güneş'in daha az doğması",
+      "Suyun öz ısısının düşük olması",
+      "Suyun öz ısısının yüksek olması"
+     ],
+     "a": 4,
+     "e": "Suyun öz ısısı yüksek olduğu için deniz geç ısınır ve geç soğur; bu da kıyılarda sıcaklık farkını azaltır.",
+     "l": 2
+    },
+    {
+     "q": "Saf bir madde erirken sıcaklığı için ne söylenebilir?",
+     "o": [
+      "Maddenin miktarına göre önce artar sonra azalır.",
+      "Önce azalır sonra artar.",
+      "Erime boyunca sabit kalır.",
+      "Sürekli azalır.",
+      "Sürekli artar."
+     ],
+     "a": 2,
+     "e": "Saf maddeler hâl değiştirirken aldıkları ısı tanecikler arası bağları zayıflatmak için kullanılır, sıcaklık sabit kalır.",
+     "l": 2
+    },
+    {
+     "q": "Ele dökülen kolonyanın serinlik hissi vermesinin nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Kolonyanın yoğuşması",
+      "Kolonyanın donması",
+      "Kolonyanın kimyasal tepkimeye girmesi",
+      "Kolonyanın buharlaşırken elden ısı alması",
+      "Kolonyanın elden ısı vermesi"
+     ],
+     "a": 3,
+     "e": "Buharlaşma ısı alarak gerçekleşir; kolonya buharlaşırken ısıyı elden aldığı için el serinler.",
+     "l": 2
+    },
+    {
+     "q": "Naftalinin dolapta zamanla küçülmesi hangi hâl değişimine örnektir?",
+     "o": [
+      "Donma",
+      "Süblimleşme",
+      "Kırağılaşma",
+      "Yoğuşma",
+      "Erime"
+     ],
+     "a": 1,
+     "e": "Naftalin katı hâlden doğrudan gaz hâline geçer; bu olaya süblimleşme denir.",
+     "l": 2
+    },
+    {
+     "q": "Türkiye'nin dünyada en büyük rezervine sahip olduğu ve cam, deterjan, seramik sanayisinde kullanılan maden aşağıdakilerden hangisidir?",
+     "o": [
+      "Bor",
+      "Uranyum",
+      "Bakır",
+      "Petrol",
+      "Altın"
+     ],
+     "a": 0,
+     "e": "Türkiye dünya bor rezervlerinin büyük bölümüne sahiptir; bor pek çok sanayi kolunda ham madde olarak kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "200 g suyun sıcaklığını 10 °C'den 30 °C'ye çıkarmak için kaç kalori ısı gerekir? (Suyun öz ısısı 1 cal/g°C)",
+     "o": [
+      "4000",
+      "400",
+      "6000",
+      "2000",
+      "200"
+     ],
+     "a": 0,
+     "e": "Q = kütle x öz ısı x sıcaklık değişimi = 200 x 1 x 20 = 4000 cal.",
+     "l": 3
+    },
+    {
+     "q": "Kütleleri ve ilk sıcaklıkları eşit olan su ve zeytinyağı özdeş ısıtıcılarla aynı süre ısıtılıyor. Zeytinyağının sıcaklığının daha çok arttığı gözleniyor. Bunun nedeni nedir?",
+     "o": [
+      "Zeytinyağının kütlesinin daha büyük olması",
+      "Zeytinyağına daha fazla ısı verilmesi",
+      "Zeytinyağının öz ısısının sudan küçük olması",
+      "Suyun ısı almaması",
+      "Zeytinyağının öz ısısının sudan büyük olması"
+     ],
+     "a": 2,
+     "e": "Eşit kütleli maddelere eşit ısı verildiğinde öz ısısı küçük olanın sıcaklığı daha çok artar.",
+     "l": 3
+    },
+    {
+     "q": "Saf bir katı ısıtılırken sıcaklık-zaman grafiğinde sıcaklığın bir süre sabit kaldığı iki bölüm görülüyor. Bu bölümler hangi olaylara karşılık gelir?",
+     "o": [
+      "Erime ve donma",
+      "Erime ve kaynama",
+      "Kaynama ve yoğuşma",
+      "Süblimleşme ve kırağılaşma",
+      "Donma ve yoğuşma"
+     ],
+     "a": 1,
+     "e": "Katı ısıtılırken önce erir, sonra sıvı kaynar; saf maddelerde bu iki hâl değişimi süresince sıcaklık sabit kalır.",
+     "l": 3
+    },
+    {
+     "q": "Kışın meyve bahçelerinde don tehlikesi olduğunda ağaçlara su püskürtülür. Bu uygulamanın amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Toprağın asitliğini artırmak",
+      "Ağaçların daha çok fotosentez yapması",
+      "Suyun erirken ısı alması",
+      "Suyun buharlaşarak ağaçları soğutması",
+      "Suyun donarken çevreye ısı vermesinden yararlanmak"
+     ],
+     "a": 4,
+     "e": "Su donarken çevreye ısı verir; bu ısı meyvelerin ve tomurcukların donmasını geciktirir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci X çözeltisinin mavi turnusolü kırmızıya çevirdiğini, magnezyum şeridiyle gaz çıkardığını gözlüyor. Bu çözelti için;\nI. pH değeri 7'den küçüktür.\nII. Suda OH⁻ iyonu oluşturur.\nIII. Bir bazla tepkimeye girerse tuz ve su oluşur.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Gözlemler X'in asit olduğunu gösterir; asitler pH < 7'dir, bazlarla nötrleşip tuz ve su oluşturur. OH⁻ oluşturmak bazların özelliğidir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdakilerden hangileri kimyasal değişimdir?\nI. Hamurun mayalanması\nII. Tuzun suda çözünmesi\nIII. Odunun yanması",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Mayalanma ve yanmada yeni maddeler oluşur; tuzun suda çözünmesinde tuzun kimliği değişmez, bu fiziksel değişimdir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Periyodik sistemle ilgili;\nI. 7 periyot ve 18 grup vardır.\nII. B grubu elementleri geçiş metalleridir.\nIII. Aynı periyottaki elementlerin kimyasal özellikleri benzerdir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 2,
+     "e": "Periyodik sistemde 7 periyot, 18 grup bulunur ve B grupları geçiş metalleridir; kimyasal özellikleri benzer olanlar aynı periyottakiler değil aynı gruptakilerdir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Bir göldeki suyun asitliğinin arttığı belirleniyor. Gölün eski hâline getirilmesi için aşağıdaki maddelerden hangisinin uygun miktarda eklenmesi en uygundur?",
+     "o": [
+      "Limon suyu",
+      "Sirke",
+      "Kükürt dioksit",
+      "Kireç (bazik bir madde)",
+      "Hidroklorik asit"
+     ],
+     "a": 3,
+     "e": "Asitlenmiş su ya da toprak, bazik bir madde olan kireçle nötrleştirilebilir; diğer seçenekler asitliği artırır.",
+     "l": 3
+    },
+    {
+     "q": "Kütleleri eşit, sıcaklıkları 20 °C ve 80 °C olan aynı cins iki su ısı yalıtımlı bir kapta karıştırılıyor. Isıl denge sağlandığında karışımın sıcaklığı kaç °C olur?",
+     "o": [
+      "100",
+      "40",
+      "50",
+      "60",
+      "80"
+     ],
+     "a": 2,
+     "e": "Aynı maddeden eşit kütleler karıştırıldığında son sıcaklık ilk sıcaklıkların ortalamasıdır: (20 + 80) / 2 = 50 °C.",
+     "l": 3
+    },
+    {
+     "q": "Kimya endüstrisiyle ilgili;\nI. İlaç, gübre ve plastik gibi ürünler kimya endüstrisinde üretilir.\nII. Kimyasal atıkların çevreye kontrolsüz bırakılması su ve toprak kirliliğine yol açabilir.\nIII. Kimya mühendisleri bu sektörde çalışan meslek gruplarından biridir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Kimya endüstrisi ilaç, gübre ve plastik üretir; atıkları doğru yönetilmezse çevreyi kirletir ve kimya mühendisleri bu sektörün temel meslek gruplarındandır.",
+     "l": 2,
+     "sabit": true
+    }
+   ]
+  },
+  {
+   "id": "fen_basit_makineler",
+   "title": "Basit Makineler",
+   "minutes": 6,
+   "summary": [
+    [
+     "Basit makine nedir?",
+     "Basit makineler, kuvvetin yönünü, büyüklüğünü ya da uygulama noktasını değiştirerek iş yapmayı kolaylaştıran araçlardır. Basit makineler işten veya enerjiden kazanç sağlamaz. Kuvvetten kazanç sağlanıyorsa yoldan kayıp, yoldan kazanç sağlanıyorsa kuvvetten kayıp vardır. Kuvvet kazancı = yük / uygulanan kuvvet."
+    ],
+    [
+     "Kaldıraç",
+     "Kaldıraç; destek noktası etrafında dönebilen sert bir çubuktur. Dengede kuvvet x kuvvet kolu = yük x yük kolu eşitliği geçerlidir. Kuvvet kolu (kuvvetin desteğe uzaklığı) yük kolundan uzunsa kuvvetten kazanç sağlanır."
+    ],
+    [
+     "Kaldıraç türleri",
+     "Destek ortada olanlar: makas, pense, tahterevalli, kerpeten; kuvvetten kazanç sağlanabilir de sağlanmayabilir de. Yük ortada olanlar: el arabası, ceviz kıracağı, gazoz açacağı; her zaman kuvvetten kazanç sağlar. Kuvvet ortada olanlar: cımbız, maşa, olta, ön kol; kuvvetten kazanç sağlamaz, yoldan ve hızdan kazanç sağlar."
+    ],
+    [
+     "Sabit makara",
+     "Sabit makara bir yere sabitlenir, yalnızca kendi ekseni etrafında döner. Ağırlığı önemsiz ip ve sürtünmesiz sistemde kuvvet yüke eşittir; kuvvetten kazanç yoktur, sadece kuvvetin yönü değişir. Bayrak direği ve kuyu makarası örnektir."
+    ],
+    [
+     "Hareketli makara ve palanga",
+     "Hareketli makara yükle birlikte hareket eder. Makara ağırlığı önemsizse yük iki ip tarafından taşındığı için kuvvet yükün yarısıdır; ancak ip, yükün yükseldiği mesafenin iki katı kadar çekilir. Sabit ve hareketli makaraların birlikte kullanıldığı sisteme palanga denir; kuvvet = yük / yükü taşıyan ip sayısı."
+    ],
+    [
+     "Eğik düzlem, vida ve kama",
+     "Eğik düzlemde kuvvet x eğik düzlemin boyu = yük x yükseklik. Yükseklik sabitken eğik düzlemin boyu uzadıkça gereken kuvvet azalır; rampa ve dağ yolları örnektir. Vida, eğik düzlemin bir silindir etrafına sarılmış hâlidir; vida adımı küçüldükçe gereken kuvvet azalır. Kama (balta, bıçak, keski) ise hareketli bir eğik düzlemdir; ince ve uzun kama daha az kuvvetle iş görür."
+    ],
+    [
+     "Çıkrık",
+     "Çıkrık, aynı eksen etrafında dönen farklı yarıçaplı iki silindirden oluşur. Kuvvet x kuvvetin uygulandığı kolun yarıçapı = yük x silindirin yarıçapı. Kuyu çıkrığı, kapı kolu, tornavida, direksiyon ve el matkabı çıkrık prensibiyle çalışır; kol uzadıkça gereken kuvvet azalır."
+    ],
+    [
+     "Dişli çarklar",
+     "Dişli çarklar hareketi ve kuvveti aktarır, dönme yönünü ve hızını değiştirebilir. Birbirine temas eden iki dişli zıt yönde döner; zincirle bağlanan dişliler (bisiklet) aynı yönde döner. Diş sayısı x devir sayısı her iki dişli için eşittir; diş sayısı az olan dişli daha çok tur atar. Aynı mile bağlı dişliler aynı yönde ve aynı sayıda döner."
+    ],
+    [
+     "Kasnaklar ve bileşik makineler",
+     "Kasnaklar kayışla birbirine bağlanır; düz kayışla bağlı kasnaklar aynı yönde, çapraz kayışla bağlı kasnaklar zıt yönde döner. Yarıçap x devir sayısı iki kasnak için eşittir. İki veya daha fazla basit makinenin bir araya gelmesiyle bileşik makineler oluşur: bisiklet, el matkabı, kıyma makinesi, konserve açacağı ve vinç örnektir."
+    ]
+   ],
+   "mustKnow": [
+    "Basit makineler işten/enerjiden kazanç sağlamaz; kuvvetten kazanç varsa yoldan kayıp vardır.",
+    "Kaldıraç: kuvvet x kuvvet kolu = yük x yük kolu.",
+    "Yük ortada (el arabası) her zaman kuvvet kazancı; kuvvet ortada (cımbız, maşa) hiç kuvvet kazancı yok.",
+    "Sabit makara: F = Y, yalnızca yön değişir; hareketli makara: F = Y/2, ip 2 kat çekilir.",
+    "Palanga: F = Y / taşıyan ip sayısı.",
+    "Eğik düzlem: F x L = Y x h; boy uzadıkça kuvvet azalır; vida ve kama eğik düzlem türüdür.",
+    "Temas eden dişliler zıt yönde, zincirli dişliler aynı yönde döner; diş sayısı x devir sabit.",
+    "Düz kayışlı kasnaklar aynı yön, çapraz kayışlı kasnaklar zıt yön."
+   ],
+   "haps": [
+    {
+     "f": "Basit makineler neden kazanç sağlamaz?",
+     "b": "İşten ve enerjiden; kuvvetten kazanç varsa yoldan kaybedilir.",
+     "hot": true
+    },
+    {
+     "f": "Sabit makara ne işe yarar?",
+     "b": "Kuvvetin yönünü değiştirir; kuvvetten kazanç sağlamaz."
+    },
+    {
+     "f": "Hareketli makarada kuvvet ne kadardır?",
+     "b": "Yükün yarısı (makara ağırlığı önemsizse); ip iki kat çekilir.",
+     "hot": true
+    },
+    {
+     "f": "Vida hangi basit makinenin özel bir türüdür?",
+     "b": "Eğik düzlemin (silindire sarılmış eğik düzlem)."
+    },
+    {
+     "f": "Cımbız hangi tür kaldıraçtır?",
+     "b": "Kuvvet ortada olan kaldıraç; kuvvetten kazanç sağlamaz.",
+     "hot": true
+    },
+    {
+     "f": "Birbirine temas eden iki dişli nasıl döner?",
+     "b": "Zıt yönde; zincirle bağlı olanlar aynı yönde."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Basit makineler aşağıdakilerden hangisinden kazanç sağlamaz?",
+     "o": [
+      "Kuvvetin yönünü değiştirmekten",
+      "Kuvvetten",
+      "İş ve enerjiden",
+      "Hızdan",
+      "Yoldan"
+     ],
+     "a": 2,
+     "e": "Basit makineler işi kolaylaştırır ama yapılan işten ya da enerjiden kazanç sağlamaz.",
+     "l": 1
+    },
+    {
+     "q": "Yalnızca kuvvetin yönünü değiştiren, kuvvetten kazanç sağlamayan basit makine aşağıdakilerden hangisidir?",
+     "o": [
+      "Palanga",
+      "Sabit makara",
+      "El arabası",
+      "Eğik düzlem",
+      "Hareketli makara"
+     ],
+     "a": 1,
+     "e": "Sabit makarada uygulanan kuvvet yüke eşittir; makara yalnızca kuvvetin yönünü değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "Vida, aşağıdaki basit makinelerden hangisinin özel bir türüdür?",
+     "o": [
+      "Kaldıraç",
+      "Makara",
+      "Çıkrık",
+      "Eğik düzlem",
+      "Dişli çark"
+     ],
+     "a": 3,
+     "e": "Vida, bir silindirin etrafına sarılmış eğik düzlem gibidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi yükün ortada olduğu bir kaldıraçtır?",
+     "o": [
+      "Makas",
+      "Maşa",
+      "Cımbız",
+      "Tahterevalli",
+      "El arabası"
+     ],
+     "a": 4,
+     "e": "El arabasında destek tekerlek, kuvvet kollardadır; yük ikisinin arasında yer alır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kuvvetin ortada olduğu bir kaldıraçtır?",
+     "o": [
+      "Cımbız",
+      "Pense",
+      "Ceviz kıracağı",
+      "El arabası",
+      "Gazoz açacağı"
+     ],
+     "a": 0,
+     "e": "Cımbızda destek uçta, yük diğer uçtadır; kuvvet ortadan uygulanır.",
+     "l": 1
+    },
+    {
+     "q": "Kuyudan su çekmek için kullanılan, kolu çevrilerek ipin bir silindire sarıldığı basit makine hangisidir?",
+     "o": [
+      "Çıkrık",
+      "Sabit makara",
+      "Kama",
+      "Eğik düzlem",
+      "Vida"
+     ],
+     "a": 0,
+     "e": "Kuyu çıkrığı aynı eksen etrafında dönen kol ve silindirden oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Balta ve bıçak hangi basit makine türüne örnektir?",
+     "o": [
+      "Dişli çark",
+      "Kama",
+      "Kasnak",
+      "Makara",
+      "Çıkrık"
+     ],
+     "a": 1,
+     "e": "Balta ve bıçak, keskin ağzıyla maddeyi yaran hareketli eğik düzlemler yani kamadır.",
+     "l": 1
+    },
+    {
+     "q": "Birbirine temas eden iki dişli çarkın dönme yönü için ne söylenebilir?",
+     "o": [
+      "Yönleri diş sayısına göre aynı olur.",
+      "Aynı yönde dönerler.",
+      "Biri dönerken diğeri durur.",
+      "Zıt yönde dönerler.",
+      "İkisi de hiç dönmez."
+     ],
+     "a": 3,
+     "e": "Birbirine geçmiş dişliler zıt yönde döner.",
+     "l": 1
+    },
+    {
+     "q": "Bisiklette pedal dişlisi ile arka teker dişlisi neyle birbirine bağlanır ve nasıl döner?",
+     "o": [
+      "Doğrudan temas eder, zıt yönde döner.",
+      "Hiç bağlantıları yoktur.",
+      "Zincirle bağlanır, aynı yönde döner.",
+      "Zincirle bağlanır, zıt yönde döner.",
+      "Kayışla bağlanır, zıt yönde döner."
+     ],
+     "a": 2,
+     "e": "Zincirle bağlanan dişliler aynı yönde döner.",
+     "l": 1
+    },
+    {
+     "q": "Sabit ve hareketli makaraların birlikte kullanıldığı sisteme ne ad verilir?",
+     "o": [
+      "Çıkrık",
+      "Kama",
+      "Kasnak",
+      "Vida",
+      "Palanga"
+     ],
+     "a": 4,
+     "e": "Sabit ve hareketli makaralardan oluşan sisteme palanga denir.",
+     "l": 1
+    },
+    {
+     "q": "Destek noktasından 4 m uzaklıktan kuvvet uygulanan bir kaldıraçta yük destekten 1 m uzaklıktadır. 200 N'luk yükü dengelemek için kaç N kuvvet gerekir?",
+     "o": [
+      "800",
+      "200",
+      "100",
+      "25",
+      "50"
+     ],
+     "a": 4,
+     "e": "Kuvvet x kuvvet kolu = yük x yük kolu: F x 4 = 200 x 1, buradan F = 50 N.",
+     "l": 2
+    },
+    {
+     "q": "Ağırlığı önemsiz bir hareketli makarayla 120 N'luk bir yük dengede tutuluyor. Uygulanan kuvvet kaç N'dur?",
+     "o": [
+      "120",
+      "30",
+      "240",
+      "60",
+      "40"
+     ],
+     "a": 3,
+     "e": "Hareketli makarada yük iki ip tarafından taşınır; kuvvet yükün yarısı yani 60 N olur.",
+     "l": 2
+    },
+    {
+     "q": "Ağırlığı önemsiz hareketli makarayla bir yük 1 m yükseltilmek isteniyor. İp kaç metre çekilmelidir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "0,5",
+      "4"
+     ],
+     "a": 1,
+     "e": "Hareketli makarada kuvvetten kazanç sağlanırken yoldan kayıp olur; yükü 1 m kaldırmak için ip 2 m çekilir.",
+     "l": 2
+    },
+    {
+     "q": "Bir palangada 400 N'luk yük 4 ip tarafından taşınmaktadır. Makara ağırlıkları önemsiz olduğuna göre yükü dengelemek için kaç N kuvvet gerekir?",
+     "o": [
+      "100",
+      "200",
+      "1600",
+      "400",
+      "50"
+     ],
+     "a": 0,
+     "e": "Palangada kuvvet = yük / taşıyan ip sayısı = 400 / 4 = 100 N.",
+     "l": 2
+    },
+    {
+     "q": "Boyu 6 m, yüksekliği 2 m olan sürtünmesiz bir eğik düzlemde 300 N ağırlığındaki bir kutu sabit hızla çıkarılıyor. Uygulanan kuvvet kaç N'dur?",
+     "o": [
+      "300",
+      "900",
+      "100",
+      "50",
+      "150"
+     ],
+     "a": 2,
+     "e": "Kuvvet x boy = yük x yükseklik: F x 6 = 300 x 2, buradan F = 100 N.",
+     "l": 2
+    },
+    {
+     "q": "600 N'luk bir yük bir basit makineyle 200 N'luk kuvvet uygulanarak dengeleniyor. Bu makinenin kuvvet kazancı kaçtır?",
+     "o": [
+      "3",
+      "6",
+      "4",
+      "0,3",
+      "2"
+     ],
+     "a": 0,
+     "e": "Kuvvet kazancı = yük / kuvvet = 600 / 200 = 3.",
+     "l": 2
+    },
+    {
+     "q": "Aynı yüksekliğe çıkan iki eğik düzlemden boyu daha uzun olan için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kuvvet kazancı azalır.",
+      "Yük daha kısa yol alır.",
+      "Gereken kuvvet daha fazladır.",
+      "Yapılan iş azalır.",
+      "Yükü çıkarmak için gereken kuvvet daha azdır."
+     ],
+     "a": 4,
+     "e": "Yükseklik sabitken eğik düzlemin boyu uzadıkça kuvvet azalır; ancak alınan yol artar, yapılan iş değişmez.",
+     "l": 2
+    },
+    {
+     "q": "Dağ yollarının zirveye dümdüz değil, dolambaçlı (zikzak) yapılmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Yapılan işi azaltmak",
+      "Yolu kısaltmak",
+      "Yükseklik farkını artırmak",
+      "Yolu uzatarak araçların daha az kuvvetle tırmanmasını sağlamak",
+      "Araçların daha çok yakıt harcaması"
+     ],
+     "a": 3,
+     "e": "Zikzak yollar uzun bir eğik düzlem gibidir; yol uzadıkça tırmanmak için gereken kuvvet azalır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisinde kuvvetten kazanç sağlanmaz, yalnızca yoldan ve hızdan kazanç sağlanır?",
+     "o": [
+      "El arabası",
+      "Maşa",
+      "Ceviz kıracağı",
+      "Kuyu çıkrığı",
+      "Hareketli makara"
+     ],
+     "a": 1,
+     "e": "Kuvvet ortada olan kaldıraçlarda (maşa) kuvvet kolu yük kolundan kısadır; kuvvetten kazanç yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Destek noktasının ortada olduğu bir kaldıraçta kuvvetten kazanç sağlanması için ne gerekir?",
+     "o": [
+      "Kaldıracın kısa olması",
+      "Yükün desteğin üzerinde olması",
+      "Kuvvet kolunun yük kolundan uzun olması",
+      "Yük kolunun kuvvet kolundan uzun olması",
+      "Kuvvet ile yük kolunun eşit olması"
+     ],
+     "a": 2,
+     "e": "Kuvvet kolu yük kolundan uzun olduğunda daha küçük kuvvetle daha büyük yük dengelenir.",
+     "l": 2
+    },
+    {
+     "q": "Yarıçapı 10 cm olan kuyu çıkrığının silindirine sarılı iple 500 N'luk kova taşınıyor. Kolun uzunluğu (yarıçapı) 50 cm ise kaç N kuvvet gerekir?",
+     "o": [
+      "50",
+      "250",
+      "100",
+      "500",
+      "2500"
+     ],
+     "a": 2,
+     "e": "Kuvvet x kol yarıçapı = yük x silindir yarıçapı: F x 50 = 500 x 10, buradan F = 100 N.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki araçlardan hangisi çıkrık prensibiyle çalışmaz?",
+     "o": [
+      "Kuyu çıkrığı",
+      "Kapı kolu",
+      "Direksiyon",
+      "Tornavida",
+      "Cımbız"
+     ],
+     "a": 4,
+     "e": "Tornavida, kapı kolu ve direksiyon çıkrık mantığıyla çalışır; cımbız bir kaldıraçtır.",
+     "l": 2
+    },
+    {
+     "q": "20 dişli A dişlisi 60 dişli B dişlisiyle temas hâlindedir. A dişlisi 3 tur döndüğünde B dişlisi kaç tur döner?",
+     "o": [
+      "1",
+      "6",
+      "3",
+      "9",
+      "2"
+     ],
+     "a": 0,
+     "e": "Diş sayısı x devir sayısı eşittir: 20 x 3 = 60 x n, buradan n = 1 tur.",
+     "l": 2
+    },
+    {
+     "q": "Çapraz kayışla birbirine bağlanan iki kasnağın dönme yönleri için ne söylenebilir?",
+     "o": [
+      "Küçük kasnak dönmez.",
+      "Büyük kasnak dönmez.",
+      "Kasnaklar hiç dönmez.",
+      "Zıt yönde dönerler.",
+      "Aynı yönde dönerler."
+     ],
+     "a": 3,
+     "e": "Düz kayışla bağlı kasnaklar aynı yönde, çapraz kayışla bağlı kasnaklar zıt yönde döner.",
+     "l": 2
+    },
+    {
+     "q": "Yarıçapı 10 cm olan bir kasnak düz kayışla yarıçapı 30 cm olan kasnağa bağlıdır. Küçük kasnak 6 tur döndüğünde büyük kasnak kaç tur döner?",
+     "o": [
+      "6",
+      "2",
+      "3",
+      "1",
+      "18"
+     ],
+     "a": 1,
+     "e": "Yarıçap x tur sayısı eşittir: 10 x 6 = 30 x n, buradan n = 2 tur.",
+     "l": 2
+    },
+    {
+     "q": "Aynı mile (eksene) bağlı iki dişli çark için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Zıt yönde dönerler.",
+      "Aynı yönde ve aynı sayıda tur atarlar.",
+      "Biri dönerken diğeri durur.",
+      "Büyük dişli daha çok tur atar.",
+      "Küçük dişli daha çok tur atar."
+     ],
+     "a": 1,
+     "e": "Aynı mile bağlı dişliler birlikte döner; yönleri ve tur sayıları aynıdır.",
+     "l": 2
+    },
+    {
+     "q": "Vida adımı (iki diş arası uzaklık) küçük olan bir vida için hangisi doğrudur?",
+     "o": [
+      "Vidalamak için daha fazla kuvvet gerekir.",
+      "Vida hiç ilerlemez.",
+      "Yapılan iş azalır.",
+      "Vida daha hızlı ilerler.",
+      "Vidalamak için daha az kuvvet gerekir ama daha çok tur atılır."
+     ],
+     "a": 4,
+     "e": "Vida adımı küçüldükçe her turda vida daha az ilerler; kuvvetten kazanç artar, yoldan kayıp olur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bileşik bir makinedir?",
+     "o": [
+      "Cımbız",
+      "Makas",
+      "Rampa",
+      "Bisiklet",
+      "Sabit makara"
+     ],
+     "a": 3,
+     "e": "Bisiklet; dişliler, çıkrık (pedal, tekerlek) ve kaldıraç (fren kolu) gibi birden fazla basit makineden oluşan bileşik bir makinedir.",
+     "l": 2
+    },
+    {
+     "q": "Bayrak direğinin tepesindeki sabit makara ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "İpi aşağı çekerek bayrağın yukarı çıkmasını sağlar.",
+      "İpi yarı mesafe çekmeyi sağlar.",
+      "Bayrağı kaldırmak için gereken kuvveti yarıya indirir.",
+      "Yapılan işi azaltır.",
+      "Bayrağın ağırlığını azaltır."
+     ],
+     "a": 0,
+     "e": "Sabit makara kuvvetin yönünü değiştirir; aşağı çekilen ip bayrağı yukarı taşır, kuvvet kazancı yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Basit makinelerle ilgili;\nI. Kuvvetin yönünü değiştirebilirler.\nII. Kuvvetten kazanç sağlandığında yoldan kayıp olur.\nIII. Enerjiden kazanç sağlarlar.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 2,
+     "e": "Basit makineler kuvvetin yönünü veya büyüklüğünü değiştirir; kuvvetten kazanç varsa yoldan kayıp vardır. Enerjiden kazanç sağlamazlar.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Eşit bölmeli, ağırlığı önemsiz bir kaldıraçta destek tam ortadadır. Desteğin solunda 3. bölmeye 40 N'luk yük asılıyor. Kaldıracın dengede kalması için sağda 2. bölmeye kaç N'luk yük asılmalıdır?",
+     "o": [
+      "30",
+      "120",
+      "60",
+      "40",
+      "80"
+     ],
+     "a": 2,
+     "e": "Dengede sol ve sağdaki yük x uzaklık çarpımları eşit olmalıdır: 40 x 3 = Y x 2, buradan Y = 60 N.",
+     "l": 3
+    },
+    {
+     "q": "Ağırlığı önemsiz bir sabit makara ile bir hareketli makaradan oluşan sistemde hareketli makaraya 300 N'luk yük asılıyor. Sabit makaradan geçen ipin ucundan kaç N kuvvet uygulanmalıdır?",
+     "o": [
+      "600",
+      "150",
+      "300",
+      "75",
+      "100"
+     ],
+     "a": 1,
+     "e": "Yükü hareketli makaranın iki ipi taşır; kuvvet 300 / 2 = 150 N olur. Sabit makara yalnızca kuvvetin yönünü değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Bir kişi 400 N'luk yükü 1 m yüksekliğe, boyu 4 m olan sürtünmesiz rampa ile 100 N kuvvetle çıkarıyor. Aynı yükü doğrudan kaldırsaydı yapılan işle ilgili ne söylenebilir?",
+     "o": [
+      "Rampa ile yapılan iş dört kat azdır.",
+      "Doğrudan kaldırınca iş yapılmaz.",
+      "İki durumda da yapılan iş aynıdır.",
+      "Rampa ile yapılan iş dört kat fazladır.",
+      "Rampa ile hiç iş yapılmaz."
+     ],
+     "a": 2,
+     "e": "Rampada 100 N x 4 m = 400 J, doğrudan kaldırırken 400 N x 1 m = 400 J iş yapılır; basit makineler işten kazanç sağlamaz.",
+     "l": 3
+    },
+    {
+     "q": "A, B ve C dişlileri sırasıyla birbirine temas etmektedir (A ile B, B ile C). A dişlisi saat yönünde dönerse C dişlisi hangi yönde döner?",
+     "o": [
+      "Saat yönünde",
+      "Diş sayısı bilinmeden yön söylenemez",
+      "Saat yönünün tersine",
+      "Önce saat yönünde sonra tersine",
+      "C dişlisi dönmez"
+     ],
+     "a": 0,
+     "e": "A saat yönünde dönerse temas eden B ters yönde, B ile temas eden C ise yine saat yönünde döner.",
+     "l": 3
+    },
+    {
+     "q": "Aynı mile bağlı K ve L dişlilerinden L dişlisi 40 dişli M dişlisiyle temas etmektedir. K dişlisi 4 tur döndüğünde L'nin diş sayısı 20 ise M dişlisi kaç tur döner?",
+     "o": [
+      "4",
+      "8",
+      "1",
+      "16",
+      "2"
+     ],
+     "a": 4,
+     "e": "K ile L aynı mile bağlı olduğu için L de 4 tur döner. L ile M temas ettiğinden 20 x 4 = 40 x n, buradan n = 2 tur.",
+     "l": 3
+    },
+    {
+     "q": "El arabası ile ilgili;\nI. Yükün ortada olduğu bir kaldıraçtır.\nII. Her zaman kuvvetten kazanç sağlar.\nIII. Destek noktası tekerleğin bulunduğu yerdir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "El arabasında destek tekerlek, yük kasada, kuvvet kollardadır; kuvvet kolu yük kolundan hep uzun olduğu için kuvvetten kazanç sağlar.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Tahterevallide oturan iki çocuk için;\nI. Ağır olan çocuk desteğe daha yakın oturursa denge sağlanabilir.\nII. Destek, iki çocuğun arasındadır.\nIII. Çocukların ağırlıkları eşit değilse hiçbir şekilde denge sağlanamaz.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Tahterevalli destek ortada olan bir kaldıraçtır; ağır olan çocuk desteğe yaklaşınca çarpımlar eşitlenebilir, bu yüzden ağırlıklar farklıyken de denge kurulabilir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Bir el matkabında kol çevrilerek dişliler aracılığıyla matkap ucunun hızlı dönmesi sağlanır. Bu düzenekte kolun bağlı olduğu büyük dişliyle ilgili hangisi doğrudur?",
+     "o": [
+      "Dişliler enerjiden kazanç sağlar.",
+      "Büyük dişli küçük dişliden daha çok tur atar.",
+      "İki dişli aynı yönde ve aynı hızda döner.",
+      "Büyük dişli bir tur dönerken temas ettiği küçük dişli birden çok tur atar.",
+      "Küçük dişli hiç dönmez."
+     ],
+     "a": 3,
+     "e": "Diş sayısı x tur sayısı eşit olduğundan diş sayısı az olan küçük dişli daha çok tur atar; böylece matkap ucu hızlı döner.",
+     "l": 3
+    },
+    {
+     "q": "Ağırlığı 500 N olan bir yük, ağırlıkları önemsiz makaralardan oluşan bir palanga ile 125 N kuvvetle dengeleniyor. Yükü taşıyan ip sayısı kaçtır?",
+     "o": [
+      "4",
+      "5",
+      "3",
+      "2",
+      "6"
+     ],
+     "a": 0,
+     "e": "Palangada kuvvet = yük / ip sayısı; 125 = 500 / n, buradan n = 4.",
+     "l": 3
+    },
+    {
+     "q": "Bir ustanın 1 m uzunluğundaki levyeyle taşı kaldırırken ellerini levyenin ucundan desteğe doğru kaydırdığında zorlandığını gözlüyor. Bunun nedeni nedir?",
+     "o": [
+      "Desteğin yer değiştirmesi",
+      "Yük kolunun kısalması",
+      "Kuvvet kolunun uzaması",
+      "Kuvvet kolu kısaldığı için daha büyük kuvvet gerekmesi",
+      "Taşın ağırlığının artması"
+     ],
+     "a": 3,
+     "e": "Eller desteğe yaklaştıkça kuvvet kolu kısalır; aynı yükü dengelemek için daha büyük kuvvet uygulamak gerekir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "fen_enerji_cevre",
+   "title": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "minutes": 8,
+   "summary": [
+    [
+     "Besin zinciri ve besin ağı",
+     "Canlılar arasındaki beslenme ilişkisinin sıralanmasına besin zinciri, birbirine bağlı birden çok besin zincirine besin ağı denir. Üreticiler (bitkiler, algler) güneş enerjisini fotosentezle besindeki kimyasal enerjiye dönüştürür. Tüketiciler (otçul, etçil, hepçil) besinlerini dışarıdan alır. Ayrıştırıcılar (bakteri ve mantarlar) ölü canlıları parçalayarak maddeleri toprağa geri kazandırır."
+    ],
+    [
+     "Enerji piramidi ve biyolojik birikim",
+     "Besin zincirinde enerji üreticiden tüketicilere doğru aktarılır ve her basamakta enerjinin büyük bölümü yaşamsal faaliyetlerde kullanılıp ısı olarak kaybolur; bir üst basamağa ortalama %10 kadarı geçer. Bu yüzden piramidin tabanındaki üreticilerin enerjisi ve sayısı en fazladır. Kolay parçalanamayan zararlı maddeler (bazı tarım ilaçları, ağır metaller) besin zincirinin üst basamaklarına doğru giderek daha yoğun birikir; buna biyolojik birikim denir."
+    ],
+    [
+     "Fotosentez",
+     "Fotosentez, yeşil bitkilerin ve bazı canlıların ışık enerjisini kullanarak karbondioksit ve sudan besin (glikoz) ve oksijen ürettiği olaydır: karbondioksit + su + ışık enerjisi → besin + oksijen. Fotosentez kloroplastlarda bulunan klorofil sayesinde gerçekleşir; ışık enerjisi kimyasal enerjiye dönüşür. Üretilen besin tüm besin zincirlerinin temelini oluşturur, açığa çıkan oksijen ise canlıların solunumunda kullanılır."
+    ],
+    [
+     "Fotosentez hızını etkileyenler",
+     "Işık şiddeti, karbondioksit miktarı, sıcaklık, su miktarı, ışığın rengi, klorofil miktarı ve yaprak yapısı fotosentez hızını etkiler. Belli bir sınıra kadar ışık şiddeti ve karbondioksit arttıkça fotosentez hızlanır. Fotosentez kırmızı ve mavi ışıkta en hızlı, yeşil ışıkta en yavaş gerçekleşir; çünkü yeşil ışık büyük ölçüde yansıtılır. Sıcaklığın çok artması enzimlerin yapısını bozarak fotosentezi yavaşlatır."
+    ],
+    [
+     "Solunum",
+     "Solunum, besinlerdeki kimyasal enerjinin hücrede canlının kullanabileceği enerjiye (ATP) dönüştürülmesidir; tüm canlılar gece gündüz solunum yapar. Oksijenli solunum mitokondride gerçekleşir: besin + oksijen → karbondioksit + su + enerji. Oksijensiz solunum (fermantasyon) oksijen olmadan yapılır ve daha az enerji verir. Maya mantarları etil alkol fermantasyonu yapar; açığa çıkan karbondioksit hamuru kabartır. Laktik asit fermantasyonu yoğurt yapımında kullanılır; yoğun egzersizde kaslarda biriken laktik asit yorgunluğa yol açar."
+    ],
+    [
+     "Madde döngüleri",
+     "Su döngüsünde buharlaşma, bitkilerde terleme, yoğuşma ve yağış ile su sürekli dolaşır. Karbon döngüsünde karbondioksit fotosentezle besine bağlanır; solunum, yanma ve ayrıştırıcıların faaliyetleriyle yeniden atmosfere döner. Oksijen döngüsü fotosentez ve solunumla birbirini dengeler. Azot atmosferin yaklaşık %78'ini oluşturur ama çoğu canlı azotu doğrudan kullanamaz; azot bağlayan bakteriler (baklagil köklerindekiler gibi) ve şimşekler azotu canlıların kullanabileceği bileşiklere dönüştürür."
+    ],
+    [
+     "İnsan etkisi ve küresel sorunlar",
+     "Fosil yakıt kullanımı, ormansızlaşma ve yanlış tarım uygulamaları madde döngülerinin dengesini bozar. Atmosferdeki karbondioksitin artması küresel ısınmaya; aşırı gübre kullanımı su kirliliğine yol açar. Hava, su ve toprak kirliliği canlı türlerinin azalmasına neden olur."
+    ],
+    [
+     "Sürdürülebilir kalkınma",
+     "Sürdürülebilir kalkınma, bugünün ihtiyaçlarını gelecek nesillerin kendi ihtiyaçlarını karşılama olanağını tehlikeye atmadan karşılamaktır. Kaynakların verimli kullanımı, yenilenebilir enerji, su tasarrufu, ağaçlandırma ve sıfır atık uygulamaları bu anlayışın parçasıdır. Doğal kaynakların bilinçsizce tüketilmesi gelecekte kaynak sıkıntısına yol açar."
+    ],
+    [
+     "Geri dönüşüm",
+     "Kullanılmış kâğıt, cam, metal ve plastik gibi atıkların işlenerek yeniden ham madde olarak kullanılmasına geri dönüşüm denir. Geri dönüşüm doğal kaynakları korur, enerji tasarrufu sağlar, çöp miktarını ve çevre kirliliğini azaltır. Atık piller ve elektronik atıklar zararlı maddeler içerdiğinden ayrı toplanmalıdır. Kâğıdın geri dönüştürülmesi ağaç kesimini azaltır."
+    ]
+   ],
+   "mustKnow": [
+    "Üretici → otçul → etçil; ayrıştırıcılar (bakteri, mantar) maddeyi doğaya geri kazandırır.",
+    "Enerji üst basamaklara giderek azalır (yaklaşık %10'u aktarılır); zararlı maddeler üstte birikir.",
+    "Fotosentez: karbondioksit + su + ışık → besin + oksijen; kloroplastta, ışık → kimyasal enerji.",
+    "Fotosentez kırmızı ve mavi ışıkta hızlı, yeşil ışıkta en yavaş.",
+    "Oksijenli solunum mitokondride: besin + oksijen → karbondioksit + su + enerji.",
+    "Fermantasyon: maya → etil alkol + CO₂ (hamur kabarması); laktik asit → yoğurt, kas yorgunluğu.",
+    "Azotu bağlayan bakteriler ve şimşek azotu kullanılabilir hâle getirir; havanın yaklaşık %78'i azot.",
+    "Sürdürülebilir kalkınma: gelecek nesillerin haklarını koruyarak bugünün ihtiyaçlarını karşılamak."
+   ],
+   "haps": [
+    {
+     "f": "Fotosentezin girdileri ve ürünleri nelerdir?",
+     "b": "Girdiler: karbondioksit, su, ışık. Ürünler: besin (glikoz) ve oksijen.",
+     "hot": true
+    },
+    {
+     "f": "Fotosentez en yavaş hangi renk ışıkta gerçekleşir?",
+     "b": "Yeşil ışıkta (büyük ölçüde yansıtılır)."
+    },
+    {
+     "f": "Oksijenli solunum hücrenin hangi organelinde yapılır?",
+     "b": "Mitokondride.",
+     "hot": true
+    },
+    {
+     "f": "Hamurun kabarmasını sağlayan gaz hangisidir?",
+     "b": "Maya mantarlarının fermantasyonuyla açığa çıkan karbondioksit."
+    },
+    {
+     "f": "Biyolojik birikim nedir?",
+     "b": "Zararlı maddelerin besin zincirinin üst basamaklarında giderek daha yoğun birikmesi.",
+     "hot": true
+    },
+    {
+     "f": "Atmosferdeki azotu bağlayan canlılar hangileridir?",
+     "b": "Azot bağlayan bakteriler (ör. baklagil köklerindeki bakteriler)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Fotosentez sonucunda açığa çıkan gaz aşağıdakilerden hangisidir?",
+     "o": [
+      "Karbondioksit",
+      "Oksijen",
+      "Metan",
+      "Hidrojen",
+      "Azot"
+     ],
+     "a": 1,
+     "e": "Fotosentezde karbondioksit ve su kullanılarak besin üretilir ve oksijen açığa çıkar.",
+     "l": 1
+    },
+    {
+     "q": "Besin zincirinin ilk halkasında hangi canlılar bulunur?",
+     "o": [
+      "Üreticiler",
+      "Otçullar",
+      "Ayrıştırıcılar",
+      "Hepçiller",
+      "Etçiller"
+     ],
+     "a": 0,
+     "e": "Besin zinciri, güneş enerjisini besine dönüştüren üreticilerle başlar.",
+     "l": 1
+    },
+    {
+     "q": "Ölü bitki ve hayvanları parçalayarak maddelerin doğaya geri dönmesini sağlayan canlılar hangileridir?",
+     "o": [
+      "Etçil hayvanlar",
+      "Otçul hayvanlar",
+      "Yeşil bitkiler",
+      "Algler",
+      "Bakteri ve mantarlar"
+     ],
+     "a": 4,
+     "e": "Bakteri ve mantarlar ayrıştırıcıdır; ölü canlıları parçalayarak maddeleri toprağa kazandırır.",
+     "l": 1
+    },
+    {
+     "q": "Oksijenli solunum hücrenin hangi organelinde gerçekleşir?",
+     "o": [
+      "Ribozom",
+      "Hücre zarı",
+      "Mitokondri",
+      "Koful",
+      "Kloroplast"
+     ],
+     "a": 2,
+     "e": "Oksijenli solunum mitokondride gerçekleşir ve besindeki enerji ATP'ye dönüştürülür.",
+     "l": 1
+    },
+    {
+     "q": "Fotosentezde ışık enerjisini soğuran yeşil pigment aşağıdakilerden hangisidir?",
+     "o": [
+      "Karoten",
+      "Melanin",
+      "İnsülin",
+      "Klorofil",
+      "Hemoglobin"
+     ],
+     "a": 3,
+     "e": "Kloroplastlarda bulunan klorofil ışık enerjisini soğurarak fotosentezin gerçekleşmesini sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Hamurun mayalanarak kabarmasını sağlayan gaz aşağıdakilerden hangisidir?",
+     "o": [
+      "Hidrojen",
+      "Azot",
+      "Helyum",
+      "Karbondioksit",
+      "Oksijen"
+     ],
+     "a": 3,
+     "e": "Maya mantarları oksijensiz solunumla etil alkol ve karbondioksit üretir; karbondioksit hamuru kabartır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi geri dönüştürülebilen atıklardan biri değildir?",
+     "o": [
+      "Alüminyum kutu",
+      "Gazete kâğıdı",
+      "Yemek artıkları ile kirlenmiş peçete",
+      "Plastik su şişesi",
+      "Cam şişe"
+     ],
+     "a": 2,
+     "e": "Cam, metal, temiz kâğıt ve plastik geri dönüştürülebilir; yemekle kirlenmiş peçete geri dönüşüme uygun değildir.",
+     "l": 1
+    },
+    {
+     "q": "Atmosferde hacimce en fazla bulunan gaz aşağıdakilerden hangisidir?",
+     "o": [
+      "Karbondioksit",
+      "Azot",
+      "Su buharı",
+      "Oksijen",
+      "Argon"
+     ],
+     "a": 1,
+     "e": "Atmosferin yaklaşık %78'i azottur.",
+     "l": 1
+    },
+    {
+     "q": "Tüm canlıların gerçekleştirdiği yaşamsal olay aşağıdakilerden hangisidir?",
+     "o": [
+      "Solunum",
+      "Fotosentez",
+      "Avlanma",
+      "Polen üretimi",
+      "Kemosentez"
+     ],
+     "a": 0,
+     "e": "Fotosentezi yalnızca bazı canlılar yapar; solunumu ise tüm canlılar gece gündüz yapar.",
+     "l": 1
+    },
+    {
+     "q": "Bugünün ihtiyaçlarını, gelecek nesillerin ihtiyaçlarını karşılama olanağını tehlikeye atmadan karşılama anlayışına ne ad verilir?",
+     "o": [
+      "Ormansızlaşma",
+      "Kentleşme",
+      "Sanayileşme",
+      "Biyolojik birikim",
+      "Sürdürülebilir kalkınma"
+     ],
+     "a": 4,
+     "e": "Sürdürülebilir kalkınma, kaynakları gelecek nesillerin haklarını gözeterek kullanmayı amaçlar.",
+     "l": 1
+    },
+    {
+     "q": "Fotosentezle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Oksijen kullanılır, karbondioksit açığa çıkar.",
+      "Mitokondride gerçekleşir.",
+      "Yalnızca gece gerçekleşir.",
+      "Işık enerjisi besindeki kimyasal enerjiye dönüşür.",
+      "Kimyasal enerji ışık enerjisine dönüşür."
+     ],
+     "a": 3,
+     "e": "Fotosentezde ışık enerjisi, üretilen besinde kimyasal enerji olarak depolanır; olay kloroplastta gerçekleşir.",
+     "l": 2
+    },
+    {
+     "q": "Ot → çekirge → kurbağa → yılan → kartal besin zincirinde enerji miktarı en fazla olan halka hangisidir?",
+     "o": [
+      "Yılan",
+      "Kartal",
+      "Çekirge",
+      "Kurbağa",
+      "Ot"
+     ],
+     "a": 4,
+     "e": "Enerji, üreticiden tüketicilere aktarılırken her basamakta azalır; en fazla enerji üretici olan ottadır.",
+     "l": 2
+    },
+    {
+     "q": "Ot → çekirge → kurbağa → yılan → kartal besin zincirinde ortama karışan ve canlılarca parçalanamayan bir tarım ilacının en yoğun bulunacağı canlı hangisidir?",
+     "o": [
+      "Kartal",
+      "Yılan",
+      "Ot",
+      "Kurbağa",
+      "Çekirge"
+     ],
+     "a": 0,
+     "e": "Parçalanamayan zararlı maddeler besin zincirinin üst basamaklarına doğru birikerek yoğunlaşır; en yoğun son halkada bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Besin zincirinde bir üst basamağa aktarılan enerjinin yaklaşık oranı nedir?",
+     "o": [
+      "%100",
+      "%1",
+      "%10",
+      "%90",
+      "%50"
+     ],
+     "a": 2,
+     "e": "Her basamakta enerjinin büyük kısmı yaşamsal faaliyetlerde kullanılır ve ısı olarak kaybolur; üst basamağa ortalama %10 kadarı geçer.",
+     "l": 2
+    },
+    {
+     "q": "Fotosentez en yavaş hangi renk ışık altında gerçekleşir?",
+     "o": [
+      "Kırmızı",
+      "Yeşil",
+      "Beyaz",
+      "Mavi",
+      "Mor"
+     ],
+     "a": 1,
+     "e": "Klorofil yeşil ışığı büyük ölçüde yansıttığı için fotosentez yeşil ışıkta en yavaş gerçekleşir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi fotosentez hızını etkileyen faktörlerden biri değildir?",
+     "o": [
+      "Karbondioksit miktarı",
+      "Sıcaklık",
+      "Işık şiddeti",
+      "Bitkinin bulunduğu saksının rengi",
+      "Su miktarı"
+     ],
+     "a": 3,
+     "e": "Işık şiddeti, karbondioksit, sıcaklık ve su fotosentez hızını etkiler; saksının rengi doğrudan bir etken değildir.",
+     "l": 2
+    },
+    {
+     "q": "Oksijenli solunumun ürünleri aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Glikoz ve su",
+      "Oksijen ve besin",
+      "Karbondioksit, su ve enerji",
+      "Etil alkol ve oksijen",
+      "Laktik asit ve enerji"
+     ],
+     "a": 2,
+     "e": "Oksijenli solunumda besin oksijenle parçalanır; karbondioksit, su ve enerji oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Yoğun egzersiz sonrasında kaslarda yorgunluk ve ağrı hissedilmesinin nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Etil alkol oluşması",
+      "Kas hücrelerinin klorofil üretmesi",
+      "Kaslarda oksijen birikmesi",
+      "Kaslarda fotosentez yapılması",
+      "Oksijensiz solunumla laktik asit birikmesi"
+     ],
+     "a": 4,
+     "e": "Oksijen yetersiz kaldığında kas hücreleri oksijensiz solunum yapar ve oluşan laktik asit yorgunluğa yol açar.",
+     "l": 2
+    },
+    {
+     "q": "Yoğurdun mayalanması hangi olayla gerçekleşir?",
+     "o": [
+      "Laktik asit fermantasyonu",
+      "Terleme",
+      "Fotosentez",
+      "Etil alkol fermantasyonu",
+      "Oksijenli solunum"
+     ],
+     "a": 0,
+     "e": "Yoğurt bakterileri sütteki şekeri laktik asit fermantasyonuyla laktik aside dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "Fotosentez ve oksijenli solunumu karşılaştıran ifadelerden hangisi doğrudur?",
+     "o": [
+      "Fotosentezi tüm canlılar yapar.",
+      "Fotosentezde karbondioksit kullanılır, solunumda karbondioksit açığa çıkar.",
+      "Solunumda ışık enerjisi kimyasal enerjiye dönüşür.",
+      "Solunum yalnızca gündüz gerçekleşir.",
+      "İkisinde de oksijen açığa çıkar."
+     ],
+     "a": 1,
+     "e": "Fotosentez karbondioksiti kullanıp oksijen üretir; solunum oksijeni kullanıp karbondioksit üretir. Bu iki olay birbirini tamamlar.",
+     "l": 2
+    },
+    {
+     "q": "Karbon döngüsünde atmosferdeki karbondioksiti azaltan olay aşağıdakilerden hangisidir?",
+     "o": [
+      "Fotosentez",
+      "Solunum",
+      "Ölü canlıların ayrışması",
+      "Orman yangınları",
+      "Fosil yakıtların yanması"
+     ],
+     "a": 0,
+     "e": "Fotosentezle karbondioksit besine bağlanarak atmosferden uzaklaştırılır; diğer olaylar atmosfere karbondioksit verir.",
+     "l": 2
+    },
+    {
+     "q": "Su döngüsünde bitkilerin yapraklarından su buharı atmasına ne ad verilir?",
+     "o": [
+      "Sızma",
+      "Yağış",
+      "Erime",
+      "Terleme",
+      "Yoğuşma"
+     ],
+     "a": 3,
+     "e": "Bitkiler yaprak yüzeylerinden su buharı verir; bu olaya terleme denir ve su döngüsüne katkı sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Baklagillerin (fasulye, nohut gibi) ekildiği toprakların azot bakımından zenginleşmesinin nedeni nedir?",
+     "o": [
+      "Toprağa oksijen vermeleri",
+      "Yapraklarının azot üretmesi",
+      "Köklerinde azot bağlayan bakterilerin yaşaması",
+      "Fotosentezle azot açığa çıkarmaları",
+      "Köklerinin karbondioksit tutması"
+     ],
+     "a": 2,
+     "e": "Baklagil köklerindeki bakteriler havadaki azotu bitkilerin kullanabileceği bileşiklere dönüştürür ve toprağı zenginleştirir.",
+     "l": 2
+    },
+    {
+     "q": "Atmosferdeki azotun büyük kısmını canlılar neden doğrudan kullanamaz?",
+     "o": [
+      "Azot zehirli bir gaz olduğu için",
+      "Canlıların azota hiç ihtiyacı olmadığı için",
+      "Azot yalnızca suda bulunduğu için",
+      "Atmosferde çok az azot bulunduğu için",
+      "Azot gazı çok kararlı olduğu için canlılar onu doğrudan bağlayamaz."
+     ],
+     "a": 4,
+     "e": "Azot gazı tepkimeye kolay girmez; ancak azot bağlayan bakteriler ve şimşekler onu kullanılabilir bileşiklere dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi sürdürülebilir kalkınmaya uygun bir davranış değildir?",
+     "o": [
+      "Güneş enerjisinden yararlanılması",
+      "Kullanılan pillerin evsel çöpe atılması",
+      "Toplu taşıma kullanılması",
+      "Damla sulama yöntemi kullanılması",
+      "Atıkların türüne göre ayrıştırılması"
+     ],
+     "a": 1,
+     "e": "Atık piller zararlı maddeler içerir ve ayrı toplanmalıdır; evsel çöpe atılması toprak ve suyu kirletir.",
+     "l": 2
+    },
+    {
+     "q": "Kâğıdın geri dönüştürülmesinin en doğrudan yararı aşağıdakilerden hangisidir?",
+     "o": [
+      "Çöp miktarının artması",
+      "Hava kirliliğinin artması",
+      "Ağaç kesiminin azalması",
+      "Su tüketiminin artması",
+      "Fosil yakıtların artması"
+     ],
+     "a": 2,
+     "e": "Kâğıt ağaçtan üretilir; geri dönüşüm yeni kâğıt için kesilecek ağaç sayısını azaltır.",
+     "l": 2
+    },
+    {
+     "q": "Bir ormandaki tüm ayrıştırıcılar ortadan kalksaydı aşağıdakilerden hangisi gerçekleşirdi?",
+     "o": [
+      "Ölü canlılar birikir, toprağa mineral dönüşü azalırdı.",
+      "Atmosferdeki oksijen sürekli artardı.",
+      "Toprak daha verimli hâle gelirdi.",
+      "Besin zinciri daha uzun olurdu.",
+      "Fotosentez hızı artardı."
+     ],
+     "a": 0,
+     "e": "Ayrıştırıcılar olmazsa ölü canlılar parçalanamaz ve madde döngüleri aksar; toprak verimliliği düşer.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki canlılardan hangisi hem otçul hem etçil beslenen (hepçil) bir canlıdır?",
+     "o": [
+      "Koyun",
+      "Ayı",
+      "Kartal",
+      "Aslan",
+      "Tavşan"
+     ],
+     "a": 1,
+     "e": "Ayı hem bitkisel hem hayvansal besinlerle beslenir; tavşan ve koyun otçul, aslan ve kartal etçildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir besin ağında yer alan otçul canlıların sayısı aniden azalırsa;\nI. Bitkilerin sayısında artış görülebilir.\nII. Otçullarla beslenen etçillerin sayısı azalabilir.\nIII. Ekosistemin dengesi bozulabilir.\nyargılarından hangileri beklenir?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Otçullar azalınca bitkiler daha az tüketilip artabilir, besin bulamayan etçiller azalabilir ve böylece ekosistem dengesi bozulur.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Karbon döngüsünde atmosfere karbondioksit veren olaylar;\nI. Canlıların solunumu\nII. Fosil yakıtların yakılması\nIII. Fotosentez\nolaylarından hangileridir?",
+     "o": [
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Solunum ve yanma atmosfere karbondioksit verir; fotosentez ise atmosferden karbondioksit alır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Bir öğrenci su bitkisi bulunan deney tüplerini lambaya farklı uzaklıklara koyarak bir dakikada çıkan gaz kabarcıklarını sayıyor. Bu deneyde incelenen bağımsız değişken hangisidir?",
+     "o": [
+      "Tüplerin büyüklüğü",
+      "Suyun miktarı",
+      "Kabarcık sayısı",
+      "Bitkinin türü",
+      "Işık şiddeti"
+     ],
+     "a": 4,
+     "e": "Lambanın uzaklığı değiştirilerek bitkiye ulaşan ışık şiddeti değiştirilmiştir; kabarcık sayısı ise bağımlı değişkendir.",
+     "l": 3
+    },
+    {
+     "q": "Işık şiddetini artırarak yapılan bir fotosentez deneyinde, belli bir noktadan sonra ışık artırılsa da fotosentez hızının değişmediği görülüyor. Bunun en olası nedeni nedir?",
+     "o": [
+      "Fotosentezin yalnızca karanlıkta yapılması",
+      "Işığın bitkiye hiç ulaşmaması",
+      "Bitkinin klorofilinin artması",
+      "Karbondioksit miktarı gibi başka bir etkenin sınırlayıcı hâle gelmesi",
+      "Bitkinin solunumu tamamen durdurması"
+     ],
+     "a": 3,
+     "e": "Bir noktadan sonra ışık yeterli olur; fotosentez hızını karbondioksit, sıcaklık gibi diğer etkenler sınırlar.",
+     "l": 3
+    },
+    {
+     "q": "Eşit miktarda maya ve şekerli su konan iki şişeden biri ılık suya, diğeri buzlu suya konuyor; ağızlarına balon geçiriliyor. Ilık sudaki şişenin balonu daha çok şişiyor. Bu deneyden çıkarılabilecek en uygun sonuç nedir?",
+     "o": [
+      "Maya mantarları oksijen üretir.",
+      "Sıcaklık maya mantarlarının fermantasyon hızını etkiler.",
+      "Şeker suda çözünmez.",
+      "Soğuk ortam fermantasyonu hızlandırır.",
+      "Balonu şişiren gaz oksijendir."
+     ],
+     "a": 1,
+     "e": "Ilık ortamda maya daha hızlı fermantasyon yapıp daha çok karbondioksit üretmiştir; sıcaklık fermantasyon hızını etkiler.",
+     "l": 3
+    },
+    {
+     "q": "Kapalı bir cam fanusta bir saksı bitkisi ve bir fare bulunuyor. Fanus aydınlık bir ortamda tutulduğunda fare daha uzun süre yaşıyor. Bunun nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Bitkinin karbondioksit üretmesi",
+      "Farenin fotosentez yapması",
+      "Bitkinin fotosentezle oksijen üretip farenin solunumuna katkı sağlaması",
+      "Işığın fareye besin sağlaması",
+      "Bitkinin solunum yapmaması"
+     ],
+     "a": 2,
+     "e": "Aydınlıkta bitki fotosentez yapar, farenin solunumla verdiği karbondioksiti kullanıp oksijen üretir; böylece fare daha uzun yaşar.",
+     "l": 3
+    },
+    {
+     "q": "Bir ekosistemde üreticilerin toplam enerjisi 100 000 birimdir. Enerjinin yaklaşık %10'unun bir üst basamağa aktarıldığı varsayılırsa ikincil tüketicilere ulaşan enerji yaklaşık kaç birimdir?",
+     "o": [
+      "10 000",
+      "50 000",
+      "100",
+      "1000",
+      "10"
+     ],
+     "a": 3,
+     "e": "Birincil tüketicilere 100 000'in %10'u yani 10 000 birim, ikincil tüketicilere bunun %10'u yani 1000 birim enerji ulaşır.",
+     "l": 3
+    },
+    {
+     "q": "Biyolojik birikimle ilgili;\nI. Besin zincirinin üst basamaklarındaki canlılarda zararlı madde yoğunluğu daha fazladır.\nII. İnsan, besin zincirinin üst basamaklarında yer aldığı için bundan etkilenebilir.\nIII. Kolay parçalanabilen maddeler en fazla birikimi oluşturur.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Birikimi kolay parçalanamayan maddeler oluşturur ve üst basamaklarda yoğunlaşır; insan da bu zincirin üstünde olduğu için etkilenir.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Oksijenli ve oksijensiz solunumla ilgili;\nI. İkisinde de besindeki enerji kullanılabilir enerjiye dönüştürülür.\nII. Oksijensiz solunumda elde edilen enerji oksijenli solunuma göre azdır.\nIII. Oksijensiz solunum yalnızca bitkilerde görülür.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 2,
+     "e": "İki solunum türü de besinden enerji elde eder ve oksijensiz solunumun verimi düşüktür; oksijensiz solunum maya, bazı bakteriler ve kas hücrelerinde de görülür.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Ormansızlaşmanın karbon döngüsüne etkisiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Fotosentez azaldığı için atmosferdeki karbondioksit artar.",
+      "Karbon döngüsü hiç etkilenmez.",
+      "Solunum tamamen durur.",
+      "Atmosferdeki oksijen miktarı artar.",
+      "Fotosentez arttığı için atmosferdeki karbondioksit azalır."
+     ],
+     "a": 0,
+     "e": "Ağaçlar fotosentezle karbondioksiti tutar; ormanların yok edilmesi bu tutulmayı azaltır, yakılmaları da ek karbondioksit verir.",
+     "l": 3
+    },
+    {
+     "q": "Bir okulda başlatılan sıfır atık projesinde;\nI. Kâğıt, plastik ve cam atıklar için ayrı kutular konması\nII. Atık pillerin ayrı toplanması\nIII. Tek kullanımlık plastik bardak tüketiminin artırılması\nuygulamalarından hangileri projenin amacına uygundur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Atıkların ayrı toplanması geri dönüşümü kolaylaştırır; tek kullanımlık ürün tüketimini artırmak ise atık miktarını yükseltir.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Bir bitkinin yaprakları alüminyum folyoyla tamamen kapatılarak birkaç gün bekletiliyor. Bu yapraklarda aşağıdakilerden hangisi beklenir?",
+     "o": [
+      "Yaprakların oksijen üretmeye devam etmesi",
+      "Fotosentezin hızlanması",
+      "Hem fotosentezin hem solunumun hızlanması",
+      "Solunumun durması, fotosentezin sürmesi",
+      "Fotosentezin yapılamaması, solunumun ise devam etmesi"
+     ],
+     "a": 4,
+     "e": "Işık alamayan yapraklar fotosentez yapamaz; ancak canlı hücreler her koşulda solunuma devam eder.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "fen_elektrik",
+   "title": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "minutes": 7,
+   "summary": [
+    [
+     "Atom ve elektrik yükü",
+     "Atomda pozitif yüklü protonlar ve yüksüz nötronlar çekirdekte, negatif yüklü elektronlar çekirdeğin çevresinde bulunur. Proton ve elektron sayısı eşit olan cisim nötrdür. Elektron kaybeden cisim pozitif, elektron kazanan cisim negatif yüklenir. Elektriklenmede yalnızca elektronlar yer değiştirir; protonlar çekirdekte sabit kaldığı için hareket etmez."
+    ],
+    [
+     "Yükler arası etkileşim",
+     "Aynı cins yükler birbirini iter, zıt cins yükler birbirini çeker. Yüklü bir cisim, yüksüz (nötr) hafif cisimleri de kendine çeker; bu yüzden çekme gözlenmesi cisimlerin zıt yüklü olduğunu kesin olarak göstermez. Kesin kanıt itmedir: iki cisim birbirini itiyorsa aynı cins yüklüdür."
+    ],
+    [
+     "İletken ve yalıtkan",
+     "Elektrik yüklerini üzerinde kolayca hareket ettirebilen maddelere iletken (metaller, grafit, insan vücudu, tuzlu su), hareket ettiremeyenlere yalıtkan (plastik, cam, tahta, kauçuk) denir. İletkenlerde yük yüzeye yayılır, yalıtkanlarda yük sürtülen bölgede kalır."
+    ],
+    [
+     "Sürtünme ile elektriklenme",
+     "İki farklı yalıtkan birbirine sürtüldüğünde birinden diğerine elektron geçer. Cisimler zıt cins ve eşit miktarda yüklenir. Kazağı çıkarırken çıtırtı duyulması, plastik tarağın saça sürtüldükten sonra kâğıt parçalarını çekmesi sürtünmeyle elektriklenme örnekleridir."
+    ],
+    [
+     "Dokunma ile elektriklenme",
+     "Yüklü bir iletken başka bir iletkene dokundurulduğunda yükler paylaşılır ve cisimler aynı cins yükle yüklenir. Özdeş (aynı büyüklükte) iletken kürelerde toplam yük eşit olarak paylaşılır; büyük küre daha fazla yük alır. Zıt yüklü cisimler dokundurulursa yükler birbirini nötrleyebilir."
+    ],
+    [
+     "Etki ile elektriklenme",
+     "Yüklü bir cisim nötr bir iletkene dokundurulmadan yaklaştırıldığında, iletkenin yakın ucunda zıt cins, uzak ucunda aynı cins yük toplanır. Bu durum geçicidir; yüklü cisim uzaklaştırılınca iletken yeniden nötr görünür. Etki sırasında iletken topraklanırsa kalıcı olarak zıt yükle yüklenebilir."
+    ],
+    [
+     "Elektroskop ve topraklama",
+     "Elektroskop, bir cismin yüklü olup olmadığını ve yükünün cinsini anlamaya yarayan araçtır; yüklendiğinde yaprakları açılır. Yüklü bir cismin toprakla bağlantısı sağlandığında fazla yükler toprağa akar ve cisim nötr olur; buna topraklama denir. Bulutlar arasındaki yük boşalması şimşek, bulut ile yer arasındaki yük boşalması yıldırımdır. Yıldırımdan korunmak için binalara paratoner takılır; paratoneri Benjamin Franklin geliştirmiştir."
+    ],
+    [
+     "Elektrik enerjisinin dönüşümü",
+     "Elektrik enerjisi; ütü, su ısıtıcısı, fırın ve saç kurutma makinesinde ısı enerjisine, ampulde ışık enerjisine, vantilatör, mikser ve çamaşır makinesinde hareket enerjisine, hoparlörde ses enerjisine dönüşür. Elektrik enerjisinin ısıya dönüşmesi ısıtıcı rezistanslarla sağlanır. Elektrik akımı vücuda zarar verebileceği için ıslak elle prize dokunulmamalıdır."
+    ],
+    [
+     "Elektrik üretimi ve kaynaklar",
+     "Hidroelektrik santrallerinde suyun enerjisi, rüzgâr santrallerinde rüzgârın hareket enerjisi, termik santrallerde kömür veya doğal gazın kimyasal enerjisi, nükleer santrallerde çekirdek enerjisi, güneş panellerinde ışık enerjisi elektrik enerjisine dönüştürülür. Güneş, rüzgâr, su, jeotermal, biyokütle ve dalga enerjisi yenilenebilir; kömür, petrol, doğal gaz ve nükleer yakıtlar yenilenemez kaynaklardır. Termik santraller hava kirliliği ve sera gazı salınımına yol açar."
+    ],
+    [
+     "Güç ve tasarruf",
+     "Bir aracın birim zamanda harcadığı enerjiye güç denir; birimi watt (W) ya da kilowatttır (kW). Harcanan elektrik enerjisi = güç x süre bağıntısıyla bulunur; faturalarda kilowatt-saat (kWh) birimi kullanılır. Gücü büyük olan cihaz aynı sürede daha çok enerji harcar. Enerji verimliliği yüksek cihazlar, LED ampuller ve gereksiz yanan lambaların kapatılması enerji tasarrufu sağlar."
+    ]
+   ],
+   "mustKnow": [
+    "Elektriklenmede yalnızca elektronlar hareket eder; elektron kaybeden pozitif, kazanan negatif olur.",
+    "Aynı cins yükler iter, zıt cins yükler çeker; yüklü cisim nötr cismi de çeker.",
+    "Sürtünme: zıt cins, eşit miktar yük. Dokunma: aynı cins yük. Etki: yakın uç zıt, uzak uç aynı yük.",
+    "Elektroskop yük varlığını ve cinsini anlamaya yarar; topraklama cismi nötrler.",
+    "Paratoner yıldırımın zararından korur (Benjamin Franklin).",
+    "Elektrik enerjisi ısı (ütü), ışık (ampul), hareket (vantilatör), ses (hoparlör) enerjisine dönüşür.",
+    "Yenilenebilir: güneş, rüzgâr, su, jeotermal, biyokütle; yenilenemez: kömür, petrol, doğal gaz.",
+    "Enerji = güç x süre; 1 kW gücündeki cihaz 1 saatte 1 kWh enerji harcar."
+   ],
+   "haps": [
+    {
+     "f": "Elektriklenme sırasında hangi tanecikler yer değiştirir?",
+     "b": "Yalnızca elektronlar.",
+     "hot": true
+    },
+    {
+     "f": "Sürtünmeyle elektriklenen iki cisim nasıl yüklenir?",
+     "b": "Zıt cins ve eşit miktarda.",
+     "hot": true
+    },
+    {
+     "f": "Dokunmayla elektriklenen cisimler nasıl yüklenir?",
+     "b": "Aynı cins yükle."
+    },
+    {
+     "f": "Yıldırımdan korunmak için binalara ne takılır?",
+     "b": "Paratoner (yıldırımsavar)."
+    },
+    {
+     "f": "Harcanan elektrik enerjisi nasıl hesaplanır?",
+     "b": "Enerji = güç x süre (kWh).",
+     "hot": true
+    },
+    {
+     "f": "Termik santralde enerji dönüşümü nasıldır?",
+     "b": "Kimyasal → ısı → hareket → elektrik enerjisi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Atomda negatif yüklü tanecik aşağıdakilerden hangisidir?",
+     "o": [
+      "Elektron",
+      "Proton",
+      "Molekül",
+      "Çekirdek",
+      "Nötron"
+     ],
+     "a": 0,
+     "e": "Elektronlar negatif, protonlar pozitif yüklüdür; nötronlar yüksüzdür.",
+     "l": 1
+    },
+    {
+     "q": "Elektriklenme sırasında cisimler arasında yer değiştiren tanecikler hangileridir?",
+     "o": [
+      "Protonlar ve nötronlar",
+      "Atom çekirdekleri",
+      "Protonlar",
+      "Nötronlar",
+      "Elektronlar"
+     ],
+     "a": 4,
+     "e": "Protonlar çekirdekte sabittir; elektriklenmede yalnızca elektronlar bir cisimden diğerine geçer.",
+     "l": 1
+    },
+    {
+     "q": "Aynı cins elektrik yüküyle yüklü iki cisim birbirine yaklaştırıldığında ne olur?",
+     "o": [
+      "İkisi de nötr olur.",
+      "Hiç etkileşmezler.",
+      "Yükleri iki katına çıkar.",
+      "Birbirlerini iterler.",
+      "Birbirlerini çekerler."
+     ],
+     "a": 3,
+     "e": "Aynı cins yükler birbirini iter, zıt cins yükler birbirini çeker.",
+     "l": 1
+    },
+    {
+     "q": "Bir cismin yüklü olup olmadığını anlamak için kullanılan araç aşağıdakilerden hangisidir?",
+     "o": [
+      "Dinamometre",
+      "Kalorimetre",
+      "Elektroskop",
+      "Termometre",
+      "Barometre"
+     ],
+     "a": 2,
+     "e": "Elektroskop, yaklaştırılan ya da dokundurulan cismin yüklü olup olmadığını ve yük cinsini anlamaya yarar.",
+     "l": 1
+    },
+    {
+     "q": "Binaları yıldırımın zararlı etkilerinden korumak için kullanılan araç hangisidir?",
+     "o": [
+      "Ampermetre",
+      "Paratoner",
+      "Elektroskop",
+      "Transformatör",
+      "Sigorta"
+     ],
+     "a": 1,
+     "e": "Paratoner yıldırımın oluşturduğu yükleri güvenli şekilde toprağa iletir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi elektriği iyi ileten bir maddedir?",
+     "o": [
+      "Kauçuk eldiven",
+      "Cam bardak",
+      "Bakır tel",
+      "Tahta kalem",
+      "Plastik cetvel"
+     ],
+     "a": 2,
+     "e": "Metaller elektriği iyi iletir; plastik, tahta, cam ve kauçuk yalıtkandır.",
+     "l": 1
+    },
+    {
+     "q": "Ütüde elektrik enerjisi daha çok hangi enerjiye dönüşür?",
+     "o": [
+      "Isı enerjisi",
+      "Işık enerjisi",
+      "Ses enerjisi",
+      "Hareket enerjisi",
+      "Nükleer enerji"
+     ],
+     "a": 0,
+     "e": "Ütünün içindeki rezistans elektrik enerjisini ısı enerjisine dönüştürür.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki enerji kaynaklarından hangisi yenilenemez?",
+     "o": [
+      "Güneş",
+      "Jeotermal",
+      "Akarsu",
+      "Kömür",
+      "Rüzgâr"
+     ],
+     "a": 3,
+     "e": "Kömür milyonlarca yılda oluşan ve tükenebilen bir fosil yakıttır; diğerleri yenilenebilir kaynaklardır.",
+     "l": 1
+    },
+    {
+     "q": "Elektrik faturalarında harcanan enerjinin birimi olarak hangisi kullanılır?",
+     "o": [
+      "Pascal (Pa)",
+      "Kilowatt-saat (kWh)",
+      "Volt (V)",
+      "Kilogram (kg)",
+      "Newton (N)"
+     ],
+     "a": 1,
+     "e": "Faturalarda tüketilen elektrik enerjisi kilowatt-saat birimiyle hesaplanır.",
+     "l": 1
+    },
+    {
+     "q": "Yıldırımdan korunmak için kullanılan paratoneri geliştiren bilim insanı kimdir?",
+     "o": [
+      "Michael Faraday",
+      "Isaac Newton",
+      "Thomas Edison",
+      "Gregor Mendel",
+      "Benjamin Franklin"
+     ],
+     "a": 4,
+     "e": "Paratoner Benjamin Franklin'in yıldırım üzerine yaptığı çalışmalar sonucunda geliştirilmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Elektron kaybeden nötr bir cisim için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Nötr kalır.",
+      "Negatif yüklenir.",
+      "Proton sayısı azalır.",
+      "Pozitif yüklenir.",
+      "Nötron sayısı artar."
+     ],
+     "a": 3,
+     "e": "Elektron kaybeden cismin proton sayısı elektron sayısından fazla olur; cisim pozitif yüklenir.",
+     "l": 2
+    },
+    {
+     "q": "Plastik bir çubuk yünlü kumaşa sürtüldükten sonra çubuğun negatif yüklendiği belirleniyor. Kumaşın yükü için ne söylenebilir?",
+     "o": [
+      "Eşit miktarda pozitif yüklenmiştir.",
+      "Proton kaybetmiştir.",
+      "Daha fazla negatif yüklenmiştir.",
+      "Eşit miktarda negatif yüklenmiştir.",
+      "Nötr kalmıştır."
+     ],
+     "a": 0,
+     "e": "Sürtünmede çubuk kumaştan elektron almıştır; elektron veren kumaş aynı miktarda pozitif yüklenir.",
+     "l": 2
+    },
+    {
+     "q": "Sürtünme ile elektriklenen iki cisim için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "İkisi de nötr kalır.",
+      "Aynı cins ve eşit miktarda yüklenirler.",
+      "Zıt cins ve eşit miktarda yüklenirler.",
+      "Yalnızca biri yüklenir.",
+      "İkisi de pozitif yüklenir."
+     ],
+     "a": 2,
+     "e": "Sürtünmede bir cisim elektron verir, diğeri aynı sayıda elektron alır; bu yüzden zıt cins ve eşit miktarda yüklenirler.",
+     "l": 2
+    },
+    {
+     "q": "Dokunma yoluyla elektriklenen cisimler için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Zıt cins yükle yüklenirler.",
+      "Aynı cins yükle yüklenirler.",
+      "Protonlar yer değiştirir.",
+      "Yalnızca yalıtkanlar yüklenir.",
+      "İkisi de mutlaka nötr olur."
+     ],
+     "a": 1,
+     "e": "Yüklü bir iletken başka bir iletkene dokundurulunca yük paylaşılır ve cisimler aynı cins yükle yüklenir.",
+     "l": 2
+    },
+    {
+     "q": "Yüklü bir cisim nötr bir iletkene dokundurulmadan yaklaştırıldığında iletkenin yakın ucunda nasıl bir yük toplanır?",
+     "o": [
+      "Hiç yük toplanmaz",
+      "Yaklaştırılan cisimle aynı cins yük",
+      "Yalnızca protonlar toplanır",
+      "Uzak uçla aynı cins yük",
+      "Yaklaştırılan cisme zıt cins yük"
+     ],
+     "a": 4,
+     "e": "Etki ile elektriklenmede iletkenin yakın ucunda zıt cins, uzak ucunda aynı cins yük toplanır.",
+     "l": 2
+    },
+    {
+     "q": "Saça sürtülen plastik tarak küçük kâğıt parçalarını kendine çekiyor. Bu gözlemle ilgili hangisi doğrudur?",
+     "o": [
+      "Kâğıt parçaları tarakla aynı cins yüklüdür.",
+      "Tarak mıknatıs özelliği kazanmıştır.",
+      "Kâğıt parçaları kesinlikle taraktan zıt yüklüdür.",
+      "Tarak yüklenmiştir; kâğıt parçaları nötr olsa bile çekilebilir.",
+      "Tarak nötrdür."
+     ],
+     "a": 3,
+     "e": "Yüklü cisimler nötr hafif cisimleri de çeker; çekme gözlemi kâğıtların zıt yüklü olduğunu kesin olarak göstermez.",
+     "l": 2
+    },
+    {
+     "q": "İki cismin aynı cins yükle yüklü olduğunu kesin olarak gösteren gözlem aşağıdakilerden hangisidir?",
+     "o": [
+      "Birbirlerini itmeleri",
+      "Birbirlerini çekmeleri",
+      "Aynı maddeden yapılmış olmaları",
+      "Birbirlerine dokunmaları",
+      "Aynı büyüklükte olmaları"
+     ],
+     "a": 0,
+     "e": "Çekme, bir cismin nötr olduğu durumda da görülebilir; itme ise yalnızca aynı cins yüklü cisimler arasında olur.",
+     "l": 2
+    },
+    {
+     "q": "Yüklü bir elektroskobun topuzuna parmakla dokunulduğunda yaprakların kapanmasının nedeni nedir?",
+     "o": [
+      "Yaprakların zıt yüklenmesi",
+      "Elektroskobun daha çok yüklenmesi",
+      "Elektroskobun vücut üzerinden topraklanarak nötr hâle gelmesi",
+      "Yaprakların ağırlaşması",
+      "Parmağın elektroskoba proton vermesi"
+     ],
+     "a": 2,
+     "e": "İnsan vücudu iletkendir; dokunulunca fazla yükler topraklanır ve elektroskop nötrleşir, yapraklar kapanır.",
+     "l": 2
+    },
+    {
+     "q": "Negatif yüklü bir elektroskobun topuzuna negatif yüklü bir çubuk yaklaştırıldığında yaprakların durumu nasıl değişir?",
+     "o": [
+      "Hiç değişmez.",
+      "Yapraklar tamamen kapanır.",
+      "Yapraklar zıt yüklenir.",
+      "Yapraklar önce kapanır sonra açılır.",
+      "Yapraklar daha çok açılır."
+     ],
+     "a": 4,
+     "e": "Aynı cins yüklü çubuk topuzdaki elektronları iterek yapraklara gönderir; yapraklardaki negatif yük artar ve daha çok açılır.",
+     "l": 2
+    },
+    {
+     "q": "Bulutlar arasında gerçekleşen yük boşalmasına ne ad verilir?",
+     "o": [
+      "Elektroskop",
+      "Şimşek",
+      "Paratoner",
+      "Topraklama",
+      "Yıldırım"
+     ],
+     "a": 1,
+     "e": "Bulutlar arası yük boşalması şimşek, bulut ile yer arasındaki yük boşalması yıldırımdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cihazlardan hangisinde elektrik enerjisi daha çok hareket enerjisine dönüşür?",
+     "o": [
+      "Su ısıtıcısı",
+      "Tost makinesi",
+      "Elektrikli ısıtıcı",
+      "Ampul",
+      "Vantilatör"
+     ],
+     "a": 4,
+     "e": "Vantilatörde elektrik motoru elektrik enerjisini pervanenin hareket enerjisine dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "Hidroelektrik santralinde elektrik enerjisi hangi kaynağın enerjisinden üretilir?",
+     "o": [
+      "Kömürün kimyasal enerjisi",
+      "Uranyumun çekirdek enerjisi",
+      "Akan ya da yüksekten düşen suyun enerjisi",
+      "Yer altındaki sıcak suyun ısı enerjisi",
+      "Güneş ışığının doğrudan ışık enerjisi"
+     ],
+     "a": 2,
+     "e": "Barajda biriken suyun potansiyel enerjisi düşerken hareket enerjisine, türbin ve jeneratörde elektrik enerjisine dönüşür.",
+     "l": 2
+    },
+    {
+     "q": "Termik santrallerin çevreye olumsuz etkisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Hiç atık üretmemesi",
+      "Hava kirliliği ve sera gazı salınımına yol açması",
+      "Rüzgâr hızını azaltması",
+      "Yenilenebilir enerji kullanması",
+      "Akarsu yatağını genişletmesi"
+     ],
+     "a": 1,
+     "e": "Termik santrallerde kömür gibi fosil yakıtlar yakılır; bu da hava kirliliğine ve karbondioksit salınımına neden olur.",
+     "l": 2
+    },
+    {
+     "q": "Gücü 2000 W olan bir elektrikli ısıtıcı 3 saat çalıştırılırsa kaç kWh elektrik enerjisi harcanır?",
+     "o": [
+      "6",
+      "2",
+      "600",
+      "3",
+      "5"
+     ],
+     "a": 0,
+     "e": "Enerji = güç x süre = 2 kW x 3 h = 6 kWh.",
+     "l": 2
+    },
+    {
+     "q": "Gücü 100 W olan bir ampul kaç saat yanarsa 1 kWh enerji harcar?",
+     "o": [
+      "100",
+      "20",
+      "1",
+      "10",
+      "5"
+     ],
+     "a": 3,
+     "e": "100 W = 0,1 kW'tır; 1 kWh = 0,1 kW x süre, buradan süre 10 saat bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Aynı ışığı veren 60 W'lık akkor ampul yerine 9 W'lık LED ampul kullanılmasının en önemli yararı nedir?",
+     "o": [
+      "Aynı sürede daha az elektrik enerjisi harcanması",
+      "Daha çok ısı üretilmesi",
+      "Daha fazla enerji harcanması",
+      "Ampulün daha kısa sürede bozulması",
+      "Elektrik faturasının artması"
+     ],
+     "a": 0,
+     "e": "Gücü küçük olan LED ampul aynı sürede daha az enerji harcar; bu da enerji tasarrufu sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi elektrik enerjisi tasarrufu sağlamaz?",
+     "o": [
+      "LED ampul kullanmak",
+      "Enerji verimliliği yüksek cihazlar almak",
+      "Çamaşır makinesini tam dolu çalıştırmak",
+      "Odadan çıkarken ışıkları kapatmak",
+      "Televizyonu bekleme modunda açık bırakmak"
+     ],
+     "a": 4,
+     "e": "Bekleme modunda kalan cihazlar elektrik çekmeye devam eder; tasarruf için tamamen kapatılmaları gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Islak elle elektrik prizine ya da anahtarına dokunulmaması gerekmesinin nedeni nedir?",
+     "o": [
+      "Suyun elektrik enerjisini ısıya dönüştürmesi",
+      "Elin üşüyecek olması",
+      "Suyun yalıtkan olması",
+      "Suyun elektriği iletmesi nedeniyle elektrik çarpması riskinin artması",
+      "Prizin paslanacak olması"
+     ],
+     "a": 3,
+     "e": "İçinde mineraller bulunan su elektriği iletir; ıslak el akımın vücuda geçmesini kolaylaştırır.",
+     "l": 2
+    },
+    {
+     "q": "Yenilenebilir enerji kaynaklarıyla ilgili;\nI. Güneş, rüzgâr ve jeotermal enerji bu kaynaklara örnektir.\nII. Kullanıldıkça kısa sürede tükenirler.\nIII. Fosil yakıtlara göre çevreye daha az zarar verirler.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 3,
+     "e": "Yenilenebilir kaynaklar doğada sürekli yenilenir, tükenmez ve fosil yakıtlara göre daha az kirlilik oluşturur.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki maddelerden hangileri yalıtkandır?\nI. Plastik\nII. Demir\nIII. Kuru tahta",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Plastik ve kuru tahta yükleri iletmez, yalıtkandır; demir ise bir metal olduğu için iletkendir.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Özdeş iki iletken küreden K'nın yükü +6q, L nötrdür. Küreler birbirine dokundurulup ayrılıyor. Son durumda K'nın yükü ne olur?",
+     "o": [
+      "-3q",
+      "+6q",
+      "+3q",
+      "0",
+      "+12q"
+     ],
+     "a": 2,
+     "e": "Özdeş iletkenler dokundurulunca toplam yük eşit paylaşılır: (+6q + 0) / 2 = +3q.",
+     "l": 3
+    },
+    {
+     "q": "Özdeş iki iletken küreden birinin yükü +8q, diğerinin yükü -2q'dur. Küreler dokundurulup ayrılırsa her birinin son yükü ne olur?",
+     "o": [
+      "-1q",
+      "+3q",
+      "+5q",
+      "+6q",
+      "+4q"
+     ],
+     "a": 1,
+     "e": "Toplam yük +8q - 2q = +6q'dur; özdeş küreler bunu eşit paylaşır ve her biri +3q olur.",
+     "l": 3
+    },
+    {
+     "q": "Nötr bir elektroskobun topuzuna pozitif yüklü bir çubuk dokundurulmadan yaklaştırılıyor. Elektroskobun topuzu ve yaprakları için hangisi doğrudur?",
+     "o": [
+      "Topuz ve yapraklar negatif yüklenir.",
+      "Elektroskop nötr kalır ve yapraklar kapalı kalır.",
+      "Topuz pozitif, yapraklar negatif yüklenir.",
+      "Topuz negatif, yapraklar pozitif yüklenir ve yapraklar açılır.",
+      "Yapraklara proton akar."
+     ],
+     "a": 3,
+     "e": "Pozitif çubuk elektronları topuza çeker; topuz negatif olur, elektron kaybeden yapraklar pozitif yüklenip birbirini iterek açılır.",
+     "l": 3
+    },
+    {
+     "q": "Pozitif yüklü bir cisim K cismini itiyor, K cismi de L cismini çekiyor. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "o": [
+      "K pozitif yüklüdür.",
+      "K negatif yüklüdür.",
+      "L negatif yüklüdür.",
+      "L kesinlikle nötrdür.",
+      "L pozitif yüklüdür."
+     ],
+     "a": 0,
+     "e": "Pozitif cismin itmesi K'nın pozitif olduğunu kesin gösterir; K'nın L'yi çekmesi ise L'nin negatif ya da nötr olabileceğini gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Bir ailede gücü 2000 W olan çamaşır makinesi günde 1 saat, 1000 W olan ütü günde 2 saat kullanılıyor. 1 kWh elektriğin fiyatı 3 TL ise bu iki cihaz için bir günlük maliyet kaç TL'dir?",
+     "o": [
+      "9",
+      "18",
+      "12",
+      "6",
+      "4"
+     ],
+     "a": 2,
+     "e": "Çamaşır makinesi 2 kW x 1 h = 2 kWh, ütü 1 kW x 2 h = 2 kWh; toplam 4 kWh x 3 TL = 12 TL.",
+     "l": 3
+    },
+    {
+     "q": "Termik santralde enerji dönüşümünün sırası aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Işık enerjisi → elektrik enerjisi",
+      "Isı enerjisi → kimyasal enerji → ışık enerjisi",
+      "Hareket enerjisi → kimyasal enerji → elektrik enerjisi",
+      "Elektrik enerjisi → hareket enerjisi → ısı enerjisi → kimyasal enerji",
+      "Kimyasal enerji → ısı enerjisi → hareket enerjisi → elektrik enerjisi"
+     ],
+     "a": 4,
+     "e": "Yakıtın kimyasal enerjisi yanmayla ısıya, ısı suyu buhara çevirip türbini döndürür (hareket), jeneratörde elektrik enerjisi üretilir.",
+     "l": 3
+    },
+    {
+     "q": "Etki ile elektriklenmeyle ilgili;\nI. Yüklü cisim ile iletken birbirine dokunmaz.\nII. İletkenin yakın ucunda zıt, uzak ucunda aynı cins yük toplanır.\nIII. Yüklü cisim uzaklaştırıldığında iletken, topraklanmamışsa yeniden nötr görünür.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Etkide temas olmaz, yükler iletken üzerinde yer değiştirerek uçlarda toplanır; topraklama yapılmamışsa çubuk uzaklaşınca yükler yeniden dağılır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Kışın sentetik kazağı çıkarırken çıtırtı sesi duyulması ve küçük kıvılcımlar görülmesinin nedeni nedir?",
+     "o": [
+      "Vücudun ısı üretmesi",
+      "Sürtünmeyle biriken yüklerin boşalması",
+      "Kazağın protonlarının yer değiştirmesi",
+      "Kazaktaki suyun donması",
+      "Kazağın mıknatıslanması"
+     ],
+     "a": 1,
+     "e": "Kazak ile vücut ya da saç arasındaki sürtünme elektron alışverişine yol açar; biriken yükler boşalırken çıtırtı ve kıvılcım oluşur.",
+     "l": 3
+    },
+    {
+     "q": "Rüzgâr santralleriyle ilgili;\nI. Rüzgârın hareket enerjisini elektrik enerjisine dönüştürür.\nII. Çalışırken atmosfere karbondioksit salmaz.\nIII. Her bölgede aynı verimle elektrik üretir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Rüzgâr türbinleri hareket enerjisini elektriğe çevirir ve yakıt yakmaz; ancak verimleri rüzgârın sürekli ve güçlü estiği bölgelere bağlıdır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "10 proton ve 12 elektron içeren bir tanecik için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Nötrdür.",
+      "10 birim pozitif yüklüdür.",
+      "12 birim negatif yüklüdür.",
+      "2 birim pozitif yüklüdür.",
+      "2 birim negatif yüklüdür."
+     ],
+     "a": 4,
+     "e": "Elektron sayısı proton sayısından 2 fazla olduğu için tanecik 2 birim negatif yüklüdür.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}
