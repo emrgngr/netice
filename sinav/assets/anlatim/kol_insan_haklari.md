@@ -41,6 +41,8 @@ Bu nedenle "satın alınabilir olmak" veya "devredilebilir olmak" insan hakları
 
 **1982 Anayasası'ndaki gruplandırma:** Anayasa, temel hakları üç bölümde düzenler: **Kişinin hakları ve ödevleri** (m.17-40), **sosyal ve ekonomik haklar ve ödevler** (m.41-65), **siyasi haklar ve ödevler** (m.66-74).
 
+**Sınav ipucu:** Hak sınıflandırma sorularında devletten beklenen davranışa bakın: devletin karışmaması gereken haklar negatif statü (koruyucu), devletin olumlu edimini gerektirenler pozitif statü (isteme), yönetime katılmayı sağlayanlar aktif statü (katılma) haklarıdır.
+
 ## 2. Temel Hakların Sınırlanması
 
 ### Anayasa m.13: Sınırlamanın sınırları
@@ -83,6 +85,8 @@ E) I, II, III, IV ve V
 ---
 Anayasa m.15/2, yaşama hakkı (savaş hukukuna uygun fiiller hariç), maddi ve manevi bütünlük, din-vicdan-düşünceyi açıklamaya zorlanmama, suç ve cezaların geçmişe yürümezliği ve masumiyet karinesini dokunulamaz çekirdek olarak sayar. Toplantı hakkı (III) ve seyahat hürriyeti (V) bu çekirdekte yer almaz; olağanüstü dönemde sınırlanabilir. A eksik, C ve D hatalı öncül içerir, E ise tüm hakları mutlak sayar. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** m.13 ile m.15'i karıştırmayın: m.13 olağan dönemde sınırlamanın ölçütlerini (kanunla, maddede belirtilen sebeplerle, ölçülülük, özüne dokunmama), m.15 ise olağanüstü dönemde bile dokunulamayan çekirdek hakları düzenler.
 
 ## 3. İşkence ve Kötü Muamele Yasağı
 
@@ -143,6 +147,8 @@ E) Emri hafifleterek, iz bırakmayacak biçimde uygulamak
 Anayasa m.137'ye göre **konusu suç teşkil eden emir hiçbir suretle yerine getirilmez; yerine getiren kimse sorumluluktan kurtulamaz.** İşkence ve eziyet TCK'da suçtur ve yasağı mutlaktır (C). A yanlıştır; emri uygulayan da sorumludur. B, kanunsuz (ama suç oluşturmayan) emirler için öngörülen itiraz usulünü suç oluşturan emre uygulamaktadır; suç oluşturan emir yazılı olsa da uygulanmaz. D ve E de kötü muamele oluşturur. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** İşkence yasağı mutlaktır; savaş, terör tehdidi veya amir emri gibi hiçbir gerekçe onu meşrulaştırmaz. İşkence–insanlık dışı–aşağılayıcı muamele ayrımında ölçüt eylemin ağırlık derecesi ve amacıdır.
+
 ## 4. Kanunsuz Emir ve Bireysel Sorumluluk
 
 Kolluk hiyerarşik bir örgüttür ve emir-komuta zinciri içinde çalışır. Ancak itaat yükümlülüğü **hukuka uygun** emirler içindir. Anayasa'nın **137. maddesi** iki ayrı durumu düzenler:
@@ -156,6 +162,22 @@ Kanunda belirtilen ve askerî hizmetlerin yerine getirilmesi ile acil hâllerde 
 :::dikkat Sık yapılan hata: "Yazılı emir her şeyi meşrulaştırır"
 Yazılı tekrarlama usulü yalnızca **kanunsuz ama suç oluşturmayan** emirler için geçerlidir. Örneğin usule aykırı bir nöbet çizelgesi emri yazıyla yenilenirse uygulanır ve sorumluluk amire geçer. Ancak işkence, darp, sahte tutanak düzenleme veya delil karartma gibi **suç oluşturan** bir emir, yazılı olsa bile **asla** uygulanmaz; uygulayan kişi ayrıca cezai sorumluluk taşır.
 :::
+
+:::ornek Örnek 3 — Vaka/senaryo (kanunsuz emir)
+Bir şube müdürü, ast konumundaki polis memuruna, yönetmelikte öngörülen bildirim işlemini yapmadan bir belgeyi doğrudan arşive kaldırmasını sözlü olarak emrediyor. Memur, emrin yönetmeliğe aykırı olduğunu düşünüyor; emrin konusu ise suç oluşturmuyor.
+
+Anayasa m.137'ye göre memurun izlemesi gereken yol aşağıdakilerden hangisidir?
+
+A) Emri yerine getirmemeli ve aykırılığı emri verene bildirmeli; üst emrinde ısrar edip emrini yazıyla yenilerse emri yerine getirmeli, bu durumda sorumluluk emri verene ait olur.
+B) Hiyerarşi gereği emri hemen yerine getirmeli; doğacak sorumluluk her durumda kendisine ait olur.
+C) Emri hiçbir koşulda yerine getirmemeli; yazılı olarak yenilense bile itaat etmemelidir.
+D) Emri yerine getirmeli, ancak aykırılığı ilk olarak doğrudan Cumhuriyet başsavcılığına bildirmelidir.
+E) Emri yalnızca bir başka amirin onayını alırsa yerine getirebilir; yazılı yenileme sonuç doğurmaz.
+---
+Senaryo konusu **suç oluşturmayan** ama mevzuata aykırı bir emirdir; bu durumda m.137/1 uygulanır: Görevli emri yerine getirmez, aykırılığı bildirir; üst **ısrar edip emri yazıyla yenilerse** emir yerine getirilir ve yerine getiren sorumlu olmaz. B, itaati koşulsuz sayar. C, yalnızca **konusu suç teşkil eden** emir için geçerli olan "hiçbir suretle yerine getirilmez" kuralını yanlış duruma uygular. D ve E, maddede olmayan prosedürler uydurur. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kanunsuz emir sorularında önce emrin konusunun suç olup olmadığını belirleyin: Suç değilse "bildir – yazılı ısrar – yerine getir, sorumluluk üste"; suç ise "hiçbir suretle yerine getirme, yerine getiren de sorumlu" kuralı uygulanır.
 
 ## 5. Ceza Muhakemesi Güvenceleri
 
@@ -188,7 +210,7 @@ Anayasa m.10'a göre herkes; **dil, ırk, renk, cinsiyet, siyasi düşünce, fel
 
 TCK m.122, nefret ve ayrımcılık suçunu düzenler; bir hizmetin dil, ırk, din gibi sebeplerle esirgenmesi bu suçu oluşturabilir.
 
-:::ornek Örnek 3 — Senaryo: Hukuka aykırı delil
+:::ornek Örnek 4 — Senaryo: Hukuka aykırı delil
 Kolluk görevlileri, hâkim kararı veya savcı emri bulunmaksızın ve suçüstü hâli de olmadan bir şüphelinin evine girerek arama yapmış, evde çalıntı olduğu anlaşılan mücevherler bulmuştur.
 
 Bu delilin hukuki durumu aşağıdakilerden hangisidir?
@@ -205,6 +227,8 @@ Konut araması kural olarak hâkim kararı, gecikmesinde sakınca hâlinde savc�
 :::dikkat Sık yapılan hata: Pozitif tedbiri ayrımcılık sanmak
 "Herkese tamamen aynı davranmak" eşitlik değildir. Anayasa m.10, korunmaya muhtaç gruplar (çocuklar, yaşlılar, engelliler, şehit yakınları, gaziler) lehine alınan tedbirleri eşitliğe aykırı saymaz. Bu nedenle engelli vatandaşa kolaylık sağlamak, çocuk mağdura uzman eşliğinde görüşme yapmak veya yabancıya tercüman sağlamak **ayrımcılık değil, eşitliğin gereğidir.** Buna karşılık din, mezhep, etnik köken, siyasi görüş veya kişisel tanışıklık temelinde yapılan her farklı muamele ayrımcılıktır.
 :::
+
+**Sınav ipucu:** Hukuka aykırı yöntemle elde edilen delil, içeriği doğru olsa bile hükme esas alınamaz. Pozitif tedbirler (engelli, çocuk, yaşlı için) eşitlik ilkesine aykırı sayılmaz; bu ifade olumsuz köklü sorularda sık çeldiricidir.
 
 ## 6. Avrupa İnsan Hakları Sözleşmesi ve Bireysel Başvuru
 
@@ -237,7 +261,7 @@ AİHM'ye başvurunun en önemli şartı **iç hukuk yollarının tüketilmesidir
 
 2010 Anayasa değişikliğiyle kabul edilen ve **23 Eylül 2012**'den itibaren uygulanan sistemde herkes, Anayasa'da güvence altına alınmış temel hak ve özgürlüklerinden AİHS kapsamındaki herhangi birinin kamu gücü tarafından ihlal edildiği iddiasıyla **Anayasa Mahkemesine** başvurabilir (Anayasa m.148). Başvuru için de olağan kanun yollarının tüketilmesi gerekir.
 
-:::ornek Örnek 4 — Bilgi
+:::ornek Örnek 5 — Bilgi
 Avrupa İnsan Hakları Sözleşmesi ile ilgili aşağıdakilerden hangisi **yanlıştır**?
 
 A) Avrupa Konseyi çerçevesinde hazırlanmıştır.
@@ -248,6 +272,8 @@ E) İşkence yasağı olağanüstü hâlde askıya alınabilir.
 ---
 AİHS m.15/2, olağanüstü hâlde bile askıya alınamayacak haklar arasında **m.3'teki işkence yasağını** açıkça sayar; bu nedenle E yanlıştır. A, B, C ve D doğru bilgilerdir. Çeldirici, "olağanüstü hâlde temel haklar askıya alınabilir" genel kuralının işkence yasağına da uygulanabileceği yanılgısıdır. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** AİHS sorularında madde numaraları (m.2 yaşam, m.3 işkence yasağı, m.5 özgürlük ve güvenlik, m.6 adil yargılanma, m.15 olağanüstü hâl) ve bireysel başvurudan önce iç hukuk yollarının tüketilmesi şartı öne çıkar.
 
 ## 7. Uluslararası Belgeler ve Denetim Mekanizmaları
 
@@ -270,6 +296,30 @@ AİHS m.15/2, olağanüstü hâlde bile askıya alınamayacak haklar arasında *
 - **Türkiye İnsan Hakları ve Eşitlik Kurumu (TİHEK):** 6701 sayılı Kanun'la kurulmuştur; ayrımcılık başvurularını inceler ve **ulusal önleme mekanizması** sıfatıyla gözaltı yerlerini ziyaret eder.
 - **Kolluk Gözetim Komisyonu:** 6713 sayılı Kanun'la kurulmuştur; kolluk görevlilerine ilişkin şikâyetlerin etkin ve şeffaf biçimde izlenmesine yönelik bir mekanizmadır.
 - **Dilekçe hakkı (Anayasa m.74):** Vatandaşlar ve karşılıklılık esası gözetilerek yabancılar, kendileriyle veya kamu ile ilgili dilek ve şikâyetlerini yetkili makamlara **yazıyla** bildirebilir.
+
+:::ornek Örnek 6 — Kavram eşleştirme (denetim mekanizmaları)
+Aşağıda insan haklarının korunmasına ilişkin bazı belge ve kurumlar (a–c) ile işlevleri (1–3) verilmiştir.
+
+a) CPT
+b) İstanbul Protokolü
+c) Türkiye İnsan Hakları ve Eşitlik Kurumu (TİHEK)
+
+1. İşkencenin etkili biçimde soruşturulması ve tıbbi olarak belgelenmesine ilişkin BM el kitabı
+2. Ulusal önleme mekanizması sıfatıyla gözaltı yerlerini ziyaret eden ve ayrımcılık başvurularını inceleyen ulusal kurum
+3. Avrupa düzeyinde özgürlüğü kısıtlanmış kişilerin bulunduğu yerleri önceden haber vermeden ziyaret edebilen komite
+
+Doğru eşleştirme aşağıdakilerden hangisidir?
+
+A) a-1, b-2, c-3
+B) a-2, b-1, c-3
+C) a-3, b-2, c-1
+D) a-1, b-3, c-2
+E) a-3, b-1, c-2
+---
+CPT, 1987 tarihli Avrupa İşkencenin Önlenmesi Sözleşmesi ile kurulan ve habersiz ziyaret yapabilen **Avrupa** komitesidir (a-3). İstanbul Protokolü, işkencenin soruşturulması ve tıbbi belgelenmesine ilişkin **BM el kitabıdır** (b-1). TİHEK ise 6701 sayılı Kanun'la kurulan, ayrımcılık başvurularını inceleyen ve ulusal önleme mekanizması olarak gözaltı yerlerini ziyaret eden **ulusal** kurumdur (c-2). Ayırt edici ipucu "Avrupa – BM – ulusal" düzeyidir; diğer seçenekler bu düzeyleri karıştırır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Belge ve kurumları düzeylerine göre gruplayın: BM (Evrensel Beyanname, İşkenceye Karşı Sözleşme, İstanbul Protokolü), Avrupa Konseyi (AİHS, CPT, Polis Etiği Kuralları), ulusal (Ombudsman, TİHEK, Kolluk Gözetim Komisyonu). Yıl sıralaması da sık sorulur.
 
 ## 8. Kamu Görevlileri Etik İlkeleri ve Kolluk Etiği
 
@@ -298,7 +348,7 @@ AİHS m.15/2, olağanüstü hâlde bile askıya alınamayacak haklar arasında *
 - **Meslektaş dayanışması ile hukuk arasındaki gerilim:** Meslektaşının kötü muamelesine sessiz kalmak, dayanışma değil, suça ortak olma riskidir. Görevli, öğrendiği hukuka aykırılıkları yetkili makamlara bildirmekle yükümlüdür.
 - **Asil amaç sendromu:** "Suçlu zaten belli, biraz usul dışına çıkmaktan zarar gelmez" düşüncesi; hukuka aykırı delil yasağı nedeniyle hem etik hem pratik olarak başarısızlığa götürür.
 
-:::ornek Örnek 5 — Etik vaka
+:::ornek Örnek 7 — Etik vaka
 Mahallesinde devriye görevi yapan bir bekçiye, bölgedeki bir lokanta sahibi "Siz bizim güvencemizsiniz." diyerek her akşam ücretsiz yemek ikram etmekte, bekçi de bunu kabul etmektedir.
 
 Bekçinin bu davranışı **öncelikle** hangi etik ilkeyi zedeler?
@@ -312,7 +362,7 @@ E) Kamu mallarını amacı dışında kullanmama
 Görevi nedeniyle bir kişiden düzenli menfaat kabul etmek, **hediye alma ve menfaat sağlama yasağına** açıkça aykırıdır ve zamanla görevlinin o işletmeye karşı tarafsızlığını zedeler (B). Burada kamu malı kullanılmadığı için E, kamu kaynağı harcanmadığı için A uygun değildir. C ve D dolaylı olarak ilgili olabilir; ancak sorunun özü menfaat kabulüdür. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Eşitlik ilkesi
+:::ornek Örnek 8 — Eşitlik ilkesi
 Aşağıdaki kolluk uygulamalarından hangisi kanun önünde eşitlik ilkesine **aykırı değildir**?
 
 A) Şikâyetçinin mezhebine göre başvurunun öncelik sırasının belirlenmesi
@@ -323,6 +373,8 @@ E) Tanıdık olduğu için bir sürücüye trafik cezası yazılmaması
 ---
 Anayasa m.10, engelliler gibi korunmaya muhtaç kişiler için alınacak **pozitif tedbirlerin** eşitlik ilkesine aykırı sayılmayacağını belirtir; görme engelli kişiye belgelerin okunması bu kapsamdadır (C). A, din-mezhep; D, siyasi düşünce; E, kişisel ilişki temelinde ayrımcılıktır. B'de ise tercüman sağlanması gerekirken hizmetin esirgenmesi söz konusudur. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Etik vakalarında kural basittir: Görev nedeniyle sağlanan her menfaat, kişisel ilişkiye göre ayrıcalık ve kamu kaynağının özel amaçla kullanımı etik ihlaldir; "küçük" veya "geleneksel" olması sonucu değiştirmez.
 
 ## 9. Özet Tablo
 
@@ -347,6 +399,8 @@ Anayasa m.10, engelliler gibi korunmaya muhtaç kişiler için alınacak **pozit
 - **Strazburg = AİHM; Lahey ≠ AİHM.**
 :::
 
+**Sınav ipucu:** Özet tablodaki madde numaralarını (Anayasa m.13, m.15, m.137; TCK m.94–96; AİHS m.2, m.3, m.5, m.6) tek bir listede toplayın; madde-konu eşleştirme soruları doğrudan bu tablodan gelir.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -357,7 +411,7 @@ Anayasa m.10, engelliler gibi korunmaya muhtaç kişiler için alınacak **pozit
 4. **Tarih ve kurum bilgisi:** Belgelerin yılları, AİHM'nin yeri, CPT, İstanbul Protokolü, Kamu Denetçiliği Kurumu, TİHEK.
 5. **Hak sınıflandırması:** Kuşaklar ve statüler (negatif–pozitif–aktif).
 
-:::ornek Örnek 7 — Hak sınıflandırması
+:::ornek Örnek 9 — Hak sınıflandırması
 Aşağıdaki hak–statü eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Konut dokunulmazlığı – Negatif statü hakkı
@@ -374,6 +428,8 @@ Eğitim hakkı, devletin okul açma, öğretmen yetiştirme gibi **olumlu edimle
 - Anayasa maddelerini **numara–anahtar kelime** çiftleriyle çalışın: 10 eşitlik, 12 nitelik, 13 sınırlama, 15 olağanüstü, 17 işkence, 19 kişi özgürlüğü, 36 hak arama, 38 ceza güvenceleri, 74 dilekçe, 137 kanunsuz emir.
 - Etik sorularda seçenekleri okumadan önce vakadaki **anahtar unsuru** (menfaat, akrabalık, kamu malı, ayrıcalık) işaretleyin.
 - Bu konuyu "Kolluk Görev ve Yetkilerinde Temel Kavramlar" ile birlikte tekrar edin: gözaltı hakları ve ifade alma yasakları iki konunun kesişimidir.
+
+**Sınav ipucu:** Bu konudaki senaryo sorularında doğru cevap neredeyse her zaman insan onurunu ve hukuki güvenceleri en iyi koruyan seçenektir; "amaca ulaşmak için" kuralı esneten seçenekler çeldiricidir.
 
 :::dayanak Kaynak ve dayanak
 1982 Anayasası (2017 değişiklikleri sonrası metin) m.10, 12, 13, 15, 17, 19, 36, 38, 74, 137, 148; Avrupa İnsan Hakları Sözleşmesi m.2, 3, 5, 6, 8, 10, 11, 13, 14, 15 ve 15 No'lu Protokol; 5237 sayılı Türk Ceza Kanunu m.94, 95, 96, 122, 250, 252, 257; 5271 sayılı CMK m.148; 5176, 6328, 6701 ve 6713 sayılı Kanunlar; Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik; BM ve Avrupa Konseyi belgeleri. AİHM kararlarına yapılan atıflar genel bilgi amaçlıdır. Metin özgün olarak hazırlanmıştır.

@@ -33,6 +33,28 @@ Bu iki kavram çoğu zaman karıştırılır ve sınavlarda doğrudan sorulabili
 "NATO bir kolektif güvenlik örgütüdür" ifadesi teknik olarak yanlıştır; NATO **kolektif savunma** ittifakıdır. Kolektif güvenliğin evrensel örgütü BM'dir. Ayrıca kolektif savunma BM sistemine aykırı değildir: Şart'ın 51. maddesi "bireysel veya ortak meşru müdafaa" hakkını açıkça saklı tutar.
 :::
 
+:::ornek Örnek 1 — Tablo yorumu (örgüt sınıflandırması)
+Aşağıdaki tabloda bazı uluslararası yapıların özellikleri verilmiştir:
+
+| Yapı | Üyelik alanı | Amaç | Kurucu |
+|---|---|---|---|
+| K | Evrensel | Genel amaçlı | Devletler |
+| L | Bölgesel | Özel amaçlı (savunma) | Devletler |
+| M | Uluslararası | İnsan hakları savunuculuğu | Özel kişiler ve gönüllüler |
+
+Tablodaki bilgilere göre aşağıdaki eşleştirmelerden hangisi **en uygundur**?
+
+A) K – Birleşmiş Milletler; L – NATO; M – Uluslararası Af Örgütü
+B) K – NATO; L – Birleşmiş Milletler; M – Avrupa Konseyi
+C) K – AGİT; L – Avrupa Birliği; M – Dünya Sağlık Örgütü
+D) K – Birleşmiş Milletler; L – Dünya Sağlık Örgütü; M – AGİT
+E) K – Avrupa Konseyi; L – NATO; M – Birleşmiş Milletler
+---
+Evrensel ve genel amaçlı hükümetlerarası örgüt **BM**'dir (K). Bölgesel ve savunma amaçlı, devletlerin kurduğu örgüt **NATO**'dur (L). Devletlerce değil özel kişilerce kurulan, insan hakları alanında çalışan yapı ise bir **hükümet dışı kuruluştur (HDK/NGO)**; Uluslararası Af Örgütü buna örnektir (M). B'de NATO evrensel gösterilmiş; C'de AGİT evrensel sayılmış, Dünya Sağlık Örgütü ise hükümetlerarasıdır; D'de DSÖ savunma örgütü gibi gösterilmiş; E'de bölgesel Avrupa Konseyi evrensel sayılmış ve BM'nin devletlerce kurulduğu göz ardı edilmiştir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kolektif güvenlik (içeriden gelen tehdide karşı, BM) ile kolektif savunmayı (dışarıdan gelen saldırıya karşı, NATO, BM Şartı m. 51) ayırın. Uluslararası örgütün üç unsuru (kurucu antlaşma, organlar, ayrı hukuki kişilik) ve hükümet dışı kuruluşlarla farkı sık sorulur.
+
 ## 2. Birleşmiş Milletler: Kuruluş, Amaç ve İlkeler
 
 ### Kuruluş süreci
@@ -64,6 +86,20 @@ Modern uluslararası hukukun köşe taşı olan **m. 2/4**, yalnızca savaşı d
 ### Üyelik
 
 Yeni üyeler, **Güvenlik Konseyinin tavsiyesi üzerine Genel Kurul kararıyla** kabul edilir (m. 4). Şart ilkelerini ısrarla ihlal eden bir üye aynı usulle örgütten çıkarılabilir (m. 6); ancak bu yetki bugüne kadar kullanılmamıştır. Örgüte aidat borcunu belirli bir süre ödemeyen üye Genel Kurulda oy hakkını yitirebilir (m. 19).
+
+:::ornek Örnek 2 — Olumsuz kök (BM Şartı ilkeleri)
+BM Şartı'nın amaçları, ilkeleri ve üyelik hükümleri ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
+
+A) Şart'ın 2/1. maddesi üyelerin egemen eşitliğini öngörür.
+B) Şart'ın 2/4. maddesi kuvvet kullanmanın yanı sıra kuvvet kullanma tehdidini de yasaklar.
+C) Meşru müdafaa hakkını kullanan devlet, aldığı önlemleri derhâl Güvenlik Konseyine bildirmek zorundadır.
+D) BM Şartı 24 Ekim 1945'te yürürlüğe girmiş, bu tarih BM Günü olarak kutlanmaktadır.
+E) Yeni üyeler, Genel Kurulun tavsiyesi üzerine Güvenlik Konseyi kararıyla kabul edilir.
+---
+Şart'ın 4. maddesine göre süreç tersidir: Yeni üyeler **Güvenlik Konseyinin tavsiyesi üzerine Genel Kurul kararıyla** kabul edilir. E seçeneği iki organın rolünü yer değiştirdiği için yanlıştır. A (egemen eşitlik), B (kuvvet ve tehdit yasağı), C (m. 51'deki bildirim yükümlülüğü) ve D (yürürlük tarihi) doğru bilgilerdir. Organların rollerinin yer değiştirilmesi, BM sorularında en sık kullanılan çeldirici kalıbıdır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** BM Şartı'nda sınav için kritik fıkralar m. 2/1 (egemen eşitlik), 2/3 (barışçıl çözüm), 2/4 (kuvvet ve tehdit yasağı), 2/7 (iç işlere karışmama) ve m. 51'dir (meşru müdafaa). Üyelikte "Güvenlik Konseyi tavsiye eder, Genel Kurul karar verir" sırasını unutmayın.
 
 ## 3. BM'nin Altı Ana Organı
 
@@ -99,7 +135,7 @@ BM'nin **başlıca yargı organıdır** (m. 92); merkezi Hollanda'nın **Lahey**
 - Genel Sekreteri **Genel Kurul tek başına seçmez**; Güvenlik Konseyinin tavsiyesi şarttır, bu da daimi üyelere fiilen veto imkânı verir.
 :::
 
-:::ornek Örnek 1 — Ana organlar
+:::ornek Örnek 3 — Ana organlar
 BM'nin ana organlarıyla ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Genel Kurul — Her üye devletin bir oyu bulunması
@@ -110,6 +146,8 @@ E) Güvenlik Konseyi — Barış ve güvenlikten birinci derecede sorumlu olma
 ---
 Uluslararası Adalet Divanı **yalnızca devletler arasındaki** uyuşmazlıklara bakar ve BM organlarına danışma görüşü verir; bireyler Divan önünde taraf olamaz. Diğer eşleştirmeler doğrudur: Genel Kurulda egemen eşitlik gereği her devletin bir oyu vardır (A), Vesayet Konseyi Palau'nun bağımsızlığından sonra askıya alınmıştır (B), Sekretaryanın başı Genel Sekreterdir (D) ve m. 24 Güvenlik Konseyine birincil sorumluluk verir (E). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Altı ana organı görevleriyle eşleştirin; Uluslararası Adalet Divanı yalnızca devletler arasındaki uyuşmazlıklara bakar ve merkezi Lahey'dedir. UAD ile Uluslararası Ceza Mahkemesini karıştıran seçenekler en sık çeldiricidir.
 
 ## 4. Güvenlik Konseyi: Yapı, Oylama ve Yetkiler
 
@@ -147,7 +185,7 @@ VII. Bölüm'ün işleyişi bir merdiven gibidir: Konsey önce durumun bir **bar
 
 Kore Savaşı sırasında Konseyin veto nedeniyle kilitlenmesi üzerine Genel Kurul, 1950'de **Barış İçin Birlik** (Uniting for Peace) kararını kabul etti. Buna göre Konsey daimi üyeler arasındaki oybirliği eksikliği nedeniyle görevini yapamazsa Genel Kurul konuyu ele alıp **tavsiye** kararı verebilir. Bu karar, ilk barış gücü UNEF'in Genel Kurul tarafından kurulmasının da dayanağı olmuştur.
 
-:::ornek Örnek 2 — Oylama usulü
+:::ornek Örnek 4 — Oylama usulü
 Güvenlik Konseyinde esasa ilişkin bir karar tasarısı oylanmıştır. Sonuç: 11 olumlu oy, 1 ret, 3 çekimser. Ret oyu veren ülke Fransa, çekimser kalanlardan biri Çin'dir.
 
 Buna göre aşağıdakilerden hangisi doğrudur?
@@ -160,6 +198,8 @@ E) Usule ilişkin bir konu olduğu için veto işlemez.
 ---
 Esasa ilişkin kararlarda 9 olumlu oy **ve** daimi üyelerden hiçbirinin ret oyu vermemesi gerekir. Fransa daimi üyedir; ret oyu veto sonucunu doğurur (C doğru, A eksik değerlendirmedir). Daimi üyenin **çekimserliği** yerleşik uygulamaya göre veto sayılmaz; bu nedenle B yanlıştır. Konsey kararları Genel Kurul onayına tabi değildir (D). Soruda kararın esasa ilişkin olduğu belirtilmiştir (E). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Oylama sorularında esasa ilişkin kararlar için "9 olumlu oy + daimi üyelerden ret oyu olmaması" kuralını uygulayın; çekimser kalma veto sayılmaz. VI. Bölüm barışçıl çözüm, VII. Bölüm zorlayıcı önlemlerdir.
 
 ## 5. Barışı Koruma Operasyonları
 
@@ -206,7 +246,7 @@ Genel Sekreter Boutros Boutros-Ghali'nin 1992 tarihli **"Barış İçin Gündem"
 
 Ruanda (1994) ve Srebrenitsa (1995) trajedileri, barış güçlerinin sivilleri korumadaki yetersizliğini gözler önüne serdi. 2000 tarihli **Brahimi Raporu**, açık ve uygulanabilir mandalar, yeterli kaynak ve "sağlam" (robust) barışı koruma ihtiyacını vurguladı. 2008'de yayımlanan **"Capstone Doktrini"** ise üç temel ilkeyi resmî doktrin hâline getirdi.
 
-:::ornek Örnek 3 — İlke yorumlama
+:::ornek Örnek 5 — İlke yorumlama
 Bir BM barış gücü, ateşkes hattında her iki tarafın da ihlallerini tespit etmekte ve ihlali kim yaparsa yapsın aynı biçimde Güvenlik Konseyine raporlamaktadır. Ayrıca devriyesi silahlı bir grup tarafından durdurulup sivillerin korunmasına engel olunduğunda, son çare olarak ve orantılı biçimde kuvvet kullanmıştır.
 
 Bu davranışlar barışı korumanın hangi ilkeleriyle **uyumludur**?
@@ -223,6 +263,8 @@ E) Daha güçlü tarafla işbirliği yapma
 ### Türkiye ve barışı koruma
 
 Türkiye, BM çağrısı üzerine **1950'de Kore'ye** bir tugay göndermiş; Soğuk Savaş sonrasında Somali, Bosna-Hersek, Kosova ve Lübnan gibi bölgelerde BM, NATO ve AB çerçevesindeki operasyonlara katkı vermiştir. Misyon koruma görevlileri açısından önemli olan nokta şudur: Yurt dışı temsilciliklerin bulunduğu birçok ülkede aynı anda BM misyonları, NATO veya AB güçleri ve AGİT saha misyonları faaliyet gösterir; bunların hukuki dayanağını, mandasını ve tarafsızlık ilkesini bilmek sahadaki doğru tutumun ön koşuludur.
+
+**Sınav ipucu:** Barışı koruma operasyonlarının üç temel ilkesi tarafların rızası, tarafsızlık ve meşru müdafaa ile görev savunması dışında kuvvet kullanmamaktır. Tarafsızlık, ihlallere kimden gelirse gelsin aynı ölçüyle yaklaşmaktır; pasiflik değildir.
 
 ## 6. NATO (Kuzey Atlantik Antlaşması Örgütü)
 
@@ -265,7 +307,7 @@ NATO, **4 Nisan 1949**'da imzalanan **Washington Antlaşması** (Kuzey Atlantik 
 - **KFOR**: **1999'dan beri Kosova**'da görev yapan barış destek gücü.
 - **ISAF**: Afganistan'da BM Güvenlik Konseyi kararıyla 2001 sonunda kurulmuş, **NATO komutayı 2003**'te devralmış ve görev 2014 sonunda sona ermiştir; ardından eğitim ve danışmanlık amaçlı **Kararlı Destek Misyonu** (2015–2021) yürütülmüştür.
 
-:::ornek Örnek 4 — NATO maddeleri
+:::ornek Örnek 6 — NATO maddeleri
 NATO üyesi bir ülke, sınır bölgesindeki çatışmanın kendi güvenliğini tehdit ettiğini belirterek müttefiklerinin bir araya gelip durumu görüşmesini talep etmiştir. Henüz ülkeye yönelik bir silahlı saldırı gerçekleşmemiştir.
 
 Bu talebin dayanağı Washington Antlaşması'nın hangi maddesidir?
@@ -278,6 +320,8 @@ E) 13. madde
 ---
 Ortada bir **silahlı saldırı yoktur**; ülke yalnızca güvenliğinin **tehdit altında** olduğunu belirtip **istişare** istemektedir. Bu, 4. maddenin tam tanımıdır. 5. madde gerçekleşmiş bir silahlı saldırı üzerine ortak savunmayı düzenler; 10. madde yeni üye kabulünü, 13. madde çekilmeyi, 2. madde ekonomik işbirliği ve dostane ilişkileri düzenler. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** NATO'da 4. madde danışma (tehdit hâlinde), 5. madde ortak savunma (silahlı saldırı hâlinde) içindir. Senaryoda silahlı saldırı yoksa 5. madde değil 4. madde uygulanır.
 
 ## 7. AGİT (Avrupa Güvenlik ve İşbirliği Teşkilatı)
 
@@ -305,6 +349,28 @@ AGİT, güvenliği geniş bir perspektifle ele alır ve çalışmalarını **ü�
 ### İstanbul Zirvesi (1999)
 
 AGİT'in 1999 zirvesi **İstanbul**'da toplanmış; zirvede **Avrupa Güvenlik Şartı** kabul edilmiş ve Avrupa'da Konvansiyonel Kuvvetler (AKKA) Antlaşması'nın uyarlanmış metni imzalanmıştır. Bu zirve Türkiye'nin AGİT tarihindeki önemli bir dönüm noktasıdır.
+
+:::ornek Örnek 7 — Öncüllü (AGİT'in özellikleri)
+AGİT ile ilgili aşağıdaki ifadeler veriliyor:
+
+I. Kararlarını konsensüsle alır ve kararları siyasi bağlayıcılığa sahiptir.
+
+II. Seçim gözlemi faaliyetlerini yürüten Demokratik Kurumlar ve İnsan Hakları Ofisi (ODIHR) Varşova'dadır.
+
+III. Güvenliği yalnızca askerî boyutuyla ele alır; insan hakları ve ekonomik konular çalışma alanı dışındadır.
+
+Bu ifadelerden hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız III
+C) I ve III
+D) I ve II
+E) II ve III
+---
+I doğrudur: AGİT'te kararlar konsensüsle alınır ve hukuki değil **siyasi** bağlayıcılık taşır; örgütün hukuken bağlayıcı bir kurucu antlaşması yoktur. II doğrudur: ODIHR'nin merkezi **Varşova**'dır. III yanlıştır: AGİT güvenliği geniş bir perspektifle **üç boyutta** (siyasi-askerî, ekonomik-çevresel ve insani) ele alır. III'ü içeren B, C ve E elenir; A ise II'yi eksik bırakır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** AGİT'in ayırt edici özellikleri: Helsinki Nihai Senedi (1975) kökeni, konsensüs, siyasi bağlayıcılık, Viyana merkezi, üç boyutlu güvenlik anlayışı ve 1999 İstanbul Zirvesi. Kurum–merkez eşleştirmeleri (ODIHR Varşova, Azınlıklar Yüksek Komiseri Lahey) sık sorulur.
 
 ## 8. Avrupa Birliği ve Avrupa Konseyi
 
@@ -347,7 +413,7 @@ Aynı şekilde **AİHM (Strazburg)** ile **AB Adalet Divanı (Lüksemburg)** far
 | Türk Devletleri Teşkilatı | Türk Konseyi'nin 2021'de yeniden adlandırılmasıyla bugünkü adını aldı; sekretaryası İstanbul'da |
 | Afrika Birliği, ASEAN, Amerikan Devletleri Örgütü | Bölgesel örgütlere örnek; BM Şartı VIII. Bölüm kapsamındaki işbirliğinin aktörleri |
 
-:::ornek Örnek 5 — Kurumları ayırt etme
+:::ornek Örnek 8 — Kurumları ayırt etme
 Aşağıdaki ifadelerden hangisi **doğrudur**?
 
 A) Avrupa İnsan Hakları Mahkemesi, Avrupa Birliği'nin yargı organıdır.
@@ -359,7 +425,7 @@ E) Türkiye'ye AB adaylık statüsü 1963 Ankara Antlaşması ile tanınmıştı
 AGİT'te kararlar konsensüsle alınır; 1999 zirvesi İstanbul'da toplanmış ve Avrupa Güvenlik Şartı burada kabul edilmiştir (D doğru). AİHM AB'ye değil Strazburg'daki **Avrupa Konseyi**'ne bağlıdır (A). ODIHR **Varşova**'dadır; Viyana'da AGİT Sekretaryası bulunur (B). NATO'da oylama yapılmaz, **konsensüs** esastır (C). Ankara Antlaşması ortaklık antlaşmasıdır; adaylık statüsü **1999 Helsinki Zirvesi**'nde verilmiştir (E). **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Öncüllü soru
+:::ornek Örnek 9 — Öncüllü soru
 Birleşmiş Milletler Şartı ile ilgili aşağıdaki ifadelerden hangileri doğrudur?
 
 I. Kuvvet kullanma tehdidi de 2. maddenin 4. fıkrasıyla yasaklanmıştır.
@@ -374,6 +440,8 @@ E) I, II ve III
 ---
 m. 2/4 yalnızca kuvvet kullanımını değil **kuvvet kullanma tehdidini** de yasaklar (I doğru). m. 51'e göre meşru müdafaa kapsamında alınan önlemler derhâl Güvenlik Konseyine bildirilir (II doğru). Barışı koruma Şart'ta **adıyla geçmez**, uygulamayla gelişmiştir (III yanlış). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Avrupa Birliği ile Avrupa Konseyi'ni karıştırmayın: AİHS ve AİHM Avrupa Konseyi sistemine (Strazburg) aittir; Avrupa Birliği ise kısmen ulusüstü bir bütünleşme örgütüdür.
 
 ## 9. Özet Tablo
 
@@ -396,6 +464,8 @@ m. 2/4 yalnızca kuvvet kullanımını değil **kuvvet kullanma tehdidini** de y
 **"2/4 yasaklar, 51 savunur, VI konuşur, VII zorlar."** • Güvenlik Konseyi: **"15'te 9, beşten hayır yok."** • Barışı korumanın üç ilkesi: **"Rıza – Tarafsızlık – Asgari kuvvet."** • NATO: **"4 konuşur, 5 savunur."** • Konseyler: **Strazburg = insan hakları (AİHM)**, **Brüksel = AB zirvesi ve NATO**, **Viyana = AGİT**, **Varşova = ODIHR**, **Lahey = UAD ve UCM**.
 :::
 
+**Sınav ipucu:** Özet tablodaki örgüt–kuruluş yılı–merkez–temel belge dörtlülerini karşılaştırmalı tekrar edin; eşleştirme soruları bu sütunlardan üretilir.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -412,6 +482,8 @@ m. 2/4 yalnızca kuvvet kullanımını değil **kuvvet kullanma tehdidini** de y
 - Kısaltmaları açılımlarıyla birlikte not edin: UNTSO, UNEF, UNFICYP, UNIFIL, KFOR, ISAF, SHAPE, ODIHR, EULEX. Sınavda yalnız kısaltma verilip misyonun yeri sorulabilir.
 - Şehirleri haritada işaretleyin; "Lahey'de iki mahkeme, Strazburg'da insan hakları, Brüksel'de NATO" ilişkisi görsel olarak daha kalıcıdır.
 - Değişebilen bilgilere (üye sayıları, Genel Sekreterlerin adları) sınav tarihine yakın tekrar göz atın.
+
+**Sınav ipucu:** Senaryo sorularında önce durumu hukuki olarak adlandırın (silahlı saldırı mı, tehdit mi, iç uyuşmazlık mı); uygulanacak madde ve yetkili organ bu adlandırmadan doğrudan çıkar.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; Birleşmiş Milletler Şartı (1945) ve Uluslararası Adalet Divanı Statüsü, Kuzey Atlantik Antlaşması (Washington, 1949), Helsinki Nihai Senedi (1975) ve Paris Şartı (1990), AB'yi kuran antlaşmalar (Maastricht ve Lizbon) ile BM barışı koruma doktrin belgeleri ("Barış İçin Gündem", Brahimi Raporu, Capstone Doktrini) esas alınarak özgün olarak hazırlanmıştır. Üye sayıları ve görevdeki kişiler gibi değişebilen bilgiler için örgütlerin resmî internet sitelerindeki güncel verilere bakılmalıdır.

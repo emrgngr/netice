@@ -41,6 +41,8 @@ E) Saldırganın kimliğini tespit etmek için çevredekileri sorgulamak
 Korumanın temel amacı **can güvenliğidir**. Tehdit anında öncelik, korunan kişiyi örtmek (kendini tehdit ile korunan kişi arasına koymak) ve tehlike bölgesinden uzaklaştırmaktır. Saldırganı takip etmek (A) korunan kişiyi korumasız bırakır; delil toplama (B) ve kimlik tespiti (E) olay sonrasında yetkili birimlerin işidir; basın açıklaması (D) koruma görevlisinin görevi değildir. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Koruma sorularında can güvenliği her zaman önceliklidir: Görevlinin asıl işi saldırganla mücadele etmek değil, korunan kişiyi örtüp güvenli yere uzaklaştırmaktır. Hukuki çerçevenin üç katmanını (uluslararası hukuk, kabul eden devlet mevzuatı, gönderen devlet talimatları) ve müdahalede hukukilik–zorunluluk–orantılılık ölçütlerini bilin.
+
 ## 2. Temel Kavramlar ve Risk Değerlendirmesi
 
 ### Kavramlar
@@ -94,6 +96,8 @@ E) Değerlendirme bir kez yapıldıktan sonra güncellenmesine gerek yoktur.
 Arızalı kamera, tehdidin yararlanabileceği bir **eksikliktir**; yani zafiyettir. Artan protestolar ise misyona zarar verme potansiyeli taşıyan dış bir **tehdit** unsurudur (B doğru, A ters eşleştirmedir). Risk, tehdidin olasılığı ile etkisinin birlikte değerlendirilmesidir; tek bir göstergeye bakılarak belirlenmez (D). Değerlendirme koşullar değiştikçe güncellenir; protestoların artması tam da böyle bir değişikliktir (E). **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Kavramları birbirinden ayırın: tehdit zarar verme niyeti ve kapasitesi olan kaynak, zafiyet tehdidin yararlanabileceği eksiklik, risk ise olasılık ile etkinin birleşimidir. Riskle başa çıkma seçeneklerinde "sigorta" aktarma, "ziyareti ertelemek" kaçınmadır; artık risk her zaman kalır.
+
 ## 3. Katmanlı (Derinlemesine) Koruma
 
 ### Temel mantık
@@ -124,6 +128,27 @@ Aynı mantık kişilerin korunmasında da uygulanır: Korunan kişinin etrafınd
 :::dikkat Sık yapılan hata
 "En güçlü önlem en dış katmana konursa diğer katmanlara gerek kalmaz" düşüncesi yanlıştır. Katmanlı korumanın özü **tek önleme güvenmemektir**; her katman bir önceki aşıldığında devreye girecek şekilde tasarlanır. Ayrıca katmanların sırası sınavlarda sorulur: **dıştan içe** çevre güvenliği → bina girişi → hassas bölüm erişimi. İçten dışa verilen sıralamaları ya da "bina girişi en dış katmandır" ifadelerini yanlış kabul edin.
 :::
+
+:::ornek Örnek 3 — Kavram eşleştirme (katman işlevleri)
+Bir büyükelçilik binasında alınan güvenlik önlemleri (a–d) ile katmanlı korumanın işlevleri eşleştirilmek isteniyor.
+
+a) Çevre duvarı boyunca güçlü aydınlatma ve görünür uyarı levhaları
+b) Çite yerleştirilen hareket algılayıcılı alarm sistemi
+c) Arşiv odasına giden koridorda güçlendirilmiş, kilitli çelik kapı
+d) Alarm verildiğinde personelin güvenli odaya alınması ve yerel güvenlik birimlerine haber verilmesi
+
+Doğru eşleştirme aşağıdakilerden hangisidir?
+
+A) a-Caydırma, b-Tespit, c-Geciktirme, d-Müdahale
+B) a-Tespit, b-Caydırma, c-Müdahale, d-Geciktirme
+C) a-Caydırma, b-Geciktirme, c-Tespit, d-Müdahale
+D) a-Geciktirme, b-Tespit, c-Caydırma, d-Müdahale
+E) a-Caydırma, b-Müdahale, c-Geciktirme, d-Tespit
+---
+Görünür aydınlatma ve uyarı levhaları saldırganı girişimden **vazgeçirmeye** yöneliktir (caydırma). Alarm, girişimi erken **fark etmeyi** sağlar (tespit). Kilitli çelik kapı saldırganın hedefe ulaşmasını **yavaşlatır** (geciktirme). Personelin güvenli odaya alınması ve haber verilmesi kazanılan zaman içinde verilen **tepkidir** (müdahale). Bu dört işlev "caydır – tespit et – geciktir – müdahale et" sırasıyla birbirini tamamlar; diğer seçenekler en az iki önlemin işlevini karıştırır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Katmanlı korumada dört işlevi sırasıyla öğrenin: caydır – tespit et – geciktir – müdahale et. Tespit edilmeyen geciktirme ve geciktirilemeyen tespit tek başına yetersizdir; tek bir güçlü önleme güvenmek yanlıştır.
 
 ## 4. Tesis Güvenliği
 
@@ -164,7 +189,7 @@ Kamera sistemleri (CCTV) hem caydırma hem tespit işlevi görür; kayıtlar ola
 
 Devriye ve kontrol saatlerinin sabit bir düzene bağlanması, saldırganın güvenlik açığı zamanlarını tahmin etmesini kolaylaştırır. Bu nedenle devriye, kontrol ve nöbet değişim saatlerinde **değişkenlik** sağlanır. Öngörülemezlik, rutinden kaçınma ilkesinin tesis güvenliğindeki karşılığıdır.
 
-:::ornek Örnek 3 — Tesis güvenliği
+:::ornek Örnek 4 — Tesis güvenliği
 Aşağıdakilerden hangisi tesis giriş kontrolünün **doğru bir uygulaması değildir**?
 
 A) Ziyaretçilerin kimliklerinin kontrol edilip kaydedilmesi
@@ -175,6 +200,8 @@ E) Gelen paket ve kargoların kontrolden geçirilmesi
 ---
 Giriş kontrolünün amacı **herkese tutarlı biçimde** uygulanmasıdır. "Tanıdık görünme" bir güvenlik ölçütü değildir; kaydın atlanması hem bir açık yaratır hem de bir olay sonrasında kimin binada bulunduğunun bilinmesini engeller. A, B, C ve E giriş kontrolünün temel unsurlarıdır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Tesis güvenliğinde giriş kontrolünün "herkese tutarlı uygulanması" ilkesi ve önlemlerin "öngörülemez" olması sık sorulur; tanıdık yüze istisna tanımak ve sabit devriye saatleri zafiyettir.
 
 ## 5. Yakın Korumanın Genel İlkeleri
 
@@ -211,7 +238,7 @@ Kalabalık ortamlarda koruma ekibi, **ortamın genel davranışına uymayan** ki
 
 Genel ilke olarak tehdide verilen tepki şu sırayı izler: **tehdidi fark etmek → korunan kişiyi örtmek → güvenli bir yere tahliye etmek → durumu bildirmek.** Ekip içi görev dağılımının önceden net olarak belirlenmesi, kriz anında kimin ne yapacağı konusunda **tereddüt ve zaman kaybını** önler.
 
-:::ornek Örnek 4 — Hareket planlama
+:::ornek Örnek 5 — Hareket planlama
 Misyon koruma görevine ilişkin aşağıdaki ifadelerden hangileri doğrudur?
 
 I. Hareket bilgileri bilmesi gerekenlerle sınırlı tutulmalıdır.
@@ -226,6 +253,8 @@ E) I, II ve III
 ---
 I doğrudur: "bilmesi gereken" ilkesi hareket bilgilerinin sızma riskini azaltır. II yanlıştır: Alternatif güzergâh, ana yolun beklenmedik biçimde kapanması veya tehlikeli hâle gelmesi ihtimaline karşı **her durumda** planlanır. III doğrudur: Program değişikliği yeni riskler doğurabileceği için plan ve değerlendirme güncellenir. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Yakın korumada "önleme, tepkiden önce gelir": öncü keşif, alternatif güzergâh ve rutinden kaçınma doğru cevapların ortak noktasıdır. Tehdit anında öncelik korunan kişiyi tehditten uzaklaştırmaktır.
 
 ## 6. Bilgi ve İletişim Güvenliği
 
@@ -254,6 +283,22 @@ Saldırıların çoğu bir **ön gözetleme** dönemiyle başlar. Bu dönemi far
 :::dikkat Sık yapılan hata
 "Bilmesi gereken" ilkesi, bilginin **yüksek rütbeli** herkesle paylaşılabileceği anlamına gelmez; ölçüt rütbe değil **görev ihtiyacıdır**. Ayrıca "kendi aramda, kapalı bir grupta paylaştım" savunması da geçerli değildir: Sosyal medyadaki kapalı grupların içeriği kolaylıkla dışarı sızabilir. Bir diğer yaygın hata, gözetlendiğinden şüphelenen görevlinin şüpheli kişiyle **yüzleşmeye** kalkışmasıdır; doğru davranış gözlemi kaydetmek ve bildirmektir.
 :::
+
+:::ornek Örnek 6 — Vaka/senaryo (sosyal mühendislik)
+Bir misyon binasının santraline gelen telefonda arayan kişi kendisini "haberleşme sistemlerinin bakımını yapan firmanın teknisyeni" olarak tanıtıyor. Acil bir arıza olduğunu, sistemi uzaktan onarabilmesi için yönetici şifresine ve misyon şefinin yarınki program saatlerine ihtiyaç duyduğunu söylüyor; kibar ama ısrarcı davranıyor.
+
+Görevlinin bu durumda yapması gereken en doğru davranış aşağıdakilerden hangisidir?
+
+A) Arayan kişi kibar ve ikna edici olduğu için şifreyi ve program bilgisini vermek
+B) Yalnızca şifreyi verip program bilgisini paylaşmamak
+C) Arayanın telefon numarasını kaydedip istenen bilgileri bir saat sonra e-postayla göndermek
+D) Arayan kişiden firma adını öğrenip bilgileri doğrudan ona iletmek
+E) Hiçbir bilgi paylaşmadan görüşmeyi sonlandırmak, firmanın kayıtlı resmî numarası üzerinden kimliği doğrulamak ve durumu güvenlik sorumlusuna bildirmek
+---
+Senaryo, kendini teknisyen olarak tanıtıp aciliyet baskısıyla bilgi isteyen tipik bir **sosyal mühendislik** girişimidir. Şifreler ve korunan kişinin programı, **"bilmesi gereken"** ilkesi gereği telefonla, kimliği doğrulanmamış kişilere verilmez. Doğru davranış bilgi vermeden kimliği bağımsız bir kanaldan (kayıtlı resmî numara) doğrulamak ve olayı bildirmektir; bu tür girişimler ön gözetleme belirtisi de olabilir. A, B, C ve D, hangi kanaldan olursa olsun doğrulanmamış kişiye hassas bilgi sızdırır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Bilgi güvenliğinde ölçüt rütbe değil görev ihtiyacıdır ("bilmesi gereken" ilkesi). Kimliği doğrulanmamış kişiden gelen bilgi talebi sosyal mühendislik olarak değerlendirilmeli; aynı kişi veya aracın tekrar tekrar görülmesi gözetlenme belirtisidir.
 
 ## 7. Acil Durumlar ve Tahliye
 
@@ -285,7 +330,7 @@ Tahliyeden sonra personel önceden belirlenmiş **toplanma noktasında** bir ara
 
 Siyasi kriz, çatışma veya büyük afet durumlarında misyon personeli ve vatandaşların ülkeden toplu tahliyesi gündeme gelebilir. Bu tür durumlar hazırlıksız yönetilemez. Önceden hazır olması gerekenler: **güncel personel ve iletişim listeleri**, **toplanma noktaları**, geçerli **kimlik ve seyahat belgeleri**, hassas belgelerin korunması ve imhasına ilişkin usuller ve alternatif ulaşım seçenekleri. Kriz başladıktan sonra bu bilgileri toplamaya çalışmak ciddi zaman kaybına yol açar.
 
-:::ornek Örnek 5 — Acil durum
+:::ornek Örnek 7 — Acil durum
 Bir temsilcilik binasında yangın alarmı çalmış ve personel binayı tahliye ederek toplanma noktasına ulaşmıştır. Bu aşamada yapılması gereken **ilk iş** aşağıdakilerden hangisidir?
 
 A) Personelin kişisel eşyalarını almak için binaya geri dönmesi
@@ -297,7 +342,7 @@ E) Asansörle binaya dönülerek yangının kaynağının araştırılması
 Toplanma noktasında ilk iş **yoklamadır**: Kimin eksik olduğunun bilinmesi, binada mahsur kalmış olabilecek kişilerin hızla kurtarılması için hayati önemdedir. Binaya geri dönülmesi (A, E) can güvenliğini tehlikeye atar; yangında asansör hiçbir koşulda kullanılmaz. Basın açıklaması (C) ve dağılma (D) yoklama yapılmadan düşünülemez; erken dağılma eksik kişilerin tespitini imkânsız kılar. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Şüpheli cisim
+:::ornek Örnek 8 — Şüpheli cisim
 Temsilciliğin bekleme salonunda sahibi belli olmayan, kablo uçları görünen bir çanta fark eden görevlinin davranışlarından hangisi **doğrudur**?
 
 A) Çantayı açarak içeriğini kontrol etmek
@@ -308,6 +353,8 @@ E) Çantanın üzerine su dökerek etkisiz hâle getirmeye çalışmak
 ---
 Şüpheli cisme yönelik temel kural **"dokunma, oynatma, alanı boşalt, bildir"** şeklindedir. Çantayı açmak (A), taşımak (B), göstermek için kaldırmak (D) veya suya maruz bırakmak (E) cisme müdahale anlamına gelir ve son derece tehlikelidir; müdahale yalnızca uzman ekiplerin işidir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Acil durum sorularında önce "tahliye mi, yerinde korunma mı?" kararını tehdidin türüne göre verin; şüpheli cisimde "dokunma, oynatma, alanı boşalt, bildir", toplanma noktasında ilk iş yoklamadır.
 
 ## 8. Ekip ve Kişisel Hazırlık
 
@@ -329,6 +376,20 @@ Uzun nöbetler, yabancı bir ortam ve sürekli tetikte olma hâli fiziksel ve zi
 **Önce can** • **Risk = olasılık + etki** (ve sürekli güncellenir) • **Katman katman koru**: caydır – tespit et – geciktir – müdahale et • **Rutin = risk**: saat, yol, düzen değişsin • **Her zaman alternatif güzergâh** • **Bilmesi gereken bilir** • Şüpheli paket: **dokunma – oynatma – boşalt – bildir** • Yangında **asansör yok** • Toplanma noktasında **önce yoklama** • Görev sonrası **debrifing**.
 :::
 
+:::ornek Örnek 9 — Olumsuz kök (ekip hazırlığı)
+Koruma ekibinin görev hazırlığı ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
+
+A) Debrifingin temel amacı, olay sonrasında hata yapan kişiyi belirleyip cezalandırmaktır.
+B) Görev öncesi ülke brifinginde güvenlik ortamı, yerel yasa ve gelenekler ile acil durum numaraları aktarılır.
+C) Koruma görevlisinin ilk yardım bilgisi, sağlık ekibi ulaşana kadar yaralının hayatta kalma şansını artırmaya yöneliktir.
+D) Yorgunluk ve stres dikkati ve karar verme yeteneğini azaltarak hatalara yol açabilir.
+E) Her hareket öncesinde ekip görev dağılımı, güzergâh ve iletişim planı konusunda bilgilendirilir.
+---
+**Debrifing** suçlu arama değil, **ders çıkarma** ve sonraki görevleri iyileştirme toplantısıdır; suçlayıcı bir ortam, ekip üyelerinin hataları açıkça paylaşmasını engeller ve öğrenmeyi zayıflatır. Bu nedenle A yanlıştır. B ülke brifinginin, E görev öncesi brifingin içeriğini; C ilk yardımın amacını; D ise yorgunluğun görev güvenliğine etkisini doğru biçimde ifade eder. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Debrifing ders çıkarmak içindir, suçlu aramak için değil. İlk yardım tedavinin yerine geçmez; yorgunluk ve stres yönetimi görev güvenliğinin parçası olarak sorulur.
+
 ## 9. Özet Tablo
 
 | Konu | Temel ilke |
@@ -345,6 +406,8 @@ Uzun nöbetler, yabancı bir ortam ve sürekli tetikte olma hâli fiziksel ve zi
 | Acil durum | Yazılı plan, tatbikat, şüpheli paket kuralı, yangında merdiven, tahliye veya yerinde korunma, toplanma noktasında yoklama |
 | Hazırlık | Ülke brifingi, ilk yardım, net görev dağılımı, debrifing, dinlenme ve stres yönetimi |
 
+**Sınav ipucu:** Özet tablodaki kalıpları (önce can, risk = olasılık + etki, katman katman koru, rutin = risk, bilmesi gereken bilir) kısa cümleler hâlinde ezberleyin; seçenekleri bu kalıplarla karşılaştırarak eleyin.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -360,6 +423,8 @@ Uzun nöbetler, yabancı bir ortam ve sürekli tetikte olma hâli fiziksel ve zi
 - Seçeneklerde **kahramanca ama riskli** davranışları (saldırganı kovalamak, paketi kendi başına kaldırmak, yangına geri dönmek) eleyin; koruma görevinin mantığı **önleme, uzaklaştırma ve bildirme** üzerine kuruludur.
 - "Her zaman", "asla" gibi ifadelere dikkat edin: Bu konuda bazı kurallar gerçekten mutlaktır (yangında asansör kullanılmaz, şüpheli pakete dokunulmaz); bazıları ise duruma bağlıdır (tahliye mi yerinde korunma mı).
 - Hukuki boyutu unutmayın: Misyon binasının dış korunması kabul eden devletin yükümlülüğüdür; koruma görevlisi yerel mevzuatın dışına çıkamaz.
+
+**Sınav ipucu:** Senaryo sorularında "en doğru davranış" çoğunlukla can güvenliğini öne alan, kuralı herkese tutarlı uygulayan ve bilgiyi doğrulamadan paylaşmayan seçenektir; kolaylık veya nezaket gerekçesiyle kuralı esneten seçenekler çeldiricidir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; 1961 Diplomatik İlişkiler Hakkında Viyana Sözleşmesi (özellikle m. 22 ve m. 29), kamuya açık güvenlik yönetimi ve risk değerlendirmesi literatürü, afet ve acil durum yönetimine ilişkin kamu rehberleri ve uluslararası kuruluşların personel güvenliği konusundaki genel ilkeleri esas alınarak, kamuya açık eğitim düzeyinde özgün olarak hazırlanmıştır. Taktik ve operasyonel uygulamalar bu anlatımın kapsamı dışındadır; görev sırasında bağlı olunan kurumun mevzuatı, talimatları ve eğitimleri esas alınmalıdır.

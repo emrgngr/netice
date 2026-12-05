@@ -16,6 +16,8 @@ Hastalığı ilerlemesine rağmen Atatürk devlet işlerinden elini çekmedi. **
 
 Kasım ayının başlarında sağlık durumu ağırlaştı ve Atatürk iki kez bilincini kaybetti. **10 Kasım 1938** Perşembe günü saat **09.05**'te İstanbul'da **Dolmabahçe Sarayı**'nda hayata gözlerini yumdu. 57 yaşındaydı.
 
+**Sınav ipucu:** Vefat tarihi ve yeri (10 Kasım 1938, Dolmabahçe Sarayı, İstanbul) ile ölüm sonrası seçilen cumhurbaşkanı (İsmet İnönü, 11 Kasım 1938) birlikte sorulabilir; tarih-yer eşleştirmesine dikkat edin.
+
 ## 2. Cenaze Töreni ve Gösterilen Tepkiler
 
 ### Yurt içinde
@@ -50,6 +52,8 @@ E) Sanat ve edebiyat alanındaki çalışmalarını
 Metinde "milleti ayağa kaldırdı", "asker olarak kazandığı zaferler" ifadeleri **askerî liderliği**; "çağdaş dünyanın saygın bir üyesi yaptı", "barışla taçlandırdı" ifadeleri ise **devlet adamlığını ve barışçılığını** vurgular. A ve D seçenekleri "yalnızca" ifadesiyle metnin yarısını dışarıda bırakır; B ve E metinde yer almaz. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Yabancı basından ve devlet adamlarından alıntılarla gelen sorularda Atatürk'ün hangi yönünün (askerî, devlet adamı, inkılapçı) vurgulandığını metindeki anahtar kelimelerden belirleyin.
+
 ## 3. Anıtkabir
 
 Atatürk'ün naaşı Etnografya Müzesi'nde yaklaşık 15 yıl kaldı. Bu sürede ona yakışır bir anıt mezar yapılması için çalışmalar yürütüldü.
@@ -65,6 +69,28 @@ Anıtkabir; Aslanlı Yol, Tören Meydanı, Şeref Holü (Atatürk'ün mezarını
 Atatürk'ün naaşı 1938'de **doğrudan Anıtkabir'e konulmadı**; Anıtkabir o tarihte henüz yoktu. Sıralama şöyledir: **10 Kasım 1938** vefat (Dolmabahçe, İstanbul) → **21 Kasım 1938** geçici kabir (Etnografya Müzesi, Ankara) → **10 Kasım 1953** Anıtkabir'e nakil. Ayrıca vefat yeri **Ankara değil İstanbul**'dur.
 :::
 
+:::ornek Örnek 2 — Öncüllü (bilgi doğruluğu)
+Anıtkabir ile ilgili aşağıdaki ifadeler veriliyor:
+
+I. Atatürk'ün naaşı vefatından hemen sonra Anıtkabir'e defnedilmiştir.
+
+II. Anıtkabir'in projesi açılan uluslararası yarışmayı kazanan Türk mimarlara aittir.
+
+III. Türkiye'nin ikinci cumhurbaşkanı İsmet İnönü'nün kabri de Anıtkabir'dedir.
+
+Bu ifadelerden hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+---
+I yanlıştır: 1938'de Anıtkabir henüz yoktu; naaş önce Etnografya Müzesi'ndeki geçici kabre konuldu, Anıtkabir'e ancak **10 Kasım 1953**'te nakledildi. II doğrudur: Uluslararası yarışmayı **Emin Onat ve Orhan Arda**'nın projesi kazanmıştır. III de doğrudur. I'i içeren A, C ve D elenir; B ise III'ü eksik bırakır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Anıtkabir sorularında üç tarih zincirini karıştırmayın: 1938 vefat ve geçici kabir, 1944 inşaatın başlaması, 1953 nakil. Farklı bölgelerden getirilen taşlar "bütün yurdu temsil" yorumuyla sorulur.
+
 ## 4. Atatürk'ün Vasiyeti
 
 Atatürk, hastalığının ilerlediği günlerde, **Eylül 1938**'de Dolmabahçe Sarayı'nda vasiyetnamesini kendi el yazısıyla yazdı. Vasiyetine göre:
@@ -78,7 +104,7 @@ Atatürk'ün servetinin önemli bir kısmını **tarih ve dil** çalışmaların
 
 Atatürk, sağlığında da mal varlığının önemli bir kısmını millete bağışlamıştı. Örneğin sahibi olduğu çiftlikleri **1937**'de hazineye bağışladı. Bu davranışlar, onun kişisel servete değil millete hizmete önem verdiğini gösterir.
 
-:::ornek Örnek 2 — Çıkarım
+:::ornek Örnek 3 — Çıkarım
 Atatürk vasiyetinde, Türkiye İş Bankası'ndaki hisselerinin gelirinin bir bölümünü Türk Tarih Kurumu ve Türk Dil Kurumu'na bırakmıştır.
 
 Bu durum, Atatürk'ün aşağıdakilerden hangisine önem verdiğini **en açık** biçimde gösterir?
@@ -91,6 +117,8 @@ E) Ordunun modernleştirilmesine
 ---
 Türk Tarih Kurumu ve Türk Dil Kurumu, millî kültürün iki temel alanı olan **tarih ve dil** üzerine **bilimsel araştırma** yapan kuruluşlardır. Atatürk'ün servetini bu kurumlara ayırması, millî kültürün bilim yoluyla araştırılmasına ve geliştirilmesine verdiği önemi gösterir. Diğer seçenekler vasiyetteki bu tercihle doğrudan ilgili değildir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Vasiyet sorularında bağışların hangi kurumlara bırakıldığını ve bunun hangi alana (tarih, dil, eğitim) verilen önemi gösterdiğini yorumlayın; seçeneklerde kişisel yaşamla ilgili çeldiricilere dikkat edin.
 
 ## 5. Atatürk'ün Manevi Mirası
 
@@ -115,7 +143,7 @@ Bu söz, Atatürk'ün ilke ve inkılaplarının **değişen dünya koşullarına
 - **Gençliğe Hitabe:** Atatürk, **1927**'de TBMM'de okuduğu **Nutuk**'un sonunda Türk gençliğine seslendi: "**Ey Türk gençliği! Birinci vazifen, Türk istiklalini, Türk Cumhuriyetini, ilelebet muhafaza ve müdafaa etmektir.**" Böylece Cumhuriyeti koruma ve yaşatma görevini gençliğe verdi.
 - **Onuncu Yıl Nutku (1933):** Cumhuriyetin 10. yılında yaptığı konuşmada Türk milletinin **muasır (çağdaş) medeniyet seviyesinin üstüne** çıkarılması hedefini koydu.
 
-:::ornek Örnek 3 — Söz yorumlama
+:::ornek Örnek 4 — Söz yorumlama
 "Ben, manevi miras olarak hiçbir ayet, hiçbir dogma, hiçbir donmuş ve kalıplaşmış kural bırakmıyorum. Benim manevi mirasım ilim ve akıldır."
 
 Atatürk'ün bu sözünden aşağıdakilerden hangisi **çıkarılabilir**?
@@ -129,6 +157,8 @@ E) Bilim, toplum hayatını yönlendirmemelidir.
 Atatürk "donmuş ve kalıplaşmış kural" bırakmadığını, mirasının "ilim ve akıl" olduğunu söyler. Buna göre onun ilke ve inkılapları **durağan değil**, bilim ve akılla geliştirilmesi gereken bir düşünce sistemidir. A seçeneği "değiştirilmemelidir" diyerek sözle çelişir; C ve E bilim ve aklı dışlar; D, Atatürk'ün geleceğe yönelik bir miras bıraktığı düşüncesine aykırıdır. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** "Manevi miras" sorularında "ilim ve akıl" vurgusu öne çıkar: Atatürk'ün kalıplaşmış kurallar değil, bilimi ve aklı yol gösterici olarak bıraktığını anlatan sözleri yorumlamaya hazırlıklı olun.
+
 ## 6. İsmet İnönü'nün Cumhurbaşkanlığı
 
 Atatürk'ün ölümünün ertesi günü, **11 Kasım 1938**'de TBMM, **İsmet İnönü**'yü oy birliğiyle Türkiye'nin **ikinci cumhurbaşkanı** seçti. İnönü, Kurtuluş Savaşı'nda Batı Cephesi Komutanı, Lozan'da Türk heyetinin başkanı ve uzun yıllar başbakan olarak görev yapmış, Atatürk'ün en yakın çalışma arkadaşlarından biriydi.
@@ -141,7 +171,7 @@ Bu dönemde CHP'nin kurultayında Atatürk "**Ebedî Şef**", İsmet İnönü is
 
 Atatürk'ün "şahsi meselem" dediği Hatay sorunu, onun ölümünden sonra sonuçlandı. **1938**'de kurulan **Hatay Devleti**'nin meclisi, **29 Haziran 1939**'da **Türkiye'ye katılma kararı** aldı. Böylece Hatay, Türkiye'nin bir ili oldu. Bu gelişme, Atatürk'ün başlattığı barışçı dış politikanın İnönü döneminde de sürdürüldüğünü gösterir.
 
-:::ornek Örnek 4 — İpucu soruları
+:::ornek Örnek 5 — İpucu soruları
 Bir tarih öğretmeni tahtaya şu ipuçlarını yazmıştır:
 
 - Atatürk'ün ölümünden sonra gerçekleşmiştir.
@@ -159,6 +189,8 @@ E) Türkiye'nin NATO'ya üye olması
 ---
 Hatay, **Hatay Meclisi**'nin kararıyla **29 Haziran 1939**'da, yani Atatürk'ün ölümünden sonra Türkiye'ye katılmıştır ve Atatürk bu konuyu "şahsi meselesi" olarak görmüştür. Montrö (A), Musul (B) ve Balkan Antantı (D) Atatürk döneminde gerçekleşmiştir. NATO üyeliği (E) Atatürk'ten sonradır, ancak bir meclis kararıyla katılım ve "şahsi meselem" ipuçlarıyla uyuşmaz. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Hatay'ın katılması Atatürk'ün başlattığı ama ölümünden sonra (1939) tamamlanan bir süreçtir; "Atatürk döneminde gerçekleşti" diyen seçenekler bu nedenle yanlıştır.
 
 ## 7. II. Dünya Savaşı ve Türkiye
 
@@ -192,7 +224,7 @@ Türkiye bu amaçla iki taraf arasında **denge politikası** izledi:
 
 Müttefikler, kurulacak Birleşmiş Milletler'in kuruluş konferansına yalnızca belirli bir tarihe kadar Mihver Devletlerine savaş ilan etmiş devletlerin çağrılmasını kararlaştırmıştı. Türkiye bu şartı yerine getirdi ve **1945**'te **Birleşmiş Milletler'in kurucu üyeleri** arasında yer aldı.
 
-:::ornek Örnek 5 — Tablo yorumlama
+:::ornek Örnek 6 — Tablo yorumlama
 II. Dünya Savaşı yıllarında Türkiye'nin imzaladığı bazı antlaşmalar şunlardır:
 
 | Yıl | Antlaşma | Taraf |
@@ -210,6 +242,8 @@ E) Türkiye, savaşın sonunda toprak kazanmıştır.
 ---
 Tabloda Türkiye'nin hem Müttefik tarafındaki İngiltere ve Fransa ile hem de Mihver tarafındaki Almanya ile antlaşma imzaladığı görülmektedir. İki tarafla da ilişki kurmak, Türkiye'nin **denge politikası** izleyerek savaşa çekilmekten kaçındığını gösterir. A ve C, Türkiye'nin bir tarafla savaştığını ileri sürdüğü için yanlıştır; D tabloyla çelişir; E'nin dayanağı yoktur. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** II. Dünya Savaşı sorularında Türkiye'nin temel tutumunu "savaş dışı kalma ve denge politikası" olarak özetleyin; hem Müttefiklerle hem Mihver ile yapılan antlaşmalar bu politikanın kanıtıdır.
 
 ## 8. Savaşın Türkiye'ye Etkileri
 
@@ -241,7 +275,7 @@ Savaşın sıkıntılarına rağmen eğitim ve kültür alanında önemli adıml
 - **Tercüme Bürosu (1940):** Dünya klasiklerinin Türkçeye çevrilmesi için kuruldu; Batı ve Doğu edebiyatının yüzlerce eseri Türk okuruna kazandırıldı.
 - Halkevleri ve küçük yerleşim yerlerinde açılan **Halkodaları** ile kültür çalışmaları sürdürüldü.
 
-:::ornek Örnek 6 — Neden-sonuç
+:::ornek Örnek 7 — Neden-sonuç
 "II. Dünya Savaşı yıllarında Türkiye savaşa girmemiş, ancak olası bir saldırıya karşı yüz binlerce genci silah altında tutmuştur."
 
 Bu durumun Türkiye ekonomisine en önemli etkisi aşağıdakilerden hangisidir?
@@ -254,6 +288,8 @@ E) Osmanlı borçlarının bir anda kapanması
 ---
 Üretimde çalışması gereken gençlerin askerde bulunması, tarlada ve fabrikada **iş gücünü azaltmış**, üretim düşmüştür. Üretimin düşmesi de yokluk, karaborsa ve fiyat artışına yol açmıştır. Bu nedenle D yanlıştır. Savaş yıllarında dış ticaret daralmıştır (B). Kapitülasyonlar Lozan'da kaldırılmış ve bir daha uygulanmamıştır (C). Osmanlı borçları 1954'e kadar taksitlerle ödenmiştir (E). **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Savaşın etkileri sorularında ekonomik etkiyi (kıtlık, karaborsa, vesika) ve bunlara karşı alınan önlemleri (Millî Korunma Kanunu, Varlık Vergisi gibi) neden-sonuç ilişkisiyle eşleştirin.
 
 ## 9. Savaş Sonrası Türkiye: Dış Politikada Yeni Yönelim
 
@@ -281,6 +317,30 @@ Türkiye bu talepleri kesin bir dille **reddetti**. Ancak Sovyetler Birliği gib
 **Truman Doktrini** ile **Marshall Planı** sık karıştırılır. Truman Doktrini (1947) yalnızca **Türkiye ve Yunanistan**'a yönelik, **Sovyet tehdidine karşı** öncelikle **askerî** yardımdır. Marshall Planı (1948) ise **bütün Avrupa**'nın savaş sonrası **ekonomik** kalkınmasına yönelik yardım programıdır. İpucu: "Sovyet tehdidi + iki ülke" → Truman; "Avrupa'nın ekonomik kalkınması" → Marshall.
 :::
 
+:::ornek Örnek 8 — Kavram eşleştirme
+Aşağıda savaş sonrası dönemde Türkiye'yi ilgilendiren bazı gelişmeler (a–c) ve açıklamalar (1–3) verilmiştir.
+
+a) Truman Doktrini
+b) Marshall Planı
+c) Kore Savaşı
+
+1. Savaştan zarar gören Avrupa ülkelerinin ekonomik kalkınmasına yönelik yardım programı
+2. Sovyet yayılmacılığına karşı Türkiye ve Yunanistan'a yapılacak askerî ve ekonomik yardım
+3. Birleşmiş Milletler kararıyla oluşturulan güce Türkiye'nin bir tugay asker göndermesi
+
+Doğru eşleştirme aşağıdakilerden hangisidir?
+
+A) a-1, b-2, c-3
+B) a-1, b-3, c-2
+C) a-3, b-1, c-2
+D) a-2, b-1, c-3
+E) a-2, b-3, c-1
+---
+"Sovyet tehdidi ve iki ülke" ifadesi Truman Doktrini'ni (a-2), "Avrupa'nın ekonomik kalkınması" Marshall Planı'nı (b-1), "BM kararı ve tugay" ise Kore Savaşı'nı (c-3) gösterir. A seçeneği en sık yapılan hatayı, yani Truman ile Marshall'ın karıştırılmasını yansıtır; diğer seçeneklerde Kore Savaşı yanlış açıklamayla eşleştirilmiştir. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Batı ile yakınlaşma adımlarını kronolojik sırayla öğrenin (1946 Missouri, 1947 Truman, 1948 Marshall, 1949 Avrupa Konseyi, 1950 Kore, 1952 NATO); hepsinin ortak nedeni Sovyet tehdididir.
+
 ## 10. Çok Partili Hayata Geçiş
 
 Savaşı demokratik devletlerin kazanması, Birleşmiş Milletler'in demokrasiyi ve insan haklarını öne çıkaran ilkeleri, Batı ile yakınlaşma isteği ve savaş yıllarının ekonomik sıkıntılarının yarattığı hoşnutsuzluk, Türkiye'de demokratikleşme isteğini güçlendirdi.
@@ -292,7 +352,7 @@ Savaşı demokratik devletlerin kazanması, Birleşmiş Milletler'in demokrasiyi
 
 İsmet İnönü'nün seçim sonucunu kabul ederek iktidarı devretmesi, Türk demokrasisi için önemli bir örnek oluşturdu. Atatürk döneminde iki kez denenip başarılamayan çok partili hayat, böylece kalıcı hâle geldi.
 
-:::ornek Örnek 7 — Kronoloji
+:::ornek Örnek 9 — Kronoloji
 Aşağıdaki gelişmeler oluş sırasına göre dizildiğinde hangisi **en başta** yer alır?
 
 A) Türkiye'nin NATO'ya üye olması
@@ -303,6 +363,8 @@ E) Demokrat Parti'nin kurulması
 ---
 Tarihler: Hatay'ın katılması **1939** (D), Demokrat Parti **1946** (E), Truman Doktrini **1947** (C), NATO üyeliği **1952** (A), Anıtkabir'e nakil **1953** (B). En başta Hatay'ın Türkiye'ye katılması yer alır. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Çok partili hayata geçişte ilk denemeler (Terakkiperver, Serbest Fırka) ile kalıcı geçişi (1946 Demokrat Parti) ayırın; 1950 seçimleri iktidarın seçimle değişmesi olarak sorulur.
 
 ## 11. Özet Tablo
 
@@ -332,6 +394,8 @@ Tarihler: Hatay'ın katılması **1939** (D), Demokrat Parti **1946** (E), Truma
 **Ölüm yolculuğu:** Dolmabahçe (1938) → Etnografya (geçici) → Anıtkabir (1953). **Miras:** Cumhuriyet + ilke ve inkılaplar + **ilim ve akıl**. **Vasiyet:** İş Bankası geliri → **TTK ve TDK**. **Savaşta Türkiye:** denge kur, savaşa girme, sonunda **BM için sembolik savaş ilanı**. **Savaştan sonra:** Sovyet tehdidi → Truman → Marshall → Kore → **NATO**.
 :::
 
+**Sınav ipucu:** Özet tablodaki olayları "iç politika – dış politika – ekonomi" sütunlarına ayırarak tekrar edin; sınıflandırma soruları bu ayrımı ölçer.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -345,6 +409,8 @@ Tarihler: Hatay'ın katılması **1939** (D), Demokrat Parti **1946** (E), Truma
 ### Çalışma önerisi
 
 Bu üniteyi iki sütunlu bir tabloyla çalışın: Sol sütuna **"Atatürk'ün bıraktığı miras"** (Cumhuriyet, ilkeler, barışçı dış politika, bilim ve akıl), sağ sütuna **"Atatürk'ten sonra bu mirasın sınandığı olaylar"** (Hatay'ın katılması, savaş dışı kalma, BM üyeliği, çok partili hayat) yazın. Böylece olayları ezberlemek yerine aralarındaki bağı kurarsınız; LGS'nin beceri temelli soruları da tam olarak bu bağı ölçer. Ardından uygulamadaki hap bilgi kartlarıyla tarihleri tekrar edin.
+
+**Sınav ipucu:** Kronoloji sorularında yıl aralıkları dar olduğundan (1945–1952) her olayı bir sonrakine bağlayan nedeni hatırlamak, yalnızca yılı ezberlemekten daha güvenlidir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, MEB 8. sınıf T.C. İnkılap Tarihi ve Atatürkçülük dersi öğretim programının "Atatürk'ün Ölümü ve Sonrası" ünitesi kazanımları ve alandaki genel kabul görmüş akademik bilgiler esas alınarak özgün olarak hazırlanmıştır. Atatürk'ün sözleri yaygın kabul gören biçimleriyle aktarılmıştır. Cenaze törenine ve vasiyete ilişkin bazı ayrıntılar kaynaklara göre küçük farklılıklar gösterebilir. LGS'de hangi ünitelerden soru sorulacağı her yıl MEB'in açıkladığı kapsamla belirlenir.

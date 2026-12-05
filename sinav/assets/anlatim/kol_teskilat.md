@@ -38,6 +38,22 @@ Kolluk teşkilatlarının yapısı ve yetkileri, temel hak ve özgürlükleri do
 
 2559 sayılı Kanun'un 1. maddesi polisin görevini klasik bir dille şöyle özetler: Polis; asayişi, kamu, kişi ve mülkiyet güvenliğini ve konut dokunulmazlığını korur, halkın ırz, can ve malını muhafaza eder, kanun ve nizamların verdiği diğer görevleri yerine getirir. Bu madde, kolluğun hem **önleyici** hem **yardım** hem de **adli** görevlerinin kaynağını gösterir.
 
+:::ornek Örnek 1 — Yorum/çıkarım (kolluğun ayırt edici özelliği)
+Bir vergi memuru, borcunu ödemeyen mükellef hakkında icra işlemi başlatabilir; bir öğretmen, okul kurallarına uymayan öğrenciye disiplin süreci işletebilir. Ancak bir eylem sırasında kişinin iradesine rağmen ona fiziksel güçle müdahale edilmesi gerektiğinde, bu müdahaleyi kanuni sınırlar içinde yapabilecek olan birimler kolluk birimleridir.
+
+Bu açıklamadan kolluk ile ilgili aşağıdaki yargılardan hangisine **ulaşılabilir**?
+
+A) Kolluğu diğer kamu hizmeti birimlerinden ayıran temel özellik, kanuna uygun olarak zor kullanabilme yetkisidir.
+B) Kolluk, işlenen suçlar hakkında mahkûmiyet kararı verme yetkisine sahiptir.
+C) Kolluk yalnızca örgüt anlamında bir kavramdır; faaliyet anlamı yoktur.
+D) Vergi memurları ve öğretmenler de özel kolluk sayılır.
+E) Kolluk, kamu hizmeti yürüten diğer birimlerden hiçbir yönüyle farklı değildir.
+---
+Metin; vergi memuru ve öğretmenin de kamu hizmeti yürüttüğünü, ancak kişinin iradesine rağmen fiziksel müdahalenin kanuni sınırlar içinde kolluğa ait olduğunu vurguluyor. Bu, kolluğun ayırt edici özelliğinin **zor kullanma yetkisi** olduğunu gösterir. B yanlıştır; kolluk yargılama yapmaz. C, kolluğun faaliyet ve örgüt olmak üzere iki anlamı bulunduğu bilgisiyle çelişir. D metinden çıkmaz; bu meslekler kolluk değildir. E ise metnin ana fikrinin tersidir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** "Kolluğu ayıran temel özellik" sorusunun cevabı kanuni sınırlar içinde zor kullanma yetkisidir. Kolluğun yargılama yapmadığını, ceza vermediğini ve soruşturmayı kendi başına yönetmediğini unutmayın; mevzuat tablosundaki kanun numarası–alan eşleştirmeleri doğrudan sorulur.
+
 ## 2. Genel Kolluk – Özel Kolluk Ayrımı
 
 ### Genel kolluk
@@ -75,6 +91,8 @@ Sınavlarda özel güvenlik görevlisi kimi zaman "özel kolluk" örnekleri aras
 :::dikkat Sık yapılan hata: Türk Silahlı Kuvvetleri kolluk değildir
 Türk Silahlı Kuvvetleri (Kara, Deniz, Hava Kuvvetleri Komutanlıkları) **Millî Savunma Bakanlığına** bağlıdır ve ülke savunmasıyla görevlidir; **kolluk kuvveti değildir.** Jandarma ve Sahil Güvenlik askerî nitelikte olsalar da 2016'dan beri TSK'nın parçası değil, İçişleri Bakanlığına bağlı genel kolluk kuvvetleridir. "Sahil Güvenlik Komutanlığı TSK'yı oluşturan kuvvet komutanlıklarından biridir" ifadesi **yanlıştır**; deniz kuvvetini temsil eden komutanlık Deniz Kuvvetleri Komutanlığıdır.
 :::
+
+**Sınav ipucu:** Genel kolluk her türlü asayiş olayına, özel kolluk yalnızca kendi alanındaki olaylara bakar. Türk Silahlı Kuvvetleri kolluk değildir; özel güvenlik görevlisi de genel kolluğun yerine geçmez, ona yardımcı ve tamamlayıcıdır.
 
 ## 3. Emniyet Teşkilatı (Polis)
 
@@ -125,7 +143,7 @@ Polis amirleri, ilk amirlik rütbesine Polis Akademisi'nin amir yetiştiren prog
 
 **Çarşı ve mahalle bekçileri**, **Emniyet Genel Müdürlüğü** bünyesinde, polisle birlikte **önleyici** kolluk hizmeti yürüten personeldir. Görev ve yetkileri **7245 sayılı Çarşı ve Mahalle Bekçileri Kanunu** ile düzenlenmiştir. Bekçiler, görev alanlarında **devriye ve gözetim** yaparak suç işlenmesini önlemeye, kamu düzenini bozan durumları tespit edip ilgili birimlere bildirmeye ve kanunda sayılan sınırlı yetkileri kullanmaya yetkilidir. Kanunda sayılan yetkiler arasında; kimlik sorma, makul sebebin varlığı hâlinde durdurma, suçüstü hâlinde yakalama, kişilerin üzerinde veya aracında silah veya tehlikeli eşya bulunduğu şüphesiyle dışarıdan el ile kontrol gibi tedbirler yer alır. Bekçinin yetkileri polisinkinden **dardır**; örneğin bir soruşturmayı yürütmek ya da şüpheliden ifade almak gibi adli işlemler bekçinin görevi değildir.
 
-:::ornek Örnek 1 — Rütbe sıralaması
+:::ornek Örnek 2 — Rütbe sıralaması
 Emniyet amiri rütbesinde bulunan Ayşe Hanım, terfi şartlarını taşıyarak bir üst rütbeye yükselmiştir.
 
 Ayşe Hanım'ın yeni rütbesi aşağıdakilerden hangisidir?
@@ -138,6 +156,8 @@ E) Komiser
 ---
 3201 sayılı Kanun m.55'e göre emniyet amiri rütbesinden sonra emniyet müdürlüğü rütbeleri başlar ve bu rütbeler **4. sınıftan 1. sınıfa doğru** yükselir. Dolayısıyla emniyet amirinin bir üst rütbesi **4. sınıf emniyet müdürüdür.** A ve E seçeneklerindeki başkomiser ve komiser, emniyet amirinin **altındaki** rütbelerdir. B ve D ise emniyet müdürlüğü rütbelerinin üst basamaklarıdır; sınıf numarası büyük olanın daha düşük rütbe olduğu unutulursa bu seçeneklere kayılır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Rütbe sıralamasında emniyet amiri rütbelerinin (komiser yardımcısından emniyet amirine) ve emniyet müdürlüğü rütbelerinin (dördüncü sınıftan birinci sınıfa) yönünü karıştırmayın; bekçilerin 7245 sayılı Kanun ile düzenlendiğini hatırlayın.
 
 ## 4. Jandarma Genel Komutanlığı
 
@@ -172,6 +192,30 @@ Jandarma, **polis sorumluluk alanı dışında kalan** yerlerde, yani genellikle
 
 Jandarmanın kuruluş yıldönümü **14 Haziran 1839** olarak kutlanır. Bu tarih, Tanzimat dönemindeki asayiş düzenlemelerine ve **Asâkir-i Zaptiye** (Zaptiye) teşkilatına dayandırılır. Ayrıntılar "Güvenlik Tarihi ve Genel Kültür" konusunda ele alınmıştır.
 
+:::ornek Örnek 3 — Kavram eşleştirme (jandarmanın görev grupları)
+2803 sayılı Kanun'un 7. maddesindeki görev grupları ile aşağıdaki faaliyetler eşleştiriliyor:
+
+a) Bir köy yolunda trafik denetimi yaparak suç işlenmesini önlemek
+b) Kırsalda işlenen bir hırsızlık olayında savcı adına delil toplayıp şüpheliyi yakalamak
+c) Bir ceza infaz kurumunun dış korumasını sağlamak
+
+1. Mülki görev
+2. Adli görev
+3. Diğer görevler (kanunlarla verilen)
+
+Doğru eşleştirme aşağıdakilerden hangisidir?
+
+A) a-2, b-1, c-3
+B) a-1, b-3, c-2
+C) a-3, b-2, c-1
+D) a-2, b-3, c-1
+E) a-1, b-2, c-3
+---
+Asayişi sağlamak ve suçu **önlemek** mülki (önleyici, idari) görevdir (a-1). İşlenmiş bir suçla ilgili olarak Cumhuriyet savcısı adına delil toplamak ve yakalama yapmak **adli** görevdir (b-2). Ceza infaz kurumlarının dış koruması tabloda **diğer görevler** grubunda örneklenmiştir (c-3). Ayrımın anahtarı zamandır: suç işlenmeden önceki faaliyet mülki, işlendikten sonraki faaliyet adlidir. A seçeneği bu iki grubu ters çevirir; diğerleri de en az iki eşleştirmede hatalıdır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Jandarma tanımındaki üç anahtar kelime "silahlı, askerî nitelikte, genel kolluk"tur; 2016'dan beri doğrudan İçişleri Bakanlığına bağlıdır. Ceza infaz kurumlarında dış güvenlik jandarmanın, iç güvenlik infaz ve koruma memurlarınındır.
+
 ## 5. Sahil Güvenlik Komutanlığı
 
 **Sahil Güvenlik Komutanlığı**, **1982** yılında **2692 sayılı Sahil Güvenlik Komutanlığı Kanunu** ile kurulmuştur. Bugün **İçişleri Bakanlığına bağlı, silahlı ve askerî nitelikte genel kolluk kuvvetidir.** Jandarmada olduğu gibi Sahil Güvenlik de 2016 düzenlemeleriyle doğrudan İçişleri Bakanlığına bağlanmıştır.
@@ -191,7 +235,7 @@ Sahil Güvenliğin görev alanı **kıyılar, karasuları, iç sular ve Türkiye
 
 Hava sahasının korunması ve önleme uçuşları **Hava Kuvvetleri Komutanlığının**, deniz savunması ve muharebe görevleri ise **Deniz Kuvvetleri Komutanlığının** görevidir. Bu nedenle "Sahil Güvenliğin görevleri arasında yer almaz" kalıbındaki sorularda hava sahası ihlali, şehir içi trafik denetimi ve askerî savunma gibi seçenekler doğru cevap olarak öne çıkar.
 
-:::ornek Örnek 2 — Senaryo: Hangi kolluk?
+:::ornek Örnek 4 — Senaryo: Hangi kolluk?
 Aşağıdaki olayların her birinde ilk müdahale sorumluluğu bulunan kolluk birimleri sırasıyla hangi seçenekte doğru verilmiştir?
 
 I. Bir ilçe merkezinde, belediye sınırları içindeki bir kuyumcuda soygun
@@ -206,6 +250,8 @@ E) Sahil Güvenlik – Jandarma – Polis
 ---
 Belediye sınırları içindeki ilçe merkezi **polisin** (I), polis sorumluluk alanı dışında kalan köy **jandarmanın** (II), karasuları ise **Sahil Güvenliğin** (III) görev alanıdır. D seçeneğindeki Deniz Kuvvetleri TSK'nın bir unsurudur ve kolluk görevi yapmaz; düzensiz göçle mücadele Sahil Güvenliğin görevidir. A ve B seçenekleri sorumluluk alanlarını karıştırmış, E ise tamamen ters eşleştirme yapmıştır. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Sahil Güvenlik soruları genellikle "hangi kolluk?" senaryosuyla gelir: denizden kaçakçılık, düzensiz göç, deniz kirliliği ve arama-kurtarma Sahil Güvenliği gösterir. Hava sahası ihlali ve deniz muharebesi ise TSK'nın görevidir; olumsuz kök sorularında bu ayrım kullanılır.
 
 ## 6. Mülki İdare ve Yargı Mercileriyle İlişki
 
@@ -231,7 +277,7 @@ Bir suç işlendiğinde kolluğun görevi **adli** niteliğe bürünür. 5271 sa
 Kolluk idari görevlerde mülki amire bağlı olduğu için "soruşturmayı da vali yönetir" sanılır. Bu **yanlıştır.** Suç işlendikten sonra başlayan soruşturmanın yöneticisi **Cumhuriyet savcısıdır.** Aynı kolluk görevlisi gün içinde hem valinin (devriye) hem savcının (suç olayı) emir ve talimatıyla çalışabilir; belirleyici olan görevlinin kimliği değil, **yapılan işin niteliğidir.**
 :::
 
-:::ornek Örnek 3 — Öncül yorumlama
+:::ornek Örnek 5 — Öncül yorumlama
 Bir ilin emniyet ve jandarma birimleriyle ilgili aşağıdaki ifadeler veriliyor:
 
 I. Şehir merkezinde yapılacak bir miting için alınacak güvenlik tedbirleri valinin emir ve denetimindedir.
@@ -248,6 +294,8 @@ E) I, II ve III
 ---
 I doğrudur: miting güvenliği önleyici (idari) bir görevdir ve mülki amirin emrindedir. II doğrudur: işlenmiş suça ilişkin delil toplama adli görevdir ve savcının talimatıyla yapılır. III yanlıştır: CMK m.91'e göre gözaltı **Cumhuriyet savcısının** emriyle olur; mülki amir adli bir koruma tedbirine karar veremez. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** İdari (önleyici) görevde kolluk mülki amirin (vali, kaymakam), adli görevde Cumhuriyet savcısının emrindedir. "Soruşturmayı vali yönetir" ifadesi her zaman yanlıştır.
 
 ## 7. Özel Kolluk Birimleri ve Diğer Kurumlar Ayrıntılı
 
@@ -280,7 +328,7 @@ Köy korucuları, köy ve çevresinin güvenliğine katkı sağlamak amacıyla 4
 | Göç İdaresi Başkanlığı | İçişleri Bakanlığı | Yabancılar ve uluslararası koruma işlemleri; kolluk değildir |
 | AFAD | İçişleri Bakanlığı | Afet ve acil durum koordinasyonu; kolluk değildir |
 
-:::ornek Örnek 4 — Bağlılık eşleştirmesi
+:::ornek Örnek 6 — Bağlılık eşleştirmesi
 Aşağıdaki birim–bağlı olduğu idare eşleştirmelerinden hangisi **yanlıştır**?
 
 A) Emniyet Genel Müdürlüğü – İçişleri Bakanlığı
@@ -292,7 +340,7 @@ E) Belediye zabıtası – Belediye
 Sahil Güvenlik Komutanlığı askerî nitelikte olsa da 2016 düzenlemesinden bu yana **İçişleri Bakanlığına** bağlı bir genel kolluk kuvvetidir; Millî Savunma Bakanlığına bağlı olan Türk Silahlı Kuvvetleridir. Diğer eşleştirmelerin tamamı doğrudur. Bu tür sorularda "askerî nitelik" ile "Millî Savunma Bakanlığına bağlılık" birbirine karıştırılmamalıdır. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 5 — Senaryo: Özel güvenlik ve genel kolluk
+:::ornek Örnek 7 — Senaryo: Özel güvenlik ve genel kolluk
 Bir alışveriş merkezinde görevli özel güvenlik görevlisi, mağazadan ürün çalıp kaçmaya çalışan bir kişiyi kapıda yakalamıştır. Kişi, "Sen polis değilsin, beni tutamazsın." diyerek itiraz etmektedir.
 
 Bu olayla ilgili aşağıdakilerden hangisi **en doğru** değerlendirmedir?
@@ -306,7 +354,7 @@ E) Olay alışveriş merkezinde olduğu için yalnızca belediye zabıtasına ha
 Suçüstü hâlinde geçici yakalama yetkisi CMK m.90/1 uyarınca **herkese** tanınmıştır; özel güvenlik görevlisi de 5188 sayılı Kanun'daki yetkileri çerçevesinde suçüstü hâlinde yakalama yapabilir. Ancak gözaltı, ifade alma ve soruşturma gibi işlemler adli kolluğa ve savcıya aittir; bu nedenle kişi **derhâl genel kolluğa teslim edilir** (B). A seçeneği yakalama yetkisini tamamen reddettiği için, C ve D özel güvenliğe sahip olmadığı yetkiler verdiği için, E ise hırsızlığın zabıtanın görev alanında olmadığını gözden kaçırdığı için yanlıştır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Kavram ayrımı
+:::ornek Örnek 8 — Kavram ayrımı
 Aşağıdakilerden hangisi genel kolluğu özel kolluktan ayıran **temel** ölçüttür?
 
 A) Personelin üniforma giyip giymemesi
@@ -317,6 +365,8 @@ E) Teşkilatın merkezinin Ankara'da olup olmaması
 ---
 Genel kolluk sorumluluk alanında **her türlü** asayiş ve güvenlik olayıyla ilgilenir; özel kolluk ise yalnızca kanunla belirlenmiş **dar bir alanda** yetkilidir. Üniforma (A) ve silah (B) her iki grupta da bulunabilir; örneğin gümrük muhafaza memurları da üniformalı ve silahlıdır. Askerî rütbe (D) jandarma ve sahil güvenliği polisten ayırır ama genel-özel ayrımının ölçütü değildir; polis askerî rütbe taşımadığı hâlde genel kolluktur. E ise anlamsız bir ölçüttür. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Özel kolluk birimlerinde bağlılık sorulur: gümrük muhafaza Ticaret Bakanlığına, zabıta belediyeye, infaz ve koruma memurları Adalet Bakanlığına bağlıdır; köy korucuları jandarmanın gözetiminde çalışır. Özel kolluğun yetkisi kendi alanıyla sınırlıdır. MİT ve TSK kolluk değildir.
 
 ## 8. Özet Tablo
 
@@ -339,6 +389,8 @@ Genel kolluk sorumluluk alanında **her türlü** asayiş ve güvenlik olayıyla
 - **Başka bakanlığa bağlılar:** Gümrük muhafaza → Ticaret; infaz koruma → Adalet; TSK → Millî Savunma.
 :::
 
+**Sınav ipucu:** Özet tablodaki "kurum – bağlılık – kanun – sorumluluk alanı" satırlarını tek tek okuyarak tekrar edin; eşleştirme ve olumsuz kök soruları bu dört sütundan üretilir.
+
 ## 9. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -349,7 +401,7 @@ Genel kolluk sorumluluk alanında **her türlü** asayiş ve güvenlik olayıyla
 4. **Kim yetkili?** Olay önleyici mi, adli mi? Önleyici ise mülki amir, adli ise savcı. Özgürlüğü ağır kısıtlayan kararlar (arama, el koyma, tutuklama) kural olarak hâkimde.
 5. **Tarih soruları:** 10 Nisan 1845 (polis), 14 Haziran 1839 (jandarma), 1982 (sahil güvenlik), 1934 (2559), 1937 (3201), 1983 (2803).
 
-:::ornek Örnek 7 — Olumsuz kök
+:::ornek Örnek 9 — Olumsuz kök
 Jandarma Genel Komutanlığı ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
 A) Silahlı ve askerî nitelikte bir genel kolluk kuvvetidir.
@@ -367,6 +419,8 @@ Ceza infaz kurumlarının **iç** güvenliği Adalet Bakanlığına bağlı infa
 - Senaryo sorularında önce **olay yeri**, sonra **olayın türü**, en son **kimin emrinde** sorusunu sorun; bu üç adım soruların büyük çoğunluğunu çözer.
 - Rütbe sırasını sesli tekrar edin; özellikle "emniyet amiri → 4. sınıf emniyet müdürü" geçişini özel olarak işaretleyin.
 - Bu konu, "Kolluk Görev ve Yetkilerinde Temel Kavramlar" konusunun altyapısıdır; idari-adli kolluk ayrımını orada daha ayrıntılı çalışın.
+
+**Sınav ipucu:** Senaryo sorularında önce olayın **yerini** (belediye sınırı içi mi, kırsal mı, deniz mi) sonra **niteliğini** (önleyici mi, adli mi) belirleyin; bu iki soru hem yetkili kolluğu hem de emir verecek makamı gösterir.
 
 :::dayanak Kaynak ve dayanak
 3201 sayılı Emniyet Teşkilatı Kanunu (özellikle m.55, rütbeler); 2559 sayılı Polis Vazife ve Salahiyet Kanunu m.1; 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m.3 ve m.7; 2692 sayılı Sahil Güvenlik Komutanlığı Kanunu; 7245 sayılı Çarşı ve Mahalle Bekçileri Kanunu; 5442 sayılı İl İdaresi Kanunu m.11/C ve m.32; 5271 sayılı Ceza Muhakemesi Kanunu m.90, 91, 161 ve 164; 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun m.1 ve m.7; 5393 sayılı Belediye Kanunu m.51; 668 sayılı KHK ile yapılan 2016 düzenlemeleri. Teşkilat içi daire başkanlıklarının adları ve sayısı idari düzenlemelerle değişebileceğinden güncel mevzuat ve kurum duyuruları esas alınmalıdır. Metin özgün olarak hazırlanmıştır.

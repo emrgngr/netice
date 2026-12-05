@@ -60,6 +60,8 @@ E) Bir futbol maçı öncesi stadyum çevresinde önleme araması yapılması
 Belirleyici ölçüt, faaliyetin **işlenmiş bir suça** mı yoksa **gelecekteki bir tehlikeye** mi yöneldiğidir. A, B, C ve E seçeneklerinde henüz işlenmemiş suçları veya tehlikeleri önleme amacı vardır; bunlar idari (önleyici) kolluk faaliyetidir. D seçeneğinde ise işlenmiş bir yağma suçunun delili toplanmaktadır; bu adli kolluk faaliyetidir ve Cumhuriyet savcısının talimatıyla yürütülür. **Doğru cevap: D.**
 :::
 
+**Sınav ipucu:** Ayrımın tek ölçütü zamandır: Henüz işlenmemiş bir suçu veya tehlikeyi önlemeye yönelik faaliyet idari (önleyici) kolluk, işlenmiş bir suçla ilgili faaliyet adli kolluktur. Görev olay sırasında idariden adliye dönüşebilir.
+
 ## 2. Ceza Muhakemesinin Temel Kavramları
 
 Kolluk işlemlerini doğru anlamak için CMK'nın 2. maddesindeki tanımları bilmek gerekir:
@@ -84,6 +86,22 @@ CMK m.2'ye göre **suçüstü**:
 4. Fiilin **pek az önce** işlendiğini gösteren **eşya veya delille** yakalanan kişinin işlediği suçtur.
 
 Örneğin kapkaç yaptıktan hemen sonra kaçarken takip edilen kişi suçüstü hâlindedir. Ancak üç gün önce işlendiği anlaşılan bir hırsızlığın faili, sonradan teşhis edildiğinde suçüstü hâlinde değildir; bu durumda yakalama için kanunun başka şartları (ör. yakalama emri) aranır.
+
+:::ornek Örnek 2 — Kavram (evreye göre sıfat)
+Bir yağma olayıyla ilgili soruşturma tamamlanmış, Cumhuriyet savcısının düzenlediği iddianame mahkemece kabul edilmiştir. Duruşmada K. hakkında yargılama sürmekte, avukat M. de K.'nin savunmasını yapmaktadır.
+
+CMK m.2'deki tanımlara göre K.'nin ve M.'nin bu evredeki sıfatları aşağıdakilerden hangisinde doğru verilmiştir?
+
+A) K. sanık, M. müdafidir.
+B) K. şüpheli, M. müdafidir.
+C) K. sanık, M. vekildir.
+D) K. şüpheli, M. vekildir.
+E) K. hükümlü, M. müdafidir.
+---
+İddianamenin kabulüyle **kovuşturma** evresi başlar; bu evrede suç şüphesi altındaki kişi **sanıktır**. Şüpheli sıfatı yalnızca soruşturma evresi için kullanılır (B ve D yanlış). Şüpheli veya sanığın savunmasını yapan avukat **müdafidir**; vekil ise katılanı veya suçtan zarar göreni temsil eden avukattır (C ve D yanlış). Hüküm kesinleşmediği için K. hükümlü de değildir (E yanlış). **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Sıfat sorularında evreyi belirleyin: iddianamenin kabulünden önce şüpheli, sonra sanık. Müdafi şüpheli/sanığın, vekil ise katılan veya suçtan zarar görenin avukatıdır. Suçüstünün dört hâli de doğrudan sorulur.
 
 ## 3. Koruma Tedbirleri ve Bağlı Oldukları İlkeler
 
@@ -115,6 +133,8 @@ Anayasa'nın 13. maddesi, temel hakların yalnızca **kanunla** ve **ölçülül
 
 Görevlinin "kişisel kanaati" bir hukuka uygunluk şartı **değildir**. Basit bir park ihlali için sürücünün gözaltına alınması, amaçla orantısız ağır bir tedbir olduğu için ölçülülük ilkesine açıkça aykırıdır.
 
+**Sınav ipucu:** Koruma tedbirlerinin ortak nitelikleri "temel hakları sınırlar, geçicidir, kanunda öngörülür, ölçülü olmalıdır" şeklinde özetlenir; ölçülülüğün alt ilkeleri elverişlilik, gereklilik ve orantılılıktır.
+
 ## 4. Yakalama
 
 ### Tanım ve kimin yakalayabileceği
@@ -139,7 +159,7 @@ Görevlinin "kişisel kanaati" bir hukuka uygunluk şartı **değildir**. Basit 
 
 PVSK m.13, suç soruşturmasından bağımsız olarak polise bazı **önleyici** yakalama hâlleri tanır. Örneğin hakkında yakalama emri bulunan kişi, kendisine veya başkasına tehlike oluşturacak durumdaki kişiler ya da korunmaya muhtaç ve tehlike altındaki çocuklar gibi durumlarda polis kişiyi yakalayarak ilgili makamlara teslim eder. Bu yakalamaların amacı cezalandırma değil, **tehlikeyi önlemek ve kişiyi korumaktır.**
 
-:::ornek Örnek 2 — Senaryo: Vatandaşın yakalaması
+:::ornek Örnek 3 — Senaryo: Vatandaşın yakalaması
 Otobüs durağında bir kadının çantasını kapıp kaçan genç, olayı gören iki vatandaş tarafından birkaç sokak ötede yakalanmıştır. Vatandaşlar genci polise teslim etmek için beklemektedir.
 
 Bu olayla ilgili aşağıdakilerden hangisi doğrudur?
@@ -152,6 +172,8 @@ E) Vatandaşlar yalnızca kimliği belli olan kişileri yakalayabilir.
 ---
 Fiilin işlenmesinden hemen sonra takip edilerek yakalanan kişi **suçüstü** hâlindedir (CMK m.2). CMK m.90/1 uyarınca suçüstü hâlinde **herkes** geçici yakalama yapabilir; ancak yakalanan kişi derhâl kolluğa teslim edilmelidir (B). A seçeneği bu yetkiyi yok sayar. C yanlıştır; gözaltı ve ifade alma adli makamlara ve kolluğa aittir. D yanlıştır; suçüstü hâlinde yakalama için hâkim kararı aranmaz. E ters bir ifadedir; kanun, kimliği **hemen belirlenemeyen** kişinin yakalanmasına da imkân tanır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Suçüstü hâlinde geçici yakalama yetkisinin **herkese** tanındığını (CMK m.90/1), kolluğun ise ayrıca kanunda sayılan diğer hâllerde de yakalama yapabileceğini unutmayın; yakalanan kişiye hakları derhâl bildirilir.
 
 ## 5. Gözaltı
 
@@ -195,6 +217,22 @@ Gözaltındaki kişinin "sorgulayacak kolluk görevlisini seçme" gibi bir hakk�
 **Yakalama** ilk adımdır ve suçüstünde herkes tarafından yapılabilir. **Gözaltı** ise ancak **Cumhuriyet savcısının emriyle** olur ve süreleri kanunla sınırlıdır. "Polis şüpheliyi gözaltına aldı" cümlesi gündelik dilde yaygındır; hukuki dilde doğrusu, kolluğun kişiyi **yakaladığı**, savcının **gözaltına alınmasına karar verdiğidir.** Mülki amir, kolluk amiri veya vatandaş gözaltı kararı veremez.
 :::
 
+:::ornek Örnek 4 — İşlem (gözaltı süresi hesabı)
+Üç kişinin birlikte işlediği bir suç nedeniyle şüpheliler **pazartesi saat 10.00**'da yakalanmıştır. Cumhuriyet savcısı gözaltı süresini, her defasında bir günü geçmemek üzere **iki kez** uzatmıştır. Yakalama yeri ile en yakın hâkimin bulunduğu yer aynı ilçededir; yol süresi yoktur.
+
+CMK m.91'e göre şüphelilerin en geç ne zaman hâkim önüne çıkarılması ya da serbest bırakılması gerekir?
+
+A) Pazartesi 22.00
+B) Salı 10.00
+C) Çarşamba 10.00
+D) Cuma 10.00
+E) Perşembe 10.00
+---
+Üç kişi birlikte işlediği için suç **toplu suçtur.** Temel süre yakalama anından itibaren **24 saattir** (salı 10.00). Savcı süreyi iki kez birer gün uzattığına göre toplam süre 24 + 24 + 24 = **72 saat** olur ve pazartesi 10.00'dan itibaren **perşembe 10.00**'da dolar. B, uzatmaları hesaba katmaz; C yalnızca bir uzatmayı sayar; D ise yapılmamış üçüncü uzatmayı da eklemektedir (toplu suçta üst sınır 4 gündür, ama burada yalnız iki uzatma vardır). A ise 12 saatlik yol süresini temel süreyle karıştırır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Gözaltı süre hesabında sırayı izleyin: suç bireysel mi toplu mu? → temel süre 24 saat → toplu suçta savcının her defasında birer günlük uzatmaları (en çok üç kez) → yol süresi (en çok 12 saat) ayrı tutulur. Gözaltı yakalamadan sonra gelir ve savcının emrini gerektirir.
+
 ## 6. İfade Alma
 
 Kolluk, şüphelinin **ifadesini alır**; şüphelinin hâkim veya mahkeme tarafından dinlenmesine ise **sorgu** denir. CMK m.147, ifade alma ve sorguda uyulacak kuralları sayar:
@@ -216,7 +254,7 @@ Kolluk, şüphelinin **ifadesini alır**; şüphelinin hâkim veya mahkeme taraf
 
 CMK m.150'ye göre; şüpheli **18 yaşını doldurmamışsa**, kendisini savunamayacak derecede **malulse**, **sağır veya dilsizse** ya da üst sınırı beş yıldan fazla hapis cezasını gerektiren suçlardan dolayı soruşturma yapılıyorsa, istemi aranmaksızın müdafi görevlendirilir.
 
-:::ornek Örnek 3 — Senaryo: İfade alma
+:::ornek Örnek 5 — Senaryo: İfade alma
 Bir hırsızlık şüphelisinin ifadesini alan kolluk görevlisi, şüpheliye "İtiraf edersen savcıya söyler, seni hemen bıraktırırım; konuşmazsan sabaha kadar burada uyutmadan bekletiriz." demiştir. Şüpheli bunun üzerine suçu üstlenen bir ifade vermiştir.
 
 Bu ifadenin hukuki durumu aşağıdakilerden hangisidir?
@@ -229,6 +267,8 @@ E) İfade geçerlidir; çünkü şüpheliye fiziksel şiddet uygulanmamıştır.
 ---
 CMK m.148, beyanın özgür iradeye dayanmasını şart koşar; **kanuna aykırı yarar vaadi** ("seni bıraktırırım") ve **yorma** tehdidi ("uyutmadan bekletiriz") yasak usullerdendir. Bu yöntemlerle alınan ifade, şüphelinin rızası veya imzası bulunsa bile delil olarak değerlendirilemez (C). A ve E, yasak usulün yalnızca fiziksel şiddetle sınırlı olduğu yanılgısına dayanır. B yasal dayanaktan yoksundur. D ise CMK m.148/4'e aykırıdır. Ayrıca Anayasa m.38 uyarınca kanuna aykırı elde edilen bulgular delil olarak kabul edilemez. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** İfade alma sorularında CMK m.148'deki yasak usulleri (kötü muamele, yorma, aldatma, kanuna aykırı yarar vaadi, ilaç verme vb.) ve bu yollarla alınan ifadenin rıza olsa bile delil olamayacağını bilin.
 
 ## 7. Arama ve El Koyma
 
@@ -259,7 +299,7 @@ Cumhuriyet savcısı hazır bulunmadan konut, işyeri veya kamuya açık olmayan
 
 **El koyma**, ispat aracı olarak yararlı görülen veya **müsadereye** tabi olan eşyanın, zilyedin elinden alınarak **muhafaza altına** alınmasıdır (CMK m.123). Kararı kural olarak **hâkim**; gecikmesinde sakınca varsa **savcı**; savcıya ulaşılamıyorsa **kolluk amiri** verir (CMK m.127). Hâkim kararı olmaksızın yapılan el koyma, **24 saat** içinde görevli hâkimin onayına sunulur; hâkim **48 saat** içinde karar vermezse el koyma kendiliğinden kalkar. El konulan eşya bir tutanakla listelenir ve delil zinciri bozulmadan muhafaza edilir.
 
-:::ornek Örnek 4 — Senaryo: Gece yarısı arama
+:::ornek Örnek 6 — Senaryo: Gece yarısı arama
 Saat 02.00'de bir uyuşturucu ticareti ihbarı alan ekip, şüphelinin evinde delillerin yok edilmek üzere olduğunu öğrenmiştir. Ekip, nöbetçi Cumhuriyet savcısına telefonla ulaşabilmektedir.
 
 Ekibin konutta arama yapabilmesi için izlemesi gereken **en doğru** yol aşağıdakilerden hangisidir?
@@ -272,6 +312,8 @@ E) Sabahı bekleyip mutlaka hâkim kararı almak, o zamana kadar hiçbir işlem 
 ---
 CMK m.119'a göre kural hâkim kararıdır; ancak **gecikmesinde sakınca** bulunan hâllerde **Cumhuriyet savcısının yazılı emri** ile de arama yapılabilir. Savcıya ulaşılabildiğine göre doğru yol C'dir. A yanlıştır; kolluk amirinin yazılı emri ancak savcıya ulaşılamıyorsa söz konusu olur ve **konutta** bu emirle arama yapılamaz. B hukuka aykırıdır. D yanlıştır; vali adli aramaya karar veremez. E, gecikmede sakınca hâlinde kanunun tanıdığı imkânı göz ardı eder ve delilin kaybına yol açar. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Adli aramada kural hâkim kararı, gecikmesinde sakınca varsa savcının yazılı emri, ona da ulaşılamıyorsa kolluk amirinin yazılı emridir; ancak konutta, işyerinde ve kamuya açık olmayan kapalı alanlarda kolluk amirinin emriyle arama yapılamaz.
 
 ## 8. Durdurma ve Kimlik Sorma
 
@@ -286,6 +328,20 @@ PVSK m.4/A, polise kişileri ve araçları **durdurma** ve **kimlik sorma** yetk
 Durdurma yetkisinin kullanılabilmesi için polisin **tecrübesine ve içinde bulunulan durumdan edindiği izlenime dayanan makul bir sebep** bulunmalıdır. Durdurma **sürekli ve keyfî** biçimde yapılamaz. Durdurulan kişiye **durdurma sebebi bildirilir** ve durdurma süresi amacın gerektirdiğinden uzun olamaz. Kişinin üzerinde veya aracında silah ya da tehlike oluşturan bir eşya bulunduğu hususunda yeterli şüphe varsa, polis gerekli güvenlik tedbirlerini alabilir.
 
 Kimlik sorulan kişi kimliğini göstermek ve doğru bilgi vermekle yükümlüdür. Kimlik bilgilerini bildirmeyen veya gerçeğe aykırı beyanda bulunan kişiye **5326 sayılı Kabahatler Kanunu m.40** uyarınca idari para cezası verilir. Kimliğini ispat edemeyen kişi, kimliği tespit edilinceye kadar kanuni sınırlar içinde tutulabilir. Görevli de **kendini tanıtmalı** ve işlemin nedenini açıklamalıdır; bu hem hukuki bir zorunluluk hem de vatandaşın işbirliğini kolaylaştıran bir iletişim kuralıdır.
+
+:::ornek Örnek 7 — Olumsuz kök (durdurma yetkisi)
+PVSK m.4/A'da düzenlenen durdurma ve kimlik sorma yetkisi ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
+
+A) Durdurma için polisin tecrübesine ve durumdan edindiği izlenime dayanan makul bir sebep bulunmalıdır.
+B) Durdurulan kişiye durdurma sebebi bildirilir.
+C) Durdurma süresi, amacın gerektirdiğinden uzun olamaz.
+D) Polis, makul sebep aramaksızın aynı kişiyi her gün sürekli olarak durdurup denetleyebilir.
+E) Kimlik bilgilerini bildirmeyen veya gerçeğe aykırı beyanda bulunan kişiye idari para cezası verilir.
+---
+Kanun, durdurmanın **sürekli ve keyfî** biçimde yapılamayacağını açıkça belirtir; makul sebep, yetkinin kullanılmasının ön şartıdır. Bu nedenle D yanlıştır. A, B ve C maddede sayılan güvenceleri; E ise Kabahatler Kanunu m.40'taki yaptırımı doğru biçimde ifade eder. Olumsuz kökte, yetkiyi sınırsız gösteren ve "her zaman", "sürekli" gibi ifadeler içeren seçenek genellikle aranan cevaptır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Durdurma sorularında "makul sebep" anahtar kavramdır; sürekli ve keyfî durdurma, gerekçe bildirilmeyen ya da amaçtan uzun süren durdurma hukuka aykırıdır. Kimlik bildirmemenin yaptırımı idari para cezasıdır (Kabahatler Kanunu m.40).
 
 ## 9. Zor ve Silah Kullanma
 
@@ -312,7 +368,7 @@ Silah kullanma son çaredir ve PVSK m.16'da sayılan sınırlı hâllerle bağl�
 İki yanlış genellemeye dikkat: Birincisi, kademeli zor kullanma bir **ölçülülük** kuralıdır; ancak saldırının ağırlığı (ör. silahlı saldırı) ilk anda daha üst kademeyi gerektirebilir. Sorularda doğru ifade "zor kullanma direnmenin niteliğine göre ve orantılı olmalıdır" şeklindedir. İkincisi, kaçan her kişiye silah kullanılamaz: kanun silah kullanmayı **belirli kişilerle** (tutuklama, gözaltı, yakalama emri, suçüstü) ve **etkisiz hâle getirme ölçüsüyle** sınırlar. Kimliğini göstermeden yürüyüp giden birine silah kullanmak açıkça ölçüsüzdür.
 :::
 
-:::ornek Örnek 5 — Senaryo: Kademeli zor kullanma
+:::ornek Örnek 8 — Senaryo: Kademeli zor kullanma
 Bir kavga ihbarına giden polisler, olayın taraflarından birinin yakalanmaya karşı kollarını savurarak direndiğini görmüştür. Kişinin elinde herhangi bir silah veya tehlikeli eşya yoktur.
 
 Polislerin bu durumda izlemesi gereken **en uygun** yol aşağıdakilerden hangisidir?
@@ -326,7 +382,7 @@ E) Kişiyi yakalamak için çevredeki vatandaşlardan sopa ile müdahale etmeler
 PVSK m.16 zor kullanmada **kademelilik ve orantılılık** öngörür: önce ihtar, direnç sürerse bedenî kuvvet, gerekirse maddi güç (B). Kişi silahsız olduğundan silah kullanma (A) açıkça ölçüsüzdür. C, direniş sona erdikten sonra uygulanan şiddet olduğu için zor kullanma değil kötü muameledir ve suçtur. D görevi ihmal etmektir. E ise kolluğun yetkisini hukuka aykırı biçimde vatandaşa devretmektir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Öncüllü soru
+:::ornek Örnek 9 — Öncüllü soru
 I. Temel hak ve özgürlükleri sınırlar.
 II. Geçici niteliktedir.
 III. Kanunda öngörülmüş olması gerekir.
@@ -342,6 +398,8 @@ E) I, II, III ve IV
 ---
 Koruma tedbirleri temel hakları **sınırlar** (I), **geçicidir** (II) ve **kanunda öngörülmüş** olmalıdır (III). Ancak bir yaptırım ya da hüküm değil, muhakemenin güvenli yürümesini sağlayan ara tedbirlerdir; bu nedenle **kesin hüküm niteliği taşımaz** (IV yanlış). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Zor kullanmada kademelilik ve orantılılık esastır; ancak direnmenin niteliğine göre bazı kademeler atlanabilir. Silah kullanma son çaredir ve yalnızca kanunda sayılan hâllerde mümkündür; "her kaçışta silah kullanılabilir" ifadesi yanlıştır.
 
 ## 10. Özet Tablo
 
@@ -366,6 +424,8 @@ Koruma tedbirleri temel hakları **sınırlar** (I), **geçicidir** (II) ve **ka
 - **Zor kullanma cezalandırma değildir;** direniş bitince zor da biter.
 :::
 
+**Sınav ipucu:** Özet tablodaki süre ve merci bilgilerini (24 saat, 4 gün, 48 saat; sulh ceza hâkimi, savcı) birlikte tekrar edin; yetki sorularında "kim karar verir?" sorusu en çok sorulan ayrıntıdır.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Çözüm Stratejileri
 
 ### En sık karşılaşılan soru tipleri
@@ -377,7 +437,7 @@ Koruma tedbirleri temel hakları **sınırlar** (I), **geçicidir** (II) ve **ka
 5. **Haklar:** Gözaltındaki kişinin hakları arasında olmayanı bulma.
 6. **Kavram tanımları:** Şüpheli–sanık, müdafi–vekil, suçüstü.
 
-:::ornek Örnek 7 — Ölçülülük
+:::ornek Örnek 10 — Ölçülülük
 Aşağıdaki kolluk uygulamalarından hangisi ölçülülük ilkesine **en aykırıdır**?
 
 A) Silahlı soygun şüphelisinin yakalanırken kelepçelenmesi
@@ -395,6 +455,8 @@ Yanlış park, idari para cezası gerektiren hafif bir ihlaldir; bunun için ki�
 - Senaryo sorularında önce olayın **zamanını** (suç öncesi/sonrası), sonra **tedbirin türünü**, en son **yetkili makamı** belirleyin.
 - CMK m.90, 91, 119, 127, 147, 148 ile PVSK m.4/A, 9, 16 bu konunun omurgasıdır; madde numaralarını konularıyla birlikte çalışın.
 - Bu konuyu "İnsan Hakları ve Kolluk Etiği" konusuyla birlikte tekrar edin; gözaltında haklar ve kötü muamele yasağı iki konunun ortak alanıdır.
+
+**Sınav ipucu:** Senaryo sorularında önce işlemi adlandırın (yakalama mı, gözaltı mı, önleme araması mı, adli arama mı), sonra o işlemin "kim karar verir, ne kadar sürer, hangi şartla yapılır?" üçlüsünü uygulayın.
 
 :::dayanak Kaynak ve dayanak
 5271 sayılı Ceza Muhakemesi Kanunu m.2, 90, 91, 95, 116, 119, 123, 127, 147, 148, 150, 154, 161, 164; 2559 sayılı Polis Vazife ve Salahiyet Kanunu m.4/A, 9, 13, 16; Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği; Adli Kolluk Yönetmeliği; 1982 Anayasası m.13, 19, 38 (2017 değişiklikleri sonrası metin); 5326 sayılı Kabahatler Kanunu m.40. Terör suçları gibi özel kanunlarda gözaltı süreleri farklı düzenlenebildiğinden güncel mevzuat kontrol edilmelidir. Metin özgün olarak hazırlanmıştır.

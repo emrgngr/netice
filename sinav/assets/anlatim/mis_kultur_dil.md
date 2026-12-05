@@ -34,6 +34,30 @@ Etnosentrizm iletişimi bozar; çünkü karşıdakinin davranışını "yanlış
 **Etnosentrizm** ile **kalıp yargı** karıştırılmamalıdır. Etnosentrizm, kendi kültürünü **ölçü** alarak başkalarını **yargılamaktır** ("Bizde böyle yapılmaz, demek ki onlar kaba"). Kalıp yargı ise bir grubun **tüm üyelerine aynı özelliği** atfetmektir ("O ülkenin insanları hep geç kalır"). Biri yargılama ölçütüyle, diğeri genellemeyle ilgilidir. Sınavda "kendi kültürünü tek doğru kabul etme" ifadesi gördüğünüzde cevap **etnosentrizmdir**.
 :::
 
+:::ornek Örnek 1 — Kavram eşleştirme (kültürel tutumlar)
+Yurt dışı görevindeki personelin sözleri (a–c) ile ilgili kavramlar (1–3) eşleştirilmek isteniyor.
+
+a) "Bu ülkede yemekleri elle yiyorlar; bizde böyle yapılmaz, demek ki görgüsüzler."
+b) "Bu bölgenin insanlarının hepsi tembeldir; hiçbirine iş verilmez."
+c) "Burada misafire üç kez ikram edilip reddedilmesi bir nezaket kuralıymış; neden böyle yapıldığını anlamaya çalışıyorum."
+
+1. Kalıp yargı
+2. Kültürel görecelik
+3. Etnosentrizm
+
+Doğru eşleştirme aşağıdakilerden hangisidir?
+
+A) a-3, b-1, c-2
+B) a-3, b-2, c-1
+C) a-2, b-1, c-3
+D) a-1, b-3, c-2
+E) a-1, b-2, c-3
+---
+(a) Kendi kültürünü ölçü alıp başka kültürün uygulamasını "görgüsüzlük" diye **yargılamak** etnosentrizmdir (a-3). (b) Bir grubun **tüm üyelerine** aynı özelliği atfetmek kalıp yargıdır (b-1). (c) Uygulamayı kendi bağlamı içinde anlamaya çalışmak kültürel göreceliktir (c-2). D seçeneği, dikkat kutusunda belirtilen etnosentrizm–kalıp yargı karışıklığını yansıtır; diğer seçenekler de görecelik tutumunu yanlış yerleştirir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Kavram sorularında ayırt edici ifadeyi arayın: "bizde böyle değil, demek ki onlar..." etnosentrizm, "hepsi böyledir" kalıp yargı, "kendi bağlamında anlamak" kültürel görecelik, "kendi kültürünü yitirip erime" asimilasyondur. Kültürel görecelik evrensel insan haklarını askıya almaz.
+
 ## 2. Kültürlerarası İletişimin Boyutları
 
 Araştırmacılar, kültürlerin birbirinden ayrıştığı bazı temel eksenler tanımlamıştır. Bu eksenler kalıp yargı üretmek için değil, farklı davranışları **anlamlandırmak** için kullanılır; her kültürün içinde de bireysel farklılıklar bulunduğu unutulmamalıdır.
@@ -58,6 +82,22 @@ Polikronik bir ortamda karşı tarafın geç gelmesini saygısızlık olarak yor
 
 Hollandalı sosyal psikolog Geert Hofstede'nin çalışmaları, kültürlerin **güç mesafesi** (hiyerarşinin ne ölçüde doğal kabul edildiği) ve **bireycilik–toplulukçuluk** gibi boyutlarda farklılaştığını gösterir. Güç mesafesinin yüksek olduğu toplumlarda kıdemli kişiye önce hitap edilmesi, unvanların kullanılması ve kararların üst düzeyde alınması beklenir. Toplulukçu toplumlarda ise aile, aşiret veya topluluk kararları bireysel tercihlerden önce gelebilir; görüşmelere topluluk büyüklerinin katılması olağandır.
 
+:::ornek Örnek 2 — Yorum/çıkarım (bağlam ve zaman algısı)
+Bir görev bölgesinde personel, yerel bir yetkiliyle su kuyusu projesi için görüşmeye gitmiştir. Yetkili randevuya 40 dakika geç gelmiş, görüşme sırasında birkaç kez başka ziyaretçileri de kabul etmiş, projeye ilişkin talebe ise "İnşallah, bakarız, elimizden geleni yaparız." diye karşılık vermiştir. Personel görüşmeden "Yetkili saygısız davrandı ama projeye kesin söz verdi." sonucunu çıkarmıştır.
+
+Kültürlerarası iletişim boyutları açısından personelin değerlendirmesiyle ilgili aşağıdakilerden hangisi söylenebilir?
+
+A) Personelin değerlendirmesi tamamen doğrudur; geç kalmak her kültürde saygısızlıktır.
+B) Yetkili düşük bağlamlı bir iletişim tarzı kullanmış, açıkça olumlu yanıt vermiştir.
+C) Monokronik bir kültürde aynı anda birden çok ziyaretçi kabul etmek olağandır.
+D) Personelin vardığı iki sonuç da yerel bağlamı dikkate almadığı için hatalıdır; davranışlar çok zamanlı (polikronik) bir zaman algısına, yanıt ise yüksek bağlamlı nazik bir kaçınmaya işaret edebilir.
+E) Yetkilinin yanıtı, Hofstede'nin güç mesafesi boyutunun düşük olduğunu kanıtlar.
+---
+Geç başlama ve aynı anda birden çok işle ilgilenme **polikronik** zaman algısının özellikleridir; bunu saygısızlık olarak yorumlamak bir etnosentrizm örneğidir. "Bakarız, elimizden geleni yaparız" gibi ifadeler **yüksek bağlamlı** kültürlerde kesin söz değil, nazik bir kaçınma olabilir. Bu nedenle personelin iki çıkarımı da bağlamı göz ardı etmektedir. A etnosentrik bir genellemedir; B ve C kavramları ters çevirir; E ise metinde güç mesafesiyle ilgili bir veri bulunmadığı için çıkarılamaz. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Hall'un iki ayrımını eşleştirin: düşük bağlam – açık ve doğrudan söz, yüksek bağlam – ima ve ilişki; monokronik – takvim ve sıra, polikronik – esneklik ve eş zamanlı işler. Hofstede'nin boyutları (güç mesafesi, bireycilik–toplulukçuluk) kalıp yargı için değil anlamlandırma için kullanılır.
+
 ## 3. Sözsüz İletişim
 
 İletişimin önemli bir bölümü kelimelerle değil; jestler, mimikler, duruş, ses tonu, mesafe ve dokunma ile gerçekleşir. Sözsüz işaretlerin anlamı **evrensel değildir** ve kültürden kültüre büyük farklılık gösterebilir.
@@ -76,7 +116,7 @@ Birçok Orta Doğu, Kuzey Afrika ve Güney Asya kültüründe **sol el** kişise
 - **Kişisel mesafe:** Hall, kişiler arası mesafeyi samimi, kişisel, sosyal ve genel (kamusal) mesafe olarak dört bölgeye ayırır. Rahat hissedilen mesafe kültürden kültüre değişir; birine fazla yaklaşmak rahatsızlık, fazla uzak durmak soğukluk olarak algılanabilir.
 - **Dokunma ve tokalaşma:** Muhafazakâr toplumlarda karşı cinsten biriyle tokalaşmak uygun görülmeyebilir. Doğru davranış, **karşı tarafın elini uzatmasını beklemek**; el uzatılmazsa sağ eli göğse koyarak hafifçe baş eğmek gibi saygılı bir selam vermektir.
 
-:::ornek Örnek 1 — Sözsüz iletişim
+:::ornek Örnek 3 — Sözsüz iletişim
 Orta Doğu'daki bir görev bölgesinde yerel bir köy büyüğüyle görüşen personelin aşağıdaki davranışlarından hangisi **saygısızlık olarak algılanabilir**?
 
 A) Çay ikram edildiğinde sağ eliyle kabul etmesi
@@ -87,6 +127,8 @@ E) Karşı cinsten bir katılımcıyla tokalaşmak için onun elini uzatmasını
 ---
 Birçok Orta Doğu kültüründe ayakkabı tabanını karşıdakine göstermek **saygısızlık** sayılır (C). Sağ elin kullanılması (A), ilişki kurmaya zaman ayırmak (B), kıdemli kişiye önce hitap etmek (D) ve tokalaşmada karşı tarafın inisiyatifini beklemek (E) kültürel duyarlılığın göstergeleridir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Sözsüz iletişim sorularında bir jestin evrensel olmadığını varsayın; sol elin ve ayak tabanının kullanımı, göz teması ve dokunma kurallarındaki farklılıklar en sık sorulan örneklerdir.
 
 ## 4. Görev Bölgesinde Duyarlılıklar
 
@@ -110,7 +152,7 @@ Dinî bayramlar ve özel günler sırasında duyarlılık gösterilir. Örneğin
 
 Yurt dışındaki personelin davranışı **kişisel değil, temsilîdir**: Yerel halkın gözünde personel, ülkesinin ve görev yaptığı kurumun yüzüdür. Lokantada yüksek sesle konuşmak, yerel kurallara aldırmamak ya da küçümseyici bir tavır, misyonun itibarını zedeler ve güvenlik ortamını olumsuz etkileyebilir.
 
-:::ornek Örnek 2 — Kavram ve tutum
+:::ornek Örnek 4 — Kavram ve tutum
 Yeni bir görev ülkesine giden bir personel, yerel halkın toplantılara geç kalmasını "tembellik" olarak yorumlamakta ve kendi ülkesindeki çalışma düzenini tek doğru olarak görmektedir.
 
 Personelin bu tutumu aşağıdaki kavramlardan hangisiyle açıklanır?
@@ -123,6 +165,8 @@ E) Tersine kültür şoku
 ---
 Personel kendi kültürünü **tek doğru ölçü** kabul edip yerel davranışları buna göre yargılamaktadır; bu **etnosentrizmdir** (B). Kültürel görecelik (A) tam tersi bir tutumdur: Davranışı kendi bağlamında anlamaya çalışmak. Kültürlenme (C) kültürlerin karşılıklı etkileşimidir. Benimseme aşaması (D) uyumun tamamlandığı evredir; tersine kültür şoku (E) ise yurda dönüşte yaşanır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Görev bölgesindeki duyarlılık sorularında doğru davranış çoğunlukla izin almak (fotoğraf), yerel kurallara uymak (giyim, ibadet yerleri, dinî dönemler) ve personelin davranışının ülkesini temsil ettiğini unutmamaktır.
 
 ## 5. Kültür Şoku
 
@@ -159,6 +203,22 @@ Uzun bir yurt dışı görevinden dönen kişi, kendi ülkesine ve eski düzenin
 Kültür şoku aşamalarının sırası sorulduğunda en sık hata **bunalım aşamasını başa koymaktır**. Doğru sıra: **balayı → bunalım → uyum → benimseme.** Yani ilk tepki genellikle olumlu bir heyecandır; zorluklar birkaç hafta sonra yüzeye çıkar. Ayrıca kültür şokunu "zayıflık" ya da "yalnızca deneyimsizlerin yaşadığı durum" olarak görmek yanlıştır; deneyimli personel de farklı düzeylerde yaşayabilir.
 :::
 
+:::ornek Örnek 5 — Vaka/senaryo (kültür şoku aşaması)
+Görev bölgesine gelişinin ilk haftalarında her şeyi ilginç bulan, yerel pazarları gezip fotoğraf çeken bir personel, üçüncü aydan itibaren sık sık sinirlenmeye, yerel halkın her davranışını eleştirmeye, uykusuzluk çekmeye ve ailesini aşırı özlemeye başlamıştır.
+
+Bu personelin içinde bulunduğu kültür şoku aşaması ve ona önerilebilecek en uygun başa çıkma yolu aşağıdakilerden hangisinde birlikte doğru verilmiştir?
+
+A) Balayı aşaması – yerel halkla bütün temasını kesmesi
+B) Benimseme aşaması – herhangi bir önlem almaması
+C) Uyum aşaması – günlük rutinini tamamen bırakması
+D) Benimseme aşaması – görevden derhâl çekilmesi
+E) Bunalım aşaması – düzenli bir günlük rutin oluşturması, ekip desteğinden yararlanması ve yerel kültürü öğrenme çabası göstermesi
+---
+İlk haftalardaki heyecan **balayı** aşamasıdır; ardından gelen sinirlilik, sürekli eleştirme, uyku sorunu ve aşırı özlem **bunalım (hayal kırıklığı)** aşamasının tipik belirtileridir. Bu aşamada önerilen başa çıkma yolları düzenli rutin, ekip desteği ve yerel kültürü öğrenmedir; belirtiler ağırlaşırsa profesyonel destek istenir. A'daki temas kesme içe kapanmayı derinleştirir; B, C ve D hem aşamayı hem de önlemi yanlış belirler. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Kültür şoku aşamalarını sırayla öğrenin: balayı → bunalım → uyum → benimseme. Belirtilerden aşamayı bulma ve aşamaya uygun başa çıkma yolunu seçme soruları yaygındır; tersine kültür şoku dönüşte yaşanır.
+
 ## 6. Tercümanla Çalışma
 
 Görev bölgesinde yerel dili bilmeyen personel çoğu zaman bir **tercüman** aracılığıyla iletişim kurar. Tercümanla çalışmanın temel ilkeleri şunlardır:
@@ -170,7 +230,7 @@ Görev bölgesinde yerel dili bilmeyen personel çoğu zaman bir **tercüman** a
 5. **Tercümanın tarafsızlığına ve güvenliğine dikkat etmek:** Tercüman da yerel toplumun bir parçasıdır; misyonla çalıştığı için baskı ve tehditlere maruz kalabilir. Tercümanın görüşlerini çeviriye katmaması beklenir; aynı zamanda kendisi gereksiz riskten korunur.
 6. **Anlaşıldığını kontrol etmek:** Önemli noktalar gerektiğinde farklı biçimde tekrarlanır veya özetlenir.
 
-:::ornek Örnek 3 — Tercümanla çalışma
+:::ornek Örnek 6 — Tercümanla çalışma
 Tercüman aracılığıyla yerel bir yetkiliyle görüşen personelin aşağıdaki davranışlarından hangisi **doğrudur**?
 
 A) Görüşme boyunca tercümana bakarak "Ona şunu söyle" diye konuşmak
@@ -181,6 +241,8 @@ E) Tercümanın görüşme öncesinde konu hakkında bilgi almasına izin vermem
 ---
 Tercümanla çalışmada **muhataba bakarak**, **kısa ve açık** cümlelerle konuşmak temel kuraldır (C). Tercümana bakıp üçüncü şahıs kullanmak (A) muhatabı dışlar; uzun konuşmalar (B) eksik çeviriye yol açar; deyim ve espriler (D) çoğu zaman çevrilemez; tercümanın önceden bilgilendirilmemesi (E) çevirinin kalitesini düşürür. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Tercümanla çalışmada ilkeler: muhataba bakarak konuşmak, kısa ve açık cümleler kurmak, deyim ve espriden kaçınmak, tercümanı önceden bilgilendirmek. Tercümana bakarak "ona söyle ki..." diye konuşmak yanlış davranıştır.
 
 ## 7. Resmî Diller ve Mesleki İngilizce
 
@@ -265,7 +327,7 @@ Almanca, Japonca, Türkçe veya Portekizce gibi diller yaygın olarak konuşulsa
 | The embassy will be closed tomorrow due to security concerns. | Büyükelçilik güvenlik kaygıları nedeniyle yarın kapalı olacaktır. |
 | Is anyone injured? Call an ambulance. | Yaralı var mı? Ambulans çağırın. |
 
-:::ornek Örnek 4 — Mesleki İngilizce
+:::ornek Örnek 7 — Mesleki İngilizce
 "After the fire alarm, all staff must leave the building by the stairs and go to the ---- point. Do not use the ----."
 
 Cümledeki boşluklara sırasıyla hangisi getirilmelidir?
@@ -278,6 +340,8 @@ E) rally / exit
 ---
 Alarm sonrası personelin gideceği yer **assembly point** (toplanma noktası) olarak ifade edilir; yangında kullanılmaması gereken araç ise **elevator** (asansör) kelimesidir. Cümlenin anlamı: "Yangın alarmından sonra tüm personel binayı merdivenlerden terk etmeli ve toplanma noktasına gitmelidir. Asansörü kullanmayın." E seçeneğindeki "rally" ilk boşluğa uyabilse de "exit" (çıkış) kullanılmaması gereken bir şey değildir; C'de "stairs" cümlenin ilk kısmıyla çelişir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Mesleki İngilizce sorularında terim–anlam eşleştirmesi öne çıkar (ör. assembly point: toplanma noktası, evacuation: tahliye). BM'nin altı resmî dilini de bilin; çalışma dilleri ile resmî diller arasındaki farka dikkat edin.
 
 ## 8. Telsiz Usulü ve Fonetik Alfabe
 
@@ -324,7 +388,7 @@ Telsiz ve telefon haberleşmesinde bazı harfler (B–D–P–T, M–N, F–S gi
 - Telsizde tekrar istemek için **"Say again"** kullanılır; "repeat" kelimesi bazı askerî usullerde farklı bir anlama (örneğin bir atışın tekrarı) geldiği için bu amaçla kullanılmaz.
 :::
 
-:::ornek Örnek 5 — Telsiz usulü
+:::ornek Örnek 8 — Telsiz usulü
 Ekip lideri telsizle "Move to the alternate route. Over." talimatını vermiştir. Talimatı aldığını ve uygulayacağını bildirmek isteyen sürücünün en uygun cevabı hangisidir?
 
 A) Negative. Out.
@@ -335,6 +399,8 @@ E) Affirmative. Wait out.
 ---
 Talimatı **aldığını ve uygulayacağını** bildiren ifade **Wilco**'dur; görüşmeyi bitiren ifade ise **Out**'tur (C). "Negative" (hayır) talimatı reddeder (A); "Say again" tekrar ister (B); "Roger, wilco" gereksiz tekrar, "Over and out" ise usule aykırıdır (D); "Wait out" bekleme bildirir ve uygulama taahhüdü içermez (E). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Telsiz usulünde sık karıştırılan ifadeleri ayırın: Roger "mesaj alındı", Wilco "alındı, anlaşıldı ve uygulanacak", Over "cevap bekliyorum", Out "görüşme bitti". "Over and out" birlikte kullanılmaz.
 
 ## 9. Temel Arapça ve Fransızca İfadeler
 
@@ -372,7 +438,7 @@ Arapça "şukran" kelimesi, Türkçedeki "şükran" kelimesiyle aynı kökten ge
 | Parlez-vous anglais ? | İngilizce konuşuyor musunuz? |
 | Où est l'ambassade de Turquie ? | Türkiye Büyükelçiliği nerede? |
 
-:::ornek Örnek 6 — Selamlaşma ifadeleri
+:::ornek Örnek 9 — Selamlaşma ifadeleri
 Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Merci — Teşekkürler
@@ -383,6 +449,8 @@ E) S'il vous plaît — Lütfen
 ---
 Arapçada **"na'am" evet**, **"la" hayır** anlamına gelir; dolayısıyla C yanlıştır. Fransızca "merci" teşekkür (A), "au revoir" veda (B), "s'il vous plaît" lütfen (E) anlamındadır; "Es-selamu aleyküm" selamına geleneksel karşılık "ve aleyküm selam"dır (D). **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Arapça ve Fransızca ifade sorularında selamlaşma ve temel yanıtlar (evet, hayır, teşekkür) sorulur; Arapçada "na'am" evet, "la" hayır anlamına gelir. Seçeneklerde benzer sesli kelimelerin anlamlarına dikkat edin.
 
 ## 10. Özet Tablo
 
@@ -404,6 +472,8 @@ Arapçada **"na'am" evet**, **"la" hayır** anlamına gelir; dolayısıyla C yan
 **"Önce sor, sonra çek"** (fotoğraf) • **"Sağ elle ver, tabanı gösterme"** • **"Tercümana değil, muhataba bak"** • Kültür şoku: **"Ba-Bu-U-Be"** (Balayı, Bunalım, Uyum, Benimseme) • BM'nin altı dili: **"Arap, Çin, İngiliz, Fransız, Rus, İspanyol"** • Telsiz: **Roger = aldım, Wilco = aldım + yapacağım, Over = sıra sende, Out = bitti.**
 :::
 
+**Sınav ipucu:** Özet tablodaki eşleşmeleri (kavram–tanım, aşama–belirti, terim–anlam) kartlarla tekrar edin; bu konudaki soruların çoğu eşleştirme ve tanım tanıma biçimindedir.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Sık karşılaşılan soru tipleri
@@ -420,6 +490,8 @@ Arapçada **"na'am" evet**, **"la" hayır** anlamına gelir; dolayısıyla C yan
 - Fonetik alfabeyi kendi adınızı, soyadınızı ve araç plakalarını kodlayarak pratik edin.
 - Mesleki terimleri bir yüzünde İngilizce, diğer yüzünde Türkçe olan kartlarla tekrar edin; uygulamadaki hap bilgi kartları bu iş için uygundur.
 - Kültürel davranış sorularında kendinizi yerel bir köy büyüğünün yerine koyun: "Bu davranış bana saygılı mı gelirdi?" sorusu çoğu zaman doğru cevabı gösterir.
+
+**Sınav ipucu:** Davranış senaryolarında doğru cevap genellikle saygılı, yerel bağlamı anlamaya çalışan ve görev güvenliğini koruyan tutumdur; kendi kültürünü ölçü alan ya da genelleme yapan seçenekler çeldiricidir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım; kültürlerarası iletişim alanındaki temel akademik yaklaşımlar (Edward T. Hall'un bağlam ve mesafe kavramları, Geert Hofstede'nin kültürel boyutları, Kalervo Oberg'in kültür şoku modeli), Birleşmiş Milletler ve NATO'nun dil düzenlemelerine ilişkin kamuya açık bilgiler, uluslararası standart fonetik alfabe ve yaygın telsiz usulü ifadeleri esas alınarak özgün olarak hazırlanmıştır. Kültürel davranışlara ilişkin açıklamalar genel eğilimleri yansıtır; ülkeler ve topluluklar arasında, hatta aynı toplum içinde önemli farklılıklar bulunabilir. Yabancı dildeki ifadelerin okunuşları Türkçe harflerle yaklaşık olarak verilmiştir.
