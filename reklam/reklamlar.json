@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-03T19:07:52.140227Z",
+  "guncelleme": "2026-12-05T22:53:38.308323Z",
   "ayarlar": {
     "bosAlanKarti": false,
     "iletisim": "info@neticeoptik.com",
@@ -15,5 +15,20 @@
       "x": "https://x.com/neticeoptik"
     }
   },
-  "reklamlar": []
+  "reklamlar": [
+    {
+      "id": "rmxb0bkhs",
+      "ad": "scaled_1000511140",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/medya/rmxb0bkhs_0_mxb0e5f4.jpg",
+      "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
+      "bicim": "kart",
+      "sayfalar": [
+        "ana_sayfa"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "dugme": "İndir"
+    }
+  ]
 }
