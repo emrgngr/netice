@@ -51,8 +51,7 @@ class _FocusScreenState extends State<FocusScreen> {
                   label: Text(r.$2),
                   selected: room == r.$1,
                   showCheckmark: false,
-                  selectedColor: const Color(0xFF059669),
-                  backgroundColor: Colors.white.withValues(alpha: .1),
+                  color: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? const Color(0xFF059669) : Colors.white.withValues(alpha: .12)),
                   side: BorderSide.none,
                   labelStyle: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700),
                   onSelected: (_) => _setRoom(r.$1),
@@ -204,9 +203,10 @@ class _FocusScreenState extends State<FocusScreen> {
             child: Padding(
               padding: const EdgeInsets.all(24),
               child: Column(children: [
-                Text(onBreak ? 'MOLA' : tr('ÇALIŞMA'), style: TextStyle(color: c.acc2, fontWeight: FontWeight.w800, letterSpacing: 2)),
+                Text(onBreak ? tr('MOLA') : tr('ÇALIŞMA'), style: TextStyle(color: c.acc2, fontWeight: FontWeight.w800, letterSpacing: 2)),
                 const Spacer(),
-                Ring(
+                // Küçük ekranda halka küçülür, alttaki düğmeler taşmaz.
+                Flexible(flex: 8, child: FittedBox(fit: BoxFit.scaleDown, child: Ring(
                   value: 1 - left / total,
                   size: 260,
                   stroke: 16,
@@ -215,7 +215,7 @@ class _FocusScreenState extends State<FocusScreen> {
                     Text(fmtDuration(left), style: const TextStyle(color: Colors.white, fontSize: 56, fontWeight: FontWeight.w800, fontFeatures: [FontFeature.tabularFigures()])),
                     Text(tr('Bugün {0} dk odak', [p.today.focusMinutes]), style: TextStyle(color: Colors.white.withValues(alpha: .7), fontWeight: FontWeight.w600)),
                   ]),
-                ),
+                ))),
                 const Spacer(),
                 Wrap(spacing: 10, children: [
                   for (final m in const [25, 50, 90])
@@ -223,8 +223,8 @@ class _FocusScreenState extends State<FocusScreen> {
                       label: Text('$m dk'),
                       selected: minutes == m,
                       showCheckmark: false,
-                      selectedColor: c.btn,
-                      backgroundColor: Colors.white.withValues(alpha: .1),
+                      // Koyu zeminde seçili olmayan süreler de görünsün (yarı saydam beyaz zemin, beyaz yazı).
+                      color: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? c.btn : Colors.white.withValues(alpha: .12)),
                       side: BorderSide.none,
                       labelStyle: const TextStyle(fontWeight: FontWeight.w700, color: Colors.white),
                       onSelected: running ? null : (_) => _set(m),
