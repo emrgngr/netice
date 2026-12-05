@@ -1,0 +1,73 @@
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:netice_sinav/core/content.dart';
+import 'package:netice_sinav/core/search.dart';
+import 'package:netice_sinav/main.dart';
+import 'package:netice_sinav/ui/app_menu.dart';
+
+import 'demo.dart';
+
+void main() {
+  test('arama: Türkçe harf farkı yok, başlık önce', () {
+    final e = [
+      SearchEntry(SearchKind.topic, 'Anayasa hukuku', subtitle: 'Vatandaşlık'),
+      SearchEntry(SearchKind.feature, 'Puan hesaplama', keywords: 'net'),
+      SearchEntry(SearchKind.question, 'Türkiye Cumhuriyeti Anayasası kaç yılında kabul edildi?'),
+    ];
+    expect(runSearch(e, 'anayasa').first.title, 'Anayasa hukuku');
+    expect(runSearch(e, 'TURKIYE').single.kind, SearchKind.question);
+    expect(runSearch(e, 'net').single.title, 'Puan hesaplama');
+    expect(runSearch(e, 'yok-boyle-bir-sey'), isEmpty);
+  });
+
+  testWidgets('hamburger menü: gruplar, menüde arama ve sekme geçişi', (tester) async {
+    tester.view.physicalSize = const Size(1080, 2400);
+    tester.view.devicePixelRatio = 2.6;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(SinavApp(progress: demoProgress()));
+    await tester.pumpAndSettle();
+    expect(find.byType(SearchBox), findsOneWidget);
+
+    await tester.tap(find.byType(MenuButton));
+    await tester.pumpAndSettle();
+    expect(find.text('ANA BÖLÜMLER'), findsOneWidget);
+    expect(find.text('Günlük 5 dakika'), findsOneWidget);
+
+    await tester.enterText(find.widgetWithText(TextField, 'Menüde ara'), 'kronometre');
+    await tester.pumpAndSettle();
+    expect(find.text('Fiziki yeterlilik'), findsOneWidget);
+    expect(find.descendant(of: find.byType(AppMenuDrawer), matching: find.text('Düello')), findsNothing);
+
+    await tester.enterText(find.widgetWithText(TextField, 'kronometre'), 'defter');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Defter').last);
+    await tester.pumpAndSettle();
+    expect(find.byType(AppMenuDrawer), findsNothing);
+  });
+
+  testWidgets('hızlı arama: konu bulunur ve açılır; Ctrl+F arar', (tester) async {
+    tester.view.physicalSize = const Size(1600, 1000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(SinavApp(progress: demoProgress()));
+    await tester.pumpAndSettle();
+
+    await tester.sendKeyDownEvent(LogicalKeyboardKey.controlLeft);
+    await tester.sendKeyEvent(LogicalKeyboardKey.keyF);
+    await tester.sendKeyUpEvent(LogicalKeyboardKey.controlLeft);
+    await tester.pumpAndSettle();
+    expect(find.byType(SearchScreen), findsOneWidget);
+
+    final topic = Content.topicsOf('kpss_lisans').first;
+    final sw = Stopwatch()..start();
+    await tester.enterText(find.byType(TextField), topic.title);
+    await tester.pump();
+    sw.stop();
+    expect(find.text('KONULAR'), findsOneWidget);
+    await tester.tap(find.widgetWithText(ListTile, topic.title).first);
+    await tester.pumpAndSettle();
+    expect(find.byType(SearchScreen), findsNothing);
+    expect(find.text(topic.title), findsWidgets);
+  });
+}
