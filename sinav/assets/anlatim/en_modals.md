@@ -45,6 +45,8 @@ Bu tablo, YDS'deki modal sorularının "zaman" boyutunu çözer: cümlede **yest
 "*She must has finished*", "*They can't went*", "*He should to apologise*" gibi biçimler yanlıştır. Modaldan sonra fiil **her zaman yalın** hâldedir; geçmişe dönmek için fiili değil, yapıyı değiştirirsiniz: *She must **have finished**. They can't **have gone**. He should **apologise**.* Şıklarda "must had", "should went", "can to" gibi biçimler görüyorsanız onları hemen eleyin.
 :::
 
+**Sınav ipucu:** Modal sorusunda önce boşluktan sonra gelen yapıya bakın: V1 mi, *be + V-ing* mi, *have + V3* mü? Bu yapı, cümlenin şimdiye mi geçmişe mi yönelik olduğunu gösterir ve şıkların yarısını tek başına eler.
+
 ## 2. Yetenek: can, could, be able to, manage to
 
 ### can ve be able to (şimdi)
@@ -99,6 +101,8 @@ Cümle, geçmişte **belirli bir durumda** (fırtına pisti hasara uğratmışke
 **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Geçmişte **tek seferlik ve zorlukla başarılmış** bir eylem varsa olumlu cümlede *could* değil *was/were able to* ya da *managed to* seçin; olumsuz cümlede ise *couldn't* her durumda doğrudur.
+
 ## 3. Şimdiki ve Gelecekteki Olasılık ve Çıkarım
 
 Konuşan, elindeki kanıta göre bir durumun doğru olup olmadığı hakkında farklı kesinlik derecelerinde yargıda bulunabilir. Bu derecelendirmeyi bir ölçek olarak düşünmek, sınavda doğru modalı seçmeyi kolaylaştırır.
@@ -151,6 +155,33 @@ Olayların normal akışında beklenen sonucu anlatır: *The parcel should arriv
 - *Don't call him now; he might be sleeping.* (Şimdi arama; uyuyor olabilir.)
 - *She isn't answering. She must be driving.* (Cevap vermiyor. Araba kullanıyor olmalı.)
 
+:::ornek Örnek 2 — Diyalog tamamlama (şimdiki zamana çıkarım)
+**Deniz:** Look, there's a light on in Professor Aksoy's office. Let's ask her about the project.
+
+**Can:** She ---- there. She flew to Tokyo for a conference yesterday and won't be back until Monday.
+
+**Deniz:** Then someone from the cleaning staff must have left the light on.
+
+A) must be
+B) should be
+C) has to be
+D) can't be
+E) needn't be
+---
+Can, profesörün dün Tokyo'ya uçtuğunu ve pazartesiye kadar dönmeyeceğini **kanıt** olarak sunuyor. Bu kanıta dayanarak varılan sonuç, onun şu an ofiste olmasının **imkânsız** olduğudur. Kanıta dayalı güçlü olumsuz çıkarım *can't + V1* ile verilir: "She **can't be** there." (Orada olamaz.)
+
+- A) "Must be" güçlü olumlu çıkarımdır; Can'in verdiği bilgiyle tam tersi bir sonuç söyler.
+- B) "Should be" beklenti bildirir (orada olması gerekir); kanıtla çelişir.
+- C) "Has to be" çıkarım anlamında "must be"ye yakındır; yine olumlu sonuç bildirdiği için yanlıştır.
+- E) "Needn't be" gereksizlik bildirir (orada olmasına gerek yok); çıkarım değildir.
+
+Diyaloğun son cümlesi de bu çözümü doğrular: Deniz, ışığın açık kalmasını başka birine bağlıyor; demek ki profesörün orada olmadığını kabul etmiştir.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Çıkarım sorularında cümlede **kanıt** cümlesini (because, since, judging by, given that) bulun; kanıt olumluysa *must*, olumsuz bir sonuca götürüyorsa *can't*, kesinlik yoksa *may / might / could* seçin. *Mustn't* hiçbir zaman "olamaz" anlamında çıkarım bildirmez.
+
 ## 4. Geçmişe Yönelik Çıkarım: modal + have + V3
 
 Geçmişte olmuş (ya da olmamış) bir şey hakkında **bugün** yargıda bulunurken modal + have + V3 kullanılır. Yargı şimdidir, eylem geçmiştedir.
@@ -177,7 +208,7 @@ YDS ve YÖKDİL'de bu yapılar çoğunlukla arkeoloji, tarih, evrim, tıp gibi a
 
 Cümlede **"historians are not certain, it is unclear, perhaps, possibly"** gibi bir belirsizlik ifadesi varsa may/might/could have; **"evidence clearly shows, obviously, there is no doubt"** gibi kesinlik varsa must have; **"impossible, there is no way, he was elsewhere"** gibi bir çelişki varsa can't/couldn't have aranır.
 
-:::ornek Örnek 2 — Geçmişe yönelik çıkarım
+:::ornek Örnek 3 — Geçmişe yönelik çıkarım
 The manuscript ---- by a single author, since its handwriting, ink and vocabulary change completely after the first fifty pages.
 
 A) must have been written
@@ -195,6 +226,8 @@ Gerekçe cümlesi (el yazısı, mürekkep ve kelime dağarcığı ilk elli sayfa
 
 **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** "Have + V3" gördüğünüzde önce modalın **çıkarım** mı (must / can't / may have) yoksa **eleştiri-pişmanlık** mı (should / could / needn't have) bildirdiğini belirleyin; cümlenin ikinci yarısındaki "but, although, in the end" gibi ifadeler genellikle hangisi olduğunu ele verir.
 
 ## 5. Zorunluluk: must, have to, have got to, need to
 
@@ -228,6 +261,8 @@ must yalnızca şimdi ve gelecek için kullanılır. Diğer zamanlarda **have to
 - **be to + V1:** resmî talimat. *All staff are to report to the main hall.* (Tüm personel ana salona gelmelidir.)
 
 Sınavda boşluktan sonra **"to"** geliyorsa saf modallar (must, should, can) elenir; "are required / have / need / are supposed / ought" gibi to alan yapılar kalır.
+
+**Sınav ipucu:** Kural, yasa ve yönetmelik bildiren akademik cümlelerde *must* yerine sıklıkla *be required to, be obliged to, have to* kullanılır; bu yarı modallardan sonra *to* geldiğini ve zaman çekiminin "be/have" üzerinde yapıldığını unutmayın.
 
 ## 6. Yasak ve Gereksizlik: mustn't, don't have to, needn't
 
@@ -265,7 +300,7 @@ Türkçede "-mamalısın" ile "-mak zorunda değilsin" çok farklıdır; İngili
 Boşluktan sonraki gerekçe cümlesine bakın: "it's forbidden / it's dangerous / it's against the law" yasak (mustn't), "it's a holiday / it's optional / we have plenty" gereksizlik (don't have to, needn't) bildirir.
 :::
 
-:::ornek Örnek 3 — needn't have V3
+:::ornek Örnek 4 — needn't have V3
 We ---- so much food for the reception; in the end, only half of the invited guests turned up and most of it was wasted.
 
 A) mustn't have prepared
@@ -283,6 +318,8 @@ Yemek **hazırlanmıştır** (most of it was wasted) ve sonradan bunun **gereksi
 
 **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** *Mustn't* (yasak) ile *don't have to / needn't* (gerek yok) karşıtlığı sınavın klasik tuzağıdır. Geçmişte "yaptın ama gerek yoktu" anlamı *needn't have V3*, "gerek yoktu (yapılıp yapılmadığı belirsiz ya da yapılmadı)" anlamı *didn't need to V1* ile verilir.
 
 ## 7. Tavsiye, Eleştiri ve Pişmanlık
 
@@ -317,7 +354,7 @@ Yemek **hazırlanmıştır** (most of it was wasted) ve sonradan bunun **gereksi
 - Eleştiri: *The government should have acted sooner.* (Hükûmet daha erken harekete geçmeliydi.)
 - Beklenti (geçmişe ya da şimdiye kadar): *The train should have arrived by now; I wonder what happened.* (Trenin şimdiye gelmiş olması gerekirdi; ne oldu acaba.)
 
-:::ornek Örnek 4 — should have V3 / must have V3
+:::ornek Örnek 5 — should have V3 / must have V3
 The investigation revealed that the accident was entirely preventable; the inspectors ---- the cracks in the beam during the routine check last spring.
 
 A) must have noticed
@@ -335,6 +372,8 @@ E) might notice
 
 **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Cümlede "but they didn't", "it was a mistake", "now we regret" gibi bir hata/pişmanlık işareti varsa *should have V3*; "had the chance but didn't" anlamı varsa *could have V3* arayın.
 
 ## 8. İzin, Rica, Teklif ve Öneri
 
@@ -368,6 +407,29 @@ E) might notice
 
 **may as well / might as well + V1**, "daha iyi bir seçenek olmadığı için … de olur/sayılır" anlamı verir: *The last bus has gone; we might as well walk.* (Son otobüs gitti; yürüsek de olur.)
 
+:::ornek Örnek 6 — Duruma uygun ifadeyi seçme
+Kütüphanede çalışırken kaleminizin bittiğini fark ediyorsunuz. Yanınızda oturan ve tanımadığınız bir öğrenciden kibarca kalemini ödünç istemek istiyorsunuz.
+
+Bu durumda söylenebilecek en uygun cümle hangisidir?
+
+A) You must lend me your pen for a minute.
+B) You'd better give me your pen right now.
+C) Shall I lend you my pen for a minute?
+D) You needn't lend me your pen, thanks.
+E) Could I possibly borrow your pen for a minute?
+---
+Tanımadığınız birinden **kibar bir rica** yapılırken *Could I …?* kalıbı kullanılır; *possibly* ricayı daha da yumuşatır. Ayrıca fiil seçimi önemlidir: Kendiniz alacağınız için *borrow* (ödünç almak) kullanılır.
+
+- A) *Must* emir ve zorunluluk tonundadır; kibar bir rica değildir.
+- B) *Had better* uyarılı tavsiye bildirir ve kaba bir tehdit tonu taşır.
+- C) *Shall I …?* teklif bildirir ve anlam terstir: Burada kalemi veren siz olursunuz.
+- D) *Needn't* "gerek yok" demektir; durumla ilgisizdir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Durum ya da diyalog sorularında önce konuşanların **ilişkisini** (tanıdık mı, resmî mi) ve konuşmanın **işlevini** (izin, rica, teklif, öneri) belirleyin. *Shall I / Shall we* teklif ve öneri, *Could / May I* kibar izin, *Would you mind + -ing* rica bildirir.
+
 ## 9. Tercih: would rather, would prefer, would sooner
 
 ### would rather + V1 (aynı özne)
@@ -398,6 +460,29 @@ Tercih, **başka birinin** eylemiyle ilgiliyse özneden sonra **geçmiş zaman**
 - **would rather + başka özne** ise fiil **V2** olur: *I'd rather you **stayed**.* — "I'd rather you stay" sınav standardında tercih edilmez.
 :::
 
+:::ornek Örnek 7 — Anlamca en yakın cümle (İngilizce–İngilizce)
+"I'd rather you didn't mention our conversation to the manager."
+
+Bu cümleye anlamca en yakın cümle hangisidir?
+
+A) I wish I hadn't mentioned our conversation to the manager.
+B) You must have mentioned our conversation to the manager.
+C) You had to mention our conversation to the manager.
+D) I would prefer you not to tell the manager about our conversation.
+E) I'd prefer to tell the manager about our conversation myself.
+---
+"Would rather + başka özne + V2" yapısı, konuşanın **başka birinin** bir şeyi yapmasını ya da yapmamasını tercih ettiğini bildirir; V2 burada geçmiş anlamı değil, şimdiki ya da gelecekteki gerçek dışı tercihi anlatır. Aynı anlam "would prefer + nesne + (not) to V1" ile verilir: "I would prefer you not to tell…" (Konuşmamızdan müdüre bahsetmemeni tercih ederim.)
+
+- A) Konuşanın kendi geçmiş davranışından pişmanlık duyduğunu söyler; kişi ve zaman değişmiştir.
+- B) Geçmişe yönelik güçlü çıkarımdır; tercih anlamı yoktur.
+- C) Geçmişteki zorunluluğu anlatır.
+- E) Tercih anlamı vardır, ancak konuşan bu kez kendisinin anlatmasını istemektedir; anlam terstir.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** *Would rather*'dan sonra aynı özne varsa yalın fiil (*I'd rather stay*), farklı özne varsa V2 gelir (*I'd rather you stayed*). *Would prefer* ise *to V1* ya da *nesne + to V1* alır; şıklarda *than* ile *to* karışımına dikkat edin.
+
 ## 10. Geçmişteki Alışkanlıklar ve Diğer Kalıplar
 
 ### used to ve would
@@ -425,7 +510,7 @@ Tercih, **başka birinin** eylemiyle ilgiliyse özneden sonra **geçmiş zaman**
 - **may/might … but:** kabul + itiraz. *He may be talented, but he is very unreliable.* (Yetenekli olabilir ama hiç güvenilir değil.)
 - **dare (not) + V1:** cesaret etmek. *I daren't tell her.* (Ona söylemeye cesaret edemiyorum.) / *How dare you!* (Ne cüretle!)
 
-:::ornek Örnek 5 — Yasak ile gereksizlik
+:::ornek Örnek 8 — Yasak ile gereksizlik
 According to the new regulations, food and drinks ---- into the reading rooms of the library, but visitors ---- leave their bags at the entrance anymore.
 
 A) mustn't be taken / don't have to
@@ -444,7 +529,7 @@ Birinci bölümde yeni kurallara göre yiyecek ve içecekler okuma salonlarına 
 **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 6 — Şu an süren eyleme çıkarım
+:::ornek Örnek 9 — Şu an süren eyleme çıkarım
 Don't disturb Dr. Yılmaz now; judging by the "do not enter" sign on the door, she ---- an experiment in the laboratory.
 
 A) must be conducting
@@ -463,7 +548,7 @@ Kapıdaki "girmeyin" levhası bir **kanıttır** ve konuşan bu kanıttan yola �
 **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 7 — Anlamca en yakın cümle
+:::ornek Örnek 10 — Anlamca en yakın cümle
 "Toplantıya gelmene gerek yoktu; kararlar zaten önceden alınmıştı."
 
 Bu cümlenin en doğru İngilizce karşılığı hangisidir?
@@ -484,7 +569,7 @@ Türkçe cümlede kişi toplantıya **gelmiştir** ama bu **gereksizdir**: needn
 **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 8 — Yarı modal ve "to"
+:::ornek Örnek 11 — Yarı modal ve "to"
 Under the new contract, all employees ---- to complete a safety training course before they ---- to operate heavy machinery.
 
 A) must / allow
@@ -502,6 +587,8 @@ Birinci boşluktan sonra **"to complete"** gelir; saf modallar (must, should, ca
 
 **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** *Would* gördüğünüz her yerde "koşul" düşünmeyin: Geçmiş alışkanlık, ısrar (*he would keep interrupting*) ve geçmişteki gelecek (*she knew she would succeed*) anlamları da sınavda karşınıza çıkar.
 
 ## 11. Özet Tablo
 
@@ -533,6 +620,8 @@ Birinci boşluktan sonra **"to complete"** gelir; saf modallar (must, should, ca
 - **would rather + V1 + than + V1**; **would rather + başka özne + V2**.
 :::
 
+**Sınav ipucu:** Özet tabloyu "işlev → modal" yönünde değil, "modal → olası anlamlar" yönünde de tekrar edin; aynı modalın (ör. *could*) birden çok işlevi olduğu için sınav sorusu çoğu zaman bu çok anlamlılıktan kurulur.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Soru tipleri
@@ -551,6 +640,8 @@ Birinci boşluktan sonra **"to complete"** gelir; saf modallar (must, should, ca
 - **Olumsuzluk tuzağını unutmayın:** mustn't ≠ don't have to; can't (imkânsız) ≠ may not (olmayabilir).
 - **Eleştiri ile çıkarımı karıştırmayın:** Cümlede sorumluluk, ihmal, hata, "preventable, careless, too late" gibi sözcükler varsa should have; kanıt ve tahmin varsa must have.
 - **Akademik metin dili:** YDS ve YÖKDİL paragraflarında modallar çoğunlukla **iddiayı yumuşatmak** için kullanılır (may suggest, might be linked to, could indicate). Paragraf sorularında yazarın kesin bir yargıda bulunmadığını bu modallardan anlayabilirsiniz; "kesinlikle kanıtlanmıştır" diyen şıklar bu durumda yanlıştır.
+
+**Sınav ipucu:** Çeviri ve anlamca yakın cümle sorularında modalın **derecesini** koruyun: "-meli" (must), "-ebilir" (may/might), "-mış olmalı" (must have), "gerek yoktu" (needn't have / didn't need to) karşılıkları birbirinin yerine geçmez.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, YDS, YÖKDİL ve YDT İngilizce sınavlarının dil bilgisi kapsamı ile MEB ortaöğretim İngilizce dersi öğretim programındaki modal fiil kazanımları esas alınarak, standart İngilizce dil bilgisi başvuru eserlerinde genel kabul gören kurallar doğrultusunda özgün olarak hazırlanmıştır. Örnek cümle ve sorular bu anlatım için yazılmıştır. Bazı kullanımlarda (ör. must ile have to arasındaki iç/dış zorunluluk ayrımının katılığı, didn't need to ile eylemin yapılıp yapılmadığı, would rather + özne yapısında V1 kullanımı) İngiliz ve Amerikan İngilizcesi ile kaynaklar arasında farklar bulunabilir; sınavda en standart kalıbı tercih edin.

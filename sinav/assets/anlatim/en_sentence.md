@@ -29,6 +29,8 @@ Bir seçeneğin doğru olabilmesi için aynı anda şu üç koşulu sağlaması 
 
 Çeldiricilerin büyük çoğunluğu bu üç koşuldan yalnızca birini ya da ikisini sağlar. Bu yüzden şıkları "doğru mu?" diye değil, "hangi koşulu ihlal ediyor?" diye okumak çözümü hızlandırır.
 
+**Sınav ipucu:** Cümle tamamlama sorusunda şıkları okumadan önce verilen yarının **bağlacını, zamanını ve öznesini** işaretleyin; doğru şık bu üç unsurla aynı anda uyumlu olan tek seçenektir.
+
 ## 2. Beş Adımlı Çözüm Stratejisi
 
 ### Adım 1: Verilen yarımın yapısını çözün
@@ -63,6 +65,8 @@ Kalan şıkları bağlacın gerektirdiği anlam ilişkisine göre okuyun. *Altho
 :::dikkat Sık yapılan hata: Çift bağlaç
 Türkçede "-masına rağmen … ama" gibi yapılar konuşma dilinde duyulabilir; İngilizcede ise **although/though/even though** ile **but**, **because/since/as** ile **so** aynı cümlede birlikte kullanılmaz. Verilen yarım *Although* ile başlıyorsa *but*, *however* (bağlaç gibi kullanılmışsa) ya da *yet* ile başlayan şıklar dil bilgisi bakımından hatalıdır. Benzer şekilde verilen yarım *Because* ile başlıyorsa *so* ile başlayan şık elenir.
 :::
+
+**Sınav ipucu:** Beş adımı her soruda aynı sırayla uygulayın: önce dil bilgisi (yapı ve zaman) ile eleme, ancak sonra anlam. Anlamdan başlamak, dil bilgisi bakımından imkânsız ama anlamca cazip çeldiricilere zaman kaybettirir.
 
 ## 3. Bağlaçlar ve Anlam İlişkileri
 
@@ -160,6 +164,29 @@ Amaç cümlesinde zaman uyumuna dikkat edin: ana cümle geçmiş zamandaysa *so 
 - **rather than / instead of:** "-mek yerine". *Many people now shop online rather than visiting stores.*
 - **some … while others …:** iki görüşü ya da grubu karşılaştırır. *Some scientists argue that a giant asteroid caused the extinction, while others believe that volcanic activity also played a major role.*
 
+:::ornek Örnek 1 — Olumsuz kök (tamamlayamayan şık)
+Even though the village is only twenty kilometres from the city centre, ----.
+
+Cümle aşağıdakilerden hangisiyle **tamamlanamaz**?
+
+A) it still has no regular bus service
+B) most of its residents rarely visit the city
+C) the journey can take more than an hour in heavy traffic
+D) it has preserved its traditional way of life almost entirely
+E) many people commute to the city every day because it is so close
+---
+*Even though* (… -e rağmen) beklenmedik bir sonuç ister: Köy şehre **yakın olmasına rağmen** şaşırtıcı bir durum anlatılmalıdır. E seçeneği ise yakınlığın **doğal ve beklenen** sonucunu (insanlar yakın olduğu için her gün gidip geliyor) verir; üstelik "because it is so close" ile neden-sonuç kurar. Zıtlık bağlacıyla mantıksal bir çelişki oluştuğundan cümleyi tamamlayamaz.
+
+- A) Yakın olmasına rağmen düzenli otobüs seferi olmaması beklenmedik bir durumdur; uygundur.
+- B) Yakın olmasına rağmen sakinlerin şehre nadiren gitmesi zıtlık bildirir.
+- C) Yakın olmasına rağmen yolculuğun bir saati aşabilmesi beklenmedik bir sonuçtur.
+- D) Şehre yakın olmasına rağmen geleneksel yaşamı koruması zıtlık ilişkisine uyar.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** "Tamamlanamaz" ya da "tamamlayamaz" kökünde dört şık doğrudur; bağlacın anlam ilişkisini **tersine çeviren** ya da cümleye ikinci bir bağlaç ekleyerek yapıyı bozan şıkkı arayın. Zıtlık bağlacından sonra beklenen (doğal) sonuç, neden bağlacından sonra ilgisiz sonuç tipik yanlış şıktır.
+
 ## 4. Zaman Uyumu (Sequence of Tenses)
 
 Bağlaç anlam ilişkisini kurarken zaman uyumu da dil bilgisi süzgecini oluşturur. Aşağıdaki tablo sınavda en sık sınanan eşleşmeleri gösterir.
@@ -211,6 +238,27 @@ Boşluk başta ve ana cümlede *would have been* görüyorsanız, doğru şık b
 *when, as soon as, before, after, until, once, by the time, if, unless, provided that* gibi zaman ve koşul bağlaçlarından sonra gelecek anlamı **Present Simple** (ya da Present Perfect) ile verilir; *will* kullanılmaz. *The new bridge will reduce travel time considerably once it is completed.* (Yeni köprü tamamlandığında yolculuk süresini önemli ölçüde kısaltacak.) Şıkta "once it will be completed" görürseniz anlam ne kadar uygun görünürse görünsün eleyin. İstisna: *if* "-meye razıysa/istekliyse" anlamında kullanıldığında ve *when* bir isim cümlesi kurduğunda (*I don't know when he will come.*) *will* gelebilir.
 :::
 
+:::ornek Örnek 2 — Cümle tamamlama (by the time, boşluk başta)
+----, most of the guests had already left the reception.
+
+A) When the speaker begins his presentation
+B) Until the keynote speaker has arrived
+C) As soon as the speaker will arrive
+D) By the time the keynote speaker finally arrived
+E) Since the speaker arrives late
+---
+Ana cümle **Past Perfect** (had already left) ile kurulmuştur; bu, geçmişteki bir referans noktasından **önce** tamamlanmış bir eylemi gösterir. Referans noktasını veren yan cümle Past Simple olmalıdır: "**By the time** the keynote speaker finally **arrived**, most of the guests had already left." (Ana konuşmacı nihayet geldiğinde konukların çoğu çoktan ayrılmıştı.)
+
+- A) Simple Present (begins) ile Past Perfect arasında zaman uyumu yoktur.
+- B) *Until* + Present Perfect şimdiye/geleceğe yöneliktir; geçmiş ana cümleyle uyumsuzdur.
+- C) Zaman yan cümlesinde *will* kullanılmaz.
+- E) *Since* + Simple Present, Past Perfect ana cümleyle mantıksal ve dil bilgisel uyum kurmaz.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Verilen yarıda Past Perfect varsa boşlukta Past Simple bir referans noktası (*by the time, when, before*), Future Perfect varsa Simple Present bir zaman yan cümlesi arayın. *Since* yan cümlesi Past Simple ise ana cümle Present Perfect olmalıdır.
+
 ## 5. Sınavda Sık Çıkan Kalıplar
 
 Bazı yapılar iki parçalıdır; birinci parçayı görünce ikinci parçayı aramanız gerekir. Bu kalıplar, şık elemesini en hızlı yapabileceğiniz yerlerdir.
@@ -261,6 +309,27 @@ Cümle başında *Not only* geldiğinde ilk yarım devrik olur: *Not only did th
 - *What makes this species unusual is its ability to survive without water for months.* (Bu türü sıra dışı kılan şey, aylarca susuz yaşayabilmesidir.) — *What …* ile başlayan kısım öznedir; boşluğa **yüklemle (is/was) başlayan** bir şık gelir.
 - *It is widely believed that regular reading improves vocabulary and concentration.* — *that* sonrasında **tam bir cümle** (özne + çekimli fiil) gelmelidir; "that reading to improve" gibi çekimsiz fiilli şıklar elenir.
 
+:::ornek Örnek 3 — Cümle tamamlama (The more …, the more …)
+The more time children spend on screens before going to bed, ----.
+
+A) they sleep better and wake up more rested
+B) so their quality of sleep becomes worse
+C) more difficult it is for them to fall asleep
+D) the less time do they spend on homework
+E) the harder it becomes for them to fall asleep
+---
+"The + karşılaştırma …, the + karşılaştırma …" (ne kadar … o kadar …) kalıbının ikinci yarısı da **the + karşılaştırma sıfatı/zarfı** ile başlamalı ve ardından **düz sözcük sırası** (özne + fiil) gelmelidir: "…, **the harder** it becomes for them to fall asleep." (Çocuklar yatmadan önce ekran başında ne kadar çok zaman geçirirse uykuya dalmaları o kadar zorlaşır.)
+
+- A) Kalıbın ikinci yarısındaki *the + karşılaştırma* yoktur; anlam da bilimsel beklentiye terstir.
+- B) *So* kalıba uymaz; ikinci yarı *the* ile başlamalıdır.
+- C) *The* eksiktir.
+- D) Bu kalıpta ikinci yarıda devrik yapı (do they spend) kullanılmaz.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Verilen yarı *No sooner, Hardly, Not until, Not only, The more* gibi kalıplarla başlıyorsa doğru şık kalıbın **eşini** (than, when, did + özne, but also, the + karşılaştırma) içermelidir. Önce bu eşi taşımayan şıkları eleyin.
+
 ## 6. Yapısal İpuçları: Sıfat Cümleleri, Sıfat-Fiiller ve Gönderim
 
 ### 6.1. Virgüllü which
@@ -288,6 +357,27 @@ Virgülden sonra gelen *which*, bazen yalnızca kendinden önceki ismi değil **
 En güçlü çeldirici, verilen yarımla dil bilgisi bakımından kusursuz birleşen ama anlam ilişkisini tersine çeviren şıktır. "Although the new law was intended to reduce traffic accidents, ----" sorusunda "it has been very successful so far" şıkkı zaman uyumu bakımından doğrudur, ancak *although* bir **beklenmedik sonuç** ister: yasa kazaları azaltmak için çıkarılmışsa beklenmedik sonuç kazaların **artması** ya da azalmamasıdır. Bu nedenle her şıkkı yalnızca "dil bilgisi uyuyor mu?" diye değil, "bağlacın istediği ilişkiyi kuruyor mu?" diye de okuyun.
 :::
 
+:::ornek Örnek 4 — Cümle tamamlama (virgüllü which ve gönderim)
+Several hospitals in the region have started using artificial intelligence to analyse X-ray images, ----.
+
+A) which has significantly reduced the time doctors spend on routine diagnoses
+B) who have been trained to detect even very small fractures
+C) that it was first developed by a team of engineers in 2015
+D) because of they can identify diseases at an earlier stage
+E) whose images had been analysed by radiologists in the past
+---
+Virgülden sonra gelen *which*, önceki cümlenin **tamamına** gönderme yapabilir: Hastanelerin röntgen görüntülerini yapay zekâyla analiz etmeye başlaması, doktorların rutin teşhislere harcadığı zamanı önemli ölçüde azaltmıştır. Tekil fiil (has reduced) de tüm cümleye gönderme yapan *which* ile uyumludur.
+
+- B) *Who* insanlar için kullanılır; en yakın öncül "X-ray images" ya da "artificial intelligence"tır.
+- C) Virgüllü cümlecikte *that* kullanılmaz; "it" ifadesi de *that* ile birlikte yapıyı bozar.
+- D) *Because of* edattır, ardından tam cümle gelemez.
+- E) *Whose images* anlamsızdır; Past Perfect ile de zaman uyumu bozulur.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Doğru şıktaki zamirlerin (*it, they, this, such*) verilen yarıda **tek ve açık** bir göndergesi olmalıdır. Sıfat-fiille başlayan yarımlarda (*Having analysed…*) ana cümlenin öznesi, eylemi yapan kişi olmalıdır.
+
 ## 7. Çeldirici Türleri
 
 Sınavlarda çeldiriciler belirli kalıplara göre hazırlanır. Bu kalıpları tanırsanız eleme hem hızlanır hem de güvenilir hâle gelir.
@@ -302,9 +392,11 @@ Sınavlarda çeldiriciler belirli kalıplara göre hazırlanır. Bu kalıpları 
 | Eksik yapı | that sonrası çekimli fiil yok; What … sonrası yüklem yok |
 | Kalıp uyumsuzluğu | No sooner … when; Hardly … than; The more … more (the eksik) |
 
+**Sınav ipucu:** Çeldiricileri türüne göre tanıyın: yapı bozan, zaman uyumunu bozan, mantığı tersine çeviren ve konu dışına çıkan şıklar. Eleme yaparken her şıkkın hangi türden olduğunu kısaca not almak, son iki şık arasında kalmayı azaltır.
+
 ## 8. Çözümlü Örnekler
 
-:::ornek Örnek 1 — Zıtlık bağlacı
+:::ornek Örnek 5 — Zıtlık bağlacı
 Although the company invested heavily in advertising last year, ----.
 
 A) its sales rose sharply as a direct result of the campaign
@@ -322,7 +414,7 @@ E) because advertising is an expensive way to reach customers
 Türkçesi: *Şirket geçen yıl reklama büyük yatırım yapmasına rağmen satışları önceki yıllardakiyle neredeyse aynı kaldı.* **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 2 — Since ve zaman uyumu
+:::ornek Örnek 6 — Since ve zaman uyumu
 Since smartphones became widely available, ----.
 
 A) people would rarely use paper maps when travelling
@@ -342,7 +434,7 @@ E) the internet was invented by military researchers
 Türkçesi: *Akıllı telefonlar yaygın biçimde erişilebilir hâle geldiğinden beri insanların haberlere ulaşma biçimi büyük ölçüde değişti.* **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 3 — Devrik koşul (boşluk başta)
+:::ornek Örnek 7 — Devrik koşul (boşluk başta)
 ----, the bridge would have collapsed during the earthquake.
 
 A) Unless the engineers strengthen its foundations
@@ -361,7 +453,7 @@ Ana cümlede *would have collapsed* var: bu, **Type 3** koşulun sonucudur ve ge
 **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 4 — Amaç ve zaman uyumu
+:::ornek Örnek 8 — Amaç ve zaman uyumu
 The museum extended its opening hours during the summer ----.
 
 A) so that more tourists could visit the new exhibition
@@ -381,7 +473,7 @@ Ana cümle geçmiş zamandadır (*extended*) ve bir eylemi (çalışma saatlerin
 Türkçesi: *Müze, daha fazla turistin yeni sergiyi ziyaret edebilmesi için yaz boyunca çalışma saatlerini uzattı.* **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 5 — İki parçalı kalıp
+:::ornek Örnek 9 — İki parçalı kalıp
 Scarcely had the researchers published their findings ----.
 
 A) than other scientists began to question their methods
@@ -399,7 +491,7 @@ E) until other scientists questioned their methods
 Türkçesi: *Araştırmacılar bulgularını yayımlar yayımlamaz diğer bilim insanları yöntemlerini sorgulamaya başladı.* **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 6 — Sıfat-fiil ve özne uyumu
+:::ornek Örnek 10 — Sıfat-fiil ve özne uyumu
 Having analysed data from thousands of patients, ----.
 
 A) the new drug was found to reduce the risk of stroke
@@ -419,7 +511,7 @@ E) thousands of patients have taken part in the clinical trial
 Türkçesi: *Binlerce hastadan elde edilen verileri analiz eden araştırmacılar, yeni ilacın inme riskini azalttığı sonucuna vardı.* **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Karşılaştırma (whereas) ve gönderim
+:::ornek Örnek 11 — Karşılaştırma (whereas) ve gönderim
 Whereas earlier studies focused mainly on the genetic causes of obesity, ----.
 
 A) they also examined the role of genes in other diseases
@@ -438,6 +530,8 @@ E) so they ignored the effects of diet and exercise
 
 **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Çözümlü örnekleri tekrar ederken çözümü okumadan önce her yanlış şıkkın **neden** yanlış olduğunu kendiniz söyleyin; sınavda hız, gerekçeyi bilerek eleme alışkanlığından gelir.
 
 ## 9. Özet Tablo
 
@@ -470,6 +564,8 @@ E) so they ignored the effects of diet and exercise
 - Dil bilgisi doğru ama anlamca ters şık, en güçlü çeldiricidir.
 :::
 
+**Sınav ipucu:** Özet tablodaki bağlaç–anlam eşleşmelerini, her bağlaç için bir örnek cümle kurarak pekiştirin; cümle tamamlama soruları büyük ölçüde bu tablonun uygulamasıdır.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Soru görünümleri
@@ -490,6 +586,8 @@ YDS ve YÖKDİL'de 80 soru için 180 dakika verilir. Cümle tamamlama soruları 
 - **Yanlışlarınızı sınıflandırın:** Her yanlışınızın hangi çeldirici türünden (zaman, çift bağlaç, ters anlam, gönderim) kaynaklandığını not edin. Birkaç deneme sonra zayıf olduğunuz tür ortaya çıkar.
 - **Akademik okuma yapın:** YÖKDİL'e hazırlanıyorsanız kendi alanınızdaki (fen, sağlık, sosyal) İngilizce makale özetlerini okuyun; bağlaçların akademik metinde nasıl kullanıldığını görmek, sınav cümlelerine aşinalık kazandırır.
 - **Dil bilgisi konularıyla birlikte çalışın:** Zamanlar, koşul cümleleri, sıfat cümleleri ve bağlaçlar konuları bu soru tipinin altyapısıdır; bir konuda zorlanıyorsanız önce ilgili dil bilgisi anlatımına dönün.
+
+**Sınav ipucu:** Cümle tamamlama sorularına soru başına ortalama bir dakikadan fazla ayırmayın; iki şık arasında kaldığınızda zaman uyumu ve gönderim kontrolünü yapıp karar verin ve ilerleyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin YDS, YÖKDİL ve e-YDS sınavlarında kullandığı soru biçimleri ile İngilizce dil bilgisinin genel kabul görmüş kuralları (bağlaçlar, zaman uyumu, koşul ve devrik yapılar) esas alınarak özgün olarak hazırlanmıştır. Örnek cümle ve sorular bu anlatım için yazılmıştır; herhangi bir sınavdan ya da yayından alınmamıştır. Bölüm bazında soru sayıları ve sınav süresi dönemden döneme değişebileceğinden güncel ÖSYM kılavuzunu esas alınız.

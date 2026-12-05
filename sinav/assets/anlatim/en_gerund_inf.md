@@ -29,6 +29,8 @@ Sınavlarda bu konu üç biçimde yoklanır:
 2. **Anlam farkı bilgisi:** Her iki biçimi de alıp anlamı değişen fiilleri ayırt etmek (*stop doing / stop to do*).
 3. **Biçim (zaman ve çatı) bilgisi:** Doğru biçimin basit mi, perfect mi, edilgen mi olacağını belirlemek (*deny having done*, *expect to be announced*).
 
+**Sınav ipucu:** Fiilimsi sorusunda karar sırası şudur: Boşluktan önce **edat** var mı (→ V-ing), **kip / ettirgen / algı fiili** var mı (→ yalın mastar), yoksa belirli bir **fiil, sıfat ya da isim** mi (→ o kelimenin aldığı kalıp)? Bu sıra tahmin yürütmekten çok daha güvenilirdir.
+
 ## 2. Gerund (V-ing): İsim Gibi Davranan Fiil
 
 Gerund, bir ismin yapabildiği her görevi üstlenebilir. Bu nedenle "bir isim gelebilir mi?" sorusunun yanıtı "evet" ise ve boşluğa bir eylem gelecekse çoğu zaman gerund gerekir.
@@ -75,6 +77,27 @@ Sıfat + edat ve isim + edat kalıplarından sonra da aynı kural geçerlidir:
 | prevent / stop / discourage sb from | prevent the disease from spreading |
 | the possibility of / the importance of | the importance of getting enough sleep |
 | the key to / an approach to | an approach to solving the problem |
+
+:::ornek Örnek 1 — Hatalı cümleyi bulma (edattan sonra fiil)
+Aşağıdaki cümlelerden hangisi dil bilgisi bakımından **hatalıdır**?
+
+A) Learning a second language at an early age has many cognitive benefits.
+B) She is responsible for organising the annual conference.
+C) After graduating from university, he joined a research team in Norway.
+D) Our success depends on being able to adapt to new technologies.
+E) The researchers were interested in to find a cheaper method of water purification.
+---
+*Interested in* kalıbındaki *in* bir **edattır**; edattan sonra fiil her zaman **V-ing** biçiminde gelir. Doğrusu: "…were interested in **finding** a cheaper method…" (Araştırmacılar suyu arıtmanın daha ucuz bir yolunu bulmakla ilgileniyordu.)
+
+- A) Gerund (learning) cümlenin öznesidir; tekil fiil (has) ile doğru uyum kurulmuştur.
+- B) *Responsible for* + V-ing doğrudur.
+- C) *After* burada edattır; ardından V-ing (graduating) gelmiştir.
+- D) *Depend on* + V-ing; "being able to" yapısı edattan sonra doğru biçimdedir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Edattan (in, on, at, of, for, about, without, by, before, after) sonra mastar (*to V1*) ya da yalın fiil gören şıkları hiç düşünmeden eleyin. Cümle başında özne olarak gelen gerund tekil fiil alır.
 
 ## 3. Edat "to" ile Mastar "to"su
 
@@ -128,6 +151,8 @@ Son satırdaki yapı sık atlanır: *be used to + V1* edilgen "use" fiilidir ve 
 *look forward ~~to see~~*, *be used ~~to work~~* (alışkın olmak anlamında), *object ~~to build~~*, *contribute ~~to reduce~~* en sık yapılan hatalardır. Bu kalıplarda "to" bir edattır ve ardından V-ing gelir. Şıklarda "to V1" ve "V-ing" birlikte varsa mutlaka "to"nun ardına bir isim koyma testini uygulayın. Yalnızca "be used to" yapısında anlam da kontrol edilmelidir: "kullanılmak" anlamı varsa to V1 doğrudur.
 :::
 
+**Sınav ipucu:** "To"nun edat mı mastar mı olduğunu anlamak için yerine bir isim koyun: *I look forward to **the meeting*** anlamlıysa *to* edattır ve V-ing ister. *Object to, be used to, be committed to, when it comes to, in addition to* en çok sorulan kalıplardır.
+
 ## 4. V-ing Alan Fiiller ve Kalıplar
 
 Aşağıdaki fiiller nesne olarak fiil alacaklarsa **V-ing** alır. Listeyi ezberlemek yerine anlam gruplarıyla öğrenmek daha kalıcıdır: Bu fiillerin çoğu **zaten var olan, deneyimlenen ya da tamamlanan** bir eylemden söz eder.
@@ -171,6 +196,29 @@ Aşağıdaki fiiller nesne olarak fiil alacaklarsa **V-ing** alır. Listeyi ezbe
 - *She **spent** three years **collecting** data.* — Veri toplayarak üç yıl geçirdi.
 
 *be worth + V-ing* yapısında anlam edilgendir ama biçim etken kalır: *The book is worth **reading*** (kitap okunmaya değer), ~~worth being read~~ denmez.
+
+:::ornek Örnek 2 — Türkçeden İngilizceye çeviri
+"Şirket, artan enerji maliyetleri nedeniyle üretimin bir kısmını başka bir ülkeye taşımayı düşünüyor."
+
+Bu cümlenin en doğru İngilizce karşılığı hangisidir?
+
+A) The company is considering moving part of its production to another country because of rising energy costs.
+B) The company is considering to move part of its production to another country because of rising energy costs.
+C) The company has decided to move part of its production abroad, which has raised its energy costs.
+D) Rising energy costs have forced the company to move all of its production to another country.
+E) The company considers that moving its production abroad will cause energy costs to rise.
+---
+"Düşünmek" burada "bir seçeneği değerlendirmek" anlamındadır ve İngilizcede *consider* ile karşılanır. *Consider* bu anlamda **V-ing** alır: "is considering **moving**". "Düşünüyor" şimdiki zamanı, "artan enerji maliyetleri nedeniyle" ise "because of rising energy costs" ile korunmuştur.
+
+- B) *Consider* ardından *to V1* almaz; dil bilgisi hatası vardır.
+- C) "Karar verdi" kaynak cümlede yoktur; neden-sonuç ilişkisi de tersine çevrilmiştir.
+- D) "Zorladı" ve "üretimin tamamı" anlamları kaynak cümleden farklıdır.
+- E) Neden-sonuç ilişkisi terstir: Taşımanın maliyetleri artıracağı söylenmektedir.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** *Avoid, consider, deny, enjoy, finish, mind, postpone, risk, suggest, admit, keep, can't help, it's no use* gibi fiil ve kalıplardan sonra V-ing gelir. Türkçeden çeviri yaparken "-meyi düşünmek, -mekten kaçınmak" gibi ifadeler sizi *to V1*'e yönlendirmesin.
 
 ## 5. To-Infinitive (to + V1)
 
@@ -252,6 +300,33 @@ Fiili to V1 alan pek çok fiilin isim biçimi de to V1 alır: *decision to, atte
 
 Bu yapı aynı zamanda sıfat cümleciğinin kısaltmasıdır (*the first woman who won*); ayrıntısı relative clause konusunda işlenmiştir.
 
+:::ornek Örnek 3 — Diyalog tamamlama (soru sözcüğü + to V1)
+**Student:** I've downloaded the statistics software for my thesis, but I'm completely lost.
+
+**Advisor:** What's the problem exactly?
+
+**Student:** I simply don't know ---- the data from my questionnaires into the program.
+
+**Advisor:** Don't worry. Come to my office tomorrow and I'll show you.
+
+A) how importing
+B) what to importing
+C) to how import
+D) how should import
+E) how to import
+---
+Öğrenci, veriyi programa **nasıl aktaracağını** bilmediğini söylüyor. "Ne yapacağını / nasıl yapacağını bilmek" anlamı İngilizcede **soru sözcüğü + to V1** yapısıyla verilir: "I don't know **how to import** the data…"
+
+- A) Soru sözcüğünden sonra V-ing gelmez.
+- B) *What* anlamca uymaz; ayrıca *to*'dan sonra V-ing kullanılmış, yapı bozulmuştur.
+- C) Sözcük sırası yanlıştır; *to* soru sözcüğünden sonra gelir.
+- D) Soru sözcüğü + kip kullanılacaksa özne gerekir (how I should import); özne eksiktir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** *Decide, agree, plan, refuse, manage, fail, afford, tend* gibi fiillerden sonra *to V1* beklenir; *ask, tell, allow, encourage, force, require* gibi fiillerde ise araya nesne girer (*allow **students** to use*). Edilgende nesne özneye geçer ve *to V1* olduğu gibi kalır (*students are allowed to use*).
+
 ## 6. Yalın Mastar (Bare Infinitive)
 
 ### 6.1. Kipler ve kip benzeri yapılar
@@ -290,7 +365,7 @@ Algı fiilleri **nesne + V1** ya da **nesne + V-ing** alabilir; anlam farkı var
 
 Edilgen yapıda yine **to** geri gelir: *He **was seen to enter** the building.* (Binaya girdiği görüldü.) / *He was seen entering the building.*
 
-:::ornek Örnek 1 — Ettirgen yapı ve edilgen
+:::ornek Örnek 4 — Ettirgen yapı ve edilgen
 Although the residents initially resisted the new recycling scheme, they were eventually made ---- their waste into four separate categories.
 
 A) sort
@@ -305,6 +380,8 @@ A (sort) etken yapıda doğru olurdu; edilgende to eksik kalır. B (sorting) ve 
 
 Çeviri: Sakinler başlangıçta yeni geri dönüşüm planına direnmiş olsa da sonunda atıklarını dört ayrı kategoriye ayırmaya zorlandılar.
 :::
+
+**Sınav ipucu:** *Make, let, have* ve algı fiillerinden sonra etken cümlede yalın mastar gelir; **edilgen** cümlede ise *make* ve algı fiilleri *to V1* alır (*were made to sort*). *Let* edilgen yapılmaz, yerine *be allowed to* kullanılır.
 
 ## 7. Her İki Biçimi de Alan Fiiller
 
@@ -354,7 +431,7 @@ Bu fiiller sınavın en kritik bölümüdür. Genel ilke: **V-ing daha önce ger
 *stop to do* "bırakmak" **değildir**; "bir şeyi yapmak için (başka işe) ara vermek" demektir: *On the way home, we stopped **to buy** bread* = ekmek almak için durduk. Aynı biçimde *remember doing* geçmişte yapılmış bir eylemin anısıdır; gelecekte yapılacak bir görevi hatırlatmak için *remember to do* kullanılır. Sorudaki zaman ipuçlarına bakın: "but now it's open", "last year", "for the first time" gibi ifadeler eylemin önceden gerçekleştiğini, "before you leave", "tomorrow" gibi ifadeler ise sonra gerçekleşeceğini gösterir.
 :::
 
-:::ornek Örnek 2 — Anlamı değişen fiil
+:::ornek Örnek 5 — Anlamı değişen fiil
 The patient insists that she took her medication this morning, but she cannot actually remember ---- it.
 
 A) to take
@@ -369,6 +446,8 @@ A (to take) "almayı unutmamak" anlamına gelir; bu sabah yapılmış bir eyleml
 
 Çeviri: Hasta bu sabah ilacını aldığı konusunda ısrar ediyor, ama aslında onu aldığını hatırlayamıyor.
 :::
+
+**Sınav ipucu:** *Remember, forget, stop, try, regret, mean, go on* gördüğünüzde iki anlamı da Türkçe deneyin: V-ing çoğunlukla **önceden yapılmış** ya da **yapılan** eylemi, *to V1* ise **sonra yapılacak** eylemi ya da amacı gösterir.
 
 ## 8. Perfect ve Passive Biçimler
 
@@ -409,7 +488,7 @@ Haber ve akademik dilde sık kullanılan bu yapı, kaynağı belirtmeden bir bil
 
 Edilgen biçimi seçmenin anahtarı, **fiilimsinin mantıksal öznesinin** eylemi yapan mı yoksa eylemden etkilenen mi olduğunu bulmaktır. "Sonuçlar açıklar" değil "sonuçlar açıklanır"; öyleyse *to be announced*.
 
-:::ornek Örnek 3 — Perfect ve edilgen mastar
+:::ornek Örnek 6 — Perfect ve edilgen mastar
 The ancient manuscript, which was discovered in a monastery library, is believed ---- by several different scribes over a period of two centuries.
 
 A) to write
@@ -424,6 +503,8 @@ A (to write) hem şimdiki/genel zaman hem etkendir: "el yazmasının yazdığın
 
 Çeviri: Bir manastır kütüphanesinde keşfedilen eski el yazmasının iki yüzyıllık bir süre boyunca birkaç farklı kâtip tarafından yazıldığına inanılıyor.
 :::
+
+**Sınav ipucu:** Fiilimsi eylemi ana fiilden **önce** gerçekleşmişse perfect biçim (*having V3 / to have V3*), özne eylemden **etkileniyorsa** edilgen biçim (*being V3 / to be V3*) seçin; iki koşul birlikteyse *to have been V3 / having been V3*.
 
 ## 9. Gerund'un Öznesi ve Olumsuz Biçimler
 
@@ -446,6 +527,29 @@ Olumsuzluk sözcüğü **not**, fiilimsinin hemen önüne gelir:
 
 *She didn't decide to accept* (kabul etmeye karar vermedi) ile *She decided not to accept* (kabul etmemeye karar verdi) arasındaki anlam farkı çeviri sorularında sık yoklanır.
 
+:::ornek Örnek 7 — İngilizceden Türkçeye çeviri (gerund'un öznesi)
+"The manager strongly objected to his assistant's sharing confidential information with the press."
+
+Bu cümlenin en doğru Türkçe karşılığı hangisidir?
+
+A) Müdür, gizli bilgileri basınla paylaşmaya kesinlikle karşı olduğunu asistanına söyledi.
+B) Müdür, asistanının gizli bilgileri basınla paylaşmasına şiddetle itiraz etti.
+C) Müdürün asistanı, gizli bilgilerin basınla paylaşılmasına şiddetle karşı çıktı.
+D) Müdür, asistanıyla gizli bilgileri basınla paylaşma konusunda tartıştı.
+E) Müdür, asistanının gizli bilgileri basına sızdırmasından şüphelendi.
+---
+*Object to* (itiraz etmek, karşı çıkmak) kalıbında *to* edattır ve ardından gerund gelir. Gerund'un önündeki iyelik biçimi (his assistant's) eylemi **kimin yaptığını** gösterir: Paylaşan asistandır, itiraz eden müdürdür. B seçeneği bu dağılımı ve "strongly" (şiddetle) zarfını doğru aktarır.
+
+- A) Asistan paylaşan kişi olmaktan çıkmış, yalnızca bilgilendirilen kişi olmuştur; "söyledi" de kaynakta yoktur.
+- C) İtiraz eden kişi değişmiş; müdür yerine asistan özne yapılmıştır.
+- D) "Tartıştı" itiraz anlamını karşılamaz; kimin paylaştığı belirsizleşmiştir.
+- E) "Şüphelendi" ve "sızdırma" kaynak cümlenin anlamını değiştirir.
+
+**Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Gerund'un öznesi iyelik (*his, their, the manager's*) ya da resmî olmayan dilde nesne biçimiyle (*him, them*) verilir; çeviri sorularında eylemi yapan kişiyle ana cümlenin öznesini karıştırmayın. Olumsuzluk *not* fiilimsinin hemen önüne gelir: *not having finished, not to be disturbed*.
+
 ## 10. Zor Ayrımlar ve Ek Ayrıntılar
 
 - **suggest / recommend / propose:** *suggest + V-ing* ya da *suggest that + özne + (should) V1*. *propose* ise iki anlamda kullanılır: *propose doing* (önermek), *propose to do* (niyet etmek).
@@ -457,7 +561,7 @@ Olumsuzluk sözcüğü **not**, fiilimsinin hemen önüne gelir:
 - **be about to + V1:** "-mek üzere olmak": *The train is about to leave.*
 - **be to + V1:** Resmî plan ya da emir: *The president **is to visit** Japan next month.* (Cumhurbaşkanının gelecek ay Japonya'yı ziyaret etmesi planlanıyor.)
 
-:::ornek Örnek 4 — Edat "to" testi
+:::ornek Örnek 8 — Edat "to" testi
 Despite the initial opposition, many local residents have now got used to ---- their household waste into separate containers.
 
 A) sort
@@ -473,7 +577,7 @@ A (sort) "to"yu mastar işareti gibi okur; *used to + V1* geçmiş alışkanlık
 Çeviri: Başlangıçtaki muhalefete rağmen birçok yerel sakin artık evsel atıklarını ayrı kaplara ayırmaya alıştı.
 :::
 
-:::ornek Örnek 5 — Fiil + nesne + to V1 ve edilgen
+:::ornek Örnek 9 — Fiil + nesne + to V1 ve edilgen
 According to new safety regulations, construction workers are required ---- protective helmets at all times while on site.
 
 A) wearing
@@ -489,7 +593,7 @@ A (wearing) ve E (to wearing) *require* + kişi yapısıyla kullanılmaz. B (wea
 Çeviri: Yeni güvenlik düzenlemelerine göre inşaat işçilerinin şantiyedeyken her zaman koruyucu kask takmaları zorunludur.
 :::
 
-:::ornek Örnek 6 — try ve anlam ayrımı
+:::ornek Örnek 10 — try ve anlam ayrımı
 The engineers tried ---- the faulty component several times, but each attempt failed because the part was welded to the frame.
 
 A) removing
@@ -505,7 +609,7 @@ A (removing) *try doing* "bir yöntemi, sonucunu görmek için denemek" anlamın
 Çeviri: Mühendisler arızalı parçayı birkaç kez çıkarmaya çalıştılar, ancak parça gövdeye kaynaklı olduğu için her girişim başarısız oldu.
 :::
 
-:::ornek Örnek 7 — Çift boşluk
+:::ornek Örnek 11 — Çift boşluk
 The committee has decided ---- the final decision until all the evidence has been reviewed, as it wants to avoid ---- of acting too hastily.
 
 A) to postpone / being accused
@@ -520,6 +624,8 @@ E) postponing / accusing
 
 Çeviri: Kurul, çok aceleci davranmakla suçlanmak istemediği için nihai kararı tüm kanıtlar incelenene kadar ertelemeye karar verdi.
 :::
+
+**Sınav ipucu:** Zor ayrımlarda (*stop to / stop -ing, used to / be used to, too / enough*) tek bir kelimeyi değil, cümlenin bütün anlamını Türkçeye çevirerek kontrol edin; şıklar genellikle dil bilgisi bakımından doğru ama anlamca yanlış iki seçenek içerir.
 
 ## 11. Özet Tablo
 
@@ -551,6 +657,8 @@ E) postponing / accusing
 - *suggest* asla *kişi + to V1* almaz.
 :::
 
+**Sınav ipucu:** Tabloyu üç liste hâlinde ezberleyin: yalnız V-ing alanlar, yalnız *to V1* alanlar ve anlamı değişenler. Sınav öncesinde her listeden beşer fiille kendi cümlelerinizi kurun.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Soru tipleri
@@ -574,6 +682,8 @@ E) postponing / accusing
 - V-ing ve to V1 alan fiilleri anlam gruplarıyla ve her biri için bir akademik örnek cümleyle kendi defterinize yazın; salt liste ezberi kısa sürede unutulur.
 - Edat "to" içeren kalıpları ayrı bir kartta toplayın; bu kalıplar sınavda en çok puan kaybettiren tuzaklardır.
 - Okuduğunuz metinlerde *is said to have, is believed to have been, avoid being* gibi biçimleri işaretleyin ve zaman-çatı mantığını her seferinde kendinize açıklayın.
+
+**Sınav ipucu:** Çift boşluklu fiilimsi sorularında önce **kesin kural** gerektiren boşluğu (edattan sonra V-ing, kipten sonra yalın fiil) çözün; bu boşluk çoğu zaman ikinci boşluğa bakmaya gerek bırakmadan doğru şıkkı verir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin YDS, YÖKDİL ve YDT sınavlarında yoklanan İngilizce dil bilgisi kapsamı ile MEB ortaöğretim İngilizce öğretim programının fiilimsilerle (gerund ve infinitive) ilgili kazanımları esas alınarak, standart İngilizce betimleyici dil bilgisi kaynaklarında genel kabul gören kurallar doğrultusunda özgün olarak hazırlanmıştır. Örnek cümleler ve sorular özgündür. Bazı kullanımlar (ör. like/love ile V-ing ve to V1 arasındaki nüans, mind me/my doing, help sb do/to do) İngiliz ve Amerikan İngilizcesi ya da resmî ve gündelik dil arasında farklılık gösterebilir; sınavlarda resmî yazı dili esas alınmalıdır.

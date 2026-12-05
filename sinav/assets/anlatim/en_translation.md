@@ -22,6 +22,8 @@ Bu soru tipinde aranan şey **kelimesi kelimesine** bir aktarım değil, **anlam
 
 Bu nedenle çeviri sorusu, okuduğunu anlama becerisinin en "mikro" düzeyde sınandığı soru tipidir: Tek bir sözcüğün ya da ekin farkı doğru ile yanlışı ayırır.
 
+**Sınav ipucu:** Çeviri sorusu bir "eşdeğerlik" sorusudur; en güzel Türkçe cümleyi değil, kaynak cümlenin **bütün anlam öğelerini eksiksiz ve fazlasız** taşıyan seçeneği arayın. Kaynakta olmayan tek bir sözcük ("kesinlikle, hemen, yalnızca") bir şıkkı yanlış yapmaya yeter.
+
 ## 2. Temel Strateji: İskelet Yöntemi
 
 Uzun bir cümleyi baştan sona okuyup beş uzun seçenekle tek tek karşılaştırmak hem zaman alır hem de dikkat dağıtır. Bunun yerine cümlenin **iskeletini** çıkarın ve şıkları bu iskelete göre eleyin.
@@ -49,6 +51,8 @@ Cümle kimden ya da neden söz ediyor? İngilizcede özne uzun bir isim öbeği 
 :::dikkat Sık yapılan hata: Tanıdık sözcüklere güvenmek
 Kaynak cümledeki sözcüklerin hepsinin karşılığını içeren seçenek her zaman doğru değildir. "Despite recent advances in medicine, many diseases still cannot be cured." cümlesi için "Tıptaki son gelişmeler sayesinde pek çok hastalık artık tedavi edilebiliyor." seçeneği *tıp, gelişme, hastalık, tedavi* sözcüklerinin hepsini içerir; ama *despite* (rağmen) yerine "sayesinde", *still cannot* (hâlâ edilemiyor) yerine "artık edilebiliyor" diyerek anlamı tamamen tersine çevirir. Sözcük avcılığı yapmak yerine iskeleti karşılaştırın.
 :::
+
+**Sınav ipucu:** İskelet yönteminde ilk iş ana yüklemdir: Seçeneklerdeki ana yüklemleri yan yana koyun; zamanı, kipi ya da olumluluğu farklı olanları bir çırpıda eleyin. Ayrıntı karşılaştırmasını son iki şıkka saklayın.
 
 ## 3. İngilizce ile Türkçe Arasındaki Yapı Farkları
 
@@ -83,6 +87,29 @@ Kaynak cümledeki sözcüklerin hepsinin karşılığını içeren seçenek her 
 ### 3.3. Boş özneli yapılar
 
 *It is estimated that nearly half of the world's population lives in cities.* → *Dünya nüfusunun yaklaşık yarısının şehirlerde yaşadığı tahmin ediliyor.* Burada *it* hiçbir şeyi göstermez; çeviride karşılığı yoktur. *There is/are* yapısı da "vardır/bulunmaktadır" ile verilir.
+
+:::ornek Örnek 1 — İngilizce → Türkçe (iç içe sıfat cümlesi)
+"The volunteers who helped to clean the beach that had been polluted by the oil spill were thanked by the mayor."
+
+Bu cümlenin en doğru Türkçe karşılığı hangisidir?
+
+A) Petrol sızıntısıyla kirlenen sahili temizleyen gönüllüler, belediye başkanına teşekkür etti.
+B) Belediye başkanı, petrol sızıntısıyla kirlenen sahili temizlemeye yardım etmeleri için gönüllülere çağrıda bulundu.
+C) Petrol sızıntısı sahili kirletince gönüllüler temizliğe yardım etti ve belediye başkanı da onlara teşekkür etti.
+D) Petrol sızıntısıyla kirlenmiş olan sahilin temizlenmesine yardım eden gönüllülere belediye başkanı tarafından teşekkür edildi.
+E) Belediye başkanı, petrol sızıntısıyla kirlenen sahillerin gönüllüler tarafından temizlenmesi gerektiğini söyledi.
+---
+İskelet: Ana özne "the volunteers", ana yüklem edilgen "were thanked by the mayor" (belediye başkanı tarafından teşekkür edildi). Özneyi niteleyen iç içe iki sıfat cümlesi Türkçede öznenin **önüne** sıfat-fiil olarak geçer: "sahili temizlemeye yardım eden" (who helped to clean) ve "petrol sızıntısıyla kirlenmiş olan" (that had been polluted by the oil spill). D seçeneği yapıyı ve edilgen çatıyı korur.
+
+- A) Teşekkür eden ile teşekkür edilen yer değiştirmiştir; "helped to" (yardım etmek) anlamı da kaybolmuştur.
+- B) "Çağrıda bulundu" kaynak cümlede yoktur.
+- C) Tek cümlelik yapı ardışık olaylara bölünmüş ve "-ince" ile kaynakta olmayan bir zaman-neden ilişkisi eklenmiştir; anlam yakın olsa da eşdeğerlik bozulmuştur.
+- E) "Gerektiğini söyledi" ve çoğul "sahiller" kaynakla uyuşmaz.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** İngilizcede isimden **sonra** gelen sıfat cümleleri Türkçede ismin **önüne** geçer; uzun bir öznede önce çekirdek ismi (the volunteers) bulun, sonra nitelemeleri içten dışa doğru ekleyin. Edilgen ana yüklemi etken çeviren şıklar rolleri tersine çevirir.
 
 ## 4. Zaman, Kip ve Edilgen Yapıların Türkçe Karşılıkları
 
@@ -131,6 +158,29 @@ Kip, çeldiricilerin en çok oynadığı alanlardan biridir. *may lead to* (yol 
 
 Türkçede "-saydı … -ırdı" yapısı hem Type 2 hem Type 3 için kullanılabildiğinden, TR → EN sorularında zaman zarflarına (*dün, geçen yıl, şimdi*) bakarak doğru türü seçin.
 
+:::ornek Örnek 2 — Anlamca en yakın cümle (kip ve derece)
+"It is highly unlikely that the project will be completed before the deadline."
+
+Bu cümleye anlamca en yakın cümle hangisidir?
+
+A) The project must be completed before the deadline.
+B) The project has probably been completed before the deadline.
+C) It is certain that the project will be completed on time.
+D) The project may well be completed before the deadline.
+E) The project is very unlikely to be finished before the deadline.
+---
+Kaynak cümle, projenin son tarihten önce bitirilmesinin **çok düşük bir olasılık** olduğunu söyler. Aynı anlam "be unlikely to V1" kalıbıyla verilir; "highly" derecesi "very" ile korunur ve edilgen yapı (be finished) sürer. (Projenin son tarihten önce bitirilmesi pek olası değildir.)
+
+- A) *Must* zorunluluk ya da güçlü çıkarım bildirir; olasılık derecesi tersine dönmüştür.
+- B) Present Perfect ve *probably* hem zamanı geçmişe kaydırır hem olasılığı yükseltir.
+- C) Kesinlik bildirir; anlam tamamen terstir.
+- D) *May well* "pekâlâ … olabilir" anlamında **yüksek** olasılık bildirir; kaynakla çelişir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Kip ve olasılık ifadelerinde **derece** basamaklarını koruyun: *certain* (kesin) > *likely / probably* (muhtemelen) > *may / might* (-ebilir) > *unlikely* (pek olası değil) > *can't* (olamaz). Seçenek bu basamakta bir adım kaysa bile yanlıştır.
+
 ## 5. Bağlaçların ve Cümle Bağlayıcıların Çevirisi
 
 | İngilizce | Türkçe | Örnek |
@@ -172,6 +222,29 @@ Türkçede "-saydı … -ırdı" yapısı hem Type 2 hem Type 3 için kullanıla
 "Poor diet results in many health problems." ile "Many health problems result from poor diet." aynı anlamdadır: kötü beslenme neden, sağlık sorunları sonuçtur. Ancak "Poor diet results from many health problems." cümlesi "Kötü beslenme pek çok sağlık sorunundan kaynaklanır." anlamına gelir ve yönü tersine çevirir. Seçeneklerde aynı sözcüklerin farklı bir edat ya da fiille (from/in, cause/be caused by) birleştiğini görünce önce **neyin neden olduğunu** kontrol edin.
 :::
 
+:::ornek Örnek 3 — Türkçe → İngilizce (neden-sonuç fiili)
+"Uzmanlara göre, şehirlerdeki yeşil alanların azalması, yaz aylarında sıcaklıkların artmasına yol açmaktadır."
+
+Bu cümlenin en doğru İngilizce karşılığı hangisidir?
+
+A) According to experts, rising temperatures in summer have reduced the green areas in cities.
+B) Experts say that the green areas in cities should be increased to lower summer temperatures.
+C) According to experts, the decline in urban green areas results from higher temperatures in summer.
+D) Experts believe that summer temperatures in cities have risen despite the increase in green areas.
+E) According to experts, the decrease in green areas in cities leads to higher temperatures in the summer months.
+---
+Neden: yeşil alanların azalması; sonuç: sıcaklıkların artması. "Yol açmak" İngilizcede **neden + leads to + sonuç** sırasıyla verilir. E seçeneği hem neden-sonuç yönünü hem de "uzmanlara göre" (according to experts) ve geniş zaman anlamını korur.
+
+- A) Neden ile sonuç yer değiştirmiştir.
+- B) "Artırılmalı" (should be increased) önerisi kaynakta yoktur.
+- C) *Result from* "-den kaynaklanmak" demektir; "the decline … results from higher temperatures" azalmanın nedenini sıcaklık olarak gösterir, yön terstir.
+- D) "Despite" ile kaynakta olmayan bir zıtlık ve "artış" anlamı eklenmiştir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Neden-sonuç fiillerinde yön tuzağına dikkat edin: *lead to, result in, cause, give rise to* → **neden + fiil + sonuç**; *result from, stem from, arise from, be caused by* → **sonuç + fiil + neden**. Türkçede "yol açmak" ile "-den kaynaklanmak" arasındaki fark tam olarak budur.
+
 ## 6. Miktar, Derece ve Zaman Belirteçleri
 
 Çeldiricilerin en sinsi biçimi, cümlenin tamamını doğru verip yalnızca bir miktar ya da derece ifadesini değiştirmesidir.
@@ -199,6 +272,27 @@ Türkçede "-saydı … -ırdı" yapısı hem Type 2 hem Type 3 için kullanıla
 | slightly | biraz, hafifçe | |
 
 Örnek: *Only a small proportion of the plastic we use is actually recycled.* → *Kullandığımız plastiğin yalnızca küçük bir bölümü gerçekten geri dönüştürülüyor.* "Kullandığımız plastiğin çoğu geri dönüştürülüyor." diyen bir seçenek, öteki sözcükler doğru olsa da miktarı tersine çevirir.
+
+:::ornek Örnek 4 — Hatalı karşılığı bulma (miktar ve derece)
+Aşağıdaki İngilizce ifade–Türkçe karşılık eşleştirmelerinden hangisi **yanlıştır**?
+
+A) at least half of the samples – örneklerin en az yarısı
+B) hardly any evidence – neredeyse hiç kanıt
+C) a small proportion of the budget – bütçenin küçük bir bölümü
+D) few participants – birkaç katılımcı
+E) no longer available – artık mevcut değil
+---
+*Few* (a olmadan) **olumsuz** bir anlam taşır: "çok az, pek az" katılımcı. "Birkaç katılımcı" karşılığı ise olumlu anlamlı *a few participants* içindir. Bu küçük fark çeviri sorularında sıklıkla çeldirici olarak kullanılır.
+
+- A) *At least* "en az" demektir; doğru eşleşmiştir.
+- B) *Hardly any* "neredeyse hiç" anlamındadır; doğrudur.
+- C) *A small proportion of* "küçük bir bölümü" olarak doğru çevrilmiştir.
+- E) *No longer* "artık … değil" anlamındadır; doğrudur.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Doğru gibi görünen iki şık arasında kaldığınızda **miktar ve derece sözcüklerini** tek tek karşılaştırın: *few / a few, little / a little, nearly / more than, at least / at most, slightly / significantly*. Sınav yapıcı, çoğu zaman yalnızca bu tek sözcüğü değiştirir.
 
 ## 7. Akademik Kalıplar ve Deyimsel Yapılar
 
@@ -241,6 +335,8 @@ Aşağıdaki kalıplar YDS ve YÖKDİL metinlerinde sık geçer; birebir çevril
 *fail to do something* "bir şeyi yapmayı başaramamak" ya da kısaca "yapmamak" anlamındadır; içinde *not* olmadığı hâlde **olumsuz** anlam taşır. *The study failed to find any link between the two.* → *Çalışma ikisi arasında herhangi bir bağlantı bulamadı.* Benzer şekilde *lack of, absence of, hardly, rarely, seldom, few, little* sözcükleri de cümleye olumsuz anlam katar. Bu sözcükleri olumlu çeviren seçenekler, olumsuzluğu tersine çevirdiği için yanlıştır.
 :::
 
+**Sınav ipucu:** Akademik kalıpları (*far from, let alone, in terms of, to what extent, it is no coincidence that*) Türkçe karşılıklarıyla birlikte ezberleyin; bu kalıplar sözcük sözcük çevrildiğinde anlamı tamamen değişir.
+
 ## 8. Uzun Cümleyi Parçalama Tekniği
 
 YDS ve YÖKDİL'deki çeviri cümleleri çoğu zaman iki ya da üç yan cümle içerir. Bunları anlamanın en güvenli yolu cümleyi **anlam birimlerine** bölmektir.
@@ -256,6 +352,29 @@ YDS ve YÖKDİL'deki çeviri cümleleri çoğu zaman iki ya da üç yan cümle i
 **Birleştirme:** *Pek çok tür kentsel çevreye uyum sağlamış olsa da araştırmacılar, yeşil alanların hızla yok olmasının, oldukça dayanıklı kabul edilen hayvanları bile sonunda tehdit edebileceği konusunda uyarıyor.*
 
 Bu yöntemi seçeneklerle karşılaştırırken de kullanın: Her anlam birimini ayrı ayrı işaretleyin (*although, warn, rapid loss, may eventually threaten, even, highly resilient*) ve bunlardan birini karşılamayan seçeneği eleyin.
+
+:::ornek Örnek 5 — İngilizce → Türkçe (uzun cümleyi parçalama)
+"Despite having been warned repeatedly about the risks, many farmers in the region continue to use pesticides that have been banned in most European countries."
+
+Bu cümlenin en doğru Türkçe karşılığı hangisidir?
+
+A) Bölgedeki çiftçilerin çoğu, Avrupa ülkelerinin çoğunda yasaklanan tarım ilaçlarının risklerine karşı defalarca uyarıldıktan sonra bunları kullanmayı bıraktı.
+B) Riskler konusunda defalarca uyarılmış olmalarına rağmen bölgedeki pek çok çiftçi, Avrupa ülkelerinin çoğunda yasaklanmış tarım ilaçlarını kullanmaya devam ediyor.
+C) Bölgedeki pek çok çiftçi, Avrupa ülkelerinin tamamında yasak olan tarım ilaçlarını kullandığı için riskler konusunda defalarca uyarılıyor.
+D) Riskler konusunda uyarılmamış olan bölgedeki çiftçiler, Avrupa'da yasaklanmış tarım ilaçlarını hâlâ kullanıyor.
+E) Avrupa ülkelerinin çoğu, risklerine rağmen bölgedeki çiftçilerin bu tarım ilaçlarını kullanmasını yasaklamıştır.
+---
+Cümle üç parçaya ayrılır: (1) zıtlık öbeği "Despite having been warned repeatedly about the risks" → "riskler konusunda defalarca uyarılmış olmalarına rağmen"; (2) ana cümle "many farmers in the region continue to use pesticides" → "bölgedeki pek çok çiftçi tarım ilaçlarını kullanmaya devam ediyor"; (3) sıfat cümlesi "that have been banned in most European countries" → "Avrupa ülkelerinin çoğunda yasaklanmış". B seçeneği üç parçayı da doğru birleştirir.
+
+- A) "Continue to use" (kullanmaya devam etmek) "kullanmayı bıraktı" olarak tersine çevrilmiş; zıtlık ilişkisi de kaybolmuştur.
+- C) Zıtlık bağlacı neden ilişkisine dönüşmüş, "most" (çoğu) "tamamı" olmuştur.
+- D) "Having been warned" olumsuz çevrilmiştir.
+- E) Özne ve yüklem değişmiş, cümle bambaşka bir anlam kazanmıştır.
+
+**Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Uzun cümlede önce bağlaç ve virgüllere göre **parçaları** ayırın, her parçanın Türkçe karşılığını şıklarda ayrı ayrı arayın. Bir parçası eksik, fazla ya da ters olan şıkkı hemen eleyin; çoğu zaman üçüncü parçaya gelmeden tek şık kalır.
 
 ## 9. Türkçeden İngilizceye Çeviri
 
@@ -294,9 +413,11 @@ Türkçe → İngilizce sorularında strateji aynıdır, ama başlangıç noktas
 - Türkçedeki niceleyici doğru aktarılmış mı? (*büyük kısmı* → *most of*, *the majority of*; *bazı* → *some*)
 - Türkçe sıfat-fiil doğru isme bağlanmış mı? (*Kullandığımız plastik* → *the plastic we use*)
 
+**Sınav ipucu:** Türkçeden İngilizceye çeviride en sık tuzaklar edilgen-etken karışıklığı, "-dığı düşünülüyor" yapısının yanlış kurulması ve zaman uyumudur. Önce İngilizce şıklardaki ana yüklemleri Türkçe ana yüklemle karşılaştırın.
+
 ## 10. Çözümlü Örnekler
 
-:::ornek Örnek 1 — İngilizce → Türkçe (bağlaç ve kip)
+:::ornek Örnek 6 — İngilizce → Türkçe (bağlaç ve kip)
 "Although regular exercise is widely recommended, only a small number of adults actually meet the minimum activity levels suggested by health authorities."
 
 A) Düzenli egzersiz yaygın olarak önerildiği için yetişkinlerin büyük çoğunluğu sağlık otoritelerinin önerdiği asgari etkinlik düzeyine ulaşmaktadır.
@@ -316,7 +437,7 @@ E) Düzenli egzersiz yaygın olarak önerilse de yetişkinlerin hiçbiri sağlı
 **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 2 — İngilizce → Türkçe (neden-sonuç yönü)
+:::ornek Örnek 7 — İngilizce → Türkçe (neden-sonuç yönü)
 "Many of the health problems observed in the region are thought to result from contaminated drinking water."
 
 A) Bölgede gözlemlenen sağlık sorunlarının çoğunun kirli içme suyundan kaynaklandığı düşünülmektedir.
@@ -336,7 +457,7 @@ E) Bölgede kirli içme suyu nedeniyle yeni sağlık sorunları ortaya çıkaca�
 **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 3 — İngilizce → Türkçe (kalıp)
+:::ornek Örnek 8 — İngilizce → Türkçe (kalıp)
 "Far from being a modern invention, the idea of recycling materials can be traced back to ancient civilisations."
 
 A) Modern bir buluş olduğu için malzemelerin geri dönüştürülmesi fikri antik uygarlıklarda bilinmiyordu.
@@ -355,7 +476,7 @@ E) Malzemeleri geri dönüştürme fikri modern bir buluştur ve antik uygarlık
 **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 4 — Türkçe → İngilizce (edilgen ve zarf)
+:::ornek Örnek 9 — Türkçe → İngilizce (edilgen ve zarf)
 "Bu yöntemin uzun vadede ne ölçüde etkili olacağı henüz bilinmemektedir."
 
 A) It is not yet known to what extent this method will be effective in the long term.
@@ -375,7 +496,7 @@ E) It is known that this method will never be effective in the long term.
 **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 5 — Türkçe → İngilizce (koşul ve olasılık)
+:::ornek Örnek 10 — Türkçe → İngilizce (koşul ve olasılık)
 "Gerekli önlemler zamanında alınmazsa kıyı bölgelerindeki pek çok yerleşim yeri gelecekte su altında kalabilir."
 
 A) Since the necessary measures were not taken in time, many coastal settlements have been flooded.
@@ -395,7 +516,7 @@ E) The necessary measures are taken in time so that coastal settlements will not
 **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — İngilizce → Türkçe (miktar ve karşılaştırma)
+:::ornek Örnek 11 — İngilizce → Türkçe (miktar ve karşılaştırma)
 "Nearly two thirds of the participants reported that they found the online course more demanding than they had expected."
 
 A) Katılımcıların üçte ikisinden fazlası çevrim içi dersi beklediklerinden daha kolay bulduklarını belirtti.
@@ -414,6 +535,8 @@ E) Katılımcıların yaklaşık üçte ikisi, çevrim içi dersin daha zorlayı
 
 **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Çözümlü örneklerde her yanlış şıkkın **hangi öğeyi** bozduğunu (zaman, kip, miktar, neden-sonuç yönü, özne) not edin; sınavda aynı çeldirici türleri farklı cümlelerle tekrar eder.
 
 ## 11. Özet Tablo
 
@@ -438,6 +561,8 @@ E) Katılımcıların yaklaşık üçte ikisi, çevrim içi dersin daha zorlayı
 - Doğru seçenek kaynakta olan her şeyi söyler, olmayan hiçbir şeyi eklemez.
 :::
 
+**Sınav ipucu:** Özet tabloyu "İngilizce yapı → Türkçe karşılık → sık yapılan hata" düzeninde tekrar edin; tablo, çeviri sorularındaki eleme kontrol listenizdir.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Soru görünümleri
@@ -457,6 +582,8 @@ E) Katılımcıların yaklaşık üçte ikisi, çevrim içi dersin daha zorlayı
 - **Kalıp defteri tutun:** Bu anlatımdaki akademik kalıpları ve karşılaştığınız yenilerini Türkçe karşılıklarıyla birlikte kaydedin; düzenli tekrar edin.
 - **YÖKDİL adayları için:** Kendi alanınızdaki (fen, sağlık, sosyal bilimler) terimleri ve sık kullanılan fiilleri (*indicate, suggest, reveal, demonstrate, attribute, contribute*) ayrıca çalışın.
 - **Dil bilgisiyle bağlantı kurun:** Zamanlar, kipler, edilgen yapı, koşul cümleleri ve sıfat cümleleri, çeviri sorularının dil bilgisi altyapısıdır. Bu konulardaki eksikler doğrudan çeviri yanlışına dönüşür.
+
+**Sınav ipucu:** Çeviri soruları uzun göründüğü için atlanma eğilimindedir; oysa iskelet yöntemiyle çoğu bir dakikadan kısa sürede çözülür. Bu soruları ilk turda mutlaka deneyin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin YDS, YÖKDİL ve e-YDS sınavlarında kullandığı çeviri soru biçimleri, İngilizce ve Türkçenin genel kabul görmüş dil bilgisi kuralları ve çeviri eşdeğerliği ilkeleri esas alınarak özgün olarak hazırlanmıştır. Örnek cümle ve sorular bu anlatım için yazılmıştır; herhangi bir sınavdan ya da yayından alınmamıştır. Bölüm bazında soru sayıları dönemden döneme değişebileceğinden güncel ÖSYM kılavuzunu esas alınız.

@@ -25,6 +25,8 @@ Fransızcada bir fiil, cümlede iki bilgiyi birlikte taşır: **kip** (mode), ya
 
 Fiiller çekim bakımından üç gruba ayrılır: **1. grup** *-er* ile biten düzenli fiiller (*parler*; tek düzensiz *-er* fiili *aller*'dir), **2. grup** çoğulda *-iss-* alan *-ir* fiilleri (*finir → nous finissons*), **3. grup** ise geri kalan bütün düzensiz fiiller (*partir, prendre, faire, voir, pouvoir* vb.). Sınavda en çok 3. grup fiillerin düzensiz kökleri sorulur.
 
+**Sınav ipucu:** Fransızca zaman sorularında üç kararı sırayla verin: **zaman** (şimdi, geçmiş, gelecek), **kip** (indicatif, conditionnel, subjonctif) ve **yardımcı fiil** (avoir / être). Şıklar genellikle bu üç karardan birini bozarak kurulur.
+
 ## 2. Présent (Şimdiki ve Geniş Zaman)
 
 ### En sık kullanılan düzensiz fiiller
@@ -58,6 +60,31 @@ Bunlara ek olarak *pouvoir* (je peux, ils peuvent), *vouloir* (je veux, ils veul
 | être sur le point de + mastar | -mek üzere | *Nous sommes sur le point de partir.* — Çıkmak üzereyiz. |
 
 Bu yapılar geçmişe aktarıldığında yardımcı fiil **imparfait**'e çekilir: *Le train venait de partir quand je suis arrivé.* (Vardığımda tren daha yeni kalkmıştı.) *J'allais sortir quand il a téléphoné.* (Tam çıkacaktım ki telefon etti.)
+
+:::ornek Örnek 1 — Diyalog tamamlama (passé récent)
+**Camille :** Tu m'attends depuis longtemps ? Je suis désolée, il y avait des embouteillages.
+
+**Julien :** Non, ne t'inquiète pas. Je ---- arriver, moi aussi.
+
+**Camille :** Tant mieux ! On y va ?
+
+A) vais
+B) suis en train d'
+C) suis sur le point d'
+D) viens d'
+E) venais d'
+---
+Camille uzun süredir bekleyip beklemediğini soruyor; Julien de **az önce, daha yeni** geldiğini söyleyerek onu rahatlatıyor. "Az önce -di" anlamı *venir de + mastar* (passé récent) yapısıyla verilir ve konuşma anına bağlı olduğu için *venir* présent'te çekilir: "Je **viens d'**arriver." (Ben de daha yeni geldim.)
+
+- A) *Aller + mastar* yakın geleceği bildirir (geleceğim); Julien zaten oradadır.
+- B) *Être en train de* süren bir eylemi anlatır (şu anda gelmekteyim); bağlama uymaz.
+- C) *Être sur le point de* "-mek üzere" demektir; henüz gelmediğini ima eder.
+- E) *Venais de* imparfait'tir ve geçmişteki bir başka ana göre "daha yeni" anlamı verir; şimdiki konuşma anıyla uyumsuzdur.
+
+**Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** *Depuis + süre* ile Türkçedeki "-dır, -den beri" anlamı Fransızcada **présent** ile verilir (*J'habite ici depuis cinq ans*); passé composé seçen şıklar genellikle çeldiricidir. *Venir de* (az önce) ve *aller* (yakında) yapılarında çekimin yalnızca yardımcı fiilde yapıldığını unutmayın.
 
 ## 3. Passé Composé
 
@@ -99,6 +126,8 @@ Bu fiiller **nesnesiz** kullanıldığında *être*, bir **doğrudan nesne** ald
 Ayrıca *passer un examen* "sınava **girmek**" demektir; "sınavı geçmek" *réussir un examen* ile anlatılır. Bu fark çeviri sorularında sık kullanılan bir tuzaktır.
 :::
 
+**Sınav ipucu:** Hareket ve durum değişikliği bildiren fiiller (*aller, venir, arriver, partir, naître, mourir, rester* ve türevleri) ile dönüşlü fiiller *être* alır; *être* ile participe passé özneye uyar. *Sortir, monter, rentrer* nesne alırsa *avoir* ile çekilir.
+
 ## 4. Imparfait ve Passé Composé ile Karşılaştırılması
 
 ### Çekim
@@ -126,6 +155,8 @@ Bazı fiiller iki zamanda farklı çevrilir; çeviri sorularında bu fark belirl
 - *Je connaissais Marie.* (Marie'yi tanıyordum.) — *J'ai connu Marie à Lyon.* (Marie'yle Lyon'da tanıştım.)
 - *Il pouvait partir.* (Gidebilirdi / gitme imkânı vardı.) — *Il a pu partir.* (Gidebildi / gitmeyi başardı.)
 - *Elle devait venir.* (Gelecekti / gelmesi gerekiyordu.) — *Elle a dû partir.* (Gitmek zorunda kaldı / gitmiş olmalı.)
+
+**Sınav ipucu:** Imparfait arka planı, alışkanlığı ve süren durumu; passé composé ise o arka plan üzerinde gerçekleşen tamamlanmış olayı anlatır. Cümlede *quand soudain, tout à coup* gibi ifadeler gördüğünüzde olayın passé composé ile geleceğini bekleyin.
 
 ## 5. Plus-que-parfait, Passé Simple ve Passé Antérieur
 
@@ -159,6 +190,8 @@ Bazı biçimler başka zamanlarla aynıdır ve bağlamdan ayırt edilir: *il fin
 ### Passé antérieur
 
 Edebî dilde, passé simple'daki bir olaydan hemen önce olmuş olayı anlatır; çoğunlukla *quand, lorsque, dès que, après que, à peine … que* ile kullanılır: *Dès qu'il eut fini son discours, il quitta la salle.* (Konuşmasını bitirir bitirmez salonu terk etti.) Yapısı: avoir/être (passé simple) + participe passé.
+
+**Sınav ipucu:** Passé simple yalnızca yazı dilinde, özellikle edebî ve tarihsel metinlerde karşınıza çıkar; sınavda genellikle çekim üretmeniz değil, **tanıyıp anlamlandırmanız** beklenir. *Il fut, ils eurent, elle vint* gibi düzensiz biçimleri tanıyın.
 
 ## 6. Gelecek Zamanlar: Futur Simple ve Futur Antérieur
 
@@ -195,6 +228,8 @@ Gelecekteki bir andan **önce tamamlanmış olacak** eylemi anlatır. Yapısı: 
 
 Futur antérieur ayrıca geçmişe dair **tahmin** bildirebilir: *Il n'est pas encore là ; il aura manqué son train.* (Henüz gelmedi; trenini kaçırmış olmalı.)
 
+**Sınav ipucu:** *Quand, lorsque, dès que, aussitôt que* bağlaçlarından sonra gelecek anlam varsa Fransızcada da **futur** kullanılır (İngilizceden farklı olarak). Bir eylem diğerinden önce tamamlanacaksa *futur antérieur* seçin.
+
 ## 7. Conditionnel: Présent ve Passé
 
 ### Çekim
@@ -225,6 +260,8 @@ Conditionnel passé ise **gerçekleşmemiş geçmiş**, **pişmanlık** ve **sit
 :::bilgi Biliyor muydunuz?
 Fransız basınında kullanılan "conditionnel journalistique", haberin henüz doğrulanmadığını gösterir ve gazetecinin bilginin doğruluğunu üstlenmediğini belirtir. Türkçede bu anlam "-dığı bildiriliyor, -dığı sanılıyor, -mış" gibi yapılarla verilir. YDS çeviri sorularında bu cümleyi kesin bir bilgi gibi ("yangına kısa devre yol açtı") çeviren şık, anlamın bir öğesini kaybettiği için yanlıştır.
 :::
+
+**Sınav ipucu:** Conditionnel yalnızca şart cümlesinde değil, kibar rica (*Je voudrais…*), tavsiye (*Tu devrais…*) ve doğrulanmamış haber (*conditionnel journalistique*) için de kullanılır. Çeviri sorularında bu son kullanım "-dığı bildiriliyor, iddia ediliyor" olarak karşılanır.
 
 ## 8. Si'li Şart Cümleleri
 
@@ -263,6 +300,8 @@ Ancak **si** "-ıp -madığını" anlamında **dolaylı soru** bağlacı olduğu
 - **à moins que (ne) + subjonctif:** "-medikçe, -mezse": *Nous sortirons, à moins qu'il (ne) pleuve.* (Yağmur yağmazsa dışarı çıkacağız.)
 - **même si + indicatif:** "-se bile": *Même s'il pleut, nous sortirons.* (Yağmur yağsa bile çıkacağız.)
 - **sans + isim/mastar** ve **avec + isim** varsayım kurabilir: *Sans ton aide, je n'aurais pas réussi.* (Senin yardımın olmasaydı başaramazdım.)
+
+**Sınav ipucu:** *Si*'den sonra **asla** futur ya da conditionnel gelmez: *si + présent → futur*, *si + imparfait → conditionnel présent*, *si + plus-que-parfait → conditionnel passé*. Karma şart cümlesinde iki yarının zamanını ayrı ayrı belirleyin.
 
 ## 9. Subjonctif
 
@@ -339,6 +378,8 @@ Ana cümle ile yan cümlenin öznesi aynıysa subjonctif yerine **mastar** kulla
 *espérer* (ummak) anlamca istek bildirdiği hâlde Fransızcada **indicatif** ister: *J'espère que tu réussiras.* (Başaracağını umuyorum.) *J'espère que tu réussisses* yanlıştır. Benzer biçimde *il est probable que* (muhtemeldir) indicatif, *il est possible que* (mümkündür) subjonctif alır: *Il est probable qu'il viendra.* — *Il est possible qu'il vienne.* Olumlu *je pense que* indicatif, olumsuz *je ne pense pas que* subjonctif ister.
 :::
 
+**Sınav ipucu:** Subjonctif sorusunda ana cümledeki **tetikleyiciyi** bulun: istek, duygu, gereklilik, şüphe ya da *bien que, pour que, avant que, à condition que* gibi bağlaçlar. *Après que, parce que, pendant que* ise indicatif alır; özneler aynıysa subjonctif yerine mastar kullanılır.
+
 ## 10. Emir Kipi (Impératif)
 
 Emir kipi yalnızca üç kişide kullanılır (*tu, nous, vous*) ve özne zamiri almaz. Biçimler çoğunlukla présent'ten alınır:
@@ -358,6 +399,8 @@ Düzensiz emir biçimleri:
 *Veuillez agréer, Madame, Monsieur, mes salutations distinguées* gibi resmî yazışma kalıplarında *veuillez* "lütfen" anlamında kullanılır.
 
 **Dönüşlü fiillerde** olumlu emirde zamir fiilden sonra gelir ve *te* yerine *toi* kullanılır: *Lève-toi ! Dépêchez-vous !* Olumsuz emirde zamir fiilden önce, normal yerindedir: *Ne te lève pas ! Ne vous dépêchez pas !*
+
+**Sınav ipucu:** Emir kipinde *-er* fiillerinin *tu* biçimi *-s* almaz (*Parle !*), ancak *y* ve *en*'den önce geri gelir (*Vas-y !*). Olumlu emirde zamirler fiilden sonra, olumsuz emirde fiilden önce gelir.
 
 ## 11. Edilgen Çatı (Voix Passive)
 
@@ -383,6 +426,8 @@ Fransızca, İngilizceye göre edilgeni daha az kullanır. Aynı anlam şu yapı
 - **Dönüşlü edilgen (se + fiil):** Genel geçer durumlar için: *Le français se parle au Québec.* (Québec'te Fransızca konuşulur.) *Ce livre se vend bien.* (Bu kitap iyi satılıyor.)
 - **se faire + mastar:** Öznenin başına gelen olay: *Il s'est fait voler son portefeuille.* (Cüzdanı çalındı.) *Elle s'est fait opérer.* (Ameliyat oldu.)
 
+**Sınav ipucu:** Edilgen çatıda zaman *être* ile verilir ve participe passé özneyle uyum yapar (*La lettre a été écrite*). Fransızcada edilgen yerine sıklıkla *on* + etken fiil ya da dönüşlü yapı (*Ça se vend bien*) tercih edilir.
+
 ## 12. Kişisiz Biçimler: Participe Présent, Gérondif, Infinitif Passé
 
 ### Participe présent ve gérondif
@@ -407,6 +452,27 @@ Participe présent tek başına (en olmadan) yazı dilinde neden ya da ilgi cüm
 - *Il a été puni pour avoir menti.* (Yalan söylediği için cezalandırıldı.)
 - *Je suis heureux de vous avoir rencontré.* (Sizinle tanışmış olmaktan mutluyum.)
 
+:::ornek Örnek 2 — Hatalı cümleyi bulma (infinitif passé ve gérondif)
+Aşağıdaki cümlelerden hangisi dil bilgisi bakımından **hatalıdır**?
+
+A) En sortant du musée, nous avons croisé un ancien professeur.
+B) Après avoir lu le rapport, la directrice a convoqué une réunion.
+C) Il a réussi son examen en travaillant tous les soirs.
+D) Elle a été félicitée pour avoir terminé le projet à temps.
+E) Après avoir arrivé à Paris, ils ont cherché un hôtel.
+---
+*Après*'den sonra gelen **infinitif passé**, ana fiilin passé composé'de aldığı yardımcı fiille kurulur. *Arriver* hareket fiilidir ve *être* alır; ayrıca özne çoğul ve eril olduğu için participe passé uyum yapar. Doğrusu: "Après **être arrivés** à Paris, ils ont cherché un hôtel." (Paris'e vardıktan sonra bir otel aradılar.)
+
+- A) *Gérondif* (en sortant) ana eylemle eş zamanlı eylemi bildirir; doğrudur.
+- B) *Lire* *avoir* alır; *après avoir lu* doğrudur.
+- C) *Gérondif* burada yöntem/araç bildirir (her akşam çalışarak); doğrudur.
+- D) *Pour* + infinitif passé neden bildirir (projeyi zamanında bitirdiği için); doğrudur.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Infinitif passé'de yardımcı fiil seçimi passé composé ile aynıdır (*après être parti*, *après avoir mangé*); *être* ile kurulan biçimde participe passé özneye uyar. *Gérondif* (*en + participe présent*) her zaman ana cümlenin öznesine aittir.
+
 ## 13. Zamanların Uyumu ve Dolaylı Anlatım
 
 Bir söz, *dire, expliquer, annoncer, répondre, affirmer* gibi bir fiille aktarıldığında ve bu fiil **geçmiş zamandaysa**, aktarılan cümlenin zamanı geriye kayar:
@@ -427,6 +493,8 @@ Zaman ve yer zarfları da değişir: *aujourd'hui → ce jour-là, demain → le
 
 Aktaran fiil présent ya da futur'daysa zaman değişmez: *Il dit qu'il est fatigué.* Dolaylı sorularda kullanılan bağlaçlar (*si, ce que, ce qui, où, quand*) "Bağlaçlar, ilgi zamirleri, kelime ve çeviri" konusunda ayrıntılı işlenir.
 
+**Sınav ipucu:** Dolaylı anlatımda ana fiil geçmişteyse zamanlar kayar: présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel présent. Zaman ve yer ifadeleri de değişir (*demain → le lendemain, hier → la veille*).
+
 ## 14. Zarflar ve Fiillerle Karşılaştırma
 
 Fiili niteleyen sözcük **zarftır**; bu yüzden fiillerle yapılan karşılaştırmada sıfat değil zarf kullanılır. Zarfların çoğu, sıfatın dişil biçimine **-ment** eklenerek yapılır: *lent → lentement, heureux → heureusement*; *-ant / -ent* ile bitenler *-amment / -emment* olur: *courant → couramment, évident → évidemment*.
@@ -437,9 +505,11 @@ Fiili niteleyen sözcük **zarftır**; bu yüzden fiillerle yapılan karşılaş
 
 Sıfat-zarf ayrımı (*meilleur / mieux*) ve diğer karşılaştırma yapıları "Artikeller, edatlar ve zamirler" konusunda ayrıntılı olarak ele alınır.
 
+**Sınav ipucu:** Zarfların yeri sınavda sık sorulur: Birleşik zamanlarda kısa zarflar (*bien, déjà, toujours, souvent*) yardımcı fiil ile participe passé arasına girer (*Il a bien travaillé*).
+
 ## 15. Çözümlü Örnekler
 
-:::ornek Örnek 1 — Passé composé ve imparfait
+:::ornek Örnek 3 — Passé composé ve imparfait
 Les enfants ---- tranquillement dans le jardin quand soudain il ---- à pleuvoir très fort.
 
 A) jouaient / a commencé
@@ -451,7 +521,7 @@ E) joueront / commencera
 Birinci boşluk, geçmişte süren bir **arka plan** durumunu anlatır (*tranquillement* — sakin sakin oynuyorlardı); bu, imparfait ile verilir. İkinci boşluk *soudain* (birden) ile bu süreci **kesen**, tamamlanmış bir olaydır; passé composé gerekir: "Çocuklar bahçede sakin sakin oynuyordu ki birden çok şiddetli yağmur yağmaya başladı." B zamanları ters kullanmıştır. C ikinci olayı da arka plan gibi göstermiş, *soudain* ile çelişmiştir. D'de iki olay da tamamlanmış ardışık olaylar gibi sunulmuş, *quand* ile kurulan "süreç–kesinti" ilişkisi kaybolmuştur. E geleceğe taşımıştır. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 2 — Yardımcı fiil seçimi ve uyum
+:::ornek Örnek 4 — Yardımcı fiil seçimi ve uyum
 Hier soir, ma sœur ---- très tard du travail, mais elle ---- quand même les poubelles avant de se coucher.
 
 A) est rentrée / a sorti
@@ -463,7 +533,7 @@ E) est rentré / a sorti
 *rentrer* burada nesnesizdir ("eve dönmek") ve **être** ile çekilir; özne dişil tekil olduğu için *est rentrée* olur. *sortir* ise doğrudan nesne almıştır (*les poubelles* — çöpleri) ve bu anlamda ("dışarı çıkarmak") **avoir** ile çekilir; avoir ile özne uyumu yapılmaz ve nesne fiilden sonra geldiği için participe değişmez: *a sorti*. "Dün akşam kız kardeşim işten çok geç döndü ama yine de yatmadan önce çöpleri dışarı çıkardı." B yardımcı fiilleri ters seçmiştir. C ikinci fiilde nesneyi yok saymıştır. D avoir ile yanlış uyum yapmıştır. E'de özne uyumu (*rentrée*) eksiktir. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 3 — Karma şart cümlesi
+:::ornek Örnek 5 — Karma şart cümlesi
 Si nous ---- la réservation plus tôt, nous ---- maintenant de meilleures places dans la salle.
 
 A) avions fait / aurions
@@ -475,7 +545,7 @@ E) avons fait / aurions
 Rezervasyon **geçmişte** yapılmadı; sonucu ise **şimdi** (*maintenant*) yaşanıyor. Bu, karma şart cümlesidir: geçmişe dair koşul **si + plus-que-parfait**, şimdiki sonuç **conditionnel présent**: "Rezervasyonu daha erken yapsaydık şimdi salonda daha iyi yerlerimiz olurdu." B'de gerçek dışı şartla futur birleştirilmiştir. C'de koşul şimdiki zamana, sonuç geçmişe taşınmış, *maintenant* ile çelişmiştir. D'de si'den sonra conditionnel kullanılmıştır; bu her durumda yanlıştır. E'de si'den sonra passé composé ile conditionnel uyumsuzdur. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 4 — Subjonctif mi, indicatif mi?
+:::ornek Örnek 6 — Subjonctif mi, indicatif mi?
 Aşağıdaki cümlelerin hangisinde parantez içindeki fiil **subjonctif** ile çekilmez?
 
 A) Il est indispensable que vous ---- (être) présents à la réunion.
@@ -487,7 +557,7 @@ E) Nous attendrons ici jusqu'à ce que le directeur ---- (revenir).
 A'da gereklilik bildiren *il est indispensable que* (soyez), B'de taviz bağlacı *bien que* (fasse), D'de olumsuz düşünce fiili *je ne crois pas que* (sache), E'de *jusqu'à ce que* (revienne) subjonctif ister. C'deki *espérer que* ise anlamca bir dilek bildirse de Fransızcada **indicatif** alır: *J'espère que vous pourrez venir à notre mariage.* (Düğünümüze gelebileceğinizi umuyorum.) **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 5 — Zaman bağlacından sonra futur antérieur
+:::ornek Örnek 7 — Zaman bağlacından sonra futur antérieur
 Dès que vous ---- vos résultats, nous vous ---- pour fixer un rendez-vous.
 
 A) aurez reçu / contacterons
@@ -499,7 +569,7 @@ E) ayez reçu / contactions
 Ana cümle geleceğe aittir: "sizinle iletişime geçeceğiz" → futur simple *contacterons*. *Dès que* bir zaman bağlacıdır ve gelecekteki bir olaydan **önce tamamlanmış olacak** eylemi anlatırken **futur antérieur** alır: "Sonuçlarınızı alır almaz randevu belirlemek için sizinle iletişime geçeceğiz." B ve D zaman bağlacından sonra conditionnel ve imparfait kullanmıştır. C'de ana cümle gereksiz biçimde conditionnel'dedir; ortada bir varsayım yoktur. E'de *dès que* subjonctif istemez. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 6 — Edilgen çatı
+:::ornek Örnek 8 — Edilgen çatı
 Ce roman, traduit aujourd'hui dans plusieurs langues, ---- par une jeune autrice il y a une dizaine d'années.
 
 A) a été écrit
@@ -511,7 +581,7 @@ E) sera écrit
 Özne *ce roman* eylemi yapan değil, eylemden etkilenendir; eylemi yapan *par une jeune autrice* ile verilmiştir. Bu yüzden **edilgen** çatı gerekir. *il y a une dizaine d'années* (yaklaşık on yıl önce) geçmişte tamamlanmış bir olayı gösterir: **a été écrit** (passé composé edilgen). "Bugün birçok dile çevrilmiş olan bu roman, yaklaşık on yıl önce genç bir kadın yazar tarafından yazıldı." B Fransızcada bulunmayan bir yapıdır. C ve D etken çatıdır; D ayrıca eril özneyle yanlış uyum yapmıştır. E geleceğe aittir ve *il y a* ile çelişir. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 7 — Dolaylı anlatım
+:::ornek Örnek 9 — Dolaylı anlatım
 « Je terminerai ce rapport demain », a affirmé le directeur.
 
 Bu cümlenin dolaylı anlatımı hangisidir?
@@ -525,7 +595,7 @@ E) Le directeur a affirmé de terminer ce rapport le lendemain.
 Aktaran fiil (*a affirmé*) geçmiş zamanda olduğu için futur simple **conditionnel présent**'e (*terminerait*), *demain* de **le lendemain**'e dönüşür: "Müdür raporu ertesi gün bitireceğini söyledi." A zaman ve zarf uyumunu yapmamıştır. C eylemi geçmişe (*la veille* — bir gün önce) taşımıştır. D plus-que-parfait ile bitmiş bir olay anlatmış, *le lendemain* ile çelişmiştir. E'deki *de* + mastar yapısı yalnızca emir cümlelerinin aktarımında kullanılır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Fransızca–Türkçe çeviri (conditionnel journalistique)
+:::ornek Örnek 10 — Fransızca–Türkçe çeviri (conditionnel journalistique)
 « Selon les premières estimations, la tempête aurait causé d'importants dégâts dans plusieurs villages de la région. »
 
 Bu cümlenin en uygun Türkçe karşılığı hangisidir?
@@ -539,7 +609,7 @@ E) Fırtına bölgedeki birçok köyde ciddi hasara yol açsaydı ilk tahminler 
 *aurait causé* conditionnel passé'dir; ancak burada varsayım değil, **doğrulanmamış bilgi** bildirir (basın dilindeki conditionnel): "yol açtığı sanılıyor / bildiriliyor". *selon les premières estimations* "ilk tahminlere göre", *d'importants dégâts* "ciddi hasar", *plusieurs villages* "birçok köy" demektir. A olayı geleceğe dair bir olasılık gibi sunmuştur. C anlamı olumsuza çevirmiştir. D kaynakta olmayan bir karşılaştırma eklemiştir. E cümleyi gerçek dışı şarta dönüştürmüştür. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 9 — Türkçe–Fransızca çeviri
+:::ornek Örnek 11 — Türkçe–Fransızca çeviri
 „Bana daha önce haber verseydin seni havaalanından almaya gelirdim.“
 
 Bu cümlenin en uygun Fransızca karşılığı hangisidir?
@@ -552,6 +622,8 @@ E) Bien que tu m'aies prévenu plus tôt, je ne suis pas venu te chercher à l'a
 ---
 Türkçe cümle **geçmişe dair gerçek dışı** bir şart bildirir (haber verilmedi, gelinmedi): **si + plus-que-parfait** ve **conditionnel passé**. *venir* être ile çekildiği için *je serais venu* doğrudur. A bu yapıyı eksiksiz kurar. B şimdiki/geleceğe dair varsayım (2. tip) kurmuştur. C *venir*'i yanlış yardımcı fiille (*avoir*) çekmiştir. D'de si'den sonra conditionnel kullanılmıştır. E ise anlamı taviz bağlacıyla tamamen değiştirmiştir. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Çözümlü örneklerin her birinde doğru şıkkı veren **ipucu kelimeyi** (quand soudain, dès que, si, bien que, après) işaretleyin; Fransızca zaman sorularının çoğu bu ipucu kelimeleriyle çözülür.
 
 ## 16. Özet Tablo
 
@@ -587,6 +659,8 @@ Türkçe cümle **geçmişe dair gerçek dışı** bir şart bildirir (haber ver
 - **Futur ile conditionnel** tek harf farkıyla ayrılır: *-rai* (-ecek), *-rais* (-ırdı).
 :::
 
+**Sınav ipucu:** Özet tabloyu "Türkçe karşılık" sütunuyla birlikte tekrar edin; çeviri sorularında doğru zamanı seçmek, her Fransızca zamanın Türkçede hangi ekle karşılandığını bilmeye bağlıdır.
+
 ## 17. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -603,6 +677,8 @@ Türkçe cümle **geçmişe dair gerçek dışı** bir şart bildirir (haber ver
 - Düzensiz fiilleri **bir tablo hâlinde** (mastar – présent *je/nous/ils* – participe passé – futur kökü – subjonctif) çalışın; tek bir fiilin bütün biçimlerini birlikte görmek ezberi kolaylaştırır.
 - Her gün kısa bir Fransızca haber metni okuyup içindeki conditionnel ve subjonctif biçimlerini işaretleyin ve neden kullanıldıklarını açıklayın.
 - Uygulamadaki hap bilgi kartlarıyla şart tipleri, être ile çekilen fiiller ve subjonctif tetikleyicilerini aralıklı tekrar edin.
+
+**Sınav ipucu:** Sınavda çekim sorularında emin olamadığınızda önce yardımcı fiil ve uyum bakımından imkânsız şıkları eleyin, ardından zaman ipucuna göre karar verin; düzensiz fiillerin participe passé biçimlerini ayrıca liste hâlinde tekrar edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, ÖSYM'nin YDS ve YÖKDİL Fransızca dil testlerinde ölçülen dil bilgisi, kelime, çeviri ve okuma becerileri ile Avrupa Dilleri Ortak Başvuru Metni'nin (CECR) orta ve ileri düzey (B1–C1) dil bilgisi kapsamı esas alınarak, Fransız dil bilgisinin genel kabul görmüş kuralları doğrultusunda özgün olarak hazırlanmıştır. Bazı kullanımlarda (ör. *après que*'den sonra konuşma dilinde subjonctif kullanılması, *payer* fiilinin futur'da iki yazımı, *ne explétif*'in isteğe bağlı olması) konuşma dili ile özenli yazı dili arasında ya da kaynaklar arasında farklılık bulunur; sınavda özenli yazı dili normu esas alınır. Örnek sorular özgündür.

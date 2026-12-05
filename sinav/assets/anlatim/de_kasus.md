@@ -37,6 +37,8 @@ Artikeller ve artikel gibi davranan sözcükler iki büyük gruba ayrılır. Bu 
 - **der-sözcükleri:** belirli artikel *der/die/das* ile aynı biçimde çekilenler: *dieser* (bu), *jener* (şu), *jeder* (her), *welcher* (hangi), *mancher* (bazı), *solcher* (böyle), *alle* (bütün, çoğul).
 - **ein-sözcükleri:** belirsiz artikel *ein* gibi çekilenler: olumsuz artikel *kein* ve iyelik sözcükleri *mein, dein, sein, ihr, unser, euer, Ihr*.
 
+**Sınav ipucu:** Almanca hâl sorularında önce boşluktan sonraki ismin **cinsiyetini ve sayısını**, sonra boşluğu yöneten öğeyi (fiil, edat, sıfat) belirleyin. Cinsiyet bilinmeden doğru artikel seçilemez; bu yüzden isimleri her zaman artikeliyle birlikte ezberleyin.
+
 ## 2. Dört Hâl ve İşlevleri
 
 Her hâlin cümlede temel bir görevi ve onu bulmaya yarayan bir soru sözcüğü vardır. Türkçe karşılıklar yaklaşık olarak düşünülmelidir; çünkü Almancadaki hâl seçimini çoğu zaman fiil ya da edat belirler, Türkçe çeviri değil.
@@ -61,6 +63,27 @@ Baba, komşunun bisikletini oğluna veriyor.
 ### Yüklem ismi Nominativ'dir
 
 *sein* (olmak), *werden* (olmak, dönüşmek) ve *bleiben* (kalmak) fiillerinden sonra gelen isim nesne değil, öznenin ne olduğunu anlatan **yüklem ismidir** ve Nominativ'de durur: *Er ist ein guter Arzt.* (O iyi bir doktordur.) / *Sie wird eine bekannte Sängerin.* (O ünlü bir şarkıcı oluyor.) Burada *einen guten Arzt* demek sık yapılan bir hatadır.
+
+:::ornek Örnek 1 — Hatalı cümleyi bulma (yüklem ismi)
+Aşağıdaki cümlelerden hangisi dil bilgisi bakımından **hatalıdır**?
+
+A) Ich kenne den neuen Kollegen noch nicht.
+B) Der Lehrer gibt dem Schüler das Heft zurück.
+C) Wir besuchen am Wochenende unsere Großeltern.
+D) Mein Vater wird nächstes Jahr Rentner.
+E) Das ist einen guten Freund von mir.
+---
+*Sein, werden, bleiben* fiilleri nesne almaz; ardından gelen isim **yüklem ismidir** ve öznenin kendisiyle aynı hâlde, yani **Nominativ**'de olur. Doğrusu: "Das ist **ein guter Freund** von mir." (Bu benim iyi bir arkadaşım.)
+
+- A) *Kennen* Akkusativ ister; *Kollege* zayıf eril bir isim olduğu için *den neuen Kollegen* doğrudur.
+- B) *Geben* iki nesne alır: kişi Dativ (*dem Schüler*), şey Akkusativ (*das Heft*).
+- C) *Besuchen* Akkusativ ister; çoğul *unsere Großeltern* doğrudur.
+- D) *Werden* yüklem ismi alır; meslek adı artikelsiz ve Nominativ'dedir.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Hâli belirlemek için öğenin cümledeki **görevini** sorun: Kim/ne yapıyor? → Nominativ; neyi/kimi? → Akkusativ; kime? → Dativ; kimin? → Genitiv. *Sein, werden, bleiben*'den sonra gelen isim Türkçede nesne gibi görünse de Nominativ'dir.
 
 ## 3. Artikel, İyelik Sözcükleri ve Zamir Çekimleri
 
@@ -123,6 +146,8 @@ Dikkat edilecek nokta: ein-sözcükleri **eril Nominativ ile nötr Nominativ/Akk
 
 *Wie geht es Ihnen?* (Nasılsınız?), *Mir ist kalt.* (Üşüyorum.), *Es tut mir leid.* (Üzgünüm.), *Das gefällt ihm.* (Bu onun hoşuna gidiyor.) gibi kalıplarda kişi **Dativ**'dedir. Türkçede "ben üşüyorum" dediğimiz için *Ich bin kalt* demek, Almancada "Ben soğuk bir insanım" anlamına gelen bambaşka bir cümle kurar.
 
+**Sınav ipucu:** Çekim tablolarında en çok karıştırılan biçimler **den** (eril Akkusativ ve çoğul Dativ) ile **dem** (eril/nötr Dativ), **der** (eril Nominativ, dişil Dativ/Genitiv ve çoğul Genitiv) biçimleridir. Şıklarda aynı artikel birden fazla görev üstleniyorsa ismin cinsiyet ve sayısını tekrar kontrol edin.
+
 ## 4. İsim Çekimi: İsmin Kendisi Ne Zaman Ek Alır?
 
 Almancada artikel çekimi yükün çoğunu taşısa da ismin kendisinin ek aldığı üç önemli durum vardır.
@@ -162,6 +187,8 @@ n-Deklination'a giren isimleri tanımanın yolları:
 :::dikkat Sık yapılan hata: n-Deklination'ı unutmak
 *Ich kenne den Student.* cümlesi yanlıştır; doğrusu *Ich kenne den Studenten.* Boşlukta artikel değil de ismin kendisi soruluyorsa (seçeneklerde *Student / Studenten / Students*), önce ismin n-Deklination'a girip girmediğini kontrol edin. n-Deklination isimleri **hiçbir zaman -s almaz**: *des Students* biçimi Almancada yoktur. Öte yandan bu isimleri Nominativ'de de -n ile kullanmak (*der Studenten kommt*) aynı derecede yanlıştır.
 :::
+
+**Sınav ipucu:** Dativ çoğulda ismin sonuna *-n* eklendiğini (*den Kindern*), Genitiv tekilde eril ve nötr isimlerin *-s / -es* aldığını, zayıf eril isimlerin ise Nominativ dışındaki her hâlde *-(e)n* aldığını (*dem Studenten, den Kollegen*) unutmayın.
 
 ## 5. Fiillerin İstediği Hâller
 
@@ -209,6 +236,29 @@ Sınırlı sayıdadır ama sınavda en çok bunlar sorulur:
 ### Genitiv isteyen fiiller
 
 Günlük dilde çok azdır; akademik ve resmî metinlerde görülür: *gedenken* (anmak: *Wir gedenken der Opfer.*), *bedürfen* (gerektirmek: *Das bedarf einer Erklärung.*), *sich bedienen* (kullanmak), *beschuldigen* (kişi Akk + suç Gen: *Man beschuldigt ihn des Diebstahls.* Onu hırsızlıkla suçluyorlar.). YDS okuma metinlerinde tanımak yeterlidir.
+
+:::ornek Örnek 2 — Türkçeden Almancaya çeviri (Dativ fiilleri)
+"Dün komşumuza taşınmada yardım ettik; o da bize çok teşekkür etti."
+
+Bu cümlenin en doğru Almanca karşılığı hangisidir?
+
+A) Gestern haben wir unseren Nachbarn beim Umzug geholfen, und er hat uns sehr gedankt.
+B) Gestern haben wir unserem Nachbarn beim Umzug geholfen, und er hat uns herzlich gedankt.
+C) Gestern haben wir unserem Nachbar beim Umzug geholfen, und er hat unser sehr gedankt.
+D) Gestern hat unser Nachbar uns beim Umzug geholfen, und wir haben ihm herzlich gedankt.
+E) Gestern helfen wir unserem Nachbarn beim Umzug, und er dankt uns herzlich.
+---
+*Helfen* ve *danken* **Dativ** isteyen fiillerdir. *Nachbar* zayıf eril (n-Deklination) bir isimdir; Dativ tekilde *unserem Nachbarn* biçimini alır. *Danken* de Dativ ister: *uns*. Perfekt (*haben … geholfen / gedankt*) Türkçedeki "-di" geçmişini karşılar.
+
+- A) *Unseren Nachbarn* ya tekil Akkusativ'dir (*helfen* Akkusativ almaz) ya da çoğul Dativ'dir (komşularımıza); her iki okumada da Türkçedeki tekil "komşumuza" karşılanmaz.
+- C) *Nachbar* n-Deklination'a girdiği için Dativ'de *-n* almalıdır; *unser* ise Genitiv zamirdir, Dativ'de *uns* olmalıdır.
+- D) Roller değişmiştir: Yardım eden komşu, teşekkür eden "biz" olmuştur.
+- E) Fiiller Präsens'tedir; "dün" ve geçmiş anlamı korunmamıştır.
+
+**Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** *Helfen, danken, gefallen, gehören, gratulieren, antworten, folgen, vertrauen* gibi sık Dativ fiillerini Türkçedeki hâl ekine güvenmeden ezberleyin; Türkçede "-i" hâli alan bazı fiiller (*jemandem folgen* = birini izlemek) Almancada Dativ ister.
 
 ## 6. Edatlar ve İstedikleri Hâller
 
@@ -330,6 +380,8 @@ Türkçede tek bir "-e" hâli ile söylenen "gitmek" ifadesi Almancada hedefin t
 
 Yıl sayıları Almancada genellikle edatsız kullanılır: *1990 wurde er geboren* ya da *im Jahr 1990*. *in 1990* biçimi İngilizce etkisiyle yapılan bir hatadır.
 
+**Sınav ipucu:** Edat sorusunda iki yönlü edatlarda (*in, an, auf, über, unter, vor, hinter, neben, zwischen*) fiile bakın: **Wohin?** (hareket, yön) → Akkusativ; **Wo?** (konum) → Dativ. *Stellen, legen, setzen, hängen (geçişli)* yön; *stehen, liegen, sitzen, hängen (geçişsiz)* konum bildirir.
+
 ## 7. Edatlı Fiil, Sıfat ve İsimler
 
 Bazı fiiller anlamlarını belli bir edatla birlikte kazanır. Bu edatların istediği hâl de sabittir ve kalıpla birlikte öğrenilmelidir. Bu kalıpların ayrıntılı listesi "Fiiller" konusunda yer alır; burada hâl açısından en önemlileri verilmiştir:
@@ -349,6 +401,31 @@ Bazı fiiller anlamlarını belli bir edatla birlikte kazanır. Bu edatların is
 İki yönlü edatlar (*an, auf, über, vor* vb.) bu kalıplarda **yer–yön mantığına göre değil, kalıba göre** hâl alır: *warten auf* her zaman Akkusativ, *Angst haben vor* her zaman Dativ ister. Bu kalıplarda genel bir eğilim olarak *auf* ve *über* çoğunlukla Akkusativ, *vor* ve *an* (katılmak, eksik olmak anlamlarında) çoğunlukla Dativ ile gelir; ama kesin bilgi kalıbın kendisidir.
 
 Edatlı nesne bir şeyse soru *wo(r)- + edat*, gönderme ise *da(r)- + edat* ile yapılır: *Worauf wartest du? — Ich warte darauf.* (Neyi bekliyorsun? — Onu bekliyorum.) Nesne bir kişiyse edat + zamir kullanılır: *Auf wen wartest du? — Auf ihn.* (Kimi bekliyorsun? — Onu.)
+
+:::ornek Örnek 3 — Diyalog tamamlama (edatlı fiil)
+**Anna:** Warum stehst du denn hier an der Haltestelle? Es ist so kalt!
+
+**Max:** Ich warte ---- Bus nach Hause. Er hat schon zehn Minuten Verspätung.
+
+**Anna:** Dann komm doch mit mir, ich habe mein Auto dabei.
+
+A) für den
+B) auf dem
+C) an den
+D) mit dem
+E) auf den
+---
+*Warten* fiili sabit edat olarak **auf + Akkusativ** alır (*auf etwas / jemanden warten* = bir şeyi / birini beklemek). *Bus* eril bir isimdir; Akkusativ'de *den Bus* olur: "Ich warte **auf den** Bus." (Eve giden otobüsü bekliyorum.)
+
+- A) *Für* "için" demektir; Türkçeden etkilenerek kurulan bu yapı *warten* ile kullanılmaz.
+- B) Edat doğru ama hâl yanlıştır; edatlı fiillerde *auf* burada iki yönlü edat gibi konum bildirmez, kalıp gereği Akkusativ ister.
+- C) *An* bu fiille kalıp oluşturmaz.
+- D) *Mit dem Bus* "otobüsle" anlamına gelir; bekleme fiiliyle uyumsuzdur.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Edatlı fiillerde (*warten auf, denken an, sich freuen auf / über, sich interessieren für, teilnehmen an*) edat ve hâl **kalıptır**; iki yönlü edatlarda geçerli "Wo? / Wohin?" testi burada uygulanmaz. Bu fiilleri edat ve hâl bilgisiyle birlikte liste hâlinde ezberleyin.
 
 ## 8. Sıfat Çekimi
 
@@ -420,9 +497,11 @@ Karşılaştırma biçimi ismin önüne geldiğinde normal sıfat gibi çekilir:
 Seçeneklerde *neuen / neue / neuer / neues / neuem* gibi beş ek birlikte verildiğinde ekin "anlamına" bakılmaz; sırasıyla üç soru sorulur: (1) İsim hangi cinsiyette ve sayıda? (2) Cümlede hangi hâlde? (Fiil ya da edat ne istiyor?) (3) Önünde hangi tür sözcük var: der-sözcüğü mü, ein-sözcüğü mü, hiçbiri mi? Örneğin *Wir wohnen in einer ---- Wohnung.* cümlesinde *Wohnung* dişil, *in* konum bildirdiği için Dativ, *einer* açık sinyal veriyor → **schönen**. *einer* görüp ekin -er olacağını düşünmek tipik bir hatadır.
 :::
 
+**Sınav ipucu:** Sıfat çekiminde "sinyal kuralını" uygulayın: Artikel hâl ve cinsiyeti açıkça gösteriyorsa sıfat zayıf eki (*-e / -en*) alır; artikel sinyal vermiyorsa (ein, kein, mein'in eksiz biçimleri ya da artikelsiz kullanım) sinyali sıfat taşır (*ein guter Wein, kaltes Wasser*).
+
 ## 9. Çözümlü Örnekler
 
-:::ornek Örnek 1 — Dativ fiili
+:::ornek Örnek 4 — Dativ fiili
 Wir danken ---- Gastgebern für den schönen Abend.
 
 A) die
@@ -434,7 +513,7 @@ E) des
 *danken* fiili Dativ ister. *Gastgebern* biçimi, ismin **Dativ çoğul -n** ekini almış hâlidir (die Gastgeber → den Gastgebern). Dativ çoğul artikeli **den**'dir. A (die) çoğul Nominativ/Akkusativ'dir; B (der) Genitiv çoğul ya da dişil Dativ olurdu ama isim çoğul ve -n almış; D (dem) tekil eril/nötr Dativ'dir, isimdeki -n eki çoğulu gösterdiği için uymaz; E (des) Genitiv tekildir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 2 — İki yönlü edat
+:::ornek Örnek 5 — İki yönlü edat
 Nach dem Einkaufen stellt sie die Milch sofort in ---- Kühlschrank.
 
 A) dem
@@ -446,7 +525,7 @@ E) die
 *stellen* (koymak) bir yer değiştirme bildirir; soru "Wohin?" olduğu için iki yönlü edat *in* **Akkusativ** ister. *der Kühlschrank* eril olduğundan Akkusativ biçimi **den**'dir. A (dem) "Wo?" sorusunun cevabı olurdu: *Die Milch steht im Kühlschrank.* (Süt buzdolabında duruyor.) B, D ve E seçenekleri eril Akkusativ biçimi değildir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 3 — Genitiv edatı
+:::ornek Örnek 6 — Genitiv edatı
 ---- der hohen Kosten wurde das Projekt nicht verwirklicht.
 
 A) Wegen
@@ -458,7 +537,7 @@ E) Ohne
 Boşluktan sonra *der hohen Kosten* gelmektedir. *Kosten* (masraflar) çoğuldur; *der* çoğul ismin önünde ancak **Genitiv** olabilir. Seçenekler arasında Genitiv isteyen tek edat **wegen**'dir; anlam da uygundur: "Yüksek maliyetler yüzünden proje hayata geçirilmedi." B (mit) ve D (seit) Dativ ister (çoğul Dativ *den hohen Kosten* olurdu); C (für) ve E (ohne) Akkusativ ister (çoğul Akkusativ *die hohen Kosten* olurdu). Burada artikel biçimi, edatı belirlemek için ipucu olarak kullanılmıştır. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 4 — Karışık sıfat çekimi
+:::ornek Örnek 7 — Karışık sıfat çekimi
 Mein Bruder hat sich letzte Woche ein ---- Fahrrad gekauft.
 
 A) teurer
@@ -470,7 +549,7 @@ E) teurem
 *das Fahrrad* nötrdür; *kaufen* Akkusativ ister. Nötr Akkusativ'de *ein* sonsuz kaldığı için sinyali sıfat verir ve *das*'ın -s'sini taşır: **ein teures Fahrrad**. (*teuer* sıfatı ek alınca e harfini düşürür: teuer → teure-.) A (-er) eril Nominativ, B (-e) zayıf çekimde Nominativ ya da dişil, C (-en) eril Akkusativ ya da Dativ/Genitiv, E (-em) artikelsiz Dativ eril/nötr biçimidir. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 5 — Yön edatı
+:::ornek Örnek 8 — Yön edatı
 Im August fliegen wir für zwei Wochen ---- Türkei, um unsere Verwandten zu besuchen.
 
 A) nach
@@ -482,7 +561,7 @@ E) auf die
 *die Türkei* artikelli bir ülke adıdır. Artikelli ülkelere gidişte *nach* değil, **in + Akkusativ** kullanılır: *in die Türkei*. A seçeneği artikelsiz ülke ve şehirler için doğru olurdu (*nach Spanien*). B (zur) kişi ya da kuruma yönelme bildirir; D (an die) kıyıya, kenara yönelme (*an die Küste*); E (auf die) açık alan ya da yüzeye yönelme bildirir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 6 — n-Deklination
+:::ornek Örnek 9 — n-Deklination
 Der Professor hat dem ---- eine wichtige Frage gestellt.
 
 A) Kandidat
@@ -494,7 +573,7 @@ E) Kandidatem
 *eine Frage stellen* kalıbında soru sorulan kişi Dativ'dedir (*dem*). *der Kandidat*, -at ile biten yabancı kökenli bir erkek kişi adıdır ve **n-Deklination**'a girer: Nominativ dışındaki bütün hâllerde -en alır → **dem Kandidaten**. A yalnızca Nominativ'de doğrudur; C'deki -s eki n-Deklination isimlerinde hiçbir hâlde kullanılmaz; D ve E Almancada var olmayan biçimlerdir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Güçlü çekim ve hâl
+:::ornek Örnek 10 — Güçlü çekim ve hâl
 Bei ---- Temperaturen sollte man viel Wasser trinken.
 
 A) hohe
@@ -506,7 +585,7 @@ E) hohes
 *bei* Dativ ister. *Temperaturen* çoğuldur ve önünde artikel yoktur; bu nedenle **güçlü çekim** uygulanır ve sıfat, çoğul Dativ artikeli *den*'in son harfini alır: **bei hohen Temperaturen** ("yüksek sıcaklıklarda"). (*hoch* sıfatı ek alınca *hoh-* olur.) A (hohe) çoğul Nominativ/Akkusativ güçlü çekimdir; D (hohem) tekil eril/nötr Dativ'dir. B ve E bu bağlamda uyumsuzdur. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 8 — Paragrafta boşluk (hâl tutarlılığı)
+:::ornek Örnek 11 — Paragrafta boşluk (hâl tutarlılığı)
 Viele Studierende arbeiten ---- (1) des Semesters in einem Nebenjob. Das Geld brauchen sie ---- (2) die Miete und die Lebensmittel.
 
 A) während / für
@@ -517,6 +596,8 @@ E) innerhalb / aus
 ---
 Birinci boşluktan sonra *des Semesters* (Genitiv) geldiği için edat Genitiv istemelidir; *während, wegen, trotz, innerhalb* aday olur. Anlam "dönem boyunca/sırasında" olmalıdır → *während*. İkinci boşlukta *die Miete* Akkusativ dişildir; "kira için" anlamını *für* verir. B'de *mit* Dativ ister (*mit der Miete* olurdu); C'de *seit* Dativ ister; D'de anlam ("dönemi rağmen ... kira olmadan") tutarsızdır; E'de *aus* Dativ ister. Paragraf boşluklarında **hem dil bilgisi hem anlam** birlikte kontrol edilmelidir. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Çözümlü örneklerde her sorunun hangi adımla çözüldüğünü (cinsiyet → görev → yöneten öğe → çekim) not edin; Almanca hâl sorularının tamamı bu dört adımlı zincirle çözülebilir.
 
 ## 10. Özet Tablo
 
@@ -540,6 +621,8 @@ Birinci boşluktan sonra *des Semesters* (Genitiv) geldiği için edat Genitiv i
 "Önce görev, sonra biçim." Bir boşlukta artikel ya da sıfat ekini seçmeden önce şu sırayı izleyin: **ismi bul → cinsiyetini ve sayısını belirle → hâli belirleyen unsuru bul (fiil mi, edat mı, sahiplik mi?) → artikel türüne göre çekimi uygula.** Kısa ezber cümleleri: *DOGFU* (Akkusativ edatları), "Wohin Akk, wo Dat", "Akkusativ'de yalnız eril değişir", "Dativ çoğulda -n", "Kişiye zu, şehre nach, artikelli ülkeye in".
 :::
 
+**Sınav ipucu:** Özet tabloyu her gün birkaç dakika sesli tekrar edin; artikel çekimlerini "der-den-dem-des" gibi ritmik dizilerle ezberlemek, sınavda tabloyu zihinde hızlı canlandırmayı sağlar.
+
 ## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS ve YÖKDİL Almanca sınavlarında bu konu doğrudan "dil bilgisi boşluk doldurma" sorularında, dolaylı olarak da cloze test (paragrafta boşluk), cümle tamamlama ve çeviri sorularında karşınıza çıkar. Bu sınavlarda soruların çoğu akademik ya da yarı akademik metinlerden alındığı için **Genitiv edatları** (*aufgrund, infolge, hinsichtlich, angesichts, innerhalb*) ve **Genitiv tamlamaları** günlük dile göre çok daha sık görülür.
@@ -547,7 +630,7 @@ YDS ve YÖKDİL Almanca sınavlarında bu konu doğrudan "dil bilgisi boşluk do
 ### En sık karşılaşılan soru tipleri
 
 1. **Artikel boşluğu:** Seçeneklerde *der/die/das/den/dem/des* gibi biçimler verilir. Fiilin ya da edatın istediği hâli bulun, ismin cinsiyetini ve sayısını belirleyin. İsmin sonundaki ekler (-n Dativ çoğul, -s Genitiv) güçlü ipucudur.
-2. **Edat seçimi:** Seçeneklerde farklı edatlar verilir. Boşluktan sonraki artikelin hâli, hangi edatların dil bilgisi bakımından mümkün olduğunu gösterir; ardından anlam kontrol edilir (Örnek 3 ve 8).
+2. **Edat seçimi:** Seçeneklerde farklı edatlar verilir. Boşluktan sonraki artikelin hâli, hangi edatların dil bilgisi bakımından mümkün olduğunu gösterir; ardından anlam kontrol edilir (Örnek 6 ve 11).
 3. **Sıfat eki:** Beş farklı ek verilir. Üç adımlı yöntemle çözün (cinsiyet-sayı, hâl, artikel türü).
 4. **Edatlı fiil kalıbı:** *sich interessieren ---- / warten ---- / Angst haben ----* gibi boşluklar. Bunlar mantıkla değil ezberle çözülür; kalıpları cümle içinde öğrenin.
 5. **Cloze test:** Bir paragrafta beş boşluk vardır ve her boşluk ayrı bir dil bilgisi konusunu ölçer. Her boşlukta seçeneğin cümleye **dil bilgisi olarak** uyup uymadığını, sonra paragrafın anlam akışına uyup uymadığını kontrol edin.
@@ -565,6 +648,8 @@ YDS ve YÖKDİL Almanca sınavlarında bu konu doğrudan "dil bilgisi boşluk do
 - Dativ fiillerini ve edatlı fiil kalıplarını kendi cümlelerinizle (Almanca + Türkçe) bir deftere yazın; yalnız liste ezberlemeyin.
 - Akademik bir Almanca metinde (gazete haberi, bilimsel yazı özeti) geçen bütün Genitiv edatlarının altını çizerek okuyun.
 - Bu uygulamadaki hap bilgi kartlarıyla Akk/Dat/Gen edat gruplarını düzenli tekrar edin.
+
+**Sınav ipucu:** Emin olmadığınız sorularda önce hâl bakımından imkânsız şıkları eleyin, sonra cinsiyet ve sayıya göre kalan şıkları karşılaştırın; çoğu soruda bu iki adım doğru cevabı tek başına bırakır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, standart Almanca dil bilgisinin genel kabul gören kuralları (Duden ve Goethe-Institut düzeylendirmeleri çizgisindeki A1–B2 ve akademik düzey dil bilgisi içeriği) ile ÖSYM'nin YDS ve YÖKDİL Almanca sınavlarındaki soru türleri esas alınarak özgün olarak hazırlanmıştır. Örnek cümleler ve sorular bu anlatım için yazılmıştır. Konuşma dilinde görülen bazı kullanımlar (ör. *wegen* + Dativ) standart yazı dilinden farklılık gösterebilir; sınavda standart yazı dili esas alınır.

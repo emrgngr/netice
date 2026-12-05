@@ -32,3 +32,5 @@ E) ...
 Yalnız sana verilen .md dosyalarına dokun. JSON'lara, git'e, uret.py'ye dokunma.
 Her dosyadan sonra: `python3 tool/icerik/anlatim_denetle.py <konu_id>` TAMAM olmalı.
 Bitince kısa rapor: dosya başına önce/sonra örnek sayısı, denetim sonucu.
+
+Yardımcı betikleri scratchpad içinde YALNIZ KENDİNE ait, benzersiz adlı bir alt klasörde tut (ör. scratchpad/<görev_adı>/); başka ajanlar aynı klasörü kullanıyor.

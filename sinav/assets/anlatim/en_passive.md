@@ -53,6 +53,27 @@ Ayrıca bazı **durum fiilleri** nesne alsalar da edilgen yapılmaz: **have** (s
 Türkçede "oluşmak, meydana gelmek, ortaya çıkmak, gerçekleşmek" gibi fiiller zaten edilgen anlamı çağrıştırdığından Türk öğrenciler "*was occurred, was happened, has been emerged*" gibi biçimler kurar. Bunların hepsi yanlıştır; bu fiillerin İngilizcedeki karşılıkları geçişsizdir ve **etken** kalır: *The earthquake **occurred** at 4 a.m. Several problems **have emerged**.* Şıklarda "occur, happen, arise, emerge, take place, consist of, belong to" görüyorsanız edilgen biçimleri doğrudan eleyin. Tersine, "build, discover, invent, publish, establish, found, destroy" gibi fiillerin öznesi cansız bir nesneyse etken biçim büyük olasılıkla yanlıştır: *The museum **was founded** in 1950.*
 :::
 
+:::ornek Örnek 1 — Hatalı cümleyi bulma (edilgen yapılamayan fiiller)
+Aşağıdaki cümlelerden hangisi dil bilgisi bakımından **hatalıdır**?
+
+A) The new bridge was opened to traffic after three years of construction.
+B) Several unexpected side effects were reported by patients in the trial.
+C) The conference will be held in İzmir next autumn.
+D) The village's water supply is provided by a spring in the hills.
+E) A sudden drop in temperature was occurred during the night.
+---
+"Occur" (meydana gelmek) **geçişsiz** bir fiildir; nesne almadığı için edilgen yapılamaz. Doğrusu: "A sudden drop in temperature **occurred** during the night." (Gece boyunca sıcaklıkta ani bir düşüş meydana geldi.)
+
+- A) "Open" geçişlidir (birisi köprüyü trafiğe açar); edilgen doğrudur.
+- B) "Report" geçişlidir; fail "by patients" ile doğru biçimde verilmiştir.
+- C) "Hold" (düzenlemek) geçişlidir; gelecek zaman edilgeni "will be held" doğrudur.
+- D) "Provide" geçişlidir; Simple Present edilgen doğrudur.
+
+**Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Şıklarda *happen, occur, arise, emerge, take place, belong to, consist of* gibi geçişsiz fiillerin edilgen biçimi varsa onu hemen eleyin; özne cansız bir nesneyse ve fiil *build, invent, discover, found* gibi geçişliyse bu kez etken biçim şüphelidir.
+
 ## 2. Bütün Zamanlarda Edilgen Yapı
 
 Edilgen yapıda zaman **be**'nin biçimiyle gösterilir. Aşağıdaki tabloda her etken zamanın edilgen karşılığı verilmiştir.
@@ -89,7 +110,7 @@ Edilgen yapı, zaman kurallarını değiştirmez. **Since / so far / over the la
 - *By the time the inspectors arrived, the evidence had been removed.* (Müfettişler geldiğinde kanıtlar ortadan kaldırılmıştı.)
 - *The museum is currently being renovated and will reopen next spring.* (Müze şu anda restore ediliyor ve gelecek bahar yeniden açılacak.)
 
-:::ornek Örnek 1 — Zaman + çatı
+:::ornek Örnek 2 — Zaman + çatı
 Since the new irrigation system ---- in the region, crop yields ---- by nearly forty per cent.
 
 A) introduced / increased
@@ -107,6 +128,8 @@ Bu soruda iki karar verilmelidir. **Zaman:** "Since" yan cümlesi başlangıç n
 
 **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Edilgen soruda iki karar vardır: **zaman** ve **çatı**. Zaman ipucunu (since, last year, by next month) ve öznenin eylemi yapan mı yoksa etkilenen mi olduğunu ayrı ayrı belirleyin; iki kararı birleştiren tek şık kalır.
 
 ## 3. Modal Fiillerle ve Fiilimsilerle Edilgen Yapı
 
@@ -146,7 +169,7 @@ Mastar (infinitive) ve isim-fiil (gerund) biçimleri de edilgen olabilir. Ayrıc
 
 **to blame, to let:** *Who is to blame?* (Suçlu kim?) / *House to let.* (Kiralık ev.) gibi kalıplaşmış ifadelerde etken mastar edilgen anlam taşır.
 
-:::ornek Örnek 2 — Fiilimsi + edilgen
+:::ornek Örnek 3 — Fiilimsi + edilgen
 Most participants in the survey said that they disliked ---- by their managers in front of their colleagues.
 
 A) criticising
@@ -164,6 +187,8 @@ E) be criticised
 
 **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Modal ve fiilimsilerde edilgenin taşıyıcısı *be / been / being* biçimidir: modal + **be** V3, modal + **have been** V3, *to* **be** V3, **being** V3. Boşluktan önceki kelime hangi taşıyıcının geleceğini gösterir.
 
 ## 4. İki Nesneli Fiiller ve Edatlı Fiiller
 
@@ -194,6 +219,29 @@ Edat ya da parçacıkla birlikte nesne alan fiiller edilgen yapıldığında **e
 - *Someone must take care of the elderly patients.* → *The elderly patients must be taken care of.* (Yaşlı hastalarla ilgilenilmelidir.)
 
 Edatı düşürmek (*His idea was laughed.*) sınavda yanlış kabul edilir.
+
+:::ornek Örnek 4 — Etken cümleyi edilgene dönüştürme
+"The committee offered the young researchers a generous grant."
+
+Bu cümlenin edilgen çatıdaki doğru karşılığı hangisidir?
+
+A) The young researchers were offered a generous grant by the committee.
+B) The young researchers offered a generous grant by the committee.
+C) A generous grant was offered by the young researchers to the committee.
+D) The young researchers were offered to a generous grant by the committee.
+E) A generous grant has offered the young researchers by the committee.
+---
+"Offer" iki nesneli bir fiildir: kişi nesnesi (the young researchers) ve şey nesnesi (a generous grant). İngilizcede edilgen cümlede genellikle **kişi nesnesi özne yapılır**: "The young researchers **were offered** a generous grant by the committee." Zaman (Past Simple) korunmuştur. (Genç araştırmacılara komite tarafından cömert bir hibe teklif edildi.) Şey nesnesini özne yapan "A generous grant was offered **to** the young researchers by the committee." biçimi de doğrudur, ancak seçeneklerde yoktur.
+
+- B) Edilgen yardımcı fiili (were) eksiktir; cümle etken anlam kazanır ve anlamsızlaşır.
+- C) Rolleri tersine çevirir: Hibeyi teklif eden araştırmacılar olur.
+- D) Kişi nesnesi özne olduğunda şey nesnesinin önüne *to* gelmez.
+- E) "Has offered" etken çatıdır ve zaman da değişmiştir.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** İki nesneli fiillerde (*give, offer, send, show, tell, award*) kişi özne olduğunda edilgenden sonra doğrudan şey nesnesi gelir (*was given a prize*); edatlı fiillerde ise edat edilgen cümlede **düşmez** (*The issue was dealt with*).
 
 ## 5. Kişisiz Edilgen Yapılar: It is said that… / He is said to…
 
@@ -235,7 +283,7 @@ Ana fiil geçmişteyse aynı mantık geçmişe kayar:
 "*The ancient city is believed to be destroyed in the 4th century*" cümlesi **yanlıştır**. İnanma eylemi bugündür (is believed), yıkılma ise geçmiştedir (4th century); geçmişteki edilgen eylem için **to have been + V3** gerekir: *…is believed **to have been destroyed** in the 4th century.* Kontrol sorusu: "İkinci eylem ana fiille aynı zamanda mı, ondan önce mi?" Önceyse **perfect mastar (to have / to have been)**. Ayrıca **It** ile başlayan kalıpta that-cümlesi, özneyle başlayan kalıpta to-mastar gelir: "*It is believed to…*" ya da "*The city is believed that…*" yapıları yanlıştır.
 :::
 
-:::ornek Örnek 3 — Kişisiz edilgen
+:::ornek Örnek 5 — Kişisiz edilgen
 The manuscript, which was discovered in a monastery library last year, ---- by a monk in the eleventh century.
 
 A) is thought to copy
@@ -253,6 +301,8 @@ El yazması **kopyalanan** nesnedir (by a monk); kopyalanma 11. yüzyılda, dü�
 
 **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** "It is said that + cümle" ile "Özne + is said + to V1 / to have V3" dönüşümünde zaman farkına dikkat edin: Bildirilen olay bildirme anından **önce** ise *to have V3*, aynı anda ise *to V1* kullanılır.
 
 ## 6. Ettirgen Yapılar (Causative)
 
@@ -292,7 +342,7 @@ Ettirgen yapı, bir işi **kendimiz yapmadığımızı, başkasına yaptırdığ
 
 Etken cümlede yalın fiil alan **make, see, hear**, edilgen olduklarında **"to"yu geri alır.** Bu kural sınavda doğrudan sınanır.
 
-:::ornek Örnek 4 — Ettirgen yapı
+:::ornek Örnek 6 — Ettirgen yapı
 After the inspection revealed several safety violations, the factory owner ---- all the old electrical wiring ---- by a licensed company.
 
 A) had / replace
@@ -310,6 +360,8 @@ Cümlenin sonundaki "**by a licensed company**" işi yapan tarafın fabrika sahi
 
 **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Ettirgen sorusunda kalıbın ikinci yarısına bakın: Nesne cansız ve iş başkasına yaptırılıyorsa *have / get + nesne + V3*; kişi bir işi yapmaya yönlendiriliyorsa *have + kişi + V1*, *get + kişi + to V1*, *make + kişi + V1* gelir.
 
 ## 7. get-Passive, Edilgen Sıfatlar ve Kalıplaşmış Edatlar
 
@@ -351,7 +403,7 @@ Edilgen bir relative clause'da **ilgi zamiri ve be** düşürülerek V3 ile baş
 
 Bu yapıda V3 öbeği fiil değil, sıfat görevindedir; cümlenin asıl fiili ayrıca bulunmalıdır (yukarıda: saved, are imported, will open). Sınavda "The vaccine developed in the 1950s ----" gibi cümlelerde boşluğa **ana fiil** gelir.
 
-:::ornek Örnek 5 — Geçişsiz fiil tuzağı
+:::ornek Örnek 7 — Geçişsiz fiil tuzağı
 The earliest known written legal codes ---- in Mesopotamia, where they ---- on clay tablets that have survived to the present day.
 
 A) were emerged / recorded
@@ -370,6 +422,8 @@ E) emerge / are recorded
 **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** *Be interested in, be involved in, be known for, be made of / from* gibi edilgen sıfat kalıplarında soru çoğu zaman edat üzerinden kurulur; bu kalıpları edatıyla birlikte ezberleyin.
+
 ## 8. Akademik Metinlerde Edilgen Yapı
 
 YDS ve YÖKDİL'deki paragrafların büyük kısmı bilimsel makalelerden, ders kitaplarından ve raporlardan uyarlanır. Bu metinlerde edilgen yapı, **araştırmacıyı geri plana itip bulgu ve yöntemi öne çıkarmak** için kullanılır. Sık karşılaşılan kalıplar:
@@ -384,7 +438,7 @@ YDS ve YÖKDİL'deki paragrafların büyük kısmı bilimsel makalelerden, ders 
 
 YÖKDİL'in fen, sağlık ve sosyal bilimler alan sınavlarında yöntem bölümleri özellikle Past Simple edilgenle yazılır: *Participants were randomly assigned to two groups. Data were collected through questionnaires.* (Katılımcılar rastgele iki gruba ayrıldı. Veriler anketler aracılığıyla toplandı.)
 
-:::ornek Örnek 6 — Çift boşluk, edilgen ve zaman yan cümlesi
+:::ornek Örnek 8 — Çift boşluk, edilgen ve zaman yan cümlesi
 The results of the clinical trial ---- next month, once all the data ---- by an independent team of statisticians.
 
 A) will publish / will analyse
@@ -403,7 +457,7 @@ E) have been published / will be analysed
 **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Anlamca en yakın cümle
+:::ornek Örnek 9 — Anlamca en yakın cümle
 "Antik kentin MÖ 2. yüzyılda bir yangınla büyük ölçüde tahrip edildiği tahmin ediliyor."
 
 Bu cümlenin en doğru İngilizce karşılığı hangisidir?
@@ -424,7 +478,7 @@ Tahmin etme eylemi **bugündür** (tahmin ediliyor → it is estimated); tahrip 
 **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — make ile edilgen
+:::ornek Örnek 10 — make ile edilgen
 During the training camp, the young athletes ---- run ten kilometres every morning, even when it was raining heavily.
 
 A) made
@@ -442,6 +496,27 @@ Sporcular koşturulan taraftır; onlara bu yaptırılmıştır. **make + kişi +
 
 **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 11 — Paragraf tamamlama
+In a recent study on sleep and memory, 120 university students were randomly divided into two groups. Both groups were asked to memorise a list of words in the evening. ---- The following morning, all participants were tested on how many words they could recall, and the sleep group was found to remember significantly more.
+
+A) One group was then allowed a full night's sleep, while the other was kept awake until morning.
+B) Sleep has long been regarded as one of the most mysterious aspects of human behaviour.
+C) Many students complain that they cannot concentrate on their lectures in the afternoon.
+D) The researchers who designed the study had previously worked on language acquisition.
+E) Memory can be divided into several types, such as short-term and long-term memory.
+---
+Paragraf bir deneyin **yöntemini** adım adım anlatıyor: Öğrenciler iki gruba ayrılıyor, akşam kelime ezberliyor, sabah test ediliyor. Boşluktan sonraki cümle "the sleep group" ifadesini **belirli** olarak kullandığına göre, boşlukta grupların nasıl farklılaştırıldığını anlatan bir cümle olmalıdır. A seçeneği bu bağlantıyı kurar ve yöntem bölümlerinin tipik dili olan Past Simple edilgenle (was allowed, was kept) yazılmıştır. (Ardından gruplardan birine tam bir gece uyku izni verildi, diğeri ise sabaha kadar uyanık tutuldu.)
+
+- B) Uyku hakkında genel bir giriş cümlesidir; yöntem adımları arasına girerek akışı bozar.
+- C) Öğrencilerin öğleden sonraki dikkat sorunu konu dışıdır.
+- D) Araştırmacıların geçmişi yöntemle ilgisizdir.
+- E) Bellek türleri tanımı, "the sleep group" ifadesine hiçbir dayanak sağlamaz.
+
+**Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Paragraf tamamlama sorularında boşluktan sonraki cümledeki **belirli ifadeleri** (the sleep group, these results, this method) işaretleyin; doğru seçenek bu ifadelerin neye gönderme yaptığını açıklayan cümledir. Yöntem anlatan akademik paragraflarda doğru cevap çoğunlukla Past Simple edilgendir.
 
 ## 9. Özet Tablo
 
@@ -472,6 +547,8 @@ Sporcular koşturulan taraftır; onlara bu yaptırılmıştır. **make + kişi +
 - Zaman yan cümlesinde will yok: *after it **has been** approved*, "will be approved" değil.
 :::
 
+**Sınav ipucu:** Tablodaki "etken → edilgen" dönüşümlerini sesli tekrar edin: Her zamanda yalnızca *be* çekimlenir, ana fiil daima V3 kalır.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### Soru tipleri
@@ -490,6 +567,8 @@ Sporcular koşturulan taraftır; onlara bu yaptırılmıştır. **make + kişi +
 - **Geçişsiz fiil kontrolü:** Doğru zamanı bulduktan sonra edilgen şık kalıyorsa fiilin nesne alıp almadığını kontrol edin.
 - **Mastar zaman çizgisi:** Kişisiz yapıda iki eylem çizin: ana fiil (is believed) bugün, ikinci eylem (built) geçmişteyse perfect mastar seçin.
 - **Okuma pratiği:** Akademik metinlerdeki edilgen kalıpları (it has been found that, is referred to as, can be classified into) tanımak, paragraf ve çeviri sorularında da hız kazandırır.
+
+**Sınav ipucu:** Çeviri sorularında Türkçedeki "-ıldığı tahmin ediliyor, -dığı düşünülüyor" gibi yapılar İngilizcede *It is estimated that…* ya da *… is estimated to have been V3* ile karşılanır; özneyi ve zaman farkını koruyan şıkkı seçin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, YDS, YÖKDİL ve YDT İngilizce sınavlarının dil bilgisi kapsamı ile MEB ortaöğretim İngilizce dersi öğretim programındaki edilgen çatı kazanımları esas alınarak, standart İngilizce dil bilgisi başvuru eserlerinde genel kabul gören kurallar doğrultusunda özgün olarak hazırlanmıştır. Örnek cümle ve sorular bu anlatım için yazılmıştır. Bazı kullanımlarda (ör. want + V-ing'in edilgen anlamı, get-passive'in resmî metinlerde kabulü, help'ten sonra to kullanımı) İngiliz ve Amerikan İngilizcesi ile kaynaklar arasında farklar bulunabilir; sınavda en standart kalıbı tercih edin.

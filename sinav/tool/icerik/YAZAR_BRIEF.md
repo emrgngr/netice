@@ -58,3 +58,5 @@ oluşturup dosyaya ekle, sonra o konunun anlatımını Write ile yaz. Bir konu b
 ## Bitince
 Kısa rapor ver: yazdığın dosyalar, her konunun soru sayısı ve kelime sayısı, iki denetimin sonucu
 (TAMAM/HATA), içerikte emin olamadığın noktalar.
+
+Yardımcı betikleri scratchpad içinde YALNIZ KENDİNE ait, benzersiz adlı bir alt klasörde tut (ör. scratchpad/<görev_adı>/); başka ajanlar aynı klasörü kullanıyor.
